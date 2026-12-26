@@ -162,16 +162,21 @@ Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Slides, seperti menambahka
 Kami mendorong Anda untuk bereksperimen dengan kemampuan ini dan mengintegrasikannya ke dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur warna batas yang berbeda untuk setiap sel?**
-   - Ubah `setCellBorder` metode untuk menerapkan warna unik per sel.
-2. **Bisakah saya menggabungkan sel yang tidak berdekatan?**
-   - Saat ini, Aspose.Slides hanya mendukung penggabungan sel yang berdekatan.
-3. **Apakah mungkin untuk menambahkan lebih dari satu tabel pada satu slide?**
-   - Ya, cukup ulangi proses penambahan tabel menggunakan `addTable`.
-4. **Bagaimana jika presentasi saya memiliki beberapa slide?**
-   - Akses slide mana pun dengan indeksnya menggunakan `get_Item(index)`.
-5. **Bagaimana cara menangani pengecualian saat menyimpan presentasi?**
-   - Terapkan blok try-catch di sekitar logika penyimpanan Anda untuk mengelola potensi kesalahan dengan baik.
+
+**Bagaimana cara mengatur warna batas yang berbeda untuk setiap sel?**  
+Ubah `setCellBorder` metode untuk menerapkan warna unik per sel.
+
+**Bisakah saya menggabungkan sel yang tidak berdekatan?**  
+Saat ini, Aspose.Slides hanya mendukung penggabungan sel yang berdekatan.
+
+**Apakah mungkin untuk menambahkan lebih dari satu tabel pada satu slide?**  
+Ya, cukup ulangi proses penambahan tabel menggunakan `addTable`.
+
+**Bagaimana jika presentasi saya memiliki beberapa slide?**  
+Akses slide mana pun dengan indeksnya menggunakan `get_Item(index)`.
+
+**Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Terapkan blok try-catch di sekitar logika penyimpanan Anda untuk mengelola potensi kesalahan dengan baik.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

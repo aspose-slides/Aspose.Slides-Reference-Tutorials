@@ -146,20 +146,21 @@ if (shp instanceof ITable) {
 - 將這些技術整合到更大的專案中或自動化演示工作流程。
 
 ## 常見問題部分（H2）
-1. **如何安裝 Aspose.Slides for Java？** 
-   使用 Maven、Gradle，或直接從官方網站下載 JAR。
 
-2. **我可以在 Linux 系統上使用 Aspose.Slides 嗎？**
-   是的，Aspose.Slides 是跨平台的，可與任何支援 JDK 16 或更高版本的環境一起使用。
+**如何安裝 Aspose.Slides for Java？**  
+使用 Maven、Gradle，或直接從官方網站下載 JAR。
 
-3. **如果我的桌子沒有被正確識別，我該怎麼辦？**
-   確保所有形狀都正確迭代，並驗證 PPTX 文件的檔案路徑。
+**我可以在 Linux 系統上使用 Aspose.Slides 嗎？**  
+是的，Aspose.Slides 是跨平台的，可與任何支援 JDK 16 或更高版本的環境一起使用。
 
-4. **有沒有辦法有效處理非常大的簡報？**
-   是的，透過在完成後處理物件並優化資料處理循環來謹慎管理資源。
+**如果我的桌子沒有被正確識別，我該怎麼辦？**  
+確保所有形狀都正確迭代，並驗證 PPTX 文件的檔案路徑。
 
-5. **如何獲得 Aspose.Slides 問題的支援？**
-   訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 提出問題或尋找現有的解決方案。
+**有沒有辦法有效處理非常大的簡報？**  
+是的，透過在完成後處理物件並優化資料處理循環來謹慎管理資源。
+
+**如何獲得 Aspose.Slides 問題的支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 提出問題或尋找現有的解決方案。
 
 ## 資源
 - **文件:** https://reference.aspose.com/slides/java/

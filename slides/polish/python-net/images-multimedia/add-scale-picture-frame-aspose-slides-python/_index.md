@@ -143,16 +143,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak dodawać ramki obrazów ze skal
 **Następne kroki**:Spróbuj zastosować te techniki w swoich projektach i poznaj dodatkowe funkcjonalności, takie jak animacje i przejścia, które oferuje Aspose.Slides.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby rozpocząć instalację.
-2. **Czy mogę dodawać obrazy z adresów URL zamiast z plików lokalnych?**
-   - Obecnie Aspose.Slides ładuje obrazy z systemu plików; jeśli są hostowane online, należy je najpierw pobrać.
-3. **Czy istnieje możliwość dynamicznego dostosowywania skali i położenia zależnie od zawartości slajdu?**
-   - Tak, możesz obliczyć pozycje i skale programowo, w oparciu o swoje konkretne potrzeby, przed ustawieniem ich w kodzie.
-4. **Co się stanie, jeśli ścieżka do pliku obrazu będzie nieprawidłowa?**
-   - Aspose.Slides zgłosi wyjątek. Zawsze upewnij się, że ścieżki plików są poprawne i dostępne.
-5. **Czy mogę używać Aspose.Slides za darmo?**
-   - Możesz pobrać wersję próbną, ale pełna funkcjonalność wymaga zakupu licencji lub uzyskania licencji tymczasowej.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby rozpocząć instalację.
+
+**Czy mogę dodawać obrazy z adresów URL zamiast z plików lokalnych?**  
+Obecnie Aspose.Slides ładuje obrazy z systemu plików; jeśli są hostowane online, należy je najpierw pobrać.
+
+**Czy istnieje możliwość dynamicznego dostosowywania skali i położenia zależnie od zawartości slajdu?**  
+Tak, możesz obliczyć pozycje i skale programowo, w oparciu o swoje konkretne potrzeby, przed ustawieniem ich w kodzie.
+
+**Co się stanie, jeśli ścieżka do pliku obrazu będzie nieprawidłowa?**  
+Aspose.Slides zgłosi wyjątek. Zawsze upewnij się, że ścieżki plików są poprawne i dostępne.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Możesz pobrać wersję próbną, ale pełna funkcjonalność wymaga zakupu licencji lub uzyskania licencji tymczasowej.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/).

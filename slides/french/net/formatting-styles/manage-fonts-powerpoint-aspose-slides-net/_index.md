@@ -132,16 +132,20 @@ Prêt à passer à l'étape suivante ? Implémentez ces techniques dans vos pro
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides sur Linux ?**
-   - Utilisez la CLI .NET avec `dotnet add package Aspose.Slides` ou votre gestionnaire de paquets préféré.
-2. **Puis-je gérer les polices dans les PDF à l’aide d’Aspose.Slides ?**
-   - Oui, Aspose propose également une bibliothèque dédiée à la gestion des polices PDF.
-3. **Que faire si une police n'est pas répertoriée dans le tableau des polices récupérées ?**
-   - Assurez-vous que toutes les diapositives sont chargées et vérifiez les images ou graphiques intégrés qui pourraient utiliser des polices différentes.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez une diapositive à la fois et jetez les objets dès qu'ils ne sont plus nécessaires.
-5. **Existe-t-il un moyen d’automatiser les mises à jour des polices sur plusieurs fichiers ?**
-   - Utilisez des scripts de traitement par lots pour appliquer les modifications de manière cohérente dans votre bibliothèque de présentations.
+**Comment installer Aspose.Slides sur Linux ?**  
+Utilisez la CLI .NET avec `dotnet add package Aspose.Slides` ou votre gestionnaire de paquets préféré.
+
+**Puis-je gérer les polices dans les PDF à l’aide d’Aspose.Slides ?**  
+Oui, Aspose propose également une bibliothèque dédiée à la gestion des polices PDF.
+
+**Que faire si une police n'est pas répertoriée dans le tableau des polices récupérées ?**  
+Assurez-vous que toutes les diapositives sont chargées et vérifiez les images ou graphiques intégrés qui pourraient utiliser des polices différentes.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez une diapositive à la fois et jetez les objets dès qu'ils ne sont plus nécessaires.
+
+**Existe-t-il un moyen d’automatiser les mises à jour des polices sur plusieurs fichiers ?**  
+Utilisez des scripts de traitement par lots pour appliquer les modifications de manière cohérente dans votre bibliothèque de présentations.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

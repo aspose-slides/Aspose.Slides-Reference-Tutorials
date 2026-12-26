@@ -134,16 +134,21 @@ Dalam tutorial ini, kami mempelajari cara menambahkan batang kesalahan ke grafik
 - Integrasikan fungsi ini ke dalam proyek yang lebih besar untuk meningkatkan presentasi data secara dinamis.
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for .NET digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menerapkan berbagai jenis batang kesalahan?**
-   - Anda dapat mengatur `ValueType` ke Tetap atau Persentase berdasarkan kebutuhan data Anda.
-3. **Bisakah saya menambahkan bilah kesalahan ke semua jenis bagan di Aspose.Slides?**
-   - Batang kesalahan biasanya didukung untuk diagram garis, diagram sebaran, dan diagram gelembung.
-4. **Apa yang harus saya lakukan jika bilah kesalahan tidak muncul?**
-   - Pastikan bahwa `IsVisible` diatur ke benar dan periksa jalur data seri Anda.
-5. **Bagaimana saya bisa mendapatkan bantuan dengan masalah Aspose.Slides?**
-   - Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menerapkan berbagai jenis batang kesalahan?**  
+Anda dapat mengatur `ValueType` ke Tetap atau Persentase berdasarkan kebutuhan data Anda.
+
+**Bisakah saya menambahkan bilah kesalahan ke semua jenis bagan di Aspose.Slides?**  
+Batang kesalahan biasanya didukung untuk diagram garis, diagram sebaran, dan diagram gelembung.
+
+**Apa yang harus saya lakukan jika bilah kesalahan tidak muncul?**  
+Pastikan bahwa `IsVisible` diatur ke benar dan periksa jalur data seri Anda.
+
+**Bagaimana saya bisa mendapatkan bantuan dengan masalah Aspose.Slides?**  
+Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi lebih lanjut di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

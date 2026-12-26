@@ -141,20 +141,20 @@ Gotowy, aby spróbować samemu? Zacznij wdrażać te kroki i odkryj możliwości
 
 ## Sekcja FAQ
 
-1. **Jak skutecznie prowadzić duże prezentacje?**
-   - Korzystaj z przetwarzania wsadowego i upewnij się, że szybko pozbywasz się zasobów.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Korzystaj z przetwarzania wsadowego i upewnij się, że szybko pozbywasz się zasobów.
 
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale będzie to wersja próbna z pewnymi ograniczeniami.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale będzie to wersja próbna z pewnymi ograniczeniami.
 
-3. **Jakie są najczęstsze błędy występujące przy ładowaniu plików PPTX?**
-   - Sprawdź, czy ścieżki plików są poprawne i czy format prezentacji jest obsługiwany przez Aspose.Slides.
+**Jakie są najczęstsze błędy występujące przy ładowaniu plików PPTX?**  
+Sprawdź, czy ścieżki plików są poprawne i czy format prezentacji jest obsługiwany przez Aspose.Slides.
 
-4. **Jak dokonać aktualizacji do nowszej wersji Aspose.Slides?**
-   - Zmień konfigurację zależności w Maven lub Gradle na żądany numer wersji.
+**Jak dokonać aktualizacji do nowszej wersji Aspose.Slides?**  
+Zmień konfigurację zależności w Maven lub Gradle na żądany numer wersji.
 
-5. **Co się stanie, jeśli moja aplikacja ulegnie awarii z powodu problemów z pamięcią?**
-   - Wdrażaj właściwe praktyki zarządzania zasobami, takie jak usuwanie obiektów i optymalizowanie ustawień sterty Java.
+**Co się stanie, jeśli moja aplikacja ulegnie awarii z powodu problemów z pamięcią?**  
+Wdrażaj właściwe praktyki zarządzania zasobami, takie jak usuwanie obiektów i optymalizowanie ustawień sterty Java.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla Java](https://reference.aspose.com/slides/java/)

@@ -154,20 +154,20 @@ Prêt à essayer ? Mettez en œuvre ces solutions dès aujourd'hui et prenez le
 
 ## Section FAQ
 
-1. **Quelle est la fonction principale d'Aspose.Slides pour .NET ?**
-   - C'est une bibliothèque qui permet la manipulation de présentations PowerPoint à l'aide de C#.
+**Quelle est la fonction principale d'Aspose.Slides pour .NET ?**  
+C'est une bibliothèque qui permet la manipulation de présentations PowerPoint à l'aide de C#.
 
-2. **Puis-je réorganiser les sections dans n’importe quel format de fichier de présentation ?**
-   - Oui, Aspose.Slides prend en charge divers formats tels que PPTX et PDF.
+**Puis-je réorganiser les sections dans n’importe quel format de fichier de présentation ?**  
+Oui, Aspose.Slides prend en charge divers formats tels que PPTX et PDF.
 
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez des conseils de performances tels que l’optimisation de l’utilisation des ressources et la gestion efficace de la mémoire.
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des conseils de performances tels que l’optimisation de l’utilisation des ressources et la gestion efficace de la mémoire.
 
-4. **Que dois-je faire si une section ne bouge pas comme prévu ?**
-   - Vérifiez vos index et assurez-vous que le chemin du fichier de présentation est correct.
+**Que dois-je faire si une section ne bouge pas comme prévu ?**  
+Vérifiez vos index et assurez-vous que le chemin du fichier de présentation est correct.
 
-5. **Est-il possible d'intégrer Aspose.Slides avec d'autres applications ?**
-   - Absolument, Aspose.Slides peut être intégré dans des solutions logicielles personnalisées pour des capacités de traitement de documents améliorées.
+**Est-il possible d'intégrer Aspose.Slides avec d'autres applications ?**  
+Absolument, Aspose.Slides peut être intégré dans des solutions logicielles personnalisées pour des capacités de traitement de documents améliorées.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

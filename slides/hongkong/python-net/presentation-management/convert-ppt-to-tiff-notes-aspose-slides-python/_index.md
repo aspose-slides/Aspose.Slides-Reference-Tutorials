@@ -123,16 +123,21 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/presentation_with_notes.pptx')
 **號召性用語**：立即嘗試轉換您的簡報！
 
 ## 常見問題部分
-1. **我可以轉換沒有註解的 PPT 檔案嗎？**
-   - 是的，只需跳過 `NotesCommentsLayoutingOptions` 配置。
-2. **免費試用授權有哪些限制？**
-   - 試用版通常包含浮水印並限製檔案大小或數量。
-3. **我怎樣才能提高轉換速度？**
-   - 一次處理較少的幻燈片並在執行期間優化機器的資源。
-4. **Aspose.Slides 是否與其他用於演示處理的 Python 庫相容？**
-   - 是的，它可以與 Pillow 等庫一起很好地進行影像處理。
-5. **TIFF 檔案太大怎麼辦？**
-   - 考慮在轉換之前壓縮影像或降低幻燈片解析度。
+
+**我可以轉換沒有註解的 PPT 檔案嗎？**  
+是的，只需跳過 `NotesCommentsLayoutingOptions` 配置。
+
+**免費試用授權有哪些限制？**  
+試用版通常包含浮水印並限製檔案大小或數量。
+
+**我怎樣才能提高轉換速度？**  
+一次處理較少的幻燈片並在執行期間優化機器的資源。
+
+**Aspose.Slides 是否與其他用於演示處理的 Python 庫相容？**  
+是的，它可以與 Pillow 等庫一起很好地進行影像處理。
+
+**TIFF 檔案太大怎麼辦？**  
+考慮在轉換之前壓縮影像或降低幻燈片解析度。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)

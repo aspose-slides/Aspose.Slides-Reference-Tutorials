@@ -126,20 +126,20 @@ Considere explorar otras funciones que ofrece Aspose.Slides para mejorar aún m�
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` desde la línea de comandos.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` desde la línea de comandos.
 
-2. **¿Qué es un patrón regex?**
-   - Se utiliza un patrón de expresiones regulares para hacer coincidir combinaciones de caracteres en cadenas, lo que permite la manipulación y búsqueda de texto.
+**¿Qué es un patrón regex?**  
+Se utiliza un patrón de expresiones regulares para hacer coincidir combinaciones de caracteres en cadenas, lo que permite la manipulación y búsqueda de texto.
 
-3. **¿Puedo resaltar varias formas o diapositivas a la vez?**
-   - Sí, itere sobre todas las formas o diapositivas y aplique el resaltado según sea necesario.
+**¿Puedo resaltar varias formas o diapositivas a la vez?**  
+Sí, itere sobre todas las formas o diapositivas y aplique el resaltado según sea necesario.
 
-4. **¿Cómo manejo los errores al guardar una presentación?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que los directorios existan antes de guardar para evitar problemas de permisos.
+**¿Cómo manejo los errores al guardar una presentación?**  
+Asegúrese de que las rutas de los archivos sean correctas y que los directorios existan antes de guardar para evitar problemas de permisos.
 
-5. **¿Qué pasa si mi patrón de expresión regular no resalta nada?**
-   - Verifique nuevamente la sintaxis de sus expresiones regulares para verificar que sean precisas y que coincidan con las palabras del contenido de texto.
+**¿Qué pasa si mi patrón de expresión regular no resalta nada?**  
+Verifique nuevamente la sintaxis de sus expresiones regulares para verificar que sean precisas y que coincidan con las palabras del contenido de texto.
 
 ## Recursos
 

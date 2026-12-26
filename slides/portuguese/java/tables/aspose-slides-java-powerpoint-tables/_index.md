@@ -181,14 +181,17 @@ Experimente diferentes estilos e layouts de tabela, integre gráficos em suas ta
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca para criar, modificar e converter apresentações programaticamente em Java.
-2. **Como instalo o Aspose.Slides usando o Maven?**
-   - Adicione o snippet de dependência fornecido ao seu `pom.xml`.
-3. **Posso alterar as cores das bordas para além do vermelho?**
-   - Sim, use `setColor()` com qualquer valor de cor desejado.
-4. **Quais são alguns usos comuns para mesclar células em uma tabela?**
-   - Mesclar células é útil para criar cabeçalhos ou combinar informações de várias colunas/linhas.
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca para criar, modificar e converter apresentações programaticamente em Java.
+
+**Como instalo o Aspose.Slides usando o Maven?**  
+Adicione o snippet de dependência fornecido ao seu `pom.xml`.
+
+**Posso alterar as cores das bordas para além do vermelho?**  
+Sim, use `setColor()` com qualquer valor de cor desejado.
+
+**Quais são alguns usos comuns para mesclar células em uma tabela?**  
+Mesclar células é útil para criar cabeçalhos ou combinar informações de várias colunas/linhas.
 
 ## Recomendações de palavras-chave
 - "Aspose.Slides para Java"

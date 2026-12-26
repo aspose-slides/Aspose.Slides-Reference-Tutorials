@@ -122,16 +122,20 @@ Bu çözümü projelerinize uygulamayı hemen bugün deneyebilirsiniz!
 
 ## SSS Bölümü
 
-1. **PowerPoint'i salt okunur olarak ayarlamanın amacı nedir?**
-   - Belgenin düzenlenmemesi gerektiğini, yetkisiz değişikliklere karşı bir koruma katmanı sağlanmasını önerir.
-2. **Genişletilmiş kullanım için Aspose.Slides lisansını nasıl satın alabilirim?**
-   - Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) lisanslama seçenekleri için.
-3. **Bu özellik büyük sunumlarda da işe yarar mı?**
-   - Evet, ancak eğitimde tartışıldığı gibi performansı optimize etmeyi düşünün.
-4. **Salt okunur durumunu kesinlikle zorunlu kılmanın bir yolu var mı?**
-   - Aspose.Slides'ın koruma yöneticisi özelliklerini kullanarak sıkı koruma ayarları yapabilirsiniz.
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Belgeleri şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
+**PowerPoint'i salt okunur olarak ayarlamanın amacı nedir?**  
+Belgenin düzenlenmemesi gerektiğini, yetkisiz değişikliklere karşı bir koruma katmanı sağlanmasını önerir.
+
+**Genişletilmiş kullanım için Aspose.Slides lisansını nasıl satın alabilirim?**  
+Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) lisanslama seçenekleri için.
+
+**Bu özellik büyük sunumlarda da işe yarar mı?**  
+Evet, ancak eğitimde tartışıldığı gibi performansı optimize etmeyi düşünün.
+
+**Salt okunur durumunu kesinlikle zorunlu kılmanın bir yolu var mı?**  
+Aspose.Slides'ın koruma yöneticisi özelliklerini kullanarak sıkı koruma ayarları yapabilirsiniz.
+
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Belgeleri şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları Python Belgeleri](https://reference.aspose.com/slides/python-net/)

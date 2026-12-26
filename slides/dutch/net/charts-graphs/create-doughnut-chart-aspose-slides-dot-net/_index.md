@@ -141,20 +141,20 @@ Klaar om het uit te proberen? Ga naar de bronnen hieronder en begin met experime
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
-   Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken, wijzigen en converteren.
+**Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
+Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken, wijzigen en converteren.
 
-2. **Hoe kan ik de kleur van de donutsegmenten veranderen?**  
-   Gebruik `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` om de vuleigenschappen aan te passen.
+**Hoe kan ik de kleur van de donutsegmenten veranderen?**  
+Gebruik `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` om de vuleigenschappen aan te passen.
 
-3. **Kan ik meerdere grafieken in één presentatie maken?**  
-   Ja, u kunt zoveel grafieken toevoegen als nodig is door de stappen voor het maken van de grafiek op verschillende dia's of posities te herhalen.
+**Kan ik meerdere grafieken in één presentatie maken?**  
+Ja, u kunt zoveel grafieken toevoegen als nodig is door de stappen voor het maken van de grafiek op verschillende dia's of posities te herhalen.
 
-4. **Hoe kan ik Aspose.Slides voor .NET in licentie geven voor commercieel gebruik?**  
-   Koop een licentie via de officiële Aspose-website om het product commercieel te gebruiken.
+**Hoe kan ik Aspose.Slides voor .NET in licentie geven voor commercieel gebruik?**  
+Koop een licentie via de officiële Aspose-website om het product commercieel te gebruiken.
 
-5. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
-   Controleer de bestandspadmachtigingen en zorg dat uw projectverwijzingen up-to-date zijn.
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Controleer de bestandspadmachtigingen en zorg dat uw projectverwijzingen up-to-date zijn.
 
 ## Bronnen
 

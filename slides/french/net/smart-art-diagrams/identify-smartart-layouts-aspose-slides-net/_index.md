@@ -146,20 +146,20 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à vous plo
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour évaluer les capacités de la bibliothèque.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit pour évaluer les capacités de la bibliothèque.
 
-2. **Comment gérer différentes mises en page SmartArt ?**
-   - Utiliser des contrôles conditionnels sur `smartArt.Layout` pour traiter différents types de mise en page en conséquence.
+**Comment gérer différentes mises en page SmartArt ?**  
+Utiliser des contrôles conditionnels sur `smartArt.Layout` pour traiter différents types de mise en page en conséquence.
 
-3. **Que dois-je faire si ma présentation ne se charge pas ?**
-   - Vérifiez que le chemin de votre fichier est correct et recherchez d’éventuels problèmes d’autorisations d’accès.
+**Que dois-je faire si ma présentation ne se charge pas ?**  
+Vérifiez que le chemin de votre fichier est correct et recherchez d’éventuels problèmes d’autorisations d’accès.
 
-4. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Il prend en charge une large gamme de formats PowerPoint, mais vérifiez toujours la compatibilité avec la dernière version.
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Il prend en charge une large gamme de formats PowerPoint, mais vérifiez toujours la compatibilité avec la dernière version.
 
-5. **Comment optimiser les performances lors du traitement de fichiers volumineux ?**
-   - Concentrez-vous sur les diapositives et les formes nécessaires, gérez soigneusement les ressources et envisagez les opérations asynchrones.
+**Comment optimiser les performances lors du traitement de fichiers volumineux ?**  
+Concentrez-vous sur les diapositives et les formes nécessaires, gérez soigneusement les ressources et envisagez les opérations asynchrones.
 
 ## Ressources
 

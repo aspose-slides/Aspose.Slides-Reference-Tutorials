@@ -124,20 +124,20 @@ Os próximos passos incluem explorar mais recursos do Aspose.Slides e integrá-l
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca para gerenciar apresentações do PowerPoint programaticamente usando .NET.
+**O que é Aspose.Slides?**  
+Uma biblioteca para gerenciar apresentações do PowerPoint programaticamente usando .NET.
 
-2. **Como instalo o Aspose.Slides?**
-   - Use os comandos de instalação fornecidos no gerenciador de pacotes do seu ambiente de desenvolvimento.
+**Como instalo o Aspose.Slides?**  
+Use os comandos de instalação fornecidos no gerenciador de pacotes do seu ambiente de desenvolvimento.
 
-3. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, uma versão de teste está disponível para testar as principais funcionalidades.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, uma versão de teste está disponível para testar as principais funcionalidades.
 
-4. **Este método afeta outros recursos de apresentação?**
-   - Não, isso só afeta a geração de miniaturas durante os salvamentos.
+**Este método afeta outros recursos de apresentação?**  
+Não, isso só afeta a geração de miniaturas durante os salvamentos.
 
-5. **E se minhas apresentações tiverem miniaturas personalizadas?**
-   - Esta configuração preserva as miniaturas existentes, não as substituindo.
+**E se minhas apresentações tiverem miniaturas personalizadas?**  
+Esta configuração preserva as miniaturas existentes, não as substituindo.
 
 ## Recursos
 

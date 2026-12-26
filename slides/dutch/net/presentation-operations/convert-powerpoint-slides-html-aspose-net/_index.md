@@ -180,16 +180,20 @@ Probeer deze oplossing eens uit in uw volgende project en zie het verschil!
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote PowerPoint-bestanden?**
-   - Overweeg om de inhoud van de dia's te optimaliseren vóór de conversie of om batchverwerkingstechnieken te gebruiken.
-2. **Kan ik dia's met multimedia-elementen converteren?**
-   - Ja, Aspose.Slides ondersteunt multimedia. Zorg ervoor dat uw HTML-uitvoer deze correct kan weergeven.
-3. **Wat is de beste manier om licenties voor Aspose.Slides te beheren?**
-   - Gebruik tijdelijke licenties tijdens de ontwikkeling en koop een volledige licentie voor productieomgevingen.
-4. **Hoe los ik conversiefouten op?**
-   - Controleer foutlogboeken, zorg dat bestandspaden correct zijn en controleer of uw omgeving aan alle vereisten voldoet.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
+**Hoe ga ik om met grote PowerPoint-bestanden?**  
+Overweeg om de inhoud van de dia's te optimaliseren vóór de conversie of om batchverwerkingstechnieken te gebruiken.
+
+**Kan ik dia's met multimedia-elementen converteren?**  
+Ja, Aspose.Slides ondersteunt multimedia. Zorg ervoor dat uw HTML-uitvoer deze correct kan weergeven.
+
+**Wat is de beste manier om licenties voor Aspose.Slides te beheren?**  
+Gebruik tijdelijke licenties tijdens de ontwikkeling en koop een volledige licentie voor productieomgevingen.
+
+**Hoe los ik conversiefouten op?**  
+Controleer foutlogboeken, zorg dat bestandspaden correct zijn en controleer of uw omgeving aan alle vereisten voldoet.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
 
 ## Bronnen
 - Documentatie: [Aspose Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

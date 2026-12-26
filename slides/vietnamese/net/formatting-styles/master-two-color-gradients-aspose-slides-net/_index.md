@@ -131,16 +131,21 @@ Khám phá thêm các tùy chọn tùy chỉnh trong Aspose.Slides, chẳng hạ
 Hãy thử áp dụng các bước này vào dự án tiếp theo của bạn để xem bạn có thể dễ dàng tạo ra hình ảnh thuyết trình chuyên nghiệp như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng các lệnh cài đặt được cung cấp cho .NET CLI hoặc Package Manager.
-2. **Tôi có thể áp dụng các kiểu chuyển màu khác ngoài chuyển màu hai màu không?**
-   - Vâng, khám phá `GradientStyle` cài đặt để tùy chỉnh thêm.
-3. **Tôi phải làm gì nếu hình ảnh được kết xuất của tôi bị méo mó?**
-   - Kiểm tra kích thước kết xuất và đảm bảo duy trì tỷ lệ khung hình chính xác.
-4. **Aspose.Slides có tương thích với .NET Core không?**
-   - Chắc chắn rồi! Nó được thiết kế cho cả .NET Framework và .NET Core.
-5. **Tôi có thể tìm thêm tài nguyên về các tính năng nâng cao ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng các lệnh cài đặt được cung cấp cho .NET CLI hoặc Package Manager.
+
+**Tôi có thể áp dụng các kiểu chuyển màu khác ngoài chuyển màu hai màu không?**  
+Vâng, khám phá `GradientStyle` cài đặt để tùy chỉnh thêm.
+
+**Tôi phải làm gì nếu hình ảnh được kết xuất của tôi bị méo mó?**  
+Kiểm tra kích thước kết xuất và đảm bảo duy trì tỷ lệ khung hình chính xác.
+
+**Aspose.Slides có tương thích với .NET Core không?**  
+Chắc chắn rồi! Nó được thiết kế cho cả .NET Framework và .NET Core.
+
+**Tôi có thể tìm thêm tài nguyên về các tính năng nâng cao ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tham khảo Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -136,16 +136,21 @@ Aspose.Slides for .NET 提供多種實際應用程式：
 **號召性用語：** 在您的專案中實施這些技術，親身體驗其好處！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個使用 C# 以程式設計方式管理 PowerPoint 簡報的強大函式庫。
-2. **如何安裝 Aspose.Slides for .NET？**
-   - 使用前面詳述的套件管理器，如 .NET CLI、套件管理器或 NuGet UI。
-3. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，從試用許可證開始評估其功能。
-4. **我該如何正確處理 Presentation 物件？**
-   - 使用 `using` 語句或明確調用 `Dispose()` 方法 `Presentation` 目的。
-5. **載入簡報時有哪些常見錯誤？**
-   - 常見問題包括檔案路徑不正確和 .pptx 版本不相容。
+
+**什麼是 Aspose.Slides for .NET？**  
+一個使用 C# 以程式設計方式管理 PowerPoint 簡報的強大函式庫。
+
+**如何安裝 Aspose.Slides for .NET？**  
+使用前面詳述的套件管理器，如 .NET CLI、套件管理器或 NuGet UI。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，從試用許可證開始評估其功能。
+
+**我該如何正確處理 Presentation 物件？**  
+使用 `using` 語句或明確調用 `Dispose()` 方法 `Presentation` 目的。
+
+**載入簡報時有哪些常見錯誤？**  
+常見問題包括檔案路徑不正確和 .pptx 版本不相容。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

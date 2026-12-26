@@ -144,16 +144,20 @@ Zacznij działać już dziś, wdrażając te rozwiązania w swoich projektach!
 
 ## Sekcja FAQ
 
-1. **Jaki format obrazu jest najlepszy do zapisywania obrazów wysokiej jakości?**
-   - Format JPEG jest zalecany w przypadku fotografii i złożonych obrazów ze względu na równowagę między jakością i rozmiarem pliku.
-2. **Czy mogę modyfikować wiele obrazów jednocześnie, używając tej metody?**
-   - Tak, możesz przeglądać wszystkie obrazy w prezentacji i stosować podobne zmiany.
-3. **Co zrobić, jeśli mój obraz nie zostanie zapisany prawidłowo?**
-   - Sprawdź, czy ścieżki plików są poprawne i czy format obrazu jest obsługiwany przez Aspose.Slides.
-4. **Czy istnieje ograniczenie liczby obrazów, które mogę przetwarzać jednocześnie?**
-   - Chociaż nie ma ścisłych ograniczeń, przetwarzanie dużej liczby danych naraz może wymagać zastosowania większej liczby strategii zarządzania pamięcią.
-5. **Jak uzyskać tymczasową licencję na pełen zakres funkcji?**
-   - Wejdź na stronę Aspose i postępuj zgodnie z instrukcjami, aby poprosić o tymczasową licencję.
+**Jaki format obrazu jest najlepszy do zapisywania obrazów wysokiej jakości?**  
+Format JPEG jest zalecany w przypadku fotografii i złożonych obrazów ze względu na równowagę między jakością i rozmiarem pliku.
+
+**Czy mogę modyfikować wiele obrazów jednocześnie, używając tej metody?**  
+Tak, możesz przeglądać wszystkie obrazy w prezentacji i stosować podobne zmiany.
+
+**Co zrobić, jeśli mój obraz nie zostanie zapisany prawidłowo?**  
+Sprawdź, czy ścieżki plików są poprawne i czy format obrazu jest obsługiwany przez Aspose.Slides.
+
+**Czy istnieje ograniczenie liczby obrazów, które mogę przetwarzać jednocześnie?**  
+Chociaż nie ma ścisłych ograniczeń, przetwarzanie dużej liczby danych naraz może wymagać zastosowania większej liczby strategii zarządzania pamięcią.
+
+**Jak uzyskać tymczasową licencję na pełen zakres funkcji?**  
+Wejdź na stronę Aspose i postępuj zgodnie z instrukcjami, aby poprosić o tymczasową licencję.
 
 ## Zasoby
 

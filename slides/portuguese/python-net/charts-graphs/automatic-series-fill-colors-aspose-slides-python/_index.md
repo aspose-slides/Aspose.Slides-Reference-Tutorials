@@ -139,16 +139,21 @@ Agora você aprendeu a automatizar as cores de preenchimento de séries em gráf
 Experimente implementar essas técnicas para ver quanto tempo e esforço você pode economizar!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca que fornece ferramentas para manipular apresentações do PowerPoint programaticamente usando Python.
-2. **Como começar a usar o Aspose.Slides?**
-   - Instale a biblioteca via pip, configure seu ambiente e explore a documentação oficial em [Página de referência do Aspose](https://reference.aspose.com/slides/python-net/).
-3. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, um teste gratuito está disponível para testar seus recursos.
-4. **Quais tipos de gráficos são suportados pelo Aspose.Slides?**
-   - Vários tipos de gráficos, incluindo barras, linhas, pizza e muito mais.
-5. **Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Use técnicas eficientes de gerenciamento de memória, como gerenciadores de contexto, para gerenciar recursos de forma eficaz.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca que fornece ferramentas para manipular apresentações do PowerPoint programaticamente usando Python.
+
+**Como começar a usar o Aspose.Slides?**  
+Instale a biblioteca via pip, configure seu ambiente e explore a documentação oficial em [Página de referência do Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, um teste gratuito está disponível para testar seus recursos.
+
+**Quais tipos de gráficos são suportados pelo Aspose.Slides?**  
+Vários tipos de gráficos, incluindo barras, linhas, pizza e muito mais.
+
+**Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Use técnicas eficientes de gerenciamento de memória, como gerenciadores de contexto, para gerenciar recursos de forma eficaz.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

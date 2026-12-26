@@ -171,20 +171,20 @@ Gefeliciteerd met het beheersen van de kunst van het toevoegen en opmaken van fo
 
 ## FAQ-sectie (H2)
 
-1. **Hoe verander ik de randkleur van een fotolijst?**
-   - Aanpassen `cf.line_format.fill_format.solid_fill_color.color` naar elke gewenste `drawing.Color`.
+**Hoe verander ik de randkleur van een fotolijst?**  
+Aanpassen `cf.line_format.fill_format.solid_fill_color.color` naar elke gewenste `drawing.Color`.
 
-2. **Kan ik afbeeldingen binnen de frames roteren?**
-   - Ja, gebruik de `cf.rotation` eigenschap om uw voorkeurshoek in te stellen.
+**Kan ik afbeeldingen binnen de frames roteren?**  
+Ja, gebruik de `cf.rotation` eigenschap om uw voorkeurshoek in te stellen.
 
-3. **Is het mogelijk om meerdere fotolijsten aan één dia toe te voegen?**
-   - Zeker! Herhaal stap 4 en 5 voor elke afbeelding die je wilt inlijsten.
+**Is het mogelijk om meerdere fotolijsten aan één dia toe te voegen?**  
+Zeker! Herhaal stap 4 en 5 voor elke afbeelding die je wilt inlijsten.
 
-4. **Wat als mijn afbeelding niet binnen de standaardafmetingen past?**
-   - Wijzig de breedte- en hoogteparameters bij het aanroepen `add_picture_frame`.
+**Wat als mijn afbeelding niet binnen de standaardafmetingen past?**  
+Wijzig de breedte- en hoogteparameters bij het aanroepen `add_picture_frame`.
 
-5. **Hoe los ik fouten op bij de installatie van Aspose.Slides?**
-   - Controleer de compatibiliteit van uw Python-versie, zorg ervoor dat alle afhankelijkheden zijn geïnstalleerd en raadpleeg [Aspose Forums](https://forum.aspose.com/c/slides/11) voor extra ondersteuning.
+**Hoe los ik fouten op bij de installatie van Aspose.Slides?**  
+Controleer de compatibiliteit van uw Python-versie, zorg ervoor dat alle afhankelijkheden zijn geïnstalleerd en raadpleeg [Aspose Forums](https://forum.aspose.com/c/slides/11) voor extra ondersteuning.
 
 ## Bronnen
 - **Documentatie**: Duik dieper in de Aspose.Slides-functies op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).

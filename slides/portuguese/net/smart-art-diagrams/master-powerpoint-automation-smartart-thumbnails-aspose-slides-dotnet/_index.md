@@ -134,20 +134,20 @@ Pronto para levar suas habilidades de automação do PowerPoint para o próximo 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint programaticamente.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint programaticamente.
 
-2. **Posso usar o Aspose.Slides com outras linguagens de programação?**
-   - Sim, ele suporta diversas plataformas, incluindo Java, C++ e mais.
+**Posso usar o Aspose.Slides com outras linguagens de programação?**  
+Sim, ele suporta diversas plataformas, incluindo Java, C++ e mais.
 
-3. **Como lidar com arquivos de apresentação grandes de forma eficiente?**
-   - Use as dicas de desempenho recomendadas para gerenciar o uso de memória e otimizar os tempos de processamento.
+**Como lidar com arquivos de apresentação grandes de forma eficiente?**  
+Use as dicas de desempenho recomendadas para gerenciar o uso de memória e otimizar os tempos de processamento.
 
-4. **Quais são os layouts SmartArt disponíveis no Aspose.Slides?**
-   - Uma variedade de layouts, como BasicCycle, BlockList, etc., podem ser utilizados para diversas necessidades de design.
+**Quais são os layouts SmartArt disponíveis no Aspose.Slides?**  
+Uma variedade de layouts, como BasicCycle, BlockList, etc., podem ser utilizados para diversas necessidades de design.
 
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visite o site oficial [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) e fóruns para obter mais assistência.
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visite o site oficial [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) e fóruns para obter mais assistência.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

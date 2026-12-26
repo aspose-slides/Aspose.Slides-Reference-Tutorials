@@ -118,16 +118,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_gif_out.gif", slides.export.
 下一步包括探索 Aspose.Slides 的更多功能或將此功能與您使用的其他系統整合。嘗試實施您自己的解決方案，看看它如何改變您處理簡報的方式！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 用於以程式設計方式處理 PowerPoint 簡報的程式庫。
-2. **我可以自訂 GIF 的幀速率嗎？**
-   - 是的，透過設定 `gif_options。transition_fps`.
-3. **如何有效率地處理大型簡報？**
-   - 優化設定並確保您的系統有足夠的資源。
-4. **此轉換功能有哪些用例？**
-   - 行銷內容創作、培訓材料、產品展示。
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
+
+**什麼是 Aspose.Slides for Python？**  
+用於以程式設計方式處理 PowerPoint 簡報的程式庫。
+
+**我可以自訂 GIF 的幀速率嗎？**  
+是的，透過設定 `gif_options。transition_fps`.
+
+**如何有效率地處理大型簡報？**  
+優化設定並確保您的系統有足夠的資源。
+
+**此轉換功能有哪些用例？**  
+行銷內容創作、培訓材料、產品展示。
+
+**在哪裡可以找到有關 Aspose.Slides 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - **文件:** [Aspose.Slides for Python文檔](https://reference.aspose.com/slides/python-net/)

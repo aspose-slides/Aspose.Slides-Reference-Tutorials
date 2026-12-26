@@ -114,16 +114,20 @@ Som nästa steg, utforska fler funktioner i Aspose.Slides eller integrera det i 
 
 ## FAQ-sektion
 
-1. **Kan jag ta bort anteckningar från flera bilder samtidigt?**
-   - Ja, gå igenom alla bilder och tillämpa `remove_notes_slide` till var och en.
-2. **Hur hanterar jag stora PowerPoint-filer effektivt?**
-   - Optimera minnesanvändningen och dela upp uppgifter i mindre bitar.
-3. **Finns det ett sätt att automatisera borttagning av anteckningar från flera presentationer?**
-   - Automatisera med Python-skript som bearbetar filkataloger i batchläge.
-4. **Vilka är några bästa metoder för att hantera Aspose.Slides-licenser?**
-   - Förnya eller uppdatera din licens regelbundet om du använder betalversionen.
-5. **Kan jag återställa ändringar efter att jag tagit bort anteckningar?**
-   - Spara originalkopiorna innan du ändrar dem, eftersom ändringarna är permanenta när de har sparats.
+**Kan jag ta bort anteckningar från flera bilder samtidigt?**  
+Ja, gå igenom alla bilder och tillämpa `remove_notes_slide` till var och en.
+
+**Hur hanterar jag stora PowerPoint-filer effektivt?**  
+Optimera minnesanvändningen och dela upp uppgifter i mindre bitar.
+
+**Finns det ett sätt att automatisera borttagning av anteckningar från flera presentationer?**  
+Automatisera med Python-skript som bearbetar filkataloger i batchläge.
+
+**Vilka är några bästa metoder för att hantera Aspose.Slides-licenser?**  
+Förnya eller uppdatera din licens regelbundet om du använder betalversionen.
+
+**Kan jag återställa ändringar efter att jag tagit bort anteckningar?**  
+Spara originalkopiorna innan du ändrar dem, eftersom ändringarna är permanenta när de har sparats.
 
 ## Resurser
 

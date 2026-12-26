@@ -130,20 +130,20 @@ Je hebt geleerd hoe je PowerPoint-notities naar TIFF converteert met Aspose.Slid
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere presentaties tegelijk converteren?**
-   - Ja, u kunt over bestanden in een directory itereren om ze batchgewijs te verwerken.
+**Kan ik meerdere presentaties tegelijk converteren?**  
+Ja, u kunt over bestanden in een directory itereren om ze batchgewijs te verwerken.
 
-2. **Welke bestandsformaten ondersteunt Aspose.Slides?**
-   - Het ondersteunt PPTX, PDF, XPS en meer. Bekijk de [documentatie](https://reference.aspose.com/slides/net/) voor meer informatie.
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Het ondersteunt PPTX, PDF, XPS en meer. Bekijk de [documentatie](https://reference.aspose.com/slides/net/) voor meer informatie.
 
-3. **Hoe los ik problemen met rendering op?**
-   - Zorg ervoor dat u de nieuwste versie van de bibliotheek gebruikt en controleer de bestandspaden.
+**Hoe los ik problemen met rendering op?**  
+Zorg ervoor dat u de nieuwste versie van de bibliotheek gebruikt en controleer de bestandspaden.
 
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor de volledige functionaliteit is een licentie vereist. Deze kunt u verkrijgen via [Aspose Aankoop](https://purchase.aspose.com/buy).
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor de volledige functionaliteit is een licentie vereist. Deze kunt u verkrijgen via [Aspose Aankoop](https://purchase.aspose.com/buy).
 
-5. **Kan ik deze functie integreren in een bestaande .NET-toepassing?**
-   - Absoluut! Aspose.Slides integreert naadloos met .NET-toepassingen.
+**Kan ik deze functie integreren in een bestaande .NET-toepassing?**  
+Absoluut! Aspose.Slides integreert naadloos met .NET-toepassingen.
 
 ## Bronnen
 

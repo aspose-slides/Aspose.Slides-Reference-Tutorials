@@ -137,20 +137,20 @@ Sie haben erfolgreich gelernt, wie Sie PowerPoint-Formen mit Aspose.Slides in Py
 
 ## FAQ-Bereich
 
-1. **Was ist SVG?**
-   - SVG steht für Scalable Vector Graphics, ein webfreundliches Format, das die Skalierung von Bildern ohne Qualitätsverlust ermöglicht.
+**Was ist SVG?**  
+SVG steht für Scalable Vector Graphics, ein webfreundliches Format, das die Skalierung von Bildern ohne Qualitätsverlust ermöglicht.
 
-2. **Kann ich mehrere Formen gleichzeitig exportieren?**
-   - Während sich dieses Tutorial auf den Export einer einzelnen Form konzentriert, können Sie alle Formen durchlaufen und den Vorgang wiederholen.
+**Kann ich mehrere Formen gleichzeitig exportieren?**  
+Während sich dieses Tutorial auf den Export einer einzelnen Form konzentriert, können Sie alle Formen durchlaufen und den Vorgang wiederholen.
 
-3. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Zur Evaluierung steht eine Testversion mit der Option zum Erwerb einer Lizenz für erweiterte Funktionen zur Verfügung.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Zur Evaluierung steht eine Testversion mit der Option zum Erwerb einer Lizenz für erweiterte Funktionen zur Verfügung.
 
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Erwägen Sie die Stapelverarbeitung von Folien oder die Verwendung effizienter Speicherverwaltungsverfahren in Ihrem Code.
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie die Stapelverarbeitung von Folien oder die Verwendung effizienter Speicherverwaltungsverfahren in Ihrem Code.
 
-5. **Kann ich Aspose.Slides unter Linux verwenden?**
-   - Ja, Aspose.Slides ist mit Python-Umgebungen kompatibel, die unter Linux laufen.
+**Kann ich Aspose.Slides unter Linux verwenden?**  
+Ja, Aspose.Slides ist mit Python-Umgebungen kompatibel, die unter Linux laufen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

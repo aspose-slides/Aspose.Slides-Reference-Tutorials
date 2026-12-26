@@ -132,20 +132,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for Java 25.4와 호환되는 JDK 버전은 무엇입니까?**
-   - JDK 16 이상을 권장합니다.
+**Aspose.Slides for Java 25.4와 호환되는 JDK 버전은 무엇입니까?**  
+JDK 16 이상을 권장합니다.
 
-2. **Aspose.Slides에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+**Aspose.Slides에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
-3. **직사각형 이외의 모양에 대한 3D 회전이 지원됩니까?**
-   - 네, Aspose.Slides에서 사용할 수 있는 다른 자동 모양에도 비슷한 방법이 적용됩니다.
+**직사각형 이외의 모양에 대한 3D 회전이 지원됩니까?**  
+네, Aspose.Slides에서 사용할 수 있는 다른 자동 모양에도 비슷한 방법이 적용됩니다.
 
-4. **조명 효과를 더욱 세부적으로 사용자 지정할 수 있나요?**
-   - 라이브러리는 다양한 조명 장비 사전 설정과 사용자 정의 옵션을 제공합니다.
+**조명 효과를 더욱 세부적으로 사용자 지정할 수 있나요?**  
+라이브러리는 다양한 조명 장비 사전 설정과 사용자 정의 옵션을 제공합니다.
 
-5. **3D 효과가 적용된 프레젠테이션이 저장되지 않으면 어떻게 해야 하나요?**
-   - 모든 리소스가 올바르게 초기화되었는지 확인하고 파일 경로 권한을 확인하세요.
+**3D 효과가 적용된 프레젠테이션이 저장되지 않으면 어떻게 해야 하나요?**  
+모든 리소스가 올바르게 초기화되었는지 확인하고 파일 경로 권한을 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)

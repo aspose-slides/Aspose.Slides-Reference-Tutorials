@@ -190,20 +190,20 @@ Anda kini telah menguasai cara memuat, melintasi, memodifikasi, dan menyimpan pr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani pengecualian saat memuat presentasi?**
-   - Gunakan blok try-catch untuk mengelola pengecualian terkait IO dan memastikan pesan kesalahan yang tepat untuk pemecahan masalah.
+**Bagaimana cara menangani pengecualian saat memuat presentasi?**  
+Gunakan blok try-catch untuk mengelola pengecualian terkait IO dan memastikan pesan kesalahan yang tepat untuk pemecahan masalah.
 
-2. **Bisakah Aspose.Slides mengedit format file lain selain PowerPoint?**
-   - Ya, ia mendukung berbagai format seperti PDF, TIFF, dan HTML antara lain.
+**Bisakah Aspose.Slides mengedit format file lain selain PowerPoint?**  
+Ya, ia mendukung berbagai format seperti PDF, TIFF, dan HTML antara lain.
 
-3. **Apa saja pilihan lisensi untuk Aspose.Slides?**
-   - Anda dapat memulai dengan lisensi uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi.
+**Apa saja pilihan lisensi untuk Aspose.Slides?**  
+Anda dapat memulai dengan lisensi uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi.
 
-4. **Bagaimana cara memastikan aplikasi saya berjalan efisien dengan presentasi besar?**
-   - Gunakan konstruksi perulangan yang efisien dan buang objek segera untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara memastikan aplikasi saya berjalan efisien dengan presentasi besar?**  
+Gunakan konstruksi perulangan yang efisien dan buang objek segera untuk mengelola penggunaan memori secara efektif.
 
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Slides dalam aplikasi Java berbasis cloud?**
-   - Ya, dengan menyiapkan perpustakaan dalam kode sisi server, Anda dapat memanfaatkan fiturnya di lingkungan cloud.
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides dalam aplikasi Java berbasis cloud?**  
+Ya, dengan menyiapkan perpustakaan dalam kode sisi server, Anda dapat memanfaatkan fiturnya di lingkungan cloud.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

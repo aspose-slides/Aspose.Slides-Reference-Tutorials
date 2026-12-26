@@ -158,16 +158,21 @@ Opanowałeś już podstawy korzystania z Aspose.Slides for Java do tworzenia, ma
 Gotowy, aby przenieść zarządzanie prezentacjami na wyższy poziom? Eksperymentuj z większą liczbą funkcji lub zintegruj Aspose.Slides ze swoimi projektami już dziś!
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże obrazy w Aspose.Slides?**
-   - Aby zwiększyć wydajność i zmniejszyć zużycie pamięci, rozważ zmianę rozmiaru obrazów przed dodaniem ich do slajdów.
-2. **Czy Aspose.Slides można używać do przetwarzania wsadowego prezentacji?**
-   - Tak, można zautomatyzować tworzenie lub modyfikowanie wielu prezentacji za pomocą pętli i operacji wejścia/wyjścia na plikach w języku Java.
-3. **Co zrobić, jeśli prezentacja ulegnie awarii podczas ładowania dużej liczby slajdów?**
-   - Upewnij się, że w systemie jest przydzielona wystarczająca ilość pamięci do obsługi dużych plików i w razie potrzeby zoptymalizuj zawartość slajdów.
-4. **Czy można zintegrować Aspose.Slides z innymi bibliotekami lub interfejsami API?**
-   - Tak, możesz używać Aspose.Slides razem z innymi bibliotekami Java w celu uzyskania rozszerzonej funkcjonalności.
-5. **Jak rozwiązywać problemy występujące podczas zapisywania prezentacji?**
-   - Sprawdź uprawnienia pliku i upewnij się, że katalog wyjściowy jest poprawnie określony w kodzie.
+
+**Jak wydajnie obsługiwać duże obrazy w Aspose.Slides?**  
+Aby zwiększyć wydajność i zmniejszyć zużycie pamięci, rozważ zmianę rozmiaru obrazów przed dodaniem ich do slajdów.
+
+**Czy Aspose.Slides można używać do przetwarzania wsadowego prezentacji?**  
+Tak, można zautomatyzować tworzenie lub modyfikowanie wielu prezentacji za pomocą pętli i operacji wejścia/wyjścia na plikach w języku Java.
+
+**Co zrobić, jeśli prezentacja ulegnie awarii podczas ładowania dużej liczby slajdów?**  
+Upewnij się, że w systemie jest przydzielona wystarczająca ilość pamięci do obsługi dużych plików i w razie potrzeby zoptymalizuj zawartość slajdów.
+
+**Czy można zintegrować Aspose.Slides z innymi bibliotekami lub interfejsami API?**  
+Tak, możesz używać Aspose.Slides razem z innymi bibliotekami Java w celu uzyskania rozszerzonej funkcjonalności.
+
+**Jak rozwiązywać problemy występujące podczas zapisywania prezentacji?**  
+Sprawdź uprawnienia pliku i upewnij się, że katalog wyjściowy jest poprawnie określony w kodzie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

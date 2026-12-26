@@ -134,16 +134,21 @@ W tym samouczku zbadaliśmy, jak uzyskać dostęp do wbudowanych właściwości 
 - Poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej udoskonalić swoje prezentacje programowo.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Biblioteka umożliwiająca programistom zarządzanie plikami PowerPoint w aplikacjach .NET, w tym tworzenie, edycję i konwertowanie prezentacji.
-2. **Jak rozpocząć korzystanie z Aspose.Slides dla platformy .NET?**
-   - Zainstaluj bibliotekę za pomocą Menedżera pakietów NuGet lub korzystając z poleceń .NET CLI podanych powyżej.
-3. **Czy mogę uzyskać dostęp do niestandardowych właściwości w plikach PPTX?**
-   - Tak, Aspose.Slides umożliwia dostęp zarówno do wbudowanych, jak i niestandardowych właściwości dokumentu.
-4. **Jakie są typowe przypadki użycia dostępu do właściwości prezentacji?**
-   - Można go używać do śledzenia wersji dokumentów, analizy metadanych lub integracji z innymi systemami przedsiębiorstwa.
-5. **Czy istnieją jakieś ograniczenia bezpłatnej wersji próbnej Aspose.Slides?**
-   - Bezpłatna wersja próbna umożliwia testowanie funkcji, ale mogą obowiązywać ograniczenia użytkowania, takie jak znaki wodne na plikach wyjściowych.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programistom zarządzanie plikami PowerPoint w aplikacjach .NET, w tym tworzenie, edycję i konwertowanie prezentacji.
+
+**Jak rozpocząć korzystanie z Aspose.Slides dla platformy .NET?**  
+Zainstaluj bibliotekę za pomocą Menedżera pakietów NuGet lub korzystając z poleceń .NET CLI podanych powyżej.
+
+**Czy mogę uzyskać dostęp do niestandardowych właściwości w plikach PPTX?**  
+Tak, Aspose.Slides umożliwia dostęp zarówno do wbudowanych, jak i niestandardowych właściwości dokumentu.
+
+**Jakie są typowe przypadki użycia dostępu do właściwości prezentacji?**  
+Można go używać do śledzenia wersji dokumentów, analizy metadanych lub integracji z innymi systemami przedsiębiorstwa.
+
+**Czy istnieją jakieś ograniczenia bezpłatnej wersji próbnej Aspose.Slides?**  
+Bezpłatna wersja próbna umożliwia testowanie funkcji, ale mogą obowiązywać ograniczenia użytkowania, takie jak znaki wodne na plikach wyjściowych.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/)

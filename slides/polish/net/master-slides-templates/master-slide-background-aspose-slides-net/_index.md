@@ -110,17 +110,21 @@ Aby zoptymalizować korzystanie z Aspose.Slides:
 Opanowałeś już ustawianie tła slajdu głównego za pomocą Aspose.Slides dla .NET. Ta umiejętność zwiększa Twoją zdolność do tworzenia spójnych, profesjonalnych prezentacji. Aby uzyskać dalsze informacje, rozważ zanurzenie się w innych funkcjach Aspose.Slides lub zintegrowanie go z innymi systemami w swoich projektach.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie ustawienia tła slajdu głównego?**
-   - Gwarantuje spójność wizualną wszystkich slajdów prezentacji.
-   
-2. **Czy mogę zmienić kolor tła na inny niż leśna zieleń?**
-   - Tak, możesz ustawić dowolną `System.Drawing.Color` wartość.
-3. **Czy potrzebuję Aspose.Slides for .NET, aby korzystać z tej funkcji?**
-   - Chociaż jest to funkcja specyficzna dla Aspose.Slides, podobna funkcjonalność może występować w innych bibliotekach o innej składni.
-4. **Jak obsługiwać wiele slajdów wzorcowych?**
-   - Iteruj po `Masters` kolekcję i w razie potrzeby zastosuj zmiany.
-5. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**
-   - Przed zapisaniem sprawdź, czy ścieżki do plików są poprawne i czy katalogi istnieją.
+
+**Jakie jest główne zastosowanie ustawienia tła slajdu głównego?**  
+Gwarantuje spójność wizualną wszystkich slajdów prezentacji.
+
+**Czy mogę zmienić kolor tła na inny niż leśna zieleń?**  
+Tak, możesz ustawić dowolną `System.Drawing.Color` wartość.
+
+**Czy potrzebuję Aspose.Slides for .NET, aby korzystać z tej funkcji?**  
+Chociaż jest to funkcja specyficzna dla Aspose.Slides, podobna funkcjonalność może występować w innych bibliotekach o innej składni.
+
+**Jak obsługiwać wiele slajdów wzorcowych?**  
+Iteruj po `Masters` kolekcję i w razie potrzeby zastosuj zmiany.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**  
+Przed zapisaniem sprawdź, czy ścieżki do plików są poprawne i czy katalogi istnieją.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

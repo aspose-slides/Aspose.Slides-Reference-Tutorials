@@ -164,16 +164,21 @@ Vous savez maintenant comment ajouter et masquer des formes par programmation av
 Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque qui permet aux développeurs Java de créer, modifier et convertir des présentations PowerPoint.
-2. **Comment ajouter des formes personnalisées à mes diapositives ?**
-   - Utilisez le `addAutoShape` méthode avec différents `ShapeType` énumérations pour ajouter diverses formes.
-3. **Puis-je masquer dynamiquement des formes en fonction de conditions ?**
-   - Oui, en utilisant un texte alternatif et en le vérifiant par rapport à des conditions spécifiques dans votre code.
-4. **Quels sont les problèmes courants lors de l’enregistrement de présentations ?**
-   - Assurez-vous que le répertoire de sortie est correctement spécifié et accessible en écriture.
-5. **Comment puis-je gérer les performances avec de grandes présentations ?**
-   - Optimisez le rendu des formes et gérez efficacement la mémoire pour maintenir des performances fluides.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque qui permet aux développeurs Java de créer, modifier et convertir des présentations PowerPoint.
+
+**Comment ajouter des formes personnalisées à mes diapositives ?**  
+Utilisez le `addAutoShape` méthode avec différents `ShapeType` énumérations pour ajouter diverses formes.
+
+**Puis-je masquer dynamiquement des formes en fonction de conditions ?**  
+Oui, en utilisant un texte alternatif et en le vérifiant par rapport à des conditions spécifiques dans votre code.
+
+**Quels sont les problèmes courants lors de l’enregistrement de présentations ?**  
+Assurez-vous que le répertoire de sortie est correctement spécifié et accessible en écriture.
+
+**Comment puis-je gérer les performances avec de grandes présentations ?**  
+Optimisez le rendu des formes et gérez efficacement la mémoire pour maintenir des performances fluides.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

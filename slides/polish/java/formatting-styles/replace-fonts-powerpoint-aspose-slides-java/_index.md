@@ -144,16 +144,20 @@ Zachęcamy Państwa do wypróbowania tego rozwiązania w swoich projektach!
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę zastąpić wiele czcionek jednocześnie?**
-   - Tak, powtórz `replaceFont` metoda dla każdej pary czcionek źródłowych i docelowych.
-2. **Czy działa ze wszystkimi wersjami plików PowerPoint?**
-   - Aspose.Slides obsługuje szeroki zakres formatów PowerPoint. Jednak zawsze testuj swoje prezentacje po zmianach.
-3. **Co zrobić, jeśli czcionka, którą chcę zastąpić, nie jest zainstalowana na moim komputerze?**
-   - Upewnij się, że czcionki źródłowe i docelowe są dostępne w katalogu czcionek Twojego systemu.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Należy rozważyć przetwarzanie wsadowe i zoptymalizować alokację pamięci, tak jak omówiono powyżej w części poświęconej rozwadzeniom dotyczącym wydajności.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Czy mogę zastąpić wiele czcionek jednocześnie?**  
+Tak, powtórz `replaceFont` metoda dla każdej pary czcionek źródłowych i docelowych.
+
+**Czy działa ze wszystkimi wersjami plików PowerPoint?**  
+Aspose.Slides obsługuje szeroki zakres formatów PowerPoint. Jednak zawsze testuj swoje prezentacje po zmianach.
+
+**Co zrobić, jeśli czcionka, którą chcę zastąpić, nie jest zainstalowana na moim komputerze?**  
+Upewnij się, że czcionki źródłowe i docelowe są dostępne w katalogu czcionek Twojego systemu.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Należy rozważyć przetwarzanie wsadowe i zoptymalizować alokację pamięci, tak jak omówiono powyżej w części poświęconej rozwadzeniom dotyczącym wydajności.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/slides/java/

@@ -158,16 +158,21 @@ Sẵn sàng áp dụng điều này vào thực tế chưa? Hãy thử nghiệm 
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp:
-1. **Tôi phải xử lý phân biệt chữ hoa chữ thường như thế nào khi thay thế văn bản?**
-   - Theo mặc định, Aspose.Slides thực hiện tìm kiếm phân biệt chữ hoa chữ thường, nhưng bạn có thể sửa đổi logic để bỏ qua trường hợp này.
-2. **Tôi có thể thay thế văn bản trên nhiều bài thuyết trình cùng một lúc không?**
-   - Có, hãy lặp lại các tệp trình bày của bạn theo vòng lặp và áp dụng cùng một logic.
-3. **Nếu chỗ giữ chỗ của tôi xuất hiện như một phần của từ khác thì sao?**
-   - Điều chỉnh tiêu chí tìm kiếm hoặc sử dụng biểu thức chính quy để tìm kiếm chính xác hơn.
-4. **Có hỗ trợ thay thế hình ảnh thay vì văn bản không?**
-   - Mặc dù hướng dẫn này tập trung vào văn bản, Aspose.Slides cũng cung cấp API để quản lý và thay thế hình ảnh trong bài thuyết trình.
-5. **Tôi phải xử lý các slide không có chỗ giữ chỗ như thế nào?**
-   - Đảm bảo logic của bạn kiểm tra sự tồn tại của chỗ giữ chỗ trước khi thử thay thế.
+
+**Tôi phải xử lý phân biệt chữ hoa chữ thường như thế nào khi thay thế văn bản?**  
+Theo mặc định, Aspose.Slides thực hiện tìm kiếm phân biệt chữ hoa chữ thường, nhưng bạn có thể sửa đổi logic để bỏ qua trường hợp này.
+
+**Tôi có thể thay thế văn bản trên nhiều bài thuyết trình cùng một lúc không?**  
+Có, hãy lặp lại các tệp trình bày của bạn theo vòng lặp và áp dụng cùng một logic.
+
+**Nếu chỗ giữ chỗ của tôi xuất hiện như một phần của từ khác thì sao?**  
+Điều chỉnh tiêu chí tìm kiếm hoặc sử dụng biểu thức chính quy để tìm kiếm chính xác hơn.
+
+**Có hỗ trợ thay thế hình ảnh thay vì văn bản không?**  
+Mặc dù hướng dẫn này tập trung vào văn bản, Aspose.Slides cũng cung cấp API để quản lý và thay thế hình ảnh trong bài thuyết trình.
+
+**Tôi phải xử lý các slide không có chỗ giữ chỗ như thế nào?**  
+Đảm bảo logic của bạn kiểm tra sự tồn tại của chỗ giữ chỗ trước khi thử thay thế.
 
 ## Tài nguyên
 

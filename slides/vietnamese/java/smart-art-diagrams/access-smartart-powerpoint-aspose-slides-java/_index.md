@@ -155,20 +155,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo các nút SmartArt của tôi được cập nhật chính xác?**
-   Đảm bảo lặp lại từng nút, truy xuất các thuộc tính của nút đó và cập nhật chúng khi cần trong cấu trúc vòng lặp.
+**Làm thế nào để đảm bảo các nút SmartArt của tôi được cập nhật chính xác?**  
+Đảm bảo lặp lại từng nút, truy xuất các thuộc tính của nút đó và cập nhật chúng khi cần trong cấu trúc vòng lặp.
 
-2. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   Có, nó được thiết kế để quản lý các tệp lớn một cách hiệu quả; tuy nhiên, việc tối ưu hóa mã của bạn để tăng hiệu suất là điều cần thiết.
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để quản lý các tệp lớn một cách hiệu quả; tuy nhiên, việc tối ưu hóa mã của bạn để tăng hiệu suất là điều cần thiết.
 
-3. **Phải làm sao nếu hình dạng SmartArt của tôi không được Aspose.Slides nhận dạng?**
-   Đảm bảo bạn đang sử dụng đúng phiên bản Aspose.Slides hỗ trợ các tính năng PowerPoint bạn cần.
+**Phải làm sao nếu hình dạng SmartArt của tôi không được Aspose.Slides nhận dạng?**  
+Đảm bảo bạn đang sử dụng đúng phiên bản Aspose.Slides hỗ trợ các tính năng PowerPoint bạn cần.
 
-4. **Làm thế nào để tùy chỉnh giao diện của hình SmartArt?**
-   Sử dụng các phương pháp được cung cấp bởi `ISmartArt` để sửa đổi kiểu dáng, màu sắc và bố cục theo chương trình.
+**Làm thế nào để tùy chỉnh giao diện của hình SmartArt?**  
+Sử dụng các phương pháp được cung cấp bởi `ISmartArt` để sửa đổi kiểu dáng, màu sắc và bố cục theo chương trình.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để hỗ trợ cộng đồng và chuyên môn.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để hỗ trợ cộng đồng và chuyên môn.
 
 ## Tài nguyên
 

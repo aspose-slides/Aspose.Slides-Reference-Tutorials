@@ -135,20 +135,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wyodrębniać i wyświetlać wa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do tworzenia prezentacji PowerPoint w różnych językach programowania, w tym Pythonie.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do tworzenia prezentacji PowerPoint w różnych językach programowania, w tym Pythonie.
 
-2. **Czy mogę wyodrębnić wartości osi ze wszystkich typów wykresów?**
-   - Tak, większość typów wykresów obsługiwanych przez Aspose.Slides pozwala na wyodrębnianie wartości.
+**Czy mogę wyodrębnić wartości osi ze wszystkich typów wykresów?**  
+Tak, większość typów wykresów obsługiwanych przez Aspose.Slides pozwala na wyodrębnianie wartości.
 
-3. **Czy potrzebuję licencji, aby używać Aspose.Slides w środowisku produkcyjnym?**
-   - Choć możesz zacząć od bezpłatnego okresu próbnego, do długoterminowego i komercyjnego użytkowania wymagana jest zakupiona lub tymczasowa licencja.
+**Czy potrzebuję licencji, aby używać Aspose.Slides w środowisku produkcyjnym?**  
+Choć możesz zacząć od bezpłatnego okresu próbnego, do długoterminowego i komercyjnego użytkowania wymagana jest zakupiona lub tymczasowa licencja.
 
-4. **Jak zaktualizować Aspose.Slides?**
-   - Użyj pip: `pip install --upgrade aspose.slides`.
+**Jak zaktualizować Aspose.Slides?**  
+Użyj pip: `pip install --upgrade aspose.slides`.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Sprawdź oficjalne [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Sprawdź oficjalne [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Slides dla dokumentacji Python.NET](https://reference.aspose.com/slides/python-net/)

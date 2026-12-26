@@ -148,16 +148,20 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini pada proyek Anda 
 
 ## Bagian FAQ
 
-1. **Bisakah saya juga mengakses properti khusus?**
-   - Ya, `IDocumentProperties` juga mendukung pengambilan dan pengaturan properti khusus.
-2. **Bagaimana jika berkas presentasi saya dienkripsi?**
-   - Anda perlu memberikan kata sandi saat memuat presentasi menggunakan `Presentation.load(...)` dengan kelebihan beban yang menerima kata sandi.
-3. **Apakah ada dukungan untuk format Microsoft Office lainnya?**
-   - Aspose.Slides mendukung berbagai format termasuk PPT, PPTX, dan ODP.
-4. **Bagaimana cara menangani pengecualian dalam operasi Aspose.Slides?**
-   - Gunakan blok try-catch untuk mengelola potensi `IOException` atau pengecualian Aspose khusus.
-5. **Dapatkah saya menggunakan Aspose.Slides pada platform cloud?**
-   - Ya, pertimbangkan untuk menggunakan [API Awan Aspose](https://products.aspose.cloud/slides/family/) untuk aplikasi berbasis cloud.
+**Bisakah saya juga mengakses properti khusus?**  
+Ya, `IDocumentProperties` juga mendukung pengambilan dan pengaturan properti khusus.
+
+**Bagaimana jika berkas presentasi saya dienkripsi?**  
+Anda perlu memberikan kata sandi saat memuat presentasi menggunakan `Presentation.load(...)` dengan kelebihan beban yang menerima kata sandi.
+
+**Apakah ada dukungan untuk format Microsoft Office lainnya?**  
+Aspose.Slides mendukung berbagai format termasuk PPT, PPTX, dan ODP.
+
+**Bagaimana cara menangani pengecualian dalam operasi Aspose.Slides?**  
+Gunakan blok try-catch untuk mengelola potensi `IOException` atau pengecualian Aspose khusus.
+
+**Dapatkah saya menggunakan Aspose.Slides pada platform cloud?**  
+Ya, pertimbangkan untuk menggunakan [API Awan Aspose](https://products.aspose.cloud/slides/family/) untuk aplikasi berbasis cloud.
 
 ## Sumber daya
 

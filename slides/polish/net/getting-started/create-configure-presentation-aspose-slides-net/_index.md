@@ -146,16 +146,21 @@ Aspose.Slides dla .NET oferuje wiele praktycznych zastosowań:
 Teraz powinieneś mieć solidne zrozumienie, jak tworzyć i konfigurować slajdy prezentacji za pomocą Aspose.Slides .NET. Dowiedziałeś się, jak dodawać niestandardowe tła, organizować sekcje i wdrażać zaawansowane funkcje, takie jak SummaryZoomFrames. Aby kontynuować eksplorację możliwości Aspose.Slides, rozważ zanurzenie się w bardziej złożonych funkcjonalnościach, takich jak animacje lub integrowanie prezentacji z innymi systemami.
 
 ## Sekcja FAQ
-1. **Jak dynamicznie zmienić kolor tła?**
-   - Możesz ustawić kolory za pomocą predefiniowanych `Color` obiektów w języku C# lub używać wartości RGB dla niestandardowych kolorów.
-2. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, jest zoptymalizowany pod kątem wydajności, ale w przypadku bardzo dużych prezentacji należy pamiętać o wykorzystaniu zasobów.
-3. **Jakie są alternatywy dla SummaryZoomFrames?**
-   - Alternatywną metodą przedstawienia podsumowania jest użycie miniatur lub slajdów poglądowych.
-4. **Czy istnieje możliwość eksportowania prezentacji w formatach innych niż PPTX?**
-   - Tak, Aspose.Slides obsługuje wiele formatów eksportu, w tym pliki PDF i pliki graficzne.
-5. **Jak rozwiązywać problemy z Aspose.Slides?**
-   - Sprawdź [Forum Aspose](https://forum.aspose.com/c/slides/11) aby znaleźć rozwiązania lub zadać tam swoje pytania.
+
+**Jak dynamicznie zmienić kolor tła?**  
+Możesz ustawić kolory za pomocą predefiniowanych `Color` obiektów w języku C# lub używać wartości RGB dla niestandardowych kolorów.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, jest zoptymalizowany pod kątem wydajności, ale w przypadku bardzo dużych prezentacji należy pamiętać o wykorzystaniu zasobów.
+
+**Jakie są alternatywy dla SummaryZoomFrames?**  
+Alternatywną metodą przedstawienia podsumowania jest użycie miniatur lub slajdów poglądowych.
+
+**Czy istnieje możliwość eksportowania prezentacji w formatach innych niż PPTX?**  
+Tak, Aspose.Slides obsługuje wiele formatów eksportu, w tym pliki PDF i pliki graficzne.
+
+**Jak rozwiązywać problemy z Aspose.Slides?**  
+Sprawdź [Forum Aspose](https://forum.aspose.com/c/slides/11) aby znaleźć rozwiązania lub zadać tam swoje pytania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

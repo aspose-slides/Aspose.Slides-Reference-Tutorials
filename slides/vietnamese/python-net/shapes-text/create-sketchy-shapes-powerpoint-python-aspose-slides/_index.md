@@ -131,16 +131,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo các h�
 Tiếp theo, hãy cân nhắc khám phá các chức năng khác như hoạt ảnh hoặc các yếu tố tương tác để làm cho slide của bạn hấp dẫn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích chính của việc sử dụng hình dạng phác thảo trong bài thuyết trình là gì?**
-   - Để thêm yếu tố trực quan độc đáo và sáng tạo nhằm thu hút sự chú ý.
-2. **Làm thế nào để thay đổi loại hình dạng từ hình chữ nhật sang hình dạng khác?**
-   - Sử dụng `ShapeType` liệt kê để chỉ định các hình dạng khác nhau như `ELLIPSE`, `STAR`, vân vân.
-3. **Tôi có thể áp dụng hiệu ứng phác thảo vào hộp văn bản không?**
-   - Có, bạn có thể áp dụng những phương pháp tương tự cho bất kỳ hình dạng hoặc vật thể nào trong slide của mình.
-4. **Có thể điều chỉnh cường độ của hiệu ứng vẽ nguệch ngoạc không?**
-   - Mặc dù không thể kiểm soát trực tiếp cường độ, nhưng việc thử nghiệm độ dày và màu sắc của đường kẻ có thể mang lại kết quả mong muốn.
-5. **Làm thế nào để giải quyết lỗi nhập cho Aspose.Slides?**
-   - Đảm bảo rằng bạn đã cài đặt đúng thư viện thông qua pip và không có lỗi đánh máy nào trong mã của bạn.
+
+**Mục đích chính của việc sử dụng hình dạng phác thảo trong bài thuyết trình là gì?**  
+Để thêm yếu tố trực quan độc đáo và sáng tạo nhằm thu hút sự chú ý.
+
+**Làm thế nào để thay đổi loại hình dạng từ hình chữ nhật sang hình dạng khác?**  
+Sử dụng `ShapeType` liệt kê để chỉ định các hình dạng khác nhau như `ELLIPSE`, `STAR`, vân vân.
+
+**Tôi có thể áp dụng hiệu ứng phác thảo vào hộp văn bản không?**  
+Có, bạn có thể áp dụng những phương pháp tương tự cho bất kỳ hình dạng hoặc vật thể nào trong slide của mình.
+
+**Có thể điều chỉnh cường độ của hiệu ứng vẽ nguệch ngoạc không?**  
+Mặc dù không thể kiểm soát trực tiếp cường độ, nhưng việc thử nghiệm độ dày và màu sắc của đường kẻ có thể mang lại kết quả mong muốn.
+
+**Làm thế nào để giải quyết lỗi nhập cho Aspose.Slides?**  
+Đảm bảo rằng bạn đã cài đặt đúng thư viện thông qua pip và không có lỗi đánh máy nào trong mã của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

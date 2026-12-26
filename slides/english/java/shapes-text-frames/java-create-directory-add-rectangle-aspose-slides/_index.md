@@ -177,16 +177,20 @@ Ready to try it out? Dive into the documentation at [Aspose Documentation](https
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - It's a powerful library that enables developers to create, modify, and convert presentations in Java.
-2. **How do I handle errors when creating directories?**
-   - Check the return value of `mkdirs()` and implement error handling logic as needed.
-3. **Can I add other shapes besides rectangles?**
-   - Yes, Aspose.Slides supports various shape types such as circles, lines, and more.
-4. **Is a license required to use Aspose.Slides for Java?**
-   - While you can start with a free trial, a license is needed for production use without limitations.
-5. **Where can I find more resources on using Aspose.Slides?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) and explore their support forums for additional help.
+**What is Aspose.Slides for Java?**  
+It's a powerful library that enables developers to create, modify, and convert presentations in Java.
+
+**How do I handle errors when creating directories?**  
+Check the return value of `mkdirs()` and implement error handling logic as needed.
+
+**Can I add other shapes besides rectangles?**  
+Yes, Aspose.Slides supports various shape types such as circles, lines, and more.
+
+**Is a license required to use Aspose.Slides for Java?**  
+While you can start with a free trial, a license is needed for production use without limitations.
+
+**Where can I find more resources on using Aspose.Slides?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) and explore their support forums for additional help.
 
 ## Resources
 

@@ -141,16 +141,22 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 차트�
 ### 행동 촉구
 파워포인트 프레젠테이션을 한 단계 업그레이드할 준비가 되셨나요? 다음 프로젝트에 이 기법들을 적용해 보고 애니메이션이 차트를 어떻게 변화시키는지 확인해 보세요!
 ## FAQ 섹션
-1. **Aspose.Slides for .NET을 시작하려면 어떻게 해야 하나요?**
-   - 위에 자세히 설명한 대로 NuGet을 사용하여 설치하고 해당 웹사이트에서 라이선스를 받으세요.
-2. **Aspose.Slides를 사용하여 PowerPoint에서 모든 유형의 차트에 애니메이션을 적용할 수 있나요?**
-   - 네, Aspose.Slides는 다양한 유형의 애니메이션 차트를 지원합니다.
-3. **프레젠테이션의 한 슬라이드에 여러 개의 차트가 있는 경우는 어떻게 되나요?**
-   - 반복하여 액세스하세요 `shapes` 수집하여 유형을 확인합니다.
-4. **애니메이션을 더욱 세부적으로 사용자 정의하려면 어떻게 해야 하나요?**
-   - Aspose.Slides 문서를 탐색하여 추가 효과와 사용자 정의 옵션을 알아보세요.
-5. **Aspose.Slides for .NET은 모든 버전의 PowerPoint와 호환됩니까?**
-   - 최신 버전을 지원하지만 다음을 확인하세요. [공식 문서](https://reference.aspose.com/slides/net/) 자세한 내용은 다음을 참조하세요.
+
+**Aspose.Slides for .NET을 시작하려면 어떻게 해야 하나요?**  
+위에 자세히 설명한 대로 NuGet을 사용하여 설치하고 해당 웹사이트에서 라이선스를 받으세요.
+
+**Aspose.Slides를 사용하여 PowerPoint에서 모든 유형의 차트에 애니메이션을 적용할 수 있나요?**  
+네, Aspose.Slides는 다양한 유형의 애니메이션 차트를 지원합니다.
+
+**프레젠테이션의 한 슬라이드에 여러 개의 차트가 있는 경우는 어떻게 되나요?**  
+반복하여 액세스하세요 `shapes` 수집하여 유형을 확인합니다.
+
+**애니메이션을 더욱 세부적으로 사용자 정의하려면 어떻게 해야 하나요?**  
+Aspose.Slides 문서를 탐색하여 추가 효과와 사용자 정의 옵션을 알아보세요.
+
+**Aspose.Slides for .NET은 모든 버전의 PowerPoint와 호환됩니까?**  
+최신 버전을 지원하지만 다음을 확인하세요. [공식 문서](https://reference.aspose.com/slides/net/) 자세한 내용은 다음을 참조하세요.
+
 ## 자원
 - **선적 서류 비치**: 전체 기능을 살펴보세요 [Aspose 문서](https://reference.aspose.com/slides/net/).
 - **Aspose.Slides 다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/net/).

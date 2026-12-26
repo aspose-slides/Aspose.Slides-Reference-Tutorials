@@ -162,20 +162,21 @@ Ebben az oktatóanyagban megtanultad, hogyan automatizálhatod a diagramsorozato
 Ezután érdemes lehet az Aspose.Slides fejlettebb funkcióit is felfedezni, vagy más adatvizualizációs eszközökkel integrálni.
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni a diagram típusát az Aspose.Slides-ban?**
-   - Használjon eltérő értékeket a következőtől: `ChartType` különféle diagramok, például kördiagramok, vonaldiagramok stb. létrehozására
 
-2. **Alkalmazhatom ezt a módszert meglévő prezentációkra?**
-   - Igen, egyszerűen töltsön be egy meglévő prezentációt, és kövesse a hasonló lépéseket a diagramok módosításához.
+**Hogyan tudom megváltoztatni a diagram típusát az Aspose.Slides-ban?**  
+Használjon eltérő értékeket a következőtől: `ChartType` különféle diagramok, például kördiagramok, vonaldiagramok stb. létrehozására
 
-3. **Mi van, ha az adatforrásom dinamikus?**
-   - Alakítsa át a kódot úgy, hogy adatbázisokból vagy más forrásokból is adatokat kérjen le a diagramsorozatok feltöltése előtt.
+**Alkalmazhatom ezt a módszert meglévő prezentációkra?**  
+Igen, egyszerűen töltsön be egy meglévő prezentációt, és kövesse a hasonló lépéseket a diagramok módosításához.
 
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Slides-ban?**
-   - Optimalizálja adathalmaz-kezelését hatékony ciklusokkal, és fontolja meg a nagy prezentációk kisebb darabokra bontását.
+**Mi van, ha az adatforrásom dinamikus?**  
+Alakítsa át a kódot úgy, hogy adatbázisokból vagy más forrásokból is adatokat kérjen le a diagramsorozatok feltöltése előtt.
 
-5. **Milyen gyakori problémák merülnek fel az Aspose.Slides diagramokkal való munka során?**
-   - Győződjön meg a diagramértékek helyes adattípusairól, és ellenőrizze, hogy az adatsorok és kategóriaindexek megfelelnek-e a várt tartományoknak.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Slides-ban?**  
+Optimalizálja adathalmaz-kezelését hatékony ciklusokkal, és fontolja meg a nagy prezentációk kisebb darabokra bontását.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides diagramokkal való munka során?**  
+Győződjön meg a diagramértékek helyes adattípusairól, és ellenőrizze, hogy az adatsorok és kategóriaindexek megfelelnek-e a várt tartományoknak.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

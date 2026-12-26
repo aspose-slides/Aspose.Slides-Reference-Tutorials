@@ -124,16 +124,21 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat videok
 - Fedezze fel az Aspose.Slides további funkcióit, mint például a PDF konvertálás vagy a diák klónozása.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár, amelyet Java alkalmazásokban PowerPoint-bemutatók kezelésére és konvertálására terveztek.
-2. **Hogyan állíthatom be a képkocka/másodperc (FPS) számot videókészítéshez?**
-   - Állítsa be a `FPS` változót a kívánt képkockasebességre az inicializáláskor `PresentationPlayer`.
-3. **Használhatom ezt a funkciót a JDK régebbi verzióival?**
-   - A kompatibilitás érdekében használjon olyan verziót, amely támogatja a JDK 16-os vagy újabb verzióját.
-4. **Milyen előnyei vannak a diák videoképkockákká konvertálásának?**
-   - Fokozza az elköteleződést, és a statikus prezentációkon túl sokoldalú médiaformátumokat tesz lehetővé.
-5. **Hol találok további információt az Aspose.Slides funkcióiról?**
-   - Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár, amelyet Java alkalmazásokban PowerPoint-bemutatók kezelésére és konvertálására terveztek.
+
+**Hogyan állíthatom be a képkocka/másodperc (FPS) számot videókészítéshez?**  
+Állítsa be a `FPS` változót a kívánt képkockasebességre az inicializáláskor `PresentationPlayer`.
+
+**Használhatom ezt a funkciót a JDK régebbi verzióival?**  
+A kompatibilitás érdekében használjon olyan verziót, amely támogatja a JDK 16-os vagy újabb verzióját.
+
+**Milyen előnyei vannak a diák videoképkockákká konvertálásának?**  
+Fokozza az elköteleződést, és a statikus prezentációkon túl sokoldalú médiaformátumokat tesz lehetővé.
+
+**Hol találok további információt az Aspose.Slides funkcióiról?**  
+Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

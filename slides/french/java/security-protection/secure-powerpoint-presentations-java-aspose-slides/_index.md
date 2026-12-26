@@ -199,16 +199,20 @@ Prêt à l'essayer ? Réservez vos présentations dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Comment puis-je modifier le mot de passe de cryptage ultérieurement ?**
-   - Chargez la présentation et appelez `encrypt()` avec un nouveau mot de passe, puis enregistrez-le à nouveau.
-2. **Que faire si mon chemin de répertoire contient des espaces ?**
-   - Utilisez des guillemets doubles autour des chemins dans les chaînes Java pour gérer correctement les espaces.
-3. **Puis-je intégrer ce code dans des applications Java existantes ?**
-   - Oui, assurez-vous d'avoir configuré Aspose.Slides et d'inclure ces fonctionnalités selon vos besoins.
-4. **Comment gérer plusieurs présentations avec des mots de passe différents ?**
-   - Implémentez un fichier de configuration ou une base de données mappant les présentations à leurs mots de passe respectifs.
-5. **Quelles sont les exigences de licence pour une utilisation commerciale ?**
-   - Une licence achetée est requise pour une utilisation commerciale au-delà des limitations de la période d'essai.
+**Comment puis-je modifier le mot de passe de cryptage ultérieurement ?**  
+Chargez la présentation et appelez `encrypt()` avec un nouveau mot de passe, puis enregistrez-le à nouveau.
+
+**Que faire si mon chemin de répertoire contient des espaces ?**  
+Utilisez des guillemets doubles autour des chemins dans les chaînes Java pour gérer correctement les espaces.
+
+**Puis-je intégrer ce code dans des applications Java existantes ?**  
+Oui, assurez-vous d'avoir configuré Aspose.Slides et d'inclure ces fonctionnalités selon vos besoins.
+
+**Comment gérer plusieurs présentations avec des mots de passe différents ?**  
+Implémentez un fichier de configuration ou une base de données mappant les présentations à leurs mots de passe respectifs.
+
+**Quelles sont les exigences de licence pour une utilisation commerciale ?**  
+Une licence achetée est requise pour une utilisation commerciale au-delà des limitations de la période d'essai.
 
 ## Ressources
 

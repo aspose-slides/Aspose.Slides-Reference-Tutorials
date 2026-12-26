@@ -107,16 +107,21 @@ Je hebt nu geleerd hoe je miniaturen met een aangepast formaat kunt maken met As
 Probeer deze oplossing uit in een praktijksituatie of breid de oplossing uit om miniaturen te genereren voor alle dia's in een presentatie.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
-2. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie.
-3. **Hoe ga ik om met fouten tijdens het genereren van miniaturen?**
-   - Zorg ervoor dat uw paden en afmetingen correct zijn ingesteld en controleer op veelvoorkomende problemen, zoals toegangsrechten voor bestanden.
-4. **Is het mogelijk om miniaturen in andere formaten dan JPEG te genereren?**
-   - Aspose.Slides ondersteunt meerdere afbeeldingformaten. Raadpleeg de documentatie voor meer informatie.
-5. **Kan ik automatisch miniaturen voor alle dia's laten maken?**
-   - Absoluut, herhaal het nog een keer `pres.slides` om elke dia te verwerken.
+
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie.
+
+**Hoe ga ik om met fouten tijdens het genereren van miniaturen?**  
+Zorg ervoor dat uw paden en afmetingen correct zijn ingesteld en controleer op veelvoorkomende problemen, zoals toegangsrechten voor bestanden.
+
+**Is het mogelijk om miniaturen in andere formaten dan JPEG te genereren?**  
+Aspose.Slides ondersteunt meerdere afbeeldingformaten. Raadpleeg de documentatie voor meer informatie.
+
+**Kan ik automatisch miniaturen voor alle dia's laten maken?**  
+Absoluut, herhaal het nog een keer `pres.slides` om elke dia te verwerken.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

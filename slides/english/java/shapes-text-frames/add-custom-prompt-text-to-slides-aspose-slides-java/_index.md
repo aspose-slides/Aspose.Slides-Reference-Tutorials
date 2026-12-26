@@ -133,20 +133,20 @@ Ready to streamline your PowerPoint workflow? Try implementing this solution tod
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - A powerful library for managing PowerPoint presentations in Java applications.
+**What is Aspose.Slides for Java?**  
+A powerful library for managing PowerPoint presentations in Java applications.
 
-2. **How do I handle different placeholder types?**
-   - Check the `getPlaceholder().getType()` method and customize text accordingly.
+**How do I handle different placeholder types?**  
+Check the `getPlaceholder().getType()` method and customize text accordingly.
 
-3. **Can I apply this to all slides?**
-   - Yes, loop through each slide using `pres.getSlides()` and apply changes iteratively.
+**Can I apply this to all slides?**  
+Yes, loop through each slide using `pres.getSlides()` and apply changes iteratively.
 
-4. **Is Aspose.Slides free to use?**
-   - It offers a free trial with limited functionality; consider purchasing for full access.
+**Is Aspose.Slides free to use?**  
+It offers a free trial with limited functionality; consider purchasing for full access.
 
-5. **What if my presentation has no placeholders?**
-   - You may need to manually create or adjust placeholders before applying custom text.
+**What if my presentation has no placeholders?**  
+You may need to manually create or adjust placeholders before applying custom text.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

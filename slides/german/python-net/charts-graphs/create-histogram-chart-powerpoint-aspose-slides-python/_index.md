@@ -148,20 +148,20 @@ Möchten Sie Ihre Präsentationsfähigkeiten verbessern? Probieren Sie diese Lö
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` von der Befehlszeile aus.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` von der Befehlszeile aus.
 
-2. **Kann ich Histogrammbehälter manuell anpassen?**
-   - Ja, indem Sie Datenpunkte und Bin-Konfigurationen in Ihrem Skript ändern.
+**Kann ich Histogrammbehälter manuell anpassen?**  
+Ja, indem Sie Datenpunkte und Bin-Konfigurationen in Ihrem Skript ändern.
 
-3. **Ist es möglich, Präsentationen in anderen Formaten als PPTX zu speichern?**
-   - Aspose.Slides unterstützt mehrere Exportformate; konsultieren Sie die [Dokumentation](https://reference.aspose.com/slides/python-net/) für Einzelheiten.
+**Ist es möglich, Präsentationen in anderen Formaten als PPTX zu speichern?**  
+Aspose.Slides unterstützt mehrere Exportformate; konsultieren Sie die [Dokumentation](https://reference.aspose.com/slides/python-net/) für Einzelheiten.
 
-4. **Was passiert, wenn während der Installation Fehler auftreten?**
-   - Überprüfen Sie, ob Ihre Python-Umgebung und Abhängigkeiten korrekt eingerichtet sind. Überprüfen Sie die Netzwerkeinstellungen für Pip-Installationen.
+**Was passiert, wenn während der Installation Fehler auftreten?**  
+Überprüfen Sie, ob Ihre Python-Umgebung und Abhängigkeiten korrekt eingerichtet sind. Überprüfen Sie die Netzwerkeinstellungen für Pip-Installationen.
 
-5. **Wie gehe ich mit großen Datensätzen in Histogrammen um?**
-   - Optimieren Sie die Daten vor dem Plotten, indem Sie unnötige Punkte filtern oder Daten, wo möglich, aggregieren.
+**Wie gehe ich mit großen Datensätzen in Histogrammen um?**  
+Optimieren Sie die Daten vor dem Plotten, indem Sie unnötige Punkte filtern oder Daten, wo möglich, aggregieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

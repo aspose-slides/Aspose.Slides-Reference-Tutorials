@@ -131,16 +131,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u schetsmatige vormen kunt m
 Overweeg vervolgens om andere functionaliteiten, zoals animaties of interactieve elementen, te gebruiken om uw dia's nog aantrekkelijker te maken.
 
 ## FAQ-sectie
-1. **Wat is het belangrijkste doel van het gebruik van schetsmatige vormen in presentaties?**
-   - Om een uniek en creatief visueel element toe te voegen dat de aandacht trekt.
-2. **Hoe verander ik het vormtype van een rechthoek naar een andere vorm?**
-   - Gebruik `ShapeType` opsomming om verschillende vormen te specificeren zoals `ELLIPSE`, `STAR`, enz.
-3. **Kan ik schetseffecten ook op tekstvakken toepassen?**
-   - Ja, vergelijkbare methoden kunnen worden toegepast op elke vorm of elk object in uw dia's.
-4. **Is het mogelijk om de intensiteit van het krabbeleffect aan te passen?**
-   - Hoewel u geen directe controle over de intensiteit hebt, kunt u door te experimenteren met de lijndikte en kleur de gewenste resultaten bereiken.
-5. **Hoe los ik importfouten voor Aspose.Slides op?**
-   - Zorg ervoor dat u de bibliotheek correct hebt geïnstalleerd via pip en dat er geen typefouten in uw code staan.
+
+**Wat is het belangrijkste doel van het gebruik van schetsmatige vormen in presentaties?**  
+Om een uniek en creatief visueel element toe te voegen dat de aandacht trekt.
+
+**Hoe verander ik het vormtype van een rechthoek naar een andere vorm?**  
+Gebruik `ShapeType` opsomming om verschillende vormen te specificeren zoals `ELLIPSE`, `STAR`, enz.
+
+**Kan ik schetseffecten ook op tekstvakken toepassen?**  
+Ja, vergelijkbare methoden kunnen worden toegepast op elke vorm of elk object in uw dia's.
+
+**Is het mogelijk om de intensiteit van het krabbeleffect aan te passen?**  
+Hoewel u geen directe controle over de intensiteit hebt, kunt u door te experimenteren met de lijndikte en kleur de gewenste resultaten bereiken.
+
+**Hoe los ik importfouten voor Aspose.Slides op?**  
+Zorg ervoor dat u de bibliotheek correct hebt geïnstalleerd via pip en dat er geen typefouten in uw code staan.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

@@ -151,20 +151,20 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Slides atau mengintegr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengonversi beberapa presentasi sekaligus?**
-   - Ulangi melalui direktori yang berisi presentasi Anda, terapkan fungsi konversi ke setiap file.
+**Bagaimana cara mengonversi beberapa presentasi sekaligus?**  
+Ulangi melalui direktori yang berisi presentasi Anda, terapkan fungsi konversi ke setiap file.
 
-2. **Bisakah saya menyesuaikan lebih dari sekadar tata letak slide?**
-   - Ya, Aspose.Slides memungkinkan berbagai opsi penyesuaian, termasuk font, warna, dan tanda air.
+**Bisakah saya menyesuaikan lebih dari sekadar tata letak slide?**  
+Ya, Aspose.Slides memungkinkan berbagai opsi penyesuaian, termasuk font, warna, dan tanda air.
 
-3. **Bagaimana jika presentasi saya mengandung elemen multimedia?**
-   - Multimedia biasanya diubah menjadi representasi gambar dalam PDF.
+**Bagaimana jika presentasi saya mengandung elemen multimedia?**  
+Multimedia biasanya diubah menjadi representasi gambar dalam PDF.
 
-4. **Apakah ada cara untuk melihat pratinjau handout sebelum menyimpannya?**
-   - Meskipun Aspose.Slides tidak secara langsung mendukung pratinjau, Anda dapat menyimpan keluaran antara untuk ditinjau.
+**Apakah ada cara untuk melihat pratinjau handout sebelum menyimpannya?**  
+Meskipun Aspose.Slides tidak secara langsung mendukung pratinjau, Anda dapat menyimpan keluaran antara untuk ditinjau.
 
-5. **Bagaimana cara menangani presentasi dengan format yang rumit?**
-   - Uji proses konversi Anda pada sampel kecil terlebih dahulu dan sesuaikan pengaturan seperlunya.
+**Bagaimana cara menangani presentasi dengan format yang rumit?**  
+Uji proses konversi Anda pada sampel kecil terlebih dahulu dan sesuaikan pengaturan seperlunya.
 
 ## Sumber daya
 

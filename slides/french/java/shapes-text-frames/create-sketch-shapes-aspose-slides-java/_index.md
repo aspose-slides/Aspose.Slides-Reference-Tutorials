@@ -176,20 +176,20 @@ Félicitations ! Vous avez appris à créer des formes de style croquis dans Po
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Java sur ma machine ?**
-   - Ajoutez-le en tant que dépendance Maven ou Gradle, ou téléchargez le JAR à partir de leur page de versions.
+**Comment installer Aspose.Slides pour Java sur ma machine ?**  
+Ajoutez-le en tant que dépendance Maven ou Gradle, ou téléchargez le JAR à partir de leur page de versions.
 
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, commencez par un essai gratuit pour tester ses capacités avant de décider d'acheter une licence.
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, commencez par un essai gratuit pour tester ses capacités avant de décider d'acheter une licence.
 
-3. **Quels effets d'esquisse sont disponibles dans Aspose.Slides ?**
-   - Les effets d'esquisse incluent des styles tels que des gribouillis et des lignes dessinées à la main pour une touche créative sur les formes.
+**Quels effets d'esquisse sont disponibles dans Aspose.Slides ?**  
+Les effets d'esquisse incluent des styles tels que des gribouillis et des lignes dessinées à la main pour une touche créative sur les formes.
 
-4. **Comment exporter des diapositives sous forme d'images ?**
-   - Utilisez le `getImage` méthode sur un `ISlide` objet avec des dimensions spécifiées, puis enregistrez-le en utilisant le format d'image souhaité.
+**Comment exporter des diapositives sous forme d'images ?**  
+Utilisez le `getImage` méthode sur un `ISlide` objet avec des dimensions spécifiées, puis enregistrez-le en utilisant le format d'image souhaité.
 
-5. **Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Slides pour Java ?**
-   - Les problèmes courants incluent les erreurs de validation de licence et les fuites de mémoire ; assurez-vous de l'élimination correcte des objets pour gérer efficacement les ressources.
+**Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Slides pour Java ?**  
+Les problèmes courants incluent les erreurs de validation de licence et les fuites de mémoire ; assurez-vous de l'élimination correcte des objets pour gérer efficacement les ressources.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

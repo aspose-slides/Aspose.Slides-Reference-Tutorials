@@ -207,17 +207,17 @@ Seguindo este guia, você aprendeu a aprimorar apresentações do PowerPoint usa
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os benefícios de usar marcadores de imagem em gráficos?**
-   - Os marcadores de imagem tornam os gráficos mais envolventes ao representar visualmente pontos de dados com imagens relevantes.
+**Quais são os benefícios de usar marcadores de imagem em gráficos?**  
+Os marcadores de imagem tornam os gráficos mais envolventes ao representar visualmente pontos de dados com imagens relevantes.
 
-2. **Como posso lidar com grandes conjuntos de dados de forma eficiente no Aspose.Slides?**
-   - Otimize o processamento de dados e use operações em lote para gerenciar melhor os recursos.
+**Como posso lidar com grandes conjuntos de dados de forma eficiente no Aspose.Slides?**  
+Otimize o processamento de dados e use operações em lote para gerenciar melhor os recursos.
 
-3. **É possível atualizar apresentações existentes do PowerPoint usando o Aspose.Slides?**
-   - Sim, você pode carregar uma apresentação existente, modificá-la e salvar suas alterações.
+**É possível atualizar apresentações existentes do PowerPoint usando o Aspose.Slides?**  
+Sim, você pode carregar uma apresentação existente, modificá-la e salvar suas alterações.
 
-4. **Posso adicionar animações personalizadas aos elementos do gráfico com o Aspose.Slides?**
-   - Embora o suporte direto à animação seja limitado, melhorias visuais como imagens podem melhorar indiretamente o engajamento.
+**Posso adicionar animações personalizadas aos elementos do gráfico com o Aspose.Slides?**  
+Embora o suporte direto à animação seja limitado, melhorias visuais como imagens podem melhorar indiretamente o engajamento.
 
-5. **Quais são as opções de licenciamento para usar o Aspose.Slides em um projeto comercial?**
-   - Você pode começar com uma avaliação gratuita ou uma licença temporária e comprar uma licença completa para uso comercial.
+**Quais são as opções de licenciamento para usar o Aspose.Slides em um projeto comercial?**  
+Você pode começar com uma avaliação gratuita ou uma licença temporária e comprar uma licença completa para uso comercial.

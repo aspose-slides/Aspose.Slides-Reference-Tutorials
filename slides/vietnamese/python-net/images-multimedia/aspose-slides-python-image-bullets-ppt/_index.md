@@ -159,16 +159,20 @@ Sẵn sàng thử chưa? Hãy áp dụng những kỹ thuật này vào dự án
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides?**
-   - Cài đặt thư viện thông qua pip và khám phá [tài liệu](https://reference.aspose.com/slides/python-net/).
-2. **Tôi có thể sử dụng các định dạng hình ảnh khác nhau cho dấu đầu dòng không?**
-   - Có, miễn là chúng được PowerPoint hỗ trợ.
-3. **Tôi phải làm gì nếu hình ảnh của tôi không hiển thị đúng?**
-   - Kiểm tra đường dẫn tệp và đảm bảo hình ảnh được tải đúng cách.
-4. **Có giới hạn số lượng slide tôi có thể chỉnh sửa không?**
-   - Không có giới hạn cố hữu, nhưng hãy cân nhắc đến tác động về hiệu suất đối với các bài thuyết trình có kích thước rất lớn.
-5. **Làm thế nào để khắc phục sự cố với Aspose.Slides?**
-   - Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) hoặc kiểm tra tài liệu để biết các giải pháp phổ biến.
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides?**  
+Cài đặt thư viện thông qua pip và khám phá [tài liệu](https://reference.aspose.com/slides/python-net/).
+
+**Tôi có thể sử dụng các định dạng hình ảnh khác nhau cho dấu đầu dòng không?**  
+Có, miễn là chúng được PowerPoint hỗ trợ.
+
+**Tôi phải làm gì nếu hình ảnh của tôi không hiển thị đúng?**  
+Kiểm tra đường dẫn tệp và đảm bảo hình ảnh được tải đúng cách.
+
+**Có giới hạn số lượng slide tôi có thể chỉnh sửa không?**  
+Không có giới hạn cố hữu, nhưng hãy cân nhắc đến tác động về hiệu suất đối với các bài thuyết trình có kích thước rất lớn.
+
+**Làm thế nào để khắc phục sự cố với Aspose.Slides?**  
+Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) hoặc kiểm tra tài liệu để biết các giải pháp phổ biến.
 
 ## Tài nguyên
 

@@ -165,13 +165,18 @@ En suivant ce guide, vous avez appris à exploiter Aspose.Slides Java pour gére
 **Prochaines étapes :** Découvrez des fonctionnalités supplémentaires d'Aspose.Slides telles que la manipulation de diapositives ou l'ajout d'éléments multimédias pour améliorer davantage vos présentations.
 
 ## Section FAQ
-1. **Quels sont les avantages de l’utilisation de polices intégrées dans les présentations ?**
-   - Assure la cohérence visuelle et évite les problèmes de substitution de polices.
-2. **Puis-je utiliser cette méthode avec des versions plus anciennes de PowerPoint ?**
-   - Oui, à condition qu'ils prennent en charge les polices intégrées.
-3. **Comment gérer les polices non disponibles sur mon système ?**
-   - Intégrez les polices à l’aide d’Aspose.Slides pour les inclure dans votre fichier de présentation.
-4. **Quel est l'impact sur la taille du fichier lors de l'intégration de polices ?**
-   - La taille des fichiers peut augmenter, donc intégrez uniquement les caractères et les polices nécessaires.
-5. **Est-il possible d’automatiser la gestion des polices sur plusieurs présentations ?**
-   - Oui, en intégrant ce code dans des scripts ou des applications de traitement par lots.
+
+**Quels sont les avantages de l’utilisation de polices intégrées dans les présentations ?**  
+Assure la cohérence visuelle et évite les problèmes de substitution de polices.
+
+**Puis-je utiliser cette méthode avec des versions plus anciennes de PowerPoint ?**  
+Oui, à condition qu'ils prennent en charge les polices intégrées.
+
+**Comment gérer les polices non disponibles sur mon système ?**  
+Intégrez les polices à l’aide d’Aspose.Slides pour les inclure dans votre fichier de présentation.
+
+**Quel est l'impact sur la taille du fichier lors de l'intégration de polices ?**  
+La taille des fichiers peut augmenter, donc intégrez uniquement les caractères et les polices nécessaires.
+
+**Est-il possible d’automatiser la gestion des polices sur plusieurs présentations ?**  
+Oui, en intégrant ce code dans des scripts ou des applications de traitement par lots.

@@ -127,20 +127,20 @@ In deze tutorial heb je geleerd hoe je een diagramlay-out maakt en valideert met
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` in uw terminal.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` in uw terminal.
 
-2. **Kan ik een gratis proefversie gebruiken voor commerciële doeleinden?**
-   - De gratis proefversie is geschikt voor evaluatie, maar voor productieomgevingen is een licentie vereist.
+**Kan ik een gratis proefversie gebruiken voor commerciële doeleinden?**  
+De gratis proefversie is geschikt voor evaluatie, maar voor productieomgevingen is een licentie vereist.
 
-3. **Welke grafiektypen worden ondersteund?**
-   - Aspose.Slides ondersteunt verschillende grafiektypen, waaronder geclusterde kolom-, staaf-, lijn- en cirkeldiagrammen.
+**Welke grafiektypen worden ondersteund?**  
+Aspose.Slides ondersteunt verschillende grafiektypen, waaronder geclusterde kolom-, staaf-, lijn- en cirkeldiagrammen.
 
-4. **Hoe kan ik het uiterlijk van mijn diagrammen aanpassen?**
-   - Gebruik eigenschappen zoals `chart.chart_title.text_frame.text` om titels te wijzigen of `chart.series[i].format.fill.fore_color` voor kleuren.
+**Hoe kan ik het uiterlijk van mijn diagrammen aanpassen?**  
+Gebruik eigenschappen zoals `chart.chart_title.text_frame.text` om titels te wijzigen of `chart.series[i].format.fill.fore_color` voor kleuren.
 
-5. **Waar kan ik meer documentatie vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
+**Waar kan ik meer documentatie vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

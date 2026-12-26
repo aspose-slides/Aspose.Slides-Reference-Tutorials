@@ -172,20 +172,20 @@ Megtanultad, hogyan frissítheted hatékonyan a PowerPoint tulajdonságait az As
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, és kérhet ideiglenes licencet a hosszabb teszteléshez.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, és kérhet ideiglenes licencet a hosszabb teszteléshez.
 
-2. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Különböző prezentációs formátumokat támogat, beleértve a PPTX-et, az ODP-t és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Különböző prezentációs formátumokat támogat, beleértve a PPTX-et, az ODP-t és egyebeket.
 
-3. **Hogyan kezeljem a kódomban található licencelési hibákat?**
-   - A könyvtár bármely funkciójának használata előtt győződjön meg arról, hogy a licencfájlra helyesen van hivatkozva és inicializálva.
+**Hogyan kezeljem a kódomban található licencelési hibákat?**  
+A könyvtár bármely funkciójának használata előtt győződjön meg arról, hogy a licencfájlra helyesen van hivatkozva és inicializálva.
 
-4. **Használhatom az Aspose.Slides-t más .NET alkalmazásokkal?**
-   - Igen, kompatibilis különféle .NET környezetekkel, például a .NET Core-ral és a .NET 5/6-tal.
+**Használhatom az Aspose.Slides-t más .NET alkalmazásokkal?**  
+Igen, kompatibilis különféle .NET környezetekkel, például a .NET Core-ral és a .NET 5/6-tal.
 
-5. **Hol találok részletesebb dokumentációt az Aspose.Slides-ról?**
-   - Látogassa meg a hivatalos [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
+**Hol találok részletesebb dokumentációt az Aspose.Slides-ról?**  
+Látogassa meg a hivatalos [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezzen fel többet itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

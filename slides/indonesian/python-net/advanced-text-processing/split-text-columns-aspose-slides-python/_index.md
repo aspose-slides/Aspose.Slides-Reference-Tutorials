@@ -117,16 +117,21 @@ Kini Anda memiliki pemahaman yang kuat tentang cara membagi teks ke dalam kolom 
 Siap menerapkan solusi ini? Cobalah dan lihat perbedaannya dalam alur kerja Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menangani berkas besar secara efisien?**
-   - Proses slide secara bertahap dan manfaatkan operasi batch jika memungkinkan.
-3. **Bisakah saya menyesuaikan lebar kolom saat membagi teks?**
-   - Saat ini, fokusnya adalah pada distribusi konten; penyesuaian manual mungkin diperlukan pasca-pemisahan.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Ya, ia mendukung berbagai format dan versi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya untuk Aspose.Slides?**
-   - Periksa [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) dan forum dukungan.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menangani berkas besar secara efisien?**  
+Proses slide secara bertahap dan manfaatkan operasi batch jika memungkinkan.
+
+**Bisakah saya menyesuaikan lebar kolom saat membagi teks?**  
+Saat ini, fokusnya adalah pada distribusi konten; penyesuaian manual mungkin diperlukan pasca-pemisahan.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Ya, ia mendukung berbagai format dan versi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya untuk Aspose.Slides?**  
+Periksa [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) dan forum dukungan.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

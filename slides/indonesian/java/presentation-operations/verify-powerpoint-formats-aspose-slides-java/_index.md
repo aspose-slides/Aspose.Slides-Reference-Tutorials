@@ -139,20 +139,20 @@ Dalam tutorial ini, Anda telah mempelajari cara memverifikasi format presentasi 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang canggih untuk mengelola presentasi dalam aplikasi Java, menawarkan dukungan format dan kemampuan manipulasi yang luas.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk mengelola presentasi dalam aplikasi Java, menawarkan dukungan format dan kemampuan manipulasi yang luas.
 
-2. **Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Memanfaatkan API atau mengekspor fungsionalitas untuk terhubung dengan basis data, layanan cloud, atau aplikasi web.
+**Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Memanfaatkan API atau mengekspor fungsionalitas untuk terhubung dengan basis data, layanan cloud, atau aplikasi web.
 
-3. **Dapatkah saya menggunakan Aspose.Slides dalam proyek komersial?**
-   - Ya, setelah membeli lisensi yang sesuai.
+**Dapatkah saya menggunakan Aspose.Slides dalam proyek komersial?**  
+Ya, setelah membeli lisensi yang sesuai.
 
-4. **Format file apa yang didukung Aspose.Slides?**
-   - Selain format PowerPoint seperti PPTX dan PPT, ia mendukung PDF, ODP, dan banyak lagi.
+**Format file apa yang didukung Aspose.Slides?**  
+Selain format PowerPoint seperti PPTX dan PPT, ia mendukung PDF, ODP, dan banyak lagi.
 
-5. **Apakah ada dampak kinerja saat memverifikasi berkas dengan Aspose.Slides?**
-   - Pendekatan yang kami gunakan meminimalkan penggunaan sumber daya dengan menghindari pemuatan file penuh.
+**Apakah ada dampak kinerja saat memverifikasi berkas dengan Aspose.Slides?**  
+Pendekatan yang kami gunakan meminimalkan penggunaan sumber daya dengan menghindari pemuatan file penuh.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

@@ -150,20 +150,20 @@ Consider exploring more advanced features of Aspose.Slides or integrating this f
 
 ## FAQ Section
 
-1. **What are custom document properties?**
-   Custom properties allow you to store additional data within a presentation file.
-   
-2. **How can I list all custom properties in my presentation?**
-   Use `IDocumentProperties` and loop through its collection with methods like `GetCustomPropertyName`.
+**What are custom document properties?**  
+Custom properties allow you to store additional data within a presentation file.
 
-3. **Can I use Aspose.Slides for .NET on multiple platforms?**
-   Yes, it supports Windows, Linux, and macOS.
+**How can I list all custom properties in my presentation?**  
+Use `IDocumentProperties` and loop through its collection with methods like `GetCustomPropertyName`.
 
-4. **Is there a performance cost to using many custom properties?**
-   While manageable, excessive use can affect performance; keep them relevant and concise.
+**Can I use Aspose.Slides for .NET on multiple platforms?**  
+Yes, it supports Windows, Linux, and macOS.
 
-5. **What types of data can I store in custom document properties?**
-   You can store various types including integers, strings, dates, and booleans.
+**Is there a performance cost to using many custom properties?**  
+While manageable, excessive use can affect performance; keep them relevant and concise.
+
+**What types of data can I store in custom document properties?**  
+You can store various types including integers, strings, dates, and booleans.
 
 ## Resources
 

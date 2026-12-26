@@ -110,16 +110,20 @@ Teraz wiesz, jak odzyskać dane skoroszytu z pamięci podręcznej wykresu za pom
 
 ## Sekcja FAQ
 
-1. **Czym jest odzyskiwanie pamięci podręcznej wykresów?** 
-   Jest to proces pobierania danych osadzonych w wykresie programu PowerPoint, gdy oryginalny skoroszyt zewnętrzny jest niedostępny.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   Używać `pip install aspose.slides` aby zainstalować go poprzez pip.
-3. **Czy mogę odzyskać wszystkie typy skoroszytów za pomocą tej metody?**
-   Ta metoda działa przede wszystkim w przypadku wykresów, które przechowują dane lokalnie za pomocą mechanizmu pamięci podręcznej w programie PowerPoint.
-4. **Jakie są najczęstsze problemy podczas odzyskiwania skoroszytu?**
-   Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub uszkodzone pamięci podręczne wykresów, które mogą uniemożliwić pobranie danych.
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla języka Python?**
-   Ten [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) jest doskonałym miejscem na rozpoczęcie poszukiwań kompleksowych szczegółów i przykładów.
+**Czym jest odzyskiwanie pamięci podręcznej wykresów?**  
+Jest to proces pobierania danych osadzonych w wykresie programu PowerPoint, gdy oryginalny skoroszyt zewnętrzny jest niedostępny.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby zainstalować go poprzez pip.
+
+**Czy mogę odzyskać wszystkie typy skoroszytów za pomocą tej metody?**  
+Ta metoda działa przede wszystkim w przypadku wykresów, które przechowują dane lokalnie za pomocą mechanizmu pamięci podręcznej w programie PowerPoint.
+
+**Jakie są najczęstsze problemy podczas odzyskiwania skoroszytu?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub uszkodzone pamięci podręczne wykresów, które mogą uniemożliwić pobranie danych.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla języka Python?**  
+Ten [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) jest doskonałym miejscem na rozpoczęcie poszukiwań kompleksowych szczegółów i przykładów.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

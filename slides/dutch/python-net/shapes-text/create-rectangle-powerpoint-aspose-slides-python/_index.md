@@ -95,16 +95,22 @@ Je hebt geleerd hoe je een eenvoudige rechthoek in PowerPoint maakt met Aspose.S
 Overweeg om u verder te verdiepen in de Aspose.Slides-documentatie. Daar vindt u geavanceerde functies zoals het toevoegen van tekst aan vormen, het toepassen van stijlen en zelfs het converteren van dia's naar afbeeldingen.
 **Oproep tot actie**Experimenteer met dit script door de vormeigenschappen te wijzigen en ontdek welke creatieve presentaties u kunt maken!
 ## FAQ-sectie
-1. **Hoe voeg ik meerdere vormen toe aan één dia?**
-   - Gebruik de `add_auto_shape` methode meerdere keren voor verschillende soorten vormen of posities.
-2. **Kan ik Aspose.Slides gebruiken om bestaande PPT-bestanden te bewerken?**
-   - Ja, laad een bestaand bestand door het pad ervan door te geven aan de `Presentation` constructeur.
-3. **Welke andere vormtypen zijn beschikbaar in Aspose.Slides?**
-   - Naast rechthoeken kunt u met vergelijkbare methoden ook ellipsen, lijnen en meer maken.
-4. **Hoe verander ik de opvulkleur van een rechthoek?**
-   - Nadat u een vorm hebt gemaakt, krijgt u toegang tot de `fill_format` Eigenschap om kleuren in te stellen.
-5. **Is er een manier om PowerPoint-presentaties volledig te automatiseren met Aspose.Slides Python?**
-   - Ja, u kunt vrijwel alle aspecten van het maken en bewerken van dia's programmatisch afhandelen.
+
+**Hoe voeg ik meerdere vormen toe aan één dia?**  
+Gebruik de `add_auto_shape` methode meerdere keren voor verschillende soorten vormen of posities.
+
+**Kan ik Aspose.Slides gebruiken om bestaande PPT-bestanden te bewerken?**  
+Ja, laad een bestaand bestand door het pad ervan door te geven aan de `Presentation` constructeur.
+
+**Welke andere vormtypen zijn beschikbaar in Aspose.Slides?**  
+Naast rechthoeken kunt u met vergelijkbare methoden ook ellipsen, lijnen en meer maken.
+
+**Hoe verander ik de opvulkleur van een rechthoek?**  
+Nadat u een vorm hebt gemaakt, krijgt u toegang tot de `fill_format` Eigenschap om kleuren in te stellen.
+
+**Is er een manier om PowerPoint-presentaties volledig te automatiseren met Aspose.Slides Python?**  
+Ja, u kunt vrijwel alle aspecten van het maken en bewerken van dia's programmatisch afhandelen.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/python-net/)

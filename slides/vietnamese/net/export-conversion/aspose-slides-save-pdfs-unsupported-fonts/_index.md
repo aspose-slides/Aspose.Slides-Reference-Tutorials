@@ -98,16 +98,22 @@ Hướng dẫn này hướng dẫn cách lưu bản trình bày dưới dạng P
 - Nghiên cứu khả năng tích hợp để tự động hóa các tác vụ liên quan đến thuyết trình.
 Sẵn sàng triển khai giải pháp này? Hãy thử nó trong dự án của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Rasterization trong chuyển đổi PDF là gì?**
-   - Quá trình raster hóa chuyển đổi văn bản thành hình ảnh, đảm bảo các phông chữ không được hỗ trợ hiển thị chính xác.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí để kiểm tra các chức năng cơ bản.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**
-   - Tối ưu hóa nội dung và quản lý bộ nhớ hiệu quả.
-4. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho .NET ở đâu?**
-   - Ghé thăm [tài liệu](https://reference.aspose.com/slides/net/) để được hướng dẫn chi tiết.
-5. **Nếu việc chuyển đổi PDF của tôi không thành công thì sao?**
-   - Kiểm tra các sự cố phổ biến như thiếu phông chữ hoặc không đủ quyền và tham khảo mẹo khắc phục sự cố được cung cấp trong hướng dẫn này.
+
+**Rasterization trong chuyển đổi PDF là gì?**  
+Quá trình raster hóa chuyển đổi văn bản thành hình ảnh, đảm bảo các phông chữ không được hỗ trợ hiển thị chính xác.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí để kiểm tra các chức năng cơ bản.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**  
+Tối ưu hóa nội dung và quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho .NET ở đâu?**  
+Ghé thăm [tài liệu](https://reference.aspose.com/slides/net/) để được hướng dẫn chi tiết.
+
+**Nếu việc chuyển đổi PDF của tôi không thành công thì sao?**  
+Kiểm tra các sự cố phổ biến như thiếu phông chữ hoặc không đủ quyền và tham khảo mẹo khắc phục sự cố được cung cấp trong hướng dẫn này.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/net/)

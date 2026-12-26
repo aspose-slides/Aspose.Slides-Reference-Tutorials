@@ -123,20 +123,20 @@ Erkunden Sie die Möglichkeiten weiter, indem Sie PdfOptions anpassen und mit an
 
 ## FAQ-Bereich
 
-1. **Kann ich PPTX-Dateien in PDF konvertieren, ohne versteckte Folien einzuschließen?**
-   - Ja, eingestellt `ShowHiddenSlides` auf „false“ oder lassen Sie die Konfiguration weg, wenn Sie in Ihrer Ausgabe keine ausgeblendeten Folien benötigen.
+**Kann ich PPTX-Dateien in PDF konvertieren, ohne versteckte Folien einzuschließen?**  
+Ja, eingestellt `ShowHiddenSlides` auf „false“ oder lassen Sie die Konfiguration weg, wenn Sie in Ihrer Ausgabe keine ausgeblendeten Folien benötigen.
 
-2. **Was soll ich tun, wenn meine Lizenz nicht funktioniert?**
-   - Überprüfen Sie den Dateipfad Ihrer Lizenzdatei und stellen Sie sicher, dass in Ihrem Projekt korrekt darauf verwiesen wird.
+**Was soll ich tun, wenn meine Lizenz nicht funktioniert?**  
+Überprüfen Sie den Dateipfad Ihrer Lizenzdatei und stellen Sie sicher, dass in Ihrem Projekt korrekt darauf verwiesen wird.
 
-3. **Wie kann ich Aspose.Slides in andere Anwendungen integrieren?**
-   - Verwenden Sie die APIs, um Dokumentverarbeitungsaufgaben zu automatisieren und eine nahtlose Integration mit Systemen wie SharePoint oder benutzerdefinierten Webanwendungen zu ermöglichen.
+**Wie kann ich Aspose.Slides in andere Anwendungen integrieren?**  
+Verwenden Sie die APIs, um Dokumentverarbeitungsaufgaben zu automatisieren und eine nahtlose Integration mit Systemen wie SharePoint oder benutzerdefinierten Webanwendungen zu ermöglichen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die gleichzeitig konvertiert werden können?**
-   - Im Allgemeinen nicht. Die Leistung kann jedoch je nach Systemressourcen und Folienkomplexität variieren.
+**Gibt es eine Begrenzung für die Anzahl der Folien, die gleichzeitig konvertiert werden können?**  
+Im Allgemeinen nicht. Die Leistung kann jedoch je nach Systemressourcen und Folienkomplexität variieren.
 
-5. **Kann ich Aspose.Slides zur Stapelverarbeitung mehrerer Präsentationen verwenden?**
-   - Absolut! Durchlaufen Sie Ihre Dateien und wenden Sie bei Bedarf eine Konvertierungslogik an, um mehrere Präsentationen effizient zu verarbeiten.
+**Kann ich Aspose.Slides zur Stapelverarbeitung mehrerer Präsentationen verwenden?**  
+Absolut! Durchlaufen Sie Ihre Dateien und wenden Sie bei Bedarf eine Konvertierungslogik an, um mehrere Präsentationen effizient zu verarbeiten.
 
 ## Ressourcen
 

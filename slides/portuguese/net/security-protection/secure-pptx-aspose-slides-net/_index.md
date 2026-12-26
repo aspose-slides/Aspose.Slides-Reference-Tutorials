@@ -142,16 +142,21 @@ Como próximo passo, considere explorar recursos avançados do Aspose.Slides, co
 **Chamada para ação**: Implemente essas medidas de segurança em seus projetos atuais hoje mesmo e observe a diferença que isso faz!
 
 ## Seção de perguntas frequentes
-1. **Como atualizo uma apresentação existente com uma senha?**
-   - Carregue a apresentação usando Aspose.Slides, aplique o `Encrypt` método e salve-o.
-2. **Posso remover a proteção por senha das propriedades do documento?**
-   - Sim, use o `DecryptDocumentProperties` método para remover a proteção por senha.
-3. **Quais são os problemas comuns ao salvar apresentações?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que as permissões estejam definidas para gravar arquivos.
-4. **O Aspose.Slides é compatível com todas as versões do .NET?**
-   - Ele suporta vários frameworks .NET, incluindo .NET Core e .NET 5+.
-5. **Como soluciono erros de criptografia em minhas apresentações?**
-   - Verifique se a senha está correta e se não há erros de digitação ou problemas de sintaxe no seu código.
+
+**Como atualizo uma apresentação existente com uma senha?**  
+Carregue a apresentação usando Aspose.Slides, aplique o `Encrypt` método e salve-o.
+
+**Posso remover a proteção por senha das propriedades do documento?**  
+Sim, use o `DecryptDocumentProperties` método para remover a proteção por senha.
+
+**Quais são os problemas comuns ao salvar apresentações?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que as permissões estejam definidas para gravar arquivos.
+
+**O Aspose.Slides é compatível com todas as versões do .NET?**  
+Ele suporta vários frameworks .NET, incluindo .NET Core e .NET 5+.
+
+**Como soluciono erros de criptografia em minhas apresentações?**  
+Verifique se a senha está correta e se não há erros de digitação ou problemas de sintaxe no seu código.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Aspose.Slides dla .NET oferuje solidne ramy do automatyzacji zadań programu Pow
 **Następne kroki**Poznaj bardziej zaawansowane funkcje pakietu Aspose.Slides lub zintegruj go z większymi projektami, aby jeszcze bardziej usprawnić swój przepływ pracy.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi dużych zbiorów danych w programie PowerPoint za pomocą Aspose.Slides?**
-   - Stosuj techniki oszczędzające pamięć i optymalizuj logikę przetwarzania danych.
-2. **Czy mogę dostosować style wykresów za pomocą Aspose.Slides?**
-   - Tak, dostępne są szerokie możliwości personalizacji kolorów, czcionek i układu.
-3. **Jak radzić sobie z błędami podczas zapisywania prezentacji?**
-   - Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami.
-4. **Czy można zintegrować Aspose.Slides z aplikacjami internetowymi?**
-   - Oczywiście! Działa dobrze zarówno w środowiskach desktopowych, jak i internetowych, korzystając z frameworków .NET.
-5. **Jakie typy wykresów są obsługiwane przez Aspose.Slides?**
-   - Szeroka gama funkcji – od podstawowych wykresów słupkowych po skomplikowane wykresy punktowe i wiele więcej.
+
+**Jaki jest najlepszy sposób obsługi dużych zbiorów danych w programie PowerPoint za pomocą Aspose.Slides?**  
+Stosuj techniki oszczędzające pamięć i optymalizuj logikę przetwarzania danych.
+
+**Czy mogę dostosować style wykresów za pomocą Aspose.Slides?**  
+Tak, dostępne są szerokie możliwości personalizacji kolorów, czcionek i układu.
+
+**Jak radzić sobie z błędami podczas zapisywania prezentacji?**  
+Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Czy można zintegrować Aspose.Slides z aplikacjami internetowymi?**  
+Oczywiście! Działa dobrze zarówno w środowiskach desktopowych, jak i internetowych, korzystając z frameworków .NET.
+
+**Jakie typy wykresów są obsługiwane przez Aspose.Slides?**  
+Szeroka gama funkcji – od podstawowych wykresów słupkowych po skomplikowane wykresy punktowe i wiele więcej.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides dla .NET Reference](https://reference.aspose.com/slides/net/)

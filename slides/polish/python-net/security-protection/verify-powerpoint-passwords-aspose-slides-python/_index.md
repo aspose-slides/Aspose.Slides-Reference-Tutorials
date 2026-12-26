@@ -123,16 +123,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami oferowanymi przez Aspose.Slides,
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz, jak może usprawnić Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli plik prezentacji nie zostanie znaleziony?**
-   - Sprawdź, czy ścieżka jest prawidłowa i czy nie ma literówek lub problemów z uprawnieniami, które mogą uniemożliwiać dostęp do pliku.
-2. **Czy mogę używać Aspose.Slides z innymi bibliotekami Pythona?**
-   - Tak! Możesz zintegrować Aspose.Slides z różnymi bibliotekami Pythona, takimi jak Pandas do manipulacji danymi lub Flask do aplikacji internetowych.
-3. **Jak wydajnie obsługiwać duże pliki programu PowerPoint?**
-   - Zoptymalizuj wykorzystanie pamięci, szybko zwalniając zasoby, i rozważ przetwarzanie plików w mniejszych fragmentach, jeśli to możliwe.
-4. **Czy można zautomatyzować zmianę haseł za pomocą Aspose.Slides?**
-   - Tak, możesz skorzystać z dodatkowych metod udostępnionych przez bibliotekę, aby programowo zmienić hasła po ich zweryfikowaniu.
-5. **Jakie są najczęstsze błędy w konfiguracji Aspose.Slides w Pythonie?**
-   - Typowe problemy obejmują brakujące zależności lub nieprawidłowe ścieżki instalacji. Upewnij się, że wszystkie kroki w przewodniku instalacji są dokładnie przestrzegane.
+
+**Co zrobić, jeśli plik prezentacji nie zostanie znaleziony?**  
+Sprawdź, czy ścieżka jest prawidłowa i czy nie ma literówek lub problemów z uprawnieniami, które mogą uniemożliwiać dostęp do pliku.
+
+**Czy mogę używać Aspose.Slides z innymi bibliotekami Pythona?**  
+Tak! Możesz zintegrować Aspose.Slides z różnymi bibliotekami Pythona, takimi jak Pandas do manipulacji danymi lub Flask do aplikacji internetowych.
+
+**Jak wydajnie obsługiwać duże pliki programu PowerPoint?**  
+Zoptymalizuj wykorzystanie pamięci, szybko zwalniając zasoby, i rozważ przetwarzanie plików w mniejszych fragmentach, jeśli to możliwe.
+
+**Czy można zautomatyzować zmianę haseł za pomocą Aspose.Slides?**  
+Tak, możesz skorzystać z dodatkowych metod udostępnionych przez bibliotekę, aby programowo zmienić hasła po ich zweryfikowaniu.
+
+**Jakie są najczęstsze błędy w konfiguracji Aspose.Slides w Pythonie?**  
+Typowe problemy obejmują brakujące zależności lub nieprawidłowe ścieżki instalacji. Upewnij się, że wszystkie kroki w przewodniku instalacji są dokładnie przestrzegane.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

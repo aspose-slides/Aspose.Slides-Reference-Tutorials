@@ -157,20 +157,20 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarında AutoSha
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
 
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda anlatıldığı gibi NuGet paket yöneticisini veya CLI komutlarını kullanarak kurulumunu yapabilirsiniz.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda anlatıldığı gibi NuGet paket yöneticisini veya CLI komutlarını kullanarak kurulumunu yapabilirsiniz.
 
-3. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam işlevsellik için geçici veya kalıcı bir lisans önerilir.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik için geçici veya kalıcı bir lisans önerilir.
 
-4. **Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Kontrol et [resmi belgeler](https://reference.aspose.com/slides/net/) ve çeşitli kullanım örnekleri ve kod örnekleri için forumlar.
+**Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Kontrol et [resmi belgeler](https://reference.aspose.com/slides/net/) ve çeşitli kullanım örnekleri ve kod örnekleri için forumlar.
 
-5. **Sorunla karşılaşırsam ne tür destek alabilirim?**
-   - Yardım isteyebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
+**Sorunla karşılaşırsam ne tür destek alabilirim?**  
+Yardım isteyebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
 
 ## Kaynaklar
 

@@ -147,16 +147,20 @@ img.save("YOUR_OUTPUT_DIRECTORY/text_rule_based_font_replacement_out.jpg", slide
 
 ## 常见问题解答部分
 
-1. **什么是基于规则的字体替换？**
-   - 它允许您在原始字体无法访问时指定后备字体，以确保格式一致。
-2. **如何安装 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以一次替换多种字体吗？**
-   - 是的，创建并添加多个 `FontSubstRule` 对象添加到规则集合中。
-4. **如果目标字体也不可用会发生什么？**
-   - 如果源字体和目标字体都无法访问，Aspose.Slides 将使用默认系统字体。
-5. **我可以创建的替换规则数量有限制吗？**
-   - 没有明确的限制，但过多的复杂规则可能会影响性能。
+**什么是基于规则的字体替换？**  
+它允许您在原始字体无法访问时指定后备字体，以确保格式一致。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以一次替换多种字体吗？**  
+是的，创建并添加多个 `FontSubstRule` 对象添加到规则集合中。
+
+**如果目标字体也不可用会发生什么？**  
+如果源字体和目标字体都无法访问，Aspose.Slides 将使用默认系统字体。
+
+**我可以创建的替换规则数量有限制吗？**  
+没有明确的限制，但过多的复杂规则可能会影响性能。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

@@ -147,16 +147,20 @@ Prêt à améliorer vos présentations ? Commencez à mettre en œuvre ces éta
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque robuste pour gérer les fichiers PowerPoint par programmation dans les applications Java.
-2. **Puis-je définir une image d'arrière-plan au lieu d'une couleur ?**
-   - Oui, Aspose.Slides prend en charge la définition d'images comme arrière-plans de diapositives via des méthodes supplémentaires.
-3. **Comment appliquer automatiquement les modifications à toutes les diapositives ?**
-   - En modifiant la diapositive principale, les modifications sont automatiquement appliquées à toutes les diapositives associées.
-4. **Existe-t-il un support pour différentes versions du JDK ?**
-   - Vérifiez la compatibilité sur le [Page de publication d'Aspose.Slides](https://releases.aspose.com/slides/java/).
-5. **Que faire si je rencontre des erreurs lors de l'installation ?**
-   - Assurez-vous que toutes les dépendances sont correctement installées et que les chemins sont correctement configurés.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque robuste pour gérer les fichiers PowerPoint par programmation dans les applications Java.
+
+**Puis-je définir une image d'arrière-plan au lieu d'une couleur ?**  
+Oui, Aspose.Slides prend en charge la définition d'images comme arrière-plans de diapositives via des méthodes supplémentaires.
+
+**Comment appliquer automatiquement les modifications à toutes les diapositives ?**  
+En modifiant la diapositive principale, les modifications sont automatiquement appliquées à toutes les diapositives associées.
+
+**Existe-t-il un support pour différentes versions du JDK ?**  
+Vérifiez la compatibilité sur le [Page de publication d'Aspose.Slides](https://releases.aspose.com/slides/java/).
+
+**Que faire si je rencontre des erreurs lors de l'installation ?**  
+Assurez-vous que toutes les dépendances sont correctement installées et que les chemins sont correctement configurés.
 
 ## Ressources
 - **Documentation:** Découvrez-en plus sur les fonctionnalités d'Aspose.Slides sur [Documentation Aspose](https://reference.aspose.com/slides/java/).

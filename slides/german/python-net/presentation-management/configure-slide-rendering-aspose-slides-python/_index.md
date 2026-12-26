@@ -144,16 +144,21 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, wie Folienübergänge oder A
 **Handlungsaufforderung**: Probieren Sie diese Techniken noch heute in Ihren Projekten aus! Teilen Sie Ihre Erfahrungen und alle Herausforderungen, denen Sie begegnen.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es Ihrem Projekt hinzuzufügen.
-2. **Kann ich die Schrifteinstellungen nur für bestimmte Folien ändern?**
-   - Ja, wenden Sie Rendering-Optionen pro Folie innerhalb der Schleife an, die jede Folie verarbeitet.
-3. **Welche Probleme treten häufig beim Speichern von Folienbildern auf?**
-   - Stellen Sie sicher, dass Pfade vorhanden sind, und überprüfen Sie, ob Sie über Schreibberechtigungen für das Ausgabeverzeichnis verfügen.
-4. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**
-   - Besuchen Sie die offizielle Website, um eine kostenlose 30-Tage-Testlizenz zu beantragen.
-5. **Kann ich Folien in andere Formate als Bilder rendern?**
-   - Unbedingt Optionen wie PDF-Export mit `pres.save()` mit unterschiedlichen Formaten.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es Ihrem Projekt hinzuzufügen.
+
+**Kann ich die Schrifteinstellungen nur für bestimmte Folien ändern?**  
+Ja, wenden Sie Rendering-Optionen pro Folie innerhalb der Schleife an, die jede Folie verarbeitet.
+
+**Welche Probleme treten häufig beim Speichern von Folienbildern auf?**  
+Stellen Sie sicher, dass Pfade vorhanden sind, und überprüfen Sie, ob Sie über Schreibberechtigungen für das Ausgabeverzeichnis verfügen.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Besuchen Sie die offizielle Website, um eine kostenlose 30-Tage-Testlizenz zu beantragen.
+
+**Kann ich Folien in andere Formate als Bilder rendern?**  
+Unbedingt Optionen wie PDF-Export mit `pres.save()` mit unterschiedlichen Formaten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

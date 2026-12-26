@@ -145,16 +145,20 @@ Erwägen Sie, weitere Funktionen von Aspose.Slides zu erkunden, z. B. das Erstel
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Dateien in Python.
-2. **Wie handhabe ich die Lizenzierung für Aspose.Slides?**
-   - Beginnen Sie mit einer kostenlosen Testversion, fordern Sie eine temporäre Lizenz an oder kaufen Sie eine Lizenz entsprechend Ihren Anforderungen.
-3. **Kann ich mehrere Folien gleichzeitig klonen?**
-   - Ja, iterieren Sie durch die Foliensammlung und verwenden Sie `insert_clone` für jede gewünschte Folie.
-4. **Was passiert, wenn meine geklonte Folie nicht an der erwarteten Position angezeigt wird?**
-   - Stellen Sie sicher, dass Sie beim Angeben von Positionen eine nullbasierte Indizierung verwenden.
-5. **Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**
-   - Ja, es unterstützt eine Vielzahl von PowerPoint-Formaten.
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Dateien in Python.
+
+**Wie handhabe ich die Lizenzierung für Aspose.Slides?**  
+Beginnen Sie mit einer kostenlosen Testversion, fordern Sie eine temporäre Lizenz an oder kaufen Sie eine Lizenz entsprechend Ihren Anforderungen.
+
+**Kann ich mehrere Folien gleichzeitig klonen?**  
+Ja, iterieren Sie durch die Foliensammlung und verwenden Sie `insert_clone` für jede gewünschte Folie.
+
+**Was passiert, wenn meine geklonte Folie nicht an der erwarteten Position angezeigt wird?**  
+Stellen Sie sicher, dass Sie beim Angeben von Positionen eine nullbasierte Indizierung verwenden.
+
+**Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**  
+Ja, es unterstützt eine Vielzahl von PowerPoint-Formaten.
 
 ## Ressourcen
 

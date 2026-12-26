@@ -146,16 +146,21 @@ Az útmutató követésével megtanultad, hogyan optimalizálhatod PowerPoint di
 Próbáld ki ezeket a technikákat a következő projektedben, hogy lásd a különbséget!
 
 ## GYIK szekció
-1. **Mi van, ha a diáim átméretezés után is zsúfoltak?**
-   - Fontolja meg a diák tartalmának egyszerűsítését, vagy további diák használatát az áttekinthetőség érdekében.
-2. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, az Aspose különféle platformokhoz kínál könyvtárakat, beleértve a Java és a Python nyelvet is.
-3. **Hogyan kezelhetem a különböző képarányokat a diaméretek beállításakor?**
-   - Használd a `SlideSizeScaleType` lehetőségek a tartalom méretezésének megfelelő beállításához.
-4. **Van-e korlátozás az Aspose.Slides által feldolgozható diák számára?**
-   - Bár technikailag korlátozottak a rendszer erőforrásai, az Aspose.Slides-t úgy tervezték, hogy hatékonyan kezelje a nagyméretű prezentációkat.
-5. **Feldolgozhatok kötegelt feldolgozással több prezentációt egyszerre?**
-   - Igen, implementáljon ciklusokat vagy párhuzamos feldolgozási technikákat több fájl kezelésére.
+
+**Mi van, ha a diáim átméretezés után is zsúfoltak?**  
+Fontolja meg a diák tartalmának egyszerűsítését, vagy további diák használatát az áttekinthetőség érdekében.
+
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose különféle platformokhoz kínál könyvtárakat, beleértve a Java és a Python nyelvet is.
+
+**Hogyan kezelhetem a különböző képarányokat a diaméretek beállításakor?**  
+Használd a `SlideSizeScaleType` lehetőségek a tartalom méretezésének megfelelő beállításához.
+
+**Van-e korlátozás az Aspose.Slides által feldolgozható diák számára?**  
+Bár technikailag korlátozottak a rendszer erőforrásai, az Aspose.Slides-t úgy tervezték, hogy hatékonyan kezelje a nagyméretű prezentációkat.
+
+**Feldolgozhatok kötegelt feldolgozással több prezentációt egyszerre?**  
+Igen, implementáljon ciklusokat vagy párhuzamos feldolgozási technikákat több fájl kezelésére.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

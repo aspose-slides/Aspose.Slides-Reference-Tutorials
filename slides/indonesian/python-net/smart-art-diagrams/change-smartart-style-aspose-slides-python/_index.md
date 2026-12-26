@@ -100,16 +100,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengubah gaya SmartArt
 Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi lebih banyak fitur pustaka Aspose.Slides atau mengintegrasikannya ke dalam proyek yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram.
-2. **Bagaimana saya bisa memulai uji coba gratis Aspose.Slides?**
-   - Unduh versi uji coba dari [Rilis Aspose](https://releases.aspose.com/slides/python-net/).
-3. **Jenis gaya SmartArt apa yang dapat saya ubah?**
-   - Berbagai gaya termasuk SIMPLE_FILL, CARTOON, dan banyak lagi.
-4. **Bisakah saya memodifikasi elemen PowerPoint lainnya menggunakan Aspose.Slides?**
-   - Ya, Anda dapat memanipulasi teks, gambar, bentuk, animasi, dll.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide secara selektif dan kelola penggunaan memori dengan hati-hati.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram.
+
+**Bagaimana saya bisa memulai uji coba gratis Aspose.Slides?**  
+Unduh versi uji coba dari [Rilis Aspose](https://releases.aspose.com/slides/python-net/).
+
+**Jenis gaya SmartArt apa yang dapat saya ubah?**  
+Berbagai gaya termasuk SIMPLE_FILL, CARTOON, dan banyak lagi.
+
+**Bisakah saya memodifikasi elemen PowerPoint lainnya menggunakan Aspose.Slides?**  
+Ya, Anda dapat memanipulasi teks, gambar, bentuk, animasi, dll.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide secara selektif dan kelola penggunaan memori dengan hati-hati.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

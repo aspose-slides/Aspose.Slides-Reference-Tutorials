@@ -143,16 +143,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo, 
 **Các bước tiếp theo:** Khám phá các tính năng bổ sung của Aspose.Slides để nâng cao bài thuyết trình của bạn hơn nữa!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm SmartArt vào trang chiếu mới không?**
-   - Có, bạn có thể tạo một slide mới rồi thêm SmartArt như minh họa ở trên.
-2. **Có những kiểu bố cục nào dành cho SmartArt?**
-   - Aspose.Slides cung cấp nhiều bố cục khác nhau như BasicBlockList, BasicProcess, v.v.
-3. **Làm thế nào để đảm bảo tệp thuyết trình của tôi được lưu đúng cách?**
-   - Luôn luôn sử dụng `presentation.save(outputPath, SaveFormat.Pptx);` với đường dẫn và định dạng hợp lệ.
-4. **Tôi phải làm gì nếu SmartArt không xuất hiện trên trang chiếu của tôi?**
-   - Kiểm tra lại kích thước và vị trí; đảm bảo chúng nằm trong ranh giới của slide.
-5. **Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Slides bằng cách nào?**
-   - Ghé thăm họ [tài liệu chính thức](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Tôi có thể thêm SmartArt vào trang chiếu mới không?**  
+Có, bạn có thể tạo một slide mới rồi thêm SmartArt như minh họa ở trên.
+
+**Có những kiểu bố cục nào dành cho SmartArt?**  
+Aspose.Slides cung cấp nhiều bố cục khác nhau như BasicBlockList, BasicProcess, v.v.
+
+**Làm thế nào để đảm bảo tệp thuyết trình của tôi được lưu đúng cách?**  
+Luôn luôn sử dụng `presentation.save(outputPath, SaveFormat.Pptx);` với đường dẫn và định dạng hợp lệ.
+
+**Tôi phải làm gì nếu SmartArt không xuất hiện trên trang chiếu của tôi?**  
+Kiểm tra lại kích thước và vị trí; đảm bảo chúng nằm trong ranh giới của slide.
+
+**Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Slides bằng cách nào?**  
+Ghé thăm họ [tài liệu chính thức](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

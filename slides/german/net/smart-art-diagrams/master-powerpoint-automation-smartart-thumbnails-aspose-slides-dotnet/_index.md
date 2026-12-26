@@ -134,20 +134,20 @@ Sind Sie bereit, Ihre PowerPoint-Automatisierungsfähigkeiten auf die nächste S
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek, mit der Entwickler PowerPoint-Präsentationen programmgesteuert erstellen, ändern und konvertieren können.
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek, mit der Entwickler PowerPoint-Präsentationen programmgesteuert erstellen, ändern und konvertieren können.
 
-2. **Kann ich Aspose.Slides mit anderen Programmiersprachen verwenden?**
-   - Ja, es unterstützt mehrere Plattformen, darunter Java, C++ und mehr.
+**Kann ich Aspose.Slides mit anderen Programmiersprachen verwenden?**  
+Ja, es unterstützt mehrere Plattformen, darunter Java, C++ und mehr.
 
-3. **Wie gehe ich effizient mit großen Präsentationsdateien um?**
-   - Verwenden Sie die empfohlenen Leistungstipps, um die Speichernutzung zu verwalten und die Verarbeitungszeiten zu optimieren.
+**Wie gehe ich effizient mit großen Präsentationsdateien um?**  
+Verwenden Sie die empfohlenen Leistungstipps, um die Speichernutzung zu verwalten und die Verarbeitungszeiten zu optimieren.
 
-4. **Welche SmartArt-Layouts sind in Aspose.Slides verfügbar?**
-   - Für unterschiedliche Designanforderungen können verschiedene Layouts wie BasicCycle, BlockList usw. verwendet werden.
+**Welche SmartArt-Layouts sind in Aspose.Slides verfügbar?**  
+Für unterschiedliche Designanforderungen können verschiedene Layouts wie BasicCycle, BlockList usw. verwendet werden.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Besuchen Sie die offizielle [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/net/) und Foren für weitere Unterstützung.
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen Sie die offizielle [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/net/) und Foren für weitere Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

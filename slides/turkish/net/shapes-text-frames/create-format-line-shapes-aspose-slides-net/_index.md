@@ -160,9 +160,12 @@ Bu kılavuzu takip ederek, Aspose.Slides kullanarak .NET'te çizgi şekillerinin
 Sonraki adımlar diğer şekil tiplerini keşfetmeyi veya sunum oluşturmayı mevcut uygulamalarınıza entegre etmeyi içerebilir. Bu teknikleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını programlı olarak düzenlemelerine olanak tanıyan bir kütüphanedir.
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   Kurulum bölümünde anlatıldığı gibi NuGet, Paket Yöneticisi Konsolu veya .NET CLI aracılığıyla yükleyin.
-3. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
+
+**Aspose.Slides for .NET nedir?**  
+Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını programlı olarak düzenlemelerine olanak tanıyan bir kütüphanedir.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde anlatıldığı gibi NuGet, Paket Yöneticisi Konsolu veya .NET CLI aracılığıyla yükleyin.
+
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.

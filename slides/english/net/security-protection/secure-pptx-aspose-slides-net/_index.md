@@ -147,16 +147,21 @@ As a next step, consider exploring advanced features of Aspose.Slides, such as s
 **Call-to-Action**: Implement these security measures in your current projects today and observe the difference it makes!
 
 ## FAQ Section
-1. **How do I update an existing presentation with a password?**
-   - Load the presentation using Aspose.Slides, apply the `Encrypt` method, then save it.
-2. **Can I remove password protection from document properties?**
-   - Yes, use the `DecryptDocumentProperties` method to remove password protection.
-3. **What are common issues when saving presentations?**
-   - Ensure file paths are correct and permissions are set for writing files.
-4. **Is Aspose.Slides compatible with all .NET versions?**
-   - It supports multiple .NET frameworks, including .NET Core and .NET 5+.
-5. **How do I troubleshoot encryption errors in my presentations?**
-   - Check that the password is correct and there are no typos or syntax issues in your code.
+
+**How do I update an existing presentation with a password?**  
+Load the presentation using Aspose.Slides, apply the `Encrypt` method, then save it.
+
+**Can I remove password protection from document properties?**  
+Yes, use the `DecryptDocumentProperties` method to remove password protection.
+
+**What are common issues when saving presentations?**  
+Ensure file paths are correct and permissions are set for writing files.
+
+**Is Aspose.Slides compatible with all .NET versions?**  
+It supports multiple .NET frameworks, including .NET Core and .NET 5+.
+
+**How do I troubleshoot encryption errors in my presentations?**  
+Check that the password is correct and there are no typos or syntax issues in your code.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for .NET Documentation](https://reference.aspose.com/slides/net/)

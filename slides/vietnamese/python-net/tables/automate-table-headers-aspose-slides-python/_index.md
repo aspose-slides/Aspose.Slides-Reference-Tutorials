@@ -135,16 +135,20 @@ Khám phá thêm các chức năng của Aspose.Slides để nâng cao kỹ năn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Đây là thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng tập lệnh này với các phiên bản tệp PowerPoint khác nhau không?**
-   - Có, miễn là định dạng tệp tương thích với Aspose.Slides.
-3. **Nếu bảng của tôi không có tiêu đề thì sao?**
-   - Tập lệnh sẽ đặt hàng đầu tiên làm tiêu đề dựa trên vị trí của nó.
-4. **Làm thế nào để xử lý nhiều slide có bảng?**
-   - Sửa đổi tập lệnh để lặp lại tất cả các slide trong bài thuyết trình.
-5. **Có hạn chế nào khi sử dụng Aspose.Slides cho Python không?**
-   - Kiểm tra tài liệu chính thức để biết các trường hợp sử dụng và hạn chế cụ thể.
+**Aspose.Slides cho Python là gì?**  
+Đây là thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng tập lệnh này với các phiên bản tệp PowerPoint khác nhau không?**  
+Có, miễn là định dạng tệp tương thích với Aspose.Slides.
+
+**Nếu bảng của tôi không có tiêu đề thì sao?**  
+Tập lệnh sẽ đặt hàng đầu tiên làm tiêu đề dựa trên vị trí của nó.
+
+**Làm thế nào để xử lý nhiều slide có bảng?**  
+Sửa đổi tập lệnh để lặp lại tất cả các slide trong bài thuyết trình.
+
+**Có hạn chế nào khi sử dụng Aspose.Slides cho Python không?**  
+Kiểm tra tài liệu chính thức để biết các trường hợp sử dụng và hạn chế cụ thể.
 
 ## Tài nguyên
 

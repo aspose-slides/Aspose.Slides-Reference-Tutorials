@@ -103,16 +103,21 @@ Seguindo este guia, você agora tem o conhecimento necessário para converter ap
 Para explorar mais a fundo, considere experimentar outros recursos oferecidos pelo Aspose.Slides ou integrá-lo a outros sistemas de processamento de dados em seus projetos. Não hesite em experimentar esta solução em seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa que permite manipular apresentações do PowerPoint em aplicativos Python.
-2. **Como instalo o Aspose.Slides?**
-   - Use o comando `pip install aspose.slides`.
-3. **Posso converter slides sem slides ocultos?**
-   - Sim, basta definir `pdf_options.show_hidden_slides = False`.
-4. **Esse recurso está disponível gratuitamente?**
-   - Uma versão de teste está disponível com recursos limitados.
-5. **O que devo fazer se minha conversão falhar?**
-   - Verifique os caminhos dos seus arquivos e certifique-se de que você tenha uma licença válida, se necessário.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa que permite manipular apresentações do PowerPoint em aplicativos Python.
+
+**Como instalo o Aspose.Slides?**  
+Use o comando `pip install aspose.slides`.
+
+**Posso converter slides sem slides ocultos?**  
+Sim, basta definir `pdf_options.show_hidden_slides = False`.
+
+**Esse recurso está disponível gratuitamente?**  
+Uma versão de teste está disponível com recursos limitados.
+
+**O que devo fazer se minha conversão falhar?**  
+Verifique os caminhos dos seus arquivos e certifique-se de que você tenha uma licença válida, se necessário.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -134,16 +134,21 @@ Diese Anleitung beschreibt, wie Sie mit Aspose.Slides für Python benutzerdefini
 Versuchen Sie, diese Lösungen in Ihrem nächsten Präsentationsprojekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen mit Python.
-2. **Wie kann ich mit Aspose.Slides beginnen?**
-   - Beginnen Sie mit der Installation über Pip: `pip install aspose.slides`.
-3. **Kann ich jedem Platzhaltertyp benutzerdefinierten Text hinzufügen?**
-   - Ja, Sie können verschiedene Arten von Platzhaltern wie Titel und Untertitel ansprechen.
-4. **Welche Lizenzoptionen gibt es für Aspose.Slides?**
-   - Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen zur Evaluierung oder der Kauf eines Abonnements für die erweiterte Nutzung.
-5. **Wie verarbeite ich große Präsentationen effizient in Python?**
-   - Optimieren Sie Ihr Skript, indem Sie Ressourcen sorgfältig verwalten und effiziente Codierungspraktiken verwenden.
+
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen mit Python.
+
+**Wie kann ich mit Aspose.Slides beginnen?**  
+Beginnen Sie mit der Installation über Pip: `pip install aspose.slides`.
+
+**Kann ich jedem Platzhaltertyp benutzerdefinierten Text hinzufügen?**  
+Ja, Sie können verschiedene Arten von Platzhaltern wie Titel und Untertitel ansprechen.
+
+**Welche Lizenzoptionen gibt es für Aspose.Slides?**  
+Zu den Optionen gehören eine kostenlose Testversion, temporäre Lizenzen zur Evaluierung oder der Kauf eines Abonnements für die erweiterte Nutzung.
+
+**Wie verarbeite ich große Präsentationen effizient in Python?**  
+Optimieren Sie Ihr Skript, indem Sie Ressourcen sorgfältig verwalten und effiziente Codierungspraktiken verwenden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

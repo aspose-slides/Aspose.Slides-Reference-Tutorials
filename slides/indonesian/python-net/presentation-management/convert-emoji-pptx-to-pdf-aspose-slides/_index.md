@@ -122,16 +122,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi presentasi PowerPoin
 Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` di terminal atau command prompt Anda.
-2. **Format file apa yang dapat saya konversi menggunakan Aspose.Slides?**
-   - Terutama file PowerPoint (PPTX), dengan opsi untuk mengekspor ke PDF, format gambar, dll.
-3. **Dapatkah saya menggunakan emoji dalam presentasi saya saat mengonversi ke PDF?**
-   - Ya, Aspose.Slides menangani rendering emoji dengan lancar selama konversi.
-4. **Apakah saya memerlukan lisensi berbayar untuk fitur dasar?**
-   - Anda dapat mencoba versi uji coba gratis dengan akses terbatas; pembelian diperlukan untuk fungsionalitas penuh.
-5. **Bagaimana jika keluaran PDF tidak menampilkan emoji dengan benar?**
-   - Pastikan pustaka Aspose.Slides Anda mutakhir dan verifikasi bahwa Anda telah menetapkan format penyimpanan yang benar.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di terminal atau command prompt Anda.
+
+**Format file apa yang dapat saya konversi menggunakan Aspose.Slides?**  
+Terutama file PowerPoint (PPTX), dengan opsi untuk mengekspor ke PDF, format gambar, dll.
+
+**Dapatkah saya menggunakan emoji dalam presentasi saya saat mengonversi ke PDF?**  
+Ya, Aspose.Slides menangani rendering emoji dengan lancar selama konversi.
+
+**Apakah saya memerlukan lisensi berbayar untuk fitur dasar?**  
+Anda dapat mencoba versi uji coba gratis dengan akses terbatas; pembelian diperlukan untuk fungsionalitas penuh.
+
+**Bagaimana jika keluaran PDF tidak menampilkan emoji dengan benar?**  
+Pastikan pustaka Aspose.Slides Anda mutakhir dan verifikasi bahwa Anda telah menetapkan format penyimpanan yang benar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

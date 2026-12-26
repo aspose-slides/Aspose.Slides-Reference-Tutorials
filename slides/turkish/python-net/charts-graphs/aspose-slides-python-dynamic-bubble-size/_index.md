@@ -142,16 +142,20 @@ Daha fazlasını keşfetmek için, [Aspose.Slides belgeleri](https://reference.a
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   Python'da PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Genişlik yerine yüksekliği temsil edecek şekilde balon boyutunu nasıl ayarlayabilirim?**
-   Değiştirmek `BubbleSizeRepresentationType.WIDTH` ile `BubbleSizeRepresentationType.HEIGHT`.
-3. **Aspose.Slides'ı diğer dillerle kullanabilir miyim?**
-   Evet, .NET ve Java dahil olmak üzere birden fazla programlama ortamını destekler.
-4. **Aspose.Slides'ı kullanmanın başlıca avantajları nelerdir?**
-   Sunumların sorunsuz bir şekilde oluşturulmasını, değiştirilmesini ve dışa aktarılmasını otomatikleştirir.
-5. **Python için Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-   Ücretsiz deneme sürümü mevcuttur; ancak ticari kullanım için lisans satın alınması gerekir.
+**Aspose.Slides nedir?**  
+Python'da PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Genişlik yerine yüksekliği temsil edecek şekilde balon boyutunu nasıl ayarlayabilirim?**  
+Değiştirmek `BubbleSizeRepresentationType.WIDTH` ile `BubbleSizeRepresentationType.HEIGHT`.
+
+**Aspose.Slides'ı diğer dillerle kullanabilir miyim?**  
+Evet, .NET ve Java dahil olmak üzere birden fazla programlama ortamını destekler.
+
+**Aspose.Slides'ı kullanmanın başlıca avantajları nelerdir?**  
+Sunumların sorunsuz bir şekilde oluşturulmasını, değiştirilmesini ve dışa aktarılmasını otomatikleştirir.
+
+**Python için Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur; ancak ticari kullanım için lisans satın alınması gerekir.
 
 ## Kaynaklar
 

@@ -150,16 +150,21 @@ Przyjrzeliśmy się, jak Aspose.Slides for Python może automatyzować zmiany ra
 **Następne kroki**: Spróbuj zintegrować te techniki ze swoimi projektami lub zapoznaj się z dodatkowymi funkcjonalnościami w bibliotece Aspose.Slides.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` w wierszu poleceń, aby dodać go do środowiska.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na pełny dostęp.
-3. **Jakie są główne korzyści ze stosowania automatycznego dopasowania ramek tekstowych?**
-   - Zapewnia spójne i profesjonalnie wyglądające prezentacje, automatycznie dostosowując tekst do kształtów.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Obsługuje odczyt i zapis w różnych formatach, ale zawsze należy sprawdzić kompatybilność z konkretnymi wersjami plików, z którymi pracujesz.
-5. **Jak mogę zoptymalizować wydajność korzystając z dużych plików?**
-   - Zarządzaj zasobami mądrze, pozbywaj się nieużywanych obiektów i profiluj swój kod w celu zwiększenia wydajności.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` w wierszu poleceń, aby dodać go do środowiska.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na pełny dostęp.
+
+**Jakie są główne korzyści ze stosowania automatycznego dopasowania ramek tekstowych?**  
+Zapewnia spójne i profesjonalnie wyglądające prezentacje, automatycznie dostosowując tekst do kształtów.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Obsługuje odczyt i zapis w różnych formatach, ale zawsze należy sprawdzić kompatybilność z konkretnymi wersjami plików, z którymi pracujesz.
+
+**Jak mogę zoptymalizować wydajność korzystając z dużych plików?**  
+Zarządzaj zasobami mądrze, pozbywaj się nieużywanych obiektów i profiluj swój kod w celu zwiększenia wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

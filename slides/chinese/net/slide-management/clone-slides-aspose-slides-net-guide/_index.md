@@ -134,20 +134,20 @@ using Aspose.Slides;
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 用于在 .NET 应用程序中以编程方式操作 PowerPoint 演示文稿的库。
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中以编程方式操作 PowerPoint 演示文稿的库。
 
-2. **如何使用 C# 克隆幻灯片？**
-   - 使用 `AddClone` 方法来自 `ISlideCollection` 班级。
+**如何使用 C# 克隆幻灯片？**  
+使用 `AddClone` 方法来自 `ISlideCollection` 班级。
 
-3. **我可以一次克隆多张幻灯片吗？**
-   - 是的，您可以迭代一系列幻灯片并根据需要克隆它们。
+**我可以一次克隆多张幻灯片吗？**  
+是的，您可以迭代一系列幻灯片并根据需要克隆它们。
 
-4. **克隆幻灯片时常见的问题有哪些？**
-   - 不正确的文件路径或缺少依赖项可能会导致错误。
+**克隆幻灯片时常见的问题有哪些？**  
+不正确的文件路径或缺少依赖项可能会导致错误。
 
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 查看 [Aspose 的文档](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+查看 [Aspose 的文档](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
 
 ## 资源
 

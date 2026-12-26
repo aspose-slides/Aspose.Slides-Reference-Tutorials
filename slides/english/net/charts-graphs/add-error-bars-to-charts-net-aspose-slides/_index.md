@@ -139,16 +139,21 @@ In this tutorial, we explored how to add error bars to charts in .NET applicatio
 - Integrate this functionality into larger projects to enhance data presentations dynamically.
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET used for?**
-   - It's a powerful library for creating and manipulating PowerPoint presentations programmatically.
-2. **How do I apply different types of error bars?**
-   - You can set `ValueType` to Fixed or Percentage based on your data requirements.
-3. **Can I add error bars to all chart types in Aspose.Slides?**
-   - Error bars are typically supported for line, scatter, and bubble charts.
-4. **What should I do if my error bars don't appear?**
-   - Ensure that `IsVisible` is set to true and check your series data path.
-5. **How can I get help with Aspose.Slides issues?**
-   - Visit the [Aspose support forum](https://forum.aspose.com/c/slides/11) for assistance.
+
+**What is Aspose.Slides for .NET used for?**  
+It's a powerful library for creating and manipulating PowerPoint presentations programmatically.
+
+**How do I apply different types of error bars?**  
+You can set `ValueType` to Fixed or Percentage based on your data requirements.
+
+**Can I add error bars to all chart types in Aspose.Slides?**  
+Error bars are typically supported for line, scatter, and bubble charts.
+
+**What should I do if my error bars don't appear?**  
+Ensure that `IsVisible` is set to true and check your series data path.
+
+**How can I get help with Aspose.Slides issues?**  
+Visit the [Aspose support forum](https://forum.aspose.com/c/slides/11) for assistance.
 
 ## Resources
 - **Documentation:** Explore more at [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

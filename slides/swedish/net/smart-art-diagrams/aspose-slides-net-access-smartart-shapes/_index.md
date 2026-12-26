@@ -140,20 +140,20 @@ Utforska ytterligare funktioner i Aspose.Slides genom att kolla in [dokumentatio
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**  
-   Det är ett bibliotek som låter utvecklare skapa, redigera, konvertera och manipulera PowerPoint-presentationer programmatiskt med hjälp av C# och andra .NET-språk.
+**Vad är Aspose.Slides för .NET?**  
+Det är ett bibliotek som låter utvecklare skapa, redigera, konvertera och manipulera PowerPoint-presentationer programmatiskt med hjälp av C# och andra .NET-språk.
 
-2. **Kan jag använda Aspose.Slides utan att köpa det?**  
-   Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för utvärderingsändamål.
+**Kan jag använda Aspose.Slides utan att köpa det?**  
+Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för utvärderingsändamål.
 
-3. **Hur uppdaterar jag SmartArt-innehåll programmatiskt?**  
-   När du har öppnat SmartArt-formen enligt beskrivningen kan du använda olika metoder som tillhandahålls av `ISmartArt` att ändra dess innehåll.
+**Hur uppdaterar jag SmartArt-innehåll programmatiskt?**  
+När du har öppnat SmartArt-formen enligt beskrivningen kan du använda olika metoder som tillhandahålls av `ISmartArt` att ändra dess innehåll.
 
-4. **Vilka filformat stöder Aspose.Slides?**  
-   Den stöder ett brett utbud av presentationsformat, inklusive PPT, PPTX och ODP.
+**Vilka filformat stöder Aspose.Slides?**  
+Den stöder ett brett utbud av presentationsformat, inklusive PPT, PPTX och ODP.
 
-5. **Finns det några begränsningar med testversionen?**  
-   Testversionen kan ha vissa begränsningar, som vattenstämpel eller funktionsbegränsningar, för att utvärdera bibliotekets fulla kapacitet.
+**Finns det några begränsningar med testversionen?**  
+Testversionen kan ha vissa begränsningar, som vattenstämpel eller funktionsbegränsningar, för att utvärdera bibliotekets fulla kapacitet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

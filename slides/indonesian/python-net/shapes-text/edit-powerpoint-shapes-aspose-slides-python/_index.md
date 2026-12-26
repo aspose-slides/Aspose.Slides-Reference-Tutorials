@@ -178,20 +178,20 @@ Cobalah terapkan apa yang telah Anda pelajari pada proyek nyata atau buat templa
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides`.
 
-2. **Bisakah saya mengedit bentuk tanpa memodifikasi jalur aslinya?**
-   - Ya, Anda dapat melapisi jalur baru sambil tetap mempertahankan jalur asli.
+**Bisakah saya mengedit bentuk tanpa memodifikasi jalur aslinya?**  
+Ya, Anda dapat melapisi jalur baru sambil tetap mempertahankan jalur asli.
 
-3. **Apa saja masalah umum saat mengedit geometri bentuk?**
-   - Pastikan jalur diformat dengan benar dan kompatibel dengan dimensi slide.
+**Apa saja masalah umum saat mengedit geometri bentuk?**  
+Pastikan jalur diformat dengan benar dan kompatibel dengan dimensi slide.
 
-4. **Bagaimana cara menangani banyak slide?**
-   - Ulangi terus `pres.slides` untuk menerapkan perubahan pada semua slide.
+**Bagaimana cara menangani banyak slide?**  
+Ulangi terus `pres.slides` untuk menerapkan perubahan pada semua slide.
 
-5. **Bisakah saya menggunakan ShapeUtil untuk grafik non-teks?**
-   - Tentu saja! Buat bentuk atau diagram khusus menggunakan teknik serupa.
+**Bisakah saya menggunakan ShapeUtil untuk grafik non-teks?**  
+Tentu saja! Buat bentuk atau diagram khusus menggunakan teknik serupa.
 
 ## Sumber daya
 

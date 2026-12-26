@@ -140,20 +140,20 @@ g using (Presentation presentation = new Presentation())
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 PowerPoint 파일을 프로그래밍 방식으로 만들고 조작할 수 있는 라이브러리입니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 PowerPoint 파일을 프로그래밍 방식으로 만들고 조작할 수 있는 라이브러리입니다.
 
-2. **모든 SmartArt 레이아웃 유형의 상태를 되돌릴 수 있나요?**
-   - 네, 선택한 레이아웃이 방향 반전을 지원하는 경우에 한합니다.
+**모든 SmartArt 레이아웃 유형의 상태를 되돌릴 수 있나요?**  
+네, 선택한 레이아웃이 방향 반전을 지원하는 경우에 한합니다.
 
-3. **Aspose.Slides의 문제를 해결하려면 어떻게 해야 하나요?**
-   - 해결책과 지원은 공식 문서나 포럼에서 확인하세요.
+**Aspose.Slides의 문제를 해결하려면 어떻게 해야 하나요?**  
+해결책과 지원은 공식 문서나 포럼에서 확인하세요.
 
-4. **슬라이드당 SmartArt 그래픽의 수에 제한이 있나요?**
-   - 특별히 그렇지는 않지만, 전반적인 콘텐츠 복잡성에 따라 성능이 달라질 수 있습니다.
+**슬라이드당 SmartArt 그래픽의 수에 제한이 있나요?**  
+특별히 그렇지는 않지만, 전반적인 콘텐츠 복잡성에 따라 성능이 달라질 수 있습니다.
 
-5. **Aspose.Slides 기능에 대해 자세히 알아볼 수 있는 가장 좋은 방법은 무엇입니까?**
-   - 탐색하다 [공식 문서](https://reference.aspose.com/slides/net/) 샘플 프로젝트를 통해 실험해보세요.
+**Aspose.Slides 기능에 대해 자세히 알아볼 수 있는 가장 좋은 방법은 무엇입니까?**  
+탐색하다 [공식 문서](https://reference.aspose.com/slides/net/) 샘플 프로젝트를 통해 실험해보세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/)

@@ -189,16 +189,20 @@ Não hesite em aplicar essas técnicas em seus projetos e veja como elas aumenta
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para atualizar o URL de um hiperlink depois que ele foi definido?**
-   - Acesse a porção novamente e modifique o `HyperlinkClick` propriedade.
-2. **Posso adicionar hiperlinks a elementos não textuais no Aspose.Slides?**
-   - Atualmente, os hiperlinks são suportados principalmente para quadros de texto.
-3. **que acontece se eu tentar remover um slide que não existe?**
-   - A operação é ignorada sem erro; certifique-se de que suas verificações de índice sejam precisas.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Utilize os recursos de gerenciamento de memória do Aspose.Slides, como streaming.
-5. **Existe um limite para o número de slides ou hiperlinks em uma apresentação?**
-   - Geralmente, não há limites rígidos, mas o desempenho pode diminuir com apresentações excessivamente grandes.
+**Como faço para atualizar o URL de um hiperlink depois que ele foi definido?**  
+Acesse a porção novamente e modifique o `HyperlinkClick` propriedade.
+
+**Posso adicionar hiperlinks a elementos não textuais no Aspose.Slides?**  
+Atualmente, os hiperlinks são suportados principalmente para quadros de texto.
+
+**que acontece se eu tentar remover um slide que não existe?**  
+A operação é ignorada sem erro; certifique-se de que suas verificações de índice sejam precisas.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Utilize os recursos de gerenciamento de memória do Aspose.Slides, como streaming.
+
+**Existe um limite para o número de slides ou hiperlinks em uma apresentação?**  
+Geralmente, não há limites rígidos, mas o desempenho pode diminuir com apresentações excessivamente grandes.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

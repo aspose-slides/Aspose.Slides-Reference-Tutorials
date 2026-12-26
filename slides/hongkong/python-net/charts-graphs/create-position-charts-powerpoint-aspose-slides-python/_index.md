@@ -140,16 +140,21 @@ pres.save(
 準備好將您的技能付諸實踐了嗎？嘗試在您的下一個專案中實施這些技術！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 在你的終端中。
-2. **我可以進一步自訂圖表顏色和形狀嗎？**
-   - 是的，探索其他屬性 [API 文件](https://reference。aspose.com/slides/python-net/).
-3. **設定資料標籤位置時有哪些常見問題？**
-   - 確保標籤不重疊；調整 `position` 設定以便清晰起見。
-4. **如何有效處理大型資料集？**
-   - 使用資料過濾和區塊處理來有效地管理資源。
-5. **我在哪裡可以找到更多圖表類型來進行實驗？**
-   - 請參閱 [Aspose Charts指南](https://reference。aspose.com/slides/python-net/).
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 在你的終端中。
+
+**我可以進一步自訂圖表顏色和形狀嗎？**  
+是的，探索其他屬性 [API 文件](https://reference。aspose.com/slides/python-net/).
+
+**設定資料標籤位置時有哪些常見問題？**  
+確保標籤不重疊；調整 `position` 設定以便清晰起見。
+
+**如何有效處理大型資料集？**  
+使用資料過濾和區塊處理來有效地管理資源。
+
+**我在哪裡可以找到更多圖表類型來進行實驗？**  
+請參閱 [Aspose Charts指南](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - **文件**：綜合指南和 API 參考可在 [Aspose Slides 文檔](https://reference。aspose.com/slides/python-net/).

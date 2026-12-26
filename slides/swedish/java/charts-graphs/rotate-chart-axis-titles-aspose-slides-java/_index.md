@@ -94,16 +94,22 @@ Att följa bästa praxis hjälper till att bibehålla optimal prestanda när du 
 den här handledningen har vi gått igenom hur man roterar diagramaxeltitlar med Aspose.Slides för Java. Den här funktionen kan avsevärt förbättra den visuella effekten av dina PowerPoint-presentationer. För att fortsätta utforska fler funktioner, kolla in [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).
 **Nästa steg**Experimentera med olika diagramtyper och konfigurationer för att upptäcka nya sätt att förbättra dina presentationer.
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett bibliotek för att skapa, modifiera och konvertera PowerPoint-filer i Java-program.
-2. **Hur roterar jag andra element förutom axeltitlar?**
-   - Använd liknande metoder för textblockformatering på olika bildobjekt.
-3. **Kan den här funktionen användas med äldre versioner av Aspose.Slides?**
-   - Kontrollera om möjligt dokumentationen för versionsspecifika funktioner och kompatibilitet.
-4. **Vad händer om mitt diagram inte visas efter att jag har sparat?**
-   - Se till att alla resurser hanteras korrekt och sparas inom try-finally-block.
-5. **Hur roterar jag titlar på horisontella axlar?**
-   - Tillämpa liknande metoder på `HorizontalAxis` objektet i ditt diagram.
+
+**Vad är Aspose.Slides för Java?**  
+Ett bibliotek för att skapa, modifiera och konvertera PowerPoint-filer i Java-program.
+
+**Hur roterar jag andra element förutom axeltitlar?**  
+Använd liknande metoder för textblockformatering på olika bildobjekt.
+
+**Kan den här funktionen användas med äldre versioner av Aspose.Slides?**  
+Kontrollera om möjligt dokumentationen för versionsspecifika funktioner och kompatibilitet.
+
+**Vad händer om mitt diagram inte visas efter att jag har sparat?**  
+Se till att alla resurser hanteras korrekt och sparas inom try-finally-block.
+
+**Hur roterar jag titlar på horisontella axlar?**  
+Tillämpa liknande metoder på `HorizontalAxis` objektet i ditt diagram.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)

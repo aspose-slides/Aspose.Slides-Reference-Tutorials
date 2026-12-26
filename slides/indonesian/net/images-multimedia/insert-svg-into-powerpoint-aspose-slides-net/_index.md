@@ -116,20 +116,20 @@ Jelajahi lebih jauh dengan mempelajari dokumentasi Aspose.Slides yang luas dan b
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan berkas SVG dari web?**
-   - Ya, selama Anda memiliki akses ke URL berkas dan izin yang tepat.
+**Bisakah saya menggunakan berkas SVG dari web?**  
+Ya, selama Anda memiliki akses ke URL berkas dan izin yang tepat.
 
-2. **Bagaimana jika SVG saya tidak ditampilkan dengan benar?**
-   - Periksa elemen SVG yang tidak didukung atau atribut yang tidak kompatibel dengan format PowerPoint.
+**Bagaimana jika SVG saya tidak ditampilkan dengan benar?**  
+Periksa elemen SVG yang tidak didukung atau atribut yang tidak kompatibel dengan format PowerPoint.
 
-3. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Tersedia dalam uji coba gratis, tetapi fitur lengkap memerlukan pembelian lisensi.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Tersedia dalam uji coba gratis, tetapi fitur lengkap memerlukan pembelian lisensi.
 
-4. **Bisakah saya memproses beberapa SVG secara batch menjadi slide?**
-   - Ya, modifikasi kode untuk mengulang beberapa file SVG dan menambahkannya ke slide yang berbeda.
+**Bisakah saya memproses beberapa SVG secara batch menjadi slide?**  
+Ya, modifikasi kode untuk mengulang beberapa file SVG dan menambahkannya ke slide yang berbeda.
 
-5. **Bagaimana cara menangani presentasi besar dengan banyak gambar?**
-   - Optimalkan file SVG Anda dan kelola penggunaan memori secara efektif dengan membuang sumber daya segera.
+**Bagaimana cara menangani presentasi besar dengan banyak gambar?**  
+Optimalkan file SVG Anda dan kelola penggunaan memori secara efektif dengan membuang sumber daya segera.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

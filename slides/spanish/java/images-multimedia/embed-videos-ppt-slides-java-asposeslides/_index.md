@@ -139,16 +139,21 @@ Siguiendo esta guía, has aprendido a crear directorios si no existen e incrusta
 Explora más funciones de Aspose.Slides visitando el [Documentación de Aspose](https://reference.aspose.com/slides/java/)Experimente con diferentes elementos multimedia para mejorar aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?** 
-   Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
-2. **¿Cómo manejo archivos de vídeo grandes al incorporarlos en diapositivas?**
-   Optimice el tamaño de los archivos de vídeo y utilice formatos eficientes para garantizar un rendimiento fluido.
-3. **¿Puedo personalizar la configuración de reproducción de vídeos incrustados?**
-   Sí, Aspose.Slides te permite configurar varias opciones de reproducción como reproducción automática y control de volumen.
-4. **¿Qué pasa si la creación de mi directorio falla debido a problemas de permisos?**
-   Asegúrese de que su aplicación tenga los permisos necesarios o maneje las excepciones adecuadamente en su código.
-5. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar la presentación?**
-   Utilice las capacidades de renderizado de Aspose.Slides para obtener una vista previa de las diapositivas dentro de su entorno Java.
+
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
+
+**¿Cómo manejo archivos de vídeo grandes al incorporarlos en diapositivas?**  
+Optimice el tamaño de los archivos de vídeo y utilice formatos eficientes para garantizar un rendimiento fluido.
+
+**¿Puedo personalizar la configuración de reproducción de vídeos incrustados?**  
+Sí, Aspose.Slides te permite configurar varias opciones de reproducción como reproducción automática y control de volumen.
+
+**¿Qué pasa si la creación de mi directorio falla debido a problemas de permisos?**  
+Asegúrese de que su aplicación tenga los permisos necesarios o maneje las excepciones adecuadamente en su código.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar la presentación?**  
+Utilice las capacidades de renderizado de Aspose.Slides para obtener una vista previa de las diapositivas dentro de su entorno Java.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

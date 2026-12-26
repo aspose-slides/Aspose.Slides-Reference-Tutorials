@@ -165,16 +165,21 @@ Vous savez maintenant comment créer et personnaliser des graphiques dans des pr
 - Intégrez Aspose.Slides dans les applications .NET existantes pour la génération automatisée de rapports.
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Slides ?**
-   - Il est utilisé pour créer, modifier et gérer des présentations par programmation dans des environnements .NET.
-2. **Puis-je personnaliser les types de graphiques à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez ajouter différents types de graphiques, notamment des graphiques à barres, des graphiques linéaires, des graphiques à secteurs, etc., avec des options de personnalisation disponibles.
-3. **Comment gérer de grands ensembles de données dans les graphiques ?**
-   - Optimisez vos points de données et envisagez de résumer les données pour de meilleures performances.
-4. **Existe-t-il un support pour d’autres formats Microsoft Office ?**
-   - Oui, Aspose.Slides prend en charge la conversion entre différents formats Office comme PowerPoint en PDF.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) est une excellente ressource de soutien et de discussions.
+
+**Quelle est l’utilisation principale d’Aspose.Slides ?**  
+Il est utilisé pour créer, modifier et gérer des présentations par programmation dans des environnements .NET.
+
+**Puis-je personnaliser les types de graphiques à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez ajouter différents types de graphiques, notamment des graphiques à barres, des graphiques linéaires, des graphiques à secteurs, etc., avec des options de personnalisation disponibles.
+
+**Comment gérer de grands ensembles de données dans les graphiques ?**  
+Optimisez vos points de données et envisagez de résumer les données pour de meilleures performances.
+
+**Existe-t-il un support pour d’autres formats Microsoft Office ?**  
+Oui, Aspose.Slides prend en charge la conversion entre différents formats Office comme PowerPoint en PDF.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) est une excellente ressource de soutien et de discussions.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

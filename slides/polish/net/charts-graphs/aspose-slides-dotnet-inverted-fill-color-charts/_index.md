@@ -120,16 +120,22 @@ Przypadki użycia pokazują, jak zintegrowanie tej funkcji może zapewnić wglą
 Teraz wiesz, jak skonfigurować wykres i zaimplementować funkcję odwróconego koloru wypełnienia za pomocą Aspose.Slides dla .NET. Ta funkcjonalność może znacznie zwiększyć możliwości wizualizacji danych w prezentacji. 
 Jeśli chcesz dowiedzieć się więcej, rozważ zintegrowanie wykresów z dynamicznymi prezentacjami lub zapoznaj się z innymi typami wykresów oferowanymi przez Aspose.Slides.
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele serii na wykresie?**
-   - Dodaj każdą serię za pomocą `chart.ChartData.Series.Add` i wypełnij indywidualnymi punktami danych, jak pokazano powyżej.
-2. **Czy mogę dostosować kolor również dla wartości dodatnich?**
-   - Tak, modyfikuj `series.Format.Fill.SolidFillColor.Color` aby ustawić konkretny kolor dla wszystkich wartości nieujemnych.
-3. **Co zrobić, jeśli mój wykres nie wyświetla poprawnie wartości ujemnych?**
-   - Zapewnić `InvertIfNegative` jest ustawiony na true i sprawdź, czy Twoje punkty danych mają poprawnie przypisane wartości ujemne.
-4. **Jak mogę zapisywać prezentacje w różnych formatach?**
-   - Użyj odpowiedniej wartości z `SaveFormat` wyliczanie podczas wywoływania `Save`.
-5. **Czy istnieje sposób na zautomatyzowanie aktualizacji wykresów na podstawie danych na żywo?**
-   - Chociaż Aspose.Slides nie obsługuje wiązania danych na żywo, wykresy można aktualizować programowo, modyfikując punkty danych i zapisując zmiany.
+
+**Jak obsługiwać wiele serii na wykresie?**  
+Dodaj każdą serię za pomocą `chart.ChartData.Series.Add` i wypełnij indywidualnymi punktami danych, jak pokazano powyżej.
+
+**Czy mogę dostosować kolor również dla wartości dodatnich?**  
+Tak, modyfikuj `series.Format.Fill.SolidFillColor.Color` aby ustawić konkretny kolor dla wszystkich wartości nieujemnych.
+
+**Co zrobić, jeśli mój wykres nie wyświetla poprawnie wartości ujemnych?**  
+Zapewnić `InvertIfNegative` jest ustawiony na true i sprawdź, czy Twoje punkty danych mają poprawnie przypisane wartości ujemne.
+
+**Jak mogę zapisywać prezentacje w różnych formatach?**  
+Użyj odpowiedniej wartości z `SaveFormat` wyliczanie podczas wywoływania `Save`.
+
+**Czy istnieje sposób na zautomatyzowanie aktualizacji wykresów na podstawie danych na żywo?**  
+Chociaż Aspose.Slides nie obsługuje wiązania danych na żywo, wykresy można aktualizować programowo, modyfikując punkty danych i zapisując zmiany.
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 - **Pobierać**:Otrzymaj najnowsze wydania z [Wydania Aspose](https://releases.aspose.com/slides/net/).

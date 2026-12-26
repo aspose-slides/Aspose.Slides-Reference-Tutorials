@@ -132,20 +132,20 @@ En este tutorial, aprendiste a aplicar efectos de rotación 3D a formas rectangu
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué versiones de JDK son compatibles con Aspose.Slides para Java 25.4?**
-   - Se recomienda JDK 16 o superior.
+**¿Qué versiones de JDK son compatibles con Aspose.Slides para Java 25.4?**  
+Se recomienda JDK 16 o superior.
 
-2. **¿Cómo puedo obtener una licencia temporal para Aspose.Slides?**
-   - Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Cómo puedo obtener una licencia temporal para Aspose.Slides?**  
+Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
-3. **¿Existe soporte para rotación 3D en formas que no sean rectángulos?**
-   - Sí, se aplican métodos similares a otras autoformas disponibles en Aspose.Slides.
+**¿Existe soporte para rotación 3D en formas que no sean rectángulos?**  
+Sí, se aplican métodos similares a otras autoformas disponibles en Aspose.Slides.
 
-4. **¿Puedo personalizar aún más los efectos de iluminación?**
-   - La biblioteca ofrece varios ajustes preestablecidos de equipos de iluminación y opciones de personalización.
+**¿Puedo personalizar aún más los efectos de iluminación?**  
+La biblioteca ofrece varios ajustes preestablecidos de equipos de iluminación y opciones de personalización.
 
-5. **¿Qué debo hacer si mi presentación no se puede guardar con efectos 3D aplicados?**
-   - Asegúrese de que todos los recursos estén inicializados correctamente y verifique los permisos de la ruta del archivo.
+**¿Qué debo hacer si mi presentación no se puede guardar con efectos 3D aplicados?**  
+Asegúrese de que todos los recursos estén inicializados correctamente y verifique los permisos de la ruta del archivo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

@@ -135,20 +135,21 @@ Menguasai kemampuan untuk mengaktifkan kontrol media di slide PowerPoint dapat m
 Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah terapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for .NET digunakan?**
-   - Aspose.Slides untuk .NET adalah pustaka komprehensif untuk mengelola file PowerPoint secara terprogram, yang memungkinkan pengembang untuk membuat dan memanipulasi slide.
 
-2. **Bagaimana cara mengaktifkan kontrol media dalam presentasi saya menggunakan Aspose.Slides?**
-   - Mengatur `ShowMediaControls` milik `SlideShowSettings` ke `true`.
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Aspose.Slides untuk .NET adalah pustaka komprehensif untuk mengelola file PowerPoint secara terprogram, yang memungkinkan pengembang untuk membuat dan memanipulasi slide.
 
-3. **Bisakah saya menonaktifkan kontrol media setelah diaktifkan?**
-   - Ya, cukup atur saja `ShowMediaControls` ke `false` ketika Anda ingin menyembunyikannya.
+**Bagaimana cara mengaktifkan kontrol media dalam presentasi saya menggunakan Aspose.Slides?**  
+Mengatur `ShowMediaControls` milik `SlideShowSettings` ke `true`.
 
-4. **Apa saja pertimbangan kinerja saat menggunakan Aspose.Slides?**
-   - Optimalkan ukuran presentasi Anda dan kelola sumber daya secara efisien dalam aplikasi .NET Anda.
+**Bisakah saya menonaktifkan kontrol media setelah diaktifkan?**  
+Ya, cukup atur saja `ShowMediaControls` ke `false` ketika Anda ingin menyembunyikannya.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?**
-   - Kunjungi situs resminya [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Apa saja pertimbangan kinerja saat menggunakan Aspose.Slides?**  
+Optimalkan ukuran presentasi Anda dan kelola sumber daya secara efisien dalam aplikasi .NET Anda.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?**  
+Kunjungi situs resminya [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

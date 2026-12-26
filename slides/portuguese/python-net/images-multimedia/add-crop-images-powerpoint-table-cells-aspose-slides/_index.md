@@ -129,16 +129,21 @@ Agora você domina a adição e o corte de imagens dentro de células de tabela 
 **Próximos passos**Experimente diferentes formatos de imagem e explore recursos adicionais do Aspose.Slides para aprimorar ainda mais suas habilidades de apresentação.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, comece com uma licença temporária ou utilize a versão de avaliação.
-2. **Como lidar com diferentes formatos de imagem?**
-   - O Aspose.Slides suporta vários formatos, como JPEG, PNG e GIF. Certifique-se de que suas imagens sejam compatíveis verificando o formato antes de carregá-las.
-3. **É possível ajustar o tamanho da tabela dinamicamente com base no conteúdo?**
-   - Sim, defina programaticamente os tamanhos das células dependendo das dimensões da imagem ou de outros conteúdos.
-4. **E se eu encontrar um erro com o licenciamento?**
-   - Verifique o caminho do arquivo de licença e certifique-se de que sua assinatura esteja ativa.
-5. **Como faço para recortar imagens em dimensões específicas?**
-   - Usar `crop_right`, `crop_left`, `crop_top`, e `crop_bottom` propriedades para especificar parâmetros de corte exatos em pontos.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, comece com uma licença temporária ou utilize a versão de avaliação.
+
+**Como lidar com diferentes formatos de imagem?**  
+O Aspose.Slides suporta vários formatos, como JPEG, PNG e GIF. Certifique-se de que suas imagens sejam compatíveis verificando o formato antes de carregá-las.
+
+**É possível ajustar o tamanho da tabela dinamicamente com base no conteúdo?**  
+Sim, defina programaticamente os tamanhos das células dependendo das dimensões da imagem ou de outros conteúdos.
+
+**E se eu encontrar um erro com o licenciamento?**  
+Verifique o caminho do arquivo de licença e certifique-se de que sua assinatura esteja ativa.
+
+**Como faço para recortar imagens em dimensões específicas?**  
+Usar `crop_right`, `crop_left`, `crop_top`, e `crop_bottom` propriedades para especificar parâmetros de corte exatos em pontos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -117,20 +117,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar a sol
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
 
-2. **O que é uma célula mesclada?**
-   - Uma célula mesclada combina várias células em uma célula maior dentro de uma tabela.
+**O que é uma célula mesclada?**  
+Uma célula mesclada combina várias células em uma célula maior dentro de uma tabela.
 
-3. **Posso usar esse recurso com outras linguagens de programação?**
-   - O Aspose.Slides também oferece suporte a .NET, Java e muito mais; consulte a documentação para obter detalhes específicos.
+**Posso usar esse recurso com outras linguagens de programação?**  
+O Aspose.Slides também oferece suporte a .NET, Java e muito mais; consulte a documentação para obter detalhes específicos.
 
-4. **Como soluciono problemas de instalação?**
-   - Certifique-se de que o Python esteja instalado corretamente e que você tenha uma conexão ativa com a Internet durante a instalação do pip.
+**Como soluciono problemas de instalação?**  
+Certifique-se de que o Python esteja instalado corretamente e que você tenha uma conexão ativa com a Internet durante a instalação do pip.
 
-5. **Onde posso encontrar mais ajuda, se necessário?**
-   - Visita [Fórum de Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio comunitário e oficial.
+**Onde posso encontrar mais ajuda, se necessário?**  
+Visita [Fórum de Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio comunitário e oficial.
 
 ## Recursos
 - **Documentação:** https://reference.aspose.com/slides/python-net/

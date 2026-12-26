@@ -153,16 +153,21 @@ Aby zoptymalizować wydajność podczas pracy z Aspose.Slides:
 Dostosowywanie legend wykresów za pomocą Aspose.Slides dla .NET może znacznie poprawić atrakcyjność wizualną i wartość informacyjną prezentacji. Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skutecznie ustawiać niestandardowe opcje legendy i integrować kształty w prezentacjach PowerPoint. Kontynuuj eksplorację możliwości Aspose.Slides, aby jeszcze bardziej ulepszyć swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla .NET?**  
-   Użyj NuGet lub konsoli Menedżera pakietów, jak opisano w sekcji dotyczącej konfiguracji.
-2. **Czy mogę dostosować inne właściwości wykresu za pomocą Aspose.Slides?**  
-   Tak, możesz modyfikować różne aspekty, takie jak kolory, czcionki i punkty danych.
-3. **Jakie są najczęstsze problemy przy ustalaniu legend?**  
-   Upewnij się, że wymiary legendy nie przekraczają granic wykresu, aby zapobiec nachodzeniu na siebie.
-4. **Czy istnieje sposób na dodanie innych kształtów oprócz prostokątów?**  
-   Oczywiście! Aspose.Slides obsługuje wiele typów kształtów, takich jak elipsy, linie i inne.
-5. **Jak mogę efektywnie zarządzać dużymi prezentacjami?**  
-   Wykorzystaj funkcje zarządzania pamięcią programu Aspose i staraj się, aby slajdy były jak najbardziej zwięzłe.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj NuGet lub konsoli Menedżera pakietów, jak opisano w sekcji dotyczącej konfiguracji.
+
+**Czy mogę dostosować inne właściwości wykresu za pomocą Aspose.Slides?**  
+Tak, możesz modyfikować różne aspekty, takie jak kolory, czcionki i punkty danych.
+
+**Jakie są najczęstsze problemy przy ustalaniu legend?**  
+Upewnij się, że wymiary legendy nie przekraczają granic wykresu, aby zapobiec nachodzeniu na siebie.
+
+**Czy istnieje sposób na dodanie innych kształtów oprócz prostokątów?**  
+Oczywiście! Aspose.Slides obsługuje wiele typów kształtów, takich jak elipsy, linie i inne.
+
+**Jak mogę efektywnie zarządzać dużymi prezentacjami?**  
+Wykorzystaj funkcje zarządzania pamięcią programu Aspose i staraj się, aby slajdy były jak najbardziej zwięzłe.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

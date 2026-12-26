@@ -135,16 +135,21 @@ Omówiliśmy podstawy tworzenia i manipulowania grafiką SmartArt przy użyciu A
 Eksperymentuj z różnymi układami i manipulacjami węzłami, aby odkryć bardziej kreatywne sposoby wykorzystania SmartArt w swoich projektach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Obszerna biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, poprzez licencję próbną, ale istnieją pewne ograniczenia w porównaniu z wersją pełną.
-3. **Jak dodawać węzły do SmartArt?**
-   - Użyj `AddNode` metodę na istniejącym obiekcie SmartArt.
-4. **Czy można sprawdzić czy węzeł jest ukryty w SmartArt?**
-   - Tak, poprzez dostęp do `IsHidden` Właściwość węzła SmartArt.
-5. **Jakie są przypadki użycia Aspose.Slides?**
-   - Automatyzacja tworzenia prezentacji, ulepszanie wizualizacji raportów i wiele więcej.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Obszerna biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, poprzez licencję próbną, ale istnieją pewne ograniczenia w porównaniu z wersją pełną.
+
+**Jak dodawać węzły do SmartArt?**  
+Użyj `AddNode` metodę na istniejącym obiekcie SmartArt.
+
+**Czy można sprawdzić czy węzeł jest ukryty w SmartArt?**  
+Tak, poprzez dostęp do `IsHidden` Właściwość węzła SmartArt.
+
+**Jakie są przypadki użycia Aspose.Slides?**  
+Automatyzacja tworzenia prezentacji, ulepszanie wizualizacji raportów i wiele więcej.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

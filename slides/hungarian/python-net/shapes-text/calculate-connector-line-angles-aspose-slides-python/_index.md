@@ -142,11 +142,15 @@ Ezzel az oktatóanyaggal megtanultad, hogyan számíthatod ki hatékonyan az ös
 - Kísérletezz különböző prezentációkkal, hogy jobban felfedezd az Aspose.Slides képességeit.
 - Fontolja meg ezen számítások integrálását nagyobb automatizálási munkafolyamatokba vagy alkalmazásokba.
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t Pythonban licenc nélkül?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval, de egyes funkciók korlátozottak lehetnek.
-2. **Mi van, ha a kiszámított szög helytelennek tűnik?**
-   - Ellenőrizze a bemeneti paramétereket, és győződjön meg arról, hogy azok tükrözik a kívánt méreteket és átfordításokat.
-3. **Ez a módszer képes kezelni a nem téglalap alakú alakzatokat?**
-   - Ez az oktatóanyag a vonalakra és összekötőkre összpontosít; más alakzatokhoz eltérő megközelítésekre lehet szükség.
-4. **Hogyan tudom ezt más rendszerekkel integrálni?**
-   - Használjon Python könyvtárakat, például `requests` vagy `smtplib` számított adatok külső alkalmazásokkal való megosztására.
+
+**Használhatom az Aspose.Slides-t Pythonban licenc nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, de egyes funkciók korlátozottak lehetnek.
+
+**Mi van, ha a kiszámított szög helytelennek tűnik?**  
+Ellenőrizze a bemeneti paramétereket, és győződjön meg arról, hogy azok tükrözik a kívánt méreteket és átfordításokat.
+
+**Ez a módszer képes kezelni a nem téglalap alakú alakzatokat?**  
+Ez az oktatóanyag a vonalakra és összekötőkre összpontosít; más alakzatokhoz eltérő megközelítésekre lehet szükség.
+
+**Hogyan tudom ezt más rendszerekkel integrálni?**  
+Használjon Python könyvtárakat, például `requests` vagy `smtplib` számított adatok külső alkalmazásokkal való megosztására.

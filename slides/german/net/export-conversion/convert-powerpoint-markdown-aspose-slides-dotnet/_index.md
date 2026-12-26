@@ -136,25 +136,20 @@ Sie haben nun gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides .NET
 
 ## FAQ-Bereich
 
-1. **Kann ich Präsentationen ohne Bilder konvertieren?**
-   
-   Ja, passen Sie die `ExportType` und bildbezogene Optionen, um Bilder während der Konvertierung auszuschließen oder anders zu behandeln.
+**Kann ich Präsentationen ohne Bilder konvertieren?**  
+Ja, passen Sie die `ExportType` und bildbezogene Optionen, um Bilder während der Konvertierung auszuschließen oder anders zu behandeln.
 
-2. **Welche Formate werden von Aspose.Slides für .NET unterstützt?**
-   
-   Zusätzlich zu PowerPoint-Dateien unterstützt es verschiedene Formate wie PDF, SVG und mehr.
+**Welche Formate werden von Aspose.Slides für .NET unterstützt?**  
+Zusätzlich zu PowerPoint-Dateien unterstützt es verschiedene Formate wie PDF, SVG und mehr.
 
-3. **Wie bewältige ich große Präsentationen effizient?**
-   
-   Erwägen Sie die Verarbeitung von Folien in Blöcken oder die Optimierung der Speichernutzung, wie zuvor besprochen.
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie die Verarbeitung von Folien in Blöcken oder die Optimierung der Speichernutzung, wie zuvor besprochen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die konvertiert werden können?**
-   
-   Aspose.Slides verarbeitet umfangreiche Dateien gut, die Leistung hängt jedoch von den Ressourcen Ihres Systems ab.
+**Gibt es eine Begrenzung für die Anzahl der Folien, die konvertiert werden können?**  
+Aspose.Slides verarbeitet umfangreiche Dateien gut, die Leistung hängt jedoch von den Ressourcen Ihres Systems ab.
 
-5. **Kann diese Konvertierung Animationen und Übergänge beibehalten?**
-   
-   Das Markdown-Format unterstützt keine Animationen, daher werden sie normalerweise weggelassen oder in beschreibenden Text umgewandelt.
+**Kann diese Konvertierung Animationen und Übergänge beibehalten?**  
+Das Markdown-Format unterstützt keine Animationen, daher werden sie normalerweise weggelassen oder in beschreibenden Text umgewandelt.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

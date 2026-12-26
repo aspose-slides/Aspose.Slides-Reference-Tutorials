@@ -161,20 +161,20 @@ Bu çözümü bir sonraki projenizde uygulamaya neden çalışmıyorsunuz? Olas�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   PowerPoint sunumlarınızı programlı olarak yönetmek için otomasyon ve özelleştirme için geniş yelpazede özellikler sunan güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+PowerPoint sunumlarınızı programlı olarak yönetmek için otomasyon ve özelleştirme için geniş yelpazede özellikler sunan güçlü bir kütüphane.
 
-2. **Sunum yüklenirken resimleri nasıl değiştirebilirim?**
-   Kullanın `IResourceLoadingCallback` Görüntü yükleme süreçlerini yakalamak ve özelleştirmek için arayüz.
+**Sunum yüklenirken resimleri nasıl değiştirebilirim?**  
+Kullanın `IResourceLoadingCallback` Görüntü yükleme süreçlerini yakalamak ve özelleştirmek için arayüz.
 
-3. **Aspose.Slides'ı büyük sunumlar için kullanabilir miyim?**
-   Evet, ancak bellek kullanımına dikkat edin ve kaynak kullanımını buna göre optimize edin.
+**Aspose.Slides'ı büyük sunumlar için kullanabilir miyim?**  
+Evet, ancak bellek kullanımına dikkat edin ve kaynak kullanımını buna göre optimize edin.
 
-4. **Aspose.Slides hangi resim formatlarını destekliyor?**
-   JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çeşitli resim formatlarını destekler.
+**Aspose.Slides hangi resim formatlarını destekliyor?**  
+JPEG, PNG, BMP, GIF ve daha fazlası dahil olmak üzere çeşitli resim formatlarını destekler.
 
-5. **Eksik kaynakları nasıl zarif bir şekilde halledebilirim?**
-   Geri dönüş seçenekleri sağlamak veya sorunlu kaynakların yüklenmesini tamamen atlamak için özel geri aramaları uygulayın.
+**Eksik kaynakları nasıl zarif bir şekilde halledebilirim?**  
+Geri dönüş seçenekleri sağlamak veya sorunlu kaynakların yüklenmesini tamamen atlamak için özel geri aramaları uygulayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

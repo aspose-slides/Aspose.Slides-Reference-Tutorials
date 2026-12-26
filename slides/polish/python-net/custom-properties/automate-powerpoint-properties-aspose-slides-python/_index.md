@@ -119,16 +119,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie zarządzać właściwo
 Gotowy przejąć kontrolę nad edycją prezentacji? Zanurz się w tym potężnym narzędziu i zacznij automatyzować swój przepływ pracy już dziś!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj polecenia `pip install aspose.slides`.
-2. **Czy mogę modyfikować inne właściwości oprócz autora i tytułu?**
-   - Tak, Aspose.Slides pozwala na edycję szerokiego zakresu właściwości dokumentu.
-3. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana po wprowadzeniu zmian?**
-   - Upewnij się, że dzwonisz `write_binded_presentation` z prawidłową ścieżką do pliku.
-4. **Czy są jakieś ograniczenia w korzystaniu z bezpłatnego okresu próbnego?**
-   - Bezpłatny okres próbny może mieć pewne ograniczenia, takie jak znaki wodne lub limit liczby operacji.
-5. **jaki sposób mogę przyczynić się do rozwoju dokumentacji lub rozwoju Aspose.Slides?**
-   - Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/slides/11) aby uzyskać więcej informacji na temat tego, jak możesz się zaangażować.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj polecenia `pip install aspose.slides`.
+
+**Czy mogę modyfikować inne właściwości oprócz autora i tytułu?**  
+Tak, Aspose.Slides pozwala na edycję szerokiego zakresu właściwości dokumentu.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana po wprowadzeniu zmian?**  
+Upewnij się, że dzwonisz `write_binded_presentation` z prawidłową ścieżką do pliku.
+
+**Czy są jakieś ograniczenia w korzystaniu z bezpłatnego okresu próbnego?**  
+Bezpłatny okres próbny może mieć pewne ograniczenia, takie jak znaki wodne lub limit liczby operacji.
+
+**jaki sposób mogę przyczynić się do rozwoju dokumentacji lub rozwoju Aspose.Slides?**  
+Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/slides/11) aby uzyskać więcej informacji na temat tego, jak możesz się zaangażować.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

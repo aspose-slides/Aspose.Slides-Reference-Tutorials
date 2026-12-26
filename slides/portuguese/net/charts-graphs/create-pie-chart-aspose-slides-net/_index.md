@@ -107,16 +107,22 @@ Seguindo este tutorial, você aprendeu a criar apresentações com gráficos de 
 ### Próximos passos
 Explore mais personalizando estilos de gráfico, adicionando mais tipos de gráfico ou integrando outros componentes do Aspose, como o Aspose.Cells, para obter recursos aprimorados de manipulação de dados.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**  
-   Uma biblioteca robusta para manipular apresentações do PowerPoint programaticamente em .NET.
-2. **Posso usar o Aspose.Slides sem uma licença?**  
-   Sim, mas com limitações. Considere obter uma avaliação gratuita ou adquirir uma licença para todos os recursos.
-3. **Como atualizo dados do gráfico dinamicamente?**  
-   Utilize pastas de trabalho externas e defina seus URLs no `SetExternalWorkbook` método.
-4. **O Aspose.Slides pode ser usado em várias plataformas?**  
-   Sim, ele suporta .NET Framework e .NET Core/.NET 5+ no Windows, macOS e Linux.
-5. **Quais outros tipos de gráficos são suportados?**  
-   Além de gráficos de pizza, você pode criar gráficos de barras, gráficos de linhas e muito mais com o Aspose.Slides.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca robusta para manipular apresentações do PowerPoint programaticamente em .NET.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere obter uma avaliação gratuita ou adquirir uma licença para todos os recursos.
+
+**Como atualizo dados do gráfico dinamicamente?**  
+Utilize pastas de trabalho externas e defina seus URLs no `SetExternalWorkbook` método.
+
+**O Aspose.Slides pode ser usado em várias plataformas?**  
+Sim, ele suporta .NET Framework e .NET Core/.NET 5+ no Windows, macOS e Linux.
+
+**Quais outros tipos de gráficos são suportados?**  
+Além de gráficos de pizza, você pode criar gráficos de barras, gráficos de linhas e muito mais com o Aspose.Slides.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Baixe a última versão](https://releases.aspose.com/slides/net/)

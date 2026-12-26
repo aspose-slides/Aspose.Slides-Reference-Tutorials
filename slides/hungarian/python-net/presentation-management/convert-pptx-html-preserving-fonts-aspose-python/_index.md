@@ -155,20 +155,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben, és n�
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides Python használatához?**
-   - A Python 3.x kompatibilis verziója szükséges, valamint a pip a könyvtár telepítéséhez.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Python használatához?**  
+A Python 3.x kompatibilis verziója szükséges, valamint a pip a könyvtár telepítéséhez.
 
-2. **Kizárhatok kettőnél több betűtípust a beágyazásból?**
-   - Igen, módosíthatod `font_name_exclude_list` hogy tetszőleges számú betűtípust kizárjon.
+**Kizárhatok kettőnél több betűtípust a beágyazásból?**  
+Igen, módosíthatod `font_name_exclude_list` hogy tetszőleges számú betűtípust kizárjon.
 
-3. **Hogyan kezeljem a nagy PPTX fájlokat a konvertálás során?**
-   - Fontolja meg szegmensekben történő feldolgozásukat, vagy optimalizálja az erőforrás-felhasználást a teljesítményszempontok részben tárgyaltak szerint.
+**Hogyan kezeljem a nagy PPTX fájlokat a konvertálás során?**  
+Fontolja meg szegmensekben történő feldolgozásukat, vagy optimalizálja az erőforrás-felhasználást a teljesítményszempontok részben tárgyaltak szerint.
 
-4. **Hol találok további információt az Aspose.Slides funkcióiról?**
-   - A [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókat és példákat kínál.
+**Hol találok további információt az Aspose.Slides funkcióiról?**  
+A [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókat és példákat kínál.
 
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-   - Csatlakozz a [Aspose fórumok](https://forum.aspose.com/c/slides/11) közösségvezérelt megoldásokat kereshetnek, vagy hivatalos támogatást kérhetnek a csatornáikon keresztül.
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Csatlakozz a [Aspose fórumok](https://forum.aspose.com/c/slides/11) közösségvezérelt megoldásokat kereshetnek, vagy hivatalos támogatást kérhetnek a csatornáikon keresztül.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

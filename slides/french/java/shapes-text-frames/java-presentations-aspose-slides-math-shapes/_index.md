@@ -170,20 +170,20 @@ Prêt à créer de superbes diapositives mathématiques ? Commencez dès aujour
 
 ## Section FAQ
 
-1. **Quelle est la version Java minimale requise pour Aspose.Slides ?**  
-   JDK 16 est recommandé, mais il peut fonctionner avec des versions antérieures en fonction de la compatibilité.
+**Quelle est la version Java minimale requise pour Aspose.Slides ?**  
+JDK 16 est recommandé, mais il peut fonctionner avec des versions antérieures en fonction de la compatibilité.
 
-2. **Comment gérer les licences pour une utilisation commerciale ?**  
-   Achetez une licence ou demandez-en une temporaire auprès de [Aspose](https://purchase.aspose.com/temporary-license/).
+**Comment gérer les licences pour une utilisation commerciale ?**  
+Achetez une licence ou demandez-en une temporaire auprès de [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
-   Oui, avec des techniques appropriées de gestion de la mémoire et d’optimisation.
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, avec des techniques appropriées de gestion de la mémoire et d’optimisation.
 
-4. **Est-il possible d'ajouter des images aux formes mathématiques ?**  
-   Bien que n'étant pas directement dans des formes mathématiques, vous pouvez intégrer des images dans les éléments de diapositive environnants.
+**Est-il possible d'ajouter des images aux formes mathématiques ?**  
+Bien que n'étant pas directement dans des formes mathématiques, vous pouvez intégrer des images dans les éléments de diapositive environnants.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides pour Java ?**  
-   Visite [Documentation Aspose](https://reference.aspose.com/slides/java/) pour un guide complet et des exemples de code supplémentaires.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides pour Java ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/java/) pour un guide complet et des exemples de code supplémentaires.
 
 ## Ressources
 

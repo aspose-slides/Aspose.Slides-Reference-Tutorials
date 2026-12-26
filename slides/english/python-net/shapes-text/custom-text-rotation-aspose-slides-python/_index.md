@@ -184,16 +184,20 @@ Explore more advanced chart manipulations or other functionalities like slide tr
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add the library to your environment.
-2. **Can I rotate text in any presentation format?**
-   - Yes, Aspose.Slides supports both PPT and PPTX formats.
-3. **What if my rotated text overlaps with other elements?**
-   - Adjust the position or size of your chart/text frames to prevent overlap.
-4. **Is there a limit to how much I can rotate text?**
-   - Text rotation is flexible, but ensure readability for best results.
-5. **How do I apply this in real-world projects?**
-   - Integrate Aspose.Slides into applications that require automated presentation creation or editing.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add the library to your environment.
+
+**Can I rotate text in any presentation format?**  
+Yes, Aspose.Slides supports both PPT and PPTX formats.
+
+**What if my rotated text overlaps with other elements?**  
+Adjust the position or size of your chart/text frames to prevent overlap.
+
+**Is there a limit to how much I can rotate text?**  
+Text rotation is flexible, but ensure readability for best results.
+
+**How do I apply this in real-world projects?**  
+Integrate Aspose.Slides into applications that require automated presentation creation or editing.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

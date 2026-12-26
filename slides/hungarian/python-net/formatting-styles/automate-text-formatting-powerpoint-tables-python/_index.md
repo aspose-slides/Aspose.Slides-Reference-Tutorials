@@ -120,11 +120,15 @@ Gratulálunk! Az Aspose.Slides Pythonhoz készült verziójával elsajátította
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációját, és kísérletezni más funkciókkal, például animációkkal és átmenetekkel.
 Készen állsz alkalmazni ezeket a technikákat? Próbáld ki a megoldást a következő PowerPoint-projektedben!
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz, ha a pip hibát jelez?**
-   - Győződjön meg arról, hogy stabil internetkapcsolattal rendelkezik, vagy fontolja meg egy alternatív csomagtelepítő használatát, például `conda`.
-2. **Milyen gyakori hibák fordulnak elő táblázatok Aspose.Slides segítségével történő formázása során?**
-   - Ellenőrizd, hogy a PowerPoint-fájlod tartalmazza-e a várt táblázatszerkezetet, és hogy az indexek megfelelnek-e a szkript feltételezéseinek.
-3. **Használhatom ezt a módszert Excel fájlokhoz is?**
-   - Az Aspose.Slides PowerPoint-bemutatókhoz készült; érdemes lehet az Aspose.Cells-t használni Excellel kapcsolatos feladatokhoz.
-4. **Hogyan kezelhetek hatékonyan nagyméretű táblázatokat az Aspose.Slides segítségével?**
-   - Adatok feldolgozása darabokban és erőforrás-felhasználás optimalizálása az objektumok azonnali lezárásával.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz, ha a pip hibát jelez?**  
+Győződjön meg arról, hogy stabil internetkapcsolattal rendelkezik, vagy fontolja meg egy alternatív csomagtelepítő használatát, például `conda`.
+
+**Milyen gyakori hibák fordulnak elő táblázatok Aspose.Slides segítségével történő formázása során?**  
+Ellenőrizd, hogy a PowerPoint-fájlod tartalmazza-e a várt táblázatszerkezetet, és hogy az indexek megfelelnek-e a szkript feltételezéseinek.
+
+**Használhatom ezt a módszert Excel fájlokhoz is?**  
+Az Aspose.Slides PowerPoint-bemutatókhoz készült; érdemes lehet az Aspose.Cells-t használni Excellel kapcsolatos feladatokhoz.
+
+**Hogyan kezelhetek hatékonyan nagyméretű táblázatokat az Aspose.Slides segítségével?**  
+Adatok feldolgozása darabokban és erőforrás-felhasználás optimalizálása az objektumok azonnali lezárásával.

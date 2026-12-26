@@ -123,16 +123,20 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Slides
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-filer programmatiskt.
-2. **Kan jag extrahera ljud från vilken hyperlänk som helst i en bild?**
-   - Endast om hyperlänken innehåller ljuddata.
-3. **Kostar det något att använda Aspose.Slides?**
-   - Ja, men du kan börja med en gratis provperiod eller en tillfällig licens.
-4. **Vilka filformat stöds för att spara extraherat ljud?**
-   - Främst MP3; konvertering kan krävas baserat på dina behov.
-5. **Kan jag extrahera andra medietyper med den här metoden?**
-   - Den här metoden är specifik för ljud länkat via hyperlänkar.
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-filer programmatiskt.
+
+**Kan jag extrahera ljud från vilken hyperlänk som helst i en bild?**  
+Endast om hyperlänken innehåller ljuddata.
+
+**Kostar det något att använda Aspose.Slides?**  
+Ja, men du kan börja med en gratis provperiod eller en tillfällig licens.
+
+**Vilka filformat stöds för att spara extraherat ljud?**  
+Främst MP3; konvertering kan krävas baserat på dina behov.
+
+**Kan jag extrahera andra medietyper med den här metoden?**  
+Den här metoden är specifik för ljud länkat via hyperlänkar.
 
 ## Resurser
 

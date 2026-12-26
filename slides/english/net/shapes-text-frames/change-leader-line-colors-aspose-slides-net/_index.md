@@ -144,16 +144,20 @@ Ready to give it a try? Implement this solution in your next PowerPoint presenta
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET used for?** 
-   It's a library for programmatically creating and manipulating PowerPoint presentations.
-2. **Can I change colors of other chart elements with Aspose.Slides?**
-   Yes, you can customize various chart elements like data points, axes, and more.
-3. **Is there support for .NET Core?**
-   Yes, Aspose.Slides supports .NET Standard, compatible with .NET Core projects.
-4. **How do I request a temporary license?**
-   Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) to apply for one.
-5. **What are the system requirements for running Aspose.Slides?**
-   Ensure your development environment supports .NET Framework or .NET Core, as applicable.
+**What is Aspose.Slides for .NET used for?**  
+It's a library for programmatically creating and manipulating PowerPoint presentations.
+
+**Can I change colors of other chart elements with Aspose.Slides?**  
+Yes, you can customize various chart elements like data points, axes, and more.
+
+**Is there support for .NET Core?**  
+Yes, Aspose.Slides supports .NET Standard, compatible with .NET Core projects.
+
+**How do I request a temporary license?**  
+Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) to apply for one.
+
+**What are the system requirements for running Aspose.Slides?**  
+Ensure your development environment supports .NET Framework or .NET Core, as applicable.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

@@ -174,15 +174,20 @@ Bu eğitim, Aspose.Slides for Java kullanarak PowerPoint sunumlarında üst yoru
 - Sunum görevlerini otomatikleştirmek için Aspose.Slides Java'yı diğer araçlarla entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Ebeveyn yorumları nelerdir?**
-   - Ebeveyn yorumları, slaytta yanıtların eklenebileceği birincil açıklamalar olarak işlev görür ve yapılandırılmış geri bildirimi teşvik eder.
-2. **Birden fazla yazara ait yorumları nasıl yönetebilirim?**
-   - Farklı ekle `ICommentAuthor` Her yazarı temsil eden örnekleri yazın ve ilgili yorumlarını ekleyin.
-3. **Ana yorumu etkilemeden yalnızca belirli yanıtları kaldırabilir miyim?**
-   - Şu anda, bir üst yorumu kaldırmak, onun yanıtlarını da siler. Seçici kaldırma gerekiyorsa yorumları manuel olarak yönetmeyi düşünün.
-4. **Aspose.Slides Java performansında karşılaşılan yaygın sorunlar nelerdir?**
-   - Çok büyük sunumlarda performans düşebilir; hafızayı ve işlemeyi verimli bir şekilde yöneterek performansı optimize edin.
-5. **Aspose.Slides'ın gelişmiş kullanımına ilişkin desteği nereden alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya daha fazla yardım için müşteri hizmetleriyle iletişime geçin.
+
+**Ebeveyn yorumları nelerdir?**  
+Ebeveyn yorumları, slaytta yanıtların eklenebileceği birincil açıklamalar olarak işlev görür ve yapılandırılmış geri bildirimi teşvik eder.
+
+**Birden fazla yazara ait yorumları nasıl yönetebilirim?**  
+Farklı ekle `ICommentAuthor` Her yazarı temsil eden örnekleri yazın ve ilgili yorumlarını ekleyin.
+
+**Ana yorumu etkilemeden yalnızca belirli yanıtları kaldırabilir miyim?**  
+Şu anda, bir üst yorumu kaldırmak, onun yanıtlarını da siler. Seçici kaldırma gerekiyorsa yorumları manuel olarak yönetmeyi düşünün.
+
+**Aspose.Slides Java performansında karşılaşılan yaygın sorunlar nelerdir?**  
+Çok büyük sunumlarda performans düşebilir; hafızayı ve işlemeyi verimli bir şekilde yöneterek performansı optimize edin.
+
+**Aspose.Slides'ın gelişmiş kullanımına ilişkin desteği nereden alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya daha fazla yardım için müşteri hizmetleriyle iletişime geçin.
 
 ## Kaynaklar

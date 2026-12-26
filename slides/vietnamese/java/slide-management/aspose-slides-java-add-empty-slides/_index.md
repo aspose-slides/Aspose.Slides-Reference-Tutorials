@@ -144,16 +144,21 @@ Trong hướng dẫn này, bạn đã học cách thêm nhiều slide trống v�
 **Các bước tiếp theo:** Áp dụng các kỹ thuật này vào dự án của bạn, tùy chỉnh các tùy chọn và chia sẻ kinh nghiệm của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng Aspose.Slides cho Java là gì?**
-   - Nó tự động hóa các tác vụ lặp đi lặp lại như thêm slide, nâng cao năng suất.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và xử lý theo từng đợt.
-3. **Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**
-   - Có, nó cung cấp API để tích hợp vào các ứng dụng hoặc quy trình làm việc lớn hơn.
-4. **Nếu việc tạo thư mục không thành công thì sao?**
-   - Đảm bảo ứng dụng của bạn có đủ quyền để tạo thư mục trên máy chủ hoặc máy cục bộ.
-5. **Có cần giấy phép để sử dụng cho mục đích sản xuất không?**
-   - Nên sử dụng giấy phép thương mại để loại bỏ các hạn chế và hình mờ trong môi trường sản xuất.
+
+**Lợi ích chính của việc sử dụng Aspose.Slides cho Java là gì?**  
+Nó tự động hóa các tác vụ lặp đi lặp lại như thêm slide, nâng cao năng suất.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và xử lý theo từng đợt.
+
+**Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**  
+Có, nó cung cấp API để tích hợp vào các ứng dụng hoặc quy trình làm việc lớn hơn.
+
+**Nếu việc tạo thư mục không thành công thì sao?**  
+Đảm bảo ứng dụng của bạn có đủ quyền để tạo thư mục trên máy chủ hoặc máy cục bộ.
+
+**Có cần giấy phép để sử dụng cho mục đích sản xuất không?**  
+Nên sử dụng giấy phép thương mại để loại bỏ các hạn chế và hình mờ trong môi trường sản xuất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

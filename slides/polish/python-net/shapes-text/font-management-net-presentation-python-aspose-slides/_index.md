@@ -123,16 +123,22 @@ Opanowałeś już zarządzanie czcionkami w prezentacjach .NET przy użyciu Aspo
 - Eksperymentuj z różnymi prezentacjami, aby utrwalić swoją wiedzę.
 **Wezwanie do działania**:Wdróż te techniki w swoim kolejnym projekcie i podnieś poziom swoich prezentacji!
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść ze stosowania Aspose.Slides dla języka Python?**
-   - Ułatwia pracę z plikami programu PowerPoint, zwiększając efektywność zarządzania czcionkami.
-2. **Jak mogę mieć pewność, że moje czcionki będą wyświetlane prawidłowo na wszystkich urządzeniach?**
-   - Sprawdź i ustaw odpowiednie poziomy osadzania czcionek.
-3. **Czy mogę używać Aspose.Slides do zarządzania czcionkami w starszych formatach prezentacji?**
-   - Tak, Aspose.Slides obsługuje szeroką gamę formatów PowerPoint.
-4. **Co powinienem zrobić, jeśli podczas zarządzania dużymi prezentacjami wystąpią problemy z wydajnością?**
-   - Zoptymalizuj swój kod, przetwarzając dane w blokach i efektywnie zarządzając pamięcią.
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje zarządzania prezentacjami?**
-   - Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe instrukcje dotyczące dodatkowych możliwości.
+
+**Jaka jest główna korzyść ze stosowania Aspose.Slides dla języka Python?**  
+Ułatwia pracę z plikami programu PowerPoint, zwiększając efektywność zarządzania czcionkami.
+
+**Jak mogę mieć pewność, że moje czcionki będą wyświetlane prawidłowo na wszystkich urządzeniach?**  
+Sprawdź i ustaw odpowiednie poziomy osadzania czcionek.
+
+**Czy mogę używać Aspose.Slides do zarządzania czcionkami w starszych formatach prezentacji?**  
+Tak, Aspose.Slides obsługuje szeroką gamę formatów PowerPoint.
+
+**Co powinienem zrobić, jeśli podczas zarządzania dużymi prezentacjami wystąpią problemy z wydajnością?**  
+Zoptymalizuj swój kod, przetwarzając dane w blokach i efektywnie zarządzając pamięcią.
+
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje zarządzania prezentacjami?**  
+Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe instrukcje dotyczące dodatkowych możliwości.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Odniesienie do języka Python](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Wydania Aspose.Slides](https://releases.aspose.com/slides/python-net/)

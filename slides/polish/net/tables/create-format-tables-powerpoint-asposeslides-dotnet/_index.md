@@ -144,20 +144,20 @@ Kolejne kroki obejmują eksperymentowanie z różnymi stylami tabel lub integrac
 
 ## Sekcja FAQ
 
-1. **Jak zastosować formatowanie warunkowe do komórek w tabeli?**
-   - Użyj właściwości i warunków komórek w logice pętli, aby dynamicznie formatować je na podstawie zawartości.
+**Jak zastosować formatowanie warunkowe do komórek w tabeli?**  
+Użyj właściwości i warunków komórek w logice pętli, aby dynamicznie formatować je na podstawie zawartości.
 
-2. **Czy mogę eksportować tabele do innych formatów, np. PDF lub Excel?**
-   - Tak, Aspose.Slides obsługuje eksportowanie prezentacji i ich elementów do różnych formatów za pomocą określonych metod udostępnionych przez bibliotekę.
+**Czy mogę eksportować tabele do innych formatów, np. PDF lub Excel?**  
+Tak, Aspose.Slides obsługuje eksportowanie prezentacji i ich elementów do różnych formatów za pomocą określonych metod udostępnionych przez bibliotekę.
 
-3. **Co zrobić, jeśli moja tabela nie jest prawidłowo wyrównana?**
-   - Sprawdź dokładnie szerokość kolumn i wysokość wierszy; upewnij się, że na slajdzie nie ma nakładających się kształtów.
+**Co zrobić, jeśli moja tabela nie jest prawidłowo wyrównana?**  
+Sprawdź dokładnie szerokość kolumn i wysokość wierszy; upewnij się, że na slajdzie nie ma nakładających się kształtów.
 
-4. **Czy można programowo scalić komórki w tabeli?**
-   - Tak, możesz użyć `Merge` metoda dostępna dla obiektów komórek w Aspose.Slides.
+**Czy można programowo scalić komórki w tabeli?**  
+Tak, możesz użyć `Merge` metoda dostępna dla obiektów komórek w Aspose.Slides.
 
-5. **Jak efektywnie obsługiwać duże zbiory danych podczas wypełniania tabel?**
-   - Optymalizacja pobierania i przetwarzania danych poprzez przetwarzanie wsadowe lub stosowanie metod asynchronicznych, jeśli są obsługiwane.
+**Jak efektywnie obsługiwać duże zbiory danych podczas wypełniania tabel?**  
+Optymalizacja pobierania i przetwarzania danych poprzez przetwarzanie wsadowe lub stosowanie metod asynchronicznych, jeśli są obsługiwane.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

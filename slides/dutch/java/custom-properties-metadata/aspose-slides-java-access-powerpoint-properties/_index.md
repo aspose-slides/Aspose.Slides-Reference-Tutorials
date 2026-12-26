@@ -148,16 +148,20 @@ Klaar om verder te gaan? Implementeer de oplossing in je volgende project!
 
 ## FAQ-sectie
 
-1. **Heb ik ook toegang tot aangepaste eigenschappen?**
-   - Ja, `IDocumentProperties` ondersteunt ook het ophalen en instellen van aangepaste eigenschappen.
-2. **Wat als mijn presentatiebestand versleuteld is?**
-   - moet een wachtwoord opgeven wanneer u de presentatie laadt met `Presentation.load(...)` met een overbelasting die wachtwoorden accepteert.
-3. **Wordt er ondersteuning geboden voor andere Microsoft Office-formaten?**
-   - Aspose.Slides ondersteunt verschillende formaten, waaronder PPT, PPTX en ODP.
-4. **Hoe ga ik om met uitzonderingen in Aspose.Slides-bewerkingen?**
-   - Gebruik try-catch-blokken om potentiële `IOException` of aangepaste Aspose-uitzonderingen.
-5. **Kan ik Aspose.Slides op een cloudplatform gebruiken?**
-   - Ja, overweeg om te gebruiken [Aspose Cloud API's](https://products.aspose.cloud/slides/family/) voor cloudgebaseerde applicaties.
+**Heb ik ook toegang tot aangepaste eigenschappen?**  
+Ja, `IDocumentProperties` ondersteunt ook het ophalen en instellen van aangepaste eigenschappen.
+
+**Wat als mijn presentatiebestand versleuteld is?**  
+moet een wachtwoord opgeven wanneer u de presentatie laadt met `Presentation.load(...)` met een overbelasting die wachtwoorden accepteert.
+
+**Wordt er ondersteuning geboden voor andere Microsoft Office-formaten?**  
+Aspose.Slides ondersteunt verschillende formaten, waaronder PPT, PPTX en ODP.
+
+**Hoe ga ik om met uitzonderingen in Aspose.Slides-bewerkingen?**  
+Gebruik try-catch-blokken om potentiële `IOException` of aangepaste Aspose-uitzonderingen.
+
+**Kan ik Aspose.Slides op een cloudplatform gebruiken?**  
+Ja, overweeg om te gebruiken [Aspose Cloud API's](https://products.aspose.cloud/slides/family/) voor cloudgebaseerde applicaties.
 
 ## Bronnen
 

@@ -169,13 +169,18 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre alakzatokat egy pre
 Az Aspose.Slides Pythonhoz készült képességeinek további felfedezéséhez érdemes kísérletezni a könyvtárban elérhető különböző alakzattípusokkal és animációs effektusokkal.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**  
-   Egy hatékony könyvtár Pythonban futó prezentációk kezeléséhez és manipulálásához.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
-   Használat `pip install aspose.slides`.
-3. **Használhatok az Aspose.Slides-ban a Faded Zoom-on kívül más animációkat is?**  
-   Igen, az Aspose.Slides számos animációs effektust támogat, amelyek alakzatokra alkalmazhatók.
-4. **Milyen előnyei vannak az Aspose.Slides Python használatának prezentációkhoz?**  
-   Kiterjedt funkciókat kínál diák programozott létrehozásához és animálásához.
-5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár Pythonban futó prezentációk kezeléséhez és manipulálásához.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
+
+**Használhatok az Aspose.Slides-ban a Faded Zoom-on kívül más animációkat is?**  
+Igen, az Aspose.Slides számos animációs effektust támogat, amelyek alakzatokra alkalmazhatók.
+
+**Milyen előnyei vannak az Aspose.Slides Python használatának prezentációkhoz?**  
+Kiterjedt funkciókat kínál diák programozott létrehozásához és animálásához.
+
+**Hol találok további forrásokat az Aspose.Slides for Python témában?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.

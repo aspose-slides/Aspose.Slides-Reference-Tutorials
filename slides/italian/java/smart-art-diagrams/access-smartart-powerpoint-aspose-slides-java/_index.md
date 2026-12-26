@@ -155,20 +155,20 @@ Per approfondire la tua comprensione, esplora altre funzionalità di Aspose.Slid
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che i miei nodi SmartArt siano aggiornati correttamente?**
-   Assicuratevi di scorrere ogni nodo, recuperarne le proprietà e aggiornarle secondo necessità all'interno della struttura del ciclo.
+**Come posso assicurarmi che i miei nodi SmartArt siano aggiornati correttamente?**  
+Assicuratevi di scorrere ogni nodo, recuperarne le proprietà e aggiornarle secondo necessità all'interno della struttura del ciclo.
 
-2. **Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**
-   Sì, è progettato per gestire efficacemente file di grandi dimensioni; tuttavia, è essenziale ottimizzare il codice per migliorarne le prestazioni.
+**Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**  
+Sì, è progettato per gestire efficacemente file di grandi dimensioni; tuttavia, è essenziale ottimizzare il codice per migliorarne le prestazioni.
 
-3. **Cosa succede se la mia forma SmartArt non viene riconosciuta da Aspose.Slides?**
-   Assicurati di utilizzare la versione corretta di Aspose.Slides che supporta le funzionalità di PowerPoint di cui hai bisogno.
+**Cosa succede se la mia forma SmartArt non viene riconosciuta da Aspose.Slides?**  
+Assicurati di utilizzare la versione corretta di Aspose.Slides che supporta le funzionalità di PowerPoint di cui hai bisogno.
 
-4. **Come posso personalizzare l'aspetto delle forme SmartArt?**
-   Utilizzare i metodi forniti da `ISmartArt` per modificare stili, colori e layout a livello di programmazione.
+**Come posso personalizzare l'aspetto delle forme SmartArt?**  
+Utilizzare i metodi forniti da `ISmartArt` per modificare stili, colori e layout a livello di programmazione.
 
-5. **Dove posso trovare supporto se riscontro problemi?**
-   Visita [Forum di Aspose](https://forum.aspose.com/c/slides/11) per il supporto della comunità e dei professionisti.
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita [Forum di Aspose](https://forum.aspose.com/c/slides/11) per il supporto della comunità e dei professionisti.
 
 ## Risorse
 

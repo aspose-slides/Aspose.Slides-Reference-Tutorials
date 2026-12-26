@@ -120,16 +120,21 @@ In dieser Anleitung erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.
 Entdecken Sie weitere Funktionen von Aspose.Slides oder erwägen Sie die Integration zusätzlicher Bibliotheken, um die Funktionalität zu erweitern.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides unter Windows?**
-   - Verwenden Sie die NuGet Package Manager-Benutzeroberfläche oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
-2. **Kann diese Funktion große Präsentationen effizient verarbeiten?**
-   - Ja, mit den richtigen Einstellungen für Ressourcenverwaltung und Optimierung.
-3. **Welche Probleme treten bei der Konvertierung häufig auf?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und die Ressourcen ordnungsgemäß entsorgt werden, um Ausnahmen zu vermeiden.
-4. **Wie kann ich Aspose.Slides in eine Webanwendung integrieren?**
-   - Verwenden Sie das .NET Core-Framework, um Aspose-Funktionen in Ihre ASP.NET-Projekte zu integrieren.
-5. **In welche anderen Formate außer PDF kann Aspose.Slides konvertieren?**
-   - Es unterstützt verschiedene Formate, darunter Bilder, HTML und mehr.
+
+**Wie installiere ich Aspose.Slides unter Windows?**  
+Verwenden Sie die NuGet Package Manager-Benutzeroberfläche oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
+
+**Kann diese Funktion große Präsentationen effizient verarbeiten?**  
+Ja, mit den richtigen Einstellungen für Ressourcenverwaltung und Optimierung.
+
+**Welche Probleme treten bei der Konvertierung häufig auf?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und die Ressourcen ordnungsgemäß entsorgt werden, um Ausnahmen zu vermeiden.
+
+**Wie kann ich Aspose.Slides in eine Webanwendung integrieren?**  
+Verwenden Sie das .NET Core-Framework, um Aspose-Funktionen in Ihre ASP.NET-Projekte zu integrieren.
+
+**In welche anderen Formate außer PDF kann Aspose.Slides konvertieren?**  
+Es unterstützt verschiedene Formate, darunter Bilder, HTML und mehr.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

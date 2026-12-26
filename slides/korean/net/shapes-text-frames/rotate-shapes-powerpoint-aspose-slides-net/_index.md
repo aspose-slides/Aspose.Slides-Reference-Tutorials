@@ -134,20 +134,20 @@ pres.Save(dataDir + "RectShpRot_out.pptx");
 
 ## FAQ 섹션
 
-1. **직사각형이 아닌 다른 도형도 회전할 수 있나요?**
-   네, Aspose.Slides에서 지원하는 모든 자동 모양에 동일한 회전 논리를 적용합니다.
+**직사각형이 아닌 다른 도형도 회전할 수 있나요?**  
+네, Aspose.Slides에서 지원하는 모든 자동 모양에 동일한 회전 논리를 적용합니다.
 
-2. **프레젠테이션 파일이 제대로 저장되지 않으면 어떻게 해야 하나요?**
-   귀하의 것을 확인하십시오 `dataDir` 경로가 올바르고 접근 가능합니다.
+**프레젠테이션 파일이 제대로 저장되지 않으면 어떻게 해야 하나요?**  
+귀하의 것을 확인하십시오 `dataDir` 경로가 올바르고 접근 가능합니다.
 
-3. **모양을 임의의 각도로 회전하려면 어떻게 해야 하나요?**
-   설정하다 `Rotation` 속성을 원하는 값으로 변환합니다.
+**모양을 임의의 각도로 회전하려면 어떻게 해야 하나요?**  
+설정하다 `Rotation` 속성을 원하는 값으로 변환합니다.
 
-4. **Aspose.Slides for .NET은 대규모 프레젠테이션에 적합합니까?**
-   네, 하지만 앞서 언급한 성능 최적화 기술을 고려해 보세요.
+**Aspose.Slides for .NET은 대규모 프레젠테이션에 적합합니까?**  
+네, 하지만 앞서 언급한 성능 최적화 기술을 고려해 보세요.
 
-5. **Aspose.Slides의 대안은 무엇이 있나요?**
-   OpenXML SDK나 Microsoft Interop과 같은 라이브러리도 다양한 접근 방식과 설정을 통해 PowerPoint 파일을 조작할 수 있습니다.
+**Aspose.Slides의 대안은 무엇이 있나요?**  
+OpenXML SDK나 Microsoft Interop과 같은 라이브러리도 다양한 접근 방식과 설정을 통해 PowerPoint 파일을 조작할 수 있습니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

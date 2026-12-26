@@ -123,16 +123,20 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Implementieren Sie diese Lösun
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung und Verwaltung von PowerPoint-Präsentationen ermöglicht.
-2. **Wie erhalte ich eine kostenlose Testlizenz?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
-3. **Kann ich auch .ppt-Dateien öffnen?**
-   - Ja, Aspose.Slides unterstützt verschiedene PowerPoint-Formate, einschließlich .ppt und .pptx.
-4. **Was soll ich tun, wenn die Objektträgeranzahl falsch ist?**
-   - Stellen Sie sicher, dass Ihre Präsentationsdatei nicht beschädigt ist und dass Sie die neueste Version von Aspose.Slides verwenden.
-5. **Gibt es Einschränkungen bei der kostenlosen Testversion?**
-   - Die kostenlose Testversion kann Funktionseinschränkungen aufweisen, die beim Kauf einer Lizenz oder beim Erhalt einer temporären Lizenz aufgehoben werden.
+**Was ist Aspose.Slides für Python?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung und Verwaltung von PowerPoint-Präsentationen ermöglicht.
+
+**Wie erhalte ich eine kostenlose Testlizenz?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
+**Kann ich auch .ppt-Dateien öffnen?**  
+Ja, Aspose.Slides unterstützt verschiedene PowerPoint-Formate, einschließlich .ppt und .pptx.
+
+**Was soll ich tun, wenn die Objektträgeranzahl falsch ist?**  
+Stellen Sie sicher, dass Ihre Präsentationsdatei nicht beschädigt ist und dass Sie die neueste Version von Aspose.Slides verwenden.
+
+**Gibt es Einschränkungen bei der kostenlosen Testversion?**  
+Die kostenlose Testversion kann Funktionseinschränkungen aufweisen, die beim Kauf einer Lizenz oder beim Erhalt einer temporären Lizenz aufgehoben werden.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

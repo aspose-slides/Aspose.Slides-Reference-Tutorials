@@ -134,16 +134,20 @@ Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw project
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met onjuiste wachtwoorden?**
-   - Controleer of het wachtwoord correct is en probeer het opnieuw. Overweeg foutafhandeling toe te voegen voor mislukte authenticaties.
-2. **Kan Aspose.Slides andere bestandsformaten verwerken?**
-   - Ja, het ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
-3. **Is er een prestatieverschil bij grote presentaties?**
-   - Prestaties kunnen variëren. Overweeg om uw code te optimaliseren zoals beschreven in het gedeelte over prestaties.
-4. **Wat zijn enkele veelvoorkomende problemen bij het openen van beveiligde bestanden?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste paden of wachtwoorden. Controleer deze voordat u verdergaat met het oplossen van problemen.
-5. **Kan ik Aspose.Slides gratis gebruiken?**
-   - U kunt beginnen met een gratis proefperiode om de basisfuncties te verkennen.
+**Hoe ga ik om met onjuiste wachtwoorden?**  
+Controleer of het wachtwoord correct is en probeer het opnieuw. Overweeg foutafhandeling toe te voegen voor mislukte authenticaties.
+
+**Kan Aspose.Slides andere bestandsformaten verwerken?**  
+Ja, het ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
+
+**Is er een prestatieverschil bij grote presentaties?**  
+Prestaties kunnen variëren. Overweeg om uw code te optimaliseren zoals beschreven in het gedeelte over prestaties.
+
+**Wat zijn enkele veelvoorkomende problemen bij het openen van beveiligde bestanden?**  
+Veelvoorkomende problemen zijn onder meer onjuiste paden of wachtwoorden. Controleer deze voordat u verdergaat met het oplossen van problemen.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+U kunt beginnen met een gratis proefperiode om de basisfuncties te verkennen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

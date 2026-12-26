@@ -101,16 +101,22 @@ Nauczyłeś się, jak używać Aspose.Slides dla .NET do programowego zmieniania
 ### Następne kroki
 Możesz eksperymentować z innymi technikami manipulowania kształtami lub integrować bibliotekę z większymi systemami zarządzania prezentacjami.
 ## Sekcja FAQ
-1. **Czy mogę zmienić kolejność kształtów w określonej kolejności?**
-   - Tak, użyj `Reorder` metoda umożliwiająca określenie dokładnej pozycji każdego kształtu.
-2. **Co zrobić, jeśli wystąpią problemy z wydajnością podczas wyświetlania dużych prezentacji?**
-   - Optymalizacja kodu poprzez efektywne zarządzanie pamięcią i przetwarzanie.
-3. **Jak radzić sobie z różnymi układami slajdów?**
-   - Przed zastosowaniem zmian uzyskaj dostęp do konkretnych slajdów, korzystając z ich indeksu lub nazwy.
-4. **Czy mogę zintegrować Aspose.Slides z innymi systemami?**
-   - Tak, obsługuje różne scenariusze integracji, takie jak prezentacje oparte na danych.
-5. **Gdzie mogę znaleźć więcej przykładów manipulacji kształtem?**
-   - Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czy mogę zmienić kolejność kształtów w określonej kolejności?**  
+Tak, użyj `Reorder` metoda umożliwiająca określenie dokładnej pozycji każdego kształtu.
+
+**Co zrobić, jeśli wystąpią problemy z wydajnością podczas wyświetlania dużych prezentacji?**  
+Optymalizacja kodu poprzez efektywne zarządzanie pamięcią i przetwarzanie.
+
+**Jak radzić sobie z różnymi układami slajdów?**  
+Przed zastosowaniem zmian uzyskaj dostęp do konkretnych slajdów, korzystając z ich indeksu lub nazwy.
+
+**Czy mogę zintegrować Aspose.Slides z innymi systemami?**  
+Tak, obsługuje różne scenariusze integracji, takie jak prezentacje oparte na danych.
+
+**Gdzie mogę znaleźć więcej przykładów manipulacji kształtem?**  
+Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)
 - **Pobierać:** [Wydania Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -131,16 +131,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động 
 Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides trên máy của tôi?**
-   Bạn có thể thêm nó thông qua Maven hoặc Gradle hoặc tải xuống thư viện trực tiếp từ trang phát hành của chúng.
-2. **Hộp văn bản trong PowerPoint là gì?**
-   Hộp văn bản là một AutoShape chứa nội dung văn bản trong một trang chiếu.
-3. **Tôi có thể sử dụng tính năng này với các bài thuyết trình khác ngoài file PPTX không?**
-   Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày bao gồm PPT và ODP.
-4. **Tôi phải xử lý ngoại lệ như thế nào khi tải bài thuyết trình?**
-   Sử dụng khối try-catch để quản lý lỗi không tìm thấy tệp hoặc lỗi liên quan đến định dạng một cách hiệu quả.
-5. **Một số trường hợp sử dụng chức năng này là gì?**
-   Tự động tạo báo cáo, trích xuất dữ liệu từ slide, xác thực bản trình bày và tích hợp CRM chỉ là một vài ví dụ.
+
+**Làm thế nào để cài đặt Aspose.Slides trên máy của tôi?**  
+Bạn có thể thêm nó thông qua Maven hoặc Gradle hoặc tải xuống thư viện trực tiếp từ trang phát hành của chúng.
+
+**Hộp văn bản trong PowerPoint là gì?**  
+Hộp văn bản là một AutoShape chứa nội dung văn bản trong một trang chiếu.
+
+**Tôi có thể sử dụng tính năng này với các bài thuyết trình khác ngoài file PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày bao gồm PPT và ODP.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi tải bài thuyết trình?**  
+Sử dụng khối try-catch để quản lý lỗi không tìm thấy tệp hoặc lỗi liên quan đến định dạng một cách hiệu quả.
+
+**Một số trường hợp sử dụng chức năng này là gì?**  
+Tự động tạo báo cáo, trích xuất dữ liệu từ slide, xác thực bản trình bày và tích hợp CRM chỉ là một vài ví dụ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

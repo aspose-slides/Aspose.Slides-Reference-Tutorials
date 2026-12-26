@@ -140,11 +140,21 @@ pres.Save(outPath, SaveFormat.Pptx);
 请随意在您的项目中实施这些解决方案，并分享您可能有的任何反馈或问题！
 
 ## 常见问题解答部分
-1. **什么是 `StopPreviousSound` 财产？** 当幻灯片上触发新的动画效果时，它会停止任何先前的声音。
-2. **如何安装 Aspose.Slides for .NET？** 使用 `.NET CLI`、程序包管理器控制台或 NuGet UI，如本指南前面所示。
-3. **能 `StopPreviousSound` 可以与所有类型的声音一起使用吗？** 是的，它适用于幻灯片上与动画效果相关的任何声音。
-4. **在哪里可以找到更多有关 Aspose.Slides 的资源？** 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以及提供的其他资源链接。
-5. **如果我的演示文稿无法正确保存，我该怎么办？** 确保所有文件路径正确，并检查您在指定目录中写入文件的权限。
+
+**什么是 `StopPreviousSound` 财产？**  
+当幻灯片上触发新的动画效果时，它会停止任何先前的声音。
+
+**如何安装 Aspose.Slides for .NET？**  
+使用 `.NET CLI`、程序包管理器控制台或 NuGet UI，如本指南前面所示。
+
+**能 `StopPreviousSound` 可以与所有类型的声音一起使用吗？**  
+是的，它适用于幻灯片上与动画效果相关的任何声音。
+
+**在哪里可以找到更多有关 Aspose.Slides 的资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以及提供的其他资源链接。
+
+**如果我的演示文稿无法正确保存，我该怎么办？**  
+确保所有文件路径正确，并检查您在指定目录中写入文件的权限。
 
 ## 资源
 - **文档**： [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)

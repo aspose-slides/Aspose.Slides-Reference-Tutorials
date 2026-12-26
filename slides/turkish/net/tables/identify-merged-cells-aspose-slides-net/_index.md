@@ -139,20 +139,20 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve �
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda verilen kurulum talimatlarını .NET CLI, Paket Yöneticisi Konsolu veya NuGet UI kullanarak izleyin.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda verilen kurulum talimatlarını .NET CLI, Paket Yöneticisi Konsolu veya NuGet UI kullanarak izleyin.
 
-3. **Bu kodu herhangi bir .NET sürümüyle kullanabilir miyim?**
-   - Evet, ancak projenizin hedef çerçevesiyle uyumluluğundan emin olun.
+**Bu kodu herhangi bir .NET sürümüyle kullanabilir miyim?**  
+Evet, ancak projenizin hedef çerçevesiyle uyumluluğundan emin olun.
 
-4. **Ya tablom slayttaki ilk şekilde değilse?**
-   - Endeksi ayarlayın `pres.Slides[0].Shapes` doğru şekli işaret etmek.
+**Ya tablom slayttaki ilk şekilde değilse?**  
+Endeksi ayarlayın `pres.Slides[0].Shapes` doğru şekli işaret etmek.
 
-5. **Birden fazla slayda yayılmış tabloları nasıl idare edebilirim?**
-   - Her slaytta dolaşın ve birleştirilmiş hücreleri belirlemek için aynı mantığı uygulayın.
+**Birden fazla slayda yayılmış tabloları nasıl idare edebilirim?**  
+Her slaytta dolaşın ve birleştirilmiş hücreleri belirlemek için aynı mantığı uygulayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

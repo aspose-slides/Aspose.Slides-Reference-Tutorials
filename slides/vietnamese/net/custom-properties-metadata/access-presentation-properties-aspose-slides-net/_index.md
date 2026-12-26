@@ -134,16 +134,20 @@ Hãy thoải mái thử áp dụng cách tiếp cận này vào dự án tiếp 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi như thế nào khi tải thuộc tính?**
-   - Đảm bảo đường dẫn tệp là chính xác và tùy chọn tải được thiết lập đúng cách.
-2. **Tôi có thể sử dụng Aspose.Slides với các nền tảng .NET khác không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET framework.
-3. **Truy cập siêu dữ liệu mà không cần mật khẩu có an toàn không?**
-   - Phương pháp này chỉ tập trung vào việc đọc thuộc tính mà không ảnh hưởng đến tính bảo mật của tệp.
-4. **Tính năng này mang lại lợi ích gì về hiệu suất?**
-   - Nó giảm mức sử dụng bộ nhớ bằng cách tải tối thiểu dữ liệu cần thiết cho tác vụ của bạn.
-5. **Làm thế nào để sắp xếp các đối tượng đúng cách trong Aspose.Slides?**
-   - Sử dụng `Dispose` phương pháp hoặc `using` tuyên bố giải phóng nguồn lực một cách hiệu quả.
+**Tôi phải xử lý lỗi như thế nào khi tải thuộc tính?**  
+Đảm bảo đường dẫn tệp là chính xác và tùy chọn tải được thiết lập đúng cách.
+
+**Tôi có thể sử dụng Aspose.Slides với các nền tảng .NET khác không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET framework.
+
+**Truy cập siêu dữ liệu mà không cần mật khẩu có an toàn không?**  
+Phương pháp này chỉ tập trung vào việc đọc thuộc tính mà không ảnh hưởng đến tính bảo mật của tệp.
+
+**Tính năng này mang lại lợi ích gì về hiệu suất?**  
+Nó giảm mức sử dụng bộ nhớ bằng cách tải tối thiểu dữ liệu cần thiết cho tác vụ của bạn.
+
+**Làm thế nào để sắp xếp các đối tượng đúng cách trong Aspose.Slides?**  
+Sử dụng `Dispose` phương pháp hoặc `using` tuyên bố giải phóng nguồn lực một cách hiệu quả.
 
 ## Tài nguyên
 

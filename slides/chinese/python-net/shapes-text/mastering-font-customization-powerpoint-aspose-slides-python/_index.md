@@ -152,16 +152,21 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 尝试通过为实际项目定制演示文稿来实践你所学到的知识。在社区论坛或社交媒体上分享你的经验，帮助其他人！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 pip 安装 `pip install aspose。slides`.
-2. **我可以为多个文本部分设置不同的字体属性吗？**
-   - 是的，您可以单独自定义 TextFrame 中的每个部分。
-3. **如果我想要的字体不可用怎么办？**
-   - 使用系统兼容的字体或确保您的机器上安装了字体文件。
-4. **如何将演示文稿保存为 PPTX 以外的格式？**
-   - Aspose.Slides 支持多种格式；使用指定格式 `SaveFormat`。
-5. **我可以在幻灯片中添加的形状数量有限制吗？**
-   - 虽然没有设定明确的限制，但形状过多可能会降低性能。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 pip 安装 `pip install aspose。slides`.
+
+**我可以为多个文本部分设置不同的字体属性吗？**  
+是的，您可以单独自定义 TextFrame 中的每个部分。
+
+**如果我想要的字体不可用怎么办？**  
+使用系统兼容的字体或确保您的机器上安装了字体文件。
+
+**如何将演示文稿保存为 PPTX 以外的格式？**  
+Aspose.Slides 支持多种格式；使用指定格式 `SaveFormat`。
+
+**我可以在幻灯片中添加的形状数量有限制吗？**  
+虽然没有设定明确的限制，但形状过多可能会降低性能。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

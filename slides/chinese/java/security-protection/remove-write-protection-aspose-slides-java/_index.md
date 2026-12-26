@@ -165,20 +165,21 @@ public class RemoveWriteProtection {
 **号召性用语**：尝试在您的下一个项目中实施此解决方案并看看它带来的不同！
 
 ## 常见问题解答部分（H2）
-1. **演示文稿中的写保护是什么？**
-   - 写保护可防止未经授权编辑演示文稿文件，确保其内容在未经适当授权的情况下保持不变。
 
-2. **我如何知道我的演示文稿是否受到保护？**
-   - 使用 `isWriteProtected()` 来自 Aspose.Slides 的方法来检查状态。
+**演示文稿中的写保护是什么？**  
+写保护可防止未经授权编辑演示文稿文件，确保其内容在未经适当授权的情况下保持不变。
 
-3. **我可以使用 Aspose.Slides 删除任何 PowerPoint 版本的写保护吗？**
-   - 是的，只要与 Aspose.Slides 兼容，它就支持各种版本的 PowerPoint 文件。
+**我如何知道我的演示文稿是否受到保护？**  
+使用 `isWriteProtected()` 来自 Aspose.Slides 的方法来检查状态。
 
-4. **如果按照这些步骤操作后我的演示文稿仍未解锁，我该怎么办？**
-   - 验证文件路径和权限。确保您使用的 Aspose.Slides 版本有效，并且支持您的 PowerPoint 格式。
+**我可以使用 Aspose.Slides 删除任何 PowerPoint 版本的写保护吗？**  
+是的，只要与 Aspose.Slides 兼容，它就支持各种版本的 PowerPoint 文件。
 
-5. **有没有其他方法可以删除 Java 中的写保护？**
-   - 虽然其他库可能提供类似的功能，但 Aspose.Slides 为处理演示文稿提供了强大的支持和全面的功能。
+**如果按照这些步骤操作后我的演示文稿仍未解锁，我该怎么办？**  
+验证文件路径和权限。确保您使用的 Aspose.Slides 版本有效，并且支持您的 PowerPoint 格式。
+
+**有没有其他方法可以删除 Java 中的写保护？**  
+虽然其他库可能提供类似的功能，但 Aspose.Slides 为处理演示文稿提供了强大的支持和全面的功能。
 
 ## 资源
 - **文档**： [Aspose.Slides for Java 参考](https://reference.aspose.com/slides/java/)

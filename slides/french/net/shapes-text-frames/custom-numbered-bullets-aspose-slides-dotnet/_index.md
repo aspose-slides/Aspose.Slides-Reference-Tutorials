@@ -123,16 +123,21 @@ Pour assurer une mise en œuvre efficace :
 Vous maîtrisez la création de puces numérotées personnalisées dans PowerPoint avec Aspose.Slides .NET. Cette fonctionnalité est précieuse pour créer des présentations structurées et personnalisées. Découvrez les autres fonctionnalités d'Aspose.Slides ou intégrez-le à différents systèmes pour générer des rapports automatisés. Pour toute question, consultez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou les commandes CLI .NET comme indiqué dans ce didacticiel.
-2. **Puis-je définir une numérotation à puces pour toutes les diapositives à la fois ?**
-   - Oui, parcourez chaque diapositive et appliquez la même logique de formatage.
-3. **Quels sont les problèmes courants avec les balles personnalisées ?**
-   - Les problèmes courants incluent des séquences de numérotation incorrectes ou des incompatibilités de format de texte ; assurez-vous que les paramètres sont correctement définis.
-4. **Comment gérer les exceptions lors de l’enregistrement des présentations ?**
-   - Implémentez des blocs try-catch pour gérer avec élégance toutes les erreurs liées au système de fichiers.
-5. **Y a-t-il une limite au nombre de balles que je peux personnaliser ?**
-   - Non, vous pouvez personnaliser autant de puces que nécessaire ; des considérations de performances s'appliquent en fonction des capacités de votre machine.
+
+**Comment installer Aspose.Slides .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou les commandes CLI .NET comme indiqué dans ce didacticiel.
+
+**Puis-je définir une numérotation à puces pour toutes les diapositives à la fois ?**  
+Oui, parcourez chaque diapositive et appliquez la même logique de formatage.
+
+**Quels sont les problèmes courants avec les balles personnalisées ?**  
+Les problèmes courants incluent des séquences de numérotation incorrectes ou des incompatibilités de format de texte ; assurez-vous que les paramètres sont correctement définis.
+
+**Comment gérer les exceptions lors de l’enregistrement des présentations ?**  
+Implémentez des blocs try-catch pour gérer avec élégance toutes les erreurs liées au système de fichiers.
+
+**Y a-t-il une limite au nombre de balles que je peux personnaliser ?**  
+Non, vous pouvez personnaliser autant de puces que nécessaire ; des considérations de performances s'appliquent en fonction des capacités de votre machine.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -169,7 +169,9 @@ def save_presentation():
 **後續步驟**：嘗試不同的圖表配置或探索 Aspose.Slides 中的其他功能以進一步自訂您的簡報。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將其添加到您的環境中。
-2. **我可以將此庫與其他圖表類型一起使用嗎？**
-   - 是的，Aspose.Slides 支援各種圖表類型；請參閱文件以了解更多詳細資訊。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將其添加到您的環境中。
+
+**我可以將此庫與其他圖表類型一起使用嗎？**  
+是的，Aspose.Slides 支援各種圖表類型；請參閱文件以了解更多詳細資訊。

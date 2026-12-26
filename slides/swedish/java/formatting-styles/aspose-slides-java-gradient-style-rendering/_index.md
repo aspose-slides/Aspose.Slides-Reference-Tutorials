@@ -134,16 +134,20 @@ I den här handledningen har du lärt dig hur du renderar PowerPoint-bilder med 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Java?**
-   - Du kan installera den via Maven eller Gradle, eller ladda ner JAR-filen direkt från Asposes webbplats.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
-3. **Vilka är fördelarna med att använda gradientstilar i presentationer?**
-   - Övertoningsstilar ger dina bilder visuellt intresse och professionalism.
-4. **Hur felsöker jag renderingsproblem?**
-   - Se till att alla beroenden är korrekt konfigurerade och att sökvägarna är korrekta.
-5. **Är Aspose.Slides kompatibelt med andra programmeringsspråk?**
-   - Ja, det är tillgängligt för .NET, C++, PHP, Python och mer.
+**Hur installerar jag Aspose.Slides för Java?**  
+Du kan installera den via Maven eller Gradle, eller ladda ner JAR-filen direkt från Asposes webbplats.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+
+**Vilka är fördelarna med att använda gradientstilar i presentationer?**  
+Övertoningsstilar ger dina bilder visuellt intresse och professionalism.
+
+**Hur felsöker jag renderingsproblem?**  
+Se till att alla beroenden är korrekt konfigurerade och att sökvägarna är korrekta.
+
+**Är Aspose.Slides kompatibelt med andra programmeringsspråk?**  
+Ja, det är tillgängligt för .NET, C++, PHP, Python och mer.
 
 ## Resurser
 

@@ -140,20 +140,20 @@ Vous avez appris à créer et configurer des formes de groupe dans PowerPoint av
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une forme de groupe ?**
-   - Un conteneur pour plusieurs formes qui leur permet d'être déplacées, redimensionnées et formatées ensemble.
+**Qu'est-ce qu'une forme de groupe ?**  
+Un conteneur pour plusieurs formes qui leur permet d'être déplacées, redimensionnées et formatées ensemble.
 
-2. **Puis-je ajouter d’autres types de formes au sein du groupe ?**
-   - Oui, vous pouvez inclure diverses formes telles que des cercles, des lignes ou des zones de texte dans votre forme de groupe.
+**Puis-je ajouter d’autres types de formes au sein du groupe ?**  
+Oui, vous pouvez inclure diverses formes telles que des cercles, des lignes ou des zones de texte dans votre forme de groupe.
 
-3. **Comment changer la couleur du cadre du groupe ?**
-   - Utiliser `ShapeFrame` propriétés pour spécifier la couleur de remplissage et la visibilité.
+**Comment changer la couleur du cadre du groupe ?**  
+Utiliser `ShapeFrame` propriétés pour spécifier la couleur de remplissage et la visibilité.
 
-4. **Quels sont les problèmes courants lors de la création de formes de groupe ?**
-   - Assurez-vous que toutes les dépendances sont correctement incluses ; des fuites de mémoire peuvent se produire si les ressources ne sont pas correctement éliminées.
+**Quels sont les problèmes courants lors de la création de formes de groupe ?**  
+Assurez-vous que toutes les dépendances sont correctement incluses ; des fuites de mémoire peuvent se produire si les ressources ne sont pas correctement éliminées.
 
-5. **Puis-je créer des formes de groupe imbriquées ?**
-   - Oui, vous pouvez imbriquer des formes de groupe les unes dans les autres pour des structures de mise en page complexes.
+**Puis-je créer des formes de groupe imbriquées ?**  
+Oui, vous pouvez imbriquer des formes de groupe les unes dans les autres pour des structures de mise en page complexes.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

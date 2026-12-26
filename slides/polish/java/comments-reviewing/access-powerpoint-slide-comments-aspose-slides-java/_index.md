@@ -148,16 +148,21 @@ Dostęp do komentarzy ze slajdów programu PowerPoint za pomocą Aspose.Slides f
 Aby dalej zgłębiać tajniki Aspose.Slides, rozważ eksperymentowanie z innymi funkcjonalnościami, np. manipulacją slajdami lub konwertowaniem prezentacji do różnych formatów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie plikami PowerPoint w języku Java.
-2. **Czy mogę uzyskać dostęp do komentarzy na wielu slajdach jednocześnie?**
-   - Tak, przejrzyj wszystkich autorów i ich komentarze w całej prezentacji.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Pozbyć się `Presentation` obiektów na bieżąco i w razie potrzeby rozważyć przetwarzanie slajdów w częściach.
-4. **Czy można modyfikować komentarze do slajdów za pomocą Aspose.Slides?**
-   - Obecnie możesz uzyskać dostęp, ale nie możesz bezpośrednio modyfikować komentarzy. Możesz jednak ponownie tworzyć slajdy z zaktualizowaną zawartością.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie plikami PowerPoint w języku Java.
+
+**Czy mogę uzyskać dostęp do komentarzy na wielu slajdach jednocześnie?**  
+Tak, przejrzyj wszystkich autorów i ich komentarze w całej prezentacji.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Pozbyć się `Presentation` obiektów na bieżąco i w razie potrzeby rozważyć przetwarzanie slajdów w częściach.
+
+**Czy można modyfikować komentarze do slajdów za pomocą Aspose.Slides?**  
+Obecnie możesz uzyskać dostęp, ale nie możesz bezpośrednio modyfikować komentarzy. Możesz jednak ponownie tworzyć slajdy z zaktualizowaną zawartością.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

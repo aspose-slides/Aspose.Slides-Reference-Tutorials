@@ -118,16 +118,22 @@ Tänk på följande när du hanterar stora PowerPoint-filer:
 Vid det här laget bör du ha en gedigen förståelse för hur man kommer åt och manipulerar SmartArt-former i PowerPoint-presentationer med hjälp av Aspose.Slides för Java. Denna funktion öppnar upp många möjligheter för att automatisera och förbättra ditt presentationsinnehåll programmatiskt.
 Nästa steg kan inkludera att utforska fler funktioner som erbjuds av Aspose.Slides eller att integrera dessa funktioner i större projekt.
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer i Java-program.
-2. **Hur hanterar jag licenser med Aspose.Slides?**
-   - Börja med en gratis provperiod eller ansök om en tillfällig licens om det behövs.
-3. **Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-   - Ja, den stöder flera språk inklusive .NET och C++.
-4. **Vilka systemkrav finns det för att använda Aspose.Slides?**
-   - Java Development Kit (JDK) 16 eller senare krävs.
-5. **Var kan jag hitta fler resurser om Aspose.Slides för Java?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och utforska olika handledningar och guider.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer i Java-program.
+
+**Hur hanterar jag licenser med Aspose.Slides?**  
+Börja med en gratis provperiod eller ansök om en tillfällig licens om det behövs.
+
+**Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+Ja, den stöder flera språk inklusive .NET och C++.
+
+**Vilka systemkrav finns det för att använda Aspose.Slides?**  
+Java Development Kit (JDK) 16 eller senare krävs.
+
+**Var kan jag hitta fler resurser om Aspose.Slides för Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och utforska olika handledningar och guider.
+
 ## Resurser
 - **Dokumentation:** https://reference.aspose.com/slides/java/
 - **Ladda ner:** https://releases.aspose.com/slides/java/

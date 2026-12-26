@@ -185,20 +185,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides .NET
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET?**
-   - Ez egy könyvtár PowerPoint fájlok programozott feldolgozásához .NET alkalmazásokon belül.
+**Mi az Aspose.Slides .NET?**  
+Ez egy könyvtár PowerPoint fájlok programozott feldolgozásához .NET alkalmazásokon belül.
 
-2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Ideiglenes engedélyt igényelhet, vagy állandó engedélyt vásárolhat a [Aspose weboldal](https://purchase.aspose.com/buy).
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Ideiglenes engedélyt igényelhet, vagy állandó engedélyt vásárolhat a [Aspose weboldal](https://purchase.aspose.com/buy).
 
-3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, az Aspose különféle platformokhoz, például Java-hoz, C++-hoz és egyebekhez kínál könyvtárakat.
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose különféle platformokhoz, például Java-hoz, C++-hoz és egyebekhez kínál könyvtárakat.
 
-4. **Van-e korlátozás a feldolgozható diák vagy alakzatok számára?**
-   - Az Aspose.Slides nagyméretű prezentációk hatékony kezelésére lett tervezve, de a teljesítménye a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás a feldolgozható diák vagy alakzatok számára?**  
+Az Aspose.Slides nagyméretű prezentációk hatékony kezelésére lett tervezve, de a teljesítménye a rendszer erőforrásaitól függően változhat.
 
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

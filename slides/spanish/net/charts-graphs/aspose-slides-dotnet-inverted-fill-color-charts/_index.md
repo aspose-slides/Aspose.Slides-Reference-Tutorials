@@ -120,16 +120,22 @@ Estos casos de uso demuestran cómo la integración de esta función puede propo
 Ya aprendió a configurar un gráfico e implementar la función de color de relleno invertido con Aspose.Slides para .NET. Esta funcionalidad puede mejorar significativamente la visualización de datos de su presentación. 
 Para explorar más, considere integrar gráficos en presentaciones dinámicas o explorar otros tipos de gráficos ofrecidos por Aspose.Slides.
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo múltiples series en un gráfico?**
-   - Sume cada serie usando `chart.ChartData.Series.Add` y rellenar con puntos de datos individuales como se muestra arriba.
-2. **¿Puedo personalizar el color también para valores positivos?**
-   - Sí, modificar `series.Format.Fill.SolidFillColor.Color` para establecer un color específico para todos los valores no negativos.
-3. **¿Qué pasa si mi gráfico no muestra correctamente los valores negativos?**
-   - Asegurar `InvertIfNegative` se establece como verdadero y verifica que a sus puntos de datos se les asignen correctamente valores negativos.
-4. **¿Cómo puedo guardar presentaciones en diferentes formatos?**
-   - Utilice el valor apropiado de la `SaveFormat` enumeración al llamar `Save`.
-5. **¿Hay alguna manera de automatizar las actualizaciones de gráficos con datos en vivo?**
-   - Si bien Aspose.Slides no admite la vinculación de datos en vivo, puede actualizar los gráficos mediante programación modificando los puntos de datos y guardando los cambios.
+
+**¿Cómo manejo múltiples series en un gráfico?**  
+Sume cada serie usando `chart.ChartData.Series.Add` y rellenar con puntos de datos individuales como se muestra arriba.
+
+**¿Puedo personalizar el color también para valores positivos?**  
+Sí, modificar `series.Format.Fill.SolidFillColor.Color` para establecer un color específico para todos los valores no negativos.
+
+**¿Qué pasa si mi gráfico no muestra correctamente los valores negativos?**  
+Asegurar `InvertIfNegative` se establece como verdadero y verifica que a sus puntos de datos se les asignen correctamente valores negativos.
+
+**¿Cómo puedo guardar presentaciones en diferentes formatos?**  
+Utilice el valor apropiado de la `SaveFormat` enumeración al llamar `Save`.
+
+**¿Hay alguna manera de automatizar las actualizaciones de gráficos con datos en vivo?**  
+Si bien Aspose.Slides no admite la vinculación de datos en vivo, puede actualizar los gráficos mediante programación modificando los puntos de datos y guardando los cambios.
+
 ## Recursos
 - **Documentación**:Explore referencias API detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/net/).
 - **Descargar**:Obtén los últimos lanzamientos de [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/).

@@ -117,16 +117,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Slides för Ja
 Utforska andra funktioner i Aspose.Slides, som animationer eller anpassade bildövergångar, för att ytterligare förbättra dina presentationsfärdigheter.
 
 ## FAQ-sektion
-1. **Kan jag anpassa färgerna på SmartArt-grafiken?**
-   - Ja, du kan tillämpa stilar och färgscheman programmatiskt med hjälp av `smart.setStyle()`.
-2. **Är det möjligt att lägga till flera organisationsscheman i en och samma presentation?**
-   - Absolut! Du kan skapa flera bilder eller lägga till olika SmartArt-former i samma bild efter behov.
-3. **Hur hanterar jag fel när jag sparar en presentation?**
-   - Implementera try-catch-block runt dina sparåtgärder för att hantera undantag effektivt.
-4. **Kan Aspose.Slides användas för batchbearbetning av presentationer?**
-   - Ja, du kan automatisera repetitiva uppgifter över flera filer genom att iterera dig igenom en katalog med presentationsfiler.
-5. **Vilka systemkrav finns för att köra Aspose.Slides effektivt?**
-   - En modern Java-utvecklingsmiljö med minst 2 GB RAM rekommenderas för att hantera stora eller komplexa presentationer.
+
+**Kan jag anpassa färgerna på SmartArt-grafiken?**  
+Ja, du kan tillämpa stilar och färgscheman programmatiskt med hjälp av `smart.setStyle()`.
+
+**Är det möjligt att lägga till flera organisationsscheman i en och samma presentation?**  
+Absolut! Du kan skapa flera bilder eller lägga till olika SmartArt-former i samma bild efter behov.
+
+**Hur hanterar jag fel när jag sparar en presentation?**  
+Implementera try-catch-block runt dina sparåtgärder för att hantera undantag effektivt.
+
+**Kan Aspose.Slides användas för batchbearbetning av presentationer?**  
+Ja, du kan automatisera repetitiva uppgifter över flera filer genom att iterera dig igenom en katalog med presentationsfiler.
+
+**Vilka systemkrav finns för att köra Aspose.Slides effektivt?**  
+En modern Java-utvecklingsmiljö med minst 2 GB RAM rekommenderas för att hantera stora eller komplexa presentationer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

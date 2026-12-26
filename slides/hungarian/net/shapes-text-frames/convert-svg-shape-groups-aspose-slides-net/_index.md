@@ -128,16 +128,21 @@ Nagyméretű prezentációk vagy számos SVG kezelésekor vegye figyelembe az al
 Az Aspose.Slides for .NET segítségével SVG képek alakzatcsoportokká konvertálásával új szintű rugalmasságot érhet el a prezentációk tervezésében. Ez az útmutató tartalmazza a funkció hatékony megvalósításához szükséges eszközöket és ismereteket. Fedezze fel az Aspose.Slides további lehetőségeit, és tegye még jobbá prezentációit!
 
 ## GYIK szekció (H2)
-1. **Mi az az SVG kép?**
-   - Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése, egy vektor alapú képekhez használt formátum.
-2. **Konvertálhatok több SVG-t egyetlen dián belül?**
-   - Igen, végig kell menni minden egyes SVG-t tartalmazó PictureFrame-en, és alkalmazni kell a konvertálási folyamatot.
-3. **Hogyan biztosíthatom, hogy a konvertált alakzatok megőrizzék minőségüket?**
-   - Az Aspose.Slides megőrzi a vektoros adatokat a konvertálás során, így biztosítva a kiváló minőségű grafikát.
-4. **Van-e korlátozás az alakzatcsoportok számára egy bemutatóban?**
-   - Nincs konkrét korlát, de nagyon nagy prezentációk esetén vedd figyelembe a teljesítményre gyakorolt hatásokat.
-5. **Visszaállíthatom az átalakított alakzatokat SVG formátumba?**
-   - A visszakonvertálás manuális újraalkotást igényel, mivel ez a funkció optimalizálási okokból egyirányú.
+
+**Mi az az SVG kép?**  
+Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése, egy vektor alapú képekhez használt formátum.
+
+**Konvertálhatok több SVG-t egyetlen dián belül?**  
+Igen, végig kell menni minden egyes SVG-t tartalmazó PictureFrame-en, és alkalmazni kell a konvertálási folyamatot.
+
+**Hogyan biztosíthatom, hogy a konvertált alakzatok megőrizzék minőségüket?**  
+Az Aspose.Slides megőrzi a vektoros adatokat a konvertálás során, így biztosítva a kiváló minőségű grafikát.
+
+**Van-e korlátozás az alakzatcsoportok számára egy bemutatóban?**  
+Nincs konkrét korlát, de nagyon nagy prezentációk esetén vedd figyelembe a teljesítményre gyakorolt hatásokat.
+
+**Visszaállíthatom az átalakított alakzatokat SVG formátumba?**  
+A visszakonvertálás manuális újraalkotást igényel, mivel ez a funkció optimalizálási okokból egyirányú.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).

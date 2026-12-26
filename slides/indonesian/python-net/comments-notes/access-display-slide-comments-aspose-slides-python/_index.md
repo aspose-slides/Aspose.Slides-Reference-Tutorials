@@ -148,20 +148,20 @@ Cobalah menerapkan kode dari tutorial ini untuk menyempurnakan presentasi Anda d
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?** 
-   Menggunakan `pip install aspose.slides` di terminal atau command prompt Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di terminal atau command prompt Anda.
 
-2. **Bagaimana jika presentasi saya tidak memiliki komentar?**
-   Skrip tidak akan menghasilkan keluaran, jadi pastikan file PowerPoint berisi komentar sebelum menjalankannya.
+**Bagaimana jika presentasi saya tidak memiliki komentar?**  
+Skrip tidak akan menghasilkan keluaran, jadi pastikan file PowerPoint berisi komentar sebelum menjalankannya.
 
-3. **Dapatkah saya menggunakan fitur ini dengan presentasi yang dibuat dalam versi Microsoft PowerPoint yang berbeda?**
-   Ya, Aspose.Slides mendukung berbagai format PowerPoint termasuk `.ppt`Bahasa Indonesia: `.pptx`, dan banyak lagi.
+**Dapatkah saya menggunakan fitur ini dengan presentasi yang dibuat dalam versi Microsoft PowerPoint yang berbeda?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint termasuk `.ppt`Bahasa Indonesia: `.pptx`, dan banyak lagi.
 
-4. **Apakah ada batasan jumlah slide atau komentar yang dapat diproses?**
-   Meskipun Aspose.Slides tangguh, kinerjanya mungkin berbeda jika filenya sangat besar; pertimbangkan untuk mengoptimalkan penanganan file dalam kasus seperti ini.
+**Apakah ada batasan jumlah slide atau komentar yang dapat diproses?**  
+Meskipun Aspose.Slides tangguh, kinerjanya mungkin berbeda jika filenya sangat besar; pertimbangkan untuk mengoptimalkan penanganan file dalam kasus seperti ini.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**
-   Mengeksplorasi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan sumber daya lainnya yang tercantum di bawah ini.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
+Mengeksplorasi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan sumber daya lainnya yang tercantum di bawah ini.
 
 ## Sumber daya
 

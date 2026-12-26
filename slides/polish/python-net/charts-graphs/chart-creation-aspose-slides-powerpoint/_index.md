@@ -132,20 +132,20 @@ Gotowy pójść dalej? Wdróż te techniki w swojej następnej prezentacji!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca manipulowanie plikami PowerPoint przy użyciu języka Python.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca manipulowanie plikami PowerPoint przy użyciu języka Python.
 
-2. **Jak zainstalować Aspose.Slides?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+**Jak zainstalować Aspose.Slides?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
 
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, z pewnymi ograniczeniami wynikającymi z opcji bezpłatnego okresu próbnego lub licencji tymczasowej.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, z pewnymi ograniczeniami wynikającymi z opcji bezpłatnego okresu próbnego lub licencji tymczasowej.
 
-4. **Jakie typy wykresów mogę tworzyć za pomocą Aspose.Slides?**
-   - Różne typy wykresów, w tym wykresy kolumnowe, słupkowe, liniowe i kołowe.
+**Jakie typy wykresów mogę tworzyć za pomocą Aspose.Slides?**  
+Różne typy wykresów, w tym wykresy kolumnowe, słupkowe, liniowe i kołowe.
 
-5. **Jak zapisać zmiany w prezentacji PowerPoint?**
-   - Używać `pres.save()` metodę z żądaną ścieżką i formatem pliku.
+**Jak zapisać zmiany w prezentacji PowerPoint?**  
+Używać `pres.save()` metodę z żądaną ścieżką i formatem pliku.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

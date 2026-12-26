@@ -140,16 +140,21 @@ Du har nu bemästrat hur man ändrar text på en SmartArt-nod med hjälp av Aspo
 Nästa steg? Utforska andra funktioner i Aspose.Slides eller överväg att integrera den här funktionen i dina befintliga applikationer.
 
 ## FAQ-sektion
-1. **Kan jag ändra text i flera SmartArt-noder samtidigt?**
-   - Ja, upprepa `smart.Nodes` att modifiera varje nod efter behov.
-2. **Vilka SmartArt-layouter stöds?**
-   - Aspose.Slides stöder en mängd olika SmartArt-layouter som BasicCycle, List och fler.
-3. **Hur hanterar jag fel när jag modifierar noder?**
-   - Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
-4. **Kan jag använda den här funktionen med andra PowerPoint-versioner än den senaste?**
-   - Ja, Aspose.Slides är kompatibelt med olika PowerPoint-filformat.
-5. **Vad händer om min presentation har flera bilder?**
-   - Få åtkomst till varje bild med hjälp av `presentation.Slides[index]` för att modifiera SmartArt-noder i enlighet därmed.
+
+**Kan jag ändra text i flera SmartArt-noder samtidigt?**  
+Ja, upprepa `smart.Nodes` att modifiera varje nod efter behov.
+
+**Vilka SmartArt-layouter stöds?**  
+Aspose.Slides stöder en mängd olika SmartArt-layouter som BasicCycle, List och fler.
+
+**Hur hanterar jag fel när jag modifierar noder?**  
+Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
+
+**Kan jag använda den här funktionen med andra PowerPoint-versioner än den senaste?**  
+Ja, Aspose.Slides är kompatibelt med olika PowerPoint-filformat.
+
+**Vad händer om min presentation har flera bilder?**  
+Få åtkomst till varje bild med hjälp av `presentation.Slides[index]` för att modifiera SmartArt-noder i enlighet därmed.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

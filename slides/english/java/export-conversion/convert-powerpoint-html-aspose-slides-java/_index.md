@@ -167,16 +167,21 @@ You've now mastered the art of converting PowerPoint presentations into HTML fil
 Ready to elevate your presentation accessibility? Dive in and start converting!
 
 ## FAQ Section
-1. **How can I customize the HTML output format further?**
-   - Explore additional methods within `HtmlOptions` for advanced customization, such as setting slide dimensions or embedding resources.
-2. **Can Aspose.Slides handle presentations with complex animations?**
-   - Yes, while some interactive elements may not translate perfectly, basic animations and transitions are supported in the HTML output.
-3. **What if I encounter a `FileNotFoundException` during conversion?**
-   - Ensure your file paths are correctly specified and that files exist at those locations before running the code.
-4. **Is Aspose.Slides suitable for batch processing multiple presentations?**
-   - Absolutely, you can loop through directories of PowerPoint files and convert each one programmatically using similar logic as shown here.
-5. **How do I handle temporary licenses with Aspose.Slides Java?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to obtain a temporary license file, then apply it in your application before performing any conversions.
+
+**How can I customize the HTML output format further?**  
+Explore additional methods within `HtmlOptions` for advanced customization, such as setting slide dimensions or embedding resources.
+
+**Can Aspose.Slides handle presentations with complex animations?**  
+Yes, while some interactive elements may not translate perfectly, basic animations and transitions are supported in the HTML output.
+
+**What if I encounter a `FileNotFoundException` during conversion?**  
+Ensure your file paths are correctly specified and that files exist at those locations before running the code.
+
+**Is Aspose.Slides suitable for batch processing multiple presentations?**  
+Absolutely, you can loop through directories of PowerPoint files and convert each one programmatically using similar logic as shown here.
+
+**How do I handle temporary licenses with Aspose.Slides Java?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to obtain a temporary license file, then apply it in your application before performing any conversions.
 
 ## Resources
 - **Documentation:** Explore detailed guides and API references at [Aspose Slides Documentation](https://reference.aspose.com/slides/java/).

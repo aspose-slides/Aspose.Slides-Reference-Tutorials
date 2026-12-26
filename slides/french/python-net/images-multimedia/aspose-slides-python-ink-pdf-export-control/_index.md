@@ -131,16 +131,20 @@ En maîtrisant le contrôle de l'encre avec Aspose.Slides pour Python, vous pouv
 
 ## Section FAQ
 
-1. **Comment puis-je garantir que les objets d'encre sont toujours masqués dans les exportations ?**
-   - Ensemble `pdf_options.ink_options.hide_ink` à `True`.
-2. **Puis-je utiliser les opérations ROP sans afficher les objets d'encre ?**
-   - Non, les opérations ROP ne s'appliquent que lors de l'affichage d'objets d'encre.
-3. **Que faire si mon exportation PDF est lente ou utilise trop de mémoire ?**
-   - Optimisez votre code en gérant les fichiers volumineux en segments et en affinant les paramètres d'exportation.
-4. **Y a-t-il des coûts de licence pour l'utilisation des fonctionnalités d'Aspose.Slides ?**
-   - Oui, après une période d'essai, vous devrez acheter une licence pour accéder à toutes les fonctionnalités.
-5. **Où puis-je trouver plus de ressources sur l'intégration Python d'Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et des forums de soutien.
+**Comment puis-je garantir que les objets d'encre sont toujours masqués dans les exportations ?**  
+Ensemble `pdf_options.ink_options.hide_ink` à `True`.
+
+**Puis-je utiliser les opérations ROP sans afficher les objets d'encre ?**  
+Non, les opérations ROP ne s'appliquent que lors de l'affichage d'objets d'encre.
+
+**Que faire si mon exportation PDF est lente ou utilise trop de mémoire ?**  
+Optimisez votre code en gérant les fichiers volumineux en segments et en affinant les paramètres d'exportation.
+
+**Y a-t-il des coûts de licence pour l'utilisation des fonctionnalités d'Aspose.Slides ?**  
+Oui, après une période d'essai, vous devrez acheter une licence pour accéder à toutes les fonctionnalités.
+
+**Où puis-je trouver plus de ressources sur l'intégration Python d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et des forums de soutien.
 
 ## Ressources
 - **Documentation**: [Documentation des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

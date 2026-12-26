@@ -91,16 +91,22 @@ Du har bemästrat hur man skapar och formaterar diagram med precision med Aspose
 - Utforska ytterligare formateringsalternativ som finns i Aspose.Slides.
 Redo att testa det? Implementera dessa tekniker i din nästa presentation och se dina data komma till liv!
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd kommandot: `pip install aspose.slides`.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för utökad funktionalitet.
-3. **Vilka diagramtyper stöds?**
-   - Olika typer inklusive linje, bar, paj och mer.
-4. **Hur formaterar jag siffror i mina diagram?**
-   - Använd `number_format_of_values` attribut för att ställa in precision.
-5. **Är Aspose.Slides lämpligt för stora presentationer?**
-   - Ja, den är utformad för effektivitet även med omfattande data.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd kommandot: `pip install aspose.slides`.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för utökad funktionalitet.
+
+**Vilka diagramtyper stöds?**  
+Olika typer inklusive linje, bar, paj och mer.
+
+**Hur formaterar jag siffror i mina diagram?**  
+Använd `number_format_of_values` attribut för att ställa in precision.
+
+**Är Aspose.Slides lämpligt för stora presentationer?**  
+Ja, den är utformad för effektivitet även med omfattande data.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner](https://releases.aspose.com/slides/python-net/)

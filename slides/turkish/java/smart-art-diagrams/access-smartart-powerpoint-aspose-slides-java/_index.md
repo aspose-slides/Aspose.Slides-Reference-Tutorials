@@ -155,20 +155,20 @@ Anlayışınızı derinleştirmek için Aspose.Slides'ın daha fazla özelliğin
 
 ## SSS Bölümü
 
-1. **SmartArt düğümlerimin doğru şekilde güncellendiğinden nasıl emin olabilirim?**
-   Her düğüm üzerinde yineleme yaptığınızdan, özelliklerini aldığınızdan ve bunları döngü yapısı içinde gerektiği gibi güncellediğinizden emin olun.
+**SmartArt düğümlerimin doğru şekilde güncellendiğinden nasıl emin olabilirim?**  
+Her düğüm üzerinde yineleme yaptığınızdan, özelliklerini aldığınızdan ve bunları döngü yapısı içinde gerektiği gibi güncellediğinizden emin olun.
 
-2. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   Evet, büyük dosyaları etkili bir şekilde yönetmek için tasarlanmıştır; ancak kodunuzu performans açısından optimize etmeniz önemlidir.
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, büyük dosyaları etkili bir şekilde yönetmek için tasarlanmıştır; ancak kodunuzu performans açısından optimize etmeniz önemlidir.
 
-3. **SmartArt şeklim Aspose.Slides tarafından tanınmıyorsa ne yapmalıyım?**
-   İhtiyacınız olan PowerPoint özelliklerini destekleyen doğru Aspose.Slides sürümünü kullandığınızdan emin olun.
+**SmartArt şeklim Aspose.Slides tarafından tanınmıyorsa ne yapmalıyım?**  
+İhtiyacınız olan PowerPoint özelliklerini destekleyen doğru Aspose.Slides sürümünü kullandığınızdan emin olun.
 
-4. **SmartArt şekillerinin görünümünü nasıl özelleştirebilirim?**
-   Tarafından sağlanan yöntemleri kullanın `ISmartArt` stilleri, renkleri ve düzenleri programatik olarak değiştirmek için.
+**SmartArt şekillerinin görünümünü nasıl özelleştirebilirim?**  
+Tarafından sağlanan yöntemleri kullanın `ISmartArt` stilleri, renkleri ve düzenleri programatik olarak değiştirmek için.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   Ziyaret etmek [Aspose'nin forumu](https://forum.aspose.com/c/slides/11) Topluluk ve profesyonel destek için.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose'nin forumu](https://forum.aspose.com/c/slides/11) Topluluk ve profesyonel destek için.
 
 ## Kaynaklar
 

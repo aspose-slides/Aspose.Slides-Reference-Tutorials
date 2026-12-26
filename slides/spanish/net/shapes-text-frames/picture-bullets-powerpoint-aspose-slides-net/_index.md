@@ -151,16 +151,21 @@ Has aprendido a mejorar tus presentaciones de PowerPoint con Aspose.Slides para 
 **Próximos pasos**:Intente integrar estas técnicas en un proyecto del mundo real o explore personalizaciones adicionales, como animaciones y transiciones de diapositivas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el tamaño de la imagen de la viñeta?**
-   - Ajustar el `paragraph.ParagraphFormat.Bullet.Height` propiedad.
-2. **¿Puedo agregar varias imágenes para viñetas en una presentación?**
-   - Sí, cargue diferentes imágenes y asígnelas a párrafos según sea necesario.
-3. **¿Qué formatos de archivos admite Aspose.Slides?**
-   - Además de PPTX y PPT, admite PDF, SVG y más.
-4. **¿Existen límites en el tamaño de las imágenes para las viñetas?**
-   - No hay un límite específico, pero las imágenes más grandes pueden afectar el rendimiento.
-5. **¿Puedo automatizar la creación de diapositivas con Aspose.Slides?**
-   - ¡Por supuesto! Puedes crear presentaciones completas mediante programación.
+
+**¿Cómo cambio el tamaño de la imagen de la viñeta?**  
+Ajustar el `paragraph.ParagraphFormat.Bullet.Height` propiedad.
+
+**¿Puedo agregar varias imágenes para viñetas en una presentación?**  
+Sí, cargue diferentes imágenes y asígnelas a párrafos según sea necesario.
+
+**¿Qué formatos de archivos admite Aspose.Slides?**  
+Además de PPTX y PPT, admite PDF, SVG y más.
+
+**¿Existen límites en el tamaño de las imágenes para las viñetas?**  
+No hay un límite específico, pero las imágenes más grandes pueden afectar el rendimiento.
+
+**¿Puedo automatizar la creación de diapositivas con Aspose.Slides?**  
+¡Por supuesto! Puedes crear presentaciones completas mediante programación.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

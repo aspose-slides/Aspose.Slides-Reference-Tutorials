@@ -127,20 +127,21 @@ Untuk menjelajahi lebih jauh apa yang ditawarkan Aspose.Slides, pertimbangkan un
 Siap untuk mulai mengamankan dokumen Anda? Terapkan tanda tangan digital hari ini dan pertahankan integritas presentasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   *Aspose.Slides untuk .NET* adalah pustaka hebat yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   Ya, Anda dapat memulai dengan uji coba gratis, tetapi fitur tertentu mungkin terbatas atau diberi tanda air.
+**Apa itu Aspose.Slides untuk .NET?**  
+*Aspose.Slides untuk .NET* adalah pustaka hebat yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram.
 
-3. **Bagaimana cara memecahkan masalah dengan tanda tangan digital di Aspose.Slides?**
-   Periksa keakuratan jalur file PFX dan kata sandi Anda dan pastikan izin yang diperlukan diberikan untuk membaca dan menulis file.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis, tetapi fitur tertentu mungkin terbatas atau diberi tanda air.
 
-4. **Apa sajakah kasus penggunaan umum untuk menandatangani presentasi secara digital?**
-   Kasus penggunaan meliputi pengamanan dokumen bisnis, perjanjian hukum, materi pendidikan, dan banyak lagi.
+**Bagaimana cara memecahkan masalah dengan tanda tangan digital di Aspose.Slides?**  
+Periksa keakuratan jalur file PFX dan kata sandi Anda dan pastikan izin yang diperlukan diberikan untuk membaca dan menulis file.
 
-5. **Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**
-   Ya, Aspose.Slides dapat diintegrasikan ke dalam berbagai alur kerja manajemen dokumen untuk mengotomatiskan tugas-tugas seperti menandatangani atau mengonversi file.
+**Apa sajakah kasus penggunaan umum untuk menandatangani presentasi secara digital?**  
+Kasus penggunaan meliputi pengamanan dokumen bisnis, perjanjian hukum, materi pendidikan, dan banyak lagi.
+
+**Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Ya, Aspose.Slides dapat diintegrasikan ke dalam berbagai alur kerja manajemen dokumen untuk mengotomatiskan tugas-tugas seperti menandatangani atau mengonversi file.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -128,16 +128,20 @@ Tiếp theo, hãy khám phá các tính năng khác của Aspose.Slides để n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Quy tắc dự phòng phông chữ là gì?**
-   - Nó đảm bảo các phông chữ thay thế được sử dụng nếu các ký tự cụ thể không có sẵn trong phông chữ chính.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides`.
-3. **Tôi có thể sử dụng nhiều phông chữ trong một quy tắc dự phòng không?**
-   - Có, bạn có thể chỉ định nhiều phông chữ được phân tách bằng dấu phẩy.
-4. **Nếu bài thuyết trình của tôi không hiển thị chính xác sau khi áp dụng các quy tắc này thì sao?**
-   - Kiểm tra lại phạm vi Unicode và đảm bảo phông chữ bạn chỉ định đã được cài đặt trên hệ thống.
-5. **Làm thế nào để quản lý hiệu suất với các bài thuyết trình lớn?**
-   - Tối ưu hóa việc sử dụng phông chữ và quản lý hiệu quả tài nguyên bộ nhớ.
+**Quy tắc dự phòng phông chữ là gì?**  
+Nó đảm bảo các phông chữ thay thế được sử dụng nếu các ký tự cụ thể không có sẵn trong phông chữ chính.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides`.
+
+**Tôi có thể sử dụng nhiều phông chữ trong một quy tắc dự phòng không?**  
+Có, bạn có thể chỉ định nhiều phông chữ được phân tách bằng dấu phẩy.
+
+**Nếu bài thuyết trình của tôi không hiển thị chính xác sau khi áp dụng các quy tắc này thì sao?**  
+Kiểm tra lại phạm vi Unicode và đảm bảo phông chữ bạn chỉ định đã được cài đặt trên hệ thống.
+
+**Làm thế nào để quản lý hiệu suất với các bài thuyết trình lớn?**  
+Tối ưu hóa việc sử dụng phông chữ và quản lý hiệu quả tài nguyên bộ nhớ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

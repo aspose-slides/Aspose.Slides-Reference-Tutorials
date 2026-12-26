@@ -154,16 +154,21 @@ Sie beherrschen nun das Erstellen und Formatieren von Tabellen in PowerPoint mit
 Die nächsten Schritte umfassen die Erkundung erweiterter Folienanpassungsoptionen oder die Integration von Aspose.Slides in größere Anwendungen. Probieren Sie es noch heute in Ihren Projekten aus!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu bearbeiten.
-2. **Kann ich Aspose.Slides für kommerzielle Zwecke verwenden?**
-   - Ja, mit einer entsprechenden, von Aspose erworbenen Lizenz.
-3. **Wie gehe ich mit großen Datensätzen in Tabellen um?**
-   - Erwägen Sie, die Daten auf mehrere Folien aufzuteilen oder effiziente Speicherverwaltungstechniken zu verwenden.
-4. **Gibt es Unterstützung für andere Dateiformate außer PPTX?**
-   - Ja, Aspose.Slides unterstützt verschiedene PowerPoint- und Präsentationsformate wie PDF und Bilder.
-5. **Was ist, wenn meine Tabellenränder nicht wie erwartet angezeigt werden?**
-   - Stellen Sie sicher, dass Ihre Rahmeneinstellungen richtig angegeben sind. Suchen Sie nach Updates oder konsultieren Sie die Dokumentation zu bekannten Problemen.
+
+**Was ist Aspose.Slides für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu bearbeiten.
+
+**Kann ich Aspose.Slides für kommerzielle Zwecke verwenden?**  
+Ja, mit einer entsprechenden, von Aspose erworbenen Lizenz.
+
+**Wie gehe ich mit großen Datensätzen in Tabellen um?**  
+Erwägen Sie, die Daten auf mehrere Folien aufzuteilen oder effiziente Speicherverwaltungstechniken zu verwenden.
+
+**Gibt es Unterstützung für andere Dateiformate außer PPTX?**  
+Ja, Aspose.Slides unterstützt verschiedene PowerPoint- und Präsentationsformate wie PDF und Bilder.
+
+**Was ist, wenn meine Tabellenränder nicht wie erwartet angezeigt werden?**  
+Stellen Sie sicher, dass Ihre Rahmeneinstellungen richtig angegeben sind. Suchen Sie nach Updates oder konsultieren Sie die Dokumentation zu bekannten Problemen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

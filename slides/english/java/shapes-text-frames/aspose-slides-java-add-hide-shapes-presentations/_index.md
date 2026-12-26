@@ -170,16 +170,21 @@ You've now learned how to add and hide shapes programmatically using Aspose.Slid
 Try implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A library that enables Java developers to create, modify, and convert PowerPoint presentations.
-2. **How do I add custom shapes to my slides?**
-   - Use the `addAutoShape` method with different `ShapeType` enums to add various shapes.
-3. **Can I dynamically hide shapes based on conditions?**
-   - Yes, by using alternative text and checking it against specific conditions in your code.
-4. **What are some common issues when saving presentations?**
-   - Ensure the output directory is correctly specified and writable.
-5. **How can I manage performance with large presentations?**
-   - Optimize shape rendering and manage memory efficiently to maintain smooth performance.
+
+**What is Aspose.Slides for Java?**  
+A library that enables Java developers to create, modify, and convert PowerPoint presentations.
+
+**How do I add custom shapes to my slides?**  
+Use the `addAutoShape` method with different `ShapeType` enums to add various shapes.
+
+**Can I dynamically hide shapes based on conditions?**  
+Yes, by using alternative text and checking it against specific conditions in your code.
+
+**What are some common issues when saving presentations?**  
+Ensure the output directory is correctly specified and writable.
+
+**How can I manage performance with large presentations?**  
+Optimize shape rendering and manage memory efficiently to maintain smooth performance.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)

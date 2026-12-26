@@ -134,16 +134,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint'te grafi
 **Sonraki Adımlar**: Bu değişiklikleri farklı grafik türlerine uygulamayı deneyin ve Aspose.Slides ile kullanılabilen kapsamlı özelleştirme seçeneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Uzun süreli kullanım için lisanslama işlemini nasıl yaparım?**
-   - Geçici bir lisans için başvurun veya abonelik satın alın [Aspose'un web sitesi](https://purchase.aspose.com/buy).
-2. **Bir sunumda birden fazla grafiği düzenleyebilir miyim?**
-   - Evet, tüm grafiklere erişmek için slaytlar ve şekiller arasında dolaşın.
-3. **Ya grafik verilerim çalışma sayfasındaki mevcut satır sayısını aşarsa?**
-   - Çalışma kitabınızın yeterince büyük olduğundan emin olun veya değerleri güncellemeden önce boyutunu dinamik olarak artırın.
-4. **Aspose.Slides kurulumlarındaki sorunları nasıl giderebilirim?**
-   - Kontrol etmek [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) Ortak çözümler ve ipuçları için.
-5. **Toplu sunumlarda grafik değişikliklerini otomatikleştirmenin bir yolu var mı?**
-   - Evet, sunum dosyalarında aynı değişiklikleri uygulayarak yineleme yapmak için betikleri kullanın.
+
+**Uzun süreli kullanım için lisanslama işlemini nasıl yaparım?**  
+Geçici bir lisans için başvurun veya abonelik satın alın [Aspose'un web sitesi](https://purchase.aspose.com/buy).
+
+**Bir sunumda birden fazla grafiği düzenleyebilir miyim?**  
+Evet, tüm grafiklere erişmek için slaytlar ve şekiller arasında dolaşın.
+
+**Ya grafik verilerim çalışma sayfasındaki mevcut satır sayısını aşarsa?**  
+Çalışma kitabınızın yeterince büyük olduğundan emin olun veya değerleri güncellemeden önce boyutunu dinamik olarak artırın.
+
+**Aspose.Slides kurulumlarındaki sorunları nasıl giderebilirim?**  
+Kontrol etmek [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) Ortak çözümler ve ipuçları için.
+
+**Toplu sunumlarda grafik değişikliklerini otomatikleştirmenin bir yolu var mı?**  
+Evet, sunum dosyalarında aynı değişiklikleri uygulayarak yineleme yapmak için betikleri kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).

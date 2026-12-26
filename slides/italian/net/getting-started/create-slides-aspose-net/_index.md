@@ -180,20 +180,20 @@ In questo tutorial, abbiamo esplorato come creare e configurare diapositive util
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, ma con alcune limitazioni durante la modalità di valutazione.
-   
-2. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Si consiglia di ottimizzare l'utilizzo della memoria e di ricorrere a tecniche di elaborazione batch.
-   
-3. **È possibile esportare le diapositive in altri formati?**
-   - Assolutamente sì! Aspose.Slides supporta diversi formati di esportazione, inclusi PDF e immagini.
-   
-4. **Posso personalizzare i caratteri elenco puntato nel mio testo?**
-   - Sì, puoi impostare simboli di proiettile personalizzati utilizzando `Bullet.Char` proprietà.
-   
-5. **Quali sono i problemi più comuni quando si inizia a usare Aspose.Slides?**
-   - Assicurarsi che tutte le dipendenze siano installate correttamente e che le licenze siano configurate correttamente.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con alcune limitazioni durante la modalità di valutazione.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Si consiglia di ottimizzare l'utilizzo della memoria e di ricorrere a tecniche di elaborazione batch.
+
+**È possibile esportare le diapositive in altri formati?**  
+Assolutamente sì! Aspose.Slides supporta diversi formati di esportazione, inclusi PDF e immagini.
+
+**Posso personalizzare i caratteri elenco puntato nel mio testo?**  
+Sì, puoi impostare simboli di proiettile personalizzati utilizzando `Bullet.Char` proprietà.
+
+**Quali sono i problemi più comuni quando si inizia a usare Aspose.Slides?**  
+Assicurarsi che tutte le dipendenze siano installate correttamente e che le licenze siano configurate correttamente.
 
 ## Risorse
 

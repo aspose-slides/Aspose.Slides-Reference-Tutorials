@@ -140,16 +140,21 @@ En maîtrisant ces techniques de remplacement de texte et de modification de for
 Explorez d'autres fonctionnalités d'Aspose.Slides pour découvrir davantage de possibilités telles que la fusion de présentations ou la conversion de diapositives dans différents formats.
 
 ## Section FAQ
-1. **Comment gérer plusieurs diapositives dans une présentation ?**
-   - Itérer sur `pres.slides` et appliquez une logique similaire dans chaque boucle de diapositive.
-2. **Puis-je l’utiliser pour des projets PowerPoint à grande échelle ?**
-   - Oui, le traitement par lots peut être mis en œuvre pour gérer efficacement les fichiers volumineux.
-3. **Que faire si mon remplacement de texte ne fonctionne pas comme prévu ?**
-   - Assurez-vous que la forme contient un espace réservé ; sinon, modifiez votre logique pour gérer différents types de formes.
-4. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Oui, il prend en charge différentes versions à partir de PowerPoint 2007.
-5. **Puis-je intégrer cela dans mes applications Python existantes ?**
-   - Absolument ! La bibliothèque s'intègre parfaitement à vos projets en cours.
+
+**Comment gérer plusieurs diapositives dans une présentation ?**  
+Itérer sur `pres.slides` et appliquez une logique similaire dans chaque boucle de diapositive.
+
+**Puis-je l’utiliser pour des projets PowerPoint à grande échelle ?**  
+Oui, le traitement par lots peut être mis en œuvre pour gérer efficacement les fichiers volumineux.
+
+**Que faire si mon remplacement de texte ne fonctionne pas comme prévu ?**  
+Assurez-vous que la forme contient un espace réservé ; sinon, modifiez votre logique pour gérer différents types de formes.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Oui, il prend en charge différentes versions à partir de PowerPoint 2007.
+
+**Puis-je intégrer cela dans mes applications Python existantes ?**  
+Absolument ! La bibliothèque s'intègre parfaitement à vos projets en cours.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

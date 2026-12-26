@@ -155,16 +155,21 @@ presentation.save(outputDir + "SomePresentation-out2.pptx", SaveFormat.Pptx);
 - 将 Aspose.Slides 集成到现有的 Java 应用程序中，以实现自动报告生成。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 一个允许开发人员使用各种语言（包括 Java）以编程方式创建、修改和转换 PowerPoint 演示文稿的库。
-2. **我可以将 Aspose.Slides 与其他文件格式一起使用吗？**
-   - 是的，它支持 PPTX 文件、PPT、PDF、ODP 等。
-3. **Aspose.Slides 有免费版本吗？**
-   - 您可以从临时许可证开始进行评估，不受功能限制。
-4. **如何解决 Aspose.Slides 的常见错误？**
-   - 检查 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获取其他开发人员经验的解决方案和技巧。
-5. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，它针对性能进行了优化；考虑最佳实践，例如使用 try-with-resources 进行内存管理。
+
+**什么是 Aspose.Slides？**  
+一个允许开发人员使用各种语言（包括 Java）以编程方式创建、修改和转换 PowerPoint 演示文稿的库。
+
+**我可以将 Aspose.Slides 与其他文件格式一起使用吗？**  
+是的，它支持 PPTX 文件、PPT、PDF、ODP 等。
+
+**Aspose.Slides 有免费版本吗？**  
+您可以从临时许可证开始进行评估，不受功能限制。
+
+**如何解决 Aspose.Slides 的常见错误？**  
+检查 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获取其他开发人员经验的解决方案和技巧。
+
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，它针对性能进行了优化；考虑最佳实践，例如使用 try-with-resources 进行内存管理。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/java/)

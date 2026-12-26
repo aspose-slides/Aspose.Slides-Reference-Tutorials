@@ -148,16 +148,21 @@ Para explorar más a fondo, considere experimentar con otras funciones de Aspose
 - Explora el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para funcionalidades más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo aplico un desplazamiento de estiramiento a varias diapositivas?**
-   - Itere a través de la colección de diapositivas y repita el proceso para cada diapositiva.
-2. **¿Puedo utilizar esta función con otros formatos de imagen?**
-   - Sí, Aspose.Slides admite varios formatos de imagen como PNG, JPEG y BMP.
-3. **¿Qué pasa si mi presentación falla durante el procesamiento?**
-   - Asegúrese de que haya suficiente asignación de memoria y verifique las rutas de archivos para detectar errores.
-4. **¿Cómo actualizo una diapositiva existente con un nuevo relleno de imagen?**
-   - Acceda a la diapositiva deseada y reemplace su marco de imagen actual usando `addPictureFrame`.
-5. **¿Existe un límite en la cantidad de imágenes que puedo agregar?**
-   - El rendimiento puede variar según los recursos del sistema, pero Aspose.Slides maneja eficientemente presentaciones grandes.
+
+**¿Cómo aplico un desplazamiento de estiramiento a varias diapositivas?**  
+Itere a través de la colección de diapositivas y repita el proceso para cada diapositiva.
+
+**¿Puedo utilizar esta función con otros formatos de imagen?**  
+Sí, Aspose.Slides admite varios formatos de imagen como PNG, JPEG y BMP.
+
+**¿Qué pasa si mi presentación falla durante el procesamiento?**  
+Asegúrese de que haya suficiente asignación de memoria y verifique las rutas de archivos para detectar errores.
+
+**¿Cómo actualizo una diapositiva existente con un nuevo relleno de imagen?**  
+Acceda a la diapositiva deseada y reemplace su marco de imagen actual usando `addPictureFrame`.
+
+**¿Existe un límite en la cantidad de imágenes que puedo agregar?**  
+El rendimiento puede variar según los recursos del sistema, pero Aspose.Slides maneja eficientemente presentaciones grandes.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

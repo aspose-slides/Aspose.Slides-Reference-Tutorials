@@ -180,16 +180,20 @@ class CustomFormattingController : IHtmlFormattingController
 
 ## 常見問題部分
 
-1. **如何處理大型 PowerPoint 文件？**
-   - 考慮在轉換之前優化投影片內容或使用批次技術。
-2. **我可以轉換帶有多媒體元素的幻燈片嗎？**
-   - 是的，Aspose.Slides 支援多媒體；確保您的 HTML 輸出可以正確呈現這些內容。
-3. **管理 Aspose.Slides 授權的最佳方法是什麼？**
-   - 在開發期間使用臨時許可證，並在生產環境中購買完整許可證。
-4. **如何解決轉換錯誤？**
-   - 檢查錯誤日誌，確保檔案路徑正確，並驗證您的環境是否符合所有要求。
-5. **如果我遇到問題，可以獲得支援嗎？**
-   - 是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+**如何處理大型 PowerPoint 文件？**  
+考慮在轉換之前優化投影片內容或使用批次技術。
+
+**我可以轉換帶有多媒體元素的幻燈片嗎？**  
+是的，Aspose.Slides 支援多媒體；確保您的 HTML 輸出可以正確呈現這些內容。
+
+**管理 Aspose.Slides 授權的最佳方法是什麼？**  
+在開發期間使用臨時許可證，並在生產環境中購買完整許可證。
+
+**如何解決轉換錯誤？**  
+檢查錯誤日誌，確保檔案路徑正確，並驗證您的環境是否符合所有要求。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
 
 ## 資源
 - 文件: [Aspose Slides .NET 文檔](https://reference.aspose.com/slides/net/)

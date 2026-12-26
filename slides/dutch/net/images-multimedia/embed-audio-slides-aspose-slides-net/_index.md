@@ -139,16 +139,20 @@ Klaar om verder te gaan? Ontdek meer functies in Aspose.Slides of probeer de int
 
 ## FAQ-sectie
 
-1. **Kan ik video samen met audio insluiten met Aspose.Slides?**
-   - Ja, u kunt op een vergelijkbare manier videoframes toevoegen met behulp van de `AddVideoFrameEmbedded` methode.
-2. **Welke formaten worden ondersteund voor ingebedde audio?**
-   - Gangbare formaten zoals MP3 en WAV worden doorgaans ondersteund.
-3. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren die verband houden met bestandstoegang of I/O-problemen.
-4. **Is het mogelijk om dit proces voor meerdere presentaties te automatiseren?**
-   - Ja, u kunt door een verzameling presentatiebestanden heen loopen en dezelfde logica toepassen.
-5. **Kan Aspose.Slides in elke .NET-omgeving worden uitgevoerd?**
-   - Het ondersteunt verschillende versies van .NET Framework en .NET Core, waardoor het veelzijdig is voor verschillende omgevingen.
+**Kan ik video samen met audio insluiten met Aspose.Slides?**  
+Ja, u kunt op een vergelijkbare manier videoframes toevoegen met behulp van de `AddVideoFrameEmbedded` methode.
+
+**Welke formaten worden ondersteund voor ingebedde audio?**  
+Gangbare formaten zoals MP3 en WAV worden doorgaans ondersteund.
+
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren die verband houden met bestandstoegang of I/O-problemen.
+
+**Is het mogelijk om dit proces voor meerdere presentaties te automatiseren?**  
+Ja, u kunt door een verzameling presentatiebestanden heen loopen en dezelfde logica toepassen.
+
+**Kan Aspose.Slides in elke .NET-omgeving worden uitgevoerd?**  
+Het ondersteunt verschillende versies van .NET Framework en .NET Core, waardoor het veelzijdig is voor verschillende omgevingen.
 
 ## Bronnen
 

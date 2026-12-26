@@ -159,16 +159,21 @@ Saat bekerja dengan Aspose.Slides:
 Anda kini telah menguasai pembuatan dan penyesuaian diagram pai menggunakan Aspose.Slides untuk Java. Dari menginisialisasi lingkungan Anda hingga menyimpan presentasi yang telah dipoles, keterampilan ini akan meningkatkan kemampuan visualisasi data Anda. Terus jelajahi fitur-fitur Aspose.Slides yang lengkap untuk lebih menyempurnakan proyek Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang hebat untuk memanipulasi berkas PowerPoint dalam Java.
-2. **Bagaimana cara mengajukan lisensi untuk Aspose.Slides?**
-   - Gunakan `setLicense` metode dengan jalur berkas lisensi Anda.
-3. **Bisakah saya menyesuaikan jenis bagan lain selain bagan pai?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bagan termasuk bagan batang, garis, dan sebar.
-4. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan direktori keluaran dapat ditulis dan periksa pengecualian selama operasi penyimpanan.
-5. **Apakah ada dukungan yang tersedia untuk memecahkan masalah dengan Aspose.Slides?**
-   - Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang hebat untuk memanipulasi berkas PowerPoint dalam Java.
+
+**Bagaimana cara mengajukan lisensi untuk Aspose.Slides?**  
+Gunakan `setLicense` metode dengan jalur berkas lisensi Anda.
+
+**Bisakah saya menyesuaikan jenis bagan lain selain bagan pai?**  
+Ya, Aspose.Slides mendukung berbagai jenis bagan termasuk bagan batang, garis, dan sebar.
+
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan direktori keluaran dapat ditulis dan periksa pengecualian selama operasi penyimpanan.
+
+**Apakah ada dukungan yang tersedia untuk memecahkan masalah dengan Aspose.Slides?**  
+Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

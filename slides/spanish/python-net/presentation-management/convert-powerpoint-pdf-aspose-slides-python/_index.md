@@ -133,16 +133,20 @@ Ya dominas la conversión de archivos de PowerPoint a PDF con Aspose.Slides para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides`.
-2. **¿Puedo convertir varias presentaciones a la vez?**
-   - Sí, itere sobre los archivos y aplique la función de conversión.
-3. **¿Cuáles son los problemas comunes durante la conversión?**
-   - Asegúrese de que las rutas de los archivos sean correctas y accesibles; verifique los permisos al guardar archivos PDF.
-4. **¿Cómo optimizo el rendimiento con Aspose.Slides?**
-   - Administre los recursos de manera eficiente, cierre las presentaciones después de su uso y considere el procesamiento paralelo para conversiones masivas.
-5. **¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y referencias API.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides`.
+
+**¿Puedo convertir varias presentaciones a la vez?**  
+Sí, itere sobre los archivos y aplique la función de conversión.
+
+**¿Cuáles son los problemas comunes durante la conversión?**  
+Asegúrese de que las rutas de los archivos sean correctas y accesibles; verifique los permisos al guardar archivos PDF.
+
+**¿Cómo optimizo el rendimiento con Aspose.Slides?**  
+Administre los recursos de manera eficiente, cierre las presentaciones después de su uso y considere el procesamiento paralelo para conversiones masivas.
+
+**¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y referencias API.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose Slides](https://reference.aspose.com/slides/python-net/)

@@ -129,16 +129,21 @@ Du har nu bemästrat hur du lägger till och beskär bilder inuti tabellceller i
 **Nästa steg**Experimentera med olika bildformat och utforska ytterligare Aspose.Slides-funktioner för att ytterligare förbättra dina presentationsfärdigheter.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, börja med en tillfällig licens eller använd utvärderingsversionen.
-2. **Hur hanterar jag olika bildformat?**
-   - Aspose.Slides stöder olika format som JPEG, PNG och GIF. Se till att dina bilder är kompatibla genom att kontrollera deras format innan du laddar.
-3. **Är det möjligt att justera tabellstorleken dynamiskt baserat på innehåll?**
-   - Ja, ange programmässigt cellstorlekar beroende på bilddimensioner eller annat innehåll.
-4. **Vad händer om jag stöter på ett fel med licensen?**
-   - Verifiera sökvägen till licensfilen och se till att din prenumeration är aktiv.
-5. **Hur beskär jag bilder till specifika dimensioner?**
-   - Använda `crop_right`, `crop_left`, `crop_top`och `crop_bottom` egenskaper för att ange exakta beskärningsparametrar i punkter.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, börja med en tillfällig licens eller använd utvärderingsversionen.
+
+**Hur hanterar jag olika bildformat?**  
+Aspose.Slides stöder olika format som JPEG, PNG och GIF. Se till att dina bilder är kompatibla genom att kontrollera deras format innan du laddar.
+
+**Är det möjligt att justera tabellstorleken dynamiskt baserat på innehåll?**  
+Ja, ange programmässigt cellstorlekar beroende på bilddimensioner eller annat innehåll.
+
+**Vad händer om jag stöter på ett fel med licensen?**  
+Verifiera sökvägen till licensfilen och se till att din prenumeration är aktiv.
+
+**Hur beskär jag bilder till specifika dimensioner?**  
+Använda `crop_right`, `crop_left`, `crop_top`och `crop_bottom` egenskaper för att ange exakta beskärningsparametrar i punkter.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

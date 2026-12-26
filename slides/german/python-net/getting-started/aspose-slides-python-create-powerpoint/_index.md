@@ -125,16 +125,20 @@ Versuchen Sie, zusätzliche Folien einzufügen oder diesen Code in größere Aut
 
 ## FAQ-Bereich
 
-1. **Wie füge ich weitere Folien hinzu?**
-   - Verwenden `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` , um eine neue Folie hinzuzufügen.
-2. **Kann ich den Formtyp ändern?**
-   - Ja, ersetzen `ShapeType.ELLIPSE` mit anderen Typen wie `RECTANGLE`.
-3. **Was ist, wenn meine Präsentationsdatei nicht gespeichert wird?**
-   - Stellen Sie sicher, dass der Pfad Ihres Ausgabeverzeichnisses korrekt ist und über Schreibberechtigungen verfügt.
-4. **Wie kann ich Füllfarben weiter anpassen?**
-   - Erkunden `drawing.Color.FromArgb()` um benutzerdefinierte Farben zu erstellen.
-5. **Sind alle Funktionen von Aspose.Slides kostenlos?**
-   - Die Testversion bietet eingeschränkte Funktionalität; durch den Kauf einer Lizenz wird der volle Funktionsumfang freigeschaltet.
+**Wie füge ich weitere Folien hinzu?**  
+Verwenden `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` , um eine neue Folie hinzuzufügen.
+
+**Kann ich den Formtyp ändern?**  
+Ja, ersetzen `ShapeType.ELLIPSE` mit anderen Typen wie `RECTANGLE`.
+
+**Was ist, wenn meine Präsentationsdatei nicht gespeichert wird?**  
+Stellen Sie sicher, dass der Pfad Ihres Ausgabeverzeichnisses korrekt ist und über Schreibberechtigungen verfügt.
+
+**Wie kann ich Füllfarben weiter anpassen?**  
+Erkunden `drawing.Color.FromArgb()` um benutzerdefinierte Farben zu erstellen.
+
+**Sind alle Funktionen von Aspose.Slides kostenlos?**  
+Die Testversion bietet eingeschränkte Funktionalität; durch den Kauf einer Lizenz wird der volle Funktionsumfang freigeschaltet.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

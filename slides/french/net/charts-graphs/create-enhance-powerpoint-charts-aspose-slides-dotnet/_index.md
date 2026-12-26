@@ -125,16 +125,21 @@ Aspose.Slides pour .NET offre un framework robuste pour automatiser les tâches 
 **Prochaines étapes**Explorez des fonctionnalités plus avancées d'Aspose.Slides ou intégrez-les dans des projets plus vastes pour rationaliser davantage votre flux de travail.
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer de grands ensembles de données dans PowerPoint à l’aide d’Aspose.Slides ?**
-   - Utilisez des techniques efficaces en termes de mémoire et optimisez votre logique de traitement des données.
-2. **Puis-je personnaliser les styles de graphiques avec Aspose.Slides ?**
-   - Oui, de nombreuses options de personnalisation sont disponibles pour les couleurs, les polices et la mise en page.
-3. **Comment gérer les erreurs lors de l’enregistrement des présentations ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions avec élégance.
-4. **Est-il possible d'intégrer Aspose.Slides dans des applications Web ?**
-   - Absolument ! Il fonctionne aussi bien sur ordinateur que sur le Web grâce aux frameworks .NET.
-5. **Quels types de graphiques sont pris en charge par Aspose.Slides ?**
-   - Une large gamme, des graphiques à barres de base aux nuages de points complexes et plus encore.
+
+**Quelle est la meilleure façon de gérer de grands ensembles de données dans PowerPoint à l’aide d’Aspose.Slides ?**  
+Utilisez des techniques efficaces en termes de mémoire et optimisez votre logique de traitement des données.
+
+**Puis-je personnaliser les styles de graphiques avec Aspose.Slides ?**  
+Oui, de nombreuses options de personnalisation sont disponibles pour les couleurs, les polices et la mise en page.
+
+**Comment gérer les erreurs lors de l’enregistrement des présentations ?**  
+Implémentez des blocs try-catch pour gérer les exceptions avec élégance.
+
+**Est-il possible d'intégrer Aspose.Slides dans des applications Web ?**  
+Absolument ! Il fonctionne aussi bien sur ordinateur que sur le Web grâce aux frameworks .NET.
+
+**Quels types de graphiques sont pris en charge par Aspose.Slides ?**  
+Une large gamme, des graphiques à barres de base aux nuages de points complexes et plus encore.
 
 ## Ressources
 - **Documentation**: [Diapositives Aspose pour la référence .NET](https://reference.aspose.com/slides/net/)

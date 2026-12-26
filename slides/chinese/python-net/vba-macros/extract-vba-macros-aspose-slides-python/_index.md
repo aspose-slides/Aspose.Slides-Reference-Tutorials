@@ -139,20 +139,20 @@ for module in pres.vba_project.modules:
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，可以以编程方式操作 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，可以以编程方式操作 PowerPoint 演示文稿。
 
-2. **如何安装 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
+**如何安装 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
 
-3. **我可以从未启用宏的演示文稿中提取宏吗？**
-   - 不，你需要一个 `.pptm` 嵌入 VBA 项目的文件。
+**我可以从未启用宏的演示文稿中提取宏吗？**  
+不，你需要一个 `.pptm` 嵌入 VBA 项目的文件。
 
-4. **Aspose.Slides 的主要功能是什么？**
-   - 除了提取宏之外，它还允许创建和编辑幻灯片、添加多媒体内容等。
+**Aspose.Slides 的主要功能是什么？**  
+除了提取宏之外，它还允许创建和编辑幻灯片、添加多媒体内容等。
 
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
 
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)

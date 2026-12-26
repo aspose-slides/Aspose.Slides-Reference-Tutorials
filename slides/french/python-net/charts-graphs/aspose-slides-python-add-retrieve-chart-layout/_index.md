@@ -129,20 +129,20 @@ Prêt à essayer cette solution dans vos projets ? Explorez les ressources ci-d
 
 ## Section FAQ
 
-1. **Quels sont les différents types de graphiques disponibles avec Aspose.Slides Python ?**
-   - Vous pouvez utiliser différents types de graphiques tels que des graphiques à barres, à secteurs, à courbes et à aires.
+**Quels sont les différents types de graphiques disponibles avec Aspose.Slides Python ?**  
+Vous pouvez utiliser différents types de graphiques tels que des graphiques à barres, à secteurs, à courbes et à aires.
 
-2. **Puis-je personnaliser l'apparence de mes graphiques dans Aspose.Slides ?**
-   - Oui, des options de personnalisation étendues vous permettent de modifier les couleurs, les polices et les étiquettes de données.
+**Puis-je personnaliser l'apparence de mes graphiques dans Aspose.Slides ?**  
+Oui, des options de personnalisation étendues vous permettent de modifier les couleurs, les polices et les étiquettes de données.
 
-3. **Existe-t-il une limite au nombre de diapositives ou de graphiques que je peux ajouter à l'aide d'Aspose.Slides Python ?**
-   - Aucune limite spécifique n'est imposée ; cependant, les performances peuvent varier en fonction des ressources du système.
+**Existe-t-il une limite au nombre de diapositives ou de graphiques que je peux ajouter à l'aide d'Aspose.Slides Python ?**  
+Aucune limite spécifique n'est imposée ; cependant, les performances peuvent varier en fonction des ressources du système.
 
-4. **Comment résoudre les problèmes de rendu des graphiques dans Aspose.Slides ?**
-   - Vérifiez les mises à jour de l’API et assurez-vous que vos données d’entrée sont correctement formatées.
+**Comment résoudre les problèmes de rendu des graphiques dans Aspose.Slides ?**  
+Vérifiez les mises à jour de l’API et assurez-vous que vos données d’entrée sont correctement formatées.
 
-5. **Que faire si ma présentation doit inclure des éléments interactifs à côté des graphiques ?**
-   - Aspose.Slides prend en charge diverses intégrations multimédias, notamment des hyperliens et des animations.
+**Que faire si ma présentation doit inclure des éléments interactifs à côté des graphiques ?**  
+Aspose.Slides prend en charge diverses intégrations multimédias, notamment des hyperliens et des animations.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

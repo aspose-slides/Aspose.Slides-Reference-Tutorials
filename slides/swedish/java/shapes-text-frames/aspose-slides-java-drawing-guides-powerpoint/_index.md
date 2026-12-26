@@ -129,16 +129,21 @@ Nu vet du hur man lägger till ritstödlinjer i PowerPoint med Aspose.Slides fö
 Utforska ytterligare funktioner i Aspose.Slides eller integrera det med andra system för mer dynamiska presentationer. Implementera den här lösningen och se skillnaden i dina PowerPoint-skapelser!
 
 ## FAQ-sektion
-1. **Hur justerar jag objekt med hjälp av ritstödlinjer?**
-   - Använd stödlinjer som referenspunkter för att placera element exakt på din bild.
-2. **Kan Aspose.Slides lägga till flera guider per bild?**
-   - Ja, du kan lägga till flera vertikala och horisontella stödlinjer efter behov.
-3. **Vilka versioner av Java är kompatibla med Aspose.Slides för Java 25.4?**
-   - JDK 16 rekommenderas; kompatibiliteten kan dock variera beroende på din installation.
-4. **Finns det prestandaproblem när jag lägger till guider i stora presentationer?**
-   - Prestandan bör förbli stabil såvida det inte handlar om exceptionellt stora filer eller komplexa operationer.
-5. **Var kan jag hitta fler resurser för avancerade funktioner?**
-   - Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för omfattande vägledning om ytterligare funktioner.
+
+**Hur justerar jag objekt med hjälp av ritstödlinjer?**  
+Använd stödlinjer som referenspunkter för att placera element exakt på din bild.
+
+**Kan Aspose.Slides lägga till flera guider per bild?**  
+Ja, du kan lägga till flera vertikala och horisontella stödlinjer efter behov.
+
+**Vilka versioner av Java är kompatibla med Aspose.Slides för Java 25.4?**  
+JDK 16 rekommenderas; kompatibiliteten kan dock variera beroende på din installation.
+
+**Finns det prestandaproblem när jag lägger till guider i stora presentationer?**  
+Prestandan bör förbli stabil såvida det inte handlar om exceptionellt stora filer eller komplexa operationer.
+
+**Var kan jag hitta fler resurser för avancerade funktioner?**  
+Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för omfattande vägledning om ytterligare funktioner.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

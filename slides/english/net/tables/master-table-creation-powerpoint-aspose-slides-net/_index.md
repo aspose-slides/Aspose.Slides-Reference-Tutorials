@@ -190,16 +190,20 @@ Ready to take it further? Try out these features in your next project or explore
 
 ## FAQ Section
 
-1. **How do I handle large tables efficiently?**
-   - Optimize memory usage by disposing of objects when not needed.
-2. **Can Aspose.Slides be used for batch processing PowerPoint files?**
-   - Yes, it supports processing multiple files programmatically.
-3. **What if my presentation needs special formatting outside standard options?**
-   - Aspose.Slides offers extensive customization through its API.
-4. **Is there support for other file formats besides PPTX with Aspose.Slides?**
-   - Yes, Aspose.Slides supports various formats like PDF and TIFF.
-5. **How do I resolve issues during table manipulation?**
-   - Check the [Aspose forums](https://forum.aspose.com/) for solutions or post your queries.
+**How do I handle large tables efficiently?**  
+Optimize memory usage by disposing of objects when not needed.
+
+**Can Aspose.Slides be used for batch processing PowerPoint files?**  
+Yes, it supports processing multiple files programmatically.
+
+**What if my presentation needs special formatting outside standard options?**  
+Aspose.Slides offers extensive customization through its API.
+
+**Is there support for other file formats besides PPTX with Aspose.Slides?**  
+Yes, Aspose.Slides supports various formats like PDF and TIFF.
+
+**How do I resolve issues during table manipulation?**  
+Check the [Aspose forums](https://forum.aspose.com/) for solutions or post your queries.
 
 ## Resources
 - [Official Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

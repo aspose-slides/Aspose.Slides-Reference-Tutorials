@@ -137,20 +137,20 @@ Experimente recursos adicionais fornecidos pelo Aspose.Slides, como mesclar apre
 
 ## Seção de perguntas frequentes
 
-1. **Posso comparar layouts de slides também?**
-   - Sim, você pode estender essa abordagem para comparar layouts de slides iterando sobre `presentation.Slides` em vez de `Masters`.
+**Posso comparar layouts de slides também?**  
+Sim, você pode estender essa abordagem para comparar layouts de slides iterando sobre `presentation.Slides` em vez de `Masters`.
 
-2. **E se minhas apresentações forem protegidas por senha?**
-   - Use o `LoadOptions` parâmetro no `Presentation` construtor para fornecer uma senha.
+**E se minhas apresentações forem protegidas por senha?**  
+Use o `LoadOptions` parâmetro no `Presentation` construtor para fornecer uma senha.
 
-3. **Como lidar com diferenças nos slides mestres?**
-   - Considere gerar um relatório detalhado destacando as diferenças para revisão manual.
+**Como lidar com diferenças nos slides mestres?**  
+Considere gerar um relatório detalhado destacando as diferenças para revisão manual.
 
-4. **O Aspose.Slides é gratuito?**
-   - Uma versão de teste está disponível, mas você precisará de uma licença para ter a funcionalidade completa.
+**O Aspose.Slides é gratuito?**  
+Uma versão de teste está disponível, mas você precisará de uma licença para ter a funcionalidade completa.
 
-5. **Este código pode ser adaptado para aplicações web?**
-   - Com certeza! Essa lógica pode ser integrada ao ASP.NET ou a outros frameworks web baseados em .NET.
+**Este código pode ser adaptado para aplicações web?**  
+Com certeza! Essa lógica pode ser integrada ao ASP.NET ou a outros frameworks web baseados em .NET.
 
 ## Recursos
 

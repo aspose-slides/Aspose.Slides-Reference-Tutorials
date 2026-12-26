@@ -129,16 +129,21 @@ You've now learned how to convert PowerPoint presentations into video frames usi
 - Explore additional Aspose.Slides functionalities like PDF conversion or slide cloning.
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A powerful library designed for managing and converting PowerPoint presentations in Java applications.
-2. **How do I set the frames per second (FPS) for video creation?**
-   - Set the `FPS` variable to your desired frame rate when initializing the `PresentationPlayer`.
-3. **Can I use this feature with older versions of JDK?**
-   - Ensure compatibility by using a version that supports JDK 16 or higher.
-4. **What are the benefits of converting slides to video frames?**
-   - Enhances engagement and allows for versatile media formats beyond static presentations.
-5. **Where can I find more information on Aspose.Slides features?**
-   - Visit [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and API references.
+
+**What is Aspose.Slides for Java?**  
+A powerful library designed for managing and converting PowerPoint presentations in Java applications.
+
+**How do I set the frames per second (FPS) for video creation?**  
+Set the `FPS` variable to your desired frame rate when initializing the `PresentationPlayer`.
+
+**Can I use this feature with older versions of JDK?**  
+Ensure compatibility by using a version that supports JDK 16 or higher.
+
+**What are the benefits of converting slides to video frames?**  
+Enhances engagement and allows for versatile media formats beyond static presentations.
+
+**Where can I find more information on Aspose.Slides features?**  
+Visit [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

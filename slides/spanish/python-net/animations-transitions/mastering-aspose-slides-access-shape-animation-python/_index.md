@@ -129,16 +129,21 @@ En este tutorial, mostramos cómo acceder y recuperar efectos de animación de f
 ¿Listo para llevar tus habilidades de presentación al siguiente nivel? ¡Prueba a implementar estas técnicas en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca para manipular presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip: `pip install aspose.slides`.
-3. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con limitaciones. Considere obtener una licencia temporal o completa para acceder a más funciones.
-4. **¿Qué son los efectos de animación en las presentaciones?**
-   - Se trata de cambios dinámicos que hacen que los elementos de la diapositiva se muevan o aparezcan/desaparezcan durante una presentación.
-5. **¿Cómo puedo gestionar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Cargue únicamente las diapositivas y formas necesarias y utilice técnicas de gestión de memoria.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca para manipular presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una licencia temporal o completa para acceder a más funciones.
+
+**¿Qué son los efectos de animación en las presentaciones?**  
+Se trata de cambios dinámicos que hacen que los elementos de la diapositiva se muevan o aparezcan/desaparezcan durante una presentación.
+
+**¿Cómo puedo gestionar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Cargue únicamente las diapositivas y formas necesarias y utilice técnicas de gestión de memoria.
 
 ## Recursos
 Para obtener más información y explorar más a fondo:

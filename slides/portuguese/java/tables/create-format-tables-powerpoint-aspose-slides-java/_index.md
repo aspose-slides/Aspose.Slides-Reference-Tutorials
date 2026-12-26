@@ -162,16 +162,21 @@ Considere explorar recursos adicionais do Aspose.Slides, como adicionar gráfico
 Incentivamos você a experimentar esses recursos e integrá-los aos seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Como defino cores de borda diferentes para cada célula?**
-   - Modificar o `setCellBorder` método para aplicar cores exclusivas por célula.
-2. **Posso mesclar células não adjacentes?**
-   - Atualmente, o Aspose.Slides suporta apenas a mesclagem de células adjacentes.
-3. **É possível adicionar mais de uma tabela em um slide?**
-   - Sim, basta repetir o processo de adição de tabelas usando `addTable`.
-4. **E se minha apresentação tiver vários slides?**
-   - Acesse qualquer slide pelo seu índice usando `get_Item(index)`.
-5. **Como lidar com exceções ao salvar apresentações?**
-   - Implemente blocos try-catch em torno da sua lógica de salvamento para gerenciar possíveis erros com elegância.
+
+**Como defino cores de borda diferentes para cada célula?**  
+Modificar o `setCellBorder` método para aplicar cores exclusivas por célula.
+
+**Posso mesclar células não adjacentes?**  
+Atualmente, o Aspose.Slides suporta apenas a mesclagem de células adjacentes.
+
+**É possível adicionar mais de uma tabela em um slide?**  
+Sim, basta repetir o processo de adição de tabelas usando `addTable`.
+
+**E se minha apresentação tiver vários slides?**  
+Acesse qualquer slide pelo seu índice usando `get_Item(index)`.
+
+**Como lidar com exceções ao salvar apresentações?**  
+Implemente blocos try-catch em torno da sua lógica de salvamento para gerenciar possíveis erros com elegância.
 
 ## Recursos
 - **Documentação**: [Aspose.Slides para Referência Java](https://reference.aspose.com/slides/java/)

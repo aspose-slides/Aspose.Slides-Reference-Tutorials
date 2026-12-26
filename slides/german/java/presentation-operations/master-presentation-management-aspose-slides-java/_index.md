@@ -150,16 +150,21 @@ Mit diesen Funktionen können Sie Ihre Java-Anwendungen mit leistungsstarken Pr�
 - Entdecken Sie andere Aspose-Produkte, die Ihre Geschäftsanforderungen ergänzen.
 
 ## FAQ-Bereich
-1. **Wie bewältige ich große Präsentationen effizient?**
-   - Optimieren Sie die Speichernutzung durch die Entsorgung von `Presentation` Objekte umgehend und Folien stapelweise verarbeiten.
-2. **Kann ich Aspose.Slides mit Java-Webanwendungen verwenden?**
-   - Ja, es ist vollständig mit Webumgebungen kompatibel. Stellen Sie sicher, dass Ihr Server über ausreichend Ressourcen für die Verarbeitung von Präsentationsdateien verfügt.
-3. **Welche Einschränkungen gibt es bei der kostenlosen Testversion?**
-   - Die kostenlose Testversion umfasst normalerweise Wasserzeichen und eine begrenzte Anzahl von Vorgängen pro Dokument.
-4. **Wie aktualisiere ich Miniaturansichten effizient?**
-   - Verwenden `setRefreshThumbnail(true)` nur wenn nötig, da das Aktualisieren von Miniaturansichten ressourcenintensiv sein kann.
-5. **Gibt es außer dem Entfernen von Formen andere Methoden zum Löschen von Folien?**
-   - Das Löschen von Formen ist zwar unkompliziert, Sie können jedoch auch einzelne Elemente programmgesteuert ersetzen oder ändern, um eine genauere Kontrolle zu erhalten.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie die Speichernutzung durch die Entsorgung von `Presentation` Objekte umgehend und Folien stapelweise verarbeiten.
+
+**Kann ich Aspose.Slides mit Java-Webanwendungen verwenden?**  
+Ja, es ist vollständig mit Webumgebungen kompatibel. Stellen Sie sicher, dass Ihr Server über ausreichend Ressourcen für die Verarbeitung von Präsentationsdateien verfügt.
+
+**Welche Einschränkungen gibt es bei der kostenlosen Testversion?**  
+Die kostenlose Testversion umfasst normalerweise Wasserzeichen und eine begrenzte Anzahl von Vorgängen pro Dokument.
+
+**Wie aktualisiere ich Miniaturansichten effizient?**  
+Verwenden `setRefreshThumbnail(true)` nur wenn nötig, da das Aktualisieren von Miniaturansichten ressourcenintensiv sein kann.
+
+**Gibt es außer dem Entfernen von Formen andere Methoden zum Löschen von Folien?**  
+Das Löschen von Formen ist zwar unkompliziert, Sie können jedoch auch einzelne Elemente programmgesteuert ersetzen oder ändern, um eine genauere Kontrolle zu erhalten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

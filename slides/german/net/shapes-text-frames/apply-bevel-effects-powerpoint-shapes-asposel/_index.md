@@ -162,16 +162,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Slides für .NET Abschr
 - Entdecken Sie zusätzliche Funktionen in Aspose.Slides für noch mehr Anpassungsoptionen.
 
 ## FAQ-Bereich
-1. **Kann ich Abschrägungseffekte auf jede Form anwenden?**
-   Ja, Sie können Abschrägungseffekte auf die meisten von Aspose.Slides unterstützten Formen anwenden.
-2. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**
-   Sie benötigen .NET Framework oder Core und eine kompatible IDE wie Visual Studio.
-3. **Wie verwalte ich Lizenzen für Aspose.Slides?**
-   Verwalten Sie Ihre Lizenz über das [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) oder kaufen Sie eine Vollversion von ihrer Site.
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   Ja, besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/slides/11) um Hilfe.
-5. **Kann Aspose.Slides in andere Systeme integriert werden?**
-   Ja, es kann zusammen mit verschiedenen .NET-Anwendungen und -Diensten verwendet werden, um die Funktionalität zu erweitern.
+
+**Kann ich Abschrägungseffekte auf jede Form anwenden?**  
+Ja, Sie können Abschrägungseffekte auf die meisten von Aspose.Slides unterstützten Formen anwenden.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**  
+Sie benötigen .NET Framework oder Core und eine kompatible IDE wie Visual Studio.
+
+**Wie verwalte ich Lizenzen für Aspose.Slides?**  
+Verwalten Sie Ihre Lizenz über das [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) oder kaufen Sie eine Vollversion von ihrer Site.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/slides/11) um Hilfe.
+
+**Kann Aspose.Slides in andere Systeme integriert werden?**  
+Ja, es kann zusammen mit verschiedenen .NET-Anwendungen und -Diensten verwendet werden, um die Funktionalität zu erweitern.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose Slides Dokumentation](https://reference.aspose.com/slides/net/).

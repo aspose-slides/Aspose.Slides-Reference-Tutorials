@@ -142,20 +142,20 @@ Tại sao không thử triển khai giải pháp này ngay hôm nay và xem nó 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp trình bày theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp trình bày theo chương trình trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng trình quản lý gói như NuGet hoặc .NET CLI như minh họa ở trên.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng trình quản lý gói như NuGet hoặc .NET CLI như minh họa ở trên.
 
-3. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, với khả năng quản lý bộ nhớ và tối ưu hóa hiệu suất phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý bộ nhớ và tối ưu hóa hiệu suất phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
 
-4. **Tôi có thể xác định những loại hình dạng nào bằng phương pháp này?**
-   - Mã xác định `AutoShape` đối tượng; bạn có thể mở rộng điều này sang các loại hình dạng khác nếu cần.
+**Tôi có thể xác định những loại hình dạng nào bằng phương pháp này?**  
+Mã xác định `AutoShape` đối tượng; bạn có thể mở rộng điều này sang các loại hình dạng khác nếu cần.
 
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ và giúp đỡ từ cộng đồng.
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ và giúp đỡ từ cộng đồng.
 
 ## Tài nguyên
 

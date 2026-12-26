@@ -181,20 +181,20 @@ Siap membuat tayangan slide yang menarik? Mulailah menerapkan teknik ini hari in
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar secara efisien di Aspose.Slides?**
-   - Optimalkan penggunaan memori dengan membuang objek yang tidak diperlukan dan kurangi jumlah klon jika memungkinkan.
+**Bagaimana cara menangani presentasi besar secara efisien di Aspose.Slides?**  
+Optimalkan penggunaan memori dengan membuang objek yang tidak diperlukan dan kurangi jumlah klon jika memungkinkan.
 
-2. **Dapatkah saya menggunakan pengaturan waktu khusus untuk transisi slide?**
-   - Ya, dengan pengaturan `UseTimings` ke false, Anda dapat mengontrol durasi transisi secara manual.
+**Dapatkah saya menggunakan pengaturan waktu khusus untuk transisi slide?**  
+Ya, dengan pengaturan `UseTimings` ke false, Anda dapat mengontrol durasi transisi secara manual.
 
-3. **Apakah mungkin untuk mengubah warna pena secara dinamis selama presentasi?**
-   - Ubah `PenColor` properti sebelum menyimpan atau menampilkan slide sesuai kebutuhan.
+**Apakah mungkin untuk mengubah warna pena secara dinamis selama presentasi?**  
+Ubah `PenColor` properti sebelum menyimpan atau menampilkan slide sesuai kebutuhan.
 
-4. **Bagaimana jika saya perlu menyimpan presentasi dalam format selain PPTX?**
-   - Aspose.Slides mendukung berbagai format; gunakan format yang sesuai `SaveFormat` nilai enumerasi.
+**Bagaimana jika saya perlu menyimpan presentasi dalam format selain PPTX?**  
+Aspose.Slides mendukung berbagai format; gunakan format yang sesuai `SaveFormat` nilai enumerasi.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk evaluasi lanjutan?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
+**Bagaimana cara memperoleh lisensi sementara untuk evaluasi lanjutan?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
 
 ## Sumber daya
 

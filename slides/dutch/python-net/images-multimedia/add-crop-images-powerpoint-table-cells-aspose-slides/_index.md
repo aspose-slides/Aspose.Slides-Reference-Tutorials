@@ -129,16 +129,21 @@ Je beheerst nu het toevoegen en bijsnijden van afbeeldingen in tabelcellen in Po
 **Volgende stappen**Experimenteer met verschillende afbeeldingsformaten en ontdek de extra mogelijkheden van Aspose.Slides om uw presentatievaardigheden nog verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een tijdelijke licentie of de evaluatieversie gebruiken.
-2. **Hoe ga ik om met verschillende afbeeldingsformaten?**
-   - Aspose.Slides ondersteunt verschillende formaten, zoals JPEG, PNG en GIF. Controleer of je afbeeldingen compatibel zijn door hun formaat te controleren voordat je ze laadt.
-3. **Is het mogelijk om de tabelgrootte dynamisch aan te passen op basis van de inhoud?**
-   - Ja, u kunt celgroottes programmatisch instellen op basis van de afmetingen van afbeeldingen of andere inhoud.
-4. **Wat moet ik doen als er een fout optreedt bij de licentieverlening?**
-   - Controleer het pad naar het licentiebestand en zorg ervoor dat uw abonnement actief is.
-5. **Hoe kan ik afbeeldingen bijsnijden tot specifieke afmetingen?**
-   - Gebruik `crop_right`, `crop_left`, `crop_top`, En `crop_bottom` Eigenschappen om exacte bijsnijdparameters in punten te specificeren.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een tijdelijke licentie of de evaluatieversie gebruiken.
+
+**Hoe ga ik om met verschillende afbeeldingsformaten?**  
+Aspose.Slides ondersteunt verschillende formaten, zoals JPEG, PNG en GIF. Controleer of je afbeeldingen compatibel zijn door hun formaat te controleren voordat je ze laadt.
+
+**Is het mogelijk om de tabelgrootte dynamisch aan te passen op basis van de inhoud?**  
+Ja, u kunt celgroottes programmatisch instellen op basis van de afmetingen van afbeeldingen of andere inhoud.
+
+**Wat moet ik doen als er een fout optreedt bij de licentieverlening?**  
+Controleer het pad naar het licentiebestand en zorg ervoor dat uw abonnement actief is.
+
+**Hoe kan ik afbeeldingen bijsnijden tot specifieke afmetingen?**  
+Gebruik `crop_right`, `crop_left`, `crop_top`, En `crop_bottom` Eigenschappen om exacte bijsnijdparameters in punten te specificeren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -128,16 +128,21 @@ En suivant ce tutoriel, vous savez maintenant comment accéder aux diapositives 
 Explorez davantage en expérimentant d'autres fonctionnalités d'Aspose.Slides comme le clonage de diapositives ou l'ajout d'éléments multimédias par programmation.
 
 ## Section FAQ
-1. **Quelle est la dernière version d'Aspose.Slides pour Java ?**
-   - Vérifiez toujours [Page officielle des sorties d'Aspose](https://releases.aspose.com/slides/java/) pour les mises à jour les plus récentes.
-2. **Puis-je l'utiliser avec des versions plus anciennes du JDK ?**
-   - Ce guide utilise JDK 16, mais vous pouvez trouver des versions compatibles en consultant la documentation Aspose.
-3. **Comment gérer les erreurs lors de l’accès aux diapositives ?**
-   - Assurez-vous que le chemin de votre fichier est correct et que vous gérez les exceptions de manière appropriée dans votre code.
-4. **Quels sont les avantages de l’accès programmatique aux diapositives ?**
-   - Il permet l’automatisation, la manipulation précise des données et l’intégration dans des systèmes plus vastes.
-5. **Où puis-je trouver plus d’exemples ou de soutien ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/slides/java/) et leur forum communautaire pour des ressources et une assistance supplémentaires.
+
+**Quelle est la dernière version d'Aspose.Slides pour Java ?**  
+Vérifiez toujours [Page officielle des sorties d'Aspose](https://releases.aspose.com/slides/java/) pour les mises à jour les plus récentes.
+
+**Puis-je l'utiliser avec des versions plus anciennes du JDK ?**  
+Ce guide utilise JDK 16, mais vous pouvez trouver des versions compatibles en consultant la documentation Aspose.
+
+**Comment gérer les erreurs lors de l’accès aux diapositives ?**  
+Assurez-vous que le chemin de votre fichier est correct et que vous gérez les exceptions de manière appropriée dans votre code.
+
+**Quels sont les avantages de l’accès programmatique aux diapositives ?**  
+Il permet l’automatisation, la manipulation précise des données et l’intégration dans des systèmes plus vastes.
+
+**Où puis-je trouver plus d’exemples ou de soutien ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/slides/java/) et leur forum communautaire pour des ressources et une assistance supplémentaires.
 
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Slides](https://reference.aspose.com/slides/java/)

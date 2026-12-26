@@ -111,16 +111,21 @@ Hướng dẫn này đã chỉ cho bạn cách sử dụng Aspose.Slides for Pyt
 Bạn đã sẵn sàng tự động hóa các bản cập nhật PowerPoint chưa? Hãy thực hiện các bước này ngay hôm nay và xem năng suất tăng vọt!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện để lập trình thao tác các tệp PowerPoint.
-2. **Tôi có thể thao tác biểu đồ bằng Aspose.Slides không?**
-   - Có, biểu đồ cũng có thể được quản lý bằng thư viện này.
-3. **Có giới hạn số lượng slide có thể xử lý không?**
-   - Giới hạn thường được xác định bởi bộ nhớ hệ thống và sức mạnh xử lý.
-4. **Làm thế nào để xử lý nhiều bảng trong một slide?**
-   - Sử dụng các vòng lặp lồng nhau để lặp qua từng bảng trong trang chiếu.
-5. **Nếu định dạng tệp trình bày của tôi không phải là PPTX thì sao?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau, nhưng có thể cần đến công cụ chuyển đổi cho các tệp không phải PPTX.
+
+**Aspose.Slides là gì?**  
+Một thư viện để lập trình thao tác các tệp PowerPoint.
+
+**Tôi có thể thao tác biểu đồ bằng Aspose.Slides không?**  
+Có, biểu đồ cũng có thể được quản lý bằng thư viện này.
+
+**Có giới hạn số lượng slide có thể xử lý không?**  
+Giới hạn thường được xác định bởi bộ nhớ hệ thống và sức mạnh xử lý.
+
+**Làm thế nào để xử lý nhiều bảng trong một slide?**  
+Sử dụng các vòng lặp lồng nhau để lặp qua từng bảng trong trang chiếu.
+
+**Nếu định dạng tệp trình bày của tôi không phải là PPTX thì sao?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau, nhưng có thể cần đến công cụ chuyển đổi cho các tệp không phải PPTX.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

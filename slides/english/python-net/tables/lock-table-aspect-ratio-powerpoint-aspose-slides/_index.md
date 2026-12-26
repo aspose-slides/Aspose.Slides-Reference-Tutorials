@@ -142,16 +142,21 @@ In this tutorial, you've learned how to lock table aspect ratios in PowerPoint p
 ## FAQ Section
 
 ### Common Questions About Locking Table Aspect Ratios
-1. **Can I lock the aspect ratio for multiple tables simultaneously?**
-   - Yes, iterate over all shapes on a slide and apply `aspect_ratio_locked` to each table.
-2. **How do I know if my license is correctly applied?**
-   - Check by using features that require licensing without limitations.
-3. **What happens if the aspect ratio lock isn't supported for a shape?**
-   - It won't affect unsupported shapes; ensure it's a table or group shape.
-4. **How do I handle exceptions when saving presentations?**
-   - Use try-except blocks to catch and manage IO-related errors gracefully.
-5. **Can aspect ratio locks be applied during presentation creation?**
-   - Yes, apply them as soon as tables are created or modified in the workflow.
+
+**Can I lock the aspect ratio for multiple tables simultaneously?**  
+Yes, iterate over all shapes on a slide and apply `aspect_ratio_locked` to each table.
+
+**How do I know if my license is correctly applied?**  
+Check by using features that require licensing without limitations.
+
+**What happens if the aspect ratio lock isn't supported for a shape?**  
+It won't affect unsupported shapes; ensure it's a table or group shape.
+
+**How do I handle exceptions when saving presentations?**  
+Use try-except blocks to catch and manage IO-related errors gracefully.
+
+**Can aspect ratio locks be applied during presentation creation?**  
+Yes, apply them as soon as tables are created or modified in the workflow.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

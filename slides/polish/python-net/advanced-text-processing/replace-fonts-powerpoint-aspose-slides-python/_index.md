@@ -101,16 +101,22 @@ Omówiliśmy, jak można zautomatyzować zamianę czcionek w plikach PowerPoint 
 ### Następne kroki:
 Wypróbuj inne funkcje Aspose.Slides, aby jeszcze bardziej udoskonalić swoje umiejętności zarządzania prezentacjami!
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Slides w języku Python?**
-   - Służy do programowego tworzenia, edytowania i konwertowania prezentacji PowerPoint.
-2. **Czy mogę zastąpić wiele czcionek jednocześnie?**
-   - Tak, możesz wykonać wiele `replace_font` wywołania w ramach sesji umożliwiające zmianę kilku czcionek.
-3. **Jak rozwiązać problemy z licencjonowaniem czcionek?**
-   - Upewnij się, że czcionki zastępcze są licencjonowane do użytku w Twoim środowisku. Aspose zajmuje się renderowaniem czcionek, ale nie licencjonowaniem.
-4. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana po wprowadzeniu zmian?**
-   - Przed próbą zapisania sprawdź ścieżki do katalogów i uprawnienia oraz upewnij się, że skrypt działa bez błędów.
-5. **Czy istnieje limit liczby slajdów lub czcionek, które mogę przetworzyć?**
-   - Chociaż Aspose.Slides jest rozwiązaniem solidnym, przetwarzanie bardzo dużych prezentacji może wymagać zastosowania technik optymalizacji, takich jak zarządzanie pamięcią.
+
+**Jakie jest główne zastosowanie Aspose.Slides w języku Python?**  
+Służy do programowego tworzenia, edytowania i konwertowania prezentacji PowerPoint.
+
+**Czy mogę zastąpić wiele czcionek jednocześnie?**  
+Tak, możesz wykonać wiele `replace_font` wywołania w ramach sesji umożliwiające zmianę kilku czcionek.
+
+**Jak rozwiązać problemy z licencjonowaniem czcionek?**  
+Upewnij się, że czcionki zastępcze są licencjonowane do użytku w Twoim środowisku. Aspose zajmuje się renderowaniem czcionek, ale nie licencjonowaniem.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana po wprowadzeniu zmian?**  
+Przed próbą zapisania sprawdź ścieżki do katalogów i uprawnienia oraz upewnij się, że skrypt działa bez błędów.
+
+**Czy istnieje limit liczby slajdów lub czcionek, które mogę przetworzyć?**  
+Chociaż Aspose.Slides jest rozwiązaniem solidnym, przetwarzanie bardzo dużych prezentacji może wymagać zastosowania technik optymalizacji, takich jak zarządzanie pamięcią.
+
 ## Zasoby
 - [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides dla Pythona](https://releases.aspose.com/slides/python-net/)

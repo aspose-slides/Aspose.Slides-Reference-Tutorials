@@ -143,20 +143,20 @@ Gotowy, aby pójść dalej? Wdróż tę konwersję w swoim kolejnym projekcie i 
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for .NET?**
-   - Jest to biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint, w tym konwersję slajdów do formatów wideo.
+**Do czego służy Aspose.Slides for .NET?**  
+Jest to biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint, w tym konwersję slajdów do formatów wideo.
 
-2. **Jak mogę dostosować liczbę klatek na sekundę w wyjściowym filmie?**
-   - Zmień `FPS` stała w kodzie, aby ustawić różną liczbę klatek na sekundę.
+**Jak mogę dostosować liczbę klatek na sekundę w wyjściowym filmie?**  
+Zmień `FPS` stała w kodzie, aby ustawić różną liczbę klatek na sekundę.
 
-3. **Czy Aspose.Slides obsługuje duże prezentacje bez problemów z wydajnością?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik przetwarzania wsadowego.
+**Czy Aspose.Slides obsługuje duże prezentacje bez problemów z wydajnością?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik przetwarzania wsadowego.
 
-4. **Czy do korzystania ze wszystkich funkcji Aspose.Slides wymagana jest licencja?**
-   - Bezpłatna wersja próbna zapewnia ograniczoną funkcjonalność; w celu uzyskania pełnego dostępu wymagana jest zakupiona lub tymczasowa licencja.
+**Czy do korzystania ze wszystkich funkcji Aspose.Slides wymagana jest licencja?**  
+Bezpłatna wersja próbna zapewnia ograniczoną funkcjonalność; w celu uzyskania pełnego dostępu wymagana jest zakupiona lub tymczasowa licencja.
 
-5. **Jak zintegrować konwersję wideo z innymi systemami?**
-   - Wyeksportuj wygenerowane klatki i wykorzystaj narzędzia do edycji wideo lub interfejsy API, aby skompilować je do postaci filmów w ramach istniejących przepływów pracy.
+**Jak zintegrować konwersję wideo z innymi systemami?**  
+Wyeksportuj wygenerowane klatki i wykorzystaj narzędzia do edycji wideo lub interfejsy API, aby skompilować je do postaci filmów w ramach istniejących przepływów pracy.
 
 ## Zasoby
 

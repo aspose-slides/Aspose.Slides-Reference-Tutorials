@@ -135,16 +135,20 @@ pres.save(output_pptx_path, slides.export.SaveFormat.PPTX)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 它是一个允许您以编程方式操作 PowerPoint 演示文稿的库。
-2. **我可以将此脚本与不同版本的 PowerPoint 文件一起使用吗？**
-   - 是的，只要文件格式与 Aspose.Slides 兼容。
-3. **如果我的表格没有标题怎么办？**
-   - 脚本将根据其位置将第一行设置为标题。
-4. **如何处理带有表格的多张幻灯片？**
-   - 修改脚本以遍历演示文稿中的所有幻灯片。
-5. **使用 Aspose.Slides for Python 有什么限制吗？**
-   - 查看官方文档了解具体用例和限制。
+**什么是 Aspose.Slides for Python？**  
+它是一个允许您以编程方式操作 PowerPoint 演示文稿的库。
+
+**我可以将此脚本与不同版本的 PowerPoint 文件一起使用吗？**  
+是的，只要文件格式与 Aspose.Slides 兼容。
+
+**如果我的表格没有标题怎么办？**  
+脚本将根据其位置将第一行设置为标题。
+
+**如何处理带有表格的多张幻灯片？**  
+修改脚本以遍历演示文稿中的所有幻灯片。
+
+**使用 Aspose.Slides for Python 有什么限制吗？**  
+查看官方文档了解具体用例和限制。
 
 ## 资源
 

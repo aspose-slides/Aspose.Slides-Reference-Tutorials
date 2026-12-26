@@ -134,20 +134,20 @@ Siap untuk menyelami lebih dalam? Coba terapkan solusi ini di proyek Anda beriku
 
 ## Bagian FAQ
 
-1. **Apa itu `GetLinesCount()` Mengerjakan?**
-   - Mengembalikan jumlah baris dalam satu paragraf, berdasarkan ukuran dan pemformatan bingkai teks saat ini.
+**Apa itu `GetLinesCount()` Mengerjakan?**  
+Mengembalikan jumlah baris dalam satu paragraf, berdasarkan ukuran dan pemformatan bingkai teks saat ini.
 
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk menjelajahi semua fitur.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk menjelajahi semua fitur.
 
-3. **Bagaimana cara mengubah dimensi slide?**
-   - Sesuaikan properti lebar dan tinggi bentuk atau objek slide dalam presentasi.
+**Bagaimana cara mengubah dimensi slide?**  
+Sesuaikan properti lebar dan tinggi bentuk atau objek slide dalam presentasi.
 
-4. **Apa yang harus saya lakukan jika jumlah baris salah?**
-   - Periksa format teks, seperti ukuran font dan spasi paragraf, yang dapat memengaruhi cara baris dihitung.
+**Apa yang harus saya lakukan jika jumlah baris salah?**  
+Periksa format teks, seperti ukuran font dan spasi paragraf, yang dapat memengaruhi cara baris dihitung.
 
-5. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Ya, ia mendukung berbagai macam kerangka kerja .NET, termasuk .NET Core dan .NET 5+.
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Ya, ia mendukung berbagai macam kerangka kerja .NET, termasuk .NET Core dan .NET 5+.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -185,16 +185,20 @@ presentation.Save("MergeCells_out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **如何有效地处理大型表格？**
-   - 通过在不需要时处置对象来优化内存使用。
-2. **Aspose.Slides 可以用来批处理 PowerPoint 文件吗？**
-   - 是的，它支持以编程方式处理多个文件。
-3. **如果我的演示文稿需要标准选项之外的特殊格式怎么办？**
-   - Aspose.Slides 通过其 API 提供广泛的定制。
-4. **Aspose.Slides 除了支持 PPTX 之外，还支持其他文件格式吗？**
-   - 是的，Aspose.Slides 支持各种格式，如 PDF 和 TIFF。
-5. **如何解决表格操作过程中的问题？**
-   - 检查 [Aspose 论坛](https://forum.aspose.com/) 寻求解决方案或发布您的疑问。
+**如何有效地处理大型表格？**  
+通过在不需要时处置对象来优化内存使用。
+
+**Aspose.Slides 可以用来批处理 PowerPoint 文件吗？**  
+是的，它支持以编程方式处理多个文件。
+
+**如果我的演示文稿需要标准选项之外的特殊格式怎么办？**  
+Aspose.Slides 通过其 API 提供广泛的定制。
+
+**Aspose.Slides 除了支持 PPTX 之外，还支持其他文件格式吗？**  
+是的，Aspose.Slides 支持各种格式，如 PDF 和 TIFF。
+
+**如何解决表格操作过程中的问题？**  
+检查 [Aspose 论坛](https://forum.aspose.com/) 寻求解决方案或发布您的疑问。
 
 ## 资源
 - [官方 Aspose.Slides 文档](https://reference.aspose.com/slides/net/)

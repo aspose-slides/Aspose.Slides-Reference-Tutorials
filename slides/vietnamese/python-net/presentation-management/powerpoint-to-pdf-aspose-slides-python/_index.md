@@ -168,16 +168,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa PDF/A-1a và PDF/A-1b là gì?**
-   - PDF/A-1a tập trung vào việc nhúng siêu dữ liệu để lưu trữ lâu dài, trong khi PDF/A-1b đảm bảo độ trung thực về mặt hình ảnh mà không cần siêu dữ liệu.
-2. **Tôi có thể chuyển đổi bài thuyết trình sang định dạng khác ngoài PDF bằng Aspose.Slides không?**
-   - Có, Aspose.Slides hỗ trợ xuất sang nhiều định dạng khác nhau như hình ảnh và HTML.
-3. **Tôi phải làm gì nếu tệp PDF đã chuyển đổi của tôi không mở được đúng cách?**
-   - Kiểm tra cài đặt tuân thủ và đảm bảo quy trình chuyển đổi của bạn tuân thủ các tiêu chuẩn cần thiết.
-4. **Làm thế nào tôi có thể xử lý các tệp PowerPoint lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Hãy cân nhắc xử lý từng slide riêng lẻ hoặc tối ưu hóa việc sử dụng bộ nhớ theo hướng dẫn của Aspose.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và khám phá các diễn đàn cộng đồng để có thêm hỗ trợ và ví dụ.
+**Sự khác biệt giữa PDF/A-1a và PDF/A-1b là gì?**  
+PDF/A-1a tập trung vào việc nhúng siêu dữ liệu để lưu trữ lâu dài, trong khi PDF/A-1b đảm bảo độ trung thực về mặt hình ảnh mà không cần siêu dữ liệu.
+
+**Tôi có thể chuyển đổi bài thuyết trình sang định dạng khác ngoài PDF bằng Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ xuất sang nhiều định dạng khác nhau như hình ảnh và HTML.
+
+**Tôi phải làm gì nếu tệp PDF đã chuyển đổi của tôi không mở được đúng cách?**  
+Kiểm tra cài đặt tuân thủ và đảm bảo quy trình chuyển đổi của bạn tuân thủ các tiêu chuẩn cần thiết.
+
+**Làm thế nào tôi có thể xử lý các tệp PowerPoint lớn một cách hiệu quả bằng Aspose.Slides?**  
+Hãy cân nhắc xử lý từng slide riêng lẻ hoặc tối ưu hóa việc sử dụng bộ nhớ theo hướng dẫn của Aspose.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và khám phá các diễn đàn cộng đồng để có thêm hỗ trợ và ví dụ.
 
 ## Tài nguyên
 - Tài liệu: [Aspose Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

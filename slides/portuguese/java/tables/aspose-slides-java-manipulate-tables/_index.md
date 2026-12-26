@@ -184,16 +184,21 @@ Neste tutorial, você aprendeu como aproveitar **Aspose.Slides para Java** para 
 Pronto para começar? Experimente implementar estas soluções no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito e solicitar uma licença temporária para avaliação estendida.
-2. **Como adiciono mais slides à minha apresentação?**
-   - Usar `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` para adicionar novos slides.
-3. **E se as dimensões da tabela estiverem incorretas após adicioná-la?**
-   - Verifique novamente as larguras das colunas e as alturas das linhas; ajuste-as conforme necessário.
-4. **Existe um limite para o número de tabelas que posso adicionar?**
-   - Não há um limite específico, mas o desempenho pode variar com base nos recursos do sistema.
-5. **Como lidar com exceções no Aspose.Slides?**
-   - Use blocos try-catch para gerenciar possíveis exceções durante a manipulação da apresentação.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito e solicitar uma licença temporária para avaliação estendida.
+
+**Como adiciono mais slides à minha apresentação?**  
+Usar `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` para adicionar novos slides.
+
+**E se as dimensões da tabela estiverem incorretas após adicioná-la?**  
+Verifique novamente as larguras das colunas e as alturas das linhas; ajuste-as conforme necessário.
+
+**Existe um limite para o número de tabelas que posso adicionar?**  
+Não há um limite específico, mas o desempenho pode variar com base nos recursos do sistema.
+
+**Como lidar com exceções no Aspose.Slides?**  
+Use blocos try-catch para gerenciar possíveis exceções durante a manipulação da apresentação.
 
 ## Recursos
 - [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

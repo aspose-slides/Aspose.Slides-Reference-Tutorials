@@ -166,16 +166,21 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 이 솔루션을 프로젝트에 구현할 준비가 되셨나요? 지금 바로 사용해 보시고 문서 관리 프로세스가 어떻게 변화하는지 직접 경험해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET을 사용하여 PDF로 내보낼 때 잉크 주석을 숨기려면 어떻게 해야 하나요?**
-   - 세트 `HideInk` 진실에 `PdfOptions`.
-2. **Aspose.Slides에서 잉크 객체에 대한 래스터 작업 설정을 구성할 수 있나요?**
-   - 네, 사용하세요 `InterpretMaskOpAsOpacity` 내 재산 `InkOptions`.
-3. **Aspose.Slides를 사용하여 프레젠테이션을 내보낼 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로와 최적화되지 않은 리소스 사용이 있습니다.
-4. **.NET에서 Aspose.Slides를 사용할 때 메모리를 효과적으로 관리하려면 어떻게 해야 하나요?**
-   - 활용하다 `using` 물건의 적절한 폐기를 보장하는 진술서.
-5. **Aspose.Slides 라이선싱에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 라이센스 옵션은 여기를 참조하세요.
+
+**Aspose.Slides for .NET을 사용하여 PDF로 내보낼 때 잉크 주석을 숨기려면 어떻게 해야 하나요?**  
+세트 `HideInk` 진실에 `PdfOptions`.
+
+**Aspose.Slides에서 잉크 객체에 대한 래스터 작업 설정을 구성할 수 있나요?**  
+네, 사용하세요 `InterpretMaskOpAsOpacity` 내 재산 `InkOptions`.
+
+**Aspose.Slides를 사용하여 프레젠테이션을 내보낼 때 일반적으로 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로와 최적화되지 않은 리소스 사용이 있습니다.
+
+**.NET에서 Aspose.Slides를 사용할 때 메모리를 효과적으로 관리하려면 어떻게 해야 하나요?**  
+활용하다 `using` 물건의 적절한 폐기를 보장하는 진술서.
+
+**Aspose.Slides 라이선싱에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 라이센스 옵션은 여기를 참조하세요.
 
 ## 자원
 - **선적 서류 비치**: https://reference.aspose.com/slides/net/

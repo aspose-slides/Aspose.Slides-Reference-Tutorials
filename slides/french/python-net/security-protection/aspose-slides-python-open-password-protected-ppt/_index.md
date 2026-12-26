@@ -121,16 +121,21 @@ Explorez davantage de fonctionnalités d'Aspose.Slides en plongeant dans sa docu
 **Appel à l'action**:Essayez d'implémenter la solution dans votre prochain projet et débloquez un monde de possibilités avec des présentations protégées par mot de passe !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides Python ?**
-   - C'est une bibliothèque puissante pour créer, modifier et ouvrir des présentations PowerPoint par programmation.
-2. **Comment installer Aspose.Slides dans mon environnement Python ?**
-   - Utilisez la commande pip : `pip install aspose.slides`.
-3. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, une licence d'essai gratuite est disponible qui permet un accès complet à ses fonctionnalités temporairement.
-4. **Que dois-je faire si le mot de passe ne fonctionne pas ?**
-   - Vérifiez le mot de passe et assurez-vous qu'il correspond exactement à celui défini lors de la protection.
-5. **Comment puis-je gérer efficacement de grandes présentations ?**
-   - Utilisez les techniques de gestion de la mémoire de Python, telles que le traitement des diapositives individuellement au lieu de tout charger en même temps.
+
+**À quoi sert Aspose.Slides Python ?**  
+C'est une bibliothèque puissante pour créer, modifier et ouvrir des présentations PowerPoint par programmation.
+
+**Comment installer Aspose.Slides dans mon environnement Python ?**  
+Utilisez la commande pip : `pip install aspose.slides`.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, une licence d'essai gratuite est disponible qui permet un accès complet à ses fonctionnalités temporairement.
+
+**Que dois-je faire si le mot de passe ne fonctionne pas ?**  
+Vérifiez le mot de passe et assurez-vous qu'il correspond exactement à celui défini lors de la protection.
+
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Utilisez les techniques de gestion de la mémoire de Python, telles que le traitement des diapositives individuellement au lieu de tout charger en même temps.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

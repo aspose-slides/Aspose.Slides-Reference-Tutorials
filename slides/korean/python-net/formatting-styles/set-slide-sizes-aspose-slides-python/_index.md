@@ -118,16 +118,21 @@ A4와 같은 종이 형식을 준수해야 하고 콘텐츠 가시성을 극대�
 **다음 단계**: 프로젝트에서 다양한 슬라이드 크기를 실험하고 이 기능을 대규모 자동화 워크플로에 통합하세요.
 
 ## FAQ 섹션
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides`.
-2. **Aspose.Slides의 라이선스 옵션은 무엇입니까?**
-   - 정식 라이센스를 구매하거나 평가 목적으로 임시 라이센스를 받을 수 있습니다.
-3. **Aspose.Slides를 사용하여 A4 이외의 다른 슬라이드 크기를 설정할 수 있나요?**
-   - 예, 다음을 사용하여 사용자 정의 치수를 지정할 수 있습니다. `set_size(width, height)` 방법.
-4. **슬라이드 크기를 조정한 후 콘텐츠가 맞지 않으면 어떻게 해야 하나요?**
-   - 사용 `slides.SlideSizeScaleType.ENSURE_FIT` 왜곡 없이 콘텐츠를 조정합니다.
-5. **Aspose.Slides는 모든 PowerPoint 버전과 호환됩니까?**
-   - 네, PPT, PPTX를 포함한 다양한 PowerPoint 형식을 지원합니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides`.
+
+**Aspose.Slides의 라이선스 옵션은 무엇입니까?**  
+정식 라이센스를 구매하거나 평가 목적으로 임시 라이센스를 받을 수 있습니다.
+
+**Aspose.Slides를 사용하여 A4 이외의 다른 슬라이드 크기를 설정할 수 있나요?**  
+예, 다음을 사용하여 사용자 정의 치수를 지정할 수 있습니다. `set_size(width, height)` 방법.
+
+**슬라이드 크기를 조정한 후 콘텐츠가 맞지 않으면 어떻게 해야 하나요?**  
+사용 `slides.SlideSizeScaleType.ENSURE_FIT` 왜곡 없이 콘텐츠를 조정합니다.
+
+**Aspose.Slides는 모든 PowerPoint 버전과 호환됩니까?**  
+네, PPT, PPTX를 포함한 다양한 PowerPoint 형식을 지원합니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

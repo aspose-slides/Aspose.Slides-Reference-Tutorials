@@ -137,20 +137,20 @@ with open(output_directory + "export_shape_to_svg_out.svg", "wb") as stream:
 
 ## 常见问题解答部分
 
-1. **什么是 SVG？**
-   - SVG 代表可缩放矢量图形，这是一种网络友好格式，允许图像缩放而不会损失质量。
+**什么是 SVG？**  
+SVG 代表可缩放矢量图形，这是一种网络友好格式，允许图像缩放而不会损失质量。
 
-2. **我可以一次导出多个形状吗？**
-   - 虽然本教程重点介绍导出单个形状，但您可以遍历所有形状并重复该过程。
+**我可以一次导出多个形状吗？**  
+虽然本教程重点介绍导出单个形状，但您可以遍历所有形状并重复该过程。
 
-3. **Aspose.Slides 可以免费使用吗？**
-   - 试用版可供评估，并可选择购买扩展功能许可证。
+**Aspose.Slides 可以免费使用吗？**  
+试用版可供评估，并可选择购买扩展功能许可证。
 
-4. **如何高效地处理大型演示文稿？**
-   - 考虑批量处理幻灯片或在代码中采用高效的内存管理实践。
+**如何高效地处理大型演示文稿？**  
+考虑批量处理幻灯片或在代码中采用高效的内存管理实践。
 
-5. **我可以在 Linux 上使用 Aspose.Slides 吗？**
-   - 是的，Aspose.Slides 与在 Linux 上运行的 Python 环境兼容。
+**我可以在 Linux 上使用 Aspose.Slides 吗？**  
+是的，Aspose.Slides 与在 Linux 上运行的 Python 环境兼容。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

@@ -114,16 +114,21 @@ I den här handledningen utforskade vi hur man konverterar PowerPoint-anteckning
 Nästa steg inkluderar att experimentera med andra funktioner i Aspose.Slides eller integrera det i dina befintliga arbetsflöden. Testa det i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Slides?**
-   - Ladda ner biblioteket via pip och konfigurera din miljö enligt beskrivningen.
-2. **Kan jag konvertera flera presentationer samtidigt?**
-   - Ja, iterera igenom filer och tillämpa konverteringslogiken på var och en.
-3. **Vad händer om mina anteckningar inte visas i PDF-filen?**
-   - Se till att din presentation faktiskt innehåller anteckningar; de kommer inte att konverteras annars.
-4. **Finns det några begränsningar med gratislicenser?**
-   - Gratis provperioder kan ha användningsbegränsningar eller vattenstämplar; överväg en tillfällig licens för full funktionalitet under testperioden.
-5. **Hur kan jag optimera prestandan när jag använder Aspose.Slides?**
-   - Hantera systemresurser noggrant och följ tipsen i avsnittet Prestandaöverväganden.
+
+**Hur kommer jag igång med Aspose.Slides?**  
+Ladda ner biblioteket via pip och konfigurera din miljö enligt beskrivningen.
+
+**Kan jag konvertera flera presentationer samtidigt?**  
+Ja, iterera igenom filer och tillämpa konverteringslogiken på var och en.
+
+**Vad händer om mina anteckningar inte visas i PDF-filen?**  
+Se till att din presentation faktiskt innehåller anteckningar; de kommer inte att konverteras annars.
+
+**Finns det några begränsningar med gratislicenser?**  
+Gratis provperioder kan ha användningsbegränsningar eller vattenstämplar; överväg en tillfällig licens för full funktionalitet under testperioden.
+
+**Hur kan jag optimera prestandan när jag använder Aspose.Slides?**  
+Hantera systemresurser noggrant och följ tipsen i avsnittet Prestandaöverväganden.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

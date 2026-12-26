@@ -112,16 +112,20 @@ En suivant ce guide, vous avez appris à diviser du texte en colonnes dans vos d
 
 ## Section FAQ
 
-1. **Comment puis-je diviser du texte en plus de deux colonnes ?**
-   - Ajustez les paramètres dans `SplitTextByColumns()` pour spécifier le nombre de colonnes souhaitées.
-2. **Que se passe-t-il si ma forme n’est pas une forme automatique ?**
-   - Assurez-vous d'accéder à une forme qui prend en charge les cadres de texte, comme `AutoShape`.
-3. **Puis-je utiliser cette fonctionnalité dans des présentations créées par d’autres ?**
-   - Oui, à condition que vous ayez le droit de les modifier et de les sauvegarder.
-4. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides pour .NET ?**
-   - Les problèmes incluent souvent des dépendances manquantes ou des chemins de fichiers incorrects. Assurez-vous que votre environnement est correctement configuré.
-5. **Aspose.Slides est-il gratuit à utiliser dans des projets commerciaux ?**
-   - Bien qu'il existe un essai gratuit, une licence est nécessaire pour une utilisation commerciale.
+**Comment puis-je diviser du texte en plus de deux colonnes ?**  
+Ajustez les paramètres dans `SplitTextByColumns()` pour spécifier le nombre de colonnes souhaitées.
+
+**Que se passe-t-il si ma forme n’est pas une forme automatique ?**  
+Assurez-vous d'accéder à une forme qui prend en charge les cadres de texte, comme `AutoShape`.
+
+**Puis-je utiliser cette fonctionnalité dans des présentations créées par d’autres ?**  
+Oui, à condition que vous ayez le droit de les modifier et de les sauvegarder.
+
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides pour .NET ?**  
+Les problèmes incluent souvent des dépendances manquantes ou des chemins de fichiers incorrects. Assurez-vous que votre environnement est correctement configuré.
+
+**Aspose.Slides est-il gratuit à utiliser dans des projets commerciaux ?**  
+Bien qu'il existe un essai gratuit, une licence est nécessaire pour une utilisation commerciale.
 
 ## Ressources
 

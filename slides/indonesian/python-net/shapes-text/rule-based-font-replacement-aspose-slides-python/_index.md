@@ -147,16 +147,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menerapkan penggantian
 
 ## Bagian FAQ
 
-1. **Apa itu penggantian font berbasis aturan?**
-   - Fitur ini memungkinkan Anda menentukan font cadangan saat font asli tidak dapat diakses, memastikan format yang konsisten.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya mengganti beberapa font sekaligus?**
-   - Ya, buat dan tambahkan beberapa `FontSubstRule` objek ke koleksi aturan Anda.
-4. **Apa yang terjadi jika font tujuan juga tidak tersedia?**
-   - Jika font sumber dan tujuan tidak dapat diakses, Aspose.Slides akan menggunakan font sistem default.
-5. **Apakah ada batasan jumlah aturan substitusi yang dapat saya buat?**
-   - Tidak ada batasan yang jelas, tetapi kinerja dapat dipengaruhi oleh terlalu banyaknya aturan yang rumit.
+**Apa itu penggantian font berbasis aturan?**  
+Fitur ini memungkinkan Anda menentukan font cadangan saat font asli tidak dapat diakses, memastikan format yang konsisten.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya mengganti beberapa font sekaligus?**  
+Ya, buat dan tambahkan beberapa `FontSubstRule` objek ke koleksi aturan Anda.
+
+**Apa yang terjadi jika font tujuan juga tidak tersedia?**  
+Jika font sumber dan tujuan tidak dapat diakses, Aspose.Slides akan menggunakan font sistem default.
+
+**Apakah ada batasan jumlah aturan substitusi yang dapat saya buat?**  
+Tidak ada batasan yang jelas, tetapi kinerja dapat dipengaruhi oleh terlalu banyaknya aturan yang rumit.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

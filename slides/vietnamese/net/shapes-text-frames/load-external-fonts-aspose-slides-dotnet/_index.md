@@ -107,11 +107,21 @@ Hướng dẫn này đã chỉ ra cách tải phông chữ bên ngoài bằng As
 Khám phá thêm nhiều tính năng của Aspose.Slides hoặc tích hợp các thành phần tùy chỉnh khác vào bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides hỗ trợ những định dạng phông chữ nào?** TrueType (TTF) và OpenType (OTF).
-2. **Làm sao để đảm bảo phông chữ tải đúng cách?** Xác minh đường dẫn tệp, khả năng tương thích định dạng và xử lý ngoại lệ.
-3. **Tôi có thể tải nhiều phông chữ vào một bài thuyết trình không?** Có, hãy lặp lại quá trình tải nếu cần.
-4. **Có giới hạn số lượng phông chữ mà Aspose.Slides có thể xử lý không?** Không có giới hạn cứng, nhưng hãy cân nhắc đến tác động đến hiệu suất.
-5. **Tôi phải làm gì nếu phông chữ của tôi không hiển thị đúng?** Kiểm tra lỗi trong khi tải, xác minh định dạng và tham khảo tài liệu hoặc diễn đàn hỗ trợ.
+
+**Aspose.Slides hỗ trợ những định dạng phông chữ nào?**  
+TrueType (TTF) và OpenType (OTF).
+
+**Làm sao để đảm bảo phông chữ tải đúng cách?**  
+Xác minh đường dẫn tệp, khả năng tương thích định dạng và xử lý ngoại lệ.
+
+**Tôi có thể tải nhiều phông chữ vào một bài thuyết trình không?**  
+Có, hãy lặp lại quá trình tải nếu cần.
+
+**Có giới hạn số lượng phông chữ mà Aspose.Slides có thể xử lý không?**  
+Không có giới hạn cứng, nhưng hãy cân nhắc đến tác động đến hiệu suất.
+
+**Tôi phải làm gì nếu phông chữ của tôi không hiển thị đúng?**  
+Kiểm tra lỗi trong khi tải, xác minh định dạng và tham khảo tài liệu hoặc diễn đàn hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

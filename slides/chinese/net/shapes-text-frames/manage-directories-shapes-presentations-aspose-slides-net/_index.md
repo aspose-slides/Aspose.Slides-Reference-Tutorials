@@ -145,20 +145,20 @@ using (Presentation pres = new Presentation()) {
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Slides 的临时许可证？**
-   - 访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+**如何获得 Aspose.Slides 的临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
 
-2. **我可以在商业项目中使用 Aspose.Slides 吗？**
-   - 是的，从 [购买页面](https://purchase。aspose.com/buy).
+**我可以在商业项目中使用 Aspose.Slides 吗？**  
+是的，从 [购买页面](https://purchase。aspose.com/buy).
 
-3. **如果我的目录创建由于权限问题失败怎么办？**
-   - 确保您的应用程序具有目标路径所需的文件系统权限。
+**如果我的目录创建由于权限问题失败怎么办？**  
+确保您的应用程序具有目标路径所需的文件系统权限。
 
-4. **如何高效地处理大型演示文稿？**
-   - 使用 Aspose.Slides 的内置方法来管理资源并优化内存使用。
+**如何高效地处理大型演示文稿？**  
+使用 Aspose.Slides 的内置方法来管理资源并优化内存使用。
 
-5. **是否可以在单个演示文稿中添加多个图像作为形状？**
-   - 当然！遍历你的图片集合，并对每张图片应用相同的逻辑。
+**是否可以在单个演示文稿中添加多个图像作为形状？**  
+当然！遍历你的图片集合，并对每张图片应用相同的逻辑。
 
 ## 资源
 - **文档：** [Aspose.Slides .NET API 参考](https://reference.aspose.com/slides/net/)

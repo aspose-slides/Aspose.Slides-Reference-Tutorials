@@ -134,16 +134,21 @@ Panduan ini membahas cara menambahkan teks pengganti khusus dalam presentasi Pow
 Cobalah menerapkan solusi ini dalam proyek presentasi Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint menggunakan Python.
-2. **Bagaimana saya dapat memulai dengan Aspose.Slides?**
-   - Mulailah dengan menginstalnya melalui pip: `pip install aspose.slides`.
-3. **Bisakah saya menambahkan teks khusus ke jenis tempat penampung apa pun?**
-   - Ya, Anda dapat menargetkan berbagai jenis placeholder seperti judul dan subjudul.
-4. **Apa saja pilihan lisensi untuk Aspose.Slides?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara untuk evaluasi, atau pembelian langganan untuk penggunaan jangka panjang.
-5. **Bagaimana cara menangani presentasi besar secara efisien dalam Python?**
-   - Optimalkan skrip Anda dengan mengelola sumber daya secara hati-hati dan menggunakan praktik pengkodean yang efisien.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint menggunakan Python.
+
+**Bagaimana saya dapat memulai dengan Aspose.Slides?**  
+Mulailah dengan menginstalnya melalui pip: `pip install aspose.slides`.
+
+**Bisakah saya menambahkan teks khusus ke jenis tempat penampung apa pun?**  
+Ya, Anda dapat menargetkan berbagai jenis placeholder seperti judul dan subjudul.
+
+**Apa saja pilihan lisensi untuk Aspose.Slides?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara untuk evaluasi, atau pembelian langganan untuk penggunaan jangka panjang.
+
+**Bagaimana cara menangani presentasi besar secara efisien dalam Python?**  
+Optimalkan skrip Anda dengan mengelola sumber daya secara hati-hati dan menggunakan praktik pengkodean yang efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

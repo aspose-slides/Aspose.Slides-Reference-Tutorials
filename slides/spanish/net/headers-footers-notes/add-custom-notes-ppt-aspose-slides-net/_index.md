@@ -102,16 +102,22 @@ Al utilizar Aspose.Slides para .NET, tenga en cuenta estos consejos de optimizac
 Aprendió a agregar notas personalizadas a las diapositivas de PowerPoint con Aspose.Slides para .NET. Esta función mejora la profundidad y la interactividad de sus presentaciones. Explore otras funcionalidades o intégrelas en proyectos más grandes.
 **Próximos pasos**:Implemente estas funciones en un proyecto existente o cree una nueva presentación para practicar la adición de notas personalizadas.
 ## Sección de preguntas frecuentes (H2)
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
-2. **¿Cómo manejo presentaciones grandes con Aspose.Slides?**
-   - Optimice cargando solo las diapositivas o secciones necesarias y administrando los recursos de manera eficiente.
-3. **¿Puedo personalizar el estilo de las notas agregadas usando Aspose.Slides?**
-   - Sí, puedes modificar el formato y el diseño del texto dentro del `NotesTextFrame`.
-4. **¿Es posible agregar notas mediante programación sin abrir PowerPoint?**
-   - ¡Por supuesto! Aspose.Slides permite la manipulación completa de presentaciones mediante código.
-5. **¿Cómo resuelvo problemas de licencia al utilizar Aspose.Slides?**
-   - Verifique la configuración de su archivo de licencia y asegúrese de que esté referenciado correctamente en su aplicación.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
+
+**¿Cómo manejo presentaciones grandes con Aspose.Slides?**  
+Optimice cargando solo las diapositivas o secciones necesarias y administrando los recursos de manera eficiente.
+
+**¿Puedo personalizar el estilo de las notas agregadas usando Aspose.Slides?**  
+Sí, puedes modificar el formato y el diseño del texto dentro del `NotesTextFrame`.
+
+**¿Es posible agregar notas mediante programación sin abrir PowerPoint?**  
+¡Por supuesto! Aspose.Slides permite la manipulación completa de presentaciones mediante código.
+
+**¿Cómo resuelvo problemas de licencia al utilizar Aspose.Slides?**  
+Verifique la configuración de su archivo de licencia y asegúrese de que esté referenciado correctamente en su aplicación.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides](https://releases.aspose.com/slides/net/)

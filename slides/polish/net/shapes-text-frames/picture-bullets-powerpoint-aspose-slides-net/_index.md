@@ -151,16 +151,21 @@ Nauczyłeś się, jak ulepszyć prezentacje PowerPoint za pomocą Aspose.Slides 
 **Następne kroki**:Spróbuj zintegrować te techniki z projektem w świecie rzeczywistym lub zapoznaj się z dodatkowymi możliwościami dostosowania, takimi jak animacje i przejścia slajdów.
 
 ## Sekcja FAQ
-1. **Jak zmienić rozmiar obrazu pocisku?**
-   - Dostosuj `paragraph.ParagraphFormat.Bullet.Height` nieruchomość.
-2. **Czy mogę dodać wiele obrazów do listy wypunktowanej w jednej prezentacji?**
-   - Tak, wczytaj różne obrazy i przypisz je do akapitów według potrzeb.
-3. **Jakie formaty plików obsługuje Aspose.Slides?**
-   - Oprócz plików PPTX i PPT obsługuje również pliki PDF, SVG i inne.
-4. **Czy istnieją ograniczenia co do rozmiarów obrazów w punktach?**
-   - Brak konkretnego limitu, ale większe obrazy mogą mieć wpływ na wydajność.
-5. **Czy mogę zautomatyzować tworzenie slajdów za pomocą Aspose.Slides?**
-   - Oczywiście! Możesz napisać skrypt całych prezentacji programowo.
+
+**Jak zmienić rozmiar obrazu pocisku?**  
+Dostosuj `paragraph.ParagraphFormat.Bullet.Height` nieruchomość.
+
+**Czy mogę dodać wiele obrazów do listy wypunktowanej w jednej prezentacji?**  
+Tak, wczytaj różne obrazy i przypisz je do akapitów według potrzeb.
+
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Oprócz plików PPTX i PPT obsługuje również pliki PDF, SVG i inne.
+
+**Czy istnieją ograniczenia co do rozmiarów obrazów w punktach?**  
+Brak konkretnego limitu, ale większe obrazy mogą mieć wpływ na wydajność.
+
+**Czy mogę zautomatyzować tworzenie slajdów za pomocą Aspose.Slides?**  
+Oczywiście! Możesz napisać skrypt całych prezentacji programowo.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

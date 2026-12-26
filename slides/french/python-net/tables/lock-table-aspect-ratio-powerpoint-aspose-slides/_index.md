@@ -137,16 +137,21 @@ Dans ce tutoriel, vous avez appris à verrouiller les proportions des tableaux d
 ## Section FAQ
 
 ### Questions courantes sur le verrouillage des proportions des tableaux
-1. **Puis-je verrouiller le rapport hauteur/largeur de plusieurs tables simultanément ?**
-   - Oui, parcourez toutes les formes d'une diapositive et appliquez `aspect_ratio_locked` à chaque table.
-2. **Comment savoir si mon permis est correctement appliqué ?**
-   - Vérifiez en utilisant des fonctionnalités nécessitant une licence sans limitations.
-3. **Que se passe-t-il si le verrouillage du rapport hauteur/largeur n'est pas pris en charge pour une forme ?**
-   - Cela n'affectera pas les formes non prises en charge ; assurez-vous qu'il s'agit d'une forme de tableau ou de groupe.
-4. **Comment gérer les exceptions lors de l’enregistrement des présentations ?**
-   - Utilisez les blocs try-except pour détecter et gérer les erreurs liées aux E/S de manière élégante.
-5. **Les verrous de rapport hauteur/largeur peuvent-ils être appliqués lors de la création d'une présentation ?**
-   - Oui, appliquez-les dès que des tables sont créées ou modifiées dans le workflow.
+
+**Puis-je verrouiller le rapport hauteur/largeur de plusieurs tables simultanément ?**  
+Oui, parcourez toutes les formes d'une diapositive et appliquez `aspect_ratio_locked` à chaque table.
+
+**Comment savoir si mon permis est correctement appliqué ?**  
+Vérifiez en utilisant des fonctionnalités nécessitant une licence sans limitations.
+
+**Que se passe-t-il si le verrouillage du rapport hauteur/largeur n'est pas pris en charge pour une forme ?**  
+Cela n'affectera pas les formes non prises en charge ; assurez-vous qu'il s'agit d'une forme de tableau ou de groupe.
+
+**Comment gérer les exceptions lors de l’enregistrement des présentations ?**  
+Utilisez les blocs try-except pour détecter et gérer les erreurs liées aux E/S de manière élégante.
+
+**Les verrous de rapport hauteur/largeur peuvent-ils être appliqués lors de la création d'une présentation ?**  
+Oui, appliquez-les dès que des tables sont créées ou modifiées dans le workflow.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -131,20 +131,20 @@ Khám phá thêm nhiều tính năng của Aspose.Slides hoặc tích hợp ch�
 
 ## Phần Câu hỏi thường gặp
 
-1. **SVG là gì và tại sao lại sử dụng nó trong bài thuyết trình?**
-   - SVG là viết tắt của Scalable Vector Graphics, lý tưởng cho đồ họa web chất lượng cao do khả năng mở rộng mà không làm giảm chất lượng.
+**SVG là gì và tại sao lại sử dụng nó trong bài thuyết trình?**  
+SVG là viết tắt của Scalable Vector Graphics, lý tưởng cho đồ họa web chất lượng cao do khả năng mở rộng mà không làm giảm chất lượng.
 
-2. **Làm thế nào để xử lý việc hiển thị nhiều slide cùng lúc?**
-   - Sử dụng vòng lặp để lặp lại từng trang chiếu trong bài thuyết trình của bạn, áp dụng tương tự `SVGOptions`.
+**Làm thế nào để xử lý việc hiển thị nhiều slide cùng lúc?**  
+Sử dụng vòng lặp để lặp lại từng trang chiếu trong bài thuyết trình của bạn, áp dụng tương tự `SVGOptions`.
 
-3. **Tôi có thể sửa đổi các thuộc tính hình dạng khác trong quá trình chuyển đổi SVG không?**
-   - Aspose.Slides cung cấp nhiều tùy chọn để tùy chỉnh hình dạng, không chỉ tùy chỉnh kích thước khung và xoay.
+**Tôi có thể sửa đổi các thuộc tính hình dạng khác trong quá trình chuyển đổi SVG không?**  
+Aspose.Slides cung cấp nhiều tùy chọn để tùy chỉnh hình dạng, không chỉ tùy chỉnh kích thước khung và xoay.
 
-4. **Những vấn đề thường gặp khi kết xuất SVG bằng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc kiểu hình dạng không được hỗ trợ. Đảm bảo mã của bạn xử lý những vấn đề này một cách khéo léo.
+**Những vấn đề thường gặp khi kết xuất SVG bằng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc kiểu hình dạng không được hỗ trợ. Đảm bảo mã của bạn xử lý những vấn đề này một cách khéo léo.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**
-   - Tối ưu hóa bằng cách xử lý các slide theo từng đợt và đảm bảo quản lý bộ nhớ hiệu quả thông qua việc xử lý các đối tượng hợp lý.
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**  
+Tối ưu hóa bằng cách xử lý các slide theo từng đợt và đảm bảo quản lý bộ nhớ hiệu quả thông qua việc xử lý các đối tượng hợp lý.
 
 ## Tài nguyên
 

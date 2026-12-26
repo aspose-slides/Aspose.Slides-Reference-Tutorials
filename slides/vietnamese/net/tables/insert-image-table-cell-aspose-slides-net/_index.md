@@ -164,16 +164,21 @@ Bây giờ bạn đã học cách tự động chèn hình ảnh vào các ô b�
 Sẵn sàng triển khai các kỹ thuật này? Hãy bắt đầu bằng cách tải xuống phiên bản mới nhất của Aspose.Slides cho .NET từ trang web chính thức của họ. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm định dạng hình ảnh khác vào ô trong bảng?**
-   - Chuyển đổi hình ảnh của bạn sang định dạng tương thích như JPEG hoặc PNG trước khi tải ảnh lên.
-2. **Tôi có thể thay đổi kích thước hình ảnh một cách linh hoạt khi chèn chúng vào ô không?**
-   - Vâng, điều chỉnh `dblCols` Và `dblRows` mảng để thay đổi kích thước ô cho phù hợp.
-3. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo tất cả đường dẫn tệp đều chính xác và bạn có quyền ghi vào thư mục đầu ra.
-4. **Làm thế nào tôi có thể áp dụng các chế độ tô khác nhau cho hình ảnh trong ô?**
-   - Khám phá khác `PictureFillMode` các tùy chọn như Tile hoặc Center để đạt được hiệu ứng mong muốn.
-5. **Có giới hạn số lượng slide hoặc bảng mà tôi có thể tạo không?**
-   - Aspose.Slides xử lý bài thuyết trình hiệu quả, nhưng hãy chú ý đến mức sử dụng bộ nhớ đối với các tệp cực lớn.
+
+**Làm thế nào để thêm định dạng hình ảnh khác vào ô trong bảng?**  
+Chuyển đổi hình ảnh của bạn sang định dạng tương thích như JPEG hoặc PNG trước khi tải ảnh lên.
+
+**Tôi có thể thay đổi kích thước hình ảnh một cách linh hoạt khi chèn chúng vào ô không?**  
+Vâng, điều chỉnh `dblCols` Và `dblRows` mảng để thay đổi kích thước ô cho phù hợp.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Đảm bảo tất cả đường dẫn tệp đều chính xác và bạn có quyền ghi vào thư mục đầu ra.
+
+**Làm thế nào tôi có thể áp dụng các chế độ tô khác nhau cho hình ảnh trong ô?**  
+Khám phá khác `PictureFillMode` các tùy chọn như Tile hoặc Center để đạt được hiệu ứng mong muốn.
+
+**Có giới hạn số lượng slide hoặc bảng mà tôi có thể tạo không?**  
+Aspose.Slides xử lý bài thuyết trình hiệu quả, nhưng hãy chú ý đến mức sử dụng bộ nhớ đối với các tệp cực lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

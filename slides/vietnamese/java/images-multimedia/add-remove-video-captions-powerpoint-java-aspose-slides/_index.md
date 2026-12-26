@@ -173,16 +173,21 @@ Bây giờ, bạn hẳn đã hiểu rõ cách thêm và xóa phụ đề khỏi 
 Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản mới nhất của Aspose.Slides cho Java là gì?**
-   - Phiên bản mới nhất của hướng dẫn này là 25.4, nhưng hãy kiểm tra [Aspose phát hành](https://releases.aspose.com/slides/java/) để cập nhật.
-2. **Làm thế nào để xử lý các tệp video lớn có phụ đề trong PowerPoint?**
-   - Sử dụng luồng đệm và tối ưu hóa đường dẫn tệp để quản lý bộ nhớ hiệu quả.
-3. **Tôi có thể thêm nhiều bản phụ đề vào một VideoFrame không?**
-   - Có, Aspose.Slides hỗ trợ thêm nhiều bản phụ đề để tăng cường khả năng truy cập nội dung.
-4. **Những định dạng nào được hỗ trợ cho tệp phụ đề?**
-   - Định dạng VTT chủ yếu được sử dụng nhưng phải đảm bảo tương thích với nhu cầu trình bày của bạn.
-5. **Aspose.Slides có hỗ trợ nhiều ngôn ngữ khác nhau cho phụ đề không?**
-   - Có, bạn có thể nhúng phụ đề đa ngôn ngữ trực tiếp vào khung hình video của mình.
+
+**Phiên bản mới nhất của Aspose.Slides cho Java là gì?**  
+Phiên bản mới nhất của hướng dẫn này là 25.4, nhưng hãy kiểm tra [Aspose phát hành](https://releases.aspose.com/slides/java/) để cập nhật.
+
+**Làm thế nào để xử lý các tệp video lớn có phụ đề trong PowerPoint?**  
+Sử dụng luồng đệm và tối ưu hóa đường dẫn tệp để quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể thêm nhiều bản phụ đề vào một VideoFrame không?**  
+Có, Aspose.Slides hỗ trợ thêm nhiều bản phụ đề để tăng cường khả năng truy cập nội dung.
+
+**Những định dạng nào được hỗ trợ cho tệp phụ đề?**  
+Định dạng VTT chủ yếu được sử dụng nhưng phải đảm bảo tương thích với nhu cầu trình bày của bạn.
+
+**Aspose.Slides có hỗ trợ nhiều ngôn ngữ khác nhau cho phụ đề không?**  
+Có, bạn có thể nhúng phụ đề đa ngôn ngữ trực tiếp vào khung hình video của mình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)

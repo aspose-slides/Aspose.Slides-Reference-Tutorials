@@ -108,16 +108,22 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Slide
 Sie haben nun gelernt, wie Sie PowerPoint-Folien mit Aspose.Slides für Python als SVG-Dateien exportieren. Diese Funktion verbessert die gemeinsame Nutzung und Präsentation von Informationen in skalierbaren Formaten auf verschiedenen Plattformen. Implementieren Sie diese Lösung in Ihrem Projekt oder erkunden Sie weitere Funktionen von Aspose.Slides, um die Möglichkeiten noch weiter zu nutzen.
 Bereit, Ihre Fähigkeiten zu erweitern? Tauchen Sie ein in zusätzliche Dokumentation, experimentieren Sie mit erweiterten Funktionen oder nutzen Sie den Support auf der [Aspose-Forum](https://forum.aspose.com/c/slides/11).
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine funktionsreiche Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien programmgesteuert zu bearbeiten.
-2. **Kann ich mehrere Folien gleichzeitig exportieren?**
-   - Ja, iterieren über `pres.slides` und rufen Sie an `save_slide_as_svg()` für jede Folie.
-3. **Welche Dateiformate unterstützt Aspose.Slides?**
-   - Es unterstützt eine Vielzahl von Präsentationsformaten, darunter PPTX, PDF, PNG, JPEG usw.
-4. **Muss ich für die Produktionsnutzung eine Lizenz erwerben?**
-   - Ja, für den vollen Funktionsumfang ohne Einschränkungen ist nach der Evaluierung der Erwerb einer Lizenz erforderlich.
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Verarbeiten Sie Folien stapelweise und stellen Sie durch umgehendes Schließen der Dateien eine ordnungsgemäße Ressourcenverwaltung sicher.
+
+**Was ist Aspose.Slides?**  
+Eine funktionsreiche Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien programmgesteuert zu bearbeiten.
+
+**Kann ich mehrere Folien gleichzeitig exportieren?**  
+Ja, iterieren über `pres.slides` und rufen Sie an `save_slide_as_svg()` für jede Folie.
+
+**Welche Dateiformate unterstützt Aspose.Slides?**  
+Es unterstützt eine Vielzahl von Präsentationsformaten, darunter PPTX, PDF, PNG, JPEG usw.
+
+**Muss ich für die Produktionsnutzung eine Lizenz erwerben?**  
+Ja, für den vollen Funktionsumfang ohne Einschränkungen ist nach der Evaluierung der Erwerb einer Lizenz erforderlich.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Verarbeiten Sie Folien stapelweise und stellen Sie durch umgehendes Schließen der Dateien eine ordnungsgemäße Ressourcenverwaltung sicher.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides für Python herunter](https://releases.aspose.com/slides/python-net/)

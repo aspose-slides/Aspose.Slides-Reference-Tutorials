@@ -195,17 +195,17 @@ Sind Sie bereit, Ihr neu erworbenes Wissen in die Praxis umzusetzen? Versuchen S
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**  
-   Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen in Java zu erstellen, zu bearbeiten und zu speichern, ohne dass Microsoft Office erforderlich ist.
-   
-2. **Kann ich Aspose.Slides mit jeder JDK-Version verwenden?**  
-   In diesem Handbuch wird JDK16 verwendet. Sie können jedoch die [Aspose-Dokumentation](https://docs.aspose.com/slides/java/) aus Gründen der Kompatibilität mit anderen Versionen.
+**Was ist Aspose.Slides für Java?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen in Java zu erstellen, zu bearbeiten und zu speichern, ohne dass Microsoft Office erforderlich ist.
 
-3. **Ist für die Nutzung von Aspose.Slides eine Lizenz erforderlich?**  
-   Ja, für den vollen Funktionsumfang ist eine Lizenz erforderlich. Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Testzwecken anfordern.
+**Kann ich Aspose.Slides mit jeder JDK-Version verwenden?**  
+In diesem Handbuch wird JDK16 verwendet. Sie können jedoch die [Aspose-Dokumentation](https://docs.aspose.com/slides/java/) aus Gründen der Kompatibilität mit anderen Versionen.
 
-4. **Wie gehe ich mit Ausnahmen bei der Bearbeitung von Präsentationen um?**  
-   Verwenden Sie die Try-Catch-Blöcke von Java, um potenzielle Fehler bei Dateivorgängen und Präsentationsmanipulationen zu verwalten.
+**Ist für die Nutzung von Aspose.Slides eine Lizenz erforderlich?**  
+Ja, für den vollen Funktionsumfang ist eine Lizenz erforderlich. Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Testzwecken anfordern.
 
-5. **Kann Aspose.Slides in bestehende Anwendungen integriert werden?**  
-   Ja, es lässt sich problemlos in verschiedene Java-Anwendungen integrieren und verbessert so die Automatisierungsfunktionen von PowerPoint.
+**Wie gehe ich mit Ausnahmen bei der Bearbeitung von Präsentationen um?**  
+Verwenden Sie die Try-Catch-Blöcke von Java, um potenzielle Fehler bei Dateivorgängen und Präsentationsmanipulationen zu verwalten.
+
+**Kann Aspose.Slides in bestehende Anwendungen integriert werden?**  
+Ja, es lässt sich problemlos in verschiedene Java-Anwendungen integrieren und verbessert so die Automatisierungsfunktionen von PowerPoint.

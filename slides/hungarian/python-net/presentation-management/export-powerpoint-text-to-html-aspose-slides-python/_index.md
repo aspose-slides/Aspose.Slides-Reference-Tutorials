@@ -151,20 +151,20 @@ Készen állsz a mélyebb elmélyülésre? Vezesd be ezt a megoldást még ma, �
 
 ## GYIK szekció (H2)
 
-1. **Mire használják az Aspose.Slides Pythont?** 
-   Ez egy könyvtár PowerPoint prezentációk programozott kezeléséhez Pythonban, tökéletes automatizálási feladatokhoz.
+**Mire használják az Aspose.Slides Pythont?**  
+Ez egy könyvtár PowerPoint prezentációk programozott kezeléséhez Pythonban, tökéletes automatizálási feladatokhoz.
 
-2. **Exportálhatok egyszerre több diát?**
-   Igen, végigmehetsz a diákon, és mindegyikre alkalmazhatod ugyanazt a szöveg-HTML konverziós folyamatot.
+**Exportálhatok egyszerre több diát?**  
+Igen, végigmehetsz a diákon, és mindegyikre alkalmazhatod ugyanazt a szöveg-HTML konverziós folyamatot.
 
-3. **Ingyenesen használható az Aspose.Slides?**
-   Ingyenes próbaverzió érhető el, de a kiterjesztett vagy kereskedelmi használathoz licenc szükséges.
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzió érhető el, de a kiterjesztett vagy kereskedelmi használathoz licenc szükséges.
 
-4. **Milyen formátumokba konvertálhatok PowerPoint tartalmat az Aspose segítségével?**
-   A HTML mellett PDF-be, képekbe és egyebekbe is exportálhatsz.
+**Milyen formátumokba konvertálhatok PowerPoint tartalmat az Aspose segítségével?**  
+A HTML mellett PDF-be, képekbe és egyebekbe is exportálhatsz.
 
-5. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   A kivételek szabályos kezelése érdekében implementálj try-except blokkokat a kódod köré.
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+A kivételek szabályos kezelése érdekében implementálj try-except blokkokat a kódod köré.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

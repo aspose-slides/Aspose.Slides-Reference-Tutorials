@@ -130,16 +130,21 @@ Megtanultad, hogyan törölhetsz bizonyos diagramsorozat-adatpontokat PowerPoint
 Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld meg megvalósítani a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Törölhetem az összes adatpontot egyszerre?**
-   - Igen, használom `chart.ChartData.Series[0].DataPoints.Clear()` hogy eltávolítsa az összes adatpontot egy sorozatból.
-2. **Lehetséges több diagramot is módosítani egy prezentáción belül?**
-   - Feltétlenül! Végigjárhatod a diákat és az alakzatgyűjteményeket, hogy hozzáférhess és módosíthasd az egyes diagramokat.
-3. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - A try-catch blokkok segítségével kezelheti a fájlhozzáféréssel vagy érvénytelen formátumokkal kapcsolatos hibákat.
-4. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**
-   - Győződjön meg arról, hogy a fejlesztői környezet támogatja a .NET Framework 4.5-ös vagy újabb verzióját, és elegendő memóriával rendelkezik a nagyméretű prezentációkhoz.
-5. **Használhatom az Aspose.Slides-t egy webes alkalmazásban?**
-   - Igen, teljes mértékben kompatibilis az ASP.NET alkalmazásokkal, lehetővé téve a szerveroldali prezentációs manipulációkat.
+
+**Törölhetem az összes adatpontot egyszerre?**  
+Igen, használom `chart.ChartData.Series[0].DataPoints.Clear()` hogy eltávolítsa az összes adatpontot egy sorozatból.
+
+**Lehetséges több diagramot is módosítani egy prezentáción belül?**  
+Feltétlenül! Végigjárhatod a diákat és az alakzatgyűjteményeket, hogy hozzáférhess és módosíthasd az egyes diagramokat.
+
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+A try-catch blokkok segítségével kezelheti a fájlhozzáféréssel vagy érvénytelen formátumokkal kapcsolatos hibákat.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Győződjön meg arról, hogy a fejlesztői környezet támogatja a .NET Framework 4.5-ös vagy újabb verzióját, és elegendő memóriával rendelkezik a nagyméretű prezentációkhoz.
+
+**Használhatom az Aspose.Slides-t egy webes alkalmazásban?**  
+Igen, teljes mértékben kompatibilis az ASP.NET alkalmazásokkal, lehetővé téve a szerveroldali prezentációs manipulációkat.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók elérhetők a következő címen: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/).

@@ -137,16 +137,21 @@ Je hebt geleerd hoe je HTML-headers kunt aanpassen en lettertypen kunt insluiten
 Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project!
 
 ## FAQ-sectie
-1. **Kan ik deze aanpak gebruiken in een webapplicatie?** 
-   Ja, u kunt deze technieken integreren in ASP.NET-toepassingen voor dynamische HTML-conversie.
-2. **Wat moet ik doen als het pad naar mijn CSS-bestand onjuist is?**
-   Zorg ervoor dat het pad relatief is ten opzichte van de projectmap of geef een absoluut pad op.
-3. **Hoe ga ik om met verschillende lettertypelicenties?**
-   Controleer de licentieovereenkomst van uw lettertype voordat u het in documenten buiten uw organisatie integreert.
-4. **Is dit compatibel met alle .NET-versies?**
-   Aspose.Slides voor .NET ondersteunt een breed scala aan .NET Framework- en Core-versies, maar controleer altijd de compatibiliteitsmatrix.
-5. **Wat zijn alternatieven voor Aspose.Slides voor het insluiten van lettertypen?**
-   Andere bibliotheken, zoals OpenXML, bieden mogelijk vergelijkbare functionaliteiten, maar met verschillende implementatiebenaderingen.
+
+**Kan ik deze aanpak gebruiken in een webapplicatie?**  
+Ja, u kunt deze technieken integreren in ASP.NET-toepassingen voor dynamische HTML-conversie.
+
+**Wat moet ik doen als het pad naar mijn CSS-bestand onjuist is?**  
+Zorg ervoor dat het pad relatief is ten opzichte van de projectmap of geef een absoluut pad op.
+
+**Hoe ga ik om met verschillende lettertypelicenties?**  
+Controleer de licentieovereenkomst van uw lettertype voordat u het in documenten buiten uw organisatie integreert.
+
+**Is dit compatibel met alle .NET-versies?**  
+Aspose.Slides voor .NET ondersteunt een breed scala aan .NET Framework- en Core-versies, maar controleer altijd de compatibiliteitsmatrix.
+
+**Wat zijn alternatieven voor Aspose.Slides voor het insluiten van lettertypen?**  
+Andere bibliotheken, zoals OpenXML, bieden mogelijk vergelijkbare functionaliteiten, maar met verschillende implementatiebenaderingen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

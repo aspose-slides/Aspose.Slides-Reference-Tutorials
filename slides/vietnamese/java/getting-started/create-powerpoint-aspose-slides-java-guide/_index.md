@@ -163,16 +163,20 @@ Bây giờ bạn đã biết cách tạo, tùy chỉnh và lưu bản trình bà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides cho Java?**
-   - Cài đặt thư viện thông qua Maven/Gradle hoặc tải xuống trực tiếp từ [Trang phát hành của Aspose](https://releases.aspose.com/slides/java/).
-2. **Tôi có thể thêm các hình dạng khác ngoài hình chữ nhật không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình tròn và đường thẳng.
-3. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn đầu ra là chính xác và có thể truy cập được. Kiểm tra các ngoại lệ trong quá trình `save` gọi phương thức.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng không sử dụng và quản lý tài nguyên cẩn thận.
-5. **Có bất kỳ chi phí cấp phép nào cho Aspose.Slides không?**
-   - Có bản dùng thử miễn phí, nhưng phải mua hoặc tạm thời mua giấy phép để tiếp tục sử dụng.
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides cho Java?**  
+Cài đặt thư viện thông qua Maven/Gradle hoặc tải xuống trực tiếp từ [Trang phát hành của Aspose](https://releases.aspose.com/slides/java/).
+
+**Tôi có thể thêm các hình dạng khác ngoài hình chữ nhật không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình tròn và đường thẳng.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn đầu ra là chính xác và có thể truy cập được. Kiểm tra các ngoại lệ trong quá trình `save` gọi phương thức.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng không sử dụng và quản lý tài nguyên cẩn thận.
+
+**Có bất kỳ chi phí cấp phép nào cho Aspose.Slides không?**  
+Có bản dùng thử miễn phí, nhưng phải mua hoặc tạm thời mua giấy phép để tiếp tục sử dụng.
 
 ## Tài nguyên
 

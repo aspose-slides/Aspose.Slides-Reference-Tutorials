@@ -153,11 +153,20 @@ Opanowałeś już proces konwersji FODP na PPTX i z powrotem za pomocą Aspose.S
 
 ## Sekcja FAQ
 
-1. **Czym jest FODP?** Frame OpenDocument Presentation (FODP) to otwarty standardowy format prezentacji, opracowany jako część pakietu ODF.
-2. **Czy mogę konwertować inne formaty za pomocą Aspose.Slides?** Tak, Aspose.Slides obsługuje różne formaty, w tym PDF, TIFF i obrazy.
-3. **Jak skutecznie prowadzić duże prezentacje?** Rozważ podzielenie dłuższych prezentacji na mniejsze sekcje, aby zwiększyć konwersję i wydajność.
-4. **Czy istnieje ograniczenie rozmiaru pliku podczas konwersji prezentacji?** Chociaż Aspose.Slides jest programem stabilnym, bardzo duże pliki mogą mieć wpływ na wydajność. Przed konwersją należy rozważyć optymalizację zawartości.
-5. **Gdzie mogę znaleźć więcej materiałów na temat funkcji Aspose.Slides?** Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Czym jest FODP?**  
+Frame OpenDocument Presentation (FODP) to otwarty standardowy format prezentacji, opracowany jako część pakietu ODF.
+
+**Czy mogę konwertować inne formaty za pomocą Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje różne formaty, w tym PDF, TIFF i obrazy.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Rozważ podzielenie dłuższych prezentacji na mniejsze sekcje, aby zwiększyć konwersję i wydajność.
+
+**Czy istnieje ograniczenie rozmiaru pliku podczas konwersji prezentacji?**  
+Chociaż Aspose.Slides jest programem stabilnym, bardzo duże pliki mogą mieć wpływ na wydajność. Przed konwersją należy rozważyć optymalizację zawartości.
+
+**Gdzie mogę znaleźć więcej materiałów na temat funkcji Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

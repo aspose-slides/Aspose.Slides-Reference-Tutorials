@@ -145,16 +145,20 @@ Wij moedigen u aan om met deze technieken te experimenteren in uw projecten!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek om PowerPoint-bestanden programmatisch te bewerken.
-2. **Hoe ga ik om met kapotte links met Aspose.Slides?**
-   - Haal zowel de huidige als de originele URL's op om discrepanties te identificeren.
-3. **Kan ik hyperlinks uit alle dia's tegelijk halen?**
-   - Ja, u kunt indien nodig elke dia en vorm herhalen.
-4. **Is het mogelijk om links programmatisch bij te werken?**
-   - Jazeker, gebruik de API-methoden van Aspose.Slides voor het bijwerken van hyperlinkeigenschappen.
-5. **Wat moet ik doen als mijn licentiebestand ontbreekt?**
-   - U kunt de functies nog steeds uitproberen in de proefmodus, maar er kunnen enkele beperkingen van toepassing zijn.
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek om PowerPoint-bestanden programmatisch te bewerken.
+
+**Hoe ga ik om met kapotte links met Aspose.Slides?**  
+Haal zowel de huidige als de originele URL's op om discrepanties te identificeren.
+
+**Kan ik hyperlinks uit alle dia's tegelijk halen?**  
+Ja, u kunt indien nodig elke dia en vorm herhalen.
+
+**Is het mogelijk om links programmatisch bij te werken?**  
+Jazeker, gebruik de API-methoden van Aspose.Slides voor het bijwerken van hyperlinkeigenschappen.
+
+**Wat moet ik doen als mijn licentiebestand ontbreekt?**  
+U kunt de functies nog steeds uitproberen in de proefmodus, maar er kunnen enkele beperkingen van toepassing zijn.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

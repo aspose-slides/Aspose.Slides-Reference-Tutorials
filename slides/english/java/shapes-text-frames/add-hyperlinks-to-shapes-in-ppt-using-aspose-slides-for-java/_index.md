@@ -181,20 +181,20 @@ You've learned how to add hyperlinks to shapes in PowerPoint using Aspose.Slides
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - It's a library that allows you to work with PowerPoint presentations programmatically using Java.
+**What is Aspose.Slides for Java?**  
+It's a library that allows you to work with PowerPoint presentations programmatically using Java.
 
-2. **How do I add hyperlinks to text in shapes?**
-   - Use the `setHyperlinkClick` method on a portion of text within an AutoShape.
+**How do I add hyperlinks to text in shapes?**  
+Use the `setHyperlinkClick` method on a portion of text within an AutoShape.
 
-3. **Can I link to external URLs?**
-   - Yes, you can set any valid URL as a hyperlink target for your shape's text.
+**Can I link to external URLs?**  
+Yes, you can set any valid URL as a hyperlink target for your shape's text.
 
-4. **What if my presentation isn't saving correctly?**
-   - Ensure the output directory is accessible and writable. Check for exceptions during the save process.
+**What if my presentation isn't saving correctly?**  
+Ensure the output directory is accessible and writable. Check for exceptions during the save process.
 
-5. **How do I manage Aspose.Slides licenses?**
-   - Acquire a temporary or full license via Aspose's website to unlock full features without trial limitations.
+**How do I manage Aspose.Slides licenses?**  
+Acquire a temporary or full license via Aspose's website to unlock full features without trial limitations.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

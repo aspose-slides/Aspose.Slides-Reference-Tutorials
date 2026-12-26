@@ -140,20 +140,20 @@ Denemeye hazır mısınız? Bu teknikleri bir projede uygulayarak başlayın ve 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint dosyalarını program aracılığıyla oluşturmanıza, düzenlemenize ve dönüştürmenize olanak tanıyan bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint dosyalarını program aracılığıyla oluşturmanıza, düzenlemenize ve dönüştürmenize olanak tanıyan bir kütüphane.
 
-2. **Dönüştürme sırasında büyük PPTX dosyalarını nasıl işlerim?**
-   - Medya içeriğini optimize edin ve verimli bellek yönetimi uygulamalarını kullanın.
+**Dönüştürme sırasında büyük PPTX dosyalarını nasıl işlerim?**  
+Medya içeriğini optimize edin ve verimli bellek yönetimi uygulamalarını kullanın.
 
-3. **HTML çıktısını daha fazla özelleştirebilir miyim?**
-   - Evet, özel denetleyicilerin kullanılması HTML çıktısının kapsamlı bir şekilde özelleştirilmesine olanak tanır.
+**HTML çıktısını daha fazla özelleştirebilir miyim?**  
+Evet, özel denetleyicilerin kullanılması HTML çıktısının kapsamlı bir şekilde özelleştirilmesine olanak tanır.
 
-4. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
 
-5. **Bu dönüştürme sürecini toplu modda otomatikleştirmek mümkün müdür?**
-   - Kesinlikle, döngüler veya görev zamanlayıcıları kullanarak birden fazla dosyanın dönüşümünü komut dosyası haline getirebilirsiniz.
+**Bu dönüştürme sürecini toplu modda otomatikleştirmek mümkün müdür?**  
+Kesinlikle, döngüler veya görev zamanlayıcıları kullanarak birden fazla dosyanın dönüşümünü komut dosyası haline getirebilirsiniz.
 
 ## Kaynaklar
 

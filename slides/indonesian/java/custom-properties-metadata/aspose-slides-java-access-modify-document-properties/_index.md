@@ -150,20 +150,21 @@ Anda kini telah menguasai cara mengakses dan memodifikasi properti dokumen mengg
 Pertimbangkan untuk menjelajahi fitur Aspose.Slides yang lebih canggih atau mengintegrasikannya dengan sistem lain untuk lebih menyederhanakan alur kerja Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Slides untuk Java?**
-   - Mulailah dengan menyiapkan perpustakaan di proyek Anda menggunakan Maven, Gradle, atau unduhan langsung seperti dijelaskan di atas.
 
-2. **Bisakah saya mengubah semua jenis properti dokumen?**
-   - Terutama boolean dan beberapa properti metadata dapat dimodifikasi; properti hanya-baca tidak dapat diubah secara langsung.
+**Bagaimana cara memulai dengan Aspose.Slides untuk Java?**  
+Mulailah dengan menyiapkan perpustakaan di proyek Anda menggunakan Maven, Gradle, atau unduhan langsung seperti dijelaskan di atas.
 
-3. **Untuk apa IPresentationInfo digunakan?**
-   - Menyediakan kemampuan tingkat lanjut untuk berinteraksi dengan properti presentasi di luar API standar.
+**Bisakah saya mengubah semua jenis properti dokumen?**  
+Terutama boolean dan beberapa properti metadata dapat dimodifikasi; properti hanya-baca tidak dapat diubah secara langsung.
 
-4. **Apakah Aspose.Slides cocok untuk aplikasi berskala besar?**
-   - Ya, ia dirancang untuk menangani persyaratan tingkat perusahaan secara efisien bila dikelola dengan tepat.
+**Untuk apa IPresentationInfo digunakan?**  
+Menyediakan kemampuan tingkat lanjut untuk berinteraksi dengan properti presentasi di luar API standar.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Java?**
-   - Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan sumber daya terkait lainnya untuk panduan dan dukungan komprehensif.
+**Apakah Aspose.Slides cocok untuk aplikasi berskala besar?**  
+Ya, ia dirancang untuk menangani persyaratan tingkat perusahaan secara efisien bila dikelola dengan tepat.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Java?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan sumber daya terkait lainnya untuk panduan dan dukungan komprehensif.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi API Java Aspose Slides](https://reference.aspose.com/slides/java/)

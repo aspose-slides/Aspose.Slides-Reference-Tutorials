@@ -123,16 +123,20 @@ Bereit zum Ausprobieren? Beginnen Sie mit den bereitgestellten Code-Snippets und
 
 ## FAQ-Bereich
 
-1. **Wie kann ich den Diagrammtyp in Aspose.Slides für .NET ändern?**
-   - Verwenden Sie verschiedene `ChartType` Aufzählungen wie `Bar`, `Pie`, oder `Line`.
-2. **Was passiert, wenn meine Präsentation nicht gespeichert werden kann?**
-   - Stellen Sie sicher, dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
-3. **Kann ich das Erscheinungsbild des Diagramms anpassen?**
-   - Ja, Aspose.Slides ermöglicht die Anpassung von Farben, Beschriftungen und mehr.
-4. **Wo finde ich weitere Dokumentation zu Aspose.Slides für .NET?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/net/).
-5. **Wie gehe ich mit großen Datensätzen in Diagrammen um?**
-   - Teilen Sie die Daten in kleinere Reihen auf oder verwenden Sie eine Datenfilterung.
+**Wie kann ich den Diagrammtyp in Aspose.Slides für .NET ändern?**  
+Verwenden Sie verschiedene `ChartType` Aufzählungen wie `Bar`, `Pie`, oder `Line`.
+
+**Was passiert, wenn meine Präsentation nicht gespeichert werden kann?**  
+Stellen Sie sicher, dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
+
+**Kann ich das Erscheinungsbild des Diagramms anpassen?**  
+Ja, Aspose.Slides ermöglicht die Anpassung von Farben, Beschriftungen und mehr.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Slides für .NET?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/net/).
+
+**Wie gehe ich mit großen Datensätzen in Diagrammen um?**  
+Teilen Sie die Daten in kleinere Reihen auf oder verwenden Sie eine Datenfilterung.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose-Folien für .NET-Referenz](https://reference.aspose.com/slides/net/)

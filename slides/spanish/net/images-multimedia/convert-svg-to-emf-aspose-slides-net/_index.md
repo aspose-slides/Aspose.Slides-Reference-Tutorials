@@ -150,16 +150,20 @@ Ya aprendió a convertir archivos SVG al formato EMF con Aspose.Slides para .NET
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, hay una prueba gratuita disponible. Para ampliar las funciones y usarla con fines comerciales, considere adquirir una licencia.
-2. **¿Cómo puedo manejar archivos SVG grandes de manera eficiente?**
-   - Considere procesar en fragmentos o usar la transmisión para administrar el uso de memoria de manera efectiva.
-3. **¿A qué otros formatos además de EMF puede Aspose.Slides convertir archivos SVG?**
-   - Aspose.Slides admite varios formatos de imágenes y documentos, incluidos PNG, JPEG, PDF y diapositivas de PowerPoint.
-4. **¿Necesito un entorno de desarrollo especial para Aspose.Slides?**
-   - Se requiere un IDE compatible con .NET como Visual Studio, pero la biblioteca funciona en muchas versiones de .NET.
-5. **¿Cuál es la mejor manera de gestionar licencias en entornos de producción?**
-   - Almacene de forma segura sus archivos de licencia y aplíquelos al iniciar la aplicación según la documentación de Aspose.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, hay una prueba gratuita disponible. Para ampliar las funciones y usarla con fines comerciales, considere adquirir una licencia.
+
+**¿Cómo puedo manejar archivos SVG grandes de manera eficiente?**  
+Considere procesar en fragmentos o usar la transmisión para administrar el uso de memoria de manera efectiva.
+
+**¿A qué otros formatos además de EMF puede Aspose.Slides convertir archivos SVG?**  
+Aspose.Slides admite varios formatos de imágenes y documentos, incluidos PNG, JPEG, PDF y diapositivas de PowerPoint.
+
+**¿Necesito un entorno de desarrollo especial para Aspose.Slides?**  
+Se requiere un IDE compatible con .NET como Visual Studio, pero la biblioteca funciona en muchas versiones de .NET.
+
+**¿Cuál es la mejor manera de gestionar licencias en entornos de producción?**  
+Almacene de forma segura sus archivos de licencia y aplíquelos al iniciar la aplicación según la documentación de Aspose.
 
 ## Recursos
 

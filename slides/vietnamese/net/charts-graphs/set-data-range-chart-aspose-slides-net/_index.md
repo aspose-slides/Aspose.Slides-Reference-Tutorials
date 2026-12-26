@@ -116,16 +116,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách lập trình 
 Sẵn sàng triển khai chưa? Hãy thử giải pháp ngay hôm nay và hợp lý hóa các bản cập nhật bài thuyết trình của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Nếu biểu đồ của tôi không có trên trang chiếu đầu tiên thì sao?**
-   - Điều chỉnh chỉ số slide trong `presentation.Slides[index]` theo đó.
-2. **Tôi có thể thiết lập phạm vi cho nhiều biểu đồ cùng một lúc không?**
-   - Có, lặp lại từng đối tượng biểu đồ và áp dụng `SetRange`.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Slides?**
-   - Chia nhỏ dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa logic xử lý của bạn.
-4. **Có thể kết nối Excel trực tiếp với Aspose.Slides không?**
-   - Hiện tại, bạn phải thiết lập phạm vi theo cách thủ công như minh họa ở trên.
-5. **Một số vấn đề thường gặp khi thiết lập phạm vi dữ liệu biểu đồ là gì?**
-   - Các vấn đề thường gặp bao gồm cú pháp phạm vi không chính xác và chỉ số trang chiếu không xác định đúng.
+
+**Nếu biểu đồ của tôi không có trên trang chiếu đầu tiên thì sao?**  
+Điều chỉnh chỉ số slide trong `presentation.Slides[index]` theo đó.
+
+**Tôi có thể thiết lập phạm vi cho nhiều biểu đồ cùng một lúc không?**  
+Có, lặp lại từng đối tượng biểu đồ và áp dụng `SetRange`.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Slides?**  
+Chia nhỏ dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa logic xử lý của bạn.
+
+**Có thể kết nối Excel trực tiếp với Aspose.Slides không?**  
+Hiện tại, bạn phải thiết lập phạm vi theo cách thủ công như minh họa ở trên.
+
+**Một số vấn đề thường gặp khi thiết lập phạm vi dữ liệu biểu đồ là gì?**  
+Các vấn đề thường gặp bao gồm cú pháp phạm vi không chính xác và chỉ số trang chiếu không xác định đúng.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

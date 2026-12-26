@@ -128,20 +128,21 @@ Opanowałeś już wypełnianie kształtów jednolitymi kolorami za pomocą Aspos
 - Poznaj bardziej zaawansowane funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak dynamicznie zmieniać kolor kształtu na podstawie danych?**
-   - Wykorzystaj logikę warunkową w kodzie C#, aby programowo przypisywać kolory na podstawie określonych kryteriów lub wartości zbioru danych.
 
-2. **Czy Aspose.Slides można zintegrować z innymi aplikacjami .NET?**
-   - Oczywiście! Aspose.Slides można bezproblemowo zintegrować z różnymi projektami .NET, zwiększając funkcjonalności, takie jak zautomatyzowane systemy raportowania i narzędzia edukacyjne.
+**Jak dynamicznie zmieniać kolor kształtu na podstawie danych?**  
+Wykorzystaj logikę warunkową w kodzie C#, aby programowo przypisywać kolory na podstawie określonych kryteriów lub wartości zbioru danych.
 
-3. **Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**
-   - Upewnij się, że ścieżka do pliku jest prawidłowa i dostępna. Sprawdź, czy masz wystarczające uprawnienia do zapisywania plików w określonym katalogu.
+**Czy Aspose.Slides można zintegrować z innymi aplikacjami .NET?**  
+Oczywiście! Aspose.Slides można bezproblemowo zintegrować z różnymi projektami .NET, zwiększając funkcjonalności, takie jak zautomatyzowane systemy raportowania i narzędzia edukacyjne.
 
-4. **Jak zastosować różne kolory do wielu kształtów na slajdzie?**
-   - Przeanalizuj każdy kształt na slajdzie, stosując unikalne wypełnienia kolorem zgodnie ze swoimi wymaganiami, używając pętli i instrukcji warunkowych.
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i dostępna. Sprawdź, czy masz wystarczające uprawnienia do zapisywania plików w określonym katalogu.
 
-5. **Czy Aspose.Slides obsługuje wypełnienia gradientowe i wzorzyste?**
-   - Tak! Odkryj `FillType.Gradient` Lub `FillType.Pattern` aby zastosować bardziej złożone style wypełnień wykraczające poza jednolite kolory.
+**Jak zastosować różne kolory do wielu kształtów na slajdzie?**  
+Przeanalizuj każdy kształt na slajdzie, stosując unikalne wypełnienia kolorem zgodnie ze swoimi wymaganiami, używając pętli i instrukcji warunkowych.
+
+**Czy Aspose.Slides obsługuje wypełnienia gradientowe i wzorzyste?**  
+Tak! Odkryj `FillType.Gradient` Lub `FillType.Pattern` aby zastosować bardziej złożone style wypełnień wykraczające poza jednolite kolory.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

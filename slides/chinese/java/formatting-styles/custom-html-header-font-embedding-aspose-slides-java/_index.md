@@ -171,11 +171,14 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 一个允许您在 Java 应用程序中以编程方式管理 PowerPoint 演示文稿的库。
-2. **如何设置临时测试许可证？**
-   - 访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
-3. **我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-   - 是的，Aspose 为 .NET、C++、PHP、Python、Android、Node.js 等提供库。
-4. **如果转换后我的字体无法正确显示怎么办？**
-   - 确保字体文件可访问且正确引用。
+**什么是 Aspose.Slides for Java？**  
+一个允许您在 Java 应用程序中以编程方式管理 PowerPoint 演示文稿的库。
+
+**如何设置临时测试许可证？**  
+访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，Aspose 为 .NET、C++、PHP、Python、Android、Node.js 等提供库。
+
+**如果转换后我的字体无法正确显示怎么办？**  
+确保字体文件可访问且正确引用。

@@ -138,20 +138,20 @@ Probeer deze stappen vandaag nog uit en verbeter uw presentatie!
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw project toe te voegen.
 
-2. **Kan ik deze functie gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met de gratis proefperiode om de mogelijkheden ervan uit te proberen.
+**Kan ik deze functie gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met de gratis proefperiode om de mogelijkheden ervan uit te proberen.
 
-3. **Welke audioformaten worden ondersteund?**
-   - Aspose.Slides ondersteunt veelgebruikte audioformaten zoals WAV en MP3.
+**Welke audioformaten worden ondersteund?**  
+Aspose.Slides ondersteunt veelgebruikte audioformaten zoals WAV en MP3.
 
-4. **Hoe los ik problemen met het afspelen van presentaties op?**
-   - Controleer de bestandspaden en machtigingen, zorg dat het juiste audioformaat wordt gebruikt en controleer of de presentatie-instellingen overeenkomen met het gewenste resultaat.
+**Hoe los ik problemen met het afspelen van presentaties op?**  
+Controleer de bestandspaden en machtigingen, zorg dat het juiste audioformaat wordt gebruikt en controleer of de presentatie-instellingen overeenkomen met het gewenste resultaat.
 
-5. **Is het mogelijk om video samen met audioframes in te sluiten?**
-   - Ja, Aspose.Slides biedt de mogelijkheid om beide mediatypen te integreren, waardoor de mogelijkheden voor multimedia-integratie worden uitgebreid.
+**Is het mogelijk om video samen met audioframes in te sluiten?**  
+Ja, Aspose.Slides biedt de mogelijkheid om beide mediatypen te integreren, waardoor de mogelijkheden voor multimedia-integratie worden uitgebreid.
 
 ## Bronnen
 

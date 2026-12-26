@@ -153,20 +153,20 @@ Vous savez maintenant comment utiliser Aspose.Slides pour .NET pour récupérer 
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de gérer des présentations PowerPoint par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la conversion de fichiers.
+**À quoi sert Aspose.Slides pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de gérer des présentations PowerPoint par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la conversion de fichiers.
 
-2. **Comment gérer les formats non pris en charge dans Aspose.Slides ?**
-   - Utilisez le `LoadFormat.Unknown` cas pour gérer ou enregistrer les fichiers qui ne correspondent pas aux formats reconnus.
+**Comment gérer les formats non pris en charge dans Aspose.Slides ?**  
+Utilisez le `LoadFormat.Unknown` cas pour gérer ou enregistrer les fichiers qui ne correspondent pas aux formats reconnus.
 
-3. **Aspose.Slides peut-il convertir des formats de présentation ?**
-   - Oui, il prend en charge la conversion entre différents formats comme PPTX en PDF et vice versa.
+**Aspose.Slides peut-il convertir des formats de présentation ?**  
+Oui, il prend en charge la conversion entre différents formats comme PPTX en PDF et vice versa.
 
-4. **Que dois-je faire si je rencontre des problèmes de performances ?**
-   - Optimisez votre code en gérant efficacement les ressources et en utilisant des techniques de traitement des données efficaces fournies par la bibliothèque.
+**Que dois-je faire si je rencontre des problèmes de performances ?**  
+Optimisez votre code en gérant efficacement les ressources et en utilisant des techniques de traitement des données efficaces fournies par la bibliothèque.
 
-5. **Comment puis-je étendre cette fonctionnalité à différents types de fichiers ?**
-   - Explorez la documentation Aspose.Slides pour gérer des formats supplémentaires et intégrer des fonctionnalités plus avancées dans votre application.
+**Comment puis-je étendre cette fonctionnalité à différents types de fichiers ?**  
+Explorez la documentation Aspose.Slides pour gérer des formats supplémentaires et intégrer des fonctionnalités plus avancées dans votre application.
 
 ## Ressources
 

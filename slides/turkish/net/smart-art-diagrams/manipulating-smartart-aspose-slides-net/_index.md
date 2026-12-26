@@ -138,20 +138,21 @@ Aspose.Slides ile çalışırken performansı iyileştirmek için aşağıdakile
 Bu eğitim boyunca, Aspose.Slides kullanarak .NET sunumlarında SmartArt'ı nasıl kullanacağınızı öğrendiniz. Dosyaları yüklemekten gelişmiş çalışmanızı kaydetmeye kadar, bu beceriler daha etkili ve görsel olarak çekici sunumlar oluşturmanızı sağlayacaktır. Kütüphanenin diğer özelliklerini keşfetmeye devam etmek için şurayı ziyaret edin: [belgeleme](https://reference.aspose.com/slides/net/).
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?** 
-   .NET Framework 4.6.1 veya üzerini gerektirir.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   Evet, ancak özellik ve boyut açısından kısıtlamalar var.
+**Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.6.1 veya üzerini gerektirir.
 
-3. **SmartArt şekillerini nasıl döndürebilirim?**
-   Kullanın `Rotation` SmartArt nesnesi içindeki bir şeklin özelliği.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak özellik ve boyut açısından kısıtlamalar var.
 
-4. **Aspose.Slides'ta birden fazla şekli aynı anda taşımak mümkün müdür?**
-   Doğrudan değil; her şekli tek tek yinelemeniz gerekecek.
+**SmartArt şekillerini nasıl döndürebilirim?**  
+Kullanın `Rotation` SmartArt nesnesi içindeki bir şeklin özelliği.
 
-5. **Genişletilmiş işlevsellik için Aspose.Slides'ı diğer kütüphanelerle entegre edebilir miyim?**
-   Evet, birçok .NET uyumlu kütüphaneyle entegrasyon mümkündür.
+**Aspose.Slides'ta birden fazla şekli aynı anda taşımak mümkün müdür?**  
+Doğrudan değil; her şekli tek tek yinelemeniz gerekecek.
+
+**Genişletilmiş işlevsellik için Aspose.Slides'ı diğer kütüphanelerle entegre edebilir miyim?**  
+Evet, birçok .NET uyumlu kütüphaneyle entegrasyon mümkündür.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

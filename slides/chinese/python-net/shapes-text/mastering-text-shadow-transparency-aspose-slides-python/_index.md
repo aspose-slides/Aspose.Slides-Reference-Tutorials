@@ -126,16 +126,21 @@ pres.save('YOUR_OUTPUT_DIRECTORY/text_transparency_out.pptx', slides.export.Save
 **行动呼吁**：深入了解 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 立即开始创建更具活力的演示文稿！
 
 ## 常见问题解答部分
-1. **我可以应用不同的透明度级别吗？**
-   - 是的，调整 alpha 值 `Color.from_argb` 设置任何所需的透明度级别。
-2. **如何使用此功能管理多张幻灯片？**
-   - 使用循环遍历每张幻灯片 `for slide in pres。slides`.
-3. **如果我的文本没有阴影怎么办？**
-   - 在以编程方式应用更改之前，请确保您的文本已通过 PowerPoint 界面启用阴影效果。
-4. **有没有办法自动批量处理演示文稿？**
-   - 是的，使用 Python 中的循环和文件处理编写批处理操作脚本。
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求社区帮助或直接联系 Aspose。
+
+**我可以应用不同的透明度级别吗？**  
+是的，调整 alpha 值 `Color.from_argb` 设置任何所需的透明度级别。
+
+**如何使用此功能管理多张幻灯片？**  
+使用循环遍历每张幻灯片 `for slide in pres。slides`.
+
+**如果我的文本没有阴影怎么办？**  
+在以编程方式应用更改之前，请确保您的文本已通过 PowerPoint 界面启用阴影效果。
+
+**有没有办法自动批量处理演示文稿？**  
+是的，使用 Python 中的循环和文件处理编写批处理操作脚本。
+
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求社区帮助或直接联系 Aspose。
 
 ## 资源
 - **文档**：了解更多信息 [Aspose 文档](https://reference.aspose.com/slides/python-net/)

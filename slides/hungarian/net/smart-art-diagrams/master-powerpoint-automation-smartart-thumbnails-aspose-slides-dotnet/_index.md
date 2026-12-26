@@ -134,20 +134,20 @@ Készen állsz arra, hogy a PowerPoint automatizálási készségeidet a követk
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, módosítását és konvertálását.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, módosítását és konvertálását.
 
-2. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, több platformot is támogat, beleértve a Java-t, a C++-t és egyebeket.
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, több platformot is támogat, beleértve a Java-t, a C++-t és egyebeket.
 
-3. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációs fájlokat?**
-   - memóriahasználat kezeléséhez és a feldolgozási idők optimalizálásához használja az ajánlott teljesítménynövelő tippeket.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációs fájlokat?**  
+memóriahasználat kezeléséhez és a feldolgozási idők optimalizálásához használja az ajánlott teljesítménynövelő tippeket.
 
-4. **Milyen SmartArt-elrendezések érhetők el az Aspose.Slides-ban?**
-   - Számos elrendezés, mint például a BasicCycle, a BlockList stb., felhasználható a különféle tervezési igényekhez.
+**Milyen SmartArt-elrendezések érhetők el az Aspose.Slides-ban?**  
+Számos elrendezés, mint például a BasicCycle, a BlockList stb., felhasználható a különféle tervezési igényekhez.
 
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogassa meg a hivatalos [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) és fórumokon további segítségért.
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogassa meg a hivatalos [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) és fórumokon további segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -123,16 +123,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tập tin PowerPoint theo chương trình.
-2. **Tôi có thể trích xuất âm thanh từ bất kỳ siêu liên kết nào trong một slide không?**
-   - Chỉ khi siêu liên kết chứa dữ liệu âm thanh.
-3. **Sử dụng Aspose.Slides có mất phí không?**
-   - Có, nhưng bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
-4. **Những định dạng tệp nào được hỗ trợ để lưu âm thanh đã trích xuất?**
-   - Chủ yếu là MP3; có thể cần phải chuyển đổi tùy theo nhu cầu của bạn.
-5. **Tôi có thể trích xuất các loại phương tiện khác bằng phương pháp này không?**
-   - Phương pháp này dành riêng cho âm thanh được liên kết thông qua siêu liên kết.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các tập tin PowerPoint theo chương trình.
+
+**Tôi có thể trích xuất âm thanh từ bất kỳ siêu liên kết nào trong một slide không?**  
+Chỉ khi siêu liên kết chứa dữ liệu âm thanh.
+
+**Sử dụng Aspose.Slides có mất phí không?**  
+Có, nhưng bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
+
+**Những định dạng tệp nào được hỗ trợ để lưu âm thanh đã trích xuất?**  
+Chủ yếu là MP3; có thể cần phải chuyển đổi tùy theo nhu cầu của bạn.
+
+**Tôi có thể trích xuất các loại phương tiện khác bằng phương pháp này không?**  
+Phương pháp này dành riêng cho âm thanh được liên kết thông qua siêu liên kết.
 
 ## Tài nguyên
 

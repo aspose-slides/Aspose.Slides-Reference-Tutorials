@@ -129,16 +129,21 @@ Genom att följa den här guiden kan du nu konvertera PowerPoint-presentationer 
 - Integrera konverterade presentationer i befintliga system.
 
 ## FAQ-sektion
-1. **Hur felsöker jag sökvägsfel?**
-   - Se till att sökvägarna är korrekta och tillgängliga från programmets runtime-miljö.
-2. **Vad händer om min HTML-utdata inte innehåller anteckningar?**
-   - Kontrollera `htmlOpt.HtmlFormatter` är inställd på att inkludera dokumentstruktur med anteckningar.
-3. **Kan jag konvertera presentationer i bulk?**
-   - Ja, använd en loop- eller batchbehandling för effektivitet.
-4. **Är Aspose.Slides gratis att använda?**
-   - En gratis provperiod är tillgänglig; långvarig användning kräver köp av licens eller förvärv av tillfällig licens.
-5. **Vilka är vanliga prestandaproblem med stora presentationer?**
-   - Minneshantering och bearbetningstid kan vara utmanande; optimera resurser och överväg asynkrona metoder.
+
+**Hur felsöker jag sökvägsfel?**  
+Se till att sökvägarna är korrekta och tillgängliga från programmets runtime-miljö.
+
+**Vad händer om min HTML-utdata inte innehåller anteckningar?**  
+Kontrollera `htmlOpt.HtmlFormatter` är inställd på att inkludera dokumentstruktur med anteckningar.
+
+**Kan jag konvertera presentationer i bulk?**  
+Ja, använd en loop- eller batchbehandling för effektivitet.
+
+**Är Aspose.Slides gratis att använda?**  
+En gratis provperiod är tillgänglig; långvarig användning kräver köp av licens eller förvärv av tillfällig licens.
+
+**Vilka är vanliga prestandaproblem med stora presentationer?**  
+Minneshantering och bearbetningstid kan vara utmanande; optimera resurser och överväg asynkrona metoder.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

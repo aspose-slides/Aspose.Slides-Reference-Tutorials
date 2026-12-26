@@ -134,20 +134,20 @@ Vervolgens kunt u dieper ingaan op de uitgebreide functies van Aspose.Slides of 
 
 ## FAQ-sectie
 
-1. **Kan ik andere vormen dan rechthoeken roteren?**
-   Ja, u kunt dezelfde rotatielogica toepassen op alle autovormen die door Aspose.Slides worden ondersteund.
+**Kan ik andere vormen dan rechthoeken roteren?**  
+Ja, u kunt dezelfde rotatielogica toepassen op alle autovormen die door Aspose.Slides worden ondersteund.
 
-2. **Wat moet ik doen als mijn presentatiebestand niet correct wordt opgeslagen?**
-   Zorg ervoor dat uw `dataDir` het pad correct en toegankelijk is.
+**Wat moet ik doen als mijn presentatiebestand niet correct wordt opgeslagen?**  
+Zorg ervoor dat uw `dataDir` het pad correct en toegankelijk is.
 
-3. **Hoe draai ik een vorm naar een willekeurige hoek?**
-   Stel de `Rotation` eigenschap naar elke gewenste waarde in graden.
+**Hoe draai ik een vorm naar een willekeurige hoek?**  
+Stel de `Rotation` eigenschap naar elke gewenste waarde in graden.
 
-4. **Is Aspose.Slides voor .NET geschikt voor grote presentaties?**
-   Ja, maar overweeg de eerder genoemde technieken voor prestatie-optimalisatie.
+**Is Aspose.Slides voor .NET geschikt voor grote presentaties?**  
+Ja, maar overweeg de eerder genoemde technieken voor prestatie-optimalisatie.
 
-5. **Wat zijn enkele alternatieven voor Aspose.Slides?**
-   Bibliotheken zoals OpenXML SDK of Microsoft Interop kunnen ook PowerPoint-bestanden bewerken met verschillende benaderingen en instellingen.
+**Wat zijn enkele alternatieven voor Aspose.Slides?**  
+Bibliotheken zoals OpenXML SDK of Microsoft Interop kunnen ook PowerPoint-bestanden bewerken met verschillende benaderingen en instellingen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

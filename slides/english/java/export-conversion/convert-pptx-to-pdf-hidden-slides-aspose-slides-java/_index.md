@@ -144,16 +144,20 @@ Implement this solution in your next project. If you encounter any issues, reach
 
 ## FAQ Section
 
-1. **How do I include only specific hidden slides?**
-   - Aspose.Slides allows enabling all hidden slides globally. For selective inclusion, consider manual slide management.
-2. **Can this process be automated in batch mode?**
-   - Yes, automate the conversion of multiple PPTX files by iterating through a directory and applying the same logic to each file.
-3. **What if I encounter licensing issues during evaluation?**
-   - Ensure your license is correctly set up using `License` class or consider obtaining a temporary license for full access.
-4. **How can I customize PDF output quality?**
-   - Explore other `PdfOptions` settings like JPEG quality and compliance level to tailor the output as needed.
-5. **Are there limitations on file size when converting slides?**
-   - Aspose.Slides handles large files efficiently, but always ensure your system has sufficient resources for optimal performance.
+**How do I include only specific hidden slides?**  
+Aspose.Slides allows enabling all hidden slides globally. For selective inclusion, consider manual slide management.
+
+**Can this process be automated in batch mode?**  
+Yes, automate the conversion of multiple PPTX files by iterating through a directory and applying the same logic to each file.
+
+**What if I encounter licensing issues during evaluation?**  
+Ensure your license is correctly set up using `License` class or consider obtaining a temporary license for full access.
+
+**How can I customize PDF output quality?**  
+Explore other `PdfOptions` settings like JPEG quality and compliance level to tailor the output as needed.
+
+**Are there limitations on file size when converting slides?**  
+Aspose.Slides handles large files efficiently, but always ensure your system has sufficient resources for optimal performance.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

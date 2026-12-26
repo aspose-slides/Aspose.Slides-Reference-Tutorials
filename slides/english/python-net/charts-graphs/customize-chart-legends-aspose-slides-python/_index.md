@@ -120,16 +120,21 @@ In this tutorial, you've learned how to customize chart legends in PowerPoint pr
 Next steps include exploring other Aspose.Slides features or diving deeper into Python's data visualization capabilities. Try implementing these techniques in your next project!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - It's a library that allows manipulation of PowerPoint presentations programmatically using Python.
-2. **How do I install Aspose.Slides for Python?**
-   - Use pip: `pip install aspose.slides`.
-3. **Can I use this on multiple chart types?**
-   - Yes, the customization techniques apply to various chart types available in Aspose.Slides.
-4. **What if my legend customization doesn't appear correctly?**
-   - Double-check your fraction calculations and ensure that no parameter exceeds chart dimensions.
-5. **Where can I find more resources on Aspose.Slides for Python?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for detailed guides and API references.
+
+**What is Aspose.Slides for Python?**  
+It's a library that allows manipulation of PowerPoint presentations programmatically using Python.
+
+**How do I install Aspose.Slides for Python?**  
+Use pip: `pip install aspose.slides`.
+
+**Can I use this on multiple chart types?**  
+Yes, the customization techniques apply to various chart types available in Aspose.Slides.
+
+**What if my legend customization doesn't appear correctly?**  
+Double-check your fraction calculations and ensure that no parameter exceeds chart dimensions.
+
+**Where can I find more resources on Aspose.Slides for Python?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for detailed guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Reference](https://reference.aspose.com/slides/python-net/)

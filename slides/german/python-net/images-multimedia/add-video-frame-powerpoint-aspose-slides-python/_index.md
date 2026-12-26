@@ -169,16 +169,21 @@ Sie haben nun gelernt, wie Sie einen Videorahmen zu einer PowerPoint-Folie hinzu
 Wagen Sie den Sprung und beginnen Sie mit der Implementierung dieser Verbesserungen in Ihrer nächsten Präsentation!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen mit Python.
-2. **Wie gehe ich mit Aspose.Slides mit großen Videodateien um?**
-   - Optimieren Sie die Größe der Videodatei und verwenden Sie effiziente Speicherverwaltungstechniken.
-3. **Kann ich einer einzelnen Folie mehrere Videos hinzufügen?**
-   - Ja, Sie können bei Bedarf mehrere Videobilder hinzufügen, indem Sie anrufen `add_video_frame` wiederholt.
-4. **Wie gehe ich mit der Videolizenzierung in Präsentationen um?**
-   - Stellen Sie sicher, dass alle verwendeten Multimediainhalte den entsprechenden Urheberrechts- und Nutzungsrichtlinien entsprechen.
-5. **Kann Aspose.Slides in Webanwendungen integriert werden?**
-   - Ja, es kann in Python-basierte Backends integriert werden, um Präsentationen im Handumdrehen zu generieren.
+
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen mit Python.
+
+**Wie gehe ich mit Aspose.Slides mit großen Videodateien um?**  
+Optimieren Sie die Größe der Videodatei und verwenden Sie effiziente Speicherverwaltungstechniken.
+
+**Kann ich einer einzelnen Folie mehrere Videos hinzufügen?**  
+Ja, Sie können bei Bedarf mehrere Videobilder hinzufügen, indem Sie anrufen `add_video_frame` wiederholt.
+
+**Wie gehe ich mit der Videolizenzierung in Präsentationen um?**  
+Stellen Sie sicher, dass alle verwendeten Multimediainhalte den entsprechenden Urheberrechts- und Nutzungsrichtlinien entsprechen.
+
+**Kann Aspose.Slides in Webanwendungen integriert werden?**  
+Ja, es kann in Python-basierte Backends integriert werden, um Präsentationen im Handumdrehen zu generieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

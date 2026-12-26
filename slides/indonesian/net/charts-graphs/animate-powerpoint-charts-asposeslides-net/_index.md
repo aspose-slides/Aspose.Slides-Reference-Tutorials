@@ -141,16 +141,22 @@ Menganimasikan bagan dalam presentasi PowerPoint menggunakan Aspose.Slides for .
 ### Ajakan Bertindak
 Siap membawa presentasi PowerPoint Anda ke tingkat berikutnya? Terapkan teknik-teknik ini dalam proyek Anda berikutnya dan lihat bagaimana animasi dapat mengubah diagram Anda!
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**
-   - Instal menggunakan NuGet seperti yang dijelaskan di atas, dan dapatkan lisensi dari situs web mereka.
-2. **Bisakah saya menganimasikan semua jenis bagan di PowerPoint menggunakan Aspose.Slides?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bagan untuk animasi.
-3. **Bagaimana jika presentasi saya memiliki beberapa bagan dalam satu slide?**
-   - Akses mereka dengan mengulangi `shapes` pengumpulan dan pemeriksaan jenisnya.
-4. **Bagaimana saya dapat menyesuaikan animasi lebih lanjut?**
-   - Jelajahi dokumentasi Aspose.Slides untuk menemukan efek tambahan dan opsi penyesuaian.
-5. **Apakah Aspose.Slides untuk .NET kompatibel dengan semua versi PowerPoint?**
-   - Ini mendukung versi terbaru, tetapi periksa [dokumentasi resmi](https://reference.aspose.com/slides/net/) untuk rincian spesifik.
+
+**Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**  
+Instal menggunakan NuGet seperti yang dijelaskan di atas, dan dapatkan lisensi dari situs web mereka.
+
+**Bisakah saya menganimasikan semua jenis bagan di PowerPoint menggunakan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung berbagai jenis bagan untuk animasi.
+
+**Bagaimana jika presentasi saya memiliki beberapa bagan dalam satu slide?**  
+Akses mereka dengan mengulangi `shapes` pengumpulan dan pemeriksaan jenisnya.
+
+**Bagaimana saya dapat menyesuaikan animasi lebih lanjut?**  
+Jelajahi dokumentasi Aspose.Slides untuk menemukan efek tambahan dan opsi penyesuaian.
+
+**Apakah Aspose.Slides untuk .NET kompatibel dengan semua versi PowerPoint?**  
+Ini mendukung versi terbaru, tetapi periksa [dokumentasi resmi](https://reference.aspose.com/slides/net/) untuk rincian spesifik.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi kemampuan penuh di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 - **Unduh Aspose.Slides**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/net/).

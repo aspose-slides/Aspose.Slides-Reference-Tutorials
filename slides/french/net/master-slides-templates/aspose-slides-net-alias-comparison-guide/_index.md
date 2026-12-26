@@ -116,16 +116,21 @@ Vous maîtrisez maintenant la comparaison des alias `EffectTypes` Utilisation d'
 Essayez d’implémenter cette solution dans vos propres présentations dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment savoir si un EffectType est un alias ?**
-   - Consultez la documentation Aspose.Slides pour obtenir une liste des alias associés à chaque `EffectType`.
-2. **Puis-je utiliser n’importe quelle version de .NET avec Aspose.Slides ?**
-   - Oui, mais assurez-vous de la compatibilité en vérifiant les exigences spécifiques dans la documentation.
-3. **Que faire si ma comparaison d’alias ne fonctionne pas comme prévu ?**
-   - Vérifiez que votre bibliothèque Aspose.Slides est à jour et correctement configurée.
-4. **Comment puis-je obtenir de l'assistance pour les fonctionnalités avancées ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir des conseils d'experts.
-5. **L’utilisation de plusieurs alias a-t-elle un impact sur les performances ?**
-   - L'utilisation d'alias en elle-même n'a pas d'impact sur les performances ; cependant, optimisez votre code et la gestion des ressources pour maintenir l'efficacité.
+
+**Comment savoir si un EffectType est un alias ?**  
+Consultez la documentation Aspose.Slides pour obtenir une liste des alias associés à chaque `EffectType`.
+
+**Puis-je utiliser n’importe quelle version de .NET avec Aspose.Slides ?**  
+Oui, mais assurez-vous de la compatibilité en vérifiant les exigences spécifiques dans la documentation.
+
+**Que faire si ma comparaison d’alias ne fonctionne pas comme prévu ?**  
+Vérifiez que votre bibliothèque Aspose.Slides est à jour et correctement configurée.
+
+**Comment puis-je obtenir de l'assistance pour les fonctionnalités avancées ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir des conseils d'experts.
+
+**L’utilisation de plusieurs alias a-t-elle un impact sur les performances ?**  
+L'utilisation d'alias en elle-même n'a pas d'impact sur les performances ; cependant, optimisez votre code et la gestion des ressources pour maintenir l'efficacité.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

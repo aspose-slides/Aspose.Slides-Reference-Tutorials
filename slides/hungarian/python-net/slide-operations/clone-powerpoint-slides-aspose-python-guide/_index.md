@@ -145,16 +145,20 @@ Gratulálunk! Megtanultad, hogyan klónozhatsz egy diát az egyik prezentációb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár PowerPoint fájlok programozott kezeléséhez Pythonban.
-2. **Hogyan kezelhetem az Aspose.Slides licencelését?**
-   - Kezdj egy ingyenes próbaverzióval, kérj ideiglenes licencet, vagy vásárolj egyet az igényeidnek megfelelően.
-3. **Több diát is klónozhatok egyszerre?**
-   - Igen, haladjon végig a diagyűjteményen, és használja `insert_clone` minden kívánt diához.
-4. **Mi van, ha a klónozott diám nem a várt helyen jelenik meg?**
-   - Ellenőrizze, hogy nulla alapú indexelést használ-e a pozíciók megadásakor.
-5. **Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-   - Igen, a PowerPoint formátumok széles skáláját támogatja.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár PowerPoint fájlok programozott kezeléséhez Pythonban.
+
+**Hogyan kezelhetem az Aspose.Slides licencelését?**  
+Kezdj egy ingyenes próbaverzióval, kérj ideiglenes licencet, vagy vásárolj egyet az igényeidnek megfelelően.
+
+**Több diát is klónozhatok egyszerre?**  
+Igen, haladjon végig a diagyűjteményen, és használja `insert_clone` minden kívánt diához.
+
+**Mi van, ha a klónozott diám nem a várt helyen jelenik meg?**  
+Ellenőrizze, hogy nulla alapú indexelést használ-e a pozíciók megadásakor.
+
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+Igen, a PowerPoint formátumok széles skáláját támogatja.
 
 ## Erőforrás
 

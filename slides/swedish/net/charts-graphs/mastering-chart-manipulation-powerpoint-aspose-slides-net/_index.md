@@ -138,16 +138,21 @@ Du borde nu vara bekväm med att extrahera diagrambilder och lägga till olika t
 Utforska andra funktioner som bildövergångar eller animationer för att ytterligare förbättra dina presentationer. Överväg att integrera dessa funktioner i en större applikation för automatiserad rapportgenerering.
 
 ## FAQ-sektion
-1. **Kan jag extrahera bilder från diagram på vilken bild som helst?**
-   - Ja, så länge diagrammet är tillgängligt i kod med hjälp av lämpliga index.
-2. **Hur väljer jag mellan olika diagramtyper?**
-   - Välj baserat på behoven av datarepresentation – stapeldiagram för jämförelser, cirkeldiagram för proportioner.
-3. **Finns det en gräns för hur många diagram som kan läggas till?**
-   - I praktiken begränsas det av presentationens filstorlek och prestandaaspekter.
-4. **Hur felsöker jag vanliga problem med diagramutvinning?**
-   - Se till att diagrammet inte är låst eller skyddat i PowerPoint-inställningarna innan du försöker extrahera det.
-5. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Den hanterar de flesta scenarier bra, men för mycket stora filer kan du överväga att optimera genom att bearbeta bilderna individuellt.
+
+**Kan jag extrahera bilder från diagram på vilken bild som helst?**  
+Ja, så länge diagrammet är tillgängligt i kod med hjälp av lämpliga index.
+
+**Hur väljer jag mellan olika diagramtyper?**  
+Välj baserat på behoven av datarepresentation – stapeldiagram för jämförelser, cirkeldiagram för proportioner.
+
+**Finns det en gräns för hur många diagram som kan läggas till?**  
+I praktiken begränsas det av presentationens filstorlek och prestandaaspekter.
+
+**Hur felsöker jag vanliga problem med diagramutvinning?**  
+Se till att diagrammet inte är låst eller skyddat i PowerPoint-inställningarna innan du försöker extrahera det.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Den hanterar de flesta scenarier bra, men för mycket stora filer kan du överväga att optimera genom att bearbeta bilderna individuellt.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides .NET-referens](https://reference.aspose.com/slides/net/)

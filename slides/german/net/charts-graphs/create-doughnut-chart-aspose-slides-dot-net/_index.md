@@ -141,20 +141,20 @@ Bereit zum Ausprobieren? Gehen Sie zum Ressourcenbereich unten und fangen Sie an
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für .NET verwendet?**  
-   Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen.
+**Wofür wird Aspose.Slides für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen.
 
-2. **Wie kann ich die Farbe der Donutsegmente ändern?**  
-   Verwenden `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` um die Fülleigenschaften anzupassen.
+**Wie kann ich die Farbe der Donutsegmente ändern?**  
+Verwenden `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` um die Fülleigenschaften anzupassen.
 
-3. **Kann ich mehrere Diagramme in einer Präsentation erstellen?**  
-   Ja, fügen Sie so viele Diagramme wie nötig hinzu, indem Sie die Schritte zur Diagrammerstellung auf verschiedenen Folien oder Positionen wiederholen.
+**Kann ich mehrere Diagramme in einer Präsentation erstellen?**  
+Ja, fügen Sie so viele Diagramme wie nötig hinzu, indem Sie die Schritte zur Diagrammerstellung auf verschiedenen Folien oder Positionen wiederholen.
 
-4. **Wie lizenziere ich Aspose.Slides für .NET für die kommerzielle Nutzung?**  
-   Erwerben Sie eine Lizenz über die offizielle Aspose-Website, um es kommerziell zu nutzen.
+**Wie lizenziere ich Aspose.Slides für .NET für die kommerzielle Nutzung?**  
+Erwerben Sie eine Lizenz über die offizielle Aspose-Website, um es kommerziell zu nutzen.
 
-5. **Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**  
-   Überprüfen Sie die Dateipfadberechtigungen und stellen Sie sicher, dass Ihre Projektreferenzen auf dem neuesten Stand sind.
+**Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Überprüfen Sie die Dateipfadberechtigungen und stellen Sie sicher, dass Ihre Projektreferenzen auf dem neuesten Stand sind.
 
 ## Ressourcen
 

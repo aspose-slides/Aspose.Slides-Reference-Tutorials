@@ -125,16 +125,20 @@ Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın ek özellikleri
 
 ## SSS Bölümü
 
-1. **PowerPoint'te eğim efekti nedir?**
-   - Pah, derinlik katarak şekillerin üç boyutlu görünmesini sağlar.
-2. **Bu teknikleri tüm slayt tiplerine uygulayabilir miyim?**
-   - Evet, eğer şekil 3D biçimlendirme özelliklerini destekliyorsa.
-3. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Değerlendirme için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Sadece gerekli öğeleri işleyin ve bellek kullanımını etkili bir şekilde yönetin.
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/).
+**PowerPoint'te eğim efekti nedir?**  
+Pah, derinlik katarak şekillerin üç boyutlu görünmesini sağlar.
+
+**Bu teknikleri tüm slayt tiplerine uygulayabilir miyim?**  
+Evet, eğer şekil 3D biçimlendirme özelliklerini destekliyorsa.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Değerlendirme için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Sadece gerekli öğeleri işleyin ve bellek kullanımını etkili bir şekilde yönetin.
+
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları .NET Belgeleri](https://reference.aspose.com/slides/net/)

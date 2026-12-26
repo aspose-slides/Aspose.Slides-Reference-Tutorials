@@ -159,16 +159,21 @@ Bij het werken met Aspose.Slides:
 Je beheerst nu het maken en aanpassen van cirkeldiagrammen met Aspose.Slides voor Java. Van het initialiseren van je omgeving tot het opslaan van verzorgde presentaties, deze vaardigheden zullen je mogelijkheden voor datavisualisatie naar een hoger niveau tillen. Blijf de uitgebreide functies van Aspose.Slides verkennen om je projecten verder te verbeteren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het bewerken van PowerPoint-bestanden in Java.
-2. **Hoe vraag ik een licentie aan voor Aspose.Slides?**
-   - Gebruik de `setLicense` methode met het pad naar uw licentiebestand.
-3. **Kan ik naast cirkeldiagrammen ook andere grafiektypen aanpassen?**
-   - Ja, Aspose.Slides ondersteunt verschillende grafiektypen, waaronder staaf-, lijn- en spreidingsdiagrammen.
-4. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**
-   - Zorg ervoor dat de uitvoermap schrijfbaar is en controleer op uitzonderingen tijdens opslagbewerkingen.
-5. **Is er ondersteuning beschikbaar voor het oplossen van problemen met Aspose.Slides?**
-   - Ja, bezoek [Aspose Forums](https://forum.aspose.com/c/slides/11) voor hulp.
+
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het bewerken van PowerPoint-bestanden in Java.
+
+**Hoe vraag ik een licentie aan voor Aspose.Slides?**  
+Gebruik de `setLicense` methode met het pad naar uw licentiebestand.
+
+**Kan ik naast cirkeldiagrammen ook andere grafiektypen aanpassen?**  
+Ja, Aspose.Slides ondersteunt verschillende grafiektypen, waaronder staaf-, lijn- en spreidingsdiagrammen.
+
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Zorg ervoor dat de uitvoermap schrijfbaar is en controleer op uitzonderingen tijdens opslagbewerkingen.
+
+**Is er ondersteuning beschikbaar voor het oplossen van problemen met Aspose.Slides?**  
+Ja, bezoek [Aspose Forums](https://forum.aspose.com/c/slides/11) voor hulp.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).

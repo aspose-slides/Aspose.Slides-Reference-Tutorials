@@ -175,9 +175,12 @@ Az útmutató követésével megtanultad, hogyan érheted el, módosíthatod és
 **Következő lépések**Fontolja meg az Aspose.Slides további funkcióinak felfedezését, például a diakezelést vagy a multimédia-kezelést, hogy még magasabb szintre emelje prezentációit.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Ez egy hatékony könyvtár PowerPoint fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához Pythonban.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a teljes hozzáféréshez.
+
+**Mi az Aspose.Slides?**  
+Ez egy hatékony könyvtár PowerPoint fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához Pythonban.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a teljes hozzáféréshez.

@@ -148,16 +148,21 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen of complexere use
 - Ontdek het volledige aanbod van Aspose API's om uw oplossingen voor documentbeheer te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is een SVG-afbeelding?**
-   - Een SVG-bestandsformaat (Scalable Vector Graphics) voor afbeeldingen dat schaalbaar is zonder kwaliteitsverlies. Ideaal voor diagrammen en illustraties.
-2. **Kan ik Aspose.Slides gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor meerdere talen, waaronder Java en C++.
-3. **Hoe ga ik om met externe bronnen in SVG's?**
-   - Implementeer een aangepaste `IExternalResourceResolver` om paden naar externe bronnen, zoals afbeeldingen of stijlbladen, dynamisch op te lossen.
-4. **Wat zijn de beperkingen van het gebruik van SVG's in PowerPoint?**
-   - Hoewel Aspose.Slides de meeste SVG-functies ondersteunt, worden sommige complexe animaties mogelijk niet weergegeven zoals verwacht.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp of raadpleeg hun uitgebreide documentatie.
+
+**Wat is een SVG-afbeelding?**  
+Een SVG-bestandsformaat (Scalable Vector Graphics) voor afbeeldingen dat schaalbaar is zonder kwaliteitsverlies. Ideaal voor diagrammen en illustraties.
+
+**Kan ik Aspose.Slides gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor meerdere talen, waaronder Java en C++.
+
+**Hoe ga ik om met externe bronnen in SVG's?**  
+Implementeer een aangepaste `IExternalResourceResolver` om paden naar externe bronnen, zoals afbeeldingen of stijlbladen, dynamisch op te lossen.
+
+**Wat zijn de beperkingen van het gebruik van SVG's in PowerPoint?**  
+Hoewel Aspose.Slides de meeste SVG-functies ondersteunt, worden sommige complexe animaties mogelijk niet weergegeven zoals verwacht.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp of raadpleeg hun uitgebreide documentatie.
 
 ## Bronnen
 - **Documentatie:** Ontdek meer op Aspose.Slides [.NET-documentatie](https://reference.aspose.com/slides/net/)

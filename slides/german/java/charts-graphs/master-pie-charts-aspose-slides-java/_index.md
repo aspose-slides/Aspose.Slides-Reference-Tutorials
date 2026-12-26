@@ -159,16 +159,21 @@ Bei der Arbeit mit Aspose.Slides:
 Sie beherrschen nun die Erstellung und Anpassung von Kreisdiagrammen mit Aspose.Slides für Java. Von der Initialisierung Ihrer Umgebung bis zum Speichern ausgefeilter Präsentationen – diese Fähigkeiten erweitern Ihre Datenvisualisierungsfähigkeiten. Entdecken Sie die umfangreichen Funktionen von Aspose.Slides weiter, um Ihre Projekte weiter zu optimieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zum Bearbeiten von PowerPoint-Dateien in Java.
-2. **Wie beantrage ich eine Lizenz für Aspose.Slides?**
-   - Verwenden Sie die `setLicense` Methode mit Ihrem Lizenzdateipfad.
-3. **Kann ich neben Kreisdiagrammen auch andere Diagrammtypen anpassen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter Balken-, Linien- und Streudiagramme.
-4. **Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass das Ausgabeverzeichnis beschreibbar ist, und prüfen Sie während der Speichervorgänge auf Ausnahmen.
-5. **Gibt es Support zur Behebung von Problemen mit Aspose.Slides?**
-   - Ja, besuchen [Aspose-Foren](https://forum.aspose.com/c/slides/11) um Hilfe.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zum Bearbeiten von PowerPoint-Dateien in Java.
+
+**Wie beantrage ich eine Lizenz für Aspose.Slides?**  
+Verwenden Sie die `setLicense` Methode mit Ihrem Lizenzdateipfad.
+
+**Kann ich neben Kreisdiagrammen auch andere Diagrammtypen anpassen?**  
+Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter Balken-, Linien- und Streudiagramme.
+
+**Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass das Ausgabeverzeichnis beschreibbar ist, und prüfen Sie während der Speichervorgänge auf Ausnahmen.
+
+**Gibt es Support zur Behebung von Problemen mit Aspose.Slides?**  
+Ja, besuchen [Aspose-Foren](https://forum.aspose.com/c/slides/11) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).

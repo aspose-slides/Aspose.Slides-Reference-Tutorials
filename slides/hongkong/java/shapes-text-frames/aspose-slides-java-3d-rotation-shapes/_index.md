@@ -132,20 +132,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 
 ## 常見問題部分
 
-1. **哪些版本的 JDK 與 Aspose.Slides for Java 25.4 相容？**
-   - 建議使用 JDK 16 或更高版本。
+**哪些版本的 JDK 與 Aspose.Slides for Java 25.4 相容？**  
+建議使用 JDK 16 或更高版本。
 
-2. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
 
-3. **除了矩形之外的其他形狀是否支援 3D 旋轉？**
-   - 是的，類似的方法適用於 Aspose.Slides 中可用的其他自選圖形。
+**除了矩形之外的其他形狀是否支援 3D 旋轉？**  
+是的，類似的方法適用於 Aspose.Slides 中可用的其他自選圖形。
 
-4. **我可以進一步訂製燈光效果嗎？**
-   - 該庫提供各種燈光設備預設和自訂選項。
+**我可以進一步訂製燈光效果嗎？**  
+該庫提供各種燈光設備預設和自訂選項。
 
-5. **如果我的簡報套用了 3D 效果但無法儲存，該怎麼辦？**
-   - 確保所有資源都正確初始化，並檢查檔案路徑權限。
+**如果我的簡報套用了 3D 效果但無法儲存，該怎麼辦？**  
+確保所有資源都正確初始化，並檢查檔案路徑權限。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)

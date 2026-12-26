@@ -143,16 +143,21 @@ Agora, você já deve ter uma sólida compreensão de como adicionar molduras co
 **Próximos passos**: Tente implementar essas técnicas em seus projetos e explore funcionalidades adicionais, como animações ou transições, que o Aspose.Slides oferece.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para começar a instalação.
-2. **Posso adicionar imagens de URLs em vez de arquivos locais?**
-   - Atualmente, o Aspose.Slides carrega imagens do sistema de arquivos; você precisará baixá-las primeiro se elas estiverem hospedadas online.
-3. **Existe uma maneira de ajustar a escala e a posição dinamicamente com base no conteúdo do slide?**
-   - Sim, você pode calcular posições e escalas programaticamente com base em suas necessidades específicas antes de defini-las no código.
-4. **O que acontece se o caminho do arquivo de imagem estiver incorreto?**
-   - Aspose.Slides gerará uma exceção. Certifique-se sempre de que os caminhos dos arquivos estejam corretos e acessíveis.
-5. **Posso usar o Aspose.Slides gratuitamente?**
-   - Você pode baixar uma versão de teste, mas a funcionalidade completa requer a compra de uma licença ou a obtenção de uma temporária.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para começar a instalação.
+
+**Posso adicionar imagens de URLs em vez de arquivos locais?**  
+Atualmente, o Aspose.Slides carrega imagens do sistema de arquivos; você precisará baixá-las primeiro se elas estiverem hospedadas online.
+
+**Existe uma maneira de ajustar a escala e a posição dinamicamente com base no conteúdo do slide?**  
+Sim, você pode calcular posições e escalas programaticamente com base em suas necessidades específicas antes de defini-las no código.
+
+**O que acontece se o caminho do arquivo de imagem estiver incorreto?**  
+Aspose.Slides gerará uma exceção. Certifique-se sempre de que os caminhos dos arquivos estejam corretos e acessíveis.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Você pode baixar uma versão de teste, mas a funcionalidade completa requer a compra de uma licença ou a obtenção de uma temporária.
 
 ## Recursos
 - **Documentação**: Explore o abrangente [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/).

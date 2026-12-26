@@ -121,16 +121,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre egyéni lyukmé
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet más diagramtípusokkal és megjelenítési funkciókkal is kísérletezni. Jó kódolást!
 
 ## GYIK szekció
-1. **Mi a maximális lyukméret, amit beállíthatok egy fánkdiagramhoz?**
-   - Teljes kördiagramhoz akár 100%-ra is beállíthatod.
-2. **Módosíthatom a meglévő diagramokat egy PowerPoint fájlban az Aspose.Slides segítségével?**
-   - Igen, betöltheti és szerkesztheti a meglévő prezentációkat.
-3. **Hogyan kezeljem a hibákat prezentációk mentésekor?**
-   - Győződjön meg arról, hogy a kimeneti elérési út írható, és ellenőrizze az engedélyezési problémákat.
-4. **A fánkdiagramokon kívül más diagramtípusok is támogatottak?**
-   - Természetesen az Aspose.Slides a diagramtípusok széles skáláját támogatja.
-5. **Használható az Aspose.Slides webes alkalmazásokkal?**
-   - Igen, az API-ja integrálható a háttérrendszerekbe, és webszolgáltatásokon keresztül elérhető.
+
+**Mi a maximális lyukméret, amit beállíthatok egy fánkdiagramhoz?**  
+Teljes kördiagramhoz akár 100%-ra is beállíthatod.
+
+**Módosíthatom a meglévő diagramokat egy PowerPoint fájlban az Aspose.Slides segítségével?**  
+Igen, betöltheti és szerkesztheti a meglévő prezentációkat.
+
+**Hogyan kezeljem a hibákat prezentációk mentésekor?**  
+Győződjön meg arról, hogy a kimeneti elérési út írható, és ellenőrizze az engedélyezési problémákat.
+
+**A fánkdiagramokon kívül más diagramtípusok is támogatottak?**  
+Természetesen az Aspose.Slides a diagramtípusok széles skáláját támogatja.
+
+**Használható az Aspose.Slides webes alkalmazásokkal?**  
+Igen, az API-ja integrálható a háttérrendszerekbe, és webszolgáltatásokon keresztül elérhető.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -140,16 +140,21 @@ Bằng cách thành thạo các kỹ thuật này để thay thế văn bản v�
 Khám phá thêm các tính năng của Aspose.Slides để khám phá thêm nhiều khả năng như hợp nhất các bài thuyết trình hoặc chuyển đổi các slide sang các định dạng khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý nhiều slide trong một bài thuyết trình?**
-   - Lặp lại `pres.slides` và áp dụng logic tương tự trong mỗi vòng lặp slide.
-2. **Tôi có thể sử dụng nó cho các dự án PowerPoint quy mô lớn không?**
-   - Có, có thể triển khai xử lý hàng loạt để quản lý các tệp lớn một cách hiệu quả.
-3. **Nếu chức năng thay thế văn bản của tôi không hoạt động như mong đợi thì sao?**
-   - Đảm bảo rằng hình dạng có chứa chỗ giữ chỗ; nếu không, hãy sửa đổi logic của bạn để xử lý các loại hình dạng khác nhau.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Có, nó hỗ trợ nhiều phiên bản khác nhau từ PowerPoint 2007 trở đi.
-5. **Tôi có thể tích hợp nó vào các ứng dụng Python hiện có của mình không?**
-   - Chắc chắn rồi! Thư viện có thể được tích hợp liền mạch vào các dự án hiện tại của bạn.
+
+**Làm thế nào để xử lý nhiều slide trong một bài thuyết trình?**  
+Lặp lại `pres.slides` và áp dụng logic tương tự trong mỗi vòng lặp slide.
+
+**Tôi có thể sử dụng nó cho các dự án PowerPoint quy mô lớn không?**  
+Có, có thể triển khai xử lý hàng loạt để quản lý các tệp lớn một cách hiệu quả.
+
+**Nếu chức năng thay thế văn bản của tôi không hoạt động như mong đợi thì sao?**  
+Đảm bảo rằng hình dạng có chứa chỗ giữ chỗ; nếu không, hãy sửa đổi logic của bạn để xử lý các loại hình dạng khác nhau.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Có, nó hỗ trợ nhiều phiên bản khác nhau từ PowerPoint 2007 trở đi.
+
+**Tôi có thể tích hợp nó vào các ứng dụng Python hiện có của mình không?**  
+Chắc chắn rồi! Thư viện có thể được tích hợp liền mạch vào các dự án hiện tại của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

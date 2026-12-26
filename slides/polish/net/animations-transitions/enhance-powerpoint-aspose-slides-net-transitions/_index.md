@@ -165,20 +165,20 @@ Gotowy na podniesienie poziomu swojej prezentacji? Spróbuj wdrożyć te przejś
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides .NET?**
-   - Jest to biblioteka umożliwiająca programistom tworzenie, edycję i konwertowanie prezentacji PowerPoint w aplikacjach .NET.
+**Do czego służy Aspose.Slides .NET?**  
+Jest to biblioteka umożliwiająca programistom tworzenie, edycję i konwertowanie prezentacji PowerPoint w aplikacjach .NET.
 
-2. **Jak zainstalować Aspose.Slides .NET?**
-   - Można go dodać za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, jak pokazano powyżej.
+**Jak zainstalować Aspose.Slides .NET?**  
+Można go dodać za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, jak pokazano powyżej.
 
-3. **Czy mogę zastosować przejścia do wszystkich slajdów jednocześnie?**
-   - Tak, możesz przeglądać wszystkie slajdy i programowo stosować wybrane przejścia.
+**Czy mogę zastosować przejścia do wszystkich slajdów jednocześnie?**  
+Tak, możesz przeglądać wszystkie slajdy i programowo stosować wybrane przejścia.
 
-4. **Jakie są najczęstsze problemy z przejściami między slajdami?**
-   - Do typowych problemów należą nieprawidłowe ścieżki plików, brak uprawnień zapisu lub niezgodne typy przejść dla niektórych slajdów.
+**Jakie są najczęstsze problemy z przejściami między slajdami?**  
+Do typowych problemów należą nieprawidłowe ścieżki plików, brak uprawnień zapisu lub niezgodne typy przejść dla niektórych slajdów.
 
-5. **Jak uzyskać bezpłatną licencję próbną na Aspose.Slides?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Slides?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

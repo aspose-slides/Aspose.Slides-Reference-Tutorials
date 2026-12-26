@@ -161,20 +161,20 @@ Prêt à essayer ? Essayez l'intégration de vidéos dans PowerPoint !
 
 ## Section FAQ
 
-1. **Puis-je intégrer plusieurs vidéos sur une diapositive ?**
-   - Oui, vous pouvez ajouter plusieurs images vidéo en répétant le processus pour chaque fichier vidéo.
+**Puis-je intégrer plusieurs vidéos sur une diapositive ?**  
+Oui, vous pouvez ajouter plusieurs images vidéo en répétant le processus pour chaque fichier vidéo.
 
-2. **Quels formats sont pris en charge pour les fichiers vidéo ?**
-   - Aspose.Slides prend en charge divers formats courants tels que MP4 et WMV.
+**Quels formats sont pris en charge pour les fichiers vidéo ?**  
+Aspose.Slides prend en charge divers formats courants tels que MP4 et WMV.
 
-3. **Comment résoudre les problèmes de lecture dans PowerPoint ?**
-   - Vérifiez que le format vidéo est pris en charge, assurez-vous que les paramètres d'image sont corrects et vérifiez les chemins d'accès aux fichiers.
+**Comment résoudre les problèmes de lecture dans PowerPoint ?**  
+Vérifiez que le format vidéo est pris en charge, assurez-vous que les paramètres d'image sont corrects et vérifiez les chemins d'accès aux fichiers.
 
-4. **Est-il possible d'intégrer des vidéos à partir d'une source en ligne ?**
-   - Actuellement, Aspose.Slides prend en charge l’intégration de vidéos stockées localement sur votre appareil.
+**Est-il possible d'intégrer des vidéos à partir d'une source en ligne ?**  
+Actuellement, Aspose.Slides prend en charge l’intégration de vidéos stockées localement sur votre appareil.
 
-5. **Puis-je modifier des présentations existantes pour ajouter des vidéos ?**
-   - Oui, vous pouvez ouvrir n’importe quelle présentation existante et utiliser la même méthode pour intégrer de nouvelles images vidéo.
+**Puis-je modifier des présentations existantes pour ajouter des vidéos ?**  
+Oui, vous pouvez ouvrir n’importe quelle présentation existante et utiliser la même méthode pour intégrer de nouvelles images vidéo.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

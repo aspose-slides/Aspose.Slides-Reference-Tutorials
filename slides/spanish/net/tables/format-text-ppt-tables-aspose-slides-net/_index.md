@@ -131,16 +131,21 @@ En este tutorial, explicamos cómo formatear texto en columnas de tablas con Asp
 Para explorar más a fondo las capacidades de Aspose.Slides, considere explorar funciones más avanzadas como efectos de animación o manipulación de gráficos. ¡Empiece a implementar estas técnicas en sus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice el Administrador de paquetes NuGet o la CLI para agregarlo a su proyecto.
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, con limitaciones. Obtenga una licencia temporal para disfrutar de todas las funciones durante el desarrollo.
-3. **¿Cuáles son algunos problemas comunes al formatear texto en tablas?**
-   - Asegúrese de que la tabla exista y esté correctamente indexada; verifique los valores de los parámetros para detectar errores de sintaxis.
-4. **¿Hay soporte para presentaciones en varios idiomas?**
-   - Por supuesto. Aspose.Slides admite varios idiomas, incluidos formatos de texto verticales.
-5. **¿Cómo guardo los cambios en un archivo de presentación?**
-   - Usar `SaveFormat.Pptx` con el `Save()` método en tu `Presentation` objeto.
+
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI para agregarlo a su proyecto.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, con limitaciones. Obtenga una licencia temporal para disfrutar de todas las funciones durante el desarrollo.
+
+**¿Cuáles son algunos problemas comunes al formatear texto en tablas?**  
+Asegúrese de que la tabla exista y esté correctamente indexada; verifique los valores de los parámetros para detectar errores de sintaxis.
+
+**¿Hay soporte para presentaciones en varios idiomas?**  
+Por supuesto. Aspose.Slides admite varios idiomas, incluidos formatos de texto verticales.
+
+**¿Cómo guardo los cambios en un archivo de presentación?**  
+Usar `SaveFormat.Pptx` con el `Save()` método en tu `Presentation` objeto.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/net/)

@@ -135,20 +135,20 @@ Bu kılavuzu izleyerek, PowerPoint'te grafiklerden eksen değerlerini nasıl ç�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Python da dahil olmak üzere çeşitli programlama dillerinde PowerPoint sunumlarını düzenlemek için güçlü bir kütüphane.
+**Aspose.Slides nedir?**  
+Python da dahil olmak üzere çeşitli programlama dillerinde PowerPoint sunumlarını düzenlemek için güçlü bir kütüphane.
 
-2. **Tüm grafik türlerinden eksen değerlerini çıkarabilir miyim?**
-   - Evet, Aspose.Slides tarafından desteklenen grafik türlerinin çoğu değer çıkarmaya izin verir.
+**Tüm grafik türlerinden eksen değerlerini çıkarabilir miyim?**  
+Evet, Aspose.Slides tarafından desteklenen grafik türlerinin çoğu değer çıkarmaya izin verir.
 
-3. **Aspose.Slides'ı üretim amaçlı kullanmak için lisansa ihtiyacım var mı?**
-   - Ücretsiz deneme sürümüyle başlayabilirsiniz ancak uzun vadeli ve ticari kullanım için satın alınmış veya geçici bir lisansa ihtiyacınız vardır.
+**Aspose.Slides'ı üretim amaçlı kullanmak için lisansa ihtiyacım var mı?**  
+Ücretsiz deneme sürümüyle başlayabilirsiniz ancak uzun vadeli ve ticari kullanım için satın alınmış veya geçici bir lisansa ihtiyacınız vardır.
 
-4. **Aspose.Slides'ı nasıl güncellerim?**
-   - Pip'i kullanın: `pip install --upgrade aspose.slides`.
+**Aspose.Slides'ı nasıl güncellerim?**  
+Pip'i kullanın: `pip install --upgrade aspose.slides`.
 
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Resmi kontrol edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/).
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi kontrol edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - **Belgeler:** [Python.NET için Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/python-net/)

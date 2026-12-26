@@ -131,16 +131,20 @@ Dengan menguasai kontrol tinta dengan Aspose.Slides untuk Python, Anda dapat men
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan objek tinta selalu tersembunyi dalam ekspor?**
-   - Mengatur `pdf_options.ink_options.hide_ink` ke `True`.
-2. **Bisakah saya menggunakan operasi ROP tanpa menampilkan objek tinta?**
-   - Tidak, operasi ROP hanya berlaku saat menampilkan objek tinta.
-3. **Bagaimana jika ekspor PDF saya lambat atau menggunakan terlalu banyak memori?**
-   - Optimalkan kode Anda dengan menangani file besar dalam segmen dan menyempurnakan pengaturan ekspor.
-4. **Apakah ada biaya lisensi untuk menggunakan fitur Aspose.Slides?**
-   - Ya, setelah masa uji coba, Anda perlu membeli lisensi untuk mengakses fitur lengkap.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang integrasi Aspose.Slides Python?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan forum dukungan.
+**Bagaimana cara memastikan objek tinta selalu tersembunyi dalam ekspor?**  
+Mengatur `pdf_options.ink_options.hide_ink` ke `True`.
+
+**Bisakah saya menggunakan operasi ROP tanpa menampilkan objek tinta?**  
+Tidak, operasi ROP hanya berlaku saat menampilkan objek tinta.
+
+**Bagaimana jika ekspor PDF saya lambat atau menggunakan terlalu banyak memori?**  
+Optimalkan kode Anda dengan menangani file besar dalam segmen dan menyempurnakan pengaturan ekspor.
+
+**Apakah ada biaya lisensi untuk menggunakan fitur Aspose.Slides?**  
+Ya, setelah masa uji coba, Anda perlu membeli lisensi untuk mengakses fitur lengkap.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang integrasi Aspose.Slides Python?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan forum dukungan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/python-net/)

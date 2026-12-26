@@ -134,16 +134,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u het proces van het bijwerk
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik `pip install aspose.slides` voor een snelle installatie.
-2. **Kan ik deze tool gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
-3. **Welke formaten ondersteunt Aspose.Slides?**
-   - Het ondersteunt verschillende presentatiebestandsformaten, waaronder PPT en PPTX.
-4. **Hoe kan ik de voettekst alleen voor specifieke dia's bijwerken?**
-   - Wijzig de `set_all_footers_text` Methodelogica om specifieke dia's te targeten.
-5. **Waar kan ik meer gedetailleerde documentatie over Aspose.Slides vinden?**
-   - Bezoek [Aspose's documentatiepagina](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik `pip install aspose.slides` voor een snelle installatie.
+
+**Kan ik deze tool gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
+
+**Welke formaten ondersteunt Aspose.Slides?**  
+Het ondersteunt verschillende presentatiebestandsformaten, waaronder PPT en PPTX.
+
+**Hoe kan ik de voettekst alleen voor specifieke dia's bijwerken?**  
+Wijzig de `set_all_footers_text` Methodelogica om specifieke dia's te targeten.
+
+**Waar kan ik meer gedetailleerde documentatie over Aspose.Slides vinden?**  
+Bezoek [Aspose's documentatiepagina](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -130,16 +130,21 @@ Bạn đã học cách xóa các điểm dữ liệu chuỗi biểu đồ cụ t
 Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa tất cả các điểm dữ liệu cùng một lúc không?**
-   - Có, sử dụng `chart.ChartData.Series[0].DataPoints.Clear()` để xóa tất cả các điểm dữ liệu khỏi một chuỗi.
-2. **Có thể sửa đổi nhiều biểu đồ trong một bài thuyết trình không?**
-   - Chắc chắn rồi! Lặp lại các bộ sưu tập slide và hình dạng để truy cập và sửa đổi từng biểu đồ.
-3. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Sử dụng khối try-catch để quản lý lỗi liên quan đến quyền truy cập tệp hoặc định dạng không hợp lệ.
-4. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**
-   - Đảm bảo môi trường phát triển của bạn hỗ trợ .NET Framework 4.5 trở lên và có đủ bộ nhớ cho các bài thuyết trình lớn.
-5. **Tôi có thể sử dụng Aspose.Slides trong ứng dụng web không?**
-   - Có, nó hoàn toàn tương thích với các ứng dụng ASP.NET, cho phép thao tác trình bày ở phía máy chủ.
+
+**Tôi có thể xóa tất cả các điểm dữ liệu cùng một lúc không?**  
+Có, sử dụng `chart.ChartData.Series[0].DataPoints.Clear()` để xóa tất cả các điểm dữ liệu khỏi một chuỗi.
+
+**Có thể sửa đổi nhiều biểu đồ trong một bài thuyết trình không?**  
+Chắc chắn rồi! Lặp lại các bộ sưu tập slide và hình dạng để truy cập và sửa đổi từng biểu đồ.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Sử dụng khối try-catch để quản lý lỗi liên quan đến quyền truy cập tệp hoặc định dạng không hợp lệ.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Đảm bảo môi trường phát triển của bạn hỗ trợ .NET Framework 4.5 trở lên và có đủ bộ nhớ cho các bài thuyết trình lớn.
+
+**Tôi có thể sử dụng Aspose.Slides trong ứng dụng web không?**  
+Có, nó hoàn toàn tương thích với các ứng dụng ASP.NET, cho phép thao tác trình bày ở phía máy chủ.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện có sẵn tại [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

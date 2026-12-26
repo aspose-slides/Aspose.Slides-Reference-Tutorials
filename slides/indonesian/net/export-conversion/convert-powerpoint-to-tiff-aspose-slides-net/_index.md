@@ -142,16 +142,21 @@ Sebagai langkah selanjutnya, jelajahi lebih banyak fitur yang disediakan oleh As
 ## Bagian FAQ
 
 Berikut adalah beberapa pertanyaan umum untuk memandu Anda lebih jauh:
-1. **Bagaimana cara mengonversi beberapa file PPT sekaligus?**
-   - Gunakan struktur perulangan untuk mengulangi direktori file, terapkan proses konversi ke masing-masing file.
-2. **Bisakah saya menyesuaikan kualitas keluaran TIFF?**
-   - Ya, jelajahi pengaturan tambahan di dalam `Export` metode untuk menyempurnakan kualitas dan resolusi gambar.
-3. **Apakah Aspose.Slides kompatibel dengan versi .NET Framework yang lebih lama?**
-   - Periksa matriks kompatibilitas di situs web Aspose untuk detail dukungan kerangka kerja tertentu.
-4. **Bagaimana jika saya mengalami masalah perizinan selama pengembangan?**
-   - Pastikan lisensi percobaan atau sementara Anda diterapkan dengan benar di proyek Anda, dan konsultasikan [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-5. **Bagaimana cara mengonversi file PPTX dengan multimedia tertanam ke TIFF?**
-   - Proses konversi akan menangani elemen media dasar; memastikan semua media didukung dalam format TIFF.
+
+**Bagaimana cara mengonversi beberapa file PPT sekaligus?**  
+Gunakan struktur perulangan untuk mengulangi direktori file, terapkan proses konversi ke masing-masing file.
+
+**Bisakah saya menyesuaikan kualitas keluaran TIFF?**  
+Ya, jelajahi pengaturan tambahan di dalam `Export` metode untuk menyempurnakan kualitas dan resolusi gambar.
+
+**Apakah Aspose.Slides kompatibel dengan versi .NET Framework yang lebih lama?**  
+Periksa matriks kompatibilitas di situs web Aspose untuk detail dukungan kerangka kerja tertentu.
+
+**Bagaimana jika saya mengalami masalah perizinan selama pengembangan?**  
+Pastikan lisensi percobaan atau sementara Anda diterapkan dengan benar di proyek Anda, dan konsultasikan [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+
+**Bagaimana cara mengonversi file PPTX dengan multimedia tertanam ke TIFF?**  
+Proses konversi akan menangani elemen media dasar; memastikan semua media didukung dalam format TIFF.
 
 ## Sumber daya
 

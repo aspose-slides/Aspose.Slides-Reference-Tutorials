@@ -180,20 +180,20 @@ Ready to take your presentation game to the next level? Try implementing these t
 
 ## FAQ Section
 
-1. **How do I choose the right slide transition type?**
-   - Consider the context of your presentation and select a transition that complements your content style.
+**How do I choose the right slide transition type?**  
+Consider the context of your presentation and select a transition that complements your content style.
 
-2. **Can I apply multiple transitions to one slide?**
-   - Yes, you can configure multiple transitions for different effects within a single presentation.
+**Can I apply multiple transitions to one slide?**  
+Yes, you can configure multiple transitions for different effects within a single presentation.
 
-3. **What if my presentation file path is incorrect?**
-   - Ensure paths are correctly specified and files are accessible from your script's working directory.
+**What if my presentation file path is incorrect?**  
+Ensure paths are correctly specified and files are accessible from your script's working directory.
 
-4. **How do I handle large presentations with many slides?**
-   - Use batch processing techniques to manage resources efficiently when dealing with larger files.
+**How do I handle large presentations with many slides?**  
+Use batch processing techniques to manage resources efficiently when dealing with larger files.
 
-5. **Are there any limitations on transition types in Aspose.Slides?**
-   - Aspose.Slides supports a wide range of transitions, but compatibility may vary based on PowerPoint versions.
+**Are there any limitations on transition types in Aspose.Slides?**  
+Aspose.Slides supports a wide range of transitions, but compatibility may vary based on PowerPoint versions.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

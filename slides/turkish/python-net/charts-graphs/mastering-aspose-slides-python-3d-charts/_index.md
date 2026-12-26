@@ -199,5 +199,6 @@ Bu eğitimde, Python için Aspose.Slides kullanarak 3B grafiklerin nasıl oluşt
 Bu çözümleri bir sonraki sunum projenizde uygulamaya çalışın ve dinamik veri görselleştirmenin gücünü deneyimleyin!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.

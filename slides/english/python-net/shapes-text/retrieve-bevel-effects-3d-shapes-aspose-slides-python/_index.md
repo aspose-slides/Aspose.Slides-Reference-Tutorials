@@ -136,20 +136,20 @@ This tutorial enabled you to manage bevel properties in 3D shapes within PowerPo
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A library allowing manipulation of PowerPoint files programmatically with Python.
+**What is Aspose.Slides for Python?**  
+A library allowing manipulation of PowerPoint files programmatically with Python.
 
-2. **How do I install Aspose.Slides?**
-   - Install via pip: `pip install aspose.slides`.
+**How do I install Aspose.Slides?**  
+Install via pip: `pip install aspose.slides`.
 
-3. **Can I use this feature without purchasing Aspose.Slides?**
-   - Yes, start with a free trial to test the functionality.
+**Can I use this feature without purchasing Aspose.Slides?**  
+Yes, start with a free trial to test the functionality.
 
-4. **What are bevel properties in PowerPoint?**
-   - They add depth and texture by modifying shape edges.
+**What are bevel properties in PowerPoint?**  
+They add depth and texture by modifying shape edges.
 
-5. **How do I handle multiple slides or shapes?**
-   - Use loops to iterate over slides and shapes within your presentation files.
+**How do I handle multiple slides or shapes?**  
+Use loops to iterate over slides and shapes within your presentation files.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

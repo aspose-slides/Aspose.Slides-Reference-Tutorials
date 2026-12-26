@@ -121,16 +121,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak utworzyć wykres pierścieniowy
 Aby lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie z innymi typami wykresów i funkcjami prezentacji. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Jaki jest maksymalny rozmiar otworu, jaki mogę ustawić w wykresie pierścieniowym?**
-   - Można ustawić wartość do 100%, aby uzyskać wykres kołowy.
-2. **Czy mogę modyfikować istniejące wykresy w pliku programu PowerPoint za pomocą Aspose.Slides?**
-   - Tak, możesz ładować i edytować istniejące prezentacje.
-3. **Jak radzić sobie z błędami podczas zapisywania prezentacji?**
-   - Upewnij się, że ścieżka wyjściowa jest zapisywalna i sprawdź, czy nie występują problemy z uprawnieniami.
-4. **Czy są obsługiwane inne typy wykresów oprócz wykresów pierścieniowych?**
-   - Oczywiście, Aspose.Slides obsługuje szeroką gamę typów wykresów.
-5. **Czy Aspose.Slides można używać z aplikacjami internetowymi?**
-   - Tak, jego API można zintegrować z systemami zaplecza i udostępnić za pośrednictwem usług sieciowych.
+
+**Jaki jest maksymalny rozmiar otworu, jaki mogę ustawić w wykresie pierścieniowym?**  
+Można ustawić wartość do 100%, aby uzyskać wykres kołowy.
+
+**Czy mogę modyfikować istniejące wykresy w pliku programu PowerPoint za pomocą Aspose.Slides?**  
+Tak, możesz ładować i edytować istniejące prezentacje.
+
+**Jak radzić sobie z błędami podczas zapisywania prezentacji?**  
+Upewnij się, że ścieżka wyjściowa jest zapisywalna i sprawdź, czy nie występują problemy z uprawnieniami.
+
+**Czy są obsługiwane inne typy wykresów oprócz wykresów pierścieniowych?**  
+Oczywiście, Aspose.Slides obsługuje szeroką gamę typów wykresów.
+
+**Czy Aspose.Slides można używać z aplikacjami internetowymi?**  
+Tak, jego API można zintegrować z systemami zaplecza i udostępnić za pośrednictwem usług sieciowych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

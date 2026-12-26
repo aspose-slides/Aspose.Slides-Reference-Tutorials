@@ -151,16 +151,20 @@ Készen állsz kipróbálni? Kövesd lépésről lépésre szóló útmutatónka
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, szerkesztéséhez és konvertálásához.
-2. **Hogyan kezdjek hozzá a prezentáció tulajdonságainak módosításához?**
-   - Telepítse a könyvtárat pip-en keresztül, és kövesse a megvalósítási útmutatót az egyéni tulajdonságok eléréséhez és módosításához.
-3. **Frissíthetek egyszerre több ingatlant is?**
-   - Igen, ciklus segítségével ismételd végig az egyes tulajdonságokat, ahogy a kódrészleteinkben is látható.
-4. **Milyen gyakori problémák merülnek fel az egyéni tulajdonságok elérésekor?**
-   - Győződjön meg arról, hogy a prezentációs fájl nem sérült, és hogy érvényes indexeket ér el a tulajdonsággyűjteményen belül.
-5. **Van-e bármilyen költsége az Aspose.Slides Pythonhoz való használatának?**
-   - Bár elérhető egy ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges lehet.
+**Mi az Aspose.Slides Pythonhoz?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, szerkesztéséhez és konvertálásához.
+
+**Hogyan kezdjek hozzá a prezentáció tulajdonságainak módosításához?**  
+Telepítse a könyvtárat pip-en keresztül, és kövesse a megvalósítási útmutatót az egyéni tulajdonságok eléréséhez és módosításához.
+
+**Frissíthetek egyszerre több ingatlant is?**  
+Igen, ciklus segítségével ismételd végig az egyes tulajdonságokat, ahogy a kódrészleteinkben is látható.
+
+**Milyen gyakori problémák merülnek fel az egyéni tulajdonságok elérésekor?**  
+Győződjön meg arról, hogy a prezentációs fájl nem sérült, és hogy érvényes indexeket ér el a tulajdonsággyűjteményen belül.
+
+**Van-e bármilyen költsége az Aspose.Slides Pythonhoz való használatának?**  
+Bár elérhető egy ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges lehet.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

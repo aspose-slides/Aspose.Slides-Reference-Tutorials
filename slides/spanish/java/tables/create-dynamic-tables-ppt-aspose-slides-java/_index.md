@@ -199,20 +199,20 @@ En este tutorial, aprendiste a crear y formatear tablas en PowerPoint con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Java?**
-   - Agregue la dependencia a través de Maven o Gradle, o descárguela directamente desde la página de versiones de Aspose.
+**¿Cómo instalo Aspose.Slides para Java?**  
+Agregue la dependencia a través de Maven o Gradle, o descárguela directamente desde la página de versiones de Aspose.
 
-2. **¿Puedo fusionar más de dos celdas adyacentes?**
-   - Sí, puede especificar un rango de filas y columnas para fusionar usando `mergeCells()` método.
+**¿Puedo fusionar más de dos celdas adyacentes?**  
+Sí, puede especificar un rango de filas y columnas para fusionar usando `mergeCells()` método.
 
-3. **¿Qué debo hacer si mi archivo de presentación no se guarda correctamente?**
-   - Asegúrese de que la ruta de salida sea correcta y que su aplicación tenga permisos de escritura para ese directorio.
+**¿Qué debo hacer si mi archivo de presentación no se guarda correctamente?**  
+Asegúrese de que la ruta de salida sea correcta y que su aplicación tenga permisos de escritura para ese directorio.
 
-4. **¿Cómo afecta la división celular a las células fusionadas?**
-   - Al dividir una celda fusionada, se divide en unidades más pequeñas, que se pueden personalizar según sea necesario.
+**¿Cómo afecta la división celular a las células fusionadas?**  
+Al dividir una celda fusionada, se divide en unidades más pequeñas, que se pueden personalizar según sea necesario.
 
-5. **¿Aspose.Slides Java es de uso gratuito?**
-   - Puede comenzar con una versión de prueba; sin embargo, para continuar utilizando el producto más allá del período de evaluación, deberá comprar una licencia o solicitar una temporal.
+**¿Aspose.Slides Java es de uso gratuito?**  
+Puede comenzar con una versión de prueba; sin embargo, para continuar utilizando el producto más allá del período de evaluación, deberá comprar una licencia o solicitar una temporal.
 
 ## Recursos
 - [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

@@ -144,16 +144,20 @@ Dlaczego nie spróbować wdrożyć licencjonowania mierzonego w swoim kolejnym p
 
 ## Sekcja FAQ
 
-1. **Czym jest licencjonowanie licznikowe?**
-   - Umożliwia płacenie na podstawie rzeczywistego zużycia, optymalizując koszty poprzez zapobieganie nadmiernemu użytkowaniu.
-2. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami.
-3. **Czy licencjonowanie licznikowe można stosować z innymi produktami Aspose?**
-   - Tak, podobne funkcje są dostępne w różnych interfejsach API Aspose dla różnych platform.
-4. **Co się stanie, jeśli przekroczę limity API?**
-   - Korzystanie zostanie wstrzymane do następnego cyklu rozliczeniowego lub do momentu przydzielenia dodatkowych zasobów.
-5. **Jak rozwiązywać problemy z licencjonowaniem licznikowym?**
-   - Sprawdź poprawność kluczy i monitoruj wykorzystanie interfejsu API, aby zidentyfikować potencjalne problemy.
+**Czym jest licencjonowanie licznikowe?**  
+Umożliwia płacenie na podstawie rzeczywistego zużycia, optymalizując koszty poprzez zapobieganie nadmiernemu użytkowaniu.
+
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami.
+
+**Czy licencjonowanie licznikowe można stosować z innymi produktami Aspose?**  
+Tak, podobne funkcje są dostępne w różnych interfejsach API Aspose dla różnych platform.
+
+**Co się stanie, jeśli przekroczę limity API?**  
+Korzystanie zostanie wstrzymane do następnego cyklu rozliczeniowego lub do momentu przydzielenia dodatkowych zasobów.
+
+**Jak rozwiązywać problemy z licencjonowaniem licznikowym?**  
+Sprawdź poprawność kluczy i monitoruj wykorzystanie interfejsu API, aby zidentyfikować potencjalne problemy.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

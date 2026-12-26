@@ -127,20 +127,20 @@ Pour approfondir vos connaissances, explorez le site officiel [Documentation Asp
 
 ## Section FAQ
 
-1. **Comment gérer de grandes présentations avec Aspose.Slides ?**
-   - Utilisez des techniques efficaces en termes de mémoire, comme le traitement par lots de fichiers et la suppression rapide des objets.
+**Comment gérer de grandes présentations avec Aspose.Slides ?**  
+Utilisez des techniques efficaces en termes de mémoire, comme le traitement par lots de fichiers et la suppression rapide des objets.
 
-2. **Puis-je enregistrer des présentations dans des formats autres que XPS à l'aide d'Aspose.Slides Java ?**
-   - Oui, Aspose.Slides prend en charge plusieurs formats de sortie, notamment PDF, images, etc.
+**Puis-je enregistrer des présentations dans des formats autres que XPS à l'aide d'Aspose.Slides Java ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats de sortie, notamment PDF, images, etc.
 
-3. **Que faire si je rencontre une erreur lors du chargement de la présentation ?**
-   - Assurez-vous que le chemin du fichier est correct et vérifiez que les autorisations sont suffisantes pour accéder au fichier.
+**Que faire si je rencontre une erreur lors du chargement de la présentation ?**  
+Assurez-vous que le chemin du fichier est correct et vérifiez que les autorisations sont suffisantes pour accéder au fichier.
 
-4. **Existe-t-il un moyen de modifier les diapositives avant de les convertir ?**
-   - Absolument ! Vous pouvez modifier des présentations à l'aide de différentes méthodes Aspose.Slides.
+**Existe-t-il un moyen de modifier les diapositives avant de les convertir ?**  
+Absolument ! Vous pouvez modifier des présentations à l'aide de différentes méthodes Aspose.Slides.
 
-5. **Comment obtenir une licence temporaire pour accéder à toutes les fonctionnalités ?**
-   - Demandez-le via [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/).
+**Comment obtenir une licence temporaire pour accéder à toutes les fonctionnalités ?**  
+Demandez-le via [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

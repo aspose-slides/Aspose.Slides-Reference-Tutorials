@@ -177,20 +177,21 @@ Aspose.Slides for Java kullanarak sunumlar oluşturmayı, grafiklere erişmeyi, 
 İşleri daha da ileri götürmek için kapsamlı araştırmayı keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) veya kütüphaneyle yeni meydan okumaları deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın veya doğrudan şu adresten indirin: [Aspose web sitesi](https://releases.aspose.com/slides/java/).
 
-2. **Tek bir sunumda birden fazla grafiği düzenleyebilir miyim?**
-   - Evet, birden fazla grafiğe erişmek için slaytlar ve şekiller arasında gezinin.
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın veya doğrudan şu adresten indirin: [Aspose web sitesi](https://releases.aspose.com/slides/java/).
 
-3. **Lider çizgileri görünmüyorsa ne olur?**
-   - Veri etiketlerinin olduğundan emin olun `showLeaderLines` true olarak ayarlandı.
+**Tek bir sunumda birden fazla grafiği düzenleyebilir miyim?**  
+Evet, birden fazla grafiğe erişmek için slaytlar ve şekiller arasında gezinin.
 
-4. **Kurulum sorunlarını nasıl giderebilirim?**
-   - Bağımlılık sürümlerinin proje kurulumunuzla eşleştiğini doğrulayın; danışın [Aspose forumları](https://forum.aspose.com/c/slides/11) destek için.
+**Lider çizgileri görünmüyorsa ne olur?**  
+Veri etiketlerinin olduğundan emin olun `showLeaderLines` true olarak ayarlandı.
 
-5. **Aspose.Slides Java tüm PowerPoint formatlarıyla uyumlu mudur?**
-   - PPT ve PPTX dahil olmak üzere çeşitli formatları destekler. Ayrıntılar için belgeleri kontrol edin.
+**Kurulum sorunlarını nasıl giderebilirim?**  
+Bağımlılık sürümlerinin proje kurulumunuzla eşleştiğini doğrulayın; danışın [Aspose forumları](https://forum.aspose.com/c/slides/11) destek için.
+
+**Aspose.Slides Java tüm PowerPoint formatlarıyla uyumlu mudur?**  
+PPT ve PPTX dahil olmak üzere çeşitli formatları destekler. Ayrıntılar için belgeleri kontrol edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

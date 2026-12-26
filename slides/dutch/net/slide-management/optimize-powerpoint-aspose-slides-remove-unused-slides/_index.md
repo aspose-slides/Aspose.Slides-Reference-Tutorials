@@ -148,20 +148,20 @@ Overweeg om de aanvullende functies in de Aspose.Slides-bibliotheek te verkennen
 
 ## FAQ-sectie
 
-1. **Wat zijn masterslides?**
-   - Masterdia's fungeren als sjablonen die het ontwerp en de lay-out van een PowerPoint-presentatie definiëren.
+**Wat zijn masterslides?**  
+Masterdia's fungeren als sjablonen die het ontwerp en de lay-out van een PowerPoint-presentatie definiëren.
 
-2. **Hoe vraag ik een licentie aan voor Aspose.Slides?**
-   - Volg de stappen in het gedeelte 'Aspose.Slides voor .NET instellen' om uw aangeschafte of proeflicentiebestand toe te passen.
+**Hoe vraag ik een licentie aan voor Aspose.Slides?**  
+Volg de stappen in het gedeelte 'Aspose.Slides voor .NET instellen' om uw aangeschafte of proeflicentiebestand toe te passen.
 
-3. **Kan deze optimalisatie de laadtijden verbeteren?**
-   - Ja, het verwijderen van ongebruikte inhoud verkleint de bestandsgrootte en kan leiden tot snellere laadtijden tijdens presentaties.
+**Kan deze optimalisatie de laadtijden verbeteren?**  
+Ja, het verwijderen van ongebruikte inhoud verkleint de bestandsgrootte en kan leiden tot snellere laadtijden tijdens presentaties.
 
-4. **Is het veilig om masterslides automatisch te verwijderen?**
-   - Met Aspose.Slides worden alleen echt ongebruikte masterslides verwijderd, waardoor de integriteit van uw presentatie gewaarborgd blijft.
+**Is het veilig om masterslides automatisch te verwijderen?**  
+Met Aspose.Slides worden alleen echt ongebruikte masterslides verwijderd, waardoor de integriteit van uw presentatie gewaarborgd blijft.
 
-5. **Hoe ga ik om met grote presentaties met veel dia's?**
-   - Overweeg om grote presentaties op te delen in kleinere segmenten of om stapsgewijs te optimaliseren, zodat u het resourcegebruik effectief kunt beheren.
+**Hoe ga ik om met grote presentaties met veel dia's?**  
+Overweeg om grote presentaties op te delen in kleinere segmenten of om stapsgewijs te optimaliseren, zodat u het resourcegebruik effectief kunt beheren.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

@@ -126,16 +126,20 @@ Bạn đã sẵn sàng thử chưa? Hãy tìm hiểu mã và bắt đầu tùy c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể điều chỉnh độ trong suốt trên nhiều bảng cùng lúc không?**
-   - Có, lặp lại tất cả các hình dạng bảng trong một trang chiếu và áp dụng cài đặt độ trong suốt riêng lẻ.
-2. **Nếu bảng của tôi không phải là hình thứ hai trên trang chiếu thì sao?**
-   - Điều chỉnh chỉ mục để phù hợp với vị trí của bảng hoặc lặp lại `pres.slides[0].shapes` để xác định vị trí của nó một cách động.
-3. **Thay đổi độ trong suốt ảnh hưởng đến việc in ấn như thế nào?**
-   - Độ trong suốt có thể không thấy rõ khi in; hãy đảm bảo độ rõ nét của nội dung in bằng cách kiểm tra trước.
-4. **Sau này tôi có thể khôi phục độ mờ hoàn toàn của bảng không?**
-   - Có, hãy đặt lại giá trị độ trong suốt về 0 để có độ mờ hoàn toàn.
-5. **Aspose.Slides còn có những tùy chọn tùy chỉnh nào khác?**
-   - Khám phá các tính năng như thay đổi kích thước hình dạng, định dạng văn bản và chuyển tiếp trang chiếu để làm phong phú thêm bài thuyết trình của bạn.
+**Tôi có thể điều chỉnh độ trong suốt trên nhiều bảng cùng lúc không?**  
+Có, lặp lại tất cả các hình dạng bảng trong một trang chiếu và áp dụng cài đặt độ trong suốt riêng lẻ.
+
+**Nếu bảng của tôi không phải là hình thứ hai trên trang chiếu thì sao?**  
+Điều chỉnh chỉ mục để phù hợp với vị trí của bảng hoặc lặp lại `pres.slides[0].shapes` để xác định vị trí của nó một cách động.
+
+**Thay đổi độ trong suốt ảnh hưởng đến việc in ấn như thế nào?**  
+Độ trong suốt có thể không thấy rõ khi in; hãy đảm bảo độ rõ nét của nội dung in bằng cách kiểm tra trước.
+
+**Sau này tôi có thể khôi phục độ mờ hoàn toàn của bảng không?**  
+Có, hãy đặt lại giá trị độ trong suốt về 0 để có độ mờ hoàn toàn.
+
+**Aspose.Slides còn có những tùy chọn tùy chỉnh nào khác?**  
+Khám phá các tính năng như thay đổi kích thước hình dạng, định dạng văn bản và chuyển tiếp trang chiếu để làm phong phú thêm bài thuyết trình của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

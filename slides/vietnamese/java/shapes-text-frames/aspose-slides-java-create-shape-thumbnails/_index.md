@@ -137,20 +137,21 @@ Bây giờ bạn đã biết cách tạo hình thu nhỏ hình dạng từ bản
 Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình chưa? Hãy thử ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java bằng Gradle?**
-   - Thêm phần phụ thuộc như được hiển thị trong phần thiết lập và đồng bộ hóa dự án của bạn với các tệp Gradle.
 
-2. **Tôi có thể tạo hình thu nhỏ cho nhiều hình dạng trên một trang chiếu không?**
-   - Vâng, lặp lại `getShapes()` bộ sưu tập để tạo hình ảnh cho từng hình dạng.
+**Làm thế nào để cài đặt Aspose.Slides cho Java bằng Gradle?**  
+Thêm phần phụ thuộc như được hiển thị trong phần thiết lập và đồng bộ hóa dự án của bạn với các tệp Gradle.
 
-3. **Tôi có thể lưu hình thu nhỏ ở định dạng tệp nào?**
-   - Aspose.Slides hỗ trợ lưu hình ảnh ở nhiều định dạng khác nhau như PNG, JPEG và BMP.
+**Tôi có thể tạo hình thu nhỏ cho nhiều hình dạng trên một trang chiếu không?**  
+Vâng, lặp lại `getShapes()` bộ sưu tập để tạo hình ảnh cho từng hình dạng.
 
-4. **Tôi phải xử lý các slide không có hình dạng như thế nào?**
-   - Kiểm tra xem slide có hình dạng nào không trước khi tạo hình thu nhỏ.
+**Tôi có thể lưu hình thu nhỏ ở định dạng tệp nào?**  
+Aspose.Slides hỗ trợ lưu hình ảnh ở nhiều định dạng khác nhau như PNG, JPEG và BMP.
 
-5. **Có thể điều chỉnh chất lượng của hình thu nhỏ được tạo ra không?**
-   - Có, bạn có thể chỉ định kích thước và cài đặt nén trong `save()` tham số phương pháp.
+**Tôi phải xử lý các slide không có hình dạng như thế nào?**  
+Kiểm tra xem slide có hình dạng nào không trước khi tạo hình thu nhỏ.
+
+**Có thể điều chỉnh chất lượng của hình thu nhỏ được tạo ra không?**  
+Có, bạn có thể chỉ định kích thước và cài đặt nén trong `save()` tham số phương pháp.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/)

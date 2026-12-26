@@ -108,16 +108,22 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Most már megtanultad, hogyan exportálhatsz PowerPoint diákat SVG fájlokként az Aspose.Slides for Python segítségével. Ez a funkció javíthatja az információk megosztásának és bemutatásának módját skálázható formátumokban, különböző platformokon. Próbáld ki ezt a megoldást egy saját projektedben, vagy fedezd fel az Aspose.Slides egyéb funkcióit, hogy még jobban kihasználhasd a lehetőségeit.
 Készen állsz arra, hogy továbbfejlesszd a tudásodat? Merülj el további dokumentációkban, kísérletezz a fejlettebb funkciókkal, vagy kérj támogatást a következő címen: [Aspose fórum](https://forum.aspose.com/c/slides/11).
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy funkciókban gazdag könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-fájlok programozott kezelését.
-2. **Exportálhatok egyszerre több diát?**
-   - Igen, ismételje meg újra `pres.slides` és hívj `save_slide_as_svg()` minden diához.
-3. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Számos prezentációs formátumot támogat, beleértve a PPTX, PDF, PNG, JPEG stb. formátumokat.
-4. **Szükséges licencet vásárolnom termelési használatra?**
-   - Igen, a korlátozások nélküli teljes funkciók eléréséhez a tesztelés után licencet kell vásárolni.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A diákat kötegekben dolgozza fel, és a fájlok azonnali lezárásával biztosítsa a megfelelő erőforrás-gazdálkodást.
+
+**Mi az Aspose.Slides?**  
+Egy funkciókban gazdag könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-fájlok programozott kezelését.
+
+**Exportálhatok egyszerre több diát?**  
+Igen, ismételje meg újra `pres.slides` és hívj `save_slide_as_svg()` minden diához.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Számos prezentációs formátumot támogat, beleértve a PPTX, PDF, PNG, JPEG stb. formátumokat.
+
+**Szükséges licencet vásárolnom termelési használatra?**  
+Igen, a korlátozások nélküli teljes funkciók eléréséhez a tesztelés után licencet kell vásárolni.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A diákat kötegekben dolgozza fel, és a fájlok azonnali lezárásával biztosítsa a megfelelő erőforrás-gazdálkodást.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése Pythonhoz](https://releases.aspose.com/slides/python-net/)

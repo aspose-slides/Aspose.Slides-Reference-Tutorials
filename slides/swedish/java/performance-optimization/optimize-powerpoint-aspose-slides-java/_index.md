@@ -148,16 +148,21 @@ Vid det här laget borde du vara väl rustad för att optimera PowerPoint-presen
 Som nästa steg, utforska ytterligare funktioner i Aspose.Slides, såsom bildkonvertering eller avancerade redigeringsfunktioner. Redo att testa det? Implementera dessa lösningar idag och se skillnaden själv!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides Java till?**
-   - Den används för att hantera PowerPoint-presentationer programmatiskt, vilket möjliggör uppgifter som att ta bort oanvända bilder.
-2. **Hur kommer jag igång med Aspose.Slides för Java?**
-   - Börja med att lägga till biblioteket som ett beroende i ditt projekt och följ installationsstegen som beskrivs ovan.
-3. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för att utvärdera dess funktioner.
-4. **Vilka är några vanliga problem när man tar bort oanvända bilder?**
-   - Säkerställ korrekta sökvägar och kompatibla JDK-versioner. Kassera `Presentation` objekt för att undvika minnesläckor.
-5. **Hur förbättrar det prestandan att ta bort oanvända bilder?**
-   - Det minskar filstorleken, snabbar upp laddningstiderna och förbättrar den totala presentationseffektiviteten.
+
+**Vad används Aspose.Slides Java till?**  
+Den används för att hantera PowerPoint-presentationer programmatiskt, vilket möjliggör uppgifter som att ta bort oanvända bilder.
+
+**Hur kommer jag igång med Aspose.Slides för Java?**  
+Börja med att lägga till biblioteket som ett beroende i ditt projekt och följ installationsstegen som beskrivs ovan.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för att utvärdera dess funktioner.
+
+**Vilka är några vanliga problem när man tar bort oanvända bilder?**  
+Säkerställ korrekta sökvägar och kompatibla JDK-versioner. Kassera `Presentation` objekt för att undvika minnesläckor.
+
+**Hur förbättrar det prestandan att ta bort oanvända bilder?**  
+Det minskar filstorleken, snabbar upp laddningstiderna och förbättrar den totala presentationseffektiviteten.
 
 ## Resurser
 - [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

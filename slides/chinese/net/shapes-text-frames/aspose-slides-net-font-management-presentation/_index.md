@@ -142,16 +142,20 @@ Install-Package Aspose.Slides
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 允许开发人员以编程方式操作 PowerPoint 演示文稿的库。
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。您可以考虑获取免费试用版或临时许可证，以获得完整功能。
-3. **如何在我的 .NET 项目中安装 Aspose.Slides？**
-   - 使用上面概述的安装方法之一通过 NuGet 将其添加到您的项目中。
-4. **什么是嵌入字体？为什么要使用它们？**
-   - 嵌入字体通过在文件本身中包含字体数据来确保演示文稿在不同设备上正确显示。
-5. **在哪里可以找到有关 Aspose.Slides for .NET 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 或者 [下载页面](https://releases.aspose.com/slides/net/) 以获得更多信息和支持。
+**什么是 Aspose.Slides for .NET？**  
+允许开发人员以编程方式操作 PowerPoint 演示文稿的库。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。您可以考虑获取免费试用版或临时许可证，以获得完整功能。
+
+**如何在我的 .NET 项目中安装 Aspose.Slides？**  
+使用上面概述的安装方法之一通过 NuGet 将其添加到您的项目中。
+
+**什么是嵌入字体？为什么要使用它们？**  
+嵌入字体通过在文件本身中包含字体数据来确保演示文稿在不同设备上正确显示。
+
+**在哪里可以找到有关 Aspose.Slides for .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 或者 [下载页面](https://releases.aspose.com/slides/net/) 以获得更多信息和支持。
 
 ## 资源
 - **文档：** [Aspose Slides .NET 参考](https://reference.aspose.com/slides/net/)

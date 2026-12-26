@@ -167,20 +167,20 @@ Tout au long de ce tutoriel, nous avons exploré les bases de la configuration d
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Suivez le guide de configuration en utilisant Maven, Gradle ou les options de téléchargement direct comme décrit précédemment.
-   
-2. **Aspose.Slides peut-il manipuler des présentations existantes ?**
-   - Absolument ! Il prend en charge la lecture et la modification du contenu des fichiers PPT/PPTX existants.
+**Comment installer Aspose.Slides pour Java ?**  
+Suivez le guide de configuration en utilisant Maven, Gradle ou les options de téléchargement direct comme décrit précédemment.
 
-3. **Quels sont les problèmes courants lors du démarrage avec Aspose.Slides ?**
-   - Assurez-vous que les dépendances sont correctement configurées ; vérifiez les exigences de licence si vous rencontrez des limitations.
+**Aspose.Slides peut-il manipuler des présentations existantes ?**  
+Absolument ! Il prend en charge la lecture et la modification du contenu des fichiers PPT/PPTX existants.
 
-4. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**
-   - Suivez les directives d’utilisation des ressources et les meilleures pratiques mentionnées dans la section Considérations relatives aux performances.
-   
-5. **Quelles intégrations peuvent améliorer mon utilisation d'Aspose.Slides ?**
-   - Intégrez-vous aux systèmes de bases de données pour la génération de contenu dynamique ou aux outils de gestion de projet pour la diffusion automatisée de rapports.
+**Quels sont les problèmes courants lors du démarrage avec Aspose.Slides ?**  
+Assurez-vous que les dépendances sont correctement configurées ; vérifiez les exigences de licence si vous rencontrez des limitations.
+
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**  
+Suivez les directives d’utilisation des ressources et les meilleures pratiques mentionnées dans la section Considérations relatives aux performances.
+
+**Quelles intégrations peuvent améliorer mon utilisation d'Aspose.Slides ?**  
+Intégrez-vous aux systèmes de bases de données pour la génération de contenu dynamique ou aux outils de gestion de projet pour la diffusion automatisée de rapports.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

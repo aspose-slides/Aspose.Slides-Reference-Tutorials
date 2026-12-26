@@ -140,20 +140,20 @@ Klaar om het uit te proberen? Pas deze technieken toe in een project en zie hoe 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek waarmee u programmatisch PowerPoint-bestanden kunt maken, bewerken en converteren in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee u programmatisch PowerPoint-bestanden kunt maken, bewerken en converteren in .NET-toepassingen.
 
-2. **Hoe ga ik om met grote PPTX-bestanden tijdens de conversie?**
-   - Optimaliseer media-inhoud en gebruik efficiënte geheugenbeheerpraktijken.
+**Hoe ga ik om met grote PPTX-bestanden tijdens de conversie?**  
+Optimaliseer media-inhoud en gebruik efficiënte geheugenbeheerpraktijken.
 
-3. **Kan ik de HTML-uitvoer verder aanpassen?**
-   - Ja, met aangepaste controllers kunt u de HTML-uitvoer uitgebreid aanpassen.
+**Kan ik de HTML-uitvoer verder aanpassen?**  
+Ja, met aangepaste controllers kunt u de HTML-uitvoer uitgebreid aanpassen.
 
-4. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) voor hulp van experts uit de gemeenschap en Aspose-personeel.
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) voor hulp van experts uit de gemeenschap en Aspose-personeel.
 
-5. **Is het mogelijk om dit conversieproces in batchmodus te automatiseren?**
-   - Jazeker, u kunt de conversie van meerdere bestanden scripten met behulp van lussen of taakplanners.
+**Is het mogelijk om dit conversieproces in batchmodus te automatiseren?**  
+Jazeker, u kunt de conversie van meerdere bestanden scripten met behulp van lussen of taakplanners.
 
 ## Bronnen
 

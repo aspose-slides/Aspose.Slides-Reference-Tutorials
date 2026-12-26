@@ -134,16 +134,22 @@ Dans ce tutoriel, vous avez appris à charger, afficher et gérer des polices pe
 - Expérimentez différents styles de police pour trouver celui qui correspond le mieux à vos besoins.
 **Appel à l'action**:Implémentez ces solutions dans votre prochain projet de présentation et assistez à une transformation de son apparence !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante pour gérer les présentations PowerPoint en Java.
-2. **Comment charger des polices personnalisées à l'aide d'Aspose.Slides ?**
-   - Utiliser `FontsLoader.loadExternalFonts` avec le chemin vers vos fichiers de polices.
-3. **Puis-je utiliser plusieurs polices personnalisées dans une seule présentation ?**
-   - Oui, spécifiez tous les chemins de police requis lors de leur chargement.
-4. **Que dois-je faire si mes polices personnalisées ne s'affichent pas correctement ?**
-   - Assurez-vous que les fichiers de polices sont accessibles et effacez le cache des polices si nécessaire.
-5. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**
-   - Gérez régulièrement les ressources, effacez les caches et suivez les meilleures pratiques de gestion de la mémoire Java.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint en Java.
+
+**Comment charger des polices personnalisées à l'aide d'Aspose.Slides ?**  
+Utiliser `FontsLoader.loadExternalFonts` avec le chemin vers vos fichiers de polices.
+
+**Puis-je utiliser plusieurs polices personnalisées dans une seule présentation ?**  
+Oui, spécifiez tous les chemins de police requis lors de leur chargement.
+
+**Que dois-je faire si mes polices personnalisées ne s'affichent pas correctement ?**  
+Assurez-vous que les fichiers de polices sont accessibles et effacez le cache des polices si nécessaire.
+
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**  
+Gérez régulièrement les ressources, effacez les caches et suivez les meilleures pratiques de gestion de la mémoire Java.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)

@@ -169,16 +169,21 @@ Die Optimierung der Leistung ist besonders bei großen Datensätzen entscheidend
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java ein TreeMap-Diagramm in PowerPoint erstellen und anpassen. Diese leistungsstarke Funktion verbessert Ihre Präsentationen, indem sie klare Einblicke in hierarchische Datenstrukturen bietet. Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie sich mit anderen Diagrammtypen und erweiterten Anpassungsoptionen befassen.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, Sie können es mit eingeschränkter Funktionalität mit der kostenlosen Testversion ausprobieren.
-2. **Wie aktualisiere ich auf eine neuere Version von Aspose.Slides?**
-   - Ersetzen Sie Ihre aktuelle Abhängigkeit in `pom.xml` oder `build.gradle` mit der neuen Versionsnummer und kompilieren Sie Ihr Projekt neu.
-3. **Was passiert, wenn meine Diagrammdaten die Speichergrenzen überschreiten?**
-   - Optimieren Sie die Datenverarbeitung, indem Sie kleinere Blöcke verarbeiten oder effizientere Algorithmen verwenden.
-4. **Ist Aspose.Slides mit allen Java-Umgebungen kompatibel?**
-   - Es erfordert JDK 16 oder höher; stellen Sie vor der Einrichtung die Kompatibilität sicher.
-5. **Kann ich das Aussehen von TreeMap-Diagrammen weiter anpassen?**
-   - Ja, erkunden Sie zusätzliche Styling-Optionen in der API-Dokumentation für eine umfassendere Anpassung.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, Sie können es mit eingeschränkter Funktionalität mit der kostenlosen Testversion ausprobieren.
+
+**Wie aktualisiere ich auf eine neuere Version von Aspose.Slides?**  
+Ersetzen Sie Ihre aktuelle Abhängigkeit in `pom.xml` oder `build.gradle` mit der neuen Versionsnummer und kompilieren Sie Ihr Projekt neu.
+
+**Was passiert, wenn meine Diagrammdaten die Speichergrenzen überschreiten?**  
+Optimieren Sie die Datenverarbeitung, indem Sie kleinere Blöcke verarbeiten oder effizientere Algorithmen verwenden.
+
+**Ist Aspose.Slides mit allen Java-Umgebungen kompatibel?**  
+Es erfordert JDK 16 oder höher; stellen Sie vor der Einrichtung die Kompatibilität sicher.
+
+**Kann ich das Aussehen von TreeMap-Diagrammen weiter anpassen?**  
+Ja, erkunden Sie zusätzliche Styling-Optionen in der API-Dokumentation für eine umfassendere Anpassung.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

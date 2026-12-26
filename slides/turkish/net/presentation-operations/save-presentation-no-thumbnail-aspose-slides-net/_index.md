@@ -124,20 +124,20 @@ Sonraki adımlar arasında Aspose.Slides'ın daha fazla özelliğini keşfetmek 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - .NET kullanarak PowerPoint sunumlarını programlı olarak yönetmeye yarayan bir kütüphane.
+**Aspose.Slides nedir?**  
+.NET kullanarak PowerPoint sunumlarını programlı olarak yönetmeye yarayan bir kütüphane.
 
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Geliştirme ortamınızın paket yöneticisinde verilen kurulum komutlarını kullanın.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Geliştirme ortamınızın paket yöneticisinde verilen kurulum komutlarını kullanın.
 
-3. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, temel işlevleri test etmek için bir deneme sürümü mevcuttur.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, temel işlevleri test etmek için bir deneme sürümü mevcuttur.
 
-4. **Bu yöntem diğer sunum özelliklerini etkiliyor mu?**
-   - Hayır, yalnızca kayıt sırasında küçük resim oluşturulmasını etkiler.
+**Bu yöntem diğer sunum özelliklerini etkiliyor mu?**  
+Hayır, yalnızca kayıt sırasında küçük resim oluşturulmasını etkiler.
 
-5. **Sunumlarımda özel küçük resimler varsa ne olur?**
-   - Bu ayar, mevcut küçük resimleri üzerine yazmayarak korur.
+**Sunumlarımda özel küçük resimler varsa ne olur?**  
+Bu ayar, mevcut küçük resimleri üzerine yazmayarak korur.
 
 ## Kaynaklar
 

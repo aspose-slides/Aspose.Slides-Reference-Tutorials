@@ -133,16 +133,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak dodawać kolumny w ramkach teks
 **Następne kroki**: Spróbuj wdrożyć to rozwiązanie w jednym ze swoich projektów i zapoznaj się z bardziej zaawansowanymi opcjami dostosowywania dostępnymi w Aspose.Slides.
 
 ## Sekcja FAQ
-1. **Czy mogę dodać więcej niż dwie kolumny?**
-   - Tak, dostosuj `column_count` do dowolnej liczby.
-2. **Co zrobić, jeśli mój tekst nie pasuje?**
-   - Zmień rozmiar kształtu lub zmniejsz rozmiar czcionki, aby lepiej dopasować.
-3. **Czy potrzebuję licencji na wszystkie funkcje?**
-   - Mimo że niektóre funkcje są dostępne w trybie próbnym, do użytku produkcyjnego zaleca się wykupienie pełnej licencji.
-4. **Czy mogę zintegrować to z innymi bibliotekami Pythona?**
-   - Oczywiście! Aspose.Slides dobrze współpracuje z innymi bibliotekami przetwarzania danych i prezentacji.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Odwiedź [Fora Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z ich obszerną dokumentacją, aby uzyskać pomoc.
+
+**Czy mogę dodać więcej niż dwie kolumny?**  
+Tak, dostosuj `column_count` do dowolnej liczby.
+
+**Co zrobić, jeśli mój tekst nie pasuje?**  
+Zmień rozmiar kształtu lub zmniejsz rozmiar czcionki, aby lepiej dopasować.
+
+**Czy potrzebuję licencji na wszystkie funkcje?**  
+Mimo że niektóre funkcje są dostępne w trybie próbnym, do użytku produkcyjnego zaleca się wykupienie pełnej licencji.
+
+**Czy mogę zintegrować to z innymi bibliotekami Pythona?**  
+Oczywiście! Aspose.Slides dobrze współpracuje z innymi bibliotekami przetwarzania danych i prezentacji.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Odwiedź [Fora Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z ich obszerną dokumentacją, aby uzyskać pomoc.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/python-net/)

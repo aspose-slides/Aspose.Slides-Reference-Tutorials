@@ -143,20 +143,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint sunumlarında varsayılan 
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak PowerPoint sunumları oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
-   
-2. **İngilizce dışında farklı bir metin dilini nasıl ayarlarım?**
-   - Uygun BCP-47 kodunu kullanın (örneğin Fransızca için "fr-FR").
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint sunumları oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
 
-3. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru kaynak yönetimi ve optimizasyon teknikleriyle.
+**İngilizce dışında farklı bir metin dilini nasıl ayarlarım?**  
+Uygun BCP-47 kodunu kullanın (örneğin Fransızca için "fr-FR").
 
-4. **Aspose.Slides'daki LoadOptions nedir?**
-   - Bir sunumu yüklerken varsayılan metin dili gibi ayarları belirtmenize olanak tanıyan bir yapılandırma nesnesidir.
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, doğru kaynak yönetimi ve optimizasyon teknikleriyle.
 
-5. **Geliştirme amaçlı lisans satın almak gerekli midir?**
-   - Kısa süreli deneme ve geliştirmeler için herhangi bir kısıtlama olmaksızın geçici lisans alınabilir.
+**Aspose.Slides'daki LoadOptions nedir?**  
+Bir sunumu yüklerken varsayılan metin dili gibi ayarları belirtmenize olanak tanıyan bir yapılandırma nesnesidir.
+
+**Geliştirme amaçlı lisans satın almak gerekli midir?**  
+Kısa süreli deneme ve geliştirmeler için herhangi bir kısıtlama olmaksızın geçici lisans alınabilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

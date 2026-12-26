@@ -138,16 +138,20 @@ Experimente implementar essas mudanças no seu próximo projeto do PowerPoint e 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar pip: `pip install aspose.slides`.
-2. **Posso alterar outros tipos de eixos nos meus gráficos?**
-   - Sim, explore eixos verticais ou eixos secundários usando métodos semelhantes.
-3. **E se o gráfico não estiver no primeiro slide?**
-   - Ajuste seu código para acessar o índice de slides correto.
-4. **Como lidar com apresentações com vários gráficos?**
-   - Percorra as formas e identifique os gráficos por tipo antes de modificá-los.
-5. **Existem limitações no uso de uma licença de teste gratuita?**
-   - Os testes gratuitos podem ter limites de uso, mas oferecem testes completos de recursos.
+**Como instalo o Aspose.Slides para Python?**  
+Usar pip: `pip install aspose.slides`.
+
+**Posso alterar outros tipos de eixos nos meus gráficos?**  
+Sim, explore eixos verticais ou eixos secundários usando métodos semelhantes.
+
+**E se o gráfico não estiver no primeiro slide?**  
+Ajuste seu código para acessar o índice de slides correto.
+
+**Como lidar com apresentações com vários gráficos?**  
+Percorra as formas e identifique os gráficos por tipo antes de modificá-los.
+
+**Existem limitações no uso de uma licença de teste gratuita?**  
+Os testes gratuitos podem ter limites de uso, mas oferecem testes completos de recursos.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

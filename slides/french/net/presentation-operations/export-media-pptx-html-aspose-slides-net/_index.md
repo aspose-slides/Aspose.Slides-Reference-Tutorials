@@ -153,16 +153,20 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 
 ## Section FAQ
 
-1. **Comment gérer les grandes présentations ?**
-   - Optimisez en segmentant les tâches et en utilisant des techniques efficaces de gestion de la mémoire dans .NET.
-2. **Puis-je personnaliser davantage la sortie HTML ?**
-   - Oui, explorez davantage `HtmlOptions` paramètres pour plus d'options de personnalisation.
-3. **Quelle est la configuration système requise pour Aspose.Slides ?**
-   - Compatible avec la plupart des environnements .NET modernes ; vérifiez la compatibilité des versions spécifiques sur le [site officiel](https://reference.aspose.com/slides/net/).
-4. **L’utilisation d’Aspose.Slides a-t-elle un coût ?**
-   - Un essai gratuit est disponible et diverses options de licence sont proposées en fonction de vos besoins.
-5. **Comment résoudre les problèmes d’exportation ?**
-   - Vérifiez les chemins d'accès aux fichiers, assurez-vous que la configuration de la licence est correcte et examinez les messages d'erreur pour obtenir des indices.
+**Comment gérer les grandes présentations ?**  
+Optimisez en segmentant les tâches et en utilisant des techniques efficaces de gestion de la mémoire dans .NET.
+
+**Puis-je personnaliser davantage la sortie HTML ?**  
+Oui, explorez davantage `HtmlOptions` paramètres pour plus d'options de personnalisation.
+
+**Quelle est la configuration système requise pour Aspose.Slides ?**  
+Compatible avec la plupart des environnements .NET modernes ; vérifiez la compatibilité des versions spécifiques sur le [site officiel](https://reference.aspose.com/slides/net/).
+
+**L’utilisation d’Aspose.Slides a-t-elle un coût ?**  
+Un essai gratuit est disponible et diverses options de licence sont proposées en fonction de vos besoins.
+
+**Comment résoudre les problèmes d’exportation ?**  
+Vérifiez les chemins d'accès aux fichiers, assurez-vous que la configuration de la licence est correcte et examinez les messages d'erreur pour obtenir des indices.
 
 ## Ressources
 

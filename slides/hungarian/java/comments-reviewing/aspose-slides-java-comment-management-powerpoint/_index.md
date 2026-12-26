@@ -174,15 +174,20 @@ Ez az oktatóanyag végigvezetett a PowerPoint-bemutatókban a szülőmegjegyzé
 - Fontolja meg az Aspose.Slides Java integrálását más eszközökkel a prezentációs feladatok automatizálása érdekében.
 
 ## GYIK szekció
-1. **Mik azok a szülői vélemények?**
-   - A szülői megjegyzések elsődleges jegyzetekként szolgálnak a dián, amelyekhez válaszok csatolhatók, elősegítve a strukturált visszajelzést.
-2. **Hogyan kezelhetem több szerző hozzászólásait?**
-   - Különböző hozzáadása `ICommentAuthor` példányokat, amelyek az egyes szerzőket képviselik, és csatolják a hozzájuk tartozó megjegyzéseket.
-3. **Eltávolíthatok csak bizonyos válaszokat anélkül, hogy a fő hozzászólást érintenem kellene?**
-   - Jelenleg egy szülő hozzászólás eltávolítása a hozzá tartozó válaszokat is törli. Érdemes lehet manuálisan kezelni a hozzászólásokat, ha szelektív eltávolításra van szükség.
-4. **Milyen gyakori problémák vannak az Aspose.Slides Java teljesítményével kapcsolatban?**
-   - A teljesítmény nagyon nagyméretű prezentációk esetén romolhat; optimalizáljon a memória hatékony kezelésével és a feldolgozás hatékonyságával.
-5. **Hol kaphatok támogatást az Aspose.Slides haladó használatához?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy további segítségért forduljon az ügyfélszolgálatukhoz.
+
+**Mik azok a szülői vélemények?**  
+A szülői megjegyzések elsődleges jegyzetekként szolgálnak a dián, amelyekhez válaszok csatolhatók, elősegítve a strukturált visszajelzést.
+
+**Hogyan kezelhetem több szerző hozzászólásait?**  
+Különböző hozzáadása `ICommentAuthor` példányokat, amelyek az egyes szerzőket képviselik, és csatolják a hozzájuk tartozó megjegyzéseket.
+
+**Eltávolíthatok csak bizonyos válaszokat anélkül, hogy a fő hozzászólást érintenem kellene?**  
+Jelenleg egy szülő hozzászólás eltávolítása a hozzá tartozó válaszokat is törli. Érdemes lehet manuálisan kezelni a hozzászólásokat, ha szelektív eltávolításra van szükség.
+
+**Milyen gyakori problémák vannak az Aspose.Slides Java teljesítményével kapcsolatban?**  
+A teljesítmény nagyon nagyméretű prezentációk esetén romolhat; optimalizáljon a memória hatékony kezelésével és a feldolgozás hatékonyságával.
+
+**Hol kaphatok támogatást az Aspose.Slides haladó használatához?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy további segítségért forduljon az ügyfélszolgálatukhoz.
 
 ## Erőforrás

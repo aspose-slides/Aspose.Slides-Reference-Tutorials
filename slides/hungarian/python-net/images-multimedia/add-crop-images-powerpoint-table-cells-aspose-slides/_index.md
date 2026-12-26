@@ -129,16 +129,21 @@ Most már elsajátítottad a képek hozzáadását és kivágását a PowerPoint
 **Következő lépések**Kísérletezz különböző képformátumokkal, és fedezd fel az Aspose.Slides további funkcióit, hogy még jobban fejleszd prezentációs készségeidet.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, kezdje ideiglenes licenccel, vagy használja a próbaverziót.
-2. **Hogyan kezeljem a különböző képformátumokat?**
-   - Az Aspose.Slides számos formátumot támogat, például JPEG, PNG és GIF formátumot. A képek betöltése előtt ellenőrizd a formátumukat, így ellenőrizheted a kompatibilitást.
-3. **Lehetséges a táblázat méretét dinamikusan beállítani a tartalom alapján?**
-   - Igen, programozottan beállítható a cellaméret a kép méretei vagy más tartalom alapján.
-4. **Mi van, ha hibát tapasztalok a licenceléssel kapcsolatban?**
-   - Ellenőrizze a licencfájl elérési útját, és győződjön meg arról, hogy az előfizetése aktív.
-5. **Hogyan vághatok képeket adott méretre?**
-   - Használat `crop_right`, `crop_left`, `crop_top`, és `crop_bottom` tulajdonságok a pontos vágási paraméterek pontokban történő megadásához.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, kezdje ideiglenes licenccel, vagy használja a próbaverziót.
+
+**Hogyan kezeljem a különböző képformátumokat?**  
+Az Aspose.Slides számos formátumot támogat, például JPEG, PNG és GIF formátumot. A képek betöltése előtt ellenőrizd a formátumukat, így ellenőrizheted a kompatibilitást.
+
+**Lehetséges a táblázat méretét dinamikusan beállítani a tartalom alapján?**  
+Igen, programozottan beállítható a cellaméret a kép méretei vagy más tartalom alapján.
+
+**Mi van, ha hibát tapasztalok a licenceléssel kapcsolatban?**  
+Ellenőrizze a licencfájl elérési útját, és győződjön meg arról, hogy az előfizetése aktív.
+
+**Hogyan vághatok képeket adott méretre?**  
+Használat `crop_right`, `crop_left`, `crop_top`, és `crop_bottom` tulajdonságok a pontos vágási paraméterek pontokban történő megadásához.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

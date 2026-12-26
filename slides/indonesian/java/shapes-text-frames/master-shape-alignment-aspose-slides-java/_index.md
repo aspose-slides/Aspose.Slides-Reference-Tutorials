@@ -166,20 +166,21 @@ Terkadang, Anda hanya perlu menyelaraskan bentuk tertentu dalam satu grup. Fitur
 Dengan menguasai penyelarasan bentuk dengan Aspose.Slides untuk Java, Anda dapat membuat presentasi PowerPoint yang profesional dan menarik secara visual. Bereksperimenlah dengan penyelarasan dan pengelompokan yang berbeda untuk menemukan yang paling sesuai dengan kebutuhan Anda. Siap untuk membawa keterampilan presentasi Anda ke tingkat berikutnya? Cobalah menerapkan teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?**
-   - Gunakan dependensi Maven atau Gradle, atau unduh langsung dari situs web Aspose.
 
-2. **Bisakah saya menyelaraskan bentuk di beberapa slide?**
-   - Ya, ulangi melalui slide dan terapkan metode penyelarasan sesuai kebutuhan.
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Gunakan dependensi Maven atau Gradle, atau unduh langsung dari situs web Aspose.
 
-3. **Apa saja masalah umum dengan penyelarasan bentuk?**
-   - Pastikan koordinatnya benar; ketidakselarasan sering kali terjadi akibat nilai posisi yang salah.
+**Bisakah saya menyelaraskan bentuk di beberapa slide?**  
+Ya, ulangi melalui slide dan terapkan metode penyelarasan sesuai kebutuhan.
 
-4. **Bagaimana cara mengelola presentasi besar secara efisien?**
-   - Buang sumber daya dengan benar dan gunakan pemrosesan batch untuk pengoptimalan kinerja.
+**Apa saja masalah umum dengan penyelarasan bentuk?**  
+Pastikan koordinatnya benar; ketidakselarasan sering kali terjadi akibat nilai posisi yang salah.
 
-5. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Uji coba gratis tersedia, tetapi lisensi diperlukan untuk akses penuh.
+**Bagaimana cara mengelola presentasi besar secara efisien?**  
+Buang sumber daya dengan benar dan gunakan pemrosesan batch untuk pengoptimalan kinerja.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Uji coba gratis tersedia, tetapi lisensi diperlukan untuk akses penuh.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi API Java Aspose.Slides](https://reference.aspose.com/slides/java/)

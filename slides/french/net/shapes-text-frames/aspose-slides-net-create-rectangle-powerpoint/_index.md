@@ -171,20 +171,20 @@ Essayez ces techniques dans votre prochain projet et voyez comment l’automatis
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer, modifier et manipuler des présentations PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et manipuler des présentations PowerPoint par programmation.
 
-2. **Comment installer Aspose.Slides pour .NET ?**
-   - Installez-le via l'interface de ligne de commande .NET, la console du gestionnaire de packages ou l'interface utilisateur du gestionnaire de packages NuGet, comme indiqué dans la section de configuration.
+**Comment installer Aspose.Slides pour .NET ?**  
+Installez-le via l'interface de ligne de commande .NET, la console du gestionnaire de packages ou l'interface utilisateur du gestionnaire de packages NuGet, comme indiqué dans la section de configuration.
 
-3. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Envisagez d'obtenir un essai gratuit ou une licence temporaire pour accéder à toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez d'obtenir un essai gratuit ou une licence temporaire pour accéder à toutes les fonctionnalités.
 
-4. **Comment enregistrer une présentation par programmation ?**
-   - Utilisez le `Save` méthode sur votre `Presentation` objet, spécifiant le chemin du fichier et le format (par exemple, SaveFormat.Pptx).
+**Comment enregistrer une présentation par programmation ?**  
+Utilisez le `Save` méthode sur votre `Presentation` objet, spécifiant le chemin du fichier et le format (par exemple, SaveFormat.Pptx).
 
-5. **Que faire si mon répertoire n'existe pas lors de l'enregistrement d'un fichier ?**
-   - Implémentez les vérifications de répertoire comme indiqué dans ce didacticiel pour créer des répertoires selon vos besoins.
+**Que faire si mon répertoire n'existe pas lors de l'enregistrement d'un fichier ?**  
+Implémentez les vérifications de répertoire comme indiqué dans ce didacticiel pour créer des répertoires selon vos besoins.
 
 ## Ressources
 

@@ -165,16 +165,21 @@ Bây giờ bạn đã học cách tạo và tùy chỉnh biểu đồ trong bả
 - Tích hợp Aspose.Slides vào các ứng dụng .NET hiện có để tạo báo cáo tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Slides là gì?**
-   - Nó được sử dụng để tạo, sửa đổi và quản lý các bài thuyết trình theo chương trình trong môi trường .NET.
-2. **Tôi có thể tùy chỉnh loại biểu đồ bằng Aspose.Slides không?**
-   - Có, bạn có thể thêm nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn, v.v., với các tùy chọn tùy chỉnh có sẵn.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**
-   - Tối ưu hóa các điểm dữ liệu của bạn và cân nhắc tóm tắt dữ liệu để có hiệu suất tốt hơn.
-4. **Có hỗ trợ các định dạng Microsoft Office khác không?**
-   - Có, Aspose.Slides hỗ trợ chuyển đổi giữa các định dạng Office khác nhau như PowerPoint sang PDF.
-5. **Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**
-   - Các [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) là nguồn tài nguyên tuyệt vời để hỗ trợ và thảo luận.
+
+**Công dụng chính của Aspose.Slides là gì?**  
+Nó được sử dụng để tạo, sửa đổi và quản lý các bài thuyết trình theo chương trình trong môi trường .NET.
+
+**Tôi có thể tùy chỉnh loại biểu đồ bằng Aspose.Slides không?**  
+Có, bạn có thể thêm nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn, v.v., với các tùy chọn tùy chỉnh có sẵn.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**  
+Tối ưu hóa các điểm dữ liệu của bạn và cân nhắc tóm tắt dữ liệu để có hiệu suất tốt hơn.
+
+**Có hỗ trợ các định dạng Microsoft Office khác không?**  
+Có, Aspose.Slides hỗ trợ chuyển đổi giữa các định dạng Office khác nhau như PowerPoint sang PDF.
+
+**Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**  
+Các [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) là nguồn tài nguyên tuyệt vời để hỗ trợ và thảo luận.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -138,16 +138,20 @@ Como próximos pasos, considere explorar otras características ofrecidas por As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo aplico diferentes estilos dentro de un solo párrafo?**
-   - Utilice el `end_paragraph_portion_format` propiedad para establecer un formato específico para las partes al final de un párrafo.
-2. **¿Puedo cambiar fuentes y tamaños en Aspose.Slides?**
-   - Sí, puedes personalizar tanto los tipos de fuente como los tamaños usando propiedades como `font_height` y `latin_font`.
-3. **¿Es posible integrar Aspose.Slides con otros lenguajes de programación?**
-   - Si bien este tutorial se centra en Python, Aspose.Slides también está disponible para .NET, Java y más.
-4. **¿Qué pasa si encuentro errores de instalación con pip?**
-   - Asegúrese de que su entorno Python esté configurado correctamente y que tenga acceso a la red para descargar paquetes.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visite los foros de Aspose o consulte su documentación completa para obtener sugerencias para la solución de problemas y soporte de la comunidad.
+**¿Cómo aplico diferentes estilos dentro de un solo párrafo?**  
+Utilice el `end_paragraph_portion_format` propiedad para establecer un formato específico para las partes al final de un párrafo.
+
+**¿Puedo cambiar fuentes y tamaños en Aspose.Slides?**  
+Sí, puedes personalizar tanto los tipos de fuente como los tamaños usando propiedades como `font_height` y `latin_font`.
+
+**¿Es posible integrar Aspose.Slides con otros lenguajes de programación?**  
+Si bien este tutorial se centra en Python, Aspose.Slides también está disponible para .NET, Java y más.
+
+**¿Qué pasa si encuentro errores de instalación con pip?**  
+Asegúrese de que su entorno Python esté configurado correctamente y que tenga acceso a la red para descargar paquetes.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visite los foros de Aspose o consulte su documentación completa para obtener sugerencias para la solución de problemas y soporte de la comunidad.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

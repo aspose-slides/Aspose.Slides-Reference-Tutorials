@@ -154,20 +154,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tùy chỉnh 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình bằng Python.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình bằng Python.
 
-2. **Làm thế nào để áp dụng các kiểu phông chữ khác nhau vào bảng dữ liệu biểu đồ của tôi?**
-   - Sử dụng `font_name` tài sản trong `portion_format` để thiết lập các phông chữ cụ thể như Arial hoặc Times New Roman.
+**Làm thế nào để áp dụng các kiểu phông chữ khác nhau vào bảng dữ liệu biểu đồ của tôi?**  
+Sử dụng `font_name` tài sản trong `portion_format` để thiết lập các phông chữ cụ thể như Arial hoặc Times New Roman.
 
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Bạn có thể tải xuống và sử dụng phiên bản dùng thử có giới hạn. Có giấy phép tạm thời để sử dụng mở rộng trong quá trình phát triển.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể tải xuống và sử dụng phiên bản dùng thử có giới hạn. Có giấy phép tạm thời để sử dụng mở rộng trong quá trình phát triển.
 
-4. **Có thể thay đổi màu phông chữ của bảng dữ liệu biểu đồ không?**
-   - Vâng, điều chỉnh `portion_format.fill_format.fill_type` và thiết lập màu mong muốn bằng cách sử dụng giá trị RGB.
+**Có thể thay đổi màu phông chữ của bảng dữ liệu biểu đồ không?**  
+Vâng, điều chỉnh `portion_format.fill_format.fill_type` và thiết lập màu mong muốn bằng cách sử dụng giá trị RGB.
 
-5. **Làm thế nào để xử lý lỗi khi tùy chỉnh phông chữ trong Aspose.Slides?**
-   - Đảm bảo tất cả các thuộc tính được tham chiếu và khởi tạo chính xác trước khi áp dụng chúng. Kiểm tra các bản cập nhật hoặc bản vá cho thư viện nếu sự cố vẫn tiếp diễn.
+**Làm thế nào để xử lý lỗi khi tùy chỉnh phông chữ trong Aspose.Slides?**  
+Đảm bảo tất cả các thuộc tính được tham chiếu và khởi tạo chính xác trước khi áp dụng chúng. Kiểm tra các bản cập nhật hoặc bản vá cho thư viện nếu sự cố vẫn tiếp diễn.
 
 ## Tài nguyên
 

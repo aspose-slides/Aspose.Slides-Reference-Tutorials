@@ -141,16 +141,20 @@ Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque qui permet la manipulation programmatique des présentations PowerPoint, y compris les tâches d'extraction et de modification.
-2. **Comment puis-je extraire d'autres types multimédias à l'aide d'Aspose.Slides ?**
-   - Des méthodes similaires s'appliquent ; utilisez les noms et propriétés de contrôle appropriés.
-3. **Puis-je automatiser ce processus pour plusieurs diapositives ou fichiers ?**
-   - Oui, en parcourant toutes les diapositives et présentations par programmation.
-4. **Que dois-je faire si un objet Flash n’est pas trouvé dans ma diapositive ?**
-   - Vérifiez le nom de l’objet Flash et assurez-vous qu’il existe sur la diapositive prévue.
-5. **Aspose.Slides est-il gratuit à utiliser à des fins commerciales ?**
-   - Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque qui permet la manipulation programmatique des présentations PowerPoint, y compris les tâches d'extraction et de modification.
+
+**Comment puis-je extraire d'autres types multimédias à l'aide d'Aspose.Slides ?**  
+Des méthodes similaires s'appliquent ; utilisez les noms et propriétés de contrôle appropriés.
+
+**Puis-je automatiser ce processus pour plusieurs diapositives ou fichiers ?**  
+Oui, en parcourant toutes les diapositives et présentations par programmation.
+
+**Que dois-je faire si un objet Flash n’est pas trouvé dans ma diapositive ?**  
+Vérifiez le nom de l’objet Flash et assurez-vous qu’il existe sur la diapositive prévue.
+
+**Aspose.Slides est-il gratuit à utiliser à des fins commerciales ?**  
+Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

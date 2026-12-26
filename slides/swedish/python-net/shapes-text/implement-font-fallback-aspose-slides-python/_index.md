@@ -89,11 +89,22 @@ Genom att följa den här guiden har du lärt dig hur du konfigurerar alternativ
 - Utforska fler funktioner i Aspose.Slides för att förbättra dina presentationsmöjligheter.
 Redo att testa det? Implementera dessa steg i ditt nästa projekt och se skillnaden!
 ## FAQ-sektion
-1. **Vad är en reservregel för teckensnitt?** En regel som anger alternativa teckensnitt för Unicode-intervall som inte stöds.
-2. **Hur installerar jag Aspose.Slides för Python?** Använda `pip install aspose.slides` för att installera det via pip.
-3. **Kan jag använda flera reservteckensnitt i en regel?** Ja, du kan ange en lista med reservteckensnitt separerade med kommateckensnitt.
-4. **Vad händer om reservtypsnittet inte heller är tillgängligt?** Systemet kommer att försöka använda andra installerade teckensnitt eller använda ett vanligt teckensnitt som standard.
-5. **Hur får jag en Aspose-licens för full funktionalitet?** Besök Asposes köpsida för att skaffa en permanent licens.
+
+**Vad är en reservregel för teckensnitt?**  
+En regel som anger alternativa teckensnitt för Unicode-intervall som inte stöds.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` för att installera det via pip.
+
+**Kan jag använda flera reservteckensnitt i en regel?**  
+Ja, du kan ange en lista med reservteckensnitt separerade med kommateckensnitt.
+
+**Vad händer om reservtypsnittet inte heller är tillgängligt?**  
+Systemet kommer att försöka använda andra installerade teckensnitt eller använda ett vanligt teckensnitt som standard.
+
+**Hur får jag en Aspose-licens för full funktionalitet?**  
+Besök Asposes köpsida för att skaffa en permanent licens.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner](https://releases.aspose.com/slides/python-net/)

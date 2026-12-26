@@ -140,16 +140,21 @@ Door Aspose.Slides voor Python in je workflow te integreren, kun je moeiteloos d
 Klaar om een stap verder te gaan? Probeer deze technieken eens in je volgende project!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik de pip-opdracht: `pip install aspose.slides`.
-2. **Kan ik Aspose.Slides gebruiken met andere gegevensbronnen dan Excel?**
-   - Ja, Aspose.Slides ondersteunt verschillende gegevensformaten, maar deze tutorial richt zich op Excel-werkmappen.
-3. **Wat moet ik doen als mijn grafiek niet correct wordt weergegeven in de presentatie?**
-   - Controleer uw celverwijzingen nogmaals en zorg dat de externe werkmap tijdens runtime toegankelijk is.
-4. **Hoe kan ik een tijdelijke licentie voor Aspose.Slides krijgen?**
-   - Bezoek [De licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
-5. **Zijn er beperkingen aan het gebruik van de gratis proefversie van Aspose.Slides?**
-   - Er kunnen voor de gratis proefperiode enkele gebruiksbeperkingen gelden, zoals watermerken in geëxporteerde bestanden.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik de pip-opdracht: `pip install aspose.slides`.
+
+**Kan ik Aspose.Slides gebruiken met andere gegevensbronnen dan Excel?**  
+Ja, Aspose.Slides ondersteunt verschillende gegevensformaten, maar deze tutorial richt zich op Excel-werkmappen.
+
+**Wat moet ik doen als mijn grafiek niet correct wordt weergegeven in de presentatie?**  
+Controleer uw celverwijzingen nogmaals en zorg dat de externe werkmap tijdens runtime toegankelijk is.
+
+**Hoe kan ik een tijdelijke licentie voor Aspose.Slides krijgen?**  
+Bezoek [De licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+
+**Zijn er beperkingen aan het gebruik van de gratis proefversie van Aspose.Slides?**  
+Er kunnen voor de gratis proefperiode enkele gebruiksbeperkingen gelden, zoals watermerken in geëxporteerde bestanden.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

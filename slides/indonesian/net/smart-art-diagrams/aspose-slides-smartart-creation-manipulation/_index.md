@@ -135,16 +135,21 @@ Kami telah membahas hal-hal penting dalam membuat dan memanipulasi grafik SmartA
 Bereksperimenlah dengan berbagai tata letak dan manipulasi simpul untuk menemukan penggunaan SmartArt yang lebih kreatif dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka lengkap untuk mengelola berkas PowerPoint secara terprogram.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, melalui lisensi uji coba, tetapi ada batasan dibandingkan dengan versi lengkap.
-3. **Bagaimana cara menambahkan node ke SmartArt?**
-   - Gunakan `AddNode` metode pada objek SmartArt yang ada.
-4. **Bisakah saya mengecek apakah suatu simpul tersembunyi dalam SmartArt?**
-   - Ya, dengan mengakses `IsHidden` properti dari simpul SmartArt.
-5. **Apa sajakah penggunaan Aspose.Slides?**
-   - Mengotomatiskan pembuatan presentasi, menyempurnakan visual laporan, dan banyak lagi.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka lengkap untuk mengelola berkas PowerPoint secara terprogram.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, melalui lisensi uji coba, tetapi ada batasan dibandingkan dengan versi lengkap.
+
+**Bagaimana cara menambahkan node ke SmartArt?**  
+Gunakan `AddNode` metode pada objek SmartArt yang ada.
+
+**Bisakah saya mengecek apakah suatu simpul tersembunyi dalam SmartArt?**  
+Ya, dengan mengakses `IsHidden` properti dari simpul SmartArt.
+
+**Apa sajakah penggunaan Aspose.Slides?**  
+Mengotomatiskan pembuatan presentasi, menyempurnakan visual laporan, dan banyak lagi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

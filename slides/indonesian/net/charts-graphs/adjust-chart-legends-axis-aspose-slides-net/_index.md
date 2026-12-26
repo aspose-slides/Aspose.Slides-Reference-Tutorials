@@ -150,16 +150,21 @@ Anda telah mempelajari cara menyesuaikan legenda bagan dan nilai sumbu menggunak
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for .NET digunakan?**  
-   Ini adalah pustaka yang hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
-   Anda bisa mendapatkan uji coba gratis atau membeli lisensi melalui [Situs web Aspose](https://purchase.aspose.com/buy).
-3. **Apakah mungkin untuk mengotomatiskan pembuatan bagan di PowerPoint dengan Aspose.Slides?**  
-   Ya, Anda dapat mengotomatiskan penambahan dan modifikasi bagan menggunakan Aspose.Slides untuk .NET.
-4. **Bisakah saya menyesuaikan beberapa grafik sekaligus?**  
-   Meskipun tutorial ini berfokus pada bagan tunggal, pemrosesan batch dapat dilakukan dengan mengulangi slide dan bentuk.
-5. **Apa saja kesalahan umum yang harus diwaspadai dengan Aspose.Slides?**  
-   Pastikan pengaturan jalur yang benar untuk dokumen dan lisensi, dan kelola sumber daya dengan hati-hati untuk menghindari kebocoran memori.
+
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Anda bisa mendapatkan uji coba gratis atau membeli lisensi melalui [Situs web Aspose](https://purchase.aspose.com/buy).
+
+**Apakah mungkin untuk mengotomatiskan pembuatan bagan di PowerPoint dengan Aspose.Slides?**  
+Ya, Anda dapat mengotomatiskan penambahan dan modifikasi bagan menggunakan Aspose.Slides untuk .NET.
+
+**Bisakah saya menyesuaikan beberapa grafik sekaligus?**  
+Meskipun tutorial ini berfokus pada bagan tunggal, pemrosesan batch dapat dilakukan dengan mengulangi slide dan bentuk.
+
+**Apa saja kesalahan umum yang harus diwaspadai dengan Aspose.Slides?**  
+Pastikan pengaturan jalur yang benar untuk dokumen dan lisensi, dan kelola sumber daya dengan hati-hati untuk menghindari kebocoran memori.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

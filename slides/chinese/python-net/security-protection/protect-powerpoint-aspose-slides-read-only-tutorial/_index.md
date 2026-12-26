@@ -122,16 +122,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 
 ## 常见问题解答部分
 
-1. **建议将 PowerPoint 设置为只读的目的是什么？**
-   - 它表明该文档不应被编辑，从而提供了一层防止未经授权的更改的保护。
-2. **如何购买 Aspose.Slides 许可证以供延长使用？**
-   - 访问 [Aspose 购买](https://purchase.aspose.com/buy) 以获得许可选项。
-3. **此功能可以用于大型演示文稿吗？**
-   - 是的，但请考虑按照教程中讨论的那样优化性能。
-4. **有没有办法严格执行只读状态？**
-   - 您可以使用 Aspose.Slides 的保护管理器功能设置严格的保护设置。
-5. **在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**
-   - 探索文档 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
+**建议将 PowerPoint 设置为只读的目的是什么？**  
+它表明该文档不应被编辑，从而提供了一层防止未经授权的更改的保护。
+
+**如何购买 Aspose.Slides 许可证以供延长使用？**  
+访问 [Aspose 购买](https://purchase.aspose.com/buy) 以获得许可选项。
+
+**此功能可以用于大型演示文稿吗？**  
+是的，但请考虑按照教程中讨论的那样优化性能。
+
+**有没有办法严格执行只读状态？**  
+您可以使用 Aspose.Slides 的保护管理器功能设置严格的保护设置。
+
+**在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**  
+探索文档 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 
 ## 资源
 - **文档：** [Aspose Slides Python 文档](https://reference.aspose.com/slides/python-net/)

@@ -168,20 +168,20 @@ Ya domina la detección de formatos de PowerPoint y la adición de diapositivas 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué versiones de PowerPoint admite Aspose.Slides?**
-   - Admite una amplia gama, desde formatos más antiguos como PPT95 hasta otros más nuevos como PPTX y ODP.
+**¿Qué versiones de PowerPoint admite Aspose.Slides?**  
+Admite una amplia gama, desde formatos más antiguos como PPT95 hasta otros más nuevos como PPTX y ODP.
 
-2. **¿Puedo modificar el contenido de la diapositiva usando Aspose.Slides?**
-   - ¡Claro! Puedes actualizar texto, imágenes, formas y más mediante programación.
+**¿Puedo modificar el contenido de la diapositiva usando Aspose.Slides?**  
+¡Claro! Puedes actualizar texto, imágenes, formas y más mediante programación.
 
-3. **¿Cómo manejo las excepciones en Aspose.Slides?**
-   - Utilice bloques try-catch para gestionar errores potenciales con elegancia, en particular cuando se trata de operaciones de entrada/salida de archivos.
+**¿Cómo manejo las excepciones en Aspose.Slides?**  
+Utilice bloques try-catch para gestionar errores potenciales con elegancia, en particular cuando se trata de operaciones de entrada/salida de archivos.
 
-4. **¿Es posible convertir presentaciones a diferentes formatos?**
-   - Sí, puedes exportar presentaciones a varios formatos, incluidos archivos PDF y de imagen.
+**¿Es posible convertir presentaciones a diferentes formatos?**  
+Sí, puedes exportar presentaciones a varios formatos, incluidos archivos PDF y de imagen.
 
-5. **¿Se puede utilizar Aspose.Slides en aplicaciones web?**
-   - ¡Por supuesto! Es compatible con .NET Core, lo que lo hace ideal tanto para entornos de escritorio como web.
+**¿Se puede utilizar Aspose.Slides en aplicaciones web?**  
+¡Por supuesto! Es compatible con .NET Core, lo que lo hace ideal tanto para entornos de escritorio como web.
 
 ## Recursos
 

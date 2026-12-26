@@ -127,16 +127,21 @@ Jelajahi fitur-fitur Aspose.Slides lebih lanjut, seperti manipulasi slide atau p
 **Ajakan Bertindak**:Coba terapkan solusi ini di proyek Anda berikutnya dan bagikan pengalaman Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Slides Java?**
-   - Mulailah dengan menyiapkan pustaka sebagai dependensi dalam proyek Java Anda.
-2. **Bisakah saya mengonversi presentasi ke format selain PDF?**
-   - Ya, Aspose.Slides mendukung berbagai format seperti gambar dan berbagai jenis dokumen.
-3. **Apa saja masalah umum saat mengonversi ke PDF?**
-   - Masalah yang umum terjadi meliputi jalur berkas yang salah atau izin yang tidak memadai pada direktori.
-4. **Mungkinkah mengonversi beberapa presentasi sekaligus secara batch?**
-   - Tentu saja! Anda dapat mengulang direktori presentasi dan menerapkan proses konversi ke masing-masing presentasi.
-5. **Bagaimana cara memastikan PDF yang dikonversi tetap berkualitas?**
-   - Pastikan presentasi sumber Anda diformat dengan baik, dan gunakan opsi penyimpanan yang tepat yang disediakan oleh Aspose.Slides.
+
+**Bagaimana cara memulai dengan Aspose.Slides Java?**  
+Mulailah dengan menyiapkan pustaka sebagai dependensi dalam proyek Java Anda.
+
+**Bisakah saya mengonversi presentasi ke format selain PDF?**  
+Ya, Aspose.Slides mendukung berbagai format seperti gambar dan berbagai jenis dokumen.
+
+**Apa saja masalah umum saat mengonversi ke PDF?**  
+Masalah yang umum terjadi meliputi jalur berkas yang salah atau izin yang tidak memadai pada direktori.
+
+**Mungkinkah mengonversi beberapa presentasi sekaligus secara batch?**  
+Tentu saja! Anda dapat mengulang direktori presentasi dan menerapkan proses konversi ke masing-masing presentasi.
+
+**Bagaimana cara memastikan PDF yang dikonversi tetap berkualitas?**  
+Pastikan presentasi sumber Anda diformat dengan baik, dan gunakan opsi penyimpanan yang tepat yang disediakan oleh Aspose.Slides.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

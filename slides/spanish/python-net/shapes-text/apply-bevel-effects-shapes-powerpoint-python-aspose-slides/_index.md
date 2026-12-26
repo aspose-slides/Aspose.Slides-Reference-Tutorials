@@ -146,20 +146,21 @@ Si sigue estas prácticas recomendadas, podrá mantener un funcionamiento fluido
 ¿Listo para llevar tus habilidades de presentación al siguiente nivel? ¡Prueba a implementar estas técnicas en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides Python?**
-   - Es una biblioteca diseñada para crear y manipular presentaciones de PowerPoint mediante programación, lo que le permite automatizar la creación de diapositivas y mejorar los efectos visuales.
 
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice el administrador de paquetes pip: `pip install aspose.slides`.
+**¿Para qué se utiliza Aspose.Slides Python?**  
+Es una biblioteca diseñada para crear y manipular presentaciones de PowerPoint mediante programación, lo que le permite automatizar la creación de diapositivas y mejorar los efectos visuales.
 
-3. **¿Puedo aplicar otros efectos 3D usando Aspose.Slides?**
-   - Sí, además de los efectos de bisel, puedes explorar varios formatos 3D y ajustes preestablecidos para personalizar tus diapositivas.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice el administrador de paquetes pip: `pip install aspose.slides`.
 
-4. **¿Se requiere una licencia para la funcionalidad completa de Aspose.Slides?**
-   - Si bien puedes usar la biblioteca en modo de prueba con limitaciones, adquirir una licencia te permite desbloquear todo su potencial.
+**¿Puedo aplicar otros efectos 3D usando Aspose.Slides?**  
+Sí, además de los efectos de bisel, puedes explorar varios formatos 3D y ajustes preestablecidos para personalizar tus diapositivas.
 
-5. **¿Cómo puedo solucionar problemas con la representación de formas?**
-   - Asegúrese de que todas las bibliotecas estén correctamente instaladas y que su entorno de Python esté configurado correctamente. Compruebe si hay errores tipográficos o de sintaxis en su código.
+**¿Se requiere una licencia para la funcionalidad completa de Aspose.Slides?**  
+Si bien puedes usar la biblioteca en modo de prueba con limitaciones, adquirir una licencia te permite desbloquear todo su potencial.
+
+**¿Cómo puedo solucionar problemas con la representación de formas?**  
+Asegúrese de que todas las bibliotecas estén correctamente instaladas y que su entorno de Python esté configurado correctamente. Compruebe si hay errores tipográficos o de sintaxis en su código.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

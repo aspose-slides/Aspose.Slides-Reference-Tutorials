@@ -168,16 +168,20 @@ Kísérletezz különböző helyőrző szövegekkel, és fedezd fel az Aspose.Sl
 
 ## GYIK szekció
 
-1. **Mi van, ha több dián kell fejléceket kezelnem?**
-   - Használjon hurkot `presentation.getSlides()` és alkalmazza a módosításokat az egyes diakon `HeaderFooterManager`.
-2. **Dinamikusan módosíthatom a lábléc szövegét a tartalom alapján?**
-   - Igen, beállíthatsz különböző szövegeket a kódodban található adott diaadatok elérésével.
-3. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - A diák kötegelt feldolgozása és a Java szemétgyűjtésének hatékony használata a memóriahasználat kezelésére.
-4. **Milyen korlátai vannak az Aspose.Slides ingyenes próbaverziójának?**
-   - Az ingyenes próbaverzió hozzáférést biztosít az összes funkcióhoz, de korlátozások lehetnek a fájlméretre vagy az időtartamra vonatkozóan.
-5. **Integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Abszolút! Használhatod Java keretrendszerekkel együtt webes alkalmazásokhoz, asztali alkalmazásokhoz stb.
+**Mi van, ha több dián kell fejléceket kezelnem?**  
+Használjon hurkot `presentation.getSlides()` és alkalmazza a módosításokat az egyes diakon `HeaderFooterManager`.
+
+**Dinamikusan módosíthatom a lábléc szövegét a tartalom alapján?**  
+Igen, beállíthatsz különböző szövegeket a kódodban található adott diaadatok elérésével.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+A diák kötegelt feldolgozása és a Java szemétgyűjtésének hatékony használata a memóriahasználat kezelésére.
+
+**Milyen korlátai vannak az Aspose.Slides ingyenes próbaverziójának?**  
+Az ingyenes próbaverzió hozzáférést biztosít az összes funkcióhoz, de korlátozások lehetnek a fájlméretre vagy az időtartamra vonatkozóan.
+
+**Integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Abszolút! Használhatod Java keretrendszerekkel együtt webes alkalmazásokhoz, asztali alkalmazásokhoz stb.
 
 ## Erőforrás
 

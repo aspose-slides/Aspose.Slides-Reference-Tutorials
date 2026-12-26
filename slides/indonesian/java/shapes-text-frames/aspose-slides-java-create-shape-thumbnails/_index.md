@@ -137,20 +137,21 @@ Anda kini telah mempelajari cara membuat gambar mini bentuk dari presentasi Powe
 Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Gradle?**
-   - Tambahkan dependensi seperti yang ditunjukkan di bagian pengaturan dan sinkronkan proyek Anda dengan file Gradle.
 
-2. **Bisakah saya membuat gambar mini untuk beberapa bentuk pada satu slide?**
-   - Ya, ulangi lagi `getShapes()` koleksi untuk membuat gambar untuk setiap bentuk.
+**Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Gradle?**  
+Tambahkan dependensi seperti yang ditunjukkan di bagian pengaturan dan sinkronkan proyek Anda dengan file Gradle.
 
-3. **Dalam format file apa saya dapat menyimpan gambar mini tersebut?**
-   - Aspose.Slides mendukung penyimpanan gambar dalam berbagai format seperti PNG, JPEG, dan BMP.
+**Bisakah saya membuat gambar mini untuk beberapa bentuk pada satu slide?**  
+Ya, ulangi lagi `getShapes()` koleksi untuk membuat gambar untuk setiap bentuk.
 
-4. **Bagaimana cara menangani slide tanpa bentuk?**
-   - Periksa apakah slide memiliki bentuk apa pun sebelum mencoba membuat gambar mini.
+**Dalam format file apa saya dapat menyimpan gambar mini tersebut?**  
+Aspose.Slides mendukung penyimpanan gambar dalam berbagai format seperti PNG, JPEG, dan BMP.
 
-5. **Apakah mungkin untuk menyesuaikan kualitas gambar mini yang dihasilkan?**
-   - Ya, Anda dapat menentukan dimensi dan pengaturan kompresi di `save()` parameter metode.
+**Bagaimana cara menangani slide tanpa bentuk?**  
+Periksa apakah slide memiliki bentuk apa pun sebelum mencoba membuat gambar mini.
+
+**Apakah mungkin untuk menyesuaikan kualitas gambar mini yang dihasilkan?**  
+Ya, Anda dapat menentukan dimensi dan pengaturan kompresi di `save()` parameter metode.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

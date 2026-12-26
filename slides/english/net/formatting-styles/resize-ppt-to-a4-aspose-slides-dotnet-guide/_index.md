@@ -169,17 +169,18 @@ To optimize performance while using Aspose.Slides, consider these tips:
 In this guide, you've learned how to resize a PowerPoint presentation to A4 format using Aspose.Slides for .NET. This automation not only saves time but also ensures precision in document formatting. If you're looking to further explore Aspose.Slides capabilities or integrate it with other systems, consider checking out the [Aspose.Slides documentation](https://reference.aspose.com/slides/net/).
 
 ## FAQ Section
-1. **How do I handle different slide orientations?**
-   - Adjust initial dimensions capturing logic to account for orientation differences.
 
-2. **Can I resize presentations in batch mode?**
-   - Yes, iterate over multiple files within a directory and apply the resizing logic.
+**How do I handle different slide orientations?**  
+Adjust initial dimensions capturing logic to account for orientation differences.
 
-3. **What if shapes overlap after resizing?**
-   - Implement additional checks to adjust positions based on your layout requirements.
+**Can I resize presentations in batch mode?**  
+Yes, iterate over multiple files within a directory and apply the resizing logic.
 
-4. **Is Aspose.Slides free for commercial use?**
-   - A trial is available, but a license is needed for commercial applications.
+**What if shapes overlap after resizing?**  
+Implement additional checks to adjust positions based on your layout requirements.
 
-5. **How do I integrate this with other systems?**
-   - Use .NET's interoperability features or REST APIs to connect with external services.
+**Is Aspose.Slides free for commercial use?**  
+A trial is available, but a license is needed for commercial applications.
+
+**How do I integrate this with other systems?**  
+Use .NET's interoperability features or REST APIs to connect with external services.

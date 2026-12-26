@@ -200,20 +200,20 @@ A következő lépések magukban foglalhatják az Aspose.Slides egyéb funkciói
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonban?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+**Mi az Aspose.Slides Pythonban?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t a rendszeremre?**
-   - Használat `pip install aspose.slides` hogy könnyen hozzáadhasd a Python környezetedhez.
+**Hogyan telepíthetem az Aspose.Slides-t a rendszeremre?**  
+Használat `pip install aspose.slides` hogy könnyen hozzáadhasd a Python környezetedhez.
 
-3. **Használhatom ezt a PowerPoint fájlok bármelyik verziójával?**
-   - Igen, az Aspose.Slides számos PowerPoint formátumot támogat.
+**Használhatom ezt a PowerPoint fájlok bármelyik verziójával?**  
+Igen, az Aspose.Slides számos PowerPoint formátumot támogat.
 
-4. **Milyen előnyei vannak a szövegigazítás automatizálásának a prezentációkban?**
-   - Időt takarít meg és biztosítja a diák egységességét.
+**Milyen előnyei vannak a szövegigazítás automatizálásának a prezentációkban?**  
+Időt takarít meg és biztosítja a diák egységességét.
 
-5. **Hol találok további forrásokat az Aspose.Slides használatáról?**
-   - Részletes útmutatásért tekintse meg a hivatalos dokumentációjukat és támogatási fórumaikat.
+**Hol találok további forrásokat az Aspose.Slides használatáról?**  
+Részletes útmutatásért tekintse meg a hivatalos dokumentációjukat és támogatási fórumaikat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

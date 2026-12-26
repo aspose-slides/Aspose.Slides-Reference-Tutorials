@@ -159,16 +159,21 @@ Python için Aspose.Slides kullanarak metin yazı tipi özelliklerini ayarlamak,
 Daha karmaşık uygulamaları deneyerek veya diğer sistemlerle entegre ederek daha derinlere dalmaktan çekinmeyin!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde düzenlemelerine olanak tanıyan bir kütüphane.
-2. **Bir metin kutusundaki yazı tipi boyutunu nasıl değiştirebilirim?**
-   - Kullanmak `portion_format.font_height` İstediğiniz boyutu puan olarak ayarlayın.
-3. **Sistemimde yüklü olmayan özel yazı tiplerini kullanabilir miyim?**
-   - Evet, ancak bunların çalışma zamanı sırasında Aspose.Slides tarafından erişilebilir olması gerekir.
-4. **Birden fazla paragrafa farklı stiller uygulamak mümkün müdür?**
-   - Kesinlikle, her paragrafa ayrı ayrı erişebilir ve bunları değiştirebilirsiniz. `paragraphs` koleksiyon.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlemleri uygulayın ve bağlam yöneticileriyle kaynakları yönetin.
+
+**Python için Aspose.Slides nedir?**  
+Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde düzenlemelerine olanak tanıyan bir kütüphane.
+
+**Bir metin kutusundaki yazı tipi boyutunu nasıl değiştirebilirim?**  
+Kullanmak `portion_format.font_height` İstediğiniz boyutu puan olarak ayarlayın.
+
+**Sistemimde yüklü olmayan özel yazı tiplerini kullanabilir miyim?**  
+Evet, ancak bunların çalışma zamanı sırasında Aspose.Slides tarafından erişilebilir olması gerekir.
+
+**Birden fazla paragrafa farklı stiller uygulamak mümkün müdür?**  
+Kesinlikle, her paragrafa ayrı ayrı erişebilir ve bunları değiştirebilirsiniz. `paragraphs` koleksiyon.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlemleri uygulayın ve bağlam yöneticileriyle kaynakları yönetin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

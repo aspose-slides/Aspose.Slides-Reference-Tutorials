@@ -120,16 +120,21 @@ Você aprendeu com sucesso a remover macros VBA de apresentações do PowerPoint
 **Próximos passos**: Tente aplicar essas técnicas a diferentes tipos de apresentações ou integre essa funcionalidade a um fluxo de trabalho de automação maior.
 
 ## Seção de perguntas frequentes
-1. **Posso remover todos os módulos VBA de uma vez?**
-   - Sim, itere sobre `document.vba_project.modules` e remova cada um dentro do loop.
-2. **E se minha apresentação não tiver nenhuma macro?**
-   - O script não fará alterações; certifique-se de que seu arquivo de entrada contenha código VBA.
-3. **Como posso lidar com apresentações com vários módulos de macro?**
-   - Use um loop para iterar por todos `document.vba_project.modules` e remova cada um conforme necessário.
-4. **O Aspose.Slides para Python é adequado para arquivos grandes?**
-   - Sim, ele foi projetado para lidar com arquivos extensos do PowerPoint de forma eficiente.
-5. **Onde posso obter mais informações sobre recursos avançados?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias e exemplos abrangentes.
+
+**Posso remover todos os módulos VBA de uma vez?**  
+Sim, itere sobre `document.vba_project.modules` e remova cada um dentro do loop.
+
+**E se minha apresentação não tiver nenhuma macro?**  
+O script não fará alterações; certifique-se de que seu arquivo de entrada contenha código VBA.
+
+**Como posso lidar com apresentações com vários módulos de macro?**  
+Use um loop para iterar por todos `document.vba_project.modules` e remova cada um conforme necessário.
+
+**O Aspose.Slides para Python é adequado para arquivos grandes?**  
+Sim, ele foi projetado para lidar com arquivos extensos do PowerPoint de forma eficiente.
+
+**Onde posso obter mais informações sobre recursos avançados?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: [Referência Python .NET do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

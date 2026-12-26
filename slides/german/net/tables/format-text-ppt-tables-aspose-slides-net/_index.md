@@ -131,16 +131,21 @@ In diesem Tutorial haben wir die Formatierung von Text in Tabellenspalten mit As
 Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen wie Animationseffekten und Diagrammbearbeitung befassen. Implementieren Sie diese Techniken noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die CLI, um es Ihrem Projekt hinzuzufügen.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, mit Einschränkungen. Erwerben Sie eine temporäre Lizenz für die volle Funktionalität während der Entwicklung.
-3. **Welche Probleme treten häufig beim Formatieren von Text in Tabellen auf?**
-   - Stellen Sie sicher, dass die Tabelle vorhanden und richtig indiziert ist. Überprüfen Sie die Parameterwerte auf Syntaxfehler.
-4. **Gibt es Unterstützung für mehrsprachige Präsentationen?**
-   - Absolut. Aspose.Slides unterstützt verschiedene Sprachen, einschließlich vertikaler Textformate.
-5. **Wie speichere ich Änderungen an einer Präsentationsdatei?**
-   - Verwenden `SaveFormat.Pptx` mit dem `Save()` Methode auf Ihrem `Presentation` Objekt.
+
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die CLI, um es Ihrem Projekt hinzuzufügen.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, mit Einschränkungen. Erwerben Sie eine temporäre Lizenz für die volle Funktionalität während der Entwicklung.
+
+**Welche Probleme treten häufig beim Formatieren von Text in Tabellen auf?**  
+Stellen Sie sicher, dass die Tabelle vorhanden und richtig indiziert ist. Überprüfen Sie die Parameterwerte auf Syntaxfehler.
+
+**Gibt es Unterstützung für mehrsprachige Präsentationen?**  
+Absolut. Aspose.Slides unterstützt verschiedene Sprachen, einschließlich vertikaler Textformate.
+
+**Wie speichere ich Änderungen an einer Präsentationsdatei?**  
+Verwenden `SaveFormat.Pptx` mit dem `Save()` Methode auf Ihrem `Presentation` Objekt.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/net/)

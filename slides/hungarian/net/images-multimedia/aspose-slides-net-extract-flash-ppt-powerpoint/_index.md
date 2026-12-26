@@ -141,16 +141,20 @@ Próbáld ki ezeket a technikákat a mai projektjeidben is!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését, beleértve a kinyerési és módosítási feladatokat is.
-2. **Hogyan tudok más multimédiás típusokat kinyerni az Aspose.Slides segítségével?**
-   - Hasonló módszerek alkalmazhatók; használja a vonatkozó vezérlőelemek nevét és tulajdonságait.
-3. **Automatizálhatom ezt a folyamatot több diára vagy fájlra vonatkozóan?**
-   - Igen, az összes dián és prezentáción programozottan végighaladva.
-4. **Mit tegyek, ha nem található Flash objektum a diámon?**
-   - Ellenőrizd a Flash objektum nevét, és győződj meg róla, hogy létezik a kívánt dián.
-5. **Ingyenesen használható az Aspose.Slides kereskedelmi célokra?**
-   - Létezik próbaverzió, de kereskedelmi használathoz licenc szükséges.
+**Mi az Aspose.Slides?**  
+Egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését, beleértve a kinyerési és módosítási feladatokat is.
+
+**Hogyan tudok más multimédiás típusokat kinyerni az Aspose.Slides segítségével?**  
+Hasonló módszerek alkalmazhatók; használja a vonatkozó vezérlőelemek nevét és tulajdonságait.
+
+**Automatizálhatom ezt a folyamatot több diára vagy fájlra vonatkozóan?**  
+Igen, az összes dián és prezentáción programozottan végighaladva.
+
+**Mit tegyek, ha nem található Flash objektum a diámon?**  
+Ellenőrizd a Flash objektum nevét, és győződj meg róla, hogy létezik a kívánt dián.
+
+**Ingyenesen használható az Aspose.Slides kereskedelmi célokra?**  
+Létezik próbaverzió, de kereskedelmi használathoz licenc szükséges.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

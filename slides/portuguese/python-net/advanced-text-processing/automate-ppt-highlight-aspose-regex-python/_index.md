@@ -126,20 +126,20 @@ Considere explorar outros recursos oferecidos pelo Aspose.Slides para aprimorar 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` da linha de comando.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` da linha de comando.
 
-2. **O que é um padrão regex?**
-   - Um padrão regex é usado para corresponder combinações de caracteres em strings, permitindo manipulação e pesquisa de texto.
+**O que é um padrão regex?**  
+Um padrão regex é usado para corresponder combinações de caracteres em strings, permitindo manipulação e pesquisa de texto.
 
-3. **Posso destacar várias formas ou slides de uma só vez?**
-   - Sim, itere sobre todas as formas ou slides e aplique o destaque conforme necessário.
+**Posso destacar várias formas ou slides de uma só vez?**  
+Sim, itere sobre todas as formas ou slides e aplique o destaque conforme necessário.
 
-4. **Como lidar com erros ao salvar uma apresentação?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que os diretórios existam antes de salvar para evitar problemas de permissão.
+**Como lidar com erros ao salvar uma apresentação?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que os diretórios existam antes de salvar para evitar problemas de permissão.
 
-5. **E se meu padrão regex não destacar nada?**
-   - Verifique novamente a sintaxe da sua expressão regular para garantir que ela corresponda às palavras no seu conteúdo de texto.
+**E se meu padrão regex não destacar nada?**  
+Verifique novamente a sintaxe da sua expressão regular para garantir que ela corresponda às palavras no seu conteúdo de texto.
 
 ## Recursos
 

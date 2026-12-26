@@ -139,16 +139,20 @@ Gotowy na dalsze działania? Odkryj więcej funkcji w Aspose.Slides lub spróbuj
 
 ## Sekcja FAQ
 
-1. **Czy mogę osadzać wideo wraz z dźwiękiem za pomocą Aspose.Slides?**
-   - Tak, możesz dodać klatki wideo w podobny sposób, używając `AddVideoFrameEmbedded` metoda.
-2. **Jakie formaty są obsługiwane dla osadzonego dźwięku?**
-   - Obsługiwane są zazwyczaj popularne formaty, takie jak MP3 i WAV.
-3. **Jak obsługiwać wyjątki podczas operacji na plikach?**
-   - Użyj bloków try-catch do zarządzania wyjątkami związanymi z dostępem do plików lub problemami wejścia/wyjścia.
-4. **Czy można zautomatyzować ten proces dla wielu prezentacji?**
-   - Tak, można przejść przez zbiór plików prezentacji i zastosować tę samą logikę.
-5. **Czy Aspose.Slides może działać w dowolnym środowisku .NET?**
-   - Obsługuje różne wersje .NET Framework i .NET Core, co czyni go wszechstronnym w różnych środowiskach.
+**Czy mogę osadzać wideo wraz z dźwiękiem za pomocą Aspose.Slides?**  
+Tak, możesz dodać klatki wideo w podobny sposób, używając `AddVideoFrameEmbedded` metoda.
+
+**Jakie formaty są obsługiwane dla osadzonego dźwięku?**  
+Obsługiwane są zazwyczaj popularne formaty, takie jak MP3 i WAV.
+
+**Jak obsługiwać wyjątki podczas operacji na plikach?**  
+Użyj bloków try-catch do zarządzania wyjątkami związanymi z dostępem do plików lub problemami wejścia/wyjścia.
+
+**Czy można zautomatyzować ten proces dla wielu prezentacji?**  
+Tak, można przejść przez zbiór plików prezentacji i zastosować tę samą logikę.
+
+**Czy Aspose.Slides może działać w dowolnym środowisku .NET?**  
+Obsługuje różne wersje .NET Framework i .NET Core, co czyni go wszechstronnym w różnych środowiskach.
 
 ## Zasoby
 

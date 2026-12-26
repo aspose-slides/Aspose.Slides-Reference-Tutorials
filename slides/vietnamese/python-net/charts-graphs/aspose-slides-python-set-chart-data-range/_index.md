@@ -167,16 +167,20 @@ Sẵn sàng triển khai chưa? Hãy bắt đầu và chuyển đổi bài thuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và xuất bản các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng `pip install aspose.slides` trong dấu nhắc lệnh hoặc thiết bị đầu cuối của bạn.
-3. **Tôi có thể liên kết biểu đồ với nhiều bảng tính không?**
-   - Có, bạn có thể thiết lập các phạm vi dữ liệu khác nhau cho mỗi biểu đồ được liên kết tới nhiều tệp Excel bên ngoài.
-4. **Có giới hạn số lượng slide tôi có thể chỉnh sửa không?**
-   - Không có giới hạn cố hữu; nó phụ thuộc vào tài nguyên hệ thống và các cân nhắc về hiệu suất.
-5. **Làm thế nào để khắc phục những lỗi thường gặp với Aspose.Slides?**
-   - Kiểm tra loại hình dạng, đảm bảo đường dẫn tệp chính xác và tham khảo tài liệu chính thức để biết thông báo lỗi.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và xuất bản các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng `pip install aspose.slides` trong dấu nhắc lệnh hoặc thiết bị đầu cuối của bạn.
+
+**Tôi có thể liên kết biểu đồ với nhiều bảng tính không?**  
+Có, bạn có thể thiết lập các phạm vi dữ liệu khác nhau cho mỗi biểu đồ được liên kết tới nhiều tệp Excel bên ngoài.
+
+**Có giới hạn số lượng slide tôi có thể chỉnh sửa không?**  
+Không có giới hạn cố hữu; nó phụ thuộc vào tài nguyên hệ thống và các cân nhắc về hiệu suất.
+
+**Làm thế nào để khắc phục những lỗi thường gặp với Aspose.Slides?**  
+Kiểm tra loại hình dạng, đảm bảo đường dẫn tệp chính xác và tham khảo tài liệu chính thức để biết thông báo lỗi.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

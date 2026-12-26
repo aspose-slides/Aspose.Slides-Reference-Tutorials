@@ -143,16 +143,21 @@ Opanowałeś już podstawy tworzenia, modyfikowania i zapisywania SmartArt w pre
 **Następne kroki:** Poznaj dodatkowe funkcje Aspose.Slides i jeszcze bardziej udoskonal swoje prezentacje!
 
 ## Sekcja FAQ
-1. **Czy mogę dodać SmartArt do nowego slajdu?**
-   - Tak, możesz utworzyć nowy slajd, a następnie dodać SmartArt, jak pokazano powyżej.
-2. **Jakie typy układów są dostępne dla SmartArt?**
-   - Aspose.Slides oferuje różne układy, takie jak BasicBlockList, BasicProcess itp.
-3. **Jak mogę mieć pewność, że plik mojej prezentacji zostanie zapisany prawidłowo?**
-   - Zawsze używaj `presentation.save(outputPath, SaveFormat.Pptx);` z prawidłową ścieżką i formatem.
-4. **Co zrobić, jeśli SmartArt nie wyświetla się na moim slajdzie?**
-   - Sprawdź dokładnie wymiary i położenie; upewnij się, że mieszczą się w granicach slajdu.
-5. **Jak mogę dowiedzieć się więcej o funkcjach Aspose.Slides?**
-   - Odwiedź ich [oficjalna dokumentacja](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czy mogę dodać SmartArt do nowego slajdu?**  
+Tak, możesz utworzyć nowy slajd, a następnie dodać SmartArt, jak pokazano powyżej.
+
+**Jakie typy układów są dostępne dla SmartArt?**  
+Aspose.Slides oferuje różne układy, takie jak BasicBlockList, BasicProcess itp.
+
+**Jak mogę mieć pewność, że plik mojej prezentacji zostanie zapisany prawidłowo?**  
+Zawsze używaj `presentation.save(outputPath, SaveFormat.Pptx);` z prawidłową ścieżką i formatem.
+
+**Co zrobić, jeśli SmartArt nie wyświetla się na moim slajdzie?**  
+Sprawdź dokładnie wymiary i położenie; upewnij się, że mieszczą się w granicach slajdu.
+
+**Jak mogę dowiedzieć się więcej o funkcjach Aspose.Slides?**  
+Odwiedź ich [oficjalna dokumentacja](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

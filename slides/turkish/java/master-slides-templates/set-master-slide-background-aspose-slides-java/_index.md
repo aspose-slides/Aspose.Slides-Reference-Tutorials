@@ -147,16 +147,20 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bu adımları bu
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint dosyalarını programlı olarak yönetmek için sağlam bir kütüphane.
-2. **Renk yerine arka plan resmi ayarlayabilir miyim?**
-   - Evet, Aspose.Slides ek yöntemler aracılığıyla slayt arka planı olarak resimlerin ayarlanmasını destekler.
-3. **Değişiklikleri tüm slaytlara otomatik olarak nasıl uygularım?**
-   - Ana slaytta değişiklik yapıldığında, değişiklikler ilişkili tüm slaytlara otomatik olarak uygulanır.
-4. **Farklı JDK sürümleri için destek var mı?**
-   - Uyumluluğu kontrol edin [Aspose.Slides yayın sayfası](https://releases.aspose.com/slides/java/).
-5. **Kurulum sırasında hatalarla karşılaşırsam ne olur?**
-   - Tüm bağımlılıkların doğru şekilde yüklendiğinden ve yolların düzgün şekilde ayarlandığından emin olun.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint dosyalarını programlı olarak yönetmek için sağlam bir kütüphane.
+
+**Renk yerine arka plan resmi ayarlayabilir miyim?**  
+Evet, Aspose.Slides ek yöntemler aracılığıyla slayt arka planı olarak resimlerin ayarlanmasını destekler.
+
+**Değişiklikleri tüm slaytlara otomatik olarak nasıl uygularım?**  
+Ana slaytta değişiklik yapıldığında, değişiklikler ilişkili tüm slaytlara otomatik olarak uygulanır.
+
+**Farklı JDK sürümleri için destek var mı?**  
+Uyumluluğu kontrol edin [Aspose.Slides yayın sayfası](https://releases.aspose.com/slides/java/).
+
+**Kurulum sırasında hatalarla karşılaşırsam ne olur?**  
+Tüm bağımlılıkların doğru şekilde yüklendiğinden ve yolların düzgün şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - **Belgeler:** Aspose.Slides özellikleri hakkında daha fazla bilgi edinin [Aspose Belgeleri](https://reference.aspose.com/slides/java/).

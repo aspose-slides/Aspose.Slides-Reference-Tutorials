@@ -136,16 +136,20 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá nagyméretű blob k�
 
 ## GYIK szekció
 
-1. **Mi az a blob kép?**
-   - A „blob” egy nagyméretű bináris objektumra utal, amelyet gyakran nagy fájlok, például képek tárolására használnak.
-2. **Több képet is hozzáadhatok egyszerre?**
-   - Igen, menj végig több fájlútvonalon, és ismételd meg a hozzáadási folyamatot minden képhez.
-3. **Hogyan kezeljem a kivételeket képek hozzáadásakor?**
-   - A fájlműveletek során a kivételek kezelésére try-catch blokkokat használhat.
-4. **Van mód a memóriahasználat további optimalizálására?**
-   - A használaton túl `KeepLocked`, érdemes lehet a képeket tömöríteni a beágyazás előtt.
-5. **Mit tegyek, ha a kép nem jelenik meg megfelelően a prezentációban?**
-   - Ellenőrizze az elérési utat, és győződjön meg arról, hogy a kép elérhető; ellenőrizze a fájlok olvasása közbeni hibákat.
+**Mi az a blob kép?**  
+A „blob” egy nagyméretű bináris objektumra utal, amelyet gyakran nagy fájlok, például képek tárolására használnak.
+
+**Több képet is hozzáadhatok egyszerre?**  
+Igen, menj végig több fájlútvonalon, és ismételd meg a hozzáadási folyamatot minden képhez.
+
+**Hogyan kezeljem a kivételeket képek hozzáadásakor?**  
+A fájlműveletek során a kivételek kezelésére try-catch blokkokat használhat.
+
+**Van mód a memóriahasználat további optimalizálására?**  
+A használaton túl `KeepLocked`, érdemes lehet a képeket tömöríteni a beágyazás előtt.
+
+**Mit tegyek, ha a kép nem jelenik meg megfelelően a prezentációban?**  
+Ellenőrizze az elérési utat, és győződjön meg arról, hogy a kép elérhető; ellenőrizze a fájlok olvasása közbeni hibákat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

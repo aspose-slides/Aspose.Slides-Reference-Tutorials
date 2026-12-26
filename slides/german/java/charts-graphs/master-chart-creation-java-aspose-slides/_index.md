@@ -201,16 +201,20 @@ Bereit, Ihre Präsentationen zu verbessern? Versuchen Sie noch heute, diese Lös
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Eine Bibliothek zum Erstellen und Bearbeiten von PowerPoint-Präsentationen in Java-Anwendungen.
-2. **Wie installiere ich Aspose.Slides mit Maven?**
-   - Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` Datei wie oben gezeigt.
-3. **Kann ich die Diagrammfarben anpassen?**
-   - Ja, Sie können Füllfarben für Datenpunkte einer Reihe festlegen.
-4. **Ist es möglich, Präsentationen in anderen Formaten als PPTX zu speichern?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formate wie PDF und PNG.
-5. **Wie gehe ich mit großen Datensätzen in Diagrammen um?**
-   - Optimieren Sie die Leistung durch den Einsatz effizienter Datenverarbeitungstechniken.
+**Was ist Aspose.Slides für Java?**  
+Eine Bibliothek zum Erstellen und Bearbeiten von PowerPoint-Präsentationen in Java-Anwendungen.
+
+**Wie installiere ich Aspose.Slides mit Maven?**  
+Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` Datei wie oben gezeigt.
+
+**Kann ich die Diagrammfarben anpassen?**  
+Ja, Sie können Füllfarben für Datenpunkte einer Reihe festlegen.
+
+**Ist es möglich, Präsentationen in anderen Formaten als PPTX zu speichern?**  
+Ja, Aspose.Slides unterstützt verschiedene Formate wie PDF und PNG.
+
+**Wie gehe ich mit großen Datensätzen in Diagrammen um?**  
+Optimieren Sie die Leistung durch den Einsatz effizienter Datenverarbeitungstechniken.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/java/)

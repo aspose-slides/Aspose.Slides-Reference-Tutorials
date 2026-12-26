@@ -180,16 +180,21 @@ Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak PowerPoint'te OLE nesne
 Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmek veya bu işlevleri daha büyük otomasyon iş akışlarına entegre etmek yer alabilir.
 
 ## SSS Bölümü
-1. **OLE nesnesi nedir?**
-   - OLE nesnesi, Excel elektronik tabloları gibi nesnelerin PowerPoint slaytlarına gömülmesine olanak tanır ve etkileşimli ve dinamik sunumları kolaylaştırır.
-2. **Tek bir sunumda birden fazla OLE nesnesini düzenleyebilir miyim?**
-   - Evet, gerektiği gibi her gömülü OLE nesnesini bulmak ve değiştirmek için tüm slaytlar ve şekiller arasında gezinin.
-3. **Peki gömülü veriler Excel dosyası değilse ne olacak?**
-   - Aspose.Slides çeşitli dosya türlerini destekler; uygun kütüphaneyi kullandığınızdan emin olun (örneğin, Word belgeleri için Aspose.Words).
-4. **Çok sayıda OLE nesnesi içeren büyük sunumları nasıl işlerim?**
-   - Uygulama performansını korumak için bellek kullanımını optimize edin ve toplu işlemeyi göz önünde bulundurun.
-5. **Diğer PowerPoint formatları için destek var mı?**
-   - Evet, Aspose.Slides PPTX, PPTM ve diğerleri dahil olmak üzere çeşitli formatları destekler; ayrıntılar için belgelere bakın.
+
+**OLE nesnesi nedir?**  
+OLE nesnesi, Excel elektronik tabloları gibi nesnelerin PowerPoint slaytlarına gömülmesine olanak tanır ve etkileşimli ve dinamik sunumları kolaylaştırır.
+
+**Tek bir sunumda birden fazla OLE nesnesini düzenleyebilir miyim?**  
+Evet, gerektiği gibi her gömülü OLE nesnesini bulmak ve değiştirmek için tüm slaytlar ve şekiller arasında gezinin.
+
+**Peki gömülü veriler Excel dosyası değilse ne olacak?**  
+Aspose.Slides çeşitli dosya türlerini destekler; uygun kütüphaneyi kullandığınızdan emin olun (örneğin, Word belgeleri için Aspose.Words).
+
+**Çok sayıda OLE nesnesi içeren büyük sunumları nasıl işlerim?**  
+Uygulama performansını korumak için bellek kullanımını optimize edin ve toplu işlemeyi göz önünde bulundurun.
+
+**Diğer PowerPoint formatları için destek var mı?**  
+Evet, Aspose.Slides PPTX, PPTM ve diğerleri dahil olmak üzere çeşitli formatları destekler; ayrıntılar için belgelere bakın.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

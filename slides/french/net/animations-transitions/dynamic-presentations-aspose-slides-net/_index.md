@@ -143,16 +143,21 @@ Dans les prochaines étapes, envisagez d’explorer des fonctionnalités plus av
 **Appel à l'action**:Implémentez ces techniques dans votre prochain projet et découvrez la puissance de l’automatisation !
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Slides pour .NET ?**
-   - Installez-le en utilisant l’une des méthodes décrites ci-dessus et téléchargez une licence d’essai gratuite pour explorer les fonctionnalités.
-2. **Puis-je utiliser cette approche pour les grandes présentations ?**
-   - Oui, mais pensez aux optimisations de performances telles qu’une gestion efficace des ressources et le traitement par lots.
-3. **Que faire si mon chemin de répertoire est incorrect ?**
-   - Assurez-vous que votre `dataDir` la variable pointe vers un emplacement existant ou accessible sur votre système.
-4. **Comment puis-je personnaliser davantage les diapositives à l'aide d'Aspose.Slides ?**
-   - Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des fonctionnalités plus avancées et des options de personnalisation.
-5. **Quels sont les problèmes courants lors de l’enregistrement de présentations ?**
-   - Vérifiez les autorisations des fichiers, assurez-vous que les chemins sont correctement formatés et gérez les exceptions qui surviennent pendant les opérations sur les fichiers.
+
+**Comment démarrer avec Aspose.Slides pour .NET ?**  
+Installez-le en utilisant l’une des méthodes décrites ci-dessus et téléchargez une licence d’essai gratuite pour explorer les fonctionnalités.
+
+**Puis-je utiliser cette approche pour les grandes présentations ?**  
+Oui, mais pensez aux optimisations de performances telles qu’une gestion efficace des ressources et le traitement par lots.
+
+**Que faire si mon chemin de répertoire est incorrect ?**  
+Assurez-vous que votre `dataDir` la variable pointe vers un emplacement existant ou accessible sur votre système.
+
+**Comment puis-je personnaliser davantage les diapositives à l'aide d'Aspose.Slides ?**  
+Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des fonctionnalités plus avancées et des options de personnalisation.
+
+**Quels sont les problèmes courants lors de l’enregistrement de présentations ?**  
+Vérifiez les autorisations des fichiers, assurez-vous que les chemins sont correctement formatés et gérez les exceptions qui surviennent pendant les opérations sur les fichiers.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

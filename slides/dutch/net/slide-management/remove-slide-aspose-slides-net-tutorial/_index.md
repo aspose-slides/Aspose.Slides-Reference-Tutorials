@@ -132,16 +132,21 @@ Je hebt nu de techniek onder de knie om dia's te verwijderen met behulp van de b
 Klaar om je diabewerking te automatiseren? Probeer het eens en zie het verschil!
 
 ## FAQ-sectie
-1. **Hoe kan ik efficiënt presentaties met veel dia's verwerken?**
-   - Maak gebruik van batchverwerkingstechnieken en optimaliseer het geheugengebruik door objecten snel te verwijderen.
-2. **Kan Aspose.Slides verschillende PowerPoint-formaten verwerken?**
-   - Ja, het ondersteunt onder andere de formaten PPT, PPTX en ODP.
-3. **Wat moet ik doen als ik problemen ondervind met licenties?**
-   - Zorg ervoor dat het pad naar uw licentiebestand correct is en dat u de licentie correct in uw code hebt geïnitialiseerd.
-4. **Zit er een limiet aan het aantal dia's dat ik tegelijk kan verwijderen?**
-   - Er is geen expliciete limiet, maar houd rekening met prestatieproblemen bij zeer grote presentaties.
-5. **Hoe los ik fouten bij het verwijderen van dia's op?**
-   - Controleer de dia-indexen en zorg dat ze binnen de geldige bereiken vallen. Bevestig ook dat de presentatie correct is geladen.
+
+**Hoe kan ik efficiënt presentaties met veel dia's verwerken?**  
+Maak gebruik van batchverwerkingstechnieken en optimaliseer het geheugengebruik door objecten snel te verwijderen.
+
+**Kan Aspose.Slides verschillende PowerPoint-formaten verwerken?**  
+Ja, het ondersteunt onder andere de formaten PPT, PPTX en ODP.
+
+**Wat moet ik doen als ik problemen ondervind met licenties?**  
+Zorg ervoor dat het pad naar uw licentiebestand correct is en dat u de licentie correct in uw code hebt geïnitialiseerd.
+
+**Zit er een limiet aan het aantal dia's dat ik tegelijk kan verwijderen?**  
+Er is geen expliciete limiet, maar houd rekening met prestatieproblemen bij zeer grote presentaties.
+
+**Hoe los ik fouten bij het verwijderen van dia's op?**  
+Controleer de dia-indexen en zorg dat ze binnen de geldige bereiken vallen. Bevestig ook dat de presentatie correct is geladen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

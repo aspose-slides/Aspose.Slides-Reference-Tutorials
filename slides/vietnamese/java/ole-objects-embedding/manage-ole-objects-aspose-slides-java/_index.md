@@ -133,16 +133,22 @@ Bạn đã học cách tải các bài thuyết trình với các tùy chọn đ
 - Tích hợp Aspose.Slides vào một ứng dụng hoặc quy trình làm việc lớn hơn
 **Kêu gọi hành động:** Hãy thử áp dụng những giải pháp này vào dự án tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của việc xóa các tệp nhị phân nhúng là gì?**
-   - Để giảm kích thước tệp và tăng cường bảo mật bằng cách loại bỏ dữ liệu không cần thiết.
-2. **Tôi có thể đếm khung OLE trong bài thuyết trình không có slide không?**
-   - Phương pháp này sẽ trả về giá trị 0 vì nó chỉ lặp qua các slide hiện có.
-3. **Tôi phải xử lý các ngoại lệ trong quá trình tải bản trình bày như thế nào?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ tiềm ẩn liên quan đến IO hoặc định dạng.
-4. **Những hạn chế của Aspose.Slides dành cho Java là gì?**
-   - Mặc dù mạnh mẽ, một số tính năng chỉnh sửa nâng cao có thể yêu cầu phiên bản hoặc giấy phép cao hơn.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Công dụng chính của việc xóa các tệp nhị phân nhúng là gì?**  
+Để giảm kích thước tệp và tăng cường bảo mật bằng cách loại bỏ dữ liệu không cần thiết.
+
+**Tôi có thể đếm khung OLE trong bài thuyết trình không có slide không?**  
+Phương pháp này sẽ trả về giá trị 0 vì nó chỉ lặp qua các slide hiện có.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình tải bản trình bày như thế nào?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ tiềm ẩn liên quan đến IO hoặc định dạng.
+
+**Những hạn chế của Aspose.Slides dành cho Java là gì?**  
+Mặc dù mạnh mẽ, một số tính năng chỉnh sửa nâng cao có thể yêu cầu phiên bản hoặc giấy phép cao hơn.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/slides/java/
 - **Tải về**: https://releases.aspose.com/slides/java/

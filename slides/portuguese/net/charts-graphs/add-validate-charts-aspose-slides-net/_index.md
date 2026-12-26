@@ -169,20 +169,20 @@ Pronto para aprimorar suas apresentações? Mergulhe no Aspose.Slides para .NET 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**  
-   Uma biblioteca poderosa que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente em aplicativos .NET.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente em aplicativos .NET.
 
-2. **Posso adicionar outros tipos de gráficos usando este método?**  
-   Sim! Substituir `ChartType.ClusteredColumn` com qualquer outro tipo de gráfico suportado como `Pie`, `Bar`, etc.
+**Posso adicionar outros tipos de gráficos usando este método?**  
+Sim! Substituir `ChartType.ClusteredColumn` com qualquer outro tipo de gráfico suportado como `Pie`, `Bar`, etc.
 
-3. **É possível validar apenas partes específicas de um layout de gráfico?**  
-   O `ValidateChartLayout()` O método verifica a consistência de todo o layout do gráfico, mas a validação personalizada pode ser implementada acessando propriedades individuais.
+**É possível validar apenas partes específicas de um layout de gráfico?**  
+O `ValidateChartLayout()` O método verifica a consistência de todo o layout do gráfico, mas a validação personalizada pode ser implementada acessando propriedades individuais.
 
-4. **Como lidar com exceções ao salvar apresentações?**  
-   Use blocos try-catch em suas operações de salvamento para lidar com possíveis problemas de acesso ou formatação de arquivos.
+**Como lidar com exceções ao salvar apresentações?**  
+Use blocos try-catch em suas operações de salvamento para lidar com possíveis problemas de acesso ou formatação de arquivos.
 
-5. **Onde posso encontrar mais exemplos e documentação?**  
-   Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para guias abrangentes, referências de API e exemplos de código.
+**Onde posso encontrar mais exemplos e documentação?**  
+Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para guias abrangentes, referências de API e exemplos de código.
 
 ## Recursos
 

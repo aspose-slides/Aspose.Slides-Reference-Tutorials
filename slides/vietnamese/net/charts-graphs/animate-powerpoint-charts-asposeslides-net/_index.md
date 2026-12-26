@@ -141,16 +141,22 @@ Hoạt hình hóa biểu đồ trong bản trình bày PowerPoint bằng Aspose.
 ### Kêu gọi hành động
 Sẵn sàng đưa bài thuyết trình PowerPoint của bạn lên một tầm cao mới? Áp dụng các kỹ thuật này vào dự án tiếp theo của bạn và xem hoạt ảnh có thể biến đổi biểu đồ của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**
-   - Cài đặt bằng NuGet theo hướng dẫn chi tiết ở trên và lấy giấy phép từ trang web của họ.
-2. **Tôi có thể tạo hiệu ứng động cho mọi loại biểu đồ trong PowerPoint bằng Aspose.Slides không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau để tạo hoạt ảnh.
-3. **Nếu bài thuyết trình của tôi có nhiều biểu đồ trên một slide thì sao?**
-   - Truy cập chúng bằng cách lặp lại `shapes` thu thập và kiểm tra loại của chúng.
-4. **Tôi có thể tùy chỉnh thêm hoạt ảnh như thế nào?**
-   - Khám phá tài liệu Aspose.Slides để khám phá thêm các hiệu ứng và tùy chọn tùy chỉnh.
-5. **Aspose.Slides for .NET có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Nó hỗ trợ hầu hết các phiên bản mới nhất, nhưng hãy kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết cụ thể.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**  
+Cài đặt bằng NuGet theo hướng dẫn chi tiết ở trên và lấy giấy phép từ trang web của họ.
+
+**Tôi có thể tạo hiệu ứng động cho mọi loại biểu đồ trong PowerPoint bằng Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau để tạo hoạt ảnh.
+
+**Nếu bài thuyết trình của tôi có nhiều biểu đồ trên một slide thì sao?**  
+Truy cập chúng bằng cách lặp lại `shapes` thu thập và kiểm tra loại của chúng.
+
+**Tôi có thể tùy chỉnh thêm hoạt ảnh như thế nào?**  
+Khám phá tài liệu Aspose.Slides để khám phá thêm các hiệu ứng và tùy chọn tùy chỉnh.
+
+**Aspose.Slides for .NET có tương thích với tất cả các phiên bản PowerPoint không?**  
+Nó hỗ trợ hầu hết các phiên bản mới nhất, nhưng hãy kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết cụ thể.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá đầy đủ các khả năng tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 - **Tải xuống Aspose.Slides**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/net/).

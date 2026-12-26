@@ -138,20 +138,20 @@ Você aprendeu a adicionar e configurar colunas dinamicamente no texto do PowerP
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Use o NuGet ou o Gerenciador de Pacotes, conforme descrito na seção de configuração.
+**Como instalo o Aspose.Slides para .NET?**  
+Use o NuGet ou o Gerenciador de Pacotes, conforme descrito na seção de configuração.
 
-2. **Posso adicionar mais de três colunas de texto?**
-   - Sim, ajuste `format.ColumnCount` para o número desejado de colunas.
+**Posso adicionar mais de três colunas de texto?**  
+Sim, ajuste `format.ColumnCount` para o número desejado de colunas.
 
-3. **E se meu texto transbordar dentro de uma coluna?**
-   - Considere ajustar o tamanho do texto ou as dimensões do contêiner.
+**E se meu texto transbordar dentro de uma coluna?**  
+Considere ajustar o tamanho do texto ou as dimensões do contêiner.
 
-4. **É possível alterar o espaçamento das colunas dinamicamente?**
-   - Com certeza, modificar `format.ColumnSpacing` conforme necessário para diferentes layouts.
+**É possível alterar o espaçamento das colunas dinamicamente?**  
+Com certeza, modificar `format.ColumnSpacing` conforme necessário para diferentes layouts.
 
-5. **Aspose.Slides pode ser usado em projetos comerciais?**
-   - Sim, após adquirir uma licença válida da Aspose.
+**Aspose.Slides pode ser usado em projetos comerciais?**  
+Sim, após adquirir uma licença válida da Aspose.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

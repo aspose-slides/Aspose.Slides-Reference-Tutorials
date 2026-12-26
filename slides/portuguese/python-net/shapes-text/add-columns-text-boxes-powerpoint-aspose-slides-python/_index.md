@@ -140,16 +140,20 @@ Para uma exploração mais aprofundada, considere experimentar outros recursos o
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente em Python.
-2. **Posso usar colunas em vários slides simultaneamente?**
-   - Cada caixa de texto pode ser configurada independentemente por slide.
-3. **Como lidar com textos grandes com espaço limitado?**
-   - Ajuste a contagem de colunas e o espaçamento para otimizar o fluxo de texto dentro do contêiner.
-4. **Quais são os problemas comuns ao usar o Aspose.Slides?**
-   - Podem ocorrer erros de instalação, configurações incorretas de caminho ou incompatibilidades de versão.
-5. **Onde posso encontrar mais recursos no Aspose.Slides para Python?**
-   - Confira [Documentação oficial da Aspose](https://reference.aspose.com/slides/python-net/) e fóruns de suporte.
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente em Python.
+
+**Posso usar colunas em vários slides simultaneamente?**  
+Cada caixa de texto pode ser configurada independentemente por slide.
+
+**Como lidar com textos grandes com espaço limitado?**  
+Ajuste a contagem de colunas e o espaçamento para otimizar o fluxo de texto dentro do contêiner.
+
+**Quais são os problemas comuns ao usar o Aspose.Slides?**  
+Podem ocorrer erros de instalação, configurações incorretas de caminho ou incompatibilidades de versão.
+
+**Onde posso encontrar mais recursos no Aspose.Slides para Python?**  
+Confira [Documentação oficial da Aspose](https://reference.aspose.com/slides/python-net/) e fóruns de suporte.
 
 ## Recursos
 

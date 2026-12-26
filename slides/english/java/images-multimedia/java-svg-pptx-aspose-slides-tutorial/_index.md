@@ -157,16 +157,21 @@ By following this guide, you've learned how to seamlessly integrate SVG images i
 **Next Steps:** Experiment with different SVG designs, explore slide transitions, or dive deeper into Aspose's API documentation for advanced techniques.
 
 ## FAQ Section
-1. **How do I handle large SVG files?**
-   - Optimize the SVG content by removing unnecessary metadata before embedding.
-2. **Can I add multiple SVG images to a single slide?**
-   - Yes, create separate `ISvgImage` objects and use `addPictureFrame` for each one.
-3. **What if my presentation doesn't save correctly?**
-   - Ensure you have the correct file path and permissions, and check for exceptions during the save process.
-4. **Are there any limitations to SVG in PPTX files?**
-   - While Aspose.Slides supports many SVG features, some complex animations might not render as expected.
-5. **How can I obtain a license for full functionality?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a temporary license to test the full capabilities.
+
+**How do I handle large SVG files?**  
+Optimize the SVG content by removing unnecessary metadata before embedding.
+
+**Can I add multiple SVG images to a single slide?**  
+Yes, create separate `ISvgImage` objects and use `addPictureFrame` for each one.
+
+**What if my presentation doesn't save correctly?**  
+Ensure you have the correct file path and permissions, and check for exceptions during the save process.
+
+**Are there any limitations to SVG in PPTX files?**  
+While Aspose.Slides supports many SVG features, some complex animations might not render as expected.
+
+**How can I obtain a license for full functionality?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a temporary license to test the full capabilities.
 
 ## Resources
 - Documentation: [Aspose.Slides Java API Reference](https://reference.aspose.com/slides/java/)

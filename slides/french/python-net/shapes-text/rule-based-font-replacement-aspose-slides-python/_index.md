@@ -147,16 +147,20 @@ En suivant ce guide, vous avez appris à implémenter le remplacement de polices
 
 ## Section FAQ
 
-1. **Qu'est-ce que le remplacement de police basé sur des règles ?**
-   - Il vous permet de spécifier des polices de secours lorsque les polices d'origine ne sont pas accessibles, garantissant ainsi une mise en forme cohérente.
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser pip : `pip install aspose.slides`.
-3. **Puis-je remplacer plusieurs polices en une seule fois ?**
-   - Oui, créez et ajoutez plusieurs `FontSubstRule` objets à votre collection de règles.
-4. **Que se passe-t-il si la police de destination n'est pas non plus disponible ?**
-   - Si ni la police source ni la police de destination ne sont accessibles, Aspose.Slides utilisera une police système par défaut.
-5. **Existe-t-il une limite au nombre de règles de substitution que je peux créer ?**
-   - Il n'y a pas de limite explicite, mais les performances peuvent être affectées par un nombre excessif de règles complexes.
+**Qu'est-ce que le remplacement de police basé sur des règles ?**  
+Il vous permet de spécifier des polices de secours lorsque les polices d'origine ne sont pas accessibles, garantissant ainsi une mise en forme cohérente.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser pip : `pip install aspose.slides`.
+
+**Puis-je remplacer plusieurs polices en une seule fois ?**  
+Oui, créez et ajoutez plusieurs `FontSubstRule` objets à votre collection de règles.
+
+**Que se passe-t-il si la police de destination n'est pas non plus disponible ?**  
+Si ni la police source ni la police de destination ne sont accessibles, Aspose.Slides utilisera une police système par défaut.
+
+**Existe-t-il une limite au nombre de règles de substitution que je peux créer ?**  
+Il n'y a pas de limite explicite, mais les performances peuvent être affectées par un nombre excessif de règles complexes.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

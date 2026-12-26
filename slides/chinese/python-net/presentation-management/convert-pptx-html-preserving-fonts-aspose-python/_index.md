@@ -155,20 +155,20 @@ pres.save(out_dir + "convert_to_html_with_preserving_original_fonts_out.html",
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Slides Python 的系统要求是什么？**
-   - 需要兼容版本的 Python 3.x，以及用于库安装的 pip。
+**使用 Aspose.Slides Python 的系统要求是什么？**  
+需要兼容版本的 Python 3.x，以及用于库安装的 pip。
 
-2. **我可以从嵌入中排除两种以上的字体吗？**
-   - 是的，你可以修改 `font_name_exclude_list` 包含您想要排除的任意数量的字体。
+**我可以从嵌入中排除两种以上的字体吗？**  
+是的，你可以修改 `font_name_exclude_list` 包含您想要排除的任意数量的字体。
 
-3. **转换过程中如何处理大型 PPTX 文件？**
-   - 考虑分段处理它们或优化资源使用，如性能考虑中所述。
+**转换过程中如何处理大型 PPTX 文件？**  
+考虑分段处理它们或优化资源使用，如性能考虑中所述。
 
-4. **在哪里可以找到有关 Aspose.Slides 功能的更多信息？**
-   - 这 [官方文档](https://reference.aspose.com/slides/python-net/) 提供全面的指南和示例。
+**在哪里可以找到有关 Aspose.Slides 功能的更多信息？**  
+这 [官方文档](https://reference.aspose.com/slides/python-net/) 提供全面的指南和示例。
 
-5. **如果我遇到问题，有哪些支持选项？**
-   - 加入 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求社区驱动的解决方案或通过其渠道寻求官方支持。
+**如果我遇到问题，有哪些支持选项？**  
+加入 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求社区驱动的解决方案或通过其渠道寻求官方支持。
 
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

@@ -126,16 +126,21 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - 将 Aspose.Slides 集成到更大的项目或系统中。
 
 ## 常见问题解答部分
-1. **我可以在一张幻灯片上应用多种过渡类型吗？**
-   - 是的，为了清晰起见，请谨慎配置多种效果。
-2. **Aspose.Slides 是否与所有 .NET 版本兼容？**
-   - 它支持许多框架；请在其网站上查看兼容性指南。
-3. **保存演示文稿时如何处理异常？**
-   - 使用 try-catch 块来管理运行时与文件相关的错误。
-4. **Aspose.Slides 有哪些高级功能？**
-   - 探索图表集成、多媒体元素和自定义动画。
-5. **我可以在哪里找到额外的资源或支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求社区帮助或查看他们的文档 [Aspose 文档](https://reference。aspose.com/slides/net/).
+
+**我可以在一张幻灯片上应用多种过渡类型吗？**  
+是的，为了清晰起见，请谨慎配置多种效果。
+
+**Aspose.Slides 是否与所有 .NET 版本兼容？**  
+它支持许多框架；请在其网站上查看兼容性指南。
+
+**保存演示文稿时如何处理异常？**  
+使用 try-catch 块来管理运行时与文件相关的错误。
+
+**Aspose.Slides 有哪些高级功能？**  
+探索图表集成、多媒体元素和自定义动画。
+
+**我可以在哪里找到额外的资源或支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求社区帮助或查看他们的文档 [Aspose 文档](https://reference。aspose.com/slides/net/).
 
 ## 资源
 - **文档：** 访问指南和 API 参考 [Aspose 文档](https://reference。aspose.com/slides/net/).

@@ -172,20 +172,20 @@ Vous avez appris à mettre à jour efficacement les propriétés de PowerPoint a
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour des tests prolongés.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour des tests prolongés.
 
-2. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Il prend en charge divers formats de présentation, notamment PPTX, ODP, etc.
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Il prend en charge divers formats de présentation, notamment PPTX, ODP, etc.
 
-3. **Comment gérer les erreurs de licence dans mon code ?**
-   - Assurez-vous que votre fichier de licence est correctement référencé et initialisé avant d'utiliser les fonctionnalités de la bibliothèque.
+**Comment gérer les erreurs de licence dans mon code ?**  
+Assurez-vous que votre fichier de licence est correctement référencé et initialisé avant d'utiliser les fonctionnalités de la bibliothèque.
 
-4. **Puis-je utiliser Aspose.Slides avec d’autres applications .NET ?**
-   - Oui, il est compatible avec divers environnements .NET tels que .NET Core et .NET 5/6.
+**Puis-je utiliser Aspose.Slides avec d’autres applications .NET ?**  
+Oui, il est compatible avec divers environnements .NET tels que .NET Core et .NET 5/6.
 
-5. **Où puis-je trouver une documentation plus détaillée sur Aspose.Slides ?**
-   - Visitez le site officiel [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des guides et des exemples complets.
+**Où puis-je trouver une documentation plus détaillée sur Aspose.Slides ?**  
+Visitez le site officiel [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** Explorez-en davantage sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

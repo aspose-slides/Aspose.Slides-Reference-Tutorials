@@ -165,20 +165,20 @@ Siap untuk meningkatkan kemampuan presentasi Anda? Cobalah menerapkan transisi i
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides .NET digunakan?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat, mengedit, dan mengonversi presentasi PowerPoint dalam aplikasi .NET.
+**Untuk apa Aspose.Slides .NET digunakan?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, mengedit, dan mengonversi presentasi PowerPoint dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.Slides .NET?**
-   - Anda dapat menambahkannya melalui .NET CLI atau NuGet Package Manager seperti yang ditunjukkan di atas.
+**Bagaimana cara menginstal Aspose.Slides .NET?**  
+Anda dapat menambahkannya melalui .NET CLI atau NuGet Package Manager seperti yang ditunjukkan di atas.
 
-3. **Bisakah saya menerapkan transisi ke semua slide sekaligus?**
-   - Ya, Anda dapat mengulang semua slide dan menerapkan transisi yang diinginkan secara terprogram.
+**Bisakah saya menerapkan transisi ke semua slide sekaligus?**  
+Ya, Anda dapat mengulang semua slide dan menerapkan transisi yang diinginkan secara terprogram.
 
-4. **Apa saja masalah umum dengan transisi slide?**
-   - Masalah umum meliputi jalur file yang salah, kurangnya izin menulis, atau jenis transisi yang tidak kompatibel untuk slide tertentu.
+**Apa saja masalah umum dengan transisi slide?**  
+Masalah umum meliputi jalur file yang salah, kurangnya izin menulis, atau jenis transisi yang tidak kompatibel untuk slide tertentu.
 
-5. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Slides?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Slides?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

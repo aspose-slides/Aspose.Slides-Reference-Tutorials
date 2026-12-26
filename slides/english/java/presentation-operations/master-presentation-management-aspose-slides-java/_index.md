@@ -155,16 +155,21 @@ By mastering these features, you can enhance your Java applications with powerfu
 - Explore other Aspose products that complement your business needs.
 
 ## FAQ Section
-1. **How do I handle large presentations efficiently?**
-   - Optimize memory usage by disposing of `Presentation` objects promptly and processing slides in batches.
-2. **Can I use Aspose.Slides with Java web applications?**
-   - Yes, it's fully compatible with web environments. Ensure your server has sufficient resources to handle presentation files.
-3. **What are the limitations of the free trial version?**
-   - The free trial typically includes watermarking and a limited number of operations per document.
-4. **How do I update thumbnails efficiently?**
-   - Use `setRefreshThumbnail(true)` only when necessary, as refreshing thumbnails can be resource-intensive.
-5. **Are there alternative methods to clear slides other than removing shapes?**
-   - While clearing shapes is straightforward, you can also replace or modify individual elements programmatically for more granular control.
+
+**How do I handle large presentations efficiently?**  
+Optimize memory usage by disposing of `Presentation` objects promptly and processing slides in batches.
+
+**Can I use Aspose.Slides with Java web applications?**  
+Yes, it's fully compatible with web environments. Ensure your server has sufficient resources to handle presentation files.
+
+**What are the limitations of the free trial version?**  
+The free trial typically includes watermarking and a limited number of operations per document.
+
+**How do I update thumbnails efficiently?**  
+Use `setRefreshThumbnail(true)` only when necessary, as refreshing thumbnails can be resource-intensive.
+
+**Are there alternative methods to clear slides other than removing shapes?**  
+While clearing shapes is straightforward, you can also replace or modify individual elements programmatically for more granular control.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

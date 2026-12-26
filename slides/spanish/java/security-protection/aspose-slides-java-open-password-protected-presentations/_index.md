@@ -134,16 +134,20 @@ Siguiendo esta guía, ha aprendido a desbloquear y acceder a presentaciones prot
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar las contraseñas incorrectas?**
-   - Asegúrese de que la contraseña sea correcta e inténtelo de nuevo. Considere añadir un sistema de gestión de errores para los fallos de autenticación.
-2. **¿Aspose.Slides puede manejar otros formatos de archivos?**
-   - Sí, admite varios formatos, incluidos PPTX, PDF y más.
-3. **¿Existe una diferencia de rendimiento con presentaciones grandes?**
-   - El rendimiento puede variar; considere optimizar su código como se explica en la sección de rendimiento.
-4. **¿Cuáles son algunos problemas comunes al abrir archivos protegidos?**
-   - Los problemas comunes incluyen rutas o contraseñas incorrectas. Verifíquelas antes de continuar con la solución.
-5. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Puede comenzar con una prueba gratuita para explorar las funciones básicas.
+**¿Cómo puedo manejar las contraseñas incorrectas?**  
+Asegúrese de que la contraseña sea correcta e inténtelo de nuevo. Considere añadir un sistema de gestión de errores para los fallos de autenticación.
+
+**¿Aspose.Slides puede manejar otros formatos de archivos?**  
+Sí, admite varios formatos, incluidos PPTX, PDF y más.
+
+**¿Existe una diferencia de rendimiento con presentaciones grandes?**  
+El rendimiento puede variar; considere optimizar su código como se explica en la sección de rendimiento.
+
+**¿Cuáles son algunos problemas comunes al abrir archivos protegidos?**  
+Los problemas comunes incluyen rutas o contraseñas incorrectas. Verifíquelas antes de continuar con la solución.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Puede comenzar con una prueba gratuita para explorar las funciones básicas.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

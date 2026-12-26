@@ -146,20 +146,20 @@ Questo tutorial ha trattato la configurazione di un modello di PowerPoint, la cl
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides?**
-   - Utilizzare .NET CLI, Package Manager o NuGet UI come descritto nella sezione di configurazione.
+**Come faccio a installare Aspose.Slides?**  
+Utilizzare .NET CLI, Package Manager o NuGet UI come descritto nella sezione di configurazione.
 
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - È disponibile una prova gratuita, ma si consiglia di acquistare una licenza per usufruire di funzionalità estese.
+**Posso usare Aspose.Slides gratuitamente?**  
+È disponibile una prova gratuita, ma si consiglia di acquistare una licenza per usufruire di funzionalità estese.
 
-3. **Quali tipi di media possono essere collegati utilizzando i controlli ActiveX?**
-   - I video in formati supportati come MP4 possono essere collegati direttamente all'interno della presentazione.
+**Quali tipi di media possono essere collegati utilizzando i controlli ActiveX?**  
+I video in formati supportati come MP4 possono essere collegati direttamente all'interno della presentazione.
 
-4. **Come posso risolvere i problemi relativi ai video mancanti nella mia presentazione?**
-   - Verificare i percorsi dei file e assicurarsi che PowerPoint supporti il formato video utilizzato.
+**Come posso risolvere i problemi relativi ai video mancanti nella mia presentazione?**  
+Verificare i percorsi dei file e assicurarsi che PowerPoint supporti il formato video utilizzato.
 
-5. **Aspose.Slides è compatibile con tutte le versioni di .NET?**
-   - È compatibile con un'ampia gamma di ambienti .NET, tra cui .NET Framework e .NET Core/5+.
+**Aspose.Slides è compatibile con tutte le versioni di .NET?**  
+È compatibile con un'ampia gamma di ambienti .NET, tra cui .NET Framework e .NET Core/5+.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

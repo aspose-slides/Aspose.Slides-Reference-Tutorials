@@ -199,5 +199,6 @@ Dans ce tutoriel, nous avons découvert comment créer et personnaliser des grap
 Essayez d’implémenter ces solutions dans votre prochain projet de présentation et découvrez la puissance de la visualisation dynamique des données !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.

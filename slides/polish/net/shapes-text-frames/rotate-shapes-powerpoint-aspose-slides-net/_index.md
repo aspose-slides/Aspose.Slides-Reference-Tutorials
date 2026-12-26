@@ -134,20 +134,20 @@ Kolejne kroki obejmują dokładniejsze zapoznanie się z rozbudowanymi funkcjami
 
 ## Sekcja FAQ
 
-1. **Czy mogę obracać kształty inne niż prostokąty?**
-   Tak, zastosuj tę samą logikę obrotu do dowolnego kształtu automatycznego obsługiwanego przez Aspose.Slides.
+**Czy mogę obracać kształty inne niż prostokąty?**  
+Tak, zastosuj tę samą logikę obrotu do dowolnego kształtu automatycznego obsługiwanego przez Aspose.Slides.
 
-2. **Co zrobić, jeśli plik prezentacji nie zapisuje się prawidłowo?**
-   Upewnij się, że Twoje `dataDir` ścieżka jest prawidłowa i dostępna.
+**Co zrobić, jeśli plik prezentacji nie zapisuje się prawidłowo?**  
+Upewnij się, że Twoje `dataDir` ścieżka jest prawidłowa i dostępna.
 
-3. **Jak obrócić kształt pod dowolnym kątem?**
-   Ustaw `Rotation` właściwość na dowolną żądaną wartość w stopniach.
+**Jak obrócić kształt pod dowolnym kątem?**  
+Ustaw `Rotation` właściwość na dowolną żądaną wartość w stopniach.
 
-4. **Czy Aspose.Slides dla .NET nadaje się do dużych prezentacji?**
-   Tak, ale weź pod uwagę techniki optymalizacji wydajności, o których wspomniano wcześniej.
+**Czy Aspose.Slides dla .NET nadaje się do dużych prezentacji?**  
+Tak, ale weź pod uwagę techniki optymalizacji wydajności, o których wspomniano wcześniej.
 
-5. **Jakie są alternatywy dla Aspose.Slides?**
-   Biblioteki takie jak OpenXML SDK czy Microsoft Interop umożliwiają również manipulowanie plikami programu PowerPoint przy użyciu różnych podejść i konfiguracji.
+**Jakie są alternatywy dla Aspose.Slides?**  
+Biblioteki takie jak OpenXML SDK czy Microsoft Interop umożliwiają również manipulowanie plikami programu PowerPoint przy użyciu różnych podejść i konfiguracji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

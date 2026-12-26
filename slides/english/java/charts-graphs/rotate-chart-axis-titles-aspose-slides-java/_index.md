@@ -99,16 +99,22 @@ Following best practices will help maintain optimal performance when working wit
 In this tutorial, we’ve covered how to rotate chart axis titles using Aspose.Slides for Java. This feature can significantly improve the visual impact of your PowerPoint presentations. To continue exploring more features, check out the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/).
 **Next Steps**: Experiment with different chart types and configurations to discover new ways to enhance your presentations.
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A library for creating, modifying, and converting PowerPoint files in Java applications.
-2. **How do I rotate other elements besides axis titles?**
-   - Use similar text block format methods on different slide objects.
-3. **Can this functionality be used with older versions of Aspose.Slides?**
-   - While possible, check the documentation for version-specific features and compatibility.
-4. **What if my chart doesn’t display after saving?**
-   - Ensure all resources are properly managed and saved within try-finally blocks.
-5. **How do I rotate horizontal axis titles?**
-   - Apply similar methods on the `HorizontalAxis` object of your chart.
+
+**What is Aspose.Slides for Java?**  
+A library for creating, modifying, and converting PowerPoint files in Java applications.
+
+**How do I rotate other elements besides axis titles?**  
+Use similar text block format methods on different slide objects.
+
+**Can this functionality be used with older versions of Aspose.Slides?**  
+While possible, check the documentation for version-specific features and compatibility.
+
+**What if my chart doesn’t display after saving?**  
+Ensure all resources are properly managed and saved within try-finally blocks.
+
+**How do I rotate horizontal axis titles?**  
+Apply similar methods on the `HorizontalAxis` object of your chart.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

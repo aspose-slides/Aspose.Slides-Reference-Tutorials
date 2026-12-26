@@ -192,16 +192,20 @@ Aspose.Slides'ın diğer özelliklerini keşfedin veya daha büyük projelere en
 
 ## SSS Bölümü
 
-1. **Dizin yolumun doğru olduğundan nasıl emin olabilirim?** 
-   - Yolun var olup olmadığını kontrol ederek her zaman doğrulayın `File.exists()` yaratmaya girişmeden önce.
-2. **Aspose.Slides'ta farklı metin biçimleri uygulayabilir miyim?**
-   - Evet, yazı tipi, boyutu ve rengi gibi çeşitli biçimlendirme seçenekleri özelleştirilebilir.
-3. **Sunumum kaydedilemezse ne yapmalıyım?**
-   - Dizinin var olduğundan veya yazılabilir olduğundan emin olun ve kaydetme işlemi sırasında herhangi bir hata olup olmadığını kontrol edin.
-4. **Bu eğitimi daha karmaşık sunumlar için nasıl genişletebilirim?**
-   - Aspose.Slides'ın kapsamlı API'sini kullanarak birden fazla slayt ve şekil eklemeyi deneyin veya multimedya öğelerini entegre edin.
-5. **Aspose.Slides'ı öğrenmek için ek kaynakları nerede bulabilirim?**
-   - Resmi belgeleri şu adreste ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/java/).
+**Dizin yolumun doğru olduğundan nasıl emin olabilirim?**  
+Yolun var olup olmadığını kontrol ederek her zaman doğrulayın `File.exists()` yaratmaya girişmeden önce.
+
+**Aspose.Slides'ta farklı metin biçimleri uygulayabilir miyim?**  
+Evet, yazı tipi, boyutu ve rengi gibi çeşitli biçimlendirme seçenekleri özelleştirilebilir.
+
+**Sunumum kaydedilemezse ne yapmalıyım?**  
+Dizinin var olduğundan veya yazılabilir olduğundan emin olun ve kaydetme işlemi sırasında herhangi bir hata olup olmadığını kontrol edin.
+
+**Bu eğitimi daha karmaşık sunumlar için nasıl genişletebilirim?**  
+Aspose.Slides'ın kapsamlı API'sini kullanarak birden fazla slayt ve şekil eklemeyi deneyin veya multimedya öğelerini entegre edin.
+
+**Aspose.Slides'ı öğrenmek için ek kaynakları nerede bulabilirim?**  
+Resmi belgeleri şu adreste ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/java/).
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzu keşfedin

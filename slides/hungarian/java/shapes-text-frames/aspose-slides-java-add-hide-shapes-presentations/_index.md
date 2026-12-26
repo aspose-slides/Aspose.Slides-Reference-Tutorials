@@ -164,16 +164,21 @@ Most már megtanultad, hogyan adhatsz hozzá és rejthetsz el alakzatokat progra
 Próbáld ki ezeket a technikákat a mai projektjeidben is!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a Java-fejlesztők számára PowerPoint-bemutatók létrehozását, módosítását és konvertálását.
-2. **Hogyan adhatok hozzá egyéni alakzatokat a diáimhoz?**
-   - Használd a `addAutoShape` módszer különböző `ShapeType` felsorolások különféle alakzatok hozzáadásához.
-3. **Dinamikusan elrejthetem az alakzatokat feltételek alapján?**
-   - Igen, alternatív szöveg használatával és a kódban található meghatározott feltételekkel való összehasonlítással.
-4. **Milyen gyakori problémák merülhetnek fel prezentációk mentésekor?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár helyesen van megadva és írható.
-5. **Hogyan tudom kezelni a teljesítményt nagyméretű prezentációk esetén?**
-   - Optimalizálja az alakzatok renderelését és hatékonyan kezelje a memóriát a zökkenőmentes teljesítmény fenntartása érdekében.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a Java-fejlesztők számára PowerPoint-bemutatók létrehozását, módosítását és konvertálását.
+
+**Hogyan adhatok hozzá egyéni alakzatokat a diáimhoz?**  
+Használd a `addAutoShape` módszer különböző `ShapeType` felsorolások különféle alakzatok hozzáadásához.
+
+**Dinamikusan elrejthetem az alakzatokat feltételek alapján?**  
+Igen, alternatív szöveg használatával és a kódban található meghatározott feltételekkel való összehasonlítással.
+
+**Milyen gyakori problémák merülhetnek fel prezentációk mentésekor?**  
+Győződjön meg arról, hogy a kimeneti könyvtár helyesen van megadva és írható.
+
+**Hogyan tudom kezelni a teljesítményt nagyméretű prezentációk esetén?**  
+Optimalizálja az alakzatok renderelését és hatékonyan kezelje a memóriát a zökkenőmentes teljesítmény fenntartása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

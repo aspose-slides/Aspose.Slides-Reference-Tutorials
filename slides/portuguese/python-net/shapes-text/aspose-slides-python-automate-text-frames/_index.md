@@ -150,16 +150,21 @@ Exploramos como o Aspose.Slides para Python pode automatizar ajustes de molduras
 **Próximos passos**: Tente integrar essas técnicas em seus próprios projetos ou explore funcionalidades adicionais na biblioteca Aspose.Slides.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` na sua linha de comando para adicioná-lo ao seu ambiente.
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com limitações. Considere obter uma licença temporária ou completa para acesso completo.
-3. **Quais são os principais benefícios de usar quadros de texto de ajuste automático?**
-   - Garante apresentações consistentes e com aparência profissional ajustando automaticamente o texto para ajustá-lo às formas.
-4. **O Aspose.Slides é compatível com todas as versões do PowerPoint?**
-   - Ele suporta leitura e escrita em vários formatos, mas sempre verifique a compatibilidade com versões específicas de arquivos com as quais você trabalha.
-5. **Como posso otimizar o desempenho ao usar arquivos grandes?**
-   - Gerencie recursos com sabedoria descartando objetos não utilizados e criando perfis do seu código para melhorar a eficiência.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` na sua linha de comando para adicioná-lo ao seu ambiente.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere obter uma licença temporária ou completa para acesso completo.
+
+**Quais são os principais benefícios de usar quadros de texto de ajuste automático?**  
+Garante apresentações consistentes e com aparência profissional ajustando automaticamente o texto para ajustá-lo às formas.
+
+**O Aspose.Slides é compatível com todas as versões do PowerPoint?**  
+Ele suporta leitura e escrita em vários formatos, mas sempre verifique a compatibilidade com versões específicas de arquivos com as quais você trabalha.
+
+**Como posso otimizar o desempenho ao usar arquivos grandes?**  
+Gerencie recursos com sabedoria descartando objetos não utilizados e criando perfis do seu código para melhorar a eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

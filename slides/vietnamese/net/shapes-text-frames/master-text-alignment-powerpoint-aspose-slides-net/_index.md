@@ -149,20 +149,21 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn bạn quy trình căn
 Bạn đã sẵn sàng áp dụng điều này vào dự án của mình chưa? Hãy tìm hiểu các tài nguyên bên dưới và bắt đầu thử nghiệm căn chỉnh văn bản ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để căn giữa văn bản theo chiều ngang và chiều dọc?**
-   Sử dụng `TextAnchorType.Center` để căn giữa theo chiều ngang và `TextVerticalType.Vertical270` để định vị theo chiều dọc.
 
-2. **Aspose.Slides có thể chỉnh sửa các bài thuyết trình hiện có không?**
-   Có, bạn có thể tải bản trình bày hiện có và chỉnh sửa khi cần.
+**Làm thế nào để căn giữa văn bản theo chiều ngang và chiều dọc?**  
+Sử dụng `TextAnchorType.Center` để căn giữa theo chiều ngang và `TextVerticalType.Vertical270` để định vị theo chiều dọc.
 
-3. **Những lợi ích chính của việc sử dụng Aspose.Slides so với thao tác gốc trên PowerPoint là gì?**
-   Aspose.Slides cung cấp khả năng kiểm soát theo chương trình, giúp tự động hóa các tác vụ lặp đi lặp lại và tích hợp với các hệ thống khác dễ dàng hơn.
+**Aspose.Slides có thể chỉnh sửa các bài thuyết trình hiện có không?**  
+Có, bạn có thể tải bản trình bày hiện có và chỉnh sửa khi cần.
 
-4. **Có sự khác biệt về hiệu suất giữa các phương pháp căn chỉnh văn bản trong Aspose.Slides không?**
-   Việc căn chỉnh văn bản được tối ưu hóa trong thư viện; tuy nhiên, hãy luôn kiểm tra các trường hợp sử dụng cụ thể của bạn để đảm bảo hiệu quả.
+**Những lợi ích chính của việc sử dụng Aspose.Slides so với thao tác gốc trên PowerPoint là gì?**  
+Aspose.Slides cung cấp khả năng kiểm soát theo chương trình, giúp tự động hóa các tác vụ lặp đi lặp lại và tích hợp với các hệ thống khác dễ dàng hơn.
 
-5. **Tôi có thể xoay văn bản theo bất kỳ góc độ nào khi sử dụng Aspose.Slides không?**
-   Đúng, `TextVerticalType` hỗ trợ nhiều góc xoay khác nhau, bao gồm Vertical270 để căn chỉnh theo chiều dọc.
+**Có sự khác biệt về hiệu suất giữa các phương pháp căn chỉnh văn bản trong Aspose.Slides không?**  
+Việc căn chỉnh văn bản được tối ưu hóa trong thư viện; tuy nhiên, hãy luôn kiểm tra các trường hợp sử dụng cụ thể của bạn để đảm bảo hiệu quả.
+
+**Tôi có thể xoay văn bản theo bất kỳ góc độ nào khi sử dụng Aspose.Slides không?**  
+Đúng, `TextVerticalType` hỗ trợ nhiều góc xoay khác nhau, bao gồm Vertical270 để căn chỉnh theo chiều dọc.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

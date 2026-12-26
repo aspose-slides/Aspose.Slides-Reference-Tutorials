@@ -154,20 +154,20 @@ Tente implementar esta solução na sua próxima tarefa de processamento de apre
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Posso extrair coordenadas de vários parágrafos?**
-   - Sim, faça um loop `text_frame.paragraphs` para acessar as coordenadas de cada um.
+**Posso extrair coordenadas de vários parágrafos?**  
+Sim, faça um loop `text_frame.paragraphs` para acessar as coordenadas de cada um.
 
-2. **E se a forma não contiver texto?**
-   - Trate esses casos com gerenciamento de exceções ou verificações condicionais.
+**E se a forma não contiver texto?**  
+Trate esses casos com gerenciamento de exceções ou verificações condicionais.
 
-3. **Como lidar com apresentações maiores de forma eficiente?**
-   - Considere dividir o processamento da apresentação em tarefas menores ou paralelizar as operações sempre que possível.
+**Como lidar com apresentações maiores de forma eficiente?**  
+Considere dividir o processamento da apresentação em tarefas menores ou paralelizar as operações sempre que possível.
 
-4. **É possível manipular as coordenadas depois de extraídas?**
-   - Sim, você pode usar essas coordenadas para manipulação adicional e ajustes de layout programaticamente.
+**É possível manipular as coordenadas depois de extraídas?**  
+Sim, você pode usar essas coordenadas para manipulação adicional e ajustes de layout programaticamente.
 
-5. **Quais são alguns erros comuns ao usar o Aspose.Slides?**
-   - Problemas comuns incluem erros de caminho de arquivo, quadros de texto ausentes ou configurações de licença incorretas.
+**Quais são alguns erros comuns ao usar o Aspose.Slides?**  
+Problemas comuns incluem erros de caminho de arquivo, quadros de texto ausentes ou configurações de licença incorretas.
 
 ## Recursos
 - **Documentação**: Explore referências detalhadas de API em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

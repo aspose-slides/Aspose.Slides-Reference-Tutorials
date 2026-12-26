@@ -230,8 +230,8 @@ Các bước tiếp theo bao gồm thử nghiệm nhiều cách bố trí bảng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides Python?**
-   - Sử dụng `pip install aspose.slides` để thiết lập môi trường của bạn một cách nhanh chóng.
+**Làm thế nào để cài đặt Aspose.Slides Python?**  
+Sử dụng `pip install aspose.slides` để thiết lập môi trường của bạn một cách nhanh chóng.
 
-2. **Tôi có thể định dạng văn bản trong hình dạng không?**
-   - Có, bạn có thể thêm và định dạng văn bản theo nhiều hình dạng khác nhau để nhấn mạnh những điểm quan trọng.
+**Tôi có thể định dạng văn bản trong hình dạng không?**  
+Có, bạn có thể thêm và định dạng văn bản theo nhiều hình dạng khác nhau để nhấn mạnh những điểm quan trọng.

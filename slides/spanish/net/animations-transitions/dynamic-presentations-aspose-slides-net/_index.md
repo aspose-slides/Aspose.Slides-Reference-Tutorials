@@ -143,16 +143,21 @@ Como próximos pasos, considere explorar funciones más avanzadas de Aspose.Slid
 **Llamada a la acción**¡Implemente estas técnicas en su próximo proyecto y experimente el poder de la automatización!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Slides para .NET?**
-   - Instálelo utilizando uno de los métodos descritos anteriormente y descargue una licencia de prueba gratuita para explorar las funciones.
-2. **¿Puedo utilizar este enfoque para presentaciones grandes?**
-   - Sí, pero considere optimizaciones de rendimiento como la gestión eficiente de recursos y el procesamiento por lotes.
-3. **¿Qué pasa si mi ruta de directorio es incorrecta?**
-   - Asegúrese de que su `dataDir` La variable apunta a una ubicación existente o accesible en su sistema.
-4. **¿Cómo puedo personalizar aún más las diapositivas usando Aspose.Slides?**
-   - Explora el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para funciones más avanzadas y opciones de personalización.
-5. **¿Cuáles son algunos problemas comunes al guardar presentaciones?**
-   - Verifique los permisos de archivos, asegúrese de que las rutas estén formateadas correctamente y maneje cualquier excepción que surja durante las operaciones de archivos.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides para .NET?**  
+Instálelo utilizando uno de los métodos descritos anteriormente y descargue una licencia de prueba gratuita para explorar las funciones.
+
+**¿Puedo utilizar este enfoque para presentaciones grandes?**  
+Sí, pero considere optimizaciones de rendimiento como la gestión eficiente de recursos y el procesamiento por lotes.
+
+**¿Qué pasa si mi ruta de directorio es incorrecta?**  
+Asegúrese de que su `dataDir` La variable apunta a una ubicación existente o accesible en su sistema.
+
+**¿Cómo puedo personalizar aún más las diapositivas usando Aspose.Slides?**  
+Explora el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para funciones más avanzadas y opciones de personalización.
+
+**¿Cuáles son algunos problemas comunes al guardar presentaciones?**  
+Verifique los permisos de archivos, asegúrese de que las rutas estén formateadas correctamente y maneje cualquier excepción que surja durante las operaciones de archivos.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

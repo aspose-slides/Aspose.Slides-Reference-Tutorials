@@ -146,20 +146,20 @@ Gotowy, aby to wypróbować? Zacznij eksperymentować ze swoimi projektami już 
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli wystąpi błąd ścieżki pliku?**
-   - Sprawdź dokładnie, czy ścieżki do katalogów są poprawne i dostępne dla Twojej aplikacji.
+**Co zrobić, jeśli wystąpi błąd ścieżki pliku?**  
+Sprawdź dokładnie, czy ścieżki do katalogów są poprawne i dostępne dla Twojej aplikacji.
 
-2. **Czy mogę zmienić wiele slajdów jednocześnie?**
-   - Tak, możesz przeglądać kolekcję slajdów, aby dostosować kilka slajdów po kolei.
+**Czy mogę zmienić wiele slajdów jednocześnie?**  
+Tak, możesz przeglądać kolekcję slajdów, aby dostosować kilka slajdów po kolei.
 
-3. **Jak cofnąć zmiany wprowadzone w pozycjach slajdów?**
-   - Przed wprowadzeniem zmian wykonaj kopię zapasową oryginalnej prezentacji.
+**Jak cofnąć zmiany wprowadzone w pozycjach slajdów?**  
+Przed wprowadzeniem zmian wykonaj kopię zapasową oryginalnej prezentacji.
 
-4. **Jakie są alternatywy dla Aspose.Slides dla Java?**
-   - Rozważ Apache POI lub JSlideShow, ale pamiętaj, że mogą one nie zawierać wszystkich niezbędnych funkcji.
+**Jakie są alternatywy dla Aspose.Slides dla Java?**  
+Rozważ Apache POI lub JSlideShow, ale pamiętaj, że mogą one nie zawierać wszystkich niezbędnych funkcji.
 
-5. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Biblioteka oferuje wersję próbną z pewnymi ograniczeniami; w celu uzyskania pełnej funkcjonalności wymagany jest zakup wersji próbnej.
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Biblioteka oferuje wersję próbną z pewnymi ograniczeniami; w celu uzyskania pełnej funkcjonalności wymagany jest zakup wersji próbnej.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

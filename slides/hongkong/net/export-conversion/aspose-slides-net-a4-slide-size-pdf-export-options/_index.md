@@ -140,16 +140,20 @@ Presentation presentation = new Presentation();
 
 ## 常見問題部分
 
-1. **如何確保我的投影片完美適合 A4 尺寸？**
-   - 使用 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` 自動調整投影片大小。
-2. **我可以將簡報匯出為高解析度 PDF 嗎？**
-   - 是的，透過設定 `SufficientResolution` 財產 `PdfOptions`。
-3. **Aspose.Slides for .NET 的免費試用版是什麼？**
-   - 它允許您在購買之前評估功能。
-4. **如何使用 Aspose.Slides 高效管理大檔案？**
-   - 正確處理物件並避免同時載入多個大型簡報。
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
+**如何確保我的投影片完美適合 A4 尺寸？**  
+使用 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` 自動調整投影片大小。
+
+**我可以將簡報匯出為高解析度 PDF 嗎？**  
+是的，透過設定 `SufficientResolution` 財產 `PdfOptions`。
+
+**Aspose.Slides for .NET 的免費試用版是什麼？**  
+它允許您在購買之前評估功能。
+
+**如何使用 Aspose.Slides 高效管理大檔案？**  
+正確處理物件並避免同時載入多個大型簡報。
+
+**在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
 
 ## 資源
 - **文件:** [Aspose Slides .NET 文檔](https://reference.aspose.com/slides/net/)

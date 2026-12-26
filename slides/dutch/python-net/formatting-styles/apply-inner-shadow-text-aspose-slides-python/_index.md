@@ -120,16 +120,21 @@ Het toepassen van een binnenschaduweffect met Aspose.Slides voor Python kan de v
 Als u nog meer wilt ontdekken wat Aspose.Slides te bieden heeft, kunt u experimenteren met andere effecten en functies die beschikbaar zijn in de bibliotheek.
 
 ## FAQ-sectie
-1. **Kan ik meerdere effecten op één tekstkader toepassen?**
-   - Ja, Aspose.Slides ondersteunt het gelijktijdig toepassen van verschillende effecten om de visuele kwaliteit van uw presentatie te verbeteren.
-2. **Hoe pas ik de schaduwkleurcomponenten afzonderlijk aan?**
-   - Wijzig de `shadow_color` kenmerken (bijv. `.r`, `.g`, `.b`) direct voor nauwkeurige kleurcontrole.
-3. **Is het mogelijk om deze effecten in bulk toe te passen op meerdere dia's?**
-   - Ja, u kunt via programma's over diaverzamelingen itereren en indien nodig effecten toepassen.
-4. **Wat moet ik doen als de installatie van Aspose.Slides mislukt?**
-   - Controleer de instellingen van uw Python-omgeving en zorg ervoor dat deze compatibel zijn met de bibliotheekversie die u installeert.
-5. **Hoe kan ik bijdragen aan of verbeteringen voorstellen voor Aspose.Slides?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) om feedback of suggesties te delen.
+
+**Kan ik meerdere effecten op één tekstkader toepassen?**  
+Ja, Aspose.Slides ondersteunt het gelijktijdig toepassen van verschillende effecten om de visuele kwaliteit van uw presentatie te verbeteren.
+
+**Hoe pas ik de schaduwkleurcomponenten afzonderlijk aan?**  
+Wijzig de `shadow_color` kenmerken (bijv. `.r`, `.g`, `.b`) direct voor nauwkeurige kleurcontrole.
+
+**Is het mogelijk om deze effecten in bulk toe te passen op meerdere dia's?**  
+Ja, u kunt via programma's over diaverzamelingen itereren en indien nodig effecten toepassen.
+
+**Wat moet ik doen als de installatie van Aspose.Slides mislukt?**  
+Controleer de instellingen van uw Python-omgeving en zorg ervoor dat deze compatibel zijn met de bibliotheekversie die u installeert.
+
+**Hoe kan ik bijdragen aan of verbeteringen voorstellen voor Aspose.Slides?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) om feedback of suggesties te delen.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

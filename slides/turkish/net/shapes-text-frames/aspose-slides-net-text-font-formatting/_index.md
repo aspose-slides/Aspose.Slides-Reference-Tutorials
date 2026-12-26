@@ -182,16 +182,21 @@ Bu kılavuzla, sunumlarınızı nasıl zenginleştireceğinizi öğrendiniz **.N
 Animasyonlar veya multimedya öğelerinin entegrasyonu gibi ek özellikleri deneyerek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı Linux'a nasıl yüklerim?**
-   - Dağıtımınızla uyumlu .NET Core SDK kullanın.
-2. **Her bölüm için farklı yazı tipi stilleri ayarlayabilir miyim?**
-   - Evet, kullan `PortionFormat` Yazı tiplerini ayrı ayrı özelleştirmek için özellikler.
-3. **Metin biçimlendirmesi beklendiği gibi uygulanmazsa ne olur?**
-   - Paragraf ve şekil hiyerarşisini kontrol edin; geçersiz kılınan stillerin olmadığından emin olun.
-4. **Aspose.Slides'ın ücretsiz bir sürümü var mı?**
-   - Sınırlı işlevler için deneme sürümü mevcuttur.
-5. **Aspose.Slides'ı PowerPoint ile nasıl entegre edebilirim?**
-   - Bunu sunumları programlı olarak otomatikleştirmek veya oluşturmak için kullanın ve ardından PowerPoint'te açın.
+
+**Aspose.Slides'ı Linux'a nasıl yüklerim?**  
+Dağıtımınızla uyumlu .NET Core SDK kullanın.
+
+**Her bölüm için farklı yazı tipi stilleri ayarlayabilir miyim?**  
+Evet, kullan `PortionFormat` Yazı tiplerini ayrı ayrı özelleştirmek için özellikler.
+
+**Metin biçimlendirmesi beklendiği gibi uygulanmazsa ne olur?**  
+Paragraf ve şekil hiyerarşisini kontrol edin; geçersiz kılınan stillerin olmadığından emin olun.
+
+**Aspose.Slides'ın ücretsiz bir sürümü var mı?**  
+Sınırlı işlevler için deneme sürümü mevcuttur.
+
+**Aspose.Slides'ı PowerPoint ile nasıl entegre edebilirim?**  
+Bunu sunumları programlı olarak otomatikleştirmek veya oluşturmak için kullanın ve ardından PowerPoint'te açın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

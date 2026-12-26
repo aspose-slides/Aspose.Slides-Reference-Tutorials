@@ -159,16 +159,21 @@ Definir propriedades de fonte de texto usando o Aspose.Slides para Python aprimo
 Sinta-se à vontade para se aprofundar mais, testando implementações mais complexas ou integrando-as com outros sistemas!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca que permite aos desenvolvedores manipular programaticamente arquivos do PowerPoint.
-2. **Como altero o tamanho da fonte em uma caixa de texto?**
-   - Usar `portion_format.font_height` para definir o tamanho desejado em pontos.
-3. **Posso usar fontes personalizadas que não estão instaladas no meu sistema?**
-   - Sim, mas eles precisam ser acessíveis pelo Aspose.Slides durante o tempo de execução.
-4. **É possível aplicar estilos diferentes a vários parágrafos?**
-   - Com certeza, você pode acessar e modificar cada parágrafo individualmente usando o `paragraphs` coleção.
-5. **Como lidar com apresentações grandes de forma eficiente?**
-   - Implemente o processamento em lote e gerencie recursos com gerenciadores de contexto.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca que permite aos desenvolvedores manipular programaticamente arquivos do PowerPoint.
+
+**Como altero o tamanho da fonte em uma caixa de texto?**  
+Usar `portion_format.font_height` para definir o tamanho desejado em pontos.
+
+**Posso usar fontes personalizadas que não estão instaladas no meu sistema?**  
+Sim, mas eles precisam ser acessíveis pelo Aspose.Slides durante o tempo de execução.
+
+**É possível aplicar estilos diferentes a vários parágrafos?**  
+Com certeza, você pode acessar e modificar cada parágrafo individualmente usando o `paragraphs` coleção.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Implemente o processamento em lote e gerencie recursos com gerenciadores de contexto.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

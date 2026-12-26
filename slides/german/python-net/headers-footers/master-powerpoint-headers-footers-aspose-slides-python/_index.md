@@ -155,20 +155,20 @@ Versuchen Sie, diese Techniken zur Kopf- und Fußzeilenverwaltung in Ihrem näch
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien ermöglicht.
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien ermöglicht.
 
-2. **Kann ich Kopf- und Fußzeilen über mehrere Folien hinweg problemlos verwalten?**
-   - Ja, mithilfe der Folieneinstellungen für Masternotizen können Sie Änderungen auf alle Folien gleichzeitig anwenden.
+**Kann ich Kopf- und Fußzeilen über mehrere Folien hinweg problemlos verwalten?**  
+Ja, mithilfe der Folieneinstellungen für Masternotizen können Sie Änderungen auf alle Folien gleichzeitig anwenden.
 
-3. **Ist es möglich, benutzerdefinierten Text für einzelne Folien festzulegen?**
-   - Absolut, der Kopf-/Fußzeilenmanager jeder Folie ermöglicht eine individuelle Anpassung.
+**Ist es möglich, benutzerdefinierten Text für einzelne Folien festzulegen?**  
+Absolut, der Kopf-/Fußzeilenmanager jeder Folie ermöglicht eine individuelle Anpassung.
 
-4. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
 
-5. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang wird jedoch der Erwerb einer Lizenz empfohlen.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang wird jedoch der Erwerb einer Lizenz empfohlen.
 
 ## Ressourcen
 

@@ -160,16 +160,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Wdróż te techniki w swojej na
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
-2. **Jak zainstalować Aspose.Slides?**
-   - Użyj pip: `pip install aspose.slides`.
-3. **Czy mogę używać Aspose.Slides z obrazami o dowolnym rozmiarze?**
-   - Tak, ale optymalizacja rozmiarów obrazów może poprawić wydajność.
-4. **Do czego służą offsety rozciągające?**
-   - Dostosowują sposób, w jaki obraz mieści się w granicach kształtu na slajdach.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Aby uzyskać pomoc, sprawdź forum społeczności Aspose lub oficjalną dokumentację.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+
+**Jak zainstalować Aspose.Slides?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę używać Aspose.Slides z obrazami o dowolnym rozmiarze?**  
+Tak, ale optymalizacja rozmiarów obrazów może poprawić wydajność.
+
+**Do czego służą offsety rozciągające?**  
+Dostosowują sposób, w jaki obraz mieści się w granicach kształtu na slajdach.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Aby uzyskać pomoc, sprawdź forum społeczności Aspose lub oficjalną dokumentację.
 
 ## Zasoby
 

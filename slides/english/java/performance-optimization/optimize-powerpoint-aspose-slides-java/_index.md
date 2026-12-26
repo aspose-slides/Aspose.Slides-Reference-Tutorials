@@ -153,16 +153,21 @@ By now, you should be well-equipped to optimize PowerPoint presentations using A
 As a next step, explore additional functionalities of Aspose.Slides such as slide conversion or advanced editing features. Ready to try it out? Implement these solutions today and see the difference for yourself!
 
 ## FAQ Section
-1. **What is Aspose.Slides Java used for?**
-   - It's used for managing PowerPoint presentations programmatically, allowing for tasks like removing unused slides.
-2. **How do I get started with Aspose.Slides for Java?**
-   - Begin by adding the library as a dependency in your project and follow the setup steps outlined above.
-3. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial or obtain a temporary license to evaluate its features.
-4. **What are some common issues when removing unused slides?**
-   - Ensure correct file paths and compatible JDK versions. Dispose of `Presentation` objects to avoid memory leaks.
-5. **How does removing unused slides improve performance?**
-   - It reduces file size, speeds up loading times, and enhances overall presentation efficiency.
+
+**What is Aspose.Slides Java used for?**  
+It's used for managing PowerPoint presentations programmatically, allowing for tasks like removing unused slides.
+
+**How do I get started with Aspose.Slides for Java?**  
+Begin by adding the library as a dependency in your project and follow the setup steps outlined above.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial or obtain a temporary license to evaluate its features.
+
+**What are some common issues when removing unused slides?**  
+Ensure correct file paths and compatible JDK versions. Dispose of `Presentation` objects to avoid memory leaks.
+
+**How does removing unused slides improve performance?**  
+It reduces file size, speeds up loading times, and enhances overall presentation efficiency.
 
 ## Resources
 - [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)

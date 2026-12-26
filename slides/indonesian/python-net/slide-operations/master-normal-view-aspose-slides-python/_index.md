@@ -97,16 +97,22 @@ Saat bekerja dengan Aspose.Slides, pertimbangkan tips berikut:
 Kini Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengoptimalkan tampilan normal dalam presentasi menggunakan Aspose.Slides untuk Python. Keterampilan ini meningkatkan estetika dan kegunaan presentasi di berbagai skenario.
 Sebagai langkah selanjutnya, pertimbangkan untuk bereksperimen dengan fitur Aspose.Slides lainnya atau mengintegrasikan konfigurasi ini ke dalam alur kerja Anda yang sudah ada. Coba terapkan solusi ini untuk melihat dampaknya!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint dalam Python.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya menggunakan uji coba gratis?**
-   - Ya, mulailah dengan uji coba gratis untuk menjelajahi semua fitur.
-4. **Apa arti status RESTORED untuk batang horizontal?**
-   - Menampilkan beberapa slide berdampingan dalam tampilan default.
-5. **Bagaimana ikon garis membantu dalam presentasi?**
-   - Mereka memberikan gambaran umum struktur slide, sehingga memudahkan navigasi.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint dalam Python.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya menggunakan uji coba gratis?**  
+Ya, mulailah dengan uji coba gratis untuk menjelajahi semua fitur.
+
+**Apa arti status RESTORED untuk batang horizontal?**  
+Menampilkan beberapa slide berdampingan dalam tampilan default.
+
+**Bagaimana ikon garis membantu dalam presentasi?**  
+Mereka memberikan gambaran umum struktur slide, sehingga memudahkan navigasi.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Rilis Aspose.Slides](https://releases.aspose.com/slides/python-net/)

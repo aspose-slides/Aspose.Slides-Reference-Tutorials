@@ -135,20 +135,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách trích xuất
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint bằng nhiều ngôn ngữ lập trình khác nhau, bao gồm cả Python.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint bằng nhiều ngôn ngữ lập trình khác nhau, bao gồm cả Python.
 
-2. **Tôi có thể trích xuất giá trị trục từ tất cả các loại biểu đồ không?**
-   - Có, hầu hết các loại biểu đồ được Aspose.Slides hỗ trợ đều cho phép trích xuất giá trị.
+**Tôi có thể trích xuất giá trị trục từ tất cả các loại biểu đồ không?**  
+Có, hầu hết các loại biểu đồ được Aspose.Slides hỗ trợ đều cho phép trích xuất giá trị.
 
-3. **Tôi có cần giấy phép để sử dụng Aspose.Slides cho mục đích sản xuất không?**
-   - Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải mua giấy phép tạm thời hoặc giấy phép sử dụng lâu dài và cho mục đích thương mại.
+**Tôi có cần giấy phép để sử dụng Aspose.Slides cho mục đích sản xuất không?**  
+Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải mua giấy phép tạm thời hoặc giấy phép sử dụng lâu dài và cho mục đích thương mại.
 
-4. **Làm thế nào để cập nhật Aspose.Slides?**
-   - Sử dụng pip: `pip install --upgrade aspose.slides`.
+**Làm thế nào để cập nhật Aspose.Slides?**  
+Sử dụng pip: `pip install --upgrade aspose.slides`.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Kiểm tra chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Kiểm tra chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose Slides cho Tài liệu Python.NET](https://reference.aspose.com/slides/python-net/)

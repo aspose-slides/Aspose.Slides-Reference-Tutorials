@@ -143,16 +143,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatsz be külső munkafüzet
 
 ## GYIK szekció
 
-1. **Hogyan frissíthetem a külső munkafüzet elérési útját?**
-   - Módosítsa a fájl elérési útját a következőn belül: `set_external_workbook()` hogy az új Excel-fájl helyére mutasson.
-2. **Mi történik, ha hiányzik az Excel fájl?**
-   - Győződjön meg róla, hogy a megadott fájl létezik; ellenkező esetben az Aspose.Slides hibát jelezhet az adatok elérésére tett kísérlet során.
-3. **Több diagramot is csatolhatok különböző munkafüzetekhez?**
-   - Igen, minden diagram összekapcsolható egy külön munkafüzettel a saját diagramjának használatával. `set_external_workbook()` módszer.
-4. **Van automatikus adatfrissítési lehetőség?**
-   - Jelenleg a funkció támogatja az automatikus frissítések letiltását; az új funkciókért ellenőrizze az Aspose.Slides dokumentációjában a frissítéseket.
-5. **Hogyan oldhatom meg az Excel-fájlokkal kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze a fájlok elérési útját és az engedélyeket; győződjön meg arról, hogy a Python környezete hozzáférhet ahhoz a könyvtárhoz, ahol a munkafüzet tárolva van.
+**Hogyan frissíthetem a külső munkafüzet elérési útját?**  
+Módosítsa a fájl elérési útját a következőn belül: `set_external_workbook()` hogy az új Excel-fájl helyére mutasson.
+
+**Mi történik, ha hiányzik az Excel fájl?**  
+Győződjön meg róla, hogy a megadott fájl létezik; ellenkező esetben az Aspose.Slides hibát jelezhet az adatok elérésére tett kísérlet során.
+
+**Több diagramot is csatolhatok különböző munkafüzetekhez?**  
+Igen, minden diagram összekapcsolható egy külön munkafüzettel a saját diagramjának használatával. `set_external_workbook()` módszer.
+
+**Van automatikus adatfrissítési lehetőség?**  
+Jelenleg a funkció támogatja az automatikus frissítések letiltását; az új funkciókért ellenőrizze az Aspose.Slides dokumentációjában a frissítéseket.
+
+**Hogyan oldhatom meg az Excel-fájlokkal kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a fájlok elérési útját és az engedélyeket; győződjön meg arról, hogy a Python környezete hozzáférhet ahhoz a könyvtárhoz, ahol a munkafüzet tárolva van.
 
 ## Erőforrás
 

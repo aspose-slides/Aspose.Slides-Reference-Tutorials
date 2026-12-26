@@ -130,8 +130,9 @@ Bây giờ bạn đã học cách tạo hình dạng và thêm khung văn bản 
 Để khám phá sâu hơn các khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu tài liệu toàn diện của ứng dụng hoặc thử nghiệm các tính năng khác như chuyển tiếp slide và hoạt ảnh.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides cho .NET trong các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần giấy phép phù hợp để sử dụng cho mục đích thương mại.
-   
-2. **Làm thế nào để lưu bài thuyết trình sau khi thực hiện thay đổi?**
-   - Sử dụng `presentation.Save("filename.pptx\
+
+**Tôi có thể sử dụng Aspose.Slides cho .NET trong các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần giấy phép phù hợp để sử dụng cho mục đích thương mại.
+
+**Làm thế nào để lưu bài thuyết trình sau khi thực hiện thay đổi?**  
+Sử dụng `presentation.Save("filename.pptx\

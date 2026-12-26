@@ -127,16 +127,20 @@ In deze tutorial heb je geleerd hoe je een dia uit een PowerPoint-presentatie ve
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek waarmee PowerPoint-presentaties in Python kunnen worden bewerkt.
-2. **Kan ik meerdere dia's tegelijk verwijderen?**
-   - Ja, herhaal de `pres.slides` verzameling en toepassing van de `remove()` methode naar elke gewenste dia.
-3. **Zit er een limiet aan het aantal dia's dat ik kan verwerken?**
-   - Prestaties kunnen variëren bij zeer grote presentaties; houd het resourcegebruik dienovereenkomstig in de gaten.
-4. **Hoe ga ik om met uitzonderingen bij het verwijderen van dia's?**
-   - Gebruik try-except-blokken om fouten tijdens het manipuleren van dia's op te sporen en te verwerken.
-5. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor alle functies is een licentie vereist.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee PowerPoint-presentaties in Python kunnen worden bewerkt.
+
+**Kan ik meerdere dia's tegelijk verwijderen?**  
+Ja, herhaal de `pres.slides` verzameling en toepassing van de `remove()` methode naar elke gewenste dia.
+
+**Zit er een limiet aan het aantal dia's dat ik kan verwerken?**  
+Prestaties kunnen variëren bij zeer grote presentaties; houd het resourcegebruik dienovereenkomstig in de gaten.
+
+**Hoe ga ik om met uitzonderingen bij het verwijderen van dia's?**  
+Gebruik try-except-blokken om fouten tijdens het manipuleren van dia's op te sporen en te verwerken.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Er is een proefversie beschikbaar, maar voor alle functies is een licentie vereist.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -145,16 +145,21 @@ Att bemästra normal vykonfiguration med Aspose.Slides förbättrar hur presenta
 **Nästa steg:** Utforska ytterligare anpassningsalternativ i Aspose.Slides eller integrera dessa tekniker i dina befintliga projekt för förbättrat användarengagemang och tydlighet.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd .NET CLI, pakethanterarkonsolen eller NuGet-gränssnittet enligt beskrivningen ovan.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med begränsningar. Överväg att ansöka om en tillfällig eller köpt licens för att låsa upp alla funktioner.
-3. **Vilka är några vanliga problem när man konfigurerar vyegenskaper?**
-   - Se till att din presentationsbana är korrekt och kassera alltid `Presentation` objekt korrekt för att undvika minnesläckor.
-4. **Hur felsöker jag visningsproblem i presentationer?**
-   - Dubbelkolla inställningarna som används för att visa egenskaper och testa på olika enheter för att säkerställa enhetlighet.
-5. **Kan Aspose.Slides integreras med andra system?**
-   - Ja, det erbjuder omfattande API:er som kan användas tillsammans med databaser, webbtjänster eller anpassade applikationer.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd .NET CLI, pakethanterarkonsolen eller NuGet-gränssnittet enligt beskrivningen ovan.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att ansöka om en tillfällig eller köpt licens för att låsa upp alla funktioner.
+
+**Vilka är några vanliga problem när man konfigurerar vyegenskaper?**  
+Se till att din presentationsbana är korrekt och kassera alltid `Presentation` objekt korrekt för att undvika minnesläckor.
+
+**Hur felsöker jag visningsproblem i presentationer?**  
+Dubbelkolla inställningarna som används för att visa egenskaper och testa på olika enheter för att säkerställa enhetlighet.
+
+**Kan Aspose.Slides integreras med andra system?**  
+Ja, det erbjuder omfattande API:er som kan användas tillsammans med databaser, webbtjänster eller anpassade applikationer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

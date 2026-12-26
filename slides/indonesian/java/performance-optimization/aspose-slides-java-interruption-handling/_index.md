@@ -142,20 +142,21 @@ Menerapkan penanganan token interupsi dengan Aspose.Slides untuk Java memungkink
 Jelajahi lebih jauh dengan bereksperimen dengan berbagai skenario interupsi atau mengintegrasikan fitur ini ke dalam proyek yang lebih besar. Pertimbangkan untuk memperluas pengetahuan Anda tentang multithreading di Java untuk memaksimalkan efisiensi.
 
 ## Bagian FAQ
-1. **Apa itu Token Interupsi?**
-   Token interupsi membantu mengelola pembatalan tugas, yang memungkinkan aplikasi untuk menghentikan sementara operasi yang sedang berlangsung dengan baik.
 
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya sebelum membeli lisensi.
+**Apa itu Token Interupsi?**  
+Token interupsi membantu mengelola pembatalan tugas, yang memungkinkan aplikasi untuk menghentikan sementara operasi yang sedang berlangsung dengan baik.
 
-3. **Apakah penanganan interupsi membutuhkan banyak sumber daya?**
-   Jika diterapkan dengan benar, ini efisien dan tidak menambah overhead yang signifikan pada aplikasi Anda.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya sebelum membeli lisensi.
 
-4. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides?**
-   Lihat di sini [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan referensi API.
+**Apakah penanganan interupsi membutuhkan banyak sumber daya?**  
+Jika diterapkan dengan benar, ini efisien dan tidak menambah overhead yang signifikan pada aplikasi Anda.
 
-5. **Bagaimana jika tugas saya perlu dilanjutkan setelah gangguan?**
-   Anda perlu merancang logika aplikasi untuk menangani dimulainya kembali, menyimpan status sebelum interupsi jika perlu.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides?**  
+Lihat di sini [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan referensi API.
+
+**Bagaimana jika tugas saya perlu dilanjutkan setelah gangguan?**  
+Anda perlu merancang logika aplikasi untuk menangani dimulainya kembali, menyimpan status sebelum interupsi jika perlu.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

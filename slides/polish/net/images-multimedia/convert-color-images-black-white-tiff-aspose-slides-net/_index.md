@@ -123,16 +123,20 @@ Gotowy, aby wykorzystać zdobytą wiedzę w praktyce? Zacznij eksperymentować z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint, oferująca takie funkcje, jak konwersja między formatami.
-2. **Czy mogę przekonwertować wiele slajdów jednocześnie?**
-   - Tak, podczas zapisywania określ indeksy slajdów jako tablicę.
-3. **Jak kompresja CCITT4 wpływa na jakość obrazu?**
-   - Jest zoptymalizowany pod kątem obrazów czarno-białych, co pozwala zmniejszyć rozmiar pliku przy jednoczesnym zachowaniu przejrzystości.
-4. **Jakie są korzyści ze stosowania ditheringu podczas konwersji?**
-   - Dithering poprawia reprezentację skali szarości poprzez symulację tonów pośrednich.
-5. **Czy korzystanie z Aspose.Slides .NET jest bezpłatne?**
-   - Dostępna jest wersja próbna; projekty komercyjne wymagają zakupu licencji.
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint, oferująca takie funkcje, jak konwersja między formatami.
+
+**Czy mogę przekonwertować wiele slajdów jednocześnie?**  
+Tak, podczas zapisywania określ indeksy slajdów jako tablicę.
+
+**Jak kompresja CCITT4 wpływa na jakość obrazu?**  
+Jest zoptymalizowany pod kątem obrazów czarno-białych, co pozwala zmniejszyć rozmiar pliku przy jednoczesnym zachowaniu przejrzystości.
+
+**Jakie są korzyści ze stosowania ditheringu podczas konwersji?**  
+Dithering poprawia reprezentację skali szarości poprzez symulację tonów pośrednich.
+
+**Czy korzystanie z Aspose.Slides .NET jest bezpłatne?**  
+Dostępna jest wersja próbna; projekty komercyjne wymagają zakupu licencji.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

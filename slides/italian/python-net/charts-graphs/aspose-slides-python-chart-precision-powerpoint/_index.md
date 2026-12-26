@@ -91,16 +91,22 @@ Ora hai imparato a creare e formattare grafici con precisione utilizzando Aspose
 - Esplora le opzioni di formattazione aggiuntive disponibili in Aspose.Slides.
 Pronti a provarlo? Implementate queste tecniche nella vostra prossima presentazione e guardate i vostri dati prendere vita!
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzare il comando: `pip install aspose.slides`.
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, con limitazioni. Valuta la possibilità di ottenere una licenza temporanea o completa per funzionalità estese.
-3. **Quali tipi di grafici sono supportati?**
-   - Vari tipi, tra cui linea, barra, torta e altro ancora.
-4. **Come formatto i numeri nei miei grafici?**
-   - Utilizzare il `number_format_of_values` attributo per impostare la precisione.
-5. **Aspose.Slides è adatto per presentazioni di grandi dimensioni?**
-   - Sì, è progettato per essere efficiente anche con grandi quantità di dati.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzare il comando: `pip install aspose.slides`.
+
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, con limitazioni. Valuta la possibilità di ottenere una licenza temporanea o completa per funzionalità estese.
+
+**Quali tipi di grafici sono supportati?**  
+Vari tipi, tra cui linea, barra, torta e altro ancora.
+
+**Come formatto i numeri nei miei grafici?**  
+Utilizzare il `number_format_of_values` attributo per impostare la precisione.
+
+**Aspose.Slides è adatto per presentazioni di grandi dimensioni?**  
+Sì, è progettato per essere efficiente anche con grandi quantità di dati.
+
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/python-net/)
 - [Scaricamento](https://releases.aspose.com/slides/python-net/)

@@ -120,16 +120,21 @@ document.save(output_directory + "vba_RemovedVBAMacros_out.pptm", slides.export.
 **后续步骤**：尝试将这些技术应用于不同类型的演示文稿或将此功能集成到更大的自动化工作流程中。
 
 ## 常见问题解答部分
-1. **我可以一次性删除所有 VBA 模块吗？**
-   - 是的，迭代 `document.vba_project.modules` 并删除循环内的每一个。
-2. **如果我的演示文稿没有任何宏怎么办？**
-   - 脚本不会做出改变；确保您的输入文件包含 VBA 代码。
-3. **如何处理具有多个宏模块的演示文稿？**
-   - 使用循环遍历所有 `document.vba_project.modules` 并根据需要删除每个。
-4. **Aspose.Slides for Python 适合大文件吗？**
-   - 是的，它旨在高效处理大量 PowerPoint 文件。
-5. **在哪里可以获得有关高级功能的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和示例。
+
+**我可以一次性删除所有 VBA 模块吗？**  
+是的，迭代 `document.vba_project.modules` 并删除循环内的每一个。
+
+**如果我的演示文稿没有任何宏怎么办？**  
+脚本不会做出改变；确保您的输入文件包含 VBA 代码。
+
+**如何处理具有多个宏模块的演示文稿？**  
+使用循环遍历所有 `document.vba_project.modules` 并根据需要删除每个。
+
+**Aspose.Slides for Python 适合大文件吗？**  
+是的，它旨在高效处理大量 PowerPoint 文件。
+
+**在哪里可以获得有关高级功能的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**： [Aspose.Slides Python .NET 参考](https://reference.aspose.com/slides/python-net/)

@@ -149,16 +149,20 @@ Sebagai langkah selanjutnya, jelajahi lebih banyak fitur Aspose.Slides atau inte
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur Aspose.Slides untuk proyek besar?**
-   - Gunakan Maven atau Gradle untuk mengelola dependensi secara efektif.
-2. **Bisakah saya menyesuaikan keluaran PDF lebih lanjut?**
-   - Ya, `PdfOptions` menawarkan berbagai pengaturan seperti tingkat kepatuhan dan enkripsi.
-3. **Bagaimana jika konversi saya gagal di tengah jalan?**
-   - Terapkan penanganan kesalahan dalam panggilan balik progres Anda untuk mengelola konversi parsial dengan baik.
-4. **Apakah metode ini cocok untuk aplikasi web waktu nyata?**
-   - Untuk kebutuhan kinerja tinggi, pertimbangkan pemrosesan asinkron atau solusi berbasis cloud.
-5. **Bagaimana cara menangani berkas yang lebih besar dari memori yang tersedia?**
-   - Optimalkan pengaturan Java Virtual Machine dan gunakan praktik penanganan berkas yang efisien.
+**Bagaimana cara mengatur Aspose.Slides untuk proyek besar?**  
+Gunakan Maven atau Gradle untuk mengelola dependensi secara efektif.
+
+**Bisakah saya menyesuaikan keluaran PDF lebih lanjut?**  
+Ya, `PdfOptions` menawarkan berbagai pengaturan seperti tingkat kepatuhan dan enkripsi.
+
+**Bagaimana jika konversi saya gagal di tengah jalan?**  
+Terapkan penanganan kesalahan dalam panggilan balik progres Anda untuk mengelola konversi parsial dengan baik.
+
+**Apakah metode ini cocok untuk aplikasi web waktu nyata?**  
+Untuk kebutuhan kinerja tinggi, pertimbangkan pemrosesan asinkron atau solusi berbasis cloud.
+
+**Bagaimana cara menangani berkas yang lebih besar dari memori yang tersedia?**  
+Optimalkan pengaturan Java Virtual Machine dan gunakan praktik penanganan berkas yang efisien.
 
 ## Sumber daya
 

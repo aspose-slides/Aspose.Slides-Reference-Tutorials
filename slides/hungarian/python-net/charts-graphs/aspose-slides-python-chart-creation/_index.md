@@ -98,16 +98,22 @@ Megtanultad, hogyan adhatsz hozzá kördiagramot a prezentációd diáihoz az As
 Az Aspose.Slides további funkcióinak megismeréséhez érdemes áttanulmányozni az átfogó dokumentációját, vagy kísérletezni a különböző diagramtípusokkal és konfigurációkkal.
 **Következő lépések**Próbáld ki ezeket a technikákat a következő prezentációs projektedben. A lehetőségek végtelenek az adatvizualizáció terén!
 ## GYIK szekció
-1. **Hogyan szabhatom testre a kördiagram színeit?**
-   - Használat `chart.chart_data.categories` hogy minden szegmenshez meghatározott színtartományokat állítson be.
-2. **Exportálhatok prezentációkat különböző formátumokba az Aspose.Slides segítségével?**
-   - Igen, a prezentációkat különféle formátumokban mentheti, beleértve a PDF-et, PNG-t és egyebeket.
-3. **Mit tegyek, ha a diagram adatforrása gyakran változik?**
-   - A diagramot közvetlenül egy dinamikus adatforráshoz, például egy Excel-fájlhoz vagy adatbázishoz csatolhatja a valós idejű frissítésekhez.
-4. **Hogyan kezeli az Aspose.Slides a nagy adathalmazokat?**
-   - Optimalizálás kötegelt adatfeldolgozással és hatékony memóriakezelési technikák alkalmazásával.
-5. **Lehetséges több diagramot hozzáadni egyetlen diára?**
-   - Igen, annyi diagramot hozhat létre és helyezhet el egy dián, amennyire szüksége van.
+
+**Hogyan szabhatom testre a kördiagram színeit?**  
+Használat `chart.chart_data.categories` hogy minden szegmenshez meghatározott színtartományokat állítson be.
+
+**Exportálhatok prezentációkat különböző formátumokba az Aspose.Slides segítségével?**  
+Igen, a prezentációkat különféle formátumokban mentheti, beleértve a PDF-et, PNG-t és egyebeket.
+
+**Mit tegyek, ha a diagram adatforrása gyakran változik?**  
+A diagramot közvetlenül egy dinamikus adatforráshoz, például egy Excel-fájlhoz vagy adatbázishoz csatolhatja a valós idejű frissítésekhez.
+
+**Hogyan kezeli az Aspose.Slides a nagy adathalmazokat?**  
+Optimalizálás kötegelt adatfeldolgozással és hatékony memóriakezelési technikák alkalmazásával.
+
+**Lehetséges több diagramot hozzáadni egyetlen diára?**  
+Igen, annyi diagramot hozhat létre és helyezhet el egy dián, amennyire szüksége van.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose.Slides letöltések](https://releases.aspose.com/slides/python-net/)

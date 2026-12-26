@@ -156,16 +156,20 @@ Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze oplossing
 
 ## FAQ-sectie
 
-1. **Kan ik afbeeldingen in elk formaat als achtergrond gebruiken?**
-   - Ja, gangbare formaten zoals JPG en PNG worden ondersteund.
-2. **Is er een limiet aan de afbeeldingsgrootte voor achtergronden?**
-   - Hoewel er geen vaste limiet is, kunnen grotere afbeeldingen uw presentatie vertragen.
-3. **Hoe kan ik meerdere dia's met dezelfde achtergrond verwerken?**
-   - Blader door elke dia in uw presentatie en pas dezelfde instellingen toe.
-4. **Kan ik de opvulmodus van de achtergrondafbeelding wijzigen?**
-   - Ja, opties zijn onder andere: `Stretch`, `Tile`, En `Center`.
-5. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   - Mogelijk zijn uw mogelijkheden om presentaties op te slaan beperkt. Vernieuw uw licentie of vraag een tijdelijke licentie aan.
+**Kan ik afbeeldingen in elk formaat als achtergrond gebruiken?**  
+Ja, gangbare formaten zoals JPG en PNG worden ondersteund.
+
+**Is er een limiet aan de afbeeldingsgrootte voor achtergronden?**  
+Hoewel er geen vaste limiet is, kunnen grotere afbeeldingen uw presentatie vertragen.
+
+**Hoe kan ik meerdere dia's met dezelfde achtergrond verwerken?**  
+Blader door elke dia in uw presentatie en pas dezelfde instellingen toe.
+
+**Kan ik de opvulmodus van de achtergrondafbeelding wijzigen?**  
+Ja, opties zijn onder andere: `Stretch`, `Tile`, En `Center`.
+
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Mogelijk zijn uw mogelijkheden om presentaties op te slaan beperkt. Vernieuw uw licentie of vraag een tijdelijke licentie aan.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

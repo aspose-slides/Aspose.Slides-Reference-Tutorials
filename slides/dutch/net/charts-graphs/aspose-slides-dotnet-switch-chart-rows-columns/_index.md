@@ -160,16 +160,20 @@ Het wisselen van rijen en kolommen in grafieken met Aspose.Slides voor .NET is e
 
 ## FAQ-sectie
 
-1. **Hoe wissel ik rijen en kolommen in alle grafieken van een presentatie?**
-   - Loop door elke dia, identificeer grafieken en pas ze toe `SwitchRowColumn()` methode.
-2. **Kan deze functie grote datasets verwerken?**
-   - Ja, maar optimaliseer de prestaties door het geheugen effectief te beheren zoals besproken.
-3. **Wat gebeurt er als de grafiekgegevens leeg zijn?**
-   - De methode wordt zonder fouten uitgevoerd, maar heeft geen invloed op de visualisatie totdat de gegevens zijn ingevuld.
-4. **Is dit compatibel met andere .NET-frameworks?**
-   - Aspose.Slides voor .NET ondersteunt meerdere .NET-versies. Controleer de compatibiliteitsopmerkingen in de documentatie.
-5. **Hoe kan ik terugkeren naar de oorspronkelijke rij-kolomoriëntatie?**
-   - Breng de `SwitchRowColumn()` methode opnieuw uitvoeren op dezelfde grafiekgegevens.
+**Hoe wissel ik rijen en kolommen in alle grafieken van een presentatie?**  
+Loop door elke dia, identificeer grafieken en pas ze toe `SwitchRowColumn()` methode.
+
+**Kan deze functie grote datasets verwerken?**  
+Ja, maar optimaliseer de prestaties door het geheugen effectief te beheren zoals besproken.
+
+**Wat gebeurt er als de grafiekgegevens leeg zijn?**  
+De methode wordt zonder fouten uitgevoerd, maar heeft geen invloed op de visualisatie totdat de gegevens zijn ingevuld.
+
+**Is dit compatibel met andere .NET-frameworks?**  
+Aspose.Slides voor .NET ondersteunt meerdere .NET-versies. Controleer de compatibiliteitsopmerkingen in de documentatie.
+
+**Hoe kan ik terugkeren naar de oorspronkelijke rij-kolomoriëntatie?**  
+Breng de `SwitchRowColumn()` methode opnieuw uitvoeren op dezelfde grafiekgegevens.
 
 ## Bronnen
 

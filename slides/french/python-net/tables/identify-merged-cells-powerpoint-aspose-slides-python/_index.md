@@ -117,20 +117,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez d'implémenter la solut
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
 
-2. **Qu'est-ce qu'une cellule fusionnée ?**
-   - Une cellule fusionnée combine plusieurs cellules en une seule cellule plus grande dans un tableau.
+**Qu'est-ce qu'une cellule fusionnée ?**  
+Une cellule fusionnée combine plusieurs cellules en une seule cellule plus grande dans un tableau.
 
-3. **Puis-je utiliser cette fonctionnalité avec d’autres langages de programmation ?**
-   - Aspose.Slides prend également en charge .NET, Java et bien plus encore ; consultez la documentation pour plus de détails.
+**Puis-je utiliser cette fonctionnalité avec d’autres langages de programmation ?**  
+Aspose.Slides prend également en charge .NET, Java et bien plus encore ; consultez la documentation pour plus de détails.
 
-4. **Comment résoudre les problèmes d’installation ?**
-   - Assurez-vous que Python est correctement installé et que vous disposez d'une connexion Internet active pendant l'installation de pip.
+**Comment résoudre les problèmes d’installation ?**  
+Assurez-vous que Python est correctement installé et que vous disposez d'une connexion Internet active pendant l'installation de pip.
 
-5. **Où puis-je trouver de l’aide supplémentaire si nécessaire ?**
-   - Visite [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien communautaire et officiel.
+**Où puis-je trouver de l’aide supplémentaire si nécessaire ?**  
+Visite [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien communautaire et officiel.
 
 ## Ressources
 - **Documentation:** https://reference.aspose.com/slides/python-net/

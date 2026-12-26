@@ -126,16 +126,22 @@ By following this tutorial, you've learned how to set an external workbook as th
 - Experiment with different chart types and data configurations.
 We encourage you to try implementing these techniques in your projects. For further learning, dive into the [Aspose.Slides documentation](https://reference.aspose.com/slides/net/) or explore their forums for community support.
 ## FAQ Section
-1. **How do I link an external workbook that is on a network drive?**
-   - Ensure proper permissions and paths are set for access from your application environment.
-2. **Can I update chart data in real-time?**
-   - While Aspose.Slides doesn't directly support real-time updates, frequent refreshes can simulate this effect.
-3. **Is there a limit to the number of external workbooks I can link?**
-   - No inherent limit exists, but performance may vary based on your system's capabilities and workbook complexity.
-4. **How do I troubleshoot if my chart doesn't display data correctly?**
-   - Check cell references in your code for accuracy against your Excel file.
-5. **What formats are supported for external workbooks?**
-   - Aspose.Slides primarily supports `.xlsx` files, but ensure compatibility based on your specific workbook settings.
+
+**How do I link an external workbook that is on a network drive?**  
+Ensure proper permissions and paths are set for access from your application environment.
+
+**Can I update chart data in real-time?**  
+While Aspose.Slides doesn't directly support real-time updates, frequent refreshes can simulate this effect.
+
+**Is there a limit to the number of external workbooks I can link?**  
+No inherent limit exists, but performance may vary based on your system's capabilities and workbook complexity.
+
+**How do I troubleshoot if my chart doesn't display data correctly?**  
+Check cell references in your code for accuracy against your Excel file.
+
+**What formats are supported for external workbooks?**  
+Aspose.Slides primarily supports `.xlsx` files, but ensure compatibility based on your specific workbook settings.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

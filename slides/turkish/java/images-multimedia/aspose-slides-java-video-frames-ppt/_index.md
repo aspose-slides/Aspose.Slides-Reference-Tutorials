@@ -171,16 +171,20 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarına video kareleri 
 
 ## SSS Bölümü
 
-1. **İlk projem için Aspose.Slides'ı nasıl kurarım?**
-   - Kütüphaneyi projenizin bağımlılıklarına dahil etmek için Maven veya Gradle'ı kullanın.
-2. **Farklı formatlarda video ekleyebilir miyim?**
-   - Evet, Aspose.Slides çeşitli video formatlarını destekler.
-3. **Büyük videolar eklerken nelere dikkat etmeliyim?**
-   - Video dosyalarınızı boyut ve performans açısından optimize edin.
-4. **Slaytlardaki video oynatma sorunlarını nasıl giderebilirim?**
-   - Video formatının desteklendiğinden emin olun ve dosya yollarını kontrol edin.
-5. **Video kare boyutlarında herhangi bir sınırlama var mı?**
-   - Çerçeve boyutları slayt boyutlarınıza uymalıdır; en iyi sonuçları elde etmek için farklı yapılandırmaları deneyin.
+**İlk projem için Aspose.Slides'ı nasıl kurarım?**  
+Kütüphaneyi projenizin bağımlılıklarına dahil etmek için Maven veya Gradle'ı kullanın.
+
+**Farklı formatlarda video ekleyebilir miyim?**  
+Evet, Aspose.Slides çeşitli video formatlarını destekler.
+
+**Büyük videolar eklerken nelere dikkat etmeliyim?**  
+Video dosyalarınızı boyut ve performans açısından optimize edin.
+
+**Slaytlardaki video oynatma sorunlarını nasıl giderebilirim?**  
+Video formatının desteklendiğinden emin olun ve dosya yollarını kontrol edin.
+
+**Video kare boyutlarında herhangi bir sınırlama var mı?**  
+Çerçeve boyutları slayt boyutlarınıza uymalıdır; en iyi sonuçları elde etmek için farklı yapılandırmaları deneyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

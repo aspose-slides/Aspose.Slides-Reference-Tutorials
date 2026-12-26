@@ -126,16 +126,21 @@ Bây giờ bạn đã có kỹ năng triển khai chuyển tiếp slide bằng A
 - Tích hợp Aspose.Slides vào các dự án hoặc hệ thống lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng nhiều kiểu chuyển tiếp trên một slide không?**
-   - Có, hãy cấu hình nhiều hiệu ứng một cách tiết kiệm để có độ rõ nét hơn.
-2. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều nền tảng; hãy kiểm tra hướng dẫn về khả năng tương thích trên trang web của họ.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi lưu bài thuyết trình?**
-   - Sử dụng khối try-catch để quản lý các lỗi liên quan đến tệp trong thời gian chạy.
-4. **Một số tính năng nâng cao trong Aspose.Slides là gì?**
-   - Khám phá tích hợp biểu đồ, thành phần đa phương tiện và hình ảnh động tùy chỉnh.
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng giúp đỡ hoặc kiểm tra tài liệu của họ tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
+
+**Tôi có thể áp dụng nhiều kiểu chuyển tiếp trên một slide không?**  
+Có, hãy cấu hình nhiều hiệu ứng một cách tiết kiệm để có độ rõ nét hơn.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều nền tảng; hãy kiểm tra hướng dẫn về khả năng tương thích trên trang web của họ.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi lưu bài thuyết trình?**  
+Sử dụng khối try-catch để quản lý các lỗi liên quan đến tệp trong thời gian chạy.
+
+**Một số tính năng nâng cao trong Aspose.Slides là gì?**  
+Khám phá tích hợp biểu đồ, thành phần đa phương tiện và hình ảnh động tùy chỉnh.
+
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng giúp đỡ hoặc kiểm tra tài liệu của họ tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 
 ## Tài nguyên
 - **Tài liệu:** Truy cập hướng dẫn và tham chiếu API tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).

@@ -162,16 +162,21 @@ Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Slides, ch�
 Chúng tôi khuyến khích bạn thử nghiệm những khả năng này và tích hợp chúng vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập màu đường viền khác nhau cho mỗi ô?**
-   - Sửa đổi `setCellBorder` phương pháp áp dụng màu sắc duy nhất cho mỗi ô.
-2. **Tôi có thể hợp nhất các ô không liền kề không?**
-   - Hiện tại, Aspose.Slides chỉ hỗ trợ việc hợp nhất các ô liền kề.
-3. **Có thể thêm nhiều bảng vào một slide không?**
-   - Có, chỉ cần lặp lại quá trình thêm bảng bằng cách sử dụng `addTable`.
-4. **Nếu bài thuyết trình của tôi có nhiều slide thì sao?**
-   - Truy cập bất kỳ slide nào theo chỉ mục của nó bằng cách sử dụng `get_Item(index)`.
-5. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**
-   - Triển khai các khối try-catch xung quanh logic lưu của bạn để quản lý các lỗi tiềm ẩn một cách hợp lý.
+
+**Làm thế nào để thiết lập màu đường viền khác nhau cho mỗi ô?**  
+Sửa đổi `setCellBorder` phương pháp áp dụng màu sắc duy nhất cho mỗi ô.
+
+**Tôi có thể hợp nhất các ô không liền kề không?**  
+Hiện tại, Aspose.Slides chỉ hỗ trợ việc hợp nhất các ô liền kề.
+
+**Có thể thêm nhiều bảng vào một slide không?**  
+Có, chỉ cần lặp lại quá trình thêm bảng bằng cách sử dụng `addTable`.
+
+**Nếu bài thuyết trình của tôi có nhiều slide thì sao?**  
+Truy cập bất kỳ slide nào theo chỉ mục của nó bằng cách sử dụng `get_Item(index)`.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
+Triển khai các khối try-catch xung quanh logic lưu của bạn để quản lý các lỗi tiềm ẩn một cách hợp lý.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

@@ -146,20 +146,20 @@ Ready to try it yourself? Start implementing these steps and explore the possibi
 
 ## FAQ Section
 
-1. **How do I handle large presentations efficiently?**
-   - Use batch processing and ensure you dispose of resources promptly.
+**How do I handle large presentations efficiently?**  
+Use batch processing and ensure you dispose of resources promptly.
 
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, but it will be in trial mode with limitations.
+**Can I use Aspose.Slides without a license?**  
+Yes, but it will be in trial mode with limitations.
 
-3. **What are some common errors when loading PPTX files?**
-   - Ensure file paths are correct and the presentation format is supported by Aspose.Slides.
+**What are some common errors when loading PPTX files?**  
+Ensure file paths are correct and the presentation format is supported by Aspose.Slides.
 
-4. **How do I update to a newer version of Aspose.Slides?**
-   - Change your dependency configuration in Maven or Gradle to the desired version number.
+**How do I update to a newer version of Aspose.Slides?**  
+Change your dependency configuration in Maven or Gradle to the desired version number.
 
-5. **What if my application crashes due to memory issues?**
-   - Implement proper resource management practices, such as disposing of objects and optimizing Java heap settings.
+**What if my application crashes due to memory issues?**  
+Implement proper resource management practices, such as disposing of objects and optimizing Java heap settings.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for Java](https://reference.aspose.com/slides/java/)

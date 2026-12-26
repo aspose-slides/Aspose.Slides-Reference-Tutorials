@@ -149,16 +149,21 @@ Den här guiden har gått igenom hur du initierar ett presentationsobjekt, konfi
 Redo att testa det? Kasta dig in och börja förvandla dina presentationer idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**
-   - Använd strömmande eller chunkbearbetning för att hantera minnesanvändningen effektivt.
-2. **Kan jag anpassa animationer ytterligare för specifika former?**
-   - Ja, utforska `Shape` klassmetoder för att finjustera animationsinställningar.
-3. **Finns det ett sätt att förhandsgranska HTML5-utdata innan man sparar?**
-   - Även om Aspose.Slides inte tillhandahåller direkta förhandsvisningar kan du rendera delar av din presentation för att testa utdata.
-4. **Vilka är systemkraven för att köra Aspose.Slides Java-applikationer?**
-   - Se till att JDK16 eller senare är installerat och korrekt konfigurerat med din byggmiljö.
-5. **Kan jag integrera den här lösningen i en CI/CD-pipeline?**
-   - Använd absolut Maven- eller Gradle-skript för att automatisera konverteringsuppgifter i ditt utvecklingsarbetsflöde.
+
+**Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**  
+Använd strömmande eller chunkbearbetning för att hantera minnesanvändningen effektivt.
+
+**Kan jag anpassa animationer ytterligare för specifika former?**  
+Ja, utforska `Shape` klassmetoder för att finjustera animationsinställningar.
+
+**Finns det ett sätt att förhandsgranska HTML5-utdata innan man sparar?**  
+Även om Aspose.Slides inte tillhandahåller direkta förhandsvisningar kan du rendera delar av din presentation för att testa utdata.
+
+**Vilka är systemkraven för att köra Aspose.Slides Java-applikationer?**  
+Se till att JDK16 eller senare är installerat och korrekt konfigurerat med din byggmiljö.
+
+**Kan jag integrera den här lösningen i en CI/CD-pipeline?**  
+Använd absolut Maven- eller Gradle-skript för att automatisera konverteringsuppgifter i ditt utvecklingsarbetsflöde.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

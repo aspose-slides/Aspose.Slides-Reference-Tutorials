@@ -112,16 +112,20 @@ Você aprendeu a utilizar o Aspose.Slides para Python para adicionar e marcar fo
 
 ## Seção de perguntas frequentes
 
-1. **O que a marcação de uma forma como decorativa faz?**
-   - Ele garante que a posição e o tamanho da forma permaneçam inalterados durante os ajustes de layout.
-2. **Como posso testar esse recurso sem limitações?**
-   - Obtenha uma licença temporária da Aspose para desbloquear a funcionalidade completa para fins de teste.
-3. **Posso usar o Aspose.Slides com outras bibliotecas Python?**
-   - Sim, ele se integra bem com várias ferramentas de processamento e visualização de dados.
-4. **E se o formato não estiver marcado corretamente como decorativo?**
-   - Certifique-se de ter definido `is_decorative = True` imediatamente após criar a forma.
-5. **Há alguma limitação para marcar formas como decorativas?**
-   - As propriedades decorativas se aplicam principalmente durante alterações de layout e podem não afetar os ajustes manuais pós-criação.
+**O que a marcação de uma forma como decorativa faz?**  
+Ele garante que a posição e o tamanho da forma permaneçam inalterados durante os ajustes de layout.
+
+**Como posso testar esse recurso sem limitações?**  
+Obtenha uma licença temporária da Aspose para desbloquear a funcionalidade completa para fins de teste.
+
+**Posso usar o Aspose.Slides com outras bibliotecas Python?**  
+Sim, ele se integra bem com várias ferramentas de processamento e visualização de dados.
+
+**E se o formato não estiver marcado corretamente como decorativo?**  
+Certifique-se de ter definido `is_decorative = True` imediatamente após criar a forma.
+
+**Há alguma limitação para marcar formas como decorativas?**  
+As propriedades decorativas se aplicam principalmente durante alterações de layout e podem não afetar os ajustes manuais pós-criação.
 
 ## Recursos
 

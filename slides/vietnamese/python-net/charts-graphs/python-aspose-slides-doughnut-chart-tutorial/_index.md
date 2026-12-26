@@ -157,16 +157,21 @@ Biểu đồ hình tròn rất linh hoạt và có thể được sử dụng tr
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu đồ hình tròn động bằng Aspose.Slides for Python. Các hình ảnh trực quan này có thể cải thiện bài thuyết trình của bạn bằng cách làm cho dữ liệu dễ hiểu và hấp dẫn hơn. Tiếp tục khám phá các tính năng của thư viện để tùy chỉnh và tối ưu hóa biểu đồ của bạn hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí để đánh giá.
-2. **Làm thế nào để thay đổi màu biểu đồ trong Aspose.Slides?**
-   - Sử dụng `fill_format` thuộc tính để thiết lập màu mong muốn cho các thành phần biểu đồ của bạn.
-3. **Có thể xuất biểu đồ dưới dạng hình ảnh không?**
-   - Có, bạn có thể kết xuất các slide chứa biểu đồ thành định dạng hình ảnh bằng cách sử dụng chức năng kết xuất của thư viện.
-4. **Một số vấn đề thường gặp khi thêm biểu đồ là gì?**
-   - Đảm bảo rằng tất cả các điểm dữ liệu và danh mục được thêm đúng cách trước khi lưu hoặc hiển thị biểu đồ.
-5. **Tôi có thể tích hợp Aspose.Slides với các thư viện Python khác không?**
-   - Chắc chắn rồi! Bạn có thể sử dụng nó cùng với các thư viện như Pandas để tăng cường khả năng xử lý dữ liệu.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu với giấy phép dùng thử miễn phí để đánh giá.
+
+**Làm thế nào để thay đổi màu biểu đồ trong Aspose.Slides?**  
+Sử dụng `fill_format` thuộc tính để thiết lập màu mong muốn cho các thành phần biểu đồ của bạn.
+
+**Có thể xuất biểu đồ dưới dạng hình ảnh không?**  
+Có, bạn có thể kết xuất các slide chứa biểu đồ thành định dạng hình ảnh bằng cách sử dụng chức năng kết xuất của thư viện.
+
+**Một số vấn đề thường gặp khi thêm biểu đồ là gì?**  
+Đảm bảo rằng tất cả các điểm dữ liệu và danh mục được thêm đúng cách trước khi lưu hoặc hiển thị biểu đồ.
+
+**Tôi có thể tích hợp Aspose.Slides với các thư viện Python khác không?**  
+Chắc chắn rồi! Bạn có thể sử dụng nó cùng với các thư viện như Pandas để tăng cường khả năng xử lý dữ liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

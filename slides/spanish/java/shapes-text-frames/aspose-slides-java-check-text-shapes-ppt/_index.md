@@ -131,16 +131,21 @@ Siguiendo este tutorial, aprendiste a automatizar la verificación de formas de 
 ¿Listo para poner en práctica estas habilidades? ¡Intenta implementar esta solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides en mi máquina?**
-   Puede agregarlo a través de Maven o Gradle, o descargar la biblioteca directamente desde su página de lanzamiento.
-2. **¿Qué es un cuadro de texto en términos de PowerPoint?**
-   Un cuadro de texto es una autoforma que contiene contenido textual dentro de una diapositiva.
-3. **¿Puedo usar esto con otras presentaciones que no sean archivos PPTX?**
-   Sí, Aspose.Slides admite múltiples formatos de presentación, incluidos PPT y ODP.
-4. **¿Cómo manejo las excepciones al cargar presentaciones?**
-   Utilice bloques try-catch para gestionar de manera efectiva errores de archivos no encontrados o relacionados con el formato.
-5. **¿Cuáles son algunos casos de uso para esta funcionalidad?**
-   La automatización de la generación de informes, la extracción de datos de diapositivas, la validación de presentaciones y la integración de CRM son solo algunos ejemplos.
+
+**¿Cómo instalo Aspose.Slides en mi máquina?**  
+Puede agregarlo a través de Maven o Gradle, o descargar la biblioteca directamente desde su página de lanzamiento.
+
+**¿Qué es un cuadro de texto en términos de PowerPoint?**  
+Un cuadro de texto es una autoforma que contiene contenido textual dentro de una diapositiva.
+
+**¿Puedo usar esto con otras presentaciones que no sean archivos PPTX?**  
+Sí, Aspose.Slides admite múltiples formatos de presentación, incluidos PPT y ODP.
+
+**¿Cómo manejo las excepciones al cargar presentaciones?**  
+Utilice bloques try-catch para gestionar de manera efectiva errores de archivos no encontrados o relacionados con el formato.
+
+**¿Cuáles son algunos casos de uso para esta funcionalidad?**  
+La automatización de la generación de informes, la extracción de datos de diapositivas, la validación de presentaciones y la integración de CRM son solo algunos ejemplos.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

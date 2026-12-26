@@ -108,16 +108,22 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki başlıklar�
 - Özel ihtiyaçlarınıza uygun farklı yapılandırmaları deneyin.
 Bu teknikleri bir sonraki projenizde uygulamaktan çekinmeyin!
 ## SSS Bölümü
-1. **Slayt başına alt bilgi metnini nasıl özelleştirebilirim?**
-   - Şuraya erişebilirsiniz: `HeaderFooterManager` Her slayt için ayrı ayrı metin girin ve buna göre özel metin ayarlayın.
-2. **Başlıklar dinamik olarak eklenebilir mi?**
-   - Evet, Aspose.Slides'ı kullanarak başlık içeriğini mantığınıza göre programlı olarak düzenleyebilirsiniz.
-3. **Geçici lisans nedir?**
-   - Geçici lisans, değerlendirme sınırlamaları olmaksızın test amaçlı Aspose.Slides özelliklerine tam erişim sağlar.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose'un bellek yönetim tekniklerini kullanın ve nesneleri doğru şekilde düzenleyerek kaynak kullanımını optimize edin.
-5. **Slayt numaralarını yalnızca belirli slaytlara uygulamak mümkün müdür?**
-   - Evet, slayt numaralarının görünürlüğünü slayt başına seçici olarak ayarlayın `HeaderFooterManager`.
+
+**Slayt başına alt bilgi metnini nasıl özelleştirebilirim?**  
+Şuraya erişebilirsiniz: `HeaderFooterManager` Her slayt için ayrı ayrı metin girin ve buna göre özel metin ayarlayın.
+
+**Başlıklar dinamik olarak eklenebilir mi?**  
+Evet, Aspose.Slides'ı kullanarak başlık içeriğini mantığınıza göre programlı olarak düzenleyebilirsiniz.
+
+**Geçici lisans nedir?**  
+Geçici lisans, değerlendirme sınırlamaları olmaksızın test amaçlı Aspose.Slides özelliklerine tam erişim sağlar.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Aspose'un bellek yönetim tekniklerini kullanın ve nesneleri doğru şekilde düzenleyerek kaynak kullanımını optimize edin.
+
+**Slayt numaralarını yalnızca belirli slaytlara uygulamak mümkün müdür?**  
+Evet, slayt numaralarının görünürlüğünü slayt başına seçici olarak ayarlayın `HeaderFooterManager`.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

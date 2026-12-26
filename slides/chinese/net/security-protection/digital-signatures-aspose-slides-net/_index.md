@@ -127,20 +127,21 @@ pres.Save(Path.Combine(outPath, "SomePresentationSigned.pptx"), SaveFormat.Pptx)
 准备好保护您的文档了吗？立即实施数字签名，维护演示文稿的完整性！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？**
-   *Aspose.Slides for .NET* 是一个强大的库，允许开发人员以编程方式创建、修改和管理 PowerPoint 演示文稿。
 
-2. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   是的，您可以先免费试用，但某些功能可能会受到限制或带有水印。
+**什么是 Aspose.Slides for .NET？**  
+*Aspose.Slides for .NET* 是一个强大的库，允许开发人员以编程方式创建、修改和管理 PowerPoint 演示文稿。
 
-3. **如何解决 Aspose.Slides 中的数字签名问题？**
-   检查您的 PFX 文件路径和密码准确性，并确保授予读取和写入文件所需的必要权限。
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，但某些功能可能会受到限制或带有水印。
 
-4. **对演示文稿进行数字签名的一些常见用例有哪些？**
-   用例包括保护商业文件、法律协议、教育材料等。
+**如何解决 Aspose.Slides 中的数字签名问题？**  
+检查您的 PFX 文件路径和密码准确性，并确保授予读取和写入文件所需的必要权限。
 
-5. **我可以将 Aspose.Slides 与其他系统集成吗？**
-   是的，Aspose.Slides 可以集成到各种文档管理工作流程中，以自动执行签名或转换文件等任务。
+**对演示文稿进行数字签名的一些常见用例有哪些？**  
+用例包括保护商业文件、法律协议、教育材料等。
+
+**我可以将 Aspose.Slides 与其他系统集成吗？**  
+是的，Aspose.Slides 可以集成到各种文档管理工作流程中，以自动执行签名或转换文件等任务。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

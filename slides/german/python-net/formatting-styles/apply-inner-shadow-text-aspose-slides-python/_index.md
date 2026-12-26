@@ -120,16 +120,21 @@ Das Anwenden eines inneren Schatteneffekts mit Aspose.Slides für Python kann di
 Um die Möglichkeiten von Aspose.Slides noch weiter zu erkunden, können Sie mit anderen in der Bibliothek verfügbaren Effekten und Funktionen experimentieren.
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Effekte auf einen einzelnen Textrahmen anwenden?**
-   - Ja, Aspose.Slides unterstützt die gleichzeitige Anwendung verschiedener Effekte, um die visuelle Darstellung Ihrer Präsentation zu verbessern.
-2. **Wie passe ich Schattenfarbkomponenten einzeln an?**
-   - Ändern Sie die `shadow_color` Attribute (z. B. `.r`, `.g`, `.b`) direkt für eine präzise Farbsteuerung.
-3. **Ist es möglich, diese Effekte stapelweise auf mehrere Folien anzuwenden?**
-   - Ja, iterieren Sie über Foliensammlungen und wenden Sie Effekte nach Bedarf programmgesteuert an.
-4. **Was passiert, wenn meine Installation von Aspose.Slides fehlschlägt?**
-   - Überprüfen Sie Ihre Python-Umgebungseinstellungen und stellen Sie die Kompatibilität mit der von Ihnen installierten Bibliotheksversion sicher.
-5. **Wie kann ich zu Aspose.Slides beitragen oder Verbesserungen vorschlagen?**
-   - Besuchen [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Feedback oder Vorschläge mitzuteilen.
+
+**Kann ich mehrere Effekte auf einen einzelnen Textrahmen anwenden?**  
+Ja, Aspose.Slides unterstützt die gleichzeitige Anwendung verschiedener Effekte, um die visuelle Darstellung Ihrer Präsentation zu verbessern.
+
+**Wie passe ich Schattenfarbkomponenten einzeln an?**  
+Ändern Sie die `shadow_color` Attribute (z. B. `.r`, `.g`, `.b`) direkt für eine präzise Farbsteuerung.
+
+**Ist es möglich, diese Effekte stapelweise auf mehrere Folien anzuwenden?**  
+Ja, iterieren Sie über Foliensammlungen und wenden Sie Effekte nach Bedarf programmgesteuert an.
+
+**Was passiert, wenn meine Installation von Aspose.Slides fehlschlägt?**  
+Überprüfen Sie Ihre Python-Umgebungseinstellungen und stellen Sie die Kompatibilität mit der von Ihnen installierten Bibliotheksversion sicher.
+
+**Wie kann ich zu Aspose.Slides beitragen oder Verbesserungen vorschlagen?**  
+Besuchen [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Feedback oder Vorschläge mitzuteilen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

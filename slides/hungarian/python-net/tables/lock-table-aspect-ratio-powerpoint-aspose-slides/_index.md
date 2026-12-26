@@ -137,16 +137,21 @@ Ebben az oktatóanyagban megtanultad, hogyan zárolhatod a táblázatok képará
 ## GYIK szekció
 
 ### Gyakori kérdések a táblázat képarányainak rögzítésével kapcsolatban
-1. **Zárolhatom egyszerre több táblázat képarányát?**
-   - Igen, végigmegyek az összes alakzaton a dián, és alkalmazom `aspect_ratio_locked` minden egyes asztalhoz.
-2. **Honnan tudom, hogy a jogosítványomat helyesen igényeltem?**
-   - Ellenőrizze úgy, hogy korlátozás nélküli licencet igénylő funkciókat használ.
-3. **Mi történik, ha egy alakzat nem támogatja a képarány zárolását?**
-   - Ez nem befolyásolja a nem támogatott alakzatokat; győződjön meg róla, hogy táblázatos vagy csoportos alakzatról van szó.
-4. **Hogyan kezeljem a kivételeket prezentációk mentésekor?**
-   - Használj try-except blokkokat az IO-val kapcsolatos hibák szabályos észleléséhez és kezeléséhez.
-5. **Alkalmazhatók képarány-zárak a prezentáció létrehozásakor?**
-   - Igen, alkalmazza őket, amint a táblázatok létrejönnek vagy módosulnak a munkafolyamatban.
+
+**Zárolhatom egyszerre több táblázat képarányát?**  
+Igen, végigmegyek az összes alakzaton a dián, és alkalmazom `aspect_ratio_locked` minden egyes asztalhoz.
+
+**Honnan tudom, hogy a jogosítványomat helyesen igényeltem?**  
+Ellenőrizze úgy, hogy korlátozás nélküli licencet igénylő funkciókat használ.
+
+**Mi történik, ha egy alakzat nem támogatja a képarány zárolását?**  
+Ez nem befolyásolja a nem támogatott alakzatokat; győződjön meg róla, hogy táblázatos vagy csoportos alakzatról van szó.
+
+**Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+Használj try-except blokkokat az IO-val kapcsolatos hibák szabályos észleléséhez és kezeléséhez.
+
+**Alkalmazhatók képarány-zárak a prezentáció létrehozásakor?**  
+Igen, alkalmazza őket, amint a táblázatok létrejönnek vagy módosulnak a munkafolyamatban.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

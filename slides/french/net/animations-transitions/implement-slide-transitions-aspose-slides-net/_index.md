@@ -126,16 +126,21 @@ Vous maîtrisez désormais les transitions de diapositives avec Aspose.Slides po
 - Intégrez Aspose.Slides dans des projets ou des systèmes plus vastes.
 
 ## Section FAQ
-1. **Puis-je appliquer plusieurs types de transition sur une seule diapositive ?**
-   - Oui, configurez plusieurs effets avec parcimonie pour plus de clarté.
-2. **Aspose.Slides est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge de nombreux frameworks ; vérifiez les directives de compatibilité sur leur site Web.
-3. **Comment gérer les exceptions lors de l’enregistrement des présentations ?**
-   - Utilisez les blocs try-catch pour gérer les erreurs liées aux fichiers pendant l’exécution.
-4. **Quelles sont les fonctionnalités avancées d’Aspose.Slides ?**
-   - Découvrez l’intégration de graphiques, les éléments multimédias et les animations personnalisées.
-5. **Où puis-je trouver des ressources ou du soutien supplémentaires ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide de la communauté ou consultez leur documentation sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
+
+**Puis-je appliquer plusieurs types de transition sur une seule diapositive ?**  
+Oui, configurez plusieurs effets avec parcimonie pour plus de clarté.
+
+**Aspose.Slides est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge de nombreux frameworks ; vérifiez les directives de compatibilité sur leur site Web.
+
+**Comment gérer les exceptions lors de l’enregistrement des présentations ?**  
+Utilisez les blocs try-catch pour gérer les erreurs liées aux fichiers pendant l’exécution.
+
+**Quelles sont les fonctionnalités avancées d’Aspose.Slides ?**  
+Découvrez l’intégration de graphiques, les éléments multimédias et les animations personnalisées.
+
+**Où puis-je trouver des ressources ou du soutien supplémentaires ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide de la communauté ou consultez leur documentation sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
 
 ## Ressources
 - **Documentation:** Accédez aux guides et aux références API sur [Documentation Aspose](https://reference.aspose.com/slides/net/).

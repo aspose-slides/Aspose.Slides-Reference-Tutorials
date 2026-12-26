@@ -123,20 +123,21 @@ Vous maîtrisez désormais l'accès et la manipulation des valeurs d'arrière-pl
 **Appel à l'action :** Essayez d’implémenter la solution dans votre prochain projet et voyez comment elle transforme votre processus de présentation !
 
 ## Section FAQ (H2)
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il s'agit d'une bibliothèque puissante conçue pour créer, modifier et gérer des présentations PowerPoint par programmation.
 
-2. **Puis-je accéder aux propriétés d’arrière-plan de toutes les diapositives d’une présentation ?**
-   - Oui, vous pouvez parcourir chaque diapositive à l’aide d’une boucle et appliquer la même méthode pour accéder à leurs arrière-plans.
+**À quoi sert Aspose.Slides pour Python ?**  
+Il s'agit d'une bibliothèque puissante conçue pour créer, modifier et gérer des présentations PowerPoint par programmation.
 
-3. **Comment gérer les exceptions lors de l’accès aux arrière-plans des diapositives ?**
-   - Utilisez des blocs try-except autour de votre code pour gérer avec élégance les erreurs potentielles telles que les fichiers manquants ou les chemins incorrects.
+**Puis-je accéder aux propriétés d’arrière-plan de toutes les diapositives d’une présentation ?**  
+Oui, vous pouvez parcourir chaque diapositive à l’aide d’une boucle et appliquer la même méthode pour accéder à leurs arrière-plans.
 
-4. **Est-il possible de modifier les couleurs d'arrière-plan par programmation ?**
-   - Absolument ! Vous pouvez définir de nouvelles propriétés de remplissage grâce aux fonctions API complètes d'Aspose.Slides.
+**Comment gérer les exceptions lors de l’accès aux arrière-plans des diapositives ?**  
+Utilisez des blocs try-except autour de votre code pour gérer avec élégance les erreurs potentielles telles que les fichiers manquants ou les chemins incorrects.
 
-5. **Quels sont les pièges courants lorsque l’on travaille avec Aspose.Slides pour Python ?**
-   - Assurez-vous d'avoir les chemins et les versions de fichiers corrects, car les incompatibilités ici entraînent souvent des erreurs d'exécution.
+**Est-il possible de modifier les couleurs d'arrière-plan par programmation ?**  
+Absolument ! Vous pouvez définir de nouvelles propriétés de remplissage grâce aux fonctions API complètes d'Aspose.Slides.
+
+**Quels sont les pièges courants lorsque l’on travaille avec Aspose.Slides pour Python ?**  
+Assurez-vous d'avoir les chemins et les versions de fichiers corrects, car les incompatibilités ici entraînent souvent des erreurs d'exécution.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

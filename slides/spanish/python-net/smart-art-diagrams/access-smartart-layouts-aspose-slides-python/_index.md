@@ -116,17 +116,20 @@ En este tutorial, aprendiste a acceder a diseños SmartArt específicos en prese
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es SmartArt en PowerPoint?**
-   - SmartArt se refiere a una colección de gráficos que pueden representar información visualmente en presentaciones.
-   
-2. **¿Cómo puedo empezar a utilizar Aspose.Slides para Python?**
-   - Instalar mediante pip y obtener una licencia del sitio web de Aspose.
-3. **¿Puedo utilizar este método en cualquier archivo de PowerPoint?**
-   - Sí, siempre que contenga elementos SmartArt a los que se pueda acceder mediante programación.
-4. **¿Qué pasa si no se reconoce mi diseño?**
-   - Verifique nuevamente el contenido de su presentación y asegúrese de que coincida con los diseños predefinidos en Aspose.Slides.
-5. **¿Existe un límite en la cantidad de diapositivas que puedo procesar?**
-   - No hay un límite explícito, pero el rendimiento puede variar según la cantidad de diapositivas debido a limitaciones de recursos.
+**¿Qué es SmartArt en PowerPoint?**  
+SmartArt se refiere a una colección de gráficos que pueden representar información visualmente en presentaciones.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides para Python?**  
+Instalar mediante pip y obtener una licencia del sitio web de Aspose.
+
+**¿Puedo utilizar este método en cualquier archivo de PowerPoint?**  
+Sí, siempre que contenga elementos SmartArt a los que se pueda acceder mediante programación.
+
+**¿Qué pasa si no se reconoce mi diseño?**  
+Verifique nuevamente el contenido de su presentación y asegúrese de que coincida con los diseños predefinidos en Aspose.Slides.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo procesar?**  
+No hay un límite explícito, pero el rendimiento puede variar según la cantidad de diapositivas debido a limitaciones de recursos.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

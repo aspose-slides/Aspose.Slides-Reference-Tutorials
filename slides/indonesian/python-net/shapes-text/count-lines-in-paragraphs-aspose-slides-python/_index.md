@@ -144,16 +144,20 @@ Jelajahi lebih jauh dengan mempelajari dokumentasi Aspose.Slides yang luas atau 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa pembelian?**
-   - Ya, tersedia uji coba gratis.
-3. **Apa tujuan mengubah lebar bentuk dalam jumlah garis?**
-   - Mengubah dimensi bentuk dapat mengubah pembungkusan teks dan memengaruhi jumlah baris.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Kelola memori dengan membuang objek yang tidak digunakan dan selalu perbarui perpustakaan Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa pembelian?**  
+Ya, tersedia uji coba gratis.
+
+**Apa tujuan mengubah lebar bentuk dalam jumlah garis?**  
+Mengubah dimensi bentuk dapat mengubah pembungkusan teks dan memengaruhi jumlah baris.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Kelola memori dengan membuang objek yang tidak digunakan dan selalu perbarui perpustakaan Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

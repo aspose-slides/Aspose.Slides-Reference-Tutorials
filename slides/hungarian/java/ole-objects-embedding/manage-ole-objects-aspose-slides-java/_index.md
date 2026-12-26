@@ -133,16 +133,22 @@ Megtanultad, hogyan tölthetsz be prezentációkat a beágyazott binárisok keze
 - Integrálja az Aspose.Slides-t egy nagyobb alkalmazásba vagy munkafolyamatba
 **Cselekvésre való felhívás:** Próbáld meg ezeket a megoldásokat megvalósítani a következő projektedben!
 ## GYIK szekció
-1. **Mi a beágyazott bináris fájlok törlésének elsődleges célja?**
-   - A fájlméret csökkentése és a biztonság fokozása a felesleges adatok eltávolításával.
-2. **Számolhatom az OLE kereteket diák nélküli prezentációkban?**
-   - A metódus nullát ad vissza, miközben csak a meglévő diákon halad végig.
-3. **Hogyan kezeljem a kivételeket a prezentáció betöltése során?**
-   - A try-catch blokkok segítségével kezelheti a potenciális IO- vagy formátummal kapcsolatos kivételeket.
-4. **Milyen korlátai vannak az Aspose.Slides-nek Java-ban?**
-   - Bár hatékonyak, egyes haladó szerkesztési funkciók magasabb verziókat vagy licenceket igényelhetnek.
-5. **Hol találok további forrásokat az Aspose.Slides használatáról?**
-   - Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és API-referenciákért.
+
+**Mi a beágyazott bináris fájlok törlésének elsődleges célja?**  
+A fájlméret csökkentése és a biztonság fokozása a felesleges adatok eltávolításával.
+
+**Számolhatom az OLE kereteket diák nélküli prezentációkban?**  
+A metódus nullát ad vissza, miközben csak a meglévő diákon halad végig.
+
+**Hogyan kezeljem a kivételeket a prezentáció betöltése során?**  
+A try-catch blokkok segítségével kezelheti a potenciális IO- vagy formátummal kapcsolatos kivételeket.
+
+**Milyen korlátai vannak az Aspose.Slides-nek Java-ban?**  
+Bár hatékonyak, egyes haladó szerkesztési funkciók magasabb verziókat vagy licenceket igényelhetnek.
+
+**Hol találok további forrásokat az Aspose.Slides használatáról?**  
+Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és API-referenciákért.
+
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/slides/java/
 - **Letöltés**https://releases.aspose.com/slides/java/

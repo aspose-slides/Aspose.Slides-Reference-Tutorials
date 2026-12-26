@@ -185,20 +185,20 @@ In questo tutorial, hai imparato a sfruttare Aspose.Slides .NET per caricare, ac
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides .NET?**
-   - Si tratta di una libreria per l'elaborazione di file PowerPoint a livello di programmazione all'interno di applicazioni .NET.
+**Che cos'è Aspose.Slides .NET?**  
+Si tratta di una libreria per l'elaborazione di file PowerPoint a livello di programmazione all'interno di applicazioni .NET.
 
-2. **Come posso ottenere una licenza per Aspose.Slides?**
-   - È possibile richiedere una licenza temporanea o acquistarne una permanente dal [Sito web di Aspose](https://purchase.aspose.com/buy).
+**Come posso ottenere una licenza per Aspose.Slides?**  
+È possibile richiedere una licenza temporanea o acquistarne una permanente dal [Sito web di Aspose](https://purchase.aspose.com/buy).
 
-3. **Posso usare Aspose.Slides con altri linguaggi di programmazione?**
-   - Sì, Aspose offre librerie per varie piattaforme come Java, C++ e altre.
+**Posso usare Aspose.Slides con altri linguaggi di programmazione?**  
+Sì, Aspose offre librerie per varie piattaforme come Java, C++ e altre.
 
-4. **Esiste un limite al numero di diapositive o forme che posso elaborare?**
-   - Aspose.Slides è progettato per gestire in modo efficiente presentazioni di grandi dimensioni, ma le prestazioni possono variare in base alle risorse del sistema.
+**Esiste un limite al numero di diapositive o forme che posso elaborare?**  
+Aspose.Slides è progettato per gestire in modo efficiente presentazioni di grandi dimensioni, ma le prestazioni possono variare in base alle risorse del sistema.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Slides?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide complete ed esempi di codice.
+**Dove posso trovare altri esempi di utilizzo di Aspose.Slides?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide complete ed esempi di codice.
 
 ## Risorse
 - **Documentazione:** Esplora i riferimenti API dettagliati su [Documentazione di Aspose](https://reference.aspose.com/slides/net/)

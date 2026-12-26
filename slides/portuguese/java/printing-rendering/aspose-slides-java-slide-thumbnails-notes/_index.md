@@ -135,16 +135,22 @@ Para otimizar o desempenho ao usar o Aspose.Slides:
 ## Conclusão
 Agora, você já deve ter uma sólida compreensão de como usar o Aspose.Slides para Java para criar miniaturas de slides com notas e alterar fontes padrão. Esses recursos podem aprimorar significativamente o processo de gerenciamento de apresentações em diversos aplicativos. Para explorar mais a fundo, considere experimentar outras opções de renderização disponíveis no Aspose.Slides.
 ## Seção de perguntas frequentes
-1. **Posso alterar o tamanho da fonte ao definir uma fonte regular padrão?**
-   - Sim, você pode personalizar tamanhos e estilos de fonte acessando elementos de texto específicos dentro dos slides.
-2. **É possível renderizar miniaturas para todos os slides de uma apresentação?**
-   - Com certeza! Passeie por cada slide usando `pres.getSlides().size()` e aplicar a lógica de renderização adequadamente.
-3. **Como lidar com exceções ao salvar imagens?**
-   - Use blocos try-catch em torno do seu código de salvamento de imagem para gerenciar possíveis IOExceptions com elegância.
-4. **O Aspose.Slides pode ser usado com outras linguagens de programação?**
-   - Sim, ele suporta várias linguagens, incluindo .NET, C++ e mais.
-5. **Quais são as opções de licenciamento para usar o Aspose.Slides além do período de teste?**
-   - Você pode comprar uma licença ou optar por modelos baseados em assinatura para desbloquear todos os recursos.
+
+**Posso alterar o tamanho da fonte ao definir uma fonte regular padrão?**  
+Sim, você pode personalizar tamanhos e estilos de fonte acessando elementos de texto específicos dentro dos slides.
+
+**É possível renderizar miniaturas para todos os slides de uma apresentação?**  
+Com certeza! Passeie por cada slide usando `pres.getSlides().size()` e aplicar a lógica de renderização adequadamente.
+
+**Como lidar com exceções ao salvar imagens?**  
+Use blocos try-catch em torno do seu código de salvamento de imagem para gerenciar possíveis IOExceptions com elegância.
+
+**O Aspose.Slides pode ser usado com outras linguagens de programação?**  
+Sim, ele suporta várias linguagens, incluindo .NET, C++ e mais.
+
+**Quais são as opções de licenciamento para usar o Aspose.Slides além do período de teste?**  
+Você pode comprar uma licença ou optar por modelos baseados em assinatura para desbloquear todos os recursos.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Baixe a última versão](https://releases.aspose.com/slides/java/)

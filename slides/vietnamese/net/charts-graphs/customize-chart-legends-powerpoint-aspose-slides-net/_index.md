@@ -153,16 +153,21 @@ presentation.Save(dataDir + "Shapes_out.pptx", SaveFormat.Pptx);
 Tùy chỉnh chú giải biểu đồ bằng Aspose.Slides cho .NET có thể cải thiện đáng kể sức hấp dẫn trực quan và giá trị thông tin của bài thuyết trình. Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập hiệu quả các tùy chọn chú giải tùy chỉnh và tích hợp hình dạng vào bài thuyết trình PowerPoint. Tiếp tục khám phá các khả năng của Aspose.Slides để cải thiện hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
-   Sử dụng NuGet hoặc Package Manager Console như mô tả trong phần thiết lập.
-2. **Tôi có thể tùy chỉnh các thuộc tính biểu đồ khác bằng Aspose.Slides không?**  
-   Có, bạn có thể sửa đổi nhiều khía cạnh khác nhau như màu sắc, phông chữ và điểm dữ liệu.
-3. **Một số vấn đề thường gặp khi thiết lập chú thích là gì?**  
-   Đảm bảo rằng kích thước chú giải không vượt quá ranh giới biểu đồ để tránh chồng chéo.
-4. **Có cách nào để thêm các hình dạng khác ngoài hình chữ nhật không?**  
-   Chắc chắn rồi! Aspose.Slides hỗ trợ nhiều loại hình dạng như hình elip, đường thẳng, v.v.
-5. **Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả?**  
-   Sử dụng các tính năng quản lý bộ nhớ của Aspose và giữ cho các slide ngắn gọn nhất có thể.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng NuGet hoặc Package Manager Console như mô tả trong phần thiết lập.
+
+**Tôi có thể tùy chỉnh các thuộc tính biểu đồ khác bằng Aspose.Slides không?**  
+Có, bạn có thể sửa đổi nhiều khía cạnh khác nhau như màu sắc, phông chữ và điểm dữ liệu.
+
+**Một số vấn đề thường gặp khi thiết lập chú thích là gì?**  
+Đảm bảo rằng kích thước chú giải không vượt quá ranh giới biểu đồ để tránh chồng chéo.
+
+**Có cách nào để thêm các hình dạng khác ngoài hình chữ nhật không?**  
+Chắc chắn rồi! Aspose.Slides hỗ trợ nhiều loại hình dạng như hình elip, đường thẳng, v.v.
+
+**Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các tính năng quản lý bộ nhớ của Aspose và giữ cho các slide ngắn gọn nhất có thể.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

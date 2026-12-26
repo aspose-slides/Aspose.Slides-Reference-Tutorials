@@ -127,20 +127,20 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Wypróbuj je już dz
 
 ## Sekcja FAQ
 
-1. **Czym jest slajd wzorcowy?**
-   - Slajd wzorcowy stanowi szablon dla wszystkich slajdów prezentacji, definiując wspólne elementy, takie jak czcionki i tła.
+**Czym jest slajd wzorcowy?**  
+Slajd wzorcowy stanowi szablon dla wszystkich slajdów prezentacji, definiując wspólne elementy, takie jak czcionki i tła.
 
-2. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Użyj przetwarzania wsadowego i zapewnij odpowiednią ilość pamięci systemowej, aby skutecznie zarządzać dużymi plikami.
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Użyj przetwarzania wsadowego i zapewnij odpowiednią ilość pamięci systemowej, aby skutecznie zarządzać dużymi plikami.
 
-3. **Czy mogę porównywać inne slajdy niż ten główny?**
-   - Tak, możesz zmodyfikować skrypt, aby porównać zwykłe slajdy, uzyskując dostęp do `presentation1.slides` zamiast `masters`.
+**Czy mogę porównywać inne slajdy niż ten główny?**  
+Tak, możesz zmodyfikować skrypt, aby porównać zwykłe slajdy, uzyskując dostęp do `presentation1.slides` zamiast `masters`.
 
-4. **Co mam zrobić, jeśli mój plik licencyjny nie zostanie rozpoznany?**
-   - Sprawdź, czy ścieżka do pliku licencji w kodzie jest prawidłowa i czy plik znajduje się w bezpiecznym katalogu.
+**Co mam zrobić, jeśli mój plik licencyjny nie zostanie rozpoznany?**  
+Sprawdź, czy ścieżka do pliku licencji w kodzie jest prawidłowa i czy plik znajduje się w bezpiecznym katalogu.
 
-5. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami Pythona?**
-   - Program działa najlepiej z Pythonem 3.6 i nowszymi wersjami, ale kompatybilność może się różnić; zawsze sprawdzaj najnowszą dokumentację, aby uzyskać szczegółowe informacje.
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami Pythona?**  
+Program działa najlepiej z Pythonem 3.6 i nowszymi wersjami, ale kompatybilność może się różnić; zawsze sprawdzaj najnowszą dokumentację, aby uzyskać szczegółowe informacje.
 
 ## Zasoby
 

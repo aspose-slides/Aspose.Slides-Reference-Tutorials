@@ -136,16 +136,21 @@ A képességeid további fejlesztéséhez:
 **Cselekvésre ösztönzés:** Alkalmazd ezeket a technikákat a projektjeidben, hogy első kézből tapasztalhasd meg az előnyöket!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez C# használatával.
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használjon csomagkezelőket, például a .NET CLI-t, a Package Managert vagy a NuGet UI-t a korábban részletezettek szerint.
-3. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, kezdj egy próbalicenccel a funkcióinak kiértékeléséhez.
-4. **Hogyan tudom megfelelően megsemmisíteni a prezentációs objektumokat?**
-   - Használat `using` utasításokat, vagy kifejezetten hívják meg a `Dispose()` módszer a `Presentation` objektum.
-5. **Milyen gyakori hibák fordulhatnak elő prezentációk betöltésekor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az inkompatibilis .pptx verziók.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez C# használatával.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használjon csomagkezelőket, például a .NET CLI-t, a Package Managert vagy a NuGet UI-t a korábban részletezettek szerint.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, kezdj egy próbalicenccel a funkcióinak kiértékeléséhez.
+
+**Hogyan tudom megfelelően megsemmisíteni a prezentációs objektumokat?**  
+Használat `using` utasításokat, vagy kifejezetten hívják meg a `Dispose()` módszer a `Presentation` objektum.
+
+**Milyen gyakori hibák fordulhatnak elő prezentációk betöltésekor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az inkompatibilis .pptx verziók.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

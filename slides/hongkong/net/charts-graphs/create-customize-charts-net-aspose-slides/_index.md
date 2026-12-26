@@ -165,16 +165,21 @@ Aspose.Slides 與其他系統無縫集成，允許在企業環境中實現文件
 - 將 Aspose.Slides 整合到現有的 .NET 應用程式中，以實現自動報告產生。
 
 ## 常見問題部分
-1. **Aspose.Slides 的主要用途是什麼？**
-   - 它用於在 .NET 環境中以程式設計方式建立、修改和管理簡報。
-2. **我可以使用 Aspose.Slides 自訂圖表類型嗎？**
-   - 是的，您可以新增各種圖表類型，包括長條圖、折線圖、圓餅圖等，並提供自訂選項。
-3. **如何處理圖表中的大型資料集？**
-   - 優化您的數據點並考慮總結數據以獲得更好的效能。
-4. **是否支援其他 Microsoft Office 格式？**
-   - 是的，Aspose.Slides 支援不同 Office 格式之間的轉換，例如 PowerPoint 到 PDF。
-5. **如果我遇到問題，我可以在哪裡獲得協助？**
-   - 這 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 是支持和討論的重要資源。
+
+**Aspose.Slides 的主要用途是什麼？**  
+它用於在 .NET 環境中以程式設計方式建立、修改和管理簡報。
+
+**我可以使用 Aspose.Slides 自訂圖表類型嗎？**  
+是的，您可以新增各種圖表類型，包括長條圖、折線圖、圓餅圖等，並提供自訂選項。
+
+**如何處理圖表中的大型資料集？**  
+優化您的數據點並考慮總結數據以獲得更好的效能。
+
+**是否支援其他 Microsoft Office 格式？**  
+是的，Aspose.Slides 支援不同 Office 格式之間的轉換，例如 PowerPoint 到 PDF。
+
+**如果我遇到問題，我可以在哪裡獲得協助？**  
+這 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 是支持和討論的重要資源。
 
 ## 資源
 - **文件:** [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

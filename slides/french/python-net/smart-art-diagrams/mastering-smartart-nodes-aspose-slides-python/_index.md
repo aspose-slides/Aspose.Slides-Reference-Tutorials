@@ -125,20 +125,20 @@ Vous maîtrisez désormais la manipulation de SmartArt dans PowerPoint grâce à
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
 
-2. **Puis-je modifier les nœuds SmartArt sans affecter les autres éléments ?**
-   - Oui, en ciblant spécifiquement les objets SmartArt et leurs nœuds enfants.
+**Puis-je modifier les nœuds SmartArt sans affecter les autres éléments ?**  
+Oui, en ciblant spécifiquement les objets SmartArt et leurs nœuds enfants.
 
-3. **Que faire si je rencontre une erreur lors de l’accès au nœud ?**
-   - Assurez-vous que la forme est un objet SmartArt.
+**Que faire si je rencontre une erreur lors de l’accès au nœud ?**  
+Assurez-vous que la forme est un objet SmartArt.
 
-4. **Est-il possible d'automatiser les mises à jour de présentation en utilisant cette méthode ?**
-   - Absolument ! Automatisez les mises à jour basées sur les données au sein des structures SmartArt pour plus d'efficacité.
+**Est-il possible d'automatiser les mises à jour de présentation en utilisant cette méthode ?**  
+Absolument ! Automatisez les mises à jour basées sur les données au sein des structures SmartArt pour plus d'efficacité.
 
-5. **Où puis-je trouver des ressources ou du soutien supplémentaires ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et le [Forum d'assistance](https://forum.aspose.com/c/slides/11) pour plus d'informations.
+**Où puis-je trouver des ressources ou du soutien supplémentaires ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et le [Forum d'assistance](https://forum.aspose.com/c/slides/11) pour plus d'informations.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides](https://reference.aspose.com/slides/python-net/)

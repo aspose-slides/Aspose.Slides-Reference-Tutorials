@@ -177,16 +177,20 @@ Sonraki adımlar? Bu becerileri projelerinize entegre etmeyi deneyin veya sunuml
 
 ## SSS Bölümü
 
-1. **Python kullanarak PowerPoint'te metni biçimlendirmenin en iyi yolu nedir?**
-   - Paragraf ve madde işareti biçimlendirme üzerinde hassas kontrol için Aspose.Slides'ı kullanın.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Koşmak `pip install aspose.slides` terminalinizde veya komut isteminizde.
-3. **Aspose.Slides ile madde işaretlerini özelleştirebilir miyim?**
-   - Evet, kullanın `bullet.char` özel sembolleri tanımlamak için öznitelik.
-4. **Aspose.Slides kullanırken performans açısından nelere dikkat etmeliyim?**
-   - Kaynak kullanımını optimize edin ve Python bellek yönetimi uygulamalarını takip edin.
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Detaylı rehberler için.
+**Python kullanarak PowerPoint'te metni biçimlendirmenin en iyi yolu nedir?**  
+Paragraf ve madde işareti biçimlendirme üzerinde hassas kontrol için Aspose.Slides'ı kullanın.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Koşmak `pip install aspose.slides` terminalinizde veya komut isteminizde.
+
+**Aspose.Slides ile madde işaretlerini özelleştirebilir miyim?**  
+Evet, kullanın `bullet.char` özel sembolleri tanımlamak için öznitelik.
+
+**Aspose.Slides kullanırken performans açısından nelere dikkat etmeliyim?**  
+Kaynak kullanımını optimize edin ve Python bellek yönetimi uygulamalarını takip edin.
+
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Detaylı rehberler için.
 
 ## Kaynaklar
 

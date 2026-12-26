@@ -148,16 +148,21 @@ Acessar comentários em slides do PowerPoint usando o Aspose.Slides para Java é
 Para continuar explorando o Aspose.Slides, considere experimentar outras funcionalidades, como manipulação de slides ou conversão de apresentações em formatos diferentes.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca poderosa para gerenciar arquivos do PowerPoint programaticamente em Java.
-2. **Posso acessar comentários de vários slides de uma só vez?**
-   - Sim, itere por todos os autores e seus comentários associados na apresentação.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Descarte de `Presentation` objetos prontamente e considere processar os slides em partes, se necessário.
-4. **É possível modificar comentários de slides usando o Aspose.Slides?**
-   - Atualmente, você pode acessar, mas não modificar diretamente os comentários. No entanto, você pode recriar slides com conteúdo atualizado.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias abrangentes e exemplos de código.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa para gerenciar arquivos do PowerPoint programaticamente em Java.
+
+**Posso acessar comentários de vários slides de uma só vez?**  
+Sim, itere por todos os autores e seus comentários associados na apresentação.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Descarte de `Presentation` objetos prontamente e considere processar os slides em partes, se necessário.
+
+**É possível modificar comentários de slides usando o Aspose.Slides?**  
+Atualmente, você pode acessar, mas não modificar diretamente os comentários. No entanto, você pode recriar slides com conteúdo atualizado.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

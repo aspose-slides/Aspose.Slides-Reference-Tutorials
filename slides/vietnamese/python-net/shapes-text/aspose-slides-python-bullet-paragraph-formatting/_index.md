@@ -177,16 +177,20 @@ Các bước tiếp theo? Hãy thử tích hợp các kỹ năng này vào dự 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để định dạng văn bản trong PowerPoint bằng Python là gì?**
-   - Sử dụng Aspose.Slides để kiểm soát chính xác định dạng đoạn văn và dấu đầu dòng.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Chạy `pip install aspose.slides` trong terminal hoặc dấu nhắc lệnh của bạn.
-3. **Tôi có thể tùy chỉnh ký hiệu dấu đầu dòng bằng Aspose.Slides không?**
-   - Vâng, sử dụng `bullet.char` thuộc tính để xác định ký hiệu tùy chỉnh.
-4. **Tôi nên cân nhắc điều gì về hiệu suất khi sử dụng Aspose.Slides?**
-   - Tối ưu hóa việc sử dụng tài nguyên và tuân theo các biện pháp quản lý bộ nhớ của Python.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn chi tiết.
+**Cách tốt nhất để định dạng văn bản trong PowerPoint bằng Python là gì?**  
+Sử dụng Aspose.Slides để kiểm soát chính xác định dạng đoạn văn và dấu đầu dòng.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Chạy `pip install aspose.slides` trong terminal hoặc dấu nhắc lệnh của bạn.
+
+**Tôi có thể tùy chỉnh ký hiệu dấu đầu dòng bằng Aspose.Slides không?**  
+Vâng, sử dụng `bullet.char` thuộc tính để xác định ký hiệu tùy chỉnh.
+
+**Tôi nên cân nhắc điều gì về hiệu suất khi sử dụng Aspose.Slides?**  
+Tối ưu hóa việc sử dụng tài nguyên và tuân theo các biện pháp quản lý bộ nhớ của Python.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn chi tiết.
 
 ## Tài nguyên
 

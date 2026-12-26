@@ -139,20 +139,20 @@ Redo att testa det? Implementera den här lösningen i ditt nästa projekt och s
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
 
-2. **Hur installerar jag Aspose.Slides för .NET?**
-   - Följ installationsanvisningarna ovan med antingen .NET CLI, Package Manager-konsolen eller NuGet UI.
+**Hur installerar jag Aspose.Slides för .NET?**  
+Följ installationsanvisningarna ovan med antingen .NET CLI, Package Manager-konsolen eller NuGet UI.
 
-3. **Kan jag använda den här koden med vilken version av .NET som helst?**
-   - Ja, men se till att det är kompatibilitet med ditt projekts målramverk.
+**Kan jag använda den här koden med vilken version av .NET som helst?**  
+Ja, men se till att det är kompatibilitet med ditt projekts målramverk.
 
-4. **Vad händer om min tabell inte har den första formen på bilden?**
-   - Justera indexet i `pres.Slides[0].Shapes` att peka på rätt form.
+**Vad händer om min tabell inte har den första formen på bilden?**  
+Justera indexet i `pres.Slides[0].Shapes` att peka på rätt form.
 
-5. **Hur hanterar jag tabeller utspridda över flera bilder?**
-   - Loopa igenom varje bild och använd samma logik för att identifiera sammanfogade celler.
+**Hur hanterar jag tabeller utspridda över flera bilder?**  
+Loopa igenom varje bild och använd samma logik för att identifiera sammanfogade celler.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

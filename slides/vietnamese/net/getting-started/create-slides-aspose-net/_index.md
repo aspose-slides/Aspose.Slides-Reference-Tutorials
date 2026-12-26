@@ -180,20 +180,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và cấu hì
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế trong chế độ đánh giá.
-   
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ và sử dụng các kỹ thuật xử lý hàng loạt.
-   
-3. **Có thể xuất slide sang các định dạng khác không?**
-   - Chắc chắn rồi! Aspose.Slides hỗ trợ nhiều định dạng xuất bao gồm PDF và hình ảnh.
-   
-4. **Tôi có thể tùy chỉnh ký tự dấu đầu dòng trong văn bản của mình không?**
-   - Có, bạn có thể thiết lập các ký hiệu dấu đầu dòng tùy chỉnh bằng cách sử dụng `Bullet.Char` tài sản.
-   
-5. **Những vấn đề thường gặp khi bắt đầu sử dụng Aspose.Slides là gì?**
-   - Đảm bảo tất cả các phần phụ thuộc được cài đặt đúng cách và giấy phép được cấu hình đúng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế trong chế độ đánh giá.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ và sử dụng các kỹ thuật xử lý hàng loạt.
+
+**Có thể xuất slide sang các định dạng khác không?**  
+Chắc chắn rồi! Aspose.Slides hỗ trợ nhiều định dạng xuất bao gồm PDF và hình ảnh.
+
+**Tôi có thể tùy chỉnh ký tự dấu đầu dòng trong văn bản của mình không?**  
+Có, bạn có thể thiết lập các ký hiệu dấu đầu dòng tùy chỉnh bằng cách sử dụng `Bullet.Char` tài sản.
+
+**Những vấn đề thường gặp khi bắt đầu sử dụng Aspose.Slides là gì?**  
+Đảm bảo tất cả các phần phụ thuộc được cài đặt đúng cách và giấy phép được cấu hình đúng.
 
 ## Tài nguyên
 

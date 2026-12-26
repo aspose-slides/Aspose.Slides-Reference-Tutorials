@@ -160,16 +160,21 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 下一步是什麼？嘗試透過新增更複雜的幻燈片佈局或整合使用者輸入來擴展此功能以建立動態內容。
 
 ## 常見問題部分
-1. **如何有效處理大型簡報文件？**
-   - 使用物件處置等記憶體管理技術來優化效能。
-2. **我可以進一步自訂投影片的外觀嗎？**
-   - 是的，請在 Aspose.Slides 文件中探索其他格式選項。
-3. **可以將簡報匯出為其他格式嗎？**
-   - 絕對地！查看 [Aspose.Slides 匯出選項](https://reference。aspose.com/slides/net/).
-4. **在哪裡可以找到更多範例和教學？**
-   - 訪問 Aspose 文檔 [文件](https://reference。aspose.com/slides/net/).
-5. **如果在儲存簡報時遇到錯誤怎麼辦？**
-   - 確保您的文件目錄設定正確且可寫入。
+
+**如何有效處理大型簡報文件？**  
+使用物件處置等記憶體管理技術來優化效能。
+
+**我可以進一步自訂投影片的外觀嗎？**  
+是的，請在 Aspose.Slides 文件中探索其他格式選項。
+
+**可以將簡報匯出為其他格式嗎？**  
+絕對地！查看 [Aspose.Slides 匯出選項](https://reference。aspose.com/slides/net/).
+
+**在哪裡可以找到更多範例和教學？**  
+訪問 Aspose 文檔 [文件](https://reference。aspose.com/slides/net/).
+
+**如果在儲存簡報時遇到錯誤怎麼辦？**  
+確保您的文件目錄設定正確且可寫入。
 
 ## 資源
 - **[Aspose.Slides文檔](https://reference.aspose.com/slides/net/)**

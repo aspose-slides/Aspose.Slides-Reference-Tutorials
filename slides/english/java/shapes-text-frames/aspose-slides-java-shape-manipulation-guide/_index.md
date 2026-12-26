@@ -150,15 +150,20 @@ To optimize performance:
 You've now mastered initializing presentations, adding various shapes, and setting alternative text using Aspose.Slides Java. These skills are invaluable for creating accessible and visually appealing PowerPoint files programmatically. To further your journey, explore more features of Aspose.Slides and consider integrating it with other systems for comprehensive solutions.
 
 ## FAQ Section
-1. **What is the latest version of Aspose.Slides for Java?**
+
+**What is the latest version of Aspose.Slides for Java?**  
 The latest version as of this tutorial is 25.4.
-2. **How do I set a temporary license for Aspose.Slides?**
+
+**How do I set a temporary license for Aspose.Slides?**  
 Visit [Temporary License](https://purchase.aspose.com/temporary-license/) to apply for one.
-3. **Can I add custom shapes in Aspose.Slides?**
+
+**Can I add custom shapes in Aspose.Slides?**  
 Yes, you can use `ShapeType` or define your own path-based shape.
-4. **Why is setting alternative text important?**
+
+**Why is setting alternative text important?**  
 It improves accessibility by enabling screen readers to describe visual elements.
-5. **Where can I find more resources on Aspose.Slides for Java?**
+
+**Where can I find more resources on Aspose.Slides for Java?**  
 Check the [Aspose Documentation](https://reference.aspose.com/slides/java/) and forums for detailed guides and community support.
 
 ## Resources

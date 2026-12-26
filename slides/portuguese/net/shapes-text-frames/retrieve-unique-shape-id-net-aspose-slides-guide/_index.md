@@ -144,16 +144,20 @@ Para explorar mais, considere explorar outros recursos do Aspose.Slides, como cl
 
 ## Seção de perguntas frequentes
 
-1. **O que o `OfficeInteropShapeId` propriedade representa?**
-   - Ele fornece um identificador exclusivo para formas que podem ser usadas em diferentes versões e plataformas do PowerPoint.
-2. **Posso recuperar IDs de formas para todas as formas em um slide?**
-   - Sim, itere por cada forma na coleção do slide para recuperar seus respectivos IDs.
-3. **É possível modificar propriedades de forma usando Aspose.Slides?**
-   - Com certeza! Você pode alterar vários atributos, como tamanho, cor e conteúdo do texto, programaticamente.
-4. **Como lidar com exceções ao trabalhar com apresentações?**
-   - Use blocos try-catch para gerenciar possíveis erros com elegância, garantindo uma experiência tranquila ao usuário.
-5. **Este método pode funcionar com arquivos PDF convertidos do PowerPoint?**
-   - Embora o Aspose.Slides tenha como alvo principal os formatos do PowerPoint, você pode explorar o Aspose.PDF para tarefas relacionadas envolvendo PDFs.
+**O que o `OfficeInteropShapeId` propriedade representa?**  
+Ele fornece um identificador exclusivo para formas que podem ser usadas em diferentes versões e plataformas do PowerPoint.
+
+**Posso recuperar IDs de formas para todas as formas em um slide?**  
+Sim, itere por cada forma na coleção do slide para recuperar seus respectivos IDs.
+
+**É possível modificar propriedades de forma usando Aspose.Slides?**  
+Com certeza! Você pode alterar vários atributos, como tamanho, cor e conteúdo do texto, programaticamente.
+
+**Como lidar com exceções ao trabalhar com apresentações?**  
+Use blocos try-catch para gerenciar possíveis erros com elegância, garantindo uma experiência tranquila ao usuário.
+
+**Este método pode funcionar com arquivos PDF convertidos do PowerPoint?**  
+Embora o Aspose.Slides tenha como alvo principal os formatos do PowerPoint, você pode explorar o Aspose.PDF para tarefas relacionadas envolvendo PDFs.
 
 ## Recursos
 

@@ -281,22 +281,20 @@ Ja. Gebruik server‑side Java om PPTX‑bestanden op aanvraag te genereren en d
 **4. Hoe pas ik diagramstijlen aan met Aspose.Slides?**  
 Je kunt kleuren, lettertypen, lijntypen en marker‑vormen direct wijzigen via de `IChart`‑objecteigenschappen `ChartData` en `ChartFormat`.
 
-## Veelgestelde vragen
+**Kan ik andere diagramtypen maken naast Area-diagrammen?**  
+Zeker. Aspose.Slides ondersteunt **meer dan 50 diagramtypen**, waaronder Kolom, Staaf, Lijn, Taart, Radar en Waterval.
 
-**V: Kan ik andere diagramtypen maken naast Area-diagrammen?**  
-A: Zeker. Aspose.Slides ondersteunt **meer dan 50 diagramtypen**, waaronder Kolom, Staaf, Lijn, Taart, Radar en Waterval.
+**Is het mogelijk om diagramgegevens direct uit een database te binden?**  
+Ja. Haal gegevens op via JDBC of JPA, en vul vervolgens de diagramseries programmatically in met de `ChartData`‑API.
 
-**V: Is het mogelijk om diagramgegevens direct uit een database te binden?**  
-A: Ja. Haal gegevens op via JDBC of JPA, en vul vervolgens de diagramseries programmatically in met de `ChartData`‑API.
+**Welke Java‑versies worden ondersteund?**  
+Aspose.Slides for Java werkt met **JDK 8** en hoger; de voorbeelden richten zich op **JDK 16** voor optimale prestaties.
 
-**V: Welke Java‑versies worden ondersteund?**  
-A: Aspose.Slides for Java werkt met **JDK 8** en hoger; de voorbeelden richten zich op **JDK 16** voor optimale prestaties.
+**Hoe zorg ik ervoor dat de gegenereerde PPTX werkt op oudere PowerPoint‑versies?**  
+Sla op met `SaveFormat.Ppt` voor legacy‑compatibiliteit, of gebruik `SaveFormat.Pptx` voor moderne Office‑pakketten.
 
-**V: Hoe zorg ik ervoor dat de gegenereerde PPTX werkt op oudere PowerPoint‑versies?**  
-A: Sla op met `SaveFormat.Ppt` voor legacy‑compatibiliteit, of gebruik `SaveFormat.Pptx` voor moderne Office‑pakketten.
-
-**V: Ondersteunt Aspose.Slides lokalisatie van diagramlabels?**  
-A: Ja. Je kunt de locale van het diagram instellen of handmatig vertaalde strings leveren voor titels, as‑labels en legenda‑punten.
+**Ondersteunt Aspose.Slides lokalisatie van diagramlabels?**  
+Ja. Je kunt de locale van het diagram instellen of handmatig vertaalde strings leveren voor titels, as‑labels en legenda‑punten.
 
 ## Conclusie
 

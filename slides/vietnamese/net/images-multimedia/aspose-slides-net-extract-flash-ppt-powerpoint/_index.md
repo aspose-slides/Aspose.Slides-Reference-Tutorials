@@ -141,16 +141,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện cho phép thao tác theo chương trình các bài thuyết trình PowerPoint, bao gồm các tác vụ trích xuất và sửa đổi.
-2. **Làm thế nào tôi có thể trích xuất các loại đa phương tiện khác bằng Aspose.Slides?**
-   - Áp dụng các phương pháp tương tự; sử dụng tên điều khiển và thuộc tính có liên quan.
-3. **Tôi có thể tự động hóa quy trình này cho nhiều slide hoặc tệp không?**
-   - Có, bằng cách lặp lại tất cả các slide và bài thuyết trình theo chương trình.
-4. **Tôi phải làm gì nếu không tìm thấy đối tượng Flash trong slide của mình?**
-   - Kiểm tra lại tên của đối tượng Flash và đảm bảo nó tồn tại trên slide mong muốn.
-5. **Aspose.Slides có miễn phí sử dụng cho mục đích thương mại không?**
-   - Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại.
+**Aspose.Slides là gì?**  
+Một thư viện cho phép thao tác theo chương trình các bài thuyết trình PowerPoint, bao gồm các tác vụ trích xuất và sửa đổi.
+
+**Làm thế nào tôi có thể trích xuất các loại đa phương tiện khác bằng Aspose.Slides?**  
+Áp dụng các phương pháp tương tự; sử dụng tên điều khiển và thuộc tính có liên quan.
+
+**Tôi có thể tự động hóa quy trình này cho nhiều slide hoặc tệp không?**  
+Có, bằng cách lặp lại tất cả các slide và bài thuyết trình theo chương trình.
+
+**Tôi phải làm gì nếu không tìm thấy đối tượng Flash trong slide của mình?**  
+Kiểm tra lại tên của đối tượng Flash và đảm bảo nó tồn tại trên slide mong muốn.
+
+**Aspose.Slides có miễn phí sử dụng cho mục đích thương mại không?**  
+Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

@@ -155,20 +155,20 @@ Overweeg als volgende stap om meer functies van Aspose.Slides te verkennen voor 
 
 ## FAQ-sectie
 
-1. **Wat is een OLE-object in PowerPoint?**
-   - Met een OLE-object (Object Linking and Embedding) kunt u verschillende bestandstypen, zoals Excel-sheets of PDF's, in een PowerPoint-dia insluiten.
+**Wat is een OLE-object in PowerPoint?**  
+Met een OLE-object (Object Linking and Embedding) kunt u verschillende bestandstypen, zoals Excel-sheets of PDF's, in een PowerPoint-dia insluiten.
 
-2. **Hoe zorg ik voor compatibiliteit met oudere PowerPoint-versies?**
-   - Test uw uitgepakte bestanden in verschillende versies van PowerPoint om te controleren op compatibiliteit.
+**Hoe zorg ik voor compatibiliteit met oudere PowerPoint-versies?**  
+Test uw uitgepakte bestanden in verschillende versies van PowerPoint om te controleren op compatibiliteit.
 
-3. **Kan Aspose.Slides andere bestandstypen dan OLE-objecten extraheren?**
-   - Ja, het programma kan verschillende multimedia- en documentformaten verwerken die in presentaties zijn opgenomen.
+**Kan Aspose.Slides andere bestandstypen dan OLE-objecten extraheren?**  
+Ja, het programma kan verschillende multimedia- en documentformaten verwerken die in presentaties zijn opgenomen.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het extraheren van OLE-gegevens?**
-   - Veelvoorkomende problemen zijn onder meer fouten in het bestandspad, weigeringen van toestemmingen of pogingen om niet-OLE-vormen als `OleObjectFrame`.
+**Wat zijn enkele veelvoorkomende fouten bij het extraheren van OLE-gegevens?**  
+Veelvoorkomende problemen zijn onder meer fouten in het bestandspad, weigeringen van toestemmingen of pogingen om niet-OLE-vormen als `OleObjectFrame`.
 
-5. **Hoe kan ik grote PowerPoint-bestanden efficiënt verwerken?**
-   - Denk erover om de dia's stapsgewijs te verwerken en het geheugengebruik zorgvuldig te beheren.
+**Hoe kan ik grote PowerPoint-bestanden efficiënt verwerken?**  
+Denk erover om de dia's stapsgewijs te verwerken en het geheugengebruik zorgvuldig te beheren.
 
 ## Bronnen
 

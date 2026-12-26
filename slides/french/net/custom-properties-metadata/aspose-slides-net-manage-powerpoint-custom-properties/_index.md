@@ -144,16 +144,21 @@ Explorez davantage de fonctionnalités d'Aspose.Slides en vous plongeant dans sa
 Essayez de mettre en œuvre ces techniques dans votre prochain projet et voyez comment elles rationalisent votre flux de travail !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une propriété personnalisée dans PowerPoint ?**
-   - Les propriétés personnalisées sont des paires clé-valeur qui stockent des métadonnées supplémentaires sur la présentation.
-2. **Aspose.Slides peut-il être utilisé pour de grandes présentations ?**
-   - Oui, mais tenez compte des conseils de performance pour optimiser l’utilisation des ressources.
-3. **Est-il possible d'ajouter de nouvelles propriétés personnalisées ?**
-   - Absolument ! Vous pouvez créer et définir de nouvelles propriétés personnalisées en utilisant `documentProperties.AddCustomPropertyValue`.
-4. **Comment gérer les erreurs lors de la modification d'une propriété ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions telles que les problèmes d’accès aux fichiers ou les opérations non valides.
-5. **Aspose.Slides peut-il être intégré à d’autres bibliothèques .NET ?**
-   - Oui, il est conçu pour une intégration transparente au sein de l’écosystème .NET.
+
+**Qu'est-ce qu'une propriété personnalisée dans PowerPoint ?**  
+Les propriétés personnalisées sont des paires clé-valeur qui stockent des métadonnées supplémentaires sur la présentation.
+
+**Aspose.Slides peut-il être utilisé pour de grandes présentations ?**  
+Oui, mais tenez compte des conseils de performance pour optimiser l’utilisation des ressources.
+
+**Est-il possible d'ajouter de nouvelles propriétés personnalisées ?**  
+Absolument ! Vous pouvez créer et définir de nouvelles propriétés personnalisées en utilisant `documentProperties.AddCustomPropertyValue`.
+
+**Comment gérer les erreurs lors de la modification d'une propriété ?**  
+Implémentez des blocs try-catch pour gérer les exceptions telles que les problèmes d’accès aux fichiers ou les opérations non valides.
+
+**Aspose.Slides peut-il être intégré à d’autres bibliothèques .NET ?**  
+Oui, il est conçu pour une intégration transparente au sein de l’écosystème .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -130,8 +130,9 @@ Teraz wiesz, jak tworzyć kształty i dodawać ramki tekstowe za pomocą Aspose.
 Aby lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z jego obszerną dokumentacją lub poeksperymentuj z innymi funkcjami, takimi jak przejścia slajdów i animacje.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides for .NET w projektach komercyjnych?**
-   - Tak, ale do użytku komercyjnego potrzebna będzie odpowiednia licencja.
-   
-2. **Jak zapisać prezentację po wprowadzeniu zmian?**
-   - Użyj `presentation.Save("filename.pptx\
+
+**Czy mogę używać Aspose.Slides for .NET w projektach komercyjnych?**  
+Tak, ale do użytku komercyjnego potrzebna będzie odpowiednia licencja.
+
+**Jak zapisać prezentację po wprowadzeniu zmian?**  
+Użyj `presentation.Save("filename.pptx\

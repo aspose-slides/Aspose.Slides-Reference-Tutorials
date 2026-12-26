@@ -130,16 +130,21 @@ Explore recursos mais avançados, como animações personalizadas, ou integre o 
 **Chamada para ação:** Comece a implementar essas técnicas hoje mesmo e melhore suas apresentações!
 
 ## Seção de perguntas frequentes
-1. **O que é `EffectType` no Aspose.Slides?**
-   - É uma enumeração que define diferentes efeitos de animação que você pode aplicar às apresentações.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, um teste gratuito está disponível. Para testes prolongados ou uso em produção, obtenha uma licença temporária ou completa.
-3. **Python é a única linguagem suportada pelo Aspose.Slides?**
-   - Não, ele suporta várias linguagens, incluindo .NET e Java.
-4. **Como integro animações em apresentações existentes?**
-   - Carregue sua apresentação usando a API do Aspose.Slides e aplique animações a slides ou elementos específicos.
-5. **Quais são alguns problemas comuns ao começar a usar Aspose.Slides em Python?**
-   - Problemas comuns incluem erros de instalação, importações incorretas e problemas de ativação de licença.
+
+**O que é `EffectType` no Aspose.Slides?**  
+É uma enumeração que define diferentes efeitos de animação que você pode aplicar às apresentações.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, um teste gratuito está disponível. Para testes prolongados ou uso em produção, obtenha uma licença temporária ou completa.
+
+**Python é a única linguagem suportada pelo Aspose.Slides?**  
+Não, ele suporta várias linguagens, incluindo .NET e Java.
+
+**Como integro animações em apresentações existentes?**  
+Carregue sua apresentação usando a API do Aspose.Slides e aplique animações a slides ou elementos específicos.
+
+**Quais são alguns problemas comuns ao começar a usar Aspose.Slides em Python?**  
+Problemas comuns incluem erros de instalação, importações incorretas e problemas de ativação de licença.
 
 ## Recursos
 - [Documentação do Aspose Slides](https://reference.aspose.com/slides/python-net/)

@@ -155,16 +155,20 @@ presentation.save(output_directory + 'charts_set_layout_mode_out.pptx', slides.e
 
 ## 常見問題部分
 
-1. **與原生 PowerPoint 功能相比，使用 Aspose.Slides for Python 的主要優勢是什麼？**
-   - Aspose.Slides 允許程式控制和自動化，非常適合批次和複雜的客製化。
-2. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 為 .NET、Java 等提供了函式庫，使其能夠在不同的平台上通用。
-3. **如何確保我的圖表在 PowerPoint 簡報中具有響應性？**
-   - 使用相對單位進行定位和調整大小，如本教學所示。
-4. **使用 Aspose.Slides 建立的投影片或圖表數量有限制嗎？**
-   - Aspose.Slides 並沒有施加任何固有的限制；然而，對於非常大的簡報來說，系統資源可能會成為一個限制因素。
-5. **如果我的簡報無法正確保存，我該怎麼辦？**
-   - 確保您對輸出目錄具有寫入權限，並且沒有開啟演示物件的檔案句柄。
+**與原生 PowerPoint 功能相比，使用 Aspose.Slides for Python 的主要優勢是什麼？**  
+Aspose.Slides 允許程式控制和自動化，非常適合批次和複雜的客製化。
+
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose 為 .NET、Java 等提供了函式庫，使其能夠在不同的平台上通用。
+
+**如何確保我的圖表在 PowerPoint 簡報中具有響應性？**  
+使用相對單位進行定位和調整大小，如本教學所示。
+
+**使用 Aspose.Slides 建立的投影片或圖表數量有限制嗎？**  
+Aspose.Slides 並沒有施加任何固有的限制；然而，對於非常大的簡報來說，系統資源可能會成為一個限制因素。
+
+**如果我的簡報無法正確保存，我該怎麼辦？**  
+確保您對輸出目錄具有寫入權限，並且沒有開啟演示物件的檔案句柄。
 
 ## 資源
 

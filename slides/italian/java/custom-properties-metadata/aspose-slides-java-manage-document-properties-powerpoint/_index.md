@@ -122,16 +122,22 @@ Per garantire prestazioni ottimali:
 Ora hai imparato come aggiungere, accedere e rimuovere proprietà personalizzate dei documenti in PowerPoint utilizzando Aspose.Slides per Java. Queste competenze ti aiuteranno a gestire efficacemente i metadati delle presentazioni, migliorando la tua capacità di fornire contenuti personalizzati.
 Prossimi passi? Sperimenta l'integrazione di queste tecniche nei tuoi progetti o esplora altre funzionalità di Aspose.Slides per Java. Buona programmazione!
 ## Sezione FAQ
-1. **Posso aggiungere proprietà non stringa?**
-   - Sì, Aspose.Slides supporta vari tipi di dati, tra cui numeri interi e stringhe.
-2. **Cosa succede se esiste già una proprietà personalizzata?**
-   - La proprietà esistente verrà sovrascritta con il nuovo valore impostato.
-3. **Come gestire le presentazioni di grandi dimensioni?**
-   - Ottimizza riducendo le proprietà non necessarie e gestendo efficacemente la memoria.
-4. **Aspose.Slides è gratuito?**
-   - Puoi iniziare con una prova gratuita o richiedere una licenza temporanea per accedere a tutte le funzionalità.
-5. **Posso integrarlo con altri sistemi?**
-   - Sì, le proprietà personalizzate possono essere utilizzate come punti di integrazione con altre soluzioni software.
+
+**Posso aggiungere proprietà non stringa?**  
+Sì, Aspose.Slides supporta vari tipi di dati, tra cui numeri interi e stringhe.
+
+**Cosa succede se esiste già una proprietà personalizzata?**  
+La proprietà esistente verrà sovrascritta con il nuovo valore impostato.
+
+**Come gestire le presentazioni di grandi dimensioni?**  
+Ottimizza riducendo le proprietà non necessarie e gestendo efficacemente la memoria.
+
+**Aspose.Slides è gratuito?**  
+Puoi iniziare con una prova gratuita o richiedere una licenza temporanea per accedere a tutte le funzionalità.
+
+**Posso integrarlo con altri sistemi?**  
+Sì, le proprietà personalizzate possono essere utilizzate come punti di integrazione con altre soluzioni software.
+
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Scaricamento:** [Ultima versione di Aspose.Slides](https://releases.aspose.com/slides/java/)

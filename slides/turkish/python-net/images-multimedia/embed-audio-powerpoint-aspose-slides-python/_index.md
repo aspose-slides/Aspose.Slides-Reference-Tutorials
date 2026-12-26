@@ -138,20 +138,20 @@ Sunum oyununuzu dönüştürmek için bugün bu adımları uygulamaya çalışı
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` projenize eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` projenize eklemek için.
 
-2. **Lisans satın almadan bu özelliği kullanabilir miyim?**
-   - Evet, yeteneklerini test etmek için ücretsiz denemeye başlayın.
+**Lisans satın almadan bu özelliği kullanabilir miyim?**  
+Evet, yeteneklerini test etmek için ücretsiz denemeye başlayın.
 
-3. **Hangi ses formatları destekleniyor?**
-   - Aspose.Slides WAV ve MP3 gibi yaygın ses formatlarını destekler.
+**Hangi ses formatları destekleniyor?**  
+Aspose.Slides WAV ve MP3 gibi yaygın ses formatlarını destekler.
 
-4. **Sunumlardaki oynatma sorunlarını nasıl giderebilirim?**
-   - Dosya yollarını ve izinlerini kontrol edin, doğru ses formatı kullanımını sağlayın ve sunum ayarlarının istediğiniz çıktıyla uyumlu olduğunu doğrulayın.
+**Sunumlardaki oynatma sorunlarını nasıl giderebilirim?**  
+Dosya yollarını ve izinlerini kontrol edin, doğru ses formatı kullanımını sağlayın ve sunum ayarlarının istediğiniz çıktıyla uyumlu olduğunu doğrulayın.
 
-5. **Ses kareleriyle birlikte video eklemek mümkün müdür?**
-   - Evet, Aspose.Slides her iki medya türünün de gömülmesine olanak tanır ve bu sayede multimedya entegrasyon olanakları artar.
+**Ses kareleriyle birlikte video eklemek mümkün müdür?**  
+Evet, Aspose.Slides her iki medya türünün de gömülmesine olanak tanır ve bu sayede multimedya entegrasyon olanakları artar.
 
 ## Kaynaklar
 

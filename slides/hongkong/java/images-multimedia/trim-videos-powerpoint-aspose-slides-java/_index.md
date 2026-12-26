@@ -164,20 +164,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Java？**
-   - 用於在 Java 應用程式中管理 PowerPoint 簡報的強大程式庫。
+**什麼是 Aspose.Slides for Java？**  
+用於在 Java 應用程式中管理 PowerPoint 簡報的強大程式庫。
 
-2. **如何使用 Aspose.Slides 將影片整合到我的簡報中？**
-   - 按照概述的步驟無縫添加和修剪影片內容。
+**如何使用 Aspose.Slides 將影片整合到我的簡報中？**  
+按照概述的步驟無縫添加和修剪影片內容。
 
-3. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，它支援多種平台，包括.NET、C++、Python 等。
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，它支援多種平台，包括.NET、C++、Python 等。
 
-4. **添加影片時有哪些常見問題？**
-   - 不正確的文件路徑或不支援的格式可能會導致錯誤；總是先檢查這些。
+**添加影片時有哪些常見問題？**  
+不正確的文件路徑或不支援的格式可能會導致錯誤；總是先檢查這些。
 
-5. **如何使用 Aspose.Slides 優化示範效能？**
-   - 使用壓縮視訊檔案並透過適當處理物件來有效地管理記憶體。
+**如何使用 Aspose.Slides 優化示範效能？**  
+使用壓縮視訊檔案並透過適當處理物件來有效地管理記憶體。
 
 ## 資源
 - [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)

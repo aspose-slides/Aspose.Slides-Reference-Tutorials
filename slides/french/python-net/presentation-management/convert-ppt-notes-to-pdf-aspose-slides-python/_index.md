@@ -114,16 +114,21 @@ Dans ce tutoriel, nous avons découvert comment convertir des notes PowerPoint e
 Les prochaines étapes incluent l'expérimentation d'autres fonctionnalités d'Aspose.Slides ou son intégration à vos workflows existants. N'hésitez pas à l'essayer pour votre prochain projet !
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Slides ?**
-   - Téléchargez la bibliothèque via pip et configurez votre environnement comme décrit.
-2. **Puis-je convertir plusieurs présentations à la fois ?**
-   - Oui, parcourez les fichiers et appliquez la logique de conversion à chacun.
-3. **Que faire si mes notes n'apparaissent pas dans le PDF ?**
-   - Assurez-vous que votre présentation contient réellement des notes ; sinon, elles ne seront pas converties.
-4. **Existe-t-il des limitations avec les licences gratuites ?**
-   - Les essais gratuits peuvent avoir des limites d'utilisation ou des filigranes ; envisagez une licence temporaire pour bénéficier de toutes les fonctionnalités pendant les tests.
-5. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**
-   - Gérez soigneusement les ressources système et suivez les conseils fournis dans la section Considérations relatives aux performances.
+
+**Comment démarrer avec Aspose.Slides ?**  
+Téléchargez la bibliothèque via pip et configurez votre environnement comme décrit.
+
+**Puis-je convertir plusieurs présentations à la fois ?**  
+Oui, parcourez les fichiers et appliquez la logique de conversion à chacun.
+
+**Que faire si mes notes n'apparaissent pas dans le PDF ?**  
+Assurez-vous que votre présentation contient réellement des notes ; sinon, elles ne seront pas converties.
+
+**Existe-t-il des limitations avec les licences gratuites ?**  
+Les essais gratuits peuvent avoir des limites d'utilisation ou des filigranes ; envisagez une licence temporaire pour bénéficier de toutes les fonctionnalités pendant les tests.
+
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**  
+Gérez soigneusement les ressources système et suivez les conseils fournis dans la section Considérations relatives aux performances.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

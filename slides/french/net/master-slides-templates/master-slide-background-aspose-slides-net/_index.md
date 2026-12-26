@@ -110,17 +110,21 @@ Pour optimiser votre utilisation d'Aspose.Slides :
 Vous maîtrisez désormais la définition de l'arrière-plan des diapositives principales avec Aspose.Slides pour .NET. Cette compétence vous permet de créer des présentations cohérentes et professionnelles. Pour approfondir vos connaissances, explorez d'autres fonctionnalités d'Aspose.Slides ou intégrez-le à d'autres systèmes dans vos projets.
 
 ## Section FAQ
-1. **Quelle est l’utilité principale de la définition d’un arrière-plan de diapositive principale ?**
-   - Il garantit la cohérence visuelle de toutes les diapositives d’une présentation.
-   
-2. **Puis-je changer la couleur d'arrière-plan en autre chose que le vert forêt ?**
-   - Oui, vous pouvez le régler sur n'importe quelle valeur `System.Drawing.Color` valeur.
-3. **Ai-je besoin d'Aspose.Slides pour .NET pour cette fonctionnalité ?**
-   - Bien que spécifique à Aspose.Slides, des fonctionnalités similaires peuvent exister dans d'autres bibliothèques avec une syntaxe différente.
-4. **Comment gérer plusieurs diapositives principales ?**
-   - Itérer sur le `Masters` collecte et appliquer les modifications selon les besoins.
-5. **Que faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et que les répertoires existent avant d'enregistrer.
+
+**Quelle est l’utilité principale de la définition d’un arrière-plan de diapositive principale ?**  
+Il garantit la cohérence visuelle de toutes les diapositives d’une présentation.
+
+**Puis-je changer la couleur d'arrière-plan en autre chose que le vert forêt ?**  
+Oui, vous pouvez le régler sur n'importe quelle valeur `System.Drawing.Color` valeur.
+
+**Ai-je besoin d'Aspose.Slides pour .NET pour cette fonctionnalité ?**  
+Bien que spécifique à Aspose.Slides, des fonctionnalités similaires peuvent exister dans d'autres bibliothèques avec une syntaxe différente.
+
+**Comment gérer plusieurs diapositives principales ?**  
+Itérer sur le `Masters` collecte et appliquer les modifications selon les besoins.
+
+**Que faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et que les répertoires existent avant d'enregistrer.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

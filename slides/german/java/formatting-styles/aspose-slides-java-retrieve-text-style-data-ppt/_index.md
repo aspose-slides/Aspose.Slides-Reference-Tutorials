@@ -159,20 +159,20 @@ Wir ermutigen Sie, mit diesen Techniken zu experimentieren und zusätzliche Funk
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Eine leistungsstarke Bibliothek, die eine umfassende Bearbeitung von PowerPoint-Präsentationen mit Java ermöglicht.
-   
-2. **Wie installiere ich Aspose.Slides für mein Projekt?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten oder laden Sie sie direkt von der Aspose-Website herunter.
+**Was ist Aspose.Slides für Java?**  
+Eine leistungsstarke Bibliothek, die eine umfassende Bearbeitung von PowerPoint-Präsentationen mit Java ermöglicht.
 
-3. **Was kann ich mit effektiven Textstildaten tun?**
-   - Passen Sie Ihre Präsentationsfolien programmgesteuert an Ihre spezifischen Anforderungen an und formatieren Sie sie.
+**Wie installiere ich Aspose.Slides für mein Projekt?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten oder laden Sie sie direkt von der Aspose-Website herunter.
 
-4. **Fallen für die Nutzung von Aspose.Slides Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Für die weitere Nutzung sollten Sie den Kauf oder den Erwerb einer temporären Lizenz in Erwägung ziehen.
+**Was kann ich mit effektiven Textstildaten tun?**  
+Passen Sie Ihre Präsentationsfolien programmgesteuert an Ihre spezifischen Anforderungen an und formatieren Sie sie.
 
-5. **Wie kann ich die Leistung bei der Arbeit mit Präsentationen optimieren?**
-   - Entsorgen Sie Präsentationsobjekte umgehend und verwalten Sie die Speichernutzung effektiv.
+**Fallen für die Nutzung von Aspose.Slides Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Für die weitere Nutzung sollten Sie den Kauf oder den Erwerb einer temporären Lizenz in Erwägung ziehen.
+
+**Wie kann ich die Leistung bei der Arbeit mit Präsentationen optimieren?**  
+Entsorgen Sie Präsentationsobjekte umgehend und verwalten Sie die Speichernutzung effektiv.
 
 ## Ressourcen
 

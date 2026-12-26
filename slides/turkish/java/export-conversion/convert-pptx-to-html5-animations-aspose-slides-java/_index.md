@@ -149,16 +149,21 @@ Bu kılavuz, bir sunum nesnesini başlatma, animasyonlarla HTML5 dışa aktarma 
 Denemeye hazır mısınız? Hemen başlayın ve sunumlarınızı dönüştürmeye bugün başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akış veya parça işlemeyi kullanın.
-2. **Belirli şekiller için animasyonları daha fazla özelleştirebilir miyim?**
-   - Evet, keşfedin `Shape` Animasyon ayarlarını ince ayarlamak için sınıf yöntemleri.
-3. **Kaydetmeden önce HTML5 çıktısını önizlemenin bir yolu var mı?**
-   - Aspose.Slides doğrudan önizlemeler sağlamasa da, sunumunuzun bölümlerini çıktıları test etmek için işleyebilirsiniz.
-4. **Aspose.Slides Java uygulamalarını çalıştırmak için sistem gereksinimleri nelerdir?**
-   - JDK16 veya üzeri sürümün kurulu olduğundan ve derleme ortamınıza uygun şekilde yapılandırıldığından emin olun.
-5. **Bu çözümü bir CI/CD hattına entegre edebilir miyim?**
-   - Kesinlikle, geliştirme iş akışınızda dönüştürme görevlerini otomatikleştirmek için Maven veya Gradle betiklerini kullanın.
+
+**Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akış veya parça işlemeyi kullanın.
+
+**Belirli şekiller için animasyonları daha fazla özelleştirebilir miyim?**  
+Evet, keşfedin `Shape` Animasyon ayarlarını ince ayarlamak için sınıf yöntemleri.
+
+**Kaydetmeden önce HTML5 çıktısını önizlemenin bir yolu var mı?**  
+Aspose.Slides doğrudan önizlemeler sağlamasa da, sunumunuzun bölümlerini çıktıları test etmek için işleyebilirsiniz.
+
+**Aspose.Slides Java uygulamalarını çalıştırmak için sistem gereksinimleri nelerdir?**  
+JDK16 veya üzeri sürümün kurulu olduğundan ve derleme ortamınıza uygun şekilde yapılandırıldığından emin olun.
+
+**Bu çözümü bir CI/CD hattına entegre edebilir miyim?**  
+Kesinlikle, geliştirme iş akışınızda dönüştürme görevlerini otomatikleştirmek için Maven veya Gradle betiklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

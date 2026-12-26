@@ -163,16 +163,20 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet áttan
 
 ## GYIK szekció
 
-1. **Hogyan kezdhetem el használni az Aspose.Slides-t Java-ban?**
-   - Telepítse a könyvtárat Maven/Gradle segítségével, vagy töltse le közvetlenül innen: [Az Aspose kiadási oldala](https://releases.aspose.com/slides/java/).
-2. **Hozzáadhatok más alakzatokat is a téglalapokon kívül?**
-   - Igen, az Aspose.Slides különféle alakzatokat támogat, például köröket és vonalakat.
-3. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti útvonal helyes és elérhető. Ellenőrizze a kivételeket a folyamat során. `save` metódushívás.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja a memóriahasználatot a nem használt objektumok eltávolításával és az erőforrások körültekintő kezelésével.
-5. **Vannak licencköltségek az Aspose.Slides használatához?**
-   - Ingyenes próbaverzió érhető el, de a folyamatos éles használathoz licencet kell vásárolni vagy ideiglenesen beszerezni.
+**Hogyan kezdhetem el használni az Aspose.Slides-t Java-ban?**  
+Telepítse a könyvtárat Maven/Gradle segítségével, vagy töltse le közvetlenül innen: [Az Aspose kiadási oldala](https://releases.aspose.com/slides/java/).
+
+**Hozzáadhatok más alakzatokat is a téglalapokon kívül?**  
+Igen, az Aspose.Slides különféle alakzatokat támogat, például köröket és vonalakat.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti útvonal helyes és elérhető. Ellenőrizze a kivételeket a folyamat során. `save` metódushívás.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a memóriahasználatot a nem használt objektumok eltávolításával és az erőforrások körültekintő kezelésével.
+
+**Vannak licencköltségek az Aspose.Slides használatához?**  
+Ingyenes próbaverzió érhető el, de a folyamatos éles használathoz licencet kell vásárolni vagy ideiglenesen beszerezni.
 
 ## Erőforrás
 

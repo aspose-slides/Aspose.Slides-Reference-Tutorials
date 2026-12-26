@@ -120,16 +120,21 @@ En suivant ce guide, vous avez appris à convertir des présentations PowerPoint
 Explorez d'autres fonctionnalités d'Aspose.Slides ou envisagez d'intégrer des bibliothèques supplémentaires pour étendre les fonctionnalités.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides sur Windows ?**
-   - Utilisez l’interface utilisateur du gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
-2. **Cette fonctionnalité peut-elle gérer efficacement de grandes présentations ?**
-   - Oui, avec une gestion des ressources et des paramètres d’optimisation appropriés.
-3. **Quels sont les problèmes courants lors de la conversion ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les ressources sont correctement éliminées pour éviter les exceptions.
-4. **Comment puis-je intégrer Aspose.Slides dans une application Web ?**
-   - Utilisez le framework .NET Core pour intégrer les fonctionnalités Aspose dans vos projets ASP.NET.
-5. **Vers quels autres formats Aspose.Slides peut-il convertir en plus du PDF ?**
-   - Il prend en charge divers formats, notamment les images, le HTML, etc.
+
+**Comment installer Aspose.Slides sur Windows ?**  
+Utilisez l’interface utilisateur du gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
+
+**Cette fonctionnalité peut-elle gérer efficacement de grandes présentations ?**  
+Oui, avec une gestion des ressources et des paramètres d’optimisation appropriés.
+
+**Quels sont les problèmes courants lors de la conversion ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les ressources sont correctement éliminées pour éviter les exceptions.
+
+**Comment puis-je intégrer Aspose.Slides dans une application Web ?**  
+Utilisez le framework .NET Core pour intégrer les fonctionnalités Aspose dans vos projets ASP.NET.
+
+**Vers quels autres formats Aspose.Slides peut-il convertir en plus du PDF ?**  
+Il prend en charge divers formats, notamment les images, le HTML, etc.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose Slides .NET](https://reference.aspose.com/slides/net/)

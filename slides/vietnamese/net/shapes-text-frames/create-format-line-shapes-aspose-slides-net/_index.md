@@ -160,9 +160,12 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và đ�
 Các bước tiếp theo có thể bao gồm khám phá các loại hình dạng khác hoặc tích hợp thế hệ trình bày vào các ứng dụng hiện có của bạn. Hãy thử triển khai các kỹ thuật này trong dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   Aspose.Slides for .NET là một thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   Cài đặt thông qua NuGet, Package Manager Console hoặc .NET CLI như mô tả trong phần thiết lập.
-3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Aspose.Slides for .NET là một thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Cài đặt thông qua NuGet, Package Manager Console hoặc .NET CLI như mô tả trong phần thiết lập.
+
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.

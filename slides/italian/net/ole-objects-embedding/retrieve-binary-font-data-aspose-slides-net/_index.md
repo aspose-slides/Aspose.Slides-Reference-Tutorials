@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Ora hai imparato a estrarre i dati binari dei font dalle presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Questa funzionalità apre numerose possibilità per la gestione e la manipolazione dei font a livello granulare.
 I prossimi passi potrebbero includere l'esplorazione di altre funzionalità di Aspose.Slides, come la manipolazione delle diapositive o la conversione in altri formati. Sperimenta diverse presentazioni e scopri come integrare questa funzionalità nei tuoi progetti.
 ## Sezione FAQ
-1. **Cosa succede se il file della mia presentazione è danneggiato?**
-   - Assicuratevi dell'integrità dei file PPTX prima dell'elaborazione. Utilizzate strumenti come la funzione di riparazione di PowerPoint.
-2. **Posso estrarre i font dalle presentazioni protette da password?**
-   - Sì, ma prima dovrai sbloccarli utilizzando i metodi di decrittazione di Aspose.Slides.
-3. **Come posso gestire più stili di carattere in una singola presentazione?**
-   - Iterare su `fonts` matrice e uso `GetFontBytes()` per ogni stile, secondo necessità.
-4. **Quali sono alcuni possibili errori durante l'estrazione?**
-   - Tra i problemi più comuni rientrano file non trovati, accesso negato o formati di font non supportati.
-5. **Questo processo richiede molte risorse?**
-   - Può dipendere dal numero di caratteri e dalle dimensioni della presentazione; ottimizzare ove possibile.
+
+**Cosa succede se il file della mia presentazione è danneggiato?**  
+Assicuratevi dell'integrità dei file PPTX prima dell'elaborazione. Utilizzate strumenti come la funzione di riparazione di PowerPoint.
+
+**Posso estrarre i font dalle presentazioni protette da password?**  
+Sì, ma prima dovrai sbloccarli utilizzando i metodi di decrittazione di Aspose.Slides.
+
+**Come posso gestire più stili di carattere in una singola presentazione?**  
+Iterare su `fonts` matrice e uso `GetFontBytes()` per ogni stile, secondo necessità.
+
+**Quali sono alcuni possibili errori durante l'estrazione?**  
+Tra i problemi più comuni rientrano file non trovati, accesso negato o formati di font non supportati.
+
+**Questo processo richiede molte risorse?**  
+Può dipendere dal numero di caratteri e dalle dimensioni della presentazione; ottimizzare ove possibile.
+
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Scaricamento**: [Ultime versioni di Aspose.Slides](https://releases.aspose.com/slides/net/)

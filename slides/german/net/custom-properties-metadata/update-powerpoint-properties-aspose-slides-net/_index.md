@@ -172,20 +172,20 @@ Sie haben gelernt, wie Sie PowerPoint-Eigenschaften mit Aspose.Slides für .NET 
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen und eine temporäre Lizenz für längere Tests anfordern.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen und eine temporäre Lizenz für längere Tests anfordern.
 
-2. **Welche Dateiformate unterstützt Aspose.Slides?**
-   - Es unterstützt verschiedene Präsentationsformate, darunter PPTX, ODP und mehr.
+**Welche Dateiformate unterstützt Aspose.Slides?**  
+Es unterstützt verschiedene Präsentationsformate, darunter PPTX, ODP und mehr.
 
-3. **Wie gehe ich mit Lizenzierungsfehlern in meinem Code um?**
-   - Stellen Sie sicher, dass Ihre Lizenzdatei korrekt referenziert und initialisiert ist, bevor Sie Funktionen der Bibliothek verwenden.
+**Wie gehe ich mit Lizenzierungsfehlern in meinem Code um?**  
+Stellen Sie sicher, dass Ihre Lizenzdatei korrekt referenziert und initialisiert ist, bevor Sie Funktionen der Bibliothek verwenden.
 
-4. **Kann ich Aspose.Slides mit anderen .NET-Anwendungen verwenden?**
-   - Ja, es ist mit verschiedenen .NET-Umgebungen wie .NET Core und .NET 5/6 kompatibel.
+**Kann ich Aspose.Slides mit anderen .NET-Anwendungen verwenden?**  
+Ja, es ist mit verschiedenen .NET-Umgebungen wie .NET Core und .NET 5/6 kompatibel.
 
-5. **Wo finde ich ausführlichere Dokumentation zu Aspose.Slides?**
-   - Besuchen Sie die offizielle [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich ausführlichere Dokumentation zu Aspose.Slides?**  
+Besuchen Sie die offizielle [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie mehr unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

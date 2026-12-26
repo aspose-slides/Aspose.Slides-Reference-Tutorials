@@ -173,16 +173,20 @@ with slides.Presentation(input_path) as presentation:
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for Python 用于什么？**
-   - 它是一个用于以编程方式创建、编辑和转换 PowerPoint 演示文稿的库。
-2. **如何获得 Aspose.Slides 许可证？**
-   - 从免费试用开始或通过其购买页面获取临时/完整许可证。
-3. **我可以将幻灯片大小调整为 A4 以外的格式吗？**
-   - 是的，调整 `SlideSizeType` 不同纸张尺寸的参数。
-4. **如果我的演示文稿无法正确调整大小怎么办？**
-   - 确保尺寸计算准确，并且缩放比例设置为“不缩放”内容。
-5. **在哪里可以找到 Aspose.Slides 的其他资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 或他们的支持论坛以获取更多信息和帮助。
+**Aspose.Slides for Python 用于什么？**  
+它是一个用于以编程方式创建、编辑和转换 PowerPoint 演示文稿的库。
+
+**如何获得 Aspose.Slides 许可证？**  
+从免费试用开始或通过其购买页面获取临时/完整许可证。
+
+**我可以将幻灯片大小调整为 A4 以外的格式吗？**  
+是的，调整 `SlideSizeType` 不同纸张尺寸的参数。
+
+**如果我的演示文稿无法正确调整大小怎么办？**  
+确保尺寸计算准确，并且缩放比例设置为“不缩放”内容。
+
+**在哪里可以找到 Aspose.Slides 的其他资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 或他们的支持论坛以获取更多信息和帮助。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose 文档](https://reference.aspose.com/slides/python-net/)

@@ -150,16 +150,21 @@ Bạn đã học cách điều chỉnh chú giải biểu đồ và giá trị t
 Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**  
-   Đây là một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào tôi có thể xin được giấy phép sử dụng Aspose.Slides?**  
-   Bạn có thể nhận được bản dùng thử miễn phí hoặc mua giấy phép thông qua [Trang web Aspose](https://purchase.aspose.com/buy).
-3. **Có thể tự động tạo biểu đồ trong PowerPoint bằng Aspose.Slides không?**  
-   Có, bạn có thể tự động thêm và sửa đổi biểu đồ bằng Aspose.Slides cho .NET.
-4. **Tôi có thể điều chỉnh nhiều biểu đồ cùng lúc không?**  
-   Mặc dù hướng dẫn này tập trung vào các biểu đồ đơn lẻ, nhưng vẫn có thể xử lý hàng loạt bằng cách lặp qua các slide và hình dạng.
-5. **Một số lỗi thường gặp cần lưu ý khi sử dụng Aspose.Slides là gì?**  
-   Đảm bảo thiết lập đường dẫn chính xác cho tài liệu và giấy phép, đồng thời quản lý tài nguyên cẩn thận để tránh rò rỉ bộ nhớ.
+
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào tôi có thể xin được giấy phép sử dụng Aspose.Slides?**  
+Bạn có thể nhận được bản dùng thử miễn phí hoặc mua giấy phép thông qua [Trang web Aspose](https://purchase.aspose.com/buy).
+
+**Có thể tự động tạo biểu đồ trong PowerPoint bằng Aspose.Slides không?**  
+Có, bạn có thể tự động thêm và sửa đổi biểu đồ bằng Aspose.Slides cho .NET.
+
+**Tôi có thể điều chỉnh nhiều biểu đồ cùng lúc không?**  
+Mặc dù hướng dẫn này tập trung vào các biểu đồ đơn lẻ, nhưng vẫn có thể xử lý hàng loạt bằng cách lặp qua các slide và hình dạng.
+
+**Một số lỗi thường gặp cần lưu ý khi sử dụng Aspose.Slides là gì?**  
+Đảm bảo thiết lập đường dẫn chính xác cho tài liệu và giấy phép, đồng thời quản lý tài nguyên cẩn thận để tránh rò rỉ bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

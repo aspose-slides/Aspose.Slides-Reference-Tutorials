@@ -143,16 +143,20 @@ Megtanultad, hogyan állítsd be az Aspose.Slides-t, hogyan kinyerhetsz hamis é
 
 ## GYIK szekció
 
-1. **Ki tudom nyerni a hiperhivatkozásokat egyszerre az összes diáról?**
-   - Igen, ismételje meg az egyes diákat, és alkalmazza ugyanazt a kinyerési logikát.
-2. **Lehetséges módosítani a kibontott linkeket?**
-   - Természetesen! Az Aspose.Slides metódusokkal szükség szerint lecserélheted vagy frissítheted a hiperhivatkozásokat.
-3. **Hogyan kezeljem a hibás linkeket?**
-   - A kinyerés után érvényesítési ellenőrzéseket kell alkalmazni a hibás URL-címek azonosítására és javítására.
-4. **Használható ez a módszer kötegelt feldolgozásban?**
-   - Igen, integrálja a logikát szkriptekbe az automatizált kötegelt feldolgozáshoz.
-5. **Milyen gyakori problémák merülnek fel a hiperhivatkozások kinyerésekor?**
-   - Gyakori kihívások közé tartoznak a helytelen alakindexek és a hozzáférhetetlen fájlok – ügyeljen az elérési utak és az indexek validálására.
+**Ki tudom nyerni a hiperhivatkozásokat egyszerre az összes diáról?**  
+Igen, ismételje meg az egyes diákat, és alkalmazza ugyanazt a kinyerési logikát.
+
+**Lehetséges módosítani a kibontott linkeket?**  
+Természetesen! Az Aspose.Slides metódusokkal szükség szerint lecserélheted vagy frissítheted a hiperhivatkozásokat.
+
+**Hogyan kezeljem a hibás linkeket?**  
+A kinyerés után érvényesítési ellenőrzéseket kell alkalmazni a hibás URL-címek azonosítására és javítására.
+
+**Használható ez a módszer kötegelt feldolgozásban?**  
+Igen, integrálja a logikát szkriptekbe az automatizált kötegelt feldolgozáshoz.
+
+**Milyen gyakori problémák merülnek fel a hiperhivatkozások kinyerésekor?**  
+Gyakori kihívások közé tartoznak a helytelen alakindexek és a hozzáférhetetlen fájlok – ügyeljen az elérési utak és az indexek validálására.
 
 ## Erőforrás
 

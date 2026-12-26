@@ -171,16 +171,21 @@ Pour améliorer davantage vos compétences :
 Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'implémenter cette solution dans vos projets !
 
 ## Section FAQ
-1. **Comment cloner plusieurs diapositives à la fois ?**
-   - Utilisez une boucle pour parcourir les indices de diapositives souhaités et appliquez-les `addClone` pour chacun.
-2. **Puis-je modifier une diapositive clonée avant de l’ajouter à une autre présentation ?**
-   - Oui, manipulez la diapositive à l'aide des méthodes API d'Aspose.Slides avant le clonage.
-3. **Que faire si mes présentations sont dans des formats différents ?**
-   - Assurez des formats cohérents ou convertissez-les selon vos besoins à l'aide des fonctionnalités de conversion d'Aspose.Slides.
-4. **Existe-t-il une limite au nombre de diapositives que je peux cloner ?**
-   - La limite pratique est dictée par la mémoire et les capacités de performance de votre système.
-5. **Comment gérer les exceptions lors du clonage ?**
-   - Utilisez des blocs try-catch autour des opérations critiques pour gérer les erreurs potentielles avec élégance.
+
+**Comment cloner plusieurs diapositives à la fois ?**  
+Utilisez une boucle pour parcourir les indices de diapositives souhaités et appliquez-les `addClone` pour chacun.
+
+**Puis-je modifier une diapositive clonée avant de l’ajouter à une autre présentation ?**  
+Oui, manipulez la diapositive à l'aide des méthodes API d'Aspose.Slides avant le clonage.
+
+**Que faire si mes présentations sont dans des formats différents ?**  
+Assurez des formats cohérents ou convertissez-les selon vos besoins à l'aide des fonctionnalités de conversion d'Aspose.Slides.
+
+**Existe-t-il une limite au nombre de diapositives que je peux cloner ?**  
+La limite pratique est dictée par la mémoire et les capacités de performance de votre système.
+
+**Comment gérer les exceptions lors du clonage ?**  
+Utilisez des blocs try-catch autour des opérations critiques pour gérer les erreurs potentielles avec élégance.
 
 ## Ressources
 - [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

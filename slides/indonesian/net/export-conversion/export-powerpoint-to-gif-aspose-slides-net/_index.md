@@ -138,20 +138,21 @@ Anda kini telah berhasil mempelajari cara mengonversi presentasi PowerPoint menj
 Siap untuk mulai mengonversi? Terapkan langkah-langkah ini dan lihat bagaimana hal itu mengubah presentasi Anda!
 
 ## Bagian FAQ
-1. **Format apa yang didukung Aspose.Slides selain GIF?**
-   - Aspose.Slides mendukung ekspor ke PDF, gambar (JPEG/PNG), HTML, dll.
 
-2. **Bisakah saya menyesuaikan kualitas GIF yang diekspor?**
-   - Ya, modifikasi `TransitionFps` untuk animasi yang lebih halus atau ubah ukuran bingkai untuk kontrol kualitas.
+**Format apa yang didukung Aspose.Slides selain GIF?**  
+Aspose.Slides mendukung ekspor ke PDF, gambar (JPEG/PNG), HTML, dll.
 
-3. **Apakah ada batasan pada slide yang dapat dikonversi?**
-   - Kendala utama adalah sumber daya sistem; presentasi yang lebih besar mungkin memerlukan lebih banyak memori dan daya pemrosesan.
+**Bisakah saya menyesuaikan kualitas GIF yang diekspor?**  
+Ya, modifikasi `TransitionFps` untuk animasi yang lebih halus atau ubah ukuran bingkai untuk kontrol kualitas.
 
-4. **Bagaimana cara saya menangani perizinan untuk proyek jangka panjang?**
-   - Pertimbangkan untuk membeli lisensi komersial dari Aspose untuk memastikan penggunaan tanpa gangguan tanpa batasan uji coba.
+**Apakah ada batasan pada slide yang dapat dikonversi?**  
+Kendala utama adalah sumber daya sistem; presentasi yang lebih besar mungkin memerlukan lebih banyak memori dan daya pemrosesan.
 
-5. **Bisakah fitur ini digunakan dalam aplikasi web?**
-   - Ya, integrasikan ke ASP.NET atau layanan web berbasis .NET lainnya.
+**Bagaimana cara saya menangani perizinan untuk proyek jangka panjang?**  
+Pertimbangkan untuk membeli lisensi komersial dari Aspose untuk memastikan penggunaan tanpa gangguan tanpa batasan uji coba.
+
+**Bisakah fitur ini digunakan dalam aplikasi web?**  
+Ya, integrasikan ke ASP.NET atau layanan web berbasis .NET lainnya.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

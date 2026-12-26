@@ -144,20 +144,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Präsentationsaufgaben we
 
 ## FAQ-Bereich
 
-1. **Wie richte ich Aspose.Slides für Java ein?**
-   - Befolgen Sie die Einrichtungsanweisungen unter „Aspose.Slides für Java einrichten“.
+**Wie richte ich Aspose.Slides für Java ein?**  
+Befolgen Sie die Einrichtungsanweisungen unter „Aspose.Slides für Java einrichten“.
 
-2. **Kann ich Videos aus anderen PPTX-Dateien als PowerPoint 2010 oder höher extrahieren?**
-   - Ja, solange sie eingebettete Videobilder enthalten.
+**Kann ich Videos aus anderen PPTX-Dateien als PowerPoint 2010 oder höher extrahieren?**  
+Ja, solange sie eingebettete Videobilder enthalten.
 
-3. **Welche Dateiformate können extrahiert werden?**
-   - Jedes vom Inhaltstyp des Videoframes unterstützte Format.
+**Welche Dateiformate können extrahiert werden?**  
+Jedes vom Inhaltstyp des Videoframes unterstützte Format.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Videos, die ich aus einer einzelnen Präsentation extrahieren kann?**
-   - Nein, aber die Verarbeitungszeit kann sich mit mehr Videos verlängern.
+**Gibt es eine Begrenzung für die Anzahl der Videos, die ich aus einer einzelnen Präsentation extrahieren kann?**  
+Nein, aber die Verarbeitungszeit kann sich mit mehr Videos verlängern.
 
-5. **Wie gehe ich mit Fehlern beim Schreiben von Videodateien um?**
-   - Verwenden Sie Try-Catch-Blöcke um Dateivorgänge und stellen Sie sicher, dass die Pfade korrekt sind.
+**Wie gehe ich mit Fehlern beim Schreiben von Videodateien um?**  
+Verwenden Sie Try-Catch-Blöcke um Dateivorgänge und stellen Sie sicher, dass die Pfade korrekt sind.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

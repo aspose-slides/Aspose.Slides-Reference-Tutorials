@@ -156,11 +156,15 @@ Du har lärt dig hur man konverterar PPTX-presentationer till TIFF-bilder med hj
 Redo att implementera dessa lösningar? Försök att konvertera några av dina presentationer idag med hjälp av stegen som beskrivs ovan och upplev kraften i Aspose.Slides för Java på nära håll!
 
 ## FAQ-sektion
-1. **Hur väljer jag rätt pixelformat för min TIFF-konvertering?**
-   - Tänk på dina behov gällande bildkvalitet och filstorlek. `Format8bppIndexed` är en bra utgångspunkt.
-2. **Kan jag konvertera presentationer till andra format med hjälp av Aspose.Slides?**
-   - Ja, du kan konvertera till olika format som PDF, PNG, JPEG och mer.
-3. **Vad händer om mina konverterade TIFF-filer är för stora?**
-   - Justera pixelformat eller upplösningsinställningar i `TiffOptions` för mindre filstorlekar.
-4. **Hur hanterar jag undantag under konvertering?**
-   - Implementera try-catch-block för att hantera undantag effektivt.
+
+**Hur väljer jag rätt pixelformat för min TIFF-konvertering?**  
+Tänk på dina behov gällande bildkvalitet och filstorlek. `Format8bppIndexed` är en bra utgångspunkt.
+
+**Kan jag konvertera presentationer till andra format med hjälp av Aspose.Slides?**  
+Ja, du kan konvertera till olika format som PDF, PNG, JPEG och mer.
+
+**Vad händer om mina konverterade TIFF-filer är för stora?**  
+Justera pixelformat eller upplösningsinställningar i `TiffOptions` för mindre filstorlekar.
+
+**Hur hanterar jag undantag under konvertering?**  
+Implementera try-catch-block för att hantera undantag effektivt.

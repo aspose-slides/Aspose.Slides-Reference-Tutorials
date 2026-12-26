@@ -159,16 +159,21 @@ public class ManagePresentationFiles {
 準備好進行下一步了嗎？今天就嘗試在您的專案中實施這些解決方案吧！
 
 ## 常見問題部分
-1. **Aspose.Slides for Java 用於什麼？**
-   - 它是一個以程式設計方式管理 PowerPoint 簡報的函式庫。
-2. **如何有效管理大型簡報？**
-   - 妥善處置物品，分批進行操作。
-3. **我可以複製不同格式的投影片嗎？**
-   - 是的，Aspose.Slides 支援各種演示格式。
-4. **複製投影片時常見的問題有哪些？**
-   - 確保路徑正確且簡報可存取。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和範例。
+
+**Aspose.Slides for Java 用於什麼？**  
+它是一個以程式設計方式管理 PowerPoint 簡報的函式庫。
+
+**如何有效管理大型簡報？**  
+妥善處置物品，分批進行操作。
+
+**我可以複製不同格式的投影片嗎？**  
+是的，Aspose.Slides 支援各種演示格式。
+
+**複製投影片時常見的問題有哪些？**  
+確保路徑正確且簡報可存取。
+
+**在哪裡可以找到更多有關 Aspose.Slides for Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和範例。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)

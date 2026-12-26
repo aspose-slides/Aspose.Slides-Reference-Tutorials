@@ -132,16 +132,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách thiết l�
 Khám phá thêm nhiều tính năng của Aspose.Slides như thêm hoạt ảnh hoặc tích hợp các thành phần đa phương tiện vào slide của bạn. Thử nghiệm với nhiều màu nền khác nhau để xem màu nào phù hợp nhất với đối tượng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của việc thiết lập màu nền cho slide là gì?**
-   - Nó làm tăng sức hấp dẫn về mặt thị giác và có thể truyền tải những chủ đề hoặc cảm xúc cụ thể.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng.
-3. **Làm thế nào để thay đổi màu nền thành màu khác ngoài màu xanh?**
-   - Chỉ cần thay thế `System.Drawing.Color.Blue` với màu sắc bạn mong muốn.
-4. **Có thể thiết lập nền chuyển màu thay vì màu trơn không?**
-   - Có, Aspose.Slides hỗ trợ nhiều kiểu tô khác nhau, bao gồm cả tô màu chuyển sắc.
-5. **Nếu đường dẫn thư mục của tôi không đúng thì sao?**
-   - Đảm bảo các thư mục được chỉ định tồn tại hoặc tạo chúng trước khi lưu tệp.
+
+**Mục đích của việc thiết lập màu nền cho slide là gì?**  
+Nó làm tăng sức hấp dẫn về mặt thị giác và có thể truyền tải những chủ đề hoặc cảm xúc cụ thể.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng.
+
+**Làm thế nào để thay đổi màu nền thành màu khác ngoài màu xanh?**  
+Chỉ cần thay thế `System.Drawing.Color.Blue` với màu sắc bạn mong muốn.
+
+**Có thể thiết lập nền chuyển màu thay vì màu trơn không?**  
+Có, Aspose.Slides hỗ trợ nhiều kiểu tô khác nhau, bao gồm cả tô màu chuyển sắc.
+
+**Nếu đường dẫn thư mục của tôi không đúng thì sao?**  
+Đảm bảo các thư mục được chỉ định tồn tại hoặc tạo chúng trước khi lưu tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

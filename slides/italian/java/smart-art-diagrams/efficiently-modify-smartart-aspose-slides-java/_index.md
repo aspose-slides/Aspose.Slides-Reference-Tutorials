@@ -173,20 +173,20 @@ Pronti a implementare queste soluzioni nei vostri progetti? Provate Aspose.Slide
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Java?**
-   - Aspose.Slides per Java è una libreria che consente agli sviluppatori di creare, modificare e salvare a livello di programmazione le presentazioni di PowerPoint.
+**A cosa serve Aspose.Slides per Java?**  
+Aspose.Slides per Java è una libreria che consente agli sviluppatori di creare, modificare e salvare a livello di programmazione le presentazioni di PowerPoint.
 
-2. **Come faccio a identificare le forme SmartArt nelle mie diapositive?**
-   - Scorrere le forme della diapositiva utilizzando `slide.getShapes()` e controlla se ogni forma è un'istanza di `ISmartArt`.
+**Come faccio a identificare le forme SmartArt nelle mie diapositive?**  
+Scorrere le forme della diapositiva utilizzando `slide.getShapes()` e controlla se ogni forma è un'istanza di `ISmartArt`.
 
-3. **Posso modificare le proprietà del nodo SmartArt come il colore o il testo?**
-   - Sì, Aspose.Slides fornisce metodi per modificare vari aspetti dei nodi SmartArt, tra cui l'aspetto e il contenuto.
+**Posso modificare le proprietà del nodo SmartArt come il colore o il testo?**  
+Sì, Aspose.Slides fornisce metodi per modificare vari aspetti dei nodi SmartArt, tra cui l'aspetto e il contenuto.
 
-4. **Cosa devo fare se la mia presentazione non viene salvata correttamente?**
-   - Assicurati di aver specificato il percorso corretto per la directory di output e che l'applicazione disponga delle autorizzazioni di scrittura per tale posizione.
+**Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
+Assicurati di aver specificato il percorso corretto per la directory di output e che l'applicazione disponga delle autorizzazioni di scrittura per tale posizione.
 
-5. **Come posso ottimizzare le prestazioni durante l'elaborazione di presentazioni di grandi dimensioni?**
-   - Smaltire `Presentation` oggetti non appena non sono più necessari ed esegui il profiling del codice per individuare e risolvere eventuali inefficienze.
+**Come posso ottimizzare le prestazioni durante l'elaborazione di presentazioni di grandi dimensioni?**  
+Smaltire `Presentation` oggetti non appena non sono più necessari ed esegui il profiling del codice per individuare e risolvere eventuali inefficienze.
 
 ## Risorse
 

@@ -140,20 +140,21 @@ Explore further by experimenting with different slide elements, such as images o
 **Ready to enhance your presentation skills?** Dive into Aspose.Slides today and transform how you create slides!
 
 ## FAQ Section (H2)
-1. **How do I customize text color in Aspose.Slides?**
-   - Use the `PortionFormat.FillFormat` property to set the desired fill color for text portions.
 
-2. **Can I add bullet points using Aspose.Slides?**
-   - Yes, configure the `Paragraph.ParagraphFormat.Bullet.Type` and `Paragraph.ParagraphFormat.Bullet.Char` properties.
+**How do I customize text color in Aspose.Slides?**  
+Use the `PortionFormat.FillFormat` property to set the desired fill color for text portions.
 
-3. **Is it possible to format multiple paragraphs at once?**
-   - While individual customization is straightforward, consider looping through paragraphs to apply bulk formatting changes.
+**Can I add bullet points using Aspose.Slides?**  
+Yes, configure the `Paragraph.ParagraphFormat.Bullet.Type` and `Paragraph.ParagraphFormat.Bullet.Char` properties.
 
-4. **How can I handle large presentations efficiently?**
-   - Optimize by minimizing resource-heavy elements and regularly disposing of unused objects.
+**Is it possible to format multiple paragraphs at once?**  
+While individual customization is straightforward, consider looping through paragraphs to apply bulk formatting changes.
 
-5. **Where can I find more examples of Aspose.Slides usage?**
-   - Check out the [Aspose.Slides GitHub repository](https://github.com/aspose-slides/Aspose.Slides-for-.NET) for community-contributed samples.
+**How can I handle large presentations efficiently?**  
+Optimize by minimizing resource-heavy elements and regularly disposing of unused objects.
+
+**Where can I find more examples of Aspose.Slides usage?**  
+Check out the [Aspose.Slides GitHub repository](https://github.com/aspose-slides/Aspose.Slides-for-.NET) for community-contributed samples.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/slides/net/).

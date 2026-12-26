@@ -171,16 +171,21 @@ Becerilerinizi daha da geliştirmek için:
 Bir sonraki adımı atmaya hazır mısınız? Bu çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Birden fazla slaydı aynı anda nasıl kopyalarım?**
-   - İstenilen slayt dizinleri üzerinde yineleme yapmak ve uygulamak için bir döngü kullanın `addClone` Her biri için.
-2. **Klonlanmış bir slaydı başka bir sunuma eklemeden önce düzenleyebilir miyim?**
-   - Evet, klonlamadan önce Aspose.Slides'ın API yöntemlerini kullanarak slaydı düzenleyin.
-3. **Sunumlarım farklı formatlarda olursa ne olur?**
-   - Tutarlı biçimleri sağlayın veya Aspose.Slides'ın dönüştürme özelliklerini kullanarak gerektiği gibi dönüştürün.
-4. **Klonlayabileceğim slayt sayısında bir sınır var mı?**
-   - Pratik sınır, sisteminizin belleği ve performans yetenekleri tarafından belirlenir.
-5. **Klonlama sırasında istisnaları nasıl ele alırım?**
-   - Kritik operasyonlarda olası hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Birden fazla slaydı aynı anda nasıl kopyalarım?**  
+İstenilen slayt dizinleri üzerinde yineleme yapmak ve uygulamak için bir döngü kullanın `addClone` Her biri için.
+
+**Klonlanmış bir slaydı başka bir sunuma eklemeden önce düzenleyebilir miyim?**  
+Evet, klonlamadan önce Aspose.Slides'ın API yöntemlerini kullanarak slaydı düzenleyin.
+
+**Sunumlarım farklı formatlarda olursa ne olur?**  
+Tutarlı biçimleri sağlayın veya Aspose.Slides'ın dönüştürme özelliklerini kullanarak gerektiği gibi dönüştürün.
+
+**Klonlayabileceğim slayt sayısında bir sınır var mı?**  
+Pratik sınır, sisteminizin belleği ve performans yetenekleri tarafından belirlenir.
+
+**Klonlama sırasında istisnaları nasıl ele alırım?**  
+Kritik operasyonlarda olası hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 - [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

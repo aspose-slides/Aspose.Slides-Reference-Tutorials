@@ -151,20 +151,20 @@ Creating a sunburst chart with Aspose.Slides .NET is straightforward once you un
 
 ## FAQ Section
 
-1. **What is a Sunburst Chart?**
-   - A sunburst chart visually represents hierarchical data as concentric rings, ideal for showing relationships between categories.
+**What is a Sunburst Chart?**  
+A sunburst chart visually represents hierarchical data as concentric rings, ideal for showing relationships between categories.
 
-2. **Can I customize the colors of the sunburst chart?**
-   - Yes, Aspose.Slides allows extensive customization, including color schemes for different levels.
+**Can I customize the colors of the sunburst chart?**  
+Yes, Aspose.Slides allows extensive customization, including color schemes for different levels.
 
-3. **Is it possible to integrate a sunburst chart with live data feeds?**
-   - While direct integration isn't available out-of-the-box, you can update the data manually or via scripts.
+**Is it possible to integrate a sunburst chart with live data feeds?**  
+While direct integration isn't available out-of-the-box, you can update the data manually or via scripts.
 
-4. **How do I handle large datasets in a sunburst chart?**
-   - Simplify by aggregating categories and focusing on key hierarchies to maintain readability.
+**How do I handle large datasets in a sunburst chart?**  
+Simplify by aggregating categories and focusing on key hierarchies to maintain readability.
 
-5. **What are some alternatives to Aspose.Slides for creating charts in .NET?**
-   - Other libraries include Microsoft Office Interop, Open XML SDK, and third-party tools like DevExpress or Telerik.
+**What are some alternatives to Aspose.Slides for creating charts in .NET?**  
+Other libraries include Microsoft Office Interop, Open XML SDK, and third-party tools like DevExpress or Telerik.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

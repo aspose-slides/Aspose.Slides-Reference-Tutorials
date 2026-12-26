@@ -140,16 +140,20 @@ You've now learned how to efficiently delete cropped image areas from PowerPoint
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A comprehensive library for managing PowerPoint files programmatically in .NET applications.
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, you can download a free trial to test its features, but it will include watermarks on output files.
-3. **How do I remove a watermark from my presentation?**
-   - Purchase or obtain a temporary license for commercial usage that removes watermarks.
-4. **Is Aspose.Slides compatible with all versions of .NET?**
-   - Yes, it supports various .NET versions; check the official documentation for specifics.
-5. **What should I do if `DeletePictureCroppedAreas` returns null?**
-   - Ensure the shape is a valid `IPictureFrame` and that there are cropped areas to remove.
+**What is Aspose.Slides for .NET?**  
+A comprehensive library for managing PowerPoint files programmatically in .NET applications.
+
+**Can I use Aspose.Slides without a license?**  
+Yes, you can download a free trial to test its features, but it will include watermarks on output files.
+
+**How do I remove a watermark from my presentation?**  
+Purchase or obtain a temporary license for commercial usage that removes watermarks.
+
+**Is Aspose.Slides compatible with all versions of .NET?**  
+Yes, it supports various .NET versions; check the official documentation for specifics.
+
+**What should I do if `DeletePictureCroppedAreas` returns null?**  
+Ensure the shape is a valid `IPictureFrame` and that there are cropped areas to remove.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

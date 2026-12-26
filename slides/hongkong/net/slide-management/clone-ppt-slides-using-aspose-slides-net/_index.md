@@ -134,16 +134,21 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 使用 Aspose.Slides for .NET 複製投影片是一種提高工作效率的強大技術。透過遵循本指南，您可以將此功能無縫整合到您的專案中，並探索 Aspose.Slides 提供的更多功能。準備開始克隆了嗎？在您的下一個演示專案中實施這些步驟！
 
 ## 常見問題部分
-1. **使用 Aspose.Slides 的系統需求是什麼？**
-   - 需要相容的.NET開發環境。
-2. **如何使用 Aspose.Slides 高效處理大型簡報？**
-   - 透過處理物件來優化記憶體使用情況並考慮批次處理投影片。
-3. **我可以一次克隆多張投影片嗎？**
-   - 是的，遍歷幻燈片集合來克隆多張幻燈片。
-4. **如果我複製的幻燈片需要客製化怎麼辦？**
-   - 使用 Aspose.Slides 豐富的 API 功能在複製後修改投影片。
-5. **是否支援不同的演示格式？**
-   - Aspose.Slides 支援多種格式，包括 PPTX 和 PDF。
+
+**使用 Aspose.Slides 的系統需求是什麼？**  
+需要相容的.NET開發環境。
+
+**如何使用 Aspose.Slides 高效處理大型簡報？**  
+透過處理物件來優化記憶體使用情況並考慮批次處理投影片。
+
+**我可以一次克隆多張投影片嗎？**  
+是的，遍歷幻燈片集合來克隆多張幻燈片。
+
+**如果我複製的幻燈片需要客製化怎麼辦？**  
+使用 Aspose.Slides 豐富的 API 功能在複製後修改投影片。
+
+**是否支援不同的演示格式？**  
+Aspose.Slides 支援多種格式，包括 PPTX 和 PDF。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

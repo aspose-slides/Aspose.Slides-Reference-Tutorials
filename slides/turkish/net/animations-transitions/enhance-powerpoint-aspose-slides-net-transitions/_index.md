@@ -165,20 +165,20 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bu geçişleri b
 
 ## SSS Bölümü
 
-1. **Aspose.Slides .NET ne için kullanılır?**
-   - Geliştiricilerin .NET uygulamalarında PowerPoint sunumları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
+**Aspose.Slides .NET ne için kullanılır?**  
+Geliştiricilerin .NET uygulamalarında PowerPoint sunumları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
 
-2. **Aspose.Slides .NET'i nasıl kurabilirim?**
-   - Yukarıda gösterildiği gibi .NET CLI veya NuGet Paket Yöneticisi aracılığıyla ekleyebilirsiniz.
+**Aspose.Slides .NET'i nasıl kurabilirim?**  
+Yukarıda gösterildiği gibi .NET CLI veya NuGet Paket Yöneticisi aracılığıyla ekleyebilirsiniz.
 
-3. **Tüm slaytlara aynı anda geçiş uygulayabilir miyim?**
-   - Evet, tüm slaytlar arasında geçiş yapabilir ve istediğiniz geçişleri programlı olarak uygulayabilirsiniz.
+**Tüm slaytlara aynı anda geçiş uygulayabilir miyim?**  
+Evet, tüm slaytlar arasında geçiş yapabilir ve istediğiniz geçişleri programlı olarak uygulayabilirsiniz.
 
-4. **Slayt geçişlerinde karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları, yazma izinlerinin olmaması veya belirli slaytlar için uyumsuz geçiş türleri yer alır.
+**Slayt geçişlerinde karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları, yazma izinlerinin olmaması veya belirli slaytlar için uyumsuz geçiş türleri yer alır.
 
-5. **Aspose.Slides için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+**Aspose.Slides için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

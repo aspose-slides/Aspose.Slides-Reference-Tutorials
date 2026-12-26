@@ -117,20 +117,20 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Slides
 
 ## FAQ-sektion
 
-1. **Vad händer om den angivna sökvägen inte finns?**
-   - Se till att både källkods- och utdatakatalogerna är korrekt konfigurerade innan du kör koden.
+**Vad händer om den angivna sökvägen inte finns?**  
+Se till att både källkods- och utdatakatalogerna är korrekt konfigurerade innan du kör koden.
 
-2. **Kan jag använda den här funktionen med stora PowerPoint-filer?**
-   - Ja, men överväg att bara ladda nödvändiga bilder för att optimera prestandan.
+**Kan jag använda den här funktionen med stora PowerPoint-filer?**  
+Ja, men överväg att bara ladda nödvändiga bilder för att optimera prestandan.
 
-3. **Hur hanterar jag undantag vid sparning?**
-   - Implementera try-catch-block runt sparoperationen för att hantera potentiella fel effektivt.
+**Hur hanterar jag undantag vid sparning?**  
+Implementera try-catch-block runt sparoperationen för att hantera potentiella fel effektivt.
 
-4. **Finns det något sätt att logga hoppade länkar?**
-   - För närvarande loggar inte Aspose.Slides överhoppade länkar, men du kan implementera anpassad loggning innan du bearbetar varje länk.
+**Finns det något sätt att logga hoppade länkar?**  
+För närvarande loggar inte Aspose.Slides överhoppade länkar, men du kan implementera anpassad loggning innan du bearbetar varje länk.
 
-5. **Kan den här funktionen integreras med andra system?**
-   - Absolut! Överväg att integrera med dokumenthanteringssystem eller automatisera processen inom större applikationer.
+**Kan den här funktionen integreras med andra system?**  
+Absolut! Överväg att integrera med dokumenthanteringssystem eller automatisera processen inom större applikationer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

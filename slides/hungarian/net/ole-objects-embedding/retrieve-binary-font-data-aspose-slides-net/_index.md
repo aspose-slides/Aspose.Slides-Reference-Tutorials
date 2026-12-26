@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Most már elsajátítottad a bináris betűtípusadatok kinyerését PowerPoint-bemutatókból az Aspose.Slides for .NET használatával. Ez a képesség számos lehetőséget nyit meg a betűtípusok részletes kezelésére és manipulálására.
 A következő lépések közé tartozhat az Aspose.Slides további funkcióinak felfedezése, például a diák manipulálása vagy más formátumokba konvertálása. Kísérletezz különböző prezentációkkal, és nézd meg, hogyan integrálhatod ezt a funkciót a projektjeidbe.
 ## GYIK szekció
-1. **Mi van, ha a prezentációs fájlom sérült?**
-   - A PPTX fájlok feldolgozása előtt győződjön meg azok integritásáról. Használjon olyan eszközöket, mint a PowerPoint saját javító funkciója.
-2. **Ki tudom nyerni a betűtípusokat jelszóval védett prezentációkból?**
-   - Igen, de először fel kell oldanod őket az Aspose.Slides dekódolási metódusaival.
-3. **Hogyan kezelhetek több betűtípust egyetlen prezentációban?**
-   - Ismételje át a `fonts` tömb és használat `GetFontBytes()` minden stílushoz, szükség szerint.
-4. **Milyen lehetséges hibák fordulhatnak elő a kitermelés során?**
-   - Gyakori problémák lehetnek a „fájl nem található”, a hozzáférés megtagadva, vagy a nem támogatott betűtípus-formátumok.
-5. **Ez a folyamat erőforrás-igényes?**
-   - Ez függhet a betűtípusok számától és a megjelenítési mérettől; optimalizálj, ahol lehetséges.
+
+**Mi van, ha a prezentációs fájlom sérült?**  
+A PPTX fájlok feldolgozása előtt győződjön meg azok integritásáról. Használjon olyan eszközöket, mint a PowerPoint saját javító funkciója.
+
+**Ki tudom nyerni a betűtípusokat jelszóval védett prezentációkból?**  
+Igen, de először fel kell oldanod őket az Aspose.Slides dekódolási metódusaival.
+
+**Hogyan kezelhetek több betűtípust egyetlen prezentációban?**  
+Ismételje át a `fonts` tömb és használat `GetFontBytes()` minden stílushoz, szükség szerint.
+
+**Milyen lehetséges hibák fordulhatnak elő a kitermelés során?**  
+Gyakori problémák lehetnek a „fájl nem található”, a hozzáférés megtagadva, vagy a nem támogatott betűtípus-formátumok.
+
+**Ez a folyamat erőforrás-igényes?**  
+Ez függhet a betűtípusok számától és a megjelenítési mérettől; optimalizálj, ahol lehetséges.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)
 - **Letöltés**: [Legújabb Aspose.Slides kiadások](https://releases.aspose.com/slides/net/)

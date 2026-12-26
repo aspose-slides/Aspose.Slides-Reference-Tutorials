@@ -121,16 +121,21 @@ Fedezd fel az Aspose.Slides további funkcióit a kiterjedt dokumentációjának
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani a megoldást a következő projektedben, és tárd fel a lehetőségek világát jelszóval védett prezentációkkal!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Pythont?**
-   - Ez egy hatékony könyvtár, amellyel programozott módon hozhat létre, módosíthat és nyithat meg PowerPoint-bemutatókat.
-2. **Hogyan telepíthetem az Aspose.Slides-t a Python környezetembe?**
-   - Használd a pip parancsot: `pip install aspose.slides`.
-3. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elérhető egy ingyenes próbalicenc, amely ideiglenesen teljes hozzáférést biztosít a funkciókhoz.
-4. **Mit tegyek, ha a jelszó nem működik?**
-   - Ellenőrizze a jelszót, és győződjön meg arról, hogy pontosan megegyezik a védelem során beállítottal.
-5. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - Használd a Python memóriakezelési technikáit, például a diák egyenkénti feldolgozását ahelyett, hogy mindent egyszerre betöltenél.
+
+**Mire használják az Aspose.Slides Pythont?**  
+Ez egy hatékony könyvtár, amellyel programozott módon hozhat létre, módosíthat és nyithat meg PowerPoint-bemutatókat.
+
+**Hogyan telepíthetem az Aspose.Slides-t a Python környezetembe?**  
+Használd a pip parancsot: `pip install aspose.slides`.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elérhető egy ingyenes próbalicenc, amely ideiglenesen teljes hozzáférést biztosít a funkciókhoz.
+
+**Mit tegyek, ha a jelszó nem működik?**  
+Ellenőrizze a jelszót, és győződjön meg arról, hogy pontosan megegyezik a védelem során beállítottal.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Használd a Python memóriakezelési technikáit, például a diák egyenkénti feldolgozását ahelyett, hogy mindent egyszerre betöltenél.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

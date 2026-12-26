@@ -158,16 +158,21 @@ Bereit, dies in die Praxis umzusetzen? Experimentieren Sie mit verschiedenen Tex
 ## FAQ-Bereich
 
 ### Häufige Fragen:
-1. **Wie gehe ich beim Ersetzen von Text mit der Groß- und Kleinschreibung um?**
-   - Aspose.Slides führt standardmäßig eine Suche unter Berücksichtigung der Groß- und Kleinschreibung durch. Sie können die Logik jedoch so ändern, dass die Groß- und Kleinschreibung ignoriert wird.
-2. **Kann ich Text in mehreren Präsentationen gleichzeitig ersetzen?**
-   - Ja, durchlaufen Sie Ihre Präsentationsdateien in einer Schleife und wenden Sie dieselbe Logik an.
-3. **Was passiert, wenn mein Platzhalter als Teil eines anderen Wortes erscheint?**
-   - Passen Sie Ihre Suchkriterien an oder verwenden Sie reguläre Ausdrücke für eine präzisere Übereinstimmung.
-4. **Gibt es Unterstützung für das Ersetzen von Bildern anstelle von Text?**
-   - Während sich dieses Tutorial auf Text konzentriert, bietet Aspose.Slides auch APIs zum Verwalten und Ersetzen von Bildern in Präsentationen.
-5. **Wie gehe ich mit Folien ohne Platzhalter um?**
-   - Stellen Sie sicher, dass Ihre Logik Prüfungen auf das Vorhandensein von Platzhaltern umfasst, bevor Sie Ersetzungen versuchen.
+
+**Wie gehe ich beim Ersetzen von Text mit der Groß- und Kleinschreibung um?**  
+Aspose.Slides führt standardmäßig eine Suche unter Berücksichtigung der Groß- und Kleinschreibung durch. Sie können die Logik jedoch so ändern, dass die Groß- und Kleinschreibung ignoriert wird.
+
+**Kann ich Text in mehreren Präsentationen gleichzeitig ersetzen?**  
+Ja, durchlaufen Sie Ihre Präsentationsdateien in einer Schleife und wenden Sie dieselbe Logik an.
+
+**Was passiert, wenn mein Platzhalter als Teil eines anderen Wortes erscheint?**  
+Passen Sie Ihre Suchkriterien an oder verwenden Sie reguläre Ausdrücke für eine präzisere Übereinstimmung.
+
+**Gibt es Unterstützung für das Ersetzen von Bildern anstelle von Text?**  
+Während sich dieses Tutorial auf Text konzentriert, bietet Aspose.Slides auch APIs zum Verwalten und Ersetzen von Bildern in Präsentationen.
+
+**Wie gehe ich mit Folien ohne Platzhalter um?**  
+Stellen Sie sicher, dass Ihre Logik Prüfungen auf das Vorhandensein von Platzhaltern umfasst, bevor Sie Ersetzungen versuchen.
 
 ## Ressourcen
 

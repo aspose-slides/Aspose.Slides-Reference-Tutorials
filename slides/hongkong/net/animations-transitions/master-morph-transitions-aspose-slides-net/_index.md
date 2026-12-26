@@ -149,16 +149,21 @@ presentation.Save(outputDir + "presentation-out.pptx", SaveFormat.Pptx);
 準備好嘗試了嗎？在您的下一個專案中實施這些變更！
 
 ## 常見問題部分
-1. **PowerPoint 中的變形切換是什麼？**
-   - 根據特定標準（例如文字或形狀）將元素從一張投影片平滑動畫到另一張投影片的過渡。
-2. **如何將過渡效果應用於多張幻燈片？**
-   - 循環遍歷每張投影片並使用上面提供的類似程式碼片段單獨設定過渡類型。
-3. **Aspose.Slides 可以處理其他類型的 PowerPoint 檔案嗎？**
-   - 是的，它支援各種格式，包括 PPTX、PDF 和影像匯出。
-4. **使用 Aspose.Slides for .NET 需要付費嗎？**
-   - 可以免費試用，但長期使用則需要購買許可證。
-5. **如何解決 Aspose.Slides 的錯誤？**
-   - 檢查 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 了解常見問題和解決方案或查閱文件。
+
+**PowerPoint 中的變形切換是什麼？**  
+根據特定標準（例如文字或形狀）將元素從一張投影片平滑動畫到另一張投影片的過渡。
+
+**如何將過渡效果應用於多張幻燈片？**  
+循環遍歷每張投影片並使用上面提供的類似程式碼片段單獨設定過渡類型。
+
+**Aspose.Slides 可以處理其他類型的 PowerPoint 檔案嗎？**  
+是的，它支援各種格式，包括 PPTX、PDF 和影像匯出。
+
+**使用 Aspose.Slides for .NET 需要付費嗎？**  
+可以免費試用，但長期使用則需要購買許可證。
+
+**如何解決 Aspose.Slides 的錯誤？**  
+檢查 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 了解常見問題和解決方案或查閱文件。
 
 ## 資源
 - **文件**：https://reference.aspose.com/slides/net/

@@ -136,20 +136,20 @@ Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto!
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo del recupero degli Office Interop Shape ID?**
-   - Per identificare e manipolare in modo univoco le forme all'interno di una presentazione PowerPoint tramite programmazione.
+**Qual è lo scopo del recupero degli Office Interop Shape ID?**  
+Per identificare e manipolare in modo univoco le forme all'interno di una presentazione PowerPoint tramite programmazione.
 
-2. **Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides per Java?**
-   - Utilizzare tecniche efficienti di gestione della memoria e smaltire le risorse tempestivamente.
+**Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides per Java?**  
+Utilizzare tecniche efficienti di gestione della memoria e smaltire le risorse tempestivamente.
 
-3. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per una valutazione estesa.
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per una valutazione estesa.
 
-4. **Quali sono alcuni problemi comuni durante la configurazione di Aspose.Slides?**
-   - Dipendenze errate nella configurazione della build e mancata corrispondenza delle versioni tra JDK e Aspose.Slides.
+**Quali sono alcuni problemi comuni durante la configurazione di Aspose.Slides?**  
+Dipendenze errate nella configurazione della build e mancata corrispondenza delle versioni tra JDK e Aspose.Slides.
 
-5. **Come posso integrare Aspose.Slides in un'applicazione Java esistente?**
-   - Aggiungere la libreria come dipendenza tramite Maven, Gradle o download diretto, quindi inizializzare `Presentation` classe con i tuoi file.
+**Come posso integrare Aspose.Slides in un'applicazione Java esistente?**  
+Aggiungere la libreria come dipendenza tramite Maven, Gradle o download diretto, quindi inizializzare `Presentation` classe con i tuoi file.
 
 ## Risorse
 

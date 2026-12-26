@@ -101,16 +101,22 @@ Anda telah mempelajari cara menggunakan Aspose.Slides for .NET untuk menyusun ul
 ### Langkah Berikutnya
 Jelajahi lebih jauh dengan bereksperimen dengan teknik manipulasi bentuk lain atau mengintegrasikan pustaka ke dalam sistem manajemen presentasi yang lebih besar.
 ## Bagian FAQ
-1. **Bisakah saya menyusun ulang bentuk dalam urutan tertentu?**
-   - Ya, gunakan `Reorder` metode untuk menentukan posisi yang tepat untuk setiap bentuk.
-2. **Bagaimana jika saya mengalami masalah kinerja dengan presentasi besar?**
-   - Optimalkan kode dengan mengelola memori dan pemrosesan secara efisien.
-3. **Bagaimana cara menangani tata letak slide yang berbeda?**
-   - Akses slide tertentu menggunakan indeks atau namanya sebelum menerapkan perubahan.
-4. **Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Ya, ini mendukung berbagai skenario integrasi seperti presentasi berbasis data.
-5. **Di mana saya dapat menemukan lebih banyak contoh manipulasi bentuk?**
-   - Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
+
+**Bisakah saya menyusun ulang bentuk dalam urutan tertentu?**  
+Ya, gunakan `Reorder` metode untuk menentukan posisi yang tepat untuk setiap bentuk.
+
+**Bagaimana jika saya mengalami masalah kinerja dengan presentasi besar?**  
+Optimalkan kode dengan mengelola memori dan pemrosesan secara efisien.
+
+**Bagaimana cara menangani tata letak slide yang berbeda?**  
+Akses slide tertentu menggunakan indeks atau namanya sebelum menerapkan perubahan.
+
+**Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Ya, ini mendukung berbagai skenario integrasi seperti presentasi berbasis data.
+
+**Di mana saya dapat menemukan lebih banyak contoh manipulasi bentuk?**  
+Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
+
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh:** [Rilis Aspose.Slides](https://releases.aspose.com/slides/net/)

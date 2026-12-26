@@ -123,16 +123,21 @@ En este tutorial, hemos explorado cómo guardar presentaciones y archivos de lis
 **Próximos pasos:** ¡Pruebe implementar una aplicación completa que automatice todo su flujo de trabajo de presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para gestionar presentaciones en varios formatos utilizando Python.
-2. **¿Cómo configuro Aspose.Slides en mi máquina?**
-   - Instalar a través de pip y seguir los pasos de licencia detallados anteriormente.
-3. **¿Puedo guardar una presentación en diferentes formatos?**
-   - Sí, explorar `slides.export.SaveFormat` para las opciones admitidas.
-4. **¿Qué pasa si mi directorio no existe al enumerar archivos?**
-   - Maneje excepciones usando bloques try-except para administrar los errores con elegancia.
-5. **¿Existen implicaciones en el rendimiento al guardar presentaciones grandes con frecuencia?**
-   - Considere optimizar las operaciones de archivos y administrar los recursos de manera eficaz para minimizar el impacto.
+
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para gestionar presentaciones en varios formatos utilizando Python.
+
+**¿Cómo configuro Aspose.Slides en mi máquina?**  
+Instalar a través de pip y seguir los pasos de licencia detallados anteriormente.
+
+**¿Puedo guardar una presentación en diferentes formatos?**  
+Sí, explorar `slides.export.SaveFormat` para las opciones admitidas.
+
+**¿Qué pasa si mi directorio no existe al enumerar archivos?**  
+Maneje excepciones usando bloques try-except para administrar los errores con elegancia.
+
+**¿Existen implicaciones en el rendimiento al guardar presentaciones grandes con frecuencia?**  
+Considere optimizar las operaciones de archivos y administrar los recursos de manera eficaz para minimizar el impacto.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Dengan mengintegrasikan Aspose.Slides for .NET ke dalam proyek Anda, Anda dapat mengelola presentasi dengan font khusus secara efisien dan mengekspornya dengan mudah ke berbagai format. Tutorial ini telah membekali Anda dengan pengetahuan untuk memuat presentasi dengan font default tertentu dan membuat thumbnail atau mengonversi file ke PDF/XPS.
 **Langkah Berikutnya**: Jelajahi fitur-fitur tambahan Aspose.Slides seperti animasi slide dan integrasi multimedia. Bereksperimenlah dengan berbagai konfigurasi untuk menyesuaikan proses manajemen presentasi Anda lebih lanjut.
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani font yang hilang saat memuat presentasi?**
-   - Menggunakan `LoadOptions` untuk menentukan font fallback default, memastikan konsistensi bahkan jika font tertentu tidak tersedia.
-2. **Bisakah saya mengekspor slide satu per satu sebagai gambar?**
-   - Ya, gunakan `GetThumbnail` metode untuk setiap slide yang ingin diekspor.
-3. **Format apa saja yang dapat digunakan Aspose.Slides untuk mengekspor presentasi?**
-   - Selain PDF dan XPS, ia mendukung ekspor ke format gambar seperti PNG, JPEG, dan BMP.
-4. **Bagaimana cara memastikan gambar mini berkualitas tinggi?**
-   - Sesuaikan dimensi di `GetThumbnail` untuk gambar beresolusi lebih tinggi.
-5. **Apakah ada batasan ukuran file atau jumlah slide saat menggunakan Aspose.Slides?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan file yang lebih besar; optimalkan sebagaimana mestinya.
+
+**Bagaimana cara menangani font yang hilang saat memuat presentasi?**  
+Menggunakan `LoadOptions` untuk menentukan font fallback default, memastikan konsistensi bahkan jika font tertentu tidak tersedia.
+
+**Bisakah saya mengekspor slide satu per satu sebagai gambar?**  
+Ya, gunakan `GetThumbnail` metode untuk setiap slide yang ingin diekspor.
+
+**Format apa saja yang dapat digunakan Aspose.Slides untuk mengekspor presentasi?**  
+Selain PDF dan XPS, ia mendukung ekspor ke format gambar seperti PNG, JPEG, dan BMP.
+
+**Bagaimana cara memastikan gambar mini berkualitas tinggi?**  
+Sesuaikan dimensi di `GetThumbnail` untuk gambar beresolusi lebih tinggi.
+
+**Apakah ada batasan ukuran file atau jumlah slide saat menggunakan Aspose.Slides?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan file yang lebih besar; optimalkan sebagaimana mestinya.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/net/)

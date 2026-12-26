@@ -145,16 +145,21 @@ Opanowanie normalnej konfiguracji stanu widoku z Aspose.Slides poprawia sposób 
 **Następne kroki:** Poznaj więcej opcji dostosowywania w Aspose.Slides lub zintegruj te techniki z istniejącymi projektami, aby zwiększyć zaangażowanie użytkowników i przejrzystość.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową lub zakupioną licencję, aby odblokować pełne funkcje.
-3. **Jakie są najczęstsze problemy podczas konfigurowania właściwości widoku?**
-   - Upewnij się, że ścieżka prezentacji jest prawidłowa i zawsze pozbywaj się jej `Presentation` obiekty, aby uniknąć wycieków pamięci.
-4. **Jak rozwiązywać problemy z wyświetlaniem prezentacji?**
-   - Sprawdź dokładnie ustawienia zastosowane do wyświetlania właściwości i przetestuj je na różnych urządzeniach, aby zapewnić spójność.
-5. **Czy Aspose.Slides można zintegrować z innymi systemami?**
-   - Tak, oferuje rozbudowane interfejsy API, które można stosować w połączeniu z bazami danych, usługami sieciowymi lub niestandardowymi aplikacjami.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową lub zakupioną licencję, aby odblokować pełne funkcje.
+
+**Jakie są najczęstsze problemy podczas konfigurowania właściwości widoku?**  
+Upewnij się, że ścieżka prezentacji jest prawidłowa i zawsze pozbywaj się jej `Presentation` obiekty, aby uniknąć wycieków pamięci.
+
+**Jak rozwiązywać problemy z wyświetlaniem prezentacji?**  
+Sprawdź dokładnie ustawienia zastosowane do wyświetlania właściwości i przetestuj je na różnych urządzeniach, aby zapewnić spójność.
+
+**Czy Aspose.Slides można zintegrować z innymi systemami?**  
+Tak, oferuje rozbudowane interfejsy API, które można stosować w połączeniu z bazami danych, usługami sieciowymi lub niestandardowymi aplikacjami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

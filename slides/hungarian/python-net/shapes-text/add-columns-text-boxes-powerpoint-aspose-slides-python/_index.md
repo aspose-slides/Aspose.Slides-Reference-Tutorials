@@ -140,16 +140,20 @@ További kutatás céljából érdemes lehet kipróbálni az Aspose.Slides álta
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez Pythonban.
-2. **Használhatok oszlopokat több dián egyszerre?**
-   - Minden szövegdoboz diánként külön konfigurálható.
-3. **Hogyan kezeljem a nagy szövegeket korlátozott hellyel?**
-   - Módosítsa az oszlopszámot és a térközt a szöveg tárolón belüli áramlásának optimalizálásához.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-   - Telepítési hibák, elérési út helytelen konfigurációja vagy verzióinkompatibilitások előfordulhatnak.
-5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**
-   - Fizetés [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/python-net/) és támogató fórumok.
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez Pythonban.
+
+**Használhatok oszlopokat több dián egyszerre?**  
+Minden szövegdoboz diánként külön konfigurálható.
+
+**Hogyan kezeljem a nagy szövegeket korlátozott hellyel?**  
+Módosítsa az oszlopszámot és a térközt a szöveg tárolón belüli áramlásának optimalizálásához.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+Telepítési hibák, elérési út helytelen konfigurációja vagy verzióinkompatibilitások előfordulhatnak.
+
+**Hol találok további forrásokat az Aspose.Slides for Python témában?**  
+Fizetés [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/python-net/) és támogató fórumok.
 
 ## Erőforrás
 

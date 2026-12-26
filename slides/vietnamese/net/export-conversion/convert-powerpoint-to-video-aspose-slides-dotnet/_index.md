@@ -143,20 +143,20 @@ Sẵn sàng để tiến xa hơn? Hãy triển khai chuyển đổi này trong d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**
-   - Đây là thư viện cho phép lập trình các bài thuyết trình PowerPoint, bao gồm chuyển đổi slide sang định dạng video.
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là thư viện cho phép lập trình các bài thuyết trình PowerPoint, bao gồm chuyển đổi slide sang định dạng video.
 
-2. **Làm thế nào để điều chỉnh tốc độ khung hình cho video đầu ra?**
-   - Thay đổi `FPS` hằng số trong mã của bạn để thiết lập các tốc độ khung hình khác nhau.
+**Làm thế nào để điều chỉnh tốc độ khung hình cho video đầu ra?**  
+Thay đổi `FPS` hằng số trong mã của bạn để thiết lập các tốc độ khung hình khác nhau.
 
-3. **Aspose.Slides có thể xử lý các bài thuyết trình lớn mà không gặp vấn đề về hiệu suất không?**
-   - Có, với kỹ thuật quản lý bộ nhớ và xử lý hàng loạt phù hợp.
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn mà không gặp vấn đề về hiệu suất không?**  
+Có, với kỹ thuật quản lý bộ nhớ và xử lý hàng loạt phù hợp.
 
-4. **Tôi có cần giấy phép để sử dụng tất cả các tính năng của Aspose.Slides không?**
-   - Bản dùng thử miễn phí chỉ cho phép sử dụng một số chức năng hạn chế; để có quyền truy cập đầy đủ, cần phải mua giấy phép tạm thời hoặc giấy phép đã mua.
+**Tôi có cần giấy phép để sử dụng tất cả các tính năng của Aspose.Slides không?**  
+Bản dùng thử miễn phí chỉ cho phép sử dụng một số chức năng hạn chế; để có quyền truy cập đầy đủ, cần phải mua giấy phép tạm thời hoặc giấy phép đã mua.
 
-5. **Làm thế nào để tích hợp chức năng chuyển đổi video này vào các hệ thống khác?**
-   - Xuất các khung hình đã tạo và sử dụng các công cụ chỉnh sửa video hoặc API để biên dịch chúng thành video trong quy trình làm việc hiện tại của bạn.
+**Làm thế nào để tích hợp chức năng chuyển đổi video này vào các hệ thống khác?**  
+Xuất các khung hình đã tạo và sử dụng các công cụ chỉnh sửa video hoặc API để biên dịch chúng thành video trong quy trình làm việc hiện tại của bạn.
 
 ## Tài nguyên
 

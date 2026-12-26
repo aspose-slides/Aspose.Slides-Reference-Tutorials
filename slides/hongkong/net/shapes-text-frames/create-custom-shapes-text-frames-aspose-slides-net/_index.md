@@ -130,8 +130,9 @@ ellipse.TextFrame.Text = "Your Text Here";
 為了進一步探索 Aspose.Slides 的功能，請考慮深入研究其全面的文件或嘗試幻燈片過渡和動畫等其他功能。
 
 ## 常見問題部分
-1. **我可以在商業專案中使用 Aspose.Slides for .NET 嗎？**
-   - 是的，但您需要獲得適當的商業使用許可證。
-   
-2. **修改後如何儲存簡報？**
-   - 使用`presentation.Save(“filename.pptx\
+
+**我可以在商業專案中使用 Aspose.Slides for .NET 嗎？**  
+是的，但您需要獲得適當的商業使用許可證。
+
+**修改後如何儲存簡報？**  
+使用`presentation.Save(“filename.pptx\

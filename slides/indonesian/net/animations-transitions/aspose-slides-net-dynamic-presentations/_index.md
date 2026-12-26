@@ -143,16 +143,21 @@ Anda kini telah menguasai cara menambahkan slide, mengelola bagian, dan menerapk
 Jelajahi lebih jauh fungsi Aspose.Slides dengan menyelami [dokumentasi](https://reference.aspose.com/slides/net/)Bereksperimenlah dengan berbagai tata letak, jenis media, dan transisi untuk menyempurnakan desain presentasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya menambahkan beberapa bagian dalam satu slide?**
-   Ya, Anda dapat mengaitkan beberapa slide dengan satu bagian menggunakan `AddSection`.
-2. **Format apa yang didukung Aspose.Slides selain PPTX?**
-   Mendukung berbagai format termasuk PPT, ODP, dan PDF.
-3. **Bagaimana cara mengubah tata letak slide yang ada?**
-   Anda dapat mengubah tata letak slide menggunakan koleksi LayoutSlide di objek presentasi Anda.
-4. **Dapatkah saya menggunakan Aspose.Slides untuk memproses presentasi secara batch?**
-   Tentu saja, ia dirancang untuk menangani operasi massal secara efisien.
-5. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   Pertimbangkan untuk mengajukan lisensi sementara atau memperbarui lisensi yang sudah ada melalui [Portal pembelian Aspose](https://purchase.aspose.com/buy).
+
+**Bisakah saya menambahkan beberapa bagian dalam satu slide?**  
+Ya, Anda dapat mengaitkan beberapa slide dengan satu bagian menggunakan `AddSection`.
+
+**Format apa yang didukung Aspose.Slides selain PPTX?**  
+Mendukung berbagai format termasuk PPT, ODP, dan PDF.
+
+**Bagaimana cara mengubah tata letak slide yang ada?**  
+Anda dapat mengubah tata letak slide menggunakan koleksi LayoutSlide di objek presentasi Anda.
+
+**Dapatkah saya menggunakan Aspose.Slides untuk memproses presentasi secara batch?**  
+Tentu saja, ia dirancang untuk menangani operasi massal secara efisien.
+
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Pertimbangkan untuk mengajukan lisensi sementara atau memperbarui lisensi yang sudah ada melalui [Portal pembelian Aspose](https://purchase.aspose.com/buy).
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi lebih lanjut di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

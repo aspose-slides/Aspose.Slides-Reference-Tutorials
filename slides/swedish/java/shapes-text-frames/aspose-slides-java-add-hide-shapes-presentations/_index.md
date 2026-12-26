@@ -164,16 +164,21 @@ Du har nu lärt dig hur du lägger till och döljer former programmatiskt med As
 Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett bibliotek som gör det möjligt för Java-utvecklare att skapa, modifiera och konvertera PowerPoint-presentationer.
-2. **Hur lägger jag till anpassade former i mina bilder?**
-   - Använd `addAutoShape` metod med olika `ShapeType` enums för att lägga till olika former.
-3. **Kan jag dynamiskt dölja former baserat på villkor?**
-   - Ja, genom att använda alternativ text och kontrollera den mot specifika villkor i din kod.
-4. **Vilka är några vanliga problem när man sparar presentationer?**
-   - Se till att utdatakatalogen är korrekt angiven och skrivbar.
-5. **Hur kan jag hantera prestanda med stora presentationer?**
-   - Optimera formrendering och hantera minne effektivt för att bibehålla jämn prestanda.
+
+**Vad är Aspose.Slides för Java?**  
+Ett bibliotek som gör det möjligt för Java-utvecklare att skapa, modifiera och konvertera PowerPoint-presentationer.
+
+**Hur lägger jag till anpassade former i mina bilder?**  
+Använd `addAutoShape` metod med olika `ShapeType` enums för att lägga till olika former.
+
+**Kan jag dynamiskt dölja former baserat på villkor?**  
+Ja, genom att använda alternativ text och kontrollera den mot specifika villkor i din kod.
+
+**Vilka är några vanliga problem när man sparar presentationer?**  
+Se till att utdatakatalogen är korrekt angiven och skrivbar.
+
+**Hur kan jag hantera prestanda med stora presentationer?**  
+Optimera formrendering och hantera minne effektivt för att bibehålla jämn prestanda.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

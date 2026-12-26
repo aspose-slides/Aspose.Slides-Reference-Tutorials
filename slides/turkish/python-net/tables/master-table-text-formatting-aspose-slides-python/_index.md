@@ -230,8 +230,8 @@ Sonraki adımlar arasında farklı tablo düzenleri, şekil stilleri denemek ve 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Python'u nasıl kurarım?**
-   - Kullanmak `pip install aspose.slides` ortamınızı hızlı bir şekilde kurmak için.
+**Aspose.Slides Python'u nasıl kurarım?**  
+Kullanmak `pip install aspose.slides` ortamınızı hızlı bir şekilde kurmak için.
 
-2. **Şekillerin içindeki metni biçimlendirebilir miyim?**
-   - Evet, önemli noktaları vurgulamak için çeşitli şekillerde metin ekleyebilir ve biçimlendirebilirsiniz.
+**Şekillerin içindeki metni biçimlendirebilir miyim?**  
+Evet, önemli noktaları vurgulamak için çeşitli şekillerde metin ekleyebilir ve biçimlendirebilirsiniz.

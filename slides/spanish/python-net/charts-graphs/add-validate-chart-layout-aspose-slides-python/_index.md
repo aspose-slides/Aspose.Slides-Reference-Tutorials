@@ -152,16 +152,20 @@ Como próximos pasos, considere explorar otras funciones de Aspose.Slides o inte
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita y explorar las capacidades de la biblioteca.
-2. **¿Qué tipos de gráficos admite Aspose.Slides?**
-   - Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de columnas agrupadas, circulares, de líneas, de barras y más.
-3. **¿Cómo manejo las excepciones durante la validación de gráficos?**
-   - Implemente bloques try-except alrededor del método de validación para detectar y gestionar cualquier error con elegancia.
-4. **¿Es posible personalizar aún más la apariencia del gráfico?**
-   - ¡Por supuesto! Aspose.Slides permite una amplia personalización de elementos de gráficos, como colores, fuentes y estilos.
-5. **¿Puedo exportar gráficos en formatos distintos a PPTX?**
-   - Sí, Aspose.Slides admite múltiples formatos de archivos, incluidos PDF, SVG y archivos de imagen como PNG o JPEG.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita y explorar las capacidades de la biblioteca.
+
+**¿Qué tipos de gráficos admite Aspose.Slides?**  
+Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de columnas agrupadas, circulares, de líneas, de barras y más.
+
+**¿Cómo manejo las excepciones durante la validación de gráficos?**  
+Implemente bloques try-except alrededor del método de validación para detectar y gestionar cualquier error con elegancia.
+
+**¿Es posible personalizar aún más la apariencia del gráfico?**  
+¡Por supuesto! Aspose.Slides permite una amplia personalización de elementos de gráficos, como colores, fuentes y estilos.
+
+**¿Puedo exportar gráficos en formatos distintos a PPTX?**  
+Sí, Aspose.Slides admite múltiples formatos de archivos, incluidos PDF, SVG y archivos de imagen como PNG o JPEG.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

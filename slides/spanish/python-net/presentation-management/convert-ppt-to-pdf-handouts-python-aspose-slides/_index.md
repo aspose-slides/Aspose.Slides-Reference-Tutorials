@@ -151,20 +151,20 @@ Considere explorar más características de Aspose.Slides o integrar esta funcio
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo convierto varias presentaciones a la vez?**
-   - Recorra un directorio que contiene sus presentaciones y aplique la función de conversión a cada archivo.
+**¿Cómo convierto varias presentaciones a la vez?**  
+Recorra un directorio que contiene sus presentaciones y aplique la función de conversión a cada archivo.
 
-2. **¿Puedo personalizar más que sólo el diseño de la diapositiva?**
-   - Sí, Aspose.Slides permite varias opciones de personalización, incluidas fuentes, colores y marcas de agua.
+**¿Puedo personalizar más que sólo el diseño de la diapositiva?**  
+Sí, Aspose.Slides permite varias opciones de personalización, incluidas fuentes, colores y marcas de agua.
 
-3. **¿Qué pasa si mi presentación contiene elementos multimedia?**
-   - Los archivos multimedia normalmente se convierten en representaciones de imágenes dentro del PDF.
+**¿Qué pasa si mi presentación contiene elementos multimedia?**  
+Los archivos multimedia normalmente se convierten en representaciones de imágenes dentro del PDF.
 
-4. **¿Hay alguna forma de obtener una vista previa del documento antes de guardarlo?**
-   - Si bien Aspose.Slides no admite vistas previas directamente, puedes guardar resultados intermedios para su revisión.
+**¿Hay alguna forma de obtener una vista previa del documento antes de guardarlo?**  
+Si bien Aspose.Slides no admite vistas previas directamente, puedes guardar resultados intermedios para su revisión.
 
-5. **¿Cómo manejo presentaciones con formato complejo?**
-   - Pruebe primero el proceso de conversión en muestras pequeñas y ajuste la configuración según sea necesario.
+**¿Cómo manejo presentaciones con formato complejo?**  
+Pruebe primero el proceso de conversión en muestras pequeñas y ajuste la configuración según sea necesario.
 
 ## Recursos
 

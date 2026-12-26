@@ -149,20 +149,20 @@ Probieren Sie es aus und sehen Sie, wie diese Funktion Ihren Arbeitsablauf optim
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit nicht unterstützten Dateiformaten um?**
-   - Stellen Sie sicher, dass das Präsentationsformat unterstützt wird, indem Sie Folgendes überprüfen: [Asposes Dokumentation](https://reference.aspose.com/slides/net/).
+**Wie gehe ich mit nicht unterstützten Dateiformaten um?**  
+Stellen Sie sicher, dass das Präsentationsformat unterstützt wird, indem Sie Folgendes überprüfen: [Asposes Dokumentation](https://reference.aspose.com/slides/net/).
 
-2. **Kann ich Folien einzeln aktualisieren?**
-   - In diesem Lernprogramm liegt der Schwerpunkt auf Eigenschaften auf Dokumentebene, Sie können jedoch einzelne Folien mithilfe von Aspose.Slides-Methoden bearbeiten.
+**Kann ich Folien einzeln aktualisieren?**  
+In diesem Lernprogramm liegt der Schwerpunkt auf Eigenschaften auf Dokumentebene, Sie können jedoch einzelne Folien mithilfe von Aspose.Slides-Methoden bearbeiten.
 
-3. **Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**
-   - Die kostenlose Testversion bietet den vollen Funktionsumfang, kann aber mit einem Evaluierungswasserzeichen versehen sein. Erwägen Sie den Erwerb einer temporären oder permanenten Lizenz für den produktiven Einsatz.
+**Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**  
+Die kostenlose Testversion bietet den vollen Funktionsumfang, kann aber mit einem Evaluierungswasserzeichen versehen sein. Erwägen Sie den Erwerb einer temporären oder permanenten Lizenz für den produktiven Einsatz.
 
-4. **Wie löse ich Installationsprobleme mit NuGet-Paketen?**
-   - Stellen Sie sicher, dass Ihr Projekt auf eine kompatible Version des .NET-Frameworks abzielt und dass Sie über Internetzugang verfügen, um auf die NuGet-Repositorys zuzugreifen.
+**Wie löse ich Installationsprobleme mit NuGet-Paketen?**  
+Stellen Sie sicher, dass Ihr Projekt auf eine kompatible Version des .NET-Frameworks abzielt und dass Sie über Internetzugang verfügen, um auf die NuGet-Repositorys zuzugreifen.
 
-5. **Kann Aspose.Slides in Webanwendungen integriert werden?**
-   - Ja, es kann sowohl in Desktop- als auch in Webumgebungen in ASP.NET-Projekten verwendet werden.
+**Kann Aspose.Slides in Webanwendungen integriert werden?**  
+Ja, es kann sowohl in Desktop- als auch in Webumgebungen in ASP.NET-Projekten verwendet werden.
 
 ## Ressourcen
 

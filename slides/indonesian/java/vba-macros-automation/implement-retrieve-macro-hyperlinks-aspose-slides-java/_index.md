@@ -148,16 +148,21 @@ Saat menggunakan Aspose.Slides untuk Java, pertimbangkan hal berikut untuk mengo
 Dalam tutorial ini, kami mengeksplorasi cara menambahkan dan mengambil hyperlink makro menggunakan Aspose.Slides untuk Java. Dengan mengikuti langkah-langkah ini, Anda dapat membuat presentasi interaktif dan dinamis yang meningkatkan keterlibatan pengguna. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur-fitur tambahan Aspose.Slides atau mengintegrasikannya dengan sistem lain.
 
 ## Bagian FAQ
-1. **Apa itu hyperlink makro?**
-   - Hyperlink makro memicu kode tertentu saat diklik dalam presentasi.
-2. **Bagaimana cara mengubah ukuran dan posisi bentuk di slide saya?**
-   - Gunakan `addAutoShape` parameter metode untuk menyesuaikan dimensi dan posisi.
-3. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, tetapi pastikan Anda mengikuti praktik terbaik untuk manajemen memori.
-4. **Bagaimana jika saya mengalami kesalahan saat mengatur hyperlink?**
-   - Periksa apakah bentuk Anda ditambahkan dengan benar dan nama makronya ada.
-5. **Bagaimana saya dapat mempelajari lebih lanjut tentang fitur-fitur lanjutan Aspose.Slides?**
-   - Mengeksplorasi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan referensi API.
+
+**Apa itu hyperlink makro?**  
+Hyperlink makro memicu kode tertentu saat diklik dalam presentasi.
+
+**Bagaimana cara mengubah ukuran dan posisi bentuk di slide saya?**  
+Gunakan `addAutoShape` parameter metode untuk menyesuaikan dimensi dan posisi.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, tetapi pastikan Anda mengikuti praktik terbaik untuk manajemen memori.
+
+**Bagaimana jika saya mengalami kesalahan saat mengatur hyperlink?**  
+Periksa apakah bentuk Anda ditambahkan dengan benar dan nama makronya ada.
+
+**Bagaimana saya dapat mempelajari lebih lanjut tentang fitur-fitur lanjutan Aspose.Slides?**  
+Mengeksplorasi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**Panduan lengkap untuk menggunakan Aspose.Slides untuk Java: [Dokumentasi Resmi](https://reference.aspose.com/slides/java/)

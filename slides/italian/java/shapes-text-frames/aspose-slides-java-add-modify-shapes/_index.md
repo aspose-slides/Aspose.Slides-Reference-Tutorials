@@ -184,7 +184,9 @@ Per garantire prestazioni ottimali durante l'utilizzo di Aspose.Slides:
 Padroneggiare Aspose.Slides per Java consente di automatizzare in modo efficiente la creazione di diapositive, l'aggiunta di forme e la modifica delle proprietà. Questo consente di risparmiare tempo e garantire la coerenza tra le presentazioni. È possibile approfondire l'integrazione di queste tecniche in progetti o flussi di lavoro più ampi per sfruttare appieno le funzionalità della libreria.
 
 ## Sezione FAQ
-1. **Come gestisco le eccezioni in Aspose.Slides?**
-   - Utilizza blocchi try-catch nel tuo codice per gestire le eccezioni in modo efficiente e fornire meccanismi di fallback.
-2. **Posso aggiungere forme personalizzate utilizzando Aspose.Slides per Java?**
-   - Sì, puoi creare forme personalizzate definendone le coordinate e le proprietà.
+
+**Come gestisco le eccezioni in Aspose.Slides?**  
+Utilizza blocchi try-catch nel tuo codice per gestire le eccezioni in modo efficiente e fornire meccanismi di fallback.
+
+**Posso aggiungere forme personalizzate utilizzando Aspose.Slides per Java?**  
+Sì, puoi creare forme personalizzate definendone le coordinate e le proprietà.

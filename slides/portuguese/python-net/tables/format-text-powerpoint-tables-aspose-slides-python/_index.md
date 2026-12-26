@@ -150,20 +150,20 @@ Este tutorial oferece um guia passo a passo sobre como formatar texto em linhas 
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Posso formatar texto em células em várias linhas simultaneamente?**
-   - Sim, itere sobre as linhas que você deseja modificar dentro de um loop.
+**Posso formatar texto em células em várias linhas simultaneamente?**  
+Sim, itere sobre as linhas que você deseja modificar dentro de um loop.
 
-2. **E se minha tabela não estiver no primeiro slide?**
-   - Acesse pelo seu índice: `presentation.slides[index].shapes[0]`.
+**E se minha tabela não estiver no primeiro slide?**  
+Acesse pelo seu índice: `presentation.slides[index].shapes[0]`.
 
-3. **Como faço para alterar a cor do texto no Aspose.Slides Python?**
-   - Usar `PortionFormat().fill_format.fill_type` e defina a cor desejada.
+**Como faço para alterar a cor do texto no Aspose.Slides Python?**  
+Usar `PortionFormat().fill_format.fill_type` e defina a cor desejada.
 
-4. **É possível aplicar formatação em negrito usando o Aspose.Slides?**
-   - Sim, use `portion_format.font_bold = slides.NullableBool.True`.
+**É possível aplicar formatação em negrito usando o Aspose.Slides?**  
+Sim, use `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Quais são as limitações da formatação de texto com o Aspose.Slides Python?**
-   - Embora versáteis, alguns efeitos de fonte muito específicos podem precisar de ajuste manual no PowerPoint.
+**Quais são as limitações da formatação de texto com o Aspose.Slides Python?**  
+Embora versáteis, alguns efeitos de fonte muito específicos podem precisar de ajuste manual no PowerPoint.
 
 ## Recursos
 

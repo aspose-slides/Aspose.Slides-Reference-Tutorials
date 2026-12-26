@@ -161,20 +161,20 @@ Denemeye hazır mısınız? PowerPoint'e video yerleştirmeyi deneyin!
 
 ## SSS Bölümü
 
-1. **Bir slayda birden fazla video yerleştirebilir miyim?**
-   - Evet, her video dosyası için işlemi tekrarlayarak birden fazla video karesi ekleyebilirsiniz.
+**Bir slayda birden fazla video yerleştirebilir miyim?**  
+Evet, her video dosyası için işlemi tekrarlayarak birden fazla video karesi ekleyebilirsiniz.
 
-2. **Video dosyaları için hangi formatlar destekleniyor?**
-   - Aspose.Slides MP4 ve WMV gibi çeşitli yaygın formatları destekler.
+**Video dosyaları için hangi formatlar destekleniyor?**  
+Aspose.Slides MP4 ve WMV gibi çeşitli yaygın formatları destekler.
 
-3. **PowerPoint'te oynatma sorunlarını nasıl giderebilirim?**
-   - Video formatının desteklendiğinden emin olun, doğru kare ayarlarını yapın ve dosya yollarını doğrulayın.
+**PowerPoint'te oynatma sorunlarını nasıl giderebilirim?**  
+Video formatının desteklendiğinden emin olun, doğru kare ayarlarını yapın ve dosya yollarını doğrulayın.
 
-4. **Çevrimiçi bir kaynaktan video yerleştirmek mümkün müdür?**
-   - Şu anda Aspose.Slides cihazınızda yerel olarak depolanan videoların gömülmesini destekliyor.
+**Çevrimiçi bir kaynaktan video yerleştirmek mümkün müdür?**  
+Şu anda Aspose.Slides cihazınızda yerel olarak depolanan videoların gömülmesini destekliyor.
 
-5. **Mevcut sunumları düzenleyerek video ekleyebilir miyim?**
-   - Evet, mevcut herhangi bir sunumu açabilir ve aynı yöntemi kullanarak yeni video kareleri yerleştirebilirsiniz.
+**Mevcut sunumları düzenleyerek video ekleyebilir miyim?**  
+Evet, mevcut herhangi bir sunumu açabilir ve aynı yöntemi kullanarak yeni video kareleri yerleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -132,16 +132,21 @@ En este tutorial, explicamos cómo configurar fondos de diapositivas con Aspose.
 Explora más funciones de Aspose.Slides, como añadir animaciones o integrar elementos multimedia en tus diapositivas. Experimenta con diferentes colores de fondo para ver cuál se adapta mejor a tu audiencia.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de establecer el color de fondo de una diapositiva?**
-   - Mejora el atractivo visual y puede transmitir temas o emociones específicas.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para probar sus funciones.
-3. **¿Cómo puedo cambiar el color de fondo a algo distinto al azul?**
-   - Simplemente reemplace `System.Drawing.Color.Blue` con el color deseado.
-4. **¿Es posible establecer fondos degradados en lugar de colores sólidos?**
-   - Sí, Aspose.Slides admite varios tipos de relleno, incluidos degradados.
-5. **¿Qué pasa si las rutas de mi directorio son incorrectas?**
-   - Asegúrese de que los directorios especificados existan o créelos antes de guardar archivos.
+
+**¿Cuál es el propósito de establecer el color de fondo de una diapositiva?**  
+Mejora el atractivo visual y puede transmitir temas o emociones específicas.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes comenzar con una prueba gratuita para probar sus funciones.
+
+**¿Cómo puedo cambiar el color de fondo a algo distinto al azul?**  
+Simplemente reemplace `System.Drawing.Color.Blue` con el color deseado.
+
+**¿Es posible establecer fondos degradados en lugar de colores sólidos?**  
+Sí, Aspose.Slides admite varios tipos de relleno, incluidos degradados.
+
+**¿Qué pasa si las rutas de mi directorio son incorrectas?**  
+Asegúrese de que los directorios especificados existan o créelos antes de guardar archivos.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -145,16 +145,20 @@ Ya aprendió a extraer hipervínculos actuales y originales de diapositivas de P
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca para manipular archivos de PowerPoint mediante programación.
-2. **¿Cómo manejo los enlaces rotos usando Aspose.Slides?**
-   - Extraiga las URL actuales y originales para identificar discrepancias.
-3. **¿Puedo extraer hipervínculos de todas las diapositivas a la vez?**
-   - Sí, itere sobre cada diapositiva y forma según sea necesario.
-4. **¿Es posible actualizar enlaces programáticamente?**
-   - Por supuesto, utilice los métodos API de Aspose.Slides para actualizar las propiedades del hipervínculo.
-5. **¿Qué debo hacer si falta mi archivo de licencia?**
-   - Aún puedes probar las funciones en el modo de prueba, pero pueden aplicarse algunas limitaciones.
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca para manipular archivos de PowerPoint mediante programación.
+
+**¿Cómo manejo los enlaces rotos usando Aspose.Slides?**  
+Extraiga las URL actuales y originales para identificar discrepancias.
+
+**¿Puedo extraer hipervínculos de todas las diapositivas a la vez?**  
+Sí, itere sobre cada diapositiva y forma según sea necesario.
+
+**¿Es posible actualizar enlaces programáticamente?**  
+Por supuesto, utilice los métodos API de Aspose.Slides para actualizar las propiedades del hipervínculo.
+
+**¿Qué debo hacer si falta mi archivo de licencia?**  
+Aún puedes probar las funciones en el modo de prueba, pero pueden aplicarse algunas limitaciones.
 
 ## Recursos
 - **Documentación:** [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

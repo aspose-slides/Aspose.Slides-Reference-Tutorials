@@ -100,20 +100,20 @@ Nästa steg inkluderar att experimentera med olika former och skalningsfaktorer 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides Python?**
-   - Det är ett bibliotek för att manipulera PowerPoint-presentationer i Python, vilket möjliggör skapande, redigering och konvertering av bilder.
+**Vad är Aspose.Slides Python?**  
+Det är ett bibliotek för att manipulera PowerPoint-presentationer i Python, vilket möjliggör skapande, redigering och konvertering av bilder.
 
-2. **Hur installerar jag Aspose.Slides Python?**
-   - Använd pip: `pip install aspose.slides`.
+**Hur installerar jag Aspose.Slides Python?**  
+Använd pip: `pip install aspose.slides`.
 
-3. **Kan jag använda den här metoden med andra filformat?**
-   - Även om Aspose.Slides är anpassat för PPTX-filer, stöder det olika format; se dokumentationen för mer information.
+**Kan jag använda den här metoden med andra filformat?**  
+Även om Aspose.Slides är anpassat för PPTX-filer, stöder det olika format; se dokumentationen för mer information.
 
-4. **Vilka är vanliga problem när man genererar miniatyrbilder?**
-   - Vanliga problem inkluderar felaktiga filsökvägar och behörighetsfel.
+**Vilka är vanliga problem när man genererar miniatyrbilder?**  
+Vanliga problem inkluderar felaktiga filsökvägar och behörighetsfel.
 
-5. **Var kan jag hitta fler handledningar om Aspose.Slides Python?**
-   - Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
+**Var kan jag hitta fler handledningar om Aspose.Slides Python?**  
+Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
 
 ## Resurser
 

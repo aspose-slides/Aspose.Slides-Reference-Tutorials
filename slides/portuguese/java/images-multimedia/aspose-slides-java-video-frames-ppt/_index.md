@@ -171,16 +171,20 @@ Agora você domina os fundamentos da adição de quadros de vídeo em apresenta�
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Slides para meu primeiro projeto?**
-   - Use Maven ou Gradle para incluir a biblioteca nas dependências do seu projeto.
-2. **Posso adicionar vídeos de diferentes formatos?**
-   - Sim, o Aspose.Slides suporta vários formatos de vídeo.
-3. **O que devo considerar ao adicionar vídeos grandes?**
-   - Otimize seus arquivos de vídeo em termos de tamanho e desempenho.
-4. **Como soluciono problemas de reprodução de vídeo em slides?**
-   - Certifique-se de que o formato de vídeo é compatível e verifique os caminhos dos arquivos.
-5. **Existem limitações nos tamanhos de quadros de vídeo?**
-   - Os tamanhos dos quadros devem se ajustar às dimensões do slide; teste diferentes configurações para obter melhores resultados.
+**Como configuro o Aspose.Slides para meu primeiro projeto?**  
+Use Maven ou Gradle para incluir a biblioteca nas dependências do seu projeto.
+
+**Posso adicionar vídeos de diferentes formatos?**  
+Sim, o Aspose.Slides suporta vários formatos de vídeo.
+
+**O que devo considerar ao adicionar vídeos grandes?**  
+Otimize seus arquivos de vídeo em termos de tamanho e desempenho.
+
+**Como soluciono problemas de reprodução de vídeo em slides?**  
+Certifique-se de que o formato de vídeo é compatível e verifique os caminhos dos arquivos.
+
+**Existem limitações nos tamanhos de quadros de vídeo?**  
+Os tamanhos dos quadros devem se ajustar às dimensões do slide; teste diferentes configurações para obter melhores resultados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

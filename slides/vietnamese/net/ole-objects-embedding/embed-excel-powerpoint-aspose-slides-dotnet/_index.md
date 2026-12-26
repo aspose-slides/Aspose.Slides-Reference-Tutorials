@@ -195,13 +195,17 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm và tù
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhúng tệp PDF bằng Aspose.Slides không?**
-   - Có, bằng cách làm theo các bước tương tự như khi nhúng tài liệu Excel hoặc Word.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn có nhiều đối tượng OLE?**
-   - Tối ưu hóa mã của bạn để quản lý bộ nhớ và cân nhắc việc chia nhỏ bản trình bày nếu cần thiết.
-3. **Định dạng tệp nào được hỗ trợ cho nhúng đối tượng OLE?**
-   - Aspose.Slides hỗ trợ nhiều định dạng tệp khác nhau, bao gồm Excel, Word, PDF, v.v.
-4. **Có thể chỉnh sửa tài liệu nhúng trực tiếp trong PowerPoint không?**
-   - Mặc dù bạn có thể tương tác với tài liệu nhúng, nhưng việc chỉnh sửa yêu cầu phải mở định dạng tệp gốc.
-5. **Tôi có thể sử dụng Aspose.Slides cho .NET mà không cần giấy phép không?**
-   - Bạn có thể dùng thử với một số hạn chế; việc mua bản quyền sẽ xóa hình mờ và mở khóa đầy đủ chức năng.
+**Tôi có thể nhúng tệp PDF bằng Aspose.Slides không?**  
+Có, bằng cách làm theo các bước tương tự như khi nhúng tài liệu Excel hoặc Word.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn có nhiều đối tượng OLE?**  
+Tối ưu hóa mã của bạn để quản lý bộ nhớ và cân nhắc việc chia nhỏ bản trình bày nếu cần thiết.
+
+**Định dạng tệp nào được hỗ trợ cho nhúng đối tượng OLE?**  
+Aspose.Slides hỗ trợ nhiều định dạng tệp khác nhau, bao gồm Excel, Word, PDF, v.v.
+
+**Có thể chỉnh sửa tài liệu nhúng trực tiếp trong PowerPoint không?**  
+Mặc dù bạn có thể tương tác với tài liệu nhúng, nhưng việc chỉnh sửa yêu cầu phải mở định dạng tệp gốc.
+
+**Tôi có thể sử dụng Aspose.Slides cho .NET mà không cần giấy phép không?**  
+Bạn có thể dùng thử với một số hạn chế; việc mua bản quyền sẽ xóa hình mờ và mở khóa đầy đủ chức năng.

@@ -196,20 +196,20 @@ Essayez de mettre en œuvre ces techniques dans votre prochain projet et exploit
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides ?**
-   - Utiliser pip : `pip install aspose.slides`.
+**Comment installer Aspose.Slides ?**  
+Utiliser pip : `pip install aspose.slides`.
 
-2. **Puis-je personnaliser d’autres types de graphiques avec Aspose.Slides ?**
-   - Oui, Aspose.Slides prend en charge une variété de types de graphiques.
+**Puis-je personnaliser d’autres types de graphiques avec Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge une variété de types de graphiques.
 
-3. **Quelles sont les meilleures pratiques pour utiliser Aspose.Slides dans les environnements de production ?**
-   - Gérez toujours les ressources efficacement et mettez à jour vers la dernière version.
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Slides dans les environnements de production ?**  
+Gérez toujours les ressources efficacement et mettez à jour vers la dernière version.
 
-4. **Comment puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Slides ?**
-   - Visitez les forums Aspose ou contactez directement leur équipe d'assistance.
+**Comment puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Slides ?**  
+Visitez les forums Aspose ou contactez directement leur équipe d'assistance.
 
-5. **Existe-t-il un moyen d’automatiser la génération de présentations PowerPoint à l’aide de scripts Python ?**
-   - Absolument, Aspose.Slides est conçu pour l'automatisation et l'intégration dans les flux de travail.
+**Existe-t-il un moyen d’automatiser la génération de présentations PowerPoint à l’aide de scripts Python ?**  
+Absolument, Aspose.Slides est conçu pour l'automatisation et l'intégration dans les flux de travail.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

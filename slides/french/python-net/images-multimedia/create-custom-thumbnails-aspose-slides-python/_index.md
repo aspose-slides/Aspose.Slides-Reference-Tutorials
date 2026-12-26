@@ -107,16 +107,21 @@ Vous savez maintenant comment créer des vignettes de taille personnalisée avec
 Essayez d’implémenter cette solution dans un scénario réel ou développez-la pour générer des miniatures pour toutes les diapositives d’une présentation.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire.
-3. **Comment gérer les erreurs lors de la génération des vignettes ?**
-   - Assurez-vous que vos chemins et dimensions sont correctement définis et vérifiez les problèmes courants tels que les autorisations d'accès aux fichiers.
-4. **Est-il possible de générer des vignettes dans d'autres formats que JPEG ?**
-   - Aspose.Slides prend en charge plusieurs formats d'image ; consultez la documentation pour plus de détails.
-5. **Puis-je automatiser la création de vignettes pour toutes les diapositives ?**
-   - Absolument, itérer sur `pres.slides` pour traiter chaque diapositive.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire.
+
+**Comment gérer les erreurs lors de la génération des vignettes ?**  
+Assurez-vous que vos chemins et dimensions sont correctement définis et vérifiez les problèmes courants tels que les autorisations d'accès aux fichiers.
+
+**Est-il possible de générer des vignettes dans d'autres formats que JPEG ?**  
+Aspose.Slides prend en charge plusieurs formats d'image ; consultez la documentation pour plus de détails.
+
+**Puis-je automatiser la création de vignettes pour toutes les diapositives ?**  
+Absolument, itérer sur `pres.slides` pour traiter chaque diapositive.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

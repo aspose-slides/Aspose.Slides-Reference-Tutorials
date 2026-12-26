@@ -195,12 +195,14 @@ Seguindo este guia, você aprendeu a criar um gráfico de pizza no PowerPoint us
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa que permite a criação e manipulação de apresentações do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com uma licença de teste ou avaliar seus recursos antes de comprar.
-3. **Quais outros tipos de gráficos posso criar?**
-   - Além de gráficos de pizza, você pode criar gráficos de barras, gráficos de linhas, gráficos de dispersão e muito mais usando o Aspose.Slides.
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa que permite a criação e manipulação de apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com uma licença de teste ou avaliar seus recursos antes de comprar.
+
+**Quais outros tipos de gráficos posso criar?**  
+Além de gráficos de pizza, você pode criar gráficos de barras, gráficos de linhas, gráficos de dispersão e muito mais usando o Aspose.Slides.
 
 ## Recomendações de palavras-chave
 - "Aspose.Slides para Python"

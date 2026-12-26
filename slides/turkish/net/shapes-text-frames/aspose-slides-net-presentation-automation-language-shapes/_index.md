@@ -161,17 +161,20 @@ Bu çözümleri bir sonraki projenizde uygulamaya çalışın ve programlı sunu
 
 ## SSS Bölümü
 
-1. **Mevcut bir slayt için metin dilini nasıl değiştiririm?**
-   - Kullanmak `PortionFormat.LanguageId` Şekillerin içindeki metin dillerini değiştirmek için.
-   
-2. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru kaynak yönetimi ve optimizasyon teknikleriyle.
-3. **Aspose.Slides for .NET hangi dosya formatlarını destekliyor?**
-   - PPTX, PDF ve SVG dahil olmak üzere çok çeşitli formatları destekler.
-4. **Metnin düzgün görünmemesiyle ilgili sorunları nasıl giderebilirim?**
-   - Şeklin doğru olduğundan emin olun `TextFrame` düzgün bir şekilde ayarlandı ve yazı tipleri erişilebilir.
-5. **Aspose.Slides'ı diğer sistemlerle entegre etmek mümkün müdür?**
-   - Evet, .NET ekosistemleriyle uyumlu API'ler ve kütüphaneler aracılığıyla.
+**Mevcut bir slayt için metin dilini nasıl değiştiririm?**  
+Kullanmak `PortionFormat.LanguageId` Şekillerin içindeki metin dillerini değiştirmek için.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, doğru kaynak yönetimi ve optimizasyon teknikleriyle.
+
+**Aspose.Slides for .NET hangi dosya formatlarını destekliyor?**  
+PPTX, PDF ve SVG dahil olmak üzere çok çeşitli formatları destekler.
+
+**Metnin düzgün görünmemesiyle ilgili sorunları nasıl giderebilirim?**  
+Şeklin doğru olduğundan emin olun `TextFrame` düzgün bir şekilde ayarlandı ve yazı tipleri erişilebilir.
+
+**Aspose.Slides'ı diğer sistemlerle entegre etmek mümkün müdür?**  
+Evet, .NET ekosistemleriyle uyumlu API'ler ve kütüphaneler aracılığıyla.
 
 ## Kaynaklar
 

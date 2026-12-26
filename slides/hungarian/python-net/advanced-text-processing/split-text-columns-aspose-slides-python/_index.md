@@ -117,16 +117,21 @@ Most már alaposan ismered a szöveg oszlopokra osztását az Aspose.Slides seg�
 Készen áll a megoldás bevezetésére? Próbálja ki, és nézze meg, milyen különbséget jelent a munkafolyamatában!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
-2. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - A tárgylemezeket fokozatosan dolgozza fel, és ahol lehetséges, kötegelt műveleteket alkalmazzon.
-3. **Testreszabhatom az oszlopszélességet szövegfelosztáskor?**
-   - Jelenleg a tartalomterjesztésen van a hangsúly; a szétválasztás után manuális beállításokra lehet szükség.
-4. **Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-   - Igen, a formátumok és verziók széles skáláját támogatja.
-5. **Hol találok további forrásokat az Aspose.Slides-hez?**
-   - Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) és támogató fórumok.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
+
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+A tárgylemezeket fokozatosan dolgozza fel, és ahol lehetséges, kötegelt műveleteket alkalmazzon.
+
+**Testreszabhatom az oszlopszélességet szövegfelosztáskor?**  
+Jelenleg a tartalomterjesztésen van a hangsúly; a szétválasztás után manuális beállításokra lehet szükség.
+
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+Igen, a formátumok és verziók széles skáláját támogatja.
+
+**Hol találok további forrásokat az Aspose.Slides-hez?**  
+Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) és támogató fórumok.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

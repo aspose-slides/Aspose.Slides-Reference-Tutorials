@@ -134,16 +134,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể đặt nhiều mật khẩu cho một tệp PDF không?**
-   - Không, Aspose.Slides hỗ trợ một mật khẩu người dùng để mở tài liệu.
-2. **Làm thế nào để thay đổi quyền sau khi đã thiết lập?**
-   - Lưu lại bản trình bày đã cập nhật `PdfOptions`.
-3. **Có thể xóa bỏ hoàn toàn mọi hạn chế truy cập không?**
-   - Có, bằng cách thiết lập `pdfOptions.AccessPermissions` đến 0.
-4. **Nếu tệp PDF của tôi vẫn in được mặc dù có nhiều hạn chế thì sao?**
-   - Đảm bảo trình xem PDF của bạn hỗ trợ và thực thi các cài đặt quyền này.
-5. **Tôi có thể áp dụng tính năng này cho các tệp PDF hiện có không?**
-   - Hướng dẫn này tập trung vào việc tạo PDF mới từ các bài thuyết trình; việc chỉnh sửa PDF hiện có sẽ yêu cầu Aspose.PDF cho .NET.
+**Tôi có thể đặt nhiều mật khẩu cho một tệp PDF không?**  
+Không, Aspose.Slides hỗ trợ một mật khẩu người dùng để mở tài liệu.
+
+**Làm thế nào để thay đổi quyền sau khi đã thiết lập?**  
+Lưu lại bản trình bày đã cập nhật `PdfOptions`.
+
+**Có thể xóa bỏ hoàn toàn mọi hạn chế truy cập không?**  
+Có, bằng cách thiết lập `pdfOptions.AccessPermissions` đến 0.
+
+**Nếu tệp PDF của tôi vẫn in được mặc dù có nhiều hạn chế thì sao?**  
+Đảm bảo trình xem PDF của bạn hỗ trợ và thực thi các cài đặt quyền này.
+
+**Tôi có thể áp dụng tính năng này cho các tệp PDF hiện có không?**  
+Hướng dẫn này tập trung vào việc tạo PDF mới từ các bài thuyết trình; việc chỉnh sửa PDF hiện có sẽ yêu cầu Aspose.PDF cho .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

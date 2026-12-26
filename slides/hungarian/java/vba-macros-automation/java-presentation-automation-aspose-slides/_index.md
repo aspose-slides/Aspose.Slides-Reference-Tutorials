@@ -199,14 +199,14 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides fő felhasználási módja Java-ban?**
-   - Az Aspose.Slides Java-ban programozottan automatizálja a prezentációk létrehozását, kezelését és formázását.
+**Mi az Aspose.Slides fő felhasználási módja Java-ban?**  
+Az Aspose.Slides Java-ban programozottan automatizálja a prezentációk létrehozását, kezelését és formázását.
 
-2. **Létrehozhatok dinamikusan könyvtárakat ezzel a kóddal?**
-   - Igen, a kód ellenőrzi a könyvtár létezését, és szükség esetén létrehozza azt, biztosítva a fájlok rendszerezettségét.
+**Létrehozhatok dinamikusan könyvtárakat ezzel a kóddal?**  
+Igen, a kód ellenőrzi a könyvtár létezését, és szükség esetén létrehozza azt, biztosítva a fájlok rendszerezettségét.
 
-3. **Hogyan szabhatok testre alakzatokat a téglalapokon túl?**
-   - Az Aspose.Slides különféle alakzatokat támogat, például köröket, vonalakat és egyebeket; a konkrét metódusokért lásd a dokumentációt.
+**Hogyan szabhatok testre alakzatokat a téglalapokon túl?**  
+Az Aspose.Slides különféle alakzatokat támogat, például köröket, vonalakat és egyebeket; a konkrét metódusokért lásd a dokumentációt.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány diát hozhatok létre ezzel a könyvtárral?**
-   - Bár a gyakorlati korlátok a rendszer erőforrásaitól függenek, az Aspose.Slides úgy lett kialakítva, hogy hatékonyan kezelje a nagyméretű prezentációkat.
+**Van-e korlátozás arra vonatkozóan, hogy hány diát hozhatok létre ezzel a könyvtárral?**  
+Bár a gyakorlati korlátok a rendszer erőforrásaitól függenek, az Aspose.Slides úgy lett kialakítva, hogy hatékonyan kezelje a nagyméretű prezentációkat.

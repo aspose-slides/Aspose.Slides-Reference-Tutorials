@@ -145,16 +145,21 @@ Bij het werken met Aspose.Slides en VBA in .NET:
 Door deze handleiding te volgen, hebt u geleerd hoe u VBAMacros kunt toevoegen aan een PowerPoint-presentatie met Aspose.Slides voor .NET. Deze functie kan uw presentaties aanzienlijk verbeteren en taken efficiënt automatiseren. Ontdek meer door complexe macro's toe te voegen of te integreren met andere API's.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt het in de evaluatiemodus gebruiken, maar sommige functies zijn beperkt.
-2. **Wat als de `stdole` bibliotheek is niet beschikbaar op mijn systeem?**
-   - Zorg ervoor dat de installatie van Office is voltooid en dat de paden naar bibliotheken correct zijn ingesteld.
-3. **Hoe ga ik om met fouten tijdens de uitvoering van macro's?**
-   - Gebruik try-catch-blokken in uw VBA-code voor foutverwerking.
-4. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, maar het is belangrijk om de middelen te beheren en de prestaties te optimaliseren zoals besproken.
-5. **Zit er een limiet aan het aantal macro's dat ik kan toevoegen?**
-   - Er bestaat geen specifieke limiet, maar volg de best practices voor onderhoudbaarheid.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt het in de evaluatiemodus gebruiken, maar sommige functies zijn beperkt.
+
+**Wat als de `stdole` bibliotheek is niet beschikbaar op mijn systeem?**  
+Zorg ervoor dat de installatie van Office is voltooid en dat de paden naar bibliotheken correct zijn ingesteld.
+
+**Hoe ga ik om met fouten tijdens de uitvoering van macro's?**  
+Gebruik try-catch-blokken in uw VBA-code voor foutverwerking.
+
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, maar het is belangrijk om de middelen te beheren en de prestaties te optimaliseren zoals besproken.
+
+**Zit er een limiet aan het aantal macro's dat ik kan toevoegen?**  
+Er bestaat geen specifieke limiet, maar volg de best practices voor onderhoudbaarheid.
 
 ## Bronnen
 - [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

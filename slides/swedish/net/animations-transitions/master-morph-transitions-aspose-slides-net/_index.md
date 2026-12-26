@@ -149,16 +149,21 @@ Du har nu bemästrat hur du ställer in morph-typövergångar i PowerPoint-prese
 Redo att testa det? Implementera dessa ändringar i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad är en morph-övergång i PowerPoint?**
-   - En övergång som smidigt animerar element från en bild till en annan baserat på specifika kriterier som ord eller former.
-2. **Hur använder jag övergångar på flera bilder?**
-   - Gå igenom varje bild och ställ in övergångstypen individuellt med liknande kodavsnitt som anges ovan.
-3. **Kan Aspose.Slides hantera andra typer av PowerPoint-filer?**
-   - Ja, den stöder olika format inklusive PPTX, PDF och bildexport.
-4. **Kostar det något att använda Aspose.Slides för .NET?**
-   - En gratis provperiod är tillgänglig, men det krävs att man köper en licens för långvarig användning.
-5. **Hur felsöker jag fel med Aspose.Slides?**
-   - Kontrollera [Aspose-forumet](https://forum.aspose.com/c/slides/11) för vanliga problem och lösningar eller läs dokumentationen.
+
+**Vad är en morph-övergång i PowerPoint?**  
+En övergång som smidigt animerar element från en bild till en annan baserat på specifika kriterier som ord eller former.
+
+**Hur använder jag övergångar på flera bilder?**  
+Gå igenom varje bild och ställ in övergångstypen individuellt med liknande kodavsnitt som anges ovan.
+
+**Kan Aspose.Slides hantera andra typer av PowerPoint-filer?**  
+Ja, den stöder olika format inklusive PPTX, PDF och bildexport.
+
+**Kostar det något att använda Aspose.Slides för .NET?**  
+En gratis provperiod är tillgänglig, men det krävs att man köper en licens för långvarig användning.
+
+**Hur felsöker jag fel med Aspose.Slides?**  
+Kontrollera [Aspose-forumet](https://forum.aspose.com/c/slides/11) för vanliga problem och lösningar eller läs dokumentationen.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/slides/net/

@@ -139,16 +139,21 @@ Ebben az oktatóanyagban áttekintettük, hogyan kell használni **Aspose.Slides
 A következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak, például a diaátmenetek vagy az animációk felfedezése. Próbálja ki a megoldást a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Több diát is klónozhatok egyszerre?**
-   - Igen, kötegelt műveletekben klónozhatja a diák gyűjteményét.
-2. **Hogyan kezeljem a különböző fő elrendezéseket?**
-   - Győződjön meg arról, hogy minden egyes másolni kívánt elrendezéstípushoz a megfelelő forrásdiát választotta ki.
-3. **Mi van, ha hibát tapasztalok klónozás közben?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy az összes index érvényes a prezentációs objektumokon belül.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány dia klónozható?**
-   - Bár az Aspose.Slides nem szab szigorú korlátokat, a teljesítménye romolhat a túlzottan nagy prezentációk esetén.
-5. **Hogyan kezelhetem az Aspose.Slides licenceit?**
-   - Használd a `set_license` módszert, és hivatkozzon [Az Aspose licencdokumentációja](https://purchase.aspose.com/temporary-license/) részletes útmutatásért.
+
+**Több diát is klónozhatok egyszerre?**  
+Igen, kötegelt műveletekben klónozhatja a diák gyűjteményét.
+
+**Hogyan kezeljem a különböző fő elrendezéseket?**  
+Győződjön meg arról, hogy minden egyes másolni kívánt elrendezéstípushoz a megfelelő forrásdiát választotta ki.
+
+**Mi van, ha hibát tapasztalok klónozás közben?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy az összes index érvényes a prezentációs objektumokon belül.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány dia klónozható?**  
+Bár az Aspose.Slides nem szab szigorú korlátokat, a teljesítménye romolhat a túlzottan nagy prezentációk esetén.
+
+**Hogyan kezelhetem az Aspose.Slides licenceit?**  
+Használd a `set_license` módszert, és hivatkozzon [Az Aspose licencdokumentációja](https://purchase.aspose.com/temporary-license/) részletes útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

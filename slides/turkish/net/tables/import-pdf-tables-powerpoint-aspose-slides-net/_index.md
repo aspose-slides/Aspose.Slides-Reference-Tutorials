@@ -134,16 +134,21 @@ Artık Aspose.Slides for .NET kullanarak tablolar içeren PDF'leri PowerPoint'e 
 **Sonraki Adımlar**: Farklı PDF dosyalarıyla denemeler yapın ve üretkenliğinizi artırmanın daha fazla yolunu keşfetmek için Aspose.Slides'ın diğer özelliklerini keşfedin!
 
 ## SSS Bölümü
-1. **PDF'den tablo dışı verileri içe aktarabilir miyim?**
-   - Evet, `AddFromPdf` tüm içeriği içe aktarır, ancak tablo algılama özellikle dönüştürme için tabloları hedefler.
-2. **Aspose.Slides PPTX ve PDF dışında hangi dosya formatlarını destekliyor?**
-   - DOCX, XLSX ve daha fazlası dahil olmak üzere çok sayıda formatı destekler. Kontrol edin [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılar için.
-3. **Büyük PDF'leri verimli bir şekilde nasıl işleyebilirim?**
-   - Mümkünse daha küçük belgelere bölün veya bellek ayırmayı yöneterek kaynak kullanımını optimize edin.
-4. **Bu özellik diğer sistemlerle entegre edilebilir mi?**
-   - Evet, Aspose.Slides birçok platforma destek verir ve API'ler aracılığıyla mevcut sistemlerinizle entegre olabilir.
-5. **İçe aktarabileceğim tablo sayısında bir sınırlama var mı?**
-   - Açık bir sınır yoktur; ancak performans, sistem kaynaklarına ve dosya karmaşıklığına bağlı olarak değişebilir.
+
+**PDF'den tablo dışı verileri içe aktarabilir miyim?**  
+Evet, `AddFromPdf` tüm içeriği içe aktarır, ancak tablo algılama özellikle dönüştürme için tabloları hedefler.
+
+**Aspose.Slides PPTX ve PDF dışında hangi dosya formatlarını destekliyor?**  
+DOCX, XLSX ve daha fazlası dahil olmak üzere çok sayıda formatı destekler. Kontrol edin [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılar için.
+
+**Büyük PDF'leri verimli bir şekilde nasıl işleyebilirim?**  
+Mümkünse daha küçük belgelere bölün veya bellek ayırmayı yöneterek kaynak kullanımını optimize edin.
+
+**Bu özellik diğer sistemlerle entegre edilebilir mi?**  
+Evet, Aspose.Slides birçok platforma destek verir ve API'ler aracılığıyla mevcut sistemlerinizle entegre olabilir.
+
+**İçe aktarabileceğim tablo sayısında bir sınırlama var mı?**  
+Açık bir sınır yoktur; ancak performans, sistem kaynaklarına ve dosya karmaşıklığına bağlı olarak değişebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

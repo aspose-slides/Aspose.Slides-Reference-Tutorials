@@ -164,17 +164,18 @@ För att optimera prestandan när du använder Aspose.Slides, överväg dessa ti
 den här guiden har du lärt dig hur du ändrar storlek på en PowerPoint-presentation till A4-format med hjälp av Aspose.Slides för .NET. Denna automatisering sparar inte bara tid utan säkerställer också precision i dokumentformateringen. Om du vill utforska Aspose.Slides funktioner ytterligare eller integrera det med andra system, överväg att kolla in [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/).
 
 ## FAQ-sektion
-1. **Hur hanterar jag olika bildorienteringar?**
-   - Justera initiala dimensioner som fångar logiken för att ta hänsyn till orienteringsskillnader.
 
-2. **Kan jag ändra storlek på presentationer i batchläge?**
-   - Ja, iterera över flera filer i en katalog och tillämpa storleksändringslogiken.
+**Hur hanterar jag olika bildorienteringar?**  
+Justera initiala dimensioner som fångar logiken för att ta hänsyn till orienteringsskillnader.
 
-3. **Vad händer om former överlappar varandra efter storleksändring?**
-   - Implementera ytterligare kontroller för att justera positioner baserat på dina layoutkrav.
+**Kan jag ändra storlek på presentationer i batchläge?**  
+Ja, iterera över flera filer i en katalog och tillämpa storleksändringslogiken.
 
-4. **Är Aspose.Slides gratis för kommersiellt bruk?**
-   - En testversion är tillgänglig, men en licens krävs för kommersiella tillämpningar.
+**Vad händer om former överlappar varandra efter storleksändring?**  
+Implementera ytterligare kontroller för att justera positioner baserat på dina layoutkrav.
 
-5. **Hur integrerar jag detta med andra system?**
-   - Använd .NETs interoperabilitetsfunktioner eller REST API:er för att ansluta till externa tjänster.
+**Är Aspose.Slides gratis för kommersiellt bruk?**  
+En testversion är tillgänglig, men en licens krävs för kommersiella tillämpningar.
+
+**Hur integrerar jag detta med andra system?**  
+Använd .NETs interoperabilitetsfunktioner eller REST API:er för att ansluta till externa tjänster.

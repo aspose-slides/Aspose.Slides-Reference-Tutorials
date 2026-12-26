@@ -156,20 +156,20 @@ Ready to implement this solution? Try it out today!
 
 ## FAQ Section
 
-1. **What is an InterruptionToken in Aspose.Slides?**
-   - An `InterruptionToken` allows you to control the execution flow of long-running tasks, providing a way to pause or stop them gracefully.
+**What is an InterruptionToken in Aspose.Slides?**  
+An `InterruptionToken` allows you to control the execution flow of long-running tasks, providing a way to pause or stop them gracefully.
 
-2. **How do I handle exceptions during interruption?**
-   - Implement try-catch blocks within your task logic to manage potential interruptions smoothly and release resources as needed.
+**How do I handle exceptions during interruption?**  
+Implement try-catch blocks within your task logic to manage potential interruptions smoothly and release resources as needed.
 
-3. **Can InterruptionTokens be reused across different tasks?**
-   - Yes, tokens can be reused but ensure they are correctly reset for each new task instance.
+**Can InterruptionTokens be reused across different tasks?**  
+Yes, tokens can be reused but ensure they are correctly reset for each new task instance.
 
-4. **What are the limitations of using InterruptionTokens with Aspose.Slides?**
-   - While highly effective, interruption tokens primarily work within .NET environments and may require additional handling in multi-threaded applications.
+**What are the limitations of using InterruptionTokens with Aspose.Slides?**  
+While highly effective, interruption tokens primarily work within .NET environments and may require additional handling in multi-threaded applications.
 
-5. **How does interruption improve application performance?**
-   - By allowing tasks to be paused or stopped as needed, interruptions can free up resources for other operations, thereby improving overall application responsiveness.
+**How does interruption improve application performance?**  
+By allowing tasks to be paused or stopped as needed, interruptions can free up resources for other operations, thereby improving overall application responsiveness.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

@@ -139,16 +139,20 @@ In this tutorial, you've learned how to render PowerPoint slides with gradient s
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Java?**
-   - You can install it via Maven or Gradle, or download the JAR directly from the Aspose website.
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, you can start with a free trial to explore its features.
-3. **What are the benefits of using gradient styles in presentations?**
-   - Gradient styles add visual interest and professionalism to your slides.
-4. **How do I troubleshoot rendering issues?**
-   - Ensure all dependencies are correctly configured and paths are accurate.
-5. **Is Aspose.Slides compatible with other programming languages?**
-   - Yes, it is available for .NET, C++, PHP, Python, and more.
+**How do I install Aspose.Slides for Java?**  
+You can install it via Maven or Gradle, or download the JAR directly from the Aspose website.
+
+**Can I use Aspose.Slides without a license?**  
+Yes, you can start with a free trial to explore its features.
+
+**What are the benefits of using gradient styles in presentations?**  
+Gradient styles add visual interest and professionalism to your slides.
+
+**How do I troubleshoot rendering issues?**  
+Ensure all dependencies are correctly configured and paths are accurate.
+
+**Is Aspose.Slides compatible with other programming languages?**  
+Yes, it is available for .NET, C++, PHP, Python, and more.
 
 ## Resources
 

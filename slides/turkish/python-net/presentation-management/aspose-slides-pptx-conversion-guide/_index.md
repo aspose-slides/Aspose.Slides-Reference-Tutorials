@@ -176,20 +176,20 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için slayt animasyonu dı
 
 ## SSS Bölümü
 
-1. **PDF/A uyumluluğu nedir?**
-   - PDF/A, dijital korumaya yönelik olarak özelleştirilen Taşınabilir Belge Biçimi'nin (PDF) ISO standartlı bir sürümüdür.
+**PDF/A uyumluluğu nedir?**  
+PDF/A, dijital korumaya yönelik olarak özelleştirilen Taşınabilir Belge Biçimi'nin (PDF) ISO standartlı bir sürümüdür.
 
-2. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Aspose .NET, Java ve daha fazlası için kütüphaneler sunar. Kontrol edin [belgeleme](https://reference.aspose.com/slides/python-net/) Ayrıntılar için.
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose .NET, Java ve daha fazlası için kütüphaneler sunar. Kontrol edin [belgeleme](https://reference.aspose.com/slides/python-net/) Ayrıntılar için.
 
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve dışa aktarma ayarlarını optimize edin.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve dışa aktarma ayarlarını optimize edin.
 
-4. **Aspose.Slides için sistem gereksinimleri nelerdir?**
-   - Python ortamına (3.6 veya üzeri sürüm) ihtiyaç vardır ve pip aracılığıyla kurulabilir.
+**Aspose.Slides için sistem gereksinimleri nelerdir?**  
+Python ortamına (3.6 veya üzeri sürüm) ihtiyaç vardır ve pip aracılığıyla kurulabilir.
 
-5. **Aspose.Slides'ı bulut hizmetleriyle entegre edebilir miyim?**
-   - Evet, Aspose çeşitli bulut platformlarıyla entegrasyonu kolaylaştıran API'ler sağlar.
+**Aspose.Slides'ı bulut hizmetleriyle entegre edebilir miyim?**  
+Evet, Aspose çeşitli bulut platformlarıyla entegrasyonu kolaylaştıran API'ler sağlar.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

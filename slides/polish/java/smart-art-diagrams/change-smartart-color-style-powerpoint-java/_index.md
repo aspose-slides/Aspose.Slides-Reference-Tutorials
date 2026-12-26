@@ -137,16 +137,21 @@ Zmiana stylu koloru kształtu SmartArt w programie PowerPoint przy użyciu Aspos
 **Wezwanie do działania:** Zacznij wdrażać to rozwiązanie w swoich projektach już dziś i ciesz się wizualnie olśniewającymi prezentacjami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka umożliwiająca programowe manipulowanie plikami programu PowerPoint, obsługująca różne operacje, takie jak edycja treści, formatowanie slajdów i wiele innych.
-2. **Jak zmienić styl kolorów wszystkich kształtów SmartArt w prezentacji?**
-   - Przejdź przez każdy slajd i kształt, stosując zmiany kolorów, jak pokazano powyżej dla poszczególnych kształtów.
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej licencji na pełną funkcjonalność podczas rozwoju.
-4. **Co zrobić, jeśli moja prezentacja zawiera wiele slajdów?**
-   - Dostosuj kod tak, aby przechodził przez wszystkie slajdy, zastępując `get_Item(0)` z `presentation.getSlides()` i iterowanie tej kolekcji.
-5. **Jak obsługiwać wyjątki w Aspose.Slides?**
-   - Użyj bloków try-catch wokół operacji Aspose.Slides, aby sprawnie obsłużyć wszelkie błędy, które mogą wystąpić w trakcie wykonywania.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka umożliwiająca programowe manipulowanie plikami programu PowerPoint, obsługująca różne operacje, takie jak edycja treści, formatowanie slajdów i wiele innych.
+
+**Jak zmienić styl kolorów wszystkich kształtów SmartArt w prezentacji?**  
+Przejdź przez każdy slajd i kształt, stosując zmiany kolorów, jak pokazano powyżej dla poszczególnych kształtów.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej licencji na pełną funkcjonalność podczas rozwoju.
+
+**Co zrobić, jeśli moja prezentacja zawiera wiele slajdów?**  
+Dostosuj kod tak, aby przechodził przez wszystkie slajdy, zastępując `get_Item(0)` z `presentation.getSlides()` i iterowanie tej kolekcji.
+
+**Jak obsługiwać wyjątki w Aspose.Slides?**  
+Użyj bloków try-catch wokół operacji Aspose.Slides, aby sprawnie obsłużyć wszelkie błędy, które mogą wystąpić w trakcie wykonywania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

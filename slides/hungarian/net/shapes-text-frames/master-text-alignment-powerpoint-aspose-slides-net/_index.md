@@ -149,20 +149,21 @@ Ebben az oktatóanyagban végigvezettük a szöveg igazításának folyamatán a
 Készen állsz arra, hogy ezt megvalósítsd a projektjeidben? Merülj el az alábbi forrásokban, és kezdj el kísérletezni a szövegigazítással még ma!
 
 ## GYIK szekció
-1. **Hogyan igazíthatok középre szöveget vízszintesen és függőlegesen?**
-   Használat `TextAnchorType.Center` vízszintes központosításhoz és `TextVerticalType.Vertical270` függőleges pozicionáláshoz.
 
-2. **Az Aspose.Slides képes manipulálni a meglévő prezentációkat?**
-   Igen, betölthet egy meglévő prezentációt, és szükség szerint módosíthatja.
+**Hogyan igazíthatok középre szöveget vízszintesen és függőlegesen?**  
+Használat `TextAnchorType.Center` vízszintes központosításhoz és `TextVerticalType.Vertical270` függőleges pozicionáláshoz.
 
-3. **Melyek az Aspose.Slides használatának fő előnyei a natív PowerPoint-manipulációval szemben?**
-   Az Aspose.Slides programozott vezérlést kínál, így könnyebben automatizálhatók az ismétlődő feladatok és integrálhatók más rendszerekkel.
+**Az Aspose.Slides képes manipulálni a meglévő prezentációkat?**  
+Igen, betölthet egy meglévő prezentációt, és szükség szerint módosíthatja.
 
-4. **Van-e teljesítménybeli különbség a szövegigazítási módszerek között az Aspose.Slides-ban?**
-   A szöveg igazítása optimalizálva van a könyvtáron belül; azonban a hatékonyság biztosítása érdekében mindig tesztelje az adott felhasználási esetekre.
+**Melyek az Aspose.Slides használatának fő előnyei a natív PowerPoint-manipulációval szemben?**  
+Az Aspose.Slides programozott vezérlést kínál, így könnyebben automatizálhatók az ismétlődő feladatok és integrálhatók más rendszerekkel.
 
-5. **Elforgathatom a szöveget bármilyen szögben az Aspose.Slides segítségével?**
-   Igen, `TextVerticalType` Különböző elforgatási szögeket támogat, beleértve a Vertical270-et a függőleges igazításhoz.
+**Van-e teljesítménybeli különbség a szövegigazítási módszerek között az Aspose.Slides-ban?**  
+A szöveg igazítása optimalizálva van a könyvtáron belül; azonban a hatékonyság biztosítása érdekében mindig tesztelje az adott felhasználási esetekre.
+
+**Elforgathatom a szöveget bármilyen szögben az Aspose.Slides segítségével?**  
+Igen, `TextVerticalType` Különböző elforgatási szögeket támogat, beleértve a Vertical270-et a függőleges igazításhoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

@@ -143,20 +143,20 @@ Agora você aprendeu a definir um idioma de texto padrão em apresentações do 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint usando Python.
-   
-2. **Como posso definir um idioma de texto diferente do inglês?**
-   - Use o código BCP-47 apropriado (por exemplo, "fr-FR" para francês).
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint usando Python.
 
-3. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, com técnicas adequadas de gerenciamento e otimização de recursos.
+**Como posso definir um idioma de texto diferente do inglês?**  
+Use o código BCP-47 apropriado (por exemplo, "fr-FR" para francês).
 
-4. **O que é LoadOptions em Aspose.Slides?**
-   - É um objeto de configuração que permite especificar configurações como o idioma de texto padrão ao carregar uma apresentação.
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, com técnicas adequadas de gerenciamento e otimização de recursos.
 
-5. **É necessário comprar uma licença para fins de desenvolvimento?**
-   - Uma licença temporária pode ser adquirida para testes e desenvolvimento de curto prazo sem restrições.
+**O que é LoadOptions em Aspose.Slides?**  
+É um objeto de configuração que permite especificar configurações como o idioma de texto padrão ao carregar uma apresentação.
+
+**É necessário comprar uma licença para fins de desenvolvimento?**  
+Uma licença temporária pode ser adquirida para testes e desenvolvimento de curto prazo sem restrições.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

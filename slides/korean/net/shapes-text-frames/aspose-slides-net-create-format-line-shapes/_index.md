@@ -176,11 +176,11 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides에 필요한 최소 .NET 버전은 무엇입니까?**
-   - Aspose.Slides는 .NET Framework 4.0 이상과 .NET Core 2.0+을 지원합니다.
+**Aspose.Slides에 필요한 최소 .NET 버전은 무엇입니까?**  
+Aspose.Slides는 .NET Framework 4.0 이상과 .NET Core 2.0+을 지원합니다.
 
-2. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 Java, C++, PHP, Python 등에 대한 유사한 라이브러리를 제공합니다.
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 Java, C++, PHP, Python 등에 대한 유사한 라이브러리를 제공합니다.
 
-3. **대규모 프레젠테이션을 효율적으로 관리하려면 어떻게 해야 하나요?**
-   - 효율적인 데이터 구조와 일괄 처리를 활용하고, 사용 후 객체를 삭제하여 성능을 최적화합니다.
+**대규모 프레젠테이션을 효율적으로 관리하려면 어떻게 해야 하나요?**  
+효율적인 데이터 구조와 일괄 처리를 활용하고, 사용 후 객체를 삭제하여 성능을 최적화합니다.

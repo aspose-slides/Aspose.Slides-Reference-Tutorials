@@ -121,16 +121,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint'te öz
 Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için diğer grafik türleri ve sunum özellikleriyle denemeler yapmayı düşünün. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Bir halka grafiği için ayarlayabileceğim maksimum delik boyutu nedir?**
-   - Tam daire grafiği için bunu %100'e kadar ayarlayabilirsiniz.
-2. **Aspose.Slides kullanarak bir PowerPoint dosyasındaki mevcut grafikleri değiştirebilir miyim?**
-   - Evet, mevcut sunumlarınızı yükleyebilir ve düzenleyebilirsiniz.
-3. **Sunumları kaydederken oluşan hataları nasıl düzeltebilirim?**
-   - Çıkış yolunun yazılabilir olduğundan emin olun ve izin sorunlarını kontrol edin.
-4. **Halka grafiklerin dışında diğer grafik türleri için destek var mı?**
-   - Kesinlikle, Aspose.Slides çok çeşitli grafik türlerini destekler.
-5. **Aspose.Slides web uygulamalarıyla kullanılabilir mi?**
-   - Evet, API'si arka uç sistemlere entegre edilebilir ve web servisleri aracılığıyla kullanıma sunulabilir.
+
+**Bir halka grafiği için ayarlayabileceğim maksimum delik boyutu nedir?**  
+Tam daire grafiği için bunu %100'e kadar ayarlayabilirsiniz.
+
+**Aspose.Slides kullanarak bir PowerPoint dosyasındaki mevcut grafikleri değiştirebilir miyim?**  
+Evet, mevcut sunumlarınızı yükleyebilir ve düzenleyebilirsiniz.
+
+**Sunumları kaydederken oluşan hataları nasıl düzeltebilirim?**  
+Çıkış yolunun yazılabilir olduğundan emin olun ve izin sorunlarını kontrol edin.
+
+**Halka grafiklerin dışında diğer grafik türleri için destek var mı?**  
+Kesinlikle, Aspose.Slides çok çeşitli grafik türlerini destekler.
+
+**Aspose.Slides web uygulamalarıyla kullanılabilir mi?**  
+Evet, API'si arka uç sistemlere entegre edilebilir ve web servisleri aracılığıyla kullanıma sunulabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

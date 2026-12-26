@@ -171,13 +171,17 @@ Prêt à vous lancer dans l'animation ? Essayez d'appliquer ces techniques à v
 
 ## Section FAQ
 
-1. **Puis-je appliquer plusieurs animations à un seul paragraphe ?**
-   - Oui, vous pouvez ajouter divers effets de manière séquentielle sur un seul élément de texte pour un flux d'animation amélioré.
-2. **Comment gérer les présentations avec des structures de diapositives complexes ?**
-   - Utilisez l'API robuste d'Aspose.Slides pour naviguer par programmation dans les formes et les diapositives imbriquées.
-3. **Est-il possible de prévisualiser les animations avant de les enregistrer ?**
-   - Bien que les aperçus directs ne soient pas disponibles, enregistrez les versions intermédiaires pour les tester dans PowerPoint.
-4. **Que faire si ma présentation est trop volumineuse pour la mémoire ?**
-   - Optimisez en traitant des sections plus petites individuellement ou en ajustant le contenu des diapositives selon vos besoins.
-5. **Comment puis-je automatiser les tâches répétitives avec Aspose.Slides ?**
-   - Utilisez des scripts Python pour automatiser les tâches courantes et rationaliser votre flux de travail.
+**Puis-je appliquer plusieurs animations à un seul paragraphe ?**  
+Oui, vous pouvez ajouter divers effets de manière séquentielle sur un seul élément de texte pour un flux d'animation amélioré.
+
+**Comment gérer les présentations avec des structures de diapositives complexes ?**  
+Utilisez l'API robuste d'Aspose.Slides pour naviguer par programmation dans les formes et les diapositives imbriquées.
+
+**Est-il possible de prévisualiser les animations avant de les enregistrer ?**  
+Bien que les aperçus directs ne soient pas disponibles, enregistrez les versions intermédiaires pour les tester dans PowerPoint.
+
+**Que faire si ma présentation est trop volumineuse pour la mémoire ?**  
+Optimisez en traitant des sections plus petites individuellement ou en ajustant le contenu des diapositives selon vos besoins.
+
+**Comment puis-je automatiser les tâches répétitives avec Aspose.Slides ?**  
+Utilisez des scripts Python pour automatiser les tâches courantes et rationaliser votre flux de travail.

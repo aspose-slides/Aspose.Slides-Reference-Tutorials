@@ -148,20 +148,20 @@ Gotowy na udoskonalenie swoich umiejętności prezentacyjnych? Spróbuj wdroży�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` z wiersza poleceń.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` z wiersza poleceń.
 
-2. **Czy mogę ręcznie dostosować przedziały histogramu?**
-   - Tak, poprzez modyfikację punktów danych i konfiguracji koszy w skrypcie.
+**Czy mogę ręcznie dostosować przedziały histogramu?**  
+Tak, poprzez modyfikację punktów danych i konfiguracji koszy w skrypcie.
 
-3. **Czy można zapisywać prezentacje w formatach innych niż PPTX?**
-   - Aspose.Slides obsługuje wiele formatów eksportu; zapoznaj się z [dokumentacja](https://reference.aspose.com/slides/python-net/) po szczegóły.
+**Czy można zapisywać prezentacje w formatach innych niż PPTX?**  
+Aspose.Slides obsługuje wiele formatów eksportu; zapoznaj się z [dokumentacja](https://reference.aspose.com/slides/python-net/) po szczegóły.
 
-4. **Co zrobić, jeśli podczas instalacji wystąpią błędy?**
-   - Sprawdź, czy środowisko Python i zależności są poprawnie skonfigurowane. Sprawdź ustawienia sieciowe dla instalacji pip.
+**Co zrobić, jeśli podczas instalacji wystąpią błędy?**  
+Sprawdź, czy środowisko Python i zależności są poprawnie skonfigurowane. Sprawdź ustawienia sieciowe dla instalacji pip.
 
-5. **Jak obsługiwać duże zbiory danych w histogramach?**
-   - Przed narysowaniem wykresu należy zoptymalizować dane, filtrując niepotrzebne punkty lub agregując dane, jeśli jest to możliwe.
+**Jak obsługiwać duże zbiory danych w histogramach?**  
+Przed narysowaniem wykresu należy zoptymalizować dane, filtrując niepotrzebne punkty lub agregując dane, jeśli jest to możliwe.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

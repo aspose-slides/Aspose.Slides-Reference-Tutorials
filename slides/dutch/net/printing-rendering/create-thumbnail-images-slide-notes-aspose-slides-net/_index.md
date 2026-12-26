@@ -96,16 +96,22 @@ Wanneer u zich aan deze best practices houdt, is het applicatiegedrag soepel en 
 Door deze handleiding te volgen, hebt u geleerd hoe u miniatuurafbeeldingen van dia-aantekeningen kunt genereren met Aspose.Slides voor .NET. Deze functionaliteit kan uw mogelijkheden voor presentatiebeheer aanzienlijk verbeteren. Ontdek meer functies van Aspose.Slides om uw applicaties verder te verrijken.
 Om uw vaardigheden te blijven verbeteren, verdiept u zich in de [Aspose-documentatie](https://reference.aspose.com/slides/net/) en experimenteren met andere functionaliteiten die de bibliotheek biedt.
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een uitgebreide bibliotheek voor het beheren van PowerPoint-presentaties in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik NuGet, .NET CLI of Package Manager zoals hierboven beschreven.
-3. **Kan ik in één keer miniaturen van alle dia's genereren?**
-   - Ja, herhaal `pres.Slides` en dezelfde logica toepassen op elke dia.
-4. **Welke afbeeldingsformaten worden ondersteund voor het opslaan van miniaturen?**
-   - Aspose.Slides ondersteunt verschillende formaten, zoals JPEG, PNG, BMP, etc.
-5. **Heeft het genereren van miniaturen van grote presentaties gevolgen voor de prestaties?**
-   - Optimaliseer uw code zoals besproken in het gedeelte Prestatieoverwegingen om mogelijke vertragingen te beperken.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een uitgebreide bibliotheek voor het beheren van PowerPoint-presentaties in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik NuGet, .NET CLI of Package Manager zoals hierboven beschreven.
+
+**Kan ik in één keer miniaturen van alle dia's genereren?**  
+Ja, herhaal `pres.Slides` en dezelfde logica toepassen op elke dia.
+
+**Welke afbeeldingsformaten worden ondersteund voor het opslaan van miniaturen?**  
+Aspose.Slides ondersteunt verschillende formaten, zoals JPEG, PNG, BMP, etc.
+
+**Heeft het genereren van miniaturen van grote presentaties gevolgen voor de prestaties?**  
+Optimaliseer uw code zoals besproken in het gedeelte Prestatieoverwegingen om mogelijke vertragingen te beperken.
+
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

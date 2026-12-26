@@ -146,20 +146,20 @@ Deze tutorial behandelde het opzetten van een PowerPoint-sjabloon, het klonen va
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik de .NET CLI, Package Manager of NuGet UI zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik de .NET CLI, Package Manager of NuGet UI zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar overweeg om een licentie aan te schaffen voor uitgebreidere functies.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar overweeg om een licentie aan te schaffen voor uitgebreidere functies.
 
-3. **Welke mediatypen kunnen worden gekoppeld met behulp van ActiveX-besturingselementen?**
-   - Video's in ondersteunde formaten zoals MP4 kunnen rechtstreeks binnen de presentatie worden gekoppeld.
+**Welke mediatypen kunnen worden gekoppeld met behulp van ActiveX-besturingselementen?**  
+Video's in ondersteunde formaten zoals MP4 kunnen rechtstreeks binnen de presentatie worden gekoppeld.
 
-4. **Hoe los ik problemen op met ontbrekende video's in mijn presentatie?**
-   - Controleer de bestandspaden en zorg ervoor dat uw PowerPoint-bestand het gebruikte videoformaat ondersteunt.
+**Hoe los ik problemen op met ontbrekende video's in mijn presentatie?**  
+Controleer de bestandspaden en zorg ervoor dat uw PowerPoint-bestand het gebruikte videoformaat ondersteunt.
 
-5. **Is Aspose.Slides compatibel met alle .NET-versies?**
-   - Het is compatibel met een breed scala aan .NET-omgevingen, waaronder .NET Framework en .NET Core/5+.
+**Is Aspose.Slides compatibel met alle .NET-versies?**  
+Het is compatibel met een breed scala aan .NET-omgevingen, waaronder .NET Framework en .NET Core/5+.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

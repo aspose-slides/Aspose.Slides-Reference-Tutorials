@@ -165,16 +165,20 @@ Als u verder wilt ontdekken wat u met Aspose.Slides kunt bereiken, kunt u zich v
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Met een gratis proefperiode kunt u de mogelijkheden ervan testen.
-2. **Is het mogelijk om meerdere SVG-afbeeldingen aan één presentatie toe te voegen?**
-   - Zeker! Herhaal de stappen voor het toevoegen van afbeeldingen voor elk SVG-bestand.
-3. **Naar welke formaten kan ik mijn presentaties exporteren?**
-   - Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Concentreer u op het optimaliseren van afbeeldingen en het toepassen van geheugenbeheertechnieken.
-5. **Kunnen SVG-animaties rechtstreeks aan dia's worden toegevoegd?**
-   - Hoewel Aspose.Slides statische SVG's kan insluiten, vereisen geanimeerde SVG-functies mogelijk extra verwerking.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Met een gratis proefperiode kunt u de mogelijkheden ervan testen.
+
+**Is het mogelijk om meerdere SVG-afbeeldingen aan één presentatie toe te voegen?**  
+Zeker! Herhaal de stappen voor het toevoegen van afbeeldingen voor elk SVG-bestand.
+
+**Naar welke formaten kan ik mijn presentaties exporteren?**  
+Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Concentreer u op het optimaliseren van afbeeldingen en het toepassen van geheugenbeheertechnieken.
+
+**Kunnen SVG-animaties rechtstreeks aan dia's worden toegevoegd?**  
+Hoewel Aspose.Slides statische SVG's kan insluiten, vereisen geanimeerde SVG-functies mogelijk extra verwerking.
 
 ## Bronnen
 

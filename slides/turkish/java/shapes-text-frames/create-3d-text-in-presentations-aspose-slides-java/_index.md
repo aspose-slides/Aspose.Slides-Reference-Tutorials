@@ -185,20 +185,20 @@ Ek özellikleri keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphane.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphane.
 
-2. **Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Bağımlılığınızı ekleyin `pom.xml` Yukarıdaki kurulum bölümünde gösterildiği gibi dosyayı kurun.
+**Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**  
+Bağımlılığınızı ekleyin `pom.xml` Yukarıdaki kurulum bölümünde gösterildiği gibi dosyayı kurun.
 
-3. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Gelişmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Gelişmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
 
-4. **Sunumlarda 3D efektlerin amacı nedir?**
-   - Slaytlarınıza derinlik ve görsel ilgi katarak onları daha ilgi çekici hale getirmek.
+**Sunumlarda 3D efektlerin amacı nedir?**  
+Slaytlarınıza derinlik ve görsel ilgi katarak onları daha ilgi çekici hale getirmek.
 
-5. **Sunumumu resim olarak nasıl kaydedebilirim?**
-   - Kullanın `save` İstenilen formattaki bir slayt nesnesi üzerinde yöntem.
+**Sunumumu resim olarak nasıl kaydedebilirim?**  
+Kullanın `save` İstenilen formattaki bir slayt nesnesi üzerinde yöntem.
 
 ## Anahtar Kelime Önerileri
 - "Java için Aspose.Slides"

@@ -176,20 +176,20 @@ Para optimizar el rendimiento al utilizar Aspose.Slides:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Java en mi máquina?**
-   - Agréguelo como una dependencia de Maven o Gradle, o descargue el JAR desde su página de lanzamientos.
+**¿Cómo instalo Aspose.Slides para Java en mi máquina?**  
+Agréguelo como una dependencia de Maven o Gradle, o descargue el JAR desde su página de lanzamientos.
 
-2. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, comience con una prueba gratuita para probar sus capacidades antes de decidir comprar una licencia.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, comience con una prueba gratuita para probar sus capacidades antes de decidir comprar una licencia.
 
-3. **¿Qué efectos de boceto están disponibles en Aspose.Slides?**
-   - Los efectos de boceto incluyen estilos como garabatos y líneas dibujadas a mano para agregarle un toque creativo a las formas.
+**¿Qué efectos de boceto están disponibles en Aspose.Slides?**  
+Los efectos de boceto incluyen estilos como garabatos y líneas dibujadas a mano para agregarle un toque creativo a las formas.
 
-4. **¿Cómo exporto diapositivas como imágenes?**
-   - Utilice el `getImage` método en un `ISlide` objeto con dimensiones especificadas y luego guárdelo usando el formato de imagen deseado.
+**¿Cómo exporto diapositivas como imágenes?**  
+Utilice el `getImage` método en un `ISlide` objeto con dimensiones especificadas y luego guárdelo usando el formato de imagen deseado.
 
-5. **¿Cuáles son los problemas comunes al trabajar con Aspose.Slides para Java?**
-   - Los problemas comunes incluyen errores de validación de licencia y pérdidas de memoria; asegúrese de eliminar correctamente los objetos para administrar los recursos de manera eficiente.
+**¿Cuáles son los problemas comunes al trabajar con Aspose.Slides para Java?**  
+Los problemas comunes incluyen errores de validación de licencia y pérdidas de memoria; asegúrese de eliminar correctamente los objetos para administrar los recursos de manera eficiente.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).

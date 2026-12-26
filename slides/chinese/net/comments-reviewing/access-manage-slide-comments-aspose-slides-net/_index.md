@@ -138,16 +138,20 @@ foreach (var comment1 in author.Comments)
 
 ## 常见问题解答部分
 
-1. **如果我的演示文稿没有评论怎么办？**
-   - 这 `commentAuthors` 集合将为空，因此请确保在处理之前检查其数量。
-2. **如何处理访问文件时的异常？**
-   - 在文件访问代码周围使用 try-catch 块来优雅地管理潜在的 IO 错误。
-3. **Aspose.Slides 可以以批处理模式处理演示文稿吗？**
-   - 是的，您可以遍历演示文件目录并应用相同的逻辑。
-4. **可处理的评论数量有限制吗？**
-   - 虽然 Aspose.Slides 可以有效地处理大型文档，但处理极大量的文档可能需要优化策略。
-5. **在哪里可以找到更多 Aspose.Slides 的示例？**
-   - 查看 [Aspose 的文档](https://reference.aspose.com/slides/net/) 以及提供全面指南和社区支持的论坛。
+**如果我的演示文稿没有评论怎么办？**  
+这 `commentAuthors` 集合将为空，因此请确保在处理之前检查其数量。
+
+**如何处理访问文件时的异常？**  
+在文件访问代码周围使用 try-catch 块来优雅地管理潜在的 IO 错误。
+
+**Aspose.Slides 可以以批处理模式处理演示文稿吗？**  
+是的，您可以遍历演示文件目录并应用相同的逻辑。
+
+**可处理的评论数量有限制吗？**  
+虽然 Aspose.Slides 可以有效地处理大型文档，但处理极大量的文档可能需要优化策略。
+
+**在哪里可以找到更多 Aspose.Slides 的示例？**  
+查看 [Aspose 的文档](https://reference.aspose.com/slides/net/) 以及提供全面指南和社区支持的论坛。
 
 ## 资源
 - **文档**：探索详细的 API 参考 [Aspose 文档](https://reference.aspose.com/slides/net/)

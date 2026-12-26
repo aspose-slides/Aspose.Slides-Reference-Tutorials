@@ -139,16 +139,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende PowerPo
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor .NET gebruikt?** 
-   Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
-2. **Kan ik de kleuren van andere grafiekelementen wijzigen met Aspose.Slides?**
-   Ja, u kunt verschillende grafiekelementen aanpassen, zoals gegevenspunten, assen en meer.
-3. **Is er ondersteuning voor .NET Core?**
-   Ja, Aspose.Slides ondersteunt .NET Standard en is compatibel met .NET Core-projecten.
-4. **Hoe vraag ik een tijdelijk rijbewijs aan?**
-   Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-5. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Slides?**
-   Zorg ervoor dat uw ontwikkelomgeving .NET Framework of .NET Core ondersteunt, indien van toepassing.
+**Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
+Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
+
+**Kan ik de kleuren van andere grafiekelementen wijzigen met Aspose.Slides?**  
+Ja, u kunt verschillende grafiekelementen aanpassen, zoals gegevenspunten, assen en meer.
+
+**Is er ondersteuning voor .NET Core?**  
+Ja, Aspose.Slides ondersteunt .NET Standard en is compatibel met .NET Core-projecten.
+
+**Hoe vraag ik een tijdelijk rijbewijs aan?**  
+Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Slides?**  
+Zorg ervoor dat uw ontwikkelomgeving .NET Framework of .NET Core ondersteunt, indien van toepassing.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

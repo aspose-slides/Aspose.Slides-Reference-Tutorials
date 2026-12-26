@@ -134,16 +134,22 @@ In deze tutorial heb je geleerd hoe je aangepaste lettertypen in presentaties ku
 - Experimenteer met verschillende lettertypen om te ontdekken welke het beste bij u past.
 **Oproep tot actie**: Pas deze oplossingen toe in uw volgende presentatieproject en zie hoe uw presentatie er werkelijk uitziet!
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek voor het beheren van PowerPoint-presentaties in Java.
-2. **Hoe laad ik aangepaste lettertypen met Aspose.Slides?**
-   - Gebruik `FontsLoader.loadExternalFonts` met het pad naar uw lettertypebestanden.
-3. **Kan ik meerdere aangepaste lettertypen in één presentatie gebruiken?**
-   - Ja, geef alle vereiste lettertypepaden op bij het laden.
-4. **Wat moet ik doen als mijn aangepaste lettertypen niet correct worden weergegeven?**
-   - Zorg ervoor dat de lettertypebestanden toegankelijk zijn en wis indien nodig de lettertypecache.
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**
-   - Beheer bronnen regelmatig, wis caches en volg de aanbevolen procedures voor Java-geheugenbeheer.
+
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek voor het beheren van PowerPoint-presentaties in Java.
+
+**Hoe laad ik aangepaste lettertypen met Aspose.Slides?**  
+Gebruik `FontsLoader.loadExternalFonts` met het pad naar uw lettertypebestanden.
+
+**Kan ik meerdere aangepaste lettertypen in één presentatie gebruiken?**  
+Ja, geef alle vereiste lettertypepaden op bij het laden.
+
+**Wat moet ik doen als mijn aangepaste lettertypen niet correct worden weergegeven?**  
+Zorg ervoor dat de lettertypebestanden toegankelijk zijn en wis indien nodig de lettertypecache.
+
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**  
+Beheer bronnen regelmatig, wis caches en volg de aanbevolen procedures voor Java-geheugenbeheer.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)

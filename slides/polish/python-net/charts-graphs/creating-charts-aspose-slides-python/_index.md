@@ -158,16 +158,21 @@ W tym samouczku zbadaliśmy, jak tworzyć i konfigurować wykresy w prezentacjac
 **Następne kroki:** Aby ugruntować swoją wiedzę, spróbuj zastosować te koncepcje w rzeczywistym projekcie.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby łatwo pobrać i zainstalować.
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub ubiegać się o licencję tymczasową.
-3. **Czy istnieje możliwość dalszego dostosowania etykiet danych wykresu?**
-   - Oczywiście! Możesz odkryć więcej opcji formatowania udostępnianych przez API biblioteki.
-4. **Jakie są najczęstsze problemy występujące przy tworzeniu wykresów?**
-   - Upewnij się, że wszystkie punkty danych są poprawnie sformatowane i powiązane z odpowiednimi seriami.
-5. **Jak zintegrować Aspose.Slides z innymi systemami?**
-   - Użyj wszechstronnego interfejsu API, aby bezproblemowo zintegrować go z istniejącymi projektami Python.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby łatwo pobrać i zainstalować.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub ubiegać się o licencję tymczasową.
+
+**Czy istnieje możliwość dalszego dostosowania etykiet danych wykresu?**  
+Oczywiście! Możesz odkryć więcej opcji formatowania udostępnianych przez API biblioteki.
+
+**Jakie są najczęstsze problemy występujące przy tworzeniu wykresów?**  
+Upewnij się, że wszystkie punkty danych są poprawnie sformatowane i powiązane z odpowiednimi seriami.
+
+**Jak zintegrować Aspose.Slides z innymi systemami?**  
+Użyj wszechstronnego interfejsu API, aby bezproblemowo zintegrować go z istniejącymi projektami Python.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

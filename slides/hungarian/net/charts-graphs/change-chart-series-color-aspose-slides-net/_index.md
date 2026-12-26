@@ -140,16 +140,20 @@ következő lépések közé tartozik a diagramok további testreszabási lehet�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t egy .NET Core projektbe?**
-   - Használd a `dotnet add package` parancsot a korábban látható módon a zökkenőmentes integráláshoz.
-2. **Módosíthatom egyszerre több adatpont színét?**
-   - Igen, ciklusonként menj végig az adatpontokon, és alkalmazd a változtatásokat ezen a cikluson belül.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány diagramot módosíthatok egy prezentációban?**
-   - Nincsenek inherens korlátok, de a teljesítmény változhat nagyon nagyméretű prezentációk esetén.
-4. **Hogyan tudom visszavonni a változtatásokat, ha a szín nem megfelelően néz ki?**
-   - Egyszerűen töltse be újra az eredeti fájlt, és alkalmazza újra a szükséges módosításokat.
-5. **Milyen egyéb funkciókat kínál az Aspose.Slides?**
-   - Számos funkciót támogat, beleértve a diakezelést, a szövegformázást és a médiakezelést.
+**Hogyan telepíthetem az Aspose.Slides-t egy .NET Core projektbe?**  
+Használd a `dotnet add package` parancsot a korábban látható módon a zökkenőmentes integráláshoz.
+
+**Módosíthatom egyszerre több adatpont színét?**  
+Igen, ciklusonként menj végig az adatpontokon, és alkalmazd a változtatásokat ezen a cikluson belül.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány diagramot módosíthatok egy prezentációban?**  
+Nincsenek inherens korlátok, de a teljesítmény változhat nagyon nagyméretű prezentációk esetén.
+
+**Hogyan tudom visszavonni a változtatásokat, ha a szín nem megfelelően néz ki?**  
+Egyszerűen töltse be újra az eredeti fájlt, és alkalmazza újra a szükséges módosításokat.
+
+**Milyen egyéb funkciókat kínál az Aspose.Slides?**  
+Számos funkciót támogat, beleértve a diakezelést, a szövegformázást és a médiakezelést.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

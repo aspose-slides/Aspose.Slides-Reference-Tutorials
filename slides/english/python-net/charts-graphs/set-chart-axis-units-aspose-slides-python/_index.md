@@ -122,16 +122,21 @@ Setting chart axis display units using Aspose.Slides enhances the clarity and pr
 Experiment with different chart types and configurations to further enhance your presentation skills. Consider integrating these features into automated report generation workflows for added efficiency.
 
 ## FAQ Section
-1. **Can I use other units besides millions?**
-   - Yes, Aspose.Slides supports various display units like thousands or billions.
-2. **How do I integrate this feature with existing projects?**
-   - Import the `aspose.slides` module and follow similar steps to add charts to your slides programmatically.
-3. **What if my installation fails?**
-   - Ensure Python and pip are correctly installed, then try installing Aspose.Slides again.
-4. **Can I apply this feature to existing charts in a presentation?**
-   - Yes, you can open an existing presentation and modify its charts as needed.
-5. **Are there limitations on the number of slides or charts?**
-   - There are no specific limits, but performance may vary with very large presentations.
+
+**Can I use other units besides millions?**  
+Yes, Aspose.Slides supports various display units like thousands or billions.
+
+**How do I integrate this feature with existing projects?**  
+Import the `aspose.slides` module and follow similar steps to add charts to your slides programmatically.
+
+**What if my installation fails?**  
+Ensure Python and pip are correctly installed, then try installing Aspose.Slides again.
+
+**Can I apply this feature to existing charts in a presentation?**  
+Yes, you can open an existing presentation and modify its charts as needed.
+
+**Are there limitations on the number of slides or charts?**  
+There are no specific limits, but performance may vary with very large presentations.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

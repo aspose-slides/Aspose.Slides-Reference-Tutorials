@@ -146,16 +146,20 @@ Bạn đã sẵn sàng áp dụng những kỹ thuật này vào dự án của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào tôi có thể thiết lập các cấp độ truy cập khác nhau cho các tệp PDF của mình?**
-   - Tùy chỉnh `PdfAccessPermissions` bitmask để bao gồm hoặc loại trừ các quyền cụ thể như sao chép nội dung hoặc sửa đổi chú thích.
-2. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn sẽ cần có giấy phép.
-3. **Tôi có thể áp dụng những thiết lập này cho tài liệu Word không?**
-   - Có, Aspose cũng cung cấp thư viện cho các loại tài liệu khác như .NET và Java.
-4. **Quyền truy cập PDF có những hạn chế gì?**
-   - Quyền có thể bị ghi đè bởi người dùng có hiểu biết bằng một số công cụ nhất định; chúng không thể thay thế mã hóa mạnh đối với dữ liệu có độ nhạy cảm cao.
-5. **Làm thế nào để khắc phục lỗi khi lưu tệp PDF?**
-   - Kiểm tra thiết lập giấy phép, đảm bảo tất cả đường dẫn và tên tệp đều chính xác và xác minh rằng bạn đang sử dụng đúng phiên bản Aspose.Slides.
+**Làm thế nào tôi có thể thiết lập các cấp độ truy cập khác nhau cho các tệp PDF của mình?**  
+Tùy chỉnh `PdfAccessPermissions` bitmask để bao gồm hoặc loại trừ các quyền cụ thể như sao chép nội dung hoặc sửa đổi chú thích.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn sẽ cần có giấy phép.
+
+**Tôi có thể áp dụng những thiết lập này cho tài liệu Word không?**  
+Có, Aspose cũng cung cấp thư viện cho các loại tài liệu khác như .NET và Java.
+
+**Quyền truy cập PDF có những hạn chế gì?**  
+Quyền có thể bị ghi đè bởi người dùng có hiểu biết bằng một số công cụ nhất định; chúng không thể thay thế mã hóa mạnh đối với dữ liệu có độ nhạy cảm cao.
+
+**Làm thế nào để khắc phục lỗi khi lưu tệp PDF?**  
+Kiểm tra thiết lập giấy phép, đảm bảo tất cả đường dẫn và tên tệp đều chính xác và xác minh rằng bạn đang sử dụng đúng phiên bản Aspose.Slides.
 
 ## Tài nguyên
 - **Tài liệu**: Để biết thêm thông tin chi tiết, hãy truy cập [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

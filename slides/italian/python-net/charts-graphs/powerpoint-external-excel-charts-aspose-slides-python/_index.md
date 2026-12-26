@@ -140,16 +140,21 @@ Integrando Aspose.Slides per Python nel tuo flusso di lavoro, puoi creare presen
 Pronti a fare un ulteriore passo avanti? Provate a implementare queste tecniche nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzare il comando pip: `pip install aspose.slides`.
-2. **Posso utilizzare Aspose.Slides con altre origini dati oltre a Excel?**
-   - Sì, Aspose.Slides supporta vari formati di dati, anche se questo tutorial si concentra sulle cartelle di lavoro di Excel.
-3. **Cosa succede se il mio grafico non viene visualizzato correttamente nella presentazione?**
-   - Ricontrolla i riferimenti alle celle e assicurati che la cartella di lavoro esterna sia accessibile in fase di esecuzione.
-4. **Come posso ottenere una licenza temporanea per Aspose.Slides?**
-   - Visita [Pagina delle licenze di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
-5. **Esistono limitazioni all'utilizzo delle funzionalità di prova gratuite di Aspose.Slides?**
-   - La versione di prova gratuita potrebbe presentare alcune restrizioni d'uso, come ad esempio l'aggiunta di filigrane nei file esportati.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzare il comando pip: `pip install aspose.slides`.
+
+**Posso utilizzare Aspose.Slides con altre origini dati oltre a Excel?**  
+Sì, Aspose.Slides supporta vari formati di dati, anche se questo tutorial si concentra sulle cartelle di lavoro di Excel.
+
+**Cosa succede se il mio grafico non viene visualizzato correttamente nella presentazione?**  
+Ricontrolla i riferimenti alle celle e assicurati che la cartella di lavoro esterna sia accessibile in fase di esecuzione.
+
+**Come posso ottenere una licenza temporanea per Aspose.Slides?**  
+Visita [Pagina delle licenze di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+
+**Esistono limitazioni all'utilizzo delle funzionalità di prova gratuite di Aspose.Slides?**  
+La versione di prova gratuita potrebbe presentare alcune restrizioni d'uso, come ad esempio l'aggiunta di filigrane nei file esportati.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

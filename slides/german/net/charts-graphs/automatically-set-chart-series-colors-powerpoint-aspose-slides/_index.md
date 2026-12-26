@@ -162,20 +162,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Farbgebung von Diagrammreihen 
 Als Nächstes sollten Sie die erweiterten Funktionen von Aspose.Slides erkunden oder es in andere Datenvisualisierungstools integrieren.
 
 ## FAQ-Bereich
-1. **Wie ändere ich den Diagrammtyp in Aspose.Slides?**
-   - Verwenden Sie andere Werte als `ChartType` um verschiedene Diagrammtypen wie Kreis-, Liniendiagramme usw. zu erstellen.
 
-2. **Kann ich diese Methode auf bestehende Präsentationen anwenden?**
-   - Ja, laden Sie einfach eine vorhandene Präsentation und befolgen Sie die gleichen Schritte, um die Diagramme zu ändern.
+**Wie ändere ich den Diagrammtyp in Aspose.Slides?**  
+Verwenden Sie andere Werte als `ChartType` um verschiedene Diagrammtypen wie Kreis-, Liniendiagramme usw. zu erstellen.
 
-3. **Was ist, wenn meine Datenquelle dynamisch ist?**
-   - Passen Sie den Code an, um Daten aus Datenbanken oder anderen Quellen abzurufen, bevor Sie Diagrammreihen füllen.
+**Kann ich diese Methode auf bestehende Präsentationen anwenden?**  
+Ja, laden Sie einfach eine vorhandene Präsentation und befolgen Sie die gleichen Schritte, um die Diagramme zu ändern.
 
-4. **Wie kann ich große Datensätze in Aspose.Slides verarbeiten?**
-   - Optimieren Sie die Handhabung Ihrer Datensätze mit effizienten Schleifen und ziehen Sie in Erwägung, große Präsentationen in kleinere aufzuteilen.
+**Was ist, wenn meine Datenquelle dynamisch ist?**  
+Passen Sie den Code an, um Daten aus Datenbanken oder anderen Quellen abzurufen, bevor Sie Diagrammreihen füllen.
 
-5. **Welche häufigen Probleme treten bei der Arbeit mit Diagrammen in Aspose.Slides auf?**
-   - Stellen Sie sicher, dass die Diagrammwerte die richtigen Datentypen verwenden und überprüfen Sie, ob die Reihen- und Kategorieindizes den erwarteten Bereichen entsprechen.
+**Wie kann ich große Datensätze in Aspose.Slides verarbeiten?**  
+Optimieren Sie die Handhabung Ihrer Datensätze mit effizienten Schleifen und ziehen Sie in Erwägung, große Präsentationen in kleinere aufzuteilen.
+
+**Welche häufigen Probleme treten bei der Arbeit mit Diagrammen in Aspose.Slides auf?**  
+Stellen Sie sicher, dass die Diagrammwerte die richtigen Datentypen verwenden und überprüfen Sie, ob die Reihen- und Kategorieindizes den erwarteten Bereichen entsprechen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

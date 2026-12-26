@@ -116,17 +116,20 @@ Experimente implementar esta solução em seus projetos para ver os benefícios 
 
 ## Seção de perguntas frequentes
 
-1. **O que é SmartArt no PowerPoint?**
-   - SmartArt se refere a uma coleção de gráficos que podem representar informações visualmente em apresentações.
-   
-2. **Como começar a usar o Aspose.Slides para Python?**
-   - Instale via pip e obtenha uma licença no site da Aspose.
-3. **Posso usar esse método em qualquer arquivo do PowerPoint?**
-   - Sim, desde que contenha elementos SmartArt que sejam acessíveis programaticamente.
-4. **E se meu layout não for reconhecido?**
-   - Verifique novamente o conteúdo da sua apresentação e certifique-se de que ele corresponde aos layouts predefinidos no Aspose.Slides.
-5. **Existe um limite para o número de slides que posso processar?**
-   - Não há limite explícito, mas o desempenho pode variar com o número de slides devido a restrições de recursos.
+**O que é SmartArt no PowerPoint?**  
+SmartArt se refere a uma coleção de gráficos que podem representar informações visualmente em apresentações.
+
+**Como começar a usar o Aspose.Slides para Python?**  
+Instale via pip e obtenha uma licença no site da Aspose.
+
+**Posso usar esse método em qualquer arquivo do PowerPoint?**  
+Sim, desde que contenha elementos SmartArt que sejam acessíveis programaticamente.
+
+**E se meu layout não for reconhecido?**  
+Verifique novamente o conteúdo da sua apresentação e certifique-se de que ele corresponde aos layouts predefinidos no Aspose.Slides.
+
+**Existe um limite para o número de slides que posso processar?**  
+Não há limite explícito, mas o desempenho pode variar com o número de slides devido a restrições de recursos.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

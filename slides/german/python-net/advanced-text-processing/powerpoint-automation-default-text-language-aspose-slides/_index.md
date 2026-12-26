@@ -143,20 +143,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für Python eine Standardtextsp
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen mit Python.
-   
-2. **Wie stelle ich eine andere Textsprache als Englisch ein?**
-   - Verwenden Sie den entsprechenden BCP-47-Code (z. B. „fr-FR“ für Französisch).
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen mit Python.
 
-3. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Ja, mit den richtigen Techniken zur Ressourcenverwaltung und -optimierung.
+**Wie stelle ich eine andere Textsprache als Englisch ein?**  
+Verwenden Sie den entsprechenden BCP-47-Code (z. B. „fr-FR“ für Französisch).
 
-4. **Was sind LoadOptions in Aspose.Slides?**
-   - Es handelt sich um ein Konfigurationsobjekt, mit dem Sie Einstellungen wie die Standardtextsprache beim Laden einer Präsentation festlegen können.
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, mit den richtigen Techniken zur Ressourcenverwaltung und -optimierung.
 
-5. **Ist der Erwerb einer Lizenz für Entwicklungszwecke erforderlich?**
-   - Für kurzfristige Tests und Entwicklungen kann eine temporäre Lizenz ohne Einschränkungen erworben werden.
+**Was sind LoadOptions in Aspose.Slides?**  
+Es handelt sich um ein Konfigurationsobjekt, mit dem Sie Einstellungen wie die Standardtextsprache beim Laden einer Präsentation festlegen können.
+
+**Ist der Erwerb einer Lizenz für Entwicklungszwecke erforderlich?**  
+Für kurzfristige Tests und Entwicklungen kann eine temporäre Lizenz ohne Einschränkungen erworben werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

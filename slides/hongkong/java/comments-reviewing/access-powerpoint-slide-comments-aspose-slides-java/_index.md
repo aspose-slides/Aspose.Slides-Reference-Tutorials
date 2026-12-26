@@ -148,16 +148,21 @@ public class Main {
 若要繼續探索 Aspose.Slides，請考慮嘗試其他功能，例如投影片操作或將簡報轉換為不同的格式。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Java？**
-   - 一個使用 Java 以程式設計方式管理 PowerPoint 檔案的強大函式庫。
-2. **我可以同時存取多張投影片的評論嗎？**
-   - 是的，在整個簡報中遍歷所有作者及其相關評論。
-3. **如何有效率地處理大型簡報？**
-   - 處置 `Presentation` 對象，並考慮在必要時分塊處理幻燈片。
-4. **是否可以使用 Aspose.Slides 修改投影片註解？**
-   - 目前，您可以訪問但不能直接修改評論。但是，您可以重新建立包含更新內容的幻燈片。
-5. **在哪裡可以找到更多 Aspose.Slides 使用範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
+
+**什麼是 Aspose.Slides for Java？**  
+一個使用 Java 以程式設計方式管理 PowerPoint 檔案的強大函式庫。
+
+**我可以同時存取多張投影片的評論嗎？**  
+是的，在整個簡報中遍歷所有作者及其相關評論。
+
+**如何有效率地處理大型簡報？**  
+處置 `Presentation` 對象，並考慮在必要時分塊處理幻燈片。
+
+**是否可以使用 Aspose.Slides 修改投影片註解？**  
+目前，您可以訪問但不能直接修改評論。但是，您可以重新建立包含更新內容的幻燈片。
+
+**在哪裡可以找到更多 Aspose.Slides 使用範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 - **文件**： [Aspose.Slides Java 參考](https://reference.aspose.com/slides/java/)

@@ -180,22 +180,17 @@ Sẵn sàng để bắt đầu? Truy cập [Tài liệu Aspose.Slides cho Java](
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides bằng Maven hoặc Gradle?**
-   
-   Thực hiện theo các bước được nêu trong phần "Thiết lập Aspose.Slides cho Java" để thêm các phụ thuộc thông qua Maven hoặc Gradle.
+**Làm thế nào để cài đặt Aspose.Slides bằng Maven hoặc Gradle?**  
+Thực hiện theo các bước được nêu trong phần "Thiết lập Aspose.Slides cho Java" để thêm các phụ thuộc thông qua Maven hoặc Gradle.
 
-2. **Tôi phải làm gì nếu phương trình toán học của tôi không hiển thị chính xác?**
-   
-   Kiểm tra của bạn `MathematicalText` định dạng và đảm bảo tất cả các liên kết và chữ số trên được thiết lập chính xác.
+**Tôi phải làm gì nếu phương trình toán học của tôi không hiển thị chính xác?**  
+Kiểm tra của bạn `MathematicalText` định dạng và đảm bảo tất cả các liên kết và chữ số trên được thiết lập chính xác.
 
-3. **Tôi có thể sử dụng Aspose.Slides cho Java trong các ứng dụng thương mại không?**
-   
-   Có, nhưng bạn sẽ cần phải có giấy phép từ [Đặt ra](https://purchase.aspose.com/buy).
+**Tôi có thể sử dụng Aspose.Slides cho Java trong các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải có giấy phép từ [Đặt ra](https://purchase.aspose.com/buy).
 
-4. **Có hỗ trợ cho các ngôn ngữ lập trình khác không?**
-   
-   Có, Aspose cung cấp thư viện cho .NET, C++ và nhiều ngôn ngữ khác.
+**Có hỗ trợ cho các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho .NET, C++ và nhiều ngôn ngữ khác.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**
-   
-   Quản lý tài nguyên hiệu quả và xử lý kịp thời các vật dụng không sử dụng.
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**  
+Quản lý tài nguyên hiệu quả và xử lý kịp thời các vật dụng không sử dụng.

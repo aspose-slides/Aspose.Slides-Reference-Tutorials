@@ -130,16 +130,21 @@ By following this guide, you now have the skills to automate text replacement in
 **Next Steps**: Explore other features of Aspose.Slides, such as slide cloning or adding animations, to further enhance your presentations.
 
 ## FAQ Section
-1. **How do I get started with Aspose.Slides?**
-   - Begin by setting up the library in your Java project via Maven, Gradle, or direct download.
-2. **Can I replace text across multiple slides?**
-   - Yes, loop through all slides and apply the same logic to each one.
-3. **What if a slide doesn’t have placeholders?**
-   - Check for `null` values in `getPlaceholder()` before attempting text replacement.
-4. **How do I handle different file formats?**
-   - Aspose.Slides supports various PowerPoint formats; ensure you save with the correct format using `SaveFormat`.
-5. **Is there a limit to the number of slides I can process?**
-   - No specific limit, but performance may vary based on your system’s resources.
+
+**How do I get started with Aspose.Slides?**  
+Begin by setting up the library in your Java project via Maven, Gradle, or direct download.
+
+**Can I replace text across multiple slides?**  
+Yes, loop through all slides and apply the same logic to each one.
+
+**What if a slide doesn’t have placeholders?**  
+Check for `null` values in `getPlaceholder()` before attempting text replacement.
+
+**How do I handle different file formats?**  
+Aspose.Slides supports various PowerPoint formats; ensure you save with the correct format using `SaveFormat`.
+
+**Is there a limit to the number of slides I can process?**  
+No specific limit, but performance may vary based on your system’s resources.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

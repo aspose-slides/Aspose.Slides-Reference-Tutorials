@@ -98,16 +98,22 @@ Aspose.Slides for .NET 功能多样，可集成到各种系统中。以下是一
 - 调查自动化演示相关任务的集成可能性。
 准备好实施这个解决方案了吗？立即在您的项目中试用！
 ## 常见问题解答部分
-1. **PDF 转换中的光栅化是什么？**
-   - 光栅化将文本转换为图像，确保不受支持的字体正确显示。
-2. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，可以免费试用来测试基本功能。
-3. **如何使用 Aspose.Slides 处理大型演示文稿？**
-   - 优化内容并有效管理内存。
-4. **在哪里可以找到有关 Aspose.Slides for .NET 的更多资源？**
-   - 访问 [文档](https://reference.aspose.com/slides/net/) 以获得详细指导。
-5. **如果我的 PDF 转换失败怎么办？**
-   - 检查常见问题，例如缺少字体或权限不足，并参考本指南中提供的故障排除提示。
+
+**PDF 转换中的光栅化是什么？**  
+光栅化将文本转换为图像，确保不受支持的字体正确显示。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，可以免费试用来测试基本功能。
+
+**如何使用 Aspose.Slides 处理大型演示文稿？**  
+优化内容并有效管理内存。
+
+**在哪里可以找到有关 Aspose.Slides for .NET 的更多资源？**  
+访问 [文档](https://reference.aspose.com/slides/net/) 以获得详细指导。
+
+**如果我的 PDF 转换失败怎么办？**  
+检查常见问题，例如缺少字体或权限不足，并参考本指南中提供的故障排除提示。
+
 ## 资源
 - **文档**： [Aspose.Slides .NET文档](https://reference.aspose.com/slides/net/)
 - **下载**： [Aspose.Slides 发布](https://releases.aspose.com/slides/net/)

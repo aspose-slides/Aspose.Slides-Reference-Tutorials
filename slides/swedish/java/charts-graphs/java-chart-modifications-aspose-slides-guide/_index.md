@@ -134,16 +134,21 @@ Genom att följa den här guiden har du lärt dig hur du redigerar diagram i Pow
 **Nästa steg**Försök att tillämpa dessa modifieringar på olika diagramtyper och utforska de omfattande anpassningsalternativen som finns tillgängliga med Aspose.Slides.
 
 ## FAQ-sektion
-1. **Hur hanterar jag licensiering för långsiktig användning?**
-   - Ansök om en tillfällig licens eller köp en prenumeration via [Asposes webbplats](https://purchase.aspose.com/buy).
-2. **Kan jag ändra flera diagram i en presentation?**
-   - Ja, loopa igenom bilder och former för att komma åt alla diagram.
-3. **Vad händer om mina diagramdata överstiger tillgängliga rader i kalkylbladet?**
-   - Se till att din arbetsbok är tillräckligt stor eller öka dess storlek dynamiskt innan du uppdaterar värden.
-4. **Hur kan jag felsöka problem med Aspose.Slides-installationer?**
-   - Kontrollera [Asposes supportforum](https://forum.aspose.com/c/slides/11) för vanliga lösningar och tips.
-5. **Finns det ett sätt att automatisera diagramändringar i batchpresentationer?**
-   - Ja, använd skript för att iterera igenom presentationsfiler med samma modifieringar.
+
+**Hur hanterar jag licensiering för långsiktig användning?**  
+Ansök om en tillfällig licens eller köp en prenumeration via [Asposes webbplats](https://purchase.aspose.com/buy).
+
+**Kan jag ändra flera diagram i en presentation?**  
+Ja, loopa igenom bilder och former för att komma åt alla diagram.
+
+**Vad händer om mina diagramdata överstiger tillgängliga rader i kalkylbladet?**  
+Se till att din arbetsbok är tillräckligt stor eller öka dess storlek dynamiskt innan du uppdaterar värden.
+
+**Hur kan jag felsöka problem med Aspose.Slides-installationer?**  
+Kontrollera [Asposes supportforum](https://forum.aspose.com/c/slides/11) för vanliga lösningar och tips.
+
+**Finns det ett sätt att automatisera diagramändringar i batchpresentationer?**  
+Ja, använd skript för att iterera igenom presentationsfiler med samma modifieringar.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).

@@ -107,16 +107,22 @@ license.SetLicense("path/to/your/license.lic");
 ### 后续步骤
 通过自定义图表样式、添加更多图表类型或集成其他 Aspose 组件（如 Aspose.Cells）来进一步探索增强的数据处理功能。
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**  
-   一个用于在 .NET 中以编程方式操作 PowerPoint 演示文稿的强大库。
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
-   是的，但有限制。您可以考虑获取免费试用版或购买完整功能许可证。
-3. **如何动态更新图表数据？**  
-   利用外部工作簿并在 `SetExternalWorkbook` 方法。
-4. **Aspose.Slides 可以在多个平台上使用吗？**  
-   是的，它支持 Windows、macOS 和 Linux 上的 .NET Framework 和 .NET Core/.NET 5+。
-5. **还支持哪些其他图表类型？**  
-   除了饼图，您还可以使用 Aspose.Slides 创建条形图、折线图等。
+
+**什么是 Aspose.Slides？**  
+一个用于在 .NET 中以编程方式操作 PowerPoint 演示文稿的强大库。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。您可以考虑获取免费试用版或购买完整功能许可证。
+
+**如何动态更新图表数据？**  
+利用外部工作簿并在 `SetExternalWorkbook` 方法。
+
+**Aspose.Slides 可以在多个平台上使用吗？**  
+是的，它支持 Windows、macOS 和 Linux 上的 .NET Framework 和 .NET Core/.NET 5+。
+
+**还支持哪些其他图表类型？**  
+除了饼图，您还可以使用 Aspose.Slides 创建条形图、折线图等。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)
 - [下载最新版本](https://releases.aspose.com/slides/net/)

@@ -192,14 +192,14 @@ using (Presentation presentation = new Presentation(pptxFile))
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 它是一个强大的库，允许开发人员以编程方式在 .NET 应用程序中操作 PowerPoint 演示文稿。
-   
-2. **如何安装 Aspose.Slides for .NET？**
-   - 使用 .NET CLI 或 NuGet 包管理器等包管理器将其添加为依赖项。
+**什么是 Aspose.Slides for .NET？**  
+它是一个强大的库，允许开发人员以编程方式在 .NET 应用程序中操作 PowerPoint 演示文稿。
 
-3. **我可以使用 Aspose.Slides 高效处理大型演示文稿吗？**
-   - 是的，通过管理资源和使用批处理等节省内存的做法。
+**如何安装 Aspose.Slides for .NET？**  
+使用 .NET CLI 或 NuGet 包管理器等包管理器将其添加为依赖项。
 
-4. **使用 Aspose.Slides 在 PowerPoint 中处理图像时有哪些常见问题？**
-   - 常见问题包括处理空图像集合、优化资源使用以及确保跨不同 .NET 版本的兼容性。
+**我可以使用 Aspose.Slides 高效处理大型演示文稿吗？**  
+是的，通过管理资源和使用批处理等节省内存的做法。
+
+**使用 Aspose.Slides 在 PowerPoint 中处理图像时有哪些常见问题？**  
+常见问题包括处理空图像集合、优化资源使用以及确保跨不同 .NET 版本的兼容性。

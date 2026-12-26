@@ -119,16 +119,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách hiển thị 
 **Các bước tiếp theo:** Hãy thử áp dụng những kỹ thuật này vào dự án thuyết trình tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides cho Python mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng cơ bản.
-2. **Làm thế nào để tùy chỉnh các loại biểu đồ ngoài biểu đồ hình tròn?**
-   - Khám phá khác `ChartType` các tùy chọn có sẵn trong thư viện Aspose.Slides.
-3. **Nếu nhãn của tôi chồng lên nhau hoặc làm lộn xộn biểu đồ thì sao?**
-   - Điều chỉnh vị trí và kích thước nhãn hoặc sửa đổi loại biểu đồ để rõ ràng hơn.
-4. **Tôi có thể tự động hóa quy trình này cho nhiều slide không?**
-   - Có, lặp lại các slide theo chương trình để áp dụng các thiết lập này.
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và hướng dẫn chuyên sâu.
+
+**Tôi có thể sử dụng Aspose.Slides cho Python mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng cơ bản.
+
+**Làm thế nào để tùy chỉnh các loại biểu đồ ngoài biểu đồ hình tròn?**  
+Khám phá khác `ChartType` các tùy chọn có sẵn trong thư viện Aspose.Slides.
+
+**Nếu nhãn của tôi chồng lên nhau hoặc làm lộn xộn biểu đồ thì sao?**  
+Điều chỉnh vị trí và kích thước nhãn hoặc sửa đổi loại biểu đồ để rõ ràng hơn.
+
+**Tôi có thể tự động hóa quy trình này cho nhiều slide không?**  
+Có, lặp lại các slide theo chương trình để áp dụng các thiết lập này.
+
+**Tôi có thể tìm thấy các tính năng nâng cao hơn ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và hướng dẫn chuyên sâu.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

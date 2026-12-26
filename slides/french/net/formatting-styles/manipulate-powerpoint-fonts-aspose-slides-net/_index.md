@@ -134,20 +134,20 @@ Expérimentez différents styles de police et couleurs pour voir ce qui vous con
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque .NET qui permet la manipulation de présentations PowerPoint.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque .NET qui permet la manipulation de présentations PowerPoint.
 
-2. **Comment changer la couleur du texte dans une diapositive ?**
-   - Utilisez le `SolidFillColor` propriété dans le `FillFormat` d'une portion.
+**Comment changer la couleur du texte dans une diapositive ?**  
+Utilisez le `SolidFillColor` propriété dans le `FillFormat` d'une portion.
 
-3. **Puis-je appliquer plusieurs styles de police à la fois ?**
-   - Oui, vous pouvez définir simultanément les propriétés gras et italiques sur des portions.
+**Puis-je appliquer plusieurs styles de police à la fois ?**  
+Oui, vous pouvez définir simultanément les propriétés gras et italiques sur des portions.
 
-4. **Que faire si je rencontre une erreur lors de l’enregistrement de ma présentation ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et vérifiez les problèmes d’autorisation.
+**Que faire si je rencontre une erreur lors de l’enregistrement de ma présentation ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et vérifiez les problèmes d’autorisation.
 
-5. **Comment mettre à jour Aspose.Slides dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet pour rechercher et installer les mises à jour.
+**Comment mettre à jour Aspose.Slides dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet pour rechercher et installer les mises à jour.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

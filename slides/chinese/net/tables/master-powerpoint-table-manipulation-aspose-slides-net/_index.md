@@ -117,16 +117,22 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 准备好开始实施了吗？试用该解决方案，看看它如何改变您的 PowerPoint 工作流程！
 ## 常见问题解答部分（H2）
 以下是您可能遇到的一些常见问题：
-1. **如何使用 Aspose.Slides for .NET 处理带有合并单元格的表格？**
-   - 合并的单元格可以通过类似的方式访问；确保您识别正确的索引。
-2. **我可以通过编程来格式化表格单元格吗？**
-   - 是的，Aspose.Slides 允许单元格格式化，包括字体大小、颜色和边框。
-3. **是否可以使用 Aspose.Slides for .NET 向幻灯片添加新表格？**
-   - 当然！您可以根据需要创建并插入新表。
-4. **使用 Aspose.Slides for .NET 修改 PowerPoint 文件有哪些限制？**
-   - 虽然功能强大，但请确保遵守文件大小限制和复杂性约束以保持性能。
-5. **如何仅通过表格更改来更新特定幻灯片？**
-   - 使用幻灯片索引来针对演示文稿中的特定幻灯片进行更新。
+
+**如何使用 Aspose.Slides for .NET 处理带有合并单元格的表格？**  
+合并的单元格可以通过类似的方式访问；确保您识别正确的索引。
+
+**我可以通过编程来格式化表格单元格吗？**  
+是的，Aspose.Slides 允许单元格格式化，包括字体大小、颜色和边框。
+
+**是否可以使用 Aspose.Slides for .NET 向幻灯片添加新表格？**  
+当然！您可以根据需要创建并插入新表。
+
+**使用 Aspose.Slides for .NET 修改 PowerPoint 文件有哪些限制？**  
+虽然功能强大，但请确保遵守文件大小限制和复杂性约束以保持性能。
+
+**如何仅通过表格更改来更新特定幻灯片？**  
+使用幻灯片索引来针对演示文稿中的特定幻灯片进行更新。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)
 - [下载 Aspose.Slides for .NET](https://releases.aspose.com/slides/net/)

@@ -155,16 +155,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for 
 - Tích hợp Aspose.Slides vào các ứng dụng Java hiện có để tạo báo cáo tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình sang nhiều ngôn ngữ khác nhau, bao gồm cả Java.
-2. **Tôi có thể sử dụng Aspose.Slides với các định dạng tệp khác không?**
-   - Có, nó hỗ trợ các tệp PPTX, PPT, PDF, ODP, v.v.
-3. **Có phiên bản miễn phí của Aspose.Slides không?**
-   - Bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá mà không giới hạn tính năng.
-4. **Làm thế nào để khắc phục những lỗi thường gặp với Aspose.Slides?**
-   - Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để có giải pháp và mẹo từ kinh nghiệm của các nhà phát triển khác.
-5. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa cho hiệu suất; hãy cân nhắc các biện pháp tốt nhất như sử dụng try-with-resources để quản lý bộ nhớ.
+
+**Aspose.Slides là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình sang nhiều ngôn ngữ khác nhau, bao gồm cả Java.
+
+**Tôi có thể sử dụng Aspose.Slides với các định dạng tệp khác không?**  
+Có, nó hỗ trợ các tệp PPTX, PPT, PDF, ODP, v.v.
+
+**Có phiên bản miễn phí của Aspose.Slides không?**  
+Bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá mà không giới hạn tính năng.
+
+**Làm thế nào để khắc phục những lỗi thường gặp với Aspose.Slides?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để có giải pháp và mẹo từ kinh nghiệm của các nhà phát triển khác.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa cho hiệu suất; hãy cân nhắc các biện pháp tốt nhất như sử dụng try-with-resources để quản lý bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

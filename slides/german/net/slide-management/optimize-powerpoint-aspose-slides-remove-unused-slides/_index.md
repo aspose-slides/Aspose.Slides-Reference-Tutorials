@@ -148,20 +148,20 @@ Erwägen Sie die Erkundung weiterer Funktionen in der Aspose.Slides-Bibliothek, 
 
 ## FAQ-Bereich
 
-1. **Was sind Masterfolien?**
-   - Masterfolien dienen als Vorlagen, die das Design und Layout einer gesamten PowerPoint-Präsentation definieren.
+**Was sind Masterfolien?**  
+Masterfolien dienen als Vorlagen, die das Design und Layout einer gesamten PowerPoint-Präsentation definieren.
 
-2. **Wie beantrage ich eine Lizenz für Aspose.Slides?**
-   - Befolgen Sie die im Abschnitt „Einrichten von Aspose.Slides für .NET“ beschriebenen Schritte, um Ihre gekaufte oder Testlizenzdatei anzuwenden.
+**Wie beantrage ich eine Lizenz für Aspose.Slides?**  
+Befolgen Sie die im Abschnitt „Einrichten von Aspose.Slides für .NET“ beschriebenen Schritte, um Ihre gekaufte oder Testlizenzdatei anzuwenden.
 
-3. **Können durch diese Optimierung die Ladezeiten verbessert werden?**
-   - Ja, das Entfernen nicht verwendeter Inhalte reduziert die Dateigröße und kann zu schnelleren Ladezeiten bei Präsentationen führen.
+**Können durch diese Optimierung die Ladezeiten verbessert werden?**  
+Ja, das Entfernen nicht verwendeter Inhalte reduziert die Dateigröße und kann zu schnelleren Ladezeiten bei Präsentationen führen.
 
-4. **Ist es sicher, Masterfolien automatisch zu entfernen?**
-   - Aspose.Slides stellt sicher, dass nur wirklich unbenutzte Masterfolien entfernt werden, wodurch die Integrität Ihrer Präsentation gewahrt bleibt.
+**Ist es sicher, Masterfolien automatisch zu entfernen?**  
+Aspose.Slides stellt sicher, dass nur wirklich unbenutzte Masterfolien entfernt werden, wodurch die Integrität Ihrer Präsentation gewahrt bleibt.
 
-5. **Wie gehe ich mit großen Präsentationen mit vielen Folien um?**
-   - Erwägen Sie, große Präsentationen in kleinere Segmente aufzuteilen oder schrittweise zu optimieren, um die Ressourcennutzung effektiv zu verwalten.
+**Wie gehe ich mit großen Präsentationen mit vielen Folien um?**  
+Erwägen Sie, große Präsentationen in kleinere Segmente aufzuteilen oder schrittweise zu optimieren, um die Ressourcennutzung effektiv zu verwalten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

@@ -192,5 +192,5 @@ Klaar om je vaardigheden naar een hoger niveau te tillen? Probeer eens een maatw
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   Aspose.Slides voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, bewerken en manipuleren.
+**Wat is Aspose.Slides voor .NET?**  
+Aspose.Slides voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, bewerken en manipuleren.

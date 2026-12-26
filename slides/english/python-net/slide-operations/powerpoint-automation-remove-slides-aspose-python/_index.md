@@ -118,16 +118,21 @@ By now, you should have a solid understanding of how to remove slides using thei
 **Call-to-Action:** Implement this solution in your next project to streamline PowerPoint editing!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides Python?**
-   - Use `pip install aspose.slides` to add the library to your environment.
-2. **Can I remove multiple slides at once?**
-   - Currently, you need to call `remove_at()` for each slide individually by index.
-3. **What if I try to remove a non-existent slide index?**
-   - You'll encounter an error; ensure indices are within the existing range.
-4. **How do I obtain a temporary license?**
-   - Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) for details.
-5. **Where can I find more information about Aspose.Slides features?**
-   - Check out the [official documentation](https://reference.aspose.com/slides/python-net/).
+
+**How do I install Aspose.Slides Python?**  
+Use `pip install aspose.slides` to add the library to your environment.
+
+**Can I remove multiple slides at once?**  
+Currently, you need to call `remove_at()` for each slide individually by index.
+
+**What if I try to remove a non-existent slide index?**  
+You'll encounter an error; ensure indices are within the existing range.
+
+**How do I obtain a temporary license?**  
+Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) for details.
+
+**Where can I find more information about Aspose.Slides features?**  
+Check out the [official documentation](https://reference.aspose.com/slides/python-net/).
 
 ## Resources
 - Documentation: [Official Aspose.Slides Docs](https://reference.aspose.com/slides/python-net/)

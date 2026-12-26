@@ -126,16 +126,21 @@ Ya aprendió a convertir presentaciones de PowerPoint en archivos PDF protegidos
 - Explora el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para funcionalidades más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar una licencia temporal para probar esta función?**
-   - Sí, adquiera una licencia temporal del sitio web de Aspose para explorar las funciones sin limitaciones.
-2. **¿Es posible establecer contraseñas diferentes para diferentes partes del PDF?**
-   - Actualmente, Aspose.Slides permite establecer una contraseña para todo el documento.
-3. **¿Qué formatos de archivos admite Aspose.Slides?**
-   - Admite varios formatos, incluidos PPTX y ODP.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con esta biblioteca?**
-   - Utilice prácticas de gestión de memoria y descarte objetos rápidamente para administrar los recursos de manera eficaz.
-5. **¿Se puede integrar esta función en aplicaciones web?**
-   - Sí, Aspose.Slides se puede utilizar en aplicaciones ASP.NET para el procesamiento del lado del servidor de archivos de presentación.
+
+**¿Puedo usar una licencia temporal para probar esta función?**  
+Sí, adquiera una licencia temporal del sitio web de Aspose para explorar las funciones sin limitaciones.
+
+**¿Es posible establecer contraseñas diferentes para diferentes partes del PDF?**  
+Actualmente, Aspose.Slides permite establecer una contraseña para todo el documento.
+
+**¿Qué formatos de archivos admite Aspose.Slides?**  
+Admite varios formatos, incluidos PPTX y ODP.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con esta biblioteca?**  
+Utilice prácticas de gestión de memoria y descarte objetos rápidamente para administrar los recursos de manera eficaz.
+
+**¿Se puede integrar esta función en aplicaciones web?**  
+Sí, Aspose.Slides se puede utilizar en aplicaciones ASP.NET para el procesamiento del lado del servidor de archivos de presentación.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/net/)

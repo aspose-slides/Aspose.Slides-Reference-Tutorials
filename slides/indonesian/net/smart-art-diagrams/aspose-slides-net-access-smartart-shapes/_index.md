@@ -140,20 +140,20 @@ Jelajahi lebih jauh fungsi Aspose.Slides dengan memeriksa [dokumentasi](https://
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**  
-   Ini adalah pustaka yang memungkinkan pengembang untuk membuat, mengedit, mengonversi, dan memanipulasi presentasi PowerPoint secara terprogram menggunakan C# dan bahasa .NET lainnya.
+**Apa itu Aspose.Slides untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, mengedit, mengonversi, dan memanipulasi presentasi PowerPoint secara terprogram menggunakan C# dan bahasa .NET lainnya.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membelinya?**  
-   Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan evaluasi.
+**Bisakah saya menggunakan Aspose.Slides tanpa membelinya?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan evaluasi.
 
-3. **Bagaimana cara memperbarui konten SmartArt secara terprogram?**  
-   Setelah mengakses bentuk SmartArt seperti yang ditunjukkan, Anda dapat menggunakan berbagai metode yang disediakan oleh `ISmartArt` untuk mengubah isinya.
+**Bagaimana cara memperbarui konten SmartArt secara terprogram?**  
+Setelah mengakses bentuk SmartArt seperti yang ditunjukkan, Anda dapat menggunakan berbagai metode yang disediakan oleh `ISmartArt` untuk mengubah isinya.
 
-4. **Format file apa yang didukung Aspose.Slides?**  
-   Mendukung berbagai format presentasi termasuk PPT, PPTX, dan ODP.
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format presentasi termasuk PPT, PPTX, dan ODP.
 
-5. **Apakah ada batasan dengan versi uji coba?**  
-   Versi uji coba mungkin memiliki batasan tertentu seperti tanda air atau batasan fitur untuk mengevaluasi kemampuan penuh pustaka.
+**Apakah ada batasan dengan versi uji coba?**  
+Versi uji coba mungkin memiliki batasan tertentu seperti tanda air atau batasan fitur untuk mengevaluasi kemampuan penuh pustaka.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

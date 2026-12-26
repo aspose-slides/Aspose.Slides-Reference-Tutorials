@@ -154,20 +154,20 @@ Ready to dive deeper? Implement these techniques in your next project!
 
 ## FAQ Section
 
-1. **What is the default compression type for TIFF conversion?**
-   - The default is LZW (Lempel-Ziv-Welch), balancing quality and file size.
+**What is the default compression type for TIFF conversion?**  
+The default is LZW (Lempel-Ziv-Welch), balancing quality and file size.
 
-2. **Can I adjust DPI settings independently?**
-   - Yes, `DpiX` and `DpiY` allow you to set horizontal and vertical DPI separately.
+**Can I adjust DPI settings independently?**  
+Yes, `DpiX` and `DpiY` allow you to set horizontal and vertical DPI separately.
 
-3. **How can I include slide notes in the TIFF output?**
-   - Use `NotesCommentsLayoutingOptions` to position notes at the bottom of each slide.
+**How can I include slide notes in the TIFF output?**  
+Use `NotesCommentsLayoutingOptions` to position notes at the bottom of each slide.
 
-4. **What if my output TIFF files are too large?**
-   - Consider lowering the resolution (DPI) or adjusting compression settings.
+**What if my output TIFF files are too large?**  
+Consider lowering the resolution (DPI) or adjusting compression settings.
 
-5. **Is Aspose.Slides for .NET free to use?**
-   - A temporary license is available for trial purposes; purchase a full license for extended usage.
+**Is Aspose.Slides for .NET free to use?**  
+A temporary license is available for trial purposes; purchase a full license for extended usage.
 
 ## Resources
 

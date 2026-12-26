@@ -160,20 +160,20 @@ Prêt à approfondir vos compétences ? Explorez d'autres fonctionnalités dans
 
 ## Section FAQ
 
-1. **Puis-je convertir des fichiers PPTX directement en SWF ?**
-   - Oui, Aspose.Slides prend en charge la conversion transparente de PPTX et d'autres formats en SWF.
+**Puis-je convertir des fichiers PPTX directement en SWF ?**  
+Oui, Aspose.Slides prend en charge la conversion transparente de PPTX et d'autres formats en SWF.
 
-2. **Quelle est la configuration système requise pour utiliser Aspose.Slides ?**
-   - Assurez-vous que .NET est installé sur votre machine pour utiliser Aspose.Slides efficacement.
+**Quelle est la configuration système requise pour utiliser Aspose.Slides ?**  
+Assurez-vous que .NET est installé sur votre machine pour utiliser Aspose.Slides efficacement.
 
-3. **Comment résoudre les erreurs de conversion ?**
-   - Vérifiez le chemin de votre fichier, assurez-vous que tous les packages nécessaires sont installés et reportez-vous à la documentation Aspose pour les solutions spécifiques aux erreurs.
+**Comment résoudre les erreurs de conversion ?**  
+Vérifiez le chemin de votre fichier, assurez-vous que tous les packages nécessaires sont installés et reportez-vous à la documentation Aspose pour les solutions spécifiques aux erreurs.
 
-4. **Puis-je personnaliser les fonctionnalités de la visionneuse SWF ?**
-   - Bien qu'une personnalisation limitée soit possible via `SwfOptions`, des modifications importantes nécessitent des outils d'édition post-conversion.
+**Puis-je personnaliser les fonctionnalités de la visionneuse SWF ?**  
+Bien qu'une personnalisation limitée soit possible via `SwfOptions`, des modifications importantes nécessitent des outils d'édition post-conversion.
 
-5. **Existe-t-il une version gratuite d'Aspose.Slides disponible ?**
-   - Un essai gratuit et une licence temporaire sont disponibles à des fins de test sur [Aspose](https://releases.aspose.com/slides/net/).
+**Existe-t-il une version gratuite d'Aspose.Slides disponible ?**  
+Un essai gratuit et une licence temporaire sont disponibles à des fins de test sur [Aspose](https://releases.aspose.com/slides/net/).
 
 ## Ressources
 

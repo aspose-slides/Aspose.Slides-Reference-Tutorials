@@ -157,16 +157,20 @@ W kolejnym kroku spróbuj poeksperymentować z różnymi prezentacjami lub zinte
 
 ## Sekcja FAQ
 
-1. **A co jeśli moja ścieżka wyjściowa nie istnieje?**
-   - Przed uruchomieniem skryptu sprawdź, czy katalog istnieje lub zmodyfikuj kod, aby dynamicznie tworzyć katalogi.
-2. **Czy mogę konwertować pliki PPT zamiast PPTX?**
-   - Tak, Aspose.Slides obsługuje różne formaty programu PowerPoint. Wystarczy dostarczyć zgodny plik.
-3. **Jak radzić sobie ze slajdami zawierającymi skomplikowane animacje?**
-   - Markdown ma ograniczenia w przypadku animacji; w celu zapewnienia dokładności skup się na eksporcie treści statycznej.
-4. **Jakie są najlepsze praktyki zarządzania dużymi prezentacjami?**
-   - Rozważ podzielenie slajdów na mniejsze segmenty lub zoptymalizowanie obrazów slajdów w celu zmniejszenia ich rozmiaru i skrócenia czasu przetwarzania.
-5. **Czy występują problemy ze zgodnością pomiędzy różnymi platformami?**
-   - Aspose.Slides to aplikacja wieloplatformowa. Należy jednak zawsze testować dane wyjściowe w środowiskach docelowych, aby zapewnić spójność.
+**A co jeśli moja ścieżka wyjściowa nie istnieje?**  
+Przed uruchomieniem skryptu sprawdź, czy katalog istnieje lub zmodyfikuj kod, aby dynamicznie tworzyć katalogi.
+
+**Czy mogę konwertować pliki PPT zamiast PPTX?**  
+Tak, Aspose.Slides obsługuje różne formaty programu PowerPoint. Wystarczy dostarczyć zgodny plik.
+
+**Jak radzić sobie ze slajdami zawierającymi skomplikowane animacje?**  
+Markdown ma ograniczenia w przypadku animacji; w celu zapewnienia dokładności skup się na eksporcie treści statycznej.
+
+**Jakie są najlepsze praktyki zarządzania dużymi prezentacjami?**  
+Rozważ podzielenie slajdów na mniejsze segmenty lub zoptymalizowanie obrazów slajdów w celu zmniejszenia ich rozmiaru i skrócenia czasu przetwarzania.
+
+**Czy występują problemy ze zgodnością pomiędzy różnymi platformami?**  
+Aspose.Slides to aplikacja wieloplatformowa. Należy jednak zawsze testować dane wyjściowe w środowiskach docelowych, aby zapewnić spójność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -199,10 +199,11 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Slides voor Java inst
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides vooral gebruikt in Java?**
-   - Automatiseer het maken, bewerken en beheren van presentaties in Java-toepassingen.
-2. **Kan ik complexe dia-indelingen maken met Aspose.Slides?**
-   - Ja, u kunt ingewikkelde dia-ontwerpen maken door verschillende vormen te combineren,
+**Waarvoor wordt Aspose.Slides vooral gebruikt in Java?**  
+Automatiseer het maken, bewerken en beheren van presentaties in Java-toepassingen.
+
+**Kan ik complexe dia-indelingen maken met Aspose.Slides?**  
+Ja, u kunt ingewikkelde dia-ontwerpen maken door verschillende vormen te combineren,
 
 ## Aanbevelingen voor trefwoorden
 - "Aspose.Slides voor Java"

@@ -176,20 +176,20 @@ Congratulazioni! Hai imparato a creare forme in stile schizzo in PowerPoint util
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Java sul mio computer?**
-   - Aggiungetelo come dipendenza Maven o Gradle oppure scaricate il JAR dalla pagina delle versioni.
+**Come faccio a installare Aspose.Slides per Java sul mio computer?**  
+Aggiungetelo come dipendenza Maven o Gradle oppure scaricate il JAR dalla pagina delle versioni.
 
-2. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, inizia con una prova gratuita per testarne le funzionalità prima di decidere di acquistare una licenza.
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, inizia con una prova gratuita per testarne le funzionalità prima di decidere di acquistare una licenza.
 
-3. **Quali effetti schizzo sono disponibili in Aspose.Slides?**
-   - Gli effetti schizzo includono stili come scarabocchio e linee disegnate a mano per dare un tocco creativo alle forme.
+**Quali effetti schizzo sono disponibili in Aspose.Slides?**  
+Gli effetti schizzo includono stili come scarabocchio e linee disegnate a mano per dare un tocco creativo alle forme.
 
-4. **Come faccio a esportare le diapositive come immagini?**
-   - Utilizzare il `getImage` metodo su un `ISlide` oggetto con le dimensioni specificate, quindi salvarlo nel formato immagine desiderato.
+**Come faccio a esportare le diapositive come immagini?**  
+Utilizzare il `getImage` metodo su un `ISlide` oggetto con le dimensioni specificate, quindi salvarlo nel formato immagine desiderato.
 
-5. **Quali sono i problemi più comuni quando si lavora con Aspose.Slides per Java?**
-   - I problemi più comuni includono errori di convalida della licenza e perdite di memoria; garantire la corretta eliminazione degli oggetti per gestire le risorse in modo efficiente.
+**Quali sono i problemi più comuni quando si lavora con Aspose.Slides per Java?**  
+I problemi più comuni includono errori di convalida della licenza e perdite di memoria; garantire la corretta eliminazione degli oggetti per gestire le risorse in modo efficiente.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).

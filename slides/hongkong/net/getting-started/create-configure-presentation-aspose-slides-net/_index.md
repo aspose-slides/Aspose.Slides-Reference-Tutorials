@@ -146,16 +146,21 @@ Aspose.Slides for .NET 提供了許多實際應用程式：
 現在，您應該對如何使用 Aspose.Slides .NET 建立和設定簡報投影片有了深入的了解。您已經了解如何新增自訂背景、組織部分以及實作進階功能（如 SummaryZoomFrames）。若要繼續探索 Aspose.Slides 的功能，請考慮深入研究更複雜的功能，例如動畫或將簡報與其他系統整合。
 
 ## 常見問題部分
-1. **如何動態改變背景顏色？**
-   - 您可以使用預先定義的顏色來設定顏色 `Color` C# 中的物件或使用 RGB 值來自訂顏色。
-2. **Aspose.Slides 能否有效處理大型簡報？**
-   - 是的，它針對效能進行了最佳化，但請注意超大型簡報的資源使用情況。
-3. **SummaryZoomFrames 有哪些替代品？**
-   - 您可以使用縮圖或概覽投影片作為提供摘要檢視的替代方法。
-4. **是否支援匯出 PPTX 之外的格式的簡報？**
-   - 是的，Aspose.Slides 支援多種匯出格式，包括 PDF 和圖片檔案。
-5. **如何解決 Aspose.Slides 的問題？**
-   - 檢查 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋找解決方案或在那裡發布您的問題。
+
+**如何動態改變背景顏色？**  
+您可以使用預先定義的顏色來設定顏色 `Color` C# 中的物件或使用 RGB 值來自訂顏色。
+
+**Aspose.Slides 能否有效處理大型簡報？**  
+是的，它針對效能進行了最佳化，但請注意超大型簡報的資源使用情況。
+
+**SummaryZoomFrames 有哪些替代品？**  
+您可以使用縮圖或概覽投影片作為提供摘要檢視的替代方法。
+
+**是否支援匯出 PPTX 之外的格式的簡報？**  
+是的，Aspose.Slides 支援多種匯出格式，包括 PDF 和圖片檔案。
+
+**如何解決 Aspose.Slides 的問題？**  
+檢查 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋找解決方案或在那裡發布您的問題。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

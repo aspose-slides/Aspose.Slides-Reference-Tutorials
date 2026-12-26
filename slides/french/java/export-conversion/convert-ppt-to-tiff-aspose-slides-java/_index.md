@@ -115,16 +115,21 @@ Vous savez maintenant comment convertir des présentations PowerPoint en images 
 **Prochaines étapes**:Envisagez d'explorer des formats de fichiers supplémentaires pris en charge par Aspose.Slides, comme les conversions PDF ou d'images, pour étendre les capacités de votre application.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - C'est une bibliothèque puissante qui permet aux développeurs de travailler avec des fichiers PowerPoint dans des applications Java.
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez des techniques de gestion de la mémoire telles que la suppression d’objets et le traitement par lots pour optimiser les performances.
-3. **Puis-je personnaliser les paramètres de conversion TIFF ?**
-   - Oui, Aspose.Slides propose diverses options de configuration pour différentes exigences de sortie.
-4. **Est-il possible de convertir d'autres formats de fichiers avec Aspose.Slides ?**
-   - Absolument ! Explorez également la conversion de présentations en PDF ou en fichiers image.
-5. **Où puis-je trouver plus de documentation et d’assistance ?**
-   - Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des forums communautaires pour les questions d'assistance.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+C'est une bibliothèque puissante qui permet aux développeurs de travailler avec des fichiers PowerPoint dans des applications Java.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des techniques de gestion de la mémoire telles que la suppression d’objets et le traitement par lots pour optimiser les performances.
+
+**Puis-je personnaliser les paramètres de conversion TIFF ?**  
+Oui, Aspose.Slides propose diverses options de configuration pour différentes exigences de sortie.
+
+**Est-il possible de convertir d'autres formats de fichiers avec Aspose.Slides ?**  
+Absolument ! Explorez également la conversion de présentations en PDF ou en fichiers image.
+
+**Où puis-je trouver plus de documentation et d’assistance ?**  
+Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des forums communautaires pour les questions d'assistance.
 
 ## Ressources
 - **Documentation**: Des guides complets et des références API sont disponibles sur [Site officiel d'Aspose](https://reference.aspose.com/slides/java/).

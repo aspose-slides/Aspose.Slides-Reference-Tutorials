@@ -151,25 +151,20 @@ W tym samouczku nauczyłeś się, jak używać Aspose.Slides for Java, aby ustaw
 
 ## Sekcja FAQ
 
-1. **Jak zmienić domyślny język tekstu dla określonego fragmentu?**
+**Jak zmienić domyślny język tekstu dla określonego fragmentu?**  
+Możesz zastąpić domyślne ustawienia języka dla poszczególnych części, używając `setLanguageId()` na `PortionFormat`.
 
-   Możesz zastąpić domyślne ustawienia języka dla poszczególnych części, używając `setLanguageId()` na `PortionFormat`.
+**Czy mogę ustawić wiele języków w jednej prezentacji?**  
+Tak, w razie potrzeby można określić różne identyfikatory językowe dla różnych fragmentów tekstu.
 
-2. **Czy mogę ustawić wiele języków w jednej prezentacji?**
+**Co się stanie, jeśli nie zostanie ustawiony domyślny język tekstu?**  
+Jeżeli nie określono inaczej, biblioteka może przyjąć domyślne ustawienia regionalne systemu lub pozostawić język nieokreślony.
 
-   Tak, w razie potrzeby można określić różne identyfikatory językowe dla różnych fragmentów tekstu.
+**Czy liczba slajdów, które mogę utworzyć za pomocą Aspose.Slides Java, jest ograniczona?**  
+Głównym ograniczeniem jest pamięć i moc obliczeniowa systemu; Aspose.Slides sam w sobie nie narzuca ścisłych limitów.
 
-3. **Co się stanie, jeśli nie zostanie ustawiony domyślny język tekstu?**
-
-   Jeżeli nie określono inaczej, biblioteka może przyjąć domyślne ustawienia regionalne systemu lub pozostawić język nieokreślony.
-
-4. **Czy liczba slajdów, które mogę utworzyć za pomocą Aspose.Slides Java, jest ograniczona?**
-
-   Głównym ograniczeniem jest pamięć i moc obliczeniowa systemu; Aspose.Slides sam w sobie nie narzuca ścisłych limitów.
-
-5. **Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**
-
-   Użyj tymczasowej licencji na potrzeby rozszerzonego testowania bez ograniczeń dotyczących oceny lub skorzystaj z bezpłatnej wersji próbnej, aby zapoznać się z funkcjami interfejsu API.
+**Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**  
+Użyj tymczasowej licencji na potrzeby rozszerzonego testowania bez ograniczeń dotyczących oceny lub skorzystaj z bezpłatnej wersji próbnej, aby zapoznać się z funkcjami interfejsu API.
 
 ## Zasoby
 

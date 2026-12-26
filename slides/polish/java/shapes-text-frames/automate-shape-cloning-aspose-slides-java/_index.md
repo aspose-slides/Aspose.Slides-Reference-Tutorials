@@ -135,16 +135,21 @@ Poznaj więcej funkcji Aspose.Slides, aby jeszcze bardziej zautomatyzować i dos
 Gotowy, aby to wprowadzić w życie? Spróbuj wdrożyć rozwiązanie w swoim następnym projekcie i zobacz, ile czasu zaoszczędzisz!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides Java?**
-   - Jest to biblioteka umożliwiająca programową manipulację plikami PowerPoint w aplikacjach Java.
-2. **Czy mogę klonować kształty z wielu slajdów jednocześnie?**
-   - Tak, przejrzyj slajdy i zastosuj logikę klonowania do każdego pożądanego kształtu.
-3. **Czy do uruchomienia kodu Aspose.Slides potrzebuję jakiegoś konkretnego oprogramowania?**
-   - Do zarządzania zależnościami potrzebne jest jedynie środowisko programistyczne Java skonfigurowane za pomocą Maven lub Gradle.
-4. **Jak mogę mieć pewność, że sklonowane kształty będą prawidłowo rozmieszczone?**
-   - Użyj parametrów x i y w `addClone` I `insertClone` metody ostrożnie, aby umieścić je w odpowiednim miejscu, stosownie do potrzeb.
-5. **Czy Aspose.Slides Java jest darmowy?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do długoterminowego użytku komercyjnego wymagana jest licencja.
+
+**Do czego służy Aspose.Slides Java?**  
+Jest to biblioteka umożliwiająca programową manipulację plikami PowerPoint w aplikacjach Java.
+
+**Czy mogę klonować kształty z wielu slajdów jednocześnie?**  
+Tak, przejrzyj slajdy i zastosuj logikę klonowania do każdego pożądanego kształtu.
+
+**Czy do uruchomienia kodu Aspose.Slides potrzebuję jakiegoś konkretnego oprogramowania?**  
+Do zarządzania zależnościami potrzebne jest jedynie środowisko programistyczne Java skonfigurowane za pomocą Maven lub Gradle.
+
+**Jak mogę mieć pewność, że sklonowane kształty będą prawidłowo rozmieszczone?**  
+Użyj parametrów x i y w `addClone` I `insertClone` metody ostrożnie, aby umieścić je w odpowiednim miejscu, stosownie do potrzeb.
+
+**Czy Aspose.Slides Java jest darmowy?**  
+Dostępna jest bezpłatna wersja próbna, jednak do długoterminowego użytku komercyjnego wymagana jest licencja.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

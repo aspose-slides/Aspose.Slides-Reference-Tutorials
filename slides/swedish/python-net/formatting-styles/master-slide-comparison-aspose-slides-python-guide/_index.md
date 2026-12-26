@@ -127,20 +127,20 @@ Redo att implementera den här lösningen i dina projekt? Testa den idag!
 
 ## FAQ-sektion
 
-1. **Vad är en masterbild?**
-   - En sidhuvud fungerar som en mall för alla bilder i en presentation och definierar gemensamma element som teckensnitt och bakgrunder.
+**Vad är en masterbild?**  
+En sidhuvud fungerar som en mall för alla bilder i en presentation och definierar gemensamma element som teckensnitt och bakgrunder.
 
-2. **Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**
-   - Använd batchbehandling och se till att systemminnet är tillräckligt för att hantera stora filer effektivt.
+**Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**  
+Använd batchbehandling och se till att systemminnet är tillräckligt för att hantera stora filer effektivt.
 
-3. **Kan jag jämföra andra bilder än huvudbilden?**
-   - Ja, du kan ändra skriptet för att jämföra vanliga bilder genom att gå till `presentation1.slides` i stället för `masters`.
+**Kan jag jämföra andra bilder än huvudbilden?**  
+Ja, du kan ändra skriptet för att jämföra vanliga bilder genom att gå till `presentation1.slides` i stället för `masters`.
 
-4. **Vad ska jag göra om min licensfil inte känns igen?**
-   - Se till att sökvägen till din licensfil i koden är korrekt och att den är placerad i en säker katalog.
+**Vad ska jag göra om min licensfil inte känns igen?**  
+Se till att sökvägen till din licensfil i koden är korrekt och att den är placerad i en säker katalog.
 
-5. **Är Aspose.Slides kompatibelt med alla versioner av Python?**
-   - Det fungerar bäst med Python 3.6 eller senare, men kompatibiliteten kan variera; kontrollera alltid den senaste dokumentationen för mer information.
+**Är Aspose.Slides kompatibelt med alla versioner av Python?**  
+Det fungerar bäst med Python 3.6 eller senare, men kompatibiliteten kan variera; kontrollera alltid den senaste dokumentationen för mer information.
 
 ## Resurser
 

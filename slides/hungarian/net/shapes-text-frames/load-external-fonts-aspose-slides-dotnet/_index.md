@@ -107,11 +107,21 @@ Ez az oktatóanyag bemutatta, hogyan tölthetsz be külső betűtípusokat az As
 Fedezze fel az Aspose.Slides további funkcióit, vagy integráljon más egyéni elemeket a prezentációiba.
 
 ## GYIK szekció
-1. **Milyen betűtípus-formátumokat támogat az Aspose.Slides?** TrueType (TTF) és OpenType (OTF).
-2. **Hogyan biztosíthatom, hogy egy betűtípus megfelelően töltődik be?** Ellenőrizze a fájl elérési útját, a formátumkompatibilitást és a kivételek kezelését.
-3. **Betölthetek több betűtípust egyetlen prezentációba?** Igen, ismételje meg a betöltési folyamatot szükség szerint.
-4. **Van-e korlátozás arra vonatkozóan, hogy az Aspose.Slides hány betűtípust tud kezelni?** Nincs szigorú korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat.
-5. **Mit tegyek, ha a betűtípusom nem jelenik meg megfelelően?** Ellenőrizd a betöltés során felmerülő hibákat, ellenőrizd a formátumot, és tekintsd meg a dokumentációt vagy a támogatási fórumokat.
+
+**Milyen betűtípus-formátumokat támogat az Aspose.Slides?**  
+TrueType (TTF) és OpenType (OTF).
+
+**Hogyan biztosíthatom, hogy egy betűtípus megfelelően töltődik be?**  
+Ellenőrizze a fájl elérési útját, a formátumkompatibilitást és a kivételek kezelését.
+
+**Betölthetek több betűtípust egyetlen prezentációba?**  
+Igen, ismételje meg a betöltési folyamatot szükség szerint.
+
+**Van-e korlátozás arra vonatkozóan, hogy az Aspose.Slides hány betűtípust tud kezelni?**  
+Nincs szigorú korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
+**Mit tegyek, ha a betűtípusom nem jelenik meg megfelelően?**  
+Ellenőrizd a betöltés során felmerülő hibákat, ellenőrizd a formátumot, és tekintsd meg a dokumentációt vagy a támogatási fórumokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

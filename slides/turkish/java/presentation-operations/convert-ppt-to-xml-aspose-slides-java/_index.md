@@ -137,16 +137,20 @@ Aspose.Slides özelliklerini keşfetmeye devam etmek için, belgelerini daha der
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Java Nedir?**
-   - Java uygulamalarında sunum dosyalarını yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Ücretsiz denemeyle başlayın veya web siteleri üzerinden geçici bir lisans talep edin.
-3. **PPTX'i XML'e de dönüştürebilir miyim?**
-   - Evet, aynı yöntem hem PPT hem de PPTX formatları için geçerlidir.
-4. **Sunumları dönüştürmek için Aspose.Slides'a alternatifler nelerdir?**
-   - Benzer işlevsellik için Java'da OpenXML SDK veya Apache POI kullanmayı düşünün.
-5. **Dönüştürebileceğim slayt sayısında bir sınırlama var mı?**
-   - Hayır, ancak çok büyük dosyalarda bellek kullanımına dikkat edin.
+**Aspose.Slides Java Nedir?**  
+Java uygulamalarında sunum dosyalarını yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Ücretsiz denemeyle başlayın veya web siteleri üzerinden geçici bir lisans talep edin.
+
+**PPTX'i XML'e de dönüştürebilir miyim?**  
+Evet, aynı yöntem hem PPT hem de PPTX formatları için geçerlidir.
+
+**Sunumları dönüştürmek için Aspose.Slides'a alternatifler nelerdir?**  
+Benzer işlevsellik için Java'da OpenXML SDK veya Apache POI kullanmayı düşünün.
+
+**Dönüştürebileceğim slayt sayısında bir sınırlama var mı?**  
+Hayır, ancak çok büyük dosyalarda bellek kullanımına dikkat edin.
 
 ## Kaynaklar
 

@@ -125,19 +125,19 @@ Opanowałeś już wyodrębnianie tekstu z węzłów SmartArt w programie PowerPo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
 
-2. **Jak zainstalować Aspose.Slides?**
-   - Używać `pip install aspose.slides` aby pobrać i zainstalować pakiet.
+**Jak zainstalować Aspose.Slides?**  
+Używać `pip install aspose.slides` aby pobrać i zainstalować pakiet.
 
-3. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, z pewnymi ograniczeniami. Aby uzyskać pełny dostęp, należy skorzystać z bezpłatnej wersji próbnej lub licencji tymczasowej.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, z pewnymi ograniczeniami. Aby uzyskać pełny dostęp, należy skorzystać z bezpłatnej wersji próbnej lub licencji tymczasowej.
 
-4. **Jak wydajnie obsługiwać duże pliki programu PowerPoint?**
-   - Optymalizuj wykorzystanie zasobów poprzez efektywne zarządzanie pamięcią i szybkie zamykanie obiektów.
+**Jak wydajnie obsługiwać duże pliki programu PowerPoint?**  
+Optymalizuj wykorzystanie zasobów poprzez efektywne zarządzanie pamięcią i szybkie zamykanie obiektów.
 
-5. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe wskazówki i przykłady.
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 Rozpocznij przygodę z Aspose.Slides for Python już dziś i zmień sposób, w jaki programowo zarządzasz prezentacjami PowerPoint!

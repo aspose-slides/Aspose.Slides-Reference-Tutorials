@@ -151,20 +151,21 @@ Congratulations! You've learned how to apply bevel effects to shapes in PowerPoi
 Ready to take your presentation skills to the next level? Try implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Slides Python used for?**
-   - It's a library designed for creating and manipulating PowerPoint presentations programmatically, allowing you to automate slide creation and enhance visual effects.
 
-2. **How do I install Aspose.Slides for Python?**
-   - Use the pip package manager: `pip install aspose.slides`.
+**What is Aspose.Slides Python used for?**  
+It's a library designed for creating and manipulating PowerPoint presentations programmatically, allowing you to automate slide creation and enhance visual effects.
 
-3. **Can I apply other 3D effects using Aspose.Slides?**
-   - Yes, apart from bevel effects, you can explore various 3D formats and presets to customize your slides.
+**How do I install Aspose.Slides for Python?**  
+Use the pip package manager: `pip install aspose.slides`.
 
-4. **Is a license required for full functionality of Aspose.Slides?**
-   - While you can use the library in trial mode with limitations, acquiring a license allows you to unlock its full potential.
+**Can I apply other 3D effects using Aspose.Slides?**  
+Yes, apart from bevel effects, you can explore various 3D formats and presets to customize your slides.
 
-5. **How do I troubleshoot issues with shape rendering?**
-   - Ensure all libraries are correctly installed and your Python environment is properly set up. Check for any typos or syntax errors in your code.
+**Is a license required for full functionality of Aspose.Slides?**  
+While you can use the library in trial mode with limitations, acquiring a license allows you to unlock its full potential.
+
+**How do I troubleshoot issues with shape rendering?**  
+Ensure all libraries are correctly installed and your Python environment is properly set up. Check for any typos or syntax errors in your code.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

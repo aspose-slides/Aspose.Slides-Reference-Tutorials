@@ -88,16 +88,22 @@ Nauczyłeś się, jak tworzyć kształt SmartArt za pomocą Aspose.Slides dla Py
 Gotowy, aby ulepszyć swoje slajdy? Zacznij tworzyć porywające prezentacje już dziś!
 ## Sekcja FAQ
 ### Często zadawane pytania dotyczące korzystania z Aspose.Slides dla Pythona
-1. **Jak zainstalować Aspose.Slides w moim systemie?**
-   - Użyj polecenia pip: `pip install aspose.slides`.
-2. **Jakie są popularne układy SmartArt dostępne w Aspose.Slides?**
-   - Do popularnych zaliczają się: podstawowa lista bloków, przepływ procesu i hierarchia.
-3. **Czy mogę modyfikować istniejące pliki programu PowerPoint za pomocą tej biblioteki?**
-   - Tak, możesz otwierać, edytować i zapisywać prezentacje za pomocą Aspose.Slides.
-4. **Co zrobić, jeśli instalacja się nie powiedzie?**
-   - Sprawdź zgodność ze środowiskiem Python i upewnij się, że pip jest aktualny.
-5. **Jak uzyskać tymczasową licencję na funkcje rozszerzone?**
-   - Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) zastosować.
+
+**Jak zainstalować Aspose.Slides w moim systemie?**  
+Użyj polecenia pip: `pip install aspose.slides`.
+
+**Jakie są popularne układy SmartArt dostępne w Aspose.Slides?**  
+Do popularnych zaliczają się: podstawowa lista bloków, przepływ procesu i hierarchia.
+
+**Czy mogę modyfikować istniejące pliki programu PowerPoint za pomocą tej biblioteki?**  
+Tak, możesz otwierać, edytować i zapisywać prezentacje za pomocą Aspose.Slides.
+
+**Co zrobić, jeśli instalacja się nie powiedzie?**  
+Sprawdź zgodność ze środowiskiem Python i upewnij się, że pip jest aktualny.
+
+**Jak uzyskać tymczasową licencję na funkcje rozszerzone?**  
+Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) zastosować.
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 - **Pobierz Aspose.Slides**:Uzyskaj dostęp do najnowszej wersji z [Wydania Aspose](https://releases.aspose.com/slides/python-net/).

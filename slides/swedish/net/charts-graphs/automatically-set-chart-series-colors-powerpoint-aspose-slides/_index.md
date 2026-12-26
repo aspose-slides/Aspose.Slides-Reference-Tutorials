@@ -162,20 +162,21 @@ I den här handledningen lärde du dig hur du automatiserar färgläggningen av 
 Överväg sedan att utforska mer avancerade funktioner i Aspose.Slides eller integrera det med andra datavisualiseringsverktyg.
 
 ## FAQ-sektion
-1. **Hur ändrar jag diagramtypen i Aspose.Slides?**
-   - Använd olika värden från `ChartType` för att skapa olika diagramtyper som cirkeldiagram, linjediagram etc.
 
-2. **Kan jag tillämpa den här metoden på befintliga presentationer?**
-   - Ja, ladda bara en befintlig presentation och följ liknande steg för att ändra diagram.
+**Hur ändrar jag diagramtypen i Aspose.Slides?**  
+Använd olika värden från `ChartType` för att skapa olika diagramtyper som cirkeldiagram, linjediagram etc.
 
-3. **Vad händer om min datakälla är dynamisk?**
-   - Anpassa koden för att hämta data från databaser eller andra källor innan diagramserier fylls i.
+**Kan jag tillämpa den här metoden på befintliga presentationer?**  
+Ja, ladda bara en befintlig presentation och följ liknande steg för att ändra diagram.
 
-4. **Hur kan jag hantera stora datamängder i Aspose.Slides?**
-   - Optimera din datahantering med effektiva loopar och överväg att dela upp stora presentationer i mindre.
+**Vad händer om min datakälla är dynamisk?**  
+Anpassa koden för att hämta data från databaser eller andra källor innan diagramserier fylls i.
 
-5. **Vilka är några vanliga problem när man arbetar med diagram i Aspose.Slides?**
-   - Säkerställ korrekta datatyper för diagramvärden och verifiera att serie- och kategoriindex matchar förväntade intervall.
+**Hur kan jag hantera stora datamängder i Aspose.Slides?**  
+Optimera din datahantering med effektiva loopar och överväg att dela upp stora presentationer i mindre.
+
+**Vilka är några vanliga problem när man arbetar med diagram i Aspose.Slides?**  
+Säkerställ korrekta datatyper för diagramvärden och verifiera att serie- och kategoriindex matchar förväntade intervall.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -126,16 +126,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách khôi phục
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án của bạn và xem sự khác biệt trong quy trình trình bày của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể khôi phục bảng tính từ biểu đồ được liên kết tới tệp trên ổ đĩa mạng không?**
-   - Có, miễn là đường dẫn tệp có thể truy cập được khi chạy.
-2. **Nếu dữ liệu biểu đồ của tôi không được khôi phục chính xác thì sao?**
-   - Kiểm tra lại các tùy chọn tải của bạn và đảm bảo các tham chiếu bên ngoài trong biểu đồ được thiết lập chính xác trước khi khôi phục.
-3. **Có giới hạn số lượng biểu đồ mà tôi có thể khôi phục dữ liệu trong một bài thuyết trình không?**
-   - Không, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-4. **Aspose.Slides xử lý các phiên bản khác nhau của tệp PowerPoint như thế nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau, đảm bảo khả năng tương thích giữa nhiều phiên bản khác nhau.
-5. **Tôi có thể sử dụng tính năng này với các loại biểu đồ khác ngoài biểu đồ Excel không?**
-   - Được thiết kế chủ yếu cho dữ liệu được liên kết với Excel, nhưng hãy kiểm tra tài liệu để biết thêm thông tin hỗ trợ về các loại biểu đồ khác.
+
+**Tôi có thể khôi phục bảng tính từ biểu đồ được liên kết tới tệp trên ổ đĩa mạng không?**  
+Có, miễn là đường dẫn tệp có thể truy cập được khi chạy.
+
+**Nếu dữ liệu biểu đồ của tôi không được khôi phục chính xác thì sao?**  
+Kiểm tra lại các tùy chọn tải của bạn và đảm bảo các tham chiếu bên ngoài trong biểu đồ được thiết lập chính xác trước khi khôi phục.
+
+**Có giới hạn số lượng biểu đồ mà tôi có thể khôi phục dữ liệu trong một bài thuyết trình không?**  
+Không, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Aspose.Slides xử lý các phiên bản khác nhau của tệp PowerPoint như thế nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau, đảm bảo khả năng tương thích giữa nhiều phiên bản khác nhau.
+
+**Tôi có thể sử dụng tính năng này với các loại biểu đồ khác ngoài biểu đồ Excel không?**  
+Được thiết kế chủ yếu cho dữ liệu được liên kết với Excel, nhưng hãy kiểm tra tài liệu để biết thêm thông tin hỗ trợ về các loại biểu đồ khác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

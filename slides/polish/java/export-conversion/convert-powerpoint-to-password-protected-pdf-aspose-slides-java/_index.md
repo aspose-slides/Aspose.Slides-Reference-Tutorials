@@ -100,16 +100,21 @@ Nauczyłeś się, jak konwertować prezentacje PowerPoint do chronionych hasłem
 Poznaj dalsze funkcjonalności Aspose.Slides dla Java, takie jak manipulacje slajdami i zaawansowane konwersje. Eksperymentuj z konfiguracjami, które najlepiej odpowiadają Twoim potrzebom.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami weryfikacji licencji w Aspose.Slides?**
-   - Upewnij się, że plik licencji został prawidłowo umieszczony i załadowany za pomocą `License.setLicense()` na początku aplikacji.
-2. **Czy mogę jednocześnie przekonwertować wiele plików PPTX do formatu PDF?**
-   - Tak, przejdź przez katalog plików PPTX stosując tę logikę konwersji w każdej iteracji.
-3. **Jakie typowe problemy występują przy zapisywaniu plików PDF za pomocą Aspose.Slides?**
-   - Problemy obejmują nieprawidłowe ścieżki plików lub wycieki pamięci z niezarządzanych zasobów. Zawsze weryfikuj ścieżki i używaj `presentation.dispose()` odpowiednio.
-4. **Czy można ustawić różne hasła dla poszczególnych sekcji pliku PDF?**
-   - Aspose.Slides nie obsługuje bezpośrednio haseł specyficznych dla sekcji, ale w razie potrzeby można podzielić prezentacje na osobne pliki i ustawić oddzielne hasła.
-5. **Jak mogę dostosować jakość lub kompresję wyjściowego pliku PDF?**
-   - Używać `pdfOptions.setJpegQuality()` aby kontrolować jakość obrazu w pliku PDF i zapoznać się z innymi opcjami `PdfOptions` aby uzyskać dodatkowe ustawienia.
+
+**Jak radzić sobie z błędami weryfikacji licencji w Aspose.Slides?**  
+Upewnij się, że plik licencji został prawidłowo umieszczony i załadowany za pomocą `License.setLicense()` na początku aplikacji.
+
+**Czy mogę jednocześnie przekonwertować wiele plików PPTX do formatu PDF?**  
+Tak, przejdź przez katalog plików PPTX stosując tę logikę konwersji w każdej iteracji.
+
+**Jakie typowe problemy występują przy zapisywaniu plików PDF za pomocą Aspose.Slides?**  
+Problemy obejmują nieprawidłowe ścieżki plików lub wycieki pamięci z niezarządzanych zasobów. Zawsze weryfikuj ścieżki i używaj `presentation.dispose()` odpowiednio.
+
+**Czy można ustawić różne hasła dla poszczególnych sekcji pliku PDF?**  
+Aspose.Slides nie obsługuje bezpośrednio haseł specyficznych dla sekcji, ale w razie potrzeby można podzielić prezentacje na osobne pliki i ustawić oddzielne hasła.
+
+**Jak mogę dostosować jakość lub kompresję wyjściowego pliku PDF?**  
+Używać `pdfOptions.setJpegQuality()` aby kontrolować jakość obrazu w pliku PDF i zapoznać się z innymi opcjami `PdfOptions` aby uzyskać dodatkowe ustawienia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

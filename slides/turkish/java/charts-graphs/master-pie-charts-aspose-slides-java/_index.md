@@ -159,16 +159,21 @@ Aspose.Slides ile çalışırken:
 Artık Java için Aspose.Slides kullanarak pasta grafikleri oluşturma ve özelleştirme konusunda ustalaştınız. Ortamınızı başlatmaktan cilalı sunumları kaydetmeye kadar, bu beceriler veri görselleştirme yeteneklerinizi yükseltecektir. Projelerinizi daha da geliştirmek için Aspose.Slides'ın kapsamlı özelliklerini keşfetmeye devam edin!
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - Java'da PowerPoint dosyalarını düzenlemek için güçlü bir kütüphane.
-2. **Aspose.Slides için lisans başvurusunu nasıl yapabilirim?**
-   - Kullanın `setLicense` Lisans dosyanızın yolunu kullanarak yöntemi uygulayın.
-3. **Pasta grafiklerinin yanı sıra diğer grafik türlerini de özelleştirebilir miyim?**
-   - Evet, Aspose.Slides çubuk, çizgi ve dağılım grafikleri de dahil olmak üzere çeşitli grafik türlerini destekler.
-4. **Sunumum düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Çıktı dizininin yazılabilir olduğundan emin olun ve kaydetme işlemleri sırasında istisnaları kontrol edin.
-5. **Aspose.Slides ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**
-   - Evet, ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/slides/11) yardım için.
+
+**Aspose.Slides nedir?**  
+Java'da PowerPoint dosyalarını düzenlemek için güçlü bir kütüphane.
+
+**Aspose.Slides için lisans başvurusunu nasıl yapabilirim?**  
+Kullanın `setLicense` Lisans dosyanızın yolunu kullanarak yöntemi uygulayın.
+
+**Pasta grafiklerinin yanı sıra diğer grafik türlerini de özelleştirebilir miyim?**  
+Evet, Aspose.Slides çubuk, çizgi ve dağılım grafikleri de dahil olmak üzere çeşitli grafik türlerini destekler.
+
+**Sunumum düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Çıktı dizininin yazılabilir olduğundan emin olun ve kaydetme işlemleri sırasında istisnaları kontrol edin.
+
+**Aspose.Slides ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**  
+Evet, ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).

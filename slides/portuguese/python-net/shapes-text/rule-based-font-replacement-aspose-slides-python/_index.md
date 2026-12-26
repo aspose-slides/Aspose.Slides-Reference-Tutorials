@@ -147,16 +147,20 @@ Seguindo este guia, você aprendeu a implementar a substituição de fontes base
 
 ## Seção de perguntas frequentes
 
-1. **O que é substituição de fonte baseada em regras?**
-   - Ele permite que você especifique fontes alternativas para quando as fontes originais não estiverem acessíveis, garantindo uma formatação consistente.
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar pip: `pip install aspose.slides`.
-3. **Posso substituir várias fontes de uma só vez?**
-   - Sim, crie e adicione vários `FontSubstRule` objetos para sua coleção de regras.
-4. **O que acontece se a fonte de destino também não estiver disponível?**
-   - Se nem as fontes de origem nem de destino estiverem acessíveis, o Aspose.Slides usará uma fonte padrão do sistema.
-5. **Existe um limite para o número de regras de substituição que posso criar?**
-   - Não há limite explícito, mas o desempenho pode ser afetado por um número excessivo de regras complexas.
+**O que é substituição de fonte baseada em regras?**  
+Ele permite que você especifique fontes alternativas para quando as fontes originais não estiverem acessíveis, garantindo uma formatação consistente.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar pip: `pip install aspose.slides`.
+
+**Posso substituir várias fontes de uma só vez?**  
+Sim, crie e adicione vários `FontSubstRule` objetos para sua coleção de regras.
+
+**O que acontece se a fonte de destino também não estiver disponível?**  
+Se nem as fontes de origem nem de destino estiverem acessíveis, o Aspose.Slides usará uma fonte padrão do sistema.
+
+**Existe um limite para o número de regras de substituição que posso criar?**  
+Não há limite explícito, mas o desempenho pode ser afetado por um número excessivo de regras complexas.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

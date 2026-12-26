@@ -146,16 +146,21 @@ Ao dominar essas técnicas, você aprimorará significativamente a qualidade vis
 - Explore possibilidades de integração, como automatizar a geração de apresentações em aplicativos da web.
 
 ## Seção de perguntas frequentes
-1. **Quais são os tipos de arquivo de fonte personalizados suportados?**
-   - O Aspose.Slides suporta fontes TrueType (.ttf) e OpenType (.otf), entre outras.
-2. **Como resolvo problemas com fontes que não são exibidas corretamente na minha apresentação?**
-   - Certifique-se de que os arquivos de fonte sejam acessíveis e compatíveis; verifique as especificações de caminho corretas.
-3. **Posso usar esse método para aplicar fontes personalizadas em várias apresentações ao mesmo tempo?**
-   - Sim, itere por uma coleção de arquivos de apresentação dentro do diretório especificado.
-4. **Qual é a melhor maneira de gerenciar licenças de fontes no Aspose.Slides?**
-   - Revise e renove sua licença regularmente conforme necessário; consulte a documentação de licenciamento da Aspose para obter detalhes.
-5. **Como otimizo o desempenho ao trabalhar com um grande número de fontes personalizadas?**
-   - Limite o número de fontes carregadas simultaneamente e limpe os caches após o uso para aumentar a eficiência.
+
+**Quais são os tipos de arquivo de fonte personalizados suportados?**  
+O Aspose.Slides suporta fontes TrueType (.ttf) e OpenType (.otf), entre outras.
+
+**Como resolvo problemas com fontes que não são exibidas corretamente na minha apresentação?**  
+Certifique-se de que os arquivos de fonte sejam acessíveis e compatíveis; verifique as especificações de caminho corretas.
+
+**Posso usar esse método para aplicar fontes personalizadas em várias apresentações ao mesmo tempo?**  
+Sim, itere por uma coleção de arquivos de apresentação dentro do diretório especificado.
+
+**Qual é a melhor maneira de gerenciar licenças de fontes no Aspose.Slides?**  
+Revise e renove sua licença regularmente conforme necessário; consulte a documentação de licenciamento da Aspose para obter detalhes.
+
+**Como otimizo o desempenho ao trabalhar com um grande número de fontes personalizadas?**  
+Limite o número de fontes carregadas simultaneamente e limpe os caches após o uso para aumentar a eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

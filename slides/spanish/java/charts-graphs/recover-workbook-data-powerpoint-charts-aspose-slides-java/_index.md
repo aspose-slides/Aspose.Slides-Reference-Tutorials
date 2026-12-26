@@ -136,16 +136,21 @@ En este tutorial, aprendió a recuperar datos de libros de trabajo de las caché
 **Llamada a la acción**¡Pruebe implementar esta solución en su próximo proyecto de PowerPoint y vea la diferencia que genera!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo recuperar datos del libro de trabajo desde los gráficos en todas las versiones de PowerPoint?**
-   - Sí, siempre que contengan datos de caché de gráficos.
-2. **¿Qué pasa si mis presentaciones no tienen ningún libro de trabajo incrustado?**
-   - La función simplemente omitirá el proceso de recuperación.
-3. **¿Cómo manejo presentaciones grandes con múltiples gráficos?**
-   - Optimice su entorno Java y administre los recursos de manera efectiva.
-4. **¿Es posible automatizar este proceso de recuperación para archivos por lotes?**
-   - Por supuesto, integre estos pasos en un script o aplicación para el procesamiento por lotes.
-5. **¿Qué debo hacer si encuentro errores durante el proceso de carga?**
-   - Verifique la configuración de LoadOptions y asegúrese de que todas las dependencias estén configuradas correctamente.
+
+**¿Puedo recuperar datos del libro de trabajo desde los gráficos en todas las versiones de PowerPoint?**  
+Sí, siempre que contengan datos de caché de gráficos.
+
+**¿Qué pasa si mis presentaciones no tienen ningún libro de trabajo incrustado?**  
+La función simplemente omitirá el proceso de recuperación.
+
+**¿Cómo manejo presentaciones grandes con múltiples gráficos?**  
+Optimice su entorno Java y administre los recursos de manera efectiva.
+
+**¿Es posible automatizar este proceso de recuperación para archivos por lotes?**  
+Por supuesto, integre estos pasos en un script o aplicación para el procesamiento por lotes.
+
+**¿Qué debo hacer si encuentro errores durante el proceso de carga?**  
+Verifique la configuración de LoadOptions y asegúrese de que todas las dependencias estén configuradas correctamente.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

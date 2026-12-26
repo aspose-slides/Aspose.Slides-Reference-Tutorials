@@ -144,16 +144,20 @@ Dowiedz się więcej, zapoznając się z obszerną dokumentacją Aspose.Slides l
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip: `pip install aspose.slides`.
-2. **Czy mogę używać Aspose.Slides bez zakupu?**
-   - Tak, dostępna jest bezpłatna wersja próbna.
-3. **Jaki jest cel zmiany szerokości kształtu w liczbie wierszy?**
-   - Zmiana wymiarów kształtu może mieć wpływ na zawijanie tekstu oraz liczbę wierszy.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zarządzaj pamięcią, usuwając nieużywane obiekty i aktualizuj swoją bibliotekę.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę używać Aspose.Slides bez zakupu?**  
+Tak, dostępna jest bezpłatna wersja próbna.
+
+**Jaki jest cel zmiany szerokości kształtu w liczbie wierszy?**  
+Zmiana wymiarów kształtu może mieć wpływ na zawijanie tekstu oraz liczbę wierszy.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zarządzaj pamięcią, usuwając nieużywane obiekty i aktualizuj swoją bibliotekę.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

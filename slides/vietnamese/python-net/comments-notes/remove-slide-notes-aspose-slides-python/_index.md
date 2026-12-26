@@ -114,16 +114,20 @@ Bước tiếp theo, hãy khám phá thêm nhiều tính năng của Aspose.Slid
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể xóa ghi chú khỏi nhiều slide cùng lúc không?**
-   - Có, lặp lại tất cả các slide và áp dụng `remove_notes_slide` cho mỗi người.
-2. **Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và chia nhỏ các tác vụ.
-3. **Có cách nào để tự động xóa ghi chú trên nhiều bài thuyết trình không?**
-   - Tự động hóa bằng các tập lệnh Python để xử lý các thư mục tệp ở chế độ hàng loạt.
-4. **Một số biện pháp tốt nhất để quản lý giấy phép Aspose.Slides là gì?**
-   - Thường xuyên gia hạn hoặc cập nhật giấy phép nếu sử dụng phiên bản trả phí.
-5. **Tôi có thể hoàn nguyên những thay đổi sau khi xóa ghi chú không?**
-   - Lưu bản gốc trước khi sửa đổi vì những thay đổi sau khi lưu sẽ có hiệu lực vĩnh viễn.
+**Tôi có thể xóa ghi chú khỏi nhiều slide cùng lúc không?**  
+Có, lặp lại tất cả các slide và áp dụng `remove_notes_slide` cho mỗi người.
+
+**Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ và chia nhỏ các tác vụ.
+
+**Có cách nào để tự động xóa ghi chú trên nhiều bài thuyết trình không?**  
+Tự động hóa bằng các tập lệnh Python để xử lý các thư mục tệp ở chế độ hàng loạt.
+
+**Một số biện pháp tốt nhất để quản lý giấy phép Aspose.Slides là gì?**  
+Thường xuyên gia hạn hoặc cập nhật giấy phép nếu sử dụng phiên bản trả phí.
+
+**Tôi có thể hoàn nguyên những thay đổi sau khi xóa ghi chú không?**  
+Lưu bản gốc trước khi sửa đổi vì những thay đổi sau khi lưu sẽ có hiệu lực vĩnh viễn.
 
 ## Tài nguyên
 

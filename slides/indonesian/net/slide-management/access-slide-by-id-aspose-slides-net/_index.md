@@ -129,16 +129,20 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Slides lainnya untuk lebih me
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Konsol Manajer Paket.
-3. **Bisakah saya mengakses slide tanpa mengetahui ID-nya terlebih dahulu?**
-   - Meskipun memungkinkan, akses dengan ID lebih efisien untuk operasi yang ditargetkan.
-4. **Apa saja masalah kinerja umum saat menggunakan Aspose.Slides?**
-   - Masalah sering kali muncul akibat manajemen sumber daya yang tidak tepat dan penanganan file besar.
-5. **Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Konsol Manajer Paket.
+
+**Bisakah saya mengakses slide tanpa mengetahui ID-nya terlebih dahulu?**  
+Meskipun memungkinkan, akses dengan ID lebih efisien untuk operasi yang ditargetkan.
+
+**Apa saja masalah kinerja umum saat menggunakan Aspose.Slides?**  
+Masalah sering kali muncul akibat manajemen sumber daya yang tidak tepat dan penanganan file besar.
+
+**Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides Dokumen .NET](https://reference.aspose.com/slides/net/)

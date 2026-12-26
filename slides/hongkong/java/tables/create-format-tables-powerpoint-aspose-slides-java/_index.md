@@ -162,16 +162,21 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/MergeCells_out.pptx", SaveFormat.Pptx
 我們鼓勵您嘗試這些功能並將其整合到您的專案中！
 
 ## 常見問題部分
-1. **如何為每個單元格設定不同的邊框顏色？**
-   - 修改 `setCellBorder` 方法為每個單元格應用獨特的顏色。
-2. **我可以合併不相鄰的單元格嗎？**
-   - 目前，Aspose.Slides 僅支援合併相鄰單元格。
-3. **是否可以在投影片上新增多個表格？**
-   - 是的，只需重複使用新增表格的過程 `addTable`。
-4. **如果我的簡報有多張投影片怎麼辦？**
-   - 使用索引存取任何幻燈片 `get_Item(index)`。
-5. **儲存簡報時如何處理異常？**
-   - 圍繞保存邏輯實作 try-catch 區塊，以優雅地管理潛在錯誤。
+
+**如何為每個單元格設定不同的邊框顏色？**  
+修改 `setCellBorder` 方法為每個單元格應用獨特的顏色。
+
+**我可以合併不相鄰的單元格嗎？**  
+目前，Aspose.Slides 僅支援合併相鄰單元格。
+
+**是否可以在投影片上新增多個表格？**  
+是的，只需重複使用新增表格的過程 `addTable`。
+
+**如果我的簡報有多張投影片怎麼辦？**  
+使用索引存取任何幻燈片 `get_Item(index)`。
+
+**儲存簡報時如何處理異常？**  
+圍繞保存邏輯實作 try-catch 區塊，以優雅地管理潛在錯誤。
 
 ## 資源
 - **文件**： [Aspose.Slides for Java 參考](https://reference.aspose.com/slides/java/)

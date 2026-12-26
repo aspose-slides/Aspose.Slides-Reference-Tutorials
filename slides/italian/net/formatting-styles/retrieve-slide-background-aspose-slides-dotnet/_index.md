@@ -138,20 +138,20 @@ Ora hai imparato come recuperare e manipolare le proprietà dello sfondo delle d
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale del recupero delle proprietà dello sfondo della diapositiva?**
-   - Consente la personalizzazione e l'analisi automatizzate degli stili di presentazione.
+**Qual è lo scopo principale del recupero delle proprietà dello sfondo della diapositiva?**  
+Consente la personalizzazione e l'analisi automatizzate degli stili di presentazione.
 
-2. **Posso modificare gli sfondi delle diapositive a livello di programmazione?**
-   - Sì, Aspose.Slides fornisce API per modificare dinamicamente le impostazioni dello sfondo.
+**Posso modificare gli sfondi delle diapositive a livello di programmazione?**  
+Sì, Aspose.Slides fornisce API per modificare dinamicamente le impostazioni dello sfondo.
 
-3. **Aspose.Slides è solo per applicazioni .NET?**
-   - No, supporta più linguaggi, tra cui Java, C++ e altri.
+**Aspose.Slides è solo per applicazioni .NET?**  
+No, supporta più linguaggi, tra cui Java, C++ e altri.
 
-4. **Come posso gestire gli errori quando accedo alle proprietà della diapositiva?**
-   - Implementa blocchi try-catch nel tuo codice per gestire le eccezioni in modo efficiente.
+**Come posso gestire gli errori quando accedo alle proprietà della diapositiva?**  
+Implementa blocchi try-catch nel tuo codice per gestire le eccezioni in modo efficiente.
 
-5. **Quali sono le opzioni di licenza per Aspose.Slides?**
-   - Le opzioni includono una prova gratuita, una licenza temporanea o l'acquisto di una licenza permanente.
+**Quali sono le opzioni di licenza per Aspose.Slides?**  
+Le opzioni includono una prova gratuita, una licenza temporanea o l'acquisto di una licenza permanente.
 
 ## Risorse
 

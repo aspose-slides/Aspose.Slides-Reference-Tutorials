@@ -155,16 +155,21 @@ Megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat fekete-fehér TI
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Több diát is konvertálhatok egyszerre?**
-   Igen, a prezentáció mentésekor adjon meg egy diaszámozási tömböt.
-2. **Mi a CCITT4 tömörítés?**
-   Ez egy veszteségmentes tömörítési módszer, amely ideális monokróm képekhez.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   Fontolja meg a kötegelt feldolgozást és az erőforrások gyors felszabadítását `dispose()`.
-4. **Vannak más képformátumok is, amelyeket az Aspose.Slides támogat?**
-   Igen, támogatja a különféle formátumokat, például a JPEG, PNG, BMP stb.
-5. **Mi van, ha a kimeneti fájl túl nagy?**
-   Módosítsa a tömörítési beállításokat, vagy konvertálja az egyes diákat külön-külön a méret kezelése érdekében.
+
+**Több diát is konvertálhatok egyszerre?**  
+Igen, a prezentáció mentésekor adjon meg egy diaszámozási tömböt.
+
+**Mi a CCITT4 tömörítés?**  
+Ez egy veszteségmentes tömörítési módszer, amely ideális monokróm képekhez.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a kötegelt feldolgozást és az erőforrások gyors felszabadítását `dispose()`.
+
+**Vannak más képformátumok is, amelyeket az Aspose.Slides támogat?**  
+Igen, támogatja a különféle formátumokat, például a JPEG, PNG, BMP stb.
+
+**Mi van, ha a kimeneti fájl túl nagy?**  
+Módosítsa a tömörítési beállításokat, vagy konvertálja az egyes diákat külön-külön a méret kezelése érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

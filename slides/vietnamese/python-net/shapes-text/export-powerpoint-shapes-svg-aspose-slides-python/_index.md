@@ -137,20 +137,20 @@ Bạn đã học thành công cách xuất hình dạng PowerPoint sang SVG bằ
 
 ## Phần Câu hỏi thường gặp
 
-1. **SVG là gì?**
-   - SVG là viết tắt của Scalable Vector Graphics, một định dạng thân thiện với web cho phép hình ảnh có thể thay đổi kích thước mà không làm giảm chất lượng.
+**SVG là gì?**  
+SVG là viết tắt của Scalable Vector Graphics, một định dạng thân thiện với web cho phép hình ảnh có thể thay đổi kích thước mà không làm giảm chất lượng.
 
-2. **Tôi có thể xuất nhiều hình dạng cùng một lúc không?**
-   - Mặc dù hướng dẫn này tập trung vào việc xuất một hình dạng duy nhất, bạn có thể lặp lại tất cả các hình dạng và lặp lại quy trình.
+**Tôi có thể xuất nhiều hình dạng cùng một lúc không?**  
+Mặc dù hướng dẫn này tập trung vào việc xuất một hình dạng duy nhất, bạn có thể lặp lại tất cả các hình dạng và lặp lại quy trình.
 
-3. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử để đánh giá, với tùy chọn mua giấy phép để có thêm nhiều tính năng mở rộng.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có phiên bản dùng thử để đánh giá, với tùy chọn mua giấy phép để có thêm nhiều tính năng mở rộng.
 
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các slide theo từng đợt hoặc sử dụng các biện pháp quản lý bộ nhớ hiệu quả trong mã của bạn.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các slide theo từng đợt hoặc sử dụng các biện pháp quản lý bộ nhớ hiệu quả trong mã của bạn.
 
-5. **Tôi có thể sử dụng Aspose.Slides trên Linux không?**
-   - Có, Aspose.Slides tương thích với môi trường Python chạy trên Linux.
+**Tôi có thể sử dụng Aspose.Slides trên Linux không?**  
+Có, Aspose.Slides tương thích với môi trường Python chạy trên Linux.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

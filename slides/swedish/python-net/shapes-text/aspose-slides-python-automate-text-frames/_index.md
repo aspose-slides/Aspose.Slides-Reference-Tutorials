@@ -150,16 +150,21 @@ Vi har utforskat hur Aspose.Slides för Python kan automatisera justeringar av t
 **Nästa steg**Försök att integrera dessa tekniker i dina egna projekt eller utforska ytterligare funktioner i Aspose.Slides-biblioteket.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` i kommandoraden för att lägga till den i din miljö.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig åtkomst.
-3. **Vilka är de främsta fördelarna med att använda autoanpassade textramar?**
-   - Säkerställer konsekventa och professionella presentationer genom att automatiskt justera texten så att den passar former.
-4. **Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**
-   - Den stöder läsning och skrivning i olika format, men kontrollera alltid kompatibiliteten med specifika filversioner du arbetar med.
-5. **Hur kan jag optimera prestandan när jag använder stora filer?**
-   - Hantera resurser klokt genom att göra dig av med oanvända objekt och profilera din kod för att förbättra effektiviteten.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` i kommandoraden för att lägga till den i din miljö.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig åtkomst.
+
+**Vilka är de främsta fördelarna med att använda autoanpassade textramar?**  
+Säkerställer konsekventa och professionella presentationer genom att automatiskt justera texten så att den passar former.
+
+**Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**  
+Den stöder läsning och skrivning i olika format, men kontrollera alltid kompatibiliteten med specifika filversioner du arbetar med.
+
+**Hur kan jag optimera prestandan när jag använder stora filer?**  
+Hantera resurser klokt genom att göra dig av med oanvända objekt och profilera din kod för att förbättra effektiviteten.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

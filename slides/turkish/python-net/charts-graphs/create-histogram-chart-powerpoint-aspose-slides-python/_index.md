@@ -148,20 +148,20 @@ Sunum becerilerinizi geliştirmeye hazır mısınız? Bu çözümü bugün uygul
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` komut satırından.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` komut satırından.
 
-2. **Histogram kutularını manuel olarak özelleştirebilir miyim?**
-   - Evet, betiğinizdeki veri noktalarını ve bin yapılandırmalarını değiştirerek.
+**Histogram kutularını manuel olarak özelleştirebilir miyim?**  
+Evet, betiğinizdeki veri noktalarını ve bin yapılandırmalarını değiştirerek.
 
-3. **Sunumları PPTX dışındaki formatlarda kaydetmek mümkün müdür?**
-   - Aspose.Slides birden fazla dışa aktarma biçimini destekler; bkz. [belgeleme](https://reference.aspose.com/slides/python-net/) ayrıntılar için.
+**Sunumları PPTX dışındaki formatlarda kaydetmek mümkün müdür?**  
+Aspose.Slides birden fazla dışa aktarma biçimini destekler; bkz. [belgeleme](https://reference.aspose.com/slides/python-net/) ayrıntılar için.
 
-4. **Kurulum sırasında hatalarla karşılaşırsam ne olur?**
-   - Python ortamınızın ve bağımlılıklarınızın doğru şekilde ayarlandığını doğrulayın. Pip kurulumları için ağ ayarlarını kontrol edin.
+**Kurulum sırasında hatalarla karşılaşırsam ne olur?**  
+Python ortamınızın ve bağımlılıklarınızın doğru şekilde ayarlandığını doğrulayın. Pip kurulumları için ağ ayarlarını kontrol edin.
 
-5. **Histogramlarda büyük veri kümelerini nasıl işlerim?**
-   - Gereksiz noktaları filtreleyerek veya mümkün olduğunda verileri toplayarak çizim yapmadan önce verileri optimize edin.
+**Histogramlarda büyük veri kümelerini nasıl işlerim?**  
+Gereksiz noktaları filtreleyerek veya mümkün olduğunda verileri toplayarak çizim yapmadan önce verileri optimize edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

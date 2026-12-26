@@ -175,20 +175,20 @@ Gotowy, aby zastosować to, czego się nauczyłeś? Zanurz się głębiej, ekspe
 
 ## Sekcja FAQ
 
-1. **Czym jest reguła zapasowa dotycząca czcionek w Aspose.Slides?**
-   - Określa alternatywne czcionki dla znaków nieobsługiwanych przez czcionkę podstawową, zapewniając spójny sposób wyświetlania we wszystkich systemach.
+**Czym jest reguła zapasowa dotycząca czcionek w Aspose.Slides?**  
+Określa alternatywne czcionki dla znaków nieobsługiwanych przez czcionkę podstawową, zapewniając spójny sposób wyświetlania we wszystkich systemach.
 
-2. **Jak mogę przetestować renderowanie czcionek w mojej prezentacji?**
-   - Renderuj slajdy jako obrazy i przeglądaj je na różnych urządzeniach, aby wykryć wszelkie nieścisłości.
+**Jak mogę przetestować renderowanie czcionek w mojej prezentacji?**  
+Renderuj slajdy jako obrazy i przeglądaj je na różnych urządzeniach, aby wykryć wszelkie nieścisłości.
 
-3. **Czy mogę zautomatyzować ten proces w partii prezentacji?**
-   - Tak, za pomocą skryptu .NET można utworzyć aplikację reguł zapasowych do wielu plików.
+**Czy mogę zautomatyzować ten proces w partii prezentacji?**  
+Tak, za pomocą skryptu .NET można utworzyć aplikację reguł zapasowych do wielu plików.
 
-4. **Co zrobić, jeśli w prezentacji nadal wyświetlane są nieprawidłowe czcionki?**
-   - Sprawdź zakresy reguł zapasowych i upewnij się, że na wszystkich systemach docelowych zainstalowano prawidłowe czcionki.
+**Co zrobić, jeśli w prezentacji nadal wyświetlane są nieprawidłowe czcionki?**  
+Sprawdź zakresy reguł zapasowych i upewnij się, że na wszystkich systemach docelowych zainstalowano prawidłowe czcionki.
 
-5. **Czy Aspose.Slides nadaje się do zastosowań na dużą skalę?**
-   - Oczywiście, jest on przeznaczony do wydajnego przetwarzania rozbudowanej dokumentacji.
+**Czy Aspose.Slides nadaje się do zastosowań na dużą skalę?**  
+Oczywiście, jest on przeznaczony do wydajnego przetwarzania rozbudowanej dokumentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

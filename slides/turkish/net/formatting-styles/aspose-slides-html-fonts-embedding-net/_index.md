@@ -137,16 +137,21 @@ Aspose.Slides for .NET kullanarak HTML başlıklarını nasıl özelleştireceğ
 Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Bu yaklaşımı bir web uygulamasında kullanabilir miyim?** 
-   Evet, bu teknikleri dinamik HTML dönüşümü için ASP.NET uygulamalarına entegre edebilirsiniz.
-2. **CSS dosya yolum yanlışsa ne olur?**
-   Yolun proje dizinine göreli olduğundan emin olun veya mutlak bir yol sağlayın.
-3. **Farklı font lisanslarını nasıl idare edebilirim?**
-   Yazı tipinizi kuruluşunuzun dışında dağıtılan belgelere yerleştirmeden önce lisans sözleşmesini kontrol edin.
-4. **Bu tüm .NET sürümleriyle uyumlu mu?**
-   Aspose.Slides for .NET, .NET Framework ve Core sürümlerinin geniş bir yelpazesini destekler, ancak her zaman uyumluluk matrisini kontrol edin.
-5. **Font yerleştirme için Aspose.Slides'a alternatifler nelerdir?**
-   OpenXML gibi diğer kütüphaneler de benzer işlevler sunabilir, ancak farklı uygulama yaklaşımlarıyla.
+
+**Bu yaklaşımı bir web uygulamasında kullanabilir miyim?**  
+Evet, bu teknikleri dinamik HTML dönüşümü için ASP.NET uygulamalarına entegre edebilirsiniz.
+
+**CSS dosya yolum yanlışsa ne olur?**  
+Yolun proje dizinine göreli olduğundan emin olun veya mutlak bir yol sağlayın.
+
+**Farklı font lisanslarını nasıl idare edebilirim?**  
+Yazı tipinizi kuruluşunuzun dışında dağıtılan belgelere yerleştirmeden önce lisans sözleşmesini kontrol edin.
+
+**Bu tüm .NET sürümleriyle uyumlu mu?**  
+Aspose.Slides for .NET, .NET Framework ve Core sürümlerinin geniş bir yelpazesini destekler, ancak her zaman uyumluluk matrisini kontrol edin.
+
+**Font yerleştirme için Aspose.Slides'a alternatifler nelerdir?**  
+OpenXML gibi diğer kütüphaneler de benzer işlevler sunabilir, ancak farklı uygulama yaklaşımlarıyla.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -141,16 +141,21 @@ Vi har gått igenom hur man skapar SmartArt-grafik i en presentation med Aspose.
 Vi uppmuntrar dig att experimentera med dessa funktioner och upptäcka hur de bäst kan tillgodose dina behov!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Java?**
-   - Du kan installera det via Maven, Gradle eller direkt nedladdning som visas i installationsavsnittet.
-2. **Kan jag anpassa layouten för SmartArt-former?**
-   - Ja, Aspose.Slides stöder olika layouter som BasicCycle, vilket du kan utforska mer i dess dokumentation.
-3. **Vilka är några vanliga problem när man extraherar miniatyrbilder?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller behörighetsfel; se till att din utdatakatalog är korrekt konfigurerad.
-4. **Är det möjligt att använda den här funktionen med andra Java-ramverk?**
-   - Absolut! Aspose.Slides kan integreras i vilket Java-projekt som helst, oavsett vilket ramverk som används.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Överväg att bryta ner uppgifter och kassera objekt på rätt sätt efter bearbetning för att hantera minnesanvändningen effektivt.
+
+**Hur installerar jag Aspose.Slides för Java?**  
+Du kan installera det via Maven, Gradle eller direkt nedladdning som visas i installationsavsnittet.
+
+**Kan jag anpassa layouten för SmartArt-former?**  
+Ja, Aspose.Slides stöder olika layouter som BasicCycle, vilket du kan utforska mer i dess dokumentation.
+
+**Vilka är några vanliga problem när man extraherar miniatyrbilder?**  
+Vanliga problem inkluderar felaktiga sökvägar eller behörighetsfel; se till att din utdatakatalog är korrekt konfigurerad.
+
+**Är det möjligt att använda den här funktionen med andra Java-ramverk?**  
+Absolut! Aspose.Slides kan integreras i vilket Java-projekt som helst, oavsett vilket ramverk som används.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Överväg att bryta ner uppgifter och kassera objekt på rätt sätt efter bearbetning för att hantera minnesanvändningen effektivt.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

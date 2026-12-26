@@ -128,20 +128,20 @@ Készen állsz a PowerPoint munkafolyamatod egyszerűsítésére? Próbáld ki e
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
 
-2. **Hogyan kezelhetem a különböző helyőrző típusokat?**
-   - Ellenőrizze a `getPlaceholder().getType()` módszert, és ennek megfelelően szabja testre a szöveget.
+**Hogyan kezelhetem a különböző helyőrző típusokat?**  
+Ellenőrizze a `getPlaceholder().getType()` módszert, és ennek megfelelően szabja testre a szöveget.
 
-3. **Alkalmazhatom ezt az összes diára?**
-   - Igen, ismételje meg az egyes diákat a következővel: `pres.getSlides()` és iteratívan alkalmazza a változtatásokat.
+**Alkalmazhatom ezt az összes diára?**  
+Igen, ismételje meg az egyes diákat a következővel: `pres.getSlides()` és iteratívan alkalmazza a változtatásokat.
 
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverziót kínál korlátozott funkciókkal; a teljes hozzáférésért érdemes megvásárolni.
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverziót kínál korlátozott funkciókkal; a teljes hozzáférésért érdemes megvásárolni.
 
-5. **Mi van, ha a prezentációmban nincsenek helyőrzők?**
-   - Előfordulhat, hogy egyéni szöveg alkalmazása előtt manuálisan kell létrehoznia vagy módosítania a helyőrzőket.
+**Mi van, ha a prezentációmban nincsenek helyőrzők?**  
+Előfordulhat, hogy egyéni szöveg alkalmazása előtt manuálisan kell létrehoznia vagy módosítania a helyőrzőket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

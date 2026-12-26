@@ -154,16 +154,21 @@ Prêt à commencer ? Mettez en œuvre ces changements dans votre prochain proje
 ## Section FAQ
 
 ### Questions courantes :
-1. **Qu'est-ce que la propriété « keep_text_flat » ?**
-   - Il détermine si la mise en forme du texte doit être conservée ou aplatie pour un affichage plus simple.
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
-3. **Puis-je utiliser cette fonctionnalité dans le traitement par lots de diapositives ?**
-   - Oui, vous pouvez automatiser les modifications sur plusieurs présentations avec une structure en boucle.
-4. **Quelles sont les options de licence pour Aspose.Slides ?**
-   - Les options incluent des essais gratuits, des licences temporaires et des licences commerciales complètes.
-5. **Comment résoudre les problèmes lors de la modification des cadres de texte ?**
-   - Vérifiez vos chemins de fichiers, assurez-vous de l’initialisation correcte des objets et vérifiez l’existence des formes dans les diapositives.
+
+**Qu'est-ce que la propriété « keep_text_flat » ?**  
+Il détermine si la mise en forme du texte doit être conservée ou aplatie pour un affichage plus simple.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+
+**Puis-je utiliser cette fonctionnalité dans le traitement par lots de diapositives ?**  
+Oui, vous pouvez automatiser les modifications sur plusieurs présentations avec une structure en boucle.
+
+**Quelles sont les options de licence pour Aspose.Slides ?**  
+Les options incluent des essais gratuits, des licences temporaires et des licences commerciales complètes.
+
+**Comment résoudre les problèmes lors de la modification des cadres de texte ?**  
+Vérifiez vos chemins de fichiers, assurez-vous de l’initialisation correcte des objets et vérifiez l’existence des formes dans les diapositives.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)

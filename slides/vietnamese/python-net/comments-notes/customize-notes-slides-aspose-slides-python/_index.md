@@ -163,20 +163,20 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để áp dụng.
-   
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng chức năng sẽ bị hạn chế.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để áp dụng.
 
-3. **Một số vấn đề thường gặp khi tùy chỉnh slide ghi chú là gì?**
-   - Đảm bảo đường dẫn tệp trình bày của bạn là chính xác; kiểm tra xem có thư mục nào bị thiếu hoặc quyền không chính xác không.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng chức năng sẽ bị hạn chế.
 
-4. **Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**
-   - Sử dụng API mở rộng của thư viện để kết nối và thao tác các bài thuyết trình từ nhiều nền tảng khác nhau.
-   
-5. **Thực hành tốt nhất khi sử dụng Aspose.Slides trong các dự án Python là gì?**
-   - Quản lý tài nguyên một cách khôn ngoan, đóng các đối tượng trình bày kịp thời và đảm bảo tập lệnh của bạn xử lý các trường hợp ngoại lệ một cách trôi chảy.
+**Một số vấn đề thường gặp khi tùy chỉnh slide ghi chú là gì?**  
+Đảm bảo đường dẫn tệp trình bày của bạn là chính xác; kiểm tra xem có thư mục nào bị thiếu hoặc quyền không chính xác không.
+
+**Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**  
+Sử dụng API mở rộng của thư viện để kết nối và thao tác các bài thuyết trình từ nhiều nền tảng khác nhau.
+
+**Thực hành tốt nhất khi sử dụng Aspose.Slides trong các dự án Python là gì?**  
+Quản lý tài nguyên một cách khôn ngoan, đóng các đối tượng trình bày kịp thời và đảm bảo tập lệnh của bạn xử lý các trường hợp ngoại lệ một cách trôi chảy.
 
 ## Tài nguyên
 

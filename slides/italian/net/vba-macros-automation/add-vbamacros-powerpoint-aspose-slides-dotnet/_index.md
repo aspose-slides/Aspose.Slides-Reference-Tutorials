@@ -145,16 +145,21 @@ Quando si lavora con Aspose.Slides e VBA in .NET:
 Seguendo questa guida, hai imparato come aggiungere macro VBA a una presentazione PowerPoint utilizzando Aspose.Slides per .NET. Questa funzionalità può migliorare notevolmente le tue presentazioni e automatizzare le attività in modo efficiente. Scopri di più aggiungendo macro complesse o integrandole con altre API.
 
 ## Sezione FAQ
-1. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi utilizzarlo in modalità di valutazione, ma alcune funzionalità sono limitate.
-2. **E se il `stdole` la libreria non è disponibile sul mio sistema?**
-   - Assicurarsi che l'installazione di Office sia completa e che i percorsi delle librerie siano impostati correttamente.
-3. **Come gestisco gli errori durante l'esecuzione della macro?**
-   - Utilizza blocchi try-catch nel codice VBA per la gestione degli errori.
-4. **Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**
-   - Sì, ma è importante gestire le risorse e ottimizzare le prestazioni come illustrato.
-5. **C'è un limite al numero di macro che posso aggiungere?**
-   - Non esiste un limite specifico, ma è opportuno seguire le best practice per la manutenibilità.
+
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi utilizzarlo in modalità di valutazione, ma alcune funzionalità sono limitate.
+
+**E se il `stdole` la libreria non è disponibile sul mio sistema?**  
+Assicurarsi che l'installazione di Office sia completa e che i percorsi delle librerie siano impostati correttamente.
+
+**Come gestisco gli errori durante l'esecuzione della macro?**  
+Utilizza blocchi try-catch nel codice VBA per la gestione degli errori.
+
+**Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**  
+Sì, ma è importante gestire le risorse e ottimizzare le prestazioni come illustrato.
+
+**C'è un limite al numero di macro che posso aggiungere?**  
+Non esiste un limite specifico, ma è opportuno seguire le best practice per la manutenibilità.
 
 ## Risorse
 - [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

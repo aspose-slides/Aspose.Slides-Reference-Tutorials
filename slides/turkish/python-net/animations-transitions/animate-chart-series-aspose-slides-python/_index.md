@@ -146,16 +146,20 @@ Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın diğer özellik
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı kullanmak için en iyi Python sürümü hangisidir?**
-   - Uyumluluk için Python 3.6 veya üzeri önerilir.
-2. **Mevcut PowerPoint dosyalarındaki grafikleri canlandırabilir miyim?**
-   - Evet, bu eğitimde gösterildiği gibi mevcut sunumları yükleyebilir ve değiştirebilirsiniz.
-3. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) veya sitelerinden tam lisans satın alabilirsiniz.
-4. **Ya grafiğim slayttaki ilk şekil değilse?**
-   - Ayarla `shapes` Belirli grafiğinizi hedeflemek için dizin.
-5. **Animasyon sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Yollarınızın ve dizinlerinizin doğru olduğundan emin olun ve sorun giderme ipuçları için Aspose belgelerine bakın.
+**Aspose.Slides'ı kullanmak için en iyi Python sürümü hangisidir?**  
+Uyumluluk için Python 3.6 veya üzeri önerilir.
+
+**Mevcut PowerPoint dosyalarındaki grafikleri canlandırabilir miyim?**  
+Evet, bu eğitimde gösterildiği gibi mevcut sunumları yükleyebilir ve değiştirebilirsiniz.
+
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) veya sitelerinden tam lisans satın alabilirsiniz.
+
+**Ya grafiğim slayttaki ilk şekil değilse?**  
+Ayarla `shapes` Belirli grafiğinizi hedeflemek için dizin.
+
+**Animasyon sırasında oluşan hataları nasıl düzeltebilirim?**  
+Yollarınızın ve dizinlerinizin doğru olduğundan emin olun ve sorun giderme ipuçları için Aspose belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

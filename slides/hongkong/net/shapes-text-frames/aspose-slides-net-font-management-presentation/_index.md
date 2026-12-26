@@ -142,16 +142,20 @@ Install-Package Aspose.Slides
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   - 允許開發人員以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，但有限制。考慮取得免費試用版或臨時授權以獲得全部功能。
-3. **如何在我的 .NET 專案中安裝 Aspose.Slides？**
-   - 使用上面概述的安裝方法之一透過 NuGet 將其新增至您的專案。
-4. **什麼是嵌入字體？為什麼要使用它們？**
-   - 嵌入字體透過在文件本身中包含字體資料來確保簡報在不同裝置上正確顯示。
-5. **在哪裡可以找到更多有關 Aspose.Slides for .NET 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 或者 [下載頁面](https://releases.aspose.com/slides/net/) 以獲得更多資訊和支援。
+**什麼是 Aspose.Slides for .NET？**  
+允許開發人員以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，但有限制。考慮取得免費試用版或臨時授權以獲得全部功能。
+
+**如何在我的 .NET 專案中安裝 Aspose.Slides？**  
+使用上面概述的安裝方法之一透過 NuGet 將其新增至您的專案。
+
+**什麼是嵌入字體？為什麼要使用它們？**  
+嵌入字體透過在文件本身中包含字體資料來確保簡報在不同裝置上正確顯示。
+
+**在哪裡可以找到更多有關 Aspose.Slides for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 或者 [下載頁面](https://releases.aspose.com/slides/net/) 以獲得更多資訊和支援。
 
 ## 資源
 - **文件:** [Aspose Slides .NET 參考](https://reference.aspose.com/slides/net/)

@@ -145,15 +145,20 @@ for (int i = 0; i < sld.getShapes().size(); i++) {
 现在，您已经掌握了使用 Aspose.Slides Java 初始化演示文稿、添加各种形状以及设置替代文本的方法。这些技能对于以编程方式创建易于理解且视觉上引人入胜的 PowerPoint 文件至关重要。为了进一步拓展您的知识，请探索 Aspose.Slides 的更多功能，并考虑将其与其他系统集成，以获得全面的解决方案。
 
 ## 常见问题解答部分
-1. **Aspose.Slides for Java 的最新版本是什么？**
+
+**Aspose.Slides for Java 的最新版本是什么？**  
 截至本教程的最新版本为 25.4。
-2. **如何为 Aspose.Slides 设置临时许可证？**
+
+**如何为 Aspose.Slides 设置临时许可证？**  
 访问 [临时执照](https://purchase.aspose.com/temporary-license/) 申请一个。
-3. **我可以在 Aspose.Slides 中添加自定义形状吗？**
+
+**我可以在 Aspose.Slides 中添加自定义形状吗？**  
 是的，你可以使用 `ShapeType` 或者定义您自己的基于路径的形状。
-4. **为什么设置替代文本很重要？**
+
+**为什么设置替代文本很重要？**  
 它通过使屏幕阅读器能够描述视觉元素来提高可访问性。
-5. **在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**
+
+**在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**  
 检查 [Aspose 文档](https://reference.aspose.com/slides/java/) 以及提供详细指南和社区支持的论坛。
 
 ## 资源

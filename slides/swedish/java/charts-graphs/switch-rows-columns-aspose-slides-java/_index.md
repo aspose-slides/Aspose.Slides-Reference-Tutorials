@@ -143,20 +143,21 @@ Växla rader och kolumner i diagram med **Aspose.Slides för Java** är en kraft
 Utforska fler funktioner i Aspose.Slides, som att lägga till animationer eller anpassa diagramstilar, för att ytterligare förbättra dina presentationer.
 
 ## FAQ-sektion
-1. **Hur får jag en tillfällig licens för Aspose.Slides?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära en.
-   
-2. **Kan den här metoden användas med andra diagramtyper?**
-   - Ja, du kan tillämpa liknande logik på andra diagramtyper som stöds av Aspose.Slides.
 
-3. **Vad händer om min datakälla inte är en PowerPoint-fil?**
-   - Du kan först skapa eller importera dina data till ett presentationsformat innan du använder dessa metoder.
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära en.
 
-4. **Finns det stöd för Java-versioner äldre än JDK 16?**
-   - Kontrollera [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för kompatibilitetsinformation.
+**Kan den här metoden användas med andra diagramtyper?**  
+Ja, du kan tillämpa liknande logik på andra diagramtyper som stöds av Aspose.Slides.
 
-5. **Hur felsöker jag problem med Aspose.Slides?**
-   - Konsultera [supportforum](https://forum.aspose.com/c/slides/11) eller hänvisa till den officiella dokumentationen för vägledning.
+**Vad händer om min datakälla inte är en PowerPoint-fil?**  
+Du kan först skapa eller importera dina data till ett presentationsformat innan du använder dessa metoder.
+
+**Finns det stöd för Java-versioner äldre än JDK 16?**  
+Kontrollera [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för kompatibilitetsinformation.
+
+**Hur felsöker jag problem med Aspose.Slides?**  
+Konsultera [supportforum](https://forum.aspose.com/c/slides/11) eller hänvisa till den officiella dokumentationen för vägledning.
 
 ## Resurser
 - Dokumentation: [Aspose.Slides Java API-referens](https://reference.aspose.com/slides/java/)

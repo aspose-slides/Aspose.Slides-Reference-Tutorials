@@ -100,16 +100,22 @@ Trong hướng dẫn này, bạn đã học cách thiết lập Aspose.Slides ch
 - Tích hợp Aspose.Slides với các thư viện khác để tạo ra giải pháp ứng dụng toàn diện.
 Sẵn sàng đưa khả năng xử lý bài thuyết trình của bạn lên một tầm cao mới? Hãy bắt đầu thử nghiệm với Aspose.Slides ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Cài đặt qua pip: `pip install aspose.slides`.
-2. **Tôi có thể truy cập vào các slide khác ngoài slide đầu tiên không?**
-   - Có, sử dụng chỉ mục trang chiếu để truy cập vào bất kỳ trang chiếu cụ thể nào (ví dụ: `pres.slides[1]` cho trang chiếu thứ hai).
-3. **Nếu đường dẫn tệp trình bày của tôi không đúng thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và có thể truy cập được; kiểm tra lỗi đánh máy hoặc vấn đề về quyền.
-4. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi xử lý các bài thuyết trình lớn?**
-   - Xử lý các slide theo từng đợt, quản lý tài nguyên hiệu quả bằng trình quản lý ngữ cảnh và theo dõi hiệu suất ứng dụng.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Slides ở đâu?**
-   - Ghé thăm chính thức [Aspose.Slides cho tài liệu Python](https://reference.aspose.com/slides/python-net/) để được hướng dẫn chi tiết hơn.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Cài đặt qua pip: `pip install aspose.slides`.
+
+**Tôi có thể truy cập vào các slide khác ngoài slide đầu tiên không?**  
+Có, sử dụng chỉ mục trang chiếu để truy cập vào bất kỳ trang chiếu cụ thể nào (ví dụ: `pres.slides[1]` cho trang chiếu thứ hai).
+
+**Nếu đường dẫn tệp trình bày của tôi không đúng thì sao?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và có thể truy cập được; kiểm tra lỗi đánh máy hoặc vấn đề về quyền.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi xử lý các bài thuyết trình lớn?**  
+Xử lý các slide theo từng đợt, quản lý tài nguyên hiệu quả bằng trình quản lý ngữ cảnh và theo dõi hiệu suất ứng dụng.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Slides ở đâu?**  
+Ghé thăm chính thức [Aspose.Slides cho tài liệu Python](https://reference.aspose.com/slides/python-net/) để được hướng dẫn chi tiết hơn.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/python-net/)

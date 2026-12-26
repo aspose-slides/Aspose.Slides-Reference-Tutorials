@@ -127,16 +127,21 @@ Dzięki integracji Aspose.Slides dla .NET możesz tworzyć dynamiczne prezentacj
 Następnym krokiem może być zapoznanie się z innymi typami wykresów i funkcjonalnościami Aspose.Slides, które pozwolą Ci jeszcze bardziej udoskonalić swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak połączyć wiele komórek skoroszytu na raz?**
-   - Można przechodzić przez komórki w pętli i przypisywać wartości sekwencyjnie, stosując logikę podobną do tej pokazanej powyżej.
-2. **Czy mogę używać tej funkcji z różnymi typami wykresów?**
-   - Tak, proces jest podobny w przypadku innych typów wykresów obsługiwanych przez Aspose.Slides.
-3. **Jakie są wymagania systemowe do uruchomienia tego kodu?**
-   - Upewnij się, że na Twoim komputerze zainstalowano platformę .NET i kompatybilne środowisko IDE.
-4. **Czy istnieje ograniczenie liczby punktów danych, które mogę oznaczyć w komórkach skoroszytu?**
-   - Nie ma wyraźnego limitu, ale wydajność może się pogorszyć w przypadku bardzo dużych zbiorów danych.
-5. **Jak rozwiązywać problemy z renderowaniem wykresów?**
-   - Sprawdź integralność plików wejściowych i upewnij się, że wszystkie ścieżki są poprawnie określone.
+
+**Jak połączyć wiele komórek skoroszytu na raz?**  
+Można przechodzić przez komórki w pętli i przypisywać wartości sekwencyjnie, stosując logikę podobną do tej pokazanej powyżej.
+
+**Czy mogę używać tej funkcji z różnymi typami wykresów?**  
+Tak, proces jest podobny w przypadku innych typów wykresów obsługiwanych przez Aspose.Slides.
+
+**Jakie są wymagania systemowe do uruchomienia tego kodu?**  
+Upewnij się, że na Twoim komputerze zainstalowano platformę .NET i kompatybilne środowisko IDE.
+
+**Czy istnieje ograniczenie liczby punktów danych, które mogę oznaczyć w komórkach skoroszytu?**  
+Nie ma wyraźnego limitu, ale wydajność może się pogorszyć w przypadku bardzo dużych zbiorów danych.
+
+**Jak rozwiązywać problemy z renderowaniem wykresów?**  
+Sprawdź integralność plików wejściowych i upewnij się, że wszystkie ścieżki są poprawnie określone.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

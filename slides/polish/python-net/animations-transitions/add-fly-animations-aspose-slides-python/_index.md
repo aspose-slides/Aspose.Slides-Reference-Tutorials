@@ -171,13 +171,17 @@ Gotowy, aby zacząć animować? Spróbuj zastosować te techniki w swoim kolejny
 
 ## Sekcja FAQ
 
-1. **Czy mogę zastosować wiele animacji do jednego akapitu?**
-   - Tak, możesz dodawać różne efekty sekwencyjnie do jednego elementu tekstowego, aby poprawić płynność animacji.
-2. **Jak radzić sobie z prezentacjami o skomplikowanej strukturze slajdów?**
-   - Użyj rozbudowanego interfejsu API Aspose.Slides, aby programowo poruszać się po zagnieżdżonych kształtach i slajdach.
-3. **Czy można obejrzeć podgląd animacji przed zapisaniem?**
-   - Choć bezpośredni podgląd nie jest dostępny, zapisz wersje pośrednie i przetestuj je w programie PowerPoint.
-4. **Co zrobić, jeśli moja prezentacja jest za duża, aby zmieścić ją w pamięci?**
-   - Zoptymalizuj, przetwarzając mniejsze sekcje osobno lub dostosuj zawartość slajdów w razie potrzeby.
-5. **Jak mogę zautomatyzować powtarzające się zadania za pomocą Aspose.Slides?**
-   - Użyj skryptów Pythona do automatyzacji typowych zadań i usprawnienia przepływu pracy.
+**Czy mogę zastosować wiele animacji do jednego akapitu?**  
+Tak, możesz dodawać różne efekty sekwencyjnie do jednego elementu tekstowego, aby poprawić płynność animacji.
+
+**Jak radzić sobie z prezentacjami o skomplikowanej strukturze slajdów?**  
+Użyj rozbudowanego interfejsu API Aspose.Slides, aby programowo poruszać się po zagnieżdżonych kształtach i slajdach.
+
+**Czy można obejrzeć podgląd animacji przed zapisaniem?**  
+Choć bezpośredni podgląd nie jest dostępny, zapisz wersje pośrednie i przetestuj je w programie PowerPoint.
+
+**Co zrobić, jeśli moja prezentacja jest za duża, aby zmieścić ją w pamięci?**  
+Zoptymalizuj, przetwarzając mniejsze sekcje osobno lub dostosuj zawartość slajdów w razie potrzeby.
+
+**Jak mogę zautomatyzować powtarzające się zadania za pomocą Aspose.Slides?**  
+Użyj skryptów Pythona do automatyzacji typowych zadań i usprawnienia przepływu pracy.

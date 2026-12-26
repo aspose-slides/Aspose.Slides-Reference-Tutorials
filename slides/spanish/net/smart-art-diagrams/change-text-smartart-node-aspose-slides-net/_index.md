@@ -140,16 +140,21 @@ Ya domina cómo cambiar el texto en un nodo SmartArt con Aspose.Slides para .NET
 ¿Próximos pasos? Explora otras funciones de Aspose.Slides o considera integrar esta funcionalidad en tus aplicaciones existentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo cambiar el texto en varios nodos SmartArt a la vez?**
-   - Sí, iterar sobre `smart.Nodes` para modificar cada nodo según sea necesario.
-2. **¿Cuáles son los diseños SmartArt compatibles?**
-   - Aspose.Slides admite una variedad de diseños de SmartArt como BasicCycle, List y más.
-3. **¿Cómo manejo los errores al modificar nodos?**
-   - Implemente bloques try-catch alrededor de su código para manejar con elegancia las excepciones.
-4. **¿Puedo utilizar esta función con versiones de PowerPoint distintas a la última?**
-   - Sí, Aspose.Slides es compatible con varios formatos de archivos de PowerPoint.
-5. **¿Qué pasa si mi presentación tiene varias diapositivas?**
-   - Acceda a cada diapositiva usando `presentation.Slides[index]` para modificar los nodos SmartArt según corresponda.
+
+**¿Puedo cambiar el texto en varios nodos SmartArt a la vez?**  
+Sí, iterar sobre `smart.Nodes` para modificar cada nodo según sea necesario.
+
+**¿Cuáles son los diseños SmartArt compatibles?**  
+Aspose.Slides admite una variedad de diseños de SmartArt como BasicCycle, List y más.
+
+**¿Cómo manejo los errores al modificar nodos?**  
+Implemente bloques try-catch alrededor de su código para manejar con elegancia las excepciones.
+
+**¿Puedo utilizar esta función con versiones de PowerPoint distintas a la última?**  
+Sí, Aspose.Slides es compatible con varios formatos de archivos de PowerPoint.
+
+**¿Qué pasa si mi presentación tiene varias diapositivas?**  
+Acceda a cada diapositiva usando `presentation.Slides[index]` para modificar los nodos SmartArt según corresponda.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -138,16 +138,20 @@ Sonraki adımlar olarak Aspose.Slides tarafından sunulan diğer özellikleri ke
 
 ## SSS Bölümü
 
-1. **Tek bir paragraf içerisinde farklı stilleri nasıl uygulayabilirim?**
-   - Kullanın `end_paragraph_portion_format` Bir paragrafın sonundaki bölümler için belirli biçimlendirme ayarlama özelliği.
-2. **Aspose.Slides'ta yazı tiplerini ve boyutlarını değiştirebilir miyim?**
-   - Evet, şu özellikleri kullanarak hem yazı tiplerini hem de boyutlarını özelleştirebilirsiniz: `font_height` Ve `latin_font`.
-3. **Aspose.Slides'ı diğer programlama dilleriyle entegre etmek mümkün müdür?**
-   - Bu eğitim Python'a odaklansa da, Aspose.Slides .NET, Java ve daha fazlası için de mevcuttur.
-4. **Pip'te kurulum hataları ile karşılaşırsam ne olur?**
-   - Python ortamınızın doğru şekilde yapılandırıldığından ve paketleri indirmek için ağ erişiminizin olduğundan emin olun.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Sorun giderme ipuçları ve topluluk desteği için Aspose forumlarını ziyaret edin veya kapsamlı belgelerine başvurun.
+**Tek bir paragraf içerisinde farklı stilleri nasıl uygulayabilirim?**  
+Kullanın `end_paragraph_portion_format` Bir paragrafın sonundaki bölümler için belirli biçimlendirme ayarlama özelliği.
+
+**Aspose.Slides'ta yazı tiplerini ve boyutlarını değiştirebilir miyim?**  
+Evet, şu özellikleri kullanarak hem yazı tiplerini hem de boyutlarını özelleştirebilirsiniz: `font_height` Ve `latin_font`.
+
+**Aspose.Slides'ı diğer programlama dilleriyle entegre etmek mümkün müdür?**  
+Bu eğitim Python'a odaklansa da, Aspose.Slides .NET, Java ve daha fazlası için de mevcuttur.
+
+**Pip'te kurulum hataları ile karşılaşırsam ne olur?**  
+Python ortamınızın doğru şekilde yapılandırıldığından ve paketleri indirmek için ağ erişiminizin olduğundan emin olun.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Sorun giderme ipuçları ve topluluk desteği için Aspose forumlarını ziyaret edin veya kapsamlı belgelerine başvurun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

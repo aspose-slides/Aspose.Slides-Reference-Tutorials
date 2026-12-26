@@ -134,20 +134,20 @@ using Aspose.Slides;
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   - 用於在 .NET 應用程式中以程式設計方式操作 PowerPoint 簡報的程式庫。
+**什麼是 Aspose.Slides for .NET？**  
+用於在 .NET 應用程式中以程式設計方式操作 PowerPoint 簡報的程式庫。
 
-2. **如何使用 C# 複製投影片？**
-   - 使用 `AddClone` 方法來自 `ISlideCollection` 班級。
+**如何使用 C# 複製投影片？**  
+使用 `AddClone` 方法來自 `ISlideCollection` 班級。
 
-3. **我可以一次克隆多張投影片嗎？**
-   - 是的，您可以迭代一系列幻燈片並根據需要克隆它們。
+**我可以一次克隆多張投影片嗎？**  
+是的，您可以迭代一系列幻燈片並根據需要克隆它們。
 
-4. **複製投影片時常見的問題有哪些？**
-   - 不正確的檔案路徑或缺少依賴項可能會導致錯誤。
+**複製投影片時常見的問題有哪些？**  
+不正確的檔案路徑或缺少依賴項可能會導致錯誤。
 
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資源？**
-   - 查看 [Aspose 的文檔](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
+**在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
+查看 [Aspose 的文檔](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
 
 ## 資源
 

@@ -181,9 +181,12 @@ Ora hai imparato le basi per creare e configurare grafici a torta in PowerPoint 
 - Condividi le tue creazioni per dimostrare la potenza della visualizzazione automatizzata dei dati.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita. Per un utilizzo prolungato, valuta l'acquisto di una licenza.
-2. **Come posso personalizzare i colori nei grafici a torta?**
-   - Utilizzo `IsColorVaried` sul `ParentSeriesGroup` per abilitare vari colori di fette.
-3. **Cosa succede se la mia presentazione risulta lenta quando gestisco molti grafici?**
-   - Ottimizza riducendo la complessità dei dati e riutilizzando gli oggetti del grafico ove possibile.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita. Per un utilizzo prolungato, valuta l'acquisto di una licenza.
+
+**Come posso personalizzare i colori nei grafici a torta?**  
+Utilizzo `IsColorVaried` sul `ParentSeriesGroup` per abilitare vari colori di fette.
+
+**Cosa succede se la mia presentazione risulta lenta quando gestisco molti grafici?**  
+Ottimizza riducendo la complessità dei dati e riutilizzando gli oggetti del grafico ove possibile.

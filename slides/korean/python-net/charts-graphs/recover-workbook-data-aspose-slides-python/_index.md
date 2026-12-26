@@ -110,16 +110,20 @@ def recover_workbook_data():
 
 ## FAQ 섹션
 
-1. **차트 캐시 복구란 무엇인가요?** 
-   원래 외부 통합 문서에 접근할 수 없을 때 PowerPoint 차트에 포함된 데이터를 검색하는 프로세스입니다.
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   사용 `pip install aspose.slides` pip를 통해 설치합니다.
-3. **이 방법을 사용하면 모든 유형의 통합 문서를 복구할 수 있나요?**
-   이 방법은 주로 PowerPoint의 캐시 메커니즘을 통해 로컬에 데이터를 저장하는 차트에서 작동합니다.
-4. **통합 문서 복구 중에 흔히 발생하는 문제는 무엇입니까?**
-   일반적인 문제로는 잘못된 파일 경로나 손상된 차트 캐시 등이 있으며, 이로 인해 데이터를 성공적으로 검색하지 못할 수 있습니다.
-5. **Python용 Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   그만큼 [공식 문서](https://reference.aspose.com/slides/python-net/) 는 포괄적인 세부 정보와 예를 알아보기에 좋은 곳입니다.
+**차트 캐시 복구란 무엇인가요?**  
+원래 외부 통합 문서에 접근할 수 없을 때 PowerPoint 차트에 포함된 데이터를 검색하는 프로세스입니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` pip를 통해 설치합니다.
+
+**이 방법을 사용하면 모든 유형의 통합 문서를 복구할 수 있나요?**  
+이 방법은 주로 PowerPoint의 캐시 메커니즘을 통해 로컬에 데이터를 저장하는 차트에서 작동합니다.
+
+**통합 문서 복구 중에 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로나 손상된 차트 캐시 등이 있으며, 이로 인해 데이터를 성공적으로 검색하지 못할 수 있습니다.
+
+**Python용 Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+그만큼 [공식 문서](https://reference.aspose.com/slides/python-net/) 는 포괄적인 세부 정보와 예를 알아보기에 좋은 곳입니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

@@ -138,16 +138,21 @@ Sie sollten jetzt problemlos Diagrammbilder extrahieren und mit Aspose.Slides .N
 Entdecken Sie weitere Funktionen wie Folienübergänge und Animationen, um Ihre Präsentationen noch besser zu gestalten. Integrieren Sie diese Funktionen in eine größere Anwendung zur automatisierten Berichterstellung.
 
 ## FAQ-Bereich
-1. **Kann ich Bilder aus Diagrammen auf jeder Folie extrahieren?**
-   - Ja, solange das Diagramm im Code über die entsprechenden Indizes zugänglich ist.
-2. **Wie wähle ich zwischen verschiedenen Diagrammtypen?**
-   - Wählen Sie basierend auf den Anforderungen an die Datendarstellung aus – Balkendiagramme für Vergleiche, Kreisdiagramme für Proportionen.
-3. **Gibt es eine Begrenzung für die Anzahl der Diagramme, die hinzugefügt werden können?**
-   - In der Praxis wird es durch die Dateigröße Ihrer Präsentation und Leistungsaspekte eingeschränkt.
-4. **Wie behebe ich häufige Probleme bei der Diagrammextraktion?**
-   - Stellen Sie sicher, dass das Diagramm in den PowerPoint-Einstellungen nicht gesperrt oder geschützt ist, bevor Sie versuchen, es zu extrahieren.
-5. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Die meisten Szenarien lassen sich damit gut bewältigen, bei sehr großen Dateien sollten Sie jedoch eine Optimierung in Erwägung ziehen, indem Sie die Folien einzeln verarbeiten.
+
+**Kann ich Bilder aus Diagrammen auf jeder Folie extrahieren?**  
+Ja, solange das Diagramm im Code über die entsprechenden Indizes zugänglich ist.
+
+**Wie wähle ich zwischen verschiedenen Diagrammtypen?**  
+Wählen Sie basierend auf den Anforderungen an die Datendarstellung aus – Balkendiagramme für Vergleiche, Kreisdiagramme für Proportionen.
+
+**Gibt es eine Begrenzung für die Anzahl der Diagramme, die hinzugefügt werden können?**  
+In der Praxis wird es durch die Dateigröße Ihrer Präsentation und Leistungsaspekte eingeschränkt.
+
+**Wie behebe ich häufige Probleme bei der Diagrammextraktion?**  
+Stellen Sie sicher, dass das Diagramm in den PowerPoint-Einstellungen nicht gesperrt oder geschützt ist, bevor Sie versuchen, es zu extrahieren.
+
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Die meisten Szenarien lassen sich damit gut bewältigen, bei sehr großen Dateien sollten Sie jedoch eine Optimierung in Erwägung ziehen, indem Sie die Folien einzeln verarbeiten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

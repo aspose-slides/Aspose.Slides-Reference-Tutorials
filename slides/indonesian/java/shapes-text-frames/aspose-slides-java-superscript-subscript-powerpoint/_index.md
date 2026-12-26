@@ -199,17 +199,17 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Mulailah menerapkan teknik-t
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Maven?**
-   - Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml` mengajukan.
+**Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml` mengajukan.
 
-2. **Apa yang dilambangkan oleh nilai escapement positif?**
-   - Escapement positif menggeser teks ke atas, menciptakan efek superskrip.
+**Apa yang dilambangkan oleh nilai escapement positif?**  
+Escapement positif menggeser teks ke atas, menciptakan efek superskrip.
 
-3. **Bisakah saya menggunakan Aspose.Slides untuk .NET dan Java?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk .NET dan Java.
+**Bisakah saya menggunakan Aspose.Slides untuk .NET dan Java?**  
+Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk .NET dan Java.
 
-4. **Apakah ada batasan dalam penggunaan superskrip/subskrip dalam slide?**
-   - Pastikan ukuran teks Anda sesuai karena nilai escapement yang ekstrem dapat memengaruhi keterbacaan.
+**Apakah ada batasan dalam penggunaan superskrip/subskrip dalam slide?**  
+Pastikan ukuran teks Anda sesuai karena nilai escapement yang ekstrem dapat memengaruhi keterbacaan.
 
 ## Sumber Daya Tambahan
 - [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/java/)

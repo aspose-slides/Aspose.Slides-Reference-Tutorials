@@ -129,16 +129,20 @@ Bu çözümü bir sonraki sunum projenizde uygulamaya ne dersiniz?
 
 ## SSS Bölümü
 
-1. **Bir şekli dekoratif olarak işaretlemenin amacı nedir?**
-   - Görsel öğelerin ekran okuyucuların dikkatini çekmemesini sağlayarak erişilebilirliği artırır.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya yeteneklerini keşfetmek için geçici bir lisans alabilirsiniz.
-3. **Sunumumun erişilebilir olduğundan nasıl emin olabilirim?**
-   - Gerekli olmayan şekilleri dekoratif olarak işaretleyin ve erişilebilirlik araçlarını kullanarak sunumlarınızı test edin.
-4. **Çıkış yolu yoksa ne olur?**
-   - Belirtilen dizinin `outFilePath` var mı yoksa kaydetmeden önce mi oluşturmalısınız.
-5. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru bellek yönetimi teknikleriyle geniş dosyalar üzerinde etkili bir şekilde çalışabilirsiniz.
+**Bir şekli dekoratif olarak işaretlemenin amacı nedir?**  
+Görsel öğelerin ekran okuyucuların dikkatini çekmemesini sağlayarak erişilebilirliği artırır.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya yeteneklerini keşfetmek için geçici bir lisans alabilirsiniz.
+
+**Sunumumun erişilebilir olduğundan nasıl emin olabilirim?**  
+Gerekli olmayan şekilleri dekoratif olarak işaretleyin ve erişilebilirlik araçlarını kullanarak sunumlarınızı test edin.
+
+**Çıkış yolu yoksa ne olur?**  
+Belirtilen dizinin `outFilePath` var mı yoksa kaydetmeden önce mi oluşturmalısınız.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, doğru bellek yönetimi teknikleriyle geniş dosyalar üzerinde etkili bir şekilde çalışabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

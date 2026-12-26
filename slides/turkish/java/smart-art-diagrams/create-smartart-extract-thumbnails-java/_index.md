@@ -141,16 +141,21 @@ Java için Aspose.Slides kullanarak bir sunumda SmartArt grafiğinin nasıl olu�
 Bu yetenekleri denemenizi ve bunların ihtiyaçlarınızı en iyi şekilde nasıl karşılayabileceğini keşfetmenizi öneririz!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Kurulum kısmında gösterildiği gibi Maven, Gradle veya doğrudan indirerek kurulum yapabilirsiniz.
-2. **SmartArt şekillerinin düzenini özelleştirebilir miyim?**
-   - Evet, Aspose.Slides BasicCycle gibi çeşitli düzenleri destekler; bunları belgelerinde daha ayrıntılı inceleyebilirsiniz.
-3. **Küçük resimleri çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya izin hataları bulunur; çıktı dizininizin doğru şekilde ayarlandığından emin olun.
-4. **Bu özelliği diğer Java framework'leriyle kullanmak mümkün müdür?**
-   - Kesinlikle! Aspose.Slides, kullanılan çerçeveden bağımsız olarak herhangi bir Java projesine entegre edilebilir.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için görevleri parçalara ayırmayı ve nesneleri işledikten sonra uygun şekilde elden çıkarmayı düşünün.
+
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Kurulum kısmında gösterildiği gibi Maven, Gradle veya doğrudan indirerek kurulum yapabilirsiniz.
+
+**SmartArt şekillerinin düzenini özelleştirebilir miyim?**  
+Evet, Aspose.Slides BasicCycle gibi çeşitli düzenleri destekler; bunları belgelerinde daha ayrıntılı inceleyebilirsiniz.
+
+**Küçük resimleri çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya izin hataları bulunur; çıktı dizininizin doğru şekilde ayarlandığından emin olun.
+
+**Bu özelliği diğer Java framework'leriyle kullanmak mümkün müdür?**  
+Kesinlikle! Aspose.Slides, kullanılan çerçeveden bağımsız olarak herhangi bir Java projesine entegre edilebilir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için görevleri parçalara ayırmayı ve nesneleri işledikten sonra uygun şekilde elden çıkarmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

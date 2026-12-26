@@ -150,16 +150,20 @@ Bereit zum Handeln? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu i
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für Python verwendet?**
-   - Es handelt sich um eine Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien mit Python ermöglicht.
-2. **Wie bewältige ich große Präsentationen effizient?**
-   - Verwenden Sie Speicherverwaltungstechniken und verarbeiten Sie Folien stapelweise, um Ressourcen zu sparen.
-3. **Kann ich mehrere 3D-Formen gleichzeitig ändern?**
-   - Ja, iterieren Sie über die Formensammlung, um Änderungen auf jede 3D-formatierte Form anzuwenden.
-4. **Was passiert, wenn meine Präsentation nicht richtig geladen wird?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und Aspose.Slides ordnungsgemäß installiert ist.
-5. **Wie ändere ich die Eigenschaften einer Lichtanlage programmgesteuert?**
-   - Verwenden Sie die `three_d_format` Objektmethoden, um bei Bedarf neue Beleuchtungskonfigurationen festzulegen.
+**Wofür wird Aspose.Slides für Python verwendet?**  
+Es handelt sich um eine Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien mit Python ermöglicht.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Verwenden Sie Speicherverwaltungstechniken und verarbeiten Sie Folien stapelweise, um Ressourcen zu sparen.
+
+**Kann ich mehrere 3D-Formen gleichzeitig ändern?**  
+Ja, iterieren Sie über die Formensammlung, um Änderungen auf jede 3D-formatierte Form anzuwenden.
+
+**Was passiert, wenn meine Präsentation nicht richtig geladen wird?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und Aspose.Slides ordnungsgemäß installiert ist.
+
+**Wie ändere ich die Eigenschaften einer Lichtanlage programmgesteuert?**  
+Verwenden Sie die `three_d_format` Objektmethoden, um bei Bedarf neue Beleuchtungskonfigurationen festzulegen.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

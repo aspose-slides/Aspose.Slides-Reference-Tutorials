@@ -95,16 +95,22 @@ När du arbetar med Aspose.Slides, tänk på följande tips:
 Genom att ställa in rotationsvinkeln för en diagramaxeltitel med Aspose.Slides för .NET kan du avsevärt förbättra tydligheten och det estetiska tilltalande för dina presentationer. Den här funktionen är bara en del av de kraftfulla anpassningsalternativen som finns tillgängliga med Aspose.Slides. Utforska vidare för att upptäcka fler avancerade funktioner!
 **Nästa steg**Försök att implementera den här lösningen i ditt nästa presentationsprojekt och se hur den förbättrar din databerättelse.
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet som visas ovan.
-2. **Kan jag rotera båda axeltitlarna samtidigt?**
-   - Ja, använd liknande metoder på den horisontella axelns titel.
-3. **Vad händer om mitt diagram inte uppdateras efter att jag har ändrat inställningarna?**
-   - Se till att du sparar din presentation och kontrollerar om det finns några syntaxfel i din kod.
-4. **Finns det en gräns för hur mycket jag kan rotera en axeltitel?**
-   - Rotationsvinkeln varierar från -180 till 180 grader.
-5. **Var kan jag hitta fler resurser om anpassning av Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och exempel.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet som visas ovan.
+
+**Kan jag rotera båda axeltitlarna samtidigt?**  
+Ja, använd liknande metoder på den horisontella axelns titel.
+
+**Vad händer om mitt diagram inte uppdateras efter att jag har ändrat inställningarna?**  
+Se till att du sparar din presentation och kontrollerar om det finns några syntaxfel i din kod.
+
+**Finns det en gräns för hur mycket jag kan rotera en axeltitel?**  
+Rotationsvinkeln varierar från -180 till 180 grader.
+
+**Var kan jag hitta fler resurser om anpassning av Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och exempel.
+
 ## Resurser
 - **Dokumentation**: [Aspose Slides .NET-referens](https://reference.aspose.com/slides/net/)
 - **Ladda ner**: [Aspose-utgåvor](https://releases.aspose.com/slides/net/)

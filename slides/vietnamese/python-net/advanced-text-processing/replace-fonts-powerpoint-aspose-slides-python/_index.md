@@ -101,16 +101,22 @@ Chúng tôi đã đề cập đến cách bạn có thể tự động thay th�
 ### Các bước tiếp theo:
 Hãy thử nghiệm các tính năng khác của Aspose.Slides để nâng cao hơn nữa kỹ năng quản lý bài thuyết trình của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Slides cho Python là gì?**
-   - Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**
-   - Có, bạn có thể thực hiện nhiều `replace_font` gọi trong một phiên để thay đổi nhiều phông chữ.
-3. **Tôi phải xử lý vấn đề cấp phép phông chữ như thế nào?**
-   - Đảm bảo phông chữ thay thế được cấp phép để sử dụng trong môi trường của bạn. Aspose xử lý việc hiển thị phông chữ nhưng không cấp phép.
-4. **Phải làm sao nếu bài thuyết trình của tôi không được lưu sau khi thay đổi?**
-   - Xác minh đường dẫn thư mục và quyền, đồng thời đảm bảo tập lệnh chạy mà không có lỗi trước khi thử lưu.
-5. **Có giới hạn số lượng slide hoặc phông chữ mà tôi có thể xử lý không?**
-   - Mặc dù Aspose.Slides rất mạnh mẽ nhưng việc xử lý các bài thuyết trình rất lớn có thể yêu cầu các kỹ thuật tối ưu hóa như quản lý bộ nhớ.
+
+**Công dụng chính của Aspose.Slides cho Python là gì?**  
+Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**  
+Có, bạn có thể thực hiện nhiều `replace_font` gọi trong một phiên để thay đổi nhiều phông chữ.
+
+**Tôi phải xử lý vấn đề cấp phép phông chữ như thế nào?**  
+Đảm bảo phông chữ thay thế được cấp phép để sử dụng trong môi trường của bạn. Aspose xử lý việc hiển thị phông chữ nhưng không cấp phép.
+
+**Phải làm sao nếu bài thuyết trình của tôi không được lưu sau khi thay đổi?**  
+Xác minh đường dẫn thư mục và quyền, đồng thời đảm bảo tập lệnh chạy mà không có lỗi trước khi thử lưu.
+
+**Có giới hạn số lượng slide hoặc phông chữ mà tôi có thể xử lý không?**  
+Mặc dù Aspose.Slides rất mạnh mẽ nhưng việc xử lý các bài thuyết trình rất lớn có thể yêu cầu các kỹ thuật tối ưu hóa như quản lý bộ nhớ.
+
 ## Tài nguyên
 - [Tài liệu Slides Aspose](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)

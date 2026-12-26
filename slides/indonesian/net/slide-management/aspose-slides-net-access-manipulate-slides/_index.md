@@ -140,20 +140,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini di proyek Anda b
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**
-   - Instal melalui NuGet dan ikuti panduan pengaturan yang disediakan di atas.
+**Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**  
+Instal melalui NuGet dan ikuti panduan pengaturan yang disediakan di atas.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk akses penuh.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk akses penuh.
 
-3. **Format file apa yang didukung oleh Aspose.Slides?**
-   - Mendukung PPT, PPTX, dan format presentasi populer lainnya.
+**Format file apa yang didukung oleh Aspose.Slides?**  
+Mendukung PPT, PPTX, dan format presentasi populer lainnya.
 
-4. **Bagaimana saya dapat menangani presentasi besar secara efisien?**
-   - Gunakan operasi asinkron dan kelola sumber daya dengan hati-hati untuk memastikan kinerja tetap optimal.
+**Bagaimana saya dapat menangani presentasi besar secara efisien?**  
+Gunakan operasi asinkron dan kelola sumber daya dengan hati-hati untuk memastikan kinerja tetap optimal.
 
-5. **Apakah ada dukungan untuk fitur penyuntingan kolaboratif?**
-   - Aspose.Slides terutama berfokus pada manipulasi slide; namun, terintegrasi dengan baik dengan sistem yang mendukung alur kerja kolaboratif.
+**Apakah ada dukungan untuk fitur penyuntingan kolaboratif?**  
+Aspose.Slides terutama berfokus pada manipulasi slide; namun, terintegrasi dengan baik dengan sistem yang mendukung alur kerja kolaboratif.
 
 ## Sumber daya
 

@@ -138,20 +138,20 @@ Az útmutató követésével megtanultad, hogyan tömörítheted a PowerPoint-be
 
 ## GYIK szekció
 
-1. **Mi a célja a beágyazott betűtípusok tömörítésének?**
-   A fájlméret csökkentése a prezentáció minőségének megőrzése mellett.
+**Mi a célja a beágyazott betűtípusok tömörítésének?**  
+A fájlméret csökkentése a prezentáció minőségének megőrzése mellett.
 
-2. **Használhatom ezt a módszert nem PPTX fájlokkal?**
-   Ez az oktatóanyag a PPTX fájlokra összpontosít, de az Aspose.Slides más formátumokat is támogat.
+**Használhatom ezt a módszert nem PPTX fájlokkal?**  
+Ez az oktatóanyag a PPTX fájlokra összpontosít, de az Aspose.Slides más formátumokat is támogat.
 
-3. **Hogyan befolyásolja a betűtípus-tömörítés a szöveg olvashatóságát?**
-   Ugyanazt a vizuális megjelenést tartja meg; csak a fájlméret csökken.
+**Hogyan befolyásolja a betűtípus-tömörítés a szöveg olvashatóságát?**  
+Ugyanazt a vizuális megjelenést tartja meg; csak a fájlméret csökken.
 
-4. **Mi történik, ha hibákba ütközöm tömörítés közben?**
-   Ellenőrizd az elérési utakat és az engedélyeket, és kezeld a kivételeket a kódodban.
+**Mi történik, ha hibákba ütközöm tömörítés közben?**  
+Ellenőrizd az elérési utakat és az engedélyeket, és kezeld a kivételeket a kódodban.
 
-5. **Ingyenesen használható az Aspose.Slides kereskedelmi célokra?**
-   Létezik próbaverzió, de kereskedelmi használathoz licenc vásárlása szükséges.
+**Ingyenesen használható az Aspose.Slides kereskedelmi célokra?**  
+Létezik próbaverzió, de kereskedelmi használathoz licenc vásárlása szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

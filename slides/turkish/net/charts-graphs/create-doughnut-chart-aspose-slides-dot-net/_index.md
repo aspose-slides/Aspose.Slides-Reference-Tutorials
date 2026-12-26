@@ -141,20 +141,20 @@ Denemeye hazır mısınız? Aşağıdaki kaynaklar bölümüne gidin ve denemeye
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET ne için kullanılır?**  
-   PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için bir kütüphanedir.
+**Aspose.Slides for .NET ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için bir kütüphanedir.
 
-2. **Donut dilimlerinin rengini nasıl değiştirebilirim?**  
-   Kullanmak `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` dolgu özelliklerini ayarlamak için.
+**Donut dilimlerinin rengini nasıl değiştirebilirim?**  
+Kullanmak `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` dolgu özelliklerini ayarlamak için.
 
-3. **Tek bir sunumda birden fazla grafik oluşturabilir miyim?**  
-   Evet, grafik oluşturma adımlarını farklı slaytlarda veya konumlarda tekrarlayarak ihtiyacınız olduğu kadar çok grafik ekleyebilirsiniz.
+**Tek bir sunumda birden fazla grafik oluşturabilir miyim?**  
+Evet, grafik oluşturma adımlarını farklı slaytlarda veya konumlarda tekrarlayarak ihtiyacınız olduğu kadar çok grafik ekleyebilirsiniz.
 
-4. **Aspose.Slides for .NET'i ticari amaçlı kullanmak için nasıl lisanslayabilirim?**  
-   Ticari amaçlı kullanmak için resmi Aspose web sitesi üzerinden lisans satın alın.
+**Aspose.Slides for .NET'i ticari amaçlı kullanmak için nasıl lisanslayabilirim?**  
+Ticari amaçlı kullanmak için resmi Aspose web sitesi üzerinden lisans satın alın.
 
-5. **Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**  
-   Dosya yolu izinlerini kontrol edin ve proje referanslarınızın güncel olduğundan emin olun.
+**Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Dosya yolu izinlerini kontrol edin ve proje referanslarınızın güncel olduğundan emin olun.
 
 ## Kaynaklar
 

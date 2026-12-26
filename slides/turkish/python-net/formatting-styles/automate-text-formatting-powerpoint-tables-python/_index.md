@@ -120,11 +120,15 @@ Tebrikler! Python için Aspose.Slides'ı kullanarak tablo sütunlarının içind
 Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini inceleyip animasyonlar ve geçişler gibi diğer özellikleri deneyebilirsiniz.
 Bu teknikleri uygulamaya hazır mısınız? Çözümü bir sonraki PowerPoint projenizde uygulamaya çalışın!
 ## SSS Bölümü
-1. **Pip başarısız olursa Aspose.Slides'ı Python için nasıl kurarım?**
-   - Sabit bir internet bağlantınız olduğundan emin olun veya aşağıdaki gibi alternatif bir paket yükleyici kullanmayı düşünün: `conda`.
-2. **Aspose.Slides ile tablo biçimlendirirken yapılan yaygın hatalar nelerdir?**
-   - PowerPoint dosyanızın beklenen tablo yapısını içerdiğinden ve dizinlerin betiğinizin varsayımlarıyla eşleştiğinden emin olun.
-3. **Bu yöntemi Excel dosyaları için de kullanabilir miyim?**
-   - Aspose.Slides, PowerPoint sunumları için tasarlanmıştır; Excel ile ilgili görevler için Aspose.Cells'i kullanmayı düşünün.
-4. **Aspose.Slides ile büyük tabloları nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri parçalar halinde işleyin ve nesneleri hemen kapatarak kaynak kullanımını optimize edin.
+
+**Pip başarısız olursa Aspose.Slides'ı Python için nasıl kurarım?**  
+Sabit bir internet bağlantınız olduğundan emin olun veya aşağıdaki gibi alternatif bir paket yükleyici kullanmayı düşünün: `conda`.
+
+**Aspose.Slides ile tablo biçimlendirirken yapılan yaygın hatalar nelerdir?**  
+PowerPoint dosyanızın beklenen tablo yapısını içerdiğinden ve dizinlerin betiğinizin varsayımlarıyla eşleştiğinden emin olun.
+
+**Bu yöntemi Excel dosyaları için de kullanabilir miyim?**  
+Aspose.Slides, PowerPoint sunumları için tasarlanmıştır; Excel ile ilgili görevler için Aspose.Cells'i kullanmayı düşünün.
+
+**Aspose.Slides ile büyük tabloları nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde işleyin ve nesneleri hemen kapatarak kaynak kullanımını optimize edin.

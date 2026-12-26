@@ -125,16 +125,21 @@ Vous avez appris à définir la disposition de la zone de traçage d'un graphiqu
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à tester d'autres types de graphiques ou à intégrer votre solution à des projets plus vastes. Les possibilités sont infinies !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sans licence commerciale ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour tester les fonctionnalités.
-2. **Quels formats Aspose.Slides prend-il en charge ?**
-   - Outre les fichiers PowerPoint, il prend en charge d'autres formats tels que PDF et SVG.
-3. **.NET Core est-il pris en charge par Aspose.Slides ?**
-   - Absolument, Aspose.Slides est compatible avec .NET Framework et .NET Core.
-4. **Comment puis-je ajuster le type de graphique dans ma présentation ?**
-   - Utiliser `ChartType` énumération pour spécifier différents styles de graphique lors de l'ajout d'un nouveau graphique.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/slides/net/) et explorez les forums communautaires pour des exemples de code.
+
+**Puis-je utiliser Aspose.Slides sans licence commerciale ?**  
+Oui, vous pouvez commencer par un essai gratuit pour tester les fonctionnalités.
+
+**Quels formats Aspose.Slides prend-il en charge ?**  
+Outre les fichiers PowerPoint, il prend en charge d'autres formats tels que PDF et SVG.
+
+**.NET Core est-il pris en charge par Aspose.Slides ?**  
+Absolument, Aspose.Slides est compatible avec .NET Framework et .NET Core.
+
+**Comment puis-je ajuster le type de graphique dans ma présentation ?**  
+Utiliser `ChartType` énumération pour spécifier différents styles de graphique lors de l'ajout d'un nouveau graphique.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/slides/net/) et explorez les forums communautaires pour des exemples de code.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/net/)

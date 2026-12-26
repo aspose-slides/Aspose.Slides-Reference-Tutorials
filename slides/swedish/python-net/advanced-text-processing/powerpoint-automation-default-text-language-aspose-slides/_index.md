@@ -143,20 +143,20 @@ Nu har du lärt dig hur du ställer in ett standardtextspråk i PowerPoint-prese
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer med Python.
-   
-2. **Hur ställer jag in ett annat textspråk än engelska?**
-   - Använd lämplig BCP-47-kod (t.ex. "fr-FR" för franska).
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer med Python.
 
-3. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, med korrekt resurshantering och optimeringstekniker.
+**Hur ställer jag in ett annat textspråk än engelska?**  
+Använd lämplig BCP-47-kod (t.ex. "fr-FR" för franska).
 
-4. **Vad är LoadOptions i Aspose.Slides?**
-   - Det är ett konfigurationsobjekt som låter dig ange inställningar som standardspråk för text när du laddar en presentation.
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, med korrekt resurshantering och optimeringstekniker.
 
-5. **Är det nödvändigt att köpa en licens för utvecklingsändamål?**
-   - En tillfällig licens kan erhållas för kortsiktig testning och utveckling utan begränsningar.
+**Vad är LoadOptions i Aspose.Slides?**  
+Det är ett konfigurationsobjekt som låter dig ange inställningar som standardspråk för text när du laddar en presentation.
+
+**Är det nödvändigt att köpa en licens för utvecklingsändamål?**  
+En tillfällig licens kan erhållas för kortsiktig testning och utveckling utan begränsningar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

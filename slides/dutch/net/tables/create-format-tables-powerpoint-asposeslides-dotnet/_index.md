@@ -144,20 +144,20 @@ De volgende stappen zijn het experimenteren met verschillende tabelstijlen of he
 
 ## FAQ-sectie
 
-1. **Hoe pas ik voorwaardelijke opmaak toe op cellen in de tabel?**
-   - Gebruik celeigenschappen en -voorwaarden binnen uw luslogica om dynamisch op te maken op basis van inhoud.
+**Hoe pas ik voorwaardelijke opmaak toe op cellen in de tabel?**  
+Gebruik celeigenschappen en -voorwaarden binnen uw luslogica om dynamisch op te maken op basis van inhoud.
 
-2. **Kan ik tabellen exporteren naar andere formaten, zoals PDF of Excel?**
-   - Ja, Aspose.Slides ondersteunt het exporteren van presentaties en hun elementen naar diverse formaten met behulp van specifieke methoden die door de bibliotheek worden aangeboden.
+**Kan ik tabellen exporteren naar andere formaten, zoals PDF of Excel?**  
+Ja, Aspose.Slides ondersteunt het exporteren van presentaties en hun elementen naar diverse formaten met behulp van specifieke methoden die door de bibliotheek worden aangeboden.
 
-3. **Wat moet ik doen als mijn tafel niet goed is uitgelijnd?**
-   - Controleer de kolombreedtes en rijhoogten nogmaals en zorg ervoor dat er geen overlappende vormen in uw dia voorkomen.
+**Wat moet ik doen als mijn tafel niet goed is uitgelijnd?**  
+Controleer de kolombreedtes en rijhoogten nogmaals en zorg ervoor dat er geen overlappende vormen in uw dia voorkomen.
 
-4. **Is het mogelijk om cellen in een tabel programmatisch samen te voegen?**
-   - Ja, u kunt de `Merge` methode beschikbaar voor celobjecten in Aspose.Slides.
+**Is het mogelijk om cellen in een tabel programmatisch samen te voegen?**  
+Ja, u kunt de `Merge` methode beschikbaar voor celobjecten in Aspose.Slides.
 
-5. **Hoe kan ik grote datasets efficiënt verwerken bij het vullen van tabellen?**
-   - Optimaliseer het ophalen en verwerken van gegevens door middel van batchbewerkingen of door asynchrone methoden te gebruiken (indien ondersteund).
+**Hoe kan ik grote datasets efficiënt verwerken bij het vullen van tabellen?**  
+Optimaliseer het ophalen en verwerken van gegevens door middel van batchbewerkingen of door asynchrone methoden te gebruiken (indien ondersteund).
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

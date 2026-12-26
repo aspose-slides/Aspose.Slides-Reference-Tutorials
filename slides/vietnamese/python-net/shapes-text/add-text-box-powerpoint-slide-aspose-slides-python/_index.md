@@ -148,20 +148,20 @@ Sẵn sàng thử chưa? Hãy triển khai các bước này vào dự án tiế
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?** 
-   Một thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình bằng Python.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình bằng Python.
 
-2. **Tôi có thể sử dụng mã này chỉ cho các slide hiện có không?**
-   Có, sửa đổi `pres.slides[0]` dòng để nhắm tới một chỉ mục hoặc tên trang chiếu khác.
+**Tôi có thể sử dụng mã này chỉ cho các slide hiện có không?**  
+Có, sửa đổi `pres.slides[0]` dòng để nhắm tới một chỉ mục hoặc tên trang chiếu khác.
 
-3. **Làm thế nào để tùy chỉnh kiểu hộp văn bản?**
-   Sử dụng các thuộc tính và phương thức bổ sung của Aspose.Slides để điều chỉnh kích thước phông chữ, màu sắc và các tùy chọn định dạng khác.
+**Làm thế nào để tùy chỉnh kiểu hộp văn bản?**  
+Sử dụng các thuộc tính và phương thức bổ sung của Aspose.Slides để điều chỉnh kích thước phông chữ, màu sắc và các tùy chọn định dạng khác.
 
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   Bạn sẽ cần phải gia hạn thông qua cổng mua hàng của Aspose hoặc tiếp tục sử dụng phiên bản dùng thử có giới hạn.
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Bạn sẽ cần phải gia hạn thông qua cổng mua hàng của Aspose hoặc tiếp tục sử dụng phiên bản dùng thử có giới hạn.
 
-5. **Có giải pháp thay thế nào cho Aspose.Slides dành cho Python không?**
-   Các thư viện khác như `python-pptx` cung cấp các chức năng tương tự nhưng có thể không hỗ trợ tất cả các tính năng do Aspose.Slides cung cấp.
+**Có giải pháp thay thế nào cho Aspose.Slides dành cho Python không?**  
+Các thư viện khác như `python-pptx` cung cấp các chức năng tương tự nhưng có thể không hỗ trợ tất cả các tính năng do Aspose.Slides cung cấp.
 
 ## Tài nguyên
 

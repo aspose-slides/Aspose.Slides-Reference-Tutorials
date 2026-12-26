@@ -151,16 +151,21 @@ Bạn đã học cách chuyển đổi tệp PowerPoint sang XML, tải các bà
 Sẵn sàng thử chưa? Hãy bắt đầu triển khai và xem Aspose.Slides có thể hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Nó được sử dụng để quản lý các tệp PowerPoint theo chương trình, bao gồm chuyển đổi định dạng và thao tác trên slide.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể dùng thử phiên bản miễn phí để khám phá các tính năng của nó.
-3. **Làm thế nào để chuyển đổi bài thuyết trình sang các định dạng tệp khác?**
-   - Sử dụng `save` phương pháp với các tham số khác nhau trong `SaveFormat` lớp học.
-4. **Một số lỗi thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm chỉ định đường dẫn không chính xác và các ngoại lệ chưa được xử lý trong quá trình xử lý tệp.
-5. **Tôi có thể thêm nội dung tùy chỉnh vào slide mới không?**
-   - Có, bạn có thể tùy chỉnh slide bằng cách thêm hình dạng, văn bản hoặc các thành phần khác theo chương trình.
+
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Nó được sử dụng để quản lý các tệp PowerPoint theo chương trình, bao gồm chuyển đổi định dạng và thao tác trên slide.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể dùng thử phiên bản miễn phí để khám phá các tính năng của nó.
+
+**Làm thế nào để chuyển đổi bài thuyết trình sang các định dạng tệp khác?**  
+Sử dụng `save` phương pháp với các tham số khác nhau trong `SaveFormat` lớp học.
+
+**Một số lỗi thường gặp khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm chỉ định đường dẫn không chính xác và các ngoại lệ chưa được xử lý trong quá trình xử lý tệp.
+
+**Tôi có thể thêm nội dung tùy chỉnh vào slide mới không?**  
+Có, bạn có thể tùy chỉnh slide bằng cách thêm hình dạng, văn bản hoặc các thành phần khác theo chương trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

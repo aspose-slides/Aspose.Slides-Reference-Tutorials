@@ -132,20 +132,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást egy Pow
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy elkezdhessük.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy elkezdhessük.
 
-2. **Mi az az ideiglenes jogosítvány, és hogyan lehet ilyet beszerezni?**
-   - Az ideiglenes licenc korlátozások nélküli hozzáférést biztosít a funkciókhoz. Jelentkezzen a következő címen: [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
+**Mi az az ideiglenes jogosítvány, és hogyan lehet ilyet beszerezni?**  
+Az ideiglenes licenc korlátozások nélküli hozzáférést biztosít a funkciókhoz. Jelentkezzen a következő címen: [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 
-3. **Több diából is kinyerhetek koordinátákat?**
-   - Igen, ismételje meg újra `presentation.slides` hogy minden egyes diát egyenként feldolgozzon.
+**Több diából is kinyerhetek koordinátákat?**  
+Igen, ismételje meg újra `presentation.slides` hogy minden egyes diát egyenként feldolgozzon.
 
-4. **Mi van, ha a szövegalakzat-indexem helytelen?**
-   - Ellenőrizd a prezentáció szerkezetét, és ennek megfelelően igazítsd az indexeket.
+**Mi van, ha a szövegalakzat-indexem helytelen?**  
+Ellenőrizd a prezentáció szerkezetét, és ennek megfelelően igazítsd az indexeket.
 
-5. **Vannak-e korlátozások a koordináták kinyerésében az Aspose.Slides segítségével?**
-   - Bár hatékony, győződjön meg arról, hogy érvényes licenccel rendelkezik a próbaidőszakon túli teljes funkcionalitáshoz.
+**Vannak-e korlátozások a koordináták kinyerésében az Aspose.Slides segítségével?**  
+Bár hatékony, győződjön meg arról, hogy érvényes licenccel rendelkezik a próbaidőszakon túli teljes funkcionalitáshoz.
 
 ## Erőforrás
 

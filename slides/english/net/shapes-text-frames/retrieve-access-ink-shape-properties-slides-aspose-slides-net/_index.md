@@ -138,20 +138,21 @@ In this tutorial, we explored how to retrieve and access Ink shape properties in
 Ready to put this knowledge into practice? Try implementing the solution in your own projects and see how it can transform your workflow!
 
 ## FAQ Section
-1. **What is an Ink shape in PowerPoint?**
-   - An Ink shape allows users to draw freeform lines directly on slides, useful for annotations or creative designs.
 
-2. **How do I ensure Aspose.Slides works correctly with my .NET project?**
-   - Verify your project's .NET version compatibility and ensure all dependencies are installed.
+**What is an Ink shape in PowerPoint?**  
+An Ink shape allows users to draw freeform lines directly on slides, useful for annotations or creative designs.
 
-3. **Can I modify multiple Ink shapes at once?**
-   - Yes, by iterating through the slide's shape collection, you can apply changes to each Ink object programmatically.
+**How do I ensure Aspose.Slides works correctly with my .NET project?**  
+Verify your project's .NET version compatibility and ensure all dependencies are installed.
 
-4. **What if my presentation doesn't contain any Ink shapes?**
-   - Ensure your presentation includes at least one Ink shape, or adjust the code to handle such scenarios gracefully.
+**Can I modify multiple Ink shapes at once?**  
+Yes, by iterating through the slide's shape collection, you can apply changes to each Ink object programmatically.
 
-5. **How do I handle licensing for Aspose.Slides in a production environment?**
-   - Purchase a subscription license and apply it using `License.SetLicense()` method as demonstrated earlier.
+**What if my presentation doesn't contain any Ink shapes?**  
+Ensure your presentation includes at least one Ink shape, or adjust the code to handle such scenarios gracefully.
+
+**How do I handle licensing for Aspose.Slides in a production environment?**  
+Purchase a subscription license and apply it using `License.SetLicense()` method as demonstrated earlier.
 
 ## Resources
 - [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)

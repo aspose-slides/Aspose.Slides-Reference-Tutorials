@@ -138,20 +138,21 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/SmartArt.pptx");
 在本教程中，您学习了如何使用 Aspose.Slides 在 .NET 演示文稿中操作 SmartArt。从加载文件到保存增强型作品，这些技能将帮助您创建更高效、更具视觉吸引力的演示文稿。继续探索库中的其他功能，请访问 [文档](https://reference。aspose.com/slides/net/).
 
 ## 常见问题解答部分
-1. **使用 Aspose.Slides 的系统要求是什么？** 
-   需要 .NET Framework 4.6.1 或更高版本。
 
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   是的，但功能和尺寸受到限制。
+**使用 Aspose.Slides 的系统要求是什么？**  
+需要 .NET Framework 4.6.1 或更高版本。
 
-3. **如何旋转 SmartArt 形状？**
-   使用 `Rotation` SmartArt 对象内形状的属性。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但功能和尺寸受到限制。
 
-4. **是否可以在 Aspose.Slides 中同时移动多个形状？**
-   不是直接的；您需要单独迭代每个形状。
+**如何旋转 SmartArt 形状？**  
+使用 `Rotation` SmartArt 对象内形状的属性。
 
-5. **我可以将 Aspose.Slides 与其他库集成以扩展功能吗？**
-   是的，可以与许多 .NET 兼容库集成。
+**是否可以在 Aspose.Slides 中同时移动多个形状？**  
+不是直接的；您需要单独迭代每个形状。
+
+**我可以将 Aspose.Slides 与其他库集成以扩展功能吗？**  
+是的，可以与许多 .NET 兼容库集成。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

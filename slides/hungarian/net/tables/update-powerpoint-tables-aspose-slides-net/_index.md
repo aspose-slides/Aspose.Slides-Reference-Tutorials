@@ -142,20 +142,21 @@ Ebben az oktatóanyagban megtanultad, hogyan frissítheted hatékonyan a PowerPo
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a fent leírtak szerint.
 
-2. **Frissíthetek egyszerre több táblát?**
-   - Igen, az összes dián és alakzaton végighaladva egyenként keresse meg és frissítse az egyes táblázatokat.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a fent leírtak szerint.
 
-3. **Mi van, ha a prezentációmban nincsenek táblázatok?**
-   - A frissítések megkísérlése előtt győződjön meg arról, hogy a kódja nullértékeket keres.
+**Frissíthetek egyszerre több táblát?**  
+Igen, az összes dián és alakzaton végighaladva egyenként keresse meg és frissítse az egyes táblázatokat.
 
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverziót kínál; a teljes funkciók használatához azonban ideiglenes licenc megvásárlása vagy beszerzése szükséges.
+**Mi van, ha a prezentációmban nincsenek táblázatok?**  
+A frissítések megkísérlése előtt győződjön meg arról, hogy a kódja nullértékeket keres.
 
-5. **Formázhatom a táblázat celláit az Aspose.Slides segítségével?**
-   - Igen, a könyvtár API-jával különféle formázási beállításokat, például betűméretet és színt alkalmazhat.
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverziót kínál; a teljes funkciók használatához azonban ideiglenes licenc megvásárlása vagy beszerzése szükséges.
+
+**Formázhatom a táblázat celláit az Aspose.Slides segítségével?**  
+Igen, a könyvtár API-jával különféle formázási beállításokat, például betűméretet és színt alkalmazhat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

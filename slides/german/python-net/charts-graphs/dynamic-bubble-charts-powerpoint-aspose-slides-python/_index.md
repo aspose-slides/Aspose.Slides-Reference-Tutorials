@@ -141,20 +141,20 @@ Bereit für den nächsten Schritt? Entdecken Sie zusätzliche Diagrammtypen oder
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für Python verwendet?**
-   - Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen.
+**Wofür wird Aspose.Slides für Python verwendet?**  
+Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen.
 
-2. **Wie passe ich Blasengrößen über 150 % an?**
-   - Passen Sie die `bubble_size_scale` -Eigenschaft innerhalb angemessener Grenzen auf den gewünschten Wert, um die Lesbarkeit zu erhalten.
+**Wie passe ich Blasengrößen über 150 % an?**  
+Passen Sie die `bubble_size_scale` -Eigenschaft innerhalb angemessener Grenzen auf den gewünschten Wert, um die Lesbarkeit zu erhalten.
 
-3. **Kann Aspose.Slides große Datensätze effizient verarbeiten?**
-   - Ja, mit der richtigen Optimierung und Struktur können große Datenmengen effektiv verwaltet werden.
+**Kann Aspose.Slides große Datensätze effizient verarbeiten?**  
+Ja, mit der richtigen Optimierung und Struktur können große Datenmengen effektiv verwaltet werden.
 
-4. **Wo finde ich weitere von Aspose.Slides unterstützte Diagrammtypen?**
-   - Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für eine umfassende Liste der Diagrammoptionen.
+**Wo finde ich weitere von Aspose.Slides unterstützte Diagrammtypen?**  
+Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für eine umfassende Liste der Diagrammoptionen.
 
-5. **Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Überprüfen Sie Ihren Dateipfad und Ihre Berechtigungen und stellen Sie sicher, dass Sie über den erforderlichen Schreibzugriff in Ihrem Verzeichnis verfügen.
+**Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Überprüfen Sie Ihren Dateipfad und Ihre Berechtigungen und stellen Sie sicher, dass Sie über den erforderlichen Schreibzugriff in Ihrem Verzeichnis verfügen.
 
 ## Ressourcen
 

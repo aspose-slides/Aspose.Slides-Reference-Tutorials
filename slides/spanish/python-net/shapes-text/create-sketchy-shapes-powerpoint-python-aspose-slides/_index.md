@@ -131,16 +131,21 @@ Siguiendo esta guía, has aprendido a crear formas esquemáticas utilizando **As
 A continuación, considere explorar otras funcionalidades como animaciones o elementos interactivos para que sus diapositivas sean aún más atractivas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito principal de utilizar formas esquemáticas en las presentaciones?**
-   - Para agregar un elemento visual único y creativo que capte la atención.
-2. **¿Cómo cambio el tipo de forma de un rectángulo a otra forma?**
-   - Usar `ShapeType` enumeración para especificar diferentes formas como `ELLIPSE`, `STAR`, etc.
-3. **¿Puedo aplicar efectos de boceto también a los cuadros de texto?**
-   - Sí, se pueden aplicar métodos similares a cualquier forma u objeto dentro de sus diapositivas.
-4. **¿Es posible ajustar la intensidad del efecto garabato?**
-   - Si bien no se proporciona un control directo sobre la intensidad, experimentar con el grosor y el color de la línea puede lograr los resultados deseados.
-5. **¿Cómo resuelvo errores de importación de Aspose.Slides?**
-   - Asegúrese de haber instalado correctamente la biblioteca a través de pip y de que no haya errores tipográficos en su código.
+
+**¿Cuál es el propósito principal de utilizar formas esquemáticas en las presentaciones?**  
+Para agregar un elemento visual único y creativo que capte la atención.
+
+**¿Cómo cambio el tipo de forma de un rectángulo a otra forma?**  
+Usar `ShapeType` enumeración para especificar diferentes formas como `ELLIPSE`, `STAR`, etc.
+
+**¿Puedo aplicar efectos de boceto también a los cuadros de texto?**  
+Sí, se pueden aplicar métodos similares a cualquier forma u objeto dentro de sus diapositivas.
+
+**¿Es posible ajustar la intensidad del efecto garabato?**  
+Si bien no se proporciona un control directo sobre la intensidad, experimentar con el grosor y el color de la línea puede lograr los resultados deseados.
+
+**¿Cómo resuelvo errores de importación de Aspose.Slides?**  
+Asegúrese de haber instalado correctamente la biblioteca a través de pip y de que no haya errores tipográficos en su código.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

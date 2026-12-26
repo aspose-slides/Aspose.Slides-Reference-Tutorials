@@ -154,16 +154,21 @@ Ahora dispone de las herramientas para gestionar eficazmente el formato de texto
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes:
-1. **¿Qué es la propiedad 'keep_text_flat'?**
-   - Determina si el formato del texto debe conservarse o aplanarse para una visualización más sencilla.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregarlo a su entorno.
-3. **¿Puedo utilizar esta función en el procesamiento por lotes de diapositivas?**
-   - Sí, puedes automatizar modificaciones en múltiples presentaciones con una estructura de bucle.
-4. **¿Cuáles son las opciones de licencia para Aspose.Slides?**
-   - Las opciones incluyen pruebas gratuitas, licencias temporales y licencias comerciales completas.
-5. **¿Cómo puedo solucionar problemas al modificar marcos de texto?**
-   - Verifique las rutas de sus archivos, asegúrese de la inicialización correcta de los objetos y verifique la existencia de formas en las diapositivas.
+
+**¿Qué es la propiedad 'keep_text_flat'?**  
+Determina si el formato del texto debe conservarse o aplanarse para una visualización más sencilla.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo a su entorno.
+
+**¿Puedo utilizar esta función en el procesamiento por lotes de diapositivas?**  
+Sí, puedes automatizar modificaciones en múltiples presentaciones con una estructura de bucle.
+
+**¿Cuáles son las opciones de licencia para Aspose.Slides?**  
+Las opciones incluyen pruebas gratuitas, licencias temporales y licencias comerciales completas.
+
+**¿Cómo puedo solucionar problemas al modificar marcos de texto?**  
+Verifique las rutas de sus archivos, asegúrese de la inicialización correcta de los objetos y verifique la existencia de formas en las diapositivas.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

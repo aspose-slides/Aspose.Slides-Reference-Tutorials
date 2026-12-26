@@ -165,16 +165,21 @@ Anda kini telah mempelajari cara membuat dan menyesuaikan bagan dalam presentasi
 - Integrasikan Aspose.Slides ke dalam aplikasi .NET yang ada untuk pembuatan laporan otomatis.
 
 ## Bagian FAQ
-1. **Apa kegunaan utama Aspose.Slides?**
-   - Digunakan untuk membuat, memodifikasi, dan mengelola presentasi secara terprogram di lingkungan .NET.
-2. **Bisakah saya menyesuaikan jenis bagan menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menambahkan berbagai jenis bagan termasuk batang, garis, pai, dll., dengan opsi penyesuaian yang tersedia.
-3. **Bagaimana cara menangani kumpulan data besar dalam bagan?**
-   - Optimalkan titik data Anda dan pertimbangkan untuk meringkas data untuk kinerja yang lebih baik.
-4. **Apakah ada dukungan untuk format Microsoft Office lainnya?**
-   - Ya, Aspose.Slides mendukung konversi antara berbagai format Office seperti PowerPoint ke PDF.
-5. **Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?**
-   - Itu [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) merupakan sumber yang bagus untuk dukungan dan diskusi.
+
+**Apa kegunaan utama Aspose.Slides?**  
+Digunakan untuk membuat, memodifikasi, dan mengelola presentasi secara terprogram di lingkungan .NET.
+
+**Bisakah saya menyesuaikan jenis bagan menggunakan Aspose.Slides?**  
+Ya, Anda dapat menambahkan berbagai jenis bagan termasuk batang, garis, pai, dll., dengan opsi penyesuaian yang tersedia.
+
+**Bagaimana cara menangani kumpulan data besar dalam bagan?**  
+Optimalkan titik data Anda dan pertimbangkan untuk meringkas data untuk kinerja yang lebih baik.
+
+**Apakah ada dukungan untuk format Microsoft Office lainnya?**  
+Ya, Aspose.Slides mendukung konversi antara berbagai format Office seperti PowerPoint ke PDF.
+
+**Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?**  
+Itu [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) merupakan sumber yang bagus untuk dukungan dan diskusi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -181,9 +181,12 @@ Sie beherrschen nun die Grundlagen zum Erstellen und Konfigurieren von Kreisdiag
 - Teilen Sie Ihre Kreationen, um die Leistungsfähigkeit der automatisierten Datenvisualisierung zu demonstrieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen. Für eine längere Nutzung können Sie eine Lizenz erwerben.
-2. **Wie passe ich die Diagrammfarben in Kreisdiagrammen an?**
-   - Verwenden `IsColorVaried` auf der `ParentSeriesGroup` um verschiedene Slice-Farben zu ermöglichen.
-3. **Was passiert, wenn meine Präsentation bei der Verarbeitung vieler Diagramme langsam ist?**
-   - Optimieren Sie, indem Sie die Datenkomplexität reduzieren und Diagrammobjekte nach Möglichkeit wiederverwenden.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen. Für eine längere Nutzung können Sie eine Lizenz erwerben.
+
+**Wie passe ich die Diagrammfarben in Kreisdiagrammen an?**  
+Verwenden `IsColorVaried` auf der `ParentSeriesGroup` um verschiedene Slice-Farben zu ermöglichen.
+
+**Was passiert, wenn meine Präsentation bei der Verarbeitung vieler Diagramme langsam ist?**  
+Optimieren Sie, indem Sie die Datenkomplexität reduzieren und Diagrammobjekte nach Möglichkeit wiederverwenden.

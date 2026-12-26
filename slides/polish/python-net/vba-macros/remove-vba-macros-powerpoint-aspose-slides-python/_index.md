@@ -120,16 +120,21 @@ Udało Ci się nauczyć, jak usuwać makra VBA z prezentacji PowerPoint za pomoc
 **Następne kroki**:Spróbuj zastosować te techniki do różnych typów prezentacji lub zintegruj tę funkcjonalność z większym przepływem pracy automatyzacji.
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć wszystkie moduły VBA na raz?**
-   - Tak, powtórz `document.vba_project.modules` i usuń każdy z nich w pętli.
-2. **A co jeśli moja prezentacja nie ma żadnych makr?**
-   - Skrypt nie wprowadzi żadnych zmian. Upewnij się, że plik wejściowy zawiera kod VBA.
-3. **Jak mogę obsługiwać prezentacje zawierające wiele modułów makr?**
-   - Użyj pętli, aby przejść przez wszystko `document.vba_project.modules` i usuń każdy z nich w razie potrzeby.
-4. **Czy Aspose.Slides dla Pythona nadaje się do dużych plików?**
-   - Tak, jest on przeznaczony do wydajnej obsługi obszernych plików PowerPoint.
-5. **Gdzie mogę uzyskać więcej informacji o funkcjach zaawansowanych?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czy mogę usunąć wszystkie moduły VBA na raz?**  
+Tak, powtórz `document.vba_project.modules` i usuń każdy z nich w pętli.
+
+**A co jeśli moja prezentacja nie ma żadnych makr?**  
+Skrypt nie wprowadzi żadnych zmian. Upewnij się, że plik wejściowy zawiera kod VBA.
+
+**Jak mogę obsługiwać prezentacje zawierające wiele modułów makr?**  
+Użyj pętli, aby przejść przez wszystko `document.vba_project.modules` i usuń każdy z nich w razie potrzeby.
+
+**Czy Aspose.Slides dla Pythona nadaje się do dużych plików?**  
+Tak, jest on przeznaczony do wydajnej obsługi obszernych plików PowerPoint.
+
+**Gdzie mogę uzyskać więcej informacji o funkcjach zaawansowanych?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Python .NET Dokumentacja](https://reference.aspose.com/slides/python-net/)

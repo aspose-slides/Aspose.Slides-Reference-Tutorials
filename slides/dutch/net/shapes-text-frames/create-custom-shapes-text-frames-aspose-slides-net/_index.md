@@ -130,8 +130,9 @@ Je hebt nu geleerd hoe je vormen maakt en tekstkaders toevoegt met Aspose.Slides
 Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de uitgebreide documentatie raadplegen of experimenteren met andere functies, zoals dia-overgangen en animaties.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides voor .NET gebruiken in commerciële projecten?**
-   - Ja, maar voor commercieel gebruik hebt u een geldige licentie nodig.
-   
-2. **Hoe kan ik de presentatie opslaan nadat ik wijzigingen heb aangebracht?**
-   - Gebruik `presentatie.Save("bestandsnaam.pptx\
+
+**Kan ik Aspose.Slides voor .NET gebruiken in commerciële projecten?**  
+Ja, maar voor commercieel gebruik hebt u een geldige licentie nodig.
+
+**Hoe kan ik de presentatie opslaan nadat ik wijzigingen heb aangebracht?**  
+Gebruik `presentatie.Save("bestandsnaam.pptx\

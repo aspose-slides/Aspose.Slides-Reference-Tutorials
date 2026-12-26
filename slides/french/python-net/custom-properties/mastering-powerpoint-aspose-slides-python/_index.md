@@ -100,16 +100,22 @@ Dans ce didacticiel, vous avez appris à ajouter, récupérer et supprimer des p
 - Expérimentez en ajoutant différents types de propriétés personnalisées en fonction des besoins de votre projet.
 Nous vous encourageons à essayer d'implémenter ces solutions dans votre prochain projet. Pour toute question, consultez le [Section FAQ](#faq-section).
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour configurer facilement la bibliothèque.
-2. **Les propriétés personnalisées peuvent-elles être de n’importe quel type de données ?**
-   - Oui, PowerPoint prend en charge une gamme de types, notamment les chaînes, les entiers et les dates.
-3. **Que se passe-t-il si j'essaie de supprimer une propriété inexistante ?**
-   - La méthode générera une erreur ; assurez-vous que la propriété existe avant de tenter de la supprimer.
-4. **Existe-t-il une limite au nombre de propriétés personnalisées pouvant être ajoutées ?**
-   - Bien qu'Aspose.Slides n'impose pas de limites strictes, des contraintes pratiques peuvent survenir en fonction de la mémoire de votre système.
-5. **Comment mettre à jour ma bibliothèque existante vers une version plus récente ?**
-   - Utiliser `pip install --upgrade aspose.slides` pour mettre à jour vers la dernière version.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour configurer facilement la bibliothèque.
+
+**Les propriétés personnalisées peuvent-elles être de n’importe quel type de données ?**  
+Oui, PowerPoint prend en charge une gamme de types, notamment les chaînes, les entiers et les dates.
+
+**Que se passe-t-il si j'essaie de supprimer une propriété inexistante ?**  
+La méthode générera une erreur ; assurez-vous que la propriété existe avant de tenter de la supprimer.
+
+**Existe-t-il une limite au nombre de propriétés personnalisées pouvant être ajoutées ?**  
+Bien qu'Aspose.Slides n'impose pas de limites strictes, des contraintes pratiques peuvent survenir en fonction de la mémoire de votre système.
+
+**Comment mettre à jour ma bibliothèque existante vers une version plus récente ?**  
+Utiliser `pip install --upgrade aspose.slides` pour mettre à jour vers la dernière version.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides pour Python](https://releases.aspose.com/slides/python-net/)

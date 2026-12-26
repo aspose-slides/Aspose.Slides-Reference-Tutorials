@@ -155,20 +155,20 @@ Bir sonraki projenizde bu başlık ve altbilgi yönetim tekniklerini uygulamaya 
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint dosyalarının programlı olarak düzenlenmesine olanak tanıyan güçlü bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+PowerPoint dosyalarının programlı olarak düzenlenmesine olanak tanıyan güçlü bir kütüphane.
 
-2. **Birden fazla slayttaki üst bilgileri ve alt bilgileri kolayca yönetebilir miyim?**
-   - Evet, ana notlar slayt ayarlarını kullanarak değişiklikleri aynı anda tüm slaytlara uygulayabilirsiniz.
+**Birden fazla slayttaki üst bilgileri ve alt bilgileri kolayca yönetebilir miyim?**  
+Evet, ana notlar slayt ayarlarını kullanarak değişiklikleri aynı anda tüm slaytlara uygulayabilirsiniz.
 
-3. **Bireysel slaytlar için özel metin ayarlamak mümkün mü?**
-   - Kesinlikle, her slaydın üstbilgi/altbilgi yöneticisi benzersiz özelleştirmeye izin verir.
+**Bireysel slaytlar için özel metin ayarlamak mümkün mü?**  
+Kesinlikle, her slaydın üstbilgi/altbilgi yöneticisi benzersiz özelleştirmeye izin verir.
 
-4. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip komutunu kullanın: `pip install aspose.slides`.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip komutunu kullanın: `pip install aspose.slides`.
 
-5. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Ücretsiz deneme sürümüyle başlayabilirsiniz, ancak tüm özelliklerden yararlanmak için lisans almanız önerilir.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Ücretsiz deneme sürümüyle başlayabilirsiniz, ancak tüm özelliklerden yararlanmak için lisans almanız önerilir.
 
 ## Kaynaklar
 

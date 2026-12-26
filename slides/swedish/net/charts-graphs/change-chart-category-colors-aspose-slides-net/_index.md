@@ -138,20 +138,20 @@ Vid det här laget borde du vara van vid att ändra färger på diagramkategorie
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett .NET-bibliotek för att skapa, redigera och konvertera PowerPoint-filer programmatiskt.
+**Vad är Aspose.Slides?**  
+Ett .NET-bibliotek för att skapa, redigera och konvertera PowerPoint-filer programmatiskt.
 
-2. **Kan jag ändra färgerna på flera datapunkter samtidigt?**
-   - Ja, iterera genom datapunkter för att tillämpa färgändringar i en loop.
+**Kan jag ändra färgerna på flera datapunkter samtidigt?**  
+Ja, iterera genom datapunkter för att tillämpa färgändringar i en loop.
 
-3. **Kostar det något att använda Aspose.Slides?**
-   - En gratis provperiod är tillgänglig, men avancerade funktioner kräver köp av licens.
+**Kostar det något att använda Aspose.Slides?**  
+En gratis provperiod är tillgänglig, men avancerade funktioner kräver köp av licens.
 
-4. **Hur hanterar jag undantag när jag ändrar diagram?**
-   - Använd try-catch-block runt din kod för att hantera fel på ett smidigt sätt.
+**Hur hanterar jag undantag när jag ändrar diagram?**  
+Använd try-catch-block runt din kod för att hantera fel på ett smidigt sätt.
 
-5. **Kan den här funktionen användas för onlinepresentationer?**
-   - Ja, så länge presentationsfilen är tillgänglig i din applikationsmiljö.
+**Kan den här funktionen användas för onlinepresentationer?**  
+Ja, så länge presentationsfilen är tillgänglig i din applikationsmiljö.
 
 ## Resurser
 

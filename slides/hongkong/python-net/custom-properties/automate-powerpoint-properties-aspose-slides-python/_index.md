@@ -119,16 +119,21 @@ info.write_binded_presentation(document_path)
 準備好控制您的簡報編輯了嗎？深入研究這個強大的工具並立即開始自動化您的工作流程！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用命令 `pip install aspose。slides`.
-2. **除了作者和標題之外，我還可以修改其他屬性嗎？**
-   - 是的，Aspose.Slides 允許您編輯各種文件屬性。
-3. **如果我的簡報修改後無法儲存怎麼辦？**
-   - 確保你打電話 `write_binded_presentation` 使用正確的檔案路徑。
-4. **使用免費試用版有限制嗎？**
-   - 免費試用可能會有浮水印或操作次數限制等限制。
-5. **我如何為 Aspose.Slides 文件或開發做出貢獻？**
-   - 參觀他們的 [支援論壇](https://forum.aspose.com/c/slides/11) 了解有關如何參與的更多資訊。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用命令 `pip install aspose。slides`.
+
+**除了作者和標題之外，我還可以修改其他屬性嗎？**  
+是的，Aspose.Slides 允許您編輯各種文件屬性。
+
+**如果我的簡報修改後無法儲存怎麼辦？**  
+確保你打電話 `write_binded_presentation` 使用正確的檔案路徑。
+
+**使用免費試用版有限制嗎？**  
+免費試用可能會有浮水印或操作次數限制等限制。
+
+**我如何為 Aspose.Slides 文件或開發做出貢獻？**  
+參觀他們的 [支援論壇](https://forum.aspose.com/c/slides/11) 了解有關如何參與的更多資訊。
 
 ## 資源
 - **文件**：探索全面的指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).

@@ -150,16 +150,21 @@ Du har lärt dig hur du justerar diagramförklaringar och axelvärden med Aspose
 Redo att ta dina presentationsfärdigheter till nästa nivå? Försök att implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för .NET till?**  
-   Det är ett kraftfullt bibliotek för att skapa och manipulera PowerPoint-presentationer programmatiskt.
-2. **Hur kan jag få en licens för Aspose.Slides?**  
-   Du kan få en gratis provperiod eller köpa licenser via [Asposes webbplats](https://purchase.aspose.com/buy).
-3. **Är det möjligt att automatisera skapandet av diagram i PowerPoint med Aspose.Slides?**  
-   Ja, du kan automatisera tillägg och ändring av diagram med Aspose.Slides för .NET.
-4. **Kan jag justera flera diagram samtidigt?**  
-   Även om den här handledningen fokuserar på enskilda diagram, är batchbearbetning möjlig genom att iterera igenom bilder och former.
-5. **Vilka är några vanliga fel att se upp för med Aspose.Slides?**  
-   Säkerställ korrekta sökvägsinställningar för dokument och licenser och hantera resurser noggrant för att undvika minnesläckor.
+
+**Vad används Aspose.Slides för .NET till?**  
+Det är ett kraftfullt bibliotek för att skapa och manipulera PowerPoint-presentationer programmatiskt.
+
+**Hur kan jag få en licens för Aspose.Slides?**  
+Du kan få en gratis provperiod eller köpa licenser via [Asposes webbplats](https://purchase.aspose.com/buy).
+
+**Är det möjligt att automatisera skapandet av diagram i PowerPoint med Aspose.Slides?**  
+Ja, du kan automatisera tillägg och ändring av diagram med Aspose.Slides för .NET.
+
+**Kan jag justera flera diagram samtidigt?**  
+Även om den här handledningen fokuserar på enskilda diagram, är batchbearbetning möjlig genom att iterera igenom bilder och former.
+
+**Vilka är några vanliga fel att se upp för med Aspose.Slides?**  
+Säkerställ korrekta sökvägsinställningar för dokument och licenser och hantera resurser noggrant för att undvika minnesläckor.
 
 ## Resurser
 - [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

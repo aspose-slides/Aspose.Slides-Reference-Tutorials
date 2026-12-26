@@ -185,16 +185,20 @@ Sẵn sàng để đưa nó đi xa hơn? Hãy thử các tính năng này trong 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các bảng lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng khi không cần thiết.
-2. **Có thể sử dụng Aspose.Slides để xử lý hàng loạt tệp PowerPoint không?**
-   - Có, nó hỗ trợ xử lý nhiều tệp theo chương trình.
-3. **Tôi phải làm sao nếu bài thuyết trình của tôi cần định dạng đặc biệt ngoài các tùy chọn chuẩn?**
-   - Aspose.Slides cung cấp khả năng tùy chỉnh mở rộng thông qua API của nó.
-4. **Aspose.Slides có hỗ trợ các định dạng tệp khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF và TIFF.
-5. **Tôi phải giải quyết vấn đề trong quá trình thao tác bảng như thế nào?**
-   - Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/) để tìm giải pháp hoặc đăng câu hỏi của bạn.
+**Làm thế nào để xử lý các bảng lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng khi không cần thiết.
+
+**Có thể sử dụng Aspose.Slides để xử lý hàng loạt tệp PowerPoint không?**  
+Có, nó hỗ trợ xử lý nhiều tệp theo chương trình.
+
+**Tôi phải làm sao nếu bài thuyết trình của tôi cần định dạng đặc biệt ngoài các tùy chọn chuẩn?**  
+Aspose.Slides cung cấp khả năng tùy chỉnh mở rộng thông qua API của nó.
+
+**Aspose.Slides có hỗ trợ các định dạng tệp khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF và TIFF.
+
+**Tôi phải giải quyết vấn đề trong quá trình thao tác bảng như thế nào?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/) để tìm giải pháp hoặc đăng câu hỏi của bạn.
 
 ## Tài nguyên
 - [Tài liệu chính thức của Aspose.Slides](https://reference.aspose.com/slides/net/)

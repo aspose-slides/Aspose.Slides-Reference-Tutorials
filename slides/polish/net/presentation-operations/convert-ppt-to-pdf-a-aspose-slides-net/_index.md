@@ -146,16 +146,21 @@ tym samouczku sprawdziliśmy, jak zapisywać prezentacje PowerPoint jako dokumen
 **Następne kroki:** Spróbuj wdrożyć te rozwiązania w małym projekcie, aby lepiej zrozumieć ich wpływ.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między formatem PDF/A-1a i PDF/A-1b?**
-   - Standard PDF/A-1a koncentruje się na archiwizacji, gwarantując niezmienność dokumentów w czasie, podczas gdy standard PDF/A-1b gwarantuje dostępność poprzez tagowanie.
-2. **Jak uzyskać licencję na Aspose.Slides?**
-   - Możesz ubiegać się o bezpłatną wersję próbną lub zakupić tymczasową/pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-3. **Czy mogę używać tego rozwiązania w przetwarzaniu wsadowym?**
-   - Tak, możesz zautomatyzować zapisywanie wielu prezentacji, przeglądając pliki i stosując poniższe metody.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Jest kompatybilny z większością najnowszych platform .NET. Aby uzyskać szczegółowe informacje na temat zgodności, należy zapoznać się z oficjalną dokumentacją.
-5. **Jakie są najczęstsze problemy przy konwersji do formatu PDF/A?**
-   - Problemy mogą wynikać z nieobsługiwanych czcionek lub brakujących metadanych. Upewnij się, że Twoje dokumenty są prawidłowo oznaczone i skonfigurowane.
+
+**Jaka jest różnica między formatem PDF/A-1a i PDF/A-1b?**  
+Standard PDF/A-1a koncentruje się na archiwizacji, gwarantując niezmienność dokumentów w czasie, podczas gdy standard PDF/A-1b gwarantuje dostępność poprzez tagowanie.
+
+**Jak uzyskać licencję na Aspose.Slides?**  
+Możesz ubiegać się o bezpłatną wersję próbną lub zakupić tymczasową/pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+
+**Czy mogę używać tego rozwiązania w przetwarzaniu wsadowym?**  
+Tak, możesz zautomatyzować zapisywanie wielu prezentacji, przeglądając pliki i stosując poniższe metody.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Jest kompatybilny z większością najnowszych platform .NET. Aby uzyskać szczegółowe informacje na temat zgodności, należy zapoznać się z oficjalną dokumentacją.
+
+**Jakie są najczęstsze problemy przy konwersji do formatu PDF/A?**  
+Problemy mogą wynikać z nieobsługiwanych czcionek lub brakujących metadanych. Upewnij się, że Twoje dokumenty są prawidłowo oznaczone i skonfigurowane.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

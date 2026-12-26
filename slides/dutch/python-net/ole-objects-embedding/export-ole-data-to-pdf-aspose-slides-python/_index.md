@@ -139,16 +139,20 @@ Klaar om het zelf te proberen? Volg deze stappen en zie hoe ze uw documentbeheer
 
 ## FAQ-sectie
 
-1. **Kan ik presentaties zonder OLE-gegevens exporteren met Aspose.Slides Python?**
-   - Ja, u kunt instellen `include_ole_data` naar False als OLE-objecten niet nodig zijn in de PDF.
-2. **Zit er een limiet aan de grootte van de PowerPoint-bestanden die ik kan verwerken?**
-   - Er is geen specifieke limiet, maar grotere bestanden vereisen mogelijk meer geheugen en verwerkingstijd.
-3. **Hoe ga ik om met presentaties met meerdere ingesloten objecten?**
-   - Dezelfde procedure is van toepassing. Zorg ervoor dat alle OLE-gegevens zijn opgenomen in uw exportopties.
-4. **Kan deze methode gebruikt worden om presentaties te converteren naar andere formaten dan PDF?**
-   - Aspose.Slides ondersteunt verschillende formaten, hoewel de specifieke methoden kunnen variëren.
-5. **Waar kan ik meer informatie vinden over het werken met complexe presentatie-elementen?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor gedetailleerde handleidingen en API-referenties.
+**Kan ik presentaties zonder OLE-gegevens exporteren met Aspose.Slides Python?**  
+Ja, u kunt instellen `include_ole_data` naar False als OLE-objecten niet nodig zijn in de PDF.
+
+**Zit er een limiet aan de grootte van de PowerPoint-bestanden die ik kan verwerken?**  
+Er is geen specifieke limiet, maar grotere bestanden vereisen mogelijk meer geheugen en verwerkingstijd.
+
+**Hoe ga ik om met presentaties met meerdere ingesloten objecten?**  
+Dezelfde procedure is van toepassing. Zorg ervoor dat alle OLE-gegevens zijn opgenomen in uw exportopties.
+
+**Kan deze methode gebruikt worden om presentaties te converteren naar andere formaten dan PDF?**  
+Aspose.Slides ondersteunt verschillende formaten, hoewel de specifieke methoden kunnen variëren.
+
+**Waar kan ik meer informatie vinden over het werken met complexe presentatie-elementen?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

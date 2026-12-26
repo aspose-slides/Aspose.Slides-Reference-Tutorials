@@ -199,5 +199,6 @@ def set_series_overlap_and_save(presentation):
 حاول تنفيذ هذه الحلول في مشروع العرض التقديمي التالي الخاص بك وتجربة قوة التصور الديناميكي للبيانات!
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Slides لـ Python؟**
-   - يستخدم `pip install aspose.slides` لإضافته إلى بيئتك.
+
+**كيف أقوم بتثبيت Aspose.Slides لـ Python؟**  
+يستخدم `pip install aspose.slides` لإضافته إلى بيئتك.

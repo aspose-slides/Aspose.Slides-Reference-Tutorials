@@ -142,16 +142,21 @@ Como siguiente paso, considere explorar las funciones avanzadas de Aspose.Slides
 **Llamada a la acción**¡Implemente estas medidas de seguridad en sus proyectos actuales hoy y observe la diferencia que hacen!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo actualizo una presentación existente con una contraseña?**
-   - Cargue la presentación usando Aspose.Slides, aplique el `Encrypt` método y luego guárdelo.
-2. **¿Puedo eliminar la protección con contraseña de las propiedades del documento?**
-   - Sí, usa el `DecryptDocumentProperties` Método para eliminar la protección con contraseña.
-3. **¿Cuáles son los problemas comunes al guardar presentaciones?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que los permisos estén configurados para escribir archivos.
-4. **¿Aspose.Slides es compatible con todas las versiones .NET?**
-   - Es compatible con varios marcos .NET, incluidos .NET Core y .NET 5+.
-5. **¿Cómo puedo solucionar errores de cifrado en mis presentaciones?**
-   - Verifique que la contraseña sea correcta y que no haya errores tipográficos ni problemas de sintaxis en su código.
+
+**¿Cómo actualizo una presentación existente con una contraseña?**  
+Cargue la presentación usando Aspose.Slides, aplique el `Encrypt` método y luego guárdelo.
+
+**¿Puedo eliminar la protección con contraseña de las propiedades del documento?**  
+Sí, usa el `DecryptDocumentProperties` Método para eliminar la protección con contraseña.
+
+**¿Cuáles son los problemas comunes al guardar presentaciones?**  
+Asegúrese de que las rutas de los archivos sean correctas y que los permisos estén configurados para escribir archivos.
+
+**¿Aspose.Slides es compatible con todas las versiones .NET?**  
+Es compatible con varios marcos .NET, incluidos .NET Core y .NET 5+.
+
+**¿Cómo puedo solucionar errores de cifrado en mis presentaciones?**  
+Verifique que la contraseña sea correcta y que no haya errores tipográficos ni problemas de sintaxis en su código.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

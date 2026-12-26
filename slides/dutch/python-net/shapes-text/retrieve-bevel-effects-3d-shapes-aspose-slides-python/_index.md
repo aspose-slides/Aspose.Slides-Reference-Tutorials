@@ -131,20 +131,20 @@ Met deze tutorial heb je geleerd hoe je de eigenschappen van afschuiningen in 3D
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek waarmee PowerPoint-bestanden programmatisch met Python kunnen worden bewerkt.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee PowerPoint-bestanden programmatisch met Python kunnen worden bewerkt.
 
-2. **Hoe installeer ik Aspose.Slides?**
-   - Installeren via pip: `pip install aspose.slides`.
+**Hoe installeer ik Aspose.Slides?**  
+Installeren via pip: `pip install aspose.slides`.
 
-3. **Kan ik deze functie gebruiken zonder Aspose.Slides te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functionaliteit te testen.
+**Kan ik deze functie gebruiken zonder Aspose.Slides te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functionaliteit te testen.
 
-4. **Wat zijn afschuiningseigenschappen in PowerPoint?**
-   - Ze voegen diepte en textuur toe door de vormranden te wijzigen.
+**Wat zijn afschuiningseigenschappen in PowerPoint?**  
+Ze voegen diepte en textuur toe door de vormranden te wijzigen.
 
-5. **Hoe ga ik om met meerdere dia's of vormen?**
-   - Gebruik lussen om te itereren over dia's en vormen in uw presentatiebestanden.
+**Hoe ga ik om met meerdere dia's of vormen?**  
+Gebruik lussen om te itereren over dia's en vormen in uw presentatiebestanden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

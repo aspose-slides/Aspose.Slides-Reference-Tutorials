@@ -143,16 +143,20 @@ Som nästa steg, överväg att experimentera med olika typsnittskombinationer f�
 
 ## FAQ-sektion
 
-1. **Vilka är systemkraven för att använda Aspose.Slides Java?**
-   - Du behöver JDK16 eller senare och en kompatibel IDE som IntelliJ IDEA eller Eclipse.
-2. **Kan jag använda anpassade teckensnitt som inte är installerade på min dator?**
-   - Ja, du kan ladda dem från minnet eller ange kataloger som visas i den här guiden.
-3. **Vad händer om typsnittsfilerna inte hittas under laddningen?**
-   - Se till att filsökvägarna är korrekta och kontrollera om det finns stavfel eller åtkomstbehörigheter.
-4. **Hur påverkar användningen av anpassade teckensnitt presentationers prestanda?**
-   - Att ladda teckensnitt från minnet går generellt snabbare, men överdriven användning kan öka minnesanvändningen.
-5. **Var kan jag hitta fler resurser om Aspose.Slides Java?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och deras supportforum för ytterligare hjälp.
+**Vilka är systemkraven för att använda Aspose.Slides Java?**  
+Du behöver JDK16 eller senare och en kompatibel IDE som IntelliJ IDEA eller Eclipse.
+
+**Kan jag använda anpassade teckensnitt som inte är installerade på min dator?**  
+Ja, du kan ladda dem från minnet eller ange kataloger som visas i den här guiden.
+
+**Vad händer om typsnittsfilerna inte hittas under laddningen?**  
+Se till att filsökvägarna är korrekta och kontrollera om det finns stavfel eller åtkomstbehörigheter.
+
+**Hur påverkar användningen av anpassade teckensnitt presentationers prestanda?**  
+Att ladda teckensnitt från minnet går generellt snabbare, men överdriven användning kan öka minnesanvändningen.
+
+**Var kan jag hitta fler resurser om Aspose.Slides Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och deras supportforum för ytterligare hjälp.
 
 ## Resurser
 - Dokumentation: [Aspose Slides-dokumentation](https://reference.aspose.com/slides/java/)

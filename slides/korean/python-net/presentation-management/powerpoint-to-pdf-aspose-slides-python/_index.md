@@ -168,16 +168,20 @@ presentation.save(output_path_ua, slides.export.SaveFormat.PDF, class_pdf_option
 
 ## FAQ 섹션
 
-1. **PDF/A-1a와 PDF/A-1b의 차이점은 무엇인가요?**
-   - PDF/A-1a는 장기 보관을 위해 메타데이터를 내장하는 데 중점을 두는 반면, PDF/A-1b는 메타데이터 없이도 시각적 충실성을 보장합니다.
-2. **Aspose.Slides를 사용하여 프레젠테이션을 PDF 이외의 다른 형식으로 변환할 수 있나요?**
-   - 네, Aspose.Slides는 이미지, HTML 등 다양한 형식으로 내보내는 기능을 지원합니다.
-3. **변환된 PDF가 제대로 열리지 않으면 어떻게 해야 하나요?**
-   - 규정 준수 설정을 확인하고 변환 프로세스가 필요한 표준을 준수하는지 확인하세요.
-4. **Aspose.Slides를 사용하여 대용량 PowerPoint 파일을 효율적으로 처리하려면 어떻게 해야 합니까?**
-   - Aspose의 가이드라인에 따라 슬라이드를 개별적으로 처리하거나 메모리 사용량을 최적화하는 것을 고려하세요.
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 추가 지원과 사례를 보려면 커뮤니티 포럼을 탐색하세요.
+**PDF/A-1a와 PDF/A-1b의 차이점은 무엇인가요?**  
+PDF/A-1a는 장기 보관을 위해 메타데이터를 내장하는 데 중점을 두는 반면, PDF/A-1b는 메타데이터 없이도 시각적 충실성을 보장합니다.
+
+**Aspose.Slides를 사용하여 프레젠테이션을 PDF 이외의 다른 형식으로 변환할 수 있나요?**  
+네, Aspose.Slides는 이미지, HTML 등 다양한 형식으로 내보내는 기능을 지원합니다.
+
+**변환된 PDF가 제대로 열리지 않으면 어떻게 해야 하나요?**  
+규정 준수 설정을 확인하고 변환 프로세스가 필요한 표준을 준수하는지 확인하세요.
+
+**Aspose.Slides를 사용하여 대용량 PowerPoint 파일을 효율적으로 처리하려면 어떻게 해야 합니까?**  
+Aspose의 가이드라인에 따라 슬라이드를 개별적으로 처리하거나 메모리 사용량을 최적화하는 것을 고려하세요.
+
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 추가 지원과 사례를 보려면 커뮤니티 포럼을 탐색하세요.
 
 ## 자원
 - 선적 서류 비치: [Python 설명서용 Aspose Slides](https://reference.aspose.com/slides/python-net/)

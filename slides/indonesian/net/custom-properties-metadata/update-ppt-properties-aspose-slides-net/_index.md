@@ -117,16 +117,21 @@ Memperbarui properti presentasi menggunakan Aspose.Slides untuk .NET dapat menin
 - Integrasikan fungsi ini ke dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Bisakah saya memperbarui properti file PPTX tanpa menyimpannya?**
-   - Properti diperbarui dalam memori, tetapi perubahan harus disimpan agar tetap ada.
-2. **Apakah ada batasan berapa banyak presentasi yang dapat saya proses sekaligus?**
-   - Batasannya bergantung pada sumber daya sistem dan desain aplikasi Anda.
-3. **Apa yang terjadi jika berkas presentasi terbuka selama pemrosesan?**
-   - Akses akan gagal; pastikan file ditutup sebelum memperbarui properti.
-4. **Bagaimana cara menangani kesalahan dalam operasi Aspose.Slides?**
-   - Gunakan blok try-catch untuk mengelola pengecualian secara efektif.
-5. **Dapatkah saya menggunakan fitur ini dengan presentasi yang dibuat oleh perangkat lunak lain?**
-   - Ya, Aspose.Slides mendukung file PPTX dari berbagai sumber.
+
+**Bisakah saya memperbarui properti file PPTX tanpa menyimpannya?**  
+Properti diperbarui dalam memori, tetapi perubahan harus disimpan agar tetap ada.
+
+**Apakah ada batasan berapa banyak presentasi yang dapat saya proses sekaligus?**  
+Batasannya bergantung pada sumber daya sistem dan desain aplikasi Anda.
+
+**Apa yang terjadi jika berkas presentasi terbuka selama pemrosesan?**  
+Akses akan gagal; pastikan file ditutup sebelum memperbarui properti.
+
+**Bagaimana cara menangani kesalahan dalam operasi Aspose.Slides?**  
+Gunakan blok try-catch untuk mengelola pengecualian secara efektif.
+
+**Dapatkah saya menggunakan fitur ini dengan presentasi yang dibuat oleh perangkat lunak lain?**  
+Ya, Aspose.Slides mendukung file PPTX dari berbagai sumber.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

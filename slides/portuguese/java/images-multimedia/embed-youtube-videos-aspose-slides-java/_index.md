@@ -135,16 +135,21 @@ Agora, você já deve ter uma sólida compreensão de como incorporar vídeos do
 **Próximos passos**: Experimente diferentes fontes de vídeo ou explore recursos adicionais no Aspose.Slides para enriquecer ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Posso usar esse método com outros serviços de hospedagem de vídeo?**
-   - Sim, ajuste o formato de URL adequadamente para plataformas como Vimeo ou Dailymotion.
-2. **Como lidar com tempos limite de rede de forma eficaz?**
-   - Defina tempos limite de conexão e leitura razoáveis, conforme mostrado no código, para gerenciar a estabilidade da rede.
-3. **E se minha apresentação travar ao incorporar vídeos grandes?**
-   - Otimize o tamanho dos arquivos de vídeo ou considere transmitir clipes menores.
-4. **Este método pode ser integrado com outras bibliotecas?**
-   - Sim, o Aspose.Slides funciona bem com frameworks Java GUI como Swing ou JavaFX para aplicações mais abrangentes.
-5. **Existe um limite para o número de vídeos que posso incorporar?**
-   - Embora seja tecnicamente viável, considere as implicações de desempenho e teste exaustivamente com vários vídeos incorporados.
+
+**Posso usar esse método com outros serviços de hospedagem de vídeo?**  
+Sim, ajuste o formato de URL adequadamente para plataformas como Vimeo ou Dailymotion.
+
+**Como lidar com tempos limite de rede de forma eficaz?**  
+Defina tempos limite de conexão e leitura razoáveis, conforme mostrado no código, para gerenciar a estabilidade da rede.
+
+**E se minha apresentação travar ao incorporar vídeos grandes?**  
+Otimize o tamanho dos arquivos de vídeo ou considere transmitir clipes menores.
+
+**Este método pode ser integrado com outras bibliotecas?**  
+Sim, o Aspose.Slides funciona bem com frameworks Java GUI como Swing ou JavaFX para aplicações mais abrangentes.
+
+**Existe um limite para o número de vídeos que posso incorporar?**  
+Embora seja tecnicamente viável, considere as implicações de desempenho e teste exaustivamente com vários vídeos incorporados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

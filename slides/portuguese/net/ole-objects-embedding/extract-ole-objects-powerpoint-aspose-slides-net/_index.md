@@ -155,20 +155,20 @@ Como próximos passos, considere explorar mais recursos do Aspose.Slides para ap
 
 ## Seção de perguntas frequentes
 
-1. **O que é um objeto OLE no PowerPoint?**
-   - Um objeto OLE (Object Linking and Embedding) permite que você incorpore diferentes tipos de arquivos, como planilhas do Excel ou PDFs, em um slide do PowerPoint.
+**O que é um objeto OLE no PowerPoint?**  
+Um objeto OLE (Object Linking and Embedding) permite que você incorpore diferentes tipos de arquivos, como planilhas do Excel ou PDFs, em um slide do PowerPoint.
 
-2. **Como posso garantir a compatibilidade com versões mais antigas do PowerPoint?**
-   - Teste seus arquivos extraídos em diferentes versões do PowerPoint para verificações de compatibilidade.
+**Como posso garantir a compatibilidade com versões mais antigas do PowerPoint?**  
+Teste seus arquivos extraídos em diferentes versões do PowerPoint para verificações de compatibilidade.
 
-3. **O Aspose.Slides pode extrair outros tipos de arquivo além de objetos OLE?**
-   - Sim, ele pode lidar com vários formatos de multimídia e documentos incorporados em apresentações.
+**O Aspose.Slides pode extrair outros tipos de arquivo além de objetos OLE?**  
+Sim, ele pode lidar com vários formatos de multimídia e documentos incorporados em apresentações.
 
-4. **Quais são alguns erros comuns ao extrair dados OLE?**
-   - Problemas comuns incluem erros de caminho de arquivo, negação de permissão ou tentativa de converter formas não OLE como `OleObjectFrame`.
+**Quais são alguns erros comuns ao extrair dados OLE?**  
+Problemas comuns incluem erros de caminho de arquivo, negação de permissão ou tentativa de converter formas não OLE como `OleObjectFrame`.
 
-5. **Como lidar com arquivos grandes do PowerPoint de forma eficiente?**
-   - Considere processar os slides de forma incremental e gerenciar o uso da memória com cuidado.
+**Como lidar com arquivos grandes do PowerPoint de forma eficiente?**  
+Considere processar os slides de forma incremental e gerenciar o uso da memória com cuidado.
 
 ## Recursos
 

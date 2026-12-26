@@ -172,16 +172,20 @@ Gotowy, aby to wypróbować? Zanurz się w dokumentacji na [Dokumentacja Aspose]
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - To potężna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie prezentacji w języku Java.
-2. **Jak radzić sobie z błędami podczas tworzenia katalogów?**
-   - Sprawdź wartość zwracaną `mkdirs()` w razie potrzeby zaimplementuj logikę obsługi błędów.
-3. **Czy mogę dodać inne kształty oprócz prostokątów?**
-   - Tak, Aspose.Slides obsługuje różne typy kształtów, takie jak okręgi, linie i inne.
-4. **Czy do korzystania z Aspose.Slides dla Java wymagana jest licencja?**
-   - Choć możesz zacząć od bezpłatnego okresu próbnego, do użytkowania w środowisku produkcyjnym bez ograniczeń wymagana jest licencja.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) i przejrzyj ich fora wsparcia, aby uzyskać dodatkową pomoc.
+**Czym jest Aspose.Slides dla Java?**  
+To potężna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie prezentacji w języku Java.
+
+**Jak radzić sobie z błędami podczas tworzenia katalogów?**  
+Sprawdź wartość zwracaną `mkdirs()` w razie potrzeby zaimplementuj logikę obsługi błędów.
+
+**Czy mogę dodać inne kształty oprócz prostokątów?**  
+Tak, Aspose.Slides obsługuje różne typy kształtów, takie jak okręgi, linie i inne.
+
+**Czy do korzystania z Aspose.Slides dla Java wymagana jest licencja?**  
+Choć możesz zacząć od bezpłatnego okresu próbnego, do użytkowania w środowisku produkcyjnym bez ograniczeń wymagana jest licencja.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) i przejrzyj ich fora wsparcia, aby uzyskać dodatkową pomoc.
 
 ## Zasoby
 

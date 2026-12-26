@@ -204,20 +204,20 @@ In this tutorial, you've learned how to create and format tables in PowerPoint u
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Java?**
-   - Add the dependency via Maven or Gradle, or download directly from Aspose's releases page.
+**How do I install Aspose.Slides for Java?**  
+Add the dependency via Maven or Gradle, or download directly from Aspose's releases page.
 
-2. **Can I merge more than two adjacent cells?**
-   - Yes, you can specify a range of rows and columns to merge using `mergeCells()` method.
+**Can I merge more than two adjacent cells?**  
+Yes, you can specify a range of rows and columns to merge using `mergeCells()` method.
 
-3. **What should I do if my presentation file is not saving properly?**
-   - Ensure the output path is correct and that your application has write permissions for that directory.
+**What should I do if my presentation file is not saving properly?**  
+Ensure the output path is correct and that your application has write permissions for that directory.
 
-4. **How does cell splitting affect merged cells?**
-   - Splitting a merged cell divides it into smaller units, which can be customized as needed.
+**How does cell splitting affect merged cells?**  
+Splitting a merged cell divides it into smaller units, which can be customized as needed.
 
-5. **Is Aspose.Slides Java free to use?**
-   - You can start with a trial version; however, for ongoing usage beyond the evaluation period, you need to purchase a license or apply for a temporary one.
+**Is Aspose.Slides Java free to use?**  
+You can start with a trial version; however, for ongoing usage beyond the evaluation period, you need to purchase a license or apply for a temporary one.
 
 ## Resources
 - [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)

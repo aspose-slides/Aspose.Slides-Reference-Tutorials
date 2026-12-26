@@ -125,16 +125,20 @@ Aspose.Slides'ı diğer sistemlerle entegre ederek veya kütüphanede bulunan ek
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - PowerPoint sunumlarını programlı olarak düzenlemek için sağlam bir kütüphanedir.
-2. **Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**
-   - Slaytları gruplar halinde işlemeyi ve kodunuzu bellek yönetimi için optimize etmeyi düşünün.
-3. **Slayt formatlarını otomatik olarak özelleştirebilir miyim?**
-   - Evet, tasarım özelliklerine uyması için dolgu ve çizgi biçimlerini programlı olarak ayarlayabilirsiniz.
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
-5. **Aspose.Slides'ı Python ile kullanmaya dair daha fazla örneği nerede bulabilirim?**
-   - Kapsamlı belgeleri inceleyin [Aspose'un referans sitesi](https://reference.aspose.com/slides/python-net/).
+**Python için Aspose.Slides ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak düzenlemek için sağlam bir kütüphanedir.
+
+**Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**  
+Slaytları gruplar halinde işlemeyi ve kodunuzu bellek yönetimi için optimize etmeyi düşünün.
+
+**Slayt formatlarını otomatik olarak özelleştirebilir miyim?**  
+Evet, tasarım özelliklerine uyması için dolgu ve çizgi biçimlerini programlı olarak ayarlayabilirsiniz.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
+
+**Aspose.Slides'ı Python ile kullanmaya dair daha fazla örneği nerede bulabilirim?**  
+Kapsamlı belgeleri inceleyin [Aspose'un referans sitesi](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - **Belgeler:** [Python Belgeleri için Aspose Slaytları](https://reference.aspose.com/slides/python-net/)

@@ -121,16 +121,21 @@ Seguindo este guia, você aprendeu a criar um gráfico de rosca com um tamanho d
 Para explorar ainda mais os recursos do Aspose.Slides, considere experimentar outros tipos de gráficos e recursos de apresentação. Boa programação!
 
 ## Seção de perguntas frequentes
-1. **Qual é o tamanho máximo de furo que posso definir para um gráfico de rosca?**
-   - Você pode configurá-lo até 100% para um gráfico de círculo completo.
-2. **Posso modificar gráficos existentes em um arquivo do PowerPoint usando o Aspose.Slides?**
-   - Sim, você pode carregar e editar apresentações existentes.
-3. **Como lidar com erros ao salvar apresentações?**
-   - Certifique-se de que o caminho de saída seja gravável e verifique se há problemas de permissão.
-4. **Há suporte para outros tipos de gráficos além dos gráficos de rosca?**
-   - Com certeza, o Aspose.Slides suporta uma grande variedade de tipos de gráficos.
-5. **O Aspose.Slides pode ser usado com aplicativos web?**
-   - Sim, sua API pode ser integrada em sistemas de backend e exposta via serviços web.
+
+**Qual é o tamanho máximo de furo que posso definir para um gráfico de rosca?**  
+Você pode configurá-lo até 100% para um gráfico de círculo completo.
+
+**Posso modificar gráficos existentes em um arquivo do PowerPoint usando o Aspose.Slides?**  
+Sim, você pode carregar e editar apresentações existentes.
+
+**Como lidar com erros ao salvar apresentações?**  
+Certifique-se de que o caminho de saída seja gravável e verifique se há problemas de permissão.
+
+**Há suporte para outros tipos de gráficos além dos gráficos de rosca?**  
+Com certeza, o Aspose.Slides suporta uma grande variedade de tipos de gráficos.
+
+**O Aspose.Slides pode ser usado com aplicativos web?**  
+Sim, sua API pode ser integrada em sistemas de backend e exposta via serviços web.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

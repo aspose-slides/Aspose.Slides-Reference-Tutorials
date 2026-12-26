@@ -138,20 +138,21 @@ Explore mais recursos do Aspose.Slides verificando seus [documentação](https:/
 Pronto para ir mais longe? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como aplico cores diferentes a slides individuais em vez do slide mestre?**
-   - Usar `slide.background` propriedades semelhantes às usadas no slide mestre, mas em slides específicos dentro de um loop por todos os slides.
 
-2. **O Aspose.Slides pode ser integrado com outras bibliotecas Python?**
-   - Sim, ele pode funcionar junto com bibliotecas como pandas ou matplotlib para manipulação de dados e integração de visualização.
+**Como aplico cores diferentes a slides individuais em vez do slide mestre?**  
+Usar `slide.background` propriedades semelhantes às usadas no slide mestre, mas em slides específicos dentro de um loop por todos os slides.
 
-3. **O que devo fazer se minha instalação do Aspose.Slides falhar?**
-   - Verifique sua conexão com a internet e certifique-se de que o pip esteja atualizado (`pip install --upgrade pip`) e tente novamente. Se os problemas persistirem, consulte o [guia de solução de problemas](https://docs.aspose.com/slides/python-net/installation/).
+**O Aspose.Slides pode ser integrado com outras bibliotecas Python?**  
+Sim, ele pode funcionar junto com bibliotecas como pandas ou matplotlib para manipulação de dados e integração de visualização.
 
-4. **Existe um limite para quantos slides posso modificar com esta biblioteca?**
-   - Não há limites específicos impostos pelo Aspose.Slides para Python em modificações de slides; o desempenho dependerá dos recursos do sistema.
+**O que devo fazer se minha instalação do Aspose.Slides falhar?**  
+Verifique sua conexão com a internet e certifique-se de que o pip esteja atualizado (`pip install --upgrade pip`) e tente novamente. Se os problemas persistirem, consulte o [guia de solução de problemas](https://docs.aspose.com/slides/python-net/installation/).
 
-5. **Como posso reverter as alterações se algo der errado?**
-   - Mantenha sempre backups das suas apresentações originais antes de executar scripts que fazem alterações em massa.
+**Existe um limite para quantos slides posso modificar com esta biblioteca?**  
+Não há limites específicos impostos pelo Aspose.Slides para Python em modificações de slides; o desempenho dependerá dos recursos do sistema.
+
+**Como posso reverter as alterações se algo der errado?**  
+Mantenha sempre backups das suas apresentações originais antes de executar scripts que fazem alterações em massa.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

@@ -130,16 +130,21 @@ En suivant ce guide, vous avez appris à définir une présentation en lecture s
 Prêt à l'essayer ? Mettez cette solution en œuvre lors de votre prochaine présentation et constatez la différence !
 
 ## Section FAQ
-1. **Qu'est-ce que « Lecture seule recommandée » ?**
-   - Il marque une présentation comme étant en lecture seule, décourageant les modifications tout en permettant l'accès pour la visualisation.
-2. **Puis-je toujours modifier une présentation recommandée en lecture seule ?**
-   - Oui, mais cela sert de repère visuel pour décourager les modifications involontaires.
-3. **Comment intégrer Aspose.Slides avec d'autres systèmes ?**
-   - Explorez la documentation d'Aspose pour les API et les guides d'intégration adaptés à vos besoins.
-4. **Que faire si je rencontre des problèmes de dépendance ?**
-   - Vérifiez à nouveau vos fichiers de configuration de build (Maven/Gradle) pour les entrées correctes.
-5. **Existe-t-il des considérations de performances lors de l’utilisation de cette fonctionnalité ?**
-   - Oui, gérez efficacement les ressources en éliminant rapidement les présentations après utilisation.
+
+**Qu'est-ce que « Lecture seule recommandée » ?**  
+Il marque une présentation comme étant en lecture seule, décourageant les modifications tout en permettant l'accès pour la visualisation.
+
+**Puis-je toujours modifier une présentation recommandée en lecture seule ?**  
+Oui, mais cela sert de repère visuel pour décourager les modifications involontaires.
+
+**Comment intégrer Aspose.Slides avec d'autres systèmes ?**  
+Explorez la documentation d'Aspose pour les API et les guides d'intégration adaptés à vos besoins.
+
+**Que faire si je rencontre des problèmes de dépendance ?**  
+Vérifiez à nouveau vos fichiers de configuration de build (Maven/Gradle) pour les entrées correctes.
+
+**Existe-t-il des considérations de performances lors de l’utilisation de cette fonctionnalité ?**  
+Oui, gérez efficacement les ressources en éliminant rapidement les présentations après utilisation.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

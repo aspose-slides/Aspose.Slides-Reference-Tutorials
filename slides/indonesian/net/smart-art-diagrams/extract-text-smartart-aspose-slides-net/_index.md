@@ -132,16 +132,21 @@ Dalam tutorial ini, kami mempelajari cara mengekstrak teks dari node SmartArt me
 Untuk lebih menyempurnakan aplikasi Anda, pertimbangkan untuk menjelajahi fitur-fitur tambahan Aspose.Slides, seperti memodifikasi tata letak slide atau mengonversi presentasi ke format lain.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint dalam aplikasi .NET.
-2. **Bagaimana cara mendapatkan uji coba gratis Aspose.Slides?**
-   - Kunjungi situs web Aspose dan unduh paket uji coba untuk segera mulai menggunakannya.
-3. **Bisakah saya mengekstrak teks dari bentuk non-SmartArt?**
-   - Ya, tetapi Anda perlu menggunakan metode yang berbeda untuk bentuk tersebut.
-4. **Apa saja kesalahan umum saat mengekstrak teks dari node SmartArt?**
-   - Masalah umum meliputi pengecualian referensi nol dan jalur file yang salah.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**
-   - Memanfaatkan teknik penanganan data yang efisien dan mengelola memori secara efektif di .NET.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint dalam aplikasi .NET.
+
+**Bagaimana cara mendapatkan uji coba gratis Aspose.Slides?**  
+Kunjungi situs web Aspose dan unduh paket uji coba untuk segera mulai menggunakannya.
+
+**Bisakah saya mengekstrak teks dari bentuk non-SmartArt?**  
+Ya, tetapi Anda perlu menggunakan metode yang berbeda untuk bentuk tersebut.
+
+**Apa saja kesalahan umum saat mengekstrak teks dari node SmartArt?**  
+Masalah umum meliputi pengecualian referensi nol dan jalur file yang salah.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**  
+Memanfaatkan teknik penanganan data yang efisien dan mengelola memori secara efektif di .NET.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)

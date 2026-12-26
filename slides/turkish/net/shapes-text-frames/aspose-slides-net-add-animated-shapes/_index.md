@@ -204,17 +204,17 @@ Artık, dizinler oluşturma, animasyonlu şekiller ekleme ve Aspose.Slides for .
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisini şu komutla kullanın `Install-Package Aspose.Slides`.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisini şu komutla kullanın `Install-Package Aspose.Slides`.
 
-3. **Aspose.Slides kullanarak özel animasyonlar ekleyebilir miyim?**
-   - Evet, şekillere özel animasyon yolları tanımlayabilir ve uygulayabilirsiniz.
+**Aspose.Slides kullanarak özel animasyonlar ekleyebilir miyim?**  
+Evet, şekillere özel animasyon yolları tanımlayabilir ve uygulayabilirsiniz.
 
-4. **Animasyon eklemenin performansa etkisi var mı?**
-   - Belirli bir etki mevcut olsa da, bellek kullanımını optimize etmek ve slaytlardaki animasyonları en aza indirmek, sorunsuz oynatmayı korumaya yardımcı olur.
+**Animasyon eklemenin performansa etkisi var mı?**  
+Belirli bir etki mevcut olsa da, bellek kullanımını optimize etmek ve slaytlardaki animasyonları en aza indirmek, sorunsuz oynatmayı korumaya yardımcı olur.
 
-5. **Aspose.Slides için daha fazla kaynak veya desteği nerede bulabilirim?**
-   - Ziyaret edin [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) Diğer kullanıcılarla soru sormak ve deneyimlerinizi paylaşmak için.
+**Aspose.Slides için daha fazla kaynak veya desteği nerede bulabilirim?**  
+Ziyaret edin [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) Diğer kullanıcılarla soru sormak ve deneyimlerinizi paylaşmak için.

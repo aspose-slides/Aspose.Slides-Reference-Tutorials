@@ -146,20 +146,20 @@ Aspose.Slides'ın özelliklerini daha fazla keşfetmek için kapsamlı belgeleri
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, kütüphanenin yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, kütüphanenin yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
 
-2. **Farklı SmartArt düzenlerini nasıl işlerim?**
-   - Koşullu kontrolleri kullanın `smartArt.Layout` Çeşitli düzen tiplerini buna göre işlemek için.
+**Farklı SmartArt düzenlerini nasıl işlerim?**  
+Koşullu kontrolleri kullanın `smartArt.Layout` Çeşitli düzen tiplerini buna göre işlemek için.
 
-3. **Sunumum yüklenemezse ne yapmalıyım?**
-   - Dosya yolunuzun doğru olduğundan emin olun ve erişim izinleriyle ilgili herhangi bir sorun olup olmadığını kontrol edin.
+**Sunumum yüklenemezse ne yapmalıyım?**  
+Dosya yolunuzun doğru olduğundan emin olun ve erişim izinleriyle ilgili herhangi bir sorun olup olmadığını kontrol edin.
 
-4. **Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - Çok çeşitli PowerPoint formatlarını destekler, ancak her zaman en son sürümle uyumluluğunu doğrulayın.
+**Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+Çok çeşitli PowerPoint formatlarını destekler, ancak her zaman en son sürümle uyumluluğunu doğrulayın.
 
-5. **Büyük dosyaları işlerken performansı nasıl optimize edebilirim?**
-   - Gerekli slaytlara ve şekillere odaklanın, kaynakları dikkatli bir şekilde yönetin ve asenkron işlemleri göz önünde bulundurun.
+**Büyük dosyaları işlerken performansı nasıl optimize edebilirim?**  
+Gerekli slaytlara ve şekillere odaklanın, kaynakları dikkatli bir şekilde yönetin ve asenkron işlemleri göz önünde bulundurun.
 
 ## Kaynaklar
 

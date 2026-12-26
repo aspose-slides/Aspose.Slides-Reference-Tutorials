@@ -116,16 +116,21 @@ Console.WriteLine(type == EffectType.FloatUp);   // 预期：正确
 今天就尝试在您自己的演示文稿中实施此解决方案！
 
 ## 常见问题解答部分
-1. **我如何知道 EffectType 是否是别名？**
-   - 查看 Aspose.Slides 文档以获取与每个相关的别名列表 `EffectType`。
-2. **我可以将任何版本的 .NET 与 Aspose.Slides 一起使用吗？**
-   - 是的，但请通过检查文档中的具体要求来确保兼容性。
-3. **如果我的别名比较没有按预期工作怎么办？**
-   - 验证您的 Aspose.Slides 库是否是最新的并且配置正确。
-4. **如何获得高级功能的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求专家的指导。
-5. **使用多个别名会对性能产生影响吗？**
-   - 别名的使用本身不会影响性能；但是，请优化代码和资源管理以保持效率。
+
+**我如何知道 EffectType 是否是别名？**  
+查看 Aspose.Slides 文档以获取与每个相关的别名列表 `EffectType`。
+
+**我可以将任何版本的 .NET 与 Aspose.Slides 一起使用吗？**  
+是的，但请通过检查文档中的具体要求来确保兼容性。
+
+**如果我的别名比较没有按预期工作怎么办？**  
+验证您的 Aspose.Slides 库是否是最新的并且配置正确。
+
+**如何获得高级功能的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求专家的指导。
+
+**使用多个别名会对性能产生影响吗？**  
+别名的使用本身不会影响性能；但是，请优化代码和资源管理以保持效率。
 
 ## 资源
 - **文档：** [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)

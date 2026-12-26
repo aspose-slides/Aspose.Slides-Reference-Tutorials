@@ -113,16 +113,21 @@ Mostanra már alaposan el kell ismerned, hogyan távolíthatsz el diákat az ind
 **Cselekvésre ösztönzés:** Alkalmazd ezt a megoldást a következő projektedben a PowerPoint szerkesztés egyszerűsítése érdekében!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides Pythont?**
-   - Használat `pip install aspose.slides` hogy hozzáadja a könyvtárat a környezetéhez.
-2. **Eltávolíthatok egyszerre több diát?**
-   - Jelenleg fel kell hívnia a `remove_at()` minden diához külön-külön, indexszel.
-3. **Mi van, ha megpróbálok eltávolítani egy nem létező diaindexet?**
-   - Hiba léphet fel; győződjön meg róla, hogy az indexek a meglévő tartományon belül vannak.
-4. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a részletekért.
-5. **Hol találok további információt az Aspose.Slides funkcióiról?**
-   - Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/).
+
+**Hogyan telepíthetem az Aspose.Slides Pythont?**  
+Használat `pip install aspose.slides` hogy hozzáadja a könyvtárat a környezetéhez.
+
+**Eltávolíthatok egyszerre több diát?**  
+Jelenleg fel kell hívnia a `remove_at()` minden diához külön-külön, indexszel.
+
+**Mi van, ha megpróbálok eltávolítani egy nem létező diaindexet?**  
+Hiba léphet fel; győződjön meg róla, hogy az indexek a meglévő tartományon belül vannak.
+
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a részletekért.
+
+**Hol találok további információt az Aspose.Slides funkcióiról?**  
+Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - Dokumentáció: [Hivatalos Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

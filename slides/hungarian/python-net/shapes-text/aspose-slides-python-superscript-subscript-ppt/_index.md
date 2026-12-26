@@ -165,16 +165,20 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb funkcióit is me
 
 ## GYIK szekció
 
-1. **Hogyan tudom helyesen beállítani a escapement értékeket?**
-   - Felső index: Pozitív értékek (pl. 30). Alsó index: Negatív értékek (pl. -25).
-2. **Hozzáadhatok egynél több felső vagy alsó indexet egyetlen bekezdésben?**
-   - Igen, hozz létre többet `Portion` objektumok ugyanazon bekezdésen belül.
-3. **Milyen gyakori problémák vannak az Aspose.Slides Python integrációjával?**
-   - Győződjön meg arról, hogy a környezete megfelelően van konfigurálva, és hogy kompatibilis függvénytár-verziókat használ.
-4. **Hogyan licencelhetem az Aspose.Slides Pythonhoz való felhasználását egy kereskedelmi projektben?**
-   - Kereskedelmi licenc beszerzéséhez látogassa meg a vásárlási oldalt: [Licenc vásárlása](https://purchase.aspose.com/buy).
-5. **Mi van, ha hibákba ütközöm a prezentációk mentése közben?**
-   - Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
+**Hogyan tudom helyesen beállítani a escapement értékeket?**  
+Felső index: Pozitív értékek (pl. 30). Alsó index: Negatív értékek (pl. -25).
+
+**Hozzáadhatok egynél több felső vagy alsó indexet egyetlen bekezdésben?**  
+Igen, hozz létre többet `Portion` objektumok ugyanazon bekezdésen belül.
+
+**Milyen gyakori problémák vannak az Aspose.Slides Python integrációjával?**  
+Győződjön meg arról, hogy a környezete megfelelően van konfigurálva, és hogy kompatibilis függvénytár-verziókat használ.
+
+**Hogyan licencelhetem az Aspose.Slides Pythonhoz való felhasználását egy kereskedelmi projektben?**  
+Kereskedelmi licenc beszerzéséhez látogassa meg a vásárlási oldalt: [Licenc vásárlása](https://purchase.aspose.com/buy).
+
+**Mi van, ha hibákba ütközöm a prezentációk mentése közben?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
 
 ## Erőforrás
 

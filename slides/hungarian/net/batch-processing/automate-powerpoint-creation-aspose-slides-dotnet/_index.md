@@ -153,20 +153,20 @@ Most már felfedezted, hogyan automatizálhatod a könyvtárak és PowerPoint-be
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides elsődleges felhasználási módja .NET-ben?**
-   - PowerPoint-bemutatók programozott létrehozására, módosítására és konvertálására szolgál.
+**Mi az Aspose.Slides elsődleges felhasználási módja .NET-ben?**  
+PowerPoint-bemutatók programozott létrehozására, módosítására és konvertálására szolgál.
 
-2. **Hogyan tudom ellenőrizni, hogy létezik-e egy könyvtár C#-ban?**
-   - Használat `Directory.Exists(path)` hogy ellenőrizze a könyvtár létezését.
+**Hogyan tudom ellenőrizni, hogy létezik-e egy könyvtár C#-ban?**  
+Használat `Directory.Exists(path)` hogy ellenőrizze a könyvtár létezését.
 
-3. **Hozzáadhatok téglalapokon kívül más alakzatokat is?**
-   - Igen, az Aspose.Slides különféle alakzatokat támogat, például ellipsziseket és vonalakat.
+**Hozzáadhatok téglalapokon kívül más alakzatokat is?**  
+Igen, az Aspose.Slides különféle alakzatokat támogat, például ellipsziseket és vonalakat.
 
-4. **Mi a különbség a prezentációk PPTX és PDF formátumban történő mentése között?**
-   - A PPTX megőrzi a diaanimációkat és az átmeneteket, míg a PDF-ek statikusak, de univerzálisan megtekinthetők.
+**Mi a különbség a prezentációk PPTX és PDF formátumban történő mentése között?**  
+A PPTX megőrzi a diaanimációkat és az átmeneteket, míg a PDF-ek statikusak, de univerzálisan megtekinthetők.
 
-5. **Hogyan kezelhetem a memóriakezelést az Aspose.Slides segítségével?**
-   - Használat `using` utasítások az objektumok automatikus eltávolítására, amikor már nincs rájuk szükség.
+**Hogyan kezelhetem a memóriakezelést az Aspose.Slides segítségével?**  
+Használat `using` utasítások az objektumok automatikus eltávolítására, amikor már nincs rájuk szükség.
 
 ## Erőforrás
 

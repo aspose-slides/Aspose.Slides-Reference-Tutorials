@@ -131,20 +131,20 @@ Esplora altre funzionalità di Aspose.Slides o integra questa funzionalità nei 
 
 ## Sezione FAQ
 
-1. **Cos'è SVG e perché utilizzarlo nelle presentazioni?**
-   - SVG è l'acronimo di Scalable Vector Graphics, ideale per la grafica web di alta qualità grazie alla sua scalabilità senza perdita di qualità.
+**Cos'è SVG e perché utilizzarlo nelle presentazioni?**  
+SVG è l'acronimo di Scalable Vector Graphics, ideale per la grafica web di alta qualità grazie alla sua scalabilità senza perdita di qualità.
 
-2. **Come faccio a gestire il rendering di più diapositive contemporaneamente?**
-   - Utilizza i cicli per scorrere ogni diapositiva della presentazione, applicando lo stesso `SVGOptions`.
+**Come faccio a gestire il rendering di più diapositive contemporaneamente?**  
+Utilizza i cicli per scorrere ogni diapositiva della presentazione, applicando lo stesso `SVGOptions`.
 
-3. **Posso modificare altre proprietà della forma durante la conversione SVG?**
-   - Aspose.Slides offre numerose opzioni per personalizzare le forme, oltre alla semplice rotazione e dimensione della cornice.
+**Posso modificare altre proprietà della forma durante la conversione SVG?**  
+Aspose.Slides offre numerose opzioni per personalizzare le forme, oltre alla semplice rotazione e dimensione della cornice.
 
-4. **Quali sono i problemi più comuni durante il rendering di SVG con Aspose.Slides?**
-   - Problemi comuni includono percorsi di file errati o tipi di forma non supportati. Assicurati che il tuo codice li gestisca correttamente.
+**Quali sono i problemi più comuni durante il rendering di SVG con Aspose.Slides?**  
+Problemi comuni includono percorsi di file errati o tipi di forma non supportati. Assicurati che il tuo codice li gestisca correttamente.
 
-5. **Come posso ottimizzare le prestazioni quando lavoro con presentazioni di grandi dimensioni?**
-   - Ottimizza elaborando le diapositive in batch e garantendo una gestione efficiente della memoria mediante la corretta eliminazione degli oggetti.
+**Come posso ottimizzare le prestazioni quando lavoro con presentazioni di grandi dimensioni?**  
+Ottimizza elaborando le diapositive in batch e garantendo una gestione efficiente della memoria mediante la corretta eliminazione degli oggetti.
 
 ## Risorse
 

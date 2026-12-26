@@ -166,16 +166,21 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\VideoTrimmingOutput.pptx", Aspose.Slides.Expor
 下一步：探索 Aspose.Slides 的更多功能，如幻灯片过渡或动画，以进一步丰富您的演示文稿！
 
 ## 常见问题解答部分
-1. **我可以使用 Aspose.Slides 来使用不同的视频格式吗？**
-   是的，Aspose.Slides 支持多种视频格式，包括 MP4 和 AVI。
-2. **我如何处理大型团队的许可？**
-   从 Aspose 购买批量许可证以覆盖您组织中的多个用户。
-3. **我的演示文稿文件太大怎么办？**
-   在嵌入媒体文件之前对其进行优化，并考虑将演示文稿分成更小的部分。
-4. **我可以对多张幻灯片自动执行此过程吗？**
-   是的，您可以循环浏览幻灯片集合以通过编程方式应用视频帧。
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   访问 [Aspose的官方文档](https://reference.aspose.com/slides/net/) 和社区论坛以获得额外支持。
+
+**我可以使用 Aspose.Slides 来使用不同的视频格式吗？**  
+是的，Aspose.Slides 支持多种视频格式，包括 MP4 和 AVI。
+
+**我如何处理大型团队的许可？**  
+从 Aspose 购买批量许可证以覆盖您组织中的多个用户。
+
+**我的演示文稿文件太大怎么办？**  
+在嵌入媒体文件之前对其进行优化，并考虑将演示文稿分成更小的部分。
+
+**我可以对多张幻灯片自动执行此过程吗？**  
+是的，您可以循环浏览幻灯片集合以通过编程方式应用视频帧。
+
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问 [Aspose的官方文档](https://reference.aspose.com/slides/net/) 和社区论坛以获得额外支持。
 
 ## 资源
 - **文档**： [Aspose Slides .NET 文档](https://reference.aspose.com/slides/net/)

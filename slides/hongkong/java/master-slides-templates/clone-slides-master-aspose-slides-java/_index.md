@@ -154,16 +154,21 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 準備好嘗試實施該解決方案了嗎？從今天開始在您的專案中設定 Aspose.Slides！
 
 ## 常見問題部分
-1. **Aspose.Slides 所需的最低 Java 版本是多少？**
-   - Aspose.Slides for Java 需要 JDK 7 或更高版本。
-2. **我可以一次克隆多張投影片嗎？**
-   - 是的，您可以循環瀏覽幻燈片集合併根據需要複製每個幻燈片。
-3. **如何處理克隆過程中的異常？**
-   - 將您的程式碼包裝在 try-catch 區塊中，以便優雅地管理潛在錯誤。
-4. **我可以複製的投影片數量有限制嗎？**
-   - 唯一的限制是系統可用的記憶體；更大的演示需要更多的資源。
-5. **Aspose.Slides 可以用於商業用途嗎？**
-   - 是的，在獲得 Aspose 的商業許可後。
+
+**Aspose.Slides 所需的最低 Java 版本是多少？**  
+Aspose.Slides for Java 需要 JDK 7 或更高版本。
+
+**我可以一次克隆多張投影片嗎？**  
+是的，您可以循環瀏覽幻燈片集合併根據需要複製每個幻燈片。
+
+**如何處理克隆過程中的異常？**  
+將您的程式碼包裝在 try-catch 區塊中，以便優雅地管理潛在錯誤。
+
+**我可以複製的投影片數量有限制嗎？**  
+唯一的限制是系統可用的記憶體；更大的演示需要更多的資源。
+
+**Aspose.Slides 可以用於商業用途嗎？**  
+是的，在獲得 Aspose 的商業許可後。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

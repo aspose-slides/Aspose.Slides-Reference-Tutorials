@@ -130,20 +130,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hämtar och a
 Redo att dyka djupare? Försök att implementera dessa tekniker i ditt nästa PowerPoint-projekt!
 
 ## FAQ-sektion
-1. **Vad är en tillfällig licens för Aspose.Slides?**
-   - En tillfällig licens låter dig använda Aspose.Slides utan utvärderingsbegränsningar under en viss period.
-  
-2. **Hur felsöker jag om ingen kameradata hämtas?**
-   - Se till att formen har 3D-effekter tillämpade och att dina index korrekt refererar till befintliga bilder och former.
 
-3. **Kan jag hämta kameradata från alla diabilder samtidigt?**
-   - Ja, du kan iterera genom varje bild för att extrahera kameraegenskaper för varje tillämplig form.
+**Vad är en tillfällig licens för Aspose.Slides?**  
+En tillfällig licens låter dig använda Aspose.Slides utan utvärderingsbegränsningar under en viss period.
 
-4. **Vilka är några bästa metoder när man använder Aspose.Slides?**
-   - Hantera alltid minne effektivt genom att kassera presentationsobjekt och hantera undantag på ett elegant sätt.
+**Hur felsöker jag om ingen kameradata hämtas?**  
+Se till att formen har 3D-effekter tillämpade och att dina index korrekt refererar till befintliga bilder och former.
 
-5. **Hur förbättrar förståelse av effektiv 3D-data presentationer?**
-   - Det låter dig förfina animationer och säkerställa att de överensstämmer med dina mål för visuell berättande.
+**Kan jag hämta kameradata från alla diabilder samtidigt?**  
+Ja, du kan iterera genom varje bild för att extrahera kameraegenskaper för varje tillämplig form.
+
+**Vilka är några bästa metoder när man använder Aspose.Slides?**  
+Hantera alltid minne effektivt genom att kassera presentationsobjekt och hantera undantag på ett elegant sätt.
+
+**Hur förbättrar förståelse av effektiv 3D-data presentationer?**  
+Det låter dig förfina animationer och säkerställa att de överensstämmer med dina mål för visuell berättande.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

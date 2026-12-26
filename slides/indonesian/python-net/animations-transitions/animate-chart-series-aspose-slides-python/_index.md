@@ -146,16 +146,20 @@ Jelajahi fitur Aspose.Slides lainnya untuk menyesuaikan presentasi Anda lebih la
 
 ## Bagian FAQ
 
-1. **Apa versi Python terbaik untuk menggunakan Aspose.Slides?**
-   - Python 3.6 atau yang lebih baru direkomendasikan untuk kompatibilitas.
-2. **Bisakah saya menganimasikan bagan dalam file PowerPoint yang ada?**
-   - Ya, Anda dapat memuat dan memodifikasi presentasi yang ada seperti yang ditunjukkan dalam tutorial ini.
-3. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
-   - Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) atau membeli lisensi penuh dari situs mereka.
-4. **Bagaimana jika bagan saya bukan bentuk pertama pada slide?**
-   - Sesuaikan `shapes` indeks untuk menargetkan bagan spesifik Anda.
-5. **Bagaimana cara menangani kesalahan selama animasi?**
-   - Pastikan jalur dan indeks Anda benar, dan lihat dokumentasi Aspose untuk kiat pemecahan masalah.
+**Apa versi Python terbaik untuk menggunakan Aspose.Slides?**  
+Python 3.6 atau yang lebih baru direkomendasikan untuk kompatibilitas.
+
+**Bisakah saya menganimasikan bagan dalam file PowerPoint yang ada?**  
+Ya, Anda dapat memuat dan memodifikasi presentasi yang ada seperti yang ditunjukkan dalam tutorial ini.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) atau membeli lisensi penuh dari situs mereka.
+
+**Bagaimana jika bagan saya bukan bentuk pertama pada slide?**  
+Sesuaikan `shapes` indeks untuk menargetkan bagan spesifik Anda.
+
+**Bagaimana cara menangani kesalahan selama animasi?**  
+Pastikan jalur dan indeks Anda benar, dan lihat dokumentasi Aspose untuk kiat pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

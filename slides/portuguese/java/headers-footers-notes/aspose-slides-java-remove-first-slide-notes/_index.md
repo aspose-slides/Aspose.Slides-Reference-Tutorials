@@ -129,16 +129,21 @@ Agora você aprendeu a remover notas do primeiro slide usando o Aspose.Slides pa
 Os próximos passos incluem explorar outros recursos do Aspose.Slides, como adicionar animações ou personalizar layouts de slides programaticamente. Experimente implementar esta solução no seu próximo projeto para otimizar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que acontece se eu encontrar um erro "arquivo não encontrado"?**
-   - Certifique-se de que o caminho do arquivo esteja correto e acessível.
-2. **Como lidar com slides sem notas?**
-   - Verifique se `getNotesSlideManager()` retorna nulo antes de chamar `removeNotesSlide()`.
-3. **Esse método pode ser usado para todos os tipos de slides?**
-   - Sim, desde que o slide tenha um slide de notas associado a ele.
-4. **Quais versões do Java são compatíveis?**
-   - O JDK 16 é recomendado pela Aspose, mas verifique a documentação para outras versões suportadas.
-5. **Como posso estender esse recurso para vários slides?**
-   - Percorra todos os slides usando `presentation.getSlides()` e aplicar a mesma lógica.
+
+**O que acontece se eu encontrar um erro "arquivo não encontrado"?**  
+Certifique-se de que o caminho do arquivo esteja correto e acessível.
+
+**Como lidar com slides sem notas?**  
+Verifique se `getNotesSlideManager()` retorna nulo antes de chamar `removeNotesSlide()`.
+
+**Esse método pode ser usado para todos os tipos de slides?**  
+Sim, desde que o slide tenha um slide de notas associado a ele.
+
+**Quais versões do Java são compatíveis?**  
+O JDK 16 é recomendado pela Aspose, mas verifique a documentação para outras versões suportadas.
+
+**Como posso estender esse recurso para vários slides?**  
+Percorra todos os slides usando `presentation.getSlides()` e aplicar a mesma lógica.
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -131,16 +131,22 @@ Mengikuti pedoman ini memastikan operasi lancar dan penggunaan sumber daya efisi
 Anda kini siap menerapkan efek rotasi 3D yang memikat menggunakan Aspose.Slides untuk .NET. Bereksperimenlah dengan berbagai bentuk, sudut kamera, dan pengaturan pencahayaan untuk menyempurnakan presentasi Anda secara kreatif. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan teknik-teknik ini ke dalam proyek yang lebih besar atau menggabungkannya dengan fitur-fitur lain yang ditawarkan oleh Aspose.Slides.
 **Langkah Berikutnya**: Cobalah menerapkan efek ini dalam proyek contoh atau jelajahi fungsionalitas tambahan pada pustaka Aspose.Slides.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang tangguh untuk mengelola dan memanipulasi presentasi PowerPoint dalam aplikasi .NET.
-2. **Bagaimana cara memulai dengan efek 3D di Aspose.Slides?**
-   - Instal paket, atur lingkungan presentasi Anda, dan ikuti panduan ini untuk menerapkan rotasi 3D.
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, mulailah dengan versi uji coba untuk menguji kemampuannya sebelum membeli.
-4. **Apa saja penggunaan umum efek 3D dalam presentasi?**
-   - Tingkatkan daya tarik visual, tunjukkan produk, dan buat konten pendidikan yang interaktif.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang tangguh untuk mengelola dan memanipulasi presentasi PowerPoint dalam aplikasi .NET.
+
+**Bagaimana cara memulai dengan efek 3D di Aspose.Slides?**  
+Instal paket, atur lingkungan presentasi Anda, dan ikuti panduan ini untuk menerapkan rotasi 3D.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, mulailah dengan versi uji coba untuk menguji kemampuannya sebelum membeli.
+
+**Apa saja penggunaan umum efek 3D dalam presentasi?**  
+Tingkatkan daya tarik visual, tunjukkan produk, dan buat konten pendidikan yang interaktif.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
+
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Situs referensi Aspose](https://reference.aspose.com/slides/net/).
 - **Unduh**:Akses versi terbaru dari [Aspose merilis](https://releases.aspose.com/slides/net/).

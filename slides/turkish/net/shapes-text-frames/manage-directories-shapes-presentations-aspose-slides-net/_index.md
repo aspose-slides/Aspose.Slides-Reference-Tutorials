@@ -145,20 +145,20 @@ Uygulamalarınızı geliştirmeye hazır mısınız? Bu çözümleri bugün uygu
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-2. **Aspose.Slides'ı ticari bir projede kullanabilir miyim?**
-   - Evet, geçerli bir lisans satın aldıktan sonra [Satın Alma Sayfası](https://purchase.aspose.com/buy).
+**Aspose.Slides'ı ticari bir projede kullanabilir miyim?**  
+Evet, geçerli bir lisans satın aldıktan sonra [Satın Alma Sayfası](https://purchase.aspose.com/buy).
 
-3. **İzinler nedeniyle dizin oluşturma işlemi başarısız olursa ne olur?**
-   - Uygulamanızın hedef yol için gerekli dosya sistemi izinlerine sahip olduğundan emin olun.
+**İzinler nedeniyle dizin oluşturma işlemi başarısız olursa ne olur?**  
+Uygulamanızın hedef yol için gerekli dosya sistemi izinlerine sahip olduğundan emin olun.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynakları yönetmek ve bellek kullanımını optimize etmek için Aspose.Slides'ın yerleşik yöntemlerini kullanın.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynakları yönetmek ve bellek kullanımını optimize etmek için Aspose.Slides'ın yerleşik yöntemlerini kullanın.
 
-5. **Tek bir sunuma birden fazla görseli şekil olarak eklemek mümkün müdür?**
-   - Kesinlikle! Resim koleksiyonunuz üzerinde yineleme yapın ve her resim için aynı mantığı uygulayın.
+**Tek bir sunuma birden fazla görseli şekil olarak eklemek mümkün müdür?**  
+Kesinlikle! Resim koleksiyonunuz üzerinde yineleme yapın ve her resim için aynı mantığı uygulayın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET API Başvurusu](https://reference.aspose.com/slides/net/)

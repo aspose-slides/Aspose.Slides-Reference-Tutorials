@@ -103,20 +103,21 @@ Aspose.Slides for Python kullanarak PowerPoint sunumlarını HTML5 formatına d�
 Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmek veya bu işlevselliği daha büyük uygulamalara entegre etmek yer alabilir.
 
 ## SSS Bölümü
-1. **HTML5 Nedir?**  
-   HTML5, web üzerinde içerik yapılandırmak ve sunmak için kullanılan, multimedya öğelerini doğal olarak destekleyen bir işaretleme dilidir.
 
-2. **Dönüştürme sırasında animasyonları özelleştirebilir miyim?**  
-   Evet, animasyon ayarlarını kullanarak yapılandırın `html5_options` Aspose.Slides'da.
+**HTML5 Nedir?**  
+HTML5, web üzerinde içerik yapılandırmak ve sunmak için kullanılan, multimedya öğelerini doğal olarak destekleyen bir işaretleme dilidir.
 
-3. **Animasyonsuz sunumları dönüştürmek mümkün müdür?**  
-   Kesinlikle ikisini de ayarla `animate_shapes` Ve `animate_transitions` ile `False`.
+**Dönüştürme sırasında animasyonları özelleştirebilir miyim?**  
+Evet, animasyon ayarlarını kullanarak yapılandırın `html5_options` Aspose.Slides'da.
 
-4. **Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**  
-   Dizin yollarınızı kontrol edin ve giriş dosyasının erişilebilir ve doğru biçimlendirilmiş olduğundan emin olun.
+**Animasyonsuz sunumları dönüştürmek mümkün müdür?**  
+Kesinlikle ikisini de ayarla `animate_shapes` Ve `animate_transitions` ile `False`.
 
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
-   Performans için daha küçük gruplar halinde dönüştürerek veya animasyon ayarlarını düzenleyerek bellek kullanımını optimize edin.
+**Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**  
+Dizin yollarınızı kontrol edin ve giriş dosyasının erişilebilir ve doğru biçimlendirilmiş olduğundan emin olun.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performans için daha küçük gruplar halinde dönüştürerek veya animasyon ayarlarını düzenleyerek bellek kullanımını optimize edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -209,16 +209,20 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 
 ## 常見問題部分
 
-1. **我可以將它與其他軟體創建的簡報一起使用嗎？**
-   - 是的，Aspose.Slides 支援所有主要的 PowerPoint 文件格式。
-2. **如何處理來自同一作者的多條評論？**
-   - 使用 `add_author` 有效管理不同作者的評論的方法。
-3. **如果我的簡報很大怎麼辦？**
-   - 考慮優化腳本以提高效能並有效處理記憶體。
-4. **有沒有辦法將這些評論匯出到 PowerPoint 之外？**
-   - Aspose.Slides 可以與其他系統集成，以程式設計方式提取評論資料。
-5. **如何解決此庫的常見問題？**
-   - 諮詢 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 以獲得指導和故障排除提示。
+**我可以將它與其他軟體創建的簡報一起使用嗎？**  
+是的，Aspose.Slides 支援所有主要的 PowerPoint 文件格式。
+
+**如何處理來自同一作者的多條評論？**  
+使用 `add_author` 有效管理不同作者的評論的方法。
+
+**如果我的簡報很大怎麼辦？**  
+考慮優化腳本以提高效能並有效處理記憶體。
+
+**有沒有辦法將這些評論匯出到 PowerPoint 之外？**  
+Aspose.Slides 可以與其他系統集成，以程式設計方式提取評論資料。
+
+**如何解決此庫的常見問題？**  
+諮詢 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 以獲得指導和故障排除提示。
 
 ## 資源
 

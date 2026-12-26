@@ -133,16 +133,21 @@ Seguindo este guia, você aprendeu a criar um mapa interativo no PowerPoint usan
 Pronto para levar suas apresentações para o próximo nível? Comece a implementar mapas gráficos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides para .NET?**
-   - É uma biblioteca poderosa para criar e manipular apresentações do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Você pode começar com um teste gratuito para avaliar seus recursos.
-3. **Como adiciono pontos de dados a um gráfico de mapa?**
-   - Utilize o `ChartDataWorkbook` objeto para associar pontos de dados com entidades geográficas em sua série.
-4. **Quais são alguns problemas comuns ao criar gráficos?**
-   - Certifique-se de ter dados precisos e verifique se há referências ausentes ou configurações incorretas no seu código.
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visite o [documentação oficial](https://reference.aspose.com/slides/net/) para guias abrangentes e referências de API.
+
+**Para que é usado o Aspose.Slides para .NET?**  
+É uma biblioteca poderosa para criar e manipular apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Você pode começar com um teste gratuito para avaliar seus recursos.
+
+**Como adiciono pontos de dados a um gráfico de mapa?**  
+Utilize o `ChartDataWorkbook` objeto para associar pontos de dados com entidades geográficas em sua série.
+
+**Quais são alguns problemas comuns ao criar gráficos?**  
+Certifique-se de ter dados precisos e verifique se há referências ausentes ou configurações incorretas no seu código.
+
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visite o [documentação oficial](https://reference.aspose.com/slides/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/slides/net/

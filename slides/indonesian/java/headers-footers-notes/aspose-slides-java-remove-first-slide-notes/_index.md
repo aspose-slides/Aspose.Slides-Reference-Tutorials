@@ -129,16 +129,21 @@ Anda kini telah mempelajari cara menghapus catatan slide dari slide pertama meng
 Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Slides lainnya, seperti menambahkan animasi atau menyesuaikan tata letak slide secara terprogram. Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk menyederhanakan alur kerja Anda!
 
 ## Bagian FAQ
-1. **Bagaimana jika saya mengalami kesalahan "file tidak ditemukan"?**
-   - Pastikan jalur berkas benar dan dapat diakses.
-2. **Bagaimana cara menangani slide tanpa catatan?**
-   - Periksa apakah `getNotesSlideManager()` mengembalikan null sebelum memanggil `removeNotesSlide()`.
-3. **Bisakah metode ini digunakan untuk semua jenis slide?**
-   - Ya, asalkan slide tersebut memiliki slide catatan yang terkait dengannya.
-4. **Versi Java apa yang kompatibel?**
-   - JDK 16 direkomendasikan oleh Aspose, tetapi periksa dokumentasi mereka untuk versi lain yang didukung.
-5. **Bagaimana saya dapat memperluas fitur ini ke beberapa slide?**
-   - Ulangi semua slide menggunakan `presentation.getSlides()` dan menerapkan logika yang sama.
+
+**Bagaimana jika saya mengalami kesalahan "file tidak ditemukan"?**  
+Pastikan jalur berkas benar dan dapat diakses.
+
+**Bagaimana cara menangani slide tanpa catatan?**  
+Periksa apakah `getNotesSlideManager()` mengembalikan null sebelum memanggil `removeNotesSlide()`.
+
+**Bisakah metode ini digunakan untuk semua jenis slide?**  
+Ya, asalkan slide tersebut memiliki slide catatan yang terkait dengannya.
+
+**Versi Java apa yang kompatibel?**  
+JDK 16 direkomendasikan oleh Aspose, tetapi periksa dokumentasi mereka untuk versi lain yang didukung.
+
+**Bagaimana saya dapat memperluas fitur ini ke beberapa slide?**  
+Ulangi semua slide menggunakan `presentation.getSlides()` dan menerapkan logika yang sama.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -160,20 +160,20 @@ Möchten Sie Ihre Fähigkeiten erweitern? Entdecken Sie weitere Funktionen im [A
 
 ## FAQ-Bereich
 
-1. **Kann ich PPTX-Dateien direkt in SWF konvertieren?**
-   - Ja, Aspose.Slides unterstützt die nahtlose Konvertierung von PPTX und anderen Formaten in SWF.
+**Kann ich PPTX-Dateien direkt in SWF konvertieren?**  
+Ja, Aspose.Slides unterstützt die nahtlose Konvertierung von PPTX und anderen Formaten in SWF.
 
-2. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**
-   - Stellen Sie sicher, dass .NET auf Ihrem Computer installiert ist, um Aspose.Slides effektiv nutzen zu können.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**  
+Stellen Sie sicher, dass .NET auf Ihrem Computer installiert ist, um Aspose.Slides effektiv nutzen zu können.
 
-3. **Wie behebe ich Konvertierungsfehler?**
-   - Überprüfen Sie Ihren Dateipfad, stellen Sie sicher, dass alle erforderlichen Pakete installiert sind, und lesen Sie die Aspose-Dokumentation für fehlerspezifische Lösungen.
+**Wie behebe ich Konvertierungsfehler?**  
+Überprüfen Sie Ihren Dateipfad, stellen Sie sicher, dass alle erforderlichen Pakete installiert sind, und lesen Sie die Aspose-Dokumentation für fehlerspezifische Lösungen.
 
-4. **Kann ich die Funktionen des SWF-Viewers anpassen?**
-   - Eine begrenzte Anpassung ist zwar möglich über `SwfOptions`, umfangreiche Änderungen erfordern Bearbeitungstools nach der Konvertierung.
+**Kann ich die Funktionen des SWF-Viewers anpassen?**  
+Eine begrenzte Anpassung ist zwar möglich über `SwfOptions`, umfangreiche Änderungen erfordern Bearbeitungstools nach der Konvertierung.
 
-5. **Gibt es eine kostenlose Version von Aspose.Slides?**
-   - Eine kostenlose Testversion und eine temporäre Lizenz sind zu Testzwecken verfügbar unter [Aspose](https://releases.aspose.com/slides/net/).
+**Gibt es eine kostenlose Version von Aspose.Slides?**  
+Eine kostenlose Testversion und eine temporäre Lizenz sind zu Testzwecken verfügbar unter [Aspose](https://releases.aspose.com/slides/net/).
 
 ## Ressourcen
 

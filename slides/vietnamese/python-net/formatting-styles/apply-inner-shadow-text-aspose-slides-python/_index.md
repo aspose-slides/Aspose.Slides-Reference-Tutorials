@@ -120,16 +120,21 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những điều sau để 
 Để khám phá thêm những gì Aspose.Slides cung cấp, hãy cân nhắc thử nghiệm các hiệu ứng và tính năng khác có sẵn trong thư viện.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng nhiều hiệu ứng cho một khung văn bản không?**
-   - Có, Aspose.Slides hỗ trợ áp dụng nhiều hiệu ứng đồng thời để tăng cường hình ảnh cho bài thuyết trình của bạn.
-2. **Làm thế nào để điều chỉnh từng thành phần màu bóng đổ riêng lẻ?**
-   - Sửa đổi `shadow_color` thuộc tính (ví dụ, `.r`, `.g`, `.b`) trực tiếp để kiểm soát màu sắc chính xác.
-3. **Có thể áp dụng những hiệu ứng này hàng loạt trên nhiều slide không?**
-   - Có, lặp lại các bộ sưu tập slide và áp dụng hiệu ứng theo nhu cầu một cách có lập trình.
-4. **Phải làm sao nếu cài đặt Aspose.Slides của tôi không thành công?**
-   - Xác minh cài đặt môi trường Python của bạn và đảm bảo khả năng tương thích với phiên bản thư viện bạn đang cài đặt.
-5. **Làm thế nào tôi có thể đóng góp hoặc đề xuất cải tiến cho Aspose.Slides?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để chia sẻ phản hồi hoặc đề xuất.
+
+**Tôi có thể áp dụng nhiều hiệu ứng cho một khung văn bản không?**  
+Có, Aspose.Slides hỗ trợ áp dụng nhiều hiệu ứng đồng thời để tăng cường hình ảnh cho bài thuyết trình của bạn.
+
+**Làm thế nào để điều chỉnh từng thành phần màu bóng đổ riêng lẻ?**  
+Sửa đổi `shadow_color` thuộc tính (ví dụ, `.r`, `.g`, `.b`) trực tiếp để kiểm soát màu sắc chính xác.
+
+**Có thể áp dụng những hiệu ứng này hàng loạt trên nhiều slide không?**  
+Có, lặp lại các bộ sưu tập slide và áp dụng hiệu ứng theo nhu cầu một cách có lập trình.
+
+**Phải làm sao nếu cài đặt Aspose.Slides của tôi không thành công?**  
+Xác minh cài đặt môi trường Python của bạn và đảm bảo khả năng tương thích với phiên bản thư viện bạn đang cài đặt.
+
+**Làm thế nào tôi có thể đóng góp hoặc đề xuất cải tiến cho Aspose.Slides?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để chia sẻ phản hồi hoặc đề xuất.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

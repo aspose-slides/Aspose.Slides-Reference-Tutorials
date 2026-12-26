@@ -139,25 +139,20 @@ Pour explorer davantage les capacités d'Aspose.Slides, envisagez de vous plonge
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une règle de secours de police ?**
-   
-   Une règle de secours de police spécifie les polices alternatives à utiliser lorsqu'une police principale n'est pas disponible pour certains caractères.
+**Qu'est-ce qu'une règle de secours de police ?**  
+Une règle de secours de police spécifie les polices alternatives à utiliser lorsqu'une police principale n'est pas disponible pour certains caractères.
 
-2. **Comment tester mes règles de secours de police ?**
-   
-   Créez des exemples de documents contenant les plages Unicode spécifiques et vérifiez leur rendu sur différentes plates-formes.
+**Comment tester mes règles de secours de police ?**  
+Créez des exemples de documents contenant les plages Unicode spécifiques et vérifiez leur rendu sur différentes plates-formes.
 
-3. **Aspose.Slides peut-il gérer toutes les plages Unicode ?**
-   
-   Oui, mais assurez-vous de mapper chaque plage requise aux polices appropriées.
+**Aspose.Slides peut-il gérer toutes les plages Unicode ?**  
+Oui, mais assurez-vous de mapper chaque plage requise aux polices appropriées.
 
-4. **Que dois-je faire si une police n'est pas disponible ?**
-   
-   Assurez-vous que les règles de secours sont correctement configurées ou incluez les polices nécessaires dans votre package de distribution.
+**Que dois-je faire si une police n'est pas disponible ?**  
+Assurez-vous que les règles de secours sont correctement configurées ou incluez les polices nécessaires dans votre package de distribution.
 
-5. **Existe-t-il une limite au nombre de règles de secours ?**
-   
-   Il n'y a pas de limite stricte, mais des règles excessives peuvent avoir un impact sur les performances et l'utilisation de la mémoire.
+**Existe-t-il une limite au nombre de règles de secours ?**  
+Il n'y a pas de limite stricte, mais des règles excessives peuvent avoir un impact sur les performances et l'utilisation de la mémoire.
 
 ## Ressources
 

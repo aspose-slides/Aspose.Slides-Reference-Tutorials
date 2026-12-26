@@ -165,20 +165,20 @@ Bereit, Ihre Präsentation auf das nächste Level zu bringen? Versuchen Sie noch
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides .NET verwendet?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+**Wofür wird Aspose.Slides .NET verwendet?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
 
-2. **Wie kann ich Aspose.Slides .NET installieren?**
-   - Sie können es wie oben gezeigt über die .NET CLI oder den NuGet-Paket-Manager hinzufügen.
+**Wie kann ich Aspose.Slides .NET installieren?**  
+Sie können es wie oben gezeigt über die .NET CLI oder den NuGet-Paket-Manager hinzufügen.
 
-3. **Kann ich Übergänge auf alle Folien gleichzeitig anwenden?**
-   - Ja, Sie können alle Folien durchlaufen und gewünschte Übergänge programmgesteuert anwenden.
+**Kann ich Übergänge auf alle Folien gleichzeitig anwenden?**  
+Ja, Sie können alle Folien durchlaufen und gewünschte Übergänge programmgesteuert anwenden.
 
-4. **Welche Probleme treten häufig bei Folienübergängen auf?**
-   - Häufige Probleme sind falsche Dateipfade, fehlende Schreibberechtigungen oder inkompatible Übergangstypen für bestimmte Folien.
+**Welche Probleme treten häufig bei Folienübergängen auf?**  
+Häufige Probleme sind falsche Dateipfade, fehlende Schreibberechtigungen oder inkompatible Übergangstypen für bestimmte Folien.
 
-5. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Slides?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

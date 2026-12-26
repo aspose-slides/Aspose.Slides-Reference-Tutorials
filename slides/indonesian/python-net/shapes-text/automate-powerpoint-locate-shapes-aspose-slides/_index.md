@@ -149,16 +149,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menemukan bentuk dalam presentas
 Untuk lebih mengeksplorasi apa yang ditawarkan Aspose.Slides, pertimbangkan untuk mempelajari fitur yang lebih canggih atau mengintegrasikannya dengan sistem lain seperti basis data untuk pembaruan konten yang dinamis. Cobalah menerapkan solusi ini di proyek Anda berikutnya untuk melihat manfaatnya secara langsung!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan fitur ini dengan presentasi yang dibuat di PowerPoint 2019?**
-   - Ya, Aspose.Slides mendukung berbagai versi PowerPoint.
-2. **Bagaimana jika presentasi saya memiliki beberapa slide dengan bentuk yang serupa?**
-   - Perluas fungsi pencarian Anda untuk mengulangi semua slide dan mengumpulkan bentuk yang cocok.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan dengan hanya memproses slide yang diperlukan dan pertimbangkan pembaruan batch.
-4. **Apakah mungkin untuk mengubah teks alternatif suatu bentuk?**
-   - Ya, Anda dapat mengaturnya `shape.alternative_text = "NewText"` setelah menemukan bentuk yang diinginkan.
-5. **Bisakah fitur ini diintegrasikan dengan pustaka Python lainnya?**
-   - Tentu saja! Aspose.Slides bekerja dengan baik bersama pustaka manipulasi data dan penanganan berkas seperti Pandas atau OpenCV.
+
+**Dapatkah saya menggunakan fitur ini dengan presentasi yang dibuat di PowerPoint 2019?**  
+Ya, Aspose.Slides mendukung berbagai versi PowerPoint.
+
+**Bagaimana jika presentasi saya memiliki beberapa slide dengan bentuk yang serupa?**  
+Perluas fungsi pencarian Anda untuk mengulangi semua slide dan mengumpulkan bentuk yang cocok.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan dengan hanya memproses slide yang diperlukan dan pertimbangkan pembaruan batch.
+
+**Apakah mungkin untuk mengubah teks alternatif suatu bentuk?**  
+Ya, Anda dapat mengaturnya `shape.alternative_text = "NewText"` setelah menemukan bentuk yang diinginkan.
+
+**Bisakah fitur ini diintegrasikan dengan pustaka Python lainnya?**  
+Tentu saja! Aspose.Slides bekerja dengan baik bersama pustaka manipulasi data dan penanganan berkas seperti Pandas atau OpenCV.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -137,20 +137,21 @@ Ya aprendió a crear miniaturas de formas a partir de presentaciones de PowerPoi
 ¿Listo para implementar esta solución en tus proyectos? ¡Pruébala hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Java usando Gradle?**
-   - Agregue la dependencia como se muestra en la sección de configuración y sincronice su proyecto con los archivos Gradle.
 
-2. **¿Puedo generar miniaturas para múltiples formas en una diapositiva?**
-   - Sí, iterar sobre el `getShapes()` Colección para crear imágenes para cada forma.
+**¿Cómo instalo Aspose.Slides para Java usando Gradle?**  
+Agregue la dependencia como se muestra en la sección de configuración y sincronice su proyecto con los archivos Gradle.
 
-3. **¿En qué formatos de archivo puedo guardar la miniatura?**
-   - Aspose.Slides permite guardar imágenes en varios formatos como PNG, JPEG y BMP.
+**¿Puedo generar miniaturas para múltiples formas en una diapositiva?**  
+Sí, iterar sobre el `getShapes()` Colección para crear imágenes para cada forma.
 
-4. **¿Cómo manejo diapositivas sin formas?**
-   - Compruebe si una diapositiva tiene alguna forma antes de intentar generar miniaturas.
+**¿En qué formatos de archivo puedo guardar la miniatura?**  
+Aspose.Slides permite guardar imágenes en varios formatos como PNG, JPEG y BMP.
 
-5. **¿Es posible ajustar la calidad de la miniatura generada?**
-   - Sí, puede especificar dimensiones y configuraciones de compresión en el `save()` parámetros del método.
+**¿Cómo manejo diapositivas sin formas?**  
+Compruebe si una diapositiva tiene alguna forma antes de intentar generar miniaturas.
+
+**¿Es posible ajustar la calidad de la miniatura generada?**  
+Sí, puede especificar dimensiones y configuraciones de compresión en el `save()` parámetros del método.
 
 ## Recursos
 - [Documentación de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

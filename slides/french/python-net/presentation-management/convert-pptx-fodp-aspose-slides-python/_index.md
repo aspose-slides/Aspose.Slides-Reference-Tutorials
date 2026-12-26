@@ -131,20 +131,20 @@ Vous avez appris à convertir des fichiers entre les formats PPTX et FODP avec A
 
 ## Section FAQ
 
-1. **Qu'est-ce que le FODP ?**
-   - Fluent Open Document Presentation (FODP) est un format de document ouvert pour les présentations, similaire à .pptx mais plus compatible avec les plateformes open source.
+**Qu'est-ce que le FODP ?**  
+Fluent Open Document Presentation (FODP) est un format de document ouvert pour les présentations, similaire à .pptx mais plus compatible avec les plateformes open source.
 
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, vous pouvez commencer par l'essai gratuit pour explorer les fonctionnalités de base.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, vous pouvez commencer par l'essai gratuit pour explorer les fonctionnalités de base.
 
-3. **Est-il possible de convertir d’autres formats de présentation à l’aide d’Aspose.Slides ?**
-   - En effet, Aspose.Slides prend en charge différents formats, notamment les conversions PDF et d'images.
+**Est-il possible de convertir d’autres formats de présentation à l’aide d’Aspose.Slides ?**  
+En effet, Aspose.Slides prend en charge différents formats, notamment les conversions PDF et d'images.
 
-4. **Comment résoudre les erreurs de conversion ?**
-   - Assurez-vous que les chemins d'accès sont corrects et que vous disposez des autorisations nécessaires pour les opérations sur les fichiers. Consultez les journaux d'erreurs fournis par Python pour plus de détails.
+**Comment résoudre les erreurs de conversion ?**  
+Assurez-vous que les chemins d'accès sont corrects et que vous disposez des autorisations nécessaires pour les opérations sur les fichiers. Consultez les journaux d'erreurs fournis par Python pour plus de détails.
 
-5. **Que faire si j’ai besoin de convertir des présentations en masse ?**
-   - Vous pouvez parcourir des répertoires contenant plusieurs fichiers PPTX et appliquer la même logique de conversion par programmation.
+**Que faire si j’ai besoin de convertir des présentations en masse ?**  
+Vous pouvez parcourir des répertoires contenant plusieurs fichiers PPTX et appliquer la même logique de conversion par programmation.
 
 ## Ressources
 

@@ -119,16 +119,21 @@ Explore mais experimentando outros recursos oferecidos pelo Aspose.Slides, como 
 Pronto para aplicar o que aprendeu? Comece a implementar essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como adiciono um novo estilo de fonte?**
-   - Usar `FontData` para especificar a nova família de fontes e aplicá-la às partes, conforme mostrado acima.
-2. **Posso alterar a cor do texto de várias partes de uma só vez?**
-   - Sim, percorra partes de um parágrafo ou slide para aplicar as alterações coletivamente.
-3. **E se minha apresentação não for salva corretamente?**
-   - Verifique se o caminho do arquivo está correto e se você tem permissões de gravação.
-4. **Como lidar com problemas de disponibilidade de fontes?**
-   - Verifique se as fontes estão instaladas no seu sistema; caso contrário, use as opções de fallback no Aspose.Slides.
-5. **Existe uma maneira de visualizar as alterações antes de salvar?**
-   - Embora as visualizações diretas não estejam disponíveis, você pode abrir apresentações manualmente no PowerPoint depois de fazer alterações programáticas para verificá-las.
+
+**Como adiciono um novo estilo de fonte?**  
+Usar `FontData` para especificar a nova família de fontes e aplicá-la às partes, conforme mostrado acima.
+
+**Posso alterar a cor do texto de várias partes de uma só vez?**  
+Sim, percorra partes de um parágrafo ou slide para aplicar as alterações coletivamente.
+
+**E se minha apresentação não for salva corretamente?**  
+Verifique se o caminho do arquivo está correto e se você tem permissões de gravação.
+
+**Como lidar com problemas de disponibilidade de fontes?**  
+Verifique se as fontes estão instaladas no seu sistema; caso contrário, use as opções de fallback no Aspose.Slides.
+
+**Existe uma maneira de visualizar as alterações antes de salvar?**  
+Embora as visualizações diretas não estejam disponíveis, você pode abrir apresentações manualmente no PowerPoint depois de fazer alterações programáticas para verificá-las.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

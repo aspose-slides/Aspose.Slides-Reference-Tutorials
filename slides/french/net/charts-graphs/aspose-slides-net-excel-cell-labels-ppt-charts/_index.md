@@ -127,16 +127,21 @@ En intégrant Aspose.Slides pour .NET, vous pouvez créer des présentations Pow
 Dans une prochaine étape, envisagez d’explorer d’autres types de graphiques et fonctionnalités dans Aspose.Slides pour améliorer davantage vos présentations.
 
 ## Section FAQ
-1. **Comment lier plusieurs cellules de classeur en une seule fois ?**
-   - Vous pouvez parcourir les cellules et attribuer des valeurs de manière séquentielle en utilisant une logique similaire à celle indiquée ci-dessus.
-2. **Puis-je utiliser cette fonctionnalité avec différents types de graphiques ?**
-   - Oui, le processus est similaire pour les autres types de graphiques pris en charge par Aspose.Slides.
-3. **Quelle est la configuration système requise pour exécuter ce code ?**
-   - Assurez-vous que .NET et un IDE compatible sont installés sur votre machine.
-4. **Existe-t-il une limite au nombre de points de données que je peux étiqueter à partir des cellules du classeur ?**
-   - Il n'y a pas de limite explicite, mais les performances peuvent se dégrader avec de très grands ensembles de données.
-5. **Comment résoudre les problèmes de rendu des graphiques ?**
-   - Vérifiez l’intégrité de vos fichiers d’entrée et assurez-vous que tous les chemins sont correctement spécifiés.
+
+**Comment lier plusieurs cellules de classeur en une seule fois ?**  
+Vous pouvez parcourir les cellules et attribuer des valeurs de manière séquentielle en utilisant une logique similaire à celle indiquée ci-dessus.
+
+**Puis-je utiliser cette fonctionnalité avec différents types de graphiques ?**  
+Oui, le processus est similaire pour les autres types de graphiques pris en charge par Aspose.Slides.
+
+**Quelle est la configuration système requise pour exécuter ce code ?**  
+Assurez-vous que .NET et un IDE compatible sont installés sur votre machine.
+
+**Existe-t-il une limite au nombre de points de données que je peux étiqueter à partir des cellules du classeur ?**  
+Il n'y a pas de limite explicite, mais les performances peuvent se dégrader avec de très grands ensembles de données.
+
+**Comment résoudre les problèmes de rendu des graphiques ?**  
+Vérifiez l’intégrité de vos fichiers d’entrée et assurez-vous que tous les chemins sont correctement spécifiés.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

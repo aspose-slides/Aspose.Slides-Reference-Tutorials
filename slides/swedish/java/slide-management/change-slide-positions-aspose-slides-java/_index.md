@@ -146,20 +146,20 @@ Redo att testa det? Börja experimentera med dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Vad händer om jag stöter på ett felmeddelande om filsökvägen?**
-   - Dubbelkolla att dina katalogsökvägar är korrekta och tillgängliga för ditt program.
+**Vad händer om jag stöter på ett felmeddelande om filsökvägen?**  
+Dubbelkolla att dina katalogsökvägar är korrekta och tillgängliga för ditt program.
 
-2. **Kan jag ändra flera bilder samtidigt?**
-   - Ja, loopa igenom bildsamlingen för att justera flera bilder i följd.
+**Kan jag ändra flera bilder samtidigt?**  
+Ja, loopa igenom bildsamlingen för att justera flera bilder i följd.
 
-3. **Hur återställer jag ändringar som gjorts i bildpositioner?**
-   - Spara en säkerhetskopia av din ursprungliga presentation innan du gör ändringar.
+**Hur återställer jag ändringar som gjorts i bildpositioner?**  
+Spara en säkerhetskopia av din ursprungliga presentation innan du gör ändringar.
 
-4. **Vilka alternativ finns det till Aspose.Slides för Java?**
-   - Överväg Apache POI eller JSlideShow, men observera att de kan sakna omfattande funktioner.
+**Vilka alternativ finns det till Aspose.Slides för Java?**  
+Överväg Apache POI eller JSlideShow, men observera att de kan sakna omfattande funktioner.
 
-5. **Är Aspose.Slides gratis att använda?**
-   - Biblioteket erbjuder en testversion med begränsningar; köp krävs för full funktionalitet.
+**Är Aspose.Slides gratis att använda?**  
+Biblioteket erbjuder en testversion med begränsningar; köp krävs för full funktionalitet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

@@ -138,20 +138,20 @@ Mostanra már magabiztosan kell tudnod változtatni a diagramkategóriák színe
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy .NET könyvtár PowerPoint fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához.
+**Mi az Aspose.Slides?**  
+Egy .NET könyvtár PowerPoint fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához.
 
-2. **Módosíthatom egyszerre több adatpont színét?**
-   - Igen, az adatpontokon keresztül iterálva alkalmazza a színváltozásokat egy ciklusban.
+**Módosíthatom egyszerre több adatpont színét?**  
+Igen, az adatpontokon keresztül iterálva alkalmazza a színváltozásokat egy ciklusban.
 
-3. **Vannak-e költségek az Aspose.Slides használatának?**
-   - Ingyenes próbaverzió érhető el; a haladó funkciókhoz azonban licenc vásárlása szükséges.
+**Vannak-e költségek az Aspose.Slides használatának?**  
+Ingyenes próbaverzió érhető el; a haladó funkciókhoz azonban licenc vásárlása szükséges.
 
-4. **Hogyan kezeljem a kivételeket diagramok módosításakor?**
-   - Használj try-catch blokkokat a kódod körül a hibák szabályos kezeléséhez.
+**Hogyan kezeljem a kivételeket diagramok módosításakor?**  
+Használj try-catch blokkokat a kódod körül a hibák szabályos kezeléséhez.
 
-5. **Használható ez a funkció online prezentációkhoz?**
-   - Igen, amennyiben a prezentációs fájl elérhető az alkalmazáskörnyezetben.
+**Használható ez a funkció online prezentációkhoz?**  
+Igen, amennyiben a prezentációs fájl elérhető az alkalmazáskörnyezetben.
 
 ## Erőforrás
 

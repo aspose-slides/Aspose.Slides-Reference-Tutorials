@@ -128,16 +128,21 @@ Quando si gestiscono presentazioni di grandi dimensioni o numerosi SVG, tenere a
 Convertire le immagini SVG in gruppi di forme utilizzando Aspose.Slides per .NET significa raggiungere un nuovo livello di flessibilità nella progettazione delle presentazioni. Questa guida fornisce gli strumenti e le conoscenze necessarie per implementare questa funzionalità in modo efficace. Esplora ulteriori possibilità con Aspose.Slides e migliora ulteriormente le tue presentazioni!
 
 ## Sezione FAQ (H2)
-1. **Cos'è un'immagine SVG?**
-   - SVG è l'acronimo di Scalable Vector Graphics, un formato utilizzato per le immagini vettoriali.
-2. **Posso convertire più SVG in una diapositiva?**
-   - Sì, scorrere ogni PictureFrame contenente un SVG e applicare il processo di conversione.
-3. **Come posso garantire che le forme convertite mantengano la qualità?**
-   - Aspose.Slides conserva i dati vettoriali durante la conversione, garantendo una grafica di alta qualità.
-4. **Esiste un limite al numero di gruppi di forme in una presentazione?**
-   - Non esiste un limite specifico, ma è importante tenere presente l'impatto sulle prestazioni nel caso di presentazioni molto grandi.
-5. **Posso ripristinare le forme convertite in SVG?**
-   - La riconversione richiede una ricreazione manuale, poiché questa funzionalità è unidirezionale ai fini dell'ottimizzazione.
+
+**Cos'è un'immagine SVG?**  
+SVG è l'acronimo di Scalable Vector Graphics, un formato utilizzato per le immagini vettoriali.
+
+**Posso convertire più SVG in una diapositiva?**  
+Sì, scorrere ogni PictureFrame contenente un SVG e applicare il processo di conversione.
+
+**Come posso garantire che le forme convertite mantengano la qualità?**  
+Aspose.Slides conserva i dati vettoriali durante la conversione, garantendo una grafica di alta qualità.
+
+**Esiste un limite al numero di gruppi di forme in una presentazione?**  
+Non esiste un limite specifico, ma è importante tenere presente l'impatto sulle prestazioni nel caso di presentazioni molto grandi.
+
+**Posso ripristinare le forme convertite in SVG?**  
+La riconversione richiede una ricreazione manuale, poiché questa funzionalità è unidirezionale ai fini dell'ottimizzazione.
 
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/).

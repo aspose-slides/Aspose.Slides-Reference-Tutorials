@@ -132,16 +132,21 @@ Seguindo este guia, você aprendeu a remover slides de apresentações do PowerP
 Incentivamos você a colocar essas habilidades em prática e explorar mais sobre o que o Aspose.Slides pode oferecer!
 
 ## Seção de perguntas frequentes
-1. **Posso remover vários slides de uma só vez?**
-   - Sim, ligando `RemoveAt()` em um loop com os índices apropriados.
-2. **Como lidar com exceções ao remover slides?**
-   - Envolva seu código em blocos try-catch para gerenciar possíveis erros com elegância.
-3. **É possível desfazer remoções de slides?**
-   - Embora o Aspose.Slides não suporte o recurso "desfazer", você pode criar cópias de segurança antes de fazer alterações.
-4. **E se o índice estiver fora do intervalo?**
-   - Certifique-se de que seus índices estejam dentro do intervalo válido verificando primeiro o número total de slides.
-5. **Esse método pode ser usado para apresentações grandes?**
-   - Sim, mas considere otimizações de desempenho, como carregar apenas partes necessárias da apresentação ao trabalhar com arquivos muito grandes.
+
+**Posso remover vários slides de uma só vez?**  
+Sim, ligando `RemoveAt()` em um loop com os índices apropriados.
+
+**Como lidar com exceções ao remover slides?**  
+Envolva seu código em blocos try-catch para gerenciar possíveis erros com elegância.
+
+**É possível desfazer remoções de slides?**  
+Embora o Aspose.Slides não suporte o recurso "desfazer", você pode criar cópias de segurança antes de fazer alterações.
+
+**E se o índice estiver fora do intervalo?**  
+Certifique-se de que seus índices estejam dentro do intervalo válido verificando primeiro o número total de slides.
+
+**Esse método pode ser usado para apresentações grandes?**  
+Sim, mas considere otimizações de desempenho, como carregar apenas partes necessárias da apresentação ao trabalhar com arquivos muito grandes.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

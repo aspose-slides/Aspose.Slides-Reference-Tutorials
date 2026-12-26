@@ -151,16 +151,21 @@ Has aprendido a convertir archivos de PowerPoint a XML, cargar presentaciones ex
 ¿Listo para probarlo? ¡Empieza a implementarlo y descubre cómo Aspose.Slides puede optimizar tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides para Python?**
-   - Se utiliza para gestionar archivos de PowerPoint mediante programación, incluida la conversión de formatos y la manipulación de diapositivas.
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, puedes probar la versión de prueba gratuita para explorar sus funciones.
-3. **¿Cómo convierto presentaciones a otros formatos de archivos?**
-   - Utilice el `save` método con diferentes parámetros en el `SaveFormat` clase.
-4. **¿Cuáles son algunos errores comunes al utilizar Aspose.Slides?**
-   - Los problemas comunes incluyen especificaciones de rutas incorrectas y excepciones no controladas durante las operaciones de archivos.
-5. **¿Puedo agregar contenido personalizado a una nueva diapositiva?**
-   - Sí, puedes personalizar las diapositivas agregando formas, texto u otros elementos mediante programación.
+
+**¿Para qué se utiliza Aspose.Slides para Python?**  
+Se utiliza para gestionar archivos de PowerPoint mediante programación, incluida la conversión de formatos y la manipulación de diapositivas.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, puedes probar la versión de prueba gratuita para explorar sus funciones.
+
+**¿Cómo convierto presentaciones a otros formatos de archivos?**  
+Utilice el `save` método con diferentes parámetros en el `SaveFormat` clase.
+
+**¿Cuáles son algunos errores comunes al utilizar Aspose.Slides?**  
+Los problemas comunes incluyen especificaciones de rutas incorrectas y excepciones no controladas durante las operaciones de archivos.
+
+**¿Puedo agregar contenido personalizado a una nueva diapositiva?**  
+Sí, puedes personalizar las diapositivas agregando formas, texto u otros elementos mediante programación.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

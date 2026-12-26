@@ -144,16 +144,21 @@ Pour améliorer vos compétences avec Aspose.Slides, explorez les fonctionnalit�
 **Prochaines étapes :** Implémentez ces techniques dans vos projets, personnalisez les options et partagez vos expériences !
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Slides pour Java ?**
-   - Il automatise les tâches répétitives comme l'ajout de diapositives, améliorant ainsi la productivité.
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez des techniques de gestion de la mémoire et traitez par lots.
-3. **Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**
-   - Oui, il propose des API pour l’intégration dans des applications ou des flux de travail plus volumineux.
-4. **Que se passe-t-il si la création du répertoire échoue ?**
-   - Assurez-vous que votre application dispose des autorisations suffisantes pour créer des répertoires sur le serveur ou la machine locale.
-5. **Une licence est-elle requise pour une utilisation en production ?**
-   - Une licence commerciale est recommandée pour supprimer les limitations et les filigranes dans les environnements de production.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Slides pour Java ?**  
+Il automatise les tâches répétitives comme l'ajout de diapositives, améliorant ainsi la productivité.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des techniques de gestion de la mémoire et traitez par lots.
+
+**Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**  
+Oui, il propose des API pour l’intégration dans des applications ou des flux de travail plus volumineux.
+
+**Que se passe-t-il si la création du répertoire échoue ?**  
+Assurez-vous que votre application dispose des autorisations suffisantes pour créer des répertoires sur le serveur ou la machine locale.
+
+**Une licence est-elle requise pour une utilisation en production ?**  
+Une licence commerciale est recommandée pour supprimer les limitations et les filigranes dans les environnements de production.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -157,20 +157,20 @@ Wir ermutigen Sie, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?** 
-   Verwenden `pip install aspose.slides` um es einfach zu Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es einfach zu Ihrem Projekt hinzuzufügen.
 
-2. **Kann ich die Farbe mehrerer Datenpunkte ändern?**
-   Ja, iterieren Sie über Datenpunkte und wenden Sie ähnliche Anpassungsmethoden an.
+**Kann ich die Farbe mehrerer Datenpunkte ändern?**  
+Ja, iterieren Sie über Datenpunkte und wenden Sie ähnliche Anpassungsmethoden an.
 
-3. **Welche Diagrammtypen können mit Aspose.Slides angepasst werden?**
-   Neben Kreisdiagrammen können auch Balkendiagramme, Liniendiagramme und mehr angepasst werden.
+**Welche Diagrammtypen können mit Aspose.Slides angepasst werden?**  
+Neben Kreisdiagrammen können auch Balkendiagramme, Liniendiagramme und mehr angepasst werden.
 
-4. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**
-   Fordern Sie es an bei der [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Fordern Sie es an bei der [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
 
 ## Ressourcen
 

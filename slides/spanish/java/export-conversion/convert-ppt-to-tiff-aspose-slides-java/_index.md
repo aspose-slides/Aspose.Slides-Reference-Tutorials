@@ -115,16 +115,21 @@ Ya aprendiste a convertir presentaciones de PowerPoint en imágenes TIFF con Asp
 **Próximos pasos**Considere explorar formatos de archivos adicionales compatibles con Aspose.Slides, como conversiones de PDF o imágenes, para ampliar las capacidades de su aplicación.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Es una potente biblioteca que permite a los desarrolladores trabajar con archivos de PowerPoint en aplicaciones Java.
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice técnicas de gestión de memoria como la eliminación de objetos y el procesamiento por lotes para optimizar el rendimiento.
-3. **¿Puedo personalizar la configuración de conversión TIFF?**
-   - Sí, Aspose.Slides ofrece varias opciones de configuración para diferentes requisitos de salida.
-4. **¿Es posible convertir otros formatos de archivos con Aspose.Slides?**
-   - ¡Por supuesto! Explora también la posibilidad de convertir presentaciones a PDF o archivos de imagen.
-5. **¿Dónde puedo encontrar más documentación y soporte?**
-   - Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y foros comunitarios para consultas de soporte.
+
+**¿Qué es Aspose.Slides para Java?**  
+Es una potente biblioteca que permite a los desarrolladores trabajar con archivos de PowerPoint en aplicaciones Java.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice técnicas de gestión de memoria como la eliminación de objetos y el procesamiento por lotes para optimizar el rendimiento.
+
+**¿Puedo personalizar la configuración de conversión TIFF?**  
+Sí, Aspose.Slides ofrece varias opciones de configuración para diferentes requisitos de salida.
+
+**¿Es posible convertir otros formatos de archivos con Aspose.Slides?**  
+¡Por supuesto! Explora también la posibilidad de convertir presentaciones a PDF o archivos de imagen.
+
+**¿Dónde puedo encontrar más documentación y soporte?**  
+Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y foros comunitarios para consultas de soporte.
 
 ## Recursos
 - **Documentación**:Las guías completas y las referencias de API están disponibles en [Sitio oficial de Aspose](https://reference.aspose.com/slides/java/).

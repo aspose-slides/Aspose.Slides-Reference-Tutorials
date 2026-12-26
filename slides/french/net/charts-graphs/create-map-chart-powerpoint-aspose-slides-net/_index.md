@@ -133,16 +133,21 @@ En suivant ce guide, vous avez appris à créer une carte interactive dans Power
 Prêt à donner une nouvelle dimension à vos présentations ? Commencez à utiliser des cartes dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour .NET ?**
-   - C'est une bibliothèque puissante pour créer et manipuler des présentations PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
-3. **Comment ajouter des points de données à un graphique cartographique ?**
-   - Utilisez le `ChartDataWorkbook` objet permettant d'associer des points de données à des entités géographiques de votre série.
-4. **Quels sont les problèmes courants lors de la création de graphiques ?**
-   - Assurez-vous de disposer de données précises et vérifiez les références manquantes ou les configurations incorrectes dans votre code.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/slides/net/) pour des guides complets et des références API.
+
+**À quoi sert Aspose.Slides pour .NET ?**  
+C'est une bibliothèque puissante pour créer et manipuler des présentations PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
+
+**Comment ajouter des points de données à un graphique cartographique ?**  
+Utilisez le `ChartDataWorkbook` objet permettant d'associer des points de données à des entités géographiques de votre série.
+
+**Quels sont les problèmes courants lors de la création de graphiques ?**  
+Assurez-vous de disposer de données précises et vérifiez les références manquantes ou les configurations incorrectes dans votre code.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/slides/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/slides/net/

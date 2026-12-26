@@ -139,16 +139,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan pembuatan, manipulasi, dan pengambilan informasi dari file PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya mengekstrak ID bentuk dari semua slide sekaligus?**
-   - Ya, ulangi lagi `presentation.slides` untuk mengakses setiap slide dan bentuknya.
-4. **Apa saja masalah umum saat mengakses bentuk?**
-   - Pastikan jalur berkas benar, izin ditetapkan, dan dependensi diinstal.
-5. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
-   - Mengunjungi [halaman ini](https://purchase.aspose.com/buy) untuk membeli atau meminta lisensi sementara.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan pembuatan, manipulasi, dan pengambilan informasi dari file PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya mengekstrak ID bentuk dari semua slide sekaligus?**  
+Ya, ulangi lagi `presentation.slides` untuk mengakses setiap slide dan bentuknya.
+
+**Apa saja masalah umum saat mengakses bentuk?**  
+Pastikan jalur berkas benar, izin ditetapkan, dan dependensi diinstal.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Mengunjungi [halaman ini](https://purchase.aspose.com/buy) untuk membeli atau meminta lisensi sementara.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

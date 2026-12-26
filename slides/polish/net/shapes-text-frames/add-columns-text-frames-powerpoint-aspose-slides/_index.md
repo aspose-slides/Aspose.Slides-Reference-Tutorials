@@ -109,16 +109,22 @@ Ten przewodnik wyposażył Cię w wiedzę, która pozwoli Ci ulepszyć prezentac
 **Następne kroki:**
 Spróbuj wdrożyć te kroki i poeksperymentuj z różnymi konfiguracjami. Nie zapomnij przejrzeć obszernej dokumentacji dostępnej na stronie internetowej Aspose, aby poznać bardziej zaawansowane funkcjonalności!
 ## Sekcja FAQ
-1. **Jakie są najczęstsze problemy występujące przy dodawaniu kolumn?**
-   - Przed ustawieniem właściwości kolumny upewnij się, że format ramki tekstowej jest poprawnie dostępny.
-2. **Czy mogę ręcznie zmienić szerokość kolumny?**
-   - Obecnie Aspose.Slides automatycznie zarządza szerokością kolumn na podstawie zawartości.
-3. **Czy można zastosować różne style czcionek dla każdej kolumny?**
-   - Style tekstu można stosować jednolicie w obrębie kształtu. Stylizowanie pojedynczych kolumn nie jest obsługiwane.
-4. **Jak radzić sobie z dużą ilością tekstu w kolumnach?**
-   - Upewnij się, że kontener ma odpowiedni rozmiar lub podziel tekst na mniejsze sekcje.
-5. **Czy mogę przekonwertować istniejące pliki programu PowerPoint, aby uwzględnić te funkcje?**
-   - Tak, załaduj plik i zastosuj ustawienia kolumn, jak pokazano.
+
+**Jakie są najczęstsze problemy występujące przy dodawaniu kolumn?**  
+Przed ustawieniem właściwości kolumny upewnij się, że format ramki tekstowej jest poprawnie dostępny.
+
+**Czy mogę ręcznie zmienić szerokość kolumny?**  
+Obecnie Aspose.Slides automatycznie zarządza szerokością kolumn na podstawie zawartości.
+
+**Czy można zastosować różne style czcionek dla każdej kolumny?**  
+Style tekstu można stosować jednolicie w obrębie kształtu. Stylizowanie pojedynczych kolumn nie jest obsługiwane.
+
+**Jak radzić sobie z dużą ilością tekstu w kolumnach?**  
+Upewnij się, że kontener ma odpowiedni rozmiar lub podziel tekst na mniejsze sekcje.
+
+**Czy mogę przekonwertować istniejące pliki programu PowerPoint, aby uwzględnić te funkcje?**  
+Tak, załaduj plik i zastosuj ustawienia kolumn, jak pokazano.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides dla .NET](https://releases.aspose.com/slides/net/)

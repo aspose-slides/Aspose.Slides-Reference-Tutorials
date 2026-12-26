@@ -126,16 +126,21 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke PDF yang d
 - Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk fungsionalitas yang lebih canggih.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan lisensi sementara untuk menguji fitur ini?**
-   - Ya, dapatkan lisensi sementara dari situs web Aspose untuk menjelajahi fitur tanpa batasan.
-2. **Apakah mungkin untuk menetapkan kata sandi yang berbeda untuk berbagai bagian PDF?**
-   - Saat ini, Aspose.Slides memungkinkan pengaturan satu kata sandi untuk seluruh dokumen.
-3. **Format file apa yang didukung oleh Aspose.Slides?**
-   - Mendukung berbagai format termasuk PPTX dan ODP.
-4. **Bagaimana cara menangani presentasi besar secara efisien dengan pustaka ini?**
-   - Memanfaatkan praktik manajemen memori dan membuang objek segera untuk mengelola sumber daya secara efektif.
-5. **Bisakah fitur ini diintegrasikan ke aplikasi web?**
-   - Ya, Aspose.Slides dapat digunakan dalam aplikasi ASP.NET untuk pemrosesan berkas presentasi sisi server.
+
+**Dapatkah saya menggunakan lisensi sementara untuk menguji fitur ini?**  
+Ya, dapatkan lisensi sementara dari situs web Aspose untuk menjelajahi fitur tanpa batasan.
+
+**Apakah mungkin untuk menetapkan kata sandi yang berbeda untuk berbagai bagian PDF?**  
+Saat ini, Aspose.Slides memungkinkan pengaturan satu kata sandi untuk seluruh dokumen.
+
+**Format file apa yang didukung oleh Aspose.Slides?**  
+Mendukung berbagai format termasuk PPTX dan ODP.
+
+**Bagaimana cara menangani presentasi besar secara efisien dengan pustaka ini?**  
+Memanfaatkan praktik manajemen memori dan membuang objek segera untuk mengelola sumber daya secara efektif.
+
+**Bisakah fitur ini diintegrasikan ke aplikasi web?**  
+Ya, Aspose.Slides dapat digunakan dalam aplikasi ASP.NET untuk pemrosesan berkas presentasi sisi server.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

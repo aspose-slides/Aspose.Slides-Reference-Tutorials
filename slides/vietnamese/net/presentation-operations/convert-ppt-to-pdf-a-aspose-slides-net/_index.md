@@ -146,16 +146,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách lưu các bài thuy
 **Các bước tiếp theo:** Hãy thử triển khai các giải pháp này vào một dự án nhỏ để hiểu rõ hơn tác động của chúng.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa PDF/A-1a và PDF/A-1b là gì?**
-   - PDF/A-1a tập trung vào việc lưu trữ, đảm bảo tài liệu không thay đổi theo thời gian, trong khi PDF/A-1b đảm bảo khả năng truy cập thông qua gắn thẻ.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Bạn có thể đăng ký dùng thử miễn phí hoặc mua giấy phép tạm thời/đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
-3. **Tôi có thể sử dụng giải pháp này trong xử lý hàng loạt không?**
-   - Có, bạn có thể tự động lưu nhiều bản trình bày bằng cách lặp lại các tệp và áp dụng các phương pháp này.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Nó tương thích với hầu hết các nền tảng .NET mới nhất; hãy luôn kiểm tra tài liệu chính thức để biết thông tin chi tiết về khả năng tương thích.
-5. **Một số vấn đề thường gặp khi chuyển đổi sang định dạng PDF/A là gì?**
-   - Sự cố có thể phát sinh do phông chữ không được hỗ trợ hoặc thiếu siêu dữ liệu; hãy đảm bảo tài liệu của bạn được gắn thẻ và định cấu hình đúng cách.
+
+**Sự khác biệt giữa PDF/A-1a và PDF/A-1b là gì?**  
+PDF/A-1a tập trung vào việc lưu trữ, đảm bảo tài liệu không thay đổi theo thời gian, trong khi PDF/A-1b đảm bảo khả năng truy cập thông qua gắn thẻ.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Bạn có thể đăng ký dùng thử miễn phí hoặc mua giấy phép tạm thời/đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
+
+**Tôi có thể sử dụng giải pháp này trong xử lý hàng loạt không?**  
+Có, bạn có thể tự động lưu nhiều bản trình bày bằng cách lặp lại các tệp và áp dụng các phương pháp này.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Nó tương thích với hầu hết các nền tảng .NET mới nhất; hãy luôn kiểm tra tài liệu chính thức để biết thông tin chi tiết về khả năng tương thích.
+
+**Một số vấn đề thường gặp khi chuyển đổi sang định dạng PDF/A là gì?**  
+Sự cố có thể phát sinh do phông chữ không được hỗ trợ hoặc thiếu siêu dữ liệu; hãy đảm bảo tài liệu của bạn được gắn thẻ và định cấu hình đúng cách.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

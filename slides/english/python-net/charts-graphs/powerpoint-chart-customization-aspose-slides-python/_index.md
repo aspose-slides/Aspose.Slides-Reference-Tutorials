@@ -174,7 +174,9 @@ You now have a solid foundation for creating, customizing, and saving PowerPoint
 **Next Steps**: Experiment with different chart configurations or explore additional features within Aspose.Slides to further customize your presentations.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your environment.
-2. **Can I use this library with other chart types?**
-   - Yes, Aspose.Slides supports various chart types; refer to the documentation for more details.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your environment.
+
+**Can I use this library with other chart types?**  
+Yes, Aspose.Slides supports various chart types; refer to the documentation for more details.

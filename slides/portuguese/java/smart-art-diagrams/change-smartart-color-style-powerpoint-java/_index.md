@@ -137,16 +137,21 @@ Alterar o estilo de cor de uma forma SmartArt no PowerPoint usando o Aspose.Slid
 **Chamada para ação:** Comece a implementar esta solução em seus projetos hoje mesmo para obter apresentações visualmente impressionantes!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa que permite a manipulação de arquivos do PowerPoint programaticamente, suportando diversas operações como edição de conteúdo, formatação de slides e muito mais.
-2. **Como altero o estilo de cor de todas as formas SmartArt em uma apresentação?**
-   - Percorra cada slide e forma, aplicando as alterações de cor conforme demonstrado acima para formas individuais.
-3. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, mas com limitações. Considere obter uma licença temporária para funcionalidade completa durante o desenvolvimento.
-4. **E se minha apresentação contiver vários slides?**
-   - Adapte o código para percorrer todos os slides substituindo `get_Item(0)` com `presentation.getSlides()` e iterando sobre esta coleção.
-5. **Como lidar com exceções no Aspose.Slides?**
-   - Use blocos try-catch em torno de suas operações Aspose.Slides para lidar com quaisquer erros que possam ocorrer durante a execução.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa que permite a manipulação de arquivos do PowerPoint programaticamente, suportando diversas operações como edição de conteúdo, formatação de slides e muito mais.
+
+**Como altero o estilo de cor de todas as formas SmartArt em uma apresentação?**  
+Percorra cada slide e forma, aplicando as alterações de cor conforme demonstrado acima para formas individuais.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, mas com limitações. Considere obter uma licença temporária para funcionalidade completa durante o desenvolvimento.
+
+**E se minha apresentação contiver vários slides?**  
+Adapte o código para percorrer todos os slides substituindo `get_Item(0)` com `presentation.getSlides()` e iterando sobre esta coleção.
+
+**Como lidar com exceções no Aspose.Slides?**  
+Use blocos try-catch em torno de suas operações Aspose.Slides para lidar com quaisquer erros que possam ocorrer durante a execução.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

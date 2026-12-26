@@ -139,20 +139,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint sunumlarından VBA makrola
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesine olanak tanıyan güçlü bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesine olanak tanıyan güçlü bir kütüphane.
 
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
 
-3. **Makro özelliği etkinleştirilmemiş sunumlardan makro çıkarabilir miyim?**
-   - Hayır, bir tane lazım `.pptm` gömülü VBA projelerinin bulunduğu dosya.
+**Makro özelliği etkinleştirilmemiş sunumlardan makro çıkarabilir miyim?**  
+Hayır, bir tane lazım `.pptm` gömülü VBA projelerinin bulunduğu dosya.
 
-4. **Aspose.Slides'ın temel özellikleri nelerdir?**
-   - Makroları çıkarmanın yanı sıra slayt oluşturma ve düzenleme, multimedya içerik ekleme ve daha birçok şeye olanak tanır.
+**Aspose.Slides'ın temel özellikleri nelerdir?**  
+Makroları çıkarmanın yanı sıra slayt oluşturma ve düzenleme, multimedya içerik ekleme ve daha birçok şeye olanak tanır.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

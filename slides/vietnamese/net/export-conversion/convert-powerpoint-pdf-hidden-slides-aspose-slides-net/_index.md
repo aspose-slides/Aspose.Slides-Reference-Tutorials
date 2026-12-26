@@ -123,20 +123,20 @@ Khám phá thêm bằng cách tùy chỉnh PdfOptions và thử nghiệm các t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi tệp PPTX sang PDF mà không bao gồm các slide ẩn không?**
-   - Vâng, thiết lập `ShowHiddenSlides` thành sai hoặc bỏ qua cấu hình nếu bạn không cần các slide ẩn trong đầu ra của mình.
+**Tôi có thể chuyển đổi tệp PPTX sang PDF mà không bao gồm các slide ẩn không?**  
+Vâng, thiết lập `ShowHiddenSlides` thành sai hoặc bỏ qua cấu hình nếu bạn không cần các slide ẩn trong đầu ra của mình.
 
-2. **Tôi phải làm gì nếu giấy phép của tôi không hoạt động?**
-   - Kiểm tra đường dẫn tệp giấy phép của bạn và đảm bảo nó được tham chiếu chính xác trong dự án của bạn.
+**Tôi phải làm gì nếu giấy phép của tôi không hoạt động?**  
+Kiểm tra đường dẫn tệp giấy phép của bạn và đảm bảo nó được tham chiếu chính xác trong dự án của bạn.
 
-3. **Làm thế nào tôi có thể tích hợp Aspose.Slides với các ứng dụng khác?**
-   - Sử dụng API để tự động hóa các tác vụ xử lý tài liệu, cho phép tích hợp liền mạch với các hệ thống như SharePoint hoặc các ứng dụng web tùy chỉnh.
+**Làm thế nào tôi có thể tích hợp Aspose.Slides với các ứng dụng khác?**  
+Sử dụng API để tự động hóa các tác vụ xử lý tài liệu, cho phép tích hợp liền mạch với các hệ thống như SharePoint hoặc các ứng dụng web tùy chỉnh.
 
-4. **Có giới hạn số lượng slide có thể chuyển đổi cùng một lúc không?**
-   - Nói chung là không; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của slide.
+**Có giới hạn số lượng slide có thể chuyển đổi cùng một lúc không?**  
+Nói chung là không; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của slide.
 
-5. **Tôi có thể sử dụng Aspose.Slides để xử lý hàng loạt nhiều bài thuyết trình không?**
-   - Chắc chắn rồi! Lặp lại các tệp của bạn và áp dụng logic chuyển đổi khi cần để xử lý nhiều bản trình bày một cách hiệu quả.
+**Tôi có thể sử dụng Aspose.Slides để xử lý hàng loạt nhiều bài thuyết trình không?**  
+Chắc chắn rồi! Lặp lại các tệp của bạn và áp dụng logic chuyển đổi khi cần để xử lý nhiều bản trình bày một cách hiệu quả.
 
 ## Tài nguyên
 

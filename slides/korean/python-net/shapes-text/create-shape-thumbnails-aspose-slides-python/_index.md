@@ -138,16 +138,20 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 
 ## FAQ 섹션
 
-1. **Aspose.Slides를 무료로 사용할 수 있나요?**
-   - 예, 임시 라이센스 또는 해당 사이트에서 사용 가능한 평가판으로 시작할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 페이지.
-2. **여러 개의 슬라이드로 구성된 프레젠테이션을 어떻게 처리하나요?**
-   - 루프를 통해 `presentation.slides` 필요에 따라 각 슬라이드에 동일한 논리를 적용합니다.
-3. **다른 파일 형식에서 이미지를 추출하는 것이 가능합니까?**
-   - Aspose.Slides는 PPT, PPTX, ODP 등 다양한 형식을 지원합니다. 입력 파일을 적절히 조정하세요.
-4. **내 모양에 이미지가 없으면 어떻게 되나요?**
-   - 대상 모양이 이미지 추출과 호환되는지 확인하거나 이러한 경우를 원활하게 처리하도록 코드를 수정하세요.
-5. **Aspose.Slides를 웹 애플리케이션에 통합할 수 있나요?**
-   - 물론입니다! Aspose.Slides를 웹 애플리케이션에 통합하여 동적 프레젠테이션 처리 및 렌더링을 구현할 수 있습니다.
+**Aspose.Slides를 무료로 사용할 수 있나요?**  
+예, 임시 라이센스 또는 해당 사이트에서 사용 가능한 평가판으로 시작할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 페이지.
+
+**여러 개의 슬라이드로 구성된 프레젠테이션을 어떻게 처리하나요?**  
+루프를 통해 `presentation.slides` 필요에 따라 각 슬라이드에 동일한 논리를 적용합니다.
+
+**다른 파일 형식에서 이미지를 추출하는 것이 가능합니까?**  
+Aspose.Slides는 PPT, PPTX, ODP 등 다양한 형식을 지원합니다. 입력 파일을 적절히 조정하세요.
+
+**내 모양에 이미지가 없으면 어떻게 되나요?**  
+대상 모양이 이미지 추출과 호환되는지 확인하거나 이러한 경우를 원활하게 처리하도록 코드를 수정하세요.
+
+**Aspose.Slides를 웹 애플리케이션에 통합할 수 있나요?**  
+물론입니다! Aspose.Slides를 웹 애플리케이션에 통합하여 동적 프레젠테이션 처리 및 렌더링을 구현할 수 있습니다.
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/slides/python-net/)

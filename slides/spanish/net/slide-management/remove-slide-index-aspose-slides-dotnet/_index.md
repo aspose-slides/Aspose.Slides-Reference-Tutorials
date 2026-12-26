@@ -132,16 +132,21 @@ Siguiendo esta guía, ha aprendido a eliminar diapositivas de presentaciones de 
 ¡Te animamos a poner en práctica estas habilidades y explorar más sobre lo que Aspose.Slides puede ofrecerte!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo eliminar varias diapositivas a la vez?**
-   - Sí, llamando `RemoveAt()` en un bucle con los índices apropiados.
-2. **¿Cómo manejo las excepciones al eliminar diapositivas?**
-   - Envuelva su código en bloques try-catch para gestionar posibles errores con elegancia.
-3. **¿Es posible deshacer la eliminación de diapositivas?**
-   - Si bien Aspose.Slides no admite una función "deshacer", puedes crear copias de seguridad antes de realizar cambios.
-4. **¿Qué pasa si el índice está fuera de rango?**
-   - Asegúrese de que sus índices estén dentro del rango válido verificando primero el número total de diapositivas.
-5. **¿Se puede utilizar este método para presentaciones grandes?**
-   - Sí, pero considere optimizaciones de rendimiento como cargar solo las partes necesarias de la presentación cuando trabaje con archivos muy grandes.
+
+**¿Puedo eliminar varias diapositivas a la vez?**  
+Sí, llamando `RemoveAt()` en un bucle con los índices apropiados.
+
+**¿Cómo manejo las excepciones al eliminar diapositivas?**  
+Envuelva su código en bloques try-catch para gestionar posibles errores con elegancia.
+
+**¿Es posible deshacer la eliminación de diapositivas?**  
+Si bien Aspose.Slides no admite una función "deshacer", puedes crear copias de seguridad antes de realizar cambios.
+
+**¿Qué pasa si el índice está fuera de rango?**  
+Asegúrese de que sus índices estén dentro del rango válido verificando primero el número total de diapositivas.
+
+**¿Se puede utilizar este método para presentaciones grandes?**  
+Sí, pero considere optimizaciones de rendimiento como cargar solo las partes necesarias de la presentación cuando trabaje con archivos muy grandes.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

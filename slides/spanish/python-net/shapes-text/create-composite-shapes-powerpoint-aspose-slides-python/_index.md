@@ -125,16 +125,21 @@ Para mejorar aún más sus habilidades, explore otras funciones de Aspose.Slides
 **Próximos pasos**Intenta implementar esta técnica en uno de tus próximos proyectos. ¡Experimenta con diferentes configuraciones de trazado para descubrir posibilidades creativas!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una forma personalizada compuesta?**
-   - Una forma compuesta combina múltiples trayectorias geométricas en una forma unificada, lo que permite diseños intrincados.
-2. **¿Puedo usar Aspose.Slides para Python sin una licencia?**
-   - Sí, empieza con una prueba gratuita para explorar las funciones básicas. Para disfrutar de todas las funciones, considera adquirir una licencia temporal o permanente.
-3. **¿Cómo agrego animaciones a mis formas?**
-   - Aspose.Slides admite animaciones a través de sus API de animación. Consulte la documentación para obtener más información.
-4. **¿Es posible exportar presentaciones creadas con Aspose.Slides a otros formatos?**
-   - Sí, Aspose.Slides admite la exportación a varios formatos como PDF y PNG.
-5. **¿Qué debo hacer si mi presentación no se guarda correctamente?**
-   - Asegúrese de que la ruta de su directorio sea correcta y que tenga permisos de escritura para la carpeta especificada.
+
+**¿Qué es una forma personalizada compuesta?**  
+Una forma compuesta combina múltiples trayectorias geométricas en una forma unificada, lo que permite diseños intrincados.
+
+**¿Puedo usar Aspose.Slides para Python sin una licencia?**  
+Sí, empieza con una prueba gratuita para explorar las funciones básicas. Para disfrutar de todas las funciones, considera adquirir una licencia temporal o permanente.
+
+**¿Cómo agrego animaciones a mis formas?**  
+Aspose.Slides admite animaciones a través de sus API de animación. Consulte la documentación para obtener más información.
+
+**¿Es posible exportar presentaciones creadas con Aspose.Slides a otros formatos?**  
+Sí, Aspose.Slides admite la exportación a varios formatos como PDF y PNG.
+
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Asegúrese de que la ruta de su directorio sea correcta y que tenga permisos de escritura para la carpeta especificada.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

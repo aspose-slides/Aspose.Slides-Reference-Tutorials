@@ -146,16 +146,21 @@ Lors de l'utilisation de contenu multimédia dans des présentations :
 En suivant ce tutoriel, vous avez appris à intégrer efficacement des vidéos YouTube dans des présentations PowerPoint avec Aspose.Slides pour .NET. Cette fonctionnalité peut transformer vos présentations en y ajoutant un élément dynamique et interactif. Pour continuer à améliorer vos compétences, explorez d'autres fonctionnalités de la bibliothèque Aspose.Slides, comme la manipulation de graphiques ou les transitions entre diapositives.
 
 ## Section FAQ
-1. **Puis-je intégrer des vidéos provenant de sources autres que YouTube ?**
-   - Oui, vous pouvez intégrer n'importe quelle vidéo accessible via une URL dans un format compatible iframe.
-2. **Comment gérer les fichiers vidéo volumineux dans les présentations ?**
-   - Envisagez d’utiliser des liens de streaming et optimisez votre présentation pour la visualisation sur le Web afin de réduire les temps de chargement.
-3. **Est-il possible d'ajouter plusieurs vidéos sur une diapositive ?**
-   - Absolument, vous pouvez répéter le `AddVideoFrame` méthode pour des vidéos supplémentaires.
-4. **Que faire si l’URL de la vidéo n’est pas accessible au public ?**
-   - Assurez-vous que l’URL ne nécessite pas d’authentification ni d’autorisations spéciales.
-5. **Comment personnaliser davantage les options de lecture ?**
-   - Explorez la documentation d'Aspose.Slides pour des contrôles avancés tels que les paramètres de boucle et de volume.
+
+**Puis-je intégrer des vidéos provenant de sources autres que YouTube ?**  
+Oui, vous pouvez intégrer n'importe quelle vidéo accessible via une URL dans un format compatible iframe.
+
+**Comment gérer les fichiers vidéo volumineux dans les présentations ?**  
+Envisagez d’utiliser des liens de streaming et optimisez votre présentation pour la visualisation sur le Web afin de réduire les temps de chargement.
+
+**Est-il possible d'ajouter plusieurs vidéos sur une diapositive ?**  
+Absolument, vous pouvez répéter le `AddVideoFrame` méthode pour des vidéos supplémentaires.
+
+**Que faire si l’URL de la vidéo n’est pas accessible au public ?**  
+Assurez-vous que l’URL ne nécessite pas d’authentification ni d’autorisations spéciales.
+
+**Comment personnaliser davantage les options de lecture ?**  
+Explorez la documentation d'Aspose.Slides pour des contrôles avancés tels que les paramètres de boucle et de volume.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

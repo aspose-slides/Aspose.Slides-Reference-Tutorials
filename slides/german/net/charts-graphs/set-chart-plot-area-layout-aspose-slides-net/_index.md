@@ -125,16 +125,21 @@ Sie haben gelernt, wie Sie das Layout des Diagrammbereichs in PowerPoint mit Asp
 Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, experimentieren Sie mit zusätzlichen Diagrammtypen oder integrieren Sie Ihre Lösung in größere Projekte. Die Möglichkeiten sind endlos!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides ohne kommerzielle Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
-2. **Welche Formate unterstützt Aspose.Slides?**
-   - Neben PowerPoint-Dateien unterstützt es andere Formate wie PDF und SVG.
-3. **Wird .NET Core von Aspose.Slides unterstützt?**
-   - Absolut, Aspose.Slides ist sowohl mit .NET Framework als auch mit .NET Core kompatibel.
-4. **Wie kann ich den Diagrammtyp in meiner Präsentation anpassen?**
-   - Verwenden `ChartType` Aufzählung zum Angeben verschiedener Diagrammstile beim Hinzufügen eines neuen Diagramms.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/net/) und durchsuchen Sie Community-Foren nach Codebeispielen.
+
+**Kann ich Aspose.Slides ohne kommerzielle Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
+
+**Welche Formate unterstützt Aspose.Slides?**  
+Neben PowerPoint-Dateien unterstützt es andere Formate wie PDF und SVG.
+
+**Wird .NET Core von Aspose.Slides unterstützt?**  
+Absolut, Aspose.Slides ist sowohl mit .NET Framework als auch mit .NET Core kompatibel.
+
+**Wie kann ich den Diagrammtyp in meiner Präsentation anpassen?**  
+Verwenden `ChartType` Aufzählung zum Angeben verschiedener Diagrammstile beim Hinzufügen eines neuen Diagramms.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/net/) und durchsuchen Sie Community-Foren nach Codebeispielen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/)

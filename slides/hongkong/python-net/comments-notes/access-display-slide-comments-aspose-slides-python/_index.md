@@ -148,20 +148,20 @@ class SlideCommentExtractor(PresentationContext):
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？** 
-   使用 `pip install aspose.slides` 在您的終端機或命令提示字元中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 在您的終端機或命令提示字元中。
 
-2. **如果我的簡報沒有任何評論怎麼辦？**
-   該腳本不會產生輸出，因此請確保在執行之前 PowerPoint 檔案包含註解。
+**如果我的簡報沒有任何評論怎麼辦？**  
+該腳本不會產生輸出，因此請確保在執行之前 PowerPoint 檔案包含註解。
 
-3. **我可以將此功能用於使用不同版本的 Microsoft PowerPoint 建立的簡報嗎？**
-   是的，Aspose.Slides 支援各種 PowerPoint 格式，包括 `.ppt`， `.pptx`等等。
+**我可以將此功能用於使用不同版本的 Microsoft PowerPoint 建立的簡報嗎？**  
+是的，Aspose.Slides 支援各種 PowerPoint 格式，包括 `.ppt`， `.pptx`等等。
 
-4. **可處理的幻燈片或評論的數量是否有限制？**
-   雖然 Aspose.Slides 非常強大，但對於非常大的文件，性能可能會有所不同；在這種情況下考慮優化文件處理。
+**可處理的幻燈片或評論的數量是否有限制？**  
+雖然 Aspose.Slides 非常強大，但對於非常大的文件，性能可能會有所不同；在這種情況下考慮優化文件處理。
 
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**
-   探索 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以及下面列出的其他資源。
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+探索 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以及下面列出的其他資源。
 
 ## 資源
 

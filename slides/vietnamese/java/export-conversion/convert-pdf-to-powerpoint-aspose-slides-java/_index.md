@@ -134,16 +134,21 @@ Bạn đã học cách sử dụng Aspose.Slides for Java để chuyển đổi 
 Sẵn sàng bắt đầu chưa? Hãy tìm hiểu các tài nguyên bên dưới để nâng cao kiến thức của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc không?**
-   - Hiện tại, bạn cần chạy quy trình này riêng cho từng tệp PDF.
-2. **Có phiên bản miễn phí của Aspose.Slides không?**
-   - Có, phiên bản dùng thử có sẵn để thử nghiệm.
-3. **Ngoài PPTX, có thể chuyển đổi được những định dạng nào?**
-   - Aspose.Slides hỗ trợ nhiều định dạng trình bày như PPT và ODP.
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Đảm bảo hệ thống của bạn có đủ bộ nhớ và cân nhắc chia tệp thành các phần nhỏ hơn nếu có thể.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**
-   - Các [Tài liệu Aspose](https://reference.aspose.com/slides/java/) cung cấp hướng dẫn toàn diện và mẫu mã.
+
+**Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc không?**  
+Hiện tại, bạn cần chạy quy trình này riêng cho từng tệp PDF.
+
+**Có phiên bản miễn phí của Aspose.Slides không?**  
+Có, phiên bản dùng thử có sẵn để thử nghiệm.
+
+**Ngoài PPTX, có thể chuyển đổi được những định dạng nào?**  
+Aspose.Slides hỗ trợ nhiều định dạng trình bày như PPT và ODP.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Đảm bảo hệ thống của bạn có đủ bộ nhớ và cân nhắc chia tệp thành các phần nhỏ hơn nếu có thể.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/slides/java/) cung cấp hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).

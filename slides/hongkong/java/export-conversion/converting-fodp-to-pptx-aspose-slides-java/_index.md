@@ -153,11 +153,20 @@ finally {
 
 ## 常見問題部分
 
-1. **什麼是 FODP？** Frame OpenDocument Presentation (FODP) 是一種開放的簡報標準格式，作為 ODF 套件的一部分進行開發。
-2. **我可以使用 Aspose.Slides 轉換其他格式嗎？** 是的，Aspose.Slides 支援各種格式，包括 PDF、TIFF 和影像。
-3. **如何有效率地處理大型簡報？** 考慮將大型簡報分成較小的部分進行轉換，以提高效能。
-4. **轉換簡報時檔案大小有限制嗎？** 雖然 Aspose.Slides 非常強大，但極大的檔案可能會影響效能；考慮在轉換之前優化內容。
-5. **在哪裡可以找到有關 Aspose.Slides 功能的更多資源？** 訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和 API 參考。
+**什麼是 FODP？**  
+Frame OpenDocument Presentation (FODP) 是一種開放的簡報標準格式，作為 ODF 套件的一部分進行開發。
+
+**我可以使用 Aspose.Slides 轉換其他格式嗎？**  
+是的，Aspose.Slides 支援各種格式，包括 PDF、TIFF 和影像。
+
+**如何有效率地處理大型簡報？**  
+考慮將大型簡報分成較小的部分進行轉換，以提高效能。
+
+**轉換簡報時檔案大小有限制嗎？**  
+雖然 Aspose.Slides 非常強大，但極大的檔案可能會影響效能；考慮在轉換之前優化內容。
+
+**在哪裡可以找到有關 Aspose.Slides 功能的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)

@@ -137,16 +137,20 @@ Pronto para ir mais longe? Experimente implementar esta solução no seu próxim
 
 ## Seção de perguntas frequentes
 
-1. **Posso adicionar vários vídeos a um único slide?**
-   - Sim, você pode inserir vários quadros de vídeo no mesmo slide repetindo o `add_video_frame` método.
-2. **Quais são as restrições de formato de arquivo para vídeos?**
-   - O Aspose.Slides suporta formatos comuns como MP4 e AVI. Consulte a documentação específica para obter atualizações sobre os tipos suportados.
-3. **Como soluciono problemas de reprodução no PowerPoint?**
-   - Certifique-se de que seu codec de vídeo seja compatível com o PowerPoint ou converta-o para um formato amplamente suportado.
-4. **Existe um limite para o tamanho do vídeo que pode ser incorporado?**
-   - Embora o Aspose.Slides lide bem com arquivos grandes, considere o tamanho do arquivo por questões de desempenho e portabilidade.
-5. **Posso usar esse recurso em outros aplicativos Python?**
-   - Com certeza! Essa funcionalidade é versátil e pode ser integrada a qualquer projeto baseado em Python que exija manipulação do PowerPoint.
+**Posso adicionar vários vídeos a um único slide?**  
+Sim, você pode inserir vários quadros de vídeo no mesmo slide repetindo o `add_video_frame` método.
+
+**Quais são as restrições de formato de arquivo para vídeos?**  
+O Aspose.Slides suporta formatos comuns como MP4 e AVI. Consulte a documentação específica para obter atualizações sobre os tipos suportados.
+
+**Como soluciono problemas de reprodução no PowerPoint?**  
+Certifique-se de que seu codec de vídeo seja compatível com o PowerPoint ou converta-o para um formato amplamente suportado.
+
+**Existe um limite para o tamanho do vídeo que pode ser incorporado?**  
+Embora o Aspose.Slides lide bem com arquivos grandes, considere o tamanho do arquivo por questões de desempenho e portabilidade.
+
+**Posso usar esse recurso em outros aplicativos Python?**  
+Com certeza! Essa funcionalidade é versátil e pode ser integrada a qualquer projeto baseado em Python que exija manipulação do PowerPoint.
 
 ## Recursos
 

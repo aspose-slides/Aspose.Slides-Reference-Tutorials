@@ -128,16 +128,21 @@ try {
 透過試驗其他 Aspose.Slides 功能（如幻燈片複製或以程式設計方式添加多媒體元素）進行進一步探索。
 
 ## 常見問題部分
-1. **Aspose.Slides for Java 的最新版本是什麼？**
-   - 始終檢查 [Aspose 官方發佈頁面](https://releases.aspose.com/slides/java/) 了解最新更新。
-2. **我可以將它與舊版本的 JDK 一起使用嗎？**
-   - 本指南使用 JDK 16，但您可以透過查看 Aspose 文件來找到相容版本。
-3. **存取投影片時如何處理錯誤？**
-   - 確保您的文件路徑正確並且您在程式碼中適當地處理異常。
-4. **以程式方式存取投影片有哪些好處？**
-   - 它允許自動化、精確的資料操作以及整合到更大的系統中。
-5. **我可以在哪裡找到更多範例或支援？**
-   - 訪問 [Aspose 的文檔](https://reference.aspose.com/slides/java/) 以及他們的社區論壇以獲取更多資源和援助。
+
+**Aspose.Slides for Java 的最新版本是什麼？**  
+始終檢查 [Aspose 官方發佈頁面](https://releases.aspose.com/slides/java/) 了解最新更新。
+
+**我可以將它與舊版本的 JDK 一起使用嗎？**  
+本指南使用 JDK 16，但您可以透過查看 Aspose 文件來找到相容版本。
+
+**存取投影片時如何處理錯誤？**  
+確保您的文件路徑正確並且您在程式碼中適當地處理異常。
+
+**以程式方式存取投影片有哪些好處？**  
+它允許自動化、精確的資料操作以及整合到更大的系統中。
+
+**我可以在哪裡找到更多範例或支援？**  
+訪問 [Aspose 的文檔](https://reference.aspose.com/slides/java/) 以及他們的社區論壇以獲取更多資源和援助。
 
 ## 資源
 - **文件:** [Aspose.Slides Java 文檔](https://reference.aspose.com/slides/java/)

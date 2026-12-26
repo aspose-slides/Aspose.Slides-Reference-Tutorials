@@ -127,16 +127,21 @@ Most már megtanultad, hogyan tölthetsz ki alakzatokat mintákkal az Aspose.Sli
 Arra biztatunk, hogy alkalmazd ezeket a készségeket a következő projektedben, és nézd meg, mennyivel hatásosabbak lehetnek a prezentációid. Jó programozást!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t Windows és Mac rendszeren?**
-   - Igen, több platformon is kompatibilis.
-2. **Melyek a legjobb mintastílusok az olvashatóság szempontjából?**
-   - A világos minták, mint a rácsos minták vagy az egyszerű csíkok jól működnek a tisztaság megőrzése érdekében.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Bontsd le őket kisebb szegmensekre, ha lehetséges, és optimalizáld az erőforrás-felhasználást.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány alakzatot tölthetek ki mintákkal?**
-   - A teljesítmény túlzott használattal romolhat, ezért az egyensúly kulcsfontosságú.
-5. **Exportálhatom a prezentációmat a PPTX-től eltérő formátumba?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például PDF-et és képeket.
+
+**Használhatom az Aspose.Slides-t Windows és Mac rendszeren?**  
+Igen, több platformon is kompatibilis.
+
+**Melyek a legjobb mintastílusok az olvashatóság szempontjából?**  
+A világos minták, mint a rácsos minták vagy az egyszerű csíkok jól működnek a tisztaság megőrzése érdekében.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Bontsd le őket kisebb szegmensekre, ha lehetséges, és optimalizáld az erőforrás-felhasználást.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány alakzatot tölthetek ki mintákkal?**  
+A teljesítmény túlzott használattal romolhat, ezért az egyensúly kulcsfontosságú.
+
+**Exportálhatom a prezentációmat a PPTX-től eltérő formátumba?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például PDF-et és képeket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

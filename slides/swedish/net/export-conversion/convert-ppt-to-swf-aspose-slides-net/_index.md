@@ -160,20 +160,20 @@ Redo att ta dina färdigheter vidare? Utforska fler funktioner i [Aspose.Slides-
 
 ## FAQ-sektion
 
-1. **Kan jag konvertera PPTX-filer direkt till SWF?**
-   - Ja, Aspose.Slides stöder sömlös konvertering av PPTX och andra format till SWF.
+**Kan jag konvertera PPTX-filer direkt till SWF?**  
+Ja, Aspose.Slides stöder sömlös konvertering av PPTX och andra format till SWF.
 
-2. **Vilka systemkrav finns det för att använda Aspose.Slides?**
-   - Se till att du har .NET installerat på din dator för att kunna använda Aspose.Slides effektivt.
+**Vilka systemkrav finns det för att använda Aspose.Slides?**  
+Se till att du har .NET installerat på din dator för att kunna använda Aspose.Slides effektivt.
 
-3. **Hur felsöker jag konverteringsfel?**
-   - Kontrollera din filsökväg, se till att alla nödvändiga paket är installerade och se Aspose-dokumentationen för felspecifika lösningar.
+**Hur felsöker jag konverteringsfel?**  
+Kontrollera din filsökväg, se till att alla nödvändiga paket är installerade och se Aspose-dokumentationen för felspecifika lösningar.
 
-4. **Kan jag anpassa SWF-visningsfunktionerna?**
-   - Även om begränsad anpassning är möjlig via `SwfOptions`, omfattande modifieringar kräver redigeringsverktyg efter konvertering.
+**Kan jag anpassa SWF-visningsfunktionerna?**  
+Även om begränsad anpassning är möjlig via `SwfOptions`, omfattande modifieringar kräver redigeringsverktyg efter konvertering.
 
-5. **Finns det en gratisversion av Aspose.Slides?**
-   - En gratis provperiod och en tillfällig licens finns tillgänglig för teständamål på [Aspose](https://releases.aspose.com/slides/net/).
+**Finns det en gratisversion av Aspose.Slides?**  
+En gratis provperiod och en tillfällig licens finns tillgänglig för teständamål på [Aspose](https://releases.aspose.com/slides/net/).
 
 ## Resurser
 

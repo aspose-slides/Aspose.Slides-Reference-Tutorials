@@ -282,22 +282,20 @@ Có. Sử dụng Java phía server để tạo tệp PPTX theo yêu cầu và tr
 **4. Làm sao tùy chỉnh kiểu dáng biểu đồ bằng Aspose.Slides?**  
 Bạn có thể thay đổi màu sắc, phông chữ, kiểu đường và hình dạng dấu hiệu trực tiếp qua các thuộc tính `ChartData` và `ChartFormat` của đối tượng `IChart`.
 
-## Câu hỏi thường gặp
+**Tôi có thể tạo các loại biểu đồ khác ngoài biểu đồ Area không?**  
+Chắc chắn. Aspose.Slides hỗ trợ **hơn 50 loại biểu đồ**, bao gồm Cột, Thanh, Đường, Tròn, Radar và Waterfall.
 
-**Q: Tôi có thể tạo các loại biểu đồ khác ngoài biểu đồ Area không?**  
-A: Chắc chắn. Aspose.Slides hỗ trợ **hơn 50 loại biểu đồ**, bao gồm Cột, Thanh, Đường, Tròn, Radar và Waterfall.
+**Có thể ràng buộc dữ liệu biểu đồ trực tiếp từ cơ sở dữ liệu không?**  
+Có. Lấy dữ liệu qua JDBC hoặc JPA, sau đó điền vào series biểu đồ bằng API `ChartData`.
 
-**Q: Có thể ràng buộc dữ liệu biểu đồ trực tiếp từ cơ sở dữ liệu không?**  
-A: Có. Lấy dữ liệu qua JDBC hoặc JPA, sau đó điền vào series biểu đồ bằng API `ChartData`.
+**Những phiên bản Java nào được hỗ trợ?**  
+Aspose.Slides for Java hoạt động với **JDK 8** trở lên; các ví dụ này nhắm tới **JDK 16** để đạt hiệu năng tối ưu.
 
-**Q: Những phiên bản Java nào được hỗ trợ?**  
-A: Aspose.Slides for Java hoạt động với **JDK 8** trở lên; các ví dụ này nhắm tới **JDK 16** để đạt hiệu năng tối ưu.
+**Làm sao để đảm bảo PPTX tạo ra hoạt động trên các phiên bản PowerPoint cũ?**  
+Lưu bằng `SaveFormat.Ppt` để tương thích với các phiên bản legacy, hoặc dùng `SaveFormat.Pptx` cho bộ Office hiện đại.
 
-**Q: Làm sao để đảm bảo PPTX tạo ra hoạt động trên các phiên bản PowerPoint cũ?**  
-A: Lưu bằng `SaveFormat.Ppt` để tương thích với các phiên bản legacy, hoặc dùng `SaveFormat.Pptx` cho bộ Office hiện đại.
-
-**Q: Aspose.Slides có hỗ trợ địa phương hoá nhãn biểu đồ không?**  
-A: Có. Bạn có thể đặt locale cho biểu đồ hoặc cung cấp các chuỗi đã dịch cho tiêu đề, nhãn trục và chú giải dữ liệu.
+**Aspose.Slides có hỗ trợ địa phương hoá nhãn biểu đồ không?**  
+Có. Bạn có thể đặt locale cho biểu đồ hoặc cung cấp các chuỗi đã dịch cho tiêu đề, nhãn trục và chú giải dữ liệu.
 
 ## Kết luận
 

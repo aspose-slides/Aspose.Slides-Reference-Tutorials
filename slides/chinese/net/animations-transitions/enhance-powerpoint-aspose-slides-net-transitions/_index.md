@@ -165,20 +165,20 @@ pres.Save(dataDir + \"SampleTransition_out.pptx\");
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides .NET 用于什么？**
-   - 它是一个允许开发人员在 .NET 应用程序中创建、编辑和转换 PowerPoint 演示文稿的库。
+**Aspose.Slides .NET 用于什么？**  
+它是一个允许开发人员在 .NET 应用程序中创建、编辑和转换 PowerPoint 演示文稿的库。
 
-2. **如何安装 Aspose.Slides .NET？**
-   - 您可以通过 .NET CLI 或 NuGet 包管理器添加它，如上所示。
+**如何安装 Aspose.Slides .NET？**  
+您可以通过 .NET CLI 或 NuGet 包管理器添加它，如上所示。
 
-3. **我可以一次性将过渡效果应用于所有幻灯片吗？**
-   - 是的，您可以循环遍历所有幻灯片并以编程方式应用所需的过渡。
+**我可以一次性将过渡效果应用于所有幻灯片吗？**  
+是的，您可以循环遍历所有幻灯片并以编程方式应用所需的过渡。
 
-4. **幻灯片切换有哪些常见问题？**
-   - 常见问题包括文件路径不正确、缺少写入权限或某些幻灯片的过渡类型不兼容。
+**幻灯片切换有哪些常见问题？**  
+常见问题包括文件路径不正确、缺少写入权限或某些幻灯片的过渡类型不兼容。
 
-5. **如何获得 Aspose.Slides 的免费试用许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+**如何获得 Aspose.Slides 的免费试用许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

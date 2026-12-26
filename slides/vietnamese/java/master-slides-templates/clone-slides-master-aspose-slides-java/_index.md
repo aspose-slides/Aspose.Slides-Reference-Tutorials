@@ -154,16 +154,21 @@ Bằng cách làm theo hướng dẫn này, bạn có thể sao chép hiệu qu�
 Sẵn sàng thử triển khai giải pháp này chưa? Hãy bắt đầu bằng cách thiết lập Aspose.Slides trong dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Slides là bao nhiêu?**
-   - Aspose.Slides cho Java yêu cầu JDK 7 trở lên.
-2. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   - Có, bạn có thể lặp qua bộ sưu tập slide và sao chép từng slide khi cần.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình sao chép như thế nào?**
-   - Bọc mã của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
-4. **Có giới hạn số lượng slide tôi có thể sao chép không?**
-   - Giới hạn duy nhất là bộ nhớ khả dụng của hệ thống; các bài thuyết trình lớn hơn cần nhiều tài nguyên hơn.
-5. **Aspose.Slides có thể được sử dụng cho mục đích thương mại không?**
-   - Có, sau khi có được giấy phép thương mại từ Aspose.
+
+**Phiên bản Java tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Aspose.Slides cho Java yêu cầu JDK 7 trở lên.
+
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, bạn có thể lặp qua bộ sưu tập slide và sao chép từng slide khi cần.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình sao chép như thế nào?**  
+Bọc mã của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
+
+**Có giới hạn số lượng slide tôi có thể sao chép không?**  
+Giới hạn duy nhất là bộ nhớ khả dụng của hệ thống; các bài thuyết trình lớn hơn cần nhiều tài nguyên hơn.
+
+**Aspose.Slides có thể được sử dụng cho mục đích thương mại không?**  
+Có, sau khi có được giấy phép thương mại từ Aspose.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

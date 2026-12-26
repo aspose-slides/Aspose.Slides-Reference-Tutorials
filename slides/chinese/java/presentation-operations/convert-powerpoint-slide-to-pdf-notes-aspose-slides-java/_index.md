@@ -155,20 +155,20 @@ auxPresentation.save(dataDir + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Slides for Java 提取多张幻灯片？**
-   - 遍历幻灯片集合，并在保存之前将每个所需的幻灯片克隆到新的演示文稿中。
-   
-2. **我可以进一步自定义音符位置吗？**
-   - 是的，探索 `NotesCommentsLayoutingOptions` 以实现更多定制。
+**如何使用 Aspose.Slides for Java 提取多张幻灯片？**  
+遍历幻灯片集合，并在保存之前将每个所需的幻灯片克隆到新的演示文稿中。
 
-3. **如果我的 PDF 输出太大怎么办？**
-   - 调整幻灯片尺寸或压缩幻灯片内的图像。
+**我可以进一步自定义音符位置吗？**  
+是的，探索 `NotesCommentsLayoutingOptions` 以实现更多定制。
 
-4. **是否支持其他文件格式？**
-   - Aspose.Slides 支持多种格式；检查 [文档](https://reference。aspose.com/slides/java/).
+**如果我的 PDF 输出太大怎么办？**  
+调整幻灯片尺寸或压缩幻灯片内的图像。
 
-5. **如何将此功能集成到现有的 Java 应用程序中？**
-   - 添加 Aspose.Slides 作为依赖项，并在项目逻辑中使用类似的代码结构。
+**是否支持其他文件格式？**  
+Aspose.Slides 支持多种格式；检查 [文档](https://reference。aspose.com/slides/java/).
+
+**如何将此功能集成到现有的 Java 应用程序中？**  
+添加 Aspose.Slides 作为依赖项，并在项目逻辑中使用类似的代码结构。
 
 ## 资源
 - **文档**： [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)

@@ -149,20 +149,21 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 準備好在您的專案中實現這一點了嗎？深入研究以下資源並立即開始嘗試文字對齊！
 
 ## 常見問題部分
-1. **如何使文字水平和垂直居中對齊？**
-   使用 `TextAnchorType.Center` 用於水平居中和 `TextVerticalType.Vertical270` 用於垂直定位。
 
-2. **Aspose.Slides 可以操作現有的簡報嗎？**
-   是的，您可以載入現有的簡報並根據需要進行修改。
+**如何使文字水平和垂直居中對齊？**  
+使用 `TextAnchorType.Center` 用於水平居中和 `TextVerticalType.Vertical270` 用於垂直定位。
 
-3. **與原生 PowerPoint 操作相比，使用 Aspose.Slides 的主要優點是什麼？**
-   Aspose.Slides 提供程式控制，讓自動執行重複任務和與其他系統整合變得更加容易。
+**Aspose.Slides 可以操作現有的簡報嗎？**  
+是的，您可以載入現有的簡報並根據需要進行修改。
 
-4. **Aspose.Slides 中的文字對齊方法之間是否存在效能差異？**
-   庫內優化了文字對齊；但是，請務必針對特定用例進行測試以確保效率。
+**與原生 PowerPoint 操作相比，使用 Aspose.Slides 的主要優點是什麼？**  
+Aspose.Slides 提供程式控制，讓自動執行重複任務和與其他系統整合變得更加容易。
 
-5. **我可以使用 Aspose.Slides 將文字旋轉到任意角度嗎？**
-   是的， `TextVerticalType` 支援各種旋轉角度，包括用於垂直對齊的 Vertical270。
+**Aspose.Slides 中的文字對齊方法之間是否存在效能差異？**  
+庫內優化了文字對齊；但是，請務必針對特定用例進行測試以確保效率。
+
+**我可以使用 Aspose.Slides 將文字旋轉到任意角度嗎？**  
+是的， `TextVerticalType` 支援各種旋轉角度，包括用於垂直對齊的 Vertical270。
 
 ## 資源
 - **文件**： [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)

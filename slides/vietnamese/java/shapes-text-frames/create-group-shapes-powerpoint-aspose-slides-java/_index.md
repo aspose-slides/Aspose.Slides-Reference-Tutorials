@@ -140,20 +140,20 @@ Bạn đã học cách tạo và cấu hình các hình nhóm trong PowerPoint b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hình dạng nhóm là gì?**
-   - Một hộp chứa nhiều hình dạng cho phép chúng di chuyển, thay đổi kích thước và định dạng cùng nhau.
+**Hình dạng nhóm là gì?**  
+Một hộp chứa nhiều hình dạng cho phép chúng di chuyển, thay đổi kích thước và định dạng cùng nhau.
 
-2. **Tôi có thể thêm các loại hình dạng khác vào nhóm không?**
-   - Có, bạn có thể đưa nhiều hình dạng khác nhau như hình tròn, đường thẳng hoặc hộp văn bản vào hình nhóm của mình.
+**Tôi có thể thêm các loại hình dạng khác vào nhóm không?**  
+Có, bạn có thể đưa nhiều hình dạng khác nhau như hình tròn, đường thẳng hoặc hộp văn bản vào hình nhóm của mình.
 
-3. **Làm thế nào để thay đổi màu của khung nhóm?**
-   - Sử dụng `ShapeFrame` thuộc tính để chỉ định màu tô và khả năng hiển thị.
+**Làm thế nào để thay đổi màu của khung nhóm?**  
+Sử dụng `ShapeFrame` thuộc tính để chỉ định màu tô và khả năng hiển thị.
 
-4. **Những vấn đề thường gặp khi tạo hình nhóm là gì?**
-   - Đảm bảo tất cả các phụ thuộc được bao gồm chính xác; rò rỉ bộ nhớ có thể xảy ra nếu tài nguyên không được phân bổ đúng cách.
+**Những vấn đề thường gặp khi tạo hình nhóm là gì?**  
+Đảm bảo tất cả các phụ thuộc được bao gồm chính xác; rò rỉ bộ nhớ có thể xảy ra nếu tài nguyên không được phân bổ đúng cách.
 
-5. **Tôi có thể tạo các hình nhóm lồng nhau không?**
-   - Có, bạn có thể lồng các nhóm hình dạng vào nhau để tạo nên các cấu trúc bố cục phức tạp.
+**Tôi có thể tạo các hình nhóm lồng nhau không?**  
+Có, bạn có thể lồng các nhóm hình dạng vào nhau để tạo nên các cấu trúc bố cục phức tạp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -173,16 +173,20 @@ En suivant ce guide, vous avez appris à redimensionner des diapositives PowerPo
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il s'agit d'une bibliothèque permettant de créer, d'éditer et de convertir des présentations PowerPoint par programmation.
-2. **Comment obtenir une licence Aspose.Slides ?**
-   - Commencez par un essai gratuit ou acquérez une licence temporaire/complète via leurs pages d'achat.
-3. **Puis-je redimensionner les diapositives dans des formats autres que A4 ?**
-   - Oui, ajustez le `SlideSizeType` paramètre pour différents formats de papier.
-4. **Que faire si ma présentation ne se redimensionne pas correctement ?**
-   - Assurez-vous que les dimensions sont calculées avec précision et que la mise à l'échelle est définie sur « ne pas mettre à l'échelle » le contenu.
-5. **Où puis-je trouver des ressources supplémentaires pour Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) ou leurs forums d'assistance pour plus d'informations et d'assistance.
+**À quoi sert Aspose.Slides pour Python ?**  
+Il s'agit d'une bibliothèque permettant de créer, d'éditer et de convertir des présentations PowerPoint par programmation.
+
+**Comment obtenir une licence Aspose.Slides ?**  
+Commencez par un essai gratuit ou acquérez une licence temporaire/complète via leurs pages d'achat.
+
+**Puis-je redimensionner les diapositives dans des formats autres que A4 ?**  
+Oui, ajustez le `SlideSizeType` paramètre pour différents formats de papier.
+
+**Que faire si ma présentation ne se redimensionne pas correctement ?**  
+Assurez-vous que les dimensions sont calculées avec précision et que la mise à l'échelle est définie sur « ne pas mettre à l'échelle » le contenu.
+
+**Où puis-je trouver des ressources supplémentaires pour Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) ou leurs forums d'assistance pour plus d'informations et d'assistance.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

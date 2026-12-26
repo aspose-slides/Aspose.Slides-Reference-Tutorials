@@ -111,16 +111,21 @@ W tym samouczku dowiedziałeś się, jak używać Aspose.Slides dla .NET do pobi
 Gotowy na ulepszenie swoich prezentacji? Spróbuj wdrożyć te funkcje już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for .NET?**
-   To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint w środowiskach .NET.
-2. **Jak radzić sobie z wyjątkami podczas pobierania właściwości platformy oświetleniowej?**
-   Zawsze sprawdzaj, czy kształt ma `ThreeDFormat` przed wywołaniem na nim metod w celu uniknięcia wyjątków odwołania null.
-3. **Czy mogę zastosować te techniki do wszystkich kształtów w prezentacji?**
-   Tak, przejrzyj każdy slajd i zbiór kształtów, aby zastosować lub pobrać ustawienia uniwersalne w całej prezentacji.
-4. **Jakie są alternatywne sposoby modyfikowania prezentacji PowerPoint w środowisku .NET?**
-   Można używać Microsoft Office Interop, ale wymaga instalacji PowerPoint na komputerze. Aspose.Slides jest bardziej elastyczną opcją po stronie serwera.
-5. **Jak zoptymalizować wydajność pracy z dużymi prezentacjami?**
-   Stosuj najlepsze praktyki zarządzania zasobami, takie jak szybkie usuwanie obiektów i minimalizowanie wykorzystania pamięci dzięki wydajnym technikom kodowania.
+
+**Do czego służy Aspose.Slides for .NET?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint w środowiskach .NET.
+
+**Jak radzić sobie z wyjątkami podczas pobierania właściwości platformy oświetleniowej?**  
+Zawsze sprawdzaj, czy kształt ma `ThreeDFormat` przed wywołaniem na nim metod w celu uniknięcia wyjątków odwołania null.
+
+**Czy mogę zastosować te techniki do wszystkich kształtów w prezentacji?**  
+Tak, przejrzyj każdy slajd i zbiór kształtów, aby zastosować lub pobrać ustawienia uniwersalne w całej prezentacji.
+
+**Jakie są alternatywne sposoby modyfikowania prezentacji PowerPoint w środowisku .NET?**  
+Można używać Microsoft Office Interop, ale wymaga instalacji PowerPoint na komputerze. Aspose.Slides jest bardziej elastyczną opcją po stronie serwera.
+
+**Jak zoptymalizować wydajność pracy z dużymi prezentacjami?**  
+Stosuj najlepsze praktyki zarządzania zasobami, takie jak szybkie usuwanie obiektów i minimalizowanie wykorzystania pamięci dzięki wydajnym technikom kodowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

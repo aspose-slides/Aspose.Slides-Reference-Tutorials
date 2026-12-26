@@ -116,16 +116,20 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer les présentations par programmation.
-2. **Puis-je charger plusieurs polices à la fois ?**
-   - Oui, vous pouvez charger plusieurs polices en appelant `load_external_font` pour chacun.
-3. **Existe-t-il une limite à la taille du fichier de police ?**
-   - Bien qu'Aspose.Slides gère efficacement différentes tailles, les fichiers volumineux peuvent avoir un impact sur les performances.
-4. **Comment résoudre les problèmes de chargement ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que vos polices ne sont pas corrompues ou dans des formats non pris en charge.
-5. **Quels sont les cas d’utilisation courants des polices externes ?**
-   - L'image de marque, les présentations thématiques et les événements professionnels nécessitent souvent l'utilisation de polices personnalisées.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer les présentations par programmation.
+
+**Puis-je charger plusieurs polices à la fois ?**  
+Oui, vous pouvez charger plusieurs polices en appelant `load_external_font` pour chacun.
+
+**Existe-t-il une limite à la taille du fichier de police ?**  
+Bien qu'Aspose.Slides gère efficacement différentes tailles, les fichiers volumineux peuvent avoir un impact sur les performances.
+
+**Comment résoudre les problèmes de chargement ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que vos polices ne sont pas corrompues ou dans des formats non pris en charge.
+
+**Quels sont les cas d’utilisation courants des polices externes ?**  
+L'image de marque, les présentations thématiques et les événements professionnels nécessitent souvent l'utilisation de polices personnalisées.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

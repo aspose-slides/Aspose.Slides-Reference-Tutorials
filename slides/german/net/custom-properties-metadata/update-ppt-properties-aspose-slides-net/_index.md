@@ -117,16 +117,21 @@ Das Aktualisieren von Präsentationseigenschaften mit Aspose.Slides für .NET ka
 - Integrieren Sie diese Funktionalität in größere Anwendungen.
 
 ## FAQ-Bereich
-1. **Kann ich die Eigenschaften einer PPTX-Datei aktualisieren, ohne sie zu speichern?**
-   - Eigenschaften werden im Speicher aktualisiert, Änderungen müssen jedoch gespeichert werden, um bestehen zu bleiben.
-2. **Gibt es eine Begrenzung für die Anzahl der Präsentationen, die ich gleichzeitig verarbeiten kann?**
-   - Die Begrenzung hängt von Ihren Systemressourcen und dem Anwendungsdesign ab.
-3. **Was passiert, wenn die Präsentationsdatei während der Verarbeitung geöffnet ist?**
-   - Der Zugriff schlägt fehl. Stellen Sie sicher, dass die Dateien geschlossen sind, bevor Sie die Eigenschaften aktualisieren.
-4. **Wie gehe ich mit Fehlern in Aspose.Slides-Vorgängen um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen effektiv zu verwalten.
-5. **Kann ich diese Funktion mit Präsentationen verwenden, die mit anderer Software erstellt wurden?**
-   - Ja, Aspose.Slides unterstützt PPTX-Dateien aus verschiedenen Quellen.
+
+**Kann ich die Eigenschaften einer PPTX-Datei aktualisieren, ohne sie zu speichern?**  
+Eigenschaften werden im Speicher aktualisiert, Änderungen müssen jedoch gespeichert werden, um bestehen zu bleiben.
+
+**Gibt es eine Begrenzung für die Anzahl der Präsentationen, die ich gleichzeitig verarbeiten kann?**  
+Die Begrenzung hängt von Ihren Systemressourcen und dem Anwendungsdesign ab.
+
+**Was passiert, wenn die Präsentationsdatei während der Verarbeitung geöffnet ist?**  
+Der Zugriff schlägt fehl. Stellen Sie sicher, dass die Dateien geschlossen sind, bevor Sie die Eigenschaften aktualisieren.
+
+**Wie gehe ich mit Fehlern in Aspose.Slides-Vorgängen um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen effektiv zu verwalten.
+
+**Kann ich diese Funktion mit Präsentationen verwenden, die mit anderer Software erstellt wurden?**  
+Ja, Aspose.Slides unterstützt PPTX-Dateien aus verschiedenen Quellen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

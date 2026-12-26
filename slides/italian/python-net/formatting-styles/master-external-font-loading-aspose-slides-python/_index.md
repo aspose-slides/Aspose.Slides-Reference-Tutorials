@@ -116,16 +116,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una potente libreria per la gestione programmatica delle presentazioni.
-2. **Posso caricare più font contemporaneamente?**
-   - Sì, puoi caricare più font chiamando `load_external_font` per ciascuno.
-3. **Esiste un limite alla dimensione del file del font?**
-   - Sebbene Aspose.Slides gestisca in modo efficiente diverse dimensioni, i file di grandi dimensioni possono influire sulle prestazioni.
-4. **Come posso risolvere i problemi di caricamento?**
-   - Controlla i percorsi dei file e assicurati che i tuoi font non siano danneggiati o in formati non supportati.
-5. **Quali sono alcuni casi d'uso comuni per i font esterni?**
-   - Il branding, le presentazioni tematiche e gli eventi professionali richiedono spesso l'utilizzo di font personalizzati.
+**Che cos'è Aspose.Slides?**  
+Una potente libreria per la gestione programmatica delle presentazioni.
+
+**Posso caricare più font contemporaneamente?**  
+Sì, puoi caricare più font chiamando `load_external_font` per ciascuno.
+
+**Esiste un limite alla dimensione del file del font?**  
+Sebbene Aspose.Slides gestisca in modo efficiente diverse dimensioni, i file di grandi dimensioni possono influire sulle prestazioni.
+
+**Come posso risolvere i problemi di caricamento?**  
+Controlla i percorsi dei file e assicurati che i tuoi font non siano danneggiati o in formati non supportati.
+
+**Quali sono alcuni casi d'uso comuni per i font esterni?**  
+Il branding, le presentazioni tematiche e gli eventi professionali richiedono spesso l'utilizzo di font personalizzati.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/python-net/)

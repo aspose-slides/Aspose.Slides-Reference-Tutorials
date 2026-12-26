@@ -175,20 +175,20 @@ Siap menerapkan apa yang telah Anda pelajari? Pelajari lebih dalam dengan bereks
 
 ## Bagian FAQ
 
-1. **Apa aturan fallback font di Aspose.Slides?**
-   - Ini menentukan font alternatif untuk karakter yang tidak didukung oleh font utama, memastikan tampilan yang konsisten di seluruh sistem.
+**Apa aturan fallback font di Aspose.Slides?**  
+Ini menentukan font alternatif untuk karakter yang tidak didukung oleh font utama, memastikan tampilan yang konsisten di seluruh sistem.
 
-2. **Bagaimana cara menguji rendering font presentasi saya?**
-   - Tampilkan slide sebagai gambar dan tinjau pada perangkat berbeda untuk memeriksa ketidakkonsistenan.
+**Bagaimana cara menguji rendering font presentasi saya?**  
+Tampilkan slide sebagai gambar dan tinjau pada perangkat berbeda untuk memeriksa ketidakkonsistenan.
 
-3. **Bisakah saya mengotomatiskan proses ini dalam serangkaian presentasi?**
-   - Ya, buat skrip penerapan aturan fallback ke beberapa file menggunakan kemampuan .NET.
+**Bisakah saya mengotomatiskan proses ini dalam serangkaian presentasi?**  
+Ya, buat skrip penerapan aturan fallback ke beberapa file menggunakan kemampuan .NET.
 
-4. **Apa yang harus saya lakukan jika presentasi saya masih menampilkan font yang salah?**
-   - Verifikasi rentang aturan fallback Anda dan pastikan font yang benar terinstal di semua sistem target.
+**Apa yang harus saya lakukan jika presentasi saya masih menampilkan font yang salah?**  
+Verifikasi rentang aturan fallback Anda dan pastikan font yang benar terinstal di semua sistem target.
 
-5. **Apakah Aspose.Slides cocok untuk aplikasi berskala besar?**
-   - Tentu saja, ia dirancang untuk menangani pemrosesan dokumen ekstensif dengan efisiensi tinggi.
+**Apakah Aspose.Slides cocok untuk aplikasi berskala besar?**  
+Tentu saja, ia dirancang untuk menangani pemrosesan dokumen ekstensif dengan efisiensi tinggi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

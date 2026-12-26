@@ -282,22 +282,20 @@ Igen. Használjon szerver‑oldali Java-t PPTX fájlok igény szerinti generál�
 **4. Hogyan testreszabhatom a diagram stílusait az Aspose.Slides segítségével?**  
 A színeket, betűtípusokat, vonalstílusokat és jelölő alakzatokat közvetlenül a `IChart` objektum `ChartData` és `ChartFormat` tulajdonságain keresztül módosíthatja.
 
-## Gyakran Ismételt Kérdések
+**Készíthetek más diagramtípusokat is az Area diagramok mellett?**  
+Természetesen. Az Aspose.Slides **50+ diagramtípust** támogat, beleértve az oszlop, sáv, vonal, kör, radar és vízesés diagramokat.
 
-**K: Készíthetek más diagramtípusokat is az Area diagramok mellett?**  
-V: Természetesen. Az Aspose.Slides **50+ diagramtípust** támogat, beleértve az oszlop, sáv, vonal, kör, radar és vízesés diagramokat.
+**Lehetséges a diagram adatokat közvetlenül egy adatbázisból kötni?**  
+Igen. Adatokat kérhet le JDBC vagy JPA segítségével, majd programozottan töltheti fel a diagram sorait a `ChartData` API-val.
 
-**K: Lehetséges a diagram adatokat közvetlenül egy adatbázisból kötni?**  
-V: Igen. Adatokat kérhet le JDBC vagy JPA segítségével, majd programozottan töltheti fel a diagram sorait a `ChartData` API-val.
+**Mely Java verziók támogatottak?**  
+Az Aspose.Slides for Java **JDK 8** és újabb verziókkal működik; a példák **JDK 16**-ra céloznak a legjobb teljesítmény érdekében.
 
-**K: Mely Java verziók támogatottak?**  
-V: Az Aspose.Slides for Java **JDK 8** és újabb verziókkal működik; a példák **JDK 16**-ra céloznak a legjobb teljesítmény érdekében.
+**Hogyan biztosíthatom, hogy a generált PPTX működjön a régebbi PowerPoint verziókon?**  
+Mentse `SaveFormat.Ppt` formátumban a régi kompatibilitáshoz, vagy használja a `SaveFormat.Pptx`-et a modern Office csomagokhoz.
 
-**K: Hogyan biztosíthatom, hogy a generált PPTX működjön a régebbi PowerPoint verziókon?**  
-V: Mentse `SaveFormat.Ppt` formátumban a régi kompatibilitáshoz, vagy használja a `SaveFormat.Pptx`-et a modern Office csomagokhoz.
-
-**K: Kezeli az Aspose.Slides a diagram címkék lokalizációját?**  
-V: Igen. Beállíthatja a diagram helyi beállítását vagy manuálisan megadhatja a fordított szövegeket a címekhez, tengelycímkékhez és adatpont magyarázatokhoz.
+**Kezeli az Aspose.Slides a diagram címkék lokalizációját?**  
+Igen. Beállíthatja a diagram helyi beállítását vagy manuálisan megadhatja a fordított szövegeket a címekhez, tengelycímkékhez és adatpont magyarázatokhoz.
 
 ## Összegzés
 

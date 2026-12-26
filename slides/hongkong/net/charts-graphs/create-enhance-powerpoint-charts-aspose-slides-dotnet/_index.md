@@ -125,16 +125,21 @@ Aspose.Slides for .NET 提供了一個強大的框架來自動執行 PowerPoint 
 **後續步驟**：探索 Aspose.Slides 的更多高級功能或將其整合到更大的專案中以進一步簡化您的工作流程。
 
 ## 常見問題部分
-1. **使用 Aspose.Slides 處理 PowerPoint 中的大型資料集的最佳方法是什麼？**
-   - 使用節省記憶體的技術並優化資料處理邏輯。
-2. **我可以使用 Aspose.Slides 自訂圖表樣式嗎？**
-   - 是的，顏色、字體和佈局都有廣泛的自訂選項。
-3. **儲存簡報時如何處理錯誤？**
-   - 實作 try-catch 區塊來優雅地管理異常。
-4. **是否可以將 Aspose.Slides 整合到 Web 應用程式中？**
-   - 絕對地！它在使用 .NET 框架的桌面和 Web 環境中都能很好地運作。
-5. **Aspose.Slides 支援哪些圖表類型？**
-   - 範圍廣泛，從基本的長條圖到複雜的散點圖等等。
+
+**使用 Aspose.Slides 處理 PowerPoint 中的大型資料集的最佳方法是什麼？**  
+使用節省記憶體的技術並優化資料處理邏輯。
+
+**我可以使用 Aspose.Slides 自訂圖表樣式嗎？**  
+是的，顏色、字體和佈局都有廣泛的自訂選項。
+
+**儲存簡報時如何處理錯誤？**  
+實作 try-catch 區塊來優雅地管理異常。
+
+**是否可以將 Aspose.Slides 整合到 Web 應用程式中？**  
+絕對地！它在使用 .NET 框架的桌面和 Web 環境中都能很好地運作。
+
+**Aspose.Slides 支援哪些圖表類型？**  
+範圍廣泛，從基本的長條圖到複雜的散點圖等等。
 
 ## 資源
 - **文件**： [Aspose Slides for .NET 參考](https://reference.aspose.com/slides/net/)

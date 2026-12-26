@@ -178,16 +178,20 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Slides yang lebih cangg
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya memeriksa kata sandi dalam format OpenXML menggunakan pustaka ini?**
-   - Ya, Aspose.Slides mendukung berbagai format file Microsoft Office termasuk OpenXML.
-4. **Bagaimana jika presentasi saya rusak?**
-   - Tangani pengecualian dengan baik untuk memastikan aplikasi Anda tetap stabil.
-5. **Apakah ada batasan jumlah berkas yang dapat saya proses?**
-   - Tidak ada batasan yang melekat; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas berkas.
+**Apa itu Aspose.Slides?**  
+Pustaka untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya memeriksa kata sandi dalam format OpenXML menggunakan pustaka ini?**  
+Ya, Aspose.Slides mendukung berbagai format file Microsoft Office termasuk OpenXML.
+
+**Bagaimana jika presentasi saya rusak?**  
+Tangani pengecualian dengan baik untuk memastikan aplikasi Anda tetap stabil.
+
+**Apakah ada batasan jumlah berkas yang dapat saya proses?**  
+Tidak ada batasan yang melekat; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas berkas.
 
 ## Sumber daya
 

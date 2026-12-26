@@ -143,16 +143,21 @@ Trong hướng dẫn này, bạn đã học cách tự động hóa các bài th
 - Tích hợp các giải pháp này vào các ứng dụng doanh nghiệp lớn hơn để quản lý tài liệu toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?** 
-   Nó tương thích với .NET Framework 4.5 trở lên, cũng như .NET Core 2.0+.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   Có, có phiên bản dùng thử để khám phá các tính năng cơ bản mà không có giới hạn.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   Sử dụng các biện pháp quản lý bộ nhớ và chỉ tải dữ liệu cần thiết khi có thể.
-4. **Có thể tùy chỉnh bố cục slide bằng Aspose.Slides không?**
-   Hoàn toàn có thể! Bạn có thể lập trình các bố cục tùy chỉnh cho các thiết kế trình bày phù hợp.
-5. **Aspose.Slides có thể tích hợp với dịch vụ đám mây không?**
-   Có, nó hỗ trợ tích hợp với nhiều giải pháp lưu trữ đám mây khác nhau để dễ dàng truy cập và xử lý các bài thuyết trình.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Nó tương thích với .NET Framework 4.5 trở lên, cũng như .NET Core 2.0+.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, có phiên bản dùng thử để khám phá các tính năng cơ bản mà không có giới hạn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ và chỉ tải dữ liệu cần thiết khi có thể.
+
+**Có thể tùy chỉnh bố cục slide bằng Aspose.Slides không?**  
+Hoàn toàn có thể! Bạn có thể lập trình các bố cục tùy chỉnh cho các thiết kế trình bày phù hợp.
+
+**Aspose.Slides có thể tích hợp với dịch vụ đám mây không?**  
+Có, nó hỗ trợ tích hợp với nhiều giải pháp lưu trữ đám mây khác nhau để dễ dàng truy cập và xử lý các bài thuyết trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -132,16 +132,21 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Slides für .NET Folien eff
 Wir ermutigen Sie, diese Fähigkeiten in die Praxis umzusetzen und mehr darüber zu erfahren, was Aspose.Slides zu bieten hat!
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Folien gleichzeitig entfernen?**
-   - Ja, telefonisch `RemoveAt()` in einer Schleife mit den entsprechenden Indizes.
-2. **Wie gehe ich mit Ausnahmen beim Entfernen von Folien um?**
-   - Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
-3. **Ist es möglich, das Entfernen von Folien rückgängig zu machen?**
-   - Obwohl Aspose.Slides keine „Rückgängig“-Funktion unterstützt, können Sie vor dem Vornehmen von Änderungen Sicherungskopien erstellen.
-4. **Was passiert, wenn der Index außerhalb des gültigen Bereichs liegt?**
-   - Stellen Sie sicher, dass Ihre Indizes innerhalb des gültigen Bereichs liegen, indem Sie zuerst die Gesamtzahl der Folien überprüfen.
-5. **Kann diese Methode für große Präsentationen verwendet werden?**
-   - Ja, aber denken Sie an Leistungsoptimierungen, beispielsweise daran, bei der Arbeit mit sehr großen Dateien nur die notwendigen Teile der Präsentation zu laden.
+
+**Kann ich mehrere Folien gleichzeitig entfernen?**  
+Ja, telefonisch `RemoveAt()` in einer Schleife mit den entsprechenden Indizes.
+
+**Wie gehe ich mit Ausnahmen beim Entfernen von Folien um?**  
+Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
+
+**Ist es möglich, das Entfernen von Folien rückgängig zu machen?**  
+Obwohl Aspose.Slides keine „Rückgängig“-Funktion unterstützt, können Sie vor dem Vornehmen von Änderungen Sicherungskopien erstellen.
+
+**Was passiert, wenn der Index außerhalb des gültigen Bereichs liegt?**  
+Stellen Sie sicher, dass Ihre Indizes innerhalb des gültigen Bereichs liegen, indem Sie zuerst die Gesamtzahl der Folien überprüfen.
+
+**Kann diese Methode für große Präsentationen verwendet werden?**  
+Ja, aber denken Sie an Leistungsoptimierungen, beispielsweise daran, bei der Arbeit mit sehr großen Dateien nur die notwendigen Teile der Präsentation zu laden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

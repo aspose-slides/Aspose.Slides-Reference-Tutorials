@@ -146,16 +146,21 @@ Ketika berhadapan dengan multimedia dalam presentasi:
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara menanamkan video YouTube secara efektif ke dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Kemampuan ini dapat mengubah presentasi Anda dengan menambahkan elemen yang dinamis dan interaktif. Untuk terus meningkatkan keterampilan Anda, jelajahi fitur lain dari pustaka Aspose.Slides, seperti manipulasi bagan atau transisi slide.
 
 ## Bagian FAQ
-1. **Bisakah saya menyematkan video dari sumber selain YouTube?**
-   - Ya, Anda dapat menyematkan video apa pun yang dapat diakses melalui URL dalam format yang kompatibel dengan iframe.
-2. **Bagaimana cara menangani berkas video besar dalam presentasi?**
-   - Pertimbangkan tautan streaming dan optimalkan presentasi Anda untuk tampilan web guna mengurangi waktu muat.
-3. **Apakah mungkin untuk menambahkan beberapa video pada satu slide?**
-   - Tentu saja, Anda dapat mengulanginya `AddVideoFrame` metode untuk video tambahan.
-4. **Bagaimana jika URL video tidak dapat diakses publik?**
-   - Pastikan bahwa URL tidak memerlukan autentikasi atau izin khusus.
-5. **Bagaimana cara menyesuaikan opsi pemutaran lebih lanjut?**
-   - Jelajahi dokumentasi Aspose.Slides untuk kontrol lanjutan seperti pengaturan perulangan dan volume.
+
+**Bisakah saya menyematkan video dari sumber selain YouTube?**  
+Ya, Anda dapat menyematkan video apa pun yang dapat diakses melalui URL dalam format yang kompatibel dengan iframe.
+
+**Bagaimana cara menangani berkas video besar dalam presentasi?**  
+Pertimbangkan tautan streaming dan optimalkan presentasi Anda untuk tampilan web guna mengurangi waktu muat.
+
+**Apakah mungkin untuk menambahkan beberapa video pada satu slide?**  
+Tentu saja, Anda dapat mengulanginya `AddVideoFrame` metode untuk video tambahan.
+
+**Bagaimana jika URL video tidak dapat diakses publik?**  
+Pastikan bahwa URL tidak memerlukan autentikasi atau izin khusus.
+
+**Bagaimana cara menyesuaikan opsi pemutaran lebih lanjut?**  
+Jelajahi dokumentasi Aspose.Slides untuk kontrol lanjutan seperti pengaturan perulangan dan volume.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

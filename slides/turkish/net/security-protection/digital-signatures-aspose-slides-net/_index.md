@@ -127,20 +127,21 @@ Aspose.Slides'ın neler sunabileceğini daha fazla keşfetmek için slayt düzen
 Belgelerinizi güvence altına almaya hazır mısınız? Bugün dijital imzaları uygulayın ve sunumlarınızın bütünlüğünü koruyun!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   *.NET için Aspose.Slides* Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan güçlü bir kütüphanedir.
 
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   Evet, ücretsiz denemeyle başlayabilirsiniz, ancak bazı özellikler sınırlı olabilir veya filigranlı olabilir.
+**Aspose.Slides for .NET nedir?**  
+*.NET için Aspose.Slides* Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan güçlü bir kütüphanedir.
 
-3. **Aspose.Slides'ta dijital imzalarla ilgili sorunları nasıl giderebilirim?**
-   PFX dosya yolunuzu ve parolanızın doğruluğunu kontrol edin ve dosyaları okumak ve yazmak için gerekli izinlerin verildiğinden emin olun.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz, ancak bazı özellikler sınırlı olabilir veya filigranlı olabilir.
 
-4. **Sunumları dijital olarak imzalamanın yaygın kullanım durumları nelerdir?**
-   Kullanım örnekleri arasında iş belgelerinin, yasal sözleşmelerin, eğitim materyallerinin ve daha fazlasının güvenliğini sağlamak yer alır.
+**Aspose.Slides'ta dijital imzalarla ilgili sorunları nasıl giderebilirim?**  
+PFX dosya yolunuzu ve parolanızın doğruluğunu kontrol edin ve dosyaları okumak ve yazmak için gerekli izinlerin verildiğinden emin olun.
 
-5. **Aspose.Slides'ı diğer sistemlerle entegre edebilir miyim?**
-   Evet, Aspose.Slides, dosyaları imzalama veya dönüştürme gibi görevleri otomatikleştirmek için çeşitli belge yönetimi iş akışlarına entegre edilebilir.
+**Sunumları dijital olarak imzalamanın yaygın kullanım durumları nelerdir?**  
+Kullanım örnekleri arasında iş belgelerinin, yasal sözleşmelerin, eğitim materyallerinin ve daha fazlasının güvenliğini sağlamak yer alır.
+
+**Aspose.Slides'ı diğer sistemlerle entegre edebilir miyim?**  
+Evet, Aspose.Slides, dosyaları imzalama veya dönüştürme gibi görevleri otomatikleştirmek için çeşitli belge yönetimi iş akışlarına entegre edilebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

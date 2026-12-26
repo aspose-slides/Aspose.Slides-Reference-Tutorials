@@ -139,16 +139,20 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET은 무엇에 사용되나요?** 
-   PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 조작하기 위한 라이브러리입니다.
-2. **Aspose.Slides를 사용하여 다른 차트 요소의 색상을 변경할 수 있나요?**
-   네, 데이터 포인트, 축 등 다양한 차트 요소를 사용자 지정할 수 있습니다.
-3. **.NET Core에 대한 지원이 있나요?**
-   네, Aspose.Slides는 .NET Core 프로젝트와 호환되는 .NET Standard를 지원합니다.
-4. **임시면허를 신청하려면 어떻게 해야 하나요?**
-   방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 하나를 신청하세요.
-5. **Aspose.Slides를 실행하기 위한 시스템 요구 사항은 무엇입니까?**
-   해당되는 경우 개발 환경이 .NET Framework 또는 .NET Core를 지원하는지 확인하세요.
+**Aspose.Slides for .NET은 무엇에 사용되나요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 조작하기 위한 라이브러리입니다.
+
+**Aspose.Slides를 사용하여 다른 차트 요소의 색상을 변경할 수 있나요?**  
+네, 데이터 포인트, 축 등 다양한 차트 요소를 사용자 지정할 수 있습니다.
+
+**.NET Core에 대한 지원이 있나요?**  
+네, Aspose.Slides는 .NET Core 프로젝트와 호환되는 .NET Standard를 지원합니다.
+
+**임시면허를 신청하려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 하나를 신청하세요.
+
+**Aspose.Slides를 실행하기 위한 시스템 요구 사항은 무엇입니까?**  
+해당되는 경우 개발 환경이 .NET Framework 또는 .NET Core를 지원하는지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

@@ -151,20 +151,20 @@ tokenSource.Interrupt();
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides 中的 InterruptionToken 是什么？**
-   - 一个 `InterruptionToken` 允许您控制长时间运行的任务的执行流程，提供一种优雅地暂停或停止它们的方法。
+**Aspose.Slides 中的 InterruptionToken 是什么？**  
+一个 `InterruptionToken` 允许您控制长时间运行的任务的执行流程，提供一种优雅地暂停或停止它们的方法。
 
-2. **中断期间如何处理异常？**
-   - 在任务逻辑中实现 try-catch 块，以顺利管理潜在中断并根据需要释放资源。
+**中断期间如何处理异常？**  
+在任务逻辑中实现 try-catch 块，以顺利管理潜在中断并根据需要释放资源。
 
-3. **InterruptionTokens 可以在不同的任务之间重复使用吗？**
-   - 是的，令牌可以重复使用，但要确保针对每个新任务实例正确重置它们。
+**InterruptionTokens 可以在不同的任务之间重复使用吗？**  
+是的，令牌可以重复使用，但要确保针对每个新任务实例正确重置它们。
 
-4. **InterruptionTokens 与 Aspose.Slides 一起使用有哪些限制？**
-   - 虽然中断令牌非常有效，但它主要在 .NET 环境中工作，并且可能需要在多线程应用程序中进行额外处理。
+**InterruptionTokens 与 Aspose.Slides 一起使用有哪些限制？**  
+虽然中断令牌非常有效，但它主要在 .NET 环境中工作，并且可能需要在多线程应用程序中进行额外处理。
 
-5. **中断如何提高应用程序性能？**
-   - 通过允许根据需要暂停或停止任务，中断可以释放资源用于其他操作，从而提高整体应用程序的响应能力。
+**中断如何提高应用程序性能？**  
+通过允许根据需要暂停或停止任务，中断可以释放资源用于其他操作，从而提高整体应用程序的响应能力。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

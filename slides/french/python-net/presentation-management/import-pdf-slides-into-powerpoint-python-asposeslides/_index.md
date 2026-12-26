@@ -125,16 +125,20 @@ Explorez les autres fonctionnalités d'Aspose.Slides, comme la manipulation des 
 
 ## Section FAQ
 
-1. **Puis-je importer plusieurs fichiers PDF dans une seule présentation PowerPoint ?**
-   - Oui, vous pouvez appeler `add_from_pdf` plusieurs fois pour différents fichiers PDF.
-2. **Quels formats de fichiers sont pris en charge par Aspose.Slides ?**
-   - Aspose.Slides prend en charge divers formats, notamment PPTX et PDF pour les opérations d'entrée/sortie.
-3. **Une licence payante est-elle nécessaire pour utiliser Aspose.Slides Python ?**
-   - Une licence d'essai gratuite est disponible, mais une version payante offre plus de fonctionnalités et d'assistance.
-4. **Comment puis-je résoudre les erreurs d’importation ?**
-   - Vérifiez les chemins d’accès aux fichiers, assurez-vous que vos fichiers PDF ne sont pas protégés par mot de passe et vérifiez qu’Aspose.Slides est correctement installé.
-5. **Cette fonctionnalité peut-elle être intégrée à d’autres bibliothèques ou applications Python ?**
-   - Oui, Aspose.Slides peut être facilement intégré dans des flux de travail plus importants grâce à son API complète.
+**Puis-je importer plusieurs fichiers PDF dans une seule présentation PowerPoint ?**  
+Oui, vous pouvez appeler `add_from_pdf` plusieurs fois pour différents fichiers PDF.
+
+**Quels formats de fichiers sont pris en charge par Aspose.Slides ?**  
+Aspose.Slides prend en charge divers formats, notamment PPTX et PDF pour les opérations d'entrée/sortie.
+
+**Une licence payante est-elle nécessaire pour utiliser Aspose.Slides Python ?**  
+Une licence d'essai gratuite est disponible, mais une version payante offre plus de fonctionnalités et d'assistance.
+
+**Comment puis-je résoudre les erreurs d’importation ?**  
+Vérifiez les chemins d’accès aux fichiers, assurez-vous que vos fichiers PDF ne sont pas protégés par mot de passe et vérifiez qu’Aspose.Slides est correctement installé.
+
+**Cette fonctionnalité peut-elle être intégrée à d’autres bibliothèques ou applications Python ?**  
+Oui, Aspose.Slides peut être facilement intégré dans des flux de travail plus importants grâce à son API complète.
 
 ## Ressources
 

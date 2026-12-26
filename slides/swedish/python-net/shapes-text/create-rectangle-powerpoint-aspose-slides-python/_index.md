@@ -95,16 +95,22 @@ Du har lärt dig hur man skapar en enkel rektangel i PowerPoint med hjälp av As
 Överväg att fördjupa dig i Aspose.Slides-dokumentationen, där du hittar avancerade funktioner som att lägga till text i former, tillämpa stilar eller till och med konvertera bilder till bilder.
 **Uppmaning till handling**Experimentera med det här skriptet genom att modifiera formegenskaper och se vilka kreativa presentationer du kan skapa!
 ## FAQ-sektion
-1. **Hur lägger jag till flera former i en bild?**
-   - Använd `add_auto_shape` metoden flera gånger för olika typer av former eller positioner.
-2. **Kan jag använda Aspose.Slides för att redigera befintliga PPT-filer?**
-   - Ja, ladda en befintlig fil genom att skicka dess sökväg till `Presentation` konstruktör.
-3. **Vilka andra formtyper finns tillgängliga i Aspose.Slides?**
-   - Förutom rektanglar kan du skapa ellipser, linjer och mer med liknande metoder.
-4. **Hur ändrar jag fyllningsfärgen för en rektangel?**
-   - När du har skapat en form, öppna dess `fill_format` egenskap för att ange färger.
-5. **Finns det ett sätt att automatisera PowerPoint-presentationer helt med Aspose.Slides Python?**
-   - Ja, du kan programmatiskt hantera nästan alla aspekter av att skapa och manipulera bilder.
+
+**Hur lägger jag till flera former i en bild?**  
+Använd `add_auto_shape` metoden flera gånger för olika typer av former eller positioner.
+
+**Kan jag använda Aspose.Slides för att redigera befintliga PPT-filer?**  
+Ja, ladda en befintlig fil genom att skicka dess sökväg till `Presentation` konstruktör.
+
+**Vilka andra formtyper finns tillgängliga i Aspose.Slides?**  
+Förutom rektanglar kan du skapa ellipser, linjer och mer med liknande metoder.
+
+**Hur ändrar jag fyllningsfärgen för en rektangel?**  
+När du har skapat en form, öppna dess `fill_format` egenskap för att ange färger.
+
+**Finns det ett sätt att automatisera PowerPoint-presentationer helt med Aspose.Slides Python?**  
+Ja, du kan programmatiskt hantera nästan alla aspekter av att skapa och manipulera bilder.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/python-net/)

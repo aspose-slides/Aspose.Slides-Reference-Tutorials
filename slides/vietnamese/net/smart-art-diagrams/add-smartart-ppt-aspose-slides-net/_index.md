@@ -158,16 +158,21 @@ Trong hướng dẫn này, bạn đã học cách tạo bản trình bày mới,
 **Các bước tiếp theo:** Thử nghiệm với nhiều bố cục SmartArt khác nhau và khám phá các tính năng bổ sung của thư viện Aspose.Slides để nâng cao hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, có phiên bản dùng thử. Để có đầy đủ chức năng, hãy cân nhắc mua hoặc xin giấy phép tạm thời.
-2. **Làm thế nào để tùy chỉnh màu SmartArt trong Aspose.Slides?**
-   - Sử dụng `ISmartArtNode` thuộc tính để thiết lập màu sắc và kiểu dáng cụ thể cho từng nút theo chương trình.
-3. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Nó hỗ trợ các định dạng mới nhất, đảm bảo khả năng tương thích trên nhiều phiên bản PowerPoint khác nhau.
-4. **Tôi có thể tích hợp Aspose.Slides với các thư viện .NET khác không?**
-   - Có, nó tích hợp liền mạch với nhiều công nghệ .NET khác nhau để nâng cao chức năng.
-5. **Làm thế nào để khắc phục sự cố thường gặp với SmartArt trong Aspose.Slides?**
-   - Kiểm tra tài liệu và diễn đàn để tìm giải pháp cho các vấn đề hoặc lỗi thường gặp trong quá trình triển khai.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, có phiên bản dùng thử. Để có đầy đủ chức năng, hãy cân nhắc mua hoặc xin giấy phép tạm thời.
+
+**Làm thế nào để tùy chỉnh màu SmartArt trong Aspose.Slides?**  
+Sử dụng `ISmartArtNode` thuộc tính để thiết lập màu sắc và kiểu dáng cụ thể cho từng nút theo chương trình.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Nó hỗ trợ các định dạng mới nhất, đảm bảo khả năng tương thích trên nhiều phiên bản PowerPoint khác nhau.
+
+**Tôi có thể tích hợp Aspose.Slides với các thư viện .NET khác không?**  
+Có, nó tích hợp liền mạch với nhiều công nghệ .NET khác nhau để nâng cao chức năng.
+
+**Làm thế nào để khắc phục sự cố thường gặp với SmartArt trong Aspose.Slides?**  
+Kiểm tra tài liệu và diễn đàn để tìm giải pháp cho các vấn đề hoặc lỗi thường gặp trong quá trình triển khai.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/net/)

@@ -200,20 +200,20 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 
 ## FAQ 섹션
 
-1. **Aspose.Slides Python이란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+**Aspose.Slides Python이란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
 
-2. **내 시스템에 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**
-   - 사용 `pip install aspose.slides` Python 환경에 쉽게 추가할 수 있습니다.
+**내 시스템에 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**  
+사용 `pip install aspose.slides` Python 환경에 쉽게 추가할 수 있습니다.
 
-3. **모든 버전의 PowerPoint 파일에서 이것을 사용할 수 있나요?**
-   - 네, Aspose.Slides는 다양한 PowerPoint 형식을 지원합니다.
+**모든 버전의 PowerPoint 파일에서 이것을 사용할 수 있나요?**  
+네, Aspose.Slides는 다양한 PowerPoint 형식을 지원합니다.
 
-4. **프레젠테이션에서 텍스트 정렬을 자동화하면 어떤 이점이 있나요?**
-   - 시간을 절약하고 슬라이드 전체의 일관성을 보장합니다.
+**프레젠테이션에서 텍스트 정렬을 자동화하면 어떤 이점이 있나요?**  
+시간을 절약하고 슬라이드 전체의 일관성을 보장합니다.
 
-5. **Aspose.Slides 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 자세한 지침은 공식 문서와 지원 포럼을 확인하세요.
+**Aspose.Slides 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+자세한 지침은 공식 문서와 지원 포럼을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides Python 문서](https://reference.aspose.com/slides/python-net/)

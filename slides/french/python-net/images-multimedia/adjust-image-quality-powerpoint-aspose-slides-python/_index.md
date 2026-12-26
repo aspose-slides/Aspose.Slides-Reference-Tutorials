@@ -144,16 +144,20 @@ Agissez dès aujourd’hui en mettant en œuvre ces solutions dans vos projets !
 
 ## Section FAQ
 
-1. **Quel est le meilleur format d’image pour enregistrer des images de haute qualité ?**
-   - Le format JPEG est recommandé pour les photographies et les images complexes en raison de son équilibre entre qualité et taille de fichier.
-2. **Puis-je ajuster plusieurs images à la fois en utilisant cette méthode ?**
-   - Oui, vous pouvez parcourir toutes les images d’une présentation et appliquer des ajustements similaires.
-3. **Que faire si mon image ne s'enregistre pas correctement ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects et que le format d'image est pris en charge par Aspose.Slides.
-4. **Y a-t-il une limite au nombre d’images que je peux traiter à la fois ?**
-   - Bien qu'il n'y ait pas de limite stricte, le traitement de grands nombres en une seule fois peut nécessiter davantage de stratégies de gestion de la mémoire.
-5. **Comment obtenir une licence temporaire pour toutes les fonctionnalités ?**
-   - Visitez le site Web d’Aspose et suivez les instructions pour demander une licence temporaire.
+**Quel est le meilleur format d’image pour enregistrer des images de haute qualité ?**  
+Le format JPEG est recommandé pour les photographies et les images complexes en raison de son équilibre entre qualité et taille de fichier.
+
+**Puis-je ajuster plusieurs images à la fois en utilisant cette méthode ?**  
+Oui, vous pouvez parcourir toutes les images d’une présentation et appliquer des ajustements similaires.
+
+**Que faire si mon image ne s'enregistre pas correctement ?**  
+Assurez-vous que vos chemins de fichiers sont corrects et que le format d'image est pris en charge par Aspose.Slides.
+
+**Y a-t-il une limite au nombre d’images que je peux traiter à la fois ?**  
+Bien qu'il n'y ait pas de limite stricte, le traitement de grands nombres en une seule fois peut nécessiter davantage de stratégies de gestion de la mémoire.
+
+**Comment obtenir une licence temporaire pour toutes les fonctionnalités ?**  
+Visitez le site Web d’Aspose et suivez les instructions pour demander une licence temporaire.
 
 ## Ressources
 

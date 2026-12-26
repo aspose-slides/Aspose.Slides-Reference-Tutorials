@@ -211,5 +211,5 @@ Ready to put these techniques into practice? Start by applying them to your next
 
 ## FAQ Section
 
-1. **How do I change the font size for all text in a table cell?**
-   - Use `PortionFormat.setFontHeight()` to set the desired font height across all cells.
+**How do I change the font size for all text in a table cell?**  
+Use `PortionFormat.setFontHeight()` to set the desired font height across all cells.

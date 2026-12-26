@@ -148,16 +148,20 @@ Som nästa steg kan du överväga att experimentera med mer avancerade funktione
 
 ## FAQ-sektion
 
-1. **Kan jag använda detta för PDF-filer?**
-   - Ja, Aspose.Slides stöder olika format, inklusive PDF-filer. Se dokumentationen för specifika metoder.
-2. **Hur hanterar jag flera textersättningar effektivt?**
-   - Använd batchbehandling och optimera dina sökkriterier.
-3. **Vad händer om mina presentationer är väldigt stora?**
-   - Överväg att dela upp dem i mindre delar eller optimera minnesanvändningen enligt vad som diskuteras i prestandaöverväganden.
-4. **Är den här funktionen tillgänglig för alla versioner av Aspose.Slides?**
-   - Kontrollera alltid den senaste dokumentationen för att säkerställa kompatibilitet med din version.
-5. **Hur felsöker jag problem med återuppringning?**
-   - Säkerställ korrekt implementering av `IFindResultCallback` och kontrollera att dina sökkriterier matchar den avsedda texten.
+**Kan jag använda detta för PDF-filer?**  
+Ja, Aspose.Slides stöder olika format, inklusive PDF-filer. Se dokumentationen för specifika metoder.
+
+**Hur hanterar jag flera textersättningar effektivt?**  
+Använd batchbehandling och optimera dina sökkriterier.
+
+**Vad händer om mina presentationer är väldigt stora?**  
+Överväg att dela upp dem i mindre delar eller optimera minnesanvändningen enligt vad som diskuteras i prestandaöverväganden.
+
+**Är den här funktionen tillgänglig för alla versioner av Aspose.Slides?**  
+Kontrollera alltid den senaste dokumentationen för att säkerställa kompatibilitet med din version.
+
+**Hur felsöker jag problem med återuppringning?**  
+Säkerställ korrekt implementering av `IFindResultCallback` och kontrollera att dina sökkriterier matchar den avsedda texten.
 
 ## Resurser
 

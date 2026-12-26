@@ -134,16 +134,20 @@ using (var presentation = new Aspose.Slides.Presentation()) {
 
 ## 常见问题解答部分
 
-1. **我可以为一个 PDF 设置多个密码吗？**
-   - 不，Aspose.Slides 支持一个用户密码来打开文档。
-2. **设置权限后如何更改权限？**
-   - 重新保存演示文稿并更新 `PdfOptions`。
-3. **是否有可能完全消除所有访问限制？**
-   - 是的，通过设置 `pdfOptions.AccessPermissions` 为 0。
-4. **如果我的 PDF 尽管受到限制仍可打印怎么办？**
-   - 确保您的 PDF 查看器支持并强制执行这些权限设置。
-5. **我可以将此功能应用到现有的 PDF 吗？**
-   - 本教程重点介绍如何从演示文稿生成新的 PDF；编辑现有 PDF 需要 Aspose.PDF for .NET。
+**我可以为一个 PDF 设置多个密码吗？**  
+不，Aspose.Slides 支持一个用户密码来打开文档。
+
+**设置权限后如何更改权限？**  
+重新保存演示文稿并更新 `PdfOptions`。
+
+**是否有可能完全消除所有访问限制？**  
+是的，通过设置 `pdfOptions.AccessPermissions` 为 0。
+
+**如果我的 PDF 尽管受到限制仍可打印怎么办？**  
+确保您的 PDF 查看器支持并强制执行这些权限设置。
+
+**我可以将此功能应用到现有的 PDF 吗？**  
+本教程重点介绍如何从演示文稿生成新的 PDF；编辑现有 PDF 需要 Aspose.PDF for .NET。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

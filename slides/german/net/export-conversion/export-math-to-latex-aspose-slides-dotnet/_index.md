@@ -140,16 +140,20 @@ Sie haben gelernt, wie Sie mathematische Absätze mit Aspose.Slides für .NET in
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, eine kostenlose Testversion ist verfügbar, unterliegt jedoch Einschränkungen.
-2. **Welche Arten von Mathematik können in LaTeX konvertiert werden?**
-   - Jeder Ausdruck, der mit der LaTeX-Syntax darstellbar ist.
-3. **Wie gehe ich mit großen Präsentationen mit vielen Gleichungen um?**
-   - Optimieren Sie die Leistung, indem Sie Ressourcen verwalten und Objekte ordnungsgemäß entsorgen.
-4. **Gibt es Unterstützung für andere Programmiersprachen?**
-   - Aspose.Slides ist hauptsächlich für .NET verfügbar, es gibt jedoch ähnliche Bibliotheken für Java und andere Plattformen.
-5. **Wo finde ich erweiterte Funktionen?**
-   - Besuchen Sie die offizielle Dokumentation unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, eine kostenlose Testversion ist verfügbar, unterliegt jedoch Einschränkungen.
+
+**Welche Arten von Mathematik können in LaTeX konvertiert werden?**  
+Jeder Ausdruck, der mit der LaTeX-Syntax darstellbar ist.
+
+**Wie gehe ich mit großen Präsentationen mit vielen Gleichungen um?**  
+Optimieren Sie die Leistung, indem Sie Ressourcen verwalten und Objekte ordnungsgemäß entsorgen.
+
+**Gibt es Unterstützung für andere Programmiersprachen?**  
+Aspose.Slides ist hauptsächlich für .NET verfügbar, es gibt jedoch ähnliche Bibliotheken für Java und andere Plattformen.
+
+**Wo finde ich erweiterte Funktionen?**  
+Besuchen Sie die offizielle Dokumentation unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

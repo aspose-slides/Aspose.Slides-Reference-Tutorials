@@ -207,17 +207,17 @@ Az útmutató követésével megtanultad, hogyan teheted még jobbá PowerPoint-
 
 ## GYIK szekció
 
-1. **Milyen előnyei vannak a képjelölők használatának a diagramokban?**
-   - A képjelölők vonzóbbá teszik a diagramokat azáltal, hogy vizuálisan, releváns képekkel ábrázolják az adatpontokat.
+**Milyen előnyei vannak a képjelölők használatának a diagramokban?**  
+A képjelölők vonzóbbá teszik a diagramokat azáltal, hogy vizuálisan, releváns képekkel ábrázolják az adatpontokat.
 
-2. **Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Slides-ban?**
-   - Optimalizálja az adatfeldolgozást, és kötegelt műveletekkel jobban kezelheti az erőforrásokat.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Slides-ban?**  
+Optimalizálja az adatfeldolgozást, és kötegelt műveletekkel jobban kezelheti az erőforrásokat.
 
-3. **Lehetséges frissíteni a meglévő PowerPoint prezentációkat az Aspose.Slides segítségével?**
-   - Igen, betölthet egy meglévő prezentációt, módosíthatja azt, és mentheti a módosításokat.
+**Lehetséges frissíteni a meglévő PowerPoint prezentációkat az Aspose.Slides segítségével?**  
+Igen, betölthet egy meglévő prezentációt, módosíthatja azt, és mentheti a módosításokat.
 
-4. **Hozzáadhatok egyéni animációkat a diagram elemeihez az Aspose.Slides segítségével?**
-   - Bár a közvetlen animációk támogatása korlátozott, a vizuális fejlesztések, például a képek, közvetve javíthatják az elköteleződést.
+**Hozzáadhatok egyéni animációkat a diagram elemeihez az Aspose.Slides segítségével?**  
+Bár a közvetlen animációk támogatása korlátozott, a vizuális fejlesztések, például a képek, közvetve javíthatják az elköteleződést.
 
-5. **Milyen licencelési lehetőségek vannak az Aspose.Slides kereskedelmi projektekben való használatára?**
-   - Ingyenes próbaverzióval vagy ideiglenes licenccel kezdhet, majd teljes licencet vásárolhat kereskedelmi használatra.
+**Milyen licencelési lehetőségek vannak az Aspose.Slides kereskedelmi projektekben való használatára?**  
+Ingyenes próbaverzióval vagy ideiglenes licenccel kezdhet, majd teljes licencet vásárolhat kereskedelmi használatra.

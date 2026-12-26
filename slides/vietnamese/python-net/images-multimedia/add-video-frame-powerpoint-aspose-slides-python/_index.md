@@ -169,16 +169,21 @@ Bây giờ bạn đã biết cách thêm khung video vào trang chiếu PowerPoi
 Hãy bắt đầu thực hiện những cải tiến này trong bài thuyết trình tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình sử dụng Python.
-2. **Làm thế nào để xử lý các tệp video lớn bằng Aspose.Slides?**
-   - Tối ưu hóa kích thước tệp video và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
-3. **Tôi có thể thêm nhiều video vào một slide không?**
-   - Có, bạn có thể thêm nhiều khung hình video khi cần bằng cách gọi `add_video_frame` nhiều lần.
-4. **Tôi phải xử lý việc cấp phép video trong bài thuyết trình như thế nào?**
-   - Đảm bảo rằng mọi nội dung đa phương tiện được sử dụng đều tuân thủ các chính sách bản quyền và sử dụng có liên quan.
-5. **Aspose.Slides có thể được tích hợp vào các ứng dụng web không?**
-   - Có, nó có thể được tích hợp vào các chương trình phụ trợ dựa trên Python để tạo ra các bài thuyết trình ngay lập tức.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình sử dụng Python.
+
+**Làm thế nào để xử lý các tệp video lớn bằng Aspose.Slides?**  
+Tối ưu hóa kích thước tệp video và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể thêm nhiều video vào một slide không?**  
+Có, bạn có thể thêm nhiều khung hình video khi cần bằng cách gọi `add_video_frame` nhiều lần.
+
+**Tôi phải xử lý việc cấp phép video trong bài thuyết trình như thế nào?**  
+Đảm bảo rằng mọi nội dung đa phương tiện được sử dụng đều tuân thủ các chính sách bản quyền và sử dụng có liên quan.
+
+**Aspose.Slides có thể được tích hợp vào các ứng dụng web không?**  
+Có, nó có thể được tích hợp vào các chương trình phụ trợ dựa trên Python để tạo ra các bài thuyết trình ngay lập tức.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -161,16 +161,21 @@ Anda telah mempelajari cara mengonversi presentasi PowerPoint ke dalam format HT
 Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa keuntungan menggunakan Aspose.Slides untuk Java?**
-   - Menawarkan konversi fidelitas tinggi dan opsi penyesuaian yang luas.
-2. **Bisakah saya mengubah presentasi dengan multimedia tertanam menjadi HTML?**
-   - Ya, tetapi pastikan lingkungan keluaran Anda mendukung jenis media tersebut.
-3. **Apakah mungkin untuk mengecualikan slide tertentu selama konversi?**
-   - Aspose.Slides memungkinkan kontrol tingkat slide; Anda dapat secara terprogram memilih slide mana yang akan disertakan atau dikecualikan.
-4. **Bagaimana cara saya menangani perizinan untuk proyek komersial?**
-   - Beli lisensi melalui [Portal pembelian Aspose](https://purchase.aspose.com/buy).
-5. **Bagaimana jika font tidak ditampilkan dengan benar dalam keluaran HTML?**
-   - Periksa daftar pengecualian font Anda dan verifikasi apakah font yang diperlukan telah terinstal di sistem Anda.
+
+**Apa keuntungan menggunakan Aspose.Slides untuk Java?**  
+Menawarkan konversi fidelitas tinggi dan opsi penyesuaian yang luas.
+
+**Bisakah saya mengubah presentasi dengan multimedia tertanam menjadi HTML?**  
+Ya, tetapi pastikan lingkungan keluaran Anda mendukung jenis media tersebut.
+
+**Apakah mungkin untuk mengecualikan slide tertentu selama konversi?**  
+Aspose.Slides memungkinkan kontrol tingkat slide; Anda dapat secara terprogram memilih slide mana yang akan disertakan atau dikecualikan.
+
+**Bagaimana cara saya menangani perizinan untuk proyek komersial?**  
+Beli lisensi melalui [Portal pembelian Aspose](https://purchase.aspose.com/buy).
+
+**Bagaimana jika font tidak ditampilkan dengan benar dalam keluaran HTML?**  
+Periksa daftar pengecualian font Anda dan verifikasi apakah font yang diperlukan telah terinstal di sistem Anda.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/).

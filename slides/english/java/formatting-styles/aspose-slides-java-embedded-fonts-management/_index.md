@@ -169,20 +169,20 @@ In this tutorial, you've learned how to manage embedded fonts and render slides 
 
 ## FAQ Section
 
-1. **How do I remove multiple fonts at once?**
-   - Loop through the `embeddedFonts` array and call `removeEmbeddedFont()` for each font you wish to remove.
+**How do I remove multiple fonts at once?**  
+Loop through the `embeddedFonts` array and call `removeEmbeddedFont()` for each font you wish to remove.
 
-2. **Can I render slides in formats other than PNG?**
-   - Yes, Aspose.Slides supports various image formats like JPEG, BMP, GIF, etc. Use `ImageIO.write(image, "FORMAT", file)` with the desired format string.
+**Can I render slides in formats other than PNG?**  
+Yes, Aspose.Slides supports various image formats like JPEG, BMP, GIF, etc. Use `ImageIO.write(image, "FORMAT", file)` with the desired format string.
 
-3. **What if 'Calibri' is not found in my presentation?**
-   - The code will simply skip the removal step and proceed without errors.
+**What if 'Calibri' is not found in my presentation?**  
+The code will simply skip the removal step and proceed without errors.
 
-4. **How can I ensure high-quality images when rendering slides?**
-   - Adjust the `Dimension` values passed to `getThumbnail()` for higher resolution outputs.
+**How can I ensure high-quality images when rendering slides?**  
+Adjust the `Dimension` values passed to `getThumbnail()` for higher resolution outputs.
 
-5. **What are some common issues with Aspose.Slides setup?**
-   - Ensure your JDK version matches the classifier in your dependency, and verify all paths in code snippets are correctly set.
+**What are some common issues with Aspose.Slides setup?**  
+Ensure your JDK version matches the classifier in your dependency, and verify all paths in code snippets are correctly set.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)

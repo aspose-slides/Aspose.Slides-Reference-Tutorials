@@ -135,20 +135,20 @@ Az útmutató követésével megtanultad, hogyan kinyerheted és jelenítheted m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony programozási könyvtár PowerPoint prezentációk kezeléséhez különféle programozási nyelveken, beleértve a Pythont is.
+**Mi az Aspose.Slides?**  
+Egy hatékony programozási könyvtár PowerPoint prezentációk kezeléséhez különféle programozási nyelveken, beleértve a Pythont is.
 
-2. **Ki tudom nyerni a tengelyértékeket az összes diagramtípusból?**
-   - Igen, az Aspose.Slides által támogatott legtöbb diagramtípus lehetővé teszi az értékek kinyerését.
+**Ki tudom nyerni a tengelyértékeket az összes diagramtípusból?**  
+Igen, az Aspose.Slides által támogatott legtöbb diagramtípus lehetővé teszi az értékek kinyerését.
 
-3. **Szükségem van licencre az Aspose.Slides éles környezetben való használatához?**
-   - Bár ingyenes próbaverzióval is elkezdheted, hosszú távú és kereskedelmi használathoz megvásárolt vagy ideiglenes licencre van szükség.
+**Szükségem van licencre az Aspose.Slides éles környezetben való használatához?**  
+Bár ingyenes próbaverzióval is elkezdheted, hosszú távú és kereskedelmi használathoz megvásárolt vagy ideiglenes licencre van szükség.
 
-4. **Hogyan frissíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install --upgrade aspose.slides`.
+**Hogyan frissíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install --upgrade aspose.slides`.
 
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Ellenőrizze a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Ellenőrizze a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose diák Python.NET-hez dokumentáció](https://reference.aspose.com/slides/python-net/)

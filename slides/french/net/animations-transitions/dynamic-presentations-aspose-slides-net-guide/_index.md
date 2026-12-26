@@ -181,20 +181,20 @@ Prêt à créer des diaporamas percutants ? Commencez à mettre en œuvre ces t
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les grandes présentations dans Aspose.Slides ?**
-   - Optimisez l’utilisation de la mémoire en supprimant les objets inutiles et en réduisant le nombre de clones lorsque cela est possible.
+**Comment gérer efficacement les grandes présentations dans Aspose.Slides ?**  
+Optimisez l’utilisation de la mémoire en supprimant les objets inutiles et en réduisant le nombre de clones lorsque cela est possible.
 
-2. **Puis-je utiliser des timings personnalisés pour les transitions de diapositives ?**
-   - Oui, en définissant `UseTimings` à faux, vous pouvez contrôler les durées de transition manuellement.
+**Puis-je utiliser des timings personnalisés pour les transitions de diapositives ?**  
+Oui, en définissant `UseTimings` à faux, vous pouvez contrôler les durées de transition manuellement.
 
-3. **Est-il possible de changer les couleurs du stylo de manière dynamique pendant une présentation ?**
-   - Modifier le `PenColor` propriété avant d'enregistrer ou d'afficher les diapositives selon les besoins.
+**Est-il possible de changer les couleurs du stylo de manière dynamique pendant une présentation ?**  
+Modifier le `PenColor` propriété avant d'enregistrer ou d'afficher les diapositives selon les besoins.
 
-4. **Que faire si je dois enregistrer des présentations dans des formats autres que PPTX ?**
-   - Aspose.Slides prend en charge plusieurs formats ; utilisez le format approprié `SaveFormat` valeur d'énumération.
+**Que faire si je dois enregistrer des présentations dans des formats autres que PPTX ?**  
+Aspose.Slides prend en charge plusieurs formats ; utilisez le format approprié `SaveFormat` valeur d'énumération.
 
-5. **Comment obtenir une licence temporaire pour une évaluation prolongée ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
+**Comment obtenir une licence temporaire pour une évaluation prolongée ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
 
 ## Ressources
 

@@ -115,20 +115,20 @@ Has aprendido a crear un organigrama con Aspose.Slides para Python. Esta potente
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo personalizo mi organigrama?**
-   - Modifique el diseño y agregue nodos accediendo a propiedades específicas del objeto SmartArt.
+**¿Cómo personalizo mi organigrama?**  
+Modifique el diseño y agregue nodos accediendo a propiedades específicas del objeto SmartArt.
 
-2. **¿Puede Aspose.Slides manejar presentaciones grandes?**
-   - Sí, pero administre la memoria de manera eficiente para obtener un rendimiento óptimo.
+**¿Puede Aspose.Slides manejar presentaciones grandes?**  
+Sí, pero administre la memoria de manera eficiente para obtener un rendimiento óptimo.
 
-3. **¿Existe soporte para exportar en formatos distintos a PPTX?**
-   - Si bien este tutorial se centra en PPTX, Aspose.Slides admite múltiples formatos de exportación.
+**¿Existe soporte para exportar en formatos distintos a PPTX?**  
+Si bien este tutorial se centra en PPTX, Aspose.Slides admite múltiples formatos de exportación.
 
-4. **¿Qué pasa si encuentro problemas de licencia durante la prueba?**
-   - Asegúrese de que su archivo de licencia esté correctamente ubicado y referenciado dentro de su código.
+**¿Qué pasa si encuentro problemas de licencia durante la prueba?**  
+Asegúrese de que su archivo de licencia esté correctamente ubicado y referenciado dentro de su código.
 
-5. **¿Cómo puedo integrar esta función con otros sistemas?**
-   - Considere utilizar API o exportar datos a formatos compatibles con otras herramientas de software.
+**¿Cómo puedo integrar esta función con otros sistemas?**  
+Considere utilizar API o exportar datos a formatos compatibles con otras herramientas de software.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

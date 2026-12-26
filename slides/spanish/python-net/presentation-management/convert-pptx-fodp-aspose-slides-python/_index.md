@@ -131,20 +131,20 @@ Has aprendido a convertir entre formatos PPTX y FODP con Aspose.Slides para Pyth
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es FODP?**
-   - Fluent Open Document Presentation (FODP) es un formato de documento abierto para presentaciones, similar a .pptx pero más compatible con plataformas de código abierto.
+**¿Qué es FODP?**  
+Fluent Open Document Presentation (FODP) es un formato de documento abierto para presentaciones, similar a .pptx pero más compatible con plataformas de código abierto.
 
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, puedes comenzar con la prueba gratuita para explorar las funcionalidades básicas.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, puedes comenzar con la prueba gratuita para explorar las funcionalidades básicas.
 
-3. **¿Es posible convertir otros formatos de presentación utilizando Aspose.Slides?**
-   - De hecho, Aspose.Slides admite varios formatos, incluidas conversiones de PDF e imágenes.
+**¿Es posible convertir otros formatos de presentación utilizando Aspose.Slides?**  
+De hecho, Aspose.Slides admite varios formatos, incluidas conversiones de PDF e imágenes.
 
-4. **¿Cómo puedo solucionar errores de conversión?**
-   - Asegúrese de que las rutas sean correctas y de que tenga permisos suficientes para las operaciones con archivos. Consulte los registros de errores proporcionados por Python para obtener más información.
+**¿Cómo puedo solucionar errores de conversión?**  
+Asegúrese de que las rutas sean correctas y de que tenga permisos suficientes para las operaciones con archivos. Consulte los registros de errores proporcionados por Python para obtener más información.
 
-5. **¿Qué pasa si necesito convertir presentaciones en masa?**
-   - Puede recorrer directorios que contengan múltiples archivos PPTX y aplicar la misma lógica de conversión mediante programación.
+**¿Qué pasa si necesito convertir presentaciones en masa?**  
+Puede recorrer directorios que contengan múltiples archivos PPTX y aplicar la misma lógica de conversión mediante programación.
 
 ## Recursos
 

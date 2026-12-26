@@ -148,16 +148,20 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be PowerPoint prezen
 
 ## GYIK szekció
 
-1. **Mi van, ha a betűtípusok nem töltődnek be?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a bájttömbök megfelelően vannak betöltve.
-2. **Használhatom ezt webes alkalmazásokkal?**
-   - Igen, de győződjön meg róla, hogy a betűtípusfájljai elérhetők a szerver környezetében.
-3. **Hogyan kezeljem a licencelési problémákat?**
-   - Lásd az Aspose-t [licencdokumentáció](https://purchase.aspose.com/buy) segítségért.
-4. **Van korlátozás a betölthető betűtípusok számára?**
-   - Nincs explicit korlát, de túl sok betűtípus használata esetén a teljesítmény csökkenhet.
-5. **Használható ez a módszer más .NET alkalmazásokban is?**
-   - Abszolút, ez különféle .NET projektekben alkalmazható.
+**Mi van, ha a betűtípusok nem töltődnek be?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a bájttömbök megfelelően vannak betöltve.
+
+**Használhatom ezt webes alkalmazásokkal?**  
+Igen, de győződjön meg róla, hogy a betűtípusfájljai elérhetők a szerver környezetében.
+
+**Hogyan kezeljem a licencelési problémákat?**  
+Lásd az Aspose-t [licencdokumentáció](https://purchase.aspose.com/buy) segítségért.
+
+**Van korlátozás a betölthető betűtípusok számára?**  
+Nincs explicit korlát, de túl sok betűtípus használata esetén a teljesítmény csökkenhet.
+
+**Használható ez a módszer más .NET alkalmazásokban is?**  
+Abszolút, ez különféle .NET projektekben alkalmazható.
 
 ## Erőforrás
 

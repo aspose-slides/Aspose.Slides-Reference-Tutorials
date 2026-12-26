@@ -134,16 +134,20 @@ Zachęcamy do wypróbowania tego podejścia w kolejnym projekcie i podzielenia s
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami podczas ładowania właściwości?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy opcje ładowania są ustawione poprawnie.
-2. **Czy mogę używać Aspose.Slides z innymi platformami .NET?**
-   - Tak, obsługuje wiele wersji .NET Framework.
-3. **Czy dostęp do metadanych bez podania hasła jest bezpieczny?**
-   - Ta metoda skupia się wyłącznie na odczycie właściwości i nie narusza bezpieczeństwa pliku.
-4. **Jakie korzyści pod względem wydajności oferuje ta funkcja?**
-   - Zmniejsza wykorzystanie pamięci poprzez ładowanie minimalnej ilości danych potrzebnych do wykonania zadania.
-5. **Jak prawidłowo usuwać obiekty w Aspose.Slides?**
-   - Użyj `Dispose` metoda lub `using` oświadczeń mających na celu efektywne uwalnianie zasobów.
+**Jak radzić sobie z błędami podczas ładowania właściwości?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy opcje ładowania są ustawione poprawnie.
+
+**Czy mogę używać Aspose.Slides z innymi platformami .NET?**  
+Tak, obsługuje wiele wersji .NET Framework.
+
+**Czy dostęp do metadanych bez podania hasła jest bezpieczny?**  
+Ta metoda skupia się wyłącznie na odczycie właściwości i nie narusza bezpieczeństwa pliku.
+
+**Jakie korzyści pod względem wydajności oferuje ta funkcja?**  
+Zmniejsza wykorzystanie pamięci poprzez ładowanie minimalnej ilości danych potrzebnych do wykonania zadania.
+
+**Jak prawidłowo usuwać obiekty w Aspose.Slides?**  
+Użyj `Dispose` metoda lub `using` oświadczeń mających na celu efektywne uwalnianie zasobów.
 
 ## Zasoby
 

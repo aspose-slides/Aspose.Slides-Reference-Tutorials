@@ -150,16 +150,21 @@ Je hebt geleerd hoe je grafieklegenda's en aswaarden kunt aanpassen met Aspose.S
 Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Probeer deze oplossingen vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
-   Het is een krachtige bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
-2. **Hoe kan ik een licentie voor Aspose.Slides verkrijgen?**  
-   kunt een gratis proefversie krijgen of licenties kopen via de [Aspose-website](https://purchase.aspose.com/buy).
-3. **Is het mogelijk om het maken van diagrammen in PowerPoint te automatiseren met Aspose.Slides?**  
-   Ja, u kunt het toevoegen en wijzigen van grafieken automatiseren met Aspose.Slides voor .NET.
-4. **Kan ik meerdere grafieken tegelijk aanpassen?**  
-   Hoewel deze tutorial zich richt op afzonderlijke grafieken, is batchverwerking ook mogelijk door iteratie door dia's en vormen.
-5. **Wat zijn enkele veelvoorkomende fouten waar je op moet letten bij Aspose.Slides?**  
-   Zorg dat de padinstellingen voor documenten en licenties correct zijn en beheer bronnen zorgvuldig om geheugenlekken te voorkomen.
+
+**Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
+Het is een krachtige bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
+
+**Hoe kan ik een licentie voor Aspose.Slides verkrijgen?**  
+kunt een gratis proefversie krijgen of licenties kopen via de [Aspose-website](https://purchase.aspose.com/buy).
+
+**Is het mogelijk om het maken van diagrammen in PowerPoint te automatiseren met Aspose.Slides?**  
+Ja, u kunt het toevoegen en wijzigen van grafieken automatiseren met Aspose.Slides voor .NET.
+
+**Kan ik meerdere grafieken tegelijk aanpassen?**  
+Hoewel deze tutorial zich richt op afzonderlijke grafieken, is batchverwerking ook mogelijk door iteratie door dia's en vormen.
+
+**Wat zijn enkele veelvoorkomende fouten waar je op moet letten bij Aspose.Slides?**  
+Zorg dat de padinstellingen voor documenten en licenties correct zijn en beheer bronnen zorgvuldig om geheugenlekken te voorkomen.
 
 ## Bronnen
 - [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

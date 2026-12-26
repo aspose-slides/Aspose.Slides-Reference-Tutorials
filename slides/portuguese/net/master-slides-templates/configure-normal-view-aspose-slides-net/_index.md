@@ -145,16 +145,21 @@ Dominar a configuração normal do estado de exibição com o Aspose.Slides apri
 **Próximos passos:** Explore mais opções de personalização no Aspose.Slides ou integre essas técnicas aos seus projetos existentes para melhorar o envolvimento do usuário e a clareza.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Use o .NET CLI, o Package Manager Console ou a NuGet UI, conforme descrito acima.
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com limitações. Considere solicitar uma licença temporária ou adquirida para desbloquear todos os recursos.
-3. **Quais são alguns problemas comuns ao configurar propriedades de exibição?**
-   - Certifique-se de que o caminho da sua apresentação esteja correto e sempre descarte `Presentation` objetos corretamente para evitar vazamentos de memória.
-4. **Como soluciono problemas de exibição em apresentações?**
-   - Verifique novamente as configurações aplicadas para visualizar as propriedades e testar a consistência em diferentes dispositivos.
-5. **O Aspose.Slides pode ser integrado a outros sistemas?**
-   - Sim, ele oferece APIs abrangentes que podem ser usadas em conjunto com bancos de dados, serviços web ou aplicativos personalizados.
+
+**Como instalo o Aspose.Slides para .NET?**  
+Use o .NET CLI, o Package Manager Console ou a NuGet UI, conforme descrito acima.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere solicitar uma licença temporária ou adquirida para desbloquear todos os recursos.
+
+**Quais são alguns problemas comuns ao configurar propriedades de exibição?**  
+Certifique-se de que o caminho da sua apresentação esteja correto e sempre descarte `Presentation` objetos corretamente para evitar vazamentos de memória.
+
+**Como soluciono problemas de exibição em apresentações?**  
+Verifique novamente as configurações aplicadas para visualizar as propriedades e testar a consistência em diferentes dispositivos.
+
+**O Aspose.Slides pode ser integrado a outros sistemas?**  
+Sim, ele oferece APIs abrangentes que podem ser usadas em conjunto com bancos de dados, serviços web ou aplicativos personalizados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

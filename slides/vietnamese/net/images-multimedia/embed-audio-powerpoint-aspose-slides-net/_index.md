@@ -147,20 +147,21 @@ Bây giờ bạn đã biết cách thêm khung âm thanh nhúng vào trang chi�
 Để nâng cao kỹ năng của bạn hơn nữa, hãy thử nghiệm với các thành phần đa phương tiện khác hoặc tự động tạo bản trình bày trong các dự án của bạn. Tìm hiểu sâu hơn về tài liệu do Aspose cung cấp để biết các chức năng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng một trong các lệnh quản lý gói được nêu chi tiết ở trên để thêm nó vào dự án của bạn.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Nên dùng thử miễn phí hoặc giấy phép tạm thời để có đầy đủ tính năng.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng một trong các lệnh quản lý gói được nêu chi tiết ở trên để thêm nó vào dự án của bạn.
 
-3. **Aspose.Slides hỗ trợ những định dạng âm thanh nào?**
-   - Các định dạng phổ biến như MP3 và WAV thường được hỗ trợ; hãy tham khảo tài liệu để biết thông tin chi tiết.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Nên dùng thử miễn phí hoặc giấy phép tạm thời để có đầy đủ tính năng.
 
-4. **Làm thế nào để khắc phục sự cố phát lại âm thanh trong slide?**
-   - Đảm bảo đường dẫn tệp chính xác, kiểm tra cài đặt âm lượng và xác minh khả năng tương thích của phương tiện với các phiên bản PowerPoint.
+**Aspose.Slides hỗ trợ những định dạng âm thanh nào?**  
+Các định dạng phổ biến như MP3 và WAV thường được hỗ trợ; hãy tham khảo tài liệu để biết thông tin chi tiết.
 
-5. **Có thể tự động tạo bài thuyết trình bằng Aspose.Slides không?**
-   - Chắc chắn rồi! Aspose.Slides hỗ trợ tự động hóa mở rộng thông qua API, lý tưởng cho việc xử lý hàng loạt hoặc tạo nội dung động.
+**Làm thế nào để khắc phục sự cố phát lại âm thanh trong slide?**  
+Đảm bảo đường dẫn tệp chính xác, kiểm tra cài đặt âm lượng và xác minh khả năng tương thích của phương tiện với các phiên bản PowerPoint.
+
+**Có thể tự động tạo bài thuyết trình bằng Aspose.Slides không?**  
+Chắc chắn rồi! Aspose.Slides hỗ trợ tự động hóa mở rộng thông qua API, lý tưởng cho việc xử lý hàng loạt hoặc tạo nội dung động.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

@@ -129,16 +129,21 @@ Vi har utforskat hur man lägger till och manipulerar diagramserier med hjälp a
 Redo att ta dina presentationer till nästa nivå? Testa att implementera den här lösningen idag!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provlicens för att utforska dess funktioner.
-2. **Vilka typer av diagram stöder Aspose.Slides?**
-   - Den stöder olika diagramtyper inklusive kolumn-, linje-, cirkel- och mer.
-3. **Hur hanterar jag stora datamängder i diagram?**
-   - Optimera genom att bearbeta data i batchar och säkerställa effektiv minneshantering.
-4. **Finns det stöd för negativa värden i diagram?**
-   - Ja, du kan inkludera negativa värden när du lägger till datapunkter i serier.
-5. **Var kan jag hitta fler resurser om Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) och utforska ytterligare handledningar och exempel.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provlicens för att utforska dess funktioner.
+
+**Vilka typer av diagram stöder Aspose.Slides?**  
+Den stöder olika diagramtyper inklusive kolumn-, linje-, cirkel- och mer.
+
+**Hur hanterar jag stora datamängder i diagram?**  
+Optimera genom att bearbeta data i batchar och säkerställa effektiv minneshantering.
+
+**Finns det stöd för negativa värden i diagram?**  
+Ja, du kan inkludera negativa värden när du lägger till datapunkter i serier.
+
+**Var kan jag hitta fler resurser om Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) och utforska ytterligare handledningar och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -151,16 +151,20 @@ Explore recursos adicionais do Aspose.Slides, como transições de slides ou ani
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre `AddClone` e `InsertClone`?**
-   - `AddClone` acrescenta um slide clonado no final, enquanto `InsertClone` coloca-o em um índice especificado.
-2. **Posso clonar slides de uma apresentação para outra?**
-   - Sim, com etapas adicionais não abordadas neste tutorial, você pode mover slides entre apresentações.
-3. **Como posso garantir que o Aspose.Slides esteja instalado corretamente?**
-   - Verifique a instalação por meio do Gerenciador de Pacotes NuGet ou verifique as referências do projeto para o pacote.
-4. **O que devo fazer se meu slide clonado parecer diferente do esperado?**
-   - Garanta que todo o conteúdo e estilos sejam referenciados corretamente em suas operações de clonagem.
-5. **Existem limitações para clonar slides?**
-   - O desempenho pode variar com apresentações muito grandes; considere dividir as tarefas em partes mais fáceis de gerenciar.
+**Qual é a diferença entre `AddClone` e `InsertClone`?**  
+`AddClone` acrescenta um slide clonado no final, enquanto `InsertClone` coloca-o em um índice especificado.
+
+**Posso clonar slides de uma apresentação para outra?**  
+Sim, com etapas adicionais não abordadas neste tutorial, você pode mover slides entre apresentações.
+
+**Como posso garantir que o Aspose.Slides esteja instalado corretamente?**  
+Verifique a instalação por meio do Gerenciador de Pacotes NuGet ou verifique as referências do projeto para o pacote.
+
+**O que devo fazer se meu slide clonado parecer diferente do esperado?**  
+Garanta que todo o conteúdo e estilos sejam referenciados corretamente em suas operações de clonagem.
+
+**Existem limitações para clonar slides?**  
+O desempenho pode variar com apresentações muito grandes; considere dividir as tarefas em partes mais fáceis de gerenciar.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

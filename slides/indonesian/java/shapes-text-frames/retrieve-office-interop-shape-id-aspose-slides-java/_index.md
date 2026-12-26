@@ -136,20 +136,20 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Apa tujuan mengambil ID Bentuk Interop Office?**
-   - Untuk mengidentifikasi dan memanipulasi bentuk secara unik dalam presentasi PowerPoint secara terprogram.
+**Apa tujuan mengambil ID Bentuk Interop Office?**  
+Untuk mengidentifikasi dan memanipulasi bentuk secara unik dalam presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana saya dapat mengelola presentasi besar secara efisien dengan Aspose.Slides untuk Java?**
-   - Memanfaatkan teknik manajemen memori yang efisien dan membuang sumber daya dengan segera.
+**Bagaimana saya dapat mengelola presentasi besar secara efisien dengan Aspose.Slides untuk Java?**  
+Memanfaatkan teknik manajemen memori yang efisien dan membuang sumber daya dengan segera.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk evaluasi lanjutan.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk evaluasi lanjutan.
 
-4. **Apa saja masalah umum saat menyiapkan Aspose.Slides?**
-   - Ketergantungan yang salah dalam konfigurasi build Anda dan ketidakcocokan versi antara JDK dan Aspose.Slides.
+**Apa saja masalah umum saat menyiapkan Aspose.Slides?**  
+Ketergantungan yang salah dalam konfigurasi build Anda dan ketidakcocokan versi antara JDK dan Aspose.Slides.
 
-5. **Bagaimana cara mengintegrasikan Aspose.Slides ke dalam aplikasi Java yang ada?**
-   - Tambahkan pustaka sebagai dependensi melalui Maven, Gradle, atau unduhan langsung, lalu inisialisasi `Presentation` kelas dengan berkas Anda.
+**Bagaimana cara mengintegrasikan Aspose.Slides ke dalam aplikasi Java yang ada?**  
+Tambahkan pustaka sebagai dependensi melalui Maven, Gradle, atau unduhan langsung, lalu inisialisasi `Presentation` kelas dengan berkas Anda.
 
 ## Sumber daya
 

@@ -89,11 +89,22 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skonfigurować reguły zapasowe
 - Poznaj więcej funkcji Aspose.Slides i rozszerz możliwości swoich prezentacji.
 Gotowy, aby to wypróbować? Wdróż te kroki w swoim następnym projekcie i zobacz różnicę!
 ## Sekcja FAQ
-1. **Czym jest reguła rezerwowa czcionki?** Reguła określająca alternatywne czcionki dla nieobsługiwanych zakresów Unicode.
-2. **Jak zainstalować Aspose.Slides dla języka Python?** Używać `pip install aspose.slides` aby zainstalować go poprzez pip.
-3. **Czy mogę używać wielu czcionek zapasowych w jednej regule?** Tak, można określić listę czcionek zapasowych, rozdzielając je przecinkami.
-4. **A co jeśli czcionka zapasowa również nie jest dostępna?** System spróbuje użyć innych zainstalowanych czcionek lub domyślnie użyje czcionki podstawowej.
-5. **Jak uzyskać licencję Aspose zapewniającą pełną funkcjonalność?** Odwiedź stronę zakupową Aspose, aby nabyć stałą licencję.
+
+**Czym jest reguła rezerwowa czcionki?**  
+Reguła określająca alternatywne czcionki dla nieobsługiwanych zakresów Unicode.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby zainstalować go poprzez pip.
+
+**Czy mogę używać wielu czcionek zapasowych w jednej regule?**  
+Tak, można określić listę czcionek zapasowych, rozdzielając je przecinkami.
+
+**A co jeśli czcionka zapasowa również nie jest dostępna?**  
+System spróbuje użyć innych zainstalowanych czcionek lub domyślnie użyje czcionki podstawowej.
+
+**Jak uzyskać licencję Aspose zapewniającą pełną funkcjonalność?**  
+Odwiedź stronę zakupową Aspose, aby nabyć stałą licencję.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)
 - [Pobierać](https://releases.aspose.com/slides/python-net/)

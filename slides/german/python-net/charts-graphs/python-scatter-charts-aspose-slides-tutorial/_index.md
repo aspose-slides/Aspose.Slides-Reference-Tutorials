@@ -177,16 +177,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python Stre
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides?**
-   - Verwenden `pip install aspose.slides` um das Paket zu installieren.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Fordern Sie eine temporäre Lizenz an oder erwerben Sie eine Volllizenz, um den vollen Funktionsumfang zu nutzen.
-3. **Welche Diagrammtypen werden von Aspose.Slides unterstützt?**
-   - Eine große Auswahl, darunter Balken-, Linien-, Kreis- und Streudiagramme.
-4. **Wie passe ich Diagrammmarkierungen an?**
-   - Verwenden Sie die `marker` Eigenschaft zum Festlegen von Größe und Symboltyp.
-5. **Gibt es Einschränkungen bei der Verwendung von Aspose.Slides mit Python?**
-   - Die Leistung kann je nach Systemressourcen und Präsentationskomplexität variieren. Optimieren Sie die Leistung, indem Sie die in diesem Handbuch beschriebenen Best Practices befolgen.
+**Wie installiere ich Aspose.Slides?**  
+Verwenden `pip install aspose.slides` um das Paket zu installieren.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Fordern Sie eine temporäre Lizenz an oder erwerben Sie eine Volllizenz, um den vollen Funktionsumfang zu nutzen.
+
+**Welche Diagrammtypen werden von Aspose.Slides unterstützt?**  
+Eine große Auswahl, darunter Balken-, Linien-, Kreis- und Streudiagramme.
+
+**Wie passe ich Diagrammmarkierungen an?**  
+Verwenden Sie die `marker` Eigenschaft zum Festlegen von Größe und Symboltyp.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Slides mit Python?**  
+Die Leistung kann je nach Systemressourcen und Präsentationskomplexität variieren. Optimieren Sie die Leistung, indem Sie die in diesem Handbuch beschriebenen Best Practices befolgen.
 
 ## Ressourcen
 

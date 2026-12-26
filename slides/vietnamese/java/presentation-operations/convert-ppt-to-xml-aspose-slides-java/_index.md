@@ -137,16 +137,20 @@ Xin chúc mừng! Bạn đã học được cách chuyển đổi các bài thuy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp trình bày trong các ứng dụng Java.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời thông qua trang web của họ.
-3. **Tôi có thể chuyển đổi PPTX sang XML không?**
-   - Có, phương pháp này áp dụng cho cả định dạng PPT và PPTX.
-4. **Có một số giải pháp thay thế nào cho Aspose.Slides để chuyển đổi bài thuyết trình không?**
-   - Hãy cân nhắc sử dụng OpenXML SDK hoặc Apache POI để có chức năng tương tự trong Java.
-5. **Có giới hạn số lượng slide tôi có thể chuyển đổi không?**
-   - Không, nhưng hãy lưu ý đến việc sử dụng bộ nhớ đối với các tệp có dung lượng rất lớn.
+**Aspose.Slides Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp trình bày trong các ứng dụng Java.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời thông qua trang web của họ.
+
+**Tôi có thể chuyển đổi PPTX sang XML không?**  
+Có, phương pháp này áp dụng cho cả định dạng PPT và PPTX.
+
+**Có một số giải pháp thay thế nào cho Aspose.Slides để chuyển đổi bài thuyết trình không?**  
+Hãy cân nhắc sử dụng OpenXML SDK hoặc Apache POI để có chức năng tương tự trong Java.
+
+**Có giới hạn số lượng slide tôi có thể chuyển đổi không?**  
+Không, nhưng hãy lưu ý đến việc sử dụng bộ nhớ đối với các tệp có dung lượng rất lớn.
 
 ## Tài nguyên
 

@@ -142,16 +142,20 @@ Bây giờ bạn đã học cách thiết lập hiệu quả kích thước bong
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình trong Python.
-2. **Làm thế nào tôi có thể điều chỉnh kích thước bong bóng để biểu thị chiều cao thay vì chiều rộng?**
-   Thay đổi `BubbleSizeRepresentationType.WIDTH` ĐẾN `BubbleSizeRepresentationType.HEIGHT`.
-3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ khác không?**
-   Có, nó hỗ trợ nhiều môi trường lập trình bao gồm .NET và Java.
-4. **Những lợi thế chính của việc sử dụng Aspose.Slides là gì?**
-   Nó cho phép tự động hóa việc tạo, chỉnh sửa và xuất bản bài thuyết trình một cách liền mạch.
-5. **Sử dụng Aspose.Slides cho Python có mất phí không?**
-   Có bản dùng thử miễn phí; tuy nhiên, nếu sử dụng cho mục đích thương mại thì cần phải mua giấy phép.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình trong Python.
+
+**Làm thế nào tôi có thể điều chỉnh kích thước bong bóng để biểu thị chiều cao thay vì chiều rộng?**  
+Thay đổi `BubbleSizeRepresentationType.WIDTH` ĐẾN `BubbleSizeRepresentationType.HEIGHT`.
+
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ khác không?**  
+Có, nó hỗ trợ nhiều môi trường lập trình bao gồm .NET và Java.
+
+**Những lợi thế chính của việc sử dụng Aspose.Slides là gì?**  
+Nó cho phép tự động hóa việc tạo, chỉnh sửa và xuất bản bài thuyết trình một cách liền mạch.
+
+**Sử dụng Aspose.Slides cho Python có mất phí không?**  
+Có bản dùng thử miễn phí; tuy nhiên, nếu sử dụng cho mục đích thương mại thì cần phải mua giấy phép.
 
 ## Tài nguyên
 

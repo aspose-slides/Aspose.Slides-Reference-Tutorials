@@ -134,20 +134,20 @@ Nästa steg inkluderar att fördjupa sig i Aspose.Slides omfattande funktioner e
 
 ## FAQ-sektion
 
-1. **Kan jag rotera andra former än rektanglar?**
-   Ja, tillämpa samma rotationslogik på alla autoformer som stöds av Aspose.Slides.
+**Kan jag rotera andra former än rektanglar?**  
+Ja, tillämpa samma rotationslogik på alla autoformer som stöds av Aspose.Slides.
 
-2. **Vad händer om min presentationsfil inte sparas korrekt?**
-   Se till att din `dataDir` vägen är korrekt och tillgänglig.
+**Vad händer om min presentationsfil inte sparas korrekt?**  
+Se till att din `dataDir` vägen är korrekt och tillgänglig.
 
-3. **Hur roterar jag en form till en godtycklig vinkel?**
-   Ställ in `Rotation` egenskapen till valfritt önskat värde i grader.
+**Hur roterar jag en form till en godtycklig vinkel?**  
+Ställ in `Rotation` egenskapen till valfritt önskat värde i grader.
 
-4. **Är Aspose.Slides för .NET lämpligt för stora presentationer?**
-   Ja, men överväg prestandaoptimeringsteknikerna som nämndes tidigare.
+**Är Aspose.Slides för .NET lämpligt för stora presentationer?**  
+Ja, men överväg prestandaoptimeringsteknikerna som nämndes tidigare.
 
-5. **Vilka alternativ finns det till Aspose.Slides?**
-   Bibliotek som OpenXML SDK eller Microsoft Interop kan också manipulera PowerPoint-filer med olika metoder och inställningar.
+**Vilka alternativ finns det till Aspose.Slides?**  
+Bibliotek som OpenXML SDK eller Microsoft Interop kan också manipulera PowerPoint-filer med olika metoder och inställningar.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

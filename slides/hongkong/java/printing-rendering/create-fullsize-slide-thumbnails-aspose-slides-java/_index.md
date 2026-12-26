@@ -154,20 +154,20 @@ finally {
 
 ## 常見問題部分
 
-1. **如何使用 Maven 或 Gradle 安裝 Aspose.Slides for Java？**
-   - 請依照「設定 Aspose.Slides for Java」下提供的設定說明進行操作。
+**如何使用 Maven 或 Gradle 安裝 Aspose.Slides for Java？**  
+請依照「設定 Aspose.Slides for Java」下提供的設定說明進行操作。
 
-2. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用，探索其功能。
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，探索其功能。
 
-3. **Aspose.Slides for Java 支援哪些檔案格式？**
-   - 除了 PPTX，它還支援 PDF、TIFF 等各種格式。
+**Aspose.Slides for Java 支援哪些檔案格式？**  
+除了 PPTX，它還支援 PDF、TIFF 等各種格式。
 
-4. **處理大型簡報時如何確保高效使用記憶體？**
-   - 處置 `Presentation` 及時處理物件並以可管理的批次處理幻燈片。
+**處理大型簡報時如何確保高效使用記憶體？**  
+處置 `Presentation` 及時處理物件並以可管理的批次處理幻燈片。
 
-5. **Aspose.Slides 適合 Web 應用程式嗎？**
-   - 絕對地！它旨在無縫整合到各種平台，包括網路環境。
+**Aspose.Slides 適合 Web 應用程式嗎？**  
+絕對地！它旨在無縫整合到各種平台，包括網路環境。
 
 ## 資源
 

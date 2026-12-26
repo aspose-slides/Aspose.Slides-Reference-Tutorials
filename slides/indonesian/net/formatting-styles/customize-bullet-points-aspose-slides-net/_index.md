@@ -184,20 +184,20 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk memanipulasi presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk memanipulasi presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk membeli atau mendapatkan lisensi uji coba sementara.
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk membeli atau mendapatkan lisensi uji coba sementara.
 
-3. **Bisakah saya mengubah gaya poin secara langsung selama presentasi?**
-   - Meskipun perubahan dinamis memerlukan pengaturan khusus, Anda dapat menyiapkan slide dengan berbagai gaya sebelumnya menggunakan fitur ini.
+**Bisakah saya mengubah gaya poin secara langsung selama presentasi?**  
+Meskipun perubahan dinamis memerlukan pengaturan khusus, Anda dapat menyiapkan slide dengan berbagai gaya sebelumnya menggunakan fitur ini.
 
-4. **Format file apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai format seperti PPTX, PDF, dan banyak lagi; lihat [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk rinciannya.
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format seperti PPTX, PDF, dan banyak lagi; lihat [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk rinciannya.
 
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pengembang lain dan staf Aspose.
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pengembang lain dan staf Aspose.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -181,9 +181,12 @@ Anda kini telah menguasai dasar-dasar pembuatan dan konfigurasi diagram pai di P
 - Bagikan kreasi Anda untuk menunjukkan kekuatan visualisasi data otomatis.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis. Untuk penggunaan lebih lama, pertimbangkan untuk membeli lisensi.
-2. **Bagaimana cara menyesuaikan warna bagan pada bagan pai?**
-   - Menggunakan `IsColorVaried` pada `ParentSeriesGroup` untuk mengaktifkan warna irisan yang bervariasi.
-3. **Bagaimana jika presentasi saya lambat saat menangani banyak bagan?**
-   - Optimalkan dengan mengurangi kompleksitas data dan gunakan kembali objek bagan jika memungkinkan.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis. Untuk penggunaan lebih lama, pertimbangkan untuk membeli lisensi.
+
+**Bagaimana cara menyesuaikan warna bagan pada bagan pai?**  
+Menggunakan `IsColorVaried` pada `ParentSeriesGroup` untuk mengaktifkan warna irisan yang bervariasi.
+
+**Bagaimana jika presentasi saya lambat saat menangani banyak bagan?**  
+Optimalkan dengan mengurangi kompleksitas data dan gunakan kembali objek bagan jika memungkinkan.

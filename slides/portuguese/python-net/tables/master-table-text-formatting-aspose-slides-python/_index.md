@@ -230,8 +230,8 @@ Os próximos passos incluem experimentar diferentes layouts de tabela, estilos d
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides Python?**
-   - Usar `pip install aspose.slides` para configurar seu ambiente rapidamente.
+**Como instalo o Aspose.Slides Python?**  
+Usar `pip install aspose.slides` para configurar seu ambiente rapidamente.
 
-2. **Posso formatar texto dentro de formas?**
-   - Sim, você pode adicionar e estilizar texto em vários formatos para enfatizar pontos importantes.
+**Posso formatar texto dentro de formas?**  
+Sim, você pode adicionar e estilizar texto em vários formatos para enfatizar pontos importantes.

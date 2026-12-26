@@ -145,16 +145,20 @@ Nous vous encourageons à expérimenter ces techniques dans vos projets !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour manipuler les fichiers PowerPoint par programmation.
-2. **Comment gérer les liens brisés à l'aide d'Aspose.Slides ?**
-   - Extrayez les URL actuelles et originales pour identifier les divergences.
-3. **Puis-je extraire des hyperliens de toutes les diapositives à la fois ?**
-   - Oui, parcourez chaque diapositive et forme selon vos besoins.
-4. **Est-il possible de mettre à jour les liens par programmation ?**
-   - Absolument, utilisez les méthodes API d'Aspose.Slides pour mettre à jour les propriétés des hyperliens.
-5. **Que dois-je faire si mon fichier de licence est manquant ?**
-   - Vous pouvez toujours essayer les fonctionnalités en mode d'essai, mais certaines limitations peuvent s'appliquer.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour manipuler les fichiers PowerPoint par programmation.
+
+**Comment gérer les liens brisés à l'aide d'Aspose.Slides ?**  
+Extrayez les URL actuelles et originales pour identifier les divergences.
+
+**Puis-je extraire des hyperliens de toutes les diapositives à la fois ?**  
+Oui, parcourez chaque diapositive et forme selon vos besoins.
+
+**Est-il possible de mettre à jour les liens par programmation ?**  
+Absolument, utilisez les méthodes API d'Aspose.Slides pour mettre à jour les propriétés des hyperliens.
+
+**Que dois-je faire si mon fichier de licence est manquant ?**  
+Vous pouvez toujours essayer les fonctionnalités en mode d'essai, mais certaines limitations peuvent s'appliquer.
 
 ## Ressources
 - **Documentation:** [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

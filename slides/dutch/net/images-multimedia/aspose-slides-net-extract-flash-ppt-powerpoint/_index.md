@@ -141,16 +141,20 @@ Probeer deze technieken vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt manipuleren, inclusief extractie- en wijzigingstaken.
-2. **Hoe kan ik andere multimediatypen extraheren met Aspose.Slides?**
-   - Er gelden vergelijkbare methoden: gebruik de relevante namen en eigenschappen van de besturingselementen.
-3. **Kan ik dit proces automatiseren voor meerdere dia's of bestanden?**
-   - Ja, door programmatisch over alle dia's en presentaties te itereren.
-4. **Wat moet ik doen als een Flash-object niet in mijn dia wordt gevonden?**
-   - Controleer de naam van het Flash-object nogmaals en zorg ervoor dat het op de gewenste dia staat.
-5. **Is Aspose.Slides gratis te gebruiken voor commerciële doeleinden?**
-   - Er is een proefversie beschikbaar, maar voor commercieel gebruik is een licentie vereist.
+**Wat is Aspose.Slides?**  
+Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt manipuleren, inclusief extractie- en wijzigingstaken.
+
+**Hoe kan ik andere multimediatypen extraheren met Aspose.Slides?**  
+Er gelden vergelijkbare methoden: gebruik de relevante namen en eigenschappen van de besturingselementen.
+
+**Kan ik dit proces automatiseren voor meerdere dia's of bestanden?**  
+Ja, door programmatisch over alle dia's en presentaties te itereren.
+
+**Wat moet ik doen als een Flash-object niet in mijn dia wordt gevonden?**  
+Controleer de naam van het Flash-object nogmaals en zorg ervoor dat het op de gewenste dia staat.
+
+**Is Aspose.Slides gratis te gebruiken voor commerciële doeleinden?**  
+Er is een proefversie beschikbaar, maar voor commercieel gebruik is een licentie vereist.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

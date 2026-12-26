@@ -230,8 +230,8 @@ Les prochaines étapes incluent l’expérimentation de différentes disposition
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides Python ?**
-   - Utiliser `pip install aspose.slides` pour configurer rapidement votre environnement.
+**Comment installer Aspose.Slides Python ?**  
+Utiliser `pip install aspose.slides` pour configurer rapidement votre environnement.
 
-2. **Puis-je formater du texte dans des formes ?**
-   - Oui, vous pouvez ajouter et styliser du texte sous différentes formes pour souligner des points importants.
+**Puis-je formater du texte dans des formes ?**  
+Oui, vous pouvez ajouter et styliser du texte sous différentes formes pour souligner des points importants.

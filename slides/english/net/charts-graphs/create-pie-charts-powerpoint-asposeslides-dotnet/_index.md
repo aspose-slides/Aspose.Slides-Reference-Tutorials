@@ -186,9 +186,12 @@ You've now mastered the essentials of creating and configuring pie charts in Pow
 - Share your creations to demonstrate the power of automated data visualization.
 
 ## FAQ Section
-1. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a free trial. For extended use, consider purchasing a license.
-2. **How do I customize chart colors in pie charts?**
-   - Use `IsColorVaried` on the `ParentSeriesGroup` to enable varied slice colors.
-3. **What if my presentation is slow when handling many charts?**
-   - Optimize by reducing data complexity and reusing chart objects where possible.
+
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a free trial. For extended use, consider purchasing a license.
+
+**How do I customize chart colors in pie charts?**  
+Use `IsColorVaried` on the `ParentSeriesGroup` to enable varied slice colors.
+
+**What if my presentation is slow when handling many charts?**  
+Optimize by reducing data complexity and reusing chart objects where possible.

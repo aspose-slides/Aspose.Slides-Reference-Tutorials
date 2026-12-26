@@ -184,20 +184,20 @@ Has aprendido a crear y personalizar gráficos de barras de error con Aspose.Sli
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip para instalarlo a través de `pip install aspose.slides`.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip para instalarlo a través de `pip install aspose.slides`.
 
-2. **¿Puedo utilizar barras de error con otros tipos de gráficos que no sean gráficos de burbujas?**
-   - Sí, puede aplicar barras de error a varios tipos de gráficos compatibles con Aspose.Slides.
+**¿Puedo utilizar barras de error con otros tipos de gráficos que no sean gráficos de burbujas?**  
+Sí, puede aplicar barras de error a varios tipos de gráficos compatibles con Aspose.Slides.
 
-3. **¿Cuál es la diferencia entre las barras de error fijas y porcentuales?**
-   - Los valores fijos proporcionan un margen de error constante, mientras que los porcentajes se escalan en relación con los puntos de datos.
+**¿Cuál es la diferencia entre las barras de error fijas y porcentuales?**  
+Los valores fijos proporcionan un margen de error constante, mientras que los porcentajes se escalan en relación con los puntos de datos.
 
-4. **¿Existe un límite en la cantidad de barras de error que puedo agregar por serie?**
-   - Generalmente, puede configurar barras de error tanto del eje X como del eje Y para cada serie.
+**¿Existe un límite en la cantidad de barras de error que puedo agregar por serie?**  
+Generalmente, puede configurar barras de error tanto del eje X como del eje Y para cada serie.
 
-5. **¿Cómo puedo manejar los errores al guardar una presentación?**
-   - Asegúrese de que el directorio de salida exista y verifique los permisos de archivo para evitar problemas comunes de guardado.
+**¿Cómo puedo manejar los errores al guardar una presentación?**  
+Asegúrese de que el directorio de salida exista y verifique los permisos de archivo para evitar problemas comunes de guardado.
 
 ## Recursos
 

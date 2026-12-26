@@ -139,16 +139,20 @@ Terapkan solusi ini pada proyek Anda berikutnya. Jika Anda mengalami masalah, hu
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menyertakan hanya slide tersembunyi tertentu?**
-   - Aspose.Slides memungkinkan pengaktifan semua slide tersembunyi secara global. Untuk penyertaan selektif, pertimbangkan manajemen slide manual.
-2. **Bisakah proses ini diotomatisasi dalam mode batch?**
-   - Ya, otomatisasi konversi beberapa file PPTX dengan mengulangi direktori dan menerapkan logika yang sama ke setiap file.
-3. **Bagaimana jika saya menemui masalah perizinan selama evaluasi?**
-   - Pastikan lisensi Anda diatur dengan benar menggunakan `License` kelas atau pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh.
-4. **Bagaimana saya dapat menyesuaikan kualitas keluaran PDF?**
-   - Jelajahi lainnya `PdfOptions` pengaturan seperti kualitas JPEG dan tingkat kepatuhan untuk menyesuaikan keluaran sesuai kebutuhan.
-5. **Apakah ada batasan ukuran file saat mengonversi slide?**
-   - Aspose.Slides menangani berkas besar secara efisien, tetapi selalu pastikan sistem Anda memiliki sumber daya yang cukup untuk kinerja optimal.
+**Bagaimana cara menyertakan hanya slide tersembunyi tertentu?**  
+Aspose.Slides memungkinkan pengaktifan semua slide tersembunyi secara global. Untuk penyertaan selektif, pertimbangkan manajemen slide manual.
+
+**Bisakah proses ini diotomatisasi dalam mode batch?**  
+Ya, otomatisasi konversi beberapa file PPTX dengan mengulangi direktori dan menerapkan logika yang sama ke setiap file.
+
+**Bagaimana jika saya menemui masalah perizinan selama evaluasi?**  
+Pastikan lisensi Anda diatur dengan benar menggunakan `License` kelas atau pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh.
+
+**Bagaimana saya dapat menyesuaikan kualitas keluaran PDF?**  
+Jelajahi lainnya `PdfOptions` pengaturan seperti kualitas JPEG dan tingkat kepatuhan untuk menyesuaikan keluaran sesuai kebutuhan.
+
+**Apakah ada batasan ukuran file saat mengonversi slide?**  
+Aspose.Slides menangani berkas besar secara efisien, tetapi selalu pastikan sistem Anda memiliki sumber daya yang cukup untuk kinerja optimal.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

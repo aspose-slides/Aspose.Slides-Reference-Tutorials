@@ -136,20 +136,20 @@ Ya domina la recuperación de IDs de formas de interoperabilidad de Office con A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de recuperar los ID de formas de Office Interop?**
-   - Identificar y manipular de forma única formas dentro de una presentación de PowerPoint mediante programación.
+**¿Cuál es el propósito de recuperar los ID de formas de Office Interop?**  
+Identificar y manipular de forma única formas dentro de una presentación de PowerPoint mediante programación.
 
-2. **¿Cómo puedo gestionar presentaciones grandes de manera eficiente con Aspose.Slides para Java?**
-   - Utilice técnicas eficientes de gestión de memoria y deseche los recursos rápidamente.
+**¿Cómo puedo gestionar presentaciones grandes de manera eficiente con Aspose.Slides para Java?**  
+Utilice técnicas eficientes de gestión de memoria y deseche los recursos rápidamente.
 
-3. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal para una evaluación extendida.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal para una evaluación extendida.
 
-4. **¿Cuáles son algunos problemas comunes al configurar Aspose.Slides?**
-   - Dependencias incorrectas en su configuración de compilación y desajustes de versiones entre JDK y Aspose.Slides.
+**¿Cuáles son algunos problemas comunes al configurar Aspose.Slides?**  
+Dependencias incorrectas en su configuración de compilación y desajustes de versiones entre JDK y Aspose.Slides.
 
-5. **¿Cómo integro Aspose.Slides en una aplicación Java existente?**
-   - Agregue la biblioteca como una dependencia a través de Maven, Gradle o descarga directa, luego inicialice la `Presentation` clase con tus archivos.
+**¿Cómo integro Aspose.Slides en una aplicación Java existente?**  
+Agregue la biblioteca como una dependencia a través de Maven, Gradle o descarga directa, luego inicialice la `Presentation` clase con tus archivos.
 
 ## Recursos
 

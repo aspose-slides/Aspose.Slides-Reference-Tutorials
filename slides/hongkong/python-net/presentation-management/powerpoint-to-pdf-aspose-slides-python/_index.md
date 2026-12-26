@@ -168,16 +168,20 @@ presentation.save(output_path_ua, slides.export.SaveFormat.PDF, class_pdf_option
 
 ## 常見問題部分
 
-1. **PDF/A-1a 和 PDF/A-1b 有什麼區別？**
-   - PDF/A-1a 專注於嵌入元資料以進行長期存檔，而 PDF/A-1b 則確保無需元資料的視覺保真度。
-2. **我可以使用 Aspose.Slides 將簡報轉換為 PDF 以外的格式嗎？**
-   - 是的，Aspose.Slides 支援匯出為各種格式，如圖片和 HTML。
-3. **如果轉換後的 PDF 無法正確打開，我該怎麼辦？**
-   - 檢查合規性設定並確保您的轉換過程符合必要的標準。
-4. **如何使用 Aspose.Slides 高效處理大型 PowerPoint 文件？**
-   - 考慮單獨處理幻燈片或根據 Aspose 的指南優化記憶體使用。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 並探索社區論壇以獲取更多支援和範例。
+**PDF/A-1a 和 PDF/A-1b 有什麼區別？**  
+PDF/A-1a 專注於嵌入元資料以進行長期存檔，而 PDF/A-1b 則確保無需元資料的視覺保真度。
+
+**我可以使用 Aspose.Slides 將簡報轉換為 PDF 以外的格式嗎？**  
+是的，Aspose.Slides 支援匯出為各種格式，如圖片和 HTML。
+
+**如果轉換後的 PDF 無法正確打開，我該怎麼辦？**  
+檢查合規性設定並確保您的轉換過程符合必要的標準。
+
+**如何使用 Aspose.Slides 高效處理大型 PowerPoint 文件？**  
+考慮單獨處理幻燈片或根據 Aspose 的指南優化記憶體使用。
+
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 並探索社區論壇以獲取更多支援和範例。
 
 ## 資源
 - 文件: [Aspose Slides for Python 文檔](https://reference.aspose.com/slides/python-net/)

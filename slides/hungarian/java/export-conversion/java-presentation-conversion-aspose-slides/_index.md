@@ -99,16 +99,22 @@ Ez a struktúra garantálja, hogy az erőforrások automatikusan felszabadulnak,
 ## Következtetés
 Most már elsajátítottad a prezentációk konvertálásának alapjait az Aspose.Slides for Java segítségével, miközben biztosítod a hatékony erőforrás-gazdálkodást. Készségeid további fejlesztése érdekében érdemes lehet felfedezned az Aspose.Slides által kínált további funkciókat, vagy integrálnod más, általad használt rendszerekkel. Készen állsz arra, hogy ezt a megoldást a saját projektjeidben is megvalósítsd? Próbáld ki, és nézd meg, hogyan egyszerűsíti a prezentációk konvertálási feladataidat!
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides Java-ban való használatához?**
-   - JDK 16-os vagy újabb verzióra és egy kompatibilis IDE-re, például IntelliJ IDEA-ra vagy Eclipse-re van szükséged.
-2. **Hogyan kezdhetem el az Aspose.Slides ingyenes próbaverzióját?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/slides/java/) a könyvtár letöltéséhez és a kísérletezés megkezdéséhez.
-3. **Átalakíthatok prezentációkat XPS-től eltérő formátumba?**
-   - Igen, az Aspose.Slides különféle kimeneti formátumokat támogat, beleértve a PDF-et, PNG-t és egyebeket.
-4. **Mit tegyek, ha a prezentáció konvertálása sikertelen?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és keressen kivételeket a try blokkban, amelyek nyomokat adhatnak.
-5. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány prezentációt konvertálhatok?**
-   - Bár az Aspose.Slides önmagában nem szab korlátokat, a rendszer erőforrásai befolyásolhatják a kötegelt feldolgozás hatékonyságát.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Java-ban való használatához?**  
+JDK 16-os vagy újabb verzióra és egy kompatibilis IDE-re, például IntelliJ IDEA-ra vagy Eclipse-re van szükséged.
+
+**Hogyan kezdhetem el az Aspose.Slides ingyenes próbaverzióját?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/slides/java/) a könyvtár letöltéséhez és a kísérletezés megkezdéséhez.
+
+**Átalakíthatok prezentációkat XPS-től eltérő formátumba?**  
+Igen, az Aspose.Slides különféle kimeneti formátumokat támogat, beleértve a PDF-et, PNG-t és egyebeket.
+
+**Mit tegyek, ha a prezentáció konvertálása sikertelen?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és keressen kivételeket a try blokkban, amelyek nyomokat adhatnak.
+
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány prezentációt konvertálhatok?**  
+Bár az Aspose.Slides önmagában nem szab korlátokat, a rendszer erőforrásai befolyásolhatják a kötegelt feldolgozás hatékonyságát.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)
 - [Letöltés](https://releases.aspose.com/slides/java/)

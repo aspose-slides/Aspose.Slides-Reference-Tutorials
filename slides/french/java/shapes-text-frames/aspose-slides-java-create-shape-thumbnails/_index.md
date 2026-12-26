@@ -137,20 +137,21 @@ Vous savez maintenant comment créer des miniatures de formes à partir de prés
 Prêt à implémenter cette solution dans vos projets ? Essayez-la dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Java à l'aide de Gradle ?**
-   - Ajoutez la dépendance comme indiqué dans la section de configuration et synchronisez votre projet avec les fichiers Gradle.
 
-2. **Puis-je générer des vignettes pour plusieurs formes sur une diapositive ?**
-   - Oui, itérer sur le `getShapes()` collection pour créer des images pour chaque forme.
+**Comment installer Aspose.Slides pour Java à l'aide de Gradle ?**  
+Ajoutez la dépendance comme indiqué dans la section de configuration et synchronisez votre projet avec les fichiers Gradle.
 
-3. **Dans quels formats de fichiers puis-je enregistrer la miniature ?**
-   - Aspose.Slides prend en charge l'enregistrement d'images dans divers formats tels que PNG, JPEG et BMP.
+**Puis-je générer des vignettes pour plusieurs formes sur une diapositive ?**  
+Oui, itérer sur le `getShapes()` collection pour créer des images pour chaque forme.
 
-4. **Comment gérer les diapositives sans formes ?**
-   - Vérifiez si une diapositive contient des formes avant de tenter de générer des miniatures.
+**Dans quels formats de fichiers puis-je enregistrer la miniature ?**  
+Aspose.Slides prend en charge l'enregistrement d'images dans divers formats tels que PNG, JPEG et BMP.
 
-5. **Est-il possible d'ajuster la qualité de la vignette générée ?**
-   - Oui, vous pouvez spécifier les dimensions et les paramètres de compression dans le `save()` paramètres de la méthode.
+**Comment gérer les diapositives sans formes ?**  
+Vérifiez si une diapositive contient des formes avant de tenter de générer des miniatures.
+
+**Est-il possible d'ajuster la qualité de la vignette générée ?**  
+Oui, vous pouvez spécifier les dimensions et les paramètres de compression dans le `save()` paramètres de la méthode.
 
 ## Ressources
 - [Documentation Java d'Aspose.Slides](https://reference.aspose.com/slides/java/)

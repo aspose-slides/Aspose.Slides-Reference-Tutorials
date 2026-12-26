@@ -148,16 +148,20 @@ Sebagai langkah berikutnya, pertimbangkan untuk bereksperimen dengan fitur Aspos
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan ini untuk PDF?**
-   - Ya, Aspose.Slides mendukung berbagai format termasuk PDF. Lihat dokumentasi untuk metode spesifik.
-2. **Bagaimana cara menangani beberapa penggantian teks secara efisien?**
-   - Memanfaatkan pemrosesan batch dan mengoptimalkan kriteria pencarian Anda.
-3. **Bagaimana jika presentasi saya sangat besar?**
-   - Pertimbangkan untuk membaginya menjadi bagian yang lebih kecil atau mengoptimalkan penggunaan memori seperti yang dibahas dalam pertimbangan kinerja.
-4. **Apakah fitur ini tersedia untuk semua versi Aspose.Slides?**
-   - Selalu periksa dokumentasi terbaru untuk memastikan kompatibilitas dengan versi Anda.
-5. **Bagaimana cara memecahkan masalah panggilan balik?**
-   - Pastikan penerapan yang tepat `IFindResultCallback` dan verifikasi bahwa kriteria pencarian Anda cocok dengan teks yang dimaksud.
+**Bisakah saya menggunakan ini untuk PDF?**  
+Ya, Aspose.Slides mendukung berbagai format termasuk PDF. Lihat dokumentasi untuk metode spesifik.
+
+**Bagaimana cara menangani beberapa penggantian teks secara efisien?**  
+Memanfaatkan pemrosesan batch dan mengoptimalkan kriteria pencarian Anda.
+
+**Bagaimana jika presentasi saya sangat besar?**  
+Pertimbangkan untuk membaginya menjadi bagian yang lebih kecil atau mengoptimalkan penggunaan memori seperti yang dibahas dalam pertimbangan kinerja.
+
+**Apakah fitur ini tersedia untuk semua versi Aspose.Slides?**  
+Selalu periksa dokumentasi terbaru untuk memastikan kompatibilitas dengan versi Anda.
+
+**Bagaimana cara memecahkan masalah panggilan balik?**  
+Pastikan penerapan yang tepat `IFindResultCallback` dan verifikasi bahwa kriteria pencarian Anda cocok dengan teks yang dimaksud.
 
 ## Sumber daya
 

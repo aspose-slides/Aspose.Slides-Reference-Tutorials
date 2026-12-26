@@ -148,20 +148,20 @@ Denemeye hazır mısınız? Otomatik slayt düzenlemenin ne kadar güçlü olabi
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?** 
-   Python kullanarak PowerPoint sunumlarınızı programlı bir şekilde düzenlemenize olanak sağlayan bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint sunumlarınızı programlı bir şekilde düzenlemenize olanak sağlayan bir kütüphane.
 
-2. **Bu kodu yalnızca mevcut slaytlar için mi kullanabilirim?**
-   Evet, değiştirin `pres.slides[0]` Farklı bir slayt dizinini veya adını hedefleyen satır.
+**Bu kodu yalnızca mevcut slaytlar için mi kullanabilirim?**  
+Evet, değiştirin `pres.slides[0]` Farklı bir slayt dizinini veya adını hedefleyen satır.
 
-3. **Metin kutusu stillerini nasıl özelleştirebilirim?**
-   Yazı tipi boyutunu, rengini ve diğer biçimlendirme seçeneklerini ayarlamak için ek Aspose.Slides özelliklerini ve yöntemlerini kullanın.
+**Metin kutusu stillerini nasıl özelleştirebilirim?**  
+Yazı tipi boyutunu, rengini ve diğer biçimlendirme seçeneklerini ayarlamak için ek Aspose.Slides özelliklerini ve yöntemlerini kullanın.
 
-4. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   Deneme sürümünü kısıtlamalarla kullanmaya devam etmeniz veya Aspose'un satın alma portalından yenilemeniz gerekecektir.
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Deneme sürümünü kısıtlamalarla kullanmaya devam etmeniz veya Aspose'un satın alma portalından yenilemeniz gerekecektir.
 
-5. **Python için Aspose.Slides'a alternatifler var mı?**
-   Diğer kütüphaneler gibi `python-pptx` benzer işlevler sunar ancak Aspose.Slides tarafından sağlanan tüm özellikleri desteklemeyebilir.
+**Python için Aspose.Slides'a alternatifler var mı?**  
+Diğer kütüphaneler gibi `python-pptx` benzer işlevler sunar ancak Aspose.Slides tarafından sağlanan tüm özellikleri desteklemeyebilir.
 
 ## Kaynaklar
 

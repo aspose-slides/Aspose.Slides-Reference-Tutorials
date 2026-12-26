@@ -172,20 +172,20 @@ Nauczyłeś się, jak skutecznie aktualizować właściwości programu PowerPoin
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie poprosić o tymczasową licencję na potrzeby dłuższego testowania.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie poprosić o tymczasową licencję na potrzeby dłuższego testowania.
 
-2. **Jakie formaty plików obsługuje Aspose.Slides?**
-   - Obsługuje różne formaty prezentacji, w tym PPTX, ODP i inne.
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Obsługuje różne formaty prezentacji, w tym PPTX, ODP i inne.
 
-3. **Jak poradzić sobie z błędami licencyjnymi w kodzie?**
-   - Przed użyciem jakichkolwiek funkcji biblioteki upewnij się, że plik licencji jest prawidłowo odwoływany i zainicjowany.
+**Jak poradzić sobie z błędami licencyjnymi w kodzie?**  
+Przed użyciem jakichkolwiek funkcji biblioteki upewnij się, że plik licencji jest prawidłowo odwoływany i zainicjowany.
 
-4. **Czy mogę używać Aspose.Slides z innymi aplikacjami .NET?**
-   - Tak, jest kompatybilny z różnymi środowiskami .NET, takimi jak .NET Core i .NET 5/6.
+**Czy mogę używać Aspose.Slides z innymi aplikacjami .NET?**  
+Tak, jest kompatybilny z różnymi środowiskami .NET, takimi jak .NET Core i .NET 5/6.
 
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Slides?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Slides?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** Dowiedz się więcej na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

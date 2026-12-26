@@ -143,20 +143,21 @@ Przełączanie wierszy i kolumn na wykresach za pomocą **Aspose.Slides dla Java
 Odkryj więcej funkcji Aspose.Slides, takich jak dodawanie animacji i dostosowywanie stylów wykresów, aby jeszcze bardziej udoskonalić swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby o nie poprosić.
-   
-2. **Czy tę metodę można stosować do innych typów wykresów?**
-   - Tak, możesz zastosować podobną logikę do innych typów wykresów obsługiwanych przez Aspose.Slides.
 
-3. **Co zrobić, jeśli moje źródło danych nie jest plikiem programu PowerPoint?**
-   - Przed zastosowaniem tych metod możesz najpierw utworzyć dane w formacie prezentacji lub zaimportować je do niego.
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby o nie poprosić.
 
-4. **Czy istnieje wsparcie dla wersji Java starszych niż JDK 16?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) Aby uzyskać szczegóły dotyczące zgodności.
+**Czy tę metodę można stosować do innych typów wykresów?**  
+Tak, możesz zastosować podobną logikę do innych typów wykresów obsługiwanych przez Aspose.Slides.
 
-5. **Jak rozwiązywać problemy z Aspose.Slides?**
-   - Skonsultuj się z [forum wsparcia](https://forum.aspose.com/c/slides/11) lub zapoznaj się z oficjalną dokumentacją, aby uzyskać wskazówki.
+**Co zrobić, jeśli moje źródło danych nie jest plikiem programu PowerPoint?**  
+Przed zastosowaniem tych metod możesz najpierw utworzyć dane w formacie prezentacji lub zaimportować je do niego.
+
+**Czy istnieje wsparcie dla wersji Java starszych niż JDK 16?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) Aby uzyskać szczegóły dotyczące zgodności.
+
+**Jak rozwiązywać problemy z Aspose.Slides?**  
+Skonsultuj się z [forum wsparcia](https://forum.aspose.com/c/slides/11) lub zapoznaj się z oficjalną dokumentacją, aby uzyskać wskazówki.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Slides Dokumentacja API Java](https://reference.aspose.com/slides/java/)

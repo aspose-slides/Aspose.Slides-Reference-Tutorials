@@ -212,20 +212,21 @@ Most már tudod, hogyan **változtasd meg a jelmagyarázat betűszínét** és *
 Készen állsz, hogy feljebb emeld a bemutatóidat? Valósítsd meg a fenti lépéseket, és azonnal lásd a különbséget!
 
 ## GyIK szakasz
-1. **Hogyan változtathatom meg egy jelmagyarázat bejegyzés szövegének színét?**  
-   Használd a `getFillFormat().setFillType(FillType.Solid)`-t, majd a `setSolidFillColor(Color.YOUR_COLOR)`-t a jelmagyarázat bejegyzés szövegformátumán.
 
-2. **Alkalmazhatom ezeket a változtatásokat a bemutató minden jelmagyarázatára?**  
-   Igen – iterálj végig minden dián, keresd meg a diagramot, és egy cikluson belül frissítsd a jelmagyarázat bejegyzéseit.
+**Hogyan változtathatom meg egy jelmagyarázat bejegyzés szövegének színét?**  
+Használd a `getFillFormat().setFillType(FillType.Solid)`-t, majd a `setSolidFillColor(Color.YOUR_COLOR)`-t a jelmagyarázat bejegyzés szövegformátumán.
 
-3. **Lehetséges dinamikusan a betűméretet a szöveg hossza alapján állítani?**  
-   A szükséges méretet kiszámíthatod a `TextFrame.getTextFrameFormat().getFontHeight()` segítségével, és beállíthatod a `setFontHeight(double)` metódussal.
+**Alkalmazhatom ezeket a változtatásokat a bemutató minden jelmagyarázatára?**  
+Igen – iterálj végig minden dián, keresd meg a diagramot, és egy cikluson belül frissítsd a jelmagyarázat bejegyzéseit.
 
-4. **Mi a teendő, ha problémák merülnek fel a jelmagyarázat bejegyzés indexelésével?**  
-   Ellenőrizd, hogy az általad használt index megegyezik a sorozat sorrendjével; ne feledd, hogy az indexek nullától indulnak.
+**Lehetséges dinamikusan a betűméretet a szöveg hossza alapján állítani?**  
+A szükséges méretet kiszámíthatod a `TextFrame.getTextFrameFormat().getFontHeight()` segítségével, és beállíthatod a `setFontHeight(double)` metódussal.
 
-5. **Hol találok további Aspose.Slides példákat?**  
-   Tekintsd meg az [Aspose Documentation](https://reference.aspose.com/slides/java/) oldalt a részletes útmutatókért és API‑referenciákért.
+**Mi a teendő, ha problémák merülnek fel a jelmagyarázat bejegyzés indexelésével?**  
+Ellenőrizd, hogy az általad használt index megegyezik a sorozat sorrendjével; ne feledd, hogy az indexek nullától indulnak.
+
+**Hol találok további Aspose.Slides példákat?**  
+Tekintsd meg az [Aspose Documentation](https://reference.aspose.com/slides/java/) oldalt a részletes útmutatókért és API‑referenciákért.
 
 **További K&V**
 

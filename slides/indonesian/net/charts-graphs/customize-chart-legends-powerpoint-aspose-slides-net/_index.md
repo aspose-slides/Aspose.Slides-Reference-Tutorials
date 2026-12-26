@@ -153,16 +153,21 @@ Untuk mengoptimalkan kinerja saat bekerja dengan Aspose.Slides:
 Menyesuaikan legenda bagan menggunakan Aspose.Slides untuk .NET dapat meningkatkan daya tarik visual dan nilai informasi presentasi Anda secara signifikan. Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur opsi legenda kustom dan mengintegrasikan bentuk ke dalam presentasi PowerPoint secara efektif. Terus jelajahi kemampuan Aspose.Slides untuk lebih menyempurnakan presentasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
-   Gunakan NuGet atau Konsol Manajer Paket seperti yang dijelaskan di bagian pengaturan.
-2. **Bisakah saya menyesuaikan properti bagan lainnya menggunakan Aspose.Slides?**  
-   Ya, Anda dapat memodifikasi berbagai aspek seperti warna, font, dan titik data.
-3. **Apa saja masalah umum saat menetapkan legenda?**  
-   Pastikan dimensi legenda tidak melebihi batas bagan untuk mencegah tumpang tindih.
-4. **Apakah ada cara untuk menambahkan bentuk lain selain persegi panjang?**  
-   Tentu saja! Aspose.Slides mendukung berbagai jenis bentuk seperti elips, garis, dan banyak lagi.
-5. **Bagaimana saya dapat mengelola presentasi besar secara efisien?**  
-   Manfaatkan fitur manajemen memori Aspose dan buat slide ringkas jika memungkinkan.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan NuGet atau Konsol Manajer Paket seperti yang dijelaskan di bagian pengaturan.
+
+**Bisakah saya menyesuaikan properti bagan lainnya menggunakan Aspose.Slides?**  
+Ya, Anda dapat memodifikasi berbagai aspek seperti warna, font, dan titik data.
+
+**Apa saja masalah umum saat menetapkan legenda?**  
+Pastikan dimensi legenda tidak melebihi batas bagan untuk mencegah tumpang tindih.
+
+**Apakah ada cara untuk menambahkan bentuk lain selain persegi panjang?**  
+Tentu saja! Aspose.Slides mendukung berbagai jenis bentuk seperti elips, garis, dan banyak lagi.
+
+**Bagaimana saya dapat mengelola presentasi besar secara efisien?**  
+Manfaatkan fitur manajemen memori Aspose dan buat slide ringkas jika memungkinkan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

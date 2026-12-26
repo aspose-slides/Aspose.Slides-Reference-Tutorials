@@ -169,16 +169,21 @@ Otimizar o desempenho é crucial, especialmente para grandes conjuntos de dados.
 Seguindo este tutorial, você aprendeu a criar e personalizar um gráfico TreeMap no PowerPoint usando o Aspose.Slides para Java. Este recurso poderoso pode aprimorar suas apresentações, fornecendo insights claros sobre estruturas de dados hierárquicas. Para explorar ainda mais os recursos do Aspose.Slides, considere explorar outros tipos de gráficos e opções avançadas de personalização.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, você pode experimentá-lo com funcionalidade limitada usando a versão de teste gratuita.
-2. **Como faço para atualizar para uma versão mais recente do Aspose.Slides?**
-   - Substitua sua dependência atual em `pom.xml` ou `build.gradle` com o novo número da versão e recompile seu projeto.
-3. **E se os dados do meu gráfico excederem os limites de memória?**
-   - Otimize o manuseio de dados processando pedaços menores ou usando algoritmos mais eficientes.
-4. **O Aspose.Slides é compatível com todos os ambientes Java?**
-   - Requer JDK 16 ou posterior; certifique-se de compatibilidade antes da configuração.
-5. **Posso personalizar ainda mais a aparência dos gráficos do TreeMap?**
-   - Sim, explore opções de estilo adicionais na documentação da API para uma personalização mais profunda.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, você pode experimentá-lo com funcionalidade limitada usando a versão de teste gratuita.
+
+**Como faço para atualizar para uma versão mais recente do Aspose.Slides?**  
+Substitua sua dependência atual em `pom.xml` ou `build.gradle` com o novo número da versão e recompile seu projeto.
+
+**E se os dados do meu gráfico excederem os limites de memória?**  
+Otimize o manuseio de dados processando pedaços menores ou usando algoritmos mais eficientes.
+
+**O Aspose.Slides é compatível com todos os ambientes Java?**  
+Requer JDK 16 ou posterior; certifique-se de compatibilidade antes da configuração.
+
+**Posso personalizar ainda mais a aparência dos gráficos do TreeMap?**  
+Sim, explore opções de estilo adicionais na documentação da API para uma personalização mais profunda.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -151,20 +151,20 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün uygulayın ve ür
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Slides Python ne için kullanılır?** 
-   Python'da PowerPoint sunumlarını programlı olarak yönetmeye yarayan, otomasyon görevleri için mükemmel bir kütüphanedir.
+**Aspose.Slides Python ne için kullanılır?**  
+Python'da PowerPoint sunumlarını programlı olarak yönetmeye yarayan, otomasyon görevleri için mükemmel bir kütüphanedir.
 
-2. **Birden fazla slaydı aynı anda dışa aktarabilir miyim?**
-   Evet, slaytlar arasında gezinebilir ve her birine aynı metinden HTML'e dönüştürme işlemini uygulayabilirsiniz.
+**Birden fazla slaydı aynı anda dışa aktarabilir miyim?**  
+Evet, slaytlar arasında gezinebilir ve her birine aynı metinden HTML'e dönüştürme işlemini uygulayabilirsiniz.
 
-3. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   Ücretsiz deneme sürümü mevcut ancak uzun süreli veya ticari kullanım için lisanslama gerekiyor.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli veya ticari kullanım için lisanslama gerekiyor.
 
-4. **Aspose kullanarak PowerPoint içeriğini hangi formatlara dönüştürebilirim?**
-   HTML'in yanı sıra PDF, resim ve daha fazlasına da aktarım yapabilirsiniz.
+**Aspose kullanarak PowerPoint içeriğini hangi formatlara dönüştürebilirim?**  
+HTML'in yanı sıra PDF, resim ve daha fazlasına da aktarım yapabilirsiniz.
 
-5. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-except blokları uygulayın.
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-except blokları uygulayın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

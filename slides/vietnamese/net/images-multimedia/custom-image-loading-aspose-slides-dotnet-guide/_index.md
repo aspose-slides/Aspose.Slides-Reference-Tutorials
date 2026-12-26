@@ -161,20 +161,20 @@ Tại sao không thử triển khai giải pháp này vào dự án tiếp theo 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình, cung cấp nhiều tính năng tự động hóa và tùy chỉnh.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình, cung cấp nhiều tính năng tự động hóa và tùy chỉnh.
 
-2. **Làm thế nào để thay thế hình ảnh trong khi tải bản trình bày?**
-   Sử dụng `IResourceLoadingCallback` giao diện để chặn và tùy chỉnh quá trình tải hình ảnh.
+**Làm thế nào để thay thế hình ảnh trong khi tải bản trình bày?**  
+Sử dụng `IResourceLoadingCallback` giao diện để chặn và tùy chỉnh quá trình tải hình ảnh.
 
-3. **Tôi có thể sử dụng Aspose.Slides cho các bài thuyết trình lớn không?**
-   Có, nhưng hãy lưu ý đến việc sử dụng bộ nhớ và tối ưu hóa việc xử lý tài nguyên cho phù hợp.
+**Tôi có thể sử dụng Aspose.Slides cho các bài thuyết trình lớn không?**  
+Có, nhưng hãy lưu ý đến việc sử dụng bộ nhớ và tối ưu hóa việc xử lý tài nguyên cho phù hợp.
 
-4. **Aspose.Slides hỗ trợ những định dạng hình ảnh nào?**
-   Nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP, GIF, v.v.
+**Aspose.Slides hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP, GIF, v.v.
 
-5. **Tôi có thể xử lý các nguồn lực bị thiếu một cách khéo léo như thế nào?**
-   Triển khai lệnh gọi lại tùy chỉnh để cung cấp các tùy chọn dự phòng hoặc bỏ qua hoàn toàn việc tải các tài nguyên có vấn đề.
+**Tôi có thể xử lý các nguồn lực bị thiếu một cách khéo léo như thế nào?**  
+Triển khai lệnh gọi lại tùy chỉnh để cung cấp các tùy chọn dự phòng hoặc bỏ qua hoàn toàn việc tải các tài nguyên có vấn đề.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

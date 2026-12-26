@@ -139,25 +139,20 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, sollten Sie sich mit
 
 ## FAQ-Bereich
 
-1. **Was ist eine Font-Fallback-Regel?**
-   
-   Eine Fallback-Schriftartregel gibt alternative Schriftarten an, die verwendet werden sollen, wenn für bestimmte Zeichen keine primäre Schriftart verfügbar ist.
+**Was ist eine Font-Fallback-Regel?**  
+Eine Fallback-Schriftartregel gibt alternative Schriftarten an, die verwendet werden sollen, wenn für bestimmte Zeichen keine primäre Schriftart verfügbar ist.
 
-2. **Wie teste ich meine Font-Fallback-Regeln?**
-   
-   Erstellen Sie Beispieldokumente mit den spezifischen Unicode-Bereichen und überprüfen Sie deren Darstellung auf verschiedenen Plattformen.
+**Wie teste ich meine Font-Fallback-Regeln?**  
+Erstellen Sie Beispieldokumente mit den spezifischen Unicode-Bereichen und überprüfen Sie deren Darstellung auf verschiedenen Plattformen.
 
-3. **Kann Aspose.Slides alle Unicode-Bereiche verarbeiten?**
-   
-   Ja, aber stellen Sie sicher, dass Sie jedem erforderlichen Bereich die entsprechenden Schriftarten zuordnen.
+**Kann Aspose.Slides alle Unicode-Bereiche verarbeiten?**  
+Ja, aber stellen Sie sicher, dass Sie jedem erforderlichen Bereich die entsprechenden Schriftarten zuordnen.
 
-4. **Was soll ich tun, wenn eine Schriftart nicht verfügbar ist?**
-   
-   Stellen Sie sicher, dass die Fallback-Regeln richtig eingerichtet sind, oder nehmen Sie die erforderlichen Schriftarten in Ihr Verteilungspaket auf.
+**Was soll ich tun, wenn eine Schriftart nicht verfügbar ist?**  
+Stellen Sie sicher, dass die Fallback-Regeln richtig eingerichtet sind, oder nehmen Sie die erforderlichen Schriftarten in Ihr Verteilungspaket auf.
 
-5. **Gibt es eine Begrenzung für die Anzahl der Fallback-Regeln?**
-   
-   Es gibt keine strikte Begrenzung, aber übermäßige Regeln können die Leistung und die Speichernutzung beeinträchtigen.
+**Gibt es eine Begrenzung für die Anzahl der Fallback-Regeln?**  
+Es gibt keine strikte Begrenzung, aber übermäßige Regeln können die Leistung und die Speichernutzung beeinträchtigen.
 
 ## Ressourcen
 

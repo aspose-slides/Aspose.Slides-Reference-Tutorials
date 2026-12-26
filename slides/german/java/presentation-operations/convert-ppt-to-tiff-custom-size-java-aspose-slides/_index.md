@@ -118,16 +118,22 @@ In diesem Tutorial haben wir gezeigt, wie Sie PowerPoint-Präsentationen mit Asp
 - Erkunden Sie weitere Integrationsmöglichkeiten in größere Systeme oder Anwendungen.
 Sind Sie bereit, Ihre Fähigkeiten zur Präsentationskonvertierung auf die nächste Stufe zu heben? Tauchen Sie ein und beginnen Sie noch heute mit der Umsetzung dieser Techniken!
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Präsentationen, einschließlich Erstellen, Bearbeiten, Konvertieren und mehr.
-2. **Wie erhalte ich eine kostenlose Testversion von Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Website](https://releases.aspose.com/slides/java/) um ein kostenloses Testpaket herunterzuladen.
-3. **Kann ich die TIFF-Ausgabeabmessungen mit Aspose.Slides anpassen?**
-   - Ja, Sie können benutzerdefinierte Bildgrößen angeben mit `TiffOptions`.
-4. **Welche Probleme treten häufig bei der Konvertierung von PPT in TIFF in Java auf?**
-   - Probleme entstehen häufig durch falsche Pfadkonfigurationen oder eine nicht ordnungsgemäße Bereitstellung von Ressourcen.
-5. **Wie optimiere ich die Leistung beim Konvertieren großer Präsentationen?**
-   - Nutzen Sie geeignete DPI-Einstellungen und sorgen Sie durch die korrekte Anordnung von Objekten für eine effiziente Ressourcenverwaltung.
+
+**Wofür wird Aspose.Slides für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Präsentationen, einschließlich Erstellen, Bearbeiten, Konvertieren und mehr.
+
+**Wie erhalte ich eine kostenlose Testversion von Aspose.Slides?**  
+Besuchen Sie die [Aspose-Website](https://releases.aspose.com/slides/java/) um ein kostenloses Testpaket herunterzuladen.
+
+**Kann ich die TIFF-Ausgabeabmessungen mit Aspose.Slides anpassen?**  
+Ja, Sie können benutzerdefinierte Bildgrößen angeben mit `TiffOptions`.
+
+**Welche Probleme treten häufig bei der Konvertierung von PPT in TIFF in Java auf?**  
+Probleme entstehen häufig durch falsche Pfadkonfigurationen oder eine nicht ordnungsgemäße Bereitstellung von Ressourcen.
+
+**Wie optimiere ich die Leistung beim Konvertieren großer Präsentationen?**  
+Nutzen Sie geeignete DPI-Einstellungen und sorgen Sie durch die korrekte Anordnung von Objekten für eine effiziente Ressourcenverwaltung.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)

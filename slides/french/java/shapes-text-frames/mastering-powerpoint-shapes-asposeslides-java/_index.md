@@ -165,12 +165,14 @@ Vous maîtrisez désormais les bases de la création et de la connexion de forme
 
 ## Section FAQ
 
-1. **Que faire si mes formes ne se connectent pas ?**
-   - Assurez-vous que les indices du site de connexion sont dans des limites valides.
-2. **Puis-je utiliser d’autres types de formes ?**
-   - Oui, explorez divers `ShapeType` options disponibles dans Aspose.Slides.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Mettre en œuvre les stratégies d’optimisation des performances évoquées précédemment.
+**Que faire si mes formes ne se connectent pas ?**  
+Assurez-vous que les indices du site de connexion sont dans des limites valides.
+
+**Puis-je utiliser d’autres types de formes ?**  
+Oui, explorez divers `ShapeType` options disponibles dans Aspose.Slides.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Mettre en œuvre les stratégies d’optimisation des performances évoquées précédemment.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

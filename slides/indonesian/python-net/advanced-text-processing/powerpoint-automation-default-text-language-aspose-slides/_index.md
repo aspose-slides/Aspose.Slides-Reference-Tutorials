@@ -143,20 +143,20 @@ Anda kini telah mempelajari cara menetapkan bahasa teks default dalam presentasi
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint menggunakan Python.
-   
-2. **Bagaimana cara mengatur bahasa teks selain bahasa Inggris?**
-   - Gunakan kode BCP-47 yang sesuai (misalnya, "fr-FR" untuk bahasa Prancis).
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint menggunakan Python.
 
-3. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan pengelolaan sumber daya dan teknik pengoptimalan yang tepat.
+**Bagaimana cara mengatur bahasa teks selain bahasa Inggris?**  
+Gunakan kode BCP-47 yang sesuai (misalnya, "fr-FR" untuk bahasa Prancis).
 
-4. **Apa itu LoadOptions di Aspose.Slides?**
-   - Ini adalah objek konfigurasi yang memungkinkan Anda menentukan pengaturan seperti bahasa teks default saat memuat presentasi.
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan pengelolaan sumber daya dan teknik pengoptimalan yang tepat.
 
-5. **Apakah perlu membeli lisensi untuk tujuan pengembangan?**
-   - Lisensi sementara dapat diperoleh untuk pengujian dan pengembangan jangka pendek tanpa batasan.
+**Apa itu LoadOptions di Aspose.Slides?**  
+Ini adalah objek konfigurasi yang memungkinkan Anda menentukan pengaturan seperti bahasa teks default saat memuat presentasi.
+
+**Apakah perlu membeli lisensi untuk tujuan pengembangan?**  
+Lisensi sementara dapat diperoleh untuk pengujian dan pengembangan jangka pendek tanpa batasan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

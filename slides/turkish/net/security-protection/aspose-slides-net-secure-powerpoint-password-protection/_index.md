@@ -125,16 +125,21 @@ Aspose.Slides for .NET kullanarak sunumlarınızı parola korumasıyla güvence 
 Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Sunumlarda parola korumasının temel kullanımı nedir?**
-   - Hassas bilgileri yetkisiz erişime karşı korumak.
-2. **Aspose.Slides for .NET ile şifreleme sürecini nasıl özelleştirebilirim?**
-   - Tarafından sağlanan ek yöntemleri kullanarak farklı koruma düzeyleri ayarlayabilir ve izinleri yönetebilirsiniz. `ProtectionManager`.
-3. **Şifre belirledikten sonra sunumum doğru şekilde kaydedilmezse ne yapmalıyım?**
-   - Dosya yolunuzu iki kez kontrol edin, tüm nesnelerin düzgün bir şekilde başlatıldığından emin olun ve şifreleme yöntemi sözdizimini doğrulayın.
-4. **Korunan bir sunumu şifresini çözmek için Aspose.Slides for .NET'i kullanabilir miyim?**
-   - Evet, doğru şifreyi girerek şifrelenmiş dosyaları ihtiyaç duyduğunuzda açabilir ve değiştirebilirsiniz.
-5. **Aspose.Slides for .NET'i kullanmanın dosya boyutu veya biçimi açısından herhangi bir sınırlaması var mı?**
-   - Aspose.Slides çeşitli formatları desteklerken, aşırı büyük dosyalar daha fazla işlem gücü gerektirebilir. Ortamınızın her zaman yeterli kaynaklara sahip olduğundan emin olun.
+
+**Sunumlarda parola korumasının temel kullanımı nedir?**  
+Hassas bilgileri yetkisiz erişime karşı korumak.
+
+**Aspose.Slides for .NET ile şifreleme sürecini nasıl özelleştirebilirim?**  
+Tarafından sağlanan ek yöntemleri kullanarak farklı koruma düzeyleri ayarlayabilir ve izinleri yönetebilirsiniz. `ProtectionManager`.
+
+**Şifre belirledikten sonra sunumum doğru şekilde kaydedilmezse ne yapmalıyım?**  
+Dosya yolunuzu iki kez kontrol edin, tüm nesnelerin düzgün bir şekilde başlatıldığından emin olun ve şifreleme yöntemi sözdizimini doğrulayın.
+
+**Korunan bir sunumu şifresini çözmek için Aspose.Slides for .NET'i kullanabilir miyim?**  
+Evet, doğru şifreyi girerek şifrelenmiş dosyaları ihtiyaç duyduğunuzda açabilir ve değiştirebilirsiniz.
+
+**Aspose.Slides for .NET'i kullanmanın dosya boyutu veya biçimi açısından herhangi bir sınırlaması var mı?**  
+Aspose.Slides çeşitli formatları desteklerken, aşırı büyük dosyalar daha fazla işlem gücü gerektirebilir. Ortamınızın her zaman yeterli kaynaklara sahip olduğundan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/)

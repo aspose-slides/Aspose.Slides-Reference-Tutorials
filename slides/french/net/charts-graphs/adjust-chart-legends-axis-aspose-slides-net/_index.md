@@ -150,16 +150,21 @@ Vous avez appris à ajuster les légendes des graphiques et les valeurs des axes
 Prêt à améliorer vos compétences en présentation ? Essayez dès aujourd'hui d'appliquer ces solutions à vos projets !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour .NET ?**  
-   C'est une bibliothèque puissante pour créer et manipuler des présentations PowerPoint par programmation.
-2. **Comment puis-je obtenir une licence pour Aspose.Slides ?**  
-   Vous pouvez obtenir un essai gratuit ou acheter des licences via le [Site Web d'Aspose](https://purchase.aspose.com/buy).
-3. **Est-il possible d'automatiser la création de graphiques dans PowerPoint avec Aspose.Slides ?**  
-   Oui, vous pouvez automatiser l’ajout et la modification de graphiques à l’aide d’Aspose.Slides pour .NET.
-4. **Puis-je ajuster plusieurs graphiques à la fois ?**  
-   Bien que ce didacticiel se concentre sur des graphiques uniques, le traitement par lots est possible en parcourant les diapositives et les formes.
-5. **Quelles sont les erreurs courantes à surveiller avec Aspose.Slides ?**  
-   Assurez-vous que les paramètres de chemin d’accès pour les documents et les licences sont corrects et gérez soigneusement les ressources pour éviter les fuites de mémoire.
+
+**À quoi sert Aspose.Slides pour .NET ?**  
+C'est une bibliothèque puissante pour créer et manipuler des présentations PowerPoint par programmation.
+
+**Comment puis-je obtenir une licence pour Aspose.Slides ?**  
+Vous pouvez obtenir un essai gratuit ou acheter des licences via le [Site Web d'Aspose](https://purchase.aspose.com/buy).
+
+**Est-il possible d'automatiser la création de graphiques dans PowerPoint avec Aspose.Slides ?**  
+Oui, vous pouvez automatiser l’ajout et la modification de graphiques à l’aide d’Aspose.Slides pour .NET.
+
+**Puis-je ajuster plusieurs graphiques à la fois ?**  
+Bien que ce didacticiel se concentre sur des graphiques uniques, le traitement par lots est possible en parcourant les diapositives et les formes.
+
+**Quelles sont les erreurs courantes à surveiller avec Aspose.Slides ?**  
+Assurez-vous que les paramètres de chemin d’accès pour les documents et les licences sont corrects et gérez soigneusement les ressources pour éviter les fuites de mémoire.
 
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -148,16 +148,21 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides ou aborder des cas 
 - Explorez la suite complète d'API Aspose pour améliorer vos solutions de gestion de documents.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une image SVG ?**
-   - Un format de fichier SVG (Scalable Vector Graphics) pour les images qui prend en charge la mise à l'échelle sans perte de qualité, parfait pour les diagrammes et les illustrations.
-2. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, Aspose fournit des bibliothèques pour plusieurs langages, notamment Java et C++.
-3. **Comment gérer les ressources externes dans les SVG ?**
-   - Mettre en œuvre une coutume `IExternalResourceResolver` pour résoudre dynamiquement les chemins vers des ressources externes telles que des images ou des feuilles de style.
-4. **Quelles sont les limites de l’utilisation des SVG dans PowerPoint ?**
-   - Bien qu'Aspose.Slides prenne en charge la plupart des fonctionnalités SVG, certaines animations complexes peuvent ne pas s'afficher comme prévu.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide ou consulter leur documentation complète.
+
+**Qu'est-ce qu'une image SVG ?**  
+Un format de fichier SVG (Scalable Vector Graphics) pour les images qui prend en charge la mise à l'échelle sans perte de qualité, parfait pour les diagrammes et les illustrations.
+
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour plusieurs langages, notamment Java et C++.
+
+**Comment gérer les ressources externes dans les SVG ?**  
+Mettre en œuvre une coutume `IExternalResourceResolver` pour résoudre dynamiquement les chemins vers des ressources externes telles que des images ou des feuilles de style.
+
+**Quelles sont les limites de l’utilisation des SVG dans PowerPoint ?**  
+Bien qu'Aspose.Slides prenne en charge la plupart des fonctionnalités SVG, certaines animations complexes peuvent ne pas s'afficher comme prévu.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide ou consulter leur documentation complète.
 
 ## Ressources
 - **Documentation:** En savoir plus sur Aspose.Slides [Documentation .NET](https://reference.aspose.com/slides/net/)

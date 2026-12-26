@@ -153,20 +153,20 @@ Poznałeś już sposób automatyzacji tworzenia katalogów i prezentacji PowerPo
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Slides w środowisku .NET?**
-   - Służy do programowego tworzenia, modyfikowania i konwertowania prezentacji PowerPoint.
+**Jakie jest główne zastosowanie Aspose.Slides w środowisku .NET?**  
+Służy do programowego tworzenia, modyfikowania i konwertowania prezentacji PowerPoint.
 
-2. **Jak sprawdzić, czy katalog istnieje w C#?**
-   - Używać `Directory.Exists(path)` aby sprawdzić istnienie katalogu.
+**Jak sprawdzić, czy katalog istnieje w C#?**  
+Używać `Directory.Exists(path)` aby sprawdzić istnienie katalogu.
 
-3. **Czy mogę dodać inne kształty niż prostokąty?**
-   - Tak, Aspose.Slides obsługuje różne typy kształtów, takie jak elipsy i linie.
+**Czy mogę dodać inne kształty niż prostokąty?**  
+Tak, Aspose.Slides obsługuje różne typy kształtów, takie jak elipsy i linie.
 
-4. **Jaka jest różnica pomiędzy zapisywaniem prezentacji w formacie PPTX a PDF?**
-   - Format PPTX zachowuje animacje slajdów i przejścia, natomiast pliki PDF są statyczne, ale można je powszechnie wyświetlać.
+**Jaka jest różnica pomiędzy zapisywaniem prezentacji w formacie PPTX a PDF?**  
+Format PPTX zachowuje animacje slajdów i przejścia, natomiast pliki PDF są statyczne, ale można je powszechnie wyświetlać.
 
-5. **Jak zarządzać pamięcią w Aspose.Slides?**
-   - Używać `using` polecenia umożliwiające automatyczne usuwanie obiektów, gdy nie są już potrzebne.
+**Jak zarządzać pamięcią w Aspose.Slides?**  
+Używać `using` polecenia umożliwiające automatyczne usuwanie obiektów, gdy nie są już potrzebne.
 
 ## Zasoby
 

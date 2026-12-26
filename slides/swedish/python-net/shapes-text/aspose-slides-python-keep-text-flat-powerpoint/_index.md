@@ -154,16 +154,21 @@ Redo att börja? Implementera dessa ändringar i ditt nästa presentationsprojek
 ## FAQ-sektion
 
 ### Vanliga frågor:
-1. **Vad är egenskapen 'keep_text_flat'?**
-   - Den avgör om textformateringen ska bevaras eller förenklas för enklare visning.
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` att lägga till den i din miljö.
-3. **Kan jag använda den här funktionen vid batchbearbetning av bilder?**
-   - Ja, du kan automatisera ändringar över flera presentationer med en loopstruktur.
-4. **Vilka licensalternativ finns det för Aspose.Slides?**
-   - Alternativen inkluderar gratis provperioder, tillfälliga licenser och fullständiga kommersiella licenser.
-5. **Hur felsöker jag problem när jag ändrar textramar?**
-   - Kontrollera dina filsökvägar, se till att objekten initialiseras korrekt och verifiera att former finns i bilderna.
+
+**Vad är egenskapen 'keep_text_flat'?**  
+Den avgör om textformateringen ska bevaras eller förenklas för enklare visning.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` att lägga till den i din miljö.
+
+**Kan jag använda den här funktionen vid batchbearbetning av bilder?**  
+Ja, du kan automatisera ändringar över flera presentationer med en loopstruktur.
+
+**Vilka licensalternativ finns det för Aspose.Slides?**  
+Alternativen inkluderar gratis provperioder, tillfälliga licenser och fullständiga kommersiella licenser.
+
+**Hur felsöker jag problem när jag ändrar textramar?**  
+Kontrollera dina filsökvägar, se till att objekten initialiseras korrekt och verifiera att former finns i bilderna.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/)

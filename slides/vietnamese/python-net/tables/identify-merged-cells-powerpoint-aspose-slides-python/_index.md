@@ -117,20 +117,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
 
-2. **Ô được hợp nhất là gì?**
-   - Một ô được hợp nhất sẽ kết hợp nhiều ô thành một ô lớn hơn trong một bảng.
+**Ô được hợp nhất là gì?**  
+Một ô được hợp nhất sẽ kết hợp nhiều ô thành một ô lớn hơn trong một bảng.
 
-3. **Tôi có thể sử dụng tính năng này với các ngôn ngữ lập trình khác không?**
-   - Aspose.Slides cũng hỗ trợ .NET, Java và nhiều ngôn ngữ khác; hãy kiểm tra tài liệu để biết thông tin chi tiết.
+**Tôi có thể sử dụng tính năng này với các ngôn ngữ lập trình khác không?**  
+Aspose.Slides cũng hỗ trợ .NET, Java và nhiều ngôn ngữ khác; hãy kiểm tra tài liệu để biết thông tin chi tiết.
 
-4. **Làm thế nào để khắc phục sự cố cài đặt?**
-   - Đảm bảo Python được cài đặt đúng cách và bạn có kết nối internet đang hoạt động trong quá trình cài đặt pip.
+**Làm thế nào để khắc phục sự cố cài đặt?**  
+Đảm bảo Python được cài đặt đúng cách và bạn có kết nối internet đang hoạt động trong quá trình cài đặt pip.
 
-5. **Tôi có thể tìm thêm trợ giúp ở đâu nếu cần?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
+**Tôi có thể tìm thêm trợ giúp ở đâu nếu cần?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/slides/python-net/

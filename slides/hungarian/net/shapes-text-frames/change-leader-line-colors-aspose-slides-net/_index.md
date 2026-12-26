@@ -139,16 +139,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő PowerPoint
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides for .NET-et?** 
-   Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
-2. **Meg tudom változtatni más diagramelemek színét az Aspose.Slides segítségével?**
-   Igen, testreszabhatja a diagram különböző elemeit, például az adatpontokat, a tengelyeket és egyebeket.
-3. **Van támogatás a .NET Core-hoz?**
-   Igen, az Aspose.Slides támogatja a .NET Standardot, és kompatibilis a .NET Core projektekkel.
-4. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
-5. **Milyen rendszerkövetelmények vannak az Aspose.Slides futtatásához?**
-   Győződjön meg arról, hogy a fejlesztői környezet támogatja a .NET Framework vagy a .NET Core rendszert, adott esetben.
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
+
+**Meg tudom változtatni más diagramelemek színét az Aspose.Slides segítségével?**  
+Igen, testreszabhatja a diagram különböző elemeit, például az adatpontokat, a tengelyeket és egyebeket.
+
+**Van támogatás a .NET Core-hoz?**  
+Igen, az Aspose.Slides támogatja a .NET Standardot, és kompatibilis a .NET Core projektekkel.
+
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides futtatásához?**  
+Győződjön meg arról, hogy a fejlesztői környezet támogatja a .NET Framework vagy a .NET Core rendszert, adott esetben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

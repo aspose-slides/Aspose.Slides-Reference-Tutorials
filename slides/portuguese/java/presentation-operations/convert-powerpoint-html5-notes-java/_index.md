@@ -165,20 +165,20 @@ Experimente implementar esta solução hoje mesmo e descubra novas possibilidade
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca que permite aos desenvolvedores criar, editar, converter e gerenciar arquivos do PowerPoint programaticamente.
+**O que é Aspose.Slides?**  
+Uma biblioteca que permite aos desenvolvedores criar, editar, converter e gerenciar arquivos do PowerPoint programaticamente.
 
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para avaliar seus recursos.
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
 
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Descarte recursos corretamente usando blocos try-finally e otimize o uso de memória.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Descarte recursos corretamente usando blocos try-finally e otimize o uso de memória.
 
-4. **Quais são alguns problemas comuns ao converter PPTX para HTML5?**
-   - Caminhos mal configurados ou opções de layout incorretas podem causar problemas. Certifique-se de que todas as configurações estejam definidas corretamente.
+**Quais são alguns problemas comuns ao converter PPTX para HTML5?**  
+Caminhos mal configurados ou opções de layout incorretas podem causar problemas. Certifique-se de que todas as configurações estejam definidas corretamente.
 
-5. **O Aspose.Slides é compatível com outras estruturas Java?**
-   - Sim, ele se integra bem com estruturas populares como Spring e Maven para fluxos de trabalho de desenvolvimento perfeitos.
+**O Aspose.Slides é compatível com outras estruturas Java?**  
+Sim, ele se integra bem com estruturas populares como Spring e Maven para fluxos de trabalho de desenvolvimento perfeitos.
 
 ## Recursos
 

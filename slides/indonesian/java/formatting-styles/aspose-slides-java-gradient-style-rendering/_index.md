@@ -134,16 +134,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat slide PowerPoint dengan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?**
-   - Anda dapat menginstalnya melalui Maven atau Gradle, atau mengunduh JAR langsung dari situs web Aspose.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-3. **Apa manfaat menggunakan gaya gradien dalam presentasi?**
-   - Gaya gradien menambahkan daya tarik visual dan profesionalisme pada slide Anda.
-4. **Bagaimana cara memecahkan masalah rendering?**
-   - Pastikan semua dependensi dikonfigurasikan dengan benar dan jalurnya akurat.
-5. **Apakah Aspose.Slides kompatibel dengan bahasa pemrograman lain?**
-   - Ya, tersedia untuk .NET, C++, PHP, Python, dan lainnya.
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Anda dapat menginstalnya melalui Maven atau Gradle, atau mengunduh JAR langsung dari situs web Aspose.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Apa manfaat menggunakan gaya gradien dalam presentasi?**  
+Gaya gradien menambahkan daya tarik visual dan profesionalisme pada slide Anda.
+
+**Bagaimana cara memecahkan masalah rendering?**  
+Pastikan semua dependensi dikonfigurasikan dengan benar dan jalurnya akurat.
+
+**Apakah Aspose.Slides kompatibel dengan bahasa pemrograman lain?**  
+Ya, tersedia untuk .NET, C++, PHP, Python, dan lainnya.
 
 ## Sumber daya
 

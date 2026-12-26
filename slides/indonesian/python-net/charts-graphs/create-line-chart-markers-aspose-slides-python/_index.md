@@ -185,16 +185,20 @@ Siap menerapkan solusi ini? Cobalah membuat presentasi hari ini dan lihat bagaim
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` di terminal Anda.
-2. **Bisakah saya membuat jenis grafik lain dengan penanda?**
-   - Ya, jelajahi `ChartType` enumerasi untuk berbagai pilihan grafik.
-3. **Bagaimana jika titik data saya melebihi empat kategori?**
-   - Tambahkan lebih banyak kategori dengan memperluas loop yang mengisinya.
-4. **Bagaimana cara menyesuaikan gaya penanda?**
-   - Lihat dokumentasi Aspose.Slides untuk opsi penyesuaian terperinci.
-5. **Bisakah saya menggunakan pendekatan ini dalam aplikasi web?**
-   - Ya, integrasikan skrip Python ke logika backend Anda untuk menghasilkan presentasi secara dinamis.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di terminal Anda.
+
+**Bisakah saya membuat jenis grafik lain dengan penanda?**  
+Ya, jelajahi `ChartType` enumerasi untuk berbagai pilihan grafik.
+
+**Bagaimana jika titik data saya melebihi empat kategori?**  
+Tambahkan lebih banyak kategori dengan memperluas loop yang mengisinya.
+
+**Bagaimana cara menyesuaikan gaya penanda?**  
+Lihat dokumentasi Aspose.Slides untuk opsi penyesuaian terperinci.
+
+**Bisakah saya menggunakan pendekatan ini dalam aplikasi web?**  
+Ya, integrasikan skrip Python ke logika backend Anda untuk menghasilkan presentasi secara dinamis.
 
 ## Sumber daya
 

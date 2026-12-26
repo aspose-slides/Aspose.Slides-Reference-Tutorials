@@ -157,16 +157,21 @@ To further explore the capabilities of Aspose.Slides, consider diving into its c
 Try implementing what you've learned by customizing a presentation for a real-world project. Share your experiences in community forums or social media to help others on their journey!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Install via pip using `pip install aspose.slides`.
-2. **Can I set different font properties for multiple portions of text?**
-   - Yes, you can customize each portion within a TextFrame individually.
-3. **What if my desired font is not available?**
-   - Use system-compatible fonts or ensure the font file is installed on your machine.
-4. **How do I save presentations in formats other than PPTX?**
-   - Aspose.Slides supports various formats; specify the format using `SaveFormat`.
-5. **Is there a limit to how many shapes I can add to a slide?**
-   - While no explicit limit is set, performance may degrade with excessive shapes.
+
+**How do I install Aspose.Slides for Python?**  
+Install via pip using `pip install aspose.slides`.
+
+**Can I set different font properties for multiple portions of text?**  
+Yes, you can customize each portion within a TextFrame individually.
+
+**What if my desired font is not available?**  
+Use system-compatible fonts or ensure the font file is installed on your machine.
+
+**How do I save presentations in formats other than PPTX?**  
+Aspose.Slides supports various formats; specify the format using `SaveFormat`.
+
+**Is there a limit to how many shapes I can add to a slide?**  
+While no explicit limit is set, performance may degrade with excessive shapes.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

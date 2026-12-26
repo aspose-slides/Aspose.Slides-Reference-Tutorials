@@ -145,20 +145,20 @@ Bereit, Ihre Anwendungen zu verbessern? Versuchen Sie noch heute, diese Lösunge
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
 
-2. **Kann ich Aspose.Slides in einem kommerziellen Projekt verwenden?**
-   - Ja, nach dem Erwerb einer gültigen Lizenz von der [Kaufseite](https://purchase.aspose.com/buy).
+**Kann ich Aspose.Slides in einem kommerziellen Projekt verwenden?**  
+Ja, nach dem Erwerb einer gültigen Lizenz von der [Kaufseite](https://purchase.aspose.com/buy).
 
-3. **Was passiert, wenn die Erstellung meines Verzeichnisses aufgrund von Berechtigungen fehlschlägt?**
-   - Stellen Sie sicher, dass Ihre Anwendung über die erforderlichen Dateisystemberechtigungen für den Zielpfad verfügt.
+**Was passiert, wenn die Erstellung meines Verzeichnisses aufgrund von Berechtigungen fehlschlägt?**  
+Stellen Sie sicher, dass Ihre Anwendung über die erforderlichen Dateisystemberechtigungen für den Zielpfad verfügt.
 
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Verwenden Sie die integrierten Methoden von Aspose.Slides, um Ressourcen zu verwalten und die Speichernutzung zu optimieren.
+**Wie bewältige ich große Präsentationen effizient?**  
+Verwenden Sie die integrierten Methoden von Aspose.Slides, um Ressourcen zu verwalten und die Speichernutzung zu optimieren.
 
-5. **Ist es möglich, einer einzigen Präsentation mehrere Bilder als Formen hinzuzufügen?**
-   - Absolut! Iterieren Sie über Ihre Bildersammlung und wenden Sie für jedes Bild die gleiche Logik an.
+**Ist es möglich, einer einzigen Präsentation mehrere Bilder als Formen hinzuzufügen?**  
+Absolut! Iterieren Sie über Ihre Bildersammlung und wenden Sie für jedes Bild die gleiche Logik an.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET API-Referenz](https://reference.aspose.com/slides/net/)

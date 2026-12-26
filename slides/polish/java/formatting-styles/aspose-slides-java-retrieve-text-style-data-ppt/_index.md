@@ -159,20 +159,20 @@ Zachęcamy do eksperymentowania z tymi technikami i odkrywania dodatkowych możl
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka umożliwiająca wszechstronne manipulowanie prezentacjami PowerPoint przy użyciu języka Java.
-   
-2. **Jak zainstalować Aspose.Slides w moim projekcie?**
-   - Użyj zależności Maven lub Gradle albo pobierz je bezpośrednio ze strony internetowej Aspose.
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka umożliwiająca wszechstronne manipulowanie prezentacjami PowerPoint przy użyciu języka Java.
 
-3. **Co mogę zrobić z danymi o efektywnym stylu tekstu?**
-   - Dostosuj i sformatuj slajdy prezentacji programowo, aby spełnić określone potrzeby.
+**Jak zainstalować Aspose.Slides w moim projekcie?**  
+Użyj zależności Maven lub Gradle albo pobierz je bezpośrednio ze strony internetowej Aspose.
 
-4. **Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna. Jeśli chcesz kontynuować korzystanie z usługi, rozważ zakup lub uzyskanie tymczasowej licencji.
+**Co mogę zrobić z danymi o efektywnym stylu tekstu?**  
+Dostosuj i sformatuj slajdy prezentacji programowo, aby spełnić określone potrzeby.
 
-5. **Jak mogę zoptymalizować wydajność pracy z prezentacjami?**
-   - Szybko pozbywaj się obiektów prezentacji i efektywnie zarządzaj wykorzystaniem pamięci.
+**Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna. Jeśli chcesz kontynuować korzystanie z usługi, rozważ zakup lub uzyskanie tymczasowej licencji.
+
+**Jak mogę zoptymalizować wydajność pracy z prezentacjami?**  
+Szybko pozbywaj się obiektów prezentacji i efektywnie zarządzaj wykorzystaniem pamięci.
 
 ## Zasoby
 

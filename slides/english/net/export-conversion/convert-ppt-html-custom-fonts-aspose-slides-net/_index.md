@@ -130,20 +130,20 @@ Ready to try it out? Dive into the resources below and start implementing your c
 
 ## FAQ Section
 
-1. **Can I use any font for conversion?**
-   Yes, provided the font is installed on your system or available in the application context.
+**Can I use any font for conversion?**  
+Yes, provided the font is installed on your system or available in the application context.
 
-2. **What if my converted HTML doesn't display correctly?**
-   Ensure that all fonts are properly embedded and paths to resources are correct.
+**What if my converted HTML doesn't display correctly?**  
+Ensure that all fonts are properly embedded and paths to resources are correct.
 
-3. **How do I handle large presentations during conversion?**
-   Consider breaking down large files into smaller sections for more manageable conversions.
+**How do I handle large presentations during conversion?**  
+Consider breaking down large files into smaller sections for more manageable conversions.
 
-4. **Is it possible to automate this process?**
-   Absolutely! You can script the conversion process using .NET's automation capabilities.
+**Is it possible to automate this process?**  
+Absolutely! You can script the conversion process using .NET's automation capabilities.
 
-5. **Can I change fonts dynamically based on content?**
-   Yes, but you'll need to implement additional logic to handle font changes programmatically.
+**Can I change fonts dynamically based on content?**  
+Yes, but you'll need to implement additional logic to handle font changes programmatically.
 
 ## Resources
 

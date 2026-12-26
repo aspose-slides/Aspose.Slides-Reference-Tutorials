@@ -96,16 +96,22 @@ Stosowanie się do tych najlepszych praktyk gwarantuje płynne i wydajne działa
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak generować obrazy miniatur z notatek slajdów przy użyciu Aspose.Slides dla .NET. Ta funkcjonalność może znacznie zwiększyć możliwości zarządzania prezentacjami. Poznaj więcej funkcji Aspose.Slides, aby jeszcze bardziej wzbogacić swoje aplikacje.
 Aby nadal rozwijać swoje umiejętności, zagłęb się w [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i eksperymentować z innymi funkcjonalnościami oferowanymi przez bibliotekę.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Kompleksowa biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach .NET.
-2. **Jak zainstalować Aspose.Slides?**
-   - Użyj NuGet, .NET CLI lub Menedżera pakietów, jak opisano powyżej.
-3. **Czy mogę wygenerować miniatury ze wszystkich slajdów jednocześnie?**
-   - Tak, powtórz `pres.Slides` i zastosuj tę samą logikę do każdego slajdu.
-4. **Jakie formaty obrazów są obsługiwane przy zapisywaniu miniatur?**
-   - Aspose.Slides obsługuje różne formaty, takie jak JPEG, PNG, BMP itp.
-5. **Czy generowanie miniatur z dużych prezentacji ma wpływ na wydajność?**
-   - Zoptymalizuj swój kod zgodnie z instrukcjami podanymi w sekcji Rozważania dotyczące wydajności, aby zminimalizować potencjalne spowolnienia.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Kompleksowa biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach .NET.
+
+**Jak zainstalować Aspose.Slides?**  
+Użyj NuGet, .NET CLI lub Menedżera pakietów, jak opisano powyżej.
+
+**Czy mogę wygenerować miniatury ze wszystkich slajdów jednocześnie?**  
+Tak, powtórz `pres.Slides` i zastosuj tę samą logikę do każdego slajdu.
+
+**Jakie formaty obrazów są obsługiwane przy zapisywaniu miniatur?**  
+Aspose.Slides obsługuje różne formaty, takie jak JPEG, PNG, BMP itp.
+
+**Czy generowanie miniatur z dużych prezentacji ma wpływ na wydajność?**  
+Zoptymalizuj swój kod zgodnie z instrukcjami podanymi w sekcji Rozważania dotyczące wydajności, aby zminimalizować potencjalne spowolnienia.
+
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/net/)

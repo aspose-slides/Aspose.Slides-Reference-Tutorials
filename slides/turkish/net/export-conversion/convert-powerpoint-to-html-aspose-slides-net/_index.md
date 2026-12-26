@@ -143,16 +143,20 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? Bu çözümleri bugün uygulamay
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?** 
-   .NET uygulamalarında PowerPoint sunumlarını yönetmek ve dönüştürmek için kapsamlı bir kütüphane.
-2. **Belirli yazı tiplerinin gömülmesini engelleyebilir miyim?**
-   Evet, yazı tipi adlarını belirterek `fontNameExcludeList`.
-3. **Aynı anda dönüştürebileceğim slayt sayısında bir sınırlama var mı?**
-   Doğal bir sınır yoktur, ancak performans sistem kaynaklarına ve slaydın karmaşıklığına bağlı olarak değişebilir.
-4. **Multimedya içerikli sunumları nasıl yaparım?**
-   Aspose.Slides, multimedya yerleştirmeyi destekler; kaynak dosyaları için yolların doğru şekilde ayarlandığından emin olun.
-5. **Bu yöntem web uygulamalarıyla entegre edilebilir mi?**
-   Kesinlikle! HTML çıktısı doğrudan web sunucuları tarafından sunulabilir veya web uygulamalarına entegre edilebilir.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint sunumlarını yönetmek ve dönüştürmek için kapsamlı bir kütüphane.
+
+**Belirli yazı tiplerinin gömülmesini engelleyebilir miyim?**  
+Evet, yazı tipi adlarını belirterek `fontNameExcludeList`.
+
+**Aynı anda dönüştürebileceğim slayt sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak performans sistem kaynaklarına ve slaydın karmaşıklığına bağlı olarak değişebilir.
+
+**Multimedya içerikli sunumları nasıl yaparım?**  
+Aspose.Slides, multimedya yerleştirmeyi destekler; kaynak dosyaları için yolların doğru şekilde ayarlandığından emin olun.
+
+**Bu yöntem web uygulamalarıyla entegre edilebilir mi?**  
+Kesinlikle! HTML çıktısı doğrudan web sunucuları tarafından sunulabilir veya web uygulamalarına entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -150,16 +150,20 @@ Je beheerst nu het converteren van PowerPoint-bestanden naar PDF's met aangepast
 
 ## FAQ-sectie
 
-1. **Kan ik de PDF-nalevingsniveaus aanpassen?**
-   - Ja, gebruik `pdf_options.compliance` om verschillende PDF-standaarden in te stellen, zoals PDF/A-1b of PDF 1.7.
-2. **Is het mogelijk om meerdere PPTX-bestanden tegelijk te converteren?**
-   - Terwijl Aspose.Slides één bestand tegelijk verwerkt, kunt u door mappen heen lussen en deze code toepassen voor batchverwerking.
-3. **Hoe kan ik grote presentaties geven zonder geheugenproblemen?**
-   - Verwerk dia's in kleinere batches of optimaliseer de beeldresolutie vóór de conversie.
-4. **Wat als de kwaliteit van mijn PDF-uitvoer voor de tekstweergave te wensen overlaat?**
-   - Zorg ervoor dat de `text_compression` is ingesteld op FLATE en controleer de instellingen voor het insluiten van lettertypen.
-5. **Kan Aspose.Slides gecodeerde PPTX-bestanden verwerken?**
-   - Ja, u kunt gecodeerde presentaties laden door tijdens de initialisatie een wachtwoord op te geven.
+**Kan ik de PDF-nalevingsniveaus aanpassen?**  
+Ja, gebruik `pdf_options.compliance` om verschillende PDF-standaarden in te stellen, zoals PDF/A-1b of PDF 1.7.
+
+**Is het mogelijk om meerdere PPTX-bestanden tegelijk te converteren?**  
+Terwijl Aspose.Slides één bestand tegelijk verwerkt, kunt u door mappen heen lussen en deze code toepassen voor batchverwerking.
+
+**Hoe kan ik grote presentaties geven zonder geheugenproblemen?**  
+Verwerk dia's in kleinere batches of optimaliseer de beeldresolutie vóór de conversie.
+
+**Wat als de kwaliteit van mijn PDF-uitvoer voor de tekstweergave te wensen overlaat?**  
+Zorg ervoor dat de `text_compression` is ingesteld op FLATE en controleer de instellingen voor het insluiten van lettertypen.
+
+**Kan Aspose.Slides gecodeerde PPTX-bestanden verwerken?**  
+Ja, u kunt gecodeerde presentaties laden door tijdens de initialisatie een wachtwoord op te geven.
 
 ## Bronnen
 

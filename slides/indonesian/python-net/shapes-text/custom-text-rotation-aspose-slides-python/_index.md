@@ -179,16 +179,20 @@ Jelajahi manipulasi bagan yang lebih canggih atau fungsi lainnya seperti transis
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkan perpustakaan ke lingkungan Anda.
-2. **Bisakah saya memutar teks dalam format presentasi apa pun?**
-   - Ya, Aspose.Slides mendukung format PPT dan PPTX.
-3. **Bagaimana jika teks saya yang diputar tumpang tindih dengan elemen lainnya?**
-   - Sesuaikan posisi atau ukuran bingkai bagan/teks Anda untuk mencegah tumpang tindih.
-4. **Apakah ada batasan seberapa banyak saya dapat memutar teks?**
-   - Rotasi teks fleksibel, tetapi pastikan keterbacaan untuk hasil terbaik.
-5. **Bagaimana saya menerapkan ini dalam proyek dunia nyata?**
-   - Integrasikan Aspose.Slides ke dalam aplikasi yang memerlukan pembuatan atau pengeditan presentasi otomatis.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkan perpustakaan ke lingkungan Anda.
+
+**Bisakah saya memutar teks dalam format presentasi apa pun?**  
+Ya, Aspose.Slides mendukung format PPT dan PPTX.
+
+**Bagaimana jika teks saya yang diputar tumpang tindih dengan elemen lainnya?**  
+Sesuaikan posisi atau ukuran bingkai bagan/teks Anda untuk mencegah tumpang tindih.
+
+**Apakah ada batasan seberapa banyak saya dapat memutar teks?**  
+Rotasi teks fleksibel, tetapi pastikan keterbacaan untuk hasil terbaik.
+
+**Bagaimana saya menerapkan ini dalam proyek dunia nyata?**  
+Integrasikan Aspose.Slides ke dalam aplikasi yang memerlukan pembuatan atau pengeditan presentasi otomatis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

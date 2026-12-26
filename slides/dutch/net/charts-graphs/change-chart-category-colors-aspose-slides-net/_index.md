@@ -138,20 +138,20 @@ U zou nu vertrouwd moeten zijn met het wijzigen van kleuren in grafiekcategorie√
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een .NET-bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-bestanden.
+**Wat is Aspose.Slides?**  
+Een .NET-bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-bestanden.
 
-2. **Kan ik de kleuren van meerdere datapunten tegelijk wijzigen?**
-   - Ja, u kunt door datapunten itereren om kleurveranderingen in een lus toe te passen.
+**Kan ik de kleuren van meerdere datapunten tegelijk wijzigen?**  
+Ja, u kunt door datapunten itereren om kleurveranderingen in een lus toe te passen.
 
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides?**
-   - Er is een gratis proefversie beschikbaar. Voor geavanceerde functies moet u echter een licentie aanschaffen.
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides?**  
+Er is een gratis proefversie beschikbaar. Voor geavanceerde functies moet u echter een licentie aanschaffen.
 
-4. **Hoe ga ik om met uitzonderingen bij het wijzigen van grafieken?**
-   - Gebruik try-catch-blokken in uw code om fouten op een elegante manier te beheren.
+**Hoe ga ik om met uitzonderingen bij het wijzigen van grafieken?**  
+Gebruik try-catch-blokken in uw code om fouten op een elegante manier te beheren.
 
-5. **Kan deze functie gebruikt worden voor onlinepresentaties?**
-   - Ja, zolang het presentatiebestand toegankelijk is in uw applicatieomgeving.
+**Kan deze functie gebruikt worden voor onlinepresentaties?**  
+Ja, zolang het presentatiebestand toegankelijk is in uw applicatieomgeving.
 
 ## Bronnen
 

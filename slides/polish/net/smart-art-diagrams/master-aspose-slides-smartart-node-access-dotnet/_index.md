@@ -152,16 +152,21 @@ Aspose.Slides można wykorzystać w różnych scenariuszach z życia wziętych:
 Nauczyłeś się, jak ładować i przechodzić prezentacje, uzyskiwać dostęp do węzłów SmartArt i wyodrębniać ich szczegóły za pomocą Aspose.Slides dla .NET. Te umiejętności mogą znacznie zwiększyć Twoją zdolność do automatyzacji zadań związanych z manipulacją prezentacjami w środowisku .NET. Poznaj bardziej zaawansowane funkcje biblioteki, aby jeszcze bardziej rozszerzyć swoje możliwości.
 
 ## Sekcja FAQ
-1. **Czy mogę modyfikować slajdy programu PowerPoint bez konieczności ich całkowitego ładowania?**
-   - Tak, poprzez selektywne ładowanie części prezentacji za pomocą funkcji częściowego ładowania programu Aspose.Slides.
-2. **Jak obsługiwać wyjątki podczas dostępu do węzłów w SmartArt?**
-   - Zaimplementuj bloki try-catch w logice dostępu do węzła, aby sprawnie obsługiwać błędy.
-3. **Czy można tworzyć obiekty SmartArt od podstaw za pomocą Aspose.Slides?**
-   - Oczywiście, możesz tworzyć i dostosowywać nowe obiekty SmartArt programowo.
-4. **Czy mogę konwertować prezentacje do różnych formatów za pomocą Aspose.Slides?**
-   - Tak, Aspose.Slides obsługuje konwersję do różnych formatów, takich jak PDF, obrazy itp.
-5. **Jak zaktualizować prezentację przechowywaną w chmurze?**
-   - Zintegruj się z interfejsami API pamięci masowej w chmurze i użyj Aspose.Slides do przetwarzania plików bezpośrednio z chmury.
+
+**Czy mogę modyfikować slajdy programu PowerPoint bez konieczności ich całkowitego ładowania?**  
+Tak, poprzez selektywne ładowanie części prezentacji za pomocą funkcji częściowego ładowania programu Aspose.Slides.
+
+**Jak obsługiwać wyjątki podczas dostępu do węzłów w SmartArt?**  
+Zaimplementuj bloki try-catch w logice dostępu do węzła, aby sprawnie obsługiwać błędy.
+
+**Czy można tworzyć obiekty SmartArt od podstaw za pomocą Aspose.Slides?**  
+Oczywiście, możesz tworzyć i dostosowywać nowe obiekty SmartArt programowo.
+
+**Czy mogę konwertować prezentacje do różnych formatów za pomocą Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje konwersję do różnych formatów, takich jak PDF, obrazy itp.
+
+**Jak zaktualizować prezentację przechowywaną w chmurze?**  
+Zintegruj się z interfejsami API pamięci masowej w chmurze i użyj Aspose.Slides do przetwarzania plików bezpośrednio z chmury.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET API Referencyjny](https://reference.aspose.com/slides/net/)

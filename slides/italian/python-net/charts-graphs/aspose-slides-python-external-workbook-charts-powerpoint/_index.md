@@ -167,17 +167,17 @@ Pronti a provare questa soluzione? Immergetevi nel codice e iniziate a creare pr
 
 ## Sezione FAQ
 
-1. **Come posso risolvere gli errori di percorso dei file durante la copia delle cartelle di lavoro?**
-   - Assicurarsi che i percorsi siano specificati correttamente, utilizzare percorsi assoluti per maggiore chiarezza, se necessario, e controllare le autorizzazioni delle directory.
+**Come posso risolvere gli errori di percorso dei file durante la copia delle cartelle di lavoro?**  
+Assicurarsi che i percorsi siano specificati correttamente, utilizzare percorsi assoluti per maggiore chiarezza, se necessario, e controllare le autorizzazioni delle directory.
 
-2. **Aspose.Slides può gestire grandi set di dati nei grafici?**
-   - Sì, ma le prestazioni possono variare in base alle risorse del sistema. Si consiglia di ottimizzare i set di dati prima dell'integrazione.
+**Aspose.Slides può gestire grandi set di dati nei grafici?**  
+Sì, ma le prestazioni possono variare in base alle risorse del sistema. Si consiglia di ottimizzare i set di dati prima dell'integrazione.
 
-3. **È possibile aggiornare dinamicamente i grafici durante una presentazione?**
-   - grafici collegati a cartelle di lavoro esterne possono essere aggiornati aggiornando il file Excel di origine e riaprendo PowerPoint.
+**È possibile aggiornare dinamicamente i grafici durante una presentazione?**  
+grafici collegati a cartelle di lavoro esterne possono essere aggiornati aggiornando il file Excel di origine e riaprendo PowerPoint.
 
-4. **Quali sono i problemi più comuni durante la configurazione di Aspose.Slides per Python?**
-   - Tra i problemi più comuni rientrano errori di installazione, confusione nella configurazione delle licenze e problemi di compatibilità delle versioni con Python.
+**Quali sono i problemi più comuni durante la configurazione di Aspose.Slides per Python?**  
+Tra i problemi più comuni rientrano errori di installazione, confusione nella configurazione delle licenze e problemi di compatibilità delle versioni con Python.
 
-5. **Come posso ottenere una licenza temporanea per l'accesso a tutte le funzionalità?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno, ottenendo più tempo per valutare le capacità del prodotto.
+**Come posso ottenere una licenza temporanea per l'accesso a tutte le funzionalità?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno, ottenendo più tempo per valutare le capacità del prodotto.

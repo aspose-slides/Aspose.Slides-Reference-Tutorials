@@ -134,16 +134,21 @@ Az optimális teljesítmény érdekében vegye figyelembe az alábbi tippeket:
 A diák klónozása az Aspose.Slides for .NET segítségével egy hatékony technika a termelékenység növelésére. Az útmutató követésével zökkenőmentesen integrálhatja ezt a funkciót projektjeibe, és felfedezheti az Aspose.Slides által kínált további funkciókat. Készen áll a klónozás megkezdésére? Alkalmazza ezeket a lépéseket a következő prezentációs projektjében!
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**
-   - Kompatibilis .NET fejlesztői környezet szükséges.
-2. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Optimalizálja a memóriahasználatot objektumok eltávolításával, és fontolja meg a diák kötegelt feldolgozását.
-3. **Több diát is klónozhatok egyszerre?**
-   - Igen, több dia klónozásához ismételje meg a diagyűjteményt.
-4. **Mi van, ha a klónozott diám testreszabásra szorul?**
-   - Módosítsd a diát a klónozás után az Aspose.Slides gazdag API-funkcióival.
-5. **Van támogatás a különböző prezentációs formátumokhoz?**
-   - Az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et és a PDF-et.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Kompatibilis .NET fejlesztői környezet szükséges.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Optimalizálja a memóriahasználatot objektumok eltávolításával, és fontolja meg a diák kötegelt feldolgozását.
+
+**Több diát is klónozhatok egyszerre?**  
+Igen, több dia klónozásához ismételje meg a diagyűjteményt.
+
+**Mi van, ha a klónozott diám testreszabásra szorul?**  
+Módosítsd a diát a klónozás után az Aspose.Slides gazdag API-funkcióival.
+
+**Van támogatás a különböző prezentációs formátumokhoz?**  
+Az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et és a PDF-et.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

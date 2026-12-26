@@ -137,20 +137,20 @@ Experimentieren Sie mit zusätzlichen Funktionen von Aspose.Slides, wie dem Zusa
 
 ## FAQ-Bereich
 
-1. **Kann ich auch Folienlayouts vergleichen?**
-   - Ja, Sie können diesen Ansatz erweitern, um Folienlayouts zu vergleichen, indem Sie iterieren über `presentation.Slides` anstatt `Masters`.
+**Kann ich auch Folienlayouts vergleichen?**  
+Ja, Sie können diesen Ansatz erweitern, um Folienlayouts zu vergleichen, indem Sie iterieren über `presentation.Slides` anstatt `Masters`.
 
-2. **Was ist, wenn meine Präsentationen passwortgeschützt sind?**
-   - Verwenden Sie die `LoadOptions` Parameter im `Presentation` Konstruktor, um ein Passwort bereitzustellen.
+**Was ist, wenn meine Präsentationen passwortgeschützt sind?**  
+Verwenden Sie die `LoadOptions` Parameter im `Presentation` Konstruktor, um ein Passwort bereitzustellen.
 
-3. **Wie gehe ich mit Unterschieden in Folienmastern um?**
-   - Erwägen Sie die Erstellung eines ausführlichen Berichts, in dem die Unterschiede zur manuellen Überprüfung hervorgehoben werden.
+**Wie gehe ich mit Unterschieden in Folienmastern um?**  
+Erwägen Sie die Erstellung eines ausführlichen Berichts, in dem die Unterschiede zur manuellen Überprüfung hervorgehoben werden.
 
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Es ist eine Testversion verfügbar, für die volle Funktionalität benötigen Sie jedoch eine Lizenz.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Es ist eine Testversion verfügbar, für die volle Funktionalität benötigen Sie jedoch eine Lizenz.
 
-5. **Kann dieser Code für Webanwendungen angepasst werden?**
-   - Absolut! Diese Logik kann in ASP.NET oder andere .NET-basierte Web-Frameworks integriert werden.
+**Kann dieser Code für Webanwendungen angepasst werden?**  
+Absolut! Diese Logik kann in ASP.NET oder andere .NET-basierte Web-Frameworks integriert werden.
 
 ## Ressourcen
 

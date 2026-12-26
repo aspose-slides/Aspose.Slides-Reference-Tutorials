@@ -135,16 +135,20 @@ Most már megtanultad, hogyan törölheted hatékonyan a kivágott képterülete
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Átfogó könyvtár PowerPoint fájlok programozott kezeléséhez .NET alkalmazásokban.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, letölthet egy ingyenes próbaverziót a funkcióinak teszteléséhez, de vízjeleket fog tartalmazni a kimeneti fájlokon.
-3. **Hogyan távolíthatok el egy vízjelet a prezentációmból?**
-   - Vásároljon vagy szerezzen be egy ideiglenes licencet kereskedelmi célú felhasználásra, amely eltávolítja a vízjeleket.
-4. **Az Aspose.Slides kompatibilis a .NET összes verziójával?**
-   - Igen, támogatja a különböző .NET verziókat; a részletekért ellenőrizze a hivatalos dokumentációt.
-5. **Mit tegyek, ha `DeletePictureCroppedAreas` null értéket ad vissza?**
-   - Győződjön meg arról, hogy az alakzat érvényes `IPictureFrame` és hogy vannak levágott területek, amelyeket el kell távolítani.
+**Mi az Aspose.Slides .NET-hez?**  
+Átfogó könyvtár PowerPoint fájlok programozott kezeléséhez .NET alkalmazásokban.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, letölthet egy ingyenes próbaverziót a funkcióinak teszteléséhez, de vízjeleket fog tartalmazni a kimeneti fájlokon.
+
+**Hogyan távolíthatok el egy vízjelet a prezentációmból?**  
+Vásároljon vagy szerezzen be egy ideiglenes licencet kereskedelmi célú felhasználásra, amely eltávolítja a vízjeleket.
+
+**Az Aspose.Slides kompatibilis a .NET összes verziójával?**  
+Igen, támogatja a különböző .NET verziókat; a részletekért ellenőrizze a hivatalos dokumentációt.
+
+**Mit tegyek, ha `DeletePictureCroppedAreas` null értéket ad vissza?**  
+Győződjön meg arról, hogy az alakzat érvényes `IPictureFrame` és hogy vannak levágott területek, amelyeket el kell távolítani.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

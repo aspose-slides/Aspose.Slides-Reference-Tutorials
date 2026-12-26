@@ -140,20 +140,20 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans votre proc
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.Slides pour .NET ?**
-   - Installez-le via NuGet et suivez le guide d’installation fourni ci-dessus.
+**Comment démarrer avec Aspose.Slides pour .NET ?**  
+Installez-le via NuGet et suivez le guide d’installation fourni ci-dessus.
 
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec des restrictions. Envisagez d'obtenir une licence temporaire ou complète pour un accès complet.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec des restrictions. Envisagez d'obtenir une licence temporaire ou complète pour un accès complet.
 
-3. **Quels formats de fichiers sont pris en charge par Aspose.Slides ?**
-   - Il prend en charge PPT, PPTX et d'autres formats de présentation populaires.
+**Quels formats de fichiers sont pris en charge par Aspose.Slides ?**  
+Il prend en charge PPT, PPTX et d'autres formats de présentation populaires.
 
-4. **Comment puis-je gérer efficacement de grandes présentations ?**
-   - Utilisez des opérations asynchrones et gérez soigneusement les ressources pour garantir que les performances restent optimales.
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Utilisez des opérations asynchrones et gérez soigneusement les ressources pour garantir que les performances restent optimales.
 
-5. **Existe-t-il un support pour les fonctionnalités d’édition collaborative ?**
-   - Aspose.Slides se concentre principalement sur la manipulation de diapositives ; cependant, il s'intègre bien aux systèmes qui prennent en charge les flux de travail collaboratifs.
+**Existe-t-il un support pour les fonctionnalités d’édition collaborative ?**  
+Aspose.Slides se concentre principalement sur la manipulation de diapositives ; cependant, il s'intègre bien aux systèmes qui prennent en charge les flux de travail collaboratifs.
 
 ## Ressources
 

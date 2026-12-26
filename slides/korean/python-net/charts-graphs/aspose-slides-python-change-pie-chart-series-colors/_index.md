@@ -157,20 +157,20 @@ Aspose.Slides for Python을 사용하여 원형 차트에서 특정 데이터 �
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?** 
-   사용 `pip install aspose.slides` 프로젝트에 쉽게 추가할 수 있습니다.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 프로젝트에 쉽게 추가할 수 있습니다.
 
-2. **여러 데이터 포인트의 색상을 변경할 수 있나요?**
-   네, 데이터 포인트를 반복하고 유사한 사용자 정의 방법을 적용합니다.
+**여러 데이터 포인트의 색상을 변경할 수 있나요?**  
+네, 데이터 포인트를 반복하고 유사한 사용자 정의 방법을 적용합니다.
 
-3. **Aspose.Slides로 어떤 차트 유형을 사용자 정의할 수 있나요?**
-   원형 차트 외에도 막대형 차트, 선 그래프 등을 사용자 정의할 수 있습니다.
+**Aspose.Slides로 어떤 차트 유형을 사용자 정의할 수 있나요?**  
+원형 차트 외에도 막대형 차트, 선 그래프 등을 사용자 정의할 수 있습니다.
 
-4. **Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   에서 요청하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
+**Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+에서 요청하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
 
 ## 자원
 

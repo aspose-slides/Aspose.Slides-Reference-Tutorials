@@ -139,16 +139,21 @@ Bu kılavuzu takip ederek, dizinler yoksa nasıl oluşturulacağını ve Aspose.
 Aspose.Slides'ın daha fazla özelliğini keşfetmek için şu adresi ziyaret edin: [Aspose belgeleri](https://reference.aspose.com/slides/java/)Sunumlarınızı daha da zenginleştirmek için farklı multimedya öğelerini deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?** 
-   Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
-2. **Slaytlara yerleştirirken büyük video dosyalarını nasıl işlerim?**
-   Sorunsuz bir performans sağlamak için video dosya boyutlarını optimize edin ve verimli formatlar kullanın.
-3. **Gömülü videoların oynatma ayarlarını özelleştirebilir miyim?**
-   Evet, Aspose.Slides otomatik oynatma ve ses kontrolü gibi çeşitli oynatma seçeneklerini ayarlamanıza olanak tanır.
-4. **İzin sorunları nedeniyle dizin oluşturma işlemim başarısız olursa ne olur?**
-   Uygulamanızın gerekli izinlere sahip olduğundan emin olun veya kodunuzda istisnaları uygun şekilde işleyin.
-5. **Sunuyu kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**
-   Java ortamınızda slaytları önizlemek için Aspose.Slides'ın görüntüleme yeteneklerini kullanın.
+
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
+
+**Slaytlara yerleştirirken büyük video dosyalarını nasıl işlerim?**  
+Sorunsuz bir performans sağlamak için video dosya boyutlarını optimize edin ve verimli formatlar kullanın.
+
+**Gömülü videoların oynatma ayarlarını özelleştirebilir miyim?**  
+Evet, Aspose.Slides otomatik oynatma ve ses kontrolü gibi çeşitli oynatma seçeneklerini ayarlamanıza olanak tanır.
+
+**İzin sorunları nedeniyle dizin oluşturma işlemim başarısız olursa ne olur?**  
+Uygulamanızın gerekli izinlere sahip olduğundan emin olun veya kodunuzda istisnaları uygun şekilde işleyin.
+
+**Sunuyu kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**  
+Java ortamınızda slaytları önizlemek için Aspose.Slides'ın görüntüleme yeteneklerini kullanın.
 
 ## Kaynaklar
 - **Belgeler:** [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

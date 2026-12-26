@@ -117,20 +117,20 @@ En suivant ce guide, vous avez appris à utiliser Aspose.Slides pour .NET pour e
 
 ## Section FAQ
 
-1. **Que faire si le chemin spécifié n'existe pas ?**
-   - Assurez-vous que les répertoires source et de sortie sont correctement configurés avant d'exécuter le code.
+**Que faire si le chemin spécifié n'existe pas ?**  
+Assurez-vous que les répertoires source et de sortie sont correctement configurés avant d'exécuter le code.
 
-2. **Puis-je utiliser cette fonctionnalité avec des fichiers PowerPoint volumineux ?**
-   - Oui, mais pensez à charger uniquement les diapositives nécessaires pour optimiser les performances.
+**Puis-je utiliser cette fonctionnalité avec des fichiers PowerPoint volumineux ?**  
+Oui, mais pensez à charger uniquement les diapositives nécessaires pour optimiser les performances.
 
-3. **Comment gérer les exceptions lors de l'enregistrement ?**
-   - Implémentez des blocs try-catch autour de l’opération de sauvegarde pour gérer efficacement les erreurs potentielles.
+**Comment gérer les exceptions lors de l'enregistrement ?**  
+Implémentez des blocs try-catch autour de l’opération de sauvegarde pour gérer efficacement les erreurs potentielles.
 
-4. **Existe-t-il un moyen de consigner les liens ignorés ?**
-   - Actuellement, Aspose.Slides ne fournit pas de journalisation pour les liens ignorés, mais vous pouvez implémenter une journalisation personnalisée avant de traiter chaque lien.
+**Existe-t-il un moyen de consigner les liens ignorés ?**  
+Actuellement, Aspose.Slides ne fournit pas de journalisation pour les liens ignorés, mais vous pouvez implémenter une journalisation personnalisée avant de traiter chaque lien.
 
-5. **Cette fonctionnalité peut-elle être intégrée à d’autres systèmes ?**
-   - Absolument ! Envisagez l'intégration avec des systèmes de gestion documentaire ou l'automatisation du processus au sein d'applications plus vastes.
+**Cette fonctionnalité peut-elle être intégrée à d’autres systèmes ?**  
+Absolument ! Envisagez l'intégration avec des systèmes de gestion documentaire ou l'automatisation du processus au sein d'applications plus vastes.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

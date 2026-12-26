@@ -156,16 +156,20 @@ Siap untuk menerapkan? Pelajari kodenya dan lihat aksinya!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam aplikasi Java.
-2. **Bagaimana cara mengatur Aspose.Slides di proyek saya?**
-   - Ikuti petunjuk ketergantungan Maven atau Gradle yang disediakan di atas.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa pembelian?**
-   - Ya, mulailah dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-4. **Apa yang harus saya lakukan jika verifikasi kata sandi gagal?**
-   - Pastikan jalur dan kata sandi sudah benar. Periksa kesalahan umum seperti kesalahan ketik atau jalur file yang salah.
-5. **Bagaimana Aspose.Slides menangani presentasi besar?**
-   - Dioptimalkan untuk kinerja, tetapi selalu pantau penggunaan sumber daya selama pemrosesan.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam aplikasi Java.
+
+**Bagaimana cara mengatur Aspose.Slides di proyek saya?**  
+Ikuti petunjuk ketergantungan Maven atau Gradle yang disediakan di atas.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa pembelian?**  
+Ya, mulailah dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Apa yang harus saya lakukan jika verifikasi kata sandi gagal?**  
+Pastikan jalur dan kata sandi sudah benar. Periksa kesalahan umum seperti kesalahan ketik atau jalur file yang salah.
+
+**Bagaimana Aspose.Slides menangani presentasi besar?**  
+Dioptimalkan untuk kinerja, tetapi selalu pantau penggunaan sumber daya selama pemrosesan.
 
 ## Sumber daya
 

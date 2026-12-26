@@ -161,20 +161,20 @@ We encourage you to try implementing these solutions in your own projects. Explo
 
 ## FAQ Section
 
-1. **What is the minimum version of .NET required for Aspose.Slides?**
-   - The library supports .NET Framework 4.5 or later.
+**What is the minimum version of .NET required for Aspose.Slides?**  
+The library supports .NET Framework 4.5 or later.
 
-2. **Can I set footer visibility in a presentation with multiple master slides?**
-   - Yes, iterate through each master slide to apply settings individually.
+**Can I set footer visibility in a presentation with multiple master slides?**  
+Yes, iterate through each master slide to apply settings individually.
 
-3. **How do I handle presentations without a master slide?**
-   - You can create one using `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**How do I handle presentations without a master slide?**  
+You can create one using `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **What if my footer text is not visible after setting visibility?**
-   - Ensure that the footer content is correctly set on each master and layout slides.
+**What if my footer text is not visible after setting visibility?**  
+Ensure that the footer content is correctly set on each master and layout slides.
 
-5. **Is there a way to test Aspose.Slides without purchasing immediately?**
-   - Yes, start with a free trial or request a temporary license for evaluation purposes.
+**Is there a way to test Aspose.Slides without purchasing immediately?**  
+Yes, start with a free trial or request a temporary license for evaluation purposes.
 
 ## Resources
 

@@ -160,16 +160,20 @@ Bu bilgiyi pratiğe dökmeye hazır mısınız? Bu teknikleri bir sonraki sunumu
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-3. **Aspose.Slides'ı herhangi bir boyuttaki görsellerle kullanabilir miyim?**
-   - Evet, ancak resim boyutlarını optimize etmek performansı artırabilir.
-4. **Gerilme ofsetleri ne için kullanılır?**
-   - Slaytlarınızdaki bir resmin bir şeklin sınırları içerisinde nasıl yer alacağını ayarlarlar.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Yardım için Aspose topluluk forumunu veya resmi belgelerini kontrol edin.
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Aspose.Slides'ı herhangi bir boyuttaki görsellerle kullanabilir miyim?**  
+Evet, ancak resim boyutlarını optimize etmek performansı artırabilir.
+
+**Gerilme ofsetleri ne için kullanılır?**  
+Slaytlarınızdaki bir resmin bir şeklin sınırları içerisinde nasıl yer alacağını ayarlarlar.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Yardım için Aspose topluluk forumunu veya resmi belgelerini kontrol edin.
 
 ## Kaynaklar
 

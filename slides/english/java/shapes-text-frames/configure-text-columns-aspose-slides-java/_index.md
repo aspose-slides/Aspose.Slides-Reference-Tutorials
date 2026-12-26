@@ -195,20 +195,20 @@ Now that you've learned how to configure text columns using Aspose.Slides for Ja
 
 ## FAQ Section
 
-1. **Can I use Aspose.Slides for Java with other programming languages?**
-   Yes, Aspose provides libraries for multiple languages, including .NET and C++.
+**Can I use Aspose.Slides for Java with other programming languages?**  
+Yes, Aspose provides libraries for multiple languages, including .NET and C++.
 
-2. **What are the primary uses of text columns in presentations?**
-   Text columns help organize content neatly on a single slide, making it easier to read and present data clearly.
+**What are the primary uses of text columns in presentations?**  
+Text columns help organize content neatly on a single slide, making it easier to read and present data clearly.
 
-3. **How can I get support if I encounter issues?**
-   Visit [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support or contact Aspose directly through their [support page](https://purchase.aspose.com/support).
+**How can I get support if I encounter issues?**  
+Visit [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support or contact Aspose directly through their [support page](https://purchase.aspose.com/support).
 
-4. **Is there a limit to the number of columns I can set in a text frame?**
-   While practical limits depend on your specific use case, the library handles multiple columns efficiently.
+**Is there a limit to the number of columns I can set in a text frame?**  
+While practical limits depend on your specific use case, the library handles multiple columns efficiently.
 
-5. **How do I update my Aspose.Slides library version?**
-   Follow the installation steps above for Maven or Gradle to ensure you have the latest version from [Aspose releases](https://releases.aspose.com/slides/java/).
+**How do I update my Aspose.Slides library version?**  
+Follow the installation steps above for Maven or Gradle to ensure you have the latest version from [Aspose releases](https://releases.aspose.com/slides/java/).
 
 ## Resources
 - **Documentation:** Explore detailed guides and API references at [Aspose.Slides documentation](https://reference.aspose.com/slides/java/).

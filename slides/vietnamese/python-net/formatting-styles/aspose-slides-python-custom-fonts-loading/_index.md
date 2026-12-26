@@ -146,16 +146,21 @@ Bằng cách thành thạo các kỹ thuật này, bạn sẽ cải thiện đá
 - Khám phá các khả năng tích hợp như tự động tạo bài thuyết trình trong các ứng dụng web.
 
 ## Phần Câu hỏi thường gặp
-1. **Những loại tệp phông chữ tùy chỉnh nào được hỗ trợ?**
-   - Aspose.Slides hỗ trợ phông chữ TrueType (.ttf) và OpenType (.otf), cùng nhiều phông chữ khác.
-2. **Làm thế nào để giải quyết vấn đề phông chữ không hiển thị chính xác trong bài thuyết trình của tôi?**
-   - Đảm bảo các tệp phông chữ có thể truy cập được và tương thích; kiểm tra thông số đường dẫn chính xác.
-3. **Tôi có thể sử dụng phương pháp này để áp dụng phông chữ tùy chỉnh cho nhiều bài thuyết trình cùng lúc không?**
-   - Có, lặp qua bộ sưu tập các tệp trình bày trong thư mục bạn chỉ định.
-4. **Cách tốt nhất để quản lý giấy phép phông chữ trong Aspose.Slides là gì?**
-   - Thường xuyên xem xét và gia hạn giấy phép khi cần thiết; tham khảo tài liệu cấp phép của Aspose để biết thông tin chi tiết.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với số lượng lớn phông chữ tùy chỉnh?**
-   - Giới hạn số lượng phông chữ được tải đồng thời và xóa bộ nhớ đệm sau khi sử dụng để nâng cao hiệu quả.
+
+**Những loại tệp phông chữ tùy chỉnh nào được hỗ trợ?**  
+Aspose.Slides hỗ trợ phông chữ TrueType (.ttf) và OpenType (.otf), cùng nhiều phông chữ khác.
+
+**Làm thế nào để giải quyết vấn đề phông chữ không hiển thị chính xác trong bài thuyết trình của tôi?**  
+Đảm bảo các tệp phông chữ có thể truy cập được và tương thích; kiểm tra thông số đường dẫn chính xác.
+
+**Tôi có thể sử dụng phương pháp này để áp dụng phông chữ tùy chỉnh cho nhiều bài thuyết trình cùng lúc không?**  
+Có, lặp qua bộ sưu tập các tệp trình bày trong thư mục bạn chỉ định.
+
+**Cách tốt nhất để quản lý giấy phép phông chữ trong Aspose.Slides là gì?**  
+Thường xuyên xem xét và gia hạn giấy phép khi cần thiết; tham khảo tài liệu cấp phép của Aspose để biết thông tin chi tiết.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với số lượng lớn phông chữ tùy chỉnh?**  
+Giới hạn số lượng phông chữ được tải đồng thời và xóa bộ nhớ đệm sau khi sử dụng để nâng cao hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

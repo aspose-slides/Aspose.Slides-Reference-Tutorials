@@ -132,16 +132,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet szöveget kinyerni Sm
 Az alkalmazás további fejlesztéséhez érdemes lehet az Aspose.Slides további funkcióit is felfedezni, például a diák elrendezésének módosítását vagy a prezentációk különböző formátumokba konvertálását.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Hatékony könyvtár PowerPoint fájlok kezeléséhez .NET alkalmazásokban.
-2. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.Slides-ból?**
-   - Látogasson el az Aspose weboldalára, és töltse le a próbacsomagot, hogy azonnal elkezdhesse használni.
-3. **Kinyerhetek szöveget nem SmartArt alakzatokból?**
-   - Igen, de ezekhez az alakzatokhoz más módszereket kell használnia.
-4. **Milyen gyakori hibák fordulnak elő szöveg SmartArt-csomópontokból való kinyerésekor?**
-   - Gyakori problémák közé tartoznak a nullreferencia-kivételek és a helytelen fájlelérési utak.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használata közben?**
-   - Hatékony adatkezelési technikák alkalmazása és a memória hatékony kezelése .NET-ben.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Hatékony könyvtár PowerPoint fájlok kezeléséhez .NET alkalmazásokban.
+
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.Slides-ból?**  
+Látogasson el az Aspose weboldalára, és töltse le a próbacsomagot, hogy azonnal elkezdhesse használni.
+
+**Kinyerhetek szöveget nem SmartArt alakzatokból?**  
+Igen, de ezekhez az alakzatokhoz más módszereket kell használnia.
+
+**Milyen gyakori hibák fordulnak elő szöveg SmartArt-csomópontokból való kinyerésekor?**  
+Gyakori problémák közé tartoznak a nullreferencia-kivételek és a helytelen fájlelérési utak.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használata közben?**  
+Hatékony adatkezelési technikák alkalmazása és a memória hatékony kezelése .NET-ben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)

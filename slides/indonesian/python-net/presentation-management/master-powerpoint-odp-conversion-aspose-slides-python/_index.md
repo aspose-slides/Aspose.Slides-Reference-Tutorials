@@ -134,16 +134,21 @@ Kini Anda memiliki pengetahuan untuk mengonversi antara format PowerPoint dan OD
 Siap untuk menerapkannya? Cobalah terapkan solusinya pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Ini adalah pustaka yang memungkinkan manipulasi dan konversi berkas PowerPoint menggunakan Python.
-2. **Bisakah saya mengonversi presentasi secara terprogram secara massal?**
-   - Ya, dengan mengulangi beberapa berkas dalam satu direktori.
-3. **Apakah ada biaya yang dikenakan saat menggunakan Aspose.Slides?**
-   - Uji coba gratis menawarkan kemampuan terbatas, tetapi Anda dapat membeli lisensi untuk penggunaan jangka panjang.
-4. **Bagaimana cara menangani berkas presentasi besar secara efisien?**
-   - Pastikan sistem Anda memiliki sumber daya yang memadai dan pertimbangkan untuk membagi tugas menjadi bagian-bagian yang lebih kecil.
-5. **Format apa saja yang didukung oleh Aspose.Slides selain PPTX dan ODP?**
-   - Mendukung berbagai format, termasuk PDF, TIFF, dan banyak lagi.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Ini adalah pustaka yang memungkinkan manipulasi dan konversi berkas PowerPoint menggunakan Python.
+
+**Bisakah saya mengonversi presentasi secara terprogram secara massal?**  
+Ya, dengan mengulangi beberapa berkas dalam satu direktori.
+
+**Apakah ada biaya yang dikenakan saat menggunakan Aspose.Slides?**  
+Uji coba gratis menawarkan kemampuan terbatas, tetapi Anda dapat membeli lisensi untuk penggunaan jangka panjang.
+
+**Bagaimana cara menangani berkas presentasi besar secara efisien?**  
+Pastikan sistem Anda memiliki sumber daya yang memadai dan pertimbangkan untuk membagi tugas menjadi bagian-bagian yang lebih kecil.
+
+**Format apa saja yang didukung oleh Aspose.Slides selain PPTX dan ODP?**  
+Mendukung berbagai format, termasuk PDF, TIFF, dan banyak lagi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

@@ -127,16 +127,20 @@ den här handledningen har du lärt dig hur du tar bort en bild från en PowerPo
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek som möjliggör manipulation av PowerPoint-presentationer i Python.
-2. **Kan jag ta bort flera bilder samtidigt?**
-   - Ja, iterera igenom `pres.slides` insamling och tillämpning av `remove()` metod till varje önskad bild.
-3. **Finns det en gräns för hur många bilder jag kan bearbeta?**
-   - Prestandan kan variera med mycket stora presentationer; övervaka resursanvändningen därefter.
-4. **Hur hanterar jag undantag när jag tar bort bilder?**
-   - Använd try-except-block för att fånga och hantera eventuella fel under bildmanipulation.
-5. **Kan jag använda Aspose.Slides gratis?**
-   - En testversion finns tillgänglig, men alla funktioner kräver en licens.
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek som möjliggör manipulation av PowerPoint-presentationer i Python.
+
+**Kan jag ta bort flera bilder samtidigt?**  
+Ja, iterera igenom `pres.slides` insamling och tillämpning av `remove()` metod till varje önskad bild.
+
+**Finns det en gräns för hur många bilder jag kan bearbeta?**  
+Prestandan kan variera med mycket stora presentationer; övervaka resursanvändningen därefter.
+
+**Hur hanterar jag undantag när jag tar bort bilder?**  
+Använd try-except-block för att fånga och hantera eventuella fel under bildmanipulation.
+
+**Kan jag använda Aspose.Slides gratis?**  
+En testversion finns tillgänglig, men alla funktioner kräver en licens.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

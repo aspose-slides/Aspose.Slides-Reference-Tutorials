@@ -143,16 +143,21 @@ Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Slide
 **Uppmaning till handling**Implementera dessa tekniker i ditt nästa projekt och upplev kraften i automatisering!
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Slides för .NET?**
-   - Installera med någon av metoderna som beskrivs ovan och ladda ner en gratis testlicens för att utforska funktioner.
-2. **Kan jag använda den här metoden för stora presentationer?**
-   - Ja, men överväg prestandaoptimeringar som effektiv resurshantering och batchbearbetning.
-3. **Vad händer om min katalogsökväg är felaktig?**
-   - Se till att din `dataDir` variabeln pekar till en befintlig eller tillgänglig plats på ditt system.
-4. **Hur kan jag anpassa bilder ytterligare med Aspose.Slides?**
-   - Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för mer avancerade funktioner och anpassningsalternativ.
-5. **Vilka är några vanliga problem när man sparar presentationer?**
-   - Kontrollera filbehörigheter, se till att sökvägarna är korrekt formaterade och hantera eventuella undantag som uppstår under filoperationer.
+
+**Hur kommer jag igång med Aspose.Slides för .NET?**  
+Installera med någon av metoderna som beskrivs ovan och ladda ner en gratis testlicens för att utforska funktioner.
+
+**Kan jag använda den här metoden för stora presentationer?**  
+Ja, men överväg prestandaoptimeringar som effektiv resurshantering och batchbearbetning.
+
+**Vad händer om min katalogsökväg är felaktig?**  
+Se till att din `dataDir` variabeln pekar till en befintlig eller tillgänglig plats på ditt system.
+
+**Hur kan jag anpassa bilder ytterligare med Aspose.Slides?**  
+Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för mer avancerade funktioner och anpassningsalternativ.
+
+**Vilka är några vanliga problem när man sparar presentationer?**  
+Kontrollera filbehörigheter, se till att sökvägarna är korrekt formaterade och hantera eventuella undantag som uppstår under filoperationer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

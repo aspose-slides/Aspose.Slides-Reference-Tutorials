@@ -95,16 +95,22 @@ Aspose.Slides for Python kullanarak PowerPoint'te basit bir dikdörtgen oluştur
 Şekillere metin ekleme, stiller uygulama veya slaytları görsellere dönüştürme gibi gelişmiş özellikler bulabileceğiniz Aspose.Slides belgelerini daha derinlemesine incelemeyi düşünün.
 **Harekete Geçirici Mesaj**: Bu betiği şekil özelliklerini değiştirerek deneyin ve nasıl yaratıcı sunumlar hazırlayabileceğinizi görün!
 ## SSS Bölümü
-1. **Bir slayta birden fazla şekil nasıl eklerim?**
-   - Kullanın `add_auto_shape` Farklı şekil veya pozisyon tipleri için yöntemi birden çok kez deneyin.
-2. **Mevcut PPT dosyalarını düzenlemek için Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, yolunu ileterek mevcut bir dosyayı yükleyin `Presentation` inşaatçı.
-3. **Aspose.Slides'ta başka hangi şekil türleri mevcuttur?**
-   - Dikdörtgenlerin yanı sıra benzer yöntemleri kullanarak elipsler, çizgiler ve daha fazlasını oluşturabilirsiniz.
-4. **Bir dikdörtgenin dolgu rengini nasıl değiştiririm?**
-   - Bir şekil oluşturduktan sonra, ona erişin `fill_format` renkleri ayarlama özelliği.
-5. **PowerPoint sunumlarını Aspose.Slides Python ile tamamen otomatikleştirmenin bir yolu var mı?**
-   - Evet, slayt oluşturma ve düzenlemenin hemen hemen her yönünü programlı bir şekilde halledebilirsiniz.
+
+**Bir slayta birden fazla şekil nasıl eklerim?**  
+Kullanın `add_auto_shape` Farklı şekil veya pozisyon tipleri için yöntemi birden çok kez deneyin.
+
+**Mevcut PPT dosyalarını düzenlemek için Aspose.Slides'ı kullanabilir miyim?**  
+Evet, yolunu ileterek mevcut bir dosyayı yükleyin `Presentation` inşaatçı.
+
+**Aspose.Slides'ta başka hangi şekil türleri mevcuttur?**  
+Dikdörtgenlerin yanı sıra benzer yöntemleri kullanarak elipsler, çizgiler ve daha fazlasını oluşturabilirsiniz.
+
+**Bir dikdörtgenin dolgu rengini nasıl değiştiririm?**  
+Bir şekil oluşturduktan sonra, ona erişin `fill_format` renkleri ayarlama özelliği.
+
+**PowerPoint sunumlarını Aspose.Slides Python ile tamamen otomatikleştirmenin bir yolu var mı?**  
+Evet, slayt oluşturma ve düzenlemenin hemen hemen her yönünü programlı bir şekilde halledebilirsiniz.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)

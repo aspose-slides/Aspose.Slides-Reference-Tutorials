@@ -136,20 +136,20 @@ Aspose.Slides 사용을 최적화하면 성능이 더욱 원활해지고 리소�
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 변환하기 위한 강력한 라이브러리입니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 변환하기 위한 강력한 라이브러리입니다.
 
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 프로젝트에 라이브러리를 추가하세요.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 프로젝트에 라이브러리를 추가하세요.
 
-3. **단색이 아닌 다른 배경을 설정할 수 있나요?**
-   - 네, 채우기 유형과 속성을 조정하여 그래디언트나 이미지를 사용할 수 있습니다.
+**단색이 아닌 다른 배경을 설정할 수 있나요?**  
+네, 채우기 유형과 속성을 조정하여 그래디언트나 이미지를 사용할 수 있습니다.
 
-4. **Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
-   - 임시 면허 신청 [여기](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
+**Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**  
+임시 면허 신청 [여기](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
 
-5. **Aspose.Slides를 사용할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 일반적인 문제로는 잘못된 경로 설정이나 종속성 누락 등이 있으며, 이는 환경 설정을 확인하고 필요한 모듈이 모두 설치되어 있는지 확인하면 해결됩니다.
+**Aspose.Slides를 사용할 때 흔히 발생하는 문제는 무엇인가요?**  
+일반적인 문제로는 잘못된 경로 설정이나 종속성 누락 등이 있으며, 이는 환경 설정을 확인하고 필요한 모듈이 모두 설치되어 있는지 확인하면 해결됩니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

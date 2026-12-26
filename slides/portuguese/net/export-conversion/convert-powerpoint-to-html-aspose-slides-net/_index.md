@@ -143,16 +143,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar essas
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?** 
-   Uma biblioteca abrangente para gerenciar e converter apresentações do PowerPoint em aplicativos .NET.
-2. **Posso excluir fontes específicas de serem incorporadas?**
-   Sim, especificando nomes de fontes no `fontNameExcludeList`.
-3. **Existe um limite para o número de slides que posso converter de uma vez?**
-   Não há limite inerente, mas o desempenho pode variar com base nos recursos do sistema e na complexidade dos slides.
-4. **Como lidar com apresentações com conteúdo multimídia?**
-   O Aspose.Slides suporta incorporação de multimídia; certifique-se de que os caminhos estejam definidos corretamente para os arquivos de recursos.
-5. **Este método pode ser integrado com aplicativos web?**
-   Com certeza! A saída HTML pode ser fornecida diretamente por servidores web ou integrada a aplicativos web.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca abrangente para gerenciar e converter apresentações do PowerPoint em aplicativos .NET.
+
+**Posso excluir fontes específicas de serem incorporadas?**  
+Sim, especificando nomes de fontes no `fontNameExcludeList`.
+
+**Existe um limite para o número de slides que posso converter de uma vez?**  
+Não há limite inerente, mas o desempenho pode variar com base nos recursos do sistema e na complexidade dos slides.
+
+**Como lidar com apresentações com conteúdo multimídia?**  
+O Aspose.Slides suporta incorporação de multimídia; certifique-se de que os caminhos estejam definidos corretamente para os arquivos de recursos.
+
+**Este método pode ser integrado com aplicativos web?**  
+Com certeza! A saída HTML pode ser fornecida diretamente por servidores web ou integrada a aplicativos web.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

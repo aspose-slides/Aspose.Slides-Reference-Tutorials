@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Bây giờ bạn đã thành thạo việc trích xuất dữ liệu phông chữ nhị phân từ các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Khả năng này mở ra nhiều khả năng để quản lý và thao tác phông chữ ở cấp độ chi tiết.
 Các bước tiếp theo có thể bao gồm khám phá thêm nhiều tính năng của Aspose.Slides, chẳng hạn như thao tác slide hoặc chuyển đổi sang các định dạng khác. Thử nghiệm với các bài thuyết trình khác nhau và xem cách bạn có thể tích hợp tính năng này vào các dự án của mình.
 ## Phần Câu hỏi thường gặp
-1. **Nếu tệp trình bày của tôi bị hỏng thì sao?**
-   - Đảm bảo tính toàn vẹn của tệp PPTX trước khi xử lý. Sử dụng các công cụ như chức năng sửa chữa của PowerPoint.
-2. **Tôi có thể trích xuất phông chữ từ các bài thuyết trình được bảo vệ bằng mật khẩu không?**
-   - Có, nhưng trước tiên bạn cần phải mở khóa chúng bằng phương pháp giải mã của Aspose.Slides.
-3. **Làm thế nào để xử lý nhiều kiểu phông chữ trong một bài thuyết trình?**
-   - Lặp lại qua `fonts` mảng và sử dụng `GetFontBytes()` cho từng phong cách khi cần thiết.
-4. **Một số lỗi tiềm ẩn trong quá trình trích xuất là gì?**
-   - Các vấn đề thường gặp bao gồm không tìm thấy tệp, quyền truy cập bị từ chối hoặc định dạng phông chữ không được hỗ trợ.
-5. **Quá trình này có tốn nhiều tài nguyên không?**
-   - Điều này có thể tùy thuộc vào số lượng phông chữ và kích thước bản trình bày; hãy tối ưu hóa khi có thể.
+
+**Nếu tệp trình bày của tôi bị hỏng thì sao?**  
+Đảm bảo tính toàn vẹn của tệp PPTX trước khi xử lý. Sử dụng các công cụ như chức năng sửa chữa của PowerPoint.
+
+**Tôi có thể trích xuất phông chữ từ các bài thuyết trình được bảo vệ bằng mật khẩu không?**  
+Có, nhưng trước tiên bạn cần phải mở khóa chúng bằng phương pháp giải mã của Aspose.Slides.
+
+**Làm thế nào để xử lý nhiều kiểu phông chữ trong một bài thuyết trình?**  
+Lặp lại qua `fonts` mảng và sử dụng `GetFontBytes()` cho từng phong cách khi cần thiết.
+
+**Một số lỗi tiềm ẩn trong quá trình trích xuất là gì?**  
+Các vấn đề thường gặp bao gồm không tìm thấy tệp, quyền truy cập bị từ chối hoặc định dạng phông chữ không được hỗ trợ.
+
+**Quá trình này có tốn nhiều tài nguyên không?**  
+Điều này có thể tùy thuộc vào số lượng phông chữ và kích thước bản trình bày; hãy tối ưu hóa khi có thể.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Bản phát hành Aspose.Slides mới nhất](https://releases.aspose.com/slides/net/)

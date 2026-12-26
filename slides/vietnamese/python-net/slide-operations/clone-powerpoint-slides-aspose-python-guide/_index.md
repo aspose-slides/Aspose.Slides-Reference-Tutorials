@@ -145,16 +145,20 @@ Hãy khám phá thêm nhiều tính năng khác của Aspose.Slides, như tạo 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện để quản lý các tệp PowerPoint theo chương trình trong Python.
-2. **Tôi phải xử lý việc cấp phép cho Aspose.Slides như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí, yêu cầu cấp giấy phép tạm thời hoặc mua giấy phép tùy theo nhu cầu của bạn.
-3. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   - Có, lặp lại thông qua bộ sưu tập slide và sử dụng `insert_clone` cho mỗi slide mong muốn.
-4. **Tôi phải làm sao nếu slide được sao chép của tôi không xuất hiện ở vị trí mong muốn?**
-   - Xác minh rằng bạn đang sử dụng chỉ mục bắt đầu từ số 0 khi chỉ định vị trí.
-5. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Có, nó hỗ trợ nhiều định dạng PowerPoint.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện để quản lý các tệp PowerPoint theo chương trình trong Python.
+
+**Tôi phải xử lý việc cấp phép cho Aspose.Slides như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí, yêu cầu cấp giấy phép tạm thời hoặc mua giấy phép tùy theo nhu cầu của bạn.
+
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, lặp lại thông qua bộ sưu tập slide và sử dụng `insert_clone` cho mỗi slide mong muốn.
+
+**Tôi phải làm sao nếu slide được sao chép của tôi không xuất hiện ở vị trí mong muốn?**  
+Xác minh rằng bạn đang sử dụng chỉ mục bắt đầu từ số 0 khi chỉ định vị trí.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Có, nó hỗ trợ nhiều định dạng PowerPoint.
 
 ## Tài nguyên
 

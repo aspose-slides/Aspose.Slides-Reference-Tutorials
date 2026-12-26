@@ -116,16 +116,21 @@ Dzięki opanowaniu modyfikacji dostosowań kształtu za pomocą Aspose.Slides fo
 Eksperymentuj dalej, eksperymentując z różnymi kształtami i dostosowaniami lub integrując tę funkcjonalność z większymi projektami. Zacznij wdrażać już dziś!
 
 ## Sekcja FAQ
-1. **Czy oprócz dostosowywania mogę modyfikować także inne właściwości kształtu?**
-   - Tak, Aspose.Slides pozwala na manipulowanie różnymi atrybutami kształtu, takimi jak kolor wypełnienia, styl linii i zawartość tekstowa.
-2. **Jak poradzić sobie z błędami podczas modyfikacji kształtu?**
-   - Zaimplementuj bloki try-except, aby wychwytywać wyjątki i rejestrować komunikaty o błędach w celu rozwiązywania problemów.
-3. **Czy można cofnąć zmiany dokonane w kształtach?**
-   - Tak, jeśli zachowasz oryginalne wartości sprzed modyfikacji, będziesz mógł do nich powrócić, jeśli zajdzie taka potrzeba.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**
-   - Typowe problemy obejmują błędy ścieżek plików lub nieprawidłowe indeksy kształtów; należy upewnić się, że ścieżki i odwołania do indeksów są prawidłowe.
-5. **Jak zintegrować tę funkcjonalność z aplikacją internetową?**
-   - Użyj frameworków takich jak Flask lub Django do tworzenia punktów końcowych przetwarzających pliki PowerPoint za pośrednictwem Aspose.Slides.
+
+**Czy oprócz dostosowywania mogę modyfikować także inne właściwości kształtu?**  
+Tak, Aspose.Slides pozwala na manipulowanie różnymi atrybutami kształtu, takimi jak kolor wypełnienia, styl linii i zawartość tekstowa.
+
+**Jak poradzić sobie z błędami podczas modyfikacji kształtu?**  
+Zaimplementuj bloki try-except, aby wychwytywać wyjątki i rejestrować komunikaty o błędach w celu rozwiązywania problemów.
+
+**Czy można cofnąć zmiany dokonane w kształtach?**  
+Tak, jeśli zachowasz oryginalne wartości sprzed modyfikacji, będziesz mógł do nich powrócić, jeśli zajdzie taka potrzeba.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**  
+Typowe problemy obejmują błędy ścieżek plików lub nieprawidłowe indeksy kształtów; należy upewnić się, że ścieżki i odwołania do indeksów są prawidłowe.
+
+**Jak zintegrować tę funkcjonalność z aplikacją internetową?**  
+Użyj frameworków takich jak Flask lub Django do tworzenia punktów końcowych przetwarzających pliki PowerPoint za pośrednictwem Aspose.Slides.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

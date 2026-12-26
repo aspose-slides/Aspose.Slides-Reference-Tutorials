@@ -179,16 +179,21 @@ Artık Aspose.Slides Java kullanarak PowerPoint'ten grafik verilerinin nasıl ç
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides Java ne için kullanılır?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphanedir.
-2. **Birden fazla slayttan aynı anda grafik verilerini çıkarabilir miyim?**
-   - Evet, döngüden geç `presentation.getSlides()` Farklı slaytlardaki grafiklere erişmek için koleksiyon.
-3. **Aspose.Slides Java ile büyük PowerPoint dosyalarını nasıl işlerim?**
-   - Yeterli bellek ayırmayı sağlayın ve gerekirse görevleri daha küçük parçalara bölmeyi düşünün.
-4. **Aspose.Slides için ücretsiz deneme sürümünü kullanmanın sınırlamaları nelerdir?**
-   - Ücretsiz deneme, dosya boyutu veya işlenen slayt sayısı konusunda kısıtlamalar getirebilir.
-5. **Aspose.Slides Java ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım ve toplum tavsiyesi için.
+
+**Aspose.Slides Java ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphanedir.
+
+**Birden fazla slayttan aynı anda grafik verilerini çıkarabilir miyim?**  
+Evet, döngüden geç `presentation.getSlides()` Farklı slaytlardaki grafiklere erişmek için koleksiyon.
+
+**Aspose.Slides Java ile büyük PowerPoint dosyalarını nasıl işlerim?**  
+Yeterli bellek ayırmayı sağlayın ve gerekirse görevleri daha küçük parçalara bölmeyi düşünün.
+
+**Aspose.Slides için ücretsiz deneme sürümünü kullanmanın sınırlamaları nelerdir?**  
+Ücretsiz deneme, dosya boyutu veya işlenen slayt sayısı konusunda kısıtlamalar getirebilir.
+
+**Aspose.Slides Java ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım ve toplum tavsiyesi için.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

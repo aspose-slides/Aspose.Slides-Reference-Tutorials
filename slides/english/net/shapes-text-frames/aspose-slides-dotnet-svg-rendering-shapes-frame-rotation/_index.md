@@ -136,20 +136,20 @@ Explore more features of Aspose.Slides or integrate this functionality into your
 
 ## FAQ Section
 
-1. **What is SVG and why use it with presentations?**
-   - SVG stands for Scalable Vector Graphics, ideal for high-quality web graphics due to its scalability without quality loss.
+**What is SVG and why use it with presentations?**  
+SVG stands for Scalable Vector Graphics, ideal for high-quality web graphics due to its scalability without quality loss.
 
-2. **How do I handle multiple slides rendering at once?**
-   - Use loops to iterate over each slide in your presentation, applying the same `SVGOptions`.
+**How do I handle multiple slides rendering at once?**  
+Use loops to iterate over each slide in your presentation, applying the same `SVGOptions`.
 
-3. **Can I modify other shape properties during SVG conversion?**
-   - Aspose.Slides provides extensive options for customizing shapes beyond just frame size and rotation.
+**Can I modify other shape properties during SVG conversion?**  
+Aspose.Slides provides extensive options for customizing shapes beyond just frame size and rotation.
 
-4. **What are common issues when rendering SVGs with Aspose.Slides?**
-   - Common issues include incorrect file paths or unsupported shape types. Ensure your code handles these gracefully.
+**What are common issues when rendering SVGs with Aspose.Slides?**  
+Common issues include incorrect file paths or unsupported shape types. Ensure your code handles these gracefully.
 
-5. **How can I optimize performance when working with large presentations?**
-   - Optimize by processing slides in batches and ensuring efficient memory management through proper disposal of objects.
+**How can I optimize performance when working with large presentations?**  
+Optimize by processing slides in batches and ensuring efficient memory management through proper disposal of objects.
 
 ## Resources
 

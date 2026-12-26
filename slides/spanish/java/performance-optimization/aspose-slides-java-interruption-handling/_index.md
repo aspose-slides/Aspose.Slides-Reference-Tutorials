@@ -142,20 +142,21 @@ La implementación del manejo de tokens de interrupción con Aspose.Slides para 
 Explore más a fondo experimentando con diferentes escenarios de interrupción o integrando esta función en proyectos más grandes. Considere ampliar sus conocimientos sobre multihilo en Java para maximizar la eficiencia.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un token de interrupción?**
-   Un token de interrupción ayuda a gestionar la cancelación de tareas, lo que permite que las aplicaciones pausen las operaciones en curso sin problemas.
 
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   Puede comenzar con una prueba gratuita para explorar sus funciones antes de comprar una licencia.
+**¿Qué es un token de interrupción?**  
+Un token de interrupción ayuda a gestionar la cancelación de tareas, lo que permite que las aplicaciones pausen las operaciones en curso sin problemas.
 
-3. **¿La gestión de interrupciones consume muchos recursos?**
-   Si se implementa correctamente, es eficiente y no agrega una sobrecarga significativa a su aplicación.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Puede comenzar con una prueba gratuita para explorar sus funciones antes de comprar una licencia.
 
-4. **¿Dónde puedo encontrar más información sobre Aspose.Slides?**
-   Echa un vistazo a la [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y referencias API.
+**¿La gestión de interrupciones consume muchos recursos?**  
+Si se implementa correctamente, es eficiente y no agrega una sobrecarga significativa a su aplicación.
 
-5. **¿Qué pasa si mi tarea necesita reanudarse después de una interrupción?**
-   Necesitará diseñar la lógica de su aplicación para manejar la reanudación y almacenar el estado antes de la interrupción si es necesario.
+**¿Dónde puedo encontrar más información sobre Aspose.Slides?**  
+Echa un vistazo a la [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y referencias API.
+
+**¿Qué pasa si mi tarea necesita reanudarse después de una interrupción?**  
+Necesitará diseñar la lógica de su aplicación para manejar la reanudación y almacenar el estado antes de la interrupción si es necesario.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

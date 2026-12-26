@@ -139,16 +139,21 @@ if (presentation != null) presentation.dispose();
 - 加入 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 討論想法並獲得支持。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Java？**
-   - 一個強大的函式庫，可讓您使用 Java 以程式設計方式建立、修改和轉換 PowerPoint 簡報。
-2. **除了 SmartArt 樣式之外，我還可以更改其他元素嗎？**
-   - 是的，Aspose.Slides 支援各種演示元素的廣泛自訂選項。
-3. **如何解決簡報載入問題？**
-   - 確保檔案路徑正確並且您具有存取檔案的必要權限。
-4. **在大型專案中使用 Aspose.Slides 有哪些最佳實務？**
-   - 透過有效管理記憶體和及時處理物件來優化資源使用。
-5. **在哪裡可以找到更多範例和教學？**
-   - 訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
+
+**什麼是 Aspose.Slides for Java？**  
+一個強大的函式庫，可讓您使用 Java 以程式設計方式建立、修改和轉換 PowerPoint 簡報。
+
+**除了 SmartArt 樣式之外，我還可以更改其他元素嗎？**  
+是的，Aspose.Slides 支援各種演示元素的廣泛自訂選項。
+
+**如何解決簡報載入問題？**  
+確保檔案路徑正確並且您具有存取檔案的必要權限。
+
+**在大型專案中使用 Aspose.Slides 有哪些最佳實務？**  
+透過有效管理記憶體和及時處理物件來優化資源使用。
+
+**在哪裡可以找到更多範例和教學？**  
+訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 - **文件:** [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)

@@ -118,16 +118,22 @@ En este tutorial, exploramos cómo convertir presentaciones de PowerPoint a imá
 - Explore más posibilidades de integración dentro de sistemas o aplicaciones más grandes.
 ¿Listo para llevar tus habilidades de conversión de presentaciones al siguiente nivel? ¡Anímate y empieza a implementar estas técnicas hoy mismo!
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides para Java?**
-   - Es una potente biblioteca para administrar presentaciones, incluida la creación, edición, conversión y más.
-2. **¿Cómo puedo obtener una prueba gratuita de Aspose.Slides?**
-   - Visita el [Sitio web de Aspose](https://releases.aspose.com/slides/java/) para descargar un paquete de prueba gratuito.
-3. **¿Puedo personalizar las dimensiones de salida TIFF usando Aspose.Slides?**
-   - Sí, puedes especificar tamaños de imagen personalizados con `TiffOptions`.
-4. **¿Cuáles son los problemas comunes al convertir PPT a TIFF en Java?**
-   - Los problemas a menudo implican configuraciones de ruta incorrectas o la eliminación incorrecta de los recursos.
-5. **¿Cómo optimizo el rendimiento al convertir presentaciones grandes?**
-   - Utilice la configuración de DPI adecuada y garantice una gestión eficiente de los recursos desechando los objetos correctamente.
+
+**¿Para qué se utiliza Aspose.Slides para Java?**  
+Es una potente biblioteca para administrar presentaciones, incluida la creación, edición, conversión y más.
+
+**¿Cómo puedo obtener una prueba gratuita de Aspose.Slides?**  
+Visita el [Sitio web de Aspose](https://releases.aspose.com/slides/java/) para descargar un paquete de prueba gratuito.
+
+**¿Puedo personalizar las dimensiones de salida TIFF usando Aspose.Slides?**  
+Sí, puedes especificar tamaños de imagen personalizados con `TiffOptions`.
+
+**¿Cuáles son los problemas comunes al convertir PPT a TIFF en Java?**  
+Los problemas a menudo implican configuraciones de ruta incorrectas o la eliminación incorrecta de los recursos.
+
+**¿Cómo optimizo el rendimiento al convertir presentaciones grandes?**  
+Utilice la configuración de DPI adecuada y garantice una gestión eficiente de los recursos desechando los objetos correctamente.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)

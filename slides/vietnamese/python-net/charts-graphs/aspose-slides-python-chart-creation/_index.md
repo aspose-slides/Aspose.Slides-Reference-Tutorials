@@ -98,16 +98,22 @@ Bạn đã học cách thêm biểu đồ hình tròn vào slide thuyết trình
 Để khám phá sâu hơn những gì Aspose.Slides có thể làm cho bạn, hãy cân nhắc tìm hiểu tài liệu toàn diện của nó hoặc thử nghiệm nhiều loại biểu đồ và cấu hình khác nhau.
 **Các bước tiếp theo**: Hãy thử áp dụng các kỹ thuật này vào dự án thuyết trình tiếp theo của bạn. Khả năng là vô tận khi nói đến trực quan hóa dữ liệu!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tùy chỉnh màu biểu đồ hình tròn?**
-   - Sử dụng `chart.chart_data.categories` để thiết lập các dải màu cụ thể cho từng phân đoạn.
-2. **Tôi có thể xuất bản bài thuyết trình sang các định dạng khác nhau bằng Aspose.Slides không?**
-   - Có, bạn có thể lưu bài thuyết trình ở nhiều định dạng khác nhau bao gồm PDF, PNG, v.v.
-3. **Tôi phải làm gì nếu nguồn dữ liệu biểu đồ của tôi thay đổi thường xuyên?**
-   - Liên kết biểu đồ trực tiếp với nguồn dữ liệu động như tệp Excel hoặc cơ sở dữ liệu để cập nhật theo thời gian thực.
-4. **Aspose.Slides xử lý các tập dữ liệu lớn như thế nào?**
-   - Tối ưu hóa bằng cách xử lý dữ liệu theo từng đợt và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
-5. **Có thể thêm nhiều biểu đồ vào một slide không?**
-   - Có, bạn có thể tạo và định vị nhiều biểu đồ tùy theo nhu cầu trên một trang chiếu.
+
+**Làm thế nào để tùy chỉnh màu biểu đồ hình tròn?**  
+Sử dụng `chart.chart_data.categories` để thiết lập các dải màu cụ thể cho từng phân đoạn.
+
+**Tôi có thể xuất bản bài thuyết trình sang các định dạng khác nhau bằng Aspose.Slides không?**  
+Có, bạn có thể lưu bài thuyết trình ở nhiều định dạng khác nhau bao gồm PDF, PNG, v.v.
+
+**Tôi phải làm gì nếu nguồn dữ liệu biểu đồ của tôi thay đổi thường xuyên?**  
+Liên kết biểu đồ trực tiếp với nguồn dữ liệu động như tệp Excel hoặc cơ sở dữ liệu để cập nhật theo thời gian thực.
+
+**Aspose.Slides xử lý các tập dữ liệu lớn như thế nào?**  
+Tối ưu hóa bằng cách xử lý dữ liệu theo từng đợt và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+
+**Có thể thêm nhiều biểu đồ vào một slide không?**  
+Có, bạn có thể tạo và định vị nhiều biểu đồ tùy theo nhu cầu trên một trang chiếu.
+
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)

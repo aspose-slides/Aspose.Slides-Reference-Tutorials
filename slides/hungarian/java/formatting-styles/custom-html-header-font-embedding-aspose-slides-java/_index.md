@@ -171,11 +171,14 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes áttanulmányoz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott kezelését Java-alkalmazásokban.
-2. **Hogyan állíthatok be ideiglenes tesztelési licencet?**
-   - Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
-3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, az Aspose biztosít könyvtárakat .NET, C++, PHP, Python, Android, Node.js és egyebekhez.
-4. **Mi van, ha a betűtípusok nem jelennek meg megfelelően a konvertálás után?**
-   - Győződjön meg arról, hogy a betűtípusfájlok elérhetők és megfelelően hivatkoznak rájuk.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott kezelését Java-alkalmazásokban.
+
+**Hogyan állíthatok be ideiglenes tesztelési licencet?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose biztosít könyvtárakat .NET, C++, PHP, Python, Android, Node.js és egyebekhez.
+
+**Mi van, ha a betűtípusok nem jelennek meg megfelelően a konvertálás után?**  
+Győződjön meg arról, hogy a betűtípusfájlok elérhetők és megfelelően hivatkoznak rájuk.

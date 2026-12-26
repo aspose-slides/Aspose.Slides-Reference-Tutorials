@@ -154,16 +154,22 @@ Genom att följa den här guiden har du lärt dig hur du automatiserar skapandet
 Utforska fler diagramtyper och avancerade funktioner i [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).
 Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
 ## FAQ-sektion
-1. **Vilka är förutsättningarna för att använda Aspose.Slides med Java?**
-   - En fungerande Java-utvecklingsmiljö och Maven- eller Gradle-installation.
-2. **Hur lägger jag till anpassade former runt datapunkter?**
-   - Använd villkorlig logik för att avgöra när och var former ska placeras baserat på datavärden.
-3. **Kan jag anpassa andra diagramtyper med Aspose.Slides?**
-   - Ja, utforska olika `ChartType` alternativ för olika presentationsbehov.
-4. **Vad händer om mina diagram inte ser ut som förväntat?**
-   - Validera layouten med `chart.validateChartLayout()` för att felsöka problem.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Kassera föremål på rätt sätt och överväg att optimera data innan du skapar diagram.
+
+**Vilka är förutsättningarna för att använda Aspose.Slides med Java?**  
+En fungerande Java-utvecklingsmiljö och Maven- eller Gradle-installation.
+
+**Hur lägger jag till anpassade former runt datapunkter?**  
+Använd villkorlig logik för att avgöra när och var former ska placeras baserat på datavärden.
+
+**Kan jag anpassa andra diagramtyper med Aspose.Slides?**  
+Ja, utforska olika `ChartType` alternativ för olika presentationsbehov.
+
+**Vad händer om mina diagram inte ser ut som förväntat?**  
+Validera layouten med `chart.validateChartLayout()` för att felsöka problem.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Kassera föremål på rätt sätt och överväg att optimera data innan du skapar diagram.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)

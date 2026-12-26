@@ -157,16 +157,20 @@ Következő lépésként próbálj ki különböző prezentációkat, vagy integ
 
 ## GYIK szekció
 
-1. **Mi van, ha a kimeneti útvonalam nem létezik?**
-   - A szkript futtatása előtt győződjön meg arról, hogy a könyvtár létezik, vagy módosítsa a kódot úgy, hogy dinamikusan hozzon létre könyvtárakat.
-2. **PPT fájlokat konvertálhatok PPTX helyett?**
-   - Igen, az Aspose.Slides számos PowerPoint formátumot támogat; csak győződjön meg róla, hogy kompatibilis fájlt ad meg.
-3. **Hogyan kezeljem az összetett animációkat tartalmazó diákat?**
-   - A Markdownnak vannak korlátai az animációk terén; a pontosság érdekében a statikus tartalom exportálására összpontosít.
-4. **Melyek a legjobb gyakorlatok nagyméretű prezentációk kezeléséhez?**
-   - Fontolja meg a diaképek kisebb szegmensekre bontását vagy optimalizálását a méret és a feldolgozási idő csökkentése érdekében.
-5. **Vannak kompatibilitási problémák a különböző platformok között?**
-   - Az Aspose.Slides több platformon is futtatható, azonban a kimenetet mindig teszteld célkörnyezetekben a konzisztencia biztosítása érdekében.
+**Mi van, ha a kimeneti útvonalam nem létezik?**  
+A szkript futtatása előtt győződjön meg arról, hogy a könyvtár létezik, vagy módosítsa a kódot úgy, hogy dinamikusan hozzon létre könyvtárakat.
+
+**PPT fájlokat konvertálhatok PPTX helyett?**  
+Igen, az Aspose.Slides számos PowerPoint formátumot támogat; csak győződjön meg róla, hogy kompatibilis fájlt ad meg.
+
+**Hogyan kezeljem az összetett animációkat tartalmazó diákat?**  
+A Markdownnak vannak korlátai az animációk terén; a pontosság érdekében a statikus tartalom exportálására összpontosít.
+
+**Melyek a legjobb gyakorlatok nagyméretű prezentációk kezeléséhez?**  
+Fontolja meg a diaképek kisebb szegmensekre bontását vagy optimalizálását a méret és a feldolgozási idő csökkentése érdekében.
+
+**Vannak kompatibilitási problémák a különböző platformok között?**  
+Az Aspose.Slides több platformon is futtatható, azonban a kimenetet mindig teszteld célkörnyezetekben a konzisztencia biztosítása érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

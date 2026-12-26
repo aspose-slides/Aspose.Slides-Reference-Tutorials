@@ -153,16 +153,21 @@ So optimieren Sie die Leistung bei der Arbeit mit Aspose.Slides:
 Das Anpassen von Diagrammlegenden mit Aspose.Slides für .NET kann die visuelle Attraktivität und den Informationswert Ihrer Präsentation deutlich verbessern. In dieser Anleitung haben Sie gelernt, wie Sie benutzerdefinierte Legendenoptionen effektiv festlegen und Formen in PowerPoint-Präsentationen integrieren. Entdecken Sie die Möglichkeiten von Aspose.Slides, um Ihre Präsentationen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für .NET?**  
-   Verwenden Sie NuGet oder die Paket-Manager-Konsole, wie im Abschnitt „Setup“ beschrieben.
-2. **Kann ich mit Aspose.Slides andere Diagrammeigenschaften anpassen?**  
-   Ja, Sie können verschiedene Aspekte wie Farben, Schriftarten und Datenpunkte ändern.
-3. **Welche Probleme treten häufig beim Festlegen von Legenden auf?**  
-   Stellen Sie sicher, dass die Legendenabmessungen die Diagrammgrenzen nicht überschreiten, um Überlappungen zu vermeiden.
-4. **Gibt es eine Möglichkeit, neben Rechtecken auch andere Formen hinzuzufügen?**  
-   Absolut! Aspose.Slides unterstützt zahlreiche Formtypen wie Ellipsen, Linien und mehr.
-5. **Wie kann ich große Präsentationen effizient verwalten?**  
-   Nutzen Sie die Speicherverwaltungsfunktionen von Aspose und halten Sie die Folien möglichst kurz.
+
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie NuGet oder die Paket-Manager-Konsole, wie im Abschnitt „Setup“ beschrieben.
+
+**Kann ich mit Aspose.Slides andere Diagrammeigenschaften anpassen?**  
+Ja, Sie können verschiedene Aspekte wie Farben, Schriftarten und Datenpunkte ändern.
+
+**Welche Probleme treten häufig beim Festlegen von Legenden auf?**  
+Stellen Sie sicher, dass die Legendenabmessungen die Diagrammgrenzen nicht überschreiten, um Überlappungen zu vermeiden.
+
+**Gibt es eine Möglichkeit, neben Rechtecken auch andere Formen hinzuzufügen?**  
+Absolut! Aspose.Slides unterstützt zahlreiche Formtypen wie Ellipsen, Linien und mehr.
+
+**Wie kann ich große Präsentationen effizient verwalten?**  
+Nutzen Sie die Speicherverwaltungsfunktionen von Aspose und halten Sie die Folien möglichst kurz.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

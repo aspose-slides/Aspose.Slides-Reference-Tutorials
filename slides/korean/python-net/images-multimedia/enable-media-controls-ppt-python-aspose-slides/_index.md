@@ -126,20 +126,20 @@ Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 미�
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 파일을 프로그래밍 방식으로 만들고, 수정하고, 관리할 수 있는 강력한 라이브러리입니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 파일을 프로그래밍 방식으로 만들고, 수정하고, 관리할 수 있는 강력한 라이브러리입니다.
 
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 명령을 사용하세요 `pip install aspose.slides` pip를 통해 설치합니다.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+명령을 사용하세요 `pip install aspose.slides` pip를 통해 설치합니다.
 
-3. **라이선스 없이도 미디어 제어를 활성화할 수 있나요?**
-   - 네, 하지만 기능이 제한적입니다. 임시 라이선스를 신청하거나 추가 기능을 사용하려면 정식 라이선스를 구매하는 것을 고려해 보세요.
+**라이선스 없이도 미디어 제어를 활성화할 수 있나요?**  
+네, 하지만 기능이 제한적입니다. 임시 라이선스를 신청하거나 추가 기능을 사용하려면 정식 라이선스를 구매하는 것을 고려해 보세요.
 
-4. **이 기능을 사용하면 어떤 유형의 미디어를 제어할 수 있나요?**
-   - 슬라이드에 내장된 비디오 및 오디오 파일을 제어할 수 있습니다.
+**이 기능을 사용하면 어떤 유형의 미디어를 제어할 수 있나요?**  
+슬라이드에 내장된 비디오 및 오디오 파일을 제어할 수 있습니다.
 
-5. **Aspose.Slides는 모든 버전의 PowerPoint와 호환됩니까?**
-   - 네, PPT, PPTX 등 다양한 형식을 지원합니다.
+**Aspose.Slides는 모든 버전의 PowerPoint와 호환됩니까?**  
+네, PPT, PPTX 등 다양한 형식을 지원합니다.
 
 ## 자원
 - **선적 서류 비치**: [Python용 Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

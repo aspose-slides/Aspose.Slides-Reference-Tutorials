@@ -144,16 +144,21 @@ Scopri altre funzionalità di Aspose.Slides consultando la sua documentazione co
 Prova a implementare queste tecniche nel tuo prossimo progetto e scopri come semplificano il tuo flusso di lavoro!
 
 ## Sezione FAQ
-1. **Che cosa è una proprietà personalizzata in PowerPoint?**
-   - Le proprietà personalizzate sono coppie chiave-valore che memorizzano metadati aggiuntivi sulla presentazione.
-2. **Aspose.Slides può essere utilizzato per presentazioni di grandi dimensioni?**
-   - Sì, ma prendi in considerazione i suggerimenti sulle prestazioni per ottimizzare l'utilizzo delle risorse.
-3. **È possibile aggiungere nuove proprietà personalizzate?**
-   - Assolutamente! Puoi creare e impostare nuove proprietà personalizzate utilizzando `documentProperties.AddCustomPropertyValue`.
-4. **Come gestisco gli errori durante la modifica della proprietà?**
-   - Implementare blocchi try-catch per gestire eccezioni come problemi di accesso ai file o operazioni non valide.
-5. **Aspose.Slides può essere integrato con altre librerie .NET?**
-   - Sì, è progettato per un'integrazione perfetta nell'ecosistema .NET.
+
+**Che cosa è una proprietà personalizzata in PowerPoint?**  
+Le proprietà personalizzate sono coppie chiave-valore che memorizzano metadati aggiuntivi sulla presentazione.
+
+**Aspose.Slides può essere utilizzato per presentazioni di grandi dimensioni?**  
+Sì, ma prendi in considerazione i suggerimenti sulle prestazioni per ottimizzare l'utilizzo delle risorse.
+
+**È possibile aggiungere nuove proprietà personalizzate?**  
+Assolutamente! Puoi creare e impostare nuove proprietà personalizzate utilizzando `documentProperties.AddCustomPropertyValue`.
+
+**Come gestisco gli errori durante la modifica della proprietà?**  
+Implementare blocchi try-catch per gestire eccezioni come problemi di accesso ai file o operazioni non valide.
+
+**Aspose.Slides può essere integrato con altre librerie .NET?**  
+Sì, è progettato per un'integrazione perfetta nell'ecosistema .NET.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

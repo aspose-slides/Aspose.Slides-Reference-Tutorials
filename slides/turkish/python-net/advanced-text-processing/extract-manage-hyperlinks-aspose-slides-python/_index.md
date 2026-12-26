@@ -145,16 +145,20 @@ Projelerinizde bu teknikleri denemenizi öneririz!
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak düzenlemek için güçlü bir kütüphane.
-2. **Aspose.Slides'ı kullanarak bozuk bağlantıları nasıl halledebilirim?**
-   - Tutarsızlıkları belirlemek için hem mevcut hem de orijinal URL'leri çıkarın.
-3. **Tüm slaytlardan aynı anda köprü metinlerini çıkarabilir miyim?**
-   - Evet, gerektiği gibi her slayt ve şekil üzerinde yineleme yapın.
-4. **Bağlantıları programlı olarak güncellemek mümkün müdür?**
-   - Kesinlikle, köprü metni özelliklerini güncellemek için Aspose.Slides'ın API yöntemlerini kullanın.
-5. **Lisans dosyam eksikse ne yapmalıyım?**
-   - Deneme modunda özellikleri deneyebilirsiniz ancak bazı sınırlamalar geçerli olabilir.
+**Python için Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak düzenlemek için güçlü bir kütüphane.
+
+**Aspose.Slides'ı kullanarak bozuk bağlantıları nasıl halledebilirim?**  
+Tutarsızlıkları belirlemek için hem mevcut hem de orijinal URL'leri çıkarın.
+
+**Tüm slaytlardan aynı anda köprü metinlerini çıkarabilir miyim?**  
+Evet, gerektiği gibi her slayt ve şekil üzerinde yineleme yapın.
+
+**Bağlantıları programlı olarak güncellemek mümkün müdür?**  
+Kesinlikle, köprü metni özelliklerini güncellemek için Aspose.Slides'ın API yöntemlerini kullanın.
+
+**Lisans dosyam eksikse ne yapmalıyım?**  
+Deneme modunda özellikleri deneyebilirsiniz ancak bazı sınırlamalar geçerli olabilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

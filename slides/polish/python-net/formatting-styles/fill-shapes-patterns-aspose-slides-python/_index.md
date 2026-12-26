@@ -127,16 +127,21 @@ Teraz nauczyłeś się wypełniać kształty wzorami za pomocą Aspose.Slides dl
 Zachęcamy do zastosowania tych umiejętności w kolejnym projekcie i zobaczenia, jak bardzo wpływowe mogą stać się Twoje prezentacje. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides na komputerach Windows i Mac?**
-   - Tak, jest kompatybilny z wieloma platformami.
-2. **Jakie są najlepsze style wzorów, jeśli chodzi o czytelność?**
-   - Lekkie wzory, takie jak kratka czy proste paski, dobrze sprawdzają się w zachowaniu przejrzystości.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Jeśli to możliwe, podziel je na mniejsze segmenty i zoptymalizuj wykorzystanie zasobów.
-4. **Czy istnieje limit liczby kształtów, które mogę wypełnić wzorami?**
-   - Przy intensywnym użytkowaniu wydajność może się pogorszyć, dlatego kluczowe jest zachowanie równowagi.
-5. **Czy mogę wyeksportować prezentację do formatów innych niż PPTX?**
-   - Tak, Aspose.Slides obsługuje różne formaty, w tym PDF i obrazy.
+
+**Czy mogę używać Aspose.Slides na komputerach Windows i Mac?**  
+Tak, jest kompatybilny z wieloma platformami.
+
+**Jakie są najlepsze style wzorów, jeśli chodzi o czytelność?**  
+Lekkie wzory, takie jak kratka czy proste paski, dobrze sprawdzają się w zachowaniu przejrzystości.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Jeśli to możliwe, podziel je na mniejsze segmenty i zoptymalizuj wykorzystanie zasobów.
+
+**Czy istnieje limit liczby kształtów, które mogę wypełnić wzorami?**  
+Przy intensywnym użytkowaniu wydajność może się pogorszyć, dlatego kluczowe jest zachowanie równowagi.
+
+**Czy mogę wyeksportować prezentację do formatów innych niż PPTX?**  
+Tak, Aspose.Slides obsługuje różne formaty, w tym PDF i obrazy.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

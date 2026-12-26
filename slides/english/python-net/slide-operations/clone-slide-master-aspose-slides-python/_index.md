@@ -144,16 +144,21 @@ In this tutorial, we've covered how to use **Aspose.Slides for Python** to clone
 Next steps include exploring other features of Aspose.Slides such as slide transitions or animations. Try implementing the solution in your projects today!
 
 ## FAQ Section
-1. **Can I clone multiple slides at once?**
-   - Yes, iterate over a collection of slides to clone them in batch operations.
-2. **How do I handle different master layouts?**
-   - Ensure you select the correct source master slide for each layout type you wish to duplicate.
-3. **What if I encounter an error during cloning?**
-   - Check your file paths and ensure all indexes are valid within your presentation objects.
-4. **Is there a limit to how many slides can be cloned?**
-   - While Aspose.Slides does not impose strict limits, performance may degrade with excessively large presentations.
-5. **How do I manage licenses for Aspose.Slides?**
-   - Use the `set_license` method and refer to [Aspose's licensing documentation](https://purchase.aspose.com/temporary-license/) for detailed guidance.
+
+**Can I clone multiple slides at once?**  
+Yes, iterate over a collection of slides to clone them in batch operations.
+
+**How do I handle different master layouts?**  
+Ensure you select the correct source master slide for each layout type you wish to duplicate.
+
+**What if I encounter an error during cloning?**  
+Check your file paths and ensure all indexes are valid within your presentation objects.
+
+**Is there a limit to how many slides can be cloned?**  
+While Aspose.Slides does not impose strict limits, performance may degrade with excessively large presentations.
+
+**How do I manage licenses for Aspose.Slides?**  
+Use the `set_license` method and refer to [Aspose's licensing documentation](https://purchase.aspose.com/temporary-license/) for detailed guidance.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose Documentation](https://reference.aspose.com/slides/python-net/).

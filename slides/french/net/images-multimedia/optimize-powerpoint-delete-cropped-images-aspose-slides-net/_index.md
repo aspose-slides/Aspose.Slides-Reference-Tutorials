@@ -135,16 +135,20 @@ Vous savez maintenant comment supprimer efficacement les zones d'image rognées 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque complète pour gérer les fichiers PowerPoint par programmation dans les applications .NET.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, vous pouvez télécharger une version d'essai gratuite pour tester ses fonctionnalités, mais elle inclura des filigranes sur les fichiers de sortie.
-3. **Comment supprimer un filigrane de ma présentation ?**
-   - Achetez ou obtenez une licence temporaire pour une utilisation commerciale qui supprime les filigranes.
-4. **Aspose.Slides est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge différentes versions de .NET ; consultez la documentation officielle pour plus de détails.
-5. **Que dois-je faire si `DeletePictureCroppedAreas` renvoie null ?**
-   - Assurez-vous que la forme est valide `IPictureFrame` et qu'il y a des zones recadrées à supprimer.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque complète pour gérer les fichiers PowerPoint par programmation dans les applications .NET.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, vous pouvez télécharger une version d'essai gratuite pour tester ses fonctionnalités, mais elle inclura des filigranes sur les fichiers de sortie.
+
+**Comment supprimer un filigrane de ma présentation ?**  
+Achetez ou obtenez une licence temporaire pour une utilisation commerciale qui supprime les filigranes.
+
+**Aspose.Slides est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge différentes versions de .NET ; consultez la documentation officielle pour plus de détails.
+
+**Que dois-je faire si `DeletePictureCroppedAreas` renvoie null ?**  
+Assurez-vous que la forme est valide `IPictureFrame` et qu'il y a des zones recadrées à supprimer.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

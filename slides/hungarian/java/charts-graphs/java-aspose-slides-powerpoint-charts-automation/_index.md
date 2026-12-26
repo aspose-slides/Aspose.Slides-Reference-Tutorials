@@ -141,16 +141,21 @@ A teljesítmény optimalizálása kulcsfontosságú nagyméretű prezentációk 
 Megtanultad, hogyan hozhatsz létre és szabhatsz testre PowerPoint-diagramokat az Aspose.Slides for Java segítségével. Ezen technikák elsajátításával jelentősen fejlesztheted prezentációautomatizálási készségeidet. A következő lépések magukban foglalhatják más diagramtípusok felfedezését, vagy az Aspose.Slides integrálását a meglévő adatfolyamatokkal a valós idejű frissítések érdekében. Próbáld ki!
 
 ## GYIK szekció
-1. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Szerezzen be ideiglenes engedélyt [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) és alkalmazd a kódodban.
-2. **Az Aspose.Slides képes más diagramtípusokat kezelni?**
-   - Igen, az Aspose.Slides különféle diagramtípusokat támogat, beleértve a vonal-, kör- és oszlopdiagramokat.
-3. **Milyen gyakori problémák merülnek fel diagramok hozzáadásakor?**
-   - A manipuláció előtt győződjön meg arról, hogy hozzáadta a megfelelő függőségeket és inicializálta az objektumokat.
-4. **Hogyan frissíthetem az adatokat a meglévő diagramokban?**
-   - A diagram adatsoraihoz közvetlenül hozzáférhetsz és módosíthatod az értékeket az Aspose.Slides API-k segítségével.
-5. **Lehetséges az Aspose.Slides integrálása más Java könyvtárakkal?**
-   - Igen, zökkenőmentesen integrálható a továbbfejlesztett funkciók érdekében, például egyéni adatfeldolgozási vagy vizualizációs funkciók hozzáadásával.
+
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Szerezzen be ideiglenes engedélyt [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) és alkalmazd a kódodban.
+
+**Az Aspose.Slides képes más diagramtípusokat kezelni?**  
+Igen, az Aspose.Slides különféle diagramtípusokat támogat, beleértve a vonal-, kör- és oszlopdiagramokat.
+
+**Milyen gyakori problémák merülnek fel diagramok hozzáadásakor?**  
+A manipuláció előtt győződjön meg arról, hogy hozzáadta a megfelelő függőségeket és inicializálta az objektumokat.
+
+**Hogyan frissíthetem az adatokat a meglévő diagramokban?**  
+A diagram adatsoraihoz közvetlenül hozzáférhetsz és módosíthatod az értékeket az Aspose.Slides API-k segítségével.
+
+**Lehetséges az Aspose.Slides integrálása más Java könyvtárakkal?**  
+Igen, zökkenőmentesen integrálható a továbbfejlesztett funkciók érdekében, például egyéni adatfeldolgozási vagy vizualizációs funkciók hozzáadásával.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

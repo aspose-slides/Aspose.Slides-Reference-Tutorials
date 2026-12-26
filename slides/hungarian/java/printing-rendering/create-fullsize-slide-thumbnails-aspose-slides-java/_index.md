@@ -154,20 +154,20 @@ Készen állsz a megoldások bevezetésére? Kezdj el lenyűgöző prezentáció
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven vagy Gradle használatával?**
-   - Kövesse az „Aspose.Slides beállítása Java rendszerhez” című részben található telepítési utasításokat.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven vagy Gradle használatával?**  
+Kövesse az „Aspose.Slides beállítása Java rendszerhez” című részben található telepítési utasításokat.
 
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
 
-3. **Milyen fájlformátumokat támogat az Aspose.Slides Java-ban?**
-   - PPTX mellett számos más formátumot is támogat, például PDF-et, TIFF-et és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Slides Java-ban?**  
+PPTX mellett számos más formátumot is támogat, például PDF-et, TIFF-et és egyebeket.
 
-4. **Hogyan biztosíthatom a hatékony memóriahasználatot nagyméretű prezentációk szerkesztése közben?**
-   - Ártalmatlanítsa `Presentation` gyorsan feldolgozza az objektumokat, és a diákat kezelhető kötegekben dolgozza fel.
+**Hogyan biztosíthatom a hatékony memóriahasználatot nagyméretű prezentációk szerkesztése közben?**  
+Ártalmatlanítsa `Presentation` gyorsan feldolgozza az objektumokat, és a diákat kezelhető kötegekben dolgozza fel.
 
-5. **Alkalmas az Aspose.Slides webes alkalmazásokhoz?**
-   - Abszolút! Úgy tervezték, hogy zökkenőmentesen integrálható legyen különféle platformokba, beleértve a webes környezeteket is.
+**Alkalmas az Aspose.Slides webes alkalmazásokhoz?**  
+Abszolút! Úgy tervezték, hogy zökkenőmentesen integrálható legyen különféle platformokba, beleértve a webes környezeteket is.
 
 ## Erőforrás
 

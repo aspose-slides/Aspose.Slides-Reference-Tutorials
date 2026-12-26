@@ -153,16 +153,20 @@ As your next step, consider experimenting with more advanced features of Aspose.
 
 ## FAQ Section
 
-1. **Can I use this for PDFs?**
-   - Yes, Aspose.Slides supports various formats including PDFs. Refer to the documentation for specific methods.
-2. **How do I handle multiple text replacements efficiently?**
-   - Utilize batch processing and optimize your search criteria.
-3. **What if my presentations are very large?**
-   - Consider splitting them into smaller parts or optimizing memory usage as discussed in performance considerations.
-4. **Is this feature available for all versions of Aspose.Slides?**
-   - Always check the latest documentation to ensure compatibility with your version.
-5. **How do I troubleshoot callback issues?**
-   - Ensure proper implementation of `IFindResultCallback` and verify that your search criteria match the intended text.
+**Can I use this for PDFs?**  
+Yes, Aspose.Slides supports various formats including PDFs. Refer to the documentation for specific methods.
+
+**How do I handle multiple text replacements efficiently?**  
+Utilize batch processing and optimize your search criteria.
+
+**What if my presentations are very large?**  
+Consider splitting them into smaller parts or optimizing memory usage as discussed in performance considerations.
+
+**Is this feature available for all versions of Aspose.Slides?**  
+Always check the latest documentation to ensure compatibility with your version.
+
+**How do I troubleshoot callback issues?**  
+Ensure proper implementation of `IFindResultCallback` and verify that your search criteria match the intended text.
 
 ## Resources
 

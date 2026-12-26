@@ -139,16 +139,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi lebih banyak fitur 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengakses properti dokumen dari file yang dilindungi kata sandi?**
-   - Ya, tetapi Anda perlu mengaturnya `password` parameter dalam `LoadOptions`.
-2. **Bagaimana jika Aspose.Slides tidak memuat presentasi saya?**
-   - Pastikan jalur berkas sudah benar dan periksa apakah lingkungan Python Anda dikonfigurasi dengan benar.
-3. **Bagaimana cara menginstal Aspose.Slides jika pip gagal?**
-   - Verifikasi koneksi internet Anda, pastikan Anda memiliki izin yang memadai, atau coba gunakan lingkungan virtual.
-4. **Apakah ada batasan dengan versi uji coba gratis Aspose.Slides?**
-   - Uji coba gratis mungkin membatasi penggunaan pada fitur tertentu; pertimbangkan untuk membeli lisensi untuk akses penuh.
-5. **Bagaimana saya dapat berkontribusi kepada komunitas jika saya mengembangkan kasus penggunaan baru?**
-   - Bagikan pengalaman dan cuplikan kode Anda di forum seperti [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11).
+**Bisakah saya mengakses properti dokumen dari file yang dilindungi kata sandi?**  
+Ya, tetapi Anda perlu mengaturnya `password` parameter dalam `LoadOptions`.
+
+**Bagaimana jika Aspose.Slides tidak memuat presentasi saya?**  
+Pastikan jalur berkas sudah benar dan periksa apakah lingkungan Python Anda dikonfigurasi dengan benar.
+
+**Bagaimana cara menginstal Aspose.Slides jika pip gagal?**  
+Verifikasi koneksi internet Anda, pastikan Anda memiliki izin yang memadai, atau coba gunakan lingkungan virtual.
+
+**Apakah ada batasan dengan versi uji coba gratis Aspose.Slides?**  
+Uji coba gratis mungkin membatasi penggunaan pada fitur tertentu; pertimbangkan untuk membeli lisensi untuk akses penuh.
+
+**Bagaimana saya dapat berkontribusi kepada komunitas jika saya mengembangkan kasus penggunaan baru?**  
+Bagikan pengalaman dan cuplikan kode Anda di forum seperti [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Sumber daya
 

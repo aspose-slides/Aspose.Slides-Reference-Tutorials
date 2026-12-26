@@ -146,16 +146,21 @@ Cobalah integrasikan teknik ini ke dalam proyek Anda dan jelajahi opsi penyesuai
 Siap untuk bertindak? Terapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa keuntungan menggunakan Aspose.Slides untuk .NET dibandingkan pustaka lain?**
-   - Menyediakan kemampuan manipulasi PowerPoint yang komprehensif dengan dokumentasi yang kuat.
-2. **Bisakah saya menyesuaikan jenis bagan selain bagan Pai?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bagan termasuk bagan Batang, Garis, dan Sebar.
-3. **Bagaimana cara memecahkan masalah tampilan label pada bagan saya?**
-   - Periksa data seri untuk kesalahan dan pastikan label diformat dan diposisikan dengan benar.
-4. **Apakah mungkin untuk mengotomatisasi presentasi PowerPoint dengan Aspose.Slides?**
-   - Tentu saja! Anda dapat membuat laporan dinamis dengan mengotomatiskan pembaruan grafik dari sumber data.
-5. **Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas dan kiat pemecahan masalah.
+
+**Apa keuntungan menggunakan Aspose.Slides untuk .NET dibandingkan pustaka lain?**  
+Menyediakan kemampuan manipulasi PowerPoint yang komprehensif dengan dokumentasi yang kuat.
+
+**Bisakah saya menyesuaikan jenis bagan selain bagan Pai?**  
+Ya, Aspose.Slides mendukung berbagai jenis bagan termasuk bagan Batang, Garis, dan Sebar.
+
+**Bagaimana cara memecahkan masalah tampilan label pada bagan saya?**  
+Periksa data seri untuk kesalahan dan pastikan label diformat dan diposisikan dengan benar.
+
+**Apakah mungkin untuk mengotomatisasi presentasi PowerPoint dengan Aspose.Slides?**  
+Tentu saja! Anda dapat membuat laporan dinamis dengan mengotomatiskan pembaruan grafik dari sumber data.
+
+**Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas dan kiat pemecahan masalah.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

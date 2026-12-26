@@ -126,16 +126,21 @@ Aspose.Slides'daki diğer efektleri deneyerek veya bu işlevselliği daha büyü
 **Eyleme Çağrı**: Daha derinlemesine dalın [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) ve bugün daha dinamik sunumlar oluşturmaya başlayın!
 
 ## SSS Bölümü
-1. **Farklı şeffaflık seviyeleri uygulayabilir miyim?**
-   - Evet, alfa değerini ayarlayın `Color.from_argb` istenilen şeffaflık seviyesini ayarlamak için.
-2. **Bu özellik ile birden fazla slaydı nasıl yönetebilirim?**
-   - Her slaytta gezinmek için şunu kullanın: `for slide in pres.slides`.
-3. **Metnimin gölgesi yoksa ne olur?**
-   - Değişiklikleri program aracılığıyla uygulamadan önce, metninizde gölge efektlerinin PowerPoint arayüzü aracılığıyla etkinleştirildiğinden emin olun.
-4. **Sunumların toplu işlenmesini otomatikleştirmenin bir yolu var mı?**
-   - Evet, Python'da döngüler ve dosya işleme kullanarak toplu işlemleri betikleyin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk yardımı için veya doğrudan Aspose ile iletişime geçin.
+
+**Farklı şeffaflık seviyeleri uygulayabilir miyim?**  
+Evet, alfa değerini ayarlayın `Color.from_argb` istenilen şeffaflık seviyesini ayarlamak için.
+
+**Bu özellik ile birden fazla slaydı nasıl yönetebilirim?**  
+Her slaytta gezinmek için şunu kullanın: `for slide in pres.slides`.
+
+**Metnimin gölgesi yoksa ne olur?**  
+Değişiklikleri program aracılığıyla uygulamadan önce, metninizde gölge efektlerinin PowerPoint arayüzü aracılığıyla etkinleştirildiğinden emin olun.
+
+**Sunumların toplu işlenmesini otomatikleştirmenin bir yolu var mı?**  
+Evet, Python'da döngüler ve dosya işleme kullanarak toplu işlemleri betikleyin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk yardımı için veya doğrudan Aspose ile iletişime geçin.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazla bilgi edinmek için: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

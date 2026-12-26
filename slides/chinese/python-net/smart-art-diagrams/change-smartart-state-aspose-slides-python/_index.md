@@ -144,20 +144,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_change_state_out.pptx")
 
 ## 常见问题解答部分
 
-1. **如何添加不同类型的 SmartArt 布局？**
-   - 使用各种 `layout_type` 像 `ORG_CHART`， `PROCESS`等，在 `add_smart_art` 方法。
+**如何添加不同类型的 SmartArt 布局？**  
+使用各种 `layout_type` 像 `ORG_CHART`， `PROCESS`等，在 `add_smart_art` 方法。
 
-2. **我可以一次反转多个 SmartArt 吗？**
-   - 是的，遍历幻灯片上的所有 SmartArt 形状并应用 `is_reversed`。
+**我可以一次反转多个 SmartArt 吗？**  
+是的，遍历幻灯片上的所有 SmartArt 形状并应用 `is_reversed`。
 
-3. **如果我的演示文稿保存失败怎么办？**
-   - 检查目录权限或确保您有足够的磁盘空间。
+**如果我的演示文稿保存失败怎么办？**  
+检查目录权限或确保您有足够的磁盘空间。
 
-4. **如何在没有 pip 的情况下安装 Aspose.Slides？**
-   - 从以下位置下载软件包 [Aspose 的发布页面](https://releases.aspose.com/slides/python-net/) 并按照手动安装说明进行操作。
+**如何在没有 pip 的情况下安装 Aspose.Slides？**  
+从以下位置下载软件包 [Aspose 的发布页面](https://releases.aspose.com/slides/python-net/) 并按照手动安装说明进行操作。
 
-5. **有没有 Python 版 Aspose.Slides 的替代品？**
-   - 图书馆喜欢 `python-pptx` 提供类似的功能，但可能缺少 Aspose.Slides 的一些高级功能。
+**有没有 Python 版 Aspose.Slides 的替代品？**  
+图书馆喜欢 `python-pptx` 提供类似的功能，但可能缺少 Aspose.Slides 的一些高级功能。
 
 ## 资源
 

@@ -125,16 +125,20 @@ Spróbuj dodać dodatkowe slajdy lub zintegrować ten kod z większymi skryptami
 
 ## Sekcja FAQ
 
-1. **Jak dodać więcej slajdów?**
-   - Używać `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` aby dodać nowy slajd.
-2. **Czy mogę zmienić typ kształtu?**
-   - Tak, zamień `ShapeType.ELLIPSE` z innymi typami jak `RECTANGLE`.
-3. **Co zrobić, jeśli plik prezentacji nie chce się zapisać?**
-   - Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiada uprawnienia zapisu.
-4. **W jaki sposób mogę jeszcze bardziej dostosować kolory wypełnienia?**
-   - Badać `drawing.Color.FromArgb()` aby utworzyć niestandardowe kolory.
-5. **Czy Aspose.Slides ma wszystkie funkcje bezpłatne?**
-   - Wersja próbna oferuje ograniczoną funkcjonalność, natomiast zakup licencji odblokowuje pełny dostęp do funkcji.
+**Jak dodać więcej slajdów?**  
+Używać `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` aby dodać nowy slajd.
+
+**Czy mogę zmienić typ kształtu?**  
+Tak, zamień `ShapeType.ELLIPSE` z innymi typami jak `RECTANGLE`.
+
+**Co zrobić, jeśli plik prezentacji nie chce się zapisać?**  
+Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiada uprawnienia zapisu.
+
+**W jaki sposób mogę jeszcze bardziej dostosować kolory wypełnienia?**  
+Badać `drawing.Color.FromArgb()` aby utworzyć niestandardowe kolory.
+
+**Czy Aspose.Slides ma wszystkie funkcje bezpłatne?**  
+Wersja próbna oferuje ograniczoną funkcjonalność, natomiast zakup licencji odblokowuje pełny dostęp do funkcji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

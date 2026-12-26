@@ -109,16 +109,21 @@ Sikeresen megtanultad, hogyan konvertálhatsz PowerPoint-fájlokból bizonyos di
 Készségeid további fejlesztéséhez fedezd fel az Aspose.Slides további funkcióit, és integráld azokat a projektjeidbe a robusztusabb dokumentumkezelési megoldások érdekében.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be licencet az Aspose.Slides-hoz?**
-   - Kövesse a „Licenc beszerzése” részben leírt lépéseket a licencfájl projektben való alkalmazásához.
-2. **Konvertálhatok az 1-es és 3-as diákon kívül más diákat is?**
-   - Igen, adja meg a szükséges diaindexeket a `slidesToConvert` sor.
-3. **Mi van, ha a prezentációm túl nagy?**
-   - Fontolja meg a memóriahasználat optimalizálását a „Teljesítménnyel kapcsolatos szempontok” című szakaszban leírtak szerint.
-4. **Lehetséges több prezentáció diáit egyetlen PDF-be konvertálni?**
-   - Bár ez az oktatóanyag egyetlen fájlra összpontosít, az eredményeket további Java-kóddal összefűzheti.
-5. **Hol találok további forrásokat vagy támogatást az Aspose.Slides-hez?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és vegyen részt közösségi fórumokon további segítségért.
+
+**Hogyan állíthatok be licencet az Aspose.Slides-hoz?**  
+Kövesse a „Licenc beszerzése” részben leírt lépéseket a licencfájl projektben való alkalmazásához.
+
+**Konvertálhatok az 1-es és 3-as diákon kívül más diákat is?**  
+Igen, adja meg a szükséges diaindexeket a `slidesToConvert` sor.
+
+**Mi van, ha a prezentációm túl nagy?**  
+Fontolja meg a memóriahasználat optimalizálását a „Teljesítménnyel kapcsolatos szempontok” című szakaszban leírtak szerint.
+
+**Lehetséges több prezentáció diáit egyetlen PDF-be konvertálni?**  
+Bár ez az oktatóanyag egyetlen fájlra összpontosít, az eredményeket további Java-kóddal összefűzheti.
+
+**Hol találok további forrásokat vagy támogatást az Aspose.Slides-hez?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és vegyen részt közösségi fórumokon további segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).

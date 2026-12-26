@@ -155,20 +155,20 @@ Pronti a iniziare? Implementate queste soluzioni nei vostri progetti e scoprite 
 
 ## Sezione FAQ
 
-1. **Come faccio a gestire più tabelle in una diapositiva?**
-   - Eseguire l'iterazione su tutte le forme come mostrato, gestendo ciascuna tabella secondo necessità.
+**Come faccio a gestire più tabelle in una diapositiva?**  
+Eseguire l'iterazione su tutte le forme come mostrato, gestendo ciascuna tabella secondo necessità.
 
-2. **Aspose.Slides può aggiornare i grafici all'interno delle presentazioni?**
-   - Sì, Aspose.Slides supporta l'aggiornamento dei dati dei grafici a livello di programmazione.
+**Aspose.Slides può aggiornare i grafici all'interno delle presentazioni?**  
+Sì, Aspose.Slides supporta l'aggiornamento dei dati dei grafici a livello di programmazione.
 
-3. **È possibile unire due file PowerPoint utilizzando Aspose.Slides?**
-   - Assolutamente! Puoi aggiungere diapositive da una presentazione all'altra.
+**È possibile unire due file PowerPoint utilizzando Aspose.Slides?**  
+Assolutamente! Puoi aggiungere diapositive da una presentazione all'altra.
 
-4. **Cosa succede se riscontro una perdita di risorse quando utilizzo Aspose.Slides?**
-   - Assicurati di chiudere tutto `Presentation` oggetti dopo l'uso chiamando il `dispose()` metodo.
+**Cosa succede se riscontro una perdita di risorse quando utilizzo Aspose.Slides?**  
+Assicurati di chiudere tutto `Presentation` oggetti dopo l'uso chiamando il `dispose()` metodo.
 
-5. **Dove posso trovare altri esempi di utilizzo delle tabelle di PowerPoint in Java?**
-   - Dai un'occhiata al [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
+**Dove posso trovare altri esempi di utilizzo delle tabelle di PowerPoint in Java?**  
+Dai un'occhiata al [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
 
 ## Risorse
 

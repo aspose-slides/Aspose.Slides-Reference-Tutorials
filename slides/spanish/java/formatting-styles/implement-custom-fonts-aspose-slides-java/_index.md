@@ -143,16 +143,20 @@ Como siguiente paso, considere experimentar con diferentes combinaciones de fuen
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides Java?**
-   - Necesita JDK16 o posterior y un IDE compatible como IntelliJ IDEA o Eclipse.
-2. **¿Puedo utilizar fuentes personalizadas que no estén instaladas en mi máquina?**
-   - Sí, puedes cargarlos desde la memoria o especificar directorios como se muestra en esta guía.
-3. **¿Qué pasa si no se encuentran los archivos de fuente durante la carga?**
-   - Asegúrese de que las rutas de archivo sean correctas y verifique si hay errores tipográficos o permisos de acceso.
-4. **¿Cómo afecta el uso de fuentes personalizadas al rendimiento de una presentación?**
-   - Cargar fuentes desde la memoria generalmente es más rápido, pero el uso excesivo puede aumentar el uso de memoria.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Slides Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y sus foros de soporte para obtener ayuda adicional.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides Java?**  
+Necesita JDK16 o posterior y un IDE compatible como IntelliJ IDEA o Eclipse.
+
+**¿Puedo utilizar fuentes personalizadas que no estén instaladas en mi máquina?**  
+Sí, puedes cargarlos desde la memoria o especificar directorios como se muestra en esta guía.
+
+**¿Qué pasa si no se encuentran los archivos de fuente durante la carga?**  
+Asegúrese de que las rutas de archivo sean correctas y verifique si hay errores tipográficos o permisos de acceso.
+
+**¿Cómo afecta el uso de fuentes personalizadas al rendimiento de una presentación?**  
+Cargar fuentes desde la memoria generalmente es más rápido, pero el uso excesivo puede aumentar el uso de memoria.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Slides Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y sus foros de soporte para obtener ayuda adicional.
 
 ## Recursos
 - Documentación: [Documentación de diapositivas de Aspose](https://reference.aspose.com/slides/java/)

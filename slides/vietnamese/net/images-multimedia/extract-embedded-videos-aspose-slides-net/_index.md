@@ -111,16 +111,22 @@ Trong hướng dẫn này, bạn đã học cách trích xuất video nhúng t�
 - Khám phá các tính năng bổ sung của Aspose.Slides.
 **Kêu gọi hành động**: Hãy bắt đầu triển khai giải pháp này ngay hôm nay để hợp lý hóa quy trình quản lý video của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các định dạng video khác nhau như thế nào?**
-   - Các video được trích xuất sẽ sử dụng định dạng gốc của chúng dựa trên `ContentType`.
-2. **Tôi có thể trích xuất âm thanh từ PowerPoint không?**
-   - Có, có thể sử dụng những phương pháp tương tự để trích xuất các tệp âm thanh nhúng.
-3. **Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Sử dụng tính năng giải mã của Aspose.Slides để mở bản trình bày trước.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý các slide theo từng đợt và sử dụng các thao tác không đồng bộ khi có thể.
-5. **Có giới hạn về kích thước video có thể trích xuất không?**
-   - Không có giới hạn cụ thể, nhưng hãy đảm bảo bạn có đủ bộ nhớ.
+
+**Tôi phải xử lý các định dạng video khác nhau như thế nào?**  
+Các video được trích xuất sẽ sử dụng định dạng gốc của chúng dựa trên `ContentType`.
+
+**Tôi có thể trích xuất âm thanh từ PowerPoint không?**  
+Có, có thể sử dụng những phương pháp tương tự để trích xuất các tệp âm thanh nhúng.
+
+**Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng tính năng giải mã của Aspose.Slides để mở bản trình bày trước.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý các slide theo từng đợt và sử dụng các thao tác không đồng bộ khi có thể.
+
+**Có giới hạn về kích thước video có thể trích xuất không?**  
+Không có giới hạn cụ thể, nhưng hãy đảm bảo bạn có đủ bộ nhớ.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/net/)

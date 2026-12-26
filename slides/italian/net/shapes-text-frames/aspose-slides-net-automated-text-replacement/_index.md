@@ -158,16 +158,21 @@ Pronti a metterlo in pratica? Sperimentate con testi e scenari diversi per veder
 ## Sezione FAQ
 
 ### Domande frequenti:
-1. **Come faccio a gestire la distinzione tra maiuscole e minuscole quando sostituisco del testo?**
-   - Per impostazione predefinita, Aspose.Slides esegue una ricerca con distinzione tra maiuscole e minuscole, ma è possibile modificare la logica per ignorare la distinzione.
-2. **Posso sostituire il testo in più presentazioni contemporaneamente?**
-   - Sì, ripeti in loop i file della tua presentazione e applica la stessa logica.
-3. **Cosa succede se il mio segnaposto appare come parte di un'altra parola?**
-   - Modifica i criteri di ricerca o utilizza espressioni regolari per una corrispondenza più precisa.
-4. **Esiste un supporto per la sostituzione di immagini al posto del testo?**
-   - Sebbene questo tutorial si concentri sul testo, Aspose.Slides offre anche delle API per gestire e sostituire le immagini all'interno delle presentazioni.
-5. **Come faccio a gestire le diapositive senza segnaposto?**
-   - Prima di tentare delle sostituzioni, assicurati che la logica includa controlli per l'esistenza di segnaposto.
+
+**Come faccio a gestire la distinzione tra maiuscole e minuscole quando sostituisco del testo?**  
+Per impostazione predefinita, Aspose.Slides esegue una ricerca con distinzione tra maiuscole e minuscole, ma è possibile modificare la logica per ignorare la distinzione.
+
+**Posso sostituire il testo in più presentazioni contemporaneamente?**  
+Sì, ripeti in loop i file della tua presentazione e applica la stessa logica.
+
+**Cosa succede se il mio segnaposto appare come parte di un'altra parola?**  
+Modifica i criteri di ricerca o utilizza espressioni regolari per una corrispondenza più precisa.
+
+**Esiste un supporto per la sostituzione di immagini al posto del testo?**  
+Sebbene questo tutorial si concentri sul testo, Aspose.Slides offre anche delle API per gestire e sostituire le immagini all'interno delle presentazioni.
+
+**Come faccio a gestire le diapositive senza segnaposto?**  
+Prima di tentare delle sostituzioni, assicurati che la logica includa controlli per l'esistenza di segnaposto.
 
 ## Risorse
 

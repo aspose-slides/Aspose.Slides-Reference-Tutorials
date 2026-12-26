@@ -132,16 +132,21 @@ W tym samouczku zbadaliśmy, jak wyodrębnić tekst z węzłów SmartArt za pomo
 Aby jeszcze bardziej udoskonalić swoją aplikację, rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Slides, takimi jak modyfikowanie układów slajdów lub konwertowanie prezentacji do różnych formatów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka do zarządzania plikami PowerPoint w aplikacjach .NET.
-2. **Jak mogę otrzymać bezpłatną wersję próbną Aspose.Slides?**
-   - Wejdź na stronę Aspose i pobierz wersję próbną, aby natychmiast zacząć z niej korzystać.
-3. **Czy mogę wyodrębnić tekst z kształtów niebędących kształtami SmartArt?**
-   - Tak, ale w przypadku tych kształtów będziesz musiał zastosować inne metody.
-4. **Jakie są najczęstsze błędy występujące przy wyodrębnianiu tekstu z węzłów SmartArt?**
-   - Do typowych problemów zaliczają się wyjątki odniesień zerowych i nieprawidłowe ścieżki plików.
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**
-   - Wykorzystuj efektywne techniki przetwarzania danych i efektywnie zarządzaj pamięcią w środowisku .NET.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka do zarządzania plikami PowerPoint w aplikacjach .NET.
+
+**Jak mogę otrzymać bezpłatną wersję próbną Aspose.Slides?**  
+Wejdź na stronę Aspose i pobierz wersję próbną, aby natychmiast zacząć z niej korzystać.
+
+**Czy mogę wyodrębnić tekst z kształtów niebędących kształtami SmartArt?**  
+Tak, ale w przypadku tych kształtów będziesz musiał zastosować inne metody.
+
+**Jakie są najczęstsze błędy występujące przy wyodrębnianiu tekstu z węzłów SmartArt?**  
+Do typowych problemów zaliczają się wyjątki odniesień zerowych i nieprawidłowe ścieżki plików.
+
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**  
+Wykorzystuj efektywne techniki przetwarzania danych i efektywnie zarządzaj pamięcią w środowisku .NET.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/)

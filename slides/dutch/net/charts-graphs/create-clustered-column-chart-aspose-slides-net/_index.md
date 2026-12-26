@@ -123,16 +123,20 @@ Klaar om het uit te proberen? Begin met de meegeleverde codefragmenten en pas ze
 
 ## FAQ-sectie
 
-1. **Hoe kan ik het grafiektype in Aspose.Slides voor .NET wijzigen?**
-   - Gebruik verschillende `ChartType` enums zoals `Bar`, `Pie`, of `Line`.
-2. **Wat als mijn presentatie niet kan worden opgeslagen?**
-   - Zorg ervoor dat u schrijfrechten hebt voor de opgegeven directory.
-3. **Kan ik het uiterlijk van de grafiek aanpassen?**
-   - Ja, met Aspose.Slides kunt u kleuren, labels en meer aanpassen.
-4. **Waar kan ik meer documentatie vinden over Aspose.Slides voor .NET?**
-   - Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/net/).
-5. **Hoe verwerk ik grote datasets in diagrammen?**
-   - Verdeel gegevens in kleinere reeksen of gebruik gegevensfiltering.
+**Hoe kan ik het grafiektype in Aspose.Slides voor .NET wijzigen?**  
+Gebruik verschillende `ChartType` enums zoals `Bar`, `Pie`, of `Line`.
+
+**Wat als mijn presentatie niet kan worden opgeslagen?**  
+Zorg ervoor dat u schrijfrechten hebt voor de opgegeven directory.
+
+**Kan ik het uiterlijk van de grafiek aanpassen?**  
+Ja, met Aspose.Slides kunt u kleuren, labels en meer aanpassen.
+
+**Waar kan ik meer documentatie vinden over Aspose.Slides voor .NET?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/net/).
+
+**Hoe verwerk ik grote datasets in diagrammen?**  
+Verdeel gegevens in kleinere reeksen of gebruik gegevensfiltering.
 
 ## Bronnen
 - **Documentatie:** [Aspose-dia's voor .NET-referentie](https://reference.aspose.com/slides/net/)

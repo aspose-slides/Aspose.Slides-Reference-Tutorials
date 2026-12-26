@@ -132,16 +132,20 @@ Készen áll a következő lépésre? Alkalmazza ezeket a technikákat projektje
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Linuxra?**
-   - Használja a .NET parancssori felületet a következőkkel: `dotnet add package Aspose.Slides` vagy a kívánt csomagkezelőd.
-2. **Kezelhetem a betűtípusokat PDF-ekben az Aspose.Slides segítségével?**
-   - Igen, az Aspose egy dedikált könyvtárat is kínál a PDF betűtípusok kezeléséhez.
-3. **Mi van, ha egy betűtípus nem szerepel a lekért betűtípus tömbben?**
-   - Győződjön meg arról, hogy minden dia be van töltve, és ellenőrizze, hogy nincsenek-e beágyazott képek vagy grafikák, amelyek eltérő betűtípusokat használhatnak.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Egyszerre egy diát dolgozzon fel, és a tárgyakat azonnal szabaduljon meg, amint már nincs rájuk szükség.
-5. **Van mód arra, hogy automatizáljam a betűtípus-frissítéseket több fájlban?**
-   - Kötegelt feldolgozási szkriptek segítségével következetesen alkalmazhatja a módosításokat a bemutatókönyvtárában.
+**Hogyan telepíthetem az Aspose.Slides-t Linuxra?**  
+Használja a .NET parancssori felületet a következőkkel: `dotnet add package Aspose.Slides` vagy a kívánt csomagkezelőd.
+
+**Kezelhetem a betűtípusokat PDF-ekben az Aspose.Slides segítségével?**  
+Igen, az Aspose egy dedikált könyvtárat is kínál a PDF betűtípusok kezeléséhez.
+
+**Mi van, ha egy betűtípus nem szerepel a lekért betűtípus tömbben?**  
+Győződjön meg arról, hogy minden dia be van töltve, és ellenőrizze, hogy nincsenek-e beágyazott képek vagy grafikák, amelyek eltérő betűtípusokat használhatnak.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Egyszerre egy diát dolgozzon fel, és a tárgyakat azonnal szabaduljon meg, amint már nincs rájuk szükség.
+
+**Van mód arra, hogy automatizáljam a betűtípus-frissítéseket több fájlban?**  
+Kötegelt feldolgozási szkriptek segítségével következetesen alkalmazhatja a módosításokat a bemutatókönyvtárában.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

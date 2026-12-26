@@ -100,16 +100,22 @@ When working with Aspose.Slides, consider the following tips:
 By setting the rotation angle of a chart axis title using Aspose.Slides for .NET, you can significantly improve the clarity and aesthetic appeal of your presentations. This feature is just one part of the powerful customization options available with Aspose.Slides. Explore further to discover more advanced features!
 **Next Steps**: Try implementing this solution in your next presentation project and see how it enhances your data storytelling.
 ## FAQ Section
-1. **How do I install Aspose.Slides for .NET?**
-   - Use the .NET CLI, Package Manager, or NuGet UI as shown above.
-2. **Can I rotate both axis titles simultaneously?**
-   - Yes, apply similar methods to the horizontal axis title.
-3. **What if my chart is not updating after changing settings?**
-   - Ensure you save your presentation and check for any syntax errors in your code.
-4. **Is there a limit on how much I can rotate an axis title?**
-   - The rotation angle ranges from -180 to 180 degrees.
-5. **Where can I find more resources on Aspose.Slides customization?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/slides/net/) for detailed guides and examples.
+
+**How do I install Aspose.Slides for .NET?**  
+Use the .NET CLI, Package Manager, or NuGet UI as shown above.
+
+**Can I rotate both axis titles simultaneously?**  
+Yes, apply similar methods to the horizontal axis title.
+
+**What if my chart is not updating after changing settings?**  
+Ensure you save your presentation and check for any syntax errors in your code.
+
+**Is there a limit on how much I can rotate an axis title?**  
+The rotation angle ranges from -180 to 180 degrees.
+
+**Where can I find more resources on Aspose.Slides customization?**  
+Visit the [Aspose documentation](https://reference.aspose.com/slides/net/) for detailed guides and examples.
+
 ## Resources
 - **Documentation**: [Aspose Slides .NET Reference](https://reference.aspose.com/slides/net/)
 - **Download**: [Aspose Releases](https://releases.aspose.com/slides/net/)

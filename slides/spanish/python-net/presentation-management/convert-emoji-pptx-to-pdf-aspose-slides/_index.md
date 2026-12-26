@@ -122,16 +122,21 @@ En este tutorial, aprendiste a convertir presentaciones de PowerPoint con emojis
 ¿Listo para probarlo? ¡Implementa esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` en su terminal o símbolo del sistema.
-2. **¿Qué formatos de archivos puedo convertir usando Aspose.Slides?**
-   - Principalmente archivos de PowerPoint (PPTX), con opciones para exportar a PDF, formatos de imagen, etc.
-3. **¿Puedo usar emojis en mis presentaciones al convertirlas a PDF?**
-   - Sí, Aspose.Slides maneja la representación de emojis sin problemas durante la conversión.
-4. **¿Necesito una licencia paga para las funciones básicas?**
-   - Puede probar la versión de prueba gratuita con acceso limitado; se requiere compra para obtener la funcionalidad completa.
-5. **¿Qué pasa si el PDF de salida no muestra los emojis correctamente?**
-   - Asegúrese de que su biblioteca Aspose.Slides esté actualizada y verifique que haya configurado el formato de guardado correcto.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` en su terminal o símbolo del sistema.
+
+**¿Qué formatos de archivos puedo convertir usando Aspose.Slides?**  
+Principalmente archivos de PowerPoint (PPTX), con opciones para exportar a PDF, formatos de imagen, etc.
+
+**¿Puedo usar emojis en mis presentaciones al convertirlas a PDF?**  
+Sí, Aspose.Slides maneja la representación de emojis sin problemas durante la conversión.
+
+**¿Necesito una licencia paga para las funciones básicas?**  
+Puede probar la versión de prueba gratuita con acceso limitado; se requiere compra para obtener la funcionalidad completa.
+
+**¿Qué pasa si el PDF de salida no muestra los emojis correctamente?**  
+Asegúrese de que su biblioteca Aspose.Slides esté actualizada y verifique que haya configurado el formato de guardado correcto.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

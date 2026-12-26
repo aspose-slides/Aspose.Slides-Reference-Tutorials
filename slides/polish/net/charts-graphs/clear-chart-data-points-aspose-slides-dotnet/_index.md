@@ -130,16 +130,21 @@ Nauczyłeś się, jak czyścić określone punkty danych serii wykresów w progr
 Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć wszystkie punkty danych na raz?**
-   - Tak, użyj `chart.ChartData.Series[0].DataPoints.Clear()` aby usunąć wszystkie punkty danych z serii.
-2. **Czy można modyfikować wiele wykresów w jednej prezentacji?**
-   - Oczywiście! Iteruj po slajdach i kolekcjach kształtów, aby uzyskać dostęp i modyfikować każdy wykres.
-3. **Jak obsługiwać wyjątki podczas operacji na plikach?**
-   - Użyj bloków try-catch do zarządzania błędami związanymi z dostępem do plików lub nieprawidłowymi formatami.
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**
-   - Upewnij się, że Twoje środowisko programistyczne obsługuje platformę .NET Framework 4.5+ i ma wystarczającą ilość pamięci na potrzeby dużych prezentacji.
-5. **Czy mogę używać Aspose.Slides w aplikacji internetowej?**
-   - Tak, jest w pełni kompatybilny z aplikacjami ASP.NET, co pozwala na manipulowanie prezentacjami po stronie serwera.
+
+**Czy mogę usunąć wszystkie punkty danych na raz?**  
+Tak, użyj `chart.ChartData.Series[0].DataPoints.Clear()` aby usunąć wszystkie punkty danych z serii.
+
+**Czy można modyfikować wiele wykresów w jednej prezentacji?**  
+Oczywiście! Iteruj po slajdach i kolekcjach kształtów, aby uzyskać dostęp i modyfikować każdy wykres.
+
+**Jak obsługiwać wyjątki podczas operacji na plikach?**  
+Użyj bloków try-catch do zarządzania błędami związanymi z dostępem do plików lub nieprawidłowymi formatami.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**  
+Upewnij się, że Twoje środowisko programistyczne obsługuje platformę .NET Framework 4.5+ i ma wystarczającą ilość pamięci na potrzeby dużych prezentacji.
+
+**Czy mogę używać Aspose.Slides w aplikacji internetowej?**  
+Tak, jest w pełni kompatybilny z aplikacjami ASP.NET, co pozwala na manipulowanie prezentacjami po stronie serwera.
 
 ## Zasoby
 - **Dokumentacja**Kompleksowe przewodniki są dostępne pod adresem [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

@@ -128,20 +128,20 @@ Aspose.Slides 提供多種應用程式。以下是添加提示文字可能會有
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Java？**
-   - 用於在 Java 應用程式中管理 PowerPoint 簡報的強大程式庫。
+**什麼是 Aspose.Slides for Java？**  
+用於在 Java 應用程式中管理 PowerPoint 簡報的強大程式庫。
 
-2. **如何處理不同的佔位符類型？**
-   - 檢查 `getPlaceholder().getType()` 方法並相應地定製文本。
+**如何處理不同的佔位符類型？**  
+檢查 `getPlaceholder().getType()` 方法並相應地定製文本。
 
-3. **我可以將其應用於所有幻燈片嗎？**
-   - 是的，使用循環遍歷每張投影片 `pres.getSlides()` 並迭代地應用更改。
+**我可以將其應用於所有幻燈片嗎？**  
+是的，使用循環遍歷每張投影片 `pres.getSlides()` 並迭代地應用更改。
 
-4. **Aspose.Slides 可以免費使用嗎？**
-   - 它提供功能有限的免費試用版；考慮購買以獲得完全訪問權限。
+**Aspose.Slides 可以免費使用嗎？**  
+它提供功能有限的免費試用版；考慮購買以獲得完全訪問權限。
 
-5. **如果我的簡報沒有佔位符怎麼辦？**
-   - 在套用自訂文字之前，您可能需要手動建立或調整佔位符。
+**如果我的簡報沒有佔位符怎麼辦？**  
+在套用自訂文字之前，您可能需要手動建立或調整佔位符。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

@@ -161,17 +161,20 @@ license.SetLicense("your-license-file.lic");
 
 ## 常见问题解答部分
 
-1. **如何更改现有幻灯片的文本语言？**
-   - 使用 `PortionFormat.LanguageId` 修改形状内的文本语言。
-   
-2. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，采用适当的资源管理和优化技术。
-3. **Aspose.Slides for .NET 支持哪些文件格式？**
-   - 它支持多种格式，包括 PPTX、PDF 和 SVG。
-4. **如何解决文本显示不正确的问题？**
-   - 确保形状的 `TextFrame` 已正确设置并且字体可用。
-5. **是否可以将 Aspose.Slides 与其他系统集成？**
-   - 是的，通过与 .NET 生态系统兼容的 API 和库。
+**如何更改现有幻灯片的文本语言？**  
+使用 `PortionFormat.LanguageId` 修改形状内的文本语言。
+
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，采用适当的资源管理和优化技术。
+
+**Aspose.Slides for .NET 支持哪些文件格式？**  
+它支持多种格式，包括 PPTX、PDF 和 SVG。
+
+**如何解决文本显示不正确的问题？**  
+确保形状的 `TextFrame` 已正确设置并且字体可用。
+
+**是否可以将 Aspose.Slides 与其他系统集成？**  
+是的，通过与 .NET 生态系统兼容的 API 和库。
 
 ## 资源
 

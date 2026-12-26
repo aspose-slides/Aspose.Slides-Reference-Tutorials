@@ -141,16 +141,20 @@ Spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Biblioteka umożliwiająca programową manipulację prezentacjami PowerPoint, w tym zadania ich wyodrębniania i modyfikowania.
-2. **W jaki sposób mogę wyodrębnić inne typy multimediów za pomocą Aspose.Slides?**
-   - Stosuje się podobne metody; należy używać odpowiednich nazw i właściwości kontrolek.
-3. **Czy mogę zautomatyzować ten proces dla wielu slajdów lub plików?**
-   - Tak, poprzez programowe iterowanie po wszystkich slajdach i prezentacjach.
-4. **Co powinienem zrobić, jeśli na moim slajdzie nie ma obiektu Flash?**
-   - Sprawdź dokładnie nazwę obiektu Flash i upewnij się, że znajduje się on na odpowiednim slajdzie.
-5. **Czy Aspose.Slides można używać bezpłatnie w celach komercyjnych?**
-   - Dostępna jest wersja próbna, ale do użytku komercyjnego wymagana jest licencja.
+**Czym jest Aspose.Slides?**  
+Biblioteka umożliwiająca programową manipulację prezentacjami PowerPoint, w tym zadania ich wyodrębniania i modyfikowania.
+
+**W jaki sposób mogę wyodrębnić inne typy multimediów za pomocą Aspose.Slides?**  
+Stosuje się podobne metody; należy używać odpowiednich nazw i właściwości kontrolek.
+
+**Czy mogę zautomatyzować ten proces dla wielu slajdów lub plików?**  
+Tak, poprzez programowe iterowanie po wszystkich slajdach i prezentacjach.
+
+**Co powinienem zrobić, jeśli na moim slajdzie nie ma obiektu Flash?**  
+Sprawdź dokładnie nazwę obiektu Flash i upewnij się, że znajduje się on na odpowiednim slajdzie.
+
+**Czy Aspose.Slides można używać bezpłatnie w celach komercyjnych?**  
+Dostępna jest wersja próbna, ale do użytku komercyjnego wymagana jest licencja.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

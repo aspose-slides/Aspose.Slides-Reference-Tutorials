@@ -140,16 +140,20 @@ Ora hai imparato a impostare le dimensioni delle diapositive delle presentazioni
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che le mie diapositive si adattino perfettamente al formato A4?**
-   - Utilizzo `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` per regolare automaticamente le dimensioni delle diapositive.
-2. **Posso esportare le presentazioni come PDF ad alta risoluzione?**
-   - Sì, impostando il `SufficientResolution` proprietà in `PdfOptions`.
-3. **In cosa consiste la prova gratuita di Aspose.Slides per .NET?**
-   - Permette di valutare le caratteristiche prima dell'acquisto.
-4. **Come posso gestire in modo efficiente file di grandi dimensioni con Aspose.Slides?**
-   - Disporre gli oggetti in modo appropriato ed evitare di caricare contemporaneamente più presentazioni di grandi dimensioni.
-5. **Dove posso trovare altre risorse su Aspose.Slides?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide e tutorial completi.
+**Come posso assicurarmi che le mie diapositive si adattino perfettamente al formato A4?**  
+Utilizzo `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` per regolare automaticamente le dimensioni delle diapositive.
+
+**Posso esportare le presentazioni come PDF ad alta risoluzione?**  
+Sì, impostando il `SufficientResolution` proprietà in `PdfOptions`.
+
+**In cosa consiste la prova gratuita di Aspose.Slides per .NET?**  
+Permette di valutare le caratteristiche prima dell'acquisto.
+
+**Come posso gestire in modo efficiente file di grandi dimensioni con Aspose.Slides?**  
+Disporre gli oggetti in modo appropriato ed evitare di caricare contemporaneamente più presentazioni di grandi dimensioni.
+
+**Dove posso trovare altre risorse su Aspose.Slides?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide e tutorial completi.
 
 ## Risorse
 - **Documentazione:** [Documentazione .NET di Aspose Slides](https://reference.aspose.com/slides/net/)

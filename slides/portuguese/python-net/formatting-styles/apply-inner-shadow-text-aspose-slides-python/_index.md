@@ -120,16 +120,21 @@ Aplicar um efeito de sombra interna usando o Aspose.Slides para Python pode melh
 Para explorar mais o que o Aspose.Slides oferece, considere experimentar outros efeitos e recursos disponíveis na biblioteca.
 
 ## Seção de perguntas frequentes
-1. **Posso aplicar vários efeitos a um único quadro de texto?**
-   - Sim, o Aspose.Slides suporta a aplicação de vários efeitos simultaneamente para aprimorar o visual da sua apresentação.
-2. **Como ajusto os componentes da cor da sombra individualmente?**
-   - Modificar o `shadow_color` atributos (por exemplo, `.r`, `.g`, `.b`) diretamente para controle preciso de cores.
-3. **É possível aplicar esses efeitos em massa nos slides?**
-   - Sim, itere sobre coleções de slides e aplique efeitos conforme necessário programaticamente.
-4. **E se minha instalação do Aspose.Slides falhar?**
-   - Verifique as configurações do seu ambiente Python e garanta a compatibilidade com a versão da biblioteca que você está instalando.
-5. **Como posso contribuir ou sugerir melhorias para o Aspose.Slides?**
-   - Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para compartilhar feedback ou sugestões.
+
+**Posso aplicar vários efeitos a um único quadro de texto?**  
+Sim, o Aspose.Slides suporta a aplicação de vários efeitos simultaneamente para aprimorar o visual da sua apresentação.
+
+**Como ajusto os componentes da cor da sombra individualmente?**  
+Modificar o `shadow_color` atributos (por exemplo, `.r`, `.g`, `.b`) diretamente para controle preciso de cores.
+
+**É possível aplicar esses efeitos em massa nos slides?**  
+Sim, itere sobre coleções de slides e aplique efeitos conforme necessário programaticamente.
+
+**E se minha instalação do Aspose.Slides falhar?**  
+Verifique as configurações do seu ambiente Python e garanta a compatibilidade com a versão da biblioteca que você está instalando.
+
+**Como posso contribuir ou sugerir melhorias para o Aspose.Slides?**  
+Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para compartilhar feedback ou sugestões.
 
 ## Recursos
 - **Documentação**: Explore referências detalhadas de API em [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

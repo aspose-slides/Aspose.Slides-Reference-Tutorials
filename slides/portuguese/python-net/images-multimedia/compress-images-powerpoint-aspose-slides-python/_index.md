@@ -99,16 +99,22 @@ Seguindo este guia, você pode compactar imagens com eficiência em apresentaç�
 Explore mais recursos do Aspose.Slides para aprimorar ainda mais seus arquivos de apresentação. Considere experimentar diferentes formatos de imagem ou automatizar o processo de compactação para vários slides.
 **Experimente**: Comece a compactar imagens em suas apresentações hoje mesmo implementando esta solução!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca para trabalhar programaticamente com apresentações do PowerPoint.
-2. **Posso compactar todas as imagens de uma apresentação de uma só vez?**
-   - Sim, itere por todos os slides e quadros de imagem para aplicar a compactação.
-3. **A compactação de uma imagem afeta significativamente sua qualidade?**
-   - Pode haver alguma redução na qualidade; escolha um DPI que equilibre tamanho e clareza.
-4. **O Aspose.Slides é gratuito?**
-   - Você pode começar com uma avaliação gratuita, mas os recursos completos exigem a compra de uma licença.
-5. **Como lidar com várias apresentações ao mesmo tempo?**
-   - Escreva scripts que percorram diretórios contendo seus arquivos do PowerPoint para processamento em lote.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca para trabalhar programaticamente com apresentações do PowerPoint.
+
+**Posso compactar todas as imagens de uma apresentação de uma só vez?**  
+Sim, itere por todos os slides e quadros de imagem para aplicar a compactação.
+
+**A compactação de uma imagem afeta significativamente sua qualidade?**  
+Pode haver alguma redução na qualidade; escolha um DPI que equilibre tamanho e clareza.
+
+**O Aspose.Slides é gratuito?**  
+Você pode começar com uma avaliação gratuita, mas os recursos completos exigem a compra de uma licença.
+
+**Como lidar com várias apresentações ao mesmo tempo?**  
+Escreva scripts que percorram diretórios contendo seus arquivos do PowerPoint para processamento em lote.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Baixe o Aspose.Slides](https://releases.aspose.com/slides/python-net/)

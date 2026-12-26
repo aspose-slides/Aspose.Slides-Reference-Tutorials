@@ -148,16 +148,21 @@ Aspose.Slides의 기능을 더 자세히 알아보거나 더 복잡한 사용 �
 - Aspose API의 전체 제품군을 탐색하여 문서 관리 솔루션을 개선해 보세요.
 
 ## FAQ 섹션
-1. **SVG 이미지란 무엇인가요?**
-   - 품질 저하 없이 크기 조절이 가능한 SVG(Scalable Vector Graphics) 이미지 파일 형식으로, 다이어그램과 일러스트레이션에 적합합니다.
-2. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 Java와 C++를 포함한 여러 언어에 대한 라이브러리를 제공합니다.
-3. **SVG에서 외부 리소스를 어떻게 처리하나요?**
-   - 사용자 정의 구현 `IExternalResourceResolver` 이미지나 스타일시트와 같은 외부 리소스에 대한 경로를 동적으로 확인합니다.
-4. **PowerPoint에서 SVG를 사용하는 데에는 어떤 제한이 있나요?**
-   - Aspose.Slides는 대부분의 SVG 기능을 지원하지만, 일부 복잡한 애니메이션은 예상대로 렌더링되지 않을 수 있습니다.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면 자세한 설명서를 참조하세요.
+
+**SVG 이미지란 무엇인가요?**  
+품질 저하 없이 크기 조절이 가능한 SVG(Scalable Vector Graphics) 이미지 파일 형식으로, 다이어그램과 일러스트레이션에 적합합니다.
+
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 Java와 C++를 포함한 여러 언어에 대한 라이브러리를 제공합니다.
+
+**SVG에서 외부 리소스를 어떻게 처리하나요?**  
+사용자 정의 구현 `IExternalResourceResolver` 이미지나 스타일시트와 같은 외부 리소스에 대한 경로를 동적으로 확인합니다.
+
+**PowerPoint에서 SVG를 사용하는 데에는 어떤 제한이 있나요?**  
+Aspose.Slides는 대부분의 SVG 기능을 지원하지만, 일부 복잡한 애니메이션은 예상대로 렌더링되지 않을 수 있습니다.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면 자세한 설명서를 참조하세요.
 
 ## 자원
 - **선적 서류 비치:** Aspose.Slides에서 더 자세히 알아보세요 [.NET 문서](https://reference.aspose.com/slides/net/)

@@ -103,20 +103,21 @@ Door PowerPoint-presentaties te converteren naar HTML5-formaat met Aspose.Slides
 Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies van Aspose.Slides of het integreren van deze functionaliteit in grotere toepassingen.
 
 ## FAQ-sectie
-1. **Wat is HTML5?**  
-   HTML5 is een opmaaktaal die wordt gebruikt voor het structureren en presenteren van inhoud op het web, met ingebouwde ondersteuning voor multimedia-elementen.
 
-2. **Kan ik animaties aanpassen tijdens de conversie?**  
-   Ja, configureer animatie-instellingen met `html5_options` in Aspose.Slides.
+**Wat is HTML5?**  
+HTML5 is een opmaaktaal die wordt gebruikt voor het structureren en presenteren van inhoud op het web, met ingebouwde ondersteuning voor multimedia-elementen.
 
-3. **Is het mogelijk om presentaties zonder animaties te converteren?**  
-   Absoluut, stel beide in `animate_shapes` En `animate_transitions` naar `False`.
+**Kan ik animaties aanpassen tijdens de conversie?**  
+Ja, configureer animatie-instellingen met `html5_options` in Aspose.Slides.
 
-4. **Wat als ik fouten tegenkom tijdens de conversie?**  
-   Controleer de directorypaden en zorg dat het invoerbestand toegankelijk en correct geformatteerd is.
+**Is het mogelijk om presentaties zonder animaties te converteren?**  
+Absoluut, stel beide in `animate_shapes` En `animate_transitions` naar `False`.
 
-5. **Hoe kan ik grote presentaties efficiënt beheren?**  
-   Optimaliseer het geheugengebruik door in kleinere batches te converteren of door de animatie-instellingen aan te passen voor betere prestaties.
+**Wat als ik fouten tegenkom tijdens de conversie?**  
+Controleer de directorypaden en zorg dat het invoerbestand toegankelijk en correct geformatteerd is.
+
+**Hoe kan ik grote presentaties efficiënt beheren?**  
+Optimaliseer het geheugengebruik door in kleinere batches te converteren of door de animatie-instellingen aan te passen voor betere prestaties.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

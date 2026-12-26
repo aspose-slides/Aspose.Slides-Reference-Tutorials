@@ -199,20 +199,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Tabellen in PowerPoint mit Aspose.
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Java?**
-   - Fügen Sie die Abhängigkeit über Maven oder Gradle hinzu oder laden Sie sie direkt von der Release-Seite von Aspose herunter.
+**Wie installiere ich Aspose.Slides für Java?**  
+Fügen Sie die Abhängigkeit über Maven oder Gradle hinzu oder laden Sie sie direkt von der Release-Seite von Aspose herunter.
 
-2. **Kann ich mehr als zwei benachbarte Zellen zusammenführen?**
-   - Ja, Sie können einen Bereich von Zeilen und Spalten angeben, die zusammengeführt werden sollen, indem Sie `mergeCells()` Verfahren.
+**Kann ich mehr als zwei benachbarte Zellen zusammenführen?**  
+Ja, Sie können einen Bereich von Zeilen und Spalten angeben, die zusammengeführt werden sollen, indem Sie `mergeCells()` Verfahren.
 
-3. **Was soll ich tun, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass der Ausgabepfad korrekt ist und dass Ihre Anwendung über Schreibberechtigungen für dieses Verzeichnis verfügt.
+**Was soll ich tun, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass der Ausgabepfad korrekt ist und dass Ihre Anwendung über Schreibberechtigungen für dieses Verzeichnis verfügt.
 
-4. **Welche Auswirkungen hat die Zellteilung auf zusammengeführte Zellen?**
-   - Durch das Aufteilen einer zusammengeführten Zelle wird diese in kleinere Einheiten unterteilt, die nach Bedarf angepasst werden können.
+**Welche Auswirkungen hat die Zellteilung auf zusammengeführte Zellen?**  
+Durch das Aufteilen einer zusammengeführten Zelle wird diese in kleinere Einheiten unterteilt, die nach Bedarf angepasst werden können.
 
-5. **Ist die Nutzung von Aspose.Slides Java kostenlos?**
-   - Sie können mit einer Testversion beginnen. Für die weitere Nutzung über den Evaluierungszeitraum hinaus müssen Sie jedoch eine Lizenz erwerben oder eine befristete Lizenz beantragen.
+**Ist die Nutzung von Aspose.Slides Java kostenlos?**  
+Sie können mit einer Testversion beginnen. Für die weitere Nutzung über den Evaluierungszeitraum hinaus müssen Sie jedoch eine Lizenz erwerben oder eine befristete Lizenz beantragen.
 
 ## Ressourcen
 - [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)

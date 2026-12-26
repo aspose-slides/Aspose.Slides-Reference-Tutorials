@@ -125,16 +125,20 @@ double height = threeDEffectiveData.BevelTop.Height;
 
 ## 常见问题解答部分
 
-1. **PowerPoint 中的斜面效果是什么？**
-   - 斜面增加了深度，使形状呈现出三维效果。
-2. **我可以将这些技术应用于所有幻灯片类型吗？**
-   - 是的，如果形状支持 3D 格式化功能。
-3. **Aspose.Slides 可以免费使用吗？**
-   - 您可以从免费试用或临时许可证开始进行评估。
-4. **如何高效地处理大型演示文稿？**
-   - 仅处理必要的元素并有效管理内存使用。
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问官方 [Aspose 文档](https://reference。aspose.com/slides/net/).
+**PowerPoint 中的斜面效果是什么？**  
+斜面增加了深度，使形状呈现出三维效果。
+
+**我可以将这些技术应用于所有幻灯片类型吗？**  
+是的，如果形状支持 3D 格式化功能。
+
+**Aspose.Slides 可以免费使用吗？**  
+您可以从免费试用或临时许可证开始进行评估。
+
+**如何高效地处理大型演示文稿？**  
+仅处理必要的元素并有效管理内存使用。
+
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问官方 [Aspose 文档](https://reference。aspose.com/slides/net/).
 
 ## 资源
 - **文档：** [Aspose Slides .NET 文档](https://reference.aspose.com/slides/net/)

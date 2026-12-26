@@ -127,20 +127,20 @@ Bây giờ bạn đã học cách tải bài thuyết trình và cấu hình tù
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ, như xử lý tệp theo lô và loại bỏ các đối tượng kịp thời.
+**Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ, như xử lý tệp theo lô và loại bỏ các đối tượng kịp thời.
 
-2. **Tôi có thể lưu bài thuyết trình ở các định dạng khác ngoài XPS bằng Aspose.Slides Java không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra bao gồm PDF, hình ảnh, v.v.
+**Tôi có thể lưu bài thuyết trình ở các định dạng khác ngoài XPS bằng Aspose.Slides Java không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra bao gồm PDF, hình ảnh, v.v.
 
-3. **Tôi phải làm sao nếu gặp lỗi trong quá trình tải bản trình bày?**
-   - Đảm bảo đường dẫn tệp chính xác và kiểm tra xem có đủ quyền để truy cập tệp hay không.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình tải bản trình bày?**  
+Đảm bảo đường dẫn tệp chính xác và kiểm tra xem có đủ quyền để truy cập tệp hay không.
 
-4. **Có cách nào để chỉnh sửa slide trước khi chuyển đổi chúng không?**
-   - Chắc chắn rồi! Bạn có thể chỉnh sửa bài thuyết trình bằng nhiều phương pháp khác nhau của Aspose.Slides.
+**Có cách nào để chỉnh sửa slide trước khi chuyển đổi chúng không?**  
+Chắc chắn rồi! Bạn có thể chỉnh sửa bài thuyết trình bằng nhiều phương pháp khác nhau của Aspose.Slides.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**
-   - Yêu cầu thông qua [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
+**Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**  
+Yêu cầu thông qua [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

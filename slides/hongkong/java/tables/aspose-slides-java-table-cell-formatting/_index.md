@@ -206,5 +206,5 @@ someTable.setTextFormat(textFrameFormat); // 在所有表格單元格內套用�
 
 ## 常見問題部分
 
-1. **如何更改表格單元格中所有文字的字體大小？**
-   - 使用 `PortionFormat.setFontHeight()` 設定所有儲存格所需的字體高度。
+**如何更改表格單元格中所有文字的字體大小？**  
+使用 `PortionFormat.setFontHeight()` 設定所有儲存格所需的字體高度。

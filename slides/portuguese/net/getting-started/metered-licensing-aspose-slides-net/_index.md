@@ -144,16 +144,20 @@ Que tal implementar o licenciamento medido no seu próximo projeto? Explore os r
 
 ## Seção de perguntas frequentes
 
-1. **O que é licenciamento medido?**
-   - Ele permite que você pague com base no seu uso real, otimizando custos ao evitar o uso excessivo.
-2. **Como obtenho uma licença temporária para o Aspose.Slides?**
-   - Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções.
-3. **O licenciamento medido pode ser usado com outros produtos Aspose?**
-   - Sim, recursos semelhantes estão disponíveis em várias APIs do Aspose para diferentes plataformas.
-4. **O que acontece se meus limites de API forem excedidos?**
-   - O uso será interrompido até o próximo ciclo de cobrança ou quando recursos adicionais forem alocados.
-5. **Como posso solucionar problemas com licenciamento medido?**
-   - Verifique a validade das suas chaves e monitore o uso da API para identificar possíveis problemas.
+**O que é licenciamento medido?**  
+Ele permite que você pague com base no seu uso real, otimizando custos ao evitar o uso excessivo.
+
+**Como obtenho uma licença temporária para o Aspose.Slides?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções.
+
+**O licenciamento medido pode ser usado com outros produtos Aspose?**  
+Sim, recursos semelhantes estão disponíveis em várias APIs do Aspose para diferentes plataformas.
+
+**O que acontece se meus limites de API forem excedidos?**  
+O uso será interrompido até o próximo ciclo de cobrança ou quando recursos adicionais forem alocados.
+
+**Como posso solucionar problemas com licenciamento medido?**  
+Verifique a validade das suas chaves e monitore o uso da API para identificar possíveis problemas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

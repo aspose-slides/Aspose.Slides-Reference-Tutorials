@@ -130,20 +130,20 @@ presentation.Save(outputDir + "/Notes_In_Tiff_out.tiff", SaveFormat.Tiff);
 
 ## 常見問題部分
 
-1. **我可以一次轉換多個簡報嗎？**
-   - 是的，遍歷目錄中的檔案以批次處理它們。
+**我可以一次轉換多個簡報嗎？**  
+是的，遍歷目錄中的檔案以批次處理它們。
 
-2. **Aspose.Slides 支援哪些檔案格式？**
-   - 它支援 PPTX、PDF、XPS 等。檢查 [文件](https://reference.aspose.com/slides/net/) 了解詳情。
+**Aspose.Slides 支援哪些檔案格式？**  
+它支援 PPTX、PDF、XPS 等。檢查 [文件](https://reference.aspose.com/slides/net/) 了解詳情。
 
-3. **如何解決渲染問題？**
-   - 確保您使用的是最新的庫版本並檢查檔案路徑。
+**如何解決渲染問題？**  
+確保您使用的是最新的庫版本並檢查檔案路徑。
 
-4. **Aspose.Slides 可以免費使用嗎？**
-   - 可以試用，但完整功能需要許可證。透過以下方式獲取 [Aspose 購買](https://purchase。aspose.com/buy).
+**Aspose.Slides 可以免費使用嗎？**  
+可以試用，但完整功能需要許可證。透過以下方式獲取 [Aspose 購買](https://purchase。aspose.com/buy).
 
-5. **我可以將此功能整合到現有的 .NET 應用程式中嗎？**
-   - 絕對地！ Aspose.Slides 與 .NET 應用程式無縫整合。
+**我可以將此功能整合到現有的 .NET 應用程式中嗎？**  
+絕對地！ Aspose.Slides 與 .NET 應用程式無縫整合。
 
 ## 資源
 

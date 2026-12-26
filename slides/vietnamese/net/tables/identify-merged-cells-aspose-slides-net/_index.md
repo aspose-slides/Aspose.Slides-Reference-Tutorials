@@ -139,20 +139,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Thực hiện theo hướng dẫn cài đặt được cung cấp ở trên bằng cách sử dụng .NET CLI, Package Manager Console hoặc NuGet UI.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Thực hiện theo hướng dẫn cài đặt được cung cấp ở trên bằng cách sử dụng .NET CLI, Package Manager Console hoặc NuGet UI.
 
-3. **Tôi có thể sử dụng mã này với bất kỳ phiên bản .NET nào không?**
-   - Có, nhưng phải đảm bảo khả năng tương thích với khuôn khổ mục tiêu của dự án bạn.
+**Tôi có thể sử dụng mã này với bất kỳ phiên bản .NET nào không?**  
+Có, nhưng phải đảm bảo khả năng tương thích với khuôn khổ mục tiêu của dự án bạn.
 
-4. **Nếu bảng của tôi không nằm trong hình dạng đầu tiên trên slide thì sao?**
-   - Điều chỉnh chỉ số trong `pres.Slides[0].Shapes` để chỉ ra hình dạng chính xác.
+**Nếu bảng của tôi không nằm trong hình dạng đầu tiên trên slide thì sao?**  
+Điều chỉnh chỉ số trong `pres.Slides[0].Shapes` để chỉ ra hình dạng chính xác.
 
-5. **Tôi phải xử lý các bảng trải rộng trên nhiều trang chiếu như thế nào?**
-   - Lặp qua từng trang chiếu và áp dụng logic tương tự để xác định các ô đã hợp nhất.
+**Tôi phải xử lý các bảng trải rộng trên nhiều trang chiếu như thế nào?**  
+Lặp qua từng trang chiếu và áp dụng logic tương tự để xác định các ô đã hợp nhất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

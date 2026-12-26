@@ -149,16 +149,21 @@ Hướng dẫn này hướng dẫn bạn cách khởi tạo đối tượng trì
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu và biến đổi bài thuyết trình của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Sử dụng xử lý luồng hoặc xử lý khối để quản lý việc sử dụng bộ nhớ hiệu quả.
-2. **Tôi có thể tùy chỉnh thêm hoạt ảnh cho các hình dạng cụ thể không?**
-   - Vâng, hãy khám phá `Shape` phương thức lớp để tinh chỉnh cài đặt hoạt ảnh.
-3. **Có cách nào để xem trước đầu ra HTML5 trước khi lưu không?**
-   - Mặc dù Aspose.Slides không cung cấp bản xem trước trực tiếp, bạn vẫn có thể hiển thị một số phần của bản trình bày để kiểm tra đầu ra.
-4. **Yêu cầu hệ thống để chạy ứng dụng Java Aspose.Slides là gì?**
-   - Đảm bảo JDK16 trở lên được cài đặt và cấu hình đúng với môi trường xây dựng của bạn.
-5. **Tôi có thể tích hợp giải pháp này vào quy trình CI/CD không?**
-   - Chắc chắn rồi, hãy sử dụng tập lệnh Maven hoặc Gradle để tự động hóa các tác vụ chuyển đổi trong quy trình phát triển của bạn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Sử dụng xử lý luồng hoặc xử lý khối để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi có thể tùy chỉnh thêm hoạt ảnh cho các hình dạng cụ thể không?**  
+Vâng, hãy khám phá `Shape` phương thức lớp để tinh chỉnh cài đặt hoạt ảnh.
+
+**Có cách nào để xem trước đầu ra HTML5 trước khi lưu không?**  
+Mặc dù Aspose.Slides không cung cấp bản xem trước trực tiếp, bạn vẫn có thể hiển thị một số phần của bản trình bày để kiểm tra đầu ra.
+
+**Yêu cầu hệ thống để chạy ứng dụng Java Aspose.Slides là gì?**  
+Đảm bảo JDK16 trở lên được cài đặt và cấu hình đúng với môi trường xây dựng của bạn.
+
+**Tôi có thể tích hợp giải pháp này vào quy trình CI/CD không?**  
+Chắc chắn rồi, hãy sử dụng tập lệnh Maven hoặc Gradle để tự động hóa các tác vụ chuyển đổi trong quy trình phát triển của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -132,20 +132,20 @@ Siap untuk menyelami lebih dalam? Jelajahi fitur-fitur tambahan Aspose.Slides at
 
 ## Bagian FAQ
 
-1. **Apa itu ekspresi reguler (regex)?**
-   - Regex adalah serangkaian karakter yang menentukan pola pencarian, yang umum digunakan untuk pencocokan dan manipulasi string.
+**Apa itu ekspresi reguler (regex)?**  
+Regex adalah serangkaian karakter yang menentukan pola pencarian, yang umum digunakan untuk pencocokan dan manipulasi string.
 
-2. **Bisakah saya menyorot teks berdasarkan kriteria yang berbeda?**
-   - Ya, modifikasi pola regex agar sesuai dengan kebutuhan penyorotan spesifik Anda.
+**Bisakah saya menyorot teks berdasarkan kriteria yang berbeda?**  
+Ya, modifikasi pola regex agar sesuai dengan kebutuhan penyorotan spesifik Anda.
 
-3. **Bagaimana cara menangani kesalahan selama implementasi?**
-   - Periksa pesan kesalahan dengan saksama; pesan tersebut sering kali menunjukkan apa yang salah (misalnya, jenis bentuk tidak valid atau regex salah).
+**Bagaimana cara menangani kesalahan selama implementasi?**  
+Periksa pesan kesalahan dengan saksama; pesan tersebut sering kali menunjukkan apa yang salah (misalnya, jenis bentuk tidak valid atau regex salah).
 
-4. **Apakah Aspose.Slides .NET kompatibel dengan semua versi PowerPoint?**
-   - Aplikasi ini mendukung berbagai format PowerPoint, tetapi selalu periksa detail kompatibilitas terbaru.
+**Apakah Aspose.Slides .NET kompatibel dengan semua versi PowerPoint?**  
+Aplikasi ini mendukung berbagai format PowerPoint, tetapi selalu periksa detail kompatibilitas terbaru.
 
-5. **Bisakah saya menerapkan beberapa pola sorotan sekaligus?**
-   - Ya, ulangi berbagai pola dan terapkan secara berurutan untuk mencapai hal ini.
+**Bisakah saya menerapkan beberapa pola sorotan sekaligus?**  
+Ya, ulangi berbagai pola dan terapkan secara berurutan untuk mencapai hal ini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

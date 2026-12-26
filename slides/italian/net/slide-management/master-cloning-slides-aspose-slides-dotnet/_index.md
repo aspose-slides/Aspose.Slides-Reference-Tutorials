@@ -151,16 +151,20 @@ Esplora le funzionalità aggiuntive di Aspose.Slides, come le transizioni tra le
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra `AddClone` E `InsertClone`?**
-   - `AddClone` aggiunge una diapositiva clonata alla fine, mentre `InsertClone` lo colloca in un indice specificato.
-2. **Posso clonare le diapositive da una presentazione all'altra?**
-   - Sì, con passaggi aggiuntivi non trattati in questo tutorial, è possibile spostare le diapositive da una presentazione all'altra.
-3. **Come posso assicurarmi che Aspose.Slides sia installato correttamente?**
-   - Verificare l'installazione tramite NuGet Package Manager o controllare i riferimenti del progetto per il pacchetto.
-4. **Cosa devo fare se la diapositiva clonata appare diversa da quella prevista?**
-   - Assicuratevi che tutti i contenuti e gli stili siano correttamente referenziati nelle vostre operazioni di clonazione.
-5. **Esistono delle limitazioni alla clonazione delle diapositive?**
-   - Le prestazioni possono variare con presentazioni molto grandi; si consiglia di suddividere le attività in parti gestibili.
+**Qual è la differenza tra `AddClone` E `InsertClone`?**  
+`AddClone` aggiunge una diapositiva clonata alla fine, mentre `InsertClone` lo colloca in un indice specificato.
+
+**Posso clonare le diapositive da una presentazione all'altra?**  
+Sì, con passaggi aggiuntivi non trattati in questo tutorial, è possibile spostare le diapositive da una presentazione all'altra.
+
+**Come posso assicurarmi che Aspose.Slides sia installato correttamente?**  
+Verificare l'installazione tramite NuGet Package Manager o controllare i riferimenti del progetto per il pacchetto.
+
+**Cosa devo fare se la diapositiva clonata appare diversa da quella prevista?**  
+Assicuratevi che tutti i contenuti e gli stili siano correttamente referenziati nelle vostre operazioni di clonazione.
+
+**Esistono delle limitazioni alla clonazione delle diapositive?**  
+Le prestazioni possono variare con presentazioni molto grandi; si consiglia di suddividere le attività in parti gestibili.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)

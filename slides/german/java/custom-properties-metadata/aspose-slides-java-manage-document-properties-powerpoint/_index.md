@@ -122,16 +122,22 @@ So gewährleisten Sie eine optimale Leistung:
 Sie beherrschen nun das Hinzufügen, Zugreifen und Entfernen benutzerdefinierter Dokumenteigenschaften in PowerPoint mit Aspose.Slides für Java. Diese Kenntnisse helfen Ihnen, Präsentationsmetadaten effektiv zu verwalten und so maßgeschneiderte Inhalte bereitzustellen.
 Nächste Schritte? Experimentieren Sie mit der Integration dieser Techniken in Ihre Projekte oder entdecken Sie weitere Funktionen von Aspose.Slides für Java. Viel Spaß beim Programmieren!
 ## FAQ-Bereich
-1. **Kann ich Eigenschaften hinzufügen, die keine Zeichenfolgen sind?**
-   - Ja, Aspose.Slides unterstützt verschiedene Datentypen, einschließlich Ganzzahlen und Zeichenfolgen.
-2. **Was passiert, wenn eine benutzerdefinierte Eigenschaft bereits vorhanden ist?**
-   - Die vorhandene Eigenschaft wird mit dem von Ihnen festgelegten neuen Wert überschrieben.
-3. **Wie gehe ich mit großen Präsentationen um?**
-   - Optimieren Sie, indem Sie unnötige Eigenschaften reduzieren und den Speicher effektiv verwalten.
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz für den vollständigen Funktionszugriff anfordern.
-5. **Kann ich dies in andere Systeme integrieren?**
-   - Ja, benutzerdefinierte Eigenschaften können als Integrationspunkte mit anderen Softwarelösungen verwendet werden.
+
+**Kann ich Eigenschaften hinzufügen, die keine Zeichenfolgen sind?**  
+Ja, Aspose.Slides unterstützt verschiedene Datentypen, einschließlich Ganzzahlen und Zeichenfolgen.
+
+**Was passiert, wenn eine benutzerdefinierte Eigenschaft bereits vorhanden ist?**  
+Die vorhandene Eigenschaft wird mit dem von Ihnen festgelegten neuen Wert überschrieben.
+
+**Wie gehe ich mit großen Präsentationen um?**  
+Optimieren Sie, indem Sie unnötige Eigenschaften reduzieren und den Speicher effektiv verwalten.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz für den vollständigen Funktionszugriff anfordern.
+
+**Kann ich dies in andere Systeme integrieren?**  
+Ja, benutzerdefinierte Eigenschaften können als Integrationspunkte mit anderen Softwarelösungen verwendet werden.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)
 - **Herunterladen:** [Neueste Aspose.Slides-Version](https://releases.aspose.com/slides/java/)

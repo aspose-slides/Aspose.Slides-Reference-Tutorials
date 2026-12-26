@@ -111,16 +111,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides pour .NET pour réc
 Prêt à améliorer vos présentations ? Essayez ces fonctionnalités dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour .NET ?**
-   Il s'agit d'une bibliothèque puissante permettant de créer, de modifier et de convertir des présentations PowerPoint par programmation dans des environnements .NET.
-2. **Comment gérer les exceptions lors de la récupération des propriétés de la plate-forme d'éclairage ?**
-   Vérifiez toujours que la forme a un `ThreeDFormat` avant d'appeler des méthodes dessus pour éviter les exceptions de référence nulle.
-3. **Puis-je appliquer ces techniques à toutes les formes d’une présentation ?**
-   Oui, parcourez chaque diapositive et collection de formes pour appliquer ou récupérer des paramètres de manière universelle dans votre présentation.
-4. **Quelles sont les alternatives pour manipuler des présentations PowerPoint dans .NET ?**
-   Microsoft Office Interop peut être utilisé, mais nécessite l'installation de PowerPoint sur la machine. Aspose.Slides est une option plus flexible, côté serveur.
-5. **Comment optimiser les performances lorsque je travaille avec de grandes présentations ?**
-   Utilisez les meilleures pratiques de gestion des ressources, comme l’élimination rapide des objets et la minimisation de l’utilisation de la mémoire grâce à des techniques de codage efficaces.
+
+**À quoi sert Aspose.Slides pour .NET ?**  
+Il s'agit d'une bibliothèque puissante permettant de créer, de modifier et de convertir des présentations PowerPoint par programmation dans des environnements .NET.
+
+**Comment gérer les exceptions lors de la récupération des propriétés de la plate-forme d'éclairage ?**  
+Vérifiez toujours que la forme a un `ThreeDFormat` avant d'appeler des méthodes dessus pour éviter les exceptions de référence nulle.
+
+**Puis-je appliquer ces techniques à toutes les formes d’une présentation ?**  
+Oui, parcourez chaque diapositive et collection de formes pour appliquer ou récupérer des paramètres de manière universelle dans votre présentation.
+
+**Quelles sont les alternatives pour manipuler des présentations PowerPoint dans .NET ?**  
+Microsoft Office Interop peut être utilisé, mais nécessite l'installation de PowerPoint sur la machine. Aspose.Slides est une option plus flexible, côté serveur.
+
+**Comment optimiser les performances lorsque je travaille avec de grandes présentations ?**  
+Utilisez les meilleures pratiques de gestion des ressources, comme l’élimination rapide des objets et la minimisation de l’utilisation de la mémoire grâce à des techniques de codage efficaces.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

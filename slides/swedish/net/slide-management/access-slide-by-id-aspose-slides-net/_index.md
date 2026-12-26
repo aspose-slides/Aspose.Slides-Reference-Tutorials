@@ -129,16 +129,20 @@ Att komma åt bilder via deras unika ID:n med Aspose.Slides för .NET erbjuder e
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
-2. **Hur installerar jag Aspose.Slides?**
-   - Använd de medföljande installationskommandona via .NET CLI eller Package Manager-konsolen.
-3. **Kan jag komma åt bilder utan att veta deras ID:n i förväg?**
-   - Även om det är möjligt är åtkomst med ID mer effektivt för riktade operationer.
-4. **Vilka är några vanliga prestandaproblem när man använder Aspose.Slides?**
-   - Problem uppstår ofta på grund av felaktig resurshantering och hantering av stora filer.
-5. **Var kan jag hitta ytterligare resurser om Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+
+**Hur installerar jag Aspose.Slides?**  
+Använd de medföljande installationskommandona via .NET CLI eller Package Manager-konsolen.
+
+**Kan jag komma åt bilder utan att veta deras ID:n i förväg?**  
+Även om det är möjligt är åtkomst med ID mer effektivt för riktade operationer.
+
+**Vilka är några vanliga prestandaproblem när man använder Aspose.Slides?**  
+Problem uppstår ofta på grund av felaktig resurshantering och hantering av stora filer.
+
+**Var kan jag hitta ytterligare resurser om Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokument](https://reference.aspose.com/slides/net/)

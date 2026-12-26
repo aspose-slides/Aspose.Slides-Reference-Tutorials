@@ -106,16 +106,22 @@ Lorsque vous travaillez avec Aspose.Slides pour Java, gardez ces conseils à l'e
 ## Conclusion
 Dans ce tutoriel, vous avez appris à cloner des diapositives dans une présentation PowerPoint avec Aspose.Slides pour Java. Cette fonctionnalité puissante permet de gagner du temps et d'assurer la cohérence entre les présentations. Pour explorer davantage les possibilités d'Aspose.Slides, envisagez d'explorer des fonctionnalités plus avancées comme les transitions de diapositives ou la génération de contenu pilotée par les données.
 ## Section FAQ
-1. **Quelle est la version JDK minimale requise pour Aspose.Slides ?**
-   - JDK 16 ou supérieur est recommandé.
-2. **Comment résoudre « ClassNotFoundException » lors de l’utilisation de Maven ?**
-   - Assurez-vous que votre `pom.xml` le fichier inclut la dépendance correcte et que vous avez rechargé les dépendances de votre projet.
-3. **Puis-je cloner des diapositives entre différentes présentations ?**
-   - Oui, vous pouvez utiliser des méthodes similaires pour y parvenir en chargeant les deux présentations dans des objets séparés.
-4. **Quels sont les problèmes de performances courants avec Aspose.Slides ?**
-   - Fuites de mémoire dues à la non-élimination `Presentation` instances et utilisation excessive des ressources lors du traitement de fichiers volumineux.
-5. **Comment obtenir une licence temporaire pour Aspose.Slides ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**Quelle est la version JDK minimale requise pour Aspose.Slides ?**  
+JDK 16 ou supérieur est recommandé.
+
+**Comment résoudre « ClassNotFoundException » lors de l’utilisation de Maven ?**  
+Assurez-vous que votre `pom.xml` le fichier inclut la dépendance correcte et que vous avez rechargé les dépendances de votre projet.
+
+**Puis-je cloner des diapositives entre différentes présentations ?**  
+Oui, vous pouvez utiliser des méthodes similaires pour y parvenir en chargeant les deux présentations dans des objets séparés.
+
+**Quels sont les problèmes de performances courants avec Aspose.Slides ?**  
+Fuites de mémoire dues à la non-élimination `Presentation` instances et utilisation excessive des ressources lors du traitement de fichiers volumineux.
+
+**Comment obtenir une licence temporaire pour Aspose.Slides ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
 ## Ressources
 - Documentation: [Référence de l'API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - Télécharger: [Aspose.Slides pour les versions Java](https://releases.aspose.com/slides/java/)

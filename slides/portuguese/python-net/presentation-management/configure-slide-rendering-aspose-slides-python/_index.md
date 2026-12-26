@@ -144,16 +144,21 @@ Considere explorar outros recursos do Aspose.Slides, como transições de slides
 **Chamada para ação**: Experimente essas técnicas em seus projetos hoje mesmo! Compartilhe suas experiências e quaisquer desafios que encontrar.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
-2. **Posso alterar as configurações de fonte apenas para slides específicos?**
-   - Sim, aplique opções de renderização por slide dentro do loop que manipula cada slide.
-3. **Quais são os problemas comuns ao salvar imagens de slides?**
-   - Certifique-se de que os caminhos existam e verifique se você tem permissões de gravação no diretório de saída.
-4. **Como obtenho uma licença temporária para o Aspose.Slides?**
-   - Visite o site oficial para solicitar uma licença de teste gratuita de 30 dias.
-5. **Posso renderizar slides em formatos diferentes de imagens?**
-   - Com certeza, explore opções como exportação de PDF usando `pres.save()` com formatos diferentes.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
+
+**Posso alterar as configurações de fonte apenas para slides específicos?**  
+Sim, aplique opções de renderização por slide dentro do loop que manipula cada slide.
+
+**Quais são os problemas comuns ao salvar imagens de slides?**  
+Certifique-se de que os caminhos existam e verifique se você tem permissões de gravação no diretório de saída.
+
+**Como obtenho uma licença temporária para o Aspose.Slides?**  
+Visite o site oficial para solicitar uma licença de teste gratuita de 30 dias.
+
+**Posso renderizar slides em formatos diferentes de imagens?**  
+Com certeza, explore opções como exportação de PDF usando `pres.save()` com formatos diferentes.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

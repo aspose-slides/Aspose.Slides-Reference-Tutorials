@@ -174,15 +174,20 @@ Den här handledningen har guidat dig genom hur du lägger till och tar bort öv
 - Överväg att integrera Aspose.Slides Java med andra verktyg för att automatisera presentationsuppgifter.
 
 ## FAQ-sektion
-1. **Vad är föräldrarnas kommentarer?**
-   - Föräldrakommentarer fungerar som primära anteckningar på en bild, till vilka svar kan bifogas, vilket främjar strukturerad feedback.
-2. **Hur hanterar jag kommentarer från flera författare?**
-   - Lägg till olika `ICommentAuthor` exempel som representerar varje författare och bifoga deras respektive kommentarer.
-3. **Kan jag bara ta bort specifika svar utan att det påverkar huvudkommentaren?**
-   - För närvarande raderas även svaren på en överordnad kommentar om du tar bort den. Överväg att hantera kommentarer manuellt om selektiv borttagning behövs.
-4. **Vilka är några vanliga problem med Aspose.Slides Java-prestanda?**
-   - Prestandan kan försämras med mycket stora presentationer; optimera genom att hantera minne och bearbetning effektivt.
-5. **Var kan jag få support för avancerad användning av Aspose.Slides?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för communitysupport eller kontakta deras kundtjänst för mer hjälp.
+
+**Vad är föräldrarnas kommentarer?**  
+Föräldrakommentarer fungerar som primära anteckningar på en bild, till vilka svar kan bifogas, vilket främjar strukturerad feedback.
+
+**Hur hanterar jag kommentarer från flera författare?**  
+Lägg till olika `ICommentAuthor` exempel som representerar varje författare och bifoga deras respektive kommentarer.
+
+**Kan jag bara ta bort specifika svar utan att det påverkar huvudkommentaren?**  
+För närvarande raderas även svaren på en överordnad kommentar om du tar bort den. Överväg att hantera kommentarer manuellt om selektiv borttagning behövs.
+
+**Vilka är några vanliga problem med Aspose.Slides Java-prestanda?**  
+Prestandan kan försämras med mycket stora presentationer; optimera genom att hantera minne och bearbetning effektivt.
+
+**Var kan jag få support för avancerad användning av Aspose.Slides?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för communitysupport eller kontakta deras kundtjänst för mer hjälp.
 
 ## Resurser

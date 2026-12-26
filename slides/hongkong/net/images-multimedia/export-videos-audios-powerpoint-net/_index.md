@@ -181,9 +181,11 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
 準備好從 PowerPoint 簡報中提取媒體了嗎？立即嘗試實施該解決方案，看看它如何改變您的工作流程！
 
 ## 常見問題部分
-1. **使用 Aspose.Slides .NET 進行媒體擷取有哪些好處？**
-   - 高效的記憶體使用。
-   - 無縫處理大型簡報文件。
-   - 具有豐富文件的強大 API。
-2. **我可以從簡報中提取其他類型的媒體嗎？**
-   - 目前本教學主要關注視訊和音訊。但是，Aspose.Slides 支援提取各種媒體類型。
+
+**使用 Aspose.Slides .NET 進行媒體擷取有哪些好處？**  
+高效的記憶體使用。
+- 無縫處理大型簡報文件。
+- 具有豐富文件的強大 API。
+
+**我可以從簡報中提取其他類型的媒體嗎？**  
+目前本教學主要關注視訊和音訊。但是，Aspose.Slides 支援提取各種媒體類型。

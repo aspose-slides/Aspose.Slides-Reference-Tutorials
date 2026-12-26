@@ -140,16 +140,20 @@ Presentation presentation = new Presentation();
 
 ## 常见问题解答部分
 
-1. **如何确保我的幻灯片完美适合 A4 尺寸？**
-   - 使用 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` 自动调整幻灯片大小。
-2. **我可以将演示文稿导出为高分辨率 PDF 吗？**
-   - 是的，通过设置 `SufficientResolution` 财产 `PdfOptions`。
-3. **Aspose.Slides for .NET 的免费试用版是什么？**
-   - 它允许您在购买之前评估功能。
-4. **如何使用 Aspose.Slides 高效管理大文件？**
-   - 正确处理对象并避免同时加载多个大型演示文稿。
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
+**如何确保我的幻灯片完美适合 A4 尺寸？**  
+使用 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` 自动调整幻灯片大小。
+
+**我可以将演示文稿导出为高分辨率 PDF 吗？**  
+是的，通过设置 `SufficientResolution` 财产 `PdfOptions`。
+
+**Aspose.Slides for .NET 的免费试用版是什么？**  
+它允许您在购买之前评估功能。
+
+**如何使用 Aspose.Slides 高效管理大文件？**  
+正确处理对象并避免同时加载多个大型演示文稿。
+
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 提供全面的指南和教程。
 
 ## 资源
 - **文档：** [Aspose Slides .NET 文档](https://reference.aspose.com/slides/net/)

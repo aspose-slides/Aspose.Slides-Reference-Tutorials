@@ -134,20 +134,20 @@ Os próximos passos incluem se aprofundar nos amplos recursos do Aspose.Slides o
 
 ## Seção de perguntas frequentes
 
-1. **Posso girar formas diferentes de retângulos?**
-   Sim, aplique a mesma lógica de rotação a qualquer forma automática suportada pelo Aspose.Slides.
+**Posso girar formas diferentes de retângulos?**  
+Sim, aplique a mesma lógica de rotação a qualquer forma automática suportada pelo Aspose.Slides.
 
-2. **E se meu arquivo de apresentação não for salvo corretamente?**
-   Certifique-se de que seu `dataDir` o caminho está correto e acessível.
+**E se meu arquivo de apresentação não for salvo corretamente?**  
+Certifique-se de que seu `dataDir` o caminho está correto e acessível.
 
-3. **Como faço para girar uma forma em um ângulo arbitrário?**
-   Defina o `Rotation` propriedade para qualquer valor desejado em graus.
+**Como faço para girar uma forma em um ângulo arbitrário?**  
+Defina o `Rotation` propriedade para qualquer valor desejado em graus.
 
-4. **O Aspose.Slides para .NET é adequado para apresentações grandes?**
-   Sim, mas considere as técnicas de otimização de desempenho mencionadas anteriormente.
+**O Aspose.Slides para .NET é adequado para apresentações grandes?**  
+Sim, mas considere as técnicas de otimização de desempenho mencionadas anteriormente.
 
-5. **Quais são algumas alternativas ao Aspose.Slides?**
-   Bibliotecas como OpenXML SDK ou Microsoft Interop também podem manipular arquivos do PowerPoint com diferentes abordagens e configurações.
+**Quais são algumas alternativas ao Aspose.Slides?**  
+Bibliotecas como OpenXML SDK ou Microsoft Interop também podem manipular arquivos do PowerPoint com diferentes abordagens e configurações.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -176,9 +176,12 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những điều sau để 
 Bây giờ bạn đã có nền tảng vững chắc để quản lý slide và hình ảnh bằng Aspose.Slides Java. Công cụ mạnh mẽ này có thể hợp lý hóa quy trình tạo bài thuyết trình của bạn, giúp bạn tiết kiệm thời gian đồng thời nâng cao chất lượng. Khám phá các tính năng nâng cao hơn hoặc tích hợp Aspose.Slides vào các dự án lớn hơn như các bước tiếp theo.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản JDK tối thiểu cần có là bao nhiêu?**
-   - Bạn cần ít nhất JDK 16 để sử dụng phiên bản mới nhất của Aspose.Slides cho Java.
-2. **Tôi có thể chỉnh sửa bài thuyết trình hiện có bằng Aspose.Slides không?**
-   - Có, bạn có thể mở, chỉnh sửa và lưu các tệp PPTX hiện có bằng Aspose.Slides.
-3. **Tôi phải xử lý các tập tin hình ảnh lớn như thế nào?**
-   - Tối ưu hóa hình ảnh bằng cách thay đổi kích thước để cải thiện hiệu suất.
+
+**Phiên bản JDK tối thiểu cần có là bao nhiêu?**  
+Bạn cần ít nhất JDK 16 để sử dụng phiên bản mới nhất của Aspose.Slides cho Java.
+
+**Tôi có thể chỉnh sửa bài thuyết trình hiện có bằng Aspose.Slides không?**  
+Có, bạn có thể mở, chỉnh sửa và lưu các tệp PPTX hiện có bằng Aspose.Slides.
+
+**Tôi phải xử lý các tập tin hình ảnh lớn như thế nào?**  
+Tối ưu hóa hình ảnh bằng cách thay đổi kích thước để cải thiện hiệu suất.

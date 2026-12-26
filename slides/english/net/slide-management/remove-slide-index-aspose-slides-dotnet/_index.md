@@ -137,16 +137,21 @@ By following this guide, you've learned how to effectively remove slides from Po
 We encourage you to put these skills into practice and explore more about what Aspose.Slides can offer!
 
 ## FAQ Section
-1. **Can I remove multiple slides at once?**
-   - Yes, by calling `RemoveAt()` in a loop with the appropriate indices.
-2. **How do I handle exceptions when removing slides?**
-   - Wrap your code in try-catch blocks to manage potential errors gracefully.
-3. **Is it possible to undo slide removals?**
-   - While Aspose.Slides doesn't support an 'undo' feature, you can create backup copies before making changes.
-4. **What if the index is out of range?**
-   - Ensure your indices are within the valid range by checking the total number of slides first.
-5. **Can this method be used for large presentations?**
-   - Yes, but consider performance optimizations like loading only necessary parts of the presentation when working with very large files.
+
+**Can I remove multiple slides at once?**  
+Yes, by calling `RemoveAt()` in a loop with the appropriate indices.
+
+**How do I handle exceptions when removing slides?**  
+Wrap your code in try-catch blocks to manage potential errors gracefully.
+
+**Is it possible to undo slide removals?**  
+While Aspose.Slides doesn't support an 'undo' feature, you can create backup copies before making changes.
+
+**What if the index is out of range?**  
+Ensure your indices are within the valid range by checking the total number of slides first.
+
+**Can this method be used for large presentations?**  
+Yes, but consider performance optimizations like loading only necessary parts of the presentation when working with very large files.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

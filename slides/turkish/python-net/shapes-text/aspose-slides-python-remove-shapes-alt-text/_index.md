@@ -128,16 +128,20 @@ Artık, Aspose.Slides for Python ile alternatif metinlerini kullanarak PowerPoin
 
 ## SSS Bölümü
 
-1. **PowerPoint'te alternatif metin nedir?**
-   - Alternatif metin, şekiller için bir tanımlayıcı işlevi görerek, yazılar aracılığıyla tanımlama ve düzenlemeye olanak tanır.
-2. **Aynı alternatif metne sahip birden fazla şekli aynı anda kaldırabilir miyim?**
-   - Evet, şekiller listesi üzerinde yineleme yapmak, kaldırılacak tüm eşleşmeleri hedeflemenizi sağlar.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Gerekirse nesneleri uygun şekilde elden çıkararak ve slaytları toplu olarak işleyerek bellek kullanımını optimize edin.
-4. **Aspose.Slides'ı kullanarak diğer şekil özelliklerini değiştirmek mümkün müdür?**
-   - Kesinlikle, kütüphane şekillerin çeşitli niteliklerini değiştirmek için kapsamlı işlevler sunar.
-5. **Şekilleri kaldırırken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış alternatif metin eşleştirmesi ve elden çıkarılan sunumlar üzerinde işlem yapmaya çalışmak yer almaktadır.
+**PowerPoint'te alternatif metin nedir?**  
+Alternatif metin, şekiller için bir tanımlayıcı işlevi görerek, yazılar aracılığıyla tanımlama ve düzenlemeye olanak tanır.
+
+**Aynı alternatif metne sahip birden fazla şekli aynı anda kaldırabilir miyim?**  
+Evet, şekiller listesi üzerinde yineleme yapmak, kaldırılacak tüm eşleşmeleri hedeflemenizi sağlar.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Gerekirse nesneleri uygun şekilde elden çıkararak ve slaytları toplu olarak işleyerek bellek kullanımını optimize edin.
+
+**Aspose.Slides'ı kullanarak diğer şekil özelliklerini değiştirmek mümkün müdür?**  
+Kesinlikle, kütüphane şekillerin çeşitli niteliklerini değiştirmek için kapsamlı işlevler sunar.
+
+**Şekilleri kaldırırken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış alternatif metin eşleştirmesi ve elden çıkarılan sunumlar üzerinde işlem yapmaya çalışmak yer almaktadır.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

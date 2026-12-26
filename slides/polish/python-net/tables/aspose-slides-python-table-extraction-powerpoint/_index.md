@@ -128,20 +128,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak używać Aspose.Slides Python d
 Wypróbuj te techniki w swoim kolejnym projekcie i odkryj nowe możliwości automatyzacji programu PowerPoint!
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób prowadzenia dużych prezentacji?**
-   - Ładuj tylko niezbędne slajdy i wykorzystuj wydajne metody przetwarzania danych.
 
-2. **Czy mogę pobierać wartości z wielu tabel w prezentacji?**
-   - Tak, możesz przechodzić przez każdy slajd i jego kształty, aby uzyskać dostęp do wielu tabel.
+**Jaki jest najlepszy sposób prowadzenia dużych prezentacji?**  
+Ładuj tylko niezbędne slajdy i wykorzystuj wydajne metody przetwarzania danych.
 
-3. **Jak mogę mieć pewność, że kształt mojej tabeli zostanie prawidłowo rozpoznany?**
-   - Użyj `shape.type` Atrybut umożliwiający sprawdzenie, czy jest to tabela przed uzyskaniem dostępu do formatowania.
+**Czy mogę pobierać wartości z wielu tabel w prezentacji?**  
+Tak, możesz przechodzić przez każdy slajd i jego kształty, aby uzyskać dostęp do wielu tabel.
 
-4. **Co powinienem zrobić, jeśli podczas pobierania wartości formatu wystąpią błędy?**
-   - Sprawdź ścieżkę prezentacji i zweryfikuj obecność tabel na slajdach.
+**Jak mogę mieć pewność, że kształt mojej tabeli zostanie prawidłowo rozpoznany?**  
+Użyj `shape.type` Atrybut umożliwiający sprawdzenie, czy jest to tabela przed uzyskaniem dostępu do formatowania.
 
-5. **Czy istnieje limit na liczbę tabel, które mogę przetwarzać jednocześnie?**
-   - Limit ten jest zazwyczaj ustalany na podstawie dostępnych zasobów systemowych, dlatego należy odpowiednio optymalizować zasoby.
+**Co powinienem zrobić, jeśli podczas pobierania wartości formatu wystąpią błędy?**  
+Sprawdź ścieżkę prezentacji i zweryfikuj obecność tabel na slajdach.
+
+**Czy istnieje limit na liczbę tabel, które mogę przetwarzać jednocześnie?**  
+Limit ten jest zazwyczaj ustalany na podstawie dostępnych zasobów systemowych, dlatego należy odpowiednio optymalizować zasoby.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

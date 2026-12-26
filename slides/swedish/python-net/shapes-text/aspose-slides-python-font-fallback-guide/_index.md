@@ -128,16 +128,20 @@ Utforska sedan andra funktioner i Aspose.Slides för att ytterligare förbättra
 
 ## FAQ-sektion
 
-1. **Vad är en reservregel för teckensnitt?**
-   - Det säkerställer att alternativa teckensnitt används om specifika tecken inte är tillgängliga i det primära teckensnittet.
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides`.
-3. **Kan jag använda flera teckensnitt i en enda reservregel?**
-   - Ja, du kan ange flera teckensnitt separerade med kommatecken.
-4. **Vad händer om min presentation inte renderas korrekt efter att jag har tillämpat dessa regler?**
-   - Dubbelkolla Unicode-intervallen och se till att dina angivna teckensnitt är installerade på systemet.
-5. **Hur hanterar jag prestanda med stora presentationer?**
-   - Optimera teckensnittsanvändningen och hantera minnesresurser effektivt.
+**Vad är en reservregel för teckensnitt?**  
+Det säkerställer att alternativa teckensnitt används om specifika tecken inte är tillgängliga i det primära teckensnittet.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides`.
+
+**Kan jag använda flera teckensnitt i en enda reservregel?**  
+Ja, du kan ange flera teckensnitt separerade med kommatecken.
+
+**Vad händer om min presentation inte renderas korrekt efter att jag har tillämpat dessa regler?**  
+Dubbelkolla Unicode-intervallen och se till att dina angivna teckensnitt är installerade på systemet.
+
+**Hur hanterar jag prestanda med stora presentationer?**  
+Optimera teckensnittsanvändningen och hantera minnesresurser effektivt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

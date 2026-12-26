@@ -143,16 +143,21 @@ Neste tutorial, você aprendeu a automatizar apresentações do PowerPoint com o
 - Integre essas soluções em aplicativos empresariais maiores para um gerenciamento abrangente de documentos.
 
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.Slides?** 
-   É compatível com o .NET Framework 4.5 e superior, bem como com o .NET Core 2.0+.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   Sim, uma versão de teste está disponível para explorar recursos básicos sem limitações.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   Utilize práticas de gerenciamento de memória e carregue somente dados essenciais quando possível.
-4. **É possível personalizar layouts de slides com o Aspose.Slides?**
-   Com certeza! Você pode definir layouts personalizados programaticamente para designs de apresentação personalizados.
-5. **O Aspose.Slides pode ser integrado a serviços de nuvem?**
-   Sim, ele suporta integração com várias soluções de armazenamento em nuvem para fácil acesso e manipulação de apresentações.
+
+**Quais são os requisitos de sistema para usar o Aspose.Slides?**  
+É compatível com o .NET Framework 4.5 e superior, bem como com o .NET Core 2.0+.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, uma versão de teste está disponível para explorar recursos básicos sem limitações.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Utilize práticas de gerenciamento de memória e carregue somente dados essenciais quando possível.
+
+**É possível personalizar layouts de slides com o Aspose.Slides?**  
+Com certeza! Você pode definir layouts personalizados programaticamente para designs de apresentação personalizados.
+
+**O Aspose.Slides pode ser integrado a serviços de nuvem?**  
+Sim, ele suporta integração com várias soluções de armazenamento em nuvem para fácil acesso e manipulação de apresentações.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

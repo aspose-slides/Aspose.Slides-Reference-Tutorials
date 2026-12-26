@@ -123,16 +123,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat gambar mini u
 Jelajahi lebih jauh fitur-fitur Aspose.Slides dan pertimbangkan untuk mengintegrasikannya ke dalam proyek-proyek yang lebih besar yang memerlukan solusi manajemen PowerPoint yang komprehensif.
 
 ## Bagian FAQ
-1. **Apa kegunaan utama pembuatan gambar mini dalam presentasi?**
-   - Thumbnail digunakan untuk melihat pratinjau konten dengan cepat, meningkatkan kegunaan dalam aplikasi web atau sistem manajemen dokumen.
-2. **Bisakah saya membuat gambar mini untuk semua bentuk pada slide?**
-   - Ya, ulangi terus `slide.Shapes` untuk menangkap gambar setiap bentuk.
-3. **Apakah ada persyaratan lisensi untuk Aspose.Slides?**
-   - Lisensi diperlukan untuk fungsionalitas penuh. Pertimbangkan untuk memulai dengan uji coba gratis atau lisensi sementara.
-4. **Format file apa yang dapat disimpan sebagai gambar mini?**
-   - Format umum termasuk PNG, JPEG, dan BMP. Lihat `Save` dokumentasi metode untuk rincian lebih lanjut.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan penggunaan memori dengan membuang gambar dan bentuk segera setelah diproses.
+
+**Apa kegunaan utama pembuatan gambar mini dalam presentasi?**  
+Thumbnail digunakan untuk melihat pratinjau konten dengan cepat, meningkatkan kegunaan dalam aplikasi web atau sistem manajemen dokumen.
+
+**Bisakah saya membuat gambar mini untuk semua bentuk pada slide?**  
+Ya, ulangi terus `slide.Shapes` untuk menangkap gambar setiap bentuk.
+
+**Apakah ada persyaratan lisensi untuk Aspose.Slides?**  
+Lisensi diperlukan untuk fungsionalitas penuh. Pertimbangkan untuk memulai dengan uji coba gratis atau lisensi sementara.
+
+**Format file apa yang dapat disimpan sebagai gambar mini?**  
+Format umum termasuk PNG, JPEG, dan BMP. Lihat `Save` dokumentasi metode untuk rincian lebih lanjut.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan penggunaan memori dengan membuang gambar dan bentuk segera setelah diproses.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

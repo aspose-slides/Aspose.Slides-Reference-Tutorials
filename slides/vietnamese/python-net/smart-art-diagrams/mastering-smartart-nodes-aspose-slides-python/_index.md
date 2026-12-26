@@ -125,20 +125,20 @@ Bây giờ bạn đã có kỹ năng thao tác SmartArt trong PowerPoint bằng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
 
-2. **Tôi có thể chỉnh sửa các nút SmartArt mà không ảnh hưởng đến các thành phần khác không?**
-   - Có, bằng cách nhắm mục tiêu cụ thể vào các đối tượng SmartArt và các nút con của chúng.
+**Tôi có thể chỉnh sửa các nút SmartArt mà không ảnh hưởng đến các thành phần khác không?**  
+Có, bằng cách nhắm mục tiêu cụ thể vào các đối tượng SmartArt và các nút con của chúng.
 
-3. **Tôi phải làm gì nếu gặp lỗi trong quá trình truy cập nút?**
-   - Đảm bảo hình dạng là đối tượng SmartArt.
+**Tôi phải làm gì nếu gặp lỗi trong quá trình truy cập nút?**  
+Đảm bảo hình dạng là đối tượng SmartArt.
 
-4. **Có thể tự động cập nhật bản trình bày bằng phương pháp này không?**
-   - Chắc chắn rồi! Tự động hóa các cập nhật dựa trên dữ liệu trong cấu trúc SmartArt để đạt hiệu quả.
+**Có thể tự động cập nhật bản trình bày bằng phương pháp này không?**  
+Chắc chắn rồi! Tự động hóa các cập nhật dựa trên dữ liệu trong cấu trúc SmartArt để đạt hiệu quả.
 
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để biết thêm thông tin.
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để biết thêm thông tin.
 
 ## Tài nguyên
 - **Tài liệu**: [Tham khảo Aspose.Slides](https://reference.aspose.com/slides/python-net/)

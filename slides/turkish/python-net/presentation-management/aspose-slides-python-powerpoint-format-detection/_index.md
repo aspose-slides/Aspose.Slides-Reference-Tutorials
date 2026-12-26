@@ -114,20 +114,20 @@ Bu kılavuzu izleyerek, Python'da Aspose.Slides kullanarak PowerPoint dosya biç
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Kütüphaneyi sisteminize kurmak için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Kütüphaneyi sisteminize kurmak için.
 
-2. **Sunum bilgilerine erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru dosya yollarından emin olun ve eksik dosyalar veya yanlış formatlar gibi istisnaları işleyin.
+**Sunum bilgilerine erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru dosya yollarından emin olun ve eksik dosyalar veya yanlış formatlar gibi istisnaları işleyin.
 
-3. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, temel özellikleri keşfetmek için ücretsiz denemeyle başlayın.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, temel özellikleri keşfetmek için ücretsiz denemeyle başlayın.
 
-4. **Büyük PowerPoint dosyalarında hafızayı nasıl verimli bir şekilde yönetebilirim?**
-   - İşleme tamamlandıktan sonra nesneleri elden çıkarın ve kaynakları serbest bırakın.
+**Büyük PowerPoint dosyalarında hafızayı nasıl verimli bir şekilde yönetebilirim?**  
+İşleme tamamlandıktan sonra nesneleri elden çıkarın ve kaynakları serbest bırakın.
 
-5. **Aspose.Slides başka hangi dosya formatlarını destekliyor?**
-   - PPTX'in yanı sıra PPT, PDF vb. gibi çeşitli Microsoft Office formatlarını da destekler.
+**Aspose.Slides başka hangi dosya formatlarını destekliyor?**  
+PPTX'in yanı sıra PPT, PDF vb. gibi çeşitli Microsoft Office formatlarını da destekler.
 
 ## Kaynaklar
 

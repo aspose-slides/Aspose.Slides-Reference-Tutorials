@@ -132,16 +132,21 @@ Agora você domina a remoção de slides usando suas referências com o Aspose.S
 Pronto para automatizar a edição de slides? Experimente e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com apresentações com muitos slides de forma eficiente?**
-   - Use técnicas de processamento em lote e otimize o uso de memória descartando objetos imediatamente.
-2. **O Aspose.Slides pode lidar com diferentes formatos do PowerPoint?**
-   - Sim, ele suporta os formatos PPT, PPTX e ODP, entre outros.
-3. **O que devo fazer se tiver problemas de licenciamento?**
-   - Certifique-se de que o caminho do arquivo de licença esteja correto e que você inicializou a licença corretamente no seu código.
-4. **Existe um limite para quantos slides posso remover de uma vez?**
-   - Não há limite explícito, mas considere as implicações de desempenho para apresentações muito grandes.
-5. **Como soluciono erros de remoção de slides?**
-   - Verifique os índices dos slides e certifique-se de que estejam dentro dos intervalos válidos; confirme se a apresentação foi carregada corretamente.
+
+**Como lidar com apresentações com muitos slides de forma eficiente?**  
+Use técnicas de processamento em lote e otimize o uso de memória descartando objetos imediatamente.
+
+**O Aspose.Slides pode lidar com diferentes formatos do PowerPoint?**  
+Sim, ele suporta os formatos PPT, PPTX e ODP, entre outros.
+
+**O que devo fazer se tiver problemas de licenciamento?**  
+Certifique-se de que o caminho do arquivo de licença esteja correto e que você inicializou a licença corretamente no seu código.
+
+**Existe um limite para quantos slides posso remover de uma vez?**  
+Não há limite explícito, mas considere as implicações de desempenho para apresentações muito grandes.
+
+**Como soluciono erros de remoção de slides?**  
+Verifique os índices dos slides e certifique-se de que estejam dentro dos intervalos válidos; confirme se a apresentação foi carregada corretamente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

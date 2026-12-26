@@ -140,20 +140,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie sich die [Dokument
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**  
-   Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert mit C# und anderen .NET-Sprachen zu erstellen, zu bearbeiten, zu konvertieren und zu bearbeiten.
+**Was ist Aspose.Slides für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert mit C# und anderen .NET-Sprachen zu erstellen, zu bearbeiten, zu konvertieren und zu bearbeiten.
 
-2. **Kann ich Aspose.Slides verwenden, ohne es zu kaufen?**  
-   Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
+**Kann ich Aspose.Slides verwenden, ohne es zu kaufen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
 
-3. **Wie aktualisiere ich SmartArt-Inhalte programmgesteuert?**  
-   Nachdem Sie wie gezeigt auf die SmartArt-Form zugegriffen haben, können Sie verschiedene Methoden verwenden, die von `ISmartArt` um seinen Inhalt zu ändern.
+**Wie aktualisiere ich SmartArt-Inhalte programmgesteuert?**  
+Nachdem Sie wie gezeigt auf die SmartArt-Form zugegriffen haben, können Sie verschiedene Methoden verwenden, die von `ISmartArt` um seinen Inhalt zu ändern.
 
-4. **Welche Dateiformate unterstützt Aspose.Slides?**  
-   Es unterstützt eine breite Palette von Präsentationsformaten, darunter PPT, PPTX und ODP.
+**Welche Dateiformate unterstützt Aspose.Slides?**  
+Es unterstützt eine breite Palette von Präsentationsformaten, darunter PPT, PPTX und ODP.
 
-5. **Gibt es bei der Testversion irgendwelche Einschränkungen?**  
-   Die Testversion kann bestimmte Einschränkungen wie Wasserzeichen oder Funktionseinschränkungen aufweisen, um die vollständigen Möglichkeiten der Bibliothek bewerten zu können.
+**Gibt es bei der Testversion irgendwelche Einschränkungen?**  
+Die Testversion kann bestimmte Einschränkungen wie Wasserzeichen oder Funktionseinschränkungen aufweisen, um die vollständigen Möglichkeiten der Bibliothek bewerten zu können.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

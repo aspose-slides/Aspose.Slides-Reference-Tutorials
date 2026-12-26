@@ -154,16 +154,21 @@ Postępując zgodnie z tym przewodnikiem, możesz skutecznie klonować slajdy wr
 Gotowy, aby wypróbować to rozwiązanie? Zacznij od skonfigurowania Aspose.Slides w swoim projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja Java wymagana dla Aspose.Slides?**
-   - Aspose.Slides dla Java wymaga JDK 7 lub nowszego.
-2. **Czy mogę klonować wiele slajdów jednocześnie?**
-   - Tak, możesz przeglądać kolekcję slajdów i klonować każdy z nich, gdy zajdzie taka potrzeba.
-3. **Jak radzić sobie z wyjątkami podczas klonowania?**
-   - Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
-4. **Czy liczba slajdów, które mogę klonować, jest ograniczona?**
-   - Jedynym ograniczeniem jest dostępna pamięć systemu; obszerne prezentacje wymagają więcej zasobów.
-5. **Czy Aspose.Slides można wykorzystywać komercyjnie?**
-   - Tak, po nabyciu licencji komercyjnej od Aspose.
+
+**Jaka jest minimalna wersja Java wymagana dla Aspose.Slides?**  
+Aspose.Slides dla Java wymaga JDK 7 lub nowszego.
+
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Tak, możesz przeglądać kolekcję slajdów i klonować każdy z nich, gdy zajdzie taka potrzeba.
+
+**Jak radzić sobie z wyjątkami podczas klonowania?**  
+Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
+
+**Czy liczba slajdów, które mogę klonować, jest ograniczona?**  
+Jedynym ograniczeniem jest dostępna pamięć systemu; obszerne prezentacje wymagają więcej zasobów.
+
+**Czy Aspose.Slides można wykorzystywać komercyjnie?**  
+Tak, po nabyciu licencji komercyjnej od Aspose.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

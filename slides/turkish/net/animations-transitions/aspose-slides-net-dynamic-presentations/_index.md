@@ -143,16 +143,21 @@ Artık Aspose.Slides for .NET kullanarak sunumlarınıza slayt eklemeyi, bölüm
 Aspose.Slides'ın daha fazla işlevselliğini keşfetmek için şuraya göz atın: [belgeleme](https://reference.aspose.com/slides/net/)Sunum tasarımlarınızı geliştirmek için farklı düzenler, medya türleri ve geçişler deneyin.
 
 ## SSS Bölümü
-1. **Tek bir slayta birden fazla bölüm ekleyebilir miyim?**
-   Evet, bir bölümle birden fazla slaydı ilişkilendirebilirsiniz `AddSection`.
-2. **Aspose.Slides PPTX dışında hangi formatları destekliyor?**
-   PPT, ODP ve PDF gibi çeşitli formatları destekler.
-3. **Mevcut bir slaydın düzenini nasıl değiştiririm?**
-   Sunum nesnenizdeki LayoutSlide koleksiyonunu kullanarak slayt düzenlerini değiştirebilirsiniz.
-4. **Aspose.Slides'ı sunumları toplu işlemek için kullanabilir miyim?**
-   Kesinlikle, toplu operasyonları verimli bir şekilde idare edecek şekilde tasarlanmıştır.
-5. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   Geçici bir lisans başvurusunda bulunmayı veya mevcut lisansınızı yenilemeyi düşünün [Aspose'un satın alma portalı](https://purchase.aspose.com/buy).
+
+**Tek bir slayta birden fazla bölüm ekleyebilir miyim?**  
+Evet, bir bölümle birden fazla slaydı ilişkilendirebilirsiniz `AddSection`.
+
+**Aspose.Slides PPTX dışında hangi formatları destekliyor?**  
+PPT, ODP ve PDF gibi çeşitli formatları destekler.
+
+**Mevcut bir slaydın düzenini nasıl değiştiririm?**  
+Sunum nesnenizdeki LayoutSlide koleksiyonunu kullanarak slayt düzenlerini değiştirebilirsiniz.
+
+**Aspose.Slides'ı sunumları toplu işlemek için kullanabilir miyim?**  
+Kesinlikle, toplu operasyonları verimli bir şekilde idare edecek şekilde tasarlanmıştır.
+
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Geçici bir lisans başvurusunda bulunmayı veya mevcut lisansınızı yenilemeyi düşünün [Aspose'un satın alma portalı](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazlasını keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

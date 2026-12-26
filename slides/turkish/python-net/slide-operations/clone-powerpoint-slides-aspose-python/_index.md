@@ -128,20 +128,21 @@ Bu eğitimde, Python için Aspose.Slides kullanarak PowerPoint sunumları arası
 Bir sonraki adımı atmaya hazır mısınız? Farklı yapılandırmaları deneyin veya ek özellikleri keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/).
 
 ## SSS Bölümü
-1. **Birden fazla slaydı aynı anda klonlayabilir miyim?**
-   Evet, slaytlar arasında geçiş yapabilir ve kullanabilirsiniz `add_clone()` Her biri için.
 
-2. **Hedef sunumda zaten bir slayt varsa ne olur?**
-   Yinelenenleri programatik olarak ele almanız veya kod mantığınızı manuel olarak ayarlamanız gerekecektir.
+**Birden fazla slaydı aynı anda klonlayabilir miyim?**  
+Evet, slaytlar arasında geçiş yapabilir ve kullanabilirsiniz `add_clone()` Her biri için.
 
-3. **Klonlanmış bir slaydın ayrı ayrı öğelerine nasıl erişebilirim?**
-   Klonlamadan sonra standart Python indekslemesini kullanarak öğelere erişin.
+**Hedef sunumda zaten bir slayt varsa ne olur?**  
+Yinelenenleri programatik olarak ele almanız veya kod mantığınızı manuel olarak ayarlamanız gerekecektir.
 
-4. **Klonlanabilecek slayt sayısında bir sınırlama var mı?**
-   Belirli bir sınır yok ancak büyük sunumlarla uğraşırken performansı göz önünde bulundurun.
+**Klonlanmış bir slaydın ayrı ayrı öğelerine nasıl erişebilirim?**  
+Klonlamadan sonra standart Python indekslemesini kullanarak öğelere erişin.
 
-5. **Daha gelişmiş özellikleri nerede bulabilirim?**
-   Daha fazlasını keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/).
+**Klonlanabilecek slayt sayısında bir sınırlama var mı?**  
+Belirli bir sınır yok ancak büyük sunumlarla uğraşırken performansı göz önünde bulundurun.
+
+**Daha gelişmiş özellikleri nerede bulabilirim?**  
+Daha fazlasını keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - **Belgeleme**: [Python Belgeleri için Aspose Slaytları](https://reference.aspose.com/slides/python-net/)

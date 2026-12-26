@@ -178,16 +178,21 @@ By now, you should have a solid understanding of how to add and remove captions 
 Ready to take your skills further? Implement these techniques in your projects today!
 
 ## FAQ Section
-1. **What is the latest version of Aspose.Slides for Java?**
-   - The latest version as of this guide is 25.4, but check [Aspose releases](https://releases.aspose.com/slides/java/) for updates.
-2. **How do I handle large video files with captions in PowerPoint?**
-   - Use buffered streams and optimize file paths to manage memory effectively.
-3. **Can I add multiple caption tracks to a single VideoFrame?**
-   - Yes, Aspose.Slides supports adding multiple caption tracks to enhance content accessibility.
-4. **What formats are supported for caption files?**
-   - Primarily VTT format is used, but ensure compatibility with your presentation needs.
-5. **Is there support for different languages in captions using Aspose.Slides?**
-   - Yes, you can embed multilingual captions directly into your video frames.
+
+**What is the latest version of Aspose.Slides for Java?**  
+The latest version as of this guide is 25.4, but check [Aspose releases](https://releases.aspose.com/slides/java/) for updates.
+
+**How do I handle large video files with captions in PowerPoint?**  
+Use buffered streams and optimize file paths to manage memory effectively.
+
+**Can I add multiple caption tracks to a single VideoFrame?**  
+Yes, Aspose.Slides supports adding multiple caption tracks to enhance content accessibility.
+
+**What formats are supported for caption files?**  
+Primarily VTT format is used, but ensure compatibility with your presentation needs.
+
+**Is there support for different languages in captions using Aspose.Slides?**  
+Yes, you can embed multilingual captions directly into your video frames.
 
 ## Resources
 - [Aspose.Slides Documentation](https://docs.aspose.com/slides/java/)

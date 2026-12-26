@@ -123,16 +123,20 @@ Siap untuk mencobanya? Mulailah dengan potongan kode yang disediakan dan sesuaik
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah jenis bagan di Aspose.Slides untuk .NET?**
-   - Gunakan yang berbeda `ChartType` enum seperti `Bar`Bahasa Indonesia: `Pie`, atau `Line`.
-2. **Bagaimana jika presentasi saya gagal disimpan?**
-   - Pastikan Anda memiliki izin menulis di direktori yang Anda tentukan.
-3. **Bisakah saya menyesuaikan tampilan grafik?**
-   - Ya, Aspose.Slides memungkinkan kustomisasi warna, label, dan banyak lagi.
-4. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Slides untuk .NET?**
-   - Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/net/).
-5. **Bagaimana cara menangani kumpulan data besar dalam bagan?**
-   - Pisahkan data menjadi seri yang lebih kecil atau gunakan penyaringan data.
+**Bagaimana cara mengubah jenis bagan di Aspose.Slides untuk .NET?**  
+Gunakan yang berbeda `ChartType` enum seperti `Bar`Bahasa Indonesia: `Pie`, atau `Line`.
+
+**Bagaimana jika presentasi saya gagal disimpan?**  
+Pastikan Anda memiliki izin menulis di direktori yang Anda tentukan.
+
+**Bisakah saya menyesuaikan tampilan grafik?**  
+Ya, Aspose.Slides memungkinkan kustomisasi warna, label, dan banyak lagi.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Slides untuk .NET?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/net/).
+
+**Bagaimana cara menangani kumpulan data besar dalam bagan?**  
+Pisahkan data menjadi seri yang lebih kecil atau gunakan penyaringan data.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose Slides untuk .NET](https://reference.aspose.com/slides/net/)

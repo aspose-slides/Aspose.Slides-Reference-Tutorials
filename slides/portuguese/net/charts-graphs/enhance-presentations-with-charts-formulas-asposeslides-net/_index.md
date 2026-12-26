@@ -148,20 +148,21 @@ Para garantir um desempenho ideal:
 Ao longo deste tutorial, você aprendeu a criar apresentações do PowerPoint com gráficos e fórmulas usando o Aspose.Slides para .NET. Ao automatizar essas tarefas, você pode economizar tempo e melhorar significativamente a qualidade das suas apresentações. Considere explorar outros recursos do Aspose.Slides para liberar mais potencial em seus esforços de automação de apresentações.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores criar, editar e manipular arquivos do PowerPoint programaticamente.
 
-2. **Posso usar o Aspose.Slides com qualquer versão do .NET Framework?**
-   - Sim, ele suporta várias versões, incluindo .NET Core.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, editar e manipular arquivos do PowerPoint programaticamente.
 
-3. **Como lidar com fórmulas complexas em gráficos?**
-   - Use o `CalculateFormulas` método após definir sua fórmula para garantir cálculos precisos.
+**Posso usar o Aspose.Slides com qualquer versão do .NET Framework?**  
+Sim, ele suporta várias versões, incluindo .NET Core.
 
-4. **Qual é a melhor maneira de gerenciar memória ao usar o Aspose.Slides?**
-   - Utilizar `using` instruções para descarte automático de objetos e minimizar grandes alocações de objetos.
+**Como lidar com fórmulas complexas em gráficos?**  
+Use o `CalculateFormulas` método após definir sua fórmula para garantir cálculos precisos.
 
-5. **É possível integrar o Aspose.Slides com outros sistemas?**
-   - Sim, você pode automatizar a recuperação de dados de bancos de dados ou APIs e incorporá-los em apresentações.
+**Qual é a melhor maneira de gerenciar memória ao usar o Aspose.Slides?**  
+Utilizar `using` instruções para descarte automático de objetos e minimizar grandes alocações de objetos.
+
+**É possível integrar o Aspose.Slides com outros sistemas?**  
+Sim, você pode automatizar a recuperação de dados de bancos de dados ou APIs e incorporá-los em apresentações.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

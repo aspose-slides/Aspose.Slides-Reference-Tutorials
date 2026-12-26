@@ -184,20 +184,20 @@ Bu teknikleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Bunu yüklemek için pip kullanın `pip install aspose.slides`.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Bunu yüklemek için pip kullanın `pip install aspose.slides`.
 
-2. **Hata çubuklarını balon grafikleri dışındaki grafik türlerinde kullanabilir miyim?**
-   - Evet, Aspose.Slides tarafından desteklenen çeşitli grafik türlerine hata çubukları uygulayabilirsiniz.
+**Hata çubuklarını balon grafikleri dışındaki grafik türlerinde kullanabilir miyim?**  
+Evet, Aspose.Slides tarafından desteklenen çeşitli grafik türlerine hata çubukları uygulayabilirsiniz.
 
-3. **Sabit ve yüzdelik hata çubukları arasındaki fark nedir?**
-   - Sabit değerler sabit bir hata payı sağlarken, yüzdeler veri noktalarına göre ölçeklenir.
+**Sabit ve yüzdelik hata çubukları arasındaki fark nedir?**  
+Sabit değerler sabit bir hata payı sağlarken, yüzdeler veri noktalarına göre ölçeklenir.
 
-4. **Her seriye ekleyebileceğim hata çubuğu sayısında bir sınırlama var mı?**
-   - Genellikle her seri için hem X ekseni hem de Y ekseni hata çubuklarını yapılandırabilirsiniz.
+**Her seriye ekleyebileceğim hata çubuğu sayısında bir sınırlama var mı?**  
+Genellikle her seri için hem X ekseni hem de Y ekseni hata çubuklarını yapılandırabilirsiniz.
 
-5. **Sunum kaydedilirken oluşan hataları nasıl çözebilirim?**
-   - Çıktı dizininin mevcut olduğundan emin olun ve yaygın kaydetme sorunlarından kaçınmak için dosya izinlerini kontrol edin.
+**Sunum kaydedilirken oluşan hataları nasıl çözebilirim?**  
+Çıktı dizininin mevcut olduğundan emin olun ve yaygın kaydetme sorunlarından kaçınmak için dosya izinlerini kontrol edin.
 
 ## Kaynaklar
 

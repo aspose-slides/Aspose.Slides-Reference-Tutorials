@@ -164,16 +164,20 @@ Anda kini telah mempelajari cara mengekstrak file yang disematkan dari presentas
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengekstrak beberapa jenis file dari presentasi PowerPoint?**
-   - Ya, Aspose.Slides mendukung ekstraksi berbagai jenis file yang disimpan sebagai objek OLE.
-2. **Apa yang harus saya lakukan jika saya menemukan kesalahan saat mengekstrak file?**
-   - Periksa pesan kesalahan untuk mencari petunjuk dan pastikan jalur dan izin Anda telah ditetapkan dengan benar.
-3. **Bagaimana saya dapat menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk memproses slide secara bertahap untuk mengelola penggunaan memori secara efektif.
-4. **Apakah ada batasan jumlah objek OLE yang dapat saya ekstrak?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan kompleksitas presentasi dan sumber daya sistem.
-5. **Bisakah metode ini diintegrasikan dengan sistem lain?**
-   - Ya, Anda dapat mengotomatiskan ekstraksi file sebagai bagian dari alur kerja yang lebih besar yang melibatkan basis data atau solusi penyimpanan cloud.
+**Bisakah saya mengekstrak beberapa jenis file dari presentasi PowerPoint?**  
+Ya, Aspose.Slides mendukung ekstraksi berbagai jenis file yang disimpan sebagai objek OLE.
+
+**Apa yang harus saya lakukan jika saya menemukan kesalahan saat mengekstrak file?**  
+Periksa pesan kesalahan untuk mencari petunjuk dan pastikan jalur dan izin Anda telah ditetapkan dengan benar.
+
+**Bagaimana saya dapat menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk memproses slide secara bertahap untuk mengelola penggunaan memori secara efektif.
+
+**Apakah ada batasan jumlah objek OLE yang dapat saya ekstrak?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan kompleksitas presentasi dan sumber daya sistem.
+
+**Bisakah metode ini diintegrasikan dengan sistem lain?**  
+Ya, Anda dapat mengotomatiskan ekstraksi file sebagai bagian dari alur kerja yang lebih besar yang melibatkan basis data atau solusi penyimpanan cloud.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -143,20 +143,21 @@ Rijen en kolommen in grafieken omwisselen met **Aspose.Slides voor Java** is een
 Ontdek meer functies van Aspose.Slides, zoals het toevoegen van animaties of het aanpassen van grafiekstijlen, om uw presentaties verder te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**
-   - Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) en volg de instructies om er een aan te vragen.
-   
-2. **Kan deze methode worden gebruikt met andere grafiektypen?**
-   - Ja, u kunt een vergelijkbare logica toepassen op andere grafiektypen die door Aspose.Slides worden ondersteund.
 
-3. **Wat als mijn gegevensbron geen PowerPoint-bestand is?**
-   - U kunt uw gegevens eerst in een presentatieformaat maken of importeren voordat u deze methoden toepast.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**  
+Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) en volg de instructies om er een aan te vragen.
 
-4. **Is er ondersteuning voor Java-versies ouder dan JDK 16?**
-   - Controleer de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor compatibiliteitsdetails.
+**Kan deze methode worden gebruikt met andere grafiektypen?**  
+Ja, u kunt een vergelijkbare logica toepassen op andere grafiektypen die door Aspose.Slides worden ondersteund.
 
-5. **Hoe los ik problemen met Aspose.Slides op?**
-   - Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) of raadpleeg de officiële documentatie voor begeleiding.
+**Wat als mijn gegevensbron geen PowerPoint-bestand is?**  
+U kunt uw gegevens eerst in een presentatieformaat maken of importeren voordat u deze methoden toepast.
+
+**Is er ondersteuning voor Java-versies ouder dan JDK 16?**  
+Controleer de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor compatibiliteitsdetails.
+
+**Hoe los ik problemen met Aspose.Slides op?**  
+Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) of raadpleeg de officiële documentatie voor begeleiding.
 
 ## Bronnen
 - Documentatie: [Aspose.Slides Java API-referentie](https://reference.aspose.com/slides/java/)

@@ -132,20 +132,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để bắt đầu.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để bắt đầu.
 
-2. **Giấy phép tạm thời là gì và tôi có thể xin giấy phép này như thế nào?**
-   - Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng mà không có hạn chế. Áp dụng thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/).
+**Giấy phép tạm thời là gì và tôi có thể xin giấy phép này như thế nào?**  
+Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng mà không có hạn chế. Áp dụng thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Tôi có thể trích xuất tọa độ từ nhiều slide không?**
-   - Vâng, lặp lại `presentation.slides` để xử lý từng slide riêng lẻ.
+**Tôi có thể trích xuất tọa độ từ nhiều slide không?**  
+Vâng, lặp lại `presentation.slides` để xử lý từng slide riêng lẻ.
 
-4. **Nếu chỉ mục hình dạng văn bản của tôi không chính xác thì sao?**
-   - Kiểm tra lại cấu trúc bài thuyết trình của bạn và điều chỉnh các chỉ số cho phù hợp.
+**Nếu chỉ mục hình dạng văn bản của tôi không chính xác thì sao?**  
+Kiểm tra lại cấu trúc bài thuyết trình của bạn và điều chỉnh các chỉ số cho phù hợp.
 
-5. **Có bất kỳ hạn chế nào khi trích xuất tọa độ bằng Aspose.Slides không?**
-   - Mặc dù mạnh mẽ, hãy đảm bảo bạn có giấy phép hợp lệ để sử dụng đầy đủ chức năng sau thời gian dùng thử.
+**Có bất kỳ hạn chế nào khi trích xuất tọa độ bằng Aspose.Slides không?**  
+Mặc dù mạnh mẽ, hãy đảm bảo bạn có giấy phép hợp lệ để sử dụng đầy đủ chức năng sau thời gian dùng thử.
 
 ## Tài nguyên
 

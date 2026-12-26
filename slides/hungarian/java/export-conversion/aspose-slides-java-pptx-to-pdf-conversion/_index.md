@@ -127,16 +127,21 @@ Fedezze fel az Aspose.Slides további funkcióit, például a diák manipulálá
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a következő projektedben, és oszd meg a tapasztalataidat!
 
 ## GYIK szekció
-1. **Hogyan kezdjem el használni az Aspose.Slides Java-t?**
-   - Kezd azzal, hogy a könyvtárat függőségként állítod be a Java projektedben.
-2. **Átalakíthatom a prezentációkat PDF-től eltérő formátumba?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például képeket és különböző dokumentumtípusokat.
-3. **Milyen gyakori problémák merülhetnek fel PDF-be konvertáláskor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a könyvtárakra vonatkozó nem megfelelő jogosultságok.
-4. **Lehetséges egyszerre több prezentációt kötegelt konvertálás?**
-   - Természetesen! Végigmehetsz egy prezentációkból álló könyvtáron, és mindegyikre alkalmazhatod a konvertálási folyamatot.
-5. **Hogyan biztosíthatom, hogy a konvertált PDF-jeim megőrizzék minőségüket?**
-   - Győződjön meg róla, hogy a forrásprezentációi jól formázottak, és használja az Aspose.Slides által biztosított megfelelő mentési beállításokat.
+
+**Hogyan kezdjem el használni az Aspose.Slides Java-t?**  
+Kezd azzal, hogy a könyvtárat függőségként állítod be a Java projektedben.
+
+**Átalakíthatom a prezentációkat PDF-től eltérő formátumba?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például képeket és különböző dokumentumtípusokat.
+
+**Milyen gyakori problémák merülhetnek fel PDF-be konvertáláskor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a könyvtárakra vonatkozó nem megfelelő jogosultságok.
+
+**Lehetséges egyszerre több prezentációt kötegelt konvertálás?**  
+Természetesen! Végigmehetsz egy prezentációkból álló könyvtáron, és mindegyikre alkalmazhatod a konvertálási folyamatot.
+
+**Hogyan biztosíthatom, hogy a konvertált PDF-jeim megőrizzék minőségüket?**  
+Győződjön meg róla, hogy a forrásprezentációi jól formázottak, és használja az Aspose.Slides által biztosított megfelelő mentési beállításokat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

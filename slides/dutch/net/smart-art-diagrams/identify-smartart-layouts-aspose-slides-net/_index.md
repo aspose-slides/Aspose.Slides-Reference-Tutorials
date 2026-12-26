@@ -146,20 +146,20 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de uitgeb
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden van de bibliotheek te evalueren.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden van de bibliotheek te evalueren.
 
-2. **Hoe ga ik om met verschillende SmartArt-indelingen?**
-   - Gebruik voorwaardelijke controles op `smartArt.Layout` om verschillende lay-outtypen dienovereenkomstig te verwerken.
+**Hoe ga ik om met verschillende SmartArt-indelingen?**  
+Gebruik voorwaardelijke controles op `smartArt.Layout` om verschillende lay-outtypen dienovereenkomstig te verwerken.
 
-3. **Wat moet ik doen als mijn presentatie niet laadt?**
-   - Controleer of het bestandspad correct is en of er problemen zijn met de toegangsrechten.
+**Wat moet ik doen als mijn presentatie niet laadt?**  
+Controleer of het bestandspad correct is en of er problemen zijn met de toegangsrechten.
 
-4. **Is Aspose.Slides compatibel met alle versies van PowerPoint?**
-   - Er is ondersteuning voor een groot aantal PowerPoint-formaten, maar controleer altijd de compatibiliteit met de nieuwste versie.
+**Is Aspose.Slides compatibel met alle versies van PowerPoint?**  
+Er is ondersteuning voor een groot aantal PowerPoint-formaten, maar controleer altijd de compatibiliteit met de nieuwste versie.
 
-5. **Hoe optimaliseer ik de prestaties bij het verwerken van grote bestanden?**
-   - Concentreer u op de noodzakelijke dia's en vormen, beheer bronnen zorgvuldig en overweeg asynchrone bewerkingen.
+**Hoe optimaliseer ik de prestaties bij het verwerken van grote bestanden?**  
+Concentreer u op de noodzakelijke dia's en vormen, beheer bronnen zorgvuldig en overweeg asynchrone bewerkingen.
 
 ## Bronnen
 

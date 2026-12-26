@@ -108,16 +108,22 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Slides:
 Je hebt nu geleerd hoe je PowerPoint-dia's exporteert als SVG-bestanden met Aspose.Slides voor Python. Deze functionaliteit verbetert de manier waarop je informatie deelt en presenteert in schaalbare formaten op verschillende platforms. Probeer deze oplossing in een van je eigen projecten of ontdek andere functies van Aspose.Slides om de mogelijkheden ervan verder te benutten.
 Klaar om je vaardigheden verder te ontwikkelen? Duik in de aanvullende documentatie, experimenteer met geavanceerdere functies of neem contact op voor ondersteuning via de [Aspose-forum](https://forum.aspose.com/c/slides/11).
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een bibliotheek met veel functies waarmee ontwikkelaars PowerPoint-bestanden programmatisch kunnen bewerken.
-2. **Kan ik meerdere dia's tegelijk exporteren?**
-   - Ja, herhaal `pres.slides` en bel `save_slide_as_svg()` voor elke dia.
-3. **Welke bestandsformaten ondersteunt Aspose.Slides?**
-   - Het ondersteunt verschillende presentatieformaten, waaronder PPTX, PDF, PNG, JPEG, enz.
-4. **Moet ik een licentie aanschaffen voor productiegebruik?**
-   - Ja, na evaluatie is het noodzakelijk om een licentie aan te schaffen om alle functies zonder beperkingen te kunnen gebruiken.
-5. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Verwerk dia's in batches en zorg voor een goed beheer van bronnen door bestanden snel te sluiten.
+
+**Wat is Aspose.Slides?**  
+Een bibliotheek met veel functies waarmee ontwikkelaars PowerPoint-bestanden programmatisch kunnen bewerken.
+
+**Kan ik meerdere dia's tegelijk exporteren?**  
+Ja, herhaal `pres.slides` en bel `save_slide_as_svg()` voor elke dia.
+
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Het ondersteunt verschillende presentatieformaten, waaronder PPTX, PDF, PNG, JPEG, enz.
+
+**Moet ik een licentie aanschaffen voor productiegebruik?**  
+Ja, na evaluatie is het noodzakelijk om een licentie aan te schaffen om alle functies zonder beperkingen te kunnen gebruiken.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Verwerk dia's in batches en zorg voor een goed beheer van bronnen door bestanden snel te sluiten.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides voor Python](https://releases.aspose.com/slides/python-net/)

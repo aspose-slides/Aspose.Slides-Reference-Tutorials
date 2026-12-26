@@ -156,16 +156,21 @@ Bây giờ bạn đã biết cách cải thiện bài thuyết trình PowerPoint
 **Các bước tiếp theo**: Hãy thử tích hợp các kỹ năng mới của bạn với một dự án lớn hơn, chẳng hạn như tạo báo cáo tự động hoặc mẫu trình bày tùy chỉnh. Nếu bạn có bất kỳ câu hỏi nào, hãy tham khảo phần Câu hỏi thường gặp bên dưới.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Đây là một thư viện toàn diện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình bằng Java.
-2. **Tôi phải xử lý các vấn đề cấp phép với Aspose.Slides như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Tôi có thể thêm hình dạng khác ngoài đường thẳng không?**
-   - Có, bạn có thể sử dụng nhiều loại `ShapeType` hằng số để thêm các hình dạng khác nhau như hình chữ nhật, hình elip, v.v.
-4. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo thư mục của bạn tồn tại hoặc xử lý các ngoại lệ liên quan đến hoạt động tệp bằng cách sử dụng `DirectoryManagement` tiếp cận.
-5. **Làm thế nào để cập nhật Aspose.Slides cho Java?**
-   - Tải xuống phiên bản mới nhất từ [trang phát hành](https://releases.aspose.com/slides/java/) và cập nhật các phụ thuộc của dự án cho phù hợp.
+
+**Aspose.Slides for Java là gì?**  
+Đây là một thư viện toàn diện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình bằng Java.
+
+**Tôi phải xử lý các vấn đề cấp phép với Aspose.Slides như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Tôi có thể thêm hình dạng khác ngoài đường thẳng không?**  
+Có, bạn có thể sử dụng nhiều loại `ShapeType` hằng số để thêm các hình dạng khác nhau như hình chữ nhật, hình elip, v.v.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Đảm bảo thư mục của bạn tồn tại hoặc xử lý các ngoại lệ liên quan đến hoạt động tệp bằng cách sử dụng `DirectoryManagement` tiếp cận.
+
+**Làm thế nào để cập nhật Aspose.Slides cho Java?**  
+Tải xuống phiên bản mới nhất từ [trang phát hành](https://releases.aspose.com/slides/java/) và cập nhật các phụ thuộc của dự án cho phù hợp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose Slides](https://reference.aspose.com/slides/java/)

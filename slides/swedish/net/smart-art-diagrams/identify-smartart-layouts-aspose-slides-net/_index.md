@@ -146,20 +146,20 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att dyka ner i
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod för att utvärdera bibliotekets möjligheter.
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod för att utvärdera bibliotekets möjligheter.
 
-2. **Hur hanterar jag olika SmartArt-layouter?**
-   - Använd villkorliga kontroller på `smartArt.Layout` att bearbeta olika layouttyper därefter.
+**Hur hanterar jag olika SmartArt-layouter?**  
+Använd villkorliga kontroller på `smartArt.Layout` att bearbeta olika layouttyper därefter.
 
-3. **Vad ska jag göra om min presentation inte laddas?**
-   - Kontrollera att din filsökväg är korrekt och kontrollera om det finns problem med åtkomstbehörigheter.
+**Vad ska jag göra om min presentation inte laddas?**  
+Kontrollera att din filsökväg är korrekt och kontrollera om det finns problem med åtkomstbehörigheter.
 
-4. **Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**
-   - Den stöder en mängd olika PowerPoint-format, men kontrollera alltid kompatibiliteten med den senaste versionen.
+**Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**  
+Den stöder en mängd olika PowerPoint-format, men kontrollera alltid kompatibiliteten med den senaste versionen.
 
-5. **Hur optimerar jag prestandan vid bearbetning av stora filer?**
-   - Fokusera på nödvändiga bilder och former, hantera resurser noggrant och överväg asynkrona operationer.
+**Hur optimerar jag prestandan vid bearbetning av stora filer?**  
+Fokusera på nödvändiga bilder och former, hantera resurser noggrant och överväg asynkrona operationer.
 
 ## Resurser
 

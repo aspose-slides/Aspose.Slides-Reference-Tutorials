@@ -165,13 +165,18 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Java Aspo
 **Langkah Berikutnya:** Jelajahi fitur tambahan Aspose.Slides seperti manipulasi slide atau penambahan elemen multimedia untuk menyempurnakan presentasi Anda lebih jauh.
 
 ## Bagian FAQ
-1. **Apa keuntungan menggunakan font tertanam dalam presentasi?**
-   - Memastikan konsistensi visual dan mencegah masalah penggantian font.
-2. **Dapatkah saya menggunakan metode ini dengan versi PowerPoint yang lebih lama?**
-   - Ya, selama mereka mendukung font tertanam.
-3. **Bagaimana cara menangani font yang tidak tersedia pada sistem saya?**
-   - Sematkan font menggunakan Aspose.Slides untuk memasukkannya ke dalam berkas presentasi Anda.
-4. **Apa dampaknya pada ukuran file saat menyematkan font?**
-   - Ukuran file mungkin bertambah, jadi masukkan hanya karakter dan font yang diperlukan.
-5. **Apakah mungkin untuk mengotomatisasi manajemen font di beberapa presentasi?**
-   - Ya, dengan mengintegrasikan kode ini ke dalam skrip pemrosesan batch atau aplikasi.
+
+**Apa keuntungan menggunakan font tertanam dalam presentasi?**  
+Memastikan konsistensi visual dan mencegah masalah penggantian font.
+
+**Dapatkah saya menggunakan metode ini dengan versi PowerPoint yang lebih lama?**  
+Ya, selama mereka mendukung font tertanam.
+
+**Bagaimana cara menangani font yang tidak tersedia pada sistem saya?**  
+Sematkan font menggunakan Aspose.Slides untuk memasukkannya ke dalam berkas presentasi Anda.
+
+**Apa dampaknya pada ukuran file saat menyematkan font?**  
+Ukuran file mungkin bertambah, jadi masukkan hanya karakter dan font yang diperlukan.
+
+**Apakah mungkin untuk mengotomatisasi manajemen font di beberapa presentasi?**  
+Ya, dengan mengintegrasikan kode ini ke dalam skrip pemrosesan batch atau aplikasi.

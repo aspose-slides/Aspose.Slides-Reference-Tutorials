@@ -123,20 +123,20 @@ Jelajahi lebih jauh dengan menyesuaikan PdfOptions dan bereksperimen dengan fitu
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi file PPTX ke PDF tanpa menyertakan slide tersembunyi?**
-   - Ya, sudah diatur `ShowHiddenSlides` ke false atau hilangkan konfigurasi jika Anda tidak memerlukan slide tersembunyi dalam output Anda.
+**Bisakah saya mengonversi file PPTX ke PDF tanpa menyertakan slide tersembunyi?**  
+Ya, sudah diatur `ShowHiddenSlides` ke false atau hilangkan konfigurasi jika Anda tidak memerlukan slide tersembunyi dalam output Anda.
 
-2. **Apa yang harus saya lakukan bila lisensi saya tidak berfungsi?**
-   - Periksa jalur berkas lisensi Anda dan pastikan jalur tersebut direferensikan dengan benar dalam proyek Anda.
+**Apa yang harus saya lakukan bila lisensi saya tidak berfungsi?**  
+Periksa jalur berkas lisensi Anda dan pastikan jalur tersebut direferensikan dengan benar dalam proyek Anda.
 
-3. **Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan aplikasi lain?**
-   - Gunakan API-nya untuk mengotomatiskan tugas pemrosesan dokumen, memungkinkan integrasi yang mulus dengan sistem seperti SharePoint atau aplikasi web khusus.
+**Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan aplikasi lain?**  
+Gunakan API-nya untuk mengotomatiskan tugas pemrosesan dokumen, memungkinkan integrasi yang mulus dengan sistem seperti SharePoint atau aplikasi web khusus.
 
-4. **Apakah ada batasan jumlah slide yang dapat dikonversi sekaligus?**
-   - Secara umum, tidak; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas slide.
+**Apakah ada batasan jumlah slide yang dapat dikonversi sekaligus?**  
+Secara umum, tidak; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas slide.
 
-5. **Dapatkah saya menggunakan Aspose.Slides untuk memproses beberapa presentasi secara batch?**
-   - Tentu saja! Ulangi semua file Anda dan terapkan logika konversi sesuai kebutuhan untuk menangani beberapa presentasi secara efisien.
+**Dapatkah saya menggunakan Aspose.Slides untuk memproses beberapa presentasi secara batch?**  
+Tentu saja! Ulangi semua file Anda dan terapkan logika konversi sesuai kebutuhan untuk menangani beberapa presentasi secara efisien.
 
 ## Sumber daya
 

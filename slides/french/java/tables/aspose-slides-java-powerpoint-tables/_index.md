@@ -181,14 +181,17 @@ Expérimentez différents styles et mises en page de tableaux, intégrez des gra
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque pour créer, modifier et convertir des présentations par programmation en Java.
-2. **Comment installer Aspose.Slides à l'aide de Maven ?**
-   - Ajoutez l'extrait de dépendance donné à votre `pom.xml`.
-3. **Puis-je changer les couleurs des bordures autres que le rouge ?**
-   - Oui, utilisez `setColor()` avec n'importe quelle valeur de couleur souhaitée.
-4. **Quelles sont les utilisations courantes de la fusion de cellules dans un tableau ?**
-   - La fusion de cellules est utile pour créer des en-têtes ou combiner des informations sur plusieurs colonnes/lignes.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque pour créer, modifier et convertir des présentations par programmation en Java.
+
+**Comment installer Aspose.Slides à l'aide de Maven ?**  
+Ajoutez l'extrait de dépendance donné à votre `pom.xml`.
+
+**Puis-je changer les couleurs des bordures autres que le rouge ?**  
+Oui, utilisez `setColor()` avec n'importe quelle valeur de couleur souhaitée.
+
+**Quelles sont les utilisations courantes de la fusion de cellules dans un tableau ?**  
+La fusion de cellules est utile pour créer des en-têtes ou combiner des informations sur plusieurs colonnes/lignes.
 
 ## Recommandations de mots clés
 - « Aspose.Slides pour Java »

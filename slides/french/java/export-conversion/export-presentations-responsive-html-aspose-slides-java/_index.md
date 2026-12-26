@@ -146,20 +146,20 @@ Pour améliorer davantage votre implémentation, explorez les options de personn
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante qui vous permet de manipuler et de convertir des fichiers PowerPoint dans des applications Java.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante qui vous permet de manipuler et de convertir des fichiers PowerPoint dans des applications Java.
 
-2. **Comment rendre mon HTML exporté réactif ?**
-   - En définissant `setSvgResponsiveLayout(true)` dans votre `HtmlOptions` objet, garantissant que les éléments SVG s'adaptent à différents appareils.
+**Comment rendre mon HTML exporté réactif ?**  
+En définissant `setSvgResponsiveLayout(true)` dans votre `HtmlOptions` objet, garantissant que les éléments SVG s'adaptent à différents appareils.
 
-3. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour un accès complet aux fonctionnalités.
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour un accès complet aux fonctionnalités.
 
-4. **Quelle est la meilleure façon de gérer les ressources en Java lors de l’utilisation d’Aspose.Slides ?**
-   - Jetez toujours `Presentation` objets après utilisation pour libérer les ressources système.
+**Quelle est la meilleure façon de gérer les ressources en Java lors de l’utilisation d’Aspose.Slides ?**  
+Jetez toujours `Presentation` objets après utilisation pour libérer les ressources système.
 
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez les fichiers multimédias, envisagez de les diviser en plusieurs exportations HTML et tirez parti de pratiques efficaces de gestion de la mémoire.
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez les fichiers multimédias, envisagez de les diviser en plusieurs exportations HTML et tirez parti de pratiques efficaces de gestion de la mémoire.
 
 ## Ressources
 

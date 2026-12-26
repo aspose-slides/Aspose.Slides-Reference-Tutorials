@@ -154,16 +154,22 @@ Door deze handleiding te volgen, hebt u geleerd hoe u het maken en aanpassen van
 Ontdek meer grafiektypen en geavanceerde functies in de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).
 Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze oplossingen in uw projecten!
 ## FAQ-sectie
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Slides met Java?**
-   - Een werkende Java-ontwikkelomgeving en Maven- of Gradle-installatie.
-2. **Hoe voeg ik aangepaste vormen toe rond datapunten?**
-   - Gebruik voorwaardelijke logica om te bepalen wanneer en waar vormen moeten worden geplaatst op basis van gegevenswaarden.
-3. **Kan ik andere grafiektypen aanpassen met Aspose.Slides?**
-   - Ja, verken verschillende `ChartType` opties voor uiteenlopende presentatiebehoeften.
-4. **Wat als mijn grafieken er niet uitzien zoals verwacht?**
-   - Valideer de lay-out met `chart.validateChartLayout()` om problemen op te lossen.
-5. **Hoe beheer ik efficiënt grote presentaties?**
-   - Gooi objecten op de juiste manier weg en denk na over het optimaliseren van gegevens voordat u de grafiek maakt.
+
+**Wat zijn de vereisten voor het gebruik van Aspose.Slides met Java?**  
+Een werkende Java-ontwikkelomgeving en Maven- of Gradle-installatie.
+
+**Hoe voeg ik aangepaste vormen toe rond datapunten?**  
+Gebruik voorwaardelijke logica om te bepalen wanneer en waar vormen moeten worden geplaatst op basis van gegevenswaarden.
+
+**Kan ik andere grafiektypen aanpassen met Aspose.Slides?**  
+Ja, verken verschillende `ChartType` opties voor uiteenlopende presentatiebehoeften.
+
+**Wat als mijn grafieken er niet uitzien zoals verwacht?**  
+Valideer de lay-out met `chart.validateChartLayout()` om problemen op te lossen.
+
+**Hoe beheer ik efficiënt grote presentaties?**  
+Gooi objecten op de juiste manier weg en denk na over het optimaliseren van gegevens voordat u de grafiek maakt.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)

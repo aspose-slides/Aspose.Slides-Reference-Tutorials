@@ -117,16 +117,21 @@ Menetapkan unit tampilan sumbu bagan menggunakan Aspose.Slides meningkatkan keje
 Bereksperimenlah dengan berbagai jenis dan konfigurasi bagan untuk lebih meningkatkan keterampilan presentasi Anda. Pertimbangkan untuk mengintegrasikan fitur-fitur ini ke dalam alur kerja pembuatan laporan otomatis demi efisiensi tambahan.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan satuan lain selain jutaan?**
-   - Ya, Aspose.Slides mendukung berbagai unit tampilan seperti ribuan atau miliaran.
-2. **Bagaimana cara mengintegrasikan fitur ini dengan proyek yang ada?**
-   - Impor `aspose.slides` modul dan ikuti langkah serupa untuk menambahkan bagan ke slide Anda secara terprogram.
-3. **Bagaimana jika instalasi saya gagal?**
-   - Pastikan Python dan pip terinstal dengan benar, lalu coba instal Aspose.Slides lagi.
-4. **Dapatkah saya menerapkan fitur ini ke bagan yang ada dalam presentasi?**
-   - Ya, Anda dapat membuka presentasi yang ada dan mengubah bagannya sesuai kebutuhan.
-5. **Apakah ada batasan jumlah slide atau bagan?**
-   - Tidak ada batasan khusus, tetapi kinerja dapat bervariasi dengan presentasi yang sangat besar.
+
+**Bisakah saya menggunakan satuan lain selain jutaan?**  
+Ya, Aspose.Slides mendukung berbagai unit tampilan seperti ribuan atau miliaran.
+
+**Bagaimana cara mengintegrasikan fitur ini dengan proyek yang ada?**  
+Impor `aspose.slides` modul dan ikuti langkah serupa untuk menambahkan bagan ke slide Anda secara terprogram.
+
+**Bagaimana jika instalasi saya gagal?**  
+Pastikan Python dan pip terinstal dengan benar, lalu coba instal Aspose.Slides lagi.
+
+**Dapatkah saya menerapkan fitur ini ke bagan yang ada dalam presentasi?**  
+Ya, Anda dapat membuka presentasi yang ada dan mengubah bagannya sesuai kebutuhan.
+
+**Apakah ada batasan jumlah slide atau bagan?**  
+Tidak ada batasan khusus, tetapi kinerja dapat bervariasi dengan presentasi yang sangat besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

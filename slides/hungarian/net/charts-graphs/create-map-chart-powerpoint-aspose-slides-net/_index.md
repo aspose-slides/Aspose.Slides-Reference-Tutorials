@@ -133,16 +133,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre interaktív té
 Készen állsz, hogy prezentációidat a következő szintre emeld? Kezdj el térképdiagramokat használni még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides for .NET-et?**
-   - Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Ingyenes próbaverzióval kezdheted, hogy kiértékeld a funkcióit.
-3. **Hogyan adhatok hozzá adatpontokat egy térképdiagramhoz?**
-   - Használd ki a `ChartDataWorkbook` objektum adatpontok földrajzi entitásokhoz társításához a sorozatban.
-4. **Milyen gyakori problémák merülhetnek fel diagramok készítésekor?**
-   - Győződjön meg arról, hogy pontos adatokkal rendelkezik, és ellenőrizze a kódjában a hiányzó hivatkozásokat vagy a helytelen konfigurációkat.
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és API-referenciákért.
+
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Ingyenes próbaverzióval kezdheted, hogy kiértékeld a funkcióit.
+
+**Hogyan adhatok hozzá adatpontokat egy térképdiagramhoz?**  
+Használd ki a `ChartDataWorkbook` objektum adatpontok földrajzi entitásokhoz társításához a sorozatban.
+
+**Milyen gyakori problémák merülhetnek fel diagramok készítésekor?**  
+Győződjön meg arról, hogy pontos adatokkal rendelkezik, és ellenőrizze a kódjában a hiányzó hivatkozásokat vagy a helytelen konfigurációkat.
+
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/slides/net/

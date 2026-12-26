@@ -132,20 +132,20 @@ Ready to implement this solution in your projects? Try it out today!
 
 ## FAQ Section
 
-1. **What is a master slide?**
-   - A master slide serves as a template for all slides within a presentation, defining common elements like fonts and backgrounds.
+**What is a master slide?**  
+A master slide serves as a template for all slides within a presentation, defining common elements like fonts and backgrounds.
 
-2. **How do I handle large presentations efficiently with Aspose.Slides?**
-   - Use batch processing and ensure adequate system memory to manage large files effectively.
+**How do I handle large presentations efficiently with Aspose.Slides?**  
+Use batch processing and ensure adequate system memory to manage large files effectively.
 
-3. **Can I compare slides other than the master slide?**
-   - Yes, you can modify the script to compare regular slides by accessing `presentation1.slides` instead of `masters`.
+**Can I compare slides other than the master slide?**  
+Yes, you can modify the script to compare regular slides by accessing `presentation1.slides` instead of `masters`.
 
-4. **What should I do if my license file is not recognized?**
-   - Ensure the path to your license file in the code is correct and that it's placed in a secure directory.
+**What should I do if my license file is not recognized?**  
+Ensure the path to your license file in the code is correct and that it's placed in a secure directory.
 
-5. **Is Aspose.Slides compatible with all versions of Python?**
-   - It works best with Python 3.6 or newer, but compatibility can vary; always check the latest documentation for details.
+**Is Aspose.Slides compatible with all versions of Python?**  
+It works best with Python 3.6 or newer, but compatibility can vary; always check the latest documentation for details.
 
 ## Resources
 

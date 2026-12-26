@@ -125,16 +125,21 @@ Megtanultad, hogyan kérhetsz le és jeleníthetsz meg hatékony kéttónusú sz
 - Fontolja meg a prezentációk létrehozásának automatizálását rendszeres jelentésekhez vagy frissítésekhez.
 
 ## GYIK szekció
-1. **Hogyan kezdjem el használni az Aspose.Slides-t?**
-   - Telepítsd pip-en keresztül és fedezd fel a [dokumentáció](https://reference.aspose.com/slides/python-net/) egy átfogó útmutatóért.
-2. **Használhatok kéttónusú effekteket minden diatípuson?**
-   - A kéttónusú effektek olyan diákra alkalmazhatók, amelyek háttérképei képkitöltési formátumban vannak beállítva.
-3. **Mi van, ha a prezentációm nem jeleníti meg megfelelően a színeket?**
-   - Győződjön meg arról, hogy a prezentációs fájl megfelelően van formázva, és támogatja a szükséges funkciókat.
-4. **Hogyan hosszabbíthatom meg az ingyenes próbalicencet?**
-   - Fontolja meg egy ideiglenes vagy teljes licenc megvásárlását hosszabb használatra.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért és szakértői tanácsért.
+
+**Hogyan kezdjem el használni az Aspose.Slides-t?**  
+Telepítsd pip-en keresztül és fedezd fel a [dokumentáció](https://reference.aspose.com/slides/python-net/) egy átfogó útmutatóért.
+
+**Használhatok kéttónusú effekteket minden diatípuson?**  
+A kéttónusú effektek olyan diákra alkalmazhatók, amelyek háttérképei képkitöltési formátumban vannak beállítva.
+
+**Mi van, ha a prezentációm nem jeleníti meg megfelelően a színeket?**  
+Győződjön meg arról, hogy a prezentációs fájl megfelelően van formázva, és támogatja a szükséges funkciókat.
+
+**Hogyan hosszabbíthatom meg az ingyenes próbalicencet?**  
+Fontolja meg egy ideiglenes vagy teljes licenc megvásárlását hosszabb használatra.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért és szakértői tanácsért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

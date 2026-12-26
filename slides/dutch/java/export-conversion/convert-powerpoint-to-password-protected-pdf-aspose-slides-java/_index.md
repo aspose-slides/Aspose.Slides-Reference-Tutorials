@@ -100,16 +100,21 @@ Je hebt geleerd hoe je PowerPoint-presentaties kunt converteren naar wachtwoordb
 Ontdek de verdere functionaliteiten van Aspose.Slides voor Java, zoals diamanipulatie en geavanceerde conversies. Experimenteer met de configuraties die het beste bij uw behoeften passen.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met licentievalidatiefouten in Aspose.Slides?**
-   - Zorg ervoor dat het licentiebestand correct is geplaatst en geladen met behulp van `License.setLicense()` bij aanvang van de toepassing.
-2. **Kan ik meerdere PPTX-bestanden tegelijk naar PDF converteren?**
-   - Ja, u kunt een map met PPTX-bestanden doorlopen en deze conversielogica bij elke iteratie toepassen.
-3. **Wat zijn veelvoorkomende problemen bij het opslaan van PDF's met Aspose.Slides?**
-   - Problemen zijn onder andere onjuiste bestandspaden of geheugenlekken van onbeheerde bronnen. Controleer altijd de paden en gebruik `presentation.dispose()` op passende wijze.
-4. **Is het mogelijk om verschillende wachtwoorden in te stellen voor delen van de PDF?**
-   - Aspose.Slides ondersteunt geen sectiespecifieke wachtwoorden, maar u kunt presentaties indien nodig opsplitsen in afzonderlijke bestanden met verschillende wachtwoorden.
-5. **Hoe kan ik de kwaliteit of compressie van de PDF-uitvoer aanpassen?**
-   - Gebruik `pdfOptions.setJpegQuality()` om de beeldkwaliteit in de PDF te regelen en andere opties te verkennen `PdfOptions` voor extra instellingen.
+
+**Hoe ga ik om met licentievalidatiefouten in Aspose.Slides?**  
+Zorg ervoor dat het licentiebestand correct is geplaatst en geladen met behulp van `License.setLicense()` bij aanvang van de toepassing.
+
+**Kan ik meerdere PPTX-bestanden tegelijk naar PDF converteren?**  
+Ja, u kunt een map met PPTX-bestanden doorlopen en deze conversielogica bij elke iteratie toepassen.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van PDF's met Aspose.Slides?**  
+Problemen zijn onder andere onjuiste bestandspaden of geheugenlekken van onbeheerde bronnen. Controleer altijd de paden en gebruik `presentation.dispose()` op passende wijze.
+
+**Is het mogelijk om verschillende wachtwoorden in te stellen voor delen van de PDF?**  
+Aspose.Slides ondersteunt geen sectiespecifieke wachtwoorden, maar u kunt presentaties indien nodig opsplitsen in afzonderlijke bestanden met verschillende wachtwoorden.
+
+**Hoe kan ik de kwaliteit of compressie van de PDF-uitvoer aanpassen?**  
+Gebruik `pdfOptions.setJpegQuality()` om de beeldkwaliteit in de PDF te regelen en andere opties te verkennen `PdfOptions` voor extra instellingen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

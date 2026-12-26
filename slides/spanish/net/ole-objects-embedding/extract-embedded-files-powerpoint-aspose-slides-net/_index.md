@@ -164,16 +164,20 @@ Ya aprendió a extraer archivos incrustados de presentaciones de PowerPoint con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo extraer varios tipos de archivos de una presentación de PowerPoint?**
-   - Sí, Aspose.Slides admite la extracción de varios tipos de archivos almacenados como objetos OLE.
-2. **¿Qué debo hacer si encuentro errores al extraer archivos?**
-   - Revise los mensajes de error para obtener pistas y asegurarse de que sus rutas y permisos estén configurados correctamente.
-3. **¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**
-   - Considere procesar diapositivas en lotes para administrar el uso de memoria de manera efectiva.
-4. **¿Existe un límite en la cantidad de objetos OLE que puedo extraer?**
-   - No existe un límite inherente, pero el rendimiento puede variar según la complejidad de la presentación y los recursos del sistema.
-5. **¿Puede este método integrarse con otros sistemas?**
-   - Sí, puede automatizar la extracción de archivos como parte de flujos de trabajo más grandes que involucran bases de datos o soluciones de almacenamiento en la nube.
+**¿Puedo extraer varios tipos de archivos de una presentación de PowerPoint?**  
+Sí, Aspose.Slides admite la extracción de varios tipos de archivos almacenados como objetos OLE.
+
+**¿Qué debo hacer si encuentro errores al extraer archivos?**  
+Revise los mensajes de error para obtener pistas y asegurarse de que sus rutas y permisos estén configurados correctamente.
+
+**¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**  
+Considere procesar diapositivas en lotes para administrar el uso de memoria de manera efectiva.
+
+**¿Existe un límite en la cantidad de objetos OLE que puedo extraer?**  
+No existe un límite inherente, pero el rendimiento puede variar según la complejidad de la presentación y los recursos del sistema.
+
+**¿Puede este método integrarse con otros sistemas?**  
+Sí, puede automatizar la extracción de archivos como parte de flujos de trabajo más grandes que involucran bases de datos o soluciones de almacenamiento en la nube.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

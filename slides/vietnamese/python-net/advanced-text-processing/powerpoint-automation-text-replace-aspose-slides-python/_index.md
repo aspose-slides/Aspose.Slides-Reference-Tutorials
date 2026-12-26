@@ -142,20 +142,20 @@ Khám phá thêm các chức năng của Aspose.Slides, chẳng hạn như thêm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
 
-2. **Tôi có thể sử dụng giấy phép dùng thử miễn phí cho mục đích thương mại không?**
-   - Bản dùng thử miễn phí chỉ để kiểm tra; bạn sẽ cần mua giấy phép để sử dụng cho mục đích thương mại.
+**Tôi có thể sử dụng giấy phép dùng thử miễn phí cho mục đích thương mại không?**  
+Bản dùng thử miễn phí chỉ để kiểm tra; bạn sẽ cần mua giấy phép để sử dụng cho mục đích thương mại.
 
-3. **Nếu văn bản không thay thế đúng thì sao?**
-   - Đảm bảo chuỗi tìm kiếm khớp chính xác, bao gồm cả phân biệt chữ hoa chữ thường và khoảng cách.
+**Nếu văn bản không thay thế đúng thì sao?**  
+Đảm bảo chuỗi tìm kiếm khớp chính xác, bao gồm cả phân biệt chữ hoa chữ thường và khoảng cách.
 
-4. **Tôi có thể thay đổi kiểu phông chữ thêm nữa như thế nào?**
-   - Khám phá các thuộc tính khác của `PortionFormat` giống `font_bold`, `underline_style`.
+**Tôi có thể thay đổi kiểu phông chữ thêm nữa như thế nào?**  
+Khám phá các thuộc tính khác của `PortionFormat` giống `font_bold`, `underline_style`.
 
-5. **Tôi có thể tìm tài liệu đầy đủ về Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm tài liệu đầy đủ về Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

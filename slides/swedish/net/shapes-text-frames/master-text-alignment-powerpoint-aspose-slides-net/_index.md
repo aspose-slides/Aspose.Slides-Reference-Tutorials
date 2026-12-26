@@ -149,20 +149,21 @@ I den här handledningen har vi gått igenom processen för att justera text i P
 Redo att implementera detta i dina projekt? Dyk ner i resurserna nedan och börja experimentera med textjustering idag!
 
 ## FAQ-sektion
-1. **Hur centrerar jag text horisontellt och vertikalt?**
-   Använda `TextAnchorType.Center` för horisontell centrering och `TextVerticalType.Vertical270` för vertikal positionering.
 
-2. **Kan Aspose.Slides manipulera befintliga presentationer?**
-   Ja, du kan ladda en befintlig presentation och ändra den efter behov.
+**Hur centrerar jag text horisontellt och vertikalt?**  
+Använda `TextAnchorType.Center` för horisontell centrering och `TextVerticalType.Vertical270` för vertikal positionering.
 
-3. **Vilka är de främsta fördelarna med att använda Aspose.Slides jämfört med inbyggd PowerPoint-manipulation?**
-   Aspose.Slides erbjuder programmatisk kontroll, vilket gör det enklare att automatisera repetitiva uppgifter och integrera med andra system.
+**Kan Aspose.Slides manipulera befintliga presentationer?**  
+Ja, du kan ladda en befintlig presentation och ändra den efter behov.
 
-4. **Finns det någon prestandaskillnad mellan textjusteringsmetoderna i Aspose.Slides?**
-   Textjusteringen optimeras i biblioteket; testa dock alltid för dina specifika användningsfall för att säkerställa effektivitet.
+**Vilka är de främsta fördelarna med att använda Aspose.Slides jämfört med inbyggd PowerPoint-manipulation?**  
+Aspose.Slides erbjuder programmatisk kontroll, vilket gör det enklare att automatisera repetitiva uppgifter och integrera med andra system.
 
-5. **Kan jag rotera text till valfri vinkel med Aspose.Slides?**
-   Ja, `TextVerticalType` stöder olika rotationsvinklar, inklusive Vertical270 för vertikal justering.
+**Finns det någon prestandaskillnad mellan textjusteringsmetoderna i Aspose.Slides?**  
+Textjusteringen optimeras i biblioteket; testa dock alltid för dina specifika användningsfall för att säkerställa effektivitet.
+
+**Kan jag rotera text till valfri vinkel med Aspose.Slides?**  
+Ja, `TextVerticalType` stöder olika rotationsvinklar, inklusive Vertical270 för vertikal justering.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

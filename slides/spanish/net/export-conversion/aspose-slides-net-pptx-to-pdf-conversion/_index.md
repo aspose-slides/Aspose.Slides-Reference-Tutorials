@@ -130,16 +130,21 @@ En este tutorial, aprendiste a usar Aspose.Slides para .NET para convertir prese
 - Explore opciones de exportación adicionales, como HTML o secuencias de imágenes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo las licencias en Aspose.Slides?**
-   - Puede comenzar con una licencia de prueba gratuita y luego actualizar a una licencia completa si es necesario siguiendo las instrucciones en su sitio web.
-2. **¿Puedo convertir presentaciones de PowerPoint a formatos distintos a PDF?**
-   - Sí, Aspose.Slides admite varios formatos como imágenes (PNG, JPEG), HTML y más.
-3. **¿Qué debo hacer si mi PDF convertido se ve diferente del PPTX original?**
-   - Asegúrese de que sus opciones de conversión estén configuradas correctamente para la calidad de salida deseada y verifique si hay funciones no compatibles en el archivo PPTX.
-4. **¿Es posible convertir una diapositiva específica en lugar de la presentación completa?**
-   - Por supuesto, puede seleccionar diapositivas individuales utilizando su índice durante el proceso de guardado.
-5. **¿Cómo gestionar presentaciones grandes de forma eficiente?**
-   - Divida la presentación en secciones más pequeñas u optimice el uso de recursos dentro de su aplicación para obtener un mejor rendimiento.
+
+**¿Cómo manejo las licencias en Aspose.Slides?**  
+Puede comenzar con una licencia de prueba gratuita y luego actualizar a una licencia completa si es necesario siguiendo las instrucciones en su sitio web.
+
+**¿Puedo convertir presentaciones de PowerPoint a formatos distintos a PDF?**  
+Sí, Aspose.Slides admite varios formatos como imágenes (PNG, JPEG), HTML y más.
+
+**¿Qué debo hacer si mi PDF convertido se ve diferente del PPTX original?**  
+Asegúrese de que sus opciones de conversión estén configuradas correctamente para la calidad de salida deseada y verifique si hay funciones no compatibles en el archivo PPTX.
+
+**¿Es posible convertir una diapositiva específica en lugar de la presentación completa?**  
+Por supuesto, puede seleccionar diapositivas individuales utilizando su índice durante el proceso de guardado.
+
+**¿Cómo gestionar presentaciones grandes de forma eficiente?**  
+Divida la presentación en secciones más pequeñas u optimice el uso de recursos dentro de su aplicación para obtener un mejor rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

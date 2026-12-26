@@ -177,20 +177,21 @@ Przyjrzeliśmy się konfigurowaniu prezentacji, uzyskiwaniu dostępu do wykresó
 Aby pójść dalej, zapoznaj się z obszernym [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) lub spróbuj nowych wyzwań z biblioteką.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Użyj zależności Maven lub Gradle, jak pokazano powyżej, lub pobierz bezpośrednio z [Strona internetowa Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Czy mogę modyfikować wiele wykresów w jednej prezentacji?**
-   - Tak, przeglądaj slajdy i kształty, aby uzyskać dostęp do wielu wykresów.
+**Jak zainstalować Aspose.Slides dla Java?**  
+Użyj zależności Maven lub Gradle, jak pokazano powyżej, lub pobierz bezpośrednio z [Strona internetowa Aspose](https://releases.aspose.com/slides/java/).
 
-3. **Co zrobić, gdy linie odniesienia nie są widoczne?**
-   - Upewnij się, że etykiety danych mają `showLeaderLines` ustaw na true.
+**Czy mogę modyfikować wiele wykresów w jednej prezentacji?**  
+Tak, przeglądaj slajdy i kształty, aby uzyskać dostęp do wielu wykresów.
 
-4. **Jak rozwiązywać problemy z instalacją?**
-   - Sprawdź, czy wersje zależności odpowiadają konfiguracji Twojego projektu; skonsultuj się [Fora Aspose](https://forum.aspose.com/c/slides/11) o wsparcie.
+**Co zrobić, gdy linie odniesienia nie są widoczne?**  
+Upewnij się, że etykiety danych mają `showLeaderLines` ustaw na true.
 
-5. **Czy Aspose.Slides Java jest kompatybilny ze wszystkimi formatami PowerPoint?**
-   - Obsługuje różne formaty, w tym PPT i PPTX. Sprawdź dokumentację, aby uzyskać szczegóły.
+**Jak rozwiązywać problemy z instalacją?**  
+Sprawdź, czy wersje zależności odpowiadają konfiguracji Twojego projektu; skonsultuj się [Fora Aspose](https://forum.aspose.com/c/slides/11) o wsparcie.
+
+**Czy Aspose.Slides Java jest kompatybilny ze wszystkimi formatami PowerPoint?**  
+Obsługuje różne formaty, w tym PPT i PPTX. Sprawdź dokumentację, aby uzyskać szczegóły.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

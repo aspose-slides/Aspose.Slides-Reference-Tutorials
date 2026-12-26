@@ -151,20 +151,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un InterruptionToken dans Aspose.Slides ?**
-   - Un `InterruptionToken` vous permet de contrôler le flux d'exécution des tâches de longue durée, en offrant un moyen de les mettre en pause ou de les arrêter en douceur.
+**Qu'est-ce qu'un InterruptionToken dans Aspose.Slides ?**  
+Un `InterruptionToken` vous permet de contrôler le flux d'exécution des tâches de longue durée, en offrant un moyen de les mettre en pause ou de les arrêter en douceur.
 
-2. **Comment gérer les exceptions en cas d'interruption ?**
-   - Implémentez des blocs try-catch dans votre logique de tâche pour gérer en douceur les interruptions potentielles et libérer les ressources selon les besoins.
+**Comment gérer les exceptions en cas d'interruption ?**  
+Implémentez des blocs try-catch dans votre logique de tâche pour gérer en douceur les interruptions potentielles et libérer les ressources selon les besoins.
 
-3. **Les jetons d’interruption peuvent-ils être réutilisés dans différentes tâches ?**
-   - Oui, les jetons peuvent être réutilisés, mais assurez-vous qu'ils sont correctement réinitialisés pour chaque nouvelle instance de tâche.
+**Les jetons d’interruption peuvent-ils être réutilisés dans différentes tâches ?**  
+Oui, les jetons peuvent être réutilisés, mais assurez-vous qu'ils sont correctement réinitialisés pour chaque nouvelle instance de tâche.
 
-4. **Quelles sont les limites de l’utilisation d’InterruptionTokens avec Aspose.Slides ?**
-   - Bien que très efficaces, les jetons d'interruption fonctionnent principalement dans les environnements .NET et peuvent nécessiter une gestion supplémentaire dans les applications multithread.
+**Quelles sont les limites de l’utilisation d’InterruptionTokens avec Aspose.Slides ?**  
+Bien que très efficaces, les jetons d'interruption fonctionnent principalement dans les environnements .NET et peuvent nécessiter une gestion supplémentaire dans les applications multithread.
 
-5. **Comment l’interruption améliore-t-elle les performances des applications ?**
-   - En permettant aux tâches d'être suspendues ou arrêtées selon les besoins, les interruptions peuvent libérer des ressources pour d'autres opérations, améliorant ainsi la réactivité globale de l'application.
+**Comment l’interruption améliore-t-elle les performances des applications ?**  
+En permettant aux tâches d'être suspendues ou arrêtées selon les besoins, les interruptions peuvent libérer des ressources pour d'autres opérations, améliorant ainsi la réactivité globale de l'application.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -110,17 +110,21 @@ Para otimizar seu uso do Aspose.Slides:
 Agora você domina a configuração do plano de fundo do slide mestre usando o Aspose.Slides para .NET. Essa habilidade aprimora sua capacidade de criar apresentações consistentes e profissionais. Para explorar mais a fundo, considere explorar outros recursos do Aspose.Slides ou integrá-lo a outros sistemas em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal de definir um plano de fundo de slide mestre?**
-   - Ele garante consistência visual em todos os slides de uma apresentação.
-   
-2. **Posso alterar a cor de fundo para algo diferente de Verde Floresta?**
-   - Sim, você pode configurá-lo para qualquer `System.Drawing.Color` valor.
-3. **Preciso do Aspose.Slides para .NET para esse recurso?**
-   - Embora específico do Aspose.Slides, funcionalidades semelhantes podem existir em outras bibliotecas com sintaxe diferente.
-4. **Como lidar com vários slides mestres?**
-   - Iterar sobre o `Masters` coleta e aplica alterações conforme necessário.
-5. **E se minha apresentação não for salva corretamente?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que os diretórios existam antes de salvar.
+
+**Qual é o uso principal de definir um plano de fundo de slide mestre?**  
+Ele garante consistência visual em todos os slides de uma apresentação.
+
+**Posso alterar a cor de fundo para algo diferente de Verde Floresta?**  
+Sim, você pode configurá-lo para qualquer `System.Drawing.Color` valor.
+
+**Preciso do Aspose.Slides para .NET para esse recurso?**  
+Embora específico do Aspose.Slides, funcionalidades semelhantes podem existir em outras bibliotecas com sintaxe diferente.
+
+**Como lidar com vários slides mestres?**  
+Iterar sobre o `Masters` coleta e aplica alterações conforme necessário.
+
+**E se minha apresentação não for salva corretamente?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que os diretórios existam antes de salvar.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

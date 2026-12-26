@@ -129,20 +129,20 @@ Bạn đã sẵn sàng thử triển khai giải pháp này vào dự án của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Có những loại biểu đồ nào có sẵn trong Aspose.Slides Python?**
-   - Bạn có thể sử dụng nhiều loại biểu đồ khác nhau như biểu đồ thanh, biểu đồ tròn, biểu đồ đường và biểu đồ miền.
+**Có những loại biểu đồ nào có sẵn trong Aspose.Slides Python?**  
+Bạn có thể sử dụng nhiều loại biểu đồ khác nhau như biểu đồ thanh, biểu đồ tròn, biểu đồ đường và biểu đồ miền.
 
-2. **Tôi có thể tùy chỉnh giao diện biểu đồ của mình trong Aspose.Slides không?**
-   - Có, các tùy chọn tùy chỉnh mở rộng cho phép bạn sửa đổi màu sắc, phông chữ và nhãn dữ liệu.
+**Tôi có thể tùy chỉnh giao diện biểu đồ của mình trong Aspose.Slides không?**  
+Có, các tùy chọn tùy chỉnh mở rộng cho phép bạn sửa đổi màu sắc, phông chữ và nhãn dữ liệu.
 
-3. **Có giới hạn số lượng slide hoặc biểu đồ tôi có thể thêm bằng Aspose.Slides Python không?**
-   - Không có giới hạn cụ thể nào được áp dụng; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn số lượng slide hoặc biểu đồ tôi có thể thêm bằng Aspose.Slides Python không?**  
+Không có giới hạn cụ thể nào được áp dụng; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-4. **Làm thế nào để khắc phục sự cố hiển thị biểu đồ trong Aspose.Slides?**
-   - Kiểm tra mọi bản cập nhật API và đảm bảo dữ liệu đầu vào của bạn được định dạng đúng.
+**Làm thế nào để khắc phục sự cố hiển thị biểu đồ trong Aspose.Slides?**  
+Kiểm tra mọi bản cập nhật API và đảm bảo dữ liệu đầu vào của bạn được định dạng đúng.
 
-5. **Tôi phải làm sao nếu bài thuyết trình của tôi cần bao gồm các yếu tố tương tác cùng với biểu đồ?**
-   - Aspose.Slides hỗ trợ nhiều tích hợp đa phương tiện, bao gồm siêu liên kết và hình ảnh động.
+**Tôi phải làm sao nếu bài thuyết trình của tôi cần bao gồm các yếu tố tương tác cùng với biểu đồ?**  
+Aspose.Slides hỗ trợ nhiều tích hợp đa phương tiện, bao gồm siêu liên kết và hình ảnh động.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

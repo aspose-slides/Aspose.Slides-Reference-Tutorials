@@ -132,16 +132,21 @@ Ahora debería saber cómo exportar presentaciones de PowerPoint como HTML con C
 ¿Por qué no intentar transformar sus presentaciones hoy?
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de optimizar el rendimiento al exportar presentaciones grandes?**
-   - Optimice el CSS, administre el uso de memoria de manera efectiva y considere el procesamiento por lotes para lograr una mayor eficiencia.
-2. **¿Cómo puedo solucionar problemas con CSS personalizado que no se aplica correctamente?**
-   - Verifique si hay errores de sintaxis en su archivo CSS y asegúrese de que las rutas estén referenciadas correctamente.
-3. **¿Puedo aplicar diferentes estilos a diapositivas individuales?**
-   - Sí, administre estilos de diapositivas específicos ajustando el `CustomHeaderAndFontsController` ajustes.
-4. **¿Es posible exportar presentaciones como PDF en lugar de HTML?**
-   - ¡Por supuesto! Aspose.Slides admite la exportación a varios formatos, incluido PDF.
-5. **¿Cómo manejo la licencia para un proyecto comercial utilizando Aspose.Slides?**
-   - Considere comprar una licencia completa o solicitar una licencia temporal para una evaluación extendida si planea una implementación comercial.
+
+**¿Cuál es la mejor manera de optimizar el rendimiento al exportar presentaciones grandes?**  
+Optimice el CSS, administre el uso de memoria de manera efectiva y considere el procesamiento por lotes para lograr una mayor eficiencia.
+
+**¿Cómo puedo solucionar problemas con CSS personalizado que no se aplica correctamente?**  
+Verifique si hay errores de sintaxis en su archivo CSS y asegúrese de que las rutas estén referenciadas correctamente.
+
+**¿Puedo aplicar diferentes estilos a diapositivas individuales?**  
+Sí, administre estilos de diapositivas específicos ajustando el `CustomHeaderAndFontsController` ajustes.
+
+**¿Es posible exportar presentaciones como PDF en lugar de HTML?**  
+¡Por supuesto! Aspose.Slides admite la exportación a varios formatos, incluido PDF.
+
+**¿Cómo manejo la licencia para un proyecto comercial utilizando Aspose.Slides?**  
+Considere comprar una licencia completa o solicitar una licencia temporal para una evaluación extendida si planea una implementación comercial.
 
 ## Recursos
 - [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

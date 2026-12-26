@@ -151,16 +151,21 @@ Aspose.Slides for Python kullanarak PowerPoint dosyalarını XML'e nasıl dönü
 Denemeye hazır mısınız? Uygulamaya başlayın ve Aspose.Slides'ın iş akışınızı nasıl kolaylaştırabileceğini görün!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - PowerPoint dosyalarını programlı olarak yönetmek, formatları dönüştürmek ve slaytları düzenlemek için kullanılır.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz deneme sürümünü deneyebilirsiniz.
-3. **Sunumları diğer dosya biçimlerine nasıl dönüştürebilirim?**
-   - Kullanın `save` farklı parametrelere sahip yöntem `SaveFormat` sınıf.
-4. **Aspose.Slides kullanırken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış yol tanımlamaları ve dosya işlemleri sırasında işlenmeyen istisnalar yer alır.
-5. **Yeni bir slayda özel içerik ekleyebilir miyim?**
-   - Evet, slaytlara şekil, metin veya diğer öğeleri program aracılığıyla ekleyerek özelleştirebilirsiniz.
+
+**Python için Aspose.Slides ne için kullanılır?**  
+PowerPoint dosyalarını programlı olarak yönetmek, formatları dönüştürmek ve slaytları düzenlemek için kullanılır.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz deneme sürümünü deneyebilirsiniz.
+
+**Sunumları diğer dosya biçimlerine nasıl dönüştürebilirim?**  
+Kullanın `save` farklı parametrelere sahip yöntem `SaveFormat` sınıf.
+
+**Aspose.Slides kullanırken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış yol tanımlamaları ve dosya işlemleri sırasında işlenmeyen istisnalar yer alır.
+
+**Yeni bir slayda özel içerik ekleyebilir miyim?**  
+Evet, slaytlara şekil, metin veya diğer öğeleri program aracılığıyla ekleyerek özelleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

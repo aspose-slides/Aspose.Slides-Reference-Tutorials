@@ -95,16 +95,22 @@ Você aprendeu a criar um retângulo simples no PowerPoint usando o Aspose.Slide
 Considere se aprofundar na documentação do Aspose.Slides, onde você encontrará recursos avançados como adicionar texto a formas, aplicar estilos ou até mesmo converter slides em imagens.
 **Chamada para ação**: Experimente este script modificando as propriedades da forma e veja que apresentações criativas você pode criar!
 ## Seção de perguntas frequentes
-1. **Como adiciono várias formas em um slide?**
-   - Use o `add_auto_shape` método várias vezes para diferentes tipos de formas ou posições.
-2. **Posso usar o Aspose.Slides para editar arquivos PPT existentes?**
-   - Sim, carregue um arquivo existente passando seu caminho para o `Presentation` construtor.
-3. **Quais são outros tipos de formas disponíveis no Aspose.Slides?**
-   - Além de retângulos, você pode criar elipses, linhas e muito mais usando métodos semelhantes.
-4. **Como altero a cor de preenchimento de um retângulo?**
-   - Após criar uma forma, acesse seu `fill_format` propriedade para definir cores.
-5. **Existe uma maneira de automatizar apresentações do PowerPoint completamente com o Aspose.Slides Python?**
-   - Sim, você pode manipular programaticamente quase todos os aspectos da criação e manipulação de slides.
+
+**Como adiciono várias formas em um slide?**  
+Use o `add_auto_shape` método várias vezes para diferentes tipos de formas ou posições.
+
+**Posso usar o Aspose.Slides para editar arquivos PPT existentes?**  
+Sim, carregue um arquivo existente passando seu caminho para o `Presentation` construtor.
+
+**Quais são outros tipos de formas disponíveis no Aspose.Slides?**  
+Além de retângulos, você pode criar elipses, linhas e muito mais usando métodos semelhantes.
+
+**Como altero a cor de preenchimento de um retângulo?**  
+Após criar uma forma, acesse seu `fill_format` propriedade para definir cores.
+
+**Existe uma maneira de automatizar apresentações do PowerPoint completamente com o Aspose.Slides Python?**  
+Sim, você pode manipular programaticamente quase todos os aspectos da criação e manipulação de slides.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Baixe o Aspose.Slides](https://releases.aspose.com/slides/python-net/)

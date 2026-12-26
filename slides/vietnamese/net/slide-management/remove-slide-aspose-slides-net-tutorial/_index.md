@@ -132,16 +132,21 @@ Bây giờ bạn đã thành thạo việc xóa slide bằng cách sử dụng t
 Bạn đã sẵn sàng tự động chỉnh sửa slide chưa? Hãy thử và xem sự khác biệt nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý bài thuyết trình có nhiều slide một cách hiệu quả?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
-2. **Aspose.Slides có thể xử lý các định dạng PowerPoint khác nhau không?**
-   - Có, nó hỗ trợ các định dạng PPT, PPTX và ODP cùng nhiều định dạng khác.
-3. **Tôi phải làm gì nếu gặp vấn đề về cấp phép?**
-   - Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và bạn đã khởi tạo giấy phép đúng cách trong mã của mình.
-4. **Có giới hạn số lượng slide tôi có thể xóa cùng lúc không?**
-   - Không có giới hạn rõ ràng, nhưng hãy cân nhắc đến tác động về hiệu suất đối với các bài thuyết trình có kích thước rất lớn.
-5. **Làm thế nào để khắc phục lỗi xóa slide?**
-   - Kiểm tra chỉ mục slide và đảm bảo chúng nằm trong phạm vi hợp lệ; xác nhận rằng bản trình bày đã được tải đúng cách.
+
+**Làm thế nào để xử lý bài thuyết trình có nhiều slide một cách hiệu quả?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
+
+**Aspose.Slides có thể xử lý các định dạng PowerPoint khác nhau không?**  
+Có, nó hỗ trợ các định dạng PPT, PPTX và ODP cùng nhiều định dạng khác.
+
+**Tôi phải làm gì nếu gặp vấn đề về cấp phép?**  
+Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và bạn đã khởi tạo giấy phép đúng cách trong mã của mình.
+
+**Có giới hạn số lượng slide tôi có thể xóa cùng lúc không?**  
+Không có giới hạn rõ ràng, nhưng hãy cân nhắc đến tác động về hiệu suất đối với các bài thuyết trình có kích thước rất lớn.
+
+**Làm thế nào để khắc phục lỗi xóa slide?**  
+Kiểm tra chỉ mục slide và đảm bảo chúng nằm trong phạm vi hợp lệ; xác nhận rằng bản trình bày đã được tải đúng cách.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

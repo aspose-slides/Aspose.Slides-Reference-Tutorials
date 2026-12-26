@@ -199,16 +199,20 @@ Gotowy, aby to wypróbować? Zabezpiecz swoje prezentacje już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak mogę później zmienić hasło szyfrowania?**
-   - Załaduj prezentację i zadzwoń `encrypt()` podając nowe hasło, a następnie zapisz je ponownie.
-2. **Co zrobić, jeśli ścieżka katalogu zawiera spacje?**
-   - Aby poprawnie obsługiwać spacje, w ścieżkach w ciągach Java należy używać cudzysłowów.
-3. **Czy mogę zintegrować ten kod z istniejącymi aplikacjami Java?**
-   - Tak, upewnij się, że skonfigurowałeś Aspose.Slides i uwzględniłeś te funkcje według potrzeb.
-4. **Jak zarządzać wieloma prezentacjami z różnymi hasłami?**
-   - Wdróż plik konfiguracyjny lub bazę danych mapującą prezentacje na odpowiednie hasła.
-5. **Jakie są wymagania licencyjne w przypadku użytku komercyjnego?**
-   - Do użytku komercyjnego poza okresem próbnym wymagana jest zakupiona licencja.
+**Jak mogę później zmienić hasło szyfrowania?**  
+Załaduj prezentację i zadzwoń `encrypt()` podając nowe hasło, a następnie zapisz je ponownie.
+
+**Co zrobić, jeśli ścieżka katalogu zawiera spacje?**  
+Aby poprawnie obsługiwać spacje, w ścieżkach w ciągach Java należy używać cudzysłowów.
+
+**Czy mogę zintegrować ten kod z istniejącymi aplikacjami Java?**  
+Tak, upewnij się, że skonfigurowałeś Aspose.Slides i uwzględniłeś te funkcje według potrzeb.
+
+**Jak zarządzać wieloma prezentacjami z różnymi hasłami?**  
+Wdróż plik konfiguracyjny lub bazę danych mapującą prezentacje na odpowiednie hasła.
+
+**Jakie są wymagania licencyjne w przypadku użytku komercyjnego?**  
+Do użytku komercyjnego poza okresem próbnym wymagana jest zakupiona licencja.
 
 ## Zasoby
 

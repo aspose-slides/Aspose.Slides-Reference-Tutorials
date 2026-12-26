@@ -165,16 +165,20 @@ Como próximos pasos, considere explorar otras características de Aspose.Slides
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro correctamente los valores de escape?**
-   - Superíndice: Valores positivos (p. ej., 30). Subíndice: Valores negativos (p. ej., -25).
-2. **¿Puedo agregar más de un superíndice o subíndice en un solo párrafo?**
-   - Sí, crea múltiples `Portion` objetos dentro del mismo párrafo.
-3. **¿Cuáles son algunos problemas comunes con la integración de Python con Aspose.Slides?**
-   - Asegúrese de que su entorno esté configurado correctamente y de que esté utilizando versiones de biblioteca compatibles.
-4. **¿Cómo puedo licenciar mi uso de Aspose.Slides para Python en un proyecto comercial?**
-   - Visita la página de compra para obtener una licencia comercial: [Licencia de compra](https://purchase.aspose.com/buy).
-5. **¿Qué pasa si encuentro errores al guardar presentaciones?**
-   - Verifique las rutas de archivos y asegúrese de tener permisos de escritura para el directorio de salida.
+**¿Cómo configuro correctamente los valores de escape?**  
+Superíndice: Valores positivos (p. ej., 30). Subíndice: Valores negativos (p. ej., -25).
+
+**¿Puedo agregar más de un superíndice o subíndice en un solo párrafo?**  
+Sí, crea múltiples `Portion` objetos dentro del mismo párrafo.
+
+**¿Cuáles son algunos problemas comunes con la integración de Python con Aspose.Slides?**  
+Asegúrese de que su entorno esté configurado correctamente y de que esté utilizando versiones de biblioteca compatibles.
+
+**¿Cómo puedo licenciar mi uso de Aspose.Slides para Python en un proyecto comercial?**  
+Visita la página de compra para obtener una licencia comercial: [Licencia de compra](https://purchase.aspose.com/buy).
+
+**¿Qué pasa si encuentro errores al guardar presentaciones?**  
+Verifique las rutas de archivos y asegúrese de tener permisos de escritura para el directorio de salida.
 
 ## Recursos
 

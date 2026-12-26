@@ -171,16 +171,21 @@ A készségeid további fejlesztéséhez:
 Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Hogyan klónozhatok egyszerre több diát?**
-   - Használjon ciklust a kívánt diaindexek iterálásához és alkalmazásához `addClone` mindegyikért.
-2. **Módosíthatok egy klónozott diát, mielőtt hozzáadnám egy másik prezentációhoz?**
-   - Igen, a klónozás előtt manipuláld a diát az Aspose.Slides API metódusaival.
-3. **Mi van, ha a prezentációim különböző formátumokban vannak?**
-   - Biztosítson egységes formátumokat, vagy konvertálja azokat szükség szerint az Aspose.Slides konverziós funkcióival.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány diát klónozhatok?**
-   - A gyakorlati korlátot a rendszer memóriája és teljesítménye szabja meg.
-5. **Hogyan kezeljem a kivételeket klónozás közben?**
-   - Használj try-catch blokkokat a kritikus műveletek körül a potenciális hibák szabályos kezeléséhez.
+
+**Hogyan klónozhatok egyszerre több diát?**  
+Használjon ciklust a kívánt diaindexek iterálásához és alkalmazásához `addClone` mindegyikért.
+
+**Módosíthatok egy klónozott diát, mielőtt hozzáadnám egy másik prezentációhoz?**  
+Igen, a klónozás előtt manipuláld a diát az Aspose.Slides API metódusaival.
+
+**Mi van, ha a prezentációim különböző formátumokban vannak?**  
+Biztosítson egységes formátumokat, vagy konvertálja azokat szükség szerint az Aspose.Slides konverziós funkcióival.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány diát klónozhatok?**  
+A gyakorlati korlátot a rendszer memóriája és teljesítménye szabja meg.
+
+**Hogyan kezeljem a kivételeket klónozás közben?**  
+Használj try-catch blokkokat a kritikus műveletek körül a potenciális hibák szabályos kezeléséhez.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

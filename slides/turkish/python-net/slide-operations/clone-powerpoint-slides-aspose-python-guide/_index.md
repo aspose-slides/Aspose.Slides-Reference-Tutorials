@@ -145,16 +145,20 @@ Aspose.Slides'ın sıfırdan slayt oluşturma veya sunumları diğer veri kaynak
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python'da PowerPoint dosyalarını programlı olarak yönetmek için bir kütüphane.
-2. **Aspose.Slides için lisanslama işlemini nasıl yaparım?**
-   - Ücretsiz denemeyle başlayın, geçici bir lisans talep edin veya ihtiyaçlarınıza göre bir tane satın alın.
-3. **Birden fazla slaydı aynı anda klonlayabilir miyim?**
-   - Evet, slayt koleksiyonunda gezinin ve kullanın `insert_clone` istenilen her slayt için.
-4. **Klonlanmış slaytım beklenen konumda görünmezse ne olur?**
-   - Pozisyonları belirtirken sıfır tabanlı indeksleme kullandığınızı doğrulayın.
-5. **Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede PowerPoint formatlarını destekler.
+**Python için Aspose.Slides nedir?**  
+Python'da PowerPoint dosyalarını programlı olarak yönetmek için bir kütüphane.
+
+**Aspose.Slides için lisanslama işlemini nasıl yaparım?**  
+Ücretsiz denemeyle başlayın, geçici bir lisans talep edin veya ihtiyaçlarınıza göre bir tane satın alın.
+
+**Birden fazla slaydı aynı anda klonlayabilir miyim?**  
+Evet, slayt koleksiyonunda gezinin ve kullanın `insert_clone` istenilen her slayt için.
+
+**Klonlanmış slaytım beklenen konumda görünmezse ne olur?**  
+Pozisyonları belirtirken sıfır tabanlı indeksleme kullandığınızı doğrulayın.
+
+**Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede PowerPoint formatlarını destekler.
 
 ## Kaynaklar
 

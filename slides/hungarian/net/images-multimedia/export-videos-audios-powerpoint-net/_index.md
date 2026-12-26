@@ -181,9 +181,11 @@ Az útmutató követésével megtanultad, hogyan lehet hatékonyan kinyerni vide
 Készen állsz a média kinyerésére PowerPoint prezentációkból? Próbáld ki a megoldást még ma, és nézd meg, hogyan alakítja át a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Milyen előnyei vannak az Aspose.Slides .NET használatának média kinyeréshez?**
-   - Hatékony memóriahasználat.
-   - Nagy prezentációs fájlok zökkenőmentes kezelése.
-   - Robusztus API kiterjedt dokumentációval.
-2. **Ki tudok nyerni más típusú médiatartalmakat a prezentációkból?**
-   - Ez az oktatóanyag jelenleg videókra és hanganyagokra összpontosít. Az Aspose.Slides azonban különféle médiatípusok kinyerését is támogatja.
+
+**Milyen előnyei vannak az Aspose.Slides .NET használatának média kinyeréshez?**  
+Hatékony memóriahasználat.
+- Nagy prezentációs fájlok zökkenőmentes kezelése.
+- Robusztus API kiterjedt dokumentációval.
+
+**Ki tudok nyerni más típusú médiatartalmakat a prezentációkból?**  
+Ez az oktatóanyag jelenleg videókra és hanganyagokra összpontosít. Az Aspose.Slides azonban különféle médiatípusok kinyerését is támogatja.

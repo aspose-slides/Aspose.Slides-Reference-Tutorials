@@ -125,16 +125,20 @@ Explore recursos adicionais do Aspose.Slides para personalizar ainda mais suas a
 
 ## Seção de perguntas frequentes
 
-1. **O que é um efeito de chanfro no PowerPoint?**
-   - Um chanfro acrescenta profundidade, fazendo com que as formas pareçam tridimensionais.
-2. **Posso aplicar essas técnicas a todos os tipos de slides?**
-   - Sim, se a forma suportar recursos de formatação 3D.
-3. **O Aspose.Slides é gratuito?**
-   - Você pode começar com uma avaliação gratuita ou uma licença temporária.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe apenas os elementos necessários e gerencie o uso da memória de forma eficaz.
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visite o site oficial [Documentação Aspose](https://reference.aspose.com/slides/net/).
+**O que é um efeito de chanfro no PowerPoint?**  
+Um chanfro acrescenta profundidade, fazendo com que as formas pareçam tridimensionais.
+
+**Posso aplicar essas técnicas a todos os tipos de slides?**  
+Sim, se a forma suportar recursos de formatação 3D.
+
+**O Aspose.Slides é gratuito?**  
+Você pode começar com uma avaliação gratuita ou uma licença temporária.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe apenas os elementos necessários e gerencie o uso da memória de forma eficaz.
+
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visite o site oficial [Documentação Aspose](https://reference.aspose.com/slides/net/).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

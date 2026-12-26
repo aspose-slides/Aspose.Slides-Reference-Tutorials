@@ -152,16 +152,21 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 **後續步驟：** 嘗試不同的 SVG 設計，探索投影片過渡，或深入了解 Aspose 的 API 文件以了解進階技術。
 
 ## 常見問題部分
-1. **如何處理大型 SVG 檔？**
-   - 透過在嵌入之前刪除不必要的元資料來優化 SVG 內容。
-2. **我可以在一張投影片中新增多個 SVG 影像嗎？**
-   - 是的，創建單獨的 `ISvgImage` 物件和用途 `addPictureFrame` 每一個。
-3. **如果我的簡報無法正確保存怎麼辦？**
-   - 確保您具有正確的檔案路徑和權限，並檢查儲存過程中是否有異常。
-4. **PPTX 檔案中的 SVG 有什麼限制嗎？**
-   - 雖然 Aspose.Slides 支援許多 SVG 功能，但一些複雜的動畫可能無法如預期般呈現。
-5. **我如何獲得完整功能的許可？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 或申請臨時許可證來測試全部功能。
+
+**如何處理大型 SVG 檔？**  
+透過在嵌入之前刪除不必要的元資料來優化 SVG 內容。
+
+**我可以在一張投影片中新增多個 SVG 影像嗎？**  
+是的，創建單獨的 `ISvgImage` 物件和用途 `addPictureFrame` 每一個。
+
+**如果我的簡報無法正確保存怎麼辦？**  
+確保您具有正確的檔案路徑和權限，並檢查儲存過程中是否有異常。
+
+**PPTX 檔案中的 SVG 有什麼限制嗎？**  
+雖然 Aspose.Slides 支援許多 SVG 功能，但一些複雜的動畫可能無法如預期般呈現。
+
+**我如何獲得完整功能的許可？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 或申請臨時許可證來測試全部功能。
 
 ## 資源
 - 文件: [Aspose.Slides Java API參考](https://reference.aspose.com/slides/java/)

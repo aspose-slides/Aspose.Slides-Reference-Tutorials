@@ -128,16 +128,21 @@ Ezzel az oktatóanyaggal most már megtudhatja, hogyan férhet hozzá a prezent�
 Fedezz fel többet más Aspose.Slides funkciókkal kísérletezve, mint például a diák klónozása vagy a multimédiás elemek programozott hozzáadása.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides legújabb verziója Java-hoz?**
-   - Mindig ellenőrizze [Az Aspose hivatalos kiadási oldala](https://releases.aspose.com/slides/java/) a legfrissebb frissítésekért.
-2. **Használhatom ezt a JDK régebbi verzióival?**
-   - Ez az útmutató a JDK 16-ot használja, de a kompatibilis verziókat az Aspose dokumentációjában találhatja.
-3. **Hogyan kezeljem a diák elérésekor fellépő hibákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a kivételeket megfelelően kezeli a kódban.
-4. **Milyen előnyei vannak a diák programozott elérésének?**
-   - Lehetővé teszi az automatizálást, a precíz adatkezelést és a nagyobb rendszerekbe való integrációt.
-5. **Hol találok további példákat vagy támogatást?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/java/) és a közösségi fórumukon további forrásokért és segítségért.
+
+**Mi az Aspose.Slides legújabb verziója Java-hoz?**  
+Mindig ellenőrizze [Az Aspose hivatalos kiadási oldala](https://releases.aspose.com/slides/java/) a legfrissebb frissítésekért.
+
+**Használhatom ezt a JDK régebbi verzióival?**  
+Ez az útmutató a JDK 16-ot használja, de a kompatibilis verziókat az Aspose dokumentációjában találhatja.
+
+**Hogyan kezeljem a diák elérésekor fellépő hibákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a kivételeket megfelelően kezeli a kódban.
+
+**Milyen előnyei vannak a diák programozott elérésének?**  
+Lehetővé teszi az automatizálást, a precíz adatkezelést és a nagyobb rendszerekbe való integrációt.
+
+**Hol találok további példákat vagy támogatást?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/java/) és a közösségi fórumukon további forrásokért és segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

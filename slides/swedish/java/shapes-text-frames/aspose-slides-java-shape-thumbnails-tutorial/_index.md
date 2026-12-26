@@ -144,20 +144,20 @@ Redo att ta din PowerPoint-bearbetning till nästa nivå? Försök att implement
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för Java till?**
-   - Det är ett kraftfullt bibliotek för att skapa, modifiera och konvertera presentationer programmatiskt i Java.
+**Vad används Aspose.Slides för Java till?**  
+Det är ett kraftfullt bibliotek för att skapa, modifiera och konvertera presentationer programmatiskt i Java.
 
-2. **Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**
-   - Bearbeta bilder sekventiellt och frigör resurser snabbt för att hantera minnesanvändningen effektivt.
+**Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**  
+Bearbeta bilder sekventiellt och frigör resurser snabbt för att hantera minnesanvändningen effektivt.
 
-3. **Kan jag extrahera bilder från alla former i en bild?**
-   - Ja, men se till att du kontrollerar formtypen med hjälp av `getShapeType()` innan man extraherar en bild.
+**Kan jag extrahera bilder från alla former i en bild?**  
+Ja, men se till att du kontrollerar formtypen med hjälp av `getShapeType()` innan man extraherar en bild.
 
-4. **Finns det stöd för olika bildformat?**
-   - Aspose.Slides stöder olika bildformat som PNG, JPEG, BMP, etc., genom `ImageFormat` klass.
+**Finns det stöd för olika bildformat?**  
+Aspose.Slides stöder olika bildformat som PNG, JPEG, BMP, etc., genom `ImageFormat` klass.
 
-5. **Vad händer om jag stöter på fel under implementeringen?**
-   - Kontrollera vanliga problem som filsökvägar och se till att former innehåller bilder före extrahering.
+**Vad händer om jag stöter på fel under implementeringen?**  
+Kontrollera vanliga problem som filsökvägar och se till att former innehåller bilder före extrahering.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

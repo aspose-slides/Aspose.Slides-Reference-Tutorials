@@ -123,16 +123,20 @@ print("Count of slides in presentation:", slide_count)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 它是一个功能强大的库，可以以编程方式操作和管理 PowerPoint 演示文稿。
-2. **如何获得免费试用许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
-3. **我也可以打开 .ppt 文件吗？**
-   - 是的，Aspose.Slides 支持各种 PowerPoint 格式，包括 .ppt 和 .pptx。
-4. **如果幻灯片数量不正确，我该怎么办？**
-   - 确保您的演示文稿文件未损坏并且您使用的是最新版本的 Aspose.Slides。
-5. **免费试用有什么限制吗？**
-   - 免费试用版可能有功能限制，购买许可证或获得临时许可证后即可解除限制。
+**什么是 Aspose.Slides for Python？**  
+它是一个功能强大的库，可以以编程方式操作和管理 PowerPoint 演示文稿。
+
+**如何获得免费试用许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+
+**我也可以打开 .ppt 文件吗？**  
+是的，Aspose.Slides 支持各种 PowerPoint 格式，包括 .ppt 和 .pptx。
+
+**如果幻灯片数量不正确，我该怎么办？**  
+确保您的演示文稿文件未损坏并且您使用的是最新版本的 Aspose.Slides。
+
+**免费试用有什么限制吗？**  
+免费试用版可能有功能限制，购买许可证或获得临时许可证后即可解除限制。
 
 ## 资源
 - **文档：** [Aspose Slides Python 文档](https://reference.aspose.com/slides/python-net/)

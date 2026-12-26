@@ -154,16 +154,20 @@ We encourage you to try implementing these solutions in your projects!
 
 ## FAQ Section
 
-1. **What is the default overlap value for series?**
-   - The default value is 0, meaning no overlap.
-2. **Can I adjust overlaps for multiple series simultaneously?**
-   - Yes, loop through each series and set the desired overlap value.
-3. **Is there a maximum negative value for overlap?**
-   - Overlap values are typically within a range of -100 to 100; however, extreme values may distort chart appearance.
-4. **Can I use Aspose.Slides in non-.NET environments?**
-   - Aspose.Slides is primarily designed for .NET and Java platforms.
-5. **How do I troubleshoot issues with overlapping charts?**
-   - Ensure all series are correctly configured, and check for compatibility issues within your chart type settings.
+**What is the default overlap value for series?**  
+The default value is 0, meaning no overlap.
+
+**Can I adjust overlaps for multiple series simultaneously?**  
+Yes, loop through each series and set the desired overlap value.
+
+**Is there a maximum negative value for overlap?**  
+Overlap values are typically within a range of -100 to 100; however, extreme values may distort chart appearance.
+
+**Can I use Aspose.Slides in non-.NET environments?**  
+Aspose.Slides is primarily designed for .NET and Java platforms.
+
+**How do I troubleshoot issues with overlapping charts?**  
+Ensure all series are correctly configured, and check for compatibility issues within your chart type settings.
 
 ## Resources
 

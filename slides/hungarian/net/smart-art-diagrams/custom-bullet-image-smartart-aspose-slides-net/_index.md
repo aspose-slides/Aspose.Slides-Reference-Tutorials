@@ -137,20 +137,20 @@ Az útmutató követésével sikeresen testre szabtad a SmartArt-csomópontodat 
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni a felsorolásjel képének méretét?**
-   - Állítsa be a `Stretch` mód a különböző méretekhez való igazításhoz, vagy manuálisan méretezze át a képeket a hozzáadás előtt.
+**Hogyan tudom megváltoztatni a felsorolásjel képének méretét?**  
+Állítsa be a `Stretch` mód a különböző méretekhez való igazításhoz, vagy manuálisan méretezze át a képeket a hozzáadás előtt.
 
-2. **Milyen fájlformátumok támogatottak az egyéni felsorolásjelekhez?**
-   - Az olyan elterjedt formátumok, mint a JPEG, PNG és BMP támogatottak; a kompatibilitást a fájlok szükség szerinti konvertálásával biztosíthatja.
+**Milyen fájlformátumok támogatottak az egyéni felsorolásjelekhez?**  
+Az olyan elterjedt formátumok, mint a JPEG, PNG és BMP támogatottak; a kompatibilitást a fájlok szükség szerinti konvertálásával biztosíthatja.
 
-3. **Alkalmazhatom ezt a testreszabást egy SmartArt-ábra összes csomópontjára?**
-   - Igen, ismételje meg `smart.AllNodes` és alkalmazzon hasonló beállításokat minden csomópontra.
+**Alkalmazhatom ezt a testreszabást egy SmartArt-ábra összes csomópontjára?**  
+Igen, ismételje meg `smart.AllNodes` és alkalmazzon hasonló beállításokat minden csomópontra.
 
-4. **Mit tegyek, ha nem töltődik be a képem?**
-   - Ellenőrizze, hogy a fájl elérési útja helyes-e, és győződjön meg arról, hogy a képfájl létezik-e ezen a helyen.
+**Mit tegyek, ha nem töltődik be a képem?**  
+Ellenőrizze, hogy a fájl elérési útja helyes-e, és győződjön meg arról, hogy a képfájl létezik-e ezen a helyen.
 
-5. **Hogyan tudom tovább testreszabni a SmartArt-grafikáimat?**
-   - Fedezze fel a következő ingatlanokat: `ISmartArt` és `ISmartArtNode` a színek, stílusok és egyebek beállításához.
+**Hogyan tudom tovább testreszabni a SmartArt-grafikáimat?**  
+Fedezze fel a következő ingatlanokat: `ISmartArt` és `ISmartArtNode` a színek, stílusok és egyebek beállításához.
 
 ## Erőforrás
 

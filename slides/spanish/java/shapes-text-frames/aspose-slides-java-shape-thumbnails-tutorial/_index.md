@@ -144,20 +144,20 @@ En este tutorial, aprendiste a crear miniaturas de formas a partir de diapositiv
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para Java?**
-   - Es una potente biblioteca para crear, modificar y convertir presentaciones mediante programación en Java.
+**¿Para qué se utiliza Aspose.Slides para Java?**  
+Es una potente biblioteca para crear, modificar y convertir presentaciones mediante programación en Java.
 
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Procese las diapositivas secuencialmente y libere recursos rápidamente para administrar el uso de la memoria de manera eficaz.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Procese las diapositivas secuencialmente y libere recursos rápidamente para administrar el uso de la memoria de manera eficaz.
 
-3. **¿Puedo extraer imágenes de todas las formas en una diapositiva?**
-   - Sí, pero asegúrese de verificar el tipo de forma utilizando `getShapeType()` antes de extraer una imagen.
+**¿Puedo extraer imágenes de todas las formas en una diapositiva?**  
+Sí, pero asegúrese de verificar el tipo de forma utilizando `getShapeType()` antes de extraer una imagen.
 
-4. **¿Hay soporte para diferentes formatos de imagen?**
-   - Aspose.Slides admite varios formatos de imagen como PNG, JPEG, BMP, etc., a través de `ImageFormat` clase.
+**¿Hay soporte para diferentes formatos de imagen?**  
+Aspose.Slides admite varios formatos de imagen como PNG, JPEG, BMP, etc., a través de `ImageFormat` clase.
 
-5. **¿Qué pasa si encuentro errores durante la implementación?**
-   - Verifique problemas comunes como rutas de archivos y asegúrese de que las formas contengan imágenes antes de la extracción.
+**¿Qué pasa si encuentro errores durante la implementación?**  
+Verifique problemas comunes como rutas de archivos y asegúrese de que las formas contengan imágenes antes de la extracción.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

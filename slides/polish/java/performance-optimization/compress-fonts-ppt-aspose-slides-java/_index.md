@@ -138,20 +138,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak kompresować osa
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel kompresji osadzonych czcionek?**
-   Zmniejszenie rozmiaru pliku przy jednoczesnym zachowaniu jakości prezentacji.
+**Jaki jest cel kompresji osadzonych czcionek?**  
+Zmniejszenie rozmiaru pliku przy jednoczesnym zachowaniu jakości prezentacji.
 
-2. **Czy mogę stosować tę metodę w przypadku plików innych niż PPTX?**
-   W tym samouczku skupiono się na plikach PPTX, ale Aspose.Slides obsługuje również inne formaty.
+**Czy mogę stosować tę metodę w przypadku plików innych niż PPTX?**  
+W tym samouczku skupiono się na plikach PPTX, ale Aspose.Slides obsługuje również inne formaty.
 
-3. **Jak kompresja czcionki wpływa na czytelność tekstu?**
-   Wygląd pliku pozostaje taki sam, zmniejszeniu ulega jedynie jego rozmiar.
+**Jak kompresja czcionki wpływa na czytelność tekstu?**  
+Wygląd pliku pozostaje taki sam, zmniejszeniu ulega jedynie jego rozmiar.
 
-4. **Co się stanie, jeśli podczas kompresji wystąpią błędy?**
-   Sprawdź ścieżki i uprawnienia oraz obsługuj wyjątki w swoim kodzie.
+**Co się stanie, jeśli podczas kompresji wystąpią błędy?**  
+Sprawdź ścieżki i uprawnienia oraz obsługuj wyjątki w swoim kodzie.
 
-5. **Czy Aspose.Slides można używać bezpłatnie w celach komercyjnych?**
-   Dostępna jest wersja próbna, ale w celu wykorzystania komercyjnego wymagany jest zakup licencji.
+**Czy Aspose.Slides można używać bezpłatnie w celach komercyjnych?**  
+Dostępna jest wersja próbna, ale w celu wykorzystania komercyjnego wymagany jest zakup licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

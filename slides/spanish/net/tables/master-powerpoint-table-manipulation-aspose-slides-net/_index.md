@@ -117,16 +117,22 @@ En este tutorial, explicamos cómo acceder y modificar tablas en presentaciones 
 ¿Listo para empezar a implementar? ¡Prueba la solución y descubre cómo puede transformar tu flujo de trabajo en PowerPoint!
 ## Sección de preguntas frecuentes (H2)
 A continuación se muestran algunas preguntas comunes que podría tener:
-1. **¿Cómo manejo tablas con celdas fusionadas usando Aspose.Slides para .NET?**
-   - Se puede acceder a las celdas fusionadas de manera similar; asegúrese de identificar los índices correctos.
-2. **¿Puedo formatear celdas de una tabla mediante programación?**
-   - Sí, Aspose.Slides permite formatear celdas, incluido el tamaño de fuente, el color y los bordes.
-3. **¿Es posible agregar nuevas tablas a una diapositiva con Aspose.Slides para .NET?**
-   - ¡Claro! Puedes crear e insertar nuevas tablas según sea necesario.
-4. **¿Cuáles son las limitaciones del uso de Aspose.Slides para .NET al modificar archivos de PowerPoint?**
-   - Si bien es potente, asegúrese de respetar los límites de tamaño de archivo y las restricciones de complejidad para mantener el rendimiento.
-5. **¿Cómo actualizo sólo diapositivas específicas con cambios en la tabla?**
-   - Utilice la indexación de diapositivas para orientar las actualizaciones a diapositivas específicas dentro de su presentación.
+
+**¿Cómo manejo tablas con celdas fusionadas usando Aspose.Slides para .NET?**  
+Se puede acceder a las celdas fusionadas de manera similar; asegúrese de identificar los índices correctos.
+
+**¿Puedo formatear celdas de una tabla mediante programación?**  
+Sí, Aspose.Slides permite formatear celdas, incluido el tamaño de fuente, el color y los bordes.
+
+**¿Es posible agregar nuevas tablas a una diapositiva con Aspose.Slides para .NET?**  
+¡Claro! Puedes crear e insertar nuevas tablas según sea necesario.
+
+**¿Cuáles son las limitaciones del uso de Aspose.Slides para .NET al modificar archivos de PowerPoint?**  
+Si bien es potente, asegúrese de respetar los límites de tamaño de archivo y las restricciones de complejidad para mantener el rendimiento.
+
+**¿Cómo actualizo sólo diapositivas específicas con cambios en la tabla?**  
+Utilice la indexación de diapositivas para orientar las actualizaciones a diapositivas específicas dentro de su presentación.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)

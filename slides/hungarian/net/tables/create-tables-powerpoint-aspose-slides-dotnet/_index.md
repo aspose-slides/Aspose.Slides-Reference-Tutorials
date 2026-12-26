@@ -146,16 +146,21 @@ Gratulálunk! Most már tudja, hogyan hozhat létre és szabhat testre tábláza
 - Próbáld meg integrálni az Aspose.Slides-t egy nagyobb projektbe vagy alkalmazásba.
 
 ## GYIK szekció
-1. **Dinamikusan módosíthatom a táblázatstílusokat?**
-   - Igen, a prezentáció mentése előtt módosíthatja a tábla tulajdonságait a kódban.
-2. **Lehetséges kettőnél több cellát egyesíteni?**
-   - Teljesen. Igazítsd az indexeket a `MergeCells` szélesebb tartományokhoz.
-3. **Mi van, ha futásidejű hibát tapasztalok az Aspose.Slides használatakor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és ellenőrizze [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) megoldásokért.
-4. **Hogyan formázhatok szöveget a táblázatcellákban?**
-   - Használd a `TextFrame` egy cella tulajdonsága betűtípusok, méretek és színek alkalmazásához.
-5. **Vannak korlátozások a táblázat méretére vonatkozóan az Aspose.Slides esetében?**
-   - Bár az Aspose.Slides jól kezeli a nagyméretű prezentációkat, mindig tesztelje a teljesítményét a konkrét adathalmazokkal.
+
+**Dinamikusan módosíthatom a táblázatstílusokat?**  
+Igen, a prezentáció mentése előtt módosíthatja a tábla tulajdonságait a kódban.
+
+**Lehetséges kettőnél több cellát egyesíteni?**  
+Teljesen. Igazítsd az indexeket a `MergeCells` szélesebb tartományokhoz.
+
+**Mi van, ha futásidejű hibát tapasztalok az Aspose.Slides használatakor?**  
+Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és ellenőrizze [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) megoldásokért.
+
+**Hogyan formázhatok szöveget a táblázatcellákban?**  
+Használd a `TextFrame` egy cella tulajdonsága betűtípusok, méretek és színek alkalmazásához.
+
+**Vannak korlátozások a táblázat méretére vonatkozóan az Aspose.Slides esetében?**  
+Bár az Aspose.Slides jól kezeli a nagyméretű prezentációkat, mindig tesztelje a teljesítményét a konkrét adathalmazokkal.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

@@ -148,16 +148,21 @@ När du använder Aspose.Slides för Java, tänk på följande för att optimera
 den här handledningen utforskade vi hur man lägger till och hämtar makrohyperlänkar med hjälp av Aspose.Slides för Java. Genom att följa dessa steg kan du skapa interaktiva och dynamiska presentationer som förbättrar användarengagemang. För ytterligare utforskning kan du överväga att fördjupa dig i ytterligare funktioner i Aspose.Slides eller integrera det med andra system.
 
 ## FAQ-sektion
-1. **Vad är en makrohyperlänk?**
-   - En makrohyperlänk utlöser specifik kod när man klickar på den i en presentation.
-2. **Hur kan jag ändra storlek och position på former i mina bilder?**
-   - Använd `addAutoShape` metodens parametrar för att justera dimensioner och positionering.
-3. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, men se till att du följer bästa praxis för minneshantering.
-4. **Vad händer om jag stöter på ett fel när jag skapar en hyperlänk?**
-   - Kontrollera att din form är korrekt tillagd och att makronamnet finns.
-5. **Hur kan jag lära mig mer om avancerade funktioner i Aspose.Slides?**
-   - Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för detaljerade guider och API-referenser.
+
+**Vad är en makrohyperlänk?**  
+En makrohyperlänk utlöser specifik kod när man klickar på den i en presentation.
+
+**Hur kan jag ändra storlek och position på former i mina bilder?**  
+Använd `addAutoShape` metodens parametrar för att justera dimensioner och positionering.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, men se till att du följer bästa praxis för minneshantering.
+
+**Vad händer om jag stöter på ett fel när jag skapar en hyperlänk?**  
+Kontrollera att din form är korrekt tillagd och att makronamnet finns.
+
+**Hur kan jag lära mig mer om avancerade funktioner i Aspose.Slides?**  
+Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för detaljerade guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**Omfattande guide till att använda Aspose.Slides för Java: [Officiell dokumentation](https://reference.aspose.com/slides/java/)

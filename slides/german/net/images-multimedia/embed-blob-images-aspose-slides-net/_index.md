@@ -155,20 +155,20 @@ Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um di
 
 ## FAQ-Bereich
 
-1. **Was ist ein Blob-Bild?**
-   - Ein Blob (Binary Large Object) speichert Daten als Binärstrom und ist ideal für die Verarbeitung großer Bilder oder Dateien innerhalb von Anwendungen.
-   
-2. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
+**Was ist ein Blob-Bild?**  
+Ein Blob (Binary Large Object) speichert Daten als Binärstrom und ist ideal für die Verarbeitung großer Bilder oder Dateien innerhalb von Anwendungen.
 
-3. **Welche Vorteile bietet die Verwendung von Streams in .NET?**
-   - Streams ermöglichen eine effiziente Datenverarbeitung und reduzieren den Speicherverbrauch, indem sie die Daten sequenziell verarbeiten, anstatt sie alle auf einmal zu laden.
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
 
-4. **Wie behebe ich das Problem, wenn mein Bild nicht in der Präsentation angezeigt wird?**
-   - Überprüfen Sie Ihren Bildpfad, stellen Sie die ordnungsgemäße Stream-Verarbeitung sicher und prüfen Sie, ob während der `AddImage` Verfahren.
+**Welche Vorteile bietet die Verwendung von Streams in .NET?**  
+Streams ermöglichen eine effiziente Datenverarbeitung und reduzieren den Speicherverbrauch, indem sie die Daten sequenziell verarbeiten, anstatt sie alle auf einmal zu laden.
 
-5. **Gibt es Beschränkungen hinsichtlich der Größe der Bilder, die ich verwenden kann?**
-   - Obwohl Aspose.Slides große Dateien effizient verarbeitet, sollten Sie die Einschränkungen des Systemspeichers berücksichtigen und bei Bedarf die Bildauflösung optimieren.
+**Wie behebe ich das Problem, wenn mein Bild nicht in der Präsentation angezeigt wird?**  
+Überprüfen Sie Ihren Bildpfad, stellen Sie die ordnungsgemäße Stream-Verarbeitung sicher und prüfen Sie, ob während der `AddImage` Verfahren.
+
+**Gibt es Beschränkungen hinsichtlich der Größe der Bilder, die ich verwenden kann?**  
+Obwohl Aspose.Slides große Dateien effizient verarbeitet, sollten Sie die Einschränkungen des Systemspeichers berücksichtigen und bei Bedarf die Bildauflösung optimieren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

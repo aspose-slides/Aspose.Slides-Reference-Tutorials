@@ -183,20 +183,20 @@ class PresentationDemo:
 
 ## 常見問題部分
 
-1. **如何更改形狀的線條顏色？**
-   - 使用 `shape.line_format.fill_format.solid_fill_color.color` 設定您想要的顏色。
+**如何更改形狀的線條顏色？**  
+使用 `shape.line_format.fill_format.solid_fill_color.color` 設定您想要的顏色。
 
-2. **我可以將不同的線條樣式套用到投影片上的多個形狀嗎？**
-   - 是的，您可以在循環或函數中單獨自訂每個形狀的線條格式。
+**我可以將不同的線條樣式套用到投影片上的多個形狀嗎？**  
+是的，您可以在循環或函數中單獨自訂每個形狀的線條格式。
 
-3. **如果我的線條沒有如預期出現怎麼辦？**
-   - 透過設定確保形狀具有可見的輪廓 `fill_format.fill_type` 並檢查顏色設定。
+**如果我的線條沒有如預期出現怎麼辦？**  
+透過設定確保形狀具有可見的輪廓 `fill_format.fill_type` 並檢查顏色設定。
 
-4. **我可以在投影片中添加的形狀數量有限制嗎？**
-   - 雖然沒有嚴格的限制，但如果複雜形狀數量過多，性能可能會下降。
+**我可以在投影片中添加的形狀數量有限制嗎？**  
+雖然沒有嚴格的限制，但如果複雜形狀數量過多，性能可能會下降。
 
-5. **如何確保不同 PowerPoint 版本之間的相容性？**
-   - Aspose.Slides 支援多種格式；檢查 [文件](https://reference.aspose.com/slides/python-net/) 針對特定版本的功能。
+**如何確保不同 PowerPoint 版本之間的相容性？**  
+Aspose.Slides 支援多種格式；檢查 [文件](https://reference.aspose.com/slides/python-net/) 針對特定版本的功能。
 
 ## 資源
 - **文件**：查看詳細指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).

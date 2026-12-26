@@ -132,16 +132,20 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan teknik-teknik ini dalam proye
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides di Linux?**
-   - Gunakan .NET CLI dengan `dotnet add package Aspose.Slides` atau manajer paket pilihan Anda.
-2. **Bisakah saya mengelola font dalam PDF menggunakan Aspose.Slides?**
-   - Ya, Aspose juga menawarkan pustaka khusus untuk manajemen font PDF.
-3. **Bagaimana jika font tidak tercantum dalam daftar font yang diambil?**
-   - Pastikan semua slide dimuat dan periksa gambar atau grafik tertanam yang mungkin menggunakan font berbeda.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses satu slide pada satu waktu, dan buang objek segera setelah tidak lagi diperlukan.
-5. **Apakah ada cara untuk mengotomatiskan pembaruan font di beberapa file?**
-   - Gunakan skrip pemrosesan batch untuk menerapkan perubahan secara konsisten di seluruh pustaka presentasi Anda.
+**Bagaimana cara menginstal Aspose.Slides di Linux?**  
+Gunakan .NET CLI dengan `dotnet add package Aspose.Slides` atau manajer paket pilihan Anda.
+
+**Bisakah saya mengelola font dalam PDF menggunakan Aspose.Slides?**  
+Ya, Aspose juga menawarkan pustaka khusus untuk manajemen font PDF.
+
+**Bagaimana jika font tidak tercantum dalam daftar font yang diambil?**  
+Pastikan semua slide dimuat dan periksa gambar atau grafik tertanam yang mungkin menggunakan font berbeda.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses satu slide pada satu waktu, dan buang objek segera setelah tidak lagi diperlukan.
+
+**Apakah ada cara untuk mengotomatiskan pembaruan font di beberapa file?**  
+Gunakan skrip pemrosesan batch untuk menerapkan perubahan secara konsisten di seluruh pustaka presentasi Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

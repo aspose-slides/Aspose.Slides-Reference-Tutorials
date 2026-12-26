@@ -155,20 +155,20 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités d'As
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un objet OLE dans PowerPoint ?**
-   - Un objet OLE (Object Linking and Embedding) vous permet d'intégrer différents types de fichiers, comme des feuilles Excel ou des PDF, dans une diapositive PowerPoint.
+**Qu'est-ce qu'un objet OLE dans PowerPoint ?**  
+Un objet OLE (Object Linking and Embedding) vous permet d'intégrer différents types de fichiers, comme des feuilles Excel ou des PDF, dans une diapositive PowerPoint.
 
-2. **Comment garantir la compatibilité avec les anciennes versions de PowerPoint ?**
-   - Testez vos fichiers extraits sur différentes versions de PowerPoint pour vérifier la compatibilité.
+**Comment garantir la compatibilité avec les anciennes versions de PowerPoint ?**  
+Testez vos fichiers extraits sur différentes versions de PowerPoint pour vérifier la compatibilité.
 
-3. **Aspose.Slides peut-il extraire d’autres types de fichiers en plus des objets OLE ?**
-   - Oui, il peut gérer divers formats multimédias et de documents intégrés dans les présentations.
+**Aspose.Slides peut-il extraire d’autres types de fichiers en plus des objets OLE ?**  
+Oui, il peut gérer divers formats multimédias et de documents intégrés dans les présentations.
 
-4. **Quelles sont les erreurs courantes lors de l’extraction de données OLE ?**
-   - Les problèmes courants incluent les erreurs de chemin de fichier, les refus d'autorisation ou la tentative de conversion de formes non OLE en `OleObjectFrame`.
+**Quelles sont les erreurs courantes lors de l’extraction de données OLE ?**  
+Les problèmes courants incluent les erreurs de chemin de fichier, les refus d'autorisation ou la tentative de conversion de formes non OLE en `OleObjectFrame`.
 
-5. **Comment gérer efficacement les fichiers PowerPoint volumineux ?**
-   - Envisagez de traiter les diapositives de manière incrémentielle et de gérer soigneusement l’utilisation de la mémoire.
+**Comment gérer efficacement les fichiers PowerPoint volumineux ?**  
+Envisagez de traiter les diapositives de manière incrémentielle et de gérer soigneusement l’utilisation de la mémoire.
 
 ## Ressources
 

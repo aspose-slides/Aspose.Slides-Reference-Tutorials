@@ -152,16 +152,21 @@ Seguindo este guia, você aprendeu a integrar imagens SVG perfeitamente às suas
 **Próximos passos:** Experimente diferentes designs SVG, explore transições de slides ou mergulhe mais fundo na documentação da API do Aspose para técnicas avançadas.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos SVG grandes?**
-   - Otimize o conteúdo SVG removendo metadados desnecessários antes de incorporá-lo.
-2. **Posso adicionar várias imagens SVG a um único slide?**
-   - Sim, crie separadamente `ISvgImage` objetos e uso `addPictureFrame` para cada um.
-3. **E se minha apresentação não for salva corretamente?**
-   - Certifique-se de ter o caminho do arquivo e as permissões corretos e verifique se há exceções durante o processo de salvamento.
-4. **Existem limitações para SVG em arquivos PPTX?**
-   - Embora o Aspose.Slides suporte muitos recursos SVG, algumas animações complexas podem não ser renderizadas como esperado.
-5. **Como posso obter uma licença para funcionalidade completa?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) ou solicite uma licença temporária para testar todos os recursos.
+
+**Como lidar com arquivos SVG grandes?**  
+Otimize o conteúdo SVG removendo metadados desnecessários antes de incorporá-lo.
+
+**Posso adicionar várias imagens SVG a um único slide?**  
+Sim, crie separadamente `ISvgImage` objetos e uso `addPictureFrame` para cada um.
+
+**E se minha apresentação não for salva corretamente?**  
+Certifique-se de ter o caminho do arquivo e as permissões corretos e verifique se há exceções durante o processo de salvamento.
+
+**Existem limitações para SVG em arquivos PPTX?**  
+Embora o Aspose.Slides suporte muitos recursos SVG, algumas animações complexas podem não ser renderizadas como esperado.
+
+**Como posso obter uma licença para funcionalidade completa?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) ou solicite uma licença temporária para testar todos os recursos.
 
 ## Recursos
 - Documentação: [Referência da API Java Aspose.Slides](https://reference.aspose.com/slides/java/)

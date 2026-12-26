@@ -153,11 +153,20 @@ Artık Aspose.Slides for Java kullanarak FODP'yi PPTX'e dönüştürme ve geri d
 
 ## SSS Bölümü
 
-1. **FODP Nedir?** Çerçeve AçıkDocument Sunumu (FODP), ODF paketinin bir parçası olarak geliştirilen, sunumlar için açık standart bir formattır.
-2. **Aspose.Slides'ı kullanarak diğer formatları dönüştürebilir miyim?** Evet, Aspose.Slides PDF, TIFF ve resimler dahil olmak üzere çeşitli formatları destekler.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?** Performansı artırmak için büyük sunumları dönüşüm için daha küçük bölümlere ayırmayı düşünün.
-4. **Sunumları dönüştürürken dosya boyutunda bir sınır var mı?** Aspose.Slides sağlam bir uygulama olmasına rağmen, aşırı büyük dosyalar performansı etkileyebilir; dönüştürmeden önce içeriği optimize etmeyi düşünün.
-5. **Aspose.Slides özellikleri hakkında daha fazla kaynağı nerede bulabilirim?** Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve API referansları için.
+**FODP Nedir?**  
+Çerçeve AçıkDocument Sunumu (FODP), ODF paketinin bir parçası olarak geliştirilen, sunumlar için açık standart bir formattır.
+
+**Aspose.Slides'ı kullanarak diğer formatları dönüştürebilir miyim?**  
+Evet, Aspose.Slides PDF, TIFF ve resimler dahil olmak üzere çeşitli formatları destekler.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performansı artırmak için büyük sunumları dönüşüm için daha küçük bölümlere ayırmayı düşünün.
+
+**Sunumları dönüştürürken dosya boyutunda bir sınır var mı?**  
+Aspose.Slides sağlam bir uygulama olmasına rağmen, aşırı büyük dosyalar performansı etkileyebilir; dönüştürmeden önce içeriği optimize etmeyi düşünün.
+
+**Aspose.Slides özellikleri hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

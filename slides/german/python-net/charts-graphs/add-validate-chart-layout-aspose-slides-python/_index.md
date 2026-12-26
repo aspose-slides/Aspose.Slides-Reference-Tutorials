@@ -152,16 +152,20 @@ Als nächste Schritte können Sie weitere Funktionen von Aspose.Slides erkunden 
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen und die Funktionen der Bibliothek erkunden.
-2. **Welche Diagrammtypen werden von Aspose.Slides unterstützt?**
-   - Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter gruppierte Säulen-, Kreis-, Linien-, Balkendiagramme und mehr.
-3. **Wie gehe ich mit Ausnahmen während der Diagrammvalidierung um?**
-   - Implementieren Sie Try-Except-Blöcke um die Validierungsmethode, um etwaige Fehler ordnungsgemäß abzufangen und zu verwalten.
-4. **Ist es möglich, das Erscheinungsbild des Diagramms weiter anzupassen?**
-   - Absolut! Aspose.Slides ermöglicht eine umfassende Anpassung von Diagrammelementen wie Farben, Schriftarten und Stilen.
-5. **Kann ich Diagramme in anderen Formaten als PPTX exportieren?**
-   - Ja, Aspose.Slides unterstützt mehrere Dateiformate, darunter PDF, SVG und Bilddateien wie PNG oder JPEG.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen und die Funktionen der Bibliothek erkunden.
+
+**Welche Diagrammtypen werden von Aspose.Slides unterstützt?**  
+Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter gruppierte Säulen-, Kreis-, Linien-, Balkendiagramme und mehr.
+
+**Wie gehe ich mit Ausnahmen während der Diagrammvalidierung um?**  
+Implementieren Sie Try-Except-Blöcke um die Validierungsmethode, um etwaige Fehler ordnungsgemäß abzufangen und zu verwalten.
+
+**Ist es möglich, das Erscheinungsbild des Diagramms weiter anzupassen?**  
+Absolut! Aspose.Slides ermöglicht eine umfassende Anpassung von Diagrammelementen wie Farben, Schriftarten und Stilen.
+
+**Kann ich Diagramme in anderen Formaten als PPTX exportieren?**  
+Ja, Aspose.Slides unterstützt mehrere Dateiformate, darunter PDF, SVG und Bilddateien wie PNG oder JPEG.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

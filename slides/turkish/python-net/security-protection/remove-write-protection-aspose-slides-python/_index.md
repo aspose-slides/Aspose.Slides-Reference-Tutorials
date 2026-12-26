@@ -119,20 +119,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint dosyalarında yazma koruma
 
 ## SSS Bölümü
 
-1. **PowerPoint dosyam kaldırıldıktan sonra bile yazmaya karşı korumalı olarak görünüyorsa ne yapmalıyım?**
-   - Geçerli bir lisansa sahip olduğunuzdan ve ek koruma katmanlarının uygulanmadığından emin olun.
-   
-2. **Aspose.Slides for Python'ı birden fazla platformda kullanabilir miyim?**
-   - Evet, Windows, macOS ve Linux ile platformlar arası uyumludur.
+**PowerPoint dosyam kaldırıldıktan sonra bile yazmaya karşı korumalı olarak görünüyorsa ne yapmalıyım?**  
+Geçerli bir lisansa sahip olduğunuzdan ve ek koruma katmanlarının uygulanmadığından emin olun.
 
-3. **Performans sorunları yaşamadan büyük sunumları nasıl yönetebilirim?**
-   - Kodunuzu optimize edin ve görevleri daha küçük operasyonlara bölmeyi düşünün.
+**Aspose.Slides for Python'ı birden fazla platformda kullanabilir miyim?**  
+Evet, Windows, macOS ve Linux ile platformlar arası uyumludur.
 
-4. **Aspose.Slides Python kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı rehberler ve örnekler için.
+**Performans sorunları yaşamadan büyük sunumları nasıl yönetebilirim?**  
+Kodunuzu optimize edin ve görevleri daha küçük operasyonlara bölmeyi düşünün.
 
-5. **Kurulum sırasında bir hatayla karşılaşırsam ne yapmalıyım?**
-   - Python sürüm uyumluluğunuzu kontrol edin ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun.
+**Aspose.Slides Python kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı rehberler ve örnekler için.
+
+**Kurulum sırasında bir hatayla karşılaşırsam ne yapmalıyım?**  
+Python sürüm uyumluluğunuzu kontrol edin ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun.
 
 ## Kaynaklar
 

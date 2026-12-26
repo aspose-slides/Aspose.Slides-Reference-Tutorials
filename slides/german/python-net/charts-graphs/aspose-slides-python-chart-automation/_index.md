@@ -127,20 +127,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python ein 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` in Ihrem Terminal.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` in Ihrem Terminal.
 
-2. **Kann ich eine kostenlose Testversion für kommerzielle Zwecke nutzen?**
-   - Die kostenlose Testversion eignet sich zur Evaluierung, erfordert jedoch eine Lizenz für Produktionsumgebungen.
+**Kann ich eine kostenlose Testversion für kommerzielle Zwecke nutzen?**  
+Die kostenlose Testversion eignet sich zur Evaluierung, erfordert jedoch eine Lizenz für Produktionsumgebungen.
 
-3. **Welche Diagrammtypen werden unterstützt?**
-   - Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter gruppierte Säulen-, Balken-, Linien- und Kreisdiagramme.
+**Welche Diagrammtypen werden unterstützt?**  
+Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter gruppierte Säulen-, Balken-, Linien- und Kreisdiagramme.
 
-4. **Wie kann ich das Erscheinungsbild meiner Diagramme anpassen?**
-   - Verwenden Sie Eigenschaften wie `chart.chart_title.text_frame.text` Titel zu ändern oder `chart.series[i].format.fill.fore_color` für Farben.
+**Wie kann ich das Erscheinungsbild meiner Diagramme anpassen?**  
+Verwenden Sie Eigenschaften wie `chart.chart_title.text_frame.text` Titel zu ändern oder `chart.series[i].format.fill.fore_color` für Farben.
 
-5. **Wo finde ich weitere Dokumentation?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und API-Referenzen.
+**Wo finde ich weitere Dokumentation?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

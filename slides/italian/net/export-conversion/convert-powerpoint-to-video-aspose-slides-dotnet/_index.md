@@ -143,20 +143,20 @@ Pronti a spingervi oltre? Implementate questa conversione nel vostro prossimo pr
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per .NET?**
-   - Si tratta di una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione, inclusa la conversione delle diapositive in formati video.
+**A cosa serve Aspose.Slides per .NET?**  
+Si tratta di una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione, inclusa la conversione delle diapositive in formati video.
 
-2. **Come faccio a regolare il frame rate del video in uscita?**
-   - Cambia il `FPS` costante nel codice per impostare frame rate diversi.
+**Come faccio a regolare il frame rate del video in uscita?**  
+Cambia il `FPS` costante nel codice per impostare frame rate diversi.
 
-3. **Aspose.Slides è in grado di gestire presentazioni di grandi dimensioni senza problemi di prestazioni?**
-   - Sì, con un'adeguata gestione della memoria e tecniche di elaborazione batch.
+**Aspose.Slides è in grado di gestire presentazioni di grandi dimensioni senza problemi di prestazioni?**  
+Sì, con un'adeguata gestione della memoria e tecniche di elaborazione batch.
 
-4. **È necessaria una licenza per utilizzare tutte le funzionalità di Aspose.Slides?**
-   - La prova gratuita consente funzionalità limitate; per l'accesso completo è necessaria una licenza acquistata o temporanea.
+**È necessaria una licenza per utilizzare tutte le funzionalità di Aspose.Slides?**  
+La prova gratuita consente funzionalità limitate; per l'accesso completo è necessaria una licenza acquistata o temporanea.
 
-5. **Come posso integrare questa conversione video in altri sistemi?**
-   - Esporta i fotogrammi generati e utilizza strumenti di editing video o API per compilarli in video all'interno dei tuoi flussi di lavoro esistenti.
+**Come posso integrare questa conversione video in altri sistemi?**  
+Esporta i fotogrammi generati e utilizza strumenti di editing video o API per compilarli in video all'interno dei tuoi flussi di lavoro esistenti.
 
 ## Risorse
 

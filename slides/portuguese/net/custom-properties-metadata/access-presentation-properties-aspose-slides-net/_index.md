@@ -134,16 +134,20 @@ Sinta-se à vontade para tentar implementar essa abordagem em seu próximo proje
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros ao carregar propriedades?**
-   - Verifique se o caminho do arquivo está correto e se as opções de carregamento estão definidas corretamente.
-2. **Posso usar o Aspose.Slides com outras estruturas .NET?**
-   - Sim, ele suporta diversas versões do .NET Framework.
-3. **É seguro acessar metadados sem senha?**
-   - Este método se concentra apenas na leitura de propriedades, sem comprometer a segurança dos arquivos.
-4. **Quais benefícios de desempenho esse recurso oferece?**
-   - Ele reduz o uso de memória carregando o mínimo de dados necessários para sua tarefa.
-5. **Como descarto objetos corretamente no Aspose.Slides?**
-   - Use o `Dispose` método ou `using` declarações para liberar recursos de forma eficiente.
+**Como lidar com erros ao carregar propriedades?**  
+Verifique se o caminho do arquivo está correto e se as opções de carregamento estão definidas corretamente.
+
+**Posso usar o Aspose.Slides com outras estruturas .NET?**  
+Sim, ele suporta diversas versões do .NET Framework.
+
+**É seguro acessar metadados sem senha?**  
+Este método se concentra apenas na leitura de propriedades, sem comprometer a segurança dos arquivos.
+
+**Quais benefícios de desempenho esse recurso oferece?**  
+Ele reduz o uso de memória carregando o mínimo de dados necessários para sua tarefa.
+
+**Como descarto objetos corretamente no Aspose.Slides?**  
+Use o `Dispose` método ou `using` declarações para liberar recursos de forma eficiente.
 
 ## Recursos
 

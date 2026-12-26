@@ -127,20 +127,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và xác thực bố c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
 
-2. **Tôi có thể sử dụng phiên bản dùng thử miễn phí cho mục đích thương mại không?**
-   - Bản dùng thử miễn phí phù hợp để đánh giá nhưng yêu cầu phải có giấy phép cho môi trường sản xuất.
+**Tôi có thể sử dụng phiên bản dùng thử miễn phí cho mục đích thương mại không?**  
+Bản dùng thử miễn phí phù hợp để đánh giá nhưng yêu cầu phải có giấy phép cho môi trường sản xuất.
 
-3. **Những loại biểu đồ nào được hỗ trợ?**
-   - Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ cột, biểu đồ thanh, biểu đồ đường và biểu đồ hình tròn.
+**Những loại biểu đồ nào được hỗ trợ?**  
+Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ cột, biểu đồ thanh, biểu đồ đường và biểu đồ hình tròn.
 
-4. **Làm thế nào để tùy chỉnh giao diện biểu đồ của tôi?**
-   - Sử dụng các thuộc tính như `chart.chart_title.text_frame.text` để sửa đổi tiêu đề hoặc `chart.series[i].format.fill.fore_color` cho màu sắc.
+**Làm thế nào để tùy chỉnh giao diện biểu đồ của tôi?**  
+Sử dụng các thuộc tính như `chart.chart_title.text_frame.text` để sửa đổi tiêu đề hoặc `chart.series[i].format.fill.fore_color` cho màu sắc.
 
-5. **Tôi có thể tìm thêm tài liệu ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài liệu ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

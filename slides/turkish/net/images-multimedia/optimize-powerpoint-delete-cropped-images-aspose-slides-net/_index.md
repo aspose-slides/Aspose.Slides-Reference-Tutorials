@@ -135,16 +135,20 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarından kırpılmış
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini test etmek için ücretsiz deneme sürümünü indirebilirsiniz, ancak çıktı dosyalarına filigran eklenecektir.
-3. **Sunumumdan filigranı nasıl kaldırabilirim?**
-   - Filigranları kaldıran ticari kullanım için geçici bir lisans satın alın veya edinin.
-4. **Aspose.Slides .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, çeşitli .NET sürümlerini destekler; ayrıntılar için resmi belgelere bakın.
-5. **Eğer ne yapmalıyım? `DeletePictureCroppedAreas` null döndürür mü?**
-   - Şeklin geçerli olduğundan emin olun `IPictureFrame` ve kaldırılacak kırpılmış alanların olduğunu.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini test etmek için ücretsiz deneme sürümünü indirebilirsiniz, ancak çıktı dosyalarına filigran eklenecektir.
+
+**Sunumumdan filigranı nasıl kaldırabilirim?**  
+Filigranları kaldıran ticari kullanım için geçici bir lisans satın alın veya edinin.
+
+**Aspose.Slides .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, çeşitli .NET sürümlerini destekler; ayrıntılar için resmi belgelere bakın.
+
+**Eğer ne yapmalıyım? `DeletePictureCroppedAreas` null döndürür mü?**  
+Şeklin geçerli olduğundan emin olun `IPictureFrame` ve kaldırılacak kırpılmış alanların olduğunu.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

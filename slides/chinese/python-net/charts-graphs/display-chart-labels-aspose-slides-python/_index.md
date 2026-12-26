@@ -119,16 +119,21 @@ def display_chart_labels():
 **后续步骤：** 尝试在下一个演示项目中实施这些技术！
 
 ## 常见问题解答部分
-1. **我可以在没有许可证的情况下使用 Aspose.Slides for Python 吗？**
-   - 是的，您可以先免费试用，探索基本功能。
-2. **如何自定义饼图以外的图表类型？**
-   - 探索其他 `ChartType` Aspose.Slides 库中可用的选项。
-3. **如果我的标签重叠或使图表混乱怎么办？**
-   - 调整标签位置和大小，或修改图表类型以获得更好的清晰度。
-4. **我可以对多张幻灯片自动执行此过程吗？**
-   - 是的，通过编程迭代幻灯片来应用这些设置。
-5. **在哪里可以找到更多高级功能？**
-   - 访问 [Aspose 的文档](https://reference.aspose.com/slides/python-net/) 以获得深入的教程和指南。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides for Python 吗？**  
+是的，您可以先免费试用，探索基本功能。
+
+**如何自定义饼图以外的图表类型？**  
+探索其他 `ChartType` Aspose.Slides 库中可用的选项。
+
+**如果我的标签重叠或使图表混乱怎么办？**  
+调整标签位置和大小，或修改图表类型以获得更好的清晰度。
+
+**我可以对多张幻灯片自动执行此过程吗？**  
+是的，通过编程迭代幻灯片来应用这些设置。
+
+**在哪里可以找到更多高级功能？**  
+访问 [Aspose 的文档](https://reference.aspose.com/slides/python-net/) 以获得深入的教程和指南。
 
 ## 资源
 - 文档： [Aspose.Slides Python参考](https://reference.aspose.com/slides/python-net/)

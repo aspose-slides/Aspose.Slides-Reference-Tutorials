@@ -134,16 +134,21 @@ Anda kini telah menguasai cara memuat presentasi PowerPoint dan mengekstraksi ef
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsionalitas ini dengan alat atau API lain yang Anda gunakan setiap hari. Bereksperimenlah dengan berbagai fitur yang ditawarkan oleh Aspose.Slides untuk menemukan lebih banyak cara yang dapat digunakan untuk menyempurnakan proyek Anda.
 
 ## Bagian FAQ
-1. **Berapa versi Python minimum yang diperlukan untuk Aspose.Slides?**
-   - Python 3.x direkomendasikan untuk kompatibilitas optimal.
-2. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Proses slide dalam kelompok yang lebih kecil dan pastikan sumber daya dirilis segera.
-3. **Bisakah saya mengekstrak detail animasi dari semua jenis slide?**
-   - Ya, asalkan animasi diterapkan pada bentuk dalam slide tersebut.
-4. **Apa yang harus saya lakukan jika instalasi saya gagal?**
-   - Periksa versi Python Anda dan coba instal ulang menggunakan `pip install --force-reinstall aspose.slides`.
-5. **Bagaimana saya bisa mendapatkan dukungan untuk fitur lanjutan?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pakar komunitas.
+
+**Berapa versi Python minimum yang diperlukan untuk Aspose.Slides?**  
+Python 3.x direkomendasikan untuk kompatibilitas optimal.
+
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Proses slide dalam kelompok yang lebih kecil dan pastikan sumber daya dirilis segera.
+
+**Bisakah saya mengekstrak detail animasi dari semua jenis slide?**  
+Ya, asalkan animasi diterapkan pada bentuk dalam slide tersebut.
+
+**Apa yang harus saya lakukan jika instalasi saya gagal?**  
+Periksa versi Python Anda dan coba instal ulang menggunakan `pip install --force-reinstall aspose.slides`.
+
+**Bagaimana saya bisa mendapatkan dukungan untuk fitur lanjutan?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pakar komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk referensi API terperinci, kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

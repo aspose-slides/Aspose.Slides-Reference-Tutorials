@@ -120,16 +120,21 @@ Sie haben erfolgreich gelernt, wie Sie VBA-Makros aus PowerPoint-Präsentationen
 **Nächste Schritte**: Versuchen Sie, diese Techniken auf verschiedene Arten von Präsentationen anzuwenden oder diese Funktionalität in einen größeren Automatisierungs-Workflow zu integrieren.
 
 ## FAQ-Bereich
-1. **Kann ich alle VBA-Module auf einmal entfernen?**
-   - Ja, iterieren über `document.vba_project.modules` und entfernen Sie jeden innerhalb der Schleife.
-2. **Was ist, wenn meine Präsentation keine Makros enthält?**
-   - Das Skript nimmt keine Änderungen vor. Stellen Sie sicher, dass Ihre Eingabedatei VBA-Code enthält.
-3. **Wie kann ich Präsentationen mit mehreren Makromodulen handhaben?**
-   - Verwenden Sie eine Schleife, um alle zu durchlaufen `document.vba_project.modules` und entfernen Sie sie nach Bedarf.
-4. **Ist Aspose.Slides für Python für große Dateien geeignet?**
-   - Ja, es ist für die effiziente Verarbeitung umfangreicher PowerPoint-Dateien konzipiert.
-5. **Wo erhalte ich weitere Informationen zu erweiterten Funktionen?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und Beispiele.
+
+**Kann ich alle VBA-Module auf einmal entfernen?**  
+Ja, iterieren über `document.vba_project.modules` und entfernen Sie jeden innerhalb der Schleife.
+
+**Was ist, wenn meine Präsentation keine Makros enthält?**  
+Das Skript nimmt keine Änderungen vor. Stellen Sie sicher, dass Ihre Eingabedatei VBA-Code enthält.
+
+**Wie kann ich Präsentationen mit mehreren Makromodulen handhaben?**  
+Verwenden Sie eine Schleife, um alle zu durchlaufen `document.vba_project.modules` und entfernen Sie sie nach Bedarf.
+
+**Ist Aspose.Slides für Python für große Dateien geeignet?**  
+Ja, es ist für die effiziente Verarbeitung umfangreicher PowerPoint-Dateien konzipiert.
+
+**Wo erhalte ich weitere Informationen zu erweiterten Funktionen?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python .NET-Referenz](https://reference.aspose.com/slides/python-net/)

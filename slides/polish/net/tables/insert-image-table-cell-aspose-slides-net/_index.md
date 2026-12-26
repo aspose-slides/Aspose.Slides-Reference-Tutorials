@@ -164,16 +164,21 @@ Teraz wiesz, jak zautomatyzować wstawianie obrazów do komórek tabeli za pomoc
 Gotowy do wdrożenia tych technik? Zacznij od pobrania najnowszej wersji Aspose.Slides dla .NET z ich oficjalnej strony. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Jak dodać inny format obrazu do komórki tabeli?**
-   - Przed załadowaniem obrazu przekonwertuj go do kompatybilnego formatu, np. JPEG lub PNG.
-2. **Czy mogę dynamicznie zmieniać rozmiar obrazów podczas wstawiania ich do komórek?**
-   - Tak, dostosuj `dblCols` I `dblRows` tablice, aby odpowiednio zmienić wymiary komórek.
-3. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**
-   - Sprawdź, czy wszystkie ścieżki plików są poprawne i czy masz uprawnienia do zapisu w katalogu wyjściowym.
-4. **Jak mogę stosować różne tryby wypełniania obrazów w komórkach?**
-   - Przeglądaj inne `PictureFillMode` opcje takie jak Kafelkowanie lub Środek, aby uzyskać pożądany efekt.
-5. **Czy istnieje limit liczby slajdów i tabel, które mogę utworzyć?**
-   - Aspose.Slides sprawnie obsługuje prezentacje, ale w przypadku bardzo dużych plików należy zwracać uwagę na wykorzystanie pamięci.
+
+**Jak dodać inny format obrazu do komórki tabeli?**  
+Przed załadowaniem obrazu przekonwertuj go do kompatybilnego formatu, np. JPEG lub PNG.
+
+**Czy mogę dynamicznie zmieniać rozmiar obrazów podczas wstawiania ich do komórek?**  
+Tak, dostosuj `dblCols` I `dblRows` tablice, aby odpowiednio zmienić wymiary komórek.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**  
+Sprawdź, czy wszystkie ścieżki plików są poprawne i czy masz uprawnienia do zapisu w katalogu wyjściowym.
+
+**Jak mogę stosować różne tryby wypełniania obrazów w komórkach?**  
+Przeglądaj inne `PictureFillMode` opcje takie jak Kafelkowanie lub Środek, aby uzyskać pożądany efekt.
+
+**Czy istnieje limit liczby slajdów i tabel, które mogę utworzyć?**  
+Aspose.Slides sprawnie obsługuje prezentacje, ale w przypadku bardzo dużych plików należy zwracać uwagę na wykorzystanie pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

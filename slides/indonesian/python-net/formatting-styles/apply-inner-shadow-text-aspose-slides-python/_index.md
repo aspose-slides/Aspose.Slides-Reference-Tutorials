@@ -120,16 +120,21 @@ Menerapkan efek bayangan bagian dalam menggunakan Aspose.Slides for Python dapat
 Untuk mengeksplorasi lebih lanjut apa yang ditawarkan Aspose.Slides, pertimbangkan untuk bereksperimen dengan efek dan fitur lain yang tersedia di perpustakaan.
 
 ## Bagian FAQ
-1. **Bisakah saya menerapkan beberapa efek pada bingkai teks yang tunggal?**
-   - Ya, Aspose.Slides mendukung penerapan berbagai efek secara bersamaan untuk menyempurnakan visual presentasi Anda.
-2. **Bagaimana cara menyesuaikan komponen warna bayangan satu per satu?**
-   - Ubah `shadow_color` atribut (misalnyaBahasa Indonesia: `.r`Bahasa Indonesia: `.g`, `.b`) secara langsung untuk kontrol warna yang tepat.
-3. **Apakah mungkin untuk menerapkan efek ini secara massal di seluruh slide?**
-   - Ya, ulangi koleksi slide dan terapkan efek sesuai kebutuhan secara terprogram.
-4. **Bagaimana jika instalasi Aspose.Slides saya gagal?**
-   - Verifikasi pengaturan lingkungan Python Anda dan pastikan kompatibilitas dengan versi pustaka yang Anda instal.
-5. **Bagaimana saya dapat berkontribusi atau menyarankan perbaikan untuk Aspose.Slides?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk berbagi masukan atau saran.
+
+**Bisakah saya menerapkan beberapa efek pada bingkai teks yang tunggal?**  
+Ya, Aspose.Slides mendukung penerapan berbagai efek secara bersamaan untuk menyempurnakan visual presentasi Anda.
+
+**Bagaimana cara menyesuaikan komponen warna bayangan satu per satu?**  
+Ubah `shadow_color` atribut (misalnyaBahasa Indonesia: `.r`Bahasa Indonesia: `.g`, `.b`) secara langsung untuk kontrol warna yang tepat.
+
+**Apakah mungkin untuk menerapkan efek ini secara massal di seluruh slide?**  
+Ya, ulangi koleksi slide dan terapkan efek sesuai kebutuhan secara terprogram.
+
+**Bagaimana jika instalasi Aspose.Slides saya gagal?**  
+Verifikasi pengaturan lingkungan Python Anda dan pastikan kompatibilitas dengan versi pustaka yang Anda instal.
+
+**Bagaimana saya dapat berkontribusi atau menyarankan perbaikan untuk Aspose.Slides?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk berbagi masukan atau saran.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi referensi API terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

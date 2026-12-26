@@ -123,16 +123,21 @@ W tym samouczku sprawdziliśmy, jak zapisywać prezentacje i pliki list za pomoc
 **Następne kroki:** Wypróbuj wdrożenie w pełni funkcjonalnej aplikacji, która zautomatyzuje cały proces tworzenia prezentacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do zarządzania prezentacjami w różnych formatach z wykorzystaniem języka Python.
-2. **Jak skonfigurować Aspose.Slides na moim komputerze?**
-   - Zainstaluj za pomocą pip i postępuj zgodnie z instrukcjami licencyjnymi opisanymi powyżej.
-3. **Czy mogę zapisać prezentację w różnych formatach?**
-   - Tak, eksploruj `slides.export.SaveFormat` aby zobaczyć obsługiwane opcje.
-4. **Co zrobić, jeśli mój katalog nie istnieje podczas wyświetlania listy plików?**
-   - Obsługuj wyjątki za pomocą bloków try-except, aby sprawnie zarządzać błędami.
-5. **Czy częste zapisywanie dużych prezentacji ma wpływ na wydajność?**
-   - Należy rozważyć optymalizację operacji na plikach i efektywne zarządzanie zasobami w celu zminimalizowania wpływu na środowisko.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do zarządzania prezentacjami w różnych formatach z wykorzystaniem języka Python.
+
+**Jak skonfigurować Aspose.Slides na moim komputerze?**  
+Zainstaluj za pomocą pip i postępuj zgodnie z instrukcjami licencyjnymi opisanymi powyżej.
+
+**Czy mogę zapisać prezentację w różnych formatach?**  
+Tak, eksploruj `slides.export.SaveFormat` aby zobaczyć obsługiwane opcje.
+
+**Co zrobić, jeśli mój katalog nie istnieje podczas wyświetlania listy plików?**  
+Obsługuj wyjątki za pomocą bloków try-except, aby sprawnie zarządzać błędami.
+
+**Czy częste zapisywanie dużych prezentacji ma wpływ na wydajność?**  
+Należy rozważyć optymalizację operacji na plikach i efektywne zarządzanie zasobami w celu zminimalizowania wpływu na środowisko.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

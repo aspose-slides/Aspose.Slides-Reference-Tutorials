@@ -146,16 +146,21 @@ Selamat! Kini Anda tahu cara membuat dan menyesuaikan tabel di PowerPoint menggu
 - Cobalah integrasikan Aspose.Slides ke dalam proyek atau aplikasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Bisakah saya mengubah gaya tabel secara dinamis?**
-   - Ya, Anda dapat mengubah properti tabel dalam kode sebelum menyimpan presentasi.
-2. **Apakah mungkin untuk menggabungkan lebih dari dua sel?**
-   - Tentu saja. Sesuaikan indeks di `MergeCells` untuk jangkauan yang lebih luas.
-3. **Bagaimana jika saya mengalami kesalahan runtime dengan Aspose.Slides?**
-   - Pastikan semua dependensi terinstal dengan benar dan periksa [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk solusi.
-4. **Bagaimana cara memformat teks dalam sel tabel?**
-   - Gunakan `TextFrame` properti sel untuk menerapkan gaya font, ukuran, dan warna.
-5. **Apakah ada batasan ukuran tabel dengan Aspose.Slides?**
-   - Meskipun Aspose.Slides menangani presentasi besar dengan baik, selalu uji kinerja dengan set data spesifik Anda.
+
+**Bisakah saya mengubah gaya tabel secara dinamis?**  
+Ya, Anda dapat mengubah properti tabel dalam kode sebelum menyimpan presentasi.
+
+**Apakah mungkin untuk menggabungkan lebih dari dua sel?**  
+Tentu saja. Sesuaikan indeks di `MergeCells` untuk jangkauan yang lebih luas.
+
+**Bagaimana jika saya mengalami kesalahan runtime dengan Aspose.Slides?**  
+Pastikan semua dependensi terinstal dengan benar dan periksa [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk solusi.
+
+**Bagaimana cara memformat teks dalam sel tabel?**  
+Gunakan `TextFrame` properti sel untuk menerapkan gaya font, ukuran, dan warna.
+
+**Apakah ada batasan ukuran tabel dengan Aspose.Slides?**  
+Meskipun Aspose.Slides menangani presentasi besar dengan baik, selalu uji kinerja dengan set data spesifik Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

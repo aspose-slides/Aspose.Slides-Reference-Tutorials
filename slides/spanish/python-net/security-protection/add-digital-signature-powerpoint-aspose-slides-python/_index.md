@@ -150,16 +150,20 @@ Los próximos pasos podrían incluir explorar más funciones de Aspose.Slides, c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una firma digital en PowerPoint?**
-   - Una firma digital autentica la identidad del remitente y garantiza que el documento no haya sido alterado.
-2. **¿Cómo obtengo un certificado digital para firmar?**
-   - Compre de una autoridad de certificación confiable o solicite una a su organización si está disponible.
-3. **¿Puedo utilizar este método con presentaciones existentes?**
-   - Sí, puedes cargar una presentación existente y agregarle una firma como se muestra.
-4. **¿Es posible eliminar una firma digital una vez agregada?**
-   - Las firmas digitales normalmente no se eliminan, pero se pueden verificar o actualizar con otras nuevas.
-5. **¿Cómo gestiona Aspose.Slides presentaciones grandes?**
-   - Administra los recursos de manera eficiente; sin embargo, para archivos muy grandes, considere optimizar su flujo de trabajo como se menciona en la sección de rendimiento.
+**¿Qué es una firma digital en PowerPoint?**  
+Una firma digital autentica la identidad del remitente y garantiza que el documento no haya sido alterado.
+
+**¿Cómo obtengo un certificado digital para firmar?**  
+Compre de una autoridad de certificación confiable o solicite una a su organización si está disponible.
+
+**¿Puedo utilizar este método con presentaciones existentes?**  
+Sí, puedes cargar una presentación existente y agregarle una firma como se muestra.
+
+**¿Es posible eliminar una firma digital una vez agregada?**  
+Las firmas digitales normalmente no se eliminan, pero se pueden verificar o actualizar con otras nuevas.
+
+**¿Cómo gestiona Aspose.Slides presentaciones grandes?**  
+Administra los recursos de manera eficiente; sin embargo, para archivos muy grandes, considere optimizar su flujo de trabajo como se menciona en la sección de rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

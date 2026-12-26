@@ -163,16 +163,21 @@ Ready to put this into practice? Experiment with different texts and scenarios t
 ## FAQ Section
 
 ### Common Questions:
-1. **How do I handle case sensitivity when replacing text?**
-   - Aspose.Slides performs a case-sensitive search by default, but you can modify the logic to ignore case.
-2. **Can I replace text across multiple presentations at once?**
-   - Yes, iterate over your presentation files in a loop and apply the same logic.
-3. **What if my placeholder appears as part of another word?**
-   - Adjust your search criteria or use regular expressions for more precise matching.
-4. **Is there support for replacing images instead of text?**
-   - While this tutorial focuses on text, Aspose.Slides also offers APIs to manage and replace images within presentations.
-5. **How do I handle slides with no placeholders?**
-   - Ensure your logic includes checks for the existence of placeholders before attempting replacements.
+
+**How do I handle case sensitivity when replacing text?**  
+Aspose.Slides performs a case-sensitive search by default, but you can modify the logic to ignore case.
+
+**Can I replace text across multiple presentations at once?**  
+Yes, iterate over your presentation files in a loop and apply the same logic.
+
+**What if my placeholder appears as part of another word?**  
+Adjust your search criteria or use regular expressions for more precise matching.
+
+**Is there support for replacing images instead of text?**  
+While this tutorial focuses on text, Aspose.Slides also offers APIs to manage and replace images within presentations.
+
+**How do I handle slides with no placeholders?**  
+Ensure your logic includes checks for the existence of placeholders before attempting replacements.
 
 ## Resources
 

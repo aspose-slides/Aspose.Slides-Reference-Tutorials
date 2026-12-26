@@ -166,20 +166,21 @@ Nhóm hình dạng cho phép bạn quản lý nhiều hình dạng như một th
 Bằng cách làm chủ căn chỉnh hình dạng với Aspose.Slides for Java, bạn có thể tạo các bài thuyết trình PowerPoint chuyên nghiệp và hấp dẫn về mặt hình ảnh. Thử nghiệm với các căn chỉnh và nhóm khác nhau để tìm ra cách phù hợp nhất với nhu cầu của bạn. Sẵn sàng đưa kỹ năng thuyết trình của bạn lên một tầm cao mới? Hãy thử áp dụng các kỹ thuật này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web Aspose.
 
-2. **Tôi có thể căn chỉnh hình dạng trên nhiều slide không?**
-   - Có, lặp lại các slide và áp dụng các phương pháp căn chỉnh khi cần.
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web Aspose.
 
-3. **Những vấn đề thường gặp khi căn chỉnh hình dạng là gì?**
-   - Đảm bảo tọa độ chính xác; sự sai lệch thường là do giá trị định vị không chính xác.
+**Tôi có thể căn chỉnh hình dạng trên nhiều slide không?**  
+Có, lặp lại các slide và áp dụng các phương pháp căn chỉnh khi cần.
 
-4. **Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý tài nguyên hợp lý và sử dụng xử lý hàng loạt để tối ưu hóa hiệu suất.
+**Những vấn đề thường gặp khi căn chỉnh hình dạng là gì?**  
+Đảm bảo tọa độ chính xác; sự sai lệch thường là do giá trị định vị không chính xác.
 
-5. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí nhưng cần phải có giấy phép để có quyền truy cập đầy đủ.
+**Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý tài nguyên hợp lý và sử dụng xử lý hàng loạt để tối ưu hóa hiệu suất.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí nhưng cần phải có giấy phép để có quyền truy cập đầy đủ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -147,16 +147,21 @@ Kami telah mempelajari cara menghapus slide menggunakan referensinya dengan Aspo
 Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Slides yang lebih canggih atau mengintegrasikan solusi ini ke dalam proyek-proyek yang lebih besar. Cobalah menerapkannya di aplikasi Anda sendiri, dan temukan bagaimana hal itu dapat meningkatkan efisiensi!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka lengkap untuk mengelola presentasi secara terprogram.
-2. **Bagaimana cara menangani pengecualian saat menghapus slide?**
-   - Gunakan blok try-catch-finally untuk mengelola sumber daya secara efektif.
-3. **Bisakah saya menghapus beberapa slide sekaligus?**
-   - Ya, ulangi pada koleksi slide dan hapus sesuai kebutuhan.
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Menawarkan uji coba gratis untuk tujuan evaluasi; lisensi tersedia untuk pembelian.
-5. **Format apa yang didukung Aspose.Slides?**
-   - Mendukung PPT, PPTX, PDF, dan banyak lagi, membuatnya serbaguna untuk berbagai aplikasi.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka lengkap untuk mengelola presentasi secara terprogram.
+
+**Bagaimana cara menangani pengecualian saat menghapus slide?**  
+Gunakan blok try-catch-finally untuk mengelola sumber daya secara efektif.
+
+**Bisakah saya menghapus beberapa slide sekaligus?**  
+Ya, ulangi pada koleksi slide dan hapus sesuai kebutuhan.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Menawarkan uji coba gratis untuk tujuan evaluasi; lisensi tersedia untuk pembelian.
+
+**Format apa yang didukung Aspose.Slides?**  
+Mendukung PPT, PPTX, PDF, dan banyak lagi, membuatnya serbaguna untuk berbagai aplikasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

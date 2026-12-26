@@ -101,16 +101,22 @@ Kami telah membahas cara mengotomatiskan penggantian font dalam file PowerPoint 
 ### Langkah Berikutnya:
 Cobalah bereksperimen dengan fitur Aspose.Slides lainnya untuk lebih meningkatkan keterampilan manajemen presentasi Anda!
 ## Bagian FAQ
-1. **Apa kegunaan utama Aspose.Slides untuk Python?**
-   - Digunakan untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram.
-2. **Bisakah saya mengganti beberapa font sekaligus?**
-   - Ya, Anda dapat menjalankan beberapa `replace_font` panggilan dalam satu sesi untuk mengubah beberapa font.
-3. **Bagaimana cara menangani masalah lisensi font?**
-   - Pastikan font pengganti dilisensikan untuk digunakan di lingkungan Anda. Aspose menangani rendering font tetapi tidak menangani pemberian lisensi.
-4. **Bagaimana jika presentasi saya tidak tersimpan setelah diubah?**
-   - Verifikasi jalur direktori dan izin, dan pastikan skrip berjalan tanpa kesalahan sebelum mencoba menyimpan.
-5. **Apakah ada batasan jumlah slide atau font yang dapat saya proses?**
-   - Meskipun Aspose.Slides kuat, pemrosesan presentasi yang sangat besar mungkin memerlukan teknik pengoptimalan seperti manajemen memori.
+
+**Apa kegunaan utama Aspose.Slides untuk Python?**  
+Digunakan untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram.
+
+**Bisakah saya mengganti beberapa font sekaligus?**  
+Ya, Anda dapat menjalankan beberapa `replace_font` panggilan dalam satu sesi untuk mengubah beberapa font.
+
+**Bagaimana cara menangani masalah lisensi font?**  
+Pastikan font pengganti dilisensikan untuk digunakan di lingkungan Anda. Aspose menangani rendering font tetapi tidak menangani pemberian lisensi.
+
+**Bagaimana jika presentasi saya tidak tersimpan setelah diubah?**  
+Verifikasi jalur direktori dan izin, dan pastikan skrip berjalan tanpa kesalahan sebelum mencoba menyimpan.
+
+**Apakah ada batasan jumlah slide atau font yang dapat saya proses?**  
+Meskipun Aspose.Slides kuat, pemrosesan presentasi yang sangat besar mungkin memerlukan teknik pengoptimalan seperti manajemen memori.
+
 ## Sumber daya
 - [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)

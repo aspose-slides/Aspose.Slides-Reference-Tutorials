@@ -167,17 +167,17 @@ Bu çözümü kendiniz denemeye hazır mısınız? Kodlara dalın ve bugün etki
 
 ## SSS Bölümü
 
-1. **Çalışma kitaplarını kopyalarken dosya yolu hatalarını nasıl giderebilirim?**
-   - Yolların doğru şekilde belirtildiğinden emin olun, gerekirse açıklık sağlamak için mutlak yollar kullanın ve dizin izinlerini kontrol edin.
+**Çalışma kitaplarını kopyalarken dosya yolu hatalarını nasıl giderebilirim?**  
+Yolların doğru şekilde belirtildiğinden emin olun, gerekirse açıklık sağlamak için mutlak yollar kullanın ve dizin izinlerini kontrol edin.
 
-2. **Aspose.Slides grafiklerdeki büyük veri kümelerini işleyebilir mi?**
-   - Evet, ancak performans sistem kaynaklarına bağlı olarak değişebilir. Entegrasyondan önce veri kümelerini optimize etmeyi düşünün.
+**Aspose.Slides grafiklerdeki büyük veri kümelerini işleyebilir mi?**  
+Evet, ancak performans sistem kaynaklarına bağlı olarak değişebilir. Entegrasyondan önce veri kümelerini optimize etmeyi düşünün.
 
-3. **Sunum sırasında grafikleri dinamik olarak güncellemek mümkün müdür?**
-   - Harici çalışma kitaplarına bağlı grafikler, kaynak Excel dosyasını yenileyip PowerPoint'i yeniden açarak güncellenebilir.
+**Sunum sırasında grafikleri dinamik olarak güncellemek mümkün müdür?**  
+Harici çalışma kitaplarına bağlı grafikler, kaynak Excel dosyasını yenileyip PowerPoint'i yeniden açarak güncellenebilir.
 
-4. **Python için Aspose.Slides kurulumunda karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında kurulum hataları, lisanslama kurulumu karışıklığı ve Python ile sürüm uyumluluk sorunları yer alır.
+**Python için Aspose.Slides kurulumunda karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında kurulum hataları, lisanslama kurulumu karışıklığı ve Python ile sürüm uyumluluk sorunları yer alır.
 
-5. **Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Ürünün yeteneklerini değerlendirmek için ek süre sağlanması talebinde bulunmak.
+**Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Ürünün yeteneklerini değerlendirmek için ek süre sağlanması talebinde bulunmak.

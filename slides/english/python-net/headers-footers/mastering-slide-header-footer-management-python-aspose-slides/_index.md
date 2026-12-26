@@ -178,5 +178,6 @@ In this tutorial, we've explored how Aspose.Slides for Python simplifies header 
 Experiment with other features of Aspose.Slides to further customize your presentations. Consider integrating it into your existing workflows or projects for more automated and efficient presentation management.
 
 ## FAQ Section (H2)
-1. **How do I set a custom footer text?**
-   - Use the `set_footer_and_child_footers_text` method with your desired text as the parameter.
+
+**How do I set a custom footer text?**  
+Use the `set_footer_and_child_footers_text` method with your desired text as the parameter.

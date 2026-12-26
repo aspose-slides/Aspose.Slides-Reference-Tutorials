@@ -151,16 +151,20 @@ Ontdek de extra functies van Aspose.Slides, zoals diaovergangen of animaties, om
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen `AddClone` En `InsertClone`?**
-   - `AddClone` voegt aan het einde een gekloonde dia toe, terwijl `InsertClone` plaatst het op een bepaalde index.
-2. **Kan ik dia's van de ene presentatie naar de andere klonen?**
-   - Ja, u kunt dia's tussen presentaties verplaatsen met behulp van aanvullende stappen die niet in deze tutorial worden behandeld.
-3. **Hoe zorg ik ervoor dat Aspose.Slides correct is geïnstalleerd?**
-   - Controleer de installatie via NuGet Package Manager of controleer de projectverwijzingen naar het pakket.
-4. **Wat moet ik doen als mijn gekloonde dia er anders uitziet dan verwacht?**
-   - Zorg ervoor dat alle inhoud en stijlen correct worden gerefereerd in uw kloonbewerkingen.
-5. **Zijn er beperkingen aan het klonen van slides?**
-   - Bij zeer grote presentaties kunnen de prestaties variëren. Overweeg om taken op te splitsen in hanteerbare delen.
+**Wat is het verschil tussen `AddClone` En `InsertClone`?**  
+`AddClone` voegt aan het einde een gekloonde dia toe, terwijl `InsertClone` plaatst het op een bepaalde index.
+
+**Kan ik dia's van de ene presentatie naar de andere klonen?**  
+Ja, u kunt dia's tussen presentaties verplaatsen met behulp van aanvullende stappen die niet in deze tutorial worden behandeld.
+
+**Hoe zorg ik ervoor dat Aspose.Slides correct is geïnstalleerd?**  
+Controleer de installatie via NuGet Package Manager of controleer de projectverwijzingen naar het pakket.
+
+**Wat moet ik doen als mijn gekloonde dia er anders uitziet dan verwacht?**  
+Zorg ervoor dat alle inhoud en stijlen correct worden gerefereerd in uw kloonbewerkingen.
+
+**Zijn er beperkingen aan het klonen van slides?**  
+Bij zeer grote presentaties kunnen de prestaties variëren. Overweeg om taken op te splitsen in hanteerbare delen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/)

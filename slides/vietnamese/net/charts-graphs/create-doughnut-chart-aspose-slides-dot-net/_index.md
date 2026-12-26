@@ -141,20 +141,20 @@ Bạn đã sẵn sàng thử chưa? Hãy vào phần tài nguyên bên dưới v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**  
-   Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để tôi có thể thay đổi màu sắc của các phần bánh rán?**  
-   Sử dụng `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` để điều chỉnh thuộc tính tô.
+**Làm thế nào để tôi có thể thay đổi màu sắc của các phần bánh rán?**  
+Sử dụng `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` để điều chỉnh thuộc tính tô.
 
-3. **Tôi có thể tạo nhiều biểu đồ trong một bài thuyết trình không?**  
-   Có, bạn có thể thêm nhiều biểu đồ tùy theo nhu cầu bằng cách lặp lại các bước tạo biểu đồ trên các slide hoặc vị trí khác nhau.
+**Tôi có thể tạo nhiều biểu đồ trong một bài thuyết trình không?**  
+Có, bạn có thể thêm nhiều biểu đồ tùy theo nhu cầu bằng cách lặp lại các bước tạo biểu đồ trên các slide hoặc vị trí khác nhau.
 
-4. **Làm thế nào để tôi cấp phép Aspose.Slides cho .NET để sử dụng cho mục đích thương mại?**  
-   Mua giấy phép thông qua trang web chính thức của Aspose để sử dụng cho mục đích thương mại.
+**Làm thế nào để tôi cấp phép Aspose.Slides cho .NET để sử dụng cho mục đích thương mại?**  
+Mua giấy phép thông qua trang web chính thức của Aspose để sử dụng cho mục đích thương mại.
 
-5. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
-   Kiểm tra quyền truy cập đường dẫn tệp và đảm bảo tham chiếu dự án của bạn được cập nhật.
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
+Kiểm tra quyền truy cập đường dẫn tệp và đảm bảo tham chiếu dự án của bạn được cập nhật.
 
 ## Tài nguyên
 

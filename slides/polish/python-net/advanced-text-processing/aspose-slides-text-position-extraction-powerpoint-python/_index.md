@@ -132,20 +132,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie z przykładow
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby zacząć.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby zacząć.
 
-2. **Czym jest licencja tymczasowa i jak mogę ją uzyskać?**
-   - Tymczasowa licencja umożliwia pełny dostęp do funkcji bez ograniczeń. Złóż wniosek za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/).
+**Czym jest licencja tymczasowa i jak mogę ją uzyskać?**  
+Tymczasowa licencja umożliwia pełny dostęp do funkcji bez ograniczeń. Złóż wniosek za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Czy mogę wyodrębnić współrzędne z wielu slajdów?**
-   - Tak, powtórz `presentation.slides` aby opracowywać każdy slajd indywidualnie.
+**Czy mogę wyodrębnić współrzędne z wielu slajdów?**  
+Tak, powtórz `presentation.slides` aby opracowywać każdy slajd indywidualnie.
 
-4. **Co zrobić, jeśli indeks kształtu tekstu jest niepoprawny?**
-   - Sprawdź dokładnie strukturę swojej prezentacji i odpowiednio dostosuj indeksy.
+**Co zrobić, jeśli indeks kształtu tekstu jest niepoprawny?**  
+Sprawdź dokładnie strukturę swojej prezentacji i odpowiednio dostosuj indeksy.
 
-5. **Czy istnieją jakieś ograniczenia w wyodrębnianiu współrzędnych za pomocą Aspose.Slides?**
-   - Mimo że aplikacja jest wydajna, należy upewnić się, że posiada się ważną licencję, aby korzystać z niej w pełni po zakończeniu okresu próbnego.
+**Czy istnieją jakieś ograniczenia w wyodrębnianiu współrzędnych za pomocą Aspose.Slides?**  
+Mimo że aplikacja jest wydajna, należy upewnić się, że posiada się ważną licencję, aby korzystać z niej w pełni po zakończeniu okresu próbnego.
 
 ## Zasoby
 

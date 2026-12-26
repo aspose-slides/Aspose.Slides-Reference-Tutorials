@@ -199,10 +199,11 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatod be az Aspose.Slides-t 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides elsődleges felhasználása Java-ban?**
-   - Automatizálja a prezentációk létrehozását, szerkesztését és kezelését Java alkalmazásokban.
-2. **Létrehozhatok összetett diaelrendezéseket az Aspose.Slides segítségével?**
-   - Igen, bonyolult diadizájnokat hozhat létre különféle alakzatok kombinálásával,
+**Mi az Aspose.Slides elsődleges felhasználása Java-ban?**  
+Automatizálja a prezentációk létrehozását, szerkesztését és kezelését Java alkalmazásokban.
+
+**Létrehozhatok összetett diaelrendezéseket az Aspose.Slides segítségével?**  
+Igen, bonyolult diadizájnokat hozhat létre különféle alakzatok kombinálásával,
 
 ## Kulcsszóajánlások
 - "Aspose.Slides Java-hoz"

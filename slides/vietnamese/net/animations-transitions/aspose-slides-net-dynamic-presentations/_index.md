@@ -143,16 +143,21 @@ Bây giờ bạn đã thành thạo cách thêm slide, quản lý các phần v�
 Khám phá thêm các chức năng của Aspose.Slides bằng cách tìm hiểu sâu hơn về nó [tài liệu](https://reference.aspose.com/slides/net/). Thử nghiệm với nhiều bố cục, loại phương tiện và hiệu ứng chuyển tiếp khác nhau để nâng cao thiết kế bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm nhiều phần vào một slide không?**
-   Có, bạn có thể liên kết nhiều slide với một phần bằng cách sử dụng `AddSection`.
-2. **Aspose.Slides hỗ trợ những định dạng nào ngoài PPTX?**
-   Nó hỗ trợ nhiều định dạng khác nhau bao gồm PPT, ODP và PDF.
-3. **Làm thế nào để thay đổi bố cục của một slide hiện có?**
-   Bạn có thể sửa đổi bố cục trang chiếu bằng cách sử dụng bộ sưu tập LayoutSlide trong đối tượng trình bày của mình.
-4. **Tôi có thể sử dụng Aspose.Slides để xử lý hàng loạt bài thuyết trình không?**
-   Chắc chắn rồi, nó được thiết kế để xử lý các hoạt động hàng loạt một cách hiệu quả.
-5. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   Hãy cân nhắc việc nộp đơn xin cấp giấy phép tạm thời hoặc gia hạn giấy phép hiện tại của bạn thông qua [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy).
+
+**Tôi có thể thêm nhiều phần vào một slide không?**  
+Có, bạn có thể liên kết nhiều slide với một phần bằng cách sử dụng `AddSection`.
+
+**Aspose.Slides hỗ trợ những định dạng nào ngoài PPTX?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm PPT, ODP và PDF.
+
+**Làm thế nào để thay đổi bố cục của một slide hiện có?**  
+Bạn có thể sửa đổi bố cục trang chiếu bằng cách sử dụng bộ sưu tập LayoutSlide trong đối tượng trình bày của mình.
+
+**Tôi có thể sử dụng Aspose.Slides để xử lý hàng loạt bài thuyết trình không?**  
+Chắc chắn rồi, nó được thiết kế để xử lý các hoạt động hàng loạt một cách hiệu quả.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Hãy cân nhắc việc nộp đơn xin cấp giấy phép tạm thời hoặc gia hạn giấy phép hiện tại của bạn thông qua [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

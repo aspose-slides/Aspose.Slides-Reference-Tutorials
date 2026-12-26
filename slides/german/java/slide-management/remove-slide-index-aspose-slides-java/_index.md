@@ -114,16 +114,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für Java eine Folie anhand ihr
 Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren und sehen Sie, wie sie Ihren Arbeitsablauf verbessert!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Java?**
-   - Verwenden Sie Maven, Gradle oder laden Sie direkt von der [Veröffentlichungsseite](https://releases.aspose.com/slides/java/).
-2. **Was ist eine temporäre Lizenz für Aspose.Slides?**
-   - Eine temporäre Lizenz ermöglicht eine erweiterte Evaluierung über die kostenlose Testversion hinaus.
-3. **Kann ich mehrere Folien gleichzeitig entfernen?**
-   - Ja, durchläuft die Indizes und verwendet `removeAt()` für jede Folie, die Sie löschen möchten.
-4. **Was passiert, wenn ich versuche, einen nicht vorhandenen Folienindex zu entfernen?**
-   - Es wird eine Ausnahme ausgelöst. Stellen Sie vor dem Entfernen sicher, dass Ihr Index gültig ist.
-5. **Wie kann Aspose.Slides meine Java-Anwendungen verbessern?**
-   - Es bietet robuste Funktionen für das Präsentationsmanagement und ermöglicht eine nahtlose Integration in Geschäftsabläufe.
+
+**Wie installiere ich Aspose.Slides für Java?**  
+Verwenden Sie Maven, Gradle oder laden Sie direkt von der [Veröffentlichungsseite](https://releases.aspose.com/slides/java/).
+
+**Was ist eine temporäre Lizenz für Aspose.Slides?**  
+Eine temporäre Lizenz ermöglicht eine erweiterte Evaluierung über die kostenlose Testversion hinaus.
+
+**Kann ich mehrere Folien gleichzeitig entfernen?**  
+Ja, durchläuft die Indizes und verwendet `removeAt()` für jede Folie, die Sie löschen möchten.
+
+**Was passiert, wenn ich versuche, einen nicht vorhandenen Folienindex zu entfernen?**  
+Es wird eine Ausnahme ausgelöst. Stellen Sie vor dem Entfernen sicher, dass Ihr Index gültig ist.
+
+**Wie kann Aspose.Slides meine Java-Anwendungen verbessern?**  
+Es bietet robuste Funktionen für das Präsentationsmanagement und ermöglicht eine nahtlose Integration in Geschäftsabläufe.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

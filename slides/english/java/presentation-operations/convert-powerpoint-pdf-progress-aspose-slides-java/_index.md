@@ -154,16 +154,20 @@ As next steps, explore more features of Aspose.Slides or integrate the conversio
 
 ## FAQ Section
 
-1. **How do I set up Aspose.Slides for a large project?**
-   - Use Maven or Gradle to manage dependencies effectively.
-2. **Can I customize the PDF output further?**
-   - Yes, `PdfOptions` offers various settings like compliance levels and encryption.
-3. **What if my conversion fails halfway through?**
-   - Implement error handling within your progress callback to manage partial conversions gracefully.
-4. **Is this method suitable for real-time web applications?**
-   - For high-performance needs, consider asynchronous processing or cloud-based solutions.
-5. **How do I handle files larger than available memory?**
-   - Optimize Java Virtual Machine settings and use efficient file handling practices.
+**How do I set up Aspose.Slides for a large project?**  
+Use Maven or Gradle to manage dependencies effectively.
+
+**Can I customize the PDF output further?**  
+Yes, `PdfOptions` offers various settings like compliance levels and encryption.
+
+**What if my conversion fails halfway through?**  
+Implement error handling within your progress callback to manage partial conversions gracefully.
+
+**Is this method suitable for real-time web applications?**  
+For high-performance needs, consider asynchronous processing or cloud-based solutions.
+
+**How do I handle files larger than available memory?**  
+Optimize Java Virtual Machine settings and use efficient file handling practices.
 
 ## Resources
 

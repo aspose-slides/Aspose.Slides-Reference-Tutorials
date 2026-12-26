@@ -144,16 +144,21 @@ PowerPoint簡報中的數位簽章可套用於各種場景：
 **嘗試在您的下一個專案中實施此解決方案並親身體驗其好處！**
 
 ## 常見問題部分
-1. **什麼是數位簽章？**
-   - 數位簽章可確保文件的完整性，證明文件自簽章以來未被變更。
-2. **除了 PPTX 之外，我還可以使用 Aspose.Slides 用於其他格式嗎？**
-   - 是的，Aspose.Slides 支援各種簡報格式，包括 PPT 和 PDF。
-3. **如何免費試用 Aspose.Slides？**
-   - 訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/slides/java/) 開始測試該庫。
-4. **證書密碼錯誤怎麼辦？**
-   - 仔細檢查您的密碼並確保它與您存取數位憑證的密碼相符。
-5. **如何將 Aspose.Slides 與其他系統整合？**
-   - 探索使用 REST API 或與 Java 應用程式相容的中間件解決方案的整合可能性。
+
+**什麼是數位簽章？**  
+數位簽章可確保文件的完整性，證明文件自簽章以來未被變更。
+
+**除了 PPTX 之外，我還可以使用 Aspose.Slides 用於其他格式嗎？**  
+是的，Aspose.Slides 支援各種簡報格式，包括 PPT 和 PDF。
+
+**如何免費試用 Aspose.Slides？**  
+訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/slides/java/) 開始測試該庫。
+
+**證書密碼錯誤怎麼辦？**  
+仔細檢查您的密碼並確保它與您存取數位憑證的密碼相符。
+
+**如何將 Aspose.Slides 與其他系統整合？**  
+探索使用 REST API 或與 Java 應用程式相容的中間件解決方案的整合可能性。
 
 ## 資源
 - **文件**：有關詳細信息，請參閱 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).

@@ -143,16 +143,20 @@ Vous avez appris à configurer Aspose.Slides, à extraire des hyperliens factice
 
 ## Section FAQ
 
-1. **Puis-je extraire des hyperliens de toutes les diapositives à la fois ?**
-   - Oui, parcourez chaque diapositive et appliquez la même logique d’extraction.
-2. **Est-il possible de modifier les liens extraits ?**
-   - Absolument ! Vous pouvez remplacer ou mettre à jour les hyperliens selon vos besoins grâce aux méthodes Aspose.Slides.
-3. **Comment gérer les liens brisés ?**
-   - Utilisez des contrôles de validation après l’extraction pour identifier et rectifier les URL cassées.
-4. **Cette méthode peut-elle être utilisée dans le traitement par lots ?**
-   - Oui, intégrez la logique dans des scripts pour un traitement par lots automatisé.
-5. **Quels sont les problèmes courants lors de l’extraction d’hyperliens ?**
-   - Les défis courants incluent des indices de forme incorrects et des fichiers inaccessibles : assurez-vous que les chemins et les indices sont validés.
+**Puis-je extraire des hyperliens de toutes les diapositives à la fois ?**  
+Oui, parcourez chaque diapositive et appliquez la même logique d’extraction.
+
+**Est-il possible de modifier les liens extraits ?**  
+Absolument ! Vous pouvez remplacer ou mettre à jour les hyperliens selon vos besoins grâce aux méthodes Aspose.Slides.
+
+**Comment gérer les liens brisés ?**  
+Utilisez des contrôles de validation après l’extraction pour identifier et rectifier les URL cassées.
+
+**Cette méthode peut-elle être utilisée dans le traitement par lots ?**  
+Oui, intégrez la logique dans des scripts pour un traitement par lots automatisé.
+
+**Quels sont les problèmes courants lors de l’extraction d’hyperliens ?**  
+Les défis courants incluent des indices de forme incorrects et des fichiers inaccessibles : assurez-vous que les chemins et les indices sont validés.
 
 ## Ressources
 

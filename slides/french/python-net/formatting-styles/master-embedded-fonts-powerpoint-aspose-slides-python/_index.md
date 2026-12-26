@@ -146,16 +146,20 @@ Nous vous encourageons à mettre en œuvre ces techniques dans vos projets et à
 
 ## Section FAQ
 
-1. **Comment puis-je m'assurer que les polices sont supprimées correctement ?**
-   Vérifiez la suppression en vérifiant la liste des polices intégrées après l'exécution `remove_embedded_font()`.
-2. **Cette méthode peut-elle également être utilisée pour les PDF ?**
-   Oui, Aspose.Slides prend en charge des opérations similaires pour les documents PDF, bien que des étapes supplémentaires puissent être nécessaires.
-3. **Que faire si je rencontre des erreurs lors de la suppression de la police ?**
-   Assurez-vous que le fichier de présentation n'est pas corrompu et que vous disposez des autorisations nécessaires pour le modifier.
-4. **Existe-t-il une limite au nombre de polices que je peux intégrer ?**
-   Bien qu'Aspose.Slides n'impose pas de limites strictes, l'intégration d'un trop grand nombre de polices peut avoir un impact sur les performances et augmenter la taille du fichier.
-5. **Comment résoudre les problèmes de rendu des polices ?**
-   Vérifiez les mises à jour dans la bibliothèque Aspose.Slides et consultez leurs forums d'assistance pour obtenir des conseils spécifiques.
+**Comment puis-je m'assurer que les polices sont supprimées correctement ?**  
+Vérifiez la suppression en vérifiant la liste des polices intégrées après l'exécution `remove_embedded_font()`.
+
+**Cette méthode peut-elle également être utilisée pour les PDF ?**  
+Oui, Aspose.Slides prend en charge des opérations similaires pour les documents PDF, bien que des étapes supplémentaires puissent être nécessaires.
+
+**Que faire si je rencontre des erreurs lors de la suppression de la police ?**  
+Assurez-vous que le fichier de présentation n'est pas corrompu et que vous disposez des autorisations nécessaires pour le modifier.
+
+**Existe-t-il une limite au nombre de polices que je peux intégrer ?**  
+Bien qu'Aspose.Slides n'impose pas de limites strictes, l'intégration d'un trop grand nombre de polices peut avoir un impact sur les performances et augmenter la taille du fichier.
+
+**Comment résoudre les problèmes de rendu des polices ?**  
+Vérifiez les mises à jour dans la bibliothèque Aspose.Slides et consultez leurs forums d'assistance pour obtenir des conseils spécifiques.
 
 ## Ressources
 - **Documentation:** [Documentation Python .NET d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

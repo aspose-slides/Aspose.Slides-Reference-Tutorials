@@ -140,16 +140,20 @@ U beheerst nu het instellen van presentatiediaformaten en het configureren van P
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn dia's perfect op A4 passen?**
-   - Gebruik `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` om de diagrootte automatisch aan te passen.
-2. **Kan ik presentaties exporteren als PDF-bestanden met hoge resolutie?**
-   - Ja, door de `SufficientResolution` eigendom in `PdfOptions`.
-3. **Wat is een gratis proefversie van Aspose.Slides voor .NET?**
-   - U kunt de functies evalueren voordat u tot aankoop overgaat.
-4. **Hoe beheer ik grote bestanden efficiënt met Aspose.Slides?**
-   - Plaats objecten op de juiste manier en vermijd het tegelijkertijd laden van meerdere grote presentaties.
-5. **Waar kan ik meer informatie over Aspose.Slides vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en tutorials.
+**Hoe zorg ik ervoor dat mijn dia's perfect op A4 passen?**  
+Gebruik `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` om de diagrootte automatisch aan te passen.
+
+**Kan ik presentaties exporteren als PDF-bestanden met hoge resolutie?**  
+Ja, door de `SufficientResolution` eigendom in `PdfOptions`.
+
+**Wat is een gratis proefversie van Aspose.Slides voor .NET?**  
+U kunt de functies evalueren voordat u tot aankoop overgaat.
+
+**Hoe beheer ik grote bestanden efficiënt met Aspose.Slides?**  
+Plaats objecten op de juiste manier en vermijd het tegelijkertijd laden van meerdere grote presentaties.
+
+**Waar kan ik meer informatie over Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en tutorials.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

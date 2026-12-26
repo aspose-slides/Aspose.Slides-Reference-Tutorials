@@ -132,16 +132,21 @@ Most már értenie kell, hogyan exportálhat PowerPoint prezentációkat HTML fo
 Miért ne próbálnád meg átalakítani a prezentációidat még ma?
 
 ## GYIK szekció
-1. **Mi a legjobb módja a teljesítmény optimalizálásának nagyméretű prezentációk exportálásakor?**
-   - Optimalizáld a CSS-t, kezeld hatékonyan a memóriahasználatot, és a hatékonyság érdekében vedd fontolóra a kötegelt feldolgozást.
-2. **Hogyan oldhatom meg az egyéni CSS helytelen alkalmazásával kapcsolatos problémákat?**
-   - Ellenőrizd a CSS-fájlod szintaktikai hibáit, és győződj meg arról, hogy az elérési utak helyesen vannak-e hivatkozva.
-3. **Alkalmazhatok különböző stílusokat az egyes diákra?**
-   - Igen, a diastílusok kezelése a `CustomHeaderAndFontsController` beállítások.
-4. **Lehetséges prezentációkat PDF formátumban exportálni HTML helyett?**
-   - Abszolút! Az Aspose.Slides támogatja a különféle formátumokba, beleértve a PDF-et is, történő exportálást.
-5. **Hogyan kezelhetem egy kereskedelmi projekt licencelését az Aspose.Slides használatával?**
-   - Kereskedelmi telepítés tervezésekor fontolja meg teljes licenc vásárlását, vagy kérjen ideiglenes licencet a hosszabbított kipróbáláshoz.
+
+**Mi a legjobb módja a teljesítmény optimalizálásának nagyméretű prezentációk exportálásakor?**  
+Optimalizáld a CSS-t, kezeld hatékonyan a memóriahasználatot, és a hatékonyság érdekében vedd fontolóra a kötegelt feldolgozást.
+
+**Hogyan oldhatom meg az egyéni CSS helytelen alkalmazásával kapcsolatos problémákat?**  
+Ellenőrizd a CSS-fájlod szintaktikai hibáit, és győződj meg arról, hogy az elérési utak helyesen vannak-e hivatkozva.
+
+**Alkalmazhatok különböző stílusokat az egyes diákra?**  
+Igen, a diastílusok kezelése a `CustomHeaderAndFontsController` beállítások.
+
+**Lehetséges prezentációkat PDF formátumban exportálni HTML helyett?**  
+Abszolút! Az Aspose.Slides támogatja a különféle formátumokba, beleértve a PDF-et is, történő exportálást.
+
+**Hogyan kezelhetem egy kereskedelmi projekt licencelését az Aspose.Slides használatával?**  
+Kereskedelmi telepítés tervezésekor fontolja meg teljes licenc vásárlását, vagy kérjen ideiglenes licencet a hosszabbított kipróbáláshoz.
 
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

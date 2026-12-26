@@ -139,16 +139,20 @@ using (FileStream fs = new FileStream(mediaFile, FileMode.Open))
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Slides 嵌入视频和音频吗？**
-   - 是的，你可以使用类似方法添加视频帧 `AddVideoFrameEmbedded` 方法。
-2. **嵌入音频支持哪些格式？**
-   - 通常支持 MP3 和 WAV 等常见格式。
-3. **文件操作过程中出现异常如何处理？**
-   - 使用 try-catch 块来管理与文件访问或 I/O 问题相关的异常。
-4. **是否可以针对多个演示文稿自动执行此过程？**
-   - 是的，您可以循环遍历演示文件集合并应用相同的逻辑。
-5. **Aspose.Slides 可以在任何 .NET 环境中运行吗？**
-   - 它支持各种版本的 .NET Framework 和 .NET Core，使其能够适用于不同的环境。
+**我可以使用 Aspose.Slides 嵌入视频和音频吗？**  
+是的，你可以使用类似方法添加视频帧 `AddVideoFrameEmbedded` 方法。
+
+**嵌入音频支持哪些格式？**  
+通常支持 MP3 和 WAV 等常见格式。
+
+**文件操作过程中出现异常如何处理？**  
+使用 try-catch 块来管理与文件访问或 I/O 问题相关的异常。
+
+**是否可以针对多个演示文稿自动执行此过程？**  
+是的，您可以循环遍历演示文件集合并应用相同的逻辑。
+
+**Aspose.Slides 可以在任何 .NET 环境中运行吗？**  
+它支持各种版本的 .NET Framework 和 .NET Core，使其能够适用于不同的环境。
 
 ## 资源
 

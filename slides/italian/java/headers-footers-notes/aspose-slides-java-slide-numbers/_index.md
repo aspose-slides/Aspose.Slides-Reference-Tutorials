@@ -138,16 +138,21 @@ In questo tutorial, abbiamo esplorato come impostare e ottenere in modo efficace
 Pronti a portare le vostre capacità di gestione delle presentazioni a un livello superiore? Iniziate a implementare queste tecniche oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a impostare un numero di diapositiva iniziale diverso per presentazioni specifiche?**
-   - Utilizzo `setFirstSlideNumber(int)` con il valore desiderato prima di salvare la presentazione.
-2. **Cosa succede se dimentico di eliminare l'oggetto Presentazione?**
-   - L'applicazione potrebbe consumare più memoria, causando potenzialmente problemi di prestazioni.
-3. **Posso utilizzare Aspose.Slides per Java in un'applicazione web?**
-   - Sì, può essere integrato nelle applicazioni lato server con la configurazione appropriata.
-4. **È possibile automatizzare la numerazione delle diapositive in più presentazioni?**
-   - Assolutamente! Puoi iterare su più file e applicare la stessa logica a livello di codice.
-5. **Quali sono le best practice per gestire file di presentazioni di grandi dimensioni?**
-   - Si consiglia di elaborare le diapositive in lotti e di smaltire tempestivamente gli oggetti.
+
+**Come faccio a impostare un numero di diapositiva iniziale diverso per presentazioni specifiche?**  
+Utilizzo `setFirstSlideNumber(int)` con il valore desiderato prima di salvare la presentazione.
+
+**Cosa succede se dimentico di eliminare l'oggetto Presentazione?**  
+L'applicazione potrebbe consumare più memoria, causando potenzialmente problemi di prestazioni.
+
+**Posso utilizzare Aspose.Slides per Java in un'applicazione web?**  
+Sì, può essere integrato nelle applicazioni lato server con la configurazione appropriata.
+
+**È possibile automatizzare la numerazione delle diapositive in più presentazioni?**  
+Assolutamente! Puoi iterare su più file e applicare la stessa logica a livello di codice.
+
+**Quali sono le best practice per gestire file di presentazioni di grandi dimensioni?**  
+Si consiglia di elaborare le diapositive in lotti e di smaltire tempestivamente gli oggetti.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

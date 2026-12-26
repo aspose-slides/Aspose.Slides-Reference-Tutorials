@@ -146,16 +146,21 @@ O Aspose.Slides para .NET oferece inúmeras aplicações do mundo real:
 Agora, você já deve ter uma sólida compreensão de como criar e configurar slides de apresentação com o Aspose.Slides .NET. Você aprendeu a adicionar fundos personalizados, organizar seções e implementar recursos avançados como SummaryZoomFrames. Para continuar explorando os recursos do Aspose.Slides, considere explorar funcionalidades mais complexas, como animações, ou integrar suas apresentações a outros sistemas.
 
 ## Seção de perguntas frequentes
-1. **Como posso alterar a cor de fundo dinamicamente?**
-   - Você pode definir cores usando cores predefinidas `Color` objetos em C# ou usar valores RGB para cores personalizadas.
-2. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, ele é otimizado para desempenho, mas tenha cuidado com o uso de recursos em apresentações extremamente grandes.
-3. **Quais são as alternativas ao SummaryZoomFrames?**
-   - Você pode usar imagens em miniatura ou slides de visão geral como métodos alternativos para fornecer uma visão resumida.
-4. **Há suporte para exportar apresentações em formatos diferentes do PPTX?**
-   - Sim, o Aspose.Slides suporta vários formatos de exportação, incluindo PDF e arquivos de imagem.
-5. **Como posso solucionar problemas com o Aspose.Slides?**
-   - Verifique o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para soluções ou publique suas perguntas lá.
+
+**Como posso alterar a cor de fundo dinamicamente?**  
+Você pode definir cores usando cores predefinidas `Color` objetos em C# ou usar valores RGB para cores personalizadas.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, ele é otimizado para desempenho, mas tenha cuidado com o uso de recursos em apresentações extremamente grandes.
+
+**Quais são as alternativas ao SummaryZoomFrames?**  
+Você pode usar imagens em miniatura ou slides de visão geral como métodos alternativos para fornecer uma visão resumida.
+
+**Há suporte para exportar apresentações em formatos diferentes do PPTX?**  
+Sim, o Aspose.Slides suporta vários formatos de exportação, incluindo PDF e arquivos de imagem.
+
+**Como posso solucionar problemas com o Aspose.Slides?**  
+Verifique o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para soluções ou publique suas perguntas lá.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

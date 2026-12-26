@@ -153,16 +153,21 @@ To further explore Aspose.Slides capabilities or tackle more complex use cases, 
 - Explore the full suite of Aspose APIs to enhance your document management solutions.
 
 ## FAQ Section
-1. **What is an SVG image?**
-   - An SVG (Scalable Vector Graphics) file format for images that supports scaling without losing quality, perfect for diagrams and illustrations.
-2. **Can I use Aspose.Slides with other programming languages?**
-   - Yes, Aspose provides libraries for multiple languages including Java and C++.
-3. **How do I handle external resources in SVGs?**
-   - Implement a custom `IExternalResourceResolver` to dynamically resolve paths to external resources like images or stylesheets.
-4. **What are the limitations of using SVGs in PowerPoint?**
-   - While Aspose.Slides supports most SVG features, some complex animations may not render as expected.
-5. **Where can I get support if I encounter issues?**
-   - Check the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance or consult their comprehensive documentation.
+
+**What is an SVG image?**  
+An SVG (Scalable Vector Graphics) file format for images that supports scaling without losing quality, perfect for diagrams and illustrations.
+
+**Can I use Aspose.Slides with other programming languages?**  
+Yes, Aspose provides libraries for multiple languages including Java and C++.
+
+**How do I handle external resources in SVGs?**  
+Implement a custom `IExternalResourceResolver` to dynamically resolve paths to external resources like images or stylesheets.
+
+**What are the limitations of using SVGs in PowerPoint?**  
+While Aspose.Slides supports most SVG features, some complex animations may not render as expected.
+
+**Where can I get support if I encounter issues?**  
+Check the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance or consult their comprehensive documentation.
 
 ## Resources
 - **Documentation:** Explore more on Aspose.Slides [.NET Documentation](https://reference.aspose.com/slides/net/)

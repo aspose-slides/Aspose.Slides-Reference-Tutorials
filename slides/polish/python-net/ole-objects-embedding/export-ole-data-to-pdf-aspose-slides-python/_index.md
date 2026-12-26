@@ -139,16 +139,20 @@ Gotowy, aby spróbować samemu? Wdróż te kroki i zobacz, jak udoskonalą Twoje
 
 ## Sekcja FAQ
 
-1. **Czy mogę eksportować prezentacje bez danych OLE za pomocą Aspose.Slides Python?**
-   - Tak, możesz ustawić `include_ole_data` na False, jeśli obiekty OLE nie są potrzebne w pliku PDF.
-2. **Czy istnieje ograniczenie rozmiaru plików PowerPoint, które mogę przetwarzać?**
-   - Nie ma konkretnego limitu, ale większe pliki mogą wymagać więcej pamięci i czasu przetwarzania.
-3. **Jak obsługiwać prezentacje z wieloma osadzonymi obiektami?**
-   - Należy zastosować taką samą procedurę; upewnij się, że wszystkie dane OLE są uwzględnione w opcjach eksportu.
-4. **Czy tę metodę można wykorzystać do konwersji prezentacji do formatów innych niż PDF?**
-   - Aspose.Slides obsługuje różne formaty, choć konkretne metody mogą się różnić.
-5. **Gdzie mogę znaleźć więcej informacji na temat obsługi złożonych elementów prezentacji?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Czy mogę eksportować prezentacje bez danych OLE za pomocą Aspose.Slides Python?**  
+Tak, możesz ustawić `include_ole_data` na False, jeśli obiekty OLE nie są potrzebne w pliku PDF.
+
+**Czy istnieje ograniczenie rozmiaru plików PowerPoint, które mogę przetwarzać?**  
+Nie ma konkretnego limitu, ale większe pliki mogą wymagać więcej pamięci i czasu przetwarzania.
+
+**Jak obsługiwać prezentacje z wieloma osadzonymi obiektami?**  
+Należy zastosować taką samą procedurę; upewnij się, że wszystkie dane OLE są uwzględnione w opcjach eksportu.
+
+**Czy tę metodę można wykorzystać do konwersji prezentacji do formatów innych niż PDF?**  
+Aspose.Slides obsługuje różne formaty, choć konkretne metody mogą się różnić.
+
+**Gdzie mogę znaleźć więcej informacji na temat obsługi złożonych elementów prezentacji?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

@@ -134,16 +134,20 @@ Seguendo questa guida, hai imparato come automatizzare il processo di aggiorname
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides?**
-   - Utilizzo `pip install aspose.slides` per un'installazione rapida.
-2. **Posso utilizzare questo strumento senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita per esplorare le funzionalità.
-3. **Quali formati supporta Aspose.Slides?**
-   - Supporta vari formati di file di presentazione, tra cui PPT e PPTX.
-4. **Come faccio ad aggiornare il testo del piè di pagina solo per diapositive specifiche?**
-   - Modificare il `set_all_footers_text` logica del metodo per indirizzare diapositive specifiche.
-5. **Dove posso trovare una documentazione più dettagliata su Aspose.Slides?**
-   - Visita [Pagina della documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
+**Come faccio a installare Aspose.Slides?**  
+Utilizzo `pip install aspose.slides` per un'installazione rapida.
+
+**Posso utilizzare questo strumento senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita per esplorare le funzionalità.
+
+**Quali formati supporta Aspose.Slides?**  
+Supporta vari formati di file di presentazione, tra cui PPT e PPTX.
+
+**Come faccio ad aggiornare il testo del piè di pagina solo per diapositive specifiche?**  
+Modificare il `set_all_footers_text` logica del metodo per indirizzare diapositive specifiche.
+
+**Dove posso trovare una documentazione più dettagliata su Aspose.Slides?**  
+Visita [Pagina della documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Documentazione Python di Aspose Slides](https://reference.aspose.com/slides/python-net/)

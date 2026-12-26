@@ -148,16 +148,21 @@ Bây giờ bạn đã thành thạo cách thêm hình ảnh SVG từ các nguồ
 - Khám phá bộ API đầy đủ của Aspose để nâng cao giải pháp quản lý tài liệu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Hình ảnh SVG là gì?**
-   - Định dạng tệp SVG (Đồ họa vectơ có thể mở rộng) dành cho hình ảnh hỗ trợ khả năng mở rộng mà không làm giảm chất lượng, hoàn hảo cho sơ đồ và hình minh họa.
-2. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ bao gồm Java và C++.
-3. **Tôi xử lý tài nguyên bên ngoài trong SVG như thế nào?**
-   - Thực hiện một tùy chỉnh `IExternalResourceResolver` để giải quyết động các đường dẫn đến các tài nguyên bên ngoài như hình ảnh hoặc bảng định kiểu.
-4. **Những hạn chế của việc sử dụng SVG trong PowerPoint là gì?**
-   - Mặc dù Aspose.Slides hỗ trợ hầu hết các tính năng SVG, một số hình ảnh động phức tạp có thể không hiển thị như mong đợi.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ hoặc tham khảo tài liệu đầy đủ của họ.
+
+**Hình ảnh SVG là gì?**  
+Định dạng tệp SVG (Đồ họa vectơ có thể mở rộng) dành cho hình ảnh hỗ trợ khả năng mở rộng mà không làm giảm chất lượng, hoàn hảo cho sơ đồ và hình minh họa.
+
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ bao gồm Java và C++.
+
+**Tôi xử lý tài nguyên bên ngoài trong SVG như thế nào?**  
+Thực hiện một tùy chỉnh `IExternalResourceResolver` để giải quyết động các đường dẫn đến các tài nguyên bên ngoài như hình ảnh hoặc bảng định kiểu.
+
+**Những hạn chế của việc sử dụng SVG trong PowerPoint là gì?**  
+Mặc dù Aspose.Slides hỗ trợ hầu hết các tính năng SVG, một số hình ảnh động phức tạp có thể không hiển thị như mong đợi.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ hoặc tham khảo tài liệu đầy đủ của họ.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm về Aspose.Slides [Tài liệu .NET](https://reference.aspose.com/slides/net/)

@@ -134,16 +134,21 @@ Ez az útmutató bemutatta, hogyan adhatsz hozzá egyéni helyőrző szöveget P
 Próbáld meg ezeket a megoldásokat megvalósítani a következő prezentációs projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók létrehozásához, módosításához és konvertálásához Python használatával.
-2. **Hogyan kezdhetem el az Aspose.Slides használatát?**
-   - Kezdjük a telepítéssel pip-en keresztül: `pip install aspose.slides`.
-3. **Hozzáadhatok egyéni szöveget bármilyen helyőrző típushoz?**
-   - Igen, különböző típusú helyőrzőket, például címeket és alcímeket is megcélozhatsz.
-4. **Milyen licencbeállítások vannak az Aspose.Slides-hoz?**
-   - lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek kiértékeléshez, vagy az előfizetés vásárlása a hosszabb használathoz.
-5. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat Pythonban?**
-   - Optimalizáld a szkriptedet az erőforrások gondos kezelésével és hatékony kódolási gyakorlatok alkalmazásával.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók létrehozásához, módosításához és konvertálásához Python használatával.
+
+**Hogyan kezdhetem el az Aspose.Slides használatát?**  
+Kezdjük a telepítéssel pip-en keresztül: `pip install aspose.slides`.
+
+**Hozzáadhatok egyéni szöveget bármilyen helyőrző típushoz?**  
+Igen, különböző típusú helyőrzőket, például címeket és alcímeket is megcélozhatsz.
+
+**Milyen licencbeállítások vannak az Aspose.Slides-hoz?**  
+lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek kiértékeléshez, vagy az előfizetés vásárlása a hosszabb használathoz.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat Pythonban?**  
+Optimalizáld a szkriptedet az erőforrások gondos kezelésével és hatékony kódolási gyakorlatok alkalmazásával.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -139,16 +139,20 @@ Implemente esta solução no seu próximo projeto. Se tiver algum problema, entr
 
 ## Seção de perguntas frequentes
 
-1. **Como posso incluir apenas slides ocultos específicos?**
-   - O Aspose.Slides permite habilitar todos os slides ocultos globalmente. Para inclusão seletiva, considere o gerenciamento manual de slides.
-2. **Esse processo pode ser automatizado em lote?**
-   - Sim, automatize a conversão de vários arquivos PPTX iterando por um diretório e aplicando a mesma lógica a cada arquivo.
-3. **E se eu tiver problemas de licenciamento durante a avaliação?**
-   - Certifique-se de que sua licença esteja configurada corretamente usando `License` aula ou considere obter uma licença temporária para acesso total.
-4. **Como posso personalizar a qualidade da saída do PDF?**
-   - Explorar outros `PdfOptions` configurações como qualidade JPEG e nível de conformidade para adaptar a saída conforme necessário.
-5. **Há limitações no tamanho do arquivo ao converter slides?**
-   - O Aspose.Slides lida com arquivos grandes de forma eficiente, mas sempre certifique-se de que seu sistema tenha recursos suficientes para um desempenho ideal.
+**Como posso incluir apenas slides ocultos específicos?**  
+O Aspose.Slides permite habilitar todos os slides ocultos globalmente. Para inclusão seletiva, considere o gerenciamento manual de slides.
+
+**Esse processo pode ser automatizado em lote?**  
+Sim, automatize a conversão de vários arquivos PPTX iterando por um diretório e aplicando a mesma lógica a cada arquivo.
+
+**E se eu tiver problemas de licenciamento durante a avaliação?**  
+Certifique-se de que sua licença esteja configurada corretamente usando `License` aula ou considere obter uma licença temporária para acesso total.
+
+**Como posso personalizar a qualidade da saída do PDF?**  
+Explorar outros `PdfOptions` configurações como qualidade JPEG e nível de conformidade para adaptar a saída conforme necessário.
+
+**Há limitações no tamanho do arquivo ao converter slides?**  
+O Aspose.Slides lida com arquivos grandes de forma eficiente, mas sempre certifique-se de que seu sistema tenha recursos suficientes para um desempenho ideal.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

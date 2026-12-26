@@ -143,16 +143,20 @@ Experimentieren Sie im nächsten Schritt mit verschiedenen Schriftkombinationen,
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides Java?**
-   - Sie benötigen JDK16 oder höher und eine kompatible IDE wie IntelliJ IDEA oder Eclipse.
-2. **Kann ich benutzerdefinierte Schriftarten verwenden, die nicht auf meinem Computer installiert sind?**
-   - Ja, Sie können sie aus dem Speicher laden oder Verzeichnisse angeben, wie in dieser Anleitung gezeigt.
-3. **Was passiert, wenn die Schriftdateien beim Laden nicht gefunden werden?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob Tippfehler oder Zugriffsberechtigungen vorliegen.
-4. **Wie wirkt sich die Verwendung benutzerdefinierter Schriftarten auf die Präsentationsleistung aus?**
-   - Das Laden von Schriftarten aus dem Speicher ist im Allgemeinen schneller, aber übermäßiger Gebrauch kann die Speichernutzung erhöhen.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) und ihre Support-Foren für zusätzliche Hilfe.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides Java?**  
+Sie benötigen JDK16 oder höher und eine kompatible IDE wie IntelliJ IDEA oder Eclipse.
+
+**Kann ich benutzerdefinierte Schriftarten verwenden, die nicht auf meinem Computer installiert sind?**  
+Ja, Sie können sie aus dem Speicher laden oder Verzeichnisse angeben, wie in dieser Anleitung gezeigt.
+
+**Was passiert, wenn die Schriftdateien beim Laden nicht gefunden werden?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob Tippfehler oder Zugriffsberechtigungen vorliegen.
+
+**Wie wirkt sich die Verwendung benutzerdefinierter Schriftarten auf die Präsentationsleistung aus?**  
+Das Laden von Schriftarten aus dem Speicher ist im Allgemeinen schneller, aber übermäßiger Gebrauch kann die Speichernutzung erhöhen.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) und ihre Support-Foren für zusätzliche Hilfe.
 
 ## Ressourcen
 - Dokumentation: [Aspose Slides Dokumentation](https://reference.aspose.com/slides/java/)

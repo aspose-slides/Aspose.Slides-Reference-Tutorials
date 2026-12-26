@@ -139,16 +139,20 @@ print("Name of Application: " + document_properties.name_of_application)
 
 ## 常见问题解答部分
 
-1. **我可以从受密码保护的文件访问文档属性吗？**
-   - 是的，但你需要设置 `password` 参数输入 `LoadOptions`。
-2. **如果 Aspose.Slides 没有加载我的演示文稿怎么办？**
-   - 确保文件路径正确并检查您的 Python 环境是否配置正确。
-3. **如果 pip 失败，我该如何安装 Aspose.Slides？**
-   - 验证您的互联网连接，确保您有足够的权限，或者尝试使用虚拟环境。
-4. **Aspose.Slides 免费试用版有什么限制吗？**
-   - 免费试用可能会限制特定功能的使用；请考虑购买许可证以获得完全访问权限。
-5. **如果我开发了新的用例，我如何为社区做出贡献？**
-   - 在论坛上分享你的经验和代码片段，例如 [Aspose 的支持论坛](https://forum。aspose.com/c/slides/11).
+**我可以从受密码保护的文件访问文档属性吗？**  
+是的，但你需要设置 `password` 参数输入 `LoadOptions`。
+
+**如果 Aspose.Slides 没有加载我的演示文稿怎么办？**  
+确保文件路径正确并检查您的 Python 环境是否配置正确。
+
+**如果 pip 失败，我该如何安装 Aspose.Slides？**  
+验证您的互联网连接，确保您有足够的权限，或者尝试使用虚拟环境。
+
+**Aspose.Slides 免费试用版有什么限制吗？**  
+免费试用可能会限制特定功能的使用；请考虑购买许可证以获得完全访问权限。
+
+**如果我开发了新的用例，我如何为社区做出贡献？**  
+在论坛上分享你的经验和代码片段，例如 [Aspose 的支持论坛](https://forum。aspose.com/c/slides/11).
 
 ## 资源
 

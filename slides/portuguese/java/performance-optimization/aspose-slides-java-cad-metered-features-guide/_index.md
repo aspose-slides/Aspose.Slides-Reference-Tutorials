@@ -176,20 +176,20 @@ Os próximos passos incluem explorar funcionalidades mais avançadas da bibliote
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides Java?**
-   - Uma biblioteca poderosa para gerenciar e converter apresentações em aplicativos Java.
+**O que é Aspose.Slides Java?**  
+Uma biblioteca poderosa para gerenciar e converter apresentações em aplicativos Java.
 
-2. **Como posso configurar uma avaliação gratuita do Aspose.Slides?**
-   - Visite o [página de teste gratuito](https://releases.aspose.com/slides/java/) para baixar e testar antes de comprar.
+**Como posso configurar uma avaliação gratuita do Aspose.Slides?**  
+Visite o [página de teste gratuito](https://releases.aspose.com/slides/java/) para baixar e testar antes de comprar.
 
-3. **Posso usar o Aspose.Slides sem uma licença para fins de teste?**
-   - Sim, você pode começar com uma licença temporária gratuita disponível no site deles.
+**Posso usar o Aspose.Slides sem uma licença para fins de teste?**  
+Sim, você pode começar com uma licença temporária gratuita disponível no site deles.
 
-4. **Quais são os benefícios de usar recursos medidos por CAD?**
-   - Eles permitem que você rastreie e gerencie o uso da API de forma eficaz, evitando custos inesperados de consumo de dados.
+**Quais são os benefícios de usar recursos medidos por CAD?**  
+Eles permitem que você rastreie e gerencie o uso da API de forma eficaz, evitando custos inesperados de consumo de dados.
 
-5. **Onde posso encontrar mais informações sobre a documentação Java do Aspose.Slides?**
-   - A documentação completa está disponível em [Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
+**Onde posso encontrar mais informações sobre a documentação Java do Aspose.Slides?**  
+A documentação completa está disponível em [Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
 
 ## Recursos
 

@@ -101,16 +101,22 @@ Vous avez appris à utiliser Aspose.Slides pour .NET pour réorganiser les forme
 ### Prochaines étapes
 Explorez davantage en expérimentant d’autres techniques de manipulation de formes ou en intégrant la bibliothèque dans des systèmes de gestion de présentation plus vastes.
 ## Section FAQ
-1. **Puis-je réorganiser les formes dans une séquence spécifique ?**
-   - Oui, utilisez le `Reorder` méthode pour spécifier la position exacte de chaque forme.
-2. **Que faire si je rencontre des problèmes de performances avec des présentations volumineuses ?**
-   - Optimisez le code en gérant efficacement la mémoire et le traitement.
-3. **Comment gérer différentes mises en page de diapositives ?**
-   - Accédez à des diapositives spécifiques à l’aide de leur index ou de leur nom avant d’appliquer les modifications.
-4. **Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**
-   - Oui, il prend en charge divers scénarios d’intégration tels que les présentations basées sur les données.
-5. **Où puis-je trouver plus d’exemples de manipulation de formes ?**
-   - Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des guides et des échantillons complets.
+
+**Puis-je réorganiser les formes dans une séquence spécifique ?**  
+Oui, utilisez le `Reorder` méthode pour spécifier la position exacte de chaque forme.
+
+**Que faire si je rencontre des problèmes de performances avec des présentations volumineuses ?**  
+Optimisez le code en gérant efficacement la mémoire et le traitement.
+
+**Comment gérer différentes mises en page de diapositives ?**  
+Accédez à des diapositives spécifiques à l’aide de leur index ou de leur nom avant d’appliquer les modifications.
+
+**Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**  
+Oui, il prend en charge divers scénarios d’intégration tels que les présentations basées sur les données.
+
+**Où puis-je trouver plus d’exemples de manipulation de formes ?**  
+Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) pour des guides et des échantillons complets.
+
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger:** [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/net/)

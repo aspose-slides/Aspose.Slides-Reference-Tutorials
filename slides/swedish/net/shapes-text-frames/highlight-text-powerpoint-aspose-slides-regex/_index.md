@@ -132,20 +132,20 @@ Redo att dyka djupare? Utforska ytterligare funktioner i Aspose.Slides eller pro
 
 ## FAQ-sektion
 
-1. **Vad är ett reguljärt uttryck (regex)?**
-   - En regex är en sekvens av tecken som definierar ett sökmönster och används ofta för strängmatchning och manipulation.
+**Vad är ett reguljärt uttryck (regex)?**  
+En regex är en sekvens av tecken som definierar ett sökmönster och används ofta för strängmatchning och manipulation.
 
-2. **Kan jag markera text baserat på olika kriterier?**
-   - Ja, modifiera regex-mönstret så att det matchar dina specifika markeringsbehov.
+**Kan jag markera text baserat på olika kriterier?**  
+Ja, modifiera regex-mönstret så att det matchar dina specifika markeringsbehov.
 
-3. **Hur hanterar jag fel under implementeringen?**
-   - Kontrollera felmeddelanden noggrant; de indikerar ofta vad som gick fel (t.ex. ogiltig formtyp eller felaktigt regex).
+**Hur hanterar jag fel under implementeringen?**  
+Kontrollera felmeddelanden noggrant; de indikerar ofta vad som gick fel (t.ex. ogiltig formtyp eller felaktigt regex).
 
-4. **Är Aspose.Slides .NET kompatibelt med alla versioner av PowerPoint?**
-   - Den stöder en mängd olika PowerPoint-format, men kontrollera alltid den senaste kompatibilitetsinformationen.
+**Är Aspose.Slides .NET kompatibelt med alla versioner av PowerPoint?**  
+Den stöder en mängd olika PowerPoint-format, men kontrollera alltid den senaste kompatibilitetsinformationen.
 
-5. **Kan jag använda flera markeringsmönster samtidigt?**
-   - Ja, iterera genom olika mönster och tillämpa dem sekventiellt för att uppnå detta.
+**Kan jag använda flera markeringsmönster samtidigt?**  
+Ja, iterera genom olika mönster och tillämpa dem sekventiellt för att uppnå detta.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

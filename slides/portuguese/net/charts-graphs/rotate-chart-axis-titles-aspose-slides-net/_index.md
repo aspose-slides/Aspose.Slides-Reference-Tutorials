@@ -95,16 +95,22 @@ Ao trabalhar com o Aspose.Slides, considere as seguintes dicas:
 Ao definir o ângulo de rotação do título do eixo de um gráfico usando o Aspose.Slides para .NET, você pode melhorar significativamente a clareza e o apelo estético das suas apresentações. Este recurso é apenas uma parte das poderosas opções de personalização disponíveis no Aspose.Slides. Explore mais para descobrir recursos mais avançados!
 **Próximos passos**: Experimente implementar esta solução em seu próximo projeto de apresentação e veja como ela aprimora sua narrativa de dados.
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme mostrado acima.
-2. **Posso girar os títulos dos dois eixos simultaneamente?**
-   - Sim, aplique métodos semelhantes ao título do eixo horizontal.
-3. **E se meu gráfico não for atualizado após alterar as configurações?**
-   - Certifique-se de salvar sua apresentação e verificar se há erros de sintaxe no seu código.
-4. **Existe um limite para o quanto posso girar o título de um eixo?**
-   - O ângulo de rotação varia de -180 a 180 graus.
-5. **Onde posso encontrar mais recursos sobre personalização do Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) para guias e exemplos detalhados.
+
+**Como instalo o Aspose.Slides para .NET?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme mostrado acima.
+
+**Posso girar os títulos dos dois eixos simultaneamente?**  
+Sim, aplique métodos semelhantes ao título do eixo horizontal.
+
+**E se meu gráfico não for atualizado após alterar as configurações?**  
+Certifique-se de salvar sua apresentação e verificar se há erros de sintaxe no seu código.
+
+**Existe um limite para o quanto posso girar o título de um eixo?**  
+O ângulo de rotação varia de -180 a 180 graus.
+
+**Onde posso encontrar mais recursos sobre personalização do Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) para guias e exemplos detalhados.
+
 ## Recursos
 - **Documentação**: [Referência do Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Download**: [Lançamentos Aspose](https://releases.aspose.com/slides/net/)

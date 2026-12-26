@@ -150,16 +150,21 @@ Genom att bemästra dessa funktioner kan du förbättra dina Java-applikationer 
 - Utforska andra Aspose-produkter som kompletterar dina affärsbehov.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera minnesanvändningen genom att göra dig av med `Presentation` objekt snabbt och bearbeta diabilder i omgångar.
-2. **Kan jag använda Aspose.Slides med Java-webbapplikationer?**
-   - Ja, den är helt kompatibel med webbmiljöer. Se till att din server har tillräckliga resurser för att hantera presentationsfiler.
-3. **Vilka är begränsningarna med den kostnadsfria testversionen?**
-   - Den kostnadsfria provperioden inkluderar vanligtvis vattenstämpel och ett begränsat antal operationer per dokument.
-4. **Hur uppdaterar jag miniatyrbilder effektivt?**
-   - Använda `setRefreshThumbnail(true)` endast vid behov, eftersom det kan vara resurskrävande att uppdatera miniatyrbilder.
-5. **Finns det alternativa metoder för att rensa bilder än att ta bort former?**
-   - Även om det är enkelt att rensa former kan du också ersätta eller modifiera enskilda element programmatiskt för mer detaljerad kontroll.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera minnesanvändningen genom att göra dig av med `Presentation` objekt snabbt och bearbeta diabilder i omgångar.
+
+**Kan jag använda Aspose.Slides med Java-webbapplikationer?**  
+Ja, den är helt kompatibel med webbmiljöer. Se till att din server har tillräckliga resurser för att hantera presentationsfiler.
+
+**Vilka är begränsningarna med den kostnadsfria testversionen?**  
+Den kostnadsfria provperioden inkluderar vanligtvis vattenstämpel och ett begränsat antal operationer per dokument.
+
+**Hur uppdaterar jag miniatyrbilder effektivt?**  
+Använda `setRefreshThumbnail(true)` endast vid behov, eftersom det kan vara resurskrävande att uppdatera miniatyrbilder.
+
+**Finns det alternativa metoder för att rensa bilder än att ta bort former?**  
+Även om det är enkelt att rensa former kan du också ersätta eller modifiera enskilda element programmatiskt för mer detaljerad kontroll.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

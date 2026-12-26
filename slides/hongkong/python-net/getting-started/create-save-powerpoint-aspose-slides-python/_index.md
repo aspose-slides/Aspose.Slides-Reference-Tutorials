@@ -136,20 +136,20 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose。slides`.
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose。slides`.
 
-2. **我可以使用串流將簡報儲存為 PPTX 以外的格式嗎？**
-   - 是的，請在 `SaveFormat` 呼叫時 `save()`。
+**我可以使用串流將簡報儲存為 PPTX 以外的格式嗎？**  
+是的，請在 `SaveFormat` 呼叫時 `save()`。
 
-3. **Aspose.Slides for Python 有哪些常見問題？**
-   - 通常會出現安裝或許可證問題；確保正確遵循設定和許可證取得步驟。
+**Aspose.Slides for Python 有哪些常見問題？**  
+通常會出現安裝或許可證問題；確保正確遵循設定和許可證取得步驟。
 
-4. **可以使用這種方法添加多媒體元素嗎？**
-   - 是的，您可以透過程式設計添加圖像、音訊和視訊畫面。
+**可以使用這種方法添加多媒體元素嗎？**  
+是的，您可以透過程式設計添加圖像、音訊和視訊畫面。
 
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得詳細的指南和範例。
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得詳細的指南和範例。
 
 ## 資源
 

@@ -176,20 +176,20 @@ slide.getImage(4/3f, 4/3f).save(outPngFile, ImageFormat.Png);
 
 ## 常见问题解答部分
 
-1. **如何在我的计算机上安装 Aspose.Slides for Java？**
-   - 将其添加为 Maven 或 Gradle 依赖项，或从其发布页面下载 JAR。
+**如何在我的计算机上安装 Aspose.Slides for Java？**  
+将其添加为 Maven 或 Gradle 依赖项，或从其发布页面下载 JAR。
 
-2. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，在决定购买许可证之前，请先免费试用以测试其功能。
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，在决定购买许可证之前，请先免费试用以测试其功能。
 
-3. **Aspose.Slides 中有哪些素描效果？**
-   - 素描效果包括涂鸦和手绘线条等风格，可以在形状上发挥创意。
+**Aspose.Slides 中有哪些素描效果？**  
+素描效果包括涂鸦和手绘线条等风格，可以在形状上发挥创意。
 
-4. **如何将幻灯片导出为图像？**
-   - 使用 `getImage` 方法 `ISlide` 具有指定尺寸的对象，然后使用所需的图像格式保存它。
+**如何将幻灯片导出为图像？**  
+使用 `getImage` 方法 `ISlide` 具有指定尺寸的对象，然后使用所需的图像格式保存它。
 
-5. **使用 Aspose.Slides for Java 时常见问题有哪些？**
-   - 常见问题包括许可证验证错误和内存泄漏；确保正确处置对象以有效管理资源。
+**使用 Aspose.Slides for Java 时常见问题有哪些？**  
+常见问题包括许可证验证错误和内存泄漏；确保正确处置对象以有效管理资源。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose.Slides文档](https://reference。aspose.com/slides/java/).

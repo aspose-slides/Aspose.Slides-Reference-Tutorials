@@ -151,20 +151,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_hide_shape_out.pptx", slides.export.Save
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides 中的替代文本是什么？**
-   - 替代文本充当幻灯片中形状的标识符，允许您以编程方式引用和操作它们。
+**Aspose.Slides 中的替代文本是什么？**  
+替代文本充当幻灯片中形状的标识符，允许您以编程方式引用和操作它们。
 
-2. **我可以根据不同的标准同时隐藏多个形状吗？**
-   - 是的，通过特定条件迭代形状集合来同时隐藏多个形状。
+**我可以根据不同的标准同时隐藏多个形状吗？**  
+是的，通过特定条件迭代形状集合来同时隐藏多个形状。
 
-3. **是否可以使用 Aspose.Slides for Python 取消隐藏形状？**
-   - 当然！设置 `hidden` 形状的属性返回到 `False` 使其再次可见。
+**是否可以使用 Aspose.Slides for Python 取消隐藏形状？**  
+当然！设置 `hidden` 形状的属性返回到 `False` 使其再次可见。
 
-4. **保存演示文稿时如何处理异常？**
-   - 在保存操作周围使用 try-except 块来有效地捕获和管理任何潜在的错误。
+**保存演示文稿时如何处理异常？**  
+在保存操作周围使用 try-except 块来有效地捕获和管理任何潜在的错误。
 
-5. **Aspose.Slides 除了 PPTX 之外还能处理其他文件格式吗？**
-   - 是的，Aspose.Slides 支持多种演示格式，包括 PPT、PDF 等。
+**Aspose.Slides 除了 PPTX 之外还能处理其他文件格式吗？**  
+是的，Aspose.Slides 支持多种演示格式，包括 PPT、PDF 等。
 
 ## 资源
 

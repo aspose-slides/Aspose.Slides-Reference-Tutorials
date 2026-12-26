@@ -148,20 +148,20 @@ Pronto para aprimorar suas habilidades de apresentação? Experimente implementa
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` da linha de comando.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` da linha de comando.
 
-2. **Posso personalizar os compartimentos do histograma manualmente?**
-   - Sim, modificando pontos de dados e configurações de bin no seu script.
+**Posso personalizar os compartimentos do histograma manualmente?**  
+Sim, modificando pontos de dados e configurações de bin no seu script.
 
-3. **É possível salvar apresentações em outros formatos além do PPTX?**
-   - Aspose.Slides suporta vários formatos de exportação; consulte o [documentação](https://reference.aspose.com/slides/python-net/) para detalhes.
+**É possível salvar apresentações em outros formatos além do PPTX?**  
+Aspose.Slides suporta vários formatos de exportação; consulte o [documentação](https://reference.aspose.com/slides/python-net/) para detalhes.
 
-4. **E se eu encontrar erros durante a instalação?**
-   - Verifique se o seu ambiente Python e as dependências estão configurados corretamente. Verifique as configurações de rede para instalações do PIP.
+**E se eu encontrar erros durante a instalação?**  
+Verifique se o seu ambiente Python e as dependências estão configurados corretamente. Verifique as configurações de rede para instalações do PIP.
 
-5. **Como lidar com grandes conjuntos de dados em histogramas?**
-   - Otimize os dados antes de plotá-los filtrando pontos desnecessários ou agregando dados sempre que possível.
+**Como lidar com grandes conjuntos de dados em histogramas?**  
+Otimize os dados antes de plotá-los filtrando pontos desnecessários ou agregando dados sempre que possível.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

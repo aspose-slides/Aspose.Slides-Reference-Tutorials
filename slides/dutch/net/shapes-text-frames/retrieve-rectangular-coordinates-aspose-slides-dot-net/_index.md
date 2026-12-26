@@ -108,16 +108,21 @@ In deze tutorial heb je geleerd hoe je rechthoekige coördinaten voor alinea's i
 Volgende stappen kunnen zijn dat u andere functies van Aspose.Slides gaat verkennen, zoals het bewerken van vormen of het integreren met cloudopslagoplossingen voor betere automatisering van de workflow.
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruiksscenario voor het ophalen van alineacoördinaten?**
-   - Voor een nauwkeurige plaatsing van tekst in geautomatiseerde PowerPoint-generatie en -aanpassing.
-2. **Kan deze functie worden gebruikt met oudere versies van Aspose.Slides?**
-   - In deze tutorial gebruiken we versie 21.10 of later. Controleer de compatibiliteit als u een eerdere versie gebruikt.
-3. **Hoe ga ik om met meerdere alinea's in één vorm?**
-   - Herhaal over de `textFrame.Paragraphs` verzameling en toepassing van de `GetRect()` methode aan elke paragraaf toe te voegen.
-4. **Wat moet ik doen als mijn tekstcoördinaten niet nauwkeurig zijn?**
-   - Controleer of de dia-index, vormindices en alinea-toegangsmethoden correct zijn geïmplementeerd.
-5. **Zijn er beperkingen bij het ophalen van alineacoördinaten?**
-   - Controleer of uw presentatie niet beschadigd is en of alle dia's de verwachte vormen met tekstkaders bevatten.
+
+**Wat is het primaire gebruiksscenario voor het ophalen van alineacoördinaten?**  
+Voor een nauwkeurige plaatsing van tekst in geautomatiseerde PowerPoint-generatie en -aanpassing.
+
+**Kan deze functie worden gebruikt met oudere versies van Aspose.Slides?**  
+In deze tutorial gebruiken we versie 21.10 of later. Controleer de compatibiliteit als u een eerdere versie gebruikt.
+
+**Hoe ga ik om met meerdere alinea's in één vorm?**  
+Herhaal over de `textFrame.Paragraphs` verzameling en toepassing van de `GetRect()` methode aan elke paragraaf toe te voegen.
+
+**Wat moet ik doen als mijn tekstcoördinaten niet nauwkeurig zijn?**  
+Controleer of de dia-index, vormindices en alinea-toegangsmethoden correct zijn geïmplementeerd.
+
+**Zijn er beperkingen bij het ophalen van alineacoördinaten?**  
+Controleer of uw presentatie niet beschadigd is en of alle dia's de verwachte vormen met tekstkaders bevatten.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

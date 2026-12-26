@@ -131,20 +131,20 @@ Ontdek meer functies van Aspose.Slides of integreer deze functionaliteit in uw p
 
 ## FAQ-sectie
 
-1. **Wat is SVG en waarom zou je het in presentaties gebruiken?**
-   - SVG staat voor Scalable Vector Graphics. Ideaal voor webgraphics van hoge kwaliteit vanwege de schaalbaarheid zonder kwaliteitsverlies.
+**Wat is SVG en waarom zou je het in presentaties gebruiken?**  
+SVG staat voor Scalable Vector Graphics. Ideaal voor webgraphics van hoge kwaliteit vanwege de schaalbaarheid zonder kwaliteitsverlies.
 
-2. **Hoe kan ik meerdere dia's tegelijk weergeven?**
-   - Gebruik lussen om over elke dia in uw presentatie te itereren, waarbij u dezelfde `SVGOptions`.
+**Hoe kan ik meerdere dia's tegelijk weergeven?**  
+Gebruik lussen om over elke dia in uw presentatie te itereren, waarbij u dezelfde `SVGOptions`.
 
-3. **Kan ik andere vormeigenschappen wijzigen tijdens de SVG-conversie?**
-   - Aspose.Slides biedt uitgebreide opties voor het aanpassen van vormen die verder gaan dan alleen framegrootte en rotatie.
+**Kan ik andere vormeigenschappen wijzigen tijdens de SVG-conversie?**  
+Aspose.Slides biedt uitgebreide opties voor het aanpassen van vormen die verder gaan dan alleen framegrootte en rotatie.
 
-4. **Wat zijn veelvoorkomende problemen bij het renderen van SVG's met Aspose.Slides?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde vormtypen. Zorg ervoor dat uw code hier soepel mee omgaat.
+**Wat zijn veelvoorkomende problemen bij het renderen van SVG's met Aspose.Slides?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of niet-ondersteunde vormtypen. Zorg ervoor dat uw code hier soepel mee omgaat.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het werken met grote presentaties?**
-   - Optimaliseer dit door dia's in batches te verwerken en zorg voor efficiënt geheugenbeheer door objecten op de juiste manier af te voeren.
+**Hoe kan ik de prestaties optimaliseren bij het werken met grote presentaties?**  
+Optimaliseer dit door dia's in batches te verwerken en zorg voor efficiënt geheugenbeheer door objecten op de juiste manier af te voeren.
 
 ## Bronnen
 

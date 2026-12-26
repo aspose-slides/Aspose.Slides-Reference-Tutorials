@@ -134,16 +134,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zautomatyzować 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides?**
-   - Używać `pip install aspose.slides` do szybkiej instalacji.
-2. **Czy mogę korzystać z tego narzędzia bez konieczności zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać funkcje.
-3. **Jakie formaty obsługuje Aspose.Slides?**
-   - Obsługuje różne formaty plików prezentacji, w tym PPT i PPTX.
-4. **Jak zaktualizować tekst stopki tylko dla wybranych slajdów?**
-   - Modyfikuj `set_all_footers_text` logika metody umożliwiająca wyświetlanie konkretnych slajdów.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Slides?**
-   - Odwiedzać [Strona dokumentacji Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Jak zainstalować Aspose.Slides?**  
+Używać `pip install aspose.slides` do szybkiej instalacji.
+
+**Czy mogę korzystać z tego narzędzia bez konieczności zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać funkcje.
+
+**Jakie formaty obsługuje Aspose.Slides?**  
+Obsługuje różne formaty plików prezentacji, w tym PPT i PPTX.
+
+**Jak zaktualizować tekst stopki tylko dla wybranych slajdów?**  
+Modyfikuj `set_all_footers_text` logika metody umożliwiająca wyświetlanie konkretnych slajdów.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Slides?**  
+Odwiedzać [Strona dokumentacji Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

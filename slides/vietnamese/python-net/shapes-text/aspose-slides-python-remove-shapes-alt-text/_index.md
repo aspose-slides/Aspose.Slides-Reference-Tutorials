@@ -128,16 +128,20 @@ Khi làm việc với Aspose.Slides:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Văn bản thay thế trong PowerPoint là gì?**
-   - Văn bản thay thế đóng vai trò mô tả hình dạng, cho phép nhận dạng và thao tác thông qua các tập lệnh.
-2. **Tôi có thể xóa nhiều hình dạng có cùng văn bản thay thế cùng một lúc không?**
-   - Có, việc lặp lại danh sách hình dạng cho phép bạn chọn tất cả các kết quả trùng khớp để loại bỏ.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách sắp xếp các đối tượng hợp lý và xử lý các slide theo từng đợt nếu cần.
-4. **Có thể sửa đổi các thuộc tính hình dạng khác bằng Aspose.Slides không?**
-   - Hoàn toàn đúng, thư viện cung cấp chức năng mở rộng để sửa đổi nhiều thuộc tính khác nhau của hình dạng.
-5. **Một số lỗi thường gặp khi xóa hình là gì?**
-   - Các vấn đề thường gặp bao gồm việc khớp văn bản thay thế không chính xác và cố gắng thực hiện các thao tác trên bản trình bày đã hủy.
+**Văn bản thay thế trong PowerPoint là gì?**  
+Văn bản thay thế đóng vai trò mô tả hình dạng, cho phép nhận dạng và thao tác thông qua các tập lệnh.
+
+**Tôi có thể xóa nhiều hình dạng có cùng văn bản thay thế cùng một lúc không?**  
+Có, việc lặp lại danh sách hình dạng cho phép bạn chọn tất cả các kết quả trùng khớp để loại bỏ.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách sắp xếp các đối tượng hợp lý và xử lý các slide theo từng đợt nếu cần.
+
+**Có thể sửa đổi các thuộc tính hình dạng khác bằng Aspose.Slides không?**  
+Hoàn toàn đúng, thư viện cung cấp chức năng mở rộng để sửa đổi nhiều thuộc tính khác nhau của hình dạng.
+
+**Một số lỗi thường gặp khi xóa hình là gì?**  
+Các vấn đề thường gặp bao gồm việc khớp văn bản thay thế không chính xác và cố gắng thực hiện các thao tác trên bản trình bày đã hủy.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

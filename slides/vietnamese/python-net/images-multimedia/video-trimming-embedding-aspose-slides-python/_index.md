@@ -132,16 +132,20 @@ Bây giờ bạn đã có kiến thức để cắt và nhúng video vào slide 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình bằng Python.
-2. **Làm thế nào để bắt đầu cắt video trong Aspose.Slides?**
-   - Cài đặt Aspose.Slides, thiết lập môi trường như đã nêu ở trên và làm theo các bước triển khai được cung cấp.
-3. **Tôi có thể cắt bất kỳ phần nào của video để trình bày không?**
-   - Có, bằng cách điều chỉnh `trim_from_start` Và `trim_from_end`, bạn có thể chỉ định những phần nào sẽ đưa vào bài thuyết trình của mình.
-4. **Có giới hạn nào về kích thước hoặc định dạng tệp video không?**
-   - Mặc dù Aspose.Slides hỗ trợ nhiều định dạng video khác nhau, hãy lưu ý đến tài nguyên hệ thống khi xử lý các tệp lớn.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình bằng Python.
+
+**Làm thế nào để bắt đầu cắt video trong Aspose.Slides?**  
+Cài đặt Aspose.Slides, thiết lập môi trường như đã nêu ở trên và làm theo các bước triển khai được cung cấp.
+
+**Tôi có thể cắt bất kỳ phần nào của video để trình bày không?**  
+Có, bằng cách điều chỉnh `trim_from_start` Và `trim_from_end`, bạn có thể chỉ định những phần nào sẽ đưa vào bài thuyết trình của mình.
+
+**Có giới hạn nào về kích thước hoặc định dạng tệp video không?**  
+Mặc dù Aspose.Slides hỗ trợ nhiều định dạng video khác nhau, hãy lưu ý đến tài nguyên hệ thống khi xử lý các tệp lớn.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

@@ -164,16 +164,21 @@ Du har nu lärt dig hur du automatiserar infogning av bilder i tabellceller med 
 Redo att implementera dessa tekniker? Börja med att ladda ner den senaste versionen av Aspose.Slides för .NET från deras officiella webbplats. Lycka till med kodningen!
 
 ## FAQ-sektion
-1. **Hur lägger jag till ett annat bildformat i en tabellcell?**
-   - Konvertera din bild till ett kompatibelt format som JPEG eller PNG innan du laddar den.
-2. **Kan jag ändra storlek på bilder dynamiskt när jag infogar dem i celler?**
-   - Ja, justera `dblCols` och `dblRows` arrayer för att ändra celldimensioner därefter.
-3. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att alla sökvägar är korrekta och att du har skrivbehörighet för utdatakatalogen.
-4. **Hur kan jag tillämpa olika fyllningslägen på bilder i celler?**
-   - Utforska andra `PictureFillMode` alternativ som Sida vid sida eller Centrera för att uppnå önskade effekter.
-5. **Finns det en gräns för hur många bilder eller tabeller jag kan skapa?**
-   - Aspose.Slides hanterar presentationer effektivt, men håll ett öga på minnesanvändningen för extremt stora filer.
+
+**Hur lägger jag till ett annat bildformat i en tabellcell?**  
+Konvertera din bild till ett kompatibelt format som JPEG eller PNG innan du laddar den.
+
+**Kan jag ändra storlek på bilder dynamiskt när jag infogar dem i celler?**  
+Ja, justera `dblCols` och `dblRows` arrayer för att ändra celldimensioner därefter.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att alla sökvägar är korrekta och att du har skrivbehörighet för utdatakatalogen.
+
+**Hur kan jag tillämpa olika fyllningslägen på bilder i celler?**  
+Utforska andra `PictureFillMode` alternativ som Sida vid sida eller Centrera för att uppnå önskade effekter.
+
+**Finns det en gräns för hur många bilder eller tabeller jag kan skapa?**  
+Aspose.Slides hanterar presentationer effektivt, men håll ett öga på minnesanvändningen för extremt stora filer.
 
 ## Resurser
 - [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

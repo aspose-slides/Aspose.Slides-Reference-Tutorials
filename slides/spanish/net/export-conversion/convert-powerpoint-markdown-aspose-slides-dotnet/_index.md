@@ -136,25 +136,20 @@ Ya aprendiste a convertir presentaciones de PowerPoint a Markdown con Aspose.Sli
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir presentaciones sin imágenes?**
-   
-   Sí, ajusta el `ExportType` y opciones relacionadas con la imagen para excluir o manejar las imágenes de manera diferente durante la conversión.
+**¿Puedo convertir presentaciones sin imágenes?**  
+Sí, ajusta el `ExportType` y opciones relacionadas con la imagen para excluir o manejar las imágenes de manera diferente durante la conversión.
 
-2. **¿Qué formatos admite Aspose.Slides para .NET?**
-   
-   Además de los archivos de PowerPoint, admite varios formatos como PDF, SVG y más.
+**¿Qué formatos admite Aspose.Slides para .NET?**  
+Además de los archivos de PowerPoint, admite varios formatos como PDF, SVG y más.
 
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   
-   Considere procesar las diapositivas en fragmentos u optimizar el uso de la memoria como se discutió anteriormente.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere procesar las diapositivas en fragmentos u optimizar el uso de la memoria como se discutió anteriormente.
 
-4. **¿Existe un límite en la cantidad de diapositivas que se pueden convertir?**
-   
-   Aspose.Slides maneja bien archivos extensos, pero el rendimiento depende de los recursos de su sistema.
+**¿Existe un límite en la cantidad de diapositivas que se pueden convertir?**  
+Aspose.Slides maneja bien archivos extensos, pero el rendimiento depende de los recursos de su sistema.
 
-5. **¿Puede esta conversión mantener animaciones y transiciones?**
-   
-   El formato Markdown no admite animaciones, por lo que normalmente se omiten o se convierten en texto descriptivo.
+**¿Puede esta conversión mantener animaciones y transiciones?**  
+El formato Markdown no admite animaciones, por lo que normalmente se omiten o se convierten en texto descriptivo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

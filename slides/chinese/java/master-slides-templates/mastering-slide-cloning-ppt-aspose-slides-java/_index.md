@@ -106,16 +106,22 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 ## 结论
 在本教程中，您学习了如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中克隆幻灯片。这项强大的功能可以节省时间并确保演示文稿之间的一致性。要继续探索 Aspose.Slides 的功能，您可以考虑深入了解幻灯片切换或数据驱动的内容生成等更高级的功能。
 ## 常见问题解答部分
-1. **Aspose.Slides 所需的最低 JDK 版本是多少？**
-   - 建议使用 JDK 16 或更高版本。
-2. **使用 Maven 时如何解决“ClassNotFoundException”？**
-   - 确保您的 `pom.xml` 文件包含正确的依赖项，并且您已重新加载项目依赖项。
-3. **我可以在不同的演示文稿之间克隆幻灯片吗？**
-   - 是的，您可以使用类似的方法通过将两个演示文稿加载到单独的对象中来实现这一点。
-4. **Aspose.Slides 有哪些常见的性能问题？**
-   - 由于未处理而导致内存泄漏 `Presentation` 处理大文件时实例和过多的资源使用。
-5. **如何获得 Aspose.Slides 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+
+**Aspose.Slides 所需的最低 JDK 版本是多少？**  
+建议使用 JDK 16 或更高版本。
+
+**使用 Maven 时如何解决“ClassNotFoundException”？**  
+确保您的 `pom.xml` 文件包含正确的依赖项，并且您已重新加载项目依赖项。
+
+**我可以在不同的演示文稿之间克隆幻灯片吗？**  
+是的，您可以使用类似的方法通过将两个演示文稿加载到单独的对象中来实现这一点。
+
+**Aspose.Slides 有哪些常见的性能问题？**  
+由于未处理而导致内存泄漏 `Presentation` 处理大文件时实例和过多的资源使用。
+
+**如何获得 Aspose.Slides 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+
 ## 资源
 - 文档： [Aspose.Slides Java API参考](https://reference.aspose.com/slides/java/)
 - 下载： [Aspose.Slides for Java 版本](https://releases.aspose.com/slides/java/)

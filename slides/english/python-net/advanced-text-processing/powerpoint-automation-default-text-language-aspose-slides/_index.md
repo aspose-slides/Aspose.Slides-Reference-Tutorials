@@ -148,20 +148,20 @@ You've now learned how to set a default text language in PowerPoint presentation
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A powerful library to create, modify, and convert PowerPoint presentations using Python.
-   
-2. **How do I set a different text language other than English?**
-   - Use the appropriate BCP-47 code (e.g., "fr-FR" for French).
+**What is Aspose.Slides for Python?**  
+A powerful library to create, modify, and convert PowerPoint presentations using Python.
 
-3. **Can Aspose.Slides handle large presentations efficiently?**
-   - Yes, with proper resource management and optimization techniques.
+**How do I set a different text language other than English?**  
+Use the appropriate BCP-47 code (e.g., "fr-FR" for French).
 
-4. **What is LoadOptions in Aspose.Slides?**
-   - It's a configuration object that allows you to specify settings like default text language when loading a presentation.
+**Can Aspose.Slides handle large presentations efficiently?**  
+Yes, with proper resource management and optimization techniques.
 
-5. **Is it necessary to purchase a license for development purposes?**
-   - A temporary license can be acquired for short-term testing and development without restrictions.
+**What is LoadOptions in Aspose.Slides?**  
+It's a configuration object that allows you to specify settings like default text language when loading a presentation.
+
+**Is it necessary to purchase a license for development purposes?**  
+A temporary license can be acquired for short-term testing and development without restrictions.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

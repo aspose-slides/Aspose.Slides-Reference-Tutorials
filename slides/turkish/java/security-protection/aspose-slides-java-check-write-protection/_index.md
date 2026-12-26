@@ -160,9 +160,12 @@ Aspose.Slides ile çalışırken şu performans ipuçlarını göz önünde bulu
 Artık Aspose.Slides for Java kullanarak sunum yazma korumasının nasıl kontrol edileceğini öğrendiniz. `IPresentationInfo` Ve `IProtectionManager` arayüzler, PowerPoint sunumlarınızı etkili bir şekilde güvence altına alabilirsiniz. Becerilerinizi daha da geliştirmek için Aspose.Slides'ın ek özelliklerini keşfedin veya farklı yapılandırmaları deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**  
-   Aspose.Slides for Java, PowerPoint sunumlarını programlı olarak düzenlemek için kapsamlı işlevler sağlayan bir kütüphanedir.
-2. **Projemde Aspose.Slides'ı nasıl kurarım?**  
-   Bunu Maven veya Gradle bağımlılığı olarak ekleyebilir veya JAR dosyalarını doğrudan sürüm sayfalarından indirebilirsiniz.
-3. **Açma ve kaydetme işlemlerinde şifre korumasını ayrı ayrı kontrol edebilir miyim?**  
-   Evet, kullan `IPresentationInfo` açık şifreler için ve `IProtectionManager` kaydetmeyle ilgili yazma korumasını yönetmek için.
+
+**Aspose.Slides nedir?**  
+Aspose.Slides for Java, PowerPoint sunumlarını programlı olarak düzenlemek için kapsamlı işlevler sağlayan bir kütüphanedir.
+
+**Projemde Aspose.Slides'ı nasıl kurarım?**  
+Bunu Maven veya Gradle bağımlılığı olarak ekleyebilir veya JAR dosyalarını doğrudan sürüm sayfalarından indirebilirsiniz.
+
+**Açma ve kaydetme işlemlerinde şifre korumasını ayrı ayrı kontrol edebilir miyim?**  
+Evet, kullan `IPresentationInfo` açık şifreler için ve `IProtectionManager` kaydetmeyle ilgili yazma korumasını yönetmek için.

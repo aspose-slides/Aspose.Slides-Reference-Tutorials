@@ -117,16 +117,22 @@ Sepanjang tutorial ini, kami telah membahas cara mengakses dan mengubah tabel da
 Siap untuk mulai menerapkan? Cobalah solusinya dan lihat bagaimana solusi tersebut dapat mengubah alur kerja PowerPoint Anda!
 ## Bagian FAQ (H2)
 Berikut beberapa pertanyaan umum yang mungkin Anda miliki:
-1. **Bagaimana cara menangani tabel dengan sel yang digabungkan menggunakan Aspose.Slides untuk .NET?**
-   - Sel yang digabungkan dapat diakses dengan cara yang sama; pastikan Anda mengidentifikasi indeks yang benar.
-2. **Bisakah saya memformat sel tabel secara terprogram?**
-   - Ya, Aspose.Slides memungkinkan pemformatan sel termasuk ukuran font, warna, dan batas.
-3. **Apakah mungkin untuk menambahkan tabel baru ke slide dengan Aspose.Slides untuk .NET?**
-   - Tentu saja! Anda dapat membuat dan menyisipkan tabel baru sesuai kebutuhan.
-4. **Apa batasan penggunaan Aspose.Slides for .NET dalam memodifikasi file PowerPoint?**
-   - Meski bertenaga, pastikan Anda mematuhi batasan ukuran file dan kendala kompleksitas untuk mempertahankan kinerja.
-5. **Bagaimana cara memperbarui hanya slide tertentu dengan perubahan tabel?**
-   - Gunakan pengindeksan slide untuk menargetkan pembaruan pada slide tertentu dalam presentasi Anda.
+
+**Bagaimana cara menangani tabel dengan sel yang digabungkan menggunakan Aspose.Slides untuk .NET?**  
+Sel yang digabungkan dapat diakses dengan cara yang sama; pastikan Anda mengidentifikasi indeks yang benar.
+
+**Bisakah saya memformat sel tabel secara terprogram?**  
+Ya, Aspose.Slides memungkinkan pemformatan sel termasuk ukuran font, warna, dan batas.
+
+**Apakah mungkin untuk menambahkan tabel baru ke slide dengan Aspose.Slides untuk .NET?**  
+Tentu saja! Anda dapat membuat dan menyisipkan tabel baru sesuai kebutuhan.
+
+**Apa batasan penggunaan Aspose.Slides for .NET dalam memodifikasi file PowerPoint?**  
+Meski bertenaga, pastikan Anda mematuhi batasan ukuran file dan kendala kompleksitas untuk mempertahankan kinerja.
+
+**Bagaimana cara memperbarui hanya slide tertentu dengan perubahan tabel?**  
+Gunakan pengindeksan slide untuk menargetkan pembaruan pada slide tertentu dalam presentasi Anda.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides untuk .NET](https://releases.aspose.com/slides/net/)

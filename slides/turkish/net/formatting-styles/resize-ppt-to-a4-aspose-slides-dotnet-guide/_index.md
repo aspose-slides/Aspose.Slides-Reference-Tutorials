@@ -164,17 +164,18 @@ Aspose.Slides kullanırken performansı optimize etmek için şu ipuçlarını g
 Bu kılavuzda, Aspose.Slides for .NET kullanarak bir PowerPoint sunumunu A4 formatına nasıl yeniden boyutlandıracağınızı öğrendiniz. Bu otomasyon yalnızca zamandan tasarruf sağlamakla kalmaz, aynı zamanda belge biçimlendirmesinde kesinlik de sağlar. Aspose.Slides yeteneklerini daha fazla keşfetmek veya diğer sistemlerle entegre etmek istiyorsanız, şuraya göz atmayı düşünün: [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/).
 
 ## SSS Bölümü
-1. **Farklı slayt yönelimlerini nasıl idare edebilirim?**
-   - Yönlendirme farklılıklarını hesaba katmak için başlangıç boyutlarını yakalama mantığını ayarlayın.
 
-2. **Sunumların boyutunu toplu modda değiştirebilir miyim?**
-   - Evet, bir dizin içerisindeki birden fazla dosya üzerinde yineleme yapın ve yeniden boyutlandırma mantığını uygulayın.
+**Farklı slayt yönelimlerini nasıl idare edebilirim?**  
+Yönlendirme farklılıklarını hesaba katmak için başlangıç boyutlarını yakalama mantığını ayarlayın.
 
-3. **Yeniden boyutlandırma sonrasında şekiller üst üste gelirse ne olur?**
-   - Yerleşim düzeni gereksinimlerinize göre konumları ayarlamak için ek kontroller uygulayın.
+**Sunumların boyutunu toplu modda değiştirebilir miyim?**  
+Evet, bir dizin içerisindeki birden fazla dosya üzerinde yineleme yapın ve yeniden boyutlandırma mantığını uygulayın.
 
-4. **Aspose.Slides ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut ancak ticari uygulamalar için lisans gerekiyor.
+**Yeniden boyutlandırma sonrasında şekiller üst üste gelirse ne olur?**  
+Yerleşim düzeni gereksinimlerinize göre konumları ayarlamak için ek kontroller uygulayın.
 
-5. **Bunu diğer sistemlerle nasıl entegre edebilirim?**
-   - Harici servislere bağlanmak için .NET'in birlikte çalışabilirlik özelliklerini veya REST API'lerini kullanın.
+**Aspose.Slides ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari uygulamalar için lisans gerekiyor.
+
+**Bunu diğer sistemlerle nasıl entegre edebilirim?**  
+Harici servislere bağlanmak için .NET'in birlikte çalışabilirlik özelliklerini veya REST API'lerini kullanın.

@@ -134,16 +134,20 @@ A continuación, considere explorar otras funciones dentro de Aspose.Slides o in
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca que permite la manipulación de presentaciones de PowerPoint mediante programación.
-2. **¿Puedo convertir archivos PPTX a HTML responsivo sin perder calidad?**
-   - Sí, siempre que configures tus ajustes correctamente y utilices las herramientas proporcionadas como `ResponsiveHtmlController`.
-3. **¿Aspose.Slides Python está disponible de forma gratuita?**
-   - Hay una versión de prueba disponible con algunas limitaciones; es necesario comprar una licencia completa.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice los archivos de antemano, supervise el uso de recursos y utilice prácticas de codificación eficientes.
-5. **¿En qué plataformas funciona el HTML responsivo?**
-   - El HTML responsivo es compatible con todos los navegadores web modernos en computadoras de escritorio, tabletas y teléfonos inteligentes.
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca que permite la manipulación de presentaciones de PowerPoint mediante programación.
+
+**¿Puedo convertir archivos PPTX a HTML responsivo sin perder calidad?**  
+Sí, siempre que configures tus ajustes correctamente y utilices las herramientas proporcionadas como `ResponsiveHtmlController`.
+
+**¿Aspose.Slides Python está disponible de forma gratuita?**  
+Hay una versión de prueba disponible con algunas limitaciones; es necesario comprar una licencia completa.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice los archivos de antemano, supervise el uso de recursos y utilice prácticas de codificación eficientes.
+
+**¿En qué plataformas funciona el HTML responsivo?**  
+El HTML responsivo es compatible con todos los navegadores web modernos en computadoras de escritorio, tabletas y teléfonos inteligentes.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

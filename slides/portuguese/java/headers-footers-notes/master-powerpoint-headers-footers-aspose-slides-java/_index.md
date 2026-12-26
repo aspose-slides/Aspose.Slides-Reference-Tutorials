@@ -168,16 +168,20 @@ Experimente diferentes textos de espaço reservado e explore recursos adicionais
 
 ## Seção de perguntas frequentes
 
-1. **E se eu precisar gerenciar cabeçalhos em vários slides?**
-   - Use um loop através `presentation.getSlides()` e aplicar alterações em cada slide `HeaderFooterManager`.
-2. **Posso alterar o texto do rodapé dinamicamente com base no conteúdo?**
-   - Sim, você pode definir textos diferentes acessando informações específicas do slide dentro do seu código.
-3. **Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Processe slides em lotes e use a coleta de lixo do Java de forma eficaz para gerenciar o uso de memória.
-4. **Quais são as limitações de uma versão de teste gratuita do Aspose.Slides?**
-   - O teste gratuito permite acesso a todos os recursos, mas pode ter restrições quanto ao tamanho ou à duração do arquivo.
-5. **Posso integrar o Aspose.Slides com outros sistemas?**
-   - Com certeza! Você pode usá-lo junto com frameworks Java para aplicações web, aplicativos desktop, etc.
+**E se eu precisar gerenciar cabeçalhos em vários slides?**  
+Use um loop através `presentation.getSlides()` e aplicar alterações em cada slide `HeaderFooterManager`.
+
+**Posso alterar o texto do rodapé dinamicamente com base no conteúdo?**  
+Sim, você pode definir textos diferentes acessando informações específicas do slide dentro do seu código.
+
+**Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Processe slides em lotes e use a coleta de lixo do Java de forma eficaz para gerenciar o uso de memória.
+
+**Quais são as limitações de uma versão de teste gratuita do Aspose.Slides?**  
+O teste gratuito permite acesso a todos os recursos, mas pode ter restrições quanto ao tamanho ou à duração do arquivo.
+
+**Posso integrar o Aspose.Slides com outros sistemas?**  
+Com certeza! Você pode usá-lo junto com frameworks Java para aplicações web, aplicativos desktop, etc.
 
 ## Recursos
 

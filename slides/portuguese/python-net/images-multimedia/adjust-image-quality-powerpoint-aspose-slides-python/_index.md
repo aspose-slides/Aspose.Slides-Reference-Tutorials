@@ -144,16 +144,20 @@ Tome uma atitude hoje mesmo implementando essas soluções em seus projetos!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o melhor formato de imagem para salvar imagens de alta qualidade?**
-   - O JPEG é recomendado para fotografias e imagens complexas devido ao seu equilíbrio entre qualidade e tamanho de arquivo.
-2. **Posso ajustar várias imagens de uma vez usando este método?**
-   - Sim, você pode iterar sobre todas as imagens em uma apresentação e aplicar ajustes semelhantes.
-3. **E se minha imagem não for salva corretamente?**
-   - Verifique se os caminhos dos arquivos estão corretos e se o formato da imagem é compatível com o Aspose.Slides.
-4. **Existe um limite para o número de imagens que posso processar de uma vez?**
-   - Embora não haja um limite rígido, processar grandes números de uma só vez pode exigir mais estratégias de gerenciamento de memória.
-5. **Como obtenho uma licença temporária para recursos completos?**
-   - Acesse o site da Aspose e siga as instruções para solicitar uma licença temporária.
+**Qual é o melhor formato de imagem para salvar imagens de alta qualidade?**  
+O JPEG é recomendado para fotografias e imagens complexas devido ao seu equilíbrio entre qualidade e tamanho de arquivo.
+
+**Posso ajustar várias imagens de uma vez usando este método?**  
+Sim, você pode iterar sobre todas as imagens em uma apresentação e aplicar ajustes semelhantes.
+
+**E se minha imagem não for salva corretamente?**  
+Verifique se os caminhos dos arquivos estão corretos e se o formato da imagem é compatível com o Aspose.Slides.
+
+**Existe um limite para o número de imagens que posso processar de uma vez?**  
+Embora não haja um limite rígido, processar grandes números de uma só vez pode exigir mais estratégias de gerenciamento de memória.
+
+**Como obtenho uma licença temporária para recursos completos?**  
+Acesse o site da Aspose e siga as instruções para solicitar uma licença temporária.
 
 ## Recursos
 

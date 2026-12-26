@@ -132,16 +132,21 @@ Artık Aspose.Slides for .NET ile referanslarını kullanarak slaytları kaldır
 Slayt düzenlemenizi otomatikleştirmeye hazır mısınız? Deneyin ve farkı görün!
 
 ## SSS Bölümü
-1. **Çok sayıda slayt içeren sunumları nasıl verimli bir şekilde hazırlarım?**
-   - Toplu işlem tekniklerini kullanın ve nesneleri derhal ortadan kaldırarak bellek kullanımını optimize edin.
-2. **Aspose.Slides farklı PowerPoint formatlarını işleyebilir mi?**
-   - Evet, aralarında PPT, PPTX ve ODP formatlarının da bulunduğu formatları destekliyor.
-3. **Lisanslama sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Lisans dosya yolunuzun doğru olduğundan ve lisansı kodunuzda düzgün bir şekilde başlattığınızdan emin olun.
-4. **Aynı anda kaldırabileceğim slayt sayısının bir sınırı var mı?**
-   - Açık bir sınır yok, ancak çok büyük sunumlar için performans etkilerini göz önünde bulundurun.
-5. **Slayt kaldırma hatalarını nasıl giderebilirim?**
-   - Slayt dizinlerini kontrol edin ve geçerli aralıklarda olduğundan emin olun; sunumun doğru şekilde yüklendiğini onaylayın.
+
+**Çok sayıda slayt içeren sunumları nasıl verimli bir şekilde hazırlarım?**  
+Toplu işlem tekniklerini kullanın ve nesneleri derhal ortadan kaldırarak bellek kullanımını optimize edin.
+
+**Aspose.Slides farklı PowerPoint formatlarını işleyebilir mi?**  
+Evet, aralarında PPT, PPTX ve ODP formatlarının da bulunduğu formatları destekliyor.
+
+**Lisanslama sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Lisans dosya yolunuzun doğru olduğundan ve lisansı kodunuzda düzgün bir şekilde başlattığınızdan emin olun.
+
+**Aynı anda kaldırabileceğim slayt sayısının bir sınırı var mı?**  
+Açık bir sınır yok, ancak çok büyük sunumlar için performans etkilerini göz önünde bulundurun.
+
+**Slayt kaldırma hatalarını nasıl giderebilirim?**  
+Slayt dizinlerini kontrol edin ve geçerli aralıklarda olduğundan emin olun; sunumun doğru şekilde yüklendiğini onaylayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

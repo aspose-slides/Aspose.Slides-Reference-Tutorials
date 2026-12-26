@@ -107,16 +107,22 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Slides:
 Nauczyłeś się, jak tworzyć i formatować kształt prostokąta w programie PowerPoint za pomocą Aspose.Slides dla .NET. Ten samouczek obejmował konfigurację środowiska, implementację kodu i eksplorację praktycznych zastosowań. Aby uzyskać dalsze informacje, rozważ zanurzenie się w bardziej złożonych kształtach lub automatyzację całych zestawów slajdów za pomocą tej potężnej biblioteki.
 Spróbuj poeksperymentować z różnymi kolorami i stylami obramowań, aby zobaczyć, jak mogą one uatrakcyjnić Twoją prezentację!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i manipulowanie prezentacjami PowerPoint.
-2. **Jak zainstalować Aspose.Slides?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej konfiguracji powyżej.
-3. **Czy mogę zastosować inne kształty za pomocą tej metody?**
-   - Tak, możesz użyć podobnego kodu, aby tworzyć różne kształty, takie jak okręgi i elipsy, zmieniając `ShapeType`.
-4. **Jakie są najczęstsze problemy przy formatowaniu kształtów?**
-   - Do typowych problemów należą nieprawidłowe pozycjonowanie lub rozmiar spowodowane błędną konfiguracją parametrów.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Optymalizuj wykorzystanie zasobów, efektywnie zarządzaj pamięcią i korzystaj z efektywnych praktyk kodowania, zgodnie z tym, co omówiono w części poświęconej wydajności.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i manipulowanie prezentacjami PowerPoint.
+
+**Jak zainstalować Aspose.Slides?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej konfiguracji powyżej.
+
+**Czy mogę zastosować inne kształty za pomocą tej metody?**  
+Tak, możesz użyć podobnego kodu, aby tworzyć różne kształty, takie jak okręgi i elipsy, zmieniając `ShapeType`.
+
+**Jakie są najczęstsze problemy przy formatowaniu kształtów?**  
+Do typowych problemów należą nieprawidłowe pozycjonowanie lub rozmiar spowodowane błędną konfiguracją parametrów.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Optymalizuj wykorzystanie zasobów, efektywnie zarządzaj pamięcią i korzystaj z efektywnych praktyk kodowania, zgodnie z tym, co omówiono w części poświęconej wydajności.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides dla .NET](https://releases.aspose.com/slides/net/)

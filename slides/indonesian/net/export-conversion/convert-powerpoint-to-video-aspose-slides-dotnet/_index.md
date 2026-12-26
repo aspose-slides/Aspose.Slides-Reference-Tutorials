@@ -143,20 +143,20 @@ Siap untuk melangkah lebih jauh? Terapkan konversi ini pada proyek Anda berikutn
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for .NET digunakan?**
-   - Ini adalah pustaka untuk memanipulasi presentasi PowerPoint secara terprogram, termasuk mengonversi slide ke format video.
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka untuk memanipulasi presentasi PowerPoint secara terprogram, termasuk mengonversi slide ke format video.
 
-2. **Bagaimana cara menyesuaikan frame rate untuk video keluaran saya?**
-   - Mengubah `FPS` konstan dalam kode Anda untuk mengatur frame rate yang berbeda.
+**Bagaimana cara menyesuaikan frame rate untuk video keluaran saya?**  
+Mengubah `FPS` konstan dalam kode Anda untuk mengatur frame rate yang berbeda.
 
-3. **Bisakah Aspose.Slides menangani presentasi besar tanpa masalah kinerja?**
-   - Ya, dengan manajemen memori dan teknik pemrosesan batch yang tepat.
+**Bisakah Aspose.Slides menangani presentasi besar tanpa masalah kinerja?**  
+Ya, dengan manajemen memori dan teknik pemrosesan batch yang tepat.
 
-4. **Apakah diperlukan lisensi untuk menggunakan semua fitur Aspose.Slides?**
-   - Uji coba gratis memungkinkan fungsionalitas terbatas; untuk akses penuh, diperlukan lisensi yang dibeli atau sementara.
+**Apakah diperlukan lisensi untuk menggunakan semua fitur Aspose.Slides?**  
+Uji coba gratis memungkinkan fungsionalitas terbatas; untuk akses penuh, diperlukan lisensi yang dibeli atau sementara.
 
-5. **Bagaimana cara mengintegrasikan konversi video ini ke sistem lain?**
-   - Ekspor frame yang dihasilkan dan manfaatkan alat penyuntingan video atau API untuk mengompilasinya menjadi video dalam alur kerja Anda yang sudah ada.
+**Bagaimana cara mengintegrasikan konversi video ini ke sistem lain?**  
+Ekspor frame yang dihasilkan dan manfaatkan alat penyuntingan video atau API untuk mengompilasinya menjadi video dalam alur kerja Anda yang sudah ada.
 
 ## Sumber daya
 

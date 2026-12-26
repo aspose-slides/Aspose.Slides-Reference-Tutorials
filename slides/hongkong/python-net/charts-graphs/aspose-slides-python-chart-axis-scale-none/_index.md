@@ -94,16 +94,21 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_time_unit_type_enum_out.pptx", slides.ex
 在專案中實施此解決方案以改善資料呈現！
 
 ## 常見問題部分
-1. **如何更新 Aspose.Slides？**
-   - 使用 `pip install --upgrade aspose。slides`.
-2. **我可以將水平軸和垂直軸刻度都設定為“無”嗎？**
-   - 是的，使用 `chart。axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **如果我的圖表無法正確保存怎麼辦？**
-   - 檢查檔案路徑並確保輸出目錄可寫入。
-4. **有沒有辦法在儲存之前預覽變更？**
-   - Aspose.Slides 不提供直接預覽，而是使用較小的腳本進行迭代，直到滿意為止。
-5. **如何處理不同的圖表類型？**
-   - 代替 `ChartType.AREA` 與其他類型一樣 `Bar`， `Line`等，根據需要。
+
+**如何更新 Aspose.Slides？**  
+使用 `pip install --upgrade aspose。slides`.
+
+**我可以將水平軸和垂直軸刻度都設定為“無”嗎？**  
+是的，使用 `chart。axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**如果我的圖表無法正確保存怎麼辦？**  
+檢查檔案路徑並確保輸出目錄可寫入。
+
+**有沒有辦法在儲存之前預覽變更？**  
+Aspose.Slides 不提供直接預覽，而是使用較小的腳本進行迭代，直到滿意為止。
+
+**如何處理不同的圖表類型？**  
+代替 `ChartType.AREA` 與其他類型一樣 `Bar`， `Line`等，根據需要。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

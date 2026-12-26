@@ -204,17 +204,17 @@ Sie sollten nun über das Wissen verfügen, wie Sie mit Aspose.Slides für .NET 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PowerPoint-Präsentationen in .NET-Anwendungen.
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PowerPoint-Präsentationen in .NET-Anwendungen.
 
-2. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie den NuGet-Paketmanager mit dem Befehl `Install-Package Aspose.Slides`.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie den NuGet-Paketmanager mit dem Befehl `Install-Package Aspose.Slides`.
 
-3. **Kann ich mit Aspose.Slides benutzerdefinierte Animationen hinzufügen?**
-   - Ja, Sie können benutzerdefinierte Animationspfade definieren und auf Formen anwenden.
+**Kann ich mit Aspose.Slides benutzerdefinierte Animationen hinzufügen?**  
+Ja, Sie können benutzerdefinierte Animationspfade definieren und auf Formen anwenden.
 
-4. **Gibt es Auswirkungen auf die Leistung, wenn Animationen hinzugefügt werden?**
-   - Zwar gibt es gewisse Auswirkungen, aber die Optimierung der Speichernutzung und die Minimierung von Animationen auf Folien tragen dazu bei, eine reibungslose Wiedergabe aufrechtzuerhalten.
+**Gibt es Auswirkungen auf die Leistung, wenn Animationen hinzugefügt werden?**  
+Zwar gibt es gewisse Auswirkungen, aber die Optimierung der Speichernutzung und die Minimierung von Animationen auf Folien tragen dazu bei, eine reibungslose Wiedergabe aufrechtzuerhalten.
 
-5. **Wo finde ich weitere Ressourcen oder Support für Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Community-Forum](https://forum.aspose.com/c/slides/11) um Fragen zu stellen und Erfahrungen mit anderen Benutzern auszutauschen.
+**Wo finde ich weitere Ressourcen oder Support für Aspose.Slides?**  
+Besuchen Sie die [Aspose-Community-Forum](https://forum.aspose.com/c/slides/11) um Fragen zu stellen und Erfahrungen mit anderen Benutzern auszutauschen.

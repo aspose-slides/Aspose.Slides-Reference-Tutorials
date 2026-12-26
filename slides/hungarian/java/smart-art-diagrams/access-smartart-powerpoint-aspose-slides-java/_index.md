@@ -155,20 +155,20 @@ megértés elmélyítéséhez fedezze fel az Aspose.Slides további funkcióit a
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a SmartArt-csomópontjaim megfelelően frissüljenek?**
-   Ügyelj arra, hogy minden csomóponton végigmenj, lekérd a tulajdonságaikat, és szükség szerint frissítsd őket a ciklusstruktúrán belül.
+**Hogyan biztosíthatom, hogy a SmartArt-csomópontjaim megfelelően frissüljenek?**  
+Ügyelj arra, hogy minden csomóponton végigmenj, lekérd a tulajdonságaikat, és szükség szerint frissítsd őket a ciklusstruktúrán belül.
 
-2. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   Igen, úgy tervezték, hogy hatékonyan kezelje a nagy fájlokat; azonban a kód teljesítményének optimalizálása elengedhetetlen.
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a nagy fájlokat; azonban a kód teljesítményének optimalizálása elengedhetetlen.
 
-3. **Mi van, ha az Aspose.Slides nem ismeri fel a SmartArt alakzatomat?**
-   Győződjön meg arról, hogy az Aspose.Slides megfelelő verzióját használja, amely támogatja a szükséges PowerPoint-funkciókat.
+**Mi van, ha az Aspose.Slides nem ismeri fel a SmartArt alakzatomat?**  
+Győződjön meg arról, hogy az Aspose.Slides megfelelő verzióját használja, amely támogatja a szükséges PowerPoint-funkciókat.
 
-4. **Hogyan szabhatom testre a SmartArt alakzatok megjelenését?**
-   Használja a(z) által biztosított metódusokat `ISmartArt` stílusok, színek és elrendezések programozott módosításához.
+**Hogyan szabhatom testre a SmartArt alakzatok megjelenését?**  
+Használja a(z) által biztosított metódusokat `ISmartArt` stílusok, színek és elrendezések programozott módosításához.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   Látogatás [Aspose fóruma](https://forum.aspose.com/c/slides/11) közösségi és szakmai támogatásért.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose fóruma](https://forum.aspose.com/c/slides/11) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 

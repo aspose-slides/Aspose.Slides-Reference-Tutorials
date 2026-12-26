@@ -119,16 +119,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengelola properti Po
 Siap untuk mengendalikan pengeditan presentasi Anda? Gunakan alat canggih ini dan mulai mengotomatiskan alur kerja Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan perintah `pip install aspose.slides`.
-2. **Bisakah saya mengubah properti lain selain penulis dan judul?**
-   - Ya, Aspose.Slides memungkinkan Anda mengedit berbagai properti dokumen.
-3. **Bagaimana jika presentasi saya tidak tersimpan setelah modifikasi?**
-   - Pastikan Anda menelepon `write_binded_presentation` dengan jalur berkas yang benar.
-4. **Apakah ada batasan dalam menggunakan uji coba gratis?**
-   - Uji coba gratis mungkin memiliki batasan seperti tanda air atau jumlah operasi yang dibatasi.
-5. **Bagaimana saya dapat berkontribusi pada dokumentasi atau pengembangan Aspose.Slides?**
-   - Kunjungi mereka [forum dukungan](https://forum.aspose.com/c/slides/11) untuk informasi lebih lanjut tentang bagaimana Anda dapat terlibat.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan perintah `pip install aspose.slides`.
+
+**Bisakah saya mengubah properti lain selain penulis dan judul?**  
+Ya, Aspose.Slides memungkinkan Anda mengedit berbagai properti dokumen.
+
+**Bagaimana jika presentasi saya tidak tersimpan setelah modifikasi?**  
+Pastikan Anda menelepon `write_binded_presentation` dengan jalur berkas yang benar.
+
+**Apakah ada batasan dalam menggunakan uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan seperti tanda air atau jumlah operasi yang dibatasi.
+
+**Bagaimana saya dapat berkontribusi pada dokumentasi atau pengembangan Aspose.Slides?**  
+Kunjungi mereka [forum dukungan](https://forum.aspose.com/c/slides/11) untuk informasi lebih lanjut tentang bagaimana Anda dapat terlibat.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan komprehensif dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

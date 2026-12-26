@@ -133,16 +133,21 @@ Hoạt hình hóa văn bản từng chữ cái bằng Aspose.Slides cho .NET có
 **Kêu gọi hành động**:Hãy thử áp dụng những hình ảnh động này ngay hôm nay và xem sự khác biệt mà chúng mang lại nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể làm cho văn bản chuyển động theo từ thay vì theo chữ cái không?**
-   - Có, bạn có thể sử dụng `AnimateTextType.ByWord` để hoạt hình theo từng từ.
-2. **Yêu cầu hệ thống cho Aspose.Slides là gì?**
-   - Yêu cầu .NET Framework 4.6.1 trở lên và IDE tương thích.
-3. **Làm thế nào để khắc phục sự cố hoạt hình?**
-   - Kiểm tra tài liệu API, đảm bảo thông số chính xác và xem lại nhật ký lỗi.
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-5. **Aspose.Slides có thể hoạt động với các thư viện .NET khác không?**
-   - Có, nó tích hợp tốt với nhiều thành phần và thư viện .NET khác nhau.
+
+**Tôi có thể làm cho văn bản chuyển động theo từ thay vì theo chữ cái không?**  
+Có, bạn có thể sử dụng `AnimateTextType.ByWord` để hoạt hình theo từng từ.
+
+**Yêu cầu hệ thống cho Aspose.Slides là gì?**  
+Yêu cầu .NET Framework 4.6.1 trở lên và IDE tương thích.
+
+**Làm thế nào để khắc phục sự cố hoạt hình?**  
+Kiểm tra tài liệu API, đảm bảo thông số chính xác và xem lại nhật ký lỗi.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+
+**Aspose.Slides có thể hoạt động với các thư viện .NET khác không?**  
+Có, nó tích hợp tốt với nhiều thành phần và thư viện .NET khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).

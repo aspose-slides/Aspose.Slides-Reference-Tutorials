@@ -134,16 +134,21 @@ Bây giờ bạn đã thành thạo việc nhập PDF có bảng vào PowerPoint
 **Các bước tiếp theo**: Thử nghiệm với nhiều tệp PDF khác nhau và khám phá các khả năng khác của Aspose.Slides để tìm ra nhiều cách hơn nữa giúp nâng cao năng suất của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể nhập dữ liệu không phải dạng bảng từ PDF không?**
-   - Đúng, `AddFromPdf` nhập tất cả nội dung, nhưng chức năng phát hiện bảng nhắm mục tiêu cụ thể vào các bảng để chuyển đổi.
-2. **Aspose.Slides hỗ trợ những định dạng tệp nào ngoài PPTX và PDF?**
-   - Nó hỗ trợ nhiều định dạng bao gồm DOCX, XLSX và nhiều định dạng khác. Kiểm tra [tài liệu](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
-3. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**
-   - Nếu có thể, hãy chia thành các tài liệu nhỏ hơn hoặc tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý việc phân bổ bộ nhớ.
-4. **Tính năng này có thể tích hợp với các hệ thống khác không?**
-   - Có, Aspose.Slides hỗ trợ nhiều nền tảng khác nhau và có thể tích hợp với các hệ thống hiện có của bạn thông qua API.
-5. **Có giới hạn số lượng bảng tôi có thể nhập không?**
-   - Không có giới hạn rõ ràng; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tệp.
+
+**Tôi có thể nhập dữ liệu không phải dạng bảng từ PDF không?**  
+Đúng, `AddFromPdf` nhập tất cả nội dung, nhưng chức năng phát hiện bảng nhắm mục tiêu cụ thể vào các bảng để chuyển đổi.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào ngoài PPTX và PDF?**  
+Nó hỗ trợ nhiều định dạng bao gồm DOCX, XLSX và nhiều định dạng khác. Kiểm tra [tài liệu](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**  
+Nếu có thể, hãy chia thành các tài liệu nhỏ hơn hoặc tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý việc phân bổ bộ nhớ.
+
+**Tính năng này có thể tích hợp với các hệ thống khác không?**  
+Có, Aspose.Slides hỗ trợ nhiều nền tảng khác nhau và có thể tích hợp với các hệ thống hiện có của bạn thông qua API.
+
+**Có giới hạn số lượng bảng tôi có thể nhập không?**  
+Không có giới hạn rõ ràng; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -185,20 +185,20 @@ Pronto para se aprofundar? Confira mais recursos:
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Java?**
-   - É uma biblioteca poderosa para criar, editar e converter apresentações programaticamente.
+**Para que é usado o Aspose.Slides para Java?**  
+É uma biblioteca poderosa para criar, editar e converter apresentações programaticamente.
 
-2. **Como lidar com grandes conjuntos de dados em gráficos?**
-   - Considere otimizar estruturas de dados e limitar o número de séries ou pontos para melhorar o desempenho.
+**Como lidar com grandes conjuntos de dados em gráficos?**  
+Considere otimizar estruturas de dados e limitar o número de séries ou pontos para melhorar o desempenho.
 
-3. **Posso usar o Aspose.Slides com outras bibliotecas Java?**
-   - Sim, ele se integra bem com bibliotecas como o Apache POI para manipular documentos do Office.
+**Posso usar o Aspose.Slides com outras bibliotecas Java?**  
+Sim, ele se integra bem com bibliotecas como o Apache POI para manipular documentos do Office.
 
-4. **Quais são alguns problemas comuns ao formatar números de gráficos?**
-   - Certifique-se de usar o código de formato correto; consulte a documentação do Aspose para obter detalhes.
+**Quais são alguns problemas comuns ao formatar números de gráficos?**  
+Certifique-se de usar o código de formato correto; consulte a documentação do Aspose para obter detalhes.
 
-5. **Como soluciono erros ao salvar arquivos no Aspose.Slides?**
-   - Verifique as permissões do diretório e certifique-se de que os caminhos estejam especificados corretamente.
+**Como soluciono erros ao salvar arquivos no Aspose.Slides?**  
+Verifique as permissões do diretório e certifique-se de que os caminhos estejam especificados corretamente.
 
 ## Recursos
 

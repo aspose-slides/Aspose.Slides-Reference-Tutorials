@@ -118,16 +118,22 @@ W tym samouczku przyjrzeliśmy się sposobowi konwersji prezentacji PowerPoint n
 - Poznaj dalsze możliwości integracji w ramach większych systemów lub aplikacji.
 Gotowy, aby przenieść swoje umiejętności konwersji prezentacji na wyższy poziom? Zanurz się i zacznij wdrażać te techniki już dziś!
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for Java?**
-   - To potężna biblioteka do zarządzania prezentacjami, obejmująca m.in. ich tworzenie, edycję i konwersję.
-2. **Jak mogę uzyskać bezpłatną wersję próbną Aspose.Slides?**
-   - Odwiedź [Strona internetowa Aspose](https://releases.aspose.com/slides/java/) aby pobrać bezpłatny pakiet próbny.
-3. **Czy mogę dostosować wymiary wyjściowego pliku TIFF za pomocą Aspose.Slides?**
-   - Tak, możesz określić niestandardowe rozmiary obrazów za pomocą `TiffOptions`.
-4. **Jakie najczęstsze problemy występują przy konwersji PPT do TIFF w Javie?**
-   - Problemy często wynikają z nieprawidłowej konfiguracji ścieżek lub nieprawidłowego dysponowania zasobami.
-5. **Jak zoptymalizować wydajność podczas konwersji dużych prezentacji?**
-   - Stosuj odpowiednie ustawienia DPI i zapewnij efektywne zarządzanie zasobami, prawidłowo usuwając obiekty.
+
+**Do czego służy Aspose.Slides for Java?**  
+To potężna biblioteka do zarządzania prezentacjami, obejmująca m.in. ich tworzenie, edycję i konwersję.
+
+**Jak mogę uzyskać bezpłatną wersję próbną Aspose.Slides?**  
+Odwiedź [Strona internetowa Aspose](https://releases.aspose.com/slides/java/) aby pobrać bezpłatny pakiet próbny.
+
+**Czy mogę dostosować wymiary wyjściowego pliku TIFF za pomocą Aspose.Slides?**  
+Tak, możesz określić niestandardowe rozmiary obrazów za pomocą `TiffOptions`.
+
+**Jakie najczęstsze problemy występują przy konwersji PPT do TIFF w Javie?**  
+Problemy często wynikają z nieprawidłowej konfiguracji ścieżek lub nieprawidłowego dysponowania zasobami.
+
+**Jak zoptymalizować wydajność podczas konwersji dużych prezentacji?**  
+Stosuj odpowiednie ustawienia DPI i zapewnij efektywne zarządzanie zasobami, prawidłowo usuwając obiekty.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)

@@ -150,16 +150,21 @@ Aspose.Slides for .NET kullanarak grafik efsanelerini ve eksen değerlerini nas�
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET ne için kullanılır?**  
-   PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
-2. **Aspose.Slides için lisansı nasıl alabilirim?**  
-   Ücretsiz deneme sürümü alabilir veya lisans satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
-3. **Aspose.Slides ile PowerPoint'te grafik oluşturmayı otomatikleştirmek mümkün mü?**  
-   Evet, Aspose.Slides for .NET'i kullanarak grafikleri eklemeyi ve düzenlemeyi otomatikleştirebilirsiniz.
-4. **Birden fazla grafiği aynı anda ayarlayabilir miyim?**  
-   Bu eğitim tekil grafiklere odaklansa da, slaytlar ve şekiller arasında yineleme yaparak toplu işlem yapmak da mümkündür.
-5. **Aspose.Slides'ta dikkat edilmesi gereken yaygın hatalar nelerdir?**  
-   Belgeler ve lisanslar için doğru yol ayarlarını sağlayın ve bellek sızıntılarını önlemek için kaynakları dikkatli bir şekilde yönetin.
+
+**Aspose.Slides for .NET ne için kullanılır?**  
+PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
+
+**Aspose.Slides için lisansı nasıl alabilirim?**  
+Ücretsiz deneme sürümü alabilir veya lisans satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
+
+**Aspose.Slides ile PowerPoint'te grafik oluşturmayı otomatikleştirmek mümkün mü?**  
+Evet, Aspose.Slides for .NET'i kullanarak grafikleri eklemeyi ve düzenlemeyi otomatikleştirebilirsiniz.
+
+**Birden fazla grafiği aynı anda ayarlayabilir miyim?**  
+Bu eğitim tekil grafiklere odaklansa da, slaytlar ve şekiller arasında yineleme yaparak toplu işlem yapmak da mümkündür.
+
+**Aspose.Slides'ta dikkat edilmesi gereken yaygın hatalar nelerdir?**  
+Belgeler ve lisanslar için doğru yol ayarlarını sağlayın ve bellek sızıntılarını önlemek için kaynakları dikkatli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

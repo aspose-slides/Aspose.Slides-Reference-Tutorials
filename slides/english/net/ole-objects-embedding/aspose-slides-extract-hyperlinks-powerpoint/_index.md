@@ -148,16 +148,20 @@ You've learned how to set up Aspose.Slides, extract fake and real hyperlinks fro
 
 ## FAQ Section
 
-1. **Can I extract hyperlinks from all slides at once?**
-   - Yes, loop through each slide and apply the same extraction logic.
-2. **Is it possible to modify extracted links?**
-   - Absolutely! You can replace or update hyperlinks as needed using Aspose.Slides methods.
-3. **How do I handle broken links?**
-   - Use validation checks after extraction to identify and rectify broken URLs.
-4. **Can this method be used in batch processing?**
-   - Yes, integrate the logic into scripts for automated batch processing.
-5. **What are common issues when extracting hyperlinks?**
-   - Common challenges include incorrect shape indices and inaccessible files—ensure paths and indices are validated.
+**Can I extract hyperlinks from all slides at once?**  
+Yes, loop through each slide and apply the same extraction logic.
+
+**Is it possible to modify extracted links?**  
+Absolutely! You can replace or update hyperlinks as needed using Aspose.Slides methods.
+
+**How do I handle broken links?**  
+Use validation checks after extraction to identify and rectify broken URLs.
+
+**Can this method be used in batch processing?**  
+Yes, integrate the logic into scripts for automated batch processing.
+
+**What are common issues when extracting hyperlinks?**  
+Common challenges include incorrect shape indices and inaccessible files—ensure paths and indices are validated.
 
 ## Resources
 

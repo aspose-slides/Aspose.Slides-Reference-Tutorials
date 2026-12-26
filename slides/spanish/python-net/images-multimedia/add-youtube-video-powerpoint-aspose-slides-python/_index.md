@@ -145,20 +145,20 @@ Explora las funciones adicionales de Aspose.Slides para personalizar y automatiz
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo garantizar la compatibilidad de vídeo en PowerPoint?** 
-   Asegúrese de que el enlace de YouTube incrustado sea correcto y pruebe la reproducción en PowerPoint después de incrustarlo.
+**¿Cómo puedo garantizar la compatibilidad de vídeo en PowerPoint?**  
+Asegúrese de que el enlace de YouTube incrustado sea correcto y pruebe la reproducción en PowerPoint después de incrustarlo.
 
-2. **¿Puedo agregar vídeos de otras fuentes además de YouTube?**
-   Sí, puedes incrustar videos de cualquier fuente ajustando el formato de URL según corresponda.
+**¿Puedo agregar vídeos de otras fuentes además de YouTube?**  
+Sí, puedes incrustar videos de cualquier fuente ajustando el formato de URL según corresponda.
 
-3. **¿Cuáles son los problemas más comunes al incrustar fotogramas de vídeo?**
-   Los problemas comunes incluyen URL incorrectas o restricciones de red que bloquean el acceso al video.
+**¿Cuáles son los problemas más comunes al incrustar fotogramas de vídeo?**  
+Los problemas comunes incluyen URL incorrectas o restricciones de red que bloquean el acceso al video.
 
-4. **¿Cómo puedo solucionar los errores de carga de miniaturas?**
-   Verifique que el enlace de YouTube y la URI de la miniatura sean correctos y verifique su conexión a Internet.
+**¿Cómo puedo solucionar los errores de carga de miniaturas?**  
+Verifique que el enlace de YouTube y la URI de la miniatura sean correctos y verifique su conexión a Internet.
 
-5. **¿Aspose.Slides es de uso gratuito para todas sus funciones?**
-   Si bien hay una prueba gratuita disponible, algunas funciones avanzadas requieren la compra de una licencia.
+**¿Aspose.Slides es de uso gratuito para todas sus funciones?**  
+Si bien hay una prueba gratuita disponible, algunas funciones avanzadas requieren la compra de una licencia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -165,13 +165,18 @@ In dieser Anleitung erfahren Sie, wie Sie Aspose.Slides Java nutzen, um Schrifta
 **Nächste Schritte:** Entdecken Sie zusätzliche Funktionen von Aspose.Slides, wie z. B. die Folienbearbeitung oder das Hinzufügen von Multimediaelementen, um Ihre Präsentationen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Welche Vorteile bietet die Verwendung eingebetteter Schriftarten in Präsentationen?**
-   - Gewährleistet visuelle Konsistenz und verhindert Probleme beim Ersetzen von Schriftarten.
-2. **Kann ich diese Methode mit älteren Versionen von PowerPoint verwenden?**
-   - Ja, solange sie eingebettete Schriftarten unterstützen.
-3. **Wie gehe ich mit Schriftarten um, die auf meinem System nicht verfügbar sind?**
-   - Betten Sie die Schriftarten mit Aspose.Slides ein, um sie in Ihre Präsentationsdatei einzubinden.
-4. **Welche Auswirkungen hat das Einbetten von Schriftarten auf die Dateigröße?**
-   - Die Dateigröße kann zunehmen. Betten Sie daher nur die erforderlichen Zeichen und Schriftarten ein.
-5. **Ist es möglich, die Schriftartenverwaltung für mehrere Präsentationen zu automatisieren?**
-   - Ja, indem Sie diesen Code in Stapelverarbeitungsskripte oder -anwendungen integrieren.
+
+**Welche Vorteile bietet die Verwendung eingebetteter Schriftarten in Präsentationen?**  
+Gewährleistet visuelle Konsistenz und verhindert Probleme beim Ersetzen von Schriftarten.
+
+**Kann ich diese Methode mit älteren Versionen von PowerPoint verwenden?**  
+Ja, solange sie eingebettete Schriftarten unterstützen.
+
+**Wie gehe ich mit Schriftarten um, die auf meinem System nicht verfügbar sind?**  
+Betten Sie die Schriftarten mit Aspose.Slides ein, um sie in Ihre Präsentationsdatei einzubinden.
+
+**Welche Auswirkungen hat das Einbetten von Schriftarten auf die Dateigröße?**  
+Die Dateigröße kann zunehmen. Betten Sie daher nur die erforderlichen Zeichen und Schriftarten ein.
+
+**Ist es möglich, die Schriftartenverwaltung für mehrere Präsentationen zu automatisieren?**  
+Ja, indem Sie diesen Code in Stapelverarbeitungsskripte oder -anwendungen integrieren.

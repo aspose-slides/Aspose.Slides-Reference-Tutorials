@@ -135,16 +135,21 @@ Nous avons abordé les bases de la création et de la manipulation de graphiques
 Expérimentez différentes dispositions et manipulations de nœuds pour découvrir des utilisations plus créatives de SmartArt dans vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque complète pour gérer les fichiers PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, via une licence d'essai, mais il existe des limitations par rapport à la version complète.
-3. **Comment ajouter des nœuds à SmartArt ?**
-   - Utilisez le `AddNode` méthode sur un objet SmartArt existant.
-4. **Est-il possible de vérifier si un nœud est masqué dans SmartArt ?**
-   - Oui, en accédant au `IsHidden` propriété d'un nœud SmartArt.
-5. **Quels sont les cas d’utilisation d’Aspose.Slides ?**
-   - Automatisation de la création de présentations, amélioration des visuels des rapports et bien plus encore.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque complète pour gérer les fichiers PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, via une licence d'essai, mais il existe des limitations par rapport à la version complète.
+
+**Comment ajouter des nœuds à SmartArt ?**  
+Utilisez le `AddNode` méthode sur un objet SmartArt existant.
+
+**Est-il possible de vérifier si un nœud est masqué dans SmartArt ?**  
+Oui, en accédant au `IsHidden` propriété d'un nœud SmartArt.
+
+**Quels sont les cas d’utilisation d’Aspose.Slides ?**  
+Automatisation de la création de présentations, amélioration des visuels des rapports et bien plus encore.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

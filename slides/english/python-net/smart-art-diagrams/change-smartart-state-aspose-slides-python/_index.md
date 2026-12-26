@@ -149,20 +149,20 @@ Ready to try out these skills? Start implementing your own SmartArt-enhanced pre
 
 ## FAQ Section
 
-1. **How do I add different types of SmartArt layouts?**
-   - Use various `layout_type` values like `ORG_CHART`, `PROCESS`, etc., in the `add_smart_art` method.
+**How do I add different types of SmartArt layouts?**  
+Use various `layout_type` values like `ORG_CHART`, `PROCESS`, etc., in the `add_smart_art` method.
 
-2. **Can I reverse multiple SmartArts at once?**
-   - Yes, iterate through all SmartArt shapes on a slide and apply `is_reversed`.
+**Can I reverse multiple SmartArts at once?**  
+Yes, iterate through all SmartArt shapes on a slide and apply `is_reversed`.
 
-3. **What if my presentation fails to save?**
-   - Check directory permissions or ensure you have enough disk space.
+**What if my presentation fails to save?**  
+Check directory permissions or ensure you have enough disk space.
 
-4. **How do I install Aspose.Slides without pip?**
-   - Download the package from [Aspose's releases page](https://releases.aspose.com/slides/python-net/) and follow manual installation instructions.
+**How do I install Aspose.Slides without pip?**  
+Download the package from [Aspose's releases page](https://releases.aspose.com/slides/python-net/) and follow manual installation instructions.
 
-5. **Are there any alternatives to Aspose.Slides for Python?**
-   - Libraries like `python-pptx` offer similar functionalities but may lack some advanced features of Aspose.Slides.
+**Are there any alternatives to Aspose.Slides for Python?**  
+Libraries like `python-pptx` offer similar functionalities but may lack some advanced features of Aspose.Slides.
 
 ## Resources
 

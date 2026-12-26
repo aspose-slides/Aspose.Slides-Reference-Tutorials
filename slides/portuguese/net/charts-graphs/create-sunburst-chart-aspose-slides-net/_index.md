@@ -146,20 +146,20 @@ Criar um gráfico de explosão solar com o Aspose.Slides .NET é simples depois 
 
 ## Seção de perguntas frequentes
 
-1. **O que é um gráfico Sunburst?**
-   - Um gráfico sunburst representa visualmente dados hierárquicos como anéis concêntricos, ideais para mostrar relacionamentos entre categorias.
+**O que é um gráfico Sunburst?**  
+Um gráfico sunburst representa visualmente dados hierárquicos como anéis concêntricos, ideais para mostrar relacionamentos entre categorias.
 
-2. **Posso personalizar as cores do gráfico sunburst?**
-   - Sim, o Aspose.Slides permite ampla personalização, incluindo esquemas de cores para diferentes níveis.
+**Posso personalizar as cores do gráfico sunburst?**  
+Sim, o Aspose.Slides permite ampla personalização, incluindo esquemas de cores para diferentes níveis.
 
-3. **É possível integrar um gráfico sunburst com feeds de dados ao vivo?**
-   - Embora a integração direta não esteja disponível imediatamente, você pode atualizar os dados manualmente ou por meio de scripts.
+**É possível integrar um gráfico sunburst com feeds de dados ao vivo?**  
+Embora a integração direta não esteja disponível imediatamente, você pode atualizar os dados manualmente ou por meio de scripts.
 
-4. **Como lidar com grandes conjuntos de dados em um gráfico sunburst?**
-   - Simplifique agregando categorias e focando nas hierarquias principais para manter a legibilidade.
+**Como lidar com grandes conjuntos de dados em um gráfico sunburst?**  
+Simplifique agregando categorias e focando nas hierarquias principais para manter a legibilidade.
 
-5. **Quais são algumas alternativas ao Aspose.Slides para criar gráficos no .NET?**
-   - Outras bibliotecas incluem Microsoft Office Interop, Open XML SDK e ferramentas de terceiros como DevExpress ou Telerik.
+**Quais são algumas alternativas ao Aspose.Slides para criar gráficos no .NET?**  
+Outras bibliotecas incluem Microsoft Office Interop, Open XML SDK e ferramentas de terceiros como DevExpress ou Telerik.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

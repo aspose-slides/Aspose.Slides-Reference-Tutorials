@@ -155,16 +155,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka untuk bekerja dengan presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya menerapkan gradien ke bentuk lain?**
-   - Ya, isian gradien dapat diterapkan ke berbagai bentuk yang didukung oleh Aspose.Slides.
-4. **Apa sajakah alternatif untuk membuat presentasi dalam Python?**
-   - Perpustakaan lainnya termasuk `python-pptx` Dan `pptx`.
-5. **Bagaimana cara menangani kesalahan dengan pengisian gradien?**
-   - Periksa pesan kesalahan, pastikan parameter yang benar, dan verifikasi instalasi Aspose.Slides Anda.
+**Apa itu Aspose.Slides?**  
+Pustaka untuk bekerja dengan presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya menerapkan gradien ke bentuk lain?**  
+Ya, isian gradien dapat diterapkan ke berbagai bentuk yang didukung oleh Aspose.Slides.
+
+**Apa sajakah alternatif untuk membuat presentasi dalam Python?**  
+Perpustakaan lainnya termasuk `python-pptx` Dan `pptx`.
+
+**Bagaimana cara menangani kesalahan dengan pengisian gradien?**  
+Periksa pesan kesalahan, pastikan parameter yang benar, dan verifikasi instalasi Aspose.Slides Anda.
 
 ## Sumber daya
 

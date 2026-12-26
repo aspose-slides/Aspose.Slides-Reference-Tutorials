@@ -113,16 +113,22 @@ You've now learned how to automate managing headers, footers, slide numbers, and
 - Experiment with different configurations to suit your specific needs.
 Feel free to implement these techniques in your next project!
 ## FAQ Section
-1. **How do I customize footer text per slide?**
-   - You can access the `HeaderFooterManager` for each slide individually and set custom text accordingly.
-2. **Can headers be added dynamically?**
-   - Yes, use Aspose.Slides to manipulate header content programmatically based on your logic.
-3. **What is a temporary license?**
-   - A temporary license allows full access to Aspose.Slides features for testing purposes without evaluation limitations.
-4. **How do I handle large presentations efficiently?**
-   - Utilize Aspose's memory management techniques and optimize resource usage by disposing objects properly.
-5. **Is it possible to apply slide numbers only on specific slides?**
-   - Yes, selectively set the visibility of slide numbers per slide using `HeaderFooterManager`.
+
+**How do I customize footer text per slide?**  
+You can access the `HeaderFooterManager` for each slide individually and set custom text accordingly.
+
+**Can headers be added dynamically?**  
+Yes, use Aspose.Slides to manipulate header content programmatically based on your logic.
+
+**What is a temporary license?**  
+A temporary license allows full access to Aspose.Slides features for testing purposes without evaluation limitations.
+
+**How do I handle large presentations efficiently?**  
+Utilize Aspose's memory management techniques and optimize resource usage by disposing objects properly.
+
+**Is it possible to apply slide numbers only on specific slides?**  
+Yes, selectively set the visibility of slide numbers per slide using `HeaderFooterManager`.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

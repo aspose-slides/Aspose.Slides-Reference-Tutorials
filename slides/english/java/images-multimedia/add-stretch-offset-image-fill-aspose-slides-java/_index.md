@@ -153,16 +153,21 @@ To explore further, consider experimenting with other Aspose.Slides features lik
 - Explore the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for more advanced functionalities.
 
 ## FAQ Section
-1. **How do I apply a stretch offset to multiple slides?**
-   - Iterate through slide collection and repeat the process for each slide.
-2. **Can I use this feature with other image formats?**
-   - Yes, Aspose.Slides supports various image formats like PNG, JPEG, and BMP.
-3. **What if my presentation crashes during processing?**
-   - Ensure sufficient memory allocation and check file paths for errors.
-4. **How do I update an existing slide with a new image fill?**
-   - Access the desired slide and replace its current picture frame using `addPictureFrame`.
-5. **Is there a limit to the number of images I can add?**
-   - Performance may vary based on system resources, but Aspose.Slides efficiently handles large presentations.
+
+**How do I apply a stretch offset to multiple slides?**  
+Iterate through slide collection and repeat the process for each slide.
+
+**Can I use this feature with other image formats?**  
+Yes, Aspose.Slides supports various image formats like PNG, JPEG, and BMP.
+
+**What if my presentation crashes during processing?**  
+Ensure sufficient memory allocation and check file paths for errors.
+
+**How do I update an existing slide with a new image fill?**  
+Access the desired slide and replace its current picture frame using `addPictureFrame`.
+
+**Is there a limit to the number of images I can add?**  
+Performance may vary based on system resources, but Aspose.Slides efficiently handles large presentations.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

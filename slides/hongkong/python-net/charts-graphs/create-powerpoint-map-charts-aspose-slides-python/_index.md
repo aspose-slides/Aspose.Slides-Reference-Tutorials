@@ -196,20 +196,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_map_chart_out.pptx", slides.expo
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
+**如何安裝 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
 
-2. **我可以使用 Aspose.Slides 自訂其他圖表類型嗎？**
-   - 是的，Aspose.Slides 支援多種圖表類型。
+**我可以使用 Aspose.Slides 自訂其他圖表類型嗎？**  
+是的，Aspose.Slides 支援多種圖表類型。
 
-3. **在生產環境中使用 Aspose.Slides 的最佳實踐是什麼？**
-   - 始終有效地管理資源並更新到最新版本。
+**在生產環境中使用 Aspose.Slides 的最佳實踐是什麼？**  
+始終有效地管理資源並更新到最新版本。
 
-4. **如果我遇到 Aspose.Slides 問題，如何獲得支援？**
-   - 請造訪 Aspose 論壇或直接聯絡他們的支援團隊。
+**如果我遇到 Aspose.Slides 問題，如何獲得支援？**  
+請造訪 Aspose 論壇或直接聯絡他們的支援團隊。
 
-5. **有沒有辦法使用 Python 腳本自動產生 PowerPoint 簡報？**
-   - 當然，Aspose.Slides 是為自動化和整合到工作流程而設計的。
+**有沒有辦法使用 Python 腳本自動產生 PowerPoint 簡報？**  
+當然，Aspose.Slides 是為自動化和整合到工作流程而設計的。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

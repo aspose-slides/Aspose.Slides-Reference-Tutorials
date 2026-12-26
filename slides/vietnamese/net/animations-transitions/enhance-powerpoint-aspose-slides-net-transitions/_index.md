@@ -165,20 +165,20 @@ Bạn đã sẵn sàng nâng cao khả năng thuyết trình của mình chưa? 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides .NET được sử dụng để làm gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng .NET.
+**Aspose.Slides .NET được sử dụng để làm gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Slides .NET?**
-   - Bạn có thể thêm nó thông qua .NET CLI hoặc NuGet Package Manager như được hiển thị ở trên.
+**Làm thế nào để cài đặt Aspose.Slides .NET?**  
+Bạn có thể thêm nó thông qua .NET CLI hoặc NuGet Package Manager như được hiển thị ở trên.
 
-3. **Tôi có thể áp dụng hiệu ứng chuyển tiếp cho tất cả các slide cùng một lúc không?**
-   - Có, bạn có thể lặp qua tất cả các slide và áp dụng các hiệu ứng chuyển tiếp mong muốn theo chương trình.
+**Tôi có thể áp dụng hiệu ứng chuyển tiếp cho tất cả các slide cùng một lúc không?**  
+Có, bạn có thể lặp qua tất cả các slide và áp dụng các hiệu ứng chuyển tiếp mong muốn theo chương trình.
 
-4. **Một số vấn đề thường gặp với hiệu ứng chuyển tiếp slide là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, thiếu quyền ghi hoặc kiểu chuyển tiếp không tương thích cho một số trang chiếu nhất định.
+**Một số vấn đề thường gặp với hiệu ứng chuyển tiếp slide là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, thiếu quyền ghi hoặc kiểu chuyển tiếp không tương thích cho một số trang chiếu nhất định.
 
-5. **Làm thế nào để nhận được giấy phép dùng thử miễn phí cho Aspose.Slides?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để nhận được giấy phép dùng thử miễn phí cho Aspose.Slides?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

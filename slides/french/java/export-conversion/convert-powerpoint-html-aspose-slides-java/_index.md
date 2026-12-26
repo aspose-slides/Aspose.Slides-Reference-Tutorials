@@ -162,16 +162,21 @@ Vous maîtrisez désormais l'art de convertir des présentations PowerPoint en f
 Prêt à améliorer l'accessibilité de vos présentations ? Lancez-vous et commencez à convertir !
 
 ## Section FAQ
-1. **Comment puis-je personnaliser davantage le format de sortie HTML ?**
-   - Explorez des méthodes supplémentaires au sein de `HtmlOptions` pour une personnalisation avancée, comme la définition des dimensions des diapositives ou l'intégration de ressources.
-2. **Aspose.Slides peut-il gérer des présentations avec des animations complexes ?**
-   - Oui, même si certains éléments interactifs peuvent ne pas être parfaitement traduits, les animations et transitions de base sont prises en charge dans la sortie HTML.
-3. **Que faire si je rencontre un `FileNotFoundException` pendant la conversion ?**
-   - Assurez-vous que vos chemins de fichiers sont correctement spécifiés et que les fichiers existent à ces emplacements avant d'exécuter le code.
-4. **Aspose.Slides est-il adapté au traitement par lots de plusieurs présentations ?**
-   - Absolument, vous pouvez parcourir les répertoires de fichiers PowerPoint et convertir chacun d'eux par programmation en utilisant une logique similaire à celle illustrée ici.
-5. **Comment gérer les licences temporaires avec Aspose.Slides Java ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour obtenir un fichier de licence temporaire, puis appliquez-le dans votre application avant d'effectuer des conversions.
+
+**Comment puis-je personnaliser davantage le format de sortie HTML ?**  
+Explorez des méthodes supplémentaires au sein de `HtmlOptions` pour une personnalisation avancée, comme la définition des dimensions des diapositives ou l'intégration de ressources.
+
+**Aspose.Slides peut-il gérer des présentations avec des animations complexes ?**  
+Oui, même si certains éléments interactifs peuvent ne pas être parfaitement traduits, les animations et transitions de base sont prises en charge dans la sortie HTML.
+
+**Que faire si je rencontre un `FileNotFoundException` pendant la conversion ?**  
+Assurez-vous que vos chemins de fichiers sont correctement spécifiés et que les fichiers existent à ces emplacements avant d'exécuter le code.
+
+**Aspose.Slides est-il adapté au traitement par lots de plusieurs présentations ?**  
+Absolument, vous pouvez parcourir les répertoires de fichiers PowerPoint et convertir chacun d'eux par programmation en utilisant une logique similaire à celle illustrée ici.
+
+**Comment gérer les licences temporaires avec Aspose.Slides Java ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour obtenir un fichier de licence temporaire, puis appliquez-le dans votre application avant d'effectuer des conversions.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés et des références API sur [Documentation des diapositives Aspose](https://reference.aspose.com/slides/java/).

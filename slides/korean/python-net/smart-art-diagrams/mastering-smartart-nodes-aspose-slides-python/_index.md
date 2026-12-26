@@ -125,20 +125,20 @@ Aspose.Slides와 Python 사용을 최적화하세요.
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.
 
-2. **다른 요소에 영향을 주지 않고 SmartArt 노드를 편집할 수 있나요?**
-   - 네, SmartArt 개체와 해당 자식 노드를 구체적으로 타겟팅하면 됩니다.
+**다른 요소에 영향을 주지 않고 SmartArt 노드를 편집할 수 있나요?**  
+네, SmartArt 개체와 해당 자식 노드를 구체적으로 타겟팅하면 됩니다.
 
-3. **노드 접속 중 오류가 발생하면 어떻게 되나요?**
-   - 모양이 SmartArt 개체인지 확인하세요.
+**노드 접속 중 오류가 발생하면 어떻게 되나요?**  
+모양이 SmartArt 개체인지 확인하세요.
 
-4. **이 방법을 사용하여 프레젠테이션 업데이트를 자동화할 수 있나요?**
-   - 물론입니다! SmartArt 구조 내에서 데이터 기반 업데이트를 자동화하여 효율성을 높여 보세요.
+**이 방법을 사용하여 프레젠테이션 업데이트를 자동화할 수 있나요?**  
+물론입니다! SmartArt 구조 내에서 데이터 기반 업데이트를 자동화하여 효율성을 높여 보세요.
 
-5. **추가 리소스나 지원은 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11) 자세한 내용은.
+**추가 리소스나 지원은 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11) 자세한 내용은.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides 참조](https://reference.aspose.com/slides/python-net/)

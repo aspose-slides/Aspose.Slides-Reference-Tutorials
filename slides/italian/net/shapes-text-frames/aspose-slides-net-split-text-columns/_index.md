@@ -112,16 +112,20 @@ Seguendo questa guida, hai imparato a suddividere il testo in colonne nelle diap
 
 ## Sezione FAQ
 
-1. **Come posso dividere il testo in più di due colonne?**
-   - Regolare i parametri all'interno `SplitTextByColumns()` per specificare il numero di colonne desiderate.
-2. **Cosa succede se la mia forma non è una AutoShape?**
-   - Assicurati di accedere a una forma che supporti le cornici di testo, come `AutoShape`.
-3. **Posso utilizzare questa funzionalità nelle presentazioni create da altri?**
-   - Sì, a patto che tu abbia il diritto di modificarli e salvarli.
-4. **Quali sono gli errori più comuni quando si utilizza Aspose.Slides per .NET?**
-   - I problemi spesso includono dipendenze mancanti o percorsi di file errati. Assicurati che il tuo ambiente sia configurato correttamente.
-5. **Aspose.Slides è gratuito per progetti commerciali?**
-   - Sebbene sia disponibile una prova gratuita, per l'uso commerciale è necessaria una licenza.
+**Come posso dividere il testo in più di due colonne?**  
+Regolare i parametri all'interno `SplitTextByColumns()` per specificare il numero di colonne desiderate.
+
+**Cosa succede se la mia forma non è una AutoShape?**  
+Assicurati di accedere a una forma che supporti le cornici di testo, come `AutoShape`.
+
+**Posso utilizzare questa funzionalità nelle presentazioni create da altri?**  
+Sì, a patto che tu abbia il diritto di modificarli e salvarli.
+
+**Quali sono gli errori più comuni quando si utilizza Aspose.Slides per .NET?**  
+I problemi spesso includono dipendenze mancanti o percorsi di file errati. Assicurati che il tuo ambiente sia configurato correttamente.
+
+**Aspose.Slides è gratuito per progetti commerciali?**  
+Sebbene sia disponibile una prova gratuita, per l'uso commerciale è necessaria una licenza.
 
 ## Risorse
 

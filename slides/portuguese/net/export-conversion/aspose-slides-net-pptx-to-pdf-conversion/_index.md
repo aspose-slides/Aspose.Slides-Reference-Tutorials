@@ -130,16 +130,21 @@ Neste tutorial, você aprendeu a utilizar o Aspose.Slides para .NET para convert
 - Explore opções adicionais de exportação, como HTML ou sequências de imagens.
 
 ## Seção de perguntas frequentes
-1. **Como gerenciar o licenciamento no Aspose.Slides?**
-   - Você pode começar com uma licença de teste gratuita e depois atualizar para uma licença completa, se necessário, seguindo as instruções no site.
-2. **Posso converter apresentações do PowerPoint para outros formatos além de PDF?**
-   - Sim, o Aspose.Slides suporta vários formatos, como imagens (PNG, JPEG), HTML e muito mais.
-3. **O que devo fazer se meu PDF convertido parecer diferente do PPTX original?**
-   - Certifique-se de que suas opções de conversão estejam definidas corretamente para a qualidade de saída desejada e verifique se há recursos não suportados no arquivo PPTX.
-4. **É possível converter um slide específico em vez da apresentação inteira?**
-   - Claro, você pode selecionar slides individuais usando o índice deles durante o processo de salvamento.
-5. **Como gerenciar apresentações grandes com eficiência?**
-   - Divida a apresentação em seções menores ou otimize o uso de recursos em seu aplicativo para melhor desempenho.
+
+**Como gerenciar o licenciamento no Aspose.Slides?**  
+Você pode começar com uma licença de teste gratuita e depois atualizar para uma licença completa, se necessário, seguindo as instruções no site.
+
+**Posso converter apresentações do PowerPoint para outros formatos além de PDF?**  
+Sim, o Aspose.Slides suporta vários formatos, como imagens (PNG, JPEG), HTML e muito mais.
+
+**O que devo fazer se meu PDF convertido parecer diferente do PPTX original?**  
+Certifique-se de que suas opções de conversão estejam definidas corretamente para a qualidade de saída desejada e verifique se há recursos não suportados no arquivo PPTX.
+
+**É possível converter um slide específico em vez da apresentação inteira?**  
+Claro, você pode selecionar slides individuais usando o índice deles durante o processo de salvamento.
+
+**Como gerenciar apresentações grandes com eficiência?**  
+Divida a apresentação em seções menores ou otimize o uso de recursos em seu aplicativo para melhor desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

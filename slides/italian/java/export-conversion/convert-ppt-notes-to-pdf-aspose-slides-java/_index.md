@@ -151,16 +151,20 @@ Ora hai imparato a convertire le note delle diapositive di PowerPoint in PDF uti
 
 ## Sezione FAQ
 
-1. **Come posso gestire file PowerPoint di grandi dimensioni?**
-   - Utilizzare l'elaborazione batch e ottimizzare l'utilizzo della memoria come descritto nella sezione considerazioni sulle prestazioni.
-2. **Aspose.Slides può convertire le diapositive senza note in PDF?**
-   - Sì, puoi salvare le presentazioni senza specificare i layout delle note se non sono necessari.
-3. **Qual è la differenza tra `BottomFull` e altre posizioni delle note?**
-   - `BottomFull` posiziona l'intera sezione delle note sotto ogni diapositiva del PDF.
-4. **Aspose.Slides è gratuito?**
-   - È disponibile una versione di prova, ma per un utilizzo prolungato è necessaria una licenza.
-5. **Come posso risolvere i problemi più comuni con Aspose.Slides?**
-   - Fare riferimento al [Forum di Aspose](https://forum.aspose.com/c/slides/11) e documentazione di supporto.
+**Come posso gestire file PowerPoint di grandi dimensioni?**  
+Utilizzare l'elaborazione batch e ottimizzare l'utilizzo della memoria come descritto nella sezione considerazioni sulle prestazioni.
+
+**Aspose.Slides può convertire le diapositive senza note in PDF?**  
+Sì, puoi salvare le presentazioni senza specificare i layout delle note se non sono necessari.
+
+**Qual è la differenza tra `BottomFull` e altre posizioni delle note?**  
+`BottomFull` posiziona l'intera sezione delle note sotto ogni diapositiva del PDF.
+
+**Aspose.Slides è gratuito?**  
+È disponibile una versione di prova, ma per un utilizzo prolungato è necessaria una licenza.
+
+**Come posso risolvere i problemi più comuni con Aspose.Slides?**  
+Fare riferimento al [Forum di Aspose](https://forum.aspose.com/c/slides/11) e documentazione di supporto.
 
 ## Risorse
 

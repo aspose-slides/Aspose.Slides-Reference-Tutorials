@@ -134,16 +134,21 @@ Dalam tutorial ini, kami mengeksplorasi cara mengakses properti presentasi bawaa
 - Jelajahi fitur Aspose.Slides lainnya untuk lebih menyempurnakan presentasi Anda secara terprogram.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang memungkinkan pengembang mengelola berkas PowerPoint dalam aplikasi .NET, termasuk membuat, mengedit, dan mengonversi presentasi.
-2. **Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**
-   - Instal pustaka melalui NuGet Package Manager atau menggunakan perintah .NET CLI yang disediakan di atas.
-3. **Bisakah saya mengakses properti khusus dalam file PPTX?**
-   - Ya, Aspose.Slides mendukung akses ke properti dokumen bawaan dan kustom.
-4. **Apa saja kasus penggunaan umum untuk mengakses properti presentasi?**
-   - Gunakan untuk pelacakan versi dokumen, analisis metadata, atau integrasi dengan sistem perusahaan lainnya.
-5. **Apakah ada batasan untuk uji coba gratis Aspose.Slides?**
-   - Uji coba gratis memungkinkan Anda menguji fitur tetapi mungkin memiliki batasan penggunaan seperti tanda air pada berkas keluaran.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan pengembang mengelola berkas PowerPoint dalam aplikasi .NET, termasuk membuat, mengedit, dan mengonversi presentasi.
+
+**Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**  
+Instal pustaka melalui NuGet Package Manager atau menggunakan perintah .NET CLI yang disediakan di atas.
+
+**Bisakah saya mengakses properti khusus dalam file PPTX?**  
+Ya, Aspose.Slides mendukung akses ke properti dokumen bawaan dan kustom.
+
+**Apa saja kasus penggunaan umum untuk mengakses properti presentasi?**  
+Gunakan untuk pelacakan versi dokumen, analisis metadata, atau integrasi dengan sistem perusahaan lainnya.
+
+**Apakah ada batasan untuk uji coba gratis Aspose.Slides?**  
+Uji coba gratis memungkinkan Anda menguji fitur tetapi mungkin memiliki batasan penggunaan seperti tanda air pada berkas keluaran.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)

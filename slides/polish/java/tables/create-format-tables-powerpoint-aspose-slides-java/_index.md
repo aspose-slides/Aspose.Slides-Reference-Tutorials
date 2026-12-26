@@ -162,16 +162,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Slides, takimi jak dodawa
 Zachęcamy do eksperymentowania z tymi możliwościami i integrowania ich ze swoimi projektami!
 
 ## Sekcja FAQ
-1. **Jak ustawić różne kolory obramowania dla każdej komórki?**
-   - Modyfikuj `setCellBorder` metoda stosowania unikalnych kolorów dla każdej komórki.
-2. **Czy mogę scalić niesąsiadujące ze sobą komórki?**
-   - Obecnie Aspose.Slides obsługuje tylko scalanie sąsiadujących komórek.
-3. **Czy można dodać więcej niż jedną tabelę do slajdu?**
-   - Tak, wystarczy powtórzyć proces dodawania tabel za pomocą `addTable`.
-4. **Co zrobić, jeśli moja prezentacja ma wiele slajdów?**
-   - Dostęp do dowolnego slajdu za pomocą indeksu `get_Item(index)`.
-5. **Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**
-   - Zaimplementuj bloki try-catch wokół logiki zapisu, aby sprawnie zarządzać potencjalnymi błędami.
+
+**Jak ustawić różne kolory obramowania dla każdej komórki?**  
+Modyfikuj `setCellBorder` metoda stosowania unikalnych kolorów dla każdej komórki.
+
+**Czy mogę scalić niesąsiadujące ze sobą komórki?**  
+Obecnie Aspose.Slides obsługuje tylko scalanie sąsiadujących komórek.
+
+**Czy można dodać więcej niż jedną tabelę do slajdu?**  
+Tak, wystarczy powtórzyć proces dodawania tabel za pomocą `addTable`.
+
+**Co zrobić, jeśli moja prezentacja ma wiele slajdów?**  
+Dostęp do dowolnego slajdu za pomocą indeksu `get_Item(index)`.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Zaimplementuj bloki try-catch wokół logiki zapisu, aby sprawnie zarządzać potencjalnymi błędami.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla Java Reference](https://reference.aspose.com/slides/java/)

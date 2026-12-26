@@ -156,16 +156,20 @@ Aspose.Slides Java 可用於各種場景：
 
 ## 常見問題部分
 
-1. **我可以在其他平台上使用 Aspose.Slides 嗎？**
-   - 是的，Aspose.Slides 也適用於 .NET 和其他語言。
-2. **我可以使用 Aspose.Slides Java 儲存哪些格式的簡報？**
-   - 您可以儲存為多種格式，包括 PPTX、PDF、PNG 等。
-3. **我可以透過程式設計創建的幻燈片數量有限制嗎？**
-   - 不，您可以建立系統資源允許的任意數量的幻燈片。
-4. **如何處理 Aspose.Slides Java 的許可？**
-   - 從試用許可證開始或透過其網站購買完整許可證。
-5. **Aspose.Slides 可以與雲端服務整合嗎？**
-   - 是的，它可以整合到各種雲端環境和工作流程中。
+**我可以在其他平台上使用 Aspose.Slides 嗎？**  
+是的，Aspose.Slides 也適用於 .NET 和其他語言。
+
+**我可以使用 Aspose.Slides Java 儲存哪些格式的簡報？**  
+您可以儲存為多種格式，包括 PPTX、PDF、PNG 等。
+
+**我可以透過程式設計創建的幻燈片數量有限制嗎？**  
+不，您可以建立系統資源允許的任意數量的幻燈片。
+
+**如何處理 Aspose.Slides Java 的許可？**  
+從試用許可證開始或透過其網站購買完整許可證。
+
+**Aspose.Slides 可以與雲端服務整合嗎？**  
+是的，它可以整合到各種雲端環境和工作流程中。
 
 ## 資源
 - [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)

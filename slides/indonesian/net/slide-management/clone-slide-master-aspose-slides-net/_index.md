@@ -162,20 +162,20 @@ Jangan ragu untuk menerapkan solusi ini dalam proyek Anda dan lihat bagaimana in
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
-   Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose.
 
-2. **Bisakah saya mengkloning slide tanpa menyalin slide utama?**  
-   Ya, gunakan `slds.AddClone(SourceSlide)` untuk mengkloning konten slide saja.
+**Bisakah saya mengkloning slide tanpa menyalin slide utama?**  
+Ya, gunakan `slds.AddClone(SourceSlide)` untuk mengkloning konten slide saja.
 
-3. **Apa saja batasan dalam mengkloning slide dengan master?**  
-   Pastikan tata letak khusus atau elemen slide master yang unik didukung dalam presentasi sumber dan tujuan.
+**Apa saja batasan dalam mengkloning slide dengan master?**  
+Pastikan tata letak khusus atau elemen slide master yang unik didukung dalam presentasi sumber dan tujuan.
 
-4. **Bagaimana cara menangani kesalahan selama pengklonan?**  
-   Terapkan blok try-catch untuk mengelola pengecualian, khususnya untuk operasi IO dan masalah perizinan.
+**Bagaimana cara menangani kesalahan selama pengklonan?**  
+Terapkan blok try-catch untuk mengelola pengecualian, khususnya untuk operasi IO dan masalah perizinan.
 
-5. **Bisakah saya mengkloning beberapa slide sekaligus?**  
-   Ulangi slide yang diinginkan menggunakan loop dan terapkan `AddClone()` dalam setiap iterasi.
+**Bisakah saya mengkloning beberapa slide sekaligus?**  
+Ulangi slide yang diinginkan menggunakan loop dan terapkan `AddClone()` dalam setiap iterasi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -151,16 +151,21 @@ In this tutorial, we explored how to save PowerPoint presentations as PDF/A-1a, 
 **Next Steps:** Try implementing these solutions in a small project to understand their impact better.
 
 ## FAQ Section
-1. **What is the difference between PDF/A-1a and PDF/A-1b?**
-   - PDF/A-1a focuses on archiving, ensuring documents remain unchanged over time, while PDF/A-1b ensures accessibility through tagging.
-2. **How do I obtain a license for Aspose.Slides?**
-   - You can apply for a free trial or purchase a temporary/full license from the [Aspose website](https://purchase.aspose.com/buy).
-3. **Can I use this solution in batch processing?**
-   - Yes, you can automate saving multiple presentations by iterating over files and applying these methods.
-4. **Is Aspose.Slides compatible with all versions of .NET?**
-   - It is compatible with most recent .NET frameworks; always check the official documentation for specific compatibility details.
-5. **What are some common issues when converting to PDF/A formats?**
-   - Issues may arise from unsupported fonts or missing metadata; ensure your documents are properly tagged and configured.
+
+**What is the difference between PDF/A-1a and PDF/A-1b?**  
+PDF/A-1a focuses on archiving, ensuring documents remain unchanged over time, while PDF/A-1b ensures accessibility through tagging.
+
+**How do I obtain a license for Aspose.Slides?**  
+You can apply for a free trial or purchase a temporary/full license from the [Aspose website](https://purchase.aspose.com/buy).
+
+**Can I use this solution in batch processing?**  
+Yes, you can automate saving multiple presentations by iterating over files and applying these methods.
+
+**Is Aspose.Slides compatible with all versions of .NET?**  
+It is compatible with most recent .NET frameworks; always check the official documentation for specific compatibility details.
+
+**What are some common issues when converting to PDF/A formats?**  
+Issues may arise from unsupported fonts or missing metadata; ensure your documents are properly tagged and configured.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)

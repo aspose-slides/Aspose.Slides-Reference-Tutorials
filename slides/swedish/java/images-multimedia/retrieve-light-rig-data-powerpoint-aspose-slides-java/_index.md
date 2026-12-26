@@ -130,16 +130,21 @@ Du har lärt dig hur du hämtar effektiv data från PowerPoint-bilder med hjälp
 - Utforska ytterligare funktioner som animationer eller övergångar.
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av data från en ljusrigg i PowerPoint?**
-   - Den definierar ljuseffekter på 3D-former, vilket förbättrar den visuella attraktionskraften.
-2. **Kan jag hämta data från en ljusrigg från vilket objektglas som helst?**
-   - Ja, om den innehåller en form med 3D-formatering aktiverad.
-3. **Vad händer om `getEffective()` returnerar null?**
-   - Indikerar att inga effektiva 3D-egenskaper tillämpas eller att formen saknas.
-4. **Hur hanterar jag undantag i Aspose.Slides?**
-   - Använd try-catch-block för felhantering under bearbetning.
-5. **Finns det en gräns för hur många bilder jag kan bearbeta med Aspose.Slides?**
-   - Inga inneboende begränsningar, men övervaka minnesanvändningen för stora presentationer eller mediefiler.
+
+**Vad är den primära användningen av data från en ljusrigg i PowerPoint?**  
+Den definierar ljuseffekter på 3D-former, vilket förbättrar den visuella attraktionskraften.
+
+**Kan jag hämta data från en ljusrigg från vilket objektglas som helst?**  
+Ja, om den innehåller en form med 3D-formatering aktiverad.
+
+**Vad händer om `getEffective()` returnerar null?**  
+Indikerar att inga effektiva 3D-egenskaper tillämpas eller att formen saknas.
+
+**Hur hanterar jag undantag i Aspose.Slides?**  
+Använd try-catch-block för felhantering under bearbetning.
+
+**Finns det en gräns för hur många bilder jag kan bearbeta med Aspose.Slides?**  
+Inga inneboende begränsningar, men övervaka minnesanvändningen för stora presentationer eller mediefiler.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

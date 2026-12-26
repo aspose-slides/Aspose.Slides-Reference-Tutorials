@@ -130,16 +130,21 @@ Explorez des fonctionnalités plus avancées d'Aspose.Slides, telles que les ani
 Prêt à mettre vos compétences en présentation en ligne ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer de grandes présentations avec de nombreuses diapositives ?**
-   - Optimisez en excluant les polices non essentielles et en garantissant une disponibilité de mémoire suffisante.
-2. **Puis-je personnaliser les polices intégrées dans le HTML ?**
-   - Oui, en utilisant le `fontNameExcludeList` pour spécifier les polices exclues.
-3. **Cette méthode est-elle compatible avec les anciens fichiers PowerPoint ?**
-   - Aspose.Slides prend en charge une large gamme de formats et de versions PPTX.
-4. **Que faire si je rencontre des erreurs lors de la conversion ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que toutes les dépendances sont correctement installées.
-5. **Aspose.Slides peut-il également convertir des présentations vers d'autres formats ?**
-   - Oui, il prend en charge plusieurs options d'exportation, notamment PDF, images, etc.
+
+**Comment gérer de grandes présentations avec de nombreuses diapositives ?**  
+Optimisez en excluant les polices non essentielles et en garantissant une disponibilité de mémoire suffisante.
+
+**Puis-je personnaliser les polices intégrées dans le HTML ?**  
+Oui, en utilisant le `fontNameExcludeList` pour spécifier les polices exclues.
+
+**Cette méthode est-elle compatible avec les anciens fichiers PowerPoint ?**  
+Aspose.Slides prend en charge une large gamme de formats et de versions PPTX.
+
+**Que faire si je rencontre des erreurs lors de la conversion ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que toutes les dépendances sont correctement installées.
+
+**Aspose.Slides peut-il également convertir des présentations vers d'autres formats ?**  
+Oui, il prend en charge plusieurs options d'exportation, notamment PDF, images, etc.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

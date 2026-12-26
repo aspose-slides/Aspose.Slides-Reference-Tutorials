@@ -134,16 +134,20 @@ Pronto para se aprofundar? Implemente esta solução em seus projetos hoje mesmo
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com senhas incorretas?**
-   - Verifique se a senha está correta e tente novamente. Considere adicionar tratamento de erros para falhas de autenticação.
-2. **O Aspose.Slides pode lidar com outros formatos de arquivo?**
-   - Sim, ele suporta vários formatos, incluindo PPTX, PDF e mais.
-3. **Há alguma diferença de desempenho em apresentações grandes?**
-   - O desempenho pode variar; considere otimizar seu código conforme discutido na seção de desempenho.
-4. **Quais são alguns problemas comuns ao abrir arquivos protegidos?**
-   - Problemas comuns incluem caminhos ou senhas incorretos. Verifique-os antes de prosseguir com a solução de problemas.
-5. **Posso usar o Aspose.Slides gratuitamente?**
-   - Você pode começar com um teste gratuito para explorar os recursos básicos.
+**Como lidar com senhas incorretas?**  
+Verifique se a senha está correta e tente novamente. Considere adicionar tratamento de erros para falhas de autenticação.
+
+**O Aspose.Slides pode lidar com outros formatos de arquivo?**  
+Sim, ele suporta vários formatos, incluindo PPTX, PDF e mais.
+
+**Há alguma diferença de desempenho em apresentações grandes?**  
+O desempenho pode variar; considere otimizar seu código conforme discutido na seção de desempenho.
+
+**Quais são alguns problemas comuns ao abrir arquivos protegidos?**  
+Problemas comuns incluem caminhos ou senhas incorretos. Verifique-os antes de prosseguir com a solução de problemas.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Você pode começar com um teste gratuito para explorar os recursos básicos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

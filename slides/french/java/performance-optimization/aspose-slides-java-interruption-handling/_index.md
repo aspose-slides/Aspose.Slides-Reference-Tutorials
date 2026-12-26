@@ -142,20 +142,21 @@ L'implémentation de la gestion des jetons d'interruption avec Aspose.Slides pou
 Approfondissez vos connaissances en expérimentant différents scénarios d'interruption ou en intégrant cette fonctionnalité à des projets plus vastes. Envisagez d'approfondir vos connaissances sur le multithreading en Java pour optimiser votre efficacité.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un jeton d'interruption ?**
-   Un jeton d'interruption permet de gérer l'annulation des tâches, permettant aux applications de suspendre les opérations en cours en toute élégance.
 
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   Vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités avant d'acheter une licence.
+**Qu'est-ce qu'un jeton d'interruption ?**  
+Un jeton d'interruption permet de gérer l'annulation des tâches, permettant aux applications de suspendre les opérations en cours en toute élégance.
 
-3. **La gestion des interruptions nécessite-t-elle beaucoup de ressources ?**
-   Correctement implémenté, il est efficace et n'ajoute pas de surcharge significative à votre application.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités avant d'acheter une licence.
 
-4. **Où puis-je trouver plus d'informations sur Aspose.Slides ?**
-   Découvrez le [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des références API.
+**La gestion des interruptions nécessite-t-elle beaucoup de ressources ?**  
+Correctement implémenté, il est efficace et n'ajoute pas de surcharge significative à votre application.
 
-5. **Que faire si ma tâche doit reprendre après une interruption ?**
-   Vous devrez concevoir la logique de votre application pour gérer la reprise, en stockant l'état avant l'interruption si nécessaire.
+**Où puis-je trouver plus d'informations sur Aspose.Slides ?**  
+Découvrez le [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des références API.
+
+**Que faire si ma tâche doit reprendre après une interruption ?**  
+Vous devrez concevoir la logique de votre application pour gérer la reprise, en stockant l'état avant l'interruption si nécessaire.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

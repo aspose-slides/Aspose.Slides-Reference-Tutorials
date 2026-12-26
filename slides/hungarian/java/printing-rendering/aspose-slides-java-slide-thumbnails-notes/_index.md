@@ -135,16 +135,22 @@ A teljesítmény optimalizálása az Aspose.Slides használatakor:
 ## Következtetés
 Mostanra már alaposan ismerned kell az Aspose.Slides Java-beli használatát diák bélyegképeinek létrehozásához jegyzetekkel és az alapértelmezett betűtípusok módosításához. Ezek a funkciók nagymértékben javíthatják a prezentációkezelési folyamatot különböző alkalmazásokban. További felfedezéshez érdemes lehet kipróbálni az Aspose.Slides-en belül elérhető egyéb renderelési lehetőségeket.
 ## GYIK szekció
-1. **Meg lehet változtatni a betűméretet, amikor alapértelmezett normál betűtípust állítok be?**
-   - Igen, testreszabhatja a betűméreteket és -stílusokat a diákon belüli adott szöveges elemek elérésével.
-2. **Lehetséges egy prezentáció összes diájának miniatűrképét megjeleníteni?**
-   - Feltétlenül! Végigmegyek az egyes diákon a következővel: `pres.getSlides().size()` és ennek megfelelően alkalmazza a renderelési logikát.
-3. **Hogyan kezeljem a kivételeket képek mentésekor?**
-   - Használj try-catch blokkokat a képmentő kódod körül az esetleges IOException-ök szabályos kezeléséhez.
-4. **Használható az Aspose.Slides más programozási nyelvekkel?**
-   - Igen, több nyelvet is támogat, beleértve a .NET-et, a C++-t és egyebeket.
-5. **Milyen licencelési lehetőségek vannak az Aspose.Slides használatára a próbaidőszakon túl?**
-   - Vásárolhatsz licencet, vagy választhatsz előfizetéses modelleket a teljes funkciók feloldásához.
+
+**Meg lehet változtatni a betűméretet, amikor alapértelmezett normál betűtípust állítok be?**  
+Igen, testreszabhatja a betűméreteket és -stílusokat a diákon belüli adott szöveges elemek elérésével.
+
+**Lehetséges egy prezentáció összes diájának miniatűrképét megjeleníteni?**  
+Feltétlenül! Végigmegyek az egyes diákon a következővel: `pres.getSlides().size()` és ennek megfelelően alkalmazza a renderelési logikát.
+
+**Hogyan kezeljem a kivételeket képek mentésekor?**  
+Használj try-catch blokkokat a képmentő kódod körül az esetleges IOException-ök szabályos kezeléséhez.
+
+**Használható az Aspose.Slides más programozási nyelvekkel?**  
+Igen, több nyelvet is támogat, beleértve a .NET-et, a C++-t és egyebeket.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Slides használatára a próbaidőszakon túl?**  
+Vásárolhatsz licencet, vagy választhatsz előfizetéses modelleket a teljes funkciók feloldásához.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - [Legújabb verzió letöltése](https://releases.aspose.com/slides/java/)

@@ -154,16 +154,21 @@ This guide has walked you through initializing a presentation object, configurin
 Ready to try it out? Dive in and start transforming your presentations today!
 
 ## FAQ Section
-1. **How do I handle large presentations efficiently with Aspose.Slides?**
-   - Use streaming or chunk processing to manage memory usage effectively.
-2. **Can I customize animations further for specific shapes?**
-   - Yes, explore the `Shape` class methods to fine-tune animation settings.
-3. **Is there a way to preview HTML5 output before saving?**
-   - While Aspose.Slides doesn't provide direct previews, you can render portions of your presentation to test outputs.
-4. **What are the system requirements for running Aspose.Slides Java applications?**
-   - Ensure JDK16 or later is installed and properly configured with your build environment.
-5. **Can I integrate this solution into a CI/CD pipeline?**
-   - Absolutely, use Maven or Gradle scripts to automate conversion tasks within your development workflow.
+
+**How do I handle large presentations efficiently with Aspose.Slides?**  
+Use streaming or chunk processing to manage memory usage effectively.
+
+**Can I customize animations further for specific shapes?**  
+Yes, explore the `Shape` class methods to fine-tune animation settings.
+
+**Is there a way to preview HTML5 output before saving?**  
+While Aspose.Slides doesn't provide direct previews, you can render portions of your presentation to test outputs.
+
+**What are the system requirements for running Aspose.Slides Java applications?**  
+Ensure JDK16 or later is installed and properly configured with your build environment.
+
+**Can I integrate this solution into a CI/CD pipeline?**  
+Absolutely, use Maven or Gradle scripts to automate conversion tasks within your development workflow.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

@@ -139,16 +139,21 @@ Vous savez maintenant comment automatiser le remplissage des couleurs des série
 Essayez de mettre en œuvre ces techniques pour voir combien de temps et d’efforts vous pouvez économiser !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque qui fournit des outils pour manipuler des présentations PowerPoint par programmation à l'aide de Python.
-2. **Comment démarrer avec Aspose.Slides ?**
-   - Installez la bibliothèque via pip, configurez votre environnement et explorez la documentation officielle sur [Page de référence d'Aspose](https://reference.aspose.com/slides/python-net/).
-3. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, un essai gratuit est disponible pour tester ses fonctionnalités.
-4. **Quels types de graphiques sont pris en charge par Aspose.Slides ?**
-   - Différents types de graphiques, notamment à barres, à lignes, à secteurs, etc.
-5. **Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire telles que les gestionnaires de contexte pour gérer efficacement les ressources.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque qui fournit des outils pour manipuler des présentations PowerPoint par programmation à l'aide de Python.
+
+**Comment démarrer avec Aspose.Slides ?**  
+Installez la bibliothèque via pip, configurez votre environnement et explorez la documentation officielle sur [Page de référence d'Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit est disponible pour tester ses fonctionnalités.
+
+**Quels types de graphiques sont pris en charge par Aspose.Slides ?**  
+Différents types de graphiques, notamment à barres, à lignes, à secteurs, etc.
+
+**Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**  
+Utilisez des techniques efficaces de gestion de la mémoire telles que les gestionnaires de contexte pour gérer efficacement les ressources.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

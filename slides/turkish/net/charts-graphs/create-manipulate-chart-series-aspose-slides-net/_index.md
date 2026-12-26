@@ -129,16 +129,21 @@ Aspose.Slides .NET kullanarak grafik serilerini eklemeyi ve düzenlemeyi keşfet
 Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümü bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
-2. **Aspose.Slides hangi grafik türlerini destekler?**
-   - Sütun, çizgi, pasta gibi çeşitli grafik türlerini destekler.
-3. **Grafiklerde büyük veri kümelerini nasıl işlerim?**
-   - Verileri toplu olarak işleyerek ve verimli bellek yönetimi sağlayarak optimize edin.
-4. **Grafiklerde negatif değerler için destek var mı?**
-   - Evet, serilere veri noktaları eklerken negatif değerleri de ekleyebilirsiniz.
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) ve daha fazla öğretici ve örnek keşfedin.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
+
+**Aspose.Slides hangi grafik türlerini destekler?**  
+Sütun, çizgi, pasta gibi çeşitli grafik türlerini destekler.
+
+**Grafiklerde büyük veri kümelerini nasıl işlerim?**  
+Verileri toplu olarak işleyerek ve verimli bellek yönetimi sağlayarak optimize edin.
+
+**Grafiklerde negatif değerler için destek var mı?**  
+Evet, serilere veri noktaları eklerken negatif değerleri de ekleyebilirsiniz.
+
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) ve daha fazla öğretici ve örnek keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/net/)

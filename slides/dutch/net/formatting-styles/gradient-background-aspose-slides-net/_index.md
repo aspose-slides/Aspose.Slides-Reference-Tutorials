@@ -123,16 +123,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een achtergrond met kleurv
 Klaar om verder te gaan? Ontdek de extra functies en aanpassingsmogelijkheden van Aspose.Slides.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?** 
-   Een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties in .NET-toepassingen kunnen maken, wijzigen en converteren.
-2. **Hoe installeer ik Aspose.Slides?**
-   Installeer via NuGet Package Manager of met behulp van de .NET CLI zoals hierboven weergegeven.
-3. **Kan ik naast verlopen ook andere soorten achtergronden instellen?**
-   Ja, u kunt effen kleuren, afbeeldingen en patronen gebruiken.
-4. **Wat zijn de voordelen van een gradient-achtergrond?**
-   Met kleurovergangen voegt u diepte en visuele interesse toe aan dia's, waardoor ze aantrekkelijker worden.
-5. **Waar kan ik Aspose.Slides-documentatie vinden?**
-   Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/net/) voor gedetailleerde handleidingen en API-referenties.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties in .NET-toepassingen kunnen maken, wijzigen en converteren.
+
+**Hoe installeer ik Aspose.Slides?**  
+Installeer via NuGet Package Manager of met behulp van de .NET CLI zoals hierboven weergegeven.
+
+**Kan ik naast verlopen ook andere soorten achtergronden instellen?**  
+Ja, u kunt effen kleuren, afbeeldingen en patronen gebruiken.
+
+**Wat zijn de voordelen van een gradient-achtergrond?**  
+Met kleurovergangen voegt u diepte en visuele interesse toe aan dia's, waardoor ze aantrekkelijker worden.
+
+**Waar kan ik Aspose.Slides-documentatie vinden?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

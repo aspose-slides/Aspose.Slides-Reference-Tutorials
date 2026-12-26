@@ -117,20 +117,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Sli
 
 ## Bagian FAQ
 
-1. **Bagaimana jika jalur yang ditentukan tidak ada?**
-   - Pastikan direktori sumber dan keluaran telah disiapkan dengan benar sebelum menjalankan kode.
+**Bagaimana jika jalur yang ditentukan tidak ada?**  
+Pastikan direktori sumber dan keluaran telah disiapkan dengan benar sebelum menjalankan kode.
 
-2. **Dapatkah saya menggunakan fitur ini dengan file PowerPoint berukuran besar?**
-   - Ya, tetapi pertimbangkan untuk memuat slide yang diperlukan saja untuk mengoptimalkan kinerja.
+**Dapatkah saya menggunakan fitur ini dengan file PowerPoint berukuran besar?**  
+Ya, tetapi pertimbangkan untuk memuat slide yang diperlukan saja untuk mengoptimalkan kinerja.
 
-3. **Bagaimana cara menangani pengecualian saat menyimpan?**
-   - Terapkan blok try-catch di sekitar operasi penyimpanan untuk mengelola potensi kesalahan secara efektif.
+**Bagaimana cara menangani pengecualian saat menyimpan?**  
+Terapkan blok try-catch di sekitar operasi penyimpanan untuk mengelola potensi kesalahan secara efektif.
 
-4. **Apakah ada cara untuk mencatat tautan yang terlewati?**
-   - Saat ini, Aspose.Slides tidak menyediakan pencatatan untuk tautan yang dilewati, tetapi Anda dapat menerapkan pencatatan khusus sebelum memproses setiap tautan.
+**Apakah ada cara untuk mencatat tautan yang terlewati?**  
+Saat ini, Aspose.Slides tidak menyediakan pencatatan untuk tautan yang dilewati, tetapi Anda dapat menerapkan pencatatan khusus sebelum memproses setiap tautan.
 
-5. **Bisakah fitur ini diintegrasikan dengan sistem lain?**
-   - Tentu saja! Pertimbangkan untuk mengintegrasikan dengan sistem manajemen dokumen atau mengotomatiskan proses dalam aplikasi yang lebih besar.
+**Bisakah fitur ini diintegrasikan dengan sistem lain?**  
+Tentu saja! Pertimbangkan untuk mengintegrasikan dengan sistem manajemen dokumen atau mengotomatiskan proses dalam aplikasi yang lebih besar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

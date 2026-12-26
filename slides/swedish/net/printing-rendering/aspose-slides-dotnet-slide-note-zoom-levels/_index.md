@@ -151,20 +151,20 @@ Du har nu lärt dig hur du anpassar zoomnivåer i PowerPoint-presentationer med 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides .NET?**
-   - Ett kraftfullt bibliotek för att manipulera PowerPoint-presentationer programmatiskt, med funktioner som att ställa in zoomnivåer, lägga till animationer och mer.
+**Vad är Aspose.Slides .NET?**  
+Ett kraftfullt bibliotek för att manipulera PowerPoint-presentationer programmatiskt, med funktioner som att ställa in zoomnivåer, lägga till animationer och mer.
 
-2. **Hur hanterar jag olika skärmupplösningar när jag ställer in zoomnivåer?**
-   - Testa din presentation på flera enheter för att säkerställa synlighet över olika upplösningar. Justera skalningsvärdena därefter för optimal visning.
+**Hur hanterar jag olika skärmupplösningar när jag ställer in zoomnivåer?**  
+Testa din presentation på flera enheter för att säkerställa synlighet över olika upplösningar. Justera skalningsvärdena därefter för optimal visning.
 
-3. **Kan jag justera zoominställningarna efter att jag har sparat en presentation?**
-   - Ja, öppna den sparade presentationen med Aspose.Slides och ändra den. `Scale` egenskaper efter behov innan du sparar den igen.
+**Kan jag justera zoominställningarna efter att jag har sparat en presentation?**  
+Ja, öppna den sparade presentationen med Aspose.Slides och ändra den. `Scale` egenskaper efter behov innan du sparar den igen.
 
-4. **Vad händer om mina ändringar inte visas på skärmen under en presentation?**
-   - Se till att du använder rätt PowerPoint-version som stöder dina zoominställningar och kontrollera skalningsvärdena igen för noggrannhet.
+**Vad händer om mina ändringar inte visas på skärmen under en presentation?**  
+Se till att du använder rätt PowerPoint-version som stöder dina zoominställningar och kontrollera skalningsvärdena igen för noggrannhet.
 
-5. **Hur kan jag lära mig mer om funktionerna i Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för att utforska omfattande guider och API-referenser.
+**Hur kan jag lära mig mer om funktionerna i Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för att utforska omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider och API-referenser på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/).

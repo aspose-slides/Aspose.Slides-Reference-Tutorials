@@ -140,16 +140,21 @@ La adopción de estas prácticas garantiza un rendimiento fluido incluso al gest
 Crear gráficos de acciones con Aspose.Slides para Python es una forma sencilla y eficaz de visualizar datos financieros. Siguiendo esta guía, ha aprendido a configurar su entorno, añadir y configurar un gráfico, y personalizar su apariencia. Para explorar más a fondo las capacidades de Aspose.Slides, considere experimentar con diferentes tipos de gráficos o integrar fuentes de datos adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes comenzar con una licencia temporal para evaluar todas las funciones sin restricciones.
-2. **¿Cuáles son los tipos de gráficos admitidos en Aspose.Slides?**
-   - Además de gráficos de acciones, admite otros tipos, como gráficos de barras, de líneas, circulares, etc.
-3. **¿Cómo actualizo los datos de un gráfico existente?**
-   - Acceda y modifique los puntos de datos de la serie como se muestra arriba.
-4. **¿Es posible exportar gráficos en formatos distintos a PowerPoint?**
-   - Aspose.Slides se centra principalmente en formatos de presentación; sin embargo, puede convertir gráficos en imágenes para otros usos.
-5. **¿Puedo integrar la creación de gráficos de acciones con una aplicación web?**
-   - Sí, al utilizar marcos como Flask o Django, puedes generar y servir presentaciones de forma dinámica.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes comenzar con una licencia temporal para evaluar todas las funciones sin restricciones.
+
+**¿Cuáles son los tipos de gráficos admitidos en Aspose.Slides?**  
+Además de gráficos de acciones, admite otros tipos, como gráficos de barras, de líneas, circulares, etc.
+
+**¿Cómo actualizo los datos de un gráfico existente?**  
+Acceda y modifique los puntos de datos de la serie como se muestra arriba.
+
+**¿Es posible exportar gráficos en formatos distintos a PowerPoint?**  
+Aspose.Slides se centra principalmente en formatos de presentación; sin embargo, puede convertir gráficos en imágenes para otros usos.
+
+**¿Puedo integrar la creación de gráficos de acciones con una aplicación web?**  
+Sí, al utilizar marcos como Flask o Django, puedes generar y servir presentaciones de forma dinámica.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

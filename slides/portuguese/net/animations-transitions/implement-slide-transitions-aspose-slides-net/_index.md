@@ -126,16 +126,21 @@ Agora você tem as habilidades necessárias para implementar transições de sli
 - Integre o Aspose.Slides em projetos ou sistemas maiores.
 
 ## Seção de perguntas frequentes
-1. **Posso aplicar vários tipos de transição em um único slide?**
-   - Sim, configure vários efeitos com moderação para maior clareza.
-2. **O Aspose.Slides é compatível com todas as versões do .NET?**
-   - Ele suporta muitas estruturas; verifique as diretrizes de compatibilidade no site deles.
-3. **Como lidar com exceções ao salvar apresentações?**
-   - Use blocos try-catch para gerenciar erros relacionados a arquivos durante o tempo de execução.
-4. **Quais são alguns recursos avançados do Aspose.Slides?**
-   - Explore integração de gráficos, elementos multimídia e animações personalizadas.
-5. **Onde posso encontrar recursos ou suporte adicionais?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para obter ajuda da comunidade ou verificar sua documentação em [Documentação Aspose](https://reference.aspose.com/slides/net/).
+
+**Posso aplicar vários tipos de transição em um único slide?**  
+Sim, configure vários efeitos com moderação para maior clareza.
+
+**O Aspose.Slides é compatível com todas as versões do .NET?**  
+Ele suporta muitas estruturas; verifique as diretrizes de compatibilidade no site deles.
+
+**Como lidar com exceções ao salvar apresentações?**  
+Use blocos try-catch para gerenciar erros relacionados a arquivos durante o tempo de execução.
+
+**Quais são alguns recursos avançados do Aspose.Slides?**  
+Explore integração de gráficos, elementos multimídia e animações personalizadas.
+
+**Onde posso encontrar recursos ou suporte adicionais?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para obter ajuda da comunidade ou verificar sua documentação em [Documentação Aspose](https://reference.aspose.com/slides/net/).
 
 ## Recursos
 - **Documentação:** Acesse guias e referências de API em [Documentação Aspose](https://reference.aspose.com/slides/net/).

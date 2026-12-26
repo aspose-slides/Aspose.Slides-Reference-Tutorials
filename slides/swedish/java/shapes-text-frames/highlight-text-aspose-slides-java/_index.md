@@ -155,16 +155,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Slides för Ja
 - Integrera Aspose.Slides i befintliga Java-applikationer för automatiserad rapportgenerering.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett bibliotek som låter utvecklare skapa, modifiera och konvertera PowerPoint-presentationer programmatiskt på olika språk, inklusive Java.
-2. **Kan jag använda Aspose.Slides med andra filformat?**
-   - Ja, den stöder PPTX-filer, PPT, PDF, ODP och mer.
-3. **Finns det en gratisversion av Aspose.Slides?**
-   - Du kan börja med en tillfällig licens för utvärdering utan funktionsbegränsningar.
-4. **Hur felsöker jag vanliga fel med Aspose.Slides?**
-   - Kontrollera [Aspose-forumet](https://forum.aspose.com/c/slides/11) för lösningar och tips från andra utvecklares erfarenheter.
-5. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, det är optimerat för prestanda; överväg bästa praxis som att använda try-with-resurser för minneshantering.
+
+**Vad är Aspose.Slides?**  
+Ett bibliotek som låter utvecklare skapa, modifiera och konvertera PowerPoint-presentationer programmatiskt på olika språk, inklusive Java.
+
+**Kan jag använda Aspose.Slides med andra filformat?**  
+Ja, den stöder PPTX-filer, PPT, PDF, ODP och mer.
+
+**Finns det en gratisversion av Aspose.Slides?**  
+Du kan börja med en tillfällig licens för utvärdering utan funktionsbegränsningar.
+
+**Hur felsöker jag vanliga fel med Aspose.Slides?**  
+Kontrollera [Aspose-forumet](https://forum.aspose.com/c/slides/11) för lösningar och tips från andra utvecklares erfarenheter.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, det är optimerat för prestanda; överväg bästa praxis som att använda try-with-resurser för minneshantering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

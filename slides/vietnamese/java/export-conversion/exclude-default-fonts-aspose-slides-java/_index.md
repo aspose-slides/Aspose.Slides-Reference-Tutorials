@@ -101,16 +101,22 @@ Bạn đã học cách loại trừ phông chữ mặc định trong quá trình
 **Các bước tiếp theo:**
 Thử nghiệm với các loại trừ phông chữ khác nhau và xem chúng tác động như thế nào đến đầu ra HTML cuối cùng. Hãy cân nhắc tích hợp các kỹ thuật này vào quy trình làm việc tự động để hợp lý hóa quy trình chuyển đổi tài liệu.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình trong các ứng dụng Java.
-2. **Làm thế nào để tôi có thể xin được giấy phép sử dụng dài hạn?**
-   - Ghé thăm [trang mua hàng](https://purchase.aspose.com/buy) để mua hoặc tìm hiểu về các lựa chọn cấp phép.
-3. **Tôi có thể loại trừ nhiều phông chữ cùng lúc không?**
-   - Có, hãy thêm tất cả tên phông chữ mà bạn muốn loại trừ trong `fontNameExcludeList` mảng.
-4. **Tôi phải làm gì nếu đầu ra HTML của tôi bị thiếu phông chữ?**
-   - Đảm bảo rằng bộ điều khiển HTML tùy chỉnh của bạn được cấu hình đúng và đường dẫn được thiết lập chính xác.
-5. **Có ảnh hưởng gì đến hiệu suất khi loại trừ phông chữ không?**
-   - Hiệu suất có thể bị ảnh hưởng bởi các thư viện phông chữ lớn; hãy tối ưu hóa khi cần thiết bằng cách sử dụng các tính năng quản lý bộ nhớ của Aspose.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình trong các ứng dụng Java.
+
+**Làm thế nào để tôi có thể xin được giấy phép sử dụng dài hạn?**  
+Ghé thăm [trang mua hàng](https://purchase.aspose.com/buy) để mua hoặc tìm hiểu về các lựa chọn cấp phép.
+
+**Tôi có thể loại trừ nhiều phông chữ cùng lúc không?**  
+Có, hãy thêm tất cả tên phông chữ mà bạn muốn loại trừ trong `fontNameExcludeList` mảng.
+
+**Tôi phải làm gì nếu đầu ra HTML của tôi bị thiếu phông chữ?**  
+Đảm bảo rằng bộ điều khiển HTML tùy chỉnh của bạn được cấu hình đúng và đường dẫn được thiết lập chính xác.
+
+**Có ảnh hưởng gì đến hiệu suất khi loại trừ phông chữ không?**  
+Hiệu suất có thể bị ảnh hưởng bởi các thư viện phông chữ lớn; hãy tối ưu hóa khi cần thiết bằng cách sử dụng các tính năng quản lý bộ nhớ của Aspose.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)
 - [Tải xuống Thư viện](https://releases.aspose.com/slides/java/)

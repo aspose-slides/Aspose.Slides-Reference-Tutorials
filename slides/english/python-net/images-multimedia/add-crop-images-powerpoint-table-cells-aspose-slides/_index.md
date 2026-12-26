@@ -135,16 +135,21 @@ You've now mastered adding and cropping images inside table cells in PowerPoint 
 **Next Steps**: Experiment with different image formats and explore additional Aspose.Slides capabilities to enhance your presentation skills even further.
 
 ## FAQ Section
-1. **Can I use Aspose.Slides for free?**
-   - Yes, start with a temporary license or utilize the evaluation version.
-2. **How do I handle different image formats?**
-   - Aspose.Slides supports various formats like JPEG, PNG, and GIF. Ensure your images are compatible by checking their format before loading.
-3. **Is it possible to adjust the table size dynamically based on content?**
-   - Yes, programmatically set cell sizes depending on image dimensions or other contents.
-4. **What if I encounter an error with licensing?**
-   - Verify the license file path and ensure your subscription is active.
-5. **How do I crop images to specific dimensions?**
-   - Use `crop_right`, `crop_left`, `crop_top`, and `crop_bottom` properties to specify exact cropping parameters in points.
+
+**Can I use Aspose.Slides for free?**  
+Yes, start with a temporary license or utilize the evaluation version.
+
+**How do I handle different image formats?**  
+Aspose.Slides supports various formats like JPEG, PNG, and GIF. Ensure your images are compatible by checking their format before loading.
+
+**Is it possible to adjust the table size dynamically based on content?**  
+Yes, programmatically set cell sizes depending on image dimensions or other contents.
+
+**What if I encounter an error with licensing?**  
+Verify the license file path and ensure your subscription is active.
+
+**How do I crop images to specific dimensions?**  
+Use `crop_right`, `crop_left`, `crop_top`, and `crop_bottom` properties to specify exact cropping parameters in points.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

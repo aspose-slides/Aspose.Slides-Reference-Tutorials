@@ -109,16 +109,21 @@ Aspose.Slides for Java kullanarak belirli slaytları bir PowerPoint dosyasından
 Becerilerinizi geliştirmeye devam etmek için Aspose.Slides'ın diğer özelliklerini keşfedin ve daha sağlam belge yönetimi çözümleri için bunları projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Slides için lisans nasıl ayarlarım?**
-   - Lisans dosyanızı projenize uygulamak için "Lisans Edinimi" başlığı altında verilen adımları izleyin.
-2. **1 ve 3 dışındaki slaytları dönüştürebilir miyim?**
-   - Evet, ihtiyacınız olan slayt dizinlerini belirtin `slidesToConvert` sıralamak.
-3. **Sunumum çok büyük olursa ne olur?**
-   - "Performans Hususları" bölümünde özetlendiği gibi bellek kullanımını optimize etmeyi düşünün.
-4. **Birden fazla sunumun slaytlarını tek bir PDF'ye dönüştürmek mümkün mü?**
-   - Bu eğitim tek bir dosyaya odaklansa da, ek Java kodu kullanarak sonuçları birleştirebilirsiniz.
-5. **Aspose.Slides için daha fazla kaynak veya desteği nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/java/) ve daha fazla yardım için topluluk forumlarına katılın.
+
+**Aspose.Slides için lisans nasıl ayarlarım?**  
+Lisans dosyanızı projenize uygulamak için "Lisans Edinimi" başlığı altında verilen adımları izleyin.
+
+**1 ve 3 dışındaki slaytları dönüştürebilir miyim?**  
+Evet, ihtiyacınız olan slayt dizinlerini belirtin `slidesToConvert` sıralamak.
+
+**Sunumum çok büyük olursa ne olur?**  
+"Performans Hususları" bölümünde özetlendiği gibi bellek kullanımını optimize etmeyi düşünün.
+
+**Birden fazla sunumun slaytlarını tek bir PDF'ye dönüştürmek mümkün mü?**  
+Bu eğitim tek bir dosyaya odaklansa da, ek Java kodu kullanarak sonuçları birleştirebilirsiniz.
+
+**Aspose.Slides için daha fazla kaynak veya desteği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/java/) ve daha fazla yardım için topluluk forumlarına katılın.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose Belgeleri](https://reference.aspose.com/slides/java/).

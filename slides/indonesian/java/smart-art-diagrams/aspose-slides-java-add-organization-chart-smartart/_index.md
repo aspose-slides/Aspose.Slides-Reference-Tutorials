@@ -117,16 +117,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Slides untuk
 Jelajahi fitur Aspose.Slides lainnya seperti animasi atau transisi slide khusus untuk lebih meningkatkan keterampilan presentasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya menyesuaikan warna grafik SmartArt?**
-   - Ya, Anda dapat menerapkan gaya dan skema warna secara terprogram menggunakan `smart.setStyle()`.
-2. **Apakah mungkin untuk menambahkan beberapa bagan organisasi dalam satu presentasi?**
-   - Tentu saja! Anda dapat membuat beberapa slide atau menambahkan bentuk SmartArt yang berbeda dalam slide yang sama sesuai kebutuhan.
-3. **Bagaimana cara menangani kesalahan saat menyimpan presentasi?**
-   - Terapkan blok try-catch di sekitar operasi penyimpanan Anda untuk mengelola pengecualian secara efektif.
-4. **Bisakah Aspose.Slides digunakan untuk pemrosesan presentasi secara batch?**
-   - Ya, Anda dapat mengotomatiskan tugas-tugas berulang di beberapa file dengan mengulangi direktori file presentasi.
-5. **Apa persyaratan sistem untuk menjalankan Aspose.Slides secara efisien?**
-   - Lingkungan pengembangan Java modern dengan minimal 2GB RAM direkomendasikan untuk menangani presentasi yang besar atau kompleks.
+
+**Bisakah saya menyesuaikan warna grafik SmartArt?**  
+Ya, Anda dapat menerapkan gaya dan skema warna secara terprogram menggunakan `smart.setStyle()`.
+
+**Apakah mungkin untuk menambahkan beberapa bagan organisasi dalam satu presentasi?**  
+Tentu saja! Anda dapat membuat beberapa slide atau menambahkan bentuk SmartArt yang berbeda dalam slide yang sama sesuai kebutuhan.
+
+**Bagaimana cara menangani kesalahan saat menyimpan presentasi?**  
+Terapkan blok try-catch di sekitar operasi penyimpanan Anda untuk mengelola pengecualian secara efektif.
+
+**Bisakah Aspose.Slides digunakan untuk pemrosesan presentasi secara batch?**  
+Ya, Anda dapat mengotomatiskan tugas-tugas berulang di beberapa file dengan mengulangi direktori file presentasi.
+
+**Apa persyaratan sistem untuk menjalankan Aspose.Slides secara efisien?**  
+Lingkungan pengembangan Java modern dengan minimal 2GB RAM direkomendasikan untuk menangani presentasi yang besar atau kompleks.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

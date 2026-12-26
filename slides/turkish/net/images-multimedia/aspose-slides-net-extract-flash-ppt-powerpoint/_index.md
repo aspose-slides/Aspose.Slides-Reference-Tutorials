@@ -141,16 +141,20 @@ Bu teknikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesine, çıkarma ve değiştirme görevlerine olanak sağlayan bir kütüphane.
-2. **Aspose.Slides kullanarak diğer multimedya türlerini nasıl çıkarabilirim?**
-   - Benzer yöntemler geçerlidir; ilgili kontrol adlarını ve özelliklerini kullanın.
-3. **Bu işlemi birden fazla slayt veya dosya için otomatikleştirebilir miyim?**
-   - Evet, tüm slaytlar ve sunumlar üzerinde programlı bir şekilde yineleme yaparak.
-4. **Slaytımda Flash nesnesi bulunmazsa ne yapmalıyım?**
-   - Flash nesnesinin adını iki kez kontrol edin ve istenen slaytta mevcut olduğundan emin olun.
-5. **Aspose.Slides'ı ticari amaçlarla kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak ticari kullanım için lisans gerekiyor.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesine, çıkarma ve değiştirme görevlerine olanak sağlayan bir kütüphane.
+
+**Aspose.Slides kullanarak diğer multimedya türlerini nasıl çıkarabilirim?**  
+Benzer yöntemler geçerlidir; ilgili kontrol adlarını ve özelliklerini kullanın.
+
+**Bu işlemi birden fazla slayt veya dosya için otomatikleştirebilir miyim?**  
+Evet, tüm slaytlar ve sunumlar üzerinde programlı bir şekilde yineleme yaparak.
+
+**Slaytımda Flash nesnesi bulunmazsa ne yapmalıyım?**  
+Flash nesnesinin adını iki kez kontrol edin ve istenen slaytta mevcut olduğundan emin olun.
+
+**Aspose.Slides'ı ticari amaçlarla kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari kullanım için lisans gerekiyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

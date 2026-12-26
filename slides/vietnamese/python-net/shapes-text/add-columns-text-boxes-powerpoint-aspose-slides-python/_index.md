@@ -140,16 +140,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm cột v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình trong Python.
-2. **Tôi có thể sử dụng các cột trên nhiều slide cùng lúc không?**
-   - Mỗi hộp văn bản có thể được cấu hình độc lập cho mỗi trang chiếu.
-3. **Tôi phải xử lý những văn bản lớn có không gian hạn chế như thế nào?**
-   - Điều chỉnh số lượng cột và khoảng cách để tối ưu hóa luồng văn bản trong vùng chứa.
-4. **Những vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Có thể xảy ra lỗi cài đặt, cấu hình đường dẫn không đúng hoặc phiên bản không tương thích.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   - Kiểm tra [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/python-net/) và diễn đàn hỗ trợ.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình trong Python.
+
+**Tôi có thể sử dụng các cột trên nhiều slide cùng lúc không?**  
+Mỗi hộp văn bản có thể được cấu hình độc lập cho mỗi trang chiếu.
+
+**Tôi phải xử lý những văn bản lớn có không gian hạn chế như thế nào?**  
+Điều chỉnh số lượng cột và khoảng cách để tối ưu hóa luồng văn bản trong vùng chứa.
+
+**Những vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**  
+Có thể xảy ra lỗi cài đặt, cấu hình đường dẫn không đúng hoặc phiên bản không tương thích.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Kiểm tra [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/python-net/) và diễn đàn hỗ trợ.
 
 ## Tài nguyên
 

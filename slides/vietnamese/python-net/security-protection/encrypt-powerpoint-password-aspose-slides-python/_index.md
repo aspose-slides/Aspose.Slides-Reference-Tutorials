@@ -125,16 +125,21 @@ Khám phá thêm nhiều tính năng khác do Aspose.Slides cung cấp như côn
 **Kêu gọi hành động**:Triển khai giải pháp này vào dự án tiếp theo của bạn để bảo vệ thông tin nhạy cảm một cách hiệu quả!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Python tối thiểu cần có để sử dụng Aspose.Slides là bao nhiêu?**
-   - Khuyến khích sử dụng Python 3.6 trở lên.
-2. **Tôi có thể mã hóa tệp PowerPoint mà không cần thêm bất kỳ slide nào không?**
-   - Có, nhưng hãy đảm bảo có ít nhất một slide để có thể lưu.
-3. **Làm thế nào để thay đổi mật khẩu mã hóa sau khi đã thiết lập?**
-   - Giải mã bằng mật khẩu hiện tại và mã hóa lại bằng mật khẩu mới.
-4. **Aspose.Slides có tương thích với tất cả các định dạng tệp PowerPoint không?**
-   - Nó hỗ trợ hầu hết các định dạng PPT, PPTX và ODP.
-5. **Một số mẹo để tối ưu hóa các bài thuyết trình lớn là gì?**
-   - Giảm kích thước hình ảnh và loại bỏ các thành phần không cần thiết trước khi mã hóa.
+
+**Phiên bản Python tối thiểu cần có để sử dụng Aspose.Slides là bao nhiêu?**  
+Khuyến khích sử dụng Python 3.6 trở lên.
+
+**Tôi có thể mã hóa tệp PowerPoint mà không cần thêm bất kỳ slide nào không?**  
+Có, nhưng hãy đảm bảo có ít nhất một slide để có thể lưu.
+
+**Làm thế nào để thay đổi mật khẩu mã hóa sau khi đã thiết lập?**  
+Giải mã bằng mật khẩu hiện tại và mã hóa lại bằng mật khẩu mới.
+
+**Aspose.Slides có tương thích với tất cả các định dạng tệp PowerPoint không?**  
+Nó hỗ trợ hầu hết các định dạng PPT, PPTX và ODP.
+
+**Một số mẹo để tối ưu hóa các bài thuyết trình lớn là gì?**  
+Giảm kích thước hình ảnh và loại bỏ các thành phần không cần thiết trước khi mã hóa.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

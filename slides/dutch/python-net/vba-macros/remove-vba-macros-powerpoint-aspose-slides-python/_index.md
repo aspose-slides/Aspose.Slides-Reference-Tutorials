@@ -120,16 +120,21 @@ Je hebt succesvol geleerd hoe je VBA-macro's uit PowerPoint-presentaties verwijd
 **Volgende stappen**: Probeer deze technieken toe te passen op verschillende soorten presentaties of integreer deze functionaliteit in een grotere automatiseringsworkflow.
 
 ## FAQ-sectie
-1. **Kan ik alle VBA-modules in één keer verwijderen?**
-   - Ja, herhaal `document.vba_project.modules` en verwijder ze één voor één uit de lus.
-2. **Wat als mijn presentatie geen macro's heeft?**
-   - Het script brengt geen wijzigingen aan. Zorg ervoor dat uw invoerbestand VBA-code bevat.
-3. **Hoe kan ik presentaties met meerdere macromodules verwerken?**
-   - Gebruik een lus om door alle `document.vba_project.modules` en verwijder ze indien nodig.
-4. **Is Aspose.Slides voor Python geschikt voor grote bestanden?**
-   - Ja, het is ontworpen om grote PowerPoint-bestanden efficiënt te verwerken.
-5. **Waar kan ik meer informatie krijgen over geavanceerde functies?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Kan ik alle VBA-modules in één keer verwijderen?**  
+Ja, herhaal `document.vba_project.modules` en verwijder ze één voor één uit de lus.
+
+**Wat als mijn presentatie geen macro's heeft?**  
+Het script brengt geen wijzigingen aan. Zorg ervoor dat uw invoerbestand VBA-code bevat.
+
+**Hoe kan ik presentaties met meerdere macromodules verwerken?**  
+Gebruik een lus om door alle `document.vba_project.modules` en verwijder ze indien nodig.
+
+**Is Aspose.Slides voor Python geschikt voor grote bestanden?**  
+Ja, het is ontworpen om grote PowerPoint-bestanden efficiënt te verwerken.
+
+**Waar kan ik meer informatie krijgen over geavanceerde functies?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python .NET-referentie](https://reference.aspose.com/slides/python-net/)

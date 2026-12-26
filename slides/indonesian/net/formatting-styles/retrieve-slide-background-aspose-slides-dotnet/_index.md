@@ -138,20 +138,20 @@ Anda kini telah mempelajari cara mengambil dan memanipulasi properti latar belak
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama mengambil properti latar belakang slide?**
-   - Memungkinkan penyesuaian dan analisis gaya presentasi secara otomatis.
+**Apa kegunaan utama mengambil properti latar belakang slide?**  
+Memungkinkan penyesuaian dan analisis gaya presentasi secara otomatis.
 
-2. **Bisakah saya memodifikasi latar belakang slide secara terprogram?**
-   - Ya, Aspose.Slides menyediakan API untuk mengubah pengaturan latar belakang secara dinamis.
+**Bisakah saya memodifikasi latar belakang slide secara terprogram?**  
+Ya, Aspose.Slides menyediakan API untuk mengubah pengaturan latar belakang secara dinamis.
 
-3. **Apakah Aspose.Slides hanya untuk aplikasi .NET?**
-   - Tidak, ini mendukung banyak bahasa termasuk Java, C++, dan banyak lagi.
+**Apakah Aspose.Slides hanya untuk aplikasi .NET?**  
+Tidak, ini mendukung banyak bahasa termasuk Java, C++, dan banyak lagi.
 
-4. **Bagaimana saya dapat menangani kesalahan saat mengakses properti slide?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+**Bagaimana saya dapat menangani kesalahan saat mengakses properti slide?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
 
-5. **Apa saja pilihan lisensi untuk Aspose.Slides?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian lisensi permanen.
+**Apa saja pilihan lisensi untuk Aspose.Slides?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian lisensi permanen.
 
 ## Sumber daya
 

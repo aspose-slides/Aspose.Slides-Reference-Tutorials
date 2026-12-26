@@ -98,16 +98,22 @@ Python için Aspose.Slides'ı kullanarak sunum slaytlarınıza pasta grafiği ek
 Aspose.Slides'ın sizin için neler yapabileceğini daha ayrıntılı keşfetmek için kapsamlı belgelerini incelemeyi veya farklı grafik türleri ve yapılandırmaları denemeyi düşünebilirsiniz.
 **Sonraki Adımlar**: Bu teknikleri bir sonraki sunum projenizde uygulamaya çalışın. Veri görselleştirme söz konusu olduğunda olasılıklar sonsuzdur!
 ## SSS Bölümü
-1. **Pasta grafiğinin renklerini nasıl özelleştirebilirim?**
-   - Kullanmak `chart.chart_data.categories` Her segment için belirli renk aralıkları ayarlamak.
-2. **Aspose.Slides kullanarak sunumları farklı formatlara aktarabilir miyim?**
-   - Evet, sunumlarınızı PDF, PNG ve daha fazlası dahil olmak üzere çeşitli formatlarda kaydedebilirsiniz.
-3. **Grafik veri kaynağım sıklıkla değişiyorsa ne yapmalıyım?**
-   - Gerçek zamanlı güncellemeler için grafiği doğrudan Excel dosyası veya veritabanı gibi dinamik bir veri kaynağına bağlayın.
-4. **Aspose.Slides büyük veri kümelerini nasıl işler?**
-   - Verileri toplu halde işleyerek ve verimli bellek yönetim tekniklerini kullanarak optimize edin.
-5. **Tek bir slayta birden fazla grafik eklemek mümkün müdür?**
-   - Evet, bir slaytta ihtiyacınız kadar çok grafik oluşturabilir ve konumlandırabilirsiniz.
+
+**Pasta grafiğinin renklerini nasıl özelleştirebilirim?**  
+Kullanmak `chart.chart_data.categories` Her segment için belirli renk aralıkları ayarlamak.
+
+**Aspose.Slides kullanarak sunumları farklı formatlara aktarabilir miyim?**  
+Evet, sunumlarınızı PDF, PNG ve daha fazlası dahil olmak üzere çeşitli formatlarda kaydedebilirsiniz.
+
+**Grafik veri kaynağım sıklıkla değişiyorsa ne yapmalıyım?**  
+Gerçek zamanlı güncellemeler için grafiği doğrudan Excel dosyası veya veritabanı gibi dinamik bir veri kaynağına bağlayın.
+
+**Aspose.Slides büyük veri kümelerini nasıl işler?**  
+Verileri toplu halde işleyerek ve verimli bellek yönetim tekniklerini kullanarak optimize edin.
+
+**Tek bir slayta birden fazla grafik eklemek mümkün müdür?**  
+Evet, bir slaytta ihtiyacınız kadar çok grafik oluşturabilir ve konumlandırabilirsiniz.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides for Python Belgeleri](https://reference.aspose.com/slides/python-net/)
 - **İndirmek**: [Aspose.Slides İndirmeleri](https://releases.aspose.com/slides/python-net/)

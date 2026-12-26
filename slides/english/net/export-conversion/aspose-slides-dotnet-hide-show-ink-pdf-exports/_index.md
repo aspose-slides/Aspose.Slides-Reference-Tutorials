@@ -171,16 +171,21 @@ You've now mastered controlling ink annotations during PDF exports with Aspose.S
 Ready to implement these solutions in your projects? Give it a try and see how it transforms your document management process!
 
 ## FAQ Section
-1. **How do I hide ink annotations when exporting to PDF using Aspose.Slides for .NET?**
-   - Set `HideInk` to true in the `PdfOptions`.
-2. **Can I configure Raster Operation settings for ink objects in Aspose.Slides?**
-   - Yes, use the `InterpretMaskOpAsOpacity` property within `InkOptions`.
-3. **What are some common issues when exporting presentations with Aspose.Slides?**
-   - Common issues include incorrect file paths and unoptimized resource usage.
-4. **How do I manage memory effectively when using Aspose.Slides for .NET?**
-   - Utilize the `using` statement to ensure proper disposal of objects.
-5. **Where can I find more information on licensing Aspose.Slides?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for detailed licensing options.
+
+**How do I hide ink annotations when exporting to PDF using Aspose.Slides for .NET?**  
+Set `HideInk` to true in the `PdfOptions`.
+
+**Can I configure Raster Operation settings for ink objects in Aspose.Slides?**  
+Yes, use the `InterpretMaskOpAsOpacity` property within `InkOptions`.
+
+**What are some common issues when exporting presentations with Aspose.Slides?**  
+Common issues include incorrect file paths and unoptimized resource usage.
+
+**How do I manage memory effectively when using Aspose.Slides for .NET?**  
+Utilize the `using` statement to ensure proper disposal of objects.
+
+**Where can I find more information on licensing Aspose.Slides?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for detailed licensing options.
 
 ## Resources
 - **Documentation**: https://reference.aspose.com/slides/net/

@@ -123,20 +123,21 @@ Anda kini telah menguasai cara mengakses dan memanipulasi nilai latar belakang s
 **Ajakan bertindak:** Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi tersebut mengubah proses presentasi Anda!
 
 ## Bagian FAQ (H2)
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka hebat yang dirancang untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram.
 
-2. **Dapatkah saya mengakses properti latar belakang semua slide dalam presentasi?**
-   - Ya, Anda dapat mengulangi setiap slide menggunakan loop dan menerapkan metode yang sama untuk mengakses latar belakangnya.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka hebat yang dirancang untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram.
 
-3. **Bagaimana cara menangani pengecualian saat mengakses latar belakang slide?**
-   - Gunakan blok try-except di sekitar kode Anda untuk menangani potensi kesalahan seperti file yang hilang atau jalur yang salah dengan baik.
+**Dapatkah saya mengakses properti latar belakang semua slide dalam presentasi?**  
+Ya, Anda dapat mengulangi setiap slide menggunakan loop dan menerapkan metode yang sama untuk mengakses latar belakangnya.
 
-4. **Apakah mungkin untuk mengubah warna latar belakang secara terprogram?**
-   - Tentu saja! Anda dapat mengatur properti isian baru menggunakan fungsi API Aspose.Slides yang lengkap.
+**Bagaimana cara menangani pengecualian saat mengakses latar belakang slide?**  
+Gunakan blok try-except di sekitar kode Anda untuk menangani potensi kesalahan seperti file yang hilang atau jalur yang salah dengan baik.
 
-5. **Apa saja kendala umum saat bekerja dengan Aspose.Slides untuk Python?**
-   - Pastikan Anda memiliki jalur file dan versi yang benar, karena ketidakcocokan di sini sering kali menyebabkan kesalahan runtime.
+**Apakah mungkin untuk mengubah warna latar belakang secara terprogram?**  
+Tentu saja! Anda dapat mengatur properti isian baru menggunakan fungsi API Aspose.Slides yang lengkap.
+
+**Apa saja kendala umum saat bekerja dengan Aspose.Slides untuk Python?**  
+Pastikan Anda memiliki jalur file dan versi yang benar, karena ketidakcocokan di sini sering kali menyebabkan kesalahan runtime.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

@@ -126,20 +126,20 @@ Dlaczego nie spróbować wdrożyć tych rozwiązań w swoim kolejnym projekcie p
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka .NET umożliwiająca programową pracę z prezentacjami PowerPoint.
-   
-2. **Jak mogę mieć pewność, że czcionki będą dostępne w różnych systemach?**
-   - Pobierając i zarządzając katalogami czcionek, jak pokazano.
-   
-3. **Czy mogę używać niestandardowych czcionek, które nie są domyślnie zainstalowane w systemie?**
-   - Tak, możesz określić zewnętrzne foldery czcionek za pomocą `FontsLoader.GetFontFolders()`.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka .NET umożliwiająca programową pracę z prezentacjami PowerPoint.
 
-4. **Co się stanie, jeśli Aspose.Slides nie znajdzie określonej czcionki?**
-   - Sprawdź, czy ścieżka do czcionki została prawidłowo dodana i jest dostępna.
-   
-5. **Jak zarządzać wydajnością przy obsłudze wielu czcionek?**
-   - Wstępnie załaduj niezbędne czcionki, aktualizuj biblioteki i efektywnie zarządzaj pamięcią.
+**Jak mogę mieć pewność, że czcionki będą dostępne w różnych systemach?**  
+Pobierając i zarządzając katalogami czcionek, jak pokazano.
+
+**Czy mogę używać niestandardowych czcionek, które nie są domyślnie zainstalowane w systemie?**  
+Tak, możesz określić zewnętrzne foldery czcionek za pomocą `FontsLoader.GetFontFolders()`.
+
+**Co się stanie, jeśli Aspose.Slides nie znajdzie określonej czcionki?**  
+Sprawdź, czy ścieżka do czcionki została prawidłowo dodana i jest dostępna.
+
+**Jak zarządzać wydajnością przy obsłudze wielu czcionek?**  
+Wstępnie załaduj niezbędne czcionki, aktualizuj biblioteki i efektywnie zarządzaj pamięcią.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

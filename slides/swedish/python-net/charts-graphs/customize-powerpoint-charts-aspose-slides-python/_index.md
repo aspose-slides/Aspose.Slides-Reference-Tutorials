@@ -185,20 +185,21 @@ Med Aspose.Slides för Python blir det enkelt att anpassa diagramförklaringar o
 För ytterligare utforskning, fördjupa dig i mer avancerade funktioner i Aspose.Slides eller experimentera med andra diagramtyper för att utöka dina presentationsfärdigheter.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides på flera operativsystem?**
-   - Ja! Den är kompatibel med Windows, macOS och Linux.
-   
-2. **Vad händer om teckenstorleken inte ändras som förväntat?**
-   - Se till att du ändrar rätt förklaringsobjekt och att din presentation sparas.
 
-3. **Hur kan jag automatisera diagramuppdateringar från en datakälla?**
-   - Överväg att integrera Aspose.Slides med Python-bibliotek som Pandas för datamanipulation.
+**Kan jag använda Aspose.Slides på flera operativsystem?**  
+Ja! Den är kompatibel med Windows, macOS och Linux.
 
-4. **Finns det stöd för andra diagramtyper förutom klustrade kolumner?**
-   - Absolut! Utforska olika `ChartType` alternativ i Aspose-dokumentationen.
+**Vad händer om teckenstorleken inte ändras som förväntat?**  
+Se till att du ändrar rätt förklaringsobjekt och att din presentation sparas.
 
-5. **Vad ska jag göra om min licens inte ansöks korrekt?**
-   - Kontrollera att din licensfil refereras korrekt i ditt skript och kontrollera eventuella felmeddelanden för ledtrådar.
+**Hur kan jag automatisera diagramuppdateringar från en datakälla?**  
+Överväg att integrera Aspose.Slides med Python-bibliotek som Pandas för datamanipulation.
+
+**Finns det stöd för andra diagramtyper förutom klustrade kolumner?**  
+Absolut! Utforska olika `ChartType` alternativ i Aspose-dokumentationen.
+
+**Vad ska jag göra om min licens inte ansöks korrekt?**  
+Kontrollera att din licensfil refereras korrekt i ditt skript och kontrollera eventuella felmeddelanden för ledtrådar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python-referens](https://reference.aspose.com/slides/python-net/)

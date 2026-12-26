@@ -189,16 +189,20 @@ Jangan ragu untuk menerapkan teknik ini dalam proyek Anda, dan lihatlah bagaiman
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memperbarui URL hyperlink setelah ditetapkan?**
-   - Akses bagian tersebut lagi dan ubah `HyperlinkClick` milik.
-2. **Bisakah saya menambahkan hyperlink ke elemen non-teks di Aspose.Slides?**
-   - Saat ini, hyperlink terutama didukung untuk bingkai teks.
-3. **Apa yang terjadi jika saya mencoba menghapus slide yang tidak ada?**
-   - Operasi diabaikan tanpa kesalahan; pastikan pemeriksaan indeks Anda akurat.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Memanfaatkan fitur manajemen memori Aspose.Slides, seperti streaming.
-5. **Apakah ada batasan jumlah slide atau hyperlink dalam sebuah presentasi?**
-   - Secara umum, tidak ada batasan yang ketat, tetapi kinerja dapat menurun jika presentasi terlalu besar.
+**Bagaimana cara memperbarui URL hyperlink setelah ditetapkan?**  
+Akses bagian tersebut lagi dan ubah `HyperlinkClick` milik.
+
+**Bisakah saya menambahkan hyperlink ke elemen non-teks di Aspose.Slides?**  
+Saat ini, hyperlink terutama didukung untuk bingkai teks.
+
+**Apa yang terjadi jika saya mencoba menghapus slide yang tidak ada?**  
+Operasi diabaikan tanpa kesalahan; pastikan pemeriksaan indeks Anda akurat.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Memanfaatkan fitur manajemen memori Aspose.Slides, seperti streaming.
+
+**Apakah ada batasan jumlah slide atau hyperlink dalam sebuah presentasi?**  
+Secara umum, tidak ada batasan yang ketat, tetapi kinerja dapat menurun jika presentasi terlalu besar.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

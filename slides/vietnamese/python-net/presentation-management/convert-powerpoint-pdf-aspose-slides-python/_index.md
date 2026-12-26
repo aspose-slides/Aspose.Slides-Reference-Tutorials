@@ -133,16 +133,20 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides`.
-2. **Tôi có thể chuyển đổi nhiều bản trình bày cùng lúc không?**
-   - Có, lặp lại các tệp và áp dụng hàm chuyển đổi.
-3. **Những vấn đề thường gặp trong quá trình chuyển đổi là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và có thể truy cập được; kiểm tra quyền khi lưu tệp PDF.
-4. **Làm thế nào để tối ưu hóa hiệu suất với Aspose.Slides?**
-   - Quản lý tài nguyên hiệu quả, đóng bài thuyết trình sau khi sử dụng, cân nhắc xử lý song song cho các chuyển đổi hàng loạt.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides`.
+
+**Tôi có thể chuyển đổi nhiều bản trình bày cùng lúc không?**  
+Có, lặp lại các tệp và áp dụng hàm chuyển đổi.
+
+**Những vấn đề thường gặp trong quá trình chuyển đổi là gì?**  
+Đảm bảo đường dẫn tệp chính xác và có thể truy cập được; kiểm tra quyền khi lưu tệp PDF.
+
+**Làm thế nào để tối ưu hóa hiệu suất với Aspose.Slides?**  
+Quản lý tài nguyên hiệu quả, đóng bài thuyết trình sau khi sử dụng, cân nhắc xử lý song song cho các chuyển đổi hàng loạt.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

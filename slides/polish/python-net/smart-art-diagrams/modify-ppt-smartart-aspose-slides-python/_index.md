@@ -135,16 +135,20 @@ Następne kroki:
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji za pomocą języka Python.
-2. **Jak aktualizować wiele węzłów SmartArt jednocześnie?**
-   - Powtórz `all_nodes` i zastosuj zmiany w strukturze pętli.
-3. **Czy mogę używać Aspose.Slides za darmo?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, a później uzyskać tymczasową lub pełną licencję, jeśli zajdzie taka potrzeba.
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides dla języka Python?**
-   - Wymagany jest Python 3.6+ i zgodne systemy operacyjne (Windows, macOS, Linux).
-5. **Jak poradzić sobie z błędami podczas uzyskiwania dostępu do nieistniejących węzłów SmartArt?**
-   - Wdrożenie obsługi wyjątków w celu zarządzania `IndexError` lub podobne wyjątki.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji za pomocą języka Python.
+
+**Jak aktualizować wiele węzłów SmartArt jednocześnie?**  
+Powtórz `all_nodes` i zastosuj zmiany w strukturze pętli.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, a później uzyskać tymczasową lub pełną licencję, jeśli zajdzie taka potrzeba.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides dla języka Python?**  
+Wymagany jest Python 3.6+ i zgodne systemy operacyjne (Windows, macOS, Linux).
+
+**Jak poradzić sobie z błędami podczas uzyskiwania dostępu do nieistniejących węzłów SmartArt?**  
+Wdrożenie obsługi wyjątków w celu zarządzania `IndexError` lub podobne wyjątki.
 
 ## Zasoby
 

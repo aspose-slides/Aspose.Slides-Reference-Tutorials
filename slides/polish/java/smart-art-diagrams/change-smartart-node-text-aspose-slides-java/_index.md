@@ -147,16 +147,20 @@ Gotowy, aby rozpocząć automatyzację edycji prezentacji? Wdróż to rozwiązan
 
 ## Sekcja FAQ
 
-1. **Czy mogę zmieniać tekst w węzłach na wielu slajdach jednocześnie?**
-   - Tak, przejrzyj kształty każdego slajdu, aby zastosować zmiany w razie potrzeby.
-2. **Jak obsługiwać różne układy SmartArt?**
-   - Użyj odpowiedniego `SmartArtLayoutType` podczas dodawania grafiki SmartArt.
-3. **Co zrobić, jeśli moja prezentacja jest chroniona hasłem?**
-   - Upewnij się, że masz odpowiednie hasło i uprawnienia do modyfikacji prezentacji.
-4. **Czy można zmieniać tekst w innych elementach za pomocą Aspose.Slides?**
-   - Oczywiście! Możesz manipulować polami tekstowymi, wykresami i innymi elementami za pomocą Aspose.Slides.
-5. **Co się stanie, jeśli zapomnę pozbyć się obiektu Prezentacja?**
-   - Nieusuwanie zasobów może doprowadzić do wycieków pamięci, dlatego zawsze należy upewnić się, że zasoby są zwalniane.
+**Czy mogę zmieniać tekst w węzłach na wielu slajdach jednocześnie?**  
+Tak, przejrzyj kształty każdego slajdu, aby zastosować zmiany w razie potrzeby.
+
+**Jak obsługiwać różne układy SmartArt?**  
+Użyj odpowiedniego `SmartArtLayoutType` podczas dodawania grafiki SmartArt.
+
+**Co zrobić, jeśli moja prezentacja jest chroniona hasłem?**  
+Upewnij się, że masz odpowiednie hasło i uprawnienia do modyfikacji prezentacji.
+
+**Czy można zmieniać tekst w innych elementach za pomocą Aspose.Slides?**  
+Oczywiście! Możesz manipulować polami tekstowymi, wykresami i innymi elementami za pomocą Aspose.Slides.
+
+**Co się stanie, jeśli zapomnę pozbyć się obiektu Prezentacja?**  
+Nieusuwanie zasobów może doprowadzić do wycieków pamięci, dlatego zawsze należy upewnić się, że zasoby są zwalniane.
 
 ## Zasoby
 

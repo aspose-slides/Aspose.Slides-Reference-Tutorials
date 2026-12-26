@@ -185,16 +185,21 @@ By following this guide, you've learned how to extract, modify, and update OLE o
 Next steps could include exploring more advanced features of Aspose.Slides or integrating these functionalities into larger automation workflows.
 
 ## FAQ Section
-1. **What is an OLE object?**
-   - An OLE object allows embedding objects like Excel spreadsheets within PowerPoint slides, facilitating interactive and dynamic presentations.
-2. **Can I edit multiple OLE objects in a single presentation?**
-   - Yes, iterate through all slides and shapes to locate and modify each embedded OLE object as needed.
-3. **What if the embedded data isn't an Excel file?**
-   - Aspose.Slides supports various file types; ensure you use the appropriate library (e.g., Aspose.Words for Word documents).
-4. **How do I handle large presentations with many OLE objects?**
-   - Optimize memory usage and consider processing in batches to maintain application performance.
-5. **Is there support for other PowerPoint formats?**
-   - Yes, Aspose.Slides supports various formats including PPTX, PPTM, and others; consult the documentation for specifics.
+
+**What is an OLE object?**  
+An OLE object allows embedding objects like Excel spreadsheets within PowerPoint slides, facilitating interactive and dynamic presentations.
+
+**Can I edit multiple OLE objects in a single presentation?**  
+Yes, iterate through all slides and shapes to locate and modify each embedded OLE object as needed.
+
+**What if the embedded data isn't an Excel file?**  
+Aspose.Slides supports various file types; ensure you use the appropriate library (e.g., Aspose.Words for Word documents).
+
+**How do I handle large presentations with many OLE objects?**  
+Optimize memory usage and consider processing in batches to maintain application performance.
+
+**Is there support for other PowerPoint formats?**  
+Yes, Aspose.Slides supports various formats including PPTX, PPTM, and others; consult the documentation for specifics.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/net/)

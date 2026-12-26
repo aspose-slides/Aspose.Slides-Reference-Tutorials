@@ -139,16 +139,20 @@ Wdróż to rozwiązanie w swoim kolejnym projekcie. Jeśli napotkasz jakiekolwie
 
 ## Sekcja FAQ
 
-1. **Jak mogę uwzględnić tylko określone ukryte slajdy?**
-   - Aspose.Slides umożliwia globalne włączenie wszystkich ukrytych slajdów. W przypadku selektywnego uwzględnienia należy rozważyć ręczne zarządzanie slajdami.
-2. **Czy ten proces można zautomatyzować w trybie wsadowym?**
-   - Tak, można zautomatyzować konwersję wielu plików PPTX, przechodząc przez katalog i stosując tę samą logikę do każdego pliku.
-3. **Co zrobić, jeśli w trakcie oceny napotkam problemy z licencją?**
-   - Upewnij się, że Twoja licencja jest poprawnie skonfigurowana za pomocą `License` zajęcia lub rozważ uzyskanie tymczasowej licencji zapewniającej pełny dostęp.
-4. **Jak mogę dostosować jakość wydruku PDF?**
-   - Przeglądaj inne `PdfOptions` ustawienia, takie jak jakość JPEG i poziom zgodności, aby dostosować dane wyjściowe do swoich potrzeb.
-5. **Czy istnieją ograniczenia rozmiaru pliku przy konwersji slajdów?**
-   - Aspose.Slides sprawnie obsługuje duże pliki, ale zawsze należy upewnić się, że system ma wystarczające zasoby, aby zapewnić optymalną wydajność.
+**Jak mogę uwzględnić tylko określone ukryte slajdy?**  
+Aspose.Slides umożliwia globalne włączenie wszystkich ukrytych slajdów. W przypadku selektywnego uwzględnienia należy rozważyć ręczne zarządzanie slajdami.
+
+**Czy ten proces można zautomatyzować w trybie wsadowym?**  
+Tak, można zautomatyzować konwersję wielu plików PPTX, przechodząc przez katalog i stosując tę samą logikę do każdego pliku.
+
+**Co zrobić, jeśli w trakcie oceny napotkam problemy z licencją?**  
+Upewnij się, że Twoja licencja jest poprawnie skonfigurowana za pomocą `License` zajęcia lub rozważ uzyskanie tymczasowej licencji zapewniającej pełny dostęp.
+
+**Jak mogę dostosować jakość wydruku PDF?**  
+Przeglądaj inne `PdfOptions` ustawienia, takie jak jakość JPEG i poziom zgodności, aby dostosować dane wyjściowe do swoich potrzeb.
+
+**Czy istnieją ograniczenia rozmiaru pliku przy konwersji slajdów?**  
+Aspose.Slides sprawnie obsługuje duże pliki, ale zawsze należy upewnić się, że system ma wystarczające zasoby, aby zapewnić optymalną wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

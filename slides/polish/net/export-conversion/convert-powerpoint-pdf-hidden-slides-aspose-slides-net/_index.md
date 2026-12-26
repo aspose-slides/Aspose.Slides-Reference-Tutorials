@@ -123,20 +123,20 @@ Poznaj je bliżej, dostosowując PdfOptions i eksperymentując z innymi funkcjam
 
 ## Sekcja FAQ
 
-1. **Czy mogę przekonwertować pliki PPTX do formatu PDF bez uwzględniania ukrytych slajdów?**
-   - Tak, ustaw `ShowHiddenSlides` aby ustawić wartość false lub pominąć konfigurację, jeśli nie potrzebujesz ukrytych slajdów w wynikach.
+**Czy mogę przekonwertować pliki PPTX do formatu PDF bez uwzględniania ukrytych slajdów?**  
+Tak, ustaw `ShowHiddenSlides` aby ustawić wartość false lub pominąć konfigurację, jeśli nie potrzebujesz ukrytych slajdów w wynikach.
 
-2. **Co zrobić, jeśli moja licencja nie działa?**
-   - Sprawdź ścieżkę dostępu do pliku licencji i upewnij się, że jest ona prawidłowo przywoływana w projekcie.
+**Co zrobić, jeśli moja licencja nie działa?**  
+Sprawdź ścieżkę dostępu do pliku licencji i upewnij się, że jest ona prawidłowo przywoływana w projekcie.
 
-3. **Jak mogę zintegrować Aspose.Slides z innymi aplikacjami?**
-   - Użyj interfejsów API, aby zautomatyzować zadania przetwarzania dokumentów, co pozwoli na bezproblemową integrację z systemami takimi jak SharePoint lub niestandardowymi aplikacjami internetowymi.
+**Jak mogę zintegrować Aspose.Slides z innymi aplikacjami?**  
+Użyj interfejsów API, aby zautomatyzować zadania przetwarzania dokumentów, co pozwoli na bezproblemową integrację z systemami takimi jak SharePoint lub niestandardowymi aplikacjami internetowymi.
 
-4. **Czy istnieje limit liczby slajdów, które można konwertować jednocześnie?**
-   - Generalnie nie, jednak wydajność może się różnić w zależności od zasobów systemowych i złożoności slajdu.
+**Czy istnieje limit liczby slajdów, które można konwertować jednocześnie?**  
+Generalnie nie, jednak wydajność może się różnić w zależności od zasobów systemowych i złożoności slajdu.
 
-5. **Czy mogę używać Aspose.Slides do przetwarzania wsadowego wielu prezentacji?**
-   - Oczywiście! Przejrzyj pliki i zastosuj logikę konwersji, jeśli to konieczne, aby sprawnie obsługiwać wiele prezentacji.
+**Czy mogę używać Aspose.Slides do przetwarzania wsadowego wielu prezentacji?**  
+Oczywiście! Przejrzyj pliki i zastosuj logikę konwersji, jeśli to konieczne, aby sprawnie obsługiwać wiele prezentacji.
 
 ## Zasoby
 

@@ -95,16 +95,22 @@ Bạn đã học cách tạo một hình chữ nhật đơn giản trong PowerPo
 Hãy cân nhắc tìm hiểu sâu hơn về tài liệu Aspose.Slides, tại đó bạn sẽ tìm thấy các tính năng nâng cao như thêm văn bản vào hình dạng, áp dụng kiểu hoặc thậm chí chuyển đổi slide thành hình ảnh.
 **Kêu gọi hành động**:Hãy thử nghiệm tập lệnh này bằng cách sửa đổi các thuộc tính hình dạng và xem bạn có thể tạo ra những bản trình bày sáng tạo nào!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm nhiều hình dạng vào một slide?**
-   - Sử dụng `add_auto_shape` phương pháp nhiều lần cho các loại hình dạng hoặc vị trí khác nhau.
-2. **Tôi có thể sử dụng Aspose.Slides để chỉnh sửa các tệp PPT hiện có không?**
-   - Có, tải một tệp hiện có bằng cách truyền đường dẫn của nó tới `Presentation` người xây dựng.
-3. **Có những loại hình dạng nào khác có sẵn trong Aspose.Slides?**
-   - Ngoài hình chữ nhật, bạn có thể tạo hình elip, đường thẳng và nhiều hình khác bằng các phương pháp tương tự.
-4. **Làm thế nào để thay đổi màu nền của hình chữ nhật?**
-   - Sau khi tạo một hình dạng, hãy truy cập vào hình dạng đó `fill_format` Thuộc tính để thiết lập màu sắc.
-5. **Có cách nào để tự động hóa toàn bộ bài thuyết trình PowerPoint bằng Aspose.Slides Python không?**
-   - Có, bạn có thể lập trình để xử lý hầu hết mọi khía cạnh của việc tạo và chỉnh sửa slide.
+
+**Làm thế nào để thêm nhiều hình dạng vào một slide?**  
+Sử dụng `add_auto_shape` phương pháp nhiều lần cho các loại hình dạng hoặc vị trí khác nhau.
+
+**Tôi có thể sử dụng Aspose.Slides để chỉnh sửa các tệp PPT hiện có không?**  
+Có, tải một tệp hiện có bằng cách truyền đường dẫn của nó tới `Presentation` người xây dựng.
+
+**Có những loại hình dạng nào khác có sẵn trong Aspose.Slides?**  
+Ngoài hình chữ nhật, bạn có thể tạo hình elip, đường thẳng và nhiều hình khác bằng các phương pháp tương tự.
+
+**Làm thế nào để thay đổi màu nền của hình chữ nhật?**  
+Sau khi tạo một hình dạng, hãy truy cập vào hình dạng đó `fill_format` Thuộc tính để thiết lập màu sắc.
+
+**Có cách nào để tự động hóa toàn bộ bài thuyết trình PowerPoint bằng Aspose.Slides Python không?**  
+Có, bạn có thể lập trình để xử lý hầu hết mọi khía cạnh của việc tạo và chỉnh sửa slide.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)

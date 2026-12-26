@@ -157,16 +157,21 @@ För att säkerställa optimal prestanda när du använder Aspose.Slides:
 Genom att följa den här guiden har du lärt dig hur du skapar dynamiska ringdiagram med Aspose.Slides för Python. Dessa visualiseringar kan förbättra dina presentationer genom att göra data mer lättsmälta och engagerande. Fortsätt utforska bibliotekets funktioner för att ytterligare anpassa och optimera dina diagram.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis testlicens för utvärderingsändamål.
-2. **Hur ändrar jag diagramfärger i Aspose.Slides?**
-   - Använd `fill_format` egenskapen för att ställa in önskad färg för dina diagramelement.
-3. **Är det möjligt att exportera diagram som bilder?**
-   - Ja, du kan rendera bilder som innehåller diagram till bildformat med hjälp av bibliotekets renderingsfunktioner.
-4. **Vilka är några vanliga problem när man lägger till diagram?**
-   - Se till att alla datapunkter och kategorier är korrekt tillagda innan du försöker spara eller visa ditt diagram.
-5. **Kan jag integrera Aspose.Slides med andra Python-bibliotek?**
-   - Absolut! Du kan använda det tillsammans med bibliotek som Pandas för förbättrade databehandlingsmöjligheter.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis testlicens för utvärderingsändamål.
+
+**Hur ändrar jag diagramfärger i Aspose.Slides?**  
+Använd `fill_format` egenskapen för att ställa in önskad färg för dina diagramelement.
+
+**Är det möjligt att exportera diagram som bilder?**  
+Ja, du kan rendera bilder som innehåller diagram till bildformat med hjälp av bibliotekets renderingsfunktioner.
+
+**Vilka är några vanliga problem när man lägger till diagram?**  
+Se till att alla datapunkter och kategorier är korrekt tillagda innan du försöker spara eller visa ditt diagram.
+
+**Kan jag integrera Aspose.Slides med andra Python-bibliotek?**  
+Absolut! Du kan använda det tillsammans med bibliotek som Pandas för förbättrade databehandlingsmöjligheter.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -165,16 +165,20 @@ Készen állsz a mélyebb elmélyülésre? Kezdj kísérletezni az Aspose.Slides
 
 ## GYIK szekció
 
-1. **Mi a fő felhasználási esete a diák index szerinti elérésének?**
-   - Meghatározott diamanipulációk automatizálása és a prezentáció navigációjának testreszabása.
-2. **Dinamikusan hozzáférhetek a diákhoz futásidejű feltételek alapján?**
-   - Igen, feltételes logika segítségével meghatározhatod, hogy melyik diát szeretnéd elérni a kódodban.
-3. **Hogyan kezeljem a kivételeket nem létező diák elérésekor?**
-   - Használjon try-catch blokkokat a kezeléshez `IndexOutOfBoundsException` kecsesen.
-4. **Lehetséges módosítani egy diát, miután az index elérte?**
-   - Természetesen! Ha már van egy ISlide objektumod, szükség szerint frissítheted a tartalmát.
-5. **Milyen gyakori problémák merülnek fel az Aspose.Slides Java-hoz való beállításakor?**
-   - A helytelen függőségek vagy a hiányzó licencek gyakran futásidejű hibákhoz vezetnek.
+**Mi a fő felhasználási esete a diák index szerinti elérésének?**  
+Meghatározott diamanipulációk automatizálása és a prezentáció navigációjának testreszabása.
+
+**Dinamikusan hozzáférhetek a diákhoz futásidejű feltételek alapján?**  
+Igen, feltételes logika segítségével meghatározhatod, hogy melyik diát szeretnéd elérni a kódodban.
+
+**Hogyan kezeljem a kivételeket nem létező diák elérésekor?**  
+Használjon try-catch blokkokat a kezeléshez `IndexOutOfBoundsException` kecsesen.
+
+**Lehetséges módosítani egy diát, miután az index elérte?**  
+Természetesen! Ha már van egy ISlide objektumod, szükség szerint frissítheted a tartalmát.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides Java-hoz való beállításakor?**  
+A helytelen függőségek vagy a hiányzó licencek gyakran futásidejű hibákhoz vezetnek.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

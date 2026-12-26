@@ -132,20 +132,20 @@ Siap untuk melangkah lebih jauh? Terapkan teknik ini dalam presentasi Anda berik
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi berkas PowerPoint menggunakan Python.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi berkas PowerPoint menggunakan Python.
 
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, dengan batasan pada pilihan uji coba gratis atau lisensi sementara.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, dengan batasan pada pilihan uji coba gratis atau lisensi sementara.
 
-4. **Jenis bagan apa yang dapat saya buat menggunakan Aspose.Slides?**
-   - Berbagai jenis bagan termasuk bagan kolom berkelompok, bagan batang, bagan garis, dan bagan pai.
+**Jenis bagan apa yang dapat saya buat menggunakan Aspose.Slides?**  
+Berbagai jenis bagan termasuk bagan kolom berkelompok, bagan batang, bagan garis, dan bagan pai.
 
-5. **Bagaimana cara menyimpan perubahan pada presentasi PowerPoint saya?**
-   - Menggunakan `pres.save()` metode dengan jalur file dan format yang diinginkan.
+**Bagaimana cara menyimpan perubahan pada presentasi PowerPoint saya?**  
+Menggunakan `pres.save()` metode dengan jalur file dan format yang diinginkan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

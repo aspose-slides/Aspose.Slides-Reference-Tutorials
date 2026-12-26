@@ -138,20 +138,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint sunumlar
 
 ## SSS Bölümü
 
-1. **Gömülü fontları sıkıştırmanın amacı nedir?**
-   Sunum kalitesini korurken dosya boyutunu küçültmek.
+**Gömülü fontları sıkıştırmanın amacı nedir?**  
+Sunum kalitesini korurken dosya boyutunu küçültmek.
 
-2. **Bu yöntemi PPTX olmayan dosyalarda kullanabilir miyim?**
-   Bu eğitim PPTX dosyalarına odaklanmıştır, ancak Aspose.Slides diğer formatları da destekler.
+**Bu yöntemi PPTX olmayan dosyalarda kullanabilir miyim?**  
+Bu eğitim PPTX dosyalarına odaklanmıştır, ancak Aspose.Slides diğer formatları da destekler.
 
-3. **Yazı tipi sıkıştırması metnin okunabilirliğini nasıl etkiler?**
-   Aynı görsel görünüm korunuyor; sadece dosya boyutu küçülüyor.
+**Yazı tipi sıkıştırması metnin okunabilirliğini nasıl etkiler?**  
+Aynı görsel görünüm korunuyor; sadece dosya boyutu küçülüyor.
 
-4. **Sıkıştırma sırasında hatayla karşılaşırsam ne olur?**
-   Kodunuzdaki yolları ve izinleri kontrol edin ve istisnaları işleyin.
+**Sıkıştırma sırasında hatayla karşılaşırsam ne olur?**  
+Kodunuzdaki yolları ve izinleri kontrol edin ve istisnaları işleyin.
 
-5. **Aspose.Slides'ı ticari amaçlarla kullanmak ücretsiz mi?**
-   Deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
+**Aspose.Slides'ı ticari amaçlarla kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

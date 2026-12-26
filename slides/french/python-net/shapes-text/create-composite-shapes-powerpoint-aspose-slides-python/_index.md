@@ -125,16 +125,21 @@ Pour améliorer davantage vos compétences, explorez d'autres fonctionnalités d
 **Prochaines étapes**Essayez d'appliquer cette technique à l'un de vos prochains projets. Expérimentez différentes configurations de chemins pour découvrir des possibilités créatives !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une forme personnalisée composite ?**
-   - Une forme composite combine plusieurs chemins géométriques en une seule forme unifiée, permettant des conceptions complexes.
-2. **Puis-je utiliser Aspose.Slides pour Python sans licence ?**
-   - Oui, commencez par un essai gratuit pour découvrir les fonctionnalités de base. Pour bénéficier de toutes les fonctionnalités, envisagez d'acquérir une licence temporaire ou permanente.
-3. **Comment ajouter des animations à mes formes ?**
-   - Aspose.Slides prend en charge les animations grâce à ses API d'animation. Consultez la documentation pour plus de détails.
-4. **Est-il possible d'exporter des présentations créées avec Aspose.Slides vers d'autres formats ?**
-   - Oui, Aspose.Slides prend en charge l'exportation vers divers formats tels que PDF et PNG.
-5. **Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**
-   - Assurez-vous que le chemin de votre répertoire est correct et que vous disposez des autorisations d’écriture pour le dossier spécifié.
+
+**Qu'est-ce qu'une forme personnalisée composite ?**  
+Une forme composite combine plusieurs chemins géométriques en une seule forme unifiée, permettant des conceptions complexes.
+
+**Puis-je utiliser Aspose.Slides pour Python sans licence ?**  
+Oui, commencez par un essai gratuit pour découvrir les fonctionnalités de base. Pour bénéficier de toutes les fonctionnalités, envisagez d'acquérir une licence temporaire ou permanente.
+
+**Comment ajouter des animations à mes formes ?**  
+Aspose.Slides prend en charge les animations grâce à ses API d'animation. Consultez la documentation pour plus de détails.
+
+**Est-il possible d'exporter des présentations créées avec Aspose.Slides vers d'autres formats ?**  
+Oui, Aspose.Slides prend en charge l'exportation vers divers formats tels que PDF et PNG.
+
+**Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**  
+Assurez-vous que le chemin de votre répertoire est correct et que vous disposez des autorisations d’écriture pour le dossier spécifié.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

@@ -127,16 +127,21 @@ Experimentera vidare genom att utforska andra layouttyper och anpassa utseendet 
 Varför inte prova att implementera dessa tekniker i din nästa presentation? Dela dina resultat eller eventuella utmaningar du stöter på – vi vill gärna höra från dig!
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan BasicBlockList- och BasicProcess-layouter?**
-   - `BasicBlockList` är idealisk för enkla punktlistor, medan `BasicProcess` passar stegvisa processer.
-2. **Kan jag ändra SmartArt-färger med Aspose.Slides?**
-   - Ja, du kan anpassa färger via SmartArt-objektets egenskaper.
-3. **Hur säkerställer jag optimal prestanda när jag arbetar med stora presentationer?**
-   - Kassera föremål på rätt sätt och övervaka minnesanvändningen för att bibehålla effektiviteten.
-4. **Krävs en licens för all användning av Aspose.Slides?**
-   - En tillfällig eller fullständig licens krävs för kommersiell användning som inte är testversion.
-5. **Vilka supportalternativ finns tillgängliga om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för stöd från samhället och myndigheterna.
+
+**Vad är skillnaden mellan BasicBlockList- och BasicProcess-layouter?**  
+`BasicBlockList` är idealisk för enkla punktlistor, medan `BasicProcess` passar stegvisa processer.
+
+**Kan jag ändra SmartArt-färger med Aspose.Slides?**  
+Ja, du kan anpassa färger via SmartArt-objektets egenskaper.
+
+**Hur säkerställer jag optimal prestanda när jag arbetar med stora presentationer?**  
+Kassera föremål på rätt sätt och övervaka minnesanvändningen för att bibehålla effektiviteten.
+
+**Krävs en licens för all användning av Aspose.Slides?**  
+En tillfällig eller fullständig licens krävs för kommersiell användning som inte är testversion.
+
+**Vilka supportalternativ finns tillgängliga om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för stöd från samhället och myndigheterna.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/slides/net/

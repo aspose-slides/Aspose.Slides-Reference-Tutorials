@@ -133,16 +133,21 @@ Aspose.Slides for .NET kullanarak metni harf harf canlandırmak sunumlarınızı
 **Harekete geçirici mesaj**:Bu animasyonları bugün deneyin ve ne kadar fark yaratabileceklerini görün!
 
 ## SSS Bölümü
-1. **Metni harfler yerine kelimelerle canlandırabilir miyim?**
-   - Evet, kullanabilirsiniz `AnimateTextType.ByWord` Kelime kelime animasyon için.
-2. **Aspose.Slides için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.6.1 veya üzeri ve uyumlu bir IDE gerektirir.
-3. **Animasyon sorunlarını nasıl giderebilirim?**
-   - API dokümantasyonunu kontrol edin, doğru parametrelerin kullanıldığından emin olun ve hata günlüklerini inceleyin.
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-5. **Aspose.Slides diğer .NET kütüphaneleriyle çalışabilir mi?**
-   - Evet, çeşitli .NET bileşenleri ve kütüphaneleriyle iyi bir şekilde entegre olur.
+
+**Metni harfler yerine kelimelerle canlandırabilir miyim?**  
+Evet, kullanabilirsiniz `AnimateTextType.ByWord` Kelime kelime animasyon için.
+
+**Aspose.Slides için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.6.1 veya üzeri ve uyumlu bir IDE gerektirir.
+
+**Animasyon sorunlarını nasıl giderebilirim?**  
+API dokümantasyonunu kontrol edin, doğru parametrelerin kullanıldığından emin olun ve hata günlüklerini inceleyin.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+
+**Aspose.Slides diğer .NET kütüphaneleriyle çalışabilir mi?**  
+Evet, çeşitli .NET bileşenleri ve kütüphaneleriyle iyi bir şekilde entegre olur.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/).

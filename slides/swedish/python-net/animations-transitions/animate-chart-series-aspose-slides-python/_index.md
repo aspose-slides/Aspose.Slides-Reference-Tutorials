@@ -146,16 +146,20 @@ Utforska andra funktioner i Aspose.Slides för att ytterligare anpassa dina pres
 
 ## FAQ-sektion
 
-1. **Vilken är den bästa Python-versionen för att använda Aspose.Slides?**
-   - Python 3.6 eller senare rekommenderas för kompatibilitet.
-2. **Kan jag animera diagram i befintliga PowerPoint-filer?**
-   - Ja, du kan ladda och ändra befintliga presentationer som visas i den här handledningen.
-3. **Hur får jag en licens för Aspose.Slides?**
-   - Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig licens från deras webbplats.
-4. **Vad händer om mitt diagram inte är den första formen på bilden?**
-   - Justera `shapes` index för att rikta in dig på ditt specifika diagram.
-5. **Hur hanterar jag fel under animering?**
-   - Se till att dina sökvägar och index är korrekta och se Aspose-dokumentationen för felsökningstips.
+**Vilken är den bästa Python-versionen för att använda Aspose.Slides?**  
+Python 3.6 eller senare rekommenderas för kompatibilitet.
+
+**Kan jag animera diagram i befintliga PowerPoint-filer?**  
+Ja, du kan ladda och ändra befintliga presentationer som visas i den här handledningen.
+
+**Hur får jag en licens för Aspose.Slides?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig licens från deras webbplats.
+
+**Vad händer om mitt diagram inte är den första formen på bilden?**  
+Justera `shapes` index för att rikta in dig på ditt specifika diagram.
+
+**Hur hanterar jag fel under animering?**  
+Se till att dina sökvägar och index är korrekta och se Aspose-dokumentationen för felsökningstips.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

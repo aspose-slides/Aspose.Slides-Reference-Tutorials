@@ -135,16 +135,20 @@ Fedezd fel az Aspose.Slides további funkcióit, hogy fejleszd prezentációauto
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
-2. **Használhatom ezt a szkriptet a PowerPoint fájlok különböző verzióival?**
-   - Igen, amennyiben a fájlformátum kompatibilis az Aspose.Slides-szal.
-3. **Mi van, ha a táblázatomnak nincsenek fejlécei?**
-   - A szkript az első sort a pozíciója alapján fejlécként fogja beállítani.
-4. **Hogyan kezelhetek több diát táblázatokkal?**
-   - Módosítsa a szkriptet úgy, hogy végigmenjen a prezentáció összes diáján.
-5. **Vannak-e korlátozások az Aspose.Slides Pythonban való használatára vonatkozóan?**
-   - A konkrét felhasználási eseteket és korlátozásokat a hivatalos dokumentációban találja.
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
+
+**Használhatom ezt a szkriptet a PowerPoint fájlok különböző verzióival?**  
+Igen, amennyiben a fájlformátum kompatibilis az Aspose.Slides-szal.
+
+**Mi van, ha a táblázatomnak nincsenek fejlécei?**  
+A szkript az első sort a pozíciója alapján fejlécként fogja beállítani.
+
+**Hogyan kezelhetek több diát táblázatokkal?**  
+Módosítsa a szkriptet úgy, hogy végigmenjen a prezentáció összes diáján.
+
+**Vannak-e korlátozások az Aspose.Slides Pythonban való használatára vonatkozóan?**  
+A konkrét felhasználási eseteket és korlátozásokat a hivatalos dokumentációban találja.
 
 ## Erőforrás
 

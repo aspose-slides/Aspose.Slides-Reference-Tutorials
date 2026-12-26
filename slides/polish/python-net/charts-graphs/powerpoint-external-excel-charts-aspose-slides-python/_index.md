@@ -140,16 +140,21 @@ Dzięki integracji Aspose.Slides for Python z przepływem pracy możesz bez wysi
 Gotowy pójść o krok dalej? Spróbuj wdrożyć te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj polecenia pip: `pip install aspose.slides`.
-2. **Czy mogę używać Aspose.Slides z innymi źródłami danych poza Excelem?**
-   - Tak, Aspose.Slides obsługuje różne formaty danych, choć ten samouczek skupia się na skoroszytach programu Excel.
-3. **Co zrobić, jeśli mój wykres nie wyświetla się prawidłowo w prezentacji?**
-   - Sprawdź dokładnie odwołania do komórek i upewnij się, że skoroszyt zewnętrzny jest dostępny w czasie wykonywania.
-4. **Jak mogę uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedzać [Strona licencyjna Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
-5. **Czy istnieją jakieś ograniczenia w korzystaniu z funkcji bezpłatnej wersji próbnej Aspose.Slides?**
-   - Bezpłatna wersja próbna może mieć pewne ograniczenia, np. możliwość umieszczania znaku wodnego w eksportowanych plikach.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj polecenia pip: `pip install aspose.slides`.
+
+**Czy mogę używać Aspose.Slides z innymi źródłami danych poza Excelem?**  
+Tak, Aspose.Slides obsługuje różne formaty danych, choć ten samouczek skupia się na skoroszytach programu Excel.
+
+**Co zrobić, jeśli mój wykres nie wyświetla się prawidłowo w prezentacji?**  
+Sprawdź dokładnie odwołania do komórek i upewnij się, że skoroszyt zewnętrzny jest dostępny w czasie wykonywania.
+
+**Jak mogę uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedzać [Strona licencyjna Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z funkcji bezpłatnej wersji próbnej Aspose.Slides?**  
+Bezpłatna wersja próbna może mieć pewne ograniczenia, np. możliwość umieszczania znaku wodnego w eksportowanych plikach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

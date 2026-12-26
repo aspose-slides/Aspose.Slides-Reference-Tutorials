@@ -192,16 +192,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie es in gr
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass mein Verzeichnispfad korrekt ist?** 
-   - Überprüfen Sie den Pfad immer, indem Sie mit `File.exists()` bevor Sie mit der Erstellung beginnen.
-2. **Kann ich in Aspose.Slides verschiedene Textformate anwenden?**
-   - Ja, verschiedene Formatierungsoptionen wie Schriftart, -größe und -farbe sind anpassbar.
-3. **Was soll ich tun, wenn meine Präsentation nicht gespeichert werden kann?**
-   - Stellen Sie sicher, dass das Verzeichnis vorhanden ist oder beschreibbar ist, und prüfen Sie, ob während des Speichervorgangs Fehler auftreten.
-4. **Wie kann ich dieses Tutorial für komplexere Präsentationen erweitern?**
-   - Experimentieren Sie mit dem Hinzufügen mehrerer Folien und Formen oder integrieren Sie Multimedia-Elemente mithilfe der umfangreichen API von Aspose.Slides.
-5. **Wo finde ich zusätzliche Ressourcen zum Erlernen von Aspose.Slides?**
-   - Besuchen Sie die offizielle Dokumentation unter [Aspose-Dokumentation](https://reference.aspose.com/slides/java/).
+**Wie stelle ich sicher, dass mein Verzeichnispfad korrekt ist?**  
+Überprüfen Sie den Pfad immer, indem Sie mit `File.exists()` bevor Sie mit der Erstellung beginnen.
+
+**Kann ich in Aspose.Slides verschiedene Textformate anwenden?**  
+Ja, verschiedene Formatierungsoptionen wie Schriftart, -größe und -farbe sind anpassbar.
+
+**Was soll ich tun, wenn meine Präsentation nicht gespeichert werden kann?**  
+Stellen Sie sicher, dass das Verzeichnis vorhanden ist oder beschreibbar ist, und prüfen Sie, ob während des Speichervorgangs Fehler auftreten.
+
+**Wie kann ich dieses Tutorial für komplexere Präsentationen erweitern?**  
+Experimentieren Sie mit dem Hinzufügen mehrerer Folien und Formen oder integrieren Sie Multimedia-Elemente mithilfe der umfangreichen API von Aspose.Slides.
+
+**Wo finde ich zusätzliche Ressourcen zum Erlernen von Aspose.Slides?**  
+Besuchen Sie die offizielle Dokumentation unter [Aspose-Dokumentation](https://reference.aspose.com/slides/java/).
 
 ## Ressourcen
 - **Dokumentation:** Ausführlicher Leitfaden entdecken

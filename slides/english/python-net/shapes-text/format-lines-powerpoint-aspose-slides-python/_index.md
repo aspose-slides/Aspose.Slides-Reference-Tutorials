@@ -188,20 +188,20 @@ Take these insights to your next presentation project and elevate its visual imp
 
 ## FAQ Section
 
-1. **How do I change the line color of a shape?**
-   - Use `shape.line_format.fill_format.solid_fill_color.color` to set your desired color.
+**How do I change the line color of a shape?**  
+Use `shape.line_format.fill_format.solid_fill_color.color` to set your desired color.
 
-2. **Can I apply different line styles to multiple shapes on a slide?**
-   - Yes, you can individually customize each shape's line format within a loop or function.
+**Can I apply different line styles to multiple shapes on a slide?**  
+Yes, you can individually customize each shape's line format within a loop or function.
 
-3. **What if my lines don't appear as expected?**
-   - Ensure that the shape has a visible outline by setting `fill_format.fill_type` and checking color settings.
+**What if my lines don't appear as expected?**  
+Ensure that the shape has a visible outline by setting `fill_format.fill_type` and checking color settings.
 
-4. **Is there a limit to how many shapes I can add to a slide?**
-   - While there is no strict limit, performance may degrade with an excessive number of complex shapes.
+**Is there a limit to how many shapes I can add to a slide?**  
+While there is no strict limit, performance may degrade with an excessive number of complex shapes.
 
-5. **How do I ensure compatibility across different PowerPoint versions?**
-   - Aspose.Slides supports various formats; check the [documentation](https://reference.aspose.com/slides/python-net/) for version-specific features.
+**How do I ensure compatibility across different PowerPoint versions?**  
+Aspose.Slides supports various formats; check the [documentation](https://reference.aspose.com/slides/python-net/) for version-specific features.
 
 ## Resources
 - **Documentation**: Explore detailed guides and API references at [Aspose Documentation](https://reference.aspose.com/slides/python-net/).

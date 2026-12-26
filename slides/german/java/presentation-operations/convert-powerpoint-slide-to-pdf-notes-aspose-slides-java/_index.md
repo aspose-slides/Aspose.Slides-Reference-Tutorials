@@ -155,20 +155,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösung noch heute in Ihren Pr
 
 ## FAQ-Bereich
 
-1. **Wie extrahiere ich mehrere Folien mit Aspose.Slides für Java?**
-   - Durchlaufen Sie die Foliensammlung und klonen Sie jede gewünschte Folie in eine neue Präsentation, bevor Sie sie speichern.
-   
-2. **Kann ich die Notenpositionen weiter anpassen?**
-   - Ja, erkunden `NotesCommentsLayoutingOptions` für weitere Anpassungen.
+**Wie extrahiere ich mehrere Folien mit Aspose.Slides für Java?**  
+Durchlaufen Sie die Foliensammlung und klonen Sie jede gewünschte Folie in eine neue Präsentation, bevor Sie sie speichern.
 
-3. **Was ist, wenn meine PDF-Ausgabe zu groß ist?**
-   - Passen Sie die Folienabmessungen an oder komprimieren Sie Bilder innerhalb der Folien.
+**Kann ich die Notenpositionen weiter anpassen?**  
+Ja, erkunden `NotesCommentsLayoutingOptions` für weitere Anpassungen.
 
-4. **Gibt es Unterstützung für andere Dateiformate?**
-   - Aspose.Slides unterstützt eine Vielzahl von Formaten; überprüfen Sie die [Dokumentation](https://reference.aspose.com/slides/java/).
+**Was ist, wenn meine PDF-Ausgabe zu groß ist?**  
+Passen Sie die Folienabmessungen an oder komprimieren Sie Bilder innerhalb der Folien.
 
-5. **Wie integriere ich diese Funktion in eine vorhandene Java-Anwendung?**
-   - Fügen Sie Aspose.Slides als Abhängigkeit hinzu und verwenden Sie ähnliche Codestrukturen innerhalb der Logik Ihres Projekts.
+**Gibt es Unterstützung für andere Dateiformate?**  
+Aspose.Slides unterstützt eine Vielzahl von Formaten; überprüfen Sie die [Dokumentation](https://reference.aspose.com/slides/java/).
+
+**Wie integriere ich diese Funktion in eine vorhandene Java-Anwendung?**  
+Fügen Sie Aspose.Slides als Abhängigkeit hinzu und verwenden Sie ähnliche Codestrukturen innerhalb der Logik Ihres Projekts.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)

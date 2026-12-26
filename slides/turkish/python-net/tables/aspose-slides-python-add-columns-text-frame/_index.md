@@ -133,16 +133,21 @@ Artık, Python için Aspose.Slides kullanarak metin çerçevelerine sütun eklem
 **Sonraki Adımlar**: Bu çözümü projelerinizden birinde uygulamayı deneyin ve Aspose.Slides'ta bulunan daha gelişmiş özelleştirme seçeneklerini keşfedin.
 
 ## SSS Bölümü
-1. **İkiden fazla sütun ekleyebilir miyim?**
-   - Evet, ayarla `column_count` istenilen sayıya.
-2. **Ya metnim iyi uymazsa?**
-   - Daha iyi uyum sağlaması için şekil boyutunu değiştirin veya yazı tipi boyutunu küçültün.
-3. **Tüm özellikler için lisansa ihtiyacım var mı?**
-   - Bazı özellikler deneme modunda kullanılabilirken, üretim amaçlı kullanım için tam lisans önerilir.
-4. **Bunu diğer Python kütüphaneleriyle entegre edebilir miyim?**
-   - Kesinlikle! Aspose.Slides diğer veri işleme ve sunum kütüphaneleriyle birlikte iyi çalışır.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/slides/11) veya yardım için kapsamlı dokümanlarına başvurun.
+
+**İkiden fazla sütun ekleyebilir miyim?**  
+Evet, ayarla `column_count` istenilen sayıya.
+
+**Ya metnim iyi uymazsa?**  
+Daha iyi uyum sağlaması için şekil boyutunu değiştirin veya yazı tipi boyutunu küçültün.
+
+**Tüm özellikler için lisansa ihtiyacım var mı?**  
+Bazı özellikler deneme modunda kullanılabilirken, üretim amaçlı kullanım için tam lisans önerilir.
+
+**Bunu diğer Python kütüphaneleriyle entegre edebilir miyim?**  
+Kesinlikle! Aspose.Slides diğer veri işleme ve sunum kütüphaneleriyle birlikte iyi çalışır.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/slides/11) veya yardım için kapsamlı dokümanlarına başvurun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/python-net/)

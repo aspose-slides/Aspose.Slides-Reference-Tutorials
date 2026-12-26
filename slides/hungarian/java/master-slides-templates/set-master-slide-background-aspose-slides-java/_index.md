@@ -147,16 +147,20 @@ Készen állsz arra, hogy magasabb szintre emeld a prezentációs készségeidet
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Robusztus függvénytár PowerPoint fájlok programozott kezeléséhez Java alkalmazásokban.
-2. **Beállíthatok háttérképet szín helyett?**
-   - Igen, az Aspose.Slides további metódusokon keresztül támogatja a képek dia hátterekként való beállítását.
-3. **Hogyan alkalmazhatom automatikusan a módosításokat az összes diára?**
-   - fő dia módosításával a módosítások automatikusan az összes kapcsolódó diára érvényesek lesznek.
-4. **Van támogatás a különböző JDK verziókhoz?**
-   - Ellenőrizze a kompatibilitást a [Aspose.Slides kiadási oldal](https://releases.aspose.com/slides/java/).
-5. **Mi van, ha hibákba ütközöm a beállítás során?**
-   - Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és az elérési utak megfelelően vannak beállítva.
+**Mi az Aspose.Slides Java-hoz?**  
+Robusztus függvénytár PowerPoint fájlok programozott kezeléséhez Java alkalmazásokban.
+
+**Beállíthatok háttérképet szín helyett?**  
+Igen, az Aspose.Slides további metódusokon keresztül támogatja a képek dia hátterekként való beállítását.
+
+**Hogyan alkalmazhatom automatikusan a módosításokat az összes diára?**  
+fő dia módosításával a módosítások automatikusan az összes kapcsolódó diára érvényesek lesznek.
+
+**Van támogatás a különböző JDK verziókhoz?**  
+Ellenőrizze a kompatibilitást a [Aspose.Slides kiadási oldal](https://releases.aspose.com/slides/java/).
+
+**Mi van, ha hibákba ütközöm a beállítás során?**  
+Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és az elérési utak megfelelően vannak beállítva.
 
 ## Erőforrás
 - **Dokumentáció:** Tudjon meg többet az Aspose.Slides funkcióiról itt: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).

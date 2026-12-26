@@ -137,20 +137,20 @@ Sperimenta le funzionalità aggiuntive offerte da Aspose.Slides, come l'unione d
 
 ## Sezione FAQ
 
-1. **Posso confrontare anche i layout delle diapositive?**
-   - Sì, puoi estendere questo approccio per confrontare i layout delle diapositive iterando `presentation.Slides` invece di `Masters`.
+**Posso confrontare anche i layout delle diapositive?**  
+Sì, puoi estendere questo approccio per confrontare i layout delle diapositive iterando `presentation.Slides` invece di `Masters`.
 
-2. **Cosa succede se le mie presentazioni sono protette da password?**
-   - Utilizzare il `LoadOptions` parametro nel `Presentation` costruttore per fornire una password.
+**Cosa succede se le mie presentazioni sono protette da password?**  
+Utilizzare il `LoadOptions` parametro nel `Presentation` costruttore per fornire una password.
 
-3. **Come faccio a gestire le differenze negli schemi di diapositiva?**
-   - Si consiglia di generare un report dettagliato che evidenzi le differenze, per una revisione manuale.
+**Come faccio a gestire le differenze negli schemi di diapositiva?**  
+Si consiglia di generare un report dettagliato che evidenzi le differenze, per una revisione manuale.
 
-4. **Aspose.Slides è gratuito?**
-   - È disponibile una versione di prova, ma per sfruttare tutte le funzionalità è necessaria una licenza.
+**Aspose.Slides è gratuito?**  
+È disponibile una versione di prova, ma per sfruttare tutte le funzionalità è necessaria una licenza.
 
-5. **Questo codice può essere adattato alle applicazioni web?**
-   - Assolutamente! Questa logica può essere integrata in ASP.NET o in altri framework web basati su .NET.
+**Questo codice può essere adattato alle applicazioni web?**  
+Assolutamente! Questa logica può essere integrata in ASP.NET o in altri framework web basati su .NET.
 
 ## Risorse
 

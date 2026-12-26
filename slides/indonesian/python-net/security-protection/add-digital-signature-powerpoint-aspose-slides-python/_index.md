@@ -150,16 +150,20 @@ Siap untuk mencobanya? Terjunlah dan mulailah mengamankan presentasi Anda hari i
 
 ## Bagian FAQ
 
-1. **Apa itu tanda tangan digital di PowerPoint?**
-   - Tanda tangan digital mengautentikasi identitas pengirim dan memastikan dokumen belum diubah.
-2. **Bagaimana cara memperoleh sertifikat digital untuk penandatanganan?**
-   - Beli dari otoritas sertifikat tepercaya atau minta dari organisasi Anda jika tersedia.
-3. **Dapatkah saya menggunakan metode ini dengan presentasi yang sudah ada?**
-   - Ya, Anda dapat memuat presentasi yang ada dan menambahkan tanda tangan seperti yang ditunjukkan.
-4. **Apakah mungkin untuk menghapus tanda tangan digital setelah ditambahkan?**
-   - Tanda tangan digital biasanya tidak dihapus tetapi dapat diverifikasi atau diperbarui dengan yang baru.
-5. **Bagaimana Aspose.Slides menangani presentasi besar?**
-   - Ia mengelola sumber daya secara efisien; namun, untuk file yang sangat besar, pertimbangkan untuk mengoptimalkan alur kerja Anda seperti yang disebutkan di bagian kinerja.
+**Apa itu tanda tangan digital di PowerPoint?**  
+Tanda tangan digital mengautentikasi identitas pengirim dan memastikan dokumen belum diubah.
+
+**Bagaimana cara memperoleh sertifikat digital untuk penandatanganan?**  
+Beli dari otoritas sertifikat tepercaya atau minta dari organisasi Anda jika tersedia.
+
+**Dapatkah saya menggunakan metode ini dengan presentasi yang sudah ada?**  
+Ya, Anda dapat memuat presentasi yang ada dan menambahkan tanda tangan seperti yang ditunjukkan.
+
+**Apakah mungkin untuk menghapus tanda tangan digital setelah ditambahkan?**  
+Tanda tangan digital biasanya tidak dihapus tetapi dapat diverifikasi atau diperbarui dengan yang baru.
+
+**Bagaimana Aspose.Slides menangani presentasi besar?**  
+Ia mengelola sumber daya secara efisien; namun, untuk file yang sangat besar, pertimbangkan untuk mengoptimalkan alur kerja Anda seperti yang disebutkan di bagian kinerja.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

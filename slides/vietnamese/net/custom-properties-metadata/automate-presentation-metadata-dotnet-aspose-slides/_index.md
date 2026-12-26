@@ -149,20 +149,20 @@ Hãy thử và xem tính năng này có thể tối ưu hóa quy trình làm vi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**
-   - Đảm bảo định dạng trình bày được hỗ trợ bằng cách kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/slides/net/).
+**Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**  
+Đảm bảo định dạng trình bày được hỗ trợ bằng cách kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/slides/net/).
 
-2. **Tôi có thể cập nhật từng slide riêng lẻ không?**
-   - Hướng dẫn này tập trung vào các thuộc tính ở cấp độ tài liệu, nhưng bạn có thể thao tác từng slide riêng lẻ bằng phương thức Aspose.Slides.
+**Tôi có thể cập nhật từng slide riêng lẻ không?**  
+Hướng dẫn này tập trung vào các thuộc tính ở cấp độ tài liệu, nhưng bạn có thể thao tác từng slide riêng lẻ bằng phương thức Aspose.Slides.
 
-3. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí cung cấp đầy đủ chức năng nhưng có thể có hình mờ đánh giá. Hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn để sử dụng cho mục đích sản xuất.
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí cung cấp đầy đủ chức năng nhưng có thể có hình mờ đánh giá. Hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn để sử dụng cho mục đích sản xuất.
 
-4. **Làm thế nào để giải quyết vấn đề cài đặt với các gói NuGet?**
-   - Đảm bảo dự án của bạn hướng tới phiên bản .NET framework tương thích và bạn có thể truy cập internet để truy cập kho lưu trữ NuGet.
+**Làm thế nào để giải quyết vấn đề cài đặt với các gói NuGet?**  
+Đảm bảo dự án của bạn hướng tới phiên bản .NET framework tương thích và bạn có thể truy cập internet để truy cập kho lưu trữ NuGet.
 
-5. **Aspose.Slides có thể được tích hợp vào các ứng dụng web không?**
-   - Có, nó có thể được sử dụng trong cả môi trường máy tính để bàn và web trong các dự án ASP.NET.
+**Aspose.Slides có thể được tích hợp vào các ứng dụng web không?**  
+Có, nó có thể được sử dụng trong cả môi trường máy tính để bàn và web trong các dự án ASP.NET.
 
 ## Tài nguyên
 

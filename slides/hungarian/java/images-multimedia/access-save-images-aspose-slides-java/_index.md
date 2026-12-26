@@ -154,16 +154,21 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be, érhetsz el és 
 A következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy ezen képkezelési képességek integrálását nagyobb projektekbe. Kísérletezzen különböző forgatókönyvekkel a megértés és az alkalmazási készségek elmélyítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Kövesd a Maven/Gradle beállítási utasításait, melyeket ebben az útmutatóban találsz.
-2. **Be tudom állítani a képminőséget a képek mentése közben?**
-   - Igen, használd a `qualityLevel` paraméterrel állítsd be a kívánt JPEG minőséget 0 és 100 között.
-3. **Mi van, ha a prezentációs fájlom nem töltődik be megfelelően?**
-   - Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy az alkalmazás rendelkezik olvasási jogosultságokkal a könyvtárhoz.
-4. **Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**
-   - Fontolja meg a memóriahasználat optimalizálását az objektumok azonnali eltávolításával és a képminőség-beállítások módosításával.
-5. **Hol találok további dokumentációt az Aspose.Slides funkcióiról?**
-   - Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért.
+
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Kövesd a Maven/Gradle beállítási utasításait, melyeket ebben az útmutatóban találsz.
+
+**Be tudom állítani a képminőséget a képek mentése közben?**  
+Igen, használd a `qualityLevel` paraméterrel állítsd be a kívánt JPEG minőséget 0 és 100 között.
+
+**Mi van, ha a prezentációs fájlom nem töltődik be megfelelően?**  
+Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy az alkalmazás rendelkezik olvasási jogosultságokkal a könyvtárhoz.
+
+**Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**  
+Fontolja meg a memóriahasználat optimalizálását az objektumok azonnali eltávolításával és a képminőség-beállítások módosításával.
+
+**Hol találok további dokumentációt az Aspose.Slides funkcióiról?**  
+Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

@@ -184,20 +184,20 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하기 위한 강력한 라이브러리입니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하기 위한 강력한 라이브러리입니다.
 
-2. **Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 임시 시험 라이센스를 구매하거나 받으세요.
+**Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 임시 시험 라이센스를 구매하거나 받으세요.
 
-3. **프레젠테이션 중에 실시간으로 글머리 기호 스타일을 변경할 수 있나요?**
-   - 동적으로 변경하려면 특정 설정이 필요하지만, 이 기능을 사용하면 다양한 스타일의 슬라이드를 미리 준비할 수 있습니다.
+**프레젠테이션 중에 실시간으로 글머리 기호 스타일을 변경할 수 있나요?**  
+동적으로 변경하려면 특정 설정이 필요하지만, 이 기능을 사용하면 다양한 스타일의 슬라이드를 미리 준비할 수 있습니다.
 
-4. **Aspose.Slides는 어떤 파일 형식을 지원하나요?**
-   - PPTX, PDF 등 다양한 형식을 지원합니다. 참조 [Aspose 문서](https://reference.aspose.com/slides/net/) 자세한 내용은.
+**Aspose.Slides는 어떤 파일 형식을 지원하나요?**  
+PPTX, PDF 등 다양한 형식을 지원합니다. 참조 [Aspose 문서](https://reference.aspose.com/slides/net/) 자세한 내용은.
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 다른 개발자와 Aspose 직원의 도움을 받으세요.
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 다른 개발자와 Aspose 직원의 도움을 받으세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/)

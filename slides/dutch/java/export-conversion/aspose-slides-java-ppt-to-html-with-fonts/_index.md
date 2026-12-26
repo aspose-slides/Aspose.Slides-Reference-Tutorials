@@ -161,16 +161,21 @@ Je hebt geleerd hoe je PowerPoint-presentaties kunt converteren naar HTML-formaa
 Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Wat zijn de voordelen van het gebruik van Aspose.Slides voor Java?**
-   - Het biedt zeer nauwkeurige conversies en uitgebreide aanpassingsopties.
-2. **Kan ik presentaties met ingesloten multimedia naar HTML converteren?**
-   - Ja, maar zorg ervoor dat uw uitvoeromgeving de mediatypen ondersteunt.
-3. **Is het mogelijk om specifieke dia's uit te sluiten tijdens de conversie?**
-   - Met Aspose.Slides hebt u controle op dia-niveau. U kunt programmatisch selecteren welke dia's u wilt opnemen of uitsluiten.
-4. **Hoe regel ik licenties voor een commercieel project?**
-   - Koop een licentie via [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy).
-5. **Wat moet ik doen als de lettertypen niet correct worden weergegeven in de HTML-uitvoer?**
-   - Controleer de lijst met uitsluitingen voor lettertypen en ga na of de benodigde lettertypen op uw systeem zijn geïnstalleerd.
+
+**Wat zijn de voordelen van het gebruik van Aspose.Slides voor Java?**  
+Het biedt zeer nauwkeurige conversies en uitgebreide aanpassingsopties.
+
+**Kan ik presentaties met ingesloten multimedia naar HTML converteren?**  
+Ja, maar zorg ervoor dat uw uitvoeromgeving de mediatypen ondersteunt.
+
+**Is het mogelijk om specifieke dia's uit te sluiten tijdens de conversie?**  
+Met Aspose.Slides hebt u controle op dia-niveau. U kunt programmatisch selecteren welke dia's u wilt opnemen of uitsluiten.
+
+**Hoe regel ik licenties voor een commercieel project?**  
+Koop een licentie via [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy).
+
+**Wat moet ik doen als de lettertypen niet correct worden weergegeven in de HTML-uitvoer?**  
+Controleer de lijst met uitsluitingen voor lettertypen en ga na of de benodigde lettertypen op uw systeem zijn geïnstalleerd.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/).

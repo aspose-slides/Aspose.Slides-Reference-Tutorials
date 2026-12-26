@@ -98,16 +98,22 @@ Este tutorial explicou como salvar apresentações em PDF e gerenciar estilos de
 - Investigue possibilidades de integração para automatizar tarefas relacionadas à apresentação.
 Pronto para implementar esta solução? Experimente em seus projetos hoje mesmo!
 ## Seção de perguntas frequentes
-1. **O que é rasterização na conversão de PDF?**
-   - A rasterização converte texto em imagens, garantindo que fontes não suportadas sejam exibidas corretamente.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, um teste gratuito está disponível para testar funcionalidades básicas.
-3. **Como lidar com apresentações grandes com o Aspose.Slides?**
-   - Otimize o conteúdo e gerencie a memória com eficiência.
-4. **Onde posso encontrar mais recursos no Aspose.Slides para .NET?**
-   - Visite o [documentação](https://reference.aspose.com/slides/net/) para obter orientações detalhadas.
-5. **E se minha conversão de PDF falhar?**
-   - Verifique problemas comuns, como fontes ausentes ou permissões insuficientes, e consulte as dicas de solução de problemas fornecidas neste guia.
+
+**O que é rasterização na conversão de PDF?**  
+A rasterização converte texto em imagens, garantindo que fontes não suportadas sejam exibidas corretamente.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, um teste gratuito está disponível para testar funcionalidades básicas.
+
+**Como lidar com apresentações grandes com o Aspose.Slides?**  
+Otimize o conteúdo e gerencie a memória com eficiência.
+
+**Onde posso encontrar mais recursos no Aspose.Slides para .NET?**  
+Visite o [documentação](https://reference.aspose.com/slides/net/) para obter orientações detalhadas.
+
+**E se minha conversão de PDF falhar?**  
+Verifique problemas comuns, como fontes ausentes ou permissões insuficientes, e consulte as dicas de solução de problemas fornecidas neste guia.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Download**: [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/net/)

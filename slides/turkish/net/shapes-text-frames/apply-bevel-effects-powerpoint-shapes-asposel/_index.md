@@ -162,16 +162,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint'te şekillere eğim e
 - Daha fazla özelleştirme seçeneği için Aspose.Slides'ın ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Herhangi bir şekle eğim efekti uygulayabilir miyim?**
-   Evet, Aspose.Slides tarafından desteklenen şekillerin çoğuna eğim efektleri uygulayabilirsiniz.
-2. **Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**
-   .NET Framework veya Core'a ve Visual Studio gibi uyumlu bir IDE'ye ihtiyacınız var.
-3. **Aspose.Slides için lisansları nasıl yönetebilirim?**
-   Lisansınızı şu şekilde yönetin: [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) veya sitelerinden tam sürümünü satın alabilirsiniz.
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   Evet, ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
-5. **Aspose.Slides diğer sistemlerle entegre edilebilir mi?**
-   Evet, işlevselliği artırmak için çeşitli .NET uygulamaları ve hizmetleriyle birlikte kullanılabilir.
+
+**Herhangi bir şekle eğim efekti uygulayabilir miyim?**  
+Evet, Aspose.Slides tarafından desteklenen şekillerin çoğuna eğim efektleri uygulayabilirsiniz.
+
+**Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework veya Core'a ve Visual Studio gibi uyumlu bir IDE'ye ihtiyacınız var.
+
+**Aspose.Slides için lisansları nasıl yönetebilirim?**  
+Lisansınızı şu şekilde yönetin: [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) veya sitelerinden tam sürümünü satın alabilirsiniz.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
+
+**Aspose.Slides diğer sistemlerle entegre edilebilir mi?**  
+Evet, işlevselliği artırmak için çeşitli .NET uygulamaları ve hizmetleriyle birlikte kullanılabilir.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/net/).

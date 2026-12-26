@@ -152,20 +152,21 @@ This tutorial covered removing notes from all slides using Aspose.Slides for .NE
 Ready to try it out? Implement the solution in your next project for improved efficiency!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   - It's a library that allows you to manipulate PowerPoint presentations programmatically, offering functionalities like note removal.
 
-2. **Can I use this feature with large presentations?**
-   - Yes, but be mindful of memory usage and consider processing slides in batches if necessary.
+**What is Aspose.Slides for .NET?**  
+It's a library that allows you to manipulate PowerPoint presentations programmatically, offering functionalities like note removal.
 
-3. **How do I handle errors when notes don't exist on some slides?**
-   - The code checks for the existence of notes before attempting removal to prevent exceptions.
+**Can I use this feature with large presentations?**  
+Yes, but be mindful of memory usage and consider processing slides in batches if necessary.
 
-4. **Where can I find more information about Aspose.Slides .NET?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and API references.
+**How do I handle errors when notes don't exist on some slides?**  
+The code checks for the existence of notes before attempting removal to prevent exceptions.
 
-5. **How do I get support if I encounter issues?**
-   - For help, check the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) or consult the documentation.
+**Where can I find more information about Aspose.Slides .NET?**  
+Visit [Aspose Documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and API references.
+
+**How do I get support if I encounter issues?**  
+For help, check the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) or consult the documentation.
 
 ## Resources
 - **Documentation**: Explore detailed features at [Aspose Documentation](https://reference.aspose.com/slides/net/).

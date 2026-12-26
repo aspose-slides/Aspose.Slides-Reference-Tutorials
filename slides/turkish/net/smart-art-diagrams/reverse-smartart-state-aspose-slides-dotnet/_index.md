@@ -140,20 +140,20 @@ Sonraki adımlar? Diğer SmartArt manipülasyonlarını keşfetmeyi veya Aspose.
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint dosyalarını programlı olarak oluşturmak ve düzenlemek için bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint dosyalarını programlı olarak oluşturmak ve düzenlemek için bir kütüphane.
 
-2. **Herhangi bir SmartArt düzen türünün durumunu tersine çevirebilir miyim?**
-   - Evet, seçtiğiniz düzen yön değiştirmeyi desteklediği sürece.
+**Herhangi bir SmartArt düzen türünün durumunu tersine çevirebilir miyim?**  
+Evet, seçtiğiniz düzen yön değiştirmeyi desteklediği sürece.
 
-3. **Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**
-   - Çözümler ve destek için resmi dokümanları veya forumları inceleyin.
+**Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**  
+Çözümler ve destek için resmi dokümanları veya forumları inceleyin.
 
-4. **Slayt başına SmartArt grafiklerinin sayısında bir sınır var mı?**
-   - Özellikle değil, ancak performans genel içerik karmaşıklığına bağlı olarak değişebilir.
+**Slayt başına SmartArt grafiklerinin sayısında bir sınır var mı?**  
+Özellikle değil, ancak performans genel içerik karmaşıklığına bağlı olarak değişebilir.
 
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgi edinmenin en iyi yolu nedir?**
-   - Keşfedin [resmi belgeler](https://reference.aspose.com/slides/net/) ve örnek projelerle deneyler yapın.
+**Aspose.Slides özellikleri hakkında daha fazla bilgi edinmenin en iyi yolu nedir?**  
+Keşfedin [resmi belgeler](https://reference.aspose.com/slides/net/) ve örnek projelerle deneyler yapın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

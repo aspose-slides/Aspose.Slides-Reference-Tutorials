@@ -129,20 +129,20 @@ Gotowy, aby wypróbować wdrożenie tego rozwiązania w swoich projektach? Zanur
 
 ## Sekcja FAQ
 
-1. **Jakie typy wykresów są dostępne w Aspose.Slides Python?**
-   - Można używać różnych typów wykresów, takich jak wykresy słupkowe, kołowe, liniowe i warstwowe.
+**Jakie typy wykresów są dostępne w Aspose.Slides Python?**  
+Można używać różnych typów wykresów, takich jak wykresy słupkowe, kołowe, liniowe i warstwowe.
 
-2. **Czy mogę dostosować wygląd wykresów w Aspose.Slides?**
-   - Tak, rozbudowane opcje dostosowywania pozwalają na modyfikowanie kolorów, czcionek i etykiet danych.
+**Czy mogę dostosować wygląd wykresów w Aspose.Slides?**  
+Tak, rozbudowane opcje dostosowywania pozwalają na modyfikowanie kolorów, czcionek i etykiet danych.
 
-3. **Czy liczba slajdów i wykresów, które mogę dodać za pomocą Aspose.Slides Python, jest ograniczona?**
-   - Nie narzucono żadnych konkretnych ograniczeń, jednak wydajność może się różnić w zależności od zasobów systemowych.
+**Czy liczba slajdów i wykresów, które mogę dodać za pomocą Aspose.Slides Python, jest ograniczona?**  
+Nie narzucono żadnych konkretnych ograniczeń, jednak wydajność może się różnić w zależności od zasobów systemowych.
 
-4. **Jak rozwiązywać problemy z renderowaniem wykresów w Aspose.Slides?**
-   - Sprawdź dostępność aktualizacji interfejsu API i upewnij się, że dane wejściowe mają prawidłowy format.
+**Jak rozwiązywać problemy z renderowaniem wykresów w Aspose.Slides?**  
+Sprawdź dostępność aktualizacji interfejsu API i upewnij się, że dane wejściowe mają prawidłowy format.
 
-5. **Co zrobić, jeśli moja prezentacja musi zawierać oprócz wykresów elementy interaktywne?**
-   - Aspose.Slides obsługuje różnorodne integracje multimedialne, w tym hiperłącza i animacje.
+**Co zrobić, jeśli moja prezentacja musi zawierać oprócz wykresów elementy interaktywne?**  
+Aspose.Slides obsługuje różnorodne integracje multimedialne, w tym hiperłącza i animacje.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

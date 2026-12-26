@@ -134,16 +134,21 @@ Neste tutorial, exploramos como acessar propriedades de apresentação integrada
 - Explore outros recursos do Aspose.Slides para aprimorar ainda mais suas apresentações programaticamente.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores gerenciar arquivos do PowerPoint em aplicativos .NET, incluindo criação, edição e conversão de apresentações.
-2. **Como começar a usar o Aspose.Slides para .NET?**
-   - Instale a biblioteca por meio do Gerenciador de Pacotes NuGet ou usando os comandos .NET CLI fornecidos acima.
-3. **Posso acessar propriedades personalizadas em arquivos PPTX?**
-   - Sim, o Aspose.Slides suporta acesso a propriedades de documentos integradas e personalizadas.
-4. **Quais são alguns casos de uso comuns para acessar propriedades de apresentação?**
-   - Use-o para rastreamento de versões de documentos, análise de metadados ou integração com outros sistemas empresariais.
-5. **Há alguma limitação para o teste gratuito do Aspose.Slides?**
-   - O teste gratuito permite que você teste recursos, mas pode ter restrições de uso, como marcas d'água nos arquivos de saída.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca que permite aos desenvolvedores gerenciar arquivos do PowerPoint em aplicativos .NET, incluindo criação, edição e conversão de apresentações.
+
+**Como começar a usar o Aspose.Slides para .NET?**  
+Instale a biblioteca por meio do Gerenciador de Pacotes NuGet ou usando os comandos .NET CLI fornecidos acima.
+
+**Posso acessar propriedades personalizadas em arquivos PPTX?**  
+Sim, o Aspose.Slides suporta acesso a propriedades de documentos integradas e personalizadas.
+
+**Quais são alguns casos de uso comuns para acessar propriedades de apresentação?**  
+Use-o para rastreamento de versões de documentos, análise de metadados ou integração com outros sistemas empresariais.
+
+**Há alguma limitação para o teste gratuito do Aspose.Slides?**  
+O teste gratuito permite que você teste recursos, mas pode ter restrições de uso, como marcas d'água nos arquivos de saída.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

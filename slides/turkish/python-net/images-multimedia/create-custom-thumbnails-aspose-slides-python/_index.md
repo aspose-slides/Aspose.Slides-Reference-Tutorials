@@ -107,16 +107,21 @@ Artık Python için Aspose.Slides kullanarak özel boyutlu küçük resimlerin n
 Bu çözümü gerçek dünyadaki bir senaryoya uygulamayı deneyin veya bir sunumdaki tüm slaytlar için küçük resimler oluşturacak şekilde genişletin.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
-3. **Küçük resim oluşturma sırasında oluşan hataları nasıl çözebilirim?**
-   - Yollarınızın ve boyutlarınızın doğru şekilde ayarlandığından emin olun ve dosya erişim izinleri gibi yaygın sorunları kontrol edin.
-4. **JPEG dışındaki formatlarda küçük resim oluşturmak mümkün müdür?**
-   - Aspose.Slides birden fazla resim formatını destekler; daha fazla ayrıntı için belgelere bakın.
-5. **Tüm slaytlar için küçük resim oluşturmayı otomatikleştirebilir miyim?**
-   - Kesinlikle, tekrarla `pres.slides` her slaydı işlemek için.
+
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+
+**Küçük resim oluşturma sırasında oluşan hataları nasıl çözebilirim?**  
+Yollarınızın ve boyutlarınızın doğru şekilde ayarlandığından emin olun ve dosya erişim izinleri gibi yaygın sorunları kontrol edin.
+
+**JPEG dışındaki formatlarda küçük resim oluşturmak mümkün müdür?**  
+Aspose.Slides birden fazla resim formatını destekler; daha fazla ayrıntı için belgelere bakın.
+
+**Tüm slaytlar için küçük resim oluşturmayı otomatikleştirebilir miyim?**  
+Kesinlikle, tekrarla `pres.slides` her slaydı işlemek için.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -125,16 +125,20 @@ Jelajahi lebih jauh dengan mengintegrasikan Aspose.Slides dengan sistem lain ata
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka yang tangguh untuk memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**
-   - Pertimbangkan untuk memproses slide secara batch dan mengoptimalkan kode Anda untuk manajemen memori.
-3. **Bisakah saya menyesuaikan format slide secara otomatis?**
-   - Ya, Anda dapat menyesuaikan format isi dan garis secara terprogram untuk memenuhi spesifikasi desain.
-4. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan masyarakat dan resmi.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides dengan Python?**
-   - Jelajahi dokumentasi lengkap di [Situs referensi Aspose](https://reference.aspose.com/slides/python-net/).
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka yang tangguh untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**  
+Pertimbangkan untuk memproses slide secara batch dan mengoptimalkan kode Anda untuk manajemen memori.
+
+**Bisakah saya menyesuaikan format slide secara otomatis?**  
+Ya, Anda dapat menyesuaikan format isi dan garis secara terprogram untuk memenuhi spesifikasi desain.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan masyarakat dan resmi.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides dengan Python?**  
+Jelajahi dokumentasi lengkap di [Situs referensi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Slides untuk Python](https://reference.aspose.com/slides/python-net/)

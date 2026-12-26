@@ -148,20 +148,20 @@ Sunum yeteneklerinizi daha da geliştirmek için Aspose.Slides kitaplığındaki
 
 ## SSS Bölümü
 
-1. **Ana slaytlar nelerdir?**
-   - Ana slaytlar, bir PowerPoint sunumunda kullanılan tasarımı ve düzeni tanımlayan şablonlar görevi görür.
+**Ana slaytlar nelerdir?**  
+Ana slaytlar, bir PowerPoint sunumunda kullanılan tasarımı ve düzeni tanımlayan şablonlar görevi görür.
 
-2. **Aspose.Slides için lisans başvurusunu nasıl yapabilirim?**
-   - Satın aldığınız veya deneme lisans dosyanızı uygulamak için "Aspose.Slides'ı .NET İçin Ayarlama" bölümünde özetlenen adımları izleyin.
+**Aspose.Slides için lisans başvurusunu nasıl yapabilirim?**  
+Satın aldığınız veya deneme lisans dosyanızı uygulamak için "Aspose.Slides'ı .NET İçin Ayarlama" bölümünde özetlenen adımları izleyin.
 
-3. **Bu optimizasyon yükleme sürelerini iyileştirebilir mi?**
-   - Evet, kullanılmayan içeriklerin kaldırılması dosya boyutunu küçültür ve sunumlar sırasında daha hızlı yükleme sürelerine yol açabilir.
+**Bu optimizasyon yükleme sürelerini iyileştirebilir mi?**  
+Evet, kullanılmayan içeriklerin kaldırılması dosya boyutunu küçültür ve sunumlar sırasında daha hızlı yükleme sürelerine yol açabilir.
 
-4. **Ana slaytları otomatik olarak kaldırmak güvenli midir?**
-   - Aspose.Slides yalnızca gerçekten kullanılmayan ana slaytların kaldırılmasını sağlayarak sunumunuzun bütünlüğünü korur.
+**Ana slaytları otomatik olarak kaldırmak güvenli midir?**  
+Aspose.Slides yalnızca gerçekten kullanılmayan ana slaytların kaldırılmasını sağlayarak sunumunuzun bütünlüğünü korur.
 
-5. **Çok sayıda slayttan oluşan büyük sunumları nasıl yönetebilirim?**
-   - Kaynak kullanımını etkili bir şekilde yönetmek için büyük sunumları daha küçük parçalara bölmeyi veya kademeli olarak iyileştirmeyi düşünün.
+**Çok sayıda slayttan oluşan büyük sunumları nasıl yönetebilirim?**  
+Kaynak kullanımını etkili bir şekilde yönetmek için büyük sunumları daha küçük parçalara bölmeyi veya kademeli olarak iyileştirmeyi düşünün.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

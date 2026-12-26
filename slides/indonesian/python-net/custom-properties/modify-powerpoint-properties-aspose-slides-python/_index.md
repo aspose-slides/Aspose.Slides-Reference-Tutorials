@@ -126,16 +126,20 @@ Jelajahi fitur tambahan Aspose.Slides seperti manipulasi slide atau konversi pre
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides`.
-2. **Bisakah saya mengubah properti tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh.
-3. **Properti apa yang dapat saya modifikasi menggunakan Aspose.Slides?**
-   - Anda dapat memodifikasi penulis, judul, subjek, komentar, dan manajer antara lain.
-4. **Apakah ada batasan jumlah presentasi yang dapat saya proses?**
-   - Tidak ada batasan yang melekat, tetapi perlu diperhatikan sumber daya sistem untuk batch yang besar.
-5. **Bagaimana cara memecahkan masalah dengan Aspose.Slides?**
-   - Periksa jalur, pastikan lisensi yang valid, dan konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides`.
+
+**Bisakah saya mengubah properti tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh.
+
+**Properti apa yang dapat saya modifikasi menggunakan Aspose.Slides?**  
+Anda dapat memodifikasi penulis, judul, subjek, komentar, dan manajer antara lain.
+
+**Apakah ada batasan jumlah presentasi yang dapat saya proses?**  
+Tidak ada batasan yang melekat, tetapi perlu diperhatikan sumber daya sistem untuk batch yang besar.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.Slides?**  
+Periksa jalur, pastikan lisensi yang valid, dan konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

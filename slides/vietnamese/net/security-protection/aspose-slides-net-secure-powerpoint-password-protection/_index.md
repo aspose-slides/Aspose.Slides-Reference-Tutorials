@@ -125,16 +125,21 @@ Bảo mật bài thuyết trình của bạn bằng bảo vệ mật khẩu bằ
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của việc bảo vệ bằng mật khẩu trong bài thuyết trình là gì?**
-   - Để bảo vệ thông tin nhạy cảm khỏi sự truy cập trái phép.
-2. **Làm thế nào tôi có thể tùy chỉnh quy trình mã hóa bằng Aspose.Slides cho .NET?**
-   - Bạn có thể thiết lập các mức độ bảo vệ khác nhau và quản lý quyền bằng các phương pháp bổ sung do `ProtectionManager`.
-3. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách sau khi đặt mật khẩu?**
-   - Kiểm tra lại đường dẫn tệp, đảm bảo tất cả các đối tượng được khởi tạo đúng cách và xác minh cú pháp phương thức mã hóa.
-4. **Tôi có thể sử dụng Aspose.Slides cho .NET để giải mã bản trình bày được bảo vệ không?**
-   - Có, bằng cách cung cấp mật khẩu chính xác, bạn có thể mở và sửa đổi các tệp được mã hóa khi cần.
-5. **Có bất kỳ hạn chế nào khi sử dụng Aspose.Slides cho .NET về kích thước hoặc định dạng tệp không?**
-   - Mặc dù Aspose.Slides hỗ trợ nhiều định dạng khác nhau, nhưng các tệp cực lớn có thể yêu cầu nhiều sức mạnh xử lý hơn. Luôn đảm bảo môi trường của bạn có đủ tài nguyên.
+
+**Công dụng chính của việc bảo vệ bằng mật khẩu trong bài thuyết trình là gì?**  
+Để bảo vệ thông tin nhạy cảm khỏi sự truy cập trái phép.
+
+**Làm thế nào tôi có thể tùy chỉnh quy trình mã hóa bằng Aspose.Slides cho .NET?**  
+Bạn có thể thiết lập các mức độ bảo vệ khác nhau và quản lý quyền bằng các phương pháp bổ sung do `ProtectionManager`.
+
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách sau khi đặt mật khẩu?**  
+Kiểm tra lại đường dẫn tệp, đảm bảo tất cả các đối tượng được khởi tạo đúng cách và xác minh cú pháp phương thức mã hóa.
+
+**Tôi có thể sử dụng Aspose.Slides cho .NET để giải mã bản trình bày được bảo vệ không?**  
+Có, bằng cách cung cấp mật khẩu chính xác, bạn có thể mở và sửa đổi các tệp được mã hóa khi cần.
+
+**Có bất kỳ hạn chế nào khi sử dụng Aspose.Slides cho .NET về kích thước hoặc định dạng tệp không?**  
+Mặc dù Aspose.Slides hỗ trợ nhiều định dạng khác nhau, nhưng các tệp cực lớn có thể yêu cầu nhiều sức mạnh xử lý hơn. Luôn đảm bảo môi trường của bạn có đủ tài nguyên.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/)

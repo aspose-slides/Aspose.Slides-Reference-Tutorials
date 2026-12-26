@@ -135,16 +135,20 @@ Ora hai imparato come eliminare in modo efficiente le aree ritagliate delle imma
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Una libreria completa per la gestione programmatica dei file PowerPoint nelle applicazioni .NET.
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, puoi scaricare una versione di prova gratuita per testarne le funzionalità, ma i file di output conterranno filigrane.
-3. **Come faccio a rimuovere una filigrana dalla mia presentazione?**
-   - Acquista o ottieni una licenza temporanea per uso commerciale che rimuova le filigrane.
-4. **Aspose.Slides è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta varie versioni di .NET; per i dettagli, consultare la documentazione ufficiale.
-5. **Cosa dovrei fare se `DeletePictureCroppedAreas` restituisce null?**
-   - Assicurati che la forma sia valida `IPictureFrame` e che ci sono aree ritagliate da rimuovere.
+**Che cos'è Aspose.Slides per .NET?**  
+Una libreria completa per la gestione programmatica dei file PowerPoint nelle applicazioni .NET.
+
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, puoi scaricare una versione di prova gratuita per testarne le funzionalità, ma i file di output conterranno filigrane.
+
+**Come faccio a rimuovere una filigrana dalla mia presentazione?**  
+Acquista o ottieni una licenza temporanea per uso commerciale che rimuova le filigrane.
+
+**Aspose.Slides è compatibile con tutte le versioni di .NET?**  
+Sì, supporta varie versioni di .NET; per i dettagli, consultare la documentazione ufficiale.
+
+**Cosa dovrei fare se `DeletePictureCroppedAreas` restituisce null?**  
+Assicurati che la forma sia valida `IPictureFrame` e che ci sono aree ritagliate da rimuovere.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

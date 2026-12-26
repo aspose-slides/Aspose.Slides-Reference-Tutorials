@@ -136,16 +136,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java ein gr
 
 ## FAQ-Bereich
 
-1. **Was ist ein Blob-Bild?**
-   - Ein „Blob“ ist ein großes Binärobjekt, das häufig zum Speichern großer Dateien wie Bilder verwendet wird.
-2. **Kann ich mehrere Bilder gleichzeitig hinzufügen?**
-   - Ja, iterieren Sie über mehrere Dateipfade und wiederholen Sie den Hinzufügungsprozess für jedes Bild.
-3. **Wie gehe ich mit Ausnahmen beim Hinzufügen von Bildern um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen während Dateivorgängen zu verwalten.
-4. **Gibt es eine Möglichkeit, die Speichernutzung weiter zu optimieren?**
-   - Über die Verwendung hinaus `KeepLocked`, sollten Sie die Bilder vor dem Einbetten komprimieren.
-5. **Was kann ich tun, wenn das Bild in der Präsentation nicht richtig angezeigt wird?**
-   - Überprüfen Sie den Pfad und stellen Sie sicher, dass auf das Bild zugegriffen werden kann. Suchen Sie nach Fehlern beim Lesen der Datei.
+**Was ist ein Blob-Bild?**  
+Ein „Blob“ ist ein großes Binärobjekt, das häufig zum Speichern großer Dateien wie Bilder verwendet wird.
+
+**Kann ich mehrere Bilder gleichzeitig hinzufügen?**  
+Ja, iterieren Sie über mehrere Dateipfade und wiederholen Sie den Hinzufügungsprozess für jedes Bild.
+
+**Wie gehe ich mit Ausnahmen beim Hinzufügen von Bildern um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen während Dateivorgängen zu verwalten.
+
+**Gibt es eine Möglichkeit, die Speichernutzung weiter zu optimieren?**  
+Über die Verwendung hinaus `KeepLocked`, sollten Sie die Bilder vor dem Einbetten komprimieren.
+
+**Was kann ich tun, wenn das Bild in der Präsentation nicht richtig angezeigt wird?**  
+Überprüfen Sie den Pfad und stellen Sie sicher, dass auf das Bild zugegriffen werden kann. Suchen Sie nach Fehlern beim Lesen der Datei.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

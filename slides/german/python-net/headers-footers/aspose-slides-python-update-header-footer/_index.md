@@ -134,16 +134,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Aktualisierung von Kopf- und 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides?**
-   - Verwenden `pip install aspose.slides` für eine schnelle Installation.
-2. **Kann ich dieses Tool verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
-3. **Welche Formate unterstützt Aspose.Slides?**
-   - Es unterstützt verschiedene Präsentationsdateiformate, einschließlich PPT und PPTX.
-4. **Wie aktualisiere ich den Fußzeilentext nur für bestimmte Folien?**
-   - Ändern Sie die `set_all_footers_text` Methodenlogik zum Ansprechen bestimmter Folien.
-5. **Wo finde ich ausführlichere Dokumentation zu Aspose.Slides?**
-   - Besuchen [Asposes Dokumentationsseite](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und API-Referenzen.
+**Wie installiere ich Aspose.Slides?**  
+Verwenden `pip install aspose.slides` für eine schnelle Installation.
+
+**Kann ich dieses Tool verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+
+**Welche Formate unterstützt Aspose.Slides?**  
+Es unterstützt verschiedene Präsentationsdateiformate, einschließlich PPT und PPTX.
+
+**Wie aktualisiere ich den Fußzeilentext nur für bestimmte Folien?**  
+Ändern Sie die `set_all_footers_text` Methodenlogik zum Ansprechen bestimmter Folien.
+
+**Wo finde ich ausführlichere Dokumentation zu Aspose.Slides?**  
+Besuchen [Asposes Dokumentationsseite](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

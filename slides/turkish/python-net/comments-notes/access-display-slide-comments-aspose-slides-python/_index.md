@@ -148,20 +148,20 @@ Sunumlarınızı otomatik geri bildirim toplama özelliğiyle geliştirmek için
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?** 
-   Kullanmak `pip install aspose.slides` terminalinizde veya komut isteminizde.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` terminalinizde veya komut isteminizde.
 
-2. **Sunumumda herhangi bir yorum yoksa ne olur?**
-   Komut dosyası çıktı üretmeyecektir, bu nedenle çalıştırmadan önce PowerPoint dosyasının yorumlar içerdiğinden emin olun.
+**Sunumumda herhangi bir yorum yoksa ne olur?**  
+Komut dosyası çıktı üretmeyecektir, bu nedenle çalıştırmadan önce PowerPoint dosyasının yorumlar içerdiğinden emin olun.
 
-3. **Microsoft PowerPoint'in farklı sürümlerinde oluşturulmuş sunumlarda bu özelliği kullanabilir miyim?**
-   Evet, Aspose.Slides çeşitli PowerPoint formatlarını destekler: `.ppt`, `.pptx`ve daha fazlası.
+**Microsoft PowerPoint'in farklı sürümlerinde oluşturulmuş sunumlarda bu özelliği kullanabilir miyim?**  
+Evet, Aspose.Slides çeşitli PowerPoint formatlarını destekler: `.ppt`, `.pptx`ve daha fazlası.
 
-4. **İşlenebilecek slayt veya yorum sayısında bir sınırlama var mı?**
-   Aspose.Slides sağlam bir araç olsa da, performansı çok büyük dosyalarda farklılık gösterebilir; bu gibi durumlarda dosya işlemeyi optimize etmeyi düşünün.
+**İşlenebilecek slayt veya yorum sayısında bir sınırlama var mı?**  
+Aspose.Slides sağlam bir araç olsa da, performansı çok büyük dosyalarda farklılık gösterebilir; bu gibi durumlarda dosya işlemeyi optimize etmeyi düşünün.
 
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   Keşfetmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) ve aşağıda listelenen diğer kaynaklar.
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Keşfetmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) ve aşağıda listelenen diğer kaynaklar.
 
 ## Kaynaklar
 

@@ -127,16 +127,21 @@ Experimente ainda mais explorando outros tipos de layout e personalizando a apar
 Que tal tentar implementar essas técnicas na sua próxima apresentação? Compartilhe seus resultados ou quaisquer desafios que encontrar — adoraríamos saber sua opinião!
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre os layouts BasicBlockList e BasicProcess?**
-   - `BasicBlockList` é ideal para marcadores simples, enquanto `BasicProcess` se adapta a processos passo a passo.
-2. **Posso alterar as cores do SmartArt usando o Aspose.Slides?**
-   - Sim, você pode personalizar as cores por meio das propriedades do objeto SmartArt.
-3. **Como posso garantir um desempenho ideal ao trabalhar com apresentações grandes?**
-   - Descarte objetos corretamente e monitore o uso da memória para manter a eficiência.
-4. **É necessária uma licença para todos os usos do Aspose.Slides?**
-   - Uma licença temporária ou completa é necessária para uso comercial não experimental.
-5. **Quais opções de suporte estão disponíveis se eu tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para apoio comunitário e oficial.
+
+**Qual é a diferença entre os layouts BasicBlockList e BasicProcess?**  
+`BasicBlockList` é ideal para marcadores simples, enquanto `BasicProcess` se adapta a processos passo a passo.
+
+**Posso alterar as cores do SmartArt usando o Aspose.Slides?**  
+Sim, você pode personalizar as cores por meio das propriedades do objeto SmartArt.
+
+**Como posso garantir um desempenho ideal ao trabalhar com apresentações grandes?**  
+Descarte objetos corretamente e monitore o uso da memória para manter a eficiência.
+
+**É necessária uma licença para todos os usos do Aspose.Slides?**  
+Uma licença temporária ou completa é necessária para uso comercial não experimental.
+
+**Quais opções de suporte estão disponíveis se eu tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para apoio comunitário e oficial.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/slides/net/

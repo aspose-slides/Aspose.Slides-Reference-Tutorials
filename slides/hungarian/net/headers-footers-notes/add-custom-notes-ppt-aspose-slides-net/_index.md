@@ -102,16 +102,22 @@ Az Aspose.Slides .NET-hez való használatakor vegye figyelembe az alábbi optim
 Megtanultad, hogyan adhatsz hozzá egyéni jegyzeteket PowerPoint diákhoz az Aspose.Slides for .NET segítségével. Ez a funkció fokozza a prezentációid mélységét és interaktivitását. Fedezz fel más funkciókat is, vagy integráld őket nagyobb projektekbe.
 **Következő lépések**: Implementáld ezeket a funkciókat egy meglévő projektben, vagy hozz létre egy új prezentációt az egyéni jegyzetek hozzáadásának gyakorlásához.
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Optimalizáljon úgy, hogy csak a szükséges diákat vagy szakaszokat tölti be, és hatékonyan kezeli az erőforrásokat.
-3. **Testreszabhatom az Aspose.Slides segítségével hozzáadott jegyzetek stílusát?**
-   - Igen, módosíthatja a szöveg formázását és elrendezését a `NotesTextFrame`.
-4. **Lehetséges programozottan jegyzeteket hozzáadni a PowerPoint megnyitása nélkül?**
-   - Abszolút! Az Aspose.Slides lehetővé teszi a prezentációk teljes körű kezelését kódon keresztül.
-5. **Hogyan oldhatom meg a licencelési problémákat az Aspose.Slides használatakor?**
-   - Ellenőrizd a licencfájl beállításait, és győződj meg róla, hogy helyesen hivatkoznak rá az alkalmazásban.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Optimalizáljon úgy, hogy csak a szükséges diákat vagy szakaszokat tölti be, és hatékonyan kezeli az erőforrásokat.
+
+**Testreszabhatom az Aspose.Slides segítségével hozzáadott jegyzetek stílusát?**  
+Igen, módosíthatja a szöveg formázását és elrendezését a `NotesTextFrame`.
+
+**Lehetséges programozottan jegyzeteket hozzáadni a PowerPoint megnyitása nélkül?**  
+Abszolút! Az Aspose.Slides lehetővé teszi a prezentációk teljes körű kezelését kódon keresztül.
+
+**Hogyan oldhatom meg a licencelési problémákat az Aspose.Slides használatakor?**  
+Ellenőrizd a licencfájl beállításait, és győződj meg róla, hogy helyesen hivatkoznak rá az alkalmazásban.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/net/)

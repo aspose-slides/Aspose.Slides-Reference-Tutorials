@@ -180,20 +180,20 @@ tym samouczku sprawdziliśmy, jak tworzyć i konfigurować slajdy za pomocą Asp
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z pewnymi ograniczeniami w trybie oceny.
-   
-2. **Jak skutecznie prowadzić duże prezentacje?**
-   - Należy rozważyć optymalizację wykorzystania pamięci i wykorzystanie technik przetwarzania wsadowego.
-   
-3. **Czy można eksportować slajdy do innych formatów?**
-   - Oczywiście! Aspose.Slides obsługuje wiele formatów eksportu, w tym PDF i obrazy.
-   
-4. **Czy mogę dostosować znaki punktorów w swoim tekście?**
-   - Tak, możesz ustawić własne symbole punktorów za pomocą `Bullet.Char` nieruchomość.
-   
-5. **Jakie typowe problemy występują przy rozpoczynaniu pracy z Aspose.Slides?**
-   - Sprawdź, czy wszystkie zależności zostały prawidłowo zainstalowane, a licencje poprawnie skonfigurowane.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z pewnymi ograniczeniami w trybie oceny.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Należy rozważyć optymalizację wykorzystania pamięci i wykorzystanie technik przetwarzania wsadowego.
+
+**Czy można eksportować slajdy do innych formatów?**  
+Oczywiście! Aspose.Slides obsługuje wiele formatów eksportu, w tym PDF i obrazy.
+
+**Czy mogę dostosować znaki punktorów w swoim tekście?**  
+Tak, możesz ustawić własne symbole punktorów za pomocą `Bullet.Char` nieruchomość.
+
+**Jakie typowe problemy występują przy rozpoczynaniu pracy z Aspose.Slides?**  
+Sprawdź, czy wszystkie zależności zostały prawidłowo zainstalowane, a licencje poprawnie skonfigurowane.
 
 ## Zasoby
 

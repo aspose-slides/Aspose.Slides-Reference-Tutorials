@@ -146,16 +146,20 @@ Khám phá các tính năng khác của Aspose.Slides để tùy chỉnh thêm b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Python nào là tốt nhất để sử dụng Aspose.Slides?**
-   - Nên sử dụng Python 3.6 trở lên để đảm bảo khả năng tương thích.
-2. **Tôi có thể tạo hiệu ứng động cho biểu đồ trong các tệp PowerPoint hiện có không?**
-   - Có, bạn có thể tải và chỉnh sửa các bài thuyết trình hiện có như được hiển thị trong hướng dẫn này.
-3. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc mua giấy phép đầy đủ từ trang web của họ.
-4. **Nếu biểu đồ của tôi không phải là hình dạng đầu tiên trên trang chiếu thì sao?**
-   - Điều chỉnh `shapes` chỉ mục để nhắm mục tiêu vào biểu đồ cụ thể của bạn.
-5. **Tôi phải xử lý lỗi trong quá trình hoạt hình như thế nào?**
-   - Đảm bảo đường dẫn và chỉ mục của bạn chính xác và tham khảo tài liệu Aspose để biết mẹo khắc phục sự cố.
+**Phiên bản Python nào là tốt nhất để sử dụng Aspose.Slides?**  
+Nên sử dụng Python 3.6 trở lên để đảm bảo khả năng tương thích.
+
+**Tôi có thể tạo hiệu ứng động cho biểu đồ trong các tệp PowerPoint hiện có không?**  
+Có, bạn có thể tải và chỉnh sửa các bài thuyết trình hiện có như được hiển thị trong hướng dẫn này.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc mua giấy phép đầy đủ từ trang web của họ.
+
+**Nếu biểu đồ của tôi không phải là hình dạng đầu tiên trên trang chiếu thì sao?**  
+Điều chỉnh `shapes` chỉ mục để nhắm mục tiêu vào biểu đồ cụ thể của bạn.
+
+**Tôi phải xử lý lỗi trong quá trình hoạt hình như thế nào?**  
+Đảm bảo đường dẫn và chỉ mục của bạn chính xác và tham khảo tài liệu Aspose để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

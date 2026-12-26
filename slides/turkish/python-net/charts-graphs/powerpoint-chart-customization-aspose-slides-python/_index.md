@@ -169,7 +169,9 @@ Artık Aspose.Slides for Python kullanarak PowerPoint grafikleri oluşturmak, ö
 **Sonraki Adımlar**: Sunumlarınızı daha da özelleştirmek için farklı grafik yapılandırmalarını deneyin veya Aspose.Slides içindeki ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
-2. **Bu kütüphaneyi diğer grafik türleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Slides çeşitli grafik türlerini destekler; daha fazla ayrıntı için belgelere bakın.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+
+**Bu kütüphaneyi diğer grafik türleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Slides çeşitli grafik türlerini destekler; daha fazla ayrıntı için belgelere bakın.

@@ -166,20 +166,21 @@ Parfois, vous devez aligner uniquement certaines formes d'un groupe. Cette fonct
 En maîtrisant l'alignement des formes avec Aspose.Slides pour Java, vous pouvez créer des présentations PowerPoint professionnelles et visuellement attrayantes. Testez différents alignements et regroupements pour trouver celui qui répond le mieux à vos besoins. Prêt à améliorer vos compétences en présentation ? Essayez ces techniques pour votre prochain projet !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Utilisez les dépendances Maven ou Gradle, ou téléchargez directement depuis le site Web Aspose.
 
-2. **Puis-je aligner des formes sur plusieurs diapositives ?**
-   - Oui, parcourez les diapositives et appliquez les méthodes d’alignement selon les besoins.
+**Comment installer Aspose.Slides pour Java ?**  
+Utilisez les dépendances Maven ou Gradle, ou téléchargez directement depuis le site Web Aspose.
 
-3. **Quels sont les problèmes courants liés à l’alignement des formes ?**
-   - Assurez-vous que les coordonnées sont correctes ; un mauvais alignement résulte souvent de valeurs de positionnement incorrectes.
+**Puis-je aligner des formes sur plusieurs diapositives ?**  
+Oui, parcourez les diapositives et appliquez les méthodes d’alignement selon les besoins.
 
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Éliminez les ressources de manière appropriée et utilisez le traitement par lots pour optimiser les performances.
+**Quels sont les problèmes courants liés à l’alignement des formes ?**  
+Assurez-vous que les coordonnées sont correctes ; un mauvais alignement résulte souvent de valeurs de positionnement incorrectes.
 
-5. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Un essai gratuit est disponible, mais une licence est requise pour un accès complet.
+**Comment gérer efficacement de grandes présentations ?**  
+Éliminez les ressources de manière appropriée et utilisez le traitement par lots pour optimiser les performances.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Un essai gratuit est disponible, mais une licence est requise pour un accès complet.
 
 ## Ressources
 - **Documentation**: [Référence de l'API Java Aspose.Slides](https://reference.aspose.com/slides/java/)

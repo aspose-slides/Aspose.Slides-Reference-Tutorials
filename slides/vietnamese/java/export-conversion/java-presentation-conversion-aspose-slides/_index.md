@@ -99,16 +99,22 @@ Cấu trúc này đảm bảo rằng các tài nguyên sẽ được tự độn
 ## Phần kết luận
 Bây giờ bạn đã nắm vững những điều cơ bản về chuyển đổi bản trình bày bằng Aspose.Slides for Java trong khi vẫn đảm bảo quản lý tài nguyên hiệu quả. Để nâng cao hơn nữa các kỹ năng của mình, hãy cân nhắc khám phá các tính năng bổ sung do Aspose.Slides cung cấp hoặc tích hợp nó với các hệ thống khác mà bạn sử dụng. Sẵn sàng triển khai giải pháp này trong các dự án của riêng bạn? Hãy dùng thử và xem cách nó hợp lý hóa các tác vụ chuyển đổi bản trình bày của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides cho Java là gì?**
-   - Bạn cần JDK 16 trở lên và một IDE tương thích như IntelliJ IDEA hoặc Eclipse.
-2. **Làm thế nào để bắt đầu dùng thử Aspose.Slides miễn phí?**
-   - Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/java/) để tải thư viện và bắt đầu thử nghiệm.
-3. **Tôi có thể chuyển đổi bài thuyết trình sang định dạng khác ngoài XPS không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra bao gồm PDF, PNG, v.v.
-4. **Tôi phải làm gì nếu việc chuyển đổi bài thuyết trình của tôi không thành công?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và kiểm tra các ngoại lệ trong khối try có thể cung cấp manh mối.
-5. **Có giới hạn số lượng bài thuyết trình tôi có thể chuyển đổi cùng một lúc không?**
-   - Mặc dù Aspose.Slides không đặt ra giới hạn nhưng tài nguyên hệ thống có thể ảnh hưởng đến hiệu quả xử lý hàng loạt.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides cho Java là gì?**  
+Bạn cần JDK 16 trở lên và một IDE tương thích như IntelliJ IDEA hoặc Eclipse.
+
+**Làm thế nào để bắt đầu dùng thử Aspose.Slides miễn phí?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/java/) để tải thư viện và bắt đầu thử nghiệm.
+
+**Tôi có thể chuyển đổi bài thuyết trình sang định dạng khác ngoài XPS không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra bao gồm PDF, PNG, v.v.
+
+**Tôi phải làm gì nếu việc chuyển đổi bài thuyết trình của tôi không thành công?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và kiểm tra các ngoại lệ trong khối try có thể cung cấp manh mối.
+
+**Có giới hạn số lượng bài thuyết trình tôi có thể chuyển đổi cùng một lúc không?**  
+Mặc dù Aspose.Slides không đặt ra giới hạn nhưng tài nguyên hệ thống có thể ảnh hưởng đến hiệu quả xử lý hàng loạt.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)
 - [Tải về](https://releases.aspose.com/slides/java/)

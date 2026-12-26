@@ -148,20 +148,20 @@ Siap untuk meningkatkan keterampilan presentasi Anda? Cobalah menerapkan solusi 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` dari baris perintah.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` dari baris perintah.
 
-2. **Bisakah saya menyesuaikan bin histogram secara manual?**
-   - Ya, dengan memodifikasi titik data dan konfigurasi bin dalam skrip Anda.
+**Bisakah saya menyesuaikan bin histogram secara manual?**  
+Ya, dengan memodifikasi titik data dan konfigurasi bin dalam skrip Anda.
 
-3. **Apakah mungkin untuk menyimpan presentasi dalam format selain PPTX?**
-   - Aspose.Slides mendukung beberapa format ekspor; konsultasikan [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk mengetahui secara spesifik.
+**Apakah mungkin untuk menyimpan presentasi dalam format selain PPTX?**  
+Aspose.Slides mendukung beberapa format ekspor; konsultasikan [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk mengetahui secara spesifik.
 
-4. **Bagaimana jika saya menemukan kesalahan selama instalasi?**
-   - Verifikasi apakah lingkungan dan dependensi Python Anda telah diatur dengan benar. Periksa pengaturan jaringan untuk instalasi pip.
+**Bagaimana jika saya menemukan kesalahan selama instalasi?**  
+Verifikasi apakah lingkungan dan dependensi Python Anda telah diatur dengan benar. Periksa pengaturan jaringan untuk instalasi pip.
 
-5. **Bagaimana cara menangani kumpulan data besar dalam histogram?**
-   - Optimalkan data sebelum memplot dengan memfilter titik-titik yang tidak diperlukan atau menggabungkan data jika memungkinkan.
+**Bagaimana cara menangani kumpulan data besar dalam histogram?**  
+Optimalkan data sebelum memplot dengan memfilter titik-titik yang tidak diperlukan atau menggabungkan data jika memungkinkan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -101,16 +101,22 @@ Amikor Pythonban az Aspose.Slides-szal dolgozol, vedd figyelembe a következőke
 ### Következő lépések:
 Próbálj ki más Aspose.Slides funkciókat is, hogy tovább fejleszd prezentációkezelési készségeidet!
 ## GYIK szekció
-1. **Mi az Aspose.Slides fő felhasználási módja Pythonban?**
-   - PowerPoint-bemutatók programozott létrehozására, szerkesztésére és konvertálására szolgál.
-2. **Több betűtípust is le lehet cserélni egyszerre?**
-   - Igen, több végrehajtást is végezhet `replace_font` hívások egy munkameneten belül több betűtípus módosításához.
-3. **Hogyan kezelhetem a betűtípus-licencelési problémákat?**
-   - Győződjön meg arról, hogy a csere betűtípusok licencelve vannak az Ön környezetében való használatra. Az Aspose kezeli a betűtípus-megjelenítést, de a licencelést nem.
-4. **Mi van, ha a prezentációm nem kerül mentésre a módosítások után?**
-   - A mentés megkísérlése előtt ellenőrizze a könyvtárak elérési útját és az engedélyeket, és győződjön meg arról, hogy a szkript hibák nélkül fut.
-5. **Van-e korlátozás a feldolgozható diák vagy betűtípusok számára?**
-   - Bár az Aspose.Slides robusztus, a nagyon nagy prezentációk feldolgozása optimalizálási technikákat igényelhet, például memóriakezelést.
+
+**Mi az Aspose.Slides fő felhasználási módja Pythonban?**  
+PowerPoint-bemutatók programozott létrehozására, szerkesztésére és konvertálására szolgál.
+
+**Több betűtípust is le lehet cserélni egyszerre?**  
+Igen, több végrehajtást is végezhet `replace_font` hívások egy munkameneten belül több betűtípus módosításához.
+
+**Hogyan kezelhetem a betűtípus-licencelési problémákat?**  
+Győződjön meg arról, hogy a csere betűtípusok licencelve vannak az Ön környezetében való használatra. Az Aspose kezeli a betűtípus-megjelenítést, de a licencelést nem.
+
+**Mi van, ha a prezentációm nem kerül mentésre a módosítások után?**  
+A mentés megkísérlése előtt ellenőrizze a könyvtárak elérési útját és az engedélyeket, és győződjön meg arról, hogy a szkript hibák nélkül fut.
+
+**Van-e korlátozás a feldolgozható diák vagy betűtípusok számára?**  
+Bár az Aspose.Slides robusztus, a nagyon nagy prezentációk feldolgozása optimalizálási technikákat igényelhet, például memóriakezelést.
+
 ## Erőforrás
 - [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése Pythonhoz](https://releases.aspose.com/slides/python-net/)

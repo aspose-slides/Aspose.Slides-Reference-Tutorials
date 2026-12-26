@@ -165,12 +165,14 @@ Opanowałeś już podstawy tworzenia i łączenia kształtów w programie PowerP
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli moje kształty się nie łączą?**
-   - Upewnij się, że indeksy miejsc połączenia mieszczą się w prawidłowych granicach.
-2. **Czy mogę używać innych typów kształtów?**
-   - Tak, poznaj różne `ShapeType` opcje dostępne w Aspose.Slides.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Wdrożenie strategii optymalizacji wydajności omówionych wcześniej.
+**Co zrobić, jeśli moje kształty się nie łączą?**  
+Upewnij się, że indeksy miejsc połączenia mieszczą się w prawidłowych granicach.
+
+**Czy mogę używać innych typów kształtów?**  
+Tak, poznaj różne `ShapeType` opcje dostępne w Aspose.Slides.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Wdrożenie strategii optymalizacji wydajności omówionych wcześniej.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

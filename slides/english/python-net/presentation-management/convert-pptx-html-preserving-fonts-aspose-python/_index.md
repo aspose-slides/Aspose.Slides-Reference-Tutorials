@@ -160,20 +160,20 @@ Ready to try it out? Implement this solution in your projects and see the differ
 
 ## FAQ Section
 
-1. **What are the system requirements for using Aspose.Slides Python?**
-   - A compatible version of Python 3.x is required, along with pip for library installation.
+**What are the system requirements for using Aspose.Slides Python?**  
+A compatible version of Python 3.x is required, along with pip for library installation.
 
-2. **Can I exclude more than two fonts from embedding?**
-   - Yes, you can modify `font_name_exclude_list` to include any number of fonts you wish to exclude.
+**Can I exclude more than two fonts from embedding?**  
+Yes, you can modify `font_name_exclude_list` to include any number of fonts you wish to exclude.
 
-3. **How do I handle large PPTX files during conversion?**
-   - Consider processing them in segments or optimizing resource usage as discussed under performance considerations.
+**How do I handle large PPTX files during conversion?**  
+Consider processing them in segments or optimizing resource usage as discussed under performance considerations.
 
-4. **Where can I find more information on Aspose.Slides features?**
-   - The [official documentation](https://reference.aspose.com/slides/python-net/) offers comprehensive guides and examples.
+**Where can I find more information on Aspose.Slides features?**  
+The [official documentation](https://reference.aspose.com/slides/python-net/) offers comprehensive guides and examples.
 
-5. **What support options are available if I encounter issues?**
-   - Join the [Aspose forums](https://forum.aspose.com/c/slides/11) for community-driven solutions or seek official support through their channels.
+**What support options are available if I encounter issues?**  
+Join the [Aspose forums](https://forum.aspose.com/c/slides/11) for community-driven solutions or seek official support through their channels.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

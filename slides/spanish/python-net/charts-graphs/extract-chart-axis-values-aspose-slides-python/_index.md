@@ -135,20 +135,20 @@ Siguiendo esta guía, aprendió a extraer y mostrar valores de ejes de gráficos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para manipular presentaciones de PowerPoint en varios lenguajes de programación, incluido Python.
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para manipular presentaciones de PowerPoint en varios lenguajes de programación, incluido Python.
 
-2. **¿Puedo extraer valores de eje de todos los tipos de gráficos?**
-   - Sí, la mayoría de los tipos de gráficos compatibles con Aspose.Slides permiten la extracción de valores.
+**¿Puedo extraer valores de eje de todos los tipos de gráficos?**  
+Sí, la mayoría de los tipos de gráficos compatibles con Aspose.Slides permiten la extracción de valores.
 
-3. **¿Necesito una licencia para utilizar Aspose.Slides para producción?**
-   - Si bien puedes comenzar con una prueba gratuita, se necesita una licencia comprada o temporal para el uso comercial y a largo plazo.
+**¿Necesito una licencia para utilizar Aspose.Slides para producción?**  
+Si bien puedes comenzar con una prueba gratuita, se necesita una licencia comprada o temporal para el uso comercial y a largo plazo.
 
-4. **¿Cómo actualizo Aspose.Slides?**
-   - Utilice pip: `pip install --upgrade aspose.slides`.
+**¿Cómo actualizo Aspose.Slides?**  
+Utilice pip: `pip install --upgrade aspose.slides`.
 
-5. **¿Dónde puedo encontrar más recursos en Aspose.Slides?**
-   - Consulta el oficial [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
+**¿Dónde puedo encontrar más recursos en Aspose.Slides?**  
+Consulta el oficial [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose Slides para Python.NET](https://reference.aspose.com/slides/python-net/)

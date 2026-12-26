@@ -133,16 +133,21 @@ Menganimasikan teks huruf demi huruf menggunakan Aspose.Slides for .NET dapat me
 **Panggilan untuk bertindak**:Coba terapkan animasi ini hari ini dan lihat perbedaan yang ditimbulkannya!
 
 ## Bagian FAQ
-1. **Bisakah saya menganimasikan teks dengan kata-kata, bukan huruf?**
-   - Ya, Anda bisa menggunakannya `AnimateTextType.ByWord` untuk animasi kata demi kata.
-2. **Apa persyaratan sistem untuk Aspose.Slides?**
-   - Memerlukan .NET Framework 4.6.1 atau lebih tinggi dan IDE yang kompatibel.
-3. **Bagaimana cara memecahkan masalah animasi?**
-   - Periksa dokumentasi API, pastikan parameter yang benar, dan tinjau log kesalahan.
-4. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-5. **Bisakah Aspose.Slides bekerja dengan pustaka .NET lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan berbagai komponen dan pustaka .NET.
+
+**Bisakah saya menganimasikan teks dengan kata-kata, bukan huruf?**  
+Ya, Anda bisa menggunakannya `AnimateTextType.ByWord` untuk animasi kata demi kata.
+
+**Apa persyaratan sistem untuk Aspose.Slides?**  
+Memerlukan .NET Framework 4.6.1 atau lebih tinggi dan IDE yang kompatibel.
+
+**Bagaimana cara memecahkan masalah animasi?**  
+Periksa dokumentasi API, pastikan parameter yang benar, dan tinjau log kesalahan.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+
+**Bisakah Aspose.Slides bekerja dengan pustaka .NET lainnya?**  
+Ya, ini terintegrasi dengan baik dengan berbagai komponen dan pustaka .NET.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).

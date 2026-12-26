@@ -199,16 +199,20 @@ Bạn đã sẵn sàng thử chưa? Bảo mật bài thuyết trình của bạn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào tôi có thể thay đổi mật khẩu mã hóa sau này?**
-   - Tải bài thuyết trình và gọi `encrypt()` bằng mật khẩu mới, sau đó lưu lại.
-2. **Nếu đường dẫn thư mục của tôi chứa khoảng trắng thì sao?**
-   - Sử dụng dấu ngoặc kép quanh đường dẫn trong chuỗi Java để xử lý khoảng trắng một cách chính xác.
-3. **Tôi có thể tích hợp mã này vào các ứng dụng Java hiện có không?**
-   - Có, hãy đảm bảo bạn đã thiết lập Aspose.Slides và bao gồm các tính năng này khi cần.
-4. **Làm thế nào để quản lý nhiều bài thuyết trình với nhiều mật khẩu khác nhau?**
-   - Triển khai tệp cấu hình hoặc cơ sở dữ liệu ánh xạ các bản trình bày tới mật khẩu tương ứng.
-5. **Yêu cầu cấp phép cho mục đích sử dụng thương mại là gì?**
-   - Cần phải mua giấy phép để sử dụng cho mục đích thương mại ngoài thời hạn dùng thử.
+**Làm thế nào tôi có thể thay đổi mật khẩu mã hóa sau này?**  
+Tải bài thuyết trình và gọi `encrypt()` bằng mật khẩu mới, sau đó lưu lại.
+
+**Nếu đường dẫn thư mục của tôi chứa khoảng trắng thì sao?**  
+Sử dụng dấu ngoặc kép quanh đường dẫn trong chuỗi Java để xử lý khoảng trắng một cách chính xác.
+
+**Tôi có thể tích hợp mã này vào các ứng dụng Java hiện có không?**  
+Có, hãy đảm bảo bạn đã thiết lập Aspose.Slides và bao gồm các tính năng này khi cần.
+
+**Làm thế nào để quản lý nhiều bài thuyết trình với nhiều mật khẩu khác nhau?**  
+Triển khai tệp cấu hình hoặc cơ sở dữ liệu ánh xạ các bản trình bày tới mật khẩu tương ứng.
+
+**Yêu cầu cấp phép cho mục đích sử dụng thương mại là gì?**  
+Cần phải mua giấy phép để sử dụng cho mục đích thương mại ngoài thời hạn dùng thử.
 
 ## Tài nguyên
 

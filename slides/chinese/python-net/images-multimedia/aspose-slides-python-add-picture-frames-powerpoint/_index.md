@@ -171,20 +171,20 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 
 ## 常见问题解答部分（H2）
 
-1. **如何更改相框的边框颜色？**
-   - 调整 `cf.line_format.fill_format.solid_fill_color.color` 任何所需的 `drawing。Color`.
+**如何更改相框的边框颜色？**  
+调整 `cf.line_format.fill_format.solid_fill_color.color` 任何所需的 `drawing。Color`.
 
-2. **我可以旋转框架内的图像吗？**
-   - 是的，使用 `cf.rotation` 属性来设置您的首选角度。
+**我可以旋转框架内的图像吗？**  
+是的，使用 `cf.rotation` 属性来设置您的首选角度。
 
-3. **可以在一张幻灯片中添加多个相框吗？**
-   - 当然！对每个想要构图的图像重复步骤 4 和 5。
+**可以在一张幻灯片中添加多个相框吗？**  
+当然！对每个想要构图的图像重复步骤 4 和 5。
 
-4. **如果我的图像不符合默认尺寸怎么办？**
-   - 调用时修改宽高参数 `add_picture_frame`。
+**如果我的图像不符合默认尺寸怎么办？**  
+调用时修改宽高参数 `add_picture_frame`。
 
-5. **如何解决 Aspose.Slides 安装错误？**
-   - 检查你的 Python 版本兼容性，确保所有依赖项都已安装，并咨询 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以获得额外支持。
+**如何解决 Aspose.Slides 安装错误？**  
+检查你的 Python 版本兼容性，确保所有依赖项都已安装，并咨询 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以获得额外支持。
 
 ## 资源
 - **文档**：深入了解 Aspose.Slides 功能 [Aspose 文档](https://reference。aspose.com/slides/python-net/).

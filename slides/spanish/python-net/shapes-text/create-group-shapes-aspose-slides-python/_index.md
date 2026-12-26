@@ -169,20 +169,20 @@ Hemos explicado cómo crear y gestionar formas de grupo dentro de una presentaci
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Es una biblioteca que permite la manipulación de archivos de presentación mediante programación en Python.
+**¿Qué es Aspose.Slides para Python?**  
+Es una biblioteca que permite la manipulación de archivos de presentación mediante programación en Python.
 
-2. **¿Puedo agrupar diferentes tipos de formas?**
-   - Sí, se pueden agrupar varios tipos de formas dentro del mismo contenedor.
+**¿Puedo agrupar diferentes tipos de formas?**  
+Sí, se pueden agrupar varios tipos de formas dentro del mismo contenedor.
 
-3. **¿Cómo manejo múltiples diapositivas con formas de grupo?**
-   - Puede iterar sobre colecciones de diapositivas y aplicar la agrupación según sea necesario para cada una.
+**¿Cómo manejo múltiples diapositivas con formas de grupo?**  
+Puede iterar sobre colecciones de diapositivas y aplicar la agrupación según sea necesario para cada una.
 
-4. **¿Cuáles son los problemas comunes al utilizar Aspose.Slides?**
-   - Los problemas más comunes incluyen pedidos de formas incorrectos o errores de licencia, que pueden resolverse siguiendo las pautas de configuración.
+**¿Cuáles son los problemas comunes al utilizar Aspose.Slides?**  
+Los problemas más comunes incluyen pedidos de formas incorrectos o errores de licencia, que pueden resolverse siguiendo las pautas de configuración.
 
-5. **¿Cómo integro Aspose.Slides con otros sistemas?**
-   - Utilice API y métodos de intercambio de datos compatibles con su sistema de destino para lograr una integración perfecta.
+**¿Cómo integro Aspose.Slides con otros sistemas?**  
+Utilice API y métodos de intercambio de datos compatibles con su sistema de destino para lograr una integración perfecta.
 
 ## Recursos
 

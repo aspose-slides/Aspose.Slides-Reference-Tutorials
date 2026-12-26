@@ -160,16 +160,20 @@ Pronto para colocar esse conhecimento em prática? Implemente essas técnicas na
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para manipular apresentações do PowerPoint programaticamente.
-2. **Como instalo o Aspose.Slides?**
-   - Usar pip: `pip install aspose.slides`.
-3. **Posso usar o Aspose.Slides com imagens de qualquer tamanho?**
-   - Sim, mas otimizar o tamanho das imagens pode melhorar o desempenho.
-4. **Para que são usados os deslocamentos de alongamento?**
-   - Eles ajustam como uma imagem se ajusta aos limites de uma forma nos seus slides.
-5. **Há suporte caso eu encontre problemas?**
-   - Consulte o fórum da comunidade Aspose ou sua documentação oficial para obter ajuda.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para manipular apresentações do PowerPoint programaticamente.
+
+**Como instalo o Aspose.Slides?**  
+Usar pip: `pip install aspose.slides`.
+
+**Posso usar o Aspose.Slides com imagens de qualquer tamanho?**  
+Sim, mas otimizar o tamanho das imagens pode melhorar o desempenho.
+
+**Para que são usados os deslocamentos de alongamento?**  
+Eles ajustam como uma imagem se ajusta aos limites de uma forma nos seus slides.
+
+**Há suporte caso eu encontre problemas?**  
+Consulte o fórum da comunidade Aspose ou sua documentação oficial para obter ajuda.
 
 ## Recursos
 

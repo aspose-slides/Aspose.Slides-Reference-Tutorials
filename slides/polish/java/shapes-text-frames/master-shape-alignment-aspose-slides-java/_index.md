@@ -166,20 +166,21 @@ Czasami trzeba wyrównać tylko niektóre kształty w grupie. Ta funkcja umożli
 Opanowując wyrównanie kształtu za pomocą Aspose.Slides for Java, możesz tworzyć profesjonalne i atrakcyjne wizualnie prezentacje PowerPoint. Eksperymentuj z różnymi wyrównaniami i grupowaniami, aby znaleźć to, co najlepiej odpowiada Twoim potrzebom. Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Spróbuj wdrożyć te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Użyj zależności Maven lub Gradle albo pobierz je bezpośrednio ze strony internetowej Aspose.
 
-2. **Czy mogę wyrównywać kształty na wielu slajdach?**
-   - Tak, przejrzyj slajdy i w razie potrzeby zastosuj metody wyrównywania.
+**Jak zainstalować Aspose.Slides dla Java?**  
+Użyj zależności Maven lub Gradle albo pobierz je bezpośrednio ze strony internetowej Aspose.
 
-3. **Jakie są najczęstsze problemy z wyrównaniem kształtów?**
-   - Upewnij się, że współrzędne są poprawne; rozbieżności często wynikają z nieprawidłowych wartości położenia.
+**Czy mogę wyrównywać kształty na wielu slajdach?**  
+Tak, przejrzyj slajdy i w razie potrzeby zastosuj metody wyrównywania.
 
-4. **Jak skutecznie zarządzać dużymi prezentacjami?**
-   - Zarządzaj zasobami w odpowiedni sposób i korzystaj z przetwarzania wsadowego w celu optymalizacji wydajności.
+**Jakie są najczęstsze problemy z wyrównaniem kształtów?**  
+Upewnij się, że współrzędne są poprawne; rozbieżności często wynikają z nieprawidłowych wartości położenia.
 
-5. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu uzyskania pełnego dostępu wymagana jest licencja.
+**Jak skutecznie zarządzać dużymi prezentacjami?**  
+Zarządzaj zasobami w odpowiedni sposób i korzystaj z przetwarzania wsadowego w celu optymalizacji wydajności.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu uzyskania pełnego dostępu wymagana jest licencja.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja API Java](https://reference.aspose.com/slides/java/)

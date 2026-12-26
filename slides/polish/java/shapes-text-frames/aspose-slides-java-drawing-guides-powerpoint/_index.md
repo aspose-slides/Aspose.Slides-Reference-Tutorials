@@ -129,16 +129,21 @@ Teraz wiesz, jak dodawać prowadnice rysunkowe w programie PowerPoint za pomocą
 Poznaj dalsze funkcjonalności Aspose.Slides lub zintegruj je z innymi systemami, aby uzyskać bardziej dynamiczne prezentacje. Wdróż to rozwiązanie i zobacz różnicę w swoich kreacjach PowerPoint!
 
 ## Sekcja FAQ
-1. **Jak wyrównać obiekty za pomocą prowadnic rysunkowych?**
-   - Używaj prowadnic jako punktów odniesienia, aby precyzyjnie rozmieścić elementy na slajdzie.
-2. **Czy Aspose.Slides może dodawać wiele prowadnic na slajd?**
-   - Tak, możesz dodać wiele prowadnic pionowych i poziomych według potrzeb.
-3. **Które wersje Javy są zgodne z Aspose.Slides dla Java 25.4?**
-   - Zalecany jest JDK 16, jednak kompatybilność może się różnić w zależności od konfiguracji.
-4. **Czy dodawanie przewodników do dużych prezentacji wiąże się z problemami wydajnościowymi?**
-   - Wydajność powinna pozostać stabilna, chyba że mamy do czynienia z wyjątkowo dużymi plikami lub skomplikowanymi operacjami.
-5. **Gdzie mogę znaleźć więcej materiałów dotyczących zaawansowanych funkcji?**
-   - Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe wskazówki dotyczące dodatkowych funkcjonalności.
+
+**Jak wyrównać obiekty za pomocą prowadnic rysunkowych?**  
+Używaj prowadnic jako punktów odniesienia, aby precyzyjnie rozmieścić elementy na slajdzie.
+
+**Czy Aspose.Slides może dodawać wiele prowadnic na slajd?**  
+Tak, możesz dodać wiele prowadnic pionowych i poziomych według potrzeb.
+
+**Które wersje Javy są zgodne z Aspose.Slides dla Java 25.4?**  
+Zalecany jest JDK 16, jednak kompatybilność może się różnić w zależności od konfiguracji.
+
+**Czy dodawanie przewodników do dużych prezentacji wiąże się z problemami wydajnościowymi?**  
+Wydajność powinna pozostać stabilna, chyba że mamy do czynienia z wyjątkowo dużymi plikami lub skomplikowanymi operacjami.
+
+**Gdzie mogę znaleźć więcej materiałów dotyczących zaawansowanych funkcji?**  
+Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe wskazówki dotyczące dodatkowych funkcjonalności.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

@@ -132,20 +132,20 @@ Készen állsz arra, hogy magasabb szintre emeld a prezentációs készségeidet
 
 ## GYIK szekció
 
-1. **JDK mely verziói kompatibilisek az Aspose.Slides for Java 25.4-gyel?**
-   - JDK 16 vagy újabb verzió ajánlott.
+**JDK mely verziói kompatibilisek az Aspose.Slides for Java 25.4-gyel?**  
+JDK 16 vagy újabb verzió ajánlott.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-3. **Téglalapokon kívül más alakzatokon is támogatott a 3D forgatás?**
-   - Igen, hasonló módszerek vonatkoznak az Aspose.Slides-ban elérhető többi AutoShape-re is.
+**Téglalapokon kívül más alakzatokon is támogatott a 3D forgatás?**  
+Igen, hasonló módszerek vonatkoznak az Aspose.Slides-ban elérhető többi AutoShape-re is.
 
-4. **Testreszabhatom a világítási effektusokat tovább?**
-   - A könyvtár különféle világítási felszerelések előbeállításait és testreszabási lehetőségeit kínálja.
+**Testreszabhatom a világítási effektusokat tovább?**  
+A könyvtár különféle világítási felszerelések előbeállításait és testreszabási lehetőségeit kínálja.
 
-5. **Mit tegyek, ha a prezentációmat nem sikerül menteni 3D effektusok alkalmazásával?**
-   - Győződjön meg arról, hogy minden erőforrás megfelelően inicializálva van, és ellenőrizze a fájlelérési út jogosultságait.
+**Mit tegyek, ha a prezentációmat nem sikerül menteni 3D effektusok alkalmazásával?**  
+Győződjön meg arról, hogy minden erőforrás megfelelően inicializálva van, és ellenőrizze a fájlelérési út jogosultságait.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

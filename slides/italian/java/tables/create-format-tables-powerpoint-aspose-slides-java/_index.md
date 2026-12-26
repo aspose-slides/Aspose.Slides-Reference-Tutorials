@@ -162,16 +162,21 @@ Per migliorare ulteriormente le tue presentazioni, valuta la possibilità di esp
 Ti invitiamo a sperimentare queste funzionalità e ad integrarle nei tuoi progetti!
 
 ## Sezione FAQ
-1. **Come posso impostare colori diversi per i bordi di ogni cella?**
-   - Modificare il `setCellBorder` metodo per applicare colori univoci per ogni cella.
-2. **Posso unire celle non adiacenti?**
-   - Attualmente, Aspose.Slides supporta solo l'unione di celle adiacenti.
-3. **È possibile aggiungere più di una tabella in una diapositiva?**
-   - Sì, basta ripetere il processo di aggiunta delle tabelle utilizzando `addTable`.
-4. **Cosa succede se la mia presentazione contiene più diapositive?**
-   - Accedi a qualsiasi diapositiva tramite il suo indice utilizzando `get_Item(index)`.
-5. **Come gestisco le eccezioni quando salvo le presentazioni?**
-   - Implementa blocchi try-catch attorno alla logica di salvataggio per gestire in modo efficiente i potenziali errori.
+
+**Come posso impostare colori diversi per i bordi di ogni cella?**  
+Modificare il `setCellBorder` metodo per applicare colori univoci per ogni cella.
+
+**Posso unire celle non adiacenti?**  
+Attualmente, Aspose.Slides supporta solo l'unione di celle adiacenti.
+
+**È possibile aggiungere più di una tabella in una diapositiva?**  
+Sì, basta ripetere il processo di aggiunta delle tabelle utilizzando `addTable`.
+
+**Cosa succede se la mia presentazione contiene più diapositive?**  
+Accedi a qualsiasi diapositiva tramite il suo indice utilizzando `get_Item(index)`.
+
+**Come gestisco le eccezioni quando salvo le presentazioni?**  
+Implementa blocchi try-catch attorno alla logica di salvataggio per gestire in modo efficiente i potenziali errori.
 
 ## Risorse
 - **Documentazione**: [Riferimento ad Aspose.Slides per Java](https://reference.aspose.com/slides/java/)

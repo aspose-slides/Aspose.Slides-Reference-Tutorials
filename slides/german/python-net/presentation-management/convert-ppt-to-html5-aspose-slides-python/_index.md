@@ -103,20 +103,21 @@ Durch die Konvertierung von PowerPoint-Präsentationen in das HTML5-Format mit A
 Die nächsten Schritte könnten das Erkunden erweiterter Funktionen von Aspose.Slides oder die Integration dieser Funktionalität in größere Anwendungen umfassen.
 
 ## FAQ-Bereich
-1. **Was ist HTML5?**  
-   HTML5 ist eine Auszeichnungssprache, die zum Strukturieren und Präsentieren von Inhalten im Web verwendet wird und Multimedia-Elemente nativ unterstützt.
 
-2. **Kann ich Animationen während der Konvertierung anpassen?**  
-   Ja, konfigurieren Sie die Animationseinstellungen mit `html5_options` in Aspose.Slides.
+**Was ist HTML5?**  
+HTML5 ist eine Auszeichnungssprache, die zum Strukturieren und Präsentieren von Inhalten im Web verwendet wird und Multimedia-Elemente nativ unterstützt.
 
-3. **Ist es möglich, Präsentationen ohne Animationen zu konvertieren?**  
-   Stellen Sie unbedingt beide `animate_shapes` Und `animate_transitions` Zu `False`.
+**Kann ich Animationen während der Konvertierung anpassen?**  
+Ja, konfigurieren Sie die Animationseinstellungen mit `html5_options` in Aspose.Slides.
 
-4. **Was passiert, wenn bei der Konvertierung Fehler auftreten?**  
-   Überprüfen Sie Ihre Verzeichnispfade und stellen Sie sicher, dass die Eingabedatei zugänglich und richtig formatiert ist.
+**Ist es möglich, Präsentationen ohne Animationen zu konvertieren?**  
+Stellen Sie unbedingt beide `animate_shapes` Und `animate_transitions` Zu `False`.
 
-5. **Wie kann ich große Präsentationen effizient verwalten?**  
-   Optimieren Sie die Speichernutzung, indem Sie in kleineren Stapeln konvertieren oder die Animationseinstellungen an die Leistung anpassen.
+**Was passiert, wenn bei der Konvertierung Fehler auftreten?**  
+Überprüfen Sie Ihre Verzeichnispfade und stellen Sie sicher, dass die Eingabedatei zugänglich und richtig formatiert ist.
+
+**Wie kann ich große Präsentationen effizient verwalten?**  
+Optimieren Sie die Speichernutzung, indem Sie in kleineren Stapeln konvertieren oder die Animationseinstellungen an die Leistung anpassen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

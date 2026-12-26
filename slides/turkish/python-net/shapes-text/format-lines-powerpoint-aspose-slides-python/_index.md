@@ -183,20 +183,20 @@ Bu içgörüleri bir sonraki sunum projenize taşıyın ve görsel etkisini art�
 
 ## SSS Bölümü
 
-1. **Bir şeklin çizgi rengini nasıl değiştiririm?**
-   - Kullanmak `shape.line_format.fill_format.solid_fill_color.color` İstediğiniz rengi ayarlamak için.
+**Bir şeklin çizgi rengini nasıl değiştiririm?**  
+Kullanmak `shape.line_format.fill_format.solid_fill_color.color` İstediğiniz rengi ayarlamak için.
 
-2. **Bir slayttaki birden fazla şekle farklı çizgi stilleri uygulayabilir miyim?**
-   - Evet, her şeklin çizgi formatını bir döngü veya fonksiyon dahilinde ayrı ayrı özelleştirebilirsiniz.
+**Bir slayttaki birden fazla şekle farklı çizgi stilleri uygulayabilir miyim?**  
+Evet, her şeklin çizgi formatını bir döngü veya fonksiyon dahilinde ayrı ayrı özelleştirebilirsiniz.
 
-3. **Ya satırlarım beklediğim gibi görünmezse?**
-   - Şeklin görünür bir anahatta sahip olduğundan emin olmak için şunu ayarlayın: `fill_format.fill_type` ve renk ayarlarını kontrol ediyorum.
+**Ya satırlarım beklediğim gibi görünmezse?**  
+Şeklin görünür bir anahatta sahip olduğundan emin olmak için şunu ayarlayın: `fill_format.fill_type` ve renk ayarlarını kontrol ediyorum.
 
-4. **Bir slayda ekleyebileceğim şekil sayısında bir sınır var mı?**
-   - Kesin bir sınır olmamakla birlikte, aşırı sayıda karmaşık şekil performansı düşürebilir.
+**Bir slayda ekleyebileceğim şekil sayısında bir sınır var mı?**  
+Kesin bir sınır olmamakla birlikte, aşırı sayıda karmaşık şekil performansı düşürebilir.
 
-5. **Farklı PowerPoint sürümleri arasında uyumluluğu nasıl sağlayabilirim?**
-   - Aspose.Slides çeşitli formatları destekler; kontrol edin [belgeleme](https://reference.aspose.com/slides/python-net/) sürüme özgü özellikler için.
+**Farklı PowerPoint sürümleri arasında uyumluluğu nasıl sağlayabilirim?**  
+Aspose.Slides çeşitli formatları destekler; kontrol edin [belgeleme](https://reference.aspose.com/slides/python-net/) sürüme özgü özellikler için.
 
 ## Kaynaklar
 - **Belgeleme**Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

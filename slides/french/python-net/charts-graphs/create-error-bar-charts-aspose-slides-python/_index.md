@@ -184,20 +184,20 @@ Essayez de mettre en œuvre ces techniques dans votre prochain projet !
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utilisez pip pour l'installer via `pip install aspose.slides`.
+**Comment installer Aspose.Slides pour Python ?**  
+Utilisez pip pour l'installer via `pip install aspose.slides`.
 
-2. **Puis-je utiliser des barres d’erreur avec des types de graphiques autres que les graphiques à bulles ?**
-   - Oui, vous pouvez appliquer des barres d’erreur à différents types de graphiques pris en charge par Aspose.Slides.
+**Puis-je utiliser des barres d’erreur avec des types de graphiques autres que les graphiques à bulles ?**  
+Oui, vous pouvez appliquer des barres d’erreur à différents types de graphiques pris en charge par Aspose.Slides.
 
-3. **Quelle est la différence entre les barres d’erreur fixes et les barres d’erreur en pourcentage ?**
-   - Les valeurs fixes offrent une marge d’erreur constante, tandis que les pourcentages évoluent par rapport aux points de données.
+**Quelle est la différence entre les barres d’erreur fixes et les barres d’erreur en pourcentage ?**  
+Les valeurs fixes offrent une marge d’erreur constante, tandis que les pourcentages évoluent par rapport aux points de données.
 
-4. **Existe-t-il une limite au nombre de barres d'erreur que je peux ajouter par série ?**
-   - En règle générale, vous pouvez configurer les barres d’erreur des axes X et Y pour chaque série.
+**Existe-t-il une limite au nombre de barres d'erreur que je peux ajouter par série ?**  
+En règle générale, vous pouvez configurer les barres d’erreur des axes X et Y pour chaque série.
 
-5. **Comment gérer les erreurs lors de l’enregistrement d’une présentation ?**
-   - Assurez-vous que le répertoire de sortie existe et vérifiez les autorisations des fichiers pour éviter les problèmes de sauvegarde courants.
+**Comment gérer les erreurs lors de l’enregistrement d’une présentation ?**  
+Assurez-vous que le répertoire de sortie existe et vérifiez les autorisations des fichiers pour éviter les problèmes de sauvegarde courants.
 
 ## Ressources
 

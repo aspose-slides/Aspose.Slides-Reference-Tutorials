@@ -134,16 +134,20 @@ Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et pro
 
 ## Section FAQ
 
-1. **Qu'est-ce que le mode ZIP64 et pourquoi est-il important ?**
-   - Le mode ZIP64 permet d'enregistrer des fichiers volumineux sans atteindre les limites de taille, essentiel pour les présentations de données étendues.
-2. **Comment savoir si ma présentation nécessite une compression ZIP64 ?**
-   - Si la taille de votre fichier dépasse 4 Go ou si vous traitez beaucoup de médias intégrés, envisagez d'utiliser ZIP64.
-3. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, un essai gratuit permet d'accéder à toutes les fonctionnalités à des fins de test.
-4. **Quels sont les problèmes courants lors de l’enregistrement de présentations en Python ?**
-   - Les limitations de taille de fichier et les conflits de versions de bibliothèque sont des préoccupations fréquentes.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides avec Python ?**
-   - Vérifiez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides et des exemples complets.
+**Qu'est-ce que le mode ZIP64 et pourquoi est-il important ?**  
+Le mode ZIP64 permet d'enregistrer des fichiers volumineux sans atteindre les limites de taille, essentiel pour les présentations de données étendues.
+
+**Comment savoir si ma présentation nécessite une compression ZIP64 ?**  
+Si la taille de votre fichier dépasse 4 Go ou si vous traitez beaucoup de médias intégrés, envisagez d'utiliser ZIP64.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, un essai gratuit permet d'accéder à toutes les fonctionnalités à des fins de test.
+
+**Quels sont les problèmes courants lors de l’enregistrement de présentations en Python ?**  
+Les limitations de taille de fichier et les conflits de versions de bibliothèque sont des préoccupations fréquentes.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides avec Python ?**  
+Vérifiez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides et des exemples complets.
 
 ## Ressources
 

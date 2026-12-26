@@ -136,20 +136,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim następnym projekci
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel pobierania identyfikatorów kształtów Office Interop?**
-   - Aby w sposób unikalny identyfikować i programowo manipulować kształtami w prezentacji programu PowerPoint.
+**Jaki jest cel pobierania identyfikatorów kształtów Office Interop?**  
+Aby w sposób unikalny identyfikować i programowo manipulować kształtami w prezentacji programu PowerPoint.
 
-2. **Jak mogę efektywnie zarządzać dużymi prezentacjami za pomocą Aspose.Slides dla Java?**
-   - Stosuj efektywne techniki zarządzania pamięcią i szybko pozbywaj się zasobów.
+**Jak mogę efektywnie zarządzać dużymi prezentacjami za pomocą Aspose.Slides dla Java?**  
+Stosuj efektywne techniki zarządzania pamięcią i szybko pozbywaj się zasobów.
 
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję na potrzeby dłuższej oceny.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję na potrzeby dłuższej oceny.
 
-4. **Jakie są najczęstsze problemy podczas konfigurowania Aspose.Slides?**
-   - Nieprawidłowe zależności w konfiguracji kompilacji i niezgodności wersji między JDK i Aspose.Slides.
+**Jakie są najczęstsze problemy podczas konfigurowania Aspose.Slides?**  
+Nieprawidłowe zależności w konfiguracji kompilacji i niezgodności wersji między JDK i Aspose.Slides.
 
-5. **Jak zintegrować Aspose.Slides z istniejącą aplikacją Java?**
-   - Dodaj bibliotekę jako zależność za pomocą Maven, Gradle lub bezpośredniego pobrania, a następnie zainicjuj `Presentation` klasa ze swoimi plikami.
+**Jak zintegrować Aspose.Slides z istniejącą aplikacją Java?**  
+Dodaj bibliotekę jako zależność za pomocą Maven, Gradle lub bezpośredniego pobrania, a następnie zainicjuj `Presentation` klasa ze swoimi plikami.
 
 ## Zasoby
 

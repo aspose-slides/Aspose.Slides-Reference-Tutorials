@@ -146,20 +146,20 @@ Untuk lebih meningkatkan implementasi Anda, jelajahi opsi penyesuaian tambahan y
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka canggih yang memungkinkan Anda memanipulasi dan mengonversi berkas PowerPoint dalam aplikasi Java.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka canggih yang memungkinkan Anda memanipulasi dan mengonversi berkas PowerPoint dalam aplikasi Java.
 
-2. **Bagaimana cara membuat HTML yang saya ekspor responsif?**
-   - Dengan pengaturan `setSvgResponsiveLayout(true)` di dalam kamu `HtmlOptions` objek, yang memastikan elemen SVG beradaptasi di berbagai perangkat.
+**Bagaimana cara membuat HTML yang saya ekspor responsif?**  
+Dengan pengaturan `setSvgResponsiveLayout(true)` di dalam kamu `HtmlOptions` objek, yang memastikan elemen SVG beradaptasi di berbagai perangkat.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk akses fitur lengkap.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk akses fitur lengkap.
 
-4. **Apa cara terbaik untuk mengelola sumber daya di Java saat menggunakan Aspose.Slides?**
-   - Selalu buang `Presentation` objek setelah digunakan untuk melepaskan sumber daya sistem.
+**Apa cara terbaik untuk mengelola sumber daya di Java saat menggunakan Aspose.Slides?**  
+Selalu buang `Presentation` objek setelah digunakan untuk melepaskan sumber daya sistem.
 
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan berkas media, pertimbangkan untuk membagi menjadi beberapa ekspor HTML, dan manfaatkan praktik manajemen memori yang efisien.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan berkas media, pertimbangkan untuk membagi menjadi beberapa ekspor HTML, dan manfaatkan praktik manajemen memori yang efisien.
 
 ## Sumber daya
 

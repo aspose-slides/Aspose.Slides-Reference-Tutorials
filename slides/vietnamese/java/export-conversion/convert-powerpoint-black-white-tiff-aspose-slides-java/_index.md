@@ -155,16 +155,21 @@ Bạn đã học cách chuyển đổi bản trình bày PowerPoint thành hình
 Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi nhiều slide cùng lúc không?**
-   Có, hãy chỉ định một mảng số trang chiếu khi lưu bản trình bày.
-2. **Nén CCITT4 là gì?**
-   Đây là phương pháp nén không mất dữ liệu lý tưởng cho hình ảnh đơn sắc.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   Hãy xem xét xử lý theo từng đợt và giải phóng tài nguyên kịp thời với `dispose()`.
-4. **Aspose.Slides có hỗ trợ các định dạng hình ảnh khác không?**
-   Có, nó hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v.
-5. **Nếu tệp đầu ra quá lớn thì sao?**
-   Điều chỉnh cài đặt nén hoặc chuyển đổi từng slide riêng biệt để quản lý kích thước.
+
+**Tôi có thể chuyển đổi nhiều slide cùng lúc không?**  
+Có, hãy chỉ định một mảng số trang chiếu khi lưu bản trình bày.
+
+**Nén CCITT4 là gì?**  
+Đây là phương pháp nén không mất dữ liệu lý tưởng cho hình ảnh đơn sắc.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy xem xét xử lý theo từng đợt và giải phóng tài nguyên kịp thời với `dispose()`.
+
+**Aspose.Slides có hỗ trợ các định dạng hình ảnh khác không?**  
+Có, nó hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v.
+
+**Nếu tệp đầu ra quá lớn thì sao?**  
+Điều chỉnh cài đặt nén hoặc chuyển đổi từng slide riêng biệt để quản lý kích thước.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

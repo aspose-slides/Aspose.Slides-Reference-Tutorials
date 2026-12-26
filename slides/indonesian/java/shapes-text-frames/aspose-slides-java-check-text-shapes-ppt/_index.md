@@ -131,16 +131,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengotomatiskan prose
 Siap untuk menerapkan keterampilan ini? Cobalah menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides di komputer saya?**
-   Anda dapat menambahkannya melalui Maven atau Gradle, atau mengunduh pustaka langsung dari halaman rilis mereka.
-2. **Apa itu kotak teks dalam istilah PowerPoint?**
-   Kotak teks adalah BentukOtomatis yang berisi konten tekstual dalam slide.
-3. **Dapatkah saya menggunakan ini dengan presentasi selain file PPTX?**
-   Ya, Aspose.Slides mendukung berbagai format presentasi termasuk PPT dan ODP.
-4. **Bagaimana cara menangani pengecualian saat memuat presentasi?**
-   Gunakan blok try-catch untuk mengelola file tidak ditemukan atau kesalahan terkait format secara efektif.
-5. **Apa sajakah kasus penggunaan untuk fungsi ini?**
-   Mengotomatiskan pembuatan laporan, ekstraksi data dari slide, validasi presentasi, dan integrasi CRM hanyalah beberapa contoh.
+
+**Bagaimana cara menginstal Aspose.Slides di komputer saya?**  
+Anda dapat menambahkannya melalui Maven atau Gradle, atau mengunduh pustaka langsung dari halaman rilis mereka.
+
+**Apa itu kotak teks dalam istilah PowerPoint?**  
+Kotak teks adalah BentukOtomatis yang berisi konten tekstual dalam slide.
+
+**Dapatkah saya menggunakan ini dengan presentasi selain file PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format presentasi termasuk PPT dan ODP.
+
+**Bagaimana cara menangani pengecualian saat memuat presentasi?**  
+Gunakan blok try-catch untuk mengelola file tidak ditemukan atau kesalahan terkait format secara efektif.
+
+**Apa sajakah kasus penggunaan untuk fungsi ini?**  
+Mengotomatiskan pembuatan laporan, ekstraksi data dari slide, validasi presentasi, dan integrasi CRM hanyalah beberapa contoh.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

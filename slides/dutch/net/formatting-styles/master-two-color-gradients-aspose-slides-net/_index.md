@@ -131,16 +131,21 @@ Ontdek de verdere aanpassingsopties binnen Aspose.Slides, zoals het toevoegen va
 Probeer deze stappen eens uit bij uw volgende project en ontdek hoe eenvoudig u professionele presentatiebeelden kunt maken!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de meegeleverde installatieopdrachten voor .NET CLI of Package Manager.
-2. **Kan ik andere kleurverlopen toepassen dan tweekleurige kleurverlopen?**
-   - Ja, verkennen `GradientStyle` instellingen om ze verder aan te passen.
-3. **Wat moet ik doen als mijn gerenderde afbeeldingen er vervormd uitzien?**
-   - Controleer de renderafmetingen en zorg dat de juiste beeldverhoudingen worden gehandhaafd.
-4. **Is Aspose.Slides compatibel met .NET Core?**
-   - Absoluut! Het is ontworpen voor zowel .NET Framework als .NET Core.
-5. **Waar kan ik meer informatie vinden over geavanceerde functies?**
-   - Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de meegeleverde installatieopdrachten voor .NET CLI of Package Manager.
+
+**Kan ik andere kleurverlopen toepassen dan tweekleurige kleurverlopen?**  
+Ja, verkennen `GradientStyle` instellingen om ze verder aan te passen.
+
+**Wat moet ik doen als mijn gerenderde afbeeldingen er vervormd uitzien?**  
+Controleer de renderafmetingen en zorg dat de juiste beeldverhoudingen worden gehandhaafd.
+
+**Is Aspose.Slides compatibel met .NET Core?**  
+Absoluut! Het is ontworpen voor zowel .NET Framework als .NET Core.
+
+**Waar kan ik meer informatie vinden over geavanceerde functies?**  
+Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Referentie](https://reference.aspose.com/slides/net/)

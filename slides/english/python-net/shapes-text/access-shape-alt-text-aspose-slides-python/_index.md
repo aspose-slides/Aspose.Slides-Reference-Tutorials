@@ -140,20 +140,20 @@ Ready to put your new skills to work? Implement this solution in your next proje
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python used for?**
-   - It's a library for automating PowerPoint tasks in Python, including creating, editing, and converting presentations.
+**What is Aspose.Slides for Python used for?**  
+It's a library for automating PowerPoint tasks in Python, including creating, editing, and converting presentations.
 
-2. **How do I handle multiple slides with shapes?**
-   - Iterate over each slide using `pres.slides` and apply the shape retrieval process to each one.
+**How do I handle multiple slides with shapes?**  
+Iterate over each slide using `pres.slides` and apply the shape retrieval process to each one.
 
-3. **Can I retrieve alternative text from images within group shapes?**
-   - Yes, by iterating through nested shapes as demonstrated in the guide.
+**Can I retrieve alternative text from images within group shapes?**  
+Yes, by iterating through nested shapes as demonstrated in the guide.
 
-4. **What should I do if alternative text is missing for some shapes?**
-   - Implement a check and provide default or placeholder text where necessary.
+**What should I do if alternative text is missing for some shapes?**  
+Implement a check and provide default or placeholder text where necessary.
 
-5. **How can I integrate Aspose.Slides with other Python libraries?**
-   - Leverage its compatibility with standard data handling libraries like pandas for enhanced functionality.
+**How can I integrate Aspose.Slides with other Python libraries?**  
+Leverage its compatibility with standard data handling libraries like pandas for enhanced functionality.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

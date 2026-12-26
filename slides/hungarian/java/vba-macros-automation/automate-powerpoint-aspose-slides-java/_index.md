@@ -167,17 +167,21 @@ PowerPoint prezentációk Aspose.Slides for Java segítségével történő auto
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan állítsam be az Aspose.Slides-t, ha új vagyok a Java-ban?**
-   - Kezdjük a JDK telepítésével és egy Java IDE beállításával, például az IntelliJ IDEA-val vagy az Eclipse-szel.
-   
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted az alapvető funkciókat.
-3. **Milyen fájlformátumokat támogat az Aspose.Slides bemenet/kimenet esetén?**
-   - Támogatja a PPT, PPTX és más népszerű prezentációs formátumokat.
-4. **Hogyan kezeljem a prezentációk betöltésekor fellépő hibákat?**
-   - Használj try-catch blokkokat a kivételek kezelésére és az erőforrások megfelelő felszabadításának biztosítására.
-5. **Lehetséges automatizálni a diaátmeneteket az Aspose.Slides segítségével?**
-   - Igen, programozottan beállíthat diaátmeneteket a gördülékenyebb prezentációfolyam érdekében.
+
+**Hogyan állítsam be az Aspose.Slides-t, ha új vagyok a Java-ban?**  
+Kezdjük a JDK telepítésével és egy Java IDE beállításával, például az IntelliJ IDEA-val vagy az Eclipse-szel.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted az alapvető funkciókat.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides bemenet/kimenet esetén?**  
+Támogatja a PPT, PPTX és más népszerű prezentációs formátumokat.
+
+**Hogyan kezeljem a prezentációk betöltésekor fellépő hibákat?**  
+Használj try-catch blokkokat a kivételek kezelésére és az erőforrások megfelelő felszabadításának biztosítására.
+
+**Lehetséges automatizálni a diaátmeneteket az Aspose.Slides segítségével?**  
+Igen, programozottan beállíthat diaátmeneteket a gördülékenyebb prezentációfolyam érdekében.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

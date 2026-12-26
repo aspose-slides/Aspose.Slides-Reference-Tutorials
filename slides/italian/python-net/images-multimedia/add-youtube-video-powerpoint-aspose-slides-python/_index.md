@@ -145,20 +145,20 @@ Esplora le funzionalità aggiuntive di Aspose.Slides per personalizzare e automa
 
 ## Sezione FAQ
 
-1. **Come posso garantire la compatibilità video in PowerPoint?** 
-   Assicurati che il collegamento YouTube incorporato sia corretto e prova la riproduzione in PowerPoint dopo l'incorporamento.
+**Come posso garantire la compatibilità video in PowerPoint?**  
+Assicurati che il collegamento YouTube incorporato sia corretto e prova la riproduzione in PowerPoint dopo l'incorporamento.
 
-2. **Posso aggiungere video da fonti diverse da YouTube?**
-   Sì, puoi incorporare video da qualsiasi fonte modificando opportunamente il formato URL.
+**Posso aggiungere video da fonti diverse da YouTube?**  
+Sì, puoi incorporare video da qualsiasi fonte modificando opportunamente il formato URL.
 
-3. **Quali sono i problemi più comuni con l'incorporamento di fotogrammi video?**
-   Tra i problemi più comuni rientrano URL errati o restrizioni di rete che bloccano l'accesso ai video.
+**Quali sono i problemi più comuni con l'incorporamento di fotogrammi video?**  
+Tra i problemi più comuni rientrano URL errati o restrizioni di rete che bloccano l'accesso ai video.
 
-4. **Come posso risolvere gli errori di caricamento delle miniature?**
-   Verifica che il link di YouTube e l'URI della miniatura siano corretti e controlla la tua connessione Internet.
+**Come posso risolvere gli errori di caricamento delle miniature?**  
+Verifica che il link di YouTube e l'URI della miniatura siano corretti e controlla la tua connessione Internet.
 
-5. **Aspose.Slides è gratuito per tutte le funzionalità?**
-   Sebbene sia disponibile una prova gratuita, per alcune funzionalità avanzate è necessario acquistare una licenza.
+**Aspose.Slides è gratuito per tutte le funzionalità?**  
+Sebbene sia disponibile una prova gratuita, per alcune funzionalità avanzate è necessario acquistare una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

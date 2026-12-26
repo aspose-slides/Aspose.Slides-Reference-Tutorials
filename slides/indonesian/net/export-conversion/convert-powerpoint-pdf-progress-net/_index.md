@@ -120,16 +120,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi presentasi
 Jelajahi fitur Aspose.Slides lebih lanjut atau pertimbangkan untuk mengintegrasikan pustaka tambahan untuk memperluas fungsionalitas.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides di Windows?**
-   - Gunakan NuGet Package Manager UI atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
-2. **Bisakah fitur ini menangani presentasi besar secara efisien?**
-   - Ya, dengan pengaturan pengelolaan sumber daya dan pengoptimalan yang tepat.
-3. **Apa saja masalah umum selama konversi?**
-   - Pastikan jalur berkas benar dan sumber daya dibuang dengan benar untuk menghindari pengecualian.
-4. **Bagaimana saya dapat mengintegrasikan Aspose.Slides ke dalam aplikasi web?**
-   - Gunakan kerangka kerja .NET Core untuk menggabungkan fungsionalitas Aspose dalam proyek ASP.NET Anda.
-5. **Format apa lagi yang dapat dikonversi ke Aspose.Slides selain PDF?**
-   - Mendukung berbagai format termasuk gambar, HTML, dan banyak lagi.
+
+**Bagaimana cara menginstal Aspose.Slides di Windows?**  
+Gunakan NuGet Package Manager UI atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
+
+**Bisakah fitur ini menangani presentasi besar secara efisien?**  
+Ya, dengan pengaturan pengelolaan sumber daya dan pengoptimalan yang tepat.
+
+**Apa saja masalah umum selama konversi?**  
+Pastikan jalur berkas benar dan sumber daya dibuang dengan benar untuk menghindari pengecualian.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.Slides ke dalam aplikasi web?**  
+Gunakan kerangka kerja .NET Core untuk menggabungkan fungsionalitas Aspose dalam proyek ASP.NET Anda.
+
+**Format apa lagi yang dapat dikonversi ke Aspose.Slides selain PDF?**  
+Mendukung berbagai format termasuk gambar, HTML, dan banyak lagi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

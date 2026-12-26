@@ -136,16 +136,20 @@ den här handledningen har du lärt dig hur du lägger till en stor blob-bild i 
 
 ## FAQ-sektion
 
-1. **Vad är en blob-bild?**
-   - En "blob" hänvisar till ett binärt stort objekt, ofta används för att lagra stora filer som bilder.
-2. **Kan jag lägga till flera bilder samtidigt?**
-   - Ja, iterera över flera filsökvägar och upprepa tilläggsprocessen för varje bild.
-3. **Hur hanterar jag undantag när jag lägger till bilder?**
-   - Använd try-catch-block för att hantera undantag under filoperationer.
-4. **Finns det något sätt att optimera minnesanvändningen ytterligare?**
-   - Utöver att använda `KeepLocked`, överväg att komprimera bilder innan du bäddar in dem.
-5. **Vad ska jag göra om bilden inte visas korrekt i presentationen?**
-   - Verifiera sökvägen och se till att bilden är tillgänglig; kontrollera om det finns fel under filläsning.
+**Vad är en blob-bild?**  
+En "blob" hänvisar till ett binärt stort objekt, ofta används för att lagra stora filer som bilder.
+
+**Kan jag lägga till flera bilder samtidigt?**  
+Ja, iterera över flera filsökvägar och upprepa tilläggsprocessen för varje bild.
+
+**Hur hanterar jag undantag när jag lägger till bilder?**  
+Använd try-catch-block för att hantera undantag under filoperationer.
+
+**Finns det något sätt att optimera minnesanvändningen ytterligare?**  
+Utöver att använda `KeepLocked`, överväg att komprimera bilder innan du bäddar in dem.
+
+**Vad ska jag göra om bilden inte visas korrekt i presentationen?**  
+Verifiera sökvägen och se till att bilden är tillgänglig; kontrollera om det finns fel under filläsning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

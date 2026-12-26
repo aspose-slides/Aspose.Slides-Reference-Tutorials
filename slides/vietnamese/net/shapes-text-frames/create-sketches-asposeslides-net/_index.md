@@ -166,20 +166,20 @@ Bạn đã sẵn sàng để bắt đầu tạo các hình dạng phác thảo �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI, Package Manager hoặc NuGet Package Manager UI.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI, Package Manager hoặc NuGet Package Manager UI.
 
-2. **Tôi có thể áp dụng hiệu ứng phác thảo cho các hình dạng khác không?**
-   - Có, phương pháp tương tự có thể áp dụng cho nhiều loại hình dạng khác nhau được Aspose.Slides hỗ trợ.
+**Tôi có thể áp dụng hiệu ứng phác thảo cho các hình dạng khác không?**  
+Có, phương pháp tương tự có thể áp dụng cho nhiều loại hình dạng khác nhau được Aspose.Slides hỗ trợ.
 
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng bao gồm PPTX, PDF và hình ảnh như PNG.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng bao gồm PPTX, PDF và hình ảnh như PNG.
 
-4. **Có bất kỳ chi phí cấp phép nào cho Aspose.Slides không?**
-   - Có bản dùng thử miễn phí; hãy mua giấy phép để sử dụng và có nhiều tính năng hơn.
+**Có bất kỳ chi phí cấp phép nào cho Aspose.Slides không?**  
+Có bản dùng thử miễn phí; hãy mua giấy phép để sử dụng và có nhiều tính năng hơn.
 
-5. **Tôi có thể tích hợp Aspose.Slides với các ứng dụng khác không?**
-   - Có, nó tích hợp tốt với nhiều hệ thống và nền tảng dựa trên .NET.
+**Tôi có thể tích hợp Aspose.Slides với các ứng dụng khác không?**  
+Có, nó tích hợp tốt với nhiều hệ thống và nền tảng dựa trên .NET.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

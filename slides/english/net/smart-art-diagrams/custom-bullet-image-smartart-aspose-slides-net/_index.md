@@ -142,20 +142,20 @@ By following this guide, you have successfully customized a SmartArt node with a
 
 ## FAQ Section
 
-1. **How can I change the size of the bullet image?**
-   - Adjust the `Stretch` mode to fit different sizes or manually resize images before adding them.
+**How can I change the size of the bullet image?**  
+Adjust the `Stretch` mode to fit different sizes or manually resize images before adding them.
 
-2. **What file formats are supported for custom bullets?**
-   - Common formats like JPEG, PNG, and BMP are supported; ensure compatibility by converting files as needed.
+**What file formats are supported for custom bullets?**  
+Common formats like JPEG, PNG, and BMP are supported; ensure compatibility by converting files as needed.
 
-3. **Can I apply this customization to all nodes in a SmartArt graphic?**
-   - Yes, iterate through `smart.AllNodes` and apply similar settings to each node.
+**Can I apply this customization to all nodes in a SmartArt graphic?**  
+Yes, iterate through `smart.AllNodes` and apply similar settings to each node.
 
-4. **What should I do if my image doesn't load?**
-   - Verify the file path is correct and ensure the image exists at that location.
+**What should I do if my image doesn't load?**  
+Verify the file path is correct and ensure the image exists at that location.
 
-5. **How can I further customize my SmartArt graphics?**
-   - Explore other properties of `ISmartArt` and `ISmartArtNode` to adjust colors, styles, and more.
+**How can I further customize my SmartArt graphics?**  
+Explore other properties of `ISmartArt` and `ISmartArtNode` to adjust colors, styles, and more.
 
 ## Resources
 

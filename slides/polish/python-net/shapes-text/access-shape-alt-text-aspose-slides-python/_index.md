@@ -135,20 +135,20 @@ Gotowy, aby wykorzystać swoje nowe umiejętności? Wdróż to rozwiązanie w sw
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - Jest to biblioteka umożliwiająca automatyzację zadań programu PowerPoint w języku Python, w tym tworzenie, edycję i konwertowanie prezentacji.
+**Do czego służy Aspose.Slides for Python?**  
+Jest to biblioteka umożliwiająca automatyzację zadań programu PowerPoint w języku Python, w tym tworzenie, edycję i konwertowanie prezentacji.
 
-2. **Jak radzić sobie z wieloma slajdami zawierającymi kształty?**
-   - Powtarzaj każdy slajd, używając `pres.slides` i zastosować do każdego z nich proces odzyskiwania kształtu.
+**Jak radzić sobie z wieloma slajdami zawierającymi kształty?**  
+Powtarzaj każdy slajd, używając `pres.slides` i zastosować do każdego z nich proces odzyskiwania kształtu.
 
-3. **Czy mogę pobrać tekst alternatywny z obrazów w obrębie kształtów grupy?**
-   - Tak, poprzez iterację zagnieżdżonych kształtów, jak pokazano w przewodniku.
+**Czy mogę pobrać tekst alternatywny z obrazów w obrębie kształtów grupy?**  
+Tak, poprzez iterację zagnieżdżonych kształtów, jak pokazano w przewodniku.
 
-4. **Co zrobić, jeśli przy niektórych kształtach brakuje tekstu alternatywnego?**
-   - Wprowadź kontrolę i w razie potrzeby podaj tekst domyślny lub zastępczy.
+**Co zrobić, jeśli przy niektórych kształtach brakuje tekstu alternatywnego?**  
+Wprowadź kontrolę i w razie potrzeby podaj tekst domyślny lub zastępczy.
 
-5. **Jak mogę zintegrować Aspose.Slides z innymi bibliotekami Pythona?**
-   - Wykorzystaj jego zgodność ze standardowymi bibliotekami przetwarzania danych, takimi jak pandas, w celu uzyskania rozszerzonej funkcjonalności.
+**Jak mogę zintegrować Aspose.Slides z innymi bibliotekami Pythona?**  
+Wykorzystaj jego zgodność ze standardowymi bibliotekami przetwarzania danych, takimi jak pandas, w celu uzyskania rozszerzonej funkcjonalności.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

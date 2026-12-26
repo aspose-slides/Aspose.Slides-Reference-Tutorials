@@ -117,16 +117,21 @@ Vous maîtrisez désormais parfaitement le découpage de texte en colonnes avec 
 Prêt à mettre en œuvre cette solution ? Essayez-la et constatez l'impact positif qu'elle aura sur votre flux de travail !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque permettant la manipulation de présentations PowerPoint par programmation.
-2. **Comment gérer efficacement les fichiers volumineux ?**
-   - Traitez les diapositives de manière incrémentielle et utilisez des opérations par lots lorsque cela est possible.
-3. **Puis-je personnaliser la largeur des colonnes lors du fractionnement du texte ?**
-   - Actuellement, l'accent est mis sur la distribution du contenu ; des ajustements manuels peuvent être nécessaires après le fractionnement.
-4. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Oui, il prend en charge une large gamme de formats et de versions.
-5. **Où puis-je trouver plus de ressources pour Aspose.Slides ?**
-   - Vérifiez le [documentation officielle](https://reference.aspose.com/slides/python-net/) et des forums de soutien.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque permettant la manipulation de présentations PowerPoint par programmation.
+
+**Comment gérer efficacement les fichiers volumineux ?**  
+Traitez les diapositives de manière incrémentielle et utilisez des opérations par lots lorsque cela est possible.
+
+**Puis-je personnaliser la largeur des colonnes lors du fractionnement du texte ?**  
+Actuellement, l'accent est mis sur la distribution du contenu ; des ajustements manuels peuvent être nécessaires après le fractionnement.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Oui, il prend en charge une large gamme de formats et de versions.
+
+**Où puis-je trouver plus de ressources pour Aspose.Slides ?**  
+Vérifiez le [documentation officielle](https://reference.aspose.com/slides/python-net/) et des forums de soutien.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

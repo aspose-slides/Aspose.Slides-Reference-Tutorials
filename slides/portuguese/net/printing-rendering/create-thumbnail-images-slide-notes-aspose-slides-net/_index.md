@@ -96,16 +96,22 @@ A adesão a essas práticas recomendadas garante um comportamento de aplicativo 
 Seguindo este guia, você aprendeu a gerar miniaturas de imagens a partir de anotações de slides usando o Aspose.Slides para .NET. Essa funcionalidade pode aprimorar significativamente seus recursos de gerenciamento de apresentações. Explore mais recursos do Aspose.Slides para enriquecer ainda mais seus aplicativos.
 Para continuar aprimorando suas habilidades, aprofunde-se no [Documentação Aspose](https://reference.aspose.com/slides/net/) e experimentar outras funcionalidades oferecidas pela biblioteca.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca abrangente para gerenciar apresentações do PowerPoint em aplicativos .NET.
-2. **Como instalo o Aspose.Slides?**
-   - Use NuGet, .NET CLI ou Gerenciador de Pacotes, conforme detalhado acima.
-3. **Posso gerar miniaturas de todos os slides de uma só vez?**
-   - Sim, itere através de `pres.Slides` e aplique a mesma lógica para cada slide.
-4. **Quais formatos de imagem são suportados para salvar miniaturas?**
-   - O Aspose.Slides suporta vários formatos como JPEG, PNG, BMP, etc.
-5. **Há algum impacto no desempenho ao gerar miniaturas de apresentações grandes?**
-   - Otimize seu código conforme discutido na seção Considerações de desempenho para mitigar quaisquer possíveis lentidões.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca abrangente para gerenciar apresentações do PowerPoint em aplicativos .NET.
+
+**Como instalo o Aspose.Slides?**  
+Use NuGet, .NET CLI ou Gerenciador de Pacotes, conforme detalhado acima.
+
+**Posso gerar miniaturas de todos os slides de uma só vez?**  
+Sim, itere através de `pres.Slides` e aplique a mesma lógica para cada slide.
+
+**Quais formatos de imagem são suportados para salvar miniaturas?**  
+O Aspose.Slides suporta vários formatos como JPEG, PNG, BMP, etc.
+
+**Há algum impacto no desempenho ao gerar miniaturas de apresentações grandes?**  
+Otimize seu código conforme discutido na seção Considerações de desempenho para mitigar quaisquer possíveis lentidões.
+
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/net/)
 - [Baixe o Aspose.Slides](https://releases.aspose.com/slides/net/)

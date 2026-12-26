@@ -126,20 +126,20 @@ Perché non provi a implementare queste soluzioni nel tuo prossimo progetto di p
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una potente libreria .NET per lavorare con le presentazioni di PowerPoint a livello di programmazione.
-   
-2. **Come posso assicurarmi che i font siano disponibili su sistemi diversi?**
-   - Recuperando e gestendo le directory dei font come dimostrato.
-   
-3. **Posso utilizzare font personalizzati non installati di default sul sistema?**
-   - Sì, puoi specificare cartelle di font esterne utilizzando `FontsLoader.GetFontFolders()`.
+**Che cos'è Aspose.Slides?**  
+Una potente libreria .NET per lavorare con le presentazioni di PowerPoint a livello di programmazione.
 
-4. **Cosa succede se Aspose.Slides non riesce a trovare un font specificato?**
-   - Verificare che il percorso del font sia stato aggiunto correttamente e sia accessibile.
-   
-5. **Come faccio a gestire le prestazioni quando gestisco molti font?**
-   - Precarica i font necessari, mantieni aggiornate le tue librerie e gestisci la memoria in modo efficiente.
+**Come posso assicurarmi che i font siano disponibili su sistemi diversi?**  
+Recuperando e gestendo le directory dei font come dimostrato.
+
+**Posso utilizzare font personalizzati non installati di default sul sistema?**  
+Sì, puoi specificare cartelle di font esterne utilizzando `FontsLoader.GetFontFolders()`.
+
+**Cosa succede se Aspose.Slides non riesce a trovare un font specificato?**  
+Verificare che il percorso del font sia stato aggiunto correttamente e sia accessibile.
+
+**Come faccio a gestire le prestazioni quando gestisco molti font?**  
+Precarica i font necessari, mantieni aggiornate le tue librerie e gestisci la memoria in modo efficiente.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

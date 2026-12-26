@@ -144,16 +144,21 @@ Considere explorar otras funciones de Aspose.Slides, como transiciones de diapos
 **Llamada a la acción**¡Prueba estas técnicas en tus proyectos hoy mismo! Comparte tus experiencias y los desafíos que encuentres.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregarlo a tu proyecto.
-2. **¿Puedo cambiar la configuración de fuente solo para diapositivas específicas?**
-   - Sí, aplique opciones de renderizado por diapositiva dentro del bucle que maneja cada diapositiva.
-3. **¿Cuáles son los problemas comunes al guardar imágenes de diapositivas?**
-   - Asegúrese de que existan rutas y verifique que tenga permisos de escritura en el directorio de salida.
-4. **¿Cómo obtengo una licencia temporal para Aspose.Slides?**
-   - Visite el sitio oficial para solicitar una licencia de prueba gratuita de 30 días.
-5. **¿Puedo renderizar diapositivas en formatos distintos a imágenes?**
-   - Por supuesto, explora opciones como la exportación a PDF usando `pres.save()` con diferentes formatos.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo a tu proyecto.
+
+**¿Puedo cambiar la configuración de fuente solo para diapositivas específicas?**  
+Sí, aplique opciones de renderizado por diapositiva dentro del bucle que maneja cada diapositiva.
+
+**¿Cuáles son los problemas comunes al guardar imágenes de diapositivas?**  
+Asegúrese de que existan rutas y verifique que tenga permisos de escritura en el directorio de salida.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
+Visite el sitio oficial para solicitar una licencia de prueba gratuita de 30 días.
+
+**¿Puedo renderizar diapositivas en formatos distintos a imágenes?**  
+Por supuesto, explora opciones como la exportación a PDF usando `pres.save()` con diferentes formatos.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

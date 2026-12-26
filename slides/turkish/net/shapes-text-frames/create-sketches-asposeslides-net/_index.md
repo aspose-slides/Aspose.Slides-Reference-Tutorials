@@ -166,20 +166,20 @@ Benzersiz çizilmiş şekiller oluşturmaya başlamaya hazır mısınız? Bu ç�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Sağlanan kurulum komutlarını .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzü aracılığıyla kullanın.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Sağlanan kurulum komutlarını .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzü aracılığıyla kullanın.
 
-2. **Diğer şekillere çizim efektleri uygulayabilir miyim?**
-   - Evet, aynı yöntem Aspose.Slides tarafından desteklenen çeşitli şekil tiplerine uygulanabilir.
+**Diğer şekillere çizim efektleri uygulayabilir miyim?**  
+Evet, aynı yöntem Aspose.Slides tarafından desteklenen çeşitli şekil tiplerine uygulanabilir.
 
-3. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX, PDF ve PNG gibi görseller de dahil olmak üzere birden fazla formatı destekler.
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX, PDF ve PNG gibi görseller de dahil olmak üzere birden fazla formatı destekler.
 
-4. **Aspose.Slides için herhangi bir lisanslama maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; genişletilmiş özellikler ve kullanım için lisans satın alın.
+**Aspose.Slides için herhangi bir lisanslama maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; genişletilmiş özellikler ve kullanım için lisans satın alın.
 
-5. **Aspose.Slides'ı diğer uygulamalarla entegre edebilir miyim?**
-   - Evet, çeşitli .NET tabanlı sistemler ve platformlarla iyi bir şekilde entegre olur.
+**Aspose.Slides'ı diğer uygulamalarla entegre edebilir miyim?**  
+Evet, çeşitli .NET tabanlı sistemler ve platformlarla iyi bir şekilde entegre olur.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

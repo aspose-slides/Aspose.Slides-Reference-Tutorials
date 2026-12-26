@@ -139,20 +139,20 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
 
-2. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Postępuj zgodnie z instrukcjami instalacji podanymi powyżej, korzystając z .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Postępuj zgodnie z instrukcjami instalacji podanymi powyżej, korzystając z .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
 
-3. **Czy mogę użyć tego kodu w dowolnej wersji .NET?**
-   - Tak, ale należy zadbać o zgodność z docelową strukturą projektu.
+**Czy mogę użyć tego kodu w dowolnej wersji .NET?**  
+Tak, ale należy zadbać o zgodność z docelową strukturą projektu.
 
-4. **Co zrobić, jeśli mój stół nie ma pierwszego kształtu na slajdzie?**
-   - Dostosuj indeks w `pres.Slides[0].Shapes` aby wskazać właściwy kształt.
+**Co zrobić, jeśli mój stół nie ma pierwszego kształtu na slajdzie?**  
+Dostosuj indeks w `pres.Slides[0].Shapes` aby wskazać właściwy kształt.
 
-5. **Jak poradzić sobie z tabelami rozmieszczonymi na wielu slajdach?**
-   - Przejdź przez każdy slajd i zastosuj tę samą logikę, aby zidentyfikować połączone komórki.
+**Jak poradzić sobie z tabelami rozmieszczonymi na wielu slajdach?**  
+Przejdź przez każdy slajd i zastosuj tę samą logikę, aby zidentyfikować połączone komórki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

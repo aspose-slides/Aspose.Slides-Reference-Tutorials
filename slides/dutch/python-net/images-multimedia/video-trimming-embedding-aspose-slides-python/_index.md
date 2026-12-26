@@ -132,16 +132,20 @@ Je weet nu hoe je video's kunt bijsnijden en insluiten in PowerPoint-dia's met A
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken met behulp van Python.
-2. **Hoe begin ik met het bijsnijden van video's in Aspose.Slides?**
-   - Installeer Aspose.Slides, stel uw omgeving in zoals hierboven beschreven en volg de implementatiestappen.
-3. **Kan ik een deel van een video inkorten voor mijn presentatie?**
-   - Ja, door aanpassing `trim_from_start` En `trim_from_end`, kunt u aangeven welke secties u in uw presentatie wilt opnemen.
-4. **Zijn er beperkingen aan de bestandsgrootte of het videoformaat?**
-   - Hoewel Aspose.Slides verschillende videoformaten ondersteunt, moet u rekening houden met de systeembronnen bij het verwerken van grote bestanden.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**
-   - Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken met behulp van Python.
+
+**Hoe begin ik met het bijsnijden van video's in Aspose.Slides?**  
+Installeer Aspose.Slides, stel uw omgeving in zoals hierboven beschreven en volg de implementatiestappen.
+
+**Kan ik een deel van een video inkorten voor mijn presentatie?**  
+Ja, door aanpassing `trim_from_start` En `trim_from_end`, kunt u aangeven welke secties u in uw presentatie wilt opnemen.
+
+**Zijn er beperkingen aan de bestandsgrootte of het videoformaat?**  
+Hoewel Aspose.Slides verschillende videoformaten ondersteunt, moet u rekening houden met de systeembronnen bij het verwerken van grote bestanden.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**  
+Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

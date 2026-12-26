@@ -189,16 +189,20 @@ Untuk mengeksplorasi fitur Aspose.Slides lebih lanjut, pelajari dokumentasinya y
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam Java.
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk melamar.
-3. **Bisakah saya mengekspor beberapa bentuk sekaligus?**
-   - Ya, ulangi koleksi bentuk dan ekspor masing-masing sesuai kebutuhan.
-4. **Apa saja kesalahan umum selama ekspor SVG?**
-   - Periksa jalur berkas, pastikan kompatibilitas versi pustaka yang benar, dan tangani pengecualian dengan benar.
-5. **Apakah Aspose.Slides Java cocok untuk aplikasi skala besar?**
-   - Tentu saja, dengan manajemen sumber daya yang tepat, ia dapat ditingkatkan dengan baik di lingkungan perusahaan.
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam Java.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk melamar.
+
+**Bisakah saya mengekspor beberapa bentuk sekaligus?**  
+Ya, ulangi koleksi bentuk dan ekspor masing-masing sesuai kebutuhan.
+
+**Apa saja kesalahan umum selama ekspor SVG?**  
+Periksa jalur berkas, pastikan kompatibilitas versi pustaka yang benar, dan tangani pengecualian dengan benar.
+
+**Apakah Aspose.Slides Java cocok untuk aplikasi skala besar?**  
+Tentu saja, dengan manajemen sumber daya yang tepat, ia dapat ditingkatkan dengan baik di lingkungan perusahaan.
 
 ## Sumber daya
 

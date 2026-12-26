@@ -128,16 +128,21 @@ By following this tutorial, you've learned how to generate thumbnails for slide 
 Explore further features of Aspose.Slides and consider integrating it into larger projects requiring comprehensive PowerPoint management solutions.
 
 ## FAQ Section
-1. **What is the main use case for generating thumbnails in presentations?**
-   - Thumbnails are used for previewing contents quickly, enhancing usability in web applications or document management systems.
-2. **Can I generate thumbnails for all shapes on a slide?**
-   - Yes, iterate through `slide.Shapes` to capture images of each shape.
-3. **Is there any licensing requirement for Aspose.Slides?**
-   - A license is required for full functionality. Consider starting with a free trial or temporary license.
-4. **What file formats can be saved as thumbnails?**
-   - Common formats include PNG, JPEG, and BMP. Refer to the `Save` method's documentation for more details.
-5. **How do I handle large presentations efficiently?**
-   - Optimize memory usage by disposing of images and shapes promptly after processing.
+
+**What is the main use case for generating thumbnails in presentations?**  
+Thumbnails are used for previewing contents quickly, enhancing usability in web applications or document management systems.
+
+**Can I generate thumbnails for all shapes on a slide?**  
+Yes, iterate through `slide.Shapes` to capture images of each shape.
+
+**Is there any licensing requirement for Aspose.Slides?**  
+A license is required for full functionality. Consider starting with a free trial or temporary license.
+
+**What file formats can be saved as thumbnails?**  
+Common formats include PNG, JPEG, and BMP. Refer to the `Save` method's documentation for more details.
+
+**How do I handle large presentations efficiently?**  
+Optimize memory usage by disposing of images and shapes promptly after processing.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

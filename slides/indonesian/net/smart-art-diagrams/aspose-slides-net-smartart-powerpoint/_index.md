@@ -155,20 +155,20 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Terapkan solusi ini dalam pr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah warna teks pada simpul SmartArt?**
-   - Menggunakan `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` untuk menyesuaikan warna teks.
+**Bagaimana cara mengubah warna teks pada simpul SmartArt?**  
+Menggunakan `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` untuk menyesuaikan warna teks.
 
-2. **Apa saja tata letak SmartArt umum yang tersedia di Aspose.Slides untuk .NET?**
-   - Tata letak yang populer meliputi Hirarkis, Proses, Siklus, Matriks, dan Piramida.
+**Apa saja tata letak SmartArt umum yang tersedia di Aspose.Slides untuk .NET?**  
+Tata letak yang populer meliputi Hirarkis, Proses, Siklus, Matriks, dan Piramida.
 
-3. **Bisakah saya menambahkan gambar ke node SmartArt?**
-   - Ya, gunakan `Shapes.AddPictureFrame()` dalam node untuk menyisipkan gambar.
+**Bisakah saya menambahkan gambar ke node SmartArt?**  
+Ya, gunakan `Shapes.AddPictureFrame()` dalam node untuk menyisipkan gambar.
 
-4. **Bagaimana cara mengatasi kesalahan saat menyimpan presentasi?**
-   - Pastikan semua objek diinisialisasi dan dibuang dengan benar sebelum menyimpan.
+**Bagaimana cara mengatasi kesalahan saat menyimpan presentasi?**  
+Pastikan semua objek diinisialisasi dan dibuang dengan benar sebelum menyimpan.
 
-5. **Apakah Aspose.Slides untuk .NET cocok untuk presentasi berskala besar?**
-   - Tentu saja, ia dirancang untuk menangani presentasi kompleks secara efisien dengan fitur-fitur tangguh.
+**Apakah Aspose.Slides untuk .NET cocok untuk presentasi berskala besar?**  
+Tentu saja, ia dirancang untuk menangani presentasi kompleks secara efisien dengan fitur-fitur tangguh.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

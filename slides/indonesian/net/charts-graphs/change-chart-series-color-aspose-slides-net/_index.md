@@ -140,16 +140,20 @@ Langkah selanjutnya termasuk menjelajahi penyesuaian bagan lainnya seperti menam
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides dalam proyek .NET Core?**
-   - Gunakan `dotnet add package` perintah seperti yang ditunjukkan sebelumnya untuk mengintegrasikannya dengan mulus.
-2. **Bisakah saya mengubah warna beberapa titik data sekaligus?**
-   - Ya, lakukan pengulangan melalui titik data Anda dan terapkan perubahan dalam pengulangan tersebut.
-3. **Apakah ada batasan berapa banyak bagan yang dapat saya modifikasi dalam sebuah presentasi?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan presentasi yang sangat besar.
-4. **Bagaimana cara mengembalikan perubahan jika warnanya tidak tepat?**
-   - Cukup muat ulang berkas asli Anda dan terapkan kembali modifikasi yang diperlukan.
-5. **Fitur apa lagi yang ditawarkan Aspose.Slides?**
-   - Mendukung berbagai fungsi termasuk manipulasi slide, pemformatan teks, dan manajemen media.
+**Bagaimana cara menginstal Aspose.Slides dalam proyek .NET Core?**  
+Gunakan `dotnet add package` perintah seperti yang ditunjukkan sebelumnya untuk mengintegrasikannya dengan mulus.
+
+**Bisakah saya mengubah warna beberapa titik data sekaligus?**  
+Ya, lakukan pengulangan melalui titik data Anda dan terapkan perubahan dalam pengulangan tersebut.
+
+**Apakah ada batasan berapa banyak bagan yang dapat saya modifikasi dalam sebuah presentasi?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan presentasi yang sangat besar.
+
+**Bagaimana cara mengembalikan perubahan jika warnanya tidak tepat?**  
+Cukup muat ulang berkas asli Anda dan terapkan kembali modifikasi yang diperlukan.
+
+**Fitur apa lagi yang ditawarkan Aspose.Slides?**  
+Mendukung berbagai fungsi termasuk manipulasi slide, pemformatan teks, dan manajemen media.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

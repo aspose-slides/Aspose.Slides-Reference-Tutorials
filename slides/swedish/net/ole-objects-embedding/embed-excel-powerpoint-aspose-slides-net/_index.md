@@ -147,20 +147,20 @@ Genom att följa den här handledningen har du lärt dig hur du bäddar in OLE-o
 
 ## FAQ-sektion
 
-1. **Vilka filformat stöds för inbäddning som OLE-objekt?**
-   - Vanligt stödda format inkluderar Excel, Word-dokument, PDF-filer etc.
+**Vilka filformat stöds för inbäddning som OLE-objekt?**  
+Vanligt stödda format inkluderar Excel, Word-dokument, PDF-filer etc.
 
-2. **Hur kan jag uppdatera det inbäddade objektet dynamiskt?**
-   - Du kan bädda in en uppdaterad version av filen igen genom att ersätta den befintliga OLE-objektramen.
+**Hur kan jag uppdatera det inbäddade objektet dynamiskt?**  
+Du kan bädda in en uppdaterad version av filen igen genom att ersätta den befintliga OLE-objektramen.
 
-3. **Kan jag bädda in flera OLE-objekt på en enda bild?**
-   - Ja, du kan lägga till flera ramar genom att anropa `AddOleObjectFrame` för varje objekt.
+**Kan jag bädda in flera OLE-objekt på en enda bild?**  
+Ja, du kan lägga till flera ramar genom att anropa `AddOleObjectFrame` för varje objekt.
 
-4. **Vad händer om källfilen i Excel ändras efter inbäddning?**
-   - Ändringar i källfilen kommer inte att återspeglas om inte PowerPoint-filen uppdateras med den nya filversionen.
+**Vad händer om källfilen i Excel ändras efter inbäddning?**  
+Ändringar i källfilen kommer inte att återspeglas om inte PowerPoint-filen uppdateras med den nya filversionen.
 
-5. **Finns det en gräns för storleken på filer jag kan bädda in med Aspose.Slides?**
-   - Även om det inte finns någon strikt gräns kan mycket stora filer påverka prestandan och bör optimeras om möjligt.
+**Finns det en gräns för storleken på filer jag kan bädda in med Aspose.Slides?**  
+Även om det inte finns någon strikt gräns kan mycket stora filer påverka prestandan och bör optimeras om möjligt.
 
 ## Resurser
 

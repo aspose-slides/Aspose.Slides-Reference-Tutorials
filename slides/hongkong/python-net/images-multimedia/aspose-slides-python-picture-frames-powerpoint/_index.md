@@ -160,16 +160,20 @@ pres.save('YOUR_OUTPUT_DIRECTORY/shapes_stretch_offset_out.pptx', slides.export.
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個用於以程式設計方式操作 PowerPoint 簡報的強大程式庫。
-2. **如何安裝 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以將 Aspose.Slides 與任意尺寸的圖像一起使用嗎？**
-   - 是的，但優化圖像大小可以提高效能。
-4. **拉伸偏移有何用途？**
-   - 它們調整影像在投影片中與形狀邊界的契合程度。
-5. **如果我遇到問題，可以得到支援嗎？**
-   - 請查看 Aspose 社群論壇或其官方文件以取得協助。
+**什麼是 Aspose.Slides for Python？**  
+一個用於以程式設計方式操作 PowerPoint 簡報的強大程式庫。
+
+**如何安裝 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以將 Aspose.Slides 與任意尺寸的圖像一起使用嗎？**  
+是的，但優化圖像大小可以提高效能。
+
+**拉伸偏移有何用途？**  
+它們調整影像在投影片中與形狀邊界的契合程度。
+
+**如果我遇到問題，可以得到支援嗎？**  
+請查看 Aspose 社群論壇或其官方文件以取得協助。
 
 ## 資源
 

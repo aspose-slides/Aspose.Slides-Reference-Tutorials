@@ -155,20 +155,20 @@ Som nästa steg, överväg att utforska fler funktioner i Aspose.Slides för fö
 
 ## FAQ-sektion
 
-1. **Vad är ett OLE-objekt i PowerPoint?**
-   - Ett OLE-objekt (Object Linking and Embedding) låter dig bädda in olika typer av filer, som Excel-ark eller PDF-filer, i en PowerPoint-bild.
+**Vad är ett OLE-objekt i PowerPoint?**  
+Ett OLE-objekt (Object Linking and Embedding) låter dig bädda in olika typer av filer, som Excel-ark eller PDF-filer, i en PowerPoint-bild.
 
-2. **Hur säkerställer jag kompatibilitet med äldre PowerPoint-versioner?**
-   - Testa dina extraherade filer i olika versioner av PowerPoint för kompatibilitetskontroller.
+**Hur säkerställer jag kompatibilitet med äldre PowerPoint-versioner?**  
+Testa dina extraherade filer i olika versioner av PowerPoint för kompatibilitetskontroller.
 
-3. **Kan Aspose.Slides extrahera andra filtyper förutom OLE-objekt?**
-   - Ja, den kan hantera olika multimedia- och dokumentformat inbäddade i presentationer.
+**Kan Aspose.Slides extrahera andra filtyper förutom OLE-objekt?**  
+Ja, den kan hantera olika multimedia- och dokumentformat inbäddade i presentationer.
 
-4. **Vilka är några vanliga fel vid extrahering av OLE-data?**
-   - Vanliga problem inkluderar fel i sökvägen för filen, nekad behörighet eller försök att omvandla icke-OLE-former som `OleObjectFrame`.
+**Vilka är några vanliga fel vid extrahering av OLE-data?**  
+Vanliga problem inkluderar fel i sökvägen för filen, nekad behörighet eller försök att omvandla icke-OLE-former som `OleObjectFrame`.
 
-5. **Hur hanterar jag stora PowerPoint-filer effektivt?**
-   - Överväg att bearbeta bilder stegvis och hantera minnesanvändningen noggrant.
+**Hur hanterar jag stora PowerPoint-filer effektivt?**  
+Överväg att bearbeta bilder stegvis och hantera minnesanvändningen noggrant.
 
 ## Resurser
 

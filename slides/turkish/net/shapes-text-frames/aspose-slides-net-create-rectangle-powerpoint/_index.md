@@ -171,20 +171,20 @@ Bir sonraki projenizde bu teknikleri deneyin ve otomasyonun nasıl fark yaratabi
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve düzenlemelerine olanak tanıyan bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve düzenlemelerine olanak tanıyan bir kütüphane.
 
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla yükleyin.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla yükleyin.
 
-3. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam özellik erişimi için ücretsiz deneme veya geçici lisans edinmeyi düşünün.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özellik erişimi için ücretsiz deneme veya geçici lisans edinmeyi düşünün.
 
-4. **Bir sunumu programlı olarak nasıl kaydederim?**
-   - Kullanın `Save` yönteminiz `Presentation` nesne, dosya yolunu ve biçimini belirtir (örneğin, SaveFormat.Pptx).
+**Bir sunumu programlı olarak nasıl kaydederim?**  
+Kullanın `Save` yönteminiz `Presentation` nesne, dosya yolunu ve biçimini belirtir (örneğin, SaveFormat.Pptx).
 
-5. **Bir dosyayı kaydederken dizinim mevcut değilse ne olur?**
-   - Gerektiğinde dizin oluşturmak için bu eğitimde gösterildiği gibi dizin kontrollerini uygulayın.
+**Bir dosyayı kaydederken dizinim mevcut değilse ne olur?**  
+Gerektiğinde dizin oluşturmak için bu eğitimde gösterildiği gibi dizin kontrollerini uygulayın.
 
 ## Kaynaklar
 

@@ -209,16 +209,20 @@ Az Aspose.Slides for Python integrálásával a munkafolyamatodba jelentősen ja
 
 ## GYIK szekció
 
-1. **Használhatom ezt más szoftverekben készített prezentációkkal?**
-   - Igen, az Aspose.Slides támogatja az összes főbb PowerPoint fájlformátumot.
-2. **Hogyan kezelhetek több hozzászólást ugyanattól a szerzőtől?**
-   - Használd a `add_author` módszer a különböző szerzők hozzászólásainak hatékony kezelésére.
-3. **Mi van, ha a prezentációm túl nagy?**
-   - Fontolja meg a szkript teljesítményoptimalizálását és a memória hatékony kezelését.
-4. **Van mód ezeket a megjegyzéseket a PowerPointon kívülre exportálni?**
-   - Az Aspose.Slides integrálható más rendszerekkel a megjegyzésadatok programozott kinyeréséhez.
-5. **Hogyan oldhatom meg a könyvtárral kapcsolatos gyakori problémákat?**
-   - Forduljon a [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11) útmutatásért és hibaelhárítási tippekért.
+**Használhatom ezt más szoftverekben készített prezentációkkal?**  
+Igen, az Aspose.Slides támogatja az összes főbb PowerPoint fájlformátumot.
+
+**Hogyan kezelhetek több hozzászólást ugyanattól a szerzőtől?**  
+Használd a `add_author` módszer a különböző szerzők hozzászólásainak hatékony kezelésére.
+
+**Mi van, ha a prezentációm túl nagy?**  
+Fontolja meg a szkript teljesítményoptimalizálását és a memória hatékony kezelését.
+
+**Van mód ezeket a megjegyzéseket a PowerPointon kívülre exportálni?**  
+Az Aspose.Slides integrálható más rendszerekkel a megjegyzésadatok programozott kinyeréséhez.
+
+**Hogyan oldhatom meg a könyvtárral kapcsolatos gyakori problémákat?**  
+Forduljon a [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11) útmutatásért és hibaelhárítási tippekért.
 
 ## Erőforrás
 

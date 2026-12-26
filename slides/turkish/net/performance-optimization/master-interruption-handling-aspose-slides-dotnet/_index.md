@@ -151,20 +151,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'da InterruptionToken nedir?**
-   - Bir `InterruptionToken` Uzun süre çalışan görevlerin yürütme akışını kontrol etmenizi sağlar ve bunları zarif bir şekilde duraklatma veya durdurma yolu sunar.
+**Aspose.Slides'da InterruptionToken nedir?**  
+Bir `InterruptionToken` Uzun süre çalışan görevlerin yürütme akışını kontrol etmenizi sağlar ve bunları zarif bir şekilde duraklatma veya durdurma yolu sunar.
 
-2. **Kesinti sırasında istisnaları nasıl ele alırım?**
-   - Olası kesintileri sorunsuz bir şekilde yönetmek ve gerektiğinde kaynakları serbest bırakmak için görev mantığınız içerisinde try-catch bloklarını uygulayın.
+**Kesinti sırasında istisnaları nasıl ele alırım?**  
+Olası kesintileri sorunsuz bir şekilde yönetmek ve gerektiğinde kaynakları serbest bırakmak için görev mantığınız içerisinde try-catch bloklarını uygulayın.
 
-3. **InterruptionToken'lar farklı görevler arasında yeniden kullanılabilir mi?**
-   - Evet, belirteçler yeniden kullanılabilir ancak her yeni görev örneği için doğru şekilde sıfırlandıklarından emin olun.
+**InterruptionToken'lar farklı görevler arasında yeniden kullanılabilir mi?**  
+Evet, belirteçler yeniden kullanılabilir ancak her yeni görev örneği için doğru şekilde sıfırlandıklarından emin olun.
 
-4. **InterruptionTokens'ı Aspose.Slides ile kullanmanın sınırlamaları nelerdir?**
-   - Kesinti belirteçleri son derece etkili olmakla birlikte, öncelikli olarak .NET ortamlarında çalışır ve çok iş parçacıklı uygulamalarda ek işlem gerektirebilir.
+**InterruptionTokens'ı Aspose.Slides ile kullanmanın sınırlamaları nelerdir?**  
+Kesinti belirteçleri son derece etkili olmakla birlikte, öncelikli olarak .NET ortamlarında çalışır ve çok iş parçacıklı uygulamalarda ek işlem gerektirebilir.
 
-5. **Kesinti uygulama performansını nasıl iyileştirir?**
-   - Görevlerin gerektiği gibi duraklatılmasına veya durdurulmasına izin verilerek, kesintiler diğer işlemler için kaynakların serbest bırakılmasını sağlayabilir ve böylece genel uygulama yanıt verme hızı iyileştirilebilir.
+**Kesinti uygulama performansını nasıl iyileştirir?**  
+Görevlerin gerektiği gibi duraklatılmasına veya durdurulmasına izin verilerek, kesintiler diğer işlemler için kaynakların serbest bırakılmasını sağlayabilir ve böylece genel uygulama yanıt verme hızı iyileştirilebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

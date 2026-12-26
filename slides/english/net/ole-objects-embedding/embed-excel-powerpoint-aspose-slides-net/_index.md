@@ -152,20 +152,20 @@ By following this tutorial, you've learned how to embed OLE object frames in Pow
 
 ## FAQ Section
 
-1. **What file formats are supported for embedding as OLE objects?**
-   - Commonly supported formats include Excel, Word documents, PDFs, etc.
+**What file formats are supported for embedding as OLE objects?**  
+Commonly supported formats include Excel, Word documents, PDFs, etc.
 
-2. **How can I update the embedded object dynamically?**
-   - You can re-embed an updated version of the file by replacing the existing OLE object frame.
+**How can I update the embedded object dynamically?**  
+You can re-embed an updated version of the file by replacing the existing OLE object frame.
 
-3. **Can I embed multiple OLE objects on a single slide?**
-   - Yes, you can add multiple frames by calling `AddOleObjectFrame` for each object.
+**Can I embed multiple OLE objects on a single slide?**  
+Yes, you can add multiple frames by calling `AddOleObjectFrame` for each object.
 
-4. **What happens if the source Excel file is modified after embedding?**
-   - Changes in the source file won't reflect unless the PowerPoint is updated with the new file version.
+**What happens if the source Excel file is modified after embedding?**  
+Changes in the source file won't reflect unless the PowerPoint is updated with the new file version.
 
-5. **Is there a limit to the size of files I can embed using Aspose.Slides?**
-   - While there's no strict limit, very large files may impact performance and should be optimized if possible.
+**Is there a limit to the size of files I can embed using Aspose.Slides?**  
+While there's no strict limit, very large files may impact performance and should be optimized if possible.
 
 ## Resources
 

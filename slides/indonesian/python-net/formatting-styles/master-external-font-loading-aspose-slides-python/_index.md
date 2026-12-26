@@ -116,16 +116,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur lanjuta
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola presentasi secara terprogram.
-2. **Bisakah saya memuat beberapa font sekaligus?**
-   - Ya, Anda dapat memuat beberapa font dengan memanggil `load_external_font` untuk masing-masingnya.
-3. **Apakah ada batasan ukuran berkas font?**
-   - Sementara Aspose.Slides secara efisien menangani berbagai ukuran, file besar dapat memengaruhi kinerja.
-4. **Bagaimana cara memecahkan masalah pemuatan?**
-   - Periksa jalur berkas dan pastikan font Anda tidak rusak atau dalam format yang tidak didukung.
-5. **Apa sajakah penggunaan umum untuk font eksternal?**
-   - Pencitraan merek, presentasi tematik, dan acara profesional sering kali memerlukan penggunaan font khusus.
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola presentasi secara terprogram.
+
+**Bisakah saya memuat beberapa font sekaligus?**  
+Ya, Anda dapat memuat beberapa font dengan memanggil `load_external_font` untuk masing-masingnya.
+
+**Apakah ada batasan ukuran berkas font?**  
+Sementara Aspose.Slides secara efisien menangani berbagai ukuran, file besar dapat memengaruhi kinerja.
+
+**Bagaimana cara memecahkan masalah pemuatan?**  
+Periksa jalur berkas dan pastikan font Anda tidak rusak atau dalam format yang tidak didukung.
+
+**Apa sajakah penggunaan umum untuk font eksternal?**  
+Pencitraan merek, presentasi tematik, dan acara profesional sering kali memerlukan penggunaan font khusus.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

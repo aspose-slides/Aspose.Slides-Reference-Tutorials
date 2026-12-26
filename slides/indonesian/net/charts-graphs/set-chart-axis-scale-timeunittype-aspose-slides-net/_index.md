@@ -127,20 +127,21 @@ Anda telah mempelajari cara mengatur skala sumbu bagan menggunakan TimeUnitType 
 Bereksperimen dengan berbeda `TimeUnitType` nilai dan jelajahi fitur tambahan Aspose.Slides untuk memperkaya presentasi Anda lebih jauh.
 
 ## Bagian FAQ
-1. **Apa itu TimeUnitType di Aspose.Slides?**
-   - Ini adalah enumerasi yang memungkinkan Anda menentukan skala satuan waktu pada sumbu grafik, seperti Hari atau Bulan.
-  
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan manajer paket apa pun seperti NuGet, CLI, atau Konsol Manajer Paket seperti yang diuraikan di atas.
 
-3. **Bisakah saya menggunakan TimeUnitType dengan semua jenis grafik?**
-   - Ya, ini berlaku untuk berbagai jenis bagan yang mendukung representasi data berbasis waktu.
-  
-4. **Bagaimana jika presentasi saya tidak ditampilkan dengan benar setelah mengatur skala sumbu?**
-   - Pastikan pustaka Aspose.Slides Anda mutakhir dan verifikasi langkah-langkah inisialisasi bagan.
+**Apa itu TimeUnitType di Aspose.Slides?**  
+Ini adalah enumerasi yang memungkinkan Anda menentukan skala satuan waktu pada sumbu grafik, seperti Hari atau Bulan.
 
-5. **Di mana saya bisa mendapatkan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan manajer paket apa pun seperti NuGet, CLI, atau Konsol Manajer Paket seperti yang diuraikan di atas.
+
+**Bisakah saya menggunakan TimeUnitType dengan semua jenis grafik?**  
+Ya, ini berlaku untuk berbagai jenis bagan yang mendukung representasi data berbasis waktu.
+
+**Bagaimana jika presentasi saya tidak ditampilkan dengan benar setelah mengatur skala sumbu?**  
+Pastikan pustaka Aspose.Slides Anda mutakhir dan verifikasi langkah-langkah inisialisasi bagan.
+
+**Di mana saya bisa mendapatkan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

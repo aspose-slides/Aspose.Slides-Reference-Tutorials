@@ -153,20 +153,20 @@ Anda kini telah mempelajari cara mengotomatiskan pembuatan direktori dan present
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Slides untuk .NET?**
-   - Digunakan untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
+**Apa kegunaan utama Aspose.Slides untuk .NET?**  
+Digunakan untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara memeriksa apakah suatu direktori ada di C#?**
-   - Menggunakan `Directory.Exists(path)` untuk memverifikasi keberadaan direktori.
+**Bagaimana cara memeriksa apakah suatu direktori ada di C#?**  
+Menggunakan `Directory.Exists(path)` untuk memverifikasi keberadaan direktori.
 
-3. **Bisakah saya menambahkan bentuk lain selain persegi panjang?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bentuk seperti elips dan garis.
+**Bisakah saya menambahkan bentuk lain selain persegi panjang?**  
+Ya, Aspose.Slides mendukung berbagai jenis bentuk seperti elips dan garis.
 
-4. **Apa perbedaan antara menyimpan presentasi dalam format PPTX vs. PDF?**
-   - PPTX mempertahankan animasi dan transisi slide sementara PDF bersifat statis tetapi dapat dilihat secara universal.
+**Apa perbedaan antara menyimpan presentasi dalam format PPTX vs. PDF?**  
+PPTX mempertahankan animasi dan transisi slide sementara PDF bersifat statis tetapi dapat dilihat secara universal.
 
-5. **Bagaimana cara menangani manajemen memori dengan Aspose.Slides?**
-   - Menggunakan `using` pernyataan untuk membuang objek secara otomatis saat tidak lagi diperlukan.
+**Bagaimana cara menangani manajemen memori dengan Aspose.Slides?**  
+Menggunakan `using` pernyataan untuk membuang objek secara otomatis saat tidak lagi diperlukan.
 
 ## Sumber daya
 

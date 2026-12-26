@@ -156,16 +156,21 @@ Sie haben nun gelernt, wie Sie PowerPoint-Präsentationen durch das Hinzufügen 
 **Nächste Schritte**: Versuchen Sie, Ihre neuen Fähigkeiten in ein größeres Projekt zu integrieren, beispielsweise in die Erstellung automatisierter Berichte oder benutzerdefinierter Präsentationsvorlagen. Bei Fragen lesen Sie bitte den FAQ-Bereich weiter unten.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Java?**
-   - Es handelt sich um eine umfassende Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert in Java zu bearbeiten.
-2. **Wie gehe ich mit Lizenzierungsproblemen bei Aspose.Slides um?**
-   - Starten Sie mit einer kostenlosen Testversion oder beantragen Sie eine temporäre Lizenz von der [Aspose-Website](https://purchase.aspose.com/temporary-license/).
-3. **Kann ich außer Linien auch andere Formen hinzufügen?**
-   - Ja, Sie können verschiedene `ShapeType` Konstanten zum Hinzufügen verschiedener Formen wie Rechtecke, Ellipsen und mehr.
-4. **Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Ihr Verzeichnis existiert, oder behandeln Sie Ausnahmen im Zusammenhang mit Dateivorgängen mithilfe der `DirectoryManagement` Ansatz.
-5. **Wie aktualisiere ich Aspose.Slides für Java?**
-   - Laden Sie die neueste Version herunter von der [Veröffentlichungsseite](https://releases.aspose.com/slides/java/) und aktualisieren Sie Ihre Projektabhängigkeiten entsprechend.
+
+**Was ist Aspose.Slides für Java?**  
+Es handelt sich um eine umfassende Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert in Java zu bearbeiten.
+
+**Wie gehe ich mit Lizenzierungsproblemen bei Aspose.Slides um?**  
+Starten Sie mit einer kostenlosen Testversion oder beantragen Sie eine temporäre Lizenz von der [Aspose-Website](https://purchase.aspose.com/temporary-license/).
+
+**Kann ich außer Linien auch andere Formen hinzufügen?**  
+Ja, Sie können verschiedene `ShapeType` Konstanten zum Hinzufügen verschiedener Formen wie Rechtecke, Ellipsen und mehr.
+
+**Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihr Verzeichnis existiert, oder behandeln Sie Ausnahmen im Zusammenhang mit Dateivorgängen mithilfe der `DirectoryManagement` Ansatz.
+
+**Wie aktualisiere ich Aspose.Slides für Java?**  
+Laden Sie die neueste Version herunter von der [Veröffentlichungsseite](https://releases.aspose.com/slides/java/) und aktualisieren Sie Ihre Projektabhängigkeiten entsprechend.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides Java-Referenz](https://reference.aspose.com/slides/java/)

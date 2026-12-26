@@ -146,16 +146,20 @@ Fedezze fel az Aspose.Slides további funkcióit, hogy tovább testreszabhassa p
 
 ## GYIK szekció
 
-1. **Melyik a legjobb Python verzió az Aspose.Slides használatához?**
-   - A kompatibilitás érdekében a Python 3.6-os vagy újabb verziója ajánlott.
-2. **Animálhatok diagramokat meglévő PowerPoint fájlokban?**
-   - Igen, betöltheti és módosíthatja a meglévő prezentációkat, ahogy az ebben az oktatóanyagban látható.
-3. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) vagy vásároljon teljes licencet a weboldalukról.
-4. **Mi van, ha a diagramom nem az első alakzat a dián?**
-   - Állítsa be a `shapes` index a kívánt diagram megcélzásához.
-5. **Hogyan kezeljem az animáció közbeni hibákat?**
-   - Győződjön meg arról, hogy az elérési utak és indexek helyesek, és a hibaelhárítási tippekért tekintse meg az Aspose dokumentációját.
+**Melyik a legjobb Python verzió az Aspose.Slides használatához?**  
+A kompatibilitás érdekében a Python 3.6-os vagy újabb verziója ajánlott.
+
+**Animálhatok diagramokat meglévő PowerPoint fájlokban?**  
+Igen, betöltheti és módosíthatja a meglévő prezentációkat, ahogy az ebben az oktatóanyagban látható.
+
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) vagy vásároljon teljes licencet a weboldalukról.
+
+**Mi van, ha a diagramom nem az első alakzat a dián?**  
+Állítsa be a `shapes` index a kívánt diagram megcélzásához.
+
+**Hogyan kezeljem az animáció közbeni hibákat?**  
+Győződjön meg arról, hogy az elérési utak és indexek helyesek, és a hibaelhárítási tippekért tekintse meg az Aspose dokumentációját.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

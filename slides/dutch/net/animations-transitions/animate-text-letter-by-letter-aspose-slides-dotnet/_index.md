@@ -133,16 +133,21 @@ Het letter voor letter animeren van tekst met Aspose.Slides voor .NET kan je pre
 **Oproep tot actie**: Probeer deze animaties vandaag nog uit en zie welk verschil ze maken!
 
 ## FAQ-sectie
-1. **Kan ik tekst animeren met woorden in plaats van letters?**
-   - Ja, je kunt gebruiken `AnimateTextType.ByWord` voor woord-voor-woordanimatie.
-2. **Wat zijn de systeemvereisten voor Aspose.Slides?**
-   - Vereist .NET Framework 4.6.1 of hoger en een compatibele IDE.
-3. **Hoe los ik problemen met animaties op?**
-   - Controleer de API-documentatie, zorg dat de parameters correct zijn en bekijk de foutlogboeken.
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
-5. **Kan Aspose.Slides met andere .NET-bibliotheken werken?**
-   - Ja, het integreert goed met diverse .NET-componenten en -bibliotheken.
+
+**Kan ik tekst animeren met woorden in plaats van letters?**  
+Ja, je kunt gebruiken `AnimateTextType.ByWord` voor woord-voor-woordanimatie.
+
+**Wat zijn de systeemvereisten voor Aspose.Slides?**  
+Vereist .NET Framework 4.6.1 of hoger en een compatibele IDE.
+
+**Hoe los ik problemen met animaties op?**  
+Controleer de API-documentatie, zorg dat de parameters correct zijn en bekijk de foutlogboeken.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
+
+**Kan Aspose.Slides met andere .NET-bibliotheken werken?**  
+Ja, het integreert goed met diverse .NET-componenten en -bibliotheken.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/net/).

@@ -181,9 +181,11 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wydajnie wyodrębniać wideo i 
 Gotowy, aby zacząć wyodrębniać media z prezentacji PowerPoint? Spróbuj wdrożyć rozwiązanie już dziś i zobacz, jak przekształca ono Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jakie są korzyści z używania Aspose.Slides .NET do wyodrębniania multimediów?**
-   - Efektywne wykorzystanie pamięci.
-   - Bezproblemowa obsługa dużych plików prezentacji.
-   - Solidne API z obszerną dokumentacją.
-2. **Czy mogę wyodrębnić inne typy multimediów z prezentacji?**
-   - Obecnie ten samouczek koncentruje się na filmach i plikach audio. Jednak Aspose.Slides obsługuje wyodrębnianie różnych typów mediów.
+
+**Jakie są korzyści z używania Aspose.Slides .NET do wyodrębniania multimediów?**  
+Efektywne wykorzystanie pamięci.
+- Bezproblemowa obsługa dużych plików prezentacji.
+- Solidne API z obszerną dokumentacją.
+
+**Czy mogę wyodrębnić inne typy multimediów z prezentacji?**  
+Obecnie ten samouczek koncentruje się na filmach i plikach audio. Jednak Aspose.Slides obsługuje wyodrębnianie różnych typów mediów.

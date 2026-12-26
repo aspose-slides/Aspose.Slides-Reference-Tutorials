@@ -152,16 +152,20 @@ Ready to start automating your presentation edits? Implement this solution in yo
 
 ## FAQ Section
 
-1. **Can I change text in nodes across multiple slides at once?**
-   - Yes, iterate through each slide's shapes to apply changes as needed.
-2. **How do I handle different SmartArt layouts?**
-   - Use the appropriate `SmartArtLayoutType` when adding your SmartArt graphic.
-3. **What if my presentation is password protected?**
-   - Ensure you have the correct password or permissions to modify the presentation.
-4. **Is it possible to change text in other elements using Aspose.Slides?**
-   - Absolutely! You can manipulate text boxes, charts, and more with Aspose.Slides.
-5. **What happens if I forget to dispose of my Presentation object?**
-   - Failing to dispose may lead to memory leaks, so always ensure resources are released.
+**Can I change text in nodes across multiple slides at once?**  
+Yes, iterate through each slide's shapes to apply changes as needed.
+
+**How do I handle different SmartArt layouts?**  
+Use the appropriate `SmartArtLayoutType` when adding your SmartArt graphic.
+
+**What if my presentation is password protected?**  
+Ensure you have the correct password or permissions to modify the presentation.
+
+**Is it possible to change text in other elements using Aspose.Slides?**  
+Absolutely! You can manipulate text boxes, charts, and more with Aspose.Slides.
+
+**What happens if I forget to dispose of my Presentation object?**  
+Failing to dispose may lead to memory leaks, so always ensure resources are released.
 
 ## Resources
 

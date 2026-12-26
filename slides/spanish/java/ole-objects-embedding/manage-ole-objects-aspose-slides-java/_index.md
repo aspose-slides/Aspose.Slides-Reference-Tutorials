@@ -133,16 +133,22 @@ Aprendió a cargar presentaciones con opciones para administrar archivos binario
 - Integre Aspose.Slides en una aplicación o flujo de trabajo más grande
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones en su próximo proyecto!
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de eliminar binarios incrustados?**
-   - Para reducir el tamaño del archivo y mejorar la seguridad eliminando datos innecesarios.
-2. **¿Puedo contar marcos OLE en presentaciones sin diapositivas?**
-   - El método devolverá cero ya que itera únicamente a través de las diapositivas existentes.
-3. **¿Cómo manejo las excepciones durante la carga de una presentación?**
-   - Utilice bloques try-catch para gestionar posibles excepciones relacionadas con el formato o la E/S.
-4. **¿Cuáles son las limitaciones de Aspose.Slides para Java?**
-   - Si bien son potentes, algunas funciones de edición avanzadas pueden requerir versiones o licencias superiores.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**
-   - Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y referencias API.
+
+**¿Cuál es el uso principal de eliminar binarios incrustados?**  
+Para reducir el tamaño del archivo y mejorar la seguridad eliminando datos innecesarios.
+
+**¿Puedo contar marcos OLE en presentaciones sin diapositivas?**  
+El método devolverá cero ya que itera únicamente a través de las diapositivas existentes.
+
+**¿Cómo manejo las excepciones durante la carga de una presentación?**  
+Utilice bloques try-catch para gestionar posibles excepciones relacionadas con el formato o la E/S.
+
+**¿Cuáles son las limitaciones de Aspose.Slides para Java?**  
+Si bien son potentes, algunas funciones de edición avanzadas pueden requerir versiones o licencias superiores.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**  
+Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y referencias API.
+
 ## Recursos
 - **Documentación**: https://reference.aspose.com/slides/java/
 - **Descargar**: https://releases.aspose.com/slides/java/

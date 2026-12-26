@@ -131,20 +131,20 @@ Mit diesem Tutorial können Sie die Abschrägungseigenschaften von 3D-Formen in 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien mit Python ermöglicht.
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien mit Python ermöglicht.
 
-2. **Wie installiere ich Aspose.Slides?**
-   - Über Pip installieren: `pip install aspose.slides`.
+**Wie installiere ich Aspose.Slides?**  
+Über Pip installieren: `pip install aspose.slides`.
 
-3. **Kann ich diese Funktion nutzen, ohne Aspose.Slides zu kaufen?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion, um die Funktionalität zu testen.
+**Kann ich diese Funktion nutzen, ohne Aspose.Slides zu kaufen?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion, um die Funktionalität zu testen.
 
-4. **Was sind Abschrägungseigenschaften in PowerPoint?**
-   - Sie fügen Tiefe und Struktur hinzu, indem sie die Kanten der Formen verändern.
+**Was sind Abschrägungseigenschaften in PowerPoint?**  
+Sie fügen Tiefe und Struktur hinzu, indem sie die Kanten der Formen verändern.
 
-5. **Wie gehe ich mit mehreren Folien oder Formen um?**
-   - Verwenden Sie Schleifen, um Folien und Formen in Ihren Präsentationsdateien zu durchlaufen.
+**Wie gehe ich mit mehreren Folien oder Formen um?**  
+Verwenden Sie Schleifen, um Folien und Formen in Ihren Präsentationsdateien zu durchlaufen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -115,16 +115,21 @@ Bây giờ bạn đã biết cách chuyển đổi bản trình bày PowerPoint 
 **Các bước tiếp theo**Hãy cân nhắc khám phá thêm các định dạng tệp được Aspose.Slides hỗ trợ, như chuyển đổi PDF hoặc hình ảnh, để mở rộng khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp PowerPoint trong các ứng dụng Java.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ đối tượng và xử lý hàng loạt để tối ưu hóa hiệu suất.
-3. **Tôi có thể tùy chỉnh cài đặt chuyển đổi TIFF không?**
-   - Có, Aspose.Slides cung cấp nhiều tùy chọn cấu hình khác nhau cho các yêu cầu đầu ra khác nhau.
-4. **Có thể chuyển đổi các định dạng tệp khác bằng Aspose.Slides không?**
-   - Chắc chắn rồi! Hãy khám phá việc chuyển đổi bài thuyết trình sang tệp PDF hoặc tệp hình ảnh.
-5. **Tôi có thể tìm thêm tài liệu và hỗ trợ ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và diễn đàn cộng đồng để được hỗ trợ.
+
+**Aspose.Slides for Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp PowerPoint trong các ứng dụng Java.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ đối tượng và xử lý hàng loạt để tối ưu hóa hiệu suất.
+
+**Tôi có thể tùy chỉnh cài đặt chuyển đổi TIFF không?**  
+Có, Aspose.Slides cung cấp nhiều tùy chọn cấu hình khác nhau cho các yêu cầu đầu ra khác nhau.
+
+**Có thể chuyển đổi các định dạng tệp khác bằng Aspose.Slides không?**  
+Chắc chắn rồi! Hãy khám phá việc chuyển đổi bài thuyết trình sang tệp PDF hoặc tệp hình ảnh.
+
+**Tôi có thể tìm thêm tài liệu và hỗ trợ ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và diễn đàn cộng đồng để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API có sẵn tại [Trang web chính thức của Aspose](https://reference.aspose.com/slides/java/).

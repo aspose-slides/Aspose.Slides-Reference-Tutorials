@@ -159,16 +159,20 @@ Các bước tiếp theo bao gồm khám phá các chức năng khác do Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các bài thuyết trình lớn trong quá trình chuyển đổi như thế nào?**
-   - Hãy cân nhắc điều chỉnh cài đặt chất lượng và chia các slide thành nhiều phần nhỏ hơn nếu cần.
-2. **Tôi có thể tùy chỉnh giao diện của đầu ra HTML không?**
-   - Có, hãy định dạng HTML của bạn thêm bằng CSS sau khi chuyển đổi ban đầu.
-3. **Nếu quá trình chuyển đổi PDF của tôi chậm thì sao?**
-   - Kiểm tra số liệu hiệu suất hệ thống và cân nhắc tối ưu hóa kích thước tệp trình bày trước khi chuyển đổi.
-4. **Có cách nào để xử lý hàng loạt nhiều bài thuyết trình cùng lúc không?**
-   - Lặp qua các tệp trong một thư mục, áp dụng cùng một logic chuyển đổi cho từng tệp theo chương trình.
-5. **Làm thế nào để khắc phục sự cố về giấy phép với Aspose.Slides?**
-   - Đảm bảo tệp giấy phép của bạn được chỉ định chính xác và tải như hiển thị ở trên.
+**Tôi phải xử lý các bài thuyết trình lớn trong quá trình chuyển đổi như thế nào?**  
+Hãy cân nhắc điều chỉnh cài đặt chất lượng và chia các slide thành nhiều phần nhỏ hơn nếu cần.
+
+**Tôi có thể tùy chỉnh giao diện của đầu ra HTML không?**  
+Có, hãy định dạng HTML của bạn thêm bằng CSS sau khi chuyển đổi ban đầu.
+
+**Nếu quá trình chuyển đổi PDF của tôi chậm thì sao?**  
+Kiểm tra số liệu hiệu suất hệ thống và cân nhắc tối ưu hóa kích thước tệp trình bày trước khi chuyển đổi.
+
+**Có cách nào để xử lý hàng loạt nhiều bài thuyết trình cùng lúc không?**  
+Lặp qua các tệp trong một thư mục, áp dụng cùng một logic chuyển đổi cho từng tệp theo chương trình.
+
+**Làm thế nào để khắc phục sự cố về giấy phép với Aspose.Slides?**  
+Đảm bảo tệp giấy phép của bạn được chỉ định chính xác và tải như hiển thị ở trên.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

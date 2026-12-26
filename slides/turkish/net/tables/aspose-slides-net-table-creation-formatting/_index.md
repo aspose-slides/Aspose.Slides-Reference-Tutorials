@@ -127,16 +127,21 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarında tabloların programat
 **Sonraki Adımlar**: Ek tablo biçimlendirme seçeneklerini uygulamayı deneyin veya Aspose.Slides'ı veritabanları gibi diğer sistemlerle entegre etmeyi keşfedin.
 
 ## SSS Bölümü
-1. **Kenarlık renklerini dinamik olarak nasıl özelleştirebilirim?**
-   - Kullanmak `Color.FromArgb()` Kullanıcı girdisine veya veri koşullarına göre sınırları belirlemek.
-2. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, kaynakları yöneterek ve bellek yönetimi için en iyi uygulamaları kullanarak.
-3. **PowerPoint otomasyonu için Aspose.Slides for .NET'e alternatifler nelerdir?**
-   - OpenXML SDK gibi kütüphaneler benzer işlevler sunar ancak daha fazla manuel işlem gerektirir.
-4. **Belirli hücrelere farklı stiller nasıl uygularım?**
-   - Hücre içeriğine veya konumuna göre özellikleri ayarlamak için döngünüzde koşullu mantığı kullanın.
-5. **Bu sunumları PDF'e aktarmak mümkün mü?**
-   - Evet, Aspose.Slides PowerPoint dosyalarını PDF formatına dönüştürmek için yöntemler sunar.
+
+**Kenarlık renklerini dinamik olarak nasıl özelleştirebilirim?**  
+Kullanmak `Color.FromArgb()` Kullanıcı girdisine veya veri koşullarına göre sınırları belirlemek.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, kaynakları yöneterek ve bellek yönetimi için en iyi uygulamaları kullanarak.
+
+**PowerPoint otomasyonu için Aspose.Slides for .NET'e alternatifler nelerdir?**  
+OpenXML SDK gibi kütüphaneler benzer işlevler sunar ancak daha fazla manuel işlem gerektirir.
+
+**Belirli hücrelere farklı stiller nasıl uygularım?**  
+Hücre içeriğine veya konumuna göre özellikleri ayarlamak için döngünüzde koşullu mantığı kullanın.
+
+**Bu sunumları PDF'e aktarmak mümkün mü?**  
+Evet, Aspose.Slides PowerPoint dosyalarını PDF formatına dönüştürmek için yöntemler sunar.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

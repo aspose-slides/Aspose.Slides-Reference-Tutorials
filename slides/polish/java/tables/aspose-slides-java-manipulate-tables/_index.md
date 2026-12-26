@@ -184,16 +184,21 @@ W tym samouczku nauczyłeś się, jak wykorzystać **Aspose.Slides dla Java** ab
 Gotowy do rozpoczęcia? Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie poprosić o tymczasową licencję na potrzeby dłuższej oceny.
-2. **Jak dodać więcej slajdów do prezentacji?**
-   - Używać `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` aby dodać nowe slajdy.
-3. **Co się stanie, jeśli wymiary tabeli okażą się nieprawidłowe po jej dodaniu?**
-   - Sprawdź dokładnie szerokość kolumn i wysokość wierszy; dostosuj je w razie potrzeby.
-4. **Czy liczba tabel, które mogę dodać, jest ograniczona?**
-   - Nie ma konkretnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych.
-5. **Jak obsługiwać wyjątki w Aspose.Slides?**
-   - Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami podczas manipulacji prezentacją.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie poprosić o tymczasową licencję na potrzeby dłuższej oceny.
+
+**Jak dodać więcej slajdów do prezentacji?**  
+Używać `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` aby dodać nowe slajdy.
+
+**Co się stanie, jeśli wymiary tabeli okażą się nieprawidłowe po jej dodaniu?**  
+Sprawdź dokładnie szerokość kolumn i wysokość wierszy; dostosuj je w razie potrzeby.
+
+**Czy liczba tabel, które mogę dodać, jest ograniczona?**  
+Nie ma konkretnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych.
+
+**Jak obsługiwać wyjątki w Aspose.Slides?**  
+Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami podczas manipulacji prezentacją.
 
 ## Zasoby
 - [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

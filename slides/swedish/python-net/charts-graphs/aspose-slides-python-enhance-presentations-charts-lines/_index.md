@@ -161,16 +161,21 @@ I den här handledningen har vi gått igenom hur man lägger till diagram och an
 **Uppmaning till handling:** Försök att implementera dessa lösningar i din nästa projektpresentation!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer.
-2. **Hur börjar jag med en tillfällig licens?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) för att begära en gratis provlicens.
-3. **Kan Aspose.Slides hantera stora datamängder i diagram?**
-   - Ja, men se till att du optimerar datahanteringen för prestandaeffektivitet.
-4. **Vilka typer av former kan jag lägga till i mina diagram?**
-   - Förutom linjer kan du lägga till rektanglar, ellipser och andra fördefinierade formtyper.
-5. **Hur felsöker jag problem med diagramrendering?**
-   - Se till att alla beroenden är korrekt installerade och kontrollera [Aspose-forum](https://forum.aspose.com/c/slides/11) för liknande problem.
+
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer.
+
+**Hur börjar jag med en tillfällig licens?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) för att begära en gratis provlicens.
+
+**Kan Aspose.Slides hantera stora datamängder i diagram?**  
+Ja, men se till att du optimerar datahanteringen för prestandaeffektivitet.
+
+**Vilka typer av former kan jag lägga till i mina diagram?**  
+Förutom linjer kan du lägga till rektanglar, ellipser och andra fördefinierade formtyper.
+
+**Hur felsöker jag problem med diagramrendering?**  
+Se till att alla beroenden är korrekt installerade och kontrollera [Aspose-forum](https://forum.aspose.com/c/slides/11) för liknande problem.
 
 ## Resurser
 - **Dokumentation:** För detaljerade API-referenser, besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/).

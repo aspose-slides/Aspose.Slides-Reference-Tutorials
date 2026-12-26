@@ -148,16 +148,20 @@ Seguindo este guia, você aprendeu a carregar apresentações do PowerPoint com 
 
 ## Seção de perguntas frequentes
 
-1. **E se minhas fontes não estiverem carregando?**
-   - Verifique os caminhos dos arquivos e certifique-se de que as matrizes de bytes estejam carregadas corretamente.
-2. **Posso usar isso com aplicativos da web?**
-   - Sim, mas certifique-se de que seus arquivos de fonte estejam acessíveis no ambiente do seu servidor.
-3. **Como lidar com problemas de licenciamento?**
-   - Consulte Aspose's [documentação de licença](https://purchase.aspose.com/buy) para assistência.
-4. **Existe um limite para o número de fontes que posso carregar?**
-   - Não há um limite explícito, mas o desempenho pode diminuir com muitas fontes.
-5. **Este método pode ser usado em outros aplicativos .NET?**
-   - Com certeza, é aplicável a vários projetos .NET.
+**E se minhas fontes não estiverem carregando?**  
+Verifique os caminhos dos arquivos e certifique-se de que as matrizes de bytes estejam carregadas corretamente.
+
+**Posso usar isso com aplicativos da web?**  
+Sim, mas certifique-se de que seus arquivos de fonte estejam acessíveis no ambiente do seu servidor.
+
+**Como lidar com problemas de licenciamento?**  
+Consulte Aspose's [documentação de licença](https://purchase.aspose.com/buy) para assistência.
+
+**Existe um limite para o número de fontes que posso carregar?**  
+Não há um limite explícito, mas o desempenho pode diminuir com muitas fontes.
+
+**Este método pode ser usado em outros aplicativos .NET?**  
+Com certeza, é aplicável a vários projetos .NET.
 
 ## Recursos
 

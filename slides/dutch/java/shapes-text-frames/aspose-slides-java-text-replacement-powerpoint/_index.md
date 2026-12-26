@@ -125,16 +125,21 @@ Door deze handleiding te volgen, beschikt u nu over de vaardigheden om tekstverv
 **Volgende stappen**: Ontdek andere functies van Aspose.Slides, zoals het klonen van dia's of het toevoegen van animaties om uw presentaties verder te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Slides?**
-   - Begin met het instellen van de bibliotheek in uw Java-project via Maven, Gradle of directe download.
-2. **Kan ik tekst over meerdere dia's vervangen?**
-   - Ja, doorloop alle dia's en pas dezelfde logica toe op elke dia.
-3. **Wat als een dia geen tijdelijke aanduidingen heeft?**
-   - Controleer op `null` waarden in `getPlaceholder()` voordat u probeert de tekst te vervangen.
-4. **Hoe ga ik om met verschillende bestandsformaten?**
-   - Aspose.Slides ondersteunt verschillende PowerPoint-formaten; zorg ervoor dat u opslaat met de juiste indeling met behulp van `SaveFormat`.
-5. **Zit er een limiet aan het aantal dia's dat ik kan verwerken?**
-   - Er is geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de bronnen van uw systeem.
+
+**Hoe ga ik aan de slag met Aspose.Slides?**  
+Begin met het instellen van de bibliotheek in uw Java-project via Maven, Gradle of directe download.
+
+**Kan ik tekst over meerdere dia's vervangen?**  
+Ja, doorloop alle dia's en pas dezelfde logica toe op elke dia.
+
+**Wat als een dia geen tijdelijke aanduidingen heeft?**  
+Controleer op `null` waarden in `getPlaceholder()` voordat u probeert de tekst te vervangen.
+
+**Hoe ga ik om met verschillende bestandsformaten?**  
+Aspose.Slides ondersteunt verschillende PowerPoint-formaten; zorg ervoor dat u opslaat met de juiste indeling met behulp van `SaveFormat`.
+
+**Zit er een limiet aan het aantal dia's dat ik kan verwerken?**  
+Er is geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de bronnen van uw systeem.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

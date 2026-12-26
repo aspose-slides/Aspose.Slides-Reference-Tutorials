@@ -127,16 +127,21 @@ Anda kini telah mempelajari cara mengisi bentuk dengan pola menggunakan Aspose.S
 Kami mendorong Anda untuk menerapkan keterampilan ini dalam proyek Anda berikutnya dan melihat seberapa besar dampak yang dapat ditimbulkan oleh presentasi Anda. Selamat membuat kode!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides di Windows dan Mac?**
-   - Ya, kompatibel lintas platform.
-2. **Apa gaya pola terbaik untuk keterbacaan?**
-   - Pola cahaya seperti teralis atau garis-garis sederhana berfungsi dengan baik untuk menjaga kejelasan.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Pisahkan menjadi segmen yang lebih kecil jika memungkinkan dan optimalkan penggunaan sumber daya.
-4. **Apakah ada batasan berapa banyak bentuk yang dapat saya isi dengan pola?**
-   - Kinerja dapat menurun jika digunakan berlebihan, jadi keseimbangan adalah kuncinya.
-5. **Bisakah saya mengekspor presentasi saya ke format selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format seperti PDF dan gambar.
+
+**Dapatkah saya menggunakan Aspose.Slides di Windows dan Mac?**  
+Ya, kompatibel lintas platform.
+
+**Apa gaya pola terbaik untuk keterbacaan?**  
+Pola cahaya seperti teralis atau garis-garis sederhana berfungsi dengan baik untuk menjaga kejelasan.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pisahkan menjadi segmen yang lebih kecil jika memungkinkan dan optimalkan penggunaan sumber daya.
+
+**Apakah ada batasan berapa banyak bentuk yang dapat saya isi dengan pola?**  
+Kinerja dapat menurun jika digunakan berlebihan, jadi keseimbangan adalah kuncinya.
+
+**Bisakah saya mengekspor presentasi saya ke format selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format seperti PDF dan gambar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

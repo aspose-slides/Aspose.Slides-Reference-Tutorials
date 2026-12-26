@@ -128,20 +128,21 @@ Agora, você já deve ter uma sólida compreensão de como usar o Aspose.Slides 
 Experimente implementar essas técnicas em seu próximo projeto e descubra novas possibilidades com a automação do PowerPoint!
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com grandes apresentações?**
-   - Carregue apenas os slides necessários e utilize métodos eficientes de processamento de dados.
 
-2. **Posso recuperar valores de várias tabelas em uma apresentação?**
-   - Sim, percorra cada slide e suas formas para acessar várias tabelas.
+**Qual é a melhor maneira de lidar com grandes apresentações?**  
+Carregue apenas os slides necessários e utilize métodos eficientes de processamento de dados.
 
-3. **Como posso garantir que o formato da minha mesa seja identificado corretamente?**
-   - Use o `shape.type` atributo para verificar se é uma tabela antes de acessar a formatação.
+**Posso recuperar valores de várias tabelas em uma apresentação?**  
+Sim, percorra cada slide e suas formas para acessar várias tabelas.
 
-4. **que devo fazer se encontrar erros ao recuperar valores de formato?**
-   - Verifique o caminho da apresentação e verifique a presença de tabelas em seus slides.
+**Como posso garantir que o formato da minha mesa seja identificado corretamente?**  
+Use o `shape.type` atributo para verificar se é uma tabela antes de acessar a formatação.
 
-5. **Existe um limite de quantas tabelas posso processar ao mesmo tempo?**
-   - O limite geralmente é determinado pelos recursos disponíveis do sistema, então otimize adequadamente.
+**que devo fazer se encontrar erros ao recuperar valores de formato?**  
+Verifique o caminho da apresentação e verifique a presença de tabelas em seus slides.
+
+**Existe um limite de quantas tabelas posso processar ao mesmo tempo?**  
+O limite geralmente é determinado pelos recursos disponíveis do sistema, então otimize adequadamente.
 
 ## Recursos
 - [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

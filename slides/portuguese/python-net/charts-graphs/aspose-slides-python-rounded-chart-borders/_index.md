@@ -141,16 +141,21 @@ Agora você aprendeu a criar apresentações do PowerPoint com gráficos com bor
 Tente implementar essas técnicas em seu próximo projeto de apresentação!
 
 ## Seção de perguntas frequentes
-1. **Posso aplicar bordas arredondadas a todos os tipos de gráfico?**
-   - Sim, o `has_rounded_corners` propriedade se aplica a vários tipos de gráficos suportados pelo Aspose.Slides.
-2. **E se meu gráfico não for exibido com cantos arredondados como esperado?**
-   - Verifique se você definiu o formato de linha corretamente e se sua versão do Aspose.Slides suporta esse recurso.
-3. **Como integro o Aspose.Slides em projetos Python existentes?**
-   - Instale via pip e importe-o nos arquivos do seu projeto para começar a aproveitar seus recursos.
-4. **É necessária uma licença para usar o Aspose.Slides em produção?**
-   - Embora você possa usar a biblioteca no modo de teste, uma licença comprada ou temporária é recomendada para funcionalidade completa sem limitações.
-5. **Quais são algumas opções avançadas de personalização para gráficos no Aspose.Slides?**
-   - Explore propriedades como `fill_format` e `line_format` para personalizações mais profundas além de bordas arredondadas.
+
+**Posso aplicar bordas arredondadas a todos os tipos de gráfico?**  
+Sim, o `has_rounded_corners` propriedade se aplica a vários tipos de gráficos suportados pelo Aspose.Slides.
+
+**E se meu gráfico não for exibido com cantos arredondados como esperado?**  
+Verifique se você definiu o formato de linha corretamente e se sua versão do Aspose.Slides suporta esse recurso.
+
+**Como integro o Aspose.Slides em projetos Python existentes?**  
+Instale via pip e importe-o nos arquivos do seu projeto para começar a aproveitar seus recursos.
+
+**É necessária uma licença para usar o Aspose.Slides em produção?**  
+Embora você possa usar a biblioteca no modo de teste, uma licença comprada ou temporária é recomendada para funcionalidade completa sem limitações.
+
+**Quais são algumas opções avançadas de personalização para gráficos no Aspose.Slides?**  
+Explore propriedades como `fill_format` e `line_format` para personalizações mais profundas além de bordas arredondadas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

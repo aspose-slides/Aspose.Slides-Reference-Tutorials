@@ -195,17 +195,17 @@ Siap untuk menerapkan pengetahuan baru Anda? Cobalah terapkan solusinya pada pro
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**  
-   Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan menyimpan presentasi PowerPoint dalam Java tanpa memerlukan Microsoft Office.
-   
-2. **Bisakah saya menggunakan Aspose.Slides dengan versi JDK mana pun?**  
-   Panduan ini menggunakan JDK16; namun, Anda dapat memeriksa [Dokumentasi Aspose](https://docs.aspose.com/slides/java/) untuk kompatibilitas dengan versi lain.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan menyimpan presentasi PowerPoint dalam Java tanpa memerlukan Microsoft Office.
 
-3. **Apakah diperlukan lisensi untuk menggunakan Aspose.Slides?**  
-   Ya, lisensi diperlukan untuk fungsionalitas penuh. Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk tujuan pengujian.
+**Bisakah saya menggunakan Aspose.Slides dengan versi JDK mana pun?**  
+Panduan ini menggunakan JDK16; namun, Anda dapat memeriksa [Dokumentasi Aspose](https://docs.aspose.com/slides/java/) untuk kompatibilitas dengan versi lain.
 
-4. **Bagaimana cara menangani pengecualian saat memanipulasi presentasi?**  
-   Gunakan blok try-catch Java untuk mengelola potensi kesalahan selama operasi file dan manipulasi presentasi.
+**Apakah diperlukan lisensi untuk menggunakan Aspose.Slides?**  
+Ya, lisensi diperlukan untuk fungsionalitas penuh. Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk tujuan pengujian.
 
-5. **Bisakah Aspose.Slides diintegrasikan ke aplikasi yang ada?**  
-   Ya, dapat dengan mudah diintegrasikan dengan berbagai aplikasi Java, meningkatkan kemampuan otomatisasi PowerPoint.
+**Bagaimana cara menangani pengecualian saat memanipulasi presentasi?**  
+Gunakan blok try-catch Java untuk mengelola potensi kesalahan selama operasi file dan manipulasi presentasi.
+
+**Bisakah Aspose.Slides diintegrasikan ke aplikasi yang ada?**  
+Ya, dapat dengan mudah diintegrasikan dengan berbagai aplikasi Java, meningkatkan kemampuan otomatisasi PowerPoint.

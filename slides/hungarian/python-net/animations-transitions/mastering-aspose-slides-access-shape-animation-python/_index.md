@@ -129,16 +129,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan érhetsz el és kérhetsz le alakzat
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár a PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését további funkciókhoz.
-4. **Mik azok az animációs effektek a prezentációkban?**
-   - Ezek olyan dinamikus változások, amelyek miatt a dia elemei elmozdulnak, megjelennek/eltűnnek a prezentáció során.
-5. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Csak a szükséges diákat és alakzatokat töltse be, és használjon memóriakezelési technikákat.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár a PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését további funkciókhoz.
+
+**Mik azok az animációs effektek a prezentációkban?**  
+Ezek olyan dinamikus változások, amelyek miatt a dia elemei elmozdulnak, megjelennek/eltűnnek a prezentáció során.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Csak a szükséges diákat és alakzatokat töltse be, és használjon memóriakezelési technikákat.
 
 ## Erőforrás
 További információkért és további tájékozódásért:

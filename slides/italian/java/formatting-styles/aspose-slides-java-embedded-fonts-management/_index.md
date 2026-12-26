@@ -164,20 +164,20 @@ In questo tutorial, hai imparato a gestire i font incorporati e a visualizzare l
 
 ## Sezione FAQ
 
-1. **Come faccio a rimuovere più font contemporaneamente?**
-   - Passa attraverso il `embeddedFonts` array e chiamata `removeEmbeddedFont()` per ogni font che desideri rimuovere.
+**Come faccio a rimuovere più font contemporaneamente?**  
+Passa attraverso il `embeddedFonts` array e chiamata `removeEmbeddedFont()` per ogni font che desideri rimuovere.
 
-2. **Posso visualizzare le diapositive in formati diversi da PNG?**
-   - Sì, Aspose.Slides supporta vari formati di immagine come JPEG, BMP, GIF, ecc. Usa `ImageIO.write(image, "FORMAT", file)` con la stringa di formato desiderata.
+**Posso visualizzare le diapositive in formati diversi da PNG?**  
+Sì, Aspose.Slides supporta vari formati di immagine come JPEG, BMP, GIF, ecc. Usa `ImageIO.write(image, "FORMAT", file)` con la stringa di formato desiderata.
 
-3. **Cosa succede se "Calibri" non viene trovato nella mia presentazione?**
-   - Il codice salterà semplicemente la fase di rimozione e procederà senza errori.
+**Cosa succede se "Calibri" non viene trovato nella mia presentazione?**  
+Il codice salterà semplicemente la fase di rimozione e procederà senza errori.
 
-4. **Come posso garantire immagini di alta qualità durante il rendering delle diapositive?**
-   - Regolare il `Dimension` valori passati a `getThumbnail()` per output a risoluzione più elevata.
+**Come posso garantire immagini di alta qualità durante il rendering delle diapositive?**  
+Regolare il `Dimension` valori passati a `getThumbnail()` per output a risoluzione più elevata.
 
-5. **Quali sono alcuni problemi comuni nell'installazione di Aspose.Slides?**
-   - Assicurati che la versione JDK corrisponda al classificatore nella tua dipendenza e verifica che tutti i percorsi nei frammenti di codice siano impostati correttamente.
+**Quali sono alcuni problemi comuni nell'installazione di Aspose.Slides?**  
+Assicurati che la versione JDK corrisponda al classificatore nella tua dipendenza e verifica che tutti i percorsi nei frammenti di codice siano impostati correttamente.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/java/)

@@ -146,16 +146,21 @@ Aspose.Slides cho .NET cung cấp nhiều ứng dụng thực tế:
 Đến bây giờ, bạn hẳn đã hiểu rõ cách tạo và cấu hình slide thuyết trình bằng Aspose.Slides .NET. Bạn đã tìm hiểu về cách thêm hình nền tùy chỉnh, sắp xếp các phần và triển khai các tính năng nâng cao như SummaryZoomFrames. Để tiếp tục khám phá khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu sâu hơn về các chức năng phức tạp hơn như hoạt ảnh hoặc tích hợp các bài thuyết trình của bạn với các hệ thống khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi màu nền một cách linh hoạt?**
-   - Bạn có thể thiết lập màu sắc bằng cách sử dụng các màu được xác định trước `Color` các đối tượng trong C# hoặc sử dụng giá trị RGB để tùy chỉnh màu sắc.
-2. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa cho hiệu suất nhưng hãy lưu ý đến việc sử dụng tài nguyên khi trình bày những bài thuyết trình có dung lượng cực lớn.
-3. **Có những lựa chọn thay thế nào cho SummaryZoomFrames?**
-   - Bạn có thể sử dụng hình ảnh thu nhỏ hoặc slide tổng quan làm phương pháp thay thế để cung cấp chế độ xem tóm tắt.
-4. **Có hỗ trợ xuất bản trình bày ở định dạng khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng xuất bao gồm tệp PDF và hình ảnh.
-5. **Làm thế nào tôi có thể khắc phục sự cố với Aspose.Slides?**
-   - Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để tìm giải pháp hoặc đăng câu hỏi của bạn ở đó.
+
+**Làm thế nào để thay đổi màu nền một cách linh hoạt?**  
+Bạn có thể thiết lập màu sắc bằng cách sử dụng các màu được xác định trước `Color` các đối tượng trong C# hoặc sử dụng giá trị RGB để tùy chỉnh màu sắc.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa cho hiệu suất nhưng hãy lưu ý đến việc sử dụng tài nguyên khi trình bày những bài thuyết trình có dung lượng cực lớn.
+
+**Có những lựa chọn thay thế nào cho SummaryZoomFrames?**  
+Bạn có thể sử dụng hình ảnh thu nhỏ hoặc slide tổng quan làm phương pháp thay thế để cung cấp chế độ xem tóm tắt.
+
+**Có hỗ trợ xuất bản trình bày ở định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng xuất bao gồm tệp PDF và hình ảnh.
+
+**Làm thế nào tôi có thể khắc phục sự cố với Aspose.Slides?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để tìm giải pháp hoặc đăng câu hỏi của bạn ở đó.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

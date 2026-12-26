@@ -138,16 +138,20 @@ Versuchen Sie, diese Änderungen bei Ihrem nächsten PowerPoint-Projekt umzusetz
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden Sie pip: `pip install aspose.slides`.
-2. **Kann ich andere Achsentypen in meinen Diagrammen ändern?**
-   - Ja, erkunden Sie vertikale Achsen oder sekundäre Achsen mit ähnlichen Methoden.
-3. **Was ist, wenn das Diagramm nicht auf der ersten Folie ist?**
-   - Passen Sie Ihren Code an, um auf den richtigen Folienindex zuzugreifen.
-4. **Wie gehe ich mit Präsentationen mit mehreren Diagrammen um?**
-   - Durchlaufen Sie Formen und identifizieren Sie Diagramme nach Typ, bevor Sie sie ändern.
-5. **Gibt es Einschränkungen bei der Nutzung einer kostenlosen Testlizenz?**
-   - Bei kostenlosen Testversionen kann es zu Nutzungsbeschränkungen kommen, sie bieten jedoch die Möglichkeit, alle Funktionen zu testen.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden Sie pip: `pip install aspose.slides`.
+
+**Kann ich andere Achsentypen in meinen Diagrammen ändern?**  
+Ja, erkunden Sie vertikale Achsen oder sekundäre Achsen mit ähnlichen Methoden.
+
+**Was ist, wenn das Diagramm nicht auf der ersten Folie ist?**  
+Passen Sie Ihren Code an, um auf den richtigen Folienindex zuzugreifen.
+
+**Wie gehe ich mit Präsentationen mit mehreren Diagrammen um?**  
+Durchlaufen Sie Formen und identifizieren Sie Diagramme nach Typ, bevor Sie sie ändern.
+
+**Gibt es Einschränkungen bei der Nutzung einer kostenlosen Testlizenz?**  
+Bei kostenlosen Testversionen kann es zu Nutzungsbeschränkungen kommen, sie bieten jedoch die Möglichkeit, alle Funktionen zu testen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides für Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

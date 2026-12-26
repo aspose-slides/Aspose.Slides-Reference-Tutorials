@@ -175,20 +175,20 @@ Pronto para aplicar o que aprendeu? Mergulhe fundo experimentando regras e cená
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma regra de fallback de fonte no Aspose.Slides?**
-   - Ele especifica fontes alternativas para caracteres não suportados pela fonte primária, garantindo exibição consistente em todos os sistemas.
+**O que é uma regra de fallback de fonte no Aspose.Slides?**  
+Ele especifica fontes alternativas para caracteres não suportados pela fonte primária, garantindo exibição consistente em todos os sistemas.
 
-2. **Como posso testar a renderização de fontes da minha apresentação?**
-   - Renderize slides como imagens e revise-os em diferentes dispositivos para verificar inconsistências.
+**Como posso testar a renderização de fontes da minha apresentação?**  
+Renderize slides como imagens e revise-os em diferentes dispositivos para verificar inconsistências.
 
-3. **Posso automatizar esse processo em um lote de apresentações?**
-   - Sim, crie um script para aplicar regras de fallback a vários arquivos usando recursos do .NET.
+**Posso automatizar esse processo em um lote de apresentações?**  
+Sim, crie um script para aplicar regras de fallback a vários arquivos usando recursos do .NET.
 
-4. **que devo fazer se minha apresentação ainda mostrar fontes incorretas?**
-   - Verifique seus intervalos de regras de fallback e garanta que as fontes corretas estejam instaladas em todos os sistemas de destino.
+**que devo fazer se minha apresentação ainda mostrar fontes incorretas?**  
+Verifique seus intervalos de regras de fallback e garanta que as fontes corretas estejam instaladas em todos os sistemas de destino.
 
-5. **O Aspose.Slides é adequado para aplicações de grande escala?**
-   - Com certeza, ele foi projetado para lidar com processamento extensivo de documentos com alta eficiência.
+**O Aspose.Slides é adequado para aplicações de grande escala?**  
+Com certeza, ele foi projetado para lidar com processamento extensivo de documentos com alta eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

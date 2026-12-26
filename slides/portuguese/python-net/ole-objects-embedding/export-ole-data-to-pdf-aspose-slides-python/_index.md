@@ -139,16 +139,20 @@ Pronto para experimentar? Implemente estas etapas e veja como elas aprimoram sua
 
 ## Seção de perguntas frequentes
 
-1. **Posso exportar apresentações sem dados OLE usando o Aspose.Slides Python?**
-   - Sim, você pode definir `include_ole_data` para Falso se objetos OLE não forem necessários no PDF.
-2. **Existe um limite para o tamanho dos arquivos do PowerPoint que posso processar?**
-   - Não há um limite específico, mas arquivos maiores podem exigir mais memória e tempo de processamento.
-3. **Como lidar com apresentações com vários objetos incorporados?**
-   - O mesmo procedimento se aplica: certifique-se de que todos os dados OLE estejam incluídos nas suas opções de exportação.
-4. **Este método pode ser usado para converter apresentações em outros formatos além de PDF?**
-   - Aspose.Slides suporta vários formatos, embora métodos específicos possam variar.
-5. **Onde posso encontrar mais informações sobre como lidar com elementos complexos de apresentação?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados e referências de API.
+**Posso exportar apresentações sem dados OLE usando o Aspose.Slides Python?**  
+Sim, você pode definir `include_ole_data` para Falso se objetos OLE não forem necessários no PDF.
+
+**Existe um limite para o tamanho dos arquivos do PowerPoint que posso processar?**  
+Não há um limite específico, mas arquivos maiores podem exigir mais memória e tempo de processamento.
+
+**Como lidar com apresentações com vários objetos incorporados?**  
+O mesmo procedimento se aplica: certifique-se de que todos os dados OLE estejam incluídos nas suas opções de exportação.
+
+**Este método pode ser usado para converter apresentações em outros formatos além de PDF?**  
+Aspose.Slides suporta vários formatos, embora métodos específicos possam variar.
+
+**Onde posso encontrar mais informações sobre como lidar com elementos complexos de apresentação?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados e referências de API.
 
 ## Recursos
 

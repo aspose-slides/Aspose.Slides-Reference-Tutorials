@@ -139,16 +139,21 @@ You've now mastered loading PowerPoint presentations and extracting animation ef
 For further exploration, consider integrating this functionality with other tools or APIs you use daily. Experiment with different features offered by Aspose.Slides to discover even more ways it can enhance your projects.
 
 ## FAQ Section
-1. **What is the minimum Python version required for Aspose.Slides?**
-   - Python 3.x is recommended for optimal compatibility.
-2. **How do I handle large presentations efficiently with Aspose.Slides?**
-   - Process slides in smaller batches and ensure resources are released promptly.
-3. **Can I extract animation details from all slide types?**
-   - Yes, provided the animations are applied to shapes within those slides.
-4. **What should I do if my installation fails?**
-   - Check your Python version and try reinstalling using `pip install --force-reinstall aspose.slides`.
-5. **How can I get support for advanced features?**
-   - Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for assistance from community experts.
+
+**What is the minimum Python version required for Aspose.Slides?**  
+Python 3.x is recommended for optimal compatibility.
+
+**How do I handle large presentations efficiently with Aspose.Slides?**  
+Process slides in smaller batches and ensure resources are released promptly.
+
+**Can I extract animation details from all slide types?**  
+Yes, provided the animations are applied to shapes within those slides.
+
+**What should I do if my installation fails?**  
+Check your Python version and try reinstalling using `pip install --force-reinstall aspose.slides`.
+
+**How can I get support for advanced features?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for assistance from community experts.
 
 ## Resources
 - **Documentation**: For detailed API references, visit [Aspose Documentation](https://reference.aspose.com/slides/python-net/).

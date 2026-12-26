@@ -137,16 +137,20 @@ För att fortsätta utforska Aspose.Slides funktioner, överväg att fördjupa d
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides Java?**
-   - Ett kraftfullt bibliotek för att hantera presentationsfiler i Java-applikationer.
-2. **Hur får jag en licens för Aspose.Slides?**
-   - Börja med en gratis provperiod eller begär en tillfällig licens via deras webbplats.
-3. **Kan jag konvertera PPTX till XML också?**
-   - Ja, samma metod fungerar för både PPT- och PPTX-format.
-4. **Vilka alternativ finns det till Aspose.Slides för att konvertera presentationer?**
-   - Överväg att använda OpenXML SDK eller Apache POI för liknande funktioner i Java.
-5. **Finns det en gräns för hur många bilder jag kan konvertera?**
-   - Nej, men var uppmärksam på minnesanvändningen med mycket stora filer.
+**Vad är Aspose.Slides Java?**  
+Ett kraftfullt bibliotek för att hantera presentationsfiler i Java-applikationer.
+
+**Hur får jag en licens för Aspose.Slides?**  
+Börja med en gratis provperiod eller begär en tillfällig licens via deras webbplats.
+
+**Kan jag konvertera PPTX till XML också?**  
+Ja, samma metod fungerar för både PPT- och PPTX-format.
+
+**Vilka alternativ finns det till Aspose.Slides för att konvertera presentationer?**  
+Överväg att använda OpenXML SDK eller Apache POI för liknande funktioner i Java.
+
+**Finns det en gräns för hur många bilder jag kan konvertera?**  
+Nej, men var uppmärksam på minnesanvändningen med mycket stora filer.
 
 ## Resurser
 

@@ -177,16 +177,20 @@ Następne kroki? Spróbuj zintegrować te umiejętności ze swoimi projektami lu
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób formatowania tekstu w programie PowerPoint za pomocą języka Python?**
-   - Użyj Aspose.Slides, aby uzyskać precyzyjną kontrolę nad formatowaniem akapitów i punktów.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Uruchomić `pip install aspose.slides` w terminalu lub wierszu poleceń.
-3. **Czy mogę dostosować symbole punktorów za pomocą Aspose.Slides?**
-   - Tak, użyj `bullet.char` Atrybut umożliwiający zdefiniowanie niestandardowych symboli.
-4. **Na co należy zwrócić uwagę przy korzystaniu z Aspose.Slides pod kątem wydajności?**
-   - Optymalizuj wykorzystanie zasobów i postępuj zgodnie z praktykami zarządzania pamięcią języka Python.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) Aby uzyskać szczegółowe przewodniki.
+**Jaki jest najlepszy sposób formatowania tekstu w programie PowerPoint za pomocą języka Python?**  
+Użyj Aspose.Slides, aby uzyskać precyzyjną kontrolę nad formatowaniem akapitów i punktów.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Uruchomić `pip install aspose.slides` w terminalu lub wierszu poleceń.
+
+**Czy mogę dostosować symbole punktorów za pomocą Aspose.Slides?**  
+Tak, użyj `bullet.char` Atrybut umożliwiający zdefiniowanie niestandardowych symboli.
+
+**Na co należy zwrócić uwagę przy korzystaniu z Aspose.Slides pod kątem wydajności?**  
+Optymalizuj wykorzystanie zasobów i postępuj zgodnie z praktykami zarządzania pamięcią języka Python.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) Aby uzyskać szczegółowe przewodniki.
 
 ## Zasoby
 

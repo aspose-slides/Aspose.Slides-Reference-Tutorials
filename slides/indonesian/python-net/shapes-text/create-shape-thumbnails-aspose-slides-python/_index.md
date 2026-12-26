@@ -138,16 +138,20 @@ Siap membuat gambar mini bentuk Anda sendiri? Coba terapkan solusi ini dan lihat
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi sementara atau versi uji coba yang tersedia di [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman.
-2. **Bagaimana cara menangani presentasi dengan beberapa slide?**
-   - Ulangi terus `presentation.slides` dan terapkan logika yang sama pada setiap slide sesuai kebutuhan.
-3. **Apakah mungkin untuk mengekstrak gambar dari format file lain?**
-   - Aspose.Slides mendukung berbagai format termasuk PPT, PPTX, dan ODP. Sesuaikan berkas masukan Anda sebagaimana mestinya.
-4. **Bagaimana jika bentuk saya tidak berisi gambar?**
-   - Pastikan bentuk target kompatibel dengan ekstraksi gambar atau modifikasi kode Anda untuk menangani kasus seperti itu dengan baik.
-5. **Dapatkah saya mengintegrasikan Aspose.Slides ke dalam aplikasi web?**
-   - Tentu saja! Aspose.Slides dapat diintegrasikan ke dalam aplikasi web untuk pemrosesan dan rendering presentasi yang dinamis.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi sementara atau versi uji coba yang tersedia di [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) halaman.
+
+**Bagaimana cara menangani presentasi dengan beberapa slide?**  
+Ulangi terus `presentation.slides` dan terapkan logika yang sama pada setiap slide sesuai kebutuhan.
+
+**Apakah mungkin untuk mengekstrak gambar dari format file lain?**  
+Aspose.Slides mendukung berbagai format termasuk PPT, PPTX, dan ODP. Sesuaikan berkas masukan Anda sebagaimana mestinya.
+
+**Bagaimana jika bentuk saya tidak berisi gambar?**  
+Pastikan bentuk target kompatibel dengan ekstraksi gambar atau modifikasi kode Anda untuk menangani kasus seperti itu dengan baik.
+
+**Dapatkah saya mengintegrasikan Aspose.Slides ke dalam aplikasi web?**  
+Tentu saja! Aspose.Slides dapat diintegrasikan ke dalam aplikasi web untuk pemrosesan dan rendering presentasi yang dinamis.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

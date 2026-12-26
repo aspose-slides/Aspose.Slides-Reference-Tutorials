@@ -142,16 +142,20 @@ Envisagez d'expérimenter différentes mises en page de diapositives et fonction
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier SVG ?**
-   Un fichier SVG (Scalable Vector Graphics) contient des images vectorielles qui peuvent être mises à l'échelle sans perte de qualité, idéales pour les graphiques détaillés dans les présentations.
-2. **Puis-je insérer plusieurs fichiers SVG dans une seule présentation ?**
-   Oui, vous pouvez parcourir plusieurs chemins SVG et ajouter chacun d'eux à différentes diapositives en utilisant la méthode décrite.
-3. **Comment gérer les fichiers SVG volumineux ?**
-   Optimisez vos SVG en simplifiant leur complexité ou en les compressant avant de les insérer.
-4. **Quelles sont les erreurs courantes lorsque vous travaillez avec Aspose.Slides pour Python ?**
-   Les problèmes courants incluent des chemins de fichiers incorrects, des dépendances manquantes et des incompatibilités de version des bibliothèques.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   Oui, une documentation détaillée et un forum communautaire de soutien sont disponibles pour vous aider.
+**Qu'est-ce qu'un fichier SVG ?**  
+Un fichier SVG (Scalable Vector Graphics) contient des images vectorielles qui peuvent être mises à l'échelle sans perte de qualité, idéales pour les graphiques détaillés dans les présentations.
+
+**Puis-je insérer plusieurs fichiers SVG dans une seule présentation ?**  
+Oui, vous pouvez parcourir plusieurs chemins SVG et ajouter chacun d'eux à différentes diapositives en utilisant la méthode décrite.
+
+**Comment gérer les fichiers SVG volumineux ?**  
+Optimisez vos SVG en simplifiant leur complexité ou en les compressant avant de les insérer.
+
+**Quelles sont les erreurs courantes lorsque vous travaillez avec Aspose.Slides pour Python ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects, des dépendances manquantes et des incompatibilités de version des bibliothèques.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, une documentation détaillée et un forum communautaire de soutien sont disponibles pour vous aider.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -173,16 +173,21 @@ questo punto, dovresti avere una solida conoscenza di come aggiungere e rimuover
 Pronti a migliorare ulteriormente le vostre competenze? Implementate queste tecniche nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Qual è l'ultima versione di Aspose.Slides per Java?**
-   - L'ultima versione di questa guida è la 25.4, ma controlla [Rilasci di Aspose](https://releases.aspose.com/slides/java/) per aggiornamenti.
-2. **Come posso gestire file video di grandi dimensioni con sottotitoli in PowerPoint?**
-   - Utilizzare flussi bufferizzati e ottimizzare i percorsi dei file per gestire efficacemente la memoria.
-3. **Posso aggiungere più tracce di sottotitoli a un singolo VideoFrame?**
-   - Sì, Aspose.Slides supporta l'aggiunta di più tracce di sottotitoli per migliorare l'accessibilità dei contenuti.
-4. **Quali formati sono supportati per i file dei sottotitoli?**
-   - Viene utilizzato principalmente il formato VTT, ma è necessario assicurarsi che sia compatibile con le esigenze di presentazione.
-5. **Aspose.Slides supporta diverse lingue nei sottotitoli?**
-   - Sì, puoi incorporare sottotitoli multilingue direttamente nei fotogrammi video.
+
+**Qual è l'ultima versione di Aspose.Slides per Java?**  
+L'ultima versione di questa guida è la 25.4, ma controlla [Rilasci di Aspose](https://releases.aspose.com/slides/java/) per aggiornamenti.
+
+**Come posso gestire file video di grandi dimensioni con sottotitoli in PowerPoint?**  
+Utilizzare flussi bufferizzati e ottimizzare i percorsi dei file per gestire efficacemente la memoria.
+
+**Posso aggiungere più tracce di sottotitoli a un singolo VideoFrame?**  
+Sì, Aspose.Slides supporta l'aggiunta di più tracce di sottotitoli per migliorare l'accessibilità dei contenuti.
+
+**Quali formati sono supportati per i file dei sottotitoli?**  
+Viene utilizzato principalmente il formato VTT, ma è necessario assicurarsi che sia compatibile con le esigenze di presentazione.
+
+**Aspose.Slides supporta diverse lingue nei sottotitoli?**  
+Sì, puoi incorporare sottotitoli multilingue direttamente nei fotogrammi video.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://docs.aspose.com/slides/java/)

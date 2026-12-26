@@ -100,16 +100,22 @@ Neste tutorial, você aprendeu como adicionar, recuperar e remover propriedades 
 - Experimente adicionar diferentes tipos de propriedades personalizadas para atender às necessidades do seu projeto.
 Incentivamos você a tentar implementar essas soluções em seu próximo projeto. Caso tenha mais dúvidas, consulte o [Seção de perguntas frequentes](#faq-section).
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para configurar a biblioteca facilmente.
-2. **Propriedades personalizadas podem ser de qualquer tipo de dado?**
-   - Sim, o PowerPoint suporta uma variedade de tipos, incluindo strings, números inteiros e datas.
-3. **O que acontece se eu tentar remover uma propriedade inexistente?**
-   - método gerará um erro; certifique-se de que a propriedade existe antes de tentar removê-la.
-4. **Existe um limite para quantas propriedades personalizadas podem ser adicionadas?**
-   - Embora o Aspose.Slides não imponha limites rígidos, restrições práticas podem surgir com base na memória do seu sistema.
-5. **Como faço para atualizar minha biblioteca existente para uma versão mais recente?**
-   - Usar `pip install --upgrade aspose.slides` para atualizar para a versão mais recente.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para configurar a biblioteca facilmente.
+
+**Propriedades personalizadas podem ser de qualquer tipo de dado?**  
+Sim, o PowerPoint suporta uma variedade de tipos, incluindo strings, números inteiros e datas.
+
+**O que acontece se eu tentar remover uma propriedade inexistente?**  
+método gerará um erro; certifique-se de que a propriedade existe antes de tentar removê-la.
+
+**Existe um limite para quantas propriedades personalizadas podem ser adicionadas?**  
+Embora o Aspose.Slides não imponha limites rígidos, restrições práticas podem surgir com base na memória do seu sistema.
+
+**Como faço para atualizar minha biblioteca existente para uma versão mais recente?**  
+Usar `pip install --upgrade aspose.slides` para atualizar para a versão mais recente.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)
 - [Baixe Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)

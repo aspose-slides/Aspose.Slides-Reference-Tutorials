@@ -144,20 +144,20 @@ Les prochaines étapes incluent l’expérimentation de différents styles de ta
 
 ## Section FAQ
 
-1. **Comment appliquer une mise en forme conditionnelle aux cellules du tableau ?**
-   - Utilisez les propriétés et les conditions des cellules dans votre logique de boucle pour formater dynamiquement en fonction du contenu.
+**Comment appliquer une mise en forme conditionnelle aux cellules du tableau ?**  
+Utilisez les propriétés et les conditions des cellules dans votre logique de boucle pour formater dynamiquement en fonction du contenu.
 
-2. **Puis-je exporter des tableaux vers d’autres formats comme PDF ou Excel ?**
-   - Oui, Aspose.Slides prend en charge l'exportation de présentations et de leurs éléments dans divers formats à l'aide de méthodes spécifiques fournies par la bibliothèque.
+**Puis-je exporter des tableaux vers d’autres formats comme PDF ou Excel ?**  
+Oui, Aspose.Slides prend en charge l'exportation de présentations et de leurs éléments dans divers formats à l'aide de méthodes spécifiques fournies par la bibliothèque.
 
-3. **Que faire si ma table n'est pas correctement alignée ?**
-   - Vérifiez les définitions de largeur de colonne et de hauteur de ligne ; assurez-vous qu'il n'y a pas de formes qui se chevauchent sur votre diapositive.
+**Que faire si ma table n'est pas correctement alignée ?**  
+Vérifiez les définitions de largeur de colonne et de hauteur de ligne ; assurez-vous qu'il n'y a pas de formes qui se chevauchent sur votre diapositive.
 
-4. **Est-il possible de fusionner des cellules dans un tableau par programmation ?**
-   - Oui, vous pouvez utiliser le `Merge` méthode disponible pour les objets de cellule dans Aspose.Slides.
+**Est-il possible de fusionner des cellules dans un tableau par programmation ?**  
+Oui, vous pouvez utiliser le `Merge` méthode disponible pour les objets de cellule dans Aspose.Slides.
 
-5. **Comment gérer efficacement de grands ensembles de données lors du remplissage de tables ?**
-   - Optimisez la récupération et le traitement des données en regroupant les opérations ou en utilisant des méthodes asynchrones si elles sont prises en charge.
+**Comment gérer efficacement de grands ensembles de données lors du remplissage de tables ?**  
+Optimisez la récupération et le traitement des données en regroupant les opérations ou en utilisant des méthodes asynchrones si elles sont prises en charge.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

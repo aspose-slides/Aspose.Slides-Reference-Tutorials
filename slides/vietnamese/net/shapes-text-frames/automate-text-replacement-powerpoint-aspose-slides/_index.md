@@ -165,16 +165,20 @@ Sẵn sàng triển khai chưa? Hãy thử áp dụng vào dự án tiếp theo 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Điều kiện tiên quyết để sử dụng Aspose.Slides là gì?**
-   - Bạn cần môi trường phát triển .NET và hiểu biết cơ bản về C#.
-2. **Tôi phải xử lý lỗi trong quá trình thay thế văn bản như thế nào?**
-   - Kiểm tra tham chiếu null và đảm bảo đường dẫn tệp là chính xác.
-3. **Phương pháp này có thể áp dụng với tất cả các phiên bản PowerPoint không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint khác nhau.
-4. **Nếu bài thuyết trình của tôi có nhiều slide cần cập nhật thì sao?**
-   - Lặp lại từng slide bằng cách sử dụng phương pháp tương tự như đã trình bày.
-5. **Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Slides cho .NET không?**
-   - Mặc dù có bản dùng thử miễn phí nhưng để có quyền truy cập đầy đủ, bạn cần phải mua giấy phép.
+**Điều kiện tiên quyết để sử dụng Aspose.Slides là gì?**  
+Bạn cần môi trường phát triển .NET và hiểu biết cơ bản về C#.
+
+**Tôi phải xử lý lỗi trong quá trình thay thế văn bản như thế nào?**  
+Kiểm tra tham chiếu null và đảm bảo đường dẫn tệp là chính xác.
+
+**Phương pháp này có thể áp dụng với tất cả các phiên bản PowerPoint không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint khác nhau.
+
+**Nếu bài thuyết trình của tôi có nhiều slide cần cập nhật thì sao?**  
+Lặp lại từng slide bằng cách sử dụng phương pháp tương tự như đã trình bày.
+
+**Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Slides cho .NET không?**  
+Mặc dù có bản dùng thử miễn phí nhưng để có quyền truy cập đầy đủ, bạn cần phải mua giấy phép.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

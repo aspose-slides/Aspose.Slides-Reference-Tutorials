@@ -169,13 +169,18 @@ Python에서 Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 
 Python용 Aspose.Slides의 기능을 더욱 자세히 알아보려면 라이브러리에서 제공하는 다양한 모양 유형과 애니메이션 효과를 실험해 보세요.
 
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?**  
-   Python으로 프레젠테이션을 관리하고 조작할 수 있는 강력한 라이브러리입니다.
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**  
-   사용 `pip install aspose.slides`.
-3. **Aspose.Slides에서 Faded Zoom 이외의 애니메이션을 사용할 수 있나요?**  
-   네, Aspose.Slides는 모양에 적용할 수 있는 다양한 애니메이션 효과를 지원합니다.
-4. **프레젠테이션에 Aspose.Slides Python을 사용하면 어떤 이점이 있나요?**  
-   이 기능은 프로그래밍 방식으로 슬라이드를 만들고 애니메이션을 적용하는 데 필요한 광범위한 기능을 제공합니다.
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
-   방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python으로 프레젠테이션을 관리하고 조작할 수 있는 강력한 라이브러리입니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides`.
+
+**Aspose.Slides에서 Faded Zoom 이외의 애니메이션을 사용할 수 있나요?**  
+네, Aspose.Slides는 모양에 적용할 수 있는 다양한 애니메이션 효과를 지원합니다.
+
+**프레젠테이션에 Aspose.Slides Python을 사용하면 어떤 이점이 있나요?**  
+이 기능은 프로그래밍 방식으로 슬라이드를 만들고 애니메이션을 적용하는 데 필요한 광범위한 기능을 제공합니다.
+
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.

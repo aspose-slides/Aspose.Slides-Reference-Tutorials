@@ -123,16 +123,21 @@ En suivant ce tutoriel, vous avez appris à générer des miniatures pour les fo
 Explorez d’autres fonctionnalités d’Aspose.Slides et envisagez de l’intégrer dans des projets plus vastes nécessitant des solutions de gestion PowerPoint complètes.
 
 ## Section FAQ
-1. **Quel est le principal cas d’utilisation de la génération de vignettes dans les présentations ?**
-   - Les miniatures sont utilisées pour prévisualiser rapidement le contenu, améliorant ainsi la convivialité dans les applications Web ou les systèmes de gestion de documents.
-2. **Puis-je générer des miniatures pour toutes les formes d’une diapositive ?**
-   - Oui, itérer à travers `slide.Shapes` pour capturer des images de chaque forme.
-3. **Existe-t-il une exigence de licence pour Aspose.Slides ?**
-   - Une licence est requise pour bénéficier de toutes les fonctionnalités. Envisagez de commencer par un essai gratuit ou une licence temporaire.
-4. **Quels formats de fichiers peuvent être enregistrés sous forme de vignettes ?**
-   - Les formats courants incluent PNG, JPEG et BMP. Consultez le `Save` la documentation de la méthode pour plus de détails.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez l’utilisation de la mémoire en supprimant rapidement les images et les formes après le traitement.
+
+**Quel est le principal cas d’utilisation de la génération de vignettes dans les présentations ?**  
+Les miniatures sont utilisées pour prévisualiser rapidement le contenu, améliorant ainsi la convivialité dans les applications Web ou les systèmes de gestion de documents.
+
+**Puis-je générer des miniatures pour toutes les formes d’une diapositive ?**  
+Oui, itérer à travers `slide.Shapes` pour capturer des images de chaque forme.
+
+**Existe-t-il une exigence de licence pour Aspose.Slides ?**  
+Une licence est requise pour bénéficier de toutes les fonctionnalités. Envisagez de commencer par un essai gratuit ou une licence temporaire.
+
+**Quels formats de fichiers peuvent être enregistrés sous forme de vignettes ?**  
+Les formats courants incluent PNG, JPEG et BMP. Consultez le `Save` la documentation de la méthode pour plus de détails.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez l’utilisation de la mémoire en supprimant rapidement les images et les formes après le traitement.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

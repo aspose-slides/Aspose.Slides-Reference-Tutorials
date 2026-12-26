@@ -107,16 +107,22 @@ En suivant ce tutoriel, vous avez appris à créer par programmation des présen
 ### Prochaines étapes
 Explorez davantage en personnalisant les styles de graphiques, en ajoutant davantage de types de graphiques ou en intégrant d'autres composants Aspose comme Aspose.Cells pour des capacités de manipulation de données améliorées.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**  
-   Une bibliothèque robuste pour manipuler des présentations PowerPoint par programmation dans .NET.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**  
-   Oui, mais avec certaines limitations. Envisagez un essai gratuit ou l'achat d'une licence pour bénéficier de toutes les fonctionnalités.
-3. **Comment mettre à jour les données d'un graphique de manière dynamique ?**  
-   Utilisez des classeurs externes et définissez leurs URL dans le `SetExternalWorkbook` méthode.
-4. **Aspose.Slides peut-il être utilisé sur plusieurs plates-formes ?**  
-   Oui, il prend en charge .NET Framework et .NET Core/.NET 5+ sur Windows, macOS et Linux.
-5. **Quels autres types de graphiques sont pris en charge ?**  
-   En plus des graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires et bien plus encore avec Aspose.Slides.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque robuste pour manipuler des présentations PowerPoint par programmation dans .NET.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez un essai gratuit ou l'achat d'une licence pour bénéficier de toutes les fonctionnalités.
+
+**Comment mettre à jour les données d'un graphique de manière dynamique ?**  
+Utilisez des classeurs externes et définissez leurs URL dans le `SetExternalWorkbook` méthode.
+
+**Aspose.Slides peut-il être utilisé sur plusieurs plates-formes ?**  
+Oui, il prend en charge .NET Framework et .NET Core/.NET 5+ sur Windows, macOS et Linux.
+
+**Quels autres types de graphiques sont pris en charge ?**  
+En plus des graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires et bien plus encore avec Aspose.Slides.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Télécharger la dernière version](https://releases.aspose.com/slides/net/)

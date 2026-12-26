@@ -159,16 +159,21 @@ Gratulálunk a diák klónozásának és a prezentációkezelésnek az Aspose.Sl
 Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Ez egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - A tárgyakat megfelelően ártalmatlanítsa, és a műveleteket kötegekben végezze.
-3. **Klónozhatok diákat különböző formátumok között?**
-   - Igen, az Aspose.Slides különféle prezentációs formátumokat támogat.
-4. **Milyen gyakori problémák merülhetnek fel diák klónozása során?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és a prezentációk akadálymentesek.
-5. **Hol találok további forrásokat az Aspose.Slides for Java-hoz?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
+
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Ez egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+A tárgyakat megfelelően ártalmatlanítsa, és a műveleteket kötegekben végezze.
+
+**Klónozhatok diákat különböző formátumok között?**  
+Igen, az Aspose.Slides különféle prezentációs formátumokat támogat.
+
+**Milyen gyakori problémák merülhetnek fel diák klónozása során?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és a prezentációk akadálymentesek.
+
+**Hol találok további forrásokat az Aspose.Slides for Java-hoz?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

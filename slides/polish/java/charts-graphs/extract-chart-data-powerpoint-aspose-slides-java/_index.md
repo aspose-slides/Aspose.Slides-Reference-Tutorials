@@ -179,16 +179,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak wyodrębnić dane wykresu z pro
 Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides Java?**
-   - To potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
-2. **Czy mogę wyodrębnić dane wykresu z wielu slajdów jednocześnie?**
-   - Tak, przejdź przez pętlę `presentation.getSlides()` kolekcja umożliwiająca dostęp do wykresów na różnych slajdach.
-3. **Jak obsługiwać duże pliki programu PowerPoint za pomocą Aspose.Slides Java?**
-   - Zadbaj o odpowiednią alokację pamięci i rozważ podzielenie zadań na mniejsze części, jeśli zajdzie taka potrzeba.
-4. **Jakie są ograniczenia bezpłatnej wersji próbnej Aspose.Slides?**
-   - Bezpłatny okres próbny może wiązać się z ograniczeniami rozmiaru pliku lub liczby przetwarzanych slajdów.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.Slides Java?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy i porad społeczności.
+
+**Do czego służy Aspose.Slides Java?**  
+To potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+
+**Czy mogę wyodrębnić dane wykresu z wielu slajdów jednocześnie?**  
+Tak, przejdź przez pętlę `presentation.getSlides()` kolekcja umożliwiająca dostęp do wykresów na różnych slajdach.
+
+**Jak obsługiwać duże pliki programu PowerPoint za pomocą Aspose.Slides Java?**  
+Zadbaj o odpowiednią alokację pamięci i rozważ podzielenie zadań na mniejsze części, jeśli zajdzie taka potrzeba.
+
+**Jakie są ograniczenia bezpłatnej wersji próbnej Aspose.Slides?**  
+Bezpłatny okres próbny może wiązać się z ograniczeniami rozmiaru pliku lub liczby przetwarzanych slajdów.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.Slides Java?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy i porad społeczności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

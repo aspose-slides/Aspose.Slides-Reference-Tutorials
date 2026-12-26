@@ -146,20 +146,20 @@ Tạo biểu đồ sunburst bằng Aspose.Slides .NET rất đơn giản khi b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Biểu đồ Sunburst là gì?**
-   - Biểu đồ sunburst thể hiện trực quan dữ liệu phân cấp dưới dạng các vòng tròn đồng tâm, lý tưởng để thể hiện mối quan hệ giữa các danh mục.
+**Biểu đồ Sunburst là gì?**  
+Biểu đồ sunburst thể hiện trực quan dữ liệu phân cấp dưới dạng các vòng tròn đồng tâm, lý tưởng để thể hiện mối quan hệ giữa các danh mục.
 
-2. **Tôi có thể tùy chỉnh màu sắc của biểu đồ sunburst không?**
-   - Có, Aspose.Slides cho phép tùy chỉnh rộng rãi, bao gồm cả bảng màu cho nhiều cấp độ khác nhau.
+**Tôi có thể tùy chỉnh màu sắc của biểu đồ sunburst không?**  
+Có, Aspose.Slides cho phép tùy chỉnh rộng rãi, bao gồm cả bảng màu cho nhiều cấp độ khác nhau.
 
-3. **Có thể tích hợp biểu đồ Sunburst với nguồn cấp dữ liệu trực tiếp không?**
-   - Mặc dù tích hợp trực tiếp không khả dụng ngay lập tức, bạn có thể cập nhật dữ liệu theo cách thủ công hoặc thông qua các tập lệnh.
+**Có thể tích hợp biểu đồ Sunburst với nguồn cấp dữ liệu trực tiếp không?**  
+Mặc dù tích hợp trực tiếp không khả dụng ngay lập tức, bạn có thể cập nhật dữ liệu theo cách thủ công hoặc thông qua các tập lệnh.
 
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ sunburst?**
-   - Đơn giản hóa bằng cách tổng hợp các danh mục và tập trung vào các hệ thống phân cấp chính để duy trì khả năng đọc.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ sunburst?**  
+Đơn giản hóa bằng cách tổng hợp các danh mục và tập trung vào các hệ thống phân cấp chính để duy trì khả năng đọc.
 
-5. **Có một số giải pháp thay thế cho Aspose.Slides để tạo biểu đồ trong .NET không?**
-   - Các thư viện khác bao gồm Microsoft Office Interop, Open XML SDK và các công cụ của bên thứ ba như DevExpress hoặc Telerik.
+**Có một số giải pháp thay thế cho Aspose.Slides để tạo biểu đồ trong .NET không?**  
+Các thư viện khác bao gồm Microsoft Office Interop, Open XML SDK và các công cụ của bên thứ ba như DevExpress hoặc Telerik.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

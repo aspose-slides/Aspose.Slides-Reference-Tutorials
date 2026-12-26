@@ -164,20 +164,20 @@ W tym samouczku nauczyłeś się, jak zarządzać osadzonymi czcionkami i render
 
 ## Sekcja FAQ
 
-1. **Jak usunąć wiele czcionek jednocześnie?**
-   - Przejrzyj pętlę `embeddedFonts` tablica i wywołanie `removeEmbeddedFont()` dla każdej czcionki, którą chcesz usunąć.
+**Jak usunąć wiele czcionek jednocześnie?**  
+Przejrzyj pętlę `embeddedFonts` tablica i wywołanie `removeEmbeddedFont()` dla każdej czcionki, którą chcesz usunąć.
 
-2. **Czy mogę renderować slajdy w formatach innych niż PNG?**
-   - Tak, Aspose.Slides obsługuje różne formaty obrazów, takie jak JPEG, BMP, GIF itp. Użyj `ImageIO.write(image, "FORMAT", file)` z żądanym ciągiem formatującym.
+**Czy mogę renderować slajdy w formatach innych niż PNG?**  
+Tak, Aspose.Slides obsługuje różne formaty obrazów, takie jak JPEG, BMP, GIF itp. Użyj `ImageIO.write(image, "FORMAT", file)` z żądanym ciągiem formatującym.
 
-3. **Co zrobić, jeśli w mojej prezentacji nie ma „Calibri”?**
-   - Kod po prostu pominie krok usuwania i będzie kontynuowany bez błędów.
+**Co zrobić, jeśli w mojej prezentacji nie ma „Calibri”?**  
+Kod po prostu pominie krok usuwania i będzie kontynuowany bez błędów.
 
-4. **Jak mogę zagwarantować wysoką jakość obrazów podczas renderowania slajdów?**
-   - Dostosuj `Dimension` wartości przekazane do `getThumbnail()` dla wyników o wyższej rozdzielczości.
+**Jak mogę zagwarantować wysoką jakość obrazów podczas renderowania slajdów?**  
+Dostosuj `Dimension` wartości przekazane do `getThumbnail()` dla wyników o wyższej rozdzielczości.
 
-5. **Jakie są najczęstsze problemy z konfiguracją Aspose.Slides?**
-   - Upewnij się, że wersja JDK jest zgodna z klasyfikatorem w zależności i sprawdź, czy wszystkie ścieżki we fragmentach kodu są poprawnie ustawione.
+**Jakie są najczęstsze problemy z konfiguracją Aspose.Slides?**  
+Upewnij się, że wersja JDK jest zgodna z klasyfikatorem w zależności i sprawdź, czy wszystkie ścieżki we fragmentach kodu są poprawnie ustawione.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

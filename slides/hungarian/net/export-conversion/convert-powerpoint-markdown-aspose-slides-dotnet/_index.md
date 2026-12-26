@@ -136,25 +136,20 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat Markdo
 
 ## GYIK szekció
 
-1. **Konvertálhatok prezentációkat képek nélkül?**
-   
-   Igen, állítsa be a `ExportType` és képekkel kapcsolatos beállítások a képek kizárásához vagy eltérő kezeléséhez a konvertálás során.
+**Konvertálhatok prezentációkat képek nélkül?**  
+Igen, állítsa be a `ExportType` és képekkel kapcsolatos beállítások a képek kizárásához vagy eltérő kezeléséhez a konvertálás során.
 
-2. **Milyen formátumokat támogat az Aspose.Slides for .NET?**
-   
-   A PowerPoint fájlok mellett számos formátumot támogat, például PDF-et, SVG-t és egyebeket.
+**Milyen formátumokat támogat az Aspose.Slides for .NET?**  
+A PowerPoint fájlok mellett számos formátumot támogat, például PDF-et, SVG-t és egyebeket.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   
-   Fontolja meg a diák darabokban történő feldolgozását vagy a memóriahasználat optimalizálását a korábban tárgyalt módon.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a diák darabokban történő feldolgozását vagy a memóriahasználat optimalizálását a korábban tárgyalt módon.
 
-4. **Van-e korlátozás a konvertálható diák számára?**
-   
-   Az Aspose.Slides jól kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függ.
+**Van-e korlátozás a konvertálható diák számára?**  
+Az Aspose.Slides jól kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függ.
 
-5. **Ez a konverzió meg tudja őrizni az animációkat és az átmeneteket?**
-   
-   A Markdown formátum nem támogatja az animációkat, ezért azokat jellemzően kihagyják, vagy leíró szöveggé alakítják.
+**Ez a konverzió meg tudja őrizni az animációkat és az átmeneteket?**  
+A Markdown formátum nem támogatja az animációkat, ezért azokat jellemzően kihagyják, vagy leíró szöveggé alakítják.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

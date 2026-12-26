@@ -112,16 +112,20 @@ Nauczyłeś się, jak używać Aspose.Slides for Python, aby dodawać i oznacza�
 
 ## Sekcja FAQ
 
-1. **Co daje oznaczenie kształtu jako dekoracyjnego?**
-   - Gwarantuje, że położenie i rozmiar kształtu pozostaną niezmienione podczas zmian układu.
-2. **Jak mogę przetestować tę funkcję bez ograniczeń?**
-   - Uzyskaj tymczasową licencję od Aspose, aby odblokować pełną funkcjonalność do celów testowych.
-3. **Czy mogę używać Aspose.Slides z innymi bibliotekami Pythona?**
-   - Tak, dobrze integruje się z różnymi narzędziami do przetwarzania i wizualizacji danych.
-4. **Co się stanie, jeśli kształt nie zostanie prawidłowo oznaczony jako dekoracyjny?**
-   - Upewnij się, że ustawiłeś `is_decorative = True` natychmiast po utworzeniu kształtu.
-5. **Czy istnieją jakieś ograniczenia w oznaczaniu kształtów jako dekoracyjnych?**
-   - Właściwości dekoracyjne stosuje się przede wszystkim podczas zmian układu i mogą nie mieć wpływu na zmiany wprowadzane ręcznie po jego utworzeniu.
+**Co daje oznaczenie kształtu jako dekoracyjnego?**  
+Gwarantuje, że położenie i rozmiar kształtu pozostaną niezmienione podczas zmian układu.
+
+**Jak mogę przetestować tę funkcję bez ograniczeń?**  
+Uzyskaj tymczasową licencję od Aspose, aby odblokować pełną funkcjonalność do celów testowych.
+
+**Czy mogę używać Aspose.Slides z innymi bibliotekami Pythona?**  
+Tak, dobrze integruje się z różnymi narzędziami do przetwarzania i wizualizacji danych.
+
+**Co się stanie, jeśli kształt nie zostanie prawidłowo oznaczony jako dekoracyjny?**  
+Upewnij się, że ustawiłeś `is_decorative = True` natychmiast po utworzeniu kształtu.
+
+**Czy istnieją jakieś ograniczenia w oznaczaniu kształtów jako dekoracyjnych?**  
+Właściwości dekoracyjne stosuje się przede wszystkim podczas zmian układu i mogą nie mieć wpływu na zmiany wprowadzane ręcznie po jego utworzeniu.
 
 ## Zasoby
 

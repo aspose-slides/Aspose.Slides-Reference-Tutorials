@@ -132,16 +132,20 @@ Ahora sabe cómo recortar e incrustar vídeos en diapositivas de PowerPoint con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que le permite manipular presentaciones de PowerPoint mediante programación utilizando Python.
-2. **¿Cómo puedo empezar a recortar vídeos en Aspose.Slides?**
-   - Instale Aspose.Slides, configure su entorno como se describe anteriormente y siga los pasos de implementación proporcionados.
-3. **¿Puedo recortar cualquier parte de un vídeo para mi presentación?**
-   - Sí, mediante ajustes `trim_from_start` y `trim_from_end`, puede especificar qué secciones incluir en su presentación.
-4. **¿Existen limitaciones en el tamaño o formato de los archivos de vídeo?**
-   - Si bien Aspose.Slides admite varios formatos de video, tenga en cuenta los recursos del sistema al manejar archivos grandes.
-5. **¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**
-   - Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que le permite manipular presentaciones de PowerPoint mediante programación utilizando Python.
+
+**¿Cómo puedo empezar a recortar vídeos en Aspose.Slides?**  
+Instale Aspose.Slides, configure su entorno como se describe anteriormente y siga los pasos de implementación proporcionados.
+
+**¿Puedo recortar cualquier parte de un vídeo para mi presentación?**  
+Sí, mediante ajustes `trim_from_start` y `trim_from_end`, puede especificar qué secciones incluir en su presentación.
+
+**¿Existen limitaciones en el tamaño o formato de los archivos de vídeo?**  
+Si bien Aspose.Slides admite varios formatos de video, tenga en cuenta los recursos del sistema al manejar archivos grandes.
+
+**¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**  
+Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
 
 ## Recursos
 

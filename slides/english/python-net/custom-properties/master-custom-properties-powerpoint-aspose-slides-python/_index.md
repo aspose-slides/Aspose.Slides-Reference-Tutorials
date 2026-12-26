@@ -156,16 +156,20 @@ Ready to try it yourself? Follow our step-by-step guide to start managing custom
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A powerful library for creating, editing, and converting PowerPoint presentations programmatically.
-2. **How do I get started with modifying properties in a presentation?**
-   - Install the library via pip and follow the implementation guide to access and modify custom properties.
-3. **Can I update multiple properties at once?**
-   - Yes, iterate over each property using a loop as demonstrated in our code snippets.
-4. **What are some common issues when accessing custom properties?**
-   - Ensure that your presentation file is not corrupted and that you're accessing valid indices within the properties collection.
-5. **Is there any cost to use Aspose.Slides for Python?**
-   - While a free trial is available, continued use may require purchasing a license.
+**What is Aspose.Slides for Python?**  
+A powerful library for creating, editing, and converting PowerPoint presentations programmatically.
+
+**How do I get started with modifying properties in a presentation?**  
+Install the library via pip and follow the implementation guide to access and modify custom properties.
+
+**Can I update multiple properties at once?**  
+Yes, iterate over each property using a loop as demonstrated in our code snippets.
+
+**What are some common issues when accessing custom properties?**  
+Ensure that your presentation file is not corrupted and that you're accessing valid indices within the properties collection.
+
+**Is there any cost to use Aspose.Slides for Python?**  
+While a free trial is available, continued use may require purchasing a license.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

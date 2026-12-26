@@ -123,16 +123,21 @@ Seguindo este tutorial, você aprendeu a gerar miniaturas para formatos de slide
 Explore mais recursos do Aspose.Slides e considere integrá-lo a projetos maiores que exigem soluções abrangentes de gerenciamento do PowerPoint.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso para gerar miniaturas em apresentações?**
-   - Miniaturas são usadas para visualizar conteúdos rapidamente, melhorando a usabilidade em aplicativos web ou sistemas de gerenciamento de documentos.
-2. **Posso gerar miniaturas para todas as formas em um slide?**
-   - Sim, itere através de `slide.Shapes` para capturar imagens de cada forma.
-3. **Existe algum requisito de licenciamento para o Aspose.Slides?**
-   - É necessária uma licença para a funcionalidade completa. Considere começar com uma avaliação gratuita ou uma licença temporária.
-4. **Quais formatos de arquivo podem ser salvos como miniaturas?**
-   - Os formatos comuns incluem PNG, JPEG e BMP. Consulte o `Save` documentação do método para mais detalhes.
-5. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize o uso da memória descartando imagens e formas imediatamente após o processamento.
+
+**Qual é o principal caso de uso para gerar miniaturas em apresentações?**  
+Miniaturas são usadas para visualizar conteúdos rapidamente, melhorando a usabilidade em aplicativos web ou sistemas de gerenciamento de documentos.
+
+**Posso gerar miniaturas para todas as formas em um slide?**  
+Sim, itere através de `slide.Shapes` para capturar imagens de cada forma.
+
+**Existe algum requisito de licenciamento para o Aspose.Slides?**  
+É necessária uma licença para a funcionalidade completa. Considere começar com uma avaliação gratuita ou uma licença temporária.
+
+**Quais formatos de arquivo podem ser salvos como miniaturas?**  
+Os formatos comuns incluem PNG, JPEG e BMP. Consulte o `Save` documentação do método para mais detalhes.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize o uso da memória descartando imagens e formas imediatamente após o processamento.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

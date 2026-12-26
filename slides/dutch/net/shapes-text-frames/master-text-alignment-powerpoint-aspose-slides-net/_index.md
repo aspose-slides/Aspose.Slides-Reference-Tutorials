@@ -149,20 +149,21 @@ In deze tutorial hebben we het proces van het uitlijnen van tekst binnen PowerPo
 Klaar om dit in uw projecten te implementeren? Duik in de onderstaande bronnen en begin vandaag nog met experimenteren met tekstuitlijning!
 
 ## FAQ-sectie
-1. **Hoe kan ik tekst horizontaal en verticaal centreren?**
-   Gebruik `TextAnchorType.Center` voor horizontale centrering en `TextVerticalType.Vertical270` voor verticale positionering.
 
-2. **Kan Aspose.Slides bestaande presentaties manipuleren?**
-   Ja, u kunt een bestaande presentatie laden en indien nodig wijzigen.
+**Hoe kan ik tekst horizontaal en verticaal centreren?**  
+Gebruik `TextAnchorType.Center` voor horizontale centrering en `TextVerticalType.Vertical270` voor verticale positionering.
 
-3. **Wat zijn de belangrijkste voordelen van Aspose.Slides ten opzichte van native PowerPoint-manipulatie?**
-   Aspose.Slides biedt programmatische controle, waardoor u eenvoudiger repetitieve taken kunt automatiseren en kunt integreren met andere systemen.
+**Kan Aspose.Slides bestaande presentaties manipuleren?**  
+Ja, u kunt een bestaande presentatie laden en indien nodig wijzigen.
 
-4. **Is er een prestatieverschil tussen de tekstuitlijningsmethoden in Aspose.Slides?**
-   De uitlijning van tekst is binnen de bibliotheek geoptimaliseerd. Test echter altijd eerst op uw specifieke gebruiksscenario's om de efficiëntie te garanderen.
+**Wat zijn de belangrijkste voordelen van Aspose.Slides ten opzichte van native PowerPoint-manipulatie?**  
+Aspose.Slides biedt programmatische controle, waardoor u eenvoudiger repetitieve taken kunt automatiseren en kunt integreren met andere systemen.
 
-5. **Kan ik tekst met Aspose.Slides naar elke gewenste hoek draaien?**
-   Ja, `TextVerticalType` Ondersteunt verschillende rotatiehoeken, waaronder Vertical270 voor verticale uitlijning.
+**Is er een prestatieverschil tussen de tekstuitlijningsmethoden in Aspose.Slides?**  
+De uitlijning van tekst is binnen de bibliotheek geoptimaliseerd. Test echter altijd eerst op uw specifieke gebruiksscenario's om de efficiëntie te garanderen.
+
+**Kan ik tekst met Aspose.Slides naar elke gewenste hoek draaien?**  
+Ja, `TextVerticalType` Ondersteunt verschillende rotatiehoeken, waaronder Vertical270 voor verticale uitlijning.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

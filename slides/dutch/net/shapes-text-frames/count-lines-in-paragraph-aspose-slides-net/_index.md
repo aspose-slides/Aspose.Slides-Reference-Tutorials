@@ -134,20 +134,20 @@ Klaar om er dieper in te duiken? Probeer deze oplossing eens in je volgende proj
 
 ## FAQ-sectie
 
-1. **Wat betekent `GetLinesCount()` Doen?**
-   - Geeft het aantal regels in een alinea terug, gebaseerd op de huidige grootte en opmaak van het tekstkader.
+**Wat betekent `GetLinesCount()` Doen?**  
+Geeft het aantal regels in een alinea terug, gebaseerd op de huidige grootte en opmaak van het tekstkader.
 
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen om alle functies te ontdekken.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen om alle functies te ontdekken.
 
-3. **Hoe wijzig ik de afmetingen van dia's?**
-   - Pas de breedte- en hoogte-eigenschappen van uw vorm- of dia-objecten binnen de presentatie aan.
+**Hoe wijzig ik de afmetingen van dia's?**  
+Pas de breedte- en hoogte-eigenschappen van uw vorm- of dia-objecten binnen de presentatie aan.
 
-4. **Wat moet ik doen als het aantal regels onjuist is?**
-   - Controleer de opmaak van de tekst, zoals de lettergrootte en de alinea-afstand, omdat deze van invloed kan zijn op de manier waarop regels worden berekend.
+**Wat moet ik doen als het aantal regels onjuist is?**  
+Controleer de opmaak van de tekst, zoals de lettergrootte en de alinea-afstand, omdat deze van invloed kan zijn op de manier waarop regels worden berekend.
 
-5. **Is Aspose.Slides compatibel met alle .NET-versies?**
-   - Ja, het ondersteunt een breed scala aan .NET-frameworks, waaronder .NET Core en .NET 5+.
+**Is Aspose.Slides compatibel met alle .NET-versies?**  
+Ja, het ondersteunt een breed scala aan .NET-frameworks, waaronder .NET Core en .NET 5+.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

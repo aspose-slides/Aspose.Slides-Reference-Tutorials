@@ -142,20 +142,21 @@ Implementacja obsługi tokenów przerwania za pomocą Aspose.Slides dla Java umo
 Eksperymentuj dalej, eksperymentując z różnymi scenariuszami przerwania lub integrując tę funkcję w większych projektach. Rozważ poszerzenie swojej wiedzy na temat wielowątkowości w Javie, aby zmaksymalizować wydajność.
 
 ## Sekcja FAQ
-1. **Czym jest token przerwania?**
-   Token przerwania pomaga zarządzać anulowaniem zadań, umożliwiając aplikacjom płynne wstrzymywanie trwających operacji.
 
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   Możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje przed zakupem licencji.
+**Czym jest token przerwania?**  
+Token przerwania pomaga zarządzać anulowaniem zadań, umożliwiając aplikacjom płynne wstrzymywanie trwających operacji.
 
-3. **Czy obsługa przerw wymaga dużych zasobów?**
-   Prawidłowo wdrożone rozwiązanie jest wydajne i nie powoduje znacznych obciążeń aplikacji.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje przed zakupem licencji.
 
-4. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides?**
-   Sprawdź [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Czy obsługa przerw wymaga dużych zasobów?**  
+Prawidłowo wdrożone rozwiązanie jest wydajne i nie powoduje znacznych obciążeń aplikacji.
 
-5. **Co zrobić, jeśli moje zadanie będzie musiało zostać wznowione po przerwaniu?**
-   Konieczne będzie zaprojektowanie logiki aplikacji tak, aby obsługiwała wznawianie, przechowując stan przed przerwaniem, jeśli zajdzie taka potrzeba.
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides?**  
+Sprawdź [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Co zrobić, jeśli moje zadanie będzie musiało zostać wznowione po przerwaniu?**  
+Konieczne będzie zaprojektowanie logiki aplikacji tak, aby obsługiwała wznawianie, przechowując stan przed przerwaniem, jeśli zajdzie taka potrzeba.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

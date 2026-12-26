@@ -137,16 +137,21 @@ Bây giờ bạn đã có kiến thức để xác định định dạng tệp 
 - Hãy cân nhắc việc tích hợp với hệ thống quản lý tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   Một thư viện mạnh mẽ để làm việc với các tệp trình bày, hỗ trợ các định dạng như PPTX và ODP.
-2. **Tôi phải xử lý các định dạng trình bày khác nhau như thế nào?**
-   Sử dụng `LoadFormat` liệt kê để xử lý động các loại tệp khác nhau.
-3. **Aspose.Slides có thể xử lý các tệp bị hỏng không?**
-   Công cụ này sẽ cố gắng xử lý càng nhiều càng tốt, nhưng các tập tin bị hỏng nghiêm trọng có thể không khôi phục được hoàn toàn.
-4. **Có mất phí khi sử dụng Aspose.Slides không?**
-   Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép để có quyền truy cập và hỗ trợ đầy đủ tính năng.
-5. **Làm thế nào để tối ưu hóa hiệu suất Aspose.Slides trong các ứng dụng Java?**
-   Quản lý bộ nhớ hiệu quả, giải phóng tài nguyên kịp thời và cấu hình các tùy chọn JVM để có hiệu suất tốt hơn.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để làm việc với các tệp trình bày, hỗ trợ các định dạng như PPTX và ODP.
+
+**Tôi phải xử lý các định dạng trình bày khác nhau như thế nào?**  
+Sử dụng `LoadFormat` liệt kê để xử lý động các loại tệp khác nhau.
+
+**Aspose.Slides có thể xử lý các tệp bị hỏng không?**  
+Công cụ này sẽ cố gắng xử lý càng nhiều càng tốt, nhưng các tập tin bị hỏng nghiêm trọng có thể không khôi phục được hoàn toàn.
+
+**Có mất phí khi sử dụng Aspose.Slides không?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép để có quyền truy cập và hỗ trợ đầy đủ tính năng.
+
+**Làm thế nào để tối ưu hóa hiệu suất Aspose.Slides trong các ứng dụng Java?**  
+Quản lý bộ nhớ hiệu quả, giải phóng tài nguyên kịp thời và cấu hình các tùy chọn JVM để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

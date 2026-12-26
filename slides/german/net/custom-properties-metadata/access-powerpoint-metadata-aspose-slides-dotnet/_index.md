@@ -134,16 +134,21 @@ In diesem Tutorial haben wir den Zugriff auf integrierte Präsentationseigenscha
 - Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationen programmgesteuert weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien in .NET-Anwendungen zu verwalten, einschließlich der Erstellung, Bearbeitung und Konvertierung von Präsentationen.
-2. **Wie beginne ich mit Aspose.Slides für .NET?**
-   - Installieren Sie die Bibliothek über den NuGet-Paket-Manager oder mithilfe der oben angegebenen .NET-CLI-Befehle.
-3. **Kann ich auf benutzerdefinierte Eigenschaften in PPTX-Dateien zugreifen?**
-   - Ja, Aspose.Slides unterstützt den Zugriff auf integrierte und benutzerdefinierte Dokumenteigenschaften.
-4. **Was sind einige gängige Anwendungsfälle für den Zugriff auf Präsentationseigenschaften?**
-   - Verwenden Sie es zur Dokumentversionsverfolgung, Metadatenanalyse oder Integration mit anderen Unternehmensystemen.
-5. **Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Slides?**
-   - Mit der kostenlosen Testversion können Sie Funktionen testen, es können jedoch Nutzungseinschränkungen wie Wasserzeichen auf Ausgabedateien gelten.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien in .NET-Anwendungen zu verwalten, einschließlich der Erstellung, Bearbeitung und Konvertierung von Präsentationen.
+
+**Wie beginne ich mit Aspose.Slides für .NET?**  
+Installieren Sie die Bibliothek über den NuGet-Paket-Manager oder mithilfe der oben angegebenen .NET-CLI-Befehle.
+
+**Kann ich auf benutzerdefinierte Eigenschaften in PPTX-Dateien zugreifen?**  
+Ja, Aspose.Slides unterstützt den Zugriff auf integrierte und benutzerdefinierte Dokumenteigenschaften.
+
+**Was sind einige gängige Anwendungsfälle für den Zugriff auf Präsentationseigenschaften?**  
+Verwenden Sie es zur Dokumentversionsverfolgung, Metadatenanalyse oder Integration mit anderen Unternehmensystemen.
+
+**Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Slides?**  
+Mit der kostenlosen Testversion können Sie Funktionen testen, es können jedoch Nutzungseinschränkungen wie Wasserzeichen auf Ausgabedateien gelten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/)

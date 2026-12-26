@@ -140,20 +140,20 @@ Explora más funcionalidades de Aspose.Slides consultando [documentación](https
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**  
-   Es una biblioteca que permite a los desarrolladores crear, editar, convertir y manipular presentaciones de PowerPoint mediante programación utilizando C# y otros lenguajes .NET.
+**¿Qué es Aspose.Slides para .NET?**  
+Es una biblioteca que permite a los desarrolladores crear, editar, convertir y manipular presentaciones de PowerPoint mediante programación utilizando C# y otros lenguajes .NET.
 
-2. **¿Puedo usar Aspose.Slides sin comprarlo?**  
-   Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de evaluación.
+**¿Puedo usar Aspose.Slides sin comprarlo?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de evaluación.
 
-3. **¿Cómo actualizo el contenido de SmartArt mediante programación?**  
-   Después de acceder a la forma SmartArt como se muestra, puede utilizar varios métodos proporcionados por `ISmartArt` para modificar su contenido.
+**¿Cómo actualizo el contenido de SmartArt mediante programación?**  
+Después de acceder a la forma SmartArt como se muestra, puede utilizar varios métodos proporcionados por `ISmartArt` para modificar su contenido.
 
-4. **¿Qué formatos de archivos admite Aspose.Slides?**  
-   Admite una amplia gama de formatos de presentación, incluidos PPT, PPTX y ODP.
+**¿Qué formatos de archivos admite Aspose.Slides?**  
+Admite una amplia gama de formatos de presentación, incluidos PPT, PPTX y ODP.
 
-5. **¿Existe alguna limitación con la versión de prueba?**  
-   La versión de prueba puede tener ciertas restricciones como marcas de agua o limitaciones de funciones para evaluar las capacidades completas de la biblioteca.
+**¿Existe alguna limitación con la versión de prueba?**  
+La versión de prueba puede tener ciertas restricciones como marcas de agua o limitaciones de funciones para evaluar las capacidades completas de la biblioteca.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

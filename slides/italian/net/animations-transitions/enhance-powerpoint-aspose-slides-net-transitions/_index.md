@@ -165,20 +165,20 @@ Pronti a dare una marcia in più alle vostre presentazioni? Provate a implementa
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides .NET?**
-   - È una libreria che consente agli sviluppatori di creare, modificare e convertire presentazioni PowerPoint nelle applicazioni .NET.
+**A cosa serve Aspose.Slides .NET?**  
+È una libreria che consente agli sviluppatori di creare, modificare e convertire presentazioni PowerPoint nelle applicazioni .NET.
 
-2. **Come posso installare Aspose.Slides .NET?**
-   - È possibile aggiungerlo tramite .NET CLI o NuGet Package Manager, come mostrato sopra.
+**Come posso installare Aspose.Slides .NET?**  
+È possibile aggiungerlo tramite .NET CLI o NuGet Package Manager, come mostrato sopra.
 
-3. **Posso applicare le transizioni a tutte le diapositive contemporaneamente?**
-   - Sì, puoi scorrere tutte le diapositive e applicare le transizioni desiderate a livello di programmazione.
+**Posso applicare le transizioni a tutte le diapositive contemporaneamente?**  
+Sì, puoi scorrere tutte le diapositive e applicare le transizioni desiderate a livello di programmazione.
 
-4. **Quali sono alcuni problemi comuni con le transizioni tra le diapositive?**
-   - Tra i problemi più comuni rientrano percorsi di file errati, mancanza di autorizzazioni di scrittura o tipi di transizione incompatibili per determinate diapositive.
+**Quali sono alcuni problemi comuni con le transizioni tra le diapositive?**  
+Tra i problemi più comuni rientrano percorsi di file errati, mancanza di autorizzazioni di scrittura o tipi di transizione incompatibili per determinate diapositive.
 
-5. **Come posso ottenere una licenza di prova gratuita per Aspose.Slides?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+**Come posso ottenere una licenza di prova gratuita per Aspose.Slides?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

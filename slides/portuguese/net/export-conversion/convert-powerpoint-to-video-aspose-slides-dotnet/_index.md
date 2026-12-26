@@ -143,20 +143,20 @@ Pronto para ir mais longe? Implemente essa conversão no seu próximo projeto e 
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para .NET?**
-   - É uma biblioteca para manipular apresentações do PowerPoint programaticamente, incluindo a conversão de slides em formatos de vídeo.
+**Para que é usado o Aspose.Slides para .NET?**  
+É uma biblioteca para manipular apresentações do PowerPoint programaticamente, incluindo a conversão de slides em formatos de vídeo.
 
-2. **Como ajusto a taxa de quadros do meu vídeo de saída?**
-   - Mudar o `FPS` constante no seu código para definir diferentes taxas de quadros.
+**Como ajusto a taxa de quadros do meu vídeo de saída?**  
+Mudar o `FPS` constante no seu código para definir diferentes taxas de quadros.
 
-3. **O Aspose.Slides pode lidar com apresentações grandes sem problemas de desempenho?**
-   - Sim, com técnicas adequadas de gerenciamento de memória e processamento em lote.
+**O Aspose.Slides pode lidar com apresentações grandes sem problemas de desempenho?**  
+Sim, com técnicas adequadas de gerenciamento de memória e processamento em lote.
 
-4. **É necessária uma licença para usar todos os recursos do Aspose.Slides?**
-   - Uma avaliação gratuita permite funcionalidade limitada; para acesso total, é necessária uma licença temporária ou adquirida.
+**É necessária uma licença para usar todos os recursos do Aspose.Slides?**  
+Uma avaliação gratuita permite funcionalidade limitada; para acesso total, é necessária uma licença temporária ou adquirida.
 
-5. **Como integro essa conversão de vídeo em outros sistemas?**
-   - Exporte os quadros gerados e utilize ferramentas de edição de vídeo ou APIs para compilá-los em vídeos dentro dos seus fluxos de trabalho existentes.
+**Como integro essa conversão de vídeo em outros sistemas?**  
+Exporte os quadros gerados e utilize ferramentas de edição de vídeo ou APIs para compilá-los em vídeos dentro dos seus fluxos de trabalho existentes.
 
 ## Recursos
 

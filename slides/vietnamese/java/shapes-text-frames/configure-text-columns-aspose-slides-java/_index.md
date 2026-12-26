@@ -190,20 +190,20 @@ Bây giờ bạn đã biết cách cấu hình các cột văn bản bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides cho Java với các ngôn ngữ lập trình khác không?**
-   Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ, bao gồm .NET và C++.
+**Tôi có thể sử dụng Aspose.Slides cho Java với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ, bao gồm .NET và C++.
 
-2. **Công dụng chính của cột văn bản trong bài thuyết trình là gì?**
-   Các cột văn bản giúp sắp xếp nội dung gọn gàng trên một trang chiếu, giúp đọc và trình bày dữ liệu rõ ràng hơn.
+**Công dụng chính của cột văn bản trong bài thuyết trình là gì?**  
+Các cột văn bản giúp sắp xếp nội dung gọn gàng trên một trang chiếu, giúp đọc và trình bày dữ liệu rõ ràng hơn.
 
-3. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   Thăm nom [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ cộng đồng hoặc liên hệ trực tiếp với Aspose thông qua [trang hỗ trợ](https://purchase.aspose.com/support).
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ cộng đồng hoặc liên hệ trực tiếp với Aspose thông qua [trang hỗ trợ](https://purchase.aspose.com/support).
 
-4. **Có giới hạn số cột tôi có thể đặt trong khung văn bản không?**
-   Mặc dù giới hạn thực tế phụ thuộc vào trường hợp sử dụng cụ thể của bạn, nhưng thư viện vẫn xử lý hiệu quả nhiều cột.
+**Có giới hạn số cột tôi có thể đặt trong khung văn bản không?**  
+Mặc dù giới hạn thực tế phụ thuộc vào trường hợp sử dụng cụ thể của bạn, nhưng thư viện vẫn xử lý hiệu quả nhiều cột.
 
-5. **Làm thế nào để cập nhật phiên bản thư viện Aspose.Slides của tôi?**
-   Thực hiện theo các bước cài đặt ở trên cho Maven hoặc Gradle để đảm bảo bạn có phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/java/).
+**Làm thế nào để cập nhật phiên bản thư viện Aspose.Slides của tôi?**  
+Thực hiện theo các bước cài đặt ở trên cho Maven hoặc Gradle để đảm bảo bạn có phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/java/).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

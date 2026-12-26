@@ -121,16 +121,21 @@ Este tutorial orientou você na personalização dos eixos dos gráficos no Powe
 - Considere integrar a funcionalidade do Aspose.Slides em aplicativos web ou de desktop para geração automatizada de apresentações.
 
 ## Seção de perguntas frequentes
-1. **Posso definir uma unidade personalizada diferente de milhões?**
-   - Sim, você pode usar vários `DisplayUnitType` valores como milhares, bilhões, etc., dependendo da escala dos seus dados.
-2. **É possível formatar ainda mais os rótulos dos eixos?**
-   - Com certeza. O Aspose.Slides permite ampla personalização de elementos do gráfico, incluindo rótulos de eixos.
-3. **Como lidar com grandes conjuntos de dados em gráficos sem problemas de desempenho?**
-   - Considere resumir ou segmentar seus dados e utilize as práticas eficientes de gerenciamento de memória do Aspose.Slides.
-4. **Esse recurso pode funcionar com gráficos em slides criados por outros métodos?**
-   - Sim, depois que um gráfico é adicionado a um slide, você pode modificar suas propriedades usando o Aspose.Slides, independentemente do método de criação.
-5. **Quais opções de suporte estão disponíveis se eu tiver problemas?**
-   - O fórum e a documentação do Aspose oferecem amplos recursos para solução de problemas. Para dúvidas específicas, é recomendável entrar em contato pelos canais de suporte.
+
+**Posso definir uma unidade personalizada diferente de milhões?**  
+Sim, você pode usar vários `DisplayUnitType` valores como milhares, bilhões, etc., dependendo da escala dos seus dados.
+
+**É possível formatar ainda mais os rótulos dos eixos?**  
+Com certeza. O Aspose.Slides permite ampla personalização de elementos do gráfico, incluindo rótulos de eixos.
+
+**Como lidar com grandes conjuntos de dados em gráficos sem problemas de desempenho?**  
+Considere resumir ou segmentar seus dados e utilize as práticas eficientes de gerenciamento de memória do Aspose.Slides.
+
+**Esse recurso pode funcionar com gráficos em slides criados por outros métodos?**  
+Sim, depois que um gráfico é adicionado a um slide, você pode modificar suas propriedades usando o Aspose.Slides, independentemente do método de criação.
+
+**Quais opções de suporte estão disponíveis se eu tiver problemas?**  
+O fórum e a documentação do Aspose oferecem amplos recursos para solução de problemas. Para dúvidas específicas, é recomendável entrar em contato pelos canais de suporte.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

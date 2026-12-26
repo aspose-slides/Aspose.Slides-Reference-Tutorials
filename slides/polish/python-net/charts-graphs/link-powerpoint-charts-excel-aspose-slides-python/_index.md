@@ -143,16 +143,20 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak ustawić zewnętrz
 
 ## Sekcja FAQ
 
-1. **Jak zaktualizować ścieżkę skoroszytu zewnętrznego?**
-   - Zmodyfikuj ciąg ścieżki pliku w `set_external_workbook()` aby wskazać nową lokalizację pliku Excel.
-2. **Co się stanie, jeśli plik Excela zaginie?**
-   - Sprawdź, czy określony plik istnieje; w przeciwnym razie Aspose.Slides może zgłosić błąd podczas próby dostępu do danych.
-3. **Czy mogę połączyć wiele wykresów z różnymi skoroszytami?**
-   - Tak, każdy wykres można połączyć z oddzielnym skoroszytem za pomocą jego `set_external_workbook()` metoda.
-4. **Czy dostępna jest automatyczna aktualizacja danych?**
-   - Obecnie funkcja ta obsługuje wyłączanie automatycznych aktualizacji. Aby poznać aktualizacje nowych funkcji, należy sprawdzić dokumentację Aspose.Slides.
-5. **Jak rozwiązywać problemy z połączeniem w plikach Excel?**
-   - Sprawdź ścieżki i uprawnienia plików; upewnij się, że środowisko Python ma dostęp do katalogu, w którym przechowywany jest skoroszyt.
+**Jak zaktualizować ścieżkę skoroszytu zewnętrznego?**  
+Zmodyfikuj ciąg ścieżki pliku w `set_external_workbook()` aby wskazać nową lokalizację pliku Excel.
+
+**Co się stanie, jeśli plik Excela zaginie?**  
+Sprawdź, czy określony plik istnieje; w przeciwnym razie Aspose.Slides może zgłosić błąd podczas próby dostępu do danych.
+
+**Czy mogę połączyć wiele wykresów z różnymi skoroszytami?**  
+Tak, każdy wykres można połączyć z oddzielnym skoroszytem za pomocą jego `set_external_workbook()` metoda.
+
+**Czy dostępna jest automatyczna aktualizacja danych?**  
+Obecnie funkcja ta obsługuje wyłączanie automatycznych aktualizacji. Aby poznać aktualizacje nowych funkcji, należy sprawdzić dokumentację Aspose.Slides.
+
+**Jak rozwiązywać problemy z połączeniem w plikach Excel?**  
+Sprawdź ścieżki i uprawnienia plików; upewnij się, że środowisko Python ma dostęp do katalogu, w którym przechowywany jest skoroszyt.
 
 ## Zasoby
 

@@ -145,16 +145,21 @@ Saat bekerja dengan Aspose.Slides dan VBA di .NET:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menambahkan VBAMacros ke presentasi PowerPoint menggunakan Aspose.Slides for .NET. Fitur ini dapat meningkatkan presentasi Anda dan mengotomatiskan tugas secara efisien. Jelajahi lebih lanjut dengan menambahkan makro kompleks atau mengintegrasikan dengan API lainnya.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat menggunakannya dalam mode evaluasi, tetapi beberapa fiturnya terbatas.
-2. **Bagaimana jika `stdole` perpustakaan tidak tersedia pada sistem saya?**
-   - Pastikan instalasi Office Anda selesai dan jalur ke pustaka telah ditetapkan dengan benar.
-3. **Bagaimana cara menangani kesalahan selama eksekusi makro?**
-   - Gunakan blok try-catch dalam kode VBA Anda untuk penanganan kesalahan.
-4. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, tetapi penting untuk mengelola sumber daya dan mengoptimalkan kinerja seperti yang dibahas.
-5. **Apakah ada batasan jumlah makro yang dapat saya tambahkan?**
-   - Tidak ada batasan khusus, tetapi ikuti praktik terbaik untuk pemeliharaan.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat menggunakannya dalam mode evaluasi, tetapi beberapa fiturnya terbatas.
+
+**Bagaimana jika `stdole` perpustakaan tidak tersedia pada sistem saya?**  
+Pastikan instalasi Office Anda selesai dan jalur ke pustaka telah ditetapkan dengan benar.
+
+**Bagaimana cara menangani kesalahan selama eksekusi makro?**  
+Gunakan blok try-catch dalam kode VBA Anda untuk penanganan kesalahan.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, tetapi penting untuk mengelola sumber daya dan mengoptimalkan kinerja seperti yang dibahas.
+
+**Apakah ada batasan jumlah makro yang dapat saya tambahkan?**  
+Tidak ada batasan khusus, tetapi ikuti praktik terbaik untuk pemeliharaan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

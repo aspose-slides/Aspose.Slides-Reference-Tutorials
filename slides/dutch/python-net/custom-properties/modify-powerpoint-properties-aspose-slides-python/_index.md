@@ -126,16 +126,20 @@ Ontdek de extra functies van Aspose.Slides, zoals diamanipulatie of presentatiec
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides`.
-2. **Kan ik eigendommen wijzigen zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen.
-3. **Welke eigenschappen kan ik wijzigen met Aspose.Slides?**
-   - kunt onder andere de auteur, titel, het onderwerp, opmerkingen en de beheerder wijzigen.
-4. **Zit er een limiet aan het aantal presentaties dat ik kan verwerken?**
-   - Er is geen inherente limiet, maar houd bij grote batches rekening met de systeembronnen.
-5. **Hoe los ik problemen met Aspose.Slides op?**
-   - Controleer paden, zorg voor geldige licenties en raadpleeg de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor ondersteuning.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides`.
+
+**Kan ik eigendommen wijzigen zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen.
+
+**Welke eigenschappen kan ik wijzigen met Aspose.Slides?**  
+kunt onder andere de auteur, titel, het onderwerp, opmerkingen en de beheerder wijzigen.
+
+**Zit er een limiet aan het aantal presentaties dat ik kan verwerken?**  
+Er is geen inherente limiet, maar houd bij grote batches rekening met de systeembronnen.
+
+**Hoe los ik problemen met Aspose.Slides op?**  
+Controleer paden, zorg voor geldige licenties en raadpleeg de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor ondersteuning.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

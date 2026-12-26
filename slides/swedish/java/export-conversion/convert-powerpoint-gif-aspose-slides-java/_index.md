@@ -122,16 +122,20 @@ Utforska ytterligare funktioner i Aspose.Slides-biblioteket för att frigöra ä
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora presentationer?**
-   - Optimera GIF-alternativ och överväg att segmentera din konverteringsprocess.
-2. **Kan jag bara konvertera specifika bilder?**
-   - Ja, använd bildindex för att välja specifika bilder för konvertering.
-3. **Finns det en gräns för antalet bilder i en GIF?**
-   - Även om Aspose.Slides inte har några explicita begränsningar, kan prestandan försämras med ett mycket stort antal bilder.
-4. **Vilka filformat stöder Aspose.Slides?**
-   - Utöver PPTX stöder den olika format inklusive PDF och bilder.
-5. **Hur felsöker jag fel vid konvertering?**
-   - Kontrollera dina biblioteksinställningar och se till att sökvägarna till filerna är korrekt angivna.
+**Hur hanterar jag stora presentationer?**  
+Optimera GIF-alternativ och överväg att segmentera din konverteringsprocess.
+
+**Kan jag bara konvertera specifika bilder?**  
+Ja, använd bildindex för att välja specifika bilder för konvertering.
+
+**Finns det en gräns för antalet bilder i en GIF?**  
+Även om Aspose.Slides inte har några explicita begränsningar, kan prestandan försämras med ett mycket stort antal bilder.
+
+**Vilka filformat stöder Aspose.Slides?**  
+Utöver PPTX stöder den olika format inklusive PDF och bilder.
+
+**Hur felsöker jag fel vid konvertering?**  
+Kontrollera dina biblioteksinställningar och se till att sökvägarna till filerna är korrekt angivna.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-dokumentation](https://reference.aspose.com/slides/java/)

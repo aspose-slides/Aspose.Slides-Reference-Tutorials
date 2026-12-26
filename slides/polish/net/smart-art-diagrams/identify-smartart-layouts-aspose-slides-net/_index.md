@@ -146,20 +146,20 @@ Aby dowiedzieć się więcej o funkcjach Aspose.Slides, zapoznaj się z jego obs
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić możliwości biblioteki.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić możliwości biblioteki.
 
-2. **Jak obsługiwać różne układy SmartArt?**
-   - Użyj kontroli warunkowych `smartArt.Layout` aby odpowiednio przetwarzać różne typy układów.
+**Jak obsługiwać różne układy SmartArt?**  
+Użyj kontroli warunkowych `smartArt.Layout` aby odpowiednio przetwarzać różne typy układów.
 
-3. **Co zrobić, jeśli prezentacja nie chce się załadować?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i sprawdź, czy nie występują problemy z uprawnieniami dostępu.
+**Co zrobić, jeśli prezentacja nie chce się załadować?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i sprawdź, czy nie występują problemy z uprawnieniami dostępu.
 
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Obsługuje szeroką gamę formatów programu PowerPoint, ale zawsze należy sprawdzić kompatybilność z najnowszą wersją.
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Obsługuje szeroką gamę formatów programu PowerPoint, ale zawsze należy sprawdzić kompatybilność z najnowszą wersją.
 
-5. **Jak zoptymalizować wydajność podczas przetwarzania dużych plików?**
-   - Skoncentruj się na niezbędnych slajdach i kształtach, ostrożnie zarządzaj zasobami i weź pod uwagę operacje asynchroniczne.
+**Jak zoptymalizować wydajność podczas przetwarzania dużych plików?**  
+Skoncentruj się na niezbędnych slajdach i kształtach, ostrożnie zarządzaj zasobami i weź pod uwagę operacje asynchroniczne.
 
 ## Zasoby
 

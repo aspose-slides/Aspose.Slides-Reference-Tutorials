@@ -134,20 +134,20 @@ Entdecken Sie weitere Funktionen in Aspose.Slides, um Ihre Fähigkeiten im Präs
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen in .NET-Anwendungen.
+**Was ist Aspose.Slides für .NET?**  
+Eine Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen in .NET-Anwendungen.
 
-2. **Wie klone ich Folien mit C#?**
-   - Verwenden Sie die `AddClone` Methode aus der `ISlideCollection` Klasse.
+**Wie klone ich Folien mit C#?**  
+Verwenden Sie die `AddClone` Methode aus der `ISlideCollection` Klasse.
 
-3. **Kann ich mehrere Folien gleichzeitig klonen?**
-   - Ja, Sie können eine Reihe von Folien durchlaufen und sie nach Bedarf klonen.
+**Kann ich mehrere Folien gleichzeitig klonen?**  
+Ja, Sie können eine Reihe von Folien durchlaufen und sie nach Bedarf klonen.
 
-4. **Welche Probleme treten beim Klonen von Folien häufig auf?**
-   - Falsche Dateipfade oder fehlende Abhängigkeiten können zu Fehlern führen.
+**Welche Probleme treten beim Klonen von Folien häufig auf?**  
+Falsche Dateipfade oder fehlende Abhängigkeiten können zu Fehlern führen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Kasse [Asposes Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Tutorials.
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Kasse [Asposes Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Tutorials.
 
 ## Ressourcen
 

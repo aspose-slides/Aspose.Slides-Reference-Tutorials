@@ -173,16 +173,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PowerPoint-dia's kunt aanp
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor Python gebruikt?**
-   - Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken, bewerken en converteren.
-2. **Hoe verkrijg ik een Aspose.Slides-licentie?**
-   - Begin met een gratis proefperiode of schaf een tijdelijke/volledige licentie aan via de aankooppagina's.
-3. **Kan ik de grootte van dia's aanpassen naar een ander formaat dan A4?**
-   - Ja, pas de `SlideSizeType` parameter voor verschillende papierformaten.
-4. **Wat moet ik doen als het formaat van mijn presentatie niet goed wordt aangepast?**
-   - Zorg ervoor dat de afmetingen nauwkeurig zijn berekend en dat de schaal is ingesteld op 'inhoud niet schalen'.
-5. **Waar kan ik aanvullende bronnen voor Aspose.Slides vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) of hun ondersteuningsforums voor meer informatie en assistentie.
+**Waarvoor wordt Aspose.Slides voor Python gebruikt?**  
+Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken, bewerken en converteren.
+
+**Hoe verkrijg ik een Aspose.Slides-licentie?**  
+Begin met een gratis proefperiode of schaf een tijdelijke/volledige licentie aan via de aankooppagina's.
+
+**Kan ik de grootte van dia's aanpassen naar een ander formaat dan A4?**  
+Ja, pas de `SlideSizeType` parameter voor verschillende papierformaten.
+
+**Wat moet ik doen als het formaat van mijn presentatie niet goed wordt aangepast?**  
+Zorg ervoor dat de afmetingen nauwkeurig zijn berekend en dat de schaal is ingesteld op 'inhoud niet schalen'.
+
+**Waar kan ik aanvullende bronnen voor Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) of hun ondersteuningsforums voor meer informatie en assistentie.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

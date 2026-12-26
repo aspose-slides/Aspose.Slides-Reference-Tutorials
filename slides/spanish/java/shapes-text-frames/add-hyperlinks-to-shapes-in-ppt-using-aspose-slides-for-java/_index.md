@@ -176,20 +176,20 @@ Aprendió a agregar hipervínculos a formas en PowerPoint con Aspose.Slides para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Es una biblioteca que permite trabajar con presentaciones de PowerPoint mediante programación utilizando Java.
+**¿Qué es Aspose.Slides para Java?**  
+Es una biblioteca que permite trabajar con presentaciones de PowerPoint mediante programación utilizando Java.
 
-2. **¿Cómo agrego hipervínculos al texto en formas?**
-   - Utilice el `setHyperlinkClick` método en una porción de texto dentro de una autoforma.
+**¿Cómo agrego hipervínculos al texto en formas?**  
+Utilice el `setHyperlinkClick` método en una porción de texto dentro de una autoforma.
 
-3. **¿Puedo vincular a URL externas?**
-   - Sí, puedes establecer cualquier URL válida como destino de hipervínculo para el texto de tu forma.
+**¿Puedo vincular a URL externas?**  
+Sí, puedes establecer cualquier URL válida como destino de hipervínculo para el texto de tu forma.
 
-4. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de que el directorio de salida sea accesible y tenga permisos de escritura. Compruebe si hay excepciones durante el proceso de guardado.
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de que el directorio de salida sea accesible y tenga permisos de escritura. Compruebe si hay excepciones durante el proceso de guardado.
 
-5. **¿Cómo administro las licencias de Aspose.Slides?**
-   - Adquiera una licencia temporal o completa a través del sitio web de Aspose para desbloquear funciones completas sin limitaciones de prueba.
+**¿Cómo administro las licencias de Aspose.Slides?**  
+Adquiera una licencia temporal o completa a través del sitio web de Aspose para desbloquear funciones completas sin limitaciones de prueba.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

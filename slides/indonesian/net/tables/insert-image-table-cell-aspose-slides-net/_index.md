@@ -164,16 +164,21 @@ Anda kini telah mempelajari cara mengotomatiskan penyisipan gambar ke dalam sel 
 Siap menerapkan teknik ini? Mulailah dengan mengunduh versi terbaru Aspose.Slides for .NET dari situs resminya. Selamat membuat kode!
 
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan format gambar yang berbeda ke dalam sel tabel?**
-   - Ubah gambar Anda ke format yang kompatibel seperti JPEG atau PNG sebelum memuatnya.
-2. **Dapatkah saya mengubah ukuran gambar secara dinamis saat memasukkannya ke dalam sel?**
-   - Ya, sesuaikan `dblCols` Dan `dblRows` array untuk mengubah dimensi sel sebagaimana mestinya.
-3. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan semua jalur file sudah benar dan Anda memiliki izin menulis untuk direktori keluaran.
-4. **Bagaimana cara menerapkan mode pengisian yang berbeda pada gambar dalam sel?**
-   - Jelajahi lainnya `PictureFillMode` pilihan seperti Ubin atau Tengah untuk mencapai efek yang diinginkan.
-5. **Apakah ada batasan berapa banyak slide atau tabel yang dapat saya buat?**
-   - Aspose.Slides menangani presentasi secara efisien, tetapi perhatikan penggunaan memori untuk file yang sangat besar.
+
+**Bagaimana cara menambahkan format gambar yang berbeda ke dalam sel tabel?**  
+Ubah gambar Anda ke format yang kompatibel seperti JPEG atau PNG sebelum memuatnya.
+
+**Dapatkah saya mengubah ukuran gambar secara dinamis saat memasukkannya ke dalam sel?**  
+Ya, sesuaikan `dblCols` Dan `dblRows` array untuk mengubah dimensi sel sebagaimana mestinya.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan semua jalur file sudah benar dan Anda memiliki izin menulis untuk direktori keluaran.
+
+**Bagaimana cara menerapkan mode pengisian yang berbeda pada gambar dalam sel?**  
+Jelajahi lainnya `PictureFillMode` pilihan seperti Ubin atau Tengah untuk mencapai efek yang diinginkan.
+
+**Apakah ada batasan berapa banyak slide atau tabel yang dapat saya buat?**  
+Aspose.Slides menangani presentasi secara efisien, tetapi perhatikan penggunaan memori untuk file yang sangat besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

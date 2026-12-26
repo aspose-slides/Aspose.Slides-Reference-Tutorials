@@ -163,20 +163,20 @@ Pronto para levar suas apresentações para o próximo nível? Experimente imple
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Slides?**
-   - Visita [Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções para se inscrever.
-   
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita, mas com funcionalidade limitada.
+**Como obtenho uma licença temporária para o Aspose.Slides?**  
+Visita [Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções para se inscrever.
 
-3. **Quais são alguns problemas comuns ao personalizar slides de notas?**
-   - Certifique-se de que o caminho do arquivo da apresentação esteja correto; verifique se há diretórios ausentes ou permissões incorretas.
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita, mas com funcionalidade limitada.
 
-4. **Como integro o Aspose.Slides com outros sistemas?**
-   - Use a extensa API da biblioteca para conectar e manipular apresentações de várias plataformas.
-   
-5. **Quais são as melhores práticas para usar Aspose.Slides em projetos Python?**
-   - Gerencie os recursos com sabedoria, feche os objetos de apresentação prontamente e garanta que seu script trate as exceções com elegância.
+**Quais são alguns problemas comuns ao personalizar slides de notas?**  
+Certifique-se de que o caminho do arquivo da apresentação esteja correto; verifique se há diretórios ausentes ou permissões incorretas.
+
+**Como integro o Aspose.Slides com outros sistemas?**  
+Use a extensa API da biblioteca para conectar e manipular apresentações de várias plataformas.
+
+**Quais são as melhores práticas para usar Aspose.Slides em projetos Python?**  
+Gerencie os recursos com sabedoria, feche os objetos de apresentação prontamente e garanta que seu script trate as exceções com elegância.
 
 ## Recursos
 

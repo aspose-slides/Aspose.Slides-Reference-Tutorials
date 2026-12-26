@@ -129,16 +129,21 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách truy cập và l�
 Bạn đã sẵn sàng nâng cao kỹ năng thuyết trình của mình chưa? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có thêm nhiều tính năng hơn.
-4. **Hiệu ứng hoạt hình trong bài thuyết trình là gì?**
-   - Đây là những thay đổi động làm cho các thành phần của slide di chuyển hoặc xuất hiện/biến mất trong khi thuyết trình.
-5. **Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Chỉ tải các slide và hình dạng cần thiết và sử dụng các kỹ thuật quản lý bộ nhớ.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có thêm nhiều tính năng hơn.
+
+**Hiệu ứng hoạt hình trong bài thuyết trình là gì?**  
+Đây là những thay đổi động làm cho các thành phần của slide di chuyển hoặc xuất hiện/biến mất trong khi thuyết trình.
+
+**Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Chỉ tải các slide và hình dạng cần thiết và sử dụng các kỹ thuật quản lý bộ nhớ.
 
 ## Tài nguyên
 Để biết thêm thông tin và khám phá thêm:

@@ -155,20 +155,20 @@ Prova a implementare queste tecniche di gestione di intestazioni e piè di pagin
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria che consente la manipolazione di file PowerPoint a livello di programmazione.
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria che consente la manipolazione di file PowerPoint a livello di programmazione.
 
-2. **Posso gestire facilmente intestazioni e piè di pagina in più diapositive?**
-   - Sì, utilizzando le impostazioni delle diapositive delle note master, puoi applicare le modifiche a tutte le diapositive contemporaneamente.
+**Posso gestire facilmente intestazioni e piè di pagina in più diapositive?**  
+Sì, utilizzando le impostazioni delle diapositive delle note master, puoi applicare le modifiche a tutte le diapositive contemporaneamente.
 
-3. **È possibile impostare un testo personalizzato per singole diapositive?**
-   - Certamente, il gestore di intestazione/piè di pagina di ogni diapositiva consente una personalizzazione unica.
+**È possibile impostare un testo personalizzato per singole diapositive?**  
+Certamente, il gestore di intestazione/piè di pagina di ogni diapositiva consente una personalizzazione unica.
 
-4. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzare il comando pip: `pip install aspose.slides`.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzare il comando pip: `pip install aspose.slides`.
 
-5. **Posso usare Aspose.Slides senza licenza?**
-   - È possibile iniziare con una prova gratuita, ma per sfruttare tutte le funzionalità è consigliabile acquistare una licenza.
+**Posso usare Aspose.Slides senza licenza?**  
+È possibile iniziare con una prova gratuita, ma per sfruttare tutte le funzionalità è consigliabile acquistare una licenza.
 
 ## Risorse
 

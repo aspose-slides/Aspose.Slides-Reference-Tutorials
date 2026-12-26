@@ -155,20 +155,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w swoich proj
 
 ## Sekcja FAQ
 
-1. **Jak wyodrębnić wiele slajdów za pomocą Aspose.Slides dla Java?**
-   - Przeglądaj kolekcję slajdów i klonuj każdy wybrany slajd do nowej prezentacji przed zapisaniem.
-   
-2. **Czy mogę dodatkowo dostosować pozycje notatek?**
-   - Tak, eksploruj `NotesCommentsLayoutingOptions` dla większej personalizacji.
+**Jak wyodrębnić wiele slajdów za pomocą Aspose.Slides dla Java?**  
+Przeglądaj kolekcję slajdów i klonuj każdy wybrany slajd do nowej prezentacji przed zapisaniem.
 
-3. **Co zrobić, jeśli plik PDF jest za duży?**
-   - Dostosuj wymiary slajdów lub skompresuj obrazy na slajdach.
+**Czy mogę dodatkowo dostosować pozycje notatek?**  
+Tak, eksploruj `NotesCommentsLayoutingOptions` dla większej personalizacji.
 
-4. **Czy są obsługiwane inne formaty plików?**
-   - Aspose.Slides obsługuje wiele formatów; sprawdź [dokumentacja](https://reference.aspose.com/slides/java/).
+**Co zrobić, jeśli plik PDF jest za duży?**  
+Dostosuj wymiary slajdów lub skompresuj obrazy na slajdach.
 
-5. **Jak zintegrować tę funkcję z istniejącą aplikacją Java?**
-   - Dodaj Aspose.Slides jako zależność i użyj podobnych struktur kodu w logice swojego projektu.
+**Czy są obsługiwane inne formaty plików?**  
+Aspose.Slides obsługuje wiele formatów; sprawdź [dokumentacja](https://reference.aspose.com/slides/java/).
+
+**Jak zintegrować tę funkcję z istniejącą aplikacją Java?**  
+Dodaj Aspose.Slides jako zależność i użyj podobnych struktur kodu w logice swojego projektu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

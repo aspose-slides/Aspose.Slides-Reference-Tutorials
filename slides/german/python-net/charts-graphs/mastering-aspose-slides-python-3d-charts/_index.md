@@ -199,5 +199,6 @@ In diesem Tutorial haben wir gezeigt, wie Sie 3D-Diagramme mit Aspose.Slides fü
 Versuchen Sie, diese Lösungen in Ihrem nächsten Präsentationsprojekt zu implementieren und erleben Sie die Leistungsfähigkeit der dynamischen Datenvisualisierung!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.

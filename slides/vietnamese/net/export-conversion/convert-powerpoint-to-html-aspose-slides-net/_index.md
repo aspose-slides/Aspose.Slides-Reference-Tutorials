@@ -143,16 +143,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?** 
-   Một thư viện toàn diện để quản lý và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng .NET.
-2. **Tôi có thể loại trừ một số phông chữ cụ thể khỏi việc nhúng không?**
-   Có, bằng cách chỉ định tên phông chữ trong `fontNameExcludeList`.
-3. **Có giới hạn số lượng slide tôi có thể chuyển đổi cùng một lúc không?**
-   Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của slide.
-4. **Tôi phải xử lý bài thuyết trình có nội dung đa phương tiện như thế nào?**
-   Aspose.Slides hỗ trợ nhúng đa phương tiện; đảm bảo đường dẫn được thiết lập chính xác cho các tệp tài nguyên.
-5. **Phương pháp này có thể tích hợp với các ứng dụng web không?**
-   Chắc chắn rồi! Đầu ra HTML có thể được phục vụ trực tiếp bởi máy chủ web hoặc tích hợp vào ứng dụng web.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng .NET.
+
+**Tôi có thể loại trừ một số phông chữ cụ thể khỏi việc nhúng không?**  
+Có, bằng cách chỉ định tên phông chữ trong `fontNameExcludeList`.
+
+**Có giới hạn số lượng slide tôi có thể chuyển đổi cùng một lúc không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của slide.
+
+**Tôi phải xử lý bài thuyết trình có nội dung đa phương tiện như thế nào?**  
+Aspose.Slides hỗ trợ nhúng đa phương tiện; đảm bảo đường dẫn được thiết lập chính xác cho các tệp tài nguyên.
+
+**Phương pháp này có thể tích hợp với các ứng dụng web không?**  
+Chắc chắn rồi! Đầu ra HTML có thể được phục vụ trực tiếp bởi máy chủ web hoặc tích hợp vào ứng dụng web.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

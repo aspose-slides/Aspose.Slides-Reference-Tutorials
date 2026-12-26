@@ -164,16 +164,21 @@ Most már megtanultad, hogyan automatizálhatod a képek beszúrását a táblá
 Készen állsz a technikák alkalmazására? Kezdd azzal, hogy letöltöd az Aspose.Slides for .NET legújabb verzióját a hivatalos oldalukról. Jó kódolást!
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá egy másik képformátumot egy táblázatcellához?**
-   - A betöltés előtt konvertáld a képet kompatibilis formátumba, például JPEG vagy PNG formátumba.
-2. **Dinamikusan átméretezhetem a képeket cellákba való beszúráskor?**
-   - Igen, állítsa be a `dblCols` és `dblRows` tömbök a cellaméretek ennek megfelelő módosításához.
-3. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy minden fájlútvonal helyes, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
-4. **Hogyan alkalmazhatok különböző kitöltési módokat a cellákban lévő képekre?**
-   - Fedezzen fel másokat `PictureFillMode` opciókat, például a Mozaik vagy Középre osztást a kívánt hatások eléréséhez.
-5. **Van-e korlátozás arra vonatkozóan, hogy hány diát vagy táblázatot hozhatok létre?**
-   - Az Aspose.Slides hatékonyan kezeli a prezentációkat, de figyelemmel kíséri a memóriahasználatot a rendkívül nagy fájlok esetén.
+
+**Hogyan adhatok hozzá egy másik képformátumot egy táblázatcellához?**  
+A betöltés előtt konvertáld a képet kompatibilis formátumba, például JPEG vagy PNG formátumba.
+
+**Dinamikusan átméretezhetem a képeket cellákba való beszúráskor?**  
+Igen, állítsa be a `dblCols` és `dblRows` tömbök a cellaméretek ennek megfelelő módosításához.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy minden fájlútvonal helyes, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
+
+**Hogyan alkalmazhatok különböző kitöltési módokat a cellákban lévő képekre?**  
+Fedezzen fel másokat `PictureFillMode` opciókat, például a Mozaik vagy Középre osztást a kívánt hatások eléréséhez.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány diát vagy táblázatot hozhatok létre?**  
+Az Aspose.Slides hatékonyan kezeli a prezentációkat, de figyelemmel kíséri a memóriahasználatot a rendkívül nagy fájlok esetén.
 
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

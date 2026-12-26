@@ -171,16 +171,21 @@ Om uw vaardigheden verder te verbeteren:
 Klaar om de volgende stap te zetten? Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe kloon ik meerdere dia's tegelijk?**
-   - Gebruik een lus om over de gewenste dia-indices te itereren en toe te passen `addClone` voor elk.
-2. **Kan ik een gekloonde dia bewerken voordat ik deze aan een andere presentatie toevoeg?**
-   - Ja, u kunt de dia bewerken met behulp van de API-methoden van Aspose.Slides voordat u deze kloont.
-3. **Wat als mijn presentaties verschillende formaten hebben?**
-   - Zorg voor consistente formaten of converteer ze indien nodig met de conversiefuncties van Aspose.Slides.
-4. **Zit er een limiet aan het aantal dia's dat ik kan klonen?**
-   - De praktische limiet wordt bepaald door het geheugen en de prestatiemogelijkheden van uw systeem.
-5. **Hoe ga ik om met uitzonderingen tijdens het klonen?**
-   - Gebruik try-catch-blokken rondom kritieke bewerkingen om potentiële fouten op een elegante manier te beheren.
+
+**Hoe kloon ik meerdere dia's tegelijk?**  
+Gebruik een lus om over de gewenste dia-indices te itereren en toe te passen `addClone` voor elk.
+
+**Kan ik een gekloonde dia bewerken voordat ik deze aan een andere presentatie toevoeg?**  
+Ja, u kunt de dia bewerken met behulp van de API-methoden van Aspose.Slides voordat u deze kloont.
+
+**Wat als mijn presentaties verschillende formaten hebben?**  
+Zorg voor consistente formaten of converteer ze indien nodig met de conversiefuncties van Aspose.Slides.
+
+**Zit er een limiet aan het aantal dia's dat ik kan klonen?**  
+De praktische limiet wordt bepaald door het geheugen en de prestatiemogelijkheden van uw systeem.
+
+**Hoe ga ik om met uitzonderingen tijdens het klonen?**  
+Gebruik try-catch-blokken rondom kritieke bewerkingen om potentiële fouten op een elegante manier te beheren.
 
 ## Bronnen
 - [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

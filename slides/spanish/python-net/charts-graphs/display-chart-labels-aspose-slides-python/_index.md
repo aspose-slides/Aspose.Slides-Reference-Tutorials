@@ -119,16 +119,21 @@ Siguiendo este tutorial, aprendiste a mostrar etiquetas de gráficos en PowerPoi
 **Próximos pasos:** ¡Pruebe implementar estas técnicas en su próximo proyecto de presentación!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Slides para Python sin una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar las funcionalidades básicas.
-2. **¿Cómo puedo personalizar los tipos de gráficos más allá de los gráficos circulares?**
-   - Explorar otros `ChartType` opciones disponibles en la biblioteca Aspose.Slides.
-3. **¿Qué pasa si mis etiquetas se superponen o saturan el gráfico?**
-   - Ajuste las posiciones y los tamaños de las etiquetas o modifique el tipo de gráfico para obtener mayor claridad.
-4. **¿Puedo automatizar este proceso para varias diapositivas?**
-   - Sí, itere a través de las diapositivas programáticamente para aplicar estas configuraciones.
-5. **¿Dónde puedo encontrar funciones más avanzadas?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para tutoriales y guías detallados.
+
+**¿Puedo usar Aspose.Slides para Python sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar las funcionalidades básicas.
+
+**¿Cómo puedo personalizar los tipos de gráficos más allá de los gráficos circulares?**  
+Explorar otros `ChartType` opciones disponibles en la biblioteca Aspose.Slides.
+
+**¿Qué pasa si mis etiquetas se superponen o saturan el gráfico?**  
+Ajuste las posiciones y los tamaños de las etiquetas o modifique el tipo de gráfico para obtener mayor claridad.
+
+**¿Puedo automatizar este proceso para varias diapositivas?**  
+Sí, itere a través de las diapositivas programáticamente para aplicar estas configuraciones.
+
+**¿Dónde puedo encontrar funciones más avanzadas?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para tutoriales y guías detallados.
 
 ## Recursos
 - Documentación: [Referencia de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

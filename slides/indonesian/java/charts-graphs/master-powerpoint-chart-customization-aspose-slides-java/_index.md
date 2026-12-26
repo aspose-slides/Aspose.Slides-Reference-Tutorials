@@ -154,16 +154,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan pembua
 Jelajahi lebih banyak jenis grafik dan fitur lanjutan di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 Siap untuk mencobanya? Mulailah menerapkan solusi ini dalam proyek Anda hari ini!
 ## Bagian FAQ
-1. **Apa saja prasyarat untuk menggunakan Aspose.Slides dengan Java?**
-   - Lingkungan pengembangan Java yang berfungsi dan pengaturan Maven atau Gradle.
-2. **Bagaimana cara menambahkan bentuk khusus di sekitar titik data?**
-   - Gunakan logika kondisional untuk menentukan kapan dan di mana menempatkan bentuk berdasarkan nilai data.
-3. **Bisakah saya menyesuaikan jenis bagan lain menggunakan Aspose.Slides?**
-   - Ya, jelajahi berbagai `ChartType` pilihan untuk beragam kebutuhan presentasi.
-4. **Bagaimana jika grafik saya tidak sesuai harapan?**
-   - Validasi tata letak dengan `chart.validateChartLayout()` untuk memecahkan masalah.
-5. **Bagaimana cara mengelola presentasi besar secara efisien?**
-   - Buang objek dengan benar dan pertimbangkan untuk mengoptimalkan data sebelum pembuatan bagan.
+
+**Apa saja prasyarat untuk menggunakan Aspose.Slides dengan Java?**  
+Lingkungan pengembangan Java yang berfungsi dan pengaturan Maven atau Gradle.
+
+**Bagaimana cara menambahkan bentuk khusus di sekitar titik data?**  
+Gunakan logika kondisional untuk menentukan kapan dan di mana menempatkan bentuk berdasarkan nilai data.
+
+**Bisakah saya menyesuaikan jenis bagan lain menggunakan Aspose.Slides?**  
+Ya, jelajahi berbagai `ChartType` pilihan untuk beragam kebutuhan presentasi.
+
+**Bagaimana jika grafik saya tidak sesuai harapan?**  
+Validasi tata letak dengan `chart.validateChartLayout()` untuk memecahkan masalah.
+
+**Bagaimana cara mengelola presentasi besar secara efisien?**  
+Buang objek dengan benar dan pertimbangkan untuk mengoptimalkan data sebelum pembuatan bagan.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)

@@ -181,9 +181,12 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 - 分享您的创作来展示自动数据可视化的强大功能。
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用。如需长期使用，请考虑购买许可证。
-2. **如何自定义饼图中的图表颜色？**
-   - 使用 `IsColorVaried` 在 `ParentSeriesGroup` 以实现不同的切片颜色。
-3. **如果处理许多图表时我的演示很慢怎么办？**
-   - 通过降低数据复杂性和尽可能重复使用图表对象来进行优化。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用。如需长期使用，请考虑购买许可证。
+
+**如何自定义饼图中的图表颜色？**  
+使用 `IsColorVaried` 在 `ParentSeriesGroup` 以实现不同的切片颜色。
+
+**如果处理许多图表时我的演示很慢怎么办？**  
+通过降低数据复杂性和尽可能重复使用图表对象来进行优化。

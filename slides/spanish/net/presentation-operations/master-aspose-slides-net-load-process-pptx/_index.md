@@ -185,20 +185,20 @@ En este tutorial, aprendiste a usar Aspose.Slides .NET para cargar, acceder y ma
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides .NET?**
-   - Es una biblioteca para procesar archivos de PowerPoint mediante programación dentro de aplicaciones .NET.
+**¿Qué es Aspose.Slides .NET?**  
+Es una biblioteca para procesar archivos de PowerPoint mediante programación dentro de aplicaciones .NET.
 
-2. **¿Cómo obtengo una licencia para Aspose.Slides?**
-   - Puede solicitar una licencia temporal o comprar una permanente en el [Sitio web de Aspose](https://purchase.aspose.com/buy).
+**¿Cómo obtengo una licencia para Aspose.Slides?**  
+Puede solicitar una licencia temporal o comprar una permanente en el [Sitio web de Aspose](https://purchase.aspose.com/buy).
 
-3. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-   - Sí, Aspose ofrece bibliotecas para varias plataformas como Java, C++ y más.
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas para varias plataformas como Java, C++ y más.
 
-4. **¿Existe un límite en la cantidad de diapositivas o formas que puedo procesar?**
-   - Aspose.Slides está diseñado para manejar presentaciones grandes de manera eficiente, pero el rendimiento puede variar según los recursos del sistema.
+**¿Existe un límite en la cantidad de diapositivas o formas que puedo procesar?**  
+Aspose.Slides está diseñado para manejar presentaciones grandes de manera eficiente, pero el rendimiento puede variar según los recursos del sistema.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías completas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías completas y ejemplos de código.
 
 ## Recursos
 - **Documentación:** Explora referencias API detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/net/)

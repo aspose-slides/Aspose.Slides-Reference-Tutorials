@@ -173,16 +173,21 @@ try {
 準備好進一步提升你的技能了嗎？今天就在您的專案中實施這些技術吧！
 
 ## 常見問題部分
-1. **Aspose.Slides for Java 的最新版本是什麼？**
-   - 本指南的最新版本是 25.4，但請檢查 [Aspose 發布](https://releases.aspose.com/slides/java/) 獲取更新。
-2. **如何在 PowerPoint 中處理帶有字幕的大型視訊檔案？**
-   - 使用緩衝流並優化檔案路徑來有效地管理記憶體。
-3. **我可以為單一 VideoFrame 添加多個字幕軌道嗎？**
-   - 是的，Aspose.Slides 支援添加多個字幕軌道以增強內容可訪問性。
-4. **字幕檔案支援哪些格式？**
-   - 主要使用 VTT 格式，但確保與您的簡報需求相容。
-5. **使用 Aspose.Slides 是否支援字幕中的不同語言？**
-   - 是的，您可以將多語言字幕直接嵌入到視訊畫面中。
+
+**Aspose.Slides for Java 的最新版本是什麼？**  
+本指南的最新版本是 25.4，但請檢查 [Aspose 發布](https://releases.aspose.com/slides/java/) 獲取更新。
+
+**如何在 PowerPoint 中處理帶有字幕的大型視訊檔案？**  
+使用緩衝流並優化檔案路徑來有效地管理記憶體。
+
+**我可以為單一 VideoFrame 添加多個字幕軌道嗎？**  
+是的，Aspose.Slides 支援添加多個字幕軌道以增強內容可訪問性。
+
+**字幕檔案支援哪些格式？**  
+主要使用 VTT 格式，但確保與您的簡報需求相容。
+
+**使用 Aspose.Slides 是否支援字幕中的不同語言？**  
+是的，您可以將多語言字幕直接嵌入到視訊畫面中。
 
 ## 資源
 - [Aspose.Slides文檔](https://docs.aspose.com/slides/java/)

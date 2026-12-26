@@ -140,16 +140,21 @@ Ao dominar essas técnicas para substituir texto e modificar formas usando o Asp
 Explore outros recursos do Aspose.Slides para descobrir mais possibilidades, como mesclar apresentações ou converter slides em formatos diferentes.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com vários slides em uma apresentação?**
-   - Iterar sobre `pres.slides` e aplicar lógica semelhante dentro de cada loop de slides.
-2. **Posso usar isso para projetos de PowerPoint de grande porte?**
-   - Sim, o processamento em lote pode ser implementado para gerenciar arquivos grandes com eficiência.
-3. **E se minha substituição de texto não estiver funcionando como esperado?**
-   - Certifique-se de que a forma contenha um espaço reservado; caso contrário, modifique sua lógica para lidar com diferentes tipos de formas.
-4. **O Aspose.Slides é compatível com todas as versões do PowerPoint?**
-   - Sim, ele suporta várias versões do PowerPoint 2007 em diante.
-5. **Posso integrar isso aos meus aplicativos Python existentes?**
-   - Com certeza! A biblioteca pode ser perfeitamente integrada aos seus projetos atuais.
+
+**Como lidar com vários slides em uma apresentação?**  
+Iterar sobre `pres.slides` e aplicar lógica semelhante dentro de cada loop de slides.
+
+**Posso usar isso para projetos de PowerPoint de grande porte?**  
+Sim, o processamento em lote pode ser implementado para gerenciar arquivos grandes com eficiência.
+
+**E se minha substituição de texto não estiver funcionando como esperado?**  
+Certifique-se de que a forma contenha um espaço reservado; caso contrário, modifique sua lógica para lidar com diferentes tipos de formas.
+
+**O Aspose.Slides é compatível com todas as versões do PowerPoint?**  
+Sim, ele suporta várias versões do PowerPoint 2007 em diante.
+
+**Posso integrar isso aos meus aplicativos Python existentes?**  
+Com certeza! A biblioteca pode ser perfeitamente integrada aos seus projetos atuais.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

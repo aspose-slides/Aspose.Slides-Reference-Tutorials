@@ -139,16 +139,21 @@ Bây giờ bạn đã biết cách tích hợp các tính năng bình luận hi�
 Hãy thử áp dụng giải pháp này vào dự án của bạn nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm bình luận vào tất cả các slide cùng một lúc không?**
-   - Vâng, lặp lại thông qua `Slides` bộ sưu tập để áp dụng bình luận cho nhiều trang chiếu.
-2. **Làm thế nào để thay đổi vị trí bình luận một cách linh hoạt?**
-   - Sử dụng các phép tính động với các kích thước slide để điều chỉnh `PointF`.
-3. **Có thể xóa hoặc chỉnh sửa bình luận sau này không?**
-   - Hoàn toàn. Truy cập và sửa đổi các bình luận bằng cách sử dụng chỉ mục của chúng trong `Comments` bộ sưu tập.
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Hãy cân nhắc gia hạn giấy phép hoặc tìm hiểu các tùy chọn dùng thử để tiếp tục truy cập.
-5. **Aspose.Slides có thể tích hợp với các thư viện .NET khác không?**
-   - Có, nó tích hợp liền mạch với nhiều công cụ và nền tảng .NET phổ biến.
+
+**Tôi có thể thêm bình luận vào tất cả các slide cùng một lúc không?**  
+Vâng, lặp lại thông qua `Slides` bộ sưu tập để áp dụng bình luận cho nhiều trang chiếu.
+
+**Làm thế nào để thay đổi vị trí bình luận một cách linh hoạt?**  
+Sử dụng các phép tính động với các kích thước slide để điều chỉnh `PointF`.
+
+**Có thể xóa hoặc chỉnh sửa bình luận sau này không?**  
+Hoàn toàn. Truy cập và sửa đổi các bình luận bằng cách sử dụng chỉ mục của chúng trong `Comments` bộ sưu tập.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Hãy cân nhắc gia hạn giấy phép hoặc tìm hiểu các tùy chọn dùng thử để tiếp tục truy cập.
+
+**Aspose.Slides có thể tích hợp với các thư viện .NET khác không?**  
+Có, nó tích hợp liền mạch với nhiều công cụ và nền tảng .NET phổ biến.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

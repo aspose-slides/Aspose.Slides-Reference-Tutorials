@@ -135,16 +135,21 @@ Fedezze fel az Aspose.Slides további funkcióit, hogy még jobban automatizálh
 Készen állsz a megvalósításra? Próbáld ki a megoldást a következő projektedben, és nézd meg, mennyi időt takarítasz meg!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Java-t?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését Java alkalmazásokban.
-2. **Klónozhatok alakzatokat több diáról egyszerre?**
-   - Igen, ismételje meg a diákat, és alkalmazza a klónozási logikát minden kívánt alakzatra.
-3. **Szükségem van valamilyen speciális szoftverre az Aspose.Slides kód futtatásához?**
-   - Csak egy Maven vagy Gradle segítségével beállított Java fejlesztői környezetre van szükséged a függőségek kezeléséhez.
-4. **Hogyan biztosíthatom, hogy a klónozott alakzataim megfelelően legyenek elhelyezve?**
-   - Használja az x és y paramétereket a `addClone` és `insertClone` módszereket gondosan, hogy szükség szerint elhelyezze őket.
-5. **Ingyenesen használható az Aspose.Slides Java-ban?**
-   - Ingyenes próbaverzióként érhető el, de hosszú távú kereskedelmi használatra licenc szükséges.
+
+**Mire használják az Aspose.Slides Java-t?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését Java alkalmazásokban.
+
+**Klónozhatok alakzatokat több diáról egyszerre?**  
+Igen, ismételje meg a diákat, és alkalmazza a klónozási logikát minden kívánt alakzatra.
+
+**Szükségem van valamilyen speciális szoftverre az Aspose.Slides kód futtatásához?**  
+Csak egy Maven vagy Gradle segítségével beállított Java fejlesztői környezetre van szükséged a függőségek kezeléséhez.
+
+**Hogyan biztosíthatom, hogy a klónozott alakzataim megfelelően legyenek elhelyezve?**  
+Használja az x és y paramétereket a `addClone` és `insertClone` módszereket gondosan, hogy szükség szerint elhelyezze őket.
+
+**Ingyenesen használható az Aspose.Slides Java-ban?**  
+Ingyenes próbaverzióként érhető el, de hosszú távú kereskedelmi használatra licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

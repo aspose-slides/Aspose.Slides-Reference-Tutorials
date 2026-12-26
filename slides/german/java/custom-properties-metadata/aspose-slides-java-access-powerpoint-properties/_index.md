@@ -148,16 +148,20 @@ Bereit für den nächsten Schritt? Versuchen Sie, die Lösung in Ihrem nächsten
 
 ## FAQ-Bereich
 
-1. **Kann ich auch auf benutzerdefinierte Eigenschaften zugreifen?**
-   - Ja, `IDocumentProperties` unterstützt auch das Abrufen und Festlegen benutzerdefinierter Eigenschaften.
-2. **Was ist, wenn meine Präsentationsdatei verschlüsselt ist?**
-   - Sie müssen beim Laden der Präsentation ein Passwort eingeben. `Presentation.load(...)` mit einer Überladung, die Passwörter akzeptiert.
-3. **Gibt es Unterstützung für andere Microsoft Office-Formate?**
-   - Aspose.Slides unterstützt verschiedene Formate, darunter PPT, PPTX und ODP.
-4. **Wie behandle ich Ausnahmen in Aspose.Slides-Operationen?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle `IOException` oder benutzerdefinierte Aspose-Ausnahmen.
-5. **Kann ich Aspose.Slides auf einer Cloud-Plattform verwenden?**
-   - Ja, erwägen Sie die Verwendung [Aspose Cloud-APIs](https://products.aspose.cloud/slides/family/) für Cloud-basierte Anwendungen.
+**Kann ich auch auf benutzerdefinierte Eigenschaften zugreifen?**  
+Ja, `IDocumentProperties` unterstützt auch das Abrufen und Festlegen benutzerdefinierter Eigenschaften.
+
+**Was ist, wenn meine Präsentationsdatei verschlüsselt ist?**  
+Sie müssen beim Laden der Präsentation ein Passwort eingeben. `Presentation.load(...)` mit einer Überladung, die Passwörter akzeptiert.
+
+**Gibt es Unterstützung für andere Microsoft Office-Formate?**  
+Aspose.Slides unterstützt verschiedene Formate, darunter PPT, PPTX und ODP.
+
+**Wie behandle ich Ausnahmen in Aspose.Slides-Operationen?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle `IOException` oder benutzerdefinierte Aspose-Ausnahmen.
+
+**Kann ich Aspose.Slides auf einer Cloud-Plattform verwenden?**  
+Ja, erwägen Sie die Verwendung [Aspose Cloud-APIs](https://products.aspose.cloud/slides/family/) für Cloud-basierte Anwendungen.
 
 ## Ressourcen
 

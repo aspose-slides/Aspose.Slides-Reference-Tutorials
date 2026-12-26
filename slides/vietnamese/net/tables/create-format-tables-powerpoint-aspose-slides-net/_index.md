@@ -154,16 +154,21 @@ Bây giờ bạn đã thành thạo việc tạo và định dạng bảng trong
 Các bước tiếp theo bao gồm khám phá các tùy chọn tùy chỉnh slide nâng cao hoặc tích hợp Aspose.Slides vào các ứng dụng lớn hơn. Hãy thử trong các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides cho mục đích thương mại không?**
-   - Có, nếu bạn mua giấy phép phù hợp từ Aspose.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong bảng?**
-   - Hãy cân nhắc việc chia dữ liệu thành nhiều slide hoặc sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
-4. **Có hỗ trợ các định dạng tệp khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint và bản trình bày như PDF và hình ảnh.
-5. **Tôi phải làm sao nếu đường viền bảng của tôi không hiển thị như mong đợi?**
-   - Đảm bảo cài đặt đường viền của bạn được chỉ định chính xác; kiểm tra bản cập nhật hoặc tham khảo tài liệu để biết các sự cố đã biết.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides cho mục đích thương mại không?**  
+Có, nếu bạn mua giấy phép phù hợp từ Aspose.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong bảng?**  
+Hãy cân nhắc việc chia dữ liệu thành nhiều slide hoặc sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+
+**Có hỗ trợ các định dạng tệp khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint và bản trình bày như PDF và hình ảnh.
+
+**Tôi phải làm sao nếu đường viền bảng của tôi không hiển thị như mong đợi?**  
+Đảm bảo cài đặt đường viền của bạn được chỉ định chính xác; kiểm tra bản cập nhật hoặc tham khảo tài liệu để biết các sự cố đã biết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

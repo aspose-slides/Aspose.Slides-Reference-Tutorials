@@ -107,11 +107,21 @@ Questo tutorial ha mostrato come caricare font esterni utilizzando Aspose.Slides
 Esplora altre funzionalità di Aspose.Slides o integra altri elementi personalizzati nelle tue presentazioni.
 
 ## Sezione FAQ
-1. **Quali formati di font sono supportati da Aspose.Slides?** TrueType (TTF) e OpenType (OTF).
-2. **Come posso assicurarmi che un font venga caricato correttamente?** Verificare il percorso del file, la compatibilità del formato e gestire le eccezioni.
-3. **Posso caricare più font in una presentazione?** Sì, ripetere il processo di caricamento secondo necessità.
-4. **Esiste un limite al numero di font che Aspose.Slides può gestire?** Nessun limite massimo, ma bisogna considerare l'impatto sulle prestazioni.
-5. **Cosa devo fare se il mio font non viene visualizzato correttamente?** Controllare eventuali errori durante il caricamento, verificare il formato e consultare la documentazione o i forum di supporto.
+
+**Quali formati di font sono supportati da Aspose.Slides?**  
+TrueType (TTF) e OpenType (OTF).
+
+**Come posso assicurarmi che un font venga caricato correttamente?**  
+Verificare il percorso del file, la compatibilità del formato e gestire le eccezioni.
+
+**Posso caricare più font in una presentazione?**  
+Sì, ripetere il processo di caricamento secondo necessità.
+
+**Esiste un limite al numero di font che Aspose.Slides può gestire?**  
+Nessun limite massimo, ma bisogna considerare l'impatto sulle prestazioni.
+
+**Cosa devo fare se il mio font non viene visualizzato correttamente?**  
+Controllare eventuali errori durante il caricamento, verificare il formato e consultare la documentazione o i forum di supporto.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

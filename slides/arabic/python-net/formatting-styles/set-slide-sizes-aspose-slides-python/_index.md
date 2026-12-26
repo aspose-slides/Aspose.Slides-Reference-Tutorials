@@ -118,16 +118,21 @@ license.set_license("path_to_your_license.lic")
 **الخطوات التالية**:جرب أحجام شرائح مختلفة في مشاريعك وقم بدمج هذه الوظيفة في سير عمل الأتمتة الأكبر حجمًا.
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Slides لـ Python؟**
-   - يستخدم `pip install aspose.slides`.
-2. **ما هي خيارات الترخيص لـ Aspose.Slides؟**
-   - يمكنك شراء ترخيص كامل أو الحصول على ترخيص مؤقت لأغراض التقييم.
-3. **هل يمكنني تعيين أحجام الشرائح بخلاف A4 باستخدام Aspose.Slides؟**
-   - نعم، يمكنك تحديد الأبعاد المخصصة باستخدام `set_size(width, height)` طريقة.
-4. **ماذا لو لم يتناسب المحتوى الخاص بي بعد تغيير حجم الشريحة؟**
-   - يستخدم `slides.SlideSizeScaleType.ENSURE_FIT` لضبط المحتوى دون تشويه.
-5. **هل Aspose.Slides متوافق مع كافة إصدارات PowerPoint؟**
-   - نعم، فهو يدعم مجموعة واسعة من تنسيقات PowerPoint بما في ذلك PPT و PPTX.
+
+**كيف أقوم بتثبيت Aspose.Slides لـ Python؟**  
+يستخدم `pip install aspose.slides`.
+
+**ما هي خيارات الترخيص لـ Aspose.Slides؟**  
+يمكنك شراء ترخيص كامل أو الحصول على ترخيص مؤقت لأغراض التقييم.
+
+**هل يمكنني تعيين أحجام الشرائح بخلاف A4 باستخدام Aspose.Slides؟**  
+نعم، يمكنك تحديد الأبعاد المخصصة باستخدام `set_size(width, height)` طريقة.
+
+**ماذا لو لم يتناسب المحتوى الخاص بي بعد تغيير حجم الشريحة؟**  
+يستخدم `slides.SlideSizeScaleType.ENSURE_FIT` لضبط المحتوى دون تشويه.
+
+**هل Aspose.Slides متوافق مع كافة إصدارات PowerPoint؟**  
+نعم، فهو يدعم مجموعة واسعة من تنسيقات PowerPoint بما في ذلك PPT و PPTX.
 
 ## موارد
 - [توثيق Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -195,12 +195,14 @@ En suivant ce guide, vous avez appris à créer un graphique à secteurs dans Po
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante qui permet la création et la manipulation de présentations PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer avec une licence d’essai ou évaluer ses capacités avant d’acheter.
-3. **Quels sont les autres types de graphiques que je peux créer ?**
-   - Outre les graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires, des nuages de points et bien plus encore à l'aide d'Aspose.Slides.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante qui permet la création et la manipulation de présentations PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer avec une licence d’essai ou évaluer ses capacités avant d’acheter.
+
+**Quels sont les autres types de graphiques que je peux créer ?**  
+Outre les graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires, des nuages de points et bien plus encore à l'aide d'Aspose.Slides.
 
 ## Recommandations de mots clés
 - « Aspose.Slides pour Python »

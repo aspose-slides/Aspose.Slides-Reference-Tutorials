@@ -117,16 +117,22 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 準備好開始實施了嗎？嘗試該解決方案並看看它如何改變您的 PowerPoint 工作流程！
 ## 常見問題部分（H2）
 以下是您可能遇到的一些常見問題：
-1. **如何使用 Aspose.Slides for .NET 處理帶有合併儲存格的表格？**
-   - 合併的儲存格可以以類似的方式存取；確保您識別正確的索引。
-2. **我可以透過程式設計來格式化表格單元格嗎？**
-   - 是的，Aspose.Slides 允許單元格格式化，包括字體大小、顏色和邊框。
-3. **是否可以使用 Aspose.Slides for .NET 為投影片新增表格？**
-   - 絕對地！您可以根據需要建立和插入新表。
-4. **使用 Aspose.Slides for .NET 修改 PowerPoint 檔案有哪些限制？**
-   - 雖然功能強大，但請確保遵守檔案大小限制和複雜性約束以保持效能。
-5. **如何僅透過表格變更來更新特定投影片？**
-   - 使用投影片索引來針對簡報中的特定投影片進行更新。
+
+**如何使用 Aspose.Slides for .NET 處理帶有合併儲存格的表格？**  
+合併的儲存格可以以類似的方式存取；確保您識別正確的索引。
+
+**我可以透過程式設計來格式化表格單元格嗎？**  
+是的，Aspose.Slides 允許單元格格式化，包括字體大小、顏色和邊框。
+
+**是否可以使用 Aspose.Slides for .NET 為投影片新增表格？**  
+絕對地！您可以根據需要建立和插入新表。
+
+**使用 Aspose.Slides for .NET 修改 PowerPoint 檔案有哪些限制？**  
+雖然功能強大，但請確保遵守檔案大小限制和複雜性約束以保持效能。
+
+**如何僅透過表格變更來更新特定投影片？**  
+使用投影片索引來針對簡報中的特定投影片進行更新。
+
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)
 - [下載 Aspose.Slides for .NET](https://releases.aspose.com/slides/net/)

@@ -175,20 +175,20 @@ Redo att tillämpa det du lärt dig? Fördjupa dig genom att experimentera med m
 
 ## FAQ-sektion
 
-1. **Vad är en alternativ regel för teckensnitt i Aspose.Slides?**
-   - Den anger alternativa teckensnitt för tecken som inte stöds av det primära teckensnittet, vilket säkerställer enhetlig visning över olika system.
+**Vad är en alternativ regel för teckensnitt i Aspose.Slides?**  
+Den anger alternativa teckensnitt för tecken som inte stöds av det primära teckensnittet, vilket säkerställer enhetlig visning över olika system.
 
-2. **Hur testar jag teckensnittsrenderingen i min presentation?**
-   - Rendera bilder på bilder och granska dem på olika enheter för att kontrollera om det finns några inkonsekvenser.
+**Hur testar jag teckensnittsrenderingen i min presentation?**  
+Rendera bilder på bilder och granska dem på olika enheter för att kontrollera om det finns några inkonsekvenser.
 
-3. **Kan jag automatisera den här processen i en grupp av presentationer?**
-   - Ja, skripta tillämpningen av reservregler på flera filer med hjälp av .NET-funktioner.
+**Kan jag automatisera den här processen i en grupp av presentationer?**  
+Ja, skripta tillämpningen av reservregler på flera filer med hjälp av .NET-funktioner.
 
-4. **Vad ska jag göra om min presentation fortfarande visar felaktiga teckensnitt?**
-   - Verifiera dina intervall för reservregeln och se till att rätt teckensnitt är installerade på alla målsystem.
+**Vad ska jag göra om min presentation fortfarande visar felaktiga teckensnitt?**  
+Verifiera dina intervall för reservregeln och se till att rätt teckensnitt är installerade på alla målsystem.
 
-5. **Är Aspose.Slides lämplig för storskaliga applikationer?**
-   - Absolut, den är utformad för att hantera omfattande dokumentbehandling med hög effektivitet.
+**Är Aspose.Slides lämplig för storskaliga applikationer?**  
+Absolut, den är utformad för att hantera omfattande dokumentbehandling med hög effektivitet.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

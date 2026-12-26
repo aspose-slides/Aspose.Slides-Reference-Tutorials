@@ -135,16 +135,21 @@ You've learned how to retrieve light rig effective data from PowerPoint slides u
 - Explore additional features like animations or transitions.
 
 ## FAQ Section
-1. **What is the primary use of light rig data in PowerPoint?**
-   - It defines lighting effects on 3D shapes, enhancing visual appeal.
-2. **Can I retrieve light rig data from any slide?**
-   - Yes, if it contains a shape with 3D formatting enabled.
-3. **What happens if `getEffective()` returns null?**
-   - Indicates no effective 3D properties are applied or the shape is absent.
-4. **How do I handle exceptions in Aspose.Slides?**
-   - Use try-catch blocks for error management during processing.
-5. **Is there a limit to how many slides I can process with Aspose.Slides?**
-   - No inherent limits, but monitor memory usage for large presentations or media files.
+
+**What is the primary use of light rig data in PowerPoint?**  
+It defines lighting effects on 3D shapes, enhancing visual appeal.
+
+**Can I retrieve light rig data from any slide?**  
+Yes, if it contains a shape with 3D formatting enabled.
+
+**What happens if `getEffective()` returns null?**  
+Indicates no effective 3D properties are applied or the shape is absent.
+
+**How do I handle exceptions in Aspose.Slides?**  
+Use try-catch blocks for error management during processing.
+
+**Is there a limit to how many slides I can process with Aspose.Slides?**  
+No inherent limits, but monitor memory usage for large presentations or media files.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

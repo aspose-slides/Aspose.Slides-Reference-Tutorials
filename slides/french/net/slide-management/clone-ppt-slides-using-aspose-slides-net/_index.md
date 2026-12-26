@@ -134,16 +134,21 @@ Pour des performances optimales, tenez compte de ces conseils :
 Cloner des diapositives avec Aspose.Slides pour .NET est une technique puissante pour améliorer votre productivité. En suivant ce guide, vous pourrez intégrer facilement cette fonctionnalité à vos projets et explorer les autres fonctionnalités d'Aspose.Slides. Prêt à cloner ? Mettez en œuvre ces étapes dans votre prochain projet de présentation !
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Slides ?**
-   - Un environnement de développement .NET compatible est requis.
-2. **Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**
-   - Optimisez l’utilisation de la mémoire en supprimant les objets et envisagez de traiter les diapositives par lots.
-3. **Puis-je cloner plusieurs diapositives à la fois ?**
-   - Oui, parcourez la collection de diapositives pour cloner plusieurs diapositives.
-4. **Que faire si ma diapositive clonée a besoin d’être personnalisée ?**
-   - Modifiez la diapositive après le clonage à l'aide des riches fonctionnalités API d'Aspose.Slides.
-5. **Existe-t-il un support pour différents formats de présentation ?**
-   - Aspose.Slides prend en charge une variété de formats, notamment PPTX et PDF.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Slides ?**  
+Un environnement de développement .NET compatible est requis.
+
+**Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**  
+Optimisez l’utilisation de la mémoire en supprimant les objets et envisagez de traiter les diapositives par lots.
+
+**Puis-je cloner plusieurs diapositives à la fois ?**  
+Oui, parcourez la collection de diapositives pour cloner plusieurs diapositives.
+
+**Que faire si ma diapositive clonée a besoin d’être personnalisée ?**  
+Modifiez la diapositive après le clonage à l'aide des riches fonctionnalités API d'Aspose.Slides.
+
+**Existe-t-il un support pour différents formats de présentation ?**  
+Aspose.Slides prend en charge une variété de formats, notamment PPTX et PDF.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

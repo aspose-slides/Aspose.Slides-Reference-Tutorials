@@ -128,16 +128,20 @@ Ezután fedezd fel az Aspose.Slides további funkcióit, amelyekkel tovább foko
 
 ## GYIK szekció
 
-1. **Mi az a betűtípus-tartalékszabály?**
-   - Ez biztosítja az alternatív betűtípusok használatát, ha bizonyos karakterek nem érhetők el az elsődleges betűtípusban.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides`.
-3. **Használhatok több betűtípust egyetlen tartalék szabályban?**
-   - Igen, több betűtípust is megadhatsz vesszővel elválasztva.
-4. **Mi van, ha a prezentációm nem jelenik meg megfelelően a szabályok alkalmazása után?**
-   - Ellenőrizze duplán az Unicode tartományokat, és győződjön meg arról, hogy a megadott betűtípusok telepítve vannak a rendszeren.
-5. **Hogyan tudom kezelni a teljesítményt nagyméretű prezentációk esetén?**
-   - Optimalizálja a betűtípus-használatot és hatékonyan kezelje a memória-erőforrásokat.
+**Mi az a betűtípus-tartalékszabály?**  
+Ez biztosítja az alternatív betűtípusok használatát, ha bizonyos karakterek nem érhetők el az elsődleges betűtípusban.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
+
+**Használhatok több betűtípust egyetlen tartalék szabályban?**  
+Igen, több betűtípust is megadhatsz vesszővel elválasztva.
+
+**Mi van, ha a prezentációm nem jelenik meg megfelelően a szabályok alkalmazása után?**  
+Ellenőrizze duplán az Unicode tartományokat, és győződjön meg arról, hogy a megadott betűtípusok telepítve vannak a rendszeren.
+
+**Hogyan tudom kezelni a teljesítményt nagyméretű prezentációk esetén?**  
+Optimalizálja a betűtípus-használatot és hatékonyan kezelje a memória-erőforrásokat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

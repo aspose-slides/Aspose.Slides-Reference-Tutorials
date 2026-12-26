@@ -141,16 +141,21 @@ Chúng tôi đã đề cập đến cách tạo đồ họa SmartArt trong bài 
 Chúng tôi khuyến khích bạn thử nghiệm những khả năng này và khám phá cách chúng có thể phục vụ tốt nhất cho nhu cầu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Bạn có thể cài đặt thông qua Maven, Gradle hoặc tải xuống trực tiếp như được hiển thị trong phần thiết lập.
-2. **Tôi có thể tùy chỉnh bố cục của hình SmartArt không?**
-   - Có, Aspose.Slides hỗ trợ nhiều bố cục khác nhau như BasicCycle, bạn có thể tìm hiểu thêm trong tài liệu hướng dẫn.
-3. **Một số vấn đề thường gặp khi trích xuất hình thu nhỏ là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc lỗi quyền; hãy đảm bảo thư mục đầu ra của bạn được thiết lập đúng.
-4. **Có thể sử dụng tính năng này với các framework Java khác không?**
-   - Hoàn toàn có thể! Aspose.Slides có thể được tích hợp vào bất kỳ dự án Java nào, bất kể sử dụng framework nào.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc chia nhỏ các tác vụ và xử lý các đối tượng một cách hợp lý sau khi xử lý để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Bạn có thể cài đặt thông qua Maven, Gradle hoặc tải xuống trực tiếp như được hiển thị trong phần thiết lập.
+
+**Tôi có thể tùy chỉnh bố cục của hình SmartArt không?**  
+Có, Aspose.Slides hỗ trợ nhiều bố cục khác nhau như BasicCycle, bạn có thể tìm hiểu thêm trong tài liệu hướng dẫn.
+
+**Một số vấn đề thường gặp khi trích xuất hình thu nhỏ là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc lỗi quyền; hãy đảm bảo thư mục đầu ra của bạn được thiết lập đúng.
+
+**Có thể sử dụng tính năng này với các framework Java khác không?**  
+Hoàn toàn có thể! Aspose.Slides có thể được tích hợp vào bất kỳ dự án Java nào, bất kể sử dụng framework nào.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia nhỏ các tác vụ và xử lý các đối tượng một cách hợp lý sau khi xử lý để quản lý việc sử dụng bộ nhớ hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

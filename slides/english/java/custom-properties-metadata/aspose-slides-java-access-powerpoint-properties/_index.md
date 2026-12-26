@@ -153,16 +153,20 @@ Ready to take it further? Try implementing the solution in your next project!
 
 ## FAQ Section
 
-1. **Can I access custom properties as well?**
-   - Yes, `IDocumentProperties` also supports retrieving and setting custom properties.
-2. **What if my presentation file is encrypted?**
-   - You'll need to provide a password when loading the presentation using `Presentation.load(...)` with an overload that accepts passwords.
-3. **Is there support for other Microsoft Office formats?**
-   - Aspose.Slides supports various formats including PPT, PPTX, and ODP.
-4. **How do I handle exceptions in Aspose.Slides operations?**
-   - Use try-catch blocks to manage potential `IOException` or custom Aspose exceptions.
-5. **Can I use Aspose.Slides on a cloud platform?**
-   - Yes, consider using [Aspose Cloud APIs](https://products.aspose.cloud/slides/family/) for cloud-based applications.
+**Can I access custom properties as well?**  
+Yes, `IDocumentProperties` also supports retrieving and setting custom properties.
+
+**What if my presentation file is encrypted?**  
+You'll need to provide a password when loading the presentation using `Presentation.load(...)` with an overload that accepts passwords.
+
+**Is there support for other Microsoft Office formats?**  
+Aspose.Slides supports various formats including PPT, PPTX, and ODP.
+
+**How do I handle exceptions in Aspose.Slides operations?**  
+Use try-catch blocks to manage potential `IOException` or custom Aspose exceptions.
+
+**Can I use Aspose.Slides on a cloud platform?**  
+Yes, consider using [Aspose Cloud APIs](https://products.aspose.cloud/slides/family/) for cloud-based applications.
 
 ## Resources
 

@@ -156,16 +156,21 @@ Artık Aspose.Slides for Java kullanarak çizgi şekilleri ekleyerek PowerPoint 
 **Sonraki Adımlar**: Yeni becerilerinizi otomatik raporlar veya özel sunum şablonları oluşturmak gibi daha büyük bir projeyle bütünleştirmeyi deneyin. Herhangi bir sorunuz varsa, aşağıdaki SSS bölümüne bakın.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Geliştiricilerin Java'da PowerPoint sunumlarını programlı olarak düzenlemelerine olanak tanıyan kapsamlı bir kütüphanedir.
-2. **Aspose.Slides ile ilgili lisans sorunlarını nasıl çözebilirim?**
-   - Ücretsiz denemeyle başlayın veya geçici lisans başvurusunda bulunun [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
-3. **Çizgilerin dışında başka şekiller de ekleyebilir miyim?**
-   - Evet, çeşitli kullanabilirsiniz `ShapeType` dikdörtgenler, elipsler ve daha fazlası gibi farklı şekiller eklemek için sabitler.
-4. **Sunumum doğru şekilde kaydedilmezse ne olur?**
-   - Dizininizin var olduğundan emin olun veya dosya işlemleriyle ilgili istisnaları kullanarak işleyin `DirectoryManagement` yaklaşmak.
-5. **Aspose.Slides'ı Java için nasıl güncellerim?**
-   - En son sürümü şu adresten indirin: [sürüm sayfası](https://releases.aspose.com/slides/java/) ve proje bağımlılıklarınızı buna göre güncelleyin.
+
+**Java için Aspose.Slides nedir?**  
+Geliştiricilerin Java'da PowerPoint sunumlarını programlı olarak düzenlemelerine olanak tanıyan kapsamlı bir kütüphanedir.
+
+**Aspose.Slides ile ilgili lisans sorunlarını nasıl çözebilirim?**  
+Ücretsiz denemeyle başlayın veya geçici lisans başvurusunda bulunun [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
+
+**Çizgilerin dışında başka şekiller de ekleyebilir miyim?**  
+Evet, çeşitli kullanabilirsiniz `ShapeType` dikdörtgenler, elipsler ve daha fazlası gibi farklı şekiller eklemek için sabitler.
+
+**Sunumum doğru şekilde kaydedilmezse ne olur?**  
+Dizininizin var olduğundan emin olun veya dosya işlemleriyle ilgili istisnaları kullanarak işleyin `DirectoryManagement` yaklaşmak.
+
+**Aspose.Slides'ı Java için nasıl güncellerim?**  
+En son sürümü şu adresten indirin: [sürüm sayfası](https://releases.aspose.com/slides/java/) ve proje bağımlılıklarınızı buna göre güncelleyin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları Java Referansı](https://reference.aspose.com/slides/java/)

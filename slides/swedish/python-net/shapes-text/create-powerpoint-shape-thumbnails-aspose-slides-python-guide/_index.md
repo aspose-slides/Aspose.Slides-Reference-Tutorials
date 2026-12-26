@@ -107,16 +107,21 @@ Du har lärt dig hur man skapar miniatyrbilder av former i PowerPoint med hjälp
 Redo att börja? Testa och se hur du kan förbättra dina PowerPoint-presentationer idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek för att skapa, modifiera och konvertera PowerPoint-filer programmatiskt.
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller en tillfällig licens för att utforska dess funktioner.
-3. **Hur hanterar jag flera bilder i min presentation?**
-   - Iterera igenom `presentation.slides` och tillämpa logiken för generering av miniatyrbilder i enlighet därmed.
-4. **Vilka format stöds för att spara miniatyrbilder?**
-   - Aspose.Slides stöder olika bildformat som PNG, JPEG, etc.
-5. **Kan jag anpassa skalan på miniatyrbilderna?**
-   - Ja, justera parametrarna för bredd och höjd i `get_image(...)` för att ändra miniatyrstorleken.
+
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek för att skapa, modifiera och konvertera PowerPoint-filer programmatiskt.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens för att utforska dess funktioner.
+
+**Hur hanterar jag flera bilder i min presentation?**  
+Iterera igenom `presentation.slides` och tillämpa logiken för generering av miniatyrbilder i enlighet därmed.
+
+**Vilka format stöds för att spara miniatyrbilder?**  
+Aspose.Slides stöder olika bildformat som PNG, JPEG, etc.
+
+**Kan jag anpassa skalan på miniatyrbilderna?**  
+Ja, justera parametrarna för bredd och höjd i `get_image(...)` för att ändra miniatyrstorleken.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

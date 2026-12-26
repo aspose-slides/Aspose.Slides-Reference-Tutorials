@@ -199,20 +199,20 @@ Neste tutorial, você aprendeu a criar e formatar tabelas no PowerPoint usando o
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Java?**
-   - Adicione a dependência via Maven ou Gradle, ou baixe diretamente da página de lançamentos do Aspose.
+**Como instalo o Aspose.Slides para Java?**  
+Adicione a dependência via Maven ou Gradle, ou baixe diretamente da página de lançamentos do Aspose.
 
-2. **Posso mesclar mais de duas células adjacentes?**
-   - Sim, você pode especificar um intervalo de linhas e colunas para mesclar usando `mergeCells()` método.
+**Posso mesclar mais de duas células adjacentes?**  
+Sim, você pode especificar um intervalo de linhas e colunas para mesclar usando `mergeCells()` método.
 
-3. **O que devo fazer se meu arquivo de apresentação não estiver salvando corretamente?**
-   - Certifique-se de que o caminho de saída esteja correto e que seu aplicativo tenha permissões de gravação para esse diretório.
+**O que devo fazer se meu arquivo de apresentação não estiver salvando corretamente?**  
+Certifique-se de que o caminho de saída esteja correto e que seu aplicativo tenha permissões de gravação para esse diretório.
 
-4. **Como a divisão celular afeta as células mescladas?**
-   - Dividir uma célula mesclada a divide em unidades menores, que podem ser personalizadas conforme necessário.
+**Como a divisão celular afeta as células mescladas?**  
+Dividir uma célula mesclada a divide em unidades menores, que podem ser personalizadas conforme necessário.
 
-5. **O Aspose.Slides Java é gratuito?**
-   - Você pode começar com uma versão de teste; no entanto, para uso contínuo além do período de avaliação, você precisa comprar uma licença ou solicitar uma temporária.
+**O Aspose.Slides Java é gratuito?**  
+Você pode começar com uma versão de teste; no entanto, para uso contínuo além do período de avaliação, você precisa comprar uma licença ou solicitar uma temporária.
 
 ## Recursos
 - [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

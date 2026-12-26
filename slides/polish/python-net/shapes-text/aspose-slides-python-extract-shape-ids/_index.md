@@ -139,16 +139,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i wyodrębnianie informacji z plików programu PowerPoint.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip: `pip install aspose.slides`.
-3. **Czy mogę wyodrębnić identyfikatory kształtów ze wszystkich slajdów jednocześnie?**
-   - Tak, powtórz `presentation.slides` aby uzyskać dostęp do każdego slajdu i jego kształtów.
-4. **Jakie są najczęstsze problemy związane z dostępem do kształtów?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa, uprawnienia są ustawione i zależności są zainstalowane.
-5. **Jak uzyskać licencję na Aspose.Slides?**
-   - Odwiedzać [ta strona](https://purchase.aspose.com/buy) aby zakupić lub poprosić o licencję tymczasową.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i wyodrębnianie informacji z plików programu PowerPoint.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę wyodrębnić identyfikatory kształtów ze wszystkich slajdów jednocześnie?**  
+Tak, powtórz `presentation.slides` aby uzyskać dostęp do każdego slajdu i jego kształtów.
+
+**Jakie są najczęstsze problemy związane z dostępem do kształtów?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa, uprawnienia są ustawione i zależności są zainstalowane.
+
+**Jak uzyskać licencję na Aspose.Slides?**  
+Odwiedzać [ta strona](https://purchase.aspose.com/buy) aby zakupić lub poprosić o licencję tymczasową.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

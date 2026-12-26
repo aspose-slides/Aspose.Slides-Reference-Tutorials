@@ -112,16 +112,20 @@ Je hebt geleerd hoe je Aspose.Slides voor Python kunt gebruiken om vormen toe te
 
 ## FAQ-sectie
 
-1. **Wat gebeurt er als ik een vorm als decoratief markeer?**
-   - Hiermee zorgt u ervoor dat de positie en de grootte van de vorm ongewijzigd blijven tijdens aanpassingen aan de lay-out.
-2. **Hoe kan ik deze functie zonder beperkingen testen?**
-   - Vraag een tijdelijke licentie van Aspose aan om de volledige functionaliteit voor testdoeleinden te ontgrendelen.
-3. **Kan ik Aspose.Slides gebruiken met andere Python-bibliotheken?**
-   - Ja, het integreert goed met verschillende gegevensverwerkings- en visualisatietools.
-4. **Wat als de vorm niet correct als decoratief is gemarkeerd?**
-   - Zorg ervoor dat u het volgende hebt ingesteld `is_decorative = True` Direct nadat de vorm is gemaakt.
-5. **Zijn er beperkingen aan het markeren van vormen als decoratief?**
-   - Decoratieve eigenschappen worden voornamelijk toegepast tijdens wijzigingen in de lay-out en hebben mogelijk geen invloed op handmatige aanpassingen achteraf.
+**Wat gebeurt er als ik een vorm als decoratief markeer?**  
+Hiermee zorgt u ervoor dat de positie en de grootte van de vorm ongewijzigd blijven tijdens aanpassingen aan de lay-out.
+
+**Hoe kan ik deze functie zonder beperkingen testen?**  
+Vraag een tijdelijke licentie van Aspose aan om de volledige functionaliteit voor testdoeleinden te ontgrendelen.
+
+**Kan ik Aspose.Slides gebruiken met andere Python-bibliotheken?**  
+Ja, het integreert goed met verschillende gegevensverwerkings- en visualisatietools.
+
+**Wat als de vorm niet correct als decoratief is gemarkeerd?**  
+Zorg ervoor dat u het volgende hebt ingesteld `is_decorative = True` Direct nadat de vorm is gemaakt.
+
+**Zijn er beperkingen aan het markeren van vormen als decoratief?**  
+Decoratieve eigenschappen worden voornamelijk toegepast tijdens wijzigingen in de lay-out en hebben mogelijk geen invloed op handmatige aanpassingen achteraf.
 
 ## Bronnen
 

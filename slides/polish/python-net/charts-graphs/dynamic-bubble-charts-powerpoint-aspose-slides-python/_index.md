@@ -141,20 +141,20 @@ Gotowy, aby pójść dalej? Poznaj dodatkowe typy wykresów lub dostosuj swoje p
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - Jest to biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
+**Do czego służy Aspose.Slides for Python?**  
+Jest to biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
 
-2. **Jak mogę dostosować rozmiary bąbelków powyżej 150%?**
-   - Dostosuj `bubble_size_scale` nieruchomość do żądanej wartości w rozsądnych granicach, aby zachować czytelność.
+**Jak mogę dostosować rozmiary bąbelków powyżej 150%?**  
+Dostosuj `bubble_size_scale` nieruchomość do żądanej wartości w rozsądnych granicach, aby zachować czytelność.
 
-3. **Czy Aspose.Slides może wydajnie obsługiwać duże zbiory danych?**
-   - Tak, przy odpowiedniej optymalizacji i strukturze może on efektywnie zarządzać dużymi ilościami danych.
+**Czy Aspose.Slides może wydajnie obsługiwać duże zbiory danych?**  
+Tak, przy odpowiedniej optymalizacji i strukturze może on efektywnie zarządzać dużymi ilościami danych.
 
-4. **Gdzie znajdę więcej typów wykresów obsługiwanych przez Aspose.Slides?**
-   - Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby zobaczyć pełną listę opcji wykresów.
+**Gdzie znajdę więcej typów wykresów obsługiwanych przez Aspose.Slides?**  
+Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby zobaczyć pełną listę opcji wykresów.
 
-5. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**
-   - Sprawdź ścieżkę do pliku i uprawnienia oraz upewnij się, że masz odpowiednie uprawnienia do zapisu w swoim katalogu.
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Sprawdź ścieżkę do pliku i uprawnienia oraz upewnij się, że masz odpowiednie uprawnienia do zapisu w swoim katalogu.
 
 ## Zasoby
 

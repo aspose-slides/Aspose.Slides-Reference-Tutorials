@@ -139,20 +139,20 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösung in Ihrem nächsten P
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
 
-2. **Wie installiere ich Aspose.Slides für .NET?**
-   - Befolgen Sie die oben angegebenen Installationsanweisungen mithilfe der .NET-CLI, der Package Manager-Konsole oder der NuGet-Benutzeroberfläche.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Befolgen Sie die oben angegebenen Installationsanweisungen mithilfe der .NET-CLI, der Package Manager-Konsole oder der NuGet-Benutzeroberfläche.
 
-3. **Kann ich diesen Code mit jeder Version von .NET verwenden?**
-   - Ja, aber stellen Sie die Kompatibilität mit dem Zielframework Ihres Projekts sicher.
+**Kann ich diesen Code mit jeder Version von .NET verwenden?**  
+Ja, aber stellen Sie die Kompatibilität mit dem Zielframework Ihres Projekts sicher.
 
-4. **Was passiert, wenn meine Tabelle nicht die erste Form auf der Folie hat?**
-   - Passen Sie den Index in `pres.Slides[0].Shapes` um auf die richtige Form zu zeigen.
+**Was passiert, wenn meine Tabelle nicht die erste Form auf der Folie hat?**  
+Passen Sie den Index in `pres.Slides[0].Shapes` um auf die richtige Form zu zeigen.
 
-5. **Wie gehe ich mit Tabellen um, die sich über mehrere Folien erstrecken?**
-   - Gehen Sie jede Folie durch und wenden Sie dieselbe Logik an, um zusammengeführte Zellen zu identifizieren.
+**Wie gehe ich mit Tabellen um, die sich über mehrere Folien erstrecken?**  
+Gehen Sie jede Folie durch und wenden Sie dieselbe Logik an, um zusammengeführte Zellen zu identifizieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

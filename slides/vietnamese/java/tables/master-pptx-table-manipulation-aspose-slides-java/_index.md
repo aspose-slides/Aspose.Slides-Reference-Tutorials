@@ -146,20 +146,21 @@ Bây giờ bạn đã học cách tận dụng Aspose.Slides for Java để qu�
 - Tích hợp các kỹ thuật này vào các dự án lớn hơn hoặc tự động hóa quy trình trình bày.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?** 
-   Sử dụng Maven, Gradle hoặc tải JAR trực tiếp từ trang web chính thức.
 
-2. **Tôi có thể sử dụng Aspose.Slides trên hệ thống Linux không?**
-   Có, Aspose.Slides là ứng dụng đa nền tảng và hoạt động với mọi môi trường hỗ trợ JDK 16 trở lên.
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Sử dụng Maven, Gradle hoặc tải JAR trực tiếp từ trang web chính thức.
 
-3. **Tôi phải làm gì nếu bảng của tôi không được xác định chính xác?**
-   Đảm bảo tất cả các hình dạng được lặp lại đúng cách và xác minh đường dẫn tệp đến tài liệu PPTX của bạn.
+**Tôi có thể sử dụng Aspose.Slides trên hệ thống Linux không?**  
+Có, Aspose.Slides là ứng dụng đa nền tảng và hoạt động với mọi môi trường hỗ trợ JDK 16 trở lên.
 
-4. **Có cách nào để xử lý hiệu quả các bài thuyết trình có dung lượng lớn không?**
-   Có, quản lý tài nguyên cẩn thận bằng cách loại bỏ các đối tượng khi hoàn thành và tối ưu hóa các vòng lặp xử lý dữ liệu.
+**Tôi phải làm gì nếu bảng của tôi không được xác định chính xác?**  
+Đảm bảo tất cả các hình dạng được lặp lại đúng cách và xác minh đường dẫn tệp đến tài liệu PPTX của bạn.
 
-5. **Tôi có thể nhận được hỗ trợ cho các vấn đề liên quan đến Aspose.Slides như thế nào?**
-   Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để đặt câu hỏi hoặc tìm giải pháp hiện có.
+**Có cách nào để xử lý hiệu quả các bài thuyết trình có dung lượng lớn không?**  
+Có, quản lý tài nguyên cẩn thận bằng cách loại bỏ các đối tượng khi hoàn thành và tối ưu hóa các vòng lặp xử lý dữ liệu.
+
+**Tôi có thể nhận được hỗ trợ cho các vấn đề liên quan đến Aspose.Slides như thế nào?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để đặt câu hỏi hoặc tìm giải pháp hiện có.
 
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/slides/java/

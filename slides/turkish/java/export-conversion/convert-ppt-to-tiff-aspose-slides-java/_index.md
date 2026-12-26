@@ -115,16 +115,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarını TIFF görünt�
 **Sonraki Adımlar**Uygulamanızın yeteneklerini genişletmek için Aspose.Slides tarafından desteklenen PDF veya resim dönüştürmeleri gibi ek dosya biçimlerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Geliştiricilerin Java uygulamalarında PowerPoint dosyalarıyla çalışmasını sağlayan güçlü bir kütüphanedir.
-2. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için nesne imhası ve toplu işleme gibi bellek yönetimi tekniklerini kullanın.
-3. **TIFF dönüştürme ayarlarını özelleştirebilir miyim?**
-   - Evet, Aspose.Slides farklı çıktı gereksinimleri için çeşitli yapılandırma seçenekleri sunar.
-4. **Aspose.Slides ile diğer dosya formatlarını dönüştürmek mümkün müdür?**
-   - Kesinlikle! Sunumları PDF'lere veya resim dosyalarına dönüştürmeyi de keşfedin.
-5. **Daha fazla doküman ve desteği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve destek sorularınız için topluluk forumları için.
+
+**Java için Aspose.Slides nedir?**  
+Geliştiricilerin Java uygulamalarında PowerPoint dosyalarıyla çalışmasını sağlayan güçlü bir kütüphanedir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için nesne imhası ve toplu işleme gibi bellek yönetimi tekniklerini kullanın.
+
+**TIFF dönüştürme ayarlarını özelleştirebilir miyim?**  
+Evet, Aspose.Slides farklı çıktı gereksinimleri için çeşitli yapılandırma seçenekleri sunar.
+
+**Aspose.Slides ile diğer dosya formatlarını dönüştürmek mümkün müdür?**  
+Kesinlikle! Sunumları PDF'lere veya resim dosyalarına dönüştürmeyi de keşfedin.
+
+**Daha fazla doküman ve desteği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve destek sorularınız için topluluk forumları için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose'un resmi sitesi](https://reference.aspose.com/slides/java/).

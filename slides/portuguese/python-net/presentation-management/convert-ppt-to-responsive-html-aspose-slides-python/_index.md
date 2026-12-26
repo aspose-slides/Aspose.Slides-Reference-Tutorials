@@ -134,16 +134,20 @@ Em seguida, considere explorar outros recursos do Aspose.Slides ou integrar essa
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa que permite a manipulação de apresentações do PowerPoint programaticamente.
-2. **Posso converter arquivos PPTX para HTML responsivo sem perder qualidade?**
-   - Sim, desde que você configure suas configurações corretamente e use as ferramentas fornecidas, como `ResponsiveHtmlController`.
-3. **O Aspose.Slides Python está disponível gratuitamente?**
-   - Uma versão de teste está disponível com algumas limitações; uma licença completa requer compra.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize arquivos com antecedência, monitore o uso de recursos e utilize práticas de codificação eficientes.
-5. **Em quais plataformas o HTML responsivo funciona?**
-   - O HTML responsivo é compatível com navegadores modernos em desktops, tablets e smartphones.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa que permite a manipulação de apresentações do PowerPoint programaticamente.
+
+**Posso converter arquivos PPTX para HTML responsivo sem perder qualidade?**  
+Sim, desde que você configure suas configurações corretamente e use as ferramentas fornecidas, como `ResponsiveHtmlController`.
+
+**O Aspose.Slides Python está disponível gratuitamente?**  
+Uma versão de teste está disponível com algumas limitações; uma licença completa requer compra.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize arquivos com antecedência, monitore o uso de recursos e utilize práticas de codificação eficientes.
+
+**Em quais plataformas o HTML responsivo funciona?**  
+O HTML responsivo é compatível com navegadores modernos em desktops, tablets e smartphones.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

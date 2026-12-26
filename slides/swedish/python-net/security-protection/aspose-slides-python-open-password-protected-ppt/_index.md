@@ -121,16 +121,21 @@ Utforska fler funktioner i Aspose.Slides genom att dyka ner i dess omfattande do
 **Uppmaning till handling**Försök att implementera lösningen i ditt nästa projekt och lås upp en värld av möjligheter med lösenordsskyddade presentationer!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides Python till?**
-   - Det är ett kraftfullt bibliotek för att skapa, modifiera och öppna PowerPoint-presentationer programmatiskt.
-2. **Hur installerar jag Aspose.Slides i min Python-miljö?**
-   - Använd pip-kommandot: `pip install aspose.slides`.
-3. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, det finns en gratis testlicens tillgänglig som ger tillfällig full åtkomst till dess funktioner.
-4. **Vad ska jag göra om lösenordet inte fungerar?**
-   - Dubbelkolla lösenordet och se till att det stämmer exakt överens med vad som ställdes in under skyddet.
-5. **Hur kan jag hantera stora presentationer effektivt?**
-   - Använd Pythons minneshanteringstekniker, som att bearbeta bilder individuellt istället för att ladda allt på en gång.
+
+**Vad används Aspose.Slides Python till?**  
+Det är ett kraftfullt bibliotek för att skapa, modifiera och öppna PowerPoint-presentationer programmatiskt.
+
+**Hur installerar jag Aspose.Slides i min Python-miljö?**  
+Använd pip-kommandot: `pip install aspose.slides`.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, det finns en gratis testlicens tillgänglig som ger tillfällig full åtkomst till dess funktioner.
+
+**Vad ska jag göra om lösenordet inte fungerar?**  
+Dubbelkolla lösenordet och se till att det stämmer exakt överens med vad som ställdes in under skyddet.
+
+**Hur kan jag hantera stora presentationer effektivt?**  
+Använd Pythons minneshanteringstekniker, som att bearbeta bilder individuellt istället för att ladda allt på en gång.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

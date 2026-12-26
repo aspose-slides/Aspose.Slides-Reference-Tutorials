@@ -144,16 +144,20 @@ Probeer eens metered licensering in uw volgende project. Duik dieper in de besch
 
 ## FAQ-sectie
 
-1. **Wat is gemeten licentieverlening?**
-   - kunt betalen op basis van uw daadwerkelijke gebruik. Zo optimaliseert u de kosten door overmatig gebruik te voorkomen.
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
-3. **Kan ik betaalde licenties gebruiken in combinatie met andere Aspose-producten?**
-   - Ja, vergelijkbare functies zijn beschikbaar via verschillende Aspose API's voor verschillende platforms.
-4. **Wat gebeurt er als mijn API-limieten worden overschreden?**
-   - Het gebruik stopt tot uw volgende factureringscyclus of zodra er extra resources zijn toegewezen.
-5. **Hoe kan ik problemen met gemeten licenties oplossen?**
-   - Controleer de geldigheid van uw sleutels en houd het API-gebruik in de gaten om mogelijke problemen te identificeren.
+**Wat is gemeten licentieverlening?**  
+kunt betalen op basis van uw daadwerkelijke gebruik. Zo optimaliseert u de kosten door overmatig gebruik te voorkomen.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+
+**Kan ik betaalde licenties gebruiken in combinatie met andere Aspose-producten?**  
+Ja, vergelijkbare functies zijn beschikbaar via verschillende Aspose API's voor verschillende platforms.
+
+**Wat gebeurt er als mijn API-limieten worden overschreden?**  
+Het gebruik stopt tot uw volgende factureringscyclus of zodra er extra resources zijn toegewezen.
+
+**Hoe kan ik problemen met gemeten licenties oplossen?**  
+Controleer de geldigheid van uw sleutels en houd het API-gebruik in de gaten om mogelijke problemen te identificeren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

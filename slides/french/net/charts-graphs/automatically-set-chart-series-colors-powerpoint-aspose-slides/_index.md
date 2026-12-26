@@ -162,20 +162,21 @@ Dans ce tutoriel, vous avez appris à automatiser la coloration des séries de g
 Ensuite, envisagez d’explorer des fonctionnalités plus avancées d’Aspose.Slides ou de l’intégrer à d’autres outils de visualisation de données.
 
 ## Section FAQ
-1. **Comment modifier le type de graphique dans Aspose.Slides ?**
-   - Utilisez des valeurs différentes de `ChartType` pour créer différents types de graphiques tels que des graphiques à secteurs, des graphiques linéaires, etc.
 
-2. **Puis-je appliquer cette méthode à des présentations existantes ?**
-   - Oui, chargez simplement une présentation existante et suivez des étapes similaires pour modifier les graphiques.
+**Comment modifier le type de graphique dans Aspose.Slides ?**  
+Utilisez des valeurs différentes de `ChartType` pour créer différents types de graphiques tels que des graphiques à secteurs, des graphiques linéaires, etc.
 
-3. **Que faire si ma source de données est dynamique ?**
-   - Adaptez le code pour extraire des données de bases de données ou d’autres sources avant de remplir les séries de graphiques.
+**Puis-je appliquer cette méthode à des présentations existantes ?**  
+Oui, chargez simplement une présentation existante et suivez des étapes similaires pour modifier les graphiques.
 
-4. **Comment puis-je gérer de grands ensembles de données dans Aspose.Slides ?**
-   - Optimisez la gestion de votre ensemble de données avec des boucles efficaces et envisagez de décomposer les grandes présentations en présentations plus petites.
+**Que faire si ma source de données est dynamique ?**  
+Adaptez le code pour extraire des données de bases de données ou d’autres sources avant de remplir les séries de graphiques.
 
-5. **Quels sont les problèmes courants rencontrés lors de l’utilisation de graphiques dans Aspose.Slides ?**
-   - Assurez-vous que les types de données pour les valeurs du graphique sont corrects et vérifiez que les indices de série et de catégorie correspondent aux plages attendues.
+**Comment puis-je gérer de grands ensembles de données dans Aspose.Slides ?**  
+Optimisez la gestion de votre ensemble de données avec des boucles efficaces et envisagez de décomposer les grandes présentations en présentations plus petites.
+
+**Quels sont les problèmes courants rencontrés lors de l’utilisation de graphiques dans Aspose.Slides ?**  
+Assurez-vous que les types de données pour les valeurs du graphique sont corrects et vérifiez que les indices de série et de catégorie correspondent aux plages attendues.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -130,16 +130,21 @@ Jelajahi fitur Aspose.Slides yang lebih canggih, seperti animasi dan transisi da
 Siap untuk meningkatkan keterampilan presentasi Anda secara daring? Cobalah solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani presentasi besar dengan banyak slide?**
-   - Optimalkan dengan mengecualikan font yang tidak penting dan memastikan ketersediaan memori yang cukup.
-2. **Dapatkah saya menyesuaikan font yang tertanam dalam HTML?**
-   - Ya, dengan menggunakan `fontNameExcludeList` untuk menentukan font yang dikecualikan.
-3. **Apakah metode ini kompatibel dengan file PowerPoint yang lama?**
-   - Aspose.Slides mendukung berbagai format dan versi PPTX.
-4. **Bagaimana jika saya menemukan kesalahan selama konversi?**
-   - Verifikasi jalur berkas dan pastikan semua dependensi terpasang dengan benar.
-5. **Bisakah Aspose.Slides mengonversi presentasi ke format lain juga?**
-   - Ya, mendukung beberapa pilihan ekspor termasuk PDF, gambar, dan banyak lagi.
+
+**Bagaimana cara menangani presentasi besar dengan banyak slide?**  
+Optimalkan dengan mengecualikan font yang tidak penting dan memastikan ketersediaan memori yang cukup.
+
+**Dapatkah saya menyesuaikan font yang tertanam dalam HTML?**  
+Ya, dengan menggunakan `fontNameExcludeList` untuk menentukan font yang dikecualikan.
+
+**Apakah metode ini kompatibel dengan file PowerPoint yang lama?**  
+Aspose.Slides mendukung berbagai format dan versi PPTX.
+
+**Bagaimana jika saya menemukan kesalahan selama konversi?**  
+Verifikasi jalur berkas dan pastikan semua dependensi terpasang dengan benar.
+
+**Bisakah Aspose.Slides mengonversi presentasi ke format lain juga?**  
+Ya, mendukung beberapa pilihan ekspor termasuk PDF, gambar, dan banyak lagi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

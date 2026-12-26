@@ -131,20 +131,20 @@ Este tutorial permitiu que você gerenciasse propriedades de chanfro em formas 3
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca que permite a manipulação de arquivos do PowerPoint programaticamente com Python.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca que permite a manipulação de arquivos do PowerPoint programaticamente com Python.
 
-2. **Como instalo o Aspose.Slides?**
-   - Instalar via pip: `pip install aspose.slides`.
+**Como instalo o Aspose.Slides?**  
+Instalar via pip: `pip install aspose.slides`.
 
-3. **Posso usar esse recurso sem comprar o Aspose.Slides?**
-   - Sim, comece com um teste gratuito para testar a funcionalidade.
+**Posso usar esse recurso sem comprar o Aspose.Slides?**  
+Sim, comece com um teste gratuito para testar a funcionalidade.
 
-4. **O que são propriedades de chanfro no PowerPoint?**
-   - Eles acrescentam profundidade e textura modificando as bordas das formas.
+**O que são propriedades de chanfro no PowerPoint?**  
+Eles acrescentam profundidade e textura modificando as bordas das formas.
 
-5. **Como lidar com vários slides ou formas?**
-   - Use loops para iterar sobre slides e formas dentro dos seus arquivos de apresentação.
+**Como lidar com vários slides ou formas?**  
+Use loops para iterar sobre slides e formas dentro dos seus arquivos de apresentação.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

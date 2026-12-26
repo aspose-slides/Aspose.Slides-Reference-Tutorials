@@ -133,16 +133,22 @@ Aspose.Slides for Java kullanarak gömülü ikili dosyaları yönetme ve OLE nes
 - Aspose.Slides'ı daha büyük bir uygulama veya iş akışına entegre edin
 **Harekete Geçme Çağrısı:** Bu çözümleri bir sonraki projenizde uygulamaya çalışın!
 ## SSS Bölümü
-1. **Gömülü ikili dosyaları silmenin temel amacı nedir?**
-   - Gereksiz verileri kaldırarak dosya boyutunu küçültmek ve güvenliği artırmak.
-2. **Slayt içermeyen sunumlarda OLE çerçevelerini sayabilir miyim?**
-   - Yöntem yalnızca mevcut slaytlar arasında dolaşırken sıfır döndürecektir.
-3. **Sunum yüklenirken istisnaları nasıl ele alırım?**
-   - Olası IO veya formatla ilgili istisnaları yönetmek için try-catch bloklarını kullanın.
-4. **Java için Aspose.Slides'ın sınırlamaları nelerdir?**
-   - Güçlü olmasına rağmen, bazı gelişmiş düzenleme özellikleri daha yüksek sürümler veya lisanslar gerektirebilir.
-5. **Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**Gömülü ikili dosyaları silmenin temel amacı nedir?**  
+Gereksiz verileri kaldırarak dosya boyutunu küçültmek ve güvenliği artırmak.
+
+**Slayt içermeyen sunumlarda OLE çerçevelerini sayabilir miyim?**  
+Yöntem yalnızca mevcut slaytlar arasında dolaşırken sıfır döndürecektir.
+
+**Sunum yüklenirken istisnaları nasıl ele alırım?**  
+Olası IO veya formatla ilgili istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Java için Aspose.Slides'ın sınırlamaları nelerdir?**  
+Güçlü olmasına rağmen, bazı gelişmiş düzenleme özellikleri daha yüksek sürümler veya lisanslar gerektirebilir.
+
+**Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve API referansları için.
+
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/slides/java/
 - **İndirmek**: https://releases.aspose.com/slides/java/

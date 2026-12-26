@@ -180,20 +180,20 @@ Dalam tutorial ini, kami telah menjelajahi cara membuat dan mengonfigurasi slide
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi dengan beberapa batasan selama mode evaluasi.
-   
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk mengoptimalkan penggunaan memori dan memanfaatkan teknik pemrosesan batch.
-   
-3. **Apakah mungkin untuk mengekspor slide ke format lain?**
-   - Tentu saja! Aspose.Slides mendukung berbagai format ekspor termasuk PDF dan gambar.
-   
-4. **Bisakah saya menyesuaikan karakter poin dalam teks saya?**
-   - Ya, Anda dapat mengatur simbol peluru khusus menggunakan `Bullet.Char` milik.
-   
-5. **Apa saja masalah umum saat memulai dengan Aspose.Slides?**
-   - Pastikan semua dependensi terpasang dengan benar dan lisensi dikonfigurasi dengan benar.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi dengan beberapa batasan selama mode evaluasi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk mengoptimalkan penggunaan memori dan memanfaatkan teknik pemrosesan batch.
+
+**Apakah mungkin untuk mengekspor slide ke format lain?**  
+Tentu saja! Aspose.Slides mendukung berbagai format ekspor termasuk PDF dan gambar.
+
+**Bisakah saya menyesuaikan karakter poin dalam teks saya?**  
+Ya, Anda dapat mengatur simbol peluru khusus menggunakan `Bullet.Char` milik.
+
+**Apa saja masalah umum saat memulai dengan Aspose.Slides?**  
+Pastikan semua dependensi terpasang dengan benar dan lisensi dikonfigurasi dengan benar.
 
 ## Sumber daya
 

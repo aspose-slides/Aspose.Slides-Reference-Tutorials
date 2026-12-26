@@ -146,20 +146,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thử nghiệm với các 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu gặp lỗi đường dẫn tệp?**
-   - Kiểm tra lại xem đường dẫn thư mục của bạn có chính xác và có thể truy cập được bằng ứng dụng hay không.
+**Tôi phải làm sao nếu gặp lỗi đường dẫn tệp?**  
+Kiểm tra lại xem đường dẫn thư mục của bạn có chính xác và có thể truy cập được bằng ứng dụng hay không.
 
-2. **Tôi có thể thay đổi nhiều slide cùng lúc không?**
-   - Có, lặp qua bộ sưu tập slide để điều chỉnh nhiều slide theo trình tự.
+**Tôi có thể thay đổi nhiều slide cùng lúc không?**  
+Có, lặp qua bộ sưu tập slide để điều chỉnh nhiều slide theo trình tự.
 
-3. **Làm thế nào để khôi phục lại những thay đổi đã thực hiện đối với vị trí slide?**
-   - Lưu bản sao lưu bài thuyết trình gốc của bạn trước khi thực hiện chỉnh sửa.
+**Làm thế nào để khôi phục lại những thay đổi đã thực hiện đối với vị trí slide?**  
+Lưu bản sao lưu bài thuyết trình gốc của bạn trước khi thực hiện chỉnh sửa.
 
-4. **Có một số giải pháp thay thế nào cho Aspose.Slides cho Java không?**
-   - Hãy cân nhắc sử dụng Apache POI hoặc JSlideShow, nhưng lưu ý rằng chúng có thể thiếu các tính năng toàn diện.
+**Có một số giải pháp thay thế nào cho Aspose.Slides cho Java không?**  
+Hãy cân nhắc sử dụng Apache POI hoặc JSlideShow, nhưng lưu ý rằng chúng có thể thiếu các tính năng toàn diện.
 
-5. **Aspose.Slides có miễn phí sử dụng không?**
-   - Thư viện cung cấp bản dùng thử có giới hạn; cần phải mua để sử dụng đầy đủ chức năng.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Thư viện cung cấp bản dùng thử có giới hạn; cần phải mua để sử dụng đầy đủ chức năng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

@@ -139,16 +139,20 @@ W kolejnym kroku zapoznaj się z większą liczbą funkcji Aspose.Slides, zagł�
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint w języku Python.
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej, aby w pełni poznać wszystkie funkcje.
-3. **Jak mogę mieć pewność, że mój skrypt sprawnie obsługuje duże pliki?**
-   - Używaj menedżerów kontekstu i regularnie aktualizuj swoją bibliotekę, aby zoptymalizować wydajność.
-4. **Co zrobić, jeśli w mojej prezentacji nie rozpoznano elementów SmartArt?**
-   - Sprawdź ponownie typ kształtu za pomocą `isinstance` aby potwierdzić, że jest to obiekt SmartArt.
-5. **Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**
-   - Oczywiście, możesz wykorzystać jego API wraz z bibliotekami takimi jak pandas lub matplotlib w celu usprawnienia przetwarzania danych i realizacji zadań wizualizacyjnych.
+**Do czego służy Aspose.Slides for Python?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint w języku Python.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, aby w pełni poznać wszystkie funkcje.
+
+**Jak mogę mieć pewność, że mój skrypt sprawnie obsługuje duże pliki?**  
+Używaj menedżerów kontekstu i regularnie aktualizuj swoją bibliotekę, aby zoptymalizować wydajność.
+
+**Co zrobić, jeśli w mojej prezentacji nie rozpoznano elementów SmartArt?**  
+Sprawdź ponownie typ kształtu za pomocą `isinstance` aby potwierdzić, że jest to obiekt SmartArt.
+
+**Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**  
+Oczywiście, możesz wykorzystać jego API wraz z bibliotekami takimi jak pandas lub matplotlib w celu usprawnienia przetwarzania danych i realizacji zadań wizualizacyjnych.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

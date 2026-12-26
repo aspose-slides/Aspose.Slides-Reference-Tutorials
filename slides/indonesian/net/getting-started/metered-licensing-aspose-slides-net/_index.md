@@ -144,16 +144,20 @@ Mengapa tidak mencoba menerapkan lisensi terukur dalam proyek Anda berikutnya? P
 
 ## Bagian FAQ
 
-1. **Apa itu lisensi terukur?**
-   - Memungkinkan Anda membayar berdasarkan penggunaan aktual, mengoptimalkan biaya dengan mencegah penggunaan berlebihan.
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuknya.
-3. **Bisakah lisensi terukur digunakan dengan produk Aspose lainnya?**
-   - Ya, fitur serupa tersedia di berbagai API Aspose untuk berbagai platform.
-4. **Apa yang terjadi jika batas API saya terlampaui?**
-   - Penggunaan akan terhenti hingga siklus penagihan berikutnya atau setelah sumber daya tambahan dialokasikan.
-5. **Bagaimana saya dapat memecahkan masalah dengan lisensi terukur?**
-   - Periksa validitas kunci Anda dan pantau penggunaan API untuk mengidentifikasi potensi masalah.
+**Apa itu lisensi terukur?**  
+Memungkinkan Anda membayar berdasarkan penggunaan aktual, mengoptimalkan biaya dengan mencegah penggunaan berlebihan.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuknya.
+
+**Bisakah lisensi terukur digunakan dengan produk Aspose lainnya?**  
+Ya, fitur serupa tersedia di berbagai API Aspose untuk berbagai platform.
+
+**Apa yang terjadi jika batas API saya terlampaui?**  
+Penggunaan akan terhenti hingga siklus penagihan berikutnya atau setelah sumber daya tambahan dialokasikan.
+
+**Bagaimana saya dapat memecahkan masalah dengan lisensi terukur?**  
+Periksa validitas kunci Anda dan pantau penggunaan API untuk mengidentifikasi potensi masalah.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

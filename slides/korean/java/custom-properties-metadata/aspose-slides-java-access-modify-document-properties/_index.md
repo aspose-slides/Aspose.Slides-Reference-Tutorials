@@ -150,20 +150,21 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 Aspose.Slides의 더욱 고급 기능을 살펴보거나 다른 시스템과 통합하여 작업 흐름을 더욱 간소화해 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Slides를 시작하려면 어떻게 해야 하나요?**
-   - 위에서 설명한 대로 Maven, Gradle 또는 직접 다운로드를 사용하여 프로젝트에 라이브러리를 설정하는 것으로 시작합니다.
 
-2. **모든 유형의 문서 속성을 수정할 수 있나요?**
-   - 주로 부울 속성과 일부 메타데이터 속성은 수정이 가능하지만, 읽기 전용 속성은 직접 변경할 수 없습니다.
+**Java용 Aspose.Slides를 시작하려면 어떻게 해야 하나요?**  
+위에서 설명한 대로 Maven, Gradle 또는 직접 다운로드를 사용하여 프로젝트에 라이브러리를 설정하는 것으로 시작합니다.
 
-3. **IPresentationInfo는 무엇에 사용되나요?**
-   - 표준 API를 넘어 프레젠테이션 속성과 상호작용할 수 있는 고급 기능을 제공합니다.
+**모든 유형의 문서 속성을 수정할 수 있나요?**  
+주로 부울 속성과 일부 메타데이터 속성은 수정이 가능하지만, 읽기 전용 속성은 직접 변경할 수 없습니다.
 
-4. **Aspose.Slides는 대규모 애플리케이션에 적합합니까?**
-   - 네, 적절하게 관리하면 기업 수준의 요구 사항을 효율적으로 처리하도록 설계되었습니다.
+**IPresentationInfo는 무엇에 사용되나요?**  
+표준 API를 넘어 프레젠테이션 속성과 상호작용할 수 있는 고급 기능을 제공합니다.
 
-5. **Java용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 탐색하다 [Aspose 문서](https://reference.aspose.com/slides/java/) 그리고 포괄적인 가이드와 지원을 위한 다른 링크된 리소스도 있습니다.
+**Aspose.Slides는 대규모 애플리케이션에 적합합니까?**  
+네, 적절하게 관리하면 기업 수준의 요구 사항을 효율적으로 처리하도록 설계되었습니다.
+
+**Java용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+탐색하다 [Aspose 문서](https://reference.aspose.com/slides/java/) 그리고 포괄적인 가이드와 지원을 위한 다른 링크된 리소스도 있습니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides Java API 참조](https://reference.aspose.com/slides/java/)

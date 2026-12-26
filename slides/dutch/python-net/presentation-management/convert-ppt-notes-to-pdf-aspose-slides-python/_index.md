@@ -114,16 +114,21 @@ In deze tutorial hebben we uitgelegd hoe je PowerPoint-notities kunt converteren
 De volgende stappen omvatten het experimenteren met andere functies van Aspose.Slides of het integreren ervan in je bestaande workflows. Probeer het eens uit in je volgende project!
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Slides?**
-   - Download de bibliotheek via pip en stel uw omgeving in zoals beschreven.
-2. **Kan ik meerdere presentaties tegelijk converteren?**
-   - Ja, u kunt door de bestanden heen itereren en de conversielogica op elk bestand toepassen.
-3. **Wat als mijn notities niet in de PDF verschijnen?**
-   - Zorg ervoor dat uw presentatie daadwerkelijk notities bevat, anders worden ze niet geconverteerd.
-4. **Zijn er beperkingen aan gratis licenties?**
-   - Bij gratis proefversies kunnen er gebruikslimieten of watermerken gelden. Overweeg een tijdelijke licentie voor volledige functionaliteit tijdens het testen.
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**
-   - Beheer systeembronnen zorgvuldig en volg de tips in het gedeelte Prestatieoverwegingen.
+
+**Hoe ga ik aan de slag met Aspose.Slides?**  
+Download de bibliotheek via pip en stel uw omgeving in zoals beschreven.
+
+**Kan ik meerdere presentaties tegelijk converteren?**  
+Ja, u kunt door de bestanden heen itereren en de conversielogica op elk bestand toepassen.
+
+**Wat als mijn notities niet in de PDF verschijnen?**  
+Zorg ervoor dat uw presentatie daadwerkelijk notities bevat, anders worden ze niet geconverteerd.
+
+**Zijn er beperkingen aan gratis licenties?**  
+Bij gratis proefversies kunnen er gebruikslimieten of watermerken gelden. Overweeg een tijdelijke licentie voor volledige functionaliteit tijdens het testen.
+
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**  
+Beheer systeembronnen zorgvuldig en volg de tips in het gedeelte Prestatieoverwegingen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

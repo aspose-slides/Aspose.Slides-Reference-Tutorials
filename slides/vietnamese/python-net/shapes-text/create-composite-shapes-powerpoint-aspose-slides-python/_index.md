@@ -125,16 +125,21 @@ Bạn đã học cách tạo các hình dạng tùy chỉnh tổng hợp bằng 
 **Các bước tiếp theo**Hãy thử áp dụng kỹ thuật này vào một trong những dự án sắp tới của bạn. Thử nghiệm với các cấu hình đường dẫn khác nhau để khám phá khả năng sáng tạo!
 
 ## Phần Câu hỏi thường gặp
-1. **Hình dạng tùy chỉnh tổng hợp là gì?**
-   - Hình dạng tổng hợp kết hợp nhiều đường hình học thành một hình dạng thống nhất, cho phép tạo ra các thiết kế phức tạp.
-2. **Tôi có thể sử dụng Aspose.Slides cho Python mà không cần giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản. Để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn.
-3. **Làm thế nào để thêm hình ảnh động vào hình dạng của tôi?**
-   - Aspose.Slides hỗ trợ hoạt ảnh thông qua API hoạt ảnh của nó. Tham khảo tài liệu để biết chi tiết.
-4. **Có thể xuất bản bài thuyết trình được tạo bằng Aspose.Slides sang các định dạng khác không?**
-   - Có, Aspose.Slides hỗ trợ xuất sang nhiều định dạng khác nhau như PDF và PNG.
-5. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**
-   - Đảm bảo đường dẫn thư mục của bạn là chính xác và bạn có quyền ghi vào thư mục đã chỉ định.
+
+**Hình dạng tùy chỉnh tổng hợp là gì?**  
+Hình dạng tổng hợp kết hợp nhiều đường hình học thành một hình dạng thống nhất, cho phép tạo ra các thiết kế phức tạp.
+
+**Tôi có thể sử dụng Aspose.Slides cho Python mà không cần giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản. Để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn.
+
+**Làm thế nào để thêm hình ảnh động vào hình dạng của tôi?**  
+Aspose.Slides hỗ trợ hoạt ảnh thông qua API hoạt ảnh của nó. Tham khảo tài liệu để biết chi tiết.
+
+**Có thể xuất bản bài thuyết trình được tạo bằng Aspose.Slides sang các định dạng khác không?**  
+Có, Aspose.Slides hỗ trợ xuất sang nhiều định dạng khác nhau như PDF và PNG.
+
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
+Đảm bảo đường dẫn thư mục của bạn là chính xác và bạn có quyền ghi vào thư mục đã chỉ định.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

@@ -159,16 +159,21 @@ När du arbetar med Aspose.Slides:
 Du har nu bemästrat hur du skapar och anpassar cirkeldiagram med Aspose.Slides för Java. Från att initiera din miljö till att spara finslipade presentationer, kommer dessa färdigheter att höja dina möjligheter till datavisualisering. Fortsätt utforska Aspose.Slides omfattande funktioner för att ytterligare förbättra dina projekt!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek för att manipulera PowerPoint-filer i Java.
-2. **Hur ansöker jag om en licens för Aspose.Slides?**
-   - Använd `setLicense` metod med din licensfils sökväg.
-3. **Kan jag anpassa andra diagramtyper förutom cirkeldiagram?**
-   - Ja, Aspose.Slides stöder olika diagramtyper, inklusive stapeldiagram, linjediagram och punktdiagram.
-4. **Vad ska jag göra om min presentation inte sparas korrekt?**
-   - Se till att utdatakatalogen är skrivbar och kontrollera om det finns undantag under sparningsåtgärderna.
-5. **Finns det support tillgänglig för felsökning av problem med Aspose.Slides?**
-   - Ja, besök [Aspose-forum](https://forum.aspose.com/c/slides/11) för hjälp.
+
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att manipulera PowerPoint-filer i Java.
+
+**Hur ansöker jag om en licens för Aspose.Slides?**  
+Använd `setLicense` metod med din licensfils sökväg.
+
+**Kan jag anpassa andra diagramtyper förutom cirkeldiagram?**  
+Ja, Aspose.Slides stöder olika diagramtyper, inklusive stapeldiagram, linjediagram och punktdiagram.
+
+**Vad ska jag göra om min presentation inte sparas korrekt?**  
+Se till att utdatakatalogen är skrivbar och kontrollera om det finns undantag under sparningsåtgärderna.
+
+**Finns det support tillgänglig för felsökning av problem med Aspose.Slides?**  
+Ja, besök [Aspose-forum](https://forum.aspose.com/c/slides/11) för hjälp.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).

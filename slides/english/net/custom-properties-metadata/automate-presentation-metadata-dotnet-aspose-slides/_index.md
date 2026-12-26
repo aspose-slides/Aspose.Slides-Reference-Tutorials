@@ -154,20 +154,20 @@ Give it a try and see how this feature can optimize your workflow!
 
 ## FAQ Section
 
-1. **How do I handle unsupported file formats?**
-   - Ensure the presentation format is supported by checking [Aspose's documentation](https://reference.aspose.com/slides/net/).
+**How do I handle unsupported file formats?**  
+Ensure the presentation format is supported by checking [Aspose's documentation](https://reference.aspose.com/slides/net/).
 
-2. **Can I update slides individually?**
-   - This tutorial focuses on document-level properties, but you can manipulate individual slides using Aspose.Slides methods.
+**Can I update slides individually?**  
+This tutorial focuses on document-level properties, but you can manipulate individual slides using Aspose.Slides methods.
 
-3. **What are the limitations of a free trial license?**
-   - The free trial offers full functionality but may have an evaluation watermark. Consider acquiring a temporary or permanent license for production use.
+**What are the limitations of a free trial license?**  
+The free trial offers full functionality but may have an evaluation watermark. Consider acquiring a temporary or permanent license for production use.
 
-4. **How do I resolve installation issues with NuGet packages?**
-   - Ensure your project targets a compatible .NET framework version and that you have internet access to reach the NuGet repositories.
+**How do I resolve installation issues with NuGet packages?**  
+Ensure your project targets a compatible .NET framework version and that you have internet access to reach the NuGet repositories.
 
-5. **Can Aspose.Slides be integrated into web applications?**
-   - Yes, it can be utilized in both desktop and web environments within ASP.NET projects.
+**Can Aspose.Slides be integrated into web applications?**  
+Yes, it can be utilized in both desktop and web environments within ASP.NET projects.
 
 ## Resources
 

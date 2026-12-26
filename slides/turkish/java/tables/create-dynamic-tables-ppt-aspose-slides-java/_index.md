@@ -199,20 +199,20 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint'te tabloların nasıl
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Bağımlılığı Maven veya Gradle aracılığıyla ekleyin veya doğrudan Aspose'un sürümler sayfasından indirin.
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Bağımlılığı Maven veya Gradle aracılığıyla ekleyin veya doğrudan Aspose'un sürümler sayfasından indirin.
 
-2. **İkiden fazla bitişik hücreyi birleştirebilir miyim?**
-   - Evet, birleştirilecek satır ve sütun aralığını belirtebilirsiniz `mergeCells()` yöntem.
+**İkiden fazla bitişik hücreyi birleştirebilir miyim?**  
+Evet, birleştirilecek satır ve sütun aralığını belirtebilirsiniz `mergeCells()` yöntem.
 
-3. **Sunum dosyam düzgün kaydedilmiyorsa ne yapmalıyım?**
-   - Çıktı yolunun doğru olduğundan ve uygulamanızın bu dizin için yazma izinlerine sahip olduğundan emin olun.
+**Sunum dosyam düzgün kaydedilmiyorsa ne yapmalıyım?**  
+Çıktı yolunun doğru olduğundan ve uygulamanızın bu dizin için yazma izinlerine sahip olduğundan emin olun.
 
-4. **Hücre bölünmesi birleşen hücreleri nasıl etkiler?**
-   - Birleştirilmiş bir hücrenin bölünmesi, hücreyi ihtiyaç halinde özelleştirilebilen daha küçük birimlere ayırır.
+**Hücre bölünmesi birleşen hücreleri nasıl etkiler?**  
+Birleştirilmiş bir hücrenin bölünmesi, hücreyi ihtiyaç halinde özelleştirilebilen daha küçük birimlere ayırır.
 
-5. **Aspose.Slides Java'yı kullanmak ücretsiz mi?**
-   - Deneme sürümüyle başlayabilirsiniz; ancak değerlendirme süresinden sonra da devam eden kullanımlar için lisans satın almanız veya geçici lisans başvurusunda bulunmanız gerekmektedir.
+**Aspose.Slides Java'yı kullanmak ücretsiz mi?**  
+Deneme sürümüyle başlayabilirsiniz; ancak değerlendirme süresinden sonra da devam eden kullanımlar için lisans satın almanız veya geçici lisans başvurusunda bulunmanız gerekmektedir.
 
 ## Kaynaklar
 - [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

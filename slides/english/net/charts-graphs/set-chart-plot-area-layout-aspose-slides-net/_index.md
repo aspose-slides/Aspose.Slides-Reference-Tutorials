@@ -130,16 +130,21 @@ You've learned how to set the layout of a chart's plot area in PowerPoint using 
 To further explore Aspose.Slides capabilities, consider experimenting with additional chart types or integrating your solution into larger projects. The possibilities are endless!
 
 ## FAQ Section
-1. **Can I use Aspose.Slides without a commercial license?**
-   - Yes, you can start with a free trial to test the functionalities.
-2. **What formats does Aspose.Slides support?**
-   - Besides PowerPoint files, it supports other formats like PDF and SVG.
-3. **Is .NET Core supported by Aspose.Slides?**
-   - Absolutely, Aspose.Slides is compatible with both .NET Framework and .NET Core.
-4. **How can I adjust the chart type in my presentation?**
-   - Use `ChartType` enumeration to specify different chart styles when adding a new chart.
-5. **Where can I find more examples of using Aspose.Slides?**
-   - Visit the [official documentation](https://reference.aspose.com/slides/net/) and explore community forums for code samples.
+
+**Can I use Aspose.Slides without a commercial license?**  
+Yes, you can start with a free trial to test the functionalities.
+
+**What formats does Aspose.Slides support?**  
+Besides PowerPoint files, it supports other formats like PDF and SVG.
+
+**Is .NET Core supported by Aspose.Slides?**  
+Absolutely, Aspose.Slides is compatible with both .NET Framework and .NET Core.
+
+**How can I adjust the chart type in my presentation?**  
+Use `ChartType` enumeration to specify different chart styles when adding a new chart.
+
+**Where can I find more examples of using Aspose.Slides?**  
+Visit the [official documentation](https://reference.aspose.com/slides/net/) and explore community forums for code samples.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/slides/net/)

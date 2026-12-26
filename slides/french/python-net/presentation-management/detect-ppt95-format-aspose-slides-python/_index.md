@@ -124,20 +124,20 @@ Prêt à mettre cela en pratique ? Essayez la solution dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque qui permet la manipulation de fichiers PowerPoint en Python, prenant en charge divers formats, notamment PPT et PPTX.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque qui permet la manipulation de fichiers PowerPoint en Python, prenant en charge divers formats, notamment PPT et PPTX.
 
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utilisez la commande pip : `pip install aspose.slides`.
+**Comment installer Aspose.Slides pour Python ?**  
+Utilisez la commande pip : `pip install aspose.slides`.
 
-3. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Obtenez un essai gratuit ou une licence temporaire pour accéder à toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Obtenez un essai gratuit ou une licence temporaire pour accéder à toutes les fonctionnalités.
 
-4. **Quels sont les problèmes courants lors de la détection du format PPT95 ?**
-   - Des chemins de fichiers incorrects et des licences non appliquées peuvent entraîner des erreurs.
+**Quels sont les problèmes courants lors de la détection du format PPT95 ?**  
+Des chemins de fichiers incorrects et des licences non appliquées peuvent entraîner des erreurs.
 
-5. **Comment gérer les performances avec de grandes présentations ?**
-   - Optimisez l’utilisation de la mémoire en traitant les fichiers par lots plus petits et en gérant efficacement les ressources.
+**Comment gérer les performances avec de grandes présentations ?**  
+Optimisez l’utilisation de la mémoire en traitant les fichiers par lots plus petits et en gérant efficacement les ressources.
 
 ## Ressources
 

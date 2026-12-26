@@ -130,16 +130,21 @@ W tym samouczku nauczyłeś się, jak wykorzystać Aspose.Slides dla .NET do bez
 - Zapoznaj się z dodatkowymi opcjami eksportu, takimi jak HTML lub sekwencje obrazów.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać licencjonowanie w Aspose.Slides?**
-   - Możesz zacząć od bezpłatnej licencji próbnej, a później, jeśli zajdzie taka potrzeba, dokonać uaktualnienia do pełnej licencji, postępując zgodnie z instrukcjami na stronie internetowej.
-2. **Czy mogę konwertować prezentacje PowerPoint do formatów innych niż PDF?**
-   - Tak, Aspose.Slides obsługuje różne formaty, takie jak obrazy (PNG, JPEG), HTML i inne.
-3. **Co zrobić, jeśli przekonwertowany plik PDF wygląda inaczej niż oryginalny plik PPTX?**
-   - Upewnij się, że opcje konwersji są ustawione poprawnie, aby uzyskać pożądaną jakość wyjściową, i sprawdź, czy w pliku PPTX nie ma nieobsługiwanych funkcji.
-4. **Czy można przekonwertować konkretny slajd zamiast całej prezentacji?**
-   - Oczywiście, możesz wybrać poszczególne slajdy, korzystając z ich indeksu podczas zapisywania.
-5. **Jak skutecznie zarządzać dużymi prezentacjami?**
-   - Podziel prezentację na mniejsze sekcje lub zoptymalizuj wykorzystanie zasobów w aplikacji, aby uzyskać lepszą wydajność.
+
+**Jak obsługiwać licencjonowanie w Aspose.Slides?**  
+Możesz zacząć od bezpłatnej licencji próbnej, a później, jeśli zajdzie taka potrzeba, dokonać uaktualnienia do pełnej licencji, postępując zgodnie z instrukcjami na stronie internetowej.
+
+**Czy mogę konwertować prezentacje PowerPoint do formatów innych niż PDF?**  
+Tak, Aspose.Slides obsługuje różne formaty, takie jak obrazy (PNG, JPEG), HTML i inne.
+
+**Co zrobić, jeśli przekonwertowany plik PDF wygląda inaczej niż oryginalny plik PPTX?**  
+Upewnij się, że opcje konwersji są ustawione poprawnie, aby uzyskać pożądaną jakość wyjściową, i sprawdź, czy w pliku PPTX nie ma nieobsługiwanych funkcji.
+
+**Czy można przekonwertować konkretny slajd zamiast całej prezentacji?**  
+Oczywiście, możesz wybrać poszczególne slajdy, korzystając z ich indeksu podczas zapisywania.
+
+**Jak skutecznie zarządzać dużymi prezentacjami?**  
+Podziel prezentację na mniejsze sekcje lub zoptymalizuj wykorzystanie zasobów w aplikacji, aby uzyskać lepszą wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

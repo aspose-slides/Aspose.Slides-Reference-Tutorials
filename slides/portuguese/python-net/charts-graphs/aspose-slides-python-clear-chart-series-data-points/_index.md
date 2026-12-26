@@ -147,16 +147,21 @@ Considere explorar funcionalidades adicionais do Aspose.Slides, como criar gráf
 Pronto para dar o próximo passo? Implemente esta solução e comece a otimizar suas apresentações hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com várias séries de gráficos?**
-   - Iterar sobre cada um `chart.chart_data.series` elemento conforme necessário.
-2. **Posso limpar pontos de dados seletivamente com base em critérios?**
-   - Sim, implemente lógica condicional dentro do loop de iteração.
-3. **E se eu receber um erro de caminho de arquivo?**
-   - Verifique novamente os caminhos do diretório e as permissões para leitura/gravação de arquivos.
-4. **É possível reverter alterações após limpar pontos de dados?**
-   - Mantenha backups das apresentações originais antes de fazer modificações.
-5. **Como posso integrar o Aspose.Slides com outras bibliotecas Python?**
-   - Aproveite os recursos de interoperabilidade para combinar funcionalidades, como o uso `pandas` para manipulação de dados junto com Aspose.Slides.
+
+**Como lidar com várias séries de gráficos?**  
+Iterar sobre cada um `chart.chart_data.series` elemento conforme necessário.
+
+**Posso limpar pontos de dados seletivamente com base em critérios?**  
+Sim, implemente lógica condicional dentro do loop de iteração.
+
+**E se eu receber um erro de caminho de arquivo?**  
+Verifique novamente os caminhos do diretório e as permissões para leitura/gravação de arquivos.
+
+**É possível reverter alterações após limpar pontos de dados?**  
+Mantenha backups das apresentações originais antes de fazer modificações.
+
+**Como posso integrar o Aspose.Slides com outras bibliotecas Python?**  
+Aproveite os recursos de interoperabilidade para combinar funcionalidades, como o uso `pandas` para manipulação de dados junto com Aspose.Slides.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

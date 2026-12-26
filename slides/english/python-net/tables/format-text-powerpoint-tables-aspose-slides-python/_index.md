@@ -155,20 +155,20 @@ This tutorial provided a step-by-step guide on formatting text within PowerPoint
 
 ## FAQ Section (H2)
 
-1. **Can I format text in cells across multiple rows simultaneously?**
-   - Yes, iterate over the rows you want to modify within a loop.
+**Can I format text in cells across multiple rows simultaneously?**  
+Yes, iterate over the rows you want to modify within a loop.
 
-2. **What if my table is not on the first slide?**
-   - Access it by its index: `presentation.slides[index].shapes[0]`.
+**What if my table is not on the first slide?**  
+Access it by its index: `presentation.slides[index].shapes[0]`.
 
-3. **How do I change text color in Aspose.Slides Python?**
-   - Use `PortionFormat().fill_format.fill_type` and set the desired color.
+**How do I change text color in Aspose.Slides Python?**  
+Use `PortionFormat().fill_format.fill_type` and set the desired color.
 
-4. **Is it possible to apply bold formatting using Aspose.Slides?**
-   - Yes, use `portion_format.font_bold = slides.NullableBool.True`.
+**Is it possible to apply bold formatting using Aspose.Slides?**  
+Yes, use `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **What are the limitations of text formatting with Aspose.Slides Python?**
-   - While versatile, some very niche font effects might need manual adjustment in PowerPoint.
+**What are the limitations of text formatting with Aspose.Slides Python?**  
+While versatile, some very niche font effects might need manual adjustment in PowerPoint.
 
 ## Resources
 

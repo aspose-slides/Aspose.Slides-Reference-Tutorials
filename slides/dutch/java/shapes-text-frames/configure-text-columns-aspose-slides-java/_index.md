@@ -190,20 +190,20 @@ Nu je hebt geleerd hoe je tekstkolommen configureert met Aspose.Slides voor Java
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides voor Java gebruiken met andere programmeertalen?**
-   Ja, Aspose biedt bibliotheken voor meerdere talen, waaronder .NET en C++.
+**Kan ik Aspose.Slides voor Java gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor meerdere talen, waaronder .NET en C++.
 
-2. **Wat zijn de belangrijkste toepassingen van tekstkolommen in presentaties?**
-   Met tekstkolommen kunt u de inhoud overzichtelijk op één dia ordenen, waardoor u gegevens gemakkelijker kunt lezen en duidelijk kunt presenteren.
+**Wat zijn de belangrijkste toepassingen van tekstkolommen in presentaties?**  
+Met tekstkolommen kunt u de inhoud overzichtelijk op één dia ordenen, waardoor u gegevens gemakkelijker kunt lezen en duidelijk kunt presenteren.
 
-3. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**
-   Bezoek [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of neem rechtstreeks contact op met Aspose via hun [ondersteuningspagina](https://purchase.aspose.com/support).
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of neem rechtstreeks contact op met Aspose via hun [ondersteuningspagina](https://purchase.aspose.com/support).
 
-4. **Zit er een limiet aan het aantal kolommen dat ik in een tekstkader kan plaatsen?**
-   Hoewel de praktische beperkingen afhangen van uw specifieke gebruiksscenario, kan de bibliotheek meerdere kolommen efficiënt verwerken.
+**Zit er een limiet aan het aantal kolommen dat ik in een tekstkader kan plaatsen?**  
+Hoewel de praktische beperkingen afhangen van uw specifieke gebruiksscenario, kan de bibliotheek meerdere kolommen efficiënt verwerken.
 
-5. **Hoe werk ik mijn Aspose.Slides-bibliotheekversie bij?**
-   Volg de bovenstaande installatiestappen voor Maven of Gradle om er zeker van te zijn dat u de nieuwste versie van [Aspose releases](https://releases.aspose.com/slides/java/).
+**Hoe werk ik mijn Aspose.Slides-bibliotheekversie bij?**  
+Volg de bovenstaande installatiestappen voor Maven of Gradle om er zeker van te zijn dat u de nieuwste versie van [Aspose releases](https://releases.aspose.com/slides/java/).
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde handleidingen en API-referenties op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).

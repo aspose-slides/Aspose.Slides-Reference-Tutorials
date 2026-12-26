@@ -155,16 +155,20 @@ presentation.save(output_directory + 'charts_set_layout_mode_out.pptx', slides.e
 
 ## 常见问题解答部分
 
-1. **与原生 PowerPoint 功能相比，使用 Aspose.Slides for Python 的主要优势是什么？**
-   - Aspose.Slides 允许编程控制和自动化，非常适合批处理和复杂的定制。
-2. **我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-   - 是的，Aspose 为 .NET、Java 等提供了库，使其能够在不同的平台上通用。
-3. **如何确保我的图表在 PowerPoint 演示文稿中具有响应性？**
-   - 使用相对单位进行定位和调整大小，如本教程中所示。
-4. **使用 Aspose.Slides 创建的幻灯片或图表数量有限制吗？**
-   - Aspose.Slides 没有施加任何固有限制；但是，对于非常大的演示文稿，系统资源可能会成为制约因素。
-5. **如果我的演示文稿无法正确保存，我该怎么办？**
-   - 确保您对输出目录具有写权限，并且没有打开演示对象的文件句柄。
+**与原生 PowerPoint 功能相比，使用 Aspose.Slides for Python 的主要优势是什么？**  
+Aspose.Slides 允许编程控制和自动化，非常适合批处理和复杂的定制。
+
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，Aspose 为 .NET、Java 等提供了库，使其能够在不同的平台上通用。
+
+**如何确保我的图表在 PowerPoint 演示文稿中具有响应性？**  
+使用相对单位进行定位和调整大小，如本教程中所示。
+
+**使用 Aspose.Slides 创建的幻灯片或图表数量有限制吗？**  
+Aspose.Slides 没有施加任何固有限制；但是，对于非常大的演示文稿，系统资源可能会成为制约因素。
+
+**如果我的演示文稿无法正确保存，我该怎么办？**  
+确保您对输出目录具有写权限，并且没有打开演示对象的文件句柄。
 
 ## 资源
 

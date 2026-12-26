@@ -108,16 +108,22 @@ Aspose.Slides kullanırken en iyi performansı sağlamak için:
 Artık Aspose.Slides for Python kullanarak PowerPoint slaytlarını SVG dosyaları olarak nasıl dışa aktaracağınızı öğrendiniz. Bu işlevsellik, bilgileri farklı platformlarda ölçeklenebilir biçimlerde paylaşma ve sunma şeklinizi geliştirebilir. Bu çözümü kendi projenizde uygulamayı deneyin veya Aspose.Slides'ın diğer özelliklerini keşfederek yeteneklerini daha da geliştirin.
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Ek belgelere göz atın, daha gelişmiş özellikleri deneyin veya destek için bize ulaşın [Aspose forumu](https://forum.aspose.com/c/slides/11).
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde düzenlemelerine olanak tanıyan, özelliklerle dolu bir kütüphane.
-2. **Birden fazla slaydı aynı anda dışa aktarabilir miyim?**
-   - Evet, tekrarla `pres.slides` ve ara `save_slide_as_svg()` Her slayt için.
-3. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX, PDF, PNG, JPEG vb. gibi çeşitli sunum formatlarını destekler.
-4. **Üretim amaçlı kullanım için lisans satın almam gerekiyor mu?**
-   - Evet, değerlendirmenin ardından tüm özelliklerden sınırsız bir şekilde faydalanabilmek için lisans satın almanız gerekmektedir.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları gruplar halinde işleyin ve dosyaları derhal kapatarak uygun kaynak yönetimini sağlayın.
+
+**Aspose.Slides nedir?**  
+Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde düzenlemelerine olanak tanıyan, özelliklerle dolu bir kütüphane.
+
+**Birden fazla slaydı aynı anda dışa aktarabilir miyim?**  
+Evet, tekrarla `pres.slides` ve ara `save_slide_as_svg()` Her slayt için.
+
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX, PDF, PNG, JPEG vb. gibi çeşitli sunum formatlarını destekler.
+
+**Üretim amaçlı kullanım için lisans satın almam gerekiyor mu?**  
+Evet, değerlendirmenin ardından tüm özelliklerden sınırsız bir şekilde faydalanabilmek için lisans satın almanız gerekmektedir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları gruplar halinde işleyin ve dosyaları derhal kapatarak uygun kaynak yönetimini sağlayın.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)
 - [Python için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)

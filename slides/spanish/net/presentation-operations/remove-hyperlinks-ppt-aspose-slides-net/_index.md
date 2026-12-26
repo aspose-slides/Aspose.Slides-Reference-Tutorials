@@ -141,16 +141,20 @@ Ya aprendió a eliminar hipervínculos de presentaciones de PowerPoint con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?** 
-   Una potente biblioteca que permite a los desarrolladores administrar presentaciones de PowerPoint mediante programación.
-2. **¿Puedo eliminar sólo hipervínculos específicos?**
-   Sí, utilice otros métodos proporcionados por `HyperlinkQueries` para apuntar a enlaces específicos.
-3. **¿Existe un límite en la cantidad de diapositivas que Aspose.Slides puede manejar?**
-   Si bien no existe un límite explícito, el rendimiento puede variar con presentaciones muy grandes.
-4. **¿Cómo puedo empezar a realizar manipulaciones de presentaciones más complejas?**
-   Explora el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos.
-5. **¿Dónde puedo hacer preguntas si tengo problemas?**
-   Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para recibir apoyo de la comunidad y los desarrolladores.
+**¿Qué es Aspose.Slides para .NET?**  
+Una potente biblioteca que permite a los desarrolladores administrar presentaciones de PowerPoint mediante programación.
+
+**¿Puedo eliminar sólo hipervínculos específicos?**  
+Sí, utilice otros métodos proporcionados por `HyperlinkQueries` para apuntar a enlaces específicos.
+
+**¿Existe un límite en la cantidad de diapositivas que Aspose.Slides puede manejar?**  
+Si bien no existe un límite explícito, el rendimiento puede variar con presentaciones muy grandes.
+
+**¿Cómo puedo empezar a realizar manipulaciones de presentaciones más complejas?**  
+Explora el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos.
+
+**¿Dónde puedo hacer preguntas si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para recibir apoyo de la comunidad y los desarrolladores.
 
 ## Recursos
 

@@ -151,16 +151,20 @@ Redo att prova själv? Följ vår steg-för-steg-guide för att börja hantera a
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek för att skapa, redigera och konvertera PowerPoint-presentationer programmatiskt.
-2. **Hur börjar jag med att ändra egenskaper i en presentation?**
-   - Installera biblioteket via pip och följ implementeringsguiden för att komma åt och ändra anpassade egenskaper.
-3. **Kan jag uppdatera flera fastigheter samtidigt?**
-   - Ja, iterera över varje egenskap med hjälp av en loop som visas i våra kodavsnitt.
-4. **Vilka är några vanliga problem vid åtkomst till anpassade egenskaper?**
-   - Se till att din presentationsfil inte är skadad och att du använder giltiga index i egenskapssamlingen.
-5. **Kostar det något att använda Aspose.Slides för Python?**
-   - Även om en gratis provperiod är tillgänglig kan fortsatt användning kräva att man köper en licens.
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek för att skapa, redigera och konvertera PowerPoint-presentationer programmatiskt.
+
+**Hur börjar jag med att ändra egenskaper i en presentation?**  
+Installera biblioteket via pip och följ implementeringsguiden för att komma åt och ändra anpassade egenskaper.
+
+**Kan jag uppdatera flera fastigheter samtidigt?**  
+Ja, iterera över varje egenskap med hjälp av en loop som visas i våra kodavsnitt.
+
+**Vilka är några vanliga problem vid åtkomst till anpassade egenskaper?**  
+Se till att din presentationsfil inte är skadad och att du använder giltiga index i egenskapssamlingen.
+
+**Kostar det något att använda Aspose.Slides för Python?**  
+Även om en gratis provperiod är tillgänglig kan fortsatt användning kräva att man köper en licens.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

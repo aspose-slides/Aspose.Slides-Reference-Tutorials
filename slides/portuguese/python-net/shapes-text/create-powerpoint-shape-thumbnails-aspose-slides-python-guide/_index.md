@@ -107,16 +107,21 @@ Você aprendeu a criar miniaturas de formas no PowerPoint usando o Aspose.Slides
 Pronto para começar? Experimente e veja como você pode aprimorar suas apresentações do PowerPoint hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca para criar, modificar e converter arquivos do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para explorar seus recursos.
-3. **Como lidar com vários slides na minha apresentação?**
-   - Iterar através de `presentation.slides` e aplicar a lógica de geração de miniaturas adequadamente.
-4. **Quais formatos são suportados para salvar miniaturas?**
-   - O Aspose.Slides suporta vários formatos de imagem, como PNG, JPEG, etc.
-5. **Posso personalizar a escala das miniaturas?**
-   - Sim, ajuste os parâmetros de largura e altura em `get_image(...)` para alterar o tamanho da miniatura.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca para criar, modificar e converter arquivos do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para explorar seus recursos.
+
+**Como lidar com vários slides na minha apresentação?**  
+Iterar através de `presentation.slides` e aplicar a lógica de geração de miniaturas adequadamente.
+
+**Quais formatos são suportados para salvar miniaturas?**  
+O Aspose.Slides suporta vários formatos de imagem, como PNG, JPEG, etc.
+
+**Posso personalizar a escala das miniaturas?**  
+Sim, ajuste os parâmetros de largura e altura em `get_image(...)` para alterar o tamanho da miniatura.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

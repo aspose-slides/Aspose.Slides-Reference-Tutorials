@@ -195,12 +195,14 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint'te pas
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak oluşturulmasına ve düzenlenmesine olanak tanıyan güçlü bir kütüphane.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, deneme lisansıyla başlayabilir veya satın almadan önce yeteneklerini değerlendirebilirsiniz.
-3. **Başka hangi grafik türlerini oluşturabilirim?**
-   - Aspose.Slides'ı kullanarak pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler, dağılım grafikleri ve daha fazlasını oluşturabilirsiniz.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak oluşturulmasına ve düzenlenmesine olanak tanıyan güçlü bir kütüphane.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, deneme lisansıyla başlayabilir veya satın almadan önce yeteneklerini değerlendirebilirsiniz.
+
+**Başka hangi grafik türlerini oluşturabilirim?**  
+Aspose.Slides'ı kullanarak pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler, dağılım grafikleri ve daha fazlasını oluşturabilirsiniz.
 
 ## Anahtar Kelime Önerileri
 - "Python için Aspose.Slides"

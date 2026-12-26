@@ -126,16 +126,21 @@ Jelajahi lebih jauh dengan bereksperimen dengan efek lain di Aspose.Slides atau 
 **Ajakan untuk Bertindak**:Selami lebih dalam [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan mulailah membuat presentasi yang lebih dinamis hari ini!
 
 ## Bagian FAQ
-1. **Dapatkah saya menerapkan tingkat transparansi yang berbeda?**
-   - Ya, sesuaikan nilai alpha di `Color.from_argb` untuk mengatur tingkat transparansi yang diinginkan.
-2. **Bagaimana cara mengelola beberapa slide dengan fitur ini?**
-   - Ulangi setiap slide menggunakan `for slide in pres.slides`.
-3. **Bagaimana jika teks saya tidak memiliki bayangan?**
-   - Pastikan teks Anda memiliki efek bayangan yang diaktifkan melalui antarmuka PowerPoint sebelum menerapkan perubahan secara terprogram.
-4. **Apakah ada cara untuk mengotomatiskan pemrosesan batch presentasi?**
-   - Ya, operasi batch skrip menggunakan loop dan penanganan berkas dalam Python.
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan komunitas atau hubungi Aspose secara langsung.
+
+**Dapatkah saya menerapkan tingkat transparansi yang berbeda?**  
+Ya, sesuaikan nilai alpha di `Color.from_argb` untuk mengatur tingkat transparansi yang diinginkan.
+
+**Bagaimana cara mengelola beberapa slide dengan fitur ini?**  
+Ulangi setiap slide menggunakan `for slide in pres.slides`.
+
+**Bagaimana jika teks saya tidak memiliki bayangan?**  
+Pastikan teks Anda memiliki efek bayangan yang diaktifkan melalui antarmuka PowerPoint sebelum menerapkan perubahan secara terprogram.
+
+**Apakah ada cara untuk mengotomatiskan pemrosesan batch presentasi?**  
+Ya, operasi batch skrip menggunakan loop dan penanganan berkas dalam Python.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan komunitas atau hubungi Aspose secara langsung.
 
 ## Sumber daya
 - **Dokumentasi**:Pelajari lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

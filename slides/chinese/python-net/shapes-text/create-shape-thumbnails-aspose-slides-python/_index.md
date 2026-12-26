@@ -138,16 +138,20 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，你可以从他们的临时许可证或试用版开始 [临时执照](https://purchase.aspose.com/temporary-license/) 页。
-2. **如何处理包含多张幻灯片的演示文稿？**
-   - 循环 `presentation.slides` 并根据需要将相同的逻辑应用到每张幻灯片。
-3. **可以从其他文件格式中提取图像吗？**
-   - Aspose.Slides 支持多种格式，包括 PPT、PPTX 和 ODP。请相应地调整您的输入文件。
-4. **如果我的形状不包含图像怎么办？**
-   - 确保目标形状与图像提取兼容或修改代码以优雅地处理此类情况。
-5. **我可以将 Aspose.Slides 集成到 Web 应用程序中吗？**
-   - 当然！Aspose.Slides 可以集成到 Web 应用程序中，实现动态演示文稿的处理和渲染。
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，你可以从他们的临时许可证或试用版开始 [临时执照](https://purchase.aspose.com/temporary-license/) 页。
+
+**如何处理包含多张幻灯片的演示文稿？**  
+循环 `presentation.slides` 并根据需要将相同的逻辑应用到每张幻灯片。
+
+**可以从其他文件格式中提取图像吗？**  
+Aspose.Slides 支持多种格式，包括 PPT、PPTX 和 ODP。请相应地调整您的输入文件。
+
+**如果我的形状不包含图像怎么办？**  
+确保目标形状与图像提取兼容或修改代码以优雅地处理此类情况。
+
+**我可以将 Aspose.Slides 集成到 Web 应用程序中吗？**  
+当然！Aspose.Slides 可以集成到 Web 应用程序中，实现动态演示文稿的处理和渲染。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/slides/python-net/)

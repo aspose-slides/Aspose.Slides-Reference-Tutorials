@@ -140,16 +140,21 @@ Genom att tillämpa dessa metoder säkerställs smidig prestanda även vid hante
 Att skapa aktiediagram med Aspose.Slides för Python är ett enkelt men kraftfullt sätt att visualisera finansiell data. Genom att följa den här guiden har du lärt dig hur du konfigurerar din miljö, lägger till och konfigurerar ett diagram och anpassar dess utseende. För att utforska Aspose.Slides funktioner ytterligare kan du överväga att experimentera med olika diagramtyper eller integrera ytterligare datakällor.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en tillfällig licens för att utvärdera alla funktioner utan begränsningar.
-2. **Vilka diagramtyper stöds i Aspose.Slides?**
-   - Förutom aktiediagram stöder den olika andra typer som stapeldiagram, linjediagram, cirkeldiagram etc.
-3. **Hur uppdaterar jag data i ett befintligt diagram?**
-   - Åtkomst till och modifiera seriens datapunkter som visas ovan.
-4. **Är det möjligt att exportera diagram i andra format än PowerPoint?**
-   - Aspose.Slides fokuserar främst på presentationsformat; du kan dock rendera diagram till bilder för andra användningsområden.
-5. **Kan jag integrera skapande av aktiediagram med en webbapplikation?**
-   - Ja, genom att använda ramverk som Flask eller Django kan du generera och visa presentationer dynamiskt.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en tillfällig licens för att utvärdera alla funktioner utan begränsningar.
+
+**Vilka diagramtyper stöds i Aspose.Slides?**  
+Förutom aktiediagram stöder den olika andra typer som stapeldiagram, linjediagram, cirkeldiagram etc.
+
+**Hur uppdaterar jag data i ett befintligt diagram?**  
+Åtkomst till och modifiera seriens datapunkter som visas ovan.
+
+**Är det möjligt att exportera diagram i andra format än PowerPoint?**  
+Aspose.Slides fokuserar främst på presentationsformat; du kan dock rendera diagram till bilder för andra användningsområden.
+
+**Kan jag integrera skapande av aktiediagram med en webbapplikation?**  
+Ja, genom att använda ramverk som Flask eller Django kan du generera och visa presentationer dynamiskt.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -99,16 +99,22 @@ print("Compressed presentation size:", compressed_size)  # 以字节为单位
 探索 Aspose.Slides 的更多功能，进一步增强您的演示文稿文件。您可以尝试不同的图像格式，或自动执行多张幻灯片的压缩过程。
 **试用**：立即实施此解决方案，开始压缩演示文稿中的图像！
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 用于以编程方式处理 PowerPoint 演示文稿的库。
-2. **我可以一次压缩演示文稿中的所有图像吗？**
-   - 是的，遍历所有幻灯片和图像帧以应用压缩。
-3. **压缩图像会严重影响其质量吗？**
-   - 质量可能会有所下降；请选择能够平衡尺寸和清晰度的 DPI。
-4. **Aspose.Slides 可以免费使用吗？**
-   - 您可以从免费试用开始，但完整功能需要购买许可证。
-5. **如何同时处理多个演示文稿？**
-   - 编写循环遍历包含 PowerPoint 文件的目录的脚本以进行批处理。
+
+**什么是 Aspose.Slides？**  
+用于以编程方式处理 PowerPoint 演示文稿的库。
+
+**我可以一次压缩演示文稿中的所有图像吗？**  
+是的，遍历所有幻灯片和图像帧以应用压缩。
+
+**压缩图像会严重影响其质量吗？**  
+质量可能会有所下降；请选择能够平衡尺寸和清晰度的 DPI。
+
+**Aspose.Slides 可以免费使用吗？**  
+您可以从免费试用开始，但完整功能需要购买许可证。
+
+**如何同时处理多个演示文稿？**  
+编写循环遍历包含 PowerPoint 文件的目录的脚本以进行批处理。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/python-net/)

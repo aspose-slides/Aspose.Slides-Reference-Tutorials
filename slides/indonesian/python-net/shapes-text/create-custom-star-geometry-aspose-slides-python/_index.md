@@ -173,20 +173,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelaj
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk fungsionalitas Aspose.Slides penuh?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara yang gratis.
+**Bagaimana cara mendapatkan lisensi sementara untuk fungsionalitas Aspose.Slides penuh?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara yang gratis.
 
-2. **Bisakah saya menggunakan bentuk geometris lain dengan Aspose.Slides?**
-   - Ya, Anda dapat menghitung jalur untuk bentuk khusus apa pun dan mengintegrasikannya dengan cara yang sama.
+**Bisakah saya menggunakan bentuk geometris lain dengan Aspose.Slides?**  
+Ya, Anda dapat menghitung jalur untuk bentuk khusus apa pun dan mengintegrasikannya dengan cara yang sama.
 
-3. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**
-   - Periksa izin berkas dan pastikan jalur direktori keluaran sudah benar.
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Periksa izin berkas dan pastikan jalur direktori keluaran sudah benar.
 
-4. **Apakah Python satu-satunya bahasa yang didukung oleh Aspose.Slides?**
-   - Tidak, ini mendukung berbagai bahasa termasuk C#, Java, dan lainnya.
+**Apakah Python satu-satunya bahasa yang didukung oleh Aspose.Slides?**  
+Tidak, ini mendukung berbagai bahasa termasuk C#, Java, dan lainnya.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau mengajukan pertanyaan tentang Aspose.Slides?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan [forum dukungan](https://forum.aspose.com/c/slides/11) untuk bantuan masyarakat.
+**Di mana saya dapat menemukan lebih banyak sumber daya atau mengajukan pertanyaan tentang Aspose.Slides?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan [forum dukungan](https://forum.aspose.com/c/slides/11) untuk bantuan masyarakat.
 
 ## Sumber daya
 

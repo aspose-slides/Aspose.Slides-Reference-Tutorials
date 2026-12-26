@@ -171,13 +171,17 @@ Bạn đã sẵn sàng bắt đầu tạo hoạt ảnh chưa? Hãy thử áp d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể áp dụng nhiều hình ảnh động cho một đoạn văn không?**
-   - Có, bạn có thể thêm nhiều hiệu ứng khác nhau theo trình tự trên một phần tử văn bản duy nhất để tăng cường luồng hoạt ảnh.
-2. **Tôi phải xử lý các bài thuyết trình có cấu trúc slide phức tạp như thế nào?**
-   - Sử dụng API mạnh mẽ của Aspose.Slides để điều hướng qua các hình dạng và slide lồng nhau theo chương trình.
-3. **Có thể xem trước hình ảnh động trước khi lưu không?**
-   - Mặc dù không có bản xem trước trực tiếp, hãy lưu các phiên bản trung gian để kiểm tra trong PowerPoint.
-4. **Phải làm sao nếu bài thuyết trình của tôi quá lớn so với bộ nhớ?**
-   - Tối ưu hóa bằng cách xử lý từng phần nhỏ riêng lẻ hoặc điều chỉnh nội dung trang chiếu khi cần.
-5. **Làm thế nào tôi có thể tự động hóa các tác vụ lặp đi lặp lại với Aspose.Slides?**
-   - Sử dụng tập lệnh Python để tự động hóa các tác vụ phổ biến và hợp lý hóa quy trình làm việc của bạn.
+**Tôi có thể áp dụng nhiều hình ảnh động cho một đoạn văn không?**  
+Có, bạn có thể thêm nhiều hiệu ứng khác nhau theo trình tự trên một phần tử văn bản duy nhất để tăng cường luồng hoạt ảnh.
+
+**Tôi phải xử lý các bài thuyết trình có cấu trúc slide phức tạp như thế nào?**  
+Sử dụng API mạnh mẽ của Aspose.Slides để điều hướng qua các hình dạng và slide lồng nhau theo chương trình.
+
+**Có thể xem trước hình ảnh động trước khi lưu không?**  
+Mặc dù không có bản xem trước trực tiếp, hãy lưu các phiên bản trung gian để kiểm tra trong PowerPoint.
+
+**Phải làm sao nếu bài thuyết trình của tôi quá lớn so với bộ nhớ?**  
+Tối ưu hóa bằng cách xử lý từng phần nhỏ riêng lẻ hoặc điều chỉnh nội dung trang chiếu khi cần.
+
+**Làm thế nào tôi có thể tự động hóa các tác vụ lặp đi lặp lại với Aspose.Slides?**  
+Sử dụng tập lệnh Python để tự động hóa các tác vụ phổ biến và hợp lý hóa quy trình làm việc của bạn.

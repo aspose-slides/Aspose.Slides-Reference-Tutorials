@@ -122,16 +122,22 @@ Aby zapewnić optymalną wydajność:
 Opanowałeś już, jak dodawać, uzyskiwać dostęp i usuwać niestandardowe właściwości dokumentu w programie PowerPoint przy użyciu Aspose.Slides dla Java. Te umiejętności pomogą Ci skutecznie zarządzać metadanymi prezentacji, zwiększając Twoją zdolność do dostarczania dostosowanych treści.
 Następne kroki? Eksperymentuj z integracją tych technik w swoich projektach lub odkryj więcej funkcji Aspose.Slides dla Java. Miłego kodowania!
 ## Sekcja FAQ
-1. **Czy mogę dodać właściwości nie będące ciągami znaków?**
-   - Tak, Aspose.Slides obsługuje różne typy danych, w tym liczby całkowite i ciągi znaków.
-2. **Co się stanie, jeśli właściwość niestandardowa już istnieje?**
-   - Istniejąca właściwość zostanie nadpisana nową, ustawioną wartością.
-3. **Jak radzić sobie z dużymi prezentacjami?**
-   - Optymalizacja poprzez redukcję niepotrzebnych właściwości i efektywne zarządzanie pamięcią.
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji.
-5. **Czy mogę zintegrować to z innymi systemami?**
-   - Tak, właściwości niestandardowe można wykorzystać jako punkty integracji z innymi rozwiązaniami programowymi.
+
+**Czy mogę dodać właściwości nie będące ciągami znaków?**  
+Tak, Aspose.Slides obsługuje różne typy danych, w tym liczby całkowite i ciągi znaków.
+
+**Co się stanie, jeśli właściwość niestandardowa już istnieje?**  
+Istniejąca właściwość zostanie nadpisana nową, ustawioną wartością.
+
+**Jak radzić sobie z dużymi prezentacjami?**  
+Optymalizacja poprzez redukcję niepotrzebnych właściwości i efektywne zarządzanie pamięcią.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji.
+
+**Czy mogę zintegrować to z innymi systemami?**  
+Tak, właściwości niestandardowe można wykorzystać jako punkty integracji z innymi rozwiązaniami programowymi.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)
 - **Pobierać:** [Najnowsza wersja Aspose.Slides](https://releases.aspose.com/slides/java/)

@@ -91,16 +91,22 @@ Teraz wiesz, jak dodawać pionowe i poziome prowadnice rysunkowe w programie Pow
 **Następne kroki:**
 - Wdróż te kroki i obserwuj zmiany w swoich prezentacjach!
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for Python?**
-   - Umożliwia programową manipulację prezentacjami PowerPoint, w tym dodawanie linii pomocniczych do rysowania i modyfikowanie pól tekstowych.
-2. **Jak mogę rozpocząć korzystanie z Aspose.Slides?**
-   - Zainstaluj go za pomocą pip i postępuj zgodnie z instrukcją instalacji zawartą w tym samouczku.
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej, aby uzyskać pełny dostęp do funkcji.
-4. **Czy istnieją jakieś ograniczenia dotyczące prowadnic rysunkowych?**
-   - Konieczne jest precyzyjne obliczenie przesunięć i pozycji.
-5. **Co zrobić, jeśli podczas zapisywania prezentacji wystąpią błędy?**
-   - Sprawdź, czy ścieżki do plików są poprawne, dostępne i czy żadna inna aplikacja nie używa tych plików.
+
+**Do czego służy Aspose.Slides for Python?**  
+Umożliwia programową manipulację prezentacjami PowerPoint, w tym dodawanie linii pomocniczych do rysowania i modyfikowanie pól tekstowych.
+
+**Jak mogę rozpocząć korzystanie z Aspose.Slides?**  
+Zainstaluj go za pomocą pip i postępuj zgodnie z instrukcją instalacji zawartą w tym samouczku.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej, aby uzyskać pełny dostęp do funkcji.
+
+**Czy istnieją jakieś ograniczenia dotyczące prowadnic rysunkowych?**  
+Konieczne jest precyzyjne obliczenie przesunięć i pozycji.
+
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpią błędy?**  
+Sprawdź, czy ścieżki do plików są poprawne, dostępne i czy żadna inna aplikacja nie używa tych plików.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides dla Pythona](https://releases.aspose.com/slides/python-net/)

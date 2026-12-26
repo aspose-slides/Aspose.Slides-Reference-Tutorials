@@ -125,16 +125,21 @@ Vous avez appris à récupérer et afficher des couleurs bichromes efficaces ave
 - Envisagez d’automatiser la création de présentations pour des rapports ou des mises à jour réguliers.
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Slides ?**
-   - Installez via pip et explorez le [documentation](https://reference.aspose.com/slides/python-net/) pour un guide complet.
-2. **Puis-je utiliser des effets de duotone sur tous les types de diapositives ?**
-   - Les effets de duotone s'appliquent aux diapositives avec des images d'arrière-plan définies au format de remplissage d'image.
-3. **Que faire si ma présentation n’affiche pas correctement les couleurs ?**
-   - Assurez-vous que votre fichier de présentation est correctement formaté et prend en charge les fonctionnalités requises.
-4. **Comment prolonger la licence d'essai gratuite ?**
-   - Envisagez d’acheter une licence temporaire ou complète pour une utilisation prolongée.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour l'assistance communautaire et les conseils d'experts.
+
+**Comment démarrer avec Aspose.Slides ?**  
+Installez via pip et explorez le [documentation](https://reference.aspose.com/slides/python-net/) pour un guide complet.
+
+**Puis-je utiliser des effets de duotone sur tous les types de diapositives ?**  
+Les effets de duotone s'appliquent aux diapositives avec des images d'arrière-plan définies au format de remplissage d'image.
+
+**Que faire si ma présentation n’affiche pas correctement les couleurs ?**  
+Assurez-vous que votre fichier de présentation est correctement formaté et prend en charge les fonctionnalités requises.
+
+**Comment prolonger la licence d'essai gratuite ?**  
+Envisagez d’acheter une licence temporaire ou complète pour une utilisation prolongée.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour l'assistance communautaire et les conseils d'experts.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

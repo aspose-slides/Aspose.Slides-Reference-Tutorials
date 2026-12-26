@@ -124,16 +124,20 @@ Java için Aspose.Slides ile metin bölümü koordinatlarını almak otomasyonu 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak yönetmeye yarayan, sunum oluşturmaktan veri çıkarmaya kadar geniş yelpazede özellikler sunan bir kütüphane.
-2. **Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**
-   - Maven veya Gradle kullanarak kütüphaneyi projenize entegre ederek başlayın ve keşfedin [resmi belgeler](https://reference.aspose.com/slides/java/).
-3. **Bu özellik ticari projelerde kullanılabilir mi?**
-   - Evet, satın alınan lisansla ticari olarak kullanılabilir.
-4. **Koordinatları çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın hatalar arasında yanlış şekil veya paragraf dizinleri ve tanımlı koordinatları olmayan bölümlerin işlenmesi yer alır.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose.Slides forumları](https://forum.aspose.com/c/slides/11) Karşılaştığınız herhangi bir zorlukta topluluk ve resmi destek için.
+**Java için Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak yönetmeye yarayan, sunum oluşturmaktan veri çıkarmaya kadar geniş yelpazede özellikler sunan bir kütüphane.
+
+**Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**  
+Maven veya Gradle kullanarak kütüphaneyi projenize entegre ederek başlayın ve keşfedin [resmi belgeler](https://reference.aspose.com/slides/java/).
+
+**Bu özellik ticari projelerde kullanılabilir mi?**  
+Evet, satın alınan lisansla ticari olarak kullanılabilir.
+
+**Koordinatları çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın hatalar arasında yanlış şekil veya paragraf dizinleri ve tanımlı koordinatları olmayan bölümlerin işlenmesi yer alır.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose.Slides forumları](https://forum.aspose.com/c/slides/11) Karşılaştığınız herhangi bir zorlukta topluluk ve resmi destek için.
 
 ## Kaynaklar
 

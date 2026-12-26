@@ -143,20 +143,20 @@ You've learned how to dynamically add and configure columns in PowerPoint text u
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for .NET?**
-   - Use NuGet or the Package Manager as described in the setup section.
+**How do I install Aspose.Slides for .NET?**  
+Use NuGet or the Package Manager as described in the setup section.
 
-2. **Can I add more than three columns of text?**
-   - Yes, adjust `format.ColumnCount` to your desired number of columns.
+**Can I add more than three columns of text?**  
+Yes, adjust `format.ColumnCount` to your desired number of columns.
 
-3. **What if my text overflows within a column?**
-   - Consider adjusting the text size or container dimensions.
+**What if my text overflows within a column?**  
+Consider adjusting the text size or container dimensions.
 
-4. **Is it possible to change column spacing dynamically?**
-   - Absolutely, modify `format.ColumnSpacing` as needed for different layouts.
+**Is it possible to change column spacing dynamically?**  
+Absolutely, modify `format.ColumnSpacing` as needed for different layouts.
 
-5. **Can Aspose.Slides be used in commercial projects?**
-   - Yes, after acquiring a valid license from Aspose.
+**Can Aspose.Slides be used in commercial projects?**  
+Yes, after acquiring a valid license from Aspose.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

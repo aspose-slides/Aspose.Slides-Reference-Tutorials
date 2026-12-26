@@ -195,12 +195,14 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak utworzyć wykres
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od licencji próbnej lub ocenić jej możliwości przed zakupem.
-3. **Jakie inne typy wykresów mogę utworzyć?**
-   - Oprócz wykresów kołowych można tworzyć także wykresy słupkowe, liniowe, punktowe i inne za pomocą Aspose.Slides.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od licencji próbnej lub ocenić jej możliwości przed zakupem.
+
+**Jakie inne typy wykresów mogę utworzyć?**  
+Oprócz wykresów kołowych można tworzyć także wykresy słupkowe, liniowe, punktowe i inne za pomocą Aspose.Slides.
 
 ## Rekomendacje słów kluczowych
 - „Aspose.Slides dla Pythona”

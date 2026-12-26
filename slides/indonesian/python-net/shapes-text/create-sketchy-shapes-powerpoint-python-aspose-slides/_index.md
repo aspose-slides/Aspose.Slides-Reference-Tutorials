@@ -131,16 +131,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat bentuk sketsa 
 Berikutnya, pertimbangkan untuk menjelajahi fungsi lain seperti animasi atau elemen interaktif untuk membuat slide Anda lebih menarik.
 
 ## Bagian FAQ
-1. **Apa tujuan utama penggunaan bentuk sketsa dalam presentasi?**
-   - Untuk menambahkan elemen visual yang unik dan kreatif yang menarik perhatian.
-2. **Bagaimana cara mengubah tipe bentuk dari persegi panjang ke bentuk lain?**
-   - Menggunakan `ShapeType` enumerasi untuk menentukan bentuk yang berbeda seperti `ELLIPSE`Bahasa Indonesia: `STAR`, dll.
-3. **Bisakah saya menerapkan efek sketsa ke kotak teks juga?**
-   - Ya, metode serupa dapat diterapkan pada bentuk atau objek apa pun dalam slide Anda.
-4. **Apakah mungkin untuk menyesuaikan intensitas efek coretan?**
-   - Meskipun kontrol langsung atas intensitas tidak disediakan, bereksperimen dengan ketebalan dan warna garis dapat mencapai hasil yang diinginkan.
-5. **Bagaimana cara mengatasi kesalahan impor untuk Aspose.Slides?**
-   - Pastikan Anda telah menginstal pustaka dengan benar melalui pip dan tidak ada kesalahan ketik dalam kode Anda.
+
+**Apa tujuan utama penggunaan bentuk sketsa dalam presentasi?**  
+Untuk menambahkan elemen visual yang unik dan kreatif yang menarik perhatian.
+
+**Bagaimana cara mengubah tipe bentuk dari persegi panjang ke bentuk lain?**  
+Menggunakan `ShapeType` enumerasi untuk menentukan bentuk yang berbeda seperti `ELLIPSE`Bahasa Indonesia: `STAR`, dll.
+
+**Bisakah saya menerapkan efek sketsa ke kotak teks juga?**  
+Ya, metode serupa dapat diterapkan pada bentuk atau objek apa pun dalam slide Anda.
+
+**Apakah mungkin untuk menyesuaikan intensitas efek coretan?**  
+Meskipun kontrol langsung atas intensitas tidak disediakan, bereksperimen dengan ketebalan dan warna garis dapat mencapai hasil yang diinginkan.
+
+**Bagaimana cara mengatasi kesalahan impor untuk Aspose.Slides?**  
+Pastikan Anda telah menginstal pustaka dengan benar melalui pip dan tidak ada kesalahan ketik dalam kode Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

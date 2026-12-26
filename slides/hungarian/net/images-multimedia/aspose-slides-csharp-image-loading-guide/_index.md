@@ -137,16 +137,20 @@ Próbáld ki ezt a megoldást, és nézd meg, hogyan alakítja át a prezentáci
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**
-   - Kompatibilis a .NET Framework 4.0-s és újabb verzióival.
-2. **Hogyan kezeljem a nagy képfájlokat a prezentációmban?**
-   - A teljesítmény optimalizálása érdekében érdemes a képeket betöltés előtt átméretezni.
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
-4. **Milyen fájlformátumokat támogat az Aspose.Slides a képek betöltéséhez?**
-   - Különböző formátumokat támogat, például JPEG, PNG, BMP és egyebeket.
-5. **Hogyan javíthatom ki a prezentációk mentésekor fellépő hibákat?**
-   - Győződjön meg arról, hogy minden elérési út érvényes, és a könyvtárakra vonatkozó jogosultságok helyesen vannak beállítva.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Kompatibilis a .NET Framework 4.0-s és újabb verzióival.
+
+**Hogyan kezeljem a nagy képfájlokat a prezentációmban?**  
+A teljesítmény optimalizálása érdekében érdemes a képeket betöltés előtt átméretezni.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides a képek betöltéséhez?**  
+Különböző formátumokat támogat, például JPEG, PNG, BMP és egyebeket.
+
+**Hogyan javíthatom ki a prezentációk mentésekor fellépő hibákat?**  
+Győződjön meg arról, hogy minden elérési út érvényes, és a könyvtárakra vonatkozó jogosultságok helyesen vannak beállítva.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

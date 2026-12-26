@@ -140,16 +140,20 @@ Als u verder wilt experimenteren, kunt u overwegen om met verschillende instelli
 
 ## FAQ-sectie
 
-1. **Hoe stel ik meerdere machtigingen in voor een PDF?**
-   - Combineer machtigingen met behulp van de bitgewijze OR-operator, zoals getoond in de tutorial.
-2. **Kan ik het wachtwoord wijzigen nadat ik het heb ingesteld?**
-   - Ja, u kunt opnieuw configureren `PdfOptions` en sla het opnieuw op met een nieuw wachtwoord.
-3. **Wat gebeurt er als ik het presentatieobject niet verwijder?**
-   - Dit kan leiden tot geheugenlekken. Gebruik altijd een try-final-blok voor het opschonen van bronnen.
-4. **Is Aspose.Slides compatibel met alle Java-versies?**
-   - Het is aan te raden om Java 8 of nieuwer te gebruiken, maar controleer de compatibiliteit door de officiële documentatie te raadplegen.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en codevoorbeelden.
+**Hoe stel ik meerdere machtigingen in voor een PDF?**  
+Combineer machtigingen met behulp van de bitgewijze OR-operator, zoals getoond in de tutorial.
+
+**Kan ik het wachtwoord wijzigen nadat ik het heb ingesteld?**  
+Ja, u kunt opnieuw configureren `PdfOptions` en sla het opnieuw op met een nieuw wachtwoord.
+
+**Wat gebeurt er als ik het presentatieobject niet verwijder?**  
+Dit kan leiden tot geheugenlekken. Gebruik altijd een try-final-blok voor het opschonen van bronnen.
+
+**Is Aspose.Slides compatibel met alle Java-versies?**  
+Het is aan te raden om Java 8 of nieuwer te gebruiken, maar controleer de compatibiliteit door de officiële documentatie te raadplegen.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 

@@ -165,16 +165,20 @@ Bereit zur Umsetzung? Probieren Sie es in Ihrem nächsten Projekt aus!
 
 ## FAQ-Bereich
 
-1. **Was sind die Voraussetzungen für die Nutzung von Aspose.Slides?**
-   - Sie benötigen eine .NET-Entwicklungsumgebung und grundlegende Kenntnisse in C#.
-2. **Wie gehe ich mit Fehlern beim Textersetzen um?**
-   - Suchen Sie nach Nullreferenzen und stellen Sie sicher, dass die Dateipfade korrekt sind.
-3. **Funktioniert diese Methode mit allen PowerPoint-Versionen?**
-   - Ja, Aspose.Slides unterstützt verschiedene PowerPoint-Formate.
-4. **Was ist, wenn meine Präsentation mehrere Folien zum Aktualisieren hat?**
-   - Gehen Sie jede Folie mit einem ähnlichen Ansatz wie gezeigt durch.
-5. **Fallen für die Verwendung von Aspose.Slides für .NET Kosten an?**
-   - Es gibt zwar eine kostenlose Testversion, für den vollständigen Zugriff ist jedoch der Kauf einer Lizenz erforderlich.
+**Was sind die Voraussetzungen für die Nutzung von Aspose.Slides?**  
+Sie benötigen eine .NET-Entwicklungsumgebung und grundlegende Kenntnisse in C#.
+
+**Wie gehe ich mit Fehlern beim Textersetzen um?**  
+Suchen Sie nach Nullreferenzen und stellen Sie sicher, dass die Dateipfade korrekt sind.
+
+**Funktioniert diese Methode mit allen PowerPoint-Versionen?**  
+Ja, Aspose.Slides unterstützt verschiedene PowerPoint-Formate.
+
+**Was ist, wenn meine Präsentation mehrere Folien zum Aktualisieren hat?**  
+Gehen Sie jede Folie mit einem ähnlichen Ansatz wie gezeigt durch.
+
+**Fallen für die Verwendung von Aspose.Slides für .NET Kosten an?**  
+Es gibt zwar eine kostenlose Testversion, für den vollständigen Zugriff ist jedoch der Kauf einer Lizenz erforderlich.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

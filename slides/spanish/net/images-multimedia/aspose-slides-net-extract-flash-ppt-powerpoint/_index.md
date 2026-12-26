@@ -141,16 +141,20 @@ En este tutorial, aprendió a extraer objetos Flash de diapositivas de PowerPoin
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca que permite la manipulación programática de presentaciones de PowerPoint, incluidas tareas de extracción y modificación.
-2. **¿Cómo puedo extraer otros tipos de multimedia usando Aspose.Slides?**
-   - Se aplican métodos similares; utilice los nombres de control y propiedades relevantes.
-3. **¿Puedo automatizar este proceso para múltiples diapositivas o archivos?**
-   - Sí, iterando sobre todas las diapositivas y presentaciones de forma programada.
-4. **¿Qué debo hacer si no se encuentra un objeto Flash en mi diapositiva?**
-   - Verifique nuevamente el nombre del objeto Flash y asegúrese de que exista en la diapositiva deseada.
-5. **¿Aspose.Slides se puede utilizar de forma gratuita con fines comerciales?**
-   - Hay una versión de prueba disponible, pero se requiere una licencia para uso comercial.
+**¿Qué es Aspose.Slides?**  
+Una biblioteca que permite la manipulación programática de presentaciones de PowerPoint, incluidas tareas de extracción y modificación.
+
+**¿Cómo puedo extraer otros tipos de multimedia usando Aspose.Slides?**  
+Se aplican métodos similares; utilice los nombres de control y propiedades relevantes.
+
+**¿Puedo automatizar este proceso para múltiples diapositivas o archivos?**  
+Sí, iterando sobre todas las diapositivas y presentaciones de forma programada.
+
+**¿Qué debo hacer si no se encuentra un objeto Flash en mi diapositiva?**  
+Verifique nuevamente el nombre del objeto Flash y asegúrese de que exista en la diapositiva deseada.
+
+**¿Aspose.Slides se puede utilizar de forma gratuita con fines comerciales?**  
+Hay una versión de prueba disponible, pero se requiere una licencia para uso comercial.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

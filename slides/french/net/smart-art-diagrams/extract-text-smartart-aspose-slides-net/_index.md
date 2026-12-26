@@ -132,16 +132,21 @@ Dans ce tutoriel, nous avons exploré comment extraire du texte des nœuds Smart
 Pour améliorer davantage votre application, envisagez d'explorer des fonctionnalités supplémentaires d'Aspose.Slides, telles que la modification des mises en page des diapositives ou la conversion de présentations dans différents formats.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante pour la gestion des fichiers PowerPoint dans les applications .NET.
-2. **Comment obtenir un essai gratuit d'Aspose.Slides ?**
-   - Visitez le site Web d'Aspose et téléchargez le package d'essai pour commencer à l'utiliser immédiatement.
-3. **Puis-je extraire du texte à partir de formes non SmartArt ?**
-   - Oui, mais vous devrez utiliser des méthodes différentes pour ces formes.
-4. **Quelles sont les erreurs courantes lors de l’extraction de texte à partir de nœuds SmartArt ?**
-   - Les problèmes courants incluent les exceptions de référence nulles et les chemins de fichiers incorrects.
-5. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**
-   - Utilisez des techniques efficaces de traitement des données et gérez efficacement la mémoire dans .NET.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante pour la gestion des fichiers PowerPoint dans les applications .NET.
+
+**Comment obtenir un essai gratuit d'Aspose.Slides ?**  
+Visitez le site Web d'Aspose et téléchargez le package d'essai pour commencer à l'utiliser immédiatement.
+
+**Puis-je extraire du texte à partir de formes non SmartArt ?**  
+Oui, mais vous devrez utiliser des méthodes différentes pour ces formes.
+
+**Quelles sont les erreurs courantes lors de l’extraction de texte à partir de nœuds SmartArt ?**  
+Les problèmes courants incluent les exceptions de référence nulles et les chemins de fichiers incorrects.
+
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Slides ?**  
+Utilisez des techniques efficaces de traitement des données et gérez efficacement la mémoire dans .NET.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)

@@ -150,16 +150,21 @@ Hemos explorado cómo Aspose.Slides para Python puede automatizar los ajustes de
 **Próximos pasos**:Intente integrar estas técnicas en sus propios proyectos o explore funcionalidades adicionales dentro de la biblioteca Aspose.Slides.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` en su línea de comando para agregarlo a su entorno.
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con limitaciones. Considere obtener una licencia temporal o completa para tener acceso completo.
-3. **¿Cuáles son los principales beneficios de utilizar marcos de texto con ajuste automático?**
-   - Garantiza presentaciones consistentes y de aspecto profesional al ajustar automáticamente el texto para adaptarse a las formas.
-4. **¿Aspose.Slides es compatible con todas las versiones de PowerPoint?**
-   - Admite lectura y escritura en varios formatos, pero verifique siempre la compatibilidad con las versiones de archivos específicos con las que trabaja.
-5. **¿Cómo puedo optimizar el rendimiento al utilizar archivos grandes?**
-   - Administre los recursos de manera inteligente eliminando los objetos no utilizados y perfilando su código para mejorar la eficiencia.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` en su línea de comando para agregarlo a su entorno.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una licencia temporal o completa para tener acceso completo.
+
+**¿Cuáles son los principales beneficios de utilizar marcos de texto con ajuste automático?**  
+Garantiza presentaciones consistentes y de aspecto profesional al ajustar automáticamente el texto para adaptarse a las formas.
+
+**¿Aspose.Slides es compatible con todas las versiones de PowerPoint?**  
+Admite lectura y escritura en varios formatos, pero verifique siempre la compatibilidad con las versiones de archivos específicos con las que trabaja.
+
+**¿Cómo puedo optimizar el rendimiento al utilizar archivos grandes?**  
+Administre los recursos de manera inteligente eliminando los objetos no utilizados y perfilando su código para mejorar la eficiencia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

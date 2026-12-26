@@ -167,16 +167,20 @@ Siap untuk menerapkannya? Terjunlah dan mulailah mengubah presentasi PowerPoint 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka yang tangguh untuk membuat, memanipulasi, dan mengekspor presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Menggunakan `pip install aspose.slides` pada command prompt atau terminal Anda.
-3. **Bisakah saya menautkan bagan ke beberapa buku kerja?**
-   - Ya, Anda dapat mengatur rentang data yang berbeda untuk setiap bagan yang ditautkan ke berbagai file Excel eksternal.
-4. **Apakah ada batasan jumlah slide yang dapat saya modifikasi?**
-   - Tidak ada batasan yang melekat; itu tergantung pada sumber daya sistem dan pertimbangan kinerja Anda.
-5. **Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.Slides?**
-   - Periksa jenis bentuk, pastikan jalur file akurat, dan lihat dokumentasi resmi untuk pesan kesalahan.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka yang tangguh untuk membuat, memanipulasi, dan mengekspor presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Menggunakan `pip install aspose.slides` pada command prompt atau terminal Anda.
+
+**Bisakah saya menautkan bagan ke beberapa buku kerja?**  
+Ya, Anda dapat mengatur rentang data yang berbeda untuk setiap bagan yang ditautkan ke berbagai file Excel eksternal.
+
+**Apakah ada batasan jumlah slide yang dapat saya modifikasi?**  
+Tidak ada batasan yang melekat; itu tergantung pada sumber daya sistem dan pertimbangan kinerja Anda.
+
+**Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.Slides?**  
+Periksa jenis bentuk, pastikan jalur file akurat, dan lihat dokumentasi resmi untuk pesan kesalahan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

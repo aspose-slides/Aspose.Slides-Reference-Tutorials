@@ -121,16 +121,22 @@ En suivant ce tutoriel, vous avez appris à définir un classeur externe comme s
 - Expérimentez avec différents types de graphiques et configurations de données.
 Nous vous encourageons à essayer d'appliquer ces techniques dans vos projets. Pour approfondir vos connaissances, plongez dans le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) ou explorez leurs forums pour obtenir du soutien communautaire.
 ## Section FAQ
-1. **Comment lier un classeur externe qui se trouve sur un lecteur réseau ?**
-   - Assurez-vous que les autorisations et les chemins appropriés sont définis pour l'accès à partir de votre environnement d'application.
-2. **Puis-je mettre à jour les données du graphique en temps réel ?**
-   - Bien qu'Aspose.Slides ne prenne pas directement en charge les mises à jour en temps réel, des actualisations fréquentes peuvent simuler cet effet.
-3. **Existe-t-il une limite au nombre de classeurs externes que je peux lier ?**
-   - Il n'existe aucune limite inhérente, mais les performances peuvent varier en fonction des capacités de votre système et de la complexité du classeur.
-4. **Comment résoudre le problème si mon graphique n’affiche pas correctement les données ?**
-   - Vérifiez l’exactitude des références de cellule dans votre code par rapport à votre fichier Excel.
-5. **Quels formats sont pris en charge pour les classeurs externes ?**
-   - Aspose.Slides prend principalement en charge `.xlsx` fichiers, mais assurez la compatibilité en fonction des paramètres spécifiques de votre classeur.
+
+**Comment lier un classeur externe qui se trouve sur un lecteur réseau ?**  
+Assurez-vous que les autorisations et les chemins appropriés sont définis pour l'accès à partir de votre environnement d'application.
+
+**Puis-je mettre à jour les données du graphique en temps réel ?**  
+Bien qu'Aspose.Slides ne prenne pas directement en charge les mises à jour en temps réel, des actualisations fréquentes peuvent simuler cet effet.
+
+**Existe-t-il une limite au nombre de classeurs externes que je peux lier ?**  
+Il n'existe aucune limite inhérente, mais les performances peuvent varier en fonction des capacités de votre système et de la complexité du classeur.
+
+**Comment résoudre le problème si mon graphique n’affiche pas correctement les données ?**  
+Vérifiez l’exactitude des références de cellule dans votre code par rapport à votre fichier Excel.
+
+**Quels formats sont pris en charge pour les classeurs externes ?**  
+Aspose.Slides prend principalement en charge `.xlsx` fichiers, mais assurez la compatibilité en fonction des paramètres spécifiques de votre classeur.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/net/)

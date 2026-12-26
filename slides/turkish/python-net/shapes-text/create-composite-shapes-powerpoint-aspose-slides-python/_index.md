@@ -125,16 +125,21 @@ Becerilerinizi daha da geliştirmek için animasyonlar ve geçişler ekleme veya
 **Sonraki Adımlar**Bu tekniği yaklaşan projelerinizden birinde uygulamaya çalışın. Yaratıcı olasılıkları keşfetmek için farklı yol yapılandırmalarını deneyin!
 
 ## SSS Bölümü
-1. **Bileşik özel şekil nedir?**
-   - Bileşik bir şekil, birden fazla geometrik yolu tek bir birleşik formda birleştirerek karmaşık tasarımlara olanak tanır.
-2. **Lisans olmadan Python için Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, temel özellikleri keşfetmek için ücretsiz denemeyle başlayın. Tam işlevsellik için geçici veya kalıcı bir lisans edinmeyi düşünün.
-3. **Şekillerime animasyonları nasıl eklerim?**
-   - Aspose.Slides animasyon API'leri aracılığıyla animasyonları destekler. Ayrıntılar için belgelere bakın.
-4. **Aspose.Slides ile oluşturulan sunumları başka formatlara aktarmak mümkün müdür?**
-   - Evet, Aspose.Slides PDF ve PNG gibi çeşitli formatlara aktarımı destekler.
-5. **Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**
-   - Dizin yolunuzun doğru olduğundan ve belirtilen klasör için yazma izinlerinizin olduğundan emin olun.
+
+**Bileşik özel şekil nedir?**  
+Bileşik bir şekil, birden fazla geometrik yolu tek bir birleşik formda birleştirerek karmaşık tasarımlara olanak tanır.
+
+**Lisans olmadan Python için Aspose.Slides'ı kullanabilir miyim?**  
+Evet, temel özellikleri keşfetmek için ücretsiz denemeyle başlayın. Tam işlevsellik için geçici veya kalıcı bir lisans edinmeyi düşünün.
+
+**Şekillerime animasyonları nasıl eklerim?**  
+Aspose.Slides animasyon API'leri aracılığıyla animasyonları destekler. Ayrıntılar için belgelere bakın.
+
+**Aspose.Slides ile oluşturulan sunumları başka formatlara aktarmak mümkün müdür?**  
+Evet, Aspose.Slides PDF ve PNG gibi çeşitli formatlara aktarımı destekler.
+
+**Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Dizin yolunuzun doğru olduğundan ve belirtilen klasör için yazma izinlerinizin olduğundan emin olun.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

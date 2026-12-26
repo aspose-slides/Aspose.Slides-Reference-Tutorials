@@ -164,20 +164,20 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu uygulama
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Slides'ı kullanarak sunumlarıma nasıl video entegre edebilirim?**
-   - Video içeriğini sorunsuz bir şekilde eklemek ve kırpmak için belirtilen adımları izleyin.
+**Aspose.Slides'ı kullanarak sunumlarıma nasıl video entegre edebilirim?**  
+Video içeriğini sorunsuz bir şekilde eklemek ve kırpmak için belirtilen adımları izleyin.
 
-3. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, .NET, C++, Python ve daha fazlası dahil olmak üzere birden fazla platformu destekler.
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, .NET, C++, Python ve daha fazlası dahil olmak üzere birden fazla platformu destekler.
 
-4. **Video eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya desteklenmeyen formatlar hatalara yol açabilir; bunları her zaman önce kontrol edin.
+**Video eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya desteklenmeyen formatlar hatalara yol açabilir; bunları her zaman önce kontrol edin.
 
-5. **Aspose.Slides ile sunum performansını nasıl optimize edebilirim?**
-   - Sıkıştırılmış video dosyalarını kullanın ve nesneleri doğru şekilde imha ederek belleği verimli bir şekilde yönetin.
+**Aspose.Slides ile sunum performansını nasıl optimize edebilirim?**  
+Sıkıştırılmış video dosyalarını kullanın ve nesneleri doğru şekilde imha ederek belleği verimli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

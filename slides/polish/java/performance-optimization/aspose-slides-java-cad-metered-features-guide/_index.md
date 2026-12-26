@@ -176,20 +176,20 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcjonalności 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides Java?**
-   - Potężna biblioteka do zarządzania prezentacjami i konwersji w aplikacjach Java.
+**Czym jest Aspose.Slides Java?**  
+Potężna biblioteka do zarządzania prezentacjami i konwersji w aplikacjach Java.
 
-2. **Jak skonfigurować bezpłatny okres próbny Aspose.Slides?**
-   - Odwiedź [strona z bezpłatną wersją próbną](https://releases.aspose.com/slides/java/) do pobrania i wypróbowania przed zakupem.
+**Jak skonfigurować bezpłatny okres próbny Aspose.Slides?**  
+Odwiedź [strona z bezpłatną wersją próbną](https://releases.aspose.com/slides/java/) do pobrania i wypróbowania przed zakupem.
 
-3. **Czy mogę używać Aspose.Slides bez licencji w celach testowych?**
-   - Tak, możesz zacząć od bezpłatnej licencji tymczasowej, dostępnej na ich stronie.
+**Czy mogę używać Aspose.Slides bez licencji w celach testowych?**  
+Tak, możesz zacząć od bezpłatnej licencji tymczasowej, dostępnej na ich stronie.
 
-4. **Jakie są korzyści ze stosowania funkcji CAD Metered?**
-   - Umożliwiają one skuteczne śledzenie i zarządzanie wykorzystaniem interfejsu API, zapobiegając nieoczekiwanym kosztom związanym ze zużyciem danych.
+**Jakie są korzyści ze stosowania funkcji CAD Metered?**  
+Umożliwiają one skuteczne śledzenie i zarządzanie wykorzystaniem interfejsu API, zapobiegając nieoczekiwanym kosztom związanym ze zużyciem danych.
 
-5. **Gdzie mogę znaleźć więcej informacji na temat dokumentacji Java dla Aspose.Slides?**
-   - Pełna dokumentacja jest dostępna pod adresem [Aspose.Slides dla Java](https://reference.aspose.com/slides/java/).
+**Gdzie mogę znaleźć więcej informacji na temat dokumentacji Java dla Aspose.Slides?**  
+Pełna dokumentacja jest dostępna pod adresem [Aspose.Slides dla Java](https://reference.aspose.com/slides/java/).
 
 ## Zasoby
 

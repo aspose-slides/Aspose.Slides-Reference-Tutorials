@@ -161,16 +161,21 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint sunumlarına grafik
 **Harekete Geçme Çağrısı:** Bu çözümleri bir sonraki proje sunumunuzda uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Geçici lisans almaya nasıl başlayabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Ücretsiz deneme lisansı talebinde bulunmak için.
-3. **Aspose.Slides grafiklerdeki büyük veri kümelerini işleyebilir mi?**
-   - Evet, ancak performans verimliliği için veri işlemeyi optimize ettiğinizden emin olun.
-4. **Grafiklerime hangi tür şekilleri ekleyebilirim?**
-   - Çizgilerin yanı sıra dikdörtgenler, elipsler ve diğer önceden tanımlanmış şekil türlerini de ekleyebilirsiniz.
-5. **Grafik oluşturmayla ilgili sorunları nasıl giderebilirim?**
-   - Tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun ve kontrol edin. [Aspose forumları](https://forum.aspose.com/c/slides/11) Benzer sorunlar için.
+
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Geçici lisans almaya nasıl başlayabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Ücretsiz deneme lisansı talebinde bulunmak için.
+
+**Aspose.Slides grafiklerdeki büyük veri kümelerini işleyebilir mi?**  
+Evet, ancak performans verimliliği için veri işlemeyi optimize ettiğinizden emin olun.
+
+**Grafiklerime hangi tür şekilleri ekleyebilirim?**  
+Çizgilerin yanı sıra dikdörtgenler, elipsler ve diğer önceden tanımlanmış şekil türlerini de ekleyebilirsiniz.
+
+**Grafik oluşturmayla ilgili sorunları nasıl giderebilirim?**  
+Tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun ve kontrol edin. [Aspose forumları](https://forum.aspose.com/c/slides/11) Benzer sorunlar için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı API referansları için şu adresi ziyaret edin: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/).

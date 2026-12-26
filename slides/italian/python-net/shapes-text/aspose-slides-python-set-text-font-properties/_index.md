@@ -159,16 +159,21 @@ Impostare le proprietà dei font di testo utilizzando Aspose.Slides per Python m
 Sentiti libero di approfondire provando implementazioni più complesse o integrandole con altri sistemi!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una libreria che consente agli sviluppatori di manipolare programmaticamente i file PowerPoint.
-2. **Come faccio a modificare la dimensione del carattere in una casella di testo?**
-   - Utilizzo `portion_format.font_height` per impostare la dimensione desiderata in punti.
-3. **Posso utilizzare font personalizzati non installati sul mio sistema?**
-   - Sì, ma devono essere accessibili tramite Aspose.Slides durante l'esecuzione.
-4. **È possibile applicare stili diversi a più paragrafi?**
-   - Assolutamente, puoi accedere e modificare ogni paragrafo individualmente utilizzando il `paragraphs` collezione.
-5. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Implementare l'elaborazione in batch e gestire le risorse con i gestori di contesto.
+
+**Che cos'è Aspose.Slides per Python?**  
+Una libreria che consente agli sviluppatori di manipolare programmaticamente i file PowerPoint.
+
+**Come faccio a modificare la dimensione del carattere in una casella di testo?**  
+Utilizzo `portion_format.font_height` per impostare la dimensione desiderata in punti.
+
+**Posso utilizzare font personalizzati non installati sul mio sistema?**  
+Sì, ma devono essere accessibili tramite Aspose.Slides durante l'esecuzione.
+
+**È possibile applicare stili diversi a più paragrafi?**  
+Assolutamente, puoi accedere e modificare ogni paragrafo individualmente utilizzando il `paragraphs` collezione.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Implementare l'elaborazione in batch e gestire le risorse con i gestori di contesto.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

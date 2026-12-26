@@ -137,16 +137,21 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/ModifiedSmartArtShape.pptx", SaveForm
 **号召性用语：** 立即开始在您的项目中实施此解决方案，以获得视觉震撼的演示！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 一个强大的库，允许以编程方式操作 PowerPoint 文件，支持编辑内容、格式化幻灯片等各种操作。
-2. **如何更改演示文稿中所有 SmartArt 形状的颜色样式？**
-   - 遍历每个幻灯片和形状，对各个形状应用如上所示的颜色变化。
-3. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。开发期间，请考虑获取临时许可证以获取完整功能。
-4. **如果我的演示文稿包含多张幻灯片怎么办？**
-   - 修改代码以循环遍历所有幻灯片，方法是替换 `get_Item(0)` 和 `presentation.getSlides()` 并迭代该集合。
-5. **如何处理 Aspose.Slides 中的异常？**
-   - 在 Aspose.Slides 操作周围使用 try-catch 块来优雅地处理执行期间可能发生的任何错误。
+
+**什么是 Aspose.Slides？**  
+一个强大的库，允许以编程方式操作 PowerPoint 文件，支持编辑内容、格式化幻灯片等各种操作。
+
+**如何更改演示文稿中所有 SmartArt 形状的颜色样式？**  
+遍历每个幻灯片和形状，对各个形状应用如上所示的颜色变化。
+
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。开发期间，请考虑获取临时许可证以获取完整功能。
+
+**如果我的演示文稿包含多张幻灯片怎么办？**  
+修改代码以循环遍历所有幻灯片，方法是替换 `get_Item(0)` 和 `presentation.getSlides()` 并迭代该集合。
+
+**如何处理 Aspose.Slides 中的异常？**  
+在 Aspose.Slides 操作周围使用 try-catch 块来优雅地处理执行期间可能发生的任何错误。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

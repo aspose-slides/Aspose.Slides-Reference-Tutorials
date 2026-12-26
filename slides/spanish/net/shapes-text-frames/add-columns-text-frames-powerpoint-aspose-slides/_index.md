@@ -109,16 +109,22 @@ Esta guía le ha proporcionado los conocimientos necesarios para mejorar sus pre
 **Próximos pasos:**
 Pruebe estos pasos y experimente con diferentes configuraciones. No olvide consultar la extensa documentación disponible en el sitio web de Aspose para obtener funciones más avanzadas.
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son algunos problemas comunes al agregar columnas?**
-   - Asegúrese de que se acceda correctamente al formato del marco de texto antes de configurar las propiedades de la columna.
-2. **¿Puedo cambiar el ancho de la columna manualmente?**
-   - Actualmente, Aspose.Slides administra automáticamente el ancho de las columnas en función del contenido.
-3. **¿Es posible aplicar diferentes estilos de fuente por columna?**
-   - El estilo de texto se puede aplicar de manera uniforme dentro de una forma; no se admite el estilo de columnas individuales.
-4. **¿Cómo manejo grandes volúmenes de texto en columnas?**
-   - Asegúrese de que el contenedor tenga el tamaño adecuado o divida el texto en secciones más pequeñas.
-5. **¿Puedo convertir archivos de PowerPoint existentes para incluir estas funciones?**
-   - Sí, cargue su archivo y aplique la configuración de la columna como se muestra.
+
+**¿Cuáles son algunos problemas comunes al agregar columnas?**  
+Asegúrese de que se acceda correctamente al formato del marco de texto antes de configurar las propiedades de la columna.
+
+**¿Puedo cambiar el ancho de la columna manualmente?**  
+Actualmente, Aspose.Slides administra automáticamente el ancho de las columnas en función del contenido.
+
+**¿Es posible aplicar diferentes estilos de fuente por columna?**  
+El estilo de texto se puede aplicar de manera uniforme dentro de una forma; no se admite el estilo de columnas individuales.
+
+**¿Cómo manejo grandes volúmenes de texto en columnas?**  
+Asegúrese de que el contenedor tenga el tamaño adecuado o divida el texto en secciones más pequeñas.
+
+**¿Puedo convertir archivos de PowerPoint existentes para incluir estas funciones?**  
+Sí, cargue su archivo y aplique la configuración de la columna como se muestra.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)

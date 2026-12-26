@@ -177,20 +177,20 @@ Dalam panduan ini, kami menjajaki pembuatan tata letak slide kustom dengan Aspos
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk fitur yang diperluas.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk fitur yang diperluas.
 
-3. **Jenis placeholder apa yang dapat saya tambahkan?**
-   - Tempat penampung konten, teks (vertikal), bagan, dan tabel tersedia.
+**Jenis placeholder apa yang dapat saya tambahkan?**  
+Tempat penampung konten, teks (vertikal), bagan, dan tabel tersedia.
 
-4. **Bagaimana cara menyimpan presentasi saya dalam format yang berbeda?**
-   - Menggunakan `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` untuk menentukan format.
+**Bagaimana cara menyimpan presentasi saya dalam format yang berbeda?**  
+Menggunakan `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` untuk menentukan format.
 
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Slides untuk Python?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Slides untuk Python?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

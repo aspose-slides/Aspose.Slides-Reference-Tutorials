@@ -115,16 +115,21 @@ In questo tutorial, hai imparato a personalizzare le legende dei grafici nelle p
 I prossimi passi includono l'esplorazione di altre funzionalità di Aspose.Slides o l'approfondimento delle capacità di visualizzazione dati di Python. Prova a implementare queste tecniche nel tuo prossimo progetto!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per Python?**
-   - È una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
-2. **Come faccio a installare Aspose.Slides per Python?**
-   - Usa pip: `pip install aspose.slides`.
-3. **Posso utilizzarlo su più tipi di grafici?**
-   - Sì, le tecniche di personalizzazione si applicano a vari tipi di grafici disponibili in Aspose.Slides.
-4. **Cosa succede se la personalizzazione della mia legenda non viene visualizzata correttamente?**
-   - Ricontrolla i calcoli delle frazioni e assicurati che nessun parametro superi le dimensioni del grafico.
-5. **Dove posso trovare altre risorse su Aspose.Slides per Python?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e riferimenti API.
+
+**Che cos'è Aspose.Slides per Python?**  
+È una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Usa pip: `pip install aspose.slides`.
+
+**Posso utilizzarlo su più tipi di grafici?**  
+Sì, le tecniche di personalizzazione si applicano a vari tipi di grafici disponibili in Aspose.Slides.
+
+**Cosa succede se la personalizzazione della mia legenda non viene visualizzata correttamente?**  
+Ricontrolla i calcoli delle frazioni e assicurati che nessun parametro superi le dimensioni del grafico.
+
+**Dove posso trovare altre risorse su Aspose.Slides per Python?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 - **Documentazione**: [Riferimento Python per Aspose.Slides](https://reference.aspose.com/slides/python-net/)

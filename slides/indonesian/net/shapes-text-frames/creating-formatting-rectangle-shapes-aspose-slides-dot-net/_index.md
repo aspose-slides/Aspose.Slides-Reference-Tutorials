@@ -107,16 +107,22 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Slides:
 Anda telah mempelajari cara membuat dan memformat bentuk persegi panjang di PowerPoint menggunakan Aspose.Slides for .NET. Tutorial ini mencakup pengaturan lingkungan, penerapan kode, dan penjelajahan aplikasi praktis. Untuk penjelajahan lebih lanjut, pertimbangkan untuk menyelami bentuk yang lebih kompleks atau mengotomatiskan seluruh slide deck dengan pustaka yang hebat ini.
 Cobalah bereksperimen dengan warna dan gaya batas yang berbeda untuk melihat bagaimana mereka dapat meningkatkan presentasi Anda!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka lengkap yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan .NET CLI atau Package Manager seperti yang diuraikan dalam bagian pengaturan di atas.
-3. **Bisakah saya menerapkan bentuk lain menggunakan metode ini?**
-   - Ya, Anda dapat menggunakan kode serupa untuk membuat berbagai bentuk seperti lingkaran dan elips dengan mengubah `ShapeType`.
-4. **Apa saja masalah umum saat memformat bentuk?**
-   - Masalah umum meliputi posisi atau ukuran yang salah karena kesalahan konfigurasi parameter.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan penggunaan sumber daya, kelola memori secara efektif, dan gunakan praktik pengkodean yang efisien seperti yang dibahas di bagian kinerja.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka lengkap yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan .NET CLI atau Package Manager seperti yang diuraikan dalam bagian pengaturan di atas.
+
+**Bisakah saya menerapkan bentuk lain menggunakan metode ini?**  
+Ya, Anda dapat menggunakan kode serupa untuk membuat berbagai bentuk seperti lingkaran dan elips dengan mengubah `ShapeType`.
+
+**Apa saja masalah umum saat memformat bentuk?**  
+Masalah umum meliputi posisi atau ukuran yang salah karena kesalahan konfigurasi parameter.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan penggunaan sumber daya, kelola memori secara efektif, dan gunakan praktik pengkodean yang efisien seperti yang dibahas di bagian kinerja.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides untuk .NET](https://releases.aspose.com/slides/net/)

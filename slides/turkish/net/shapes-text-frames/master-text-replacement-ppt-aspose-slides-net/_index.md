@@ -148,16 +148,20 @@ Bir sonraki adımınız olarak Aspose.Slides'ın daha gelişmiş özelliklerini 
 
 ## SSS Bölümü
 
-1. **Bunu PDF'ler için kullanabilir miyim?**
-   - Evet, Aspose.Slides PDF'ler dahil olmak üzere çeşitli formatları destekler. Belirli yöntemler için belgelere bakın.
-2. **Birden fazla metin değiştirme işlemini nasıl etkili bir şekilde hallederim?**
-   - Toplu işlemeyi kullanın ve arama kriterlerinizi optimize edin.
-3. **Sunumlarım çok büyük olursa ne olur?**
-   - Performans değerlendirmeleri bölümünde tartışıldığı gibi bunları daha küçük parçalara bölmeyi veya bellek kullanımını optimize etmeyi düşünün.
-4. **Bu özellik Aspose.Slides'ın tüm sürümlerinde mevcut mu?**
-   - Sürümünüzle uyumluluğu sağlamak için daima en son belgeleri kontrol edin.
-5. **Geri arama sorunlarını nasıl giderebilirim?**
-   - Uygun şekilde uygulanmasını sağlamak `IFindResultCallback` ve arama kriterlerinizin istenilen metinle eşleştiğini doğrulayın.
+**Bunu PDF'ler için kullanabilir miyim?**  
+Evet, Aspose.Slides PDF'ler dahil olmak üzere çeşitli formatları destekler. Belirli yöntemler için belgelere bakın.
+
+**Birden fazla metin değiştirme işlemini nasıl etkili bir şekilde hallederim?**  
+Toplu işlemeyi kullanın ve arama kriterlerinizi optimize edin.
+
+**Sunumlarım çok büyük olursa ne olur?**  
+Performans değerlendirmeleri bölümünde tartışıldığı gibi bunları daha küçük parçalara bölmeyi veya bellek kullanımını optimize etmeyi düşünün.
+
+**Bu özellik Aspose.Slides'ın tüm sürümlerinde mevcut mu?**  
+Sürümünüzle uyumluluğu sağlamak için daima en son belgeleri kontrol edin.
+
+**Geri arama sorunlarını nasıl giderebilirim?**  
+Uygun şekilde uygulanmasını sağlamak `IFindResultCallback` ve arama kriterlerinizin istenilen metinle eşleştiğini doğrulayın.
 
 ## Kaynaklar
 

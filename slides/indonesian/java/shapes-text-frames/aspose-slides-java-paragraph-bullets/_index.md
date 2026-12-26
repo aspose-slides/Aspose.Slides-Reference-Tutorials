@@ -156,16 +156,21 @@ Menerapkan poin-poin paragraf dengan Aspose.Slides di Java adalah proses mudah y
 Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah menerapkan fitur-fitur ini hari ini dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menyesuaikan simbol poin lebih lanjut di Aspose.Slides?**
-   - Anda dapat mengubah karakter poin, warna, dan ukuran menggunakan metode yang tersedia di kelas ParagraphFormat.
-2. **Bisakah saya menggunakan poin-poin bernomor untuk subdaftar?**
-   - Ya, Anda dapat membuat daftar bernomor bersarang dengan menambahkan paragraf tambahan dengan gaya atau tingkat indentasi yang berbeda.
-3. **Bagaimana jika kinerja presentasi saya menurun seiring waktu?**
-   - Buang objek Presentasi secara berkala dan selalu perbarui pustaka Aspose.Slides Anda untuk kinerja optimal.
-4. **Apakah ada batasan jumlah slide yang dapat saya buat?**
-   - Meskipun Aspose.Slides mendukung sejumlah besar slide, selalu pertimbangkan batasan memori sistem saat bekerja dengan presentasi yang ekstensif.
-5. **Bagaimana cara menangani masalah perizinan?**
-   - Untuk akses sementara selama evaluasi, mintalah lisensi sementara dari situs web Aspose. Pilihan pembelian tersedia untuk penggunaan jangka panjang.
+
+**Bagaimana cara menyesuaikan simbol poin lebih lanjut di Aspose.Slides?**  
+Anda dapat mengubah karakter poin, warna, dan ukuran menggunakan metode yang tersedia di kelas ParagraphFormat.
+
+**Bisakah saya menggunakan poin-poin bernomor untuk subdaftar?**  
+Ya, Anda dapat membuat daftar bernomor bersarang dengan menambahkan paragraf tambahan dengan gaya atau tingkat indentasi yang berbeda.
+
+**Bagaimana jika kinerja presentasi saya menurun seiring waktu?**  
+Buang objek Presentasi secara berkala dan selalu perbarui pustaka Aspose.Slides Anda untuk kinerja optimal.
+
+**Apakah ada batasan jumlah slide yang dapat saya buat?**  
+Meskipun Aspose.Slides mendukung sejumlah besar slide, selalu pertimbangkan batasan memori sistem saat bekerja dengan presentasi yang ekstensif.
+
+**Bagaimana cara menangani masalah perizinan?**  
+Untuk akses sementara selama evaluasi, mintalah lisensi sementara dari situs web Aspose. Pilihan pembelian tersedia untuk penggunaan jangka panjang.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

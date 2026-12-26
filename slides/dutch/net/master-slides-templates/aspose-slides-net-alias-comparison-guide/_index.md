@@ -116,16 +116,21 @@ Je hebt nu onder de knie hoe je aliassen kunt vergelijken `EffectTypes` Met Aspo
 Probeer deze oplossing vandaag nog in uw eigen presentaties!
 
 ## FAQ-sectie
-1. **Hoe weet ik of een EffectType een alias is?**
-   - Raadpleeg de Aspose.Slides-documentatie voor een lijst met aliassen die aan elk van deze aliassen zijn gekoppeld. `EffectType`.
-2. **Kan ik elke versie van .NET gebruiken met Aspose.Slides?**
-   - Ja, maar controleer de specifieke vereisten in de documentatie om compatibiliteit te garanderen.
-3. **Wat moet ik doen als mijn aliasvergelijking niet werkt zoals verwacht?**
-   - Controleer of uw Aspose.Slides-bibliotheek up-to-date is en correct is geconfigureerd.
-4. **Hoe kan ik ondersteuning krijgen voor geavanceerde functies?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor begeleiding van experts.
-5. **Heeft het gebruik van meerdere aliassen invloed op de prestaties?**
-   - Het gebruik van aliassen heeft op zichzelf geen invloed op de prestaties. Optimaliseer echter uw code en resourcebeheer om de efficiëntie te behouden.
+
+**Hoe weet ik of een EffectType een alias is?**  
+Raadpleeg de Aspose.Slides-documentatie voor een lijst met aliassen die aan elk van deze aliassen zijn gekoppeld. `EffectType`.
+
+**Kan ik elke versie van .NET gebruiken met Aspose.Slides?**  
+Ja, maar controleer de specifieke vereisten in de documentatie om compatibiliteit te garanderen.
+
+**Wat moet ik doen als mijn aliasvergelijking niet werkt zoals verwacht?**  
+Controleer of uw Aspose.Slides-bibliotheek up-to-date is en correct is geconfigureerd.
+
+**Hoe kan ik ondersteuning krijgen voor geavanceerde functies?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor begeleiding van experts.
+
+**Heeft het gebruik van meerdere aliassen invloed op de prestaties?**  
+Het gebruik van aliassen heeft op zichzelf geen invloed op de prestaties. Optimaliseer echter uw code en resourcebeheer om de efficiëntie te behouden.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

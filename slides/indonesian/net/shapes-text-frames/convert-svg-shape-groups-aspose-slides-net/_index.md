@@ -128,16 +128,21 @@ Saat menangani presentasi besar atau banyak SVG, pertimbangkan kiat berikut:
 Dengan mengonversi gambar SVG ke dalam kelompok bentuk menggunakan Aspose.Slides untuk .NET, Anda membuka tingkat fleksibilitas baru dalam desain presentasi. Panduan ini menyediakan alat dan pengetahuan yang dibutuhkan untuk mengimplementasikan fitur ini secara efektif. Jelajahi kemungkinan lebih jauh dengan Aspose.Slides dan tingkatkan presentasi Anda lebih jauh lagi!
 
 ## Bagian FAQ (H2)
-1. **Apa itu gambar SVG?**
-   - SVG adalah singkatan dari Scalable Vector Graphics, format yang digunakan untuk gambar berbasis vektor.
-2. **Bisakah saya mengonversi beberapa SVG dalam satu slide?**
-   - Ya, ulangi setiap PictureFrame yang berisi SVG dan terapkan proses konversi.
-3. **Bagaimana cara memastikan bentuk konversi saya tetap berkualitas?**
-   - Aspose.Slides menyimpan data vektor selama konversi, memastikan grafik berkualitas tinggi.
-4. **Apakah ada batasan jumlah grup bentuk dalam sebuah presentasi?**
-   - Tidak ada batasan khusus, tetapi perhatikan dampak kinerja dengan presentasi yang sangat besar.
-5. **Bisakah saya mengembalikan bentuk yang dikonversi kembali ke SVG?**
-   - Konversi kembali memerlukan pembuatan ulang manual, karena fitur ini bersifat satu arah untuk tujuan pengoptimalan.
+
+**Apa itu gambar SVG?**  
+SVG adalah singkatan dari Scalable Vector Graphics, format yang digunakan untuk gambar berbasis vektor.
+
+**Bisakah saya mengonversi beberapa SVG dalam satu slide?**  
+Ya, ulangi setiap PictureFrame yang berisi SVG dan terapkan proses konversi.
+
+**Bagaimana cara memastikan bentuk konversi saya tetap berkualitas?**  
+Aspose.Slides menyimpan data vektor selama konversi, memastikan grafik berkualitas tinggi.
+
+**Apakah ada batasan jumlah grup bentuk dalam sebuah presentasi?**  
+Tidak ada batasan khusus, tetapi perhatikan dampak kinerja dengan presentasi yang sangat besar.
+
+**Bisakah saya mengembalikan bentuk yang dikonversi kembali ke SVG?**  
+Konversi kembali memerlukan pembuatan ulang manual, karena fitur ini bersifat satu arah untuk tujuan pengoptimalan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).

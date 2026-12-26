@@ -146,16 +146,20 @@ Bu teknikleri projelerinizde uygulamanızı ve Aspose.Slides'ın sunduğu diğer
 
 ## SSS Bölümü
 
-1. **Yazı tiplerinin doğru şekilde kaldırıldığından nasıl emin olabilirim?**
-   Yürüttükten sonra gömülü yazı tipleri listesini kontrol ederek kaldırmayı doğrulayın `remove_embedded_font()`.
-2. **Bu yöntem PDF'ler için de kullanılabilir mi?**
-   Evet, Aspose.Slides PDF belgeleri için benzer işlemleri destekler, ancak ek adımlar gerekebilir.
-3. **Font kaldırma işlemi sırasında hatalarla karşılaşırsam ne olur?**
-   Sunum dosyanızın bozulmadığından ve onu değiştirmek için gerekli izinlere sahip olduğunuzdan emin olun.
-4. **Gömebileceğim yazı tipi sayısında bir sınırlama var mı?**
-   Aspose.Slides katı sınırlamalar getirmese de çok fazla yazı tipi eklemek performansı etkileyebilir ve dosya boyutunu artırabilir.
-5. **Yazı tipi oluşturma sorunlarını nasıl giderebilirim?**
-   Aspose.Slides kitaplığındaki güncellemeleri kontrol edin ve özel rehberlik için destek forumlarına başvurun.
+**Yazı tiplerinin doğru şekilde kaldırıldığından nasıl emin olabilirim?**  
+Yürüttükten sonra gömülü yazı tipleri listesini kontrol ederek kaldırmayı doğrulayın `remove_embedded_font()`.
+
+**Bu yöntem PDF'ler için de kullanılabilir mi?**  
+Evet, Aspose.Slides PDF belgeleri için benzer işlemleri destekler, ancak ek adımlar gerekebilir.
+
+**Font kaldırma işlemi sırasında hatalarla karşılaşırsam ne olur?**  
+Sunum dosyanızın bozulmadığından ve onu değiştirmek için gerekli izinlere sahip olduğunuzdan emin olun.
+
+**Gömebileceğim yazı tipi sayısında bir sınırlama var mı?**  
+Aspose.Slides katı sınırlamalar getirmese de çok fazla yazı tipi eklemek performansı etkileyebilir ve dosya boyutunu artırabilir.
+
+**Yazı tipi oluşturma sorunlarını nasıl giderebilirim?**  
+Aspose.Slides kitaplığındaki güncellemeleri kontrol edin ve özel rehberlik için destek forumlarına başvurun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Python .NET Belgeleri](https://reference.aspose.com/slides/python-net/)

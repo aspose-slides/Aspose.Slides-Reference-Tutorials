@@ -152,16 +152,20 @@ Pour les prochaines étapes, envisagez d'explorer les autres fonctionnalités d'
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit et explorer les capacités de la bibliothèque.
-2. **Quels types de graphiques sont pris en charge par Aspose.Slides ?**
-   - Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques à colonnes groupées, à secteurs, en courbes, à barres, etc.
-3. **Comment gérer les exceptions lors de la validation du graphique ?**
-   - Implémentez des blocs try-except autour de la méthode de validation pour détecter et gérer les erreurs avec élégance.
-4. **Est-il possible de personnaliser davantage l’apparence du graphique ?**
-   - Absolument ! Aspose.Slides permet une personnalisation complète des éléments graphiques, tels que les couleurs, les polices et les styles.
-5. **Puis-je exporter des graphiques dans des formats autres que PPTX ?**
-   - Oui, Aspose.Slides prend en charge plusieurs formats de fichiers, notamment PDF, SVG et les fichiers image tels que PNG ou JPEG.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit et explorer les capacités de la bibliothèque.
+
+**Quels types de graphiques sont pris en charge par Aspose.Slides ?**  
+Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques à colonnes groupées, à secteurs, en courbes, à barres, etc.
+
+**Comment gérer les exceptions lors de la validation du graphique ?**  
+Implémentez des blocs try-except autour de la méthode de validation pour détecter et gérer les erreurs avec élégance.
+
+**Est-il possible de personnaliser davantage l’apparence du graphique ?**  
+Absolument ! Aspose.Slides permet une personnalisation complète des éléments graphiques, tels que les couleurs, les polices et les styles.
+
+**Puis-je exporter des graphiques dans des formats autres que PPTX ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats de fichiers, notamment PDF, SVG et les fichiers image tels que PNG ou JPEG.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

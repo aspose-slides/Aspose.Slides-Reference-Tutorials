@@ -123,16 +123,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay h
 
 ## Phần Câu hỏi thường gặp
 
-1. **"Aspose.Slides Python" là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình bằng Python.
-2. **Tôi phải xử lý nhiều slide như thế nào?**
-   - Vòng lặp qua `pres.slides` để truy cập vào từng trang chiếu riêng lẻ.
-3. **Tôi có thể trích xuất giá trị từ tất cả khung văn bản trong bản trình bày không?**
-   - Vâng, lặp lại `pres.slides[].shapes[]` để tiếp cận mọi hình dạng và kiểm tra các thuộc tính của khung văn bản.
-4. **Giá trị hiệu dụng có tác dụng gì?**
-   - Chúng giúp xác định kiểu áp dụng cuối cùng, rất quan trọng để đảm bảo định dạng nhất quán.
-5. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; chức năng đầy đủ yêu cầu phải mua giấy phép hoặc giấy phép tạm thời.
+**"Aspose.Slides Python" là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình bằng Python.
+
+**Tôi phải xử lý nhiều slide như thế nào?**  
+Vòng lặp qua `pres.slides` để truy cập vào từng trang chiếu riêng lẻ.
+
+**Tôi có thể trích xuất giá trị từ tất cả khung văn bản trong bản trình bày không?**  
+Vâng, lặp lại `pres.slides[].shapes[]` để tiếp cận mọi hình dạng và kiểm tra các thuộc tính của khung văn bản.
+
+**Giá trị hiệu dụng có tác dụng gì?**  
+Chúng giúp xác định kiểu áp dụng cuối cùng, rất quan trọng để đảm bảo định dạng nhất quán.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; chức năng đầy đủ yêu cầu phải mua giấy phép hoặc giấy phép tạm thời.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

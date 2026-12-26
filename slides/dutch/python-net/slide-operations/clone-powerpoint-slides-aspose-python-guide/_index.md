@@ -145,16 +145,20 @@ Overweeg om de andere functies van Aspose.Slides te verkennen, zoals het helemaa
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek voor het programmatisch beheren van PowerPoint-bestanden in Python.
-2. **Hoe regel ik licenties voor Aspose.Slides?**
-   - Begin met een gratis proefversie, vraag een tijdelijke licentie aan of koop er een op basis van uw behoeften.
-3. **Kan ik meerdere dia's tegelijk klonen?**
-   - Ja, doorloop de diaverzameling en gebruik `insert_clone` voor elke gewenste dia.
-4. **Wat als mijn gekloonde dia niet op de verwachte positie verschijnt?**
-   - Controleer of u nulgebaseerde indexering gebruikt wanneer u posities opgeeft.
-5. **Is Aspose.Slides compatibel met alle versies van PowerPoint?**
-   - Ja, het ondersteunt een breed scala aan PowerPoint-formaten.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek voor het programmatisch beheren van PowerPoint-bestanden in Python.
+
+**Hoe regel ik licenties voor Aspose.Slides?**  
+Begin met een gratis proefversie, vraag een tijdelijke licentie aan of koop er een op basis van uw behoeften.
+
+**Kan ik meerdere dia's tegelijk klonen?**  
+Ja, doorloop de diaverzameling en gebruik `insert_clone` voor elke gewenste dia.
+
+**Wat als mijn gekloonde dia niet op de verwachte positie verschijnt?**  
+Controleer of u nulgebaseerde indexering gebruikt wanneer u posities opgeeft.
+
+**Is Aspose.Slides compatibel met alle versies van PowerPoint?**  
+Ja, het ondersteunt een breed scala aan PowerPoint-formaten.
 
 ## Bronnen
 

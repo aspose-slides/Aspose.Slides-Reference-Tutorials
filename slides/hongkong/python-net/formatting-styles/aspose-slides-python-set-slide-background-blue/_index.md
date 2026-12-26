@@ -136,20 +136,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/background_solid_out.pptx", slides.export.SaveF
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的庫，用於以程式設計方式建立、修改和轉換 PowerPoint 簡報。
+**什麼是 Aspose.Slides for Python？**  
+一個強大的庫，用於以程式設計方式建立、修改和轉換 PowerPoint 簡報。
 
-2. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將庫新增到您的專案中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將庫新增到您的專案中。
 
-3. **我可以設定純色以外的背景嗎？**
-   - 是的，您可以透過調整填滿類型和屬性來使用漸層或影像。
+**我可以設定純色以外的背景嗎？**  
+是的，您可以透過調整填滿類型和屬性來使用漸層或影像。
 
-4. **如何取得 Aspose.Slides 的授權？**
-   - 申請臨時執照 [這裡](https://purchase.aspose.com/temporary-license/) 用於評估目的。
+**如何取得 Aspose.Slides 的授權？**  
+申請臨時執照 [這裡](https://purchase.aspose.com/temporary-license/) 用於評估目的。
 
-5. **使用 Aspose.Slides 時有哪些常見問題？**
-   - 常見問題包括路徑設定不正確或缺少依賴項，可透過檢查環境設定並確保安裝了所有必要的模組來解決。
+**使用 Aspose.Slides 時有哪些常見問題？**  
+常見問題包括路徑設定不正確或缺少依賴項，可透過檢查環境設定並確保安裝了所有必要的模組來解決。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

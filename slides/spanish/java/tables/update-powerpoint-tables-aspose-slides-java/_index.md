@@ -155,20 +155,20 @@ Siguiendo esta guía, ha aprendido a cargar una presentación de PowerPoint, acc
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo varias tablas en una diapositiva?**
-   - Recorra todas las formas como se muestra, manejando cada tabla según sea necesario.
+**¿Cómo manejo varias tablas en una diapositiva?**  
+Recorra todas las formas como se muestra, manejando cada tabla según sea necesario.
 
-2. **¿Puede Aspose.Slides actualizar gráficos dentro de las presentaciones?**
-   - Sí, Aspose.Slides admite la actualización de datos de gráficos mediante programación.
+**¿Puede Aspose.Slides actualizar gráficos dentro de las presentaciones?**  
+Sí, Aspose.Slides admite la actualización de datos de gráficos mediante programación.
 
-3. **¿Es posible fusionar dos archivos de PowerPoint usando Aspose.Slides?**
-   - ¡Claro! Puedes añadir diapositivas de una presentación a otra.
+**¿Es posible fusionar dos archivos de PowerPoint usando Aspose.Slides?**  
+¡Claro! Puedes añadir diapositivas de una presentación a otra.
 
-4. **¿Qué pasa si encuentro una pérdida de recursos al usar Aspose.Slides?**
-   - Asegúrese de cerrar todo `Presentation` objetos después de su uso llamando al `dispose()` método.
+**¿Qué pasa si encuentro una pérdida de recursos al usar Aspose.Slides?**  
+Asegúrese de cerrar todo `Presentation` objetos después de su uso llamando al `dispose()` método.
 
-5. **¿Dónde puedo encontrar más ejemplos de trabajo con tablas de PowerPoint en Java?**
-   - Echa un vistazo a la [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
+**¿Dónde puedo encontrar más ejemplos de trabajo con tablas de PowerPoint en Java?**  
+Echa un vistazo a la [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
 
 ## Recursos
 

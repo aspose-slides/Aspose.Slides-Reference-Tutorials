@@ -140,16 +140,20 @@ Artık Aspose.Slides .NET ile sunum slayt boyutlarını ayarlama ve PDF dışa a
 
 ## SSS Bölümü
 
-1. **Slaytlarımın A4'e tam olarak sığmasını nasıl sağlarım?**
-   - Kullanmak `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` slayt boyutunu otomatik olarak ayarlamak için.
-2. **Sunumları yüksek çözünürlüklü PDF olarak dışarı aktarabilir miyim?**
-   - Evet, ayarlayarak `SufficientResolution` mülk `PdfOptions`.
-3. **Aspose.Slides for .NET'in ücretsiz deneme sürümü nedir?**
-   - Satın almadan önce özelliklerini değerlendirmenize olanak tanır.
-4. **Aspose.Slides ile büyük dosyaları nasıl etkili bir şekilde yönetebilirim?**
-   - Nesneleri uygun şekilde atın ve aynı anda birden fazla büyük sunumu yüklemekten kaçının.
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı rehberler ve eğitimler için.
+**Slaytlarımın A4'e tam olarak sığmasını nasıl sağlarım?**  
+Kullanmak `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` slayt boyutunu otomatik olarak ayarlamak için.
+
+**Sunumları yüksek çözünürlüklü PDF olarak dışarı aktarabilir miyim?**  
+Evet, ayarlayarak `SufficientResolution` mülk `PdfOptions`.
+
+**Aspose.Slides for .NET'in ücretsiz deneme sürümü nedir?**  
+Satın almadan önce özelliklerini değerlendirmenize olanak tanır.
+
+**Aspose.Slides ile büyük dosyaları nasıl etkili bir şekilde yönetebilirim?**  
+Nesneleri uygun şekilde atın ve aynı anda birden fazla büyük sunumu yüklemekten kaçının.
+
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı rehberler ve eğitimler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları .NET Belgeleri](https://reference.aspose.com/slides/net/)

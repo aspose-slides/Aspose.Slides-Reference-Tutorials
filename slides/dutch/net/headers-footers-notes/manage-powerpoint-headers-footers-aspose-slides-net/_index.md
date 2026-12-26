@@ -162,16 +162,20 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en event
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Het is een .NET-bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar waarmee u de functies kunt testen voordat u een licentie koopt.
-3. **Is het mogelijk om voetteksten alleen op individuele dia's bij te werken?**
-   - Ja, door elke dia afzonderlijk te openen via de `Slide` object en voettekst instellen met behulp van `HeaderFooterManager`.
-4. **Hoe pas ik verschillende kopteksten toe voor verschillende secties in mijn presentatie?**
-   - Maak aparte hoofddia's voor elke sectie en pas de koptekstinstellingen aan.
-5. **Kan Aspose.Slides andere PowerPoint-elementen zoals animaties verwerken?**
-   - Ja, Aspose.Slides biedt uitgebreide ondersteuning voor het beheren van presentaties, inclusief animaties en multimediainhoud.
+**Wat is Aspose.Slides?**  
+Het is een .NET-bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar waarmee u de functies kunt testen voordat u een licentie koopt.
+
+**Is het mogelijk om voetteksten alleen op individuele dia's bij te werken?**  
+Ja, door elke dia afzonderlijk te openen via de `Slide` object en voettekst instellen met behulp van `HeaderFooterManager`.
+
+**Hoe pas ik verschillende kopteksten toe voor verschillende secties in mijn presentatie?**  
+Maak aparte hoofddia's voor elke sectie en pas de koptekstinstellingen aan.
+
+**Kan Aspose.Slides andere PowerPoint-elementen zoals animaties verwerken?**  
+Ja, Aspose.Slides biedt uitgebreide ondersteuning voor het beheren van presentaties, inclusief animaties en multimediainhoud.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

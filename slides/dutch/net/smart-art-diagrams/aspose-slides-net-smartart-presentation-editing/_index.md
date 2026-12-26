@@ -148,16 +148,21 @@ U hebt geleerd hoe u SmartArt in PowerPoint-presentaties kunt bewerken met Aspos
 **Volgende stappen:** Ontdek andere functies van Aspose.Slides voor .NET door hun uitgebreide documentatie te bekijken op [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 
 ## FAQ-sectie
-1. **Kan ik SmartArt in presentaties bewerken zonder licentie?**
-   - U kunt de bibliotheek met beperkingen gebruiken door een gratis proeflicentie te gebruiken.
-2. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Werk optimaal door aan kleinere onderdelen van uw presentatie tegelijk te werken en gooi objecten weg als u ze niet nodig hebt.
-3. **Is Aspose.Slides compatibel met alle PowerPoint-formaten?**
-   - Ja, de meeste populaire formaten worden ondersteund, zoals PPTX, PPTM, etc.
-4. **Kan ik ook andere vormen dan SmartArt bewerken?**
-   - Absoluut! Met Aspose.Slides kun je verschillende vormen manipuleren.
-5. **Wat moet ik doen als ik fouten tegenkom tijdens het verwijderen van een knooppunt?**
-   - Controleer of er onderliggende knooppunten bestaan en hoeveel deze er zijn voordat u ze verwijdert.
+
+**Kan ik SmartArt in presentaties bewerken zonder licentie?**  
+U kunt de bibliotheek met beperkingen gebruiken door een gratis proeflicentie te gebruiken.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Werk optimaal door aan kleinere onderdelen van uw presentatie tegelijk te werken en gooi objecten weg als u ze niet nodig hebt.
+
+**Is Aspose.Slides compatibel met alle PowerPoint-formaten?**  
+Ja, de meeste populaire formaten worden ondersteund, zoals PPTX, PPTM, etc.
+
+**Kan ik ook andere vormen dan SmartArt bewerken?**  
+Absoluut! Met Aspose.Slides kun je verschillende vormen manipuleren.
+
+**Wat moet ik doen als ik fouten tegenkom tijdens het verwijderen van een knooppunt?**  
+Controleer of er onderliggende knooppunten bestaan en hoeveel deze er zijn voordat u ze verwijdert.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/net/)

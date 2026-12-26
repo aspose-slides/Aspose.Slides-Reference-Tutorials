@@ -176,20 +176,20 @@ PowerPoint'te şekillere köprüler eklemeyi Aspose.Slides for Java kullanarak �
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java kullanarak PowerPoint sunumlarıyla programlı olarak çalışmanıza olanak sağlayan bir kütüphanedir.
+**Java için Aspose.Slides nedir?**  
+Java kullanarak PowerPoint sunumlarıyla programlı olarak çalışmanıza olanak sağlayan bir kütüphanedir.
 
-2. **Şekillerdeki metne nasıl köprü eklerim?**
-   - Kullanın `setHyperlinkClick` Otomatik Şekil içindeki metnin bir bölümündeki yöntem.
+**Şekillerdeki metne nasıl köprü eklerim?**  
+Kullanın `setHyperlinkClick` Otomatik Şekil içindeki metnin bir bölümündeki yöntem.
 
-3. **Harici URL'lere bağlantı verebilir miyim?**
-   - Evet, şeklinizin metni için herhangi bir geçerli URL'yi köprü metni hedefi olarak ayarlayabilirsiniz.
+**Harici URL'lere bağlantı verebilir miyim?**  
+Evet, şeklinizin metni için herhangi bir geçerli URL'yi köprü metni hedefi olarak ayarlayabilirsiniz.
 
-4. **Sunumum doğru şekilde kaydedilmezse ne olur?**
-   - Çıktı dizininin erişilebilir ve yazılabilir olduğundan emin olun. Kaydetme işlemi sırasında istisnaları kontrol edin.
+**Sunumum doğru şekilde kaydedilmezse ne olur?**  
+Çıktı dizininin erişilebilir ve yazılabilir olduğundan emin olun. Kaydetme işlemi sırasında istisnaları kontrol edin.
 
-5. **Aspose.Slides lisanslarını nasıl yönetirim?**
-   - Deneme sınırlamaları olmadan tüm özelliklerin kilidini açmak için Aspose'un web sitesi üzerinden geçici veya tam lisans edinin.
+**Aspose.Slides lisanslarını nasıl yönetirim?**  
+Deneme sınırlamaları olmadan tüm özelliklerin kilidini açmak için Aspose'un web sitesi üzerinden geçici veya tam lisans edinin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

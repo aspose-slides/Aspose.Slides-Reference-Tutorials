@@ -124,16 +124,20 @@ La récupération des coordonnées des portions de texte avec Aspose.Slides pour
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque permettant de gérer les fichiers PowerPoint par programmation, offrant une large gamme de fonctionnalités allant de la création de présentations à l'extraction de données.
-2. **Comment démarrer avec Aspose.Slides pour Java ?**
-   - Commencez par intégrer la bibliothèque dans votre projet en utilisant Maven ou Gradle et explorez les [documentation officielle](https://reference.aspose.com/slides/java/).
-3. **Cette fonctionnalité peut-elle être utilisée dans des projets commerciaux ?**
-   - Oui, il peut être utilisé à des fins commerciales avec une licence achetée.
-4. **Quels sont les problèmes courants lors de l’extraction de coordonnées ?**
-   - Les pièges courants incluent des indices de forme ou de paragraphe incorrects et la gestion de parties qui n'ont pas de coordonnées définies.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forums Aspose.Slides](https://forum.aspose.com/c/slides/11) pour un soutien communautaire et officiel sur tous les défis auxquels vous êtes confrontés.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque permettant de gérer les fichiers PowerPoint par programmation, offrant une large gamme de fonctionnalités allant de la création de présentations à l'extraction de données.
+
+**Comment démarrer avec Aspose.Slides pour Java ?**  
+Commencez par intégrer la bibliothèque dans votre projet en utilisant Maven ou Gradle et explorez les [documentation officielle](https://reference.aspose.com/slides/java/).
+
+**Cette fonctionnalité peut-elle être utilisée dans des projets commerciaux ?**  
+Oui, il peut être utilisé à des fins commerciales avec une licence achetée.
+
+**Quels sont les problèmes courants lors de l’extraction de coordonnées ?**  
+Les pièges courants incluent des indices de forme ou de paragraphe incorrects et la gestion de parties qui n'ont pas de coordonnées définies.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forums Aspose.Slides](https://forum.aspose.com/c/slides/11) pour un soutien communautaire et officiel sur tous les défis auxquels vous êtes confrontés.
 
 ## Ressources
 

@@ -146,16 +146,20 @@ Prêt à mettre en œuvre ces techniques dans vos projets ? Essayez-les dès au
 
 ## Section FAQ
 
-1. **Comment puis-je définir différents niveaux d’accès pour mes PDF ?**
-   - Personnaliser le `PdfAccessPermissions` masque de bits pour inclure ou exclure des autorisations spécifiques telles que la copie de contenu ou la modification d'annotations.
-2. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Un essai gratuit est disponible, mais pour une utilisation prolongée, vous aurez besoin d'une licence.
-3. **Puis-je également appliquer ces paramètres aux documents Word ?**
-   - Oui, Aspose fournit également des bibliothèques pour d’autres types de documents comme .NET et Java.
-4. **Quelles sont les limites des autorisations d’accès aux PDF ?**
-   - Les autorisations peuvent être outrepassées par des utilisateurs avertis à l'aide de certains outils ; elles ne doivent pas remplacer un cryptage fort pour les données hautement sensibles.
-5. **Comment résoudre les erreurs lors de l’enregistrement d’un PDF ?**
-   - Vérifiez la configuration de votre licence, assurez-vous que tous les chemins et noms de fichiers sont corrects et vérifiez que vous utilisez la bonne version d'Aspose.Slides.
+**Comment puis-je définir différents niveaux d’accès pour mes PDF ?**  
+Personnaliser le `PdfAccessPermissions` masque de bits pour inclure ou exclure des autorisations spécifiques telles que la copie de contenu ou la modification d'annotations.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Un essai gratuit est disponible, mais pour une utilisation prolongée, vous aurez besoin d'une licence.
+
+**Puis-je également appliquer ces paramètres aux documents Word ?**  
+Oui, Aspose fournit également des bibliothèques pour d’autres types de documents comme .NET et Java.
+
+**Quelles sont les limites des autorisations d’accès aux PDF ?**  
+Les autorisations peuvent être outrepassées par des utilisateurs avertis à l'aide de certains outils ; elles ne doivent pas remplacer un cryptage fort pour les données hautement sensibles.
+
+**Comment résoudre les erreurs lors de l’enregistrement d’un PDF ?**  
+Vérifiez la configuration de votre licence, assurez-vous que tous les chemins et noms de fichiers sont corrects et vérifiez que vous utilisez la bonne version d'Aspose.Slides.
 
 ## Ressources
 - **Documentation**:Pour plus de détails, visitez [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

@@ -128,16 +128,20 @@ A continuación, explora otras funciones de Aspose.Slides para mejorar aún más
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una regla de reserva de fuentes?**
-   - Garantiza que se utilicen fuentes alternativas si caracteres específicos no están disponibles en la fuente principal.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides`.
-3. **¿Puedo utilizar varias fuentes en una sola regla de respaldo?**
-   - Sí, puede especificar varias fuentes separadas por comas.
-4. **¿Qué pasa si mi presentación no se procesa correctamente después de aplicar estas reglas?**
-   - Verifique nuevamente los rangos Unicode y asegúrese de que las fuentes especificadas estén instaladas en el sistema.
-5. **¿Cómo gestionar el rendimiento con presentaciones grandes?**
-   - Optimice el uso de fuentes y administre eficientemente los recursos de memoria.
+**¿Qué es una regla de reserva de fuentes?**  
+Garantiza que se utilicen fuentes alternativas si caracteres específicos no están disponibles en la fuente principal.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides`.
+
+**¿Puedo utilizar varias fuentes en una sola regla de respaldo?**  
+Sí, puede especificar varias fuentes separadas por comas.
+
+**¿Qué pasa si mi presentación no se procesa correctamente después de aplicar estas reglas?**  
+Verifique nuevamente los rangos Unicode y asegúrese de que las fuentes especificadas estén instaladas en el sistema.
+
+**¿Cómo gestionar el rendimiento con presentaciones grandes?**  
+Optimice el uso de fuentes y administre eficientemente los recursos de memoria.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

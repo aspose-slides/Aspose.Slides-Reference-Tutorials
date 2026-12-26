@@ -159,16 +159,20 @@ Nästa steg inkluderar att utforska andra funktioner som Aspose.Slides erbjuder 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora presentationer under konvertering?**
-   - Överväg att justera kvalitetsinställningarna och dela upp bilderna i mindre omgångar om det behövs.
-2. **Kan jag anpassa utseendet på HTML-utdata?**
-   - Ja, formatera din HTML ytterligare med CSS efter den initiala konverteringen.
-3. **Vad händer om min PDF-konvertering är långsam?**
-   - Kontrollera systemets prestanda och överväg att optimera presentationsfilstorleken före konvertering.
-4. **Finns det något sätt att batchbearbeta flera presentationer samtidigt?**
-   - Loopa igenom filer i en katalog och tillämpa samma konverteringslogik för var och en programmatiskt.
-5. **Hur felsöker jag licensproblem med Aspose.Slides?**
-   - Se till att din licensfil är korrekt specificerad och laddad enligt ovan.
+**Hur hanterar jag stora presentationer under konvertering?**  
+Överväg att justera kvalitetsinställningarna och dela upp bilderna i mindre omgångar om det behövs.
+
+**Kan jag anpassa utseendet på HTML-utdata?**  
+Ja, formatera din HTML ytterligare med CSS efter den initiala konverteringen.
+
+**Vad händer om min PDF-konvertering är långsam?**  
+Kontrollera systemets prestanda och överväg att optimera presentationsfilstorleken före konvertering.
+
+**Finns det något sätt att batchbearbeta flera presentationer samtidigt?**  
+Loopa igenom filer i en katalog och tillämpa samma konverteringslogik för var och en programmatiskt.
+
+**Hur felsöker jag licensproblem med Aspose.Slides?**  
+Se till att din licensfil är korrekt specificerad och laddad enligt ovan.
 
 ## Resurser
 - **Dokumentation**Utforska mer på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

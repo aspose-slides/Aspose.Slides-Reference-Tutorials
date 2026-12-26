@@ -172,20 +172,20 @@ Anda telah mempelajari cara memperbarui properti PowerPoint secara efisien mengg
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan meminta lisensi sementara untuk pengujian lanjutan.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan meminta lisensi sementara untuk pengujian lanjutan.
 
-2. **Format file apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai format presentasi termasuk PPTX, ODP, dan banyak lagi.
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format presentasi termasuk PPTX, ODP, dan banyak lagi.
 
-3. **Bagaimana cara menangani kesalahan perizinan dalam kode saya?**
-   - Pastikan berkas lisensi Anda direferensikan dan diinisialisasi dengan benar sebelum menggunakan fitur apa pun di pustaka tersebut.
+**Bagaimana cara menangani kesalahan perizinan dalam kode saya?**  
+Pastikan berkas lisensi Anda direferensikan dan diinisialisasi dengan benar sebelum menggunakan fitur apa pun di pustaka tersebut.
 
-4. **Dapatkah saya menggunakan Aspose.Slides dengan aplikasi .NET lainnya?**
-   - Ya, ini kompatibel dengan berbagai lingkungan .NET seperti .NET Core dan .NET 5/6.
+**Dapatkah saya menggunakan Aspose.Slides dengan aplikasi .NET lainnya?**  
+Ya, ini kompatibel dengan berbagai lingkungan .NET seperti .NET Core dan .NET 5/6.
 
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Slides?**
-   - Kunjungi situs resminya [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Slides?**  
+Kunjungi situs resminya [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi lebih lanjut di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -129,16 +129,21 @@ Wir haben das Hinzufügen und Bearbeiten von Diagrammreihen mit Aspose.Slides .N
 Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Probieren Sie diese Lösung noch heute aus!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um die Funktionen zu erkunden.
-2. **Welche Diagrammtypen unterstützt Aspose.Slides?**
-   - Es unterstützt verschiedene Diagrammtypen, darunter Säulen-, Linien-, Kreisdiagramme und mehr.
-3. **Wie gehe ich mit großen Datensätzen in Diagrammen um?**
-   - Optimieren Sie, indem Sie Daten in Stapeln verarbeiten und eine effiziente Speicherverwaltung sicherstellen.
-4. **Gibt es Unterstützung für negative Werte in Diagrammen?**
-   - Ja, Sie können beim Hinzufügen von Datenpunkten zu Reihen negative Werte einbeziehen.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) und erkunden Sie weitere Tutorials und Beispiele.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um die Funktionen zu erkunden.
+
+**Welche Diagrammtypen unterstützt Aspose.Slides?**  
+Es unterstützt verschiedene Diagrammtypen, darunter Säulen-, Linien-, Kreisdiagramme und mehr.
+
+**Wie gehe ich mit großen Datensätzen in Diagrammen um?**  
+Optimieren Sie, indem Sie Daten in Stapeln verarbeiten und eine effiziente Speicherverwaltung sicherstellen.
+
+**Gibt es Unterstützung für negative Werte in Diagrammen?**  
+Ja, Sie können beim Hinzufügen von Datenpunkten zu Reihen negative Werte einbeziehen.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) und erkunden Sie weitere Tutorials und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides Dokumentation](https://reference.aspose.com/slides/net/)

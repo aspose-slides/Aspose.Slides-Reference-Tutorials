@@ -135,16 +135,21 @@ Jelajahi lebih banyak fitur Aspose.Slides untuk mengotomatiskan dan menyesuaikan
 Siap untuk menerapkannya? Coba terapkan solusinya di proyek Anda berikutnya, dan lihat berapa banyak waktu yang Anda hemat!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides Java digunakan?**
-   - Ini adalah pustaka yang memungkinkan manipulasi terprogram berkas PowerPoint dalam aplikasi Java.
-2. **Bisakah saya mengkloning bentuk dari beberapa slide sekaligus?**
-   - Ya, ulangi slide dan terapkan logika kloning ke setiap bentuk yang diinginkan.
-3. **Apakah saya memerlukan perangkat lunak khusus untuk menjalankan kode Aspose.Slides?**
-   - Anda hanya perlu menyiapkan lingkungan pengembangan Java dengan Maven atau Gradle untuk mengelola dependensi.
-4. **Bagaimana cara memastikan bentuk kloningan saya diposisikan dengan benar?**
-   - Gunakan parameter x dan y di `addClone` Dan `insertClone` metode dengan hati-hati untuk memposisikannya sesuai kebutuhan.
-5. **Apakah Aspose.Slides Java gratis untuk digunakan?**
-   - Tersedia dalam uji coba gratis, tetapi lisensi diperlukan untuk penggunaan komersial jangka panjang.
+
+**Untuk apa Aspose.Slides Java digunakan?**  
+Ini adalah pustaka yang memungkinkan manipulasi terprogram berkas PowerPoint dalam aplikasi Java.
+
+**Bisakah saya mengkloning bentuk dari beberapa slide sekaligus?**  
+Ya, ulangi slide dan terapkan logika kloning ke setiap bentuk yang diinginkan.
+
+**Apakah saya memerlukan perangkat lunak khusus untuk menjalankan kode Aspose.Slides?**  
+Anda hanya perlu menyiapkan lingkungan pengembangan Java dengan Maven atau Gradle untuk mengelola dependensi.
+
+**Bagaimana cara memastikan bentuk kloningan saya diposisikan dengan benar?**  
+Gunakan parameter x dan y di `addClone` Dan `insertClone` metode dengan hati-hati untuk memposisikannya sesuai kebutuhan.
+
+**Apakah Aspose.Slides Java gratis untuk digunakan?**  
+Tersedia dalam uji coba gratis, tetapi lisensi diperlukan untuk penggunaan komersial jangka panjang.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -138,16 +138,20 @@ Redo att skapa dina egna miniatyrbilder av former? Testa att implementera den h�
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en tillfällig licens eller testversion som är tillgänglig på deras [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sida.
-2. **Hur hanterar jag presentationer med flera bilder?**
-   - Loopa igenom `presentation.slides` och tillämpa samma logik på varje bild efter behov.
-3. **Är det möjligt att extrahera bilder från andra filformat?**
-   - Aspose.Slides stöder olika format, inklusive PPT, PPTX och ODP. Anpassa din indatafil därefter.
-4. **Vad händer om min form inte innehåller en bild?**
-   - Se till att målformen är kompatibel med bildextrahering eller modifiera din kod för att hantera sådana fall på ett smidigt sätt.
-5. **Kan jag integrera Aspose.Slides i en webbapplikation?**
-   - Absolut! Aspose.Slides kan integreras i webbapplikationer för dynamisk presentationsbehandling och rendering.
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en tillfällig licens eller testversion som är tillgänglig på deras [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sida.
+
+**Hur hanterar jag presentationer med flera bilder?**  
+Loopa igenom `presentation.slides` och tillämpa samma logik på varje bild efter behov.
+
+**Är det möjligt att extrahera bilder från andra filformat?**  
+Aspose.Slides stöder olika format, inklusive PPT, PPTX och ODP. Anpassa din indatafil därefter.
+
+**Vad händer om min form inte innehåller en bild?**  
+Se till att målformen är kompatibel med bildextrahering eller modifiera din kod för att hantera sådana fall på ett smidigt sätt.
+
+**Kan jag integrera Aspose.Slides i en webbapplikation?**  
+Absolut! Aspose.Slides kan integreras i webbapplikationer för dynamisk presentationsbehandling och rendering.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

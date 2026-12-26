@@ -145,20 +145,20 @@ Considere explorar funciones más avanzadas de Aspose.Slides o integrar esta fun
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son las propiedades de documentos personalizadas?**
-   Las propiedades personalizadas le permiten almacenar datos adicionales dentro de un archivo de presentación.
-   
-2. **¿Cómo puedo enumerar todas las propiedades personalizadas en mi presentación?**
-   Usar `IDocumentProperties` y recorrer su colección con métodos como `GetCustomPropertyName`.
+**¿Qué son las propiedades de documentos personalizadas?**  
+Las propiedades personalizadas le permiten almacenar datos adicionales dentro de un archivo de presentación.
 
-3. **¿Puedo usar Aspose.Slides para .NET en múltiples plataformas?**
-   Sí, es compatible con Windows, Linux y macOS.
+**¿Cómo puedo enumerar todas las propiedades personalizadas en mi presentación?**  
+Usar `IDocumentProperties` y recorrer su colección con métodos como `GetCustomPropertyName`.
 
-4. **¿Existe un costo de rendimiento al utilizar muchas propiedades personalizadas?**
-   Si bien es manejable, el uso excesivo puede afectar el rendimiento; por lo tanto, manténgalos relevantes y concisos.
+**¿Puedo usar Aspose.Slides para .NET en múltiples plataformas?**  
+Sí, es compatible con Windows, Linux y macOS.
 
-5. **¿Qué tipos de datos puedo almacenar en las propiedades de documentos personalizados?**
-   Puede almacenar varios tipos, incluidos números enteros, cadenas, fechas y valores booleanos.
+**¿Existe un costo de rendimiento al utilizar muchas propiedades personalizadas?**  
+Si bien es manejable, el uso excesivo puede afectar el rendimiento; por lo tanto, manténgalos relevantes y concisos.
+
+**¿Qué tipos de datos puedo almacenar en las propiedades de documentos personalizados?**  
+Puede almacenar varios tipos, incluidos números enteros, cadenas, fechas y valores booleanos.
 
 ## Recursos
 

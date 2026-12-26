@@ -146,16 +146,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan menthetünk PowerPoint prez
 **Következő lépések:** Próbáld meg ezeket a megoldásokat egy kisebb projektben megvalósítani, hogy jobban megértsd a hatásukat.
 
 ## GYIK szekció
-1. **Mi a különbség a PDF/A-1a és a PDF/A-1b között?**
-   - A PDF/A-1a az archiválásra összpontosít, biztosítva, hogy a dokumentumok idővel változatlanok maradjanak, míg a PDF/A-1b címkézésen keresztül biztosítja az akadálymentességet.
-2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Ingyenes próbaverziót igényelhet, vagy ideiglenes/teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
-3. **Használhatom ezt a megoldást kötegelt feldolgozásban?**
-   - Igen, automatizálhatja több prezentáció mentését a fájlokon való végighaladással és ezen módszerek alkalmazásával.
-4. **Az Aspose.Slides kompatibilis a .NET összes verziójával?**
-   - Kompatibilis a legtöbb legújabb .NET keretrendszerrel; a kompatibilitási részletekért mindig ellenőrizze a hivatalos dokumentációt.
-5. **Milyen gyakori problémák merülnek fel PDF/A formátumba konvertáláskor?**
-   - Problémák adódhatnak a nem támogatott betűtípusokból vagy a hiányzó metaadatokból; győződjön meg arról, hogy a dokumentumok megfelelően vannak címkézve és konfigurálva.
+
+**Mi a különbség a PDF/A-1a és a PDF/A-1b között?**  
+A PDF/A-1a az archiválásra összpontosít, biztosítva, hogy a dokumentumok idővel változatlanok maradjanak, míg a PDF/A-1b címkézésen keresztül biztosítja az akadálymentességet.
+
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Ingyenes próbaverziót igényelhet, vagy ideiglenes/teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
+
+**Használhatom ezt a megoldást kötegelt feldolgozásban?**  
+Igen, automatizálhatja több prezentáció mentését a fájlokon való végighaladással és ezen módszerek alkalmazásával.
+
+**Az Aspose.Slides kompatibilis a .NET összes verziójával?**  
+Kompatibilis a legtöbb legújabb .NET keretrendszerrel; a kompatibilitási részletekért mindig ellenőrizze a hivatalos dokumentációt.
+
+**Milyen gyakori problémák merülnek fel PDF/A formátumba konvertáláskor?**  
+Problémák adódhatnak a nem támogatott betűtípusokból vagy a hiányzó metaadatokból; győződjön meg arról, hogy a dokumentumok megfelelően vannak címkézve és konfigurálva.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

@@ -165,16 +165,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy bắt đầu thử nghiệm Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường hợp sử dụng chính để truy cập trang chiếu theo chỉ mục là gì?**
-   - Tự động hóa các thao tác trên slide cụ thể và tùy chỉnh điều hướng bài thuyết trình.
-2. **Tôi có thể truy cập các slide theo điều kiện thời gian chạy một cách linh hoạt không?**
-   - Có, bạn có thể xác định slide nào cần truy cập bằng logic có điều kiện trong mã của mình.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi truy cập vào các slide không tồn tại?**
-   - Sử dụng khối try-catch để quản lý `IndexOutOfBoundsException` một cách duyên dáng.
-4. **Có thể sửa đổi một slide sau khi đã truy cập bằng mục lục không?**
-   - Chắc chắn rồi! Khi bạn có đối tượng ISlide, bạn có thể cập nhật nội dung của nó khi cần.
-5. **Một số vấn đề thường gặp khi thiết lập Aspose.Slides cho Java là gì?**
-   - Sự phụ thuộc không chính xác hoặc thiếu giấy phép thường dẫn đến lỗi thời gian chạy.
+**Trường hợp sử dụng chính để truy cập trang chiếu theo chỉ mục là gì?**  
+Tự động hóa các thao tác trên slide cụ thể và tùy chỉnh điều hướng bài thuyết trình.
+
+**Tôi có thể truy cập các slide theo điều kiện thời gian chạy một cách linh hoạt không?**  
+Có, bạn có thể xác định slide nào cần truy cập bằng logic có điều kiện trong mã của mình.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi truy cập vào các slide không tồn tại?**  
+Sử dụng khối try-catch để quản lý `IndexOutOfBoundsException` một cách duyên dáng.
+
+**Có thể sửa đổi một slide sau khi đã truy cập bằng mục lục không?**  
+Chắc chắn rồi! Khi bạn có đối tượng ISlide, bạn có thể cập nhật nội dung của nó khi cần.
+
+**Một số vấn đề thường gặp khi thiết lập Aspose.Slides cho Java là gì?**  
+Sự phụ thuộc không chính xác hoặc thiếu giấy phép thường dẫn đến lỗi thời gian chạy.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -131,16 +131,20 @@ Ao dominar o controle de tinta com o Aspose.Slides para Python, você pode aprim
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que objetos de tinta estejam sempre ocultos nas exportações?**
-   - Definir `pdf_options.ink_options.hide_ink` para `True`.
-2. **Posso usar operações ROP sem mostrar objetos de tinta?**
-   - Não, as operações ROP são aplicáveis somente ao exibir objetos de tinta.
-3. **E se a minha exportação de PDF for lenta ou usar muita memória?**
-   - Otimize seu código manipulando arquivos grandes em segmentos e ajustando as configurações de exportação.
-4. **Há custos de licenciamento para usar os recursos do Aspose.Slides?**
-   - Sim, após um período de teste, você precisará comprar uma licença para ter acesso a todos os recursos.
-5. **Onde posso encontrar mais recursos sobre a integração do Aspose.Slides com o Python?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) e fóruns de suporte.
+**Como posso garantir que objetos de tinta estejam sempre ocultos nas exportações?**  
+Definir `pdf_options.ink_options.hide_ink` para `True`.
+
+**Posso usar operações ROP sem mostrar objetos de tinta?**  
+Não, as operações ROP são aplicáveis somente ao exibir objetos de tinta.
+
+**E se a minha exportação de PDF for lenta ou usar muita memória?**  
+Otimize seu código manipulando arquivos grandes em segmentos e ajustando as configurações de exportação.
+
+**Há custos de licenciamento para usar os recursos do Aspose.Slides?**  
+Sim, após um período de teste, você precisará comprar uma licença para ter acesso a todos os recursos.
+
+**Onde posso encontrar mais recursos sobre a integração do Aspose.Slides com o Python?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) e fóruns de suporte.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Slides](https://reference.aspose.com/slides/python-net/)

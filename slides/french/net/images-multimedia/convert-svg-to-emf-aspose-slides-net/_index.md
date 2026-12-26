@@ -150,16 +150,20 @@ Vous savez maintenant comment convertir des fichiers SVG au format EMF avec Aspo
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, un essai gratuit est disponible. Pour des fonctionnalités étendues et une utilisation commerciale, envisagez l'achat d'une licence.
-2. **Comment gérer efficacement les fichiers SVG volumineux ?**
-   - Envisagez de traiter par morceaux ou d’utiliser le streaming pour gérer efficacement l’utilisation de la mémoire.
-3. **Dans quels formats autres qu'EMF Aspose.Slides peut-il convertir les SVG ?**
-   - Aspose.Slides prend en charge divers formats d'image et de document, notamment les diapositives PNG, JPEG, PDF et PowerPoint.
-4. **Ai-je besoin d’un environnement de développement spécial pour Aspose.Slides ?**
-   - Un IDE compatible .NET comme Visual Studio est requis, mais la bibliothèque fonctionne sur de nombreuses versions .NET.
-5. **Quelle est la meilleure façon de gérer les licences dans les environnements de production ?**
-   - Stockez en toute sécurité vos fichiers de licence et appliquez-les au démarrage de l'application conformément à la documentation d'Aspose.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit est disponible. Pour des fonctionnalités étendues et une utilisation commerciale, envisagez l'achat d'une licence.
+
+**Comment gérer efficacement les fichiers SVG volumineux ?**  
+Envisagez de traiter par morceaux ou d’utiliser le streaming pour gérer efficacement l’utilisation de la mémoire.
+
+**Dans quels formats autres qu'EMF Aspose.Slides peut-il convertir les SVG ?**  
+Aspose.Slides prend en charge divers formats d'image et de document, notamment les diapositives PNG, JPEG, PDF et PowerPoint.
+
+**Ai-je besoin d’un environnement de développement spécial pour Aspose.Slides ?**  
+Un IDE compatible .NET comme Visual Studio est requis, mais la bibliothèque fonctionne sur de nombreuses versions .NET.
+
+**Quelle est la meilleure façon de gérer les licences dans les environnements de production ?**  
+Stockez en toute sécurité vos fichiers de licence et appliquez-les au démarrage de l'application conformément à la documentation d'Aspose.
 
 ## Ressources
 

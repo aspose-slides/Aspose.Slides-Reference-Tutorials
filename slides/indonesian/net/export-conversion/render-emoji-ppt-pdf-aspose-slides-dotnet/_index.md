@@ -131,16 +131,20 @@ Siap untuk mencobanya? Pelajari implementasinya dan lihat bagaimana Anda dapat m
 
 ## Bagian FAQ
 
-1. **Format apa yang dapat saya konversi menggunakan Aspose.Slides untuk .NET?**
-   - Selain PDF, Aspose.Slides mendukung berbagai format termasuk PPTX, XPS, gambar, dan banyak lagi.
-2. **Bisakah saya menggunakan Aspose.Slides di beberapa platform?**
-   - Ya, kompatibel dengan Windows, Linux, dan macOS melalui .NET Core.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan teknik manajemen memori seperti pembuangan objek dan pemrosesan batch.
-4. **Apakah ada batasan dalam merender emoji ke PDF?**
-   - Umumnya tidak; Aspose.Slides secara akurat menampilkan emoji modern di berbagai font dan platform.
-5. **Apa saja masalah umum saat mengonversi file?**
-   - Kesalahan jalur berkas, dependensi yang hilang, atau format berkas yang salah merupakan tantangan umum.
+**Format apa yang dapat saya konversi menggunakan Aspose.Slides untuk .NET?**  
+Selain PDF, Aspose.Slides mendukung berbagai format termasuk PPTX, XPS, gambar, dan banyak lagi.
+
+**Bisakah saya menggunakan Aspose.Slides di beberapa platform?**  
+Ya, kompatibel dengan Windows, Linux, dan macOS melalui .NET Core.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan teknik manajemen memori seperti pembuangan objek dan pemrosesan batch.
+
+**Apakah ada batasan dalam merender emoji ke PDF?**  
+Umumnya tidak; Aspose.Slides secara akurat menampilkan emoji modern di berbagai font dan platform.
+
+**Apa saja masalah umum saat mengonversi file?**  
+Kesalahan jalur berkas, dependensi yang hilang, atau format berkas yang salah merupakan tantangan umum.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

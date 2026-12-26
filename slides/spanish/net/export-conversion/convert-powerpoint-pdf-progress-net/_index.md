@@ -120,16 +120,21 @@ Siguiendo esta guía, ha aprendido a convertir presentaciones de PowerPoint a PD
 Explore más funciones de Aspose.Slides o considere integrar bibliotecas adicionales para ampliar la funcionalidad.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides en Windows?**
-   - Utilice la interfaz de usuario del Administrador de paquetes NuGet o la CLI de .NET como se muestra en la sección de configuración.
-2. **¿Puede esta función gestionar presentaciones grandes de manera eficiente?**
-   - Sí, con una gestión adecuada de recursos y configuraciones de optimización.
-3. **¿Cuáles son algunos problemas comunes durante la conversión?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que los recursos se eliminen adecuadamente para evitar excepciones.
-4. **¿Cómo puedo integrar Aspose.Slides en una aplicación web?**
-   - Utilice el marco .NET Core para incorporar funcionalidades de Aspose en sus proyectos ASP.NET.
-5. **¿A qué otros formatos puede convertir Aspose.Slides además de PDF?**
-   - Admite varios formatos, incluidas imágenes, HTML y más.
+
+**¿Cómo instalo Aspose.Slides en Windows?**  
+Utilice la interfaz de usuario del Administrador de paquetes NuGet o la CLI de .NET como se muestra en la sección de configuración.
+
+**¿Puede esta función gestionar presentaciones grandes de manera eficiente?**  
+Sí, con una gestión adecuada de recursos y configuraciones de optimización.
+
+**¿Cuáles son algunos problemas comunes durante la conversión?**  
+Asegúrese de que las rutas de los archivos sean correctas y que los recursos se eliminen adecuadamente para evitar excepciones.
+
+**¿Cómo puedo integrar Aspose.Slides en una aplicación web?**  
+Utilice el marco .NET Core para incorporar funcionalidades de Aspose en sus proyectos ASP.NET.
+
+**¿A qué otros formatos puede convertir Aspose.Slides además de PDF?**  
+Admite varios formatos, incluidas imágenes, HTML y más.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose Slides .NET](https://reference.aspose.com/slides/net/)

@@ -116,16 +116,21 @@ Teraz wiesz, jak ustawić pozycję osi poziomej wykresu za pomocą Aspose.Slides
 Eksperymentuj z różnymi typami wykresów i konfiguracjami, aby zobaczyć, co najlepiej odpowiada Twoim potrzebom. Rozważ zapoznanie się z innymi funkcjami Aspose.Slides, aby jeszcze bardziej ulepszyć swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Czy mogę ustawić położenie osi na dowolnym typie wykresu?**
-   - Tak, ta funkcja ma zastosowanie do różnych typów wykresów obsługiwanych przez Aspose.Slides.
-2. **Co zrobić, jeśli moje zmiany nie pojawią się w zapisanej prezentacji?**
-   - Upewnij się, że zapisujesz prezentację za pomocą `pres.save()` po wprowadzeniu zmian.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Stosuj efektywne praktyki zarządzania danymi i pozbywaj się obiektów, gdy nie są już potrzebne.
-4. **Czy mogę zintegrować Aspose.Slides z innymi bibliotekami Java?**
-   - Oczywiście, Aspose.Slides można bezproblemowo zintegrować z innymi narzędziami i frameworkami Java.
-5. **Gdzie mogę znaleźć więcej przykładów dostosowywania wykresów?**
-   - Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe instrukcje i dodatkowe przykłady kodu.
+
+**Czy mogę ustawić położenie osi na dowolnym typie wykresu?**  
+Tak, ta funkcja ma zastosowanie do różnych typów wykresów obsługiwanych przez Aspose.Slides.
+
+**Co zrobić, jeśli moje zmiany nie pojawią się w zapisanej prezentacji?**  
+Upewnij się, że zapisujesz prezentację za pomocą `pres.save()` po wprowadzeniu zmian.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Stosuj efektywne praktyki zarządzania danymi i pozbywaj się obiektów, gdy nie są już potrzebne.
+
+**Czy mogę zintegrować Aspose.Slides z innymi bibliotekami Java?**  
+Oczywiście, Aspose.Slides można bezproblemowo zintegrować z innymi narzędziami i frameworkami Java.
+
+**Gdzie mogę znaleźć więcej przykładów dostosowywania wykresów?**  
+Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe instrukcje i dodatkowe przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

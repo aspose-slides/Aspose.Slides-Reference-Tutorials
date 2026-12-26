@@ -199,14 +199,14 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Slides untuk Java?**
-   - Aspose.Slides untuk Java mengotomatiskan pembuatan presentasi, manipulasi, dan tugas pemformatan secara terprogram.
+**Apa kegunaan utama Aspose.Slides untuk Java?**  
+Aspose.Slides untuk Java mengotomatiskan pembuatan presentasi, manipulasi, dan tugas pemformatan secara terprogram.
 
-2. **Bisakah saya membuat direktori secara dinamis dengan kode ini?**
-   - Ya, kode tersebut memeriksa keberadaan direktori dan membuatnya jika perlu, guna memastikan file Anda terorganisir.
+**Bisakah saya membuat direktori secara dinamis dengan kode ini?**  
+Ya, kode tersebut memeriksa keberadaan direktori dan membuatnya jika perlu, guna memastikan file Anda terorganisir.
 
-3. **Bagaimana cara menyesuaikan bentuk di luar persegi panjang?**
-   - Aspose.Slides mendukung berbagai jenis bentuk seperti lingkaran, garis, dan banyak lagi; lihat dokumentasi untuk metode spesifik.
+**Bagaimana cara menyesuaikan bentuk di luar persegi panjang?**  
+Aspose.Slides mendukung berbagai jenis bentuk seperti lingkaran, garis, dan banyak lagi; lihat dokumentasi untuk metode spesifik.
 
-4. **Apakah ada batasan berapa banyak slide yang dapat saya buat dengan pustaka ini?**
-   - Meskipun batasan praktis bergantung pada sumber daya sistem Anda, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.
+**Apakah ada batasan berapa banyak slide yang dapat saya buat dengan pustaka ini?**  
+Meskipun batasan praktis bergantung pada sumber daya sistem Anda, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.

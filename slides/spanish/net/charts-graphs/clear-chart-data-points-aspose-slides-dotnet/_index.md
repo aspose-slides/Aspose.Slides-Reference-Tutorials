@@ -130,16 +130,21 @@ Aprendió a borrar puntos de datos específicos de series de gráficos en PowerP
 ¿Listo para poner en práctica este conocimiento? ¡Intenta implementar la solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo borrar todos los puntos de datos a la vez?**
-   - Sí, usar `chart.ChartData.Series[0].DataPoints.Clear()` para eliminar todos los puntos de datos de una serie.
-2. **¿Es posible modificar varios gráficos dentro de una presentación?**
-   - ¡Por supuesto! Recorre las diapositivas y las colecciones de formas para acceder y modificar cada gráfico.
-3. **¿Cómo manejo las excepciones durante las operaciones con archivos?**
-   - Utilice bloques try-catch para gestionar errores relacionados con el acceso a archivos o formatos no válidos.
-4. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**
-   - Asegúrese de que su entorno de desarrollo sea compatible con .NET Framework 4.5+ y tenga suficiente memoria para presentaciones grandes.
-5. **¿Puedo usar Aspose.Slides en una aplicación web?**
-   - Sí, es totalmente compatible con aplicaciones ASP.NET, lo que permite manipulaciones de presentaciones del lado del servidor.
+
+**¿Puedo borrar todos los puntos de datos a la vez?**  
+Sí, usar `chart.ChartData.Series[0].DataPoints.Clear()` para eliminar todos los puntos de datos de una serie.
+
+**¿Es posible modificar varios gráficos dentro de una presentación?**  
+¡Por supuesto! Recorre las diapositivas y las colecciones de formas para acceder y modificar cada gráfico.
+
+**¿Cómo manejo las excepciones durante las operaciones con archivos?**  
+Utilice bloques try-catch para gestionar errores relacionados con el acceso a archivos o formatos no válidos.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**  
+Asegúrese de que su entorno de desarrollo sea compatible con .NET Framework 4.5+ y tenga suficiente memoria para presentaciones grandes.
+
+**¿Puedo usar Aspose.Slides en una aplicación web?**  
+Sí, es totalmente compatible con aplicaciones ASP.NET, lo que permite manipulaciones de presentaciones del lado del servidor.
 
 ## Recursos
 - **Documentación**:Hay guías completas disponibles en [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

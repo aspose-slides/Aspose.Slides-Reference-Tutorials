@@ -132,16 +132,20 @@ Agora você já sabe como cortar e incorporar vídeos em slides do PowerPoint us
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca que permite manipular apresentações do PowerPoint programaticamente usando Python.
-2. **Como começo a cortar vídeos no Aspose.Slides?**
-   - Instale o Aspose.Slides, configure seu ambiente conforme descrito acima e siga as etapas de implementação fornecidas.
-3. **Posso cortar qualquer parte de um vídeo para minha apresentação?**
-   - Sim, ajustando `trim_from_start` e `trim_from_end`, você pode especificar quais seções incluir na sua apresentação.
-4. **Existem limitações quanto ao tamanho ou formato dos arquivos de vídeo?**
-   - Embora o Aspose.Slides suporte vários formatos de vídeo, fique atento aos recursos do sistema ao lidar com arquivos grandes.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Slides?**
-   - Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca que permite manipular apresentações do PowerPoint programaticamente usando Python.
+
+**Como começo a cortar vídeos no Aspose.Slides?**  
+Instale o Aspose.Slides, configure seu ambiente conforme descrito acima e siga as etapas de implementação fornecidas.
+
+**Posso cortar qualquer parte de um vídeo para minha apresentação?**  
+Sim, ajustando `trim_from_start` e `trim_from_end`, você pode especificar quais seções incluir na sua apresentação.
+
+**Existem limitações quanto ao tamanho ou formato dos arquivos de vídeo?**  
+Embora o Aspose.Slides suporte vários formatos de vídeo, fique atento aos recursos do sistema ao lidar com arquivos grandes.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Slides?**  
+Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
 
 ## Recursos
 

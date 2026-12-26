@@ -125,16 +125,20 @@ Tente incorporar slides adicionais ou integrar esse código em scripts de automa
 
 ## Seção de perguntas frequentes
 
-1. **Como adiciono mais slides?**
-   - Usar `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` para adicionar um novo slide.
-2. **Posso alterar o tipo de formato?**
-   - Sim, substitua `ShapeType.ELLIPSE` com outros tipos como `RECTANGLE`.
-3. **E se meu arquivo de apresentação não estiver salvando?**
-   - Certifique-se de que o caminho do diretório de saída esteja correto e tenha permissões de gravação.
-4. **Como posso personalizar ainda mais as cores de preenchimento?**
-   - Explorar `drawing.Color.FromArgb()` para criar cores personalizadas.
-5. **O Aspose.Slides é gratuito para todos os recursos?**
-   - A versão de teste oferece funcionalidade limitada; a compra de uma licença desbloqueia todos os recursos.
+**Como adiciono mais slides?**  
+Usar `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` para adicionar um novo slide.
+
+**Posso alterar o tipo de formato?**  
+Sim, substitua `ShapeType.ELLIPSE` com outros tipos como `RECTANGLE`.
+
+**E se meu arquivo de apresentação não estiver salvando?**  
+Certifique-se de que o caminho do diretório de saída esteja correto e tenha permissões de gravação.
+
+**Como posso personalizar ainda mais as cores de preenchimento?**  
+Explorar `drawing.Color.FromArgb()` para criar cores personalizadas.
+
+**O Aspose.Slides é gratuito para todos os recursos?**  
+A versão de teste oferece funcionalidade limitada; a compra de uma licença desbloqueia todos os recursos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

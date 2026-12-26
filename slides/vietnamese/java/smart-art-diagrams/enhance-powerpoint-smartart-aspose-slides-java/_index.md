@@ -145,20 +145,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tù
 
 ## Phần Câu hỏi thường gặp
 
-1. **Bố cục tốt nhất cho sơ đồ quy trình là gì?**
-   - Các `BasicProcess` Bố cục lý tưởng cho các quy trình đơn giản.
+**Bố cục tốt nhất cho sơ đồ quy trình là gì?**  
+Các `BasicProcess` Bố cục lý tưởng cho các quy trình đơn giản.
 
-2. **Làm thế nào để đảo ngược hướng SmartArt theo chương trình?**
-   - Sử dụng `setReversed(true)` phương pháp thay đổi hướng.
+**Làm thế nào để đảo ngược hướng SmartArt theo chương trình?**  
+Sử dụng `setReversed(true)` phương pháp thay đổi hướng.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép ngay lập tức không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để thử nghiệm.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép ngay lập tức không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để thử nghiệm.
 
-4. **Tôi có thể tìm thêm ví dụ về thao tác SmartArt ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn và mẫu chi tiết.
+**Tôi có thể tìm thêm ví dụ về thao tác SmartArt ở đâu?**  
+Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn và mẫu chi tiết.
 
-5. **Yêu cầu hệ thống để chạy Aspose.Slides trên Java là gì?**
-   - Đảm bảo JDK 16 trở lên được cài đặt và môi trường của bạn hỗ trợ Maven/Gradle.
+**Yêu cầu hệ thống để chạy Aspose.Slides trên Java là gì?**  
+Đảm bảo JDK 16 trở lên được cài đặt và môi trường của bạn hỗ trợ Maven/Gradle.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

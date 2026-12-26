@@ -128,16 +128,20 @@ Ready to try it out? Start with the code snippets provided and adapt them to sui
 
 ## FAQ Section
 
-1. **How can I change the chart type in Aspose.Slides for .NET?**
-   - Use different `ChartType` enums such as `Bar`, `Pie`, or `Line`.
-2. **What if my presentation fails to save?**
-   - Ensure you have write permissions in your specified directory.
-3. **Can I customize the appearance of the chart?**
-   - Yes, Aspose.Slides allows customization of colors, labels, and more.
-4. **Where can I find more documentation on Aspose.Slides for .NET?**
-   - Visit [Aspose's official documentation](https://reference.aspose.com/slides/net/).
-5. **How do I handle large datasets in charts?**
-   - Break data into smaller series or use data filtering.
+**How can I change the chart type in Aspose.Slides for .NET?**  
+Use different `ChartType` enums such as `Bar`, `Pie`, or `Line`.
+
+**What if my presentation fails to save?**  
+Ensure you have write permissions in your specified directory.
+
+**Can I customize the appearance of the chart?**  
+Yes, Aspose.Slides allows customization of colors, labels, and more.
+
+**Where can I find more documentation on Aspose.Slides for .NET?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/slides/net/).
+
+**How do I handle large datasets in charts?**  
+Break data into smaller series or use data filtering.
 
 ## Resources
 - **Documentation:** [Aspose Slides for .NET Reference](https://reference.aspose.com/slides/net/)

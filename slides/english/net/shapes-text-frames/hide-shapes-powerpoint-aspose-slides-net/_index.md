@@ -145,16 +145,21 @@ By following this guide, you've learned how to hide specific shapes within Power
 We encourage you to implement this solution in your projects. For challenges, refer to the resources below or seek support on the forum.
 
 ## FAQ Section
-1. **What is alternative text?**
-   Alternative text allows assigning a descriptive label to shapes for easier identification and manipulation within code.
-2. **Can I hide shapes with different types of text?**
-   Yes, any string assigned as alternative text can be used for hiding purposes.
-3. **Is there a limit to the number of shapes I can hide?**
-   No inherent limit exists, but performance may vary with larger presentations.
-4. **How do I ensure my application handles large presentations efficiently?**
-   Optimize resource usage by managing memory effectively and updating Aspose.Slides regularly.
-5. **Where can I find additional support if needed?**
-   Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) or consult their comprehensive documentation for further assistance.
+
+**What is alternative text?**  
+Alternative text allows assigning a descriptive label to shapes for easier identification and manipulation within code.
+
+**Can I hide shapes with different types of text?**  
+Yes, any string assigned as alternative text can be used for hiding purposes.
+
+**Is there a limit to the number of shapes I can hide?**  
+No inherent limit exists, but performance may vary with larger presentations.
+
+**How do I ensure my application handles large presentations efficiently?**  
+Optimize resource usage by managing memory effectively and updating Aspose.Slides regularly.
+
+**Where can I find additional support if needed?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) or consult their comprehensive documentation for further assistance.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -180,16 +180,20 @@ Essayez d’implémenter cette solution dans votre prochain projet et voyez la d
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers PowerPoint volumineux ?**
-   - Envisagez d’optimiser le contenu des diapositives avant la conversion ou d’utiliser des techniques de traitement par lots.
-2. **Puis-je convertir des diapositives avec des éléments multimédias ?**
-   - Oui, Aspose.Slides prend en charge le multimédia ; assurez-vous que votre sortie HTML peut les restituer correctement.
-3. **Quelle est la meilleure façon de gérer les licences pour Aspose.Slides ?**
-   - Utilisez des licences temporaires pendant le développement et achetez une licence complète pour les environnements de production.
-4. **Comment résoudre les erreurs de conversion ?**
-   - Vérifiez les journaux d’erreurs, assurez-vous que les chemins d’accès aux fichiers sont corrects et vérifiez que votre environnement répond à toutes les exigences.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+**Comment gérer les fichiers PowerPoint volumineux ?**  
+Envisagez d’optimiser le contenu des diapositives avant la conversion ou d’utiliser des techniques de traitement par lots.
+
+**Puis-je convertir des diapositives avec des éléments multimédias ?**  
+Oui, Aspose.Slides prend en charge le multimédia ; assurez-vous que votre sortie HTML peut les restituer correctement.
+
+**Quelle est la meilleure façon de gérer les licences pour Aspose.Slides ?**  
+Utilisez des licences temporaires pendant le développement et achetez une licence complète pour les environnements de production.
+
+**Comment résoudre les erreurs de conversion ?**  
+Vérifiez les journaux d’erreurs, assurez-vous que les chemins d’accès aux fichiers sont corrects et vérifiez que votre environnement répond à toutes les exigences.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
 ## Ressources
 - Documentation: [Diapositives Aspose .NET Docs](https://reference.aspose.com/slides/net/)

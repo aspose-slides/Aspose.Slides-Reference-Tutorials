@@ -141,16 +141,20 @@ Denemeye hazır mısınız? Çözümü projelerinize uygulayın ve ne kadar zama
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?** 
-   Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde yönetmelerine olanak tanıyan güçlü bir kütüphane.
-2. **Sadece belirli köprü metinlerini mi kaldırabilirim?**
-   Evet, tarafından sağlanan diğer yöntemleri kullanın `HyperlinkQueries` belirli bağlantıları hedeflemek için.
-3. **Aspose.Slides'ın işleyebileceği slayt sayısında bir sınır var mı?**
-   Açık bir sınır olmamakla birlikte, çok büyük sunumlarda performans değişiklik gösterebilir.
-4. **Daha karmaşık sunum düzenlemelerine nasıl başlayabilirim?**
-   Keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve örnekler için.
-5. **Sorun yaşarsam sorularımı nereye sorabilirim?**
-   Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) Topluluk ve geliştiricilerden destek için.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde yönetmelerine olanak tanıyan güçlü bir kütüphane.
+
+**Sadece belirli köprü metinlerini mi kaldırabilirim?**  
+Evet, tarafından sağlanan diğer yöntemleri kullanın `HyperlinkQueries` belirli bağlantıları hedeflemek için.
+
+**Aspose.Slides'ın işleyebileceği slayt sayısında bir sınır var mı?**  
+Açık bir sınır olmamakla birlikte, çok büyük sunumlarda performans değişiklik gösterebilir.
+
+**Daha karmaşık sunum düzenlemelerine nasıl başlayabilirim?**  
+Keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve örnekler için.
+
+**Sorun yaşarsam sorularımı nereye sorabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) Topluluk ve geliştiricilerden destek için.
 
 ## Kaynaklar
 

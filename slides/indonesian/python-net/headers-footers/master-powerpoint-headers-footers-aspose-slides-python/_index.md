@@ -155,20 +155,20 @@ Cobalah menerapkan teknik manajemen header dan footer ini di proyek Anda berikut
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka canggih yang memungkinkan manipulasi berkas PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka canggih yang memungkinkan manipulasi berkas PowerPoint secara terprogram.
 
-2. **Bisakah saya mengelola header dan footer di beberapa slide dengan mudah?**
-   - Ya, dengan menggunakan pengaturan slide catatan utama, Anda dapat menerapkan perubahan ke semua slide secara bersamaan.
+**Bisakah saya mengelola header dan footer di beberapa slide dengan mudah?**  
+Ya, dengan menggunakan pengaturan slide catatan utama, Anda dapat menerapkan perubahan ke semua slide secara bersamaan.
 
-3. **Apakah mungkin untuk mengatur teks khusus untuk setiap slide?**
-   - Tentu saja, setiap manajer header/footer slide memungkinkan penyesuaian yang unik.
+**Apakah mungkin untuk mengatur teks khusus untuk setiap slide?**  
+Tentu saja, setiap manajer header/footer slide memungkinkan penyesuaian yang unik.
 
-4. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan perintah pip: `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan perintah pip: `pip install aspose.slides`.
 
-5. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Anda dapat memulai dengan uji coba gratis, tetapi untuk fitur lengkap, disarankan untuk mendapatkan lisensi.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Anda dapat memulai dengan uji coba gratis, tetapi untuk fitur lengkap, disarankan untuk mendapatkan lisensi.
 
 ## Sumber daya
 

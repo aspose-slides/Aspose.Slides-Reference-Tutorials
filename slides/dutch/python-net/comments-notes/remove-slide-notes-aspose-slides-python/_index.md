@@ -114,16 +114,20 @@ Ontdek in de volgende stappen meer functies van Aspose.Slides of integreer het i
 
 ## FAQ-sectie
 
-1. **Kan ik notities van meerdere dia's tegelijk verwijderen?**
-   - Ja, doorloop alle dia's en pas toe `remove_notes_slide` aan ieder.
-2. **Hoe kan ik grote PowerPoint-bestanden efficiënt verwerken?**
-   - Optimaliseer het geheugengebruik en verdeel taken in kleinere stukken.
-3. **Is er een manier om het verwijderen van notities in meerdere presentaties te automatiseren?**
-   - Automatiseer met Python-scripts die mappen met bestanden in batchmodus verwerken.
-4. **Wat zijn enkele best practices voor het beheren van Aspose.Slides-licenties?**
-   - Vernieuw of update uw licentie regelmatig als u de betaalde versie gebruikt.
-5. **Kan ik wijzigingen ongedaan maken nadat ik notities heb verwijderd?**
-   - Bewaar de originele exemplaren voordat u wijzigingen aanbrengt. Zodra u de wijzigingen hebt opgeslagen, zijn deze permanent.
+**Kan ik notities van meerdere dia's tegelijk verwijderen?**  
+Ja, doorloop alle dia's en pas toe `remove_notes_slide` aan ieder.
+
+**Hoe kan ik grote PowerPoint-bestanden efficiënt verwerken?**  
+Optimaliseer het geheugengebruik en verdeel taken in kleinere stukken.
+
+**Is er een manier om het verwijderen van notities in meerdere presentaties te automatiseren?**  
+Automatiseer met Python-scripts die mappen met bestanden in batchmodus verwerken.
+
+**Wat zijn enkele best practices voor het beheren van Aspose.Slides-licenties?**  
+Vernieuw of update uw licentie regelmatig als u de betaalde versie gebruikt.
+
+**Kan ik wijzigingen ongedaan maken nadat ik notities heb verwijderd?**  
+Bewaar de originele exemplaren voordat u wijzigingen aanbrengt. Zodra u de wijzigingen hebt opgeslagen, zijn deze permanent.
 
 ## Bronnen
 

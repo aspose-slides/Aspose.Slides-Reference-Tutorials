@@ -107,16 +107,21 @@ Most már megtanultad, hogyan hozhatsz létre egyéni méretű miniatűröket az
 Próbálja meg megvalósítani ezt a megoldást egy valós helyzetben, vagy bontsa ki úgy, hogy miniatűröket generáljon a prezentáció összes diájához.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel.
-3. **Hogyan kezeljem a hibákat a miniatűrök létrehozása során?**
-   - Győződjön meg arról, hogy az elérési utak és méretek helyesen vannak beállítva, és ellenőrizze a gyakori problémákat, például a fájlhozzáférési engedélyeket.
-4. **Lehetséges JPEG-től eltérő formátumban előnézeti képeket generálni?**
-   - Az Aspose.Slides több képformátumot is támogat; további részletekért tekintse meg a dokumentációt.
-5. **Automatizálhatom az összes diához tartozó miniatűrök létrehozását?**
-   - Feltétlenül, ismételd át `pres.slides` minden egyes dia feldolgozásához.
+
+**Mi az Aspose.Slides?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel.
+
+**Hogyan kezeljem a hibákat a miniatűrök létrehozása során?**  
+Győződjön meg arról, hogy az elérési utak és méretek helyesen vannak beállítva, és ellenőrizze a gyakori problémákat, például a fájlhozzáférési engedélyeket.
+
+**Lehetséges JPEG-től eltérő formátumban előnézeti képeket generálni?**  
+Az Aspose.Slides több képformátumot is támogat; további részletekért tekintse meg a dokumentációt.
+
+**Automatizálhatom az összes diához tartozó miniatűrök létrehozását?**  
+Feltétlenül, ismételd át `pres.slides` minden egyes dia feldolgozásához.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

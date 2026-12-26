@@ -284,22 +284,20 @@ Sì. Usa Java lato server per generare file PPTX su richiesta e trasmetterli ai 
 **4. Come personalizzo gli stili dei grafici usando Aspose.Slides?**  
 Puoi modificare colori, caratteri, stili di linea e forme dei marcatori direttamente tramite le proprietà `ChartData` e `ChartFormat` dell'oggetto `IChart`.
 
-## Domande frequenti
+**Posso creare altri tipi di grafico oltre ai grafici ad area?**  
+Assolutamente. Aspose.Slides supporta **oltre 50 tipi di grafico**, inclusi Column, Bar, Line, Pie, Radar e Waterfall.
 
-**Q: Posso creare altri tipi di grafico oltre ai grafici ad area?**  
-R: Assolutamente. Aspose.Slides supporta **oltre 50 tipi di grafico**, inclusi Column, Bar, Line, Pie, Radar e Waterfall.
+**È possibile collegare i dati del grafico direttamente da un database?**  
+Sì. Recupera i dati via JDBC o JPA, poi popola le serie del grafico programmaticamente usando l'API `ChartData`.
 
-**Q: È possibile collegare i dati del grafico direttamente da un database?**  
-R: Sì. Recupera i dati via JDBC o JPA, poi popola le serie del grafico programmaticamente usando l'API `ChartData`.
+**Quali versioni di Java sono supportate?**  
+Aspose.Slides for Java funziona con **JDK 8** e versioni successive; gli esempi puntano a **JDK 16** per prestazioni ottimali.
 
-**Q: Quali versioni di Java sono supportate?**  
-R: Aspose.Slides for Java funziona con **JDK 8** e versioni successive; gli esempi puntano a **JDK 16** per prestazioni ottimali.
+**Come posso garantire che il PPTX generato funzioni su versioni più vecchie di PowerPoint?**  
+Salva usando `SaveFormat.Ppt` per compatibilità legacy, oppure utilizza `SaveFormat.Pptx` per suite Office moderne.
 
-**Q: Come posso garantire che il PPTX generato funzioni su versioni più vecchie di PowerPoint?**  
-R: Salva usando `SaveFormat.Ppt` per compatibilità legacy, oppure utilizza `SaveFormat.Pptx` per suite Office moderne.
-
-**Q: Aspose.Slides gestisce la localizzazione delle etichette dei grafici?**  
-R: Sì. Puoi impostare la locale del grafico o fornire manualmente stringhe tradotte per titoli, etichette degli assi e legende dei punti dati.
+**Aspose.Slides gestisce la localizzazione delle etichette dei grafici?**  
+Sì. Puoi impostare la locale del grafico o fornire manualmente stringhe tradotte per titoli, etichette degli assi e legende dei punti dati.
 
 ## Conclusione
 

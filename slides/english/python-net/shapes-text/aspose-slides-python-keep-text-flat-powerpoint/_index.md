@@ -159,16 +159,21 @@ Ready to start? Implement these changes in your next presentation project!
 ## FAQ Section
 
 ### Common Questions:
-1. **What is the 'keep_text_flat' property?**
-   - It determines whether text formatting should be preserved or flattened for simpler display.
-2. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your environment.
-3. **Can I use this feature in batch processing slides?**
-   - Yes, you can automate modifications across multiple presentations with a loop structure.
-4. **What are the licensing options for Aspose.Slides?**
-   - Options include free trials, temporary licenses, and full commercial licenses.
-5. **How do I troubleshoot issues when modifying text frames?**
-   - Check your file paths, ensure proper initialization of objects, and verify shape existence in slides.
+
+**What is the 'keep_text_flat' property?**  
+It determines whether text formatting should be preserved or flattened for simpler display.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your environment.
+
+**Can I use this feature in batch processing slides?**  
+Yes, you can automate modifications across multiple presentations with a loop structure.
+
+**What are the licensing options for Aspose.Slides?**  
+Options include free trials, temporary licenses, and full commercial licenses.
+
+**How do I troubleshoot issues when modifying text frames?**  
+Check your file paths, ensure proper initialization of objects, and verify shape existence in slides.
 
 ## Resources
 - **Documentation:** [Aspose.Slides for Python Documentation](https://reference.aspose.com/slides/python-net/)

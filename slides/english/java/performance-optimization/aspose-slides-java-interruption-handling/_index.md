@@ -147,20 +147,21 @@ Implementing interruption token handling with Aspose.Slides for Java enables rob
 Explore further by experimenting with different interruption scenarios or integrating this feature into larger projects. Consider expanding your knowledge on multithreading in Java to maximize efficiency.
 
 ## FAQ Section
-1. **What is an Interruption Token?**
-   An interruption token helps manage the cancellation of tasks, allowing applications to pause ongoing operations gracefully.
 
-2. **Can I use Aspose.Slides for free?**
-   You can start with a free trial to explore its features before purchasing a license.
+**What is an Interruption Token?**  
+An interruption token helps manage the cancellation of tasks, allowing applications to pause ongoing operations gracefully.
 
-3. **Is interruption handling resource-intensive?**
-   Properly implemented, it's efficient and doesn't add significant overhead to your application.
+**Can I use Aspose.Slides for free?**  
+You can start with a free trial to explore its features before purchasing a license.
 
-4. **Where do I find more information on Aspose.Slides?**
-   Check out the [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/) for detailed guides and API references.
+**Is interruption handling resource-intensive?**  
+Properly implemented, it's efficient and doesn't add significant overhead to your application.
 
-5. **What if my task needs to resume after interruption?**
-   You'll need to design your application logic to handle resumption, storing state before interruption if necessary.
+**Where do I find more information on Aspose.Slides?**  
+Check out the [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/) for detailed guides and API references.
+
+**What if my task needs to resume after interruption?**  
+You'll need to design your application logic to handle resumption, storing state before interruption if necessary.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

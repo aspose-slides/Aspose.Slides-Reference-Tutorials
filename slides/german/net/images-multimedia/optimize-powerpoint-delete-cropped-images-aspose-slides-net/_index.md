@@ -135,16 +135,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET beschnittene Bildbere
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine umfassende Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Dateien in .NET-Anwendungen.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, Sie können eine kostenlose Testversion herunterladen, um die Funktionen zu testen. Die Ausgabedateien enthalten jedoch Wasserzeichen.
-3. **Wie entferne ich ein Wasserzeichen aus meiner Präsentation?**
-   - Kaufen oder erwerben Sie eine temporäre Lizenz zur kommerziellen Nutzung, die Wasserzeichen entfernt.
-4. **Ist Aspose.Slides mit allen Versionen von .NET kompatibel?**
-   - Ja, es werden verschiedene .NET-Versionen unterstützt. Weitere Einzelheiten finden Sie in der offiziellen Dokumentation.
-5. **Was soll ich tun, wenn `DeletePictureCroppedAreas` gibt null zurück?**
-   - Stellen Sie sicher, dass die Form gültig ist `IPictureFrame` und dass abgeschnittene Bereiche entfernt werden müssen.
+**Was ist Aspose.Slides für .NET?**  
+Eine umfassende Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Dateien in .NET-Anwendungen.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, Sie können eine kostenlose Testversion herunterladen, um die Funktionen zu testen. Die Ausgabedateien enthalten jedoch Wasserzeichen.
+
+**Wie entferne ich ein Wasserzeichen aus meiner Präsentation?**  
+Kaufen oder erwerben Sie eine temporäre Lizenz zur kommerziellen Nutzung, die Wasserzeichen entfernt.
+
+**Ist Aspose.Slides mit allen Versionen von .NET kompatibel?**  
+Ja, es werden verschiedene .NET-Versionen unterstützt. Weitere Einzelheiten finden Sie in der offiziellen Dokumentation.
+
+**Was soll ich tun, wenn `DeletePictureCroppedAreas` gibt null zurück?**  
+Stellen Sie sicher, dass die Form gültig ist `IPictureFrame` und dass abgeschnittene Bereiche entfernt werden müssen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

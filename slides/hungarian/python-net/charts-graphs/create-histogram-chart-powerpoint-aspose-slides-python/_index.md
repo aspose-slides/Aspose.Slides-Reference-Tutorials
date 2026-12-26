@@ -148,20 +148,20 @@ Készen állsz fejleszteni prezentációs készségeidet? Próbáld ki ezt a meg
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a parancssorból.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a parancssorból.
 
-2. **Testreszabhatom manuálisan a hisztogram rekeszeit?**
-   - Igen, az adatpontok és a tárolókonfigurációk módosításával a szkriptben.
+**Testreszabhatom manuálisan a hisztogram rekeszeit?**  
+Igen, az adatpontok és a tárolókonfigurációk módosításával a szkriptben.
 
-3. **Lehetséges prezentációkat menteni PPTX-től eltérő formátumban?**
-   - Az Aspose.Slides több exportálási formátumot támogat; tekintse meg a következőt: [dokumentáció](https://reference.aspose.com/slides/python-net/) a részletekért.
+**Lehetséges prezentációkat menteni PPTX-től eltérő formátumban?**  
+Az Aspose.Slides több exportálási formátumot támogat; tekintse meg a következőt: [dokumentáció](https://reference.aspose.com/slides/python-net/) a részletekért.
 
-4. **Mi van, ha hibákba ütközöm a telepítés során?**
-   - Ellenőrizd a Python környezeted és a függőségeid helyes beállítását. Ellenőrizd a hálózati beállításokat a pip telepítésekhez.
+**Mi van, ha hibákba ütközöm a telepítés során?**  
+Ellenőrizd a Python környezeted és a függőségeid helyes beállítását. Ellenőrizd a hálózati beállításokat a pip telepítésekhez.
 
-5. **Hogyan kezeljem a nagy adathalmazokat hisztogramokban?**
-   - Optimalizálja az adatokat a nyomtatás előtt a felesleges pontok szűrésével vagy az adatok lehetőség szerinti összesítésével.
+**Hogyan kezeljem a nagy adathalmazokat hisztogramokban?**  
+Optimalizálja az adatokat a nyomtatás előtt a felesleges pontok szűrésével vagy az adatok lehetőség szerinti összesítésével.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

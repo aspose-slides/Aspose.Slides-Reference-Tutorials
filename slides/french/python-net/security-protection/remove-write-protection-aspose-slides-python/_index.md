@@ -119,20 +119,20 @@ Vous maîtrisez désormais la gestion de la protection en écriture dans les fic
 
 ## Section FAQ
 
-1. **Que faire si mon fichier PowerPoint apparaît toujours comme protégé en écriture après sa suppression ?**
-   - Assurez-vous que vous disposez d’une licence valide et qu’aucune couche de protection supplémentaire n’est appliquée.
-   
-2. **Puis-je utiliser Aspose.Slides pour Python sur plusieurs plates-formes ?**
-   - Oui, il est compatible multiplateforme avec Windows, macOS et Linux.
+**Que faire si mon fichier PowerPoint apparaît toujours comme protégé en écriture après sa suppression ?**  
+Assurez-vous que vous disposez d’une licence valide et qu’aucune couche de protection supplémentaire n’est appliquée.
 
-3. **Comment gérer des présentations volumineuses sans problèmes de performances ?**
-   - Optimisez votre code et envisagez de décomposer les tâches en opérations plus petites.
+**Puis-je utiliser Aspose.Slides pour Python sur plusieurs plates-formes ?**  
+Oui, il est compatible multiplateforme avec Windows, macOS et Linux.
 
-4. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides Python ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des échantillons.
+**Comment gérer des présentations volumineuses sans problèmes de performances ?**  
+Optimisez votre code et envisagez de décomposer les tâches en opérations plus petites.
 
-5. **Que dois-je faire si je rencontre une erreur lors de l'installation ?**
-   - Vérifiez la compatibilité de votre version Python et assurez-vous que toutes les dépendances sont correctement installées.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides Python ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des échantillons.
+
+**Que dois-je faire si je rencontre une erreur lors de l'installation ?**  
+Vérifiez la compatibilité de votre version Python et assurez-vous que toutes les dépendances sont correctement installées.
 
 ## Ressources
 

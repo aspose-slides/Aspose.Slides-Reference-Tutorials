@@ -151,20 +151,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử ngay hô
 
 ## Phần Câu hỏi thường gặp
 
-1. **InterruptionToken trong Aspose.Slides là gì?**
-   - MỘT `InterruptionToken` cho phép bạn kiểm soát luồng thực thi của các tác vụ chạy lâu, cung cấp giải pháp tạm dừng hoặc dừng chúng một cách nhẹ nhàng.
+**InterruptionToken trong Aspose.Slides là gì?**  
+MỘT `InterruptionToken` cho phép bạn kiểm soát luồng thực thi của các tác vụ chạy lâu, cung cấp giải pháp tạm dừng hoặc dừng chúng một cách nhẹ nhàng.
 
-2. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình gián đoạn như thế nào?**
-   - Triển khai các khối try-catch trong logic tác vụ của bạn để quản lý các gián đoạn tiềm ẩn một cách suôn sẻ và giải phóng tài nguyên khi cần.
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình gián đoạn như thế nào?**  
+Triển khai các khối try-catch trong logic tác vụ của bạn để quản lý các gián đoạn tiềm ẩn một cách suôn sẻ và giải phóng tài nguyên khi cần.
 
-3. **InterruptionTokens có thể được sử dụng lại cho nhiều tác vụ khác nhau không?**
-   - Có, mã thông báo có thể được sử dụng lại nhưng hãy đảm bảo chúng được đặt lại chính xác cho mỗi phiên bản tác vụ mới.
+**InterruptionTokens có thể được sử dụng lại cho nhiều tác vụ khác nhau không?**  
+Có, mã thông báo có thể được sử dụng lại nhưng hãy đảm bảo chúng được đặt lại chính xác cho mỗi phiên bản tác vụ mới.
 
-4. **Những hạn chế khi sử dụng InterruptionTokens với Aspose.Slides là gì?**
-   - Mặc dù có hiệu quả cao, nhưng mã thông báo ngắt quãng chủ yếu hoạt động trong môi trường .NET và có thể yêu cầu xử lý bổ sung trong các ứng dụng đa luồng.
+**Những hạn chế khi sử dụng InterruptionTokens với Aspose.Slides là gì?**  
+Mặc dù có hiệu quả cao, nhưng mã thông báo ngắt quãng chủ yếu hoạt động trong môi trường .NET và có thể yêu cầu xử lý bổ sung trong các ứng dụng đa luồng.
 
-5. **Sự gián đoạn cải thiện hiệu suất ứng dụng như thế nào?**
-   - Bằng cách cho phép tạm dừng hoặc dừng hẳn các tác vụ khi cần, sự gián đoạn có thể giải phóng tài nguyên cho các hoạt động khác, do đó cải thiện khả năng phản hồi chung của ứng dụng.
+**Sự gián đoạn cải thiện hiệu suất ứng dụng như thế nào?**  
+Bằng cách cho phép tạm dừng hoặc dừng hẳn các tác vụ khi cần, sự gián đoạn có thể giải phóng tài nguyên cho các hoạt động khác, do đó cải thiện khả năng phản hồi chung của ứng dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

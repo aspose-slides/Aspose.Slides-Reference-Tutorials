@@ -138,16 +138,21 @@ Teraz powinieneś swobodnie wyodrębniać obrazy wykresów i dodawać różne ty
 Poznaj inne funkcje, takie jak przejścia slajdów lub animacje, aby jeszcze bardziej ulepszyć swoje prezentacje. Rozważ zintegrowanie tych funkcjonalności w większej aplikacji do automatycznego generowania raportów.
 
 ## Sekcja FAQ
-1. **Czy mogę wyodrębnić obrazy z wykresów na dowolnym slajdzie?**
-   - Tak, pod warunkiem, że wykres jest dostępny w kodzie za pomocą odpowiednich indeksów.
-2. **Jak wybierać pomiędzy różnymi typami wykresów?**
-   - Dokonaj wyboru w oparciu o potrzeby dotyczące reprezentacji danych — wykresy słupkowe do porównań, wykresy kołowe do proporcji.
-3. **Czy istnieje limit liczby dodawanych wykresów?**
-   - W praktyce ograniczają ją rozmiar pliku prezentacji i wymagania dotyczące wydajności.
-4. **Jak rozwiązywać typowe problemy z wyodrębnianiem wykresów?**
-   - Przed próbą wyodrębnienia upewnij się, że wykres nie jest zablokowany ani chroniony w ustawieniach programu PowerPoint.
-5. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Program dobrze radzi sobie z większością scenariuszy, ale w przypadku bardzo dużych plików warto rozważyć optymalizację poprzez przetwarzanie slajdów indywidualnie.
+
+**Czy mogę wyodrębnić obrazy z wykresów na dowolnym slajdzie?**  
+Tak, pod warunkiem, że wykres jest dostępny w kodzie za pomocą odpowiednich indeksów.
+
+**Jak wybierać pomiędzy różnymi typami wykresów?**  
+Dokonaj wyboru w oparciu o potrzeby dotyczące reprezentacji danych — wykresy słupkowe do porównań, wykresy kołowe do proporcji.
+
+**Czy istnieje limit liczby dodawanych wykresów?**  
+W praktyce ograniczają ją rozmiar pliku prezentacji i wymagania dotyczące wydajności.
+
+**Jak rozwiązywać typowe problemy z wyodrębnianiem wykresów?**  
+Przed próbą wyodrębnienia upewnij się, że wykres nie jest zablokowany ani chroniony w ustawieniach programu PowerPoint.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Program dobrze radzi sobie z większością scenariuszy, ale w przypadku bardzo dużych plików warto rozważyć optymalizację poprzez przetwarzanie slajdów indywidualnie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)

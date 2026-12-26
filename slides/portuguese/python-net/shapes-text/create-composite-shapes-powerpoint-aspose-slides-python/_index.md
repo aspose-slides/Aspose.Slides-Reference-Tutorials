@@ -125,16 +125,21 @@ Para aprimorar ainda mais suas habilidades, explore outros recursos do Aspose.Sl
 **Próximos passos**Experimente implementar esta técnica em um dos seus próximos projetos. Experimente diferentes configurações de caminho para descobrir possibilidades criativas!
 
 ## Seção de perguntas frequentes
-1. **O que é um formato personalizado composto?**
-   - Uma forma composta combina vários caminhos geométricos em uma forma unificada, permitindo designs complexos.
-2. **Posso usar o Aspose.Slides para Python sem uma licença?**
-   - Sim, comece com um teste gratuito para explorar os recursos básicos. Para funcionalidade completa, considere adquirir uma licença temporária ou permanente.
-3. **Como adiciono animações às minhas formas?**
-   - O Aspose.Slides oferece suporte a animações por meio de suas APIs de animação. Consulte a documentação para obter detalhes.
-4. **É possível exportar apresentações criadas com o Aspose.Slides para outros formatos?**
-   - Sim, o Aspose.Slides suporta exportação para vários formatos, como PDF e PNG.
-5. **O que devo fazer se minha apresentação não for salva corretamente?**
-   - Verifique se o caminho do diretório está correto e se você tem permissões de gravação para a pasta especificada.
+
+**O que é um formato personalizado composto?**  
+Uma forma composta combina vários caminhos geométricos em uma forma unificada, permitindo designs complexos.
+
+**Posso usar o Aspose.Slides para Python sem uma licença?**  
+Sim, comece com um teste gratuito para explorar os recursos básicos. Para funcionalidade completa, considere adquirir uma licença temporária ou permanente.
+
+**Como adiciono animações às minhas formas?**  
+O Aspose.Slides oferece suporte a animações por meio de suas APIs de animação. Consulte a documentação para obter detalhes.
+
+**É possível exportar apresentações criadas com o Aspose.Slides para outros formatos?**  
+Sim, o Aspose.Slides suporta exportação para vários formatos, como PDF e PNG.
+
+**O que devo fazer se minha apresentação não for salva corretamente?**  
+Verifique se o caminho do diretório está correto e se você tem permissões de gravação para a pasta especificada.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

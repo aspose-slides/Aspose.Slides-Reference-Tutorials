@@ -143,16 +143,20 @@ Seguendo questo tutorial, hai imparato come impostare una cartella di lavoro est
 
 ## Sezione FAQ
 
-1. **Come faccio ad aggiornare il percorso della cartella di lavoro esterna?**
-   - Modificare la stringa del percorso del file all'interno `set_external_workbook()` per puntare alla nuova posizione del file Excel.
-2. **Cosa succede se il file Excel manca?**
-   - Assicurarsi che il file specificato esista; in caso contrario, Aspose.Slides potrebbe generare un errore durante il tentativo di accesso ai dati.
-3. **Posso collegare più grafici a cartelle di lavoro diverse?**
-   - Sì, ogni grafico può essere collegato a una cartella di lavoro separata utilizzando il suo `set_external_workbook()` metodo.
-4. **È disponibile l'aggiornamento automatico dei dati?**
-   - Attualmente la funzionalità supporta la disattivazione degli aggiornamenti automatici; per le nuove funzionalità, consultare la documentazione di Aspose.Slides per gli aggiornamenti.
-5. **Come posso risolvere i problemi di connessione con i file Excel?**
-   - Verificare i percorsi e le autorizzazioni dei file; assicurarsi che l'ambiente Python possa accedere alla directory in cui è archiviata la cartella di lavoro.
+**Come faccio ad aggiornare il percorso della cartella di lavoro esterna?**  
+Modificare la stringa del percorso del file all'interno `set_external_workbook()` per puntare alla nuova posizione del file Excel.
+
+**Cosa succede se il file Excel manca?**  
+Assicurarsi che il file specificato esista; in caso contrario, Aspose.Slides potrebbe generare un errore durante il tentativo di accesso ai dati.
+
+**Posso collegare più grafici a cartelle di lavoro diverse?**  
+Sì, ogni grafico può essere collegato a una cartella di lavoro separata utilizzando il suo `set_external_workbook()` metodo.
+
+**È disponibile l'aggiornamento automatico dei dati?**  
+Attualmente la funzionalità supporta la disattivazione degli aggiornamenti automatici; per le nuove funzionalità, consultare la documentazione di Aspose.Slides per gli aggiornamenti.
+
+**Come posso risolvere i problemi di connessione con i file Excel?**  
+Verificare i percorsi e le autorizzazioni dei file; assicurarsi che l'ambiente Python possa accedere alla directory in cui è archiviata la cartella di lavoro.
 
 ## Risorse
 

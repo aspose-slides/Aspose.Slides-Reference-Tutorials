@@ -149,16 +149,22 @@ Megtanultad, hogyan manipulálhatod hatékonyan a SmartArt gyermekcsomópontokat
 
 Készen állsz arra, hogy egy lépéssel tovább menj? Próbáld ki ezeket a technikákat a következő prezentációs projektedben!
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   Az Aspose.Slides egy robusztus könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását, kezelését és konvertálását Python használatával.
-2. **Manipulálhatom a SmartArt alakzatokat más programozási nyelvekkel?**
-   Igen, az Aspose.Slides több nyelvet is támogat, beleértve a .NET-et, a Java-t, a C++-t és egyebeket.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   Optimalizálás az egyidejű csomópont-manipulációk korlátozásával és a memória hatékony kezelésével.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**
-   lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek, vagy a teljes licenc megvásárlása.
-5. **Hol találok további forrásokat az Aspose.Slides Pythonhoz való használatáról?**
-   Látogass el a hivatalos dokumentációba és fórumokra, ahol átfogó útmutatókat és közösségi támogatást találsz.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Az Aspose.Slides egy robusztus könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását, kezelését és konvertálását Python használatával.
+
+**Manipulálhatom a SmartArt alakzatokat más programozási nyelvekkel?**  
+Igen, az Aspose.Slides több nyelvet is támogat, beleértve a .NET-et, a Java-t, a C++-t és egyebeket.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálás az egyidejű csomópont-manipulációk korlátozásával és a memória hatékony kezelésével.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**  
+lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek, vagy a teljes licenc megvásárlása.
+
+**Hol találok további forrásokat az Aspose.Slides Pythonhoz való használatáról?**  
+Látogass el a hivatalos dokumentációba és fórumokra, ahol átfogó útmutatókat és közösségi támogatást találsz.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose.Slides kiadások](https://releases.aspose.com/slides/python-net/)

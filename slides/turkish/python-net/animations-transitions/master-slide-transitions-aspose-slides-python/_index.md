@@ -175,20 +175,20 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bu geçişleri b
 
 ## SSS Bölümü
 
-1. **Doğru slayt geçiş türünü nasıl seçerim?**
-   - Sunumunuzun bağlamını göz önünde bulundurun ve içerik tarzınızı tamamlayan bir geçiş seçin.
+**Doğru slayt geçiş türünü nasıl seçerim?**  
+Sunumunuzun bağlamını göz önünde bulundurun ve içerik tarzınızı tamamlayan bir geçiş seçin.
 
-2. **Bir slayda birden fazla geçiş uygulayabilir miyim?**
-   - Evet, tek bir sunum içerisinde farklı efektler için birden fazla geçiş yapılandırabilirsiniz.
+**Bir slayda birden fazla geçiş uygulayabilir miyim?**  
+Evet, tek bir sunum içerisinde farklı efektler için birden fazla geçiş yapılandırabilirsiniz.
 
-3. **Sunum dosyamın yolu yanlışsa ne olur?**
-   - Yolların doğru şekilde belirtildiğinden ve dosyalara betiğinizin çalışma dizininden erişilebildiğinden emin olun.
+**Sunum dosyamın yolu yanlışsa ne olur?**  
+Yolların doğru şekilde belirtildiğinden ve dosyalara betiğinizin çalışma dizininden erişilebildiğinden emin olun.
 
-4. **Çok sayıda slayttan oluşan büyük sunumları nasıl yönetebilirim?**
-   - Daha büyük dosyalarla uğraşırken kaynakları verimli bir şekilde yönetmek için toplu işleme tekniklerini kullanın.
+**Çok sayıda slayttan oluşan büyük sunumları nasıl yönetebilirim?**  
+Daha büyük dosyalarla uğraşırken kaynakları verimli bir şekilde yönetmek için toplu işleme tekniklerini kullanın.
 
-5. **Aspose.Slides'ta geçiş türleri konusunda herhangi bir sınırlama var mı?**
-   - Aspose.Slides geniş bir geçiş yelpazesini destekler, ancak uyumluluk PowerPoint sürümlerine göre değişebilir.
+**Aspose.Slides'ta geçiş türleri konusunda herhangi bir sınırlama var mı?**  
+Aspose.Slides geniş bir geçiş yelpazesini destekler, ancak uyumluluk PowerPoint sürümlerine göre değişebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

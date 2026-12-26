@@ -127,20 +127,20 @@ Dans ce tutoriel, vous avez appris à créer et valider une mise en page de grap
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` dans votre terminal.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` dans votre terminal.
 
-2. **Puis-je utiliser une version d’essai gratuite à des fins commerciales ?**
-   - L'essai gratuit convient à l'évaluation mais nécessite une licence pour les environnements de production.
+**Puis-je utiliser une version d’essai gratuite à des fins commerciales ?**  
+L'essai gratuit convient à l'évaluation mais nécessite une licence pour les environnements de production.
 
-3. **Quels types de graphiques sont pris en charge ?**
-   - Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques à colonnes groupées, à barres, en courbes et à secteurs.
+**Quels types de graphiques sont pris en charge ?**  
+Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques à colonnes groupées, à barres, en courbes et à secteurs.
 
-4. **Comment puis-je personnaliser l’apparence de mes graphiques ?**
-   - Utilisez des propriétés telles que `chart.chart_title.text_frame.text` modifier les titres ou `chart.series[i].format.fill.fore_color` pour les couleurs.
+**Comment puis-je personnaliser l’apparence de mes graphiques ?**  
+Utilisez des propriétés telles que `chart.chart_title.text_frame.text` modifier les titres ou `chart.series[i].format.fill.fore_color` pour les couleurs.
 
-5. **Où puis-je trouver plus de documentation ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides complets et des références API.
+**Où puis-je trouver plus de documentation ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides complets et des références API.
 
 ## Ressources
 

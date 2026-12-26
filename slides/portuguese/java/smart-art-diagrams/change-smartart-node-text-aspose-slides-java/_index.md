@@ -147,16 +147,20 @@ Pronto para começar a automatizar as edições das suas apresentações? Implem
 
 ## Seção de perguntas frequentes
 
-1. **Posso alterar o texto em nós de vários slides ao mesmo tempo?**
-   - Sim, itere pelas formas de cada slide para aplicar as alterações conforme necessário.
-2. **Como lidar com diferentes layouts SmartArt?**
-   - Use o apropriado `SmartArtLayoutType` ao adicionar seu gráfico SmartArt.
-3. **E se minha apresentação for protegida por senha?**
-   - Certifique-se de ter a senha ou permissões corretas para modificar a apresentação.
-4. **É possível alterar o texto em outros elementos usando o Aspose.Slides?**
-   - Com certeza! Você pode manipular caixas de texto, gráficos e muito mais com o Aspose.Slides.
-5. **O que acontece se eu esquecer de descartar meu objeto Presentation?**
-   - Não descartar pode levar a vazamentos de memória, portanto, sempre garanta que os recursos sejam liberados.
+**Posso alterar o texto em nós de vários slides ao mesmo tempo?**  
+Sim, itere pelas formas de cada slide para aplicar as alterações conforme necessário.
+
+**Como lidar com diferentes layouts SmartArt?**  
+Use o apropriado `SmartArtLayoutType` ao adicionar seu gráfico SmartArt.
+
+**E se minha apresentação for protegida por senha?**  
+Certifique-se de ter a senha ou permissões corretas para modificar a apresentação.
+
+**É possível alterar o texto em outros elementos usando o Aspose.Slides?**  
+Com certeza! Você pode manipular caixas de texto, gráficos e muito mais com o Aspose.Slides.
+
+**O que acontece se eu esquecer de descartar meu objeto Presentation?**  
+Não descartar pode levar a vazamentos de memória, portanto, sempre garanta que os recursos sejam liberados.
 
 ## Recursos
 

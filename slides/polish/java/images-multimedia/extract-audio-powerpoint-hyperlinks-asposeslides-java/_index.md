@@ -139,16 +139,20 @@ Eksperymentuj z tym rozwiązaniem i dostosuj je do swoich potrzeb!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides Java?**
-   - Biblioteka umożliwiająca zarządzanie prezentacjami PowerPoint w aplikacjach Java.
-2. **Czy mogę wyodrębnić dźwięk z dowolnego hiperłącza w slajdzie?**
-   - Przetwarzane mogą być tylko hiperłącza zawierające osadzone dźwięki.
-3. **Jak wydajnie obsługiwać duże pliki?**
-   - Używaj buforowanych strumieni i zapewnij właściwe zarządzanie zasobami.
-4. **Co zrobić, jeśli wypakowany plik jest uszkodzony?**
-   - Sprawdź integralność prezentacji wejściowej i upewnij się, że wszystkie zasoby są prawidłowo zarządzane podczas wyodrębniania.
-5. **Czy tę metodę można stosować również do plików wideo?**
-   - Aspose.Slides obsługuje różnorodne elementy multimedialne, ale w przypadku różnych typów, np. filmów, wymagane są konkretne metody.
+**Czym jest Aspose.Slides Java?**  
+Biblioteka umożliwiająca zarządzanie prezentacjami PowerPoint w aplikacjach Java.
+
+**Czy mogę wyodrębnić dźwięk z dowolnego hiperłącza w slajdzie?**  
+Przetwarzane mogą być tylko hiperłącza zawierające osadzone dźwięki.
+
+**Jak wydajnie obsługiwać duże pliki?**  
+Używaj buforowanych strumieni i zapewnij właściwe zarządzanie zasobami.
+
+**Co zrobić, jeśli wypakowany plik jest uszkodzony?**  
+Sprawdź integralność prezentacji wejściowej i upewnij się, że wszystkie zasoby są prawidłowo zarządzane podczas wyodrębniania.
+
+**Czy tę metodę można stosować również do plików wideo?**  
+Aspose.Slides obsługuje różnorodne elementy multimedialne, ale w przypadku różnych typów, np. filmów, wymagane są konkretne metody.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

@@ -133,20 +133,21 @@ In deze tutorial hebben we uitgelegd hoe je inktvormeigenschappen in PowerPoint-
 Klaar om deze kennis in de praktijk te brengen? Probeer de oplossing in je eigen projecten te implementeren en zie hoe het je workflow kan transformeren!
 
 ## FAQ-sectie
-1. **Wat is een inktvorm in PowerPoint?**
-   - Met een inktvorm kunnen gebruikers vrije lijnen rechtstreeks op dia's tekenen. Dit is handig voor aantekeningen of creatieve ontwerpen.
 
-2. **Hoe zorg ik ervoor dat Aspose.Slides correct werkt met mijn .NET-project?**
-   - Controleer de compatibiliteit van de .NET-versie van uw project en zorg dat alle afhankelijkheden zijn geïnstalleerd.
+**Wat is een inktvorm in PowerPoint?**  
+Met een inktvorm kunnen gebruikers vrije lijnen rechtstreeks op dia's tekenen. Dit is handig voor aantekeningen of creatieve ontwerpen.
 
-3. **Kan ik meerdere inktvormen tegelijk wijzigen?**
-   - Ja, door door de vormenverzameling van de dia te itereren, kunt u via een programma wijzigingen op elk Ink-object toepassen.
+**Hoe zorg ik ervoor dat Aspose.Slides correct werkt met mijn .NET-project?**  
+Controleer de compatibiliteit van de .NET-versie van uw project en zorg dat alle afhankelijkheden zijn geïnstalleerd.
 
-4. **Wat als mijn presentatie geen inktvormen bevat?**
-   - Zorg ervoor dat uw presentatie ten minste één inktvorm bevat, of pas de code aan om dergelijke scenario's op een soepele manier af te handelen.
+**Kan ik meerdere inktvormen tegelijk wijzigen?**  
+Ja, door door de vormenverzameling van de dia te itereren, kunt u via een programma wijzigingen op elk Ink-object toepassen.
 
-5. **Hoe ga ik om met licenties voor Aspose.Slides in een productieomgeving?**
-   - Koop een abonnementslicentie en pas deze toe met `License.SetLicense()` methode zoals eerder aangetoond.
+**Wat als mijn presentatie geen inktvormen bevat?**  
+Zorg ervoor dat uw presentatie ten minste één inktvorm bevat, of pas de code aan om dergelijke scenario's op een soepele manier af te handelen.
+
+**Hoe ga ik om met licenties voor Aspose.Slides in een productieomgeving?**  
+Koop een abonnementslicentie en pas deze toe met `License.SetLicense()` methode zoals eerder aangetoond.
 
 ## Bronnen
 - [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

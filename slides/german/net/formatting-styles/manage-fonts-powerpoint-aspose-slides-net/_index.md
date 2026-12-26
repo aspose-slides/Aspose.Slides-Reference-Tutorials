@@ -132,16 +132,20 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Techniken in Ihren P
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides unter Linux?**
-   - Verwenden Sie die .NET CLI mit `dotnet add package Aspose.Slides` oder Ihren bevorzugten Paketmanager.
-2. **Kann ich Schriftarten in PDFs mit Aspose.Slides verwalten?**
-   - Ja, Aspose bietet auch eine dedizierte Bibliothek für die PDF-Schriftartenverwaltung.
-3. **Was passiert, wenn eine Schriftart nicht im Array der abgerufenen Schriftarten aufgeführt ist?**
-   - Stellen Sie sicher, dass alle Folien geladen sind, und prüfen Sie, ob eingebettete Bilder oder Grafiken andere Schriftarten verwenden.
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Bearbeiten Sie jeweils einen Objektträger und entsorgen Sie Objekte, sobald sie nicht mehr benötigt werden.
-5. **Gibt es eine Möglichkeit, Schriftartaktualisierungen für mehrere Dateien zu automatisieren?**
-   - Verwenden Sie Stapelverarbeitungsskripte, um Änderungen konsistent in Ihrer gesamten Präsentationsbibliothek anzuwenden.
+**Wie installiere ich Aspose.Slides unter Linux?**  
+Verwenden Sie die .NET CLI mit `dotnet add package Aspose.Slides` oder Ihren bevorzugten Paketmanager.
+
+**Kann ich Schriftarten in PDFs mit Aspose.Slides verwalten?**  
+Ja, Aspose bietet auch eine dedizierte Bibliothek für die PDF-Schriftartenverwaltung.
+
+**Was passiert, wenn eine Schriftart nicht im Array der abgerufenen Schriftarten aufgeführt ist?**  
+Stellen Sie sicher, dass alle Folien geladen sind, und prüfen Sie, ob eingebettete Bilder oder Grafiken andere Schriftarten verwenden.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Bearbeiten Sie jeweils einen Objektträger und entsorgen Sie Objekte, sobald sie nicht mehr benötigt werden.
+
+**Gibt es eine Möglichkeit, Schriftartaktualisierungen für mehrere Dateien zu automatisieren?**  
+Verwenden Sie Stapelverarbeitungsskripte, um Änderungen konsistent in Ihrer gesamten Präsentationsbibliothek anzuwenden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

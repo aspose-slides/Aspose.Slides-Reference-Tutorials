@@ -200,20 +200,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides Python là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides Python là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides trên hệ thống của tôi?**
-   - Sử dụng `pip install aspose.slides` để dễ dàng thêm nó vào môi trường Python của bạn.
+**Làm thế nào để cài đặt Aspose.Slides trên hệ thống của tôi?**  
+Sử dụng `pip install aspose.slides` để dễ dàng thêm nó vào môi trường Python của bạn.
 
-3. **Tôi có thể sử dụng tính năng này với bất kỳ phiên bản tệp PowerPoint nào không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint.
+**Tôi có thể sử dụng tính năng này với bất kỳ phiên bản tệp PowerPoint nào không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint.
 
-4. **Lợi ích của việc tự động căn chỉnh văn bản trong bài thuyết trình là gì?**
-   - Tiết kiệm thời gian và đảm bảo tính nhất quán giữa các slide.
+**Lợi ích của việc tự động căn chỉnh văn bản trong bài thuyết trình là gì?**  
+Tiết kiệm thời gian và đảm bảo tính nhất quán giữa các slide.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
-   - Hãy tham khảo tài liệu chính thức và diễn đàn hỗ trợ của họ để biết hướng dẫn chi tiết.
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**  
+Hãy tham khảo tài liệu chính thức và diễn đàn hỗ trợ của họ để biết hướng dẫn chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

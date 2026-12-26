@@ -199,10 +199,11 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Slides trong Java là gì?**
-   - Tự động tạo, chỉnh sửa và quản lý bài thuyết trình trong các ứng dụng Java.
-2. **Tôi có thể tạo bố cục slide phức tạp bằng Aspose.Slides không?**
-   - Có, bạn có thể xây dựng các thiết kế slide phức tạp bằng cách kết hợp nhiều hình dạng khác nhau,
+**Công dụng chính của Aspose.Slides trong Java là gì?**  
+Tự động tạo, chỉnh sửa và quản lý bài thuyết trình trong các ứng dụng Java.
+
+**Tôi có thể tạo bố cục slide phức tạp bằng Aspose.Slides không?**  
+Có, bạn có thể xây dựng các thiết kế slide phức tạp bằng cách kết hợp nhiều hình dạng khác nhau,
 
 ## Khuyến nghị từ khóa
 - "Aspose.Slides cho Java"

@@ -180,20 +180,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhatsz létre és konfigu
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de bizonyos korlátozásokkal az értékelési módban.
-   
-2. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Fontolja meg a memóriahasználat optimalizálását és a kötegelt feldolgozási technikák alkalmazását.
-   
-3. **Lehetséges diákat más formátumokba exportálni?**
-   - Abszolút! Az Aspose.Slides több exportálási formátumot is támogat, beleértve a PDF-et és a képeket.
-   
-4. **Testreszabhatom a felsorolásjeleket a szövegemben?**
-   - Igen, beállíthat egyéni felsorolásjeleket a használatával. `Bullet.Char` ingatlan.
-   
-5. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatának megkezdésekor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és a licencek megfelelően vannak konfigurálva.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de bizonyos korlátozásokkal az értékelési módban.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a memóriahasználat optimalizálását és a kötegelt feldolgozási technikák alkalmazását.
+
+**Lehetséges diákat más formátumokba exportálni?**  
+Abszolút! Az Aspose.Slides több exportálási formátumot is támogat, beleértve a PDF-et és a képeket.
+
+**Testreszabhatom a felsorolásjeleket a szövegemben?**  
+Igen, beállíthat egyéni felsorolásjeleket a használatával. `Bullet.Char` ingatlan.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatának megkezdésekor?**  
+Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és a licencek megfelelően vannak konfigurálva.
 
 ## Erőforrás
 

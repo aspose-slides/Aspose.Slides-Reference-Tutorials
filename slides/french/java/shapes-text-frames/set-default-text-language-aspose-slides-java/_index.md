@@ -151,25 +151,20 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides pour Java pour déf
 
 ## Section FAQ
 
-1. **Comment modifier la langue du texte par défaut pour une partie spécifique ?**
+**Comment modifier la langue du texte par défaut pour une partie spécifique ?**  
+Vous pouvez remplacer le paramètre de langue par défaut pour des parties individuelles en utilisant `setLanguageId()` sur un `PortionFormat`.
 
-   Vous pouvez remplacer le paramètre de langue par défaut pour des parties individuelles en utilisant `setLanguageId()` sur un `PortionFormat`.
+**Puis-je définir plusieurs langues dans une présentation ?**  
+Oui, vous pouvez spécifier différents identifiants de langue pour différentes parties de texte selon vos besoins.
 
-2. **Puis-je définir plusieurs langues dans une présentation ?**
+**Que se passe-t-il si aucune langue de texte par défaut n’est définie ?**  
+Si non spécifié, la bibliothèque peut adopter les paramètres régionaux par défaut du système ou laisser la langue non spécifiée.
 
-   Oui, vous pouvez spécifier différents identifiants de langue pour différentes parties de texte selon vos besoins.
+**Existe-t-il une limite au nombre de diapositives que je peux créer avec Aspose.Slides Java ?**  
+La principale contrainte est la mémoire et la puissance de traitement de votre système ; Aspose.Slides lui-même n'impose pas de limites strictes.
 
-3. **Que se passe-t-il si aucune langue de texte par défaut n’est définie ?**
-
-   Si non spécifié, la bibliothèque peut adopter les paramètres régionaux par défaut du système ou laisser la langue non spécifiée.
-
-4. **Existe-t-il une limite au nombre de diapositives que je peux créer avec Aspose.Slides Java ?**
-
-   La principale contrainte est la mémoire et la puissance de traitement de votre système ; Aspose.Slides lui-même n'impose pas de limites strictes.
-
-5. **Comment gérer les problèmes de licence pendant le développement ?**
-
-   Utilisez une licence temporaire pour des tests étendus sans limitations d'évaluation, ou explorez l'essai gratuit pour vous familiariser avec les fonctionnalités de l'API.
+**Comment gérer les problèmes de licence pendant le développement ?**  
+Utilisez une licence temporaire pour des tests étendus sans limitations d'évaluation, ou explorez l'essai gratuit pour vous familiariser avec les fonctionnalités de l'API.
 
 ## Ressources
 

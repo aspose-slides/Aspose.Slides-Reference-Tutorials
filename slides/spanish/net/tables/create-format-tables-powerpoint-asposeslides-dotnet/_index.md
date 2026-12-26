@@ -144,20 +144,20 @@ Los próximos pasos incluyen experimentar con diferentes estilos de tabla o inte
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo aplico formato condicional a las celdas de la tabla?**
-   - Utilice las propiedades y condiciones de las celdas dentro de la lógica de su bucle para formatear dinámicamente según el contenido.
+**¿Cómo aplico formato condicional a las celdas de la tabla?**  
+Utilice las propiedades y condiciones de las celdas dentro de la lógica de su bucle para formatear dinámicamente según el contenido.
 
-2. **¿Puedo exportar tablas a otros formatos como PDF o Excel?**
-   - Sí, Aspose.Slides admite la exportación de presentaciones y sus elementos en varios formatos utilizando métodos específicos proporcionados por la biblioteca.
+**¿Puedo exportar tablas a otros formatos como PDF o Excel?**  
+Sí, Aspose.Slides admite la exportación de presentaciones y sus elementos en varios formatos utilizando métodos específicos proporcionados por la biblioteca.
 
-3. **¿Qué pasa si mi mesa no se alinea correctamente?**
-   - Verifique nuevamente las definiciones de ancho de columnas y altura de filas; asegúrese de que no haya formas superpuestas en su diapositiva.
+**¿Qué pasa si mi mesa no se alinea correctamente?**  
+Verifique nuevamente las definiciones de ancho de columnas y altura de filas; asegúrese de que no haya formas superpuestas en su diapositiva.
 
-4. **¿Es posible fusionar celdas en una tabla mediante programación?**
-   - Sí, puedes utilizar el `Merge` método disponible para objetos de celda dentro de Aspose.Slides.
+**¿Es posible fusionar celdas en una tabla mediante programación?**  
+Sí, puedes utilizar el `Merge` método disponible para objetos de celda dentro de Aspose.Slides.
 
-5. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente al completar tablas?**
-   - Optimice la recuperación y el procesamiento de datos mediante operaciones por lotes o utilizando métodos asincrónicos si es compatible.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente al completar tablas?**  
+Optimice la recuperación y el procesamiento de datos mediante operaciones por lotes o utilizando métodos asincrónicos si es compatible.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

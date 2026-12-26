@@ -130,16 +130,21 @@ Explore recursos mais avançados do Aspose.Slides, como animações e transiçõ
 Pronto para levar suas habilidades de apresentação para o mundo online? Experimente esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com apresentações grandes com muitos slides?**
-   - Otimize excluindo fontes não essenciais e garantindo disponibilidade de memória suficiente.
-2. **Posso personalizar quais fontes são incorporadas no HTML?**
-   - Sim, usando o `fontNameExcludeList` para especificar fontes excluídas.
-3. **Este método é compatível com arquivos mais antigos do PowerPoint?**
-   - O Aspose.Slides suporta uma ampla variedade de formatos e versões PPTX.
-4. **E se eu encontrar erros durante a conversão?**
-   - Verifique os caminhos dos arquivos e garanta que todas as dependências estejam instaladas corretamente.
-5. **O Aspose.Slides também pode converter apresentações para outros formatos?**
-   - Sim, ele suporta diversas opções de exportação, incluindo PDF, imagens e muito mais.
+
+**Como lidar com apresentações grandes com muitos slides?**  
+Otimize excluindo fontes não essenciais e garantindo disponibilidade de memória suficiente.
+
+**Posso personalizar quais fontes são incorporadas no HTML?**  
+Sim, usando o `fontNameExcludeList` para especificar fontes excluídas.
+
+**Este método é compatível com arquivos mais antigos do PowerPoint?**  
+O Aspose.Slides suporta uma ampla variedade de formatos e versões PPTX.
+
+**E se eu encontrar erros durante a conversão?**  
+Verifique os caminhos dos arquivos e garanta que todas as dependências estejam instaladas corretamente.
+
+**O Aspose.Slides também pode converter apresentações para outros formatos?**  
+Sim, ele suporta diversas opções de exportação, incluindo PDF, imagens e muito mais.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

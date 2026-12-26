@@ -127,16 +127,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python eine
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek, die die Bearbeitung von PowerPoint-Präsentationen in Python ermöglicht.
-2. **Kann ich mehrere Folien gleichzeitig entfernen?**
-   - Ja, iterieren Sie durch die `pres.slides` Sammlung und Anwendung der `remove()` Methode zu jeder gewünschten Folie.
-3. **Gibt es eine Begrenzung für die Anzahl der Objektträger, die ich verarbeiten kann?**
-   - Bei sehr großen Präsentationen kann die Leistung variieren. Überwachen Sie die Ressourcennutzung entsprechend.
-4. **Wie gehe ich mit Ausnahmen beim Entfernen von Folien um?**
-   - Verwenden Sie Try-Except-Blöcke, um Fehler während der Folienmanipulation abzufangen und zu behandeln.
-5. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Eine Testversion ist verfügbar, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek, die die Bearbeitung von PowerPoint-Präsentationen in Python ermöglicht.
+
+**Kann ich mehrere Folien gleichzeitig entfernen?**  
+Ja, iterieren Sie durch die `pres.slides` Sammlung und Anwendung der `remove()` Methode zu jeder gewünschten Folie.
+
+**Gibt es eine Begrenzung für die Anzahl der Objektträger, die ich verarbeiten kann?**  
+Bei sehr großen Präsentationen kann die Leistung variieren. Überwachen Sie die Ressourcennutzung entsprechend.
+
+**Wie gehe ich mit Ausnahmen beim Entfernen von Folien um?**  
+Verwenden Sie Try-Except-Blöcke, um Fehler während der Folienmanipulation abzufangen und zu behandeln.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Eine Testversion ist verfügbar, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

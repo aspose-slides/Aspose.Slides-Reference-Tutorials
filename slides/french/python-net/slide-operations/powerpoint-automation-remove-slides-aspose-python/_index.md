@@ -113,16 +113,21 @@ Vous devriez maintenant bien comprendre comment supprimer des diapositives à l'
 **Appel à l'action :** Implémentez cette solution dans votre prochain projet pour rationaliser l’édition PowerPoint !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides Python ?**
-   - Utiliser `pip install aspose.slides` pour ajouter la bibliothèque à votre environnement.
-2. **Puis-je supprimer plusieurs diapositives à la fois ?**
-   - Actuellement, vous devez appeler `remove_at()` pour chaque diapositive individuellement par index.
-3. **Que se passe-t-il si j'essaie de supprimer un index de diapositives inexistant ?**
-   - Vous rencontrerez une erreur ; assurez-vous que les indices sont dans la plage existante.
-4. **Comment obtenir un permis temporaire ?**
-   - Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) pour plus de détails.
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Slides ?**
-   - Découvrez le [documentation officielle](https://reference.aspose.com/slides/python-net/).
+
+**Comment installer Aspose.Slides Python ?**  
+Utiliser `pip install aspose.slides` pour ajouter la bibliothèque à votre environnement.
+
+**Puis-je supprimer plusieurs diapositives à la fois ?**  
+Actuellement, vous devez appeler `remove_at()` pour chaque diapositive individuellement par index.
+
+**Que se passe-t-il si j'essaie de supprimer un index de diapositives inexistant ?**  
+Vous rencontrerez une erreur ; assurez-vous que les indices sont dans la plage existante.
+
+**Comment obtenir un permis temporaire ?**  
+Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) pour plus de détails.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Slides ?**  
+Découvrez le [documentation officielle](https://reference.aspose.com/slides/python-net/).
 
 ## Ressources
 - Documentation: [Documents officiels Aspose.Slides](https://reference.aspose.com/slides/python-net/)

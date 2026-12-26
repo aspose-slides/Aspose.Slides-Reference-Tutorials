@@ -135,16 +135,20 @@ Langkah Berikutnya:
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi secara terprogram menggunakan Python.
-2. **Bagaimana cara memperbarui beberapa node SmartArt secara bersamaan?**
-   - Ulangi lagi `all_nodes` dan menerapkan perubahan dalam struktur loop.
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau penuh sesuai kebutuhan.
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Slides untuk Python?**
-   - Memerlukan Python 3.6+ dan sistem operasi yang kompatibel (Windows, macOS, Linux).
-5. **Bagaimana cara menangani kesalahan saat mengakses node SmartArt yang tidak ada?**
-   - Terapkan penanganan pengecualian untuk mengelola `IndexError` atau pengecualian serupa.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi secara terprogram menggunakan Python.
+
+**Bagaimana cara memperbarui beberapa node SmartArt secara bersamaan?**  
+Ulangi lagi `all_nodes` dan menerapkan perubahan dalam struktur loop.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau penuh sesuai kebutuhan.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides untuk Python?**  
+Memerlukan Python 3.6+ dan sistem operasi yang kompatibel (Windows, macOS, Linux).
+
+**Bagaimana cara menangani kesalahan saat mengakses node SmartArt yang tidak ada?**  
+Terapkan penanganan pengecualian untuk mengelola `IndexError` atau pengecualian serupa.
 
 ## Sumber daya
 

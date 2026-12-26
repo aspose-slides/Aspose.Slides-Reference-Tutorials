@@ -139,25 +139,20 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Slides, pertimbangkan untuk men
 
 ## Bagian FAQ
 
-1. **Apa itu aturan fallback font?**
-   
-   Aturan fallback font menentukan font alternatif yang akan digunakan saat font utama tidak tersedia untuk karakter tertentu.
+**Apa itu aturan fallback font?**  
+Aturan fallback font menentukan font alternatif yang akan digunakan saat font utama tidak tersedia untuk karakter tertentu.
 
-2. **Bagaimana cara menguji aturan fallback font saya?**
-   
-   Buat dokumen contoh yang berisi rentang Unicode tertentu dan periksa tampilannya di berbagai platform.
+**Bagaimana cara menguji aturan fallback font saya?**  
+Buat dokumen contoh yang berisi rentang Unicode tertentu dan periksa tampilannya di berbagai platform.
 
-3. **Bisakah Aspose.Slides menangani semua rentang Unicode?**
-   
-   Ya, tetapi pastikan Anda memetakan setiap rentang yang diperlukan ke font yang sesuai.
+**Bisakah Aspose.Slides menangani semua rentang Unicode?**  
+Ya, tetapi pastikan Anda memetakan setiap rentang yang diperlukan ke font yang sesuai.
 
-4. **Apa yang harus saya lakukan jika font tidak tersedia?**
-   
-   Pastikan aturan fallback telah disiapkan dengan benar atau sertakan font yang diperlukan dalam paket distribusi Anda.
+**Apa yang harus saya lakukan jika font tidak tersedia?**  
+Pastikan aturan fallback telah disiapkan dengan benar atau sertakan font yang diperlukan dalam paket distribusi Anda.
 
-5. **Apakah ada batasan jumlah aturan fallback?**
-   
-   Tidak ada batasan yang ketat, tetapi aturan yang berlebihan dapat memengaruhi kinerja dan penggunaan memori.
+**Apakah ada batasan jumlah aturan fallback?**  
+Tidak ada batasan yang ketat, tetapi aturan yang berlebihan dapat memengaruhi kinerja dan penggunaan memori.
 
 ## Sumber daya
 

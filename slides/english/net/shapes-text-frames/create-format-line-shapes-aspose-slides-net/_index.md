@@ -165,9 +165,12 @@ By following this guide, you've learned how to create and format line shapes in 
 Next steps could include exploring other shape types or integrating presentation generation into your existing applications. Try implementing these techniques in your next project!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   Aspose.Slides for .NET is a library that allows developers to manipulate PowerPoint presentations programmatically.
-2. **How do I install Aspose.Slides for .NET?**
-   Install it via NuGet, the Package Manager Console, or the .NET CLI as described in the setup section.
-3. **Can I use Aspose.Slides with other programming languages?**
-   Yes, Aspose offers similar libraries for Java, C++, and more.
+
+**What is Aspose.Slides for .NET?**  
+Aspose.Slides for .NET is a library that allows developers to manipulate PowerPoint presentations programmatically.
+
+**How do I install Aspose.Slides for .NET?**  
+Install it via NuGet, the Package Manager Console, or the .NET CLI as described in the setup section.
+
+**Can I use Aspose.Slides with other programming languages?**  
+Yes, Aspose offers similar libraries for Java, C++, and more.

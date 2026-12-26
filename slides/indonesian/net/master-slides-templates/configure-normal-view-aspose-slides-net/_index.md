@@ -145,16 +145,21 @@ Menguasai konfigurasi tampilan normal dengan Aspose.Slides akan menyempurnakan c
 **Langkah Berikutnya:** Jelajahi opsi penyesuaian lebih lanjut di Aspose.Slides atau integrasikan teknik ini ke dalam proyek Anda yang sudah ada untuk meningkatkan keterlibatan dan kejelasan pengguna.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang diuraikan di atas.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau berbayar untuk membuka fitur lengkap.
-3. **Apa saja masalah umum saat mengonfigurasi properti tampilan?**
-   - Pastikan jalur presentasi Anda benar dan selalu buang `Presentation` objek dengan benar untuk menghindari kebocoran memori.
-4. **Bagaimana cara memecahkan masalah tampilan dalam presentasi?**
-   - Periksa ulang pengaturan yang diterapkan untuk melihat properti dan uji pada perangkat yang berbeda untuk konsistensi.
-5. **Bisakah Aspose.Slides diintegrasikan dengan sistem lain?**
-   - Ya, ia menawarkan API ekstensif yang dapat digunakan bersama dengan basis data, layanan web, atau aplikasi khusus.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang diuraikan di atas.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau berbayar untuk membuka fitur lengkap.
+
+**Apa saja masalah umum saat mengonfigurasi properti tampilan?**  
+Pastikan jalur presentasi Anda benar dan selalu buang `Presentation` objek dengan benar untuk menghindari kebocoran memori.
+
+**Bagaimana cara memecahkan masalah tampilan dalam presentasi?**  
+Periksa ulang pengaturan yang diterapkan untuk melihat properti dan uji pada perangkat yang berbeda untuk konsistensi.
+
+**Bisakah Aspose.Slides diintegrasikan dengan sistem lain?**  
+Ya, ia menawarkan API ekstensif yang dapat digunakan bersama dengan basis data, layanan web, atau aplikasi khusus.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

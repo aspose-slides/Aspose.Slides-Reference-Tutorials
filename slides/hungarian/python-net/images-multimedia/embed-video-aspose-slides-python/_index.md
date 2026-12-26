@@ -161,20 +161,20 @@ Készen állsz kipróbálni? Próbáld ki a videók beágyazását a PowerPointb
 
 ## GYIK szekció
 
-1. **Több videót is beágyazhatok egy diára?**
-   - Igen, több videoképkockát is hozzáadhatsz a folyamat megismétlésével minden videofájlnál.
+**Több videót is beágyazhatok egy diára?**  
+Igen, több videoképkockát is hozzáadhatsz a folyamat megismétlésével minden videofájlnál.
 
-2. **Milyen formátumok támogatottak a videofájlok esetében?**
-   - Az Aspose.Slides számos elterjedt formátumot támogat, például az MP4-et és a WMV-t.
+**Milyen formátumok támogatottak a videofájlok esetében?**  
+Az Aspose.Slides számos elterjedt formátumot támogat, például az MP4-et és a WMV-t.
 
-3. **Hogyan oldhatom meg a lejátszási problémákat a PowerPointban?**
-   - Ellenőrizd, hogy a videoformátum támogatott-e, gondoskodj a képkocka-beállítások helyességéről, és ellenőrizd a fájlelérési utakat.
+**Hogyan oldhatom meg a lejátszási problémákat a PowerPointban?**  
+Ellenőrizd, hogy a videoformátum támogatott-e, gondoskodj a képkocka-beállítások helyességéről, és ellenőrizd a fájlelérési utakat.
 
-4. **Lehetséges online forrásból származó videókat beágyazni?**
-   - Az Aspose.Slides jelenleg támogatja az eszközön helyben tárolt videók beágyazását.
+**Lehetséges online forrásból származó videókat beágyazni?**  
+Az Aspose.Slides jelenleg támogatja az eszközön helyben tárolt videók beágyazását.
 
-5. **Módosíthatom a meglévő prezentációkat videók hozzáadásához?**
-   - Igen, megnyithat bármilyen meglévő prezentációt, és ugyanazzal a módszerrel beágyazhat új videoképkockákat.
+**Módosíthatom a meglévő prezentációkat videók hozzáadásához?**  
+Igen, megnyithat bármilyen meglévő prezentációt, és ugyanazzal a módszerrel beágyazhat új videoképkockákat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -111,16 +111,22 @@ Ebben az oktatóanyagban megtanultad, hogyan lehet beágyazott videókat kinyern
 - Fedezze fel az Aspose.Slides további funkcióit.
 **Cselekvésre ösztönzés**Kezdje el még ma ennek a megoldásnak a bevezetését, hogy korszerűsítse videokezelési folyamatait!
 ## GYIK szekció
-1. **Hogyan kezeljem a különböző videoformátumokat?**
-   - A kivont videók az eredeti formátumukat fogják használni a következő alapján: `ContentType`.
-2. **PowerPointból is tudok hangot kinyerni?**
-   - Igen, hasonló módszerek használhatók beágyazott hangfájlok kinyerésére.
-3. **Mi van, ha a prezentációm jelszóval védett?**
-   - Először az Aspose.Slides dekódolási funkcióit használd a prezentáció megnyitásához.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A diákat kötegekben dolgozza fel, és ahol lehetséges, aszinkron műveleteket használjon.
-5. **Van korlátozás a kivágható videók méretére?**
-   - Nincsenek konkrét korlátozások, de győződjön meg arról, hogy elegendő memória áll rendelkezésre.
+
+**Hogyan kezeljem a különböző videoformátumokat?**  
+A kivont videók az eredeti formátumukat fogják használni a következő alapján: `ContentType`.
+
+**PowerPointból is tudok hangot kinyerni?**  
+Igen, hasonló módszerek használhatók beágyazott hangfájlok kinyerésére.
+
+**Mi van, ha a prezentációm jelszóval védett?**  
+Először az Aspose.Slides dekódolási funkcióit használd a prezentáció megnyitásához.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A diákat kötegekben dolgozza fel, és ahol lehetséges, aszinkron műveleteket használjon.
+
+**Van korlátozás a kivágható videók méretére?**  
+Nincsenek konkrét korlátozások, de győződjön meg arról, hogy elegendő memória áll rendelkezésre.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/net/)

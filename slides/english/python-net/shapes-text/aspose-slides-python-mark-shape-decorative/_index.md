@@ -117,16 +117,20 @@ You've learned how to utilize Aspose.Slides for Python to add and mark shapes as
 
 ## FAQ Section
 
-1. **What does marking a shape as decorative do?**
-   - It ensures the shape's position and size remain unchanged during layout adjustments.
-2. **How can I test this feature without limitations?**
-   - Obtain a temporary license from Aspose to unlock full functionality for testing purposes.
-3. **Can I use Aspose.Slides with other Python libraries?**
-   - Yes, it integrates well with various data processing and visualization tools.
-4. **What if the shape isn't marked correctly as decorative?**
-   - Ensure you've set `is_decorative = True` immediately after creating the shape.
-5. **Are there any limitations to marking shapes as decorative?**
-   - Decorative properties apply primarily during layout changes and might not affect manual adjustments post-creation.
+**What does marking a shape as decorative do?**  
+It ensures the shape's position and size remain unchanged during layout adjustments.
+
+**How can I test this feature without limitations?**  
+Obtain a temporary license from Aspose to unlock full functionality for testing purposes.
+
+**Can I use Aspose.Slides with other Python libraries?**  
+Yes, it integrates well with various data processing and visualization tools.
+
+**What if the shape isn't marked correctly as decorative?**  
+Ensure you've set `is_decorative = True` immediately after creating the shape.
+
+**Are there any limitations to marking shapes as decorative?**  
+Decorative properties apply primarily during layout changes and might not affect manual adjustments post-creation.
 
 ## Resources
 

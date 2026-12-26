@@ -159,20 +159,20 @@ Kami mendorong Anda untuk bereksperimen dengan teknik ini dan mengeksplorasi kem
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka hebat yang menyediakan manipulasi komprehensif presentasi PowerPoint menggunakan Java.
-   
-2. **Bagaimana cara menginstal Aspose.Slides untuk proyek saya?**
-   - Gunakan dependensi Maven atau Gradle, atau unduh langsung dari situs web Aspose.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka hebat yang menyediakan manipulasi komprehensif presentasi PowerPoint menggunakan Java.
 
-3. **Apa yang dapat saya lakukan dengan data gaya teks yang efektif?**
-   - Sesuaikan dan format slide presentasi Anda secara terprogram agar sesuai dengan kebutuhan spesifik.
+**Bagaimana cara menginstal Aspose.Slides untuk proyek saya?**  
+Gunakan dependensi Maven atau Gradle, atau unduh langsung dari situs web Aspose.
 
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**
-   - Uji coba gratis tersedia; untuk penggunaan berkelanjutan, pertimbangkan untuk membeli atau memperoleh lisensi sementara.
+**Apa yang dapat saya lakukan dengan data gaya teks yang efektif?**  
+Sesuaikan dan format slide presentasi Anda secara terprogram agar sesuai dengan kebutuhan spesifik.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan presentasi?**
-   - Buang objek Presentasi segera dan kelola penggunaan memori secara efektif.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**  
+Uji coba gratis tersedia; untuk penggunaan berkelanjutan, pertimbangkan untuk membeli atau memperoleh lisensi sementara.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan presentasi?**  
+Buang objek Presentasi segera dan kelola penggunaan memori secara efektif.
 
 ## Sumber daya
 

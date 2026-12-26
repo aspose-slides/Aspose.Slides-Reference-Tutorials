@@ -131,16 +131,21 @@ Seguindo este guia, você aprendeu a criar formas esboçadas usando **Aspose.Sli
 Em seguida, considere explorar outras funcionalidades, como animações ou elementos interativos, para tornar seus slides ainda mais envolventes.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal objetivo de usar formas esboçadas em apresentações?**
-   - Para adicionar um elemento visual único e criativo que capture a atenção.
-2. **Como faço para alterar o tipo de forma de um retângulo para outro formato?**
-   - Usar `ShapeType` enumeração para especificar diferentes formas como `ELLIPSE`, `STAR`, etc.
-3. **Posso aplicar efeitos de esboço também às caixas de texto?**
-   - Sim, métodos semelhantes podem ser aplicados a qualquer forma ou objeto em seus slides.
-4. **É possível ajustar a intensidade do efeito de rabisco?**
-   - Embora não haja controle direto sobre a intensidade, experimentar com a espessura e a cor da linha pode alcançar os resultados desejados.
-5. **Como resolvo erros de importação do Aspose.Slides?**
-   - Certifique-se de que você instalou corretamente a biblioteca via pip e que não há erros de digitação no seu código.
+
+**Qual é o principal objetivo de usar formas esboçadas em apresentações?**  
+Para adicionar um elemento visual único e criativo que capture a atenção.
+
+**Como faço para alterar o tipo de forma de um retângulo para outro formato?**  
+Usar `ShapeType` enumeração para especificar diferentes formas como `ELLIPSE`, `STAR`, etc.
+
+**Posso aplicar efeitos de esboço também às caixas de texto?**  
+Sim, métodos semelhantes podem ser aplicados a qualquer forma ou objeto em seus slides.
+
+**É possível ajustar a intensidade do efeito de rabisco?**  
+Embora não haja controle direto sobre a intensidade, experimentar com a espessura e a cor da linha pode alcançar os resultados desejados.
+
+**Como resolvo erros de importação do Aspose.Slides?**  
+Certifique-se de que você instalou corretamente a biblioteca via pip e que não há erros de digitação no seu código.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

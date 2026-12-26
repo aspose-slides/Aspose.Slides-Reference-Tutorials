@@ -116,16 +116,20 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb fejlett funkció
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár prezentációk programozott kezeléséhez.
-2. **Több betűtípust is be lehet tölteni egyszerre?**
-   - Igen, több betűtípust is betölthetsz a hívás segítségével `load_external_font` mindegyikért.
-3. **Van korlátozás a betűtípusfájl méretére?**
-   - Bár az Aspose.Slides hatékonyan kezeli a különböző méreteket, a nagy fájlok befolyásolhatják a teljesítményt.
-4. **Hogyan oldhatom meg a betöltési problémákat?**
-   - Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a betűtípusok nem sérültek vagy nem támogatott formátumúak.
-5. **Milyen gyakori felhasználási esetei vannak a külső betűtípusoknak?**
-   - Az arculattervezés, a tematikus prezentációk és a szakmai rendezvények gyakran egyedi betűtípus-használatot igényelnek.
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár prezentációk programozott kezeléséhez.
+
+**Több betűtípust is be lehet tölteni egyszerre?**  
+Igen, több betűtípust is betölthetsz a hívás segítségével `load_external_font` mindegyikért.
+
+**Van korlátozás a betűtípusfájl méretére?**  
+Bár az Aspose.Slides hatékonyan kezeli a különböző méreteket, a nagy fájlok befolyásolhatják a teljesítményt.
+
+**Hogyan oldhatom meg a betöltési problémákat?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a betűtípusok nem sérültek vagy nem támogatott formátumúak.
+
+**Milyen gyakori felhasználási esetei vannak a külső betűtípusoknak?**  
+Az arculattervezés, a tematikus prezentációk és a szakmai rendezvények gyakran egyedi betűtípus-használatot igényelnek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

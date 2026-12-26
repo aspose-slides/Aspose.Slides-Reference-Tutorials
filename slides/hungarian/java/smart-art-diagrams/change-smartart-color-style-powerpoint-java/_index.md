@@ -137,16 +137,21 @@ Ezzel az útmutatóval egyszerűen módosíthatja egy SmartArt alakzat színstí
 **Cselekvésre ösztönzés:** Kezdje el alkalmazni ezt a megoldást a projektjeiben még ma a vizuálisan lenyűgöző prezentációkért!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-fájlok programozott kezelését, különféle műveleteket támogatva, mint például a tartalom szerkesztése, a diák formázása és egyebek.
-2. **Hogyan módosíthatom az összes SmartArt-alakzat színstílusát egy bemutatóban?**
-   - Ismételd végig az egyes diákat és alakzatokat, alkalmazva a színváltozásokat a fent bemutatott módon az egyes alakzatokra.
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a teljes funkcionalitás eléréséhez a fejlesztés alatt.
-4. **Mi van, ha a prezentációm több diát tartalmaz?**
-   - Igazítsa a kódot úgy, hogy az összes diákon végigmenjen a következő cserével: `get_Item(0)` -vel `presentation.getSlides()` és ismételgetve ezt a gyűjteményt.
-5. **Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**
-   - Használj try-catch blokkokat az Aspose.Slides műveleteid körül, hogy szabályosan kezeld a végrehajtás során esetlegesen előforduló hibákat.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-fájlok programozott kezelését, különféle műveleteket támogatva, mint például a tartalom szerkesztése, a diák formázása és egyebek.
+
+**Hogyan módosíthatom az összes SmartArt-alakzat színstílusát egy bemutatóban?**  
+Ismételd végig az egyes diákat és alakzatokat, alkalmazva a színváltozásokat a fent bemutatott módon az egyes alakzatokra.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a teljes funkcionalitás eléréséhez a fejlesztés alatt.
+
+**Mi van, ha a prezentációm több diát tartalmaz?**  
+Igazítsa a kódot úgy, hogy az összes diákon végigmenjen a következő cserével: `get_Item(0)` -vel `presentation.getSlides()` és ismételgetve ezt a gyűjteményt.
+
+**Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**  
+Használj try-catch blokkokat az Aspose.Slides műveleteid körül, hogy szabályosan kezeld a végrehajtás során esetlegesen előforduló hibákat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

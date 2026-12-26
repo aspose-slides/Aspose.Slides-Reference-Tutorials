@@ -125,16 +125,21 @@ Nauczyłeś się, jak pobierać i wyświetlać efektywne kolory duotone za pomoc
 - Rozważ zautomatyzowanie tworzenia prezentacji na potrzeby regularnych raportów lub aktualizacji.
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Slides?**
-   - Zainstaluj za pomocą pip i poznaj [dokumentacja](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowy przewodnik.
-2. **Czy mogę używać efektów duotone na wszystkich typach slajdów?**
-   - Efekty duotoniczne można stosować do slajdów, których tło stanowią obrazy ustawione w formacie wypełnienia obrazem.
-3. **Co zrobić, jeśli kolory w mojej prezentacji nie są wyświetlane prawidłowo?**
-   - Upewnij się, że plik prezentacji jest prawidłowo sformatowany i obsługuje wymagane funkcje.
-4. **Jak przedłużyć bezpłatną licencję próbną?**
-   - Rozważ zakup licencji tymczasowej lub pełnej w celu dłuższego użytkowania.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy społecznej i porad ekspertów.
+
+**Jak rozpocząć korzystanie z Aspose.Slides?**  
+Zainstaluj za pomocą pip i poznaj [dokumentacja](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowy przewodnik.
+
+**Czy mogę używać efektów duotone na wszystkich typach slajdów?**  
+Efekty duotoniczne można stosować do slajdów, których tło stanowią obrazy ustawione w formacie wypełnienia obrazem.
+
+**Co zrobić, jeśli kolory w mojej prezentacji nie są wyświetlane prawidłowo?**  
+Upewnij się, że plik prezentacji jest prawidłowo sformatowany i obsługuje wymagane funkcje.
+
+**Jak przedłużyć bezpłatną licencję próbną?**  
+Rozważ zakup licencji tymczasowej lub pełnej w celu dłuższego użytkowania.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy społecznej i porad ekspertów.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

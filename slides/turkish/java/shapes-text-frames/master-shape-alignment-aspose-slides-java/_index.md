@@ -166,20 +166,21 @@ Bazen, bir grup içindeki yalnızca belirli şekilleri hizalamanız gerekir. Bu 
 Aspose.Slides for Java ile şekil hizalamada ustalaşarak profesyonel ve görsel olarak çekici PowerPoint sunumları oluşturabilirsiniz. İhtiyaçlarınıza en uygun olanı bulmak için farklı hizalamalar ve gruplamalar deneyin. Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Maven veya Gradle bağımlılıklarını kullanın veya doğrudan Aspose web sitesinden indirin.
 
-2. **Şekilleri birden fazla slaytta hizalayabilir miyim?**
-   - Evet, slaytlar arasında gezinin ve gerektiği gibi hizalama yöntemlerini uygulayın.
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Maven veya Gradle bağımlılıklarını kullanın veya doğrudan Aspose web sitesinden indirin.
 
-3. **Şekil hizalamasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Koordinatların doğru olduğundan emin olun; hizalama hataları genellikle yanlış konumlandırma değerlerinden kaynaklanır.
+**Şekilleri birden fazla slaytta hizalayabilir miyim?**  
+Evet, slaytlar arasında gezinin ve gerektiği gibi hizalama yöntemlerini uygulayın.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynakları doğru şekilde kullanın ve performans optimizasyonu için toplu işlemeyi kullanın.
+**Şekil hizalamasında karşılaşılan yaygın sorunlar nelerdir?**  
+Koordinatların doğru olduğundan emin olun; hizalama hataları genellikle yanlış konumlandırma değerlerinden kaynaklanır.
 
-5. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut ancak tam erişim için lisans gerekiyor.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynakları doğru şekilde kullanın ve performans optimizasyonu için toplu işlemeyi kullanın.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak tam erişim için lisans gerekiyor.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)

@@ -123,16 +123,20 @@ Sẵn sàng áp dụng những gì bạn đã học vào thực tế? Hãy bắt
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện để quản lý các tệp PowerPoint theo chương trình, cung cấp các tính năng như chuyển đổi giữa các định dạng.
-2. **Tôi có thể chuyển đổi nhiều slide cùng lúc không?**
-   - Có, hãy chỉ định chỉ mục trang chiếu dưới dạng một mảng khi lưu.
-3. **Nén CCITT4 ảnh hưởng đến chất lượng hình ảnh như thế nào?**
-   - Nó được tối ưu hóa cho hình ảnh đen trắng, giúp giảm kích thước tệp nhưng vẫn đảm bảo độ rõ nét.
-4. **Lợi ích của việc sử dụng Dithering trong chuyển đổi là gì?**
-   - Dithering cải thiện khả năng hiển thị thang độ xám bằng cách mô phỏng các tông màu trung gian.
-5. **Aspose.Slides .NET có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; các dự án thương mại yêu cầu phải mua giấy phép.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện để quản lý các tệp PowerPoint theo chương trình, cung cấp các tính năng như chuyển đổi giữa các định dạng.
+
+**Tôi có thể chuyển đổi nhiều slide cùng lúc không?**  
+Có, hãy chỉ định chỉ mục trang chiếu dưới dạng một mảng khi lưu.
+
+**Nén CCITT4 ảnh hưởng đến chất lượng hình ảnh như thế nào?**  
+Nó được tối ưu hóa cho hình ảnh đen trắng, giúp giảm kích thước tệp nhưng vẫn đảm bảo độ rõ nét.
+
+**Lợi ích của việc sử dụng Dithering trong chuyển đổi là gì?**  
+Dithering cải thiện khả năng hiển thị thang độ xám bằng cách mô phỏng các tông màu trung gian.
+
+**Aspose.Slides .NET có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; các dự án thương mại yêu cầu phải mua giấy phép.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

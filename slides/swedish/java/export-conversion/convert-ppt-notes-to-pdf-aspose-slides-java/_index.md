@@ -151,16 +151,20 @@ Du har nu lärt dig hur du konverterar PowerPoint-bildanteckningar till PDF-file
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PowerPoint-filer?**
-   - Använd batchbearbetning och optimera minnesanvändningen enligt beskrivningen i avsnittet om prestandaöverväganden.
-2. **Kan Aspose.Slides konvertera bilder utan anteckningar till PDF?**
-   - Ja, du kan spara presentationer utan att ange anteckningslayouter om de inte behövs.
-3. **Vad är skillnaden mellan `BottomFull` och andra notpositioner?**
-   - `BottomFull` placerar hela anteckningsavsnittet under varje bild i PDF-filen.
-4. **Är Aspose.Slides gratis att använda?**
-   - En testversion finns tillgänglig, men för längre tids användning behöver du en licens.
-5. **Hur kan jag felsöka vanliga problem med Aspose.Slides?**
-   - Se [Aspose-forum](https://forum.aspose.com/c/slides/11) och dokumentation för stöd.
+**Hur hanterar jag stora PowerPoint-filer?**  
+Använd batchbearbetning och optimera minnesanvändningen enligt beskrivningen i avsnittet om prestandaöverväganden.
+
+**Kan Aspose.Slides konvertera bilder utan anteckningar till PDF?**  
+Ja, du kan spara presentationer utan att ange anteckningslayouter om de inte behövs.
+
+**Vad är skillnaden mellan `BottomFull` och andra notpositioner?**  
+`BottomFull` placerar hela anteckningsavsnittet under varje bild i PDF-filen.
+
+**Är Aspose.Slides gratis att använda?**  
+En testversion finns tillgänglig, men för längre tids användning behöver du en licens.
+
+**Hur kan jag felsöka vanliga problem med Aspose.Slides?**  
+Se [Aspose-forum](https://forum.aspose.com/c/slides/11) och dokumentation för stöd.
 
 ## Resurser
 

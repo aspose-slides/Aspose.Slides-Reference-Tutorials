@@ -112,16 +112,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint slaytlar
 
 ## SSS Bölümü
 
-1. **Metni iki sütundan fazlasına nasıl bölebilirim?**
-   - Parametreleri ayarlayın `SplitTextByColumns()` İstenilen sütun sayısını belirtmek için.
-2. **Şeklim Otomatik Şekil değilse ne olur?**
-   - Metin çerçevelerini destekleyen bir şekle eriştiğinizden emin olun, örneğin: `AutoShape`.
-3. **Başkalarının hazırladığı sunumlarda bu özelliği kullanabilir miyim?**
-   - Evet, bunları değiştirme ve kaydetme hakkınız olduğu sürece.
-4. **Aspose.Slides for .NET kullanırken yaygın hatalar nelerdir?**
-   - Sorunlar genellikle eksik bağımlılıkları veya yanlış dosya yollarını içerir. Ortamınızın doğru şekilde ayarlandığından emin olun.
-5. **Aspose.Slides'ı ticari projelerde kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut ancak ticari kullanım için lisans gerekiyor.
+**Metni iki sütundan fazlasına nasıl bölebilirim?**  
+Parametreleri ayarlayın `SplitTextByColumns()` İstenilen sütun sayısını belirtmek için.
+
+**Şeklim Otomatik Şekil değilse ne olur?**  
+Metin çerçevelerini destekleyen bir şekle eriştiğinizden emin olun, örneğin: `AutoShape`.
+
+**Başkalarının hazırladığı sunumlarda bu özelliği kullanabilir miyim?**  
+Evet, bunları değiştirme ve kaydetme hakkınız olduğu sürece.
+
+**Aspose.Slides for .NET kullanırken yaygın hatalar nelerdir?**  
+Sorunlar genellikle eksik bağımlılıkları veya yanlış dosya yollarını içerir. Ortamınızın doğru şekilde ayarlandığından emin olun.
+
+**Aspose.Slides'ı ticari projelerde kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak ticari kullanım için lisans gerekiyor.
 
 ## Kaynaklar
 

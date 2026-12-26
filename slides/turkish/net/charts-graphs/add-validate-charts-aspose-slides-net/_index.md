@@ -169,20 +169,20 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? .NET için Aspos
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**  
-   Geliştiricilerin .NET uygulamalarında PowerPoint sunumlarını programlı olarak düzenlemelerine olanak tanıyan güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PowerPoint sunumlarını programlı olarak düzenlemelerine olanak tanıyan güçlü bir kütüphane.
 
-2. **Bu yöntemi kullanarak başka grafik türleri ekleyebilir miyim?**  
-   Evet! Değiştir `ChartType.ClusteredColumn` desteklenen herhangi bir diğer grafik türüyle birlikte `Pie`, `Bar`, vesaire.
+**Bu yöntemi kullanarak başka grafik türleri ekleyebilir miyim?**  
+Evet! Değiştir `ChartType.ClusteredColumn` desteklenen herhangi bir diğer grafik türüyle birlikte `Pie`, `Bar`, vesaire.
 
-3. **Bir grafik düzeninin yalnızca belirli bölümlerini doğrulamak mümkün müdür?**  
-   The `ValidateChartLayout()` yöntem, tutarlılık açısından tüm grafik düzenini kontrol eder, ancak bireysel özelliklere erişilerek özel doğrulama uygulanabilir.
+**Bir grafik düzeninin yalnızca belirli bölümlerini doğrulamak mümkün müdür?**  
+The `ValidateChartLayout()` yöntem, tutarlılık açısından tüm grafik düzenini kontrol eder, ancak bireysel özelliklere erişilerek özel doğrulama uygulanabilir.
 
-4. **Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
-   Herhangi bir olası dosya erişimi veya biçimlendirme sorununu zarif bir şekilde ele almak için kaydetme işlemlerinizde try-catch bloklarını kullanın.
+**Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+Herhangi bir olası dosya erişimi veya biçimlendirme sorununu zarif bir şekilde ele almak için kaydetme işlemlerinizde try-catch bloklarını kullanın.
 
-5. **Daha fazla örnek ve dokümanı nerede bulabilirim?**  
-   Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar, API referansları ve kod örnekleri için.
+**Daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar, API referansları ve kod örnekleri için.
 
 ## Kaynaklar
 

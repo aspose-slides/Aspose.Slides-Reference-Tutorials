@@ -142,16 +142,20 @@ Készen állsz ezen technikák alkalmazására? Csapj bele! [dokumentáció](htt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-bemutatók programozott kezelését.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy ideiglenes licenc beszerzését a teljes funkcionalitás eléréséhez.
-3. **Hogyan telepíthetem az Aspose.Slides-t a .NET projektembe?**
-   - fent ismertetett telepítési módszerek egyikével adhatja hozzá a projekthez a NuGet segítségével.
-4. **Mik azok a beágyazott betűtípusok, és miért érdemes használni őket?**
-   - A beágyazott betűtípusok biztosítják, hogy a prezentációk különböző eszközökön helyesen jelenjenek meg azáltal, hogy betűtípus-adatokat tartalmaznak magukban a fájlban.
-5. **Hol találok további forrásokat az Aspose.Slides for .NET-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/net/) vagy [Letöltési oldal](https://releases.aspose.com/slides/net/) további információkért és támogatásért.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-bemutatók programozott kezelését.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy ideiglenes licenc beszerzését a teljes funkcionalitás eléréséhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t a .NET projektembe?**  
+fent ismertetett telepítési módszerek egyikével adhatja hozzá a projekthez a NuGet segítségével.
+
+**Mik azok a beágyazott betűtípusok, és miért érdemes használni őket?**  
+A beágyazott betűtípusok biztosítják, hogy a prezentációk különböző eszközökön helyesen jelenjenek meg azáltal, hogy betűtípus-adatokat tartalmaznak magukban a fájlban.
+
+**Hol találok további forrásokat az Aspose.Slides for .NET-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/net/) vagy [Letöltési oldal](https://releases.aspose.com/slides/net/) további információkért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

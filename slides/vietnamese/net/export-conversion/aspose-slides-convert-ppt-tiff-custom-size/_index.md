@@ -149,20 +149,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Áp dụng các kỹ thuật này vào 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Kiểu nén mặc định cho chuyển đổi TIFF là gì?**
-   - Mặc định là LZW (Lempel-Ziv-Welch), cân bằng giữa chất lượng và kích thước tệp.
+**Kiểu nén mặc định cho chuyển đổi TIFF là gì?**  
+Mặc định là LZW (Lempel-Ziv-Welch), cân bằng giữa chất lượng và kích thước tệp.
 
-2. **Tôi có thể tự điều chỉnh cài đặt DPI không?**
-   - Đúng, `DpiX` Và `DpiY` cho phép bạn thiết lập DPI theo chiều ngang và chiều dọc riêng biệt.
+**Tôi có thể tự điều chỉnh cài đặt DPI không?**  
+Đúng, `DpiX` Và `DpiY` cho phép bạn thiết lập DPI theo chiều ngang và chiều dọc riêng biệt.
 
-3. **Làm thế nào tôi có thể đưa ghi chú vào trang chiếu trong đầu ra TIFF?**
-   - Sử dụng `NotesCommentsLayoutingOptions` để đặt ghi chú ở cuối mỗi trang chiếu.
+**Làm thế nào tôi có thể đưa ghi chú vào trang chiếu trong đầu ra TIFF?**  
+Sử dụng `NotesCommentsLayoutingOptions` để đặt ghi chú ở cuối mỗi trang chiếu.
 
-4. **Nếu tệp TIFF đầu ra của tôi quá lớn thì sao?**
-   - Hãy cân nhắc việc giảm độ phân giải (DPI) hoặc điều chỉnh cài đặt nén.
+**Nếu tệp TIFF đầu ra của tôi quá lớn thì sao?**  
+Hãy cân nhắc việc giảm độ phân giải (DPI) hoặc điều chỉnh cài đặt nén.
 
-5. **Aspose.Slides cho .NET có miễn phí sử dụng không?**
-   - Có thể dùng thử giấy phép tạm thời; hãy mua giấy phép đầy đủ để sử dụng lâu dài.
+**Aspose.Slides cho .NET có miễn phí sử dụng không?**  
+Có thể dùng thử giấy phép tạm thời; hãy mua giấy phép đầy đủ để sử dụng lâu dài.
 
 ## Tài nguyên
 

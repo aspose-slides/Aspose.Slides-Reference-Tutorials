@@ -128,20 +128,20 @@ Siap untuk menyederhanakan alur kerja PowerPoint Anda? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam aplikasi Java.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam aplikasi Java.
 
-2. **Bagaimana cara menangani berbagai jenis placeholder?**
-   - Periksa `getPlaceholder().getType()` metode dan menyesuaikan teks sebagaimana mestinya.
+**Bagaimana cara menangani berbagai jenis placeholder?**  
+Periksa `getPlaceholder().getType()` metode dan menyesuaikan teks sebagaimana mestinya.
 
-3. **Bisakah saya menerapkan ini ke semua slide?**
-   - Ya, ulangi setiap slide menggunakan `pres.getSlides()` dan menerapkan perubahan secara berulang.
+**Bisakah saya menerapkan ini ke semua slide?**  
+Ya, ulangi setiap slide menggunakan `pres.getSlides()` dan menerapkan perubahan secara berulang.
 
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Menawarkan uji coba gratis dengan fungsionalitas terbatas; pertimbangkan untuk membeli untuk akses penuh.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Menawarkan uji coba gratis dengan fungsionalitas terbatas; pertimbangkan untuk membeli untuk akses penuh.
 
-5. **Bagaimana jika presentasi saya tidak memiliki tempat penampung?**
-   - Anda mungkin perlu membuat atau menyesuaikan placeholder secara manual sebelum menerapkan teks kustom.
+**Bagaimana jika presentasi saya tidak memiliki tempat penampung?**  
+Anda mungkin perlu membuat atau menyesuaikan placeholder secara manual sebelum menerapkan teks kustom.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

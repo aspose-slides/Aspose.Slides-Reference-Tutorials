@@ -125,16 +125,20 @@ Intente incorporar diapositivas adicionales o integrar este código en scripts d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo agrego más diapositivas?**
-   - Usar `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` para agregar una nueva diapositiva.
-2. **¿Puedo cambiar el tipo de forma?**
-   - Sí, reemplazar `ShapeType.ELLIPSE` con otros tipos como `RECTANGLE`.
-3. **¿Qué pasa si mi archivo de presentación no se guarda?**
-   - Asegúrese de que la ruta del directorio de salida sea correcta y tenga permisos de escritura.
-4. **¿Cómo puedo personalizar aún más los colores de relleno?**
-   - Explorar `drawing.Color.FromArgb()` para crear colores personalizados.
-5. **¿Aspose.Slides es gratuito para todas las funciones?**
-   - La versión de prueba ofrece una funcionalidad limitada; la compra de una licencia desbloquea todas las capacidades.
+**¿Cómo agrego más diapositivas?**  
+Usar `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` para agregar una nueva diapositiva.
+
+**¿Puedo cambiar el tipo de forma?**  
+Sí, reemplazar `ShapeType.ELLIPSE` con otros tipos como `RECTANGLE`.
+
+**¿Qué pasa si mi archivo de presentación no se guarda?**  
+Asegúrese de que la ruta del directorio de salida sea correcta y tenga permisos de escritura.
+
+**¿Cómo puedo personalizar aún más los colores de relleno?**  
+Explorar `drawing.Color.FromArgb()` para crear colores personalizados.
+
+**¿Aspose.Slides es gratuito para todas las funciones?**  
+La versión de prueba ofrece una funcionalidad limitada; la compra de una licencia desbloquea todas las capacidades.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

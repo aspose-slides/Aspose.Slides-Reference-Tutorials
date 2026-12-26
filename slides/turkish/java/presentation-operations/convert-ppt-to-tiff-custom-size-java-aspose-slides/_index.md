@@ -118,16 +118,22 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint sunumlarını özel b
 - Daha büyük sistemler veya uygulamalar içerisinde daha fazla entegrasyon olanağını keşfedin.
 Sunum dönüştürme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Hemen başlayın ve bu teknikleri uygulamaya başlayın!
 ## SSS Bölümü
-1. **Java için Aspose.Slides ne için kullanılır?**
-   - Sunumları oluşturmak, düzenlemek, dönüştürmek ve daha fazlasını yapmak dahil olmak üzere sunumları yönetmek için güçlü bir kütüphanedir.
-2. **Aspose.Slides'ın ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://releases.aspose.com/slides/java/) Ücretsiz deneme paketini indirmek için.
-3. **Aspose.Slides'ı kullanarak TIFF çıktı boyutlarını özelleştirebilir miyim?**
-   - Evet, özel resim boyutlarını belirtebilirsiniz `TiffOptions`.
-4. **Java'da PPT'yi TIFF'e dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sorunlar genellikle yanlış yol yapılandırmalarından veya kaynakların düzgün şekilde atılmamasından kaynaklanır.
-5. **Büyük sunumları dönüştürürken performansı nasıl optimize edebilirim?**
-   - Uygun DPI ayarlarını kullanın ve nesneleri doğru şekilde düzenleyerek verimli kaynak yönetimi sağlayın.
+
+**Java için Aspose.Slides ne için kullanılır?**  
+Sunumları oluşturmak, düzenlemek, dönüştürmek ve daha fazlasını yapmak dahil olmak üzere sunumları yönetmek için güçlü bir kütüphanedir.
+
+**Aspose.Slides'ın ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Ziyaret edin [Aspose web sitesi](https://releases.aspose.com/slides/java/) Ücretsiz deneme paketini indirmek için.
+
+**Aspose.Slides'ı kullanarak TIFF çıktı boyutlarını özelleştirebilir miyim?**  
+Evet, özel resim boyutlarını belirtebilirsiniz `TiffOptions`.
+
+**Java'da PPT'yi TIFF'e dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorunlar genellikle yanlış yol yapılandırmalarından veya kaynakların düzgün şekilde atılmamasından kaynaklanır.
+
+**Büyük sunumları dönüştürürken performansı nasıl optimize edebilirim?**  
+Uygun DPI ayarlarını kullanın ve nesneleri doğru şekilde düzenleyerek verimli kaynak yönetimi sağlayın.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)

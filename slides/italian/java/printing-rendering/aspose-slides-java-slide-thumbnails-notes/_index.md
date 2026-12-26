@@ -135,16 +135,22 @@ Per ottimizzare le prestazioni quando si utilizza Aspose.Slides:
 ## Conclusione
 A questo punto, dovresti avere una solida conoscenza di come utilizzare Aspose.Slides per Java per creare miniature di diapositive con note e modificare i font predefiniti. Queste funzionalità possono migliorare notevolmente il processo di gestione delle presentazioni in diverse applicazioni. Per ulteriori approfondimenti, valuta la possibilità di sperimentare altre opzioni di rendering disponibili in Aspose.Slides.
 ## Sezione FAQ
-1. **Posso modificare la dimensione del carattere quando imposto un carattere normale predefinito?**
-   - Sì, puoi personalizzare le dimensioni e gli stili dei caratteri accedendo a specifici elementi di testo all'interno delle diapositive.
-2. **È possibile visualizzare le miniature di tutte le diapositive di una presentazione?**
-   - Assolutamente! Passa attraverso ogni diapositiva usando `pres.getSlides().size()` e applicare di conseguenza la logica di rendering.
-3. **Come gestisco le eccezioni durante il salvataggio delle immagini?**
-   - Utilizza blocchi try-catch nel codice di salvataggio delle immagini per gestire in modo efficiente le potenziali eccezioni IOException.
-4. **Aspose.Slides può essere utilizzato con altri linguaggi di programmazione?**
-   - Sì, supporta più linguaggi, tra cui .NET, C++ e altri.
-5. **Quali sono le opzioni di licenza per utilizzare Aspose.Slides oltre il periodo di prova?**
-   - È possibile acquistare una licenza oppure optare per modelli basati su abbonamento per sbloccare tutte le funzionalità.
+
+**Posso modificare la dimensione del carattere quando imposto un carattere normale predefinito?**  
+Sì, puoi personalizzare le dimensioni e gli stili dei caratteri accedendo a specifici elementi di testo all'interno delle diapositive.
+
+**È possibile visualizzare le miniature di tutte le diapositive di una presentazione?**  
+Assolutamente! Passa attraverso ogni diapositiva usando `pres.getSlides().size()` e applicare di conseguenza la logica di rendering.
+
+**Come gestisco le eccezioni durante il salvataggio delle immagini?**  
+Utilizza blocchi try-catch nel codice di salvataggio delle immagini per gestire in modo efficiente le potenziali eccezioni IOException.
+
+**Aspose.Slides può essere utilizzato con altri linguaggi di programmazione?**  
+Sì, supporta più linguaggi, tra cui .NET, C++ e altri.
+
+**Quali sono le opzioni di licenza per utilizzare Aspose.Slides oltre il periodo di prova?**  
+È possibile acquistare una licenza oppure optare per modelli basati su abbonamento per sbloccare tutte le funzionalità.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Scarica l'ultima versione](https://releases.aspose.com/slides/java/)

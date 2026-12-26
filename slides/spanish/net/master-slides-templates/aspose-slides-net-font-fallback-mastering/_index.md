@@ -175,20 +175,20 @@ Ya has explorado cómo gestionar las opciones de reserva de fuentes en presentac
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una regla de reserva de fuentes en Aspose.Slides?**
-   - Especifica fuentes alternativas para caracteres no admitidos por la fuente principal, lo que garantiza una visualización consistente en todos los sistemas.
+**¿Qué es una regla de reserva de fuentes en Aspose.Slides?**  
+Especifica fuentes alternativas para caracteres no admitidos por la fuente principal, lo que garantiza una visualización consistente en todos los sistemas.
 
-2. **¿Cómo puedo probar la representación de fuentes de mi presentación?**
-   - Renderice diapositivas como imágenes y revíselas en diferentes dispositivos para verificar si hay inconsistencias.
+**¿Cómo puedo probar la representación de fuentes de mi presentación?**  
+Renderice diapositivas como imágenes y revíselas en diferentes dispositivos para verificar si hay inconsistencias.
 
-3. **¿Puedo automatizar este proceso en un lote de presentaciones?**
-   - Sí, cree un script para la aplicación de reglas de respaldo a múltiples archivos usando las capacidades de .NET.
+**¿Puedo automatizar este proceso en un lote de presentaciones?**  
+Sí, cree un script para la aplicación de reglas de respaldo a múltiples archivos usando las capacidades de .NET.
 
-4. **¿Qué debo hacer si mi presentación aún muestra fuentes incorrectas?**
-   - Verifique los rangos de reglas de respaldo y asegúrese de que las fuentes correctas estén instaladas en todos los sistemas de destino.
+**¿Qué debo hacer si mi presentación aún muestra fuentes incorrectas?**  
+Verifique los rangos de reglas de respaldo y asegúrese de que las fuentes correctas estén instaladas en todos los sistemas de destino.
 
-5. **¿Es Aspose.Slides adecuado para aplicaciones a gran escala?**
-   - Por supuesto, está diseñado para gestionar el procesamiento extenso de documentos con alta eficiencia.
+**¿Es Aspose.Slides adecuado para aplicaciones a gran escala?**  
+Por supuesto, está diseñado para gestionar el procesamiento extenso de documentos con alta eficiencia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

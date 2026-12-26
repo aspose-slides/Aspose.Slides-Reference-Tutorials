@@ -161,20 +161,20 @@ Klaar om het uit te proberen? Probeer het eens met het insluiten van video's in 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere video's op één dia insluiten?**
-   - Ja, u kunt meerdere videoframes toevoegen door dit proces voor elk videobestand te herhalen.
+**Kan ik meerdere video's op één dia insluiten?**  
+Ja, u kunt meerdere videoframes toevoegen door dit proces voor elk videobestand te herhalen.
 
-2. **Welke formaten worden ondersteund voor videobestanden?**
-   - Aspose.Slides ondersteunt verschillende veelgebruikte formaten, zoals MP4 en WMV.
+**Welke formaten worden ondersteund voor videobestanden?**  
+Aspose.Slides ondersteunt verschillende veelgebruikte formaten, zoals MP4 en WMV.
 
-3. **Hoe los ik problemen met het afspelen in PowerPoint op?**
-   - Controleer of het videoformaat wordt ondersteund, zorg dat de frame-instellingen correct zijn en controleer de bestandspaden.
+**Hoe los ik problemen met het afspelen in PowerPoint op?**  
+Controleer of het videoformaat wordt ondersteund, zorg dat de frame-instellingen correct zijn en controleer de bestandspaden.
 
-4. **Is het mogelijk om video's van een online bron in te sluiten?**
-   - Momenteel ondersteunt Aspose.Slides het insluiten van video's die lokaal op uw apparaat zijn opgeslagen.
+**Is het mogelijk om video's van een online bron in te sluiten?**  
+Momenteel ondersteunt Aspose.Slides het insluiten van video's die lokaal op uw apparaat zijn opgeslagen.
 
-5. **Kan ik bestaande presentaties aanpassen om video's toe te voegen?**
-   - Ja, u kunt elke bestaande presentatie openen en dezelfde methode gebruiken om nieuwe videoframes in te sluiten.
+**Kan ik bestaande presentaties aanpassen om video's toe te voegen?**  
+Ja, u kunt elke bestaande presentatie openen en dezelfde methode gebruiken om nieuwe videoframes in te sluiten.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

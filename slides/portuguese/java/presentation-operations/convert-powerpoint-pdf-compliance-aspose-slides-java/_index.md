@@ -143,20 +143,20 @@ Agora você aprendeu a converter apresentações do PowerPoint em PDFs com níve
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os benefícios de usar a conformidade com o PDF/A-2a?**
-   - Garante arquivamento e acessibilidade de longo prazo.
+**Quais são os benefícios de usar a conformidade com o PDF/A-2a?**  
+Garante arquivamento e acessibilidade de longo prazo.
 
-2. **Posso converter apresentações com elementos multimídia para PDF?**
-   - Sim, mas certifique-se de que todos os elementos sejam compatíveis com o nível de conformidade do PDF escolhido.
+**Posso converter apresentações com elementos multimídia para PDF?**  
+Sim, mas certifique-se de que todos os elementos sejam compatíveis com o nível de conformidade do PDF escolhido.
 
-3. **Como lidar com arquivos grandes de forma eficiente em Java com o Aspose.Slides?**
-   - Otimize o uso de memória e considere usar fluxos para manipular dados.
+**Como lidar com arquivos grandes de forma eficiente em Java com o Aspose.Slides?**  
+Otimize o uso de memória e considere usar fluxos para manipular dados.
 
-4. **E se meu aplicativo travar durante a conversão?**
-   - Verifique a configuração do seu ambiente, certifique-se de que está usando versões de biblioteca compatíveis e gerencie os recursos corretamente.
+**E se meu aplicativo travar durante a conversão?**  
+Verifique a configuração do seu ambiente, certifique-se de que está usando versões de biblioteca compatíveis e gerencie os recursos corretamente.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias detalhados e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias detalhados e exemplos de código.
 
 ## Recursos
 

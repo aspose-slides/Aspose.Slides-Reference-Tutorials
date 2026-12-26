@@ -145,16 +145,21 @@ Việc thành thạo cấu hình trạng thái xem bình thường với Aspose.
 **Các bước tiếp theo:** Khám phá thêm các tùy chọn tùy chỉnh trong Aspose.Slides hoặc tích hợp các kỹ thuật này vào các dự án hiện tại của bạn để cải thiện sự tương tác và tính rõ ràng của người dùng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI như đã nêu ở trên.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc đăng ký giấy phép tạm thời hoặc mua để mở khóa đầy đủ tính năng.
-3. **Một số vấn đề thường gặp khi cấu hình thuộc tính chế độ xem là gì?**
-   - Đảm bảo đường dẫn trình bày của bạn là chính xác và luôn loại bỏ `Presentation` các đối tượng một cách hợp lý để tránh rò rỉ bộ nhớ.
-4. **Làm thế nào để khắc phục sự cố hiển thị trong bài thuyết trình?**
-   - Kiểm tra lại các thiết lập được áp dụng để xem thuộc tính và thử nghiệm trên các thiết bị khác nhau để đảm bảo tính nhất quán.
-5. **Aspose.Slides có thể tích hợp với các hệ thống khác không?**
-   - Có, nó cung cấp các API mở rộng có thể được sử dụng kết hợp với cơ sở dữ liệu, dịch vụ web hoặc ứng dụng tùy chỉnh.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet UI như đã nêu ở trên.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc đăng ký giấy phép tạm thời hoặc mua để mở khóa đầy đủ tính năng.
+
+**Một số vấn đề thường gặp khi cấu hình thuộc tính chế độ xem là gì?**  
+Đảm bảo đường dẫn trình bày của bạn là chính xác và luôn loại bỏ `Presentation` các đối tượng một cách hợp lý để tránh rò rỉ bộ nhớ.
+
+**Làm thế nào để khắc phục sự cố hiển thị trong bài thuyết trình?**  
+Kiểm tra lại các thiết lập được áp dụng để xem thuộc tính và thử nghiệm trên các thiết bị khác nhau để đảm bảo tính nhất quán.
+
+**Aspose.Slides có thể tích hợp với các hệ thống khác không?**  
+Có, nó cung cấp các API mở rộng có thể được sử dụng kết hợp với cơ sở dữ liệu, dịch vụ web hoặc ứng dụng tùy chỉnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

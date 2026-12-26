@@ -95,16 +95,22 @@ Al trabajar con Aspose.Slides, tenga en cuenta los siguientes consejos:
 Al configurar el ángulo de rotación del título del eje de un gráfico con Aspose.Slides para .NET, puede mejorar significativamente la claridad y el aspecto estético de sus presentaciones. Esta función es solo una parte de las potentes opciones de personalización disponibles con Aspose.Slides. ¡Explore más para descubrir funciones más avanzadas!
 **Próximos pasos**Pruebe a implementar esta solución en su próximo proyecto de presentación y vea cómo mejora su narración de datos.
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se muestra arriba.
-2. **¿Puedo rotar ambos títulos de ejes simultáneamente?**
-   - Sí, aplique métodos similares al título del eje horizontal.
-3. **¿Qué pasa si mi gráfico no se actualiza después de cambiar la configuración?**
-   - Asegúrese de guardar su presentación y verificar si hay errores de sintaxis en su código.
-4. **¿Existe un límite sobre cuánto puedo rotar el título de un eje?**
-   - El ángulo de rotación varía de -180 a 180 grados.
-5. **¿Dónde puedo encontrar más recursos sobre la personalización de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos.
+
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se muestra arriba.
+
+**¿Puedo rotar ambos títulos de ejes simultáneamente?**  
+Sí, aplique métodos similares al título del eje horizontal.
+
+**¿Qué pasa si mi gráfico no se actualiza después de cambiar la configuración?**  
+Asegúrese de guardar su presentación y verificar si hay errores de sintaxis en su código.
+
+**¿Existe un límite sobre cuánto puedo rotar el título de un eje?**  
+El ángulo de rotación varía de -180 a 180 grados.
+
+**¿Dónde puedo encontrar más recursos sobre la personalización de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos.
+
 ## Recursos
 - **Documentación**: [Referencia de Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Descargar**: [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/)

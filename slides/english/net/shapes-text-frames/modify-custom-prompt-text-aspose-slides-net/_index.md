@@ -142,16 +142,21 @@ Explore more features of Aspose.Slides or integrate it with other systems for a 
 We encourage you to try modifying your own PowerPoint slides now! If you have any questions, feel free to explore our resources or reach out on the support forums.
 
 ## FAQ Section
-1. **Can I modify text in all types of placeholders?**
-   - Yes, as long as they are recognized by Aspose.Slides and can be cast to `AutoShape`.
-2. **Is it possible to change prompt text for multiple slides?**
-   - Absolutely! Extend the loop to iterate over all slides.
-3. **How do I handle custom layouts?**
-   - Custom layouts might require manual identification of placeholders.
-4. **What if my presentation doesn't load?**
-   - Ensure file paths are correct and that you have appropriate permissions.
-5. **Can Aspose.Slides work with cloud storage?**
-   - Yes, it can integrate with various cloud services for seamless operation.
+
+**Can I modify text in all types of placeholders?**  
+Yes, as long as they are recognized by Aspose.Slides and can be cast to `AutoShape`.
+
+**Is it possible to change prompt text for multiple slides?**  
+Absolutely! Extend the loop to iterate over all slides.
+
+**How do I handle custom layouts?**  
+Custom layouts might require manual identification of placeholders.
+
+**What if my presentation doesn't load?**  
+Ensure file paths are correct and that you have appropriate permissions.
+
+**Can Aspose.Slides work with cloud storage?**  
+Yes, it can integrate with various cloud services for seamless operation.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

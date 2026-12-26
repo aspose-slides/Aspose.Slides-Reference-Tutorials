@@ -159,16 +159,20 @@ Les prochaines étapes incluent l’exploration d’autres fonctionnalités four
 
 ## Section FAQ
 
-1. **Comment gérer les présentations volumineuses lors de la conversion ?**
-   - Pensez à ajuster les paramètres de qualité et à diviser les diapositives en lots plus petits si nécessaire.
-2. **Puis-je personnaliser l’apparence des sorties HTML ?**
-   - Oui, stylisez davantage votre HTML à l'aide de CSS après la conversion initiale.
-3. **Que faire si ma conversion PDF est lente ?**
-   - Vérifiez les mesures de performances du système et envisagez d’optimiser la taille du fichier de présentation avant la conversion.
-4. **Existe-t-il un moyen de traiter par lots plusieurs présentations à la fois ?**
-   - Parcourez les fichiers d'un répertoire en appliquant la même logique de conversion pour chacun par programmation.
-5. **Comment résoudre les problèmes de licence avec Aspose.Slides ?**
-   - Assurez-vous que votre fichier de licence est correctement spécifié et chargé comme indiqué ci-dessus.
+**Comment gérer les présentations volumineuses lors de la conversion ?**  
+Pensez à ajuster les paramètres de qualité et à diviser les diapositives en lots plus petits si nécessaire.
+
+**Puis-je personnaliser l’apparence des sorties HTML ?**  
+Oui, stylisez davantage votre HTML à l'aide de CSS après la conversion initiale.
+
+**Que faire si ma conversion PDF est lente ?**  
+Vérifiez les mesures de performances du système et envisagez d’optimiser la taille du fichier de présentation avant la conversion.
+
+**Existe-t-il un moyen de traiter par lots plusieurs présentations à la fois ?**  
+Parcourez les fichiers d'un répertoire en appliquant la même logique de conversion pour chacun par programmation.
+
+**Comment résoudre les problèmes de licence avec Aspose.Slides ?**  
+Assurez-vous que votre fichier de licence est correctement spécifié et chargé comme indiqué ci-dessus.
 
 ## Ressources
 - **Documentation**: Explorez-en plus sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

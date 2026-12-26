@@ -107,16 +107,22 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre programozottan kör
 ### Következő lépések
 Fedezze fel a lehetőségeket a diagramstílusok testreszabásával, további diagramtípusok hozzáadásával, vagy más Aspose-összetevők, például az Aspose.Cells integrálásával a továbbfejlesztett adatkezelési képességek érdekében.
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**  
-   Egy robusztus függvénykönyvtár PowerPoint-bemutatók programozott kezeléséhez .NET-ben.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**  
-   Igen, de korlátozásokkal. Érdemes lehet ingyenes próbaverziót beszerezni, vagy licencet vásárolni a teljes funkciókhoz.
-3. **Hogyan frissíthetem dinamikusan a diagram adatait?**  
-   Használjon külső munkafüzeteket, és állítsa be azok URL-címeit a `SetExternalWorkbook` módszer.
-4. **Az Aspose.Slides több platformon is használható?**  
-   Igen, támogatja a .NET Framework és a .NET Core/.NET 5+ verziókat Windows, macOS és Linux rendszereken.
-5. **Milyen más diagramtípusok támogatottak?**  
-   A kördiagramok mellett oszlopdiagramokat, vonaldiagramokat és egyebeket is létrehozhatsz az Aspose.Slides segítségével.
+
+**Mi az Aspose.Slides?**  
+Egy robusztus függvénykönyvtár PowerPoint-bemutatók programozott kezeléséhez .NET-ben.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Érdemes lehet ingyenes próbaverziót beszerezni, vagy licencet vásárolni a teljes funkciókhoz.
+
+**Hogyan frissíthetem dinamikusan a diagram adatait?**  
+Használjon külső munkafüzeteket, és állítsa be azok URL-címeit a `SetExternalWorkbook` módszer.
+
+**Az Aspose.Slides több platformon is használható?**  
+Igen, támogatja a .NET Framework és a .NET Core/.NET 5+ verziókat Windows, macOS és Linux rendszereken.
+
+**Milyen más diagramtípusok támogatottak?**  
+A kördiagramok mellett oszlopdiagramokat, vonaldiagramokat és egyebeket is létrehozhatsz az Aspose.Slides segítségével.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)
 - [Legújabb verzió letöltése](https://releases.aspose.com/slides/net/)

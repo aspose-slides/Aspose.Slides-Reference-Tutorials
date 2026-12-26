@@ -136,20 +136,20 @@ Redo att testa det? Implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att hämta Office Interop Shape-ID:n?**
-   - Att unikt identifiera och manipulera former i en PowerPoint-presentation programmatiskt.
+**Vad är syftet med att hämta Office Interop Shape-ID:n?**  
+Att unikt identifiera och manipulera former i en PowerPoint-presentation programmatiskt.
 
-2. **Hur kan jag hantera stora presentationer effektivt med Aspose.Slides för Java?**
-   - Använd effektiva minneshanteringstekniker och kassera resurser snabbt.
+**Hur kan jag hantera stora presentationer effektivt med Aspose.Slides för Java?**  
+Använd effektiva minneshanteringstekniker och kassera resurser snabbt.
 
-3. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för utökad utvärdering.
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för utökad utvärdering.
 
-4. **Vilka är några vanliga problem när man konfigurerar Aspose.Slides?**
-   - Felaktiga beroenden i din byggkonfiguration och versionsmatchningar mellan JDK och Aspose.Slides.
+**Vilka är några vanliga problem när man konfigurerar Aspose.Slides?**  
+Felaktiga beroenden i din byggkonfiguration och versionsmatchningar mellan JDK och Aspose.Slides.
 
-5. **Hur integrerar jag Aspose.Slides i en befintlig Java-applikation?**
-   - Lägg till biblioteket som ett beroende via Maven, Gradle eller direkt nedladdning, och initiera sedan `Presentation` klass med dina filer.
+**Hur integrerar jag Aspose.Slides i en befintlig Java-applikation?**  
+Lägg till biblioteket som ett beroende via Maven, Gradle eller direkt nedladdning, och initiera sedan `Presentation` klass med dina filer.
 
 ## Resurser
 

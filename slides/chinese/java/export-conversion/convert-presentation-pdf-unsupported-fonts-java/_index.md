@@ -142,16 +142,21 @@ pres.save(outFilePath, SaveFormat.Pdf, pdfOptions);
 准备好尝试了吗？访问以下资源，立即开始实施！
 
 ## 常见问题解答部分
-1. **PDF 转换中的栅格化是什么？** 
-   栅格化将文本转换为图像，确保不受支持的字体正确显示。
-2. **我可以免费使用 Aspose.Slides 吗？**
-   是的，免费试用可以让您探索其功能。
-3. **如何高效地处理大型演示文稿？**
-   尽可能使用内存管理实践和批处理。
-4. **常见的转换问题有哪些？**
-   字体渲染问题和文件路径错误经常发生。
-5. **在哪里可以找到有关 Aspose.Slides for Java 的更多信息？**
-   访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得详细指南。
+
+**PDF 转换中的栅格化是什么？**  
+栅格化将文本转换为图像，确保不受支持的字体正确显示。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，免费试用可以让您探索其功能。
+
+**如何高效地处理大型演示文稿？**  
+尽可能使用内存管理实践和批处理。
+
+**常见的转换问题有哪些？**  
+字体渲染问题和文件路径错误经常发生。
+
+**在哪里可以找到有关 Aspose.Slides for Java 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得详细指南。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

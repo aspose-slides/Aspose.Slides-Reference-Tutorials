@@ -134,16 +134,21 @@ Dans ce tutoriel, nous avons exploré comment accéder aux propriétés de prés
 - Découvrez d’autres fonctionnalités d’Aspose.Slides pour améliorer davantage vos présentations par programmation.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de gérer les fichiers PowerPoint dans les applications .NET, notamment de créer, de modifier et de convertir des présentations.
-2. **Comment démarrer avec Aspose.Slides pour .NET ?**
-   - Installez la bibliothèque via le gestionnaire de packages NuGet ou à l’aide des commandes .NET CLI fournies ci-dessus.
-3. **Puis-je accéder aux propriétés personnalisées dans les fichiers PPTX ?**
-   - Oui, Aspose.Slides prend en charge l’accès aux propriétés de document intégrées et personnalisées.
-4. **Quels sont les cas d’utilisation courants pour accéder aux propriétés de présentation ?**
-   - Utilisez-le pour le suivi des versions de documents, l'analyse des métadonnées ou l'intégration avec d'autres systèmes d'entreprise.
-5. **Existe-t-il des limitations à l’essai gratuit d’Aspose.Slides ?**
-   - L'essai gratuit vous permet de tester les fonctionnalités, mais peut comporter des restrictions d'utilisation telles que des filigranes sur les fichiers de sortie.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de gérer les fichiers PowerPoint dans les applications .NET, notamment de créer, de modifier et de convertir des présentations.
+
+**Comment démarrer avec Aspose.Slides pour .NET ?**  
+Installez la bibliothèque via le gestionnaire de packages NuGet ou à l’aide des commandes .NET CLI fournies ci-dessus.
+
+**Puis-je accéder aux propriétés personnalisées dans les fichiers PPTX ?**  
+Oui, Aspose.Slides prend en charge l’accès aux propriétés de document intégrées et personnalisées.
+
+**Quels sont les cas d’utilisation courants pour accéder aux propriétés de présentation ?**  
+Utilisez-le pour le suivi des versions de documents, l'analyse des métadonnées ou l'intégration avec d'autres systèmes d'entreprise.
+
+**Existe-t-il des limitations à l’essai gratuit d’Aspose.Slides ?**  
+L'essai gratuit vous permet de tester les fonctionnalités, mais peut comporter des restrictions d'utilisation telles que des filigranes sur les fichiers de sortie.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)

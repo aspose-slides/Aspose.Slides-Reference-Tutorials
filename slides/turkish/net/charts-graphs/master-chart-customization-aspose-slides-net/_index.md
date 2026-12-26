@@ -152,16 +152,21 @@ Artık Aspose.Slides for .NET sunumlarında gereksiz grafik öğelerini gizleme 
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Grafiğimde belirli bir ekseni nasıl gizlerim?**
-   - Ayarlamak `IsVisible` İstenilen eksenin özelliği `false`.
-2. **Veri etiketlerinin rengini değiştirebilir miyim?**
-   - Evet, kullan `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` özelleştirme için.
-3. **Daha sonra tekrar ızgara çizgilerini göstermem gerekirse ne olur?**
-   - Basitçe ayarlayın `FillType` görünür bir seçeneğe geri dön `Solid`.
-4. **Bu özelleştirmeleri tek bir sunumdaki birden fazla grafiğe nasıl uygulayabilirim?**
-   - Her slayt üzerinde yineleme yapın ve değişiklikleri benzer şekilde uygulayın.
-5. **Benzer özelleştirme seçeneklerine sahip diğer grafik türleri için destek var mı?**
-   - Evet, Aspose.Slides çeşitli grafik türlerini destekler; ayrıntılar için belgelere bakın.
+
+**Grafiğimde belirli bir ekseni nasıl gizlerim?**  
+Ayarlamak `IsVisible` İstenilen eksenin özelliği `false`.
+
+**Veri etiketlerinin rengini değiştirebilir miyim?**  
+Evet, kullan `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` özelleştirme için.
+
+**Daha sonra tekrar ızgara çizgilerini göstermem gerekirse ne olur?**  
+Basitçe ayarlayın `FillType` görünür bir seçeneğe geri dön `Solid`.
+
+**Bu özelleştirmeleri tek bir sunumdaki birden fazla grafiğe nasıl uygulayabilirim?**  
+Her slayt üzerinde yineleme yapın ve değişiklikleri benzer şekilde uygulayın.
+
+**Benzer özelleştirme seçeneklerine sahip diğer grafik türleri için destek var mı?**  
+Evet, Aspose.Slides çeşitli grafik türlerini destekler; ayrıntılar için belgelere bakın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

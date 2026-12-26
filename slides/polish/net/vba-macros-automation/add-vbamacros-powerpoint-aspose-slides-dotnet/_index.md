@@ -145,16 +145,21 @@ Podczas pracy z Aspose.Slides i VBA w .NET:
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodawać VBAMacros do prezentacji PowerPoint przy użyciu Aspose.Slides dla .NET. Ta funkcja może znacznie ulepszyć Twoje prezentacje i wydajnie automatyzować zadania. Dowiedz się więcej, dodając złożone makra lub integrując je z innymi interfejsami API.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, można używać go w trybie ewaluacyjnym, ale niektóre funkcje są ograniczone.
-2. **A co jeśli `stdole` Biblioteka nie jest dostępna w moim systemie?**
-   - Upewnij się, że instalacja pakietu Office została ukończona i ścieżki do bibliotek są ustawione poprawnie.
-3. **Jak radzić sobie z błędami podczas wykonywania makra?**
-   - Do obsługi błędów używaj bloków try-catch w kodzie VBA.
-4. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, ale ważne jest zarządzanie zasobami i optymalizacja wydajności, tak jak omówiono wcześniej.
-5. **Czy istnieje limit liczby makr, które mogę dodać?**
-   - Nie ma konkretnych ograniczeń, ale należy postępować zgodnie z najlepszymi praktykami w zakresie łatwości utrzymania.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, można używać go w trybie ewaluacyjnym, ale niektóre funkcje są ograniczone.
+
+**A co jeśli `stdole` Biblioteka nie jest dostępna w moim systemie?**  
+Upewnij się, że instalacja pakietu Office została ukończona i ścieżki do bibliotek są ustawione poprawnie.
+
+**Jak radzić sobie z błędami podczas wykonywania makra?**  
+Do obsługi błędów używaj bloków try-catch w kodzie VBA.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, ale ważne jest zarządzanie zasobami i optymalizacja wydajności, tak jak omówiono wcześniej.
+
+**Czy istnieje limit liczby makr, które mogę dodać?**  
+Nie ma konkretnych ograniczeń, ale należy postępować zgodnie z najlepszymi praktykami w zakresie łatwości utrzymania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

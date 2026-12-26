@@ -149,20 +149,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint tablo hücrelerindeki
 Bunu projelerinizde uygulamaya hazır mısınız? Aşağıdaki kaynaklara göz atın ve bugün metin hizalamasıyla denemeler yapmaya başlayın!
 
 ## SSS Bölümü
-1. **Metni yatay ve dikey olarak nasıl ortaya hizalarım?**
-   Kullanmak `TextAnchorType.Center` yatay merkezleme ve `TextVerticalType.Vertical270` dikey konumlandırma için.
 
-2. **Aspose.Slides mevcut sunumları değiştirebilir mi?**
-   Evet, mevcut bir sunumu yükleyip ihtiyacınıza göre değiştirebilirsiniz.
+**Metni yatay ve dikey olarak nasıl ortaya hizalarım?**  
+Kullanmak `TextAnchorType.Center` yatay merkezleme ve `TextVerticalType.Vertical270` dikey konumlandırma için.
 
-3. **Aspose.Slides'ı yerel PowerPoint düzenlemesine göre kullanmanın başlıca avantajları nelerdir?**
-   Aspose.Slides, programatik kontrol sunarak tekrarlayan görevlerin otomatikleştirilmesini ve diğer sistemlerle entegrasyonunu kolaylaştırır.
+**Aspose.Slides mevcut sunumları değiştirebilir mi?**  
+Evet, mevcut bir sunumu yükleyip ihtiyacınıza göre değiştirebilirsiniz.
 
-4. **Aspose.Slides'ta metin hizalama yöntemleri arasında performans farkı var mı?**
-   Metin hizalaması kütüphane içerisinde optimize edilmiştir; ancak verimliliği sağlamak için her zaman kendi özel kullanım durumlarınız için testler yapın.
+**Aspose.Slides'ı yerel PowerPoint düzenlemesine göre kullanmanın başlıca avantajları nelerdir?**  
+Aspose.Slides, programatik kontrol sunarak tekrarlayan görevlerin otomatikleştirilmesini ve diğer sistemlerle entegrasyonunu kolaylaştırır.
 
-5. **Aspose.Slides'ı kullanarak metni istediğim açıda döndürebilir miyim?**
-   Evet, `TextVerticalType` Dikey hizalama için Vertical270 dahil olmak üzere çeşitli dönüş açılarını destekler.
+**Aspose.Slides'ta metin hizalama yöntemleri arasında performans farkı var mı?**  
+Metin hizalaması kütüphane içerisinde optimize edilmiştir; ancak verimliliği sağlamak için her zaman kendi özel kullanım durumlarınız için testler yapın.
+
+**Aspose.Slides'ı kullanarak metni istediğim açıda döndürebilir miyim?**  
+Evet, `TextVerticalType` Dikey hizalama için Vertical270 dahil olmak üzere çeşitli dönüş açılarını destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

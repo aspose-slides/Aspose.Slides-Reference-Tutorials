@@ -138,16 +138,20 @@ Próbáld ki ezeket a változtatásokat a következő PowerPoint-projektedben, �
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-2. **Módosíthatom a diagramjaimban található más típusú tengelyeket?**
-   - Igen, a függőleges tengelyeket vagy a másodlagos tengelyeket hasonló módszerekkel vizsgálja.
-3. **Mi van, ha a diagram nem az első dián van?**
-   - Módosítsd a kódot a megfelelő diaindex eléréséhez.
-4. **Hogyan kezelhetem a több diagramot tartalmazó prezentációkat?**
-   - Végigmegy az alakzatokon, és típus szerint azonosítja a diagramokat a módosítás előtt.
-5. **Vannak-e korlátozások az ingyenes próbalicenc használatára vonatkozóan?**
-   - Az ingyenes próbaverzióknak lehetnek felhasználási korlátaik, de teljes funkcionalitást tesztelnek.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Módosíthatom a diagramjaimban található más típusú tengelyeket?**  
+Igen, a függőleges tengelyeket vagy a másodlagos tengelyeket hasonló módszerekkel vizsgálja.
+
+**Mi van, ha a diagram nem az első dián van?**  
+Módosítsd a kódot a megfelelő diaindex eléréséhez.
+
+**Hogyan kezelhetem a több diagramot tartalmazó prezentációkat?**  
+Végigmegy az alakzatokon, és típus szerint azonosítja a diagramokat a módosítás előtt.
+
+**Vannak-e korlátozások az ingyenes próbalicenc használatára vonatkozóan?**  
+Az ingyenes próbaverzióknak lehetnek felhasználási korlátaik, de teljes funkcionalitást tesztelnek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

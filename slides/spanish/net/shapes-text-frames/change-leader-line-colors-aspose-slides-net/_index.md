@@ -139,16 +139,20 @@ Ahora sabe cómo cambiar los colores de las líneas guía en gráficos de PowerP
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para .NET?** 
-   Es una biblioteca para crear y manipular programáticamente presentaciones de PowerPoint.
-2. **¿Puedo cambiar los colores de otros elementos del gráfico con Aspose.Slides?**
-   Sí, puedes personalizar varios elementos del gráfico, como puntos de datos, ejes y más.
-3. **¿Hay soporte para .NET Core?**
-   Sí, Aspose.Slides es compatible con .NET Standard y con proyectos .NET Core.
-4. **¿Cómo solicito una licencia temporal?**
-   Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-5. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Slides?**
-   Asegúrese de que su entorno de desarrollo sea compatible con .NET Framework o .NET Core, según corresponda.
+**¿Para qué se utiliza Aspose.Slides para .NET?**  
+Es una biblioteca para crear y manipular programáticamente presentaciones de PowerPoint.
+
+**¿Puedo cambiar los colores de otros elementos del gráfico con Aspose.Slides?**  
+Sí, puedes personalizar varios elementos del gráfico, como puntos de datos, ejes y más.
+
+**¿Hay soporte para .NET Core?**  
+Sí, Aspose.Slides es compatible con .NET Standard y con proyectos .NET Core.
+
+**¿Cómo solicito una licencia temporal?**  
+Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Slides?**  
+Asegúrese de que su entorno de desarrollo sea compatible con .NET Framework o .NET Core, según corresponda.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -136,20 +136,20 @@ Nous vous encourageons à tester la mise en œuvre décrite dans ce guide et à 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides`.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides`.
 
-2. **Puis-je enregistrer des présentations dans des formats autres que PPTX à l’aide de flux ?**
-   - Oui, précisez le format souhaité dans `SaveFormat` lors de l'appel `save()`.
+**Puis-je enregistrer des présentations dans des formats autres que PPTX à l’aide de flux ?**  
+Oui, précisez le format souhaité dans `SaveFormat` lors de l'appel `save()`.
 
-3. **Quels sont les problèmes courants avec Aspose.Slides pour Python ?**
-   - Des problèmes d'installation ou de licence surviennent généralement ; assurez-vous que vos étapes de configuration et d'acquisition de licence sont correctement suivies.
+**Quels sont les problèmes courants avec Aspose.Slides pour Python ?**  
+Des problèmes d'installation ou de licence surviennent généralement ; assurez-vous que vos étapes de configuration et d'acquisition de licence sont correctement suivies.
 
-4. **Est-il possible d'ajouter des éléments multimédias en utilisant cette méthode ?**
-   - Oui, vous pouvez ajouter des images, de l'audio et des images vidéo par programmation.
+**Est-il possible d'ajouter des éléments multimédias en utilisant cette méthode ?**  
+Oui, vous pouvez ajouter des images, de l'audio et des images vidéo par programmation.
 
-5. **Où puis-je trouver plus de ressources pour Aspose.Slides pour Python ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des exemples.
+**Où puis-je trouver plus de ressources pour Aspose.Slides pour Python ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des exemples.
 
 ## Ressources
 

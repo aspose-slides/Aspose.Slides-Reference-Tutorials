@@ -124,16 +124,22 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte de ces conseils pour op
 ## Conclusion
 En suivant ce guide, vous avez appris à convertir des images SVG en groupes de formes avec Aspose.Slides pour Java. Cette fonctionnalité ouvre de nouvelles possibilités pour créer des présentations dynamiques et attrayantes. Pour approfondir vos connaissances, explorez les fonctionnalités supplémentaires d'Aspose.Slides et expérimentez l'intégration de ces techniques dans des projets plus complexes.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - C'est une bibliothèque puissante qui permet la manipulation programmatique des présentations PowerPoint en Java.
-2. **Comment puis-je commencer à convertir des SVG en formes ?**
-   - Suivez les étapes de configuration et de mise en œuvre décrites dans ce guide.
-3. **Puis-je utiliser Aspose.Slides avec d’autres frameworks Java ?**
-   - Oui, il est compatible avec la plupart des environnements de développement basés sur Java.
-4. **Quelles sont les limites de l’utilisation d’Aspose.Slides pour Java ?**
-   - Une licence est requise pour accéder à toutes les fonctionnalités ; les performances peuvent varier en fonction des ressources système.
-5. **Comment puis-je résoudre les problèmes courants dans le processus de conversion ?**
-   - Assurez-vous que les chemins et les types d’objets sont corrects et utilisez des outils de débogage pour détecter les erreurs.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+C'est une bibliothèque puissante qui permet la manipulation programmatique des présentations PowerPoint en Java.
+
+**Comment puis-je commencer à convertir des SVG en formes ?**  
+Suivez les étapes de configuration et de mise en œuvre décrites dans ce guide.
+
+**Puis-je utiliser Aspose.Slides avec d’autres frameworks Java ?**  
+Oui, il est compatible avec la plupart des environnements de développement basés sur Java.
+
+**Quelles sont les limites de l’utilisation d’Aspose.Slides pour Java ?**  
+Une licence est requise pour accéder à toutes les fonctionnalités ; les performances peuvent varier en fonction des ressources système.
+
+**Comment puis-je résoudre les problèmes courants dans le processus de conversion ?**  
+Assurez-vous que les chemins et les types d’objets sont corrects et utilisez des outils de débogage pour détecter les erreurs.
+
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Télécharger:** [Dernières sorties](https://releases.aspose.com/slides/java/)

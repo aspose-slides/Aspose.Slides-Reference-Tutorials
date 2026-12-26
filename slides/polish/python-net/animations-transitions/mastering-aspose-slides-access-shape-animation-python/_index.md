@@ -129,16 +129,21 @@ W tym samouczku pokazaliśmy, jak uzyskać dostęp i pobrać efekty animacji ksz
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie prezentacji PowerPoint.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip: `pip install aspose.slides`.
-3. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na więcej funkcji.
-4. **Czym są efekty animacji w prezentacjach?**
-   - Są to dynamiczne zmiany, które powodują, że elementy slajdów poruszają się lub pojawiają się/znikają w trakcie prezentacji.
-5. **Jak mogę efektywnie zarządzać dużymi prezentacjami za pomocą Aspose.Slides?**
-   - Załaduj tylko niezbędne slajdy i kształty oraz wykorzystaj techniki zarządzania pamięcią.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe tworzenie prezentacji PowerPoint.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na więcej funkcji.
+
+**Czym są efekty animacji w prezentacjach?**  
+Są to dynamiczne zmiany, które powodują, że elementy slajdów poruszają się lub pojawiają się/znikają w trakcie prezentacji.
+
+**Jak mogę efektywnie zarządzać dużymi prezentacjami za pomocą Aspose.Slides?**  
+Załaduj tylko niezbędne slajdy i kształty oraz wykorzystaj techniki zarządzania pamięcią.
 
 ## Zasoby
 Aby uzyskać więcej informacji i poznać szczegóły:

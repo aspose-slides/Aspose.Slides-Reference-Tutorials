@@ -115,16 +115,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 다음 단계에서는 Aspose.Slides의 다른 기능들을 살펴보거나 Python의 데이터 시각화 기능을 더 심층적으로 살펴보겠습니다. 다음 프로젝트에서 이러한 기법들을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python을 사용하여 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
-3. **여러 차트 유형에 사용할 수 있나요?**
-   - 네, 사용자 정의 기술은 Aspose.Slides에서 사용할 수 있는 다양한 차트 유형에 적용됩니다.
-4. **내 레전드 사용자 정의가 올바르게 표시되지 않으면 어떻게 되나요?**
-   - 분수 계산을 다시 한번 확인하고 매개변수가 차트 크기를 초과하지 않는지 확인하세요.
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python을 사용하여 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
+
+**여러 차트 유형에 사용할 수 있나요?**  
+네, 사용자 정의 기술은 Aspose.Slides에서 사용할 수 있는 다양한 차트 유형에 적용됩니다.
+
+**내 레전드 사용자 정의가 올바르게 표시되지 않으면 어떻게 되나요?**  
+분수 계산을 다시 한번 확인하고 매개변수가 차트 크기를 초과하지 않는지 확인하세요.
+
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides 파이썬 참조](https://reference.aspose.com/slides/python-net/)

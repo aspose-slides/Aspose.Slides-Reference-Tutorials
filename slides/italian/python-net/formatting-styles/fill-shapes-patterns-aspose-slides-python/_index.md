@@ -127,16 +127,21 @@ Ora hai imparato a riempire le forme con pattern usando Aspose.Slides per Python
 Ti invitiamo ad applicare queste competenze al tuo prossimo progetto e a scoprire quanto più efficaci potranno diventare le tue presentazioni. Buona programmazione!
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Slides su Windows e Mac?**
-   - Sì, è multipiattaforma.
-2. **Quali sono gli stili di pattern migliori per la leggibilità?**
-   - Per mantenere la chiarezza, sono adatti motivi chiari come il traliccio o le semplici strisce.
-3. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Se possibile, suddivideteli in segmenti più piccoli e ottimizzate l'utilizzo delle risorse.
-4. **C'è un limite al numero di forme che posso riempire con motivi?**
-   - Le prestazioni possono peggiorare con un uso eccessivo, quindi l'equilibrio è fondamentale.
-5. **Posso esportare la mia presentazione in formati diversi da PPTX?**
-   - Sì, Aspose.Slides supporta vari formati come PDF e immagini.
+
+**Posso usare Aspose.Slides su Windows e Mac?**  
+Sì, è multipiattaforma.
+
+**Quali sono gli stili di pattern migliori per la leggibilità?**  
+Per mantenere la chiarezza, sono adatti motivi chiari come il traliccio o le semplici strisce.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Se possibile, suddivideteli in segmenti più piccoli e ottimizzate l'utilizzo delle risorse.
+
+**C'è un limite al numero di forme che posso riempire con motivi?**  
+Le prestazioni possono peggiorare con un uso eccessivo, quindi l'equilibrio è fondamentale.
+
+**Posso esportare la mia presentazione in formati diversi da PPTX?**  
+Sì, Aspose.Slides supporta vari formati come PDF e immagini.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

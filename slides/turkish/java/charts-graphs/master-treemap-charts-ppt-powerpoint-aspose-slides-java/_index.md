@@ -169,16 +169,21 @@ Performansı optimize etmek, özellikle büyük veri kümeleri için çok öneml
 Bu öğreticiyi takip ederek, Aspose.Slides for Java kullanarak PowerPoint'te bir TreeMap grafiğinin nasıl oluşturulacağını ve özelleştirileceğini öğrendiniz. Bu güçlü özellik, hiyerarşik veri yapılarına dair net içgörüler sağlayarak sunumlarınızı geliştirebilir. Aspose.Slides yeteneklerini daha fazla keşfetmek için diğer grafik türlerine ve gelişmiş özelleştirme seçeneklerine dalmayı düşünün.
 
 ## SSS Bölümü
-1. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümünü kullanarak sınırlı işlevlerle deneyebilirsiniz.
-2. **Aspose.Slides'ın daha yeni bir sürümüne nasıl güncelleyebilirim?**
-   - Mevcut bağımlılığınızı değiştirin `pom.xml` veya `build.gradle` yeni versiyon numarasıyla projenizi yeniden derleyin.
-3. **Ya grafik verilerim bellek sınırlarını aşarsa?**
-   - Daha küçük parçaları işleyerek veya daha verimli algoritmalar kullanarak veri işlemeyi optimize edin.
-4. **Aspose.Slides tüm Java ortamlarıyla uyumlu mudur?**
-   - JDK 16 veya üzeri gereklidir; kurulumdan önce uyumluluğu kontrol edin.
-5. **TreeMap grafiklerinin görünümünü daha fazla özelleştirebilir miyim?**
-   - Evet, daha derinlemesine özelleştirme için API belgelerindeki ek stil seçeneklerini keşfedin.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümünü kullanarak sınırlı işlevlerle deneyebilirsiniz.
+
+**Aspose.Slides'ın daha yeni bir sürümüne nasıl güncelleyebilirim?**  
+Mevcut bağımlılığınızı değiştirin `pom.xml` veya `build.gradle` yeni versiyon numarasıyla projenizi yeniden derleyin.
+
+**Ya grafik verilerim bellek sınırlarını aşarsa?**  
+Daha küçük parçaları işleyerek veya daha verimli algoritmalar kullanarak veri işlemeyi optimize edin.
+
+**Aspose.Slides tüm Java ortamlarıyla uyumlu mudur?**  
+JDK 16 veya üzeri gereklidir; kurulumdan önce uyumluluğu kontrol edin.
+
+**TreeMap grafiklerinin görünümünü daha fazla özelleştirebilir miyim?**  
+Evet, daha derinlemesine özelleştirme için API belgelerindeki ek stil seçeneklerini keşfedin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

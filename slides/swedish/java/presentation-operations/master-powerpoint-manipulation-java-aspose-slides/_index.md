@@ -195,17 +195,17 @@ Redo att omsätta dina nyfunna kunskaper i praktiken? Försök att implementera 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**  
-   Ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och spara PowerPoint-presentationer i Java utan att behöva Microsoft Office.
-   
-2. **Kan jag använda Aspose.Slides med vilken version av JDK som helst?**  
-   Den här guiden använder JDK16; du kan dock kontrollera [Aspose-dokumentation](https://docs.aspose.com/slides/java/) för kompatibilitet med andra versioner.
+**Vad är Aspose.Slides för Java?**  
+Ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och spara PowerPoint-presentationer i Java utan att behöva Microsoft Office.
 
-3. **Krävs en licens för att använda Aspose.Slides?**  
-   Ja, en licens krävs för full funktionalitet. Du kan börja med en gratis provperiod eller begära en tillfällig licens för teständamål.
+**Kan jag använda Aspose.Slides med vilken version av JDK som helst?**  
+Den här guiden använder JDK16; du kan dock kontrollera [Aspose-dokumentation](https://docs.aspose.com/slides/java/) för kompatibilitet med andra versioner.
 
-4. **Hur hanterar jag undantag när jag manipulerar presentationer?**  
-   Använd Javas try-catch-block för att hantera potentiella fel under filoperationer och presentationsmanipulationer.
+**Krävs en licens för att använda Aspose.Slides?**  
+Ja, en licens krävs för full funktionalitet. Du kan börja med en gratis provperiod eller begära en tillfällig licens för teständamål.
 
-5. **Kan Aspose.Slides integreras i befintliga applikationer?**  
-   Ja, det kan enkelt integreras med olika Java-applikationer, vilket förbättrar PowerPoints automatiseringsfunktioner.
+**Hur hanterar jag undantag när jag manipulerar presentationer?**  
+Använd Javas try-catch-block för att hantera potentiella fel under filoperationer och presentationsmanipulationer.
+
+**Kan Aspose.Slides integreras i befintliga applikationer?**  
+Ja, det kan enkelt integreras med olika Java-applikationer, vilket förbättrar PowerPoints automatiseringsfunktioner.

@@ -163,20 +163,20 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah terapkan solusi ini 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk mendaftar.
-   
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis tetapi dengan fungsionalitas terbatas.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk mendaftar.
 
-3. **Apa saja masalah umum saat menyesuaikan slide catatan?**
-   - Pastikan jalur file presentasi Anda benar; periksa direktori yang hilang atau izin yang salah.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis tetapi dengan fungsionalitas terbatas.
 
-4. **Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Gunakan API perpustakaan yang luas untuk menghubungkan dan memanipulasi presentasi dari berbagai platform.
-   
-5. **Apa praktik terbaik untuk menggunakan Aspose.Slides dalam proyek Python?**
-   - Kelola sumber daya secara bijak, tutup objek presentasi segera, dan pastikan skrip Anda menangani pengecualian dengan baik.
+**Apa saja masalah umum saat menyesuaikan slide catatan?**  
+Pastikan jalur file presentasi Anda benar; periksa direktori yang hilang atau izin yang salah.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Gunakan API perpustakaan yang luas untuk menghubungkan dan memanipulasi presentasi dari berbagai platform.
+
+**Apa praktik terbaik untuk menggunakan Aspose.Slides dalam proyek Python?**  
+Kelola sumber daya secara bijak, tutup objek presentasi segera, dan pastikan skrip Anda menangani pengecualian dengan baik.
 
 ## Sumber daya
 

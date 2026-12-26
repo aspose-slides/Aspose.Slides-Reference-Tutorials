@@ -159,16 +159,20 @@ Denemeye hazır mısınız? Bu teknikleri bir sonraki sunum projenizde uygulayı
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı kullanmaya nasıl başlarım?**
-   - Kütüphaneyi pip aracılığıyla yükleyin ve keşfedin [belgeleme](https://reference.aspose.com/slides/python-net/).
-2. **Madde işaretleri için farklı resim formatları kullanabilir miyim?**
-   - Evet, PowerPoint tarafından desteklendiği sürece.
-3. **Görsellerim düzgün görünmüyorsa ne yapmalıyım?**
-   - Dosya yollarını kontrol edin ve görsellerin düzgün yüklendiğinden emin olun.
-4. **Değiştirebileceğim slayt sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yok, ancak çok büyük sunumlar için performans etkilerini göz önünde bulundurun.
-5. **Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**
-   - Şuna bakın: [destek forumu](https://forum.aspose.com/c/slides/11) veya yaygın çözümler için belgeleri kontrol edin.
+**Aspose.Slides'ı kullanmaya nasıl başlarım?**  
+Kütüphaneyi pip aracılığıyla yükleyin ve keşfedin [belgeleme](https://reference.aspose.com/slides/python-net/).
+
+**Madde işaretleri için farklı resim formatları kullanabilir miyim?**  
+Evet, PowerPoint tarafından desteklendiği sürece.
+
+**Görsellerim düzgün görünmüyorsa ne yapmalıyım?**  
+Dosya yollarını kontrol edin ve görsellerin düzgün yüklendiğinden emin olun.
+
+**Değiştirebileceğim slayt sayısında bir sınırlama var mı?**  
+Doğal bir sınır yok, ancak çok büyük sunumlar için performans etkilerini göz önünde bulundurun.
+
+**Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**  
+Şuna bakın: [destek forumu](https://forum.aspose.com/c/slides/11) veya yaygın çözümler için belgeleri kontrol edin.
 
 ## Kaynaklar
 

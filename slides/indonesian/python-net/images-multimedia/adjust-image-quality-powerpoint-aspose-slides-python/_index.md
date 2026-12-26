@@ -144,16 +144,20 @@ Ambil tindakan hari ini dengan menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Apa format gambar terbaik untuk menyimpan gambar berkualitas tinggi?**
-   - JPEG direkomendasikan untuk foto dan gambar kompleks karena keseimbangan kualitas dan ukuran filenya.
-2. **Bisakah saya menyesuaikan beberapa gambar sekaligus menggunakan metode ini?**
-   - Ya, Anda dapat mengulangi semua gambar dalam presentasi dan menerapkan penyesuaian serupa.
-3. **Bagaimana jika gambar saya tidak tersimpan dengan benar?**
-   - Pastikan jalur berkas Anda benar dan format gambar didukung oleh Aspose.Slides.
-4. **Apakah ada batasan jumlah gambar yang dapat saya proses sekaligus?**
-   - Meskipun tidak ada batasan yang ketat, memproses angka besar sekaligus mungkin memerlukan lebih banyak strategi manajemen memori.
-5. **Bagaimana cara memperoleh lisensi sementara untuk fitur lengkap?**
-   - Kunjungi situs web Aspose dan ikuti petunjuk untuk meminta lisensi sementara.
+**Apa format gambar terbaik untuk menyimpan gambar berkualitas tinggi?**  
+JPEG direkomendasikan untuk foto dan gambar kompleks karena keseimbangan kualitas dan ukuran filenya.
+
+**Bisakah saya menyesuaikan beberapa gambar sekaligus menggunakan metode ini?**  
+Ya, Anda dapat mengulangi semua gambar dalam presentasi dan menerapkan penyesuaian serupa.
+
+**Bagaimana jika gambar saya tidak tersimpan dengan benar?**  
+Pastikan jalur berkas Anda benar dan format gambar didukung oleh Aspose.Slides.
+
+**Apakah ada batasan jumlah gambar yang dapat saya proses sekaligus?**  
+Meskipun tidak ada batasan yang ketat, memproses angka besar sekaligus mungkin memerlukan lebih banyak strategi manajemen memori.
+
+**Bagaimana cara memperoleh lisensi sementara untuk fitur lengkap?**  
+Kunjungi situs web Aspose dan ikuti petunjuk untuk meminta lisensi sementara.
 
 ## Sumber daya
 

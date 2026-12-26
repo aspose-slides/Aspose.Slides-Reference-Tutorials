@@ -154,16 +154,21 @@ Ya domina la creación y el formato de tablas en PowerPoint con Aspose.Slides pa
 Los próximos pasos incluyen explorar opciones avanzadas de personalización de diapositivas o integrar Aspose.Slides en aplicaciones más grandes. ¡Pruébalo hoy mismo en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Es una biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación.
-2. **¿Puedo utilizar Aspose.Slides para fines comerciales?**
-   - Sí, con una licencia adecuada adquirida en Aspose.
-3. **¿Cómo manejo conjuntos de datos grandes en tablas?**
-   - Considere dividir los datos en varias diapositivas o utilizar técnicas de gestión de memoria eficientes.
-4. **¿Hay soporte para otros formatos de archivos además de PPTX?**
-   - Sí, Aspose.Slides admite varios formatos de PowerPoint y presentaciones como PDF e imágenes.
-5. **¿Qué pasa si los bordes de mi tabla no se muestran como se espera?**
-   - Asegúrese de que la configuración de sus bordes esté correctamente especificada; busque actualizaciones o consulte la documentación para conocer los problemas conocidos.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Es una biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación.
+
+**¿Puedo utilizar Aspose.Slides para fines comerciales?**  
+Sí, con una licencia adecuada adquirida en Aspose.
+
+**¿Cómo manejo conjuntos de datos grandes en tablas?**  
+Considere dividir los datos en varias diapositivas o utilizar técnicas de gestión de memoria eficientes.
+
+**¿Hay soporte para otros formatos de archivos además de PPTX?**  
+Sí, Aspose.Slides admite varios formatos de PowerPoint y presentaciones como PDF e imágenes.
+
+**¿Qué pasa si los bordes de mi tabla no se muestran como se espera?**  
+Asegúrese de que la configuración de sus bordes esté correctamente especificada; busque actualizaciones o consulte la documentación para conocer los problemas conocidos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

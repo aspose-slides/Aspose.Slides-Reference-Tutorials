@@ -150,16 +150,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint dosyalarını özel ayarla
 
 ## SSS Bölümü
 
-1. **PDF uyumluluk seviyelerini ayarlayabilir miyim?**
-   - Evet, kullan `pdf_options.compliance` PDF/A-1b veya PDF 1.7 gibi farklı PDF standartları belirlemek için.
-2. **Birden fazla PPTX dosyasını aynı anda dönüştürmek mümkün müdür?**
-   - Aspose.Slides tek seferde bir dosyayı işlerken, dizinler arasında dolaşabilir ve bu kodu toplu işleme uygulayabilirsiniz.
-3. **Büyük sunumları hafıza sorunu yaşamadan nasıl yönetebilirim?**
-   - Slaytları daha küçük gruplar halinde işleyin veya dönüştürmeden önce görüntü çözünürlüklerini optimize edin.
-4. **Ya PDF çıktımın metin işleme kalitesi düşükse?**
-   - Sağlamak `text_compression` FLATE olarak ayarlandı ve yazı tipi yerleştirme ayarları gözden geçirildi.
-5. **Aspose.Slides şifrelenmiş PPTX dosyalarını işleyebilir mi?**
-   - Evet, başlatma sırasında bir parola sağlayarak şifrelenmiş sunumları yükleyin.
+**PDF uyumluluk seviyelerini ayarlayabilir miyim?**  
+Evet, kullan `pdf_options.compliance` PDF/A-1b veya PDF 1.7 gibi farklı PDF standartları belirlemek için.
+
+**Birden fazla PPTX dosyasını aynı anda dönüştürmek mümkün müdür?**  
+Aspose.Slides tek seferde bir dosyayı işlerken, dizinler arasında dolaşabilir ve bu kodu toplu işleme uygulayabilirsiniz.
+
+**Büyük sunumları hafıza sorunu yaşamadan nasıl yönetebilirim?**  
+Slaytları daha küçük gruplar halinde işleyin veya dönüştürmeden önce görüntü çözünürlüklerini optimize edin.
+
+**Ya PDF çıktımın metin işleme kalitesi düşükse?**  
+Sağlamak `text_compression` FLATE olarak ayarlandı ve yazı tipi yerleştirme ayarları gözden geçirildi.
+
+**Aspose.Slides şifrelenmiş PPTX dosyalarını işleyebilir mi?**  
+Evet, başlatma sırasında bir parola sağlayarak şifrelenmiş sunumları yükleyin.
 
 ## Kaynaklar
 

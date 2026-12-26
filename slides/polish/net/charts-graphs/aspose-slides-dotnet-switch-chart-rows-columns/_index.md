@@ -160,16 +160,20 @@ Przełączanie wierszy i kolumn na wykresach za pomocą Aspose.Slides dla .NET t
 
 ## Sekcja FAQ
 
-1. **Jak przełączać wiersze i kolumny na wszystkich wykresach prezentacji?**
-   - Przejrzyj każdy slajd, zidentyfikuj wykresy i zastosuj je `SwitchRowColumn()` metoda.
-2. **Czy ta funkcja obsługuje duże zbiory danych?**
-   - Tak, ale wydajność można zoptymalizować poprzez efektywne zarządzanie pamięcią, tak jak omówiono wcześniej.
-3. **Co się stanie, jeśli dane na wykresie będą puste?**
-   - Metoda zostanie wykonana bezbłędnie, jednak nie będzie miała wpływu na wizualizację do momentu uzupełnienia danych.
-4. **Czy jest to zgodne z innymi platformami .NET?**
-   - Aspose.Slides dla platformy .NET obsługuje wiele wersji platformy .NET; informacje dotyczące zgodności można znaleźć w dokumentacji.
-5. **Jak mogę powrócić do pierwotnej orientacji wierszy i kolumn?**
-   - Zastosuj ponownie `SwitchRowColumn()` ponownie zastosowałem tę samą metodę na tych samych danych wykresu.
+**Jak przełączać wiersze i kolumny na wszystkich wykresach prezentacji?**  
+Przejrzyj każdy slajd, zidentyfikuj wykresy i zastosuj je `SwitchRowColumn()` metoda.
+
+**Czy ta funkcja obsługuje duże zbiory danych?**  
+Tak, ale wydajność można zoptymalizować poprzez efektywne zarządzanie pamięcią, tak jak omówiono wcześniej.
+
+**Co się stanie, jeśli dane na wykresie będą puste?**  
+Metoda zostanie wykonana bezbłędnie, jednak nie będzie miała wpływu na wizualizację do momentu uzupełnienia danych.
+
+**Czy jest to zgodne z innymi platformami .NET?**  
+Aspose.Slides dla platformy .NET obsługuje wiele wersji platformy .NET; informacje dotyczące zgodności można znaleźć w dokumentacji.
+
+**Jak mogę powrócić do pierwotnej orientacji wierszy i kolumn?**  
+Zastosuj ponownie `SwitchRowColumn()` ponownie zastosowałem tę samą metodę na tych samych danych wykresu.
 
 ## Zasoby
 

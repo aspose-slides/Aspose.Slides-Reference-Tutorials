@@ -149,16 +149,21 @@ En este tutorial, aprendiste a localizar formas en presentaciones de PowerPoint 
 Para explorar más a fondo lo que ofrece Aspose.Slides, considere explorar funciones más avanzadas o integrarlo con otros sistemas, como bases de datos, para actualizaciones dinámicas de contenido. ¡Intente implementar esta solución en su próximo proyecto para comprobar los beneficios de primera mano!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar esta función con presentaciones creadas en PowerPoint 2019?**
-   - Sí, Aspose.Slides admite una amplia gama de versiones de PowerPoint.
-2. **¿Qué pasa si mi presentación tiene varias diapositivas con formas similares?**
-   - Amplíe su función de búsqueda para iterar a través de todas las diapositivas y recopilar formas coincidentes.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice procesando solo las diapositivas necesarias y considere las actualizaciones por lotes.
-4. **¿Es posible modificar el texto alternativo de una forma?**
-   - Sí, puedes configurarlo `shape.alternative_text = "NewText"` después de localizar la forma deseada.
-5. **¿Es posible integrar esta función con otras bibliotecas de Python?**
-   - ¡Por supuesto! Aspose.Slides funciona bien con bibliotecas de manipulación de datos y gestión de archivos como Pandas u OpenCV.
+
+**¿Puedo utilizar esta función con presentaciones creadas en PowerPoint 2019?**  
+Sí, Aspose.Slides admite una amplia gama de versiones de PowerPoint.
+
+**¿Qué pasa si mi presentación tiene varias diapositivas con formas similares?**  
+Amplíe su función de búsqueda para iterar a través de todas las diapositivas y recopilar formas coincidentes.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice procesando solo las diapositivas necesarias y considere las actualizaciones por lotes.
+
+**¿Es posible modificar el texto alternativo de una forma?**  
+Sí, puedes configurarlo `shape.alternative_text = "NewText"` después de localizar la forma deseada.
+
+**¿Es posible integrar esta función con otras bibliotecas de Python?**  
+¡Por supuesto! Aspose.Slides funciona bien con bibliotecas de manipulación de datos y gestión de archivos como Pandas u OpenCV.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

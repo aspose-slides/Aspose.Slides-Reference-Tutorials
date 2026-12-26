@@ -199,16 +199,20 @@ Bereit zum Ausprobieren? Sichern Sie sich noch heute Ihre Präsentationen!
 
 ## FAQ-Bereich
 
-1. **Wie kann ich das Verschlüsselungskennwort nachträglich ändern?**
-   - Laden Sie die Präsentation und rufen Sie an `encrypt()` mit einem neuen Passwort und speichern Sie es anschließend erneut.
-2. **Was ist, wenn mein Verzeichnispfad Leerzeichen enthält?**
-   - Verwenden Sie doppelte Anführungszeichen um Pfade in Java-Strings, um Leerzeichen richtig zu verarbeiten.
-3. **Kann ich diesen Code in bestehende Java-Anwendungen integrieren?**
-   - Ja, stellen Sie sicher, dass Sie Aspose.Slides eingerichtet haben und fügen Sie diese Funktionen nach Bedarf hinzu.
-4. **Wie verwalte ich mehrere Präsentationen mit unterschiedlichen Passwörtern?**
-   - Implementieren Sie eine Konfigurationsdatei oder Datenbank, die Präsentationen ihren jeweiligen Passwörtern zuordnet.
-5. **Welche Lizenzanforderungen gelten für die kommerzielle Nutzung?**
-   - Für die kommerzielle Nutzung über die Testzeit hinaus ist eine erworbene Lizenz erforderlich.
+**Wie kann ich das Verschlüsselungskennwort nachträglich ändern?**  
+Laden Sie die Präsentation und rufen Sie an `encrypt()` mit einem neuen Passwort und speichern Sie es anschließend erneut.
+
+**Was ist, wenn mein Verzeichnispfad Leerzeichen enthält?**  
+Verwenden Sie doppelte Anführungszeichen um Pfade in Java-Strings, um Leerzeichen richtig zu verarbeiten.
+
+**Kann ich diesen Code in bestehende Java-Anwendungen integrieren?**  
+Ja, stellen Sie sicher, dass Sie Aspose.Slides eingerichtet haben und fügen Sie diese Funktionen nach Bedarf hinzu.
+
+**Wie verwalte ich mehrere Präsentationen mit unterschiedlichen Passwörtern?**  
+Implementieren Sie eine Konfigurationsdatei oder Datenbank, die Präsentationen ihren jeweiligen Passwörtern zuordnet.
+
+**Welche Lizenzanforderungen gelten für die kommerzielle Nutzung?**  
+Für die kommerzielle Nutzung über die Testzeit hinaus ist eine erworbene Lizenz erforderlich.
 
 ## Ressourcen
 

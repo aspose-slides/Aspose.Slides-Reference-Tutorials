@@ -156,16 +156,21 @@ Du har nu lärt dig hur du förbättrar PowerPoint-presentationer genom att läg
 **Nästa steg**Försök att integrera dina nya färdigheter i ett större projekt, till exempel genom att generera automatiserade rapporter eller anpassade presentationsmallar. Om du har några frågor kan du läsa FAQ-avsnittet nedan.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Det är ett omfattande bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt i Java.
-2. **Hur hanterar jag licensproblem med Aspose.Slides?**
-   - Börja med en gratis provperiod eller ansök om en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
-3. **Kan jag lägga till andra former förutom linjer?**
-   - Ja, du kan använda olika `ShapeType` konstanter för att lägga till olika former som rektanglar, ellipser och mer.
-4. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att din katalog finns eller hantera undantag relaterade till filoperationer med hjälp av `DirectoryManagement` närma sig.
-5. **Hur uppdaterar jag Aspose.Slides för Java?**
-   - Ladda ner den senaste versionen från [utgivningssida](https://releases.aspose.com/slides/java/) och uppdatera dina projektberoenden därefter.
+
+**Vad är Aspose.Slides för Java?**  
+Det är ett omfattande bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt i Java.
+
+**Hur hanterar jag licensproblem med Aspose.Slides?**  
+Börja med en gratis provperiod eller ansök om en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
+
+**Kan jag lägga till andra former förutom linjer?**  
+Ja, du kan använda olika `ShapeType` konstanter för att lägga till olika former som rektanglar, ellipser och mer.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att din katalog finns eller hantera undantag relaterade till filoperationer med hjälp av `DirectoryManagement` närma sig.
+
+**Hur uppdaterar jag Aspose.Slides för Java?**  
+Ladda ner den senaste versionen från [utgivningssida](https://releases.aspose.com/slides/java/) och uppdatera dina projektberoenden därefter.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides Java-referens](https://reference.aspose.com/slides/java/)

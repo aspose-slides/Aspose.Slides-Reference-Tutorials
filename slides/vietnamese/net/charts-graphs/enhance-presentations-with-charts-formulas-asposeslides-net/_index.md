@@ -148,20 +148,21 @@ Các khả năng tích hợp bao gồm kết nối các ứng dụng .NET của 
 Trong suốt hướng dẫn này, bạn đã học cách tạo bản trình bày PowerPoint với biểu đồ và công thức bằng Aspose.Slides for .NET. Bằng cách tự động hóa các tác vụ này, bạn có thể tiết kiệm thời gian và nâng cao đáng kể chất lượng bản trình bày của mình. Hãy cân nhắc khám phá thêm các tính năng của Aspose.Slides để mở khóa thêm tiềm năng trong các nỗ lực tự động hóa bản trình bày của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PowerPoint theo chương trình.
 
-2. **Tôi có thể sử dụng Aspose.Slides với bất kỳ phiên bản .NET Framework nào không?**
-   - Có, nó hỗ trợ nhiều phiên bản bao gồm .NET Core.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PowerPoint theo chương trình.
 
-3. **Làm thế nào để xử lý các công thức phức tạp trong biểu đồ?**
-   - Sử dụng `CalculateFormulas` phương pháp sau khi thiết lập công thức của bạn để đảm bảo tính toán chính xác.
+**Tôi có thể sử dụng Aspose.Slides với bất kỳ phiên bản .NET Framework nào không?**  
+Có, nó hỗ trợ nhiều phiên bản bao gồm .NET Core.
 
-4. **Cách tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Slides là gì?**
-   - Sử dụng `using` các câu lệnh để tự động loại bỏ các đối tượng và giảm thiểu việc phân bổ các đối tượng lớn.
+**Làm thế nào để xử lý các công thức phức tạp trong biểu đồ?**  
+Sử dụng `CalculateFormulas` phương pháp sau khi thiết lập công thức của bạn để đảm bảo tính toán chính xác.
 
-5. **Có thể tích hợp Aspose.Slides với các hệ thống khác không?**
-   - Có, bạn có thể tự động truy xuất dữ liệu từ cơ sở dữ liệu hoặc API và đưa chúng vào bài thuyết trình.
+**Cách tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Slides là gì?**  
+Sử dụng `using` các câu lệnh để tự động loại bỏ các đối tượng và giảm thiểu việc phân bổ các đối tượng lớn.
+
+**Có thể tích hợp Aspose.Slides với các hệ thống khác không?**  
+Có, bạn có thể tự động truy xuất dữ liệu từ cơ sở dữ liệu hoặc API và đưa chúng vào bài thuyết trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

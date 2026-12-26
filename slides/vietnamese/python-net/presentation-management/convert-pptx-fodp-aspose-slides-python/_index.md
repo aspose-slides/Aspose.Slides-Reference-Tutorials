@@ -131,20 +131,20 @@ Bạn đã học cách chuyển đổi giữa các định dạng PPTX và FODP 
 
 ## Phần Câu hỏi thường gặp
 
-1. **FODP là gì?**
-   - Fluent Open Document Presentation (FODP) là định dạng tài liệu mở dùng cho bài thuyết trình, tương tự như .pptx nhưng tương thích hơn với các nền tảng nguồn mở.
+**FODP là gì?**  
+Fluent Open Document Presentation (FODP) là định dạng tài liệu mở dùng cho bài thuyết trình, tương tự như .pptx nhưng tương thích hơn với các nền tảng nguồn mở.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng cơ bản.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng cơ bản.
 
-3. **Có thể chuyển đổi các định dạng trình bày khác bằng Aspose.Slides không?**
-   - Trên thực tế, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm chuyển đổi PDF và hình ảnh.
+**Có thể chuyển đổi các định dạng trình bày khác bằng Aspose.Slides không?**  
+Trên thực tế, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm chuyển đổi PDF và hình ảnh.
 
-4. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Đảm bảo đường dẫn chính xác và bạn có đủ quyền cho các thao tác tệp. Kiểm tra nhật ký lỗi do Python cung cấp để biết thêm chi tiết.
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Đảm bảo đường dẫn chính xác và bạn có đủ quyền cho các thao tác tệp. Kiểm tra nhật ký lỗi do Python cung cấp để biết thêm chi tiết.
 
-5. **Tôi phải làm sao nếu cần chuyển đổi hàng loạt bài thuyết trình?**
-   - Bạn có thể lặp qua các thư mục chứa nhiều tệp PPTX và áp dụng cùng một logic chuyển đổi theo chương trình.
+**Tôi phải làm sao nếu cần chuyển đổi hàng loạt bài thuyết trình?**  
+Bạn có thể lặp qua các thư mục chứa nhiều tệp PPTX và áp dụng cùng một logic chuyển đổi theo chương trình.
 
 ## Tài nguyên
 

@@ -125,16 +125,21 @@ Você aprendeu a definir o layout da área de plotagem de um gráfico no PowerPo
 Para explorar ainda mais os recursos do Aspose.Slides, considere experimentar outros tipos de gráficos ou integrar sua solução a projetos maiores. As possibilidades são infinitas!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides sem uma licença comercial?**
-   - Sim, você pode começar com um teste gratuito para testar as funcionalidades.
-2. **Quais formatos o Aspose.Slides suporta?**
-   - Além de arquivos do PowerPoint, ele suporta outros formatos como PDF e SVG.
-3. **O .NET Core é compatível com o Aspose.Slides?**
-   - Com certeza, o Aspose.Slides é compatível com o .NET Framework e o .NET Core.
-4. **Como posso ajustar o tipo de gráfico na minha apresentação?**
-   - Usar `ChartType` enumeração para especificar diferentes estilos de gráfico ao adicionar um novo gráfico.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides?**
-   - Visite o [documentação oficial](https://reference.aspose.com/slides/net/) e explore fóruns da comunidade para obter exemplos de código.
+
+**Posso usar o Aspose.Slides sem uma licença comercial?**  
+Sim, você pode começar com um teste gratuito para testar as funcionalidades.
+
+**Quais formatos o Aspose.Slides suporta?**  
+Além de arquivos do PowerPoint, ele suporta outros formatos como PDF e SVG.
+
+**O .NET Core é compatível com o Aspose.Slides?**  
+Com certeza, o Aspose.Slides é compatível com o .NET Framework e o .NET Core.
+
+**Como posso ajustar o tipo de gráfico na minha apresentação?**  
+Usar `ChartType` enumeração para especificar diferentes estilos de gráfico ao adicionar um novo gráfico.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides?**  
+Visite o [documentação oficial](https://reference.aspose.com/slides/net/) e explore fóruns da comunidade para obter exemplos de código.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/slides/net/)

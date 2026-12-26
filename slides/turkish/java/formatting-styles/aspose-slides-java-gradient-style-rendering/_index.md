@@ -134,16 +134,20 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint slaytlarını degrade
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Maven veya Gradle üzerinden kurulumunu yapabilir veya JAR'ı doğrudan Aspose web sitesinden indirebilirsiniz.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
-3. **Sunumlarda degrade stilleri kullanmanın faydaları nelerdir?**
-   - Degrade stiller slaytlarınıza görsel ilgi ve profesyonellik katar.
-4. **Görüntüleme sorunlarını nasıl giderebilirim?**
-   - Tüm bağımlılıkların doğru şekilde yapılandırıldığından ve yolların doğru olduğundan emin olun.
-5. **Aspose.Slides diğer programlama dilleriyle uyumlu mudur?**
-   - Evet, .NET, C++, PHP, Python ve daha fazlası için mevcuttur.
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Maven veya Gradle üzerinden kurulumunu yapabilir veya JAR'ı doğrudan Aspose web sitesinden indirebilirsiniz.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Sunumlarda degrade stilleri kullanmanın faydaları nelerdir?**  
+Degrade stiller slaytlarınıza görsel ilgi ve profesyonellik katar.
+
+**Görüntüleme sorunlarını nasıl giderebilirim?**  
+Tüm bağımlılıkların doğru şekilde yapılandırıldığından ve yolların doğru olduğundan emin olun.
+
+**Aspose.Slides diğer programlama dilleriyle uyumlu mudur?**  
+Evet, .NET, C++, PHP, Python ve daha fazlası için mevcuttur.
 
 ## Kaynaklar
 

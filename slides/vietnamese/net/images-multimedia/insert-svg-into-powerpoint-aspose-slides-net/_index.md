@@ -116,20 +116,20 @@ Khám phá thêm bằng cách tìm hiểu tài liệu mở rộng của Aspose.S
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng tệp SVG từ web không?**
-   - Có, miễn là bạn có quyền truy cập vào URL tệp và có đủ quyền.
+**Tôi có thể sử dụng tệp SVG từ web không?**  
+Có, miễn là bạn có quyền truy cập vào URL tệp và có đủ quyền.
 
-2. **Nếu SVG của tôi không hiển thị đúng thì sao?**
-   - Kiểm tra các thành phần SVG không được hỗ trợ hoặc các thuộc tính không tương thích với định dạng PowerPoint.
+**Nếu SVG của tôi không hiển thị đúng thì sao?**  
+Kiểm tra các thành phần SVG không được hỗ trợ hoặc các thuộc tính không tương thích với định dạng PowerPoint.
 
-3. **Aspose.Slides có miễn phí sử dụng không?**
-   - Bạn có thể dùng thử miễn phí, nhưng để có đầy đủ tính năng thì cần phải mua giấy phép.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Bạn có thể dùng thử miễn phí, nhưng để có đầy đủ tính năng thì cần phải mua giấy phép.
 
-4. **Tôi có thể xử lý hàng loạt nhiều SVG thành slide không?**
-   - Có, hãy sửa đổi mã để lặp qua nhiều tệp SVG và thêm chúng vào các slide khác nhau.
+**Tôi có thể xử lý hàng loạt nhiều SVG thành slide không?**  
+Có, hãy sửa đổi mã để lặp qua nhiều tệp SVG và thêm chúng vào các slide khác nhau.
 
-5. **Tôi phải xử lý các bài thuyết trình lớn có nhiều hình ảnh như thế nào?**
-   - Tối ưu hóa các tệp SVG và quản lý việc sử dụng bộ nhớ hiệu quả bằng cách xử lý tài nguyên kịp thời.
+**Tôi phải xử lý các bài thuyết trình lớn có nhiều hình ảnh như thế nào?**  
+Tối ưu hóa các tệp SVG và quản lý việc sử dụng bộ nhớ hiệu quả bằng cách xử lý tài nguyên kịp thời.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

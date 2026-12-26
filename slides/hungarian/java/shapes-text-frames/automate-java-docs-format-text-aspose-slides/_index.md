@@ -192,16 +192,20 @@ Fedezd fel az Aspose.Slides további funkcióit, vagy integráld nagyobb projekt
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a könyvtár elérési útja helyes legyen?** 
-   - Mindig ellenőrizze az elérési utat a következővel: létezik-e `File.exists()` mielőtt megpróbálnád létrehozni.
-2. **Alkalmazhatok különböző szövegformátumokat az Aspose.Slides-ben?**
-   - Igen, a különböző formázási beállítások, például a betűtípus, a méret és a szín testreszabhatók.
-3. **Mit tegyek, ha nem sikerül menteni a prezentációmat?**
-   - Győződjön meg arról, hogy a könyvtár létezik vagy írható, és ellenőrizze, hogy történt-e hiba a mentési művelet során.
-4. **Hogyan bővíthetem ezt az oktatóanyagot összetettebb prezentációkhoz?**
-   - Kísérletezz több dia és alakzat hozzáadásával, vagy integrálj multimédiás elemeket az Aspose.Slides kiterjedt API-jával.
-5. **Hol találok további forrásokat az Aspose.Slides elsajátításához?**
-   - Látogassa meg a hivatalos dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).
+**Hogyan biztosíthatom, hogy a könyvtár elérési útja helyes legyen?**  
+Mindig ellenőrizze az elérési utat a következővel: létezik-e `File.exists()` mielőtt megpróbálnád létrehozni.
+
+**Alkalmazhatok különböző szövegformátumokat az Aspose.Slides-ben?**  
+Igen, a különböző formázási beállítások, például a betűtípus, a méret és a szín testreszabhatók.
+
+**Mit tegyek, ha nem sikerül menteni a prezentációmat?**  
+Győződjön meg arról, hogy a könyvtár létezik vagy írható, és ellenőrizze, hogy történt-e hiba a mentési művelet során.
+
+**Hogyan bővíthetem ezt az oktatóanyagot összetettebb prezentációkhoz?**  
+Kísérletezz több dia és alakzat hozzáadásával, vagy integrálj multimédiás elemeket az Aspose.Slides kiterjedt API-jával.
+
+**Hol találok további forrásokat az Aspose.Slides elsajátításához?**  
+Látogassa meg a hivatalos dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutató megtekintése

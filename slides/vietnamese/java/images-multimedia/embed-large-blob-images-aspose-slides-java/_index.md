@@ -136,16 +136,20 @@ Trong hướng dẫn này, bạn đã học cách thêm hình ảnh blob lớn v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hình ảnh blob là gì?**
-   - "Blob" dùng để chỉ một đối tượng nhị phân lớn, thường được dùng để lưu trữ các tệp lớn như hình ảnh.
-2. **Tôi có thể thêm nhiều hình ảnh cùng lúc không?**
-   - Có, lặp lại nhiều đường dẫn tệp và thực hiện quy trình thêm cho từng hình ảnh.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi thêm hình ảnh?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
-4. **Có cách nào để tối ưu hóa việc sử dụng bộ nhớ hơn nữa không?**
-   - Ngoài việc sử dụng `KeepLocked`, hãy cân nhắc việc nén hình ảnh trước khi nhúng chúng.
-5. **Tôi phải làm gì nếu hình ảnh không hiển thị đúng trong bản trình bày?**
-   - Kiểm tra đường dẫn và đảm bảo có thể truy cập được hình ảnh; kiểm tra lỗi trong quá trình đọc tệp.
+**Hình ảnh blob là gì?**  
+"Blob" dùng để chỉ một đối tượng nhị phân lớn, thường được dùng để lưu trữ các tệp lớn như hình ảnh.
+
+**Tôi có thể thêm nhiều hình ảnh cùng lúc không?**  
+Có, lặp lại nhiều đường dẫn tệp và thực hiện quy trình thêm cho từng hình ảnh.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi thêm hình ảnh?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
+
+**Có cách nào để tối ưu hóa việc sử dụng bộ nhớ hơn nữa không?**  
+Ngoài việc sử dụng `KeepLocked`, hãy cân nhắc việc nén hình ảnh trước khi nhúng chúng.
+
+**Tôi phải làm gì nếu hình ảnh không hiển thị đúng trong bản trình bày?**  
+Kiểm tra đường dẫn và đảm bảo có thể truy cập được hình ảnh; kiểm tra lỗi trong quá trình đọc tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

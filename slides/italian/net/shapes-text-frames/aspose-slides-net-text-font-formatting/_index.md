@@ -182,16 +182,21 @@ Con questa guida hai imparato come arricchire le tue presentazioni utilizzando *
 Esplora ulteriormente sperimentando funzionalità aggiuntive come animazioni o integrando elementi multimediali.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides su Linux?**
-   - Utilizza .NET Core SDK compatibile con la tua distribuzione.
-2. **Posso impostare stili di carattere diversi per ogni porzione?**
-   - Sì, usa `PortionFormat` proprietà per personalizzare i font singolarmente.
-3. **Cosa succede se la formattazione del testo non viene applicata come previsto?**
-   - Controllare la gerarchia dei paragrafi e delle forme; assicurarsi che non esistano stili sovrascritti.
-4. **Esiste una versione gratuita di Aspose.Slides?**
-   - È disponibile una versione di prova con funzionalità limitate.
-5. **Come posso integrare Aspose.Slides con PowerPoint?**
-   - Utilizzalo per automatizzare o generare presentazioni in modo programmatico, per poi aprirle in PowerPoint.
+
+**Come faccio a installare Aspose.Slides su Linux?**  
+Utilizza .NET Core SDK compatibile con la tua distribuzione.
+
+**Posso impostare stili di carattere diversi per ogni porzione?**  
+Sì, usa `PortionFormat` proprietà per personalizzare i font singolarmente.
+
+**Cosa succede se la formattazione del testo non viene applicata come previsto?**  
+Controllare la gerarchia dei paragrafi e delle forme; assicurarsi che non esistano stili sovrascritti.
+
+**Esiste una versione gratuita di Aspose.Slides?**  
+È disponibile una versione di prova con funzionalità limitate.
+
+**Come posso integrare Aspose.Slides con PowerPoint?**  
+Utilizzalo per automatizzare o generare presentazioni in modo programmatico, per poi aprirle in PowerPoint.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -162,16 +162,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan be
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Ini adalah pustaka .NET untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, ada uji coba gratis yang tersedia untuk menguji fitur sebelum membeli lisensi.
-3. **Apakah mungkin untuk memperbarui footer pada slide individual saja?**
-   - Ya, dengan mengakses setiap slide secara individual melalui `Slide` objek dan pengaturan teks footer menggunakan `HeaderFooterManager`.
-4. **Bagaimana cara menerapkan tajuk yang berbeda untuk berbagai bagian dalam presentasi saya?**
-   - Buat slide master yang berbeda untuk setiap bagian dan sesuaikan pengaturan tajuknya.
-5. **Bisakah Aspose.Slides menangani elemen PowerPoint lainnya seperti animasi?**
-   - Ya, Aspose.Slides menyediakan dukungan komprehensif untuk mengelola presentasi, termasuk animasi dan konten multimedia.
+**Apa itu Aspose.Slides?**  
+Ini adalah pustaka .NET untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, ada uji coba gratis yang tersedia untuk menguji fitur sebelum membeli lisensi.
+
+**Apakah mungkin untuk memperbarui footer pada slide individual saja?**  
+Ya, dengan mengakses setiap slide secara individual melalui `Slide` objek dan pengaturan teks footer menggunakan `HeaderFooterManager`.
+
+**Bagaimana cara menerapkan tajuk yang berbeda untuk berbagai bagian dalam presentasi saya?**  
+Buat slide master yang berbeda untuk setiap bagian dan sesuaikan pengaturan tajuknya.
+
+**Bisakah Aspose.Slides menangani elemen PowerPoint lainnya seperti animasi?**  
+Ya, Aspose.Slides menyediakan dukungan komprehensif untuk mengelola presentasi, termasuk animasi dan konten multimedia.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

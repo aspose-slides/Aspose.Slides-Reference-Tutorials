@@ -129,16 +129,21 @@ Most már tudod, hogyan adhatsz hozzá rajzsegédvonalakat PowerPointban az Aspo
 Fedezze fel az Aspose.Slides további funkcióit, vagy integrálja más rendszerekkel a dinamikusabb prezentációk érdekében. Használja ezt a megoldást, és nézze meg a különbséget PowerPoint-alkotásaiban!
 
 ## GYIK szekció
-1. **Hogyan igazíthatok objektumokat rajzsegédvonalak segítségével?**
-   - Használjon segédvonalakat referenciapontként az elemek dián való pontos elhelyezéséhez.
-2. **Az Aspose.Slides hozzáadhat több segédvonalat diánként?**
-   - Igen, szükség szerint több függőleges és vízszintes segédvonalat is hozzáadhat.
-3. **Mely Java verziók kompatibilisek az Aspose.Slides for Java 25.4 programmal?**
-   - A JDK 16 ajánlott; azonban a kompatibilitás a beállításoktól függően változhat.
-4. **Teljesítményproblémák jelentkeznek, amikor útmutatókat adunk hozzá nagyméretű bemutatókhoz?**
-   - teljesítménynek stabilnak kell maradnia, kivéve, ha kivételesen nagy fájlokról vagy összetett műveletekről van szó.
-5. **Hol találok további forrásokat a haladó funkciókhoz?**
-   - Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) a további funkciókkal kapcsolatos átfogó útmutatásért.
+
+**Hogyan igazíthatok objektumokat rajzsegédvonalak segítségével?**  
+Használjon segédvonalakat referenciapontként az elemek dián való pontos elhelyezéséhez.
+
+**Az Aspose.Slides hozzáadhat több segédvonalat diánként?**  
+Igen, szükség szerint több függőleges és vízszintes segédvonalat is hozzáadhat.
+
+**Mely Java verziók kompatibilisek az Aspose.Slides for Java 25.4 programmal?**  
+A JDK 16 ajánlott; azonban a kompatibilitás a beállításoktól függően változhat.
+
+**Teljesítményproblémák jelentkeznek, amikor útmutatókat adunk hozzá nagyméretű bemutatókhoz?**  
+teljesítménynek stabilnak kell maradnia, kivéve, ha kivételesen nagy fájlokról vagy összetett műveletekről van szó.
+
+**Hol találok további forrásokat a haladó funkciókhoz?**  
+Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) a további funkciókkal kapcsolatos átfogó útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

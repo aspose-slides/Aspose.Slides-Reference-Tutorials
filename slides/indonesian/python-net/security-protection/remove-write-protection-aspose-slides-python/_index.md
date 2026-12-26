@@ -119,20 +119,20 @@ Kini Anda memiliki keterampilan untuk menangani proteksi penulisan pada file Pow
 
 ## Bagian FAQ
 
-1. **Bagaimana jika berkas PowerPoint saya masih ditampilkan sebagai berkas yang dilindungi dari penulisan setelah dihapus?**
-   - Pastikan Anda memiliki lisensi yang valid dan tidak ada lapisan perlindungan tambahan yang diterapkan.
-   
-2. **Bisakah saya menggunakan Aspose.Slides untuk Python di beberapa platform?**
-   - Ya, kompatibel lintas platform dengan Windows, macOS, dan Linux.
+**Bagaimana jika berkas PowerPoint saya masih ditampilkan sebagai berkas yang dilindungi dari penulisan setelah dihapus?**  
+Pastikan Anda memiliki lisensi yang valid dan tidak ada lapisan perlindungan tambahan yang diterapkan.
 
-3. **Bagaimana cara menangani presentasi besar tanpa masalah kinerja?**
-   - Optimalkan kode Anda dan pertimbangkan untuk memecah tugas menjadi operasi yang lebih kecil.
+**Bisakah saya menggunakan Aspose.Slides untuk Python di beberapa platform?**  
+Ya, kompatibel lintas platform dengan Windows, macOS, dan Linux.
 
-4. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides Python?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh terperinci.
+**Bagaimana cara menangani presentasi besar tanpa masalah kinerja?**  
+Optimalkan kode Anda dan pertimbangkan untuk memecah tugas menjadi operasi yang lebih kecil.
 
-5. **Apa yang harus saya lakukan jika saya menemui kesalahan selama instalasi?**
-   - Periksa kompatibilitas versi Python Anda dan pastikan semua dependensi terpasang dengan benar.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides Python?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh terperinci.
+
+**Apa yang harus saya lakukan jika saya menemui kesalahan selama instalasi?**  
+Periksa kompatibilitas versi Python Anda dan pastikan semua dependensi terpasang dengan benar.
 
 ## Sumber daya
 

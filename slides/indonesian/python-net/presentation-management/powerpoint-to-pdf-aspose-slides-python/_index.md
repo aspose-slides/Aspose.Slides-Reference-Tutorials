@@ -168,16 +168,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengonversi presentas
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara PDF/A-1a dan PDF/A-1b?**
-   - PDF/A-1a berfokus pada penyematan metadata untuk pengarsipan jangka panjang, sementara PDF/A-1b memastikan kesetiaan visual tanpa metadata.
-2. **Bisakah saya mengonversi presentasi ke format selain PDF menggunakan Aspose.Slides?**
-   - Ya, Aspose.Slides mendukung ekspor ke berbagai format seperti gambar dan HTML.
-3. **Apa yang harus saya lakukan jika PDF hasil konversi saya tidak dapat dibuka dengan benar?**
-   - Periksa pengaturan kepatuhan dan pastikan proses konversi Anda mematuhi standar yang diperlukan.
-4. **Bagaimana saya dapat menangani berkas PowerPoint berukuran besar secara efisien dengan Aspose.Slides?**
-   - Pertimbangkan untuk memproses slide secara individual atau mengoptimalkan penggunaan memori sesuai pedoman Aspose.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan jelajahi forum komunitas untuk dukungan dan contoh tambahan.
+**Apa perbedaan antara PDF/A-1a dan PDF/A-1b?**  
+PDF/A-1a berfokus pada penyematan metadata untuk pengarsipan jangka panjang, sementara PDF/A-1b memastikan kesetiaan visual tanpa metadata.
+
+**Bisakah saya mengonversi presentasi ke format selain PDF menggunakan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung ekspor ke berbagai format seperti gambar dan HTML.
+
+**Apa yang harus saya lakukan jika PDF hasil konversi saya tidak dapat dibuka dengan benar?**  
+Periksa pengaturan kepatuhan dan pastikan proses konversi Anda mematuhi standar yang diperlukan.
+
+**Bagaimana saya dapat menangani berkas PowerPoint berukuran besar secara efisien dengan Aspose.Slides?**  
+Pertimbangkan untuk memproses slide secara individual atau mengoptimalkan penggunaan memori sesuai pedoman Aspose.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan jelajahi forum komunitas untuk dukungan dan contoh tambahan.
 
 ## Sumber daya
 - Dokumentasi: [Dokumentasi Aspose Slides untuk Python](https://reference.aspose.com/slides/python-net/)

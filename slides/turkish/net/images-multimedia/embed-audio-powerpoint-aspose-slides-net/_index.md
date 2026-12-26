@@ -147,20 +147,21 @@ Artık bir PowerPoint slaydına gömülü bir ses çerçevesinin nasıl eklenece
 Becerilerinizi daha da ileri götürmek için, diğer multimedya öğeleriyle deneyler yapın veya projelerinizde sunum oluşturmayı otomatikleştirin. Daha gelişmiş işlevler için Aspose tarafından sağlanan belgelere daha derinlemesine dalın.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Daha önce ayrıntılı olarak anlatılan paket yöneticisi komutlarından birini kullanarak bunu projenize ekleyin.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam özellikler için ücretsiz deneme veya geçici lisans önerilir.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Daha önce ayrıntılı olarak anlatılan paket yöneticisi komutlarından birini kullanarak bunu projenize ekleyin.
 
-3. **Aspose.Slides hangi ses formatlarını destekliyor?**
-   - MP3 ve WAV gibi yaygın formatlar genellikle desteklenir; ayrıntılar için belgelere bakın.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özellikler için ücretsiz deneme veya geçici lisans önerilir.
 
-4. **Slaytlardaki ses oynatma sorunlarını nasıl giderebilirim?**
-   - Doğru dosya yollarından emin olun, ses ayarlarını kontrol edin ve medyanın PowerPoint sürümleriyle uyumluluğunu doğrulayın.
+**Aspose.Slides hangi ses formatlarını destekliyor?**  
+MP3 ve WAV gibi yaygın formatlar genellikle desteklenir; ayrıntılar için belgelere bakın.
 
-5. **Aspose.Slides kullanarak sunum oluşturmayı otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Slides, toplu işleme veya dinamik içerik üretimi için ideal olan API'si aracılığıyla kapsamlı otomasyonu destekler.
+**Slaytlardaki ses oynatma sorunlarını nasıl giderebilirim?**  
+Doğru dosya yollarından emin olun, ses ayarlarını kontrol edin ve medyanın PowerPoint sürümleriyle uyumluluğunu doğrulayın.
+
+**Aspose.Slides kullanarak sunum oluşturmayı otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Slides, toplu işleme veya dinamik içerik üretimi için ideal olan API'si aracılığıyla kapsamlı otomasyonu destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

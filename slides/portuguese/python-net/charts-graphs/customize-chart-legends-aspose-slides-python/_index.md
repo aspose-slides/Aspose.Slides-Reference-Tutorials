@@ -115,16 +115,21 @@ Neste tutorial, você aprendeu a personalizar legendas de gráficos em apresenta
 Os próximos passos incluem explorar outros recursos do Aspose.Slides ou se aprofundar nos recursos de visualização de dados do Python. Experimente implementar essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - É uma biblioteca que permite a manipulação de apresentações do PowerPoint programaticamente usando Python.
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar pip: `pip install aspose.slides`.
-3. **Posso usar isso em vários tipos de gráficos?**
-   - Sim, as técnicas de personalização se aplicam a vários tipos de gráficos disponíveis no Aspose.Slides.
-4. **E se a personalização da minha legenda não aparecer corretamente?**
-   - Verifique novamente seus cálculos de frações e certifique-se de que nenhum parâmetro exceda as dimensões do gráfico.
-5. **Onde posso encontrar mais recursos no Aspose.Slides para Python?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados e referências de API.
+
+**O que é Aspose.Slides para Python?**  
+É uma biblioteca que permite a manipulação de apresentações do PowerPoint programaticamente usando Python.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar pip: `pip install aspose.slides`.
+
+**Posso usar isso em vários tipos de gráficos?**  
+Sim, as técnicas de personalização se aplicam a vários tipos de gráficos disponíveis no Aspose.Slides.
+
+**E se a personalização da minha legenda não aparecer corretamente?**  
+Verifique novamente seus cálculos de frações e certifique-se de que nenhum parâmetro exceda as dimensões do gráfico.
+
+**Onde posso encontrar mais recursos no Aspose.Slides para Python?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados e referências de API.
 
 ## Recursos
 - **Documentação**: [Referência Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

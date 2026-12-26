@@ -149,16 +149,20 @@ Como próximos passos, explore mais recursos do Aspose.Slides ou integre o proce
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Slides para um projeto grande?**
-   - Use Maven ou Gradle para gerenciar dependências de forma eficaz.
-2. **Posso personalizar ainda mais a saída do PDF?**
-   - Sim, `PdfOptions` oferece várias configurações, como níveis de conformidade e criptografia.
-3. **E se minha conversão falhar na metade?**
-   - Implemente o tratamento de erros no seu retorno de chamada de progresso para gerenciar conversões parciais com elegância.
-4. **Este método é adequado para aplicações web em tempo real?**
-   - Para necessidades de alto desempenho, considere processamento assíncrono ou soluções baseadas em nuvem.
-5. **Como lidar com arquivos maiores que a memória disponível?**
-   - Otimize as configurações da Java Virtual Machine e use práticas eficientes de tratamento de arquivos.
+**Como configuro o Aspose.Slides para um projeto grande?**  
+Use Maven ou Gradle para gerenciar dependências de forma eficaz.
+
+**Posso personalizar ainda mais a saída do PDF?**  
+Sim, `PdfOptions` oferece várias configurações, como níveis de conformidade e criptografia.
+
+**E se minha conversão falhar na metade?**  
+Implemente o tratamento de erros no seu retorno de chamada de progresso para gerenciar conversões parciais com elegância.
+
+**Este método é adequado para aplicações web em tempo real?**  
+Para necessidades de alto desempenho, considere processamento assíncrono ou soluções baseadas em nuvem.
+
+**Como lidar com arquivos maiores que a memória disponível?**  
+Otimize as configurações da Java Virtual Machine e use práticas eficientes de tratamento de arquivos.
 
 ## Recursos
 

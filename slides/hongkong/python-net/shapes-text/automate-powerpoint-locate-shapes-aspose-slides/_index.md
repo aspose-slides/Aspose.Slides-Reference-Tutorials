@@ -149,16 +149,21 @@ def find_shape_in_slide(presentation_path, slide_index=0):
 為了進一步探索 Aspose.Slides 提供的功能，請考慮深入研究更高級的功能或與其他系統（如資料庫）整合以實現動態內容更新。嘗試在您的下一個專案中實施此解決方案，親眼見證其好處！
 
 ## 常見問題部分
-1. **我可以將此功能與在 PowerPoint 2019 中建立的簡報一起使用嗎？**
-   - 是的，Aspose.Slides 支援多種 PowerPoint 版本。
-2. **如果我的簡報有多張形狀相似的投影片怎麼辦？**
-   - 擴展您的搜尋功能以遍歷所有投影片並收集相符的形狀。
-3. **如何有效率地處理大型簡報？**
-   - 透過僅處理必要的投影片進行最佳化並考慮批次更新。
-4. **是否可以修改形狀的替代文字？**
-   - 是的，你可以設定 `shape.alternative_text = "NewText"` 找到所需的形狀後。
-5. **這個功能可以與其他 Python 函式庫整合嗎？**
-   - 絕對地！ Aspose.Slides 與 Pandas 或 OpenCV 等資料操作和文件處理庫配合良好。
+
+**我可以將此功能與在 PowerPoint 2019 中建立的簡報一起使用嗎？**  
+是的，Aspose.Slides 支援多種 PowerPoint 版本。
+
+**如果我的簡報有多張形狀相似的投影片怎麼辦？**  
+擴展您的搜尋功能以遍歷所有投影片並收集相符的形狀。
+
+**如何有效率地處理大型簡報？**  
+透過僅處理必要的投影片進行最佳化並考慮批次更新。
+
+**是否可以修改形狀的替代文字？**  
+是的，你可以設定 `shape.alternative_text = "NewText"` 找到所需的形狀後。
+
+**這個功能可以與其他 Python 函式庫整合嗎？**  
+絕對地！ Aspose.Slides 與 Pandas 或 OpenCV 等資料操作和文件處理庫配合良好。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

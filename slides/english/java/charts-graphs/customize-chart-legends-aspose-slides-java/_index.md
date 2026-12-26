@@ -212,20 +212,21 @@ You now know how to **change legend font color** and **modify chart legend text*
 Ready to elevate your presentations? Implement the steps above and see the difference instantly!
 
 ## FAQ Section
-1. **How do I change the color of a legend entry's text?**  
-   Use `getFillFormat().setFillType(FillType.Solid)` and then `setSolidFillColor(Color.YOUR_COLOR)` on the legend entry’s text format.
 
-2. **Can I apply these changes to all legends in a presentation?**  
-   Yes – iterate through each slide, locate each chart, and update its legend entries inside a loop.
+**How do I change the color of a legend entry's text?**  
+Use `getFillFormat().setFillType(FillType.Solid)` and then `setSolidFillColor(Color.YOUR_COLOR)` on the legend entry’s text format.
 
-3. **Is it possible to adjust the font size dynamically based on text length?**  
-   You can calculate the required size with `TextFrame.getTextFrameFormat().getFontHeight()` and set it via `setFontHeight(double)`.
+**Can I apply these changes to all legends in a presentation?**  
+Yes – iterate through each slide, locate each chart, and update its legend entries inside a loop.
 
-4. **What if I encounter issues with legend entry indexing?**  
-   Double‑check that the index you use matches the series order; remember that indexes are zero‑based.
+**Is it possible to adjust the font size dynamically based on text length?**  
+You can calculate the required size with `TextFrame.getTextFrameFormat().getFontHeight()` and set it via `setFontHeight(double)`.
 
-5. **Where do I find more Aspose.Slides examples?**  
-   Explore the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and API references.
+**What if I encounter issues with legend entry indexing?**  
+Double‑check that the index you use matches the series order; remember that indexes are zero‑based.
+
+**Where do I find more Aspose.Slides examples?**  
+Explore the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and API references.
 
 **Additional Q&A**
 

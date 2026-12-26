@@ -120,16 +120,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint sunumlar
 Aspose.Slides'ın diğer özelliklerini keşfedin veya işlevselliği genişletmek için ek kitaplıklar entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı Windows'a nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisi kullanıcı arayüzünü veya .NET CLI'yi kullanın.
-2. **Bu özellik büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun kaynak yönetimi ve optimizasyon ayarlarıyla.
-3. **Dönüşüm sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - İstisnaları önlemek için dosya yollarının doğru olduğundan ve kaynakların uygun şekilde atıldığından emin olun.
-4. **Aspose.Slides'ı bir web uygulamasına nasıl entegre edebilirim?**
-   - ASP.NET projelerinize Aspose işlevlerini dahil etmek için .NET Core çerçevesini kullanın.
-5. **Aspose.Slides PDF dışında hangi formatlara dönüştürülebilir?**
-   - Resim, HTML ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Slides'ı Windows'a nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisi kullanıcı arayüzünü veya .NET CLI'yi kullanın.
+
+**Bu özellik büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, uygun kaynak yönetimi ve optimizasyon ayarlarıyla.
+
+**Dönüşüm sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+İstisnaları önlemek için dosya yollarının doğru olduğundan ve kaynakların uygun şekilde atıldığından emin olun.
+
+**Aspose.Slides'ı bir web uygulamasına nasıl entegre edebilirim?**  
+ASP.NET projelerinize Aspose işlevlerini dahil etmek için .NET Core çerçevesini kullanın.
+
+**Aspose.Slides PDF dışında hangi formatlara dönüştürülebilir?**  
+Resim, HTML ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları .NET Belgeleri](https://reference.aspose.com/slides/net/)

@@ -118,16 +118,21 @@ Most már elsajátítottad a PowerPoint prezentációk animált GIF-ekké konver
 A következő lépések közé tartozik az Aspose.Slides további funkcióinak felfedezése, vagy ennek a funkciónak az integrálása más, általad használt rendszerekkel. Próbáld ki a saját megoldásod megvalósítását, és nézd meg, hogyan alakíthatja át a prezentációk kezelésének módját!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Testreszabhatom a GIF képkockasebességét?**
-   - Igen, beállítással `gif_options.transition_fps`.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja a beállításokat, és gondoskodjon arról, hogy a rendszer elegendő erőforrással rendelkezzen.
-4. **Milyen felhasználási esetei vannak ennek a konverziós funkciónak?**
-   - Marketing tartalomkészítés, képzési anyagok, termékbemutatók.
-5. **Hol találok további információt az Aspose.Slides-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Testreszabhatom a GIF képkockasebességét?**  
+Igen, beállítással `gif_options.transition_fps`.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a beállításokat, és gondoskodjon arról, hogy a rendszer elegendő erőforrással rendelkezzen.
+
+**Milyen felhasználási esetei vannak ennek a konverziós funkciónak?**  
+Marketing tartalomkészítés, képzési anyagok, termékbemutatók.
+
+**Hol találok további információt az Aspose.Slides-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

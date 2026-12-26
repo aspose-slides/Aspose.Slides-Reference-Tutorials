@@ -177,20 +177,21 @@ Aspose.Slides for Java 允许您自动执行涉及 PowerPoint 演示文稿的各
 为了更进一步，探索广泛的 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 或者尝试图书馆的一些新挑战。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Java？**
-   - 使用如上所示的 Maven 或 Gradle 依赖项，或者直接从 [Aspose 网站](https://releases。aspose.com/slides/java/).
 
-2. **我可以在一次演示文稿中修改多个图表吗？**
-   - 是的，通过幻灯片和形状进行迭代来访问多个图表。
+**如何安装 Aspose.Slides for Java？**  
+使用如上所示的 Maven 或 Gradle 依赖项，或者直接从 [Aspose 网站](https://releases。aspose.com/slides/java/).
 
-3. **如果看不到引导线怎么办？**
-   - 确保数据标签具有 `showLeaderLines` 设置为 true。
+**我可以在一次演示文稿中修改多个图表吗？**  
+是的，通过幻灯片和形状进行迭代来访问多个图表。
 
-4. **如何解决安装问题？**
-   - 验证依赖项版本是否与您的项目设置匹配；请咨询 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以获得支持。
+**如果看不到引导线怎么办？**  
+确保数据标签具有 `showLeaderLines` 设置为 true。
 
-5. **Aspose.Slides Java 是否与所有 PowerPoint 格式兼容？**
-   - 它支持多种格式，包括 PPT 和 PPTX。查看文档了解详情。
+**如何解决安装问题？**  
+验证依赖项版本是否与您的项目设置匹配；请咨询 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以获得支持。
+
+**Aspose.Slides Java 是否与所有 PowerPoint 格式兼容？**  
+它支持多种格式，包括 PPT 和 PPTX。查看文档了解详情。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

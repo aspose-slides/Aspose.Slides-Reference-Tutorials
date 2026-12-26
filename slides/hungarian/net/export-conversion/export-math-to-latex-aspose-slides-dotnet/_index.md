@@ -140,16 +140,20 @@ Megtanultad, hogyan konvertálhatsz matematikai bekezdéseket LaTeX formátumba 
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, van ingyenes próbaverzió, de vannak korlátai.
-2. **Milyen típusú matematikai műveletek konvertálhatók LaTeX-be?**
-   - Bármely kifejezés, amely LaTeX szintaxissal reprezentálható.
-3. **Hogyan kezeljem a sok egyenlettel rendelkező nagyméretű prezentációkat?**
-   - Optimalizálja a teljesítményt az erőforrások megfelelő kezelésével és az objektumok megfelelő megsemmisítésével.
-4. **Van támogatás más programozási nyelvekhez?**
-   - Az Aspose.Slides elsősorban .NET-re érhető el, de hasonló könyvtárak léteznek Java és más platformokon is.
-5. **Hol találok további haladó funkciókat?**
-   - Látogassa meg a hivatalos dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, van ingyenes próbaverzió, de vannak korlátai.
+
+**Milyen típusú matematikai műveletek konvertálhatók LaTeX-be?**  
+Bármely kifejezés, amely LaTeX szintaxissal reprezentálható.
+
+**Hogyan kezeljem a sok egyenlettel rendelkező nagyméretű prezentációkat?**  
+Optimalizálja a teljesítményt az erőforrások megfelelő kezelésével és az objektumok megfelelő megsemmisítésével.
+
+**Van támogatás más programozási nyelvekhez?**  
+Az Aspose.Slides elsősorban .NET-re érhető el, de hasonló könyvtárak léteznek Java és más platformokon is.
+
+**Hol találok további haladó funkciókat?**  
+Látogassa meg a hivatalos dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

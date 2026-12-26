@@ -185,16 +185,20 @@ Gotowy do wdrożenia tych rozwiązań? Spróbuj stworzyć prezentację już dzi�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` w swoim terminalu.
-2. **Czy mogę tworzyć inne rodzaje wykresów za pomocą znaczników?**
-   - Tak, poznaj `ChartType` wyliczenie różnych opcji wykresów.
-3. **Co się stanie, jeśli moje punkty danych przekroczą cztery kategorie?**
-   - Dodaj więcej kategorii poprzez rozszerzenie pętli, która je wypełnia.
-4. **Jak dostosować style znaczników?**
-   - Aby uzyskać szczegółowe informacje na temat opcji dostosowywania, zapoznaj się z dokumentacją Aspose.Slides.
-5. **Czy mogę zastosować to podejście w aplikacji internetowej?**
-   - Tak, zintegruj skrypty Pythona z logiką swojego zaplecza, aby dynamicznie generować prezentacje.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` w swoim terminalu.
+
+**Czy mogę tworzyć inne rodzaje wykresów za pomocą znaczników?**  
+Tak, poznaj `ChartType` wyliczenie różnych opcji wykresów.
+
+**Co się stanie, jeśli moje punkty danych przekroczą cztery kategorie?**  
+Dodaj więcej kategorii poprzez rozszerzenie pętli, która je wypełnia.
+
+**Jak dostosować style znaczników?**  
+Aby uzyskać szczegółowe informacje na temat opcji dostosowywania, zapoznaj się z dokumentacją Aspose.Slides.
+
+**Czy mogę zastosować to podejście w aplikacji internetowej?**  
+Tak, zintegruj skrypty Pythona z logiką swojego zaplecza, aby dynamicznie generować prezentacje.
 
 ## Zasoby
 

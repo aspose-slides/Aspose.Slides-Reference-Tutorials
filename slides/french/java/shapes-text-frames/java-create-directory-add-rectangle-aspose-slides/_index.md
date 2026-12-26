@@ -172,16 +172,20 @@ Prêt à l'essayer ? Plongez dans la documentation sur [Documentation Aspose](h
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - C'est une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des présentations en Java.
-2. **Comment gérer les erreurs lors de la création de répertoires ?**
-   - Vérifiez la valeur de retour de `mkdirs()` et implémenter la logique de gestion des erreurs selon les besoins.
-3. **Puis-je ajouter d’autres formes en plus des rectangles ?**
-   - Oui, Aspose.Slides prend en charge différents types de formes tels que les cercles, les lignes, etc.
-4. **Une licence est-elle requise pour utiliser Aspose.Slides pour Java ?**
-   - Bien que vous puissiez commencer avec un essai gratuit, une licence est nécessaire pour une utilisation en production sans limitations.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) et explorez leurs forums d'assistance pour obtenir de l'aide supplémentaire.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+C'est une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des présentations en Java.
+
+**Comment gérer les erreurs lors de la création de répertoires ?**  
+Vérifiez la valeur de retour de `mkdirs()` et implémenter la logique de gestion des erreurs selon les besoins.
+
+**Puis-je ajouter d’autres formes en plus des rectangles ?**  
+Oui, Aspose.Slides prend en charge différents types de formes tels que les cercles, les lignes, etc.
+
+**Une licence est-elle requise pour utiliser Aspose.Slides pour Java ?**  
+Bien que vous puissiez commencer avec un essai gratuit, une licence est nécessaire pour une utilisation en production sans limitations.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) et explorez leurs forums d'assistance pour obtenir de l'aide supplémentaire.
 
 ## Ressources
 

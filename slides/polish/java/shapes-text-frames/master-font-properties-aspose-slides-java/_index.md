@@ -119,16 +119,21 @@ Eksperymentuj z innymi funkcjami oferowanymi przez Aspose.Slides, takimi jak prz
 Gotowy do zastosowania tego, czego się nauczyłeś? Zacznij wdrażać te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak dodać nowy styl czcionki?**
-   - Używać `FontData` aby określić nową rodzinę czcionek i zastosować ją do fragmentów pokazanych powyżej.
-2. **Czy mogę zmienić kolor tekstu w wielu fragmentach jednocześnie?**
-   - Tak, możesz przechodzić przez fragmenty akapitu lub slajdu, aby zbiorczo stosować zmiany.
-3. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz uprawnienia do zapisu.
-4. **Jak rozwiązać problemy z dostępnością czcionek?**
-   - Sprawdź, czy czcionki są zainstalowane w systemie. Jeśli nie, użyj opcji zapasowych w Aspose.Slides.
-5. **Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**
-   - Choć bezpośredni podgląd nie jest dostępny, możesz ręcznie otwierać prezentacje w programie PowerPoint po wprowadzeniu zmian programistycznych w celu ich weryfikacji.
+
+**Jak dodać nowy styl czcionki?**  
+Używać `FontData` aby określić nową rodzinę czcionek i zastosować ją do fragmentów pokazanych powyżej.
+
+**Czy mogę zmienić kolor tekstu w wielu fragmentach jednocześnie?**  
+Tak, możesz przechodzić przez fragmenty akapitu lub slajdu, aby zbiorczo stosować zmiany.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz uprawnienia do zapisu.
+
+**Jak rozwiązać problemy z dostępnością czcionek?**  
+Sprawdź, czy czcionki są zainstalowane w systemie. Jeśli nie, użyj opcji zapasowych w Aspose.Slides.
+
+**Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**  
+Choć bezpośredni podgląd nie jest dostępny, możesz ręcznie otwierać prezentacje w programie PowerPoint po wprowadzeniu zmian programistycznych w celu ich weryfikacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

@@ -147,20 +147,21 @@ Questo tutorial ha illustrato come rimuovere le note da tutte le diapositive uti
 Pronti a provarlo? Implementate la soluzione nel vostro prossimo progetto per una maggiore efficienza!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Si tratta di una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione, offrendo funzionalità come la rimozione delle note.
 
-2. **Posso usare questa funzionalità con presentazioni di grandi dimensioni?**
-   - Sì, ma fai attenzione all'utilizzo della memoria e, se necessario, valuta la possibilità di elaborare le diapositive in batch.
+**Che cos'è Aspose.Slides per .NET?**  
+Si tratta di una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione, offrendo funzionalità come la rimozione delle note.
 
-3. **Come posso gestire gli errori quando le note non sono presenti in alcune diapositive?**
-   - Il codice verifica l'esistenza di note prima di tentare la rimozione per evitare eccezioni.
+**Posso usare questa funzionalità con presentazioni di grandi dimensioni?**  
+Sì, ma fai attenzione all'utilizzo della memoria e, se necessario, valuta la possibilità di elaborare le diapositive in batch.
 
-4. **Dove posso trovare maggiori informazioni su Aspose.Slides .NET?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide complete e riferimenti API.
+**Come posso gestire gli errori quando le note non sono presenti in alcune diapositive?**  
+Il codice verifica l'esistenza di note prima di tentare la rimozione per evitare eccezioni.
 
-5. **Come posso ottenere supporto se riscontro problemi?**
-   - Per assistenza, controlla il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) oppure consultare la documentazione.
+**Dove posso trovare maggiori informazioni su Aspose.Slides .NET?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide complete e riferimenti API.
+
+**Come posso ottenere supporto se riscontro problemi?**  
+Per assistenza, controlla il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) oppure consultare la documentazione.
 
 ## Risorse
 - **Documentazione**: Esplora le funzionalità dettagliate su [Documentazione di Aspose](https://reference.aspose.com/slides/net/).

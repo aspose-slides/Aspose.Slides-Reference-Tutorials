@@ -151,20 +151,20 @@ Ontdek vervolgens de andere functies van Aspose.Slides om uw presentatieworkflow
 
 ## FAQ-sectie
 
-1. **Wat is alternatieve tekst in Aspose.Slides?**
-   - Alternatieve tekst fungeert als identificatie voor vormen in een dia, zodat u er programmatisch naar kunt verwijzen en ze kunt bewerken.
+**Wat is alternatieve tekst in Aspose.Slides?**  
+Alternatieve tekst fungeert als identificatie voor vormen in een dia, zodat u er programmatisch naar kunt verwijzen en ze kunt bewerken.
 
-2. **Kan ik meerdere vormen tegelijk verbergen op basis van verschillende criteria?**
-   - Ja, u kunt door de vormenverzameling itereren met specifieke voorwaarden om meerdere vormen tegelijkertijd te verbergen.
+**Kan ik meerdere vormen tegelijk verbergen op basis van verschillende criteria?**  
+Ja, u kunt door de vormenverzameling itereren met specifieke voorwaarden om meerdere vormen tegelijkertijd te verbergen.
 
-3. **Is het mogelijk om vormen zichtbaar te maken met Aspose.Slides voor Python?**
-   - Absoluut! Stel de `hidden` eigenschap van een vorm terug naar `False` om het weer zichtbaar te maken.
+**Is het mogelijk om vormen zichtbaar te maken met Aspose.Slides voor Python?**  
+Absoluut! Stel de `hidden` eigenschap van een vorm terug naar `False` om het weer zichtbaar te maken.
 
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**
-   - Gebruik try-except-blokken rondom uw opslagbewerking om mogelijke fouten op te sporen en effectief te beheren.
+**Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Gebruik try-except-blokken rondom uw opslagbewerking om mogelijke fouten op te sporen en effectief te beheren.
 
-5. **Kan Aspose.Slides met andere bestandsformaten werken dan PPTX?**
-   - Ja, Aspose.Slides ondersteunt verschillende presentatieformaten, waaronder PPT, PDF en meer.
+**Kan Aspose.Slides met andere bestandsformaten werken dan PPTX?**  
+Ja, Aspose.Slides ondersteunt verschillende presentatieformaten, waaronder PPT, PDF en meer.
 
 ## Bronnen
 

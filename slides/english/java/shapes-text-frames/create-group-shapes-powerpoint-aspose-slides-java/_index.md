@@ -145,20 +145,20 @@ You've learned how to create and configure group shapes in PowerPoint using Aspo
 
 ## FAQ Section
 
-1. **What is a group shape?**
-   - A container for multiple shapes that allows them to be moved, resized, and formatted together.
+**What is a group shape?**  
+A container for multiple shapes that allows them to be moved, resized, and formatted together.
 
-2. **Can I add other types of shapes within the group?**
-   - Yes, you can include various shapes like circles, lines, or text boxes in your group shape.
+**Can I add other types of shapes within the group?**  
+Yes, you can include various shapes like circles, lines, or text boxes in your group shape.
 
-3. **How do I change the color of the group frame?**
-   - Use `ShapeFrame` properties to specify fill color and visibility.
+**How do I change the color of the group frame?**  
+Use `ShapeFrame` properties to specify fill color and visibility.
 
-4. **What are common issues when creating group shapes?**
-   - Ensure all dependencies are correctly included; memory leaks can occur if resources aren't properly disposed.
+**What are common issues when creating group shapes?**  
+Ensure all dependencies are correctly included; memory leaks can occur if resources aren't properly disposed.
 
-5. **Can I create nested group shapes?**
-   - Yes, you can nest group shapes within each other for complex layout structures.
+**Can I create nested group shapes?**  
+Yes, you can nest group shapes within each other for complex layout structures.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

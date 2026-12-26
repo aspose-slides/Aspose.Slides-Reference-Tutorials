@@ -124,16 +124,21 @@ Nauczyłeś się, jak skonfigurować katalogi i tworzyć prezentacje za pomocą 
 Gotowy, aby pójść dalej? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides bez licencji?** 
-   Tak, ale napotkasz ograniczenia oceny.
-2. **Jak zaktualizować Aspose.Slides po zainstalowaniu?**
-   Użyj menedżera pakietów, aby znaleźć i zainstalować aktualizacje.
-3. **W jakich formatach Aspose.Slides może zapisywać prezentacje?**
-   Różne formaty, w tym .pptx, .pdf i inne.
-4. **Czy tworzenie katalogów tą metodą jest bezpieczne?**
-   Tak, sprawdza istnienie pliku przed jego utworzeniem, co pozwala uniknąć błędów.
-5. **Czy mogę zautomatyzować aktualizacje prezentacji za pomocą Aspose.Slides?**
-   Oczywiście! Zautomatyzuj modyfikacje slajdów i zapisz je w razie potrzeby.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale napotkasz ograniczenia oceny.
+
+**Jak zaktualizować Aspose.Slides po zainstalowaniu?**  
+Użyj menedżera pakietów, aby znaleźć i zainstalować aktualizacje.
+
+**W jakich formatach Aspose.Slides może zapisywać prezentacje?**  
+Różne formaty, w tym .pptx, .pdf i inne.
+
+**Czy tworzenie katalogów tą metodą jest bezpieczne?**  
+Tak, sprawdza istnienie pliku przed jego utworzeniem, co pozwala uniknąć błędów.
+
+**Czy mogę zautomatyzować aktualizacje prezentacji za pomocą Aspose.Slides?**  
+Oczywiście! Zautomatyzuj modyfikacje slajdów i zapisz je w razie potrzeby.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

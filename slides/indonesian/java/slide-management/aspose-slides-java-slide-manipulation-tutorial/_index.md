@@ -167,20 +167,20 @@ Sepanjang tutorial ini, kami telah menjelajahi hal-hal penting dalam menyiapkan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?**
-   - Ikuti panduan pengaturan menggunakan Maven, Gradle, atau opsi pengunduhan langsung seperti yang dijelaskan sebelumnya.
-   
-2. **Bisakah Aspose.Slides memanipulasi presentasi yang ada?**
-   - Tentu saja! Mendukung pembacaan dan modifikasi konten dalam file PPT/PPTX yang ada.
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Ikuti panduan pengaturan menggunakan Maven, Gradle, atau opsi pengunduhan langsung seperti yang dijelaskan sebelumnya.
 
-3. **Apa saja masalah umum saat memulai dengan Aspose.Slides?**
-   - Pastikan dependensi dikonfigurasi dengan benar; periksa persyaratan lisensi jika menemui batasan.
+**Bisakah Aspose.Slides memanipulasi presentasi yang ada?**  
+Tentu saja! Mendukung pembacaan dan modifikasi konten dalam file PPT/PPTX yang ada.
 
-4. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**
-   - Ikuti pedoman penggunaan sumber daya dan praktik terbaik yang disebutkan di bagian Pertimbangan Kinerja.
-   
-5. **Integrasi apa yang dapat meningkatkan penggunaan Aspose.Slides saya?**
-   - Integrasikan dengan sistem basis data untuk pembuatan konten dinamis atau dengan alat manajemen proyek untuk penyebaran laporan otomatis.
+**Apa saja masalah umum saat memulai dengan Aspose.Slides?**  
+Pastikan dependensi dikonfigurasi dengan benar; periksa persyaratan lisensi jika menemui batasan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**  
+Ikuti pedoman penggunaan sumber daya dan praktik terbaik yang disebutkan di bagian Pertimbangan Kinerja.
+
+**Integrasi apa yang dapat meningkatkan penggunaan Aspose.Slides saya?**  
+Integrasikan dengan sistem basis data untuk pembuatan konten dinamis atau dengan alat manajemen proyek untuk penyebaran laporan otomatis.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

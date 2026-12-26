@@ -150,16 +150,21 @@ Kami telah menjelajahi bagaimana Aspose.Slides untuk Python dapat mengotomatiska
 **Langkah Berikutnya**: Cobalah integrasikan teknik ini ke dalam proyek Anda sendiri atau jelajahi fungsionalitas tambahan dalam pustaka Aspose.Slides.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` di baris perintah Anda untuk menambahkannya ke lingkungan Anda.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk akses penuh.
-3. **Apa manfaat utama menggunakan bingkai teks penyesuaian otomatis?**
-   - Memastikan presentasi yang konsisten dan tampak profesional dengan menyesuaikan teks secara otomatis agar sesuai dengan bentuk.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Mendukung pembacaan dan penulisan dalam berbagai format, tetapi selalu verifikasi kompatibilitas dengan versi file tertentu yang Anda gunakan.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan file besar?**
-   - Kelola sumber daya secara bijak dengan membuang objek yang tidak digunakan dan membuat profil kode Anda untuk meningkatkan efisiensi.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di baris perintah Anda untuk menambahkannya ke lingkungan Anda.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk akses penuh.
+
+**Apa manfaat utama menggunakan bingkai teks penyesuaian otomatis?**  
+Memastikan presentasi yang konsisten dan tampak profesional dengan menyesuaikan teks secara otomatis agar sesuai dengan bentuk.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Mendukung pembacaan dan penulisan dalam berbagai format, tetapi selalu verifikasi kompatibilitas dengan versi file tertentu yang Anda gunakan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan file besar?**  
+Kelola sumber daya secara bijak dengan membuang objek yang tidak digunakan dan membuat profil kode Anda untuk meningkatkan efisiensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

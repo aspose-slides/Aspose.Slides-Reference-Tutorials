@@ -178,16 +178,20 @@ By following this guide, you've learned how to resize PowerPoint slides to A4 si
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python used for?**
-   - It’s a library for creating, editing, and converting PowerPoint presentations programmatically.
-2. **How do I obtain an Aspose.Slides license?**
-   - Start with a free trial or acquire a temporary/full license through their purchase pages.
-3. **Can I resize slides to formats other than A4?**
-   - Yes, adjust the `SlideSizeType` parameter for different paper sizes.
-4. **What if my presentation doesn’t resize correctly?**
-   - Ensure dimensions are accurately calculated and scaling is set to “do not scale” content.
-5. **Where can I find additional resources for Aspose.Slides?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/slides/python-net/) or their support forums for more information and assistance.
+**What is Aspose.Slides for Python used for?**  
+It’s a library for creating, editing, and converting PowerPoint presentations programmatically.
+
+**How do I obtain an Aspose.Slides license?**  
+Start with a free trial or acquire a temporary/full license through their purchase pages.
+
+**Can I resize slides to formats other than A4?**  
+Yes, adjust the `SlideSizeType` parameter for different paper sizes.
+
+**What if my presentation doesn’t resize correctly?**  
+Ensure dimensions are accurately calculated and scaling is set to “do not scale” content.
+
+**Where can I find additional resources for Aspose.Slides?**  
+Visit the [Aspose documentation](https://reference.aspose.com/slides/python-net/) or their support forums for more information and assistance.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

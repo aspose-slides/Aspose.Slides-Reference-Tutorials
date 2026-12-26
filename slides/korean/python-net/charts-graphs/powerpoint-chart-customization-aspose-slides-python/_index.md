@@ -169,7 +169,9 @@ def save_presentation():
 **다음 단계**: 다양한 차트 구성을 실험하거나 Aspose.Slides 내의 추가 기능을 살펴보고 프레젠테이션을 더욱 맞춤화하세요.
 
 ## FAQ 섹션
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
-2. **이 라이브러리를 다른 차트 유형과도 함께 사용할 수 있나요?**
-   - 네, Aspose.Slides는 다양한 차트 유형을 지원합니다. 자세한 내용은 설명서를 참조하세요.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.
+
+**이 라이브러리를 다른 차트 유형과도 함께 사용할 수 있나요?**  
+네, Aspose.Slides는 다양한 차트 유형을 지원합니다. 자세한 내용은 설명서를 참조하세요.

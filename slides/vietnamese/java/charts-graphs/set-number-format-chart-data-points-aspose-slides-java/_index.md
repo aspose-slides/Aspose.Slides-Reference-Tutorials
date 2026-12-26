@@ -185,20 +185,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy xem thêm các tài nguyên khác:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình theo chương trình.
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình theo chương trình.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**
-   - Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và giới hạn số lượng chuỗi hoặc điểm để cải thiện hiệu suất.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**  
+Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và giới hạn số lượng chuỗi hoặc điểm để cải thiện hiệu suất.
 
-3. **Tôi có thể sử dụng Aspose.Slides với các thư viện Java khác không?**
-   - Có, nó tích hợp tốt với các thư viện như Apache POI để xử lý tài liệu Office.
+**Tôi có thể sử dụng Aspose.Slides với các thư viện Java khác không?**  
+Có, nó tích hợp tốt với các thư viện như Apache POI để xử lý tài liệu Office.
 
-4. **Một số vấn đề thường gặp khi định dạng số biểu đồ là gì?**
-   - Đảm bảo bạn đang sử dụng đúng mã định dạng; tham khảo tài liệu Aspose để biết chi tiết.
+**Một số vấn đề thường gặp khi định dạng số biểu đồ là gì?**  
+Đảm bảo bạn đang sử dụng đúng mã định dạng; tham khảo tài liệu Aspose để biết chi tiết.
 
-5. **Làm thế nào để khắc phục lỗi lưu tệp trong Aspose.Slides?**
-   - Xác minh quyền thư mục và đảm bảo đường dẫn được chỉ định chính xác.
+**Làm thế nào để khắc phục lỗi lưu tệp trong Aspose.Slides?**  
+Xác minh quyền thư mục và đảm bảo đường dẫn được chỉ định chính xác.
 
 ## Tài nguyên
 

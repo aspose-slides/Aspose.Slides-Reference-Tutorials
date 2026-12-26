@@ -127,20 +127,20 @@ Como próximos pasos, explore otras funciones como transiciones de diapositivas 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un blob en este contexto?**
-   - Un blob se refiere a un objeto binario grande, como un archivo de video, incrustado en su presentación.
+**¿Qué es un blob en este contexto?**  
+Un blob se refiere a un objeto binario grande, como un archivo de video, incrustado en su presentación.
 
-2. **¿Puedo usar Aspose.Slides para .NET en todos los sistemas operativos?**
-   - Sí, se puede utilizar en Windows, macOS y Linux con los entornos de ejecución necesarios.
+**¿Puedo usar Aspose.Slides para .NET en todos los sistemas operativos?**  
+Sí, se puede utilizar en Windows, macOS y Linux con los entornos de ejecución necesarios.
 
-3. **¿Cómo manejo los errores al agregar videos?**
-   - Asegúrese de que la ruta de su archivo de video sea correcta y accesible. Compruebe si tiene suficiente memoria para procesar archivos grandes.
+**¿Cómo manejo los errores al agregar videos?**  
+Asegúrese de que la ruta de su archivo de video sea correcta y accesible. Compruebe si tiene suficiente memoria para procesar archivos grandes.
 
-4. **¿Qué formatos admite Aspose.Slides para incrustar vídeos?**
-   - Admite varios formatos como MP4, AVI, WMV, etc., pero verifique la compatibilidad con su caso de uso específico.
+**¿Qué formatos admite Aspose.Slides para incrustar vídeos?**  
+Admite varios formatos como MP4, AVI, WMV, etc., pero verifique la compatibilidad con su caso de uso específico.
 
-5. **¿Existe un límite en el tamaño del vídeo que puedo agregar?**
-   - Si bien no existe un límite de tamaño explícito, los archivos más grandes requieren más memoria y capacidad de procesamiento; asegúrese de que su sistema pueda manejarlos de manera eficiente.
+**¿Existe un límite en el tamaño del vídeo que puedo agregar?**  
+Si bien no existe un límite de tamaño explícito, los archivos más grandes requieren más memoria y capacidad de procesamiento; asegúrese de que su sistema pueda manejarlos de manera eficiente.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

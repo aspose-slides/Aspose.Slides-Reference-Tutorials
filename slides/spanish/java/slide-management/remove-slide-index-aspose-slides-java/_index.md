@@ -114,16 +114,21 @@ Ya aprendió a eliminar una diapositiva por su índice en una presentación de P
 ¡Pruebe implementar esta solución en su próximo proyecto y vea cómo mejora su flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Java?**
-   - Utilice Maven, Gradle o descargue directamente desde [sitio de lanzamiento](https://releases.aspose.com/slides/java/).
-2. **¿Qué es una licencia temporal para Aspose.Slides?**
-   - Una licencia temporal permite una evaluación extendida más allá de la prueba gratuita.
-3. **¿Puedo eliminar varias diapositivas a la vez?**
-   - Sí, recorra los índices y utilice `removeAt()` para cada diapositiva que desee eliminar.
-4. **¿Qué sucede si intento eliminar un índice de diapositiva inexistente?**
-   - Se lanzará una excepción; asegúrese de que su índice sea válido antes de eliminarlo.
-5. **¿Cómo puede Aspose.Slides mejorar mis aplicaciones Java?**
-   - Ofrece funciones sólidas para la gestión de presentaciones, lo que permite una integración perfecta en los flujos de trabajo empresariales.
+
+**¿Cómo instalo Aspose.Slides para Java?**  
+Utilice Maven, Gradle o descargue directamente desde [sitio de lanzamiento](https://releases.aspose.com/slides/java/).
+
+**¿Qué es una licencia temporal para Aspose.Slides?**  
+Una licencia temporal permite una evaluación extendida más allá de la prueba gratuita.
+
+**¿Puedo eliminar varias diapositivas a la vez?**  
+Sí, recorra los índices y utilice `removeAt()` para cada diapositiva que desee eliminar.
+
+**¿Qué sucede si intento eliminar un índice de diapositiva inexistente?**  
+Se lanzará una excepción; asegúrese de que su índice sea válido antes de eliminarlo.
+
+**¿Cómo puede Aspose.Slides mejorar mis aplicaciones Java?**  
+Ofrece funciones sólidas para la gestión de presentaciones, lo que permite una integración perfecta en los flujos de trabajo empresariales.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

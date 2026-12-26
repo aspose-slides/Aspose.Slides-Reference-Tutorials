@@ -173,20 +173,20 @@ Bây giờ bạn đã học cách tạo và tích hợp các hình ngôi sao tù
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho toàn bộ chức năng của Aspose.Slides?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để xin cấp giấy phép tạm thời miễn phí.
+**Làm thế nào để tôi có được giấy phép tạm thời cho toàn bộ chức năng của Aspose.Slides?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để xin cấp giấy phép tạm thời miễn phí.
 
-2. **Tôi có thể sử dụng các hình dạng hình học khác với Aspose.Slides không?**
-   - Có, bạn có thể tính toán đường dẫn cho bất kỳ hình dạng tùy chỉnh nào và tích hợp chúng theo cách tương tự.
+**Tôi có thể sử dụng các hình dạng hình học khác với Aspose.Slides không?**  
+Có, bạn có thể tính toán đường dẫn cho bất kỳ hình dạng tùy chỉnh nào và tích hợp chúng theo cách tương tự.
 
-3. **Tôi phải làm gì nếu bài thuyết trình của tôi không được lưu đúng cách?**
-   - Kiểm tra quyền của tệp và đảm bảo đường dẫn thư mục đầu ra là chính xác.
+**Tôi phải làm gì nếu bài thuyết trình của tôi không được lưu đúng cách?**  
+Kiểm tra quyền của tệp và đảm bảo đường dẫn thư mục đầu ra là chính xác.
 
-4. **Python có phải là ngôn ngữ duy nhất được Aspose.Slides hỗ trợ không?**
-   - Không, nó hỗ trợ nhiều ngôn ngữ khác nhau bao gồm C#, Java và nhiều ngôn ngữ khác.
+**Python có phải là ngôn ngữ duy nhất được Aspose.Slides hỗ trợ không?**  
+Không, nó hỗ trợ nhiều ngôn ngữ khác nhau bao gồm C#, Java và nhiều ngôn ngữ khác.
 
-5. **Tôi có thể tìm thêm tài nguyên hoặc đặt câu hỏi về Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn chi tiết và [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được cộng đồng giúp đỡ.
+**Tôi có thể tìm thêm tài nguyên hoặc đặt câu hỏi về Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn chi tiết và [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được cộng đồng giúp đỡ.
 
 ## Tài nguyên
 

@@ -130,16 +130,21 @@ Poznaj bardziej zaawansowane funkcje Aspose.Slides, takie jak animacje i przejś
 Gotowy, aby przenieść swoje umiejętności prezentacyjne online? Wypróbuj to rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi prezentacjami z wieloma slajdami?**
-   - Zoptymalizuj, wykluczając nieistotne czcionki i zapewniając wystarczającą dostępność pamięci.
-2. **Czy mogę dostosować, które czcionki są osadzane w kodzie HTML?**
-   - Tak, korzystając z `fontNameExcludeList` aby określić wykluczone czcionki.
-3. **Czy ta metoda jest zgodna ze starszymi plikami PowerPoint?**
-   - Aspose.Slides obsługuje szeroką gamę formatów i wersji PPTX.
-4. **Co zrobić, jeśli podczas konwersji wystąpią błędy?**
-   - Sprawdź ścieżki plików i upewnij się, że wszystkie zależności zostały poprawnie zainstalowane.
-5. **Czy Aspose.Slides umożliwia konwersję prezentacji również do innych formatów?**
-   - Tak, obsługuje wiele opcji eksportu, w tym PDF, obrazy i inne.
+
+**Jak radzić sobie z dużymi prezentacjami z wieloma slajdami?**  
+Zoptymalizuj, wykluczając nieistotne czcionki i zapewniając wystarczającą dostępność pamięci.
+
+**Czy mogę dostosować, które czcionki są osadzane w kodzie HTML?**  
+Tak, korzystając z `fontNameExcludeList` aby określić wykluczone czcionki.
+
+**Czy ta metoda jest zgodna ze starszymi plikami PowerPoint?**  
+Aspose.Slides obsługuje szeroką gamę formatów i wersji PPTX.
+
+**Co zrobić, jeśli podczas konwersji wystąpią błędy?**  
+Sprawdź ścieżki plików i upewnij się, że wszystkie zależności zostały poprawnie zainstalowane.
+
+**Czy Aspose.Slides umożliwia konwersję prezentacji również do innych formatów?**  
+Tak, obsługuje wiele opcji eksportu, w tym PDF, obrazy i inne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

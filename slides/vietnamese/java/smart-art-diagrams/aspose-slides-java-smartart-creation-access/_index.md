@@ -196,7 +196,8 @@ Bước tiếp theo, hãy thử tích hợp các kỹ thuật này vào các d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp trình bày trong Java.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Thực hiện theo các bước thiết lập bằng Maven, Gradle hoặc tải xuống trực tiếp như mô tả ở trên.
+**Aspose.Slides là gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp trình bày trong Java.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Thực hiện theo các bước thiết lập bằng Maven, Gradle hoặc tải xuống trực tiếp như mô tả ở trên.

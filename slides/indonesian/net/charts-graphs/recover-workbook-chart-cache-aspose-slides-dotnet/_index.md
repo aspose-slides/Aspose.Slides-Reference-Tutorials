@@ -126,16 +126,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memulihkan data buku k
 Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda dan lihat perbedaannya dalam alur kerja presentasi Anda!
 
 ## Bagian FAQ
-1. **Dapatkah saya memulihkan buku kerja dari bagan yang ditautkan ke file pada drive jaringan?**
-   - Ya, selama jalur berkas dapat diakses pada waktu proses.
-2. **Bagaimana jika data grafik saya tidak dipulihkan dengan benar?**
-   - Periksa kembali pilihan beban Anda dan pastikan referensi eksternal dalam bagan telah disiapkan dengan benar sebelum pemulihan.
-3. **Apakah ada batasan jumlah grafik yang datanya dapat saya pulihkan dalam satu presentasi?**
-   - Tidak, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-4. **Bagaimana Aspose.Slides menangani berbagai versi file PowerPoint?**
-   - Mendukung berbagai format, memastikan kompatibilitas di berbagai versi.
-5. **Bisakah saya menggunakan fitur ini dengan tipe bagan lain selain bagan Excel?**
-   - Terutama dirancang untuk data yang terhubung ke Excel, tetapi periksa dokumentasi untuk dukungan pada jenis bagan lainnya.
+
+**Dapatkah saya memulihkan buku kerja dari bagan yang ditautkan ke file pada drive jaringan?**  
+Ya, selama jalur berkas dapat diakses pada waktu proses.
+
+**Bagaimana jika data grafik saya tidak dipulihkan dengan benar?**  
+Periksa kembali pilihan beban Anda dan pastikan referensi eksternal dalam bagan telah disiapkan dengan benar sebelum pemulihan.
+
+**Apakah ada batasan jumlah grafik yang datanya dapat saya pulihkan dalam satu presentasi?**  
+Tidak, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bagaimana Aspose.Slides menangani berbagai versi file PowerPoint?**  
+Mendukung berbagai format, memastikan kompatibilitas di berbagai versi.
+
+**Bisakah saya menggunakan fitur ini dengan tipe bagan lain selain bagan Excel?**  
+Terutama dirancang untuk data yang terhubung ke Excel, tetapi periksa dokumentasi untuk dukungan pada jenis bagan lainnya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

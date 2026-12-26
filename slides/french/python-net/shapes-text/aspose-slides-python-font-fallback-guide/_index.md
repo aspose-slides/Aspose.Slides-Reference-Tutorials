@@ -128,16 +128,20 @@ Découvrez ensuite les autres fonctionnalités d'Aspose.Slides pour améliorer v
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une règle de secours de police ?**
-   - Il garantit que des polices alternatives sont utilisées si des caractères spécifiques ne sont pas disponibles dans la police principale.
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides`.
-3. **Puis-je utiliser plusieurs polices dans une seule règle de secours ?**
-   - Oui, vous pouvez spécifier plusieurs polices séparées par des virgules.
-4. **Que faire si ma présentation ne s'affiche pas correctement après l'application de ces règles ?**
-   - Vérifiez les plages Unicode et assurez-vous que les polices spécifiées sont installées sur le système.
-5. **Comment gérer les performances avec de grandes présentations ?**
-   - Optimisez l’utilisation des polices et gérez efficacement les ressources mémoire.
+**Qu'est-ce qu'une règle de secours de police ?**  
+Il garantit que des polices alternatives sont utilisées si des caractères spécifiques ne sont pas disponibles dans la police principale.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides`.
+
+**Puis-je utiliser plusieurs polices dans une seule règle de secours ?**  
+Oui, vous pouvez spécifier plusieurs polices séparées par des virgules.
+
+**Que faire si ma présentation ne s'affiche pas correctement après l'application de ces règles ?**  
+Vérifiez les plages Unicode et assurez-vous que les polices spécifiées sont installées sur le système.
+
+**Comment gérer les performances avec de grandes présentations ?**  
+Optimisez l’utilisation des polices et gérez efficacement les ressources mémoire.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

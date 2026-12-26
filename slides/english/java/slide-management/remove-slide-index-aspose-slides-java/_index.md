@@ -119,16 +119,21 @@ You've now learned how to remove a slide by its index in a PowerPoint presentati
 Try implementing this solution in your next project and see how it enhances your workflow!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Java?**
-   - Use Maven, Gradle, or download directly from the [release site](https://releases.aspose.com/slides/java/).
-2. **What is a temporary license for Aspose.Slides?**
-   - A temporary license allows extended evaluation beyond the free trial.
-3. **Can I remove multiple slides at once?**
-   - Yes, loop through indices and use `removeAt()` for each slide you wish to delete.
-4. **What happens if I try to remove a non-existent slide index?**
-   - An exception will be thrown; ensure your index is valid before removal.
-5. **How can Aspose.Slides improve my Java applications?**
-   - It offers robust features for presentation management, allowing seamless integration into business workflows.
+
+**How do I install Aspose.Slides for Java?**  
+Use Maven, Gradle, or download directly from the [release site](https://releases.aspose.com/slides/java/).
+
+**What is a temporary license for Aspose.Slides?**  
+A temporary license allows extended evaluation beyond the free trial.
+
+**Can I remove multiple slides at once?**  
+Yes, loop through indices and use `removeAt()` for each slide you wish to delete.
+
+**What happens if I try to remove a non-existent slide index?**  
+An exception will be thrown; ensure your index is valid before removal.
+
+**How can Aspose.Slides improve my Java applications?**  
+It offers robust features for presentation management, allowing seamless integration into business workflows.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

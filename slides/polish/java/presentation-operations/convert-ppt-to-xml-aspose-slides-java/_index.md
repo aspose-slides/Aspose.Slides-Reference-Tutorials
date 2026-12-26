@@ -137,16 +137,20 @@ Aby dalej poznawać funkcje pakietu Aspose.Slides, rozważ dokładniejsze zapozn
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides Java?**
-   - Potężna biblioteka do zarządzania plikami prezentacji w aplikacjach Java.
-2. **Jak uzyskać licencję na Aspose.Slides?**
-   - Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję na ich stronie internetowej.
-3. **Czy mogę również przekonwertować plik PPTX na XML?**
-   - Tak, ta sama metoda działa zarówno w przypadku formatów PPT, jak i PPTX.
-4. **Jakie są alternatywy dla Aspose.Slides do konwersji prezentacji?**
-   - Aby uzyskać podobną funkcjonalność w języku Java, warto rozważyć użycie pakietu OpenXML SDK lub Apache POI.
-5. **Czy liczba slajdów, które mogę przekonwertować, jest ograniczona?**
-   - Nie, ale należy pamiętać o wykorzystaniu pamięci w przypadku bardzo dużych plików.
+**Czym jest Aspose.Slides Java?**  
+Potężna biblioteka do zarządzania plikami prezentacji w aplikacjach Java.
+
+**Jak uzyskać licencję na Aspose.Slides?**  
+Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję na ich stronie internetowej.
+
+**Czy mogę również przekonwertować plik PPTX na XML?**  
+Tak, ta sama metoda działa zarówno w przypadku formatów PPT, jak i PPTX.
+
+**Jakie są alternatywy dla Aspose.Slides do konwersji prezentacji?**  
+Aby uzyskać podobną funkcjonalność w języku Java, warto rozważyć użycie pakietu OpenXML SDK lub Apache POI.
+
+**Czy liczba slajdów, które mogę przekonwertować, jest ograniczona?**  
+Nie, ale należy pamiętać o wykorzystaniu pamięci w przypadku bardzo dużych plików.
 
 ## Zasoby
 

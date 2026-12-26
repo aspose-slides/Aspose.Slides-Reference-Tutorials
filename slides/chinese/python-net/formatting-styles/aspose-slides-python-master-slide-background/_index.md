@@ -138,20 +138,21 @@ pres.save("YOUR_OUTPUT_DIRECTORY/background_for_master_out.pptx", slides.export.
 准备好更进一步了吗？立即在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **如何将不同的颜色应用于单个幻灯片而不是主幻灯片？**
-   - 使用 `slide.background` 属性类似于主幻灯片使用的属性，但在循环遍历所有幻灯片中的特定幻灯片上。
 
-2. **Aspose.Slides 可以与其他 Python 库集成吗？**
-   - 是的，它可以与 pandas 或 matplotlib 等库一起进行数据操作和可视化集成。
+**如何将不同的颜色应用于单个幻灯片而不是主幻灯片？**  
+使用 `slide.background` 属性类似于主幻灯片使用的属性，但在循环遍历所有幻灯片中的特定幻灯片上。
 
-3. **如果我的 Aspose.Slides 安装失败，我该怎么办？**
-   - 检查您的互联网连接，确保 pip 已更新（`pip install --upgrade pip`），然后重试。如果问题仍然存在，请咨询 [故障排除指南](https://docs。aspose.com/slides/python-net/installation/).
+**Aspose.Slides 可以与其他 Python 库集成吗？**  
+是的，它可以与 pandas 或 matplotlib 等库一起进行数据操作和可视化集成。
 
-4. **使用此库可以修改的幻灯片数量有限制吗？**
-   - Aspose.Slides for Python 对幻灯片修改没有特别的限制；性能取决于系统资源。
+**如果我的 Aspose.Slides 安装失败，我该怎么办？**  
+检查您的互联网连接，确保 pip 已更新（`pip install --upgrade pip`），然后重试。如果问题仍然存在，请咨询 [故障排除指南](https://docs。aspose.com/slides/python-net/installation/).
 
-5. **如果出现问题，我该如何恢复更改？**
-   - 在运行进行批量更改的脚本之前，请务必保留原始演示文稿的备份。
+**使用此库可以修改的幻灯片数量有限制吗？**  
+Aspose.Slides for Python 对幻灯片修改没有特别的限制；性能取决于系统资源。
+
+**如果出现问题，我该如何恢复更改？**  
+在运行进行批量更改的脚本之前，请务必保留原始演示文稿的备份。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/python-net/)

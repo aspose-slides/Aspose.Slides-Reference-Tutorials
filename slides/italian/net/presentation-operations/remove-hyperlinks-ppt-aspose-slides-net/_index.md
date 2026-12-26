@@ -141,16 +141,20 @@ Pronti a provarlo? Implementate la soluzione nei vostri progetti e scoprite quan
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?** 
-   Una potente libreria che consente agli sviluppatori di gestire le presentazioni di PowerPoint a livello di programmazione.
-2. **Posso rimuovere solo specifici collegamenti ipertestuali?**
-   Sì, utilizza altri metodi forniti da `HyperlinkQueries` per indirizzare link specifici.
-3. **Esiste un limite al numero di diapositive che Aspose.Slides può gestire?**
-   Sebbene non vi sia alcun limite esplicito, le prestazioni potrebbero variare nel caso di presentazioni molto grandi.
-4. **Come posso iniziare a manipolare le presentazioni più complesse?**
-   Esplora il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide dettagliate ed esempi.
-5. **Dove posso porre domande se riscontro problemi?**
-   Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per ricevere supporto dalla comunità e dagli sviluppatori.
+**Che cos'è Aspose.Slides per .NET?**  
+Una potente libreria che consente agli sviluppatori di gestire le presentazioni di PowerPoint a livello di programmazione.
+
+**Posso rimuovere solo specifici collegamenti ipertestuali?**  
+Sì, utilizza altri metodi forniti da `HyperlinkQueries` per indirizzare link specifici.
+
+**Esiste un limite al numero di diapositive che Aspose.Slides può gestire?**  
+Sebbene non vi sia alcun limite esplicito, le prestazioni potrebbero variare nel caso di presentazioni molto grandi.
+
+**Come posso iniziare a manipolare le presentazioni più complesse?**  
+Esplora il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide dettagliate ed esempi.
+
+**Dove posso porre domande se riscontro problemi?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per ricevere supporto dalla comunità e dagli sviluppatori.
 
 ## Risorse
 

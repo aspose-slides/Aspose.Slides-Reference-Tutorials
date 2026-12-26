@@ -108,16 +108,22 @@ presentation.Save(outputDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 - 嘗試不同的配置以滿足您的特定需求。
 歡迎在您的下一個專案中隨意實施這些技術！
 ## 常見問題部分
-1. **如何自訂每張投影片的頁尾文字？**
-   - 您可以訪問 `HeaderFooterManager` 為每張投影片單獨設定對應的自訂文字。
-2. **可以動態新增標題嗎？**
-   - 是的，使用 Aspose.Slides 根據您的邏輯以程式設計方式操作標題內容。
-3. **什麼是臨時駕照？**
-   - 臨時許可證允許完全存取 Aspose.Slides 功能以進行測試，而不受評估限制。
-4. **如何有效率地處理大型簡報？**
-   - 利用 Aspose 的記憶體管理技術並透過正確處理物件來優化資源使用。
-5. **是否可以僅在特定投影片上套用投影片編號？**
-   - 是的，使用以下方式選擇性地設定每張投影片的投影片編號可見性 `HeaderFooterManager`。
+
+**如何自訂每張投影片的頁尾文字？**  
+您可以訪問 `HeaderFooterManager` 為每張投影片單獨設定對應的自訂文字。
+
+**可以動態新增標題嗎？**  
+是的，使用 Aspose.Slides 根據您的邏輯以程式設計方式操作標題內容。
+
+**什麼是臨時駕照？**  
+臨時許可證允許完全存取 Aspose.Slides 功能以進行測試，而不受評估限制。
+
+**如何有效率地處理大型簡報？**  
+利用 Aspose 的記憶體管理技術並透過正確處理物件來優化資源使用。
+
+**是否可以僅在特定投影片上套用投影片編號？**  
+是的，使用以下方式選擇性地設定每張投影片的投影片編號可見性 `HeaderFooterManager`。
+
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)
 - [下載 Aspose.Slides](https://releases.aspose.com/slides/net/)

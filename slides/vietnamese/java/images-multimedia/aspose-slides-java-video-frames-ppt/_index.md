@@ -171,16 +171,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc thêm k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Slides cho dự án đầu tiên của tôi?**
-   - Sử dụng Maven hoặc Gradle để đưa thư viện vào phần phụ thuộc của dự án.
-2. **Tôi có thể thêm video từ các định dạng khác nhau không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng video khác nhau.
-3. **Tôi nên cân nhắc điều gì khi thêm video có dung lượng lớn?**
-   - Tối ưu hóa kích thước và hiệu suất của tệp video.
-4. **Làm thế nào để khắc phục sự cố phát lại video trong slide?**
-   - Đảm bảo định dạng video được hỗ trợ và kiểm tra đường dẫn tệp.
-5. **Có giới hạn nào về kích thước khung hình video không?**
-   - Kích thước khung phải phù hợp với kích thước slide của bạn; hãy thử nhiều cấu hình khác nhau để có kết quả tốt nhất.
+**Làm thế nào để thiết lập Aspose.Slides cho dự án đầu tiên của tôi?**  
+Sử dụng Maven hoặc Gradle để đưa thư viện vào phần phụ thuộc của dự án.
+
+**Tôi có thể thêm video từ các định dạng khác nhau không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng video khác nhau.
+
+**Tôi nên cân nhắc điều gì khi thêm video có dung lượng lớn?**  
+Tối ưu hóa kích thước và hiệu suất của tệp video.
+
+**Làm thế nào để khắc phục sự cố phát lại video trong slide?**  
+Đảm bảo định dạng video được hỗ trợ và kiểm tra đường dẫn tệp.
+
+**Có giới hạn nào về kích thước khung hình video không?**  
+Kích thước khung phải phù hợp với kích thước slide của bạn; hãy thử nhiều cấu hình khác nhau để có kết quả tốt nhất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

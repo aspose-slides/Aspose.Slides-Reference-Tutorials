@@ -149,16 +149,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de kracht van Aspose.Slide
 Experimenteer met verschillende vormen en effecten of ontdek de extra Aspose.Slides-functies om uw presentaties nog verder te personaliseren.
 
 ## FAQ-sectie
-1. **Hoe pas ik schaduweffecten toe op andere vormen?**
-   - Gebruik de `EffectFormat` eigenschap die beschikbaar is op elke vorm om vergelijkbare effecten toe te passen als op rechthoeken.
-2. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, met goed resourcebeheer en met behulp van de geoptimaliseerde methoden van Aspose.
-3. **Is het mogelijk om dia-overgangen te automatiseren?**
-   - Absoluut! Je kunt aangepaste animaties en overgangen programmatisch instellen.
-4. **Welke andere bestandsformaten ondersteunt Aspose.Slides?**
-   - Naast PowerPoint-bestanden ondersteunt het ook PDF, afbeeldingen en meer.
-5. **Hoe los ik installatieproblemen op?**
-   - Zorg ervoor dat uw omgeving aan alle vereisten voldoet en raadpleeg de officiële documentatie van Aspose voor tips voor probleemoplossing.
+
+**Hoe pas ik schaduweffecten toe op andere vormen?**  
+Gebruik de `EffectFormat` eigenschap die beschikbaar is op elke vorm om vergelijkbare effecten toe te passen als op rechthoeken.
+
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, met goed resourcebeheer en met behulp van de geoptimaliseerde methoden van Aspose.
+
+**Is het mogelijk om dia-overgangen te automatiseren?**  
+Absoluut! Je kunt aangepaste animaties en overgangen programmatisch instellen.
+
+**Welke andere bestandsformaten ondersteunt Aspose.Slides?**  
+Naast PowerPoint-bestanden ondersteunt het ook PDF, afbeeldingen en meer.
+
+**Hoe los ik installatieproblemen op?**  
+Zorg ervoor dat uw omgeving aan alle vereisten voldoet en raadpleeg de officiële documentatie van Aspose voor tips voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

@@ -165,16 +165,20 @@ Aspose.Slides ile neler başarabileceğinizi keşfetmeye devam etmek için anima
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Ücretsiz deneme, yeteneklerini test etmenize olanak tanır.
-2. **Bir sunuma birden fazla SVG görseli eklemek mümkün müdür?**
-   - Kesinlikle! Her SVG dosyası için resim ekleme adımlarını tekrarlayın.
-3. **Sunumlarımı hangi formatlarda dışarı aktarabilirim?**
-   - Aspose.Slides, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Görüntüleri optimize etmeye ve bellek yönetimi uygulamalarını kullanmaya odaklanın.
-5. **SVG animasyonları doğrudan slaytlara eklenebilir mi?**
-   - Aspose.Slides statik SVG'leri gömebilirken, animasyonlu SVG özellikleri ek işlem gerektirebilir.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme, yeteneklerini test etmenize olanak tanır.
+
+**Bir sunuma birden fazla SVG görseli eklemek mümkün müdür?**  
+Kesinlikle! Her SVG dosyası için resim ekleme adımlarını tekrarlayın.
+
+**Sunumlarımı hangi formatlarda dışarı aktarabilirim?**  
+Aspose.Slides, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Görüntüleri optimize etmeye ve bellek yönetimi uygulamalarını kullanmaya odaklanın.
+
+**SVG animasyonları doğrudan slaytlara eklenebilir mi?**  
+Aspose.Slides statik SVG'leri gömebilirken, animasyonlu SVG özellikleri ek işlem gerektirebilir.
 
 ## Kaynaklar
 

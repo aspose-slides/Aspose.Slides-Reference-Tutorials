@@ -118,16 +118,21 @@ Questo tutorial ha illustrato come impostare le dimensioni delle diapositive in 
 **Prossimi passi**: sperimenta diverse dimensioni di diapositive nei tuoi progetti e integra questa funzionalità in flussi di lavoro di automazione più ampi.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides`.
-2. **Quali sono le opzioni di licenza per Aspose.Slides?**
-   - È possibile acquistare una licenza completa oppure ottenerne una temporanea per scopi di valutazione.
-3. **Posso impostare dimensioni di diapositiva diverse da A4 con Aspose.Slides?**
-   - Sì, puoi specificare dimensioni personalizzate utilizzando `set_size(width, height)` metodo.
-4. **Cosa succede se il contenuto non si adatta dopo aver ridimensionato la diapositiva?**
-   - Utilizzo `slides.SlideSizeScaleType.ENSURE_FIT` per adattare il contenuto senza distorsioni.
-5. **Aspose.Slides è compatibile con tutte le versioni di PowerPoint?**
-   - Sì, supporta un'ampia gamma di formati PowerPoint, inclusi PPT e PPTX.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides`.
+
+**Quali sono le opzioni di licenza per Aspose.Slides?**  
+È possibile acquistare una licenza completa oppure ottenerne una temporanea per scopi di valutazione.
+
+**Posso impostare dimensioni di diapositiva diverse da A4 con Aspose.Slides?**  
+Sì, puoi specificare dimensioni personalizzate utilizzando `set_size(width, height)` metodo.
+
+**Cosa succede se il contenuto non si adatta dopo aver ridimensionato la diapositiva?**  
+Utilizzo `slides.SlideSizeScaleType.ENSURE_FIT` per adattare il contenuto senza distorsioni.
+
+**Aspose.Slides è compatibile con tutte le versioni di PowerPoint?**  
+Sì, supporta un'ampia gamma di formati PowerPoint, inclusi PPT e PPTX.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

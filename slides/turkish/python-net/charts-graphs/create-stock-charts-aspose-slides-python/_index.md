@@ -140,16 +140,21 @@ Bu uygulamaları benimsemek, karmaşık sunumlar veya kapsamlı verilerle çalı
 Python için Aspose.Slides kullanarak hisse senedi grafikleri oluşturmak, finansal verileri görselleştirmenin basit ama güçlü bir yoludur. Bu kılavuzu takip ederek, ortamınızı nasıl kuracağınızı, bir grafik ekleyip yapılandıracağınızı ve görünümünü nasıl özelleştireceğinizi öğrendiniz. Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için, farklı grafik türlerini denemeyi veya ek veri kaynaklarını entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, tüm özellikleri kısıtlama olmaksızın değerlendirmek için geçici bir lisansla başlayabilirsiniz.
-2. **Aspose.Slides'ta desteklenen grafik türleri nelerdir?**
-   - Hisse senedi grafiklerinin yanı sıra çubuk, çizgi, pasta vb. gibi çeşitli grafik türlerini de destekler.
-3. **Mevcut bir grafiğin verilerini nasıl güncellerim?**
-   - Yukarıda gösterildiği gibi seri veri noktalarına erişin ve bunları değiştirin.
-4. **Grafikleri PowerPoint dışındaki formatlarda dışarı aktarmak mümkün müdür?**
-   - Aspose.Slides öncelikle sunum formatlarına odaklanır; ancak grafikleri diğer kullanımlar için görsellere dönüştürebilirsiniz.
-5. **Hisse senedi grafik oluşturmayı bir web uygulamasıyla entegre edebilir miyim?**
-   - Evet, Flask veya Django gibi çerçeveleri kullanarak sunumları dinamik bir şekilde oluşturabilir ve sunabilirsiniz.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, tüm özellikleri kısıtlama olmaksızın değerlendirmek için geçici bir lisansla başlayabilirsiniz.
+
+**Aspose.Slides'ta desteklenen grafik türleri nelerdir?**  
+Hisse senedi grafiklerinin yanı sıra çubuk, çizgi, pasta vb. gibi çeşitli grafik türlerini de destekler.
+
+**Mevcut bir grafiğin verilerini nasıl güncellerim?**  
+Yukarıda gösterildiği gibi seri veri noktalarına erişin ve bunları değiştirin.
+
+**Grafikleri PowerPoint dışındaki formatlarda dışarı aktarmak mümkün müdür?**  
+Aspose.Slides öncelikle sunum formatlarına odaklanır; ancak grafikleri diğer kullanımlar için görsellere dönüştürebilirsiniz.
+
+**Hisse senedi grafik oluşturmayı bir web uygulamasıyla entegre edebilir miyim?**  
+Evet, Flask veya Django gibi çerçeveleri kullanarak sunumları dinamik bir şekilde oluşturabilir ve sunabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

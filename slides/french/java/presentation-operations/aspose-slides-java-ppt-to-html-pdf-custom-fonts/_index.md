@@ -125,16 +125,21 @@ En suivant ce guide, vous avez appris à convertir des présentations PowerPoint
 Essayez d’implémenter ces conversions dans vos projets ou explorez des fonctionnalités plus avancées dans la bibliothèque Aspose.Slides.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer et convertir des présentations PowerPoint par programmation à l'aide de Java.
-2. **Puis-je changer les polices de manière dynamique pendant la conversion ?**
-   - Oui, en définissant différentes polices régulières par défaut comme démontré dans le didacticiel.
-3. **Aspose.Slides est-il compatible avec toutes les versions de Java ?**
-   - Il prend en charge plusieurs versions de JDK, mais la version 25.4 nécessite au moins JDK 16.
-4. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Envisagez d’optimiser votre environnement Java et d’utiliser les fonctionnalités de gestion de la mémoire d’Aspose.Slides.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer et convertir des présentations PowerPoint par programmation à l'aide de Java.
+
+**Puis-je changer les polices de manière dynamique pendant la conversion ?**  
+Oui, en définissant différentes polices régulières par défaut comme démontré dans le didacticiel.
+
+**Aspose.Slides est-il compatible avec toutes les versions de Java ?**  
+Il prend en charge plusieurs versions de JDK, mais la version 25.4 nécessite au moins JDK 16.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez d’optimiser votre environnement Java et d’utiliser les fonctionnalités de gestion de la mémoire d’Aspose.Slides.
 
 ## Ressources
 - **Documentation:** Explorez le guide officiel sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

@@ -163,20 +163,21 @@ Bằng cách làm chủ căn chỉnh hình dạng với Aspose.Slides for .NET, 
 Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới? Triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Cài đặt nó thông qua NuGet bằng cách sử dụng `Install-Package Aspose.Slides`.
 
-2. **Tôi có thể căn chỉnh các hình dạng trong một nhóm hình dạng một cách có chọn lọc không?**
-   - Vâng, sử dụng `AlignShapes` phương pháp có chỉ số cụ thể.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Cài đặt nó thông qua NuGet bằng cách sử dụng `Install-Package Aspose.Slides`.
 
-3. **Một số vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Đảm bảo khả năng tương thích phiên bản chính xác và quản lý việc loại bỏ đối tượng để ngăn ngừa rò rỉ bộ nhớ.
+**Tôi có thể căn chỉnh các hình dạng trong một nhóm hình dạng một cách có chọn lọc không?**  
+Vâng, sử dụng `AlignShapes` phương pháp có chỉ số cụ thể.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web của Aspose.
+**Một số vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**  
+Đảm bảo khả năng tương thích phiên bản chính xác và quản lý việc loại bỏ đối tượng để ngăn ngừa rò rỉ bộ nhớ.
 
-5. **Tôi có thể tìm thêm tài liệu hoặc nguồn tài liệu ở đâu?**
-   - Kiểm tra [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web của Aspose.
+
+**Tôi có thể tìm thêm tài liệu hoặc nguồn tài liệu ở đâu?**  
+Kiểm tra [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn và tài liệu tham khảo chi tiết tại [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net)

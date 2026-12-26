@@ -140,11 +140,21 @@ Agora você domina como controlar o som em efeitos de animação usando o Aspose
 Sinta-se à vontade para implementar essas soluções em seus projetos e compartilhe qualquer feedback ou dúvida que você tiver!
 
 ## Seção de perguntas frequentes
-1. **O que é o `StopPreviousSound` propriedade?** Ele interrompe qualquer som anterior quando um novo efeito de animação é acionado em um slide.
-2. **Como instalo o Aspose.Slides para .NET?** Usar `.NET CLI`, Console do Gerenciador de Pacotes ou NuGet UI, conforme demonstrado anteriormente neste guia.
-3. **Pode `StopPreviousSound` pode ser usado com todos os tipos de sons?** Sim, funciona com qualquer som associado a efeitos de animação em um slide.
-4. **Onde posso encontrar mais recursos para o Aspose.Slides?** Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) e outros links de recursos fornecidos.
-5. **O que devo fazer se minha apresentação não for salva corretamente?** Certifique-se de que todos os caminhos de arquivo estejam corretos e verifique suas permissões para gravar arquivos no diretório especificado.
+
+**O que é o `StopPreviousSound` propriedade?**  
+Ele interrompe qualquer som anterior quando um novo efeito de animação é acionado em um slide.
+
+**Como instalo o Aspose.Slides para .NET?**  
+Usar `.NET CLI`, Console do Gerenciador de Pacotes ou NuGet UI, conforme demonstrado anteriormente neste guia.
+
+**Pode `StopPreviousSound` pode ser usado com todos os tipos de sons?**  
+Sim, funciona com qualquer som associado a efeitos de animação em um slide.
+
+**Onde posso encontrar mais recursos para o Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) e outros links de recursos fornecidos.
+
+**O que devo fazer se minha apresentação não for salva corretamente?**  
+Certifique-se de que todos os caminhos de arquivo estejam corretos e verifique suas permissões para gravar arquivos no diretório especificado.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

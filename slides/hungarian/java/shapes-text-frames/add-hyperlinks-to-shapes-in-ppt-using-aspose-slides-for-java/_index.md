@@ -176,20 +176,20 @@ Megtanultad, hogyan adhatsz hozzá hiperhivatkozásokat alakzatokhoz PowerPointb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatókkal való programozott munkát Java használatával.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatókkal való programozott munkát Java használatával.
 
-2. **Hogyan adhatok hozzá hiperhivatkozásokat az alakzatokban lévő szöveghez?**
-   - Használd a `setHyperlinkClick` metódus egy AutoShape-en belüli szöveg egy részére.
+**Hogyan adhatok hozzá hiperhivatkozásokat az alakzatokban lévő szöveghez?**  
+Használd a `setHyperlinkClick` metódus egy AutoShape-en belüli szöveg egy részére.
 
-3. **Hivatkozhatok külső URL-ekre?**
-   - Igen, bármilyen érvényes URL-címet beállíthat hiperhivatkozás célpontjaként az alakzat szövegéhez.
+**Hivatkozhatok külső URL-ekre?**  
+Igen, bármilyen érvényes URL-címet beállíthat hiperhivatkozás célpontjaként az alakzat szövegéhez.
 
-4. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár elérhető és írható. Ellenőrizze a kivételeket a mentési folyamat során.
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár elérhető és írható. Ellenőrizze a kivételeket a mentési folyamat során.
 
-5. **Hogyan kezelhetem az Aspose.Slides licenceket?**
-   - Szerezzen be ideiglenes vagy teljes licencet az Aspose weboldalán keresztül, hogy próbaverziós korlátozások nélkül hozzáférhessen a teljes funkciókhoz.
+**Hogyan kezelhetem az Aspose.Slides licenceket?**  
+Szerezzen be ideiglenes vagy teljes licencet az Aspose weboldalán keresztül, hogy próbaverziós korlátozások nélkül hozzáférhessen a teljes funkciókhoz.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

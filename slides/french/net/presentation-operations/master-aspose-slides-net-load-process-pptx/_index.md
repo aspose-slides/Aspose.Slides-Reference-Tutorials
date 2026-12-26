@@ -185,20 +185,20 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides .NET pour charger, 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides .NET ?**
-   - Il s'agit d'une bibliothèque permettant de traiter des fichiers PowerPoint par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Slides .NET ?**  
+Il s'agit d'une bibliothèque permettant de traiter des fichiers PowerPoint par programmation dans des applications .NET.
 
-2. **Comment obtenir une licence pour Aspose.Slides ?**
-   - Vous pouvez demander une licence temporaire ou acheter une licence permanente auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
+**Comment obtenir une licence pour Aspose.Slides ?**  
+Vous pouvez demander une licence temporaire ou acheter une licence permanente auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
 
-3. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour diverses plates-formes telles que Java, C++, etc.
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour diverses plates-formes telles que Java, C++, etc.
 
-4. **Existe-t-il une limite au nombre de diapositives ou de formes que je peux traiter ?**
-   - Aspose.Slides est conçu pour gérer efficacement les présentations volumineuses, mais les performances peuvent varier en fonction des ressources système.
+**Existe-t-il une limite au nombre de diapositives ou de formes que je peux traiter ?**  
+Aspose.Slides est conçu pour gérer efficacement les présentations volumineuses, mais les performances peuvent varier en fonction des ressources système.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides complets et des exemples de code.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides complets et des exemples de code.
 
 ## Ressources
 - **Documentation:** Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/slides/net/)

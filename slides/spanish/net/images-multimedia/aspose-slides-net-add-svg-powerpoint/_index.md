@@ -148,16 +148,21 @@ Para explorar más a fondo las capacidades de Aspose.Slides o abordar casos de u
 - Explore el conjunto completo de API de Aspose para mejorar sus soluciones de gestión de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una imagen SVG?**
-   - Un formato de archivo SVG (gráficos vectoriales escalables) para imágenes que admite escala sin perder calidad, perfecto para diagramas e ilustraciones.
-2. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-   - Sí, Aspose proporciona bibliotecas para múltiples lenguajes, incluidos Java y C++.
-3. **¿Cómo manejo los recursos externos en SVG?**
-   - Implementar una costumbre `IExternalResourceResolver` para resolver dinámicamente rutas a recursos externos como imágenes u hojas de estilo.
-4. **¿Cuáles son las limitaciones del uso de SVG en PowerPoint?**
-   - Si bien Aspose.Slides admite la mayoría de las funciones SVG, es posible que algunas animaciones complejas no se representen como se espera.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Comprueba el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda o consultar su documentación completa.
+
+**¿Qué es una imagen SVG?**  
+Un formato de archivo SVG (gráficos vectoriales escalables) para imágenes que admite escala sin perder calidad, perfecto para diagramas e ilustraciones.
+
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, Aspose proporciona bibliotecas para múltiples lenguajes, incluidos Java y C++.
+
+**¿Cómo manejo los recursos externos en SVG?**  
+Implementar una costumbre `IExternalResourceResolver` para resolver dinámicamente rutas a recursos externos como imágenes u hojas de estilo.
+
+**¿Cuáles son las limitaciones del uso de SVG en PowerPoint?**  
+Si bien Aspose.Slides admite la mayoría de las funciones SVG, es posible que algunas animaciones complejas no se representen como se espera.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Comprueba el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda o consultar su documentación completa.
 
 ## Recursos
 - **Documentación:** Explora más en Aspose.Slides [Documentación .NET](https://reference.aspose.com/slides/net/)

@@ -155,20 +155,20 @@ Daha fazla araştırma için multimedya ekleme veya slayt düzenlerini özelleş
 
 ## SSS Bölümü
 
-1. **Bir şekle nasıl metin eklerim?**
-   - Kullanın `addTextFrame` Şekil nesnenizi oluşturduktan sonra üzerinde kullanacağınız yöntem.
+**Bir şekle nasıl metin eklerim?**  
+Kullanın `addTextFrame` Şekil nesnenizi oluşturduktan sonra üzerinde kullanacağınız yöntem.
 
-2. **Otomatik şeklin rengini değiştirebilir miyim?**
-   - Evet, kullanın `FillFormat` Dolgu renklerini ve desenlerini özelleştirmek için sınıf.
+**Otomatik şeklin rengini değiştirebilir miyim?**  
+Evet, kullanın `FillFormat` Dolgu renklerini ve desenlerini özelleştirmek için sınıf.
 
-3. **Bir sunumda desteklenen maksimum slayt sayısı kaçtır?**
-   - Aspose.Slides sistem kaynaklarına bağlı olarak binlerce slayttan oluşan sunumları destekler.
+**Bir sunumda desteklenen maksimum slayt sayısı kaçtır?**  
+Aspose.Slides sistem kaynaklarına bağlı olarak binlerce slayttan oluşan sunumları destekler.
 
-4. **Ticari projeler için lisanslama işlemini nasıl yaparım?**
-   - Ticari lisans alın [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
+**Ticari projeler için lisanslama işlemini nasıl yaparım?**  
+Ticari lisans alın [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
 
-5. **Sunumları PDF formatına aktarabilir miyim?**
-   - Kesinlikle kullanın `SaveFormat.Pdf` kaydetme yöntemi çağrınızda.
+**Sunumları PDF formatına aktarabilir miyim?**  
+Kesinlikle kullanın `SaveFormat.Pdf` kaydetme yöntemi çağrınızda.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/).

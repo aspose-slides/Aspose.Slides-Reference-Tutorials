@@ -150,16 +150,20 @@ Harekete geçmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygula
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - Python kullanarak PowerPoint dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
-2. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynakları korumak için bellek yönetim tekniklerini kullanın ve slaytları gruplar halinde işleyin.
-3. **Birden fazla 3D şekli aynı anda değiştirebilir miyim?**
-   - Evet, her 3B biçimlendirilmiş şekle değişiklikleri uygulamak için şekil koleksiyonu üzerinde yineleme yapın.
-4. **Sunumum düzgün yüklenmezse ne olur?**
-   - Dosya yolunuzun doğru olduğundan ve Aspose.Slides'ın düzgün şekilde yüklendiğinden emin olun.
-5. **Işık teçhizatının özelliklerini programlı olarak nasıl değiştirebilirim?**
-   - Kullanın `three_d_format` Gerektiğinde yeni aydınlatma yapılandırmaları ayarlamak için nesne yöntemleri.
+**Python için Aspose.Slides ne için kullanılır?**  
+Python kullanarak PowerPoint dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynakları korumak için bellek yönetim tekniklerini kullanın ve slaytları gruplar halinde işleyin.
+
+**Birden fazla 3D şekli aynı anda değiştirebilir miyim?**  
+Evet, her 3B biçimlendirilmiş şekle değişiklikleri uygulamak için şekil koleksiyonu üzerinde yineleme yapın.
+
+**Sunumum düzgün yüklenmezse ne olur?**  
+Dosya yolunuzun doğru olduğundan ve Aspose.Slides'ın düzgün şekilde yüklendiğinden emin olun.
+
+**Işık teçhizatının özelliklerini programlı olarak nasıl değiştirebilirim?**  
+Kullanın `three_d_format` Gerektiğinde yeni aydınlatma yapılandırmaları ayarlamak için nesne yöntemleri.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

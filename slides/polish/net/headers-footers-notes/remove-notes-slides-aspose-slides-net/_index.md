@@ -147,20 +147,21 @@ Ten samouczek obejmował usuwanie notatek ze wszystkich slajdów za pomocą Aspo
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie, aby zwiększyć wydajność!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Jest to biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint, oferująca takie funkcjonalności jak usuwanie notatek.
 
-2. **Czy mogę używać tej funkcji w przypadku dużych prezentacji?**
-   - Tak, ale należy pamiętać o wykorzystaniu pamięci i, jeśli to konieczne, rozważyć przetwarzanie slajdów w partiach.
+**Czym jest Aspose.Slides dla .NET?**  
+Jest to biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint, oferująca takie funkcjonalności jak usuwanie notatek.
 
-3. **Jak poradzić sobie z błędami, gdy na niektórych slajdach nie ma notatek?**
-   - Kod sprawdza, czy notatki istnieją, zanim spróbuje je usunąć, aby zapobiec wystąpieniu wyjątków.
+**Czy mogę używać tej funkcji w przypadku dużych prezentacji?**  
+Tak, ale należy pamiętać o wykorzystaniu pamięci i, jeśli to konieczne, rozważyć przetwarzanie slajdów w partiach.
 
-4. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides .NET?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Jak poradzić sobie z błędami, gdy na niektórych slajdach nie ma notatek?**  
+Kod sprawdza, czy notatki istnieją, zanim spróbuje je usunąć, aby zapobiec wystąpieniu wyjątków.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Aby uzyskać pomoc, sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z dokumentacją.
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides .NET?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Aby uzyskać pomoc, sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z dokumentacją.
 
 ## Zasoby
 - **Dokumentacja**: Poznaj szczegółowe funkcje na [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).

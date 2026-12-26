@@ -165,16 +165,20 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Slide
 
 ## Sekcja FAQ
 
-1. **Jak prawidłowo ustawić wartości wychwytu?**
-   - Indeks górny: Wartości dodatnie (np. 30). Indeks dolny: Wartości ujemne (np. -25).
-2. **Czy mogę dodać więcej niż jeden indeks górny lub dolny w jednym akapicie?**
-   - Tak, utwórz wiele `Portion` obiekty w tym samym akapicie.
-3. **Jakie są najczęstsze problemy związane z integracją Aspose.Slides z Pythonem?**
-   - Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane i że używasz zgodnych wersji bibliotek.
-4. **jaki sposób mogę uzyskać licencję na korzystanie z Aspose.Slides dla języka Python w projekcie komercyjnym?**
-   - Odwiedź stronę zakupu, aby uzyskać licencję komercyjną: [Kup licencję](https://purchase.aspose.com/buy).
-5. **Co zrobić, jeśli podczas zapisywania prezentacji wystąpią błędy?**
-   - Sprawdź ścieżki plików i upewnij się, że masz uprawnienia do zapisu w katalogu wyjściowym.
+**Jak prawidłowo ustawić wartości wychwytu?**  
+Indeks górny: Wartości dodatnie (np. 30). Indeks dolny: Wartości ujemne (np. -25).
+
+**Czy mogę dodać więcej niż jeden indeks górny lub dolny w jednym akapicie?**  
+Tak, utwórz wiele `Portion` obiekty w tym samym akapicie.
+
+**Jakie są najczęstsze problemy związane z integracją Aspose.Slides z Pythonem?**  
+Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane i że używasz zgodnych wersji bibliotek.
+
+**jaki sposób mogę uzyskać licencję na korzystanie z Aspose.Slides dla języka Python w projekcie komercyjnym?**  
+Odwiedź stronę zakupu, aby uzyskać licencję komercyjną: [Kup licencję](https://purchase.aspose.com/buy).
+
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpią błędy?**  
+Sprawdź ścieżki plików i upewnij się, że masz uprawnienia do zapisu w katalogu wyjściowym.
 
 ## Zasoby
 

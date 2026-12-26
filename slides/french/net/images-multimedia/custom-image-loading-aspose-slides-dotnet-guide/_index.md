@@ -161,20 +161,20 @@ Pourquoi ne pas essayer d'implémenter cette solution dans votre prochain projet
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation, offrant une large gamme de fonctionnalités d'automatisation et de personnalisation.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation, offrant une large gamme de fonctionnalités d'automatisation et de personnalisation.
 
-2. **Comment remplacer des images pendant le chargement d'une présentation ?**
-   Utilisez le `IResourceLoadingCallback` interface permettant d'intercepter et de personnaliser les processus de chargement d'images.
+**Comment remplacer des images pendant le chargement d'une présentation ?**  
+Utilisez le `IResourceLoadingCallback` interface permettant d'intercepter et de personnaliser les processus de chargement d'images.
 
-3. **Puis-je utiliser Aspose.Slides pour de grandes présentations ?**
-   Oui, mais soyez attentif à l’utilisation de la mémoire et optimisez la gestion des ressources en conséquence.
+**Puis-je utiliser Aspose.Slides pour de grandes présentations ?**  
+Oui, mais soyez attentif à l’utilisation de la mémoire et optimisez la gestion des ressources en conséquence.
 
-4. **Quels formats Aspose.Slides prend-il en charge pour les images ?**
-   Il prend en charge une variété de formats d'image, notamment JPEG, PNG, BMP, GIF, etc.
+**Quels formats Aspose.Slides prend-il en charge pour les images ?**  
+Il prend en charge une variété de formats d'image, notamment JPEG, PNG, BMP, GIF, etc.
 
-5. **Comment puis-je gérer les ressources manquantes avec élégance ?**
-   Implémentez des rappels personnalisés pour fournir des options de secours ou ignorer complètement le chargement des ressources problématiques.
+**Comment puis-je gérer les ressources manquantes avec élégance ?**  
+Implémentez des rappels personnalisés pour fournir des options de secours ou ignorer complètement le chargement des ressources problématiques.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -169,16 +169,21 @@ Agora você aprendeu como adicionar um quadro de vídeo a um slide do PowerPoint
 Dê o salto e comece a implementar essas melhorias na sua próxima apresentação!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para manipular apresentações do PowerPoint programaticamente usando Python.
-2. **Como lidar com arquivos de vídeo grandes com o Aspose.Slides?**
-   - Otimize o tamanho do arquivo de vídeo e use técnicas eficientes de gerenciamento de memória.
-3. **Posso adicionar vários vídeos a um único slide?**
-   - Sim, você pode adicionar vários quadros de vídeo conforme necessário chamando `add_video_frame` repetidamente.
-4. **Como lidar com o licenciamento de vídeo em apresentações?**
-   - Garanta que todo o conteúdo multimídia utilizado esteja em conformidade com as políticas de direitos autorais e uso relevantes.
-5. **O Aspose.Slides pode ser integrado em aplicativos web?**
-   - Sim, ele pode ser incorporado em backends baseados em Python para gerar apresentações dinamicamente.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para manipular apresentações do PowerPoint programaticamente usando Python.
+
+**Como lidar com arquivos de vídeo grandes com o Aspose.Slides?**  
+Otimize o tamanho do arquivo de vídeo e use técnicas eficientes de gerenciamento de memória.
+
+**Posso adicionar vários vídeos a um único slide?**  
+Sim, você pode adicionar vários quadros de vídeo conforme necessário chamando `add_video_frame` repetidamente.
+
+**Como lidar com o licenciamento de vídeo em apresentações?**  
+Garanta que todo o conteúdo multimídia utilizado esteja em conformidade com as políticas de direitos autorais e uso relevantes.
+
+**O Aspose.Slides pode ser integrado em aplicativos web?**  
+Sim, ele pode ser incorporado em backends baseados em Python para gerar apresentações dinamicamente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

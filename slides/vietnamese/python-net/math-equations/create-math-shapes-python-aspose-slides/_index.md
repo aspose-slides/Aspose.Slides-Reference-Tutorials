@@ -150,20 +150,20 @@ Bây giờ bạn đã có nền tảng vững chắc để tạo và thao tác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một API toàn diện để tạo và quản lý các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides là gì?**  
+Một API toàn diện để tạo và quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử miễn phí với thời gian sử dụng hạn chế.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí với thời gian sử dụng hạn chế.
 
-3. **Tôi phải xử lý các biểu thức toán học phức tạp như thế nào?**
-   - Sử dụng `MathBlock` và các lớp liên quan để xây dựng các cấu trúc toán học phức tạp.
+**Tôi phải xử lý các biểu thức toán học phức tạp như thế nào?**  
+Sử dụng `MathBlock` và các lớp liên quan để xây dựng các cấu trúc toán học phức tạp.
 
-4. **Có thể tích hợp nó với các thư viện khác không?**
-   - Hoàn toàn có thể, Aspose.Slides có thể kết hợp với các thư viện Python khác để tăng cường chức năng.
+**Có thể tích hợp nó với các thư viện khác không?**  
+Hoàn toàn có thể, Aspose.Slides có thể kết hợp với các thư viện Python khác để tăng cường chức năng.
 
-5. **Tôi có thể tìm thêm thông tin về các tùy chọn định dạng văn bản toán học ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) để biết thông tin chi tiết.
+**Tôi có thể tìm thêm thông tin về các tùy chọn định dạng văn bản toán học ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) để biết thông tin chi tiết.
 
 ## Tài nguyên
 

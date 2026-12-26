@@ -94,16 +94,22 @@ Java'da Aspose.Slides ile çalışırken en iyi uygulamaları takip etmek optimu
 Bu eğitimde, Java için Aspose.Slides kullanarak grafik ekseni başlıklarının nasıl döndürüleceğini ele aldık. Bu özellik, PowerPoint sunumlarınızın görsel etkisini önemli ölçüde iyileştirebilir. Daha fazla özelliği keşfetmeye devam etmek için şuraya göz atın: [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/).
 **Sonraki Adımlar**:Sunumlarınızı geliştirmenin yeni yollarını keşfetmek için farklı grafik türlerini ve yapılandırmalarını deneyin.
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint dosyalarını oluşturmak, değiştirmek ve dönüştürmek için bir kütüphane.
-2. **Eksen başlıkları dışındaki diğer elemanları nasıl döndürebilirim?**
-   - Farklı slayt nesnelerinde benzer metin bloğu biçimlendirme yöntemlerini kullanın.
-3. **Bu işlevsellik Aspose.Slides'ın eski sürümleriyle kullanılabilir mi?**
-   - Mümkünse, sürümlere özgü özellikler ve uyumluluk için belgeleri kontrol edin.
-4. **Kaydettikten sonra grafiğim görüntülenmezse ne olur?**
-   - Tüm kaynakların düzgün bir şekilde yönetildiğinden ve try-finally blokları içinde kaydedildiğinden emin olun.
-5. **Yatay eksen başlıklarını nasıl döndürebilirim?**
-   - Benzer yöntemleri şurada da uygulayın: `HorizontalAxis` grafiğinizin nesnesi.
+
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint dosyalarını oluşturmak, değiştirmek ve dönüştürmek için bir kütüphane.
+
+**Eksen başlıkları dışındaki diğer elemanları nasıl döndürebilirim?**  
+Farklı slayt nesnelerinde benzer metin bloğu biçimlendirme yöntemlerini kullanın.
+
+**Bu işlevsellik Aspose.Slides'ın eski sürümleriyle kullanılabilir mi?**  
+Mümkünse, sürümlere özgü özellikler ve uyumluluk için belgeleri kontrol edin.
+
+**Kaydettikten sonra grafiğim görüntülenmezse ne olur?**  
+Tüm kaynakların düzgün bir şekilde yönetildiğinden ve try-finally blokları içinde kaydedildiğinden emin olun.
+
+**Yatay eksen başlıklarını nasıl döndürebilirim?**  
+Benzer yöntemleri şurada da uygulayın: `HorizontalAxis` grafiğinizin nesnesi.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)

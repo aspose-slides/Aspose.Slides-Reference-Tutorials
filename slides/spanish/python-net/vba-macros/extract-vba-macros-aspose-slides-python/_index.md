@@ -139,20 +139,20 @@ Ya sabes cómo extraer macros de VBA de presentaciones de PowerPoint con Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca robusta que permite la manipulación de presentaciones de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca robusta que permite la manipulación de presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice pip: `pip install aspose.slides`.
+**¿Cómo instalo Aspose.Slides?**  
+Utilice pip: `pip install aspose.slides`.
 
-3. **¿Puedo extraer macros de presentaciones que no las tienen habilitadas?**
-   - No, necesitas una `.pptm` Archivo con proyectos VBA integrados.
+**¿Puedo extraer macros de presentaciones que no las tienen habilitadas?**  
+No, necesitas una `.pptm` Archivo con proyectos VBA integrados.
 
-4. **¿Cuáles son las características principales de Aspose.Slides?**
-   - Además de extraer macros, permite crear y editar diapositivas, agregar contenido multimedia y más.
+**¿Cuáles son las características principales de Aspose.Slides?**  
+Además de extraer macros, permite crear y editar diapositivas, agregar contenido multimedia y más.
 
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

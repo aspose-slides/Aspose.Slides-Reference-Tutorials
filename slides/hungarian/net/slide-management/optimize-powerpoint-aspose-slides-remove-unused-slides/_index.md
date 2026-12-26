@@ -148,20 +148,20 @@ Fontold meg az Aspose.Slides könyvtár további funkcióinak felfedezését, ho
 
 ## GYIK szekció
 
-1. **Mik azok a fő diák?**
-   - fő diák sablonként működnek, amelyek meghatározzák a PowerPoint-bemutató során használt dizájnt és elrendezést.
+**Mik azok a fő diák?**  
+fő diák sablonként működnek, amelyek meghatározzák a PowerPoint-bemutató során használt dizájnt és elrendezést.
 
-2. **Hogyan igényelhetek licencet az Aspose.Slides-hoz?**
-   - Kövesse az „Aspose.Slides beállítása .NET-hez” című részben leírt lépéseket a megvásárolt vagy próbalicencfájl alkalmazásához.
+**Hogyan igényelhetek licencet az Aspose.Slides-hoz?**  
+Kövesse az „Aspose.Slides beállítása .NET-hez” című részben leírt lépéseket a megvásárolt vagy próbalicencfájl alkalmazásához.
 
-3. **Javíthatja ez az optimalizálás a betöltési időket?**
-   - Igen, a nem használt tartalom eltávolítása csökkenti a fájlméretet, és gyorsabb betöltési időket eredményezhet a prezentációk során.
+**Javíthatja ez az optimalizálás a betöltési időket?**  
+Igen, a nem használt tartalom eltávolítása csökkenti a fájlméretet, és gyorsabb betöltési időket eredményezhet a prezentációk során.
 
-4. **Biztonságos a fő diák automatikus eltávolítása?**
-   - Az Aspose.Slides biztosítja, hogy csak a valóban fel nem használt fő diák kerüljenek eltávolításra, így védve a prezentáció integritását.
+**Biztonságos a fő diák automatikus eltávolítása?**  
+Az Aspose.Slides biztosítja, hogy csak a valóban fel nem használt fő diák kerüljenek eltávolításra, így védve a prezentáció integritását.
 
-5. **Hogyan kezeljem a sok diából álló nagyméretű prezentációkat?**
-   - Fontolja meg a nagyméretű prezentációk kisebb szegmensekre bontását, vagy a fokozatos optimalizálást az erőforrás-felhasználás hatékony kezelése érdekében.
+**Hogyan kezeljem a sok diából álló nagyméretű prezentációkat?**  
+Fontolja meg a nagyméretű prezentációk kisebb szegmensekre bontását, vagy a fokozatos optimalizálást az erőforrás-felhasználás hatékony kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

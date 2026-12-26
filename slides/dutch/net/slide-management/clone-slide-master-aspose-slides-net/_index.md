@@ -162,20 +162,20 @@ U kunt deze oplossing gerust in uw projecten toepassen en zien hoe het uw presen
 
 ## FAQ-sectie
 
-1. **Hoe krijg ik een tijdelijke licentie voor Aspose.Slides?**  
-   Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de Aspose-website.
+**Hoe krijg ik een tijdelijke licentie voor Aspose.Slides?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de Aspose-website.
 
-2. **Kan ik dia's klonen zonder de hoofddia te kopiëren?**  
-   Ja, gebruik `slds.AddClone(SourceSlide)` om alleen de inhoud van de dia te klonen.
+**Kan ik dia's klonen zonder de hoofddia te kopiëren?**  
+Ja, gebruik `slds.AddClone(SourceSlide)` om alleen de inhoud van de dia te klonen.
 
-3. **Wat zijn enkele beperkingen bij het klonen van dia's met masters?**  
-   Zorg ervoor dat aangepaste lay-outs en unieke hoofddia-elementen worden ondersteund in zowel de bron- als de doelpresentatie.
+**Wat zijn enkele beperkingen bij het klonen van dia's met masters?**  
+Zorg ervoor dat aangepaste lay-outs en unieke hoofddia-elementen worden ondersteund in zowel de bron- als de doelpresentatie.
 
-4. **Hoe ga ik om met fouten tijdens het klonen?**  
-   Implementeer try-catch-blokken om uitzonderingen te beheren, met name voor I/O-bewerkingen en licentieproblemen.
+**Hoe ga ik om met fouten tijdens het klonen?**  
+Implementeer try-catch-blokken om uitzonderingen te beheren, met name voor I/O-bewerkingen en licentieproblemen.
 
-5. **Kan ik meerdere dia's tegelijk klonen?**  
-   Herhaal over de gewenste dia's met behulp van een lus en pas toe `AddClone()` binnen elke iteratie.
+**Kan ik meerdere dia's tegelijk klonen?**  
+Herhaal over de gewenste dia's met behulp van een lus en pas toe `AddClone()` binnen elke iteratie.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

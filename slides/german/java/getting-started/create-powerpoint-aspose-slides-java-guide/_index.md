@@ -163,16 +163,20 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, können Sie in die D
 
 ## FAQ-Bereich
 
-1. **Wie beginne ich mit der Verwendung von Aspose.Slides für Java?**
-   - Installieren Sie die Bibliothek über Maven/Gradle oder laden Sie sie direkt herunter von [Asposes Veröffentlichungsseite](https://releases.aspose.com/slides/java/).
-2. **Kann ich außer Rechtecken auch andere Formen hinzufügen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formtypen wie Kreise und Linien.
-3. **Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass der Ausgabepfad korrekt und zugänglich ist. Überprüfen Sie, ob Ausnahmen während der `save` Methodenaufruf.
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte entsorgen und Ressourcen sorgfältig verwalten.
-5. **Fallen für Aspose.Slides Lizenzkosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die weitere Nutzung in der Produktion muss jedoch eine Lizenz erworben oder vorübergehend erworben werden.
+**Wie beginne ich mit der Verwendung von Aspose.Slides für Java?**  
+Installieren Sie die Bibliothek über Maven/Gradle oder laden Sie sie direkt herunter von [Asposes Veröffentlichungsseite](https://releases.aspose.com/slides/java/).
+
+**Kann ich außer Rechtecken auch andere Formen hinzufügen?**  
+Ja, Aspose.Slides unterstützt verschiedene Formtypen wie Kreise und Linien.
+
+**Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass der Ausgabepfad korrekt und zugänglich ist. Überprüfen Sie, ob Ausnahmen während der `save` Methodenaufruf.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte entsorgen und Ressourcen sorgfältig verwalten.
+
+**Fallen für Aspose.Slides Lizenzkosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die weitere Nutzung in der Produktion muss jedoch eine Lizenz erworben oder vorübergehend erworben werden.
 
 ## Ressourcen
 

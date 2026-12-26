@@ -134,16 +134,20 @@ Genom att följa den här guiden har du lärt dig hur du ställer in åtkomstbeh
 
 ## FAQ-sektion
 
-1. **Kan jag ange flera lösenord för en PDF?**
-   - Nej, Aspose.Slides stöder ett användarlösenord för att öppna dokumentet.
-2. **Hur ändrar jag behörigheter efter att de har ställts in?**
-   - Spara presentationen igen med uppdaterade `PdfOptions`.
-3. **Är det möjligt att helt ta bort alla åtkomstbegränsningar?**
-   - Ja, genom att ställa in `pdfOptions.AccessPermissions` till 0.
-4. **Vad händer om min PDF fortfarande skrivs ut trots begränsningar?**
-   - Se till att din PDF-läsare stöder och tillämpar dessa behörighetsinställningar.
-5. **Kan jag tillämpa den här funktionen på befintliga PDF-filer?**
-   - Den här handledningen fokuserar på att generera nya PDF-filer från presentationer; redigering av befintliga PDF-filer kräver Aspose.PDF för .NET.
+**Kan jag ange flera lösenord för en PDF?**  
+Nej, Aspose.Slides stöder ett användarlösenord för att öppna dokumentet.
+
+**Hur ändrar jag behörigheter efter att de har ställts in?**  
+Spara presentationen igen med uppdaterade `PdfOptions`.
+
+**Är det möjligt att helt ta bort alla åtkomstbegränsningar?**  
+Ja, genom att ställa in `pdfOptions.AccessPermissions` till 0.
+
+**Vad händer om min PDF fortfarande skrivs ut trots begränsningar?**  
+Se till att din PDF-läsare stöder och tillämpar dessa behörighetsinställningar.
+
+**Kan jag tillämpa den här funktionen på befintliga PDF-filer?**  
+Den här handledningen fokuserar på att generera nya PDF-filer från presentationer; redigering av befintliga PDF-filer kräver Aspose.PDF för .NET.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

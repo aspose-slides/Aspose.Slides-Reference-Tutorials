@@ -146,20 +146,20 @@ Ready to start exporting your presentations like a pro? Give it a try!
 
 ## FAQ Section
 
-1. **How do I ensure my content fits within the PDF page size?**
-   - Use `slides.SlideSizeScaleType.ENSURE_FIT` when setting the slide size.
+**How do I ensure my content fits within the PDF page size?**  
+Use `slides.SlideSizeScaleType.ENSURE_FIT` when setting the slide size.
 
-2. **Can I set custom page sizes other than A4 or Letter?**
-   - Yes, Aspose.Slides allows for custom dimensions through `set_size()` with specific width and height parameters.
+**Can I set custom page sizes other than A4 or Letter?**  
+Yes, Aspose.Slides allows for custom dimensions through `set_size()` with specific width and height parameters.
 
-3. **What is a sufficient resolution for PDF exports?**
-   - A resolution of 600 DPI (dots per inch) is recommended for high-quality output.
+**What is a sufficient resolution for PDF exports?**  
+A resolution of 600 DPI (dots per inch) is recommended for high-quality output.
 
-4. **How can I handle large presentations efficiently?**
-   - Consider breaking down large files or optimizing image resolutions before export.
+**How can I handle large presentations efficiently?**  
+Consider breaking down large files or optimizing image resolutions before export.
 
-5. **Where can I find additional resources and support for Aspose.Slides?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) and [Support Forum](https://forum.aspose.com/c/slides/11).
+**Where can I find additional resources and support for Aspose.Slides?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) and [Support Forum](https://forum.aspose.com/c/slides/11).
 
 ## Resources
 

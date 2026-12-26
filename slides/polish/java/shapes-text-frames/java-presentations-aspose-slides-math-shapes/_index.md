@@ -170,20 +170,20 @@ Gotowy na tworzenie oszałamiających slajdów opartych na matematyce? Zacznij w
 
 ## Sekcja FAQ
 
-1. **Jaka jest minimalna wersja Java wymagana dla Aspose.Slides?**  
-   Zalecany jest JDK 16, ale może on działać także ze starszymi wersjami, w zależności od kompatybilności.
+**Jaka jest minimalna wersja Java wymagana dla Aspose.Slides?**  
+Zalecany jest JDK 16, ale może on działać także ze starszymi wersjami, w zależności od kompatybilności.
 
-2. **Jak postępować w przypadku licencjonowania do użytku komercyjnego?**  
-   Kup licencję lub poproś o tymczasową licencję [Postawić](https://purchase.aspose.com/temporary-license/).
+**Jak postępować w przypadku licencjonowania do użytku komercyjnego?**  
+Kup licencję lub poproś o tymczasową licencję [Postawić](https://purchase.aspose.com/temporary-license/).
 
-3. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
-   Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik optymalizacji.
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik optymalizacji.
 
-4. **Czy można dodawać obrazki do figur matematycznych?**  
-   Choć nie są one bezpośrednio zawarte w figurach matematycznych, można osadzać je w otaczających je elementach slajdu.
+**Czy można dodawać obrazki do figur matematycznych?**  
+Choć nie są one bezpośrednio zawarte w figurach matematycznych, można osadzać je w otaczających je elementach slajdu.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides dla Java?**  
-   Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowy przewodnik i dodatkowe przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides dla Java?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowy przewodnik i dodatkowe przykłady kodu.
 
 ## Zasoby
 

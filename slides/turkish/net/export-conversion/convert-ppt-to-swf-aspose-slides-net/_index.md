@@ -160,20 +160,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Daha fazla özelliğ
 
 ## SSS Bölümü
 
-1. **PPTX dosyalarını doğrudan SWF'ye dönüştürebilir miyim?**
-   - Evet, Aspose.Slides PPTX ve diğer formatların SWF'ye sorunsuz bir şekilde dönüştürülmesini destekler.
+**PPTX dosyalarını doğrudan SWF'ye dönüştürebilir miyim?**  
+Evet, Aspose.Slides PPTX ve diğer formatların SWF'ye sorunsuz bir şekilde dönüştürülmesini destekler.
 
-2. **Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**
-   - Aspose.Slides'ı etkin bir şekilde kullanabilmek için makinenizde .NET'in yüklü olduğundan emin olun.
+**Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+Aspose.Slides'ı etkin bir şekilde kullanabilmek için makinenizde .NET'in yüklü olduğundan emin olun.
 
-3. **Dönüştürme hatalarını nasıl giderebilirim?**
-   - Dosya yolunuzu kontrol edin, gerekli tüm paketlerin kurulu olduğundan emin olun ve hataya özgü çözümler için Aspose belgelerine bakın.
+**Dönüştürme hatalarını nasıl giderebilirim?**  
+Dosya yolunuzu kontrol edin, gerekli tüm paketlerin kurulu olduğundan emin olun ve hataya özgü çözümler için Aspose belgelerine bakın.
 
-4. **SWF görüntüleyicisinin özelliklerini özelleştirebilir miyim?**
-   - Sınırlı özelleştirme mümkün olsa da `SwfOptions`, kapsamlı değişiklikler dönüşüm sonrası düzenleme araçları gerektirir.
+**SWF görüntüleyicisinin özelliklerini özelleştirebilir miyim?**  
+Sınırlı özelleştirme mümkün olsa da `SwfOptions`, kapsamlı değişiklikler dönüşüm sonrası düzenleme araçları gerektirir.
 
-5. **Aspose.Slides'ın ücretsiz bir sürümü var mı?**
-   - Ücretsiz deneme ve geçici lisans, test amaçlı olarak şu adreste mevcuttur: [Aspose](https://releases.aspose.com/slides/net/).
+**Aspose.Slides'ın ücretsiz bir sürümü var mı?**  
+Ücretsiz deneme ve geçici lisans, test amaçlı olarak şu adreste mevcuttur: [Aspose](https://releases.aspose.com/slides/net/).
 
 ## Kaynaklar
 

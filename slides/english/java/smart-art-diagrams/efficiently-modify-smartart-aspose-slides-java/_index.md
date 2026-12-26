@@ -178,20 +178,20 @@ Ready to implement these solutions in your own projects? Try out Aspose.Slides f
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java used for?**
-   - Aspose.Slides for Java is a library that allows developers to programmatically create, modify, and save PowerPoint presentations.
+**What is Aspose.Slides for Java used for?**  
+Aspose.Slides for Java is a library that allows developers to programmatically create, modify, and save PowerPoint presentations.
 
-2. **How do I identify SmartArt shapes in my slides?**
-   - Iterate through the slide's shapes using `slide.getShapes()` and check if each shape is an instance of `ISmartArt`.
+**How do I identify SmartArt shapes in my slides?**  
+Iterate through the slide's shapes using `slide.getShapes()` and check if each shape is an instance of `ISmartArt`.
 
-3. **Can I change SmartArt node properties like color or text?**
-   - Yes, Aspose.Slides provides methods to modify various aspects of SmartArt nodes, including their appearance and content.
+**Can I change SmartArt node properties like color or text?**  
+Yes, Aspose.Slides provides methods to modify various aspects of SmartArt nodes, including their appearance and content.
 
-4. **What should I do if my presentation isn't saving correctly?**
-   - Ensure you have specified the correct path for your output directory and that your application has write permissions to that location.
+**What should I do if my presentation isn't saving correctly?**  
+Ensure you have specified the correct path for your output directory and that your application has write permissions to that location.
 
-5. **How can I optimize performance when processing large presentations?**
-   - Dispose of `Presentation` objects as soon as they are no longer needed, and profile your code to find and address any inefficiencies.
+**How can I optimize performance when processing large presentations?**  
+Dispose of `Presentation` objects as soon as they are no longer needed, and profile your code to find and address any inefficiencies.
 
 ## Resources
 

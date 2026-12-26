@@ -149,16 +149,20 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 
 ## Section FAQ
 
-1. **Quelle est la valeur de chevauchement par défaut pour les séries ?**
-   - La valeur par défaut est 0, ce qui signifie qu'il n'y a pas de chevauchement.
-2. **Puis-je ajuster les chevauchements de plusieurs séries simultanément ?**
-   - Oui, parcourez chaque série et définissez la valeur de chevauchement souhaitée.
-3. **Existe-t-il une valeur négative maximale pour le chevauchement ?**
-   - Les valeurs de chevauchement sont généralement comprises entre -100 et 100 ; cependant, les valeurs extrêmes peuvent déformer l'apparence du graphique.
-4. **Puis-je utiliser Aspose.Slides dans des environnements non .NET ?**
-   - Aspose.Slides est principalement conçu pour les plates-formes .NET et Java.
-5. **Comment résoudre les problèmes de chevauchement de graphiques ?**
-   - Assurez-vous que toutes les séries sont correctement configurées et vérifiez les problèmes de compatibilité dans les paramètres de votre type de graphique.
+**Quelle est la valeur de chevauchement par défaut pour les séries ?**  
+La valeur par défaut est 0, ce qui signifie qu'il n'y a pas de chevauchement.
+
+**Puis-je ajuster les chevauchements de plusieurs séries simultanément ?**  
+Oui, parcourez chaque série et définissez la valeur de chevauchement souhaitée.
+
+**Existe-t-il une valeur négative maximale pour le chevauchement ?**  
+Les valeurs de chevauchement sont généralement comprises entre -100 et 100 ; cependant, les valeurs extrêmes peuvent déformer l'apparence du graphique.
+
+**Puis-je utiliser Aspose.Slides dans des environnements non .NET ?**  
+Aspose.Slides est principalement conçu pour les plates-formes .NET et Java.
+
+**Comment résoudre les problèmes de chevauchement de graphiques ?**  
+Assurez-vous que toutes les séries sont correctement configurées et vérifiez les problèmes de compatibilité dans les paramètres de votre type de graphique.
 
 ## Ressources
 

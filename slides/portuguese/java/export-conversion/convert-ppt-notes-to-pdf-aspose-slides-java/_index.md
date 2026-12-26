@@ -151,16 +151,20 @@ Agora você aprendeu a converter anotações de slides do PowerPoint em PDFs usa
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do PowerPoint?**
-   - Use o processamento em lote e otimize o uso de memória conforme descrito na seção considerações de desempenho.
-2. **O Aspose.Slides pode converter slides sem notas em PDF?**
-   - Sim, você pode salvar apresentações sem especificar layouts de notas se elas não forem necessárias.
-3. **Qual é a diferença entre `BottomFull` e outras posições de notas?**
-   - `BottomFull` coloca a seção de notas inteira abaixo de cada slide no PDF.
-4. **O Aspose.Slides é gratuito?**
-   - Uma versão de teste está disponível, mas para uso prolongado, você precisa de uma licença.
-5. **Como posso solucionar problemas comuns com o Aspose.Slides?**
-   - Consulte o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) e documentação para suporte.
+**Como lidar com arquivos grandes do PowerPoint?**  
+Use o processamento em lote e otimize o uso de memória conforme descrito na seção considerações de desempenho.
+
+**O Aspose.Slides pode converter slides sem notas em PDF?**  
+Sim, você pode salvar apresentações sem especificar layouts de notas se elas não forem necessárias.
+
+**Qual é a diferença entre `BottomFull` e outras posições de notas?**  
+`BottomFull` coloca a seção de notas inteira abaixo de cada slide no PDF.
+
+**O Aspose.Slides é gratuito?**  
+Uma versão de teste está disponível, mas para uso prolongado, você precisa de uma licença.
+
+**Como posso solucionar problemas comuns com o Aspose.Slides?**  
+Consulte o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) e documentação para suporte.
 
 ## Recursos
 

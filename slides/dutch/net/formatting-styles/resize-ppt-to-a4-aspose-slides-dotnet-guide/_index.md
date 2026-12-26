@@ -164,17 +164,18 @@ Om de prestaties van Aspose.Slides te optimaliseren, kunt u het volgende doen:
 In deze handleiding heb je geleerd hoe je een PowerPoint-presentatie kunt aanpassen naar A4-formaat met Aspose.Slides voor .NET. Deze automatisering bespaart niet alleen tijd, maar zorgt ook voor een nauwkeurige documentopmaak. Wil je de mogelijkheden van Aspose.Slides verder verkennen of integreren met andere systemen? Bekijk dan de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/).
 
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende dia-oriëntaties?**
-   - Pas de initiële afmetingen aan en houd rekening met oriëntatieverschillen.
 
-2. **Kan ik de grootte van presentaties in batchmodus aanpassen?**
-   - Ja, u kunt over meerdere bestanden in een map itereren en de logica voor het aanpassen van de grootte toepassen.
+**Hoe ga ik om met verschillende dia-oriëntaties?**  
+Pas de initiële afmetingen aan en houd rekening met oriëntatieverschillen.
 
-3. **Wat als vormen elkaar overlappen na het aanpassen van de grootte?**
-   - Voer extra controles uit om posities aan te passen op basis van uw lay-outvereisten.
+**Kan ik de grootte van presentaties in batchmodus aanpassen?**  
+Ja, u kunt over meerdere bestanden in een map itereren en de logica voor het aanpassen van de grootte toepassen.
 
-4. **Is Aspose.Slides gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar, maar voor commerciële toepassingen is een licentie nodig.
+**Wat als vormen elkaar overlappen na het aanpassen van de grootte?**  
+Voer extra controles uit om posities aan te passen op basis van uw lay-outvereisten.
 
-5. **Hoe integreer ik dit met andere systemen?**
-   - Gebruik de interoperabiliteitsfuncties van .NET of REST API's om verbinding te maken met externe services.
+**Is Aspose.Slides gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar, maar voor commerciële toepassingen is een licentie nodig.
+
+**Hoe integreer ik dit met andere systemen?**  
+Gebruik de interoperabiliteitsfuncties van .NET of REST API's om verbinding te maken met externe services.

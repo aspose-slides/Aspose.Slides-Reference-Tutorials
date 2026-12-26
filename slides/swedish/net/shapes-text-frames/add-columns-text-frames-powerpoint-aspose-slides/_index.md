@@ -109,16 +109,22 @@ Den här guiden har utrustat dig med kunskapen för att förbättra dina PowerPo
 **Nästa steg:**
 Försök att implementera dessa steg och experimentera med olika konfigurationer. Glöm inte att utforska den omfattande dokumentationen som finns tillgänglig på Asposes webbplats för mer avancerade funktioner!
 ## FAQ-sektion
-1. **Vilka är några vanliga problem när man lägger till kolumner?**
-   - Se till att ditt textramsformat är korrekt åtkomet innan du anger kolumnegenskaper.
-2. **Kan jag ändra kolumnbredden manuellt?**
-   - För närvarande hanterar Aspose.Slides kolumnbredder automatiskt baserat på innehåll.
-3. **Är det möjligt att använda olika teckensnitt per kolumn?**
-   - Textformatering kan tillämpas enhetligt inom en form; individuell kolumnformatering stöds inte.
-4. **Hur hanterar jag stora textvolymer i kolumner?**
-   - Se till att behållaren har rätt storlek eller dela upp texten i mindre avsnitt.
-5. **Kan jag konvertera befintliga PowerPoint-filer för att inkludera dessa funktioner?**
-   - Ja, ladda din fil och använd kolumninställningarna som visas.
+
+**Vilka är några vanliga problem när man lägger till kolumner?**  
+Se till att ditt textramsformat är korrekt åtkomet innan du anger kolumnegenskaper.
+
+**Kan jag ändra kolumnbredden manuellt?**  
+För närvarande hanterar Aspose.Slides kolumnbredder automatiskt baserat på innehåll.
+
+**Är det möjligt att använda olika teckensnitt per kolumn?**  
+Textformatering kan tillämpas enhetligt inom en form; individuell kolumnformatering stöds inte.
+
+**Hur hanterar jag stora textvolymer i kolumner?**  
+Se till att behållaren har rätt storlek eller dela upp texten i mindre avsnitt.
+
+**Kan jag konvertera befintliga PowerPoint-filer för att inkludera dessa funktioner?**  
+Ja, ladda din fil och använd kolumninställningarna som visas.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides för .NET](https://releases.aspose.com/slides/net/)

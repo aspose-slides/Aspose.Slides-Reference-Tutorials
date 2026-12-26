@@ -135,16 +135,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationsautoma
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Es handelt sich um eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert bearbeiten können.
-2. **Kann ich dieses Skript mit verschiedenen Versionen von PowerPoint-Dateien verwenden?**
-   - Ja, solange das Dateiformat mit Aspose.Slides kompatibel ist.
-3. **Was ist, wenn meine Tabelle keine Überschriften hat?**
-   - Das Skript legt die erste Zeile basierend auf ihrer Position als Kopfzeile fest.
-4. **Wie gehe ich mit mehreren Folien mit Tabellen um?**
-   - Ändern Sie das Skript, um alle Folien der Präsentation zu durchlaufen.
-5. **Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für Python?**
-   - Informationen zu spezifischen Anwendungsfällen und Einschränkungen finden Sie in der offiziellen Dokumentation.
+**Was ist Aspose.Slides für Python?**  
+Es handelt sich um eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert bearbeiten können.
+
+**Kann ich dieses Skript mit verschiedenen Versionen von PowerPoint-Dateien verwenden?**  
+Ja, solange das Dateiformat mit Aspose.Slides kompatibel ist.
+
+**Was ist, wenn meine Tabelle keine Überschriften hat?**  
+Das Skript legt die erste Zeile basierend auf ihrer Position als Kopfzeile fest.
+
+**Wie gehe ich mit mehreren Folien mit Tabellen um?**  
+Ändern Sie das Skript, um alle Folien der Präsentation zu durchlaufen.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für Python?**  
+Informationen zu spezifischen Anwendungsfällen und Einschränkungen finden Sie in der offiziellen Dokumentation.
 
 ## Ressourcen
 

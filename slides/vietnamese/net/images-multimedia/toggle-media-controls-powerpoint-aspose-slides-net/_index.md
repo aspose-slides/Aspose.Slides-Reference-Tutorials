@@ -135,20 +135,21 @@ Việc thành thạo khả năng chuyển đổi các điều khiển phương t
 Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm cao mới chưa? Hãy thử triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**
-   - Aspose.Slides for .NET là một thư viện toàn diện để quản lý các tệp PowerPoint theo chương trình, cho phép các nhà phát triển tạo và chỉnh sửa các slide.
 
-2. **Làm thế nào để bật chức năng điều khiển phương tiện trong bài thuyết trình của tôi bằng Aspose.Slides?**
-   - Đặt `ShowMediaControls` tài sản của `SlideShowSettings` ĐẾN `true`.
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Aspose.Slides for .NET là một thư viện toàn diện để quản lý các tệp PowerPoint theo chương trình, cho phép các nhà phát triển tạo và chỉnh sửa các slide.
 
-3. **Tôi có thể tắt chức năng điều khiển phương tiện sau khi đã bật không?**
-   - Vâng, chỉ cần thiết lập `ShowMediaControls` ĐẾN `false` khi bạn muốn ẩn chúng.
+**Làm thế nào để bật chức năng điều khiển phương tiện trong bài thuyết trình của tôi bằng Aspose.Slides?**  
+Đặt `ShowMediaControls` tài sản của `SlideShowSettings` ĐẾN `true`.
 
-4. **Một số cân nhắc về hiệu suất khi sử dụng Aspose.Slides là gì?**
-   - Tối ưu hóa kích thước bản trình bày và quản lý tài nguyên hiệu quả trong ứng dụng .NET của bạn.
+**Tôi có thể tắt chức năng điều khiển phương tiện sau khi đã bật không?**  
+Vâng, chỉ cần thiết lập `ShowMediaControls` ĐẾN `false` khi bạn muốn ẩn chúng.
 
-5. **Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Một số cân nhắc về hiệu suất khi sử dụng Aspose.Slides là gì?**  
+Tối ưu hóa kích thước bản trình bày và quản lý tài nguyên hiệu quả trong ứng dụng .NET của bạn.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

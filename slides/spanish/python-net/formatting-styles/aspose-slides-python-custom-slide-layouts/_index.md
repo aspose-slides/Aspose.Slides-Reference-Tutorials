@@ -177,20 +177,20 @@ En esta guía, exploramos la creación de diseños de diapositivas personalizado
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregarlo a su entorno.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo a su entorno.
 
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, con limitaciones. Considere obtener una licencia temporal o completa para funciones extendidas.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, con limitaciones. Considere obtener una licencia temporal o completa para funciones extendidas.
 
-3. **¿Qué tipos de marcadores de posición puedo agregar?**
-   - Están disponibles marcadores de posición de contenido, texto (vertical), gráficos y tablas.
+**¿Qué tipos de marcadores de posición puedo agregar?**  
+Están disponibles marcadores de posición de contenido, texto (vertical), gráficos y tablas.
 
-4. **¿Cómo guardo mi presentación en diferentes formatos?**
-   - Usar `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` para especificar el formato.
+**¿Cómo guardo mi presentación en diferentes formatos?**  
+Usar `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` para especificar el formato.
 
-5. **¿Dónde puedo encontrar documentación más detallada sobre Aspose.Slides para Python?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
+**¿Dónde puedo encontrar documentación más detallada sobre Aspose.Slides para Python?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

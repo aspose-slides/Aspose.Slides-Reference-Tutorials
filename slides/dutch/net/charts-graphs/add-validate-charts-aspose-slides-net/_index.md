@@ -169,20 +169,20 @@ Klaar om je presentatie naar een hoger niveau te tillen? Duik in Aspose.Slides v
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**  
-   Een krachtige bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen bewerken in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen bewerken in .NET-toepassingen.
 
-2. **Kan ik met deze methode andere grafiektypen toevoegen?**  
-   Ja! Vervangen `ChartType.ClusteredColumn` met elk ander ondersteund grafiektype zoals `Pie`, `Bar`, enz.
+**Kan ik met deze methode andere grafiektypen toevoegen?**  
+Ja! Vervangen `ChartType.ClusteredColumn` met elk ander ondersteund grafiektype zoals `Pie`, `Bar`, enz.
 
-3. **Is het mogelijk om alleen specifieke delen van een grafieklay-out te valideren?**  
-   De `ValidateChartLayout()` Met deze methode wordt de gehele grafiekindeling gecontroleerd op consistentie, maar u kunt aangepaste validatie implementeren door toegang te krijgen tot afzonderlijke eigenschappen.
+**Is het mogelijk om alleen specifieke delen van een grafieklay-out te valideren?**  
+De `ValidateChartLayout()` Met deze methode wordt de gehele grafiekindeling gecontroleerd op consistentie, maar u kunt aangepaste validatie implementeren door toegang te krijgen tot afzonderlijke eigenschappen.
 
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
-   Gebruik try-catch-blokken bij uw opslagbewerkingen om eventuele problemen met de toegang tot bestanden of de opmaak op een soepele manier af te handelen.
+**Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Gebruik try-catch-blokken bij uw opslagbewerkingen om eventuele problemen met de toegang tot bestanden of de opmaak op een soepele manier af te handelen.
 
-5. **Waar kan ik meer voorbeelden en documentatie vinden?**  
-   Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen, API-referenties en codevoorbeelden.
+**Waar kan ik meer voorbeelden en documentatie vinden?**  
+Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen, API-referenties en codevoorbeelden.
 
 ## Bronnen
 

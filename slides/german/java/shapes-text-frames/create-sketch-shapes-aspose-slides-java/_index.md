@@ -176,20 +176,20 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Slides für Java 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Java auf meinem Computer?**
-   - Fügen Sie es als Maven- oder Gradle-Abhängigkeit hinzu oder laden Sie das JAR von der Release-Seite herunter.
+**Wie installiere ich Aspose.Slides für Java auf meinem Computer?**  
+Fügen Sie es als Maven- oder Gradle-Abhängigkeit hinzu oder laden Sie das JAR von der Release-Seite herunter.
 
-2. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen, bevor Sie sich für den Kauf einer Lizenz entscheiden.
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen, bevor Sie sich für den Kauf einer Lizenz entscheiden.
 
-3. **Welche Skizzeneffekte sind in Aspose.Slides verfügbar?**
-   - Zu den Skizzeneffekten gehören Stile wie Gekritzel und handgezeichnete Linien für kreatives Flair bei Formen.
+**Welche Skizzeneffekte sind in Aspose.Slides verfügbar?**  
+Zu den Skizzeneffekten gehören Stile wie Gekritzel und handgezeichnete Linien für kreatives Flair bei Formen.
 
-4. **Wie exportiere ich Folien als Bilder?**
-   - Verwenden Sie die `getImage` Methode auf einem `ISlide` Objekt mit den angegebenen Abmessungen und speichern Sie es dann im gewünschten Bildformat.
+**Wie exportiere ich Folien als Bilder?**  
+Verwenden Sie die `getImage` Methode auf einem `ISlide` Objekt mit den angegebenen Abmessungen und speichern Sie es dann im gewünschten Bildformat.
 
-5. **Welche Probleme treten häufig bei der Arbeit mit Aspose.Slides für Java auf?**
-   - Zu den häufigsten Problemen zählen Lizenzvalidierungsfehler und Speicherlecks. Stellen Sie die korrekte Entsorgung von Objekten sicher, um die Ressourcen effizient zu verwalten.
+**Welche Probleme treten häufig bei der Arbeit mit Aspose.Slides für Java auf?**  
+Zu den häufigsten Problemen zählen Lizenzvalidierungsfehler und Speicherlecks. Stellen Sie die korrekte Entsorgung von Objekten sicher, um die Ressourcen effizient zu verwalten.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).

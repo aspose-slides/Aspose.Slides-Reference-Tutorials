@@ -168,16 +168,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak konwertować prezentacje PowerPoi
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między formatem PDF/A-1a i PDF/A-1b?**
-   - Standard PDF/A-1a koncentruje się na osadzaniu metadanych na potrzeby długoterminowej archiwizacji, podczas gdy PDF/A-1b zapewnia wierność wizualną bez metadanych.
-2. **Czy mogę konwertować prezentacje do formatów innych niż PDF za pomocą Aspose.Slides?**
-   - Tak, Aspose.Slides obsługuje eksportowanie do różnych formatów, takich jak obrazy i HTML.
-3. **Co zrobić, jeśli przekonwertowany plik PDF nie otwiera się prawidłowo?**
-   - Sprawdź ustawienia zgodności i upewnij się, że proces konwersji spełnia wymagane standardy.
-4. **Jak mogę wydajnie obsługiwać duże pliki PowerPoint za pomocą Aspose.Slides?**
-   - Rozważ przetwarzanie slajdów indywidualnie lub optymalizację wykorzystania pamięci zgodnie z wytycznymi Aspose.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i przejrzyj fora społeczności, aby uzyskać dodatkowe wsparcie i przykłady.
+**Jaka jest różnica między formatem PDF/A-1a i PDF/A-1b?**  
+Standard PDF/A-1a koncentruje się na osadzaniu metadanych na potrzeby długoterminowej archiwizacji, podczas gdy PDF/A-1b zapewnia wierność wizualną bez metadanych.
+
+**Czy mogę konwertować prezentacje do formatów innych niż PDF za pomocą Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje eksportowanie do różnych formatów, takich jak obrazy i HTML.
+
+**Co zrobić, jeśli przekonwertowany plik PDF nie otwiera się prawidłowo?**  
+Sprawdź ustawienia zgodności i upewnij się, że proces konwersji spełnia wymagane standardy.
+
+**Jak mogę wydajnie obsługiwać duże pliki PowerPoint za pomocą Aspose.Slides?**  
+Rozważ przetwarzanie slajdów indywidualnie lub optymalizację wykorzystania pamięci zgodnie z wytycznymi Aspose.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i przejrzyj fora społeczności, aby uzyskać dodatkowe wsparcie i przykłady.
 
 ## Zasoby
 - Dokumentacja: [Aspose Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

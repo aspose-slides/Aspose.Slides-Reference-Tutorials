@@ -138,16 +138,20 @@ Keşfetmeye devam etmek için bu işlevselliği daha büyük sistemlere entegre 
 
 ## SSS Bölümü
 
-1. **Sunumumda yorum yoksa ne olur?**
-   - The `commentAuthors` koleksiyon boş olacaktır, bu yüzden işleme başlamadan önce sayısını kontrol ettiğinizden emin olun.
-2. **Dosyalara erişirken istisnaları nasıl işleyebilirim?**
-   - Olası G/Ç hatalarını zarif bir şekilde yönetmek için dosya erişim kodu etrafında try-catch bloklarını kullanın.
-3. **Aspose.Slides sunumları toplu modda işleyebilir mi?**
-   - Evet, sunum dosyalarının bulunduğu bir dizinde yineleme yapabilir ve aynı mantığı uygulayabilirsiniz.
-4. **İşlenebilecek yorum sayısında bir sınır var mı?**
-   - Aspose.Slides büyük belgeleri etkili bir şekilde işlerken, aşırı yüksek hacimli dosyaların işlenmesi optimizasyon stratejileri gerektirebilir.
-5. **Aspose.Slides için daha fazla örneği nerede bulabilirim?**
-   - Çıkış yapmak [Aspose'un belgeleri](https://reference.aspose.com/slides/net/) ve kapsamlı rehberler ve topluluk desteği için forumlar.
+**Sunumumda yorum yoksa ne olur?**  
+The `commentAuthors` koleksiyon boş olacaktır, bu yüzden işleme başlamadan önce sayısını kontrol ettiğinizden emin olun.
+
+**Dosyalara erişirken istisnaları nasıl işleyebilirim?**  
+Olası G/Ç hatalarını zarif bir şekilde yönetmek için dosya erişim kodu etrafında try-catch bloklarını kullanın.
+
+**Aspose.Slides sunumları toplu modda işleyebilir mi?**  
+Evet, sunum dosyalarının bulunduğu bir dizinde yineleme yapabilir ve aynı mantığı uygulayabilirsiniz.
+
+**İşlenebilecek yorum sayısında bir sınır var mı?**  
+Aspose.Slides büyük belgeleri etkili bir şekilde işlerken, aşırı yüksek hacimli dosyaların işlenmesi optimizasyon stratejileri gerektirebilir.
+
+**Aspose.Slides için daha fazla örneği nerede bulabilirim?**  
+Çıkış yapmak [Aspose'un belgeleri](https://reference.aspose.com/slides/net/) ve kapsamlı rehberler ve topluluk desteği için forumlar.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

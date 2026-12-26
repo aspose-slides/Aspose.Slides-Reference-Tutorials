@@ -96,16 +96,22 @@ img.Save(outputDir + "/Notes_thumbnail_out.jpg", ImageFormat.Jpeg);
 透過遵循本指南，您已經學習如何使用 Aspose.Slides for .NET 從投影片註解產生縮圖。此功能可顯著增強您的簡報管理能力。探索 Aspose.Slides 的更多功能，進一步豐富您的應用程式。
 為了繼續提高你的技能，深入研究 [Aspose 文檔](https://reference.aspose.com/slides/net/) 並嘗試該庫提供的其他功能。
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 用於在 .NET 應用程式中管理 PowerPoint 簡報的綜合庫。
-2. **如何安裝 Aspose.Slides？**
-   - 使用 NuGet、.NET CLI 或套件管理器，如上所述。
-3. **我可以一次產生所有投影片的縮圖嗎？**
-   - 是的，迭代 `pres.Slides` 並對每張投影片套用相同的邏輯。
-4. **支援保存哪些圖像格式的縮圖？**
-   - Aspose.Slides 支援各種格式，如 JPEG、PNG、BMP 等。
-5. **從大型簡報產生縮圖會對效能產生影響嗎？**
-   - 按照效能注意事項部分中的討論來優化您的程式碼，以減輕任何潛在的減速。
+
+**什麼是 Aspose.Slides for .NET？**  
+用於在 .NET 應用程式中管理 PowerPoint 簡報的綜合庫。
+
+**如何安裝 Aspose.Slides？**  
+使用 NuGet、.NET CLI 或套件管理器，如上所述。
+
+**我可以一次產生所有投影片的縮圖嗎？**  
+是的，迭代 `pres.Slides` 並對每張投影片套用相同的邏輯。
+
+**支援保存哪些圖像格式的縮圖？**  
+Aspose.Slides 支援各種格式，如 JPEG、PNG、BMP 等。
+
+**從大型簡報產生縮圖會對效能產生影響嗎？**  
+按照效能注意事項部分中的討論來優化您的程式碼，以減輕任何潛在的減速。
+
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/slides/net/)
 - [下載 Aspose.Slides](https://releases.aspose.com/slides/net/)

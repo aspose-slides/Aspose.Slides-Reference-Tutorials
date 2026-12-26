@@ -161,16 +161,21 @@ Dalam tutorial ini, kami telah membahas cara menambahkan diagram dan garis kusto
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini dalam presentasi proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi terprogram pada presentasi PowerPoint.
-2. **Bagaimana cara memulai dengan lisensi sementara?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi uji coba gratis.
-3. **Bisakah Aspose.Slides menangani kumpulan data besar dalam bagan?**
-   - Ya, tetapi pastikan Anda mengoptimalkan penanganan data untuk efisiensi kinerja.
-4. **Jenis bentuk apa yang dapat saya tambahkan ke bagan saya?**
-   - Selain garis, Anda dapat menambahkan persegi panjang, elips, dan jenis bentuk lain yang telah ditentukan sebelumnya.
-5. **Bagaimana cara memecahkan masalah pada rendering grafik?**
-   - Pastikan semua dependensi terpasang dengan benar, dan periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk masalah serupa.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi terprogram pada presentasi PowerPoint.
+
+**Bagaimana cara memulai dengan lisensi sementara?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi uji coba gratis.
+
+**Bisakah Aspose.Slides menangani kumpulan data besar dalam bagan?**  
+Ya, tetapi pastikan Anda mengoptimalkan penanganan data untuk efisiensi kinerja.
+
+**Jenis bentuk apa yang dapat saya tambahkan ke bagan saya?**  
+Selain garis, Anda dapat menambahkan persegi panjang, elips, dan jenis bentuk lain yang telah ditentukan sebelumnya.
+
+**Bagaimana cara memecahkan masalah pada rendering grafik?**  
+Pastikan semua dependensi terpasang dengan benar, dan periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk masalah serupa.
 
 ## Sumber daya
 - **Dokumentasi:** Untuk referensi API terperinci, kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/).

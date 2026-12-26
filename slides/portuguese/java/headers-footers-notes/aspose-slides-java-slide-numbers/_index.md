@@ -138,16 +138,21 @@ Neste tutorial, exploramos como definir e obter números de slides de forma efic
 Pronto para levar suas habilidades de gerenciamento de apresentações para o próximo nível? Comece a implementar essas técnicas hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como posso definir um número de slide inicial diferente para apresentações específicas?**
-   - Usar `setFirstSlideNumber(int)` com o valor desejado antes de salvar a apresentação.
-2. **que acontece se eu esquecer de descartar o objeto Apresentação?**
-   - O aplicativo pode consumir mais memória, o que pode causar problemas de desempenho.
-3. **Posso usar o Aspose.Slides para Java em um aplicativo web?**
-   - Sim, ele pode ser integrado a aplicativos do lado do servidor com configuração adequada.
-4. **É possível automatizar a numeração de slides em várias apresentações?**
-   - Com certeza! Você pode iterar por vários arquivos e aplicar a mesma lógica programaticamente.
-5. **Quais são algumas práticas recomendadas para lidar com arquivos de apresentação grandes?**
-   - Considere processar as lâminas em lotes e descartar os objetos imediatamente.
+
+**Como posso definir um número de slide inicial diferente para apresentações específicas?**  
+Usar `setFirstSlideNumber(int)` com o valor desejado antes de salvar a apresentação.
+
+**que acontece se eu esquecer de descartar o objeto Apresentação?**  
+O aplicativo pode consumir mais memória, o que pode causar problemas de desempenho.
+
+**Posso usar o Aspose.Slides para Java em um aplicativo web?**  
+Sim, ele pode ser integrado a aplicativos do lado do servidor com configuração adequada.
+
+**É possível automatizar a numeração de slides em várias apresentações?**  
+Com certeza! Você pode iterar por vários arquivos e aplicar a mesma lógica programaticamente.
+
+**Quais são algumas práticas recomendadas para lidar com arquivos de apresentação grandes?**  
+Considere processar as lâminas em lotes e descartar os objetos imediatamente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

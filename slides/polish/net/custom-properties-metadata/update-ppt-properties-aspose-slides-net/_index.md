@@ -117,16 +117,21 @@ Aktualizacja właściwości prezentacji za pomocą Aspose.Slides dla .NET może 
 - Zintegruj tę funkcjonalność z większymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Czy mogę aktualizować właściwości pliku PPTX bez jego zapisywania?**
-   - Właściwości są aktualizowane w pamięci, ale zmiany muszą zostać zapisane, aby zostały zachowane.
-2. **Czy istnieje limit liczby prezentacji, które mogę przetwarzać jednocześnie?**
-   - Limit ten zależy od zasobów systemowych i projektu aplikacji.
-3. **Co się stanie, jeśli plik prezentacji będzie otwarty podczas przetwarzania?**
-   - Dostęp nie powiedzie się. Przed aktualizacją właściwości upewnij się, że pliki są zamknięte.
-4. **Jak radzić sobie z błędami podczas operacji Aspose.Slides?**
-   - Skuteczne zarządzanie wyjątkami wymaga użycia bloków try-catch.
-5. **Czy mogę używać tej funkcji w przypadku prezentacji utworzonych przy użyciu innego oprogramowania?**
-   - Tak, Aspose.Slides obsługuje pliki PPTX z różnych źródeł.
+
+**Czy mogę aktualizować właściwości pliku PPTX bez jego zapisywania?**  
+Właściwości są aktualizowane w pamięci, ale zmiany muszą zostać zapisane, aby zostały zachowane.
+
+**Czy istnieje limit liczby prezentacji, które mogę przetwarzać jednocześnie?**  
+Limit ten zależy od zasobów systemowych i projektu aplikacji.
+
+**Co się stanie, jeśli plik prezentacji będzie otwarty podczas przetwarzania?**  
+Dostęp nie powiedzie się. Przed aktualizacją właściwości upewnij się, że pliki są zamknięte.
+
+**Jak radzić sobie z błędami podczas operacji Aspose.Slides?**  
+Skuteczne zarządzanie wyjątkami wymaga użycia bloków try-catch.
+
+**Czy mogę używać tej funkcji w przypadku prezentacji utworzonych przy użyciu innego oprogramowania?**  
+Tak, Aspose.Slides obsługuje pliki PPTX z różnych źródeł.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

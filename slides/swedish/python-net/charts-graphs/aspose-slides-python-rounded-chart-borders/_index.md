@@ -141,16 +141,21 @@ Du har nu lärt dig hur du skapar PowerPoint-presentationer med diagram och rund
 Försök att implementera dessa tekniker i ditt nästa presentationsprojekt!
 
 ## FAQ-sektion
-1. **Kan jag använda rundade kanter på alla diagramtyper?**
-   - Ja, den `has_rounded_corners` egenskapen gäller för olika diagramtyper som stöds av Aspose.Slides.
-2. **Vad händer om mitt diagram inte visas med rundade hörn som förväntat?**
-   - Se till att du har ställt in linjeformatet korrekt och att din Aspose.Slides-version stöder den här funktionen.
-3. **Hur integrerar jag Aspose.Slides i befintliga Python-projekt?**
-   - Installera via pip och importera det till dina projektfiler för att börja utnyttja dess funktioner.
-4. **Krävs en licens för att använda Aspose.Slides i produktion?**
-   - Även om du kan använda biblioteket i testläge rekommenderas en köpt eller tillfällig licens för full funktionalitet utan begränsningar.
-5. **Vilka avancerade anpassningsalternativ finns det för diagram i Aspose.Slides?**
-   - Utforska fastigheter som `fill_format` och `line_format` för djupare anpassningar bortom rundade kanter.
+
+**Kan jag använda rundade kanter på alla diagramtyper?**  
+Ja, den `has_rounded_corners` egenskapen gäller för olika diagramtyper som stöds av Aspose.Slides.
+
+**Vad händer om mitt diagram inte visas med rundade hörn som förväntat?**  
+Se till att du har ställt in linjeformatet korrekt och att din Aspose.Slides-version stöder den här funktionen.
+
+**Hur integrerar jag Aspose.Slides i befintliga Python-projekt?**  
+Installera via pip och importera det till dina projektfiler för att börja utnyttja dess funktioner.
+
+**Krävs en licens för att använda Aspose.Slides i produktion?**  
+Även om du kan använda biblioteket i testläge rekommenderas en köpt eller tillfällig licens för full funktionalitet utan begränsningar.
+
+**Vilka avancerade anpassningsalternativ finns det för diagram i Aspose.Slides?**  
+Utforska fastigheter som `fill_format` och `line_format` för djupare anpassningar bortom rundade kanter.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

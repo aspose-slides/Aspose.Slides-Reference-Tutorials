@@ -146,20 +146,20 @@ Pronto para experimentar? Comece a testar seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **E se eu encontrar um erro de caminho de arquivo?**
-   - Verifique novamente se os caminhos do seu diretório estão corretos e acessíveis ao seu aplicativo.
+**E se eu encontrar um erro de caminho de arquivo?**  
+Verifique novamente se os caminhos do seu diretório estão corretos e acessíveis ao seu aplicativo.
 
-2. **Posso alterar vários slides de uma vez?**
-   - Sim, percorra a coleção de slides para ajustar vários slides em sequência.
+**Posso alterar vários slides de uma vez?**  
+Sim, percorra a coleção de slides para ajustar vários slides em sequência.
 
-3. **Como faço para reverter alterações feitas nas posições dos slides?**
-   - Salve um backup da sua apresentação original antes de fazer modificações.
+**Como faço para reverter alterações feitas nas posições dos slides?**  
+Salve um backup da sua apresentação original antes de fazer modificações.
 
-4. **Quais são algumas alternativas ao Aspose.Slides para Java?**
-   - Considere o Apache POI ou o JSlideShow, mas observe que eles podem não ter recursos abrangentes.
+**Quais são algumas alternativas ao Aspose.Slides para Java?**  
+Considere o Apache POI ou o JSlideShow, mas observe que eles podem não ter recursos abrangentes.
 
-5. **O Aspose.Slides é gratuito?**
-   - A biblioteca oferece uma versão de teste com limitações; é necessário fazer uma compra para obter a funcionalidade completa.
+**O Aspose.Slides é gratuito?**  
+A biblioteca oferece uma versão de teste com limitações; é necessário fazer uma compra para obter a funcionalidade completa.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

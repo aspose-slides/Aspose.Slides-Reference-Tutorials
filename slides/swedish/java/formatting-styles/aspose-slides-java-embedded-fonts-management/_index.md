@@ -164,20 +164,20 @@ I den här handledningen har du lärt dig hur du hanterar inbäddade teckensnitt
 
 ## FAQ-sektion
 
-1. **Hur tar jag bort flera teckensnitt samtidigt?**
-   - Loopa genom `embeddedFonts` array och anrop `removeEmbeddedFont()` för varje teckensnitt du vill ta bort.
+**Hur tar jag bort flera teckensnitt samtidigt?**  
+Loopa genom `embeddedFonts` array och anrop `removeEmbeddedFont()` för varje teckensnitt du vill ta bort.
 
-2. **Kan jag rendera bilder i andra format än PNG?**
-   - Ja, Aspose.Slides stöder olika bildformat som JPEG, BMP, GIF, etc. Använd `ImageIO.write(image, "FORMAT", file)` med önskad formatsträng.
+**Kan jag rendera bilder i andra format än PNG?**  
+Ja, Aspose.Slides stöder olika bildformat som JPEG, BMP, GIF, etc. Använd `ImageIO.write(image, "FORMAT", file)` med önskad formatsträng.
 
-3. **Vad händer om 'Calibri' inte finns i min presentation?**
-   - Koden hoppar helt enkelt över borttagningssteget och fortsätter utan fel.
+**Vad händer om 'Calibri' inte finns i min presentation?**  
+Koden hoppar helt enkelt över borttagningssteget och fortsätter utan fel.
 
-4. **Hur kan jag säkerställa högkvalitativa bilder när jag renderar bilder?**
-   - Justera `Dimension` värden som skickas till `getThumbnail()` för utgångar med högre upplösning.
+**Hur kan jag säkerställa högkvalitativa bilder när jag renderar bilder?**  
+Justera `Dimension` värden som skickas till `getThumbnail()` för utgångar med högre upplösning.
 
-5. **Vilka är några vanliga problem med installationen av Aspose.Slides?**
-   - Se till att din JDK-version matchar klassificeraren i ditt beroende och verifiera att alla sökvägar i kodavsnitten är korrekt inställda.
+**Vilka är några vanliga problem med installationen av Aspose.Slides?**  
+Se till att din JDK-version matchar klassificeraren i ditt beroende och verifiera att alla sökvägar i kodavsnitten är korrekt inställda.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

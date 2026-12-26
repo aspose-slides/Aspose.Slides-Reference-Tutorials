@@ -166,16 +166,21 @@ Du har nu bemästrat hur du kan kontrollera bläckanteckningar under PDF-export 
 Redo att implementera dessa lösningar i dina projekt? Testa det och se hur det förändrar din dokumenthanteringsprocess!
 
 ## FAQ-sektion
-1. **Hur döljer jag bläckanteckningar när jag exporterar till PDF med Aspose.Slides för .NET?**
-   - Uppsättning `HideInk` till sant i `PdfOptions`.
-2. **Kan jag konfigurera rasteroperationsinställningar för bläckobjekt i Aspose.Slides?**
-   - Ja, använd `InterpretMaskOpAsOpacity` egendom inom `InkOptions`.
-3. **Vilka är några vanliga problem vid export av presentationer med Aspose.Slides?**
-   - Vanliga problem inkluderar felaktiga filsökvägar och ooptimerad resursanvändning.
-4. **Hur hanterar jag minne effektivt när jag använder Aspose.Slides för .NET?**
-   - Använd `using` uttalande för att säkerställa korrekt kassering av föremål.
-5. **Var kan jag hitta mer information om licensiering av Aspose.Slides?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för detaljerade licensalternativ.
+
+**Hur döljer jag bläckanteckningar när jag exporterar till PDF med Aspose.Slides för .NET?**  
+Uppsättning `HideInk` till sant i `PdfOptions`.
+
+**Kan jag konfigurera rasteroperationsinställningar för bläckobjekt i Aspose.Slides?**  
+Ja, använd `InterpretMaskOpAsOpacity` egendom inom `InkOptions`.
+
+**Vilka är några vanliga problem vid export av presentationer med Aspose.Slides?**  
+Vanliga problem inkluderar felaktiga filsökvägar och ooptimerad resursanvändning.
+
+**Hur hanterar jag minne effektivt när jag använder Aspose.Slides för .NET?**  
+Använd `using` uttalande för att säkerställa korrekt kassering av föremål.
+
+**Var kan jag hitta mer information om licensiering av Aspose.Slides?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för detaljerade licensalternativ.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/slides/net/

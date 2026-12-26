@@ -119,16 +119,21 @@ Bu öğreticiyi takip ederek, Python'da Aspose.Slides kullanarak PowerPoint öze
 Sunum düzenlemenizi kontrol altına almaya hazır mısınız? Bu güçlü araca dalın ve iş akışınızı bugün otomatikleştirmeye başlayın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Komutu kullanın `pip install aspose.slides`.
-2. **Yazar ve başlık dışında diğer özellikleri değiştirebilir miyim?**
-   - Evet, Aspose.Slides geniş yelpazede belge özelliklerini düzenlemenize olanak tanır.
-3. **Ya sunumum değişikliklerden sonra kaydedilmezse?**
-   - Aradığınızdan emin olun `write_binded_presentation` doğru dosya yolu ile.
-4. **Ücretsiz denemeyi kullanmada herhangi bir sınırlama var mı?**
-   - Ücretsiz denemede filigran veya işlem sayısının sınırlandırılması gibi sınırlamalar olabilir.
-5. **Aspose.Slides dokümantasyonuna veya geliştirilmesine nasıl katkıda bulunabilirim?**
-   - Onları ziyaret edin [destek forumu](https://forum.aspose.com/c/slides/11) Nasıl katılabileceğiniz hakkında daha fazla bilgi için.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Komutu kullanın `pip install aspose.slides`.
+
+**Yazar ve başlık dışında diğer özellikleri değiştirebilir miyim?**  
+Evet, Aspose.Slides geniş yelpazede belge özelliklerini düzenlemenize olanak tanır.
+
+**Ya sunumum değişikliklerden sonra kaydedilmezse?**  
+Aradığınızdan emin olun `write_binded_presentation` doğru dosya yolu ile.
+
+**Ücretsiz denemeyi kullanmada herhangi bir sınırlama var mı?**  
+Ücretsiz denemede filigran veya işlem sayısının sınırlandırılması gibi sınırlamalar olabilir.
+
+**Aspose.Slides dokümantasyonuna veya geliştirilmesine nasıl katkıda bulunabilirim?**  
+Onları ziyaret edin [destek forumu](https://forum.aspose.com/c/slides/11) Nasıl katılabileceğiniz hakkında daha fazla bilgi için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları ve API referanslarını keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

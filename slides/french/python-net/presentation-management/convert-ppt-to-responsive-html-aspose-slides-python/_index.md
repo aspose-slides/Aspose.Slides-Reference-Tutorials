@@ -134,16 +134,20 @@ Ensuite, envisagez d’explorer d’autres fonctionnalités dans Aspose.Slides o
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante permettant la manipulation de présentations PowerPoint par programmation.
-2. **Puis-je convertir des fichiers PPTX en HTML réactif sans perte de qualité ?**
-   - Oui, à condition de configurer correctement vos paramètres et d'utiliser les outils fournis comme `ResponsiveHtmlController`.
-3. **Aspose.Slides Python est-il disponible gratuitement ?**
-   - Une version d'essai est disponible avec certaines limitations ; une licence complète nécessite un achat.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez les fichiers à l’avance, surveillez l’utilisation des ressources et utilisez des pratiques de codage efficaces.
-5. **Sur quelles plateformes fonctionne le HTML réactif ?**
-   - Le HTML réactif est compatible avec les navigateurs Web modernes sur les ordinateurs de bureau, les tablettes et les smartphones.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante permettant la manipulation de présentations PowerPoint par programmation.
+
+**Puis-je convertir des fichiers PPTX en HTML réactif sans perte de qualité ?**  
+Oui, à condition de configurer correctement vos paramètres et d'utiliser les outils fournis comme `ResponsiveHtmlController`.
+
+**Aspose.Slides Python est-il disponible gratuitement ?**  
+Une version d'essai est disponible avec certaines limitations ; une licence complète nécessite un achat.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez les fichiers à l’avance, surveillez l’utilisation des ressources et utilisez des pratiques de codage efficaces.
+
+**Sur quelles plateformes fonctionne le HTML réactif ?**  
+Le HTML réactif est compatible avec les navigateurs Web modernes sur les ordinateurs de bureau, les tablettes et les smartphones.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)

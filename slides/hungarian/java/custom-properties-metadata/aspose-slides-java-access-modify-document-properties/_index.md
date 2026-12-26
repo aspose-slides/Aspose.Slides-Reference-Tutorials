@@ -150,20 +150,21 @@ Most már elsajátítottad a dokumentumok tulajdonságainak elérését és mód
 Fontolja meg az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy integrálja más rendszerekkel a munkafolyamat további egyszerűsítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**
-   - Kezd azzal, hogy beállítod a könyvtárat a projektedben Maven, Gradle vagy közvetlen letöltés használatával a fent leírtak szerint.
 
-2. **Módosíthatom az összes dokumentumtulajdonságot?**
-   - Elsősorban logikai és néhány metaadat-tulajdonság módosítható; az írásvédett tulajdonságok közvetlenül nem módosíthatók.
+**Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
+Kezd azzal, hogy beállítod a könyvtárat a projektedben Maven, Gradle vagy közvetlen letöltés használatával a fent leírtak szerint.
 
-3. **Mire használják az IPresentationInfo-t?**
-   - Fejlett képességeket biztosít a prezentációs tulajdonságokkal való interakcióhoz a szabványos API-n túl.
+**Módosíthatom az összes dokumentumtulajdonságot?**  
+Elsősorban logikai és néhány metaadat-tulajdonság módosítható; az írásvédett tulajdonságok közvetlenül nem módosíthatók.
 
-4. **Alkalmas az Aspose.Slides nagyméretű alkalmazásokhoz?**
-   - Igen, megfelelő kezelés esetén hatékonyan képes kezelni a vállalati szintű követelményeket.
+**Mire használják az IPresentationInfo-t?**  
+Fejlett képességeket biztosít a prezentációs tulajdonságokkal való interakcióhoz a szabványos API-n túl.
 
-5. **Hol találok további forrásokat az Aspose.Slides for Java-hoz?**
-   - Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és egyéb kapcsolódó források átfogó útmutatókért és támogatásért.
+**Alkalmas az Aspose.Slides nagyméretű alkalmazásokhoz?**  
+Igen, megfelelő kezelés esetén hatékonyan képes kezelni a vállalati szintű követelményeket.
+
+**Hol találok további forrásokat az Aspose.Slides for Java-hoz?**  
+Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és egyéb kapcsolódó források átfogó útmutatókért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides Java API referencia](https://reference.aspose.com/slides/java/)

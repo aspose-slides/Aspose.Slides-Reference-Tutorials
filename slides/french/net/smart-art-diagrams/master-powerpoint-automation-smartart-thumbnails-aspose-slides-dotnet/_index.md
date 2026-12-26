@@ -134,20 +134,20 @@ Prêt à améliorer vos compétences en automatisation PowerPoint ? Commencez �
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint par programmation.
 
-2. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, il prend en charge plusieurs plates-formes, notamment Java, C++ et bien d'autres.
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, il prend en charge plusieurs plates-formes, notamment Java, C++ et bien d'autres.
 
-3. **Comment gérer efficacement les fichiers de présentation volumineux ?**
-   - Utilisez les conseils de performances recommandés pour gérer l’utilisation de la mémoire et optimiser les temps de traitement.
+**Comment gérer efficacement les fichiers de présentation volumineux ?**  
+Utilisez les conseils de performances recommandés pour gérer l’utilisation de la mémoire et optimiser les temps de traitement.
 
-4. **Quelles sont les mises en page SmartArt disponibles dans Aspose.Slides ?**
-   - Une variété de mises en page telles que BasicCycle, BlockList, etc., peuvent être utilisées pour divers besoins de conception.
+**Quelles sont les mises en page SmartArt disponibles dans Aspose.Slides ?**  
+Une variété de mises en page telles que BasicCycle, BlockList, etc., peuvent être utilisées pour divers besoins de conception.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visitez le site officiel [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) et des forums pour une assistance supplémentaire.
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visitez le site officiel [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/) et des forums pour une assistance supplémentaire.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

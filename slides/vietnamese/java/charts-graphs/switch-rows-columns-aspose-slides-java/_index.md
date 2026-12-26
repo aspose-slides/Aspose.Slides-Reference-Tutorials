@@ -143,20 +143,21 @@ Chuyển đổi hàng và cột trong biểu đồ bằng **Aspose.Slides cho Ja
 Khám phá thêm nhiều tính năng của Aspose.Slides, chẳng hạn như thêm hoạt ảnh hoặc tùy chỉnh kiểu biểu đồ, để nâng cao hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu.
-   
-2. **Phương pháp này có thể sử dụng với các loại biểu đồ khác không?**
-   - Có, bạn có thể áp dụng logic tương tự cho các loại biểu đồ khác được Aspose.Slides hỗ trợ.
 
-3. **Nếu nguồn dữ liệu của tôi không phải là tệp PowerPoint thì sao?**
-   - Trước tiên, bạn có thể tạo hoặc nhập dữ liệu của mình vào định dạng trình bày trước khi áp dụng các phương pháp này.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu.
 
-4. **Có hỗ trợ cho các phiên bản Java cũ hơn JDK 16 không?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết về khả năng tương thích.
+**Phương pháp này có thể sử dụng với các loại biểu đồ khác không?**  
+Có, bạn có thể áp dụng logic tương tự cho các loại biểu đồ khác được Aspose.Slides hỗ trợ.
 
-5. **Làm thế nào để khắc phục sự cố với Aspose.Slides?**
-   - Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu chính thức để được hướng dẫn.
+**Nếu nguồn dữ liệu của tôi không phải là tệp PowerPoint thì sao?**  
+Trước tiên, bạn có thể tạo hoặc nhập dữ liệu của mình vào định dạng trình bày trước khi áp dụng các phương pháp này.
+
+**Có hỗ trợ cho các phiên bản Java cũ hơn JDK 16 không?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết về khả năng tương thích.
+
+**Làm thế nào để khắc phục sự cố với Aspose.Slides?**  
+Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu chính thức để được hướng dẫn.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)

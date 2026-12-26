@@ -134,16 +134,20 @@ Probeer deze aanpak gerust uit bij uw volgende project en deel uw ervaringen!
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten bij het laden van eigenschappen?**
-   - Controleer of het bestandspad correct is en of de laadopties goed zijn ingesteld.
-2. **Kan ik Aspose.Slides gebruiken met andere .NET-frameworks?**
-   - Ja, meerdere versies van het .NET Framework worden ondersteund.
-3. **Is het veilig om toegang te krijgen tot metadata zonder wachtwoord?**
-   - Deze methode richt zich uitsluitend op het lezen van eigenschappen en brengt de beveiliging van het bestand niet in gevaar.
-4. **Welke prestatievoordelen biedt deze functie?**
-   - Hiermee wordt het geheugengebruik verminderd door de minimale gegevens te laden die nodig zijn voor uw taak.
-5. **Hoe gooi ik objecten op de juiste manier weg in Aspose.Slides?**
-   - Gebruik de `Dispose` methode of `using` verklaringen om middelen efficiënt vrij te geven.
+**Hoe ga ik om met fouten bij het laden van eigenschappen?**  
+Controleer of het bestandspad correct is en of de laadopties goed zijn ingesteld.
+
+**Kan ik Aspose.Slides gebruiken met andere .NET-frameworks?**  
+Ja, meerdere versies van het .NET Framework worden ondersteund.
+
+**Is het veilig om toegang te krijgen tot metadata zonder wachtwoord?**  
+Deze methode richt zich uitsluitend op het lezen van eigenschappen en brengt de beveiliging van het bestand niet in gevaar.
+
+**Welke prestatievoordelen biedt deze functie?**  
+Hiermee wordt het geheugengebruik verminderd door de minimale gegevens te laden die nodig zijn voor uw taak.
+
+**Hoe gooi ik objecten op de juiste manier weg in Aspose.Slides?**  
+Gebruik de `Dispose` methode of `using` verklaringen om middelen efficiënt vrij te geven.
 
 ## Bronnen
 

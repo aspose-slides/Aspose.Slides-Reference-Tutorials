@@ -147,20 +147,20 @@ I den här handledningen har du lärt dig hur du konverterar en presentation til
 
 ## FAQ-sektion
 
-1. **Hur kan jag automatisera PDF-konvertering för flera presentationer?**
-   - Du kan loopa igenom en katalog som innehåller PPTX-filer och tillämpa samma funktion på varje fil.
+**Hur kan jag automatisera PDF-konvertering för flera presentationer?**  
+Du kan loopa igenom en katalog som innehåller PPTX-filer och tillämpa samma funktion på varje fil.
 
-2. **Vad händer om mina anteckningar inte visas korrekt i PDF-filen?**
-   - Kontrollera din `NotesCommentsLayoutingOptions` inställningarna och se till att de matchar önskat utdataformat.
+**Vad händer om mina anteckningar inte visas korrekt i PDF-filen?**  
+Kontrollera din `NotesCommentsLayoutingOptions` inställningarna och se till att de matchar önskat utdataformat.
 
-3. **Kan jag inkludera kommentarer tillsammans med anteckningar?**
-   - Ja, konfigurera `comments_position` egenskap på liknande sätt som du ställer in `notes_position`.
+**Kan jag inkludera kommentarer tillsammans med anteckningar?**  
+Ja, konfigurera `comments_position` egenskap på liknande sätt som du ställer in `notes_position`.
 
-4. **Finns det något sätt att anpassa PDF-layouten ytterligare?**
-   - Utforska ytterligare `PdfOptions` inställningar för fler anpassningsalternativ som marginaler och orientering.
+**Finns det något sätt att anpassa PDF-layouten ytterligare?**  
+Utforska ytterligare `PdfOptions` inställningar för fler anpassningsalternativ som marginaler och orientering.
 
-5. **Vad händer om min presentationsfil är väldigt stor?**
-   - Överväg att dela upp det i mindre sektioner eller använda Aspose.Slides minnesoptimeringsfunktioner.
+**Vad händer om min presentationsfil är väldigt stor?**  
+Överväg att dela upp det i mindre sektioner eller använda Aspose.Slides minnesoptimeringsfunktioner.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

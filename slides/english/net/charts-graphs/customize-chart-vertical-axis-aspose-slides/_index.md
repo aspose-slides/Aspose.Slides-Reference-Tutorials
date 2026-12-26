@@ -126,16 +126,21 @@ This tutorial walked you through customizing chart axes in PowerPoint using Aspo
 - Consider integrating Aspose.Slides functionality into web or desktop applications for automated presentation generation.
 
 ## FAQ Section
-1. **Can I set a custom unit other than millions?**
-   - Yes, you can use various `DisplayUnitType` values like Thousands, Billions, etc., depending on your data's scale.
-2. **Is it possible to format the axis labels further?**
-   - Absolutely. Aspose.Slides allows extensive customization of chart elements, including axis labels.
-3. **How do I handle large datasets in charts without performance issues?**
-   - Consider summarizing or segmenting your data and utilize Aspose.Slides' efficient memory management practices.
-4. **Can this feature work with charts in slides created by other methods?**
-   - Yes, once a chart is added to a slide, you can modify its properties using Aspose.Slides regardless of the creation method.
-5. **What support options are available if I encounter issues?**
-   - The Aspose forum and documentation provide extensive resources for troubleshooting. For specific queries, reaching out through their support channels is recommended.
+
+**Can I set a custom unit other than millions?**  
+Yes, you can use various `DisplayUnitType` values like Thousands, Billions, etc., depending on your data's scale.
+
+**Is it possible to format the axis labels further?**  
+Absolutely. Aspose.Slides allows extensive customization of chart elements, including axis labels.
+
+**How do I handle large datasets in charts without performance issues?**  
+Consider summarizing or segmenting your data and utilize Aspose.Slides' efficient memory management practices.
+
+**Can this feature work with charts in slides created by other methods?**  
+Yes, once a chart is added to a slide, you can modify its properties using Aspose.Slides regardless of the creation method.
+
+**What support options are available if I encounter issues?**  
+The Aspose forum and documentation provide extensive resources for troubleshooting. For specific queries, reaching out through their support channels is recommended.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

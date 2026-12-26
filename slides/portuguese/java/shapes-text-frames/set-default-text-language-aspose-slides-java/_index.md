@@ -151,25 +151,20 @@ Neste tutorial, você aprendeu a usar o Aspose.Slides para Java para definir um 
 
 ## Seção de perguntas frequentes
 
-1. **Como posso alterar o idioma padrão do texto para uma parte específica?**
+**Como posso alterar o idioma padrão do texto para uma parte específica?**  
+Você pode substituir a configuração de idioma padrão para porções individuais usando `setLanguageId()` em um `PortionFormat`.
 
-   Você pode substituir a configuração de idioma padrão para porções individuais usando `setLanguageId()` em um `PortionFormat`.
+**Posso definir vários idiomas em uma apresentação?**  
+Sim, você pode especificar diferentes IDs de idioma para várias partes do texto, conforme necessário.
 
-2. **Posso definir vários idiomas em uma apresentação?**
+**O que acontece se nenhum idioma de texto padrão for definido?**  
+Se não for especificado, a biblioteca pode assumir a localidade padrão do sistema ou deixar o idioma não especificado.
 
-   Sim, você pode especificar diferentes IDs de idioma para várias partes do texto, conforme necessário.
+**Existe um limite para o número de slides que posso criar com o Aspose.Slides Java?**  
+A principal restrição é a memória e o poder de processamento do seu sistema; o Aspose.Slides em si não impõe limites rígidos.
 
-3. **O que acontece se nenhum idioma de texto padrão for definido?**
-
-   Se não for especificado, a biblioteca pode assumir a localidade padrão do sistema ou deixar o idioma não especificado.
-
-4. **Existe um limite para o número de slides que posso criar com o Aspose.Slides Java?**
-
-   A principal restrição é a memória e o poder de processamento do seu sistema; o Aspose.Slides em si não impõe limites rígidos.
-
-5. **Como lidar com problemas de licenciamento durante o desenvolvimento?**
-
-   Use uma licença temporária para testes estendidos sem limitações de avaliação ou explore o teste gratuito para se familiarizar com os recursos da API.
+**Como lidar com problemas de licenciamento durante o desenvolvimento?**  
+Use uma licença temporária para testes estendidos sem limitações de avaliação ou explore o teste gratuito para se familiarizar com os recursos da API.
 
 ## Recursos
 

@@ -133,16 +133,21 @@ using (Presentation presentation = new Presentation())
 准备好提升你的演示水平了吗？立即开始使用地图图表！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for .NET 用于什么？**
-   - 它是一个功能强大的库，用于以编程方式创建和操作 PowerPoint 演示文稿。
-2. **我可以免费使用 Aspose.Slides 吗？**
-   - 您可以先免费试用来评估其功能。
-3. **如何向地图添加数据点？**
-   - 利用 `ChartDataWorkbook` 对象将数据点与系列中的地理实体关联起来。
-4. **创建图表时有哪些常见问题？**
-   - 确保您拥有准确的数据并检查代码中是否有任何缺失的引用或不正确的配置。
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问 [官方文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和 API 参考。
+
+**Aspose.Slides for .NET 用于什么？**  
+它是一个功能强大的库，用于以编程方式创建和操作 PowerPoint 演示文稿。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+您可以先免费试用来评估其功能。
+
+**如何向地图添加数据点？**  
+利用 `ChartDataWorkbook` 对象将数据点与系列中的地理实体关联起来。
+
+**创建图表时有哪些常见问题？**  
+确保您拥有准确的数据并检查代码中是否有任何缺失的引用或不正确的配置。
+
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问 [官方文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档**：https://reference.aspose.com/slides/net/

@@ -157,16 +157,21 @@ Selamat telah membuat diagram corong dengan Aspose.Slides untuk Python! Anda tel
 **Ajakan untuk Bertindak**:Coba terapkan solusi ini dalam proyek presentasi Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bisakah saya membuat diagram corong untuk beberapa slide?**
-   - Ya, ulangi proses pembuatan bagan pada slide yang berbeda sesuai kebutuhan.
-2. **Bagaimana cara memperbarui data secara dinamis?**
-   - Akses dan modifikasi sel buku kerja sebelum menambahkannya ke seri.
-3. **Apakah ada batasan jumlah kategori?**
-   - Sementara batasan praktis bergantung pada keterbacaan presentasi, Aspose.Slides mendukung daftar kategori yang luas.
-4. **Jenis bagan apa yang tersedia di Aspose.Slides?**
-   - Aspose.Slides menawarkan berbagai grafik seperti batang, garis, pai, dan lainnya. Periksa [Jenis Bagan Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Bagaimana cara menangani kesalahan saat pembuatan grafik?**
-   - Gunakan blok try-except untuk menangkap dan men-debug pengecualian secara efektif.
+
+**Bisakah saya membuat diagram corong untuk beberapa slide?**  
+Ya, ulangi proses pembuatan bagan pada slide yang berbeda sesuai kebutuhan.
+
+**Bagaimana cara memperbarui data secara dinamis?**  
+Akses dan modifikasi sel buku kerja sebelum menambahkannya ke seri.
+
+**Apakah ada batasan jumlah kategori?**  
+Sementara batasan praktis bergantung pada keterbacaan presentasi, Aspose.Slides mendukung daftar kategori yang luas.
+
+**Jenis bagan apa yang tersedia di Aspose.Slides?**  
+Aspose.Slides menawarkan berbagai grafik seperti batang, garis, pai, dan lainnya. Periksa [Jenis Bagan Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Bagaimana cara menangani kesalahan saat pembuatan grafik?**  
+Gunakan blok try-except untuk menangkap dan men-debug pengecualian secara efektif.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

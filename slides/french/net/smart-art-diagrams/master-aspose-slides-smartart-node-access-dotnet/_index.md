@@ -152,16 +152,21 @@ Aspose.Slides peut être utilisé dans divers scénarios réels :
 Vous avez appris à charger et parcourir des présentations, à accéder aux nœuds SmartArt et à extraire leurs détails avec Aspose.Slides pour .NET. Ces compétences peuvent considérablement améliorer votre capacité à automatiser les tâches de manipulation de présentations dans un environnement .NET. Explorez les fonctionnalités plus avancées de la bibliothèque pour étendre vos capacités.
 
 ## Section FAQ
-1. **Puis-je manipuler des diapositives PowerPoint sans les charger entièrement ?**
-   - Oui, en chargeant de manière sélective des parties de la présentation à l'aide de la fonction de chargement partiel d'Aspose.Slides.
-2. **Comment gérer les exceptions lors de l'accès aux nœuds dans SmartArt ?**
-   - Implémentez des blocs try-catch autour de votre logique d’accès aux nœuds pour gérer les erreurs avec élégance.
-3. **Est-il possible de créer SmartArt à partir de zéro avec Aspose.Slides ?**
-   - Absolument, vous pouvez créer et personnaliser de nouveaux objets SmartArt par programmation.
-4. **Puis-je convertir des présentations dans différents formats à l’aide d’Aspose.Slides ?**
-   - Oui, Aspose.Slides prend en charge la conversion vers divers formats tels que PDF, images, etc.
-5. **Comment mettre à jour une présentation stockée sur le cloud ?**
-   - Intégrez-vous aux API de stockage cloud et utilisez Aspose.Slides pour traiter les fichiers directement depuis le cloud.
+
+**Puis-je manipuler des diapositives PowerPoint sans les charger entièrement ?**  
+Oui, en chargeant de manière sélective des parties de la présentation à l'aide de la fonction de chargement partiel d'Aspose.Slides.
+
+**Comment gérer les exceptions lors de l'accès aux nœuds dans SmartArt ?**  
+Implémentez des blocs try-catch autour de votre logique d’accès aux nœuds pour gérer les erreurs avec élégance.
+
+**Est-il possible de créer SmartArt à partir de zéro avec Aspose.Slides ?**  
+Absolument, vous pouvez créer et personnaliser de nouveaux objets SmartArt par programmation.
+
+**Puis-je convertir des présentations dans différents formats à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge la conversion vers divers formats tels que PDF, images, etc.
+
+**Comment mettre à jour une présentation stockée sur le cloud ?**  
+Intégrez-vous aux API de stockage cloud et utilisez Aspose.Slides pour traiter les fichiers directement depuis le cloud.
 
 ## Ressources
 - **Documentation**: [Référence de l'API .NET Aspose.Slides](https://reference.aspose.com/slides/net/)

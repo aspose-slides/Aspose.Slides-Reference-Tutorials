@@ -94,16 +94,21 @@ Sie haben gelernt, wie Sie die Achsenskalen von Diagrammen mit Aspose.Slides fü
 Implementieren Sie diese Lösung in einem Projekt zur Verbesserung der Datenpräsentation!
 
 ## FAQ-Bereich
-1. **Wie aktualisiere ich Aspose.Slides?**
-   - Verwenden `pip install --upgrade aspose.slides`.
-2. **Kann ich sowohl die horizontalen als auch die vertikalen Achsenskalen auf KEINE setzen?**
-   - Ja, verwenden `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Was passiert, wenn mein Diagramm nicht richtig gespeichert wird?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihr Ausgabeverzeichnis beschreibbar ist.
-4. **Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**
-   - Aspose.Slides bietet keine direkte Vorschau, sondern iteriert mit kleineren Skripten, bis es zufrieden ist.
-5. **Wie gehe ich mit unterschiedlichen Diagrammtypen um?**
-   - Ersetzen `ChartType.AREA` mit anderen Typen wie `Bar`, `Line`, usw., je nach Bedarf.
+
+**Wie aktualisiere ich Aspose.Slides?**  
+Verwenden `pip install --upgrade aspose.slides`.
+
+**Kann ich sowohl die horizontalen als auch die vertikalen Achsenskalen auf KEINE setzen?**  
+Ja, verwenden `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Was passiert, wenn mein Diagramm nicht richtig gespeichert wird?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihr Ausgabeverzeichnis beschreibbar ist.
+
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**  
+Aspose.Slides bietet keine direkte Vorschau, sondern iteriert mit kleineren Skripten, bis es zufrieden ist.
+
+**Wie gehe ich mit unterschiedlichen Diagrammtypen um?**  
+Ersetzen `ChartType.AREA` mit anderen Typen wie `Bar`, `Line`, usw., je nach Bedarf.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

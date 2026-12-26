@@ -176,20 +176,20 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Java Hyperlinks zu Formen in P
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Es handelt sich um eine Bibliothek, die Ihnen die programmgesteuerte Arbeit mit PowerPoint-Präsentationen unter Verwendung von Java ermöglicht.
+**Was ist Aspose.Slides für Java?**  
+Es handelt sich um eine Bibliothek, die Ihnen die programmgesteuerte Arbeit mit PowerPoint-Präsentationen unter Verwendung von Java ermöglicht.
 
-2. **Wie füge ich Hyperlinks zu Text in Formen hinzu?**
-   - Verwenden Sie die `setHyperlinkClick` -Methode auf einen Textabschnitt innerhalb einer AutoForm.
+**Wie füge ich Hyperlinks zu Text in Formen hinzu?**  
+Verwenden Sie die `setHyperlinkClick` -Methode auf einen Textabschnitt innerhalb einer AutoForm.
 
-3. **Kann ich auf externe URLs verlinken?**
-   - Ja, Sie können jede gültige URL als Hyperlinkziel für den Text Ihrer Form festlegen.
+**Kann ich auf externe URLs verlinken?**  
+Ja, Sie können jede gültige URL als Hyperlinkziel für den Text Ihrer Form festlegen.
 
-4. **Was ist, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass das Ausgabeverzeichnis zugänglich und beschreibbar ist. Achten Sie beim Speichern auf Ausnahmen.
+**Was ist, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass das Ausgabeverzeichnis zugänglich und beschreibbar ist. Achten Sie beim Speichern auf Ausnahmen.
 
-5. **Wie verwalte ich Aspose.Slides-Lizenzen?**
-   - Erwerben Sie über die Aspose-Website eine temporäre oder Volllizenz, um alle Funktionen ohne Testeinschränkungen freizuschalten.
+**Wie verwalte ich Aspose.Slides-Lizenzen?**  
+Erwerben Sie über die Aspose-Website eine temporäre oder Volllizenz, um alle Funktionen ohne Testeinschränkungen freizuschalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

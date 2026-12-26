@@ -131,16 +131,21 @@ Dans ce tutoriel, nous avons expliqué comment mettre en forme du texte dans les
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, explorez des fonctionnalités plus avancées comme les effets d'animation ou la manipulation de graphiques. Commencez à mettre en œuvre ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande pour l’ajouter à votre projet.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, avec certaines limitations. Obtenez une licence temporaire pour bénéficier de toutes les fonctionnalités pendant le développement.
-3. **Quels sont les problèmes courants lors de la mise en forme du texte dans les tableaux ?**
-   - Assurez-vous que la table existe et est correctement indexée ; vérifiez les valeurs des paramètres pour les erreurs de syntaxe.
-4. **Existe-t-il un support pour les présentations multilingues ?**
-   - Absolument. Aspose.Slides prend en charge plusieurs langues, y compris les formats de texte verticaux.
-5. **Comment enregistrer les modifications apportées à un fichier de présentation ?**
-   - Utiliser `SaveFormat.Pptx` avec le `Save()` méthode sur votre `Presentation` objet.
+
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande pour l’ajouter à votre projet.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, avec certaines limitations. Obtenez une licence temporaire pour bénéficier de toutes les fonctionnalités pendant le développement.
+
+**Quels sont les problèmes courants lors de la mise en forme du texte dans les tableaux ?**  
+Assurez-vous que la table existe et est correctement indexée ; vérifiez les valeurs des paramètres pour les erreurs de syntaxe.
+
+**Existe-t-il un support pour les présentations multilingues ?**  
+Absolument. Aspose.Slides prend en charge plusieurs langues, y compris les formats de texte verticaux.
+
+**Comment enregistrer les modifications apportées à un fichier de présentation ?**  
+Utiliser `SaveFormat.Pptx` avec le `Save()` méthode sur votre `Presentation` objet.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/net/)

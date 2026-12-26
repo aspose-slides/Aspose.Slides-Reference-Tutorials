@@ -140,20 +140,20 @@ Siap untuk mencobanya? Mulailah dengan menerapkan teknik-teknik ini dalam sebuah
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang memungkinkan Anda membuat, mengedit, dan mengonversi file PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan Anda membuat, mengedit, dan mengonversi file PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menangani file PPTX besar selama konversi?**
-   - Optimalkan konten media dan gunakan praktik manajemen memori yang efisien.
+**Bagaimana cara menangani file PPTX besar selama konversi?**  
+Optimalkan konten media dan gunakan praktik manajemen memori yang efisien.
 
-3. **Bisakah saya menyesuaikan keluaran HTML lebih lanjut?**
-   - Ya, penggunaan pengontrol khusus memungkinkan kustomisasi keluaran HTML yang luas.
+**Bisakah saya menyesuaikan keluaran HTML lebih lanjut?**  
+Ya, penggunaan pengontrol khusus memungkinkan kustomisasi keluaran HTML yang luas.
 
-4. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pakar komunitas dan staf Aspose.
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pakar komunitas dan staf Aspose.
 
-5. **Apakah mungkin untuk mengotomatiskan proses konversi ini dalam mode batch?**
-   - Tentu saja, Anda dapat membuat skrip konversi beberapa file menggunakan loop atau penjadwal tugas.
+**Apakah mungkin untuk mengotomatiskan proses konversi ini dalam mode batch?**  
+Tentu saja, Anda dapat membuat skrip konversi beberapa file menggunakan loop atau penjadwal tugas.
 
 ## Sumber daya
 

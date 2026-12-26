@@ -140,20 +140,20 @@ Explorez d'autres fonctionnalités d'Aspose.Slides en consultant le [documentati
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**  
-   Il s'agit d'une bibliothèque qui permet aux développeurs de créer, modifier, convertir et manipuler des présentations PowerPoint par programmation à l'aide de C# et d'autres langages .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de créer, modifier, convertir et manipuler des présentations PowerPoint par programmation à l'aide de C# et d'autres langages .NET.
 
-2. **Puis-je utiliser Aspose.Slides sans l'acheter ?**  
-   Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins d’évaluation.
+**Puis-je utiliser Aspose.Slides sans l'acheter ?**  
+Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins d’évaluation.
 
-3. **Comment mettre à jour le contenu SmartArt par programmation ?**  
-   Après avoir accédé à la forme SmartArt comme illustré, vous pouvez utiliser différentes méthodes fournies par `ISmartArt` pour modifier son contenu.
+**Comment mettre à jour le contenu SmartArt par programmation ?**  
+Après avoir accédé à la forme SmartArt comme illustré, vous pouvez utiliser différentes méthodes fournies par `ISmartArt` pour modifier son contenu.
 
-4. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
-   Il prend en charge une large gamme de formats de présentation, notamment PPT, PPTX et ODP.
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Il prend en charge une large gamme de formats de présentation, notamment PPT, PPTX et ODP.
 
-5. **Existe-t-il des limitations avec la version d’essai ?**  
-   La version d'essai peut comporter certaines restrictions telles que le filigrane ou des limitations de fonctionnalités pour évaluer toutes les capacités de la bibliothèque.
+**Existe-t-il des limitations avec la version d’essai ?**  
+La version d'essai peut comporter certaines restrictions telles que le filigrane ou des limitations de fonctionnalités pour évaluer toutes les capacités de la bibliothèque.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

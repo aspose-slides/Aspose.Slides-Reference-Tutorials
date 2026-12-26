@@ -167,20 +167,20 @@ Ao longo deste tutorial, exploramos os fundamentos da configuração do Aspose.S
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Java?**
-   - Siga o guia de configuração usando Maven, Gradle ou opções de download direto, conforme descrito anteriormente.
-   
-2. **O Aspose.Slides pode manipular apresentações existentes?**
-   - Com certeza! Suporta leitura e modificação de conteúdo em arquivos PPT/PPTX existentes.
+**Como instalo o Aspose.Slides para Java?**  
+Siga o guia de configuração usando Maven, Gradle ou opções de download direto, conforme descrito anteriormente.
 
-3. **Quais são alguns problemas comuns ao começar a usar o Aspose.Slides?**
-   - Certifique-se de que as dependências estejam configuradas corretamente; verifique os requisitos de licenciamento se encontrar limitações.
+**O Aspose.Slides pode manipular apresentações existentes?**  
+Com certeza! Suporta leitura e modificação de conteúdo em arquivos PPT/PPTX existentes.
 
-4. **Como posso otimizar o desempenho ao usar o Aspose.Slides?**
-   - Siga as diretrizes de uso de recursos e as práticas recomendadas mencionadas na seção Considerações de desempenho.
-   
-5. **Quais integrações podem melhorar meu uso do Aspose.Slides?**
-   - Integre-se com sistemas de banco de dados para geração de conteúdo dinâmico ou com ferramentas de gerenciamento de projetos para disseminação automatizada de relatórios.
+**Quais são alguns problemas comuns ao começar a usar o Aspose.Slides?**  
+Certifique-se de que as dependências estejam configuradas corretamente; verifique os requisitos de licenciamento se encontrar limitações.
+
+**Como posso otimizar o desempenho ao usar o Aspose.Slides?**  
+Siga as diretrizes de uso de recursos e as práticas recomendadas mencionadas na seção Considerações de desempenho.
+
+**Quais integrações podem melhorar meu uso do Aspose.Slides?**  
+Integre-se com sistemas de banco de dados para geração de conteúdo dinâmico ou com ferramentas de gerenciamento de projetos para disseminação automatizada de relatórios.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

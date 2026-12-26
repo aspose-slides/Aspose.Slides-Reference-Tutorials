@@ -137,20 +137,21 @@ Je hebt nu geleerd hoe je vormminiaturen van PowerPoint-presentaties kunt maken 
 Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag nog!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Java met Gradle?**
-   - Voeg de afhankelijkheid toe zoals weergegeven in het installatiegedeelte en synchroniseer uw project met Gradle-bestanden.
 
-2. **Kan ik miniaturen genereren voor meerdere vormen op een dia?**
-   - Ja, herhaal de `getShapes()` verzameling om afbeeldingen voor elke vorm te maken.
+**Hoe installeer ik Aspose.Slides voor Java met Gradle?**  
+Voeg de afhankelijkheid toe zoals weergegeven in het installatiegedeelte en synchroniseer uw project met Gradle-bestanden.
 
-3. **In welke bestandsformaten kan ik de miniatuur opslaan?**
-   - Aspose.Slides ondersteunt het opslaan van afbeeldingen in verschillende formaten, zoals PNG, JPEG en BMP.
+**Kan ik miniaturen genereren voor meerdere vormen op een dia?**  
+Ja, herhaal de `getShapes()` verzameling om afbeeldingen voor elke vorm te maken.
 
-4. **Hoe ga ik om met dia's zonder vormen?**
-   - Controleer of een dia vormen bevat voordat u miniaturen gaat genereren.
+**In welke bestandsformaten kan ik de miniatuur opslaan?**  
+Aspose.Slides ondersteunt het opslaan van afbeeldingen in verschillende formaten, zoals PNG, JPEG en BMP.
 
-5. **Is het mogelijk om de kwaliteit van de gegenereerde miniatuur aan te passen?**
-   - Ja, u kunt afmetingen en compressie-instellingen opgeven in de `save()` methodeparameters.
+**Hoe ga ik om met dia's zonder vormen?**  
+Controleer of een dia vormen bevat voordat u miniaturen gaat genereren.
+
+**Is het mogelijk om de kwaliteit van de gegenereerde miniatuur aan te passen?**  
+Ja, u kunt afmetingen en compressie-instellingen opgeven in de `save()` methodeparameters.
 
 ## Bronnen
 - [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/)

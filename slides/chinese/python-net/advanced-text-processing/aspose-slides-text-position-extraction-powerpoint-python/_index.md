@@ -132,20 +132,20 @@ for paragraph in text_frame.paragraphs:
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 开始吧。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 开始吧。
 
-2. **什么是临时驾照？如何获得？**
-   - 临时许可证允许使用所有功能，且不受任何限制。申请方式： [Aspose购买页面](https://purchase。aspose.com/temporary-license/).
+**什么是临时驾照？如何获得？**  
+临时许可证允许使用所有功能，且不受任何限制。申请方式： [Aspose购买页面](https://purchase。aspose.com/temporary-license/).
 
-3. **我可以从多张幻灯片中提取坐标吗？**
-   - 是的，迭代 `presentation.slides` 单独处理每张幻灯片。
+**我可以从多张幻灯片中提取坐标吗？**  
+是的，迭代 `presentation.slides` 单独处理每张幻灯片。
 
-4. **如果我的文本形状索引不正确怎么办？**
-   - 仔细检查您的演示结构并相应地调整索引。
+**如果我的文本形状索引不正确怎么办？**  
+仔细检查您的演示结构并相应地调整索引。
 
-5. **使用 Aspose.Slides 提取坐标有什么限制吗？**
-   - 虽然功能强大，但请确保您拥有有效的许可证，以便在试用期之后获得全部功能。
+**使用 Aspose.Slides 提取坐标有什么限制吗？**  
+虽然功能强大，但请确保您拥有有效的许可证，以便在试用期之后获得全部功能。
 
 ## 资源
 

@@ -148,20 +148,20 @@ Rozważ zapoznanie się z innymi funkcjami biblioteki Aspose.Slides, aby jeszcze
 
 ## Sekcja FAQ
 
-1. **Czym są slajdy wzorcowe?**
-   - Slajdy wzorcowe pełnią funkcję szablonów definiujących projekt i układ używany w całej prezentacji programu PowerPoint.
+**Czym są slajdy wzorcowe?**  
+Slajdy wzorcowe pełnią funkcję szablonów definiujących projekt i układ używany w całej prezentacji programu PowerPoint.
 
-2. **Jak mogę ubiegać się o licencję na Aspose.Slides?**
-   - Wykonaj czynności opisane w sekcji „Konfigurowanie Aspose.Slides dla platformy .NET”, aby zastosować zakupiony plik licencji lub plik licencji próbnej.
+**Jak mogę ubiegać się o licencję na Aspose.Slides?**  
+Wykonaj czynności opisane w sekcji „Konfigurowanie Aspose.Slides dla platformy .NET”, aby zastosować zakupiony plik licencji lub plik licencji próbnej.
 
-3. **Czy ta optymalizacja może skrócić czas ładowania?**
-   - Tak, usunięcie nieużywanej zawartości zmniejsza rozmiar pliku i może skrócić czas ładowania prezentacji.
+**Czy ta optymalizacja może skrócić czas ładowania?**  
+Tak, usunięcie nieużywanej zawartości zmniejsza rozmiar pliku i może skrócić czas ładowania prezentacji.
 
-4. **Czy automatyczne usuwanie slajdów wzorcowych jest bezpieczne?**
-   - Aspose.Slides gwarantuje, że usuwane są tylko te slajdy wzorcowe, które nie są w ogóle używane, co gwarantuje integralność prezentacji.
+**Czy automatyczne usuwanie slajdów wzorcowych jest bezpieczne?**  
+Aspose.Slides gwarantuje, że usuwane są tylko te slajdy wzorcowe, które nie są w ogóle używane, co gwarantuje integralność prezentacji.
 
-5. **Jak radzić sobie z dużymi prezentacjami z wieloma slajdami?**
-   - Warto podzielić dłuższe prezentacje na mniejsze segmenty lub optymalizować je stopniowo, aby skutecznie zarządzać wykorzystaniem zasobów.
+**Jak radzić sobie z dużymi prezentacjami z wieloma slajdami?**  
+Warto podzielić dłuższe prezentacje na mniejsze segmenty lub optymalizować je stopniowo, aby skutecznie zarządzać wykorzystaniem zasobów.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -123,16 +123,21 @@ Seguindo este guia, você aprendeu a definir um fundo gradiente em slides do Pow
 Pronto para ir mais longe? Explore recursos adicionais e opções de personalização disponíveis com o Aspose.Slides.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?** 
-   Uma biblioteca que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint em aplicativos .NET.
-2. **Como instalo o Aspose.Slides?**
-   Instale via Gerenciador de Pacotes NuGet ou usando o .NET CLI, conforme mostrado acima.
-3. **Posso definir outros tipos de fundos além de gradientes?**
-   Sim, você pode usar cores sólidas, imagens e padrões.
-4. **Quais são os benefícios de usar um fundo gradiente?**
-   Gradientes adicionam profundidade e interesse visual aos slides, tornando-os mais envolventes.
-5. **Onde posso encontrar a documentação do Aspose.Slides?**
-   Visita [Documentação oficial da Aspose](https://reference.aspose.com/slides/net/) para guias detalhados e referências de API.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint em aplicativos .NET.
+
+**Como instalo o Aspose.Slides?**  
+Instale via Gerenciador de Pacotes NuGet ou usando o .NET CLI, conforme mostrado acima.
+
+**Posso definir outros tipos de fundos além de gradientes?**  
+Sim, você pode usar cores sólidas, imagens e padrões.
+
+**Quais são os benefícios de usar um fundo gradiente?**  
+Gradientes adicionam profundidade e interesse visual aos slides, tornando-os mais envolventes.
+
+**Onde posso encontrar a documentação do Aspose.Slides?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/slides/net/) para guias detalhados e referências de API.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

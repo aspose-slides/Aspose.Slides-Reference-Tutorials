@@ -132,16 +132,21 @@ Sie beherrschen nun das Entfernen von Folien anhand ihrer Referenz mit Aspose.Sl
 Bereit, Ihre Folienbearbeitung zu automatisieren? Probieren Sie es aus und erleben Sie den Unterschied!
 
 ## FAQ-Bereich
-1. **Wie bewältige ich Präsentationen mit vielen Folien effizient?**
-   - Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Speichernutzung, indem Sie Objekte umgehend entsorgen.
-2. **Kann Aspose.Slides verschiedene PowerPoint-Formate verarbeiten?**
-   - Ja, es unterstützt unter anderem die Formate PPT, PPTX und ODP.
-3. **Was soll ich tun, wenn ich auf Lizenzprobleme stoße?**
-   - Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass Sie die Lizenz in Ihrem Code ordnungsgemäß initialisiert haben.
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich auf einmal entfernen kann?**
-   - Keine explizite Begrenzung, aber bedenken Sie die Auswirkungen auf die Leistung bei sehr großen Präsentationen.
-5. **Wie behebe ich Fehler beim Entfernen von Folien?**
-   - Überprüfen Sie die Folienindizes und stellen Sie sicher, dass sie innerhalb gültiger Bereiche liegen. Bestätigen Sie, dass die Präsentation korrekt geladen wurde.
+
+**Wie bewältige ich Präsentationen mit vielen Folien effizient?**  
+Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Speichernutzung, indem Sie Objekte umgehend entsorgen.
+
+**Kann Aspose.Slides verschiedene PowerPoint-Formate verarbeiten?**  
+Ja, es unterstützt unter anderem die Formate PPT, PPTX und ODP.
+
+**Was soll ich tun, wenn ich auf Lizenzprobleme stoße?**  
+Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass Sie die Lizenz in Ihrem Code ordnungsgemäß initialisiert haben.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich auf einmal entfernen kann?**  
+Keine explizite Begrenzung, aber bedenken Sie die Auswirkungen auf die Leistung bei sehr großen Präsentationen.
+
+**Wie behebe ich Fehler beim Entfernen von Folien?**  
+Überprüfen Sie die Folienindizes und stellen Sie sicher, dass sie innerhalb gültiger Bereiche liegen. Bestätigen Sie, dass die Präsentation korrekt geladen wurde.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

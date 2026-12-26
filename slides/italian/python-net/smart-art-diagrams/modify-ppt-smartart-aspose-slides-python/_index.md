@@ -135,16 +135,20 @@ Prossimi passi:
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria per creare, modificare e convertire presentazioni a livello di programmazione utilizzando Python.
-2. **Come posso aggiornare più nodi SmartArt contemporaneamente?**
-   - Ripeti `all_nodes` e applicare modifiche all'interno di una struttura ciclica.
-3. **Posso usare Aspose.Slides gratuitamente?**
-   - È possibile iniziare con una prova gratuita e successivamente ottenere una licenza temporanea o completa, a seconda delle esigenze.
-4. **Quali sono i requisiti di sistema per utilizzare Aspose.Slides per Python?**
-   - Richiede Python 3.6+ e sistemi operativi compatibili (Windows, macOS, Linux).
-5. **Come posso gestire gli errori quando accedo a nodi SmartArt inesistenti?**
-   - Implementare la gestione delle eccezioni per gestire `IndexError` o eccezioni simili.
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria per creare, modificare e convertire presentazioni a livello di programmazione utilizzando Python.
+
+**Come posso aggiornare più nodi SmartArt contemporaneamente?**  
+Ripeti `all_nodes` e applicare modifiche all'interno di una struttura ciclica.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+È possibile iniziare con una prova gratuita e successivamente ottenere una licenza temporanea o completa, a seconda delle esigenze.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Slides per Python?**  
+Richiede Python 3.6+ e sistemi operativi compatibili (Windows, macOS, Linux).
+
+**Come posso gestire gli errori quando accedo a nodi SmartArt inesistenti?**  
+Implementare la gestione delle eccezioni per gestire `IndexError` o eccezioni simili.
 
 ## Risorse
 

@@ -132,16 +132,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarını özel CSS ile 
 Neden bugün sunumlarınızı dönüştürmeyi denemiyorsunuz?
 
 ## SSS Bölümü
-1. **Büyük sunumları dışa aktarırken performansı en iyi şekilde optimize etmenin yolu nedir?**
-   - CSS'yi optimize edin, bellek kullanımını etkin bir şekilde yönetin ve verimlilik için toplu işlemeyi göz önünde bulundurun.
-2. **Özel CSS'nin düzgün uygulanmamasıyla ilgili sorunları nasıl giderebilirim?**
-   - CSS dosyanızda sözdizimi hatalarını kontrol edin ve yolların doğru şekilde referanslandığından emin olun.
-3. **Her bir slayta farklı stiller uygulayabilir miyim?**
-   - Evet, belirli slayt stillerini ayarlayarak yönetin `CustomHeaderAndFontsController` Ayarlar.
-4. **Sunumları HTML yerine PDF olarak dışarı aktarmak mümkün müdür?**
-   - Kesinlikle! Aspose.Slides, PDF dahil olmak üzere çeşitli formatlara aktarımı destekler.
-5. **Aspose.Slides kullanarak ticari bir proje için lisanslamayı nasıl hallederim?**
-   - Ticari bir dağıtım planlıyorsanız tam lisans satın almayı düşünün veya genişletilmiş değerlendirme için geçici bir lisans talep edin.
+
+**Büyük sunumları dışa aktarırken performansı en iyi şekilde optimize etmenin yolu nedir?**  
+CSS'yi optimize edin, bellek kullanımını etkin bir şekilde yönetin ve verimlilik için toplu işlemeyi göz önünde bulundurun.
+
+**Özel CSS'nin düzgün uygulanmamasıyla ilgili sorunları nasıl giderebilirim?**  
+CSS dosyanızda sözdizimi hatalarını kontrol edin ve yolların doğru şekilde referanslandığından emin olun.
+
+**Her bir slayta farklı stiller uygulayabilir miyim?**  
+Evet, belirli slayt stillerini ayarlayarak yönetin `CustomHeaderAndFontsController` Ayarlar.
+
+**Sunumları HTML yerine PDF olarak dışarı aktarmak mümkün müdür?**  
+Kesinlikle! Aspose.Slides, PDF dahil olmak üzere çeşitli formatlara aktarımı destekler.
+
+**Aspose.Slides kullanarak ticari bir proje için lisanslamayı nasıl hallederim?**  
+Ticari bir dağıtım planlıyorsanız tam lisans satın almayı düşünün veya genişletilmiş değerlendirme için geçici bir lisans talep edin.
 
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

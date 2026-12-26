@@ -143,16 +143,21 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides
 **Panggilan untuk bertindak**Terapkan teknik ini dalam proyek Anda berikutnya dan rasakan kekuatan otomatisasi!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**
-   - Instal menggunakan salah satu metode yang diuraikan di atas, dan unduh lisensi uji coba gratis untuk menjelajahi fitur-fiturnya.
-2. **Dapatkah saya menggunakan pendekatan ini untuk presentasi besar?**
-   - Ya, tetapi pertimbangkan pengoptimalan kinerja seperti manajemen sumber daya yang efisien dan pemrosesan batch.
-3. **Bagaimana jika jalur direktori saya salah?**
-   - Pastikan Anda `dataDir` variabel menunjuk ke lokasi yang ada atau dapat diakses pada sistem Anda.
-4. **Bagaimana saya dapat menyesuaikan slide lebih lanjut menggunakan Aspose.Slides?**
-   - Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk fitur lebih lanjut dan pilihan penyesuaian.
-5. **Apa saja masalah umum saat menyimpan presentasi?**
-   - Periksa izin file, pastikan jalur diformat dengan benar, dan tangani pengecualian apa pun yang muncul selama operasi file.
+
+**Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**  
+Instal menggunakan salah satu metode yang diuraikan di atas, dan unduh lisensi uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Dapatkah saya menggunakan pendekatan ini untuk presentasi besar?**  
+Ya, tetapi pertimbangkan pengoptimalan kinerja seperti manajemen sumber daya yang efisien dan pemrosesan batch.
+
+**Bagaimana jika jalur direktori saya salah?**  
+Pastikan Anda `dataDir` variabel menunjuk ke lokasi yang ada atau dapat diakses pada sistem Anda.
+
+**Bagaimana saya dapat menyesuaikan slide lebih lanjut menggunakan Aspose.Slides?**  
+Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk fitur lebih lanjut dan pilihan penyesuaian.
+
+**Apa saja masalah umum saat menyimpan presentasi?**  
+Periksa izin file, pastikan jalur diformat dengan benar, dan tangani pengecualian apa pun yang muncul selama operasi file.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

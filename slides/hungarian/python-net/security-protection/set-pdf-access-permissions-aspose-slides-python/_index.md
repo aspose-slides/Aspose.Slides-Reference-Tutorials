@@ -146,16 +146,20 @@ Készen állsz arra, hogy ezeket a technikákat alkalmazd a projektjeidben? Pró
 
 ## GYIK szekció
 
-1. **Hogyan állíthatok be különböző hozzáférési szinteket a PDF-jeimhez?**
-   - Testreszabhatja a `PdfAccessPermissions` bitmaszk bizonyos engedélyek, például tartalommásolás vagy megjegyzések módosítása belefoglalásához vagy kizárásához.
-2. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzió érhető el, de hosszabb használathoz licenc szükséges.
-3. **Ezeket a beállításokat Word dokumentumokra is alkalmazhatom?**
-   - Igen, az Aspose más dokumentumtípusokhoz, például a .NET-hez és a Java-hoz is biztosít könyvtárakat.
-4. **Milyen korlátozások vonatkoznak a PDF hozzáférési engedélyekre?**
-   - A jogosultságokat a hozzáértő felhasználók bizonyos eszközökkel felülírhatják; ezek nem helyettesíthetik az erős titkosítást a nagyon érzékeny adatok esetében.
-5. **Hogyan javíthatom ki a PDF mentése közben fellépő hibákat?**
-   - Ellenőrizd a licencbeállításaidat, győződj meg róla, hogy minden elérési út és fájlnév helyes, és hogy az Aspose.Slides megfelelő verzióját használod.
+**Hogyan állíthatok be különböző hozzáférési szinteket a PDF-jeimhez?**  
+Testreszabhatja a `PdfAccessPermissions` bitmaszk bizonyos engedélyek, például tartalommásolás vagy megjegyzések módosítása belefoglalásához vagy kizárásához.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzió érhető el, de hosszabb használathoz licenc szükséges.
+
+**Ezeket a beállításokat Word dokumentumokra is alkalmazhatom?**  
+Igen, az Aspose más dokumentumtípusokhoz, például a .NET-hez és a Java-hoz is biztosít könyvtárakat.
+
+**Milyen korlátozások vonatkoznak a PDF hozzáférési engedélyekre?**  
+A jogosultságokat a hozzáértő felhasználók bizonyos eszközökkel felülírhatják; ezek nem helyettesíthetik az erős titkosítást a nagyon érzékeny adatok esetében.
+
+**Hogyan javíthatom ki a PDF mentése közben fellépő hibákat?**  
+Ellenőrizd a licencbeállításaidat, győződj meg róla, hogy minden elérési út és fájlnév helyes, és hogy az Aspose.Slides megfelelő verzióját használod.
 
 ## Erőforrás
 - **Dokumentáció**Részletesebb információkért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

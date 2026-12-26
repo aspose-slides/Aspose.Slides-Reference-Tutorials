@@ -134,17 +134,20 @@ Siap untuk mencobanya? Mulailah mengonversi presentasi Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka untuk mengelola dan memanipulasi presentasi PowerPoint secara terprogram dalam Python, termasuk mengekspornya sebagai gambar seperti TIFF.
-   
-2. **Bisakah saya mengonversi beberapa slide sekaligus?**
-   - Ya, keseluruhan presentasi dapat disimpan sebagai satu file TIFF yang berisi semua slide.
-3. **Apa saja format piksel umum yang tersedia di TiffOptions?**
-   - Pilihan umum meliputi: `FORMAT_8BPP_INDEXED` untuk warna terindeks dan kedalaman bit yang lebih tinggi seperti 24 atau 32 bit per piksel untuk gambar berwarna sebenarnya.
-4. **Bagaimana cara menangani kesalahan selama konversi?**
-   - Gunakan blok try-except untuk menangkap pengecualian, yang memungkinkan Anda mencatat kesalahan atau mengambil tindakan perbaikan tanpa membuat aplikasi Anda mogok.
-5. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Versi uji coba tersedia dengan fungsionalitas terbatas. Untuk akses penuh, pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara untuk tujuan evaluasi.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka untuk mengelola dan memanipulasi presentasi PowerPoint secara terprogram dalam Python, termasuk mengekspornya sebagai gambar seperti TIFF.
+
+**Bisakah saya mengonversi beberapa slide sekaligus?**  
+Ya, keseluruhan presentasi dapat disimpan sebagai satu file TIFF yang berisi semua slide.
+
+**Apa saja format piksel umum yang tersedia di TiffOptions?**  
+Pilihan umum meliputi: `FORMAT_8BPP_INDEXED` untuk warna terindeks dan kedalaman bit yang lebih tinggi seperti 24 atau 32 bit per piksel untuk gambar berwarna sebenarnya.
+
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Gunakan blok try-except untuk menangkap pengecualian, yang memungkinkan Anda mencatat kesalahan atau mengambil tindakan perbaikan tanpa membuat aplikasi Anda mogok.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Versi uji coba tersedia dengan fungsionalitas terbatas. Untuk akses penuh, pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara untuk tujuan evaluasi.
 
 ## Sumber daya
 

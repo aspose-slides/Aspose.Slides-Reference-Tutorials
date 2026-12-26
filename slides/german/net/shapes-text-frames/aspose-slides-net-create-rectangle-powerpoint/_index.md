@@ -171,20 +171,20 @@ Probieren Sie diese Techniken in Ihrem nächsten Projekt aus und sehen Sie, welc
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu erstellen, zu ändern und zu bearbeiten.
+**Was ist Aspose.Slides für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu erstellen, zu ändern und zu bearbeiten.
 
-2. **Wie installiere ich Aspose.Slides für .NET?**
-   - Installieren Sie es über die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche, wie im Setup-Abschnitt gezeigt.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Installieren Sie es über die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche, wie im Setup-Abschnitt gezeigt.
 
-3. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer kostenlosen Testversion oder einer temporären Lizenz für den vollständigen Funktionszugriff.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer kostenlosen Testversion oder einer temporären Lizenz für den vollständigen Funktionszugriff.
 
-4. **Wie speichere ich eine Präsentation programmgesteuert?**
-   - Verwenden Sie die `Save` Methode auf Ihrem `Presentation` Objekt, das den Dateipfad und das Format angibt (z. B. SaveFormat.Pptx).
+**Wie speichere ich eine Präsentation programmgesteuert?**  
+Verwenden Sie die `Save` Methode auf Ihrem `Presentation` Objekt, das den Dateipfad und das Format angibt (z. B. SaveFormat.Pptx).
 
-5. **Was passiert, wenn mein Verzeichnis beim Speichern einer Datei nicht vorhanden ist?**
-   - Implementieren Sie Verzeichnisprüfungen wie in diesem Lernprogramm gezeigt, um bei Bedarf Verzeichnisse zu erstellen.
+**Was passiert, wenn mein Verzeichnis beim Speichern einer Datei nicht vorhanden ist?**  
+Implementieren Sie Verzeichnisprüfungen wie in diesem Lernprogramm gezeigt, um bei Bedarf Verzeichnisse zu erstellen.
 
 ## Ressourcen
 

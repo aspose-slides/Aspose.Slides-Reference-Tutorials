@@ -148,20 +148,20 @@ Klaar om het uit te proberen? Implementeer deze stappen in je volgende project e
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?** 
-   Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken met behulp van Python.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken met behulp van Python.
 
-2. **Kan ik deze code alleen voor bestaande dia's gebruiken?**
-   Ja, wijzig de `pres.slides[0]` regel om een andere dia-index of naam te selecteren.
+**Kan ik deze code alleen voor bestaande dia's gebruiken?**  
+Ja, wijzig de `pres.slides[0]` regel om een andere dia-index of naam te selecteren.
 
-3. **Hoe pas ik de stijl van tekstvakken aan?**
-   Gebruik extra Aspose.Slides-eigenschappen en -methoden om het lettertype, de kleur en andere opmaakopties aan te passen.
+**Hoe pas ik de stijl van tekstvakken aan?**  
+Gebruik extra Aspose.Slides-eigenschappen en -methoden om het lettertype, de kleur en andere opmaakopties aan te passen.
 
-4. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   U moet het verlengen via het aankoopportaal van Aspose, of de proefversie blijven gebruiken met beperkingen.
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+U moet het verlengen via het aankoopportaal van Aspose, of de proefversie blijven gebruiken met beperkingen.
 
-5. **Zijn er alternatieven voor Aspose.Slides voor Python?**
-   Andere bibliotheken zoals `python-pptx` bieden vergelijkbare functionaliteiten, maar ondersteunen mogelijk niet alle functies die Aspose.Slides biedt.
+**Zijn er alternatieven voor Aspose.Slides voor Python?**  
+Andere bibliotheken zoals `python-pptx` bieden vergelijkbare functionaliteiten, maar ondersteunen mogelijk niet alle functies die Aspose.Slides biedt.
 
 ## Bronnen
 

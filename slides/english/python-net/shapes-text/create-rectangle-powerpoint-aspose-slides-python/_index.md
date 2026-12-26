@@ -100,16 +100,22 @@ You've learned how to create a simple rectangle in PowerPoint using Aspose.Slide
 Consider diving deeper into the Aspose.Slides documentation, where you'll find advanced features like adding text to shapes, applying styles, or even converting slides into images.
 **Call-to-Action**: Experiment with this script by modifying shape properties and see what creative presentations you can craft!
 ## FAQ Section
-1. **How do I add multiple shapes in one slide?**
-   - Use the `add_auto_shape` method multiple times for different types of shapes or positions.
-2. **Can I use Aspose.Slides to edit existing PPT files?**
-   - Yes, load an existing file by passing its path to the `Presentation` constructor.
-3. **What are some other shape types available in Aspose.Slides?**
-   - Besides rectangles, you can create ellipses, lines, and more using similar methods.
-4. **How do I change a rectangle's fill color?**
-   - After creating a shape, access its `fill_format` property to set colors.
-5. **Is there a way to automate PowerPoint presentations entirely with Aspose.Slides Python?**
-   - Yes, you can programmatically handle almost every aspect of slide creation and manipulation.
+
+**How do I add multiple shapes in one slide?**  
+Use the `add_auto_shape` method multiple times for different types of shapes or positions.
+
+**Can I use Aspose.Slides to edit existing PPT files?**  
+Yes, load an existing file by passing its path to the `Presentation` constructor.
+
+**What are some other shape types available in Aspose.Slides?**  
+Besides rectangles, you can create ellipses, lines, and more using similar methods.
+
+**How do I change a rectangle's fill color?**  
+After creating a shape, access its `fill_format` property to set colors.
+
+**Is there a way to automate PowerPoint presentations entirely with Aspose.Slides Python?**  
+Yes, you can programmatically handle almost every aspect of slide creation and manipulation.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/python-net/)

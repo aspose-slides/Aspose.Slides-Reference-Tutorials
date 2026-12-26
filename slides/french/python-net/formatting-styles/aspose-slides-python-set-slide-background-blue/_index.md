@@ -136,20 +136,20 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint par programmation.
 
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour ajouter la bibliothèque à votre projet.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour ajouter la bibliothèque à votre projet.
 
-3. **Puis-je définir des arrière-plans autres que des couleurs unies ?**
-   - Oui, vous pouvez utiliser des dégradés ou des images en ajustant le type de remplissage et les propriétés.
+**Puis-je définir des arrière-plans autres que des couleurs unies ?**  
+Oui, vous pouvez utiliser des dégradés ou des images en ajustant le type de remplissage et les propriétés.
 
-4. **Comment obtenir une licence pour Aspose.Slides ?**
-   - Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/) à des fins d'évaluation.
+**Comment obtenir une licence pour Aspose.Slides ?**  
+Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/) à des fins d'évaluation.
 
-5. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**
-   - Les problèmes courants incluent des paramètres de chemin incorrects ou des dépendances manquantes, résolus en vérifiant la configuration de votre environnement et en vous assurant que tous les modules requis sont installés.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**  
+Les problèmes courants incluent des paramètres de chemin incorrects ou des dépendances manquantes, résolus en vérifiant la configuration de votre environnement et en vous assurant que tous les modules requis sont installés.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

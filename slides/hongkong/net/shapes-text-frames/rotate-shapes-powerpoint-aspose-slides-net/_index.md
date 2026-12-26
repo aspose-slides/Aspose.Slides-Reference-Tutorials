@@ -134,20 +134,20 @@ pres.Save(dataDir + "RectShpRot_out.pptx");
 
 ## 常見問題部分
 
-1. **我可以旋轉矩形以外的形狀嗎？**
-   是的，將相同的旋轉邏輯套用於 Aspose.Slides 支援的任何自動形狀。
+**我可以旋轉矩形以外的形狀嗎？**  
+是的，將相同的旋轉邏輯套用於 Aspose.Slides 支援的任何自動形狀。
 
-2. **如果我的簡報文件無法正確保存怎麼辦？**
-   確保您的 `dataDir` 路徑正確且可訪問。
+**如果我的簡報文件無法正確保存怎麼辦？**  
+確保您的 `dataDir` 路徑正確且可訪問。
 
-3. **如何將形狀旋轉到任何角度？**
-   設定 `Rotation` 屬性可設定為任意所需的度值。
+**如何將形狀旋轉到任何角度？**  
+設定 `Rotation` 屬性可設定為任意所需的度值。
 
-4. **Aspose.Slides for .NET 適合大型示範嗎？**
-   是的，但請考慮前面提到的效能最佳化技術。
+**Aspose.Slides for .NET 適合大型示範嗎？**  
+是的，但請考慮前面提到的效能最佳化技術。
 
-5. **Aspose.Slides 有哪些替代品？**
-   OpenXML SDK 或 Microsoft Interop 等程式庫也可以使用不同的方法和設定來操作 PowerPoint 文件。
+**Aspose.Slides 有哪些替代品？**  
+OpenXML SDK 或 Microsoft Interop 等程式庫也可以使用不同的方法和設定來操作 PowerPoint 文件。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

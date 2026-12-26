@@ -167,20 +167,20 @@ In diesem Tutorial haben wir die Grundlagen der Einrichtung von Aspose.Slides f�
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Java?**
-   - Folgen Sie der Einrichtungsanleitung mit Maven, Gradle oder den direkten Downloadoptionen, wie zuvor beschrieben.
-   
-2. **Kann Aspose.Slides vorhandene Präsentationen manipulieren?**
-   - Absolut! Es unterstützt das Lesen und Ändern von Inhalten in vorhandenen PPT/PPTX-Dateien.
+**Wie installiere ich Aspose.Slides für Java?**  
+Folgen Sie der Einrichtungsanleitung mit Maven, Gradle oder den direkten Downloadoptionen, wie zuvor beschrieben.
 
-3. **Welche häufigen Probleme treten beim Start mit Aspose.Slides auf?**
-   - Stellen Sie sicher, dass die Abhängigkeiten richtig konfiguriert sind. Überprüfen Sie die Lizenzanforderungen, wenn Sie auf Einschränkungen stoßen.
+**Kann Aspose.Slides vorhandene Präsentationen manipulieren?**  
+Absolut! Es unterstützt das Lesen und Ändern von Inhalten in vorhandenen PPT/PPTX-Dateien.
 
-4. **Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**
-   - Befolgen Sie die Richtlinien und Best Practices zur Ressourcennutzung, die im Abschnitt „Überlegungen zur Leistung“ aufgeführt sind.
-   
-5. **Welche Integrationen können meine Nutzung von Aspose.Slides verbessern?**
-   - Integrieren Sie es in Datenbanksysteme zur dynamischen Inhaltsgenerierung oder in Projektmanagement-Tools zur automatisierten Berichtsverbreitung.
+**Welche häufigen Probleme treten beim Start mit Aspose.Slides auf?**  
+Stellen Sie sicher, dass die Abhängigkeiten richtig konfiguriert sind. Überprüfen Sie die Lizenzanforderungen, wenn Sie auf Einschränkungen stoßen.
+
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**  
+Befolgen Sie die Richtlinien und Best Practices zur Ressourcennutzung, die im Abschnitt „Überlegungen zur Leistung“ aufgeführt sind.
+
+**Welche Integrationen können meine Nutzung von Aspose.Slides verbessern?**  
+Integrieren Sie es in Datenbanksysteme zur dynamischen Inhaltsgenerierung oder in Projektmanagement-Tools zur automatisierten Berichtsverbreitung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

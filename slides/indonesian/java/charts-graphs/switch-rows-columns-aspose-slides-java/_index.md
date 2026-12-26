@@ -143,20 +143,21 @@ Mengganti baris dan kolom dalam grafik dengan **Aspose.Slides untuk Java** adala
 Jelajahi lebih banyak fitur Aspose.Slides, seperti menambahkan animasi atau menyesuaikan gaya bagan, untuk lebih menyempurnakan presentasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk memintanya.
-   
-2. **Bisakah metode ini digunakan dengan jenis grafik lainnya?**
-   - Ya, Anda dapat menerapkan logika serupa ke jenis bagan lain yang didukung oleh Aspose.Slides.
 
-3. **Bagaimana jika sumber data saya bukan berkas PowerPoint?**
-   - Anda dapat terlebih dahulu membuat atau mengimpor data Anda ke dalam format presentasi sebelum menerapkan metode ini.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk memintanya.
 
-4. **Apakah ada dukungan untuk versi Java yang lebih lama dari JDK 16?**
-   - Periksa [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk detail kompatibilitas.
+**Bisakah metode ini digunakan dengan jenis grafik lainnya?**  
+Ya, Anda dapat menerapkan logika serupa ke jenis bagan lain yang didukung oleh Aspose.Slides.
 
-5. **Bagaimana cara memecahkan masalah dengan Aspose.Slides?**
-   - Konsultasikan dengan [forum dukungan](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi resmi untuk panduan.
+**Bagaimana jika sumber data saya bukan berkas PowerPoint?**  
+Anda dapat terlebih dahulu membuat atau mengimpor data Anda ke dalam format presentasi sebelum menerapkan metode ini.
+
+**Apakah ada dukungan untuk versi Java yang lebih lama dari JDK 16?**  
+Periksa [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk detail kompatibilitas.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.Slides?**  
+Konsultasikan dengan [forum dukungan](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi resmi untuk panduan.
 
 ## Sumber daya
 - Dokumentasi: [Referensi API Java Aspose.Slides](https://reference.aspose.com/slides/java/)

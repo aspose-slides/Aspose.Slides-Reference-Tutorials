@@ -152,16 +152,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengintegrasikan gamba
 **Langkah Berikutnya:** Bereksperimenlah dengan berbagai desain SVG, jelajahi transisi slide, atau pelajari lebih dalam dokumentasi API Aspose untuk teknik tingkat lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani file SVG berukuran besar?**
-   - Optimalkan konten SVG dengan menghapus metadata yang tidak diperlukan sebelum menyematkannya.
-2. **Bisakah saya menambahkan beberapa gambar SVG ke satu slide?**
-   - Ya, buat terpisah `ISvgImage` Objek dan penggunaan `addPictureFrame` untuk masing-masingnya.
-3. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan Anda memiliki jalur file dan izin yang benar, dan periksa pengecualian selama proses penyimpanan.
-4. **Apakah ada batasan pada SVG dalam file PPTX?**
-   - Meskipun Aspose.Slides mendukung banyak fitur SVG, beberapa animasi kompleks mungkin tidak ditampilkan seperti yang diharapkan.
-5. **Bagaimana saya bisa mendapatkan lisensi untuk fungsionalitas penuh?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) atau meminta lisensi sementara untuk menguji kemampuan penuh.
+
+**Bagaimana cara menangani file SVG berukuran besar?**  
+Optimalkan konten SVG dengan menghapus metadata yang tidak diperlukan sebelum menyematkannya.
+
+**Bisakah saya menambahkan beberapa gambar SVG ke satu slide?**  
+Ya, buat terpisah `ISvgImage` Objek dan penggunaan `addPictureFrame` untuk masing-masingnya.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan Anda memiliki jalur file dan izin yang benar, dan periksa pengecualian selama proses penyimpanan.
+
+**Apakah ada batasan pada SVG dalam file PPTX?**  
+Meskipun Aspose.Slides mendukung banyak fitur SVG, beberapa animasi kompleks mungkin tidak ditampilkan seperti yang diharapkan.
+
+**Bagaimana saya bisa mendapatkan lisensi untuk fungsionalitas penuh?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) atau meminta lisensi sementara untuk menguji kemampuan penuh.
 
 ## Sumber daya
 - Dokumentasi: [Referensi API Java Aspose.Slides](https://reference.aspose.com/slides/java/)

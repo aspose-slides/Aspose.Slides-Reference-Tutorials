@@ -230,8 +230,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 ## FAQ 섹션
 
-1. **Aspose.Slides Python을 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 빠르게 환경을 설정하세요.
+**Aspose.Slides Python을 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 빠르게 환경을 설정하세요.
 
-2. **도형 내의 텍스트를 서식할 수 있나요?**
-   - 네, 다양한 모양의 텍스트를 추가하고 스타일을 지정하여 중요한 사항을 강조할 수 있습니다.
+**도형 내의 텍스트를 서식할 수 있나요?**  
+네, 다양한 모양의 텍스트를 추가하고 스타일을 지정하여 중요한 사항을 강조할 수 있습니다.

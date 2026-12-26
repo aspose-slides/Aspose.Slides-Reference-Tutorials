@@ -160,9 +160,12 @@ Aspose.Slides를 통합하면 이러한 프로세스가 간소화되어 전문�
 다음 단계로는 다른 도형 유형을 살펴보거나 프레젠테이션 생성 기능을 기존 애플리케이션에 통합하는 것이 포함될 수 있습니다. 다음 프로젝트에서 이러한 기술을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   .NET용 Aspose.Slides는 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
-2. **.NET용 Aspose.Slides를 어떻게 설치하나요?**
-   설치 섹션에 설명된 대로 NuGet, 패키지 관리자 콘솔 또는 .NET CLI를 통해 설치합니다.
-3. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   네, Aspose는 Java, C++ 등에 대한 유사한 라이브러리를 제공합니다.
+
+**Aspose.Slides for .NET이란 무엇인가요?**  
+.NET용 Aspose.Slides는 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
+
+**.NET용 Aspose.Slides를 어떻게 설치하나요?**  
+설치 섹션에 설명된 대로 NuGet, 패키지 관리자 콘솔 또는 .NET CLI를 통해 설치합니다.
+
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 Java, C++ 등에 대한 유사한 라이브러리를 제공합니다.

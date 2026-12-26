@@ -164,16 +164,20 @@ Bây giờ bạn đã biết cách trích xuất các tệp nhúng từ bản tr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể trích xuất nhiều loại tệp từ một bản trình bày PowerPoint không?**
-   - Có, Aspose.Slides hỗ trợ trích xuất nhiều loại tệp khác nhau được lưu trữ dưới dạng đối tượng OLE.
-2. **Tôi phải làm gì nếu gặp lỗi khi giải nén tệp?**
-   - Kiểm tra thông báo lỗi để tìm manh mối và đảm bảo đường dẫn và quyền của bạn được thiết lập chính xác.
-3. **Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý nhiều slide theo từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
-4. **Có giới hạn số lượng đối tượng OLE mà tôi có thể trích xuất không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo độ phức tạp của trình bày và tài nguyên hệ thống.
-5. **Phương pháp này có thể tích hợp với các hệ thống khác không?**
-   - Có, bạn có thể tự động trích xuất tệp như một phần của quy trình làm việc lớn hơn liên quan đến cơ sở dữ liệu hoặc giải pháp lưu trữ đám mây.
+**Tôi có thể trích xuất nhiều loại tệp từ một bản trình bày PowerPoint không?**  
+Có, Aspose.Slides hỗ trợ trích xuất nhiều loại tệp khác nhau được lưu trữ dưới dạng đối tượng OLE.
+
+**Tôi phải làm gì nếu gặp lỗi khi giải nén tệp?**  
+Kiểm tra thông báo lỗi để tìm manh mối và đảm bảo đường dẫn và quyền của bạn được thiết lập chính xác.
+
+**Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý nhiều slide theo từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Có giới hạn số lượng đối tượng OLE mà tôi có thể trích xuất không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo độ phức tạp của trình bày và tài nguyên hệ thống.
+
+**Phương pháp này có thể tích hợp với các hệ thống khác không?**  
+Có, bạn có thể tự động trích xuất tệp như một phần của quy trình làm việc lớn hơn liên quan đến cơ sở dữ liệu hoặc giải pháp lưu trữ đám mây.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

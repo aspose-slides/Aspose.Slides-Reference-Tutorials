@@ -127,20 +127,20 @@ Untuk lebih meningkatkan pengetahuan Anda, jelajahi situs resmi [Dokumentasi Asp
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**
-   - Gunakan teknik yang menghemat memori, seperti menjumlahkan file dan membuang objek dengan segera.
+**Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**  
+Gunakan teknik yang menghemat memori, seperti menjumlahkan file dan membuang objek dengan segera.
 
-2. **Bisakah saya menyimpan presentasi dalam format selain XPS menggunakan Aspose.Slides Java?**
-   - Ya, Aspose.Slides mendukung berbagai format keluaran termasuk PDF, gambar, dan banyak lagi.
+**Bisakah saya menyimpan presentasi dalam format selain XPS menggunakan Aspose.Slides Java?**  
+Ya, Aspose.Slides mendukung berbagai format keluaran termasuk PDF, gambar, dan banyak lagi.
 
-3. **Bagaimana jika saya mengalami kesalahan saat memuat presentasi?**
-   - Pastikan jalur berkas sudah benar dan periksa izin yang memadai untuk mengakses berkas.
+**Bagaimana jika saya mengalami kesalahan saat memuat presentasi?**  
+Pastikan jalur berkas sudah benar dan periksa izin yang memadai untuk mengakses berkas.
 
-4. **Apakah ada cara untuk memodifikasi slide sebelum mengonversinya?**
-   - Tentu saja! Anda dapat mengedit presentasi menggunakan berbagai metode Aspose.Slides.
+**Apakah ada cara untuk memodifikasi slide sebelum mengonversinya?**  
+Tentu saja! Anda dapat mengedit presentasi menggunakan berbagai metode Aspose.Slides.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk akses fitur lengkap?**
-   - Minta melalui [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/).
+**Bagaimana cara memperoleh lisensi sementara untuk akses fitur lengkap?**  
+Minta melalui [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

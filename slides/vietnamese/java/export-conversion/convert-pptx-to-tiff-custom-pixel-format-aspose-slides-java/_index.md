@@ -156,11 +156,15 @@ Bạn đã học cách chuyển đổi bản trình bày PPTX thành hình ảnh
 Sẵn sàng triển khai các giải pháp này? Hãy thử chuyển đổi một số bài thuyết trình của bạn ngay hôm nay bằng các bước nêu trên và trải nghiệm sức mạnh của Aspose.Slides for Java ngay nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để chọn đúng định dạng pixel cho chuyển đổi TIFF của tôi?**
-   - Hãy cân nhắc nhu cầu của bạn về chất lượng hình ảnh và kích thước tệp. `Format8bppIndexed` là một điểm khởi đầu tốt.
-2. **Tôi có thể chuyển đổi bài thuyết trình sang các định dạng khác bằng Aspose.Slides không?**
-   - Có, bạn có thể chuyển đổi sang nhiều định dạng khác nhau như PDF, PNG, JPEG, v.v.
-3. **Nếu tệp TIFF đã chuyển đổi của tôi quá lớn thì sao?**
-   - Điều chỉnh định dạng pixel hoặc cài đặt độ phân giải trong `TiffOptions` dành cho các tệp có kích thước nhỏ hơn.
-4. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ một cách hiệu quả.
+
+**Làm thế nào để chọn đúng định dạng pixel cho chuyển đổi TIFF của tôi?**  
+Hãy cân nhắc nhu cầu của bạn về chất lượng hình ảnh và kích thước tệp. `Format8bppIndexed` là một điểm khởi đầu tốt.
+
+**Tôi có thể chuyển đổi bài thuyết trình sang các định dạng khác bằng Aspose.Slides không?**  
+Có, bạn có thể chuyển đổi sang nhiều định dạng khác nhau như PDF, PNG, JPEG, v.v.
+
+**Nếu tệp TIFF đã chuyển đổi của tôi quá lớn thì sao?**  
+Điều chỉnh định dạng pixel hoặc cài đặt độ phân giải trong `TiffOptions` dành cho các tệp có kích thước nhỏ hơn.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch để quản lý ngoại lệ một cách hiệu quả.

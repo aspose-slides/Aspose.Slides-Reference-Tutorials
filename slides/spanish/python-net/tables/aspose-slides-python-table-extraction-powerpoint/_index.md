@@ -128,20 +128,21 @@ estas alturas, ya deberías tener un conocimiento sólido de cómo usar Aspose.S
 ¡Pruebe implementar estas técnicas en su próximo proyecto y descubra nuevas posibilidades con la automatización de PowerPoint!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de manejar presentaciones grandes?**
-   - Cargue únicamente las diapositivas necesarias y utilice métodos de procesamiento de datos eficientes.
 
-2. **¿Puedo recuperar valores de varias tablas en una presentación?**
-   - Sí, recorra cada diapositiva y sus formas para acceder a múltiples tablas.
+**¿Cuál es la mejor manera de manejar presentaciones grandes?**  
+Cargue únicamente las diapositivas necesarias y utilice métodos de procesamiento de datos eficientes.
 
-3. **¿Cómo puedo asegurarme de que la forma de mi tabla esté correctamente identificada?**
-   - Utilice el `shape.type` atributo para verificar si es una tabla antes de acceder al formato.
+**¿Puedo recuperar valores de varias tablas en una presentación?**  
+Sí, recorra cada diapositiva y sus formas para acceder a múltiples tablas.
 
-4. **¿Qué debo hacer si encuentro errores al recuperar valores de formato?**
-   - Verifique la ruta de la presentación y verifique la presencia de tablas en sus diapositivas.
+**¿Cómo puedo asegurarme de que la forma de mi tabla esté correctamente identificada?**  
+Utilice el `shape.type` atributo para verificar si es una tabla antes de acceder al formato.
 
-5. **¿Existe un límite en la cantidad de tablas que puedo procesar a la vez?**
-   - El límite generalmente está determinado por los recursos del sistema disponibles, por lo que debe optimizarse en consecuencia.
+**¿Qué debo hacer si encuentro errores al recuperar valores de formato?**  
+Verifique la ruta de la presentación y verifique la presencia de tablas en sus diapositivas.
+
+**¿Existe un límite en la cantidad de tablas que puedo procesar a la vez?**  
+El límite generalmente está determinado por los recursos del sistema disponibles, por lo que debe optimizarse en consecuencia.
 
 ## Recursos
 - [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

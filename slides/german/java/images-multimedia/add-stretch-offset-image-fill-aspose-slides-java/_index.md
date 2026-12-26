@@ -148,16 +148,21 @@ Um die Möglichkeiten weiter zu erkunden, können Sie mit anderen Aspose.Slides-
 - Entdecken Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für erweiterte Funktionen.
 
 ## FAQ-Bereich
-1. **Wie wende ich einen Streckungsversatz auf mehrere Folien an?**
-   - Gehen Sie die Foliensammlung durch und wiederholen Sie den Vorgang für jede Folie.
-2. **Kann ich diese Funktion mit anderen Bildformaten verwenden?**
-   - Ja, Aspose.Slides unterstützt verschiedene Bildformate wie PNG, JPEG und BMP.
-3. **Was passiert, wenn meine Präsentation während der Verarbeitung abstürzt?**
-   - Sorgen Sie für ausreichend Speicherzuweisung und überprüfen Sie die Dateipfade auf Fehler.
-4. **Wie aktualisiere ich eine vorhandene Folie mit einer neuen Bildfüllung?**
-   - Greifen Sie auf die gewünschte Folie zu und ersetzen Sie deren aktuellen Bilderrahmen mit `addPictureFrame`.
-5. **Gibt es eine Begrenzung für die Anzahl der Bilder, die ich hinzufügen kann?**
-   - Die Leistung kann je nach Systemressourcen variieren, aber Aspose.Slides verarbeitet große Präsentationen effizient.
+
+**Wie wende ich einen Streckungsversatz auf mehrere Folien an?**  
+Gehen Sie die Foliensammlung durch und wiederholen Sie den Vorgang für jede Folie.
+
+**Kann ich diese Funktion mit anderen Bildformaten verwenden?**  
+Ja, Aspose.Slides unterstützt verschiedene Bildformate wie PNG, JPEG und BMP.
+
+**Was passiert, wenn meine Präsentation während der Verarbeitung abstürzt?**  
+Sorgen Sie für ausreichend Speicherzuweisung und überprüfen Sie die Dateipfade auf Fehler.
+
+**Wie aktualisiere ich eine vorhandene Folie mit einer neuen Bildfüllung?**  
+Greifen Sie auf die gewünschte Folie zu und ersetzen Sie deren aktuellen Bilderrahmen mit `addPictureFrame`.
+
+**Gibt es eine Begrenzung für die Anzahl der Bilder, die ich hinzufügen kann?**  
+Die Leistung kann je nach Systemressourcen variieren, aber Aspose.Slides verarbeitet große Präsentationen effizient.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

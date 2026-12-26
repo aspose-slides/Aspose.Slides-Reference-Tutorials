@@ -142,16 +142,21 @@ Következő lépésként fedezze fel az Aspose.Slides által kínált további f
 ## GYIK szekció
 
 Íme néhány gyakori kérdés, amelyek további útmutatást nyújthatnak:
-1. **Hogyan konvertálhatok egyszerre több PPT fájlt?**
-   - Használjon ciklusstruktúrát a fájlok egy könyvtárán való végighaladáshoz, és mindegyikre alkalmazza a konverziós folyamatot.
-2. **Be tudom állítani a TIFF kimeneti minőségét?**
-   - Igen, további beállításokat is megtekinthet itt: `Export` módszerek a képminőség és a felbontás finomhangolására.
-3. **Az Aspose.Slides kompatibilis a .NET Framework régebbi verzióival?**
-   - konkrét keretrendszer-támogatási részletekért tekintse meg az Aspose webhelyén található kompatibilitási mátrixot.
-4. **Mi van, ha licencelési problémákba ütközöm fejlesztés közben?**
-   - Győződjön meg arról, hogy a próba- vagy ideiglenes licencét helyesen alkalmazza a projektjében, és konzultáljon [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért.
-5. **Hogyan konvertálhatok beágyazott multimédiás tartalmakat tartalmazó PPTX fájlokat TIFF formátumba?**
-   - A konvertálási folyamat az alapvető médiaelemeket kezeli; biztosítja, hogy minden média támogatott legyen a TIFF formátumon belül.
+
+**Hogyan konvertálhatok egyszerre több PPT fájlt?**  
+Használjon ciklusstruktúrát a fájlok egy könyvtárán való végighaladáshoz, és mindegyikre alkalmazza a konverziós folyamatot.
+
+**Be tudom állítani a TIFF kimeneti minőségét?**  
+Igen, további beállításokat is megtekinthet itt: `Export` módszerek a képminőség és a felbontás finomhangolására.
+
+**Az Aspose.Slides kompatibilis a .NET Framework régebbi verzióival?**  
+konkrét keretrendszer-támogatási részletekért tekintse meg az Aspose webhelyén található kompatibilitási mátrixot.
+
+**Mi van, ha licencelési problémákba ütközöm fejlesztés közben?**  
+Győződjön meg arról, hogy a próba- vagy ideiglenes licencét helyesen alkalmazza a projektjében, és konzultáljon [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért.
+
+**Hogyan konvertálhatok beágyazott multimédiás tartalmakat tartalmazó PPTX fájlokat TIFF formátumba?**  
+A konvertálási folyamat az alapvető médiaelemeket kezeli; biztosítja, hogy minden média támogatott legyen a TIFF formátumon belül.
 
 ## Erőforrás
 

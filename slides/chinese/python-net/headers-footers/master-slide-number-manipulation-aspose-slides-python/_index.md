@@ -131,20 +131,20 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for Python 用于什么？**
-   - 它是一个使用 Python 管理 PowerPoint 文件的综合库，允许您创建、修改和转换演示文稿。
+**Aspose.Slides for Python 用于什么？**  
+它是一个使用 Python 管理 PowerPoint 文件的综合库，允许您创建、修改和转换演示文稿。
 
-2. **如何高效地处理大型演示文稿？**
-   - 仅加载必要的幻灯片，使用高效的内存管理技术，并优化代码结构。
+**如何高效地处理大型演示文稿？**  
+仅加载必要的幻灯片，使用高效的内存管理技术，并优化代码结构。
 
-3. **Aspose.Slides 可以与其他文件格式一起使用吗？**
-   - 是的，它支持各种演示格式之间的转换，包括 PPTX、PDF 等。
+**Aspose.Slides 可以与其他文件格式一起使用吗？**  
+是的，它支持各种演示格式之间的转换，包括 PPTX、PDF 等。
 
-4. **我可以操作的幻灯片数量有限制吗？**
-   - 虽然实际限制取决于系统资源，但 Aspose.Slides 旨在高效处理大型演示文稿。
+**我可以操作的幻灯片数量有限制吗？**  
+虽然实际限制取决于系统资源，但 Aspose.Slides 旨在高效处理大型演示文稿。
 
-5. **如何解决文件路径错误？**
-   - 确保路径正确，检查目录权限，并验证文件是否存在于指定位置。
+**如何解决文件路径错误？**  
+确保路径正确，检查目录权限，并验证文件是否存在于指定位置。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

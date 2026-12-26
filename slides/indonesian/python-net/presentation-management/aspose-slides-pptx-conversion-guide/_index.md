@@ -176,20 +176,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk berekspe
 
 ## Bagian FAQ
 
-1. **Apa itu kepatuhan PDF/A?**
-   - PDF/A adalah versi standar ISO dari Portable Document Format (PDF) yang dikhususkan untuk penyimpanan digital.
+**Apa itu kepatuhan PDF/A?**  
+PDF/A adalah versi standar ISO dari Portable Document Format (PDF) yang dikhususkan untuk penyimpanan digital.
 
-2. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, Java, dan lainnya. Periksa pustaka mereka [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk rinciannya.
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka untuk .NET, Java, dan lainnya. Periksa pustaka mereka [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk rinciannya.
 
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Memanfaatkan pemrosesan batch dan mengoptimalkan pengaturan ekspor untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan mengoptimalkan pengaturan ekspor untuk mengelola penggunaan memori secara efektif.
 
-4. **Apa persyaratan sistem untuk Aspose.Slides?**
-   - Memerlukan lingkungan Python (versi 3.6 atau lebih tinggi) dan dapat diinstal melalui pip.
+**Apa persyaratan sistem untuk Aspose.Slides?**  
+Memerlukan lingkungan Python (versi 3.6 atau lebih tinggi) dan dapat diinstal melalui pip.
 
-5. **Dapatkah saya mengintegrasikan Aspose.Slides dengan layanan cloud?**
-   - Ya, Aspose menyediakan API yang memfasilitasi integrasi dengan berbagai platform cloud.
+**Dapatkah saya mengintegrasikan Aspose.Slides dengan layanan cloud?**  
+Ya, Aspose menyediakan API yang memfasilitasi integrasi dengan berbagai platform cloud.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

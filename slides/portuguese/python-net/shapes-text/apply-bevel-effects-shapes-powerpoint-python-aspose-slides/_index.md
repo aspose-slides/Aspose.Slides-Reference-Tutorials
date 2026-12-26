@@ -146,20 +146,21 @@ Parabéns! Você aprendeu a aplicar efeitos de chanfro a formas no PowerPoint us
 Pronto para levar suas habilidades de apresentação para o próximo nível? Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides Python?**
-   - É uma biblioteca projetada para criar e manipular apresentações do PowerPoint programaticamente, permitindo automatizar a criação de slides e aprimorar efeitos visuais.
 
-2. **Como instalo o Aspose.Slides para Python?**
-   - Use o gerenciador de pacotes pip: `pip install aspose.slides`.
+**Para que é usado o Aspose.Slides Python?**  
+É uma biblioteca projetada para criar e manipular apresentações do PowerPoint programaticamente, permitindo automatizar a criação de slides e aprimorar efeitos visuais.
 
-3. **Posso aplicar outros efeitos 3D usando o Aspose.Slides?**
-   - Sim, além dos efeitos de chanfro, você pode explorar vários formatos 3D e predefinições para personalizar seus slides.
+**Como instalo o Aspose.Slides para Python?**  
+Use o gerenciador de pacotes pip: `pip install aspose.slides`.
 
-4. **É necessária uma licença para a funcionalidade completa do Aspose.Slides?**
-   - Embora você possa usar a biblioteca em modo de teste com limitações, adquirir uma licença permite que você libere todo o seu potencial.
+**Posso aplicar outros efeitos 3D usando o Aspose.Slides?**  
+Sim, além dos efeitos de chanfro, você pode explorar vários formatos 3D e predefinições para personalizar seus slides.
 
-5. **Como soluciono problemas com renderização de formas?**
-   - Certifique-se de que todas as bibliotecas estejam instaladas corretamente e que seu ambiente Python esteja configurado corretamente. Verifique se há erros de digitação ou de sintaxe no seu código.
+**É necessária uma licença para a funcionalidade completa do Aspose.Slides?**  
+Embora você possa usar a biblioteca em modo de teste com limitações, adquirir uma licença permite que você libere todo o seu potencial.
+
+**Como soluciono problemas com renderização de formas?**  
+Certifique-se de que todas as bibliotecas estejam instaladas corretamente e que seu ambiente Python esteja configurado corretamente. Verifique se há erros de digitação ou de sintaxe no seu código.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

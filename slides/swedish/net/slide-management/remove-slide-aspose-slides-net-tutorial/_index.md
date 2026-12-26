@@ -132,16 +132,21 @@ Du har nu bemästrat hur man tar bort bilder med hjälp av deras referenser med 
 Redo att automatisera din bildredigering? Testa och se skillnaden!
 
 ## FAQ-sektion
-1. **Hur hanterar jag presentationer med många bilder effektivt?**
-   - Använd batchbehandlingstekniker och optimera minnesanvändningen genom att kassera objekt snabbt.
-2. **Kan Aspose.Slides hantera olika PowerPoint-format?**
-   - Ja, den stöder bland annat PPT-, PPTX- och ODP-format.
-3. **Vad ska jag göra om jag stöter på problem med licenser?**
-   - Se till att din licensfils sökväg är korrekt och att du har initierat licensen korrekt i din kod.
-4. **Finns det en gräns för hur många bilder jag kan ta bort samtidigt?**
-   - Ingen explicit gräns, men tänk på prestandakonsekvenser för mycket stora presentationer.
-5. **Hur felsöker jag fel vid borttagning av diabilder?**
-   - Kontrollera bildindexen och se till att de ligger inom giltiga intervall; bekräfta att presentationen är korrekt laddad.
+
+**Hur hanterar jag presentationer med många bilder effektivt?**  
+Använd batchbehandlingstekniker och optimera minnesanvändningen genom att kassera objekt snabbt.
+
+**Kan Aspose.Slides hantera olika PowerPoint-format?**  
+Ja, den stöder bland annat PPT-, PPTX- och ODP-format.
+
+**Vad ska jag göra om jag stöter på problem med licenser?**  
+Se till att din licensfils sökväg är korrekt och att du har initierat licensen korrekt i din kod.
+
+**Finns det en gräns för hur många bilder jag kan ta bort samtidigt?**  
+Ingen explicit gräns, men tänk på prestandakonsekvenser för mycket stora presentationer.
+
+**Hur felsöker jag fel vid borttagning av diabilder?**  
+Kontrollera bildindexen och se till att de ligger inom giltiga intervall; bekräfta att presentationen är korrekt laddad.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

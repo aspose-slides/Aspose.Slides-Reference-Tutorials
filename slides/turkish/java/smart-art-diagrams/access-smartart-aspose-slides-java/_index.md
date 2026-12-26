@@ -118,16 +118,22 @@ Büyük PowerPoint dosyalarıyla uğraşırken aşağıdakileri aklınızda bulu
 Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki SmartArt şekillerine nasıl erişeceğiniz ve bunları nasıl yöneteceğiniz konusunda sağlam bir anlayışa sahip olmalısınız. Bu yetenek, sunum içeriğinizi programatik olarak otomatikleştirmek ve geliştirmek için sayısız olasılık sunar.
 Sonraki adımlar arasında Aspose.Slides tarafından sunulan diğer özellikleri keşfetmek veya bu işlevleri daha büyük projelere entegre etmek yer alabilir.
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumları oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
-2. **Aspose.Slides ile lisansları nasıl yönetirim?**
-   - Ücretsiz denemeyle başlayın veya gerekirse geçici lisans başvurusunda bulunun.
-3. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, .NET ve C++ dahil olmak üzere birden fazla dili destekliyor.
-4. **Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**
-   - Java Development Kit (JDK) 16 veya üzeri gereklidir.
-5. **Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve çeşitli eğitimleri ve kılavuzları keşfedin.
+
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumları oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+
+**Aspose.Slides ile lisansları nasıl yönetirim?**  
+Ücretsiz denemeyle başlayın veya gerekirse geçici lisans başvurusunda bulunun.
+
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, .NET ve C++ dahil olmak üzere birden fazla dili destekliyor.
+
+**Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+Java Development Kit (JDK) 16 veya üzeri gereklidir.
+
+**Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve çeşitli eğitimleri ve kılavuzları keşfedin.
+
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/slides/java/
 - **İndirmek:** https://releases.aspose.com/slides/java/

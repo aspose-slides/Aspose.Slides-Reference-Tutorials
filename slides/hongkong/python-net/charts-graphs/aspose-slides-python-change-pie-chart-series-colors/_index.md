@@ -157,20 +157,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_changing_series_color_out.pptx", slides.
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？** 
-   使用 `pip install aspose.slides` 輕鬆將其添加到您的專案中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 輕鬆將其添加到您的專案中。
 
-2. **我可以更改多個數據點的顏色嗎？**
-   是的，迭代數據點並應用類似的自訂方法。
+**我可以更改多個數據點的顏色嗎？**  
+是的，迭代數據點並應用類似的自訂方法。
 
-3. **使用 Aspose.Slides 可以自訂哪些圖表類型？**
-   除了圓餅圖之外，長條圖、折線圖等都可以客製化。
+**使用 Aspose.Slides 可以自訂哪些圖表類型？**  
+除了圓餅圖之外，長條圖、折線圖等都可以客製化。
 
-4. **如何獲得 Aspose.Slides 的臨時許可證？**
-   請求 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+請求 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
 
 ## 資源
 

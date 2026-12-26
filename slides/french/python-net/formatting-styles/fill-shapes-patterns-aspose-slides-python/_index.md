@@ -127,16 +127,21 @@ Vous savez maintenant comment remplir des formes avec des motifs grâce à Aspos
 Nous vous encourageons à appliquer ces compétences à votre prochain projet et à constater l'impact considérable que vos présentations peuvent avoir. Bon codage !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sur Windows et Mac ?**
-   - Oui, il est compatible avec plusieurs plates-formes.
-2. **Quels sont les meilleurs styles de motifs pour la lisibilité ?**
-   - Des motifs lumineux comme des treillis ou des rayures simples fonctionnent bien pour maintenir la clarté.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Divisez-les en segments plus petits lorsque cela est possible et optimisez l’utilisation des ressources.
-4. **a-t-il une limite au nombre de formes que je peux remplir avec des motifs ?**
-   - Les performances peuvent se dégrader en cas d'utilisation excessive, l'équilibre est donc essentiel.
-5. **Puis-je exporter ma présentation vers d’autres formats que PPTX ?**
-   - Oui, Aspose.Slides prend en charge divers formats tels que PDF et images.
+
+**Puis-je utiliser Aspose.Slides sur Windows et Mac ?**  
+Oui, il est compatible avec plusieurs plates-formes.
+
+**Quels sont les meilleurs styles de motifs pour la lisibilité ?**  
+Des motifs lumineux comme des treillis ou des rayures simples fonctionnent bien pour maintenir la clarté.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Divisez-les en segments plus petits lorsque cela est possible et optimisez l’utilisation des ressources.
+
+**a-t-il une limite au nombre de formes que je peux remplir avec des motifs ?**  
+Les performances peuvent se dégrader en cas d'utilisation excessive, l'équilibre est donc essentiel.
+
+**Puis-je exporter ma présentation vers d’autres formats que PPTX ?**  
+Oui, Aspose.Slides prend en charge divers formats tels que PDF et images.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

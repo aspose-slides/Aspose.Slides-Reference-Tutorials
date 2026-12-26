@@ -140,16 +140,21 @@ Dengan menguasai teknik-teknik untuk mengganti teks dan memodifikasi bentuk meng
 Jelajahi lebih jauh fitur-fitur Aspose.Slides untuk mengungkap lebih banyak kemungkinan seperti menggabungkan presentasi atau mengubah slide ke dalam format yang berbeda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani beberapa slide dalam satu presentasi?**
-   - Ulangi lagi `pres.slides` dan menerapkan logika serupa dalam setiap putaran slide.
-2. **Dapatkah saya menggunakan ini untuk proyek PowerPoint berskala besar?**
-   - Ya, pemrosesan batch dapat diterapkan untuk mengelola file besar secara efisien.
-3. **Bagaimana jika penggantian teks saya tidak berfungsi seperti yang diharapkan?**
-   - Pastikan bentuk tersebut berisi tempat penampung; jika tidak, modifikasi logika Anda untuk menangani berbagai jenis bentuk.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Ya, ini mendukung berbagai versi mulai dari PowerPoint 2007 dan seterusnya.
-5. **Bisakah saya mengintegrasikan ini ke aplikasi Python saya yang sudah ada?**
-   - Tentu saja! Pustaka ini dapat diintegrasikan dengan lancar ke dalam proyek Anda saat ini.
+
+**Bagaimana cara menangani beberapa slide dalam satu presentasi?**  
+Ulangi lagi `pres.slides` dan menerapkan logika serupa dalam setiap putaran slide.
+
+**Dapatkah saya menggunakan ini untuk proyek PowerPoint berskala besar?**  
+Ya, pemrosesan batch dapat diterapkan untuk mengelola file besar secara efisien.
+
+**Bagaimana jika penggantian teks saya tidak berfungsi seperti yang diharapkan?**  
+Pastikan bentuk tersebut berisi tempat penampung; jika tidak, modifikasi logika Anda untuk menangani berbagai jenis bentuk.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Ya, ini mendukung berbagai versi mulai dari PowerPoint 2007 dan seterusnya.
+
+**Bisakah saya mengintegrasikan ini ke aplikasi Python saya yang sudah ada?**  
+Tentu saja! Pustaka ini dapat diintegrasikan dengan lancar ke dalam proyek Anda saat ini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

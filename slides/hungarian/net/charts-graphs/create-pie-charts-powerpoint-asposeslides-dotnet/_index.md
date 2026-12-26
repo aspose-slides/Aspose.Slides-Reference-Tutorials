@@ -181,9 +181,12 @@ Most már elsajátítottad a kördiagramok PowerPointban történő létrehozás
 - Oszd meg alkotásaidat, hogy bemutasd az automatizált adatvizualizáció erejét.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzióval kezdheti. Hosszabb távú használathoz érdemes megfontolni egy licenc megvásárlását.
-2. **Hogyan szabhatom testre a kördiagramok színeit?**
-   - Használat `IsColorVaried` a `ParentSeriesGroup` a változatos szeletszínek engedélyezéséhez.
-3. **Mi van, ha a prezentációm lassú sok diagram kezelésekor?**
-   - Optimalizáljon az adatok összetettségének csökkentésével és a diagramobjektumok lehetőség szerinti újrafelhasználásával.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzióval kezdheti. Hosszabb távú használathoz érdemes megfontolni egy licenc megvásárlását.
+
+**Hogyan szabhatom testre a kördiagramok színeit?**  
+Használat `IsColorVaried` a `ParentSeriesGroup` a változatos szeletszínek engedélyezéséhez.
+
+**Mi van, ha a prezentációm lassú sok diagram kezelésekor?**  
+Optimalizáljon az adatok összetettségének csökkentésével és a diagramobjektumok lehetőség szerinti újrafelhasználásával.

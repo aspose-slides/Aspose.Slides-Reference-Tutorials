@@ -148,16 +148,20 @@ By following this tutorial, you've learned how to set an external workbook for c
 
 ## FAQ Section
 
-1. **How do I update the external workbook path?**
-   - Modify the file path string within `set_external_workbook()` to point to your new Excel file location.
-2. **What happens if the Excel file is missing?**
-   - Ensure the specified file exists; otherwise, Aspose.Slides may throw an error when attempting to access data.
-3. **Can I link multiple charts to different workbooks?**
-   - Yes, each chart can be linked to a separate workbook using its `set_external_workbook()` method.
-4. **Is automatic data updating available?**
-   - Currently, the feature supports disabling auto-updates; check for updates in Aspose.Slides documentation for new features.
-5. **How do I troubleshoot connection issues with Excel files?**
-   - Verify file paths and permissions; ensure your Python environment can access the directory where the workbook is stored.
+**How do I update the external workbook path?**  
+Modify the file path string within `set_external_workbook()` to point to your new Excel file location.
+
+**What happens if the Excel file is missing?**  
+Ensure the specified file exists; otherwise, Aspose.Slides may throw an error when attempting to access data.
+
+**Can I link multiple charts to different workbooks?**  
+Yes, each chart can be linked to a separate workbook using its `set_external_workbook()` method.
+
+**Is automatic data updating available?**  
+Currently, the feature supports disabling auto-updates; check for updates in Aspose.Slides documentation for new features.
+
+**How do I troubleshoot connection issues with Excel files?**  
+Verify file paths and permissions; ensure your Python environment can access the directory where the workbook is stored.
 
 ## Resources
 

@@ -152,16 +152,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak bezproblemowo integrować obraz
 **Następne kroki:** Eksperymentuj z różnymi projektami SVG, poznaj przejścia slajdów lub zapoznaj się ze szczegółami dokumentacji API Aspose, aby poznać zaawansowane techniki.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami SVG?**
-   - Zoptymalizuj zawartość SVG, usuwając niepotrzebne metadane przed osadzeniem.
-2. **Czy mogę dodać wiele obrazów SVG do jednego slajdu?**
-   - Tak, utwórz osobne `ISvgImage` obiekty i wykorzystanie `addPictureFrame` dla każdego.
-3. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**
-   - Upewnij się, że ścieżka do pliku i uprawnienia są prawidłowe, a także sprawdź, czy podczas zapisywania nie występują wyjątki.
-4. **Czy istnieją jakieś ograniczenia dotyczące formatu SVG w plikach PPTX?**
-   - Choć Aspose.Slides obsługuje wiele funkcji SVG, niektóre złożone animacje mogą nie być renderowane zgodnie z oczekiwaniami.
-5. **Jak mogę uzyskać licencję na pełną funkcjonalność?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję, aby przetestować pełne możliwości.
+
+**Jak radzić sobie z dużymi plikami SVG?**  
+Zoptymalizuj zawartość SVG, usuwając niepotrzebne metadane przed osadzeniem.
+
+**Czy mogę dodać wiele obrazów SVG do jednego slajdu?**  
+Tak, utwórz osobne `ISvgImage` obiekty i wykorzystanie `addPictureFrame` dla każdego.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**  
+Upewnij się, że ścieżka do pliku i uprawnienia są prawidłowe, a także sprawdź, czy podczas zapisywania nie występują wyjątki.
+
+**Czy istnieją jakieś ograniczenia dotyczące formatu SVG w plikach PPTX?**  
+Choć Aspose.Slides obsługuje wiele funkcji SVG, niektóre złożone animacje mogą nie być renderowane zgodnie z oczekiwaniami.
+
+**Jak mogę uzyskać licencję na pełną funkcjonalność?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję, aby przetestować pełne możliwości.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Slides Dokumentacja API Java](https://reference.aspose.com/slides/java/)

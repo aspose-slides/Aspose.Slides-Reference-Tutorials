@@ -160,16 +160,21 @@ Teraz masz wiedzę, aby tworzyć profesjonalne slajdy prezentacji przy użyciu A
 Co dalej? Spróbuj rozszerzyć tę funkcjonalność, dodając bardziej złożone układy slajdów lub integrując dane wejściowe użytkownika w celu dynamicznego tworzenia treści.
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże pliki prezentacji?**
-   - Aby zoptymalizować wydajność, stosuj techniki zarządzania pamięcią, takie jak usuwanie obiektów.
-2. **Czy mogę dodatkowo dostosować wygląd moich slajdów?**
-   - Tak, zapoznaj się z dodatkowymi opcjami formatowania w dokumentacji Aspose.Slides.
-3. **Czy można eksportować prezentacje do innych formatów?**
-   - Oczywiście! Sprawdź [Opcje eksportu Aspose.Slides](https://reference.aspose.com/slides/net/).
-4. **Gdzie mogę znaleźć więcej przykładów i poradników?**
-   - Odwiedź dokumentację Aspose pod adresem [Dokumentacja](https://reference.aspose.com/slides/net/).
-5. **Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**
-   - Sprawdź, czy katalog dokumentów jest poprawnie skonfigurowany i możliwy do zapisu.
+
+**Jak wydajnie obsługiwać duże pliki prezentacji?**  
+Aby zoptymalizować wydajność, stosuj techniki zarządzania pamięcią, takie jak usuwanie obiektów.
+
+**Czy mogę dodatkowo dostosować wygląd moich slajdów?**  
+Tak, zapoznaj się z dodatkowymi opcjami formatowania w dokumentacji Aspose.Slides.
+
+**Czy można eksportować prezentacje do innych formatów?**  
+Oczywiście! Sprawdź [Opcje eksportu Aspose.Slides](https://reference.aspose.com/slides/net/).
+
+**Gdzie mogę znaleźć więcej przykładów i poradników?**  
+Odwiedź dokumentację Aspose pod adresem [Dokumentacja](https://reference.aspose.com/slides/net/).
+
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**  
+Sprawdź, czy katalog dokumentów jest poprawnie skonfigurowany i możliwy do zapisu.
 
 ## Zasoby
 - **[Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)**

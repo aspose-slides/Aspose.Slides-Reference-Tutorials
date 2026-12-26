@@ -138,16 +138,20 @@ Klaar om je eigen vormminiaturen te maken? Probeer deze oplossing eens en zie ho
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een tijdelijke licentie of proefversie die beschikbaar is op hun [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina.
-2. **Hoe ga ik om met presentaties met meerdere dia's?**
-   - Doorlussen `presentation.slides` en pas indien nodig dezelfde logica toe op elke dia.
-3. **Is het mogelijk om afbeeldingen uit andere bestandsformaten te halen?**
-   - Aspose.Slides ondersteunt verschillende formaten, waaronder PPT, PPTX en ODP. Pas uw invoerbestand indien nodig aan.
-4. **Wat als mijn vorm geen afbeelding bevat?**
-   - Zorg ervoor dat de doelvorm compatibel is met de beeldextractie of pas uw code aan om dergelijke gevallen op een elegante manier af te handelen.
-5. **Kan ik Aspose.Slides integreren in een webapplicatie?**
-   - Absoluut! Aspose.Slides kan worden geïntegreerd in webapplicaties voor dynamische presentatieverwerking en rendering.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een tijdelijke licentie of proefversie die beschikbaar is op hun [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina.
+
+**Hoe ga ik om met presentaties met meerdere dia's?**  
+Doorlussen `presentation.slides` en pas indien nodig dezelfde logica toe op elke dia.
+
+**Is het mogelijk om afbeeldingen uit andere bestandsformaten te halen?**  
+Aspose.Slides ondersteunt verschillende formaten, waaronder PPT, PPTX en ODP. Pas uw invoerbestand indien nodig aan.
+
+**Wat als mijn vorm geen afbeelding bevat?**  
+Zorg ervoor dat de doelvorm compatibel is met de beeldextractie of pas uw code aan om dergelijke gevallen op een elegante manier af te handelen.
+
+**Kan ik Aspose.Slides integreren in een webapplicatie?**  
+Absoluut! Aspose.Slides kan worden geïntegreerd in webapplicaties voor dynamische presentatieverwerking en rendering.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

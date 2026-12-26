@@ -132,16 +132,21 @@ Anda sekarang harus memahami cara mengekspor presentasi PowerPoint sebagai HTML 
 Mengapa tidak mencoba mengubah presentasi Anda hari ini?
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk mengoptimalkan kinerja saat mengekspor presentasi besar?**
-   - Optimalkan CSS, kelola penggunaan memori secara efektif, dan pertimbangkan pemrosesan batch untuk efisiensi.
-2. **Bagaimana cara memecahkan masalah dengan CSS khusus yang tidak diterapkan dengan benar?**
-   - Periksa kesalahan sintaksis dalam berkas CSS Anda dan pastikan jalur direferensikan dengan benar.
-3. **Dapatkah saya menerapkan gaya yang berbeda pada masing-masing slide?**
-   - Ya, kelola gaya slide tertentu dengan menyesuaikan `CustomHeaderAndFontsController` pengaturan.
-4. **Bisakah saya mengekspor presentasi sebagai PDF dan bukan HTML?**
-   - Tentu saja! Aspose.Slides mendukung ekspor ke berbagai format termasuk PDF.
-5. **Bagaimana cara menangani perizinan untuk proyek komersial menggunakan Aspose.Slides?**
-   - Pertimbangkan untuk membeli lisensi penuh atau meminta lisensi sementara untuk evaluasi lanjutan jika merencanakan penerapan komersial.
+
+**Apa cara terbaik untuk mengoptimalkan kinerja saat mengekspor presentasi besar?**  
+Optimalkan CSS, kelola penggunaan memori secara efektif, dan pertimbangkan pemrosesan batch untuk efisiensi.
+
+**Bagaimana cara memecahkan masalah dengan CSS khusus yang tidak diterapkan dengan benar?**  
+Periksa kesalahan sintaksis dalam berkas CSS Anda dan pastikan jalur direferensikan dengan benar.
+
+**Dapatkah saya menerapkan gaya yang berbeda pada masing-masing slide?**  
+Ya, kelola gaya slide tertentu dengan menyesuaikan `CustomHeaderAndFontsController` pengaturan.
+
+**Bisakah saya mengekspor presentasi sebagai PDF dan bukan HTML?**  
+Tentu saja! Aspose.Slides mendukung ekspor ke berbagai format termasuk PDF.
+
+**Bagaimana cara menangani perizinan untuk proyek komersial menggunakan Aspose.Slides?**  
+Pertimbangkan untuk membeli lisensi penuh atau meminta lisensi sementara untuk evaluasi lanjutan jika merencanakan penerapan komersial.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

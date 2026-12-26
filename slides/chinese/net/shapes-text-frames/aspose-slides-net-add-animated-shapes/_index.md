@@ -204,17 +204,17 @@ using (Presentation pres = new Presentation())
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个强大的库，用于在 .NET 应用程序中以编程方式创建、修改和管理 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for .NET？**  
+一个强大的库，用于在 .NET 应用程序中以编程方式创建、修改和管理 PowerPoint 演示文稿。
 
-2. **如何安装 Aspose.Slides for .NET？**
-   - 使用 NuGet 包管理器和命令 `Install-Package Aspose。Slides`.
+**如何安装 Aspose.Slides for .NET？**  
+使用 NuGet 包管理器和命令 `Install-Package Aspose。Slides`.
 
-3. **我可以使用 Aspose.Slides 添加自定义动画吗？**
-   - 是的，您可以定义自定义动画路径并将其应用于形状。
+**我可以使用 Aspose.Slides 添加自定义动画吗？**  
+是的，您可以定义自定义动画路径并将其应用于形状。
 
-4. **添加动画会对性能产生影响吗？**
-   - 虽然存在一些影响，但优化内存使用情况并最小化幻灯片上的动画有助于保持流畅播放。
+**添加动画会对性能产生影响吗？**  
+虽然存在一些影响，但优化内存使用情况并最小化幻灯片上的动画有助于保持流畅播放。
 
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源或支持？**
-   - 访问 [Aspose 社区论坛](https://forum.aspose.com/c/slides/11) 向其他用户提问并分享经验。
+**在哪里可以找到有关 Aspose.Slides 的更多资源或支持？**  
+访问 [Aspose 社区论坛](https://forum.aspose.com/c/slides/11) 向其他用户提问并分享经验。

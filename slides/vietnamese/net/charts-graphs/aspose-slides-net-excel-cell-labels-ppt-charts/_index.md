@@ -127,16 +127,21 @@ Bằng cách tích hợp Aspose.Slides cho .NET, bạn có thể tạo các bài
 Bước tiếp theo, hãy cân nhắc khám phá các loại biểu đồ và chức năng khác trong Aspose.Slides để nâng cao hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để liên kết nhiều ô trong bảng tính cùng một lúc?**
-   - Bạn có thể lặp qua các ô và gán giá trị tuần tự bằng logic tương tự như minh họa ở trên.
-2. **Tôi có thể sử dụng tính năng này với các loại biểu đồ khác không?**
-   - Có, quy trình này tương tự đối với các loại biểu đồ khác được Aspose.Slides hỗ trợ.
-3. **Yêu cầu hệ thống để chạy mã này là gì?**
-   - Đảm bảo bạn đã cài đặt .NET và IDE tương thích trên máy của mình.
-4. **Có giới hạn về số điểm dữ liệu tôi có thể dán nhãn từ các ô trong sổ làm việc không?**
-   - Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm khi sử dụng tập dữ liệu rất lớn.
-5. **Làm thế nào để khắc phục sự cố khi hiển thị biểu đồ?**
-   - Xác minh tính toàn vẹn của các tệp đầu vào và đảm bảo tất cả đường dẫn được chỉ định chính xác.
+
+**Làm thế nào để liên kết nhiều ô trong bảng tính cùng một lúc?**  
+Bạn có thể lặp qua các ô và gán giá trị tuần tự bằng logic tương tự như minh họa ở trên.
+
+**Tôi có thể sử dụng tính năng này với các loại biểu đồ khác không?**  
+Có, quy trình này tương tự đối với các loại biểu đồ khác được Aspose.Slides hỗ trợ.
+
+**Yêu cầu hệ thống để chạy mã này là gì?**  
+Đảm bảo bạn đã cài đặt .NET và IDE tương thích trên máy của mình.
+
+**Có giới hạn về số điểm dữ liệu tôi có thể dán nhãn từ các ô trong sổ làm việc không?**  
+Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm khi sử dụng tập dữ liệu rất lớn.
+
+**Làm thế nào để khắc phục sự cố khi hiển thị biểu đồ?**  
+Xác minh tính toàn vẹn của các tệp đầu vào và đảm bảo tất cả đường dẫn được chỉ định chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

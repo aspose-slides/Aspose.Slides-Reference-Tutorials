@@ -123,16 +123,21 @@ Om een efficiënte implementatie te garanderen:
 Je beheerst het instellen van aangepaste genummerde opsommingstekens in PowerPoint met Aspose.Slides .NET. Deze functie is van onschatbare waarde voor het maken van gestructureerde en op maat gemaakte presentaties. Ontdek andere functies van Aspose.Slides of integreer het met verschillende systemen voor geautomatiseerde rapportgeneratie. Voor vragen kun je terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides .NET?**
-   - Gebruik NuGet Package Manager of .NET CLI-opdrachten zoals beschreven in deze tutorial.
-2. **Kan ik opsommingstekens in één keer voor alle dia's nummeren?**
-   - Ja, loop door elke dia en pas dezelfde opmaaklogica toe.
-3. **Wat zijn enkele veelvoorkomende problemen met aangepaste kogels?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste nummeringreeksen of niet-overeenkomende tekstopmaak. Zorg ervoor dat de parameters correct zijn ingesteld.
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**
-   - Implementeer try-catch-blokken om fouten in het bestandssysteem op een soepele manier te beheren.
-5. **Zit er een limiet aan het aantal kogels dat ik kan aanpassen?**
-   - Nee, u kunt zoveel opsommingstekens aanpassen als u wilt. De prestatieoverwegingen zijn afhankelijk van de mogelijkheden van uw machine.
+
+**Hoe installeer ik Aspose.Slides .NET?**  
+Gebruik NuGet Package Manager of .NET CLI-opdrachten zoals beschreven in deze tutorial.
+
+**Kan ik opsommingstekens in één keer voor alle dia's nummeren?**  
+Ja, loop door elke dia en pas dezelfde opmaaklogica toe.
+
+**Wat zijn enkele veelvoorkomende problemen met aangepaste kogels?**  
+Veelvoorkomende problemen zijn onder meer onjuiste nummeringreeksen of niet-overeenkomende tekstopmaak. Zorg ervoor dat de parameters correct zijn ingesteld.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Implementeer try-catch-blokken om fouten in het bestandssysteem op een soepele manier te beheren.
+
+**Zit er een limiet aan het aantal kogels dat ik kan aanpassen?**  
+Nee, u kunt zoveel opsommingstekens aanpassen als u wilt. De prestatieoverwegingen zijn afhankelijk van de mogelijkheden van uw machine.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

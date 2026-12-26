@@ -134,16 +134,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memodifikasi bagan di 
 **Langkah Berikutnya**: Cobalah menerapkan modifikasi ini ke berbagai jenis bagan dan jelajahi berbagai pilihan penyesuaian ekstensif yang tersedia dengan Aspose.Slides.
 
 ## Bagian FAQ
-1. **Bagaimana cara saya menangani perizinan untuk penggunaan jangka panjang?**
-   - Ajukan lisensi sementara atau beli langganan melalui [Situs web Aspose](https://purchase.aspose.com/buy).
-2. **Bisakah saya mengubah beberapa bagan dalam satu presentasi?**
-   - Ya, gulir melalui slide dan bentuk untuk mengakses semua bagan.
-3. **Bagaimana jika data bagan saya melebihi baris yang tersedia di lembar kerja?**
-   - Pastikan buku kerja Anda cukup besar atau tingkatkan ukurannya secara dinamis sebelum memperbarui nilai.
-4. **Bagaimana saya dapat memecahkan masalah dengan instalasi Aspose.Slides?**
-   - Memeriksa [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk solusi dan tips umum.
-5. **Apakah ada cara untuk mengotomatiskan modifikasi bagan dalam presentasi batch?**
-   - Ya, gunakan skrip untuk mengulangi berkas presentasi dengan menerapkan modifikasi yang sama.
+
+**Bagaimana cara saya menangani perizinan untuk penggunaan jangka panjang?**  
+Ajukan lisensi sementara atau beli langganan melalui [Situs web Aspose](https://purchase.aspose.com/buy).
+
+**Bisakah saya mengubah beberapa bagan dalam satu presentasi?**  
+Ya, gulir melalui slide dan bentuk untuk mengakses semua bagan.
+
+**Bagaimana jika data bagan saya melebihi baris yang tersedia di lembar kerja?**  
+Pastikan buku kerja Anda cukup besar atau tingkatkan ukurannya secara dinamis sebelum memperbarui nilai.
+
+**Bagaimana saya dapat memecahkan masalah dengan instalasi Aspose.Slides?**  
+Memeriksa [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk solusi dan tips umum.
+
+**Apakah ada cara untuk mengotomatiskan modifikasi bagan dalam presentasi batch?**  
+Ya, gunakan skrip untuk mengulangi berkas presentasi dengan menerapkan modifikasi yang sama.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

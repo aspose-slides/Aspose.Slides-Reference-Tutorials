@@ -144,16 +144,21 @@ Slayt geçişleri veya animasyonlar gibi Aspose.Slides'ın diğer özelliklerini
 **Harekete Geçirici Mesaj**:Bu teknikleri bugün projelerinizde deneyin! Deneyimlerinizi ve karşılaştığınız zorlukları paylaşın.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` projenize eklemek için.
-2. **Sadece belirli slaytlar için yazı tipi ayarlarını değiştirebilir miyim?**
-   - Evet, her slaydı işleyen döngü içinde slayt başına işleme seçeneklerini uygulayın.
-3. **Slayt görüntülerini kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların mevcut olduğundan emin olun ve çıktı dizininde yazma izinlerinizin olduğunu kontrol edin.
-4. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - 30 günlük ücretsiz deneme lisansına başvurmak için resmi siteyi ziyaret edin.
-5. **Slaytları resim dışındaki formatlarda da oluşturabilir miyim?**
-   - Kesinlikle, PDF dışa aktarma gibi seçenekleri kullanarak keşfedin `pres.save()` farklı formatlarda.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` projenize eklemek için.
+
+**Sadece belirli slaytlar için yazı tipi ayarlarını değiştirebilir miyim?**  
+Evet, her slaydı işleyen döngü içinde slayt başına işleme seçeneklerini uygulayın.
+
+**Slayt görüntülerini kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların mevcut olduğundan emin olun ve çıktı dizininde yazma izinlerinizin olduğunu kontrol edin.
+
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+30 günlük ücretsiz deneme lisansına başvurmak için resmi siteyi ziyaret edin.
+
+**Slaytları resim dışındaki formatlarda da oluşturabilir miyim?**  
+Kesinlikle, PDF dışa aktarma gibi seçenekleri kullanarak keşfedin `pres.save()` farklı formatlarda.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

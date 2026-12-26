@@ -163,16 +163,20 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için belgelerini inceleme
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides'ı kullanmaya nasıl başlarım?**
-   - Kütüphaneyi Maven/Gradle aracılığıyla yükleyin veya doğrudan şu adresten indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/java/).
-2. **Dikdörtgen dışında başka şekiller de ekleyebilir miyim?**
-   - Evet, Aspose.Slides daire ve çizgi gibi çeşitli şekil tiplerini destekler.
-3. **Sunumum doğru şekilde kaydedilmezse ne olur?**
-   - Çıkış yolunun doğru ve erişilebilir olduğundan emin olun. Sırasında istisnaları kontrol edin. `save` yöntem çağrısı.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kullanılmayan nesneleri elden çıkararak ve kaynakları dikkatli bir şekilde yöneterek bellek kullanımını optimize edin.
-5. **Aspose.Slides için herhangi bir lisanslama maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcuttur, ancak sürekli üretim kullanımı için bir lisans satın alınması veya geçici olarak edinilmesi gerekir.
+**Java için Aspose.Slides'ı kullanmaya nasıl başlarım?**  
+Kütüphaneyi Maven/Gradle aracılığıyla yükleyin veya doğrudan şu adresten indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/java/).
+
+**Dikdörtgen dışında başka şekiller de ekleyebilir miyim?**  
+Evet, Aspose.Slides daire ve çizgi gibi çeşitli şekil tiplerini destekler.
+
+**Sunumum doğru şekilde kaydedilmezse ne olur?**  
+Çıkış yolunun doğru ve erişilebilir olduğundan emin olun. Sırasında istisnaları kontrol edin. `save` yöntem çağrısı.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kullanılmayan nesneleri elden çıkararak ve kaynakları dikkatli bir şekilde yöneterek bellek kullanımını optimize edin.
+
+**Aspose.Slides için herhangi bir lisanslama maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur, ancak sürekli üretim kullanımı için bir lisans satın alınması veya geçici olarak edinilmesi gerekir.
 
 ## Kaynaklar
 

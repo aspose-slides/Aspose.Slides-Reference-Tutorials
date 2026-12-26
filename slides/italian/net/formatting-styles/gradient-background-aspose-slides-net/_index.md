@@ -123,16 +123,21 @@ Seguendo questa guida, hai imparato come impostare uno sfondo sfumato nelle diap
 Pronti a spingervi oltre? Scoprite le funzionalità aggiuntive e le opzioni di personalizzazione disponibili con Aspose.Slides.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per .NET?** 
-   Una libreria che consente agli sviluppatori di creare, modificare e convertire presentazioni PowerPoint nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.Slides?**
-   Installare tramite NuGet Package Manager o utilizzando la CLI .NET come mostrato sopra.
-3. **Posso impostare altri tipi di sfondo oltre ai gradienti?**
-   Sì, puoi usare colori a tinta unita, immagini e motivi.
-4. **Quali sono i vantaggi dell'utilizzo di uno sfondo sfumato?**
-   Le sfumature aggiungono profondità e interesse visivo alle diapositive, rendendole più coinvolgenti.
-5. **Dove posso trovare la documentazione di Aspose.Slides?**
-   Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/slides/net/) per guide dettagliate e riferimenti API.
+
+**Che cos'è Aspose.Slides per .NET?**  
+Una libreria che consente agli sviluppatori di creare, modificare e convertire presentazioni PowerPoint nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.Slides?**  
+Installare tramite NuGet Package Manager o utilizzando la CLI .NET come mostrato sopra.
+
+**Posso impostare altri tipi di sfondo oltre ai gradienti?**  
+Sì, puoi usare colori a tinta unita, immagini e motivi.
+
+**Quali sono i vantaggi dell'utilizzo di uno sfondo sfumato?**  
+Le sfumature aggiungono profondità e interesse visivo alle diapositive, rendendole più coinvolgenti.
+
+**Dove posso trovare la documentazione di Aspose.Slides?**  
+Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/slides/net/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose Slides .NET](https://reference.aspose.com/slides/net/)

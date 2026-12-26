@@ -135,16 +135,21 @@ Mostanra már alaposan el kell ismerned, hogyan ágyazhatsz be YouTube-videókat
 **Következő lépések**Kísérletezz különböző videóforrásokkal, vagy fedezd fel az Aspose.Slides további funkcióit, hogy még jobban gazdagítsd a prezentációidat.
 
 ## GYIK szekció
-1. **Használhatom ezt a módszert más videótárhely-szolgáltatásokkal is?**
-   - Igen, az URL formátumát ennek megfelelően kell módosítani olyan platformokhoz, mint a Vimeo vagy a Dailymotion.
-2. **Hogyan kezeljem hatékonyan a hálózati időtúllépéseket?**
-   - Állítson be ésszerű csatlakozási és olvasási időtúllépéseket a kódban látható módon a hálózati stabilitás kezelése érdekében.
-3. **Mi van, ha a prezentációm összeomlik nagyméretű videók beágyazásakor?**
-   - Optimalizálja a videofájlok méretét, vagy fontolja meg kisebb klipek streamelését.
-4. **Integrálható ez a módszer más könyvtárakkal?**
-   - Igen, az Aspose.Slides jól működik Java GUI keretrendszerekkel, mint például a Swing vagy a JavaFX, átfogóbb alkalmazásokhoz.
-5. **Van korlátozás a beágyazható videók számára?**
-   - Amíg technikailag megvalósítható, vegye figyelembe a teljesítményre gyakorolt hatásokat, és teszteljen alaposan több beágyazott videóval.
+
+**Használhatom ezt a módszert más videótárhely-szolgáltatásokkal is?**  
+Igen, az URL formátumát ennek megfelelően kell módosítani olyan platformokhoz, mint a Vimeo vagy a Dailymotion.
+
+**Hogyan kezeljem hatékonyan a hálózati időtúllépéseket?**  
+Állítson be ésszerű csatlakozási és olvasási időtúllépéseket a kódban látható módon a hálózati stabilitás kezelése érdekében.
+
+**Mi van, ha a prezentációm összeomlik nagyméretű videók beágyazásakor?**  
+Optimalizálja a videofájlok méretét, vagy fontolja meg kisebb klipek streamelését.
+
+**Integrálható ez a módszer más könyvtárakkal?**  
+Igen, az Aspose.Slides jól működik Java GUI keretrendszerekkel, mint például a Swing vagy a JavaFX, átfogóbb alkalmazásokhoz.
+
+**Van korlátozás a beágyazható videók számára?**  
+Amíg technikailag megvalósítható, vegye figyelembe a teljesítményre gyakorolt hatásokat, és teszteljen alaposan több beágyazott videóval.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

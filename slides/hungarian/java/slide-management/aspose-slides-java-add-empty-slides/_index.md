@@ -144,16 +144,21 @@ Az Aspose.Slides használatában szerzett ismereteid további fejlesztéséhez f
 **Következő lépések:** Alkalmazd ezeket a technikákat a projektjeidben, szabd testre a lehetőségeket, és oszd meg a tapasztalataidat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-ban való használatának fő előnye?**
-   - Automatizálja az ismétlődő feladatokat, például a diák hozzáadását, növelve a termelékenységet.
-2. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon memóriakezelési technikákat, és dolgozzon fel kötegekben.
-3. **Integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Igen, API-kat kínál a nagyobb alkalmazásokba vagy munkafolyamatokba való integrációhoz.
-4. **Mi van, ha a könyvtár létrehozása sikertelen?**
-   - Győződjön meg arról, hogy az alkalmazás rendelkezik megfelelő engedélyekkel könyvtárak létrehozásához a szerveren vagy a helyi gépen.
-5. **Szükséges-e engedély a gyártási célú felhasználáshoz?**
-   - Éles környezetekben a korlátozások és vízjelek eltávolításához kereskedelmi licenc ajánlott.
+
+**Mi az Aspose.Slides Java-ban való használatának fő előnye?**  
+Automatizálja az ismétlődő feladatokat, például a diák hozzáadását, növelve a termelékenységet.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriakezelési technikákat, és dolgozzon fel kötegekben.
+
+**Integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Igen, API-kat kínál a nagyobb alkalmazásokba vagy munkafolyamatokba való integrációhoz.
+
+**Mi van, ha a könyvtár létrehozása sikertelen?**  
+Győződjön meg arról, hogy az alkalmazás rendelkezik megfelelő engedélyekkel könyvtárak létrehozásához a szerveren vagy a helyi gépen.
+
+**Szükséges-e engedély a gyártási célú felhasználáshoz?**  
+Éles környezetekben a korlátozások és vízjelek eltávolításához kereskedelmi licenc ajánlott.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

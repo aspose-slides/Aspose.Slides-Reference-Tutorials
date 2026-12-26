@@ -121,16 +121,22 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menetapkan buku kerja
 - Bereksperimenlah dengan berbagai jenis bagan dan konfigurasi data.
 Kami menganjurkan Anda untuk mencoba menerapkan teknik-teknik ini dalam proyek Anda. Untuk pembelajaran lebih lanjut, pelajari [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) atau jelajahi forum mereka untuk dukungan komunitas.
 ## Bagian FAQ
-1. **Bagaimana cara menautkan buku kerja eksternal yang ada di drive jaringan?**
-   - Pastikan izin dan jalur yang tepat ditetapkan untuk akses dari lingkungan aplikasi Anda.
-2. **Bisakah saya memperbarui data grafik secara real-time?**
-   - Walaupun Aspose.Slides tidak secara langsung mendukung pembaruan waktu nyata, penyegaran yang sering dapat mensimulasikan efek ini.
-3. **Apakah ada batasan jumlah buku kerja eksternal yang dapat saya tautkan?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan kemampuan sistem dan kompleksitas buku kerja Anda.
-4. **Bagaimana cara memecahkan masalah jika bagan saya tidak menampilkan data dengan benar?**
-   - Periksa referensi sel dalam kode Anda untuk memastikan keakuratannya terhadap berkas Excel Anda.
-5. **Format apa yang didukung untuk buku kerja eksternal?**
-   - Aspose.Slides terutama mendukung `.xlsx` file, tetapi memastikan kompatibilitas berdasarkan pengaturan buku kerja spesifik Anda.
+
+**Bagaimana cara menautkan buku kerja eksternal yang ada di drive jaringan?**  
+Pastikan izin dan jalur yang tepat ditetapkan untuk akses dari lingkungan aplikasi Anda.
+
+**Bisakah saya memperbarui data grafik secara real-time?**  
+Walaupun Aspose.Slides tidak secara langsung mendukung pembaruan waktu nyata, penyegaran yang sering dapat mensimulasikan efek ini.
+
+**Apakah ada batasan jumlah buku kerja eksternal yang dapat saya tautkan?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan kemampuan sistem dan kompleksitas buku kerja Anda.
+
+**Bagaimana cara memecahkan masalah jika bagan saya tidak menampilkan data dengan benar?**  
+Periksa referensi sel dalam kode Anda untuk memastikan keakuratannya terhadap berkas Excel Anda.
+
+**Format apa yang didukung untuk buku kerja eksternal?**  
+Aspose.Slides terutama mendukung `.xlsx` file, tetapi memastikan kompatibilitas berdasarkan pengaturan buku kerja spesifik Anda.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/net/)

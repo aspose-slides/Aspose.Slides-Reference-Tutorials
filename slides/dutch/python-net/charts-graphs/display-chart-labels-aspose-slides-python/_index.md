@@ -119,16 +119,21 @@ Door deze tutorial te volgen, heb je geleerd hoe je diagramlabels in PowerPoint 
 **Volgende stappen:** Probeer deze technieken eens uit bij uw volgende presentatieproject!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides voor Python gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de basisfunctionaliteiten te verkennen.
-2. **Hoe pas ik andere grafiektypen aan dan cirkeldiagrammen?**
-   - Ontdek andere `ChartType` opties die beschikbaar zijn in de Aspose.Slides-bibliotheek.
-3. **Wat moet ik doen als mijn labels elkaar overlappen of de grafiek rommelig maken?**
-   - Pas de positie en het formaat van labels aan of wijzig het diagramtype voor meer duidelijkheid.
-4. **Kan ik dit proces voor meerdere dia's automatiseren?**
-   - Ja, u kunt programmatisch door de dia's lopen om deze instellingen toe te passen.
-5. **Waar kan ik meer geavanceerde functies vinden?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/slides/python-net/) voor diepgaande tutorials en handleidingen.
+
+**Kan ik Aspose.Slides voor Python gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode om de basisfunctionaliteiten te verkennen.
+
+**Hoe pas ik andere grafiektypen aan dan cirkeldiagrammen?**  
+Ontdek andere `ChartType` opties die beschikbaar zijn in de Aspose.Slides-bibliotheek.
+
+**Wat moet ik doen als mijn labels elkaar overlappen of de grafiek rommelig maken?**  
+Pas de positie en het formaat van labels aan of wijzig het diagramtype voor meer duidelijkheid.
+
+**Kan ik dit proces voor meerdere dia's automatiseren?**  
+Ja, u kunt programmatisch door de dia's lopen om deze instellingen toe te passen.
+
+**Waar kan ik meer geavanceerde functies vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/slides/python-net/) voor diepgaande tutorials en handleidingen.
 
 ## Bronnen
 - Documentatie: [Aspose.Slides Python-referentie](https://reference.aspose.com/slides/python-net/)

@@ -148,16 +148,21 @@ Pour explorer davantage, envisagez d'expérimenter d'autres fonctionnalités d'A
 - Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des fonctionnalités plus avancées.
 
 ## Section FAQ
-1. **Comment appliquer un décalage d'étirement à plusieurs diapositives ?**
-   - Parcourez la collection de diapositives et répétez le processus pour chaque diapositive.
-2. **Puis-je utiliser cette fonctionnalité avec d’autres formats d’image ?**
-   - Oui, Aspose.Slides prend en charge divers formats d'image tels que PNG, JPEG et BMP.
-3. **Que faire si ma présentation plante pendant le traitement ?**
-   - Assurez-vous d'une allocation de mémoire suffisante et vérifiez les chemins de fichiers pour détecter les erreurs.
-4. **Comment mettre à jour une diapositive existante avec un nouveau remplissage d'image ?**
-   - Accédez à la diapositive souhaitée et remplacez son cadre d'image actuel à l'aide de `addPictureFrame`.
-5. **Y a-t-il une limite au nombre d’images que je peux ajouter ?**
-   - Les performances peuvent varier en fonction des ressources système, mais Aspose.Slides gère efficacement les présentations volumineuses.
+
+**Comment appliquer un décalage d'étirement à plusieurs diapositives ?**  
+Parcourez la collection de diapositives et répétez le processus pour chaque diapositive.
+
+**Puis-je utiliser cette fonctionnalité avec d’autres formats d’image ?**  
+Oui, Aspose.Slides prend en charge divers formats d'image tels que PNG, JPEG et BMP.
+
+**Que faire si ma présentation plante pendant le traitement ?**  
+Assurez-vous d'une allocation de mémoire suffisante et vérifiez les chemins de fichiers pour détecter les erreurs.
+
+**Comment mettre à jour une diapositive existante avec un nouveau remplissage d'image ?**  
+Accédez à la diapositive souhaitée et remplacez son cadre d'image actuel à l'aide de `addPictureFrame`.
+
+**Y a-t-il une limite au nombre d’images que je peux ajouter ?**  
+Les performances peuvent varier en fonction des ressources système, mais Aspose.Slides gère efficacement les présentations volumineuses.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

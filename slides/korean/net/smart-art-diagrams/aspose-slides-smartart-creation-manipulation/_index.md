@@ -135,16 +135,21 @@ Aspose.Slides for .NET을 사용하여 SmartArt 그래픽을 만들고 조작하
 다양한 레이아웃과 노드 조작을 실험해 보면서 프로젝트에서 SmartArt를 더욱 창의적으로 활용하는 방법을 알아보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - PowerPoint 파일을 프로그래밍 방식으로 관리하기 위한 포괄적인 라이브러리입니다.
-2. **Aspose.Slides를 무료로 사용할 수 있나요?**
-   - 네, 체험판 라이선스를 통해서는 가능하지만, 정식 버전에 비해 제한 사항이 있습니다.
-3. **SmartArt에 노드를 추가하려면 어떻게 해야 하나요?**
-   - 사용하세요 `AddNode` 기존 SmartArt 개체에 대한 메서드입니다.
-4. **SmartArt에서 노드가 숨겨져 있는지 확인할 수 있나요?**
-   - 네, 접근하여 `IsHidden` SmartArt 노드의 속성입니다.
-5. **Aspose.Slides의 사용 사례는 어떤 것이 있나요?**
-   - 프레젠테이션 생성을 자동화하고, 보고서 시각적 요소를 강화하는 등의 작업이 가능합니다.
+
+**Aspose.Slides for .NET이란 무엇인가요?**  
+PowerPoint 파일을 프로그래밍 방식으로 관리하기 위한 포괄적인 라이브러리입니다.
+
+**Aspose.Slides를 무료로 사용할 수 있나요?**  
+네, 체험판 라이선스를 통해서는 가능하지만, 정식 버전에 비해 제한 사항이 있습니다.
+
+**SmartArt에 노드를 추가하려면 어떻게 해야 하나요?**  
+사용하세요 `AddNode` 기존 SmartArt 개체에 대한 메서드입니다.
+
+**SmartArt에서 노드가 숨겨져 있는지 확인할 수 있나요?**  
+네, 접근하여 `IsHidden` SmartArt 노드의 속성입니다.
+
+**Aspose.Slides의 사용 사례는 어떤 것이 있나요?**  
+프레젠테이션 생성을 자동화하고, 보고서 시각적 요소를 강화하는 등의 작업이 가능합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides .NET 문서](https://reference.aspose.com/slides/net/)

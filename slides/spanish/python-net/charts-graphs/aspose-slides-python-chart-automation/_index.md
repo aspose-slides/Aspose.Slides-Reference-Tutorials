@@ -127,20 +127,20 @@ En este tutorial, aprendiste a crear y validar el diseño de un gráfico con Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` en tu terminal.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` en tu terminal.
 
-2. **¿Puedo utilizar una versión de prueba gratuita para fines comerciales?**
-   - La prueba gratuita es adecuada para evaluación, pero requiere una licencia para entornos de producción.
+**¿Puedo utilizar una versión de prueba gratuita para fines comerciales?**  
+La prueba gratuita es adecuada para evaluación, pero requiere una licencia para entornos de producción.
 
-3. **¿Qué tipos de gráficos son compatibles?**
-   - Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de columnas agrupadas, de barras, de líneas y circulares.
+**¿Qué tipos de gráficos son compatibles?**  
+Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de columnas agrupadas, de barras, de líneas y circulares.
 
-4. **¿Cómo puedo personalizar la apariencia de mis gráficos?**
-   - Utilice propiedades como `chart.chart_title.text_frame.text` para modificar títulos o `chart.series[i].format.fill.fore_color` para colores.
+**¿Cómo puedo personalizar la apariencia de mis gráficos?**  
+Utilice propiedades como `chart.chart_title.text_frame.text` para modificar títulos o `chart.series[i].format.fill.fore_color` para colores.
 
-5. **¿Dónde puedo encontrar más documentación?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
+**¿Dónde puedo encontrar más documentación?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
 
 ## Recursos
 

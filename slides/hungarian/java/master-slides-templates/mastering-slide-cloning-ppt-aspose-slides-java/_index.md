@@ -106,16 +106,22 @@ Az Aspose.Slides Java-ban történő használatakor a teljesítmény optimalizá
 ## Következtetés
 Ebben az oktatóanyagban megtanultad, hogyan klónozhatsz diákat egy PowerPoint-bemutatón belül az Aspose.Slides for Java segítségével. Ez a hatékony funkció időt takaríthat meg, és biztosíthatja a prezentációk közötti egységességet. Az Aspose.Slides kínálta lehetőségek további felfedezéséhez érdemes lehet belemerülni a fejlettebb funkciókba, mint például a diaátmenetek vagy az adatvezérelt tartalomgenerálás.
 ## GYIK szekció
-1. **Mi a minimális JDK verzió, amire szüksége van az Aspose.Slides-hoz?**
-   - JDK 16 vagy újabb verzió ajánlott.
-2. **Hogyan oldhatom meg a "ClassNotFoundException" hibát Maven használatakor?**
-   - Biztosítsa a `pom.xml` fájl tartalmazza a megfelelő függőséget, és hogy újratöltötted a projekt függőségeit.
-3. **Klónozhatok diákat különböző prezentációk között?**
-   - Igen, hasonló módszereket használhatsz ennek eléréséhez, ha mindkét prezentációt külön objektumokba töltöd be.
-4. **Milyen gyakori teljesítményproblémák vannak az Aspose.Slides használatával?**
-   - Memóriaszivárgások a meg nem szabadulásból `Presentation` példányok és túlzott erőforrás-használat nagy fájlok kezelésekor.
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Mi a minimális JDK verzió, amire szüksége van az Aspose.Slides-hoz?**  
+JDK 16 vagy újabb verzió ajánlott.
+
+**Hogyan oldhatom meg a "ClassNotFoundException" hibát Maven használatakor?**  
+Biztosítsa a `pom.xml` fájl tartalmazza a megfelelő függőséget, és hogy újratöltötted a projekt függőségeit.
+
+**Klónozhatok diákat különböző prezentációk között?**  
+Igen, hasonló módszereket használhatsz ennek eléréséhez, ha mindkét prezentációt külön objektumokba töltöd be.
+
+**Milyen gyakori teljesítményproblémák vannak az Aspose.Slides használatával?**  
+Memóriaszivárgások a meg nem szabadulásból `Presentation` példányok és túlzott erőforrás-használat nagy fájlok kezelésekor.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
 ## Erőforrás
 - Dokumentáció: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)
 - Letöltés: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/)

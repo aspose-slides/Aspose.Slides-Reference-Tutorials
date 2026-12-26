@@ -137,16 +137,21 @@ Bạn đã học cách tùy chỉnh tiêu đề HTML và nhúng phông chữ b�
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng cách tiếp cận này trong ứng dụng web không?** 
-   Có, bạn có thể tích hợp các kỹ thuật này vào các ứng dụng ASP.NET để chuyển đổi HTML động.
-2. **Nếu đường dẫn tệp CSS của tôi không đúng thì sao?**
-   Đảm bảo đường dẫn là tương đối với thư mục dự án hoặc cung cấp đường dẫn tuyệt đối.
-3. **Tôi phải xử lý các giấy phép phông chữ khác nhau như thế nào?**
-   Kiểm tra thỏa thuận cấp phép phông chữ trước khi nhúng vào tài liệu phân phối bên ngoài tổ chức của bạn.
-4. **Nó có tương thích với tất cả các phiên bản .NET không?**
-   Aspose.Slides cho .NET hỗ trợ nhiều phiên bản .NET Framework và Core, nhưng hãy luôn kiểm tra ma trận tương thích.
-5. **Có giải pháp nào thay thế Aspose.Slides để nhúng phông chữ không?**
-   Các thư viện khác như OpenXML có thể cung cấp các chức năng tương tự, mặc dù có cách tiếp cận triển khai khác nhau.
+
+**Tôi có thể sử dụng cách tiếp cận này trong ứng dụng web không?**  
+Có, bạn có thể tích hợp các kỹ thuật này vào các ứng dụng ASP.NET để chuyển đổi HTML động.
+
+**Nếu đường dẫn tệp CSS của tôi không đúng thì sao?**  
+Đảm bảo đường dẫn là tương đối với thư mục dự án hoặc cung cấp đường dẫn tuyệt đối.
+
+**Tôi phải xử lý các giấy phép phông chữ khác nhau như thế nào?**  
+Kiểm tra thỏa thuận cấp phép phông chữ trước khi nhúng vào tài liệu phân phối bên ngoài tổ chức của bạn.
+
+**Nó có tương thích với tất cả các phiên bản .NET không?**  
+Aspose.Slides cho .NET hỗ trợ nhiều phiên bản .NET Framework và Core, nhưng hãy luôn kiểm tra ma trận tương thích.
+
+**Có giải pháp nào thay thế Aspose.Slides để nhúng phông chữ không?**  
+Các thư viện khác như OpenXML có thể cung cấp các chức năng tương tự, mặc dù có cách tiếp cận triển khai khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

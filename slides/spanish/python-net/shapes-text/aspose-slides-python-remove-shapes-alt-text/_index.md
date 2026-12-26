@@ -128,16 +128,20 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo eliminar f
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el texto alternativo en PowerPoint?**
-   - El texto alternativo sirve como descriptor de formas, permitiendo su identificación y manipulación mediante scripts.
-2. **¿Puedo eliminar varias formas con el mismo texto alternativo a la vez?**
-   - Sí, iterar sobre la lista de formas le permite seleccionar todas las coincidencias para eliminarlas.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice el uso de la memoria eliminando los objetos correctamente y procesando las diapositivas en lotes si es necesario.
-4. **¿Es posible modificar otras propiedades de forma usando Aspose.Slides?**
-   - Por supuesto, la biblioteca ofrece una amplia funcionalidad para modificar varios atributos de las formas.
-5. **¿Cuáles son algunos errores comunes al eliminar formas?**
-   - Los problemas más comunes incluyen la coincidencia incorrecta de texto alternativo y el intento de realizar operaciones en presentaciones desechadas.
+**¿Qué es el texto alternativo en PowerPoint?**  
+El texto alternativo sirve como descriptor de formas, permitiendo su identificación y manipulación mediante scripts.
+
+**¿Puedo eliminar varias formas con el mismo texto alternativo a la vez?**  
+Sí, iterar sobre la lista de formas le permite seleccionar todas las coincidencias para eliminarlas.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice el uso de la memoria eliminando los objetos correctamente y procesando las diapositivas en lotes si es necesario.
+
+**¿Es posible modificar otras propiedades de forma usando Aspose.Slides?**  
+Por supuesto, la biblioteca ofrece una amplia funcionalidad para modificar varios atributos de las formas.
+
+**¿Cuáles son algunos errores comunes al eliminar formas?**  
+Los problemas más comunes incluyen la coincidencia incorrecta de texto alternativo y el intento de realizar operaciones en presentaciones desechadas.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

@@ -174,15 +174,20 @@ Ten samouczek poprowadził Cię przez dodawanie i usuwanie komentarzy nadrzędny
 - Rozważ integrację Aspose.Slides Java z innymi narzędziami w celu automatyzacji zadań związanych z prezentacją.
 
 ## Sekcja FAQ
-1. **Czym są komentarze rodziców?**
-   - Komentarze rodziców stanowią podstawowe adnotacje na slajdzie, do których można dołączać odpowiedzi, co sprzyja uzyskaniu uporządkowanego feedbacku.
-2. **Jak radzić sobie z wieloma autorami komentarzy?**
-   - Dodaj różne `ICommentAuthor` instancje reprezentujące każdego autora i dołączyć ich komentarze.
-3. **Czy mogę usunąć tylko konkretne odpowiedzi, nie wpływając na główny komentarz?**
-   - Obecnie usunięcie komentarza nadrzędnego usuwa również jego odpowiedzi. Rozważ ręczne zarządzanie komentarzami, jeśli konieczne jest selektywne usuwanie.
-4. **Jakie są najczęstsze problemy z wydajnością Aspose.Slides w Javie?**
-   - Wydajność może się pogorszyć w przypadku bardzo dużych prezentacji; należy ją zoptymalizować poprzez efektywne zarządzanie pamięcią i przetwarzanie.
-5. **Gdzie mogę uzyskać pomoc dotyczącą zaawansowanego wykorzystania Aspose.Slides?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) Aby uzyskać wsparcie społeczności lub skontaktować się z działem obsługi klienta, aby uzyskać dalszą pomoc.
+
+**Czym są komentarze rodziców?**  
+Komentarze rodziców stanowią podstawowe adnotacje na slajdzie, do których można dołączać odpowiedzi, co sprzyja uzyskaniu uporządkowanego feedbacku.
+
+**Jak radzić sobie z wieloma autorami komentarzy?**  
+Dodaj różne `ICommentAuthor` instancje reprezentujące każdego autora i dołączyć ich komentarze.
+
+**Czy mogę usunąć tylko konkretne odpowiedzi, nie wpływając na główny komentarz?**  
+Obecnie usunięcie komentarza nadrzędnego usuwa również jego odpowiedzi. Rozważ ręczne zarządzanie komentarzami, jeśli konieczne jest selektywne usuwanie.
+
+**Jakie są najczęstsze problemy z wydajnością Aspose.Slides w Javie?**  
+Wydajność może się pogorszyć w przypadku bardzo dużych prezentacji; należy ją zoptymalizować poprzez efektywne zarządzanie pamięcią i przetwarzanie.
+
+**Gdzie mogę uzyskać pomoc dotyczącą zaawansowanego wykorzystania Aspose.Slides?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) Aby uzyskać wsparcie społeczności lub skontaktować się z działem obsługi klienta, aby uzyskać dalszą pomoc.
 
 ## Zasoby

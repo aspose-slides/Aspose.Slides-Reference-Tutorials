@@ -167,17 +167,21 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarını otomatikleştirerek �
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java'ya yeni başladıysam Aspose.Slides'ı nasıl kurarım?**
-   - Öncelikle JDK'yı yükleyip IntelliJ IDEA veya Eclipse gibi bir Java IDE'si kurabilirsiniz.
-   
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, temel özellikleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
-3. **Aspose.Slides giriş/çıkış için hangi dosya formatlarını destekler?**
-   - PPT, PPTX ve diğer popüler sunum formatlarını destekler.
-4. **Sunumları yüklerken oluşan hataları nasıl çözebilirim?**
-   - İstisnaları yönetmek ve kaynakların düzgün bir şekilde serbest bırakılmasını sağlamak için try-catch bloklarını kullanın.
-5. **Aspose.Slides ile slayt geçişlerini otomatikleştirmek mümkün müdür?**
-   - Evet, daha akıcı bir sunum akışı için slayt geçişlerini programlı olarak ayarlayabilirsiniz.
+
+**Java'ya yeni başladıysam Aspose.Slides'ı nasıl kurarım?**  
+Öncelikle JDK'yı yükleyip IntelliJ IDEA veya Eclipse gibi bir Java IDE'si kurabilirsiniz.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, temel özellikleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
+
+**Aspose.Slides giriş/çıkış için hangi dosya formatlarını destekler?**  
+PPT, PPTX ve diğer popüler sunum formatlarını destekler.
+
+**Sunumları yüklerken oluşan hataları nasıl çözebilirim?**  
+İstisnaları yönetmek ve kaynakların düzgün bir şekilde serbest bırakılmasını sağlamak için try-catch bloklarını kullanın.
+
+**Aspose.Slides ile slayt geçişlerini otomatikleştirmek mümkün müdür?**  
+Evet, daha akıcı bir sunum akışı için slayt geçişlerini programlı olarak ayarlayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/)

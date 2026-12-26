@@ -93,16 +93,21 @@ Aprendiste a convertir archivos .ppt a .pptx con Aspose.Slides para Python. Este
 Explore características adicionales de Aspose.Slides o intente integrar esta funcionalidad de conversión en proyectos más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para gestionar archivos de PowerPoint mediante programación.
-2. **¿Puedo convertir varios archivos PPT a la vez?**
-   - Sí, utilizando técnicas de procesamiento por lotes.
-3. **¿Se requiere una licencia para una funcionalidad completa?**
-   - Para todas las funciones, sí; aunque hay una prueba gratuita disponible.
-4. **¿Cómo puedo solucionar problemas con las rutas de archivos?**
-   - Verifique nuevamente las rutas de su directorio y asegúrese de que estén formateadas correctamente.
-5. **¿Dónde puedo encontrar funciones más avanzadas de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
+
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para gestionar archivos de PowerPoint mediante programación.
+
+**¿Puedo convertir varios archivos PPT a la vez?**  
+Sí, utilizando técnicas de procesamiento por lotes.
+
+**¿Se requiere una licencia para una funcionalidad completa?**  
+Para todas las funciones, sí; aunque hay una prueba gratuita disponible.
+
+**¿Cómo puedo solucionar problemas con las rutas de archivos?**  
+Verifique nuevamente las rutas de su directorio y asegúrese de que estén formateadas correctamente.
+
+**¿Dónde puedo encontrar funciones más avanzadas de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de diapositivas de Aspose](https://reference.aspose.com/slides/python-net/).

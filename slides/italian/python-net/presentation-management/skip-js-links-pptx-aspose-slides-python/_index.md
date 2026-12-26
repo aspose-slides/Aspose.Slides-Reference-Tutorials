@@ -115,16 +115,21 @@ Abbiamo spiegato come ignorare i link JavaScript nelle esportazioni di PowerPoin
 Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Posso saltare altri tipi di link nella mia presentazione?**
-   - Attualmente, l'opzione è specifica per i link JavaScript. Tuttavia, puoi esplorare altre impostazioni di Aspose.Slides per un controllo più ampio sui contenuti.
-2. **Cosa succede se riscontro degli errori durante l'esportazione?**
-   - Verifica i percorsi dei file e assicurati che la versione della tua libreria supporti la funzionalità. Controlla i log degli errori per informazioni dettagliate.
-3. **Questa funzionalità è disponibile in tutte le versioni di Aspose.Slides?**
-   - La disponibilità delle funzionalità può variare; consultare le note di rilascio più recenti per i dettagli sulle funzionalità supportate.
-4. **In che modo saltare i link migliora le prestazioni?**
-   - Riduce le dimensioni e la complessità dei file, garantendo tempi di caricamento più rapidi e un'esperienza utente più fluida.
-5. **Posso applicare più opzioni di esportazione contemporaneamente?**
-   - Sì, puoi configurare vari `PptxOptions` impostazioni per personalizzare con precisione il processo di esportazione.
+
+**Posso saltare altri tipi di link nella mia presentazione?**  
+Attualmente, l'opzione è specifica per i link JavaScript. Tuttavia, puoi esplorare altre impostazioni di Aspose.Slides per un controllo più ampio sui contenuti.
+
+**Cosa succede se riscontro degli errori durante l'esportazione?**  
+Verifica i percorsi dei file e assicurati che la versione della tua libreria supporti la funzionalità. Controlla i log degli errori per informazioni dettagliate.
+
+**Questa funzionalità è disponibile in tutte le versioni di Aspose.Slides?**  
+La disponibilità delle funzionalità può variare; consultare le note di rilascio più recenti per i dettagli sulle funzionalità supportate.
+
+**In che modo saltare i link migliora le prestazioni?**  
+Riduce le dimensioni e la complessità dei file, garantendo tempi di caricamento più rapidi e un'esperienza utente più fluida.
+
+**Posso applicare più opzioni di esportazione contemporaneamente?**  
+Sì, puoi configurare vari `PptxOptions` impostazioni per personalizzare con precisione il processo di esportazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/python-net/)

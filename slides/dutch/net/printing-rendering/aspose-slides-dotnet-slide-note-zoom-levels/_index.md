@@ -151,20 +151,20 @@ Je hebt nu geleerd hoe je zoomniveaus in PowerPoint-presentaties kunt aanpassen 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides .NET?**
-   - Een krachtige bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken, met functies zoals het instellen van zoomniveaus, het toevoegen van animaties en meer.
+**Wat is Aspose.Slides .NET?**  
+Een krachtige bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken, met functies zoals het instellen van zoomniveaus, het toevoegen van animaties en meer.
 
-2. **Hoe ga ik om met verschillende schermresoluties bij het instellen van zoomniveaus?**
-   - Test uw presentatie op meerdere apparaten om de leesbaarheid in verschillende resoluties te garanderen. Pas de schaalwaarden indien nodig aan voor een optimale weergave.
+**Hoe ga ik om met verschillende schermresoluties bij het instellen van zoomniveaus?**  
+Test uw presentatie op meerdere apparaten om de leesbaarheid in verschillende resoluties te garanderen. Pas de schaalwaarden indien nodig aan voor een optimale weergave.
 
-3. **Kan ik de zoominstellingen aanpassen nadat ik een presentatie heb opgeslagen?**
-   - Ja, open de opgeslagen presentatie met Aspose.Slides en wijzig de `Scale` eigenschappen indien nodig wijzigen voordat u het opnieuw opslaat.
+**Kan ik de zoominstellingen aanpassen nadat ik een presentatie heb opgeslagen?**  
+Ja, open de opgeslagen presentatie met Aspose.Slides en wijzig de `Scale` eigenschappen indien nodig wijzigen voordat u het opnieuw opslaat.
 
-4. **Wat als mijn wijzigingen niet op het scherm worden weergegeven tijdens een presentatie?**
-   - Zorg ervoor dat u de juiste PowerPoint-versie gebruikt die uw zoominstellingen ondersteunt en controleer de schaalwaarden nogmaals op nauwkeurigheid.
+**Wat als mijn wijzigingen niet op het scherm worden weergegeven tijdens een presentatie?**  
+Zorg ervoor dat u de juiste PowerPoint-versie gebruikt die uw zoominstellingen ondersteunt en controleer de schaalwaarden nogmaals op nauwkeurigheid.
 
-5. **Hoe kan ik meer te weten komen over de functies van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) om uitgebreide handleidingen en API-referenties te verkennen.
+**Hoe kan ik meer te weten komen over de functies van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) om uitgebreide handleidingen en API-referenties te verkennen.
 
 ## Bronnen
 - **Documentatie**Ontdek gedetailleerde handleidingen en API-referenties op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/).

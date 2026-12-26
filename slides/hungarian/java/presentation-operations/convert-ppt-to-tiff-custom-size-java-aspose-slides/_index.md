@@ -118,16 +118,22 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan konvertálhatunk PowerPoint
 - Fedezze fel a további integrációs lehetőségeket nagyobb rendszereken vagy alkalmazásokon belül.
 Készen állsz arra, hogy prezentációkonverziós készségeidet a következő szintre emeld? Vesd bele magad, és kezdd el alkalmazni ezeket a technikákat még ma!
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Ez egy hatékony könyvtár prezentációk kezeléséhez, beleértve a létrehozást, szerkesztést, konvertálást és egyebeket.
-2. **Hogyan szerezhetem meg az Aspose.Slides ingyenes próbaverzióját?**
-   - Látogassa meg a [Aspose weboldal](https://releases.aspose.com/slides/java/) ingyenes próbacsomag letöltéséhez.
-3. **Testreszabhatom a TIFF kimenet méreteit az Aspose.Slides segítségével?**
-   - Igen, megadhat egyedi képméreteket a `TiffOptions`.
-4. **Milyen gyakori problémák merülnek fel PPT TIFF-be konvertálása során Java-ban?**
-   - A problémák gyakran helytelen elérési út-konfigurációkkal vagy az erőforrások nem megfelelő felhasználásával járnak.
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk konvertálásakor?**
-   - Használjon megfelelő DPI-beállításokat, és biztosítsa a hatékony erőforrás-gazdálkodást az objektumok helyes elhelyezésével.
+
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Ez egy hatékony könyvtár prezentációk kezeléséhez, beleértve a létrehozást, szerkesztést, konvertálást és egyebeket.
+
+**Hogyan szerezhetem meg az Aspose.Slides ingyenes próbaverzióját?**  
+Látogassa meg a [Aspose weboldal](https://releases.aspose.com/slides/java/) ingyenes próbacsomag letöltéséhez.
+
+**Testreszabhatom a TIFF kimenet méreteit az Aspose.Slides segítségével?**  
+Igen, megadhat egyedi képméreteket a `TiffOptions`.
+
+**Milyen gyakori problémák merülnek fel PPT TIFF-be konvertálása során Java-ban?**  
+A problémák gyakran helytelen elérési út-konfigurációkkal vagy az erőforrások nem megfelelő felhasználásával járnak.
+
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk konvertálásakor?**  
+Használjon megfelelő DPI-beállításokat, és biztosítsa a hatékony erőforrás-gazdálkodást az objektumok helyes elhelyezésével.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)

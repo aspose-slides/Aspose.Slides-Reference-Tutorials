@@ -141,16 +141,21 @@ Nous avons expliqué comment créer un graphique SmartArt dans une présentation
 Nous vous encourageons à expérimenter ces fonctionnalités et à découvrir comment elles peuvent répondre au mieux à vos besoins !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Vous pouvez l'installer via Maven, Gradle ou téléchargement direct comme indiqué dans la section de configuration.
-2. **Puis-je personnaliser la disposition des formes SmartArt ?**
-   - Oui, Aspose.Slides prend en charge diverses mises en page comme BasicCycle, que vous pouvez explorer plus en détail dans sa documentation.
-3. **Quels sont les problèmes courants lors de l’extraction de vignettes ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des erreurs d'autorisation ; assurez-vous que votre répertoire de sortie est correctement configuré.
-4. **Est-il possible d'utiliser cette fonctionnalité avec d'autres frameworks Java ?**
-   - Absolument ! Aspose.Slides peut être intégré à n'importe quel projet Java, quel que soit le framework utilisé.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Envisagez de décomposer les tâches et d’éliminer correctement les objets après le traitement pour gérer efficacement l’utilisation de la mémoire.
+
+**Comment installer Aspose.Slides pour Java ?**  
+Vous pouvez l'installer via Maven, Gradle ou téléchargement direct comme indiqué dans la section de configuration.
+
+**Puis-je personnaliser la disposition des formes SmartArt ?**  
+Oui, Aspose.Slides prend en charge diverses mises en page comme BasicCycle, que vous pouvez explorer plus en détail dans sa documentation.
+
+**Quels sont les problèmes courants lors de l’extraction de vignettes ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des erreurs d'autorisation ; assurez-vous que votre répertoire de sortie est correctement configuré.
+
+**Est-il possible d'utiliser cette fonctionnalité avec d'autres frameworks Java ?**  
+Absolument ! Aspose.Slides peut être intégré à n'importe quel projet Java, quel que soit le framework utilisé.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez de décomposer les tâches et d’éliminer correctement les objets après le traitement pour gérer efficacement l’utilisation de la mémoire.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

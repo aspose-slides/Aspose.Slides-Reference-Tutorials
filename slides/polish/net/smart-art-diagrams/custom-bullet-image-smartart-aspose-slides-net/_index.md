@@ -137,20 +137,20 @@ Postępując zgodnie z tym przewodnikiem, udało Ci się dostosować węzeł Sma
 
 ## Sekcja FAQ
 
-1. **Jak mogę zmienić rozmiar obrazu pocisku?**
-   - Dostosuj `Stretch` tryb umożliwiający dopasowanie obrazów o różnych rozmiarach lub ręczną zmianę rozmiaru przed ich dodaniem.
+**Jak mogę zmienić rozmiar obrazu pocisku?**  
+Dostosuj `Stretch` tryb umożliwiający dopasowanie obrazów o różnych rozmiarach lub ręczną zmianę rozmiaru przed ich dodaniem.
 
-2. **Jakie formaty plików są obsługiwane w przypadku niestandardowych punktów?**
-   - Obsługiwane są popularne formaty, takie jak JPEG, PNG i BMP. Aby zagwarantować zgodność, należy konwertować pliki w razie potrzeby.
+**Jakie formaty plików są obsługiwane w przypadku niestandardowych punktów?**  
+Obsługiwane są popularne formaty, takie jak JPEG, PNG i BMP. Aby zagwarantować zgodność, należy konwertować pliki w razie potrzeby.
 
-3. **Czy mogę zastosować tę personalizację do wszystkich węzłów w grafice SmartArt?**
-   - Tak, powtórz `smart.AllNodes` i zastosuj podobne ustawienia do każdego węzła.
+**Czy mogę zastosować tę personalizację do wszystkich węzłów w grafice SmartArt?**  
+Tak, powtórz `smart.AllNodes` i zastosuj podobne ustawienia do każdego węzła.
 
-4. **Co mam zrobić, jeśli mój obraz się nie ładuje?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy obraz znajduje się w tej lokalizacji.
+**Co mam zrobić, jeśli mój obraz się nie ładuje?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy obraz znajduje się w tej lokalizacji.
 
-5. **W jaki sposób mogę jeszcze bardziej dostosować grafikę SmartArt?**
-   - Odkryj inne nieruchomości `ISmartArt` I `ISmartArtNode` aby dostosować kolory, style i inne.
+**W jaki sposób mogę jeszcze bardziej dostosować grafikę SmartArt?**  
+Odkryj inne nieruchomości `ISmartArt` I `ISmartArtNode` aby dostosować kolory, style i inne.
 
 ## Zasoby
 

@@ -133,16 +133,21 @@ Seguendo questa guida, hai imparato a creare un grafico a mappa interattiva in P
 Pronti a portare le vostre presentazioni a un livello superiore? Iniziate a implementare i grafici a mappa oggi stesso!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Slides per .NET?**
-   - Si tratta di una potente libreria per creare e manipolare le presentazioni PowerPoint a livello di programmazione.
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Puoi iniziare con una prova gratuita per valutarne le funzionalità.
-3. **Come posso aggiungere punti dati a un grafico di mappa?**
-   - Utilizzare il `ChartDataWorkbook` oggetto per associare punti dati a entità geografiche nella serie.
-4. **Quali sono alcuni problemi comuni durante la creazione di grafici?**
-   - Assicurati di disporre di dati accurati e controlla eventuali riferimenti mancanti o configurazioni errate nel tuo codice.
-5. **Dove posso trovare altre risorse su Aspose.Slides?**
-   - Visita il [documentazione ufficiale](https://reference.aspose.com/slides/net/) per guide complete e riferimenti API.
+
+**A cosa serve Aspose.Slides per .NET?**  
+Si tratta di una potente libreria per creare e manipolare le presentazioni PowerPoint a livello di programmazione.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Puoi iniziare con una prova gratuita per valutarne le funzionalità.
+
+**Come posso aggiungere punti dati a un grafico di mappa?**  
+Utilizzare il `ChartDataWorkbook` oggetto per associare punti dati a entità geografiche nella serie.
+
+**Quali sono alcuni problemi comuni durante la creazione di grafici?**  
+Assicurati di disporre di dati accurati e controlla eventuali riferimenti mancanti o configurazioni errate nel tuo codice.
+
+**Dove posso trovare altre risorse su Aspose.Slides?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/slides/net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/slides/net/

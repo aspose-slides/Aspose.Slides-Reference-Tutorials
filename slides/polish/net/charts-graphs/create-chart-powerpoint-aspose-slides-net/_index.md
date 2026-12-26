@@ -119,16 +119,21 @@ Następne kroki obejmują eksplorację innych typów wykresów i zaawansowanych 
 **Wezwanie do działania:** Spróbuj zastosować te techniki w swoim kolejnym projekcie, aby usprawnić proces tworzenia prezentacji!
 
 ## Sekcja FAQ
-1. **Czy mogę dodać wiele wykresów na jednym slajdzie?**
-   - Tak, możesz dodać wiele wystąpień wykresu, stosując podobne metody, aby rozmieścić je według potrzeb.
-2. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje zarówno .NET Framework, jak i .NET Core. Zawsze sprawdzaj informacje o zgodności w dokumentacji.
-3. **Jak zmienić typ wykresu?**
-   - Użyj różnych `ChartType` wyliczenia takie jak `Bar`, `Line`, Lub `Pie`.
-4. **Co zrobić, jeśli plik prezentacji jest za duży?**
-   - Zoptymalizuj poprzez zmniejszenie liczby slajdów, użycie mniejszej liczby grafik i zapewnienie efektywnego wykorzystania pamięci.
-5. **Czy Aspose.Slides obsługuje złożone pliki PowerPoint?**
-   - Tak, obsługuje zaawansowane funkcje, takie jak animacje, przejścia i elementy multimedialne.
+
+**Czy mogę dodać wiele wykresów na jednym slajdzie?**  
+Tak, możesz dodać wiele wystąpień wykresu, stosując podobne metody, aby rozmieścić je według potrzeb.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje zarówno .NET Framework, jak i .NET Core. Zawsze sprawdzaj informacje o zgodności w dokumentacji.
+
+**Jak zmienić typ wykresu?**  
+Użyj różnych `ChartType` wyliczenia takie jak `Bar`, `Line`, Lub `Pie`.
+
+**Co zrobić, jeśli plik prezentacji jest za duży?**  
+Zoptymalizuj poprzez zmniejszenie liczby slajdów, użycie mniejszej liczby grafik i zapewnienie efektywnego wykorzystania pamięci.
+
+**Czy Aspose.Slides obsługuje złożone pliki PowerPoint?**  
+Tak, obsługuje zaawansowane funkcje, takie jak animacje, przejścia i elementy multimedialne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

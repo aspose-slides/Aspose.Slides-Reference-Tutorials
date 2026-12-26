@@ -179,16 +179,20 @@ További tanulási lehetőségekért fedezd fel az Aspose.Slides fejlettebb diag
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadja a könyvtárat a környezetéhez.
-2. **Elforgathatom a szöveget bármilyen prezentációs formátumban?**
-   - Igen, az Aspose.Slides támogatja mind a PPT, mind a PPTX formátumokat.
-3. **Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**
-   - Módosítsa a diagram/szövegkeretek helyzetét vagy méretét az átfedés elkerülése érdekében.
-4. **Van-e korlátozás arra vonatkozóan, hogy mennyire forgathatom el a szöveget?**
-   - A szövegforgatás rugalmas, de a legjobb eredmény érdekében ügyeljen az olvashatóságra.
-5. **Hogyan tudom ezt valós projektekben alkalmazni?**
-   - Integrálja az Aspose.Slides-t olyan alkalmazásokba, amelyek automatizált prezentációk létrehozását vagy szerkesztését igénylik.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadja a könyvtárat a környezetéhez.
+
+**Elforgathatom a szöveget bármilyen prezentációs formátumban?**  
+Igen, az Aspose.Slides támogatja mind a PPT, mind a PPTX formátumokat.
+
+**Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**  
+Módosítsa a diagram/szövegkeretek helyzetét vagy méretét az átfedés elkerülése érdekében.
+
+**Van-e korlátozás arra vonatkozóan, hogy mennyire forgathatom el a szöveget?**  
+A szövegforgatás rugalmas, de a legjobb eredmény érdekében ügyeljen az olvashatóságra.
+
+**Hogyan tudom ezt valós projektekben alkalmazni?**  
+Integrálja az Aspose.Slides-t olyan alkalmazásokba, amelyek automatizált prezentációk létrehozását vagy szerkesztését igénylik.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

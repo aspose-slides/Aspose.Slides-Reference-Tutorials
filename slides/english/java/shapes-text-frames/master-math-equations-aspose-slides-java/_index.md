@@ -185,22 +185,17 @@ Ready to get started? Visit the [Aspose.Slides for Java documentation](https://r
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides using Maven or Gradle?**
-   
-   Follow the steps outlined in the "Setting Up Aspose.Slides for Java" section to add dependencies via Maven or Gradle.
+**How do I install Aspose.Slides using Maven or Gradle?**  
+Follow the steps outlined in the "Setting Up Aspose.Slides for Java" section to add dependencies via Maven or Gradle.
 
-2. **What should I do if my math equations are not rendering correctly?**
-   
-   Check your `MathematicalText` formatting and ensure all joins and superscripts are set properly.
+**What should I do if my math equations are not rendering correctly?**  
+Check your `MathematicalText` formatting and ensure all joins and superscripts are set properly.
 
-3. **Can I use Aspose.Slides for Java in commercial applications?**
-   
-   Yes, but you'll need to obtain a license from [Aspose](https://purchase.aspose.com/buy).
+**Can I use Aspose.Slides for Java in commercial applications?**  
+Yes, but you'll need to obtain a license from [Aspose](https://purchase.aspose.com/buy).
 
-4. **Is there support for other programming languages?**
-   
-   Yes, Aspose offers libraries for .NET, C++, and more.
+**Is there support for other programming languages?**  
+Yes, Aspose offers libraries for .NET, C++, and more.
 
-5. **How can I optimize performance when working with large presentations?**
-   
-   Manage resources effectively and dispose of unused objects promptly.
+**How can I optimize performance when working with large presentations?**  
+Manage resources effectively and dispose of unused objects promptly.

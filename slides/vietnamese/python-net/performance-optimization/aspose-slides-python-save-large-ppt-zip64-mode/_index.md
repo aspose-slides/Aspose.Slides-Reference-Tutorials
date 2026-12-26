@@ -134,16 +134,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chế độ ZIP64 là gì và tại sao nó lại quan trọng?**
-   - Chế độ ZIP64 cho phép lưu các tệp lớn mà không bị giới hạn kích thước, rất cần thiết cho các bài thuyết trình dữ liệu mở rộng.
-2. **Làm sao để biết bài thuyết trình của tôi có cần nén ZIP64 không?**
-   - Nếu kích thước tệp của bạn vượt quá 4GB hoặc bạn đang xử lý nhiều phương tiện nhúng, hãy cân nhắc sử dụng ZIP64.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bản dùng thử miễn phí cho phép sử dụng đầy đủ chức năng để thử nghiệm.
-4. **Một số vấn đề thường gặp khi lưu bài thuyết trình trong Python là gì?**
-   - Giới hạn kích thước tệp và xung đột phiên bản thư viện là những vấn đề thường gặp.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides với Python ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
+**Chế độ ZIP64 là gì và tại sao nó lại quan trọng?**  
+Chế độ ZIP64 cho phép lưu các tệp lớn mà không bị giới hạn kích thước, rất cần thiết cho các bài thuyết trình dữ liệu mở rộng.
+
+**Làm sao để biết bài thuyết trình của tôi có cần nén ZIP64 không?**  
+Nếu kích thước tệp của bạn vượt quá 4GB hoặc bạn đang xử lý nhiều phương tiện nhúng, hãy cân nhắc sử dụng ZIP64.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bản dùng thử miễn phí cho phép sử dụng đầy đủ chức năng để thử nghiệm.
+
+**Một số vấn đề thường gặp khi lưu bài thuyết trình trong Python là gì?**  
+Giới hạn kích thước tệp và xung đột phiên bản thư viện là những vấn đề thường gặp.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides với Python ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

@@ -114,20 +114,20 @@ Hãy thử tự mình triển khai giải pháp và khám phá thêm các chức
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thiết lập thư viện trên hệ thống của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thiết lập thư viện trên hệ thống của bạn.
 
-2. **Những vấn đề thường gặp khi truy cập thông tin thuyết trình là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và xử lý các trường hợp ngoại lệ như tệp bị thiếu hoặc định dạng không đúng.
+**Những vấn đề thường gặp khi truy cập thông tin thuyết trình là gì?**  
+Đảm bảo đường dẫn tệp chính xác và xử lý các trường hợp ngoại lệ như tệp bị thiếu hoặc định dạng không đúng.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
 
-4. **Làm thế nào để quản lý bộ nhớ hiệu quả với các tệp PowerPoint lớn?**
-   - Loại bỏ các đối tượng và giải phóng tài nguyên sau khi xử lý hoàn tất.
+**Làm thế nào để quản lý bộ nhớ hiệu quả với các tệp PowerPoint lớn?**  
+Loại bỏ các đối tượng và giải phóng tài nguyên sau khi xử lý hoàn tất.
 
-5. **Aspose.Slides hỗ trợ những định dạng tệp nào khác?**
-   - Bên cạnh PPTX, nó còn hỗ trợ nhiều định dạng Microsoft Office khác như PPT, PDF, v.v.
+**Aspose.Slides hỗ trợ những định dạng tệp nào khác?**  
+Bên cạnh PPTX, nó còn hỗ trợ nhiều định dạng Microsoft Office khác như PPT, PDF, v.v.
 
 ## Tài nguyên
 

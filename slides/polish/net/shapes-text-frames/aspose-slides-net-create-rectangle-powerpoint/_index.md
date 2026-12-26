@@ -171,20 +171,20 @@ Wypróbuj te techniki w swoim kolejnym projekcie i zobacz, jaką różnicę moż
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i manipulowanie prezentacjami PowerPoint.
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i manipulowanie prezentacjami PowerPoint.
 
-2. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Zainstaluj za pomocą interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, tak jak pokazano w sekcji konfiguracji.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Zainstaluj za pomocą interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, tak jak pokazano w sekcji konfiguracji.
 
-3. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji na pełny dostęp do funkcji.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji na pełny dostęp do funkcji.
 
-4. **Jak zapisać prezentację programowo?**
-   - Użyj `Save` metoda na twoją `Presentation` obiekt, określający ścieżkę do pliku i format (np. SaveFormat.Pptx).
+**Jak zapisać prezentację programowo?**  
+Użyj `Save` metoda na twoją `Presentation` obiekt, określający ścieżkę do pliku i format (np. SaveFormat.Pptx).
 
-5. **Co zrobić, jeśli podczas zapisywania pliku mój katalog nie istnieje?**
-   - Wykonaj sprawdzenia katalogów, jak pokazano w tym samouczku, aby utworzyć katalogi, gdy zajdzie taka potrzeba.
+**Co zrobić, jeśli podczas zapisywania pliku mój katalog nie istnieje?**  
+Wykonaj sprawdzenia katalogów, jak pokazano w tym samouczku, aby utworzyć katalogi, gdy zajdzie taka potrzeba.
 
 ## Zasoby
 

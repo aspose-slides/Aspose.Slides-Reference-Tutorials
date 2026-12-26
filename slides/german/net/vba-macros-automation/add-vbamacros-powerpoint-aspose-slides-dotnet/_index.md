@@ -145,16 +145,21 @@ Beim Arbeiten mit Aspose.Slides und VBA in .NET:
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für .NET VBA-Makros zu einer PowerPoint-Präsentation hinzufügen. Diese Funktion kann Ihre Präsentationen deutlich verbessern und Aufgaben effizient automatisieren. Erfahren Sie mehr, indem Sie komplexe Makros hinzufügen oder andere APIs integrieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können es im Evaluierungsmodus verwenden, einige Funktionen sind jedoch eingeschränkt.
-2. **Was wäre, wenn die `stdole` Bibliothek ist auf meinem System nicht verfügbar?**
-   - Stellen Sie sicher, dass Ihre Office-Installation vollständig ist und die Pfade zu den Bibliotheken richtig eingestellt sind.
-3. **Wie gehe ich mit Fehlern während der Makroausführung um?**
-   - Verwenden Sie Try-Catch-Blöcke in Ihrem VBA-Code zur Fehlerbehandlung.
-4. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Ja, aber es ist wichtig, die Ressourcen zu verwalten und die Leistung wie besprochen zu optimieren.
-5. **Gibt es eine Begrenzung für die Anzahl der Makros, die ich hinzufügen kann?**
-   - Es gibt keine spezifische Begrenzung, aber befolgen Sie die Best Practices zur Wartung.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können es im Evaluierungsmodus verwenden, einige Funktionen sind jedoch eingeschränkt.
+
+**Was wäre, wenn die `stdole` Bibliothek ist auf meinem System nicht verfügbar?**  
+Stellen Sie sicher, dass Ihre Office-Installation vollständig ist und die Pfade zu den Bibliotheken richtig eingestellt sind.
+
+**Wie gehe ich mit Fehlern während der Makroausführung um?**  
+Verwenden Sie Try-Catch-Blöcke in Ihrem VBA-Code zur Fehlerbehandlung.
+
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, aber es ist wichtig, die Ressourcen zu verwalten und die Leistung wie besprochen zu optimieren.
+
+**Gibt es eine Begrenzung für die Anzahl der Makros, die ich hinzufügen kann?**  
+Es gibt keine spezifische Begrenzung, aber befolgen Sie die Best Practices zur Wartung.
 
 ## Ressourcen
 - [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

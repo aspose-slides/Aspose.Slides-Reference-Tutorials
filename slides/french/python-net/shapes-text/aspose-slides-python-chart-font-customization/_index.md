@@ -154,20 +154,20 @@ En suivant ce tutoriel, vous avez appris à personnaliser les propriétés de po
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour créer, modifier et gérer des présentations PowerPoint par programmation à l'aide de Python.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour créer, modifier et gérer des présentations PowerPoint par programmation à l'aide de Python.
 
-2. **Comment appliquer différents styles de police à mon tableau de données graphique ?**
-   - Utilisez le `font_name` propriété à l'intérieur `portion_format` pour définir des polices spécifiques comme Arial ou Times New Roman.
+**Comment appliquer différents styles de police à mon tableau de données graphique ?**  
+Utilisez le `font_name` propriété à l'intérieur `portion_format` pour définir des polices spécifiques comme Arial ou Times New Roman.
 
-3. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Vous pouvez télécharger et utiliser une version d'essai avec restrictions. Une licence temporaire est disponible pour une utilisation prolongée pendant le développement.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Vous pouvez télécharger et utiliser une version d'essai avec restrictions. Une licence temporaire est disponible pour une utilisation prolongée pendant le développement.
 
-4. **Est-il possible de changer la couleur de police des tableaux de données des graphiques ?**
-   - Oui, ajuster `portion_format.fill_format.fill_type` et définissez les couleurs souhaitées à l'aide des valeurs RVB.
+**Est-il possible de changer la couleur de police des tableaux de données des graphiques ?**  
+Oui, ajuster `portion_format.fill_format.fill_type` et définissez les couleurs souhaitées à l'aide des valeurs RVB.
 
-5. **Comment gérer les erreurs lors de la personnalisation des polices dans Aspose.Slides ?**
-   - Assurez-vous que toutes les propriétés sont correctement référencées et initialisées avant de les appliquer. Vérifiez les mises à jour ou les correctifs de la bibliothèque si les problèmes persistent.
+**Comment gérer les erreurs lors de la personnalisation des polices dans Aspose.Slides ?**  
+Assurez-vous que toutes les propriétés sont correctement référencées et initialisées avant de les appliquer. Vérifiez les mises à jour ou les correctifs de la bibliothèque si les problèmes persistent.
 
 ## Ressources
 

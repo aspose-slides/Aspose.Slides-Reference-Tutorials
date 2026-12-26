@@ -157,20 +157,20 @@ Al dominar la recuperación efectiva de datos de estilos de texto con Aspose.Sli
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una potente biblioteca que permite la manipulación de presentaciones de PowerPoint en entornos .NET.
+**¿Qué es Aspose.Slides para .NET?**  
+Una potente biblioteca que permite la manipulación de presentaciones de PowerPoint en entornos .NET.
 
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Optimice el uso de la memoria eliminando objetos rápidamente y utilizando mecanismos de almacenamiento en caché cuando sea posible.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Optimice el uso de la memoria eliminando objetos rápidamente y utilizando mecanismos de almacenamiento en caché cuando sea posible.
 
-3. **¿Puedo extraer estilos de texto de todas las diapositivas a la vez?**
-   - Sí, recorra las formas de cada diapositiva para acceder a sus estilos efectivos individualmente.
+**¿Puedo extraer estilos de texto de todas las diapositivas a la vez?**  
+Sí, recorra las formas de cada diapositiva para acceder a sus estilos efectivos individualmente.
 
-4. **¿Existe algún costo asociado con el uso de Aspose.Slides para .NET?**
-   - Si bien hay una prueba gratuita disponible, para continuar usándola es necesario comprar una licencia o solicitar una temporal.
+**¿Existe algún costo asociado con el uso de Aspose.Slides para .NET?**  
+Si bien hay una prueba gratuita disponible, para continuar usándola es necesario comprar una licencia o solicitar una temporal.
 
-5. **¿Puedo modificar los estilos de texto después de recuperarlos?**
-   - Sí, puede establecer nuevas propiedades de estilo mediante programación una vez recuperadas, lo que permite personalizar las presentaciones sobre la marcha.
+**¿Puedo modificar los estilos de texto después de recuperarlos?**  
+Sí, puede establecer nuevas propiedades de estilo mediante programación una vez recuperadas, lo que permite personalizar las presentaciones sobre la marcha.
 
 ## Recursos
 

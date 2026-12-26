@@ -142,20 +142,20 @@ Explorez d'autres fonctionnalités d'Aspose.Slides, telles que l'ajout d'éléme
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
 
-2. **Puis-je utiliser une licence d’essai gratuite à des fins commerciales ?**
-   - L'essai gratuit est destiné aux tests ; vous aurez besoin d'une licence achetée pour une utilisation commerciale.
+**Puis-je utiliser une licence d’essai gratuite à des fins commerciales ?**  
+L'essai gratuit est destiné aux tests ; vous aurez besoin d'une licence achetée pour une utilisation commerciale.
 
-3. **Que faire si le texte n'est pas remplacé correctement ?**
-   - Assurez-vous que la chaîne de recherche correspond exactement, y compris la sensibilité à la casse et l'espacement.
+**Que faire si le texte n'est pas remplacé correctement ?**  
+Assurez-vous que la chaîne de recherche correspond exactement, y compris la sensibilité à la casse et l'espacement.
 
-4. **Comment puis-je modifier davantage les styles de police ?**
-   - Explorez d'autres attributs de `PortionFormat` comme `font_bold`, `underline_style`.
+**Comment puis-je modifier davantage les styles de police ?**  
+Explorez d'autres attributs de `PortionFormat` comme `font_bold`, `underline_style`.
 
-5. **Où puis-je trouver une documentation complète pour Aspose.Slides ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des références API.
+**Où puis-je trouver une documentation complète pour Aspose.Slides ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des références API.
 
 ## Ressources
 

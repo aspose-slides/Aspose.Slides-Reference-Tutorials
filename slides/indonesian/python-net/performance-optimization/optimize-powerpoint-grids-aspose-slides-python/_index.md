@@ -97,16 +97,22 @@ Sekarang, Anda seharusnya sudah merasa nyaman menyesuaikan properti grid PowerPo
 - Jelajahi fitur-fitur tambahan di Aspose.Slides yang dapat lebih menyempurnakan file PowerPoint Anda.
 Siap untuk mencobanya? Terapkan teknik-teknik ini dan lihat perubahannya pada slide Anda!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?** 
-   Pustaka yang hebat untuk memanipulasi berkas PowerPoint secara terprogram.
-2. **Bisakah saya menggunakan Aspose.Slides di beberapa platform?** 
-   Ya, ini mendukung Python di berbagai sistem operasi.
-3. **Bagaimana cara menangani masalah perizinan?** 
-   Mulailah dengan uji coba gratis atau minta lisensi sementara untuk mengevaluasi produk sebelum membeli.
-4. **Apa saja kesalahan umum saat mengatur properti grid?** 
-   Masalah umum meliputi pengaturan jalur yang salah untuk menyimpan file dan izin yang tidak memadai.
-5. **Bisakah Aspose.Slides terintegrasi dengan alat lain?** 
-   Ya, dapat diintegrasikan dengan banyak pustaka pemrosesan data dalam Python.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang hebat untuk memanipulasi berkas PowerPoint secara terprogram.
+
+**Bisakah saya menggunakan Aspose.Slides di beberapa platform?**  
+Ya, ini mendukung Python di berbagai sistem operasi.
+
+**Bagaimana cara menangani masalah perizinan?**  
+Mulailah dengan uji coba gratis atau minta lisensi sementara untuk mengevaluasi produk sebelum membeli.
+
+**Apa saja kesalahan umum saat mengatur properti grid?**  
+Masalah umum meliputi pengaturan jalur yang salah untuk menyimpan file dan izin yang tidak memadai.
+
+**Bisakah Aspose.Slides terintegrasi dengan alat lain?**  
+Ya, dapat diintegrasikan dengan banyak pustaka pemrosesan data dalam Python.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Unduhan Aspose.Slides](https://releases.aspose.com/slides/python-net/)

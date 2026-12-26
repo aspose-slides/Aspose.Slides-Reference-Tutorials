@@ -116,16 +116,21 @@ Most már elsajátítottad az aliasok összehasonlítását. `EffectTypes` Az As
 Próbáld ki ezt a megoldást a saját prezentációidban még ma!
 
 ## GYIK szekció
-1. **Honnan tudom, hogy egy EffectType alias-e?**
-   - Az egyes elemekhez tartozó aliasok listáját az Aspose.Slides dokumentációjában találod. `EffectType`.
-2. **Használhatom a .NET bármelyik verzióját az Aspose.Slides-szal?**
-   - Igen, de a kompatibilitást a dokumentációban található konkrét követelmények ellenőrzésével biztosítsa.
-3. **Mi van, ha az alias-összehasonlításom nem a várt módon működik?**
-   - Ellenőrizd, hogy az Aspose.Slides könyvtár naprakész és megfelelően konfigurált-e.
-4. **Hogyan kaphatok támogatást a speciális funkciókhoz?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) szakértők útmutatásáért.
-5. **Van-e teljesítménybeli hatása több alias használata esetén?**
-   - Az aliasok használata önmagában nem befolyásolja a teljesítményt; azonban optimalizálja a kódot és az erőforrás-kezelést a hatékonyság fenntartása érdekében.
+
+**Honnan tudom, hogy egy EffectType alias-e?**  
+Az egyes elemekhez tartozó aliasok listáját az Aspose.Slides dokumentációjában találod. `EffectType`.
+
+**Használhatom a .NET bármelyik verzióját az Aspose.Slides-szal?**  
+Igen, de a kompatibilitást a dokumentációban található konkrét követelmények ellenőrzésével biztosítsa.
+
+**Mi van, ha az alias-összehasonlításom nem a várt módon működik?**  
+Ellenőrizd, hogy az Aspose.Slides könyvtár naprakész és megfelelően konfigurált-e.
+
+**Hogyan kaphatok támogatást a speciális funkciókhoz?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) szakértők útmutatásáért.
+
+**Van-e teljesítménybeli hatása több alias használata esetén?**  
+Az aliasok használata önmagában nem befolyásolja a teljesítményt; azonban optimalizálja a kódot és az erőforrás-kezelést a hatékonyság fenntartása érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

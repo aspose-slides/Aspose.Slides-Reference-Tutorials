@@ -152,16 +152,21 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere sumergirs
 Intenta implementar lo aprendido adaptando una presentación a un proyecto real. ¡Comparte tus experiencias en foros comunitarios o redes sociales para ayudar a otros en su camino!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Instalar a través de pip usando `pip install aspose.slides`.
-2. **¿Puedo configurar diferentes propiedades de fuente para múltiples porciones de texto?**
-   - Sí, puedes personalizar cada parte dentro de un TextFrame individualmente.
-3. **¿Qué pasa si la fuente que deseo no está disponible?**
-   - Utilice fuentes compatibles con el sistema o asegúrese de que el archivo de fuente esté instalado en su máquina.
-4. **¿Cómo puedo guardar presentaciones en formatos distintos a PPTX?**
-   - Aspose.Slides admite varios formatos; especifique el formato utilizando `SaveFormat`.
-5. **¿Existe un límite en la cantidad de formas que puedo agregar a una diapositiva?**
-   - Si bien no se establece un límite explícito, el rendimiento puede degradarse con formas excesivas.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Instalar a través de pip usando `pip install aspose.slides`.
+
+**¿Puedo configurar diferentes propiedades de fuente para múltiples porciones de texto?**  
+Sí, puedes personalizar cada parte dentro de un TextFrame individualmente.
+
+**¿Qué pasa si la fuente que deseo no está disponible?**  
+Utilice fuentes compatibles con el sistema o asegúrese de que el archivo de fuente esté instalado en su máquina.
+
+**¿Cómo puedo guardar presentaciones en formatos distintos a PPTX?**  
+Aspose.Slides admite varios formatos; especifique el formato utilizando `SaveFormat`.
+
+**¿Existe un límite en la cantidad de formas que puedo agregar a una diapositiva?**  
+Si bien no se establece un límite explícito, el rendimiento puede degradarse con formas excesivas.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -141,16 +141,21 @@ public class FeatureSmartArtThumbnail {
 我們鼓勵您嘗試這些功能並發現它們如何最好地滿足您的需求！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Java？**
-   - 您可以透過 Maven、Gradle 或直接下載來安裝它，如安裝部分所示。
-2. **我可以自訂 SmartArt 造型的佈局嗎？**
-   - 是的，Aspose.Slides 支援各種佈局，例如 BasicCycle，您可以在其文件中進一步探索。
-3. **提取縮圖時有哪些常見問題？**
-   - 常見問題包括檔案路徑不正確或權限錯誤；確保您的輸出目錄設定正確。
-4. **是否可以將此功能與其他 Java 框架一起使用？**
-   - 絕對地！ Aspose.Slides 可以整合到任何 Java 專案中，無論使用何種框架。
-5. **如何有效率地處理大型簡報？**
-   - 考慮分解任務並在處理後妥善處理物件以有效管理記憶體使用情況。
+
+**如何安裝 Aspose.Slides for Java？**  
+您可以透過 Maven、Gradle 或直接下載來安裝它，如安裝部分所示。
+
+**我可以自訂 SmartArt 造型的佈局嗎？**  
+是的，Aspose.Slides 支援各種佈局，例如 BasicCycle，您可以在其文件中進一步探索。
+
+**提取縮圖時有哪些常見問題？**  
+常見問題包括檔案路徑不正確或權限錯誤；確保您的輸出目錄設定正確。
+
+**是否可以將此功能與其他 Java 框架一起使用？**  
+絕對地！ Aspose.Slides 可以整合到任何 Java 專案中，無論使用何種框架。
+
+**如何有效率地處理大型簡報？**  
+考慮分解任務並在處理後妥善處理物件以有效管理記憶體使用情況。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

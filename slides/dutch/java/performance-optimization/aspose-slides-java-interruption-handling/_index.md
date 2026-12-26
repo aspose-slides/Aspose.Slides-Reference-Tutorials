@@ -142,20 +142,21 @@ Implementatie van interruptietokenverwerking met Aspose.Slides voor Java maakt r
 Experimenteer verder door te experimenteren met verschillende onderbrekingsscenario's of integreer deze functie in grotere projecten. Overweeg uw kennis over multithreading in Java uit te breiden om de efficiëntie te maximaliseren.
 
 ## FAQ-sectie
-1. **Wat is een onderbrekingstoken?**
-   Met een onderbrekingstoken kunt u taken beter annuleren, zodat toepassingen lopende bewerkingen op een soepele manier kunnen onderbreken.
 
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   kunt beginnen met een gratis proefperiode om de functies te ontdekken voordat u een licentie koopt.
+**Wat is een onderbrekingstoken?**  
+Met een onderbrekingstoken kunt u taken beter annuleren, zodat toepassingen lopende bewerkingen op een soepele manier kunnen onderbreken.
 
-3. **Is het verwerken van onderbrekingen veel resources nodig?**
-   Als het goed wordt geïmplementeerd, is het efficiënt en brengt het geen noemenswaardige overhead met zich mee voor uw applicatie.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+kunt beginnen met een gratis proefperiode om de functies te ontdekken voordat u een licentie koopt.
 
-4. **Waar vind ik meer informatie over Aspose.Slides?**
-   Bekijk de [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/) voor gedetailleerde handleidingen en API-referenties.
+**Is het verwerken van onderbrekingen veel resources nodig?**  
+Als het goed wordt geïmplementeerd, is het efficiënt en brengt het geen noemenswaardige overhead met zich mee voor uw applicatie.
 
-5. **Wat als mijn taak na een onderbreking moet worden hervat?**
-   U moet de logica van uw toepassing zo ontwerpen dat deze hervatting kan verwerken en, indien nodig, de status kan opslaan vóór een onderbreking.
+**Waar vind ik meer informatie over Aspose.Slides?**  
+Bekijk de [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/) voor gedetailleerde handleidingen en API-referenties.
+
+**Wat als mijn taak na een onderbreking moet worden hervat?**  
+U moet de logica van uw toepassing zo ontwerpen dat deze hervatting kan verwerken en, indien nodig, de status kan opslaan vóór een onderbreking.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

@@ -142,20 +142,21 @@ Langkah selanjutnya termasuk mengeksplorasi fitur-fitur tambahan Aspose.Slides s
 **Ajakan untuk Bertindak**: Cobalah terapkan solusi ini dalam proyek Anda hari ini! Bagikan pengalaman dan tantangan apa pun yang Anda hadapi selama prosesnya.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani kata sandi yang salah saat membuka presentasi?**
-   - Gunakan blok try-catch untuk mengelola pengecualian karena kata sandi yang salah dengan baik.
 
-2. **Bisakah Aspose.Slides membuka semua format PowerPoint?**
-   - Ya, ia mendukung berbagai format termasuk PPTX, PPTM (dilindungi), dan banyak lagi.
+**Bagaimana cara menangani kata sandi yang salah saat membuka presentasi?**  
+Gunakan blok try-catch untuk mengelola pengecualian karena kata sandi yang salah dengan baik.
 
-3. **Bagaimana jika direktori keluaran tidak ada saat menyimpan presentasi?**
-   - Pastikan jalur yang ditentukan ada atau buat direktori yang diperlukan secara terprogram sebelum menyimpan.
+**Bisakah Aspose.Slides membuka semua format PowerPoint?**  
+Ya, ia mendukung berbagai format termasuk PPTX, PPTM (dilindungi), dan banyak lagi.
 
-4. **Apakah ada cara untuk memproses beberapa presentasi secara batch dengan Aspose.Slides?**
-   - Ya, Anda dapat melakukan pengulangan pada berkas dan menerapkan operasi seperti membuka dan menyimpan secara berkelompok.
+**Bagaimana jika direktori keluaran tidak ada saat menyimpan presentasi?**  
+Pastikan jalur yang ditentukan ada atau buat direktori yang diperlukan secara terprogram sebelum menyimpan.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk pengujian fungsionalitas penuh?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Apakah ada cara untuk memproses beberapa presentasi secara batch dengan Aspose.Slides?**  
+Ya, Anda dapat melakukan pengulangan pada berkas dan menerapkan operasi seperti membuka dan menyimpan secara berkelompok.
+
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian fungsionalitas penuh?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
 ## Sumber daya
 - **Dokumentasi**:Pelajari lebih lanjut tentang Aspose.Slides di [dokumentasi resmi](https://reference.aspose.com/slides/net/).

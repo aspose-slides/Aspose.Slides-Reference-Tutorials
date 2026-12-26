@@ -150,20 +150,20 @@ Ten samouczek zawiera przewodnik krok po kroku dotyczący formatowania tekstu w 
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę formatować tekst w komórkach znajdujących się w wielu wierszach jednocześnie?**
-   - Tak, powtórz w pętli wiersze, które chcesz zmodyfikować.
+**Czy mogę formatować tekst w komórkach znajdujących się w wielu wierszach jednocześnie?**  
+Tak, powtórz w pętli wiersze, które chcesz zmodyfikować.
 
-2. **Co zrobić, jeśli mojej tabeli nie ma na pierwszym slajdzie?**
-   - Dostęp do niego uzyskasz za pomocą indeksu: `presentation.slides[index].shapes[0]`.
+**Co zrobić, jeśli mojej tabeli nie ma na pierwszym slajdzie?**  
+Dostęp do niego uzyskasz za pomocą indeksu: `presentation.slides[index].shapes[0]`.
 
-3. **Jak zmienić kolor tekstu w Aspose.Slides Python?**
-   - Używać `PortionFormat().fill_format.fill_type` i ustaw żądany kolor.
+**Jak zmienić kolor tekstu w Aspose.Slides Python?**  
+Używać `PortionFormat().fill_format.fill_type` i ustaw żądany kolor.
 
-4. **Czy można zastosować pogrubienie używając Aspose.Slides?**
-   - Tak, użyj `portion_format.font_bold = slides.NullableBool.True`.
+**Czy można zastosować pogrubienie używając Aspose.Slides?**  
+Tak, użyj `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Jakie są ograniczenia formatowania tekstu w Aspose.Slides Python?**
-   - Mimo że efekty czcionek są wszechstronne, niektóre bardzo specjalistyczne efekty mogą wymagać ręcznej regulacji w programie PowerPoint.
+**Jakie są ograniczenia formatowania tekstu w Aspose.Slides Python?**  
+Mimo że efekty czcionek są wszechstronne, niektóre bardzo specjalistyczne efekty mogą wymagać ręcznej regulacji w programie PowerPoint.
 
 ## Zasoby
 

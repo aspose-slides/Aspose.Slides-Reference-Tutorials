@@ -160,20 +160,20 @@ For further exploration, consider diving into additional features like adding mu
 
 ## FAQ Section
 
-1. **How do I add text to a shape?**
-   - Use the `addTextFrame` method on your shape object after creating it.
+**How do I add text to a shape?**  
+Use the `addTextFrame` method on your shape object after creating it.
 
-2. **Can I change the color of an autoshape?**
-   - Yes, use the `FillFormat` class to customize fill colors and patterns.
+**Can I change the color of an autoshape?**  
+Yes, use the `FillFormat` class to customize fill colors and patterns.
 
-3. **What is the maximum number of slides supported in a presentation?**
-   - Aspose.Slides supports presentations with thousands of slides, depending on system resources.
+**What is the maximum number of slides supported in a presentation?**  
+Aspose.Slides supports presentations with thousands of slides, depending on system resources.
 
-4. **How do I handle licensing for commercial projects?**
-   - Obtain a commercial license from the [Aspose purchase page](https://purchase.aspose.com/buy).
+**How do I handle licensing for commercial projects?**  
+Obtain a commercial license from the [Aspose purchase page](https://purchase.aspose.com/buy).
 
-5. **Can I export presentations to PDF format?**
-   - Absolutely, use `SaveFormat.Pdf` in your save method call.
+**Can I export presentations to PDF format?**  
+Absolutely, use `SaveFormat.Pdf` in your save method call.
 
 ## Resources
 - **Documentation:** Explore detailed guides and API references at [Aspose.Slides Java Documentation](https://reference.aspose.com/slides/java/).

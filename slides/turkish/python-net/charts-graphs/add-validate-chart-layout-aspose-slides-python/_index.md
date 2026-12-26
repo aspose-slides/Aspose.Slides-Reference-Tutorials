@@ -152,16 +152,20 @@ Sonraki adımlar olarak, Aspose.Slides tarafından sağlanan diğer özellikleri
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve kütüphanenin yeteneklerini keşfedebilirsiniz.
-2. **Aspose.Slides hangi grafik türlerini destekliyor?**
-   - Aspose.Slides, kümelenmiş sütun, pasta, çizgi, çubuk grafikler ve daha fazlası dahil olmak üzere çeşitli grafik türlerini destekler.
-3. **Grafik doğrulaması sırasında istisnaları nasıl ele alırım?**
-   - Doğrulama yönteminin etrafına try-except bloklarını uygulayarak hataları zarif bir şekilde yakalayın ve yönetin.
-4. **Grafik görünümünü daha da özelleştirmek mümkün mü?**
-   - Kesinlikle! Aspose.Slides, renkler, yazı tipleri ve stiller gibi grafik öğelerinin kapsamlı bir şekilde özelleştirilmesine olanak tanır.
-5. **Grafikleri PPTX dışındaki formatlarda dışarı aktarabilir miyim?**
-   - Evet, Aspose.Slides PDF, SVG ve PNG veya JPEG gibi resim dosyaları da dahil olmak üzere birden fazla dosya formatını destekler.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve kütüphanenin yeteneklerini keşfedebilirsiniz.
+
+**Aspose.Slides hangi grafik türlerini destekliyor?**  
+Aspose.Slides, kümelenmiş sütun, pasta, çizgi, çubuk grafikler ve daha fazlası dahil olmak üzere çeşitli grafik türlerini destekler.
+
+**Grafik doğrulaması sırasında istisnaları nasıl ele alırım?**  
+Doğrulama yönteminin etrafına try-except bloklarını uygulayarak hataları zarif bir şekilde yakalayın ve yönetin.
+
+**Grafik görünümünü daha da özelleştirmek mümkün mü?**  
+Kesinlikle! Aspose.Slides, renkler, yazı tipleri ve stiller gibi grafik öğelerinin kapsamlı bir şekilde özelleştirilmesine olanak tanır.
+
+**Grafikleri PPTX dışındaki formatlarda dışarı aktarabilir miyim?**  
+Evet, Aspose.Slides PDF, SVG ve PNG veya JPEG gibi resim dosyaları da dahil olmak üzere birden fazla dosya formatını destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

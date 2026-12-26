@@ -144,16 +144,20 @@ presentation.save(dataDir + "/UpdatedFont_out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分（H2）
 
-1. **我可以一次替换多种字体吗？**
-   - 是的，重复 `replaceFont` 方法适用于每对源字体和目标字体。
-2. **它适用于所有版本的 PowerPoint 文件吗？**
-   - Aspose.Slides 支持多种 PowerPoint 格式。但请务必在更改后测试您的演示文稿。
-3. **如果我想要替换的字体没有安装在我的机器上怎么办？**
-   - 确保系统的字体目录中有源字体和目标字体。
-4. **如何高效地处理大型演示文稿？**
-   - 考虑批处理和优化内存分配，如上文性能考虑中所述。
-5. **在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例。
+**我可以一次替换多种字体吗？**  
+是的，重复 `replaceFont` 方法适用于每对源字体和目标字体。
+
+**它适用于所有版本的 PowerPoint 文件吗？**  
+Aspose.Slides 支持多种 PowerPoint 格式。但请务必在更改后测试您的演示文稿。
+
+**如果我想要替换的字体没有安装在我的机器上怎么办？**  
+确保系统的字体目录中有源字体和目标字体。
+
+**如何高效地处理大型演示文稿？**  
+考虑批处理和优化内存分配，如上文性能考虑中所述。
+
+**在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**：https://reference.aspose.com/slides/java/

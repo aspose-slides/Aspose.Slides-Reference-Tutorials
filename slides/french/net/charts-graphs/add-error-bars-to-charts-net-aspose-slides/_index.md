@@ -134,16 +134,21 @@ Dans ce tutoriel, nous avons découvert comment ajouter des barres d'erreur aux 
 - Intégrez cette fonctionnalité dans des projets plus vastes pour améliorer les présentations de données de manière dynamique.
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour .NET ?**
-   - C'est une bibliothèque puissante pour créer et manipuler des présentations PowerPoint par programmation.
-2. **Comment appliquer différents types de barres d’erreur ?**
-   - Vous pouvez définir `ValueType` à Fixe ou en Pourcentage en fonction de vos besoins en données.
-3. **Puis-je ajouter des barres d’erreur à tous les types de graphiques dans Aspose.Slides ?**
-   - Les barres d'erreur sont généralement prises en charge pour les graphiques en courbes, en nuages de points et à bulles.
-4. **Que dois-je faire si mes barres d’erreur n’apparaissent pas ?**
-   - Assurez-vous que `IsVisible` est défini sur vrai et vérifiez le chemin de données de votre série.
-5. **Comment puis-je obtenir de l'aide concernant les problèmes liés à Aspose.Slides ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+
+**À quoi sert Aspose.Slides pour .NET ?**  
+C'est une bibliothèque puissante pour créer et manipuler des présentations PowerPoint par programmation.
+
+**Comment appliquer différents types de barres d’erreur ?**  
+Vous pouvez définir `ValueType` à Fixe ou en Pourcentage en fonction de vos besoins en données.
+
+**Puis-je ajouter des barres d’erreur à tous les types de graphiques dans Aspose.Slides ?**  
+Les barres d'erreur sont généralement prises en charge pour les graphiques en courbes, en nuages de points et à bulles.
+
+**Que dois-je faire si mes barres d’erreur n’apparaissent pas ?**  
+Assurez-vous que `IsVisible` est défini sur vrai et vérifiez le chemin de données de votre série.
+
+**Comment puis-je obtenir de l'aide concernant les problèmes liés à Aspose.Slides ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** Explorez-en davantage sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

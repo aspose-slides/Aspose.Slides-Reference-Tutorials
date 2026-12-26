@@ -147,20 +147,21 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 사용해 볼 준비가 되셨나요? 다음 프로젝트에 이 솔루션을 구현하여 효율성을 높여보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하고 메모 제거 등의 기능을 제공하는 라이브러리입니다.
 
-2. **이 기능을 대용량 프레젠테이션에도 사용할 수 있나요?**
-   - 네, 하지만 메모리 사용량을 염두에 두고 필요한 경우 슬라이드를 일괄적으로 처리하는 것을 고려하세요.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하고 메모 제거 등의 기능을 제공하는 라이브러리입니다.
 
-3. **일부 슬라이드에 노트가 없는 경우 오류를 어떻게 처리합니까?**
-   - 이 코드는 예외를 방지하기 위해 제거하기 전에 메모의 존재 여부를 확인합니다.
+**이 기능을 대용량 프레젠테이션에도 사용할 수 있나요?**  
+네, 하지만 메모리 사용량을 염두에 두고 필요한 경우 슬라이드를 일괄적으로 처리하는 것을 고려하세요.
 
-4. **Aspose.Slides .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+**일부 슬라이드에 노트가 없는 경우 오류를 어떻게 처리합니까?**  
+이 코드는 예외를 방지하기 위해 제거하기 전에 메모의 존재 여부를 확인합니다.
 
-5. **문제가 발생하면 어떻게 지원을 받을 수 있나요?**
-   - 도움이 필요하면 다음을 확인하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 또는 설명서를 참조하세요.
+**Aspose.Slides .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**문제가 발생하면 어떻게 지원을 받을 수 있나요?**  
+도움이 필요하면 다음을 확인하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 또는 설명서를 참조하세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 기능을 살펴보세요 [Aspose 문서](https://reference.aspose.com/slides/net/).

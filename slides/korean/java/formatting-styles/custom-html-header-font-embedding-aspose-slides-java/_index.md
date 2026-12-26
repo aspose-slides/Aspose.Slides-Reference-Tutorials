@@ -171,11 +171,14 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 포괄적인 설명서�
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Slides란 무엇인가요?**
-   - Java 애플리케이션에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리할 수 있는 라이브러리입니다.
-2. **테스트를 위한 임시 라이센스를 어떻게 설정합니까?**
-   - 방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
-3. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 .NET, C++, PHP, Python, Android, Node.js 등에 대한 라이브러리를 제공합니다.
-4. **변환 후 글꼴이 올바르게 표시되지 않으면 어떻게 해야 하나요?**
-   - 글꼴 파일에 접근이 가능하고 올바르게 참조되는지 확인하세요.
+**Java용 Aspose.Slides란 무엇인가요?**  
+Java 애플리케이션에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리할 수 있는 라이브러리입니다.
+
+**테스트를 위한 임시 라이센스를 어떻게 설정합니까?**  
+방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
+
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, C++, PHP, Python, Android, Node.js 등에 대한 라이브러리를 제공합니다.
+
+**변환 후 글꼴이 올바르게 표시되지 않으면 어떻게 해야 하나요?**  
+글꼴 파일에 접근이 가능하고 올바르게 참조되는지 확인하세요.

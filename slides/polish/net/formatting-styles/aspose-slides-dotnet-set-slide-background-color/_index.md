@@ -132,16 +132,21 @@ tym samouczku omówiliśmy, jak ustawić tła slajdów za pomocą Aspose.Slides 
 Odkryj więcej funkcji Aspose.Slides, takich jak dodawanie animacji lub integrowanie elementów multimedialnych ze slajdami. Eksperymentuj z różnymi kolorami tła, aby zobaczyć, co najlepiej sprawdzi się u odbiorców.
 
 ## Sekcja FAQ
-1. **Jaki jest cel ustawiania koloru tła slajdu?**
-   - Podnosi atrakcyjność wizualną i może przekazywać określone tematy lub emocje.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje.
-3. **Jak zmienić kolor tła na inny niż niebieski?**
-   - Po prostu zamień `System.Drawing.Color.Blue` z wybranym przez Ciebie kolorem.
-4. **Czy można ustawić tło gradientowe zamiast jednolitych kolorów?**
-   - Tak, Aspose.Slides obsługuje różne typy wypełnień, w tym gradienty.
-5. **Co zrobić, jeśli ścieżki katalogów są nieprawidłowe?**
-   - Przed zapisaniem plików sprawdź, czy wskazane katalogi istnieją lub utwórz je.
+
+**Jaki jest cel ustawiania koloru tła slajdu?**  
+Podnosi atrakcyjność wizualną i może przekazywać określone tematy lub emocje.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje.
+
+**Jak zmienić kolor tła na inny niż niebieski?**  
+Po prostu zamień `System.Drawing.Color.Blue` z wybranym przez Ciebie kolorem.
+
+**Czy można ustawić tło gradientowe zamiast jednolitych kolorów?**  
+Tak, Aspose.Slides obsługuje różne typy wypełnień, w tym gradienty.
+
+**Co zrobić, jeśli ścieżki katalogów są nieprawidłowe?**  
+Przed zapisaniem plików sprawdź, czy wskazane katalogi istnieją lub utwórz je.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

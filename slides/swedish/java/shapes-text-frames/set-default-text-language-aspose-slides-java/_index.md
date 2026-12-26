@@ -151,25 +151,20 @@ I den här handledningen har du lärt dig hur du använder Aspose.Slides för Ja
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag standardspråket för texten för en specifik del?**
+**Hur ändrar jag standardspråket för texten för en specifik del?**  
+Du kan åsidosätta standardspråkinställningen för enskilda delar med hjälp av `setLanguageId()` på en `PortionFormat`.
 
-   Du kan åsidosätta standardspråkinställningen för enskilda delar med hjälp av `setLanguageId()` på en `PortionFormat`.
+**Kan jag ställa in flera språk i en presentation?**  
+Ja, du kan ange olika språk-ID:n för olika textdelar efter behov.
 
-2. **Kan jag ställa in flera språk i en presentation?**
+**Vad händer om inget standardspråk för text är inställt?**  
+Om inget anges kan biblioteket anta systemets standardspråk eller lämna språket ospecificerat.
 
-   Ja, du kan ange olika språk-ID:n för olika textdelar efter behov.
+**Finns det en gräns för antalet bilder jag kan skapa med Aspose.Slides Java?**  
+Den största begränsningen är systemets minne och processorkraft; Aspose.Slides i sig har inga strikta begränsningar.
 
-3. **Vad händer om inget standardspråk för text är inställt?**
-
-   Om inget anges kan biblioteket anta systemets standardspråk eller lämna språket ospecificerat.
-
-4. **Finns det en gräns för antalet bilder jag kan skapa med Aspose.Slides Java?**
-
-   Den största begränsningen är systemets minne och processorkraft; Aspose.Slides i sig har inga strikta begränsningar.
-
-5. **Hur hanterar jag licensproblem under utveckling?**
-
-   Använd en tillfällig licens för utökad testning utan utvärderingsbegränsningar, eller utforska den kostnadsfria testversionen för att bekanta dig med API:ets funktioner.
+**Hur hanterar jag licensproblem under utveckling?**  
+Använd en tillfällig licens för utökad testning utan utvärderingsbegränsningar, eller utforska den kostnadsfria testversionen för att bekanta dig med API:ets funktioner.
 
 ## Resurser
 

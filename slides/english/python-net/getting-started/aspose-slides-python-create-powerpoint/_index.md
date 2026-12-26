@@ -130,16 +130,20 @@ Try incorporating additional slides or integrating this code into larger automat
 
 ## FAQ Section
 
-1. **How do I add more slides?**
-   - Use `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` to add a new slide.
-2. **Can I change the shape type?**
-   - Yes, replace `ShapeType.ELLIPSE` with other types like `RECTANGLE`.
-3. **What if my presentation file isn't saving?**
-   - Ensure your output directory path is correct and has write permissions.
-4. **How do I customize fill colors further?**
-   - Explore `drawing.Color.FromArgb()` to create custom colors.
-5. **Is Aspose.Slides free for all features?**
-   - The trial version offers limited functionality; a license purchase unlocks full capabilities.
+**How do I add more slides?**  
+Use `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` to add a new slide.
+
+**Can I change the shape type?**  
+Yes, replace `ShapeType.ELLIPSE` with other types like `RECTANGLE`.
+
+**What if my presentation file isn't saving?**  
+Ensure your output directory path is correct and has write permissions.
+
+**How do I customize fill colors further?**  
+Explore `drawing.Color.FromArgb()` to create custom colors.
+
+**Is Aspose.Slides free for all features?**  
+The trial version offers limited functionality; a license purchase unlocks full capabilities.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

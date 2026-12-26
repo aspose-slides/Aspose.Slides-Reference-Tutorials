@@ -146,20 +146,20 @@ Het maken van een sunburst-grafiek met Aspose.Slides .NET is eenvoudig zodra je 
 
 ## FAQ-sectie
 
-1. **Wat is een Sunburst Chart?**
-   - In een sunburst-diagram worden hiërarchische gegevens visueel weergegeven als concentrische ringen. Dit diagram is ideaal om relaties tussen categorieën te tonen.
+**Wat is een Sunburst Chart?**  
+In een sunburst-diagram worden hiërarchische gegevens visueel weergegeven als concentrische ringen. Dit diagram is ideaal om relaties tussen categorieën te tonen.
 
-2. **Kan ik de kleuren van het zonnestraaldiagram aanpassen?**
-   - Ja, Aspose.Slides biedt uitgebreide aanpassingsmogelijkheden, waaronder kleurenschema's voor verschillende niveaus.
+**Kan ik de kleuren van het zonnestraaldiagram aanpassen?**  
+Ja, Aspose.Slides biedt uitgebreide aanpassingsmogelijkheden, waaronder kleurenschema's voor verschillende niveaus.
 
-3. **Is het mogelijk om een sunburst-grafiek te integreren met live-gegevensfeeds?**
-   - Hoewel directe integratie niet standaard beschikbaar is, kunt u de gegevens handmatig of via scripts bijwerken.
+**Is het mogelijk om een sunburst-grafiek te integreren met live-gegevensfeeds?**  
+Hoewel directe integratie niet standaard beschikbaar is, kunt u de gegevens handmatig of via scripts bijwerken.
 
-4. **Hoe ga ik om met grote datasets in een sunburst-grafiek?**
-   - Maak het eenvoudiger door categorieën te aggregeren en te focussen op belangrijke hiërarchieën om de leesbaarheid te behouden.
+**Hoe ga ik om met grote datasets in een sunburst-grafiek?**  
+Maak het eenvoudiger door categorieën te aggregeren en te focussen op belangrijke hiërarchieën om de leesbaarheid te behouden.
 
-5. **Wat zijn enkele alternatieven voor Aspose.Slides voor het maken van grafieken in .NET?**
-   - Andere bibliotheken zijn onder meer Microsoft Office Interop, Open XML SDK en hulpmiddelen van derden zoals DevExpress of Telerik.
+**Wat zijn enkele alternatieven voor Aspose.Slides voor het maken van grafieken in .NET?**  
+Andere bibliotheken zijn onder meer Microsoft Office Interop, Open XML SDK en hulpmiddelen van derden zoals DevExpress of Telerik.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

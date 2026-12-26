@@ -146,16 +146,20 @@ Try implementing these techniques in your projects today!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A library that allows programmatic manipulation of PowerPoint presentations, including extraction and modification tasks.
-2. **How can I extract other multimedia types using Aspose.Slides?**
-   - Similar methods apply; use the relevant control names and properties.
-3. **Can I automate this process for multiple slides or files?**
-   - Yes, by iterating over all slides and presentations programmatically.
-4. **What should I do if a Flash object is not found in my slide?**
-   - Double-check the name of the Flash object and ensure it exists on the intended slide.
-5. **Is Aspose.Slides free to use for commercial purposes?**
-   - A trial version is available, but a license is required for commercial use.
+**What is Aspose.Slides?**  
+A library that allows programmatic manipulation of PowerPoint presentations, including extraction and modification tasks.
+
+**How can I extract other multimedia types using Aspose.Slides?**  
+Similar methods apply; use the relevant control names and properties.
+
+**Can I automate this process for multiple slides or files?**  
+Yes, by iterating over all slides and presentations programmatically.
+
+**What should I do if a Flash object is not found in my slide?**  
+Double-check the name of the Flash object and ensure it exists on the intended slide.
+
+**Is Aspose.Slides free to use for commercial purposes?**  
+A trial version is available, but a license is required for commercial use.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

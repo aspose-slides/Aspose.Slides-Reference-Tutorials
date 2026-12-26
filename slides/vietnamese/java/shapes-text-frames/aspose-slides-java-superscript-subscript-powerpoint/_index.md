@@ -199,17 +199,17 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml` tài liệu.
+**Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml` tài liệu.
 
-2. **Giá trị thoát dương biểu thị điều gì?**
-   - Phím thoát dương sẽ dịch chuyển văn bản lên trên, tạo ra hiệu ứng chữ số trên.
+**Giá trị thoát dương biểu thị điều gì?**  
+Phím thoát dương sẽ dịch chuyển văn bản lên trên, tạo ra hiệu ứng chữ số trên.
 
-3. **Tôi có thể sử dụng Aspose.Slides cho cả .NET và Java không?**
-   - Có, Aspose cung cấp thư viện cho nhiều nền tảng bao gồm .NET và Java.
+**Tôi có thể sử dụng Aspose.Slides cho cả .NET và Java không?**  
+Có, Aspose cung cấp thư viện cho nhiều nền tảng bao gồm .NET và Java.
 
-4. **Có hạn chế nào khi sử dụng chỉ số trên/chỉ số dưới trong slide không?**
-   - Đảm bảo kích thước văn bản phù hợp vì giá trị thoát quá lớn có thể ảnh hưởng đến khả năng đọc.
+**Có hạn chế nào khi sử dụng chỉ số trên/chỉ số dưới trong slide không?**  
+Đảm bảo kích thước văn bản phù hợp vì giá trị thoát quá lớn có thể ảnh hưởng đến khả năng đọc.
 
 ## Tài nguyên bổ sung
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)

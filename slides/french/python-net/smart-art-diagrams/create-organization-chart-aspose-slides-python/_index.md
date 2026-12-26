@@ -115,20 +115,20 @@ Vous avez appris à créer un organigramme avec Aspose.Slides pour Python. Cet o
 
 ## Section FAQ
 
-1. **Comment personnaliser mon organigramme ?**
-   - Modifiez la mise en page et ajoutez des nœuds en accédant aux propriétés spécifiques de l'objet SmartArt.
+**Comment personnaliser mon organigramme ?**  
+Modifiez la mise en page et ajoutez des nœuds en accédant aux propriétés spécifiques de l'objet SmartArt.
 
-2. **Aspose.Slides peut-il gérer de grandes présentations ?**
-   - Oui, mais gérez efficacement la mémoire pour des performances optimales.
+**Aspose.Slides peut-il gérer de grandes présentations ?**  
+Oui, mais gérez efficacement la mémoire pour des performances optimales.
 
-3. **Existe-t-il un support pour l’exportation dans des formats autres que PPTX ?**
-   - Bien que ce didacticiel se concentre sur PPTX, Aspose.Slides prend en charge plusieurs formats d’exportation.
+**Existe-t-il un support pour l’exportation dans des formats autres que PPTX ?**  
+Bien que ce didacticiel se concentre sur PPTX, Aspose.Slides prend en charge plusieurs formats d’exportation.
 
-4. **Que se passe-t-il si je rencontre des problèmes de licence pendant l’essai ?**
-   - Assurez-vous que votre fichier de licence est correctement placé et référencé dans votre code.
+**Que se passe-t-il si je rencontre des problèmes de licence pendant l’essai ?**  
+Assurez-vous que votre fichier de licence est correctement placé et référencé dans votre code.
 
-5. **Comment puis-je intégrer cette fonctionnalité à d’autres systèmes ?**
-   - Envisagez d’utiliser des API ou d’exporter des données vers des formats compatibles avec d’autres outils logiciels.
+**Comment puis-je intégrer cette fonctionnalité à d’autres systèmes ?**  
+Envisagez d’utiliser des API ou d’exporter des données vers des formats compatibles avec d’autres outils logiciels.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

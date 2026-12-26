@@ -139,16 +139,21 @@ Dalam tutorial ini, kami telah membahas cara menggunakan **Aspose.Slides untuk P
 Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Slides lainnya seperti transisi slide atau animasi. Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya mengkloning beberapa slide sekaligus?**
-   - Ya, ulangi kumpulan slide untuk mengkloningnya dalam operasi batch.
-2. **Bagaimana cara menangani tata letak master yang berbeda?**
-   - Pastikan Anda memilih slide master sumber yang benar untuk setiap jenis tata letak yang ingin Anda duplikat.
-3. **Bagaimana jika saya menemui kesalahan selama pengklonan?**
-   - Periksa jalur berkas Anda dan pastikan semua indeks valid dalam objek presentasi Anda.
-4. **Apakah ada batasan berapa banyak slide yang dapat dikloning?**
-   - Walau Aspose.Slides tidak memberlakukan batasan yang ketat, kinerja dapat menurun jika presentasi terlalu besar.
-5. **Bagaimana cara mengelola lisensi untuk Aspose.Slides?**
-   - Gunakan `set_license` metode dan merujuk ke [Dokumentasi lisensi Aspose](https://purchase.aspose.com/temporary-license/) untuk panduan terperinci.
+
+**Bisakah saya mengkloning beberapa slide sekaligus?**  
+Ya, ulangi kumpulan slide untuk mengkloningnya dalam operasi batch.
+
+**Bagaimana cara menangani tata letak master yang berbeda?**  
+Pastikan Anda memilih slide master sumber yang benar untuk setiap jenis tata letak yang ingin Anda duplikat.
+
+**Bagaimana jika saya menemui kesalahan selama pengklonan?**  
+Periksa jalur berkas Anda dan pastikan semua indeks valid dalam objek presentasi Anda.
+
+**Apakah ada batasan berapa banyak slide yang dapat dikloning?**  
+Walau Aspose.Slides tidak memberlakukan batasan yang ketat, kinerja dapat menurun jika presentasi terlalu besar.
+
+**Bagaimana cara mengelola lisensi untuk Aspose.Slides?**  
+Gunakan `set_license` metode dan merujuk ke [Dokumentasi lisensi Aspose](https://purchase.aspose.com/temporary-license/) untuk panduan terperinci.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

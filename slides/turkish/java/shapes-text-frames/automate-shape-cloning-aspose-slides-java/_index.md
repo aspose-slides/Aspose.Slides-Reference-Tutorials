@@ -135,16 +135,21 @@ Sunumlarınızı daha da otomatikleştirmek ve özelleştirmek için Aspose.Slid
 Bunu uygulamaya koymaya hazır mısınız? Çözümü bir sonraki projenizde uygulamaya çalışın ve ne kadar zaman kazandığınızı görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides Java ne için kullanılır?**
-   - Java uygulamalarında PowerPoint dosyalarının programlı olarak düzenlenmesini sağlayan bir kütüphanedir.
-2. **Birden fazla slayttan şekilleri aynı anda klonlayabilir miyim?**
-   - Evet, slaytlar arasında dolaşın ve klonlama mantığını istediğiniz her şekle uygulayın.
-3. **Aspose.Slides kodunu çalıştırmak için herhangi bir özel yazılıma ihtiyacım var mı?**
-   - Bağımlılıkları yönetmek için yalnızca Maven veya Gradle ile kurulmuş bir Java geliştirme ortamına ihtiyacınız var.
-4. **Klonlanmış şekillerimin doğru şekilde konumlandırıldığından nasıl emin olabilirim?**
-   - x ve y parametrelerini kullanın `addClone` Ve `insertClone` yöntemlerini dikkatle kullanarak ihtiyaç duyulan şekilde konumlandırmak.
-5. **Aspose.Slides Java'yı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun vadeli ticari kullanım için lisans gerekiyor.
+
+**Aspose.Slides Java ne için kullanılır?**  
+Java uygulamalarında PowerPoint dosyalarının programlı olarak düzenlenmesini sağlayan bir kütüphanedir.
+
+**Birden fazla slayttan şekilleri aynı anda klonlayabilir miyim?**  
+Evet, slaytlar arasında dolaşın ve klonlama mantığını istediğiniz her şekle uygulayın.
+
+**Aspose.Slides kodunu çalıştırmak için herhangi bir özel yazılıma ihtiyacım var mı?**  
+Bağımlılıkları yönetmek için yalnızca Maven veya Gradle ile kurulmuş bir Java geliştirme ortamına ihtiyacınız var.
+
+**Klonlanmış şekillerimin doğru şekilde konumlandırıldığından nasıl emin olabilirim?**  
+x ve y parametrelerini kullanın `addClone` Ve `insertClone` yöntemlerini dikkatle kullanarak ihtiyaç duyulan şekilde konumlandırmak.
+
+**Aspose.Slides Java'yı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak uzun vadeli ticari kullanım için lisans gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

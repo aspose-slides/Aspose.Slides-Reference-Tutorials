@@ -166,16 +166,21 @@ Vous maîtrisez désormais le contrôle des annotations manuscrites lors des exp
 Prêt à implémenter ces solutions dans vos projets ? Essayez-les et découvrez comment elles transforment votre processus de gestion documentaire !
 
 ## Section FAQ
-1. **Comment masquer les annotations manuscrites lors de l'exportation au format PDF à l'aide d'Aspose.Slides pour .NET ?**
-   - Ensemble `HideInk` à vrai dans le `PdfOptions`.
-2. **Puis-je configurer les paramètres d'opération raster pour les objets d'encre dans Aspose.Slides ?**
-   - Oui, utilisez le `InterpretMaskOpAsOpacity` propriété à l'intérieur `InkOptions`.
-3. **Quels sont les problèmes courants lors de l’exportation de présentations avec Aspose.Slides ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et une utilisation des ressources non optimisée.
-4. **Comment gérer efficacement la mémoire lors de l'utilisation d'Aspose.Slides pour .NET ?**
-   - Utilisez le `using` déclaration visant à garantir l'élimination appropriée des objets.
-5. **Où puis-je trouver plus d'informations sur la licence Aspose.Slides ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour des options de licence détaillées.
+
+**Comment masquer les annotations manuscrites lors de l'exportation au format PDF à l'aide d'Aspose.Slides pour .NET ?**  
+Ensemble `HideInk` à vrai dans le `PdfOptions`.
+
+**Puis-je configurer les paramètres d'opération raster pour les objets d'encre dans Aspose.Slides ?**  
+Oui, utilisez le `InterpretMaskOpAsOpacity` propriété à l'intérieur `InkOptions`.
+
+**Quels sont les problèmes courants lors de l’exportation de présentations avec Aspose.Slides ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et une utilisation des ressources non optimisée.
+
+**Comment gérer efficacement la mémoire lors de l'utilisation d'Aspose.Slides pour .NET ?**  
+Utilisez le `using` déclaration visant à garantir l'élimination appropriée des objets.
+
+**Où puis-je trouver plus d'informations sur la licence Aspose.Slides ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour des options de licence détaillées.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/slides/net/

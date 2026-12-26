@@ -132,16 +132,20 @@ Ora hai le competenze necessarie per tagliare e incorporare video nelle diaposit
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
-2. **Come posso iniziare a ritagliare i video in Aspose.Slides?**
-   - Installa Aspose.Slides, configura il tuo ambiente come descritto sopra e segui i passaggi di implementazione forniti.
-3. **Posso tagliare una parte qualsiasi di un video per la mia presentazione?**
-   - Sì, regolando `trim_from_start` E `trim_from_end`puoi specificare quali sezioni includere nella tua presentazione.
-4. **Esistono limitazioni per le dimensioni o i formati dei file video?**
-   - Sebbene Aspose.Slides supporti vari formati video, è opportuno prestare attenzione alle risorse di sistema quando si gestiscono file di grandi dimensioni.
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Slides?**
-   - Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
+**Che cos'è Aspose.Slides per Python?**  
+Una libreria che consente di manipolare le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
+
+**Come posso iniziare a ritagliare i video in Aspose.Slides?**  
+Installa Aspose.Slides, configura il tuo ambiente come descritto sopra e segui i passaggi di implementazione forniti.
+
+**Posso tagliare una parte qualsiasi di un video per la mia presentazione?**  
+Sì, regolando `trim_from_start` E `trim_from_end`puoi specificare quali sezioni includere nella tua presentazione.
+
+**Esistono limitazioni per le dimensioni o i formati dei file video?**  
+Sebbene Aspose.Slides supporti vari formati video, è opportuno prestare attenzione alle risorse di sistema quando si gestiscono file di grandi dimensioni.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Slides?**  
+Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
 
 ## Risorse
 

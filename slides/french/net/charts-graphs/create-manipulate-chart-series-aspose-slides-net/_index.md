@@ -129,16 +129,21 @@ Nous avons exploré l'ajout et la manipulation de séries de graphiques avec Asp
 Prêt à donner une nouvelle dimension à vos présentations ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer avec une licence d'essai gratuite pour explorer ses fonctionnalités.
-2. **Quels types de graphiques Aspose.Slides prend-il en charge ?**
-   - Il prend en charge différents types de graphiques, notamment les graphiques à colonnes, les graphiques linéaires, les graphiques à secteurs, etc.
-3. **Comment gérer de grands ensembles de données dans les graphiques ?**
-   - Optimisez en traitant les données par lots et en assurant une gestion efficace de la mémoire.
-4. **Existe-t-il un support pour les valeurs négatives dans les graphiques ?**
-   - Oui, vous pouvez inclure des valeurs négatives lors de l’ajout de points de données à des séries.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) et explorez d'autres tutoriels et exemples.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer avec une licence d'essai gratuite pour explorer ses fonctionnalités.
+
+**Quels types de graphiques Aspose.Slides prend-il en charge ?**  
+Il prend en charge différents types de graphiques, notamment les graphiques à colonnes, les graphiques linéaires, les graphiques à secteurs, etc.
+
+**Comment gérer de grands ensembles de données dans les graphiques ?**  
+Optimisez en traitant les données par lots et en assurant une gestion efficace de la mémoire.
+
+**Existe-t-il un support pour les valeurs négatives dans les graphiques ?**  
+Oui, vous pouvez inclure des valeurs négatives lors de l’ajout de points de données à des séries.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) et explorez d'autres tutoriels et exemples.
 
 ## Ressources
 - **Documentation**: [Documentation des diapositives Aspose](https://reference.aspose.com/slides/net/)

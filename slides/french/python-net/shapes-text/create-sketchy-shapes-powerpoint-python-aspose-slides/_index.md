@@ -131,16 +131,21 @@ En suivant ce guide, vous avez appris à créer des formes esquissées à l'aide
 Ensuite, pensez à explorer d’autres fonctionnalités telles que des animations ou des éléments interactifs pour rendre vos diapositives encore plus attrayantes.
 
 ## Section FAQ
-1. **Quel est l’objectif principal de l’utilisation de formes esquissées dans les présentations ?**
-   - Pour ajouter un élément visuel unique et créatif qui capte l’attention.
-2. **Comment changer le type de forme d'un rectangle à une autre forme ?**
-   - Utiliser `ShapeType` énumération pour spécifier différentes formes comme `ELLIPSE`, `STAR`, etc.
-3. **Puis-je également appliquer des effets d’esquisse aux zones de texte ?**
-   - Oui, des méthodes similaires peuvent être appliquées à n’importe quelle forme ou objet dans vos diapositives.
-4. **Est-il possible de régler l'intensité de l'effet gribouillage ?**
-   - Bien qu'aucun contrôle direct sur l'intensité ne soit fourni, expérimenter avec l'épaisseur et la couleur des lignes peut permettre d'obtenir les résultats souhaités.
-5. **Comment résoudre les erreurs d’importation pour Aspose.Slides ?**
-   - Assurez-vous que vous avez correctement installé la bibliothèque via pip et qu'il n'y a aucune faute de frappe dans votre code.
+
+**Quel est l’objectif principal de l’utilisation de formes esquissées dans les présentations ?**  
+Pour ajouter un élément visuel unique et créatif qui capte l’attention.
+
+**Comment changer le type de forme d'un rectangle à une autre forme ?**  
+Utiliser `ShapeType` énumération pour spécifier différentes formes comme `ELLIPSE`, `STAR`, etc.
+
+**Puis-je également appliquer des effets d’esquisse aux zones de texte ?**  
+Oui, des méthodes similaires peuvent être appliquées à n’importe quelle forme ou objet dans vos diapositives.
+
+**Est-il possible de régler l'intensité de l'effet gribouillage ?**  
+Bien qu'aucun contrôle direct sur l'intensité ne soit fourni, expérimenter avec l'épaisseur et la couleur des lignes peut permettre d'obtenir les résultats souhaités.
+
+**Comment résoudre les erreurs d’importation pour Aspose.Slides ?**  
+Assurez-vous que vous avez correctement installé la bibliothèque via pip et qu'il n'y a aucune faute de frappe dans votre code.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

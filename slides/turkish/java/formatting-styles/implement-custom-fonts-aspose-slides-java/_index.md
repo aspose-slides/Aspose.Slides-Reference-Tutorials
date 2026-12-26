@@ -143,16 +143,20 @@ Sonraki adımlar olarak, sunum stilinize en uygun olanı bulmak için farklı ya
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK16 veya üzeri bir sürüme ve IntelliJ IDEA veya Eclipse gibi uyumlu bir IDE'ye ihtiyacınız var.
-2. **Bilgisayarımda yüklü olmayan özel yazı tiplerini kullanabilir miyim?**
-   - Evet, bunları bellekten yükleyebilir veya bu kılavuzda gösterildiği gibi dizinleri belirtebilirsiniz.
-3. **Yükleme sırasında font dosyaları bulunamazsa ne olur?**
-   - Doğru dosya yollarından emin olun ve yazım hatalarını veya erişim izinlerini kontrol edin.
-4. **Özel yazı tiplerini kullanmak sunum performansını nasıl etkiler?**
-   - Fontları bellekten yüklemek genellikle daha hızlıdır, ancak aşırı kullanım bellek kullanımını artırabilir.
-5. **Aspose.Slides Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/java/) ve ek yardım için destek forumlarına bakın.
+**Aspose.Slides Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+JDK16 veya üzeri bir sürüme ve IntelliJ IDEA veya Eclipse gibi uyumlu bir IDE'ye ihtiyacınız var.
+
+**Bilgisayarımda yüklü olmayan özel yazı tiplerini kullanabilir miyim?**  
+Evet, bunları bellekten yükleyebilir veya bu kılavuzda gösterildiği gibi dizinleri belirtebilirsiniz.
+
+**Yükleme sırasında font dosyaları bulunamazsa ne olur?**  
+Doğru dosya yollarından emin olun ve yazım hatalarını veya erişim izinlerini kontrol edin.
+
+**Özel yazı tiplerini kullanmak sunum performansını nasıl etkiler?**  
+Fontları bellekten yüklemek genellikle daha hızlıdır, ancak aşırı kullanım bellek kullanımını artırabilir.
+
+**Aspose.Slides Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/java/) ve ek yardım için destek forumlarına bakın.
 
 ## Kaynaklar
 - Belgeler: [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/java/)

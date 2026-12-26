@@ -134,16 +134,21 @@ You've now learned how to remove slide notes from the first slide using Aspose.S
 Next steps include exploring other features of Aspose.Slides, such as adding animations or customizing slide layouts programmatically. Try implementing this solution in your next project to streamline your workflow!
 
 ## FAQ Section
-1. **What if I encounter a "file not found" error?**
-   - Ensure the file path is correct and accessible.
-2. **How do I handle slides with no notes?**
-   - Check if `getNotesSlideManager()` returns null before calling `removeNotesSlide()`.
-3. **Can this method be used for all slide types?**
-   - Yes, as long as the slide has a notes slide associated with it.
-4. **What versions of Java are compatible?**
-   - JDK 16 is recommended by Aspose, but check their documentation for other supported versions.
-5. **How can I extend this feature to multiple slides?**
-   - Loop through all slides using `presentation.getSlides()` and apply the same logic.
+
+**What if I encounter a "file not found" error?**  
+Ensure the file path is correct and accessible.
+
+**How do I handle slides with no notes?**  
+Check if `getNotesSlideManager()` returns null before calling `removeNotesSlide()`.
+
+**Can this method be used for all slide types?**  
+Yes, as long as the slide has a notes slide associated with it.
+
+**What versions of Java are compatible?**  
+JDK 16 is recommended by Aspose, but check their documentation for other supported versions.
+
+**How can I extend this feature to multiple slides?**  
+Loop through all slides using `presentation.getSlides()` and apply the same logic.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

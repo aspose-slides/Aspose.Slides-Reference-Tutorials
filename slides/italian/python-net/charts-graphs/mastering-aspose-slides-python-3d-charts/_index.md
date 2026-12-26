@@ -199,5 +199,6 @@ In questo tutorial abbiamo spiegato come creare e personalizzare grafici 3D util
 Prova a implementare queste soluzioni nel tuo prossimo progetto di presentazione e scopri la potenza della visualizzazione dinamica dei dati!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.

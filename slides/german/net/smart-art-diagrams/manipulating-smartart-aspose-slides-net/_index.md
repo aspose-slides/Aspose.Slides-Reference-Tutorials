@@ -138,20 +138,21 @@ Beachten Sie beim Arbeiten mit Aspose.Slides Folgendes, um die Leistung zu optim
 In diesem Tutorial haben Sie gelernt, wie Sie SmartArt in .NET-Präsentationen mit Aspose.Slides bearbeiten. Vom Laden von Dateien bis zum Speichern Ihrer optimierten Arbeit – diese Fähigkeiten ermöglichen Ihnen, effektivere und optisch ansprechendere Präsentationen zu erstellen. Entdecken Sie die weiteren Funktionen der Bibliothek, indem Sie deren [Dokumentation](https://reference.aspose.com/slides/net/).
 
 ## FAQ-Bereich
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?** 
-   Erfordert .NET Framework 4.6.1 oder höher.
 
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   Ja, aber mit Einschränkungen hinsichtlich Funktionen und Größe.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**  
+Erfordert .NET Framework 4.6.1 oder höher.
 
-3. **Wie drehe ich SmartArt-Formen?**
-   Verwenden Sie die `Rotation` Eigenschaft einer Form innerhalb des SmartArt-Objekts.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, aber mit Einschränkungen hinsichtlich Funktionen und Größe.
 
-4. **Ist es möglich, in Aspose.Slides mehrere Formen gleichzeitig zu verschieben?**
-   Nicht direkt. Sie müssen jede Form einzeln durchlaufen.
+**Wie drehe ich SmartArt-Formen?**  
+Verwenden Sie die `Rotation` Eigenschaft einer Form innerhalb des SmartArt-Objekts.
 
-5. **Kann ich Aspose.Slides für erweiterte Funktionen mit anderen Bibliotheken integrieren?**
-   Ja, eine Integration ist mit vielen .NET-kompatiblen Bibliotheken möglich.
+**Ist es möglich, in Aspose.Slides mehrere Formen gleichzeitig zu verschieben?**  
+Nicht direkt. Sie müssen jede Form einzeln durchlaufen.
+
+**Kann ich Aspose.Slides für erweiterte Funktionen mit anderen Bibliotheken integrieren?**  
+Ja, eine Integration ist mit vielen .NET-kompatiblen Bibliotheken möglich.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

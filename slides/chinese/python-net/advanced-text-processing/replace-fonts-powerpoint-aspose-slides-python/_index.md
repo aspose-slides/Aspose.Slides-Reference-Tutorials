@@ -101,16 +101,22 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 ### 后续步骤：
 尝试使用 Aspose.Slides 的其他功能来进一步增强您的演示管理技能！
 ## 常见问题解答部分
-1. **Aspose.Slides for Python 的主要用途是什么？**
-   - 它用于以编程方式创建、编辑和转换 PowerPoint 演示文稿。
-2. **我可以一次替换多种字体吗？**
-   - 是的，你可以执行多个 `replace_font` 在会话中调用来更改几种字体。
-3. **如何处理字体许可问题？**
-   - 确保替换字体已获得许可，可以在您的环境中使用。Aspose 负责字体渲染，但不负责许可。
-4. **如果我的演示文稿在更改后无法保存怎么办？**
-   - 验证目录路径和权限，并确保脚本在尝试保存之前没有错误地运行。
-5. **我可以处理的幻灯片或字体数量有限制吗？**
-   - 虽然 Aspose.Slides 非常强大，但处理非常大的演示文稿可能需要内存管理等优化技术。
+
+**Aspose.Slides for Python 的主要用途是什么？**  
+它用于以编程方式创建、编辑和转换 PowerPoint 演示文稿。
+
+**我可以一次替换多种字体吗？**  
+是的，你可以执行多个 `replace_font` 在会话中调用来更改几种字体。
+
+**如何处理字体许可问题？**  
+确保替换字体已获得许可，可以在您的环境中使用。Aspose 负责字体渲染，但不负责许可。
+
+**如果我的演示文稿在更改后无法保存怎么办？**  
+验证目录路径和权限，并确保脚本在尝试保存之前没有错误地运行。
+
+**我可以处理的幻灯片或字体数量有限制吗？**  
+虽然 Aspose.Slides 非常强大，但处理非常大的演示文稿可能需要内存管理等优化技术。
+
 ## 资源
 - [Aspose Slides 文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

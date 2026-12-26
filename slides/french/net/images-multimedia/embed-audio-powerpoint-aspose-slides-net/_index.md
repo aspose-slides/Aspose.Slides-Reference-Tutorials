@@ -147,20 +147,21 @@ Vous avez maintenant appris à ajouter un cadre audio intégré à une diapositi
 Pour approfondir vos compétences, testez d'autres éléments multimédias ou automatisez la génération de présentations dans vos projets. Explorez la documentation fournie par Aspose pour découvrir des fonctionnalités plus avancées.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez l’une des commandes du gestionnaire de packages détaillées précédemment pour l’ajouter à votre projet.
 
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Un essai gratuit ou une licence temporaire est recommandé pour bénéficier de toutes les fonctionnalités.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’une des commandes du gestionnaire de packages détaillées précédemment pour l’ajouter à votre projet.
 
-3. **Quels formats audio sont pris en charge par Aspose.Slides ?**
-   - Les formats courants tels que MP3 et WAV sont généralement pris en charge ; reportez-vous à la documentation pour plus de détails.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Un essai gratuit ou une licence temporaire est recommandé pour bénéficier de toutes les fonctionnalités.
 
-4. **Comment résoudre les problèmes de lecture audio dans les diapositives ?**
-   - Assurez-vous que les chemins de fichiers sont corrects, vérifiez les paramètres de volume et vérifiez la compatibilité des supports avec les versions de PowerPoint.
+**Quels formats audio sont pris en charge par Aspose.Slides ?**  
+Les formats courants tels que MP3 et WAV sont généralement pris en charge ; reportez-vous à la documentation pour plus de détails.
 
-5. **Est-il possible d'automatiser la création de présentations à l'aide d'Aspose.Slides ?**
-   - Absolument ! Aspose.Slides prend en charge une automatisation poussée grâce à son API, idéale pour le traitement par lots ou la génération de contenu dynamique.
+**Comment résoudre les problèmes de lecture audio dans les diapositives ?**  
+Assurez-vous que les chemins de fichiers sont corrects, vérifiez les paramètres de volume et vérifiez la compatibilité des supports avec les versions de PowerPoint.
+
+**Est-il possible d'automatiser la création de présentations à l'aide d'Aspose.Slides ?**  
+Absolument ! Aspose.Slides prend en charge une automatisation poussée grâce à son API, idéale pour le traitement par lots ou la génération de contenu dynamique.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

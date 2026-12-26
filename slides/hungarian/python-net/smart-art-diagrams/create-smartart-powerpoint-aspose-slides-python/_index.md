@@ -88,16 +88,22 @@ Megtanultad, hogyan hozhatsz létre SmartArt alakzatokat az Aspose.Slides Python
 Készen állsz a diáid fejlesztésére? Kezdj el lebilincselő prezentációkat készíteni még ma!
 ## GYIK szekció
 ### Gyakori kérdések az Aspose.Slides Pythonban való használatával kapcsolatban
-1. **Hogyan telepíthetem az Aspose.Slides-t a rendszeremre?**
-   - Használd a pip parancsot: `pip install aspose.slides`.
-2. **Milyen gyakori SmartArt-elrendezések érhetők el az Aspose.Slides-ban?**
-   - Népszerűek közé tartozik az Alapvető blokklista, a Folyamatfolyamat és a Hierarchia.
-3. **Módosíthatom a meglévő PowerPoint-fájlokat ezzel a könyvtárral?**
-   - Igen, az Aspose.Slides segítségével megnyithatsz, szerkeszthetsz és menthetsz prezentációkat.
-4. **Mit tegyek, ha a telepítés sikertelen?**
-   - Ellenőrizd a Python környezet kompatibilitását, és győződj meg róla, hogy a pip naprakész.
-5. **Hogyan szerezhetek ideiglenes licencet a kibővített funkciókhoz?**
-   - Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) jelentkezni.
+
+**Hogyan telepíthetem az Aspose.Slides-t a rendszeremre?**  
+Használd a pip parancsot: `pip install aspose.slides`.
+
+**Milyen gyakori SmartArt-elrendezések érhetők el az Aspose.Slides-ban?**  
+Népszerűek közé tartozik az Alapvető blokklista, a Folyamatfolyamat és a Hierarchia.
+
+**Módosíthatom a meglévő PowerPoint-fájlokat ezzel a könyvtárral?**  
+Igen, az Aspose.Slides segítségével megnyithatsz, szerkeszthetsz és menthetsz prezentációkat.
+
+**Mit tegyek, ha a telepítés sikertelen?**  
+Ellenőrizd a Python környezet kompatibilitását, és győződj meg róla, hogy a pip naprakész.
+
+**Hogyan szerezhetek ideiglenes licencet a kibővített funkciókhoz?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) jelentkezni.
+
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 - **Aspose.Slides letöltése**: Hozzáférés a legújabb kiadáshoz innen: [Aspose kiadások](https://releases.aspose.com/slides/python-net/).

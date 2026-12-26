@@ -124,20 +124,20 @@ return is_old_format
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个允许使用 Python 操作 PowerPoint 文件的库，支持包括 PPT 和 PPTX 在内的各种格式。
+**什么是 Aspose.Slides for Python？**  
+一个允许使用 Python 操作 PowerPoint 文件的库，支持包括 PPT 和 PPTX 在内的各种格式。
 
-2. **如何安装 Aspose.Slides for Python？**
-   - 使用 pip 命令： `pip install aspose。slides`.
+**如何安装 Aspose.Slides for Python？**  
+使用 pip 命令： `pip install aspose。slides`.
 
-3. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。获取免费试用版或临时许可证即可解锁全部功能。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。获取免费试用版或临时许可证即可解锁全部功能。
 
-4. **检测PPT95格式时常见问题有哪些？**
-   - 不正确的文件路径和未应用的许可证可能会导致错误。
+**检测PPT95格式时常见问题有哪些？**  
+不正确的文件路径和未应用的许可证可能会导致错误。
 
-5. **如何处理大型演示文稿的性能？**
-   - 通过以较小的批次处理文件并有效地管理资源来优化内存使用情况。
+**如何处理大型演示文稿的性能？**  
+通过以较小的批次处理文件并有效地管理资源来优化内存使用情况。
 
 ## 资源
 

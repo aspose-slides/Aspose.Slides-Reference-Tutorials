@@ -149,20 +149,20 @@ pres.Save(dataDir + "TiffWithCustomSize_out.tiff", SaveFormat.Tiff, opts);
 
 ## FAQ 섹션
 
-1. **TIFF 변환의 기본 압축 유형은 무엇입니까?**
-   - 기본값은 LZW(Lempel-Ziv-Welch)로, 품질과 파일 크기의 균형을 유지합니다.
+**TIFF 변환의 기본 압축 유형은 무엇입니까?**  
+기본값은 LZW(Lempel-Ziv-Welch)로, 품질과 파일 크기의 균형을 유지합니다.
 
-2. **DPI 설정을 개별적으로 조정할 수 있나요?**
-   - 예, `DpiX` 그리고 `DpiY` 수평 및 수직 DPI를 별도로 설정할 수 있습니다.
+**DPI 설정을 개별적으로 조정할 수 있나요?**  
+예, `DpiX` 그리고 `DpiY` 수평 및 수직 DPI를 별도로 설정할 수 있습니다.
 
-3. **TIFF 출력에 슬라이드 노트를 어떻게 포함할 수 있나요?**
-   - 사용 `NotesCommentsLayoutingOptions` 각 슬라이드의 하단에 노트를 배치합니다.
+**TIFF 출력에 슬라이드 노트를 어떻게 포함할 수 있나요?**  
+사용 `NotesCommentsLayoutingOptions` 각 슬라이드의 하단에 노트를 배치합니다.
 
-4. **출력 TIFF 파일이 너무 크면 어떻게 되나요?**
-   - 해상도(DPI)를 낮추거나 압축 설정을 조정해 보세요.
+**출력 TIFF 파일이 너무 크면 어떻게 되나요?**  
+해상도(DPI)를 낮추거나 압축 설정을 조정해 보세요.
 
-5. **Aspose.Slides for .NET은 무료로 사용할 수 있나요?**
-   - 체험 목적으로 임시 라이센스를 사용할 수 있으며, 장기적으로 사용하려면 정식 라이센스를 구매해야 합니다.
+**Aspose.Slides for .NET은 무료로 사용할 수 있나요?**  
+체험 목적으로 임시 라이센스를 사용할 수 있으며, 장기적으로 사용하려면 정식 라이센스를 구매해야 합니다.
 
 ## 자원
 

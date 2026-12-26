@@ -140,20 +140,20 @@ Khám phá thêm các chức năng của Aspose.Slides bằng cách kiểm tra [
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**  
-   Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và thao tác các bài thuyết trình PowerPoint theo chương trình bằng C# và các ngôn ngữ .NET khác.
+**Aspose.Slides dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và thao tác các bài thuyết trình PowerPoint theo chương trình bằng C# và các ngôn ngữ .NET khác.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua không?**  
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để đánh giá.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để đánh giá.
 
-3. **Làm thế nào để cập nhật nội dung SmartArt theo chương trình?**  
-   Sau khi truy cập hình dạng SmartArt như đã trình bày, bạn có thể sử dụng nhiều phương pháp khác nhau do `ISmartArt` để sửa đổi nội dung của nó.
+**Làm thế nào để cập nhật nội dung SmartArt theo chương trình?**  
+Sau khi truy cập hình dạng SmartArt như đã trình bày, bạn có thể sử dụng nhiều phương pháp khác nhau do `ISmartArt` để sửa đổi nội dung của nó.
 
-4. **Aspose.Slides hỗ trợ những định dạng tệp nào?**  
-   Nó hỗ trợ nhiều định dạng trình bày bao gồm PPT, PPTX và ODP.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng trình bày bao gồm PPT, PPTX và ODP.
 
-5. **Phiên bản dùng thử có hạn chế nào không?**  
-   Phiên bản dùng thử có thể có một số hạn chế như thêm hình mờ hoặc giới hạn tính năng để đánh giá toàn bộ khả năng của thư viện.
+**Phiên bản dùng thử có hạn chế nào không?**  
+Phiên bản dùng thử có thể có một số hạn chế như thêm hình mờ hoặc giới hạn tính năng để đánh giá toàn bộ khả năng của thư viện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

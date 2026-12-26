@@ -145,16 +145,20 @@ You've now learned how to remove specific rows and columns from tables in PowerP
 
 ## FAQ Section
 
-1. **What is the default license duration for Aspose.Slides?**
-   - A temporary license can be used without limitations for 30 days.
-2. **Can I use Aspose.Slides on multiple machines?**
-   - Yes, as long as you have a valid license key that supports your use case.
-3. **How do I handle large presentations efficiently?**
-   - Process slides in batches and manage memory by closing objects when done.
-4. **Is Aspose.Slides compatible with all versions of PowerPoint?**
-   - It supports most recent versions, but check the documentation for compatibility details.
-5. **What should I do if a row or column doesn't remove as expected?**
-   - Verify indices and ensure the table exists on your slide before attempting modifications.
+**What is the default license duration for Aspose.Slides?**  
+A temporary license can be used without limitations for 30 days.
+
+**Can I use Aspose.Slides on multiple machines?**  
+Yes, as long as you have a valid license key that supports your use case.
+
+**How do I handle large presentations efficiently?**  
+Process slides in batches and manage memory by closing objects when done.
+
+**Is Aspose.Slides compatible with all versions of PowerPoint?**  
+It supports most recent versions, but check the documentation for compatibility details.
+
+**What should I do if a row or column doesn't remove as expected?**  
+Verify indices and ensure the table exists on your slide before attempting modifications.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

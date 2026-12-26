@@ -126,16 +126,21 @@ Agora você aprendeu a converter apresentações do PowerPoint em PDFs protegido
 - Explorar o [Documentação Aspose](https://reference.aspose.com/slides/net/) para funcionalidades mais avançadas.
 
 ## Seção de perguntas frequentes
-1. **Posso usar uma licença temporária para testar esse recurso?**
-   - Sim, adquira uma licença temporária no site da Aspose para explorar recursos sem limitações.
-2. **É possível definir senhas diferentes para diferentes partes do PDF?**
-   - Atualmente, o Aspose.Slides permite definir uma senha para todo o documento.
-3. **Quais formatos de arquivo são suportados pelo Aspose.Slides?**
-   - Suporta vários formatos, incluindo PPTX e ODP.
-4. **Como posso lidar com apresentações grandes de forma eficiente com esta biblioteca?**
-   - Utilize práticas de gerenciamento de memória e descarte objetos prontamente para gerenciar recursos de forma eficaz.
-5. **Esse recurso pode ser integrado em aplicativos web?**
-   - Sim, o Aspose.Slides pode ser usado em aplicativos ASP.NET para processamento de arquivos de apresentação no lado do servidor.
+
+**Posso usar uma licença temporária para testar esse recurso?**  
+Sim, adquira uma licença temporária no site da Aspose para explorar recursos sem limitações.
+
+**É possível definir senhas diferentes para diferentes partes do PDF?**  
+Atualmente, o Aspose.Slides permite definir uma senha para todo o documento.
+
+**Quais formatos de arquivo são suportados pelo Aspose.Slides?**  
+Suporta vários formatos, incluindo PPTX e ODP.
+
+**Como posso lidar com apresentações grandes de forma eficiente com esta biblioteca?**  
+Utilize práticas de gerenciamento de memória e descarte objetos prontamente para gerenciar recursos de forma eficaz.
+
+**Esse recurso pode ser integrado em aplicativos web?**  
+Sim, o Aspose.Slides pode ser usado em aplicativos ASP.NET para processamento de arquivos de apresentação no lado do servidor.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/net/)

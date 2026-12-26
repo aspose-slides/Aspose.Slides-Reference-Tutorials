@@ -185,16 +185,20 @@ Redo att ta det ett steg längre? Testa dessa funktioner i ditt nästa projekt e
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora bord effektivt?**
-   - Optimera minnesanvändningen genom att kassera objekt när de inte behövs.
-2. **Kan Aspose.Slides användas för batchbearbetning av PowerPoint-filer?**
-   - Ja, den stöder programmatisk bearbetning av flera filer.
-3. **Vad händer om min presentation behöver specialformatering utöver standardalternativen?**
-   - Aspose.Slides erbjuder omfattande anpassningsmöjligheter via sitt API.
-4. **Finns det stöd för andra filformat förutom PPTX med Aspose.Slides?**
-   - Ja, Aspose.Slides stöder olika format som PDF och TIFF.
-5. **Hur löser jag problem vid tabellmanipulation?**
-   - Kontrollera [Aspose-forum](https://forum.aspose.com/) för lösningar eller skicka dina frågor.
+**Hur hanterar jag stora bord effektivt?**  
+Optimera minnesanvändningen genom att kassera objekt när de inte behövs.
+
+**Kan Aspose.Slides användas för batchbearbetning av PowerPoint-filer?**  
+Ja, den stöder programmatisk bearbetning av flera filer.
+
+**Vad händer om min presentation behöver specialformatering utöver standardalternativen?**  
+Aspose.Slides erbjuder omfattande anpassningsmöjligheter via sitt API.
+
+**Finns det stöd för andra filformat förutom PPTX med Aspose.Slides?**  
+Ja, Aspose.Slides stöder olika format som PDF och TIFF.
+
+**Hur löser jag problem vid tabellmanipulation?**  
+Kontrollera [Aspose-forum](https://forum.aspose.com/) för lösningar eller skicka dina frågor.
 
 ## Resurser
 - [Officiell Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

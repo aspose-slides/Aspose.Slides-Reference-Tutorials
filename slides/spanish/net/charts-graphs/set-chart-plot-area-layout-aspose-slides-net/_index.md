@@ -125,16 +125,21 @@ Aprendió a configurar el diseño del área de trazado de un gráfico en PowerPo
 Para explorar más a fondo las capacidades de Aspose.Slides, considere experimentar con otros tipos de gráficos o integrar su solución en proyectos más grandes. ¡Las posibilidades son infinitas!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Slides sin una licencia comercial?**
-   - Sí, puedes comenzar con una prueba gratuita para probar las funcionalidades.
-2. **¿Qué formatos admite Aspose.Slides?**
-   - Además de archivos de PowerPoint, admite otros formatos como PDF y SVG.
-3. **¿.NET Core es compatible con Aspose.Slides?**
-   - Por supuesto, Aspose.Slides es compatible con .NET Framework y .NET Core.
-4. **¿Cómo puedo ajustar el tipo de gráfico en mi presentación?**
-   - Usar `ChartType` enumeración para especificar diferentes estilos de gráfico al agregar un nuevo gráfico.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**
-   - Visita el [documentación oficial](https://reference.aspose.com/slides/net/) y explorar los foros de la comunidad para obtener ejemplos de código.
+
+**¿Puedo utilizar Aspose.Slides sin una licencia comercial?**  
+Sí, puedes comenzar con una prueba gratuita para probar las funcionalidades.
+
+**¿Qué formatos admite Aspose.Slides?**  
+Además de archivos de PowerPoint, admite otros formatos como PDF y SVG.
+
+**¿.NET Core es compatible con Aspose.Slides?**  
+Por supuesto, Aspose.Slides es compatible con .NET Framework y .NET Core.
+
+**¿Cómo puedo ajustar el tipo de gráfico en mi presentación?**  
+Usar `ChartType` enumeración para especificar diferentes estilos de gráfico al agregar un nuevo gráfico.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**  
+Visita el [documentación oficial](https://reference.aspose.com/slides/net/) y explorar los foros de la comunidad para obtener ejemplos de código.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/net/)

@@ -123,16 +123,20 @@ Redo att testa det? Börja med de medföljande kodavsnitten och anpassa dem efte
 
 ## FAQ-sektion
 
-1. **Hur kan jag ändra diagramtypen i Aspose.Slides för .NET?**
-   - Använd olika `ChartType` enumer såsom `Bar`, `Pie`, eller `Line`.
-2. **Vad händer om min presentation inte sparas?**
-   - Se till att du har skrivbehörighet i den angivna katalogen.
-3. **Kan jag anpassa diagrammets utseende?**
-   - Ja, Aspose.Slides tillåter anpassning av färger, etiketter och mer.
-4. **Var kan jag hitta mer dokumentation om Aspose.Slides för .NET?**
-   - Besök [Asposes officiella dokumentation](https://reference.aspose.com/slides/net/).
-5. **Hur hanterar jag stora datamängder i diagram?**
-   - Dela upp data i mindre serier eller använd datafiltrering.
+**Hur kan jag ändra diagramtypen i Aspose.Slides för .NET?**  
+Använd olika `ChartType` enumer såsom `Bar`, `Pie`, eller `Line`.
+
+**Vad händer om min presentation inte sparas?**  
+Se till att du har skrivbehörighet i den angivna katalogen.
+
+**Kan jag anpassa diagrammets utseende?**  
+Ja, Aspose.Slides tillåter anpassning av färger, etiketter och mer.
+
+**Var kan jag hitta mer dokumentation om Aspose.Slides för .NET?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/slides/net/).
+
+**Hur hanterar jag stora datamängder i diagram?**  
+Dela upp data i mindre serier eller använd datafiltrering.
 
 ## Resurser
 - **Dokumentation:** [Aspose-bilder för .NET-referens](https://reference.aspose.com/slides/net/)

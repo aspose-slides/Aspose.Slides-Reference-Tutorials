@@ -163,20 +163,20 @@ Redo att ta dina presentationer till nästa nivå? Testa att implementera dessa 
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Slides?**
-   - Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att ansöka.
-   
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod men med begränsad funktionalitet.
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att ansöka.
 
-3. **Vilka är några vanliga problem när man anpassar anteckningsbilder?**
-   - Se till att din presentationsfils sökväg är korrekt; kontrollera om det finns några saknade kataloger eller felaktiga behörigheter.
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod men med begränsad funktionalitet.
 
-4. **Hur integrerar jag Aspose.Slides med andra system?**
-   - Använd bibliotekets omfattande API för att ansluta och manipulera presentationer från olika plattformar.
-   
-5. **Vilka är de bästa metoderna för att använda Aspose.Slides i Python-projekt?**
-   - Hantera resurser klokt, stäng presentationsobjekt snabbt och se till att ditt skript hanterar undantag korrekt.
+**Vilka är några vanliga problem när man anpassar anteckningsbilder?**  
+Se till att din presentationsfils sökväg är korrekt; kontrollera om det finns några saknade kataloger eller felaktiga behörigheter.
+
+**Hur integrerar jag Aspose.Slides med andra system?**  
+Använd bibliotekets omfattande API för att ansluta och manipulera presentationer från olika plattformar.
+
+**Vilka är de bästa metoderna för att använda Aspose.Slides i Python-projekt?**  
+Hantera resurser klokt, stäng presentationsobjekt snabbt och se till att ditt skript hanterar undantag korrekt.
 
 ## Resurser
 

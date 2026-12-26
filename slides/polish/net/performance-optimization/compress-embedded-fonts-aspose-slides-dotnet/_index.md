@@ -120,16 +120,21 @@ W tym przewodniku pokazano, jak kompresować osadzone czcionki za pomocą Aspose
 Gotowy na dalszą optymalizację? Eksperymentuj z różnymi prezentacjami i usprawnij swój przepływ pracy.
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides .NET?**
-   - To potężna biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach .NET, umożliwiająca manipulowanie treścią, slajdami i osadzonymi zasobami, takimi jak czcionki.
-2. **W jaki sposób kompresja czcionek poprawia wydajność prezentacji?**
-   - Zmniejszając rozmiar pliku, skraca czas ładowania i zapewnia kompatybilność z urządzeniami o ograniczonej pojemności.
-3. **Czy mogę kompresować czcionki w plikach PDF za pomocą Aspose.Slides .NET?**
-   - Aspose.Slides jest przeznaczony do plików PowerPoint, natomiast do podobnych zadań z dokumentami PDF warto rozważyć użycie Aspose.PDF.
-4. **Czy kompresja czcionek jest bezstratna?**
-   - Tak, jakość czcionek pozostaje nienaruszona, zmienia się jedynie sposób ich przechowywania, aby zmniejszyć ich rozmiar.
-5. **Jakie są najczęstsze problemy występujące przy kompresji czcionek?**
-   - Nieprawidłowe ścieżki plików lub nieaktualne wersje bibliotek mogą powodować błędy. Zawsze sprawdzaj swoją konfigurację i upewnij się, że masz najnowsze aktualizacje.
+
+**Do czego służy Aspose.Slides .NET?**  
+To potężna biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach .NET, umożliwiająca manipulowanie treścią, slajdami i osadzonymi zasobami, takimi jak czcionki.
+
+**W jaki sposób kompresja czcionek poprawia wydajność prezentacji?**  
+Zmniejszając rozmiar pliku, skraca czas ładowania i zapewnia kompatybilność z urządzeniami o ograniczonej pojemności.
+
+**Czy mogę kompresować czcionki w plikach PDF za pomocą Aspose.Slides .NET?**  
+Aspose.Slides jest przeznaczony do plików PowerPoint, natomiast do podobnych zadań z dokumentami PDF warto rozważyć użycie Aspose.PDF.
+
+**Czy kompresja czcionek jest bezstratna?**  
+Tak, jakość czcionek pozostaje nienaruszona, zmienia się jedynie sposób ich przechowywania, aby zmniejszyć ich rozmiar.
+
+**Jakie są najczęstsze problemy występujące przy kompresji czcionek?**  
+Nieprawidłowe ścieżki plików lub nieaktualne wersje bibliotek mogą powodować błędy. Zawsze sprawdzaj swoją konfigurację i upewnij się, że masz najnowsze aktualizacje.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

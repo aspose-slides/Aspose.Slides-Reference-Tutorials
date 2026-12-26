@@ -155,20 +155,20 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri 
 
 ## SSS Bölümü
 
-1. **SmartArt düğümünün metin rengini nasıl değiştirebilirim?**
-   - Kullanmak `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` metin rengini ayarlamak için.
+**SmartArt düğümünün metin rengini nasıl değiştirebilirim?**  
+Kullanmak `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` metin rengini ayarlamak için.
 
-2. **Aspose.Slides for .NET'te hangi yaygın SmartArt düzenleri mevcuttur?**
-   - Popüler düzenler arasında Hiyerarşik, İşlem, Döngü, Matris ve Piramit bulunur.
+**Aspose.Slides for .NET'te hangi yaygın SmartArt düzenleri mevcuttur?**  
+Popüler düzenler arasında Hiyerarşik, İşlem, Döngü, Matris ve Piramit bulunur.
 
-3. **SmartArt düğümlerine resim ekleyebilir miyim?**
-   - Evet, kullan `Shapes.AddPictureFrame()` Resimleri eklemek için düğümün içine.
+**SmartArt düğümlerine resim ekleyebilir miyim?**  
+Evet, kullan `Shapes.AddPictureFrame()` Resimleri eklemek için düğümün içine.
 
-4. **Bir sunuyu kaydederken oluşan hataları nasıl giderebilirim?**
-   - Kaydetmeden önce tüm nesnelerin düzgün bir şekilde başlatıldığından ve atıldığından emin olun.
+**Bir sunuyu kaydederken oluşan hataları nasıl giderebilirim?**  
+Kaydetmeden önce tüm nesnelerin düzgün bir şekilde başlatıldığından ve atıldığından emin olun.
 
-5. **Aspose.Slides for .NET büyük ölçekli sunumlar için uygun mudur?**
-   - Kesinlikle, güçlü özellikleriyle karmaşık sunumları etkili bir şekilde yönetmek için tasarlanmıştır.
+**Aspose.Slides for .NET büyük ölçekli sunumlar için uygun mudur?**  
+Kesinlikle, güçlü özellikleriyle karmaşık sunumları etkili bir şekilde yönetmek için tasarlanmıştır.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

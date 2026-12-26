@@ -96,16 +96,22 @@ Việc tuân thủ các biện pháp thực hành tốt nhất này sẽ đảm 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo hình ảnh thu nhỏ từ ghi chú slide bằng Aspose.Slides cho .NET. Chức năng này có thể cải thiện đáng kể khả năng quản lý bản trình bày của bạn. Khám phá thêm các tính năng của Aspose.Slides để làm phong phú thêm các ứng dụng của bạn.
 Để tiếp tục nâng cao kỹ năng của bạn, hãy đi sâu vào [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và thử nghiệm các chức năng khác do thư viện cung cấp.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các bài thuyết trình PowerPoint trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng NuGet, .NET CLI hoặc Package Manager như đã nêu chi tiết ở trên.
-3. **Tôi có thể tạo hình thu nhỏ từ tất cả các slide cùng một lúc không?**
-   - Vâng, lặp lại qua `pres.Slides` và áp dụng logic tương tự cho từng slide.
-4. **Những định dạng hình ảnh nào được hỗ trợ để lưu hình thu nhỏ?**
-   - Aspose.Slides hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v.
-5. **Có ảnh hưởng gì đến hiệu suất khi tạo hình thu nhỏ từ các bản trình bày lớn không?**
-   - Tối ưu hóa mã của bạn như đã thảo luận trong phần Cân nhắc về hiệu suất để giảm thiểu mọi tình trạng chậm trễ tiềm ẩn.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các bài thuyết trình PowerPoint trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng NuGet, .NET CLI hoặc Package Manager như đã nêu chi tiết ở trên.
+
+**Tôi có thể tạo hình thu nhỏ từ tất cả các slide cùng một lúc không?**  
+Vâng, lặp lại qua `pres.Slides` và áp dụng logic tương tự cho từng slide.
+
+**Những định dạng hình ảnh nào được hỗ trợ để lưu hình thu nhỏ?**  
+Aspose.Slides hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v.
+
+**Có ảnh hưởng gì đến hiệu suất khi tạo hình thu nhỏ từ các bản trình bày lớn không?**  
+Tối ưu hóa mã của bạn như đã thảo luận trong phần Cân nhắc về hiệu suất để giảm thiểu mọi tình trạng chậm trễ tiềm ẩn.
+
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/net/)

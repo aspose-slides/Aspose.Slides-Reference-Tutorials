@@ -116,16 +116,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao khá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý bài thuyết trình theo chương trình.
-2. **Tôi có thể tải nhiều phông chữ cùng lúc không?**
-   - Có, bạn có thể tải nhiều phông chữ bằng cách gọi `load_external_font` cho mỗi người.
-3. **Có giới hạn kích thước tệp phông chữ không?**
-   - Mặc dù Aspose.Slides xử lý hiệu quả nhiều kích cỡ khác nhau nhưng các tệp lớn có thể ảnh hưởng đến hiệu suất.
-4. **Làm thế nào để khắc phục sự cố tải?**
-   - Kiểm tra đường dẫn tệp và đảm bảo phông chữ của bạn không bị hỏng hoặc ở định dạng không được hỗ trợ.
-5. **Một số trường hợp sử dụng phổ biến của phông chữ bên ngoài là gì?**
-   - Xây dựng thương hiệu, thuyết trình theo chủ đề và sự kiện chuyên nghiệp thường yêu cầu sử dụng phông chữ tùy chỉnh.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý bài thuyết trình theo chương trình.
+
+**Tôi có thể tải nhiều phông chữ cùng lúc không?**  
+Có, bạn có thể tải nhiều phông chữ bằng cách gọi `load_external_font` cho mỗi người.
+
+**Có giới hạn kích thước tệp phông chữ không?**  
+Mặc dù Aspose.Slides xử lý hiệu quả nhiều kích cỡ khác nhau nhưng các tệp lớn có thể ảnh hưởng đến hiệu suất.
+
+**Làm thế nào để khắc phục sự cố tải?**  
+Kiểm tra đường dẫn tệp và đảm bảo phông chữ của bạn không bị hỏng hoặc ở định dạng không được hỗ trợ.
+
+**Một số trường hợp sử dụng phổ biến của phông chữ bên ngoài là gì?**  
+Xây dựng thương hiệu, thuyết trình theo chủ đề và sự kiện chuyên nghiệp thường yêu cầu sử dụng phông chữ tùy chỉnh.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

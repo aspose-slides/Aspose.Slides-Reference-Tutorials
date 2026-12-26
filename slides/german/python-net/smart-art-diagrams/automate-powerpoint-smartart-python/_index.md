@@ -113,16 +113,22 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Slide
 In dieser Anleitung haben Sie gelernt, wie Sie die Erstellung und Bearbeitung von SmartArt-Grafiken in PowerPoint mit Aspose.Slides für Python automatisieren. Diese Fähigkeit kann Ihren Arbeitsablauf erheblich optimieren und Ihnen ermöglichen, sich auf den Inhalt statt auf die manuelle Formatierung zu konzentrieren. 
 **Nächste Schritte:** Entdecken Sie weitere Funktionen von Aspose.Slides, wie Folienübergänge oder Animationseffekte, um Ihre Präsentationen weiter zu verbessern.
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden Sie pip: `pip install aspose.slides`
-2. **Kann ich vorhandene SmartArt in einer Präsentation ändern?**
-   - Ja, Sie können auf Knoten in vorhandenen SmartArt-Grafiken zugreifen und diese bearbeiten.
-3. **Was sind die Best Practices für die Verwendung von Aspose.Slides mit Python?**
-   - Gehen Sie stets effizient mit Ressourcen um und befolgen Sie die richtigen Techniken zur Objektentsorgung.
-4. **Gibt es Unterstützung für andere PowerPoint-Formate?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formate wie PPTX, PDF usw.
-5. **Wie kann ich eine vorläufige Lizenz erhalten?**
-   - Besuchen Sie die [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden Sie pip: `pip install aspose.slides`
+
+**Kann ich vorhandene SmartArt in einer Präsentation ändern?**  
+Ja, Sie können auf Knoten in vorhandenen SmartArt-Grafiken zugreifen und diese bearbeiten.
+
+**Was sind die Best Practices für die Verwendung von Aspose.Slides mit Python?**  
+Gehen Sie stets effizient mit Ressourcen um und befolgen Sie die richtigen Techniken zur Objektentsorgung.
+
+**Gibt es Unterstützung für andere PowerPoint-Formate?**  
+Ja, Aspose.Slides unterstützt verschiedene Formate wie PPTX, PDF usw.
+
+**Wie kann ich eine vorläufige Lizenz erhalten?**  
+Besuchen Sie die [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose-Folien für die Python-Dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Herunterladen:** [Aspose-Folien für Python-Downloads](https://releases.aspose.com/slides/python-net/)

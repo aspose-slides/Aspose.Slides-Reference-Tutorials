@@ -108,16 +108,22 @@ Most már megtanultad, hogyan automatizálhatod a fejlécek, láblécek, diaszá
 - Kísérletezzen különböző konfigurációkkal, hogy megfeleljenek az Ön egyedi igényeinek.
 Nyugodtan alkalmazd ezeket a technikákat a következő projektedben!
 ## GYIK szekció
-1. **Hogyan szabhatom testre a lábléc szövegét diánként?**
-   - Hozzáférhet a `HeaderFooterManager` minden diához külön-külön, és ennek megfelelően állítson be egyéni szöveget.
-2. **Dinamikusan hozzáadhatók a fejlécek?**
-   - Igen, használd az Aspose.Slides-t a fejléc tartalmának programozott manipulálásához a saját logikád alapján.
-3. **Mi az az ideiglenes jogosítvány?**
-   - Egy ideiglenes licenc teljes hozzáférést biztosít az Aspose.Slides funkcióihoz tesztelési célokra, értékelési korlátozások nélkül.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használja az Aspose memóriakezelési technikáit és optimalizálja az erőforrás-felhasználást az objektumok megfelelő elhelyezésével.
-5. **Lehetséges diaszámokat csak adott diákra alkalmazni?**
-   - Igen, a diaszámok láthatóságának szelektív beállítása diánként a következővel: `HeaderFooterManager`.
+
+**Hogyan szabhatom testre a lábléc szövegét diánként?**  
+Hozzáférhet a `HeaderFooterManager` minden diához külön-külön, és ennek megfelelően állítson be egyéni szöveget.
+
+**Dinamikusan hozzáadhatók a fejlécek?**  
+Igen, használd az Aspose.Slides-t a fejléc tartalmának programozott manipulálásához a saját logikád alapján.
+
+**Mi az az ideiglenes jogosítvány?**  
+Egy ideiglenes licenc teljes hozzáférést biztosít az Aspose.Slides funkcióihoz tesztelési célokra, értékelési korlátozások nélkül.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használja az Aspose memóriakezelési technikáit és optimalizálja az erőforrás-felhasználást az objektumok megfelelő elhelyezésével.
+
+**Lehetséges diaszámokat csak adott diákra alkalmazni?**  
+Igen, a diaszámok láthatóságának szelektív beállítása diánként a következővel: `HeaderFooterManager`.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/net/)

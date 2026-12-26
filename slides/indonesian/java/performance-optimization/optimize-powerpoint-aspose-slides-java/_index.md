@@ -148,16 +148,21 @@ Sekarang, Anda seharusnya sudah siap untuk mengoptimalkan presentasi PowerPoint 
 Sebagai langkah berikutnya, jelajahi fungsi tambahan Aspose.Slides seperti konversi slide atau fitur penyuntingan lanjutan. Siap mencobanya? Terapkan solusi ini hari ini dan lihat sendiri perbedaannya!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides Java digunakan?**
-   - Digunakan untuk mengelola presentasi PowerPoint secara terprogram, yang memungkinkan tugas-tugas seperti menghapus slide yang tidak digunakan.
-2. **Bagaimana cara memulai dengan Aspose.Slides untuk Java?**
-   - Mulailah dengan menambahkan pustaka sebagai dependensi dalam proyek Anda dan ikuti langkah-langkah penyiapan yang diuraikan di atas.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk mengevaluasi fitur-fiturnya.
-4. **Apa saja masalah umum saat melepas slide yang tidak digunakan?**
-   - Pastikan jalur file yang benar dan versi JDK yang kompatibel. Buang `Presentation` objek untuk menghindari kebocoran memori.
-5. **Bagaimana membuang slide yang tidak digunakan dapat meningkatkan kinerja?**
-   - Ini mengurangi ukuran berkas, mempercepat waktu pemuatan, dan meningkatkan efisiensi presentasi secara keseluruhan.
+
+**Untuk apa Aspose.Slides Java digunakan?**  
+Digunakan untuk mengelola presentasi PowerPoint secara terprogram, yang memungkinkan tugas-tugas seperti menghapus slide yang tidak digunakan.
+
+**Bagaimana cara memulai dengan Aspose.Slides untuk Java?**  
+Mulailah dengan menambahkan pustaka sebagai dependensi dalam proyek Anda dan ikuti langkah-langkah penyiapan yang diuraikan di atas.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk mengevaluasi fitur-fiturnya.
+
+**Apa saja masalah umum saat melepas slide yang tidak digunakan?**  
+Pastikan jalur file yang benar dan versi JDK yang kompatibel. Buang `Presentation` objek untuk menghindari kebocoran memori.
+
+**Bagaimana membuang slide yang tidak digunakan dapat meningkatkan kinerja?**  
+Ini mengurangi ukuran berkas, mempercepat waktu pemuatan, dan meningkatkan efisiensi presentasi secara keseluruhan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

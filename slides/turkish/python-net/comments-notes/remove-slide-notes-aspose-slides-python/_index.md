@@ -114,16 +114,20 @@ Sonraki adımlarda Aspose.Slides'ın diğer özelliklerini keşfedin veya toplu 
 
 ## SSS Bölümü
 
-1. **Birden fazla slayttan notları aynı anda kaldırabilir miyim?**
-   - Evet, tüm slaytları yineleyin ve uygulayın `remove_notes_slide` her birine.
-2. **Büyük PowerPoint dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Bellek kullanımını optimize edin ve görevleri daha küçük parçalara bölün.
-3. **Birden fazla sunumdaki notların otomatik olarak kaldırılmasının bir yolu var mı?**
-   - Dosya dizinlerini toplu modda işleyen Python betikleriyle otomasyonu sağlayın.
-4. **Aspose.Slides lisanslarını yönetmek için en iyi uygulamalar nelerdir?**
-   - Ücretli sürümü kullanıyorsanız lisansınızı düzenli olarak yenileyin veya güncelleyin.
-5. **Notları sildikten sonra değişiklikleri geri alabilir miyim?**
-   - Değişiklik yapmadan önce orijinal kopyalarını saklayın, çünkü değişiklikler kaydedildikten sonra kalıcıdır.
+**Birden fazla slayttan notları aynı anda kaldırabilir miyim?**  
+Evet, tüm slaytları yineleyin ve uygulayın `remove_notes_slide` her birine.
+
+**Büyük PowerPoint dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Bellek kullanımını optimize edin ve görevleri daha küçük parçalara bölün.
+
+**Birden fazla sunumdaki notların otomatik olarak kaldırılmasının bir yolu var mı?**  
+Dosya dizinlerini toplu modda işleyen Python betikleriyle otomasyonu sağlayın.
+
+**Aspose.Slides lisanslarını yönetmek için en iyi uygulamalar nelerdir?**  
+Ücretli sürümü kullanıyorsanız lisansınızı düzenli olarak yenileyin veya güncelleyin.
+
+**Notları sildikten sonra değişiklikleri geri alabilir miyim?**  
+Değişiklik yapmadan önce orijinal kopyalarını saklayın, çünkü değişiklikler kaydedildikten sonra kalıcıdır.
 
 ## Kaynaklar
 

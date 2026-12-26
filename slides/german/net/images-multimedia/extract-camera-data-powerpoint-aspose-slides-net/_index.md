@@ -130,20 +130,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für .NET Kamer
 Bereit, tiefer einzutauchen? Versuchen Sie, diese Techniken in Ihrem nächsten PowerPoint-Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist eine temporäre Lizenz für Aspose.Slides?**
-   - Mit einer temporären Lizenz können Sie Aspose.Slides für einen festgelegten Zeitraum ohne Evaluierungsbeschränkungen verwenden.
-  
-2. **Wie behebe ich das Problem, wenn keine Kameradaten abgerufen werden?**
-   - Stellen Sie sicher, dass auf die Form 3D-Effekte angewendet werden und dass Ihre Indizes korrekt auf vorhandene Folien und Formen verweisen.
 
-3. **Kann ich Kameradaten von allen Folien gleichzeitig abrufen?**
-   - Ja, Sie können jede Folie durchlaufen, um die Kameraeigenschaften für jede anwendbare Form zu extrahieren.
+**Was ist eine temporäre Lizenz für Aspose.Slides?**  
+Mit einer temporären Lizenz können Sie Aspose.Slides für einen festgelegten Zeitraum ohne Evaluierungsbeschränkungen verwenden.
 
-4. **Was sind einige bewährte Methoden bei der Verwendung von Aspose.Slides?**
-   - Verwalten Sie den Speicher immer effektiv, indem Sie Präsentationsobjekte entsorgen und Ausnahmen ordnungsgemäß behandeln.
+**Wie behebe ich das Problem, wenn keine Kameradaten abgerufen werden?**  
+Stellen Sie sicher, dass auf die Form 3D-Effekte angewendet werden und dass Ihre Indizes korrekt auf vorhandene Folien und Formen verweisen.
 
-5. **Wie verbessert das Verständnis effektiver 3D-Daten Präsentationen?**
-   - Damit können Sie Animationen verfeinern und sicherstellen, dass sie mit Ihren Zielen des visuellen Storytellings übereinstimmen.
+**Kann ich Kameradaten von allen Folien gleichzeitig abrufen?**  
+Ja, Sie können jede Folie durchlaufen, um die Kameraeigenschaften für jede anwendbare Form zu extrahieren.
+
+**Was sind einige bewährte Methoden bei der Verwendung von Aspose.Slides?**  
+Verwalten Sie den Speicher immer effektiv, indem Sie Präsentationsobjekte entsorgen und Ausnahmen ordnungsgemäß behandeln.
+
+**Wie verbessert das Verständnis effektiver 3D-Daten Präsentationen?**  
+Damit können Sie Animationen verfeinern und sicherstellen, dass sie mit Ihren Zielen des visuellen Storytellings übereinstimmen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

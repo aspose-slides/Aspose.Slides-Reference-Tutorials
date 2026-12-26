@@ -144,16 +144,20 @@ További felfedezéshez érdemes lehet megfontolni az Aspose.Slides egyéb funkc
 
 ## GYIK szekció
 
-1. **Mit jelent a `OfficeInteropShapeId` ingatlant képvisel?**
-   - Egyedi azonosítót biztosít az alakzatokhoz, amelyek a PowerPoint különböző verzióiban és platformjain használhatók.
-2. **Lekérhetem egy dián lévő összes alakzat azonosítóját?**
-   - Igen, menjen végig az egyes alakzatokon a dia gyűjteményében, hogy lekérje a hozzájuk tartozó azonosítókat.
-3. **Lehetséges az alakzat tulajdonságait módosítani az Aspose.Slides segítségével?**
-   - Természetesen! Programozottan módosíthatsz különféle attribútumokat, például a méretet, a színt és a szöveges tartalmat.
-4. **Hogyan kezeljem a kivételeket prezentációk készítése közben?**
-   - Használj try-catch blokkokat a potenciális hibák szabályos kezelésére, biztosítva a zökkenőmentes felhasználói élményt.
-5. **Működhet ez a módszer PowerPointból konvertált PDF fájlokkal?**
-   - Míg az Aspose.Slides elsősorban PowerPoint formátumokat céloz meg, az Aspose.PDF-et is felfedezheted a PDF-ekkel kapcsolatos feladatokhoz.
+**Mit jelent a `OfficeInteropShapeId` ingatlant képvisel?**  
+Egyedi azonosítót biztosít az alakzatokhoz, amelyek a PowerPoint különböző verzióiban és platformjain használhatók.
+
+**Lekérhetem egy dián lévő összes alakzat azonosítóját?**  
+Igen, menjen végig az egyes alakzatokon a dia gyűjteményében, hogy lekérje a hozzájuk tartozó azonosítókat.
+
+**Lehetséges az alakzat tulajdonságait módosítani az Aspose.Slides segítségével?**  
+Természetesen! Programozottan módosíthatsz különféle attribútumokat, például a méretet, a színt és a szöveges tartalmat.
+
+**Hogyan kezeljem a kivételeket prezentációk készítése közben?**  
+Használj try-catch blokkokat a potenciális hibák szabályos kezelésére, biztosítva a zökkenőmentes felhasználói élményt.
+
+**Működhet ez a módszer PowerPointból konvertált PDF fájlokkal?**  
+Míg az Aspose.Slides elsősorban PowerPoint formátumokat céloz meg, az Aspose.PDF-et is felfedezheted a PDF-ekkel kapcsolatos feladatokhoz.
 
 ## Erőforrás
 

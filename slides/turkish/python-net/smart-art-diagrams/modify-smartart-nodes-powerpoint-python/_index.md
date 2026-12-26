@@ -133,16 +133,20 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve PowerPoint düzenlem
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
-2. **Birden fazla slaydı aynı anda düzenleyebilir miyim?**
-   - Evet, bir döngü kullanarak sunumdaki tüm slaytlar üzerinde yineleme yapın.
-3. **SmartArt düğümlerini düzenlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sorunsuz işlemler için doğru düğüm tanımlamasını sağlayın ve dosya yollarını doğrulayın.
-4. **Aspose.Slides büyük sunumlar için uygun mudur?**
-   - Kesinlikle, ancak yukarıda belirtilen performans iyileştirmelerini göz önünde bulundurun.
-5. **Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**
-   - Ek rehberlik için Aspose forumunu ziyaret edin veya kapsamlı dokümanlarına bakın.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+
+**Birden fazla slaydı aynı anda düzenleyebilir miyim?**  
+Evet, bir döngü kullanarak sunumdaki tüm slaytlar üzerinde yineleme yapın.
+
+**SmartArt düğümlerini düzenlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorunsuz işlemler için doğru düğüm tanımlamasını sağlayın ve dosya yollarını doğrulayın.
+
+**Aspose.Slides büyük sunumlar için uygun mudur?**  
+Kesinlikle, ancak yukarıda belirtilen performans iyileştirmelerini göz önünde bulundurun.
+
+**Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**  
+Ek rehberlik için Aspose forumunu ziyaret edin veya kapsamlı dokümanlarına bakın.
 
 ## Kaynaklar
 

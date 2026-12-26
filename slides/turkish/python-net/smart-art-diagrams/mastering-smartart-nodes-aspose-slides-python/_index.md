@@ -125,20 +125,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'te SmartArt'ı düzenleme 
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
 
-2. **Diğer öğeleri etkilemeden SmartArt düğümlerini düzenleyebilir miyim?**
-   - Evet, SmartArt nesnelerini ve onların alt düğümlerini özel olarak hedefleyerek.
+**Diğer öğeleri etkilemeden SmartArt düğümlerini düzenleyebilir miyim?**  
+Evet, SmartArt nesnelerini ve onların alt düğümlerini özel olarak hedefleyerek.
 
-3. **Düğüm erişimi sırasında bir hatayla karşılaşırsam ne olur?**
-   - Şeklin bir SmartArt nesnesi olduğundan emin olun.
+**Düğüm erişimi sırasında bir hatayla karşılaşırsam ne olur?**  
+Şeklin bir SmartArt nesnesi olduğundan emin olun.
 
-4. **Bu yöntemle sunum güncellemelerini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Verimlilik için SmartArt yapıları içerisinde veri odaklı güncellemeleri otomatikleştirin.
+**Bu yöntemle sunum güncellemelerini otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Verimlilik için SmartArt yapıları içerisinde veri odaklı güncellemeleri otomatikleştirin.
 
-5. **Ek kaynakları veya desteği nereden bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) ve [Destek Forumu](https://forum.aspose.com/c/slides/11) Daha fazla bilgi için.
+**Ek kaynakları veya desteği nereden bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) ve [Destek Forumu](https://forum.aspose.com/c/slides/11) Daha fazla bilgi için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Referansı](https://reference.aspose.com/slides/python-net/)

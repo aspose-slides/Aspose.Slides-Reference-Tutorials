@@ -123,16 +123,20 @@ Versuchen Sie, diese Techniken noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
 
-1. **Was ist "Aspose.Slides Python"?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PowerPoint-Präsentationen mit Python.
-2. **Wie gehe ich mit mehreren Folien um?**
-   - Durchschleifen `pres.slides` um auf jede Folie einzeln zuzugreifen.
-3. **Kann ich Werte aus allen Textrahmen einer Präsentation extrahieren?**
-   - Ja, iterieren über `pres.slides[].shapes[]` um jede Form zu erreichen und die Eigenschaften des Textrahmens zu überprüfen.
-4. **Wofür sind Effektivwerte nützlich?**
-   - Sie helfen dabei, die endgültigen angewendeten Stile zu bestimmen, was für die Gewährleistung einer konsistenten Formatierung von entscheidender Bedeutung ist.
-5. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Eine Testversion ist verfügbar. Für die volle Funktionalität ist eine kostenpflichtige Lizenz oder eine vorübergehende Genehmigung erforderlich.
+**Was ist "Aspose.Slides Python"?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PowerPoint-Präsentationen mit Python.
+
+**Wie gehe ich mit mehreren Folien um?**  
+Durchschleifen `pres.slides` um auf jede Folie einzeln zuzugreifen.
+
+**Kann ich Werte aus allen Textrahmen einer Präsentation extrahieren?**  
+Ja, iterieren über `pres.slides[].shapes[]` um jede Form zu erreichen und die Eigenschaften des Textrahmens zu überprüfen.
+
+**Wofür sind Effektivwerte nützlich?**  
+Sie helfen dabei, die endgültigen angewendeten Stile zu bestimmen, was für die Gewährleistung einer konsistenten Formatierung von entscheidender Bedeutung ist.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Eine Testversion ist verfügbar. Für die volle Funktionalität ist eine kostenpflichtige Lizenz oder eine vorübergehende Genehmigung erforderlich.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

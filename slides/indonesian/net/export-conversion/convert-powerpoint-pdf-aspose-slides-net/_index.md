@@ -152,16 +152,21 @@ Dengan mengikuti panduan ini, Anda kini memiliki keterampilan untuk mengonversi 
 Siap untuk meningkatkan proses konversi dokumen Anda? Cobalah menerapkan teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa pengaturan kualitas JPEG terbaik untuk PDF?**
-   - Pengaturan antara 80-90 menawarkan keseimbangan yang baik antara kualitas dan ukuran berkas.
-2. **Dapatkah saya menyesuaikan kompresi teks jika PDF saya perlu lebih kecil?**
-   - Ya, kompresi Flate membantu mengurangi ukuran file tanpa kehilangan keterbacaan yang signifikan.
-3. **Bagaimana standar kepatuhan memengaruhi PDF?**
-   - Kepatuhan memastikan kompatibilitas dengan berbagai pembaca PDF dan versi perangkat lunak.
-4. **Apakah mungkin untuk hanya mengonversi slide tertentu ke PDF?**
-   - Sementara contoh ini mengubah keseluruhan presentasi, Aspose.Slides memperbolehkan konversi slide secara selektif.
-5. **Apa yang harus saya lakukan jika hasil konversi PDF saya buram?**
-   - Pastikan metafile disimpan sebagai PNG dan sesuaikan pengaturan kualitas JPEG sebagaimana mestinya.
+
+**Apa pengaturan kualitas JPEG terbaik untuk PDF?**  
+Pengaturan antara 80-90 menawarkan keseimbangan yang baik antara kualitas dan ukuran berkas.
+
+**Dapatkah saya menyesuaikan kompresi teks jika PDF saya perlu lebih kecil?**  
+Ya, kompresi Flate membantu mengurangi ukuran file tanpa kehilangan keterbacaan yang signifikan.
+
+**Bagaimana standar kepatuhan memengaruhi PDF?**  
+Kepatuhan memastikan kompatibilitas dengan berbagai pembaca PDF dan versi perangkat lunak.
+
+**Apakah mungkin untuk hanya mengonversi slide tertentu ke PDF?**  
+Sementara contoh ini mengubah keseluruhan presentasi, Aspose.Slides memperbolehkan konversi slide secara selektif.
+
+**Apa yang harus saya lakukan jika hasil konversi PDF saya buram?**  
+Pastikan metafile disimpan sebagai PNG dan sesuaikan pengaturan kualitas JPEG sebagaimana mestinya.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

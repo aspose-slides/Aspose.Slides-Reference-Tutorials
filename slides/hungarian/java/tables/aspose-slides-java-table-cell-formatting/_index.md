@@ -206,5 +206,5 @@ Készen állsz arra, hogy ezeket a technikákat a gyakorlatba is átültesd? Kez
 
 ## GYIK szekció
 
-1. **Hogyan módosíthatom a táblázatcellákban lévő összes szöveg betűméretét?**
-   - Használat `PortionFormat.setFontHeight()` a kívánt betűmagasság beállításához az összes cellában.
+**Hogyan módosíthatom a táblázatcellákban lévő összes szöveg betűméretét?**  
+Használat `PortionFormat.setFontHeight()` a kívánt betűmagasság beállításához az összes cellában.

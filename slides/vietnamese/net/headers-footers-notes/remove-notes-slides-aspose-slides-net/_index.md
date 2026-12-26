@@ -147,20 +147,21 @@ Hướng dẫn này đề cập đến việc xóa ghi chú khỏi tất cả c�
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn để nâng cao hiệu quả!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Đây là thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình, cung cấp các chức năng như xóa ghi chú.
 
-2. **Tôi có thể sử dụng tính năng này với các bài thuyết trình lớn không?**
-   - Có, nhưng hãy lưu ý đến mức sử dụng bộ nhớ và cân nhắc xử lý nhiều slide theo từng đợt nếu cần.
+**Aspose.Slides dành cho .NET là gì?**  
+Đây là thư viện cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình, cung cấp các chức năng như xóa ghi chú.
 
-3. **Tôi phải xử lý lỗi như thế nào khi không có ghi chú trên một số slide?**
-   - Mã này kiểm tra sự tồn tại của ghi chú trước khi cố gắng xóa để tránh trường hợp ngoại lệ.
+**Tôi có thể sử dụng tính năng này với các bài thuyết trình lớn không?**  
+Có, nhưng hãy lưu ý đến mức sử dụng bộ nhớ và cân nhắc xử lý nhiều slide theo từng đợt nếu cần.
 
-4. **Tôi có thể tìm thêm thông tin về Aspose.Slides .NET ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi phải xử lý lỗi như thế nào khi không có ghi chú trên một số slide?**  
+Mã này kiểm tra sự tồn tại của ghi chú trước khi cố gắng xóa để tránh trường hợp ngoại lệ.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Để được trợ giúp, hãy kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu.
+**Tôi có thể tìm thêm thông tin về Aspose.Slides .NET ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Để được trợ giúp, hãy kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các tính năng chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).

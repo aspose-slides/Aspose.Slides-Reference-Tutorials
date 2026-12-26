@@ -147,16 +147,20 @@ Pronto para aprimorar suas apresentações? Comece a implementar estas etapas ho
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca robusta para gerenciar arquivos do PowerPoint programaticamente em aplicativos Java.
-2. **Posso definir uma imagem de fundo em vez de uma cor?**
-   - Sim, o Aspose.Slides suporta a definição de imagens como planos de fundo de slides por meio de métodos adicionais.
-3. **Como aplico alterações a todos os slides automaticamente?**
-   - Ao modificar o slide mestre, as alterações são aplicadas automaticamente a todos os slides associados.
-4. **Há suporte para diferentes versões do JDK?**
-   - Verifique a compatibilidade no [Página de lançamento do Aspose.Slides](https://releases.aspose.com/slides/java/).
-5. **E se eu encontrar erros durante a configuração?**
-   - Certifique-se de que todas as dependências estejam instaladas corretamente e os caminhos configurados corretamente.
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca robusta para gerenciar arquivos do PowerPoint programaticamente em aplicativos Java.
+
+**Posso definir uma imagem de fundo em vez de uma cor?**  
+Sim, o Aspose.Slides suporta a definição de imagens como planos de fundo de slides por meio de métodos adicionais.
+
+**Como aplico alterações a todos os slides automaticamente?**  
+Ao modificar o slide mestre, as alterações são aplicadas automaticamente a todos os slides associados.
+
+**Há suporte para diferentes versões do JDK?**  
+Verifique a compatibilidade no [Página de lançamento do Aspose.Slides](https://releases.aspose.com/slides/java/).
+
+**E se eu encontrar erros durante a configuração?**  
+Certifique-se de que todas as dependências estejam instaladas corretamente e os caminhos configurados corretamente.
 
 ## Recursos
 - **Documentação:** Explore mais sobre os recursos do Aspose.Slides em [Documentação Aspose](https://reference.aspose.com/slides/java/).

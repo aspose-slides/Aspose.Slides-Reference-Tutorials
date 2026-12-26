@@ -134,16 +134,21 @@ Voor optimale prestaties kunt u het volgende doen:
 Het klonen van dia's met Aspose.Slides voor .NET is een krachtige techniek om uw productiviteit te verbeteren. Door deze handleiding te volgen, kunt u deze functionaliteit naadloos integreren in uw projecten en de verdere functies van Aspose.Slides verkennen. Klaar om te beginnen met klonen? Implementeer deze stappen in uw volgende presentatieproject!
 
 ## FAQ-sectie
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**
-   - Er is een compatibele .NET-ontwikkelomgeving vereist.
-2. **Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**
-   - Optimaliseer het geheugengebruik door objecten weg te gooien en overweeg om dia's in batches te verwerken.
-3. **Kan ik meerdere dia's tegelijk klonen?**
-   - Ja, u kunt door de diaverzameling bladeren om meerdere dia's te klonen.
-4. **Wat als mijn gekloonde dia aangepast moet worden?**
-   - U kunt de dia na het klonen wijzigen met behulp van de uitgebreide API-functies van Aspose.Slides.
-5. **Wordt er ondersteuning geboden voor verschillende presentatieformaten?**
-   - Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX en PDF.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**  
+Er is een compatibele .NET-ontwikkelomgeving vereist.
+
+**Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**  
+Optimaliseer het geheugengebruik door objecten weg te gooien en overweeg om dia's in batches te verwerken.
+
+**Kan ik meerdere dia's tegelijk klonen?**  
+Ja, u kunt door de diaverzameling bladeren om meerdere dia's te klonen.
+
+**Wat als mijn gekloonde dia aangepast moet worden?**  
+U kunt de dia na het klonen wijzigen met behulp van de uitgebreide API-functies van Aspose.Slides.
+
+**Wordt er ondersteuning geboden voor verschillende presentatieformaten?**  
+Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX en PDF.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

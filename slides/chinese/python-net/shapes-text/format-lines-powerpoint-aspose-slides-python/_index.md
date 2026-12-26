@@ -183,20 +183,20 @@ class PresentationDemo:
 
 ## 常见问题解答部分
 
-1. **如何更改形状的线条颜色？**
-   - 使用 `shape.line_format.fill_format.solid_fill_color.color` 设置您想要的颜色。
+**如何更改形状的线条颜色？**  
+使用 `shape.line_format.fill_format.solid_fill_color.color` 设置您想要的颜色。
 
-2. **我可以将不同的线条样式应用于幻灯片上的多个形状吗？**
-   - 是的，您可以在循环或函数中单独自定义每个形状的线条格式。
+**我可以将不同的线条样式应用于幻灯片上的多个形状吗？**  
+是的，您可以在循环或函数中单独自定义每个形状的线条格式。
 
-3. **如果我的线条没有按预期出现怎么办？**
-   - 通过设置确保形状具有可见的轮廓 `fill_format.fill_type` 并检查颜色设置。
+**如果我的线条没有按预期出现怎么办？**  
+通过设置确保形状具有可见的轮廓 `fill_format.fill_type` 并检查颜色设置。
 
-4. **我可以在幻灯片中添加的形状数量有限制吗？**
-   - 虽然没有严格的限制，但如果复杂形状数量过多，性能可能会下降。
+**我可以在幻灯片中添加的形状数量有限制吗？**  
+虽然没有严格的限制，但如果复杂形状数量过多，性能可能会下降。
 
-5. **如何确保不同 PowerPoint 版本之间的兼容性？**
-   - Aspose.Slides 支持多种格式；检查 [文档](https://reference.aspose.com/slides/python-net/) 针对特定版本的功能。
+**如何确保不同 PowerPoint 版本之间的兼容性？**  
+Aspose.Slides 支持多种格式；检查 [文档](https://reference.aspose.com/slides/python-net/) 针对特定版本的功能。
 
 ## 资源
 - **文档**：查看详细指南和 API 参考 [Aspose 文档](https://reference。aspose.com/slides/python-net/).

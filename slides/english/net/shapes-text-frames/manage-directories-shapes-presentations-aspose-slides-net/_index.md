@@ -150,20 +150,20 @@ Ready to enhance your applications? Try implementing these solutions today!
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.Slides?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
+**How do I obtain a temporary license for Aspose.Slides?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
 
-2. **Can I use Aspose.Slides in a commercial project?**
-   - Yes, after purchasing a valid license from the [Purchase Page](https://purchase.aspose.com/buy).
+**Can I use Aspose.Slides in a commercial project?**  
+Yes, after purchasing a valid license from the [Purchase Page](https://purchase.aspose.com/buy).
 
-3. **What if my directory creation fails due to permissions?**
-   - Ensure your application has the necessary file system permissions for the target path.
+**What if my directory creation fails due to permissions?**  
+Ensure your application has the necessary file system permissions for the target path.
 
-4. **How do I handle large presentations efficiently?**
-   - Use Aspose.Slides' built-in methods to manage resources and optimize memory usage.
+**How do I handle large presentations efficiently?**  
+Use Aspose.Slides' built-in methods to manage resources and optimize memory usage.
 
-5. **Is it possible to add multiple images as shapes in a single presentation?**
-   - Absolutely! Iterate over your image collection and apply the same logic for each image.
+**Is it possible to add multiple images as shapes in a single presentation?**  
+Absolutely! Iterate over your image collection and apply the same logic for each image.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET API Reference](https://reference.aspose.com/slides/net/)

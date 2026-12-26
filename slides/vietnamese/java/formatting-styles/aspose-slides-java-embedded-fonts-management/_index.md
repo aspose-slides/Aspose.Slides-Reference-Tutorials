@@ -164,20 +164,20 @@ Trong hướng dẫn này, bạn đã học cách quản lý phông chữ nhúng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xóa nhiều phông chữ cùng một lúc?**
-   - Lặp lại qua `embeddedFonts` mảng và gọi `removeEmbeddedFont()` cho mỗi phông chữ bạn muốn xóa.
+**Làm thế nào để xóa nhiều phông chữ cùng một lúc?**  
+Lặp lại qua `embeddedFonts` mảng và gọi `removeEmbeddedFont()` cho mỗi phông chữ bạn muốn xóa.
 
-2. **Tôi có thể hiển thị slide ở định dạng khác ngoài PNG không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như JPEG, BMP, GIF, v.v. Sử dụng `ImageIO.write(image, "FORMAT", file)` với chuỗi định dạng mong muốn.
+**Tôi có thể hiển thị slide ở định dạng khác ngoài PNG không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như JPEG, BMP, GIF, v.v. Sử dụng `ImageIO.write(image, "FORMAT", file)` với chuỗi định dạng mong muốn.
 
-3. **Nếu không tìm thấy 'Calibri' trong bài thuyết trình của tôi thì sao?**
-   - Mã này sẽ bỏ qua bước xóa và tiếp tục mà không có lỗi.
+**Nếu không tìm thấy 'Calibri' trong bài thuyết trình của tôi thì sao?**  
+Mã này sẽ bỏ qua bước xóa và tiếp tục mà không có lỗi.
 
-4. **Làm thế nào để đảm bảo hình ảnh chất lượng cao khi trình bày slide?**
-   - Điều chỉnh `Dimension` giá trị được truyền tới `getThumbnail()` để có đầu ra có độ phân giải cao hơn.
+**Làm thế nào để đảm bảo hình ảnh chất lượng cao khi trình bày slide?**  
+Điều chỉnh `Dimension` giá trị được truyền tới `getThumbnail()` để có đầu ra có độ phân giải cao hơn.
 
-5. **Một số vấn đề thường gặp khi thiết lập Aspose.Slides là gì?**
-   - Đảm bảo phiên bản JDK của bạn khớp với trình phân loại trong phần phụ thuộc và xác minh tất cả đường dẫn trong đoạn mã đều được thiết lập chính xác.
+**Một số vấn đề thường gặp khi thiết lập Aspose.Slides là gì?**  
+Đảm bảo phiên bản JDK của bạn khớp với trình phân loại trong phần phụ thuộc và xác minh tất cả đường dẫn trong đoạn mã đều được thiết lập chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

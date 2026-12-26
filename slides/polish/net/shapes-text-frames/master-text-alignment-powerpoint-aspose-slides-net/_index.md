@@ -149,20 +149,21 @@ W tym samouczku przeprowadziliśmy proces wyrównywania tekstu w komórkach tabe
 Gotowy, aby wdrożyć to w swoich projektach? Zanurz się w poniższych zasobach i zacznij eksperymentować z wyrównaniem tekstu już dziś!
 
 ## Sekcja FAQ
-1. **Jak wyśrodkować tekst w poziomie i pionie?**
-   Używać `TextAnchorType.Center` do centrowania poziomego i `TextVerticalType.Vertical270` do pozycjonowania pionowego.
 
-2. **Czy Aspose.Slides pozwala modyfikować istniejące prezentacje?**
-   Tak, możesz załadować istniejącą prezentację i modyfikować ją według potrzeb.
+**Jak wyśrodkować tekst w poziomie i pionie?**  
+Używać `TextAnchorType.Center` do centrowania poziomego i `TextVerticalType.Vertical270` do pozycjonowania pionowego.
 
-3. **Jakie są główne korzyści ze stosowania Aspose.Slides w porównaniu z natywnym interfejsem PowerPoint?**
-   Aspose.Slides oferuje kontrolę programową, dzięki czemu automatyzacja powtarzających się zadań i integracja z innymi systemami jest łatwiejsza.
+**Czy Aspose.Slides pozwala modyfikować istniejące prezentacje?**  
+Tak, możesz załadować istniejącą prezentację i modyfikować ją według potrzeb.
 
-4. **Czy istnieje różnica w wydajności pomiędzy metodami wyrównywania tekstu w Aspose.Slides?**
-   Wyrównanie tekstu jest optymalizowane w bibliotece, jednak zawsze należy przeprowadzić testy w konkretnych przypadkach użycia, aby zapewnić wydajność.
+**Jakie są główne korzyści ze stosowania Aspose.Slides w porównaniu z natywnym interfejsem PowerPoint?**  
+Aspose.Slides oferuje kontrolę programową, dzięki czemu automatyzacja powtarzających się zadań i integracja z innymi systemami jest łatwiejsza.
 
-5. **Czy mogę obrócić tekst pod dowolnym kątem, używając Aspose.Slides?**
-   Tak, `TextVerticalType` obsługuje różne kąty obrotu, w tym Vertical270 do wyrównania w pionie.
+**Czy istnieje różnica w wydajności pomiędzy metodami wyrównywania tekstu w Aspose.Slides?**  
+Wyrównanie tekstu jest optymalizowane w bibliotece, jednak zawsze należy przeprowadzić testy w konkretnych przypadkach użycia, aby zapewnić wydajność.
+
+**Czy mogę obrócić tekst pod dowolnym kątem, używając Aspose.Slides?**  
+Tak, `TextVerticalType` obsługuje różne kąty obrotu, w tym Vertical270 do wyrównania w pionie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -155,20 +155,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a proje
 
 ## GYIK szekció
 
-1. **Hogyan tudok több diát kinyerni az Aspose.Slides for Java használatával?**
-   - Mentés előtt ismételje át a diagyűjteményt, és klónozza az egyes kívánt diákat egy új prezentációba.
-   
-2. **Testreszabhatom a hangjegyek pozícióit?**
-   - Igen, fedezd fel `NotesCommentsLayoutingOptions` a további testreszabás érdekében.
+**Hogyan tudok több diát kinyerni az Aspose.Slides for Java használatával?**  
+Mentés előtt ismételje át a diagyűjteményt, és klónozza az egyes kívánt diákat egy új prezentációba.
 
-3. **Mi van, ha a PDF kimenetem túl nagy?**
-   - Módosítsa a diák méreteit, vagy tömörítse a képeket a diákon belül.
+**Testreszabhatom a hangjegyek pozícióit?**  
+Igen, fedezd fel `NotesCommentsLayoutingOptions` a további testreszabás érdekében.
 
-4. **Van támogatás más fájlformátumokhoz?**
-   - Az Aspose.Slides számos formátumot támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/java/).
+**Mi van, ha a PDF kimenetem túl nagy?**  
+Módosítsa a diák méreteit, vagy tömörítse a képeket a diákon belül.
 
-5. **Hogyan integrálhatom ezt a funkciót egy meglévő Java alkalmazásba?**
-   - Add hozzá az Aspose.Slides-t függőségként, és használj hasonló kódstruktúrákat a projekted logikáján belül.
+**Van támogatás más fájlformátumokhoz?**  
+Az Aspose.Slides számos formátumot támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/java/).
+
+**Hogyan integrálhatom ezt a funkciót egy meglévő Java alkalmazásba?**  
+Add hozzá az Aspose.Slides-t függőségként, és használj hasonló kódstruktúrákat a projekted logikáján belül.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

@@ -157,20 +157,20 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?** 
-   Utiliser `pip install aspose.slides` pour l'ajouter facilement à votre projet.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter facilement à votre projet.
 
-2. **Puis-je modifier la couleur de plusieurs points de données ?**
-   Oui, itérez sur les points de données et appliquez des méthodes de personnalisation similaires.
+**Puis-je modifier la couleur de plusieurs points de données ?**  
+Oui, itérez sur les points de données et appliquez des méthodes de personnalisation similaires.
 
-3. **Quels types de graphiques peuvent être personnalisés avec Aspose.Slides ?**
-   Outre les graphiques à secteurs, les graphiques à barres, les graphiques linéaires et bien d'autres sont personnalisables.
+**Quels types de graphiques peuvent être personnalisés avec Aspose.Slides ?**  
+Outre les graphiques à secteurs, les graphiques à barres, les graphiques linéaires et bien d'autres sont personnalisables.
 
-4. **Comment obtenir une licence temporaire pour Aspose.Slides ?**
-   Demandez-le au [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
+**Comment obtenir une licence temporaire pour Aspose.Slides ?**  
+Demandez-le au [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
 ## Ressources
 

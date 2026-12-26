@@ -160,9 +160,12 @@ Houd bij het werken met Aspose.Slides rekening met de volgende prestatietips:
 Je hebt nu geleerd hoe je de schrijfbeveiliging van een presentatie kunt controleren met Aspose.Slides voor Java. Door gebruik te maken van de `IPresentationInfo` En `IProtectionManager` Met interfaces kunt u uw PowerPoint-presentaties effectief beveiligen. Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.Slides verkennen of experimenteren met verschillende configuraties.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**  
-   Aspose.Slides voor Java is een bibliotheek die uitgebreide functionaliteit biedt voor het programmatisch bewerken van PowerPoint-presentaties.
-2. **Hoe installeer ik Aspose.Slides in mijn project?**  
-   U kunt het toevoegen als een Maven- of Gradle-afhankelijkheid, of de JAR-bestanden rechtstreeks downloaden van hun releasepagina.
-3. **Kan ik de wachtwoordbeveiliging voor open- en opslagacties apart inschakelen?**  
-   Ja, gebruik `IPresentationInfo` voor open wachtwoorden en `IProtectionManager` om schrijfbeveiliging voor opslaan te beheren.
+
+**Wat is Aspose.Slides?**  
+Aspose.Slides voor Java is een bibliotheek die uitgebreide functionaliteit biedt voor het programmatisch bewerken van PowerPoint-presentaties.
+
+**Hoe installeer ik Aspose.Slides in mijn project?**  
+U kunt het toevoegen als een Maven- of Gradle-afhankelijkheid, of de JAR-bestanden rechtstreeks downloaden van hun releasepagina.
+
+**Kan ik de wachtwoordbeveiliging voor open- en opslagacties apart inschakelen?**  
+Ja, gebruik `IPresentationInfo` voor open wachtwoorden en `IProtectionManager` om schrijfbeveiliging voor opslaan te beheren.

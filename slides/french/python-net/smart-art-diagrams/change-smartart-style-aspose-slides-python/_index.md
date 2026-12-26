@@ -100,16 +100,21 @@ En suivant ce guide, vous avez appris à modifier les styles SmartArt dans Power
 Dans les prochaines étapes, envisagez d’explorer davantage les fonctionnalités de la bibliothèque Aspose.Slides ou de les intégrer dans des projets plus vastes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer les fichiers PowerPoint par programmation.
-2. **Comment puis-je démarrer avec un essai gratuit d'Aspose.Slides ?**
-   - Téléchargez la version d'essai à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/python-net/).
-3. **Quels types de styles SmartArt puis-je modifier ?**
-   - Différents styles, notamment SIMPLE_FILL, CARTOON et bien d'autres.
-4. **Puis-je modifier d’autres éléments PowerPoint à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez manipuler du texte, des images, des formes, des animations, etc.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez les diapositives de manière sélective et gérez soigneusement l’utilisation de la mémoire.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer les fichiers PowerPoint par programmation.
+
+**Comment puis-je démarrer avec un essai gratuit d'Aspose.Slides ?**  
+Téléchargez la version d'essai à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/python-net/).
+
+**Quels types de styles SmartArt puis-je modifier ?**  
+Différents styles, notamment SIMPLE_FILL, CARTOON et bien d'autres.
+
+**Puis-je modifier d’autres éléments PowerPoint à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez manipuler du texte, des images, des formes, des animations, etc.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez les diapositives de manière sélective et gérez soigneusement l’utilisation de la mémoire.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -154,16 +154,20 @@ datos += "Conclusión alcanzada."
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca robusta para manejar archivos de PowerPoint programáticamente en Python.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para instalarlo desde la terminal o el símbolo del sistema.
-3. **¿Puedo usar Aspose.Slides sin una licencia completa?**
-   - Sí, comience con una prueba gratuita y considere comprar una licencia temporal o completa para un uso prolongado.
-4. **¿Qué tipos de gráficos puedo crear con Aspose.Slides?**
-   - Se admiten varios tipos, incluidos columnas agrupadas, líneas, gráficos circulares, etc.
-5. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Procese las diapositivas en lotes más pequeños y emplee las mejores prácticas de gestión de memoria.
+**¿Qué es Aspose.Slides?**  
+Una biblioteca robusta para manejar archivos de PowerPoint programáticamente en Python.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para instalarlo desde la terminal o el símbolo del sistema.
+
+**¿Puedo usar Aspose.Slides sin una licencia completa?**  
+Sí, comience con una prueba gratuita y considere comprar una licencia temporal o completa para un uso prolongado.
+
+**¿Qué tipos de gráficos puedo crear con Aspose.Slides?**  
+Se admiten varios tipos, incluidos columnas agrupadas, líneas, gráficos circulares, etc.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Procese las diapositivas en lotes más pequeños y emplee las mejores prácticas de gestión de memoria.
 
 datos += "Preguntas frecuentes actualizadas."
 

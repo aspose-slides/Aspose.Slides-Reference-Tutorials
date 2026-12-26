@@ -149,16 +149,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Mi az alapértelmezett átfedési érték a sorozatoknál?**
-   - Az alapértelmezett érték 0, ami azt jelenti, hogy nincs átfedés.
-2. **Beállíthatom az átfedéseket több sorozatnál egyszerre?**
-   - Igen, ismételje meg az egyes sorozatokat, és állítsa be a kívánt átfedési értéket.
-3. **Van-e maximális negatív érték az átfedésre?**
-   - Az átfedési értékek jellemzően -100 és 100 között vannak; azonban a szélsőséges értékek torzíthatják a diagram megjelenését.
-4. **Használhatom az Aspose.Slides-t nem .NET környezetekben?**
-   - Az Aspose.Slides elsősorban .NET és Java platformokra készült.
-5. **Hogyan oldhatom meg az átfedő diagramokkal kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy minden sorozat megfelelően van konfigurálva, és ellenőrizze a kompatibilitási problémákat a diagramtípus-beállításokon belül.
+**Mi az alapértelmezett átfedési érték a sorozatoknál?**  
+Az alapértelmezett érték 0, ami azt jelenti, hogy nincs átfedés.
+
+**Beállíthatom az átfedéseket több sorozatnál egyszerre?**  
+Igen, ismételje meg az egyes sorozatokat, és állítsa be a kívánt átfedési értéket.
+
+**Van-e maximális negatív érték az átfedésre?**  
+Az átfedési értékek jellemzően -100 és 100 között vannak; azonban a szélsőséges értékek torzíthatják a diagram megjelenését.
+
+**Használhatom az Aspose.Slides-t nem .NET környezetekben?**  
+Az Aspose.Slides elsősorban .NET és Java platformokra készült.
+
+**Hogyan oldhatom meg az átfedő diagramokkal kapcsolatos problémákat?**  
+Győződjön meg arról, hogy minden sorozat megfelelően van konfigurálva, és ellenőrizze a kompatibilitási problémákat a diagramtípus-beállításokon belül.
 
 ## Erőforrás
 

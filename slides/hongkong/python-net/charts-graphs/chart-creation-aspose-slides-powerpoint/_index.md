@@ -132,20 +132,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_setting_position_axis_out.pptx", slides.
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個使用 Python 操作 PowerPoint 文件的函式庫。
+**什麼是 Aspose.Slides for Python？**  
+一個使用 Python 操作 PowerPoint 文件的函式庫。
 
-2. **如何安裝 Aspose.Slides？**
-   - 使用 `pip install aspose.slides` 將其添加到您的環境中。
+**如何安裝 Aspose.Slides？**  
+使用 `pip install aspose.slides` 將其添加到您的環境中。
 
-3. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，免費試用或臨時許可選項有限制。
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，免費試用或臨時許可選項有限制。
 
-4. **我可以使用 Aspose.Slides 建立哪些類型的圖表？**
-   - 各種圖表類型，包括簇狀長條圖、長條圖、折線圖和圓餅圖。
+**我可以使用 Aspose.Slides 建立哪些類型的圖表？**  
+各種圖表類型，包括簇狀長條圖、長條圖、折線圖和圓餅圖。
 
-5. **如何儲存 PowerPoint 簡報的變更？**
-   - 使用 `pres.save()` 方法並採用所需的文件路徑和格式。
+**如何儲存 PowerPoint 簡報的變更？**  
+使用 `pres.save()` 方法並採用所需的文件路徑和格式。
 
 ## 資源
 - **文件**： [Aspose.Slides Python文檔](https://reference.aspose.com/slides/python-net/)

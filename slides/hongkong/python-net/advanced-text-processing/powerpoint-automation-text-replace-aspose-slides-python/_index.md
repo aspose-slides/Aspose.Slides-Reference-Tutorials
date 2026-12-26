@@ -142,20 +142,20 @@ import aspose.pydrawing as drawing
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將其添加到您的環境中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將其添加到您的環境中。
 
-2. **我可以將免費試用授權用於商業目的嗎？**
-   - 免費試用僅供測試；您需要購買許可證才能用於商業用途。
+**我可以將免費試用授權用於商業目的嗎？**  
+免費試用僅供測試；您需要購買許可證才能用於商業用途。
 
-3. **如果文字替換不正確怎麼辦？**
-   - 確保搜尋字串完全匹配，包括區分大小寫和空格。
+**如果文字替換不正確怎麼辦？**  
+確保搜尋字串完全匹配，包括區分大小寫和空格。
 
-4. **我該如何進一步改變字體樣式？**
-   - 探索其他屬性 `PortionFormat` 喜歡 `font_bold`， `underline_style`。
+**我該如何進一步改變字體樣式？**  
+探索其他屬性 `PortionFormat` 喜歡 `font_bold`， `underline_style`。
 
-5. **在哪裡可以找到 Aspose.Slides 的綜合文件？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/slides/python-net/) 以取得詳細指南和 API 參考。
+**在哪裡可以找到 Aspose.Slides 的綜合文件？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/slides/python-net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 

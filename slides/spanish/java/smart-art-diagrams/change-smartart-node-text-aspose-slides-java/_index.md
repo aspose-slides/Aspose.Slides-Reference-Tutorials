@@ -147,16 +147,20 @@ Ya aprendió a cambiar el texto dentro de un nodo SmartArt con Aspose.Slides par
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cambiar el texto en los nodos de varias diapositivas a la vez?**
-   - Sí, itere a través de las formas de cada diapositiva para aplicar cambios según sea necesario.
-2. **¿Cómo manejo diferentes diseños de SmartArt?**
-   - Utilice el método apropiado `SmartArtLayoutType` al agregar su gráfico SmartArt.
-3. **¿Qué pasa si mi presentación está protegida con contraseña?**
-   - Asegúrese de tener la contraseña o los permisos correctos para modificar la presentación.
-4. **¿Es posible cambiar el texto en otros elementos usando Aspose.Slides?**
-   - ¡Por supuesto! Puedes manipular cuadros de texto, gráficos y más con Aspose.Slides.
-5. **¿Qué sucede si olvido desechar mi objeto de presentación?**
-   - Si no se elimina, pueden producirse pérdidas de memoria, por lo que siempre debe asegurarse de liberar recursos.
+**¿Puedo cambiar el texto en los nodos de varias diapositivas a la vez?**  
+Sí, itere a través de las formas de cada diapositiva para aplicar cambios según sea necesario.
+
+**¿Cómo manejo diferentes diseños de SmartArt?**  
+Utilice el método apropiado `SmartArtLayoutType` al agregar su gráfico SmartArt.
+
+**¿Qué pasa si mi presentación está protegida con contraseña?**  
+Asegúrese de tener la contraseña o los permisos correctos para modificar la presentación.
+
+**¿Es posible cambiar el texto en otros elementos usando Aspose.Slides?**  
+¡Por supuesto! Puedes manipular cuadros de texto, gráficos y más con Aspose.Slides.
+
+**¿Qué sucede si olvido desechar mi objeto de presentación?**  
+Si no se elimina, pueden producirse pérdidas de memoria, por lo que siempre debe asegurarse de liberar recursos.
 
 ## Recursos
 

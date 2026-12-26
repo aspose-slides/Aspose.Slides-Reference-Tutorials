@@ -122,16 +122,20 @@ Explore mais recursos da biblioteca Aspose.Slides para liberar ainda mais potenc
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com apresentações grandes?**
-   - Otimize as opções de GIF e considere segmentar seu processo de conversão.
-2. **Posso converter apenas slides específicos?**
-   - Sim, use índices de slides para selecionar slides específicos para conversão.
-3. **Existe um limite para o número de slides em um GIF?**
-   - Embora o Aspose.Slides não imponha limites explícitos, o desempenho pode cair com um número muito grande de slides.
-4. **Quais formatos de arquivo o Aspose.Slides suporta?**
-   - Além do PPTX, ele suporta vários formatos, incluindo PDF e imagens.
-5. **Como posso solucionar erros na conversão?**
-   - Verifique a configuração da sua biblioteca e certifique-se de que os caminhos para os arquivos estejam especificados corretamente.
+**Como lidar com apresentações grandes?**  
+Otimize as opções de GIF e considere segmentar seu processo de conversão.
+
+**Posso converter apenas slides específicos?**  
+Sim, use índices de slides para selecionar slides específicos para conversão.
+
+**Existe um limite para o número de slides em um GIF?**  
+Embora o Aspose.Slides não imponha limites explícitos, o desempenho pode cair com um número muito grande de slides.
+
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Além do PPTX, ele suporta vários formatos, incluindo PDF e imagens.
+
+**Como posso solucionar erros na conversão?**  
+Verifique a configuração da sua biblioteca e certifique-se de que os caminhos para os arquivos estejam especificados corretamente.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -177,20 +177,21 @@ Aspose.Slides for Java를 사용하여 프레젠테이션 설정, 차트 접근,
 더 나아가려면 광범위한 내용을 탐색하세요. [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 또는 도서관에서 새로운 도전을 시도해 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Slides를 어떻게 설치합니까?**
-   - 위에 표시된 대로 Maven 또는 Gradle 종속성을 사용하거나 다음에서 직접 다운로드하세요. [Aspose 웹사이트](https://releases.aspose.com/slides/java/).
 
-2. **하나의 프레젠테이션에서 여러 차트를 수정할 수 있나요?**
-   - 네, 슬라이드와 도형을 반복해서 여러 차트에 액세스할 수 있습니다.
+**Java용 Aspose.Slides를 어떻게 설치합니까?**  
+위에 표시된 대로 Maven 또는 Gradle 종속성을 사용하거나 다음에서 직접 다운로드하세요. [Aspose 웹사이트](https://releases.aspose.com/slides/java/).
 
-3. **리더 라인이 보이지 않으면 어떻게 되나요?**
-   - 데이터 레이블이 있는지 확인하세요 `showLeaderLines` true로 설정.
+**하나의 프레젠테이션에서 여러 차트를 수정할 수 있나요?**  
+네, 슬라이드와 도형을 반복해서 여러 차트에 액세스할 수 있습니다.
 
-4. **설치 문제는 어떻게 해결하나요?**
-   - 종속성 버전이 프로젝트 설정과 일치하는지 확인하십시오. [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지원을 위해.
+**리더 라인이 보이지 않으면 어떻게 되나요?**  
+데이터 레이블이 있는지 확인하세요 `showLeaderLines` true로 설정.
 
-5. **Aspose.Slides Java는 모든 PowerPoint 형식과 호환됩니까?**
-   - PPT, PPTX 등 다양한 형식을 지원합니다. 자세한 내용은 설명서를 확인하세요.
+**설치 문제는 어떻게 해결하나요?**  
+종속성 버전이 프로젝트 설정과 일치하는지 확인하십시오. [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지원을 위해.
+
+**Aspose.Slides Java는 모든 PowerPoint 형식과 호환됩니까?**  
+PPT, PPTX 등 다양한 형식을 지원합니다. 자세한 내용은 설명서를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Slides 문서](https://reference.aspose.com/slides/java/)

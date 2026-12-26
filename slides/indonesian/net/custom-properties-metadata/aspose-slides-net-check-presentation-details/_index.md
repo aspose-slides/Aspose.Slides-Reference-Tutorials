@@ -154,20 +154,20 @@ Jangan ragu untuk bereksperimen dengan solusi ini dalam proyek Anda dan jelajahi
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**  
-   Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram menggunakan .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram menggunakan .NET.
 
-2. **Bagaimana cara memulai dengan Aspose.Slides?**  
-   Instal paket melalui NuGet, atur lingkungan Anda seperti yang dijelaskan dalam tutorial ini, dan jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
+**Bagaimana cara memulai dengan Aspose.Slides?**  
+Instal paket melalui NuGet, atur lingkungan Anda seperti yang dijelaskan dalam tutorial ini, dan jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
-   Ya, dengan lisensi uji coba yang menawarkan fitur terbatas. Untuk fungsionalitas penuh, pertimbangkan untuk membeli langganan atau memperoleh lisensi sementara.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, dengan lisensi uji coba yang menawarkan fitur terbatas. Untuk fungsionalitas penuh, pertimbangkan untuk membeli langganan atau memperoleh lisensi sementara.
 
-4. **Apa saja kesalahan umum saat menggunakan Aspose.Slides?**  
-   Masalah jalur berkas dan versi paket yang salah merupakan masalah umum. Pastikan jalur berkas sudah benar dan paket diperbarui.
+**Apa saja kesalahan umum saat menggunakan Aspose.Slides?**  
+Masalah jalur berkas dan versi paket yang salah merupakan masalah umum. Pastikan jalur berkas sudah benar dan paket diperbarui.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**  
-   Kelola sumber daya secara bijak, manfaatkan operasi asinkron untuk menangani banyak berkas, dan pastikan Anda bekerja dengan versi pustaka terbaru.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**  
+Kelola sumber daya secara bijak, manfaatkan operasi asinkron untuk menangani banyak berkas, dan pastikan Anda bekerja dengan versi pustaka terbaru.
 
 ## Sumber daya
 

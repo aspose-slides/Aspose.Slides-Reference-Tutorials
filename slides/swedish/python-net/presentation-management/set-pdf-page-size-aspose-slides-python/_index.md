@@ -141,20 +141,20 @@ Redo att börja exportera dina presentationer som ett proffs? Testa det!
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att mitt innehåll får plats inom PDF-sidstorleken?**
-   - Använda `slides.SlideSizeScaleType.ENSURE_FIT` när du ställer in bildstorleken.
+**Hur säkerställer jag att mitt innehåll får plats inom PDF-sidstorleken?**  
+Använda `slides.SlideSizeScaleType.ENSURE_FIT` när du ställer in bildstorleken.
 
-2. **Kan jag ställa in andra anpassade sidstorlekar än A4 eller Letter?**
-   - Ja, Aspose.Slides tillåter anpassade dimensioner genom `set_size()` med specifika bredd- och höjdparametrar.
+**Kan jag ställa in andra anpassade sidstorlekar än A4 eller Letter?**  
+Ja, Aspose.Slides tillåter anpassade dimensioner genom `set_size()` med specifika bredd- och höjdparametrar.
 
-3. **Vilken är en tillräcklig upplösning för PDF-export?**
-   - En upplösning på 600 DPI (punkter per tum) rekommenderas för högkvalitativa utskrifter.
+**Vilken är en tillräcklig upplösning för PDF-export?**  
+En upplösning på 600 DPI (punkter per tum) rekommenderas för högkvalitativa utskrifter.
 
-4. **Hur kan jag hantera stora presentationer effektivt?**
-   - Överväg att dela upp stora filer eller optimera bildupplösningar innan export.
+**Hur kan jag hantera stora presentationer effektivt?**  
+Överväg att dela upp stora filer eller optimera bildupplösningar innan export.
 
-5. **Var kan jag hitta ytterligare resurser och support för Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) och [Supportforum](https://forum.aspose.com/c/slides/11).
+**Var kan jag hitta ytterligare resurser och support för Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) och [Supportforum](https://forum.aspose.com/c/slides/11).
 
 ## Resurser
 

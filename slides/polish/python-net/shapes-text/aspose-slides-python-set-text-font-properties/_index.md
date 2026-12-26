@@ -159,16 +159,21 @@ Ustawianie właściwości czcionki tekstu za pomocą Aspose.Slides dla Pythona u
 Zachęcamy do dalszego zgłębiania tematu, wypróbowywania bardziej złożonych rozwiązań lub integrowania ich z innymi systemami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programistom programistyczne manipulowanie plikami PowerPoint.
-2. **Jak zmienić rozmiar czcionki w polu tekstowym?**
-   - Używać `portion_format.font_height` aby ustawić żądany rozmiar w punktach.
-3. **Czy mogę używać niestandardowych czcionek, których nie zainstalowałem w systemie?**
-   - Tak, ale muszą być dostępne dla Aspose.Slides w czasie wykonywania.
-4. **Czy można zastosować różne style do wielu akapitów?**
-   - Oczywiście, możesz uzyskać dostęp i modyfikować każdy akapit indywidualnie, korzystając z `paragraphs` kolekcja.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Wdrażaj przetwarzanie wsadowe i zarządzaj zasobami za pomocą menedżerów kontekstowych.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programistom programistyczne manipulowanie plikami PowerPoint.
+
+**Jak zmienić rozmiar czcionki w polu tekstowym?**  
+Używać `portion_format.font_height` aby ustawić żądany rozmiar w punktach.
+
+**Czy mogę używać niestandardowych czcionek, których nie zainstalowałem w systemie?**  
+Tak, ale muszą być dostępne dla Aspose.Slides w czasie wykonywania.
+
+**Czy można zastosować różne style do wielu akapitów?**  
+Oczywiście, możesz uzyskać dostęp i modyfikować każdy akapit indywidualnie, korzystając z `paragraphs` kolekcja.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Wdrażaj przetwarzanie wsadowe i zarządzaj zasobami za pomocą menedżerów kontekstowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

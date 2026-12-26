@@ -155,20 +155,20 @@ Als nächste Schritte sollten Sie weitere Funktionen von Aspose.Slides für eine
 
 ## FAQ-Bereich
 
-1. **Was ist ein OLE-Objekt in PowerPoint?**
-   - Mit einem OLE-Objekt (Object Linking and Embedding) können Sie verschiedene Dateitypen, beispielsweise Excel-Tabellen oder PDFs, in eine PowerPoint-Folie einbetten.
+**Was ist ein OLE-Objekt in PowerPoint?**  
+Mit einem OLE-Objekt (Object Linking and Embedding) können Sie verschiedene Dateitypen, beispielsweise Excel-Tabellen oder PDFs, in eine PowerPoint-Folie einbetten.
 
-2. **Wie stelle ich die Kompatibilität mit älteren PowerPoint-Versionen sicher?**
-   - Testen Sie Ihre extrahierten Dateien auf Kompatibilität mit verschiedenen PowerPoint-Versionen.
+**Wie stelle ich die Kompatibilität mit älteren PowerPoint-Versionen sicher?**  
+Testen Sie Ihre extrahierten Dateien auf Kompatibilität mit verschiedenen PowerPoint-Versionen.
 
-3. **Kann Aspose.Slides neben OLE-Objekten auch andere Dateitypen extrahieren?**
-   - Ja, es kann verschiedene in Präsentationen eingebettete Multimedia- und Dokumentformate verarbeiten.
+**Kann Aspose.Slides neben OLE-Objekten auch andere Dateitypen extrahieren?**  
+Ja, es kann verschiedene in Präsentationen eingebettete Multimedia- und Dokumentformate verarbeiten.
 
-4. **Welche Fehler treten häufig beim Extrahieren von OLE-Daten auf?**
-   - Häufige Probleme sind Dateipfadfehler, verweigerte Berechtigungen oder der Versuch, Nicht-OLE-Formen als `OleObjectFrame`.
+**Welche Fehler treten häufig beim Extrahieren von OLE-Daten auf?**  
+Häufige Probleme sind Dateipfadfehler, verweigerte Berechtigungen oder der Versuch, Nicht-OLE-Formen als `OleObjectFrame`.
 
-5. **Wie gehe ich effizient mit großen PowerPoint-Dateien um?**
-   - Erwägen Sie die schrittweise Verarbeitung der Folien und die sorgfältige Verwaltung der Speichernutzung.
+**Wie gehe ich effizient mit großen PowerPoint-Dateien um?**  
+Erwägen Sie die schrittweise Verarbeitung der Folien und die sorgfältige Verwaltung der Speichernutzung.
 
 ## Ressourcen
 

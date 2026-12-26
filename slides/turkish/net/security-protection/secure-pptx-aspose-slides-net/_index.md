@@ -142,16 +142,21 @@ Bir sonraki adım olarak, sunumlarınızı daha da zenginleştirmek için Aspose
 **Harekete Geçirici Mesaj**:Bu güvenlik önlemlerini bugün mevcut projelerinize uygulayın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Mevcut bir sunumu şifreyle nasıl güncellerim?**
-   - Sunuyu Aspose.Slides kullanarak yükleyin, uygulayın `Encrypt` yöntemini kullanın ve ardından kaydedin.
-2. **Belge özelliklerindeki parola korumasını kaldırabilir miyim?**
-   - Evet, kullanın `DecryptDocumentProperties` Şifre korumasını kaldırma yöntemi.
-3. **Sunumları kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yollarının doğru olduğundan ve dosya yazma izinlerinin ayarlandığından emin olun.
-4. **Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**
-   - .NET Core ve .NET 5+ dahil olmak üzere birden fazla .NET framework'ünü destekler.
-5. **Sunumlarımdaki şifreleme hatalarını nasıl giderebilirim?**
-   - Şifrenizin doğru olduğundan ve kodunuzda yazım veya söz dizimi hatası olmadığından emin olun.
+
+**Mevcut bir sunumu şifreyle nasıl güncellerim?**  
+Sunuyu Aspose.Slides kullanarak yükleyin, uygulayın `Encrypt` yöntemini kullanın ve ardından kaydedin.
+
+**Belge özelliklerindeki parola korumasını kaldırabilir miyim?**  
+Evet, kullanın `DecryptDocumentProperties` Şifre korumasını kaldırma yöntemi.
+
+**Sunumları kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yollarının doğru olduğundan ve dosya yazma izinlerinin ayarlandığından emin olun.
+
+**Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**  
+.NET Core ve .NET 5+ dahil olmak üzere birden fazla .NET framework'ünü destekler.
+
+**Sunumlarımdaki şifreleme hatalarını nasıl giderebilirim?**  
+Şifrenizin doğru olduğundan ve kodunuzda yazım veya söz dizimi hatası olmadığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/)

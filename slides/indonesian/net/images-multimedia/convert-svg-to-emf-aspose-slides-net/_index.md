@@ -150,16 +150,20 @@ Anda kini telah mempelajari cara mengonversi file SVG ke format EMF menggunakan 
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, uji coba gratis tersedia. Untuk fitur yang lebih lengkap dan penggunaan komersial, pertimbangkan untuk membeli lisensi.
-2. **Bagaimana cara menangani file SVG besar secara efisien?**
-   - Pertimbangkan pemrosesan dalam potongan atau gunakan streaming untuk mengelola penggunaan memori secara efektif.
-3. **Format apa saja selain EMF yang dapat dikonversi ke SVG oleh Aspose.Slides?**
-   - Aspose.Slides mendukung berbagai format gambar dan dokumen, termasuk PNG, JPEG, PDF, dan slide PowerPoint.
-4. **Apakah saya memerlukan lingkungan pengembangan khusus untuk Aspose.Slides?**
-   - IDE yang kompatibel dengan .NET seperti Visual Studio diperlukan, tetapi pustaka tersebut berfungsi di banyak versi .NET.
-5. **Apa cara terbaik untuk mengelola lisensi di lingkungan produksi?**
-   - Simpan file lisensi Anda dengan aman dan terapkan saat memulai aplikasi sesuai dokumentasi Aspose.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, uji coba gratis tersedia. Untuk fitur yang lebih lengkap dan penggunaan komersial, pertimbangkan untuk membeli lisensi.
+
+**Bagaimana cara menangani file SVG besar secara efisien?**  
+Pertimbangkan pemrosesan dalam potongan atau gunakan streaming untuk mengelola penggunaan memori secara efektif.
+
+**Format apa saja selain EMF yang dapat dikonversi ke SVG oleh Aspose.Slides?**  
+Aspose.Slides mendukung berbagai format gambar dan dokumen, termasuk PNG, JPEG, PDF, dan slide PowerPoint.
+
+**Apakah saya memerlukan lingkungan pengembangan khusus untuk Aspose.Slides?**  
+IDE yang kompatibel dengan .NET seperti Visual Studio diperlukan, tetapi pustaka tersebut berfungsi di banyak versi .NET.
+
+**Apa cara terbaik untuk mengelola lisensi di lingkungan produksi?**  
+Simpan file lisensi Anda dengan aman dan terapkan saat memulai aplikasi sesuai dokumentasi Aspose.
 
 ## Sumber daya
 

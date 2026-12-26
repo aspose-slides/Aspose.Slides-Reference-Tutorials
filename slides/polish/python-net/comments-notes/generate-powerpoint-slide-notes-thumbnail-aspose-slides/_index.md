@@ -125,16 +125,21 @@ Kolejne kroki mogą obejmować eksplorację większej liczby funkcji Aspose.Slid
 **Wezwanie do działania:** Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie i zobacz, jak usprawni ono obsługę prezentacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Solidna biblioteka do programowego zarządzania prezentacjami PowerPoint.
-2. **Jak dostosować wymiary miniatury?**
-   - Regulować `desired_x` I `desired_y` w obliczeniach skalowania.
-3. **Czy ten skrypt poradzi sobie z wieloma slajdami jednocześnie?**
-   - Tak, w razie potrzeby zmodyfikuj pętlę, aby powtarzała się po wszystkich slajdach.
-4. **Jakie są najczęstsze błędy przy generowaniu miniatur?**
-   - Sprawdź ścieżki plików, wersje bibliotek i praktyki zarządzania pamięcią.
-5. **Jak rozwiązać problemy ze skalowaniem miniatury?**
-   - Przeanalizuj ponownie obliczenia skali, upewniając się, że odpowiadają one pożądanym wymiarom wyjściowym.
+
+**Czym jest Aspose.Slides?**  
+Solidna biblioteka do programowego zarządzania prezentacjami PowerPoint.
+
+**Jak dostosować wymiary miniatury?**  
+Regulować `desired_x` I `desired_y` w obliczeniach skalowania.
+
+**Czy ten skrypt poradzi sobie z wieloma slajdami jednocześnie?**  
+Tak, w razie potrzeby zmodyfikuj pętlę, aby powtarzała się po wszystkich slajdach.
+
+**Jakie są najczęstsze błędy przy generowaniu miniatur?**  
+Sprawdź ścieżki plików, wersje bibliotek i praktyki zarządzania pamięcią.
+
+**Jak rozwiązać problemy ze skalowaniem miniatury?**  
+Przeanalizuj ponownie obliczenia skali, upewniając się, że odpowiadają one pożądanym wymiarom wyjściowym.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

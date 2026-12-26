@@ -129,16 +129,21 @@ Bu kılavuzu izleyerek artık Aspose.Slides .NET kullanarak PowerPoint sunumlar�
 - Dönüştürülen sunumları mevcut sistemlere entegre edin.
 
 ## SSS Bölümü
-1. **Dosya yolu hatalarını nasıl giderebilirim?**
-   - Yolların doğru olduğundan ve uygulamanızın çalışma zamanı ortamından erişilebilir olduğundan emin olun.
-2. **Ya HTML çıktım notları içermiyorsa?**
-   - Doğrulamak `htmlOpt.HtmlFormatter` Notlarla birlikte belge yapısının da eklenmesi planlanıyor.
-3. **Sunuları toplu olarak dönüştürebilir miyim?**
-   - Evet, verimlilik için döngü veya toplu işleme kullanın.
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcuttur; uzun süreli kullanım için lisans satın alınması veya geçici lisans edinilmesi gerekmektedir.
-5. **Büyük sunumlarda karşılaşılan yaygın performans sorunları nelerdir?**
-   - Bellek yönetimi ve işlem süresi zorlu olabilir; kaynakları optimize edin ve asenkron yöntemleri göz önünde bulundurun.
+
+**Dosya yolu hatalarını nasıl giderebilirim?**  
+Yolların doğru olduğundan ve uygulamanızın çalışma zamanı ortamından erişilebilir olduğundan emin olun.
+
+**Ya HTML çıktım notları içermiyorsa?**  
+Doğrulamak `htmlOpt.HtmlFormatter` Notlarla birlikte belge yapısının da eklenmesi planlanıyor.
+
+**Sunuları toplu olarak dönüştürebilir miyim?**  
+Evet, verimlilik için döngü veya toplu işleme kullanın.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcuttur; uzun süreli kullanım için lisans satın alınması veya geçici lisans edinilmesi gerekmektedir.
+
+**Büyük sunumlarda karşılaşılan yaygın performans sorunları nelerdir?**  
+Bellek yönetimi ve işlem süresi zorlu olabilir; kaynakları optimize edin ve asenkron yöntemleri göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

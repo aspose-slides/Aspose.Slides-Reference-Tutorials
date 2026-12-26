@@ -135,16 +135,21 @@ Esplora altre funzionalità di Aspose.Slides per automatizzare e personalizzare 
 Pronti a metterlo in pratica? Provate a implementare la soluzione nel vostro prossimo progetto e vedrete quanto tempo risparmierete!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Slides Java?**
-   - È una libreria che consente la manipolazione programmatica dei file PowerPoint nelle applicazioni Java.
-2. **Posso clonare forme da più diapositive contemporaneamente?**
-   - Sì, scorrere le diapositive e applicare la logica di clonazione a ciascuna forma desiderata.
-3. **Ho bisogno di un software specifico per eseguire il codice Aspose.Slides?**
-   - Per gestire le dipendenze è necessario solo un ambiente di sviluppo Java configurato con Maven o Gradle.
-4. **Come posso assicurarmi che le forme clonate siano posizionate correttamente?**
-   - Utilizzare i parametri x e y in `addClone` E `insertClone` metodi con attenzione per posizionarli secondo necessità.
-5. **Aspose.Slides Java è gratuito?**
-   - È disponibile per una prova gratuita, ma per un uso commerciale a lungo termine è richiesta una licenza.
+
+**A cosa serve Aspose.Slides Java?**  
+È una libreria che consente la manipolazione programmatica dei file PowerPoint nelle applicazioni Java.
+
+**Posso clonare forme da più diapositive contemporaneamente?**  
+Sì, scorrere le diapositive e applicare la logica di clonazione a ciascuna forma desiderata.
+
+**Ho bisogno di un software specifico per eseguire il codice Aspose.Slides?**  
+Per gestire le dipendenze è necessario solo un ambiente di sviluppo Java configurato con Maven o Gradle.
+
+**Come posso assicurarmi che le forme clonate siano posizionate correttamente?**  
+Utilizzare i parametri x e y in `addClone` E `insertClone` metodi con attenzione per posizionarli secondo necessità.
+
+**Aspose.Slides Java è gratuito?**  
+È disponibile per una prova gratuita, ma per un uso commerciale a lungo termine è richiesta una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

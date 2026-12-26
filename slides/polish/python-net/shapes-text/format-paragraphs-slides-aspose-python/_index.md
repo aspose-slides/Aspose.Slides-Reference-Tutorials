@@ -138,16 +138,20 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami oferowanymi przez As
 
 ## Sekcja FAQ
 
-1. **Jak stosować różne style w jednym akapicie?**
-   - Użyj `end_paragraph_portion_format` Właściwość umożliwiająca ustawienie określonego formatowania dla fragmentów na końcu akapitu.
-2. **Czy mogę zmieniać czcionki i rozmiary w Aspose.Slides?**
-   - Tak, możesz dostosować zarówno typy, jak i rozmiary czcionek, korzystając z właściwości, takich jak `font_height` I `latin_font`.
-3. **Czy można zintegrować Aspose.Slides z innymi językami programowania?**
-   - Chociaż ten samouczek skupia się na języku Python, Aspose.Slides jest również dostępny dla języków .NET, Java i innych.
-4. **Co zrobić, jeśli napotkam błędy instalacji pip?**
-   - Upewnij się, że środowisko Python jest poprawnie skonfigurowane i że masz dostęp do sieci, aby móc pobierać pakiety.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź fora Aspose lub zapoznaj się z ich szczegółową dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów i wsparcie społeczności.
+**Jak stosować różne style w jednym akapicie?**  
+Użyj `end_paragraph_portion_format` Właściwość umożliwiająca ustawienie określonego formatowania dla fragmentów na końcu akapitu.
+
+**Czy mogę zmieniać czcionki i rozmiary w Aspose.Slides?**  
+Tak, możesz dostosować zarówno typy, jak i rozmiary czcionek, korzystając z właściwości, takich jak `font_height` I `latin_font`.
+
+**Czy można zintegrować Aspose.Slides z innymi językami programowania?**  
+Chociaż ten samouczek skupia się na języku Python, Aspose.Slides jest również dostępny dla języków .NET, Java i innych.
+
+**Co zrobić, jeśli napotkam błędy instalacji pip?**  
+Upewnij się, że środowisko Python jest poprawnie skonfigurowane i że masz dostęp do sieci, aby móc pobierać pakiety.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź fora Aspose lub zapoznaj się z ich szczegółową dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów i wsparcie społeczności.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

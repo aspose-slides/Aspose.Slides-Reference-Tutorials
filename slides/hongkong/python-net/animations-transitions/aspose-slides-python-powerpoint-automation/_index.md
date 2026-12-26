@@ -134,16 +134,21 @@ extract_animation_effects('YOUR_DOCUMENT_DIRECTORY/shapes_animation_example.pptx
 為了進一步探索，請考慮將此功能與您日常使用的其他工具或 API 整合。嘗試 Aspose.Slides 提供的不同功能，發現更多可以增強您的專案的方法。
 
 ## 常見問題部分
-1. **Aspose.Slides 所需的最低 Python 版本是多少？**
-   - 建議使用 Python 3.x 以獲得最佳相容性。
-2. **如何使用 Aspose.Slides 高效處理大型簡報？**
-   - 以較小的批次處理幻燈片並確保及時釋放資源。
-3. **我可以從所有幻燈片類型中提取動畫細節嗎？**
-   - 是的，只要動畫應用於這些投影片中的形狀。
-4. **如果安裝失敗我該怎麼辦？**
-   - 檢查你的 Python 版本並嘗試使用以下方法重新安裝 `pip install --force-reinstall aspose。slides`.
-5. **如何獲得進階功能支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區專家的協助。
+
+**Aspose.Slides 所需的最低 Python 版本是多少？**  
+建議使用 Python 3.x 以獲得最佳相容性。
+
+**如何使用 Aspose.Slides 高效處理大型簡報？**  
+以較小的批次處理幻燈片並確保及時釋放資源。
+
+**我可以從所有幻燈片類型中提取動畫細節嗎？**  
+是的，只要動畫應用於這些投影片中的形狀。
+
+**如果安裝失敗我該怎麼辦？**  
+檢查你的 Python 版本並嘗試使用以下方法重新安裝 `pip install --force-reinstall aspose。slides`.
+
+**如何獲得進階功能支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區專家的協助。
 
 ## 資源
 - **文件**：有關詳細的 API 參考，請訪問 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).

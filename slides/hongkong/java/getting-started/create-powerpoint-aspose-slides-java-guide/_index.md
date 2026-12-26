@@ -163,16 +163,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/presentation-out.pptx", SaveFormat.Pptx
 
 ## 常見問題部分
 
-1. **如何開始使用 Aspose.Slides for Java？**
-   - 透過 Maven/Gradle 安裝該庫或直接從 [Aspose 的發佈頁面](https://releases。aspose.com/slides/java/).
-2. **除了矩形，我還可以添加其他形狀嗎？**
-   - 是的，Aspose.Slides 支援各種形狀類型，如圓形和線條。
-3. **如果我的簡報無法正確保存怎麼辦？**
-   - 確保輸出路徑正確且可存取。檢查期間是否有異常 `save` 方法調用。
-4. **如何有效率地處理大型簡報？**
-   - 透過處理不使用的物件並仔細管理資源來優化記憶體使用。
-5. **Aspose.Slides 有授權費用嗎？**
-   - 可以免費試用，但必須購買或臨時取得許可證才能繼續用於生產。
+**如何開始使用 Aspose.Slides for Java？**  
+透過 Maven/Gradle 安裝該庫或直接從 [Aspose 的發佈頁面](https://releases。aspose.com/slides/java/).
+
+**除了矩形，我還可以添加其他形狀嗎？**  
+是的，Aspose.Slides 支援各種形狀類型，如圓形和線條。
+
+**如果我的簡報無法正確保存怎麼辦？**  
+確保輸出路徑正確且可存取。檢查期間是否有異常 `save` 方法調用。
+
+**如何有效率地處理大型簡報？**  
+透過處理不使用的物件並仔細管理資源來優化記憶體使用。
+
+**Aspose.Slides 有授權費用嗎？**  
+可以免費試用，但必須購買或臨時取得許可證才能繼續用於生產。
 
 ## 資源
 

@@ -174,15 +174,20 @@ Ce tutoriel vous explique comment ajouter et supprimer des commentaires parents 
 - Envisagez d’intégrer Aspose.Slides Java avec d’autres outils pour automatiser les tâches de présentation.
 
 ## Section FAQ
-1. **Que sont les commentaires des parents ?**
-   - Les commentaires des parents servent d’annotations principales sur une diapositive, auxquelles des réponses peuvent être jointes, favorisant ainsi un retour d’information structuré.
-2. **Comment gérer plusieurs auteurs pour les commentaires ?**
-   - Ajouter différent `ICommentAuthor` instances représentant chaque auteur et joindre leurs commentaires respectifs.
-3. **Puis-je supprimer uniquement des réponses spécifiques sans affecter le commentaire principal ?**
-   - Actuellement, la suppression d'un commentaire parent supprime également ses réponses. Envisagez de gérer manuellement les commentaires si une suppression sélective est nécessaire.
-4. **Quels sont les problèmes courants liés aux performances d’Aspose.Slides Java ?**
-   - Les performances peuvent se dégrader avec des présentations très volumineuses ; optimisez-les en gérant efficacement la mémoire et le traitement.
-5. **Où puis-je obtenir de l'aide pour une utilisation avancée d'Aspose.Slides ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide auprès de la communauté ou contactez leur service client pour obtenir de l'aide.
+
+**Que sont les commentaires des parents ?**  
+Les commentaires des parents servent d’annotations principales sur une diapositive, auxquelles des réponses peuvent être jointes, favorisant ainsi un retour d’information structuré.
+
+**Comment gérer plusieurs auteurs pour les commentaires ?**  
+Ajouter différent `ICommentAuthor` instances représentant chaque auteur et joindre leurs commentaires respectifs.
+
+**Puis-je supprimer uniquement des réponses spécifiques sans affecter le commentaire principal ?**  
+Actuellement, la suppression d'un commentaire parent supprime également ses réponses. Envisagez de gérer manuellement les commentaires si une suppression sélective est nécessaire.
+
+**Quels sont les problèmes courants liés aux performances d’Aspose.Slides Java ?**  
+Les performances peuvent se dégrader avec des présentations très volumineuses ; optimisez-les en gérant efficacement la mémoire et le traitement.
+
+**Où puis-je obtenir de l'aide pour une utilisation avancée d'Aspose.Slides ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide auprès de la communauté ou contactez leur service client pour obtenir de l'aide.
 
 ## Ressources

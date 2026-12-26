@@ -122,16 +122,22 @@ Phần này hướng dẫn cách truy cập và xóa siêu dữ liệu cụ th�
 Bây giờ bạn đã thành thạo cách thêm, truy cập và xóa các thuộc tính tài liệu tùy chỉnh trong PowerPoint bằng Aspose.Slides for Java. Các kỹ năng này sẽ giúp bạn quản lý siêu dữ liệu trình bày hiệu quả, nâng cao khả năng cung cấp nội dung tùy chỉnh của bạn.
 Các bước tiếp theo? Hãy thử tích hợp các kỹ thuật này vào dự án của bạn hoặc khám phá thêm các tính năng của Aspose.Slides cho Java. Chúc bạn viết mã vui vẻ!
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm các thuộc tính không phải chuỗi không?**
-   - Có, Aspose.Slides hỗ trợ nhiều kiểu dữ liệu khác nhau bao gồm số nguyên và chuỗi.
-2. **Điều gì xảy ra nếu thuộc tính tùy chỉnh đã tồn tại?**
-   - Thuộc tính hiện tại sẽ được ghi đè bằng giá trị mới mà bạn đặt.
-3. **Tôi phải xử lý các bài thuyết trình lớn như thế nào?**
-   - Tối ưu hóa bằng cách giảm các thuộc tính không cần thiết và quản lý bộ nhớ hiệu quả.
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để có quyền truy cập đầy đủ tính năng.
-5. **Tôi có thể tích hợp nó với các hệ thống khác không?**
-   - Có, các thuộc tính tùy chỉnh có thể được sử dụng làm điểm tích hợp với các giải pháp phần mềm khác.
+
+**Tôi có thể thêm các thuộc tính không phải chuỗi không?**  
+Có, Aspose.Slides hỗ trợ nhiều kiểu dữ liệu khác nhau bao gồm số nguyên và chuỗi.
+
+**Điều gì xảy ra nếu thuộc tính tùy chỉnh đã tồn tại?**  
+Thuộc tính hiện tại sẽ được ghi đè bằng giá trị mới mà bạn đặt.
+
+**Tôi phải xử lý các bài thuyết trình lớn như thế nào?**  
+Tối ưu hóa bằng cách giảm các thuộc tính không cần thiết và quản lý bộ nhớ hiệu quả.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để có quyền truy cập đầy đủ tính năng.
+
+**Tôi có thể tích hợp nó với các hệ thống khác không?**  
+Có, các thuộc tính tùy chỉnh có thể được sử dụng làm điểm tích hợp với các giải pháp phần mềm khác.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải xuống:** [Bản phát hành Aspose.Slides mới nhất](https://releases.aspose.com/slides/java/)

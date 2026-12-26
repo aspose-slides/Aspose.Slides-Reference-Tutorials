@@ -153,20 +153,20 @@ U hebt nu ontdekt hoe u het maken van mappen en PowerPoint-presentaties met aang
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voornamelijk gebruikt voor .NET?**
-   - Het wordt gebruikt voor het programmatisch maken, wijzigen en converteren van PowerPoint-presentaties.
+**Waarvoor wordt Aspose.Slides voornamelijk gebruikt voor .NET?**  
+Het wordt gebruikt voor het programmatisch maken, wijzigen en converteren van PowerPoint-presentaties.
 
-2. **Hoe controleer ik of een directory bestaat in C#?**
-   - Gebruik `Directory.Exists(path)` om het bestaan van een directory te verifiëren.
+**Hoe controleer ik of een directory bestaat in C#?**  
+Gebruik `Directory.Exists(path)` om het bestaan van een directory te verifiëren.
 
-3. **Kan ik andere vormen dan rechthoeken toevoegen?**
-   - Ja, Aspose.Slides ondersteunt verschillende vormtypen, zoals ellipsen en lijnen.
+**Kan ik andere vormen dan rechthoeken toevoegen?**  
+Ja, Aspose.Slides ondersteunt verschillende vormtypen, zoals ellipsen en lijnen.
 
-4. **Wat is het verschil tussen het opslaan van presentaties in PPTX- en PDF-formaat?**
-   - PPTX behoudt dia-animaties en overgangen, terwijl PDF's statisch zijn, maar voor iedereen zichtbaar.
+**Wat is het verschil tussen het opslaan van presentaties in PPTX- en PDF-formaat?**  
+PPTX behoudt dia-animaties en overgangen, terwijl PDF's statisch zijn, maar voor iedereen zichtbaar.
 
-5. **Hoe ga ik om met geheugenbeheer met Aspose.Slides?**
-   - Gebruik `using` instructies om objecten automatisch te verwijderen wanneer ze niet langer nodig zijn.
+**Hoe ga ik om met geheugenbeheer met Aspose.Slides?**  
+Gebruik `using` instructies om objecten automatisch te verwijderen wanneer ze niet langer nodig zijn.
 
 ## Bronnen
 

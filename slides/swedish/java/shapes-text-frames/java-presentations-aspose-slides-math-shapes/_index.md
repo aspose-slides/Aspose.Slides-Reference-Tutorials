@@ -170,20 +170,20 @@ Redo att skapa fantastiska mattebaserade bilder? Börja implementera dessa tekni
 
 ## FAQ-sektion
 
-1. **Vilken är den lägsta Java-versionen som krävs för Aspose.Slides?**  
-   JDK 16 rekommenderas, men det kan fungera med tidigare versioner beroende på kompatibilitet.
+**Vilken är den lägsta Java-versionen som krävs för Aspose.Slides?**  
+JDK 16 rekommenderas, men det kan fungera med tidigare versioner beroende på kompatibilitet.
 
-2. **Hur hanterar jag licensiering för kommersiellt bruk?**  
-   Köp en licens eller begär en tillfällig från [Aspose](https://purchase.aspose.com/temporary-license/).
+**Hur hanterar jag licensiering för kommersiellt bruk?**  
+Köp en licens eller begär en tillfällig från [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan Aspose.Slides hantera stora presentationer effektivt?**  
-   Ja, med korrekt minneshantering och optimeringstekniker.
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, med korrekt minneshantering och optimeringstekniker.
 
-4. **Är det möjligt att lägga till bilder till de matematiska formerna?**  
-   Även om det inte är direkt i matematiska former kan du bädda in bilder i omgivande bildelement.
+**Är det möjligt att lägga till bilder till de matematiska formerna?**  
+Även om det inte är direkt i matematiska former kan du bädda in bilder i omgivande bildelement.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Slides för Java?**  
-   Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för en omfattande guide och ytterligare kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Slides för Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för en omfattande guide och ytterligare kodexempel.
 
 ## Resurser
 

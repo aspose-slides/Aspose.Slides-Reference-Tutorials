@@ -147,16 +147,21 @@ pres.save(dataDir + "/modified_out.pptx", SaveFormat.Pptx);
 下一步包括探索 Aspose.Slides 的更多高级功能，或将此解决方案集成到更大的项目中。尝试在您自己的应用程序中实现它，并发现它如何提高效率！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 用于以编程方式管理演示文稿的综合库。
-2. **删除幻灯片时如何处理异常？**
-   - 使用 try-catch-finally 块来有效地管理资源。
-3. **我可以一次删除多张幻灯片吗？**
-   - 是的，遍历幻灯片集合并根据需要删除。
-4. **Aspose.Slides 可以免费使用吗？**
-   - 它提供免费试用以供评估；许可证可供购买。
-5. **Aspose.Slides 支持哪些格式？**
-   - 支持 PPT、PPTX、PDF 等，适用于各种应用程序。
+
+**什么是 Aspose.Slides for Java？**  
+用于以编程方式管理演示文稿的综合库。
+
+**删除幻灯片时如何处理异常？**  
+使用 try-catch-finally 块来有效地管理资源。
+
+**我可以一次删除多张幻灯片吗？**  
+是的，遍历幻灯片集合并根据需要删除。
+
+**Aspose.Slides 可以免费使用吗？**  
+它提供免费试用以供评估；许可证可供购买。
+
+**Aspose.Slides 支持哪些格式？**  
+支持 PPT、PPTX、PDF 等，适用于各种应用程序。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

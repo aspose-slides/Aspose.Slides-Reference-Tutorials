@@ -140,16 +140,20 @@ Daha detaylı araştırma için Aspose.Slides'ın sunduğu diğer özellikleri d
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Python'da PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Birden fazla slaytta aynı anda sütun kullanabilir miyim?**
-   - Her metin kutusu slayt başına bağımsız olarak yapılandırılabilir.
-3. **Sınırlı alana sahip büyük metinlerle nasıl başa çıkabilirim?**
-   - Konteyner içindeki metin akışını optimize etmek için sütun sayısını ve aralıklarını ayarlayın.
-4. **Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Kurulum hataları, yol yanlış yapılandırmaları veya sürüm uyumsuzlukları meydana gelebilir.
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Çıkış yapmak [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/python-net/) ve destek forumları.
+**Aspose.Slides nedir?**  
+Python'da PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Birden fazla slaytta aynı anda sütun kullanabilir miyim?**  
+Her metin kutusu slayt başına bağımsız olarak yapılandırılabilir.
+
+**Sınırlı alana sahip büyük metinlerle nasıl başa çıkabilirim?**  
+Konteyner içindeki metin akışını optimize etmek için sütun sayısını ve aralıklarını ayarlayın.
+
+**Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Kurulum hataları, yol yanlış yapılandırmaları veya sürüm uyumsuzlukları meydana gelebilir.
+
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Çıkış yapmak [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/python-net/) ve destek forumları.
 
 ## Kaynaklar
 

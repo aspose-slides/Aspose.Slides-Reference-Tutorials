@@ -140,20 +140,21 @@ Mastering the ability to toggle media controls in PowerPoint slides can signific
 Ready to take your presentations to the next level? Try implementing these solutions today!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET used for?**
-   - Aspose.Slides for .NET is a comprehensive library for managing PowerPoint files programmatically, allowing developers to create and manipulate slides.
 
-2. **How do I enable media controls in my presentation using Aspose.Slides?**
-   - Set the `ShowMediaControls` property of `SlideShowSettings` to `true`.
+**What is Aspose.Slides for .NET used for?**  
+Aspose.Slides for .NET is a comprehensive library for managing PowerPoint files programmatically, allowing developers to create and manipulate slides.
 
-3. **Can I disable media controls after they have been enabled?**
-   - Yes, simply set `ShowMediaControls` to `false` when you want to hide them.
+**How do I enable media controls in my presentation using Aspose.Slides?**  
+Set the `ShowMediaControls` property of `SlideShowSettings` to `true`.
 
-4. **What are some performance considerations when using Aspose.Slides?**
-   - Optimize your presentation size and manage resources efficiently within your .NET application.
+**Can I disable media controls after they have been enabled?**  
+Yes, simply set `ShowMediaControls` to `false` when you want to hide them.
 
-5. **Where can I find more information on Aspose.Slides for .NET?**
-   - Visit the official [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/).
+**What are some performance considerations when using Aspose.Slides?**  
+Optimize your presentation size and manage resources efficiently within your .NET application.
+
+**Where can I find more information on Aspose.Slides for .NET?**  
+Visit the official [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/).
 
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

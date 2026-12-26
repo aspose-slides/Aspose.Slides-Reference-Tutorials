@@ -133,20 +133,20 @@ presentation.Save(outputDir, SaveFormat.Pdf, pdfOptions);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 用于在 .NET 应用程序中管理 PowerPoint 文件的强大库。
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中管理 PowerPoint 文件的强大库。
 
-2. **我可以使用 Aspose.Slides 将没有注释的幻灯片转换为 PDF 吗？**
-   - 是的，您可以使用类似的配置选项将任何幻灯片视图保存为 PDF。
+**我可以使用 Aspose.Slides 将没有注释的幻灯片转换为 PDF 吗？**  
+是的，您可以使用类似的配置选项将任何幻灯片视图保存为 PDF。
 
-3. **如何高效地处理大型演示文稿？**
-   - 考虑批量处理幻灯片并优化资源使用。
+**如何高效地处理大型演示文稿？**  
+考虑批量处理幻灯片并优化资源使用。
 
-4. **有没有办法在 PDF 输出中以不同的方式定位注释？**
-   - 使用 `NotesCommentsLayoutingOptions` 自定义音符位置，例如 `Top`， `BottomTrimmed`。
+**有没有办法在 PDF 输出中以不同的方式定位注释？**  
+使用 `NotesCommentsLayoutingOptions` 自定义音符位置，例如 `Top`， `BottomTrimmed`。
 
-5. **如果我在转换过程中遇到错误怎么办？**
-   - 确保所有路径正确并且许可证设置正确。
+**如果我在转换过程中遇到错误怎么办？**  
+确保所有路径正确并且许可证设置正确。
 
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

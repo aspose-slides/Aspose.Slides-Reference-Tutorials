@@ -148,16 +148,20 @@ Siguiendo esta guía, ha aprendido a cargar presentaciones de PowerPoint con fue
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mis fuentes no se cargan?**
-   - Verifique las rutas de archivos y asegúrese de que las matrices de bytes estén cargadas correctamente.
-2. **¿Puedo usar esto con aplicaciones web?**
-   - Sí, pero asegúrese de que sus archivos de fuentes sean accesibles dentro del entorno de su servidor.
-3. **¿Cómo manejo los problemas de licencia?**
-   - Consulte Aspose [documentación de la licencia](https://purchase.aspose.com/buy) para obtener ayuda.
-4. **¿Existe un límite en la cantidad de fuentes que puedo cargar?**
-   - No hay un límite explícito, pero el rendimiento puede disminuir con demasiadas fuentes.
-5. **¿Se puede utilizar este método en otras aplicaciones .NET?**
-   - Por supuesto, es aplicable a varios proyectos .NET.
+**¿Qué pasa si mis fuentes no se cargan?**  
+Verifique las rutas de archivos y asegúrese de que las matrices de bytes estén cargadas correctamente.
+
+**¿Puedo usar esto con aplicaciones web?**  
+Sí, pero asegúrese de que sus archivos de fuentes sean accesibles dentro del entorno de su servidor.
+
+**¿Cómo manejo los problemas de licencia?**  
+Consulte Aspose [documentación de la licencia](https://purchase.aspose.com/buy) para obtener ayuda.
+
+**¿Existe un límite en la cantidad de fuentes que puedo cargar?**  
+No hay un límite explícito, pero el rendimiento puede disminuir con demasiadas fuentes.
+
+**¿Se puede utilizar este método en otras aplicaciones .NET?**  
+Por supuesto, es aplicable a varios proyectos .NET.
 
 ## Recursos
 

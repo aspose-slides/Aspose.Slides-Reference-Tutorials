@@ -125,16 +125,20 @@ Fedezze fel a lehetőségeket az Aspose.Slides más rendszerekkel való integrá
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy robusztus könyvtár a PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Fontolja meg a diák kötegelt feldolgozását és a kód memóriakezelésre optimalizálását.
-3. **Automatikusan testreszabhatom a diaformátumokat?**
-   - Igen, programozottan is módosíthatja a kitöltési és vonalformátumokat a tervezési specifikációknak megfelelően.
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
-5. **Hol találok további példákat az Aspose.Slides Pythonnal való használatára?**
-   - Tekintse meg az átfogó dokumentációt a következő címen: [Aspose referenciaoldala](https://reference.aspose.com/slides/python-net/).
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy robusztus könyvtár a PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Fontolja meg a diák kötegelt feldolgozását és a kód memóriakezelésre optimalizálását.
+
+**Automatikusan testreszabhatom a diaformátumokat?**  
+Igen, programozottan is módosíthatja a kitöltési és vonalformátumokat a tervezési specifikációknak megfelelően.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
+
+**Hol találok további példákat az Aspose.Slides Pythonnal való használatára?**  
+Tekintse meg az átfogó dokumentációt a következő címen: [Aspose referenciaoldala](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose diák Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

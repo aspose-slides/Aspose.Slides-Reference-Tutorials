@@ -142,16 +142,20 @@ Ready to take it further? Try implementing this solution in your next project!
 
 ## FAQ Section
 
-1. **Can I add multiple videos to a single slide?**
-   - Yes, you can insert multiple video frames within the same slide by repeating the `add_video_frame` method.
-2. **What are the file format restrictions for videos?**
-   - Aspose.Slides supports common formats like MP4 and AVI. Check specific documentation for any updates on supported types.
-3. **How do I troubleshoot playback issues in PowerPoint?**
-   - Ensure your video codec is compatible with PowerPoint, or convert it to a widely-supported format.
-4. **Is there a limit to the video size that can be embedded?**
-   - While Aspose.Slides handles large files well, consider file size for performance and portability reasons.
-5. **Can I use this feature in other Python applications?**
-   - Absolutely! This functionality is versatile and can be integrated into any Python-based project that requires PowerPoint manipulation.
+**Can I add multiple videos to a single slide?**  
+Yes, you can insert multiple video frames within the same slide by repeating the `add_video_frame` method.
+
+**What are the file format restrictions for videos?**  
+Aspose.Slides supports common formats like MP4 and AVI. Check specific documentation for any updates on supported types.
+
+**How do I troubleshoot playback issues in PowerPoint?**  
+Ensure your video codec is compatible with PowerPoint, or convert it to a widely-supported format.
+
+**Is there a limit to the video size that can be embedded?**  
+While Aspose.Slides handles large files well, consider file size for performance and portability reasons.
+
+**Can I use this feature in other Python applications?**  
+Absolutely! This functionality is versatile and can be integrated into any Python-based project that requires PowerPoint manipulation.
 
 ## Resources
 

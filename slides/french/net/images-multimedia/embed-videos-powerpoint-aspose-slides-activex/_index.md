@@ -146,20 +146,20 @@ Ce tutoriel aborde la configuration d'un modèle PowerPoint, le clonage de diapo
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit dans la section de configuration.
+**Comment installer Aspose.Slides ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit dans la section de configuration.
 
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Un essai gratuit est disponible, mais envisagez d'acheter une licence pour des fonctionnalités étendues.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Un essai gratuit est disponible, mais envisagez d'acheter une licence pour des fonctionnalités étendues.
 
-3. **Quels types de médias peuvent être liés à l’aide des contrôles ActiveX ?**
-   - Les vidéos aux formats pris en charge comme MP4 peuvent être liées directement dans la présentation.
+**Quels types de médias peuvent être liés à l’aide des contrôles ActiveX ?**  
+Les vidéos aux formats pris en charge comme MP4 peuvent être liées directement dans la présentation.
 
-4. **Comment résoudre les problèmes de vidéos manquantes dans ma présentation ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que votre PowerPoint prend en charge le format vidéo utilisé.
+**Comment résoudre les problèmes de vidéos manquantes dans ma présentation ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que votre PowerPoint prend en charge le format vidéo utilisé.
 
-5. **Aspose.Slides est-il compatible avec toutes les versions de .NET ?**
-   - Il est compatible avec une large gamme d'environnements .NET, notamment .NET Framework et .NET Core/5+.
+**Aspose.Slides est-il compatible avec toutes les versions de .NET ?**  
+Il est compatible avec une large gamme d'environnements .NET, notamment .NET Framework et .NET Core/5+.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

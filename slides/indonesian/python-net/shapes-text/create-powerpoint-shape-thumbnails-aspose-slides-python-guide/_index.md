@@ -107,16 +107,21 @@ Anda telah mempelajari cara membuat gambar mini bentuk di PowerPoint menggunakan
 Siap untuk memulai? Cobalah dan lihat bagaimana Anda dapat menyempurnakan presentasi PowerPoint Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka untuk membuat, memodifikasi, dan mengonversi file PowerPoint secara terprogram.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya.
-3. **Bagaimana cara menangani banyak slide dalam presentasi saya?**
-   - Ulangi melalui `presentation.slides` dan terapkan logika pembuatan gambar mini sebagaimana mestinya.
-4. **Format apa yang didukung untuk menyimpan gambar mini?**
-   - Aspose.Slides mendukung berbagai format gambar seperti PNG, JPEG, dll.
-5. **Bisakah saya menyesuaikan skala gambar mini?**
-   - Ya, sesuaikan parameter lebar dan tinggi di `get_image(...)` untuk mengubah ukuran gambar mini.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka untuk membuat, memodifikasi, dan mengonversi file PowerPoint secara terprogram.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya.
+
+**Bagaimana cara menangani banyak slide dalam presentasi saya?**  
+Ulangi melalui `presentation.slides` dan terapkan logika pembuatan gambar mini sebagaimana mestinya.
+
+**Format apa yang didukung untuk menyimpan gambar mini?**  
+Aspose.Slides mendukung berbagai format gambar seperti PNG, JPEG, dll.
+
+**Bisakah saya menyesuaikan skala gambar mini?**  
+Ya, sesuaikan parameter lebar dan tinggi di `get_image(...)` untuk mengubah ukuran gambar mini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

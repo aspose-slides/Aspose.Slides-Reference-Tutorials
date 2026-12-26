@@ -95,16 +95,22 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_rectangle_out.pptx", slides.export.S
 考虑深入了解 Aspose.Slides 文档，您将在其中找到高级功能，例如向形状添加文本、应用样式，甚至将幻灯片转换为图像。
 **号召性用语**：通过修改形状属性来试验此脚本，看看您可以制作出什么有创意的演示文稿！
 ## 常见问题解答部分
-1. **如何在一张幻灯片中添加多个形状？**
-   - 使用 `add_auto_shape` 针对不同类型的形状或位置多次使用该方法。
-2. **我可以使用 Aspose.Slides 编辑现有的 PPT 文件吗？**
-   - 是的，通过将现有文件的路径传递给 `Presentation` 构造函数。
-3. **Aspose.Slides 中还有哪些其他形状类型？**
-   - 除了矩形，您还可以使用类似的方法创建椭圆、线条等。
-4. **如何更改矩形的填充颜色？**
-   - 创建形状后，访问其 `fill_format` 属性来设置颜色。
-5. **有没有办法使用 Aspose.Slides Python 完全自动化 PowerPoint 演示文稿？**
-   - 是的，您可以通过编程处理幻灯片创建和操作的几乎每个方面。
+
+**如何在一张幻灯片中添加多个形状？**  
+使用 `add_auto_shape` 针对不同类型的形状或位置多次使用该方法。
+
+**我可以使用 Aspose.Slides 编辑现有的 PPT 文件吗？**  
+是的，通过将现有文件的路径传递给 `Presentation` 构造函数。
+
+**Aspose.Slides 中还有哪些其他形状类型？**  
+除了矩形，您还可以使用类似的方法创建椭圆、线条等。
+
+**如何更改矩形的填充颜色？**  
+创建形状后，访问其 `fill_format` 属性来设置颜色。
+
+**有没有办法使用 Aspose.Slides Python 完全自动化 PowerPoint 演示文稿？**  
+是的，您可以通过编程处理幻灯片创建和操作的几乎每个方面。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/python-net/)

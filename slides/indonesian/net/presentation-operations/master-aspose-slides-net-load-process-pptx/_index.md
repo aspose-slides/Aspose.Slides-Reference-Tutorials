@@ -185,20 +185,20 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Slides .NET 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides .NET?**
-   - Ini adalah pustaka untuk memproses berkas PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides .NET?**  
+Ini adalah pustaka untuk memproses berkas PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
-   - Anda dapat mengajukan lisensi sementara atau membeli lisensi permanen dari [Situs web Aspose](https://purchase.aspose.com/buy).
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Anda dapat mengajukan lisensi sementara atau membeli lisensi permanen dari [Situs web Aspose](https://purchase.aspose.com/buy).
 
-3. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka untuk berbagai platform seperti Java, C++, dan banyak lagi.
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka untuk berbagai platform seperti Java, C++, dan banyak lagi.
 
-4. **Apakah ada batasan jumlah slide atau bentuk yang dapat saya proses?**
-   - Aspose.Slides dirancang untuk menangani presentasi besar secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+**Apakah ada batasan jumlah slide atau bentuk yang dapat saya proses?**  
+Aspose.Slides dirancang untuk menangani presentasi besar secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi referensi API terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

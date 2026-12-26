@@ -138,16 +138,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-1. **Come posso applicare stili diversi all'interno di un singolo paragrafo?**
-   - Utilizzare il `end_paragraph_portion_format` proprietà per impostare una formattazione specifica per le parti alla fine di un paragrafo.
-2. **Posso modificare i caratteri e le dimensioni in Aspose.Slides?**
-   - Sì, puoi personalizzare sia i tipi di carattere che le dimensioni utilizzando proprietà come `font_height` E `latin_font`.
-3. **È possibile integrare Aspose.Slides con altri linguaggi di programmazione?**
-   - Sebbene questo tutorial si concentri su Python, Aspose.Slides è disponibile anche per .NET, Java e altri.
-4. **Cosa succede se riscontro errori di installazione con pip?**
-   - Assicurati che il tuo ambiente Python sia configurato correttamente e di avere accesso alla rete per scaricare i pacchetti.
-5. **Dove posso trovare supporto se riscontro dei problemi?**
-   - Visita i forum di Aspose o consulta la loro documentazione completa per suggerimenti sulla risoluzione dei problemi e per il supporto della community.
+**Come posso applicare stili diversi all'interno di un singolo paragrafo?**  
+Utilizzare il `end_paragraph_portion_format` proprietà per impostare una formattazione specifica per le parti alla fine di un paragrafo.
+
+**Posso modificare i caratteri e le dimensioni in Aspose.Slides?**  
+Sì, puoi personalizzare sia i tipi di carattere che le dimensioni utilizzando proprietà come `font_height` E `latin_font`.
+
+**È possibile integrare Aspose.Slides con altri linguaggi di programmazione?**  
+Sebbene questo tutorial si concentri su Python, Aspose.Slides è disponibile anche per .NET, Java e altri.
+
+**Cosa succede se riscontro errori di installazione con pip?**  
+Assicurati che il tuo ambiente Python sia configurato correttamente e di avere accesso alla rete per scaricare i pacchetti.
+
+**Dove posso trovare supporto se riscontro dei problemi?**  
+Visita i forum di Aspose o consulta la loro documentazione completa per suggerimenti sulla risoluzione dei problemi e per il supporto della community.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

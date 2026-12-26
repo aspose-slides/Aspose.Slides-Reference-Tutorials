@@ -140,20 +140,20 @@ Bước tiếp theo? Hãy cân nhắc khám phá các thao tác SmartArt khác h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện để tạo và thao tác các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện để tạo và thao tác các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi có thể đảo ngược trạng thái của bất kỳ kiểu bố cục SmartArt nào không?**
-   - Có, miễn là bố cục bạn chọn hỗ trợ đảo ngược hướng.
+**Tôi có thể đảo ngược trạng thái của bất kỳ kiểu bố cục SmartArt nào không?**  
+Có, miễn là bố cục bạn chọn hỗ trợ đảo ngược hướng.
 
-3. **Làm thế nào để khắc phục sự cố với Aspose.Slides?**
-   - Kiểm tra tài liệu chính thức hoặc diễn đàn để tìm giải pháp và hỗ trợ.
+**Làm thế nào để khắc phục sự cố với Aspose.Slides?**  
+Kiểm tra tài liệu chính thức hoặc diễn đàn để tìm giải pháp và hỗ trợ.
 
-4. **Có giới hạn số lượng đồ họa SmartArt trên mỗi trang chiếu không?**
-   - Không cụ thể, nhưng hiệu suất có thể thay đổi tùy theo độ phức tạp của nội dung tổng thể.
+**Có giới hạn số lượng đồ họa SmartArt trên mỗi trang chiếu không?**  
+Không cụ thể, nhưng hiệu suất có thể thay đổi tùy theo độ phức tạp của nội dung tổng thể.
 
-5. **Cách tốt nhất để tìm hiểu thêm về các tính năng của Aspose.Slides là gì?**
-   - Khám phá [tài liệu chính thức](https://reference.aspose.com/slides/net/) và thử nghiệm với các dự án mẫu.
+**Cách tốt nhất để tìm hiểu thêm về các tính năng của Aspose.Slides là gì?**  
+Khám phá [tài liệu chính thức](https://reference.aspose.com/slides/net/) và thử nghiệm với các dự án mẫu.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

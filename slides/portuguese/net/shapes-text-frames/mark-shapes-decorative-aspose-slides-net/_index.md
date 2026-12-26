@@ -129,16 +129,20 @@ Por que não tentar implementar essa solução em seu próximo projeto de aprese
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito de marcar uma forma como decorativa?**
-   - Ele garante que os elementos visuais não interfiram nos leitores de tela, melhorando a acessibilidade.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito ou obter uma licença temporária para explorar seus recursos.
-3. **Como posso garantir que minha apresentação seja acessível?**
-   - Marque formas não essenciais como decorativas e teste suas apresentações usando ferramentas de acessibilidade.
-4. **E se o caminho de saída não existir?**
-   - Certifique-se de que o diretório especificado em `outFilePath` existe ou crie-o antes de salvar.
-5. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, com técnicas adequadas de gerenciamento de memória, você pode trabalhar em arquivos extensos de forma eficaz.
+**Qual é o propósito de marcar uma forma como decorativa?**  
+Ele garante que os elementos visuais não interfiram nos leitores de tela, melhorando a acessibilidade.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para explorar seus recursos.
+
+**Como posso garantir que minha apresentação seja acessível?**  
+Marque formas não essenciais como decorativas e teste suas apresentações usando ferramentas de acessibilidade.
+
+**E se o caminho de saída não existir?**  
+Certifique-se de que o diretório especificado em `outFilePath` existe ou crie-o antes de salvar.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, com técnicas adequadas de gerenciamento de memória, você pode trabalhar em arquivos extensos de forma eficaz.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -142,16 +142,21 @@ Para explorar más funciones como la exportación de animaciones o la clonación
 ¿Listo para probarlo? ¡Visita los recursos a continuación y empieza a implementarlo hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es la rasterización en la conversión de PDF?** 
-   La rasterización convierte el texto en imágenes, lo que garantiza que las fuentes no compatibles aparezcan correctamente.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   Sí, una prueba gratuita te permite explorar sus funciones.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   Utilice prácticas de gestión de memoria y procesamiento por lotes siempre que sea posible.
-4. **¿Cuáles son los problemas de conversión más comunes?**
-   Con frecuencia ocurren problemas de representación de fuentes y errores de ruta de archivos.
-5. **¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?**
-   Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) para guías detalladas.
+
+**¿Qué es la rasterización en la conversión de PDF?**  
+La rasterización convierte el texto en imágenes, lo que garantiza que las fuentes no compatibles aparezcan correctamente.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, una prueba gratuita te permite explorar sus funciones.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice prácticas de gestión de memoria y procesamiento por lotes siempre que sea posible.
+
+**¿Cuáles son los problemas de conversión más comunes?**  
+Con frecuencia ocurren problemas de representación de fuentes y errores de ruta de archivos.
+
+**¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) para guías detalladas.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

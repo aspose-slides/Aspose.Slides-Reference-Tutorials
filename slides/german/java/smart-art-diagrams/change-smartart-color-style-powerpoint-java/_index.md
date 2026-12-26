@@ -137,16 +137,21 @@ Mit dieser Anleitung können Sie den Farbstil einer SmartArt-Form in PowerPoint 
 **Handlungsaufforderung:** Beginnen Sie noch heute mit der Implementierung dieser Lösung in Ihren Projekten für visuell beeindruckende Präsentationen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien ermöglicht und verschiedene Vorgänge wie das Bearbeiten von Inhalten, das Formatieren von Folien und mehr unterstützt.
-2. **Wie ändere ich den Farbstil aller SmartArt-Formen in einer Präsentation?**
-   - Gehen Sie jede Folie und Form durch und wenden Sie die Farbänderungen wie oben für einzelne Formen gezeigt an.
-3. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für die volle Funktionalität während der Entwicklung.
-4. **Was ist, wenn meine Präsentation mehrere Folien enthält?**
-   - Passen Sie den Code an, um alle Folien zu durchlaufen, indem Sie ersetzen `get_Item(0)` mit `presentation.getSlides()` und über diese Sammlung iterieren.
-5. **Wie behandle ich Ausnahmen in Aspose.Slides?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihre Aspose.Slides-Operationen, um alle Fehler, die während der Ausführung auftreten können, ordnungsgemäß zu behandeln.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Dateien ermöglicht und verschiedene Vorgänge wie das Bearbeiten von Inhalten, das Formatieren von Folien und mehr unterstützt.
+
+**Wie ändere ich den Farbstil aller SmartArt-Formen in einer Präsentation?**  
+Gehen Sie jede Folie und Form durch und wenden Sie die Farbänderungen wie oben für einzelne Formen gezeigt an.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für die volle Funktionalität während der Entwicklung.
+
+**Was ist, wenn meine Präsentation mehrere Folien enthält?**  
+Passen Sie den Code an, um alle Folien zu durchlaufen, indem Sie ersetzen `get_Item(0)` mit `presentation.getSlides()` und über diese Sammlung iterieren.
+
+**Wie behandle ich Ausnahmen in Aspose.Slides?**  
+Verwenden Sie Try-Catch-Blöcke um Ihre Aspose.Slides-Operationen, um alle Fehler, die während der Ausführung auftreten können, ordnungsgemäß zu behandeln.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

@@ -119,20 +119,20 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 
 ## 常见问题解答部分
 
-1. **如果我的 PowerPoint 文件在删除后仍然显示为写保护，该怎么办？**
-   - 确保您拥有有效的许可证并且没有应用任何额外的保护层。
-   
-2. **我可以在多个平台上使用 Aspose.Slides for Python 吗？**
-   - 是的，它与 Windows、macOS 和 Linux 跨平台兼容。
+**如果我的 PowerPoint 文件在删除后仍然显示为写保护，该怎么办？**  
+确保您拥有有效的许可证并且没有应用任何额外的保护层。
 
-3. **如何处理大型演示文稿而不出现性能问题？**
-   - 优化您的代码并考虑将任务分解为更小的操作。
+**我可以在多个平台上使用 Aspose.Slides for Python 吗？**  
+是的，它与 Windows、macOS 和 Linux 跨平台兼容。
 
-4. **在哪里可以找到更多 Aspose.Slides Python 使用的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细的指南和示例。
+**如何处理大型演示文稿而不出现性能问题？**  
+优化您的代码并考虑将任务分解为更小的操作。
 
-5. **安装过程中遇到错误怎么办？**
-   - 检查您的 Python 版本兼容性并确保所有依赖项都已正确安装。
+**在哪里可以找到更多 Aspose.Slides Python 使用的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细的指南和示例。
+
+**安装过程中遇到错误怎么办？**  
+检查您的 Python 版本兼容性并确保所有依赖项都已正确安装。
 
 ## 资源
 

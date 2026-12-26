@@ -144,16 +144,21 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Slides lainnya, seperti trans
 **Ajakan Bertindak**: Cobalah teknik-teknik ini dalam proyek Anda hari ini! Bagikan pengalaman dan tantangan apa pun yang Anda hadapi.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke proyek Anda.
-2. **Bisakah saya mengubah pengaturan font untuk slide tertentu saja?**
-   - Ya, terapkan opsi rendering per slide dalam loop yang menangani setiap slide.
-3. **Apa masalah umum saat menyimpan gambar slide?**
-   - Pastikan jalur ada dan periksa apakah Anda memiliki izin menulis di direktori keluaran.
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Kunjungi situs resmi untuk mengajukan lisensi uji coba gratis 30 hari.
-5. **Bisakah saya menyajikan slide dalam format selain gambar?**
-   - Tentu saja, jelajahi opsi seperti ekspor PDF menggunakan `pres.save()` dengan format yang berbeda.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke proyek Anda.
+
+**Bisakah saya mengubah pengaturan font untuk slide tertentu saja?**  
+Ya, terapkan opsi rendering per slide dalam loop yang menangani setiap slide.
+
+**Apa masalah umum saat menyimpan gambar slide?**  
+Pastikan jalur ada dan periksa apakah Anda memiliki izin menulis di direktori keluaran.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Kunjungi situs resmi untuk mengajukan lisensi uji coba gratis 30 hari.
+
+**Bisakah saya menyajikan slide dalam format selain gambar?**  
+Tentu saja, jelajahi opsi seperti ekspor PDF menggunakan `pres.save()` dengan format yang berbeda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

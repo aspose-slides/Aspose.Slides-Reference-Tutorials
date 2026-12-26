@@ -164,20 +164,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie diese L�
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides f체r Java?**
-   - Verwenden Sie Maven, Gradle oder laden Sie das JAR direkt herunter von [Aspose](https://releases.aspose.com/slides/java/).
+**Wie installiere ich Aspose.Slides f체r Java?**  
+Verwenden Sie Maven, Gradle oder laden Sie das JAR direkt herunter von [Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Kann ich diese Bibliothek mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Versionen f체r .NET, C++ und mehr.
+**Kann ich diese Bibliothek mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Versionen f체r .NET, C++ und mehr.
 
-3. **Was ist, wenn mein Text nicht richtig in Spalten aufgeteilt wird?**
-   - Stellen Sie sicher, dass Ihre `TextFrame` Der Inhalt wird vor dem Aufteilen richtig formatiert.
+**Was ist, wenn mein Text nicht richtig in Spalten aufgeteilt wird?**  
+Stellen Sie sicher, dass Ihre `TextFrame` Der Inhalt wird vor dem Aufteilen richtig formatiert.
 
-4. **Wie erhalte ich eine tempor채re Lizenz f체r den Vollzugriff?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) Anweisungen hierzu finden Sie unter.
+**Wie erhalte ich eine tempor채re Lizenz f체r den Vollzugriff?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) Anweisungen hierzu finden Sie unter.
 
-5. **Wo finde ich weitere Beispiele und Dokumentation?**
-   - Entdecken Sie die [Aspose.Slides Java-Dokumente](https://reference.aspose.com/slides/java/).
+**Wo finde ich weitere Beispiele und Dokumentation?**  
+Entdecken Sie die [Aspose.Slides Java-Dokumente](https://reference.aspose.com/slides/java/).
 
 ## Ressourcen
 

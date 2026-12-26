@@ -134,16 +134,21 @@ Opanowałeś już importowanie plików PDF z tabelami do programu PowerPoint za 
 **Następne kroki**:Eksperymentuj z różnymi plikami PDF i poznaj inne możliwości pakietu Aspose.Slides, aby odkryć nowe sposoby na zwiększenie swojej produktywności!
 
 ## Sekcja FAQ
-1. **Czy mogę importować dane nie będące tabelą z pliku PDF?**
-   - Tak, `AddFromPdf` importuje całą zawartość, ale wykrywanie tabel służy wyłącznie do wybierania tabel do konwersji.
-2. **Jakie formaty plików obsługuje Aspose.Slides oprócz PPTX i PDF?**
-   - Obsługuje wiele formatów, w tym DOCX, XLSX i inne. Sprawdź [dokumentacja](https://reference.aspose.com/slides/net/) Więcej szczegółów.
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Jeżeli to możliwe, podziel dokumenty na mniejsze lub zoptymalizuj wykorzystanie zasobów poprzez zarządzanie alokacją pamięci.
-4. **Czy tę funkcję można zintegrować z innymi systemami?**
-   - Tak, Aspose.Slides obsługuje różne platformy i można go integrować z istniejącymi systemami za pomocą interfejsów API.
-5. **Czy liczba tabel, które mogę zaimportować, jest ograniczona?**
-   - Nie ma wyraźnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności pliku.
+
+**Czy mogę importować dane nie będące tabelą z pliku PDF?**  
+Tak, `AddFromPdf` importuje całą zawartość, ale wykrywanie tabel służy wyłącznie do wybierania tabel do konwersji.
+
+**Jakie formaty plików obsługuje Aspose.Slides oprócz PPTX i PDF?**  
+Obsługuje wiele formatów, w tym DOCX, XLSX i inne. Sprawdź [dokumentacja](https://reference.aspose.com/slides/net/) Więcej szczegółów.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Jeżeli to możliwe, podziel dokumenty na mniejsze lub zoptymalizuj wykorzystanie zasobów poprzez zarządzanie alokacją pamięci.
+
+**Czy tę funkcję można zintegrować z innymi systemami?**  
+Tak, Aspose.Slides obsługuje różne platformy i można go integrować z istniejącymi systemami za pomocą interfejsów API.
+
+**Czy liczba tabel, które mogę zaimportować, jest ograniczona?**  
+Nie ma wyraźnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności pliku.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

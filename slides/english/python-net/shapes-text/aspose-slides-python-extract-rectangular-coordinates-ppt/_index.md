@@ -159,20 +159,20 @@ Try implementing this solution in your next presentation processing task!
 
 ## FAQ Section (H2)
 
-1. **Can I extract coordinates from multiple paragraphs?**
-   - Yes, loop through `text_frame.paragraphs` to access each one's coordinates.
+**Can I extract coordinates from multiple paragraphs?**  
+Yes, loop through `text_frame.paragraphs` to access each one's coordinates.
 
-2. **What if the shape doesn't contain text?**
-   - Handle such cases with exception management or conditional checks.
+**What if the shape doesn't contain text?**  
+Handle such cases with exception management or conditional checks.
 
-3. **How do I handle larger presentations efficiently?**
-   - Consider breaking down the presentation processing into smaller tasks or parallelizing operations where possible.
+**How do I handle larger presentations efficiently?**  
+Consider breaking down the presentation processing into smaller tasks or parallelizing operations where possible.
 
-4. **Is it possible to manipulate the coordinates once extracted?**
-   - Yes, you can use these coordinates for further manipulation and layout adjustments programmatically.
+**Is it possible to manipulate the coordinates once extracted?**  
+Yes, you can use these coordinates for further manipulation and layout adjustments programmatically.
 
-5. **What are some common errors while using Aspose.Slides?**
-   - Common issues include file path errors, missing text frames, or incorrect license setups.
+**What are some common errors while using Aspose.Slides?**  
+Common issues include file path errors, missing text frames, or incorrect license setups.
 
 ## Resources
 - **Documentation**: Explore detailed API references at [Aspose Documentation](https://reference.aspose.com/slides/python-net/).

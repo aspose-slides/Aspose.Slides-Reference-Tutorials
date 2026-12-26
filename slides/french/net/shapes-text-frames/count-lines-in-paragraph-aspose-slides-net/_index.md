@@ -134,20 +134,20 @@ Prêt à aller plus loin ? Essayez d'implémenter cette solution dans votre pro
 
 ## Section FAQ
 
-1. **Qu'est-ce que `GetLinesCount()` faire?**
-   - Il renvoie le nombre de lignes dans un paragraphe, en fonction de la taille et du formatage du cadre de texte actuel.
+**Qu'est-ce que `GetLinesCount()` faire?**  
+Il renvoie le nombre de lignes dans un paragraphe, en fonction de la taille et du formatage du cadre de texte actuel.
 
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour explorer toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour explorer toutes les fonctionnalités.
 
-3. **Comment modifier les dimensions d'une diapositive ?**
-   - Ajustez les propriétés de largeur et de hauteur de vos objets de forme ou de diapositive dans la présentation.
+**Comment modifier les dimensions d'une diapositive ?**  
+Ajustez les propriétés de largeur et de hauteur de vos objets de forme ou de diapositive dans la présentation.
 
-4. **Que dois-je faire si le nombre de lignes est incorrect ?**
-   - Vérifiez la mise en forme du texte, comme la taille de la police et l’espacement des paragraphes, qui peuvent affecter la façon dont les lignes sont calculées.
+**Que dois-je faire si le nombre de lignes est incorrect ?**  
+Vérifiez la mise en forme du texte, comme la taille de la police et l’espacement des paragraphes, qui peuvent affecter la façon dont les lignes sont calculées.
 
-5. **Aspose.Slides est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge une large gamme de frameworks .NET, notamment .NET Core et .NET 5+.
+**Aspose.Slides est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge une large gamme de frameworks .NET, notamment .NET Core et .NET 5+.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -126,16 +126,20 @@ Denemeye hazır mısınız? Koda dalın ve sunumlarınızı özelleştirmeye bug
 
 ## SSS Bölümü
 
-1. **Birden fazla tablonun şeffaflığını aynı anda ayarlayabilir miyim?**
-   - Evet, slayttaki tüm tablo şekilleri üzerinde gezinin ve şeffaflık ayarını ayrı ayrı uygulayın.
-2. **Ya tablom slaydımda ikinci şekil değilse?**
-   - Dizini tablonuzun konumuna uyacak şekilde ayarlayın veya döngüye alın `pres.slides[0].shapes` dinamik olarak yerini tespit etmek.
-3. **Şeffaflığın değiştirilmesi baskıyı nasıl etkiler?**
-   - Şeffaflık baskıda görünmeyebilir; önceden test ederek basılı içeriğin netliğinden emin olun.
-4. **Daha sonra tabloyu tam opaklığa geri döndürebilir miyim?**
-   - Evet, tam opaklık için şeffaflık değerini tekrar 0'a ayarlayın.
-5. **Aspose.Slides'ta başka hangi özelleştirme seçenekleri mevcut?**
-   - Sunumlarınızı daha da zenginleştirmek için şekil yeniden boyutlandırma, metin biçimlendirme ve slayt geçişleri gibi özellikleri keşfedin.
+**Birden fazla tablonun şeffaflığını aynı anda ayarlayabilir miyim?**  
+Evet, slayttaki tüm tablo şekilleri üzerinde gezinin ve şeffaflık ayarını ayrı ayrı uygulayın.
+
+**Ya tablom slaydımda ikinci şekil değilse?**  
+Dizini tablonuzun konumuna uyacak şekilde ayarlayın veya döngüye alın `pres.slides[0].shapes` dinamik olarak yerini tespit etmek.
+
+**Şeffaflığın değiştirilmesi baskıyı nasıl etkiler?**  
+Şeffaflık baskıda görünmeyebilir; önceden test ederek basılı içeriğin netliğinden emin olun.
+
+**Daha sonra tabloyu tam opaklığa geri döndürebilir miyim?**  
+Evet, tam opaklık için şeffaflık değerini tekrar 0'a ayarlayın.
+
+**Aspose.Slides'ta başka hangi özelleştirme seçenekleri mevcut?**  
+Sunumlarınızı daha da zenginleştirmek için şekil yeniden boyutlandırma, metin biçimlendirme ve slayt geçişleri gibi özellikleri keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides for Python Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -128,20 +128,20 @@ PowerPoint iş akışınızı kolaylaştırmaya hazır mısınız? Bu çözümü
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
 
-2. **Farklı yer tutucu türlerini nasıl işlerim?**
-   - Kontrol et `getPlaceholder().getType()` Yöntemi seçin ve metni buna göre özelleştirin.
+**Farklı yer tutucu türlerini nasıl işlerim?**  
+Kontrol et `getPlaceholder().getType()` Yöntemi seçin ve metni buna göre özelleştirin.
 
-3. **Bunu tüm slaytlara uygulayabilir miyim?**
-   - Evet, her slaytta döngü yapın `pres.getSlides()` ve değişiklikleri yinelemeli olarak uygulayın.
+**Bunu tüm slaytlara uygulayabilir miyim?**  
+Evet, her slaytta döngü yapın `pres.getSlides()` ve değişiklikleri yinelemeli olarak uygulayın.
 
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Sınırlı işlevselliğe sahip ücretsiz deneme sürümü sunuyor; tam erişim için satın almayı düşünün.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Sınırlı işlevselliğe sahip ücretsiz deneme sürümü sunuyor; tam erişim için satın almayı düşünün.
 
-5. **Sunumumda yer tutucu yoksa ne olur?**
-   - Özel metni uygulamadan önce yer tutucuları manuel olarak oluşturmanız veya ayarlamanız gerekebilir.
+**Sunumumda yer tutucu yoksa ne olur?**  
+Özel metni uygulamadan önce yer tutucuları manuel olarak oluşturmanız veya ayarlamanız gerekebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

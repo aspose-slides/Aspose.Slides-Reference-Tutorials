@@ -100,20 +100,20 @@ De volgende stappen omvatten het experimenteren met verschillende vormen en scha
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides Python?**
-   - Het is een bibliotheek voor het bewerken van PowerPoint-presentaties in Python, waarmee u dia's kunt maken, bewerken en converteren.
+**Wat is Aspose.Slides Python?**  
+Het is een bibliotheek voor het bewerken van PowerPoint-presentaties in Python, waarmee u dia's kunt maken, bewerken en converteren.
 
-2. **Hoe installeer ik Aspose.Slides Python?**
-   - Gebruik pip: `pip install aspose.slides`.
+**Hoe installeer ik Aspose.Slides Python?**  
+Gebruik pip: `pip install aspose.slides`.
 
-3. **Kan ik deze methode gebruiken met andere bestandsformaten?**
-   - Hoewel Aspose.Slides speciaal is ontworpen voor PPTX-bestanden, ondersteunt het verschillende formaten. Raadpleeg de documentatie voor meer informatie.
+**Kan ik deze methode gebruiken met andere bestandsformaten?**  
+Hoewel Aspose.Slides speciaal is ontworpen voor PPTX-bestanden, ondersteunt het verschillende formaten. Raadpleeg de documentatie voor meer informatie.
 
-4. **Wat zijn veelvoorkomende problemen bij het genereren van miniaturen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en machtigingsfouten.
+**Wat zijn veelvoorkomende problemen bij het genereren van miniaturen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en machtigingsfouten.
 
-5. **Waar kan ik meer tutorials vinden over Aspose.Slides Python?**
-   - Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer tutorials vinden over Aspose.Slides Python?**  
+Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

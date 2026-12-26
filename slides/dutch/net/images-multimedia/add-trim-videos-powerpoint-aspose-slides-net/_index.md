@@ -166,16 +166,21 @@ Door deze tutorial te volgen, heb je geleerd hoe je naadloos video's aan je Powe
 Volgende stappen: Ontdek meer functies van Aspose.Slides, zoals diaovergangen of animaties, om uw presentaties nog verder te verrijken!
 
 ## FAQ-sectie
-1. **Kan ik verschillende videoformaten gebruiken met Aspose.Slides?**
-   Ja, Aspose.Slides ondersteunt verschillende videoformaten, waaronder MP4 en AVI.
-2. **Hoe ga ik om met licenties voor grote teams?**
-   Koop een volumelicentie van Aspose voor meerdere gebruikers in uw organisatie.
-3. **Wat moet ik doen als mijn presentatiebestand te groot is?**
-   Optimaliseer mediabestanden voordat u ze insluit en overweeg om de presentatie in kleinere secties op te delen.
-4. **Kan ik dit proces voor meerdere dia's automatiseren?**
-   Ja, u kunt door diaverzamelingen heen bladeren om videoframes programmatisch toe te passen.
-5. **Waar kan ik meer informatie over Aspose.Slides vinden?**
-   Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/net/) en communityforums voor extra ondersteuning.
+
+**Kan ik verschillende videoformaten gebruiken met Aspose.Slides?**  
+Ja, Aspose.Slides ondersteunt verschillende videoformaten, waaronder MP4 en AVI.
+
+**Hoe ga ik om met licenties voor grote teams?**  
+Koop een volumelicentie van Aspose voor meerdere gebruikers in uw organisatie.
+
+**Wat moet ik doen als mijn presentatiebestand te groot is?**  
+Optimaliseer mediabestanden voordat u ze insluit en overweeg om de presentatie in kleinere secties op te delen.
+
+**Kan ik dit proces voor meerdere dia's automatiseren?**  
+Ja, u kunt door diaverzamelingen heen bladeren om videoframes programmatisch toe te passen.
+
+**Waar kan ik meer informatie over Aspose.Slides vinden?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/net/) en communityforums voor extra ondersteuning.
 
 ## Bronnen
 - **Documentatie**: [Aspose Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

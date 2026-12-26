@@ -166,20 +166,21 @@ Manchmal müssen Sie nur bestimmte Formen innerhalb einer Gruppe ausrichten. Die
 Mit Aspose.Slides für Java erstellen Sie professionelle und optisch ansprechende PowerPoint-Präsentationen. Experimentieren Sie mit verschiedenen Ausrichtungen und Gruppierungen, um die optimale Lösung für Ihre Anforderungen zu finden. Sind Sie bereit, Ihre Präsentationsfähigkeiten zu verbessern? Setzen Sie diese Techniken in Ihrem nächsten Projekt ein!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Java?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten oder laden Sie sie direkt von der Aspose-Website herunter.
 
-2. **Kann ich Formen über mehrere Folien hinweg ausrichten?**
-   - Ja, durchlaufen Sie die Folien und wenden Sie nach Bedarf Ausrichtungsmethoden an.
+**Wie installiere ich Aspose.Slides für Java?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten oder laden Sie sie direkt von der Aspose-Website herunter.
 
-3. **Welche Probleme treten häufig bei der Formausrichtung auf?**
-   - Stellen Sie sicher, dass die Koordinaten richtig sind. Eine Fehlausrichtung ist häufig auf falsche Positionierungswerte zurückzuführen.
+**Kann ich Formen über mehrere Folien hinweg ausrichten?**  
+Ja, durchlaufen Sie die Folien und wenden Sie nach Bedarf Ausrichtungsmethoden an.
 
-4. **Wie verwalte ich große Präsentationen effizient?**
-   - Verwenden Sie Ressourcen ordnungsgemäß und nutzen Sie die Stapelverarbeitung zur Leistungsoptimierung.
+**Welche Probleme treten häufig bei der Formausrichtung auf?**  
+Stellen Sie sicher, dass die Koordinaten richtig sind. Eine Fehlausrichtung ist häufig auf falsche Positionierungswerte zurückzuführen.
 
-5. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für den vollständigen Zugriff ist jedoch eine Lizenz erforderlich.
+**Wie verwalte ich große Präsentationen effizient?**  
+Verwenden Sie Ressourcen ordnungsgemäß und nutzen Sie die Stapelverarbeitung zur Leistungsoptimierung.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für den vollständigen Zugriff ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java API-Referenz](https://reference.aspose.com/slides/java/)

@@ -144,20 +144,20 @@ Készen állsz arra, hogy a PowerPoint-feldolgozásodat a következő szintre em
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Ez egy hatékony könyvtár Java nyelven készült prezentációk programozott létrehozásához, módosításához és konvertálásához.
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Ez egy hatékony könyvtár Java nyelven készült prezentációk programozott létrehozásához, módosításához és konvertálásához.
 
-2. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - diákat szekvenciálisan dolgozza fel, és azonnal szabadítsa fel az erőforrásokat a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+diákat szekvenciálisan dolgozza fel, és azonnal szabadítsa fel az erőforrásokat a memóriahasználat hatékony kezelése érdekében.
 
-3. **Ki tudom nyerni a képeket egy dia összes alakzatából?**
-   - Igen, de mindenképpen ellenőrizze az alakzat típusát a következővel: `getShapeType()` mielőtt kivágnánk egy képet.
+**Ki tudom nyerni a képeket egy dia összes alakzatából?**  
+Igen, de mindenképpen ellenőrizze az alakzat típusát a következővel: `getShapeType()` mielőtt kivágnánk egy képet.
 
-4. **Van támogatás a különböző képformátumokhoz?**
-   - Az Aspose.Slides számos képformátumot támogat, például PNG-t, JPEG-et, BMP-t stb. a következőn keresztül: `ImageFormat` osztály.
+**Van támogatás a különböző képformátumokhoz?**  
+Az Aspose.Slides számos képformátumot támogat, például PNG-t, JPEG-et, BMP-t stb. a következőn keresztül: `ImageFormat` osztály.
 
-5. **Mi van, ha hibákba ütközöm a megvalósítás során?**
-   - Ellenőrizze a gyakori problémákat, például a fájlelérési utakat, és győződjön meg arról, hogy az alakzatok képeket tartalmaznak a kinyerés előtt.
+**Mi van, ha hibákba ütközöm a megvalósítás során?**  
+Ellenőrizze a gyakori problémákat, például a fájlelérési utakat, és győződjön meg arról, hogy az alakzatok képeket tartalmaznak a kinyerés előtt.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

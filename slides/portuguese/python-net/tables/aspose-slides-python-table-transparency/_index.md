@@ -126,16 +126,20 @@ Pronto para experimentar? Mergulhe no código e comece a personalizar suas apres
 
 ## Seção de perguntas frequentes
 
-1. **Posso ajustar a transparência em várias tabelas ao mesmo tempo?**
-   - Sim, itere sobre todas as formas de tabela em um slide e aplique a configuração de transparência individualmente.
-2. **E se minha tabela não for a segunda forma no meu slide?**
-   - Ajuste o índice para corresponder à posição da sua tabela ou faça um loop `pres.slides[0].shapes` para localizá-lo dinamicamente.
-3. **Como a mudança de transparência afeta a impressão?**
-   - A transparência pode não ser visível na impressão; garanta a clareza do conteúdo impresso testando antes.
-4. **Posso reverter uma tabela para opacidade total mais tarde?**
-   - Sim, defina o valor de transparência de volta para 0 para opacidade total.
-5. **Quais outras opções de personalização estão disponíveis com o Aspose.Slides?**
-   - Explore recursos como redimensionamento de formas, formatação de texto e transições de slides para enriquecer ainda mais suas apresentações.
+**Posso ajustar a transparência em várias tabelas ao mesmo tempo?**  
+Sim, itere sobre todas as formas de tabela em um slide e aplique a configuração de transparência individualmente.
+
+**E se minha tabela não for a segunda forma no meu slide?**  
+Ajuste o índice para corresponder à posição da sua tabela ou faça um loop `pres.slides[0].shapes` para localizá-lo dinamicamente.
+
+**Como a mudança de transparência afeta a impressão?**  
+A transparência pode não ser visível na impressão; garanta a clareza do conteúdo impresso testando antes.
+
+**Posso reverter uma tabela para opacidade total mais tarde?**  
+Sim, defina o valor de transparência de volta para 0 para opacidade total.
+
+**Quais outras opções de personalização estão disponíveis com o Aspose.Slides?**  
+Explore recursos como redimensionamento de formas, formatação de texto e transições de slides para enriquecer ainda mais suas apresentações.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

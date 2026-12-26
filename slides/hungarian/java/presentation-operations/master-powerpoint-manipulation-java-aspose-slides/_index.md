@@ -195,17 +195,17 @@ Készen állsz arra, hogy a gyakorlatban is alkalmazd az újonnan megszerzett tu
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**  
-   Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, kezelését és mentését Java nyelven anélkül, hogy a Microsoft Office-ra lenne szükségük.
-   
-2. **Használhatom az Aspose.Slides-t a JDK bármely verziójával?**  
-   Ez az útmutató JDK16-ot használ; azonban ellenőrizheti a [Aspose dokumentáció](https://docs.aspose.com/slides/java/) más verziókkal való kompatibilitás érdekében.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, kezelését és mentését Java nyelven anélkül, hogy a Microsoft Office-ra lenne szükségük.
 
-3. **Szükséges licenc az Aspose.Slides használatához?**  
-   Igen, a teljes funkcionalitáshoz licenc szükséges. Kezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet tesztelési célokra.
+**Használhatom az Aspose.Slides-t a JDK bármely verziójával?**  
+Ez az útmutató JDK16-ot használ; azonban ellenőrizheti a [Aspose dokumentáció](https://docs.aspose.com/slides/java/) más verziókkal való kompatibilitás érdekében.
 
-4. **Hogyan kezeljem a kivételeket prezentációk manipulálásakor?**  
-   A Java try-catch blokkjaival kezelheti a fájlműveletek és a prezentációk manipulálása során fellépő lehetséges hibákat.
+**Szükséges licenc az Aspose.Slides használatához?**  
+Igen, a teljes funkcionalitáshoz licenc szükséges. Kezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet tesztelési célokra.
 
-5. **Integrálható az Aspose.Slides meglévő alkalmazásokba?**  
-   Igen, könnyen integrálható különféle Java alkalmazásokkal, javítva a PowerPoint automatizálási képességeit.
+**Hogyan kezeljem a kivételeket prezentációk manipulálásakor?**  
+A Java try-catch blokkjaival kezelheti a fájlműveletek és a prezentációk manipulálása során fellépő lehetséges hibákat.
+
+**Integrálható az Aspose.Slides meglévő alkalmazásokba?**  
+Igen, könnyen integrálható különféle Java alkalmazásokkal, javítva a PowerPoint automatizálási képességeit.

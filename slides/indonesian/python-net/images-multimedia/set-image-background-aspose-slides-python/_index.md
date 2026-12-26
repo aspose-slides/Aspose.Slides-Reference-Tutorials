@@ -155,16 +155,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan format gambar apa pun untuk latar belakang slide?**
-   - Ya, tetapi pastikan kompatibilitas dengan format yang didukung PowerPoint.
-2. **Bagaimana cara menerapkan latar belakang ke beberapa slide?**
-   - Ulangi slide yang diinginkan dan atur latar belakang satu per satu.
-3. **Apa saja kesalahan umum saat menetapkan gambar sebagai latar belakang?**
-   - Masalah umum meliputi jalur file yang salah atau format gambar yang tidak didukung.
-4. **Dapatkah saya menggunakan Aspose.Slides untuk pemrosesan batch?**
-   - Tentu saja! Mendukung operasi batch untuk memperlancar alur kerja.
-5. **Apakah ada cara untuk melihat perubahan sebelum menyimpan presentasi?**
-   - Meskipun pratinjau langsung tidak tersedia, pengujian dengan file sampel dapat membantu memvisualisasikan hasil.
+**Bisakah saya menggunakan format gambar apa pun untuk latar belakang slide?**  
+Ya, tetapi pastikan kompatibilitas dengan format yang didukung PowerPoint.
+
+**Bagaimana cara menerapkan latar belakang ke beberapa slide?**  
+Ulangi slide yang diinginkan dan atur latar belakang satu per satu.
+
+**Apa saja kesalahan umum saat menetapkan gambar sebagai latar belakang?**  
+Masalah umum meliputi jalur file yang salah atau format gambar yang tidak didukung.
+
+**Dapatkah saya menggunakan Aspose.Slides untuk pemrosesan batch?**  
+Tentu saja! Mendukung operasi batch untuk memperlancar alur kerja.
+
+**Apakah ada cara untuk melihat perubahan sebelum menyimpan presentasi?**  
+Meskipun pratinjau langsung tidak tersedia, pengujian dengan file sampel dapat membantu memvisualisasikan hasil.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

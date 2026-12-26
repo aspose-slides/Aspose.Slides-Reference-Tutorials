@@ -146,20 +146,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của thư viện.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của thư viện.
 
-2. **Tôi phải xử lý các bố cục SmartArt khác nhau như thế nào?**
-   - Sử dụng kiểm tra có điều kiện trên `smartArt.Layout` để xử lý các kiểu bố cục khác nhau cho phù hợp.
+**Tôi phải xử lý các bố cục SmartArt khác nhau như thế nào?**  
+Sử dụng kiểm tra có điều kiện trên `smartArt.Layout` để xử lý các kiểu bố cục khác nhau cho phù hợp.
 
-3. **Tôi phải làm gì nếu bài thuyết trình của tôi không tải được?**
-   - Xác minh đường dẫn tệp của bạn là chính xác và kiểm tra xem có vấn đề nào về quyền truy cập không.
+**Tôi phải làm gì nếu bài thuyết trình của tôi không tải được?**  
+Xác minh đường dẫn tệp của bạn là chính xác và kiểm tra xem có vấn đề nào về quyền truy cập không.
 
-4. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Nó hỗ trợ nhiều định dạng PowerPoint, nhưng hãy luôn kiểm tra khả năng tương thích với phiên bản mới nhất.
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Nó hỗ trợ nhiều định dạng PowerPoint, nhưng hãy luôn kiểm tra khả năng tương thích với phiên bản mới nhất.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**
-   - Tập trung vào các slide và hình dạng cần thiết, quản lý tài nguyên cẩn thận và cân nhắc các hoạt động không đồng bộ.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**  
+Tập trung vào các slide và hình dạng cần thiết, quản lý tài nguyên cẩn thận và cân nhắc các hoạt động không đồng bộ.
 
 ## Tài nguyên
 

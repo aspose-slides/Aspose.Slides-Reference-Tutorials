@@ -124,16 +124,21 @@ Ikuti praktik terbaik untuk manajemen memori .NET guna meningkatkan efisiensi ap
 Sepanjang tutorial ini, Anda telah mempelajari cara memuat dan menampilkan titik data grafik menggunakan **Aspose.Slides untuk .NET**Dengan mengikuti langkah-langkah ini, Anda dapat memanipulasi diagram presentasi secara efisien di aplikasi Anda. Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Slides, seperti membuat presentasi dari awal atau memodifikasi yang sudah ada.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani beberapa seri dalam satu bagan?**
-   - Ulangi melalui `chart.ChartData.Series` untuk mengakses setiap seri secara individual.
-2. **Dapatkah saya mengekstrak titik data dari bagan pada slide yang berbeda?**
-   - Ya, lewati saja `presentation.Slides` dan ulangi proses ekstraksi bagan untuk setiap slide.
-3. **Bagaimana jika presentasi saya tidak berisi bagan?**
-   - Terapkan pemeriksaan untuk memastikan bentuk dicetak sesuai `Chart` objek hanya jika sesuai.
-4. **Bagaimana cara memperbarui nilai titik data pada bagan?**
-   - Akses yang diinginkan `IChartDataPoint` dan memodifikasinya `Value` properti sebagaimana mestinya.
-5. **Apakah ada cara untuk menyimpan kembali perubahan pada presentasi?**
-   - Ya, gunakan `presentation.Save()` metode dengan format yang diinginkan setelah melakukan modifikasi.
+
+**Bagaimana cara menangani beberapa seri dalam satu bagan?**  
+Ulangi melalui `chart.ChartData.Series` untuk mengakses setiap seri secara individual.
+
+**Dapatkah saya mengekstrak titik data dari bagan pada slide yang berbeda?**  
+Ya, lewati saja `presentation.Slides` dan ulangi proses ekstraksi bagan untuk setiap slide.
+
+**Bagaimana jika presentasi saya tidak berisi bagan?**  
+Terapkan pemeriksaan untuk memastikan bentuk dicetak sesuai `Chart` objek hanya jika sesuai.
+
+**Bagaimana cara memperbarui nilai titik data pada bagan?**  
+Akses yang diinginkan `IChartDataPoint` dan memodifikasinya `Value` properti sebagaimana mestinya.
+
+**Apakah ada cara untuk menyimpan kembali perubahan pada presentasi?**  
+Ya, gunakan `presentation.Save()` metode dengan format yang diinginkan setelah melakukan modifikasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

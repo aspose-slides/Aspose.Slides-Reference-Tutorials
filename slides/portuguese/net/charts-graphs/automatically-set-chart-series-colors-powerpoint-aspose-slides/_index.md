@@ -162,20 +162,21 @@ Neste tutorial, você aprendeu a automatizar a coloração de séries de gráfic
 Em seguida, considere explorar recursos mais avançados do Aspose.Slides ou integrá-lo com outras ferramentas de visualização de dados.
 
 ## Seção de perguntas frequentes
-1. **Como altero o tipo de gráfico no Aspose.Slides?**
-   - Use valores diferentes de `ChartType` para criar vários tipos de gráficos, como pizza, linha, etc.
 
-2. **Posso aplicar esse método a apresentações existentes?**
-   - Sim, basta carregar uma apresentação existente e seguir etapas semelhantes para modificar os gráficos.
+**Como altero o tipo de gráfico no Aspose.Slides?**  
+Use valores diferentes de `ChartType` para criar vários tipos de gráficos, como pizza, linha, etc.
 
-3. **E se minha fonte de dados for dinâmica?**
-   - Adapte o código para extrair dados de bancos de dados ou outras fontes antes de preencher séries de gráficos.
+**Posso aplicar esse método a apresentações existentes?**  
+Sim, basta carregar uma apresentação existente e seguir etapas semelhantes para modificar os gráficos.
 
-4. **Como posso lidar com grandes conjuntos de dados no Aspose.Slides?**
-   - Otimize o manuseio do seu conjunto de dados com loops eficientes e considere dividir apresentações grandes em menores.
+**E se minha fonte de dados for dinâmica?**  
+Adapte o código para extrair dados de bancos de dados ou outras fontes antes de preencher séries de gráficos.
 
-5. **Quais são alguns problemas comuns ao trabalhar com gráficos no Aspose.Slides?**
-   - Garanta os tipos de dados corretos para os valores do gráfico e verifique se os índices de série e categoria correspondem aos intervalos esperados.
+**Como posso lidar com grandes conjuntos de dados no Aspose.Slides?**  
+Otimize o manuseio do seu conjunto de dados com loops eficientes e considere dividir apresentações grandes em menores.
+
+**Quais são alguns problemas comuns ao trabalhar com gráficos no Aspose.Slides?**  
+Garanta os tipos de dados corretos para os valores do gráfico e verifique se os índices de série e categoria correspondem aos intervalos esperados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

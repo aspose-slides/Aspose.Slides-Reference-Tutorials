@@ -146,20 +146,21 @@ Most már megtanultad, hogyan használhatod az Aspose.Slides Java-verzióját a 
 - Integrálja ezeket a technikákat nagyobb projektekbe, vagy automatizálja a prezentációs munkafolyamatokat.
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?** 
-   Használj Mavent, Gradle-t, vagy töltsd le a JAR fájlt közvetlenül a hivatalos oldalról.
 
-2. **Használhatom az Aspose.Slides-t Linux rendszeren?**
-   Igen, az Aspose.Slides többplatformos, és bármilyen JDK 16-os vagy újabb verziót támogató környezetben működik.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Használj Mavent, Gradle-t, vagy töltsd le a JAR fájlt közvetlenül a hivatalos oldalról.
 
-3. **Mit tegyek, ha a táblázatom nincs helyesen azonosítva?**
-   Győződjön meg arról, hogy minden alakzat megfelelően iterálódott, és ellenőrizze a PPTX dokumentum fájlelérési útját.
+**Használhatom az Aspose.Slides-t Linux rendszeren?**  
+Igen, az Aspose.Slides többplatformos, és bármilyen JDK 16-os vagy újabb verziót támogató környezetben működik.
 
-4. **Van mód a nagyon nagyméretű prezentációk hatékony kezelésére?**
-   Igen, az erőforrásokat körültekintően kell kezelni az objektumok megsemmisítésével a munka befejezése után, és az adatfeldolgozási ciklusok optimalizálásával.
+**Mit tegyek, ha a táblázatom nincs helyesen azonosítva?**  
+Győződjön meg arról, hogy minden alakzat megfelelően iterálódott, és ellenőrizze a PPTX dokumentum fájlelérési útját.
 
-5. **Hogyan kaphatok támogatást az Aspose.Slides problémáival kapcsolatban?**
-   Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/slides/11) kérdéseket feltenni vagy meglévő megoldásokat keresni.
+**Van mód a nagyon nagyméretű prezentációk hatékony kezelésére?**  
+Igen, az erőforrásokat körültekintően kell kezelni az objektumok megsemmisítésével a munka befejezése után, és az adatfeldolgozási ciklusok optimalizálásával.
+
+**Hogyan kaphatok támogatást az Aspose.Slides problémáival kapcsolatban?**  
+Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/slides/11) kérdéseket feltenni vagy meglévő megoldásokat keresni.
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/slides/java/

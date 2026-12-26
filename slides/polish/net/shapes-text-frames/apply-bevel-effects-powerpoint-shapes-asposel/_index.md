@@ -162,16 +162,21 @@ tym samouczku sprawdziliśmy, jak stosować efekty fazowania do kształtów w pr
 - Poznaj dodatkowe funkcje w Aspose.Slides, aby uzyskać jeszcze więcej możliwości personalizacji.
 
 ## Sekcja FAQ
-1. **Czy mogę zastosować efekt fazowania do dowolnego kształtu?**
-   Tak, możesz stosować efekty fazowania do większości kształtów obsługiwanych przez Aspose.Slides.
-2. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**
-   Potrzebny jest .NET Framework lub Core i zgodne środowisko IDE, np. Visual Studio.
-3. **Jak zarządzać licencjami Aspose.Slides?**
-   Zarządzaj swoją licencją za pomocą [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) lub kup pełną wersję na ich stronie.
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
-5. **Czy Aspose.Slides można zintegrować z innymi systemami?**
-   Tak, można go używać wraz z różnymi aplikacjami i usługami .NET w celu zwiększenia funkcjonalności.
+
+**Czy mogę zastosować efekt fazowania do dowolnego kształtu?**  
+Tak, możesz stosować efekty fazowania do większości kształtów obsługiwanych przez Aspose.Slides.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**  
+Potrzebny jest .NET Framework lub Core i zgodne środowisko IDE, np. Visual Studio.
+
+**Jak zarządzać licencjami Aspose.Slides?**  
+Zarządzaj swoją licencją za pomocą [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) lub kup pełną wersję na ich stronie.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+
+**Czy Aspose.Slides można zintegrować z innymi systemami?**  
+Tak, można go używać wraz z różnymi aplikacjami i usługami .NET w celu zwiększenia funkcjonalności.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/net/).

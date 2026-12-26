@@ -160,16 +160,21 @@ Agora você tem o conhecimento necessário para criar slides de apresentação p
 O que vem a seguir? Tente expandir essa funcionalidade adicionando layouts de slides mais complexos ou integrando a entrada do usuário para a criação de conteúdo dinâmico.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos de apresentação grandes de forma eficiente?**
-   - Use técnicas de gerenciamento de memória, como descarte de objetos, para otimizar o desempenho.
-2. **Posso personalizar ainda mais a aparência dos meus slides?**
-   - Sim, explore opções adicionais de formatação na documentação do Aspose.Slides.
-3. **É possível exportar apresentações para outros formatos?**
-   - Com certeza! Confira [Opções de exportação do Aspose.Slides](https://reference.aspose.com/slides/net/).
-4. **Onde posso encontrar mais exemplos e tutoriais?**
-   - Visite a documentação do Aspose em [Documentação](https://reference.aspose.com/slides/net/).
-5. **E se eu encontrar um erro ao salvar uma apresentação?**
-   - Certifique-se de que seu diretório de documentos esteja configurado corretamente e seja gravável.
+
+**Como lidar com arquivos de apresentação grandes de forma eficiente?**  
+Use técnicas de gerenciamento de memória, como descarte de objetos, para otimizar o desempenho.
+
+**Posso personalizar ainda mais a aparência dos meus slides?**  
+Sim, explore opções adicionais de formatação na documentação do Aspose.Slides.
+
+**É possível exportar apresentações para outros formatos?**  
+Com certeza! Confira [Opções de exportação do Aspose.Slides](https://reference.aspose.com/slides/net/).
+
+**Onde posso encontrar mais exemplos e tutoriais?**  
+Visite a documentação do Aspose em [Documentação](https://reference.aspose.com/slides/net/).
+
+**E se eu encontrar um erro ao salvar uma apresentação?**  
+Certifique-se de que seu diretório de documentos esteja configurado corretamente e seja gravável.
 
 ## Recursos
 - **[Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)**

@@ -117,16 +117,21 @@ Du har nu en gedigen förståelse för hur man delar upp text i kolumner med Asp
 Redo att implementera den här lösningen? Testa den och se vilken skillnad det gör i ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer.
-2. **Hur hanterar jag stora filer effektivt?**
-   - Bearbeta bilder stegvis och använd batchoperationer där det är möjligt.
-3. **Kan jag anpassa kolumnbredder när jag delar text?**
-   - För närvarande ligger fokus på innehållsdistribution; manuella justeringar kan bli nödvändiga efter uppdelningen.
-4. **Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**
-   - Ja, den stöder ett brett utbud av format och versioner.
-5. **Var kan jag hitta fler resurser för Aspose.Slides?**
-   - Kontrollera [officiell dokumentation](https://reference.aspose.com/slides/python-net/) och supportforum.
+
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer.
+
+**Hur hanterar jag stora filer effektivt?**  
+Bearbeta bilder stegvis och använd batchoperationer där det är möjligt.
+
+**Kan jag anpassa kolumnbredder när jag delar text?**  
+För närvarande ligger fokus på innehållsdistribution; manuella justeringar kan bli nödvändiga efter uppdelningen.
+
+**Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**  
+Ja, den stöder ett brett utbud av format och versioner.
+
+**Var kan jag hitta fler resurser för Aspose.Slides?**  
+Kontrollera [officiell dokumentation](https://reference.aspose.com/slides/python-net/) och supportforum.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

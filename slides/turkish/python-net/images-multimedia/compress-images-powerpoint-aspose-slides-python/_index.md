@@ -99,16 +99,22 @@ Bu kılavuzu izleyerek, Aspose.Slides for Python kullanarak PowerPoint sunumlar�
 Sunum dosyalarınızı daha da geliştirmek için Aspose.Slides'ın daha fazla özelliğini keşfedin. Farklı görüntü formatlarını denemeyi veya birden fazla slayt için sıkıştırma sürecini otomatikleştirmeyi düşünün.
 **Deneyin**:Bu çözümü uygulayarak sunumlarınızdaki görselleri sıkıştırmaya bugün başlayın!
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarıyla programlı olarak çalışmak için bir kütüphane.
-2. **Bir sunumdaki tüm görselleri aynı anda sıkıştırabilir miyim?**
-   - Evet, sıkıştırmayı uygulamak için tüm slaytları ve resim karelerini yineleyin.
-3. **Bir görüntüyü sıkıştırmak kalitesini önemli ölçüde etkiler mi?**
-   - Kalitede bir miktar azalma olabilir; boyut ve netliği dengeleyen bir DPI seçin.
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz denemeyle başlayabilirsiniz, ancak tüm özellikleri kullanabilmek için lisans satın almanız gerekir.
-5. **Birden fazla sunumu aynı anda nasıl yönetebilirim?**
-   - Toplu işlem için PowerPoint dosyalarınızı içeren dizinler arasında döngü oluşturan betikler yazın.
+
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarıyla programlı olarak çalışmak için bir kütüphane.
+
+**Bir sunumdaki tüm görselleri aynı anda sıkıştırabilir miyim?**  
+Evet, sıkıştırmayı uygulamak için tüm slaytları ve resim karelerini yineleyin.
+
+**Bir görüntüyü sıkıştırmak kalitesini önemli ölçüde etkiler mi?**  
+Kalitede bir miktar azalma olabilir; boyut ve netliği dengeleyen bir DPI seçin.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz denemeyle başlayabilirsiniz, ancak tüm özellikleri kullanabilmek için lisans satın almanız gerekir.
+
+**Birden fazla sunumu aynı anda nasıl yönetebilirim?**  
+Toplu işlem için PowerPoint dosyalarınızı içeren dizinler arasında döngü oluşturan betikler yazın.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)

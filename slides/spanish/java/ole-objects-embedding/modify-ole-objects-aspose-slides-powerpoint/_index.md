@@ -163,11 +163,15 @@ A lo largo de este tutorial, hemos explorado cómo Aspose.Slides para Java te pe
 Como siguiente paso, considere experimentar con diferentes tipos de objetos incrustados o integrar estas técnicas en aplicaciones más amplias. Si tiene alguna pregunta, no dude en consultar los foros de la comunidad de Aspose o los recursos adicionales que se listan a continuación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo varios objetos OLE en una diapositiva?**
-   - Recorrer todas las formas y procesar cada una `OleObjectFrame` por separado.
-2. **¿Puedo modificar archivos que no sean de Excel dentro de PowerPoint?**
-   - Sí, Aspose admite varios tipos de archivos; asegúrese de utilizar los métodos de manejo correctos para su formato específico.
-3. **¿Qué pasa si mi presentación no se abre después de modificarla?**
-   - Verifique que todos los flujos se cierren correctamente y que los datos se escriban correctamente en el objeto OLE.
-4. **¿Existen limitaciones en el tamaño de los archivos que puedo modificar utilizando este método?**
-   - Si bien no existe un límite estricto, asegúrese de que su sistema tenga suficiente memoria para operaciones con archivos grandes.
+
+**¿Cómo manejo varios objetos OLE en una diapositiva?**  
+Recorrer todas las formas y procesar cada una `OleObjectFrame` por separado.
+
+**¿Puedo modificar archivos que no sean de Excel dentro de PowerPoint?**  
+Sí, Aspose admite varios tipos de archivos; asegúrese de utilizar los métodos de manejo correctos para su formato específico.
+
+**¿Qué pasa si mi presentación no se abre después de modificarla?**  
+Verifique que todos los flujos se cierren correctamente y que los datos se escriban correctamente en el objeto OLE.
+
+**¿Existen limitaciones en el tamaño de los archivos que puedo modificar utilizando este método?**  
+Si bien no existe un límite estricto, asegúrese de que su sistema tenga suficiente memoria para operaciones con archivos grandes.

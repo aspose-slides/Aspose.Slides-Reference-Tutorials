@@ -141,16 +141,20 @@ Siap untuk mulai mengamankan file PowerPoint Anda? Terapkan solusinya hari ini!
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat mengunduh versi uji coba dari [Halaman rilis Aspose](https://releases.aspose.com/slides/net/).
-2. **Format file apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai format PowerPoint termasuk PPT dan PPTX.
-3. **Bagaimana cara menghapus proteksi penulisan?**
-   - Gunakan `SetWriteProtection` metode dengan string kosong atau kata sandi berbeda untuk mengubah akses.
-4. **Apakah ada batasan jumlah slide?**
-   - Aspose.Slides mendukung presentasi dengan jumlah slide yang besar, meskipun kinerjanya dapat bervariasi berdasarkan sumber daya.
-5. **Dapatkah saya mengintegrasikan Aspose.Slides ke dalam aplikasi .NET yang ada?**
-   - Tentu saja! Ia terintegrasi dengan lancar dengan aplikasi .NET apa pun.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat mengunduh versi uji coba dari [Halaman rilis Aspose](https://releases.aspose.com/slides/net/).
+
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format PowerPoint termasuk PPT dan PPTX.
+
+**Bagaimana cara menghapus proteksi penulisan?**  
+Gunakan `SetWriteProtection` metode dengan string kosong atau kata sandi berbeda untuk mengubah akses.
+
+**Apakah ada batasan jumlah slide?**  
+Aspose.Slides mendukung presentasi dengan jumlah slide yang besar, meskipun kinerjanya dapat bervariasi berdasarkan sumber daya.
+
+**Dapatkah saya mengintegrasikan Aspose.Slides ke dalam aplikasi .NET yang ada?**  
+Tentu saja! Ia terintegrasi dengan lancar dengan aplikasi .NET apa pun.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

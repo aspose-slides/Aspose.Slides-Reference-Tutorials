@@ -161,20 +161,20 @@ Pronto para experimentar? Experimente incorporar vídeos no PowerPoint!
 
 ## Seção de perguntas frequentes
 
-1. **Posso incorporar vários vídeos em um slide?**
-   - Sim, você pode adicionar vários quadros de vídeo repetindo o processo para cada arquivo de vídeo.
+**Posso incorporar vários vídeos em um slide?**  
+Sim, você pode adicionar vários quadros de vídeo repetindo o processo para cada arquivo de vídeo.
 
-2. **Quais formatos são suportados para arquivos de vídeo?**
-   - O Aspose.Slides suporta vários formatos comuns, como MP4 e WMV.
+**Quais formatos são suportados para arquivos de vídeo?**  
+O Aspose.Slides suporta vários formatos comuns, como MP4 e WMV.
 
-3. **Como soluciono problemas de reprodução no PowerPoint?**
-   - Verifique se o formato de vídeo é compatível, garanta as configurações de quadro corretas e verifique os caminhos dos arquivos.
+**Como soluciono problemas de reprodução no PowerPoint?**  
+Verifique se o formato de vídeo é compatível, garanta as configurações de quadro corretas e verifique os caminhos dos arquivos.
 
-4. **É possível incorporar vídeos de uma fonte online?**
-   - Atualmente, o Aspose.Slides suporta a incorporação de vídeos armazenados localmente no seu dispositivo.
+**É possível incorporar vídeos de uma fonte online?**  
+Atualmente, o Aspose.Slides suporta a incorporação de vídeos armazenados localmente no seu dispositivo.
 
-5. **Posso modificar apresentações existentes para adicionar vídeos?**
-   - Sim, você pode abrir qualquer apresentação existente e usar o mesmo método para incorporar novos quadros de vídeo.
+**Posso modificar apresentações existentes para adicionar vídeos?**  
+Sim, você pode abrir qualquer apresentação existente e usar o mesmo método para incorporar novos quadros de vídeo.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -116,20 +116,20 @@ Aspose.Slides'ın kapsamlı belgelerini inceleyerek ve slayt geçişleri veya an
 
 ## SSS Bölümü
 
-1. **Web'deki SVG dosyalarını kullanabilir miyim?**
-   - Evet, dosya URL'sine erişiminiz ve uygun izinleriniz olduğu sürece.
+**Web'deki SVG dosyalarını kullanabilir miyim?**  
+Evet, dosya URL'sine erişiminiz ve uygun izinleriniz olduğu sürece.
 
-2. **Ya SVG'm düzgün görüntülenmezse?**
-   - Desteklenmeyen SVG öğelerini veya PowerPoint formatlarıyla uyumsuz nitelikleri kontrol edin.
+**Ya SVG'm düzgün görüntülenmezse?**  
+Desteklenmeyen SVG öğelerini veya PowerPoint formatlarıyla uyumsuz nitelikleri kontrol edin.
 
-3. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak tüm özellikleri kullanabilmek için lisans satın almanız gerekiyor.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak tüm özellikleri kullanabilmek için lisans satın almanız gerekiyor.
 
-4. **Birden fazla SVG'yi toplu olarak slaytlara işleyebilir miyim?**
-   - Evet, kodu birden fazla SVG dosyası arasında geçiş yapacak ve bunları farklı slaytlara ekleyecek şekilde değiştirin.
+**Birden fazla SVG'yi toplu olarak slaytlara işleyebilir miyim?**  
+Evet, kodu birden fazla SVG dosyası arasında geçiş yapacak ve bunları farklı slaytlara ekleyecek şekilde değiştirin.
 
-5. **Çok sayıda görselin bulunduğu büyük sunumları nasıl yönetebilirim?**
-   - Kaynaklarınızı hızlı bir şekilde elden çıkararak SVG dosyalarınızı optimize edin ve bellek kullanımını etkili bir şekilde yönetin.
+**Çok sayıda görselin bulunduğu büyük sunumları nasıl yönetebilirim?**  
+Kaynaklarınızı hızlı bir şekilde elden çıkararak SVG dosyalarınızı optimize edin ve bellek kullanımını etkili bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

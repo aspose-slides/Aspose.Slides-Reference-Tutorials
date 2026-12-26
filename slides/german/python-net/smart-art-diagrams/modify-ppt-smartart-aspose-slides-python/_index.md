@@ -135,16 +135,20 @@ Nächste Schritte:
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Präsentationen mit Python.
-2. **Wie aktualisiere ich mehrere SmartArt-Knoten gleichzeitig?**
-   - Iterieren über `all_nodes` und wenden Sie Änderungen innerhalb einer Schleifenstruktur an.
-3. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Sie können mit einer kostenlosen Testversion beginnen und später je nach Bedarf eine temporäre oder Volllizenz erwerben.
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides für Python?**
-   - Erfordert Python 3.6+ und kompatible Betriebssysteme (Windows, macOS, Linux).
-5. **Wie gehe ich mit Fehlern beim Zugriff auf nicht vorhandene SmartArt-Knoten um?**
-   - Implementieren Sie eine Ausnahmebehandlung zur Verwaltung `IndexError` oder ähnliche Ausnahmen.
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Präsentationen mit Python.
+
+**Wie aktualisiere ich mehrere SmartArt-Knoten gleichzeitig?**  
+Iterieren über `all_nodes` und wenden Sie Änderungen innerhalb einer Schleifenstruktur an.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Sie können mit einer kostenlosen Testversion beginnen und später je nach Bedarf eine temporäre oder Volllizenz erwerben.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides für Python?**  
+Erfordert Python 3.6+ und kompatible Betriebssysteme (Windows, macOS, Linux).
+
+**Wie gehe ich mit Fehlern beim Zugriff auf nicht vorhandene SmartArt-Knoten um?**  
+Implementieren Sie eine Ausnahmebehandlung zur Verwaltung `IndexError` oder ähnliche Ausnahmen.
 
 ## Ressourcen
 

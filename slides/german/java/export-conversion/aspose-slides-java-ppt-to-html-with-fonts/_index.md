@@ -161,16 +161,21 @@ Sie haben gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Jav
 Bereit, es auszuprobieren? Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Welche Vorteile bietet die Verwendung von Aspose.Slides für Java?**
-   - Es bietet High-Fidelity-Konvertierungen und umfangreiche Anpassungsoptionen.
-2. **Kann ich Präsentationen mit eingebetteten Multimedia-Inhalten in HTML konvertieren?**
-   - Ja, aber stellen Sie sicher, dass Ihre Ausgabeumgebung die Medientypen unterstützt.
-3. **Ist es möglich, bestimmte Folien bei der Konvertierung auszuschließen?**
-   - Aspose.Slides ermöglicht die Steuerung auf Folienebene; Sie können programmgesteuert auswählen, welche Folien ein- oder ausgeschlossen werden sollen.
-4. **Wie gehe ich mit der Lizenzierung für ein kommerzielles Projekt um?**
-   - Erwerben Sie eine Lizenz über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
-5. **Was ist, wenn die Schriftarten in der HTML-Ausgabe nicht richtig angezeigt werden?**
-   - Überprüfen Sie Ihre Schriftartenausschlussliste und stellen Sie sicher, dass die erforderlichen Schriftarten auf Ihrem System installiert sind.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Slides für Java?**  
+Es bietet High-Fidelity-Konvertierungen und umfangreiche Anpassungsoptionen.
+
+**Kann ich Präsentationen mit eingebetteten Multimedia-Inhalten in HTML konvertieren?**  
+Ja, aber stellen Sie sicher, dass Ihre Ausgabeumgebung die Medientypen unterstützt.
+
+**Ist es möglich, bestimmte Folien bei der Konvertierung auszuschließen?**  
+Aspose.Slides ermöglicht die Steuerung auf Folienebene; Sie können programmgesteuert auswählen, welche Folien ein- oder ausgeschlossen werden sollen.
+
+**Wie gehe ich mit der Lizenzierung für ein kommerzielles Projekt um?**  
+Erwerben Sie eine Lizenz über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
+
+**Was ist, wenn die Schriftarten in der HTML-Ausgabe nicht richtig angezeigt werden?**  
+Überprüfen Sie Ihre Schriftartenausschlussliste und stellen Sie sicher, dass die erforderlichen Schriftarten auf Ihrem System installiert sind.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Slides Java-Dokumentation](https://reference.aspose.com/slides/java/).

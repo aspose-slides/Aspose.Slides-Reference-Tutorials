@@ -123,16 +123,21 @@ Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Slides như 
 **Kêu gọi hành động**: Hãy thử nghiệm bằng cách chuyển đổi bài thuyết trình của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi tệp PPT mà không cần ghi chú không?**
-   - Vâng, chỉ cần bỏ qua `NotesCommentsLayoutingOptions` cấu hình.
-2. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử thường bao gồm hình mờ và hạn chế kích thước hoặc số lượng tệp.
-3. **Làm thế nào để tôi có thể cải thiện tốc độ chuyển đổi?**
-   - Xử lý ít slide cùng lúc và tối ưu hóa tài nguyên của máy trong khi thực hiện.
-4. **Aspose.Slides có tương thích với các thư viện Python khác để xử lý bài thuyết trình không?**
-   - Có, nó hoạt động tốt khi dùng cùng các thư viện như Pillow để chỉnh sửa hình ảnh.
-5. **Tôi phải làm gì nếu kích thước tệp TIFF quá lớn?**
-   - Hãy cân nhắc việc nén hình ảnh hoặc giảm độ phân giải của slide trước khi chuyển đổi.
+
+**Tôi có thể chuyển đổi tệp PPT mà không cần ghi chú không?**  
+Vâng, chỉ cần bỏ qua `NotesCommentsLayoutingOptions` cấu hình.
+
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử thường bao gồm hình mờ và hạn chế kích thước hoặc số lượng tệp.
+
+**Làm thế nào để tôi có thể cải thiện tốc độ chuyển đổi?**  
+Xử lý ít slide cùng lúc và tối ưu hóa tài nguyên của máy trong khi thực hiện.
+
+**Aspose.Slides có tương thích với các thư viện Python khác để xử lý bài thuyết trình không?**  
+Có, nó hoạt động tốt khi dùng cùng các thư viện như Pillow để chỉnh sửa hình ảnh.
+
+**Tôi phải làm gì nếu kích thước tệp TIFF quá lớn?**  
+Hãy cân nhắc việc nén hình ảnh hoặc giảm độ phân giải của slide trước khi chuyển đổi.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

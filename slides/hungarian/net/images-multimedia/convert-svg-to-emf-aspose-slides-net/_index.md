@@ -150,16 +150,20 @@ Most már megtanultad, hogyan konvertálhatsz SVG fájlokat EMF formátumba az A
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzió érhető el. Bővített funkciók és kereskedelmi felhasználás esetén érdemes licencet vásárolni.
-2. **Hogyan kezelhetem hatékonyan a nagy SVG fájlokat?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes lehet darabokban feldolgozni, vagy folyamatos feldolgozást végezni.
-3. **Az Aspose.Slides milyen az EMF-en kívüli formátumokba tudja SVG-ket konvertálni?**
-   - Az Aspose.Slides különféle kép- és dokumentumformátumokat támogat, beleértve a PNG, JPEG, PDF és PowerPoint diákat.
-4. **Szükségem van speciális fejlesztői környezetre az Aspose.Slides-hez?**
-   - Egy .NET-kompatibilis IDE, például a Visual Studio szükséges, de a függvénykönyvtár számos .NET verzión működik.
-5. **Mi a legjobb módja a licencek kezelésének éles környezetben?**
-   - Biztonságosan tárolja a licencfájljait, és alkalmazza azokat az alkalmazás indításakor az Aspose dokumentációjának megfelelően.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzió érhető el. Bővített funkciók és kereskedelmi felhasználás esetén érdemes licencet vásárolni.
+
+**Hogyan kezelhetem hatékonyan a nagy SVG fájlokat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet darabokban feldolgozni, vagy folyamatos feldolgozást végezni.
+
+**Az Aspose.Slides milyen az EMF-en kívüli formátumokba tudja SVG-ket konvertálni?**  
+Az Aspose.Slides különféle kép- és dokumentumformátumokat támogat, beleértve a PNG, JPEG, PDF és PowerPoint diákat.
+
+**Szükségem van speciális fejlesztői környezetre az Aspose.Slides-hez?**  
+Egy .NET-kompatibilis IDE, például a Visual Studio szükséges, de a függvénykönyvtár számos .NET verzión működik.
+
+**Mi a legjobb módja a licencek kezelésének éles környezetben?**  
+Biztonságosan tárolja a licencfájljait, és alkalmazza azokat az alkalmazás indításakor az Aspose dokumentációjának megfelelően.
 
 ## Erőforrás
 

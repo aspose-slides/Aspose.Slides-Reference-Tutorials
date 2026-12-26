@@ -196,20 +196,20 @@ PowerPoint에서 지도 차트를 활용하여 큰 이점을 얻을 수 있는 �
 
 ## FAQ 섹션
 
-1. **Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
+**Aspose.Slides를 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
 
-2. **Aspose.Slides를 사용하여 다른 차트 유형을 사용자 정의할 수 있나요?**
-   - 네, Aspose.Slides는 다양한 차트 유형을 지원합니다.
+**Aspose.Slides를 사용하여 다른 차트 유형을 사용자 정의할 수 있나요?**  
+네, Aspose.Slides는 다양한 차트 유형을 지원합니다.
 
-3. **프로덕션 환경에서 Aspose.Slides를 사용하는 가장 좋은 방법은 무엇입니까?**
-   - 항상 효율적으로 리소스를 관리하고 최신 버전으로 업데이트하세요.
+**프로덕션 환경에서 Aspose.Slides를 사용하는 가장 좋은 방법은 무엇입니까?**  
+항상 효율적으로 리소스를 관리하고 최신 버전으로 업데이트하세요.
 
-4. **Aspose.Slides를 사용하면서 문제가 발생하면 어떻게 지원을 받을 수 있나요?**
-   - Aspose 포럼을 방문하거나 지원팀에 직접 문의하세요.
+**Aspose.Slides를 사용하면서 문제가 발생하면 어떻게 지원을 받을 수 있나요?**  
+Aspose 포럼을 방문하거나 지원팀에 직접 문의하세요.
 
-5. **Python 스크립트를 사용하여 PowerPoint 프레젠테이션 생성을 자동화하는 방법이 있나요?**
-   - 물론입니다. Aspose.Slides는 자동화와 워크플로 통합을 위해 설계되었습니다.
+**Python 스크립트를 사용하여 PowerPoint 프레젠테이션 생성을 자동화하는 방법이 있나요?**  
+물론입니다. Aspose.Slides는 자동화와 워크플로 통합을 위해 설계되었습니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

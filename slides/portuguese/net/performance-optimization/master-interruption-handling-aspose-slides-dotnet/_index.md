@@ -151,20 +151,20 @@ Pronto para implementar esta solução? Experimente hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **O que é um InterruptionToken no Aspose.Slides?**
-   - Um `InterruptionToken` permite que você controle o fluxo de execução de tarefas de longa duração, fornecendo uma maneira de pausá-las ou interrompê-las com elegância.
+**O que é um InterruptionToken no Aspose.Slides?**  
+Um `InterruptionToken` permite que você controle o fluxo de execução de tarefas de longa duração, fornecendo uma maneira de pausá-las ou interrompê-las com elegância.
 
-2. **Como lidar com exceções durante a interrupção?**
-   - Implemente blocos try-catch na lógica da sua tarefa para gerenciar possíveis interrupções sem problemas e liberar recursos conforme necessário.
+**Como lidar com exceções durante a interrupção?**  
+Implemente blocos try-catch na lógica da sua tarefa para gerenciar possíveis interrupções sem problemas e liberar recursos conforme necessário.
 
-3. **Os InterruptionTokens podem ser reutilizados em diferentes tarefas?**
-   - Sim, os tokens podem ser reutilizados, mas certifique-se de que eles sejam redefinidos corretamente para cada nova instância de tarefa.
+**Os InterruptionTokens podem ser reutilizados em diferentes tarefas?**  
+Sim, os tokens podem ser reutilizados, mas certifique-se de que eles sejam redefinidos corretamente para cada nova instância de tarefa.
 
-4. **Quais são as limitações do uso de InterruptionTokens com Aspose.Slides?**
-   - Embora altamente eficazes, os tokens de interrupção funcionam principalmente em ambientes .NET e podem exigir tratamento adicional em aplicativos multithread.
+**Quais são as limitações do uso de InterruptionTokens com Aspose.Slides?**  
+Embora altamente eficazes, os tokens de interrupção funcionam principalmente em ambientes .NET e podem exigir tratamento adicional em aplicativos multithread.
 
-5. **Como a interrupção melhora o desempenho do aplicativo?**
-   - Ao permitir que tarefas sejam pausadas ou interrompidas conforme necessário, as interrupções podem liberar recursos para outras operações, melhorando assim a capacidade de resposta geral do aplicativo.
+**Como a interrupção melhora o desempenho do aplicativo?**  
+Ao permitir que tarefas sejam pausadas ou interrompidas conforme necessário, as interrupções podem liberar recursos para outras operações, melhorando assim a capacidade de resposta geral do aplicativo.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

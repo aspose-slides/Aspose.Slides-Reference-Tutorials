@@ -151,25 +151,20 @@ In deze tutorial heb je geleerd hoe je Aspose.Slides voor Java kunt gebruiken om
 
 ## FAQ-sectie
 
-1. **Hoe verander ik de standaardteksttaal voor een specifiek gedeelte?**
+**Hoe verander ik de standaardteksttaal voor een specifiek gedeelte?**  
+U kunt de standaardtaalinstelling voor afzonderlijke gedeelten overschrijven met `setLanguageId()` op een `PortionFormat`.
 
-   U kunt de standaardtaalinstelling voor afzonderlijke gedeelten overschrijven met `setLanguageId()` op een `PortionFormat`.
+**Kan ik meerdere talen in één presentatie instellen?**  
+Ja, u kunt indien nodig verschillende taal-ID's opgeven voor verschillende tekstgedeelten.
 
-2. **Kan ik meerdere talen in één presentatie instellen?**
+**Wat gebeurt er als er geen standaardteksttaal is ingesteld?**  
+Als u dit niet opgeeft, kan de bibliotheek uitgaan van de standaard landinstellingen van het systeem of de taal ongespecificeerd laten.
 
-   Ja, u kunt indien nodig verschillende taal-ID's opgeven voor verschillende tekstgedeelten.
+**Zit er een limiet aan het aantal dia's dat ik met Aspose.Slides Java kan maken?**  
+De grootste beperking is het geheugen en de verwerkingskracht van uw systeem; Aspose.Slides zelf kent geen strikte limieten.
 
-3. **Wat gebeurt er als er geen standaardteksttaal is ingesteld?**
-
-   Als u dit niet opgeeft, kan de bibliotheek uitgaan van de standaard landinstellingen van het systeem of de taal ongespecificeerd laten.
-
-4. **Zit er een limiet aan het aantal dia's dat ik met Aspose.Slides Java kan maken?**
-
-   De grootste beperking is het geheugen en de verwerkingskracht van uw systeem; Aspose.Slides zelf kent geen strikte limieten.
-
-5. **Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**
-
-   Gebruik een tijdelijke licentie voor uitgebreid testen zonder evaluatiebeperkingen of probeer de gratis proefversie om uzelf vertrouwd te maken met de functies van de API.
+**Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**  
+Gebruik een tijdelijke licentie voor uitgebreid testen zonder evaluatiebeperkingen of probeer de gratis proefversie om uzelf vertrouwd te maken met de functies van de API.
 
 ## Bronnen
 

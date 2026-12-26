@@ -189,16 +189,20 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo actualizo la URL de un hipervínculo después de haberlo configurado?**
-   - Acceda nuevamente a la porción y modifique la `HyperlinkClick` propiedad.
-2. **¿Puedo agregar hipervínculos a elementos que no sean texto en Aspose.Slides?**
-   - Actualmente, los hipervínculos se admiten principalmente en marcos de texto.
-3. **¿Qué sucede si intento eliminar una diapositiva que no existe?**
-   - La operación se ignora sin errores; asegúrese de que las comprobaciones de índice sean precisas.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice las funciones de gestión de memoria de Aspose.Slides, como la transmisión.
-5. **¿Existe un límite en la cantidad de diapositivas o hipervínculos en una presentación?**
-   - Generalmente no existen límites estrictos, pero el rendimiento puede degradarse con presentaciones excesivamente grandes.
+**¿Cómo actualizo la URL de un hipervínculo después de haberlo configurado?**  
+Acceda nuevamente a la porción y modifique la `HyperlinkClick` propiedad.
+
+**¿Puedo agregar hipervínculos a elementos que no sean texto en Aspose.Slides?**  
+Actualmente, los hipervínculos se admiten principalmente en marcos de texto.
+
+**¿Qué sucede si intento eliminar una diapositiva que no existe?**  
+La operación se ignora sin errores; asegúrese de que las comprobaciones de índice sean precisas.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice las funciones de gestión de memoria de Aspose.Slides, como la transmisión.
+
+**¿Existe un límite en la cantidad de diapositivas o hipervínculos en una presentación?**  
+Generalmente no existen límites estrictos, pero el rendimiento puede degradarse con presentaciones excesivamente grandes.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

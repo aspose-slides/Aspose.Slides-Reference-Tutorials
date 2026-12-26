@@ -189,16 +189,20 @@ Non esitate ad applicare queste tecniche nei vostri progetti e vedrete come migl
 
 ## Sezione FAQ
 
-1. **Come posso aggiornare l'URL di un collegamento ipertestuale dopo averlo impostato?**
-   - Accedere nuovamente alla porzione e modificarla `HyperlinkClick` proprietà.
-2. **Posso aggiungere collegamenti ipertestuali a elementi non testuali in Aspose.Slides?**
-   - Attualmente, i collegamenti ipertestuali sono supportati principalmente per le cornici di testo.
-3. **Cosa succede se provo a rimuovere una diapositiva che non esiste?**
-   - L'operazione viene ignorata senza errori; assicurarsi che i controlli degli indici siano accurati.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Utilizzare le funzionalità di gestione della memoria di Aspose.Slides, come lo streaming.
-5. **Esiste un limite al numero di diapositive o collegamenti ipertestuali in una presentazione?**
-   - In genere non esistono limiti rigorosi, ma le prestazioni potrebbero peggiorare con presentazioni eccessivamente grandi.
+**Come posso aggiornare l'URL di un collegamento ipertestuale dopo averlo impostato?**  
+Accedere nuovamente alla porzione e modificarla `HyperlinkClick` proprietà.
+
+**Posso aggiungere collegamenti ipertestuali a elementi non testuali in Aspose.Slides?**  
+Attualmente, i collegamenti ipertestuali sono supportati principalmente per le cornici di testo.
+
+**Cosa succede se provo a rimuovere una diapositiva che non esiste?**  
+L'operazione viene ignorata senza errori; assicurarsi che i controlli degli indici siano accurati.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Utilizzare le funzionalità di gestione della memoria di Aspose.Slides, come lo streaming.
+
+**Esiste un limite al numero di diapositive o collegamenti ipertestuali in una presentazione?**  
+In genere non esistono limiti rigorosi, ma le prestazioni potrebbero peggiorare con presentazioni eccessivamente grandi.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ In dieser Anleitung erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.
 Versuchen Sie, diese Konvertierungen in Ihren Projekten zu implementieren, oder erkunden Sie erweiterte Funktionen in der Aspose.Slides-Bibliothek.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Konvertieren von PowerPoint-Präsentationen mit Java.
-2. **Kann ich Schriftarten während der Konvertierung dynamisch ändern?**
-   - Ja, indem Sie verschiedene Standardschriftarten festlegen, wie im Lernprogramm gezeigt.
-3. **Ist Aspose.Slides mit allen Java-Versionen kompatibel?**
-   - Es unterstützt mehrere JDK-Versionen, aber Version 25.4 erfordert mindestens JDK 16.
-4. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Erwägen Sie die Optimierung Ihrer Java-Umgebung und die Nutzung der Speicherverwaltungsfunktionen von Aspose.Slides.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Konvertieren von PowerPoint-Präsentationen mit Java.
+
+**Kann ich Schriftarten während der Konvertierung dynamisch ändern?**  
+Ja, indem Sie verschiedene Standardschriftarten festlegen, wie im Lernprogramm gezeigt.
+
+**Ist Aspose.Slides mit allen Java-Versionen kompatibel?**  
+Es unterstützt mehrere JDK-Versionen, aber Version 25.4 erfordert mindestens JDK 16.
+
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie die Optimierung Ihrer Java-Umgebung und die Nutzung der Speicherverwaltungsfunktionen von Aspose.Slides.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie den offiziellen Leitfaden unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).

@@ -154,20 +154,21 @@ Bu kılavuzu takip ederek, PPTX dosyalarını Aspose.Slides for Java kullanarak 
 Kendiniz denemeye hazır mısınız? Öncelikle kütüphaneyi indirip projenizi yukarıda belirtildiği gibi kurun!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides ne için kullanılır?**
-   - Aspose.Slides for Java, geliştiricilerin Microsoft Office'e ihtiyaç duymadan Java uygulamalarında PowerPoint sunumları oluşturmalarına, değiştirmelerine, dönüştürmelerine ve düzenlemelerine olanak tanır.
 
-2. **Dönüştürme sırasında JPEG kalitesini nasıl özelleştirebilirim?**
-   - Kullanmak `pdfOptions.setJpegQuality((byte) desiredQuality);` Neresi `desiredQuality` Tercih ettiğiniz kalite seviyesini (0-100) temsil eden bir bayt değeridir.
+**Java için Aspose.Slides ne için kullanılır?**  
+Aspose.Slides for Java, geliştiricilerin Microsoft Office'e ihtiyaç duymadan Java uygulamalarında PowerPoint sunumları oluşturmalarına, değiştirmelerine, dönüştürmelerine ve düzenlemelerine olanak tanır.
 
-3. **Aspose.Slides for Java'yı kullanarak diğer formatları PDF'ye dönüştürebilir miyim?**
-   - Aspose.Slides öncelikli olarak PowerPoint dosyalarına odaklansa da ODP ve PPSX gibi diğer sunum formatlarından PDF'ye dönüştürmeyi de destekler.
+**Dönüştürme sırasında JPEG kalitesini nasıl özelleştirebilirim?**  
+Kullanmak `pdfOptions.setJpegQuality((byte) desiredQuality);` Neresi `desiredQuality` Tercih ettiğiniz kalite seviyesini (0-100) temsil eden bir bayt değeridir.
 
-4. **Çıktı PDF'i için belirli uyumluluk seviyeleri belirlemenin bir yolu var mı?**
-   - Evet, kullan `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Neresi `PDF_VERSION` Mevcut PdfCompliance sabitlerinden biridir.
+**Aspose.Slides for Java'yı kullanarak diğer formatları PDF'ye dönüştürebilir miyim?**  
+Aspose.Slides öncelikli olarak PowerPoint dosyalarına odaklansa da ODP ve PPSX gibi diğer sunum formatlarından PDF'ye dönüştürmeyi de destekler.
 
-5. **Dönüştürülen PDF'imde değerlendirme filigranı varsa ne olur?**
-   - Aspose'un lisanslama dokümanlarına göre uygulamanıza geçerli bir lisans uyguladığınızdan emin olun.
+**Çıktı PDF'i için belirli uyumluluk seviyeleri belirlemenin bir yolu var mı?**  
+Evet, kullan `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Neresi `PDF_VERSION` Mevcut PdfCompliance sabitlerinden biridir.
+
+**Dönüştürülen PDF'imde değerlendirme filigranı varsa ne olur?**  
+Aspose'un lisanslama dokümanlarına göre uygulamanıza geçerli bir lisans uyguladığınızdan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

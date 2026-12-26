@@ -149,16 +149,21 @@ Bu kılavuzu takip ederek, PowerPoint görevlerini otomatikleştirmek için Aspo
 Farklı şekiller ve efektler deneyin veya sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Diğer şekillere gölge efektlerini nasıl uygularım?**
-   - Kullanın `EffectFormat` Herhangi bir şekil üzerinde dikdörtgenler için gösterilenlere benzer efektlerin uygulanmasını sağlayan özellik.
-2. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru kaynak yönetimi ve Aspose'un optimize edilmiş yöntemlerinin kullanılmasıyla.
-3. **Slayt geçişlerini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Özel animasyonlar ve geçişleri programatik olarak ayarlayabilirsiniz.
-4. **Aspose.Slides başka hangi dosya formatlarını destekliyor?**
-   - PowerPoint dosyalarının ötesinde PDF, resim ve daha fazlasını destekler.
-5. **Kurulum sorunlarını nasıl giderebilirim?**
-   - Ortamınızın tüm ön koşulları karşıladığından emin olun ve sorun giderme ipuçları için Aspose'un resmi belgelerine bakın.
+
+**Diğer şekillere gölge efektlerini nasıl uygularım?**  
+Kullanın `EffectFormat` Herhangi bir şekil üzerinde dikdörtgenler için gösterilenlere benzer efektlerin uygulanmasını sağlayan özellik.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, doğru kaynak yönetimi ve Aspose'un optimize edilmiş yöntemlerinin kullanılmasıyla.
+
+**Slayt geçişlerini otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Özel animasyonlar ve geçişleri programatik olarak ayarlayabilirsiniz.
+
+**Aspose.Slides başka hangi dosya formatlarını destekliyor?**  
+PowerPoint dosyalarının ötesinde PDF, resim ve daha fazlasını destekler.
+
+**Kurulum sorunlarını nasıl giderebilirim?**  
+Ortamınızın tüm ön koşulları karşıladığından emin olun ve sorun giderme ipuçları için Aspose'un resmi belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

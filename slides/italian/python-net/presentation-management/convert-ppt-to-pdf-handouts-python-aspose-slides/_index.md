@@ -151,20 +151,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-1. **Come faccio a convertire più presentazioni contemporaneamente?**
-   - Esegui un ciclo in una directory contenente le tue presentazioni, applicando la funzione di conversione a ciascun file.
+**Come faccio a convertire più presentazioni contemporaneamente?**  
+Esegui un ciclo in una directory contenente le tue presentazioni, applicando la funzione di conversione a ciascun file.
 
-2. **Posso personalizzare più di un semplice layout di diapositiva?**
-   - Sì, Aspose.Slides consente varie opzioni di personalizzazione, tra cui caratteri, colori e filigrane.
+**Posso personalizzare più di un semplice layout di diapositiva?**  
+Sì, Aspose.Slides consente varie opzioni di personalizzazione, tra cui caratteri, colori e filigrane.
 
-3. **Cosa succede se la mia presentazione contiene elementi multimediali?**
-   - contenuti multimediali vengono solitamente convertiti in rappresentazioni di immagini all'interno del PDF.
+**Cosa succede se la mia presentazione contiene elementi multimediali?**  
+contenuti multimediali vengono solitamente convertiti in rappresentazioni di immagini all'interno del PDF.
 
-4. **C'è un modo per visualizzare in anteprima il materiale distribuito prima di salvarlo?**
-   - Sebbene Aspose.Slides non supporti direttamente le anteprime, è possibile salvare output intermedi per la revisione.
+**C'è un modo per visualizzare in anteprima il materiale distribuito prima di salvarlo?**  
+Sebbene Aspose.Slides non supporti direttamente le anteprime, è possibile salvare output intermedi per la revisione.
 
-5. **Come gestire le presentazioni con formattazione complessa?**
-   - Testare prima il processo di conversione su piccoli campioni e regolare le impostazioni secondo necessità.
+**Come gestire le presentazioni con formattazione complessa?**  
+Testare prima il processo di conversione su piccoli campioni e regolare le impostazioni secondo necessità.
 
 ## Risorse
 

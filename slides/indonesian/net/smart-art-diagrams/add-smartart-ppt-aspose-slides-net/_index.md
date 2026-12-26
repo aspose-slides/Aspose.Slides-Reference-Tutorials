@@ -158,16 +158,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat presentasi baru, menamba
 **Langkah Berikutnya:** Bereksperimenlah dengan tata letak SmartArt yang berbeda dan jelajahi fitur tambahan pustaka Aspose.Slides untuk lebih menyempurnakan presentasi Anda.
 
 ## Bagian FAQ (H2)
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, versi uji coba tersedia. Untuk fungsionalitas penuh, pertimbangkan untuk membeli atau memperoleh lisensi sementara.
-2. **Bagaimana cara menyesuaikan warna SmartArt di Aspose.Slides?**
-   - Gunakan `ISmartArtNode` properti untuk mengatur warna dan gaya spesifik node secara terprogram.
-3. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Mendukung format terkini, memastikan kompatibilitas di berbagai versi PowerPoint.
-4. **Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka .NET lainnya?**
-   - Ya, ini terintegrasi secara mulus dengan berbagai teknologi .NET untuk fungsionalitas yang ditingkatkan.
-5. **Bagaimana cara memecahkan masalah umum dengan SmartArt di Aspose.Slides?**
-   - Periksa dokumentasi dan forum untuk mencari solusi atas masalah umum atau kesalahan yang ditemukan selama implementasi.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, versi uji coba tersedia. Untuk fungsionalitas penuh, pertimbangkan untuk membeli atau memperoleh lisensi sementara.
+
+**Bagaimana cara menyesuaikan warna SmartArt di Aspose.Slides?**  
+Gunakan `ISmartArtNode` properti untuk mengatur warna dan gaya spesifik node secara terprogram.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Mendukung format terkini, memastikan kompatibilitas di berbagai versi PowerPoint.
+
+**Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka .NET lainnya?**  
+Ya, ini terintegrasi secara mulus dengan berbagai teknologi .NET untuk fungsionalitas yang ditingkatkan.
+
+**Bagaimana cara memecahkan masalah umum dengan SmartArt di Aspose.Slides?**  
+Periksa dokumentasi dan forum untuk mencari solusi atas masalah umum atau kesalahan yang ditemukan selama implementasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/net/)

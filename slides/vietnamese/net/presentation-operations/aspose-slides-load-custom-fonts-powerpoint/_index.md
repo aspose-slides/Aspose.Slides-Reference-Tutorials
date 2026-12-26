@@ -148,16 +148,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải các b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu phông chữ của tôi không tải được thì sao?**
-   - Kiểm tra đường dẫn tệp và đảm bảo mảng byte được tải chính xác.
-2. **Tôi có thể sử dụng nó với các ứng dụng web không?**
-   - Có, nhưng hãy đảm bảo rằng các tệp phông chữ của bạn có thể truy cập được trong môi trường máy chủ.
-3. **Tôi phải xử lý vấn đề cấp phép như thế nào?**
-   - Tham khảo Aspose [tài liệu cấp phép](https://purchase.aspose.com/buy) để được hỗ trợ.
-4. **Có giới hạn số lượng phông chữ tôi có thể tải không?**
-   - Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm nếu sử dụng quá nhiều phông chữ.
-5. **Phương pháp này có thể sử dụng trong các ứng dụng .NET khác không?**
-   - Hoàn toàn có thể áp dụng được trên nhiều dự án .NET khác nhau.
+**Nếu phông chữ của tôi không tải được thì sao?**  
+Kiểm tra đường dẫn tệp và đảm bảo mảng byte được tải chính xác.
+
+**Tôi có thể sử dụng nó với các ứng dụng web không?**  
+Có, nhưng hãy đảm bảo rằng các tệp phông chữ của bạn có thể truy cập được trong môi trường máy chủ.
+
+**Tôi phải xử lý vấn đề cấp phép như thế nào?**  
+Tham khảo Aspose [tài liệu cấp phép](https://purchase.aspose.com/buy) để được hỗ trợ.
+
+**Có giới hạn số lượng phông chữ tôi có thể tải không?**  
+Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm nếu sử dụng quá nhiều phông chữ.
+
+**Phương pháp này có thể sử dụng trong các ứng dụng .NET khác không?**  
+Hoàn toàn có thể áp dụng được trên nhiều dự án .NET khác nhau.
 
 ## Tài nguyên
 

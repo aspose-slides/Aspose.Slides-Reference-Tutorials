@@ -139,16 +139,20 @@ print(str(shape_id))                      # 列印出來
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 允許以程式設計方式建立、操作和提取 PowerPoint 文件資訊的庫。
-2. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以一次從所有幻燈片中提取形狀 ID 嗎？**
-   - 是的，迭代 `presentation.slides` 存取每張投影片及其形狀。
-4. **造訪形狀時有哪些常見問題？**
-   - 確保檔案路徑正確、權限已設定且依賴項已安裝。
-5. **如何取得 Aspose.Slides 的授權？**
-   - 訪問 [本頁](https://purchase.aspose.com/buy) 購買或申請臨時許可證。
+**什麼是 Aspose.Slides for Python？**  
+允許以程式設計方式建立、操作和提取 PowerPoint 文件資訊的庫。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以一次從所有幻燈片中提取形狀 ID 嗎？**  
+是的，迭代 `presentation.slides` 存取每張投影片及其形狀。
+
+**造訪形狀時有哪些常見問題？**  
+確保檔案路徑正確、權限已設定且依賴項已安裝。
+
+**如何取得 Aspose.Slides 的授權？**  
+訪問 [本頁](https://purchase.aspose.com/buy) 購買或申請臨時許可證。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/slides/python-net/)

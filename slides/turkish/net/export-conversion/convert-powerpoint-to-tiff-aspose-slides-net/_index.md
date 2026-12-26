@@ -142,16 +142,21 @@ Sonraki adımlarınızda Aspose.Slides tarafından sağlanan çıktı çözünü
 ## SSS Bölümü
 
 İşte size yol gösterecek bazı genel sorular:
-1. **Birden fazla PPT dosyasını aynı anda nasıl dönüştürebilirim?**
-   - Bir dosya dizininde yineleme yapmak için bir döngü yapısı kullanın ve her birine dönüştürme işlemini uygulayın.
-2. **TIFF çıktı kalitesini ayarlayabilir miyim?**
-   - Evet, ek ayarları keşfedin `Export` Görüntü kalitesini ve çözünürlüğünü ince ayarlama yöntemleri.
-3. **Aspose.Slides .NET Framework'ün eski sürümleriyle uyumlu mudur?**
-   - Belirli çerçeve desteği ayrıntıları için Aspose'un web sitesindeki uyumluluk matrisini kontrol edin.
-4. **Geliştirme sırasında lisanslama sorunlarıyla karşılaşırsam ne olur?**
-   - Deneme veya geçici lisansınızın projenizde doğru bir şekilde uygulandığından emin olun ve danışın [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-5. **Gömülü multimedya içeren PPTX dosyalarını TIFF'e nasıl dönüştürebilirim?**
-   - Dönüştürme işlemi temel medya öğelerini ele alacak; tüm medyaların TIFF formatında desteklendiğinden emin olun.
+
+**Birden fazla PPT dosyasını aynı anda nasıl dönüştürebilirim?**  
+Bir dosya dizininde yineleme yapmak için bir döngü yapısı kullanın ve her birine dönüştürme işlemini uygulayın.
+
+**TIFF çıktı kalitesini ayarlayabilir miyim?**  
+Evet, ek ayarları keşfedin `Export` Görüntü kalitesini ve çözünürlüğünü ince ayarlama yöntemleri.
+
+**Aspose.Slides .NET Framework'ün eski sürümleriyle uyumlu mudur?**  
+Belirli çerçeve desteği ayrıntıları için Aspose'un web sitesindeki uyumluluk matrisini kontrol edin.
+
+**Geliştirme sırasında lisanslama sorunlarıyla karşılaşırsam ne olur?**  
+Deneme veya geçici lisansınızın projenizde doğru bir şekilde uygulandığından emin olun ve danışın [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+
+**Gömülü multimedya içeren PPTX dosyalarını TIFF'e nasıl dönüştürebilirim?**  
+Dönüştürme işlemi temel medya öğelerini ele alacak; tüm medyaların TIFF formatında desteklendiğinden emin olun.
 
 ## Kaynaklar
 

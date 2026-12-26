@@ -163,20 +163,21 @@ Az Aspose.Slides for .NET segítségével elsajátítva az alakzatok igazítás�
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Alkalmazd ezeket a megoldásokat még ma a projektjeidben!
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Telepítse NuGet segítségével `Install-Package Aspose.Slides`.
 
-2. **Szelektíven igazíthatom az alakzatokat egy csoportos alakzaton belül?**
-   - Igen, használd a `AlignShapes` metódus specifikus indexekkel.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Telepítse NuGet segítségével `Install-Package Aspose.Slides`.
 
-3. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-   - Gondoskodjon a megfelelő verziókompatibilitásról és kezelje az objektumok selejtezését a memóriaszivárgások megelőzése érdekében.
+**Szelektíven igazíthatom az alakzatokat egy csoportos alakzaton belül?**  
+Igen, használd a `AlignShapes` metódus specifikus indexekkel.
 
-4. **Hogyan szerezhetek ideiglenes licencet a teljes funkcióhozzáféréshez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+Gondoskodjon a megfelelő verziókompatibilitásról és kezelje az objektumok selejtezését a memóriaszivárgások megelőzése érdekében.
 
-5. **Hol találok további forrásokat vagy dokumentációt?**
-   - Fizetés [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcióhozzáféréshez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
+
+**Hol találok további forrásokat vagy dokumentációt?**  
+Fizetés [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és hivatkozásokat itt talál: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net)

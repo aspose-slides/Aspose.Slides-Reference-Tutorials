@@ -209,16 +209,20 @@ Aspose.Slides for Python'ı iş akışınıza entegre ederek, PowerPoint sunumla
 
 ## SSS Bölümü
 
-1. **Bunu diğer yazılımlarda oluşturulmuş sunumlarla kullanabilir miyim?**
-   - Evet, Aspose.Slides tüm önemli PowerPoint dosya formatlarını destekler.
-2. **Aynı yazara ait birden fazla yorumu nasıl idare edebilirim?**
-   - Kullanın `add_author` Farklı yazarların yorumlarını etkili bir şekilde yönetme yöntemi.
-3. **Sunumum çok büyük olursa ne olur?**
-   - Performans ve belleği verimli bir şekilde kullanmak için betiğinizi optimize etmeyi düşünün.
-4. **Bu yorumları PowerPoint dışına aktarmanın bir yolu var mı?**
-   - Aspose.Slides, yorum verilerini programlı olarak çıkarmak için diğer sistemlerle entegre edilebilir.
-5. **Bu kütüphaneyle ilgili yaygın sorunları nasıl giderebilirim?**
-   - Danışın [Aspose destek forumu](https://forum.aspose.com/c/slides/11) rehberlik ve sorun giderme ipuçları için.
+**Bunu diğer yazılımlarda oluşturulmuş sunumlarla kullanabilir miyim?**  
+Evet, Aspose.Slides tüm önemli PowerPoint dosya formatlarını destekler.
+
+**Aynı yazara ait birden fazla yorumu nasıl idare edebilirim?**  
+Kullanın `add_author` Farklı yazarların yorumlarını etkili bir şekilde yönetme yöntemi.
+
+**Sunumum çok büyük olursa ne olur?**  
+Performans ve belleği verimli bir şekilde kullanmak için betiğinizi optimize etmeyi düşünün.
+
+**Bu yorumları PowerPoint dışına aktarmanın bir yolu var mı?**  
+Aspose.Slides, yorum verilerini programlı olarak çıkarmak için diğer sistemlerle entegre edilebilir.
+
+**Bu kütüphaneyle ilgili yaygın sorunları nasıl giderebilirim?**  
+Danışın [Aspose destek forumu](https://forum.aspose.com/c/slides/11) rehberlik ve sorun giderme ipuçları için.
 
 ## Kaynaklar
 

@@ -116,16 +116,21 @@ Siguiendo esta guía, ha aprendido a definir un rango de datos en un gráfico me
 ¿Listo para empezar a implementar? ¡Prueba la solución hoy mismo y optimiza las actualizaciones de tus presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué pasa si mi gráfico no está en la primera diapositiva?**
-   - Ajuste el índice de la diapositiva en `presentation.Slides[index]` respectivamente.
-2. **¿Puedo establecer rangos para varios gráficos a la vez?**
-   - Sí, itere sobre cada objeto del gráfico y aplique `SetRange`.
-3. **¿Cómo manejo conjuntos de datos grandes en Aspose.Slides?**
-   - Divida los datos en fragmentos más pequeños u optimice su lógica de procesamiento.
-4. **¿Es posible conectar Excel directamente con Aspose.Slides?**
-   - Actualmente, debe configurar manualmente el rango como se muestra arriba.
-5. **¿Cuáles son algunos problemas comunes al configurar rangos de datos de gráficos?**
-   - Los problemas comunes incluyen sintaxis de rango incorrecta e índices de diapositivas mal identificados.
+
+**¿Qué pasa si mi gráfico no está en la primera diapositiva?**  
+Ajuste el índice de la diapositiva en `presentation.Slides[index]` respectivamente.
+
+**¿Puedo establecer rangos para varios gráficos a la vez?**  
+Sí, itere sobre cada objeto del gráfico y aplique `SetRange`.
+
+**¿Cómo manejo conjuntos de datos grandes en Aspose.Slides?**  
+Divida los datos en fragmentos más pequeños u optimice su lógica de procesamiento.
+
+**¿Es posible conectar Excel directamente con Aspose.Slides?**  
+Actualmente, debe configurar manualmente el rango como se muestra arriba.
+
+**¿Cuáles son algunos problemas comunes al configurar rangos de datos de gráficos?**  
+Los problemas comunes incluyen sintaxis de rango incorrecta e índices de diapositivas mal identificados.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

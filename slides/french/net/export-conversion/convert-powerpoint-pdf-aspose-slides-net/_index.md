@@ -152,16 +152,21 @@ En suivant ce guide, vous maîtriserez désormais la conversion de fichiers Powe
 Prêt à améliorer votre processus de conversion de documents ? Essayez d'appliquer ces techniques à votre prochain projet !
 
 ## Section FAQ
-1. **Quel est le meilleur paramètre de qualité JPEG pour les PDF ?**
-   - Un réglage entre 80 et 90 offre un bon équilibre entre qualité et taille de fichier.
-2. **Puis-je ajuster la compression du texte si mon PDF doit être plus petit ?**
-   - Oui, la compression Flate permet de réduire la taille des fichiers sans perte significative de lisibilité.
-3. **Comment les normes de conformité affectent-elles les PDF ?**
-   - La conformité garantit la compatibilité avec différents lecteurs PDF et versions de logiciels.
-4. **Est-il possible de convertir uniquement des diapositives spécifiques en PDF ?**
-   - Bien que cet exemple convertisse la présentation entière, Aspose.Slides permet une conversion sélective des diapositives.
-5. **Que dois-je faire si mon PDF converti est flou ?**
-   - Assurez-vous que les métafichiers sont enregistrés au format PNG et ajustez les paramètres de qualité JPEG en conséquence.
+
+**Quel est le meilleur paramètre de qualité JPEG pour les PDF ?**  
+Un réglage entre 80 et 90 offre un bon équilibre entre qualité et taille de fichier.
+
+**Puis-je ajuster la compression du texte si mon PDF doit être plus petit ?**  
+Oui, la compression Flate permet de réduire la taille des fichiers sans perte significative de lisibilité.
+
+**Comment les normes de conformité affectent-elles les PDF ?**  
+La conformité garantit la compatibilité avec différents lecteurs PDF et versions de logiciels.
+
+**Est-il possible de convertir uniquement des diapositives spécifiques en PDF ?**  
+Bien que cet exemple convertisse la présentation entière, Aspose.Slides permet une conversion sélective des diapositives.
+
+**Que dois-je faire si mon PDF converti est flou ?**  
+Assurez-vous que les métafichiers sont enregistrés au format PNG et ajustez les paramètres de qualité JPEG en conséquence.
 
 ## Ressources
 - **Documentation:** [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

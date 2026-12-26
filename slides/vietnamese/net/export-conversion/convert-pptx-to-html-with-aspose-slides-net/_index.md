@@ -130,16 +130,21 @@ Khám phá các tính năng nâng cao hơn của Aspose.Slides, chẳng hạn nh
 Bạn đã sẵn sàng đưa kỹ năng thuyết trình của mình lên mạng chưa? Hãy thử giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các bài thuyết trình lớn có nhiều slide như thế nào?**
-   - Tối ưu hóa bằng cách loại trừ các phông chữ không cần thiết và đảm bảo đủ bộ nhớ.
-2. **Tôi có thể tùy chỉnh phông chữ được nhúng trong HTML không?**
-   - Có, bằng cách sử dụng `fontNameExcludeList` để chỉ định các phông chữ bị loại trừ.
-3. **Phương pháp này có tương thích với các tệp PowerPoint cũ hơn không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng và phiên bản PPTX.
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**
-   - Xác minh đường dẫn tệp và đảm bảo tất cả các phần phụ thuộc được cài đặt đúng.
-5. **Aspose.Slides có thể chuyển đổi bài thuyết trình sang các định dạng khác không?**
-   - Có, nó hỗ trợ nhiều tùy chọn xuất bao gồm PDF, hình ảnh, v.v.
+
+**Tôi phải xử lý các bài thuyết trình lớn có nhiều slide như thế nào?**  
+Tối ưu hóa bằng cách loại trừ các phông chữ không cần thiết và đảm bảo đủ bộ nhớ.
+
+**Tôi có thể tùy chỉnh phông chữ được nhúng trong HTML không?**  
+Có, bằng cách sử dụng `fontNameExcludeList` để chỉ định các phông chữ bị loại trừ.
+
+**Phương pháp này có tương thích với các tệp PowerPoint cũ hơn không?**  
+Aspose.Slides hỗ trợ nhiều định dạng và phiên bản PPTX.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
+Xác minh đường dẫn tệp và đảm bảo tất cả các phần phụ thuộc được cài đặt đúng.
+
+**Aspose.Slides có thể chuyển đổi bài thuyết trình sang các định dạng khác không?**  
+Có, nó hỗ trợ nhiều tùy chọn xuất bao gồm PDF, hình ảnh, v.v.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

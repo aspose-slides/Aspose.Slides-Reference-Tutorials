@@ -134,16 +134,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan proses
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides?**
-   - Menggunakan `pip install aspose.slides` untuk instalasi cepat.
-2. **Bisakah saya menggunakan alat ini tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-3. **Format apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai format berkas presentasi termasuk PPT dan PPTX.
-4. **Bagaimana cara memperbarui teks footer untuk slide tertentu saja?**
-   - Ubah `set_all_footers_text` logika metode untuk menargetkan slide tertentu.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Slides?**
-   - Mengunjungi [Halaman dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Menggunakan `pip install aspose.slides` untuk instalasi cepat.
+
+**Bisakah saya menggunakan alat ini tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Format apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format berkas presentasi termasuk PPT dan PPTX.
+
+**Bagaimana cara memperbarui teks footer untuk slide tertentu saja?**  
+Ubah `set_all_footers_text` logika metode untuk menargetkan slide tertentu.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Slides?**  
+Mengunjungi [Halaman dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

@@ -155,20 +155,20 @@ Bereit, Ihre Präsentationen auf das nächste Level zu heben? Implementieren Sie
 
 ## FAQ-Bereich
 
-1. **Wie kann ich die Textfarbe eines SmartArt-Knotens ändern?**
-   - Verwenden `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` um die Textfarbe anzupassen.
+**Wie kann ich die Textfarbe eines SmartArt-Knotens ändern?**  
+Verwenden `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` um die Textfarbe anzupassen.
 
-2. **Welche gängigen SmartArt-Layouts sind in Aspose.Slides für .NET verfügbar?**
-   - Zu den beliebten Layouts gehören „Hierarchisch“, „Prozess“, „Zyklus“, „Matrix“ und „Pyramide“.
+**Welche gängigen SmartArt-Layouts sind in Aspose.Slides für .NET verfügbar?**  
+Zu den beliebten Layouts gehören „Hierarchisch“, „Prozess“, „Zyklus“, „Matrix“ und „Pyramide“.
 
-3. **Kann ich SmartArt-Knoten Bilder hinzufügen?**
-   - Ja, verwenden `Shapes.AddPictureFrame()` innerhalb des Knotens, um Bilder einzufügen.
+**Kann ich SmartArt-Knoten Bilder hinzufügen?**  
+Ja, verwenden `Shapes.AddPictureFrame()` innerhalb des Knotens, um Bilder einzufügen.
 
-4. **Wie behebe ich Fehler beim Speichern einer Präsentation?**
-   - Stellen Sie sicher, dass alle Objekte vor dem Speichern ordnungsgemäß initialisiert und entsorgt werden.
+**Wie behebe ich Fehler beim Speichern einer Präsentation?**  
+Stellen Sie sicher, dass alle Objekte vor dem Speichern ordnungsgemäß initialisiert und entsorgt werden.
 
-5. **Ist Aspose.Slides für .NET für groß angelegte Präsentationen geeignet?**
-   - Auf jeden Fall, es ist für die effiziente Verarbeitung komplexer Präsentationen mit robusten Funktionen konzipiert.
+**Ist Aspose.Slides für .NET für groß angelegte Präsentationen geeignet?**  
+Auf jeden Fall, es ist für die effiziente Verarbeitung komplexer Präsentationen mit robusten Funktionen konzipiert.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

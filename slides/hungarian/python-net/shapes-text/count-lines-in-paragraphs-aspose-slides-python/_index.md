@@ -144,16 +144,20 @@ Fedezd fel a témát az Aspose.Slides kiterjedt dokumentációjának elolvasás�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-2. **Használhatom az Aspose.Slides-t vásárlás nélkül?**
-   - Igen, van ingyenes próbaverzió.
-3. **Mi a célja az alakzat szélességének változtatásának a sorszámban?**
-   - Az alakzat méreteinek módosítása megváltoztathatja a szöveg tördelését és befolyásolhatja a sorok számát.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A memória kezeléséhez szabadulj meg a nem használt objektumoktól, és tartsd naprakészen a könyvtáradat.
-5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Használhatom az Aspose.Slides-t vásárlás nélkül?**  
+Igen, van ingyenes próbaverzió.
+
+**Mi a célja az alakzat szélességének változtatásának a sorszámban?**  
+Az alakzat méreteinek módosítása megváltoztathatja a szöveg tördelését és befolyásolhatja a sorok számát.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A memória kezeléséhez szabadulj meg a nem használt objektumoktól, és tartsd naprakészen a könyvtáradat.
+
+**Hol találok további forrásokat az Aspose.Slides for Python témában?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -135,20 +135,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari lebih dalam fitur
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet.
 
-2. **Bisakah saya menambahkan beberapa tabel ke slide?**
-   - Ya, Anda bisa menelepon `AddTable` beberapa kali dengan parameter yang berbeda.
+**Bisakah saya menambahkan beberapa tabel ke slide?**  
+Ya, Anda bisa menelepon `AddTable` beberapa kali dengan parameter yang berbeda.
 
-3. **Format file apa yang didukung oleh Aspose.Slides untuk .NET?**
-   - Mendukung PPTX, PDF, SVG, dan banyak lagi.
+**Format file apa yang didukung oleh Aspose.Slides untuk .NET?**  
+Mendukung PPTX, PDF, SVG, dan banyak lagi.
 
-4. **Bagaimana cara menangani perizinan di aplikasi saya?**
-   - Atur lisensi menggunakan `License` kelas yang disediakan oleh Aspose.
+**Bagaimana cara menangani perizinan di aplikasi saya?**  
+Atur lisensi menggunakan `License` kelas yang disediakan oleh Aspose.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh terperinci.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh terperinci.
 
 ## Sumber daya
 

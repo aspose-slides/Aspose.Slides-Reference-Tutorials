@@ -204,16 +204,20 @@ Ready to try it out? Secure your presentations today!
 
 ## FAQ Section
 
-1. **How can I change the encryption password later?**
-   - Load the presentation and call `encrypt()` with a new password, then save it again.
-2. **What if my directory path contains spaces?**
-   - Use double quotes around paths in Java strings to handle spaces correctly.
-3. **Can I integrate this code into existing Java applications?**
-   - Yes, ensure you've set up Aspose.Slides and include these features as needed.
-4. **How do I manage multiple presentations with different passwords?**
-   - Implement a configuration file or database mapping presentations to their respective passwords.
-5. **What are the license requirements for commercial use?**
-   - A purchased license is required for commercial use beyond trial limitations.
+**How can I change the encryption password later?**  
+Load the presentation and call `encrypt()` with a new password, then save it again.
+
+**What if my directory path contains spaces?**  
+Use double quotes around paths in Java strings to handle spaces correctly.
+
+**Can I integrate this code into existing Java applications?**  
+Yes, ensure you've set up Aspose.Slides and include these features as needed.
+
+**How do I manage multiple presentations with different passwords?**  
+Implement a configuration file or database mapping presentations to their respective passwords.
+
+**What are the license requirements for commercial use?**  
+A purchased license is required for commercial use beyond trial limitations.
 
 ## Resources
 

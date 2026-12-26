@@ -120,16 +120,22 @@ Ces cas d’utilisation démontrent comment l’intégration de cette fonctionna
 Vous savez maintenant comment configurer un graphique et implémenter une fonction de couleur de remplissage inversée avec Aspose.Slides pour .NET. Cette fonctionnalité peut considérablement améliorer les capacités de visualisation des données de votre présentation. 
 Pour une exploration plus approfondie, envisagez d'intégrer des graphiques dans des présentations dynamiques ou d'explorer d'autres types de graphiques proposés par Aspose.Slides.
 ## Section FAQ
-1. **Comment gérer plusieurs séries dans un graphique ?**
-   - Ajoutez chaque série en utilisant `chart.ChartData.Series.Add` et remplissez avec des points de données individuels comme indiqué ci-dessus.
-2. **Puis-je également personnaliser la couleur des valeurs positives ?**
-   - Oui, modifier `series.Format.Fill.SolidFillColor.Color` pour définir une couleur spécifique pour toutes les valeurs non négatives.
-3. **Que faire si mon graphique n’affiche pas correctement les valeurs négatives ?**
-   - Assurer `InvertIfNegative` est défini sur vrai et vérifiez que vos points de données se voient correctement attribuer des valeurs négatives.
-4. **Comment puis-je enregistrer des présentations dans différents formats ?**
-   - Utilisez la valeur appropriée de la `SaveFormat` énumération lors de l'appel `Save`.
-5. **Existe-t-il un moyen d’automatiser les mises à jour des graphiques avec des données en direct ?**
-   - Bien qu'Aspose.Slides ne prenne pas en charge la liaison de données en direct, vous pouvez mettre à jour les graphiques par programmation en modifiant les points de données et en enregistrant les modifications.
+
+**Comment gérer plusieurs séries dans un graphique ?**  
+Ajoutez chaque série en utilisant `chart.ChartData.Series.Add` et remplissez avec des points de données individuels comme indiqué ci-dessus.
+
+**Puis-je également personnaliser la couleur des valeurs positives ?**  
+Oui, modifier `series.Format.Fill.SolidFillColor.Color` pour définir une couleur spécifique pour toutes les valeurs non négatives.
+
+**Que faire si mon graphique n’affiche pas correctement les valeurs négatives ?**  
+Assurer `InvertIfNegative` est défini sur vrai et vérifiez que vos points de données se voient correctement attribuer des valeurs négatives.
+
+**Comment puis-je enregistrer des présentations dans différents formats ?**  
+Utilisez la valeur appropriée de la `SaveFormat` énumération lors de l'appel `Save`.
+
+**Existe-t-il un moyen d’automatiser les mises à jour des graphiques avec des données en direct ?**  
+Bien qu'Aspose.Slides ne prenne pas en charge la liaison de données en direct, vous pouvez mettre à jour les graphiques par programmation en modifiant les points de données et en enregistrant les modifications.
+
 ## Ressources
 - **Documentation**: Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
 - **Télécharger**:Obtenez les dernières versions de [Sorties d'Aspose](https://releases.aspose.com/slides/net/).

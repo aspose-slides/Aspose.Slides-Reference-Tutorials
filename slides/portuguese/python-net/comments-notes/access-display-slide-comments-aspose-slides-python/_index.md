@@ -148,20 +148,20 @@ Tente implementar o código deste tutorial para aprimorar suas apresentações c
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?** 
-   Usar `pip install aspose.slides` no seu terminal ou prompt de comando.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` no seu terminal ou prompt de comando.
 
-2. **E se minha apresentação não tiver comentários?**
-   O script não produzirá saída, portanto, certifique-se de que o arquivo do PowerPoint contenha comentários antes de executá-lo.
+**E se minha apresentação não tiver comentários?**  
+O script não produzirá saída, portanto, certifique-se de que o arquivo do PowerPoint contenha comentários antes de executá-lo.
 
-3. **Posso usar esse recurso com apresentações criadas em diferentes versões do Microsoft PowerPoint?**
-   Sim, o Aspose.Slides suporta vários formatos do PowerPoint, incluindo `.ppt`, `.pptx`, e muito mais.
+**Posso usar esse recurso com apresentações criadas em diferentes versões do Microsoft PowerPoint?**  
+Sim, o Aspose.Slides suporta vários formatos do PowerPoint, incluindo `.ppt`, `.pptx`, e muito mais.
 
-4. **Existe um limite para o número de slides ou comentários que podem ser processados?**
-   Embora o Aspose.Slides seja robusto, o desempenho pode variar com arquivos extremamente grandes; considere otimizar o manuseio de arquivos nesses casos.
+**Existe um limite para o número de slides ou comentários que podem ser processados?**  
+Embora o Aspose.Slides seja robusto, o desempenho pode variar com arquivos extremamente grandes; considere otimizar o manuseio de arquivos nesses casos.
 
-5. **Onde posso encontrar mais recursos no Aspose.Slides para Python?**
-   Explorar [Documentação Aspose](https://reference.aspose.com/slides/python-net/) e outros recursos listados abaixo.
+**Onde posso encontrar mais recursos no Aspose.Slides para Python?**  
+Explorar [Documentação Aspose](https://reference.aspose.com/slides/python-net/) e outros recursos listados abaixo.
 
 ## Recursos
 

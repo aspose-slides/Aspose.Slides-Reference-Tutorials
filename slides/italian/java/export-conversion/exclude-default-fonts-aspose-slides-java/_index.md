@@ -101,16 +101,22 @@ Per migliorare ulteriormente le tue competenze, esplora altre funzionalità di A
 **Prossimi passi:**
 Sperimenta diverse esclusioni di font e osserva come influiscono sull'output HTML finale. Valuta l'integrazione di queste tecniche nei flussi di lavoro automatizzati per semplificare i processi di conversione dei documenti.
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una potente libreria per manipolare le presentazioni nelle applicazioni Java.
-2. **Come posso ottenere una licenza per un utilizzo a lungo termine?**
-   - Visita il [pagina di acquisto](https://purchase.aspose.com/buy) per acquistare o chiedere informazioni sulle opzioni di licenza.
-3. **Posso escludere più font contemporaneamente?**
-   - Sì, aggiungi tutti i nomi dei font che desideri escludere nel `fontNameExcludeList` vettore.
-4. **Cosa devo fare se nel mio output HTML mancano dei font?**
-   - Assicurati che il tuo controller HTML personalizzato sia configurato correttamente e che i percorsi siano impostati correttamente.
-5. **L'esclusione dei font influisce sulle prestazioni?**
-   - Le prestazioni possono essere influenzate dalla presenza di librerie di font di grandi dimensioni; ottimizzare secondo necessità utilizzando le funzionalità di gestione della memoria di Aspose.
+
+**Che cos'è Aspose.Slides per Java?**  
+Una potente libreria per manipolare le presentazioni nelle applicazioni Java.
+
+**Come posso ottenere una licenza per un utilizzo a lungo termine?**  
+Visita il [pagina di acquisto](https://purchase.aspose.com/buy) per acquistare o chiedere informazioni sulle opzioni di licenza.
+
+**Posso escludere più font contemporaneamente?**  
+Sì, aggiungi tutti i nomi dei font che desideri escludere nel `fontNameExcludeList` vettore.
+
+**Cosa devo fare se nel mio output HTML mancano dei font?**  
+Assicurati che il tuo controller HTML personalizzato sia configurato correttamente e che i percorsi siano impostati correttamente.
+
+**L'esclusione dei font influisce sulle prestazioni?**  
+Le prestazioni possono essere influenzate dalla presenza di librerie di font di grandi dimensioni; ottimizzare secondo necessità utilizzando le funzionalità di gestione della memoria di Aspose.
+
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/java/)
 - [Scarica la libreria](https://releases.aspose.com/slides/java/)

@@ -148,16 +148,20 @@ System.out.println("Title : " + documentProperties.getTitle());
 
 ## 常见问题解答部分
 
-1. **我也可以访问自定义属性吗？**
-   - 是的， `IDocumentProperties` 还支持检索和设置自定义属性。
-2. **如果我的演示文稿文件被加密了怎么办？**
-   - 使用以下方式加载演示文稿时，您需要提供密码 `Presentation.load(...)` 带有接受密码的过载。
-3. **是否支持其他 Microsoft Office 格式？**
-   - Aspose.Slides 支持多种格式，包括 PPT、PPTX 和 ODP。
-4. **如何处理 Aspose.Slides 操作中的异常？**
-   - 使用 try-catch 块来管理潜在的 `IOException` 或自定义 Aspose 异常。
-5. **我可以在云平台上使用 Aspose.Slides 吗？**
-   - 是的，考虑使用 [Aspose Cloud API](https://products.aspose.cloud/slides/family/) 用于基于云的应用程序。
+**我也可以访问自定义属性吗？**  
+是的， `IDocumentProperties` 还支持检索和设置自定义属性。
+
+**如果我的演示文稿文件被加密了怎么办？**  
+使用以下方式加载演示文稿时，您需要提供密码 `Presentation.load(...)` 带有接受密码的过载。
+
+**是否支持其他 Microsoft Office 格式？**  
+Aspose.Slides 支持多种格式，包括 PPT、PPTX 和 ODP。
+
+**如何处理 Aspose.Slides 操作中的异常？**  
+使用 try-catch 块来管理潜在的 `IOException` 或自定义 Aspose 异常。
+
+**我可以在云平台上使用 Aspose.Slides 吗？**  
+是的，考虑使用 [Aspose Cloud API](https://products.aspose.cloud/slides/family/) 用于基于云的应用程序。
 
 ## 资源
 

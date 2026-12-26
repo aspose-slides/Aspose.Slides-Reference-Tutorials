@@ -102,16 +102,22 @@ Wanneer u Aspose.Slides voor .NET gebruikt, kunt u het beste rekening houden met
 Je hebt geleerd hoe je aangepaste notities toevoegt aan PowerPoint-dia's met Aspose.Slides voor .NET. Deze functie verbetert de diepgang en interactiviteit van je presentaties. Ontdek andere functionaliteiten of integreer ze in grotere projecten.
 **Volgende stappen**: Implementeer deze functies in een bestaand project of maak een nieuwe presentatie om te oefenen met het toevoegen van aangepaste notities.
 ## FAQ-sectie (H2)
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
-2. **Hoe werk ik met grote presentaties met Aspose.Slides?**
-   - Optimaliseer door alleen de benodigde dia's of secties te laden en beheer bronnen efficiënt.
-3. **Kan ik de stijl van notities die ik met Aspose.Slides toevoeg, aanpassen?**
-   - Ja, u kunt de opmaak en lay-out van tekst binnen de `NotesTextFrame`.
-4. **Is het mogelijk om programmatisch notities toe te voegen zonder PowerPoint te openen?**
-   - Absoluut! Aspose.Slides maakt volledige manipulatie van presentaties via code mogelijk.
-5. **Hoe los ik licentieproblemen op bij het gebruik van Aspose.Slides?**
-   - Controleer de configuratie van uw licentiebestand en zorg dat er in uw toepassing correct naar wordt verwezen.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+
+**Hoe werk ik met grote presentaties met Aspose.Slides?**  
+Optimaliseer door alleen de benodigde dia's of secties te laden en beheer bronnen efficiënt.
+
+**Kan ik de stijl van notities die ik met Aspose.Slides toevoeg, aanpassen?**  
+Ja, u kunt de opmaak en lay-out van tekst binnen de `NotesTextFrame`.
+
+**Is het mogelijk om programmatisch notities toe te voegen zonder PowerPoint te openen?**  
+Absoluut! Aspose.Slides maakt volledige manipulatie van presentaties via code mogelijk.
+
+**Hoe los ik licentieproblemen op bij het gebruik van Aspose.Slides?**  
+Controleer de configuratie van uw licentiebestand en zorg dat er in uw toepassing correct naar wordt verwezen.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -116,16 +116,21 @@ En suivant ce guide, vous avez appris à définir par programmation une plage de
 Prêt à commencer la mise en œuvre ? Essayez la solution dès aujourd'hui et optimisez la mise à jour de vos présentations !
 
 ## Section FAQ
-1. **Que faire si mon graphique n’apparaît pas sur la première diapositive ?**
-   - Réglez l'index de la glissière dans `presentation.Slides[index]` par conséquent.
-2. **Puis-je définir des plages pour plusieurs graphiques à la fois ?**
-   - Oui, parcourez chaque objet graphique et appliquez `SetRange`.
-3. **Comment gérer de grands ensembles de données dans Aspose.Slides ?**
-   - Décomposez les données en morceaux plus petits ou optimisez votre logique de traitement.
-4. **Est-il possible de connecter Excel directement avec Aspose.Slides ?**
-   - Actuellement, vous devez définir manuellement la plage comme indiqué ci-dessus.
-5. **Quels sont les problèmes courants lors de la définition des plages de données des graphiques ?**
-   - Les problèmes courants incluent une syntaxe de plage incorrecte et des indices de diapositives mal identifiés.
+
+**Que faire si mon graphique n’apparaît pas sur la première diapositive ?**  
+Réglez l'index de la glissière dans `presentation.Slides[index]` par conséquent.
+
+**Puis-je définir des plages pour plusieurs graphiques à la fois ?**  
+Oui, parcourez chaque objet graphique et appliquez `SetRange`.
+
+**Comment gérer de grands ensembles de données dans Aspose.Slides ?**  
+Décomposez les données en morceaux plus petits ou optimisez votre logique de traitement.
+
+**Est-il possible de connecter Excel directement avec Aspose.Slides ?**  
+Actuellement, vous devez définir manuellement la plage comme indiqué ci-dessus.
+
+**Quels sont les problèmes courants lors de la définition des plages de données des graphiques ?**  
+Les problèmes courants incluent une syntaxe de plage incorrecte et des indices de diapositives mal identifiés.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

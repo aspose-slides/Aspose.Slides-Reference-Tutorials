@@ -162,20 +162,20 @@ We encourage you to try implementing these solutions in your projects!
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?** 
-   Use `pip install aspose.slides` to easily add it to your project.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to easily add it to your project.
 
-2. **Can I change the color of multiple data points?**
-   Yes, iterate over data points and apply similar customization methods.
+**Can I change the color of multiple data points?**  
+Yes, iterate over data points and apply similar customization methods.
 
-3. **What chart types can be customized with Aspose.Slides?**
-   Besides pie charts, bar charts, line graphs, and more are customizable.
+**What chart types can be customized with Aspose.Slides?**  
+Besides pie charts, bar charts, line graphs, and more are customizable.
 
-4. **How do I obtain a temporary license for Aspose.Slides?**
-   Request it from the [Temporary License Page](https://purchase.aspose.com/temporary-license/).
+**How do I obtain a temporary license for Aspose.Slides?**  
+Request it from the [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 
-5. **Where can I find support if I encounter issues?**
-   Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
 
 ## Resources
 

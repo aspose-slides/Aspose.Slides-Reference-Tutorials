@@ -125,16 +125,21 @@ Bu kılavuzu takip ederek artık Aspose.Slides for Java kullanarak PowerPoint sl
 **Sonraki Adımlar**:Sunumlarınızı daha da zenginleştirmek için slayt klonlama veya animasyon ekleme gibi Aspose.Slides'ın diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı kullanmaya nasıl başlarım?**
-   - Öncelikle kütüphaneyi Maven, Gradle veya doğrudan indirme yoluyla Java projenize kurarak başlayın.
-2. **Birden fazla slayttaki metni değiştirebilir miyim?**
-   - Evet, tüm slaytları dolaşın ve her birine aynı mantığı uygulayın.
-3. **Ya slaytta yer tutucu yoksa?**
-   - Kontrol edin `null` değerler `getPlaceholder()` Metin değiştirmeyi denemeden önce.
-4. **Farklı dosya formatlarını nasıl işlerim?**
-   - Aspose.Slides çeşitli PowerPoint formatlarını destekler; doğru formatta kaydettiğinizden emin olun `SaveFormat`.
-5. **İşleyebileceğim slayt sayısında bir sınır var mı?**
-   - Belirli bir sınır yok ancak performans sisteminizin kaynaklarına göre değişiklik gösterebilir.
+
+**Aspose.Slides'ı kullanmaya nasıl başlarım?**  
+Öncelikle kütüphaneyi Maven, Gradle veya doğrudan indirme yoluyla Java projenize kurarak başlayın.
+
+**Birden fazla slayttaki metni değiştirebilir miyim?**  
+Evet, tüm slaytları dolaşın ve her birine aynı mantığı uygulayın.
+
+**Ya slaytta yer tutucu yoksa?**  
+Kontrol edin `null` değerler `getPlaceholder()` Metin değiştirmeyi denemeden önce.
+
+**Farklı dosya formatlarını nasıl işlerim?**  
+Aspose.Slides çeşitli PowerPoint formatlarını destekler; doğru formatta kaydettiğinizden emin olun `SaveFormat`.
+
+**İşleyebileceğim slayt sayısında bir sınır var mı?**  
+Belirli bir sınır yok ancak performans sisteminizin kaynaklarına göre değişiklik gösterebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

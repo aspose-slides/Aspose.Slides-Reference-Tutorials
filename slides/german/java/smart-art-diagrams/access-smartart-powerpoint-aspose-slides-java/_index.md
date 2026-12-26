@@ -155,20 +155,20 @@ Um Ihr Verständnis zu vertiefen, erkunden Sie weitere Funktionen von Aspose.Sli
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass meine SmartArt-Knoten korrekt aktualisiert werden?**
-   Stellen Sie sicher, dass Sie jeden Knoten durchlaufen, seine Eigenschaften abrufen und sie nach Bedarf innerhalb der Schleifenstruktur aktualisieren.
+**Wie stelle ich sicher, dass meine SmartArt-Knoten korrekt aktualisiert werden?**  
+Stellen Sie sicher, dass Sie jeden Knoten durchlaufen, seine Eigenschaften abrufen und sie nach Bedarf innerhalb der Schleifenstruktur aktualisieren.
 
-2. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   Ja, es ist für die effektive Verwaltung großer Dateien konzipiert. Allerdings ist die Optimierung Ihres Codes hinsichtlich der Leistung unerlässlich.
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, es ist für die effektive Verwaltung großer Dateien konzipiert. Allerdings ist die Optimierung Ihres Codes hinsichtlich der Leistung unerlässlich.
 
-3. **Was ist, wenn meine SmartArt-Form von Aspose.Slides nicht erkannt wird?**
-   Stellen Sie sicher, dass Sie die richtige Version von Aspose.Slides verwenden, die die benötigten PowerPoint-Funktionen unterstützt.
+**Was ist, wenn meine SmartArt-Form von Aspose.Slides nicht erkannt wird?**  
+Stellen Sie sicher, dass Sie die richtige Version von Aspose.Slides verwenden, die die benötigten PowerPoint-Funktionen unterstützt.
 
-4. **Wie passe ich das Erscheinungsbild von SmartArt-Formen an?**
-   Verwenden Sie Methoden von `ISmartArt` um Stile, Farben und Layouts programmgesteuert zu ändern.
+**Wie passe ich das Erscheinungsbild von SmartArt-Formen an?**  
+Verwenden Sie Methoden von `ISmartArt` um Stile, Farben und Layouts programmgesteuert zu ändern.
 
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   Besuchen [Asposes Forum](https://forum.aspose.com/c/slides/11) für gemeinschaftliche und professionelle Unterstützung.
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen [Asposes Forum](https://forum.aspose.com/c/slides/11) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 

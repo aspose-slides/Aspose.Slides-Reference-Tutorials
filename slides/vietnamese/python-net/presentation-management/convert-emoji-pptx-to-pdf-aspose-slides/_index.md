@@ -122,16 +122,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi các bài thuy
 Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` trong terminal hoặc dấu nhắc lệnh của bạn.
-2. **Tôi có thể chuyển đổi định dạng tệp nào bằng Aspose.Slides?**
-   - Chủ yếu là tệp PowerPoint (PPTX), với tùy chọn xuất sang PDF, định dạng hình ảnh, v.v.
-3. **Tôi có thể sử dụng biểu tượng cảm xúc trong bài thuyết trình khi chuyển đổi sang PDF không?**
-   - Có, Aspose.Slides xử lý việc hiển thị biểu tượng cảm xúc một cách liền mạch trong quá trình chuyển đổi.
-4. **Tôi có cần phải trả phí để sử dụng những tính năng cơ bản không?**
-   - Bạn có thể dùng thử phiên bản miễn phí với quyền truy cập hạn chế; cần phải mua để có đầy đủ chức năng.
-5. **Phải làm sao nếu tệp PDF đầu ra không hiển thị đúng biểu tượng cảm xúc?**
-   - Đảm bảo thư viện Aspose.Slides của bạn được cập nhật và xác minh rằng bạn đã đặt đúng định dạng lưu.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` trong terminal hoặc dấu nhắc lệnh của bạn.
+
+**Tôi có thể chuyển đổi định dạng tệp nào bằng Aspose.Slides?**  
+Chủ yếu là tệp PowerPoint (PPTX), với tùy chọn xuất sang PDF, định dạng hình ảnh, v.v.
+
+**Tôi có thể sử dụng biểu tượng cảm xúc trong bài thuyết trình khi chuyển đổi sang PDF không?**  
+Có, Aspose.Slides xử lý việc hiển thị biểu tượng cảm xúc một cách liền mạch trong quá trình chuyển đổi.
+
+**Tôi có cần phải trả phí để sử dụng những tính năng cơ bản không?**  
+Bạn có thể dùng thử phiên bản miễn phí với quyền truy cập hạn chế; cần phải mua để có đầy đủ chức năng.
+
+**Phải làm sao nếu tệp PDF đầu ra không hiển thị đúng biểu tượng cảm xúc?**  
+Đảm bảo thư viện Aspose.Slides của bạn được cập nhật và xác minh rằng bạn đã đặt đúng định dạng lưu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -168,20 +168,20 @@ Bạn đã sẵn sàng đưa việc quản lý PowerPoint của mình lên một
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides hỗ trợ những phiên bản PowerPoint nào?**
-   - Nó hỗ trợ nhiều định dạng, từ các định dạng cũ hơn như PPT95 đến các định dạng mới hơn như PPTX và ODP.
+**Aspose.Slides hỗ trợ những phiên bản PowerPoint nào?**  
+Nó hỗ trợ nhiều định dạng, từ các định dạng cũ hơn như PPT95 đến các định dạng mới hơn như PPTX và ODP.
 
-2. **Tôi có thể chỉnh sửa nội dung slide bằng Aspose.Slides không?**
-   - Chắc chắn rồi! Bạn có thể cập nhật văn bản, hình ảnh, hình dạng và nhiều thứ khác theo chương trình.
+**Tôi có thể chỉnh sửa nội dung slide bằng Aspose.Slides không?**  
+Chắc chắn rồi! Bạn có thể cập nhật văn bản, hình ảnh, hình dạng và nhiều thứ khác theo chương trình.
 
-3. **Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**
-   - Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo, đặc biệt là khi xử lý các hoạt động I/O tệp.
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**  
+Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo, đặc biệt là khi xử lý các hoạt động I/O tệp.
 
-4. **Có thể chuyển đổi bài thuyết trình sang các định dạng khác nhau không?**
-   - Có, bạn có thể xuất bản bài thuyết trình sang nhiều định dạng khác nhau, bao gồm tệp PDF và tệp hình ảnh.
+**Có thể chuyển đổi bài thuyết trình sang các định dạng khác nhau không?**  
+Có, bạn có thể xuất bản bài thuyết trình sang nhiều định dạng khác nhau, bao gồm tệp PDF và tệp hình ảnh.
 
-5. **Aspose.Slides có thể được sử dụng trong các ứng dụng web không?**
-   - Chắc chắn rồi! Nó tương thích với .NET Core, phù hợp với cả môi trường máy tính để bàn và web.
+**Aspose.Slides có thể được sử dụng trong các ứng dụng web không?**  
+Chắc chắn rồi! Nó tương thích với .NET Core, phù hợp với cả môi trường máy tính để bàn và web.
 
 ## Tài nguyên
 

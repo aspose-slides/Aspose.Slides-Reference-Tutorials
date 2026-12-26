@@ -158,16 +158,21 @@ Gotowy, aby to wdrożyć w życie? Eksperymentuj z różnymi tekstami i scenariu
 ## Sekcja FAQ
 
 ### Często zadawane pytania:
-1. **Jak obsługiwać rozróżnianie wielkości liter podczas zastępowania tekstu?**
-   - Domyślnie Aspose.Slides przeprowadza wyszukiwanie z uwzględnieniem wielkości liter, ale można zmienić logikę wyszukiwania, aby ignorować wielkość liter.
-2. **Czy mogę zastąpić tekst w wielu prezentacjach jednocześnie?**
-   - Tak, przeglądaj pliki prezentacji w pętli i stosuj tę samą logikę.
-3. **Co się stanie, jeśli mój symbol zastępczy pojawi się jako część innego słowa?**
-   - Dostosuj kryteria wyszukiwania lub użyj wyrażeń regularnych, aby uzyskać dokładniejsze dopasowanie.
-4. **Czy istnieje możliwość zastępowania tekstu obrazkami?**
-   - Chociaż w tym samouczku skupiono się na tekście, Aspose.Slides oferuje również interfejsy API umożliwiające zarządzanie obrazami i ich zastępowanie w prezentacjach.
-5. **Jak postępować ze slajdami, w których nie ma żadnych symboli zastępczych?**
-   - Przed podjęciem próby zamiany upewnij się, że Twoja logika obejmuje sprawdzenie istnienia symboli zastępczych.
+
+**Jak obsługiwać rozróżnianie wielkości liter podczas zastępowania tekstu?**  
+Domyślnie Aspose.Slides przeprowadza wyszukiwanie z uwzględnieniem wielkości liter, ale można zmienić logikę wyszukiwania, aby ignorować wielkość liter.
+
+**Czy mogę zastąpić tekst w wielu prezentacjach jednocześnie?**  
+Tak, przeglądaj pliki prezentacji w pętli i stosuj tę samą logikę.
+
+**Co się stanie, jeśli mój symbol zastępczy pojawi się jako część innego słowa?**  
+Dostosuj kryteria wyszukiwania lub użyj wyrażeń regularnych, aby uzyskać dokładniejsze dopasowanie.
+
+**Czy istnieje możliwość zastępowania tekstu obrazkami?**  
+Chociaż w tym samouczku skupiono się na tekście, Aspose.Slides oferuje również interfejsy API umożliwiające zarządzanie obrazami i ich zastępowanie w prezentacjach.
+
+**Jak postępować ze slajdami, w których nie ma żadnych symboli zastępczych?**  
+Przed podjęciem próby zamiany upewnij się, że Twoja logika obejmuje sprawdzenie istnienia symboli zastępczych.
 
 ## Zasoby
 

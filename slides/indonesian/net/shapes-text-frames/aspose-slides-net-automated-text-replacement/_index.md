@@ -158,16 +158,21 @@ Siap untuk mempraktikkannya? Bereksperimenlah dengan berbagai teks dan skenario 
 ## Bagian FAQ
 
 ### Pertanyaan Umum:
-1. **Bagaimana cara menangani kepekaan huruf besar/kecil saat mengganti teks?**
-   - Aspose.Slides melakukan pencarian peka huruf besar/kecil secara default, tetapi Anda dapat mengubah logika untuk mengabaikan huruf besar/kecil.
-2. **Bisakah saya mengganti teks di beberapa presentasi sekaligus?**
-   - Ya, ulangi file presentasi Anda secara berulang dan terapkan logika yang sama.
-3. **Bagaimana jika tempat penampung saya muncul sebagai bagian dari kata lain?**
-   - Sesuaikan kriteria pencarian Anda atau gunakan ekspresi reguler untuk pencocokan yang lebih tepat.
-4. **Apakah ada dukungan untuk mengganti gambar, bukan teks?**
-   - Meskipun tutorial ini berfokus pada teks, Aspose.Slides juga menawarkan API untuk mengelola dan mengganti gambar dalam presentasi.
-5. **Bagaimana cara menangani slide tanpa placeholder?**
-   - Pastikan logika Anda mencakup pemeriksaan keberadaan placeholder sebelum mencoba penggantian.
+
+**Bagaimana cara menangani kepekaan huruf besar/kecil saat mengganti teks?**  
+Aspose.Slides melakukan pencarian peka huruf besar/kecil secara default, tetapi Anda dapat mengubah logika untuk mengabaikan huruf besar/kecil.
+
+**Bisakah saya mengganti teks di beberapa presentasi sekaligus?**  
+Ya, ulangi file presentasi Anda secara berulang dan terapkan logika yang sama.
+
+**Bagaimana jika tempat penampung saya muncul sebagai bagian dari kata lain?**  
+Sesuaikan kriteria pencarian Anda atau gunakan ekspresi reguler untuk pencocokan yang lebih tepat.
+
+**Apakah ada dukungan untuk mengganti gambar, bukan teks?**  
+Meskipun tutorial ini berfokus pada teks, Aspose.Slides juga menawarkan API untuk mengelola dan mengganti gambar dalam presentasi.
+
+**Bagaimana cara menangani slide tanpa placeholder?**  
+Pastikan logika Anda mencakup pemeriksaan keberadaan placeholder sebelum mencoba penggantian.
 
 ## Sumber daya
 

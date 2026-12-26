@@ -130,20 +130,21 @@ Az útmutató követésével megtanultad, hogyan kérhetsz le hatékonyan és ha
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat a következő PowerPoint-projektedben!
 
 ## GYIK szekció
-1. **Mi az az Aspose.Slides ideiglenes licence?**
-   - Egy ideiglenes licenc lehetővé teszi az Aspose.Slides használatát próbaidőszak nélkül, egy meghatározott ideig.
-  
-2. **Hogyan oldjam meg a hibát, ha nem sikerül lekérni a kamera adatait?**
-   - Győződjön meg arról, hogy az alakzatra 3D effektusok vannak alkalmazva, és hogy az indexek helyesen hivatkoznak a meglévő diákra és alakzatokra.
 
-3. **Lekérhetem a kamera adatait az összes diáról egyszerre?**
-   - Igen, végigmehetsz minden diákon, hogy kinyerd a kamera tulajdonságait minden alkalmazható alakzathoz.
+**Mi az az Aspose.Slides ideiglenes licence?**  
+Egy ideiglenes licenc lehetővé teszi az Aspose.Slides használatát próbaidőszak nélkül, egy meghatározott ideig.
 
-4. **Milyen bevált gyakorlatok vannak az Aspose.Slides használatában?**
-   - A memóriát mindig hatékonyan kezelje a prezentációs objektumok eltávolításával és a kivételek szabályos kezelésével.
+**Hogyan oldjam meg a hibát, ha nem sikerül lekérni a kamera adatait?**  
+Győződjön meg arról, hogy az alakzatra 3D effektusok vannak alkalmazva, és hogy az indexek helyesen hivatkoznak a meglévő diákra és alakzatokra.
 
-5. **Hogyan javítja a hatékony 3D-s adatok megértése a prezentációkat?**
-   - Lehetővé teszi az animációk finomítását, biztosítva, hogy azok összhangban legyenek a vizuális történetmesélési céljaiddal.
+**Lekérhetem a kamera adatait az összes diáról egyszerre?**  
+Igen, végigmehetsz minden diákon, hogy kinyerd a kamera tulajdonságait minden alkalmazható alakzathoz.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Slides használatában?**  
+A memóriát mindig hatékonyan kezelje a prezentációs objektumok eltávolításával és a kivételek szabályos kezelésével.
+
+**Hogyan javítja a hatékony 3D-s adatok megértése a prezentációkat?**  
+Lehetővé teszi az animációk finomítását, biztosítva, hogy azok összhangban legyenek a vizuális történetmesélési céljaiddal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

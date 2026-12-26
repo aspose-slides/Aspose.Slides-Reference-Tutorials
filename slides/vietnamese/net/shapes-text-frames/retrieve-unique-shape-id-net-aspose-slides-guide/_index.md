@@ -144,16 +144,20 @@ Trong hướng dẫn này, bạn đã học cách lấy ID hình dạng duy nh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cái gì làm `OfficeInteropShapeId` tài sản đại diện?**
-   - Nó cung cấp một mã định danh duy nhất cho các hình dạng có thể được sử dụng trên nhiều phiên bản và nền tảng khác nhau của PowerPoint.
-2. **Tôi có thể lấy ID hình dạng cho tất cả hình dạng trong một slide không?**
-   - Có, lặp lại qua từng hình dạng trong bộ sưu tập của slide để lấy ID tương ứng của chúng.
-3. **Có thể sửa đổi thuộc tính hình dạng bằng Aspose.Slides không?**
-   - Chắc chắn rồi! Bạn có thể thay đổi nhiều thuộc tính khác nhau như kích thước, màu sắc và nội dung văn bản theo chương trình.
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi làm việc với bài thuyết trình như thế nào?**
-   - Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo, đảm bảo trải nghiệm mượt mà cho người dùng.
-5. **Phương pháp này có thể áp dụng với các tệp PDF được chuyển đổi từ PowerPoint không?**
-   - Trong khi Aspose.Slides chủ yếu nhắm vào các định dạng PowerPoint, bạn có thể khám phá Aspose.PDF để thực hiện các tác vụ liên quan đến PDF.
+**Cái gì làm `OfficeInteropShapeId` tài sản đại diện?**  
+Nó cung cấp một mã định danh duy nhất cho các hình dạng có thể được sử dụng trên nhiều phiên bản và nền tảng khác nhau của PowerPoint.
+
+**Tôi có thể lấy ID hình dạng cho tất cả hình dạng trong một slide không?**  
+Có, lặp lại qua từng hình dạng trong bộ sưu tập của slide để lấy ID tương ứng của chúng.
+
+**Có thể sửa đổi thuộc tính hình dạng bằng Aspose.Slides không?**  
+Chắc chắn rồi! Bạn có thể thay đổi nhiều thuộc tính khác nhau như kích thước, màu sắc và nội dung văn bản theo chương trình.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi làm việc với bài thuyết trình như thế nào?**  
+Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo, đảm bảo trải nghiệm mượt mà cho người dùng.
+
+**Phương pháp này có thể áp dụng với các tệp PDF được chuyển đổi từ PowerPoint không?**  
+Trong khi Aspose.Slides chủ yếu nhắm vào các định dạng PowerPoint, bạn có thể khám phá Aspose.PDF để thực hiện các tác vụ liên quan đến PDF.
 
 ## Tài nguyên
 

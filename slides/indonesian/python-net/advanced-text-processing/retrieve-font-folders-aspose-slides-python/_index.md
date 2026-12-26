@@ -117,17 +117,20 @@ Dalam tutorial ini, kami telah membahas cara mengambil folder font menggunakan A
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang hebat untuk mengelola berkas PowerPoint dalam berbagai lingkungan pemrograman, termasuk Python.
-   
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk mengunduh dan menyiapkan perpustakaan.
-3. **Bisakah saya mengambil folder font khusus saja?**
-   - Ya, dengan menggunakan panggilan API khusus yang dirancang untuk font eksternal.
-4. **Apakah saya memerlukan lisensi untuk fungsionalitas penuh?**
-   - Uji coba gratis atau lisensi sementara menyediakan akses terbatas; pembelian diperlukan untuk fitur lengkap.
-5. **Apa yang harus saya lakukan jika font tidak dimuat dengan benar?**
-   - Periksa jalur direktori Anda dan pastikan semua dependensi dikonfigurasi dengan benar.
+**Apa itu Aspose.Slides?**  
+Pustaka yang hebat untuk mengelola berkas PowerPoint dalam berbagai lingkungan pemrograman, termasuk Python.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk mengunduh dan menyiapkan perpustakaan.
+
+**Bisakah saya mengambil folder font khusus saja?**  
+Ya, dengan menggunakan panggilan API khusus yang dirancang untuk font eksternal.
+
+**Apakah saya memerlukan lisensi untuk fungsionalitas penuh?**  
+Uji coba gratis atau lisensi sementara menyediakan akses terbatas; pembelian diperlukan untuk fitur lengkap.
+
+**Apa yang harus saya lakukan jika font tidak dimuat dengan benar?**  
+Periksa jalur direktori Anda dan pastikan semua dependensi dikonfigurasi dengan benar.
 
 ## Sumber daya
 

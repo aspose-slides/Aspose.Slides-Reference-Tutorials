@@ -147,16 +147,21 @@ Przyjrzeliśmy się sposobowi usuwania slajdu za pomocą jego odniesienia za pom
 Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Slides lub integrację tego rozwiązania z większymi projektami. Spróbuj wdrożyć to we własnych aplikacjach i odkryj, jak może to poprawić wydajność!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Kompleksowa biblioteka umożliwiająca programowe zarządzanie prezentacjami.
-2. **Jak radzić sobie z wyjątkami podczas usuwania slajdów?**
-   - Wykorzystaj bloki try-catch-finally do efektywnego zarządzania zasobami.
-3. **Czy mogę usunąć kilka slajdów jednocześnie?**
-   - Tak, przejrzyj kolekcję slajdów i usuń elementy w razie potrzeby.
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Oferuje bezpłatną wersję próbną w celach ewaluacyjnych; licencje są dostępne do kupienia.
-5. **Jakie formaty obsługuje Aspose.Slides?**
-   - Obsługuje formaty PPT, PPTX, PDF i inne, co czyni je wszechstronnym rozwiązaniem do różnych zastosowań.
+
+**Czym jest Aspose.Slides dla Java?**  
+Kompleksowa biblioteka umożliwiająca programowe zarządzanie prezentacjami.
+
+**Jak radzić sobie z wyjątkami podczas usuwania slajdów?**  
+Wykorzystaj bloki try-catch-finally do efektywnego zarządzania zasobami.
+
+**Czy mogę usunąć kilka slajdów jednocześnie?**  
+Tak, przejrzyj kolekcję slajdów i usuń elementy w razie potrzeby.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Oferuje bezpłatną wersję próbną w celach ewaluacyjnych; licencje są dostępne do kupienia.
+
+**Jakie formaty obsługuje Aspose.Slides?**  
+Obsługuje formaty PPT, PPTX, PDF i inne, co czyni je wszechstronnym rozwiązaniem do różnych zastosowań.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

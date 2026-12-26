@@ -174,16 +174,21 @@ Optimizing performance is crucial, especially for large datasets. Here are some 
 By following this tutorial, you've learned how to create and customize a TreeMap chart in PowerPoint using Aspose.Slides for Java. This powerful feature can enhance your presentations by providing clear insights into hierarchical data structures. To further explore Aspose.Slides capabilities, consider diving into other chart types and advanced customization options.
 
 ## FAQ Section
-1. **Can I use Aspose.Slides without a license?**
-   - Yes, you can try it with limited functionality using the free trial version.
-2. **How do I update to a newer version of Aspose.Slides?**
-   - Replace your current dependency in `pom.xml` or `build.gradle` with the new version number and recompile your project.
-3. **What if my chart data exceeds memory limits?**
-   - Optimize data handling by processing smaller chunks or using more efficient algorithms.
-4. **Is Aspose.Slides compatible with all Java environments?**
-   - It requires JDK 16 or later; ensure compatibility before setup.
-5. **Can I customize the look of TreeMap charts further?**
-   - Yes, explore additional styling options within the API documentation for deeper customization.
+
+**Can I use Aspose.Slides without a license?**  
+Yes, you can try it with limited functionality using the free trial version.
+
+**How do I update to a newer version of Aspose.Slides?**  
+Replace your current dependency in `pom.xml` or `build.gradle` with the new version number and recompile your project.
+
+**What if my chart data exceeds memory limits?**  
+Optimize data handling by processing smaller chunks or using more efficient algorithms.
+
+**Is Aspose.Slides compatible with all Java environments?**  
+It requires JDK 16 or later; ensure compatibility before setup.
+
+**Can I customize the look of TreeMap charts further?**  
+Yes, explore additional styling options within the API documentation for deeper customization.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

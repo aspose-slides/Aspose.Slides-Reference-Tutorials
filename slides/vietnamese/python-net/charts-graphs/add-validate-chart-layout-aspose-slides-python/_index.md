@@ -152,16 +152,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác do Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và khám phá các khả năng của thư viện.
-2. **Aspose.Slides hỗ trợ những loại biểu đồ nào?**
-   - Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ cột, biểu đồ tròn, biểu đồ đường, biểu đồ thanh và nhiều loại khác.
-3. **Tôi phải xử lý các trường hợp ngoại lệ trong quá trình xác thực biểu đồ như thế nào?**
-   - Triển khai các khối try-except xung quanh phương thức xác thực để phát hiện và quản lý mọi lỗi một cách chính xác.
-4. **Có thể tùy chỉnh thêm giao diện biểu đồ không?**
-   - Chắc chắn rồi! Aspose.Slides cho phép tùy chỉnh rộng rãi các thành phần biểu đồ như màu sắc, phông chữ và kiểu dáng.
-5. **Tôi có thể xuất biểu đồ ở các định dạng khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng tệp bao gồm PDF, SVG và tệp hình ảnh như PNG hoặc JPEG.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và khám phá các khả năng của thư viện.
+
+**Aspose.Slides hỗ trợ những loại biểu đồ nào?**  
+Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ cột, biểu đồ tròn, biểu đồ đường, biểu đồ thanh và nhiều loại khác.
+
+**Tôi phải xử lý các trường hợp ngoại lệ trong quá trình xác thực biểu đồ như thế nào?**  
+Triển khai các khối try-except xung quanh phương thức xác thực để phát hiện và quản lý mọi lỗi một cách chính xác.
+
+**Có thể tùy chỉnh thêm giao diện biểu đồ không?**  
+Chắc chắn rồi! Aspose.Slides cho phép tùy chỉnh rộng rãi các thành phần biểu đồ như màu sắc, phông chữ và kiểu dáng.
+
+**Tôi có thể xuất biểu đồ ở các định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng tệp bao gồm PDF, SVG và tệp hình ảnh như PNG hoặc JPEG.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

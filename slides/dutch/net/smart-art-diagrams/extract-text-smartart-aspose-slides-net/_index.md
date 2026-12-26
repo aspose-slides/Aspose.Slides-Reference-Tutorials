@@ -132,16 +132,21 @@ In deze tutorial hebben we onderzocht hoe je tekst uit SmartArt-knooppunten kunt
 Om uw toepassing verder te verbeteren, kunt u de extra functies van Aspose.Slides uitproberen. U kunt bijvoorbeeld de lay-out van dia's wijzigen of presentaties naar andere formaten converteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het beheren van PowerPoint-bestanden in .NET-toepassingen.
-2. **Hoe krijg ik een gratis proefversie van Aspose.Slides?**
-   - Bezoek de Aspose-website en download het proefpakket om het meteen te kunnen gebruiken.
-3. **Kan ik tekst uit niet-SmartArt-vormen halen?**
-   - Ja, maar voor deze vormen heb je andere methoden nodig.
-4. **Wat zijn enkele veelvoorkomende fouten bij het extraheren van tekst uit SmartArt-knooppunten?**
-   - Veelvoorkomende problemen zijn onder meer null reference-uitzonderingen en onjuiste bestandspaden.
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**
-   - Maak gebruik van efficiënte technieken voor gegevensverwerking en beheer het geheugen effectief in .NET.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het beheren van PowerPoint-bestanden in .NET-toepassingen.
+
+**Hoe krijg ik een gratis proefversie van Aspose.Slides?**  
+Bezoek de Aspose-website en download het proefpakket om het meteen te kunnen gebruiken.
+
+**Kan ik tekst uit niet-SmartArt-vormen halen?**  
+Ja, maar voor deze vormen heb je andere methoden nodig.
+
+**Wat zijn enkele veelvoorkomende fouten bij het extraheren van tekst uit SmartArt-knooppunten?**  
+Veelvoorkomende problemen zijn onder meer null reference-uitzonderingen en onjuiste bestandspaden.
+
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**  
+Maak gebruik van efficiënte technieken voor gegevensverwerking en beheer het geheugen effectief in .NET.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/)

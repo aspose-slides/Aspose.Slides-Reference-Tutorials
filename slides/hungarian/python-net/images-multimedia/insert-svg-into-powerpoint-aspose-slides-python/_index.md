@@ -142,16 +142,20 @@ Fontold meg a különböző diaelrendezések és az Aspose.Slides által kínál
 
 ## GYIK szekció
 
-1. **Mi az az SVG fájl?**
-   Az SVG (Scalable Vector Graphics) fájl olyan vektorképeket tartalmaz, amelyek minőségromlás nélkül méretezhetők, így ideálisak a részletes grafikákhoz prezentációkban.
-2. **Beszúrhatok több SVG fájlt egyetlen prezentációba?**
-   Igen, több SVG-útvonalon is végigmehetsz, és mindegyiket hozzáadhatod különböző diákhoz a vázolt módszerrel.
-3. **Hogyan kezeljem a nagy SVG fájlokat?**
-   Optimalizáld az SVG-idet egyszerűsítéssel vagy tömörítéssel a beszúrás előtt.
-4. **Milyen gyakori hibák fordulnak elő az Aspose.Slides Pythonban történő használatakor?**
-   Gyakori problémák közé tartoznak a helytelen fájlelérési utak, a hiányzó függőségek és a könyvtárak verzióeltérései.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   Igen, részletes dokumentáció és egy támogató közösségi fórum áll rendelkezésre a segítségedre.
+**Mi az az SVG fájl?**  
+Az SVG (Scalable Vector Graphics) fájl olyan vektorképeket tartalmaz, amelyek minőségromlás nélkül méretezhetők, így ideálisak a részletes grafikákhoz prezentációkban.
+
+**Beszúrhatok több SVG fájlt egyetlen prezentációba?**  
+Igen, több SVG-útvonalon is végigmehetsz, és mindegyiket hozzáadhatod különböző diákhoz a vázolt módszerrel.
+
+**Hogyan kezeljem a nagy SVG fájlokat?**  
+Optimalizáld az SVG-idet egyszerűsítéssel vagy tömörítéssel a beszúrás előtt.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Slides Pythonban történő használatakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak, a hiányzó függőségek és a könyvtárak verzióeltérései.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, részletes dokumentáció és egy támogató közösségi fórum áll rendelkezésre a segítségedre.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

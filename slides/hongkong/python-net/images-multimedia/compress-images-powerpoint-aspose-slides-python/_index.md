@@ -99,16 +99,22 @@ print("Compressed presentation size:", compressed_size)  # 以位元組為單位
 探索 Aspose.Slides 的更多功能，進一步增強您的簡報檔案。考慮嘗試不同的影像格式或自動執行多張投影片的壓縮過程。
 **試用**：立即實施此解決方案，開始壓縮簡報中的影像！
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 用於以程式設計方式處理 PowerPoint 簡報的程式庫。
-2. **我可以一次壓縮簡報中的所有影像嗎？**
-   - 是的，遍歷所有幻燈片和圖像幀以應用壓縮。
-3. **壓縮影像會嚴重影響其品質嗎？**
-   - 品質可能會有所下降；選擇平衡尺寸和清晰度的 DPI。
-4. **Aspose.Slides 可以免費使用嗎？**
-   - 您可以從免費試用開始，但完整功能需要購買許可證。
-5. **如何同時處理多個簡報？**
-   - 編寫循環遍歷包含 PowerPoint 檔案的目錄的腳本以進行批次處理。
+
+**什麼是 Aspose.Slides？**  
+用於以程式設計方式處理 PowerPoint 簡報的程式庫。
+
+**我可以一次壓縮簡報中的所有影像嗎？**  
+是的，遍歷所有幻燈片和圖像幀以應用壓縮。
+
+**壓縮影像會嚴重影響其品質嗎？**  
+品質可能會有所下降；選擇平衡尺寸和清晰度的 DPI。
+
+**Aspose.Slides 可以免費使用嗎？**  
+您可以從免費試用開始，但完整功能需要購買許可證。
+
+**如何同時處理多個簡報？**  
+編寫循環遍歷包含 PowerPoint 檔案的目錄的腳本以進行批次處理。
+
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)
 - [下載 Aspose.Slides](https://releases.aspose.com/slides/python-net/)

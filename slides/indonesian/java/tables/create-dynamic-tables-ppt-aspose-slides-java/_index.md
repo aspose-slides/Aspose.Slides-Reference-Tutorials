@@ -199,20 +199,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan memformat tabel di P
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?**
-   - Tambahkan ketergantungan melalui Maven atau Gradle, atau unduh langsung dari halaman rilis Aspose.
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Tambahkan ketergantungan melalui Maven atau Gradle, atau unduh langsung dari halaman rilis Aspose.
 
-2. **Bisakah saya menggabungkan lebih dari dua sel yang berdekatan?**
-   - Ya, Anda dapat menentukan rentang baris dan kolom untuk digabungkan menggunakan `mergeCells()` metode.
+**Bisakah saya menggabungkan lebih dari dua sel yang berdekatan?**  
+Ya, Anda dapat menentukan rentang baris dan kolom untuk digabungkan menggunakan `mergeCells()` metode.
 
-3. **Apa yang harus saya lakukan jika berkas presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan jalur keluaran benar dan aplikasi Anda memiliki izin menulis untuk direktori tersebut.
+**Apa yang harus saya lakukan jika berkas presentasi saya tidak tersimpan dengan benar?**  
+Pastikan jalur keluaran benar dan aplikasi Anda memiliki izin menulis untuk direktori tersebut.
 
-4. **Bagaimana pemisahan sel memengaruhi sel yang digabungkan?**
-   - Memisahkan sel yang digabungkan akan membaginya menjadi unit-unit yang lebih kecil, yang dapat disesuaikan sesuai kebutuhan.
+**Bagaimana pemisahan sel memengaruhi sel yang digabungkan?**  
+Memisahkan sel yang digabungkan akan membaginya menjadi unit-unit yang lebih kecil, yang dapat disesuaikan sesuai kebutuhan.
 
-5. **Apakah Aspose.Slides Java gratis untuk digunakan?**
-   - Anda dapat memulai dengan versi uji coba; namun, untuk penggunaan berkelanjutan di luar masa evaluasi, Anda perlu membeli lisensi atau mengajukan lisensi sementara.
+**Apakah Aspose.Slides Java gratis untuk digunakan?**  
+Anda dapat memulai dengan versi uji coba; namun, untuk penggunaan berkelanjutan di luar masa evaluasi, Anda perlu membeli lisensi atau mengajukan lisensi sementara.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

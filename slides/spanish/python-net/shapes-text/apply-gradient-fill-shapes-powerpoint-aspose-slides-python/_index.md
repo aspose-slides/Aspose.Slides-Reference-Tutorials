@@ -155,16 +155,20 @@ Para mayor exploración:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca para trabajar con presentaciones de PowerPoint mediante programación utilizando Python.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice pip: `pip install aspose.slides`.
-3. **¿Puedo aplicar degradados a otras formas?**
-   - Sí, se pueden aplicar rellenos degradados a varias formas compatibles con Aspose.Slides.
-4. **¿Cuáles son algunas alternativas para crear presentaciones en Python?**
-   - Otras bibliotecas incluyen `python-pptx` y `pptx`.
-5. **¿Cómo manejo los errores con rellenos degradados?**
-   - Verifique los mensajes de error, asegúrese de que los parámetros sean correctos y verifique su instalación de Aspose.Slides.
+**¿Qué es Aspose.Slides?**  
+Una biblioteca para trabajar con presentaciones de PowerPoint mediante programación utilizando Python.
+
+**¿Cómo instalo Aspose.Slides?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo aplicar degradados a otras formas?**  
+Sí, se pueden aplicar rellenos degradados a varias formas compatibles con Aspose.Slides.
+
+**¿Cuáles son algunas alternativas para crear presentaciones en Python?**  
+Otras bibliotecas incluyen `python-pptx` y `pptx`.
+
+**¿Cómo manejo los errores con rellenos degradados?**  
+Verifique los mensajes de error, asegúrese de que los parámetros sean correctos y verifique su instalación de Aspose.Slides.
 
 ## Recursos
 

@@ -180,16 +180,20 @@ Experimente implementar esta solução no seu próximo projeto e veja a diferen�
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do PowerPoint?**
-   - Considere otimizar o conteúdo dos slides antes da conversão ou usar técnicas de processamento em lote.
-2. **Posso converter slides com elementos multimídia?**
-   - Sim, o Aspose.Slides suporta multimídia; certifique-se de que sua saída HTML possa renderizá-los corretamente.
-3. **Qual é a melhor maneira de gerenciar licenças para o Aspose.Slides?**
-   - Use licenças temporárias durante o desenvolvimento e adquira uma licença completa para ambientes de produção.
-4. **Como soluciono erros de conversão?**
-   - Verifique os logs de erros, certifique-se de que os caminhos dos arquivos estejam corretos e verifique se seu ambiente atende a todos os requisitos.
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
+**Como lidar com arquivos grandes do PowerPoint?**  
+Considere otimizar o conteúdo dos slides antes da conversão ou usar técnicas de processamento em lote.
+
+**Posso converter slides com elementos multimídia?**  
+Sim, o Aspose.Slides suporta multimídia; certifique-se de que sua saída HTML possa renderizá-los corretamente.
+
+**Qual é a melhor maneira de gerenciar licenças para o Aspose.Slides?**  
+Use licenças temporárias durante o desenvolvimento e adquira uma licença completa para ambientes de produção.
+
+**Como soluciono erros de conversão?**  
+Verifique os logs de erros, certifique-se de que os caminhos dos arquivos estejam corretos e verifique se seu ambiente atende a todos os requisitos.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
 
 ## Recursos
 - Documentação: [Aspose Slides .NET Docs](https://reference.aspose.com/slides/net/)

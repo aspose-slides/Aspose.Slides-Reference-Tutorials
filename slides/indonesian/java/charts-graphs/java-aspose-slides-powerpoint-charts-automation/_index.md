@@ -141,16 +141,21 @@ Mengoptimalkan kinerja sangat penting saat bekerja dengan presentasi besar:
 Anda telah mempelajari cara membuat dan menyesuaikan diagram PowerPoint menggunakan Aspose.Slides untuk Java. Dengan menguasai teknik-teknik ini, Anda dapat meningkatkan keterampilan otomatisasi presentasi Anda secara signifikan. Langkah selanjutnya dapat mencakup menjelajahi jenis diagram lain atau mengintegrasikan Aspose.Slides dengan alur data yang ada untuk pembaruan waktu nyata. Cobalah!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengajukan lisensi sementara?**
-   - Dapatkan lisensi sementara dari [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) dan menerapkannya dalam kode Anda.
-2. **Bisakah Aspose.Slides menangani jenis bagan lainnya?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bagan termasuk Garis, Pai, Batang, dll.
-3. **Apa saja masalah umum saat menambahkan grafik?**
-   - Pastikan Anda telah menambahkan dependensi yang benar dan menginisialisasi objek sebelum manipulasi.
-4. **Bagaimana cara memperbarui data pada bagan yang ada?**
-   - Akses rangkaian data bagan dan ubah nilainya secara langsung menggunakan API Aspose.Slides.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan pustaka Java lainnya?**
-   - Ya, dapat diintegrasikan secara mulus untuk meningkatkan fungsionalitas, seperti menambahkan pemrosesan data khusus atau fitur visualisasi.
+
+**Bagaimana cara mengajukan lisensi sementara?**  
+Dapatkan lisensi sementara dari [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) dan menerapkannya dalam kode Anda.
+
+**Bisakah Aspose.Slides menangani jenis bagan lainnya?**  
+Ya, Aspose.Slides mendukung berbagai jenis bagan termasuk Garis, Pai, Batang, dll.
+
+**Apa saja masalah umum saat menambahkan grafik?**  
+Pastikan Anda telah menambahkan dependensi yang benar dan menginisialisasi objek sebelum manipulasi.
+
+**Bagaimana cara memperbarui data pada bagan yang ada?**  
+Akses rangkaian data bagan dan ubah nilainya secara langsung menggunakan API Aspose.Slides.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan pustaka Java lainnya?**  
+Ya, dapat diintegrasikan secara mulus untuk meningkatkan fungsionalitas, seperti menambahkan pemrosesan data khusus atau fitur visualisasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

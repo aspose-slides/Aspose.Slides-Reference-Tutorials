@@ -147,20 +147,21 @@ Anda sekarang telah mempelajari cara menambahkan bingkai audio tertanam ke slide
 Untuk meningkatkan keterampilan Anda, bereksperimenlah dengan elemen multimedia lain atau otomatisasi pembuatan presentasi dalam proyek Anda. Pelajari lebih lanjut dokumentasi yang disediakan oleh Aspose untuk fungsi yang lebih canggih.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan salah satu perintah manajer paket yang dijelaskan sebelumnya untuk menambahkannya ke proyek Anda.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara direkomendasikan untuk mendapatkan fitur lengkap.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan salah satu perintah manajer paket yang dijelaskan sebelumnya untuk menambahkannya ke proyek Anda.
 
-3. **Format audio apa yang didukung oleh Aspose.Slides?**
-   - Format umum seperti MP3 dan WAV biasanya didukung; lihat dokumentasi untuk spesifikasinya.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara direkomendasikan untuk mendapatkan fitur lengkap.
 
-4. **Bagaimana cara memecahkan masalah pemutaran audio dalam slide?**
-   - Pastikan jalur file yang benar, periksa pengaturan volume, dan verifikasi kompatibilitas media dengan versi PowerPoint.
+**Format audio apa yang didukung oleh Aspose.Slides?**  
+Format umum seperti MP3 dan WAV biasanya didukung; lihat dokumentasi untuk spesifikasinya.
 
-5. **Apakah mungkin untuk mengotomatisasi pembuatan presentasi menggunakan Aspose.Slides?**
-   - Tentu saja! Aspose.Slides mendukung otomatisasi ekstensif melalui API-nya, ideal untuk pemrosesan batch atau pembuatan konten dinamis.
+**Bagaimana cara memecahkan masalah pemutaran audio dalam slide?**  
+Pastikan jalur file yang benar, periksa pengaturan volume, dan verifikasi kompatibilitas media dengan versi PowerPoint.
+
+**Apakah mungkin untuk mengotomatisasi pembuatan presentasi menggunakan Aspose.Slides?**  
+Tentu saja! Aspose.Slides mendukung otomatisasi ekstensif melalui API-nya, ideal untuk pemrosesan batch atau pembuatan konten dinamis.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

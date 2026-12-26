@@ -150,16 +150,21 @@ Você aprendeu a ajustar legendas de gráficos e valores de eixos usando o Aspos
 Pronto para levar suas habilidades de apresentação para o próximo nível? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides para .NET?**  
-   É uma biblioteca poderosa para criar e manipular apresentações do PowerPoint programaticamente.
-2. **Como posso obter uma licença para o Aspose.Slides?**  
-   Você pode obter uma avaliação gratuita ou comprar licenças através do [Site Aspose](https://purchase.aspose.com/buy).
-3. **É possível automatizar a criação de gráficos no PowerPoint com o Aspose.Slides?**  
-   Sim, você pode automatizar a adição e modificação de gráficos usando o Aspose.Slides para .NET.
-4. **Posso ajustar vários gráficos de uma só vez?**  
-   Embora este tutorial se concentre em gráficos únicos, o processamento em lote é possível por meio da iteração por slides e formas.
-5. **Quais são alguns erros comuns que devemos observar no Aspose.Slides?**  
-   Garanta as configurações corretas do caminho para documentos e licenças e gerencie os recursos com cuidado para evitar vazamentos de memória.
+
+**Para que é usado o Aspose.Slides para .NET?**  
+É uma biblioteca poderosa para criar e manipular apresentações do PowerPoint programaticamente.
+
+**Como posso obter uma licença para o Aspose.Slides?**  
+Você pode obter uma avaliação gratuita ou comprar licenças através do [Site Aspose](https://purchase.aspose.com/buy).
+
+**É possível automatizar a criação de gráficos no PowerPoint com o Aspose.Slides?**  
+Sim, você pode automatizar a adição e modificação de gráficos usando o Aspose.Slides para .NET.
+
+**Posso ajustar vários gráficos de uma só vez?**  
+Embora este tutorial se concentre em gráficos únicos, o processamento em lote é possível por meio da iteração por slides e formas.
+
+**Quais são alguns erros comuns que devemos observar no Aspose.Slides?**  
+Garanta as configurações corretas do caminho para documentos e licenças e gerencie os recursos com cuidado para evitar vazamentos de memória.
 
 ## Recursos
 - [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -157,16 +157,21 @@ Gefeliciteerd met het maken van een trechterdiagram met Aspose.Slides voor Pytho
 **Oproep tot actie**: Probeer deze oplossing eens in uw volgende presentatieproject!
 
 ## FAQ-sectie
-1. **Kan ik trechterdiagrammen maken voor meerdere dia's?**
-   - Ja, u kunt het proces voor het maken van de grafiek indien nodig op verschillende dia's herhalen.
-2. **Hoe kan ik gegevens dynamisch bijwerken?**
-   - Open en wijzig cellen in de werkmap voordat u ze aan de reeks toevoegt.
-3. **Is er een limiet aan het aantal categorieën?**
-   - Hoewel de praktische beperkingen afhangen van de leesbaarheid van de presentatie, ondersteunt Aspose.Slides uitgebreide categorielijsten.
-4. **Welke grafiektypen zijn beschikbaar in Aspose.Slides?**
-   - Aspose.Slides biedt verschillende diagrammen, zoals staafdiagrammen, lijndiagrammen, cirkeldiagrammen en meer. Bekijk [Aspose's grafiektypen](https://reference.aspose.com/slides/python-net/).
-5. **Hoe ga ik om met fouten tijdens het maken van een grafiek?**
-   - Gebruik try-except-blokken om uitzonderingen effectief op te sporen en te debuggen.
+
+**Kan ik trechterdiagrammen maken voor meerdere dia's?**  
+Ja, u kunt het proces voor het maken van de grafiek indien nodig op verschillende dia's herhalen.
+
+**Hoe kan ik gegevens dynamisch bijwerken?**  
+Open en wijzig cellen in de werkmap voordat u ze aan de reeks toevoegt.
+
+**Is er een limiet aan het aantal categorieën?**  
+Hoewel de praktische beperkingen afhangen van de leesbaarheid van de presentatie, ondersteunt Aspose.Slides uitgebreide categorielijsten.
+
+**Welke grafiektypen zijn beschikbaar in Aspose.Slides?**  
+Aspose.Slides biedt verschillende diagrammen, zoals staafdiagrammen, lijndiagrammen, cirkeldiagrammen en meer. Bekijk [Aspose's grafiektypen](https://reference.aspose.com/slides/python-net/).
+
+**Hoe ga ik om met fouten tijdens het maken van een grafiek?**  
+Gebruik try-except-blokken om uitzonderingen effectief op te sporen en te debuggen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

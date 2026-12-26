@@ -126,16 +126,21 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat jelsz�
 - Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) a fejlettebb funkciókért.
 
 ## GYIK szekció
-1. **Használhatok ideiglenes licencet a funkció teszteléséhez?**
-   - Igen, szerezz be egy ideiglenes licencet az Aspose weboldaláról, hogy korlátozás nélkül felfedezhesd a funkciókat.
-2. **Lehetséges különböző jelszavakat beállítani a PDF különböző részeihez?**
-   - Jelenleg az Aspose.Slides lehetővé teszi egyetlen jelszó beállítását a teljes dokumentumhoz.
-3. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Különböző formátumokat támogat, beleértve a PPTX-et és az ODP-t.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat ezzel a könyvtárral?**
-   - Használjon memóriakezelési gyakorlatokat, és selejtezzen objektumokat azonnal az erőforrások hatékony kezelése érdekében.
-5. **Integrálható ez a funkció webes alkalmazásokba?**
-   - Igen, az Aspose.Slides használható ASP.NET alkalmazásokban prezentációs fájlok szerveroldali feldolgozásához.
+
+**Használhatok ideiglenes licencet a funkció teszteléséhez?**  
+Igen, szerezz be egy ideiglenes licencet az Aspose weboldaláról, hogy korlátozás nélkül felfedezhesd a funkciókat.
+
+**Lehetséges különböző jelszavakat beállítani a PDF különböző részeihez?**  
+Jelenleg az Aspose.Slides lehetővé teszi egyetlen jelszó beállítását a teljes dokumentumhoz.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Különböző formátumokat támogat, beleértve a PPTX-et és az ODP-t.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat ezzel a könyvtárral?**  
+Használjon memóriakezelési gyakorlatokat, és selejtezzen objektumokat azonnal az erőforrások hatékony kezelése érdekében.
+
+**Integrálható ez a funkció webes alkalmazásokba?**  
+Igen, az Aspose.Slides használható ASP.NET alkalmazásokban prezentációs fájlok szerveroldali feldolgozásához.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

@@ -129,16 +129,20 @@ Ya aprendió a marcar formas como decorativas en PowerPoint con Aspose.Slides pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de marcar una forma como decorativa?**
-   - Asegura que los elementos visuales no interfieran con los lectores de pantalla, mejorando la accesibilidad.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para explorar sus capacidades.
-3. **¿Cómo puedo asegurarme de que mi presentación sea accesible?**
-   - Marque las formas no esenciales como decorativas y pruebe sus presentaciones utilizando herramientas de accesibilidad.
-4. **¿Qué pasa si la ruta de salida no existe?**
-   - Asegúrese de que el directorio especificado en `outFilePath` existe o créelo antes de guardar.
-5. **¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**
-   - Sí, con técnicas adecuadas de gestión de memoria, puedes trabajar con archivos grandes de manera eficaz.
+**¿Cuál es el propósito de marcar una forma como decorativa?**  
+Asegura que los elementos visuales no interfieran con los lectores de pantalla, mejorando la accesibilidad.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para explorar sus capacidades.
+
+**¿Cómo puedo asegurarme de que mi presentación sea accesible?**  
+Marque las formas no esenciales como decorativas y pruebe sus presentaciones utilizando herramientas de accesibilidad.
+
+**¿Qué pasa si la ruta de salida no existe?**  
+Asegúrese de que el directorio especificado en `outFilePath` existe o créelo antes de guardar.
+
+**¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**  
+Sí, con técnicas adecuadas de gestión de memoria, puedes trabajar con archivos grandes de manera eficaz.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

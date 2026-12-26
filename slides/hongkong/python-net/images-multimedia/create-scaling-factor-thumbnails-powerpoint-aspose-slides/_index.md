@@ -100,20 +100,20 @@ with shape.get_image(slides.ShapeThumbnailBounds.SHAPE, 2, 2) as image:
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides Python？**
-   - 它是一個用 Python 操作 PowerPoint 簡報的函式庫，允許建立、編輯和轉換幻燈片。
+**什麼是 Aspose.Slides Python？**  
+它是一個用 Python 操作 PowerPoint 簡報的函式庫，允許建立、編輯和轉換幻燈片。
 
-2. **如何安裝 Aspose.Slides Python？**
-   - 使用 pip： `pip install aspose。slides`.
+**如何安裝 Aspose.Slides Python？**  
+使用 pip： `pip install aspose。slides`.
 
-3. **我可以將此方法用於其他文件格式嗎？**
-   - Aspose.Slides 專為 PPTX 文件量身定制，同時支援多種格式；有關詳細信息，請參閱文件。
+**我可以將此方法用於其他文件格式嗎？**  
+Aspose.Slides 專為 PPTX 文件量身定制，同時支援多種格式；有關詳細信息，請參閱文件。
 
-4. **產生縮圖時常見問題有哪些？**
-   - 常見問題包括檔案路徑不正確和權限錯誤。
+**產生縮圖時常見問題有哪些？**  
+常見問題包括檔案路徑不正確和權限錯誤。
 
-5. **在哪裡可以找到有關 Aspose.Slides Python 的更多教學？**
-   - 訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和範例。
+**在哪裡可以找到有關 Aspose.Slides Python 的更多教學？**  
+訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和範例。
 
 ## 資源
 

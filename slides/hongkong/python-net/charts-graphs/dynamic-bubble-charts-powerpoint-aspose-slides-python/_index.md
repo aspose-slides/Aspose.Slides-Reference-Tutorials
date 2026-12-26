@@ -141,20 +141,20 @@ pres.save('dynamic_bubble_chart_scaling_out.pptx', slides.export.SaveFormat.PPTX
 
 ## 常見問題部分
 
-1. **Aspose.Slides for Python 用於什麼？**
-   - 它是一個用於以程式設計方式建立、修改和轉換 PowerPoint 簡報的庫。
+**Aspose.Slides for Python 用於什麼？**  
+它是一個用於以程式設計方式建立、修改和轉換 PowerPoint 簡報的庫。
 
-2. **如何調整氣泡尺寸至 150% 以上？**
-   - 調整 `bubble_size_scale` 屬性在合理範圍內調整為所需的值以保持可讀性。
+**如何調整氣泡尺寸至 150% 以上？**  
+調整 `bubble_size_scale` 屬性在合理範圍內調整為所需的值以保持可讀性。
 
-3. **Aspose.Slides 能有效處理大型資料集嗎？**
-   - 是的，透過適當的最佳化和結構，它可以有效地管理大量資料。
+**Aspose.Slides 能有效處理大型資料集嗎？**  
+是的，透過適當的最佳化和結構，它可以有效地管理大量資料。
 
-4. **在哪裡可以找到 Aspose.Slides 支援的更多圖表類型？**
-   - 請參閱 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得圖表選項的完整清單。
+**在哪裡可以找到 Aspose.Slides 支援的更多圖表類型？**  
+請參閱 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得圖表選項的完整清單。
 
-5. **如果我的簡報無法正確保存，我該怎麼辦？**
-   - 驗證您的檔案路徑和權限，並確保您在目錄中擁有必要的寫入存取權限。
+**如果我的簡報無法正確保存，我該怎麼辦？**  
+驗證您的檔案路徑和權限，並確保您在目錄中擁有必要的寫入存取權限。
 
 ## 資源
 

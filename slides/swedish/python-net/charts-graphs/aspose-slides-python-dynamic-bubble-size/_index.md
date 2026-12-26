@@ -142,16 +142,20 @@ För att utforska mer, dyk ner i [Aspose.Slides-dokumentation](https://reference
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt i Python.
-2. **Hur kan jag justera bubbelstorleken så att den representerar höjd istället för bredd?**
-   Ändra `BubbleSizeRepresentationType.WIDTH` till `BubbleSizeRepresentationType.HEIGHT`.
-3. **Kan jag använda Aspose.Slides med andra språk?**
-   Ja, den stöder flera programmeringsmiljöer inklusive .NET och Java.
-4. **Vilka är de främsta fördelarna med att använda Aspose.Slides?**
-   Det möjliggör automatisering vid sömlös skapande, modifiering och export av presentationer.
-5. **Kostar det något att använda Aspose.Slides för Python?**
-   En gratis provperiod är tillgänglig; kommersiell användning kräver dock köp av en licens.
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt i Python.
+
+**Hur kan jag justera bubbelstorleken så att den representerar höjd istället för bredd?**  
+Ändra `BubbleSizeRepresentationType.WIDTH` till `BubbleSizeRepresentationType.HEIGHT`.
+
+**Kan jag använda Aspose.Slides med andra språk?**  
+Ja, den stöder flera programmeringsmiljöer inklusive .NET och Java.
+
+**Vilka är de främsta fördelarna med att använda Aspose.Slides?**  
+Det möjliggör automatisering vid sömlös skapande, modifiering och export av presentationer.
+
+**Kostar det något att använda Aspose.Slides för Python?**  
+En gratis provperiod är tillgänglig; kommersiell användning kräver dock köp av en licens.
 
 ## Resurser
 

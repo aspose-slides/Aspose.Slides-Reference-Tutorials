@@ -121,16 +121,21 @@ You've now learned how to set the position of a chart's horizontal axis using As
 Experiment with different chart types and configurations to see what works best for your specific needs. Consider exploring other features of Aspose.Slides to further enhance your presentations.
 
 ## FAQ Section
-1. **Can I set the axis position on any chart type?**
-   - Yes, this feature is applicable across various chart types supported by Aspose.Slides.
-2. **What if my changes don't appear in the saved presentation?**
-   - Ensure you save the presentation using `pres.save()` after making your modifications.
-3. **How do I handle large presentations efficiently?**
-   - Use efficient data management practices and dispose of objects when they're no longer needed.
-4. **Can I integrate Aspose.Slides with other Java libraries?**
-   - Absolutely, Aspose.Slides can be seamlessly integrated with other Java tools and frameworks.
-5. **Where can I find more examples of chart customization?**
-   - Explore the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed guides and additional code samples.
+
+**Can I set the axis position on any chart type?**  
+Yes, this feature is applicable across various chart types supported by Aspose.Slides.
+
+**What if my changes don't appear in the saved presentation?**  
+Ensure you save the presentation using `pres.save()` after making your modifications.
+
+**How do I handle large presentations efficiently?**  
+Use efficient data management practices and dispose of objects when they're no longer needed.
+
+**Can I integrate Aspose.Slides with other Java libraries?**  
+Absolutely, Aspose.Slides can be seamlessly integrated with other Java tools and frameworks.
+
+**Where can I find more examples of chart customization?**  
+Explore the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed guides and additional code samples.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

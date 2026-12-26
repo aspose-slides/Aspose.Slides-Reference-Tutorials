@@ -157,20 +157,20 @@ Pronti a portare le vostre competenze di gestione delle presentazioni a un livel
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Una potente libreria che consente la manipolazione di presentazioni PowerPoint in ambienti .NET.
+**Che cos'è Aspose.Slides per .NET?**  
+Una potente libreria che consente la manipolazione di presentazioni PowerPoint in ambienti .NET.
 
-2. **Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**
-   - Ottimizzare l'utilizzo della memoria eliminando tempestivamente gli oggetti e utilizzando meccanismi di memorizzazione nella cache ove applicabile.
+**Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**  
+Ottimizzare l'utilizzo della memoria eliminando tempestivamente gli oggetti e utilizzando meccanismi di memorizzazione nella cache ove applicabile.
 
-3. **Posso estrarre gli stili di testo da tutte le diapositive contemporaneamente?**
-   - Sì, è possibile scorrere le forme di ogni diapositiva per accedere individualmente ai rispettivi stili efficaci.
+**Posso estrarre gli stili di testo da tutte le diapositive contemporaneamente?**  
+Sì, è possibile scorrere le forme di ogni diapositiva per accedere individualmente ai rispettivi stili efficaci.
 
-4. **L'utilizzo di Aspose.Slides per .NET ha un costo?**
-   - Sebbene sia disponibile una prova gratuita, per continuare a utilizzare il servizio è necessario acquistare una licenza o richiederne una temporanea.
+**L'utilizzo di Aspose.Slides per .NET ha un costo?**  
+Sebbene sia disponibile una prova gratuita, per continuare a utilizzare il servizio è necessario acquistare una licenza o richiederne una temporanea.
 
-5. **Posso modificare gli stili di testo dopo averli recuperati?**
-   - Sì, è possibile impostare nuove proprietà di stile a livello di programmazione una volta recuperate, consentendo la personalizzazione delle presentazioni al volo.
+**Posso modificare gli stili di testo dopo averli recuperati?**  
+Sì, è possibile impostare nuove proprietà di stile a livello di programmazione una volta recuperate, consentendo la personalizzazione delle presentazioni al volo.
 
 ## Risorse
 

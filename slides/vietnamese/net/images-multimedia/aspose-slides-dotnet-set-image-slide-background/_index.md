@@ -156,16 +156,20 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng hình ảnh ở bất kỳ định dạng nào làm hình nền không?**
-   - Có, các định dạng phổ biến như JPG và PNG đều được hỗ trợ.
-2. **Có giới hạn kích thước hình ảnh cho nền không?**
-   - Mặc dù không có giới hạn cứng nhắc, nhưng hình ảnh lớn hơn có thể làm chậm bài thuyết trình của bạn.
-3. **Làm thế nào để xử lý nhiều slide có cùng nền?**
-   - Lặp lại từng trang chiếu trong bài thuyết trình của bạn và áp dụng các cài đặt tương tự.
-4. **Tôi có thể thay đổi chế độ tô của hình nền không?**
-   - Có, các tùy chọn bao gồm `Stretch`, `Tile`, Và `Center`.
-5. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Khả năng lưu bài thuyết trình của bạn có thể bị hạn chế; hãy gia hạn hoặc đăng ký giấy phép tạm thời.
+**Tôi có thể sử dụng hình ảnh ở bất kỳ định dạng nào làm hình nền không?**  
+Có, các định dạng phổ biến như JPG và PNG đều được hỗ trợ.
+
+**Có giới hạn kích thước hình ảnh cho nền không?**  
+Mặc dù không có giới hạn cứng nhắc, nhưng hình ảnh lớn hơn có thể làm chậm bài thuyết trình của bạn.
+
+**Làm thế nào để xử lý nhiều slide có cùng nền?**  
+Lặp lại từng trang chiếu trong bài thuyết trình của bạn và áp dụng các cài đặt tương tự.
+
+**Tôi có thể thay đổi chế độ tô của hình nền không?**  
+Có, các tùy chọn bao gồm `Stretch`, `Tile`, Và `Center`.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Khả năng lưu bài thuyết trình của bạn có thể bị hạn chế; hãy gia hạn hoặc đăng ký giấy phép tạm thời.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

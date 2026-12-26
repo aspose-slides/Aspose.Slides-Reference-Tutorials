@@ -148,16 +148,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak özel yazı tipi ay
 
 ## SSS Bölümü
 
-1. **Yazı tiplerim yüklenmiyorsa ne yapmalıyım?**
-   - Dosya yollarını kontrol edin ve bayt dizilerinin doğru şekilde yüklendiğinden emin olun.
-2. **Bunu web uygulamalarıyla kullanabilir miyim?**
-   - Evet, ancak yazı tipi dosyalarınızın sunucunuzun ortamında erişilebilir olduğundan emin olun.
-3. **Lisanslama sorunlarıyla nasıl başa çıkabilirim?**
-   - Aspose'a bakın [lisans belgeleri](https://purchase.aspose.com/buy) yardım için.
-4. **Yükleyebileceğim yazı tipi sayısında bir sınırlama var mı?**
-   - Açık bir sınır yok ama çok fazla yazı tipi kullanıldığında performans düşebilir.
-5. **Bu yöntem diğer .NET uygulamalarında kullanılabilir mi?**
-   - Kesinlikle, çeşitli .NET projelerinde uygulanabilir.
+**Yazı tiplerim yüklenmiyorsa ne yapmalıyım?**  
+Dosya yollarını kontrol edin ve bayt dizilerinin doğru şekilde yüklendiğinden emin olun.
+
+**Bunu web uygulamalarıyla kullanabilir miyim?**  
+Evet, ancak yazı tipi dosyalarınızın sunucunuzun ortamında erişilebilir olduğundan emin olun.
+
+**Lisanslama sorunlarıyla nasıl başa çıkabilirim?**  
+Aspose'a bakın [lisans belgeleri](https://purchase.aspose.com/buy) yardım için.
+
+**Yükleyebileceğim yazı tipi sayısında bir sınırlama var mı?**  
+Açık bir sınır yok ama çok fazla yazı tipi kullanıldığında performans düşebilir.
+
+**Bu yöntem diğer .NET uygulamalarında kullanılabilir mi?**  
+Kesinlikle, çeşitli .NET projelerinde uygulanabilir.
 
 ## Kaynaklar
 

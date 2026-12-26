@@ -112,16 +112,20 @@ Megtanultad, hogyan használhatod az Aspose.Slides Pythonhoz való használatát
 
 ## GYIK szekció
 
-1. **Mit jelent az, ha egy alakzatot díszítőelemként jelölünk meg?**
-   - Ez biztosítja, hogy az alakzat helyzete és mérete változatlan maradjon az elrendezés módosítása során.
-2. **Hogyan tudom korlátozások nélkül tesztelni ezt a funkciót?**
-   - Szerezzen be egy ideiglenes licencet az Aspose-tól a teljes funkcionalitás feloldásához tesztelési célokra.
-3. **Használhatom az Aspose.Slides-t más Python könyvtárakkal?**
-   - Igen, jól integrálható különféle adatfeldolgozó és vizualizációs eszközökkel.
-4. **Mi van, ha az alakzat nincs helyesen megjelölve dekoratívként?**
-   - Győződjön meg róla, hogy beállította `is_decorative = True` közvetlenül a forma létrehozása után.
-5. **Vannak-e korlátozások a formák díszítőként való megjelölésére?**
-   - A dekorációs tulajdonságok elsősorban az elrendezés módosítása során érvényesek, és nem feltétlenül befolyásolják a létrehozás utáni manuális korrekciókat.
+**Mit jelent az, ha egy alakzatot díszítőelemként jelölünk meg?**  
+Ez biztosítja, hogy az alakzat helyzete és mérete változatlan maradjon az elrendezés módosítása során.
+
+**Hogyan tudom korlátozások nélkül tesztelni ezt a funkciót?**  
+Szerezzen be egy ideiglenes licencet az Aspose-tól a teljes funkcionalitás feloldásához tesztelési célokra.
+
+**Használhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Igen, jól integrálható különféle adatfeldolgozó és vizualizációs eszközökkel.
+
+**Mi van, ha az alakzat nincs helyesen megjelölve dekoratívként?**  
+Győződjön meg róla, hogy beállította `is_decorative = True` közvetlenül a forma létrehozása után.
+
+**Vannak-e korlátozások a formák díszítőként való megjelölésére?**  
+A dekorációs tulajdonságok elsősorban az elrendezés módosítása során érvényesek, és nem feltétlenül befolyásolják a létrehozás utáni manuális korrekciókat.
 
 ## Erőforrás
 

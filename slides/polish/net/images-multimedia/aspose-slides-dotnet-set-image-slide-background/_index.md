@@ -156,16 +156,20 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć 
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać jako tła obrazów w dowolnym formacie?**
-   - Tak, obsługiwane są popularne formaty, takie jak JPG i PNG.
-2. **Czy istnieje limit rozmiaru obrazu tła?**
-   - Choć nie ma sztywnego limitu, większe obrazy mogą spowolnić prezentację.
-3. **Jak radzić sobie z wieloma slajdami o tym samym tle?**
-   - Przejrzyj wszystkie slajdy prezentacji i zastosuj te same ustawienia.
-4. **Czy mogę zmienić tryb wypełnienia obrazu tła?**
-   - Tak, opcje obejmują `Stretch`, `Tile`, I `Center`.
-5. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Możliwość zapisywania prezentacji może być ograniczona. Odnów licencję lub ubiegaj się o licencję tymczasową.
+**Czy mogę używać jako tła obrazów w dowolnym formacie?**  
+Tak, obsługiwane są popularne formaty, takie jak JPG i PNG.
+
+**Czy istnieje limit rozmiaru obrazu tła?**  
+Choć nie ma sztywnego limitu, większe obrazy mogą spowolnić prezentację.
+
+**Jak radzić sobie z wieloma slajdami o tym samym tle?**  
+Przejrzyj wszystkie slajdy prezentacji i zastosuj te same ustawienia.
+
+**Czy mogę zmienić tryb wypełnienia obrazu tła?**  
+Tak, opcje obejmują `Stretch`, `Tile`, I `Center`.
+
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Możliwość zapisywania prezentacji może być ograniczona. Odnów licencję lub ubiegaj się o licencję tymczasową.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

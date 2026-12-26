@@ -116,16 +116,21 @@ Ao dominar as modificações de ajuste de forma com o Aspose.Slides para Python,
 Explore mais, experimentando diferentes formas e ajustes ou integrando esta funcionalidade a projetos maiores. Comece a implementar hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso modificar outras propriedades de forma além de ajustes?**
-   - Sim, o Aspose.Slides permite a manipulação de vários atributos de forma, como cor de preenchimento, estilo de linha e conteúdo de texto.
-2. **Como posso lidar com erros durante a modificação de forma?**
-   - Implemente blocos try-except para capturar exceções e registrar mensagens de erro para solução de problemas.
-3. **É possível reverter alterações feitas em formas?**
-   - Sim, ao armazenar os valores originais antes das modificações, você pode reverter para eles se necessário.
-4. **Quais são alguns problemas comuns ao usar o Aspose.Slides?**
-   - Problemas típicos incluem erros de caminho de arquivo ou índices de forma incorretos; certifique-se de que os caminhos e referências de índice sejam precisos.
-5. **Como integro essa funcionalidade em um aplicativo web?**
-   - Use estruturas como Flask ou Django para criar endpoints que processam arquivos do PowerPoint via Aspose.Slides.
+
+**Posso modificar outras propriedades de forma além de ajustes?**  
+Sim, o Aspose.Slides permite a manipulação de vários atributos de forma, como cor de preenchimento, estilo de linha e conteúdo de texto.
+
+**Como posso lidar com erros durante a modificação de forma?**  
+Implemente blocos try-except para capturar exceções e registrar mensagens de erro para solução de problemas.
+
+**É possível reverter alterações feitas em formas?**  
+Sim, ao armazenar os valores originais antes das modificações, você pode reverter para eles se necessário.
+
+**Quais são alguns problemas comuns ao usar o Aspose.Slides?**  
+Problemas típicos incluem erros de caminho de arquivo ou índices de forma incorretos; certifique-se de que os caminhos e referências de índice sejam precisos.
+
+**Como integro essa funcionalidade em um aplicativo web?**  
+Use estruturas como Flask ou Django para criar endpoints que processam arquivos do PowerPoint via Aspose.Slides.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

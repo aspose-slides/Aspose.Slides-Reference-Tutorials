@@ -130,16 +130,21 @@ Artık Python'da Aspose.Slides kullanarak çeşitli animasyon efektlerini nasıl
 **Harekete Geçme Çağrısı:** Bu teknikleri bugün uygulamaya başlayın ve sunum becerilerinizi bir üst seviyeye taşıyın!
 
 ## SSS Bölümü
-1. **Nedir? `EffectType` Aspose.Slides'da mı?**
-   - Sunumlarınıza uygulayabileceğiniz farklı animasyon efektlerini tanımlayan bir listedir.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme mevcuttur. Genişletilmiş test veya üretim kullanımı için geçici veya tam lisans edinin.
-3. **Aspose.Slides tarafından desteklenen tek dil Python mudur?**
-   - Hayır, .NET ve Java dahil olmak üzere birden fazla dili destekler.
-4. **Mevcut sunumlara animasyonları nasıl entegre edebilirim?**
-   - Sununuzu Aspose.Slides'ın API'sini kullanarak yükleyin ve belirli slaytlara veya öğelere animasyonlar uygulayın.
-5. **Python'da Aspose.Slides'ı kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında kurulum hataları, hatalı içe aktarmalar ve lisans etkinleştirme sorunları yer almaktadır.
+
+**Nedir? `EffectType` Aspose.Slides'da mı?**  
+Sunumlarınıza uygulayabileceğiniz farklı animasyon efektlerini tanımlayan bir listedir.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur. Genişletilmiş test veya üretim kullanımı için geçici veya tam lisans edinin.
+
+**Aspose.Slides tarafından desteklenen tek dil Python mudur?**  
+Hayır, .NET ve Java dahil olmak üzere birden fazla dili destekler.
+
+**Mevcut sunumlara animasyonları nasıl entegre edebilirim?**  
+Sununuzu Aspose.Slides'ın API'sini kullanarak yükleyin ve belirli slaytlara veya öğelere animasyonlar uygulayın.
+
+**Python'da Aspose.Slides'ı kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında kurulum hataları, hatalı içe aktarmalar ve lisans etkinleştirme sorunları yer almaktadır.
 
 ## Kaynaklar
 - [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/python-net/)

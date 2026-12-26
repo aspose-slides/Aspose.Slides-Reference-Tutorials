@@ -150,16 +150,21 @@ Door deze functies onder de knie te krijgen, kunt u uw Java-applicaties uitbreid
 - Ontdek andere Aspose-producten die aansluiten bij uw zakelijke behoeften.
 
 ## FAQ-sectie
-1. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer het geheugengebruik door het weg te gooien `Presentation` objecten snel en het verwerken van dia’s in batches.
-2. **Kan ik Aspose.Slides gebruiken met Java-webapplicaties?**
-   - Ja, het is volledig compatibel met webomgevingen. Zorg ervoor dat uw server voldoende resources heeft om presentatiebestanden te verwerken.
-3. **Wat zijn de beperkingen van de gratis proefversie?**
-   - De gratis proefperiode omvat doorgaans watermerken en een beperkt aantal bewerkingen per document.
-4. **Hoe kan ik miniaturen efficiënt bijwerken?**
-   - Gebruik `setRefreshThumbnail(true)` alleen als het nodig is, aangezien het verversen van thumbnails veel bronnen kan kosten.
-5. **Zijn er alternatieve methoden om dia's te wissen, behalve het verwijderen van vormen?**
-   - Het wissen van vormen is eenvoudig, maar u kunt ook afzonderlijke elementen programmatisch vervangen of wijzigen voor meer gedetailleerde controle.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer het geheugengebruik door het weg te gooien `Presentation` objecten snel en het verwerken van dia’s in batches.
+
+**Kan ik Aspose.Slides gebruiken met Java-webapplicaties?**  
+Ja, het is volledig compatibel met webomgevingen. Zorg ervoor dat uw server voldoende resources heeft om presentatiebestanden te verwerken.
+
+**Wat zijn de beperkingen van de gratis proefversie?**  
+De gratis proefperiode omvat doorgaans watermerken en een beperkt aantal bewerkingen per document.
+
+**Hoe kan ik miniaturen efficiënt bijwerken?**  
+Gebruik `setRefreshThumbnail(true)` alleen als het nodig is, aangezien het verversen van thumbnails veel bronnen kan kosten.
+
+**Zijn er alternatieve methoden om dia's te wissen, behalve het verwijderen van vormen?**  
+Het wissen van vormen is eenvoudig, maar u kunt ook afzonderlijke elementen programmatisch vervangen of wijzigen voor meer gedetailleerde controle.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

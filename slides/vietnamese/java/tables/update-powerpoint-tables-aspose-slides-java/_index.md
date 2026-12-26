@@ -155,20 +155,20 @@ Sẵn sàng bắt đầu chưa? Hãy triển khai các giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý nhiều bảng trên một slide?**
-   - Lặp lại tất cả các hình dạng như minh họa, xử lý từng bảng khi cần.
+**Làm thế nào để xử lý nhiều bảng trên một slide?**  
+Lặp lại tất cả các hình dạng như minh họa, xử lý từng bảng khi cần.
 
-2. **Aspose.Slides có thể cập nhật biểu đồ trong bài thuyết trình không?**
-   - Có, Aspose.Slides hỗ trợ cập nhật dữ liệu biểu đồ theo chương trình.
+**Aspose.Slides có thể cập nhật biểu đồ trong bài thuyết trình không?**  
+Có, Aspose.Slides hỗ trợ cập nhật dữ liệu biểu đồ theo chương trình.
 
-3. **Có thể ghép hai tệp PowerPoint bằng Aspose.Slides không?**
-   - Hoàn toàn có thể! Bạn có thể thêm slide từ bài thuyết trình này sang bài thuyết trình khác.
+**Có thể ghép hai tệp PowerPoint bằng Aspose.Slides không?**  
+Hoàn toàn có thể! Bạn có thể thêm slide từ bài thuyết trình này sang bài thuyết trình khác.
 
-4. **Tôi phải làm sao nếu gặp phải tình trạng rò rỉ tài nguyên khi sử dụng Aspose.Slides?**
-   - Đảm bảo bạn đóng tất cả `Presentation` các đối tượng sau khi sử dụng bằng cách gọi `dispose()` phương pháp.
+**Tôi phải làm sao nếu gặp phải tình trạng rò rỉ tài nguyên khi sử dụng Aspose.Slides?**  
+Đảm bảo bạn đóng tất cả `Presentation` các đối tượng sau khi sử dụng bằng cách gọi `dispose()` phương pháp.
 
-5. **Tôi có thể tìm thêm ví dụ về cách làm việc với bảng PowerPoint bằng Java ở đâu?**
-   - Kiểm tra các [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
+**Tôi có thể tìm thêm ví dụ về cách làm việc với bảng PowerPoint bằng Java ở đâu?**  
+Kiểm tra các [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
 
 ## Tài nguyên
 

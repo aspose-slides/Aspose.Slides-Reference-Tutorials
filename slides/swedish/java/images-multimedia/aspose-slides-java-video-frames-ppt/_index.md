@@ -171,16 +171,20 @@ Du har nu bemästrat grunderna i att lägga till videobildrutor i PowerPoint-pre
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag Aspose.Slides för mitt första projekt?**
-   - Använd Maven eller Gradle för att inkludera biblioteket i dina projektberoenden.
-2. **Kan jag lägga till videor från olika format?**
-   - Ja, Aspose.Slides stöder olika videoformat.
-3. **Vad ska jag tänka på när jag lägger till stora videor?**
-   - Optimera dina videofiler för storlek och prestanda.
-4. **Hur felsöker jag problem med videouppspelning i bilder?**
-   - Se till att videoformatet stöds och kontrollera filsökvägarna.
-5. **Finns det begränsningar för bildstorlekar i videor?**
-   - Ramstorlekarna bör passa inom dina bildmått; testa olika konfigurationer för bästa resultat.
+**Hur konfigurerar jag Aspose.Slides för mitt första projekt?**  
+Använd Maven eller Gradle för att inkludera biblioteket i dina projektberoenden.
+
+**Kan jag lägga till videor från olika format?**  
+Ja, Aspose.Slides stöder olika videoformat.
+
+**Vad ska jag tänka på när jag lägger till stora videor?**  
+Optimera dina videofiler för storlek och prestanda.
+
+**Hur felsöker jag problem med videouppspelning i bilder?**  
+Se till att videoformatet stöds och kontrollera filsökvägarna.
+
+**Finns det begränsningar för bildstorlekar i videor?**  
+Ramstorlekarna bör passa inom dina bildmått; testa olika konfigurationer för bästa resultat.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

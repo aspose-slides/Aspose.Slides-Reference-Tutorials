@@ -134,16 +134,21 @@ Megtanultad, hogyan használhatod az Aspose.Slides Java-verzióját PDF dokument
 Készen állsz a kezdésre? Merülj el az alábbi forrásokban, hogy elmélyítsd tudásodat!
 
 ## GYIK szekció
-1. **Konvertálhatok egyszerre több PDF fájlt?**
-   - Jelenleg minden egyes PDF-fájlhoz külön kell futtatni a folyamatot.
-2. **Van ingyenes verziója az Aspose.Slides-nak?**
-   - Igen, tesztelési célokra elérhető egy próbaverzió.
-3. **Milyen formátumokat lehet konvertálni a PPTX-en kívül?**
-   - Az Aspose.Slides több prezentációs formátumot is támogat, például a PPT-t és az ODP-t.
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Győződjön meg arról, hogy a rendszerében elegendő memória van, és ha lehetséges, fontolja meg a fájl kisebb részekre bontását.
-5. **Hol találok további példákat az Aspose.Slides Java-beli használatára?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókat és kódmintákat biztosít.
+
+**Konvertálhatok egyszerre több PDF fájlt?**  
+Jelenleg minden egyes PDF-fájlhoz külön kell futtatni a folyamatot.
+
+**Van ingyenes verziója az Aspose.Slides-nak?**  
+Igen, tesztelési célokra elérhető egy próbaverzió.
+
+**Milyen formátumokat lehet konvertálni a PPTX-en kívül?**  
+Az Aspose.Slides több prezentációs formátumot is támogat, például a PPT-t és az ODP-t.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Győződjön meg arról, hogy a rendszerében elegendő memória van, és ha lehetséges, fontolja meg a fájl kisebb részekre bontását.
+
+**Hol találok további példákat az Aspose.Slides Java-beli használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókat és kódmintákat biztosít.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel tovább itt: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).

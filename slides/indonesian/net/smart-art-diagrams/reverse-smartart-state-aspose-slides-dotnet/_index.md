@@ -140,20 +140,20 @@ Langkah selanjutnya? Pertimbangkan untuk menjelajahi manipulasi SmartArt lainnya
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka untuk membuat dan memanipulasi file PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka untuk membuat dan memanipulasi file PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bisakah saya membalik status tipe tata letak SmartArt apa pun?**
-   - Ya, selama tata letak yang Anda pilih mendukung pembalikan arah.
+**Bisakah saya membalik status tipe tata letak SmartArt apa pun?**  
+Ya, selama tata letak yang Anda pilih mendukung pembalikan arah.
 
-3. **Bagaimana cara memecahkan masalah dengan Aspose.Slides?**
-   - Periksa dokumentasi atau forum resmi untuk solusi dan dukungan.
+**Bagaimana cara memecahkan masalah dengan Aspose.Slides?**  
+Periksa dokumentasi atau forum resmi untuk solusi dan dukungan.
 
-4. **Apakah ada batasan jumlah grafik SmartArt per slide?**
-   - Tidak secara spesifik, tetapi kinerja dapat bervariasi berdasarkan kompleksitas konten secara keseluruhan.
+**Apakah ada batasan jumlah grafik SmartArt per slide?**  
+Tidak secara spesifik, tetapi kinerja dapat bervariasi berdasarkan kompleksitas konten secara keseluruhan.
 
-5. **Apa cara terbaik untuk mempelajari lebih lanjut tentang fitur Aspose.Slides?**
-   - Jelajahi [dokumentasi resmi](https://reference.aspose.com/slides/net/) dan bereksperimen dengan proyek sampel.
+**Apa cara terbaik untuk mempelajari lebih lanjut tentang fitur Aspose.Slides?**  
+Jelajahi [dokumentasi resmi](https://reference.aspose.com/slides/net/) dan bereksperimen dengan proyek sampel.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

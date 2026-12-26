@@ -154,16 +154,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint'te tablo oluşturma ve biçi
 Sonraki adımlar arasında gelişmiş slayt özelleştirme seçeneklerini keşfetmek veya Aspose.Slides'ı daha büyük uygulamalara entegre etmek yer alıyor. Bugün projelerinizde deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak sağlayan bir kütüphanedir.
-2. **Aspose.Slides'ı ticari amaçlarla kullanabilir miyim?**
-   - Evet, Aspose'dan satın alınan uygun bir lisansla.
-3. **Tablolardaki büyük veri kümelerini nasıl işlerim?**
-   - Verileri birden fazla slayta bölmeyi veya etkili bellek yönetimi tekniklerini kullanmayı düşünün.
-4. **PPTX dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Slides PDF ve resimler gibi çeşitli PowerPoint ve sunum formatlarını destekler.
-5. **Tablo kenarlıklarım beklendiği gibi görüntülenmezse ne olur?**
-   - Sınır ayarlarınızın doğru şekilde belirtildiğinden emin olun; güncellemeleri kontrol edin veya bilinen sorunlar için belgelere bakın.
+
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak sağlayan bir kütüphanedir.
+
+**Aspose.Slides'ı ticari amaçlarla kullanabilir miyim?**  
+Evet, Aspose'dan satın alınan uygun bir lisansla.
+
+**Tablolardaki büyük veri kümelerini nasıl işlerim?**  
+Verileri birden fazla slayta bölmeyi veya etkili bellek yönetimi tekniklerini kullanmayı düşünün.
+
+**PPTX dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Slides PDF ve resimler gibi çeşitli PowerPoint ve sunum formatlarını destekler.
+
+**Tablo kenarlıklarım beklendiği gibi görüntülenmezse ne olur?**  
+Sınır ayarlarınızın doğru şekilde belirtildiğinden emin olun; güncellemeleri kontrol edin veya bilinen sorunlar için belgelere bakın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

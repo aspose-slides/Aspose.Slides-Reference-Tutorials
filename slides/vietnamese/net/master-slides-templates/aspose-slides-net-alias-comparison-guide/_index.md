@@ -116,16 +116,21 @@ Bây giờ bạn đã thành thạo cách so sánh bí danh `EffectTypes` sử d
 Hãy thử áp dụng giải pháp này vào bài thuyết trình của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm sao để biết EffectType có phải là bí danh không?**
-   - Kiểm tra tài liệu Aspose.Slides để biết danh sách các bí danh được liên kết với từng `EffectType`.
-2. **Tôi có thể sử dụng bất kỳ phiên bản .NET nào với Aspose.Slides không?**
-   - Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra các yêu cầu cụ thể trong tài liệu.
-3. **Nếu việc so sánh bí danh của tôi không hoạt động như mong đợi thì sao?**
-   - Xác minh rằng thư viện Aspose.Slides của bạn đã được cập nhật và cấu hình đúng cách.
-4. **Tôi có thể nhận được hỗ trợ cho các tính năng nâng cao bằng cách nào?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hướng dẫn từ các chuyên gia.
-5. **Có ảnh hưởng gì đến hiệu suất khi sử dụng nhiều bí danh không?**
-   - Bản thân việc sử dụng bí danh không ảnh hưởng đến hiệu suất; tuy nhiên, hãy tối ưu hóa mã và quản lý tài nguyên để duy trì hiệu quả.
+
+**Làm sao để biết EffectType có phải là bí danh không?**  
+Kiểm tra tài liệu Aspose.Slides để biết danh sách các bí danh được liên kết với từng `EffectType`.
+
+**Tôi có thể sử dụng bất kỳ phiên bản .NET nào với Aspose.Slides không?**  
+Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra các yêu cầu cụ thể trong tài liệu.
+
+**Nếu việc so sánh bí danh của tôi không hoạt động như mong đợi thì sao?**  
+Xác minh rằng thư viện Aspose.Slides của bạn đã được cập nhật và cấu hình đúng cách.
+
+**Tôi có thể nhận được hỗ trợ cho các tính năng nâng cao bằng cách nào?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hướng dẫn từ các chuyên gia.
+
+**Có ảnh hưởng gì đến hiệu suất khi sử dụng nhiều bí danh không?**  
+Bản thân việc sử dụng bí danh không ảnh hưởng đến hiệu suất; tuy nhiên, hãy tối ưu hóa mã và quản lý tài nguyên để duy trì hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

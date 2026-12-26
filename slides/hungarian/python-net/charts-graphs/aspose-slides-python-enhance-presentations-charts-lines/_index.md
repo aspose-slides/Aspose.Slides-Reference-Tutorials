@@ -161,16 +161,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan adhatsz hozzá diagramokat és 
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezeket a megoldásokat a következő projektbemutatódban!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
-2. **Hogyan kezdjek hozzá egy ideiglenes jogosítvány megszerzéséhez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ingyenes próbalicenc igényléséhez.
-3. **Képes az Aspose.Slides nagy adathalmazokat kezelni diagramokban?**
-   - Igen, de ügyeljen az adatkezelés optimalizálására a teljesítményhatékonyság érdekében.
-4. **Milyen típusú alakzatokat adhatok hozzá a diagramjaimhoz?**
-   - A vonalak mellett téglalapokat, ellipsziseket és más előre definiált alakzatokat is hozzáadhat.
-5. **Hogyan oldhatom meg a diagram megjelenítésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/slides/11) hasonló problémák esetén.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
+
+**Hogyan kezdjek hozzá egy ideiglenes jogosítvány megszerzéséhez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ingyenes próbalicenc igényléséhez.
+
+**Képes az Aspose.Slides nagy adathalmazokat kezelni diagramokban?**  
+Igen, de ügyeljen az adatkezelés optimalizálására a teljesítményhatékonyság érdekében.
+
+**Milyen típusú alakzatokat adhatok hozzá a diagramjaimhoz?**  
+A vonalak mellett téglalapokat, ellipsziseket és más előre definiált alakzatokat is hozzáadhat.
+
+**Hogyan oldhatom meg a diagram megjelenítésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/slides/11) hasonló problémák esetén.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákért látogasson el a következő oldalra: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/).

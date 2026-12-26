@@ -155,20 +155,20 @@ Wypróbuj to rozwiązanie w swoim kolejnym projekcie, aby osobiście przekonać 
 
 ## Sekcja FAQ
 
-1. **Czym jest obraz typu blob?**
-   - Obiekt typu blob (duży obiekt binarny) przechowuje dane w postaci strumienia binarnego, co jest idealnym rozwiązaniem do obsługi dużych obrazów lub plików w aplikacjach.
-   
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
+**Czym jest obraz typu blob?**  
+Obiekt typu blob (duży obiekt binarny) przechowuje dane w postaci strumienia binarnego, co jest idealnym rozwiązaniem do obsługi dużych obrazów lub plików w aplikacjach.
 
-3. **Jakie są korzyści ze stosowania strumieni w .NET?**
-   - Strumienie umożliwiają wydajne przetwarzanie danych i zmniejszają wykorzystanie pamięci poprzez przetwarzanie danych sekwencyjne, zamiast ładowania ich wszystkich na raz.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
 
-4. **Jak rozwiązać problem, jeśli obraz nie pojawia się w prezentacji?**
-   - Sprawdź ścieżkę obrazu, zapewnij prawidłową obsługę strumienia i sprawdź, czy nie wystąpiły żadne błędy podczas `AddImage` proces.
+**Jakie są korzyści ze stosowania strumieni w .NET?**  
+Strumienie umożliwiają wydajne przetwarzanie danych i zmniejszają wykorzystanie pamięci poprzez przetwarzanie danych sekwencyjne, zamiast ładowania ich wszystkich na raz.
 
-5. **Czy istnieją ograniczenia co do rozmiaru obrazów, które mogę wykorzystać?**
-   - Chociaż Aspose.Slides sprawnie obsługuje duże pliki, należy pamiętać o ograniczeniach pamięci systemowej i w razie potrzeby zoptymalizować rozdzielczość obrazu.
+**Jak rozwiązać problem, jeśli obraz nie pojawia się w prezentacji?**  
+Sprawdź ścieżkę obrazu, zapewnij prawidłową obsługę strumienia i sprawdź, czy nie wystąpiły żadne błędy podczas `AddImage` proces.
+
+**Czy istnieją ograniczenia co do rozmiaru obrazów, które mogę wykorzystać?**  
+Chociaż Aspose.Slides sprawnie obsługuje duże pliki, należy pamiętać o ograniczeniach pamięci systemowej i w razie potrzeby zoptymalizować rozdzielczość obrazu.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

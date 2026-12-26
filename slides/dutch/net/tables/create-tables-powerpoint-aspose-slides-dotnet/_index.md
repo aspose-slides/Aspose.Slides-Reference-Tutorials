@@ -146,16 +146,21 @@ Gefeliciteerd! Je weet nu hoe je tabellen in PowerPoint kunt maken en aanpassen 
 - Probeer Aspose.Slides te integreren in een groter project of een grotere toepassing.
 
 ## FAQ-sectie
-1. **Kan ik tabelstijlen dynamisch wijzigen?**
-   - Ja, u kunt tabeleigenschappen in de code wijzigen voordat u de presentatie opslaat.
-2. **Is het mogelijk om meer dan twee cellen samen te voegen?**
-   - Absoluut. Pas de indices aan in `MergeCells` voor bredere bereiken.
-3. **Wat moet ik doen als er een runtime-fout optreedt met Aspose.Slides?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en controleer [Aspose's ondersteuningsforum](https://forum.aspose.com/c/slides/11) naar oplossingen.
-4. **Hoe kan ik tekst in tabelcellen opmaken?**
-   - Gebruik de `TextFrame` Eigenschap van een cel om lettertypes, -groottes en -kleuren toe te passen.
-5. **Zijn er beperkingen aan de tabelgrootte met Aspose.Slides?**
-   - Hoewel Aspose.Slides grote presentaties goed aankan, is het raadzaam om de prestaties altijd te testen met uw specifieke datasets.
+
+**Kan ik tabelstijlen dynamisch wijzigen?**  
+Ja, u kunt tabeleigenschappen in de code wijzigen voordat u de presentatie opslaat.
+
+**Is het mogelijk om meer dan twee cellen samen te voegen?**  
+Absoluut. Pas de indices aan in `MergeCells` voor bredere bereiken.
+
+**Wat moet ik doen als er een runtime-fout optreedt met Aspose.Slides?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en controleer [Aspose's ondersteuningsforum](https://forum.aspose.com/c/slides/11) naar oplossingen.
+
+**Hoe kan ik tekst in tabelcellen opmaken?**  
+Gebruik de `TextFrame` Eigenschap van een cel om lettertypes, -groottes en -kleuren toe te passen.
+
+**Zijn er beperkingen aan de tabelgrootte met Aspose.Slides?**  
+Hoewel Aspose.Slides grote presentaties goed aankan, is het raadzaam om de prestaties altijd te testen met uw specifieke datasets.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

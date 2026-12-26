@@ -169,16 +169,21 @@ Tối ưu hóa hiệu suất là rất quan trọng, đặc biệt là đối v�
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tùy chỉnh biểu đồ TreeMap trong PowerPoint bằng Aspose.Slides for Java. Tính năng mạnh mẽ này có thể nâng cao bài thuyết trình của bạn bằng cách cung cấp thông tin chi tiết rõ ràng về cấu trúc dữ liệu phân cấp. Để khám phá thêm về khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu sâu hơn về các loại biểu đồ khác và các tùy chọn tùy chỉnh nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể dùng thử phiên bản dùng thử miễn phí với chức năng hạn chế.
-2. **Làm thế nào để cập nhật lên phiên bản mới hơn của Aspose.Slides?**
-   - Thay thế sự phụ thuộc hiện tại của bạn trong `pom.xml` hoặc `build.gradle` với số phiên bản mới và biên dịch lại dự án của bạn.
-3. **Nếu dữ liệu biểu đồ của tôi vượt quá giới hạn bộ nhớ thì sao?**
-   - Tối ưu hóa việc xử lý dữ liệu bằng cách xử lý các khối nhỏ hơn hoặc sử dụng các thuật toán hiệu quả hơn.
-4. **Aspose.Slides có tương thích với tất cả các môi trường Java không?**
-   - Yêu cầu JDK 16 trở lên; đảm bảo khả năng tương thích trước khi thiết lập.
-5. **Tôi có thể tùy chỉnh thêm giao diện của biểu đồ TreeMap không?**
-   - Có, hãy khám phá các tùy chọn kiểu dáng bổ sung trong tài liệu API để tùy chỉnh sâu hơn.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể dùng thử phiên bản dùng thử miễn phí với chức năng hạn chế.
+
+**Làm thế nào để cập nhật lên phiên bản mới hơn của Aspose.Slides?**  
+Thay thế sự phụ thuộc hiện tại của bạn trong `pom.xml` hoặc `build.gradle` với số phiên bản mới và biên dịch lại dự án của bạn.
+
+**Nếu dữ liệu biểu đồ của tôi vượt quá giới hạn bộ nhớ thì sao?**  
+Tối ưu hóa việc xử lý dữ liệu bằng cách xử lý các khối nhỏ hơn hoặc sử dụng các thuật toán hiệu quả hơn.
+
+**Aspose.Slides có tương thích với tất cả các môi trường Java không?**  
+Yêu cầu JDK 16 trở lên; đảm bảo khả năng tương thích trước khi thiết lập.
+
+**Tôi có thể tùy chỉnh thêm giao diện của biểu đồ TreeMap không?**  
+Có, hãy khám phá các tùy chọn kiểu dáng bổ sung trong tài liệu API để tùy chỉnh sâu hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

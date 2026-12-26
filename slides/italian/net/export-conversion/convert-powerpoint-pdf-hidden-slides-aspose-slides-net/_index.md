@@ -123,20 +123,20 @@ Esplora ulteriormente personalizzando PdfOptions e sperimentando altre funzional
 
 ## Sezione FAQ
 
-1. **Posso convertire i file PPTX in PDF senza includere le diapositive nascoste?**
-   - Sì, imposta `ShowHiddenSlides` su false oppure ometti la configurazione se non hai bisogno di diapositive nascoste nell'output.
+**Posso convertire i file PPTX in PDF senza includere le diapositive nascoste?**  
+Sì, imposta `ShowHiddenSlides` su false oppure ometti la configurazione se non hai bisogno di diapositive nascoste nell'output.
 
-2. **Cosa devo fare se la mia licenza non funziona?**
-   - Controlla il percorso del file di licenza e assicurati che sia correttamente referenziato nel tuo progetto.
+**Cosa devo fare se la mia licenza non funziona?**  
+Controlla il percorso del file di licenza e assicurati che sia correttamente referenziato nel tuo progetto.
 
-3. **Come posso integrare Aspose.Slides con altre applicazioni?**
-   - Utilizza le sue API per automatizzare le attività di elaborazione dei documenti, consentendo un'integrazione perfetta con sistemi come SharePoint o applicazioni web personalizzate.
+**Come posso integrare Aspose.Slides con altre applicazioni?**  
+Utilizza le sue API per automatizzare le attività di elaborazione dei documenti, consentendo un'integrazione perfetta con sistemi come SharePoint o applicazioni web personalizzate.
 
-4. **Esiste un limite al numero di diapositive che possono essere convertite contemporaneamente?**
-   - In genere no; tuttavia, le prestazioni potrebbero variare in base alle risorse del sistema e alla complessità della diapositiva.
+**Esiste un limite al numero di diapositive che possono essere convertite contemporaneamente?**  
+In genere no; tuttavia, le prestazioni potrebbero variare in base alle risorse del sistema e alla complessità della diapositiva.
 
-5. **Posso usare Aspose.Slides per elaborare in batch più presentazioni?**
-   - Assolutamente! Esegui un ciclo tra i tuoi file e applica la logica di conversione necessaria per gestire più presentazioni in modo efficiente.
+**Posso usare Aspose.Slides per elaborare in batch più presentazioni?**  
+Assolutamente! Esegui un ciclo tra i tuoi file e applica la logica di conversione necessaria per gestire più presentazioni in modo efficiente.
 
 ## Risorse
 

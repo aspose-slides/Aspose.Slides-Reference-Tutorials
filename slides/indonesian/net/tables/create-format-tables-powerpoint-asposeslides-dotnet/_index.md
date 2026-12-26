@@ -144,20 +144,20 @@ Langkah selanjutnya termasuk bereksperimen dengan gaya tabel yang berbeda atau m
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menerapkan pemformatan bersyarat ke sel dalam tabel?**
-   - Gunakan properti dan kondisi sel dalam logika loop Anda untuk memformat secara dinamis berdasarkan konten.
+**Bagaimana cara menerapkan pemformatan bersyarat ke sel dalam tabel?**  
+Gunakan properti dan kondisi sel dalam logika loop Anda untuk memformat secara dinamis berdasarkan konten.
 
-2. **Bisakah saya mengekspor tabel ke format lain seperti PDF atau Excel?**
-   - Ya, Aspose.Slides mendukung ekspor presentasi dan elemen-elemennya ke berbagai format menggunakan metode khusus yang disediakan oleh pustaka.
+**Bisakah saya mengekspor tabel ke format lain seperti PDF atau Excel?**  
+Ya, Aspose.Slides mendukung ekspor presentasi dan elemen-elemennya ke berbagai format menggunakan metode khusus yang disediakan oleh pustaka.
 
-3. **Bagaimana jika meja saya tidak sejajar dengan benar?**
-   - Periksa ulang definisi lebar kolom dan tinggi baris; pastikan tidak ada bentuk yang tumpang tindih pada slide Anda.
+**Bagaimana jika meja saya tidak sejajar dengan benar?**  
+Periksa ulang definisi lebar kolom dan tinggi baris; pastikan tidak ada bentuk yang tumpang tindih pada slide Anda.
 
-4. **Apakah mungkin untuk menggabungkan sel dalam tabel secara terprogram?**
-   - Ya, Anda bisa menggunakan `Merge` metode yang tersedia untuk objek sel dalam Aspose.Slides.
+**Apakah mungkin untuk menggabungkan sel dalam tabel secara terprogram?**  
+Ya, Anda bisa menggunakan `Merge` metode yang tersedia untuk objek sel dalam Aspose.Slides.
 
-5. **Bagaimana cara menangani kumpulan data besar secara efisien saat mengisi tabel?**
-   - Optimalkan pengambilan dan pemrosesan data dengan operasi batch atau menggunakan metode async jika didukung.
+**Bagaimana cara menangani kumpulan data besar secara efisien saat mengisi tabel?**  
+Optimalkan pengambilan dan pemrosesan data dengan operasi batch atau menggunakan metode async jika didukung.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

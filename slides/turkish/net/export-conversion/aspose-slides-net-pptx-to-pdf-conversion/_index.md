@@ -130,16 +130,21 @@ Bu eğitimde, PowerPoint sunumlarını zahmetsizce PDF formatına dönüştürme
 - HTML veya resim dizileri gibi ek dışa aktarma seçeneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ta lisanslamayı nasıl hallederim?**
-   - Web sitesinde yer alan talimatları izleyerek ücretsiz deneme lisansıyla başlayabilir ve daha sonra ihtiyaç duymanız halinde tam lisansa yükseltebilirsiniz.
-2. **PowerPoint sunumlarını PDF dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Slides resim (PNG, JPEG), HTML ve daha fazlası gibi çeşitli formatları destekler.
-3. **Dönüştürülen PDF'im orijinal PPTX'ten farklı görünüyorsa ne yapmalıyım?**
-   - İstenilen çıktı kalitesi için dönüştürme seçeneklerinizin doğru şekilde ayarlandığından emin olun ve PPTX dosyasında desteklenmeyen herhangi bir özellik olup olmadığını kontrol edin.
-4. **Tüm sunum yerine belirli bir slaydı dönüştürmek mümkün mü?**
-   - Elbette, kaydetme işlemi sırasında dizinlerini kullanarak tek tek slaytları seçebilirsiniz.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Daha iyi performans için sunumu daha küçük bölümlere ayırın veya uygulamanız içindeki kaynak kullanımını optimize edin.
+
+**Aspose.Slides'ta lisanslamayı nasıl hallederim?**  
+Web sitesinde yer alan talimatları izleyerek ücretsiz deneme lisansıyla başlayabilir ve daha sonra ihtiyaç duymanız halinde tam lisansa yükseltebilirsiniz.
+
+**PowerPoint sunumlarını PDF dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Slides resim (PNG, JPEG), HTML ve daha fazlası gibi çeşitli formatları destekler.
+
+**Dönüştürülen PDF'im orijinal PPTX'ten farklı görünüyorsa ne yapmalıyım?**  
+İstenilen çıktı kalitesi için dönüştürme seçeneklerinizin doğru şekilde ayarlandığından emin olun ve PPTX dosyasında desteklenmeyen herhangi bir özellik olup olmadığını kontrol edin.
+
+**Tüm sunum yerine belirli bir slaydı dönüştürmek mümkün mü?**  
+Elbette, kaydetme işlemi sırasında dizinlerini kullanarak tek tek slaytları seçebilirsiniz.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Daha iyi performans için sunumu daha küçük bölümlere ayırın veya uygulamanız içindeki kaynak kullanımını optimize edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ presentation.Save(dataDir, Aspose.Slides.Export.SaveFormat.Pptx);
 要进一步探索 Aspose.Slides 的功能，您可以尝试其他图表类型或将您的解决方案集成到更大的项目中。可能性无限！
 
 ## 常见问题解答部分
-1. **我可以在没有商业许可的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用来测试其功能。
-2. **Aspose.Slides 支持哪些格式？**
-   - 除了 PowerPoint 文件，它还支持 PDF 和 SVG 等其他格式。
-3. **Aspose.Slides 是否支持 .NET Core？**
-   - 当然，Aspose.Slides 与 .NET Framework 和 .NET Core 兼容。
-4. **如何调整演示文稿中的图表类型？**
-   - 使用 `ChartType` 添加新图表时，枚举指定不同的图表样式。
-5. **在哪里可以找到更多使用 Aspose.Slides 的示例？**
-   - 访问 [官方文档](https://reference.aspose.com/slides/net/) 并探索社区论坛以获取代码示例。
+
+**我可以在没有商业许可的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用来测试其功能。
+
+**Aspose.Slides 支持哪些格式？**  
+除了 PowerPoint 文件，它还支持 PDF 和 SVG 等其他格式。
+
+**Aspose.Slides 是否支持 .NET Core？**  
+当然，Aspose.Slides 与 .NET Framework 和 .NET Core 兼容。
+
+**如何调整演示文稿中的图表类型？**  
+使用 `ChartType` 添加新图表时，枚举指定不同的图表样式。
+
+**在哪里可以找到更多使用 Aspose.Slides 的示例？**  
+访问 [官方文档](https://reference.aspose.com/slides/net/) 并探索社区论坛以获取代码示例。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose 文档](https://reference.aspose.com/slides/net/)

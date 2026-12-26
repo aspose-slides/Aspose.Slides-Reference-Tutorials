@@ -182,16 +182,20 @@ In this tutorial, you've learned how to create and customize scatter charts in P
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides?**
-   - Use `pip install aspose.slides` to install the package.
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, but with limitations. Consider requesting a temporary or purchasing a full license for complete functionality.
-3. **What chart types are supported by Aspose.Slides?**
-   - A wide range including bar, line, pie, and scatter charts.
-4. **How do I customize chart markers?**
-   - Use the `marker` property to set size and symbol type.
-5. **Are there any limitations when using Aspose.Slides with Python?**
-   - Performance may vary based on system resources and presentation complexity. Optimize by following best practices outlined in this guide.
+**How do I install Aspose.Slides?**  
+Use `pip install aspose.slides` to install the package.
+
+**Can I use Aspose.Slides without a license?**  
+Yes, but with limitations. Consider requesting a temporary or purchasing a full license for complete functionality.
+
+**What chart types are supported by Aspose.Slides?**  
+A wide range including bar, line, pie, and scatter charts.
+
+**How do I customize chart markers?**  
+Use the `marker` property to set size and symbol type.
+
+**Are there any limitations when using Aspose.Slides with Python?**  
+Performance may vary based on system resources and presentation complexity. Optimize by following best practices outlined in this guide.
 
 ## Resources
 

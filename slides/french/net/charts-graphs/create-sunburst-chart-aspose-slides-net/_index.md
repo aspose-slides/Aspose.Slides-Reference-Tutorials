@@ -146,20 +146,20 @@ Créer un graphique en forme de soleil avec Aspose.Slides .NET est simple une fo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un graphique Sunburst ?**
-   - Un graphique en forme de soleil représente visuellement les données hiérarchiques sous forme d'anneaux concentriques, idéaux pour montrer les relations entre les catégories.
+**Qu'est-ce qu'un graphique Sunburst ?**  
+Un graphique en forme de soleil représente visuellement les données hiérarchiques sous forme d'anneaux concentriques, idéaux pour montrer les relations entre les catégories.
 
-2. **Puis-je personnaliser les couleurs du tableau Sunburst ?**
-   - Oui, Aspose.Slides permet une personnalisation étendue, y compris des schémas de couleurs pour différents niveaux.
+**Puis-je personnaliser les couleurs du tableau Sunburst ?**  
+Oui, Aspose.Slides permet une personnalisation étendue, y compris des schémas de couleurs pour différents niveaux.
 
-3. **Est-il possible d'intégrer un graphique en forme de soleil avec des flux de données en direct ?**
-   - Bien que l'intégration directe ne soit pas disponible immédiatement, vous pouvez mettre à jour les données manuellement ou via des scripts.
+**Est-il possible d'intégrer un graphique en forme de soleil avec des flux de données en direct ?**  
+Bien que l'intégration directe ne soit pas disponible immédiatement, vous pouvez mettre à jour les données manuellement ou via des scripts.
 
-4. **Comment gérer de grands ensembles de données dans un graphique en forme de soleil ?**
-   - Simplifiez en regroupant les catégories et en vous concentrant sur les hiérarchies clés pour maintenir la lisibilité.
+**Comment gérer de grands ensembles de données dans un graphique en forme de soleil ?**  
+Simplifiez en regroupant les catégories et en vous concentrant sur les hiérarchies clés pour maintenir la lisibilité.
 
-5. **Quelles sont les alternatives à Aspose.Slides pour créer des graphiques dans .NET ?**
-   - D'autres bibliothèques incluent Microsoft Office Interop, Open XML SDK et des outils tiers comme DevExpress ou Telerik.
+**Quelles sont les alternatives à Aspose.Slides pour créer des graphiques dans .NET ?**  
+D'autres bibliothèques incluent Microsoft Office Interop, Open XML SDK et des outils tiers comme DevExpress ou Telerik.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

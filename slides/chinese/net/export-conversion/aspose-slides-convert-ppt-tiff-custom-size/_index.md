@@ -149,20 +149,20 @@ pres.Save(dataDir + "TiffWithCustomSize_out.tiff", SaveFormat.Tiff, opts);
 
 ## 常见问题解答部分
 
-1. **TIFF 转换的默认压缩类型是什么？**
-   - 默认值为 LZW（Lempel-Ziv-Welch），平衡质量和文件大小。
+**TIFF 转换的默认压缩类型是什么？**  
+默认值为 LZW（Lempel-Ziv-Welch），平衡质量和文件大小。
 
-2. **我可以独立调整 DPI 设置吗？**
-   - 是的， `DpiX` 和 `DpiY` 允许您分别设置水平和垂直 DPI。
+**我可以独立调整 DPI 设置吗？**  
+是的， `DpiX` 和 `DpiY` 允许您分别设置水平和垂直 DPI。
 
-3. **如何在 TIFF 输出中包含幻灯片注释？**
-   - 使用 `NotesCommentsLayoutingOptions` 将注释放置在每张幻灯片的底部。
+**如何在 TIFF 输出中包含幻灯片注释？**  
+使用 `NotesCommentsLayoutingOptions` 将注释放置在每张幻灯片的底部。
 
-4. **如果我的输出 TIFF 文件太大怎么办？**
-   - 考虑降低分辨率（DPI）或调整压缩设置。
+**如果我的输出 TIFF 文件太大怎么办？**  
+考虑降低分辨率（DPI）或调整压缩设置。
 
-5. **Aspose.Slides for .NET 可以免费使用吗？**
-   - 临时许可证可供试用；购买完整许可证可延长使用期限。
+**Aspose.Slides for .NET 可以免费使用吗？**  
+临时许可证可供试用；购买完整许可证可延长使用期限。
 
 ## 资源
 

@@ -162,16 +162,21 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - 探索 Aspose.Slides 中的附加功能以取得更多自訂選項。
 
 ## 常見問題部分
-1. **我可以將斜面效果套用到任何形狀嗎？**
-   是的，您可以將斜角效果應用於 Aspose.Slides 支援的大多數形狀。
-2. **使用 Aspose.Slides 的系統需求是什麼？**
-   您需要 .NET Framework 或 Core 以及相容的 IDE（如 Visual Studio）。
-3. **如何管理 Aspose.Slides 的授權？**
-   透過管理您的許可證 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 或從他們的網站購買完整版本。
-4. **如果我遇到問題，可以獲得支援嗎？**
-   是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-5. **Aspose.Slides 可以與其他系統整合嗎？**
-   是的，它可以與各種 .NET 應用程式和服務一起使用以增強功能。
+
+**我可以將斜面效果套用到任何形狀嗎？**  
+是的，您可以將斜角效果應用於 Aspose.Slides 支援的大多數形狀。
+
+**使用 Aspose.Slides 的系統需求是什麼？**  
+您需要 .NET Framework 或 Core 以及相容的 IDE（如 Visual Studio）。
+
+**如何管理 Aspose.Slides 的授權？**  
+透過管理您的許可證 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 或從他們的網站購買完整版本。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+
+**Aspose.Slides 可以與其他系統整合嗎？**  
+是的，它可以與各種 .NET 應用程式和服務一起使用以增強功能。
 
 ## 資源
 - **文件:** 詳細指南請見 [Aspose Slides 文檔](https://reference。aspose.com/slides/net/).

@@ -184,20 +184,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
 
-2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) ideiglenes próbalicenc vásárlásához vagy beszerzéséhez.
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) ideiglenes próbalicenc vásárlásához vagy beszerzéséhez.
 
-3. **Módosíthatom a felsorolásjelek stílusát valós időben egy prezentáció során?**
-   - Bár a dinamikus változtatások speciális beállításokat igényelnek, a funkció segítségével előre elkészítheti a diákat különböző stílusokkal.
+**Módosíthatom a felsorolásjelek stílusát valós időben egy prezentáció során?**  
+Bár a dinamikus változtatások speciális beállításokat igényelnek, a funkció segítségével előre elkészítheti a diákat különböző stílusokkal.
 
-4. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Különböző formátumokat támogat, például PPTX, PDF és egyebeket; lásd: [Aspose dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Különböző formátumokat támogat, például PPTX, PDF és egyebeket; lásd: [Aspose dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) más fejlesztőktől és az Aspose munkatársaitól kérek segítséget.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) más fejlesztőktől és az Aspose munkatársaitól kérek segítséget.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

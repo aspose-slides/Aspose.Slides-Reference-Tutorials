@@ -151,25 +151,20 @@ In questo tutorial, hai imparato come utilizzare Aspose.Slides per Java per impo
 
 ## Sezione FAQ
 
-1. **Come faccio a cambiare la lingua predefinita del testo per una parte specifica?**
+**Come faccio a cambiare la lingua predefinita del testo per una parte specifica?**  
+È possibile sovrascrivere l'impostazione della lingua predefinita per singole porzioni utilizzando `setLanguageId()` su un `PortionFormat`.
 
-   È possibile sovrascrivere l'impostazione della lingua predefinita per singole porzioni utilizzando `setLanguageId()` su un `PortionFormat`.
+**Posso impostare più lingue in una presentazione?**  
+Sì, puoi specificare ID lingua diversi per varie parti di testo, a seconda delle necessità.
 
-2. **Posso impostare più lingue in una presentazione?**
+**Cosa succede se non è impostata alcuna lingua di testo predefinita?**  
+Se non specificato, la libreria può assumere le impostazioni locali predefinite del sistema o lasciare la lingua non specificata.
 
-   Sì, puoi specificare ID lingua diversi per varie parti di testo, a seconda delle necessità.
+**Esiste un limite al numero di diapositive che posso creare con Aspose.Slides Java?**  
+Il vincolo principale è la memoria e la potenza di elaborazione del sistema; Aspose.Slides di per sé non impone limiti rigidi.
 
-3. **Cosa succede se non è impostata alcuna lingua di testo predefinita?**
-
-   Se non specificato, la libreria può assumere le impostazioni locali predefinite del sistema o lasciare la lingua non specificata.
-
-4. **Esiste un limite al numero di diapositive che posso creare con Aspose.Slides Java?**
-
-   Il vincolo principale è la memoria e la potenza di elaborazione del sistema; Aspose.Slides di per sé non impone limiti rigidi.
-
-5. **Come posso gestire i problemi di licenza durante lo sviluppo?**
-
-   Utilizza una licenza temporanea per test più estesi senza limitazioni di valutazione oppure esplora la versione di prova gratuita per familiarizzare con le funzionalità dell'API.
+**Come posso gestire i problemi di licenza durante lo sviluppo?**  
+Utilizza una licenza temporanea per test più estesi senza limitazioni di valutazione oppure esplora la versione di prova gratuita per familiarizzare con le funzionalità dell'API.
 
 ## Risorse
 

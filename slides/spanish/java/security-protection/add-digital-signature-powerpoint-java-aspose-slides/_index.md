@@ -144,16 +144,21 @@ Ya aprendiste a añadir una firma digital a tus presentaciones de PowerPoint con
 **¡Pruebe implementar esta solución en su próximo proyecto y experimente los beneficios de primera mano!**
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una firma digital?**
-   - Una firma digital garantiza la integridad del documento, demostrando que no ha sido alterado desde la firma.
-2. **¿Puedo usar Aspose.Slides para otros formatos además de PPTX?**
-   - Sí, Aspose.Slides admite varios formatos de presentación, incluidos PPT y PDF.
-3. **¿Cómo puedo obtener una prueba gratuita de Aspose.Slides?**
-   - Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/slides/java/) para comenzar a probar la biblioteca.
-4. **¿Qué debo hacer si la contraseña de mi certificado es incorrecta?**
-   - Verifique nuevamente su contraseña y asegúrese de que coincida con la que tiene para acceder al certificado digital.
-5. **¿Cómo puedo integrar Aspose.Slides con otros sistemas?**
-   - Explore las posibilidades de integración utilizando API REST o soluciones de middleware compatibles con aplicaciones Java.
+
+**¿Qué es una firma digital?**  
+Una firma digital garantiza la integridad del documento, demostrando que no ha sido alterado desde la firma.
+
+**¿Puedo usar Aspose.Slides para otros formatos además de PPTX?**  
+Sí, Aspose.Slides admite varios formatos de presentación, incluidos PPT y PDF.
+
+**¿Cómo puedo obtener una prueba gratuita de Aspose.Slides?**  
+Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/slides/java/) para comenzar a probar la biblioteca.
+
+**¿Qué debo hacer si la contraseña de mi certificado es incorrecta?**  
+Verifique nuevamente su contraseña y asegúrese de que coincida con la que tiene para acceder al certificado digital.
+
+**¿Cómo puedo integrar Aspose.Slides con otros sistemas?**  
+Explore las posibilidades de integración utilizando API REST o soluciones de middleware compatibles con aplicaciones Java.
 
 ## Recursos
 - **Documentación**:Para obtener detalles más detallados, consulte [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).

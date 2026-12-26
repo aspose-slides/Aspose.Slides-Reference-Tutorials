@@ -145,20 +145,20 @@ Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Slides lub zi
 
 ## Sekcja FAQ
 
-1. **Czym są niestandardowe właściwości dokumentu?**
-   Właściwości niestandardowe umożliwiają przechowywanie dodatkowych danych w pliku prezentacji.
-   
-2. **Jak mogę wyświetlić wszystkie niestandardowe właściwości w mojej prezentacji?**
-   Używać `IDocumentProperties` i przejrzyj jego kolekcję za pomocą metod takich jak `GetCustomPropertyName`.
+**Czym są niestandardowe właściwości dokumentu?**  
+Właściwości niestandardowe umożliwiają przechowywanie dodatkowych danych w pliku prezentacji.
 
-3. **Czy mogę używać Aspose.Slides dla .NET na wielu platformach?**
-   Tak, obsługuje systemy Windows, Linux i macOS.
+**Jak mogę wyświetlić wszystkie niestandardowe właściwości w mojej prezentacji?**  
+Używać `IDocumentProperties` i przejrzyj jego kolekcję za pomocą metod takich jak `GetCustomPropertyName`.
 
-4. **Czy korzystanie z wielu niestandardowych właściwości wiąże się z kosztami wydajnościowymi?**
-   Choć jest to możliwe, nadmierne używanie może mieć wpływ na wydajność, dlatego zadbaj o to, aby reklamy były istotne i zwięzłe.
+**Czy mogę używać Aspose.Slides dla .NET na wielu platformach?**  
+Tak, obsługuje systemy Windows, Linux i macOS.
 
-5. **Jakie typy danych mogę przechowywać w niestandardowych właściwościach dokumentu?**
-   Można przechowywać różne typy danych, w tym liczby całkowite, ciągi znaków, daty i wartości logiczne.
+**Czy korzystanie z wielu niestandardowych właściwości wiąże się z kosztami wydajnościowymi?**  
+Choć jest to możliwe, nadmierne używanie może mieć wpływ na wydajność, dlatego zadbaj o to, aby reklamy były istotne i zwięzłe.
+
+**Jakie typy danych mogę przechowywać w niestandardowych właściwościach dokumentu?**  
+Można przechowywać różne typy danych, w tym liczby całkowite, ciągi znaków, daty i wartości logiczne.
 
 ## Zasoby
 

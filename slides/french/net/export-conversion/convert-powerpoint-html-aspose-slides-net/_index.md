@@ -129,16 +129,21 @@ En suivant ce guide, vous pouvez désormais convertir des présentations PowerPo
 - Intégrer les présentations converties dans les systèmes existants.
 
 ## Section FAQ
-1. **Comment résoudre les erreurs de chemin de fichier ?**
-   - Assurez-vous que les chemins sont corrects et accessibles depuis l'environnement d'exécution de votre application.
-2. **Que faire si ma sortie HTML n’inclut pas de notes ?**
-   - Vérifier `htmlOpt.HtmlFormatter` est configuré pour inclure la structure du document avec des notes.
-3. **Puis-je convertir des présentations en masse ?**
-   - Oui, utilisez une boucle ou un traitement par lots pour plus d'efficacité.
-4. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Un essai gratuit est disponible ; une utilisation à long terme nécessite l'achat d'une licence ou l'acquisition d'une licence temporaire.
-5. **Quels sont les problèmes de performances courants avec les grandes présentations ?**
-   - La gestion de la mémoire et le temps de traitement peuvent être difficiles ; optimisez les ressources et envisagez des méthodes asynchrones.
+
+**Comment résoudre les erreurs de chemin de fichier ?**  
+Assurez-vous que les chemins sont corrects et accessibles depuis l'environnement d'exécution de votre application.
+
+**Que faire si ma sortie HTML n’inclut pas de notes ?**  
+Vérifier `htmlOpt.HtmlFormatter` est configuré pour inclure la structure du document avec des notes.
+
+**Puis-je convertir des présentations en masse ?**  
+Oui, utilisez une boucle ou un traitement par lots pour plus d'efficacité.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Un essai gratuit est disponible ; une utilisation à long terme nécessite l'achat d'une licence ou l'acquisition d'une licence temporaire.
+
+**Quels sont les problèmes de performances courants avec les grandes présentations ?**  
+La gestion de la mémoire et le temps de traitement peuvent être difficiles ; optimisez les ressources et envisagez des méthodes asynchrones.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

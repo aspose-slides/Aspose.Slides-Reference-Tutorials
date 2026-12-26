@@ -138,16 +138,20 @@ Pronto para criar suas próprias miniaturas de formas? Experimente implementar e
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com uma licença temporária ou uma versão de teste disponível em seu [Licença Temporária](https://purchase.aspose.com/temporary-license/) página.
-2. **Como lidar com apresentações com vários slides?**
-   - Loop através `presentation.slides` e aplique a mesma lógica a cada slide, conforme necessário.
-3. **É possível extrair imagens de outros formatos de arquivo?**
-   - O Aspose.Slides suporta vários formatos, incluindo PPT, PPTX e ODP. Ajuste seu arquivo de entrada conforme necessário.
-4. **E se meu formato não contiver uma imagem?**
-   - Certifique-se de que o formato de destino seja compatível com a extração da imagem ou modifique seu código para lidar com esses casos com elegância.
-5. **Posso integrar o Aspose.Slides em um aplicativo web?**
-   - Com certeza! O Aspose.Slides pode ser integrado a aplicativos web para processamento e renderização dinâmicos de apresentações.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com uma licença temporária ou uma versão de teste disponível em seu [Licença Temporária](https://purchase.aspose.com/temporary-license/) página.
+
+**Como lidar com apresentações com vários slides?**  
+Loop através `presentation.slides` e aplique a mesma lógica a cada slide, conforme necessário.
+
+**É possível extrair imagens de outros formatos de arquivo?**  
+O Aspose.Slides suporta vários formatos, incluindo PPT, PPTX e ODP. Ajuste seu arquivo de entrada conforme necessário.
+
+**E se meu formato não contiver uma imagem?**  
+Certifique-se de que o formato de destino seja compatível com a extração da imagem ou modifique seu código para lidar com esses casos com elegância.
+
+**Posso integrar o Aspose.Slides em um aplicativo web?**  
+Com certeza! O Aspose.Slides pode ser integrado a aplicativos web para processamento e renderização dinâmicos de apresentações.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

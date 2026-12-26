@@ -182,7 +182,9 @@ Các bước tiếp theo bao gồm thử nghiệm với các mẫu và tập d�
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án của bạn để xem nó nâng cao năng suất và độ chính xác như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển làm việc với các bài thuyết trình PowerPoint theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Thăm nom [mua aspose.com](https://purchase.aspose.com/buy) để biết thêm thông tin về việc mua hoặc yêu cầu giấy phép dùng thử.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển làm việc với các bài thuyết trình PowerPoint theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Thăm nom [mua aspose.com](https://purchase.aspose.com/buy) để biết thêm thông tin về việc mua hoặc yêu cầu giấy phép dùng thử.

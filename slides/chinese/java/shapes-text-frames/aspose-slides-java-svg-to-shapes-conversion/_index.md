@@ -124,16 +124,22 @@ for (int i = 0; i < slide.getShapes().size(); i++) {
 ## 结论
 通过本指南，您学习了如何使用 Aspose.Slides for Java 将 SVG 图像转换为形状组。此功能为创建动态且引人入胜的演示文稿开辟了新的可能性。为了加深您的理解，您可以探索 Aspose.Slides 提供的其他功能，并尝试将这些技术集成到更复杂的项目中。
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 它是一个功能强大的库，允许使用 Java 以编程方式操作 PowerPoint 演示文稿。
-2. **如何开始将 SVG 转换为形状？**
-   - 按照本指南中概述的设置和实施步骤进行操作。
-3. **我可以将 Aspose.Slides 与其他 Java 框架一起使用吗？**
-   - 是的，它与大多数基于 Java 的开发环境兼容。
-4. **使用 Aspose.Slides for Java 有哪些限制？**
-   - 需要获得许可才能访问全部功能；性能可能因系统资源而异。
-5. **如何解决转换过程中的常见问题？**
-   - 确保路径和对象类型正确，并使用调试工具来追踪错误。
+
+**什么是 Aspose.Slides for Java？**  
+它是一个功能强大的库，允许使用 Java 以编程方式操作 PowerPoint 演示文稿。
+
+**如何开始将 SVG 转换为形状？**  
+按照本指南中概述的设置和实施步骤进行操作。
+
+**我可以将 Aspose.Slides 与其他 Java 框架一起使用吗？**  
+是的，它与大多数基于 Java 的开发环境兼容。
+
+**使用 Aspose.Slides for Java 有哪些限制？**  
+需要获得许可才能访问全部功能；性能可能因系统资源而异。
+
+**如何解决转换过程中的常见问题？**  
+确保路径和对象类型正确，并使用调试工具来追踪错误。
+
 ## 资源
 - **文档：** [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)
 - **下载：** [最新发布](https://releases.aspose.com/slides/java/)

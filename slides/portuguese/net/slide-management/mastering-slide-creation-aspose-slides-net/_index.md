@@ -135,20 +135,21 @@ Explore mais experimentando diferentes elementos de slides, como imagens ou grá
 **Pronto para aprimorar suas habilidades de apresentação?** Mergulhe no Aspose.Slides hoje mesmo e transforme sua maneira de criar slides!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como posso personalizar a cor do texto no Aspose.Slides?**
-   - Use o `PortionFormat.FillFormat` propriedade para definir a cor de preenchimento desejada para partes do texto.
 
-2. **Posso adicionar marcadores usando o Aspose.Slides?**
-   - Sim, configure o `Paragraph.ParagraphFormat.Bullet.Type` e `Paragraph.ParagraphFormat.Bullet.Char` propriedades.
+**Como posso personalizar a cor do texto no Aspose.Slides?**  
+Use o `PortionFormat.FillFormat` propriedade para definir a cor de preenchimento desejada para partes do texto.
 
-3. **É possível formatar vários parágrafos de uma só vez?**
-   - Embora a personalização individual seja simples, considere percorrer os parágrafos para aplicar alterações de formatação em massa.
+**Posso adicionar marcadores usando o Aspose.Slides?**  
+Sim, configure o `Paragraph.ParagraphFormat.Bullet.Type` e `Paragraph.ParagraphFormat.Bullet.Char` propriedades.
 
-4. **Como posso lidar com apresentações grandes de forma eficiente?**
-   - Otimize minimizando elementos que consomem muitos recursos e descartando regularmente objetos não utilizados.
+**É possível formatar vários parágrafos de uma só vez?**  
+Embora a personalização individual seja simples, considere percorrer os parágrafos para aplicar alterações de formatação em massa.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides?**
-   - Confira o [Repositório GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) para amostras contribuídas pela comunidade.
+**Como posso lidar com apresentações grandes de forma eficiente?**  
+Otimize minimizando elementos que consomem muitos recursos e descartando regularmente objetos não utilizados.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides?**  
+Confira o [Repositório GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) para amostras contribuídas pela comunidade.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/slides/net/).

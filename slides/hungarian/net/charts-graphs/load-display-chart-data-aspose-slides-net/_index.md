@@ -124,16 +124,21 @@ Kövesse a .NET memóriakezelésének ajánlott gyakorlatait az alkalmazások ha
 Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és jeleníthetsz meg diagram adatpontokat a következő használatával: **Aspose.Slides .NET-hez**A következő lépéseket követve hatékonyan kezelheti a prezentációs diagramokat az alkalmazásaiban. Érdemes lehet megfontolni az Aspose.Slides további funkcióit, például a prezentációk nulláról történő létrehozását vagy a meglévők módosítását.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több sorozatot egy diagramon belül?**
-   - Iteráció `chart.ChartData.Series` hogy minden sorozathoz külön-külön hozzáférhess.
-2. **Ki tudok nyerni adatpontokat különböző diákon lévő diagramokból?**
-   - Igen, hurok `presentation.Slides` és ismételje meg a diagram kiemelésének folyamatát minden dián.
-3. **Mi van, ha a prezentációm nem tartalmaz diagramokat?**
-   - Ellenőrzések végrehajtása annak biztosítására, hogy az alakzatok a kívánt formára kerüljenek. `Chart` tárgyakat csak akkor, ha indokolt.
-4. **Hogyan frissíthetek egy adatpont értékét a diagramon?**
-   - Hozzáférés a kívánthoz `IChartDataPoint` és módosítsa annak `Value` ingatlan ennek megfelelően.
-5. **Van mód arra, hogy a változtatásokat vissza lehessen menteni a prezentációba?**
-   - Igen, használd a `presentation.Save()` a módosítások elvégzése után a kívánt formátumú módszert.
+
+**Hogyan kezelhetek több sorozatot egy diagramon belül?**  
+Iteráció `chart.ChartData.Series` hogy minden sorozathoz külön-külön hozzáférhess.
+
+**Ki tudok nyerni adatpontokat különböző diákon lévő diagramokból?**  
+Igen, hurok `presentation.Slides` és ismételje meg a diagram kiemelésének folyamatát minden dián.
+
+**Mi van, ha a prezentációm nem tartalmaz diagramokat?**  
+Ellenőrzések végrehajtása annak biztosítására, hogy az alakzatok a kívánt formára kerüljenek. `Chart` tárgyakat csak akkor, ha indokolt.
+
+**Hogyan frissíthetek egy adatpont értékét a diagramon?**  
+Hozzáférés a kívánthoz `IChartDataPoint` és módosítsa annak `Value` ingatlan ennek megfelelően.
+
+**Van mód arra, hogy a változtatásokat vissza lehessen menteni a prezentációba?**  
+Igen, használd a `presentation.Save()` a módosítások elvégzése után a kívánt formátumú módszert.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

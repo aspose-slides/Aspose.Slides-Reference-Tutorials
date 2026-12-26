@@ -150,16 +150,20 @@ Teraz wiesz, jak konwertować pliki SVG do formatu EMF za pomocą Aspose.Slides 
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna. Aby uzyskać rozszerzone funkcje i użytkowanie komercyjne, rozważ zakup licencji.
-2. **Jak wydajnie obsługiwać duże pliki SVG?**
-   - Rozważ przetwarzanie w blokach lub skorzystanie ze strumieniowania, aby efektywnie zarządzać wykorzystaniem pamięci.
-3. **Do jakich formatów innych niż EMF Aspose.Slides może konwertować pliki SVG?**
-   - Aspose.Slides obsługuje różne formaty obrazów i dokumentów, w tym PNG, JPEG, PDF i slajdy PowerPoint.
-4. **Czy potrzebuję specjalnego środowiska programistycznego dla Aspose.Slides?**
-   - Wymagane jest środowisko IDE zgodne z platformą .NET, np. Visual Studio, jednak biblioteka działa w wielu wersjach platformy .NET.
-5. **Jaki jest najlepszy sposób zarządzania licencjami w środowiskach produkcyjnych?**
-   - Bezpiecznie przechowuj pliki licencji i stosuj je przy uruchamianiu aplikacji zgodnie z dokumentacją Aspose.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna. Aby uzyskać rozszerzone funkcje i użytkowanie komercyjne, rozważ zakup licencji.
+
+**Jak wydajnie obsługiwać duże pliki SVG?**  
+Rozważ przetwarzanie w blokach lub skorzystanie ze strumieniowania, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Do jakich formatów innych niż EMF Aspose.Slides może konwertować pliki SVG?**  
+Aspose.Slides obsługuje różne formaty obrazów i dokumentów, w tym PNG, JPEG, PDF i slajdy PowerPoint.
+
+**Czy potrzebuję specjalnego środowiska programistycznego dla Aspose.Slides?**  
+Wymagane jest środowisko IDE zgodne z platformą .NET, np. Visual Studio, jednak biblioteka działa w wielu wersjach platformy .NET.
+
+**Jaki jest najlepszy sposób zarządzania licencjami w środowiskach produkcyjnych?**  
+Bezpiecznie przechowuj pliki licencji i stosuj je przy uruchamianiu aplikacji zgodnie z dokumentacją Aspose.
 
 ## Zasoby
 

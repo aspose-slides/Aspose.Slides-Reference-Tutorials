@@ -154,16 +154,21 @@ Pronti a iniziare? Implementate queste modifiche nel vostro prossimo progetto di
 ## Sezione FAQ
 
 ### Domande frequenti:
-1. **Che cos'è la proprietà 'keep_text_flat'?**
-   - Determina se la formattazione del testo debba essere mantenuta o appiattita per una visualizzazione più semplice.
-2. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
-3. **Posso usare questa funzionalità nelle diapositive elaborate in batch?**
-   - Sì, è possibile automatizzare le modifiche su più presentazioni con una struttura ciclica.
-4. **Quali sono le opzioni di licenza per Aspose.Slides?**
-   - Le opzioni includono prove gratuite, licenze temporanee e licenze commerciali complete.
-5. **Come posso risolvere i problemi durante la modifica delle cornici di testo?**
-   - Controlla i percorsi dei file, assicurati che gli oggetti siano inizializzati correttamente e verifica l'esistenza delle forme nelle diapositive.
+
+**Che cos'è la proprietà 'keep_text_flat'?**  
+Determina se la formattazione del testo debba essere mantenuta o appiattita per una visualizzazione più semplice.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
+
+**Posso usare questa funzionalità nelle diapositive elaborate in batch?**  
+Sì, è possibile automatizzare le modifiche su più presentazioni con una struttura ciclica.
+
+**Quali sono le opzioni di licenza per Aspose.Slides?**  
+Le opzioni includono prove gratuite, licenze temporanee e licenze commerciali complete.
+
+**Come posso risolvere i problemi durante la modifica delle cornici di testo?**  
+Controlla i percorsi dei file, assicurati che gli oggetti siano inizializzati correttamente e verifica l'esistenza delle forme nelle diapositive.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides per Python](https://reference.aspose.com/slides/python-net/)

@@ -158,16 +158,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhatsz létre és konfigu
 **Következő lépések:** Próbáld meg ezeket a koncepciókat egy valós projektben megvalósítani, hogy megszilárdítsd a tudásodat.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy könnyen letölthesd és telepíthesd.
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet.
-3. **Lehetséges a diagram adatcímkéinek további testreszabása?**
-   - Természetesen! A könyvtár API-ja által biztosított további formázási lehetőségeket is felfedezheted.
-4. **Milyen gyakori problémák merülhetnek fel diagramok készítésekor?**
-   - Győződjön meg arról, hogy minden adatpont megfelelően van formázva és a megfelelő sorozathoz van kapcsolva.
-5. **Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Használd az átfogó API-ját a zökkenőmentes integrációhoz a meglévő Python projektjeidbe.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy könnyen letölthesd és telepíthesd.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet.
+
+**Lehetséges a diagram adatcímkéinek további testreszabása?**  
+Természetesen! A könyvtár API-ja által biztosított további formázási lehetőségeket is felfedezheted.
+
+**Milyen gyakori problémák merülhetnek fel diagramok készítésekor?**  
+Győződjön meg arról, hogy minden adatpont megfelelően van formázva és a megfelelő sorozathoz van kapcsolva.
+
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Használd az átfogó API-ját a zökkenőmentes integrációhoz a meglévő Python projektjeidbe.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -155,20 +155,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bugün projelerinize uygula
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for Java kullanarak birden fazla slaytı nasıl çıkarabilirim?**
-   - Slayt koleksiyonu üzerinde gezinin ve kaydetmeden önce istediğiniz her slaydı yeni bir sunuma kopyalayın.
-   
-2. **Notların pozisyonlarını daha fazla özelleştirebilir miyim?**
-   - Evet, keşfet `NotesCommentsLayoutingOptions` Daha fazla özelleştirme için.
+**Aspose.Slides for Java kullanarak birden fazla slaytı nasıl çıkarabilirim?**  
+Slayt koleksiyonu üzerinde gezinin ve kaydetmeden önce istediğiniz her slaydı yeni bir sunuma kopyalayın.
 
-3. **Ya PDF çıktım çok büyük olursa?**
-   - Slayt boyutlarını ayarlayın veya slaytlardaki resimleri sıkıştırın.
+**Notların pozisyonlarını daha fazla özelleştirebilir miyim?**  
+Evet, keşfet `NotesCommentsLayoutingOptions` Daha fazla özelleştirme için.
 
-4. **Diğer dosya formatları için destek var mı?**
-   - Aspose.Slides çeşitli formatları destekler; kontrol edin [belgeleme](https://reference.aspose.com/slides/java/).
+**Ya PDF çıktım çok büyük olursa?**  
+Slayt boyutlarını ayarlayın veya slaytlardaki resimleri sıkıştırın.
 
-5. **Bu özelliği mevcut bir Java uygulamasına nasıl entegre edebilirim?**
-   - Aspose.Slides'ı bir bağımlılık olarak ekleyin ve projenizin mantığında benzer kod yapılarını kullanın.
+**Diğer dosya formatları için destek var mı?**  
+Aspose.Slides çeşitli formatları destekler; kontrol edin [belgeleme](https://reference.aspose.com/slides/java/).
+
+**Bu özelliği mevcut bir Java uygulamasına nasıl entegre edebilirim?**  
+Aspose.Slides'ı bir bağımlılık olarak ekleyin ve projenizin mantığında benzer kod yapılarını kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

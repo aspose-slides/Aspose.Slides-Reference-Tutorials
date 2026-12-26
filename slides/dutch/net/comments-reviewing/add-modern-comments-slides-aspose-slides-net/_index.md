@@ -139,16 +139,21 @@ Je hebt nu geleerd hoe je moderne commentaarfuncties kunt integreren in PowerPoi
 Wij moedigen u aan om deze oplossing in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Kan ik aan alle dia's tegelijk opmerkingen toevoegen?**
-   - Ja, herhaal de `Slides` verzameling om opmerkingen op meerdere dia's toe te passen.
-2. **Hoe kan ik de positie van een opmerking dynamisch wijzigen?**
-   - Gebruik dynamische berekeningen met de dia-afmetingen om aan te passen `PointF`.
-3. **Is het mogelijk om reacties later te verwijderen of te bewerken?**
-   - Absoluut. Je kunt reacties openen en wijzigen met behulp van hun index in de `Comments` verzameling.
-4. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   - Overweeg uw licentie te verlengen of probeer de proefversies voor blijvende toegang.
-5. **Kan Aspose.Slides worden geïntegreerd met andere .NET-bibliotheken?**
-   - Ja, het integreert naadloos met veel populaire .NET-frameworks en -tools.
+
+**Kan ik aan alle dia's tegelijk opmerkingen toevoegen?**  
+Ja, herhaal de `Slides` verzameling om opmerkingen op meerdere dia's toe te passen.
+
+**Hoe kan ik de positie van een opmerking dynamisch wijzigen?**  
+Gebruik dynamische berekeningen met de dia-afmetingen om aan te passen `PointF`.
+
+**Is het mogelijk om reacties later te verwijderen of te bewerken?**  
+Absoluut. Je kunt reacties openen en wijzigen met behulp van hun index in de `Comments` verzameling.
+
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Overweeg uw licentie te verlengen of probeer de proefversies voor blijvende toegang.
+
+**Kan Aspose.Slides worden geïntegreerd met andere .NET-bibliotheken?**  
+Ja, het integreert naadloos met veel populaire .NET-frameworks en -tools.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

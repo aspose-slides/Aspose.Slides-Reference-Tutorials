@@ -123,16 +123,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dan l
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Ini adalah pustaka hebat yang memungkinkan manipulasi dan pengelolaan presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
-3. **Bisakah saya membuka file .ppt juga?**
-   - Ya, Aspose.Slides mendukung berbagai format PowerPoint termasuk .ppt dan .pptx.
-4. **Apa yang harus saya lakukan jika jumlah slide salah?**
-   - Pastikan berkas presentasi Anda tidak rusak dan Anda menggunakan Aspose.Slides versi terbaru.
-5. **Apakah ada batasan pada uji coba gratis?**
-   - Uji coba gratis mungkin memiliki batasan fitur, yang dihapus setelah pembelian lisensi atau perolehan lisensi sementara.
+**Apa itu Aspose.Slides untuk Python?**  
+Ini adalah pustaka hebat yang memungkinkan manipulasi dan pengelolaan presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+
+**Bisakah saya membuka file .ppt juga?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint termasuk .ppt dan .pptx.
+
+**Apa yang harus saya lakukan jika jumlah slide salah?**  
+Pastikan berkas presentasi Anda tidak rusak dan Anda menggunakan Aspose.Slides versi terbaru.
+
+**Apakah ada batasan pada uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan fitur, yang dihapus setelah pembelian lisensi atau perolehan lisensi sementara.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

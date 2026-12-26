@@ -147,16 +147,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wdrożyć opartą na regułach 
 
 ## Sekcja FAQ
 
-1. **Czym jest zastępowanie czcionek na podstawie reguł?**
-   - Umożliwia określenie czcionek zapasowych na wypadek, gdyby oryginalne czcionki nie były dostępne, zapewniając spójne formatowanie.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip: `pip install aspose.slides`.
-3. **Czy mogę zastąpić wiele czcionek na raz?**
-   - Tak, twórz i dodawaj wiele `FontSubstRule` obiektów do Twojej kolekcji reguł.
-4. **Co się stanie, jeśli czcionka docelowa również będzie niedostępna?**
-   - Jeśli nie ma dostępu do czcionek źródłowych ani docelowych, Aspose.Slides użyje domyślnej czcionki systemowej.
-5. **Czy liczba reguł substytucji, które mogę utworzyć, jest ograniczona?**
-   - Nie ma wyraźnego limitu, ale nadmierna liczba złożonych reguł może mieć wpływ na wydajność.
+**Czym jest zastępowanie czcionek na podstawie reguł?**  
+Umożliwia określenie czcionek zapasowych na wypadek, gdyby oryginalne czcionki nie były dostępne, zapewniając spójne formatowanie.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę zastąpić wiele czcionek na raz?**  
+Tak, twórz i dodawaj wiele `FontSubstRule` obiektów do Twojej kolekcji reguł.
+
+**Co się stanie, jeśli czcionka docelowa również będzie niedostępna?**  
+Jeśli nie ma dostępu do czcionek źródłowych ani docelowych, Aspose.Slides użyje domyślnej czcionki systemowej.
+
+**Czy liczba reguł substytucji, które mogę utworzyć, jest ograniczona?**  
+Nie ma wyraźnego limitu, ale nadmierna liczba złożonych reguł może mieć wpływ na wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

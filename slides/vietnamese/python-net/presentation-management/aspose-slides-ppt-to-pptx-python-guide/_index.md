@@ -93,16 +93,21 @@ Bạn đã học cách chuyển đổi tệp .ppt sang .pptx bằng Aspose.Slide
 Khám phá các tính năng bổ sung của Aspose.Slides hoặc thử tích hợp chức năng chuyển đổi này vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tập tin PowerPoint theo chương trình.
-2. **Tôi có thể chuyển đổi nhiều tệp PPT cùng lúc không?**
-   - Có, bằng cách sử dụng kỹ thuật xử lý hàng loạt.
-3. **Có cần giấy phép để sử dụng đầy đủ chức năng không?**
-   - Có đối với tất cả các tính năng; mặc dù có bản dùng thử miễn phí.
-4. **Làm thế nào để khắc phục sự cố đường dẫn tệp?**
-   - Kiểm tra lại đường dẫn thư mục và đảm bảo chúng được định dạng đúng.
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các tập tin PowerPoint theo chương trình.
+
+**Tôi có thể chuyển đổi nhiều tệp PPT cùng lúc không?**  
+Có, bằng cách sử dụng kỹ thuật xử lý hàng loạt.
+
+**Có cần giấy phép để sử dụng đầy đủ chức năng không?**  
+Có đối với tất cả các tính năng; mặc dù có bản dùng thử miễn phí.
+
+**Làm thế nào để khắc phục sự cố đường dẫn tệp?**  
+Kiểm tra lại đường dẫn thư mục và đảm bảo chúng được định dạng đúng.
+
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Slides Aspose](https://reference.aspose.com/slides/python-net/).

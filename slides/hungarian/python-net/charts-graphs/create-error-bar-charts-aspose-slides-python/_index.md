@@ -184,20 +184,20 @@ Próbáld meg alkalmazni ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használd a pip-et a telepítéshez `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használd a pip-et a telepítéshez `pip install aspose.slides`.
 
-2. **Használhatok hibasávokat buborékdiagramoktól eltérő diagramtípusokkal?**
-   - Igen, hibasávokat alkalmazhatsz az Aspose.Slides által támogatott különféle diagramtípusokra.
+**Használhatok hibasávokat buborékdiagramoktól eltérő diagramtípusokkal?**  
+Igen, hibasávokat alkalmazhatsz az Aspose.Slides által támogatott különféle diagramtípusokra.
 
-3. **Mi a különbség a fix és a százalékos hibasávok között?**
-   - A fix értékek állandó hibahatárt biztosítanak, míg a százalékos értékek az adatpontokhoz viszonyítva skálázódnak.
+**Mi a különbség a fix és a százalékos hibasávok között?**  
+A fix értékek állandó hibahatárt biztosítanak, míg a százalékos értékek az adatpontokhoz viszonyítva skálázódnak.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány hibasávot adhatok hozzá sorozatonként?**
-   - Általában minden sorozathoz konfigurálhatja mind az X, mind az Y tengely hibasávjait.
+**Van-e korlátozás arra vonatkozóan, hogy hány hibasávot adhatok hozzá sorozatonként?**  
+Általában minden sorozathoz konfigurálhatja mind az X, mind az Y tengely hibasávjait.
 
-5. **Hogyan kezeljem a prezentáció mentése közben fellépő hibákat?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár létezik, és ellenőrizze a fájlengedélyeket a gyakori mentési problémák elkerülése érdekében.
+**Hogyan kezeljem a prezentáció mentése közben fellépő hibákat?**  
+Győződjön meg arról, hogy a kimeneti könyvtár létezik, és ellenőrizze a fájlengedélyeket a gyakori mentési problémák elkerülése érdekében.
 
 ## Erőforrás
 

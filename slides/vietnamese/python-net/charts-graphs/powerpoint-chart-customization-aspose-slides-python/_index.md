@@ -169,7 +169,9 @@ Bây giờ bạn đã có nền tảng vững chắc để tạo, tùy chỉnh v
 **Các bước tiếp theo**:Thử nghiệm các cấu hình biểu đồ khác nhau hoặc khám phá các tính năng bổ sung trong Aspose.Slides để tùy chỉnh thêm bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
-2. **Tôi có thể sử dụng thư viện này với các loại biểu đồ khác không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau; tham khảo tài liệu để biết thêm chi tiết.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+
+**Tôi có thể sử dụng thư viện này với các loại biểu đồ khác không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau; tham khảo tài liệu để biết thêm chi tiết.

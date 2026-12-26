@@ -146,16 +146,20 @@ Bu teknikleri projelerinizde uygulamaya hazır mısınız? Bugün deneyin ve bel
 
 ## SSS Bölümü
 
-1. **PDF'lerim için farklı erişim düzeyleri nasıl ayarlayabilirim?**
-   - Özelleştir `PdfAccessPermissions` İçeriği kopyalama veya açıklamaları değiştirme gibi belirli izinleri dahil etmek veya hariç tutmak için bitmask.
-2. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak uzun süreli kullanım için lisansa ihtiyacınız olacak.
-3. **Bu ayarları Word belgelerine de uygulayabilir miyim?**
-   - Evet, Aspose .NET ve Java gibi diğer belge türleri için de kütüphaneler sağlar.
-4. **PDF erişim izinlerinin sınırlamaları nelerdir?**
-   - İzinler, bilgili kullanıcılar tarafından belirli araçlarla geçersiz kılınabilir; bunlar, son derece hassas veriler için güçlü şifrelemenin yerini almamalıdır.
-5. **PDF kaydederken oluşan hataları nasıl giderebilirim?**
-   - Lisans kurulumunuzu kontrol edin, tüm yolların ve dosya adlarının doğru olduğundan emin olun ve Aspose.Slides'ın doğru sürümünü kullandığınızı doğrulayın.
+**PDF'lerim için farklı erişim düzeyleri nasıl ayarlayabilirim?**  
+Özelleştir `PdfAccessPermissions` İçeriği kopyalama veya açıklamaları değiştirme gibi belirli izinleri dahil etmek veya hariç tutmak için bitmask.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak uzun süreli kullanım için lisansa ihtiyacınız olacak.
+
+**Bu ayarları Word belgelerine de uygulayabilir miyim?**  
+Evet, Aspose .NET ve Java gibi diğer belge türleri için de kütüphaneler sağlar.
+
+**PDF erişim izinlerinin sınırlamaları nelerdir?**  
+İzinler, bilgili kullanıcılar tarafından belirli araçlarla geçersiz kılınabilir; bunlar, son derece hassas veriler için güçlü şifrelemenin yerini almamalıdır.
+
+**PDF kaydederken oluşan hataları nasıl giderebilirim?**  
+Lisans kurulumunuzu kontrol edin, tüm yolların ve dosya adlarının doğru olduğundan emin olun ve Aspose.Slides'ın doğru sürümünü kullandığınızı doğrulayın.
 
 ## Kaynaklar
 - **Belgeleme**: Daha ayrıntılı bilgi için şu adresi ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

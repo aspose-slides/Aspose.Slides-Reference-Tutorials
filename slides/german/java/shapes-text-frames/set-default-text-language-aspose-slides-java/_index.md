@@ -151,25 +151,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java eine S
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich die Standardtextsprache für einen bestimmten Abschnitt?**
+**Wie ändere ich die Standardtextsprache für einen bestimmten Abschnitt?**  
+Sie können die Standard-Spracheinstellung für einzelne Abschnitte überschreiben, indem Sie `setLanguageId()` auf einem `PortionFormat`.
 
-   Sie können die Standard-Spracheinstellung für einzelne Abschnitte überschreiben, indem Sie `setLanguageId()` auf einem `PortionFormat`.
+**Kann ich in einer Präsentation mehrere Sprachen einstellen?**  
+Ja, Sie können bei Bedarf unterschiedliche Sprachkennungen für verschiedene Textteile angeben.
 
-2. **Kann ich in einer Präsentation mehrere Sprachen einstellen?**
+**Was passiert, wenn keine Standardtextsprache festgelegt ist?**  
+Wenn nichts angegeben ist, übernimmt die Bibliothek möglicherweise das Standardgebietsschema des Systems oder lässt die Sprache unbestimmt.
 
-   Ja, Sie können bei Bedarf unterschiedliche Sprachkennungen für verschiedene Textteile angeben.
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit Aspose.Slides Java erstellen kann?**  
+Die Haupteinschränkung ist der Speicher und die Verarbeitungsleistung Ihres Systems; Aspose.Slides selbst setzt keine strengen Grenzen.
 
-3. **Was passiert, wenn keine Standardtextsprache festgelegt ist?**
-
-   Wenn nichts angegeben ist, übernimmt die Bibliothek möglicherweise das Standardgebietsschema des Systems oder lässt die Sprache unbestimmt.
-
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit Aspose.Slides Java erstellen kann?**
-
-   Die Haupteinschränkung ist der Speicher und die Verarbeitungsleistung Ihres Systems; Aspose.Slides selbst setzt keine strengen Grenzen.
-
-5. **Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**
-
-   Verwenden Sie eine temporäre Lizenz für erweiterte Tests ohne Evaluierungsbeschränkungen oder probieren Sie die kostenlose Testversion aus, um sich mit den Funktionen der API vertraut zu machen.
+**Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**  
+Verwenden Sie eine temporäre Lizenz für erweiterte Tests ohne Evaluierungsbeschränkungen oder probieren Sie die kostenlose Testversion aus, um sich mit den Funktionen der API vertraut zu machen.
 
 ## Ressourcen
 

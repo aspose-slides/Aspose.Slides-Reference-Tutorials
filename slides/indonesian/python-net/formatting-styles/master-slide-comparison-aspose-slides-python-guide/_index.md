@@ -127,20 +127,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu master slide?**
-   - Slide induk berfungsi sebagai templat untuk semua slide dalam presentasi, yang mendefinisikan elemen umum seperti font dan latar belakang.
+**Apa itu master slide?**  
+Slide induk berfungsi sebagai templat untuk semua slide dalam presentasi, yang mendefinisikan elemen umum seperti font dan latar belakang.
 
-2. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Gunakan pemrosesan batch dan pastikan memori sistem cukup untuk mengelola file besar secara efektif.
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Gunakan pemrosesan batch dan pastikan memori sistem cukup untuk mengelola file besar secara efektif.
 
-3. **Bisakah saya membandingkan slide selain slide master?**
-   - Ya, Anda dapat mengubah skrip untuk membandingkan slide biasa dengan mengakses `presentation1.slides` alih-alih `masters`.
+**Bisakah saya membandingkan slide selain slide master?**  
+Ya, Anda dapat mengubah skrip untuk membandingkan slide biasa dengan mengakses `presentation1.slides` alih-alih `masters`.
 
-4. **Apa yang harus saya lakukan jika berkas lisensi saya tidak dikenali?**
-   - Pastikan jalur ke berkas lisensi Anda dalam kode sudah benar dan ditempatkan di direktori yang aman.
+**Apa yang harus saya lakukan jika berkas lisensi saya tidak dikenali?**  
+Pastikan jalur ke berkas lisensi Anda dalam kode sudah benar dan ditempatkan di direktori yang aman.
 
-5. **Apakah Aspose.Slides kompatibel dengan semua versi Python?**
-   - Bekerja paling baik dengan Python 3.6 atau yang lebih baru, tetapi kompatibilitasnya dapat bervariasi; selalu periksa dokumentasi terbaru untuk detailnya.
+**Apakah Aspose.Slides kompatibel dengan semua versi Python?**  
+Bekerja paling baik dengan Python 3.6 atau yang lebih baru, tetapi kompatibilitasnya dapat bervariasi; selalu periksa dokumentasi terbaru untuk detailnya.
 
 ## Sumber daya
 

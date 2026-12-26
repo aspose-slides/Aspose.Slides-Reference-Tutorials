@@ -177,16 +177,20 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에 VBA �
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python을 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션을 조작하고 생성할 수 있는 라이브러리입니다.
-2. **라이선스 없이 VBA 매크로를 추가할 수 있나요?**
-   - 네, 하지만 무료 체험판에는 기능에 제한이 있습니다.
-3. **매크로가 작동하지 않으면 어떻게 문제를 해결하나요?**
-   - VBA 코드에 구문 오류가 있는지 확인하고 모든 라이브러리 경로가 올바른지 확인하세요.
-4. **Aspose.Slides를 사용할 수 있는 다른 프로그래밍 언어는 무엇입니까?**
-   - Aspose.Slides는 .NET, Java, C++에서도 사용할 수 있습니다.
-5. **Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python을 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션을 조작하고 생성할 수 있는 라이브러리입니다.
+
+**라이선스 없이 VBA 매크로를 추가할 수 있나요?**  
+네, 하지만 무료 체험판에는 기능에 제한이 있습니다.
+
+**매크로가 작동하지 않으면 어떻게 문제를 해결하나요?**  
+VBA 코드에 구문 오류가 있는지 확인하고 모든 라이브러리 경로가 올바른지 확인하세요.
+
+**Aspose.Slides를 사용할 수 있는 다른 프로그래밍 언어는 무엇입니까?**  
+Aspose.Slides는 .NET, Java, C++에서도 사용할 수 있습니다.
+
+**Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 

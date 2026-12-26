@@ -140,16 +140,21 @@ Opanowałeś już, jak zmieniać tekst w węźle SmartArt za pomocą Aspose.Slid
 Następne kroki? Poznaj inne funkcje Aspose.Slides lub rozważ integrację tej funkcjonalności z istniejącymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Czy mogę zmienić tekst w wielu węzłach SmartArt jednocześnie?**
-   - Tak, powtórz `smart.Nodes` aby modyfikować każdy węzeł według potrzeb.
-2. **Jakie układy SmartArt są obsługiwane?**
-   - Aspose.Slides obsługuje różnorodne układy SmartArt, takie jak BasicCycle, List i inne.
-3. **Jak radzić sobie z błędami podczas modyfikowania węzłów?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie obsługiwać wyjątki.
-4. **Czy mogę korzystać z tej funkcji w wersjach programu PowerPoint innych niż najnowsza?**
-   - Tak, Aspose.Slides jest kompatybilny z różnymi formatami plików PowerPoint.
-5. **Co zrobić, jeśli moja prezentacja ma wiele slajdów?**
-   - Uzyskaj dostęp do każdego slajdu za pomocą `presentation.Slides[index]` aby odpowiednio zmodyfikować węzły SmartArt.
+
+**Czy mogę zmienić tekst w wielu węzłach SmartArt jednocześnie?**  
+Tak, powtórz `smart.Nodes` aby modyfikować każdy węzeł według potrzeb.
+
+**Jakie układy SmartArt są obsługiwane?**  
+Aspose.Slides obsługuje różnorodne układy SmartArt, takie jak BasicCycle, List i inne.
+
+**Jak radzić sobie z błędami podczas modyfikowania węzłów?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie obsługiwać wyjątki.
+
+**Czy mogę korzystać z tej funkcji w wersjach programu PowerPoint innych niż najnowsza?**  
+Tak, Aspose.Slides jest kompatybilny z różnymi formatami plików PowerPoint.
+
+**Co zrobić, jeśli moja prezentacja ma wiele slajdów?**  
+Uzyskaj dostęp do każdego slajdu za pomocą `presentation.Slides[index]` aby odpowiednio zmodyfikować węzły SmartArt.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

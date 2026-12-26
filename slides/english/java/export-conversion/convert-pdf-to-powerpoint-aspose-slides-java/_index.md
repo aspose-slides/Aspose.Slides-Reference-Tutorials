@@ -139,16 +139,21 @@ You've learned how to use Aspose.Slides for Java to convert PDF documents into P
 Ready to get started? Dive into the resources below to deepen your knowledge!
 
 ## FAQ Section
-1. **Can I convert multiple PDFs at once?**
-   - Currently, you need to run the process individually for each PDF file.
-2. **Is there a free version of Aspose.Slides?**
-   - Yes, a trial version is available for testing purposes.
-3. **What formats can be converted besides PPTX?**
-   - Aspose.Slides supports multiple presentation formats such as PPT and ODP.
-4. **How do I handle large PDF files efficiently?**
-   - Ensure your system has sufficient memory and consider breaking down the file into smaller parts if possible.
-5. **Where can I find more examples of using Aspose.Slides for Java?**
-   - The [Aspose documentation](https://reference.aspose.com/slides/java/) provides comprehensive guides and code samples.
+
+**Can I convert multiple PDFs at once?**  
+Currently, you need to run the process individually for each PDF file.
+
+**Is there a free version of Aspose.Slides?**  
+Yes, a trial version is available for testing purposes.
+
+**What formats can be converted besides PPTX?**  
+Aspose.Slides supports multiple presentation formats such as PPT and ODP.
+
+**How do I handle large PDF files efficiently?**  
+Ensure your system has sufficient memory and consider breaking down the file into smaller parts if possible.
+
+**Where can I find more examples of using Aspose.Slides for Java?**  
+The [Aspose documentation](https://reference.aspose.com/slides/java/) provides comprehensive guides and code samples.
 
 ## Resources
 - **Documentation:** Explore further at [Aspose Documentation](https://reference.aspose.com/slides/java/).

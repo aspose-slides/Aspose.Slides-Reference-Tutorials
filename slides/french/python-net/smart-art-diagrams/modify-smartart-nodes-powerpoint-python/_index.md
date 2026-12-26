@@ -133,16 +133,20 @@ Essayez d’implémenter cette solution dans votre prochain projet et découvrez
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
-2. **Puis-je modifier plusieurs diapositives à la fois ?**
-   - Oui, parcourez toutes les diapositives de la présentation à l'aide d'une boucle.
-3. **Quels sont les problèmes courants lors de la modification des nœuds SmartArt ?**
-   - Assurez l'identification correcte des nœuds et validez les chemins de fichiers pour des opérations fluides.
-4. **Aspose.Slides est-il adapté aux grandes présentations ?**
-   - Absolument, mais pensez aux optimisations de performances comme indiqué ci-dessus.
-5. **Où puis-je obtenir plus d’aide si nécessaire ?**
-   - Visitez le forum Aspose ou reportez-vous à leur documentation complète pour obtenir des conseils supplémentaires.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+
+**Puis-je modifier plusieurs diapositives à la fois ?**  
+Oui, parcourez toutes les diapositives de la présentation à l'aide d'une boucle.
+
+**Quels sont les problèmes courants lors de la modification des nœuds SmartArt ?**  
+Assurez l'identification correcte des nœuds et validez les chemins de fichiers pour des opérations fluides.
+
+**Aspose.Slides est-il adapté aux grandes présentations ?**  
+Absolument, mais pensez aux optimisations de performances comme indiqué ci-dessus.
+
+**Où puis-je obtenir plus d’aide si nécessaire ?**  
+Visitez le forum Aspose ou reportez-vous à leur documentation complète pour obtenir des conseils supplémentaires.
 
 ## Ressources
 

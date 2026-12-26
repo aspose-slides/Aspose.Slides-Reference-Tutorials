@@ -135,16 +135,21 @@ Vous devriez maintenant maîtriser l'intégration de vidéos YouTube dans des di
 **Prochaines étapes**: Expérimentez différentes sources vidéo ou explorez des fonctionnalités supplémentaires dans Aspose.Slides pour enrichir davantage vos présentations.
 
 ## Section FAQ
-1. **Puis-je utiliser cette méthode avec d’autres services d’hébergement vidéo ?**
-   - Oui, ajustez le format de l'URL en conséquence pour des plateformes comme Vimeo ou Dailymotion.
-2. **Comment gérer efficacement les délais d’attente du réseau ?**
-   - Définissez des délais de connexion et de lecture raisonnables comme indiqué dans le code pour gérer la stabilité du réseau.
-3. **Que se passe-t-il si ma présentation plante lors de l’intégration de vidéos volumineuses ?**
-   - Optimisez la taille des fichiers vidéo ou envisagez de diffuser des clips plus petits.
-4. **Cette méthode peut-elle être intégrée à d’autres bibliothèques ?**
-   - Oui, Aspose.Slides fonctionne bien avec les frameworks d'interface graphique Java comme Swing ou JavaFX pour des applications plus complètes.
-5. **Y a-t-il une limite au nombre de vidéos que je peux intégrer ?**
-   - Bien que cela soit techniquement faisable, tenez compte des implications en termes de performances et testez-les minutieusement avec plusieurs vidéos intégrées.
+
+**Puis-je utiliser cette méthode avec d’autres services d’hébergement vidéo ?**  
+Oui, ajustez le format de l'URL en conséquence pour des plateformes comme Vimeo ou Dailymotion.
+
+**Comment gérer efficacement les délais d’attente du réseau ?**  
+Définissez des délais de connexion et de lecture raisonnables comme indiqué dans le code pour gérer la stabilité du réseau.
+
+**Que se passe-t-il si ma présentation plante lors de l’intégration de vidéos volumineuses ?**  
+Optimisez la taille des fichiers vidéo ou envisagez de diffuser des clips plus petits.
+
+**Cette méthode peut-elle être intégrée à d’autres bibliothèques ?**  
+Oui, Aspose.Slides fonctionne bien avec les frameworks d'interface graphique Java comme Swing ou JavaFX pour des applications plus complètes.
+
+**Y a-t-il une limite au nombre de vidéos que je peux intégrer ?**  
+Bien que cela soit techniquement faisable, tenez compte des implications en termes de performances et testez-les minutieusement avec plusieurs vidéos intégrées.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

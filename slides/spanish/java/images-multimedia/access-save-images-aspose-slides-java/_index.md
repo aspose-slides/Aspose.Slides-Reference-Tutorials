@@ -154,16 +154,21 @@ Siguiendo esta guía, ha aprendido a cargar, acceder y guardar imágenes de pres
 Los próximos pasos podrían incluir explorar funciones más avanzadas de Aspose.Slides o integrar estas capacidades de gestión de imágenes en proyectos más grandes. Experimente con diferentes escenarios para profundizar su comprensión y sus habilidades de aplicación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Java?**
-   - Siga las instrucciones de configuración de Maven/Gradle que se proporcionan en esta guía.
-2. **¿Puedo ajustar la calidad de la imagen al guardar imágenes?**
-   - Sí, usa el `qualityLevel` Parámetro para establecer la calidad JPEG deseada de 0 a 100.
-3. **¿Qué pasa si mi archivo de presentación no se carga correctamente?**
-   - Verifique la ruta del archivo y asegúrese de que su aplicación tenga permisos de lectura para el directorio.
-4. **¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**
-   - Considere optimizar el uso de la memoria desechando objetos rápidamente y ajustando la configuración de calidad de la imagen.
-5. **¿Dónde puedo encontrar más documentación sobre las características de Aspose.Slides?**
-   - Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías completas.
+
+**¿Cómo instalo Aspose.Slides para Java?**  
+Siga las instrucciones de configuración de Maven/Gradle que se proporcionan en esta guía.
+
+**¿Puedo ajustar la calidad de la imagen al guardar imágenes?**  
+Sí, usa el `qualityLevel` Parámetro para establecer la calidad JPEG deseada de 0 a 100.
+
+**¿Qué pasa si mi archivo de presentación no se carga correctamente?**  
+Verifique la ruta del archivo y asegúrese de que su aplicación tenga permisos de lectura para el directorio.
+
+**¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**  
+Considere optimizar el uso de la memoria desechando objetos rápidamente y ajustando la configuración de calidad de la imagen.
+
+**¿Dónde puedo encontrar más documentación sobre las características de Aspose.Slides?**  
+Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías completas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

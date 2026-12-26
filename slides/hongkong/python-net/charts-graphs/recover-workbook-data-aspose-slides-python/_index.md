@@ -110,16 +110,20 @@ def recover_workbook_data():
 
 ## 常見問題部分
 
-1. **什麼是圖表快取恢復？** 
-   這是當原始外部工作簿無法存取時檢索嵌入在 PowerPoint 圖表中的資料的過程。
-2. **如何安裝 Aspose.Slides for Python？**
-   使用 `pip install aspose.slides` 透過 pip 安裝它。
-3. **我可以使用此方法恢復所有類型的工作簿嗎？**
-   此方法主要適用於透過PowerPoint中的快取機制在本機上儲存資料的圖表。
-4. **工作簿恢復期間有哪些常見問題？**
-   常見問題包括檔案路徑不正確或圖表快取損壞，這可能會阻止成功檢索資料。
-5. **在哪裡可以找到有關 Aspose.Slides for Python 的更多資訊？**
-   這 [官方文檔](https://reference.aspose.com/slides/python-net/) 是了解全面詳細資訊和範例的絕佳起點。
+**什麼是圖表快取恢復？**  
+這是當原始外部工作簿無法存取時檢索嵌入在 PowerPoint 圖表中的資料的過程。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 透過 pip 安裝它。
+
+**我可以使用此方法恢復所有類型的工作簿嗎？**  
+此方法主要適用於透過PowerPoint中的快取機制在本機上儲存資料的圖表。
+
+**工作簿恢復期間有哪些常見問題？**  
+常見問題包括檔案路徑不正確或圖表快取損壞，這可能會阻止成功檢索資料。
+
+**在哪裡可以找到有關 Aspose.Slides for Python 的更多資訊？**  
+這 [官方文檔](https://reference.aspose.com/slides/python-net/) 是了解全面詳細資訊和範例的絕佳起點。
 
 ## 資源
 - **文件:** [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

@@ -129,16 +129,21 @@ Poznaliśmy dodawanie i manipulowanie seriami wykresów przy użyciu Aspose.Slid
 Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć to rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej, aby poznać jej funkcje.
-2. **Jakie typy wykresów obsługuje Aspose.Slides?**
-   - Obsługuje różne typy wykresów, w tym kolumnowe, liniowe, kołowe i inne.
-3. **Jak radzić sobie z dużymi zbiorami danych na wykresach?**
-   - Optymalizacja poprzez przetwarzanie danych w partiach i zapewnienie efektywnego zarządzania pamięcią.
-4. **Czy na wykresach są obsługiwane wartości ujemne?**
-   - Tak, możesz uwzględniać wartości ujemne podczas dodawania punktów danych do serii.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i zapoznaj się z dalszymi samouczkami i przykładami.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, aby poznać jej funkcje.
+
+**Jakie typy wykresów obsługuje Aspose.Slides?**  
+Obsługuje różne typy wykresów, w tym kolumnowe, liniowe, kołowe i inne.
+
+**Jak radzić sobie z dużymi zbiorami danych na wykresach?**  
+Optymalizacja poprzez przetwarzanie danych w partiach i zapewnienie efektywnego zarządzania pamięcią.
+
+**Czy na wykresach są obsługiwane wartości ujemne?**  
+Tak, możesz uwzględniać wartości ujemne podczas dodawania punktów danych do serii.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i zapoznaj się z dalszymi samouczkami i przykładami.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/net/)

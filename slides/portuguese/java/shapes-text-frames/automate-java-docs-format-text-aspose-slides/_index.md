@@ -192,16 +192,20 @@ Explore outros recursos do Aspose.Slides ou integre-o a projetos maiores para ex
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que o caminho do meu diretório esteja correto?** 
-   - Sempre verifique o caminho verificando se ele existe usando `File.exists()` antes de tentar a criação.
-2. **Posso aplicar diferentes formatos de texto no Aspose.Slides?**
-   - Sim, várias opções de formatação, como estilo, tamanho e cor da fonte, são personalizáveis.
-3. **O que devo fazer se minha apresentação não for salva?**
-   - Certifique-se de que o diretório existe ou pode ser gravado e verifique se há erros durante a operação de salvamento.
-4. **Como posso estender este tutorial para apresentações mais complexas?**
-   - Experimente adicionar vários slides e formas ou integre elementos multimídia usando a extensa API do Aspose.Slides.
-5. **Onde posso encontrar recursos adicionais para aprender o Aspose.Slides?**
-   - Visite a documentação oficial em [Documentação Aspose](https://reference.aspose.com/slides/java/).
+**Como posso garantir que o caminho do meu diretório esteja correto?**  
+Sempre verifique o caminho verificando se ele existe usando `File.exists()` antes de tentar a criação.
+
+**Posso aplicar diferentes formatos de texto no Aspose.Slides?**  
+Sim, várias opções de formatação, como estilo, tamanho e cor da fonte, são personalizáveis.
+
+**O que devo fazer se minha apresentação não for salva?**  
+Certifique-se de que o diretório existe ou pode ser gravado e verifique se há erros durante a operação de salvamento.
+
+**Como posso estender este tutorial para apresentações mais complexas?**  
+Experimente adicionar vários slides e formas ou integre elementos multimídia usando a extensa API do Aspose.Slides.
+
+**Onde posso encontrar recursos adicionais para aprender o Aspose.Slides?**  
+Visite a documentação oficial em [Documentação Aspose](https://reference.aspose.com/slides/java/).
 
 ## Recursos
 - **Documentação:** Explore o guia detalhado

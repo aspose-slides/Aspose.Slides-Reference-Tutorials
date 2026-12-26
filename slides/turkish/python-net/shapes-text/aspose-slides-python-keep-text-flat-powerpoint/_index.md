@@ -154,16 +154,21 @@ Başlamaya hazır mısınız? Bu değişiklikleri bir sonraki sunum projenizde u
 ## SSS Bölümü
 
 ### Sık Sorulan Sorular:
-1. **'keep_text_flat' özelliği nedir?**
-   - Metin biçimlendirmesinin daha basit görüntüleme için korunacağını mı yoksa düzleştirileceğini mi belirler.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
-3. **Bu özelliği toplu slayt işlemede kullanabilir miyim?**
-   - Evet, döngü yapısıyla birden fazla sunumdaki değişiklikleri otomatikleştirebilirsiniz.
-4. **Aspose.Slides için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz denemeler, geçici lisanslar ve tam ticari lisanslar yer almaktadır.
-5. **Metin çerçevelerini düzenlerken sorunları nasıl giderebilirim?**
-   - Dosya yollarınızı kontrol edin, nesnelerin doğru şekilde başlatıldığından emin olun ve slaytlarda şekil varlığını doğrulayın.
+
+**'keep_text_flat' özelliği nedir?**  
+Metin biçimlendirmesinin daha basit görüntüleme için korunacağını mı yoksa düzleştirileceğini mi belirler.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+
+**Bu özelliği toplu slayt işlemede kullanabilir miyim?**  
+Evet, döngü yapısıyla birden fazla sunumdaki değişiklikleri otomatikleştirebilirsiniz.
+
+**Aspose.Slides için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz denemeler, geçici lisanslar ve tam ticari lisanslar yer almaktadır.
+
+**Metin çerçevelerini düzenlerken sorunları nasıl giderebilirim?**  
+Dosya yollarınızı kontrol edin, nesnelerin doğru şekilde başlatıldığından emin olun ve slaytlarda şekil varlığını doğrulayın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides for Python Belgeleri](https://reference.aspose.com/slides/python-net/)

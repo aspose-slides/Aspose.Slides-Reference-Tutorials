@@ -111,16 +111,22 @@ I den här handledningen har du lärt dig hur du extraherar inbäddade videor fr
 - Utforska ytterligare funktioner i Aspose.Slides.
 **Uppmaning till handling**Börja implementera den här lösningen idag för att effektivisera dina videohanteringsprocesser!
 ## FAQ-sektion
-1. **Hur hanterar jag olika videoformat?**
-   - Extraherade videor kommer att använda sitt ursprungliga format baserat på `ContentType`.
-2. **Kan jag extrahera ljud från PowerPoint också?**
-   - Ja, liknande metoder kan användas för att extrahera inbäddade ljudfiler.
-3. **Vad händer om min presentation är lösenordsskyddad?**
-   - Använd Aspose.Slides dekrypteringsfunktioner för att öppna presentationen först.
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Bearbeta bilder i omgångar och använd asynkrona operationer där det är möjligt.
-5. **Finns det en gräns för hur stor videostorlek som kan extraheras?**
-   - Inga specifika begränsningar, men se till att du har tillräckligt med minnesresurser tillgängliga.
+
+**Hur hanterar jag olika videoformat?**  
+Extraherade videor kommer att använda sitt ursprungliga format baserat på `ContentType`.
+
+**Kan jag extrahera ljud från PowerPoint också?**  
+Ja, liknande metoder kan användas för att extrahera inbäddade ljudfiler.
+
+**Vad händer om min presentation är lösenordsskyddad?**  
+Använd Aspose.Slides dekrypteringsfunktioner för att öppna presentationen först.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Bearbeta bilder i omgångar och använd asynkrona operationer där det är möjligt.
+
+**Finns det en gräns för hur stor videostorlek som kan extraheras?**  
+Inga specifika begränsningar, men se till att du har tillräckligt med minnesresurser tillgängliga.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/net/)

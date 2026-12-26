@@ -176,20 +176,20 @@ Gratulálunk! Megtanultad, hogyan hozhatsz létre vázlatszerű alakzatokat Powe
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides for Java programot a gépemre?**
-   - Maven vagy Gradle függőségként add hozzá, vagy töltsd le a JAR fájlt a kiadási oldalukról.
+**Hogyan telepíthetem az Aspose.Slides for Java programot a gépemre?**  
+Maven vagy Gradle függőségként add hozzá, vagy töltsd le a JAR fájlt a kiadási oldalukról.
 
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, érdemes egy ingyenes próbaverzióval kipróbálni a képességeit, mielőtt licencet vásárolna.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, érdemes egy ingyenes próbaverzióval kipróbálni a képességeit, mielőtt licencet vásárolna.
 
-3. **Milyen vázlateffektek érhetők el az Aspose.Slides-ban?**
-   - A vázlateffektusok közé tartoznak a firka és a kézzel rajzolt vonalak stílusai, amelyek kreatív hatást keltenek az alakzatokon.
+**Milyen vázlateffektek érhetők el az Aspose.Slides-ban?**  
+A vázlateffektusok közé tartoznak a firka és a kézzel rajzolt vonalak stílusai, amelyek kreatív hatást keltenek az alakzatokon.
 
-4. **Hogyan exportálhatok diákat képként?**
-   - Használd a `getImage` módszer egy `ISlide` objektumot megadott méretekkel, majd mentse el a kívánt képformátumban.
+**Hogyan exportálhatok diákat képként?**  
+Használd a `getImage` módszer egy `ISlide` objektumot megadott méretekkel, majd mentse el a kívánt képformátumban.
 
-5. **Milyen gyakori problémák merülnek fel az Aspose.Slides Java-ban történő használatakor?**
-   - Gyakori problémák közé tartoznak a licencérvényesítési hibák és a memóriaszivárgások; az erőforrások hatékony kezelése érdekében gondoskodjon az objektumok megfelelő selejtezéséről.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides Java-ban történő használatakor?**  
+Gyakori problémák közé tartoznak a licencérvényesítési hibák és a memóriaszivárgások; az erőforrások hatékony kezelése érdekében gondoskodjon az objektumok megfelelő selejtezéséről.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

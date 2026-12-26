@@ -206,5 +206,5 @@ try {
 
 ## 常見問題部分
 
-1. **Q：使用 Aspose.Slides 時如何處理異常？**
-   - 答：使用 try-catch-finally 區塊來管理例外狀況並確保正確處理資源。
+**使用 Aspose.Slides 時如何處理異常？**  
+使用 try-catch-finally 區塊來管理例外狀況並確保正確處理資源。

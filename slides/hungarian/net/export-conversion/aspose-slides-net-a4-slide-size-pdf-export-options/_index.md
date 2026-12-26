@@ -140,16 +140,20 @@ Most már elsajátítottad a prezentációs diák méretének beállítását é
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a diáim tökéletesen illeszkedjenek az A4-es mérethez?**
-   - Használat `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` a dia méretének automatikus beállításához.
-2. **Exportálhatok prezentációkat nagy felbontású PDF formátumban?**
-   - Igen, a beállítással `SufficientResolution` ingatlan `PdfOptions`.
-3. **Mi az Aspose.Slides ingyenes próbaverziója .NET-hez?**
-   - Lehetővé teszi a funkciók értékelését a vásárlás előtt.
-4. **Hogyan kezelhetek hatékonyan nagy fájlokat az Aspose.Slides segítségével?**
-   - A tárgyakat megfelelően ártalmatlanítsa, és kerülje több nagyméretű prezentáció egyidejű betöltését.
-5. **Hol találok további forrásokat az Aspose.Slides-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és oktatóanyagokért.
+**Hogyan biztosíthatom, hogy a diáim tökéletesen illeszkedjenek az A4-es mérethez?**  
+Használat `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` a dia méretének automatikus beállításához.
+
+**Exportálhatok prezentációkat nagy felbontású PDF formátumban?**  
+Igen, a beállítással `SufficientResolution` ingatlan `PdfOptions`.
+
+**Mi az Aspose.Slides ingyenes próbaverziója .NET-hez?**  
+Lehetővé teszi a funkciók értékelését a vásárlás előtt.
+
+**Hogyan kezelhetek hatékonyan nagy fájlokat az Aspose.Slides segítségével?**  
+A tárgyakat megfelelően ártalmatlanítsa, és kerülje több nagyméretű prezentáció egyidejű betöltését.
+
+**Hol találok további forrásokat az Aspose.Slides-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

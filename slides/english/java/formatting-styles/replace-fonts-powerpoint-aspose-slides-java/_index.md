@@ -149,16 +149,20 @@ We encourage you to try implementing this solution in your projects!
 
 ## FAQ Section (H2)
 
-1. **Can I replace multiple fonts at once?**
-   - Yes, repeat the `replaceFont` method for each pair of source and destination fonts.
-2. **Does it work with all versions of PowerPoint files?**
-   - Aspose.Slides supports a wide range of PowerPoint formats. However, always test your presentations after changes.
-3. **What if the font I want to replace is not installed on my machine?**
-   - Ensure that both source and destination fonts are available in your system's font directory.
-4. **How do I handle large presentations efficiently?**
-   - Consider batch processing and optimizing memory allocation as discussed in Performance Considerations above.
-5. **Where can I find more resources about Aspose.Slides for Java?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and examples.
+**Can I replace multiple fonts at once?**  
+Yes, repeat the `replaceFont` method for each pair of source and destination fonts.
+
+**Does it work with all versions of PowerPoint files?**  
+Aspose.Slides supports a wide range of PowerPoint formats. However, always test your presentations after changes.
+
+**What if the font I want to replace is not installed on my machine?**  
+Ensure that both source and destination fonts are available in your system's font directory.
+
+**How do I handle large presentations efficiently?**  
+Consider batch processing and optimizing memory allocation as discussed in Performance Considerations above.
+
+**Where can I find more resources about Aspose.Slides for Java?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: https://reference.aspose.com/slides/java/

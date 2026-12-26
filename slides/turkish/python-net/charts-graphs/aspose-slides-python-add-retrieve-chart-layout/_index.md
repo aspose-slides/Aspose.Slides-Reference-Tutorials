@@ -129,20 +129,20 @@ Bu çözümü projelerinizde uygulamaya hazır mısınız? Aşağıdaki kaynakla
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Python'da hangi farklı grafik türleri mevcuttur?**
-   - Çubuk, pasta, çizgi ve alan grafikleri gibi çeşitli grafik türlerini kullanabilirsiniz.
+**Aspose.Slides Python'da hangi farklı grafik türleri mevcuttur?**  
+Çubuk, pasta, çizgi ve alan grafikleri gibi çeşitli grafik türlerini kullanabilirsiniz.
 
-2. **Aspose.Slides'daki grafiklerimin görünümünü özelleştirebilir miyim?**
-   - Evet, kapsamlı özelleştirme seçenekleri renkleri, yazı tiplerini ve veri etiketlerini değiştirmenize olanak tanır.
+**Aspose.Slides'daki grafiklerimin görünümünü özelleştirebilir miyim?**  
+Evet, kapsamlı özelleştirme seçenekleri renkleri, yazı tiplerini ve veri etiketlerini değiştirmenize olanak tanır.
 
-3. **Aspose.Slides Python kullanarak ekleyebileceğim slayt veya grafik sayısında bir sınırlama var mı?**
-   - Belirli bir sınırlama getirilmemiştir; ancak performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir.
+**Aspose.Slides Python kullanarak ekleyebileceğim slayt veya grafik sayısında bir sınırlama var mı?**  
+Belirli bir sınırlama getirilmemiştir; ancak performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir.
 
-4. **Aspose.Slides'ta grafik oluşturmayla ilgili sorunları nasıl giderebilirim?**
-   - API güncellemelerini kontrol edin ve giriş verilerinizin doğru biçimde biçimlendirildiğinden emin olun.
+**Aspose.Slides'ta grafik oluşturmayla ilgili sorunları nasıl giderebilirim?**  
+API güncellemelerini kontrol edin ve giriş verilerinizin doğru biçimde biçimlendirildiğinden emin olun.
 
-5. **Sunumumun grafiklerin yanı sıra etkileşimli öğeler de içermesi gerekirse ne yapmalıyım?**
-   - Aspose.Slides, köprü metinleri ve animasyonlar da dahil olmak üzere çeşitli multimedya entegrasyonlarını destekler.
+**Sunumumun grafiklerin yanı sıra etkileşimli öğeler de içermesi gerekirse ne yapmalıyım?**  
+Aspose.Slides, köprü metinleri ve animasyonlar da dahil olmak üzere çeşitli multimedya entegrasyonlarını destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

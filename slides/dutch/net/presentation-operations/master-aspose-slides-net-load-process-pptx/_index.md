@@ -185,20 +185,20 @@ In deze tutorial heb je geleerd hoe je Aspose.Slides .NET kunt gebruiken voor he
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides .NET?**
-   - Het is een bibliotheek voor het programmatisch verwerken van PowerPoint-bestanden binnen .NET-toepassingen.
+**Wat is Aspose.Slides .NET?**  
+Het is een bibliotheek voor het programmatisch verwerken van PowerPoint-bestanden binnen .NET-toepassingen.
 
-2. **Hoe verkrijg ik een licentie voor Aspose.Slides?**
-   - U kunt een tijdelijke vergunning aanvragen of een permanente vergunning kopen bij de [Aspose-website](https://purchase.aspose.com/buy).
+**Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+U kunt een tijdelijke vergunning aanvragen of een permanente vergunning kopen bij de [Aspose-website](https://purchase.aspose.com/buy).
 
-3. **Kan ik Aspose.Slides gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor verschillende platforms, zoals Java, C++ en meer.
+**Kan ik Aspose.Slides gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor verschillende platforms, zoals Java, C++ en meer.
 
-4. **Zit er een limiet aan het aantal dia's of vormen dat ik kan verwerken?**
-   - Aspose.Slides is ontworpen om grote presentaties efficiënt te verwerken, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+**Zit er een limiet aan het aantal dia's of vormen dat ik kan verwerken?**  
+Aspose.Slides is ontworpen om grote presentaties efficiënt te verwerken, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/net/)

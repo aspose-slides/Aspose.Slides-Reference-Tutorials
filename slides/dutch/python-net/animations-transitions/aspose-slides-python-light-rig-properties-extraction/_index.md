@@ -150,16 +150,20 @@ Klaar om actie te ondernemen? Probeer deze oplossing eens in uw volgende project
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor Python gebruikt?**
-   - Het is een bibliotheek waarmee u PowerPoint-bestanden programmatisch kunt bewerken met behulp van Python.
-2. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Gebruik geheugenbeheertechnieken en verwerk dia's in batches om bronnen te besparen.
-3. **Kan ik meerdere 3D-vormen tegelijk wijzigen?**
-   - Ja, u kunt over de vormverzameling itereren om wijzigingen toe te passen op elke 3D-geformatteerde vorm.
-4. **Wat moet ik doen als mijn presentatie niet goed laadt?**
-   - Zorg ervoor dat het bestandspad correct is en dat Aspose.Slides correct is geïnstalleerd.
-5. **Hoe wijzig ik de eigenschappen van een lichtplatform programmatisch?**
-   - Gebruik de `three_d_format` objectmethoden om indien nodig nieuwe verlichtingsconfiguraties in te stellen.
+**Waarvoor wordt Aspose.Slides voor Python gebruikt?**  
+Het is een bibliotheek waarmee u PowerPoint-bestanden programmatisch kunt bewerken met behulp van Python.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Gebruik geheugenbeheertechnieken en verwerk dia's in batches om bronnen te besparen.
+
+**Kan ik meerdere 3D-vormen tegelijk wijzigen?**  
+Ja, u kunt over de vormverzameling itereren om wijzigingen toe te passen op elke 3D-geformatteerde vorm.
+
+**Wat moet ik doen als mijn presentatie niet goed laadt?**  
+Zorg ervoor dat het bestandspad correct is en dat Aspose.Slides correct is geïnstalleerd.
+
+**Hoe wijzig ik de eigenschappen van een lichtplatform programmatisch?**  
+Gebruik de `three_d_format` objectmethoden om indien nodig nieuwe verlichtingsconfiguraties in te stellen.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

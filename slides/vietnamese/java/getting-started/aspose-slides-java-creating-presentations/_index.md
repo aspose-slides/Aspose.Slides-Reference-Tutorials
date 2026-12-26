@@ -155,20 +155,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thêm văn bản vào hình dạng?**
-   - Sử dụng `addTextFrame` phương pháp trên đối tượng hình dạng của bạn sau khi tạo nó.
+**Làm thế nào để thêm văn bản vào hình dạng?**  
+Sử dụng `addTextFrame` phương pháp trên đối tượng hình dạng của bạn sau khi tạo nó.
 
-2. **Tôi có thể thay đổi màu sắc của hình dạng tự động không?**
-   - Vâng, sử dụng `FillFormat` lớp để tùy chỉnh màu sắc và hoa văn.
+**Tôi có thể thay đổi màu sắc của hình dạng tự động không?**  
+Vâng, sử dụng `FillFormat` lớp để tùy chỉnh màu sắc và hoa văn.
 
-3. **Số lượng slide tối đa được hỗ trợ trong một bài thuyết trình là bao nhiêu?**
-   - Aspose.Slides hỗ trợ các bài thuyết trình có hàng nghìn slide, tùy thuộc vào tài nguyên hệ thống.
+**Số lượng slide tối đa được hỗ trợ trong một bài thuyết trình là bao nhiêu?**  
+Aspose.Slides hỗ trợ các bài thuyết trình có hàng nghìn slide, tùy thuộc vào tài nguyên hệ thống.
 
-4. **Tôi phải xử lý việc cấp phép cho các dự án thương mại như thế nào?**
-   - Xin giấy phép thương mại từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
+**Tôi phải xử lý việc cấp phép cho các dự án thương mại như thế nào?**  
+Xin giấy phép thương mại từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 
-5. **Tôi có thể xuất bài thuyết trình sang định dạng PDF không?**
-   - Chắc chắn, sử dụng `SaveFormat.Pdf` trong lệnh gọi phương thức lưu của bạn.
+**Tôi có thể xuất bài thuyết trình sang định dạng PDF không?**  
+Chắc chắn, sử dụng `SaveFormat.Pdf` trong lệnh gọi phương thức lưu của bạn.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/).

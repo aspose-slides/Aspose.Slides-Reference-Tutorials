@@ -178,20 +178,20 @@ Aspose.Slides ve ile çalışırken en iyi performansı sağlamak için `ShapeUt
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides`.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides`.
 
-2. **Şekillerin orijinal yollarını değiştirmeden onları düzenleyebilir miyim?**
-   - Evet, orijinal yolları koruyarak yeni yollar ekleyebilirsiniz.
+**Şekillerin orijinal yollarını değiştirmeden onları düzenleyebilir miyim?**  
+Evet, orijinal yolları koruyarak yeni yollar ekleyebilirsiniz.
 
-3. **Şekil geometrisini düzenlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru biçimlendirildiğinden ve slayt boyutlarıyla uyumlu olduğundan emin olun.
+**Şekil geometrisini düzenlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru biçimlendirildiğinden ve slayt boyutlarıyla uyumlu olduğundan emin olun.
 
-4. **Birden fazla slaytla nasıl başa çıkabilirim?**
-   - Döngüden geç `pres.slides` değişiklikleri tüm slaytlara uygulamak için.
+**Birden fazla slaytla nasıl başa çıkabilirim?**  
+Döngüden geç `pres.slides` değişiklikleri tüm slaytlara uygulamak için.
 
-5. **ShapeUtil'i metin dışı grafikler için kullanabilir miyim?**
-   - Kesinlikle! Benzer teknikleri kullanarak özel şekiller veya diyagramlar oluşturun.
+**ShapeUtil'i metin dışı grafikler için kullanabilir miyim?**  
+Kesinlikle! Benzer teknikleri kullanarak özel şekiller veya diyagramlar oluşturun.
 
 ## Kaynaklar
 

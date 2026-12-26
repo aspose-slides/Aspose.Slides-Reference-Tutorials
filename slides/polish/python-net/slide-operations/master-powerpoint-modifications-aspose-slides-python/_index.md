@@ -140,16 +140,21 @@ Opanowując te techniki zastępowania tekstu i modyfikowania kształtów za pomo
 Poznaj inne funkcje Aspose.Slides i odkryj więcej możliwości, np. scalanie prezentacji lub konwertowanie slajdów do różnych formatów.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z wieloma slajdami w prezentacji?**
-   - Powtórz `pres.slides` i zastosuj podobną logikę w każdej pętli slajdu.
-2. **Czy mogę używać tego do projektów PowerPoint na dużą skalę?**
-   - Tak, przetwarzanie wsadowe można wdrożyć w celu wydajnego zarządzania dużymi plikami.
-3. **Co zrobić, jeśli zamiana tekstu nie działa zgodnie z oczekiwaniami?**
-   - Upewnij się, że kształt zawiera symbol zastępczy. Jeśli nie, zmodyfikuj logikę, aby obsługiwała różne typy kształtów.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Tak, obsługuje różne wersje programu PowerPoint od wersji 2007.
-5. **Czy mogę zintegrować to z moimi istniejącymi aplikacjami Python?**
-   - Oczywiście! Bibliotekę można bezproblemowo zintegrować z bieżącymi projektami.
+
+**Jak radzić sobie z wieloma slajdami w prezentacji?**  
+Powtórz `pres.slides` i zastosuj podobną logikę w każdej pętli slajdu.
+
+**Czy mogę używać tego do projektów PowerPoint na dużą skalę?**  
+Tak, przetwarzanie wsadowe można wdrożyć w celu wydajnego zarządzania dużymi plikami.
+
+**Co zrobić, jeśli zamiana tekstu nie działa zgodnie z oczekiwaniami?**  
+Upewnij się, że kształt zawiera symbol zastępczy. Jeśli nie, zmodyfikuj logikę, aby obsługiwała różne typy kształtów.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Tak, obsługuje różne wersje programu PowerPoint od wersji 2007.
+
+**Czy mogę zintegrować to z moimi istniejącymi aplikacjami Python?**  
+Oczywiście! Bibliotekę można bezproblemowo zintegrować z bieżącymi projektami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

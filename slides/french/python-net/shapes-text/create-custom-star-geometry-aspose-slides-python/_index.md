@@ -173,20 +173,20 @@ Pour explorer davantage les possibilités d'Aspose.Slides, explorez des fonction
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour toutes les fonctionnalités d'Aspose.Slides ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire gratuit.
+**Comment obtenir une licence temporaire pour toutes les fonctionnalités d'Aspose.Slides ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire gratuit.
 
-2. **Puis-je utiliser d'autres formes géométriques avec Aspose.Slides ?**
-   - Oui, vous pouvez calculer des chemins pour n’importe quelle forme personnalisée et les intégrer de la même manière.
+**Puis-je utiliser d'autres formes géométriques avec Aspose.Slides ?**  
+Oui, vous pouvez calculer des chemins pour n’importe quelle forme personnalisée et les intégrer de la même manière.
 
-3. **Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**
-   - Vérifiez les autorisations du fichier et assurez-vous que le chemin du répertoire de sortie est correct.
+**Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**  
+Vérifiez les autorisations du fichier et assurez-vous que le chemin du répertoire de sortie est correct.
 
-4. **Python est-il le seul langage pris en charge par Aspose.Slides ?**
-   - Non, il prend en charge plusieurs langages, notamment C#, Java et autres.
+**Python est-il le seul langage pris en charge par Aspose.Slides ?**  
+Non, il prend en charge plusieurs langages, notamment C#, Java et autres.
 
-5. **Où puis-je trouver plus de ressources ou poser des questions sur Aspose.Slides ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et les [forum d'assistance](https://forum.aspose.com/c/slides/11) pour l'aide communautaire.
+**Où puis-je trouver plus de ressources ou poser des questions sur Aspose.Slides ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et les [forum d'assistance](https://forum.aspose.com/c/slides/11) pour l'aide communautaire.
 
 ## Ressources
 

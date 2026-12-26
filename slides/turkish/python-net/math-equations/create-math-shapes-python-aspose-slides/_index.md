@@ -150,20 +150,20 @@ Artık Python'da Aspose.Slides kullanarak matematiksel şekiller oluşturmak ve 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak oluşturmak ve yönetmek için kapsamlı bir API.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak oluşturmak ve yönetmek için kapsamlı bir API.
 
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, sınırlı kullanımla ücretsiz deneme sürümü mevcut.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, sınırlı kullanımla ücretsiz deneme sürümü mevcut.
 
-3. **Karmaşık matematiksel ifadelerle nasıl başa çıkarım?**
-   - Kullanın `MathBlock` ve ilgili derslerle karmaşık matematiksel yapılar inşa etmek.
+**Karmaşık matematiksel ifadelerle nasıl başa çıkarım?**  
+Kullanın `MathBlock` ve ilgili derslerle karmaşık matematiksel yapılar inşa etmek.
 
-4. **Bunu diğer kütüphanelerle entegre etmek mümkün mü?**
-   - Kesinlikle, Aspose.Slides gelişmiş işlevsellik için diğer Python kütüphaneleriyle birleştirilebilir.
+**Bunu diğer kütüphanelerle entegre etmek mümkün mü?**  
+Kesinlikle, Aspose.Slides gelişmiş işlevsellik için diğer Python kütüphaneleriyle birleştirilebilir.
 
-5. **Matematik metin biçimlendirme seçenekleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı bilgi için.
+**Matematik metin biçimlendirme seçenekleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı bilgi için.
 
 ## Kaynaklar
 

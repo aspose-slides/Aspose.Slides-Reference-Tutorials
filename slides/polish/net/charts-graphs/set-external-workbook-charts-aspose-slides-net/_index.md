@@ -121,16 +121,22 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak ustawić zewnętrz
 - Eksperymentuj z różnymi typami wykresów i konfiguracjami danych.
 Zachęcamy do wypróbowania tych technik w swoich projektach. Aby dowiedzieć się więcej, zanurz się w [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) lub przejrzyj ich fora, aby uzyskać wsparcie społeczności.
 ## Sekcja FAQ
-1. **Jak połączyć skoroszyt zewnętrzny znajdujący się na dysku sieciowym?**
-   - Upewnij się, że ustawiono właściwe uprawnienia i ścieżki dostępu dla środowiska aplikacji.
-2. **Czy mogę aktualizować dane na wykresie w czasie rzeczywistym?**
-   - Chociaż Aspose.Slides nie obsługuje bezpośrednio aktualizacji w czasie rzeczywistym, częste odświeżanie może symulować ten efekt.
-3. **Czy liczba zewnętrznych skoroszytów, które mogę połączyć, jest ograniczona?**
-   - Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w zależności od możliwości systemu i złożoności skoroszytu.
-4. **Jak rozwiązać problem, jeśli dane na wykresie nie są wyświetlane prawidłowo?**
-   - Sprawdź, czy odwołania do komórek w kodzie są zgodne z plikiem Excel.
-5. **Jakie formaty są obsługiwane w przypadku skoroszytów zewnętrznych?**
-   - Aspose.Slides obsługuje przede wszystkim `.xlsx` pliki, ale zapewnij zgodność na podstawie ustawień konkretnego skoroszytu.
+
+**Jak połączyć skoroszyt zewnętrzny znajdujący się na dysku sieciowym?**  
+Upewnij się, że ustawiono właściwe uprawnienia i ścieżki dostępu dla środowiska aplikacji.
+
+**Czy mogę aktualizować dane na wykresie w czasie rzeczywistym?**  
+Chociaż Aspose.Slides nie obsługuje bezpośrednio aktualizacji w czasie rzeczywistym, częste odświeżanie może symulować ten efekt.
+
+**Czy liczba zewnętrznych skoroszytów, które mogę połączyć, jest ograniczona?**  
+Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w zależności od możliwości systemu i złożoności skoroszytu.
+
+**Jak rozwiązać problem, jeśli dane na wykresie nie są wyświetlane prawidłowo?**  
+Sprawdź, czy odwołania do komórek w kodzie są zgodne z plikiem Excel.
+
+**Jakie formaty są obsługiwane w przypadku skoroszytów zewnętrznych?**  
+Aspose.Slides obsługuje przede wszystkim `.xlsx` pliki, ale zapewnij zgodność na podstawie ustawień konkretnego skoroszytu.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/net/)

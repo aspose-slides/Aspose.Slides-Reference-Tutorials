@@ -154,20 +154,20 @@ Siguiendo este tutorial, aprendiste a personalizar las propiedades de fuente de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca para crear, modificar y administrar presentaciones de PowerPoint mediante programación utilizando Python.
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca para crear, modificar y administrar presentaciones de PowerPoint mediante programación utilizando Python.
 
-2. **¿Cómo aplico diferentes estilos de fuente a mi tabla de datos de gráficos?**
-   - Utilice el `font_name` propiedad dentro `portion_format` para establecer fuentes específicas como Arial o Times New Roman.
+**¿Cómo aplico diferentes estilos de fuente a mi tabla de datos de gráficos?**  
+Utilice el `font_name` propiedad dentro `portion_format` para establecer fuentes específicas como Arial o Times New Roman.
 
-3. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Puede descargar y usar una versión de prueba con limitaciones. Dispone de una licencia temporal para un uso prolongado durante el desarrollo.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Puede descargar y usar una versión de prueba con limitaciones. Dispone de una licencia temporal para un uso prolongado durante el desarrollo.
 
-4. **¿Es posible cambiar el color de fuente de las tablas de datos de gráficos?**
-   - Sí, ajustar `portion_format.fill_format.fill_type` y configure los colores deseados utilizando valores RGB.
+**¿Es posible cambiar el color de fuente de las tablas de datos de gráficos?**  
+Sí, ajustar `portion_format.fill_format.fill_type` y configure los colores deseados utilizando valores RGB.
 
-5. **¿Cómo manejo los errores al personalizar fuentes en Aspose.Slides?**
-   - Asegúrese de que todas las propiedades estén correctamente referenciadas e inicializadas antes de aplicarlas. Si el problema persiste, busque actualizaciones o parches para la biblioteca.
+**¿Cómo manejo los errores al personalizar fuentes en Aspose.Slides?**  
+Asegúrese de que todas las propiedades estén correctamente referenciadas e inicializadas antes de aplicarlas. Si el problema persiste, busque actualizaciones o parches para la biblioteca.
 
 ## Recursos
 

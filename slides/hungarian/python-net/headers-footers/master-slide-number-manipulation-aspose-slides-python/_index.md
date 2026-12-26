@@ -131,20 +131,20 @@ Készen állsz kipróbálni? Merülj el a kódban, igazítsd az igényeidhez, é
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy átfogó könyvtár PowerPoint fájlok Pythonban történő kezeléséhez, amely lehetővé teszi prezentációk létrehozását, módosítását és konvertálását.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy átfogó könyvtár PowerPoint fájlok Pythonban történő kezeléséhez, amely lehetővé teszi prezentációk létrehozását, módosítását és konvertálását.
 
-2. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Csak a szükséges diákat töltsd be, használj hatékony memóriakezelési technikákat, és optimalizáld a kódstruktúrádat.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Csak a szükséges diákat töltsd be, használj hatékony memóriakezelési technikákat, és optimalizáld a kódstruktúrádat.
 
-3. **Az Aspose.Slides működik más fájlformátumokkal?**
-   - Igen, támogatja a különféle prezentációs formátumok, például a PPTX, PDF és egyebek közötti konvertálást.
+**Az Aspose.Slides működik más fájlformátumokkal?**  
+Igen, támogatja a különféle prezentációs formátumok, például a PPTX, PDF és egyebek közötti konvertálást.
 
-4. **Van-e korlátozás a módosítható diák számára?**
-   - Bár a gyakorlati korlátok a rendszer erőforrásaitól függenek, az Aspose.Slides-t úgy tervezték, hogy hatékonyan kezelje a nagyméretű prezentációkat.
+**Van-e korlátozás a módosítható diák számára?**  
+Bár a gyakorlati korlátok a rendszer erőforrásaitól függenek, az Aspose.Slides-t úgy tervezték, hogy hatékonyan kezelje a nagyméretű prezentációkat.
 
-5. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, ellenőrizze a könyvtárengedélyeket, és ellenőrizze, hogy a fájlok a megadott helyeken léteznek-e.
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos hibákat?**  
+Győződjön meg arról, hogy az elérési utak helyesek, ellenőrizze a könyvtárengedélyeket, és ellenőrizze, hogy a fájlok a megadott helyeken léteznek-e.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

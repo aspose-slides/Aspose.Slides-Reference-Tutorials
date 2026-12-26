@@ -128,16 +128,21 @@ To ensure efficient implementation:
 You've mastered setting custom numbered bullets in PowerPoint using Aspose.Slides .NET. This feature is invaluable for creating structured and tailored presentations. Explore other features of Aspose.Slides or integrate it with different systems for automated report generation. For questions, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
 
 ## FAQ Section
-1. **How do I install Aspose.Slides .NET?**
-   - Use NuGet Package Manager or .NET CLI commands as outlined in this tutorial.
-2. **Can I set bullet numbering for all slides at once?**
-   - Yes, iterate through each slide and apply the same formatting logic.
-3. **What are some common issues with custom bullets?**
-   - Common issues include incorrect numbering sequences or text format mismatches; ensure parameters are correctly set.
-4. **How do I handle exceptions when saving presentations?**
-   - Implement try-catch blocks to manage any file system-related errors gracefully.
-5. **Is there a limit on the number of bullets I can customize?**
-   - No, you can customize as many bullet points as needed; performance considerations apply based on your machine’s capabilities.
+
+**How do I install Aspose.Slides .NET?**  
+Use NuGet Package Manager or .NET CLI commands as outlined in this tutorial.
+
+**Can I set bullet numbering for all slides at once?**  
+Yes, iterate through each slide and apply the same formatting logic.
+
+**What are some common issues with custom bullets?**  
+Common issues include incorrect numbering sequences or text format mismatches; ensure parameters are correctly set.
+
+**How do I handle exceptions when saving presentations?**  
+Implement try-catch blocks to manage any file system-related errors gracefully.
+
+**Is there a limit on the number of bullets I can customize?**  
+No, you can customize as many bullet points as needed; performance considerations apply based on your machine’s capabilities.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

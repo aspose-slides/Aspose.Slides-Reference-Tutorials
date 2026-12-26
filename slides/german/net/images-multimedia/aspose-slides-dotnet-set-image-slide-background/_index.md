@@ -156,16 +156,20 @@ Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Versuchen
 
 ## FAQ-Bereich
 
-1. **Kann ich Bilder in jedem Format als Hintergrund verwenden?**
-   - Ja, gängige Formate wie JPG und PNG werden unterstützt.
-2. **Gibt es eine Begrenzung der Bildgröße für Hintergründe?**
-   - Obwohl es keine feste Grenze gibt, können größere Bilder Ihre Präsentation verlangsamen.
-3. **Wie gehe ich mit mehreren Folien mit demselben Hintergrund um?**
-   - Gehen Sie jede Folie Ihrer Präsentation durch und wenden Sie dieselben Einstellungen an.
-4. **Kann ich den Füllmodus des Hintergrundbildes ändern?**
-   - Ja, Optionen umfassen `Stretch`, `Tile`, Und `Center`.
-5. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Ihre Möglichkeit, Präsentationen zu speichern, ist möglicherweise eingeschränkt. Erneuern Sie die Lizenz oder beantragen Sie eine temporäre Lizenz.
+**Kann ich Bilder in jedem Format als Hintergrund verwenden?**  
+Ja, gängige Formate wie JPG und PNG werden unterstützt.
+
+**Gibt es eine Begrenzung der Bildgröße für Hintergründe?**  
+Obwohl es keine feste Grenze gibt, können größere Bilder Ihre Präsentation verlangsamen.
+
+**Wie gehe ich mit mehreren Folien mit demselben Hintergrund um?**  
+Gehen Sie jede Folie Ihrer Präsentation durch und wenden Sie dieselben Einstellungen an.
+
+**Kann ich den Füllmodus des Hintergrundbildes ändern?**  
+Ja, Optionen umfassen `Stretch`, `Tile`, Und `Center`.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Ihre Möglichkeit, Präsentationen zu speichern, ist möglicherweise eingeschränkt. Erneuern Sie die Lizenz oder beantragen Sie eine temporäre Lizenz.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

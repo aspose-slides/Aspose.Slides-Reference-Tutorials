@@ -145,20 +145,20 @@ Khám phá các tính năng bổ sung của Aspose.Slides để tùy chỉnh và
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo khả năng tương thích của video trong PowerPoint?** 
-   Đảm bảo liên kết YouTube được nhúng là chính xác và thử phát lại trong PowerPoint sau khi nhúng.
+**Làm thế nào để đảm bảo khả năng tương thích của video trong PowerPoint?**  
+Đảm bảo liên kết YouTube được nhúng là chính xác và thử phát lại trong PowerPoint sau khi nhúng.
 
-2. **Tôi có thể thêm video từ các nguồn khác ngoài YouTube không?**
-   Có, bạn có thể nhúng video từ bất kỳ nguồn nào bằng cách điều chỉnh định dạng URL cho phù hợp.
+**Tôi có thể thêm video từ các nguồn khác ngoài YouTube không?**  
+Có, bạn có thể nhúng video từ bất kỳ nguồn nào bằng cách điều chỉnh định dạng URL cho phù hợp.
 
-3. **Những vấn đề thường gặp khi nhúng khung hình video là gì?**
-   Các vấn đề thường gặp bao gồm URL không chính xác hoặc hạn chế mạng chặn quyền truy cập video.
+**Những vấn đề thường gặp khi nhúng khung hình video là gì?**  
+Các vấn đề thường gặp bao gồm URL không chính xác hoặc hạn chế mạng chặn quyền truy cập video.
 
-4. **Làm thế nào để khắc phục lỗi tải hình thu nhỏ?**
-   Xác minh liên kết YouTube và URI hình thu nhỏ là chính xác và kiểm tra kết nối internet của bạn.
+**Làm thế nào để khắc phục lỗi tải hình thu nhỏ?**  
+Xác minh liên kết YouTube và URI hình thu nhỏ là chính xác và kiểm tra kết nối internet của bạn.
 
-5. **Aspose.Slides có miễn phí sử dụng mọi tính năng không?**
-   Mặc dù có bản dùng thử miễn phí, một số tính năng nâng cao yêu cầu phải mua giấy phép.
+**Aspose.Slides có miễn phí sử dụng mọi tính năng không?**  
+Mặc dù có bản dùng thử miễn phí, một số tính năng nâng cao yêu cầu phải mua giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

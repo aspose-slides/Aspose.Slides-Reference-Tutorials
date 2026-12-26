@@ -154,20 +154,20 @@ Bu çözümleri uygulamaya hazır mısınız? Bugün çarpıcı sunum küçük r
 
 ## SSS Bölümü
 
-1. **Maven veya Gradle kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**
-   - "Aspose.Slides'ı Java için Kurma" başlığı altında verilen kurulum talimatlarını izleyin.
+**Maven veya Gradle kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**  
+"Aspose.Slides'ı Java için Kurma" başlığı altında verilen kurulum talimatlarını izleyin.
 
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
 
-3. **Aspose.Slides for Java hangi dosya formatlarını destekliyor?**
-   - PPTX'in yanı sıra PDF, TIFF ve daha birçok format desteği bulunmaktadır.
+**Aspose.Slides for Java hangi dosya formatlarını destekliyor?**  
+PPTX'in yanı sıra PDF, TIFF ve daha birçok format desteği bulunmaktadır.
 
-4. **Büyük sunumlarla çalışırken belleğin verimli kullanımını nasıl sağlayabilirim?**
-   - Elden çıkarmak `Presentation` nesneleri hızlı bir şekilde işleyin ve slaytları yönetilebilir gruplar halinde işleyin.
+**Büyük sunumlarla çalışırken belleğin verimli kullanımını nasıl sağlayabilirim?**  
+Elden çıkarmak `Presentation` nesneleri hızlı bir şekilde işleyin ve slaytları yönetilebilir gruplar halinde işleyin.
 
-5. **Aspose.Slides web uygulamaları için uygun mudur?**
-   - Kesinlikle! Web ortamları da dahil olmak üzere çeşitli platformlara sorunsuz bir şekilde entegre olacak şekilde tasarlanmıştır.
+**Aspose.Slides web uygulamaları için uygun mudur?**  
+Kesinlikle! Web ortamları da dahil olmak üzere çeşitli platformlara sorunsuz bir şekilde entegre olacak şekilde tasarlanmıştır.
 
 ## Kaynaklar
 

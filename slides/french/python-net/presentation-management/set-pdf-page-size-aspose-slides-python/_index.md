@@ -141,20 +141,20 @@ Prêt à exporter vos présentations comme un pro ? Essayez-le !
 
 ## Section FAQ
 
-1. **Comment puis-je m'assurer que mon contenu s'adapte à la taille de la page PDF ?**
-   - Utiliser `slides.SlideSizeScaleType.ENSURE_FIT` lors du réglage de la taille de la diapositive.
+**Comment puis-je m'assurer que mon contenu s'adapte à la taille de la page PDF ?**  
+Utiliser `slides.SlideSizeScaleType.ENSURE_FIT` lors du réglage de la taille de la diapositive.
 
-2. **Puis-je définir des tailles de page personnalisées autres que A4 ou Lettre ?**
-   - Oui, Aspose.Slides permet des dimensions personnalisées via `set_size()` avec des paramètres de largeur et de hauteur spécifiques.
+**Puis-je définir des tailles de page personnalisées autres que A4 ou Lettre ?**  
+Oui, Aspose.Slides permet des dimensions personnalisées via `set_size()` avec des paramètres de largeur et de hauteur spécifiques.
 
-3. **Quelle est la résolution suffisante pour les exportations PDF ?**
-   - Une résolution de 600 DPI (points par pouce) est recommandée pour une sortie de haute qualité.
+**Quelle est la résolution suffisante pour les exportations PDF ?**  
+Une résolution de 600 DPI (points par pouce) est recommandée pour une sortie de haute qualité.
 
-4. **Comment puis-je gérer efficacement de grandes présentations ?**
-   - Envisagez de décomposer les fichiers volumineux ou d’optimiser les résolutions d’image avant l’exportation.
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Envisagez de décomposer les fichiers volumineux ou d’optimiser les résolutions d’image avant l’exportation.
 
-5. **Où puis-je trouver des ressources et une assistance supplémentaires pour Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et [Forum d'assistance](https://forum.aspose.com/c/slides/11).
+**Où puis-je trouver des ressources et une assistance supplémentaires pour Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et [Forum d'assistance](https://forum.aspose.com/c/slides/11).
 
 ## Ressources
 

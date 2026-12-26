@@ -135,16 +135,21 @@ We hebben de basisprincipes van het maken en bewerken van SmartArt-afbeeldingen 
 Experimenteer met verschillende lay-outs en knooppuntmanipulaties om creatievere toepassingen voor SmartArt in uw projecten te ontdekken.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een uitgebreide bibliotheek voor het programmatisch beheren van PowerPoint-bestanden.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, via een proeflicentie, maar er zijn beperkingen vergeleken met de volledige versie.
-3. **Hoe voeg ik knooppunten toe aan SmartArt?**
-   - Gebruik de `AddNode` methode op een bestaand SmartArt-object.
-4. **Is het mogelijk om te controleren of een knooppunt verborgen is in SmartArt?**
-   - Ja, door toegang te krijgen tot de `IsHidden` Eigenschap van een SmartArt-knooppunt.
-5. **Wat zijn enkele toepassingsgevallen voor Aspose.Slides?**
-   - Automatiseer het maken van presentaties, verbeter de visuele weergave van rapporten en nog veel meer.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een uitgebreide bibliotheek voor het programmatisch beheren van PowerPoint-bestanden.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, via een proeflicentie, maar er zijn beperkingen vergeleken met de volledige versie.
+
+**Hoe voeg ik knooppunten toe aan SmartArt?**  
+Gebruik de `AddNode` methode op een bestaand SmartArt-object.
+
+**Is het mogelijk om te controleren of een knooppunt verborgen is in SmartArt?**  
+Ja, door toegang te krijgen tot de `IsHidden` Eigenschap van een SmartArt-knooppunt.
+
+**Wat zijn enkele toepassingsgevallen voor Aspose.Slides?**  
+Automatiseer het maken van presentaties, verbeter de visuele weergave van rapporten en nog veel meer.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

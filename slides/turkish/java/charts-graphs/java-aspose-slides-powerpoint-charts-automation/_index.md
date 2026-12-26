@@ -141,16 +141,21 @@ Büyük sunumlarla çalışırken performansı optimize etmek çok önemlidir:
 Aspose.Slides for Java kullanarak PowerPoint grafikleri oluşturmayı ve özelleştirmeyi öğrendiniz. Bu tekniklerde ustalaşarak sunum otomasyon becerilerinizi önemli ölçüde geliştirebilirsiniz. Sonraki adımlar arasında diğer grafik türlerini keşfetmek veya gerçek zamanlı güncellemeler için Aspose.Slides'ı mevcut veri kanallarıyla entegre etmek yer alabilir. Deneyin!
 
 ## SSS Bölümü
-1. **Geçici lisans başvurusu nasıl yapılır?**
-   - Geçici bir lisans alın [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) ve bunu kodunuzda uygulayın.
-2. **Aspose.Slides diğer grafik türlerini de işleyebilir mi?**
-   - Evet, Aspose.Slides Çizgi, Pasta, Çubuk vb. çeşitli grafik türlerini destekler.
-3. **Grafik eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - İşlem yapmadan önce doğru bağımlılıkları eklediğinizden ve nesneleri başlattığınızdan emin olun.
-4. **Mevcut grafiklerdeki veriler nasıl güncellenir?**
-   - Aspose.Slides API'lerini kullanarak grafiğin veri serilerine erişin ve değerleri doğrudan değiştirin.
-5. **Aspose.Slides'ı diğer Java kütüphaneleriyle entegre etmek mümkün müdür?**
-   - Evet, özel veri işleme veya görselleştirme özellikleri eklemek gibi gelişmiş işlevler için sorunsuz bir şekilde entegre edilebilir.
+
+**Geçici lisans başvurusu nasıl yapılır?**  
+Geçici bir lisans alın [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) ve bunu kodunuzda uygulayın.
+
+**Aspose.Slides diğer grafik türlerini de işleyebilir mi?**  
+Evet, Aspose.Slides Çizgi, Pasta, Çubuk vb. çeşitli grafik türlerini destekler.
+
+**Grafik eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+İşlem yapmadan önce doğru bağımlılıkları eklediğinizden ve nesneleri başlattığınızdan emin olun.
+
+**Mevcut grafiklerdeki veriler nasıl güncellenir?**  
+Aspose.Slides API'lerini kullanarak grafiğin veri serilerine erişin ve değerleri doğrudan değiştirin.
+
+**Aspose.Slides'ı diğer Java kütüphaneleriyle entegre etmek mümkün müdür?**  
+Evet, özel veri işleme veya görselleştirme özellikleri eklemek gibi gelişmiş işlevler için sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

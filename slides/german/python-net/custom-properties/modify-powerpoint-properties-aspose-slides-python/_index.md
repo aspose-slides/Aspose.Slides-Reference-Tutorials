@@ -126,16 +126,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Slides wie Folienmanipulation o
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides`.
-2. **Kann ich Eigenschaften ohne Lizenz ändern?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder Volllizenz.
-3. **Welche Eigenschaften kann ich mit Aspose.Slides ändern?**
-   - Sie können unter anderem Autor, Titel, Betreff, Kommentare und Manager ändern.
-4. **Gibt es eine Begrenzung für die Anzahl der Präsentationen, die ich verarbeiten kann?**
-   - Keine inhärente Begrenzung, aber achten Sie bei großen Stapeln auf die Systemressourcen.
-5. **Wie behebe ich Probleme mit Aspose.Slides?**
-   - Überprüfen Sie die Pfade, stellen Sie sicher, dass die Lizenzen gültig sind, und konsultieren Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) für Unterstützung.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides`.
+
+**Kann ich Eigenschaften ohne Lizenz ändern?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder Volllizenz.
+
+**Welche Eigenschaften kann ich mit Aspose.Slides ändern?**  
+Sie können unter anderem Autor, Titel, Betreff, Kommentare und Manager ändern.
+
+**Gibt es eine Begrenzung für die Anzahl der Präsentationen, die ich verarbeiten kann?**  
+Keine inhärente Begrenzung, aber achten Sie bei großen Stapeln auf die Systemressourcen.
+
+**Wie behebe ich Probleme mit Aspose.Slides?**  
+Überprüfen Sie die Pfade, stellen Sie sicher, dass die Lizenzen gültig sind, und konsultieren Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) für Unterstützung.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

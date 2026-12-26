@@ -155,20 +155,20 @@ Prêt à aller plus loin ? Essayez dès aujourd'hui d'implémenter cette soluti
 
 ## Section FAQ
 
-1. **Comment extraire plusieurs diapositives à l'aide d'Aspose.Slides pour Java ?**
-   - Parcourez la collection de diapositives et clonez chaque diapositive souhaitée dans une nouvelle présentation avant de l'enregistrer.
-   
-2. **Puis-je personnaliser davantage les positions des notes ?**
-   - Oui, explorez `NotesCommentsLayoutingOptions` pour plus de personnalisation.
+**Comment extraire plusieurs diapositives à l'aide d'Aspose.Slides pour Java ?**  
+Parcourez la collection de diapositives et clonez chaque diapositive souhaitée dans une nouvelle présentation avant de l'enregistrer.
 
-3. **Que faire si ma sortie PDF est trop volumineuse ?**
-   - Ajustez les dimensions des diapositives ou compressez les images dans les diapositives.
+**Puis-je personnaliser davantage les positions des notes ?**  
+Oui, explorez `NotesCommentsLayoutingOptions` pour plus de personnalisation.
 
-4. **Existe-t-il un support pour d’autres formats de fichiers ?**
-   - Aspose.Slides prend en charge une variété de formats ; vérifiez le [documentation](https://reference.aspose.com/slides/java/).
+**Que faire si ma sortie PDF est trop volumineuse ?**  
+Ajustez les dimensions des diapositives ou compressez les images dans les diapositives.
 
-5. **Comment intégrer cette fonctionnalité dans une application Java existante ?**
-   - Ajoutez Aspose.Slides en tant que dépendance et utilisez des structures de code similaires dans la logique de votre projet.
+**Existe-t-il un support pour d’autres formats de fichiers ?**  
+Aspose.Slides prend en charge une variété de formats ; vérifiez le [documentation](https://reference.aspose.com/slides/java/).
+
+**Comment intégrer cette fonctionnalité dans une application Java existante ?**  
+Ajoutez Aspose.Slides en tant que dépendance et utilisez des structures de code similaires dans la logique de votre projet.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

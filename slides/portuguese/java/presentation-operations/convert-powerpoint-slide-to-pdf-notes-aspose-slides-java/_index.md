@@ -155,20 +155,20 @@ Pronto para se aprofundar? Experimente implementar esta solução em seus projet
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para extrair vários slides usando o Aspose.Slides para Java?**
-   - Repita a coleção de slides e clone cada slide desejado em uma nova apresentação antes de salvar.
-   
-2. **Posso personalizar ainda mais as posições das notas?**
-   - Sim, explore `NotesCommentsLayoutingOptions` para mais personalização.
+**Como faço para extrair vários slides usando o Aspose.Slides para Java?**  
+Repita a coleção de slides e clone cada slide desejado em uma nova apresentação antes de salvar.
 
-3. **E se o meu PDF de saída for muito grande?**
-   - Ajuste as dimensões dos slides ou comprima as imagens dentro dos slides.
+**Posso personalizar ainda mais as posições das notas?**  
+Sim, explore `NotesCommentsLayoutingOptions` para mais personalização.
 
-4. **Há suporte para outros formatos de arquivo?**
-   - Aspose.Slides suporta uma variedade de formatos; verifique o [documentação](https://reference.aspose.com/slides/java/).
+**E se o meu PDF de saída for muito grande?**  
+Ajuste as dimensões dos slides ou comprima as imagens dentro dos slides.
 
-5. **Como faço para integrar esse recurso em um aplicativo Java existente?**
-   - Adicione Aspose.Slides como uma dependência e use estruturas de código semelhantes dentro da lógica do seu projeto.
+**Há suporte para outros formatos de arquivo?**  
+Aspose.Slides suporta uma variedade de formatos; verifique o [documentação](https://reference.aspose.com/slides/java/).
+
+**Como faço para integrar esse recurso em um aplicativo Java existente?**  
+Adicione Aspose.Slides como uma dependência e use estruturas de código semelhantes dentro da lógica do seu projeto.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

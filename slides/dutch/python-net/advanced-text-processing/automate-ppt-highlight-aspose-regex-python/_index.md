@@ -126,20 +126,20 @@ Overweeg om de andere functies van Aspose.Slides te verkennen om uw vaardigheden
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` vanaf de opdrachtregel.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` vanaf de opdrachtregel.
 
-2. **Wat is een regex-patroon?**
-   - Een regex-patroon wordt gebruikt om tekencombinaties in tekenreeksen te matchen, waardoor tekstmanipulatie en zoekopdrachten mogelijk worden.
+**Wat is een regex-patroon?**  
+Een regex-patroon wordt gebruikt om tekencombinaties in tekenreeksen te matchen, waardoor tekstmanipulatie en zoekopdrachten mogelijk worden.
 
-3. **Kan ik meerdere vormen of dia's tegelijk markeren?**
-   - Ja, u kunt over alle vormen of dia's itereren en indien nodig markeren.
+**Kan ik meerdere vormen of dia's tegelijk markeren?**  
+Ja, u kunt over alle vormen of dia's itereren en indien nodig markeren.
 
-4. **Hoe ga ik om met fouten bij het opslaan van een presentatie?**
-   - Zorg ervoor dat de bestandspaden juist zijn en de mappen bestaan voordat u opslaat, om problemen met machtigingen te voorkomen.
+**Hoe ga ik om met fouten bij het opslaan van een presentatie?**  
+Zorg ervoor dat de bestandspaden juist zijn en de mappen bestaan voordat u opslaat, om problemen met machtigingen te voorkomen.
 
-5. **Wat als mijn regex-patroon niets markeert?**
-   - Controleer de syntaxis van uw reguliere expressies nogmaals op nauwkeurigheid en zorg ervoor dat deze overeenkomt met woorden in uw tekstinhoud.
+**Wat als mijn regex-patroon niets markeert?**  
+Controleer de syntaxis van uw reguliere expressies nogmaals op nauwkeurigheid en zorg ervoor dat deze overeenkomt met woorden in uw tekstinhoud.
 
 ## Bronnen
 

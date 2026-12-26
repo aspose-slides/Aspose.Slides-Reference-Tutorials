@@ -134,16 +134,20 @@ Seguindo este guia, você aprendeu a definir permissões de acesso em um arquivo
 
 ## Seção de perguntas frequentes
 
-1. **Posso definir várias senhas para um PDF?**
-   - Não, o Aspose.Slides suporta uma senha de usuário para abrir o documento.
-2. **Como posso alterar as permissões depois que elas são definidas?**
-   - Salve novamente a apresentação com as informações atualizadas `PdfOptions`.
-3. **É possível remover completamente todas as restrições de acesso?**
-   - Sim, configurando `pdfOptions.AccessPermissions` para 0.
-4. **E se meu PDF ainda for impresso apesar das restrições?**
-   - Certifique-se de que seu visualizador de PDF suporta e aplica essas configurações de permissão.
-5. **Posso aplicar esse recurso a PDFs existentes?**
-   - Este tutorial se concentra na geração de novos PDFs a partir de apresentações; editar PDFs existentes exigiria o Aspose.PDF para .NET.
+**Posso definir várias senhas para um PDF?**  
+Não, o Aspose.Slides suporta uma senha de usuário para abrir o documento.
+
+**Como posso alterar as permissões depois que elas são definidas?**  
+Salve novamente a apresentação com as informações atualizadas `PdfOptions`.
+
+**É possível remover completamente todas as restrições de acesso?**  
+Sim, configurando `pdfOptions.AccessPermissions` para 0.
+
+**E se meu PDF ainda for impresso apesar das restrições?**  
+Certifique-se de que seu visualizador de PDF suporta e aplica essas configurações de permissão.
+
+**Posso aplicar esse recurso a PDFs existentes?**  
+Este tutorial se concentra na geração de novos PDFs a partir de apresentações; editar PDFs existentes exigiria o Aspose.PDF para .NET.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

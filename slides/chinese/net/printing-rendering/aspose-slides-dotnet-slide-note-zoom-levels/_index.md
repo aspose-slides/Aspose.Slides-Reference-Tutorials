@@ -151,20 +151,20 @@ presentation.Save(outputDir + "/Zoom_out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides .NET？**
-   - 一个强大的库，可以以编程方式操作 PowerPoint 演示文稿，提供设置缩放级别、添加动画等功能。
+**什么是 Aspose.Slides .NET？**  
+一个强大的库，可以以编程方式操作 PowerPoint 演示文稿，提供设置缩放级别、添加动画等功能。
 
-2. **设置缩放级别时如何处理不同的屏幕分辨率？**
-   - 在多个设备上测试您的演示文稿，以确保在各种分辨率下都能清晰可见。相应地调整缩放值以获得最佳观看效果。
+**设置缩放级别时如何处理不同的屏幕分辨率？**  
+在多个设备上测试您的演示文稿，以确保在各种分辨率下都能清晰可见。相应地调整缩放值以获得最佳观看效果。
 
-3. **保存演示文稿后我可以调整缩放设置吗？**
-   - 是的，使用 Aspose.Slides 打开保存的演示文稿并修改 `Scale` 重新保存之前根据需要修改属性。
+**保存演示文稿后我可以调整缩放设置吗？**  
+是的，使用 Aspose.Slides 打开保存的演示文稿并修改 `Scale` 重新保存之前根据需要修改属性。
 
-4. **如果我的更改在演示过程中没有反映在屏幕上，该怎么办？**
-   - 确保您使用的是正确的 PowerPoint 版本，该版本支持您的缩放设置，并重新检查比例值的准确性。
+**如果我的更改在演示过程中没有反映在屏幕上，该怎么办？**  
+确保您使用的是正确的 PowerPoint 版本，该版本支持您的缩放设置，并重新检查比例值的准确性。
 
-5. **如何了解有关 Aspose.Slides 功能的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 探索全面的指南和 API 参考。
+**如何了解有关 Aspose.Slides 功能的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 探索全面的指南和 API 参考。
 
 ## 资源
 - **文档**：查看详细指南和 API 参考 [Aspose.Slides文档](https://reference。aspose.com/slides/net/).

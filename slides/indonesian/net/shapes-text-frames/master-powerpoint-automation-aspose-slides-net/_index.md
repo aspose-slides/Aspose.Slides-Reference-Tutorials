@@ -149,16 +149,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan kekuatan 
 Bereksperimenlah dengan berbagai bentuk dan efek atau jelajahi fitur Aspose.Slides tambahan untuk menyesuaikan presentasi Anda lebih lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara menerapkan efek bayangan ke bentuk lain?**
-   - Gunakan `EffectFormat` properti tersedia pada bentuk apa pun untuk menerapkan efek serupa seperti yang ditunjukkan pada persegi panjang.
-2. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan manajemen sumber daya yang tepat dan menggunakan metode Aspose yang dioptimalkan.
-3. **Apakah mungkin untuk mengotomatisasi transisi slide?**
-   - Tentu saja! Anda dapat mengatur animasi dan transisi khusus secara terprogram.
-4. **Format file apa lagi yang didukung Aspose.Slides?**
-   - Selain file PowerPoint, aplikasi ini mendukung PDF, gambar, dan banyak lagi.
-5. **Bagaimana cara memecahkan masalah instalasi?**
-   - Pastikan lingkungan Anda memenuhi semua prasyarat dan lihat dokumentasi resmi Aspose untuk tips pemecahan masalah.
+
+**Bagaimana cara menerapkan efek bayangan ke bentuk lain?**  
+Gunakan `EffectFormat` properti tersedia pada bentuk apa pun untuk menerapkan efek serupa seperti yang ditunjukkan pada persegi panjang.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan manajemen sumber daya yang tepat dan menggunakan metode Aspose yang dioptimalkan.
+
+**Apakah mungkin untuk mengotomatisasi transisi slide?**  
+Tentu saja! Anda dapat mengatur animasi dan transisi khusus secara terprogram.
+
+**Format file apa lagi yang didukung Aspose.Slides?**  
+Selain file PowerPoint, aplikasi ini mendukung PDF, gambar, dan banyak lagi.
+
+**Bagaimana cara memecahkan masalah instalasi?**  
+Pastikan lingkungan Anda memenuhi semua prasyarat dan lihat dokumentasi resmi Aspose untuk tips pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

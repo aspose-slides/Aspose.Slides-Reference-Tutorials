@@ -117,17 +117,20 @@ En este tutorial, explicamos cómo recuperar carpetas de fuentes con Aspose.Slid
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para administrar archivos de PowerPoint en varios entornos de programación, incluido Python.
-   
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para descargar y configurar la biblioteca.
-3. **¿Puedo recuperar solo carpetas de fuentes personalizadas?**
-   - Sí, mediante llamadas API específicas diseñadas para fuentes externas.
-4. **¿Necesito una licencia para tener la funcionalidad completa?**
-   - Una prueba gratuita o una licencia temporal proporciona acceso limitado; es necesario comprar para obtener funciones completas.
-5. **¿Qué debo hacer si una fuente no se carga correctamente?**
-   - Verifique las rutas de su directorio y asegúrese de que todas las dependencias estén configuradas correctamente.
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para administrar archivos de PowerPoint en varios entornos de programación, incluido Python.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para descargar y configurar la biblioteca.
+
+**¿Puedo recuperar solo carpetas de fuentes personalizadas?**  
+Sí, mediante llamadas API específicas diseñadas para fuentes externas.
+
+**¿Necesito una licencia para tener la funcionalidad completa?**  
+Una prueba gratuita o una licencia temporal proporciona acceso limitado; es necesario comprar para obtener funciones completas.
+
+**¿Qué debo hacer si una fuente no se carga correctamente?**  
+Verifique las rutas de su directorio y asegúrese de que todas las dependencias estén configuradas correctamente.
 
 ## Recursos
 

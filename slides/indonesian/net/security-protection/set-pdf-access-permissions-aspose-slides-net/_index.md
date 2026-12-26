@@ -134,16 +134,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur izin akses pa
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengatur beberapa kata sandi untuk PDF?**
-   - Tidak, Aspose.Slides mendukung satu kata sandi pengguna untuk membuka dokumen.
-2. **Bagaimana cara mengubah izin setelah ditetapkan?**
-   - Simpan kembali presentasi dengan yang diperbarui `PdfOptions`.
-3. **Apakah mungkin untuk menghapus semua pembatasan akses sepenuhnya?**
-   - Ya, dengan pengaturan `pdfOptions.AccessPermissions` ke 0.
-4. **Bagaimana jika PDF saya masih dapat dicetak meskipun ada batasan?**
-   - Pastikan penampil PDF Anda mendukung dan menerapkan pengaturan izin ini.
-5. **Dapatkah saya menerapkan fitur ini ke PDF yang ada?**
-   - Tutorial ini berfokus pada pembuatan PDF baru dari presentasi; pengeditan PDF yang sudah ada memerlukan Aspose.PDF untuk .NET.
+**Bisakah saya mengatur beberapa kata sandi untuk PDF?**  
+Tidak, Aspose.Slides mendukung satu kata sandi pengguna untuk membuka dokumen.
+
+**Bagaimana cara mengubah izin setelah ditetapkan?**  
+Simpan kembali presentasi dengan yang diperbarui `PdfOptions`.
+
+**Apakah mungkin untuk menghapus semua pembatasan akses sepenuhnya?**  
+Ya, dengan pengaturan `pdfOptions.AccessPermissions` ke 0.
+
+**Bagaimana jika PDF saya masih dapat dicetak meskipun ada batasan?**  
+Pastikan penampil PDF Anda mendukung dan menerapkan pengaturan izin ini.
+
+**Dapatkah saya menerapkan fitur ini ke PDF yang ada?**  
+Tutorial ini berfokus pada pembuatan PDF baru dari presentasi; pengeditan PDF yang sudah ada memerlukan Aspose.PDF untuk .NET.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -136,20 +136,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
+**Mi az Aspose.Slides Pythonhoz?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a könyvtárat a projektedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a könyvtárat a projektedhez.
 
-3. **Beállíthatok más háttereket is, mint egyszínűeket?**
-   - Igen, színátmeneteket vagy képeket használhat a kitöltési típus és tulajdonságok módosításával.
+**Beállíthatok más háttereket is, mint egyszínűeket?**  
+Igen, színátmeneteket vagy képeket használhat a kitöltési típus és tulajdonságok módosításával.
 
-4. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/) értékelési célokra.
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/) értékelési célokra.
 
-5. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-   - Gyakori problémák lehetnek a helytelen elérési út beállítások vagy a hiányzó függőségek, amelyeket a környezet beállításainak ellenőrzésével és az összes szükséges modul telepítésének biztosításával lehet megoldani.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+Gyakori problémák lehetnek a helytelen elérési út beállítások vagy a hiányzó függőségek, amelyeket a környezet beállításainak ellenőrzésével és az összes szükséges modul telepítésének biztosításával lehet megoldani.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

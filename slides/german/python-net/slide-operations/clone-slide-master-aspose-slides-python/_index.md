@@ -139,16 +139,21 @@ In diesem Tutorial haben wir die Verwendung von **Aspose.Slides für Python** Fo
 Im nächsten Schritt erkunden Sie weitere Funktionen von Aspose.Slides, wie Folienübergänge und Animationen. Implementieren Sie die Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Folien gleichzeitig klonen?**
-   - Ja, iterieren Sie über eine Sammlung von Folien, um sie in Stapelvorgängen zu klonen.
-2. **Wie gehe ich mit unterschiedlichen Masterlayouts um?**
-   - Stellen Sie sicher, dass Sie für jeden Layouttyp, den Sie duplizieren möchten, die richtige Quellmasterfolie auswählen.
-3. **Was passiert, wenn beim Klonen ein Fehler auftritt?**
-   - Überprüfen Sie Ihre Dateipfade und stellen Sie sicher, dass alle Indizes innerhalb Ihrer Präsentationsobjekte gültig sind.
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die geklont werden können?**
-   - Obwohl Aspose.Slides keine strengen Beschränkungen vorgibt, kann die Leistung bei übermäßig großen Präsentationen nachlassen.
-5. **Wie verwalte ich Lizenzen für Aspose.Slides?**
-   - Verwenden Sie die `set_license` Methode und beziehen sich auf [Lizenzdokumentation von Aspose](https://purchase.aspose.com/temporary-license/) für eine ausführliche Anleitung.
+
+**Kann ich mehrere Folien gleichzeitig klonen?**  
+Ja, iterieren Sie über eine Sammlung von Folien, um sie in Stapelvorgängen zu klonen.
+
+**Wie gehe ich mit unterschiedlichen Masterlayouts um?**  
+Stellen Sie sicher, dass Sie für jeden Layouttyp, den Sie duplizieren möchten, die richtige Quellmasterfolie auswählen.
+
+**Was passiert, wenn beim Klonen ein Fehler auftritt?**  
+Überprüfen Sie Ihre Dateipfade und stellen Sie sicher, dass alle Indizes innerhalb Ihrer Präsentationsobjekte gültig sind.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien, die geklont werden können?**  
+Obwohl Aspose.Slides keine strengen Beschränkungen vorgibt, kann die Leistung bei übermäßig großen Präsentationen nachlassen.
+
+**Wie verwalte ich Lizenzen für Aspose.Slides?**  
+Verwenden Sie die `set_license` Methode und beziehen sich auf [Lizenzdokumentation von Aspose](https://purchase.aspose.com/temporary-license/) für eine ausführliche Anleitung.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).

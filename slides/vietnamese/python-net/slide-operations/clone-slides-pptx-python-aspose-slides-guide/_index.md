@@ -124,20 +124,21 @@ Xin chúc mừng! Bạn đã thành thạo nghệ thuật sao chép slide trong 
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?** 
-   Sử dụng `pip install aspose.slides` để bắt đầu.
 
-2. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   Có, lặp lại các slide bạn muốn sao chép và sử dụng `add_clone()` phương pháp trong một vòng lặp.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để bắt đầu.
 
-3. **Tôi phải làm sao nếu gặp lỗi trong quá trình sao chép?**
-   Kiểm tra đường dẫn tệp và đảm bảo mọi phần phụ thuộc đều được cài đặt đúng.
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, lặp lại các slide bạn muốn sao chép và sử dụng `add_clone()` phương pháp trong một vòng lặp.
 
-4. **Có thể sao chép các slide giữa các bài thuyết trình khác nhau không?**
-   Chắc chắn rồi! Tải cả bản trình bày nguồn và đích, sau đó thực hiện thao tác sao chép tương ứng.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình sao chép?**  
+Kiểm tra đường dẫn tệp và đảm bảo mọi phần phụ thuộc đều được cài đặt đúng.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**
-   Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý các slide theo từng đợt có thể quản lý được.
+**Có thể sao chép các slide giữa các bài thuyết trình khác nhau không?**  
+Chắc chắn rồi! Tải cả bản trình bày nguồn và đích, sau đó thực hiện thao tác sao chép tương ứng.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý các slide theo từng đợt có thể quản lý được.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

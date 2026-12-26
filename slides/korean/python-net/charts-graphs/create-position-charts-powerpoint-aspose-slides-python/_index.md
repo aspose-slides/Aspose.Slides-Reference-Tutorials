@@ -140,16 +140,21 @@ Python용 Aspose.Slides를 사용하여 클러스터형 세로 막대형 차트�
 여러분의 기술을 실제로 활용할 준비가 되셨나요? 다음 프로젝트에 이 기술들을 적용해 보세요!
 
 ## FAQ 섹션
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 터미널에서.
-2. **차트의 색상과 모양을 더욱 세부적으로 사용자 지정할 수 있나요?**
-   - 예, 추가 속성을 탐색하세요 [API 문서](https://reference.aspose.com/slides/python-net/).
-3. **데이터 레이블 위치를 설정할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 레이블이 겹치지 않도록 조정하세요. `position` 명확성을 위한 설정.
-4. **대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 데이터 필터링과 청크 처리를 활용해 리소스를 효과적으로 관리합니다.
-5. **실험해 볼 수 있는 다른 차트 유형은 어디에서 찾을 수 있나요?**
-   - 를 참조하세요 [Aspose 차트 가이드](https://reference.aspose.com/slides/python-net/).
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 터미널에서.
+
+**차트의 색상과 모양을 더욱 세부적으로 사용자 지정할 수 있나요?**  
+예, 추가 속성을 탐색하세요 [API 문서](https://reference.aspose.com/slides/python-net/).
+
+**데이터 레이블 위치를 설정할 때 흔히 발생하는 문제는 무엇입니까?**  
+레이블이 겹치지 않도록 조정하세요. `position` 명확성을 위한 설정.
+
+**대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+데이터 필터링과 청크 처리를 활용해 리소스를 효과적으로 관리합니다.
+
+**실험해 볼 수 있는 다른 차트 유형은 어디에서 찾을 수 있나요?**  
+를 참조하세요 [Aspose 차트 가이드](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조는 다음에서 제공됩니다. [Aspose Slides 문서](https://reference.aspose.com/slides/python-net/).

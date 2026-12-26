@@ -95,16 +95,22 @@ using (Presentation pres = new Presentation())
 通过使用 Aspose.Slides for .NET 设置图表轴标题的旋转角度，您可以显著提升演示文稿的清晰度和美观度。此功能只是 Aspose.Slides 强大自定义选项的一部分。进一步探索，发现更多高级功能！
 **后续步骤**：尝试在您的下一个演示项目中实施此解决方案，看看它如何增强您的数据叙述。
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for .NET？**
-   - 使用 .NET CLI、包管理器或 NuGet UI，如上所示。
-2. **我可以同时旋转两个轴标题吗？**
-   - 是的，对横轴标题应用类似的方法。
-3. **如果更改设置后我的图表没有更新怎么办？**
-   - 确保保存您的演示文稿并检查代码中是否存在任何语法错误。
-4. **轴标题的旋转角度有限制吗？**
-   - 旋转角度范围为-180度至180度。
-5. **在哪里可以找到有关 Aspose.Slides 定制的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和示例。
+
+**如何安装 Aspose.Slides for .NET？**  
+使用 .NET CLI、包管理器或 NuGet UI，如上所示。
+
+**我可以同时旋转两个轴标题吗？**  
+是的，对横轴标题应用类似的方法。
+
+**如果更改设置后我的图表没有更新怎么办？**  
+确保保存您的演示文稿并检查代码中是否存在任何语法错误。
+
+**轴标题的旋转角度有限制吗？**  
+旋转角度范围为-180度至180度。
+
+**在哪里可以找到有关 Aspose.Slides 定制的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和示例。
+
 ## 资源
 - **文档**： [Aspose Slides .NET 参考](https://reference.aspose.com/slides/net/)
 - **下载**： [Aspose 版本](https://releases.aspose.com/slides/net/)

@@ -183,20 +183,20 @@ Terapkan wawasan ini pada proyek presentasi Anda berikutnya dan tingkatkan dampa
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah warna garis suatu bentuk?**
-   - Menggunakan `shape.line_format.fill_format.solid_fill_color.color` untuk mengatur warna yang Anda inginkan.
+**Bagaimana cara mengubah warna garis suatu bentuk?**  
+Menggunakan `shape.line_format.fill_format.solid_fill_color.color` untuk mengatur warna yang Anda inginkan.
 
-2. **Dapatkah saya menerapkan gaya garis yang berbeda ke beberapa bentuk pada slide?**
-   - Ya, Anda dapat menyesuaikan format garis setiap bentuk secara individual dalam suatu lingkaran atau fungsi.
+**Dapatkah saya menerapkan gaya garis yang berbeda ke beberapa bentuk pada slide?**  
+Ya, Anda dapat menyesuaikan format garis setiap bentuk secara individual dalam suatu lingkaran atau fungsi.
 
-3. **Bagaimana jika garis saya tidak muncul seperti yang diharapkan?**
-   - Pastikan bentuknya memiliki garis luar yang terlihat dengan mengatur `fill_format.fill_type` dan memeriksa pengaturan warna.
+**Bagaimana jika garis saya tidak muncul seperti yang diharapkan?**  
+Pastikan bentuknya memiliki garis luar yang terlihat dengan mengatur `fill_format.fill_type` dan memeriksa pengaturan warna.
 
-4. **Apakah ada batasan berapa banyak bentuk yang dapat saya tambahkan ke slide?**
-   - Meskipun tidak ada batasan yang ketat, kinerja dapat menurun jika bentuk yang rumit jumlahnya terlalu banyak.
+**Apakah ada batasan berapa banyak bentuk yang dapat saya tambahkan ke slide?**  
+Meskipun tidak ada batasan yang ketat, kinerja dapat menurun jika bentuk yang rumit jumlahnya terlalu banyak.
 
-5. **Bagaimana cara memastikan kompatibilitas di berbagai versi PowerPoint?**
-   - Aspose.Slides mendukung berbagai format; periksa [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk fitur khusus versi.
+**Bagaimana cara memastikan kompatibilitas di berbagai versi PowerPoint?**  
+Aspose.Slides mendukung berbagai format; periksa [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk fitur khusus versi.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

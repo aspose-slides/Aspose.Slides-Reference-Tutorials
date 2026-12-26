@@ -121,16 +121,21 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in die umfangreich
 **Handlungsaufforderung**: Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren, und eröffnen Sie sich mit passwortgeschützten Präsentationen eine Welt voller Möglichkeiten!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides Python verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Öffnen von PowerPoint-Präsentationen.
-2. **Wie installiere ich Aspose.Slides in meiner Python-Umgebung?**
-   - Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
-3. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, es ist eine kostenlose Testlizenz verfügbar, die vorübergehend vollen Zugriff auf die Funktionen ermöglicht.
-4. **Was soll ich tun, wenn das Passwort nicht funktioniert?**
-   - Überprüfen Sie das Kennwort noch einmal und stellen Sie sicher, dass es genau mit dem während des Schutzes festgelegten Kennwort übereinstimmt.
-5. **Wie kann ich große Präsentationen effizient verwalten?**
-   - Nutzen Sie die Speicherverwaltungstechniken von Python, z. B. die individuelle Verarbeitung von Folien, anstatt alles auf einmal zu laden.
+
+**Wofür wird Aspose.Slides Python verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Öffnen von PowerPoint-Präsentationen.
+
+**Wie installiere ich Aspose.Slides in meiner Python-Umgebung?**  
+Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testlizenz verfügbar, die vorübergehend vollen Zugriff auf die Funktionen ermöglicht.
+
+**Was soll ich tun, wenn das Passwort nicht funktioniert?**  
+Überprüfen Sie das Kennwort noch einmal und stellen Sie sicher, dass es genau mit dem während des Schutzes festgelegten Kennwort übereinstimmt.
+
+**Wie kann ich große Präsentationen effizient verwalten?**  
+Nutzen Sie die Speicherverwaltungstechniken von Python, z. B. die individuelle Verarbeitung von Folien, anstatt alles auf einmal zu laden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

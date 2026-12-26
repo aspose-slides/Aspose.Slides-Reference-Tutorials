@@ -132,16 +132,20 @@ Pronto para dar o próximo passo? Implemente essas técnicas em seus projetos e 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides no Linux?**
-   - Use o .NET CLI com `dotnet add package Aspose.Slides` ou seu gerenciador de pacotes preferido.
-2. **Posso gerenciar fontes em PDFs usando o Aspose.Slides?**
-   - Sim, o Aspose também oferece uma biblioteca dedicada para gerenciamento de fontes em PDF.
-3. **E se uma fonte não estiver listada no conjunto de fontes recuperadas?**
-   - Certifique-se de que todos os slides estejam carregados e verifique se há imagens ou gráficos incorporados que possam usar fontes diferentes.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe uma lâmina de cada vez e descarte os objetos assim que eles não forem mais necessários.
-5. **Existe uma maneira de automatizar atualizações de fontes em vários arquivos?**
-   - Use scripts de processamento em lote para aplicar alterações de forma consistente em toda a sua biblioteca de apresentações.
+**Como instalo o Aspose.Slides no Linux?**  
+Use o .NET CLI com `dotnet add package Aspose.Slides` ou seu gerenciador de pacotes preferido.
+
+**Posso gerenciar fontes em PDFs usando o Aspose.Slides?**  
+Sim, o Aspose também oferece uma biblioteca dedicada para gerenciamento de fontes em PDF.
+
+**E se uma fonte não estiver listada no conjunto de fontes recuperadas?**  
+Certifique-se de que todos os slides estejam carregados e verifique se há imagens ou gráficos incorporados que possam usar fontes diferentes.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe uma lâmina de cada vez e descarte os objetos assim que eles não forem mais necessários.
+
+**Existe uma maneira de automatizar atualizações de fontes em vários arquivos?**  
+Use scripts de processamento em lote para aplicar alterações de forma consistente em toda a sua biblioteca de apresentações.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

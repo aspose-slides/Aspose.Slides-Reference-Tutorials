@@ -190,20 +190,20 @@ Maintenant que vous savez configurer des colonnes de texte avec Aspose.Slides po
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides pour Java avec d’autres langages de programmation ?**
-   Oui, Aspose fournit des bibliothèques pour plusieurs langages, notamment .NET et C++.
+**Puis-je utiliser Aspose.Slides pour Java avec d’autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour plusieurs langages, notamment .NET et C++.
 
-2. **Quelles sont les principales utilisations des colonnes de texte dans les présentations ?**
-   Les colonnes de texte aident à organiser le contenu de manière ordonnée sur une seule diapositive, ce qui facilite la lecture et présente clairement les données.
+**Quelles sont les principales utilisations des colonnes de texte dans les présentations ?**  
+Les colonnes de texte aident à organiser le contenu de manière ordonnée sur une seule diapositive, ce qui facilite la lecture et présente clairement les données.
 
-3. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   Visite [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien de la communauté ou contactez Aspose directement via leur [page d'assistance](https://purchase.aspose.com/support).
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien de la communauté ou contactez Aspose directement via leur [page d'assistance](https://purchase.aspose.com/support).
 
-4. **Existe-t-il une limite au nombre de colonnes que je peux définir dans un cadre de texte ?**
-   Bien que les limites pratiques dépendent de votre cas d’utilisation spécifique, la bibliothèque gère efficacement plusieurs colonnes.
+**Existe-t-il une limite au nombre de colonnes que je peux définir dans un cadre de texte ?**  
+Bien que les limites pratiques dépendent de votre cas d’utilisation spécifique, la bibliothèque gère efficacement plusieurs colonnes.
 
-5. **Comment mettre à jour ma version de bibliothèque Aspose.Slides ?**
-   Suivez les étapes d'installation ci-dessus pour Maven ou Gradle pour vous assurer que vous disposez de la dernière version de [Sorties d'Aspose](https://releases.aspose.com/slides/java/).
+**Comment mettre à jour ma version de bibliothèque Aspose.Slides ?**  
+Suivez les étapes d'installation ci-dessus pour Maven ou Gradle pour vous assurer que vous disposez de la dernière version de [Sorties d'Aspose](https://releases.aspose.com/slides/java/).
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés et des références API sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

@@ -154,16 +154,21 @@ Pronto para começar? Implemente essas mudanças no seu próximo projeto de apre
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes:
-1. **O que é a propriedade 'keep_text_flat'?**
-   - Ele determina se a formatação do texto deve ser preservada ou simplificada para uma exibição mais simples.
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
-3. **Posso usar esse recurso no processamento em lote de slides?**
-   - Sim, você pode automatizar modificações em várias apresentações com uma estrutura de loop.
-4. **Quais são as opções de licenciamento para o Aspose.Slides?**
-   - As opções incluem testes gratuitos, licenças temporárias e licenças comerciais completas.
-5. **Como soluciono problemas ao modificar quadros de texto?**
-   - Verifique os caminhos dos arquivos, garanta a inicialização correta dos objetos e verifique a existência de formas nos slides.
+
+**O que é a propriedade 'keep_text_flat'?**  
+Ele determina se a formatação do texto deve ser preservada ou simplificada para uma exibição mais simples.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
+
+**Posso usar esse recurso no processamento em lote de slides?**  
+Sim, você pode automatizar modificações em várias apresentações com uma estrutura de loop.
+
+**Quais são as opções de licenciamento para o Aspose.Slides?**  
+As opções incluem testes gratuitos, licenças temporárias e licenças comerciais completas.
+
+**Como soluciono problemas ao modificar quadros de texto?**  
+Verifique os caminhos dos arquivos, garanta a inicialização correta dos objetos e verifique a existência de formas nos slides.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

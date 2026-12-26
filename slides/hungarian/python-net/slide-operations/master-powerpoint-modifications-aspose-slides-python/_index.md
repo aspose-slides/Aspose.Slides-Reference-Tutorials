@@ -140,16 +140,21 @@ Az Aspose.Slides Pythonhoz készült verziójával történő szövegcsere és a
 Fedezze fel az Aspose.Slides további funkcióit, hogy további lehetőségeket fedezzen fel, például prezentációk egyesítését vagy diák különböző formátumokba konvertálását.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több diát egy prezentációban?**
-   - Ismételje át `pres.slides` és hasonló logikát alkalmazzon minden diahurokban.
-2. **Használhatom ezt nagyszabású PowerPoint projektekhez?**
-   - Igen, a kötegelt feldolgozás megvalósítható a nagy fájlok hatékony kezelésére.
-3. **Mi van, ha a szövegcsere nem a várt módon működik?**
-   - Győződjön meg arról, hogy az alakzat tartalmaz helyőrzőt; ellenkező esetben módosítsa a logikát a különböző típusú alakzatok kezeléséhez.
-4. **Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**
-   - Igen, a PowerPoint 2007-től kezdődően számos verziót támogat.
-5. **Integrálhatom ezt a meglévő Python alkalmazásaimba?**
-   - Abszolút! A könyvtár zökkenőmentesen integrálható a jelenlegi projektjeibe.
+
+**Hogyan kezelhetek több diát egy prezentációban?**  
+Ismételje át `pres.slides` és hasonló logikát alkalmazzon minden diahurokban.
+
+**Használhatom ezt nagyszabású PowerPoint projektekhez?**  
+Igen, a kötegelt feldolgozás megvalósítható a nagy fájlok hatékony kezelésére.
+
+**Mi van, ha a szövegcsere nem a várt módon működik?**  
+Győződjön meg arról, hogy az alakzat tartalmaz helyőrzőt; ellenkező esetben módosítsa a logikát a különböző típusú alakzatok kezeléséhez.
+
+**Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**  
+Igen, a PowerPoint 2007-től kezdődően számos verziót támogat.
+
+**Integrálhatom ezt a meglévő Python alkalmazásaimba?**  
+Abszolút! A könyvtár zökkenőmentesen integrálható a jelenlegi projektjeibe.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -179,16 +179,20 @@ presentation.save(
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將庫新增到您的環境中。
-2. **我可以旋轉任何演示格式的文字嗎？**
-   - 是的，Aspose.Slides 支援 PPT 和 PPTX 格式。
-3. **如果我旋轉的文字與其他元素重疊怎麼辦？**
-   - 調整圖表/文字方塊的位置或大小以防止重疊。
-4. **旋轉文字的幅度有限制嗎？**
-   - 文字旋轉靈活，但要確保可讀性以獲得最佳效果。
-5. **我如何在實際專案中應用它？**
-   - 將 Aspose.Slides 整合到需要自動建立或編輯簡報的應用程式中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將庫新增到您的環境中。
+
+**我可以旋轉任何演示格式的文字嗎？**  
+是的，Aspose.Slides 支援 PPT 和 PPTX 格式。
+
+**如果我旋轉的文字與其他元素重疊怎麼辦？**  
+調整圖表/文字方塊的位置或大小以防止重疊。
+
+**旋轉文字的幅度有限制嗎？**  
+文字旋轉靈活，但要確保可讀性以獲得最佳效果。
+
+**我如何在實際專案中應用它？**  
+將 Aspose.Slides 整合到需要自動建立或編輯簡報的應用程式中。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

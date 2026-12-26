@@ -136,16 +136,20 @@ Ready to try it out? Dive into the implementation and see how you can enhance yo
 
 ## FAQ Section
 
-1. **What formats can I convert using Aspose.Slides for .NET?**
-   - Besides PDF, Aspose.Slides supports various formats including PPTX, XPS, images, and more.
-2. **Can I use Aspose.Slides on multiple platforms?**
-   - Yes, it's compatible with Windows, Linux, and macOS via .NET Core.
-3. **How do I handle large presentations efficiently?**
-   - Use memory management techniques such as object disposal and batch processing.
-4. **Are there any limitations in rendering emojis to PDF?**
-   - Generally not; Aspose.Slides accurately renders modern emojis across different fonts and platforms.
-5. **What are some common issues when converting files?**
-   - File path errors, missing dependencies, or incorrect file formats are typical challenges.
+**What formats can I convert using Aspose.Slides for .NET?**  
+Besides PDF, Aspose.Slides supports various formats including PPTX, XPS, images, and more.
+
+**Can I use Aspose.Slides on multiple platforms?**  
+Yes, it's compatible with Windows, Linux, and macOS via .NET Core.
+
+**How do I handle large presentations efficiently?**  
+Use memory management techniques such as object disposal and batch processing.
+
+**Are there any limitations in rendering emojis to PDF?**  
+Generally not; Aspose.Slides accurately renders modern emojis across different fonts and platforms.
+
+**What are some common issues when converting files?**  
+File path errors, missing dependencies, or incorrect file formats are typical challenges.
 
 ## Resources
 - **Documentation**: [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)

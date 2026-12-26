@@ -139,20 +139,20 @@ Ready to dive deeper? Try implementing this solution in your next project!
 
 ## FAQ Section
 
-1. **What does `GetLinesCount()` do?**
-   - It returns the number of lines within a paragraph, based on the current text frame size and formatting.
+**What does `GetLinesCount()` do?**  
+It returns the number of lines within a paragraph, based on the current text frame size and formatting.
 
-2. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a free trial or request a temporary license to explore all features.
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a free trial or request a temporary license to explore all features.
 
-3. **How do I change slide dimensions?**
-   - Adjust the width and height properties of your shape or slide objects within the presentation.
+**How do I change slide dimensions?**  
+Adjust the width and height properties of your shape or slide objects within the presentation.
 
-4. **What should I do if line counts are incorrect?**
-   - Check text formatting, such as font size and paragraph spacing, which can affect how lines are calculated.
+**What should I do if line counts are incorrect?**  
+Check text formatting, such as font size and paragraph spacing, which can affect how lines are calculated.
 
-5. **Is Aspose.Slides compatible with all .NET versions?**
-   - Yes, it supports a wide range of .NET frameworks, including .NET Core and .NET 5+.
+**Is Aspose.Slides compatible with all .NET versions?**  
+Yes, it supports a wide range of .NET frameworks, including .NET Core and .NET 5+.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

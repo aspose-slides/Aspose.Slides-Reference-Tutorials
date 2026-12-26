@@ -144,20 +144,20 @@ Készen állsz kipróbálni ezeket a készségeket? Kezdj el saját SmartArt-tal
 
 ## GYIK szekció
 
-1. **Hogyan adhatok hozzá különböző típusú SmartArt-elrendezéseket?**
-   - Használjon különféle `layout_type` olyan értékek, mint `ORG_CHART`, `PROCESS`stb., a `add_smart_art` módszer.
+**Hogyan adhatok hozzá különböző típusú SmartArt-elrendezéseket?**  
+Használjon különféle `layout_type` olyan értékek, mint `ORG_CHART`, `PROCESS`stb., a `add_smart_art` módszer.
 
-2. **Visszavonhatok több SmartArt-ábrát egyszerre?**
-   - Igen, végigmegyek az összes SmartArt alakzaton egy dián, és alkalmazom őket `is_reversed`.
+**Visszavonhatok több SmartArt-ábrát egyszerre?**  
+Igen, végigmegyek az összes SmartArt alakzaton egy dián, és alkalmazom őket `is_reversed`.
 
-3. **Mi van, ha a prezentációm mentése sikertelen?**
-   - Ellenőrizd a könyvtárengedélyeket, vagy győződj meg arról, hogy van elég lemezterület.
+**Mi van, ha a prezentációm mentése sikertelen?**  
+Ellenőrizd a könyvtárengedélyeket, vagy győződj meg arról, hogy van elég lemezterület.
 
-4. **Hogyan telepíthetem az Aspose.Slides-t pip nélkül?**
-   - Töltsd le a csomagot innen [Az Aspose kiadási oldala](https://releases.aspose.com/slides/python-net/) és kövesse a kézi telepítési utasításokat.
+**Hogyan telepíthetem az Aspose.Slides-t pip nélkül?**  
+Töltsd le a csomagot innen [Az Aspose kiadási oldala](https://releases.aspose.com/slides/python-net/) és kövesse a kézi telepítési utasításokat.
 
-5. **Vannak alternatívái az Aspose.Slides-nek Pythonban?**
-   - Könyvtárak, mint például `python-pptx` hasonló funkciókat kínálnak, de hiányozhatnak az Aspose.Slides néhány speciális funkciója.
+**Vannak alternatívái az Aspose.Slides-nek Pythonban?**  
+Könyvtárak, mint például `python-pptx` hasonló funkciókat kínálnak, de hiányozhatnak az Aspose.Slides néhány speciális funkciója.
 
 ## Erőforrás
 

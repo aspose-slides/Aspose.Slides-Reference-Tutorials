@@ -108,16 +108,21 @@ I den här handledningen har du lärt dig hur du hämtar rektangulära koordinat
 Nästa steg kan innefatta att utforska andra funktioner i Aspose.Slides, som att manipulera former eller integrera med molnlagringslösningar för bättre automatisering av arbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är det primära användningsfallet för att hämta styckekoordinater?**
-   - För att uppnå exakt textplacering vid automatiserad generering och anpassning av PowerPoint.
-2. **Kan den här funktionen användas med äldre versioner av Aspose.Slides?**
-   - Den här handledningen använder version 21.10 eller senare; kontrollera kompatibiliteten om du använder en tidigare version.
-3. **Hur hanterar jag flera stycken i en och samma form?**
-   - Iterera över `textFrame.Paragraphs` insamling och tillämpning av `GetRect()` metod för varje stycke.
-4. **Vad ska jag göra om mina textkoordinater inte är korrekta?**
-   - Kontrollera att dina bildindex, formindex och styckeåtkomstmetoder är korrekt implementerade.
-5. **Finns det några begränsningar när man hämtar styckekoordinater?**
-   - Se till att din presentation inte är skadad och att alla bilder innehåller de förväntade formerna med textramar.
+
+**Vad är det primära användningsfallet för att hämta styckekoordinater?**  
+För att uppnå exakt textplacering vid automatiserad generering och anpassning av PowerPoint.
+
+**Kan den här funktionen användas med äldre versioner av Aspose.Slides?**  
+Den här handledningen använder version 21.10 eller senare; kontrollera kompatibiliteten om du använder en tidigare version.
+
+**Hur hanterar jag flera stycken i en och samma form?**  
+Iterera över `textFrame.Paragraphs` insamling och tillämpning av `GetRect()` metod för varje stycke.
+
+**Vad ska jag göra om mina textkoordinater inte är korrekta?**  
+Kontrollera att dina bildindex, formindex och styckeåtkomstmetoder är korrekt implementerade.
+
+**Finns det några begränsningar när man hämtar styckekoordinater?**  
+Se till att din presentation inte är skadad och att alla bilder innehåller de förväntade formerna med textramar.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

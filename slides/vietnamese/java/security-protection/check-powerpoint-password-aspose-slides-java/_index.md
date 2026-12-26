@@ -156,16 +156,20 @@ Sẵn sàng triển khai chưa? Hãy xem mã và xem nó hoạt động!
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
-2. **Làm thế nào để thiết lập Aspose.Slides trong dự án của tôi?**
-   - Thực hiện theo hướng dẫn về phụ thuộc Maven hoặc Gradle được cung cấp ở trên.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua hàng không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-4. **Tôi phải làm gì nếu xác minh mật khẩu không thành công?**
-   - Đảm bảo đường dẫn và mật khẩu là đúng. Kiểm tra các lỗi thường gặp như lỗi đánh máy hoặc đường dẫn tệp không đúng.
-5. **Aspose.Slides xử lý các bài thuyết trình lớn như thế nào?**
-   - Nó được tối ưu hóa cho hiệu suất, nhưng luôn theo dõi việc sử dụng tài nguyên trong quá trình xử lý.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
+
+**Làm thế nào để thiết lập Aspose.Slides trong dự án của tôi?**  
+Thực hiện theo hướng dẫn về phụ thuộc Maven hoặc Gradle được cung cấp ở trên.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua hàng không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Tôi phải làm gì nếu xác minh mật khẩu không thành công?**  
+Đảm bảo đường dẫn và mật khẩu là đúng. Kiểm tra các lỗi thường gặp như lỗi đánh máy hoặc đường dẫn tệp không đúng.
+
+**Aspose.Slides xử lý các bài thuyết trình lớn như thế nào?**  
+Nó được tối ưu hóa cho hiệu suất, nhưng luôn theo dõi việc sử dụng tài nguyên trong quá trình xử lý.
 
 ## Tài nguyên
 

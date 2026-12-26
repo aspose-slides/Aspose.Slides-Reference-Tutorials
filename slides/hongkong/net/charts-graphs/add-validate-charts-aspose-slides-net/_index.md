@@ -169,20 +169,20 @@ Install-Package Aspose.Slides
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**  
-   一個強大的程式庫，使開發人員能夠在 .NET 應用程式中以程式設計方式操作 PowerPoint 簡報。
+**什麼是 Aspose.Slides for .NET？**  
+一個強大的程式庫，使開發人員能夠在 .NET 應用程式中以程式設計方式操作 PowerPoint 簡報。
 
-2. **我可以使用此方法新增其他圖表類型嗎？**  
-   是的！代替 `ChartType.ClusteredColumn` 與任何其他受支援的圖表類型 `Pie`， `Bar`， ETC。
+**我可以使用此方法新增其他圖表類型嗎？**  
+是的！代替 `ChartType.ClusteredColumn` 與任何其他受支援的圖表類型 `Pie`， `Bar`， ETC。
 
-3. **是否可以僅驗證圖表佈局的特定部分？**  
-   這 `ValidateChartLayout()` 方法檢查整個圖表佈局的一致性，但可以透過存取單一屬性來實現自訂驗證。
+**是否可以僅驗證圖表佈局的特定部分？**  
+這 `ValidateChartLayout()` 方法檢查整個圖表佈局的一致性，但可以透過存取單一屬性來實現自訂驗證。
 
-4. **儲存簡報時如何處理異常？**  
-   在儲存作業中使用 try-catch 區塊來優雅地處理任何潛在的檔案存取或格式問題。
+**儲存簡報時如何處理異常？**  
+在儲存作業中使用 try-catch 區塊來優雅地處理任何潛在的檔案存取或格式問題。
 
-5. **在哪裡可以找到更多範例和文件？**  
-   訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/net/) 提供全面的指南、API 參考和程式碼範例。
+**在哪裡可以找到更多範例和文件？**  
+訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/net/) 提供全面的指南、API 參考和程式碼範例。
 
 ## 資源
 

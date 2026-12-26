@@ -133,20 +133,21 @@ In questo tutorial abbiamo illustrato come recuperare e accedere alle proprietà
 Pronti a mettere in pratica queste conoscenze? Provate a implementare la soluzione nei vostri progetti e scoprite come può trasformare il vostro flusso di lavoro!
 
 ## Sezione FAQ
-1. **Che cosa è una forma Ink in PowerPoint?**
-   - Una forma Ink consente agli utenti di disegnare linee libere direttamente sulle diapositive, utili per annotazioni o progetti creativi.
 
-2. **Come posso assicurarmi che Aspose.Slides funzioni correttamente con il mio progetto .NET?**
-   - Verifica la compatibilità del tuo progetto con la versione .NET e assicurati che tutte le dipendenze siano installate.
+**Che cosa è una forma Ink in PowerPoint?**  
+Una forma Ink consente agli utenti di disegnare linee libere direttamente sulle diapositive, utili per annotazioni o progetti creativi.
 
-3. **Posso modificare più forme Ink contemporaneamente?**
-   - Sì, scorrendo la raccolta di forme della diapositiva, puoi applicare modifiche a ciascun oggetto Ink a livello di programmazione.
+**Come posso assicurarmi che Aspose.Slides funzioni correttamente con il mio progetto .NET?**  
+Verifica la compatibilità del tuo progetto con la versione .NET e assicurati che tutte le dipendenze siano installate.
 
-4. **Cosa succede se la mia presentazione non contiene forme Ink?**
-   - Assicurati che la tua presentazione includa almeno una forma Ink oppure modifica il codice per gestire tali scenari in modo appropriato.
+**Posso modificare più forme Ink contemporaneamente?**  
+Sì, scorrendo la raccolta di forme della diapositiva, puoi applicare modifiche a ciascun oggetto Ink a livello di programmazione.
 
-5. **Come posso gestire le licenze per Aspose.Slides in un ambiente di produzione?**
-   - Acquista una licenza di abbonamento e applicala utilizzando `License.SetLicense()` metodo come dimostrato in precedenza.
+**Cosa succede se la mia presentazione non contiene forme Ink?**  
+Assicurati che la tua presentazione includa almeno una forma Ink oppure modifica il codice per gestire tali scenari in modo appropriato.
+
+**Come posso gestire le licenze per Aspose.Slides in un ambiente di produzione?**  
+Acquista una licenza di abbonamento e applicala utilizzando `License.SetLicense()` metodo come dimostrato in precedenza.
 
 ## Risorse
 - [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

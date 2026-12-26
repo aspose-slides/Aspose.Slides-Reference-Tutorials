@@ -150,16 +150,20 @@ Most már elsajátítottad a PowerPoint fájlok PDF formátumba konvertálásán
 
 ## GYIK szekció
 
-1. **Módosíthatom a PDF megfelelőségi szintjeit?**
-   - Igen, használom `pdf_options.compliance` különböző PDF-szabványok, például PDF/A-1b vagy PDF 1.7 beállításához.
-2. **Lehetséges egyszerre több PPTX fájlt konvertálni?**
-   - Míg az Aspose.Slides egyszerre egy fájlt dolgoz fel, a könyvtárak között ciklusokban is keresgélhetsz, és ezt a kódot kötegelt feldolgozásra alkalmazhatod.
-3. **Hogyan kezelhetek nagyméretű prezentációkat memóriaproblémák nélkül?**
-   - A diákat kisebb kötegekben dolgozza fel, vagy optimalizálja a képfelbontásokat a konvertálás előtt.
-4. **Mi van, ha a PDF kimenetem szövegmegjelenítése nem megfelelő?**
-   - Biztosítsa a `text_compression` FLATE értékre van állítva, és tekintse át a betűtípus-beágyazási beállításokat.
-5. **Az Aspose.Slides képes kezelni a titkosított PPTX fájlokat?**
-   - Igen, a titkosított prezentációk betöltése jelszó megadásával az inicializálás során.
+**Módosíthatom a PDF megfelelőségi szintjeit?**  
+Igen, használom `pdf_options.compliance` különböző PDF-szabványok, például PDF/A-1b vagy PDF 1.7 beállításához.
+
+**Lehetséges egyszerre több PPTX fájlt konvertálni?**  
+Míg az Aspose.Slides egyszerre egy fájlt dolgoz fel, a könyvtárak között ciklusokban is keresgélhetsz, és ezt a kódot kötegelt feldolgozásra alkalmazhatod.
+
+**Hogyan kezelhetek nagyméretű prezentációkat memóriaproblémák nélkül?**  
+A diákat kisebb kötegekben dolgozza fel, vagy optimalizálja a képfelbontásokat a konvertálás előtt.
+
+**Mi van, ha a PDF kimenetem szövegmegjelenítése nem megfelelő?**  
+Biztosítsa a `text_compression` FLATE értékre van állítva, és tekintse át a betűtípus-beágyazási beállításokat.
+
+**Az Aspose.Slides képes kezelni a titkosított PPTX fájlokat?**  
+Igen, a titkosított prezentációk betöltése jelszó megadásával az inicializálás során.
 
 ## Erőforrás
 

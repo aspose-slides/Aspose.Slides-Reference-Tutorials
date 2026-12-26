@@ -184,20 +184,20 @@ if (bulletFormatEffective.Type != BulletType.None)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個用於以程式設計方式操作 PowerPoint 簡報的強大程式庫。
+**什麼是 Aspose.Slides for .NET？**  
+一個用於以程式設計方式操作 PowerPoint 簡報的強大程式庫。
 
-2. **如何取得 Aspose.Slides 的授權？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 購買或取得臨時試用許可證。
+**如何取得 Aspose.Slides 的授權？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 購買或取得臨時試用許可證。
 
-3. **我可以在演示過程中即時更改項目符號樣式嗎？**
-   - 雖然動態變化需要特定的設置，但您可以使用此功能預先準備具有不同樣式的幻燈片。
+**我可以在演示過程中即時更改項目符號樣式嗎？**  
+雖然動態變化需要特定的設置，但您可以使用此功能預先準備具有不同樣式的幻燈片。
 
-4. **Aspose.Slides 支援哪些檔案格式？**
-   - 它支援各種格式，如PPTX，PDF等；參考 [Aspose 文檔](https://reference.aspose.com/slides/net/) 了解詳情。
+**Aspose.Slides 支援哪些檔案格式？**  
+它支援各種格式，如PPTX，PDF等；參考 [Aspose 文檔](https://reference.aspose.com/slides/net/) 了解詳情。
 
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 尋求其他開發人員和 Aspose 員工的協助。
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 尋求其他開發人員和 Aspose 員工的協助。
 
 ## 資源
 - **文件:** [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)

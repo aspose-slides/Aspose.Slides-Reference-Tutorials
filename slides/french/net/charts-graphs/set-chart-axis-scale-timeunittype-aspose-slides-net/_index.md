@@ -127,20 +127,21 @@ Vous avez appris à définir l'échelle des axes d'un graphique à l'aide de Tim
 Expérimentez avec différents `TimeUnitType` valeurs et explorez les fonctionnalités supplémentaires d'Aspose.Slides pour enrichir davantage vos présentations.
 
 ## Section FAQ
-1. **Qu'est-ce que TimeUnitType dans Aspose.Slides ?**
-   - Il s'agit d'une énumération qui vous permet de définir l'échelle des unités de temps sur l'axe d'un graphique, comme les jours ou les mois.
-  
-2. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez n’importe quel gestionnaire de packages comme NuGet, CLI ou Package Manager Console comme indiqué ci-dessus.
 
-3. **Puis-je utiliser TimeUnitType avec tous les types de graphiques ?**
-   - Oui, cela s’applique à différents types de graphiques qui prennent en charge la représentation des données basée sur le temps.
-  
-4. **Que faire si ma présentation ne s'affiche pas correctement après avoir défini les échelles des axes ?**
-   - Assurez-vous que votre bibliothèque Aspose.Slides est à jour et vérifiez les étapes d’initialisation du graphique.
+**Qu'est-ce que TimeUnitType dans Aspose.Slides ?**  
+Il s'agit d'une énumération qui vous permet de définir l'échelle des unités de temps sur l'axe d'un graphique, comme les jours ou les mois.
 
-5. **Où puis-je obtenir plus de ressources sur l’utilisation d’Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides et des exemples complets.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez n’importe quel gestionnaire de packages comme NuGet, CLI ou Package Manager Console comme indiqué ci-dessus.
+
+**Puis-je utiliser TimeUnitType avec tous les types de graphiques ?**  
+Oui, cela s’applique à différents types de graphiques qui prennent en charge la représentation des données basée sur le temps.
+
+**Que faire si ma présentation ne s'affiche pas correctement après avoir défini les échelles des axes ?**  
+Assurez-vous que votre bibliothèque Aspose.Slides est à jour et vérifiez les étapes d’initialisation du graphique.
+
+**Où puis-je obtenir plus de ressources sur l’utilisation d’Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

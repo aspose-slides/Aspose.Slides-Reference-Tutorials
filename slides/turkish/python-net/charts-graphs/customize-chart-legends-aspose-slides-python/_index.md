@@ -115,16 +115,21 @@ Bu eğitimde, Python için Aspose.Slides kullanarak PowerPoint sunumlarındaki g
 Sonraki adımlar arasında diğer Aspose.Slides özelliklerini keşfetmek veya Python'un veri görselleştirme yeteneklerini daha derinlemesine incelemek yer alıyor. Bu teknikleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak PowerPoint sunumlarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-3. **Bunu birden fazla grafik türünde kullanabilir miyim?**
-   - Evet, özelleştirme teknikleri Aspose.Slides'ta bulunan çeşitli grafik türleri için geçerlidir.
-4. **Efsane özelleştirmem düzgün görünmezse ne yapmalıyım?**
-   - Kesir hesaplamalarınızı iki kez kontrol edin ve hiçbir parametrenin grafik boyutlarını aşmadığından emin olun.
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint sunumlarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Bunu birden fazla grafik türünde kullanabilir miyim?**  
+Evet, özelleştirme teknikleri Aspose.Slides'ta bulunan çeşitli grafik türleri için geçerlidir.
+
+**Efsane özelleştirmem düzgün görünmezse ne yapmalıyım?**  
+Kesir hesaplamalarınızı iki kez kontrol edin ve hiçbir parametrenin grafik boyutlarını aşmadığından emin olun.
+
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Referansı](https://reference.aspose.com/slides/python-net/)

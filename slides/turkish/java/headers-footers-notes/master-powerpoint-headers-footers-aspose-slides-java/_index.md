@@ -168,16 +168,20 @@ Farklı yer tutucu metinleri deneyin ve sunumlarınızı daha da geliştirmek i�
 
 ## SSS Bölümü
 
-1. **Birden fazla slayttaki başlıkları yönetmem gerekirse ne olur?**
-   - Bir döngü kullanın `presentation.getSlides()` ve değişiklikleri her slayda uygulayın `HeaderFooterManager`.
-2. **İçeriğe göre altbilgi metnini dinamik olarak değiştirebilir miyim?**
-   - Evet, kodunuz içerisinde belirli slayt bilgilerine erişerek farklı metinler ayarlayabilirsiniz.
-3. **Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları gruplar halinde işleyin ve bellek kullanımını yönetmek için Java'nın çöp toplama özelliğini etkili bir şekilde kullanın.
-4. **Aspose.Slides'ın ücretsiz deneme sürümünün sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümü tüm özelliklere erişim sağlar ancak dosya boyutu veya süresi konusunda kısıtlamalar olabilir.
-5. **Aspose.Slides'ı diğer sistemlerle entegre edebilir miyim?**
-   - Kesinlikle! Web uygulamaları, masaüstü uygulamaları vb. için Java çerçeveleriyle birlikte kullanabilirsiniz.
+**Birden fazla slayttaki başlıkları yönetmem gerekirse ne olur?**  
+Bir döngü kullanın `presentation.getSlides()` ve değişiklikleri her slayda uygulayın `HeaderFooterManager`.
+
+**İçeriğe göre altbilgi metnini dinamik olarak değiştirebilir miyim?**  
+Evet, kodunuz içerisinde belirli slayt bilgilerine erişerek farklı metinler ayarlayabilirsiniz.
+
+**Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları gruplar halinde işleyin ve bellek kullanımını yönetmek için Java'nın çöp toplama özelliğini etkili bir şekilde kullanın.
+
+**Aspose.Slides'ın ücretsiz deneme sürümünün sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümü tüm özelliklere erişim sağlar ancak dosya boyutu veya süresi konusunda kısıtlamalar olabilir.
+
+**Aspose.Slides'ı diğer sistemlerle entegre edebilir miyim?**  
+Kesinlikle! Web uygulamaları, masaüstü uygulamaları vb. için Java çerçeveleriyle birlikte kullanabilirsiniz.
 
 ## Kaynaklar
 

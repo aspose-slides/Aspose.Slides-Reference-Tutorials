@@ -107,16 +107,21 @@ Je hebt geleerd hoe je vormminiaturen maakt in PowerPoint met Aspose.Slides Pyth
 Klaar om te beginnen? Probeer het eens en ontdek hoe u uw PowerPoint-presentaties vandaag nog kunt verbeteren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek voor het programmatisch maken, wijzigen en converteren van PowerPoint-bestanden.
-2. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefversie of tijdelijke licentie om de functies te verkennen.
-3. **Hoe ga ik om met meerdere dia's in mijn presentatie?**
-   - Herhaal door `presentation.slides` en pas de logica voor het genereren van miniaturen dienovereenkomstig toe.
-4. **Welke formaten worden ondersteund voor het opslaan van miniaturen?**
-   - Aspose.Slides ondersteunt verschillende afbeeldingformaten, zoals PNG, JPEG, enz.
-5. **Kan ik de schaal van de miniaturen aanpassen?**
-   - Ja, pas de breedte- en hoogteparameters aan in `get_image(...)` om de miniatuurgrootte te wijzigen.
+
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek voor het programmatisch maken, wijzigen en converteren van PowerPoint-bestanden.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefversie of tijdelijke licentie om de functies te verkennen.
+
+**Hoe ga ik om met meerdere dia's in mijn presentatie?**  
+Herhaal door `presentation.slides` en pas de logica voor het genereren van miniaturen dienovereenkomstig toe.
+
+**Welke formaten worden ondersteund voor het opslaan van miniaturen?**  
+Aspose.Slides ondersteunt verschillende afbeeldingformaten, zoals PNG, JPEG, enz.
+
+**Kan ik de schaal van de miniaturen aanpassen?**  
+Ja, pas de breedte- en hoogteparameters aan in `get_image(...)` om de miniatuurgrootte te wijzigen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

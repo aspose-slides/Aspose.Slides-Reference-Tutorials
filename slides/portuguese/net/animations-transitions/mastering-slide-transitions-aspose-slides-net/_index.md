@@ -134,16 +134,20 @@ Experimente diferentes tipos de transição e explore recursos adicionais do Asp
 
 ## Seção de perguntas frequentes
 
-1. **Quais são outras transições disponíveis?**
-   - Você também pode usar `TransitionType.Wipe`, `TransitionType.Fade`, e mais para efeitos variados.
-2. **Como posso gerenciar o desempenho com arquivos grandes?**
-   - Considere otimizar o conteúdo dos slides e processá-los em lotes menores.
-3. **O Aspose.Slides funciona com outros formatos de arquivo?**
-   - Sim, ele suporta vários formatos como PDF e imagens, oferecendo opções versáteis para apresentações.
-4. **E se minha apresentação não for salva corretamente?**
-   - Certifique-se de que o caminho do diretório de saída esteja correto e verifique as permissões do seu projeto.
-5. **Como obtenho uma licença completa para o Aspose.Slides?**
-   - Visita [Comprar Aspose](https://purchase.aspose.com/buy) para explorar opções de licenciamento adaptadas às suas necessidades.
+**Quais são outras transições disponíveis?**  
+Você também pode usar `TransitionType.Wipe`, `TransitionType.Fade`, e mais para efeitos variados.
+
+**Como posso gerenciar o desempenho com arquivos grandes?**  
+Considere otimizar o conteúdo dos slides e processá-los em lotes menores.
+
+**O Aspose.Slides funciona com outros formatos de arquivo?**  
+Sim, ele suporta vários formatos como PDF e imagens, oferecendo opções versáteis para apresentações.
+
+**E se minha apresentação não for salva corretamente?**  
+Certifique-se de que o caminho do diretório de saída esteja correto e verifique as permissões do seu projeto.
+
+**Como obtenho uma licença completa para o Aspose.Slides?**  
+Visita [Comprar Aspose](https://purchase.aspose.com/buy) para explorar opções de licenciamento adaptadas às suas necessidades.
 
 ## Recursos
 

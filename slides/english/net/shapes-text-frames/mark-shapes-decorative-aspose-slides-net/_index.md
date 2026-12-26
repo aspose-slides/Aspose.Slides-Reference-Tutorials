@@ -134,16 +134,20 @@ Why not try implementing this solution in your next presentation project?
 
 ## FAQ Section
 
-1. **What is the purpose of marking a shape as decorative?**
-   - It ensures visual elements don't interfere with screen readers, enhancing accessibility.
-2. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a free trial or obtain a temporary license to explore its capabilities.
-3. **How do I ensure my presentation is accessible?**
-   - Mark non-essential shapes as decorative and test your presentations using accessibility tools.
-4. **What if the output path does not exist?**
-   - Ensure that the directory specified in `outFilePath` exists or create it before saving.
-5. **Can Aspose.Slides handle large presentations efficiently?**
-   - Yes, with proper memory management techniques, you can work on extensive files effectively.
+**What is the purpose of marking a shape as decorative?**  
+It ensures visual elements don't interfere with screen readers, enhancing accessibility.
+
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a free trial or obtain a temporary license to explore its capabilities.
+
+**How do I ensure my presentation is accessible?**  
+Mark non-essential shapes as decorative and test your presentations using accessibility tools.
+
+**What if the output path does not exist?**  
+Ensure that the directory specified in `outFilePath` exists or create it before saving.
+
+**Can Aspose.Slides handle large presentations efficiently?**  
+Yes, with proper memory management techniques, you can work on extensive files effectively.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

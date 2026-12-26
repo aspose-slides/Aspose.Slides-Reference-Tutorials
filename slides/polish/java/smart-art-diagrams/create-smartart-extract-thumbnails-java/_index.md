@@ -141,16 +141,21 @@ Omówiliśmy, jak utworzyć grafikę SmartArt w prezentacji za pomocą Aspose.Sl
 Zachęcamy Cię do eksperymentowania z tymi możliwościami i odkrycia, w jaki sposób mogą one najlepiej odpowiadać Twoim potrzebom!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Możesz zainstalować go za pomocą Maven, Gradle lub pobrać bezpośrednio, tak jak pokazano w sekcji dotyczącej instalacji.
-2. **Czy mogę dostosować układ kształtów SmartArt?**
-   - Tak, Aspose.Slides obsługuje różne układy, takie jak BasicCycle, o których możesz dowiedzieć się więcej w jego dokumentacji.
-3. **Jakie są najczęstsze problemy podczas wyodrębniania miniatur?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i błędy uprawnień. Upewnij się, że katalog wyjściowy jest poprawnie skonfigurowany.
-4. **Czy można używać tej funkcji z innymi frameworkami Java?**
-   - Oczywiście! Aspose.Slides można zintegrować z dowolnym projektem Java, niezależnie od używanego frameworka.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Warto rozważyć podzielenie zadań na mniejsze i odpowiednie usunięcie obiektów po przetworzeniu, aby skutecznie zarządzać wykorzystaniem pamięci.
+
+**Jak zainstalować Aspose.Slides dla Java?**  
+Możesz zainstalować go za pomocą Maven, Gradle lub pobrać bezpośrednio, tak jak pokazano w sekcji dotyczącej instalacji.
+
+**Czy mogę dostosować układ kształtów SmartArt?**  
+Tak, Aspose.Slides obsługuje różne układy, takie jak BasicCycle, o których możesz dowiedzieć się więcej w jego dokumentacji.
+
+**Jakie są najczęstsze problemy podczas wyodrębniania miniatur?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i błędy uprawnień. Upewnij się, że katalog wyjściowy jest poprawnie skonfigurowany.
+
+**Czy można używać tej funkcji z innymi frameworkami Java?**  
+Oczywiście! Aspose.Slides można zintegrować z dowolnym projektem Java, niezależnie od używanego frameworka.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Warto rozważyć podzielenie zadań na mniejsze i odpowiednie usunięcie obiektów po przetworzeniu, aby skutecznie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

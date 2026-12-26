@@ -165,13 +165,18 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
 **Következő lépések:** Fedezze fel az Aspose.Slides további funkcióit, például a diakezelést vagy a multimédiás elemek hozzáadását a prezentációk további fejlesztéséhez.
 
 ## GYIK szekció
-1. **Milyen előnyei vannak a beágyazott betűtípusok használatának a prezentációkban?**
-   - Biztosítja a vizuális egységességet és megakadályozza a betűtípus-helyettesítési problémákat.
-2. **Használhatom ezt a módszert a PowerPoint régebbi verzióival?**
-   - Igen, amennyiben támogatják a beágyazott betűtípusokat.
-3. **Hogyan kezeljem a rendszeremen nem elérhető betűtípusokat?**
-   - Ágyazd be a betűtípusokat az Aspose.Slides segítségével a prezentációs fájlodba.
-4. **Milyen hatással van a fájlméretre a betűtípusok beágyazása?**
-   - A fájlméretek növekedhetnek, ezért csak a szükséges karaktereket és betűtípusokat ágyazza be.
-5. **Lehetséges automatizálni a betűtípus-kezelést több prezentációban?**
-   - Igen, a kód kötegelt feldolgozást végző szkriptekbe vagy alkalmazásokba integrálásával.
+
+**Milyen előnyei vannak a beágyazott betűtípusok használatának a prezentációkban?**  
+Biztosítja a vizuális egységességet és megakadályozza a betűtípus-helyettesítési problémákat.
+
+**Használhatom ezt a módszert a PowerPoint régebbi verzióival?**  
+Igen, amennyiben támogatják a beágyazott betűtípusokat.
+
+**Hogyan kezeljem a rendszeremen nem elérhető betűtípusokat?**  
+Ágyazd be a betűtípusokat az Aspose.Slides segítségével a prezentációs fájlodba.
+
+**Milyen hatással van a fájlméretre a betűtípusok beágyazása?**  
+A fájlméretek növekedhetnek, ezért csak a szükséges karaktereket és betűtípusokat ágyazza be.
+
+**Lehetséges automatizálni a betűtípus-kezelést több prezentációban?**  
+Igen, a kód kötegelt feldolgozást végző szkriptekbe vagy alkalmazásokba integrálásával.

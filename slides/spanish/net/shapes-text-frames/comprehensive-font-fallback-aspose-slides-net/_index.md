@@ -139,25 +139,20 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere profundiz
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una regla de reserva de fuentes?**
-   
-   Una regla de reserva de fuentes especifica fuentes alternativas a utilizar cuando una fuente principal no está disponible para ciertos caracteres.
+**¿Qué es una regla de reserva de fuentes?**  
+Una regla de reserva de fuentes especifica fuentes alternativas a utilizar cuando una fuente principal no está disponible para ciertos caracteres.
 
-2. **¿Cómo puedo probar mis reglas de reserva de fuentes?**
-   
-   Cree documentos de muestra que contengan los rangos Unicode específicos y verifique su representación en diferentes plataformas.
+**¿Cómo puedo probar mis reglas de reserva de fuentes?**  
+Cree documentos de muestra que contengan los rangos Unicode específicos y verifique su representación en diferentes plataformas.
 
-3. **¿Puede Aspose.Slides manejar todos los rangos Unicode?**
-   
-   Sí, pero asegúrese de asignar cada rango requerido a las fuentes adecuadas.
+**¿Puede Aspose.Slides manejar todos los rangos Unicode?**  
+Sí, pero asegúrese de asignar cada rango requerido a las fuentes adecuadas.
 
-4. **¿Qué debo hacer si una fuente no está disponible?**
-   
-   Asegúrese de que las reglas de respaldo estén configuradas correctamente o incluya las fuentes necesarias en su paquete de distribución.
+**¿Qué debo hacer si una fuente no está disponible?**  
+Asegúrese de que las reglas de respaldo estén configuradas correctamente o incluya las fuentes necesarias en su paquete de distribución.
 
-5. **¿Existe un límite en la cantidad de reglas de respaldo?**
-   
-   No hay un límite estricto, pero las reglas excesivas pueden afectar el rendimiento y el uso de la memoria.
+**¿Existe un límite en la cantidad de reglas de respaldo?**  
+No hay un límite estricto, pero las reglas excesivas pueden afectar el rendimiento y el uso de la memoria.
 
 ## Recursos
 

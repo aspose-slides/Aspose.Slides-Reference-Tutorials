@@ -176,11 +176,11 @@ pres.Save(outputDir + \"LineShape2_out.pptx\", SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **Aspose.Slides 所需的最低 .NET 版本是多少？**
-   - Aspose.Slides 支援 .NET Framework 4.0 及更高版本，以及 .NET Core 2.0+。
+**Aspose.Slides 所需的最低 .NET 版本是多少？**  
+Aspose.Slides 支援 .NET Framework 4.0 及更高版本，以及 .NET Core 2.0+。
 
-2. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 為 Java、C++、PHP、Python 等提供了類似的函式庫。
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose 為 Java、C++、PHP、Python 等提供了類似的函式庫。
 
-3. **如何有效管理大型簡報？**
-   - 使用高效的資料結構、批次並在使用後處理物件以優化效能。
+**如何有效管理大型簡報？**  
+使用高效的資料結構、批次並在使用後處理物件以優化效能。

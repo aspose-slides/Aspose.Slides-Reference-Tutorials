@@ -181,20 +181,20 @@ Pronti a creare slideshow accattivanti? Iniziate a mettere in pratica queste tec
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni in Aspose.Slides?**
-   - Ottimizzare l'utilizzo della memoria eliminando gli oggetti non necessari e riducendo, ove possibile, il numero di cloni.
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni in Aspose.Slides?**  
+Ottimizzare l'utilizzo della memoria eliminando gli oggetti non necessari e riducendo, ove possibile, il numero di cloni.
 
-2. **Posso usare tempi personalizzati per le transizioni tra le diapositive?**
-   - Sì, impostando `UseTimings` su falso, puoi controllare manualmente la durata delle transizioni.
+**Posso usare tempi personalizzati per le transizioni tra le diapositive?**  
+Sì, impostando `UseTimings` su falso, puoi controllare manualmente la durata delle transizioni.
 
-3. **È possibile cambiare dinamicamente i colori della penna durante una presentazione?**
-   - Modificare il `PenColor` proprietà prima di salvare o visualizzare le diapositive secondo necessità.
+**È possibile cambiare dinamicamente i colori della penna durante una presentazione?**  
+Modificare il `PenColor` proprietà prima di salvare o visualizzare le diapositive secondo necessità.
 
-4. **Cosa succede se ho bisogno di salvare le presentazioni in formati diversi da PPTX?**
-   - Aspose.Slides supporta più formati; utilizzare quello appropriato `SaveFormat` valore di enumerazione.
+**Cosa succede se ho bisogno di salvare le presentazioni in formati diversi da PPTX?**  
+Aspose.Slides supporta più formati; utilizzare quello appropriato `SaveFormat` valore di enumerazione.
 
-5. **Come posso ottenere una licenza temporanea per una valutazione estesa?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+**Come posso ottenere una licenza temporanea per una valutazione estesa?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
 
 ## Risorse
 

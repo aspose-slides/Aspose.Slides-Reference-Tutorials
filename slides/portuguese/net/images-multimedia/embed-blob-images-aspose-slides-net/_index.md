@@ -155,20 +155,20 @@ Experimente implementar esta solução em seu próximo projeto para experimentar
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma imagem blob?**
-   - Um blob (objeto binário grande) armazena dados como um fluxo binário, ideal para manipular imagens ou arquivos grandes em aplicativos.
-   
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para explorar funcionalidades básicas.
+**O que é uma imagem blob?**  
+Um blob (objeto binário grande) armazena dados como um fluxo binário, ideal para manipular imagens ou arquivos grandes em aplicativos.
 
-3. **Quais são os benefícios de usar fluxos no .NET?**
-   - Os fluxos fornecem tratamento de dados eficiente e reduzem o uso de memória ao processar dados sequencialmente em vez de carregá-los todos de uma vez.
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para explorar funcionalidades básicas.
 
-4. **Como faço para solucionar problemas se minha imagem não aparece na apresentação?**
-   - Verifique o caminho da imagem, garanta o tratamento adequado do fluxo e verifique se há erros durante o `AddImage` processo.
+**Quais são os benefícios de usar fluxos no .NET?**  
+Os fluxos fornecem tratamento de dados eficiente e reduzem o uso de memória ao processar dados sequencialmente em vez de carregá-los todos de uma vez.
 
-5. **Há limitações quanto ao tamanho das imagens que posso usar?**
-   - Embora o Aspose.Slides lide com arquivos grandes de forma eficiente, fique atento às restrições de memória do sistema e otimize a resolução da imagem quando necessário.
+**Como faço para solucionar problemas se minha imagem não aparece na apresentação?**  
+Verifique o caminho da imagem, garanta o tratamento adequado do fluxo e verifique se há erros durante o `AddImage` processo.
+
+**Há limitações quanto ao tamanho das imagens que posso usar?**  
+Embora o Aspose.Slides lide com arquivos grandes de forma eficiente, fique atento às restrições de memória do sistema e otimize a resolução da imagem quando necessário.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

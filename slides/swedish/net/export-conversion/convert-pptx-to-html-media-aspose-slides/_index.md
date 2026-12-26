@@ -140,20 +140,20 @@ Redo att testa det? Börja med att tillämpa dessa tekniker i ett projekt och se
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett bibliotek som låter dig skapa, redigera och konvertera PowerPoint-filer programmatiskt i .NET-applikationer.
+**Vad är Aspose.Slides för .NET?**  
+Ett bibliotek som låter dig skapa, redigera och konvertera PowerPoint-filer programmatiskt i .NET-applikationer.
 
-2. **Hur hanterar jag stora PPTX-filer under konvertering?**
-   - Optimera medieinnehåll och använd effektiva metoder för minneshantering.
+**Hur hanterar jag stora PPTX-filer under konvertering?**  
+Optimera medieinnehåll och använd effektiva metoder för minneshantering.
 
-3. **Kan jag anpassa HTML-utdata ytterligare?**
-   - Ja, med hjälp av anpassade kontroller kan HTML-utdata anpassas i stor utsträckning.
+**Kan jag anpassa HTML-utdata ytterligare?**  
+Ja, med hjälp av anpassade kontroller kan HTML-utdata anpassas i stor utsträckning.
 
-4. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Asposes supportforum](https://forum.aspose.com/c/slides/11) för hjälp från experter i samhället och Aspose-personal.
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Asposes supportforum](https://forum.aspose.com/c/slides/11) för hjälp från experter i samhället och Aspose-personal.
 
-5. **Är det möjligt att automatisera denna konverteringsprocess i batchläge?**
-   - Absolut, du kan skripta konverteringen av flera filer med hjälp av loopar eller schemaläggare.
+**Är det möjligt att automatisera denna konverteringsprocess i batchläge?**  
+Absolut, du kan skripta konverteringen av flera filer med hjälp av loopar eller schemaläggare.
 
 ## Resurser
 

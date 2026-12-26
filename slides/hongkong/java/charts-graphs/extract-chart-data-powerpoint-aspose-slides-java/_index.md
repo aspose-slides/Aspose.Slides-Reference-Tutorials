@@ -179,16 +179,21 @@ try {
 準備好進一步提升你的技能了嗎？今天就嘗試在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **Aspose.Slides Java 用於什麼？**
-   - 它是一個用於以程式設計方式管理 PowerPoint 簡報的強大函式庫。
-2. **我可以一次從多張投影片中擷取圖表資料嗎？**
-   - 是的，循環 `presentation.getSlides()` 集合來存取不同投影片上的圖表。
-3. **如何使用 Aspose.Slides Java 處理大型 PowerPoint 檔案？**
-   - 確保分配足夠的內存，並考慮根據需要將任務分解為更小的部分。
-4. **使用 Aspose.Slides 免費試用版有哪些限制？**
-   - 免費試用可能會對檔案大小或處理的幻燈片數量施加限制。
-5. **如果我遇到 Aspose.Slides Java 問題，如何獲得支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助和社區建議。
+
+**Aspose.Slides Java 用於什麼？**  
+它是一個用於以程式設計方式管理 PowerPoint 簡報的強大函式庫。
+
+**我可以一次從多張投影片中擷取圖表資料嗎？**  
+是的，循環 `presentation.getSlides()` 集合來存取不同投影片上的圖表。
+
+**如何使用 Aspose.Slides Java 處理大型 PowerPoint 檔案？**  
+確保分配足夠的內存，並考慮根據需要將任務分解為更小的部分。
+
+**使用 Aspose.Slides 免費試用版有哪些限制？**  
+免費試用可能會對檔案大小或處理的幻燈片數量施加限制。
+
+**如果我遇到 Aspose.Slides Java 問題，如何獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助和社區建議。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

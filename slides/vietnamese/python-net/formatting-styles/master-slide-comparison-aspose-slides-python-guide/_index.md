@@ -127,20 +127,20 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Slide master là gì?**
-   - Slide chính đóng vai trò là mẫu cho tất cả các slide trong bài thuyết trình, xác định các thành phần chung như phông chữ và nền.
+**Slide master là gì?**  
+Slide chính đóng vai trò là mẫu cho tất cả các slide trong bài thuyết trình, xác định các thành phần chung như phông chữ và nền.
 
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Sử dụng xử lý hàng loạt và đảm bảo bộ nhớ hệ thống đủ để quản lý các tệp lớn một cách hiệu quả.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Sử dụng xử lý hàng loạt và đảm bảo bộ nhớ hệ thống đủ để quản lý các tệp lớn một cách hiệu quả.
 
-3. **Tôi có thể so sánh các slide khác ngoài slide chính không?**
-   - Có, bạn có thể sửa đổi tập lệnh để so sánh các slide thông thường bằng cách truy cập `presentation1.slides` thay vì `masters`.
+**Tôi có thể so sánh các slide khác ngoài slide chính không?**  
+Có, bạn có thể sửa đổi tập lệnh để so sánh các slide thông thường bằng cách truy cập `presentation1.slides` thay vì `masters`.
 
-4. **Tôi phải làm gì nếu hồ sơ giấy phép của tôi không được công nhận?**
-   - Đảm bảo đường dẫn đến tệp giấy phép trong mã là chính xác và được đặt trong thư mục an toàn.
+**Tôi phải làm gì nếu hồ sơ giấy phép của tôi không được công nhận?**  
+Đảm bảo đường dẫn đến tệp giấy phép trong mã là chính xác và được đặt trong thư mục an toàn.
 
-5. **Aspose.Slides có tương thích với tất cả các phiên bản Python không?**
-   - Nó hoạt động tốt nhất với Python 3.6 hoặc mới hơn, nhưng khả năng tương thích có thể khác nhau; hãy luôn kiểm tra tài liệu mới nhất để biết thông tin chi tiết.
+**Aspose.Slides có tương thích với tất cả các phiên bản Python không?**  
+Nó hoạt động tốt nhất với Python 3.6 hoặc mới hơn, nhưng khả năng tương thích có thể khác nhau; hãy luôn kiểm tra tài liệu mới nhất để biết thông tin chi tiết.
 
 ## Tài nguyên
 

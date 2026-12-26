@@ -155,20 +155,20 @@ Ya dominas los conceptos básicos para agregar una imagen de blob a PowerPoint c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una imagen blob?**
-   - Un blob (objeto binario grande) almacena datos como un flujo binario, ideal para manejar imágenes o archivos grandes dentro de aplicaciones.
-   
-2. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar las funcionalidades básicas.
+**¿Qué es una imagen blob?**  
+Un blob (objeto binario grande) almacena datos como un flujo binario, ideal para manejar imágenes o archivos grandes dentro de aplicaciones.
 
-3. **¿Cuáles son los beneficios de usar streams en .NET?**
-   - Los flujos de trabajo proporcionan un manejo eficiente de los datos y reducen el uso de memoria al procesarlos secuencialmente en lugar de cargarlos todos a la vez.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar las funcionalidades básicas.
 
-4. **¿Cómo puedo solucionar el problema si mi imagen no aparece en la presentación?**
-   - Verifique la ruta de su imagen, asegúrese de que el flujo se gestione correctamente y verifique si hay errores durante la `AddImage` proceso.
+**¿Cuáles son los beneficios de usar streams en .NET?**  
+Los flujos de trabajo proporcionan un manejo eficiente de los datos y reducen el uso de memoria al procesarlos secuencialmente en lugar de cargarlos todos a la vez.
 
-5. **¿Existen limitaciones en el tamaño de las imágenes que puedo utilizar?**
-   - Si bien Aspose.Slides maneja archivos grandes de manera eficiente, tenga en cuenta las limitaciones de memoria del sistema y optimice la resolución de la imagen cuando sea necesario.
+**¿Cómo puedo solucionar el problema si mi imagen no aparece en la presentación?**  
+Verifique la ruta de su imagen, asegúrese de que el flujo se gestione correctamente y verifique si hay errores durante la `AddImage` proceso.
+
+**¿Existen limitaciones en el tamaño de las imágenes que puedo utilizar?**  
+Si bien Aspose.Slides maneja archivos grandes de manera eficiente, tenga en cuenta las limitaciones de memoria del sistema y optimice la resolución de la imagen cuando sea necesario.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -165,20 +165,20 @@ Klaar om je presentatie naar een hoger niveau te tillen? Probeer deze overgangen
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides .NET gebruikt?**
-   - Het is een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties in .NET-toepassingen kunnen maken, bewerken en converteren.
+**Waarvoor wordt Aspose.Slides .NET gebruikt?**  
+Het is een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties in .NET-toepassingen kunnen maken, bewerken en converteren.
 
-2. **Hoe kan ik Aspose.Slides .NET installeren?**
-   - U kunt het toevoegen via de .NET CLI of NuGet Package Manager, zoals hierboven weergegeven.
+**Hoe kan ik Aspose.Slides .NET installeren?**  
+U kunt het toevoegen via de .NET CLI of NuGet Package Manager, zoals hierboven weergegeven.
 
-3. **Kan ik overgangen op alle dia's tegelijk toepassen?**
-   - Ja, u kunt alle dia's doorlopen en de gewenste overgangen programmatisch toepassen.
+**Kan ik overgangen op alle dia's tegelijk toepassen?**  
+Ja, u kunt alle dia's doorlopen en de gewenste overgangen programmatisch toepassen.
 
-4. **Wat zijn enkele veelvoorkomende problemen met dia-overgangen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, ontbrekende schrijfrechten of incompatibele overgangstypen voor bepaalde dia's.
+**Wat zijn enkele veelvoorkomende problemen met dia-overgangen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, ontbrekende schrijfrechten of incompatibele overgangstypen voor bepaalde dia's.
 
-5. **Hoe krijg ik een gratis proeflicentie voor Aspose.Slides?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+**Hoe krijg ik een gratis proeflicentie voor Aspose.Slides?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

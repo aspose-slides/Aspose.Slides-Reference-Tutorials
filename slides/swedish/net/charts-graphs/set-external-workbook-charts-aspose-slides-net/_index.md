@@ -121,16 +121,22 @@ Genom att följa den här handledningen har du lärt dig hur du ställer in en e
 - Experimentera med olika diagramtyper och datakonfigurationer.
 Vi uppmuntrar dig att prova att implementera dessa tekniker i dina projekt. För vidare kunskap, fördjupa dig i [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) eller utforska deras forum för stöd från communityt.
 ## FAQ-sektion
-1. **Hur länkar jag en extern arbetsbok som finns på en nätverksenhet?**
-   - Se till att rätt behörigheter och sökvägar är inställda för åtkomst från din applikationsmiljö.
-2. **Kan jag uppdatera diagramdata i realtid?**
-   - Även om Aspose.Slides inte direkt stöder realtidsuppdateringar, kan frekventa uppdateringar simulera denna effekt.
-3. **Finns det en gräns för antalet externa arbetsböcker jag kan länka?**
-   - Det finns ingen inneboende gräns, men prestandan kan variera beroende på systemets kapacitet och arbetsbokens komplexitet.
-4. **Hur felsöker jag om mitt diagram inte visar data korrekt?**
-   - Kontrollera cellreferenserna i din kod för att säkerställa att de är korrekta jämfört med din Excel-fil.
-5. **Vilka format stöds för externa arbetsböcker?**
-   - Aspose.Slides stöder främst `.xlsx` filer, men säkerställ kompatibilitet baserat på dina specifika arbetsboksinställningar.
+
+**Hur länkar jag en extern arbetsbok som finns på en nätverksenhet?**  
+Se till att rätt behörigheter och sökvägar är inställda för åtkomst från din applikationsmiljö.
+
+**Kan jag uppdatera diagramdata i realtid?**  
+Även om Aspose.Slides inte direkt stöder realtidsuppdateringar, kan frekventa uppdateringar simulera denna effekt.
+
+**Finns det en gräns för antalet externa arbetsböcker jag kan länka?**  
+Det finns ingen inneboende gräns, men prestandan kan variera beroende på systemets kapacitet och arbetsbokens komplexitet.
+
+**Hur felsöker jag om mitt diagram inte visar data korrekt?**  
+Kontrollera cellreferenserna i din kod för att säkerställa att de är korrekta jämfört med din Excel-fil.
+
+**Vilka format stöds för externa arbetsböcker?**  
+Aspose.Slides stöder främst `.xlsx` filer, men säkerställ kompatibilitet baserat på dina specifika arbetsboksinställningar.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/net/)

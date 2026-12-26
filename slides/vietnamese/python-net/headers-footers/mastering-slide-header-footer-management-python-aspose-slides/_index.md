@@ -173,5 +173,6 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách Aspose.Slides for P
 Thử nghiệm các tính năng khác của Aspose.Slides để tùy chỉnh thêm bài thuyết trình của bạn. Hãy cân nhắc tích hợp nó vào quy trình làm việc hoặc dự án hiện tại của bạn để quản lý bài thuyết trình tự động và hiệu quả hơn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để thiết lập văn bản chân trang tùy chỉnh?**
-   - Sử dụng `set_footer_and_child_footers_text` phương pháp với văn bản mong muốn của bạn làm tham số.
+
+**Làm thế nào để thiết lập văn bản chân trang tùy chỉnh?**  
+Sử dụng `set_footer_and_child_footers_text` phương pháp với văn bản mong muốn của bạn làm tham số.

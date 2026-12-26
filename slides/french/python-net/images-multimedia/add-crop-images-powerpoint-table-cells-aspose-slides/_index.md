@@ -129,16 +129,21 @@ Vous maîtrisez désormais l'ajout et le recadrage d'images dans les cellules d'
 **Prochaines étapes**Expérimentez différents formats d'image et explorez des fonctionnalités supplémentaires d'Aspose.Slides pour améliorer encore plus vos compétences en matière de présentation.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, commencez avec une licence temporaire ou utilisez la version d'évaluation.
-2. **Comment gérer les différents formats d’image ?**
-   - Aspose.Slides prend en charge différents formats comme JPEG, PNG et GIF. Assurez-vous que vos images sont compatibles en vérifiant leur format avant de les charger.
-3. **Est-il possible d'ajuster la taille du tableau de manière dynamique en fonction du contenu ?**
-   - Oui, définissez par programmation les tailles de cellule en fonction des dimensions de l'image ou d'autres contenus.
-4. **Que faire si je rencontre une erreur avec la licence ?**
-   - Vérifiez le chemin du fichier de licence et assurez-vous que votre abonnement est actif.
-5. **Comment recadrer des images à des dimensions spécifiques ?**
-   - Utiliser `crop_right`, `crop_left`, `crop_top`, et `crop_bottom` propriétés permettant de spécifier les paramètres de recadrage exacts en points.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, commencez avec une licence temporaire ou utilisez la version d'évaluation.
+
+**Comment gérer les différents formats d’image ?**  
+Aspose.Slides prend en charge différents formats comme JPEG, PNG et GIF. Assurez-vous que vos images sont compatibles en vérifiant leur format avant de les charger.
+
+**Est-il possible d'ajuster la taille du tableau de manière dynamique en fonction du contenu ?**  
+Oui, définissez par programmation les tailles de cellule en fonction des dimensions de l'image ou d'autres contenus.
+
+**Que faire si je rencontre une erreur avec la licence ?**  
+Vérifiez le chemin du fichier de licence et assurez-vous que votre abonnement est actif.
+
+**Comment recadrer des images à des dimensions spécifiques ?**  
+Utiliser `crop_right`, `crop_left`, `crop_top`, et `crop_bottom` propriétés permettant de spécifier les paramètres de recadrage exacts en points.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

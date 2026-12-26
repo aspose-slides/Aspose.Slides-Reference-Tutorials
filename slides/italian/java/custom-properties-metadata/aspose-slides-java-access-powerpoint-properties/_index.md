@@ -148,16 +148,20 @@ Pronti a spingervi oltre? Provate a implementare la soluzione nel vostro prossim
 
 ## Sezione FAQ
 
-1. **Posso accedere anche alle proprietà personalizzate?**
-   - SÌ, `IDocumentProperties` supporta anche il recupero e l'impostazione di proprietà personalizzate.
-2. **Cosa succede se il file della mia presentazione è crittografato?**
-   - Sarà necessario fornire una password quando si carica la presentazione utilizzando `Presentation.load(...)` con un sovraccarico che accetta password.
-3. **Sono supportati altri formati di Microsoft Office?**
-   - Aspose.Slides supporta vari formati, tra cui PPT, PPTX e ODP.
-4. **Come gestisco le eccezioni nelle operazioni di Aspose.Slides?**
-   - Utilizzare blocchi try-catch per gestire il potenziale `IOException` o eccezioni Aspose personalizzate.
-5. **Posso utilizzare Aspose.Slides su una piattaforma cloud?**
-   - Sì, considera l'utilizzo [API di Aspose Cloud](https://products.aspose.cloud/slides/family/) per applicazioni basate sul cloud.
+**Posso accedere anche alle proprietà personalizzate?**  
+SÌ, `IDocumentProperties` supporta anche il recupero e l'impostazione di proprietà personalizzate.
+
+**Cosa succede se il file della mia presentazione è crittografato?**  
+Sarà necessario fornire una password quando si carica la presentazione utilizzando `Presentation.load(...)` con un sovraccarico che accetta password.
+
+**Sono supportati altri formati di Microsoft Office?**  
+Aspose.Slides supporta vari formati, tra cui PPT, PPTX e ODP.
+
+**Come gestisco le eccezioni nelle operazioni di Aspose.Slides?**  
+Utilizzare blocchi try-catch per gestire il potenziale `IOException` o eccezioni Aspose personalizzate.
+
+**Posso utilizzare Aspose.Slides su una piattaforma cloud?**  
+Sì, considera l'utilizzo [API di Aspose Cloud](https://products.aspose.cloud/slides/family/) per applicazioni basate sul cloud.
 
 ## Risorse
 

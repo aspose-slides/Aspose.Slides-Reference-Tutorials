@@ -150,16 +150,21 @@ Dengan menguasai fitur-fitur ini, Anda dapat meningkatkan aplikasi Java Anda den
 - Jelajahi produk Aspose lainnya yang melengkapi kebutuhan bisnis Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan penggunaan memori dengan membuang `Presentation` objek dengan segera dan memproses slide secara berkelompok.
-2. **Bisakah saya menggunakan Aspose.Slides dengan aplikasi web Java?**
-   - Ya, sepenuhnya kompatibel dengan lingkungan web. Pastikan server Anda memiliki sumber daya yang cukup untuk menangani berkas presentasi.
-3. **Apa batasan versi uji coba gratis?**
-   - Uji coba gratis biasanya mencakup tanda air dan sejumlah operasi terbatas per dokumen.
-4. **Bagaimana cara memperbarui gambar mini secara efisien?**
-   - Menggunakan `setRefreshThumbnail(true)` hanya jika diperlukan, karena menyegarkan gambar mini dapat menghabiskan banyak sumber daya.
-5. **Apakah ada metode alternatif untuk menghapus slide selain menghapus bentuk?**
-   - Meskipun menghapus bentuk itu mudah, Anda juga dapat mengganti atau memodifikasi elemen individual secara terprogram untuk kontrol yang lebih terperinci.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan penggunaan memori dengan membuang `Presentation` objek dengan segera dan memproses slide secara berkelompok.
+
+**Bisakah saya menggunakan Aspose.Slides dengan aplikasi web Java?**  
+Ya, sepenuhnya kompatibel dengan lingkungan web. Pastikan server Anda memiliki sumber daya yang cukup untuk menangani berkas presentasi.
+
+**Apa batasan versi uji coba gratis?**  
+Uji coba gratis biasanya mencakup tanda air dan sejumlah operasi terbatas per dokumen.
+
+**Bagaimana cara memperbarui gambar mini secara efisien?**  
+Menggunakan `setRefreshThumbnail(true)` hanya jika diperlukan, karena menyegarkan gambar mini dapat menghabiskan banyak sumber daya.
+
+**Apakah ada metode alternatif untuk menghapus slide selain menghapus bentuk?**  
+Meskipun menghapus bentuk itu mudah, Anda juga dapat mengganti atau memodifikasi elemen individual secara terprogram untuk kontrol yang lebih terperinci.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

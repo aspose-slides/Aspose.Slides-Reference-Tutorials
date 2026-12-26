@@ -140,16 +140,20 @@ Zu den nächsten Schritten gehört das Erkunden weiterer Diagrammanpassungen, et
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides in einem .NET Core-Projekt?**
-   - Verwenden Sie die `dotnet add package` Befehl wie zuvor gezeigt, um es nahtlos zu integrieren.
-2. **Kann ich die Farben mehrerer Datenpunkte gleichzeitig ändern?**
-   - Ja, durchlaufen Sie Ihre Datenpunkte und wenden Sie innerhalb dieser Schleife Änderungen an.
-3. **Gibt es eine Begrenzung für die Anzahl der Diagramme, die ich in einer Präsentation ändern kann?**
-   - Es gibt keine inhärente Begrenzung, aber die Leistung kann bei sehr großen Präsentationen variieren.
-4. **Wie kann ich Änderungen rückgängig machen, wenn die Farbe nicht richtig aussieht?**
-   - Laden Sie einfach Ihre Originaldatei neu und wenden Sie die erforderlichen Änderungen erneut an.
-5. **Welche weiteren Funktionen bietet Aspose.Slides?**
-   - Es unterstützt eine breite Palette von Funktionen, darunter Folienbearbeitung, Textformatierung und Medienverwaltung.
+**Wie installiere ich Aspose.Slides in einem .NET Core-Projekt?**  
+Verwenden Sie die `dotnet add package` Befehl wie zuvor gezeigt, um es nahtlos zu integrieren.
+
+**Kann ich die Farben mehrerer Datenpunkte gleichzeitig ändern?**  
+Ja, durchlaufen Sie Ihre Datenpunkte und wenden Sie innerhalb dieser Schleife Änderungen an.
+
+**Gibt es eine Begrenzung für die Anzahl der Diagramme, die ich in einer Präsentation ändern kann?**  
+Es gibt keine inhärente Begrenzung, aber die Leistung kann bei sehr großen Präsentationen variieren.
+
+**Wie kann ich Änderungen rückgängig machen, wenn die Farbe nicht richtig aussieht?**  
+Laden Sie einfach Ihre Originaldatei neu und wenden Sie die erforderlichen Änderungen erneut an.
+
+**Welche weiteren Funktionen bietet Aspose.Slides?**  
+Es unterstützt eine breite Palette von Funktionen, darunter Folienbearbeitung, Textformatierung und Medienverwaltung.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

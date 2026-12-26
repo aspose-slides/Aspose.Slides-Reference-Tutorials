@@ -177,16 +177,20 @@ Készen állsz a továbblépésre? Próbáld ki ezeket a technikákat a követke
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint prezentációk programozott kezelését és létrehozását Python használatával.
-2. **Hozzáadhatok VBA makrókat licenc nélkül?**
-   - Igen, de az ingyenes próbaverziónak vannak funkciókorlátai.
-3. **Hogyan oldjam meg a problémát, ha a makróm nem működik?**
-   - Ellenőrizd a VBA-kódod szintaktikai hibáit, és győződj meg róla, hogy minden könyvtári elérési út helyes.
-4. **Milyen más programozási nyelvek használhatják az Aspose.Slides-t?**
-   - Az Aspose.Slides .NET, Java és C++ nyelveken is elérhető.
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és kódmintákért.
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint prezentációk programozott kezelését és létrehozását Python használatával.
+
+**Hozzáadhatok VBA makrókat licenc nélkül?**  
+Igen, de az ingyenes próbaverziónak vannak funkciókorlátai.
+
+**Hogyan oldjam meg a problémát, ha a makróm nem működik?**  
+Ellenőrizd a VBA-kódod szintaktikai hibáit, és győződj meg róla, hogy minden könyvtári elérési út helyes.
+
+**Milyen más programozási nyelvek használhatják az Aspose.Slides-t?**  
+Az Aspose.Slides .NET, Java és C++ nyelveken is elérhető.
+
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

@@ -185,20 +185,21 @@ Với Aspose.Slides for Python, việc tùy chỉnh chú giải biểu đồ và
 Để khám phá sâu hơn, hãy tìm hiểu các tính năng nâng cao hơn của Aspose.Slides hoặc thử nghiệm các loại biểu đồ khác để mở rộng kỹ năng thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides trên nhiều hệ điều hành không?**
-   - Có! Nó tương thích với Windows, macOS và Linux.
-   
-2. **Nếu kích thước phông chữ không thay đổi như mong đợi thì sao?**
-   - Đảm bảo bạn đang sửa đổi đúng đối tượng chú giải và bản trình bày của bạn đã được lưu.
 
-3. **Làm thế nào để tôi có thể tự động cập nhật biểu đồ từ nguồn dữ liệu?**
-   - Hãy cân nhắc tích hợp Aspose.Slides với các thư viện Python như pandas để xử lý dữ liệu.
+**Tôi có thể sử dụng Aspose.Slides trên nhiều hệ điều hành không?**  
+Có! Nó tương thích với Windows, macOS và Linux.
 
-4. **Có hỗ trợ cho các loại biểu đồ khác ngoài biểu đồ cột cụm không?**
-   - Chắc chắn rồi! Khám phá khác nhau `ChartType` các tùy chọn trong tài liệu Aspose.
+**Nếu kích thước phông chữ không thay đổi như mong đợi thì sao?**  
+Đảm bảo bạn đang sửa đổi đúng đối tượng chú giải và bản trình bày của bạn đã được lưu.
 
-5. **Tôi phải làm gì nếu giấy phép của tôi không được áp dụng đúng cách?**
-   - Xác minh rằng tệp giấy phép của bạn được tham chiếu đúng trong tập lệnh và kiểm tra mọi thông báo lỗi để tìm manh mối.
+**Làm thế nào để tôi có thể tự động cập nhật biểu đồ từ nguồn dữ liệu?**  
+Hãy cân nhắc tích hợp Aspose.Slides với các thư viện Python như pandas để xử lý dữ liệu.
+
+**Có hỗ trợ cho các loại biểu đồ khác ngoài biểu đồ cột cụm không?**  
+Chắc chắn rồi! Khám phá khác nhau `ChartType` các tùy chọn trong tài liệu Aspose.
+
+**Tôi phải làm gì nếu giấy phép của tôi không được áp dụng đúng cách?**  
+Xác minh rằng tệp giấy phép của bạn được tham chiếu đúng trong tập lệnh và kiểm tra mọi thông báo lỗi để tìm manh mối.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

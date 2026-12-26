@@ -133,20 +133,20 @@ A következő lépések magukban foglalhatják az Aspose.Slides egyéb funkciói
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Hatékony könyvtár PowerPoint fájlok kezeléséhez .NET alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Hatékony könyvtár PowerPoint fájlok kezeléséhez .NET alkalmazásokban.
 
-2. **Konvertálhatok jegyzetek nélküli diákat PDF-be az Aspose.Slides segítségével?**
-   - Igen, bármelyik diavetítést PDF formátumban mentheti hasonló konfigurációs beállításokkal.
+**Konvertálhatok jegyzetek nélküli diákat PDF-be az Aspose.Slides segítségével?**  
+Igen, bármelyik diavetítést PDF formátumban mentheti hasonló konfigurációs beállításokkal.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Fontolja meg a diák kötegelt feldolgozását és az erőforrás-felhasználás optimalizálását.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a diák kötegelt feldolgozását és az erőforrás-felhasználás optimalizálását.
 
-4. **Van mód a jegyzetek eltérő elhelyezésére a PDF kimenetben?**
-   - Használat `NotesCommentsLayoutingOptions` a hangjegyek pozícióinak testreszabásához, például `Top`, `BottomTrimmed`.
+**Van mód a jegyzetek eltérő elhelyezésére a PDF kimenetben?**  
+Használat `NotesCommentsLayoutingOptions` a hangjegyek pozícióinak testreszabásához, például `Top`, `BottomTrimmed`.
 
-5. **Mi van, ha hibát tapasztalok a konvertálás során?**
-   - Győződjön meg arról, hogy minden elérési út helyes, és a licence megfelelően van beállítva.
+**Mi van, ha hibát tapasztalok a konvertálás során?**  
+Győződjön meg arról, hogy minden elérési út helyes, és a licence megfelelően van beállítva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

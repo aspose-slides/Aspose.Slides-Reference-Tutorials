@@ -185,20 +185,20 @@ In this tutorial, we've explored how to create and configure slides using Aspose
 
 ## FAQ Section
 
-1. **Can I use Aspose.Slides without a license?**
-   - Yes, but with some limitations during evaluation mode.
-   
-2. **How do I handle large presentations efficiently?**
-   - Consider optimizing memory usage and utilizing batch processing techniques.
-   
-3. **Is it possible to export slides to other formats?**
-   - Absolutely! Aspose.Slides supports multiple export formats including PDF and images.
-   
-4. **Can I customize bullet characters in my text?**
-   - Yes, you can set custom bullet symbols using the `Bullet.Char` property.
-   
-5. **What are common issues when starting with Aspose.Slides?**
-   - Ensure all dependencies are correctly installed and licenses are properly configured.
+**Can I use Aspose.Slides without a license?**  
+Yes, but with some limitations during evaluation mode.
+
+**How do I handle large presentations efficiently?**  
+Consider optimizing memory usage and utilizing batch processing techniques.
+
+**Is it possible to export slides to other formats?**  
+Absolutely! Aspose.Slides supports multiple export formats including PDF and images.
+
+**Can I customize bullet characters in my text?**  
+Yes, you can set custom bullet symbols using the `Bullet.Char` property.
+
+**What are common issues when starting with Aspose.Slides?**  
+Ensure all dependencies are correctly installed and licenses are properly configured.
 
 ## Resources
 

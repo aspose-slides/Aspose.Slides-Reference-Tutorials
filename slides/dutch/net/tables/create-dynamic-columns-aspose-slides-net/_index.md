@@ -138,20 +138,20 @@ Je hebt geleerd hoe je dynamisch kolommen kunt toevoegen en configureren in Powe
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik NuGet of de Package Manager zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik NuGet of de Package Manager zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik meer dan drie kolommen tekst toevoegen?**
-   - Ja, aanpassen `format.ColumnCount` naar het gewenste aantal kolommen.
+**Kan ik meer dan drie kolommen tekst toevoegen?**  
+Ja, aanpassen `format.ColumnCount` naar het gewenste aantal kolommen.
 
-3. **Wat als mijn tekst buiten de kolom valt?**
-   - Overweeg om de tekstgrootte of de afmetingen van de container aan te passen.
+**Wat als mijn tekst buiten de kolom valt?**  
+Overweeg om de tekstgrootte of de afmetingen van de container aan te passen.
 
-4. **Is het mogelijk om de kolomafstand dynamisch te wijzigen?**
-   - Absoluut, aanpassen `format.ColumnSpacing` indien nodig voor verschillende lay-outs.
+**Is het mogelijk om de kolomafstand dynamisch te wijzigen?**  
+Absoluut, aanpassen `format.ColumnSpacing` indien nodig voor verschillende lay-outs.
 
-5. **Kan Aspose.Slides gebruikt worden in commerciële projecten?**
-   - Ja, nadat u een geldige licentie van Aspose hebt aangeschaft.
+**Kan Aspose.Slides gebruikt worden in commerciële projecten?**  
+Ja, nadat u een geldige licentie van Aspose hebt aangeschaft.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

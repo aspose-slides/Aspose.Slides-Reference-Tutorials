@@ -143,16 +143,20 @@ Aspose.Slides'ı nasıl kuracağınızı, PowerPoint slaytlarından sahte ve ger
 
 ## SSS Bölümü
 
-1. **Tüm slaytlardan aynı anda köprü metinlerini çıkarabilir miyim?**
-   - Evet, her slaytta dolaşın ve aynı çıkarma mantığını uygulayın.
-2. **Çıkarılan bağlantıları değiştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Slides yöntemlerini kullanarak ihtiyaç duyduğunuzda köprü metinlerini değiştirebilir veya güncelleyebilirsiniz.
-3. **Kırık bağlantıları nasıl halledebilirim?**
-   - Bozuk URL'leri belirlemek ve düzeltmek için ayıklamadan sonra doğrulama kontrollerini kullanın.
-4. **Bu yöntem toplu işlemlerde kullanılabilir mi?**
-   - Evet, otomatik toplu işleme için mantığı komut dosyalarına entegre edin.
-5. **Bağlantıları çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında yanlış şekil dizinleri ve erişilemeyen dosyalar yer alır; yolların ve dizinlerin doğrulandığından emin olun.
+**Tüm slaytlardan aynı anda köprü metinlerini çıkarabilir miyim?**  
+Evet, her slaytta dolaşın ve aynı çıkarma mantığını uygulayın.
+
+**Çıkarılan bağlantıları değiştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Slides yöntemlerini kullanarak ihtiyaç duyduğunuzda köprü metinlerini değiştirebilir veya güncelleyebilirsiniz.
+
+**Kırık bağlantıları nasıl halledebilirim?**  
+Bozuk URL'leri belirlemek ve düzeltmek için ayıklamadan sonra doğrulama kontrollerini kullanın.
+
+**Bu yöntem toplu işlemlerde kullanılabilir mi?**  
+Evet, otomatik toplu işleme için mantığı komut dosyalarına entegre edin.
+
+**Bağlantıları çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında yanlış şekil dizinleri ve erişilemeyen dosyalar yer alır; yolların ve dizinlerin doğrulandığından emin olun.
 
 ## Kaynaklar
 

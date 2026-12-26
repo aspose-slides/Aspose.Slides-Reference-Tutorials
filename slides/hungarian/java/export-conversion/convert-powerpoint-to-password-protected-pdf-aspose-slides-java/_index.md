@@ -100,16 +100,21 @@ Megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat jelszóval véde
 Fedezze fel az Aspose.Slides további Java-funkcióit, például a diamanipulációt és a speciális konverziókat. Kísérletezzen az igényeinek leginkább megfelelő konfigurációkkal.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a licencérvényesítési hibákat az Aspose.Slides-ban?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve a `License.setLicense()` az alkalmazás indításakor.
-2. **Konvertálhatok több PPTX fájlt egyszerre PDF-be?**
-   - Igen, minden iterációban végigmegy egy PPTX fájlokból álló könyvtáron, ezt a konverziós logikát alkalmazva.
-3. **Milyen gyakori problémák merülnek fel PDF-ek Aspose.Slides segítségével történő mentésekor?**
-   - problémák közé tartoznak a helytelen fájlelérési utak vagy a nem felügyelt erőforrásokból származó memóriaszivárgások. Mindig ellenőrizze az elérési utakat, és használja `presentation.dispose()` megfelelően.
-4. **Lehetséges különböző jelszavakat beállítani a PDF egyes részeihez?**
-   - Az Aspose.Slides nem támogatja közvetlenül a szakaszspecifikus jelszavakat, de szükség esetén a prezentációkat különálló fájlokra oszthatja, eltérő jelszavakkal.
-5. **Hogyan tudom beállítani a kimeneti PDF minőségét vagy tömörítését?**
-   - Használat `pdfOptions.setJpegQuality()` a PDF-ben található képminőség szabályozására és a további lehetőségek felfedezésére `PdfOptions` további beállításokért.
+
+**Hogyan kezeljem a licencérvényesítési hibákat az Aspose.Slides-ban?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve a `License.setLicense()` az alkalmazás indításakor.
+
+**Konvertálhatok több PPTX fájlt egyszerre PDF-be?**  
+Igen, minden iterációban végigmegy egy PPTX fájlokból álló könyvtáron, ezt a konverziós logikát alkalmazva.
+
+**Milyen gyakori problémák merülnek fel PDF-ek Aspose.Slides segítségével történő mentésekor?**  
+problémák közé tartoznak a helytelen fájlelérési utak vagy a nem felügyelt erőforrásokból származó memóriaszivárgások. Mindig ellenőrizze az elérési utakat, és használja `presentation.dispose()` megfelelően.
+
+**Lehetséges különböző jelszavakat beállítani a PDF egyes részeihez?**  
+Az Aspose.Slides nem támogatja közvetlenül a szakaszspecifikus jelszavakat, de szükség esetén a prezentációkat különálló fájlokra oszthatja, eltérő jelszavakkal.
+
+**Hogyan tudom beállítani a kimeneti PDF minőségét vagy tömörítését?**  
+Használat `pdfOptions.setJpegQuality()` a PDF-ben található képminőség szabályozására és a további lehetőségek felfedezésére `PdfOptions` további beállításokért.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

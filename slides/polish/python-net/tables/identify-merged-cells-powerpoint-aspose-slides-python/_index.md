@@ -117,20 +117,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć rozwiązanie
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
 
-2. **Czym jest scalona komórka?**
-   - Scalona komórka łączy wiele komórek w jedną większą komórkę w tabeli.
+**Czym jest scalona komórka?**  
+Scalona komórka łączy wiele komórek w jedną większą komórkę w tabeli.
 
-3. **Czy mogę używać tej funkcji w innych językach programowania?**
-   - Aspose.Slides obsługuje również .NET, Java i inne; szczegóły można znaleźć w dokumentacji.
+**Czy mogę używać tej funkcji w innych językach programowania?**  
+Aspose.Slides obsługuje również .NET, Java i inne; szczegóły można znaleźć w dokumentacji.
 
-4. **Jak rozwiązywać problemy z instalacją?**
-   - Upewnij się, że Python jest zainstalowany prawidłowo i że masz aktywne połączenie z Internetem podczas instalacji pip.
+**Jak rozwiązywać problemy z instalacją?**  
+Upewnij się, że Python jest zainstalowany prawidłowo i że masz aktywne połączenie z Internetem podczas instalacji pip.
 
-5. **Gdzie mogę znaleźć dalszą pomoc, jeśli będzie mi potrzebna?**
-   - Odwiedzać [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
+**Gdzie mogę znaleźć dalszą pomoc, jeśli będzie mi potrzebna?**  
+Odwiedzać [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
 
 ## Zasoby
 - **Dokumentacja:** https://reference.aspose.com/slides/python-net/

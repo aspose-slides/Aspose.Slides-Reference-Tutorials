@@ -162,20 +162,20 @@ Sentiti libero di applicare questa soluzione ai tuoi progetti e scopri come migl
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Slides?**  
-   Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul sito web di Aspose.
+**Come posso ottenere una licenza temporanea per Aspose.Slides?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul sito web di Aspose.
 
-2. **Posso clonare le diapositive senza copiare la diapositiva master?**  
-   Sì, usa `slds.AddClone(SourceSlide)` per clonare solo il contenuto della diapositiva.
+**Posso clonare le diapositive senza copiare la diapositiva master?**  
+Sì, usa `slds.AddClone(SourceSlide)` per clonare solo il contenuto della diapositiva.
 
-3. **Quali sono alcune limitazioni della clonazione di diapositive con master?**  
-   Assicurarsi che i layout personalizzati o gli elementi univoci delle diapositive master siano supportati sia nelle presentazioni di origine che in quelle di destinazione.
+**Quali sono alcune limitazioni della clonazione di diapositive con master?**  
+Assicurarsi che i layout personalizzati o gli elementi univoci delle diapositive master siano supportati sia nelle presentazioni di origine che in quelle di destinazione.
 
-4. **Come gestisco gli errori durante la clonazione?**  
-   Implementare blocchi try-catch per gestire le eccezioni, in particolare per operazioni di I/O e problemi di licenza.
+**Come gestisco gli errori durante la clonazione?**  
+Implementare blocchi try-catch per gestire le eccezioni, in particolare per operazioni di I/O e problemi di licenza.
 
-5. **Posso clonare più diapositive contemporaneamente?**  
-   Eseguire l'iterazione sulle diapositive desiderate utilizzando un ciclo e applicare `AddClone()` all'interno di ogni iterazione.
+**Posso clonare più diapositive contemporaneamente?**  
+Eseguire l'iterazione sulle diapositive desiderate utilizzando un ciclo e applicare `AddClone()` all'interno di ogni iterazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

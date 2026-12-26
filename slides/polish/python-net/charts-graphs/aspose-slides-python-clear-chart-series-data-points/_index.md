@@ -147,16 +147,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjonalnościami Aspose.Slides, takimi 
 Gotowy na kolejny krok? Wdróż to rozwiązanie i zacznij optymalizować swoje prezentacje już dziś!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele serii wykresów?**
-   - Powtórz każdy `chart.chart_data.series` element w razie potrzeby.
-2. **Czy mogę selektywnie usuwać punkty danych w oparciu o kryteria?**
-   - Tak, zaimplementuj logikę warunkową w pętli iteracji.
-3. **Co zrobić, jeśli otrzymam błąd ścieżki pliku?**
-   - Sprawdź dokładnie ścieżki katalogów i uprawnienia do odczytu/zapisu plików.
-4. **Czy można cofnąć zmiany po wyczyszczeniu punktów danych?**
-   - Przed wprowadzeniem zmian należy wykonać kopię zapasową oryginalnej prezentacji.
-5. **Jak mogę zintegrować Aspose.Slides z innymi bibliotekami Pythona?**
-   - Wykorzystaj funkcje interoperacyjności, aby połączyć funkcjonalności, takie jak korzystanie z `pandas` do manipulowania danymi wraz z Aspose.Slides.
+
+**Jak obsługiwać wiele serii wykresów?**  
+Powtórz każdy `chart.chart_data.series` element w razie potrzeby.
+
+**Czy mogę selektywnie usuwać punkty danych w oparciu o kryteria?**  
+Tak, zaimplementuj logikę warunkową w pętli iteracji.
+
+**Co zrobić, jeśli otrzymam błąd ścieżki pliku?**  
+Sprawdź dokładnie ścieżki katalogów i uprawnienia do odczytu/zapisu plików.
+
+**Czy można cofnąć zmiany po wyczyszczeniu punktów danych?**  
+Przed wprowadzeniem zmian należy wykonać kopię zapasową oryginalnej prezentacji.
+
+**Jak mogę zintegrować Aspose.Slides z innymi bibliotekami Pythona?**  
+Wykorzystaj funkcje interoperacyjności, aby połączyć funkcjonalności, takie jak korzystanie z `pandas` do manipulowania danymi wraz z Aspose.Slides.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

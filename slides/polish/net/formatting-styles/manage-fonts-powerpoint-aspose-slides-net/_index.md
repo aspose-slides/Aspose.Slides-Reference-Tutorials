@@ -132,16 +132,20 @@ Gotowy na kolejny krok? Wdróż te techniki w swoich projektach i poznaj dalsze 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides w systemie Linux?**
-   - Użyj interfejsu wiersza poleceń .NET CLI z `dotnet add package Aspose.Slides` lub preferowanego menedżera pakietów.
-2. **Czy mogę zarządzać czcionkami w plikach PDF za pomocą Aspose.Slides?**
-   - Tak, Aspose oferuje również dedykowaną bibliotekę do zarządzania czcionkami PDF.
-3. **Co zrobić, jeśli czcionka nie znajduje się na liście pobranych czcionek?**
-   - Sprawdź, czy wszystkie slajdy są załadowane i czy nie ma w nich osadzonych obrazów lub grafik, które mogą używać innych czcionek.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Analizuj każdy slajd osobno i pozbywaj się obiektów, gdy nie są już potrzebne.
-5. **Czy istnieje sposób na zautomatyzowanie aktualizacji czcionek w wielu plikach?**
-   - Użyj skryptów przetwarzania wsadowego, aby spójnie stosować zmiany w całej bibliotece prezentacji.
+**Jak zainstalować Aspose.Slides w systemie Linux?**  
+Użyj interfejsu wiersza poleceń .NET CLI z `dotnet add package Aspose.Slides` lub preferowanego menedżera pakietów.
+
+**Czy mogę zarządzać czcionkami w plikach PDF za pomocą Aspose.Slides?**  
+Tak, Aspose oferuje również dedykowaną bibliotekę do zarządzania czcionkami PDF.
+
+**Co zrobić, jeśli czcionka nie znajduje się na liście pobranych czcionek?**  
+Sprawdź, czy wszystkie slajdy są załadowane i czy nie ma w nich osadzonych obrazów lub grafik, które mogą używać innych czcionek.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Analizuj każdy slajd osobno i pozbywaj się obiektów, gdy nie są już potrzebne.
+
+**Czy istnieje sposób na zautomatyzowanie aktualizacji czcionek w wielu plikach?**  
+Użyj skryptów przetwarzania wsadowego, aby spójnie stosować zmiany w całej bibliotece prezentacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

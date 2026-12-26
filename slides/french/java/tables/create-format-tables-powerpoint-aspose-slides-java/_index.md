@@ -162,16 +162,21 @@ Envisagez d’explorer des fonctionnalités supplémentaires d’Aspose.Slides, 
 Nous vous encourageons à expérimenter ces fonctionnalités et à les intégrer dans vos projets !
 
 ## Section FAQ
-1. **Comment définir des couleurs de bordure différentes pour chaque cellule ?**
-   - Modifier le `setCellBorder` méthode pour appliquer des couleurs uniques par cellule.
-2. **Puis-je fusionner des cellules non adjacentes ?**
-   - Actuellement, Aspose.Slides prend en charge uniquement la fusion de cellules adjacentes.
-3. **Est-il possible d'ajouter plus d'un tableau sur une diapositive ?**
-   - Oui, répétez simplement le processus d’ajout de tables en utilisant `addTable`.
-4. **Que faire si ma présentation comporte plusieurs diapositives ?**
-   - Accéder à n'importe quelle diapositive par son index en utilisant `get_Item(index)`.
-5. **Comment gérer les exceptions lors de l’enregistrement des présentations ?**
-   - Implémentez des blocs try-catch autour de votre logique de sauvegarde pour gérer les erreurs potentielles avec élégance.
+
+**Comment définir des couleurs de bordure différentes pour chaque cellule ?**  
+Modifier le `setCellBorder` méthode pour appliquer des couleurs uniques par cellule.
+
+**Puis-je fusionner des cellules non adjacentes ?**  
+Actuellement, Aspose.Slides prend en charge uniquement la fusion de cellules adjacentes.
+
+**Est-il possible d'ajouter plus d'un tableau sur une diapositive ?**  
+Oui, répétez simplement le processus d’ajout de tables en utilisant `addTable`.
+
+**Que faire si ma présentation comporte plusieurs diapositives ?**  
+Accéder à n'importe quelle diapositive par son index en utilisant `get_Item(index)`.
+
+**Comment gérer les exceptions lors de l’enregistrement des présentations ?**  
+Implémentez des blocs try-catch autour de votre logique de sauvegarde pour gérer les erreurs potentielles avec élégance.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

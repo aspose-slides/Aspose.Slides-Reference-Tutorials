@@ -180,20 +180,20 @@ den här handledningen har vi utforskat hur man skapar och konfigurerar bilder m
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med vissa begränsningar under utvärderingsläget.
-   
-2. **Hur hanterar jag stora presentationer effektivt?**
-   - Överväg att optimera minnesanvändningen och använda batchbehandlingstekniker.
-   
-3. **Är det möjligt att exportera bilder till andra format?**
-   - Absolut! Aspose.Slides stöder flera exportformat, inklusive PDF och bilder.
-   
-4. **Kan jag anpassa punkttecken i min text?**
-   - Ja, du kan ställa in anpassade punktsymboler med hjälp av `Bullet.Char` egendom.
-   
-5. **Vilka är vanliga problem när man börjar med Aspose.Slides?**
-   - Se till att alla beroenden är korrekt installerade och att licenser är korrekt konfigurerade.
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med vissa begränsningar under utvärderingsläget.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Överväg att optimera minnesanvändningen och använda batchbehandlingstekniker.
+
+**Är det möjligt att exportera bilder till andra format?**  
+Absolut! Aspose.Slides stöder flera exportformat, inklusive PDF och bilder.
+
+**Kan jag anpassa punkttecken i min text?**  
+Ja, du kan ställa in anpassade punktsymboler med hjälp av `Bullet.Char` egendom.
+
+**Vilka är vanliga problem när man börjar med Aspose.Slides?**  
+Se till att alla beroenden är korrekt installerade och att licenser är korrekt konfigurerade.
 
 ## Resurser
 

@@ -118,16 +118,21 @@ Ez az oktatóanyag a PowerPoint diaméreteinek beállítását ismertette az Asp
 **Következő lépések**Kísérletezz különböző diaméretekkel a projektjeidben, és integráld ezt a funkciót nagyobb automatizálási munkafolyamatokba.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides`.
-2. **Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**
-   - Vásárolhat teljes licencet, vagy ideiglenes licencet is beszerezhet kiértékelési célokra.
-3. **Beállíthatok A4-től eltérő diaméretet az Aspose.Slides segítségével?**
-   - Igen, megadhat egyéni méreteket a következő használatával: `set_size(width, height)` módszer.
-4. **Mi van, ha a tartalom nem fér el a dia átméretezése után?**
-   - Használat `slides.SlideSizeScaleType.ENSURE_FIT` a tartalom torzításmentes beállításához.
-5. **Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**
-   - Igen, a PowerPoint formátumok széles skáláját támogatja, beleértve a PPT-t és a PPTX-et.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**  
+Vásárolhat teljes licencet, vagy ideiglenes licencet is beszerezhet kiértékelési célokra.
+
+**Beállíthatok A4-től eltérő diaméretet az Aspose.Slides segítségével?**  
+Igen, megadhat egyéni méreteket a következő használatával: `set_size(width, height)` módszer.
+
+**Mi van, ha a tartalom nem fér el a dia átméretezése után?**  
+Használat `slides.SlideSizeScaleType.ENSURE_FIT` a tartalom torzításmentes beállításához.
+
+**Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**  
+Igen, a PowerPoint formátumok széles skáláját támogatja, beleértve a PPT-t és a PPTX-et.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

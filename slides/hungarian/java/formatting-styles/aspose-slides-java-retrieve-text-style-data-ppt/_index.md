@@ -159,20 +159,20 @@ Javasoljuk, hogy kísérletezzen ezekkel a technikákkal, és fedezze fel az Asp
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár, amely átfogó PowerPoint-bemutatók kezelését teszi lehetővé Java használatával.
-   
-2. **Hogyan telepíthetem az Aspose.Slides-t a projektemhez?**
-   - Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül az Aspose weboldaláról.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár, amely átfogó PowerPoint-bemutatók kezelését teszi lehetővé Java használatával.
 
-3. **Mit tehetek a hatékony szövegstílus-adatokkal?**
-   - Testreszabhatja és formázhatja prezentációs diáit programozottan az igényeinek megfelelően.
+**Hogyan telepíthetem az Aspose.Slides-t a projektemhez?**  
+Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül az Aspose weboldaláról.
 
-4. **Vannak-e költségei az Aspose.Slides használatának?**
-   - Ingyenes próbaverzió érhető el; a folyamatos használathoz érdemes megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
+**Mit tehetek a hatékony szövegstílus-adatokkal?**  
+Testreszabhatja és formázhatja prezentációs diáit programozottan az igényeinek megfelelően.
 
-5. **Hogyan optimalizálhatom a teljesítményt prezentációk szerkesztése közben?**
-   - A prezentációs objektumokat haladéktalanul selejtezze, és hatékonyan kezelje a memóriahasználatot.
+**Vannak-e költségei az Aspose.Slides használatának?**  
+Ingyenes próbaverzió érhető el; a folyamatos használathoz érdemes megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
+
+**Hogyan optimalizálhatom a teljesítményt prezentációk szerkesztése közben?**  
+A prezentációs objektumokat haladéktalanul selejtezze, és hatékonyan kezelje a memóriahasználatot.
 
 ## Erőforrás
 

@@ -185,20 +185,20 @@ Fedezze fel a további funkciókat a [Aspose.Slides dokumentáció](https://refe
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**
-   - Adja hozzá a függőséget a `pom.xml` fájlt, ahogy az a fenti beállítási részben látható.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**  
+Adja hozzá a függőséget a `pom.xml` fájlt, ahogy az a fenti beállítási részben látható.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a speciális funkciókhoz.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a speciális funkciókhoz.
 
-4. **Mi a célja a 3D effekteknek a prezentációkban?**
-   - Mélységet és vizuális érdekességet adhatsz a diákhoz, így azok lebilincselőbbek lesznek.
+**Mi a célja a 3D effekteknek a prezentációkban?**  
+Mélységet és vizuális érdekességet adhatsz a diákhoz, így azok lebilincselőbbek lesznek.
 
-5. **Hogyan menthetem el a prezentációmat képként?**
-   - Használd a `save` metódust egy kívánt formátumú dia objektumon.
+**Hogyan menthetem el a prezentációmat képként?**  
+Használd a `save` metódust egy kívánt formátumú dia objektumon.
 
 ## Kulcsszóajánlások
 - "Aspose.Slides Java-hoz"

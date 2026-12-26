@@ -116,16 +116,21 @@ Az Aspose.Slides Pythonhoz készült alakzatbeállítási módosításainak elsa
 Fedezz fel többet kísérletezve különböző formákkal és beállításokkal, vagy integráld ezt a funkciót nagyobb projektekbe. Kezdd el a megvalósítást még ma!
 
 ## GYIK szekció
-1. **Módosíthatok más alakzati tulajdonságokat is a beállításokon kívül?**
-   - Igen, az Aspose.Slides lehetővé teszi a különféle alakzatattribútumok, például a kitöltőszín, a vonalstílus és a szövegtartalom manipulálását.
-2. **Hogyan kezelhetem a hibákat az alakzat módosítása során?**
-   - Implementáljon try-except blokkokat a kivételek észleléséhez és a hibaüzenetek naplózásához a hibaelhárítás érdekében.
-3. **Vissza lehet vonni az alakzatokon végrehajtott módosításokat?**
-   - Igen, a módosítások előtti eredeti értékek tárolásával szükség esetén visszaállíthatja azokat.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-   - Tipikus problémák lehetnek a fájlútvonal-hibák vagy a helytelen alakindexek; győződjön meg arról, hogy az elérési utak és az indexhivatkozások pontosak.
-5. **Hogyan integrálhatom ezt a funkciót egy webes alkalmazásba?**
-   - Használj olyan keretrendszereket, mint a Flask vagy a Django, olyan végpontok létrehozásához, amelyek az Aspose.Slides segítségével dolgozzák fel a PowerPoint fájlokat.
+
+**Módosíthatok más alakzati tulajdonságokat is a beállításokon kívül?**  
+Igen, az Aspose.Slides lehetővé teszi a különféle alakzatattribútumok, például a kitöltőszín, a vonalstílus és a szövegtartalom manipulálását.
+
+**Hogyan kezelhetem a hibákat az alakzat módosítása során?**  
+Implementáljon try-except blokkokat a kivételek észleléséhez és a hibaüzenetek naplózásához a hibaelhárítás érdekében.
+
+**Vissza lehet vonni az alakzatokon végrehajtott módosításokat?**  
+Igen, a módosítások előtti eredeti értékek tárolásával szükség esetén visszaállíthatja azokat.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+Tipikus problémák lehetnek a fájlútvonal-hibák vagy a helytelen alakindexek; győződjön meg arról, hogy az elérési utak és az indexhivatkozások pontosak.
+
+**Hogyan integrálhatom ezt a funkciót egy webes alkalmazásba?**  
+Használj olyan keretrendszereket, mint a Flask vagy a Django, olyan végpontok létrehozásához, amelyek az Aspose.Slides segítségével dolgozzák fel a PowerPoint fájlokat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

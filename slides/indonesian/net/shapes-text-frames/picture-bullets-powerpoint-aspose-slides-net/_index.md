@@ -151,16 +151,21 @@ Anda telah mempelajari cara menyempurnakan presentasi PowerPoint menggunakan Asp
 **Langkah Berikutnya**: Cobalah memadukan teknik-teknik ini ke dalam proyek dunia nyata, atau jelajahi penyesuaian tambahan seperti animasi dan transisi slide.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah ukuran gambar peluru?**
-   - Sesuaikan `paragraph.ParagraphFormat.Bullet.Height` milik.
-2. **Bisakah saya menambahkan beberapa gambar untuk poin-poin dalam satu presentasi?**
-   - Ya, muat gambar yang berbeda dan tetapkan ke paragraf sesuai kebutuhan.
-3. **Format file apa yang didukung Aspose.Slides?**
-   - Selain PPTX dan PPT, ia mendukung PDF, SVG, dan banyak lagi.
-4. **Apakah ada batasan ukuran gambar untuk poin?**
-   - Tidak ada batasan khusus, tetapi gambar yang lebih besar dapat memengaruhi kinerja.
-5. **Bisakah saya mengotomatiskan pembuatan slide dengan Aspose.Slides?**
-   - Tentu saja! Anda dapat membuat skrip presentasi secara terprogram.
+
+**Bagaimana cara mengubah ukuran gambar peluru?**  
+Sesuaikan `paragraph.ParagraphFormat.Bullet.Height` milik.
+
+**Bisakah saya menambahkan beberapa gambar untuk poin-poin dalam satu presentasi?**  
+Ya, muat gambar yang berbeda dan tetapkan ke paragraf sesuai kebutuhan.
+
+**Format file apa yang didukung Aspose.Slides?**  
+Selain PPTX dan PPT, ia mendukung PDF, SVG, dan banyak lagi.
+
+**Apakah ada batasan ukuran gambar untuk poin?**  
+Tidak ada batasan khusus, tetapi gambar yang lebih besar dapat memengaruhi kinerja.
+
+**Bisakah saya mengotomatiskan pembuatan slide dengan Aspose.Slides?**  
+Tentu saja! Anda dapat membuat skrip presentasi secara terprogram.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -117,17 +117,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie Schriftartenordner mit Aspose.Slid
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Dateien in verschiedenen Programmierumgebungen, einschließlich Python.
-   
-2. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um die Bibliothek herunterzuladen und einzurichten.
-3. **Kann ich nur benutzerdefinierte Schriftartenordner abrufen?**
-   - Ja, durch die Verwendung spezifischer, auf externe Schriftarten zugeschnittener API-Aufrufe.
-4. **Benötige ich für die volle Funktionalität eine Lizenz?**
-   - Eine kostenlose Testversion oder eine temporäre Lizenz bietet eingeschränkten Zugriff. Für den vollständigen Funktionsumfang ist ein Kauf erforderlich.
-5. **Was soll ich tun, wenn eine Schriftart nicht richtig geladen wird?**
-   - Überprüfen Sie Ihre Verzeichnispfade und stellen Sie sicher, dass alle Abhängigkeiten richtig konfiguriert sind.
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Dateien in verschiedenen Programmierumgebungen, einschließlich Python.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um die Bibliothek herunterzuladen und einzurichten.
+
+**Kann ich nur benutzerdefinierte Schriftartenordner abrufen?**  
+Ja, durch die Verwendung spezifischer, auf externe Schriftarten zugeschnittener API-Aufrufe.
+
+**Benötige ich für die volle Funktionalität eine Lizenz?**  
+Eine kostenlose Testversion oder eine temporäre Lizenz bietet eingeschränkten Zugriff. Für den vollständigen Funktionsumfang ist ein Kauf erforderlich.
+
+**Was soll ich tun, wenn eine Schriftart nicht richtig geladen wird?**  
+Überprüfen Sie Ihre Verzeichnispfade und stellen Sie sicher, dass alle Abhängigkeiten richtig konfiguriert sind.
 
 ## Ressourcen
 

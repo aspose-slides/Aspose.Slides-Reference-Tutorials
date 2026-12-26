@@ -140,16 +140,21 @@ Ahora cuenta con los conocimientos necesarios para automatizar la manipulación 
 Para explorar más, considere integrar funciones adicionales, como agregar nuevos gráficos o manipular otros elementos de la diapositiva. Consulte [Documentación de Aspose](https://reference.aspose.com/slides/net/) para ampliar sus capacidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca .NET para gestionar presentaciones de PowerPoint mediante programación, admitiendo funciones de carga, edición y guardado.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes descargar una versión de prueba para probar sus capacidades antes de comprarla.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Concéntrese en acceder y manipular únicamente las partes necesarias de su presentación para optimizar el rendimiento.
-4. **¿Es posible agregar nuevos gráficos usando Aspose.Slides?**
-   - Por supuesto, puedes crear e insertar nuevos gráficos en tus diapositivas mediante programación.
-5. **¿Cuáles son algunos problemas comunes al editar datos de gráficos?**
-   - Asegúrese de que se hagan referencia a los índices de diapositivas y tipos de forma correctos; la indexación incorrecta a menudo conduce a errores.
+
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca .NET para gestionar presentaciones de PowerPoint mediante programación, admitiendo funciones de carga, edición y guardado.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes descargar una versión de prueba para probar sus capacidades antes de comprarla.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Concéntrese en acceder y manipular únicamente las partes necesarias de su presentación para optimizar el rendimiento.
+
+**¿Es posible agregar nuevos gráficos usando Aspose.Slides?**  
+Por supuesto, puedes crear e insertar nuevos gráficos en tus diapositivas mediante programación.
+
+**¿Cuáles son algunos problemas comunes al editar datos de gráficos?**  
+Asegúrese de que se hagan referencia a los índices de diapositivas y tipos de forma correctos; la indexación incorrecta a menudo conduce a errores.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

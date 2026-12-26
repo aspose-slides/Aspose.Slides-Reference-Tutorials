@@ -171,16 +171,21 @@ So verbessern Sie Ihre Fähigkeiten weiter:
 Bereit für den nächsten Schritt? Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie klone ich mehrere Folien gleichzeitig?**
-   - Verwenden Sie eine Schleife, um über die gewünschten Folienindizes zu iterieren und anzuwenden `addClone` für jeden.
-2. **Kann ich eine geklonte Folie ändern, bevor ich sie einer anderen Präsentation hinzufüge?**
-   - Ja, bearbeiten Sie die Folie vor dem Klonen mit den API-Methoden von Aspose.Slides.
-3. **Was ist, wenn meine Präsentationen in unterschiedlichen Formaten vorliegen?**
-   - Sorgen Sie für einheitliche Formate oder konvertieren Sie diese nach Bedarf mit den Konvertierungsfunktionen von Aspose.Slides.
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich klonen kann?**
-   - Die praktische Grenze wird durch die Speicher- und Leistungskapazität Ihres Systems bestimmt.
-5. **Wie gehe ich mit Ausnahmen beim Klonen um?**
-   - Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge, um potenzielle Fehler elegant zu bewältigen.
+
+**Wie klone ich mehrere Folien gleichzeitig?**  
+Verwenden Sie eine Schleife, um über die gewünschten Folienindizes zu iterieren und anzuwenden `addClone` für jeden.
+
+**Kann ich eine geklonte Folie ändern, bevor ich sie einer anderen Präsentation hinzufüge?**  
+Ja, bearbeiten Sie die Folie vor dem Klonen mit den API-Methoden von Aspose.Slides.
+
+**Was ist, wenn meine Präsentationen in unterschiedlichen Formaten vorliegen?**  
+Sorgen Sie für einheitliche Formate oder konvertieren Sie diese nach Bedarf mit den Konvertierungsfunktionen von Aspose.Slides.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich klonen kann?**  
+Die praktische Grenze wird durch die Speicher- und Leistungskapazität Ihres Systems bestimmt.
+
+**Wie gehe ich mit Ausnahmen beim Klonen um?**  
+Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge, um potenzielle Fehler elegant zu bewältigen.
 
 ## Ressourcen
 - [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)

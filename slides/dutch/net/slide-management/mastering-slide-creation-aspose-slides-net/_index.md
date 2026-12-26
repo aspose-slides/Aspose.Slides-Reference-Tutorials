@@ -135,20 +135,21 @@ Experimenteer verder met verschillende dia-elementen, zoals afbeeldingen of diag
 **Klaar om uw presentatievaardigheden te verbeteren?** Duik vandaag nog in Aspose.Slides en transformeer de manier waarop u dia's maakt!
 
 ## FAQ-sectie (H2)
-1. **Hoe pas ik de tekstkleur aan in Aspose.Slides?**
-   - Gebruik de `PortionFormat.FillFormat` eigenschap om de gewenste opvulkleur voor tekstgedeelten in te stellen.
 
-2. **Kan ik opsommingstekens toevoegen met Aspose.Slides?**
-   - Ja, configureer de `Paragraph.ParagraphFormat.Bullet.Type` En `Paragraph.ParagraphFormat.Bullet.Char` eigenschappen.
+**Hoe pas ik de tekstkleur aan in Aspose.Slides?**  
+Gebruik de `PortionFormat.FillFormat` eigenschap om de gewenste opvulkleur voor tekstgedeelten in te stellen.
 
-3. **Is het mogelijk om meerdere alinea's tegelijk op te maken?**
-   - Hoewel individuele aanpassingen eenvoudig zijn, kunt u overwegen om door alinea's heen te lussen om massaal opmaakwijzigingen toe te passen.
+**Kan ik opsommingstekens toevoegen met Aspose.Slides?**  
+Ja, configureer de `Paragraph.ParagraphFormat.Bullet.Type` En `Paragraph.ParagraphFormat.Bullet.Char` eigenschappen.
 
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer door elementen die veel hulpbronnen verbruiken te minimaliseren en ongebruikte objecten regelmatig weg te gooien.
+**Is het mogelijk om meerdere alinea's tegelijk op te maken?**  
+Hoewel individuele aanpassingen eenvoudig zijn, kunt u overwegen om door alinea's heen te lussen om massaal opmaakwijzigingen toe te passen.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Bekijk de [Aspose.Slides GitHub-repository](https://github.com/aspose-slides/Aspose.Slides-for-.NET) voor door de gemeenschap bijgedragen monsters.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer door elementen die veel hulpbronnen verbruiken te minimaliseren en ongebruikte objecten regelmatig weg te gooien.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Bekijk de [Aspose.Slides GitHub-repository](https://github.com/aspose-slides/Aspose.Slides-for-.NET) voor door de gemeenschap bijgedragen monsters.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/net/).

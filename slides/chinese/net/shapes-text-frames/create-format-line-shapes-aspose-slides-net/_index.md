@@ -160,9 +160,12 @@ using (Presentation pres = new Presentation())
 下一步可以探索其他形状类型，或将演示文稿生成功能集成到现有应用程序中。不妨在下一个项目中尝试运用这些技巧！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？**
-   Aspose.Slides for .NET 是一个允许开发人员以编程方式操作 PowerPoint 演示文稿的库。
-2. **如何安装 Aspose.Slides for .NET？**
-   按照安装部分中的说明，通过 NuGet、包管理器控制台或 .NET CLI 安装它。
-3. **我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-   是的，Aspose 为 Java、C++ 等提供了类似的库。
+
+**什么是 Aspose.Slides for .NET？**  
+Aspose.Slides for .NET 是一个允许开发人员以编程方式操作 PowerPoint 演示文稿的库。
+
+**如何安装 Aspose.Slides for .NET？**  
+按照安装部分中的说明，通过 NuGet、包管理器控制台或 .NET CLI 安装它。
+
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，Aspose 为 Java、C++ 等提供了类似的库。

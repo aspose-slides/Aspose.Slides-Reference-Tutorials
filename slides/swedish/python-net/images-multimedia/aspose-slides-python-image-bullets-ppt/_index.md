@@ -159,16 +159,20 @@ Redo att testa det? Implementera dessa tekniker i ditt nästa presentationsproje
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Slides?**
-   - Installera biblioteket via pip och utforska [dokumentation](https://reference.aspose.com/slides/python-net/).
-2. **Kan jag använda olika bildformat för punkter?**
-   - Ja, så länge de stöds av PowerPoint.
-3. **Vad ska jag göra om mina bilder inte visas korrekt?**
-   - Kontrollera filsökvägarna och se till att bilderna laddas korrekt.
-4. **Finns det en gräns för hur många bilder jag kan ändra?**
-   - Ingen inneboende begränsning, men tänk på prestandakonsekvenser för mycket stora presentationer.
-5. **Hur felsöker jag problem med Aspose.Slides?**
-   - Se [supportforum](https://forum.aspose.com/c/slides/11) eller kontrollera dokumentationen för vanliga lösningar.
+**Hur kommer jag igång med Aspose.Slides?**  
+Installera biblioteket via pip och utforska [dokumentation](https://reference.aspose.com/slides/python-net/).
+
+**Kan jag använda olika bildformat för punkter?**  
+Ja, så länge de stöds av PowerPoint.
+
+**Vad ska jag göra om mina bilder inte visas korrekt?**  
+Kontrollera filsökvägarna och se till att bilderna laddas korrekt.
+
+**Finns det en gräns för hur många bilder jag kan ändra?**  
+Ingen inneboende begränsning, men tänk på prestandakonsekvenser för mycket stora presentationer.
+
+**Hur felsöker jag problem med Aspose.Slides?**  
+Se [supportforum](https://forum.aspose.com/c/slides/11) eller kontrollera dokumentationen för vanliga lösningar.
 
 ## Resurser
 

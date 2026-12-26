@@ -127,16 +127,20 @@ En este tutorial, aprendiste a eliminar una diapositiva de una presentación de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite la manipulación de presentaciones de PowerPoint en Python.
-2. **¿Puedo eliminar varias diapositivas a la vez?**
-   - Sí, iterar a través de la `pres.slides` Recopilación y aplicación de la `remove()` método para cada diapositiva deseada.
-3. **¿Existe un límite en la cantidad de diapositivas que puedo procesar?**
-   - El rendimiento puede variar con presentaciones muy grandes; controle el uso de recursos en consecuencia.
-4. **¿Cómo manejo las excepciones al eliminar diapositivas?**
-   - Utilice bloques try-except para detectar y gestionar cualquier error durante la manipulación de la diapositiva.
-5. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Hay una versión de prueba disponible, pero las funciones completas requieren una licencia.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite la manipulación de presentaciones de PowerPoint en Python.
+
+**¿Puedo eliminar varias diapositivas a la vez?**  
+Sí, iterar a través de la `pres.slides` Recopilación y aplicación de la `remove()` método para cada diapositiva deseada.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo procesar?**  
+El rendimiento puede variar con presentaciones muy grandes; controle el uso de recursos en consecuencia.
+
+**¿Cómo manejo las excepciones al eliminar diapositivas?**  
+Utilice bloques try-except para detectar y gestionar cualquier error durante la manipulación de la diapositiva.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Hay una versión de prueba disponible, pero las funciones completas requieren una licencia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

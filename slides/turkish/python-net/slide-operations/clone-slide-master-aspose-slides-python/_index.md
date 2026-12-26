@@ -139,16 +139,21 @@ Bu eğitimde, nasıl kullanılacağını ele aldık **Python için Aspose.Slides
 Sonraki adımlar arasında Aspose.Slides'ın slayt geçişleri veya animasyonlar gibi diğer özelliklerini keşfetmek yer alıyor. Çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Birden fazla slaydı aynı anda klonlayabilir miyim?**
-   - Evet, toplu işlemlerle bir slayt koleksiyonu üzerinde yineleme yaparak bunları klonlayın.
-2. **Farklı ana düzenleri nasıl idare ederim?**
-   - Kopyalamak istediğiniz her düzen türü için doğru kaynak ana slaydını seçtiğinizden emin olun.
-3. **Klonlama sırasında bir hatayla karşılaşırsam ne olur?**
-   - Dosya yollarınızı kontrol edin ve sunum nesneleriniz içinde tüm dizinlerin geçerli olduğundan emin olun.
-4. **Klonlanabilecek slayt sayısında bir sınır var mı?**
-   - Aspose.Slides katı sınırlamalar getirmese de, aşırı büyük sunumlarda performans düşebilir.
-5. **Aspose.Slides için lisansları nasıl yönetebilirim?**
-   - Kullanın `set_license` yöntem ve başvuru [Aspose'un lisanslama belgeleri](https://purchase.aspose.com/temporary-license/) Ayrıntılı rehberlik için.
+
+**Birden fazla slaydı aynı anda klonlayabilir miyim?**  
+Evet, toplu işlemlerle bir slayt koleksiyonu üzerinde yineleme yaparak bunları klonlayın.
+
+**Farklı ana düzenleri nasıl idare ederim?**  
+Kopyalamak istediğiniz her düzen türü için doğru kaynak ana slaydını seçtiğinizden emin olun.
+
+**Klonlama sırasında bir hatayla karşılaşırsam ne olur?**  
+Dosya yollarınızı kontrol edin ve sunum nesneleriniz içinde tüm dizinlerin geçerli olduğundan emin olun.
+
+**Klonlanabilecek slayt sayısında bir sınır var mı?**  
+Aspose.Slides katı sınırlamalar getirmese de, aşırı büyük sunumlarda performans düşebilir.
+
+**Aspose.Slides için lisansları nasıl yönetebilirim?**  
+Kullanın `set_license` yöntem ve başvuru [Aspose'un lisanslama belgeleri](https://purchase.aspose.com/temporary-license/) Ayrıntılı rehberlik için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

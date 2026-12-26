@@ -150,16 +150,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_pdf_custom_options_out.pdf", slides.
 
 ## 常見問題部分
 
-1. **我可以調整 PDF 合規等級嗎？**
-   - 是的，使用 `pdf_options.compliance` 設定不同的 PDF 標準，如 PDF/A-1b 或 PDF 1.7。
-2. **可以一次轉換多個 PPTX 檔案嗎？**
-   - 雖然 Aspose.Slides 一次處理一個文件，但您可以循環遍歷目錄並應用此程式碼進行批次處理。
-3. **如何處理大型簡報而不出現記憶體問題？**
-   - 以較小的批次處理幻燈片或在轉換之前優化影像解析度。
-4. **如果我的 PDF 輸出文字渲染品質不佳怎麼辦？**
-   - 確保 `text_compression` 設定為 FLATE 並檢查字體嵌入設定。
-5. **Aspose.Slides 可以處理加密的 PPTX 檔案嗎？**
-   - 是的，透過在初始化期間提供密碼來載入加密的簡報。
+**我可以調整 PDF 合規等級嗎？**  
+是的，使用 `pdf_options.compliance` 設定不同的 PDF 標準，如 PDF/A-1b 或 PDF 1.7。
+
+**可以一次轉換多個 PPTX 檔案嗎？**  
+雖然 Aspose.Slides 一次處理一個文件，但您可以循環遍歷目錄並應用此程式碼進行批次處理。
+
+**如何處理大型簡報而不出現記憶體問題？**  
+以較小的批次處理幻燈片或在轉換之前優化影像解析度。
+
+**如果我的 PDF 輸出文字渲染品質不佳怎麼辦？**  
+確保 `text_compression` 設定為 FLATE 並檢查字體嵌入設定。
+
+**Aspose.Slides 可以處理加密的 PPTX 檔案嗎？**  
+是的，透過在初始化期間提供密碼來載入加密的簡報。
 
 ## 資源
 

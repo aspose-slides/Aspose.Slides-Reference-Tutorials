@@ -147,20 +147,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhúng khung 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Những định dạng tệp nào được hỗ trợ để nhúng dưới dạng đối tượng OLE?**
-   - Các định dạng được hỗ trợ phổ biến bao gồm Excel, tài liệu Word, PDF, v.v.
+**Những định dạng tệp nào được hỗ trợ để nhúng dưới dạng đối tượng OLE?**  
+Các định dạng được hỗ trợ phổ biến bao gồm Excel, tài liệu Word, PDF, v.v.
 
-2. **Làm thế nào tôi có thể cập nhật đối tượng nhúng một cách động?**
-   - Bạn có thể nhúng lại phiên bản cập nhật của tệp bằng cách thay thế khung đối tượng OLE hiện có.
+**Làm thế nào tôi có thể cập nhật đối tượng nhúng một cách động?**  
+Bạn có thể nhúng lại phiên bản cập nhật của tệp bằng cách thay thế khung đối tượng OLE hiện có.
 
-3. **Tôi có thể nhúng nhiều đối tượng OLE vào một slide không?**
-   - Có, bạn có thể thêm nhiều khung bằng cách gọi `AddOleObjectFrame` cho mỗi đối tượng.
+**Tôi có thể nhúng nhiều đối tượng OLE vào một slide không?**  
+Có, bạn có thể thêm nhiều khung bằng cách gọi `AddOleObjectFrame` cho mỗi đối tượng.
 
-4. **Điều gì xảy ra nếu tệp Excel gốc bị sửa đổi sau khi nhúng?**
-   - Những thay đổi trong tệp nguồn sẽ không được phản ánh trừ khi PowerPoint được cập nhật phiên bản tệp mới.
+**Điều gì xảy ra nếu tệp Excel gốc bị sửa đổi sau khi nhúng?**  
+Những thay đổi trong tệp nguồn sẽ không được phản ánh trừ khi PowerPoint được cập nhật phiên bản tệp mới.
 
-5. **Có giới hạn về kích thước tệp tôi có thể nhúng bằng Aspose.Slides không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, các tệp rất lớn có thể ảnh hưởng đến hiệu suất và nên được tối ưu hóa nếu có thể.
+**Có giới hạn về kích thước tệp tôi có thể nhúng bằng Aspose.Slides không?**  
+Mặc dù không có giới hạn nghiêm ngặt, các tệp rất lớn có thể ảnh hưởng đến hiệu suất và nên được tối ưu hóa nếu có thể.
 
 ## Tài nguyên
 

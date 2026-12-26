@@ -122,16 +122,20 @@ Khám phá thêm các tính năng của thư viện Aspose.Slides để khai th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các bài thuyết trình lớn như thế nào?**
-   - Tối ưu hóa tùy chọn GIF và cân nhắc phân đoạn quy trình chuyển đổi của bạn.
-2. **Tôi chỉ có thể chuyển đổi một số slide cụ thể được không?**
-   - Có, hãy sử dụng chỉ mục trang chiếu để chọn các trang chiếu cụ thể cần chuyển đổi.
-3. **Có giới hạn số lượng slide trong một tệp GIF không?**
-   - Mặc dù Aspose.Slides không áp đặt giới hạn rõ ràng nhưng hiệu suất có thể giảm khi có quá nhiều slide.
-4. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Ngoài PPTX, nó còn hỗ trợ nhiều định dạng khác bao gồm PDF và hình ảnh.
-5. **Làm thế nào để khắc phục lỗi khi chuyển đổi?**
-   - Kiểm tra thiết lập thư viện của bạn và đảm bảo đường dẫn đến tệp được chỉ định chính xác.
+**Tôi phải xử lý các bài thuyết trình lớn như thế nào?**  
+Tối ưu hóa tùy chọn GIF và cân nhắc phân đoạn quy trình chuyển đổi của bạn.
+
+**Tôi chỉ có thể chuyển đổi một số slide cụ thể được không?**  
+Có, hãy sử dụng chỉ mục trang chiếu để chọn các trang chiếu cụ thể cần chuyển đổi.
+
+**Có giới hạn số lượng slide trong một tệp GIF không?**  
+Mặc dù Aspose.Slides không áp đặt giới hạn rõ ràng nhưng hiệu suất có thể giảm khi có quá nhiều slide.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Ngoài PPTX, nó còn hỗ trợ nhiều định dạng khác bao gồm PDF và hình ảnh.
+
+**Làm thế nào để khắc phục lỗi khi chuyển đổi?**  
+Kiểm tra thiết lập thư viện của bạn và đảm bảo đường dẫn đến tệp được chỉ định chính xác.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/)

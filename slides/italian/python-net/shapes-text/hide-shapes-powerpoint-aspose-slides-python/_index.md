@@ -151,20 +151,20 @@ Come passo successivo, esplora le altre funzionalità offerte da Aspose.Slides p
 
 ## Sezione FAQ
 
-1. **Cos'è il testo alternativo in Aspose.Slides?**
-   - Il testo alternativo funge da identificatore per le forme all'interno di una diapositiva, consentendo di fare riferimento a esse e di manipolarle a livello di programmazione.
+**Cos'è il testo alternativo in Aspose.Slides?**  
+Il testo alternativo funge da identificatore per le forme all'interno di una diapositiva, consentendo di fare riferimento a esse e di manipolarle a livello di programmazione.
 
-2. **Posso nascondere più forme contemporaneamente in base a criteri diversi?**
-   - Sì, è possibile scorrere la raccolta di forme con condizioni specifiche per nascondere più forme contemporaneamente.
+**Posso nascondere più forme contemporaneamente in base a criteri diversi?**  
+Sì, è possibile scorrere la raccolta di forme con condizioni specifiche per nascondere più forme contemporaneamente.
 
-3. **È possibile visualizzare le forme utilizzando Aspose.Slides per Python?**
-   - Assolutamente! Imposta il `hidden` proprietà di una forma torna a `False` per renderlo di nuovo visibile.
+**È possibile visualizzare le forme utilizzando Aspose.Slides per Python?**  
+Assolutamente! Imposta il `hidden` proprietà di una forma torna a `False` per renderlo di nuovo visibile.
 
-4. **Come gestisco le eccezioni quando salvo le presentazioni?**
-   - Utilizza blocchi try-except durante le operazioni di salvataggio per individuare e gestire efficacemente eventuali errori.
+**Come gestisco le eccezioni quando salvo le presentazioni?**  
+Utilizza blocchi try-except durante le operazioni di salvataggio per individuare e gestire efficacemente eventuali errori.
 
-5. **Aspose.Slides può funzionare con altri formati di file oltre a PPTX?**
-   - Sì, Aspose.Slides supporta vari formati di presentazione, tra cui PPT, PDF e altri.
+**Aspose.Slides può funzionare con altri formati di file oltre a PPTX?**  
+Sì, Aspose.Slides supporta vari formati di presentazione, tra cui PPT, PDF e altri.
 
 ## Risorse
 

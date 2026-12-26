@@ -125,16 +125,21 @@ A prezentációk jelszavas védelme az Aspose.Slides for .NET segítségével eg
 Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi a jelszóvédelem elsődleges felhasználási módja a prezentációkban?**
-   - Az érzékeny információk jogosulatlan hozzáférés elleni védelme érdekében.
-2. **Hogyan szabhatom testre a titkosítási folyamatot az Aspose.Slides for .NET segítségével?**
-   - Különböző védelmi szinteket állíthat be és kezelheti az engedélyeket a(z) `ProtectionManager`.
-3. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően a jelszó beállítása után?**
-   - Ellenőrizze a fájl elérési útját, győződjön meg arról, hogy minden objektum megfelelően inicializált, és ellenőrizze a titkosítási módszer szintaxisát.
-4. **Használhatom az Aspose.Slides for .NET programot egy védett prezentáció visszafejtésére?**
-   - Igen, a helyes jelszó megadásával szükség szerint megnyithatja és módosíthatja a titkosított fájlokat.
-5. **Vannak-e korlátozások az Aspose.Slides .NET-hez való használatának fájlméret vagy formátum tekintetében?**
-   - Bár az Aspose.Slides számos formátumot támogat, a rendkívül nagy fájlok nagyobb feldolgozási teljesítményt igényelhetnek. Mindig győződjön meg arról, hogy a környezete megfelelő erőforrásokkal rendelkezik.
+
+**Mi a jelszóvédelem elsődleges felhasználási módja a prezentációkban?**  
+Az érzékeny információk jogosulatlan hozzáférés elleni védelme érdekében.
+
+**Hogyan szabhatom testre a titkosítási folyamatot az Aspose.Slides for .NET segítségével?**  
+Különböző védelmi szinteket állíthat be és kezelheti az engedélyeket a(z) `ProtectionManager`.
+
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően a jelszó beállítása után?**  
+Ellenőrizze a fájl elérési útját, győződjön meg arról, hogy minden objektum megfelelően inicializált, és ellenőrizze a titkosítási módszer szintaxisát.
+
+**Használhatom az Aspose.Slides for .NET programot egy védett prezentáció visszafejtésére?**  
+Igen, a helyes jelszó megadásával szükség szerint megnyithatja és módosíthatja a titkosított fájlokat.
+
+**Vannak-e korlátozások az Aspose.Slides .NET-hez való használatának fájlméret vagy formátum tekintetében?**  
+Bár az Aspose.Slides számos formátumot támogat, a rendkívül nagy fájlok nagyobb feldolgozási teljesítményt igényelhetnek. Mindig győződjön meg arról, hogy a környezete megfelelő erőforrásokkal rendelkezik.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)

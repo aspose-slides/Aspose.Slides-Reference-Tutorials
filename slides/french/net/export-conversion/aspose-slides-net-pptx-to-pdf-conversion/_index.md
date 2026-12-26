@@ -130,16 +130,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides pour .NET pour conv
 - Explorez des options d’exportation supplémentaires telles que le HTML ou les séquences d’images.
 
 ## Section FAQ
-1. **Comment gérer les licences dans Aspose.Slides ?**
-   - Vous pouvez commencer avec une licence d'essai gratuite et passer ultérieurement à une licence complète si nécessaire en suivant les instructions sur leur site Web.
-2. **Puis-je convertir des présentations PowerPoint dans des formats autres que PDF ?**
-   - Oui, Aspose.Slides prend en charge divers formats tels que les images (PNG, JPEG), HTML, etc.
-3. **Que dois-je faire si mon PDF converti est différent du PPTX d'origine ?**
-   - Assurez-vous que vos options de conversion sont correctement définies pour la qualité de sortie souhaitée et vérifiez les fonctionnalités non prises en charge dans le fichier PPTX.
-4. **Est-il possible de convertir une diapositive spécifique au lieu de la présentation entière ?**
-   - Absolument, vous pouvez sélectionner des diapositives individuelles en utilisant leur index pendant le processus d'enregistrement.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Divisez la présentation en sections plus petites ou optimisez l'utilisation des ressources au sein de votre application pour de meilleures performances.
+
+**Comment gérer les licences dans Aspose.Slides ?**  
+Vous pouvez commencer avec une licence d'essai gratuite et passer ultérieurement à une licence complète si nécessaire en suivant les instructions sur leur site Web.
+
+**Puis-je convertir des présentations PowerPoint dans des formats autres que PDF ?**  
+Oui, Aspose.Slides prend en charge divers formats tels que les images (PNG, JPEG), HTML, etc.
+
+**Que dois-je faire si mon PDF converti est différent du PPTX d'origine ?**  
+Assurez-vous que vos options de conversion sont correctement définies pour la qualité de sortie souhaitée et vérifiez les fonctionnalités non prises en charge dans le fichier PPTX.
+
+**Est-il possible de convertir une diapositive spécifique au lieu de la présentation entière ?**  
+Absolument, vous pouvez sélectionner des diapositives individuelles en utilisant leur index pendant le processus d'enregistrement.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Divisez la présentation en sections plus petites ou optimisez l'utilisation des ressources au sein de votre application pour de meilleures performances.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

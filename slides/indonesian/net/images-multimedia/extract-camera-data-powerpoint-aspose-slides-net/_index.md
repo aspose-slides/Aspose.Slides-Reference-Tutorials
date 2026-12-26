@@ -130,20 +130,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengambil dan memanfaa
 Siap untuk mempelajarinya lebih dalam? Cobalah menerapkan teknik ini dalam proyek PowerPoint Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa lisensi sementara untuk Aspose.Slides?**
-   - Lisensi sementara memungkinkan Anda menggunakan Aspose.Slides tanpa batasan evaluasi untuk jangka waktu tertentu.
-  
-2. **Bagaimana cara memecahkan masalah jika tidak ada data kamera yang diambil?**
-   - Pastikan bentuk tersebut memiliki efek 3D yang diterapkan dan indeks Anda merujuk dengan benar ke slide dan bentuk yang ada.
 
-3. **Bisakah saya mengambil data kamera dari semua slide sekaligus?**
-   - Ya, Anda dapat mengulangi setiap slide untuk mengekstrak properti kamera untuk setiap bentuk yang berlaku.
+**Apa lisensi sementara untuk Aspose.Slides?**  
+Lisensi sementara memungkinkan Anda menggunakan Aspose.Slides tanpa batasan evaluasi untuk jangka waktu tertentu.
 
-4. **Apa saja praktik terbaik saat menggunakan Aspose.Slides?**
-   - Selalu kelola memori secara efektif dengan membuang objek Presentasi dan tangani pengecualian dengan baik.
+**Bagaimana cara memecahkan masalah jika tidak ada data kamera yang diambil?**  
+Pastikan bentuk tersebut memiliki efek 3D yang diterapkan dan indeks Anda merujuk dengan benar ke slide dan bentuk yang ada.
 
-5. **Bagaimana pemahaman data 3D yang efektif meningkatkan presentasi?**
-   - Memungkinkan Anda menyempurnakan animasi, memastikan animasi tersebut selaras dengan tujuan penceritaan visual Anda.
+**Bisakah saya mengambil data kamera dari semua slide sekaligus?**  
+Ya, Anda dapat mengulangi setiap slide untuk mengekstrak properti kamera untuk setiap bentuk yang berlaku.
+
+**Apa saja praktik terbaik saat menggunakan Aspose.Slides?**  
+Selalu kelola memori secara efektif dengan membuang objek Presentasi dan tangani pengecualian dengan baik.
+
+**Bagaimana pemahaman data 3D yang efektif meningkatkan presentasi?**  
+Memungkinkan Anda menyempurnakan animasi, memastikan animasi tersebut selaras dengan tujuan penceritaan visual Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

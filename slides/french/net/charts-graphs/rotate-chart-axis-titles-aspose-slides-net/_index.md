@@ -95,16 +95,22 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte des conseils suivants 
 En définissant l'angle de rotation du titre d'un axe de graphique avec Aspose.Slides pour .NET, vous pouvez améliorer considérablement la clarté et l'esthétique de vos présentations. Cette fonctionnalité n'est qu'une partie des puissantes options de personnalisation offertes par Aspose.Slides. Explorez la suite pour découvrir des fonctionnalités plus avancées !
 **Prochaines étapes**:Essayez d’implémenter cette solution dans votre prochain projet de présentation et voyez comment elle améliore la narration de vos données.
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme indiqué ci-dessus.
-2. **Puis-je faire pivoter les deux titres d'axe simultanément ?**
-   - Oui, appliquez des méthodes similaires au titre de l’axe horizontal.
-3. **Que faire si mon graphique ne se met pas à jour après avoir modifié les paramètres ?**
-   - Assurez-vous de sauvegarder votre présentation et de vérifier les éventuelles erreurs de syntaxe dans votre code.
-4. **Existe-t-il une limite à la rotation possible d’un titre d’axe ?**
-   - L'angle de rotation varie de -180 à 180 degrés.
-5. **Où puis-je trouver plus de ressources sur la personnalisation d'Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des exemples.
+
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme indiqué ci-dessus.
+
+**Puis-je faire pivoter les deux titres d'axe simultanément ?**  
+Oui, appliquez des méthodes similaires au titre de l’axe horizontal.
+
+**Que faire si mon graphique ne se met pas à jour après avoir modifié les paramètres ?**  
+Assurez-vous de sauvegarder votre présentation et de vérifier les éventuelles erreurs de syntaxe dans votre code.
+
+**Existe-t-il une limite à la rotation possible d’un titre d’axe ?**  
+L'angle de rotation varie de -180 à 180 degrés.
+
+**Où puis-je trouver plus de ressources sur la personnalisation d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des exemples.
+
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Sorties d'Aspose](https://releases.aspose.com/slides/net/)

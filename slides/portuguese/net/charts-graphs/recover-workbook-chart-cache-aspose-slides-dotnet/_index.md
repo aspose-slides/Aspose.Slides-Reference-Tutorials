@@ -126,16 +126,21 @@ Seguindo este guia, você aprendeu a recuperar dados de pastas de trabalho de ca
 Pronto para experimentar? Implemente esta solução em seus projetos e veja a diferença nos seus fluxos de trabalho de apresentação!
 
 ## Seção de perguntas frequentes
-1. **Posso recuperar pastas de trabalho de gráficos vinculados a arquivos em unidades de rede?**
-   - Sim, desde que os caminhos dos arquivos sejam acessíveis em tempo de execução.
-2. **E se os dados do meu gráfico não forem recuperados corretamente?**
-   - Verifique novamente suas opções de carga e certifique-se de que as referências externas no gráfico estejam configuradas corretamente antes da recuperação.
-3. **Existe um limite para o número de gráficos dos quais posso recuperar dados em uma apresentação?**
-   - Não, mas o desempenho pode variar dependendo dos recursos do sistema.
-4. **Como o Aspose.Slides lida com diferentes versões de arquivos do PowerPoint?**
-   - Ele suporta uma ampla variedade de formatos, garantindo compatibilidade entre várias versões.
-5. **Posso usar esse recurso com outros tipos de gráficos além dos gráficos do Excel?**
-   - Projetado principalmente para dados vinculados ao Excel, mas verifique a documentação para obter suporte em outros tipos de gráficos.
+
+**Posso recuperar pastas de trabalho de gráficos vinculados a arquivos em unidades de rede?**  
+Sim, desde que os caminhos dos arquivos sejam acessíveis em tempo de execução.
+
+**E se os dados do meu gráfico não forem recuperados corretamente?**  
+Verifique novamente suas opções de carga e certifique-se de que as referências externas no gráfico estejam configuradas corretamente antes da recuperação.
+
+**Existe um limite para o número de gráficos dos quais posso recuperar dados em uma apresentação?**  
+Não, mas o desempenho pode variar dependendo dos recursos do sistema.
+
+**Como o Aspose.Slides lida com diferentes versões de arquivos do PowerPoint?**  
+Ele suporta uma ampla variedade de formatos, garantindo compatibilidade entre várias versões.
+
+**Posso usar esse recurso com outros tipos de gráficos além dos gráficos do Excel?**  
+Projetado principalmente para dados vinculados ao Excel, mas verifique a documentação para obter suporte em outros tipos de gráficos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

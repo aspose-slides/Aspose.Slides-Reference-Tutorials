@@ -154,20 +154,20 @@ Essayez d’implémenter cette solution dans votre prochaine tâche de traitemen
 
 ## Section FAQ (H2)
 
-1. **Puis-je extraire les coordonnées de plusieurs paragraphes ?**
-   - Oui, boucle à travers `text_frame.paragraphs` pour accéder aux coordonnées de chacun.
+**Puis-je extraire les coordonnées de plusieurs paragraphes ?**  
+Oui, boucle à travers `text_frame.paragraphs` pour accéder aux coordonnées de chacun.
 
-2. **Que faire si la forme ne contient pas de texte ?**
-   - Traitez ces cas avec une gestion des exceptions ou des contrôles conditionnels.
+**Que faire si la forme ne contient pas de texte ?**  
+Traitez ces cas avec une gestion des exceptions ou des contrôles conditionnels.
 
-3. **Comment gérer efficacement des présentations plus volumineuses ?**
-   - Envisagez de décomposer le traitement de la présentation en tâches plus petites ou de paralléliser les opérations lorsque cela est possible.
+**Comment gérer efficacement des présentations plus volumineuses ?**  
+Envisagez de décomposer le traitement de la présentation en tâches plus petites ou de paralléliser les opérations lorsque cela est possible.
 
-4. **Est-il possible de manipuler les coordonnées une fois extraites ?**
-   - Oui, vous pouvez utiliser ces coordonnées pour d'autres manipulations et ajustements de mise en page par programmation.
+**Est-il possible de manipuler les coordonnées une fois extraites ?**  
+Oui, vous pouvez utiliser ces coordonnées pour d'autres manipulations et ajustements de mise en page par programmation.
 
-5. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides ?**
-   - Les problèmes courants incluent des erreurs de chemin de fichier, des cadres de texte manquants ou des configurations de licence incorrectes.
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides ?**  
+Les problèmes courants incluent des erreurs de chemin de fichier, des cadres de texte manquants ou des configurations de licence incorrectes.
 
 ## Ressources
 - **Documentation**: Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

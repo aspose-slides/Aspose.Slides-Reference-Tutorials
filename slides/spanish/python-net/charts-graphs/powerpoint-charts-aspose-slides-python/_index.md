@@ -164,16 +164,21 @@ Aprendió a inicializar una presentación de PowerPoint, agregar y formatear gr�
 **Llamada a la acción**¡Pruebe implementar esta solución en su próximo proyecto para experimentar de primera mano cómo la automatización puede mejorar sus presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes usarlo con una licencia temporal para fines de evaluación o comprar una licencia completa.
-2. **¿Cómo puedo formatear diferentes tipos de gráficos con Aspose.Slides?**
-   - Consulte la documentación para conocer los métodos específicos relacionados con cada tipo de gráfico y sus opciones de formato.
-3. **¿Es posible automatizar otros elementos en PowerPoint usando Aspose.Slides?**
-   - ¡Por supuesto! Puedes manipular cuadros de texto, imágenes, formas y más.
-4. **¿Qué pasa si encuentro errores al guardar presentaciones?**
-   - Asegúrese de que la ruta de salida sea correcta y tenga permisos de escritura. Compruebe si se han generado excepciones durante el proceso. `save()` ejecución del método.
-5. **¿Puede Aspose.Slides integrarse en aplicaciones web?**
-   - Sí, se puede utilizar en scripts de Python del lado del servidor para generar o modificar presentaciones sobre la marcha.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes usarlo con una licencia temporal para fines de evaluación o comprar una licencia completa.
+
+**¿Cómo puedo formatear diferentes tipos de gráficos con Aspose.Slides?**  
+Consulte la documentación para conocer los métodos específicos relacionados con cada tipo de gráfico y sus opciones de formato.
+
+**¿Es posible automatizar otros elementos en PowerPoint usando Aspose.Slides?**  
+¡Por supuesto! Puedes manipular cuadros de texto, imágenes, formas y más.
+
+**¿Qué pasa si encuentro errores al guardar presentaciones?**  
+Asegúrese de que la ruta de salida sea correcta y tenga permisos de escritura. Compruebe si se han generado excepciones durante el proceso. `save()` ejecución del método.
+
+**¿Puede Aspose.Slides integrarse en aplicaciones web?**  
+Sí, se puede utilizar en scripts de Python del lado del servidor para generar o modificar presentaciones sobre la marcha.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

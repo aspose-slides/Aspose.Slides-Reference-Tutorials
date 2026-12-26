@@ -165,16 +165,20 @@ Az Aspose.Slides előnyeinek további feltárásához érdemes lehet belemerüln
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Egy ingyenes próbaverzió lehetővé teszi a képességeinek tesztelését.
-2. **Lehetséges több SVG képet hozzáadni egy prezentációhoz?**
-   - Feltétlenül! Ismételd meg a kép hozzáadásának lépéseit minden SVG fájlnál.
-3. **Milyen formátumokba exportálhatom a prezentációimat?**
-   - Az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeket.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Összpontosítson a képek optimalizálására és a memóriakezelési gyakorlatok alkalmazására.
-5. **Lehet SVG animációkat közvetlenül a diákhoz hozzáadni?**
-   - Bár az Aspose.Slides képes statikus SVG-k beágyazására, az animált SVG-elemek további kezelést igényelhetnek.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Egy ingyenes próbaverzió lehetővé teszi a képességeinek tesztelését.
+
+**Lehetséges több SVG képet hozzáadni egy prezentációhoz?**  
+Feltétlenül! Ismételd meg a kép hozzáadásának lépéseit minden SVG fájlnál.
+
+**Milyen formátumokba exportálhatom a prezentációimat?**  
+Az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeket.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Összpontosítson a képek optimalizálására és a memóriakezelési gyakorlatok alkalmazására.
+
+**Lehet SVG animációkat közvetlenül a diákhoz hozzáadni?**  
+Bár az Aspose.Slides képes statikus SVG-k beágyazására, az animált SVG-elemek további kezelést igényelhetnek.
 
 ## Erőforrás
 

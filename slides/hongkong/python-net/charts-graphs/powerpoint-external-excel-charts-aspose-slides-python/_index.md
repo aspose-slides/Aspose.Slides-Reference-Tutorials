@@ -140,16 +140,21 @@ def create_presentation_with_external_chart():
 準備好更進一步了嗎？嘗試在您的下一個專案中實施這些技術！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip 指令： `pip install aspose。slides`.
-2. **我可以將 Aspose.Slides 與 Excel 以外的其他資料來源一起使用嗎？**
-   - 是的，Aspose.Slides 支援各種資料格式，但本教學重點介紹 Excel 工作簿。
-3. **如果我的圖表在簡報中無法正確顯示怎麼辦？**
-   - 仔細檢查您的儲存格引用並確保外部工作簿在運行時可存取。
-4. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 訪問 [Aspose 的許可頁面](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
-5. **使用 Aspose.Slides 免費試用功能有什麼限制嗎？**
-   - 免費試用版可能有一些使用限制，例如匯出檔案中的浮水印。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip 指令： `pip install aspose。slides`.
+
+**我可以將 Aspose.Slides 與 Excel 以外的其他資料來源一起使用嗎？**  
+是的，Aspose.Slides 支援各種資料格式，但本教學重點介紹 Excel 工作簿。
+
+**如果我的圖表在簡報中無法正確顯示怎麼辦？**  
+仔細檢查您的儲存格引用並確保外部工作簿在運行時可存取。
+
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+訪問 [Aspose 的許可頁面](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+
+**使用 Aspose.Slides 免費試用功能有什麼限制嗎？**  
+免費試用版可能有一些使用限制，例如匯出檔案中的浮水印。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

@@ -142,20 +142,20 @@ Probeer deze oplossing vandaag nog te implementeren en zie hoe het uw workflow s
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars programmatisch presentatiebestanden kunnen maken, wijzigen en converteren in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars programmatisch presentatiebestanden kunnen maken, wijzigen en converteren in .NET-toepassingen.
 
-2. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik pakketbeheerders zoals NuGet of .NET CLI zoals hierboven weergegeven.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik pakketbeheerders zoals NuGet of .NET CLI zoals hierboven weergegeven.
 
-3. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, met goed geheugenbeheer en prestatie-optimalisatie kan het grote bestanden effectief verwerken.
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, met goed geheugenbeheer en prestatie-optimalisatie kan het grote bestanden effectief verwerken.
 
-4. **Welke soorten vormen kan ik met deze methode identificeren?**
-   - De code identificeert `AutoShape` objecten; u kunt dit indien nodig uitbreiden naar andere vormtypen.
+**Welke soorten vormen kan ik met deze methode identificeren?**  
+De code identificeert `AutoShape` objecten; u kunt dit indien nodig uitbreiden naar andere vormtypen.
 
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor assistentie en hulp van de gemeenschap.
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor assistentie en hulp van de gemeenschap.
 
 ## Bronnen
 

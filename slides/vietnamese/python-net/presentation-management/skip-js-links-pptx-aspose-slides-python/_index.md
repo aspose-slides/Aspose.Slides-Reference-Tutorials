@@ -115,16 +115,21 @@ Chúng tôi đã đề cập đến cách bỏ qua liên kết JavaScript trong 
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể bỏ qua các loại liên kết khác trong bài thuyết trình của mình không?**
-   - Hiện tại, tùy chọn này dành riêng cho các liên kết JavaScript. Tuy nhiên, bạn có thể khám phá các cài đặt Aspose.Slides khác để kiểm soát nội dung rộng hơn.
-2. **Tôi phải làm sao nếu gặp lỗi trong quá trình xuất?**
-   - Xác minh đường dẫn tệp và đảm bảo phiên bản thư viện của bạn hỗ trợ tính năng này. Kiểm tra nhật ký lỗi để biết thông tin chi tiết.
-3. **Tính năng này có sẵn trong mọi phiên bản Aspose.Slides không?**
-   - Tính năng có thể khác nhau; hãy kiểm tra ghi chú phát hành mới nhất để biết thông tin chi tiết về các tính năng được hỗ trợ.
-4. **Việc bỏ qua liên kết cải thiện hiệu suất như thế nào?**
-   - Giảm kích thước và độ phức tạp của tệp, giúp thời gian tải nhanh hơn và trải nghiệm người dùng mượt mà hơn.
-5. **Tôi có thể áp dụng nhiều tùy chọn xuất cùng lúc không?**
-   - Có, bạn có thể cấu hình nhiều `PptxOptions` cài đặt để tùy chỉnh quy trình xuất của bạn một cách chính xác.
+
+**Tôi có thể bỏ qua các loại liên kết khác trong bài thuyết trình của mình không?**  
+Hiện tại, tùy chọn này dành riêng cho các liên kết JavaScript. Tuy nhiên, bạn có thể khám phá các cài đặt Aspose.Slides khác để kiểm soát nội dung rộng hơn.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình xuất?**  
+Xác minh đường dẫn tệp và đảm bảo phiên bản thư viện của bạn hỗ trợ tính năng này. Kiểm tra nhật ký lỗi để biết thông tin chi tiết.
+
+**Tính năng này có sẵn trong mọi phiên bản Aspose.Slides không?**  
+Tính năng có thể khác nhau; hãy kiểm tra ghi chú phát hành mới nhất để biết thông tin chi tiết về các tính năng được hỗ trợ.
+
+**Việc bỏ qua liên kết cải thiện hiệu suất như thế nào?**  
+Giảm kích thước và độ phức tạp của tệp, giúp thời gian tải nhanh hơn và trải nghiệm người dùng mượt mà hơn.
+
+**Tôi có thể áp dụng nhiều tùy chọn xuất cùng lúc không?**  
+Có, bạn có thể cấu hình nhiều `PptxOptions` cài đặt để tùy chỉnh quy trình xuất của bạn một cách chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

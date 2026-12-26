@@ -160,9 +160,12 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és formázhats
 következő lépések magukban foglalhatják más alakzattípusok felfedezését, vagy a prezentációgenerálás integrálását a meglévő alkalmazásaiba. Próbálja ki ezeket a technikákat a következő projektjében!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   Az Aspose.Slides for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-bemutatók programozott kezelését.
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   Telepítse a NuGet, a Package Manager Console vagy a .NET CLI segítségével a beállítási szakaszban leírtak szerint.
-3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Az Aspose.Slides for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-bemutatók programozott kezelését.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Telepítse a NuGet, a Package Manager Console vagy a .NET CLI segítségével a beállítási szakaszban leírtak szerint.
+
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.

@@ -145,15 +145,20 @@ Sau đây là một số tình huống có thể áp dụng những kỹ năng n
 Bây giờ bạn đã thành thạo việc khởi tạo bản trình bày, thêm nhiều hình dạng khác nhau và thiết lập văn bản thay thế bằng Aspose.Slides Java. Những kỹ năng này vô cùng hữu ích để tạo các tệp PowerPoint dễ truy cập và hấp dẫn về mặt hình ảnh theo chương trình. Để tiếp tục hành trình của mình, hãy khám phá thêm nhiều tính năng của Aspose.Slides và cân nhắc tích hợp nó với các hệ thống khác để có các giải pháp toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản mới nhất của Aspose.Slides cho Java là gì?**
+
+**Phiên bản mới nhất của Aspose.Slides cho Java là gì?**  
 Phiên bản mới nhất của hướng dẫn này là 25.4.
-2. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Slides?**
+
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Slides?**  
 Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đăng ký một suất.
-3. **Tôi có thể thêm hình dạng tùy chỉnh vào Aspose.Slides không?**
+
+**Tôi có thể thêm hình dạng tùy chỉnh vào Aspose.Slides không?**  
 Có, bạn có thể sử dụng `ShapeType` hoặc tự xác định hình dạng đường đi của riêng bạn.
-4. **Tại sao việc thiết lập văn bản thay thế lại quan trọng?**
+
+**Tại sao việc thiết lập văn bản thay thế lại quan trọng?**  
 Nó cải thiện khả năng truy cập bằng cách cho phép trình đọc màn hình mô tả các yếu tố trực quan.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**  
 Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và diễn đàn hướng dẫn chi tiết và hỗ trợ cộng đồng.
 
 ## Tài nguyên

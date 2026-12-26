@@ -146,20 +146,20 @@ Den här handledningen behandlade hur man skapar en PowerPoint-mall, klonar bild
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides?**
-   - Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Slides?**  
+Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag använda Aspose.Slides gratis?**
-   - En gratis provperiod är tillgänglig, men överväg att köpa en licens för utökade funktioner.
+**Kan jag använda Aspose.Slides gratis?**  
+En gratis provperiod är tillgänglig, men överväg att köpa en licens för utökade funktioner.
 
-3. **Vilka typer av media kan länkas med ActiveX-kontroller?**
-   - Videor i stödda format som MP4 kan länkas direkt i presentationen.
+**Vilka typer av media kan länkas med ActiveX-kontroller?**  
+Videor i stödda format som MP4 kan länkas direkt i presentationen.
 
-4. **Hur felsöker jag saknade videor i min presentation?**
-   - Verifiera sökvägarna till filerna och se till att din PowerPoint stöder det videoformat som används.
+**Hur felsöker jag saknade videor i min presentation?**  
+Verifiera sökvägarna till filerna och se till att din PowerPoint stöder det videoformat som används.
 
-5. **Är Aspose.Slides kompatibel med alla .NET-versioner?**
-   - Den är kompatibel med en mängd olika .NET-miljöer, inklusive .NET Framework och .NET Core/5+.
+**Är Aspose.Slides kompatibel med alla .NET-versioner?**  
+Den är kompatibel med en mängd olika .NET-miljöer, inklusive .NET Framework och .NET Core/5+.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -128,16 +128,21 @@ Po wykonaniu tej czynności samouczek dowiesz się, jak uzyskać dostęp do slaj
 Możesz zgłębiać tajniki tej funkcji, eksperymentując z innymi funkcjami Aspose.Slides, takimi jak klonowanie slajdów lub programowe dodawanie elementów multimedialnych.
 
 ## Sekcja FAQ
-1. **Jaka jest najnowsza wersja Aspose.Slides dla Java?**
-   - Zawsze sprawdzaj [Oficjalna strona wydań Aspose](https://releases.aspose.com/slides/java/) aby zapoznać się z najnowszymi aktualizacjami.
-2. **Czy mogę używać tego ze starszymi wersjami JDK?**
-   - W tym przewodniku wykorzystano JDK 16, ale zgodne wersje można znaleźć w dokumentacji Aspose.
-3. **Jak radzić sobie z błędami podczas uzyskiwania dostępu do slajdów?**
-   - Upewnij się, że ścieżka do pliku jest prawidłowa i że odpowiednio obsługujesz wyjątki w kodzie.
-4. **Jakie są korzyści z dostępu do slajdów programowo?**
-   - Umożliwia automatyzację, precyzyjną manipulację danymi i integrację z większymi systemami.
-5. **Gdzie mogę znaleźć więcej przykładów lub pomoc?**
-   - Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/slides/java/) oraz na forum społecznościowym, gdzie można znaleźć dodatkowe zasoby i pomoc.
+
+**Jaka jest najnowsza wersja Aspose.Slides dla Java?**  
+Zawsze sprawdzaj [Oficjalna strona wydań Aspose](https://releases.aspose.com/slides/java/) aby zapoznać się z najnowszymi aktualizacjami.
+
+**Czy mogę używać tego ze starszymi wersjami JDK?**  
+W tym przewodniku wykorzystano JDK 16, ale zgodne wersje można znaleźć w dokumentacji Aspose.
+
+**Jak radzić sobie z błędami podczas uzyskiwania dostępu do slajdów?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i że odpowiednio obsługujesz wyjątki w kodzie.
+
+**Jakie są korzyści z dostępu do slajdów programowo?**  
+Umożliwia automatyzację, precyzyjną manipulację danymi i integrację z większymi systemami.
+
+**Gdzie mogę znaleźć więcej przykładów lub pomoc?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/slides/java/) oraz na forum społecznościowym, gdzie można znaleźć dodatkowe zasoby i pomoc.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/)

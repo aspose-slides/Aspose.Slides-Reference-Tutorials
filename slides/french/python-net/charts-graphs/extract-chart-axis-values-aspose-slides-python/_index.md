@@ -135,20 +135,20 @@ En suivant ce guide, vous avez appris à extraire et à afficher les valeurs des
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour manipuler des présentations PowerPoint dans divers langages de programmation, dont Python.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour manipuler des présentations PowerPoint dans divers langages de programmation, dont Python.
 
-2. **Puis-je extraire les valeurs des axes de tous les types de graphiques ?**
-   - Oui, la plupart des types de graphiques pris en charge par Aspose.Slides permettent l’extraction de valeurs.
+**Puis-je extraire les valeurs des axes de tous les types de graphiques ?**  
+Oui, la plupart des types de graphiques pris en charge par Aspose.Slides permettent l’extraction de valeurs.
 
-3. **Ai-je besoin d’une licence pour utiliser Aspose.Slides pour la production ?**
-   - Bien que vous puissiez commencer par un essai gratuit, une licence achetée ou temporaire est nécessaire pour une utilisation à long terme et commerciale.
+**Ai-je besoin d’une licence pour utiliser Aspose.Slides pour la production ?**  
+Bien que vous puissiez commencer par un essai gratuit, une licence achetée ou temporaire est nécessaire pour une utilisation à long terme et commerciale.
 
-4. **Comment mettre à jour Aspose.Slides ?**
-   - Utiliser pip : `pip install --upgrade aspose.slides`.
+**Comment mettre à jour Aspose.Slides ?**  
+Utiliser pip : `pip install --upgrade aspose.slides`.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Vérifiez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Vérifiez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Ressources
 - **Documentation:** [Diapositives Aspose pour la documentation Python.NET](https://reference.aspose.com/slides/python-net/)

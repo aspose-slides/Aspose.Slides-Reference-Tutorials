@@ -181,20 +181,20 @@ Klaar om boeiende diavoorstellingen te maken? Begin vandaag nog met het implemen
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote presentaties efficiënt verwerken in Aspose.Slides?**
-   - Optimaliseer het geheugengebruik door onnodige objecten te verwijderen en waar mogelijk het aantal klonen te beperken.
+**Hoe kan ik grote presentaties efficiënt verwerken in Aspose.Slides?**  
+Optimaliseer het geheugengebruik door onnodige objecten te verwijderen en waar mogelijk het aantal klonen te beperken.
 
-2. **Kan ik aangepaste timing gebruiken voor dia-overgangen?**
-   - Ja, door in te stellen `UseTimings` Als u de waarde false instelt, kunt u de overgangsduur handmatig instellen.
+**Kan ik aangepaste timing gebruiken voor dia-overgangen?**  
+Ja, door in te stellen `UseTimings` Als u de waarde false instelt, kunt u de overgangsduur handmatig instellen.
 
-3. **Is het mogelijk om penkleuren dynamisch te wijzigen tijdens een presentatie?**
-   - Wijzig de `PenColor` eigenschap voordat u dia's opslaat of weergeeft, indien nodig.
+**Is het mogelijk om penkleuren dynamisch te wijzigen tijdens een presentatie?**  
+Wijzig de `PenColor` eigenschap voordat u dia's opslaat of weergeeft, indien nodig.
 
-4. **Wat als ik presentaties in andere formaten dan PPTX moet opslaan?**
-   - Aspose.Slides ondersteunt meerdere formaten; gebruik de juiste `SaveFormat` opsommingswaarde.
+**Wat als ik presentaties in andere formaten dan PPTX moet opslaan?**  
+Aspose.Slides ondersteunt meerdere formaten; gebruik de juiste `SaveFormat` opsommingswaarde.
 
-5. **Hoe verkrijg ik een tijdelijke licentie voor uitgebreide evaluatie?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor uitgebreide evaluatie?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
 
 ## Bronnen
 

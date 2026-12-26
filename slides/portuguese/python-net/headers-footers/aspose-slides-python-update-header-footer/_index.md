@@ -134,16 +134,20 @@ Seguindo este guia, você aprendeu a automatizar o processo de atualização de 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides?**
-   - Usar `pip install aspose.slides` para uma instalação rápida.
-2. **Posso usar esta ferramenta sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para explorar os recursos.
-3. **Quais formatos o Aspose.Slides suporta?**
-   - Ele suporta vários formatos de arquivo de apresentação, incluindo PPT e PPTX.
-4. **Como atualizo o texto do rodapé apenas para slides específicos?**
-   - Modificar o `set_all_footers_text` lógica do método para atingir slides específicos.
-5. **Onde posso encontrar documentação mais detalhada sobre o Aspose.Slides?**
-   - Visita [Página de documentação do Aspose](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
+**Como instalo o Aspose.Slides?**  
+Usar `pip install aspose.slides` para uma instalação rápida.
+
+**Posso usar esta ferramenta sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para explorar os recursos.
+
+**Quais formatos o Aspose.Slides suporta?**  
+Ele suporta vários formatos de arquivo de apresentação, incluindo PPT e PPTX.
+
+**Como atualizo o texto do rodapé apenas para slides específicos?**  
+Modificar o `set_all_footers_text` lógica do método para atingir slides específicos.
+
+**Onde posso encontrar documentação mais detalhada sobre o Aspose.Slides?**  
+Visita [Página de documentação do Aspose](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

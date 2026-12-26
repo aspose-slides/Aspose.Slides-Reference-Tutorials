@@ -123,16 +123,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Wdróż to rozwiązanie i zobacz mo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - To potężna biblioteka umożliwiająca programowe modyfikowanie i zarządzanie prezentacjami PowerPoint.
-2. **Jak uzyskać bezpłatną licencję próbną?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-3. **Czy mogę otwierać również pliki .ppt?**
-   - Tak, Aspose.Slides obsługuje różne formaty PowerPoint, w tym .ppt i .pptx.
-4. **Co zrobić, jeśli liczba slajdów jest nieprawidłowa?**
-   - Upewnij się, że plik prezentacji nie jest uszkodzony i że używasz najnowszej wersji Aspose.Slides.
-5. **Czy bezpłatny okres próbny ma jakieś ograniczenia?**
-   - Bezpłatna wersja próbna może mieć ograniczenia funkcji, które przestają obowiązywać po zakupieniu licencji lub uzyskaniu licencji tymczasowej.
+**Czym jest Aspose.Slides dla języka Python?**  
+To potężna biblioteka umożliwiająca programowe modyfikowanie i zarządzanie prezentacjami PowerPoint.
+
+**Jak uzyskać bezpłatną licencję próbną?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Czy mogę otwierać również pliki .ppt?**  
+Tak, Aspose.Slides obsługuje różne formaty PowerPoint, w tym .ppt i .pptx.
+
+**Co zrobić, jeśli liczba slajdów jest nieprawidłowa?**  
+Upewnij się, że plik prezentacji nie jest uszkodzony i że używasz najnowszej wersji Aspose.Slides.
+
+**Czy bezpłatny okres próbny ma jakieś ograniczenia?**  
+Bezpłatna wersja próbna może mieć ograniczenia funkcji, które przestają obowiązywać po zakupieniu licencji lub uzyskaniu licencji tymczasowej.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

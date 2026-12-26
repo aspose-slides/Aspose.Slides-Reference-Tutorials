@@ -125,16 +125,21 @@ Je hebt geleerd hoe je de lay-out van het tekengebied van een grafiek in PowerPo
 Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u experimenteren met extra grafiektypen of uw oplossing integreren in grotere projecten. De mogelijkheden zijn eindeloos!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gebruiken zonder commerciële licentie?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functionaliteiten te testen.
-2. **Welke formaten ondersteunt Aspose.Slides?**
-   - Naast PowerPoint-bestanden ondersteunt het ook andere formaten, zoals PDF en SVG.
-3. **Wordt .NET Core ondersteund door Aspose.Slides?**
-   - Jazeker, Aspose.Slides is compatibel met zowel .NET Framework als .NET Core.
-4. **Hoe kan ik het grafiektype in mijn presentatie aanpassen?**
-   - Gebruik `ChartType` opsomming om verschillende grafiekstijlen te specificeren bij het toevoegen van een nieuwe grafiek.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/slides/net/) en verken communityforums voor codevoorbeelden.
+
+**Kan ik Aspose.Slides gebruiken zonder commerciële licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functionaliteiten te testen.
+
+**Welke formaten ondersteunt Aspose.Slides?**  
+Naast PowerPoint-bestanden ondersteunt het ook andere formaten, zoals PDF en SVG.
+
+**Wordt .NET Core ondersteund door Aspose.Slides?**  
+Jazeker, Aspose.Slides is compatibel met zowel .NET Framework als .NET Core.
+
+**Hoe kan ik het grafiektype in mijn presentatie aanpassen?**  
+Gebruik `ChartType` opsomming om verschillende grafiekstijlen te specificeren bij het toevoegen van een nieuwe grafiek.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/slides/net/) en verken communityforums voor codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/net/)

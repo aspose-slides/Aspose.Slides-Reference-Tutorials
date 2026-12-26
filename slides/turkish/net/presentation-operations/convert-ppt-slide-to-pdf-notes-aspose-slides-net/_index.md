@@ -150,16 +150,21 @@ Aspose.Slides for .NET'i kullanarak PowerPoint slaytlarını notlarla PDF'lere z
 Bir sonraki adımı atmaya hazır mısınız? Belgelerimize dalarak ve diğer özellikleri deneyerek Aspose.Slides'ın daha fazla işlevselliğini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını yönetmek için güçlü bir .NET kütüphanesi.
-2. **Geniş kullanım için lisanslamayı nasıl hallederim?**
-   - Tüm özelliklere erişim için bir lisans satın almayı veya geçici bir lisans edinmeyi düşünün.
-3. **Birden fazla slaydı aynı anda dönüştürebilir miyim?**
-   - Evet, döngüyü sununuzdan ek slaytlar ekleyecek şekilde değiştirin.
-4. **Ya PDF çıktımda notlar eksikse?**
-   - Emin olmak `NotesPositions.BottomFull` ayarlandı `PdfOptions`.
-5. **Aspose.Slides'ı diğer uygulamalarla nasıl entegre edebilirim?**
-   - Kusursuz entegrasyon için Aspose tarafından sağlanan API'leri ve SDK'ları kullanın.
+
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını yönetmek için güçlü bir .NET kütüphanesi.
+
+**Geniş kullanım için lisanslamayı nasıl hallederim?**  
+Tüm özelliklere erişim için bir lisans satın almayı veya geçici bir lisans edinmeyi düşünün.
+
+**Birden fazla slaydı aynı anda dönüştürebilir miyim?**  
+Evet, döngüyü sununuzdan ek slaytlar ekleyecek şekilde değiştirin.
+
+**Ya PDF çıktımda notlar eksikse?**  
+Emin olmak `NotesPositions.BottomFull` ayarlandı `PdfOptions`.
+
+**Aspose.Slides'ı diğer uygulamalarla nasıl entegre edebilirim?**  
+Kusursuz entegrasyon için Aspose tarafından sağlanan API'leri ve SDK'ları kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

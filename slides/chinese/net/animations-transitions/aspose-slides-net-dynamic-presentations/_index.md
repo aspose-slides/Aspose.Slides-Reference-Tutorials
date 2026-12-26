@@ -143,16 +143,21 @@ pres.Save(resultPath, SaveFormat.Pptx);
 深入了解 Aspose.Slides 的更多功能 [文档](https://reference.aspose.com/slides/net/)尝试不同的布局、媒体类型和过渡来增强您的演示设计。
 
 ## 常见问题解答部分
-1. **我可以在一张幻灯片中添加多个部分吗？**
-   是的，您可以使用 `AddSection`。
-2. **除了 PPTX 之外，Aspose.Slides 还支持哪些格式？**
-   它支持多种格式，包括PPT、ODP和PDF。
-3. **如何更改现有幻灯片的布局？**
-   您可以使用演示文稿对象中的 LayoutSlide 集合来修改幻灯片布局。
-4. **我可以使用 Aspose.Slides 进行批处理演示文稿吗？**
-   当然，它的设计目的是高效处理批量操作。
-5. **如果我的许可证在开发过程中过期怎么办？**
-   考虑申请临时驾照或通过以下方式续签现有驾照 [Aspose 的购买门户](https://purchase。aspose.com/buy).
+
+**我可以在一张幻灯片中添加多个部分吗？**  
+是的，您可以使用 `AddSection`。
+
+**除了 PPTX 之外，Aspose.Slides 还支持哪些格式？**  
+它支持多种格式，包括PPT、ODP和PDF。
+
+**如何更改现有幻灯片的布局？**  
+您可以使用演示文稿对象中的 LayoutSlide 集合来修改幻灯片布局。
+
+**我可以使用 Aspose.Slides 进行批处理演示文稿吗？**  
+当然，它的设计目的是高效处理批量操作。
+
+**如果我的许可证在开发过程中过期怎么办？**  
+考虑申请临时驾照或通过以下方式续签现有驾照 [Aspose 的购买门户](https://purchase。aspose.com/buy).
 
 ## 资源
 - **文档**：了解更多信息 [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

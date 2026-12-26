@@ -140,16 +140,21 @@ En intégrant Aspose.Slides pour Python à votre flux de travail, vous pouvez cr
 Prêt à aller plus loin ? Essayez d'appliquer ces techniques à votre prochain projet !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utilisez la commande pip : `pip install aspose.slides`.
-2. **Puis-je utiliser Aspose.Slides avec d’autres sources de données en plus d’Excel ?**
-   - Oui, Aspose.Slides prend en charge divers formats de données, bien que ce didacticiel se concentre sur les classeurs Excel.
-3. **Que faire si mon graphique ne s’affiche pas correctement dans la présentation ?**
-   - Vérifiez vos références de cellule et assurez-vous que le classeur externe est accessible au moment de l’exécution.
-4. **Comment puis-je obtenir une licence temporaire pour Aspose.Slides ?**
-   - Visite [Page de licence d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
-5. **Existe-t-il des limitations à l’utilisation des fonctionnalités d’essai gratuites d’Aspose.Slides ?**
-   - L'essai gratuit peut comporter certaines restrictions d'utilisation, telles que le filigrane dans les fichiers exportés.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utilisez la commande pip : `pip install aspose.slides`.
+
+**Puis-je utiliser Aspose.Slides avec d’autres sources de données en plus d’Excel ?**  
+Oui, Aspose.Slides prend en charge divers formats de données, bien que ce didacticiel se concentre sur les classeurs Excel.
+
+**Que faire si mon graphique ne s’affiche pas correctement dans la présentation ?**  
+Vérifiez vos références de cellule et assurez-vous que le classeur externe est accessible au moment de l’exécution.
+
+**Comment puis-je obtenir une licence temporaire pour Aspose.Slides ?**  
+Visite [Page de licence d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
+
+**Existe-t-il des limitations à l’utilisation des fonctionnalités d’essai gratuites d’Aspose.Slides ?**  
+L'essai gratuit peut comporter certaines restrictions d'utilisation, telles que le filigrane dans les fichiers exportés.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

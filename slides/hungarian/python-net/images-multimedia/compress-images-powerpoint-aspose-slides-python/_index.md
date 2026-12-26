@@ -99,16 +99,22 @@ Ezt az útmutatót követve hatékonyan tömörítheted a PowerPoint-bemutatókb
 Fedezze fel az Aspose.Slides további funkcióit, hogy tovább javítsa prezentációs fájljainak minőségét. Fontolja meg a különböző képformátumok kipróbálását, vagy a tömörítési folyamat automatizálását több dia esetében.
 **Próbáld ki**Kezdje el a képek tömörítését a prezentációiban még ma ennek a megoldásnak a megvalósításával!
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Tömöríthetem egyszerre az összes képet egy prezentációban?**
-   - Igen, iterálja az összes diát és képkockát a tömörítés alkalmazásához.
-3. **A kép tömörítése jelentősen befolyásolja a minőségét?**
-   - Előfordulhat némi minőségromlás; válasszon olyan DPI-t, amely egyensúlyban tartja a méretet és a tisztaságot.
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzióval kezdheted, de a teljes funkciók használatához licencvásárlás szükséges.
-5. **Hogyan kezelhetek egyszerre több prezentációt?**
-   - Írj szkripteket, amelyek végigfutnak a PowerPoint-fájlokat tartalmazó könyvtárakon a kötegelt feldolgozáshoz.
+
+**Mi az Aspose.Slides?**  
+Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Tömöríthetem egyszerre az összes képet egy prezentációban?**  
+Igen, iterálja az összes diát és képkockát a tömörítés alkalmazásához.
+
+**A kép tömörítése jelentősen befolyásolja a minőségét?**  
+Előfordulhat némi minőségromlás; válasszon olyan DPI-t, amely egyensúlyban tartja a méretet és a tisztaságot.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzióval kezdheted, de a teljes funkciók használatához licencvásárlás szükséges.
+
+**Hogyan kezelhetek egyszerre több prezentációt?**  
+Írj szkripteket, amelyek végigfutnak a PowerPoint-fájlokat tartalmazó könyvtárakon a kötegelt feldolgozáshoz.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/python-net/)

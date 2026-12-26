@@ -143,16 +143,21 @@ Következő lépésként érdemes lehet az Aspose.Slides fejlettebb funkcióit i
 **Cselekvésre ösztönzés**Alkalmazd ezeket a technikákat a következő projektedben, és tapasztald meg az automatizálás erejét!
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**
-   - Telepítse a fent vázolt módszerek egyikével, és töltsön le egy ingyenes próbalicencet a funkciók felfedezéséhez.
-2. **Használhatom ezt a megközelítést nagyméretű prezentációkhoz?**
-   - Igen, de vegye figyelembe a teljesítményoptimalizálási lehetőségeket, mint például a hatékony erőforrás-gazdálkodást és a kötegelt feldolgozást.
-3. **Mi van, ha a könyvtár elérési útja helytelen?**
-   - Biztosítsa a `dataDir` változó a rendszer egy meglévő vagy elérhető helyére mutat.
-4. **Hogyan tudom a diákat tovább testreszabni az Aspose.Slides segítségével?**
-   - Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) a további funkciókért és testreszabási lehetőségekért.
-5. **Milyen gyakori problémák merülhetnek fel prezentációk mentésekor?**
-   - Ellenőrizze a fájlengedélyeket, gondoskodjon az elérési utak megfelelő formázásáról, és kezelje a fájlműveletek során felmerülő kivételeket.
+
+**Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**  
+Telepítse a fent vázolt módszerek egyikével, és töltsön le egy ingyenes próbalicencet a funkciók felfedezéséhez.
+
+**Használhatom ezt a megközelítést nagyméretű prezentációkhoz?**  
+Igen, de vegye figyelembe a teljesítményoptimalizálási lehetőségeket, mint például a hatékony erőforrás-gazdálkodást és a kötegelt feldolgozást.
+
+**Mi van, ha a könyvtár elérési útja helytelen?**  
+Biztosítsa a `dataDir` változó a rendszer egy meglévő vagy elérhető helyére mutat.
+
+**Hogyan tudom a diákat tovább testreszabni az Aspose.Slides segítségével?**  
+Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) a további funkciókért és testreszabási lehetőségekért.
+
+**Milyen gyakori problémák merülhetnek fel prezentációk mentésekor?**  
+Ellenőrizze a fájlengedélyeket, gondoskodjon az elérési utak megfelelő formázásáról, és kezelje a fájlműveletek során felmerülő kivételeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

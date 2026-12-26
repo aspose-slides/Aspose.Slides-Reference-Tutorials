@@ -132,16 +132,21 @@ En suivant ce guide, vous avez appris à supprimer efficacement des diapositives
 Nous vous encourageons à mettre ces compétences en pratique et à explorer davantage ce qu'Aspose.Slides peut offrir !
 
 ## Section FAQ
-1. **Puis-je supprimer plusieurs diapositives à la fois ?**
-   - Oui, en appelant `RemoveAt()` dans une boucle avec les indices appropriés.
-2. **Comment gérer les exceptions lors de la suppression de diapositives ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
-3. **Est-il possible d'annuler les suppressions de diapositives ?**
-   - Bien qu'Aspose.Slides ne prenne pas en charge la fonction « Annuler », vous pouvez créer des copies de sauvegarde avant d'apporter des modifications.
-4. **Que faire si l'index est hors de portée ?**
-   - Assurez-vous que vos indices se situent dans la plage valide en vérifiant d’abord le nombre total de diapositives.
-5. **Cette méthode peut-elle être utilisée pour de grandes présentations ?**
-   - Oui, mais pensez aux optimisations de performances comme le chargement uniquement des parties nécessaires de la présentation lorsque vous travaillez avec des fichiers très volumineux.
+
+**Puis-je supprimer plusieurs diapositives à la fois ?**  
+Oui, en appelant `RemoveAt()` dans une boucle avec les indices appropriés.
+
+**Comment gérer les exceptions lors de la suppression de diapositives ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
+
+**Est-il possible d'annuler les suppressions de diapositives ?**  
+Bien qu'Aspose.Slides ne prenne pas en charge la fonction « Annuler », vous pouvez créer des copies de sauvegarde avant d'apporter des modifications.
+
+**Que faire si l'index est hors de portée ?**  
+Assurez-vous que vos indices se situent dans la plage valide en vérifiant d’abord le nombre total de diapositives.
+
+**Cette méthode peut-elle être utilisée pour de grandes présentations ?**  
+Oui, mais pensez aux optimisations de performances comme le chargement uniquement des parties nécessaires de la présentation lorsque vous travaillez avec des fichiers très volumineux.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

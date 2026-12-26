@@ -152,16 +152,21 @@ Anda kini telah menguasai seni menyembunyikan elemen bagan yang tidak diperlukan
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menyembunyikan sumbu tertentu pada bagan saya?**
-   - Mengatur `IsVisible` properti sumbu yang diinginkan untuk `false`.
-2. **Bisakah saya mengubah warna label data?**
-   - Ya, gunakan `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` untuk penyesuaian.
-3. **Bagaimana jika saya perlu menampilkan garis kisi lagi nanti?**
-   - Cukup atur `FillType` kembali ke opsi yang terlihat seperti `Solid`.
-4. **Bagaimana saya dapat menerapkan penyesuaian ini ke beberapa bagan dalam satu presentasi?**
-   - Ulangi setiap slide dan terapkan perubahan dengan cara yang sama.
-5. **Apakah ada dukungan untuk jenis bagan lain dengan opsi penyesuaian serupa?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bagan; lihat dokumentasi untuk spesifikasinya.
+
+**Bagaimana cara menyembunyikan sumbu tertentu pada bagan saya?**  
+Mengatur `IsVisible` properti sumbu yang diinginkan untuk `false`.
+
+**Bisakah saya mengubah warna label data?**  
+Ya, gunakan `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` untuk penyesuaian.
+
+**Bagaimana jika saya perlu menampilkan garis kisi lagi nanti?**  
+Cukup atur `FillType` kembali ke opsi yang terlihat seperti `Solid`.
+
+**Bagaimana saya dapat menerapkan penyesuaian ini ke beberapa bagan dalam satu presentasi?**  
+Ulangi setiap slide dan terapkan perubahan dengan cara yang sama.
+
+**Apakah ada dukungan untuk jenis bagan lain dengan opsi penyesuaian serupa?**  
+Ya, Aspose.Slides mendukung berbagai jenis bagan; lihat dokumentasi untuk spesifikasinya.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

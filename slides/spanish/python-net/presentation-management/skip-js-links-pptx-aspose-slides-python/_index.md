@@ -115,16 +115,21 @@ Hemos explicado cómo omitir enlaces de JavaScript en las exportaciones de Power
 ¿Listo para probarlo? ¡Implementa esta solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo omitir otros tipos de enlaces en mi presentación?**
-   - Actualmente, esta opción es específica para enlaces de JavaScript. Sin embargo, puedes explorar otras configuraciones de Aspose.Slides para tener un control más amplio sobre el contenido.
-2. **¿Qué pasa si encuentro errores durante la exportación?**
-   - Verifique las rutas de los archivos y asegúrese de que la versión de su biblioteca sea compatible con la función. Consulte los registros de errores para obtener información detallada.
-3. **¿Esta función está disponible en todas las versiones de Aspose.Slides?**
-   - La disponibilidad de funciones puede variar; consulte las últimas notas de la versión para obtener detalles sobre las funciones compatibles.
-4. **¿Cómo omitir enlaces mejora el rendimiento?**
-   - Reduce el tamaño y la complejidad de los archivos, lo que genera tiempos de carga más rápidos y una experiencia de usuario más fluida.
-5. **¿Puedo aplicar múltiples opciones de exportación a la vez?**
-   - Sí, puedes configurar varios `PptxOptions` configuraciones para adaptar su proceso de exportación con precisión.
+
+**¿Puedo omitir otros tipos de enlaces en mi presentación?**  
+Actualmente, esta opción es específica para enlaces de JavaScript. Sin embargo, puedes explorar otras configuraciones de Aspose.Slides para tener un control más amplio sobre el contenido.
+
+**¿Qué pasa si encuentro errores durante la exportación?**  
+Verifique las rutas de los archivos y asegúrese de que la versión de su biblioteca sea compatible con la función. Consulte los registros de errores para obtener información detallada.
+
+**¿Esta función está disponible en todas las versiones de Aspose.Slides?**  
+La disponibilidad de funciones puede variar; consulte las últimas notas de la versión para obtener detalles sobre las funciones compatibles.
+
+**¿Cómo omitir enlaces mejora el rendimiento?**  
+Reduce el tamaño y la complejidad de los archivos, lo que genera tiempos de carga más rápidos y una experiencia de usuario más fluida.
+
+**¿Puedo aplicar múltiples opciones de exportación a la vez?**  
+Sí, puedes configurar varios `PptxOptions` configuraciones para adaptar su proceso de exportación con precisión.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

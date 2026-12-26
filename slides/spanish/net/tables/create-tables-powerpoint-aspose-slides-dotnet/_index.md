@@ -146,16 +146,21 @@ Al trabajar con Aspose.Slides para .NET, tenga en cuenta estos consejos:
 - Intente integrar Aspose.Slides en un proyecto o aplicación más grande.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo cambiar los estilos de tabla dinámicamente?**
-   - Sí, puede modificar las propiedades de la tabla en el código antes de guardar la presentación.
-2. **¿Es posible fusionar más de dos celdas?**
-   - Por supuesto. Ajusta los índices en `MergeCells` para rangos más amplios.
-3. **¿Qué pasa si encuentro un error de tiempo de ejecución con Aspose.Slides?**
-   - Asegúrese de que todas las dependencias estén correctamente instaladas y verifique [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para soluciones.
-4. **¿Cómo puedo dar formato al texto dentro de las celdas de una tabla?**
-   - Utilice el `TextFrame` Propiedad de una celda para aplicar estilos de fuente, tamaños y colores.
-5. **¿Existen limitaciones en el tamaño de la tabla con Aspose.Slides?**
-   - Si bien Aspose.Slides maneja bien presentaciones grandes, pruebe siempre el rendimiento con sus conjuntos de datos específicos.
+
+**¿Puedo cambiar los estilos de tabla dinámicamente?**  
+Sí, puede modificar las propiedades de la tabla en el código antes de guardar la presentación.
+
+**¿Es posible fusionar más de dos celdas?**  
+Por supuesto. Ajusta los índices en `MergeCells` para rangos más amplios.
+
+**¿Qué pasa si encuentro un error de tiempo de ejecución con Aspose.Slides?**  
+Asegúrese de que todas las dependencias estén correctamente instaladas y verifique [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para soluciones.
+
+**¿Cómo puedo dar formato al texto dentro de las celdas de una tabla?**  
+Utilice el `TextFrame` Propiedad de una celda para aplicar estilos de fuente, tamaños y colores.
+
+**¿Existen limitaciones en el tamaño de la tabla con Aspose.Slides?**  
+Si bien Aspose.Slides maneja bien presentaciones grandes, pruebe siempre el rendimiento con sus conjuntos de datos específicos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

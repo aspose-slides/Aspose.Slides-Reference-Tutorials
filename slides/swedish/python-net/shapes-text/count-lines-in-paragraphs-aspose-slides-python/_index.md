@@ -144,16 +144,20 @@ Utforska vidare genom att dyka ner i Aspose.Slides omfattande dokumentation elle
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd pip: `pip install aspose.slides`.
-2. **Kan jag använda Aspose.Slides utan att köpa något?**
-   - Ja, det finns en gratis provperiod tillgänglig.
-3. **Vad är syftet med att ändra formens bredd i radantalet?**
-   - Att ändra formens dimensioner kan ändra textbrytningen och påverka antalet rader.
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Hantera minne genom att kassera oanvända objekt och håll ditt bibliotek uppdaterat.
-5. **Var kan jag hitta fler resurser om Aspose.Slides för Python?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd pip: `pip install aspose.slides`.
+
+**Kan jag använda Aspose.Slides utan att köpa något?**  
+Ja, det finns en gratis provperiod tillgänglig.
+
+**Vad är syftet med att ändra formens bredd i radantalet?**  
+Att ändra formens dimensioner kan ändra textbrytningen och påverka antalet rader.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Hantera minne genom att kassera oanvända objekt och håll ditt bibliotek uppdaterat.
+
+**Var kan jag hitta fler resurser om Aspose.Slides för Python?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
 
 ## Resurser
 - **Dokumentation**: [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

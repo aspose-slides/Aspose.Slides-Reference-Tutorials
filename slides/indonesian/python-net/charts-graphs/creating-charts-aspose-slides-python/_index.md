@@ -158,16 +158,21 @@ Dalam tutorial ini, kami telah mempelajari cara membuat dan mengonfigurasi bagan
 **Langkah Berikutnya:** Cobalah menerapkan konsep-konsep ini dalam proyek dunia nyata untuk memperkuat pemahaman Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk mengunduh dan menginstalnya dengan mudah.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau mengajukan lisensi sementara.
-3. **Apakah mungkin untuk menyesuaikan label data bagan lebih lanjut?**
-   - Tentu saja! Anda dapat menjelajahi lebih banyak opsi pemformatan yang disediakan oleh API pustaka.
-4. **Apa saja masalah umum saat membuat grafik?**
-   - Pastikan semua titik data diformat dengan benar dan ditautkan ke seri yang sesuai.
-5. **Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Gunakan API yang komprehensif untuk integrasi yang mulus ke dalam proyek Python Anda yang sudah ada.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk mengunduh dan menginstalnya dengan mudah.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau mengajukan lisensi sementara.
+
+**Apakah mungkin untuk menyesuaikan label data bagan lebih lanjut?**  
+Tentu saja! Anda dapat menjelajahi lebih banyak opsi pemformatan yang disediakan oleh API pustaka.
+
+**Apa saja masalah umum saat membuat grafik?**  
+Pastikan semua titik data diformat dengan benar dan ditautkan ke seri yang sesuai.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Gunakan API yang komprehensif untuk integrasi yang mulus ke dalam proyek Python Anda yang sudah ada.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

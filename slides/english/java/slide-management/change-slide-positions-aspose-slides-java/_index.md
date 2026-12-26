@@ -151,20 +151,20 @@ Ready to try it out? Start experimenting with your projects today!
 
 ## FAQ Section
 
-1. **What if I encounter a file path error?**
-   - Double-check that your directory paths are correct and accessible by your application.
+**What if I encounter a file path error?**  
+Double-check that your directory paths are correct and accessible by your application.
 
-2. **Can I change multiple slides at once?**
-   - Yes, loop through the slide collection to adjust several slides in sequence.
+**Can I change multiple slides at once?**  
+Yes, loop through the slide collection to adjust several slides in sequence.
 
-3. **How do I revert changes made to slide positions?**
-   - Save a backup of your original presentation before making modifications.
+**How do I revert changes made to slide positions?**  
+Save a backup of your original presentation before making modifications.
 
-4. **What are some alternatives to Aspose.Slides for Java?**
-   - Consider Apache POI or JSlideShow, but note they may lack comprehensive features.
+**What are some alternatives to Aspose.Slides for Java?**  
+Consider Apache POI or JSlideShow, but note they may lack comprehensive features.
 
-5. **Is Aspose.Slides free to use?**
-   - The library offers a trial with limitations; purchasing is required for full functionality.
+**Is Aspose.Slides free to use?**  
+The library offers a trial with limitations; purchasing is required for full functionality.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)

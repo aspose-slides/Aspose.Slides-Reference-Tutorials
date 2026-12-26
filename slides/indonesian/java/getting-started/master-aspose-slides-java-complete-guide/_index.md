@@ -158,16 +158,21 @@ Anda kini telah menguasai dasar-dasar penggunaan Aspose.Slides untuk Java untuk 
 Siap membawa manajemen presentasi Anda ke tingkat berikutnya? Bereksperimenlah dengan lebih banyak fitur atau integrasikan Aspose.Slides ke dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani gambar besar secara efisien di Aspose.Slides?**
-   - Pertimbangkan untuk mengubah ukuran gambar sebelum menambahkannya ke slide untuk meningkatkan kinerja dan mengurangi penggunaan memori.
-2. **Bisakah Aspose.Slides digunakan untuk pemrosesan presentasi secara batch?**
-   - Ya, Anda dapat mengotomatiskan pembuatan atau modifikasi beberapa presentasi menggunakan loop dan operasi file I/O di Java.
-3. **Bagaimana jika presentasi saya macet saat memuat sejumlah besar slide?**
-   - Pastikan sistem Anda memiliki alokasi memori yang cukup untuk menangani file besar, dan optimalkan konten slide sesuai kebutuhan.
-4. **Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan pustaka atau API lain?**
-   - Ya, Anda dapat menggunakan Aspose.Slides bersama pustaka Java lainnya untuk fungsionalitas yang lebih baik.
-5. **Bagaimana cara mengatasi kesalahan saat menyimpan presentasi?**
-   - Periksa izin berkas dan pastikan direktori keluaran ditentukan dengan benar dalam kode Anda.
+
+**Bagaimana cara menangani gambar besar secara efisien di Aspose.Slides?**  
+Pertimbangkan untuk mengubah ukuran gambar sebelum menambahkannya ke slide untuk meningkatkan kinerja dan mengurangi penggunaan memori.
+
+**Bisakah Aspose.Slides digunakan untuk pemrosesan presentasi secara batch?**  
+Ya, Anda dapat mengotomatiskan pembuatan atau modifikasi beberapa presentasi menggunakan loop dan operasi file I/O di Java.
+
+**Bagaimana jika presentasi saya macet saat memuat sejumlah besar slide?**  
+Pastikan sistem Anda memiliki alokasi memori yang cukup untuk menangani file besar, dan optimalkan konten slide sesuai kebutuhan.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan pustaka atau API lain?**  
+Ya, Anda dapat menggunakan Aspose.Slides bersama pustaka Java lainnya untuk fungsionalitas yang lebih baik.
+
+**Bagaimana cara mengatasi kesalahan saat menyimpan presentasi?**  
+Periksa izin berkas dan pastikan direktori keluaran ditentukan dengan benar dalam kode Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

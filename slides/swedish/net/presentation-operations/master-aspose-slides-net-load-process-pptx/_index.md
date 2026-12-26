@@ -185,20 +185,20 @@ I den här handledningen har du lärt dig hur du använder Aspose.Slides .NET f�
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides .NET?**
-   - Det är ett bibliotek för att bearbeta PowerPoint-filer programmatiskt i .NET-applikationer.
+**Vad är Aspose.Slides .NET?**  
+Det är ett bibliotek för att bearbeta PowerPoint-filer programmatiskt i .NET-applikationer.
 
-2. **Hur får jag en licens för Aspose.Slides?**
-   - Du kan ansöka om ett tillfälligt körkort eller köpa ett permanent från [Asposes webbplats](https://purchase.aspose.com/buy).
+**Hur får jag en licens för Aspose.Slides?**  
+Du kan ansöka om ett tillfälligt körkort eller köpa ett permanent från [Asposes webbplats](https://purchase.aspose.com/buy).
 
-3. **Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för olika plattformar som Java, C++ och mer.
+**Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för olika plattformar som Java, C++ och mer.
 
-4. **Finns det en gräns för hur många bilder eller former jag kan bearbeta?**
-   - Aspose.Slides är utformat för att hantera stora presentationer effektivt, men prestandan kan variera beroende på systemresurser.
+**Finns det en gräns för hur många bilder eller former jag kan bearbeta?**  
+Aspose.Slides är utformat för att hantera stora presentationer effektivt, men prestandan kan variera beroende på systemresurser.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

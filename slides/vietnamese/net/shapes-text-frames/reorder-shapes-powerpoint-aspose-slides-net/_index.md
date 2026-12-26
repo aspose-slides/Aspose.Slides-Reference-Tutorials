@@ -101,16 +101,22 @@ Bạn đã học cách sử dụng Aspose.Slides cho .NET để sắp xếp lạ
 ### Các bước tiếp theo
 Khám phá thêm bằng cách thử nghiệm các kỹ thuật thao tác hình dạng khác hoặc tích hợp thư viện vào các hệ thống quản lý trình bày lớn hơn.
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sắp xếp lại các hình dạng theo một trình tự cụ thể không?**
-   - Vâng, sử dụng `Reorder` phương pháp xác định vị trí chính xác cho mỗi hình dạng.
-2. **Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi trình bày những bài thuyết trình lớn?**
-   - Tối ưu hóa mã bằng cách quản lý bộ nhớ và xử lý hiệu quả.
-3. **Tôi phải xử lý các bố cục slide khác nhau như thế nào?**
-   - Truy cập các slide cụ thể bằng cách sử dụng chỉ mục hoặc tên của slide trước khi áp dụng thay đổi.
-4. **Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**
-   - Có, nó hỗ trợ nhiều tình huống tích hợp khác nhau như thuyết trình dựa trên dữ liệu.
-5. **Tôi có thể tìm thêm ví dụ về thao tác hình dạng ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn và mẫu đầy đủ.
+
+**Tôi có thể sắp xếp lại các hình dạng theo một trình tự cụ thể không?**  
+Vâng, sử dụng `Reorder` phương pháp xác định vị trí chính xác cho mỗi hình dạng.
+
+**Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi trình bày những bài thuyết trình lớn?**  
+Tối ưu hóa mã bằng cách quản lý bộ nhớ và xử lý hiệu quả.
+
+**Tôi phải xử lý các bố cục slide khác nhau như thế nào?**  
+Truy cập các slide cụ thể bằng cách sử dụng chỉ mục hoặc tên của slide trước khi áp dụng thay đổi.
+
+**Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**  
+Có, nó hỗ trợ nhiều tình huống tích hợp khác nhau như thuyết trình dựa trên dữ liệu.
+
+**Tôi có thể tìm thêm ví dụ về thao tác hình dạng ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn và mẫu đầy đủ.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải xuống:** [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/net/)

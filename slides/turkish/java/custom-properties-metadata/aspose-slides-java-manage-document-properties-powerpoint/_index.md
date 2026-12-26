@@ -122,16 +122,22 @@ En iyi performansı sağlamak için:
 Artık Aspose.Slides for Java kullanarak PowerPoint'te özel belge özelliklerini nasıl ekleyeceğinizi, erişeceğinizi ve kaldıracağınızı öğrendiniz. Bu beceriler, sunum meta verilerini etkili bir şekilde yönetmenize yardımcı olacak ve özelleştirilmiş içerik sunma yeteneğinizi artıracaktır.
 Sonraki adımlar? Bu teknikleri projelerinize entegre etmeyi deneyin veya Aspose.Slides for Java'nın daha fazla özelliğini keşfedin. İyi kodlamalar!
 ## SSS Bölümü
-1. **Dize olmayan özellikler ekleyebilir miyim?**
-   - Evet, Aspose.Slides tam sayılar ve dizeler de dahil olmak üzere çeşitli veri türlerini destekler.
-2. **Özel bir özellik zaten mevcutsa ne olur?**
-   - Mevcut özellik, ayarladığınız yeni değerle üzerine yazılacaktır.
-3. **Büyük sunumları nasıl yönetirim?**
-   - Gereksiz özellikleri azaltarak ve belleği etkin bir şekilde yöneterek optimize edin.
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz denemeyle başlayabilir veya tüm özelliklere erişim için geçici lisans talebinde bulunabilirsiniz.
-5. **Bunu diğer sistemlerle entegre edebilir miyim?**
-   - Evet, özel mülkler diğer yazılım çözümleriyle entegrasyon noktası olarak kullanılabilir.
+
+**Dize olmayan özellikler ekleyebilir miyim?**  
+Evet, Aspose.Slides tam sayılar ve dizeler de dahil olmak üzere çeşitli veri türlerini destekler.
+
+**Özel bir özellik zaten mevcutsa ne olur?**  
+Mevcut özellik, ayarladığınız yeni değerle üzerine yazılacaktır.
+
+**Büyük sunumları nasıl yönetirim?**  
+Gereksiz özellikleri azaltarak ve belleği etkin bir şekilde yöneterek optimize edin.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz denemeyle başlayabilir veya tüm özelliklere erişim için geçici lisans talebinde bulunabilirsiniz.
+
+**Bunu diğer sistemlerle entegre edebilir miyim?**  
+Evet, özel mülkler diğer yazılım çözümleriyle entegrasyon noktası olarak kullanılabilir.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)
 - **İndirmek:** [En Son Aspose.Slides Sürümü](https://releases.aspose.com/slides/java/)

@@ -165,16 +165,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides Diagramme in .NET-Präsentation
 - Integrieren Sie Aspose.Slides in vorhandene .NET-Anwendungen zur automatischen Berichterstellung.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck von Aspose.Slides?**
-   - Es wird zum programmgesteuerten Erstellen, Ändern und Verwalten von Präsentationen in .NET-Umgebungen verwendet.
-2. **Kann ich Diagrammtypen mit Aspose.Slides anpassen?**
-   - Ja, Sie können verschiedene Diagrammtypen hinzufügen, darunter Balken-, Linien-, Kreisdiagramme usw., wobei Anpassungsoptionen verfügbar sind.
-3. **Wie gehe ich mit großen Datensätzen in Diagrammen um?**
-   - Optimieren Sie Ihre Datenpunkte und ziehen Sie in Erwägung, Daten für eine bessere Leistung zusammenzufassen.
-4. **Gibt es Unterstützung für andere Microsoft Office-Formate?**
-   - Ja, Aspose.Slides unterstützt die Konvertierung zwischen verschiedenen Office-Formaten wie PowerPoint zu PDF.
-5. **Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**
-   - Der [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) ist eine großartige Ressource für Unterstützung und Diskussionen.
+
+**Was ist der Hauptzweck von Aspose.Slides?**  
+Es wird zum programmgesteuerten Erstellen, Ändern und Verwalten von Präsentationen in .NET-Umgebungen verwendet.
+
+**Kann ich Diagrammtypen mit Aspose.Slides anpassen?**  
+Ja, Sie können verschiedene Diagrammtypen hinzufügen, darunter Balken-, Linien-, Kreisdiagramme usw., wobei Anpassungsoptionen verfügbar sind.
+
+**Wie gehe ich mit großen Datensätzen in Diagrammen um?**  
+Optimieren Sie Ihre Datenpunkte und ziehen Sie in Erwägung, Daten für eine bessere Leistung zusammenzufassen.
+
+**Gibt es Unterstützung für andere Microsoft Office-Formate?**  
+Ja, Aspose.Slides unterstützt die Konvertierung zwischen verschiedenen Office-Formaten wie PowerPoint zu PDF.
+
+**Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**  
+Der [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) ist eine großartige Ressource für Unterstützung und Diskussionen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

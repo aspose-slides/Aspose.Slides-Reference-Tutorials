@@ -163,20 +163,21 @@ Door de vormuitlijning onder de knie te krijgen met Aspose.Slides voor .NET, kun
 Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Implementeer deze oplossingen vandaag nog in je projecten!
 
 ## FAQ-sectie (H2)
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Installeer het via NuGet met behulp van `Install-Package Aspose.Slides`.
 
-2. **Kan ik vormen binnen een groepsvorm selectief uitlijnen?**
-   - Ja, gebruik de `AlignShapes` methode met specifieke indexen.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Installeer het via NuGet met behulp van `Install-Package Aspose.Slides`.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Slides?**
-   - Zorg voor de juiste versiecompatibiliteit en beheer de verwijdering van objecten om geheugenlekken te voorkomen.
+**Kan ik vormen binnen een groepsvorm selectief uitlijnen?**  
+Ja, gebruik de `AlignShapes` methode met specifieke indexen.
 
-4. **Hoe kan ik een tijdelijke licentie krijgen voor volledige toegang tot de functies?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de website van Aspose.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Slides?**  
+Zorg voor de juiste versiecompatibiliteit en beheer de verwijdering van objecten om geheugenlekken te voorkomen.
 
-5. **Waar kan ik meer bronnen of documentatie vinden?**
-   - Uitchecken [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/).
+**Hoe kan ik een tijdelijke licentie krijgen voor volledige toegang tot de functies?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de website van Aspose.
+
+**Waar kan ik meer bronnen of documentatie vinden?**  
+Uitchecken [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/).
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde handleidingen en referenties op [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net)

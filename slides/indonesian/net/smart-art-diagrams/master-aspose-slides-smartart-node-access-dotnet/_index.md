@@ -152,16 +152,21 @@ Aspose.Slides dapat digunakan dalam berbagai skenario dunia nyata:
 Anda telah mempelajari cara memuat dan menelusuri presentasi, mengakses simpul SmartArt, dan mengekstrak detailnya menggunakan Aspose.Slides for .NET. Keterampilan ini dapat meningkatkan kemampuan Anda secara signifikan untuk mengotomatiskan tugas manipulasi presentasi dalam lingkungan .NET. Jelajahi fitur pustaka yang lebih canggih untuk lebih memperluas kemampuan Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya memanipulasi slide PowerPoint tanpa memuatnya seluruhnya?**
-   - Ya, dengan memuat bagian presentasi secara selektif menggunakan fitur muat parsial Aspose.Slides.
-2. **Bagaimana cara menangani pengecualian saat mengakses node di SmartArt?**
-   - Terapkan blok try-catch di sekitar logika akses node Anda untuk menangani kesalahan dengan baik.
-3. **Apakah mungkin membuat SmartArt dari awal dengan Aspose.Slides?**
-   - Tentu saja, Anda dapat membuat dan menyesuaikan objek SmartArt baru secara terprogram.
-4. **Bisakah saya mengonversi presentasi ke dalam format berbeda menggunakan Aspose.Slides?**
-   - Ya, Aspose.Slides mendukung konversi ke berbagai format seperti PDF, gambar, dll.
-5. **Bagaimana cara memperbarui presentasi yang disimpan di cloud?**
-   - Integrasikan dengan API penyimpanan cloud dan gunakan Aspose.Slides untuk memproses file langsung dari cloud.
+
+**Bisakah saya memanipulasi slide PowerPoint tanpa memuatnya seluruhnya?**  
+Ya, dengan memuat bagian presentasi secara selektif menggunakan fitur muat parsial Aspose.Slides.
+
+**Bagaimana cara menangani pengecualian saat mengakses node di SmartArt?**  
+Terapkan blok try-catch di sekitar logika akses node Anda untuk menangani kesalahan dengan baik.
+
+**Apakah mungkin membuat SmartArt dari awal dengan Aspose.Slides?**  
+Tentu saja, Anda dapat membuat dan menyesuaikan objek SmartArt baru secara terprogram.
+
+**Bisakah saya mengonversi presentasi ke dalam format berbeda menggunakan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung konversi ke berbagai format seperti PDF, gambar, dll.
+
+**Bagaimana cara memperbarui presentasi yang disimpan di cloud?**  
+Integrasikan dengan API penyimpanan cloud dan gunakan Aspose.Slides untuk memproses file langsung dari cloud.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi API Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

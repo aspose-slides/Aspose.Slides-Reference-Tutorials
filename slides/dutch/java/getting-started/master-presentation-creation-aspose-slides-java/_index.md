@@ -156,16 +156,20 @@ Als u de mogelijkheden ervan verder wilt verkennen, kunt u zich verdiepen in gea
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides op andere platforms gebruiken?**
-   - Ja, Aspose.Slides is beschikbaar voor .NET en andere talen.
-2. **In welke formaten kan ik presentaties opslaan met Aspose.Slides Java?**
-   - U kunt in verschillende formaten opslaan, waaronder PPTX, PDF, PNG, enz.
-3. **Zit er een limiet aan het aantal dia's dat ik programmatisch kan maken?**
-   - Nee, u kunt zoveel dia's maken als uw systeembronnen toelaten.
-4. **Hoe regel ik licenties voor Aspose.Slides Java?**
-   - Begin met een proeflicentie of koop een volledige licentie via hun website.
-5. **Kan Aspose.Slides worden geïntegreerd met cloudservices?**
-   - Ja, het kan worden geïntegreerd in verschillende cloudomgevingen en workflows.
+**Kan ik Aspose.Slides op andere platforms gebruiken?**  
+Ja, Aspose.Slides is beschikbaar voor .NET en andere talen.
+
+**In welke formaten kan ik presentaties opslaan met Aspose.Slides Java?**  
+U kunt in verschillende formaten opslaan, waaronder PPTX, PDF, PNG, enz.
+
+**Zit er een limiet aan het aantal dia's dat ik programmatisch kan maken?**  
+Nee, u kunt zoveel dia's maken als uw systeembronnen toelaten.
+
+**Hoe regel ik licenties voor Aspose.Slides Java?**  
+Begin met een proeflicentie of koop een volledige licentie via hun website.
+
+**Kan Aspose.Slides worden geïntegreerd met cloudservices?**  
+Ja, het kan worden geïntegreerd in verschillende cloudomgevingen en workflows.
 
 ## Bronnen
 - [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

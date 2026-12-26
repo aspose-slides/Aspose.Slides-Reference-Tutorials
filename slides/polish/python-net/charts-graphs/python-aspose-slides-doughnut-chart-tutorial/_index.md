@@ -157,16 +157,21 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Slides:
 Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć dynamiczne wykresy pierścieniowe za pomocą Aspose.Slides dla Pythona. Te wizualizacje mogą ulepszyć Twoje prezentacje, czyniąc dane bardziej przyswajalnymi i angażującymi. Kontynuuj eksplorację funkcji biblioteki, aby dalej dostosowywać i optymalizować swoje wykresy.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej w celach ewaluacyjnych.
-2. **Jak zmienić kolory wykresu w Aspose.Slides?**
-   - Użyj `fill_format` Właściwość umożliwiająca ustawienie pożądanego koloru dla elementów wykresu.
-3. **Czy można eksportować wykresy jako obrazy?**
-   - Tak, możesz renderować slajdy zawierające wykresy do formatów graficznych, korzystając z funkcji renderowania dostępnych w bibliotece.
-4. **Jakie są najczęstsze problemy występujące przy dodawaniu wykresów?**
-   - Przed próbą zapisania lub wyświetlenia wykresu upewnij się, że wszystkie punkty danych i kategorie zostały poprawnie dodane.
-5. **Czy mogę zintegrować Aspose.Slides z innymi bibliotekami Pythona?**
-   - Oczywiście! Możesz używać go razem z bibliotekami takimi jak Pandas, aby zwiększyć możliwości manipulacji danymi.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej w celach ewaluacyjnych.
+
+**Jak zmienić kolory wykresu w Aspose.Slides?**  
+Użyj `fill_format` Właściwość umożliwiająca ustawienie pożądanego koloru dla elementów wykresu.
+
+**Czy można eksportować wykresy jako obrazy?**  
+Tak, możesz renderować slajdy zawierające wykresy do formatów graficznych, korzystając z funkcji renderowania dostępnych w bibliotece.
+
+**Jakie są najczęstsze problemy występujące przy dodawaniu wykresów?**  
+Przed próbą zapisania lub wyświetlenia wykresu upewnij się, że wszystkie punkty danych i kategorie zostały poprawnie dodane.
+
+**Czy mogę zintegrować Aspose.Slides z innymi bibliotekami Pythona?**  
+Oczywiście! Możesz używać go razem z bibliotekami takimi jak Pandas, aby zwiększyć możliwości manipulacji danymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

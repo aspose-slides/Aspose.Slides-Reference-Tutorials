@@ -145,16 +145,20 @@ def insert_cloned_slide（目標，來源，索引）：
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 使用 Python 以程式設計方式管理 PowerPoint 文件的函式庫。
-2. **如何處理 Aspose.Slides 的許可？**
-   - 從免費試用開始，申請臨時許可證，或根據您的需求購買許可證。
-3. **我可以一次克隆多張投影片嗎？**
-   - 是的，遍歷幻燈片集合併使用 `insert_clone` 對於每個所需的幻燈片。
-4. **如果我複製的投影片沒有出現在預期的位置怎麼辦？**
-   - 驗證在指定位置時是否使用從零開始的索引。
-5. **Aspose.Slides 是否與所有版本的 PowerPoint 相容？**
-   - 是的，它支援多種 PowerPoint 格式。
+**什麼是 Aspose.Slides for Python？**  
+使用 Python 以程式設計方式管理 PowerPoint 文件的函式庫。
+
+**如何處理 Aspose.Slides 的許可？**  
+從免費試用開始，申請臨時許可證，或根據您的需求購買許可證。
+
+**我可以一次克隆多張投影片嗎？**  
+是的，遍歷幻燈片集合併使用 `insert_clone` 對於每個所需的幻燈片。
+
+**如果我複製的投影片沒有出現在預期的位置怎麼辦？**  
+驗證在指定位置時是否使用從零開始的索引。
+
+**Aspose.Slides 是否與所有版本的 PowerPoint 相容？**  
+是的，它支援多種 PowerPoint 格式。
 
 ## 資源
 

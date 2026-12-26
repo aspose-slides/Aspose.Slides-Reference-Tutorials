@@ -132,16 +132,20 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 
 ## 常见问题解答部分
 
-1. **如何在 Linux 上安装 Aspose.Slides？**
-   - 使用 .NET CLI `dotnet add package Aspose.Slides` 或您首选的包管理器。
-2. **我可以使用 Aspose.Slides 管理 PDF 中的字体吗？**
-   - 是的，Aspose 还提供了用于 PDF 字体管理的专用库。
-3. **如果字体没有在检索到的字体数组中列出怎么办？**
-   - 确保所有幻灯片都已加载，并检查是否有嵌入的图像或图形可能使用不同的字体。
-4. **如何高效地处理大型演示文稿？**
-   - 一次处理一张幻灯片，并在不再需要物体时立即将其丢弃。
-5. **有没有办法跨多个文件自动更新字体？**
-   - 使用批处理脚本在整个演示文稿库中一致地应用更改。
+**如何在 Linux 上安装 Aspose.Slides？**  
+使用 .NET CLI `dotnet add package Aspose.Slides` 或您首选的包管理器。
+
+**我可以使用 Aspose.Slides 管理 PDF 中的字体吗？**  
+是的，Aspose 还提供了用于 PDF 字体管理的专用库。
+
+**如果字体没有在检索到的字体数组中列出怎么办？**  
+确保所有幻灯片都已加载，并检查是否有嵌入的图像或图形可能使用不同的字体。
+
+**如何高效地处理大型演示文稿？**  
+一次处理一张幻灯片，并在不再需要物体时立即将其丢弃。
+
+**有没有办法跨多个文件自动更新字体？**  
+使用批处理脚本在整个演示文稿库中一致地应用更改。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

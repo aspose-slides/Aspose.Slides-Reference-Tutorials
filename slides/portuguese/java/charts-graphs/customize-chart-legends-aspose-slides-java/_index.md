@@ -211,20 +211,21 @@ Agora você sabe como **alterar a cor da fonte da legenda** e **modificar o text
 Pronto para elevar suas apresentações? Implemente as etapas acima e veja a diferença instantaneamente!
 
 ## Seção de Perguntas Frequentes
-1. **Como altero a cor do texto de uma entrada da legenda?**  
-   Use `getFillFormat().setFillType(FillType.Solid)` e depois `setSolidFillColor(Color.SUA_COR)` no formato de texto da entrada da legenda.
 
-2. **Posso aplicar essas alterações a todas as legendas de uma apresentação?**  
-   Sim – itere por cada slide, localize cada gráfico e atualize suas entradas de legenda dentro de um loop.
+**Como altero a cor do texto de uma entrada da legenda?**  
+Use `getFillFormat().setFillType(FillType.Solid)` e depois `setSolidFillColor(Color.SUA_COR)` no formato de texto da entrada da legenda.
 
-3. **É possível ajustar dinamicamente o tamanho da fonte com base no comprimento do texto?**  
-   Você pode calcular o tamanho necessário com `TextFrame.getTextFrameFormat().getFontHeight()` e defini‑lo via `setFontHeight(double)`.
+**Posso aplicar essas alterações a todas as legendas de uma apresentação?**  
+Sim – itere por cada slide, localize cada gráfico e atualize suas entradas de legenda dentro de um loop.
 
-4. **E se eu encontrar problemas com a indexação das entradas da legenda?**  
-   Verifique se o índice usado corresponde à ordem das séries; lembre‑se de que os índices começam em zero.
+**É possível ajustar dinamicamente o tamanho da fonte com base no comprimento do texto?**  
+Você pode calcular o tamanho necessário com `TextFrame.getTextFrameFormat().getFontHeight()` e defini‑lo via `setFontHeight(double)`.
 
-5. **Onde encontro mais exemplos do Aspose.Slides?**  
-   Explore a [Documentação da Aspose](https://reference.aspose.com/slides/java/) para guias abrangentes e referências de API.
+**E se eu encontrar problemas com a indexação das entradas da legenda?**  
+Verifique se o índice usado corresponde à ordem das séries; lembre‑se de que os índices começam em zero.
+
+**Onde encontro mais exemplos do Aspose.Slides?**  
+Explore a [Documentação da Aspose](https://reference.aspose.com/slides/java/) para guias abrangentes e referências de API.
 
 **Perguntas e Respostas Adicionais**
 

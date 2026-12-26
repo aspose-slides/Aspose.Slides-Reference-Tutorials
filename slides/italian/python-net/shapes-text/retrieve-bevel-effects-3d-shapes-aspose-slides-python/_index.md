@@ -131,20 +131,20 @@ Questo tutorial ti ha permesso di gestire le proprietà di smussatura nelle form
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una libreria che consente la manipolazione di file PowerPoint a livello di programmazione con Python.
+**Che cos'è Aspose.Slides per Python?**  
+Una libreria che consente la manipolazione di file PowerPoint a livello di programmazione con Python.
 
-2. **Come faccio a installare Aspose.Slides?**
-   - Installa tramite pip: `pip install aspose.slides`.
+**Come faccio a installare Aspose.Slides?**  
+Installa tramite pip: `pip install aspose.slides`.
 
-3. **Posso utilizzare questa funzionalità senza acquistare Aspose.Slides?**
-   - Sì, inizia con una prova gratuita per testarne la funzionalità.
+**Posso utilizzare questa funzionalità senza acquistare Aspose.Slides?**  
+Sì, inizia con una prova gratuita per testarne la funzionalità.
 
-4. **Cosa sono le proprietà smussatura in PowerPoint?**
-   - Aggiungono profondità e consistenza modificando i bordi delle forme.
+**Cosa sono le proprietà smussatura in PowerPoint?**  
+Aggiungono profondità e consistenza modificando i bordi delle forme.
 
-5. **Come faccio a gestire più diapositive o forme?**
-   - Utilizza i cicli per scorrere le diapositive e le forme all'interno dei file della presentazione.
+**Come faccio a gestire più diapositive o forme?**  
+Utilizza i cicli per scorrere le diapositive e le forme all'interno dei file della presentazione.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

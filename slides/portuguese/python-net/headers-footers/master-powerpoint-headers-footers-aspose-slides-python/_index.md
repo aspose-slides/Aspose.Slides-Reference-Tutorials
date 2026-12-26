@@ -155,20 +155,20 @@ Experimente implementar essas técnicas de gerenciamento de cabeçalhos e rodap�
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa que permite a manipulação de arquivos do PowerPoint programaticamente.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa que permite a manipulação de arquivos do PowerPoint programaticamente.
 
-2. **Posso gerenciar cabeçalhos e rodapés em vários slides facilmente?**
-   - Sim, usando as configurações de slides das notas principais, você pode aplicar alterações a todos os slides simultaneamente.
+**Posso gerenciar cabeçalhos e rodapés em vários slides facilmente?**  
+Sim, usando as configurações de slides das notas principais, você pode aplicar alterações a todos os slides simultaneamente.
 
-3. **É possível definir texto personalizado para slides individuais?**
-   - Com certeza, o gerenciador de cabeçalho/rodapé de cada slide permite uma personalização única.
+**É possível definir texto personalizado para slides individuais?**  
+Com certeza, o gerenciador de cabeçalho/rodapé de cada slide permite uma personalização única.
 
-4. **Como instalo o Aspose.Slides para Python?**
-   - Use o comando pip: `pip install aspose.slides`.
+**Como instalo o Aspose.Slides para Python?**  
+Use o comando pip: `pip install aspose.slides`.
 
-5. **Posso usar o Aspose.Slides sem uma licença?**
-   - Você pode começar com uma avaliação gratuita, mas para obter todos os recursos, é recomendável obter uma licença.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Você pode começar com uma avaliação gratuita, mas para obter todos os recursos, é recomendável obter uma licença.
 
 ## Recursos
 

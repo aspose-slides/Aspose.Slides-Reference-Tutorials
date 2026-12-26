@@ -124,20 +124,20 @@ Nästa steg inkluderar att utforska fler funktioner i Aspose.Slides och integrer
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett bibliotek för att hantera PowerPoint-presentationer programmatiskt med hjälp av .NET.
+**Vad är Aspose.Slides?**  
+Ett bibliotek för att hantera PowerPoint-presentationer programmatiskt med hjälp av .NET.
 
-2. **Hur installerar jag Aspose.Slides?**
-   - Använd de medföljande installationskommandona i pakethanteraren i din utvecklingsmiljö.
+**Hur installerar jag Aspose.Slides?**  
+Använd de medföljande installationskommandona i pakethanteraren i din utvecklingsmiljö.
 
-3. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, en testversion finns tillgänglig för att testa kärnfunktionerna.
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, en testversion finns tillgänglig för att testa kärnfunktionerna.
 
-4. **Påverkar den här metoden andra presentationsfunktioner?**
-   - Nej, det påverkar bara genereringen av miniatyrbilder under sparningar.
+**Påverkar den här metoden andra presentationsfunktioner?**  
+Nej, det påverkar bara genereringen av miniatyrbilder under sparningar.
 
-5. **Vad händer om mina presentationer har anpassade miniatyrbilder?**
-   - Den här inställningen bevarar befintliga miniatyrbilder genom att inte skriva över dem.
+**Vad händer om mina presentationer har anpassade miniatyrbilder?**  
+Den här inställningen bevarar befintliga miniatyrbilder genom att inte skriva över dem.
 
 ## Resurser
 

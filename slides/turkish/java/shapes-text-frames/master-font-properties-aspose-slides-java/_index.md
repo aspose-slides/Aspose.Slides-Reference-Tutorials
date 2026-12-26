@@ -119,16 +119,21 @@ Daha dinamik sunumlar oluşturmak için Aspose.Slides'ın sunduğu slayt geçiş
 Öğrendiklerinizi uygulamaya hazır mısınız? Bu teknikleri bir sonraki projenizde uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Yeni bir yazı tipi stili nasıl eklerim?**
-   - Kullanmak `FontData` yeni yazı tipi ailesini belirlemek ve yukarıda gösterildiği gibi bölümlere uygulamak için.
-2. **Birden fazla bölümün metin rengini aynı anda değiştirebilir miyim?**
-   - Evet, değişiklikleri toplu olarak uygulamak için bir paragrafın veya slaytın bölümleri arasında geçiş yapın.
-3. **Sunumum doğru şekilde kaydedilmezse ne olur?**
-   - Dosya yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun.
-4. **Yazı tipi kullanılabilirliği sorunlarını nasıl çözebilirim?**
-   - Yazı tiplerinin sisteminizde yüklü olduğundan emin olun; aksi takdirde Aspose.Slides içindeki yedek seçenekleri kullanın.
-5. **Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**
-   - Doğrudan önizlemeler kullanılamıyor olsa da, programlı değişiklikler yaptıktan sonra sunuları doğrulamak için PowerPoint'te manuel olarak açabilirsiniz.
+
+**Yeni bir yazı tipi stili nasıl eklerim?**  
+Kullanmak `FontData` yeni yazı tipi ailesini belirlemek ve yukarıda gösterildiği gibi bölümlere uygulamak için.
+
+**Birden fazla bölümün metin rengini aynı anda değiştirebilir miyim?**  
+Evet, değişiklikleri toplu olarak uygulamak için bir paragrafın veya slaytın bölümleri arasında geçiş yapın.
+
+**Sunumum doğru şekilde kaydedilmezse ne olur?**  
+Dosya yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun.
+
+**Yazı tipi kullanılabilirliği sorunlarını nasıl çözebilirim?**  
+Yazı tiplerinin sisteminizde yüklü olduğundan emin olun; aksi takdirde Aspose.Slides içindeki yedek seçenekleri kullanın.
+
+**Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
+Doğrudan önizlemeler kullanılamıyor olsa da, programlı değişiklikler yaptıktan sonra sunuları doğrulamak için PowerPoint'te manuel olarak açabilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

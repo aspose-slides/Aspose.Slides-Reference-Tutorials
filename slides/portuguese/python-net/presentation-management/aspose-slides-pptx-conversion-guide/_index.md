@@ -176,20 +176,20 @@ Para explorar ainda mais os recursos do Aspose.Slides, considere experimentar re
 
 ## Seção de perguntas frequentes
 
-1. **O que é conformidade com PDF/A?**
-   - PDF/A é uma versão padronizada pela ISO do Portable Document Format (PDF), especializada para preservação digital.
+**O que é conformidade com PDF/A?**  
+PDF/A é uma versão padronizada pela ISO do Portable Document Format (PDF), especializada para preservação digital.
 
-2. **Posso usar o Aspose.Slides com outras linguagens de programação?**
-   - Sim, a Aspose oferece bibliotecas para .NET, Java e muito mais. Confira suas [documentação](https://reference.aspose.com/slides/python-net/) para mais detalhes.
+**Posso usar o Aspose.Slides com outras linguagens de programação?**  
+Sim, a Aspose oferece bibliotecas para .NET, Java e muito mais. Confira suas [documentação](https://reference.aspose.com/slides/python-net/) para mais detalhes.
 
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Utilize o processamento em lote e otimize as configurações de exportação para gerenciar o uso de memória de forma eficaz.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Utilize o processamento em lote e otimize as configurações de exportação para gerenciar o uso de memória de forma eficaz.
 
-4. **Quais são os requisitos de sistema para o Aspose.Slides?**
-   - Requer um ambiente Python (versão 3.6 ou superior) e pode ser instalado via pip.
+**Quais são os requisitos de sistema para o Aspose.Slides?**  
+Requer um ambiente Python (versão 3.6 ou superior) e pode ser instalado via pip.
 
-5. **Posso integrar o Aspose.Slides com serviços de nuvem?**
-   - Sim, o Aspose fornece APIs que facilitam a integração com diversas plataformas de nuvem.
+**Posso integrar o Aspose.Slides com serviços de nuvem?**  
+Sim, o Aspose fornece APIs que facilitam a integração com diversas plataformas de nuvem.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

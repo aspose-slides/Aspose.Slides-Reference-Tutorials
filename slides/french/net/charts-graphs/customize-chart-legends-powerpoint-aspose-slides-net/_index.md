@@ -153,16 +153,21 @@ Pour optimiser les performances lorsque vous travaillez avec Aspose.Slides :
 Personnaliser les légendes des graphiques avec Aspose.Slides pour .NET peut améliorer considérablement l'attrait visuel et la valeur informative de votre présentation. En suivant ce guide, vous avez appris à définir efficacement des options de légende personnalisées et à intégrer des formes dans vos présentations PowerPoint. Explorez les fonctionnalités d'Aspose.Slides pour améliorer encore vos présentations.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour .NET ?**  
-   Utilisez NuGet ou la console du gestionnaire de packages comme décrit dans la section de configuration.
-2. **Puis-je personnaliser d’autres propriétés de graphique à l’aide d’Aspose.Slides ?**  
-   Oui, vous pouvez modifier divers aspects tels que les couleurs, les polices et les points de données.
-3. **Quels sont les problèmes courants lors de la définition des légendes ?**  
-   Assurez-vous que les dimensions de la légende ne dépassent pas les limites du graphique pour éviter les chevauchements.
-4. **Existe-t-il un moyen d’ajouter d’autres formes en plus des rectangles ?**  
-   Absolument ! Aspose.Slides prend en charge de nombreux types de formes, comme les ellipses, les lignes, etc.
-5. **Comment puis-je gérer efficacement de grandes présentations ?**  
-   Utilisez les fonctionnalités de gestion de la mémoire d'Aspose et gardez les diapositives concises dans la mesure du possible.
+
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez NuGet ou la console du gestionnaire de packages comme décrit dans la section de configuration.
+
+**Puis-je personnaliser d’autres propriétés de graphique à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez modifier divers aspects tels que les couleurs, les polices et les points de données.
+
+**Quels sont les problèmes courants lors de la définition des légendes ?**  
+Assurez-vous que les dimensions de la légende ne dépassent pas les limites du graphique pour éviter les chevauchements.
+
+**Existe-t-il un moyen d’ajouter d’autres formes en plus des rectangles ?**  
+Absolument ! Aspose.Slides prend en charge de nombreux types de formes, comme les ellipses, les lignes, etc.
+
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Utilisez les fonctionnalités de gestion de la mémoire d'Aspose et gardez les diapositives concises dans la mesure du possible.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -143,20 +143,21 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 애니메이션 추가나 차트 스타일 사용자 지정 등 Aspose.Slides의 다양한 기능을 살펴보고 프레젠테이션을 더욱 향상시켜 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 지시에 따라 요청하세요.
-   
-2. **이 방법을 다른 차트 유형에도 사용할 수 있나요?**
-   - 네, Aspose.Slides가 지원하는 다른 차트 유형에도 비슷한 논리를 적용할 수 있습니다.
 
-3. **데이터 소스가 PowerPoint 파일이 아닌 경우는 어떻게 되나요?**
-   - 이러한 방법을 적용하기 전에 먼저 데이터를 프레젠테이션 형식으로 만들거나 가져올 수 있습니다.
+**Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 지시에 따라 요청하세요.
 
-4. **JDK 16보다 이전 버전의 Java도 지원되나요?**
-   - 확인하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 호환성에 대한 자세한 내용은 다음을 참조하세요.
+**이 방법을 다른 차트 유형에도 사용할 수 있나요?**  
+네, Aspose.Slides가 지원하는 다른 차트 유형에도 비슷한 논리를 적용할 수 있습니다.
 
-5. **Aspose.Slides의 문제를 해결하려면 어떻게 해야 하나요?**
-   - 를 참조하십시오 [지원 포럼](https://forum.aspose.com/c/slides/11) 또는 공식 문서를 참조하여 지침을 확인하세요.
+**데이터 소스가 PowerPoint 파일이 아닌 경우는 어떻게 되나요?**  
+이러한 방법을 적용하기 전에 먼저 데이터를 프레젠테이션 형식으로 만들거나 가져올 수 있습니다.
+
+**JDK 16보다 이전 버전의 Java도 지원되나요?**  
+확인하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 호환성에 대한 자세한 내용은 다음을 참조하세요.
+
+**Aspose.Slides의 문제를 해결하려면 어떻게 해야 하나요?**  
+를 참조하십시오 [지원 포럼](https://forum.aspose.com/c/slides/11) 또는 공식 문서를 참조하여 지침을 확인하세요.
 
 ## 자원
 - 선적 서류 비치: [Aspose.Slides Java API 참조](https://reference.aspose.com/slides/java/)

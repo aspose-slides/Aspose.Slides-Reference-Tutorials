@@ -151,20 +151,20 @@ Envisagez d’explorer davantage de fonctionnalités d’Aspose.Slides ou d’in
 
 ## Section FAQ
 
-1. **Comment convertir plusieurs présentations à la fois ?**
-   - Parcourez un répertoire contenant vos présentations, en appliquant la fonction de conversion à chaque fichier.
+**Comment convertir plusieurs présentations à la fois ?**  
+Parcourez un répertoire contenant vos présentations, en appliquant la fonction de conversion à chaque fichier.
 
-2. **Puis-je personnaliser plus que la simple mise en page des diapositives ?**
-   - Oui, Aspose.Slides permet diverses options de personnalisation, notamment les polices, les couleurs et les filigranes.
+**Puis-je personnaliser plus que la simple mise en page des diapositives ?**  
+Oui, Aspose.Slides permet diverses options de personnalisation, notamment les polices, les couleurs et les filigranes.
 
-3. **Que faire si ma présentation contient des éléments multimédias ?**
-   - Le multimédia est généralement converti en représentations d'images dans le PDF.
+**Que faire si ma présentation contient des éléments multimédias ?**  
+Le multimédia est généralement converti en représentations d'images dans le PDF.
 
-4. **Existe-t-il un moyen de prévisualiser le document avant de l’enregistrer ?**
-   - Bien qu'Aspose.Slides ne prenne pas directement en charge les aperçus, vous pouvez enregistrer les sorties intermédiaires pour révision.
+**Existe-t-il un moyen de prévisualiser le document avant de l’enregistrer ?**  
+Bien qu'Aspose.Slides ne prenne pas directement en charge les aperçus, vous pouvez enregistrer les sorties intermédiaires pour révision.
 
-5. **Comment gérer les présentations avec un formatage complexe ?**
-   - Testez d’abord votre processus de conversion sur de petits échantillons et ajustez les paramètres selon vos besoins.
+**Comment gérer les présentations avec un formatage complexe ?**  
+Testez d’abord votre processus de conversion sur de petits échantillons et ajustez les paramètres selon vos besoins.
 
 ## Ressources
 

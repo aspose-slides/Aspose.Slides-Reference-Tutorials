@@ -161,16 +161,21 @@ En este tutorial, explicamos cómo agregar gráficos y líneas personalizadas a 
 **Llamada a la acción:** ¡Intenta implementar estas soluciones en tu próxima presentación de proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite la manipulación programática de presentaciones de PowerPoint.
-2. **¿Cómo puedo empezar con una licencia temporal?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia de prueba gratuita.
-3. **¿Puede Aspose.Slides manejar grandes conjuntos de datos en gráficos?**
-   - Sí, pero asegúrese de optimizar el manejo de datos para lograr un rendimiento eficiente.
-4. **¿Qué tipos de formas puedo agregar a mis gráficos?**
-   - Además de líneas, puedes agregar rectángulos, elipses y otros tipos de formas predefinidas.
-5. **¿Cómo puedo solucionar problemas con la representación de gráficos?**
-   - Asegúrese de que todas las dependencias estén instaladas correctamente y verifique la [Foros de Aspose](https://forum.aspose.com/c/slides/11) para problemas similares.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite la manipulación programática de presentaciones de PowerPoint.
+
+**¿Cómo puedo empezar con una licencia temporal?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia de prueba gratuita.
+
+**¿Puede Aspose.Slides manejar grandes conjuntos de datos en gráficos?**  
+Sí, pero asegúrese de optimizar el manejo de datos para lograr un rendimiento eficiente.
+
+**¿Qué tipos de formas puedo agregar a mis gráficos?**  
+Además de líneas, puedes agregar rectángulos, elipses y otros tipos de formas predefinidas.
+
+**¿Cómo puedo solucionar problemas con la representación de gráficos?**  
+Asegúrese de que todas las dependencias estén instaladas correctamente y verifique la [Foros de Aspose](https://forum.aspose.com/c/slides/11) para problemas similares.
 
 ## Recursos
 - **Documentación:** Para obtener referencias detalladas de la API, visite [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/).

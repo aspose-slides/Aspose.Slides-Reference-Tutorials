@@ -157,20 +157,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?** 
-   Sử dụng `pip install aspose.slides` để dễ dàng thêm vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để dễ dàng thêm vào dự án của bạn.
 
-2. **Tôi có thể thay đổi màu của nhiều điểm dữ liệu không?**
-   Có, lặp lại các điểm dữ liệu và áp dụng các phương pháp tùy chỉnh tương tự.
+**Tôi có thể thay đổi màu của nhiều điểm dữ liệu không?**  
+Có, lặp lại các điểm dữ liệu và áp dụng các phương pháp tùy chỉnh tương tự.
 
-3. **Có thể tùy chỉnh những loại biểu đồ nào bằng Aspose.Slides?**
-   Bên cạnh biểu đồ hình tròn, biểu đồ thanh, biểu đồ đường và nhiều biểu đồ khác đều có thể tùy chỉnh.
+**Có thể tùy chỉnh những loại biểu đồ nào bằng Aspose.Slides?**  
+Bên cạnh biểu đồ hình tròn, biểu đồ thanh, biểu đồ đường và nhiều biểu đồ khác đều có thể tùy chỉnh.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   Yêu cầu nó từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Yêu cầu nó từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 

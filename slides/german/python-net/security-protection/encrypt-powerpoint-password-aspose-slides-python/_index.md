@@ -125,16 +125,21 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, z. B. Tools zur Folienbearbe
 **Handlungsaufforderung**: Implementieren Sie diese Lösung in Ihrem nächsten Projekt, um vertrauliche Informationen effektiv zu schützen!
 
 ## FAQ-Bereich
-1. **Welche Python-Version ist mindestens für die Verwendung von Aspose.Slides erforderlich?**
-   - Python 3.6 oder höher wird empfohlen.
-2. **Kann ich eine PowerPoint-Datei verschlüsseln, ohne Folien hinzuzufügen?**
-   - Ja, aber stellen Sie sicher, dass mindestens eine Folie vorhanden ist, um das Speichern zu ermöglichen.
-3. **Wie ändere ich das Verschlüsselungskennwort, nachdem es festgelegt wurde?**
-   - Entschlüsseln Sie mit dem aktuellen Passwort und verschlüsseln Sie erneut mit einem neuen.
-4. **Ist Aspose.Slides mit allen PowerPoint-Dateiformaten kompatibel?**
-   - Es unterstützt die meisten PPT-, PPTX- und ODP-Formate.
-5. **Welche Tipps gibt es zur Optimierung großer Präsentationen?**
-   - Reduzieren Sie die Bildgröße und entfernen Sie unnötige Elemente vor der Verschlüsselung.
+
+**Welche Python-Version ist mindestens für die Verwendung von Aspose.Slides erforderlich?**  
+Python 3.6 oder höher wird empfohlen.
+
+**Kann ich eine PowerPoint-Datei verschlüsseln, ohne Folien hinzuzufügen?**  
+Ja, aber stellen Sie sicher, dass mindestens eine Folie vorhanden ist, um das Speichern zu ermöglichen.
+
+**Wie ändere ich das Verschlüsselungskennwort, nachdem es festgelegt wurde?**  
+Entschlüsseln Sie mit dem aktuellen Passwort und verschlüsseln Sie erneut mit einem neuen.
+
+**Ist Aspose.Slides mit allen PowerPoint-Dateiformaten kompatibel?**  
+Es unterstützt die meisten PPT-, PPTX- und ODP-Formate.
+
+**Welche Tipps gibt es zur Optimierung großer Präsentationen?**  
+Reduzieren Sie die Bildgröße und entfernen Sie unnötige Elemente vor der Verschlüsselung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -150,16 +150,21 @@ Megtanultad, hogyan módosíthatod a diagramjelmagyarázatokat és a tengelyért
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides for .NET-et?**  
-   Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
-2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
-   Ingyenes próbaverziót igényelhet, vagy licenceket vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
-3. **Lehetséges automatizálni a diagramok létrehozását PowerPointban az Aspose.Slides segítségével?**  
-   Igen, automatizálhatod a diagramok hozzáadását és módosítását az Aspose.Slides for .NET segítségével.
-4. **Több diagramot is lehet egyszerre módosítani?**  
-   Bár ez az oktatóanyag egyetlen diagramra összpontosít, a kötegelt feldolgozás diákon és alakzatokon keresztüli iterációval is megvalósítható.
-5. **Milyen gyakori hibákra kell figyelni az Aspose.Slides használatával?**  
-   Gondoskodjon a dokumentumok és licencek helyes elérési útjának beállításáról, és kezelje az erőforrásokat körültekintően a memóriavesztés elkerülése érdekében.
+
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
+
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Ingyenes próbaverziót igényelhet, vagy licenceket vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
+
+**Lehetséges automatizálni a diagramok létrehozását PowerPointban az Aspose.Slides segítségével?**  
+Igen, automatizálhatod a diagramok hozzáadását és módosítását az Aspose.Slides for .NET segítségével.
+
+**Több diagramot is lehet egyszerre módosítani?**  
+Bár ez az oktatóanyag egyetlen diagramra összpontosít, a kötegelt feldolgozás diákon és alakzatokon keresztüli iterációval is megvalósítható.
+
+**Milyen gyakori hibákra kell figyelni az Aspose.Slides használatával?**  
+Gondoskodjon a dokumentumok és licencek helyes elérési útjának beállításáról, és kezelje az erőforrásokat körültekintően a memóriavesztés elkerülése érdekében.
 
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

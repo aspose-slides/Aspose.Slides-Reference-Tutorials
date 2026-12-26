@@ -135,16 +135,20 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   - 用於在 .NET 應用程式中以程式設計方式管理 PowerPoint 檔案的綜合庫。
-2. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以下載免費試用版來測試其功能，但輸出檔案上會包含浮水印。
-3. **如何從簡報中刪除浮水印？**
-   - 購買或取得可去除浮水印的商業用途臨時許可證。
-4. **Aspose.Slides 是否與所有版本的 .NET 相容？**
-   - 是的，它支援各種.NET版本；查看官方文件以了解具體資訊。
-5. **如果 `DeletePictureCroppedAreas` 回傳 null？**
-   - 確保形狀有效 `IPictureFrame` 並且有裁剪區域需要刪除。
+**什麼是 Aspose.Slides for .NET？**  
+用於在 .NET 應用程式中以程式設計方式管理 PowerPoint 檔案的綜合庫。
+
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以下載免費試用版來測試其功能，但輸出檔案上會包含浮水印。
+
+**如何從簡報中刪除浮水印？**  
+購買或取得可去除浮水印的商業用途臨時許可證。
+
+**Aspose.Slides 是否與所有版本的 .NET 相容？**  
+是的，它支援各種.NET版本；查看官方文件以了解具體資訊。
+
+**如果 `DeletePictureCroppedAreas` 回傳 null？**  
+確保形狀有效 `IPictureFrame` 並且有裁剪區域需要刪除。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

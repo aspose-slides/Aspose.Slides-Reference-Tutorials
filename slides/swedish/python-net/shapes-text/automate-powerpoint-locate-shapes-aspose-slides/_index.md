@@ -149,16 +149,21 @@ I den här handledningen har du lärt dig hur du hittar former i PowerPoint-pres
 För att utforska mer om vad Aspose.Slides erbjuder, överväg att utforska mer avancerade funktioner eller integrera med andra system som databaser för dynamiska innehållsuppdateringar. Försök att implementera den här lösningen i ditt nästa projekt för att se fördelarna på nära håll!
 
 ## FAQ-sektion
-1. **Kan jag använda den här funktionen med presentationer som skapats i PowerPoint 2019?**
-   - Ja, Aspose.Slides stöder en mängd olika PowerPoint-versioner.
-2. **Vad händer om min presentation har flera bilder med liknande former?**
-   - Utöka din sökfunktion för att iterera igenom alla bilder och samla matchande former.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera genom att endast bearbeta nödvändiga bilder och överväg batchuppdateringar.
-4. **Är det möjligt att ändra den alternativa texten för en form?**
-   - Ja, du kan ställa in `shape.alternative_text = "NewText"` efter att ha hittat önskad form.
-5. **Kan den här funktionen integreras med andra Python-bibliotek?**
-   - Absolut! Aspose.Slides fungerar bra tillsammans med datamanipulerings- och filhanteringsbibliotek som Pandas eller OpenCV.
+
+**Kan jag använda den här funktionen med presentationer som skapats i PowerPoint 2019?**  
+Ja, Aspose.Slides stöder en mängd olika PowerPoint-versioner.
+
+**Vad händer om min presentation har flera bilder med liknande former?**  
+Utöka din sökfunktion för att iterera igenom alla bilder och samla matchande former.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera genom att endast bearbeta nödvändiga bilder och överväg batchuppdateringar.
+
+**Är det möjligt att ändra den alternativa texten för en form?**  
+Ja, du kan ställa in `shape.alternative_text = "NewText"` efter att ha hittat önskad form.
+
+**Kan den här funktionen integreras med andra Python-bibliotek?**  
+Absolut! Aspose.Slides fungerar bra tillsammans med datamanipulerings- och filhanteringsbibliotek som Pandas eller OpenCV.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

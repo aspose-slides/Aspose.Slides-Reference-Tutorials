@@ -154,20 +154,20 @@ Hãy thoải mái thử nghiệm giải pháp này trong các dự án của b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**  
-   Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình sử dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình sử dụng .NET.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Slides?**  
-   Cài đặt gói thông qua NuGet, thiết lập môi trường của bạn như được mô tả trong hướng dẫn này và khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides?**  
+Cài đặt gói thông qua NuGet, thiết lập môi trường của bạn như được mô tả trong hướng dẫn này và khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
-   Có, với giấy phép dùng thử cung cấp các tính năng hạn chế. Để có đầy đủ chức năng, hãy cân nhắc mua đăng ký hoặc lấy giấy phép tạm thời.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, với giấy phép dùng thử cung cấp các tính năng hạn chế. Để có đầy đủ chức năng, hãy cân nhắc mua đăng ký hoặc lấy giấy phép tạm thời.
 
-4. **Một số lỗi thường gặp khi sử dụng Aspose.Slides là gì?**  
-   Các vấn đề về đường dẫn tệp và phiên bản gói không chính xác là những vấn đề thường gặp. Đảm bảo đường dẫn chính xác và các gói được cập nhật.
+**Một số lỗi thường gặp khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề về đường dẫn tệp và phiên bản gói không chính xác là những vấn đề thường gặp. Đảm bảo đường dẫn chính xác và các gói được cập nhật.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**  
-   Quản lý tài nguyên một cách khôn ngoan, sử dụng các hoạt động không đồng bộ để xử lý nhiều tệp và đảm bảo bạn đang làm việc với phiên bản thư viện mới nhất.
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**  
+Quản lý tài nguyên một cách khôn ngoan, sử dụng các hoạt động không đồng bộ để xử lý nhiều tệp và đảm bảo bạn đang làm việc với phiên bản thư viện mới nhất.
 
 ## Tài nguyên
 

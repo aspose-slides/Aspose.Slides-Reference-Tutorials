@@ -130,20 +130,20 @@ Você aprendeu a converter notas do PowerPoint para TIFF usando o Aspose.Slides 
 
 ## Seção de perguntas frequentes
 
-1. **Posso converter várias apresentações de uma só vez?**
-   - Sim, itere sobre arquivos em um diretório para processá-los em lote.
+**Posso converter várias apresentações de uma só vez?**  
+Sim, itere sobre arquivos em um diretório para processá-los em lote.
 
-2. **Quais formatos de arquivo o Aspose.Slides suporta?**
-   - Suporta PPTX, PDF, XPS e muito mais. Confira o [documentação](https://reference.aspose.com/slides/net/) para mais detalhes.
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Suporta PPTX, PDF, XPS e muito mais. Confira o [documentação](https://reference.aspose.com/slides/net/) para mais detalhes.
 
-3. **Como soluciono problemas de renderização?**
-   - Certifique-se de que está usando a versão mais recente da biblioteca e verifique os caminhos dos arquivos.
+**Como soluciono problemas de renderização?**  
+Certifique-se de que está usando a versão mais recente da biblioteca e verifique os caminhos dos arquivos.
 
-4. **O Aspose.Slides é gratuito?**
-   - Uma versão de teste está disponível, mas os recursos completos exigem uma licença. Obtenha-a através de [Aspose Compra](https://purchase.aspose.com/buy).
+**O Aspose.Slides é gratuito?**  
+Uma versão de teste está disponível, mas os recursos completos exigem uma licença. Obtenha-a através de [Aspose Compra](https://purchase.aspose.com/buy).
 
-5. **Posso integrar esse recurso a um aplicativo .NET existente?**
-   - Com certeza! O Aspose.Slides integra-se perfeitamente com aplicativos .NET.
+**Posso integrar esse recurso a um aplicativo .NET existente?**  
+Com certeza! O Aspose.Slides integra-se perfeitamente com aplicativos .NET.
 
 ## Recursos
 

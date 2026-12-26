@@ -115,16 +115,21 @@ Kami telah membahas cara melewati tautan JavaScript dalam ekspor PowerPoint meng
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bisakah saya melewatkan jenis tautan lain dalam presentasi saya?**
-   - Saat ini, opsi ini khusus untuk tautan JavaScript. Namun, Anda dapat menjelajahi pengaturan Aspose.Slides lainnya untuk kontrol yang lebih luas atas konten.
-2. **Bagaimana jika saya mengalami kesalahan selama ekspor?**
-   - Verifikasi jalur berkas dan pastikan versi pustaka Anda mendukung fitur tersebut. Periksa log kesalahan untuk informasi terperinci.
-3. **Apakah fitur ini tersedia di semua versi Aspose.Slides?**
-   - Ketersediaan fitur dapat bervariasi; periksa catatan rilis terbaru untuk detail tentang fitur yang didukung.
-4. **Bagaimana melewatkan tautan meningkatkan kinerja?**
-   - Mengurangi ukuran dan kompleksitas berkas, menghasilkan waktu muat yang lebih cepat dan pengalaman pengguna yang lebih lancar.
-5. **Bisakah saya menerapkan beberapa opsi ekspor sekaligus?**
-   - Ya, Anda dapat mengonfigurasi berbagai `PptxOptions` pengaturan untuk menyesuaikan proses ekspor Anda secara tepat.
+
+**Bisakah saya melewatkan jenis tautan lain dalam presentasi saya?**  
+Saat ini, opsi ini khusus untuk tautan JavaScript. Namun, Anda dapat menjelajahi pengaturan Aspose.Slides lainnya untuk kontrol yang lebih luas atas konten.
+
+**Bagaimana jika saya mengalami kesalahan selama ekspor?**  
+Verifikasi jalur berkas dan pastikan versi pustaka Anda mendukung fitur tersebut. Periksa log kesalahan untuk informasi terperinci.
+
+**Apakah fitur ini tersedia di semua versi Aspose.Slides?**  
+Ketersediaan fitur dapat bervariasi; periksa catatan rilis terbaru untuk detail tentang fitur yang didukung.
+
+**Bagaimana melewatkan tautan meningkatkan kinerja?**  
+Mengurangi ukuran dan kompleksitas berkas, menghasilkan waktu muat yang lebih cepat dan pengalaman pengguna yang lebih lancar.
+
+**Bisakah saya menerapkan beberapa opsi ekspor sekaligus?**  
+Ya, Anda dapat mengonfigurasi berbagai `PptxOptions` pengaturan untuk menyesuaikan proses ekspor Anda secara tepat.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

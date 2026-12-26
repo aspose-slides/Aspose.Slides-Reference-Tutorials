@@ -189,16 +189,20 @@ Bu teknikleri projelerinizde uygulamaktan çekinmeyin ve sunumlarınızın etkin
 
 ## SSS Bölümü
 
-1. **Bir köprü metninin URL'sini ayarladıktan sonra nasıl güncellerim?**
-   - Bölüme tekrar erişin ve değiştirin `HyperlinkClick` mülk.
-2. **Aspose.Slides'ta metin olmayan öğelere köprü metni ekleyebilir miyim?**
-   - Şu anda, köprü metinleri öncelikli olarak metin çerçeveleri için desteklenmektedir.
-3. **Varolmayan bir slaydı kaldırmaya çalışırsam ne olur?**
-   - İşlem hatasız olarak yok sayılır; indeks kontrollerinizin doğru olduğundan emin olun.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Slides'ın akış gibi bellek yönetimi özelliklerini kullanın.
-5. **Bir sunumdaki slayt veya köprü metninin sayısında bir sınırlama var mıdır?**
-   - Genel olarak katı sınırlamalar yoktur, ancak aşırı büyük sunumlarda performans düşebilir.
+**Bir köprü metninin URL'sini ayarladıktan sonra nasıl güncellerim?**  
+Bölüme tekrar erişin ve değiştirin `HyperlinkClick` mülk.
+
+**Aspose.Slides'ta metin olmayan öğelere köprü metni ekleyebilir miyim?**  
+Şu anda, köprü metinleri öncelikli olarak metin çerçeveleri için desteklenmektedir.
+
+**Varolmayan bir slaydı kaldırmaya çalışırsam ne olur?**  
+İşlem hatasız olarak yok sayılır; indeks kontrollerinizin doğru olduğundan emin olun.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Slides'ın akış gibi bellek yönetimi özelliklerini kullanın.
+
+**Bir sunumdaki slayt veya köprü metninin sayısında bir sınırlama var mıdır?**  
+Genel olarak katı sınırlamalar yoktur, ancak aşırı büyük sunumlarda performans düşebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

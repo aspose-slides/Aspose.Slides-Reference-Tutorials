@@ -144,20 +144,20 @@ Sonraki adımlar arasında farklı tablo stilleri denemek veya Aspose.Slides'ı 
 
 ## SSS Bölümü
 
-1. **Tablodaki hücrelere koşullu biçimlendirmeyi nasıl uygularım?**
-   - İçeriğe göre dinamik biçimlendirme yapmak için döngü mantığınız içinde hücre özelliklerini ve koşullarını kullanın.
+**Tablodaki hücrelere koşullu biçimlendirmeyi nasıl uygularım?**  
+İçeriğe göre dinamik biçimlendirme yapmak için döngü mantığınız içinde hücre özelliklerini ve koşullarını kullanın.
 
-2. **Tabloları PDF veya Excel gibi diğer formatlara aktarabilir miyim?**
-   - Evet, Aspose.Slides, kütüphane tarafından sağlanan özel yöntemleri kullanarak sunumları ve öğelerini çeşitli formatlara aktarmayı destekler.
+**Tabloları PDF veya Excel gibi diğer formatlara aktarabilir miyim?**  
+Evet, Aspose.Slides, kütüphane tarafından sağlanan özel yöntemleri kullanarak sunumları ve öğelerini çeşitli formatlara aktarmayı destekler.
 
-3. **Ya tablom düzgün hizalanmazsa?**
-   - Sütun genişliklerini ve satır yüksekliklerini iki kez kontrol edin; slaydınızda üst üste binen şekiller olmadığından emin olun.
+**Ya tablom düzgün hizalanmazsa?**  
+Sütun genişliklerini ve satır yüksekliklerini iki kez kontrol edin; slaydınızda üst üste binen şekiller olmadığından emin olun.
 
-4. **Bir tablodaki hücreleri programlı olarak birleştirmek mümkün müdür?**
-   - Evet, kullanabilirsiniz `Merge` Aspose.Slides içindeki hücre nesneleri için kullanılabilir yöntem.
+**Bir tablodaki hücreleri programlı olarak birleştirmek mümkün müdür?**  
+Evet, kullanabilirsiniz `Merge` Aspose.Slides içindeki hücre nesneleri için kullanılabilir yöntem.
 
-5. **Tabloları doldururken büyük veri kümelerini nasıl verimli bir şekilde kullanabilirim?**
-   - Destekleniyorsa, toplu işlemlerle veya eşzamansız yöntemler kullanarak veri alma ve işlemeyi optimize edin.
+**Tabloları doldururken büyük veri kümelerini nasıl verimli bir şekilde kullanabilirim?**  
+Destekleniyorsa, toplu işlemlerle veya eşzamansız yöntemler kullanarak veri alma ve işlemeyi optimize edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

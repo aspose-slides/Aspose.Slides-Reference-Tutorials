@@ -121,16 +121,21 @@ Dieses Tutorial führte Sie durch die Anpassung von Diagrammachsen in PowerPoint
 - Erwägen Sie die Integration der Aspose.Slides-Funktionalität in Web- oder Desktopanwendungen zur automatischen Präsentationserstellung.
 
 ## FAQ-Bereich
-1. **Kann ich eine andere benutzerdefinierte Einheit als Millionen festlegen?**
-   - Ja, Sie können verschiedene `DisplayUnitType` Werte wie Tausende, Milliarden usw., abhängig vom Umfang Ihrer Daten.
-2. **Ist es möglich, die Achsenbeschriftungen weiter zu formatieren?**
-   - Absolut. Aspose.Slides ermöglicht eine umfassende Anpassung von Diagrammelementen, einschließlich Achsenbeschriftungen.
-3. **Wie verarbeite ich große Datensätze in Diagrammen ohne Leistungsprobleme?**
-   - Erwägen Sie, Ihre Daten zusammenzufassen oder zu segmentieren und nutzen Sie die effizienten Speicherverwaltungspraktiken von Aspose.Slides.
-4. **Kann diese Funktion mit Diagrammen in Folien verwendet werden, die mit anderen Methoden erstellt wurden?**
-   - Ja, sobald einer Folie ein Diagramm hinzugefügt wurde, können Sie seine Eigenschaften unabhängig von der Erstellungsmethode mit Aspose.Slides ändern.
-5. **Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?**
-   - Das Aspose-Forum und die Dokumentation bieten umfangreiche Ressourcen zur Fehlerbehebung. Bei spezifischen Fragen empfehlen wir die Kontaktaufnahme über die Support-Kanäle.
+
+**Kann ich eine andere benutzerdefinierte Einheit als Millionen festlegen?**  
+Ja, Sie können verschiedene `DisplayUnitType` Werte wie Tausende, Milliarden usw., abhängig vom Umfang Ihrer Daten.
+
+**Ist es möglich, die Achsenbeschriftungen weiter zu formatieren?**  
+Absolut. Aspose.Slides ermöglicht eine umfassende Anpassung von Diagrammelementen, einschließlich Achsenbeschriftungen.
+
+**Wie verarbeite ich große Datensätze in Diagrammen ohne Leistungsprobleme?**  
+Erwägen Sie, Ihre Daten zusammenzufassen oder zu segmentieren und nutzen Sie die effizienten Speicherverwaltungspraktiken von Aspose.Slides.
+
+**Kann diese Funktion mit Diagrammen in Folien verwendet werden, die mit anderen Methoden erstellt wurden?**  
+Ja, sobald einer Folie ein Diagramm hinzugefügt wurde, können Sie seine Eigenschaften unabhängig von der Erstellungsmethode mit Aspose.Slides ändern.
+
+**Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?**  
+Das Aspose-Forum und die Dokumentation bieten umfangreiche Ressourcen zur Fehlerbehebung. Bei spezifischen Fragen empfehlen wir die Kontaktaufnahme über die Support-Kanäle.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

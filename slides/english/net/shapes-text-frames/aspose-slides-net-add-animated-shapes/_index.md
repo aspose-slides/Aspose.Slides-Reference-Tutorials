@@ -209,17 +209,17 @@ By now, you should be equipped with the knowledge to create directories, add sha
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library to create, modify, and manage PowerPoint presentations programmatically in .NET applications.
+**What is Aspose.Slides for .NET?**  
+A powerful library to create, modify, and manage PowerPoint presentations programmatically in .NET applications.
 
-2. **How do I install Aspose.Slides for .NET?**
-   - Use the NuGet Package Manager with the command `Install-Package Aspose.Slides`.
+**How do I install Aspose.Slides for .NET?**  
+Use the NuGet Package Manager with the command `Install-Package Aspose.Slides`.
 
-3. **Can I add custom animations using Aspose.Slides?**
-   - Yes, you can define and apply custom animation paths to shapes.
+**Can I add custom animations using Aspose.Slides?**  
+Yes, you can define and apply custom animation paths to shapes.
 
-4. **Is there a performance impact when adding animations?**
-   - While some impact exists, optimizing memory usage and minimizing animations on slides help maintain smooth playback.
+**Is there a performance impact when adding animations?**  
+While some impact exists, optimizing memory usage and minimizing animations on slides help maintain smooth playback.
 
-5. **Where can I find more resources or support for Aspose.Slides?**
-   - Visit the [Aspose community forum](https://forum.aspose.com/c/slides/11) to ask questions and share experiences with other users.
+**Where can I find more resources or support for Aspose.Slides?**  
+Visit the [Aspose community forum](https://forum.aspose.com/c/slides/11) to ask questions and share experiences with other users.

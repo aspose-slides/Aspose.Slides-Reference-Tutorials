@@ -163,16 +163,20 @@ using (Stream fileStream = System.IO.File.OpenWrite(dataDir + "/Aspose_out.svg")
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for .NET？**
-   - 按照上面概述的方式使用 NuGet 套件管理器或 CLI。
-2. **我可以轉換第一張投影片以外的投影片嗎？**
-   - 是的，使用存取任何幻燈片 `pres.Slides[index]` 在哪裡 `index` 是您想要的幻燈片的位置。
-3. **Aspose.Slides 可以處理哪些檔案格式的輸入和輸出？**
-   - 它支援各種演示格式，如 PPT、PPTX 等。
-4. **使用 Aspose.Slides for .NET 需要付費嗎？**
-   - 提供免費試用，並可根據您的需求選擇臨時或完整許可。
-5. **處理大型簡報時我應該牢記哪些效能注意事項？**
-   - 優化記憶體使用並考慮批次以提高效率。
+**如何安裝 Aspose.Slides for .NET？**  
+按照上面概述的方式使用 NuGet 套件管理器或 CLI。
+
+**我可以轉換第一張投影片以外的投影片嗎？**  
+是的，使用存取任何幻燈片 `pres.Slides[index]` 在哪裡 `index` 是您想要的幻燈片的位置。
+
+**Aspose.Slides 可以處理哪些檔案格式的輸入和輸出？**  
+它支援各種演示格式，如 PPT、PPTX 等。
+
+**使用 Aspose.Slides for .NET 需要付費嗎？**  
+提供免費試用，並可根據您的需求選擇臨時或完整許可。
+
+**處理大型簡報時我應該牢記哪些效能注意事項？**  
+優化記憶體使用並考慮批次以提高效率。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

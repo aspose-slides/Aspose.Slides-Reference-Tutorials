@@ -137,20 +137,20 @@ Bu kılavuzu izleyerek, Aspose.Slides for .NET kullanarak özel bir madde işare
 
 ## SSS Bölümü
 
-1. **Madde işareti resminin boyutunu nasıl değiştirebilirim?**
-   - Ayarla `Stretch` Farklı boyutlara uyum sağlama veya resimleri eklemeden önce manuel olarak yeniden boyutlandırma modu.
+**Madde işareti resminin boyutunu nasıl değiştirebilirim?**  
+Ayarla `Stretch` Farklı boyutlara uyum sağlama veya resimleri eklemeden önce manuel olarak yeniden boyutlandırma modu.
 
-2. **Özel madde işaretleri için hangi dosya biçimleri destekleniyor?**
-   - JPEG, PNG ve BMP gibi yaygın formatlar desteklenir; dosyaları gerektiği gibi dönüştürerek uyumluluğu sağlayın.
+**Özel madde işaretleri için hangi dosya biçimleri destekleniyor?**  
+JPEG, PNG ve BMP gibi yaygın formatlar desteklenir; dosyaları gerektiği gibi dönüştürerek uyumluluğu sağlayın.
 
-3. **Bu özelleştirmeyi SmartArt grafiğindeki tüm düğümlere uygulayabilir miyim?**
-   - Evet, yineleyin `smart.AllNodes` ve her düğüme benzer ayarları uygulayın.
+**Bu özelleştirmeyi SmartArt grafiğindeki tüm düğümlere uygulayabilir miyim?**  
+Evet, yineleyin `smart.AllNodes` ve her düğüme benzer ayarları uygulayın.
 
-4. **Resmim yüklenmezse ne yapmalıyım?**
-   - Dosya yolunun doğru olduğundan ve görüntünün o konumda mevcut olduğundan emin olun.
+**Resmim yüklenmezse ne yapmalıyım?**  
+Dosya yolunun doğru olduğundan ve görüntünün o konumda mevcut olduğundan emin olun.
 
-5. **SmartArt grafiklerimi nasıl daha fazla özelleştirebilirim?**
-   - Diğer mülkleri keşfedin `ISmartArt` Ve `ISmartArtNode` renkleri, stilleri ve daha fazlasını ayarlamak için.
+**SmartArt grafiklerimi nasıl daha fazla özelleştirebilirim?**  
+Diğer mülkleri keşfedin `ISmartArt` Ve `ISmartArtNode` renkleri, stilleri ve daha fazlasını ayarlamak için.
 
 ## Kaynaklar
 

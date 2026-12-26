@@ -185,16 +185,20 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 표 �
 
 ## FAQ 섹션
 
-1. **큰 테이블을 효율적으로 다루려면 어떻게 해야 하나요?**
-   - 필요하지 않은 객체를 삭제하여 메모리 사용을 최적화합니다.
-2. **Aspose.Slides를 사용하여 PowerPoint 파일을 일괄 처리할 수 있나요?**
-   - 네, 프로그래밍 방식으로 여러 파일을 처리할 수 있습니다.
-3. **프레젠테이션에 표준 옵션 외에 특별한 서식이 필요한 경우는 어떻게 되나요?**
-   - Aspose.Slides는 API를 통해 광범위한 사용자 정의 기능을 제공합니다.
-4. **Aspose.Slides에서는 PPTX 외에 다른 파일 형식을 지원합니까?**
-   - 네, Aspose.Slides는 PDF, TIFF 등 다양한 형식을 지원합니다.
-5. **테이블 조작 중에 발생하는 문제를 어떻게 해결합니까?**
-   - 확인하세요 [Aspose 포럼](https://forum.aspose.com/) 해결책을 찾거나 질문을 게시하세요.
+**큰 테이블을 효율적으로 다루려면 어떻게 해야 하나요?**  
+필요하지 않은 객체를 삭제하여 메모리 사용을 최적화합니다.
+
+**Aspose.Slides를 사용하여 PowerPoint 파일을 일괄 처리할 수 있나요?**  
+네, 프로그래밍 방식으로 여러 파일을 처리할 수 있습니다.
+
+**프레젠테이션에 표준 옵션 외에 특별한 서식이 필요한 경우는 어떻게 되나요?**  
+Aspose.Slides는 API를 통해 광범위한 사용자 정의 기능을 제공합니다.
+
+**Aspose.Slides에서는 PPTX 외에 다른 파일 형식을 지원합니까?**  
+네, Aspose.Slides는 PDF, TIFF 등 다양한 형식을 지원합니다.
+
+**테이블 조작 중에 발생하는 문제를 어떻게 해결합니까?**  
+확인하세요 [Aspose 포럼](https://forum.aspose.com/) 해결책을 찾거나 질문을 게시하세요.
 
 ## 자원
 - [공식 Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

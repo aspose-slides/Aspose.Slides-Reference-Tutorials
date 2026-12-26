@@ -146,16 +146,20 @@ Incentivamos você a implementar essas técnicas em seus projetos e explorar out
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que as fontes sejam removidas corretamente?**
-   Verifique a remoção verificando a lista de fontes incorporadas após a execução `remove_embedded_font()`.
-2. **Esse método também pode ser usado para PDFs?**
-   Sim, o Aspose.Slides suporta operações semelhantes para documentos PDF, embora etapas adicionais possam ser necessárias.
-3. **E se eu encontrar erros durante a remoção da fonte?**
-   Certifique-se de que o arquivo de apresentação não esteja corrompido e que você tenha as permissões necessárias para modificá-lo.
-4. **Existe um limite para o número de fontes que posso incorporar?**
-   Embora o Aspose.Slides não imponha limites rígidos, incorporar muitas fontes pode afetar o desempenho e aumentar o tamanho do arquivo.
-5. **Como soluciono problemas de renderização de fontes?**
-   Verifique se há atualizações na biblioteca Aspose.Slides e consulte os fóruns de suporte para obter orientações específicas.
+**Como posso garantir que as fontes sejam removidas corretamente?**  
+Verifique a remoção verificando a lista de fontes incorporadas após a execução `remove_embedded_font()`.
+
+**Esse método também pode ser usado para PDFs?**  
+Sim, o Aspose.Slides suporta operações semelhantes para documentos PDF, embora etapas adicionais possam ser necessárias.
+
+**E se eu encontrar erros durante a remoção da fonte?**  
+Certifique-se de que o arquivo de apresentação não esteja corrompido e que você tenha as permissões necessárias para modificá-lo.
+
+**Existe um limite para o número de fontes que posso incorporar?**  
+Embora o Aspose.Slides não imponha limites rígidos, incorporar muitas fontes pode afetar o desempenho e aumentar o tamanho do arquivo.
+
+**Como soluciono problemas de renderização de fontes?**  
+Verifique se há atualizações na biblioteca Aspose.Slides e consulte os fóruns de suporte para obter orientações específicas.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides Python .NET](https://reference.aspose.com/slides/python-net/)

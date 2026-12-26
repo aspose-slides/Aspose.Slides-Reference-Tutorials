@@ -165,12 +165,14 @@ Sie beherrschen nun die Grundlagen zum Erstellen und Verbinden von Formen in Pow
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn meine Formen nicht verbunden werden?**
-   - Stellen Sie sicher, dass die Indizes der Verbindungssites innerhalb gültiger Grenzen liegen.
-2. **Kann ich andere Formtypen verwenden?**
-   - Ja, erkunden Sie verschiedene `ShapeType` in Aspose.Slides verfügbare Optionen.
-3. **Wie bewältige ich große Präsentationen effizient?**
-   - Implementieren Sie die zuvor besprochenen Strategien zur Leistungsoptimierung.
+**Was ist, wenn meine Formen nicht verbunden werden?**  
+Stellen Sie sicher, dass die Indizes der Verbindungssites innerhalb gültiger Grenzen liegen.
+
+**Kann ich andere Formtypen verwenden?**  
+Ja, erkunden Sie verschiedene `ShapeType` in Aspose.Slides verfügbare Optionen.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Implementieren Sie die zuvor besprochenen Strategien zur Leistungsoptimierung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

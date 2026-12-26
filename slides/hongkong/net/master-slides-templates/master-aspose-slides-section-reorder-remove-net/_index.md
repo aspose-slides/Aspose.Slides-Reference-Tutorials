@@ -154,20 +154,20 @@ pres.Sections.RemoveSectionWithSlides(pres.Sections[0]);
 
 ## 常見問題部分
 
-1. **Aspose.Slides for .NET 的主要功能是什麼？**
-   - 它是一個允許使用 C# 操作 PowerPoint 簡報的庫。
+**Aspose.Slides for .NET 的主要功能是什麼？**  
+它是一個允許使用 C# 操作 PowerPoint 簡報的庫。
 
-2. **我可以重新排序任何簡報文件格式中的部分嗎？**
-   - 是的，Aspose.Slides 支援各種格式，如 PPTX 和 PDF。
+**我可以重新排序任何簡報文件格式中的部分嗎？**  
+是的，Aspose.Slides 支援各種格式，如 PPTX 和 PDF。
 
-3. **如何有效率地處理大型簡報？**
-   - 利用效能技巧，例如優化資源使用和有效管理記憶體。
+**如何有效率地處理大型簡報？**  
+利用效能技巧，例如優化資源使用和有效管理記憶體。
 
-4. **如果某個部分沒有如預期移動，我該怎麼辦？**
-   - 驗證您的索引並確保演示檔案路徑正確。
+**如果某個部分沒有如預期移動，我該怎麼辦？**  
+驗證您的索引並確保演示檔案路徑正確。
 
-5. **是否可以將 Aspose.Slides 與其他應用程式整合？**
-   - 當然，Aspose.Slides 可以整合到客製化軟體解決方案中，以增強文件處理能力。
+**是否可以將 Aspose.Slides 與其他應用程式整合？**  
+當然，Aspose.Slides 可以整合到客製化軟體解決方案中，以增強文件處理能力。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

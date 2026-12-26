@@ -137,20 +137,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarından şekil küç�
 Bu çözümü projelerinize uygulamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
-1. **Gradle kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi bağımlılığı ekleyin ve projenizi Gradle dosyalarıyla senkronize edin.
 
-2. **Bir slayttaki birden fazla şekil için küçük resim oluşturabilir miyim?**
-   - Evet, üzerinde yineleme yapın `getShapes()` Her şekil için görseller oluşturmak üzere koleksiyon.
+**Gradle kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi bağımlılığı ekleyin ve projenizi Gradle dosyalarıyla senkronize edin.
 
-3. **Küçük resmi hangi dosya biçimlerinde kaydedebilirim?**
-   - Aspose.Slides, PNG, JPEG ve BMP gibi çeşitli formatlarda resim kaydetmeyi destekler.
+**Bir slayttaki birden fazla şekil için küçük resim oluşturabilir miyim?**  
+Evet, üzerinde yineleme yapın `getShapes()` Her şekil için görseller oluşturmak üzere koleksiyon.
 
-4. **Şekil içermeyen slaytlarla nasıl başa çıkabilirim?**
-   - Küçük resim oluşturmaya çalışmadan önce slaytta herhangi bir şekil olup olmadığını kontrol edin.
+**Küçük resmi hangi dosya biçimlerinde kaydedebilirim?**  
+Aspose.Slides, PNG, JPEG ve BMP gibi çeşitli formatlarda resim kaydetmeyi destekler.
 
-5. **Oluşturulan küçük resmin kalitesini ayarlamak mümkün mü?**
-   - Evet, boyutları ve sıkıştırma ayarlarını belirtebilirsiniz. `save()` yöntem parametreleri.
+**Şekil içermeyen slaytlarla nasıl başa çıkabilirim?**  
+Küçük resim oluşturmaya çalışmadan önce slaytta herhangi bir şekil olup olmadığını kontrol edin.
+
+**Oluşturulan küçük resmin kalitesini ayarlamak mümkün mü?**  
+Evet, boyutları ve sıkıştırma ayarlarını belirtebilirsiniz. `save()` yöntem parametreleri.
 
 ## Kaynaklar
 - [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/)

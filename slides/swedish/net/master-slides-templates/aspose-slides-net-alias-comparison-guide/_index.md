@@ -116,16 +116,21 @@ Nu har du bemästrat hur man jämför alias `EffectTypes` Använd Aspose.Slides 
 Försök att implementera den här lösningen i dina egna presentationer idag!
 
 ## FAQ-sektion
-1. **Hur vet jag om en effekttyp är ett alias?**
-   - Kontrollera dokumentationen för Aspose.Slides för en lista över alias som är associerade med varje `EffectType`.
-2. **Kan jag använda vilken version av .NET som helst med Aspose.Slides?**
-   - Ja, men säkerställ kompatibilitet genom att kontrollera specifika krav i dokumentationen.
-3. **Vad händer om min aliasjämförelse inte fungerar som förväntat?**
-   - Kontrollera att ditt Aspose.Slides-bibliotek är uppdaterat och korrekt konfigurerat.
-4. **Hur kan jag få support för avancerade funktioner?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för vägledning från experter.
-5. **Finns det några prestandapåverkan när man använder flera alias?**
-   - Aliasanvändning i sig påverkar inte prestandan; optimera dock din kod och resurshantering för att bibehålla effektiviteten.
+
+**Hur vet jag om en effekttyp är ett alias?**  
+Kontrollera dokumentationen för Aspose.Slides för en lista över alias som är associerade med varje `EffectType`.
+
+**Kan jag använda vilken version av .NET som helst med Aspose.Slides?**  
+Ja, men säkerställ kompatibilitet genom att kontrollera specifika krav i dokumentationen.
+
+**Vad händer om min aliasjämförelse inte fungerar som förväntat?**  
+Kontrollera att ditt Aspose.Slides-bibliotek är uppdaterat och korrekt konfigurerat.
+
+**Hur kan jag få support för avancerade funktioner?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för vägledning från experter.
+
+**Finns det några prestandapåverkan när man använder flera alias?**  
+Aliasanvändning i sig påverkar inte prestandan; optimera dock din kod och resurshantering för att bibehålla effektiviteten.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

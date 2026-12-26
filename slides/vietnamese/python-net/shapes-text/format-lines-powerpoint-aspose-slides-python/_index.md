@@ -183,20 +183,20 @@ Bây giờ bạn đã học cách định dạng các dòng trên slide bằng A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi màu đường kẻ của một hình dạng?**
-   - Sử dụng `shape.line_format.fill_format.solid_fill_color.color` để thiết lập màu sắc mong muốn của bạn.
+**Làm thế nào để thay đổi màu đường kẻ của một hình dạng?**  
+Sử dụng `shape.line_format.fill_format.solid_fill_color.color` để thiết lập màu sắc mong muốn của bạn.
 
-2. **Tôi có thể áp dụng nhiều kiểu đường kẻ khác nhau cho nhiều hình dạng trên một trang chiếu không?**
-   - Có, bạn có thể tùy chỉnh riêng định dạng đường của từng hình dạng trong một vòng lặp hoặc hàm.
+**Tôi có thể áp dụng nhiều kiểu đường kẻ khác nhau cho nhiều hình dạng trên một trang chiếu không?**  
+Có, bạn có thể tùy chỉnh riêng định dạng đường của từng hình dạng trong một vòng lặp hoặc hàm.
 
-3. **Nếu các dòng chữ của tôi không hiển thị như mong đợi thì sao?**
-   - Đảm bảo rằng hình dạng có đường viền có thể nhìn thấy bằng cách thiết lập `fill_format.fill_type` và kiểm tra cài đặt màu sắc.
+**Nếu các dòng chữ của tôi không hiển thị như mong đợi thì sao?**  
+Đảm bảo rằng hình dạng có đường viền có thể nhìn thấy bằng cách thiết lập `fill_format.fill_type` và kiểm tra cài đặt màu sắc.
 
-4. **Có giới hạn số lượng hình dạng tôi có thể thêm vào một slide không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể giảm sút khi có quá nhiều hình dạng phức tạp.
+**Có giới hạn số lượng hình dạng tôi có thể thêm vào một slide không?**  
+Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể giảm sút khi có quá nhiều hình dạng phức tạp.
 
-5. **Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản PowerPoint khác nhau?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy kiểm tra [tài liệu](https://reference.aspose.com/slides/python-net/) để có các tính năng cụ thể cho từng phiên bản.
+**Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản PowerPoint khác nhau?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy kiểm tra [tài liệu](https://reference.aspose.com/slides/python-net/) để có các tính năng cụ thể cho từng phiên bản.
 
 ## Tài nguyên
 - **Tài liệu**Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

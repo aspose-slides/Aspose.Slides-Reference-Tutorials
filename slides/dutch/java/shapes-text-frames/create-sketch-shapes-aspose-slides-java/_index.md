@@ -176,20 +176,20 @@ Gefeliciteerd! Je hebt geleerd hoe je schetsachtige vormen in PowerPoint kunt ma
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Java op mijn computer?**
-   - Voeg het toe als een Maven- of Gradle-afhankelijkheid, of download de JAR van hun releasepagina.
+**Hoe installeer ik Aspose.Slides voor Java op mijn computer?**  
+Voeg het toe als een Maven- of Gradle-afhankelijkheid, of download de JAR van hun releasepagina.
 
-2. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te testen voordat u besluit een licentie aan te schaffen.
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te testen voordat u besluit een licentie aan te schaffen.
 
-3. **Welke schetseffecten zijn beschikbaar in Aspose.Slides?**
-   - Schetseffecten omvatten stijlen zoals krabbelen en met de hand getekende lijnen om vormen een creatieve touch te geven.
+**Welke schetseffecten zijn beschikbaar in Aspose.Slides?**  
+Schetseffecten omvatten stijlen zoals krabbelen en met de hand getekende lijnen om vormen een creatieve touch te geven.
 
-4. **Hoe exporteer ik dia's als afbeeldingen?**
-   - Gebruik de `getImage` methode op een `ISlide` object met de opgegeven afmetingen en sla het vervolgens op in het gewenste afbeeldingsformaat.
+**Hoe exporteer ik dia's als afbeeldingen?**  
+Gebruik de `getImage` methode op een `ISlide` object met de opgegeven afmetingen en sla het vervolgens op in het gewenste afbeeldingsformaat.
 
-5. **Wat zijn veelvoorkomende problemen bij het werken met Aspose.Slides voor Java?**
-   - Veelvoorkomende problemen zijn onder meer fouten bij de validatie van licenties en geheugenlekken. Zorg voor een correcte verwijdering van objecten om bronnen efficiënt te beheren.
+**Wat zijn veelvoorkomende problemen bij het werken met Aspose.Slides voor Java?**  
+Veelvoorkomende problemen zijn onder meer fouten bij de validatie van licenties en geheugenlekken. Zorg voor een correcte verwijdering van objecten om bronnen efficiënt te beheren.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).

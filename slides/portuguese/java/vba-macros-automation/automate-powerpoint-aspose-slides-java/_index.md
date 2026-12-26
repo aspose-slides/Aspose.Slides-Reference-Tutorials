@@ -167,17 +167,21 @@ Ao automatizar apresentações do PowerPoint com o Aspose.Slides para Java, voc�
 Pronto para levar suas habilidades de apresentação para o próximo nível? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como configuro o Aspose.Slides se sou iniciante em Java?**
-   - Comece instalando o JDK e configurando um IDE Java como IntelliJ IDEA ou Eclipse.
-   
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, você pode começar com um teste gratuito para explorar os recursos básicos.
-3. **Quais formatos de arquivo o Aspose.Slides suporta para entrada/saída?**
-   - Ele suporta PPT, PPTX e outros formatos de apresentação populares.
-4. **Como lidar com erros ao carregar apresentações?**
-   - Use blocos try-catch para gerenciar exceções e garantir que os recursos sejam liberados corretamente.
-5. **É possível automatizar transições de slides com o Aspose.Slides?**
-   - Sim, você pode configurar programaticamente transições de slides para um fluxo de apresentação mais suave.
+
+**Como configuro o Aspose.Slides se sou iniciante em Java?**  
+Comece instalando o JDK e configurando um IDE Java como IntelliJ IDEA ou Eclipse.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, você pode começar com um teste gratuito para explorar os recursos básicos.
+
+**Quais formatos de arquivo o Aspose.Slides suporta para entrada/saída?**  
+Ele suporta PPT, PPTX e outros formatos de apresentação populares.
+
+**Como lidar com erros ao carregar apresentações?**  
+Use blocos try-catch para gerenciar exceções e garantir que os recursos sejam liberados corretamente.
+
+**É possível automatizar transições de slides com o Aspose.Slides?**  
+Sim, você pode configurar programaticamente transições de slides para um fluxo de apresentação mais suave.
 
 ## Recursos
 - [Documentação Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

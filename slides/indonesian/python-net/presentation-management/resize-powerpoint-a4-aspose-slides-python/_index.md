@@ -173,16 +173,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengubah ukuran slide 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara memperoleh lisensi Aspose.Slides?**
-   - Mulailah dengan uji coba gratis atau dapatkan lisensi sementara/penuh melalui halaman pembelian mereka.
-3. **Bisakah saya mengubah ukuran slide ke format selain A4?**
-   - Ya, sesuaikan `SlideSizeType` parameter untuk ukuran kertas yang berbeda.
-4. **Bagaimana jika presentasi saya tidak diubah ukurannya dengan benar?**
-   - Pastikan dimensi dihitung secara akurat dan penskalaan diatur ke konten “jangan skalakan”.
-5. **Di mana saya dapat menemukan sumber daya tambahan untuk Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) atau forum dukungan mereka untuk informasi dan bantuan lebih lanjut.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara memperoleh lisensi Aspose.Slides?**  
+Mulailah dengan uji coba gratis atau dapatkan lisensi sementara/penuh melalui halaman pembelian mereka.
+
+**Bisakah saya mengubah ukuran slide ke format selain A4?**  
+Ya, sesuaikan `SlideSizeType` parameter untuk ukuran kertas yang berbeda.
+
+**Bagaimana jika presentasi saya tidak diubah ukurannya dengan benar?**  
+Pastikan dimensi dihitung secara akurat dan penskalaan diatur ke konten “jangan skalakan”.
+
+**Di mana saya dapat menemukan sumber daya tambahan untuk Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) atau forum dukungan mereka untuk informasi dan bantuan lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

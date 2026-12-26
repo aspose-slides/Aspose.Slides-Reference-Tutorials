@@ -154,20 +154,20 @@ Experimentera gärna med den här lösningen i dina projekt och utforska ytterli
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**  
-   Det är ett bibliotek som låter utvecklare skapa, modifiera och hantera PowerPoint-presentationer programmatiskt med hjälp av .NET.
+**Vad är Aspose.Slides för .NET?**  
+Det är ett bibliotek som låter utvecklare skapa, modifiera och hantera PowerPoint-presentationer programmatiskt med hjälp av .NET.
 
-2. **Hur kommer jag igång med Aspose.Slides?**  
-   Installera paketet via NuGet, konfigurera din miljö enligt beskrivningen i den här handledningen och utforska [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
+**Hur kommer jag igång med Aspose.Slides?**  
+Installera paketet via NuGet, konfigurera din miljö enligt beskrivningen i den här handledningen och utforska [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 
-3. **Kan jag använda Aspose.Slides gratis?**  
-   Ja, med en testlicens som erbjuder begränsade funktioner. För full funktionalitet kan du överväga att köpa en prenumeration eller skaffa en tillfällig licens.
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, med en testlicens som erbjuder begränsade funktioner. För full funktionalitet kan du överväga att köpa en prenumeration eller skaffa en tillfällig licens.
 
-4. **Vilka är några vanliga fel när man använder Aspose.Slides?**  
-   Problem med sökvägar och felaktiga paketversioner är vanliga problem. Se till att sökvägarna är korrekta och att paketen är uppdaterade.
+**Vilka är några vanliga fel när man använder Aspose.Slides?**  
+Problem med sökvägar och felaktiga paketversioner är vanliga problem. Se till att sökvägarna är korrekta och att paketen är uppdaterade.
 
-5. **Hur kan jag optimera prestandan när jag använder Aspose.Slides?**  
-   Hantera resurser klokt, använd asynkrona operationer för att hantera flera filer och se till att du arbetar med den senaste biblioteksversionen.
+**Hur kan jag optimera prestandan när jag använder Aspose.Slides?**  
+Hantera resurser klokt, använd asynkrona operationer för att hantera flera filer och se till att du arbetar med den senaste biblioteksversionen.
 
 ## Resurser
 

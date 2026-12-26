@@ -145,15 +145,20 @@ Para otimizar o desempenho:
 Agora você domina a inicialização de apresentações, a adição de diversas formas e a configuração de texto alternativo usando o Aspose.Slides Java. Essas habilidades são inestimáveis para a criação programática de arquivos do PowerPoint acessíveis e visualmente atraentes. Para aprofundar sua jornada, explore mais recursos do Aspose.Slides e considere integrá-lo a outros sistemas para obter soluções abrangentes.
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mais recente do Aspose.Slides para Java?**
+
+**Qual é a versão mais recente do Aspose.Slides para Java?**  
 A versão mais recente deste tutorial é 25.4.
-2. **Como defino uma licença temporária para o Aspose.Slides?**
+
+**Como defino uma licença temporária para o Aspose.Slides?**  
 Visita [Licença Temporária](https://purchase.aspose.com/temporary-license/) para solicitar um.
-3. **Posso adicionar formas personalizadas no Aspose.Slides?**
+
+**Posso adicionar formas personalizadas no Aspose.Slides?**  
 Sim, você pode usar `ShapeType` ou defina sua própria forma baseada em caminho.
-4. **Por que é importante definir um texto alternativo?**
+
+**Por que é importante definir um texto alternativo?**  
 Ele melhora a acessibilidade ao permitir que leitores de tela descrevam elementos visuais.
-5. **Onde posso encontrar mais recursos no Aspose.Slides para Java?**
+
+**Onde posso encontrar mais recursos no Aspose.Slides para Java?**  
 Verifique o [Documentação Aspose](https://reference.aspose.com/slides/java/) e fóruns para guias detalhados e suporte da comunidade.
 
 ## Recursos

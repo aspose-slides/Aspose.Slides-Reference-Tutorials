@@ -139,16 +139,20 @@ Redo att testa det? Implementera den här lösningen i din nästa PowerPoint-pre
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för .NET till?** 
-   Det är ett bibliotek för att programmatiskt skapa och manipulera PowerPoint-presentationer.
-2. **Kan jag ändra färgerna på andra diagramelement med Aspose.Slides?**
-   Ja, du kan anpassa olika diagramelement som datapunkter, axlar med mera.
-3. **Finns det stöd för .NET Core?**
-   Ja, Aspose.Slides stöder .NET Standard, kompatibelt med .NET Core-projekt.
-4. **Hur ansöker jag om en tillfällig licens?**
-   Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en.
-5. **Vilka är systemkraven för att köra Aspose.Slides?**
-   Se till att din utvecklingsmiljö stöder .NET Framework eller .NET Core, beroende på vad som är tillämpligt.
+**Vad används Aspose.Slides för .NET till?**  
+Det är ett bibliotek för att programmatiskt skapa och manipulera PowerPoint-presentationer.
+
+**Kan jag ändra färgerna på andra diagramelement med Aspose.Slides?**  
+Ja, du kan anpassa olika diagramelement som datapunkter, axlar med mera.
+
+**Finns det stöd för .NET Core?**  
+Ja, Aspose.Slides stöder .NET Standard, kompatibelt med .NET Core-projekt.
+
+**Hur ansöker jag om en tillfällig licens?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en.
+
+**Vilka är systemkraven för att köra Aspose.Slides?**  
+Se till att din utvecklingsmiljö stöder .NET Framework eller .NET Core, beroende på vad som är tillämpligt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

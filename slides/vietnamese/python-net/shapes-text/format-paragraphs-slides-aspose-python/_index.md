@@ -138,16 +138,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác do Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để áp dụng nhiều kiểu khác nhau trong một đoạn văn?**
-   - Sử dụng `end_paragraph_portion_format` thuộc tính để thiết lập định dạng cụ thể cho các phần ở cuối đoạn văn.
-2. **Tôi có thể thay đổi phông chữ và kích thước trong Aspose.Slides không?**
-   - Có, bạn có thể tùy chỉnh cả kiểu và kích thước phông chữ bằng các thuộc tính như `font_height` Và `latin_font`.
-3. **Có thể tích hợp Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Trong khi hướng dẫn này tập trung vào Python, Aspose.Slides cũng có sẵn cho .NET, Java, v.v.
-4. **Tôi phải làm gì nếu gặp lỗi cài đặt với pip?**
-   - Đảm bảo môi trường Python của bạn được cấu hình đúng và bạn có quyền truy cập mạng để tải xuống các gói.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose hoặc tham khảo tài liệu toàn diện của họ để biết mẹo khắc phục sự cố và hỗ trợ của cộng đồng.
+**Làm thế nào để áp dụng nhiều kiểu khác nhau trong một đoạn văn?**  
+Sử dụng `end_paragraph_portion_format` thuộc tính để thiết lập định dạng cụ thể cho các phần ở cuối đoạn văn.
+
+**Tôi có thể thay đổi phông chữ và kích thước trong Aspose.Slides không?**  
+Có, bạn có thể tùy chỉnh cả kiểu và kích thước phông chữ bằng các thuộc tính như `font_height` Và `latin_font`.
+
+**Có thể tích hợp Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Trong khi hướng dẫn này tập trung vào Python, Aspose.Slides cũng có sẵn cho .NET, Java, v.v.
+
+**Tôi phải làm gì nếu gặp lỗi cài đặt với pip?**  
+Đảm bảo môi trường Python của bạn được cấu hình đúng và bạn có quyền truy cập mạng để tải xuống các gói.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose hoặc tham khảo tài liệu toàn diện của họ để biết mẹo khắc phục sự cố và hỗ trợ của cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

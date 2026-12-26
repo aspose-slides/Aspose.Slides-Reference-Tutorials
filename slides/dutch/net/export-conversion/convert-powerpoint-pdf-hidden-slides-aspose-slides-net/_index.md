@@ -123,20 +123,20 @@ Ontdek meer door PdfOptions aan te passen en te experimenteren met andere functi
 
 ## FAQ-sectie
 
-1. **Kan ik PPTX-bestanden naar PDF converteren zonder verborgen dia's toe te voegen?**
-   - Ja, ingesteld `ShowHiddenSlides` op false of laat de configuratie weg als u geen verborgen dia's in uw uitvoer wilt.
+**Kan ik PPTX-bestanden naar PDF converteren zonder verborgen dia's toe te voegen?**  
+Ja, ingesteld `ShowHiddenSlides` op false of laat de configuratie weg als u geen verborgen dia's in uw uitvoer wilt.
 
-2. **Wat moet ik doen als mijn licentie niet werkt?**
-   - Controleer het bestandspad van uw licentiebestand en zorg dat er correct naar wordt verwezen in uw project.
+**Wat moet ik doen als mijn licentie niet werkt?**  
+Controleer het bestandspad van uw licentiebestand en zorg dat er correct naar wordt verwezen in uw project.
 
-3. **Hoe kan ik Aspose.Slides integreren met andere applicaties?**
-   - Gebruik de API's om documentverwerkingstaken te automatiseren en zo naadloze integratie met systemen als SharePoint of aangepaste webapplicaties mogelijk te maken.
+**Hoe kan ik Aspose.Slides integreren met andere applicaties?**  
+Gebruik de API's om documentverwerkingstaken te automatiseren en zo naadloze integratie met systemen als SharePoint of aangepaste webapplicaties mogelijk te maken.
 
-4. **Zit er een limiet aan het aantal dia's dat tegelijk kan worden geconverteerd?**
-   - Normaal gesproken niet. De prestaties kunnen echter variëren afhankelijk van de systeembronnen en de complexiteit van de dia's.
+**Zit er een limiet aan het aantal dia's dat tegelijk kan worden geconverteerd?**  
+Normaal gesproken niet. De prestaties kunnen echter variëren afhankelijk van de systeembronnen en de complexiteit van de dia's.
 
-5. **Kan ik Aspose.Slides gebruiken voor batchverwerking van meerdere presentaties?**
-   - Absoluut! Loop door je bestanden en pas indien nodig conversielogica toe om meerdere presentaties efficiënt te verwerken.
+**Kan ik Aspose.Slides gebruiken voor batchverwerking van meerdere presentaties?**  
+Absoluut! Loop door je bestanden en pas indien nodig conversielogica toe om meerdere presentaties efficiënt te verwerken.
 
 ## Bronnen
 

@@ -107,16 +107,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET progra
 ### Nächste Schritte
 Erkunden Sie die Möglichkeiten noch weiter, indem Sie Diagrammstile anpassen, weitere Diagrammtypen hinzufügen oder andere Aspose-Komponenten wie Aspose.Cells integrieren, um die Datenbearbeitungsfunktionen zu verbessern.
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**  
-   Eine robuste Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen in .NET.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**  
-   Ja, allerdings mit Einschränkungen. Erwägen Sie die Nutzung einer kostenlosen Testversion oder den Erwerb einer Lizenz für den vollen Funktionsumfang.
-3. **Wie aktualisiere ich Diagrammdaten dynamisch?**  
-   Nutzen Sie externe Arbeitsmappen und legen Sie deren URLs in der `SetExternalWorkbook` Verfahren.
-4. **Kann Aspose.Slides auf mehreren Plattformen verwendet werden?**  
-   Ja, es unterstützt .NET Framework und .NET Core/.NET 5+ unter Windows, macOS und Linux.
-5. **Welche anderen Diagrammtypen werden unterstützt?**  
-   Zusätzlich zu Kreisdiagrammen können Sie mit Aspose.Slides Balkendiagramme, Liniendiagramme und mehr erstellen.
+
+**Was ist Aspose.Slides?**  
+Eine robuste Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen in .NET.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie die Nutzung einer kostenlosen Testversion oder den Erwerb einer Lizenz für den vollen Funktionsumfang.
+
+**Wie aktualisiere ich Diagrammdaten dynamisch?**  
+Nutzen Sie externe Arbeitsmappen und legen Sie deren URLs in der `SetExternalWorkbook` Verfahren.
+
+**Kann Aspose.Slides auf mehreren Plattformen verwendet werden?**  
+Ja, es unterstützt .NET Framework und .NET Core/.NET 5+ unter Windows, macOS und Linux.
+
+**Welche anderen Diagrammtypen werden unterstützt?**  
+Zusätzlich zu Kreisdiagrammen können Sie mit Aspose.Slides Balkendiagramme, Liniendiagramme und mehr erstellen.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)
 - [Lade die neueste Version herunter](https://releases.aspose.com/slides/net/)

@@ -169,16 +169,21 @@ Att optimera prestanda är avgörande, särskilt för stora datamängder. Här �
 Genom att följa den här handledningen har du lärt dig hur du skapar och anpassar ett TreeMap-diagram i PowerPoint med hjälp av Aspose.Slides för Java. Den här kraftfulla funktionen kan förbättra dina presentationer genom att ge tydliga insikter i hierarkiska datastrukturer. För att utforska Aspose.Slides funktioner ytterligare kan du överväga att utforska andra diagramtyper och avancerade anpassningsalternativ.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, du kan prova det med begränsad funktionalitet med hjälp av den kostnadsfria testversionen.
-2. **Hur uppdaterar jag till en nyare version av Aspose.Slides?**
-   - Ersätt ditt nuvarande beroende i `pom.xml` eller `build.gradle` med det nya versionsnumret och kompilera om ditt projekt.
-3. **Vad händer om mina diagramdata överskrider minnesgränserna?**
-   - Optimera datahanteringen genom att bearbeta mindre bitar eller använda effektivare algoritmer.
-4. **Är Aspose.Slides kompatibelt med alla Java-miljöer?**
-   - Det kräver JDK 16 eller senare; säkerställ kompatibilitet före installation.
-5. **Kan jag anpassa utseendet på TreeMap-diagram ytterligare?**
-   - Ja, utforska ytterligare stilalternativ i API-dokumentationen för djupare anpassning.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, du kan prova det med begränsad funktionalitet med hjälp av den kostnadsfria testversionen.
+
+**Hur uppdaterar jag till en nyare version av Aspose.Slides?**  
+Ersätt ditt nuvarande beroende i `pom.xml` eller `build.gradle` med det nya versionsnumret och kompilera om ditt projekt.
+
+**Vad händer om mina diagramdata överskrider minnesgränserna?**  
+Optimera datahanteringen genom att bearbeta mindre bitar eller använda effektivare algoritmer.
+
+**Är Aspose.Slides kompatibelt med alla Java-miljöer?**  
+Det kräver JDK 16 eller senare; säkerställ kompatibilitet före installation.
+
+**Kan jag anpassa utseendet på TreeMap-diagram ytterligare?**  
+Ja, utforska ytterligare stilalternativ i API-dokumentationen för djupare anpassning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

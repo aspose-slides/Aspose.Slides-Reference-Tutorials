@@ -125,16 +125,21 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Slides egyéb funkci
 **Következő lépések**Próbáld ki ezt a technikát az egyik következő projektedben. Kísérletezz különböző útvonal-konfigurációkkal, hogy kreatív lehetőségeket fedezz fel!
 
 ## GYIK szekció
-1. **Mi az az összetett egyéni alakzat?**
-   - Egy összetett alakzat több geometriai útvonalat egyesít egyetlen formává, lehetővé téve bonyolult minták létrehozását.
-2. **Használhatom az Aspose.Slides-t Pythonban licenc nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval az alapfunkciók megismeréséhez. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
-3. **Hogyan adhatok animációkat az alakzataimhoz?**
-   - Az Aspose.Slides animációs API-kon keresztül támogatja az animációkat. Részletekért lásd a dokumentációt.
-4. **Lehetséges az Aspose.Slides segítségével létrehozott prezentációkat más formátumokba exportálni?**
-   - Igen, az Aspose.Slides támogatja a különféle formátumokba, például PDF-be és PNG-be történő exportálást.
-5. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a könyvtár elérési útja helyes, és hogy rendelkezik írási jogosultságokkal a megadott mappához.
+
+**Mi az az összetett egyéni alakzat?**  
+Egy összetett alakzat több geometriai útvonalat egyesít egyetlen formává, lehetővé téve bonyolult minták létrehozását.
+
+**Használhatom az Aspose.Slides-t Pythonban licenc nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval az alapfunkciók megismeréséhez. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy állandó licencet vásárolni.
+
+**Hogyan adhatok animációkat az alakzataimhoz?**  
+Az Aspose.Slides animációs API-kon keresztül támogatja az animációkat. Részletekért lásd a dokumentációt.
+
+**Lehetséges az Aspose.Slides segítségével létrehozott prezentációkat más formátumokba exportálni?**  
+Igen, az Aspose.Slides támogatja a különféle formátumokba, például PDF-be és PNG-be történő exportálást.
+
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a könyvtár elérési útja helyes, és hogy rendelkezik írási jogosultságokkal a megadott mappához.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

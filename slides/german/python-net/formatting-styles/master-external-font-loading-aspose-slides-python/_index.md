@@ -116,16 +116,20 @@ Erwägen Sie als nächste Schritte, andere erweiterte Funktionen von Aspose.Slid
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Präsentationen.
-2. **Kann ich mehrere Schriftarten gleichzeitig laden?**
-   - Ja, Sie können mehrere Schriftarten laden, indem Sie `load_external_font` für jeden.
-3. **Gibt es eine Begrenzung für die Schriftdateigröße?**
-   - Obwohl Aspose.Slides verschiedene Größen effizient verarbeitet, können große Dateien die Leistung beeinträchtigen.
-4. **Wie behebe ich Ladeprobleme?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihre Schriftarten nicht beschädigt sind oder in nicht unterstützten Formaten vorliegen.
-5. **Was sind einige gängige Anwendungsfälle für externe Schriftarten?**
-   - Branding, thematische Präsentationen und professionelle Veranstaltungen erfordern häufig die Verwendung benutzerdefinierter Schriftarten.
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Präsentationen.
+
+**Kann ich mehrere Schriftarten gleichzeitig laden?**  
+Ja, Sie können mehrere Schriftarten laden, indem Sie `load_external_font` für jeden.
+
+**Gibt es eine Begrenzung für die Schriftdateigröße?**  
+Obwohl Aspose.Slides verschiedene Größen effizient verarbeitet, können große Dateien die Leistung beeinträchtigen.
+
+**Wie behebe ich Ladeprobleme?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihre Schriftarten nicht beschädigt sind oder in nicht unterstützten Formaten vorliegen.
+
+**Was sind einige gängige Anwendungsfälle für externe Schriftarten?**  
+Branding, thematische Präsentationen und professionelle Veranstaltungen erfordern häufig die Verwendung benutzerdefinierter Schriftarten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

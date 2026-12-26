@@ -127,16 +127,21 @@ Nous avons expliqué comment créer et mettre en forme des tableaux dans des pr�
 **Prochaines étapes**: Essayez d'implémenter des options de formatage de tableau supplémentaires ou explorez l'intégration d'Aspose.Slides avec d'autres systèmes tels que des bases de données.
 
 ## Section FAQ
-1. **Comment personnaliser les couleurs des bordures de manière dynamique ?**
-   - Utiliser `Color.FromArgb()` pour définir des bordures en fonction des entrées de l'utilisateur ou des conditions de données.
-2. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, en gérant les ressources et en utilisant les meilleures pratiques de gestion de la mémoire.
-3. **Quelles sont les alternatives à Aspose.Slides pour .NET pour l'automatisation de PowerPoint ?**
-   - Les bibliothèques comme OpenXML SDK offrent des fonctionnalités similaires mais nécessitent davantage de manipulation manuelle.
-4. **Comment appliquer différents styles à des cellules spécifiques ?**
-   - Utilisez la logique conditionnelle dans votre boucle pour définir les propriétés en fonction du contenu ou de la position de la cellule.
-5. **Est-il possible d'exporter ces présentations au format PDF ?**
-   - Oui, Aspose.Slides fournit des méthodes pour convertir des fichiers PowerPoint au format PDF.
+
+**Comment personnaliser les couleurs des bordures de manière dynamique ?**  
+Utiliser `Color.FromArgb()` pour définir des bordures en fonction des entrées de l'utilisateur ou des conditions de données.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, en gérant les ressources et en utilisant les meilleures pratiques de gestion de la mémoire.
+
+**Quelles sont les alternatives à Aspose.Slides pour .NET pour l'automatisation de PowerPoint ?**  
+Les bibliothèques comme OpenXML SDK offrent des fonctionnalités similaires mais nécessitent davantage de manipulation manuelle.
+
+**Comment appliquer différents styles à des cellules spécifiques ?**  
+Utilisez la logique conditionnelle dans votre boucle pour définir les propriétés en fonction du contenu ou de la position de la cellule.
+
+**Est-il possible d'exporter ces présentations au format PDF ?**  
+Oui, Aspose.Slides fournit des méthodes pour convertir des fichiers PowerPoint au format PDF.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

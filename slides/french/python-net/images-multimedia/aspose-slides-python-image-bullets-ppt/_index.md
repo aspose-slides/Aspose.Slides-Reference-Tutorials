@@ -159,16 +159,20 @@ Prêt à essayer ? Mettez ces techniques en pratique dans votre prochain projet
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.Slides ?**
-   - Installez la bibliothèque via pip et explorez le [documentation](https://reference.aspose.com/slides/python-net/).
-2. **Puis-je utiliser différents formats d’image pour les puces ?**
-   - Oui, à condition qu'ils soient pris en charge par PowerPoint.
-3. **Que dois-je faire si mes images n'apparaissent pas correctement ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que les images sont correctement chargées.
-4. **Y a-t-il une limite au nombre de diapositives que je peux modifier ?**
-   - Aucune limite inhérente, mais tenez compte des implications en termes de performances pour les présentations très volumineuses.
-5. **Comment résoudre les problèmes avec Aspose.Slides ?**
-   - Se référer à la [forum d'assistance](https://forum.aspose.com/c/slides/11) ou consultez la documentation pour les solutions courantes.
+**Comment démarrer avec Aspose.Slides ?**  
+Installez la bibliothèque via pip et explorez le [documentation](https://reference.aspose.com/slides/python-net/).
+
+**Puis-je utiliser différents formats d’image pour les puces ?**  
+Oui, à condition qu'ils soient pris en charge par PowerPoint.
+
+**Que dois-je faire si mes images n'apparaissent pas correctement ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que les images sont correctement chargées.
+
+**Y a-t-il une limite au nombre de diapositives que je peux modifier ?**  
+Aucune limite inhérente, mais tenez compte des implications en termes de performances pour les présentations très volumineuses.
+
+**Comment résoudre les problèmes avec Aspose.Slides ?**  
+Se référer à la [forum d'assistance](https://forum.aspose.com/c/slides/11) ou consultez la documentation pour les solutions courantes.
 
 ## Ressources
 

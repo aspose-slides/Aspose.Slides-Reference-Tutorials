@@ -163,20 +163,20 @@ Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbá
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat a jelentkezéshez.
-   
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval, de korlátozott funkcionalitással.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat a jelentkezéshez.
 
-3. **Milyen gyakori problémák merülnek fel a jegyzetek diák testreszabásakor?**
-   - Győződjön meg arról, hogy a prezentációs fájl elérési útja helyes; ellenőrizze, hogy nincsenek-e hiányzó könyvtárak vagy helytelen engedélyek.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, de korlátozott funkcionalitással.
 
-4. **Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Használja a könyvtár kiterjedt API-ját a különböző platformokról származó prezentációk összekapcsolásához és kezeléséhez.
-   
-5. **Melyek az Aspose.Slides Python projektekben való használatának legjobb gyakorlatai?**
-   - Bölcsen kezelje az erőforrásokat, zárja be a prezentációs objektumokat gyorsan, és gondoskodjon arról, hogy a szkriptje szabályosan kezelje a kivételeket.
+**Milyen gyakori problémák merülnek fel a jegyzetek diák testreszabásakor?**  
+Győződjön meg arról, hogy a prezentációs fájl elérési útja helyes; ellenőrizze, hogy nincsenek-e hiányzó könyvtárak vagy helytelen engedélyek.
+
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Használja a könyvtár kiterjedt API-ját a különböző platformokról származó prezentációk összekapcsolásához és kezeléséhez.
+
+**Melyek az Aspose.Slides Python projektekben való használatának legjobb gyakorlatai?**  
+Bölcsen kezelje az erőforrásokat, zárja be a prezentációs objektumokat gyorsan, és gondoskodjon arról, hogy a szkriptje szabályosan kezelje a kivételeket.
 
 ## Erőforrás
 

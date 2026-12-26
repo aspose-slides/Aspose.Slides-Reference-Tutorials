@@ -140,20 +140,20 @@ g using (Presentation presentation = new Presentation())
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 用于在 .NET 应用程序中以编程方式创建和操作 PowerPoint 文件的库。
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中以编程方式创建和操作 PowerPoint 文件的库。
 
-2. **我可以反转任何 SmartArt 布局类型的状态吗？**
-   - 是的，只要您选择的布局支持方向反转。
+**我可以反转任何 SmartArt 布局类型的状态吗？**  
+是的，只要您选择的布局支持方向反转。
 
-3. **如何解决 Aspose.Slides 的问题？**
-   - 查看官方文档或论坛以获取解决方案和支持。
+**如何解决 Aspose.Slides 的问题？**  
+查看官方文档或论坛以获取解决方案和支持。
 
-4. **每张幻灯片的 SmartArt 图形数量有限制吗？**
-   - 没有特别说明，但性能可能会根据整体内容的复杂性而有所不同。
+**每张幻灯片的 SmartArt 图形数量有限制吗？**  
+没有特别说明，但性能可能会根据整体内容的复杂性而有所不同。
 
-5. **了解 Aspose.Slides 功能的最佳方式是什么？**
-   - 探索 [官方文档](https://reference.aspose.com/slides/net/) 并尝试示例项目。
+**了解 Aspose.Slides 功能的最佳方式是什么？**  
+探索 [官方文档](https://reference.aspose.com/slides/net/) 并尝试示例项目。
 
 ## 资源
 - **文档**： [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)

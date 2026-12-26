@@ -127,20 +127,20 @@ opts.setSaveMetafilesAsPng(true);
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Slides 處理大型簡報？**
-   - 使用節省記憶體的技術，例如批次檔和及時處理物件。
+**如何使用 Aspose.Slides 處理大型簡報？**  
+使用節省記憶體的技術，例如批次檔和及時處理物件。
 
-2. **我可以使用 Aspose.Slides Java 將簡報儲存為 XPS 以外的格式嗎？**
-   - 是的，Aspose.Slides 支援多種輸出格式，包括 PDF、圖像等。
+**我可以使用 Aspose.Slides Java 將簡報儲存為 XPS 以外的格式嗎？**  
+是的，Aspose.Slides 支援多種輸出格式，包括 PDF、圖像等。
 
-3. **如果在簡報載入過程中遇到錯誤怎麼辦？**
-   - 確保檔案路徑正確並檢查是否有足夠的權限來存取該檔案。
+**如果在簡報載入過程中遇到錯誤怎麼辦？**  
+確保檔案路徑正確並檢查是否有足夠的權限來存取該檔案。
 
-4. **有沒有辦法在轉換投影片之前對其進行修改？**
-   - 絕對地！您可以使用各種 Aspose.Slides 方法編輯簡報。
+**有沒有辦法在轉換投影片之前對其進行修改？**  
+絕對地！您可以使用各種 Aspose.Slides 方法編輯簡報。
 
-5. **如何獲得完整功能存取的臨時許可證？**
-   - 透過以下方式請求 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
+**如何獲得完整功能存取的臨時許可證？**  
+透過以下方式請求 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 
 ## 資源
 - **文件**： [Aspose.Slides Java 參考](https://reference.aspose.com/slides/java/)

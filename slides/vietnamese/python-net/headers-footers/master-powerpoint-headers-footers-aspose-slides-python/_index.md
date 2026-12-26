@@ -155,20 +155,20 @@ Hãy thử áp dụng các kỹ thuật quản lý header và footer này vào d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác các tệp PowerPoint theo chương trình.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác các tệp PowerPoint theo chương trình.
 
-2. **Tôi có thể quản lý phần đầu trang và chân trang trên nhiều slide một cách dễ dàng không?**
-   - Có, bằng cách sử dụng cài đặt slide ghi chú chính, bạn có thể áp dụng thay đổi cho tất cả các slide cùng lúc.
+**Tôi có thể quản lý phần đầu trang và chân trang trên nhiều slide một cách dễ dàng không?**  
+Có, bằng cách sử dụng cài đặt slide ghi chú chính, bạn có thể áp dụng thay đổi cho tất cả các slide cùng lúc.
 
-3. **Có thể thiết lập văn bản tùy chỉnh cho từng trang chiếu không?**
-   - Chắc chắn rồi, trình quản lý tiêu đề/chân trang của mỗi slide cho phép tùy chỉnh riêng.
+**Có thể thiết lập văn bản tùy chỉnh cho từng trang chiếu không?**  
+Chắc chắn rồi, trình quản lý tiêu đề/chân trang của mỗi slide cho phép tùy chỉnh riêng.
 
-4. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng lệnh pip: `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng lệnh pip: `pip install aspose.slides`.
 
-5. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn nên mua giấy phép.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn nên mua giấy phép.
 
 ## Tài nguyên
 

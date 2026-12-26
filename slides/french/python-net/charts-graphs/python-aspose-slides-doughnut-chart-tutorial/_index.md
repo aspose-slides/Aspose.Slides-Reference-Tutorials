@@ -157,16 +157,21 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Slides 
 En suivant ce guide, vous avez appris à créer des graphiques en anneau dynamiques avec Aspose.Slides pour Python. Ces visualisations peuvent enrichir vos présentations en rendant les données plus digestes et attrayantes. Explorez les fonctionnalités de la bibliothèque pour personnaliser et optimiser davantage vos graphiques.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec une licence d’essai gratuite à des fins d’évaluation.
-2. **Comment modifier les couleurs des graphiques dans Aspose.Slides ?**
-   - Utilisez le `fill_format` propriété pour définir la couleur souhaitée pour les éléments de votre graphique.
-3. **Est-il possible d'exporter des graphiques sous forme d'images ?**
-   - Oui, vous pouvez restituer des diapositives contenant des graphiques dans des formats d'image à l'aide des capacités de rendu de la bibliothèque.
-4. **Quels sont les problèmes courants lors de l’ajout de graphiques ?**
-   - Assurez-vous que tous les points de données et catégories sont correctement ajoutés avant de tenter d'enregistrer ou d'afficher votre graphique.
-5. **Puis-je intégrer Aspose.Slides avec d’autres bibliothèques Python ?**
-   - Absolument ! Vous pouvez l'utiliser avec des bibliothèques comme Pandas pour des capacités de manipulation de données améliorées.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec une licence d’essai gratuite à des fins d’évaluation.
+
+**Comment modifier les couleurs des graphiques dans Aspose.Slides ?**  
+Utilisez le `fill_format` propriété pour définir la couleur souhaitée pour les éléments de votre graphique.
+
+**Est-il possible d'exporter des graphiques sous forme d'images ?**  
+Oui, vous pouvez restituer des diapositives contenant des graphiques dans des formats d'image à l'aide des capacités de rendu de la bibliothèque.
+
+**Quels sont les problèmes courants lors de l’ajout de graphiques ?**  
+Assurez-vous que tous les points de données et catégories sont correctement ajoutés avant de tenter d'enregistrer ou d'afficher votre graphique.
+
+**Puis-je intégrer Aspose.Slides avec d’autres bibliothèques Python ?**  
+Absolument ! Vous pouvez l'utiliser avec des bibliothèques comme Pandas pour des capacités de manipulation de données améliorées.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -141,20 +141,20 @@ Készen állsz arra, hogy profi módon exportáld a prezentációidat? Próbáld
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a tartalmam beleférjen a PDF oldalméretébe?**
-   - Használat `slides.SlideSizeScaleType.ENSURE_FIT` a dia méretének beállításakor.
+**Hogyan biztosíthatom, hogy a tartalmam beleférjen a PDF oldalméretébe?**  
+Használat `slides.SlideSizeScaleType.ENSURE_FIT` a dia méretének beállításakor.
 
-2. **Beállíthatok az A4-es vagy Letter mérettől eltérő egyedi oldalméreteket?**
-   - Igen, az Aspose.Slides lehetővé teszi az egyéni méretek megadását a következőn keresztül: `set_size()` meghatározott szélességi és magassági paraméterekkel.
+**Beállíthatok az A4-es vagy Letter mérettől eltérő egyedi oldalméreteket?**  
+Igen, az Aspose.Slides lehetővé teszi az egyéni méretek megadását a következőn keresztül: `set_size()` meghatározott szélességi és magassági paraméterekkel.
 
-3. **Mi a megfelelő felbontás PDF exportáláshoz?**
-   - A kiváló minőségű kimenethez 600 DPI (képpont/hüvelyk) felbontás ajánlott.
+**Mi a megfelelő felbontás PDF exportáláshoz?**  
+A kiváló minőségű kimenethez 600 DPI (képpont/hüvelyk) felbontás ajánlott.
 
-4. **Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**
-   - Exportálás előtt érdemes lehet nagy fájlokat bontani, vagy optimalizálni a képfelbontást.
+**Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**  
+Exportálás előtt érdemes lehet nagy fájlokat bontani, vagy optimalizálni a képfelbontást.
 
-5. **Hol találok további forrásokat és támogatást az Aspose.Slides-hez?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és [Támogatási fórum](https://forum.aspose.com/c/slides/11).
+**Hol találok további forrásokat és támogatást az Aspose.Slides-hez?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és [Támogatási fórum](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 

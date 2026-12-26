@@ -139,16 +139,21 @@ In deze tutorial hebben we behandeld hoe je **Aspose.Slides voor Python** Om dia
 De volgende stappen omvatten het verkennen van andere functies van Aspose.Slides, zoals dia-overgangen of animaties. Probeer de oplossing vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Kan ik meerdere dia's tegelijk klonen?**
-   - Ja, u kunt over een verzameling dia's itereren om ze in batchbewerkingen te klonen.
-2. **Hoe ga ik om met verschillende master-indelingen?**
-   - Zorg ervoor dat u de juiste bronmasterdia selecteert voor elk lay-outtype dat u wilt dupliceren.
-3. **Wat moet ik doen als er een fout optreedt tijdens het klonen?**
-   - Controleer uw bestandspaden en zorg ervoor dat alle indexen geldig zijn binnen uw presentatieobjecten.
-4. **Bestaat er een limiet aan het aantal dia's dat gekloond kan worden?**
-   - Hoewel Aspose.Slides geen strikte limieten hanteert, kunnen de prestaties bij buitengewoon grote presentaties afnemen.
-5. **Hoe beheer ik licenties voor Aspose.Slides?**
-   - Gebruik de `set_license` methode en verwijzen naar [Licentiedocumentatie van Aspose](https://purchase.aspose.com/temporary-license/) voor gedetailleerde begeleiding.
+
+**Kan ik meerdere dia's tegelijk klonen?**  
+Ja, u kunt over een verzameling dia's itereren om ze in batchbewerkingen te klonen.
+
+**Hoe ga ik om met verschillende master-indelingen?**  
+Zorg ervoor dat u de juiste bronmasterdia selecteert voor elk lay-outtype dat u wilt dupliceren.
+
+**Wat moet ik doen als er een fout optreedt tijdens het klonen?**  
+Controleer uw bestandspaden en zorg ervoor dat alle indexen geldig zijn binnen uw presentatieobjecten.
+
+**Bestaat er een limiet aan het aantal dia's dat gekloond kan worden?**  
+Hoewel Aspose.Slides geen strikte limieten hanteert, kunnen de prestaties bij buitengewoon grote presentaties afnemen.
+
+**Hoe beheer ik licenties voor Aspose.Slides?**  
+Gebruik de `set_license` methode en verwijzen naar [Licentiedocumentatie van Aspose](https://purchase.aspose.com/temporary-license/) voor gedetailleerde begeleiding.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).

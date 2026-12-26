@@ -114,16 +114,21 @@ In diesem Tutorial haben wir untersucht, wie man PowerPoint-Notizen mit Aspose.S
 Als Nächstes können Sie mit weiteren Funktionen von Aspose.Slides experimentieren oder es in Ihre bestehenden Workflows integrieren. Probieren Sie es in Ihrem nächsten Projekt aus!
 
 ## FAQ-Bereich
-1. **Wie fange ich mit Aspose.Slides an?**
-   - Laden Sie die Bibliothek über Pip herunter und richten Sie Ihre Umgebung wie beschrieben ein.
-2. **Kann ich mehrere Präsentationen gleichzeitig konvertieren?**
-   - Ja, durchlaufen Sie die Dateien und wenden Sie die Konvertierungslogik auf jede an.
-3. **Was ist, wenn meine Notizen nicht im PDF angezeigt werden?**
-   - Stellen Sie sicher, dass Ihre Präsentation tatsächlich Notizen enthält, da diese sonst nicht konvertiert werden.
-4. **Gibt es bei kostenlosen Lizenzen Einschränkungen?**
-   - Kostenlose Testversionen können Nutzungsbeschränkungen oder Wasserzeichen aufweisen. Erwägen Sie für die volle Funktionalität während der Testphase eine temporäre Lizenz.
-5. **Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**
-   - Verwalten Sie die Systemressourcen sorgfältig und befolgen Sie die Tipps im Abschnitt „Überlegungen zur Leistung“.
+
+**Wie fange ich mit Aspose.Slides an?**  
+Laden Sie die Bibliothek über Pip herunter und richten Sie Ihre Umgebung wie beschrieben ein.
+
+**Kann ich mehrere Präsentationen gleichzeitig konvertieren?**  
+Ja, durchlaufen Sie die Dateien und wenden Sie die Konvertierungslogik auf jede an.
+
+**Was ist, wenn meine Notizen nicht im PDF angezeigt werden?**  
+Stellen Sie sicher, dass Ihre Präsentation tatsächlich Notizen enthält, da diese sonst nicht konvertiert werden.
+
+**Gibt es bei kostenlosen Lizenzen Einschränkungen?**  
+Kostenlose Testversionen können Nutzungsbeschränkungen oder Wasserzeichen aufweisen. Erwägen Sie für die volle Funktionalität während der Testphase eine temporäre Lizenz.
+
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**  
+Verwalten Sie die Systemressourcen sorgfältig und befolgen Sie die Tipps im Abschnitt „Überlegungen zur Leistung“.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

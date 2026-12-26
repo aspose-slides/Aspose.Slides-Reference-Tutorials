@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Dzięki integracji Aspose.Slides for .NET ze swoimi projektami możesz sprawnie zarządzać prezentacjami z niestandardowymi czcionkami i bezproblemowo eksportować je do różnych formatów. Ten samouczek wyposażył Cię w wiedzę, aby ładować prezentacje z określonymi domyślnymi czcionkami i generować miniatury lub konwertować pliki do PDF/XPS.
 **Następne kroki**: Poznaj dodatkowe funkcje Aspose.Slides, takie jak animacje slajdów i integracja multimediów. Eksperymentuj z różnymi konfiguracjami, aby jeszcze bardziej dostosować proces zarządzania prezentacją.
 ## Sekcja FAQ (H2)
-1. **Jak poradzić sobie z brakiem czcionek podczas ładowania prezentacji?**
-   - Używać `LoadOptions` aby określić domyślne czcionki zapasowe, zapewniając spójność, nawet jeśli niektóre czcionki są niedostępne.
-2. **Czy mogę eksportować slajdy pojedynczo jako obrazy?**
-   - Tak, użyj `GetThumbnail` wybierz odpowiednią metodę dla każdego slajdu, który chcesz wyeksportować.
-3. **Do jakich formatów można eksportować prezentacje za pomocą Aspose.Slides?**
-   - Oprócz plików PDF i XPS obsługuje eksportowanie do formatów graficznych, takich jak PNG, JPEG i BMP.
-4. **Jak zagwarantować wysoką jakość miniatur?**
-   - Dostosuj wymiary w `GetThumbnail` aby uzyskać obrazy o wyższej rozdzielczości.
-5. **Czy istnieje limit rozmiaru pliku lub liczby slajdów podczas korzystania z Aspose.Slides?**
-   - Nie ma tu żadnych ograniczeń, ale wydajność może się różnić w przypadku większych plików; należy odpowiednio zoptymalizować działanie.
+
+**Jak poradzić sobie z brakiem czcionek podczas ładowania prezentacji?**  
+Używać `LoadOptions` aby określić domyślne czcionki zapasowe, zapewniając spójność, nawet jeśli niektóre czcionki są niedostępne.
+
+**Czy mogę eksportować slajdy pojedynczo jako obrazy?**  
+Tak, użyj `GetThumbnail` wybierz odpowiednią metodę dla każdego slajdu, który chcesz wyeksportować.
+
+**Do jakich formatów można eksportować prezentacje za pomocą Aspose.Slides?**  
+Oprócz plików PDF i XPS obsługuje eksportowanie do formatów graficznych, takich jak PNG, JPEG i BMP.
+
+**Jak zagwarantować wysoką jakość miniatur?**  
+Dostosuj wymiary w `GetThumbnail` aby uzyskać obrazy o wyższej rozdzielczości.
+
+**Czy istnieje limit rozmiaru pliku lub liczby slajdów podczas korzystania z Aspose.Slides?**  
+Nie ma tu żadnych ograniczeń, ale wydajność może się różnić w przypadku większych plików; należy odpowiednio zoptymalizować działanie.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/net/)

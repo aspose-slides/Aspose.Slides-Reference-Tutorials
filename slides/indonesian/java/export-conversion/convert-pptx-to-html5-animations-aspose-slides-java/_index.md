@@ -149,16 +149,21 @@ Panduan ini memandu Anda dalam menginisialisasi objek presentasi, mengonfigurasi
 Siap untuk mencobanya? Terjunlah dan mulailah mengubah presentasi Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Gunakan pemrosesan streaming atau chunk untuk mengelola penggunaan memori secara efektif.
-2. **Dapatkah saya menyesuaikan animasi lebih lanjut untuk bentuk tertentu?**
-   - Ya, jelajahi `Shape` metode kelas untuk menyempurnakan pengaturan animasi.
-3. **Apakah ada cara untuk melihat pratinjau keluaran HTML5 sebelum menyimpan?**
-   - Meskipun Aspose.Slides tidak menyediakan pratinjau langsung, Anda dapat merender bagian presentasi Anda untuk menguji keluaran.
-4. **Apa persyaratan sistem untuk menjalankan aplikasi Java Aspose.Slides?**
-   - Pastikan JDK16 atau yang lebih baru terinstal dan dikonfigurasi dengan benar dengan lingkungan pembangunan Anda.
-5. **Dapatkah saya mengintegrasikan solusi ini ke dalam jalur CI/CD?**
-   - Tentu saja, gunakan skrip Maven atau Gradle untuk mengotomatiskan tugas konversi dalam alur kerja pengembangan Anda.
+
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Gunakan pemrosesan streaming atau chunk untuk mengelola penggunaan memori secara efektif.
+
+**Dapatkah saya menyesuaikan animasi lebih lanjut untuk bentuk tertentu?**  
+Ya, jelajahi `Shape` metode kelas untuk menyempurnakan pengaturan animasi.
+
+**Apakah ada cara untuk melihat pratinjau keluaran HTML5 sebelum menyimpan?**  
+Meskipun Aspose.Slides tidak menyediakan pratinjau langsung, Anda dapat merender bagian presentasi Anda untuk menguji keluaran.
+
+**Apa persyaratan sistem untuk menjalankan aplikasi Java Aspose.Slides?**  
+Pastikan JDK16 atau yang lebih baru terinstal dan dikonfigurasi dengan benar dengan lingkungan pembangunan Anda.
+
+**Dapatkah saya mengintegrasikan solusi ini ke dalam jalur CI/CD?**  
+Tentu saja, gunakan skrip Maven atau Gradle untuk mengotomatiskan tugas konversi dalam alur kerja pengembangan Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

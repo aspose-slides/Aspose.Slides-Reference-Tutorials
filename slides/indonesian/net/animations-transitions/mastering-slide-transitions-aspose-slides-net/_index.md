@@ -134,16 +134,20 @@ Bereksperimenlah dengan berbagai jenis transisi dan jelajahi fitur tambahan Aspo
 
 ## Bagian FAQ
 
-1. **Apa saja transisi lain yang tersedia?**
-   - Anda juga bisa menggunakan `TransitionType.Wipe`Bahasa Indonesia: `TransitionType.Fade`, dan banyak lagi untuk efek yang bervariasi.
-2. **Bagaimana saya dapat mengelola kinerja dengan file besar?**
-   - Pertimbangkan untuk mengoptimalkan konten slide dan memproses slide dalam kelompok yang lebih kecil.
-3. **Bisakah Aspose.Slides bekerja dengan format file lain?**
-   - Ya, ia mendukung berbagai format seperti PDF dan gambar, menyediakan opsi serbaguna untuk presentasi.
-4. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan jalur direktori keluaran sudah benar dan periksa izin proyek Anda.
-5. **Bagaimana cara mendapatkan lisensi penuh untuk Aspose.Slides?**
-   - Mengunjungi [Beli Aspose](https://purchase.aspose.com/buy) untuk menjelajahi pilihan lisensi yang disesuaikan dengan kebutuhan Anda.
+**Apa saja transisi lain yang tersedia?**  
+Anda juga bisa menggunakan `TransitionType.Wipe`Bahasa Indonesia: `TransitionType.Fade`, dan banyak lagi untuk efek yang bervariasi.
+
+**Bagaimana saya dapat mengelola kinerja dengan file besar?**  
+Pertimbangkan untuk mengoptimalkan konten slide dan memproses slide dalam kelompok yang lebih kecil.
+
+**Bisakah Aspose.Slides bekerja dengan format file lain?**  
+Ya, ia mendukung berbagai format seperti PDF dan gambar, menyediakan opsi serbaguna untuk presentasi.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan jalur direktori keluaran sudah benar dan periksa izin proyek Anda.
+
+**Bagaimana cara mendapatkan lisensi penuh untuk Aspose.Slides?**  
+Mengunjungi [Beli Aspose](https://purchase.aspose.com/buy) untuk menjelajahi pilihan lisensi yang disesuaikan dengan kebutuhan Anda.
 
 ## Sumber daya
 

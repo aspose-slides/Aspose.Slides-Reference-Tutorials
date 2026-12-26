@@ -161,16 +161,21 @@ add_custom_lines_to_chart()
 **号召性用语：** 尝试在下一个项目演示中实施这些解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 一个支持以编程方式操作 PowerPoint 演示文稿的库。
-2. **如何开始使用临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请免费试用许可证。
-3. **Aspose.Slides 可以处理图表中的大型数据集吗？**
-   - 是的，但请确保优化数据处理以提高性能效率。
-4. **我可以向图表添加哪些类型的形状？**
-   - 除了线条，您还可以添加矩形、椭圆和其他预定义的形状类型。
-5. **如何解决图表渲染问题？**
-   - 确保所有依赖项都已正确安装，并检查 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 针对类似问题。
+
+**什么是 Aspose.Slides for Python？**  
+一个支持以编程方式操作 PowerPoint 演示文稿的库。
+
+**如何开始使用临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请免费试用许可证。
+
+**Aspose.Slides 可以处理图表中的大型数据集吗？**  
+是的，但请确保优化数据处理以提高性能效率。
+
+**我可以向图表添加哪些类型的形状？**  
+除了线条，您还可以添加矩形、椭圆和其他预定义的形状类型。
+
+**如何解决图表渲染问题？**  
+确保所有依赖项都已正确安装，并检查 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 针对类似问题。
 
 ## 资源
 - **文档：** 有关详细的 API 参考，请访问 [Aspose.Slides文档](https://reference。aspose.com/slides/python-net/).

@@ -139,20 +139,20 @@ Teraz wiesz, jak wyodrębnić makra VBA z prezentacji PowerPoint za pomocą Aspo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Solidna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+**Czym jest Aspose.Slides dla języka Python?**  
+Solidna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
 
-2. **Jak zainstalować Aspose.Slides?**
-   - Użyj pip: `pip install aspose.slides`.
+**Jak zainstalować Aspose.Slides?**  
+Użyj pip: `pip install aspose.slides`.
 
-3. **Czy mogę wyodrębnić makra z prezentacji, które nie obsługują makr?**
-   - Nie, potrzebujesz `.pptm` plik z osadzonymi projektami VBA.
+**Czy mogę wyodrębnić makra z prezentacji, które nie obsługują makr?**  
+Nie, potrzebujesz `.pptm` plik z osadzonymi projektami VBA.
 
-4. **Jakie są najważniejsze cechy Aspose.Slides?**
-   - Oprócz wyodrębniania makr umożliwia tworzenie i edycję slajdów, dodawanie treści multimedialnych i wiele więcej.
+**Jakie są najważniejsze cechy Aspose.Slides?**  
+Oprócz wyodrębniania makr umożliwia tworzenie i edycję slajdów, dodawanie treści multimedialnych i wiele więcej.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

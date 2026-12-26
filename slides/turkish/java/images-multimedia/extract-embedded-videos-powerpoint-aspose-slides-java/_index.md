@@ -144,20 +144,20 @@ Slaytları programlı olarak ekleme veya değiştirme gibi sunum görevlerini da
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides'ı nasıl kurarım?**
-   - "Aspose.Slides'ı Java için Kurma" başlığı altındaki kurulum talimatlarını izleyin.
+**Java için Aspose.Slides'ı nasıl kurarım?**  
+"Aspose.Slides'ı Java için Kurma" başlığı altındaki kurulum talimatlarını izleyin.
 
-2. **PowerPoint 2010 veya sonraki sürümleri dışındaki PPTX dosyalarından video çıkarabilir miyim?**
-   - Evet, gömülü video kareleri içerdikleri sürece.
+**PowerPoint 2010 veya sonraki sürümleri dışındaki PPTX dosyalarından video çıkarabilir miyim?**  
+Evet, gömülü video kareleri içerdikleri sürece.
 
-3. **Hangi dosya formatları çıkarılabilir?**
-   - Video karesinin içerik türüne göre desteklenen herhangi bir format.
+**Hangi dosya formatları çıkarılabilir?**  
+Video karesinin içerik türüne göre desteklenen herhangi bir format.
 
-4. **Tek bir sunumdan çıkarabileceğim video sayısında bir sınırlama var mı?**
-   - Hayır, ancak daha fazla video eklendikçe işlem süresi artabilir.
+**Tek bir sunumdan çıkarabileceğim video sayısında bir sınırlama var mı?**  
+Hayır, ancak daha fazla video eklendikçe işlem süresi artabilir.
 
-5. **Video dosyalarını yazarken oluşan hataları nasıl düzeltebilirim?**
-   - Dosya işlemleri etrafında try-catch bloklarını kullanın ve yolların doğru olduğundan emin olun.
+**Video dosyalarını yazarken oluşan hataları nasıl düzeltebilirim?**  
+Dosya işlemleri etrafında try-catch bloklarını kullanın ve yolların doğru olduğundan emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

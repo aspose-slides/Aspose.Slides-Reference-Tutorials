@@ -150,16 +150,20 @@ Prêt à l'essayer ? Lancez-vous et commencez à sécuriser vos présentations 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une signature numérique dans PowerPoint ?**
-   - Une signature numérique authentifie l’identité de l’expéditeur et garantit que le document n’a pas été modifié.
-2. **Comment obtenir un certificat numérique pour signer ?**
-   - Achetez auprès d'une autorité de certification de confiance ou demandez-en une à votre organisation si elle est disponible.
-3. **Puis-je utiliser cette méthode avec des présentations existantes ?**
-   - Oui, vous pouvez charger une présentation existante et y ajouter une signature comme illustré.
-4. **Est-il possible de supprimer une signature numérique une fois ajoutée ?**
-   - Les signatures numériques ne sont généralement pas supprimées, mais peuvent être vérifiées ou mises à jour avec de nouvelles.
-5. **Comment Aspose.Slides gère-t-il les grandes présentations ?**
-   - Il gère efficacement les ressources ; cependant, pour les fichiers très volumineux, pensez à optimiser votre flux de travail comme mentionné dans la section performances.
+**Qu'est-ce qu'une signature numérique dans PowerPoint ?**  
+Une signature numérique authentifie l’identité de l’expéditeur et garantit que le document n’a pas été modifié.
+
+**Comment obtenir un certificat numérique pour signer ?**  
+Achetez auprès d'une autorité de certification de confiance ou demandez-en une à votre organisation si elle est disponible.
+
+**Puis-je utiliser cette méthode avec des présentations existantes ?**  
+Oui, vous pouvez charger une présentation existante et y ajouter une signature comme illustré.
+
+**Est-il possible de supprimer une signature numérique une fois ajoutée ?**  
+Les signatures numériques ne sont généralement pas supprimées, mais peuvent être vérifiées ou mises à jour avec de nouvelles.
+
+**Comment Aspose.Slides gère-t-il les grandes présentations ?**  
+Il gère efficacement les ressources ; cependant, pour les fichiers très volumineux, pensez à optimiser votre flux de travail comme mentionné dans la section performances.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

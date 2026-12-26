@@ -91,16 +91,22 @@ Je hebt geleerd hoe je nauwkeurig diagrammen kunt maken en opmaken met Aspose.Sl
 - Ontdek de extra opmaakopties die beschikbaar zijn in Aspose.Slides.
 Klaar om het uit te proberen? Pas deze technieken toe in uw volgende presentatie en zie uw data tot leven komen!
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik het commando: `pip install aspose.slides`.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor uitgebreide functionaliteit.
-3. **Welke grafiektypen worden ondersteund?**
-   - Verschillende typen, waaronder lijn, staaf, cirkel en meer.
-4. **Hoe formatteer ik getallen in mijn diagrammen?**
-   - Gebruik de `number_format_of_values` attribuut om de precisie in te stellen.
-5. **Is Aspose.Slides geschikt voor grote presentaties?**
-   - Ja, het is ontworpen voor efficiëntie, zelfs bij grote hoeveelheden data.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik het commando: `pip install aspose.slides`.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor uitgebreide functionaliteit.
+
+**Welke grafiektypen worden ondersteund?**  
+Verschillende typen, waaronder lijn, staaf, cirkel en meer.
+
+**Hoe formatteer ik getallen in mijn diagrammen?**  
+Gebruik de `number_format_of_values` attribuut om de precisie in te stellen.
+
+**Is Aspose.Slides geschikt voor grote presentaties?**  
+Ja, het is ontworpen voor efficiëntie, zelfs bij grote hoeveelheden data.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download](https://releases.aspose.com/slides/python-net/)

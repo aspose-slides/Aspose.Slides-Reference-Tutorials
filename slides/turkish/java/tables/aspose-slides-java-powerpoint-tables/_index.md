@@ -181,14 +181,17 @@ Farklı tablo stilleri ve düzenleri deneyin, tablolarınıza grafikler entegre 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java'da programlı olarak sunumlar oluşturmak, değiştirmek ve dönüştürmek için bir kütüphane.
-2. **Maven kullanarak Aspose.Slides'ı nasıl yüklerim?**
-   - Verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
-3. **Kırmızı dışındaki kenarlık renklerini değiştirebilir miyim?**
-   - Evet, kullan `setColor()` istenilen renk değeri ile.
-4. **Bir tabloda hücreleri birleştirmenin bazı yaygın kullanımları nelerdir?**
-   - Hücreleri birleştirmek, başlıklar oluşturmak veya birden fazla sütun/satırdaki bilgileri birleştirmek için kullanışlıdır.
+**Java için Aspose.Slides nedir?**  
+Java'da programlı olarak sunumlar oluşturmak, değiştirmek ve dönüştürmek için bir kütüphane.
+
+**Maven kullanarak Aspose.Slides'ı nasıl yüklerim?**  
+Verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+
+**Kırmızı dışındaki kenarlık renklerini değiştirebilir miyim?**  
+Evet, kullan `setColor()` istenilen renk değeri ile.
+
+**Bir tabloda hücreleri birleştirmenin bazı yaygın kullanımları nelerdir?**  
+Hücreleri birleştirmek, başlıklar oluşturmak veya birden fazla sütun/satırdaki bilgileri birleştirmek için kullanışlıdır.
 
 ## Anahtar Kelime Önerileri
 - "Java için Aspose.Slides"

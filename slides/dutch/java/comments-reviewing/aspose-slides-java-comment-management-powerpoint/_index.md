@@ -174,15 +174,20 @@ Deze tutorial heeft je geholpen bij het toevoegen en verwijderen van bovenliggen
 - Overweeg om Aspose.Slides Java te integreren met andere hulpmiddelen om presentatietaken te automatiseren.
 
 ## FAQ-sectie
-1. **Wat zijn oudercommentaren?**
-   - Opmerkingen van ouders dienen als primaire aantekeningen op een dia, waaraan reacties kunnen worden toegevoegd, waardoor gestructureerde feedback wordt bevorderd.
-2. **Hoe ga ik om met opmerkingen waarbij meerdere auteurs betrokken zijn?**
-   - Voeg verschillende toe `ICommentAuthor` instanties die de verschillende auteurs vertegenwoordigen en voeg hun respectievelijke opmerkingen toe.
-3. **Kan ik alleen specifieke reacties verwijderen zonder dat dit invloed heeft op de hoofdreactie?**
-   - Als u momenteel een bovenliggende reactie verwijdert, worden ook de reacties erop verwijderd. Overweeg om reacties handmatig te beheren als u selectief wilt verwijderen.
-4. **Wat zijn enkele veelvoorkomende problemen met de prestaties van Aspose.Slides Java?**
-   - Bij zeer grote presentaties kunnen de prestaties afnemen. Optimaliseer deze door het geheugen en de verwerking efficiënt te beheren.
-5. **Waar kan ik ondersteuning krijgen voor geavanceerd gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of neem contact op met hun klantenservice voor meer hulp.
+
+**Wat zijn oudercommentaren?**  
+Opmerkingen van ouders dienen als primaire aantekeningen op een dia, waaraan reacties kunnen worden toegevoegd, waardoor gestructureerde feedback wordt bevorderd.
+
+**Hoe ga ik om met opmerkingen waarbij meerdere auteurs betrokken zijn?**  
+Voeg verschillende toe `ICommentAuthor` instanties die de verschillende auteurs vertegenwoordigen en voeg hun respectievelijke opmerkingen toe.
+
+**Kan ik alleen specifieke reacties verwijderen zonder dat dit invloed heeft op de hoofdreactie?**  
+Als u momenteel een bovenliggende reactie verwijdert, worden ook de reacties erop verwijderd. Overweeg om reacties handmatig te beheren als u selectief wilt verwijderen.
+
+**Wat zijn enkele veelvoorkomende problemen met de prestaties van Aspose.Slides Java?**  
+Bij zeer grote presentaties kunnen de prestaties afnemen. Optimaliseer deze door het geheugen en de verwerking efficiënt te beheren.
+
+**Waar kan ik ondersteuning krijgen voor geavanceerd gebruik van Aspose.Slides?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of neem contact op met hun klantenservice voor meer hulp.
 
 ## Bronnen

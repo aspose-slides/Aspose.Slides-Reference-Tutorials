@@ -151,20 +151,20 @@ Teraz wiesz, jak dostosować poziomy powiększenia w prezentacjach PowerPoint za
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides .NET?**
-   - Potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint, oferująca takie funkcje, jak ustawianie poziomów powiększenia, dodawanie animacji i wiele innych.
+**Czym jest Aspose.Slides .NET?**  
+Potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint, oferująca takie funkcje, jak ustawianie poziomów powiększenia, dodawanie animacji i wiele innych.
 
-2. **Jak radzić sobie z różnymi rozdzielczościami ekranu podczas ustawiania poziomów powiększenia?**
-   - Przetestuj swoją prezentację na wielu urządzeniach, aby zapewnić widoczność w różnych rozdzielczościach. Dostosuj wartości skali odpowiednio, aby uzyskać optymalny widok.
+**Jak radzić sobie z różnymi rozdzielczościami ekranu podczas ustawiania poziomów powiększenia?**  
+Przetestuj swoją prezentację na wielu urządzeniach, aby zapewnić widoczność w różnych rozdzielczościach. Dostosuj wartości skali odpowiednio, aby uzyskać optymalny widok.
 
-3. **Czy mogę zmienić ustawienia powiększenia po zapisaniu prezentacji?**
-   - Tak, otwórz zapisaną prezentację za pomocą Aspose.Slides i zmodyfikuj `Scale` właściwości zgodnie z potrzebami przed ponownym zapisaniem.
+**Czy mogę zmienić ustawienia powiększenia po zapisaniu prezentacji?**  
+Tak, otwórz zapisaną prezentację za pomocą Aspose.Slides i zmodyfikuj `Scale` właściwości zgodnie z potrzebami przed ponownym zapisaniem.
 
-4. **Co zrobić, jeśli wprowadzone przeze mnie zmiany nie są widoczne na ekranie podczas prezentacji?**
-   - Upewnij się, że używasz odpowiedniej wersji programu PowerPoint obsługującej ustawienia powiększenia, i ponownie sprawdź dokładność wartości skali.
+**Co zrobić, jeśli wprowadzone przeze mnie zmiany nie są widoczne na ekranie podczas prezentacji?**  
+Upewnij się, że używasz odpowiedniej wersji programu PowerPoint obsługującej ustawienia powiększenia, i ponownie sprawdź dokładność wartości skali.
 
-5. **Jak mogę dowiedzieć się więcej o funkcjach Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby zapoznać się z kompleksowymi przewodnikami i odniesieniami do API.
+**Jak mogę dowiedzieć się więcej o funkcjach Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby zapoznać się z kompleksowymi przewodnikami i odniesieniami do API.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).

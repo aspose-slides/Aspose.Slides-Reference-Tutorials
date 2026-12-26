@@ -199,5 +199,6 @@ def set_series_overlap_and_save(presentation):
 尝试在您的下一个演示项目中实施这些解决方案并体验动态数据可视化的强大功能！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 将其添加到您的环境中。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 将其添加到您的环境中。

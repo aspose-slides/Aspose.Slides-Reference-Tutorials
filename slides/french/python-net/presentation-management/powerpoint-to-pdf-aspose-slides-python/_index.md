@@ -168,16 +168,20 @@ En suivant ce tutoriel, vous avez appris à convertir des présentations PowerPo
 
 ## Section FAQ
 
-1. **Quelle est la différence entre PDF/A-1a et PDF/A-1b ?**
-   - PDF/A-1a se concentre sur l'intégration de métadonnées pour l'archivage à long terme, tandis que PDF/A-1b garantit la fidélité visuelle sans métadonnées.
-2. **Puis-je convertir des présentations dans des formats autres que PDF à l’aide d’Aspose.Slides ?**
-   - Oui, Aspose.Slides prend en charge l'exportation vers divers formats tels que les images et le HTML.
-3. **Que dois-je faire si mon PDF converti ne s'ouvre pas correctement ?**
-   - Vérifiez les paramètres de conformité et assurez-vous que votre processus de conversion respecte les normes nécessaires.
-4. **Comment puis-je gérer efficacement des fichiers PowerPoint volumineux avec Aspose.Slides ?**
-   - Envisagez de traiter les diapositives individuellement ou d'optimiser l'utilisation de la mémoire conformément aux directives d'Aspose.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides pour Python ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et explorez les forums communautaires pour obtenir de l'aide et des exemples supplémentaires.
+**Quelle est la différence entre PDF/A-1a et PDF/A-1b ?**  
+PDF/A-1a se concentre sur l'intégration de métadonnées pour l'archivage à long terme, tandis que PDF/A-1b garantit la fidélité visuelle sans métadonnées.
+
+**Puis-je convertir des présentations dans des formats autres que PDF à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge l'exportation vers divers formats tels que les images et le HTML.
+
+**Que dois-je faire si mon PDF converti ne s'ouvre pas correctement ?**  
+Vérifiez les paramètres de conformité et assurez-vous que votre processus de conversion respecte les normes nécessaires.
+
+**Comment puis-je gérer efficacement des fichiers PowerPoint volumineux avec Aspose.Slides ?**  
+Envisagez de traiter les diapositives individuellement ou d'optimiser l'utilisation de la mémoire conformément aux directives d'Aspose.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides pour Python ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) et explorez les forums communautaires pour obtenir de l'aide et des exemples supplémentaires.
 
 ## Ressources
 - Documentation: [Diapositives Aspose pour la documentation Python](https://reference.aspose.com/slides/python-net/)

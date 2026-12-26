@@ -184,20 +184,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua hoặc nhận giấy phép dùng thử tạm thời.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua hoặc nhận giấy phép dùng thử tạm thời.
 
-3. **Tôi có thể thay đổi kiểu dấu đầu dòng theo thời gian thực trong khi thuyết trình không?**
-   - Trong khi những thay đổi động đòi hỏi phải thiết lập cụ thể, bạn có thể chuẩn bị trước các slide với nhiều kiểu khác nhau bằng tính năng này.
+**Tôi có thể thay đổi kiểu dấu đầu dòng theo thời gian thực trong khi thuyết trình không?**  
+Trong khi những thay đổi động đòi hỏi phải thiết lập cụ thể, bạn có thể chuẩn bị trước các slide với nhiều kiểu khác nhau bằng tính năng này.
 
-4. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau như PPTX, PDF, v.v.; tham khảo [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau như PPTX, PDF, v.v.; tham khảo [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các nhà phát triển khác và nhân viên Aspose.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các nhà phát triển khác và nhân viên Aspose.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

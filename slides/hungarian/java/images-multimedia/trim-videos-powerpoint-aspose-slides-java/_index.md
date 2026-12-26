@@ -164,20 +164,20 @@ Készen állsz, hogy prezentációs készségeidet a következő szintre emeld? 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
 
-2. **Hogyan integrálhatok videókat a prezentációimba az Aspose.Slides segítségével?**
-   - Kövesd a leírt lépéseket a videótartalom zökkenőmentes hozzáadásához és vágásához.
+**Hogyan integrálhatok videókat a prezentációimba az Aspose.Slides segítségével?**  
+Kövesd a leírt lépéseket a videótartalom zökkenőmentes hozzáadásához és vágásához.
 
-3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, több platformot is támogat, beleértve a .NET-et, a C++-t, a Pythont és egyebeket.
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, több platformot is támogat, beleértve a .NET-et, a C++-t, a Pythont és egyebeket.
 
-4. **Milyen gyakori problémák merülnek fel videók hozzáadásakor?**
-   - A helytelen fájlelérési útvonalak vagy a nem támogatott formátumok hibákhoz vezethetnek; mindig először ezeket ellenőrizze.
+**Milyen gyakori problémák merülnek fel videók hozzáadásakor?**  
+A helytelen fájlelérési útvonalak vagy a nem támogatott formátumok hibákhoz vezethetnek; mindig először ezeket ellenőrizze.
 
-5. **Hogyan optimalizálhatom a prezentáció teljesítményét az Aspose.Slides segítségével?**
-   - Használjon tömörített videofájlokat, és hatékonyan kezelje a memóriát az objektumok megfelelő megsemmisítésével.
+**Hogyan optimalizálhatom a prezentáció teljesítményét az Aspose.Slides segítségével?**  
+Használjon tömörített videofájlokat, és hatékonyan kezelje a memóriát az objektumok megfelelő megsemmisítésével.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

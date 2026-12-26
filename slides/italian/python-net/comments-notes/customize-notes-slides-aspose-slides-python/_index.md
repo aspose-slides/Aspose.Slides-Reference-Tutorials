@@ -163,20 +163,20 @@ Pronti a portare le vostre presentazioni a un livello superiore? Provate a imple
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Slides?**
-   - Visita [Licenza temporanea](https://purchase.aspose.com/temporary-license/) e segui le istruzioni per candidarti.
-   
-2. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita, ma con funzionalità limitate.
+**Come posso ottenere una licenza temporanea per Aspose.Slides?**  
+Visita [Licenza temporanea](https://purchase.aspose.com/temporary-license/) e segui le istruzioni per candidarti.
 
-3. **Quali sono alcuni problemi comuni durante la personalizzazione delle diapositive delle note?**
-   - Assicurati che il percorso del file di presentazione sia corretto; controlla che non ci siano directory mancanti o permessi errati.
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita, ma con funzionalità limitate.
 
-4. **Come posso integrare Aspose.Slides con altri sistemi?**
-   - Utilizza l'ampia API della libreria per connetterti e manipolare presentazioni da diverse piattaforme.
-   
-5. **Quali sono le best practice per utilizzare Aspose.Slides nei progetti Python?**
-   - Gestisci le risorse con saggezza, chiudi tempestivamente gli oggetti della presentazione e assicurati che il tuo script gestisca le eccezioni in modo corretto.
+**Quali sono alcuni problemi comuni durante la personalizzazione delle diapositive delle note?**  
+Assicurati che il percorso del file di presentazione sia corretto; controlla che non ci siano directory mancanti o permessi errati.
+
+**Come posso integrare Aspose.Slides con altri sistemi?**  
+Utilizza l'ampia API della libreria per connetterti e manipolare presentazioni da diverse piattaforme.
+
+**Quali sono le best practice per utilizzare Aspose.Slides nei progetti Python?**  
+Gestisci le risorse con saggezza, chiudi tempestivamente gli oggetti della presentazione e assicurati che il tuo script gestisca le eccezioni in modo corretto.
 
 ## Risorse
 

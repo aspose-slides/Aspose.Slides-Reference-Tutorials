@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Al integrar Aspose.Slides para .NET en sus proyectos, podrá gestionar eficientemente presentaciones con fuentes personalizadas y exportarlas sin problemas a varios formatos. Este tutorial le ha proporcionado los conocimientos necesarios para cargar presentaciones con fuentes predeterminadas específicas, generar miniaturas o convertir archivos a PDF/XPS.
 **Próximos pasos**Explora las funciones adicionales de Aspose.Slides, como las animaciones de diapositivas y la integración multimedia. Experimenta con diferentes configuraciones para personalizar aún más tu gestión de presentaciones.
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo puedo manejar las fuentes faltantes al cargar presentaciones?**
-   - Usar `LoadOptions` para especificar fuentes de reserva predeterminadas, lo que garantiza la coherencia incluso si ciertas fuentes no están disponibles.
-2. **¿Puedo exportar diapositivas individualmente como imágenes?**
-   - Sí, usa el `GetThumbnail` método para cada diapositiva que desee exportar.
-3. **¿A qué formatos puede exportar presentaciones Aspose.Slides?**
-   - Además de PDF y XPS, admite la exportación a formatos de imagen como PNG, JPEG y BMP.
-4. **¿Cómo puedo garantizar que las miniaturas sean de alta calidad?**
-   - Ajustar las dimensiones en `GetThumbnail` para imágenes de mayor resolución.
-5. **¿Existe un límite en el tamaño del archivo o en el número de diapositivas al utilizar Aspose.Slides?**
-   - No hay límites inherentes, pero el rendimiento puede variar con archivos más grandes; optimice en consecuencia.
+
+**¿Cómo puedo manejar las fuentes faltantes al cargar presentaciones?**  
+Usar `LoadOptions` para especificar fuentes de reserva predeterminadas, lo que garantiza la coherencia incluso si ciertas fuentes no están disponibles.
+
+**¿Puedo exportar diapositivas individualmente como imágenes?**  
+Sí, usa el `GetThumbnail` método para cada diapositiva que desee exportar.
+
+**¿A qué formatos puede exportar presentaciones Aspose.Slides?**  
+Además de PDF y XPS, admite la exportación a formatos de imagen como PNG, JPEG y BMP.
+
+**¿Cómo puedo garantizar que las miniaturas sean de alta calidad?**  
+Ajustar las dimensiones en `GetThumbnail` para imágenes de mayor resolución.
+
+**¿Existe un límite en el tamaño del archivo o en el número de diapositivas al utilizar Aspose.Slides?**  
+No hay límites inherentes, pero el rendimiento puede variar con archivos más grandes; optimice en consecuencia.
+
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Descargar**: [Últimos lanzamientos](https://releases.aspose.com/slides/net/)

@@ -132,16 +132,20 @@ with slides.Presentation() as pres:
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python을 사용하여 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
-2. **Aspose.Slides에서 비디오 트리밍을 시작하려면 어떻게 해야 하나요?**
-   - Aspose.Slides를 설치하고 위에 설명한 대로 환경을 설정한 다음, 제공된 구현 단계를 따르세요.
-3. **프레젠테이션을 위해 비디오의 원하는 부분을 잘라낼 수 있나요?**
-   - 네, 조정해서요 `trim_from_start` 그리고 `trim_from_end`, 프레젠테이션에 포함할 섹션을 지정할 수 있습니다.
-4. **비디오 파일 크기나 형식에 제한이 있나요?**
-   - Aspose.Slides는 다양한 비디오 형식을 지원하지만, 대용량 파일을 처리할 때는 시스템 리소스를 염두에 두세요.
-5. **Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python을 사용하여 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
+
+**Aspose.Slides에서 비디오 트리밍을 시작하려면 어떻게 해야 하나요?**  
+Aspose.Slides를 설치하고 위에 설명한 대로 환경을 설정한 다음, 제공된 구현 단계를 따르세요.
+
+**프레젠테이션을 위해 비디오의 원하는 부분을 잘라낼 수 있나요?**  
+네, 조정해서요 `trim_from_start` 그리고 `trim_from_end`, 프레젠테이션에 포함할 섹션을 지정할 수 있습니다.
+
+**비디오 파일 크기나 형식에 제한이 있나요?**  
+Aspose.Slides는 다양한 비디오 형식을 지원하지만, 대용량 파일을 처리할 때는 시스템 리소스를 염두에 두세요.
+
+**Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 

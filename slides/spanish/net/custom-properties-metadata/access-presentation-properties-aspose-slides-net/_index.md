@@ -134,16 +134,20 @@ Acceder a los metadatos de una presentación sin contraseña con Aspose.Slides p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores al cargar propiedades?**
-   - Asegúrese de que la ruta del archivo sea correcta y que las opciones de carga estén configuradas adecuadamente.
-2. **¿Puedo utilizar Aspose.Slides con otros marcos .NET?**
-   - Sí, es compatible con varias versiones de .NET Framework.
-3. **¿Es seguro acceder a los metadatos sin contraseña?**
-   - Este método se centra únicamente en la lectura de propiedades y no compromete la seguridad del archivo.
-4. **¿Qué beneficios de rendimiento ofrece esta función?**
-   - Reduce el uso de memoria al cargar la mínima cantidad de datos necesarios para la tarea.
-5. **¿Cómo puedo desechar objetos correctamente en Aspose.Slides?**
-   - Utilice el `Dispose` método o `using` Declaraciones para liberar recursos de manera eficiente.
+**¿Cómo manejo los errores al cargar propiedades?**  
+Asegúrese de que la ruta del archivo sea correcta y que las opciones de carga estén configuradas adecuadamente.
+
+**¿Puedo utilizar Aspose.Slides con otros marcos .NET?**  
+Sí, es compatible con varias versiones de .NET Framework.
+
+**¿Es seguro acceder a los metadatos sin contraseña?**  
+Este método se centra únicamente en la lectura de propiedades y no compromete la seguridad del archivo.
+
+**¿Qué beneficios de rendimiento ofrece esta función?**  
+Reduce el uso de memoria al cargar la mínima cantidad de datos necesarios para la tarea.
+
+**¿Cómo puedo desechar objetos correctamente en Aspose.Slides?**  
+Utilice el `Dispose` método o `using` Declaraciones para liberar recursos de manera eficiente.
 
 ## Recursos
 

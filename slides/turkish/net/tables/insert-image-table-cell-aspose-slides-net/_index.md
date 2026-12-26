@@ -164,16 +164,21 @@ Artık Aspose.Slides for .NET kullanarak tablo hücrelerine resim eklemeyi otoma
 Bu teknikleri uygulamaya hazır mısınız? Aspose.Slides for .NET'in en son sürümünü resmi sitelerinden indirerek başlayın. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Bir tablo hücresine farklı bir resim biçimi nasıl eklerim?**
-   - Yüklemeden önce resminizi JPEG veya PNG gibi uyumlu bir formata dönüştürün.
-2. **Hücrelere resim eklerken resimleri dinamik olarak yeniden boyutlandırabilir miyim?**
-   - Evet, ayarlayın `dblCols` Ve `dblRows` hücre boyutlarını buna göre değiştirmek için diziler.
-3. **Sunumum doğru şekilde kaydedilmezse ne olur?**
-   - Tüm dosya yollarının doğru olduğundan ve çıktı dizini için yazma izinlerine sahip olduğunuzdan emin olun.
-4. **Hücrelerdeki resimlere farklı dolgu modlarını nasıl uygulayabilirim?**
-   - Diğerlerini keşfedin `PictureFillMode` İstenilen efekte ulaşmak için Karo veya Orta gibi seçenekler.
-5. **Oluşturabileceğim slayt veya tablo sayısında bir sınır var mı?**
-   - Aspose.Slides sunumları etkili bir şekilde yönetir, ancak aşırı büyük dosyalarda bellek kullanımını da göz önünde bulundurur.
+
+**Bir tablo hücresine farklı bir resim biçimi nasıl eklerim?**  
+Yüklemeden önce resminizi JPEG veya PNG gibi uyumlu bir formata dönüştürün.
+
+**Hücrelere resim eklerken resimleri dinamik olarak yeniden boyutlandırabilir miyim?**  
+Evet, ayarlayın `dblCols` Ve `dblRows` hücre boyutlarını buna göre değiştirmek için diziler.
+
+**Sunumum doğru şekilde kaydedilmezse ne olur?**  
+Tüm dosya yollarının doğru olduğundan ve çıktı dizini için yazma izinlerine sahip olduğunuzdan emin olun.
+
+**Hücrelerdeki resimlere farklı dolgu modlarını nasıl uygulayabilirim?**  
+Diğerlerini keşfedin `PictureFillMode` İstenilen efekte ulaşmak için Karo veya Orta gibi seçenekler.
+
+**Oluşturabileceğim slayt veya tablo sayısında bir sınır var mı?**  
+Aspose.Slides sunumları etkili bir şekilde yönetir, ancak aşırı büyük dosyalarda bellek kullanımını da göz önünde bulundurur.
 
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

@@ -171,16 +171,20 @@ Sie beherrschen nun die Grundlagen des Einfügens von Videoframes in PowerPoint-
 
 ## FAQ-Bereich
 
-1. **Wie richte ich Aspose.Slides für mein erstes Projekt ein?**
-   - Verwenden Sie Maven oder Gradle, um die Bibliothek in Ihre Projektabhängigkeiten einzubinden.
-2. **Kann ich Videos in verschiedenen Formaten hinzufügen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Videoformate.
-3. **Was muss ich beim Hinzufügen großer Videos beachten?**
-   - Optimieren Sie Ihre Videodateien hinsichtlich Größe und Leistung.
-4. **Wie behebe ich Probleme bei der Videowiedergabe in Folien?**
-   - Stellen Sie sicher, dass das Videoformat unterstützt wird, und überprüfen Sie die Dateipfade.
-5. **Gibt es Beschränkungen hinsichtlich der Videobildgröße?**
-   - Die Rahmengrößen sollten zu den Abmessungen Ihrer Folien passen. Testen Sie verschiedene Konfigurationen, um optimale Ergebnisse zu erzielen.
+**Wie richte ich Aspose.Slides für mein erstes Projekt ein?**  
+Verwenden Sie Maven oder Gradle, um die Bibliothek in Ihre Projektabhängigkeiten einzubinden.
+
+**Kann ich Videos in verschiedenen Formaten hinzufügen?**  
+Ja, Aspose.Slides unterstützt verschiedene Videoformate.
+
+**Was muss ich beim Hinzufügen großer Videos beachten?**  
+Optimieren Sie Ihre Videodateien hinsichtlich Größe und Leistung.
+
+**Wie behebe ich Probleme bei der Videowiedergabe in Folien?**  
+Stellen Sie sicher, dass das Videoformat unterstützt wird, und überprüfen Sie die Dateipfade.
+
+**Gibt es Beschränkungen hinsichtlich der Videobildgröße?**  
+Die Rahmengrößen sollten zu den Abmessungen Ihrer Folien passen. Testen Sie verschiedene Konfigurationen, um optimale Ergebnisse zu erzielen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

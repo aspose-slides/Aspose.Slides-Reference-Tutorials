@@ -171,16 +171,20 @@ Ya dominas los fundamentos de la adición de fotogramas de vídeo en presentacio
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Slides para mi primer proyecto?**
-   - Utilice Maven o Gradle para incluir la biblioteca en las dependencias de su proyecto.
-2. **¿Puedo agregar vídeos de diferentes formatos?**
-   - Sí, Aspose.Slides admite varios formatos de vídeo.
-3. **¿Qué debo tener en cuenta al agregar vídeos grandes?**
-   - Optimice sus archivos de vídeo en cuanto a tamaño y rendimiento.
-4. **¿Cómo puedo solucionar problemas de reproducción de vídeo en diapositivas?**
-   - Asegúrese de que el formato de video sea compatible y verifique las rutas de los archivos.
-5. **¿Existen limitaciones en el tamaño de los fotogramas de vídeo?**
-   - Los tamaños de los marcos deben ajustarse a las dimensiones de la diapositiva; pruebe diferentes configuraciones para obtener mejores resultados.
+**¿Cómo configuro Aspose.Slides para mi primer proyecto?**  
+Utilice Maven o Gradle para incluir la biblioteca en las dependencias de su proyecto.
+
+**¿Puedo agregar vídeos de diferentes formatos?**  
+Sí, Aspose.Slides admite varios formatos de vídeo.
+
+**¿Qué debo tener en cuenta al agregar vídeos grandes?**  
+Optimice sus archivos de vídeo en cuanto a tamaño y rendimiento.
+
+**¿Cómo puedo solucionar problemas de reproducción de vídeo en diapositivas?**  
+Asegúrese de que el formato de video sea compatible y verifique las rutas de los archivos.
+
+**¿Existen limitaciones en el tamaño de los fotogramas de vídeo?**  
+Los tamaños de los marcos deben ajustarse a las dimensiones de la diapositiva; pruebe diferentes configuraciones para obtener mejores resultados.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -99,16 +99,22 @@ Bằng cách làm theo hướng dẫn này, bạn có thể nén hình ảnh hi�
 Khám phá thêm nhiều tính năng của Aspose.Slides để cải thiện hơn nữa các tệp trình bày của bạn. Hãy cân nhắc thử nghiệm với các định dạng hình ảnh khác nhau hoặc tự động hóa quy trình nén cho nhiều slide.
 **Hãy thử xem**: Hãy bắt đầu nén hình ảnh trong bài thuyết trình của bạn ngay hôm nay bằng cách triển khai giải pháp này!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện để làm việc với các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể nén tất cả hình ảnh trong một bài thuyết trình cùng một lúc không?**
-   - Có, lặp lại qua tất cả các slide và khung hình ảnh để áp dụng nén.
-3. **Việc nén hình ảnh có ảnh hưởng đáng kể đến chất lượng hình ảnh không?**
-   - Chất lượng có thể bị giảm đôi chút; hãy chọn DPI cân bằng giữa kích thước và độ rõ nét.
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng thì cần phải mua giấy phép.
-5. **Làm thế nào để xử lý nhiều bài thuyết trình cùng một lúc?**
-   - Viết các tập lệnh lặp qua các thư mục chứa tệp PowerPoint của bạn để xử lý hàng loạt.
+
+**Aspose.Slides là gì?**  
+Một thư viện để làm việc với các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể nén tất cả hình ảnh trong một bài thuyết trình cùng một lúc không?**  
+Có, lặp lại qua tất cả các slide và khung hình ảnh để áp dụng nén.
+
+**Việc nén hình ảnh có ảnh hưởng đáng kể đến chất lượng hình ảnh không?**  
+Chất lượng có thể bị giảm đôi chút; hãy chọn DPI cân bằng giữa kích thước và độ rõ nét.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng thì cần phải mua giấy phép.
+
+**Làm thế nào để xử lý nhiều bài thuyết trình cùng một lúc?**  
+Viết các tập lệnh lặp qua các thư mục chứa tệp PowerPoint của bạn để xử lý hàng loạt.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)

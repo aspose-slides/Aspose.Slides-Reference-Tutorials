@@ -129,16 +129,21 @@ Aspose.Slides의 기능을 더욱 자세히 알아보려면 프로그래밍 방�
 제공된 코드를 자유롭게 실험하고 여러분의 프로젝트에 통합해보세요!
 
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python 환경에서 PowerPoint 파일을 조작할 수 있는 라이브러리입니다.
-2. **Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 다음을 통해 요청하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-3. **라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작해 보세요.
-4. **프레젠테이션 속성에 접근할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 파일 경로 오류 및 라이브러리 설치 문제.
-5. **기존 Python 프로젝트에 Aspose.Slides를 통합하려면 어떻게 해야 하나요?**
-   - pip를 통해 설치하고 이 가이드에 설명된 설정 단계를 따르세요.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python 환경에서 PowerPoint 파일을 조작할 수 있는 라이브러리입니다.
+
+**Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+다음을 통해 요청하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
+
+**라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작해 보세요.
+
+**프레젠테이션 속성에 접근할 때 흔히 발생하는 문제는 무엇입니까?**  
+파일 경로 오류 및 라이브러리 설치 문제.
+
+**기존 Python 프로젝트에 Aspose.Slides를 통합하려면 어떻게 해야 하나요?**  
+pip를 통해 설치하고 이 가이드에 설명된 설정 단계를 따르세요.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

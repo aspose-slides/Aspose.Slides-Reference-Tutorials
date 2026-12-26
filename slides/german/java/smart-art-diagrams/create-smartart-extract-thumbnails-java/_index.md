@@ -141,16 +141,21 @@ Wir haben gezeigt, wie Sie mit Aspose.Slides für Java eine SmartArt-Grafik in e
 Wir ermutigen Sie, mit diesen Funktionen zu experimentieren und herauszufinden, wie sie Ihren Anforderungen am besten gerecht werden!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Java?**
-   - Sie können es über Maven, Gradle oder durch direkten Download installieren, wie im Setup-Abschnitt gezeigt.
-2. **Kann ich das Layout von SmartArt-Formen anpassen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Layouts wie BasicCycle, die Sie in der Dokumentation näher erkunden können.
-3. **Welche Probleme treten häufig beim Extrahieren von Miniaturansichten auf?**
-   - Häufige Probleme sind falsche Dateipfade oder Berechtigungsfehler. Stellen Sie sicher, dass Ihr Ausgabeverzeichnis richtig eingerichtet ist.
-4. **Ist es möglich, diese Funktion mit anderen Java-Frameworks zu verwenden?**
-   - Absolut! Aspose.Slides lässt sich in jedes Java-Projekt integrieren, unabhängig vom verwendeten Framework.
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Um die Speichernutzung effektiv zu verwalten, sollten Sie Aufgaben aufteilen und Objekte nach der Verarbeitung ordnungsgemäß entsorgen.
+
+**Wie installiere ich Aspose.Slides für Java?**  
+Sie können es über Maven, Gradle oder durch direkten Download installieren, wie im Setup-Abschnitt gezeigt.
+
+**Kann ich das Layout von SmartArt-Formen anpassen?**  
+Ja, Aspose.Slides unterstützt verschiedene Layouts wie BasicCycle, die Sie in der Dokumentation näher erkunden können.
+
+**Welche Probleme treten häufig beim Extrahieren von Miniaturansichten auf?**  
+Häufige Probleme sind falsche Dateipfade oder Berechtigungsfehler. Stellen Sie sicher, dass Ihr Ausgabeverzeichnis richtig eingerichtet ist.
+
+**Ist es möglich, diese Funktion mit anderen Java-Frameworks zu verwenden?**  
+Absolut! Aspose.Slides lässt sich in jedes Java-Projekt integrieren, unabhängig vom verwendeten Framework.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Um die Speichernutzung effektiv zu verwalten, sollten Sie Aufgaben aufteilen und Objekte nach der Verarbeitung ordnungsgemäß entsorgen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

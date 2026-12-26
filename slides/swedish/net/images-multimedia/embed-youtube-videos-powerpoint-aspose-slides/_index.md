@@ -146,16 +146,21 @@ När du arbetar med multimedia i presentationer:
 Genom att följa den här handledningen har du lärt dig hur du effektivt bäddar in YouTube-videor i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Den här funktionen kan förvandla dina presentationer genom att lägga till ett dynamiskt och interaktivt element. För att fortsätta förbättra dina färdigheter kan du utforska andra funktioner i Aspose.Slides-biblioteket, till exempel diagrammanipulation eller bildövergångar.
 
 ## FAQ-sektion
-1. **Kan jag bädda in videor från andra källor än YouTube?**
-   - Ja, du kan bädda in vilken video som helst som är tillgänglig via en URL i ett iframe-kompatibelt format.
-2. **Hur hanterar jag stora videofiler i presentationer?**
-   - Överväg att streama länkar och optimera din presentation för webbvisning för att minska laddningstiderna.
-3. **Är det möjligt att lägga till flera videor på en bild?**
-   - Absolut, du kan upprepa `AddVideoFrame` metod för ytterligare videor.
-4. **Vad händer om videons URL inte är offentligt tillgänglig?**
-   - Se till att URL:en inte kräver autentisering eller särskilda behörigheter.
-5. **Hur kan jag anpassa uppspelningsalternativen ytterligare?**
-   - Utforska Aspose.Slides dokumentation för avancerade kontroller som looping och volyminställningar.
+
+**Kan jag bädda in videor från andra källor än YouTube?**  
+Ja, du kan bädda in vilken video som helst som är tillgänglig via en URL i ett iframe-kompatibelt format.
+
+**Hur hanterar jag stora videofiler i presentationer?**  
+Överväg att streama länkar och optimera din presentation för webbvisning för att minska laddningstiderna.
+
+**Är det möjligt att lägga till flera videor på en bild?**  
+Absolut, du kan upprepa `AddVideoFrame` metod för ytterligare videor.
+
+**Vad händer om videons URL inte är offentligt tillgänglig?**  
+Se till att URL:en inte kräver autentisering eller särskilda behörigheter.
+
+**Hur kan jag anpassa uppspelningsalternativen ytterligare?**  
+Utforska Aspose.Slides dokumentation för avancerade kontroller som looping och volyminställningar.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

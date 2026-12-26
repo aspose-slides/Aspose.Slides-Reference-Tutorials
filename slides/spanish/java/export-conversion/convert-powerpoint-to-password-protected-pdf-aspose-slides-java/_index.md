@@ -100,16 +100,21 @@ Aprendió a convertir presentaciones de PowerPoint en archivos PDF protegidos co
 Explora más funcionalidades de Aspose.Slides para Java, como la manipulación de diapositivas y las conversiones avanzadas. Experimenta con las configuraciones que mejor se adapten a tus necesidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores de validación de licencia en Aspose.Slides?**
-   - Asegúrese de que el archivo de licencia esté colocado y cargado correctamente utilizando `License.setLicense()` al iniciar la aplicación.
-2. **¿Puedo convertir varios archivos PPTX a PDF simultáneamente?**
-   - Sí, recorra un directorio de archivos PPTX aplicando esta lógica de conversión en cada iteración.
-3. **¿Cuáles son los problemas comunes al guardar archivos PDF con Aspose.Slides?**
-   - Los problemas incluyen rutas de archivo incorrectas o fugas de memoria de recursos no administrados. Verifique siempre las rutas y utilice `presentation.dispose()` adecuadamente.
-4. **¿Es posible establecer contraseñas diferentes para secciones del PDF?**
-   - Aspose.Slides no admite directamente contraseñas específicas de cada sección, pero puede dividir presentaciones en archivos separados con contraseñas distintas si es necesario.
-5. **¿Cómo puedo ajustar la calidad o la compresión del PDF de salida?**
-   - Usar `pdfOptions.setJpegQuality()` para controlar la calidad de la imagen dentro del PDF y explorar otras opciones en `PdfOptions` para configuraciones adicionales.
+
+**¿Cómo manejo los errores de validación de licencia en Aspose.Slides?**  
+Asegúrese de que el archivo de licencia esté colocado y cargado correctamente utilizando `License.setLicense()` al iniciar la aplicación.
+
+**¿Puedo convertir varios archivos PPTX a PDF simultáneamente?**  
+Sí, recorra un directorio de archivos PPTX aplicando esta lógica de conversión en cada iteración.
+
+**¿Cuáles son los problemas comunes al guardar archivos PDF con Aspose.Slides?**  
+Los problemas incluyen rutas de archivo incorrectas o fugas de memoria de recursos no administrados. Verifique siempre las rutas y utilice `presentation.dispose()` adecuadamente.
+
+**¿Es posible establecer contraseñas diferentes para secciones del PDF?**  
+Aspose.Slides no admite directamente contraseñas específicas de cada sección, pero puede dividir presentaciones en archivos separados con contraseñas distintas si es necesario.
+
+**¿Cómo puedo ajustar la calidad o la compresión del PDF de salida?**  
+Usar `pdfOptions.setJpegQuality()` para controlar la calidad de la imagen dentro del PDF y explorar otras opciones en `PdfOptions` para configuraciones adicionales.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -134,16 +134,21 @@ Artık Aspose.Slides for Python kullanarak PowerPoint ve ODP formatları arasın
 Bunu uygulamaya koymaya hazır mısınız? Çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak PowerPoint dosyalarını düzenlemeye ve dönüştürmeye olanak sağlayan bir kütüphanedir.
-2. **Sunumları toplu olarak programlı olarak dönüştürebilir miyim?**
-   - Evet, bir dizin içindeki birden fazla dosya üzerinde yineleme yaparak.
-3. **Aspose.Slides'ı kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sınırlı özellikler sunar, ancak daha uzun süreli kullanım için lisans satın alabilirsiniz.
-4. **Büyük sunum dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Sisteminizin yeterli kaynaklara sahip olduğundan emin olun ve görevleri daha küçük parçalara bölmeyi düşünün.
-5. **Aspose.Slides'ın PPTX ve ODP dışında hangi formatları desteklediğini biliyor musunuz?**
-   - PDF, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint dosyalarını düzenlemeye ve dönüştürmeye olanak sağlayan bir kütüphanedir.
+
+**Sunumları toplu olarak programlı olarak dönüştürebilir miyim?**  
+Evet, bir dizin içindeki birden fazla dosya üzerinde yineleme yaparak.
+
+**Aspose.Slides'ı kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sınırlı özellikler sunar, ancak daha uzun süreli kullanım için lisans satın alabilirsiniz.
+
+**Büyük sunum dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Sisteminizin yeterli kaynaklara sahip olduğundan emin olun ve görevleri daha küçük parçalara bölmeyi düşünün.
+
+**Aspose.Slides'ın PPTX ve ODP dışında hangi formatları desteklediğini biliyor musunuz?**  
+PDF, TIFF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

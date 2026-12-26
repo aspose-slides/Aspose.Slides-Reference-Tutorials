@@ -134,20 +134,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a köve
 
 ## GYIK szekció
 
-1. **Mit jelent `GetLinesCount()` csinálni?**
-   - Visszaadja a bekezdésen belüli sorok számát, az aktuális szövegkeret mérete és formázása alapján.
+**Mit jelent `GetLinesCount()` csinálni?**  
+Visszaadja a bekezdésen belüli sorok számát, az aktuális szövegkeret mérete és formázása alapján.
 
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet az összes funkció felfedezéséhez.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet az összes funkció felfedezéséhez.
 
-3. **Hogyan módosíthatom a dia méreteit?**
-   - Módosítsa az alakzatok vagy diaobjektumok szélességét és magasságát a bemutatón belül.
+**Hogyan módosíthatom a dia méreteit?**  
+Módosítsa az alakzatok vagy diaobjektumok szélességét és magasságát a bemutatón belül.
 
-4. **Mit tegyek, ha a sorok száma helytelen?**
-   - Ellenőrizd a szöveg formázását, például a betűméretet és a bekezdések közötti térközt, amelyek befolyásolhatják a sorok kiszámítását.
+**Mit tegyek, ha a sorok száma helytelen?**  
+Ellenőrizd a szöveg formázását, például a betűméretet és a bekezdések közötti térközt, amelyek befolyásolhatják a sorok kiszámítását.
 
-5. **Az Aspose.Slides kompatibilis az összes .NET verzióval?**
-   - Igen, számos .NET keretrendszert támogat, beleértve a .NET Core-t és a .NET 5+-t.
+**Az Aspose.Slides kompatibilis az összes .NET verzióval?**  
+Igen, számos .NET keretrendszert támogat, beleértve a .NET Core-t és a .NET 5+-t.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

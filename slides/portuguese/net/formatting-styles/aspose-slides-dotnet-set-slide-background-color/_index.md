@@ -132,16 +132,21 @@ Neste tutorial, abordamos como definir fundos de slides usando o Aspose.Slides p
 Explore mais recursos do Aspose.Slides, como adicionar animações ou integrar elementos multimídia aos seus slides. Experimente diferentes cores de fundo para ver o que funciona melhor para o seu público.
 
 ## Seção de perguntas frequentes
-1. **Qual é a finalidade de definir a cor de fundo de um slide?**
-   - Ela aumenta o apelo visual e pode transmitir temas ou emoções específicas.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para testar seus recursos.
-3. **Como faço para alterar a cor de fundo para algo diferente de azul?**
-   - Simplesmente substitua `System.Drawing.Color.Blue` com a cor desejada.
-4. **É possível definir fundos gradientes em vez de cores sólidas?**
-   - Sim, o Aspose.Slides suporta vários tipos de preenchimento, incluindo gradientes.
-5. **se os caminhos do meu diretório estiverem incorretos?**
-   - Certifique-se de que os diretórios especificados existam ou crie-os antes de salvar os arquivos.
+
+**Qual é a finalidade de definir a cor de fundo de um slide?**  
+Ela aumenta o apelo visual e pode transmitir temas ou emoções específicas.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito para testar seus recursos.
+
+**Como faço para alterar a cor de fundo para algo diferente de azul?**  
+Simplesmente substitua `System.Drawing.Color.Blue` com a cor desejada.
+
+**É possível definir fundos gradientes em vez de cores sólidas?**  
+Sim, o Aspose.Slides suporta vários tipos de preenchimento, incluindo gradientes.
+
+**se os caminhos do meu diretório estiverem incorretos?**  
+Certifique-se de que os diretórios especificados existam ou crie-os antes de salvar os arquivos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

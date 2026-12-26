@@ -133,16 +133,21 @@ Pour une exploration plus approfondie, envisagez d'explorer les fonctionnalités
 Prêt à convertir vos propres fichiers ? Essayez-le et découvrez tout ce qu'Aspose.Slides vous offre !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités.
-2. **Existe-t-il une limite au nombre de diapositives que je peux convertir ?**
-   - Aucune limite spécifique n'est imposée par Aspose.Slides pour la conversion des fichiers de présentation.
-3. **Que faire si mon environnement Java n’est pas compatible ?**
-   - Assurez-vous que votre version JDK correspond ou dépasse celle requise par Aspose.Slides (JDK 16 dans cet exemple).
-4. **Comment gérer les erreurs de conversion ?**
-   - Implémentez la gestion des erreurs à l’aide de blocs try-catch pour gérer les exceptions pendant les opérations sur les fichiers.
-5. **Cette fonctionnalité peut-elle être intégrée dans des applications Web ?**
-   - Absolument ! Aspose.Slides Java peut être utilisé dans une logique côté serveur pour automatiser les conversions de présentations dans les applications Web.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités.
+
+**Existe-t-il une limite au nombre de diapositives que je peux convertir ?**  
+Aucune limite spécifique n'est imposée par Aspose.Slides pour la conversion des fichiers de présentation.
+
+**Que faire si mon environnement Java n’est pas compatible ?**  
+Assurez-vous que votre version JDK correspond ou dépasse celle requise par Aspose.Slides (JDK 16 dans cet exemple).
+
+**Comment gérer les erreurs de conversion ?**  
+Implémentez la gestion des erreurs à l’aide de blocs try-catch pour gérer les exceptions pendant les opérations sur les fichiers.
+
+**Cette fonctionnalité peut-elle être intégrée dans des applications Web ?**  
+Absolument ! Aspose.Slides Java peut être utilisé dans une logique côté serveur pour automatiser les conversions de présentations dans les applications Web.
 
 ## Ressources
 - **Documentation**: [Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

@@ -142,16 +142,20 @@ Bu teknikleri uygulamaya başlamaya hazır mısınız? [belgeleme](https://refer
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak sağlayan bir kütüphane.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam işlevsellik için ücretsiz deneme veya geçici lisans edinmeyi düşünün.
-3. **Aspose.Slides'ı .NET projeme nasıl yüklerim?**
-   - Yukarıda belirtilen kurulum yöntemlerinden birini kullanarak NuGet aracılığıyla projenize ekleyebilirsiniz.
-4. **Gömülü fontlar nelerdir ve neden kullanılmalıdır?**
-   - Gömülü yazı tipleri, yazı tipi verilerini dosyanın kendisine ekleyerek sunumların farklı cihazlarda doğru şekilde görüntülenmesini sağlar.
-5. **Aspose.Slides for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/net/) veya [İndirme Sayfası](https://releases.aspose.com/slides/net/) Daha fazla bilgi ve destek için.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak sağlayan bir kütüphane.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik için ücretsiz deneme veya geçici lisans edinmeyi düşünün.
+
+**Aspose.Slides'ı .NET projeme nasıl yüklerim?**  
+Yukarıda belirtilen kurulum yöntemlerinden birini kullanarak NuGet aracılığıyla projenize ekleyebilirsiniz.
+
+**Gömülü fontlar nelerdir ve neden kullanılmalıdır?**  
+Gömülü yazı tipleri, yazı tipi verilerini dosyanın kendisine ekleyerek sunumların farklı cihazlarda doğru şekilde görüntülenmesini sağlar.
+
+**Aspose.Slides for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/net/) veya [İndirme Sayfası](https://releases.aspose.com/slides/net/) Daha fazla bilgi ve destek için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları .NET Referansı](https://reference.aspose.com/slides/net/)

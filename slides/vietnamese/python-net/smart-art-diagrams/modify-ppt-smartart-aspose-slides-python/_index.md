@@ -135,16 +135,20 @@ Các bước tiếp theo:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình theo chương trình bằng Python.
-2. **Làm thế nào để cập nhật nhiều nút SmartArt cùng lúc?**
-   - Lặp lại `all_nodes` và áp dụng những thay đổi trong cấu trúc vòng lặp.
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó xin giấy phép tạm thời hoặc giấy phép đầy đủ nếu cần.
-4. **Yêu cầu hệ thống để sử dụng Aspose.Slides cho Python là gì?**
-   - Yêu cầu Python 3.6 trở lên và hệ điều hành tương thích (Windows, macOS, Linux).
-5. **Tôi phải xử lý lỗi như thế nào khi truy cập vào các nút SmartArt không tồn tại?**
-   - Thực hiện xử lý ngoại lệ để quản lý `IndexError` hoặc những trường hợp ngoại lệ tương tự.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình theo chương trình bằng Python.
+
+**Làm thế nào để cập nhật nhiều nút SmartArt cùng lúc?**  
+Lặp lại `all_nodes` và áp dụng những thay đổi trong cấu trúc vòng lặp.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó xin giấy phép tạm thời hoặc giấy phép đầy đủ nếu cần.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides cho Python là gì?**  
+Yêu cầu Python 3.6 trở lên và hệ điều hành tương thích (Windows, macOS, Linux).
+
+**Tôi phải xử lý lỗi như thế nào khi truy cập vào các nút SmartArt không tồn tại?**  
+Thực hiện xử lý ngoại lệ để quản lý `IndexError` hoặc những trường hợp ngoại lệ tương tự.
 
 ## Tài nguyên
 

@@ -127,20 +127,20 @@ Som nästa steg, utforska andra funktioner som bildövergångar eller integrerin
 
 ## FAQ-sektion
 
-1. **Vad är en blob i det här sammanhanget?**
-   - En blob hänvisar till ett binärt stort objekt, till exempel en videofil, som är inbäddat i din presentation.
+**Vad är en blob i det här sammanhanget?**  
+En blob hänvisar till ett binärt stort objekt, till exempel en videofil, som är inbäddat i din presentation.
 
-2. **Kan jag använda Aspose.Slides för .NET på alla operativsystem?**
-   - Ja, det kan användas i Windows, macOS och Linux med nödvändiga runtime-miljöer.
+**Kan jag använda Aspose.Slides för .NET på alla operativsystem?**  
+Ja, det kan användas i Windows, macOS och Linux med nödvändiga runtime-miljöer.
 
-3. **Hur hanterar jag fel när jag lägger till videor?**
-   - Se till att sökvägen till din videofil är korrekt och tillgänglig. Kontrollera om du har tillräckligt med minne för att bearbeta stora filer.
+**Hur hanterar jag fel när jag lägger till videor?**  
+Se till att sökvägen till din videofil är korrekt och tillgänglig. Kontrollera om du har tillräckligt med minne för att bearbeta stora filer.
 
-4. **Vilka format stöder Aspose.Slides för videoinbäddning?**
-   - Den stöder olika format som MP4, AVI, WMV, etc., men kontrollera kompatibiliteten med ditt specifika användningsfall.
+**Vilka format stöder Aspose.Slides för videoinbäddning?**  
+Den stöder olika format som MP4, AVI, WMV, etc., men kontrollera kompatibiliteten med ditt specifika användningsfall.
 
-5. **Finns det en gräns för storleken på videon jag kan lägga till?**
-   - Även om det inte finns någon explicit storleksgräns kräver större filer mer minne och processorkraft; se till att ditt system kan hantera dem effektivt.
+**Finns det en gräns för storleken på videon jag kan lägga till?**  
+Även om det inte finns någon explicit storleksgräns kräver större filer mer minne och processorkraft; se till att ditt system kan hantera dem effektivt.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -142,11 +142,15 @@ En suivant ce tutoriel, vous avez appris à calculer efficacement les angles des
 - Expérimentez différentes présentations pour explorer davantage les fonctionnalités d'Aspose.Slides.
 - Envisagez d’intégrer ces calculs dans des flux de travail ou des applications d’automatisation plus vastes.
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides pour Python sans licence ?**
-   - Oui, vous pouvez commencer avec une version d’essai gratuite, mais certaines fonctionnalités peuvent être limitées.
-2. **Que faire si l’angle calculé semble incorrect ?**
-   - Vérifiez les paramètres d’entrée et assurez-vous qu’ils reflètent les dimensions et les retournements prévus.
-3. **Cette méthode peut-elle gérer des formes non rectangulaires ?**
-   - Ce tutoriel se concentre sur les lignes et les connecteurs ; d’autres formes peuvent nécessiter des approches différentes.
-4. **Comment puis-je intégrer cela avec d’autres systèmes ?**
-   - Utilisez des bibliothèques Python comme `requests` ou `smtplib` pour partager des données calculées avec des applications externes.
+
+**Puis-je utiliser Aspose.Slides pour Python sans licence ?**  
+Oui, vous pouvez commencer avec une version d’essai gratuite, mais certaines fonctionnalités peuvent être limitées.
+
+**Que faire si l’angle calculé semble incorrect ?**  
+Vérifiez les paramètres d’entrée et assurez-vous qu’ils reflètent les dimensions et les retournements prévus.
+
+**Cette méthode peut-elle gérer des formes non rectangulaires ?**  
+Ce tutoriel se concentre sur les lignes et les connecteurs ; d’autres formes peuvent nécessiter des approches différentes.
+
+**Comment puis-je intégrer cela avec d’autres systèmes ?**  
+Utilisez des bibliothèques Python comme `requests` ou `smtplib` pour partager des données calculées avec des applications externes.

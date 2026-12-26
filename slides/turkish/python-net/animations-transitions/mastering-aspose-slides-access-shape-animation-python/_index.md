@@ -129,16 +129,21 @@ Bu eğitimde, Python için Aspose.Slides kullanarak şekil animasyon efektlerine
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-3. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Daha fazla özellik için geçici veya tam lisans edinmeyi düşünün.
-4. **Sunumlarda animasyon efektleri nelerdir?**
-   - Bunlar sunum sırasında slayt öğelerinin hareket etmesini veya görünmesini/kaybolmasını sağlayan dinamik değişikliklerdir.
-5. **Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Sadece gerekli slaytları ve şekilleri yükleyin ve bellek yönetimi tekniklerini kullanın.
+
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Daha fazla özellik için geçici veya tam lisans edinmeyi düşünün.
+
+**Sunumlarda animasyon efektleri nelerdir?**  
+Bunlar sunum sırasında slayt öğelerinin hareket etmesini veya görünmesini/kaybolmasını sağlayan dinamik değişikliklerdir.
+
+**Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Sadece gerekli slaytları ve şekilleri yükleyin ve bellek yönetimi tekniklerini kullanın.
 
 ## Kaynaklar
 Daha fazla bilgi ve daha fazlasını keşfetmek için:

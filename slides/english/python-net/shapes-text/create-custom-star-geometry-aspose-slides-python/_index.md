@@ -178,20 +178,20 @@ To further explore the capabilities of Aspose.Slides, consider delving into more
 
 ## FAQ Section
 
-1. **How do I get a temporary license for full Aspose.Slides functionality?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/temporary-license/) to apply for a free temporary license.
+**How do I get a temporary license for full Aspose.Slides functionality?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/temporary-license/) to apply for a free temporary license.
 
-2. **Can I use other geometric shapes with Aspose.Slides?**
-   - Yes, you can calculate paths for any custom shape and integrate them similarly.
+**Can I use other geometric shapes with Aspose.Slides?**  
+Yes, you can calculate paths for any custom shape and integrate them similarly.
 
-3. **What should I do if my presentation is not saving correctly?**
-   - Check file permissions and ensure the output directory path is correct.
+**What should I do if my presentation is not saving correctly?**  
+Check file permissions and ensure the output directory path is correct.
 
-4. **Is Python the only language supported by Aspose.Slides?**
-   - No, it supports various languages including C#, Java, and others.
+**Is Python the only language supported by Aspose.Slides?**  
+No, it supports various languages including C#, Java, and others.
 
-5. **Where can I find more resources or ask questions about Aspose.Slides?**
-   - Visit [Aspose's documentation](https://reference.aspose.com/slides/python-net/) for detailed guides and the [support forum](https://forum.aspose.com/c/slides/11) for community help.
+**Where can I find more resources or ask questions about Aspose.Slides?**  
+Visit [Aspose's documentation](https://reference.aspose.com/slides/python-net/) for detailed guides and the [support forum](https://forum.aspose.com/c/slides/11) for community help.
 
 ## Resources
 

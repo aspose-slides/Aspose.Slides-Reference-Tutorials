@@ -120,16 +120,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak konwertować prezentacje PowerP
 Poznaj więcej funkcji pakietu Aspose.Slides lub rozważ integrację dodatkowych bibliotek w celu rozszerzenia jego funkcjonalności.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides w systemie Windows?**
-   - Użyj interfejsu użytkownika NuGet Package Manager lub .NET CLI, jak pokazano w sekcji konfiguracji.
-2. **Czy ta funkcja pozwala na efektywną obsługę dużych prezentacji?**
-   - Tak, przy odpowiednim zarządzaniu zasobami i ustawieniach optymalizacji.
-3. **Jakie są najczęstsze problemy występujące podczas konwersji?**
-   - Upewnij się, że ścieżki plików są poprawne i zasoby są właściwie zarządzane, aby uniknąć wyjątków.
-4. **Jak mogę zintegrować Aspose.Slides z aplikacją internetową?**
-   - Użyj środowiska .NET Core do włączenia funkcjonalności Aspose do swoich projektów ASP.NET.
-5. **Do jakich innych formatów oprócz PDF można konwertować pliki za pomocą Aspose.Slides?**
-   - Obsługuje różne formaty, w tym obrazy, HTML i inne.
+
+**Jak zainstalować Aspose.Slides w systemie Windows?**  
+Użyj interfejsu użytkownika NuGet Package Manager lub .NET CLI, jak pokazano w sekcji konfiguracji.
+
+**Czy ta funkcja pozwala na efektywną obsługę dużych prezentacji?**  
+Tak, przy odpowiednim zarządzaniu zasobami i ustawieniach optymalizacji.
+
+**Jakie są najczęstsze problemy występujące podczas konwersji?**  
+Upewnij się, że ścieżki plików są poprawne i zasoby są właściwie zarządzane, aby uniknąć wyjątków.
+
+**Jak mogę zintegrować Aspose.Slides z aplikacją internetową?**  
+Użyj środowiska .NET Core do włączenia funkcjonalności Aspose do swoich projektów ASP.NET.
+
+**Do jakich innych formatów oprócz PDF można konwertować pliki za pomocą Aspose.Slides?**  
+Obsługuje różne formaty, w tym obrazy, HTML i inne.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Slides .NET](https://reference.aspose.com/slides/net/)

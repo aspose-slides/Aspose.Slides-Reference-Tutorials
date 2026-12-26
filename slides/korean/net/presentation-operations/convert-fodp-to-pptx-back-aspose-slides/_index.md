@@ -116,16 +116,21 @@ pres.Save(fodpOutputPath, SaveFormat.Fodp);
 이제 Aspose.Slides for .NET을 사용하여 FODP와 PPTX 파일 형식을 변환하는 기술을 익히고, 프로젝트 또는 조직 내에서 프레젠테이션 파일을 관리하고 배포하는 방법을 더욱 효율적으로 개선할 수 있습니다. Aspose.Slides의 고급 기능을 자세히 살펴보세요. [포괄적인 문서](https://reference.aspose.com/slides/net/). 질문이 있으시면 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 동료 개발자들과의 지원 및 토론을 위해.
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET의 시스템 요구 사항은 무엇입니까?**
-   - Visual Studio 2019 이상과 함께 .NET Framework 또는 .NET Core의 호환 버전.
-2. **Aspose.Slides를 사용하여 프레젠테이션을 일괄 모드로 변환할 수 있나요?**
-   - 네, 애플리케이션에서 여러 파일을 반복하여 변환 프로세스를 자동화하세요.
-3. **FODP 파일을 열 수 없는 경우 어떻게 해야 합니까?**
-   - 파일 경로가 올바른지 확인하고 라이센스가 모든 기능을 허용하는지 확인하세요.
-4. **프레젠테이션을 저장하기 전에 수정할 수 있나요?**
-   - 네, Aspose.Slides는 슬라이드 편집, 애니메이션 추가 등을 위한 다양한 기능을 제공합니다.
-5. **전환을 사용자 정의하려면 어떻게 해야 하나요?**
-   - 탐색하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 고급 변환 옵션과 사용자 정의에 대해 알아보세요.
+
+**Aspose.Slides for .NET의 시스템 요구 사항은 무엇입니까?**  
+Visual Studio 2019 이상과 함께 .NET Framework 또는 .NET Core의 호환 버전.
+
+**Aspose.Slides를 사용하여 프레젠테이션을 일괄 모드로 변환할 수 있나요?**  
+네, 애플리케이션에서 여러 파일을 반복하여 변환 프로세스를 자동화하세요.
+
+**FODP 파일을 열 수 없는 경우 어떻게 해야 합니까?**  
+파일 경로가 올바른지 확인하고 라이센스가 모든 기능을 허용하는지 확인하세요.
+
+**프레젠테이션을 저장하기 전에 수정할 수 있나요?**  
+네, Aspose.Slides는 슬라이드 편집, 애니메이션 추가 등을 위한 다양한 기능을 제공합니다.
+
+**전환을 사용자 정의하려면 어떻게 해야 하나요?**  
+탐색하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 고급 변환 옵션과 사용자 정의에 대해 알아보세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/net/)

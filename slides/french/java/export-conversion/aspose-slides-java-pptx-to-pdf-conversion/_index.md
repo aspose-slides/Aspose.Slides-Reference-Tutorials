@@ -127,16 +127,21 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Slides, comme la manipul
 **Appel à l'action**:Essayez d'implémenter cette solution dans votre prochain projet et partagez vos expériences !
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Slides Java ?**
-   - Commencez par configurer la bibliothèque en tant que dépendance dans votre projet Java.
-2. **Puis-je convertir des présentations dans des formats autres que PDF ?**
-   - Oui, Aspose.Slides prend en charge divers formats tels que les images et différents types de documents.
-3. **Quels sont les problèmes courants lors de la conversion au format PDF ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des autorisations insuffisantes sur les répertoires.
-4. **Est-il possible de convertir par lots plusieurs présentations à la fois ?**
-   - Absolument ! Vous pouvez parcourir un répertoire de présentations et appliquer le processus de conversion à chacune d'elles.
-5. **Comment puis-je garantir que mes PDF convertis conservent leur qualité ?**
-   - Assurez-vous que vos présentations sources sont bien formatées et utilisez les options d’enregistrement appropriées fournies par Aspose.Slides.
+
+**Comment démarrer avec Aspose.Slides Java ?**  
+Commencez par configurer la bibliothèque en tant que dépendance dans votre projet Java.
+
+**Puis-je convertir des présentations dans des formats autres que PDF ?**  
+Oui, Aspose.Slides prend en charge divers formats tels que les images et différents types de documents.
+
+**Quels sont les problèmes courants lors de la conversion au format PDF ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des autorisations insuffisantes sur les répertoires.
+
+**Est-il possible de convertir par lots plusieurs présentations à la fois ?**  
+Absolument ! Vous pouvez parcourir un répertoire de présentations et appliquer le processus de conversion à chacune d'elles.
+
+**Comment puis-je garantir que mes PDF convertis conservent leur qualité ?**  
+Assurez-vous que vos présentations sources sont bien formatées et utilisez les options d’enregistrement appropriées fournies par Aspose.Slides.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

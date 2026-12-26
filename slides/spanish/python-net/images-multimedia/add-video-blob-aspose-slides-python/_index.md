@@ -137,16 +137,20 @@ Ya dominas el arte de incrustar videos en presentaciones de PowerPoint con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo agregar varios vídeos a una sola diapositiva?**
-   - Sí, puedes insertar varios fotogramas de vídeo dentro de la misma diapositiva repitiendo el `add_video_frame` método.
-2. **¿Cuáles son las restricciones de formato de archivo para los vídeos?**
-   - Aspose.Slides admite formatos comunes como MP4 y AVI. Consulte la documentación específica para obtener información actualizada sobre los tipos compatibles.
-3. **¿Cómo puedo solucionar problemas de reproducción en PowerPoint?**
-   - Asegúrese de que su códec de vídeo sea compatible con PowerPoint o conviértalo a un formato ampliamente admitido.
-4. **¿Existe un límite en el tamaño del vídeo que se puede incrustar?**
-   - Si bien Aspose.Slides maneja bien archivos grandes, considere el tamaño del archivo por razones de rendimiento y portabilidad.
-5. **¿Puedo utilizar esta función en otras aplicaciones Python?**
-   - ¡Por supuesto! Esta funcionalidad es versátil y se puede integrar en cualquier proyecto basado en Python que requiera la manipulación de PowerPoint.
+**¿Puedo agregar varios vídeos a una sola diapositiva?**  
+Sí, puedes insertar varios fotogramas de vídeo dentro de la misma diapositiva repitiendo el `add_video_frame` método.
+
+**¿Cuáles son las restricciones de formato de archivo para los vídeos?**  
+Aspose.Slides admite formatos comunes como MP4 y AVI. Consulte la documentación específica para obtener información actualizada sobre los tipos compatibles.
+
+**¿Cómo puedo solucionar problemas de reproducción en PowerPoint?**  
+Asegúrese de que su códec de vídeo sea compatible con PowerPoint o conviértalo a un formato ampliamente admitido.
+
+**¿Existe un límite en el tamaño del vídeo que se puede incrustar?**  
+Si bien Aspose.Slides maneja bien archivos grandes, considere el tamaño del archivo por razones de rendimiento y portabilidad.
+
+**¿Puedo utilizar esta función en otras aplicaciones Python?**  
+¡Por supuesto! Esta funcionalidad es versátil y se puede integrar en cualquier proyecto basado en Python que requiera la manipulación de PowerPoint.
 
 ## Recursos
 

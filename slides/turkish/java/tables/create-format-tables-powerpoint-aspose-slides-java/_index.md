@@ -162,16 +162,21 @@ Sunumlarınızı daha da zenginleştirmek için Aspose.Slides'ın grafikler veya
 Bu yetenekleri denemenizi ve projelerinize entegre etmenizi öneririz!
 
 ## SSS Bölümü
-1. **Her hücre için farklı kenarlık renkleri nasıl ayarlarım?**
-   - Değiştir `setCellBorder` hücre başına benzersiz renkler uygulama yöntemi.
-2. **Bitişik olmayan hücreleri birleştirebilir miyim?**
-   - Şu anda Aspose.Slides yalnızca bitişik hücrelerin birleştirilmesini desteklemektedir.
-3. **Bir slayda birden fazla tablo eklemek mümkün müdür?**
-   - Evet, tablo ekleme işlemini kullanarak tekrarlayın `addTable`.
-4. **Sunumum birden fazla slayttan oluşuyorsa ne yapmalıyım?**
-   - Herhangi bir slayda dizinine göre erişin `get_Item(index)`.
-5. **Sunumları kaydederken istisnaları nasıl ele alabilirim?**
-   - Olası hataları zarif bir şekilde yönetmek için kaydetme mantığınız etrafına try-catch blokları uygulayın.
+
+**Her hücre için farklı kenarlık renkleri nasıl ayarlarım?**  
+Değiştir `setCellBorder` hücre başına benzersiz renkler uygulama yöntemi.
+
+**Bitişik olmayan hücreleri birleştirebilir miyim?**  
+Şu anda Aspose.Slides yalnızca bitişik hücrelerin birleştirilmesini desteklemektedir.
+
+**Bir slayda birden fazla tablo eklemek mümkün müdür?**  
+Evet, tablo ekleme işlemini kullanarak tekrarlayın `addTable`.
+
+**Sunumum birden fazla slayttan oluşuyorsa ne yapmalıyım?**  
+Herhangi bir slayda dizinine göre erişin `get_Item(index)`.
+
+**Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+Olası hataları zarif bir şekilde yönetmek için kaydetme mantığınız etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/)

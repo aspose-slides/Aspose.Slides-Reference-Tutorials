@@ -170,20 +170,20 @@ Készen állsz lenyűgöző, matematikai alapú diák készítésére? Kezdd el 
 
 ## GYIK szekció
 
-1. **Mi a minimális Java verzió, amire szükségem van az Aspose.Slides-hez?**  
-   A JDK 16 ajánlott, de a kompatibilitástól függően a korábbi verziókkal is működhet.
+**Mi a minimális Java verzió, amire szükségem van az Aspose.Slides-hez?**  
+A JDK 16 ajánlott, de a kompatibilitástól függően a korábbi verziókkal is működhet.
 
-2. **Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**  
-   Vásároljon licencet, vagy kérjen ideigleneset a következő címen: [Aspose](https://purchase.aspose.com/temporary-license/).
+**Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**  
+Vásároljon licencet, vagy kérjen ideigleneset a következő címen: [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
-   Igen, megfelelő memóriakezelési és optimalizálási technikákkal.
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő memóriakezelési és optimalizálási technikákkal.
 
-4. **Lehet képeket hozzáadni a matematikai alakzatokhoz?**  
-   Bár nem közvetlenül matematikai alakzatokba ágyazhat képeket, beágyazhat azokat a környező diaelemekbe.
+**Lehet képeket hozzáadni a matematikai alakzatokhoz?**  
+Bár nem közvetlenül matematikai alakzatokba ágyazhat képeket, beágyazhat azokat a környező diaelemekbe.
 
-5. **Hol találok további példákat az Aspose.Slides Java-beli használatára?**  
-   Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/java/) egy átfogó útmutatóért és további kódmintákért.
+**Hol találok további példákat az Aspose.Slides Java-beli használatára?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/java/) egy átfogó útmutatóért és további kódmintákért.
 
 ## Erőforrás
 

@@ -177,20 +177,21 @@ We hebben het opzetten van presentaties, het openen van grafieken, het aanpassen
 Om nog verder te gaan, verken de uitgebreide [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) of probeer nieuwe uitdagingen met de bibliotheek.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven weergegeven, of download rechtstreeks van de [Aspose-website](https://releases.aspose.com/slides/java/).
 
-2. **Kan ik meerdere grafieken in één presentatie wijzigen?**
-   - Ja, u kunt door dia's en vormen bladeren om toegang te krijgen tot meerdere grafieken.
+**Hoe installeer ik Aspose.Slides voor Java?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven weergegeven, of download rechtstreeks van de [Aspose-website](https://releases.aspose.com/slides/java/).
 
-3. **Wat als de aanhaallijnen niet zichtbaar zijn?**
-   - Zorg ervoor dat de gegevenslabels `showLeaderLines` ingesteld op waar.
+**Kan ik meerdere grafieken in één presentatie wijzigen?**  
+Ja, u kunt door dia's en vormen bladeren om toegang te krijgen tot meerdere grafieken.
 
-4. **Hoe los ik installatieproblemen op?**
-   - Controleer of de afhankelijkheidsversies overeenkomen met uw projectinstellingen; raadpleeg [Aspose-forums](https://forum.aspose.com/c/slides/11) voor ondersteuning.
+**Wat als de aanhaallijnen niet zichtbaar zijn?**  
+Zorg ervoor dat de gegevenslabels `showLeaderLines` ingesteld op waar.
 
-5. **Is Aspose.Slides Java compatibel met alle PowerPoint-formaten?**
-   - Het ondersteunt verschillende formaten, waaronder PPT en PPTX. Raadpleeg de documentatie voor meer informatie.
+**Hoe los ik installatieproblemen op?**  
+Controleer of de afhankelijkheidsversies overeenkomen met uw projectinstellingen; raadpleeg [Aspose-forums](https://forum.aspose.com/c/slides/11) voor ondersteuning.
+
+**Is Aspose.Slides Java compatibel met alle PowerPoint-formaten?**  
+Het ondersteunt verschillende formaten, waaronder PPT en PPTX. Raadpleeg de documentatie voor meer informatie.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

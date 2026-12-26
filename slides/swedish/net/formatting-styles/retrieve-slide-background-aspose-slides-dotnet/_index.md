@@ -138,20 +138,20 @@ Du har nu lärt dig hur du hämtar och manipulerar egenskaper för bildbakgrund 
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av att hämta egenskaper för bildbakgrund?**
-   - Det möjliggör automatiserad anpassning och analys av presentationsstilar.
+**Vad är den primära användningen av att hämta egenskaper för bildbakgrund?**  
+Det möjliggör automatiserad anpassning och analys av presentationsstilar.
 
-2. **Kan jag ändra bildbakgrunder programmatiskt?**
-   - Ja, Aspose.Slides tillhandahåller API:er för att dynamiskt ändra bakgrundsinställningar.
+**Kan jag ändra bildbakgrunder programmatiskt?**  
+Ja, Aspose.Slides tillhandahåller API:er för att dynamiskt ändra bakgrundsinställningar.
 
-3. **Är Aspose.Slides endast för .NET-applikationer?**
-   - Nej, den stöder flera språk inklusive Java, C++ och fler.
+**Är Aspose.Slides endast för .NET-applikationer?**  
+Nej, den stöder flera språk inklusive Java, C++ och fler.
 
-4. **Hur kan jag hantera fel när jag öppnar bildegenskaper?**
-   - Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
+**Hur kan jag hantera fel när jag öppnar bildegenskaper?**  
+Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
 
-5. **Vilka licensalternativ finns det för Aspose.Slides?**
-   - Alternativen inkluderar en gratis provperiod, en tillfällig licens eller att köpa en permanent licens.
+**Vilka licensalternativ finns det för Aspose.Slides?**  
+Alternativen inkluderar en gratis provperiod, en tillfällig licens eller att köpa en permanent licens.
 
 ## Resurser
 

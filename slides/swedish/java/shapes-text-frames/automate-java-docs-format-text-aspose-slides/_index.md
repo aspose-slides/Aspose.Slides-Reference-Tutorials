@@ -192,16 +192,20 @@ Utforska andra funktioner i Aspose.Slides eller integrera det i större projekt 
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att min katalogsökväg är korrekt?** 
-   - Verifiera alltid sökvägen genom att kontrollera om den finns med hjälp av `File.exists()` innan man försöker skapa.
-2. **Kan jag använda olika textformat i Aspose.Slides?**
-   - Ja, olika formateringsalternativ som teckensnitt, storlek och färg kan anpassas.
-3. **Vad ska jag göra om min presentation inte kan sparas?**
-   - Se till att katalogen finns eller är skrivbar och kontrollera om det finns några fel under sparningen.
-4. **Hur kan jag utöka den här handledningen för mer komplexa presentationer?**
-   - Experimentera med att lägga till flera bilder och former eller integrera multimediaelement med Aspose.Slides omfattande API.
-5. **Var kan jag hitta ytterligare resurser för att lära mig Aspose.Slides?**
-   - Besök den officiella dokumentationen på [Aspose-dokumentation](https://reference.aspose.com/slides/java/).
+**Hur säkerställer jag att min katalogsökväg är korrekt?**  
+Verifiera alltid sökvägen genom att kontrollera om den finns med hjälp av `File.exists()` innan man försöker skapa.
+
+**Kan jag använda olika textformat i Aspose.Slides?**  
+Ja, olika formateringsalternativ som teckensnitt, storlek och färg kan anpassas.
+
+**Vad ska jag göra om min presentation inte kan sparas?**  
+Se till att katalogen finns eller är skrivbar och kontrollera om det finns några fel under sparningen.
+
+**Hur kan jag utöka den här handledningen för mer komplexa presentationer?**  
+Experimentera med att lägga till flera bilder och former eller integrera multimediaelement med Aspose.Slides omfattande API.
+
+**Var kan jag hitta ytterligare resurser för att lära mig Aspose.Slides?**  
+Besök den officiella dokumentationen på [Aspose-dokumentation](https://reference.aspose.com/slides/java/).
 
 ## Resurser
 - **Dokumentation:** Utforska den djupgående guiden

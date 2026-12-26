@@ -152,16 +152,21 @@ Az útmutató követésével megtanultad, hogyan integrálhatsz zökkenőmentese
 **Következő lépések:** Kísérletezz különböző SVG-dizájnokkal, fedezd fel a diaátmeneteket, vagy merülj el mélyebben az Aspose API-dokumentációjában a haladó technikák megismeréséhez.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy SVG fájlokat?**
-   - Optimalizálja az SVG-tartalmat a felesleges metaadatok eltávolításával beágyazás előtt.
-2. **Hozzáadhatok több SVG képet egyetlen diához?**
-   - Igen, hozz létre külön `ISvgImage` tárgyak és használat `addPictureFrame` mindegyikért.
-3. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a fájl elérési útja és jogosultságai megfelelőek, és a mentési folyamat során ellenőrizze a kivételeket.
-4. **Vannak-e korlátozások az SVG fájlokra PPTX formátumban?**
-   - Bár az Aspose.Slides számos SVG-funkciót támogat, előfordulhat, hogy egyes összetett animációk nem a várt módon jelennek meg.
-5. **Hogyan szerezhetek licencet a teljes funkcionalitáshoz?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes licencet a teljes funkcionalitás kipróbálásához.
+
+**Hogyan kezeljem a nagy SVG fájlokat?**  
+Optimalizálja az SVG-tartalmat a felesleges metaadatok eltávolításával beágyazás előtt.
+
+**Hozzáadhatok több SVG képet egyetlen diához?**  
+Igen, hozz létre külön `ISvgImage` tárgyak és használat `addPictureFrame` mindegyikért.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a fájl elérési útja és jogosultságai megfelelőek, és a mentési folyamat során ellenőrizze a kivételeket.
+
+**Vannak-e korlátozások az SVG fájlokra PPTX formátumban?**  
+Bár az Aspose.Slides számos SVG-funkciót támogat, előfordulhat, hogy egyes összetett animációk nem a várt módon jelennek meg.
+
+**Hogyan szerezhetek licencet a teljes funkcionalitáshoz?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes licencet a teljes funkcionalitás kipróbálásához.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)

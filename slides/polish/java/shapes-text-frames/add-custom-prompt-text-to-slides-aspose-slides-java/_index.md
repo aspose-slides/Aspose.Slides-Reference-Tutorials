@@ -128,20 +128,20 @@ Gotowy na usprawnienie przepływu pracy w programie PowerPoint? Spróbuj wdroży
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach Java.
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach Java.
 
-2. **Jak obsługiwać różne typy symboli zastępczych?**
-   - Sprawdź `getPlaceholder().getType()` metodę i odpowiednio dostosuj tekst.
+**Jak obsługiwać różne typy symboli zastępczych?**  
+Sprawdź `getPlaceholder().getType()` metodę i odpowiednio dostosuj tekst.
 
-3. **Czy mogę zastosować to do wszystkich slajdów?**
-   - Tak, przejrzyj każdy slajd za pomocą `pres.getSlides()` i wprowadzać zmiany iteracyjnie.
+**Czy mogę zastosować to do wszystkich slajdów?**  
+Tak, przejrzyj każdy slajd za pomocą `pres.getSlides()` i wprowadzać zmiany iteracyjnie.
 
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępny jest bezpłatny okres próbny z ograniczoną funkcjonalnością. Aby uzyskać pełny dostęp, warto rozważyć zakup.
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępny jest bezpłatny okres próbny z ograniczoną funkcjonalnością. Aby uzyskać pełny dostęp, warto rozważyć zakup.
 
-5. **Co zrobić, jeśli moja prezentacja nie ma żadnych symboli zastępczych?**
-   - Przed zastosowaniem niestandardowego tekstu może być konieczne ręczne utworzenie lub dostosowanie symboli zastępczych.
+**Co zrobić, jeśli moja prezentacja nie ma żadnych symboli zastępczych?**  
+Przed zastosowaniem niestandardowego tekstu może być konieczne ręczne utworzenie lub dostosowanie symboli zastępczych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

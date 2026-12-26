@@ -149,16 +149,22 @@ Python için Aspose.Slides'ı kullanarak SmartArt alt düğümlerini etkili bir 
 
 Bunu bir adım öteye taşımaya hazır mısınız? Bu teknikleri bir sonraki sunum projenizde uygulamaya çalışın!
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   Aspose.Slides, Python kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmanıza, düzenlemenize ve dönüştürmenize olanak tanıyan sağlam bir kütüphanedir.
-2. **SmartArt şekillerini diğer programlama dilleriyle düzenleyebilir miyim?**
-   Evet, Aspose.Slides .NET, Java, C++ ve daha fazlası dahil olmak üzere birden fazla dili destekler.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   Eş zamanlı düğüm manipülasyonlarını sınırlayarak ve belleği etkili bir şekilde yöneterek optimize edin.
-4. **Aspose.Slides için lisanslama seçenekleri nelerdir?**
-   Seçenekler arasında ücretsiz deneme, geçici lisanslar veya tam lisans satın alma yer alıyor.
-5. **Python için Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
-   Kapsamlı kılavuzlara ve topluluk desteğine erişmek için resmi belgeleri ve forumları ziyaret edin.
+
+**Python için Aspose.Slides nedir?**  
+Aspose.Slides, Python kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmanıza, düzenlemenize ve dönüştürmenize olanak tanıyan sağlam bir kütüphanedir.
+
+**SmartArt şekillerini diğer programlama dilleriyle düzenleyebilir miyim?**  
+Evet, Aspose.Slides .NET, Java, C++ ve daha fazlası dahil olmak üzere birden fazla dili destekler.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Eş zamanlı düğüm manipülasyonlarını sınırlayarak ve belleği etkili bir şekilde yöneterek optimize edin.
+
+**Aspose.Slides için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisanslar veya tam lisans satın alma yer alıyor.
+
+**Python için Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kapsamlı kılavuzlara ve topluluk desteğine erişmek için resmi belgeleri ve forumları ziyaret edin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides for Python Belgeleri](https://reference.aspose.com/slides/python-net/)
 - **İndirmek**: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/python-net/)

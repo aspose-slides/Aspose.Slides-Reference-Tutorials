@@ -125,20 +125,20 @@ Posiadasz teraz umiejętności manipulowania SmartArt w programie PowerPoint prz
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
 
-2. **Czy mogę edytować węzły SmartArt bez wpływu na inne elementy?**
-   - Tak, poprzez konkretne wskazanie obiektów SmartArt i ich węzłów podrzędnych.
+**Czy mogę edytować węzły SmartArt bez wpływu na inne elementy?**  
+Tak, poprzez konkretne wskazanie obiektów SmartArt i ich węzłów podrzędnych.
 
-3. **Co zrobić, jeśli podczas dostępu do węzła wystąpi błąd?**
-   - Upewnij się, że kształt jest obiektem SmartArt.
+**Co zrobić, jeśli podczas dostępu do węzła wystąpi błąd?**  
+Upewnij się, że kształt jest obiektem SmartArt.
 
-4. **Czy możliwe jest zautomatyzowanie aktualizacji prezentacji za pomocą tej metody?**
-   - Oczywiście! Zautomatyzuj aktualizacje oparte na danych w strukturach SmartArt dla wydajności.
+**Czy możliwe jest zautomatyzowanie aktualizacji prezentacji za pomocą tej metody?**  
+Oczywiście! Zautomatyzuj aktualizacje oparte na danych w strukturach SmartArt dla wydajności.
 
-5. **Gdzie mogę znaleźć dodatkowe zasoby i pomoc?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i [Forum wsparcia](https://forum.aspose.com/c/slides/11) Aby uzyskać więcej informacji.
+**Gdzie mogę znaleźć dodatkowe zasoby i pomoc?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i [Forum wsparcia](https://forum.aspose.com/c/slides/11) Aby uzyskać więcej informacji.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Odniesienie](https://reference.aspose.com/slides/python-net/)

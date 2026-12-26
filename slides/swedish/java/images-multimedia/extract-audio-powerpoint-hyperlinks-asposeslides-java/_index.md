@@ -139,16 +139,20 @@ Experimentera gärna med den här lösningen och anpassa den efter dina behov!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides Java?**
-   - Ett bibliotek för att hantera PowerPoint-presentationer i Java-program.
-2. **Kan jag extrahera ljud från vilken hyperlänk som helst i en bild?**
-   - Endast hyperlänkar som innehåller inbäddat ljud kan bearbetas.
-3. **Hur hanterar jag stora filer effektivt?**
-   - Använd buffrade strömmar och säkerställ korrekt resurshantering.
-4. **Vad ska jag göra om den extraherade filen är korrupt?**
-   - Verifiera integriteten hos indatapresentationen och se till att alla resurser hanteras korrekt under extraheringen.
-5. **Kan den här metoden även användas för videofiler?**
-   - Aspose.Slides stöder olika multimediaelement, men specifika metoder behövs för olika typer som videor.
+**Vad är Aspose.Slides Java?**  
+Ett bibliotek för att hantera PowerPoint-presentationer i Java-program.
+
+**Kan jag extrahera ljud från vilken hyperlänk som helst i en bild?**  
+Endast hyperlänkar som innehåller inbäddat ljud kan bearbetas.
+
+**Hur hanterar jag stora filer effektivt?**  
+Använd buffrade strömmar och säkerställ korrekt resurshantering.
+
+**Vad ska jag göra om den extraherade filen är korrupt?**  
+Verifiera integriteten hos indatapresentationen och se till att alla resurser hanteras korrekt under extraheringen.
+
+**Kan den här metoden även användas för videofiler?**  
+Aspose.Slides stöder olika multimediaelement, men specifika metoder behövs för olika typer som videor.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

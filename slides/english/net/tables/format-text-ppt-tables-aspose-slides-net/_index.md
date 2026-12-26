@@ -136,16 +136,21 @@ In this tutorial, we've covered how to format text within table columns using As
 To further explore Aspose.Slides capabilities, consider delving into more advanced features like animation effects or chart manipulation. Start implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for .NET?**
-   - Use the NuGet Package Manager or CLI to add it to your project.
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, with limitations. Obtain a temporary license for full functionality during development.
-3. **What are some common issues when formatting text in tables?**
-   - Ensure the table exists and is correctly indexed; check parameter values for syntax errors.
-4. **Is there support for multi-language presentations?**
-   - Absolutely. Aspose.Slides supports various languages, including vertical text formats.
-5. **How do I save changes to a presentation file?**
-   - Use `SaveFormat.Pptx` with the `Save()` method on your `Presentation` object.
+
+**How do I install Aspose.Slides for .NET?**  
+Use the NuGet Package Manager or CLI to add it to your project.
+
+**Can I use Aspose.Slides without a license?**  
+Yes, with limitations. Obtain a temporary license for full functionality during development.
+
+**What are some common issues when formatting text in tables?**  
+Ensure the table exists and is correctly indexed; check parameter values for syntax errors.
+
+**Is there support for multi-language presentations?**  
+Absolutely. Aspose.Slides supports various languages, including vertical text formats.
+
+**How do I save changes to a presentation file?**  
+Use `SaveFormat.Pptx` with the `Save()` method on your `Presentation` object.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/net/)

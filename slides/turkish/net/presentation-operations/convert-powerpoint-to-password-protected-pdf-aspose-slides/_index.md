@@ -126,16 +126,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarını parola korumal
 - Keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) daha gelişmiş işlevler için.
 
 ## SSS Bölümü
-1. **Bu özelliği test etmek için geçici bir lisans kullanabilir miyim?**
-   - Evet, Aspose'un web sitesinden geçici bir lisans satın alarak özellikleri sınırsızca keşfedebilirsiniz.
-2. **PDF'in farklı bölümleri için farklı şifreler belirlemek mümkün müdür?**
-   - Şu anda Aspose.Slides tüm belge için tek bir parola belirlemeye izin veriyor.
-3. **Aspose.Slides hangi dosya formatlarını destekliyor?**
-   - PPTX ve ODP dahil olmak üzere çeşitli formatları destekler.
-4. **Bu kütüphane ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynakları etkili bir şekilde yönetmek için bellek yönetimi uygulamalarını kullanın ve nesneleri derhal elden çıkarın.
-5. **Bu özellik web uygulamalarına entegre edilebilir mi?**
-   - Evet, Aspose.Slides sunum dosyalarının sunucu tarafında işlenmesi için ASP.NET uygulamalarında kullanılabilir.
+
+**Bu özelliği test etmek için geçici bir lisans kullanabilir miyim?**  
+Evet, Aspose'un web sitesinden geçici bir lisans satın alarak özellikleri sınırsızca keşfedebilirsiniz.
+
+**PDF'in farklı bölümleri için farklı şifreler belirlemek mümkün müdür?**  
+Şu anda Aspose.Slides tüm belge için tek bir parola belirlemeye izin veriyor.
+
+**Aspose.Slides hangi dosya formatlarını destekliyor?**  
+PPTX ve ODP dahil olmak üzere çeşitli formatları destekler.
+
+**Bu kütüphane ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için bellek yönetimi uygulamalarını kullanın ve nesneleri derhal elden çıkarın.
+
+**Bu özellik web uygulamalarına entegre edilebilir mi?**  
+Evet, Aspose.Slides sunum dosyalarının sunucu tarafında işlenmesi için ASP.NET uygulamalarında kullanılabilir.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

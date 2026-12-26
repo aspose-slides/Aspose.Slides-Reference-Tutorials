@@ -124,20 +124,20 @@ Langkah selanjutnya termasuk mengeksplorasi lebih banyak fitur Aspose.Slides dan
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka untuk mengelola presentasi PowerPoint secara terprogram menggunakan .NET.
+**Apa itu Aspose.Slides?**  
+Pustaka untuk mengelola presentasi PowerPoint secara terprogram menggunakan .NET.
 
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan perintah instalasi yang disediakan dalam manajer paket lingkungan pengembangan Anda.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan perintah instalasi yang disediakan dalam manajer paket lingkungan pengembangan Anda.
 
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, versi uji coba tersedia untuk menguji fungsionalitas inti.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, versi uji coba tersedia untuk menguji fungsionalitas inti.
 
-4. **Apakah metode ini memengaruhi fitur presentasi lainnya?**
-   - Tidak, ini hanya memengaruhi pembuatan gambar mini selama penyimpanan.
+**Apakah metode ini memengaruhi fitur presentasi lainnya?**  
+Tidak, ini hanya memengaruhi pembuatan gambar mini selama penyimpanan.
 
-5. **Bagaimana jika presentasi saya memiliki gambar mini khusus?**
-   - Pengaturan ini mempertahankan gambar mini yang ada dengan tidak menimpanya.
+**Bagaimana jika presentasi saya memiliki gambar mini khusus?**  
+Pengaturan ini mempertahankan gambar mini yang ada dengan tidak menimpanya.
 
 ## Sumber daya
 

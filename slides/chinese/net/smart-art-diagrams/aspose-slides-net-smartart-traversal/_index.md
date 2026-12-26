@@ -136,16 +136,21 @@ Aspose.Slides for .NET 提供多种实际应用程序：
 **号召性用语：** 在您的项目中实施这些技术，亲身体验其好处！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个使用 C# 以编程方式管理 PowerPoint 演示文稿的强大库。
-2. **如何安装 Aspose.Slides for .NET？**
-   - 使用前面详述的包管理器，如 .NET CLI、包管理器或 NuGet UI。
-3. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，从试用许可证开始评估其功能。
-4. **我该如何正确处理 Presentation 对象？**
-   - 使用 `using` 语句或明确调用 `Dispose()` 方法 `Presentation` 目的。
-5. **加载演示文稿时有哪些常见错误？**
-   - 常见问题包括文件路径不正确和 .pptx 版本不兼容。
+
+**什么是 Aspose.Slides for .NET？**  
+一个使用 C# 以编程方式管理 PowerPoint 演示文稿的强大库。
+
+**如何安装 Aspose.Slides for .NET？**  
+使用前面详述的包管理器，如 .NET CLI、包管理器或 NuGet UI。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，从试用许可证开始评估其功能。
+
+**我该如何正确处理 Presentation 对象？**  
+使用 `using` 语句或明确调用 `Dispose()` 方法 `Presentation` 目的。
+
+**加载演示文稿时有哪些常见错误？**  
+常见问题包括文件路径不正确和 .pptx 版本不兼容。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

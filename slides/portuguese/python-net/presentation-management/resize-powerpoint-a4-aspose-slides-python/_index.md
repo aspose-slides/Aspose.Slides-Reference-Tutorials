@@ -173,16 +173,20 @@ Seguindo este guia, você aprendeu a redimensionar slides do PowerPoint para o t
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca para criar, editar e converter apresentações do PowerPoint programaticamente.
-2. **Como obtenho uma licença do Aspose.Slides?**
-   - Comece com um teste gratuito ou adquira uma licença temporária/completa por meio das páginas de compra.
-3. **Posso redimensionar slides para formatos diferentes de A4?**
-   - Sim, ajuste o `SlideSizeType` parâmetro para diferentes tamanhos de papel.
-4. **E se minha apresentação não for redimensionada corretamente?**
-   - Certifique-se de que as dimensões sejam calculadas com precisão e que o dimensionamento esteja definido como “não dimensionar” o conteúdo.
-5. **Onde posso encontrar recursos adicionais para o Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) ou seus fóruns de suporte para obter mais informações e assistência.
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca para criar, editar e converter apresentações do PowerPoint programaticamente.
+
+**Como obtenho uma licença do Aspose.Slides?**  
+Comece com um teste gratuito ou adquira uma licença temporária/completa por meio das páginas de compra.
+
+**Posso redimensionar slides para formatos diferentes de A4?**  
+Sim, ajuste o `SlideSizeType` parâmetro para diferentes tamanhos de papel.
+
+**E se minha apresentação não for redimensionada corretamente?**  
+Certifique-se de que as dimensões sejam calculadas com precisão e que o dimensionamento esteja definido como “não dimensionar” o conteúdo.
+
+**Onde posso encontrar recursos adicionais para o Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) ou seus fóruns de suporte para obter mais informações e assistência.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

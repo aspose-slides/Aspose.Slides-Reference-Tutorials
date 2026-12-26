@@ -145,20 +145,20 @@ Poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej dostosować i zauto
 
 ## Sekcja FAQ
 
-1. **Jak zapewnić zgodność wideo w programie PowerPoint?** 
-   Upewnij się, że osadzony link YouTube jest poprawny i przetestuj odtwarzanie w programie PowerPoint po osadzeniu.
+**Jak zapewnić zgodność wideo w programie PowerPoint?**  
+Upewnij się, że osadzony link YouTube jest poprawny i przetestuj odtwarzanie w programie PowerPoint po osadzeniu.
 
-2. **Czy mogę dodać filmy ze źródeł innych niż YouTube?**
-   Tak, możesz osadzać filmy z dowolnego źródła, odpowiednio dostosowując format adresu URL.
+**Czy mogę dodać filmy ze źródeł innych niż YouTube?**  
+Tak, możesz osadzać filmy z dowolnego źródła, odpowiednio dostosowując format adresu URL.
 
-3. **Jakie są najczęstsze problemy przy osadzaniu klatek wideo?**
-   Do typowych problemów zaliczają się nieprawidłowe adresy URL lub ograniczenia sieciowe blokujące dostęp do materiałów wideo.
+**Jakie są najczęstsze problemy przy osadzaniu klatek wideo?**  
+Do typowych problemów zaliczają się nieprawidłowe adresy URL lub ograniczenia sieciowe blokujące dostęp do materiałów wideo.
 
-4. **Jak rozwiązywać problemy z ładowaniem miniatur?**
-   Sprawdź, czy link YouTube i adres URI miniatury są poprawne i sprawdź swoje połączenie internetowe.
+**Jak rozwiązywać problemy z ładowaniem miniatur?**  
+Sprawdź, czy link YouTube i adres URI miniatury są poprawne i sprawdź swoje połączenie internetowe.
 
-5. **Czy korzystanie ze wszystkich funkcji pakietu Aspose.Slides jest bezpłatne?**
-   Choć dostępna jest bezpłatna wersja próbna, niektóre zaawansowane funkcje wymagają zakupu licencji.
+**Czy korzystanie ze wszystkich funkcji pakietu Aspose.Slides jest bezpłatne?**  
+Choć dostępna jest bezpłatna wersja próbna, niektóre zaawansowane funkcje wymagają zakupu licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -146,16 +146,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak optymalizować slajdy programu 
 Spróbuj zastosować te techniki w swoim kolejnym projekcie, a zobaczysz różnicę!
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli po zmianie rozmiaru slajdy nadal wyglądają na nieuporządkowane?**
-   - Rozważ uproszczenie treści slajdów lub użycie dodatkowych slajdów, aby zwiększyć ich przejrzystość.
-2. **Czy mogę używać Aspose.Slides z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki dla różnych platform, w tym Java i Python.
-3. **Jak radzić sobie z różnymi proporcjami obrazu podczas ustawiania rozmiarów slajdów?**
-   - Użyj `SlideSizeScaleType` opcje umożliwiające odpowiednie dostosowanie skalowania treści.
-4. **Czy liczba slajdów, które mogę przetworzyć za pomocą Aspose.Slides, jest ograniczona?**
-   - Mimo ograniczeń technicznych związanych z zasobami systemowymi, Aspose.Slides został zaprojektowany tak, aby sprawnie obsługiwać duże prezentacje.
-5. **Czy mogę przetwarzać wsadowo wiele prezentacji jednocześnie?**
-   - Tak, wdróż pętle lub techniki przetwarzania równoległego, aby zarządzać wieloma plikami.
+
+**Co zrobić, jeśli po zmianie rozmiaru slajdy nadal wyglądają na nieuporządkowane?**  
+Rozważ uproszczenie treści slajdów lub użycie dodatkowych slajdów, aby zwiększyć ich przejrzystość.
+
+**Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla różnych platform, w tym Java i Python.
+
+**Jak radzić sobie z różnymi proporcjami obrazu podczas ustawiania rozmiarów slajdów?**  
+Użyj `SlideSizeScaleType` opcje umożliwiające odpowiednie dostosowanie skalowania treści.
+
+**Czy liczba slajdów, które mogę przetworzyć za pomocą Aspose.Slides, jest ograniczona?**  
+Mimo ograniczeń technicznych związanych z zasobami systemowymi, Aspose.Slides został zaprojektowany tak, aby sprawnie obsługiwać duże prezentacje.
+
+**Czy mogę przetwarzać wsadowo wiele prezentacji jednocześnie?**  
+Tak, wdróż pętle lub techniki przetwarzania równoległego, aby zarządzać wieloma plikami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

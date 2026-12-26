@@ -114,16 +114,21 @@ You’ve successfully learned how to convert specific slides from a PowerPoint f
 To continue enhancing your skills, explore other features of Aspose.Slides and integrate them into your projects for more robust document management solutions.
 
 ## FAQ Section
-1. **How do I set up a license for Aspose.Slides?**
-   - Follow the steps provided under "License Acquisition" to apply your license file in your project.
-2. **Can I convert slides other than 1 and 3?**
-   - Yes, specify any slide indices you need within the `slidesToConvert` array.
-3. **What if my presentation is very large?**
-   - Consider optimizing memory usage as outlined in the "Performance Considerations" section.
-4. **Is it possible to convert slides from multiple presentations into one PDF?**
-   - While this tutorial focuses on a single file, you can concatenate results using additional Java code.
-5. **Where can I find more resources or support for Aspose.Slides?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/slides/java/) and participate in community forums for further assistance.
+
+**How do I set up a license for Aspose.Slides?**  
+Follow the steps provided under "License Acquisition" to apply your license file in your project.
+
+**Can I convert slides other than 1 and 3?**  
+Yes, specify any slide indices you need within the `slidesToConvert` array.
+
+**What if my presentation is very large?**  
+Consider optimizing memory usage as outlined in the "Performance Considerations" section.
+
+**Is it possible to convert slides from multiple presentations into one PDF?**  
+While this tutorial focuses on a single file, you can concatenate results using additional Java code.
+
+**Where can I find more resources or support for Aspose.Slides?**  
+Visit the [Aspose documentation](https://reference.aspose.com/slides/java/) and participate in community forums for further assistance.
 
 ## Resources
 - **Documentation**: Comprehensive guides at [Aspose Documentation](https://reference.aspose.com/slides/java/).

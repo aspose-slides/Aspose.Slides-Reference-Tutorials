@@ -133,16 +133,22 @@ public static int GetOleObjectFrameCount(ISlideCollection slides) {
 - 将 Aspose.Slides 集成到更大的应用程序或工作流程中
 **行动呼吁：** 尝试在您的下一个项目中实施这些解决方案！
 ## 常见问题解答部分
-1. **删除嵌入式二进制文件的主要用途是什么？**
-   - 通过删除不必要的数据来减小文件大小并增强安全性。
-2. **我可以计算没有幻灯片的演示文稿中的 OLE 帧吗？**
-   - 由于该方法仅遍历现有幻灯片，因此将返回零。
-3. **如何处理演示文稿加载期间的异常？**
-   - 使用 try-catch 块来管理潜在的 IO 或格式相关的异常。
-4. **Aspose.Slides for Java 有哪些局限性？**
-   - 虽然功能强大，但一些高级编辑功能可能需要更高版本或许可证。
-5. **在哪里可以找到有关使用 Aspose.Slides 的更多资源？**
-   - 访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获取详细指南和 API 参考。
+
+**删除嵌入式二进制文件的主要用途是什么？**  
+通过删除不必要的数据来减小文件大小并增强安全性。
+
+**我可以计算没有幻灯片的演示文稿中的 OLE 帧吗？**  
+由于该方法仅遍历现有幻灯片，因此将返回零。
+
+**如何处理演示文稿加载期间的异常？**  
+使用 try-catch 块来管理潜在的 IO 或格式相关的异常。
+
+**Aspose.Slides for Java 有哪些局限性？**  
+虽然功能强大，但一些高级编辑功能可能需要更高版本或许可证。
+
+**在哪里可以找到有关使用 Aspose.Slides 的更多资源？**  
+访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获取详细指南和 API 参考。
+
 ## 资源
 - **文档**：https://reference.aspose.com/slides/java/
 - **下载**：https://releases.aspose.com/slides/java/

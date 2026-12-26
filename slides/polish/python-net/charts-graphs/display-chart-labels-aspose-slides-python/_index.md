@@ -119,16 +119,21 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak wyświetlać etyki
 **Następne kroki:** Spróbuj zastosować te techniki w swoim kolejnym projekcie prezentacji!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides dla języka Python bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
-2. **Jak mogę dostosować typy wykresów inne niż wykresy kołowe?**
-   - Przeglądaj inne `ChartType` opcje dostępne w bibliotece Aspose.Slides.
-3. **Co się stanie, jeśli moje etykiety będą się na siebie nakładać lub zaśmiecać wykres?**
-   - Aby uzyskać większą przejrzystość, dostosuj położenie i rozmiary etykiet lub zmień typ wykresu.
-4. **Czy mogę zautomatyzować ten proces dla wielu slajdów?**
-   - Tak, przejrzyj slajdy programowo, aby zastosować te ustawienia.
-5. **Gdzie znajdę bardziej zaawansowane funkcje?**
-   - Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe instrukcje i przewodniki.
+
+**Czy mogę używać Aspose.Slides dla języka Python bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
+
+**Jak mogę dostosować typy wykresów inne niż wykresy kołowe?**  
+Przeglądaj inne `ChartType` opcje dostępne w bibliotece Aspose.Slides.
+
+**Co się stanie, jeśli moje etykiety będą się na siebie nakładać lub zaśmiecać wykres?**  
+Aby uzyskać większą przejrzystość, dostosuj położenie i rozmiary etykiet lub zmień typ wykresu.
+
+**Czy mogę zautomatyzować ten proces dla wielu slajdów?**  
+Tak, przejrzyj slajdy programowo, aby zastosować te ustawienia.
+
+**Gdzie znajdę bardziej zaawansowane funkcje?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe instrukcje i przewodniki.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Slides Odniesienie do języka Python](https://reference.aspose.com/slides/python-net/)

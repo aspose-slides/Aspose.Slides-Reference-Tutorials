@@ -119,20 +119,20 @@ Ya tiene las habilidades para gestionar la protección contra escritura en archi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mi archivo de PowerPoint todavía aparece como protegido contra escritura después de eliminarlo?**
-   - Asegúrese de tener una licencia válida y de que no se apliquen capas de protección adicionales.
-   
-2. **¿Puedo usar Aspose.Slides para Python en múltiples plataformas?**
-   - Sí, es compatible con múltiples plataformas: Windows, macOS y Linux.
+**¿Qué pasa si mi archivo de PowerPoint todavía aparece como protegido contra escritura después de eliminarlo?**  
+Asegúrese de tener una licencia válida y de que no se apliquen capas de protección adicionales.
 
-3. **¿Cómo puedo manejar presentaciones grandes sin problemas de rendimiento?**
-   - Optimice su código y considere dividir las tareas en operaciones más pequeñas.
+**¿Puedo usar Aspose.Slides para Python en múltiples plataformas?**  
+Sí, es compatible con múltiples plataformas: Windows, macOS y Linux.
 
-4. **¿Dónde puedo encontrar más ejemplos del uso de Python en Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y muestras.
+**¿Cómo puedo manejar presentaciones grandes sin problemas de rendimiento?**  
+Optimice su código y considere dividir las tareas en operaciones más pequeñas.
 
-5. **¿Qué debo hacer si encuentro un error durante la instalación?**
-   - Verifique la compatibilidad de su versión de Python y asegúrese de que todas las dependencias estén instaladas correctamente.
+**¿Dónde puedo encontrar más ejemplos del uso de Python en Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y muestras.
+
+**¿Qué debo hacer si encuentro un error durante la instalación?**  
+Verifique la compatibilidad de su versión de Python y asegúrese de que todas las dependencias estén instaladas correctamente.
 
 ## Recursos
 

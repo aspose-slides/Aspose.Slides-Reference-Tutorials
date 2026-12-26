@@ -152,16 +152,20 @@ W kolejnych krokach rozważ zbadanie innych funkcji udostępnianych przez Aspose
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego i poznać możliwości biblioteki.
-2. **Jakie typy wykresów są obsługiwane przez Aspose.Slides?**
-   - Aspose.Slides obsługuje różne typy wykresów, w tym wykresy kolumnowe, kołowe, liniowe, słupkowe i inne.
-3. **Jak radzić sobie z wyjątkami podczas walidacji wykresu?**
-   - Zaimplementuj bloki try-except wokół metody walidacji, aby wychwytywać i zarządzać błędami w sposób płynny.
-4. **Czy można dodatkowo dostosować wygląd wykresu?**
-   - Oczywiście! Aspose.Slides pozwala na rozległą personalizację elementów wykresu, takich jak kolory, czcionki i style.
-5. **Czy mogę eksportować wykresy w formatach innych niż PPTX?**
-   - Tak, Aspose.Slides obsługuje wiele formatów plików, w tym PDF, SVG oraz pliki graficzne typu PNG i JPEG.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego i poznać możliwości biblioteki.
+
+**Jakie typy wykresów są obsługiwane przez Aspose.Slides?**  
+Aspose.Slides obsługuje różne typy wykresów, w tym wykresy kolumnowe, kołowe, liniowe, słupkowe i inne.
+
+**Jak radzić sobie z wyjątkami podczas walidacji wykresu?**  
+Zaimplementuj bloki try-except wokół metody walidacji, aby wychwytywać i zarządzać błędami w sposób płynny.
+
+**Czy można dodatkowo dostosować wygląd wykresu?**  
+Oczywiście! Aspose.Slides pozwala na rozległą personalizację elementów wykresu, takich jak kolory, czcionki i style.
+
+**Czy mogę eksportować wykresy w formatach innych niż PPTX?**  
+Tak, Aspose.Slides obsługuje wiele formatów plików, w tym PDF, SVG oraz pliki graficzne typu PNG i JPEG.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

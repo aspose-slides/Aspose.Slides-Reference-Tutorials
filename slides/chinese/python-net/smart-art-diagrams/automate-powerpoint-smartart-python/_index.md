@@ -113,16 +113,22 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 通过本指南，您学习了如何使用 Aspose.Slides for Python 在 PowerPoint 中自动创建和修改 SmartArt 图形。这项技能可以显著简化您的工作流程，让您专注于内容本身，而不是手动设置格式。 
 **后续步骤：** 探索 Aspose.Slides 的其他功能，例如幻灯片切换或动画效果，以进一步增强您的演示文稿。
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose.slides`
-2. **我可以修改演示文稿中现有的 SmartArt 吗？**
-   - 是的，您可以访问和编辑现有 SmartArt 图形中的节点。
-3. **使用 Aspose.Slides 和 Python 的最佳实践是什么？**
-   - 始终有效地管理资源并遵循适当的对象处置技术。
-4. **是否支持其他 PowerPoint 格式？**
-   - 是的，Aspose.Slides 支持各种格式，如 PPTX、PDF 等。
-5. **我如何获得临时执照？**
-   - 访问 [Aspose购买页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose.slides`
+
+**我可以修改演示文稿中现有的 SmartArt 吗？**  
+是的，您可以访问和编辑现有 SmartArt 图形中的节点。
+
+**使用 Aspose.Slides 和 Python 的最佳实践是什么？**  
+始终有效地管理资源并遵循适当的对象处置技术。
+
+**是否支持其他 PowerPoint 格式？**  
+是的，Aspose.Slides 支持各种格式，如 PPTX、PDF 等。
+
+**我如何获得临时执照？**  
+访问 [Aspose购买页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+
 ## 资源
 - **文档：** [Aspose Slides for Python 文档](https://reference.aspose.com/slides/python-net/)
 - **下载：** [Aspose Slides for Python 下载](https://releases.aspose.com/slides/python-net/)

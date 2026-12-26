@@ -130,16 +130,21 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Slides cho
 - Khám phá các tùy chọn xuất bổ sung như HTML hoặc chuỗi hình ảnh.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý cấp phép trong Aspose.Slides như thế nào?**
-   - Bạn có thể bắt đầu với giấy phép dùng thử miễn phí và sau đó nâng cấp lên giấy phép đầy đủ nếu cần bằng cách làm theo hướng dẫn trên trang web của họ.
-2. **Tôi có thể chuyển đổi bài thuyết trình PowerPoint sang định dạng khác ngoài PDF không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng như hình ảnh (PNG, JPEG), HTML, v.v.
-3. **Tôi phải làm gì nếu tệp PDF đã chuyển đổi của tôi trông khác so với tệp PPTX gốc?**
-   - Đảm bảo rằng tùy chọn chuyển đổi của bạn được thiết lập chính xác để có chất lượng đầu ra mong muốn và kiểm tra xem có bất kỳ tính năng nào không được hỗ trợ trong tệp PPTX không.
-4. **Có thể chuyển đổi một slide cụ thể thay vì toàn bộ bài thuyết trình không?**
-   - Hoàn toàn có thể chọn từng slide bằng cách sử dụng chỉ mục của chúng trong quá trình lưu.
-5. **Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Chia bài thuyết trình thành các phần nhỏ hơn hoặc tối ưu hóa việc sử dụng tài nguyên trong ứng dụng của bạn để có hiệu suất tốt hơn.
+
+**Tôi phải xử lý cấp phép trong Aspose.Slides như thế nào?**  
+Bạn có thể bắt đầu với giấy phép dùng thử miễn phí và sau đó nâng cấp lên giấy phép đầy đủ nếu cần bằng cách làm theo hướng dẫn trên trang web của họ.
+
+**Tôi có thể chuyển đổi bài thuyết trình PowerPoint sang định dạng khác ngoài PDF không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng như hình ảnh (PNG, JPEG), HTML, v.v.
+
+**Tôi phải làm gì nếu tệp PDF đã chuyển đổi của tôi trông khác so với tệp PPTX gốc?**  
+Đảm bảo rằng tùy chọn chuyển đổi của bạn được thiết lập chính xác để có chất lượng đầu ra mong muốn và kiểm tra xem có bất kỳ tính năng nào không được hỗ trợ trong tệp PPTX không.
+
+**Có thể chuyển đổi một slide cụ thể thay vì toàn bộ bài thuyết trình không?**  
+Hoàn toàn có thể chọn từng slide bằng cách sử dụng chỉ mục của chúng trong quá trình lưu.
+
+**Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Chia bài thuyết trình thành các phần nhỏ hơn hoặc tối ưu hóa việc sử dụng tài nguyên trong ứng dụng của bạn để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -146,15 +146,21 @@ Dalam tutorial ini, kami telah membahas cara memuat presentasi PPTX dan mengeksp
 - Bereksperimenlah dengan berbagai pilihan SVG untuk menyesuaikan keluaran.
 Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda dan bagikan pengalaman Anda!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Aspose.Slides untuk Java adalah pustaka hebat yang dirancang untuk mengelola presentasi, yang memungkinkan pengguna untuk membuat, memodifikasi, dan mengonversi file PowerPoint dalam aplikasi Java.
-2. **Bisakah saya memuat file PPTX dari sumber daring?**
-   - Ya, Anda dapat melakukan streaming konten berkas jika aplikasi Anda mendukungnya; pastikan penanganan sumber daya jaringan dan pengecualiannya tepat.
-3. **Bagaimana cara menangani ekspor beberapa slide ke SVG?**
-   - Ulangi lagi `pres.getSlides()` dan menelepon `writeAsSvg` untuk setiap slide dalam satu loop.
-4. **Apa masalah umum saat menggunakan Aspose.Slides?**
-   - Masalah umum meliputi jalur file yang salah, kesalahan lisensi (pastikan lisensi Anda diatur dengan benar), atau masalah kompatibilitas versi Java.
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Ya, Anda dapat mengakses dukungan komunitas dan profesional melalui [Forum Aspose](https://forum.aspose.com/c/slides/11).
+
+**Apa itu Aspose.Slides?**  
+Aspose.Slides untuk Java adalah pustaka hebat yang dirancang untuk mengelola presentasi, yang memungkinkan pengguna untuk membuat, memodifikasi, dan mengonversi file PowerPoint dalam aplikasi Java.
+
+**Bisakah saya memuat file PPTX dari sumber daring?**  
+Ya, Anda dapat melakukan streaming konten berkas jika aplikasi Anda mendukungnya; pastikan penanganan sumber daya jaringan dan pengecualiannya tepat.
+
+**Bagaimana cara menangani ekspor beberapa slide ke SVG?**  
+Ulangi lagi `pres.getSlides()` dan menelepon `writeAsSvg` untuk setiap slide dalam satu loop.
+
+**Apa masalah umum saat menggunakan Aspose.Slides?**  
+Masalah umum meliputi jalur file yang salah, kesalahan lisensi (pastikan lisensi Anda diatur dengan benar), atau masalah kompatibilitas versi Java.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, Anda dapat mengakses dukungan komunitas dan profesional melalui [Forum Aspose](https://forum.aspose.com/c/slides/11).
+
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

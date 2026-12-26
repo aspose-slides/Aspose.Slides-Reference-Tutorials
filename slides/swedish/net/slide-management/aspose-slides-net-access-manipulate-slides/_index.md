@@ -140,20 +140,20 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i ditt nästa 
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Slides för .NET?**
-   - Installera det via NuGet och följ installationsguiden ovan.
+**Hur kommer jag igång med Aspose.Slides för .NET?**  
+Installera det via NuGet och följ installationsguiden ovan.
 
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig åtkomst.
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig åtkomst.
 
-3. **Vilka filformat stöds av Aspose.Slides?**
-   - Den stöder PPT, PPTX och andra populära presentationsformat.
+**Vilka filformat stöds av Aspose.Slides?**  
+Den stöder PPT, PPTX och andra populära presentationsformat.
 
-4. **Hur kan jag hantera stora presentationer effektivt?**
-   - Använd asynkrona operationer och hantera resurser noggrant för att säkerställa att prestandan förblir optimal.
+**Hur kan jag hantera stora presentationer effektivt?**  
+Använd asynkrona operationer och hantera resurser noggrant för att säkerställa att prestandan förblir optimal.
 
-5. **Finns det stöd för funktioner för gemensam redigering?**
-   - Aspose.Slides fokuserar främst på bildmanipulation; det integreras dock väl med system som stöder samarbetsflöden.
+**Finns det stöd för funktioner för gemensam redigering?**  
+Aspose.Slides fokuserar främst på bildmanipulation; det integreras dock väl med system som stöder samarbetsflöden.
 
 ## Resurser
 

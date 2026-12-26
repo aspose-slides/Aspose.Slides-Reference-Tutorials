@@ -101,16 +101,22 @@ Adhering to these best practices ensures smooth and efficient application behavi
 By following this guide, you've learned how to generate thumbnail images from slide notes using Aspose.Slides for .NET. This functionality can significantly enhance your presentation management capabilities. Explore more features of Aspose.Slides to enrich your applications further.
 To continue enhancing your skills, delve into the [Aspose documentation](https://reference.aspose.com/slides/net/) and experiment with other functionalities offered by the library.
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   - A comprehensive library for managing PowerPoint presentations in .NET applications.
-2. **How do I install Aspose.Slides?**
-   - Use NuGet, .NET CLI, or Package Manager as detailed above.
-3. **Can I generate thumbnails from all slides at once?**
-   - Yes, iterate through `pres.Slides` and apply the same logic for each slide.
-4. **What image formats are supported for saving thumbnails?**
-   - Aspose.Slides supports various formats like JPEG, PNG, BMP, etc.
-5. **Is there a performance impact when generating thumbnails from large presentations?**
-   - Optimize your code as discussed in the Performance Considerations section to mitigate any potential slowdowns.
+
+**What is Aspose.Slides for .NET?**  
+A comprehensive library for managing PowerPoint presentations in .NET applications.
+
+**How do I install Aspose.Slides?**  
+Use NuGet, .NET CLI, or Package Manager as detailed above.
+
+**Can I generate thumbnails from all slides at once?**  
+Yes, iterate through `pres.Slides` and apply the same logic for each slide.
+
+**What image formats are supported for saving thumbnails?**  
+Aspose.Slides supports various formats like JPEG, PNG, BMP, etc.
+
+**Is there a performance impact when generating thumbnails from large presentations?**  
+Optimize your code as discussed in the Performance Considerations section to mitigate any potential slowdowns.
+
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

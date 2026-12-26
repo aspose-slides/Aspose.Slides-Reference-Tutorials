@@ -137,20 +137,20 @@ Anda telah berhasil mempelajari cara mengekspor bentuk PowerPoint ke SVG menggun
 
 ## Bagian FAQ
 
-1. **Apa itu SVG?**
-   - SVG adalah singkatan dari Scalable Vector Graphics, format ramah web yang memungkinkan gambar diskalakan tanpa kehilangan kualitas.
+**Apa itu SVG?**  
+SVG adalah singkatan dari Scalable Vector Graphics, format ramah web yang memungkinkan gambar diskalakan tanpa kehilangan kualitas.
 
-2. **Bisakah saya mengekspor beberapa bentuk sekaligus?**
-   - Meskipun tutorial ini berfokus pada pengeksporan bentuk tunggal, Anda dapat mengulangi semua bentuk dan mengulang prosesnya.
+**Bisakah saya mengekspor beberapa bentuk sekaligus?**  
+Meskipun tutorial ini berfokus pada pengeksporan bentuk tunggal, Anda dapat mengulangi semua bentuk dan mengulang prosesnya.
 
-3. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Versi uji coba tersedia untuk evaluasi, dengan opsi untuk membeli lisensi untuk fitur yang diperluas.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Versi uji coba tersedia untuk evaluasi, dengan opsi untuk membeli lisensi untuk fitur yang diperluas.
 
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk memproses slide secara batch atau memanfaatkan praktik manajemen memori yang efisien dalam kode Anda.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk memproses slide secara batch atau memanfaatkan praktik manajemen memori yang efisien dalam kode Anda.
 
-5. **Bisakah saya menggunakan Aspose.Slides di Linux?**
-   - Ya, Aspose.Slides kompatibel dengan lingkungan Python yang berjalan di Linux.
+**Bisakah saya menggunakan Aspose.Slides di Linux?**  
+Ya, Aspose.Slides kompatibel dengan lingkungan Python yang berjalan di Linux.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

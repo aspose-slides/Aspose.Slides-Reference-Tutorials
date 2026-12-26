@@ -152,16 +152,20 @@ Som nästa steg, överväg att utforska andra funktioner som Aspose.Slides erbju
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, du kan börja med en gratis provperiod och utforska bibliotekets möjligheter.
-2. **Vilka diagramtyper stöds av Aspose.Slides?**
-   - Aspose.Slides stöder olika diagramtyper, inklusive klustrade kolumndiagram, cirkeldiagram, linjediagram, stapeldiagram och mer.
-3. **Hur hanterar jag undantag under diagramvalidering?**
-   - Implementera try-except-block runt valideringsmetoden för att fånga och hantera eventuella fel på ett smidigt sätt.
-4. **Är det möjligt att anpassa diagrammets utseende ytterligare?**
-   - Absolut! Aspose.Slides möjliggör omfattande anpassning av diagramelement som färger, teckensnitt och stilar.
-5. **Kan jag exportera diagram i andra format än PPTX?**
-   - Ja, Aspose.Slides stöder flera filformat, inklusive PDF, SVG och bildfiler som PNG eller JPEG.
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, du kan börja med en gratis provperiod och utforska bibliotekets möjligheter.
+
+**Vilka diagramtyper stöds av Aspose.Slides?**  
+Aspose.Slides stöder olika diagramtyper, inklusive klustrade kolumndiagram, cirkeldiagram, linjediagram, stapeldiagram och mer.
+
+**Hur hanterar jag undantag under diagramvalidering?**  
+Implementera try-except-block runt valideringsmetoden för att fånga och hantera eventuella fel på ett smidigt sätt.
+
+**Är det möjligt att anpassa diagrammets utseende ytterligare?**  
+Absolut! Aspose.Slides möjliggör omfattande anpassning av diagramelement som färger, teckensnitt och stilar.
+
+**Kan jag exportera diagram i andra format än PPTX?**  
+Ja, Aspose.Slides stöder flera filformat, inklusive PDF, SVG och bildfiler som PNG eller JPEG.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

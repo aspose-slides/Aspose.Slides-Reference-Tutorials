@@ -100,20 +100,20 @@ Các bước tiếp theo bao gồm thử nghiệm với các hình dạng và h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides Python là gì?**
-   - Đây là thư viện dùng để thao tác các bài thuyết trình PowerPoint bằng Python, cho phép tạo, chỉnh sửa và chuyển đổi các slide.
+**Aspose.Slides Python là gì?**  
+Đây là thư viện dùng để thao tác các bài thuyết trình PowerPoint bằng Python, cho phép tạo, chỉnh sửa và chuyển đổi các slide.
 
-2. **Làm thế nào để cài đặt Aspose.Slides Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides Python?**  
+Sử dụng pip: `pip install aspose.slides`.
 
-3. **Tôi có thể sử dụng phương pháp này với các định dạng tệp khác không?**
-   - Mặc dù được thiết kế riêng cho các tệp PPTX, Aspose.Slides vẫn hỗ trợ nhiều định dạng khác nhau; hãy tham khảo tài liệu để biết thông tin chi tiết.
+**Tôi có thể sử dụng phương pháp này với các định dạng tệp khác không?**  
+Mặc dù được thiết kế riêng cho các tệp PPTX, Aspose.Slides vẫn hỗ trợ nhiều định dạng khác nhau; hãy tham khảo tài liệu để biết thông tin chi tiết.
 
-4. **Những vấn đề thường gặp khi tạo hình thu nhỏ là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và lỗi quyền.
+**Những vấn đề thường gặp khi tạo hình thu nhỏ là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và lỗi quyền.
 
-5. **Tôi có thể tìm thêm hướng dẫn về Aspose.Slides Python ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm hướng dẫn về Aspose.Slides Python ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

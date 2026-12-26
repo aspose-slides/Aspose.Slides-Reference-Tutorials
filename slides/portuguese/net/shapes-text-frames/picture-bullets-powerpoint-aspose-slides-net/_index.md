@@ -151,16 +151,21 @@ Você aprendeu a aprimorar apresentações do PowerPoint usando o Aspose.Slides 
 **Próximos passos**: Tente integrar essas técnicas em um projeto do mundo real ou explore personalizações adicionais, como animações e transições de slides.
 
 ## Seção de perguntas frequentes
-1. **Como altero o tamanho da imagem com marcadores?**
-   - Ajuste o `paragraph.ParagraphFormat.Bullet.Height` propriedade.
-2. **Posso adicionar várias imagens para marcadores em uma apresentação?**
-   - Sim, carregue imagens diferentes e atribua-as aos parágrafos conforme necessário.
-3. **Quais formatos de arquivo o Aspose.Slides suporta?**
-   - Além de PPTX e PPT, ele suporta PDFs, SVGs e muito mais.
-4. **Há limites para tamanhos de imagem para marcadores?**
-   - Não há limite específico, mas imagens maiores podem afetar o desempenho.
-5. **Posso automatizar a criação de slides com o Aspose.Slides?**
-   - Com certeza! Você pode criar apresentações inteiras programaticamente.
+
+**Como altero o tamanho da imagem com marcadores?**  
+Ajuste o `paragraph.ParagraphFormat.Bullet.Height` propriedade.
+
+**Posso adicionar várias imagens para marcadores em uma apresentação?**  
+Sim, carregue imagens diferentes e atribua-as aos parágrafos conforme necessário.
+
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Além de PPTX e PPT, ele suporta PDFs, SVGs e muito mais.
+
+**Há limites para tamanhos de imagem para marcadores?**  
+Não há limite específico, mas imagens maiores podem afetar o desempenho.
+
+**Posso automatizar a criação de slides com o Aspose.Slides?**  
+Com certeza! Você pode criar apresentações inteiras programaticamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

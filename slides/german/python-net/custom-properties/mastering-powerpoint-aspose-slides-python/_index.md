@@ -100,16 +100,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie benutzerdefinierte Dokumenteigensc
 - Experimentieren Sie, indem Sie verschiedene Arten von benutzerdefinierten Eigenschaften hinzufügen, um sie an die Anforderungen Ihres Projekts anzupassen.
 Wir empfehlen Ihnen, diese Lösungen in Ihrem nächsten Projekt zu implementieren. Bei weiteren Fragen wenden Sie sich bitte an die [FAQ-Bereich](#faq-section).
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um die Bibliothek einfach einzurichten.
-2. **Können benutzerdefinierte Eigenschaften jeden beliebigen Datentyp haben?**
-   - Ja, PowerPoint unterstützt eine Reihe von Typen, darunter Zeichenfolgen, Ganzzahlen und Datumsangaben.
-3. **Was passiert, wenn ich versuche, eine nicht vorhandene Eigenschaft zu entfernen?**
-   - Die Methode löst einen Fehler aus. Stellen Sie sicher, dass die Eigenschaft vorhanden ist, bevor Sie versuchen, sie zu entfernen.
-4. **Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Eigenschaften, die hinzugefügt werden können?**
-   - Obwohl Aspose.Slides keine strengen Beschränkungen vorgibt, können je nach Speicher Ihres Systems praktische Einschränkungen auftreten.
-5. **Wie aktualisiere ich meine vorhandene Bibliothek auf eine neuere Version?**
-   - Verwenden `pip install --upgrade aspose.slides` um auf die neueste Version zu aktualisieren.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um die Bibliothek einfach einzurichten.
+
+**Können benutzerdefinierte Eigenschaften jeden beliebigen Datentyp haben?**  
+Ja, PowerPoint unterstützt eine Reihe von Typen, darunter Zeichenfolgen, Ganzzahlen und Datumsangaben.
+
+**Was passiert, wenn ich versuche, eine nicht vorhandene Eigenschaft zu entfernen?**  
+Die Methode löst einen Fehler aus. Stellen Sie sicher, dass die Eigenschaft vorhanden ist, bevor Sie versuchen, sie zu entfernen.
+
+**Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Eigenschaften, die hinzugefügt werden können?**  
+Obwohl Aspose.Slides keine strengen Beschränkungen vorgibt, können je nach Speicher Ihres Systems praktische Einschränkungen auftreten.
+
+**Wie aktualisiere ich meine vorhandene Bibliothek auf eine neuere Version?**  
+Verwenden `pip install --upgrade aspose.slides` um auf die neueste Version zu aktualisieren.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides für Python herunter](https://releases.aspose.com/slides/python-net/)

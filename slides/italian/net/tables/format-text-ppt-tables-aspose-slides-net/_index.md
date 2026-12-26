@@ -131,16 +131,21 @@ In questo tutorial, abbiamo spiegato come formattare il testo nelle colonne di u
 Per esplorare ulteriormente le potenzialità di Aspose.Slides, valuta l'opportunità di approfondire funzionalità più avanzate come gli effetti di animazione o la manipolazione di grafici. Inizia a implementare queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per .NET?**
-   - Utilizza NuGet Package Manager o la CLI per aggiungerlo al tuo progetto.
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, con limitazioni. Ottieni una licenza temporanea per usufruire di tutte le funzionalità durante lo sviluppo.
-3. **Quali sono alcuni problemi comuni nella formattazione del testo nelle tabelle?**
-   - Assicurarsi che la tabella esista e sia correttamente indicizzata; controllare i valori dei parametri per eventuali errori di sintassi.
-4. **Sono supportate le presentazioni multilingua?**
-   - Assolutamente sì. Aspose.Slides supporta diverse lingue, inclusi i formati di testo verticali.
-5. **Come posso salvare le modifiche apportate a un file di presentazione?**
-   - Utilizzo `SaveFormat.Pptx` con il `Save()` metodo sul tuo `Presentation` oggetto.
+
+**Come faccio a installare Aspose.Slides per .NET?**  
+Utilizza NuGet Package Manager o la CLI per aggiungerlo al tuo progetto.
+
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, con limitazioni. Ottieni una licenza temporanea per usufruire di tutte le funzionalità durante lo sviluppo.
+
+**Quali sono alcuni problemi comuni nella formattazione del testo nelle tabelle?**  
+Assicurarsi che la tabella esista e sia correttamente indicizzata; controllare i valori dei parametri per eventuali errori di sintassi.
+
+**Sono supportate le presentazioni multilingua?**  
+Assolutamente sì. Aspose.Slides supporta diverse lingue, inclusi i formati di testo verticali.
+
+**Come posso salvare le modifiche apportate a un file di presentazione?**  
+Utilizzo `SaveFormat.Pptx` con il `Save()` metodo sul tuo `Presentation` oggetto.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/net/)

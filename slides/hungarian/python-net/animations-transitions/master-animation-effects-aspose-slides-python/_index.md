@@ -130,16 +130,21 @@ Fedezzen fel fejlettebb funkciókat, például egyéni animációkat, vagy integ
 **Cselekvésre ösztönzés:** Kezdje el alkalmazni ezeket a technikákat még ma, és emelje prezentációs képességeit!
 
 ## GYIK szekció
-1. **Mi az `EffectType` az Aspose.Slides-ban?**
-   - Ez egy felsorolás, amely meghatározza a prezentációkra alkalmazható különböző animációs effektusokat.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzió érhető el. Hosszabb teszteléshez vagy éles használathoz vásároljon ideiglenes vagy teljes licencet.
-3. **A Python az egyetlen nyelv, amit az Aspose.Slides támogat?**
-   - Nem, több nyelvet támogat, beleértve a .NET-et és a Javát is.
-4. **Hogyan integrálhatok animációkat a meglévő prezentációkba?**
-   - Töltsd be a prezentációdat az Aspose.Slides API-jával, és alkalmazz animációkat adott diákra vagy elemekre.
-5. **Milyen gyakori problémák merülnek fel az Aspose.Slides Pythonban történő használatának megkezdésekor?**
-   - Gyakori problémák közé tartoznak a telepítési hibák, a helytelen importálás és a licencaktiválási problémák.
+
+**Mi az `EffectType` az Aspose.Slides-ban?**  
+Ez egy felsorolás, amely meghatározza a prezentációkra alkalmazható különböző animációs effektusokat.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzió érhető el. Hosszabb teszteléshez vagy éles használathoz vásároljon ideiglenes vagy teljes licencet.
+
+**A Python az egyetlen nyelv, amit az Aspose.Slides támogat?**  
+Nem, több nyelvet támogat, beleértve a .NET-et és a Javát is.
+
+**Hogyan integrálhatok animációkat a meglévő prezentációkba?**  
+Töltsd be a prezentációdat az Aspose.Slides API-jával, és alkalmazz animációkat adott diákra vagy elemekre.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides Pythonban történő használatának megkezdésekor?**  
+Gyakori problémák közé tartoznak a telepítési hibák, a helytelen importálás és a licencaktiválási problémák.
 
 ## Erőforrás
 - [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/)

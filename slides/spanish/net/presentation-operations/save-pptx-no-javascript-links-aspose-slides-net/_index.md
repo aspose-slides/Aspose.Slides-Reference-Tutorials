@@ -117,20 +117,20 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Slides para .NET para guardar p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si la ruta especificada no existe?**
-   - Asegúrese de que los directorios de origen y salida estén configurados correctamente antes de ejecutar el código.
+**¿Qué pasa si la ruta especificada no existe?**  
+Asegúrese de que los directorios de origen y salida estén configurados correctamente antes de ejecutar el código.
 
-2. **¿Puedo utilizar esta función con archivos de PowerPoint grandes?**
-   - Sí, pero considere cargar solo las diapositivas necesarias para optimizar el rendimiento.
+**¿Puedo utilizar esta función con archivos de PowerPoint grandes?**  
+Sí, pero considere cargar solo las diapositivas necesarias para optimizar el rendimiento.
 
-3. **¿Cómo manejo las excepciones al guardar?**
-   - Implemente bloques try-catch alrededor de la operación de guardar para gestionar errores potenciales de manera efectiva.
+**¿Cómo manejo las excepciones al guardar?**  
+Implemente bloques try-catch alrededor de la operación de guardar para gestionar errores potenciales de manera efectiva.
 
-4. **¿Hay alguna forma de registrar los enlaces omitidos?**
-   - Actualmente, Aspose.Slides no proporciona registro de enlaces omitidos, pero puede implementar un registro personalizado antes de procesar cada enlace.
+**¿Hay alguna forma de registrar los enlaces omitidos?**  
+Actualmente, Aspose.Slides no proporciona registro de enlaces omitidos, pero puede implementar un registro personalizado antes de procesar cada enlace.
 
-5. **¿Puede esta función integrarse con otros sistemas?**
-   - ¡Por supuesto! Considere integrarlo con sistemas de gestión documental o automatizar el proceso en aplicaciones más grandes.
+**¿Puede esta función integrarse con otros sistemas?**  
+¡Por supuesto! Considere integrarlo con sistemas de gestión documental o automatizar el proceso en aplicaciones más grandes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

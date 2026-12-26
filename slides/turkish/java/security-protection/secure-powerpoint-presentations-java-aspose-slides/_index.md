@@ -199,16 +199,20 @@ Denemeye hazır mısınız? Sunumlarınızı bugün güvenceye alın!
 
 ## SSS Bölümü
 
-1. **Şifreleme şifresini daha sonra nasıl değiştirebilirim?**
-   - Sunumu yükleyin ve arayın `encrypt()` yeni bir şifre ile tekrar kaydedin.
-2. **Dizin yolum boşluklar içeriyorsa ne olur?**
-   - Java dizelerinde boşlukları doğru şekilde işlemek için yolların etrafında çift tırnak işareti kullanın.
-3. **Bu kodu mevcut Java uygulamalarına entegre edebilir miyim?**
-   - Evet, Aspose.Slides'ı kurduğunuzdan ve gerektiğinde bu özellikleri eklediğinizden emin olun.
-4. **Farklı şifrelerle birden fazla sunumu nasıl yönetebilirim?**
-   - Sunumları ilgili parolalarına eşleyen bir yapılandırma dosyası veya veritabanı eşlemesi uygulayın.
-5. **Ticari kullanım için lisans şartları nelerdir?**
-   - Deneme sınırlamalarının ötesinde ticari kullanım için satın alınmış bir lisans gereklidir.
+**Şifreleme şifresini daha sonra nasıl değiştirebilirim?**  
+Sunumu yükleyin ve arayın `encrypt()` yeni bir şifre ile tekrar kaydedin.
+
+**Dizin yolum boşluklar içeriyorsa ne olur?**  
+Java dizelerinde boşlukları doğru şekilde işlemek için yolların etrafında çift tırnak işareti kullanın.
+
+**Bu kodu mevcut Java uygulamalarına entegre edebilir miyim?**  
+Evet, Aspose.Slides'ı kurduğunuzdan ve gerektiğinde bu özellikleri eklediğinizden emin olun.
+
+**Farklı şifrelerle birden fazla sunumu nasıl yönetebilirim?**  
+Sunumları ilgili parolalarına eşleyen bir yapılandırma dosyası veya veritabanı eşlemesi uygulayın.
+
+**Ticari kullanım için lisans şartları nelerdir?**  
+Deneme sınırlamalarının ötesinde ticari kullanım için satın alınmış bir lisans gereklidir.
 
 ## Kaynaklar
 

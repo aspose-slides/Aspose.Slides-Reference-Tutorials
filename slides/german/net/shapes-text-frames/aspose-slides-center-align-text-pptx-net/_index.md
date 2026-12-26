@@ -156,20 +156,20 @@ Bereit, Ihre Präsentation zu verbessern? Versuchen Sie, diese Techniken in Ihre
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche wie oben beschrieben.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche wie oben beschrieben.
 
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder Volllizenz für uneingeschränkten Zugriff.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder Volllizenz für uneingeschränkten Zugriff.
 
-3. **Welche Optionen zur Textausrichtung gibt es in Aspose.Slides?**
-   - Neben der zentrierten Ausrichtung können Sie Text auch linksbündig, rechtsbündig oder im Blocksatz ausrichten. `TextAlignment`.
+**Welche Optionen zur Textausrichtung gibt es in Aspose.Slides?**  
+Neben der zentrierten Ausrichtung können Sie Text auch linksbündig, rechtsbündig oder im Blocksatz ausrichten. `TextAlignment`.
 
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Verarbeiten Sie Folien schrittweise und entsorgen Sie Objekte umgehend, um die Speichernutzung effektiv zu verwalten.
+**Wie bewältige ich große Präsentationen effizient?**  
+Verarbeiten Sie Folien schrittweise und entsorgen Sie Objekte umgehend, um die Speichernutzung effektiv zu verwalten.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Unterstützung.
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Unterstützung.
 
 ## Ressourcen
 

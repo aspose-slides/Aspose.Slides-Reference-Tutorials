@@ -134,16 +134,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Diagramme in PowerPoint mit Aspos
 **Nächste Schritte**: Versuchen Sie, diese Änderungen auf verschiedene Diagrammtypen anzuwenden, und erkunden Sie die umfangreichen Anpassungsoptionen, die mit Aspose.Slides verfügbar sind.
 
 ## FAQ-Bereich
-1. **Wie handhabe ich die Lizenzierung für die Langzeitnutzung?**
-   - Beantragen Sie eine temporäre Lizenz oder erwerben Sie ein Abonnement über [Asposes Website](https://purchase.aspose.com/buy).
-2. **Kann ich mehrere Diagramme in einer Präsentation ändern?**
-   - Ja, durchlaufen Sie Folien und Formen, um auf alle Diagramme zuzugreifen.
-3. **Was passiert, wenn meine Diagrammdaten die verfügbaren Zeilen im Arbeitsblatt überschreiten?**
-   - Stellen Sie sicher, dass Ihre Arbeitsmappe groß genug ist, oder erhöhen Sie ihre Größe dynamisch, bevor Sie Werte aktualisieren.
-4. **Wie kann ich Probleme mit Aspose.Slides-Installationen beheben?**
-   - Überprüfen [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) für allgemeine Lösungen und Tipps.
-5. **Gibt es eine Möglichkeit, Diagrammänderungen in Stapelpräsentationen zu automatisieren?**
-   - Ja, verwenden Sie Skripte, um Präsentationsdateien zu durchlaufen und dabei dieselben Änderungen anzuwenden.
+
+**Wie handhabe ich die Lizenzierung für die Langzeitnutzung?**  
+Beantragen Sie eine temporäre Lizenz oder erwerben Sie ein Abonnement über [Asposes Website](https://purchase.aspose.com/buy).
+
+**Kann ich mehrere Diagramme in einer Präsentation ändern?**  
+Ja, durchlaufen Sie Folien und Formen, um auf alle Diagramme zuzugreifen.
+
+**Was passiert, wenn meine Diagrammdaten die verfügbaren Zeilen im Arbeitsblatt überschreiten?**  
+Stellen Sie sicher, dass Ihre Arbeitsmappe groß genug ist, oder erhöhen Sie ihre Größe dynamisch, bevor Sie Werte aktualisieren.
+
+**Wie kann ich Probleme mit Aspose.Slides-Installationen beheben?**  
+Überprüfen [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) für allgemeine Lösungen und Tipps.
+
+**Gibt es eine Möglichkeit, Diagrammänderungen in Stapelpräsentationen zu automatisieren?**  
+Ja, verwenden Sie Skripte, um Präsentationsdateien zu durchlaufen und dabei dieselben Änderungen anzuwenden.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).

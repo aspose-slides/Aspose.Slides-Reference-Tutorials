@@ -185,20 +185,21 @@ Avec Aspose.Slides pour Python, personnaliser les légendes et les axes des grap
 Pour une exploration plus approfondie, explorez les fonctionnalités plus avancées d'Aspose.Slides ou expérimentez d'autres types de graphiques pour développer vos compétences en matière de présentation.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sur plusieurs systèmes d’exploitation ?**
-   - Oui ! Compatible avec Windows, macOS et Linux.
-   
-2. **Que faire si la taille de la police ne change pas comme prévu ?**
-   - Assurez-vous que vous modifiez le bon objet de légende et que votre présentation est enregistrée.
 
-3. **Comment puis-je automatiser les mises à jour de graphiques à partir d’une source de données ?**
-   - Envisagez d’intégrer Aspose.Slides avec des bibliothèques Python comme pandas pour la manipulation des données.
+**Puis-je utiliser Aspose.Slides sur plusieurs systèmes d’exploitation ?**  
+Oui ! Compatible avec Windows, macOS et Linux.
 
-4. **Existe-t-il un support pour d’autres types de graphiques en plus des colonnes groupées ?**
-   - Absolument ! Explorez différentes `ChartType` options dans la documentation Aspose.
+**Que faire si la taille de la police ne change pas comme prévu ?**  
+Assurez-vous que vous modifiez le bon objet de légende et que votre présentation est enregistrée.
 
-5. **Que dois-je faire si mon permis ne s'applique pas correctement ?**
-   - Vérifiez que votre fichier de licence est correctement référencé dans votre script et vérifiez les messages d'erreur pour obtenir des indices.
+**Comment puis-je automatiser les mises à jour de graphiques à partir d’une source de données ?**  
+Envisagez d’intégrer Aspose.Slides avec des bibliothèques Python comme pandas pour la manipulation des données.
+
+**Existe-t-il un support pour d’autres types de graphiques en plus des colonnes groupées ?**  
+Absolument ! Explorez différentes `ChartType` options dans la documentation Aspose.
+
+**Que dois-je faire si mon permis ne s'applique pas correctement ?**  
+Vérifiez que votre fichier de licence est correctement référencé dans votre script et vérifiez les messages d'erreur pour obtenir des indices.
 
 ## Ressources
 - **Documentation**: [Référence Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

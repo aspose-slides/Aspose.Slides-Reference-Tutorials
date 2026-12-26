@@ -115,20 +115,20 @@ Sikeresen megtanultad, hogyan készíthetsz szervezeti diagramot az Aspose.Slide
 
 ## GYIK szekció
 
-1. **Hogyan szabhatom testre a szervezeti ábrámat?**
-   - Módosítsa az elrendezést és adjon hozzá csomópontokat a SmartArt objektum adott tulajdonságainak elérésével.
+**Hogyan szabhatom testre a szervezeti ábrámat?**  
+Módosítsa az elrendezést és adjon hozzá csomópontokat a SmartArt objektum adott tulajdonságainak elérésével.
 
-2. **Képes az Aspose.Slides nagyméretű prezentációkat kezelni?**
-   - Igen, de a memória hatékony kezelése az optimális teljesítmény érdekében.
+**Képes az Aspose.Slides nagyméretű prezentációkat kezelni?**  
+Igen, de a memória hatékony kezelése az optimális teljesítmény érdekében.
 
-3. **Van támogatás a PPTX-től eltérő formátumokba történő exportáláshoz?**
-   - Bár ez az oktatóanyag a PPTX-re összpontosít, az Aspose.Slides több exportálási formátumot is támogat.
+**Van támogatás a PPTX-től eltérő formátumokba történő exportáláshoz?**  
+Bár ez az oktatóanyag a PPTX-re összpontosít, az Aspose.Slides több exportálási formátumot is támogat.
 
-4. **Mi van, ha licencelési problémákba ütközöm a próbaverzió során?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és hivatkozva a kódban.
+**Mi van, ha licencelési problémákba ütközöm a próbaverzió során?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és hivatkozva a kódban.
 
-5. **Hogyan integrálhatom ezt a funkciót más rendszerekkel?**
-   - Fontolja meg API-k használatát, vagy az adatok más szoftvereszközökkel kompatibilis formátumokba exportálását.
+**Hogyan integrálhatom ezt a funkciót más rendszerekkel?**  
+Fontolja meg API-k használatát, vagy az adatok más szoftvereszközökkel kompatibilis formátumokba exportálását.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

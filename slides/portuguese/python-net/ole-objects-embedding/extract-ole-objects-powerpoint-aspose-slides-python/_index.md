@@ -120,16 +120,20 @@ Os próximos passos podem incluir explorar outros recursos do Aspose.Slides ou i
 
 ## Seção de perguntas frequentes
 
-1. **O que é um objeto OLE?**
-   - Um objeto OLE (Object Linking and Embedding) permite incorporar conteúdo de outros aplicativos em slides do PowerPoint.
-2. **Posso extrair vários objetos OLE de uma só vez?**
-   - Sim, itere sobre as formas no slide para acessar e extrair dados de cada quadro do objeto OLE.
-3. **Que tipos de arquivos podem ser extraídos?**
-   - Qualquer arquivo incorporado como um objeto OLE, como planilhas do Excel ou PDFs.
-4. **Como solucionar falhas de extração?**
-   - Verifique se o formato é realmente um OleObjectFrame e certifique-se de que os caminhos dos arquivos estejam corretos.
-5. **O Aspose.Slides é gratuito?**
-   - Há um teste gratuito disponível, mas você precisará de uma licença para uso contínuo ou comercial.
+**O que é um objeto OLE?**  
+Um objeto OLE (Object Linking and Embedding) permite incorporar conteúdo de outros aplicativos em slides do PowerPoint.
+
+**Posso extrair vários objetos OLE de uma só vez?**  
+Sim, itere sobre as formas no slide para acessar e extrair dados de cada quadro do objeto OLE.
+
+**Que tipos de arquivos podem ser extraídos?**  
+Qualquer arquivo incorporado como um objeto OLE, como planilhas do Excel ou PDFs.
+
+**Como solucionar falhas de extração?**  
+Verifique se o formato é realmente um OleObjectFrame e certifique-se de que os caminhos dos arquivos estejam corretos.
+
+**O Aspose.Slides é gratuito?**  
+Há um teste gratuito disponível, mas você precisará de uma licença para uso contínuo ou comercial.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

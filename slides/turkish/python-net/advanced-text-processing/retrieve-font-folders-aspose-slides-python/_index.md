@@ -117,17 +117,20 @@ Bu eğitimde, Python için Aspose.Slides kullanarak font klasörlerinin nasıl a
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Python da dahil olmak üzere çeşitli programlama ortamlarında PowerPoint dosyalarını yönetmek için güçlü bir kütüphane.
-   
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Kütüphaneyi indirmek ve kurmak için.
-3. **Sadece özel yazı tipi klasörlerini mi alabilirim?**
-   - Evet, harici yazı tiplerine özel API çağrıları kullanarak.
-4. **Tam işlevsellik için lisansa ihtiyacım var mı?**
-   - Ücretsiz deneme veya geçici lisans sınırlı erişim sağlar; tüm özellikler için satın alma gereklidir.
-5. **Bir yazı tipi düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Dizin yollarınızı kontrol edin ve tüm bağımlılıkların düzgün şekilde yapılandırıldığından emin olun.
+**Aspose.Slides nedir?**  
+Python da dahil olmak üzere çeşitli programlama ortamlarında PowerPoint dosyalarını yönetmek için güçlü bir kütüphane.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Kütüphaneyi indirmek ve kurmak için.
+
+**Sadece özel yazı tipi klasörlerini mi alabilirim?**  
+Evet, harici yazı tiplerine özel API çağrıları kullanarak.
+
+**Tam işlevsellik için lisansa ihtiyacım var mı?**  
+Ücretsiz deneme veya geçici lisans sınırlı erişim sağlar; tüm özellikler için satın alma gereklidir.
+
+**Bir yazı tipi düzgün yüklenmiyorsa ne yapmalıyım?**  
+Dizin yollarınızı kontrol edin ve tüm bağımlılıkların düzgün şekilde yapılandırıldığından emin olun.
 
 ## Kaynaklar
 

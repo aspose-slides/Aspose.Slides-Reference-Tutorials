@@ -111,16 +111,22 @@ In deze tutorial heb je geleerd hoe je ingesloten video's uit PowerPoint-present
 - Ontdek de extra functies van Aspose.Slides.
 **Oproep tot actie**: Start vandaag nog met de implementatie van deze oplossing om uw videobeheerprocessen te stroomlijnen!
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende videoformaten?**
-   - Geëxtraheerde video's gebruiken hun originele formaat op basis van `ContentType`.
-2. **Kan ik ook audio uit PowerPoint halen?**
-   - Ja, vergelijkbare methoden kunnen worden gebruikt voor het extraheren van ingesloten audiobestanden.
-3. **Wat als mijn presentatie met een wachtwoord is beveiligd?**
-   - Gebruik eerst de ontsleutelingsfuncties van Aspose.Slides om de presentatie te openen.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Verwerk dia's in batches en gebruik waar mogelijk asynchrone bewerkingen.
-5. **Is er een limiet aan de videogrootte die kan worden geëxtraheerd?**
-   - Er zijn geen specifieke limieten, maar zorg ervoor dat u over voldoende geheugenbronnen beschikt.
+
+**Hoe ga ik om met verschillende videoformaten?**  
+Geëxtraheerde video's gebruiken hun originele formaat op basis van `ContentType`.
+
+**Kan ik ook audio uit PowerPoint halen?**  
+Ja, vergelijkbare methoden kunnen worden gebruikt voor het extraheren van ingesloten audiobestanden.
+
+**Wat als mijn presentatie met een wachtwoord is beveiligd?**  
+Gebruik eerst de ontsleutelingsfuncties van Aspose.Slides om de presentatie te openen.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Verwerk dia's in batches en gebruik waar mogelijk asynchrone bewerkingen.
+
+**Is er een limiet aan de videogrootte die kan worden geëxtraheerd?**  
+Er zijn geen specifieke limieten, maar zorg ervoor dat u over voldoende geheugenbronnen beschikt.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

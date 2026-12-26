@@ -131,20 +131,20 @@ Explora más funciones de Aspose.Slides o integra esta funcionalidad en tus proy
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es SVG y por qué usarlo con presentaciones?**
-   - SVG significa Gráficos vectoriales escalables, ideal para gráficos web de alta calidad debido a su escalabilidad sin pérdida de calidad.
+**¿Qué es SVG y por qué usarlo con presentaciones?**  
+SVG significa Gráficos vectoriales escalables, ideal para gráficos web de alta calidad debido a su escalabilidad sin pérdida de calidad.
 
-2. **¿Cómo puedo gestionar la representación de varias diapositivas a la vez?**
-   - Utilice bucles para iterar sobre cada diapositiva de su presentación, aplicando el mismo `SVGOptions`.
+**¿Cómo puedo gestionar la representación de varias diapositivas a la vez?**  
+Utilice bucles para iterar sobre cada diapositiva de su presentación, aplicando el mismo `SVGOptions`.
 
-3. **¿Puedo modificar otras propiedades de forma durante la conversión de SVG?**
-   - Aspose.Slides ofrece amplias opciones para personalizar formas más allá del tamaño del marco y la rotación.
+**¿Puedo modificar otras propiedades de forma durante la conversión de SVG?**  
+Aspose.Slides ofrece amplias opciones para personalizar formas más allá del tamaño del marco y la rotación.
 
-4. **¿Cuáles son los problemas comunes al renderizar SVG con Aspose.Slides?**
-   - Los problemas comunes incluyen rutas de archivo incorrectas o tipos de formas no compatibles. Asegúrese de que su código los gestione correctamente.
+**¿Cuáles son los problemas comunes al renderizar SVG con Aspose.Slides?**  
+Los problemas comunes incluyen rutas de archivo incorrectas o tipos de formas no compatibles. Asegúrese de que su código los gestione correctamente.
 
-5. **¿Cómo puedo optimizar el rendimiento al trabajar con presentaciones grandes?**
-   - Optimice procesando diapositivas en lotes y garantizando una gestión eficiente de la memoria mediante la eliminación adecuada de los objetos.
+**¿Cómo puedo optimizar el rendimiento al trabajar con presentaciones grandes?**  
+Optimice procesando diapositivas en lotes y garantizando una gestión eficiente de la memoria mediante la eliminación adecuada de los objetos.
 
 ## Recursos
 

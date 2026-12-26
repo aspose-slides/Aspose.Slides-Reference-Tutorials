@@ -149,20 +149,21 @@ In diesem Tutorial haben wir die Textausrichtung in PowerPoint-Tabellenzellen mi
 Sind Sie bereit, dies in Ihren Projekten umzusetzen? Tauchen Sie ein in die folgenden Ressourcen und experimentieren Sie noch heute mit der Textausrichtung!
 
 ## FAQ-Bereich
-1. **Wie zentriere ich Text horizontal und vertikal?**
-   Verwenden `TextAnchorType.Center` zur horizontalen Zentrierung und `TextVerticalType.Vertical270` zur vertikalen Positionierung.
 
-2. **Kann Aspose.Slides vorhandene Präsentationen manipulieren?**
-   Ja, Sie können eine vorhandene Präsentation laden und nach Bedarf ändern.
+**Wie zentriere ich Text horizontal und vertikal?**  
+Verwenden `TextAnchorType.Center` zur horizontalen Zentrierung und `TextVerticalType.Vertical270` zur vertikalen Positionierung.
 
-3. **Was sind die Hauptvorteile der Verwendung von Aspose.Slides gegenüber der nativen PowerPoint-Bearbeitung?**
-   Aspose.Slides bietet programmgesteuerte Steuerung, die die Automatisierung sich wiederholender Aufgaben und die Integration in andere Systeme erleichtert.
+**Kann Aspose.Slides vorhandene Präsentationen manipulieren?**  
+Ja, Sie können eine vorhandene Präsentation laden und nach Bedarf ändern.
 
-4. **Gibt es einen Leistungsunterschied zwischen den Textausrichtungsmethoden in Aspose.Slides?**
-   Die Textausrichtung wird innerhalb der Bibliothek optimiert. Um die Effizienz sicherzustellen, testen Sie sie jedoch immer für Ihre spezifischen Anwendungsfälle.
+**Was sind die Hauptvorteile der Verwendung von Aspose.Slides gegenüber der nativen PowerPoint-Bearbeitung?**  
+Aspose.Slides bietet programmgesteuerte Steuerung, die die Automatisierung sich wiederholender Aufgaben und die Integration in andere Systeme erleichtert.
 
-5. **Kann ich Text mit Aspose.Slides in jeden beliebigen Winkel drehen?**
-   Ja, `TextVerticalType` unterstützt verschiedene Drehwinkel, einschließlich Vertical270 für die vertikale Ausrichtung.
+**Gibt es einen Leistungsunterschied zwischen den Textausrichtungsmethoden in Aspose.Slides?**  
+Die Textausrichtung wird innerhalb der Bibliothek optimiert. Um die Effizienz sicherzustellen, testen Sie sie jedoch immer für Ihre spezifischen Anwendungsfälle.
+
+**Kann ich Text mit Aspose.Slides in jeden beliebigen Winkel drehen?**  
+Ja, `TextVerticalType` unterstützt verschiedene Drehwinkel, einschließlich Vertical270 für die vertikale Ausrichtung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

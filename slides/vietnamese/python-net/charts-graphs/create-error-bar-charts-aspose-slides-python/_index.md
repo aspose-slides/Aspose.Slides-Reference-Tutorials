@@ -184,20 +184,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip để cài đặt nó thông qua `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip để cài đặt nó thông qua `pip install aspose.slides`.
 
-2. **Tôi có thể sử dụng thanh lỗi với các loại biểu đồ khác ngoài biểu đồ bong bóng không?**
-   - Có, bạn có thể áp dụng thanh lỗi cho nhiều loại biểu đồ khác nhau được Aspose.Slides hỗ trợ.
+**Tôi có thể sử dụng thanh lỗi với các loại biểu đồ khác ngoài biểu đồ bong bóng không?**  
+Có, bạn có thể áp dụng thanh lỗi cho nhiều loại biểu đồ khác nhau được Aspose.Slides hỗ trợ.
 
-3. **Sự khác biệt giữa thanh lỗi cố định và thanh lỗi phần trăm là gì?**
-   - Các giá trị cố định cung cấp biên độ sai số không đổi, trong khi tỷ lệ phần trăm thay đổi theo điểm dữ liệu.
+**Sự khác biệt giữa thanh lỗi cố định và thanh lỗi phần trăm là gì?**  
+Các giá trị cố định cung cấp biên độ sai số không đổi, trong khi tỷ lệ phần trăm thay đổi theo điểm dữ liệu.
 
-4. **Có giới hạn về số thanh lỗi tôi có thể thêm vào cho mỗi chuỗi không?**
-   - Nhìn chung, bạn có thể cấu hình cả thanh lỗi trục X và trục Y cho mỗi chuỗi.
+**Có giới hạn về số thanh lỗi tôi có thể thêm vào cho mỗi chuỗi không?**  
+Nhìn chung, bạn có thể cấu hình cả thanh lỗi trục X và trục Y cho mỗi chuỗi.
 
-5. **Tôi phải xử lý lỗi như thế nào trong quá trình lưu bài thuyết trình?**
-   - Đảm bảo thư mục đầu ra tồn tại và kiểm tra quyền của tệp để tránh các sự cố lưu thường gặp.
+**Tôi phải xử lý lỗi như thế nào trong quá trình lưu bài thuyết trình?**  
+Đảm bảo thư mục đầu ra tồn tại và kiểm tra quyền của tệp để tránh các sự cố lưu thường gặp.
 
 ## Tài nguyên
 

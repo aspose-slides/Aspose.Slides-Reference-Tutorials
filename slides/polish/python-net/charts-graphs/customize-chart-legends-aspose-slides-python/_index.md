@@ -115,16 +115,21 @@ tym samouczku dowiedziałeś się, jak dostosować legendy wykresów w prezentac
 Następne kroki obejmują eksplorację innych funkcji Aspose.Slides lub głębsze zagłębienie się w możliwości wizualizacji danych Pythona. Spróbuj wdrożyć te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Jest to biblioteka umożliwiająca programową manipulację prezentacjami PowerPoint za pomocą języka Python.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip: `pip install aspose.slides`.
-3. **Czy mogę używać tego na wielu typach wykresów?**
-   - Tak, techniki dostosowywania mają zastosowanie do różnych typów wykresów dostępnych w Aspose.Slides.
-4. **Co zrobić, jeśli moja legenda nie wyświetla się prawidłowo?**
-   - Sprawdź dokładnie obliczenia ułamków i upewnij się, że żaden parametr nie przekracza wymiarów wykresu.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Jest to biblioteka umożliwiająca programową manipulację prezentacjami PowerPoint za pomocą języka Python.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę używać tego na wielu typach wykresów?**  
+Tak, techniki dostosowywania mają zastosowanie do różnych typów wykresów dostępnych w Aspose.Slides.
+
+**Co zrobić, jeśli moja legenda nie wyświetla się prawidłowo?**  
+Sprawdź dokładnie obliczenia ułamków i upewnij się, że żaden parametr nie przekracza wymiarów wykresu.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Odniesienie do języka Python](https://reference.aspose.com/slides/python-net/)

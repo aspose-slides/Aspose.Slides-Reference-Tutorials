@@ -143,16 +143,20 @@ Következő lépésként érdemes lehet különböző betűtípus-kombinációkk
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides Java használatához?**
-   - JDK16-os vagy újabb verzióra és egy kompatibilis IDE-re van szükséged, mint például az IntelliJ IDEA vagy az Eclipse.
-2. **Használhatok olyan egyéni betűtípusokat, amelyek nincsenek telepítve a gépemen?**
-   - Igen, betöltheted őket a memóriából, vagy megadhatod a könyvtárakat, ahogy az ebben az útmutatóban látható.
-3. **Mi van, ha a betűtípusfájlok nem találhatók betöltés közben?**
-   - Győződjön meg a fájlelérési utak helyességéről, és ellenőrizze az elgépeléseket vagy a hozzáférési engedélyeket.
-4. **Hogyan befolyásolja az egyéni betűtípusok használata a prezentáció teljesítményét?**
-   - A betűtípusok memóriából való betöltése általában gyorsabb, de a túlzott használat növelheti a memóriahasználatot.
-5. **Hol találok további forrásokat az Aspose.Slides Java-hoz?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és a támogatói fórumaikon további segítségért.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Java használatához?**  
+JDK16-os vagy újabb verzióra és egy kompatibilis IDE-re van szükséged, mint például az IntelliJ IDEA vagy az Eclipse.
+
+**Használhatok olyan egyéni betűtípusokat, amelyek nincsenek telepítve a gépemen?**  
+Igen, betöltheted őket a memóriából, vagy megadhatod a könyvtárakat, ahogy az ebben az útmutatóban látható.
+
+**Mi van, ha a betűtípusfájlok nem találhatók betöltés közben?**  
+Győződjön meg a fájlelérési utak helyességéről, és ellenőrizze az elgépeléseket vagy a hozzáférési engedélyeket.
+
+**Hogyan befolyásolja az egyéni betűtípusok használata a prezentáció teljesítményét?**  
+A betűtípusok memóriából való betöltése általában gyorsabb, de a túlzott használat növelheti a memóriahasználatot.
+
+**Hol találok további forrásokat az Aspose.Slides Java-hoz?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és a támogatói fórumaikon további segítségért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/java/)

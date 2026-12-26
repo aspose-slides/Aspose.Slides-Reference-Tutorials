@@ -94,16 +94,22 @@ Przestrzeganie najlepszych praktyk pomoże utrzymać optymalną wydajność podc
 tym samouczku omówiliśmy, jak obracać tytuły osi wykresu za pomocą Aspose.Slides dla Java. Ta funkcja może znacznie poprawić wizualny wpływ prezentacji PowerPoint. Aby kontynuować odkrywanie innych funkcji, sprawdź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Następne kroki**:Eksperymentuj z różnymi typami i konfiguracjami wykresów, aby odkryć nowe sposoby na ulepszenie swoich prezentacji.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie plików PowerPoint w aplikacjach Java.
-2. **Jak mogę obracać inne elementy oprócz tytułów osi?**
-   - Zastosuj podobne metody formatowania bloku tekstu w różnych obiektach slajdów.
-3. **Czy tę funkcjonalność można wykorzystać w starszych wersjach Aspose.Slides?**
-   - Jeśli to możliwe, sprawdź dokumentację pod kątem funkcji i zgodności konkretnej wersji.
-4. **Co zrobić, jeśli po zapisaniu wykres się nie wyświetla?**
-   - Upewnij się, że wszystkie zasoby są prawidłowo zarządzane i zapisywane w blokach try-finally.
-5. **Jak obrócić tytuły na osi poziomej?**
-   - Zastosuj podobne metody na `HorizontalAxis` obiekt Twojego wykresu.
+
+**Czym jest Aspose.Slides dla Java?**  
+Biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie plików PowerPoint w aplikacjach Java.
+
+**Jak mogę obracać inne elementy oprócz tytułów osi?**  
+Zastosuj podobne metody formatowania bloku tekstu w różnych obiektach slajdów.
+
+**Czy tę funkcjonalność można wykorzystać w starszych wersjach Aspose.Slides?**  
+Jeśli to możliwe, sprawdź dokumentację pod kątem funkcji i zgodności konkretnej wersji.
+
+**Co zrobić, jeśli po zapisaniu wykres się nie wyświetla?**  
+Upewnij się, że wszystkie zasoby są prawidłowo zarządzane i zapisywane w blokach try-finally.
+
+**Jak obrócić tytuły na osi poziomej?**  
+Zastosuj podobne metody na `HorizontalAxis` obiekt Twojego wykresu.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)

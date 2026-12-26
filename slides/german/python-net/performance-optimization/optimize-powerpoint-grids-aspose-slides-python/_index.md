@@ -97,16 +97,22 @@ Sie sollten nun mit der Anpassung der PowerPoint-Rastereigenschaften mit Aspose.
 - Entdecken Sie zusätzliche Funktionen in Aspose.Slides, die Ihre PowerPoint-Dateien weiter verbessern können.
 Bereit, es auszuprobieren? Setzen Sie diese Techniken ein und sehen Sie die Transformation Ihrer Folien!
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?** 
-   Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Dateien.
-2. **Kann ich Aspose.Slides auf mehreren Plattformen verwenden?** 
-   Ja, es unterstützt Python auf verschiedenen Betriebssystemen.
-3. **Wie gehe ich mit Lizenzierungsproblemen um?** 
-   Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an, um das Produkt vor dem Kauf zu testen.
-4. **Welche Fehler treten häufig beim Festlegen der Rastereigenschaften auf?** 
-   Zu den häufigsten Problemen zählen falsche Pfadeinstellungen zum Speichern von Dateien und unzureichende Berechtigungen.
-5. **Kann Aspose.Slides in andere Tools integriert werden?** 
-   Ja, es kann in viele Datenverarbeitungsbibliotheken in Python integriert werden.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Dateien.
+
+**Kann ich Aspose.Slides auf mehreren Plattformen verwenden?**  
+Ja, es unterstützt Python auf verschiedenen Betriebssystemen.
+
+**Wie gehe ich mit Lizenzierungsproblemen um?**  
+Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an, um das Produkt vor dem Kauf zu testen.
+
+**Welche Fehler treten häufig beim Festlegen der Rastereigenschaften auf?**  
+Zu den häufigsten Problemen zählen falsche Pfadeinstellungen zum Speichern von Dateien und unzureichende Berechtigungen.
+
+**Kann Aspose.Slides in andere Tools integriert werden?**  
+Ja, es kann in viele Datenverarbeitungsbibliotheken in Python integriert werden.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Herunterladen**: [Aspose.Slides Downloads](https://releases.aspose.com/slides/python-net/)

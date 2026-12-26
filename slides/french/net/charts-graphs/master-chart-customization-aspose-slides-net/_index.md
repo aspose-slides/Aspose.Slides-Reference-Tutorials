@@ -152,16 +152,21 @@ Vous maîtrisez désormais l'art de masquer les éléments graphiques inutiles d
 Prêt à améliorer vos compétences en présentation ? Essayez ces solutions dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment masquer un axe spécifique dans mon graphique ?**
-   - Ensemble `IsVisible` propriété de l'axe souhaité à `false`.
-2. **Puis-je changer la couleur des étiquettes de données ?**
-   - Oui, utilisez `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` pour la personnalisation.
-3. **Que faire si je dois afficher à nouveau les lignes de la grille plus tard ?**
-   - Simplement réglé `FillType` retour à une option visible comme `Solid`.
-4. **Comment puis-je appliquer ces personnalisations à plusieurs graphiques dans une seule présentation ?**
-   - Parcourez chaque diapositive et appliquez les modifications de la même manière.
-5. **Existe-t-il un support pour d’autres types de graphiques avec des options de personnalisation similaires ?**
-   - Oui, Aspose.Slides prend en charge différents types de graphiques ; reportez-vous à la documentation pour plus de détails.
+
+**Comment masquer un axe spécifique dans mon graphique ?**  
+Ensemble `IsVisible` propriété de l'axe souhaité à `false`.
+
+**Puis-je changer la couleur des étiquettes de données ?**  
+Oui, utilisez `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` pour la personnalisation.
+
+**Que faire si je dois afficher à nouveau les lignes de la grille plus tard ?**  
+Simplement réglé `FillType` retour à une option visible comme `Solid`.
+
+**Comment puis-je appliquer ces personnalisations à plusieurs graphiques dans une seule présentation ?**  
+Parcourez chaque diapositive et appliquez les modifications de la même manière.
+
+**Existe-t-il un support pour d’autres types de graphiques avec des options de personnalisation similaires ?**  
+Oui, Aspose.Slides prend en charge différents types de graphiques ; reportez-vous à la documentation pour plus de détails.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

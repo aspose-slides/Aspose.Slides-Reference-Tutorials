@@ -130,20 +130,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u effectief cameragegevens u
 Klaar om er dieper in te duiken? Probeer deze technieken eens in je volgende PowerPoint-project!
 
 ## FAQ-sectie
-1. **Wat is een tijdelijke licentie voor Aspose.Slides?**
-   - Met een tijdelijke licentie kunt u Aspose.Slides gedurende een bepaalde periode zonder evaluatiebeperkingen gebruiken.
-  
-2. **Hoe los ik problemen op als er geen cameragegevens worden opgehaald?**
-   - Zorg ervoor dat er 3D-effecten op de vorm zijn toegepast en dat uw indices correct verwijzen naar bestaande dia's en vormen.
 
-3. **Kan ik cameragegevens van alle dia's tegelijk ophalen?**
-   - Ja, u kunt door iedere dia heen itereren om camera-eigenschappen voor elke toepasselijke vorm te extraheren.
+**Wat is een tijdelijke licentie voor Aspose.Slides?**  
+Met een tijdelijke licentie kunt u Aspose.Slides gedurende een bepaalde periode zonder evaluatiebeperkingen gebruiken.
 
-4. **Wat zijn enkele best practices voor het gebruik van Aspose.Slides?**
-   - Beheer het geheugen altijd effectief door presentatieobjecten te verwijderen en uitzonderingen correct af te handelen.
+**Hoe los ik problemen op als er geen cameragegevens worden opgehaald?**  
+Zorg ervoor dat er 3D-effecten op de vorm zijn toegepast en dat uw indices correct verwijzen naar bestaande dia's en vormen.
 
-5. **Hoe verbetert inzicht in effectieve 3D-data presentaties?**
-   - Hiermee kunt u animaties verfijnen en ervoor zorgen dat ze aansluiten bij uw visuele verhaaldoelstellingen.
+**Kan ik cameragegevens van alle dia's tegelijk ophalen?**  
+Ja, u kunt door iedere dia heen itereren om camera-eigenschappen voor elke toepasselijke vorm te extraheren.
+
+**Wat zijn enkele best practices voor het gebruik van Aspose.Slides?**  
+Beheer het geheugen altijd effectief door presentatieobjecten te verwijderen en uitzonderingen correct af te handelen.
+
+**Hoe verbetert inzicht in effectieve 3D-data presentaties?**  
+Hiermee kunt u animaties verfijnen en ervoor zorgen dat ze aansluiten bij uw visuele verhaaldoelstellingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

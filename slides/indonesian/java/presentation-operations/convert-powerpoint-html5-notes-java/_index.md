@@ -165,20 +165,20 @@ Cobalah menerapkan solusi ini hari ini dan buka kemungkinan baru untuk konten pr
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, mengedit, mengonversi, dan mengelola berkas PowerPoint secara terprogram.
+**Apa itu Aspose.Slides?**  
+Pustaka yang memungkinkan pengembang untuk membuat, mengedit, mengonversi, dan mengelola berkas PowerPoint secara terprogram.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
 
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Buang sumber daya dengan benar menggunakan blok try-finally dan optimalkan penggunaan memori.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Buang sumber daya dengan benar menggunakan blok try-finally dan optimalkan penggunaan memori.
 
-4. **Apa saja masalah umum saat mengonversi PPTX ke HTML5?**
-   - Jalur yang salah dikonfigurasi atau opsi tata letak yang salah dapat menyebabkan masalah. Pastikan semua pengaturan ditetapkan dengan benar.
+**Apa saja masalah umum saat mengonversi PPTX ke HTML5?**  
+Jalur yang salah dikonfigurasi atau opsi tata letak yang salah dapat menyebabkan masalah. Pastikan semua pengaturan ditetapkan dengan benar.
 
-5. **Apakah Aspose.Slides kompatibel dengan kerangka kerja Java lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan kerangka kerja populer seperti Spring dan Maven untuk alur kerja pengembangan yang lancar.
+**Apakah Aspose.Slides kompatibel dengan kerangka kerja Java lainnya?**  
+Ya, ini terintegrasi dengan baik dengan kerangka kerja populer seperti Spring dan Maven untuk alur kerja pengembangan yang lancar.
 
 ## Sumber daya
 

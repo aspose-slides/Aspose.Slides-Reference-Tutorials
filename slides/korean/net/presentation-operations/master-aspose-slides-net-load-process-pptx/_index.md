@@ -185,20 +185,20 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 PowerPoint 파일을 프로그래밍 방식으로 처리하기 위한 라이브러리입니다.
+**Aspose.Slides .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 PowerPoint 파일을 프로그래밍 방식으로 처리하기 위한 라이브러리입니다.
 
-2. **Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
-   - 임시 면허를 신청하거나 영구 면허를 구매할 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/buy).
+**Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**  
+임시 면허를 신청하거나 영구 면허를 구매할 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/buy).
 
-3. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 Java, C++ 등 다양한 플랫폼에 대한 라이브러리를 제공합니다.
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 Java, C++ 등 다양한 플랫폼에 대한 라이브러리를 제공합니다.
 
-4. **처리할 수 있는 슬라이드나 도형의 수에 제한이 있나요?**
-   - Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리하도록 설계되었지만, 시스템 리소스에 따라 성능이 달라질 수 있습니다.
+**처리할 수 있는 슬라이드나 도형의 수에 제한이 있나요?**  
+Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리하도록 설계되었지만, 시스템 리소스에 따라 성능이 달라질 수 있습니다.
 
-5. **Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 자세한 API 참조를 살펴보세요. [Aspose 문서](https://reference.aspose.com/slides/net/)

@@ -165,16 +165,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menetapkan nilai escapement dengan benar?**
-   - Superskrip: Nilai positif (misalnya, 30). Subskrip: Nilai negatif (misalnya, -25).
-2. **Bisakah saya menambahkan lebih dari satu superskrip atau subskrip dalam satu paragraf?**
-   - Ya, buat beberapa `Portion` objek dalam paragraf yang sama.
-3. **Apa saja masalah umum dengan integrasi Aspose.Slides Python?**
-   - Pastikan lingkungan Anda dikonfigurasi dengan benar dan Anda menggunakan versi pustaka yang kompatibel.
-4. **Bagaimana saya dapat melisensikan penggunaan Aspose.Slides untuk Python dalam proyek komersial?**
-   - Kunjungi halaman pembelian untuk mendapatkan lisensi komersial: [Beli Lisensi](https://purchase.aspose.com/buy).
-5. **Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi?**
-   - Verifikasi jalur berkas dan pastikan Anda memiliki izin menulis untuk direktori keluaran Anda.
+**Bagaimana cara menetapkan nilai escapement dengan benar?**  
+Superskrip: Nilai positif (misalnya, 30). Subskrip: Nilai negatif (misalnya, -25).
+
+**Bisakah saya menambahkan lebih dari satu superskrip atau subskrip dalam satu paragraf?**  
+Ya, buat beberapa `Portion` objek dalam paragraf yang sama.
+
+**Apa saja masalah umum dengan integrasi Aspose.Slides Python?**  
+Pastikan lingkungan Anda dikonfigurasi dengan benar dan Anda menggunakan versi pustaka yang kompatibel.
+
+**Bagaimana saya dapat melisensikan penggunaan Aspose.Slides untuk Python dalam proyek komersial?**  
+Kunjungi halaman pembelian untuk mendapatkan lisensi komersial: [Beli Lisensi](https://purchase.aspose.com/buy).
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi?**  
+Verifikasi jalur berkas dan pastikan Anda memiliki izin menulis untuk direktori keluaran Anda.
 
 ## Sumber daya
 

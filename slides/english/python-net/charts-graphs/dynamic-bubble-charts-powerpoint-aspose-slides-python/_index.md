@@ -146,20 +146,20 @@ Ready to take it further? Explore additional chart types or customize your prese
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python used for?**
-   - It's a library for creating, modifying, and converting PowerPoint presentations programmatically.
+**What is Aspose.Slides for Python used for?**  
+It's a library for creating, modifying, and converting PowerPoint presentations programmatically.
 
-2. **How do I adjust bubble sizes beyond 150%?**
-   - Adjust the `bubble_size_scale` property to your desired value within reasonable limits to maintain readability.
+**How do I adjust bubble sizes beyond 150%?**  
+Adjust the `bubble_size_scale` property to your desired value within reasonable limits to maintain readability.
 
-3. **Can Aspose.Slides handle large datasets efficiently?**
-   - Yes, with proper optimization and structure, it can manage substantial data volumes effectively.
+**Can Aspose.Slides handle large datasets efficiently?**  
+Yes, with proper optimization and structure, it can manage substantial data volumes effectively.
 
-4. **Where can I find more chart types supported by Aspose.Slides?**
-   - Refer to the [Aspose documentation](https://reference.aspose.com/slides/python-net/) for a comprehensive list of chart options.
+**Where can I find more chart types supported by Aspose.Slides?**  
+Refer to the [Aspose documentation](https://reference.aspose.com/slides/python-net/) for a comprehensive list of chart options.
 
-5. **What should I do if my presentation doesn’t save correctly?**
-   - Verify your file path and permissions, and ensure you have the necessary write access in your directory.
+**What should I do if my presentation doesn’t save correctly?**  
+Verify your file path and permissions, and ensure you have the necessary write access in your directory.
 
 ## Resources
 

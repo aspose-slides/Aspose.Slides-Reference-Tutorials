@@ -139,16 +139,21 @@ En este tutorial, explicamos cómo usar **Aspose.Slides para Python** Clonar dia
 Los próximos pasos incluyen explorar otras funciones de Aspose.Slides, como transiciones de diapositivas o animaciones. ¡Prueba a implementar la solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo clonar varias diapositivas a la vez?**
-   - Sí, iterar sobre una colección de diapositivas para clonarlas en operaciones por lotes.
-2. **¿Cómo manejo diferentes diseños maestros?**
-   - Asegúrese de seleccionar la diapositiva maestra de origen correcta para cada tipo de diseño que desee duplicar.
-3. **¿Qué pasa si encuentro un error durante la clonación?**
-   - Verifique las rutas de sus archivos y asegúrese de que todos los índices sean válidos dentro de sus objetos de presentación.
-4. **¿Existe un límite en la cantidad de diapositivas que se pueden clonar?**
-   - Si bien Aspose.Slides no impone límites estrictos, el rendimiento puede degradarse con presentaciones excesivamente grandes.
-5. **¿Cómo administro las licencias de Aspose.Slides?**
-   - Utilice el `set_license` método y referirse a [Documentación de licencias de Aspose](https://purchase.aspose.com/temporary-license/) para obtener orientación detallada.
+
+**¿Puedo clonar varias diapositivas a la vez?**  
+Sí, iterar sobre una colección de diapositivas para clonarlas en operaciones por lotes.
+
+**¿Cómo manejo diferentes diseños maestros?**  
+Asegúrese de seleccionar la diapositiva maestra de origen correcta para cada tipo de diseño que desee duplicar.
+
+**¿Qué pasa si encuentro un error durante la clonación?**  
+Verifique las rutas de sus archivos y asegúrese de que todos los índices sean válidos dentro de sus objetos de presentación.
+
+**¿Existe un límite en la cantidad de diapositivas que se pueden clonar?**  
+Si bien Aspose.Slides no impone límites estrictos, el rendimiento puede degradarse con presentaciones excesivamente grandes.
+
+**¿Cómo administro las licencias de Aspose.Slides?**  
+Utilice el `set_license` método y referirse a [Documentación de licencias de Aspose](https://purchase.aspose.com/temporary-license/) para obtener orientación detallada.
 
 ## Recursos
 - **Documentación**:Explora guías completas en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

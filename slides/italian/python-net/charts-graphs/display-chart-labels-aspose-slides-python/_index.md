@@ -119,16 +119,21 @@ Seguendo questo tutorial, hai imparato a visualizzare le etichette dei grafici i
 **Prossimi passi:** Prova ad applicare queste tecniche al tuo prossimo progetto di presentazione!
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Slides per Python senza licenza?**
-   - Sì, puoi iniziare con una prova gratuita per esplorare le funzionalità di base.
-2. **Come posso personalizzare i tipi di grafico oltre ai grafici a torta?**
-   - Esplora altro `ChartType` opzioni disponibili nella libreria Aspose.Slides.
-3. **Cosa succede se le mie etichette si sovrappongono o creano confusione nel grafico?**
-   - Regola le posizioni e le dimensioni delle etichette oppure modifica il tipo di grafico per una maggiore chiarezza.
-4. **Posso automatizzare questo processo per più diapositive?**
-   - Sì, è possibile scorrere le diapositive in modo programmatico per applicare queste impostazioni.
-5. **Dove posso trovare funzionalità più avanzate?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per tutorial e guide approfondite.
+
+**Posso usare Aspose.Slides per Python senza licenza?**  
+Sì, puoi iniziare con una prova gratuita per esplorare le funzionalità di base.
+
+**Come posso personalizzare i tipi di grafico oltre ai grafici a torta?**  
+Esplora altro `ChartType` opzioni disponibili nella libreria Aspose.Slides.
+
+**Cosa succede se le mie etichette si sovrappongono o creano confusione nel grafico?**  
+Regola le posizioni e le dimensioni delle etichette oppure modifica il tipo di grafico per una maggiore chiarezza.
+
+**Posso automatizzare questo processo per più diapositive?**  
+Sì, è possibile scorrere le diapositive in modo programmatico per applicare queste impostazioni.
+
+**Dove posso trovare funzionalità più avanzate?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per tutorial e guide approfondite.
 
 ## Risorse
 - Documentazione: [Riferimento Python per Aspose.Slides](https://reference.aspose.com/slides/python-net/)

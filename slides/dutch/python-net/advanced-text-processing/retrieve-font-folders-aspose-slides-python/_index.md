@@ -117,17 +117,20 @@ In deze tutorial hebben we behandeld hoe je lettertypemappen kunt ophalen met As
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het beheren van PowerPoint-bestanden in verschillende programmeeromgevingen, waaronder Python.
-   
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om de bibliotheek te downloaden en in te stellen.
-3. **Kan ik alleen aangepaste lettertypemappen ophalen?**
-   - Ja, door gebruik te maken van specifieke API-aanroepen die zijn afgestemd op externe lettertypen.
-4. **Heb ik een licentie nodig voor volledige functionaliteit?**
-   - Een gratis proefversie of tijdelijke licentie biedt beperkte toegang; voor alle functies moet u een aankoop doen.
-5. **Wat moet ik doen als een lettertype niet correct wordt geladen?**
-   - Controleer de directorypaden en zorg dat alle afhankelijkheden correct zijn geconfigureerd.
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het beheren van PowerPoint-bestanden in verschillende programmeeromgevingen, waaronder Python.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om de bibliotheek te downloaden en in te stellen.
+
+**Kan ik alleen aangepaste lettertypemappen ophalen?**  
+Ja, door gebruik te maken van specifieke API-aanroepen die zijn afgestemd op externe lettertypen.
+
+**Heb ik een licentie nodig voor volledige functionaliteit?**  
+Een gratis proefversie of tijdelijke licentie biedt beperkte toegang; voor alle functies moet u een aankoop doen.
+
+**Wat moet ik doen als een lettertype niet correct wordt geladen?**  
+Controleer de directorypaden en zorg dat alle afhankelijkheden correct zijn geconfigureerd.
 
 ## Bronnen
 

@@ -168,20 +168,20 @@ Sind Sie bereit, Ihr PowerPoint-Management auf die nächste Stufe zu heben? Begi
 
 ## FAQ-Bereich
 
-1. **Welche PowerPoint-Versionen werden von Aspose.Slides unterstützt?**
-   - Es unterstützt eine große Bandbreite, von älteren Formaten wie PPT95 bis hin zu neueren wie PPTX und ODP.
+**Welche PowerPoint-Versionen werden von Aspose.Slides unterstützt?**  
+Es unterstützt eine große Bandbreite, von älteren Formaten wie PPT95 bis hin zu neueren wie PPTX und ODP.
 
-2. **Kann ich Folieninhalte mit Aspose.Slides ändern?**
-   - Absolut! Sie können Text, Bilder, Formen und mehr programmgesteuert aktualisieren.
+**Kann ich Folieninhalte mit Aspose.Slides ändern?**  
+Absolut! Sie können Text, Bilder, Formen und mehr programmgesteuert aktualisieren.
 
-3. **Wie behandle ich Ausnahmen in Aspose.Slides?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler ordnungsgemäß zu verwalten, insbesondere beim Umgang mit Datei-E/A-Vorgängen.
+**Wie behandle ich Ausnahmen in Aspose.Slides?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler ordnungsgemäß zu verwalten, insbesondere beim Umgang mit Datei-E/A-Vorgängen.
 
-4. **Ist es möglich, Präsentationen in andere Formate zu konvertieren?**
-   - Ja, Sie können Präsentationen in verschiedene Formate exportieren, einschließlich PDF und Bilddateien.
+**Ist es möglich, Präsentationen in andere Formate zu konvertieren?**  
+Ja, Sie können Präsentationen in verschiedene Formate exportieren, einschließlich PDF und Bilddateien.
 
-5. **Kann Aspose.Slides in Webanwendungen verwendet werden?**
-   - Auf jeden Fall! Es ist mit .NET Core kompatibel und eignet sich daher sowohl für Desktop- als auch für Webumgebungen.
+**Kann Aspose.Slides in Webanwendungen verwendet werden?**  
+Auf jeden Fall! Es ist mit .NET Core kompatibel und eignet sich daher sowohl für Desktop- als auch für Webumgebungen.
 
 ## Ressourcen
 

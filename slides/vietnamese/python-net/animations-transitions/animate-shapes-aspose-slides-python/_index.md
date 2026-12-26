@@ -169,13 +169,18 @@ Trong hướng dẫn này, bạn đã học cách tạo hình dạng trong bài 
 Để khám phá thêm khả năng của Aspose.Slides cho Python, hãy cân nhắc thử nghiệm các loại hình dạng và hiệu ứng hoạt hình khác nhau có sẵn trong thư viện.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**  
-   Một thư viện mạnh mẽ để quản lý và thao tác các bài thuyết trình bằng Python.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**  
-   Sử dụng `pip install aspose.slides`.
-3. **Tôi có thể sử dụng hiệu ứng động khác ngoài Faded Zoom với Aspose.Slides không?**  
-   Có, Aspose.Slides hỗ trợ nhiều hiệu ứng hoạt hình có thể áp dụng cho hình dạng.
-4. **Lợi ích của việc sử dụng Aspose.Slides Python để thuyết trình là gì?**  
-   Nó cung cấp các tính năng mở rộng để tạo và làm hoạt hình cho các slide theo chương trình.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để quản lý và thao tác các bài thuyết trình bằng Python.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides`.
+
+**Tôi có thể sử dụng hiệu ứng động khác ngoài Faded Zoom với Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều hiệu ứng hoạt hình có thể áp dụng cho hình dạng.
+
+**Lợi ích của việc sử dụng Aspose.Slides Python để thuyết trình là gì?**  
+Nó cung cấp các tính năng mở rộng để tạo và làm hoạt hình cho các slide theo chương trình.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.

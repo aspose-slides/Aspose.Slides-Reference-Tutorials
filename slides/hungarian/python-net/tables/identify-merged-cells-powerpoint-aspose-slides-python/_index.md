@@ -117,20 +117,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld k
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
 
-2. **Mi az az egyesített cella?**
-   - Az egyesített cella több cellát egyetlen nagyobb cellává egyesít egy táblázaton belül.
+**Mi az az egyesített cella?**  
+Az egyesített cella több cellát egyetlen nagyobb cellává egyesít egy táblázaton belül.
 
-3. **Használhatom ezt a funkciót más programozási nyelvekkel?**
-   - Az Aspose.Slides támogatja a .NET-et, a Java-t és egyebeket is; a részletekért tekintse meg a dokumentációt.
+**Használhatom ezt a funkciót más programozási nyelvekkel?**  
+Az Aspose.Slides támogatja a .NET-et, a Java-t és egyebeket is; a részletekért tekintse meg a dokumentációt.
 
-4. **Hogyan oldhatom meg a telepítési problémákat?**
-   - Győződjön meg arról, hogy a Python megfelelően van telepítve, és hogy aktív internetkapcsolattal rendelkezik a pip telepítése során.
+**Hogyan oldhatom meg a telepítési problémákat?**  
+Győződjön meg arról, hogy a Python megfelelően van telepítve, és hogy aktív internetkapcsolattal rendelkezik a pip telepítése során.
 
-5. **Hol találok további segítséget, ha szükségem van rá?**
-   - Látogatás [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
+**Hol találok további segítséget, ha szükségem van rá?**  
+Látogatás [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/slides/python-net/

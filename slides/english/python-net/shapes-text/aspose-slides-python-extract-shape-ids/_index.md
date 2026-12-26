@@ -144,16 +144,20 @@ Ready to dive deeper? Try implementing these solutions in your own projects!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A library that allows creating, manipulating, and extracting information from PowerPoint files programmatically.
-2. **How do I install Aspose.Slides for Python?**
-   - Use pip: `pip install aspose.slides`.
-3. **Can I extract shape IDs from all slides at once?**
-   - Yes, iterate over `presentation.slides` to access each slide and its shapes.
-4. **What are some common issues when accessing shapes?**
-   - Ensure the file path is correct, permissions are set, and dependencies are installed.
-5. **How do I obtain a license for Aspose.Slides?**
-   - Visit [this page](https://purchase.aspose.com/buy) to purchase or request a temporary license.
+**What is Aspose.Slides for Python?**  
+A library that allows creating, manipulating, and extracting information from PowerPoint files programmatically.
+
+**How do I install Aspose.Slides for Python?**  
+Use pip: `pip install aspose.slides`.
+
+**Can I extract shape IDs from all slides at once?**  
+Yes, iterate over `presentation.slides` to access each slide and its shapes.
+
+**What are some common issues when accessing shapes?**  
+Ensure the file path is correct, permissions are set, and dependencies are installed.
+
+**How do I obtain a license for Aspose.Slides?**  
+Visit [this page](https://purchase.aspose.com/buy) to purchase or request a temporary license.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

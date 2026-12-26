@@ -147,20 +147,20 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz egy prezentációt 
 
 ## GYIK szekció
 
-1. **Hogyan automatizálhatom a PDF konverziót több prezentációhoz?**
-   - Végigjárhatja a PPTX fájlokat tartalmazó könyvtárakat, és minden fájlra ugyanazt a függvényt alkalmazhatja.
+**Hogyan automatizálhatom a PDF konverziót több prezentációhoz?**  
+Végigjárhatja a PPTX fájlokat tartalmazó könyvtárakat, és minden fájlra ugyanazt a függvényt alkalmazhatja.
 
-2. **Mi van, ha a jegyzeteim nem jelennek meg megfelelően a PDF-ben?**
-   - Ellenőrizd a `NotesCommentsLayoutingOptions` beállításokat, és győződjön meg arról, hogy azok megfelelnek a kívánt kimeneti formátumnak.
+**Mi van, ha a jegyzeteim nem jelennek meg megfelelően a PDF-ben?**  
+Ellenőrizd a `NotesCommentsLayoutingOptions` beállításokat, és győződjön meg arról, hogy azok megfelelnek a kívánt kimeneti formátumnak.
 
-3. **Hozzáadhatok megjegyzéseket a jegyzetek mellé?**
-   - Igen, konfigurálja a `comments_position` tulajdonságot hasonlóan ahhoz, ahogyan beállította `notes_position`.
+**Hozzáadhatok megjegyzéseket a jegyzetek mellé?**  
+Igen, konfigurálja a `comments_position` tulajdonságot hasonlóan ahhoz, ahogyan beállította `notes_position`.
 
-4. **Van mód a PDF elrendezésének további testreszabására?**
-   - További információkért látogasson el a következő oldalra: `PdfOptions` beállítások további testreszabási lehetőségekhez, például margókhoz és tájoláshoz.
+**Van mód a PDF elrendezésének további testreszabására?**  
+További információkért látogasson el a következő oldalra: `PdfOptions` beállítások további testreszabási lehetőségekhez, például margókhoz és tájoláshoz.
 
-5. **Mi történik, ha a prezentációs fájlom túl nagy?**
-   - Fontold meg kisebb részekre bontását, vagy az Aspose.Slides memóriaoptimalizálási funkcióinak használatát.
+**Mi történik, ha a prezentációs fájlom túl nagy?**  
+Fontold meg kisebb részekre bontását, vagy az Aspose.Slides memóriaoptimalizálási funkcióinak használatát.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

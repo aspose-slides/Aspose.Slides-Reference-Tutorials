@@ -155,16 +155,20 @@ pres.save(global_opts.out_dir + "shapes_fill_gradient_out.pptx", slides.export.S
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides？**
-   - 一個使用 Python 以程式設計方式處理 PowerPoint 簡報的函式庫。
-2. **如何安裝 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以將漸層應用到其他形狀嗎？**
-   - 是的，漸變填充可以應用於 Aspose.Slides 支援的各種形狀。
-4. **使用 Python 建立簡報有哪些替代方法？**
-   - 其他庫包括 `python-pptx` 和 `pptx`。
-5. **如何處理漸層填充的錯誤？**
-   - 檢查錯誤訊息，確保參數正確，並驗證您的 Aspose.Slides 安裝。
+**什麼是 Aspose.Slides？**  
+一個使用 Python 以程式設計方式處理 PowerPoint 簡報的函式庫。
+
+**如何安裝 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以將漸層應用到其他形狀嗎？**  
+是的，漸變填充可以應用於 Aspose.Slides 支援的各種形狀。
+
+**使用 Python 建立簡報有哪些替代方法？**  
+其他庫包括 `python-pptx` 和 `pptx`。
+
+**如何處理漸層填充的錯誤？**  
+檢查錯誤訊息，確保參數正確，並驗證您的 Aspose.Slides 安裝。
 
 ## 資源
 

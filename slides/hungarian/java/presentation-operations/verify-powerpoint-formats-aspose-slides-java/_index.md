@@ -139,20 +139,20 @@ Ebben az oktatóanyagban megtanultad, hogyan ellenőrizheted hatékonyan a preze
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár Java alkalmazásokon belüli prezentációk kezeléséhez, amely kiterjedt formátumtámogatást és manipulációs lehetőségeket kínál.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár Java alkalmazásokon belüli prezentációk kezeléséhez, amely kiterjedt formátumtámogatást és manipulációs lehetőségeket kínál.
 
-2. **Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Használjon API-kat vagy exportálási funkciókat adatbázisokhoz, felhőszolgáltatásokhoz vagy webes alkalmazásokhoz való csatlakozáshoz.
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Használjon API-kat vagy exportálási funkciókat adatbázisokhoz, felhőszolgáltatásokhoz vagy webes alkalmazásokhoz való csatlakozáshoz.
 
-3. **Használhatom az Aspose.Slides-t egy kereskedelmi projektben?**
-   - Igen, a megfelelő engedély megvásárlása után.
+**Használhatom az Aspose.Slides-t egy kereskedelmi projektben?**  
+Igen, a megfelelő engedély megvásárlása után.
 
-4. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - PPTX és PPT PowerPoint formátumok mellett támogatja a PDF, ODP és egyebeket is.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+PPTX és PPT PowerPoint formátumok mellett támogatja a PDF, ODP és egyebeket is.
 
-5. **Van-e bármilyen teljesítménybeli hatása a fájlok Aspose.Slides segítségével történő ellenőrzésének?**
-   - Az általunk alkalmazott megközelítés minimalizálja az erőforrás-felhasználást azáltal, hogy elkerüli a teljes fájlbetöltéseket.
+**Van-e bármilyen teljesítménybeli hatása a fájlok Aspose.Slides segítségével történő ellenőrzésének?**  
+Az általunk alkalmazott megközelítés minimalizálja az erőforrás-felhasználást azáltal, hogy elkerüli a teljes fájlbetöltéseket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

@@ -125,16 +125,21 @@ Az Aspose.Slides for .NET egy robusztus keretrendszert kínál a PowerPoint-fela
 **Következő lépések**Fedezze fel az Aspose.Slides fejlettebb funkcióit, vagy integrálja nagyobb projektekbe a munkafolyamatok további egyszerűsítése érdekében.
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagy adathalmazok kezelésének PowerPointban az Aspose.Slides használatával?**
-   - Használjon memóriahatékony technikákat és optimalizálja az adatfeldolgozási logikáját.
-2. **Testreszabhatom a diagramstílusokat az Aspose.Slides segítségével?**
-   - Igen, a színek, betűtípusok és elrendezés tekintetében széleskörű testreszabási lehetőségek állnak rendelkezésre.
-3. **Hogyan kezeljem a hibákat prezentációk mentésekor?**
-   - Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
-4. **Lehetséges az Aspose.Slides integrálása webes alkalmazásokba?**
-   - Abszolút! Jól működik mind asztali, mind webes környezetben .NET keretrendszerek használatával.
-5. **Milyen diagramtípusokat támogat az Aspose.Slides?**
-   - Széles választék, az egyszerű oszlopdiagramoktól az összetett szóródási diagramokig és egyebekig.
+
+**Mi a legjobb módja a nagy adathalmazok kezelésének PowerPointban az Aspose.Slides használatával?**  
+Használjon memóriahatékony technikákat és optimalizálja az adatfeldolgozási logikáját.
+
+**Testreszabhatom a diagramstílusokat az Aspose.Slides segítségével?**  
+Igen, a színek, betűtípusok és elrendezés tekintetében széleskörű testreszabási lehetőségek állnak rendelkezésre.
+
+**Hogyan kezeljem a hibákat prezentációk mentésekor?**  
+Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Lehetséges az Aspose.Slides integrálása webes alkalmazásokba?**  
+Abszolút! Jól működik mind asztali, mind webes környezetben .NET keretrendszerek használatával.
+
+**Milyen diagramtípusokat támogat az Aspose.Slides?**  
+Széles választék, az egyszerű oszlopdiagramoktól az összetett szóródási diagramokig és egyebekig.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose diák .NET referenciaként](https://reference.aspose.com/slides/net/)

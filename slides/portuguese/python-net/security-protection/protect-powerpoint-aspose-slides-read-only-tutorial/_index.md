@@ -122,16 +122,20 @@ Sinta-se à vontade para tentar implementar esta solução em seus projetos hoje
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a finalidade de configurar um PowerPoint como somente leitura?**
-   - Ele sugere que o documento não deve ser editado, fornecendo uma camada de proteção contra alterações não autorizadas.
-2. **Como posso adquirir uma licença do Aspose.Slides para uso estendido?**
-   - Visita [Aspose Compra](https://purchase.aspose.com/buy) para opções de licenciamento.
-3. **Esse recurso funciona com apresentações grandes?**
-   - Sim, mas considere otimizar o desempenho, conforme discutido no tutorial.
-4. **Existe uma maneira de impor o status somente leitura de forma estrita?**
-   - Você pode definir configurações de proteção rígidas usando os recursos do gerenciador de proteção do Aspose.Slides.
-5. **Onde posso encontrar mais recursos sobre o Aspose.Slides para Python?**
-   - Explore a documentação em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
+**Qual é a finalidade de configurar um PowerPoint como somente leitura?**  
+Ele sugere que o documento não deve ser editado, fornecendo uma camada de proteção contra alterações não autorizadas.
+
+**Como posso adquirir uma licença do Aspose.Slides para uso estendido?**  
+Visita [Aspose Compra](https://purchase.aspose.com/buy) para opções de licenciamento.
+
+**Esse recurso funciona com apresentações grandes?**  
+Sim, mas considere otimizar o desempenho, conforme discutido no tutorial.
+
+**Existe uma maneira de impor o status somente leitura de forma estrita?**  
+Você pode definir configurações de proteção rígidas usando os recursos do gerenciador de proteção do Aspose.Slides.
+
+**Onde posso encontrar mais recursos sobre o Aspose.Slides para Python?**  
+Explore a documentação em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

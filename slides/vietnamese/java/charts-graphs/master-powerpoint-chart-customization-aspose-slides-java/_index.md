@@ -154,16 +154,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động 
 Khám phá thêm nhiều loại biểu đồ và các tính năng nâng cao trong [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Điều kiện tiên quyết để sử dụng Aspose.Slides với Java là gì?**
-   - Môi trường phát triển Java đang hoạt động và thiết lập Maven hoặc Gradle.
-2. **Làm thế nào để thêm hình dạng tùy chỉnh xung quanh các điểm dữ liệu?**
-   - Sử dụng logic có điều kiện để xác định thời điểm và vị trí đặt hình dạng dựa trên giá trị dữ liệu.
-3. **Tôi có thể tùy chỉnh các loại biểu đồ khác bằng Aspose.Slides không?**
-   - Vâng, hãy khám phá nhiều `ChartType` các tùy chọn cho nhu cầu trình bày đa dạng.
-4. **Nếu biểu đồ của tôi không như mong đợi thì sao?**
-   - Xác thực bố cục với `chart.validateChartLayout()` để khắc phục sự cố.
-5. **Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Loại bỏ các đối tượng đúng cách và cân nhắc tối ưu hóa dữ liệu trước khi tạo biểu đồ.
+
+**Điều kiện tiên quyết để sử dụng Aspose.Slides với Java là gì?**  
+Môi trường phát triển Java đang hoạt động và thiết lập Maven hoặc Gradle.
+
+**Làm thế nào để thêm hình dạng tùy chỉnh xung quanh các điểm dữ liệu?**  
+Sử dụng logic có điều kiện để xác định thời điểm và vị trí đặt hình dạng dựa trên giá trị dữ liệu.
+
+**Tôi có thể tùy chỉnh các loại biểu đồ khác bằng Aspose.Slides không?**  
+Vâng, hãy khám phá nhiều `ChartType` các tùy chọn cho nhu cầu trình bày đa dạng.
+
+**Nếu biểu đồ của tôi không như mong đợi thì sao?**  
+Xác thực bố cục với `chart.validateChartLayout()` để khắc phục sự cố.
+
+**Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Loại bỏ các đối tượng đúng cách và cân nhắc tối ưu hóa dữ liệu trước khi tạo biểu đồ.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)

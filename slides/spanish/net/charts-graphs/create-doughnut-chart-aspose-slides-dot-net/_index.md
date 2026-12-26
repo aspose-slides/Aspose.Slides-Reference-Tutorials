@@ -141,20 +141,20 @@ Explore otros tipos de gráficos disponibles en Aspose.Slides o profundice en fu
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para .NET?**  
-   Es una biblioteca para crear, modificar y convertir presentaciones de PowerPoint mediante programación.
+**¿Para qué se utiliza Aspose.Slides para .NET?**  
+Es una biblioteca para crear, modificar y convertir presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo puedo cambiar el color de los segmentos de dona?**  
-   Usar `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` para ajustar las propiedades de relleno.
+**¿Cómo puedo cambiar el color de los segmentos de dona?**  
+Usar `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` para ajustar las propiedades de relleno.
 
-3. **¿Puedo crear varios gráficos en una presentación?**  
-   Sí, agregue tantos gráficos como sea necesario repitiendo los pasos de creación de gráficos en diferentes diapositivas o posiciones.
+**¿Puedo crear varios gráficos en una presentación?**  
+Sí, agregue tantos gráficos como sea necesario repitiendo los pasos de creación de gráficos en diferentes diapositivas o posiciones.
 
-4. **¿Cómo puedo licenciar Aspose.Slides para .NET para uso comercial?**  
-   Compre una licencia a través del sitio web oficial de Aspose para usarlo comercialmente.
+**¿Cómo puedo licenciar Aspose.Slides para .NET para uso comercial?**  
+Compre una licencia a través del sitio web oficial de Aspose para usarlo comercialmente.
 
-5. **¿Qué debo hacer si mi presentación no se guarda correctamente?**  
-   Verifique los permisos de la ruta de archivo y asegúrese de que las referencias de su proyecto estén actualizadas.
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Verifique los permisos de la ruta de archivo y asegúrese de que las referencias de su proyecto estén actualizadas.
 
 ## Recursos
 

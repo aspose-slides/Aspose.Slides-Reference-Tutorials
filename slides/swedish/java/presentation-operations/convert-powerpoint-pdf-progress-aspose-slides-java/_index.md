@@ -149,16 +149,20 @@ Som nästa steg, utforska fler funktioner i Aspose.Slides eller integrera konver
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag Aspose.Slides för ett stort projekt?**
-   - Använd Maven eller Gradle för att hantera beroenden effektivt.
-2. **Kan jag anpassa PDF-utdata ytterligare?**
-   - Ja, `PdfOptions` erbjuder olika inställningar som efterlevnadsnivåer och kryptering.
-3. **Vad händer om min konvertering misslyckas halvvägs?**
-   - Implementera felhantering i ditt återanrop för att hantera partiella konverteringar på ett smidigt sätt.
-4. **Är den här metoden lämplig för webbapplikationer i realtid?**
-   - För högpresterande behov, överväg asynkron bearbetning eller molnbaserade lösningar.
-5. **Hur hanterar jag filer som är större än tillgängligt minne?**
-   - Optimera inställningar för Java Virtual Machine och använd effektiva filhanteringsmetoder.
+**Hur konfigurerar jag Aspose.Slides för ett stort projekt?**  
+Använd Maven eller Gradle för att hantera beroenden effektivt.
+
+**Kan jag anpassa PDF-utdata ytterligare?**  
+Ja, `PdfOptions` erbjuder olika inställningar som efterlevnadsnivåer och kryptering.
+
+**Vad händer om min konvertering misslyckas halvvägs?**  
+Implementera felhantering i ditt återanrop för att hantera partiella konverteringar på ett smidigt sätt.
+
+**Är den här metoden lämplig för webbapplikationer i realtid?**  
+För högpresterande behov, överväg asynkron bearbetning eller molnbaserade lösningar.
+
+**Hur hanterar jag filer som är större än tillgängligt minne?**  
+Optimera inställningar för Java Virtual Machine och använd effektiva filhanteringsmetoder.
 
 ## Resurser
 

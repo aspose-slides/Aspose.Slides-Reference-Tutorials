@@ -120,16 +120,20 @@ A következő lépések között szerepelhet az Aspose.Slides egyéb funkcióina
 
 ## GYIK szekció
 
-1. **Mi az az OLE objektum?**
-   - Az OLE (Object Linking and Embedding) objektum lehetővé teszi más alkalmazásokból származó tartalom beágyazását a PowerPoint diákba.
-2. **Ki tudok vonni több OLE objektumot egyszerre?**
-   - Igen, az egyes OLE objektumkeretekből az adatok eléréséhez és kinyeréséhez ismételje meg az alakzatok közötti haladást a dia mentén.
-3. **Milyen típusú fájlok kinyerhetők?**
-   - Bármely OLE-objektumként beágyazott fájl, például Excel-táblázatok vagy PDF-ek.
-4. **Hogyan tudom elhárítani a kitermelési hibákat?**
-   - Ellenőrizd, hogy a shape valóban egy OleObjectFrame, és győződj meg arról, hogy a fájlelérési utak helyesek.
-5. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzió érhető el, de a folyamatos vagy kereskedelmi célú felhasználáshoz licencre lesz szükséged.
+**Mi az az OLE objektum?**  
+Az OLE (Object Linking and Embedding) objektum lehetővé teszi más alkalmazásokból származó tartalom beágyazását a PowerPoint diákba.
+
+**Ki tudok vonni több OLE objektumot egyszerre?**  
+Igen, az egyes OLE objektumkeretekből az adatok eléréséhez és kinyeréséhez ismételje meg az alakzatok közötti haladást a dia mentén.
+
+**Milyen típusú fájlok kinyerhetők?**  
+Bármely OLE-objektumként beágyazott fájl, például Excel-táblázatok vagy PDF-ek.
+
+**Hogyan tudom elhárítani a kitermelési hibákat?**  
+Ellenőrizd, hogy a shape valóban egy OleObjectFrame, és győződj meg arról, hogy a fájlelérési utak helyesek.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzió érhető el, de a folyamatos vagy kereskedelmi célú felhasználáshoz licencre lesz szükséged.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

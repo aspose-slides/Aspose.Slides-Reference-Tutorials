@@ -184,16 +184,21 @@ Trong hướng dẫn này, bạn đã học cách tận dụng **Aspose.Slides c
 Sẵn sàng bắt đầu chưa? Hãy thử áp dụng các giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời để đánh giá mở rộng.
-2. **Làm thế nào để thêm nhiều slide vào bài thuyết trình của tôi?**
-   - Sử dụng `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` để thêm slide mới.
-3. **Nếu kích thước bảng không chính xác sau khi thêm thì sao?**
-   - Kiểm tra lại chiều rộng cột và chiều cao hàng; điều chỉnh nếu cần.
-4. **Có giới hạn số lượng bàn tôi có thể thêm không?**
-   - Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-5. **Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ tiềm ẩn trong quá trình thao tác trình bày.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời để đánh giá mở rộng.
+
+**Làm thế nào để thêm nhiều slide vào bài thuyết trình của tôi?**  
+Sử dụng `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` để thêm slide mới.
+
+**Nếu kích thước bảng không chính xác sau khi thêm thì sao?**  
+Kiểm tra lại chiều rộng cột và chiều cao hàng; điều chỉnh nếu cần.
+
+**Có giới hạn số lượng bàn tôi có thể thêm không?**  
+Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ tiềm ẩn trong quá trình thao tác trình bày.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

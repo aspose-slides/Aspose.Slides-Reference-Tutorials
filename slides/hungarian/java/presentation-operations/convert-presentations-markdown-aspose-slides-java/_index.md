@@ -156,16 +156,20 @@ Szakértelmed elmélyítéséhez érdemes lehet az Aspose.Slides további funkci
 
 ## GYIK szekció
 
-1. **Konvertálhatok prezentációkat a PPTX-től eltérő formátumból?**
-   - Igen, az Aspose.Slides számos formátumot támogat, például a PPT-t és a PDF-et a konverziókhoz.
-2. **Mi van, ha az átalakított Markdown nem néz ki jól?**
-   - Ellenőrizd az exportálási beállításokat, és győződj meg róla, hogy a megfelelőket választottad ki. `MarkdownExportType`.
-3. **Hogyan kezeljem a nagyméretű prezentációkat a konvertálás során?**
-   - Fontolja meg a prezentációk felosztását vagy a JVM memóriafoglalásának növelését.
-4. **Automatizálható ez a módszer egy CI/CD folyamatban?**
-   - Abszolút! Az Aspose.Slides integrálható build szkriptekbe az automatizálás érdekében.
-5. **Van támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+**Konvertálhatok prezentációkat a PPTX-től eltérő formátumból?**  
+Igen, az Aspose.Slides számos formátumot támogat, például a PPT-t és a PDF-et a konverziókhoz.
+
+**Mi van, ha az átalakított Markdown nem néz ki jól?**  
+Ellenőrizd az exportálási beállításokat, és győződj meg róla, hogy a megfelelőket választottad ki. `MarkdownExportType`.
+
+**Hogyan kezeljem a nagyméretű prezentációkat a konvertálás során?**  
+Fontolja meg a prezentációk felosztását vagy a JVM memóriafoglalásának növelését.
+
+**Automatizálható ez a módszer egy CI/CD folyamatban?**  
+Abszolút! Az Aspose.Slides integrálható build szkriptekbe az automatizálás érdekében.
+
+**Van támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/).

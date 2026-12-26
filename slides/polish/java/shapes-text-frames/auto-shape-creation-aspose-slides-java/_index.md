@@ -162,20 +162,20 @@ Teraz wiesz, jak tworzyć i formatować Autokształty w Javie za pomocą Aspose.
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami.
 
-2. **Jak sformatować tekst w autoksztacie?**
-   - Używać `IPortion` obiekty i konfigurować właściwości takie jak `FillFormat`, `Color`itd.
+**Jak sformatować tekst w autoksztacie?**  
+Używać `IPortion` obiekty i konfigurować właściwości takie jak `FillFormat`, `Color`itd.
 
-3. **Czy można uzyskać dostęp do wszystkich slajdów prezentacji?**
-   - Zdecydowanie, użyj `getSlides()` metoda umożliwiająca przeglądanie każdego slajdu.
+**Czy można uzyskać dostęp do wszystkich slajdów prezentacji?**  
+Zdecydowanie, użyj `getSlides()` metoda umożliwiająca przeglądanie każdego slajdu.
 
-4. **Jakie są obsługiwane typy automatycznego dopasowania tekstu?**
-   - Opcje obejmują `Shape`, `Text` (dostosowuje rozmiar czcionki) i `None`.
+**Jakie są obsługiwane typy automatycznego dopasowania tekstu?**  
+Opcje obejmują `Shape`, `Text` (dostosowuje rozmiar czcionki) i `None`.
 
-5. **Jak mogę zintegrować Aspose.Slides z innymi aplikacjami?**
-   - Wykorzystaj zgodność interfejsu API Java platformy Aspose, aby nawiązać połączenie z bazami danych, usługami sieciowymi lub systemami plików.
+**Jak mogę zintegrować Aspose.Slides z innymi aplikacjami?**  
+Wykorzystaj zgodność interfejsu API Java platformy Aspose, aby nawiązać połączenie z bazami danych, usługami sieciowymi lub systemami plików.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

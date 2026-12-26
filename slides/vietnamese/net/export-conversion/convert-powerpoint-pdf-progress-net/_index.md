@@ -120,16 +120,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Khám phá thêm các tính năng của Aspose.Slides hoặc cân nhắc tích hợp các thư viện bổ sung để mở rộng chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides trên Windows?**
-   - Sử dụng NuGet Package Manager UI hoặc .NET CLI như được hiển thị trong phần thiết lập.
-2. **Tính năng này có thể xử lý hiệu quả các bài thuyết trình lớn không?**
-   - Có, với các thiết lập quản lý và tối ưu hóa tài nguyên phù hợp.
-3. **Một số vấn đề thường gặp trong quá trình chuyển đổi là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và tài nguyên được xử lý đúng cách để tránh trường hợp ngoại lệ.
-4. **Làm thế nào tôi có thể tích hợp Aspose.Slides vào ứng dụng web?**
-   - Sử dụng nền tảng .NET Core để kết hợp các chức năng Aspose vào các dự án ASP.NET của bạn.
-5. **Ngoài PDF, Aspose.Slides có thể chuyển đổi sang những định dạng nào khác?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm hình ảnh, HTML, v.v.
+
+**Làm thế nào để cài đặt Aspose.Slides trên Windows?**  
+Sử dụng NuGet Package Manager UI hoặc .NET CLI như được hiển thị trong phần thiết lập.
+
+**Tính năng này có thể xử lý hiệu quả các bài thuyết trình lớn không?**  
+Có, với các thiết lập quản lý và tối ưu hóa tài nguyên phù hợp.
+
+**Một số vấn đề thường gặp trong quá trình chuyển đổi là gì?**  
+Đảm bảo đường dẫn tệp chính xác và tài nguyên được xử lý đúng cách để tránh trường hợp ngoại lệ.
+
+**Làm thế nào tôi có thể tích hợp Aspose.Slides vào ứng dụng web?**  
+Sử dụng nền tảng .NET Core để kết hợp các chức năng Aspose vào các dự án ASP.NET của bạn.
+
+**Ngoài PDF, Aspose.Slides có thể chuyển đổi sang những định dạng nào khác?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm hình ảnh, HTML, v.v.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Slides .NET](https://reference.aspose.com/slides/net/)

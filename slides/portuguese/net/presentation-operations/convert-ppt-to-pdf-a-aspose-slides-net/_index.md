@@ -146,16 +146,21 @@ Neste tutorial, exploramos como salvar apresentações do PowerPoint como docume
 **Próximos passos:** Tente implementar essas soluções em um pequeno projeto para entender melhor seu impacto.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre PDF/A-1a e PDF/A-1b?**
-   - O PDF/A-1a se concentra no arquivamento, garantindo que os documentos permaneçam inalterados ao longo do tempo, enquanto o PDF/A-1b garante acessibilidade por meio de marcação.
-2. **Como obtenho uma licença para o Aspose.Slides?**
-   - Você pode solicitar um teste gratuito ou comprar uma licença temporária/completa no [Site Aspose](https://purchase.aspose.com/buy).
-3. **Posso usar esta solução no processamento em lote?**
-   - Sim, você pode automatizar o salvamento de várias apresentações iterando sobre arquivos e aplicando esses métodos.
-4. **Aspose.Slides é compatível com todas as versões do .NET?**
-   - É compatível com a maioria dos frameworks .NET mais recentes; sempre verifique a documentação oficial para obter detalhes específicos de compatibilidade.
-5. **Quais são alguns problemas comuns ao converter para formatos PDF/A?**
-   - Podem surgir problemas devido a fontes não suportadas ou metadados ausentes; certifique-se de que seus documentos estejam marcados e configurados corretamente.
+
+**Qual é a diferença entre PDF/A-1a e PDF/A-1b?**  
+O PDF/A-1a se concentra no arquivamento, garantindo que os documentos permaneçam inalterados ao longo do tempo, enquanto o PDF/A-1b garante acessibilidade por meio de marcação.
+
+**Como obtenho uma licença para o Aspose.Slides?**  
+Você pode solicitar um teste gratuito ou comprar uma licença temporária/completa no [Site Aspose](https://purchase.aspose.com/buy).
+
+**Posso usar esta solução no processamento em lote?**  
+Sim, você pode automatizar o salvamento de várias apresentações iterando sobre arquivos e aplicando esses métodos.
+
+**Aspose.Slides é compatível com todas as versões do .NET?**  
+É compatível com a maioria dos frameworks .NET mais recentes; sempre verifique a documentação oficial para obter detalhes específicos de compatibilidade.
+
+**Quais são alguns problemas comuns ao converter para formatos PDF/A?**  
+Podem surgir problemas devido a fontes não suportadas ou metadados ausentes; certifique-se de que seus documentos estejam marcados e configurados corretamente.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

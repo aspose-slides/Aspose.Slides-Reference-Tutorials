@@ -146,20 +146,20 @@ Membuat bagan sunburst dengan Aspose.Slides .NET mudah dilakukan setelah Anda me
 
 ## Bagian FAQ
 
-1. **Apa itu Bagan Sunburst?**
-   - Bagan sunburst secara visual merepresentasikan data hierarkis sebagai cincin konsentris, ideal untuk menunjukkan hubungan antarkategori.
+**Apa itu Bagan Sunburst?**  
+Bagan sunburst secara visual merepresentasikan data hierarkis sebagai cincin konsentris, ideal untuk menunjukkan hubungan antarkategori.
 
-2. **Bisakah saya menyesuaikan warna bagan sinar matahari?**
-   - Ya, Aspose.Slides memungkinkan kustomisasi yang luas, termasuk skema warna untuk berbagai level.
+**Bisakah saya menyesuaikan warna bagan sinar matahari?**  
+Ya, Aspose.Slides memungkinkan kustomisasi yang luas, termasuk skema warna untuk berbagai level.
 
-3. **Apakah mungkin untuk mengintegrasikan grafik sunburst dengan umpan data langsung?**
-   - Meskipun integrasi langsung tidak tersedia, Anda dapat memperbarui data secara manual atau melalui skrip.
+**Apakah mungkin untuk mengintegrasikan grafik sunburst dengan umpan data langsung?**  
+Meskipun integrasi langsung tidak tersedia, Anda dapat memperbarui data secara manual atau melalui skrip.
 
-4. **Bagaimana cara menangani himpunan data besar dalam bagan sunburst?**
-   - Sederhanakan dengan menggabungkan kategori dan berfokus pada hierarki utama untuk menjaga keterbacaan.
+**Bagaimana cara menangani himpunan data besar dalam bagan sunburst?**  
+Sederhanakan dengan menggabungkan kategori dan berfokus pada hierarki utama untuk menjaga keterbacaan.
 
-5. **Apa sajakah alternatif Aspose.Slides untuk membuat bagan dalam .NET?**
-   - Pustaka lainnya termasuk Microsoft Office Interop, Open XML SDK, dan alat pihak ketiga seperti DevExpress atau Telerik.
+**Apa sajakah alternatif Aspose.Slides untuk membuat bagan dalam .NET?**  
+Pustaka lainnya termasuk Microsoft Office Interop, Open XML SDK, dan alat pihak ketiga seperti DevExpress atau Telerik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

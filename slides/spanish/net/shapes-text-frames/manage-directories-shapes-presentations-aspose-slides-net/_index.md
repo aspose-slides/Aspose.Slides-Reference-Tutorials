@@ -145,20 +145,20 @@ Al integrar las técnicas de esta guía, podrá gestionar directorios de forma e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.Slides?**
-   - Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
+**¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
+Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
 
-2. **¿Puedo utilizar Aspose.Slides en un proyecto comercial?**
-   - Sí, después de comprar una licencia válida de la [Página de compra](https://purchase.aspose.com/buy).
+**¿Puedo utilizar Aspose.Slides en un proyecto comercial?**  
+Sí, después de comprar una licencia válida de la [Página de compra](https://purchase.aspose.com/buy).
 
-3. **¿Qué pasa si la creación de mi directorio falla debido a los permisos?**
-   - Asegúrese de que su aplicación tenga los permisos de sistema de archivos necesarios para la ruta de destino.
+**¿Qué pasa si la creación de mi directorio falla debido a los permisos?**  
+Asegúrese de que su aplicación tenga los permisos de sistema de archivos necesarios para la ruta de destino.
 
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice los métodos integrados de Aspose.Slides para administrar recursos y optimizar el uso de la memoria.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice los métodos integrados de Aspose.Slides para administrar recursos y optimizar el uso de la memoria.
 
-5. **¿Es posible agregar varias imágenes como formas en una sola presentación?**
-   - ¡Por supuesto! Itera tu colección de imágenes y aplica la misma lógica para cada una.
+**¿Es posible agregar varias imágenes como formas en una sola presentación?**  
+¡Por supuesto! Itera tu colección de imágenes y aplica la misma lógica para cada una.
 
 ## Recursos
 - **Documentación:** [Referencia de la API de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

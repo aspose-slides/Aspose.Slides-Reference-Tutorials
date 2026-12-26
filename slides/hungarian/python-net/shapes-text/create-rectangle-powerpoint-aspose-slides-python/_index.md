@@ -95,16 +95,22 @@ Megtanultad, hogyan hozhatsz létre egy egyszerű téglalapot PowerPointban az A
 Érdemes lehet mélyebben is elmerülni az Aspose.Slides dokumentációjában, ahol olyan haladó funkciókat találsz, mint a szöveg hozzáadása alakzatokhoz, stílusok alkalmazása, vagy akár diák képpé konvertálása.
 **Cselekvésre ösztönzés**Kísérletezz ezzel a szkripttel az alakzat tulajdonságainak módosításával, és nézd meg, milyen kreatív prezentációkat tudsz készíteni!
 ## GYIK szekció
-1. **Hogyan adhatok hozzá több alakzatot egy diához?**
-   - Használd a `add_auto_shape` metódust többször is különböző alakzatokhoz vagy pozíciókhoz.
-2. **Használhatom az Aspose.Slides-t meglévő PPT fájlok szerkesztésére?**
-   - Igen, betölt egy meglévő fájlt az elérési útjának átadásával `Presentation` konstruktőr.
-3. **Milyen más alakzattípusok érhetők el az Aspose.Slides-ban?**
-   - téglalapok mellett ellipsziseket, vonalakat és egyebeket is létrehozhat hasonló módszerekkel.
-4. **Hogyan tudom megváltoztatni egy téglalap kitöltőszínét?**
-   - Miután létrehoztunk egy alakzatot, hozzáférhetünk hozzá `fill_format` tulajdonság a színek beállításához.
-5. **Van mód arra, hogy a PowerPoint prezentációkat teljesen automatizáljam az Aspose.Slides Pythonnal?**
-   - Igen, a diák létrehozásának és kezelésének szinte minden aspektusát programozottan kezelheted.
+
+**Hogyan adhatok hozzá több alakzatot egy diához?**  
+Használd a `add_auto_shape` metódust többször is különböző alakzatokhoz vagy pozíciókhoz.
+
+**Használhatom az Aspose.Slides-t meglévő PPT fájlok szerkesztésére?**  
+Igen, betölt egy meglévő fájlt az elérési útjának átadásával `Presentation` konstruktőr.
+
+**Milyen más alakzattípusok érhetők el az Aspose.Slides-ban?**  
+téglalapok mellett ellipsziseket, vonalakat és egyebeket is létrehozhat hasonló módszerekkel.
+
+**Hogyan tudom megváltoztatni egy téglalap kitöltőszínét?**  
+Miután létrehoztunk egy alakzatot, hozzáférhetünk hozzá `fill_format` tulajdonság a színek beállításához.
+
+**Van mód arra, hogy a PowerPoint prezentációkat teljesen automatizáljam az Aspose.Slides Pythonnal?**  
+Igen, a diák létrehozásának és kezelésének szinte minden aspektusát programozottan kezelheted.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/python-net/)

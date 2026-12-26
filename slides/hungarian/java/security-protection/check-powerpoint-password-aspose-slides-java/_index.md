@@ -156,16 +156,20 @@ Készen állsz a megvalósításra? Merülj el a kódban, és nézd meg működ�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
-2. **Hogyan tudom beállítani az Aspose.Slides-t a projektemben?**
-   - Kövesd a fent megadott Maven vagy Gradle függőségi utasításokat.
-3. **Használhatom az Aspose.Slides-t vásárlás nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
-4. **Mit tegyek, ha a jelszó ellenőrzése sikertelen?**
-   - Győződjön meg arról, hogy az elérési út és a jelszó helyes. Ellenőrizze a gyakori hibákat, például az elgépeléseket vagy a helytelen fájlelérési utakat.
-5. **Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat?**
-   - Teljesítményre van optimalizálva, de a feldolgozás során mindig figyelje az erőforrás-felhasználást.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
+
+**Hogyan tudom beállítani az Aspose.Slides-t a projektemben?**  
+Kövesd a fent megadott Maven vagy Gradle függőségi utasításokat.
+
+**Használhatom az Aspose.Slides-t vásárlás nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
+
+**Mit tegyek, ha a jelszó ellenőrzése sikertelen?**  
+Győződjön meg arról, hogy az elérési út és a jelszó helyes. Ellenőrizze a gyakori hibákat, például az elgépeléseket vagy a helytelen fájlelérési utakat.
+
+**Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat?**  
+Teljesítményre van optimalizálva, de a feldolgozás során mindig figyelje az erőforrás-felhasználást.
 
 ## Erőforrás
 

@@ -163,16 +163,20 @@ Bạn đã sẵn sàng bắt đầu tạo SVG từ bài thuyết trình của m�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc CLI như đã nêu ở trên.
-2. **Tôi có thể chuyển đổi các slide khác ngoài slide đầu tiên không?**
-   - Có, truy cập bất kỳ slide nào bằng cách sử dụng `pres.Slides[index]` Ở đâu `index` là vị trí slide bạn mong muốn.
-3. **Aspose.Slides có thể xử lý những định dạng tệp nào để nhập và xuất?**
-   - Nó hỗ trợ nhiều định dạng trình bày khác nhau như PPT, PPTX, v.v.
-4. **Sử dụng Aspose.Slides cho .NET có mất phí không?**
-   - Có bản dùng thử miễn phí, với các tùy chọn cấp phép tạm thời hoặc đầy đủ tùy theo nhu cầu của bạn.
-5. **Tôi cần lưu ý những cân nhắc nào về hiệu suất khi làm việc với các bài thuyết trình lớn?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý hàng loạt để đạt hiệu quả.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng NuGet Package Manager hoặc CLI như đã nêu ở trên.
+
+**Tôi có thể chuyển đổi các slide khác ngoài slide đầu tiên không?**  
+Có, truy cập bất kỳ slide nào bằng cách sử dụng `pres.Slides[index]` Ở đâu `index` là vị trí slide bạn mong muốn.
+
+**Aspose.Slides có thể xử lý những định dạng tệp nào để nhập và xuất?**  
+Nó hỗ trợ nhiều định dạng trình bày khác nhau như PPT, PPTX, v.v.
+
+**Sử dụng Aspose.Slides cho .NET có mất phí không?**  
+Có bản dùng thử miễn phí, với các tùy chọn cấp phép tạm thời hoặc đầy đủ tùy theo nhu cầu của bạn.
+
+**Tôi cần lưu ý những cân nhắc nào về hiệu suất khi làm việc với các bài thuyết trình lớn?**  
+Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý hàng loạt để đạt hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

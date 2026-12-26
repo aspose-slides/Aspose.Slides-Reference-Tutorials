@@ -140,20 +140,20 @@ Esplora ulteriori funzionalità di Aspose.Slides consultando [documentazione](ht
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?**  
-   Si tratta di una libreria che consente agli sviluppatori di creare, modificare, convertire e manipolare le presentazioni di PowerPoint a livello di programmazione utilizzando C# e altri linguaggi .NET.
+**Che cos'è Aspose.Slides per .NET?**  
+Si tratta di una libreria che consente agli sviluppatori di creare, modificare, convertire e manipolare le presentazioni di PowerPoint a livello di programmazione utilizzando C# e altri linguaggi .NET.
 
-2. **Posso utilizzare Aspose.Slides senza acquistarlo?**  
-   Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per scopi di valutazione.
+**Posso utilizzare Aspose.Slides senza acquistarlo?**  
+Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per scopi di valutazione.
 
-3. **Come posso aggiornare i contenuti SmartArt a livello di programmazione?**  
-   Dopo aver effettuato l'accesso alla forma SmartArt come dimostrato, è possibile utilizzare vari metodi forniti da `ISmartArt` per modificarne il contenuto.
+**Come posso aggiornare i contenuti SmartArt a livello di programmazione?**  
+Dopo aver effettuato l'accesso alla forma SmartArt come dimostrato, è possibile utilizzare vari metodi forniti da `ISmartArt` per modificarne il contenuto.
 
-4. **Quali formati di file supporta Aspose.Slides?**  
-   Supporta un'ampia gamma di formati di presentazione, tra cui PPT, PPTX e ODP.
+**Quali formati di file supporta Aspose.Slides?**  
+Supporta un'ampia gamma di formati di presentazione, tra cui PPT, PPTX e ODP.
 
-5. **Ci sono delle limitazioni con la versione di prova?**  
-   La versione di prova potrebbe presentare alcune restrizioni, come la filigrana o limitazioni delle funzionalità, per valutare tutte le funzionalità della libreria.
+**Ci sono delle limitazioni con la versione di prova?**  
+La versione di prova potrebbe presentare alcune restrizioni, come la filigrana o limitazioni delle funzionalità, per valutare tutte le funzionalità della libreria.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

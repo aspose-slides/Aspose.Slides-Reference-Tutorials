@@ -125,20 +125,20 @@ Pronto para experimentar? Explore os recursos abaixo e comece a implementar suas
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar qualquer fonte para conversão?**
-   Sim, desde que a fonte esteja instalada no seu sistema ou disponível no contexto do aplicativo.
+**Posso usar qualquer fonte para conversão?**  
+Sim, desde que a fonte esteja instalada no seu sistema ou disponível no contexto do aplicativo.
 
-2. **E se meu HTML convertido não for exibido corretamente?**
-   Certifique-se de que todas as fontes estejam corretamente incorporadas e que os caminhos para os recursos estejam corretos.
+**E se meu HTML convertido não for exibido corretamente?**  
+Certifique-se de que todas as fontes estejam corretamente incorporadas e que os caminhos para os recursos estejam corretos.
 
-3. **Como lidar com apresentações grandes durante a conversão?**
-   Considere dividir arquivos grandes em seções menores para conversões mais gerenciáveis.
+**Como lidar com apresentações grandes durante a conversão?**  
+Considere dividir arquivos grandes em seções menores para conversões mais gerenciáveis.
 
-4. **É possível automatizar esse processo?**
-   Com certeza! Você pode criar um script para o processo de conversão usando os recursos de automação do .NET.
+**É possível automatizar esse processo?**  
+Com certeza! Você pode criar um script para o processo de conversão usando os recursos de automação do .NET.
 
-5. **Posso alterar fontes dinamicamente com base no conteúdo?**
-   Sim, mas você precisará implementar lógica adicional para lidar com alterações de fonte programaticamente.
+**Posso alterar fontes dinamicamente com base no conteúdo?**  
+Sim, mas você precisará implementar lógica adicional para lidar com alterações de fonte programaticamente.
 
 ## Recursos
 

@@ -142,16 +142,21 @@ Aby odkryć więcej funkcji, takich jak eksportowanie animacji i klonowanie slaj
 Gotowy, aby to wypróbować? Odwiedź zasoby poniżej i zacznij wdrażać już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest rasteryzacja w konwersji PDF?** 
-   Rasteryzacja zamienia tekst na obrazy, zapewniając, że nieobsługiwane czcionki będą wyświetlane poprawnie.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   Tak, bezpłatna wersja próbna pozwala na zapoznanie się z funkcjami programu.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   W miarę możliwości stosuj praktyki zarządzania pamięcią oraz przetwarzanie wsadowe.
-4. **Jakie są typowe problemy z konwersją?**
-   Często występują problemy z renderowaniem czcionek i błędami ścieżek plików.
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla Java?**
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki.
+
+**Czym jest rasteryzacja w konwersji PDF?**  
+Rasteryzacja zamienia tekst na obrazy, zapewniając, że nieobsługiwane czcionki będą wyświetlane poprawnie.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, bezpłatna wersja próbna pozwala na zapoznanie się z funkcjami programu.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+W miarę możliwości stosuj praktyki zarządzania pamięcią oraz przetwarzanie wsadowe.
+
+**Jakie są typowe problemy z konwersją?**  
+Często występują problemy z renderowaniem czcionek i błędami ścieżek plików.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -177,20 +177,21 @@ Nous avons exploré la configuration de présentations, l'accès aux graphiques,
 Pour aller plus loin, explorez le vaste [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) ou essayez de nouveaux défis avec la bibliothèque.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Utilisez les dépendances Maven ou Gradle comme indiqué ci-dessus, ou téléchargez directement depuis le [Site Web d'Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Puis-je modifier plusieurs graphiques dans une seule présentation ?**
-   - Oui, parcourez les diapositives et les formes pour accéder à plusieurs graphiques.
+**Comment installer Aspose.Slides pour Java ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué ci-dessus, ou téléchargez directement depuis le [Site Web d'Aspose](https://releases.aspose.com/slides/java/).
 
-3. **Que faire si les lignes de repère ne sont pas visibles ?**
-   - Assurez-vous que les étiquettes de données ont `showLeaderLines` défini sur vrai.
+**Puis-je modifier plusieurs graphiques dans une seule présentation ?**  
+Oui, parcourez les diapositives et les formes pour accéder à plusieurs graphiques.
 
-4. **Comment résoudre les problèmes d’installation ?**
-   - Vérifiez que les versions de dépendance correspondent à la configuration de votre projet ; consultez [Forums Aspose](https://forum.aspose.com/c/slides/11) pour le soutien.
+**Que faire si les lignes de repère ne sont pas visibles ?**  
+Assurez-vous que les étiquettes de données ont `showLeaderLines` défini sur vrai.
 
-5. **Aspose.Slides Java est-il compatible avec tous les formats PowerPoint ?**
-   - Il prend en charge différents formats, dont PPT et PPTX. Consultez la documentation pour plus de détails.
+**Comment résoudre les problèmes d’installation ?**  
+Vérifiez que les versions de dépendance correspondent à la configuration de votre projet ; consultez [Forums Aspose](https://forum.aspose.com/c/slides/11) pour le soutien.
+
+**Aspose.Slides Java est-il compatible avec tous les formats PowerPoint ?**  
+Il prend en charge différents formats, dont PPT et PPTX. Consultez la documentation pour plus de détails.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

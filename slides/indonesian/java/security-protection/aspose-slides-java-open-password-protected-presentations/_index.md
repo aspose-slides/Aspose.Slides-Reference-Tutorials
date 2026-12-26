@@ -134,16 +134,20 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kata sandi yang salah?**
-   - Pastikan kata sandi sudah benar dan coba lagi. Pertimbangkan untuk menambahkan penanganan kesalahan untuk kegagalan autentikasi.
-2. **Bisakah Aspose.Slides menangani format file lain?**
-   - Ya, ia mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
-3. **Apakah ada perbedaan kinerja dengan presentasi besar?**
-   - Kinerja dapat bervariasi; pertimbangkan untuk mengoptimalkan kode Anda seperti yang dibahas di bagian kinerja.
-4. **Apa saja masalah umum saat membuka file yang dilindungi?**
-   - Masalah umum termasuk jalur atau kata sandi yang salah. Verifikasi hal ini sebelum memecahkan masalah lebih lanjut.
-5. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fitur dasar.
+**Bagaimana cara menangani kata sandi yang salah?**  
+Pastikan kata sandi sudah benar dan coba lagi. Pertimbangkan untuk menambahkan penanganan kesalahan untuk kegagalan autentikasi.
+
+**Bisakah Aspose.Slides menangani format file lain?**  
+Ya, ia mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
+
+**Apakah ada perbedaan kinerja dengan presentasi besar?**  
+Kinerja dapat bervariasi; pertimbangkan untuk mengoptimalkan kode Anda seperti yang dibahas di bagian kinerja.
+
+**Apa saja masalah umum saat membuka file yang dilindungi?**  
+Masalah umum termasuk jalur atau kata sandi yang salah. Verifikasi hal ini sebelum memecahkan masalah lebih lanjut.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fitur dasar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -156,20 +156,20 @@ Javasoljuk, hogy próbálja ki ezeket a megoldásokat saját projektjeiben. Fede
 
 ## GYIK szekció
 
-1. **Mi a minimális .NET verzió, amire szüksége van az Aspose.Slides használatához?**
-   - A függvénytár a .NET Framework 4.5-ös vagy újabb verzióját támogatja.
+**Mi a minimális .NET verzió, amire szüksége van az Aspose.Slides használatához?**  
+A függvénytár a .NET Framework 4.5-ös vagy újabb verzióját támogatja.
 
-2. **Beállíthatom a lábléc láthatóságát egy több fő diát tartalmazó prezentációban?**
-   - Igen, az egyes fő diákon végighaladva egyenként alkalmazza a beállításokat.
+**Beállíthatom a lábléc láthatóságát egy több fő diát tartalmazó prezentációban?**  
+Igen, az egyes fő diákon végighaladva egyenként alkalmazza a beállításokat.
 
-3. **Hogyan kezeljem a prezentációkat fő dia nélkül?**
-   - Létrehozhatsz egyet a következővel: `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Hogyan kezeljem a prezentációkat fő dia nélkül?**  
+Létrehozhatsz egyet a következővel: `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Mi van, ha a lábléc szövege nem látható a láthatóság beállítása után?**
-   - Győződjön meg arról, hogy a lábléc tartalma helyesen van beállítva minden mester- és elrendezésdián.
+**Mi van, ha a lábléc szövege nem látható a láthatóság beállítása után?**  
+Győződjön meg arról, hogy a lábléc tartalma helyesen van beállítva minden mester- és elrendezésdián.
 
-5. **Van mód az Aspose.Slides tesztelésére anélkül, hogy azonnal megvásárolnám?**
-   - Igen, kezdje egy ingyenes próbaverzióval, vagy kérjen ideiglenes licencet kiértékelési célokra.
+**Van mód az Aspose.Slides tesztelésére anélkül, hogy azonnal megvásárolnám?**  
+Igen, kezdje egy ingyenes próbaverzióval, vagy kérjen ideiglenes licencet kiértékelési célokra.
 
 ## Erőforrás
 

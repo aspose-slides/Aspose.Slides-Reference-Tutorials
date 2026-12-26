@@ -151,16 +151,20 @@ Explore other features of Aspose.Slides to further customize your presentations 
 
 ## FAQ Section
 
-1. **What is the best Python version for using Aspose.Slides?**
-   - Python 3.6 or later is recommended for compatibility.
-2. **Can I animate charts in existing PowerPoint files?**
-   - Yes, you can load and modify existing presentations as shown in this tutorial.
-3. **How do I obtain a license for Aspose.Slides?**
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) or purchase a full license from their site.
-4. **What if my chart isn't the first shape on the slide?**
-   - Adjust the `shapes` index to target your specific chart.
-5. **How do I handle errors during animation?**
-   - Ensure your paths and indices are correct, and refer to Aspose documentation for troubleshooting tips.
+**What is the best Python version for using Aspose.Slides?**  
+Python 3.6 or later is recommended for compatibility.
+
+**Can I animate charts in existing PowerPoint files?**  
+Yes, you can load and modify existing presentations as shown in this tutorial.
+
+**How do I obtain a license for Aspose.Slides?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) or purchase a full license from their site.
+
+**What if my chart isn't the first shape on the slide?**  
+Adjust the `shapes` index to target your specific chart.
+
+**How do I handle errors during animation?**  
+Ensure your paths and indices are correct, and refer to Aspose documentation for troubleshooting tips.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

@@ -154,20 +154,20 @@ Ao seguir este tutorial, você aprendeu a personalizar as propriedades de fonte 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para criar, modificar e gerenciar apresentações do PowerPoint programaticamente usando Python.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para criar, modificar e gerenciar apresentações do PowerPoint programaticamente usando Python.
 
-2. **Como aplico diferentes estilos de fonte à minha tabela de dados do gráfico?**
-   - Use o `font_name` propriedade dentro `portion_format` para definir fontes específicas como Arial ou Times New Roman.
+**Como aplico diferentes estilos de fonte à minha tabela de dados do gráfico?**  
+Use o `font_name` propriedade dentro `portion_format` para definir fontes específicas como Arial ou Times New Roman.
 
-3. **Posso usar o Aspose.Slides gratuitamente?**
-   - Você pode baixar e usar uma versão de teste com limitações. Uma licença temporária está disponível para uso prolongado durante o desenvolvimento.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Você pode baixar e usar uma versão de teste com limitações. Uma licença temporária está disponível para uso prolongado durante o desenvolvimento.
 
-4. **É possível alterar a cor da fonte das tabelas de dados do gráfico?**
-   - Sim, ajuste `portion_format.fill_format.fill_type` e defina as cores desejadas usando valores RGB.
+**É possível alterar a cor da fonte das tabelas de dados do gráfico?**  
+Sim, ajuste `portion_format.fill_format.fill_type` e defina as cores desejadas usando valores RGB.
 
-5. **Como lidar com erros ao personalizar fontes no Aspose.Slides?**
-   - Certifique-se de que todas as propriedades estejam referenciadas e inicializadas corretamente antes de aplicá-las. Verifique se há atualizações ou patches na biblioteca se os problemas persistirem.
+**Como lidar com erros ao personalizar fontes no Aspose.Slides?**  
+Certifique-se de que todas as propriedades estejam referenciadas e inicializadas corretamente antes de aplicá-las. Verifique se há atualizações ou patches na biblioteca se os problemas persistirem.
 
 ## Recursos
 

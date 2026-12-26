@@ -195,13 +195,17 @@ Siguiendo este tutorial, aprendió a agregar y personalizar marcos de objetos OL
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo incrustar archivos PDF usando Aspose.Slides?**
-   - Sí, siguiendo pasos similares para incrustar documentos de Excel o Word.
-2. **¿Cómo manejo presentaciones grandes con muchos objetos OLE?**
-   - Optimice su código para la gestión de memoria y considere dividir la presentación si es necesario.
-3. **¿Qué formatos de archivos son compatibles con la incrustación de objetos OLE?**
-   - Aspose.Slides admite una variedad de formatos de archivos, incluidos Excel, Word, PDF y más.
-4. **¿Es posible editar documentos incrustados directamente en PowerPoint?**
-   - Si bien puede interactuar con el documento incrustado, para editarlo es necesario abrir el formato de archivo original.
-5. **¿Puedo usar Aspose.Slides para .NET sin una licencia?**
-   - Puedes probarlo con limitaciones; al adquirir una licencia se eliminan las marcas de agua y se desbloquea la funcionalidad completa.
+**¿Puedo incrustar archivos PDF usando Aspose.Slides?**  
+Sí, siguiendo pasos similares para incrustar documentos de Excel o Word.
+
+**¿Cómo manejo presentaciones grandes con muchos objetos OLE?**  
+Optimice su código para la gestión de memoria y considere dividir la presentación si es necesario.
+
+**¿Qué formatos de archivos son compatibles con la incrustación de objetos OLE?**  
+Aspose.Slides admite una variedad de formatos de archivos, incluidos Excel, Word, PDF y más.
+
+**¿Es posible editar documentos incrustados directamente en PowerPoint?**  
+Si bien puede interactuar con el documento incrustado, para editarlo es necesario abrir el formato de archivo original.
+
+**¿Puedo usar Aspose.Slides para .NET sin una licencia?**  
+Puedes probarlo con limitaciones; al adquirir una licencia se eliminan las marcas de agua y se desbloquea la funcionalidad completa.

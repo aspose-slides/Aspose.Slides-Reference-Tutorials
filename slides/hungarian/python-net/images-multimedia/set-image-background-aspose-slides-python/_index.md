@@ -155,16 +155,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Pró
 
 ## GYIK szekció
 
-1. **Bármilyen képformátumot használhatok dia hátterekhez?**
-   - Igen, de győződjön meg arról, hogy kompatibilis a PowerPoint által támogatott formátumokkal.
-2. **Hogyan alkalmazhatok hátteret több diára?**
-   - Ismételje végig a kívánt diákat, és állítsa be a hátteret egyenként.
-3. **Milyen gyakori hibákat követünk el, amikor képet állítunk be háttérként?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak vagy a nem támogatott képformátumok.
-4. **Használhatom az Aspose.Slides-t kötegelt feldolgozáshoz?**
-   - Abszolút! Támogatja a kötegelt műveleteket a munkafolyamatok egyszerűsítése érdekében.
-5. **Van mód a változtatások előnézetére a prezentáció mentése előtt?**
-   - Bár közvetlen előnézetek nem érhetők el, a mintafájlokkal való tesztelés segíthet az eredmények vizualizálásában.
+**Bármilyen képformátumot használhatok dia hátterekhez?**  
+Igen, de győződjön meg arról, hogy kompatibilis a PowerPoint által támogatott formátumokkal.
+
+**Hogyan alkalmazhatok hátteret több diára?**  
+Ismételje végig a kívánt diákat, és állítsa be a hátteret egyenként.
+
+**Milyen gyakori hibákat követünk el, amikor képet állítunk be háttérként?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak vagy a nem támogatott képformátumok.
+
+**Használhatom az Aspose.Slides-t kötegelt feldolgozáshoz?**  
+Abszolút! Támogatja a kötegelt műveleteket a munkafolyamatok egyszerűsítése érdekében.
+
+**Van mód a változtatások előnézetére a prezentáció mentése előtt?**  
+Bár közvetlen előnézetek nem érhetők el, a mintafájlokkal való tesztelés segíthet az eredmények vizualizálásában.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

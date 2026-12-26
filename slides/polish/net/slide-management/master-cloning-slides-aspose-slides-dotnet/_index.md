@@ -151,16 +151,20 @@ Poznaj dodatkowe funkcje Aspose.Slides, takie jak przejścia slajdów i animacje
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między `AddClone` I `InsertClone`?**
-   - `AddClone` dołącza sklonowany slajd na końcu, podczas gdy `InsertClone` umieszcza go pod określonym indeksem.
-2. **Czy mogę klonować slajdy z jednej prezentacji do drugiej?**
-   - Tak, możesz przenosić slajdy między prezentacjami, wykonując dodatkowe czynności, których nie omówiono w tym samouczku.
-3. **Jak mogę się upewnić, że Aspose.Slides został zainstalowany poprawnie?**
-   - Sprawdź instalację za pomocą Menedżera pakietów NuGet lub sprawdź odniesienia projektu dla pakietu.
-4. **Co zrobić, jeśli sklonowany slajd wygląda inaczej niż oczekiwano?**
-   - Upewnij się, że wszystkie treści i style są prawidłowo odwoływane w operacjach klonowania.
-5. **Czy istnieją jakieś ograniczenia w klonowaniu preparatów?**
-   - Wydajność może się różnić w przypadku bardzo dużych prezentacji; warto rozważyć podzielenie zadań na mniejsze, łatwiejsze do opanowania części.
+**Jaka jest różnica między `AddClone` I `InsertClone`?**  
+`AddClone` dołącza sklonowany slajd na końcu, podczas gdy `InsertClone` umieszcza go pod określonym indeksem.
+
+**Czy mogę klonować slajdy z jednej prezentacji do drugiej?**  
+Tak, możesz przenosić slajdy między prezentacjami, wykonując dodatkowe czynności, których nie omówiono w tym samouczku.
+
+**Jak mogę się upewnić, że Aspose.Slides został zainstalowany poprawnie?**  
+Sprawdź instalację za pomocą Menedżera pakietów NuGet lub sprawdź odniesienia projektu dla pakietu.
+
+**Co zrobić, jeśli sklonowany slajd wygląda inaczej niż oczekiwano?**  
+Upewnij się, że wszystkie treści i style są prawidłowo odwoływane w operacjach klonowania.
+
+**Czy istnieją jakieś ograniczenia w klonowaniu preparatów?**  
+Wydajność może się różnić w przypadku bardzo dużych prezentacji; warto rozważyć podzielenie zadań na mniejsze, łatwiejsze do opanowania części.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/)

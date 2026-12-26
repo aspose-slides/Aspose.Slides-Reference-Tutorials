@@ -143,20 +143,21 @@ Grafiklerde satır ve sütunları değiştirme **Java için Aspose.Slides** iş 
 Sunumlarınızı daha da geliştirmek için animasyon ekleme veya grafik stillerini özelleştirme gibi Aspose.Slides'ın diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) ve bir tane talep etmek için talimatları izleyin.
-   
-2. **Bu yöntem diğer grafik tipleriyle de kullanılabilir mi?**
-   - Evet, Aspose.Slides tarafından desteklenen diğer grafik türlerine de benzer mantığı uygulayabilirsiniz.
 
-3. **Veri kaynağım bir PowerPoint dosyası değilse ne olur?**
-   - Bu yöntemleri uygulamadan önce verilerinizi bir sunum formatına oluşturabilir veya aktarabilirsiniz.
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) ve bir tane talep etmek için talimatları izleyin.
 
-4. **JDK 16'dan daha eski Java sürümleri için destek var mı?**
-   - Kontrol et [Aspose belgeleri](https://reference.aspose.com/slides/java/) uyumluluk ayrıntıları için.
+**Bu yöntem diğer grafik tipleriyle de kullanılabilir mi?**  
+Evet, Aspose.Slides tarafından desteklenen diğer grafik türlerine de benzer mantığı uygulayabilirsiniz.
 
-5. **Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**
-   - Danışın [destek forumu](https://forum.aspose.com/c/slides/11) veya rehberlik için resmi belgelere bakın.
+**Veri kaynağım bir PowerPoint dosyası değilse ne olur?**  
+Bu yöntemleri uygulamadan önce verilerinizi bir sunum formatına oluşturabilir veya aktarabilirsiniz.
+
+**JDK 16'dan daha eski Java sürümleri için destek var mı?**  
+Kontrol et [Aspose belgeleri](https://reference.aspose.com/slides/java/) uyumluluk ayrıntıları için.
+
+**Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**  
+Danışın [destek forumu](https://forum.aspose.com/c/slides/11) veya rehberlik için resmi belgelere bakın.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)

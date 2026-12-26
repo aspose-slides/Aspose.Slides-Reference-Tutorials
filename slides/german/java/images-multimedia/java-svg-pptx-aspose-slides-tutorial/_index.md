@@ -152,16 +152,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie SVG-Bilder mit Aspose.Slides für
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen SVG-Designs, erkunden Sie Folienübergänge oder tauchen Sie tiefer in die API-Dokumentation von Aspose ein, um fortgeschrittene Techniken zu erfahren.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen SVG-Dateien um?**
-   - Optimieren Sie den SVG-Inhalt, indem Sie vor dem Einbetten unnötige Metadaten entfernen.
-2. **Kann ich einer einzelnen Folie mehrere SVG-Bilder hinzufügen?**
-   - Ja, separate erstellen `ISvgImage` Objekte und Verwendung `addPictureFrame` für jeden.
-3. **Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Sie über den richtigen Dateipfad und die richtigen Berechtigungen verfügen, und prüfen Sie während des Speichervorgangs, ob Ausnahmen auftreten.
-4. **Gibt es Einschränkungen für SVG in PPTX-Dateien?**
-   - Obwohl Aspose.Slides viele SVG-Funktionen unterstützt, werden einige komplexe Animationen möglicherweise nicht wie erwartet gerendert.
-5. **Wie erhalte ich eine Lizenz für den vollen Funktionsumfang?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie eine temporäre Lizenz an, um alle Funktionen zu testen.
+
+**Wie gehe ich mit großen SVG-Dateien um?**  
+Optimieren Sie den SVG-Inhalt, indem Sie vor dem Einbetten unnötige Metadaten entfernen.
+
+**Kann ich einer einzelnen Folie mehrere SVG-Bilder hinzufügen?**  
+Ja, separate erstellen `ISvgImage` Objekte und Verwendung `addPictureFrame` für jeden.
+
+**Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Sie über den richtigen Dateipfad und die richtigen Berechtigungen verfügen, und prüfen Sie während des Speichervorgangs, ob Ausnahmen auftreten.
+
+**Gibt es Einschränkungen für SVG in PPTX-Dateien?**  
+Obwohl Aspose.Slides viele SVG-Funktionen unterstützt, werden einige komplexe Animationen möglicherweise nicht wie erwartet gerendert.
+
+**Wie erhalte ich eine Lizenz für den vollen Funktionsumfang?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie eine temporäre Lizenz an, um alle Funktionen zu testen.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Slides Java API-Referenz](https://reference.aspose.com/slides/java/)

@@ -105,16 +105,22 @@ In this tutorial, you've learned how to add, retrieve, and remove custom documen
 - Experiment by adding different types of custom properties to suit your project needs.
 We encourage you to try implementing these solutions in your next project. If you have further questions, refer to the [FAQ Section](#faq-section).
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to easily set up the library.
-2. **Can custom properties be of any data type?**
-   - Yes, PowerPoint supports a range of types including strings, integers, and dates.
-3. **What happens if I try to remove a non-existent property?**
-   - The method will raise an error; ensure the property exists before attempting removal.
-4. **Is there a limit to how many custom properties can be added?**
-   - While Aspose.Slides doesn't impose strict limits, practical constraints may arise based on your system's memory.
-5. **How do I update my existing library to a newer version?**
-   - Use `pip install --upgrade aspose.slides` to update to the latest release.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to easily set up the library.
+
+**Can custom properties be of any data type?**  
+Yes, PowerPoint supports a range of types including strings, integers, and dates.
+
+**What happens if I try to remove a non-existent property?**  
+The method will raise an error; ensure the property exists before attempting removal.
+
+**Is there a limit to how many custom properties can be added?**  
+While Aspose.Slides doesn't impose strict limits, practical constraints may arise based on your system's memory.
+
+**How do I update my existing library to a newer version?**  
+Use `pip install --upgrade aspose.slides` to update to the latest release.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

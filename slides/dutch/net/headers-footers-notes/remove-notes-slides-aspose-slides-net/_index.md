@@ -147,20 +147,21 @@ Deze tutorial behandelde het verwijderen van notities van alle dia's met Aspose.
 Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project voor verbeterde efficiëntie!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken en die functies biedt zoals het verwijderen van notities.
 
-2. **Kan ik deze functie gebruiken bij grote presentaties?**
-   - Ja, maar houd rekening met het geheugengebruik en overweeg om dia's indien nodig in batches te verwerken.
+**Wat is Aspose.Slides voor .NET?**  
+Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken en die functies biedt zoals het verwijderen van notities.
 
-3. **Hoe ga ik om met fouten wanneer er op sommige dia's geen notities aanwezig zijn?**
-   - De code controleert of er notities aanwezig zijn voordat deze worden verwijderd, om uitzonderingen te voorkomen.
+**Kan ik deze functie gebruiken bij grote presentaties?**  
+Ja, maar houd rekening met het geheugengebruik en overweeg om dia's indien nodig in batches te verwerken.
 
-4. **Waar kan ik meer informatie vinden over Aspose.Slides .NET?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en API-referenties.
+**Hoe ga ik om met fouten wanneer er op sommige dia's geen notities aanwezig zijn?**  
+De code controleert of er notities aanwezig zijn voordat deze worden verwijderd, om uitzonderingen te voorkomen.
 
-5. **Hoe krijg ik ondersteuning als ik problemen ondervind?**
-   - Voor hulp, controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) of raadpleeg de documentatie.
+**Waar kan ik meer informatie vinden over Aspose.Slides .NET?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Hoe krijg ik ondersteuning als ik problemen ondervind?**  
+Voor hulp, controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) of raadpleeg de documentatie.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde functies op [Aspose-documentatie](https://reference.aspose.com/slides/net/).

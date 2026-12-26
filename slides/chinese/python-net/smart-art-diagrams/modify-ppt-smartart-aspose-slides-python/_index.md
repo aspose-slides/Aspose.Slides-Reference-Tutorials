@@ -135,16 +135,20 @@ print("j = {0}, Text = {1}, Level = {2}, Position = {3}".format(position, child_
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，使用 Python 以编程方式创建、修改和转换演示文稿。
-2. **如何同时更新多个 SmartArt 节点？**
-   - 迭代 `all_nodes` 并在循环结构内应用变化。
-3. **我可以免费使用 Aspose.Slides 吗？**
-   - 您可以先免费试用，然后根据需要获得临时或完整许可证。
-4. **使用 Aspose.Slides for Python 的系统要求是什么？**
-   - 需要 Python 3.6+ 和兼容的操作系统（Windows、macOS、Linux）。
-5. **访问不存在的 SmartArt 节点时如何处理错误？**
-   - 实施异常处理来管理 `IndexError` 或类似的例外情况。
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，使用 Python 以编程方式创建、修改和转换演示文稿。
+
+**如何同时更新多个 SmartArt 节点？**  
+迭代 `all_nodes` 并在循环结构内应用变化。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+您可以先免费试用，然后根据需要获得临时或完整许可证。
+
+**使用 Aspose.Slides for Python 的系统要求是什么？**  
+需要 Python 3.6+ 和兼容的操作系统（Windows、macOS、Linux）。
+
+**访问不存在的 SmartArt 节点时如何处理错误？**  
+实施异常处理来管理 `IndexError` 或类似的例外情况。
 
 ## 资源
 

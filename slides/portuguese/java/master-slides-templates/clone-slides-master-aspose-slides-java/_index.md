@@ -154,16 +154,21 @@ Seguindo este guia, você pode clonar slides com eficiência, juntamente com seu
 Pronto para experimentar implementar esta solução? Comece configurando o Aspose.Slides no seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do Java necessária para o Aspose.Slides?**
-   - O Aspose.Slides para Java requer JDK 7 ou superior.
-2. **Posso clonar vários slides de uma vez?**
-   - Sim, você pode percorrer a coleção de slides e clonar cada um conforme necessário.
-3. **Como lidar com exceções durante a clonagem?**
-   - Envolva seu código em blocos try-catch para gerenciar possíveis erros com elegância.
-4. **Existe um limite para o número de slides que posso clonar?**
-   - A única limitação é a memória disponível no seu sistema; apresentações maiores exigem mais recursos.
-5. **O Aspose.Slides pode ser usado comercialmente?**
-   - Sim, após adquirir uma licença comercial da Aspose.
+
+**Qual é a versão mínima do Java necessária para o Aspose.Slides?**  
+O Aspose.Slides para Java requer JDK 7 ou superior.
+
+**Posso clonar vários slides de uma vez?**  
+Sim, você pode percorrer a coleção de slides e clonar cada um conforme necessário.
+
+**Como lidar com exceções durante a clonagem?**  
+Envolva seu código em blocos try-catch para gerenciar possíveis erros com elegância.
+
+**Existe um limite para o número de slides que posso clonar?**  
+A única limitação é a memória disponível no seu sistema; apresentações maiores exigem mais recursos.
+
+**O Aspose.Slides pode ser usado comercialmente?**  
+Sim, após adquirir uma licença comercial da Aspose.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

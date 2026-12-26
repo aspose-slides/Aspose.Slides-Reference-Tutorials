@@ -127,20 +127,20 @@ Verken in de volgende stappen andere functies, zoals dia-overgangen of het integ
 
 ## FAQ-sectie
 
-1. **Wat is een blob in deze context?**
-   - Een blob is een groot binair object, bijvoorbeeld een videobestand, dat in uw presentatie is ingesloten.
+**Wat is een blob in deze context?**  
+Een blob is een groot binair object, bijvoorbeeld een videobestand, dat in uw presentatie is ingesloten.
 
-2. **Kan ik Aspose.Slides voor .NET op alle besturingssystemen gebruiken?**
-   - Ja, het kan gebruikt worden op Windows, macOS en Linux, mits de benodigde runtime-omgevingen aanwezig zijn.
+**Kan ik Aspose.Slides voor .NET op alle besturingssystemen gebruiken?**  
+Ja, het kan gebruikt worden op Windows, macOS en Linux, mits de benodigde runtime-omgevingen aanwezig zijn.
 
-3. **Hoe ga ik om met fouten bij het toevoegen van video's?**
-   - Zorg ervoor dat het pad naar je videobestand correct en toegankelijk is. Controleer of je voldoende geheugen hebt om grote bestanden te verwerken.
+**Hoe ga ik om met fouten bij het toevoegen van video's?**  
+Zorg ervoor dat het pad naar je videobestand correct en toegankelijk is. Controleer of je voldoende geheugen hebt om grote bestanden te verwerken.
 
-4. **Welke formaten ondersteunt Aspose.Slides voor het insluiten van video's?**
-   - Er worden verschillende formaten ondersteund, zoals MP4, AVI, WMV, etc., maar controleer de compatibiliteit met uw specifieke gebruiksscenario.
+**Welke formaten ondersteunt Aspose.Slides voor het insluiten van video's?**  
+Er worden verschillende formaten ondersteund, zoals MP4, AVI, WMV, etc., maar controleer de compatibiliteit met uw specifieke gebruiksscenario.
 
-5. **Zit er een limiet aan de grootte van de video die ik kan toevoegen?**
-   - Hoewel er geen expliciete limiet bestaat voor de bestandsgrootte, vereisen grotere bestanden meer geheugen en verwerkingskracht. Zorg ervoor dat uw systeem deze efficiënt kan verwerken.
+**Zit er een limiet aan de grootte van de video die ik kan toevoegen?**  
+Hoewel er geen expliciete limiet bestaat voor de bestandsgrootte, vereisen grotere bestanden meer geheugen en verwerkingskracht. Zorg ervoor dat uw systeem deze efficiënt kan verwerken.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

@@ -123,16 +123,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint slaytlar
 Daha ileri gitmeye hazır mısınız? Aspose.Slides ile kullanılabilen ek özellikleri ve özelleştirme seçeneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?** 
-   Geliştiricilerin .NET uygulamalarında PowerPoint sunumları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI kullanarak kurulum yapın.
-3. **Degradelerin dışında başka türde arka planlar ayarlayabilir miyim?**
-   Evet, düz renkler, görseller ve desenler kullanabilirsiniz.
-4. **Degrade arka plan kullanmanın faydaları nelerdir?**
-   Degradeler slaytlara derinlik ve görsel ilgi katarak onları daha ilgi çekici hale getirir.
-5. **Aspose.Slides belgelerini nerede bulabilirim?**
-   Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PowerPoint sunumları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI kullanarak kurulum yapın.
+
+**Degradelerin dışında başka türde arka planlar ayarlayabilir miyim?**  
+Evet, düz renkler, görseller ve desenler kullanabilirsiniz.
+
+**Degrade arka plan kullanmanın faydaları nelerdir?**  
+Degradeler slaytlara derinlik ve görsel ilgi katarak onları daha ilgi çekici hale getirir.
+
+**Aspose.Slides belgelerini nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları .NET Belgeleri](https://reference.aspose.com/slides/net/)

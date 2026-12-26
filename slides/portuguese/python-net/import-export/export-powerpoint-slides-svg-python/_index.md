@@ -108,16 +108,22 @@ Para garantir o desempenho ideal ao usar o Aspose.Slides:
 Agora você aprendeu a exportar slides do PowerPoint como arquivos SVG usando o Aspose.Slides para Python. Essa funcionalidade pode aprimorar a maneira como você compartilha e apresenta informações em formatos escaláveis em diferentes plataformas. Experimente implementar essa solução em um projeto seu ou explore outros recursos do Aspose.Slides para aproveitar ainda mais seus recursos.
 Pronto para aprimorar suas habilidades? Explore a documentação adicional, experimente recursos mais avançados ou entre em contato com o suporte pelo [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca rica em recursos que permite aos desenvolvedores manipular arquivos do PowerPoint programaticamente.
-2. **Posso exportar vários slides de uma vez?**
-   - Sim, itere sobre `pres.slides` ligue `save_slide_as_svg()` para cada slide.
-3. **Quais formatos de arquivo o Aspose.Slides suporta?**
-   - Ele suporta uma variedade de formatos de apresentação, incluindo PPTX, PDF, PNG, JPEG, etc.
-4. **Preciso comprar uma licença para uso em produção?**
-   - Sim, é necessário adquirir uma licença após a avaliação para obter todos os recursos sem limitações.
-5. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe slides em lotes e garanta o gerenciamento adequado dos recursos fechando os arquivos prontamente.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca rica em recursos que permite aos desenvolvedores manipular arquivos do PowerPoint programaticamente.
+
+**Posso exportar vários slides de uma vez?**  
+Sim, itere sobre `pres.slides` ligue `save_slide_as_svg()` para cada slide.
+
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Ele suporta uma variedade de formatos de apresentação, incluindo PPTX, PDF, PNG, JPEG, etc.
+
+**Preciso comprar uma licença para uso em produção?**  
+Sim, é necessário adquirir uma licença após a avaliação para obter todos os recursos sem limitações.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe slides em lotes e garanta o gerenciamento adequado dos recursos fechando os arquivos prontamente.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)
 - [Baixe Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)

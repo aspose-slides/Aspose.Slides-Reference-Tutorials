@@ -176,20 +176,20 @@ Bạn đã học cách thêm siêu liên kết vào hình dạng trong PowerPoin
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Đây là thư viện cho phép bạn làm việc với các bài thuyết trình PowerPoint theo cách lập trình bằng Java.
+**Aspose.Slides for Java là gì?**  
+Đây là thư viện cho phép bạn làm việc với các bài thuyết trình PowerPoint theo cách lập trình bằng Java.
 
-2. **Làm thế nào để thêm siêu liên kết vào văn bản trong hình dạng?**
-   - Sử dụng `setHyperlinkClick` phương pháp trên một phần văn bản bên trong một AutoShape.
+**Làm thế nào để thêm siêu liên kết vào văn bản trong hình dạng?**  
+Sử dụng `setHyperlinkClick` phương pháp trên một phần văn bản bên trong một AutoShape.
 
-3. **Tôi có thể liên kết tới URL bên ngoài không?**
-   - Có, bạn có thể đặt bất kỳ URL hợp lệ nào làm mục tiêu siêu liên kết cho văn bản hình dạng của mình.
+**Tôi có thể liên kết tới URL bên ngoài không?**  
+Có, bạn có thể đặt bất kỳ URL hợp lệ nào làm mục tiêu siêu liên kết cho văn bản hình dạng của mình.
 
-4. **Nếu bài thuyết trình của tôi không được lưu đúng cách thì sao?**
-   - Đảm bảo thư mục đầu ra có thể truy cập và ghi được. Kiểm tra các ngoại lệ trong quá trình lưu.
+**Nếu bài thuyết trình của tôi không được lưu đúng cách thì sao?**  
+Đảm bảo thư mục đầu ra có thể truy cập và ghi được. Kiểm tra các ngoại lệ trong quá trình lưu.
 
-5. **Tôi quản lý giấy phép Aspose.Slides như thế nào?**
-   - Mua giấy phép tạm thời hoặc đầy đủ thông qua trang web của Aspose để mở khóa đầy đủ tính năng mà không bị giới hạn dùng thử.
+**Tôi quản lý giấy phép Aspose.Slides như thế nào?**  
+Mua giấy phép tạm thời hoặc đầy đủ thông qua trang web của Aspose để mở khóa đầy đủ tính năng mà không bị giới hạn dùng thử.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

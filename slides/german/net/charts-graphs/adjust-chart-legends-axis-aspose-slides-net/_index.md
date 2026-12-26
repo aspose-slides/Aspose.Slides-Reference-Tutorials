@@ -150,16 +150,21 @@ Sie haben gelernt, wie Sie Diagrammlegenden und Achsenwerte mit Aspose.Slides f�
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben? Versuchen Sie, diese Lösungen noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides für .NET verwendet?**  
-   Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von PowerPoint-Präsentationen.
-2. **Wie kann ich eine Lizenz für Aspose.Slides erhalten?**  
-   Sie können eine kostenlose Testversion erhalten oder Lizenzen erwerben über die [Aspose-Website](https://purchase.aspose.com/buy).
-3. **Ist es möglich, die Diagrammerstellung in PowerPoint mit Aspose.Slides zu automatisieren?**  
-   Ja, Sie können das Hinzufügen und Ändern von Diagrammen mit Aspose.Slides für .NET automatisieren.
-4. **Kann ich mehrere Diagramme gleichzeitig anpassen?**  
-   Während sich dieses Tutorial auf einzelne Diagramme konzentriert, ist eine Stapelverarbeitung durch Iteration durch Folien und Formen möglich.
-5. **Auf welche häufigen Fehler muss man bei Aspose.Slides achten?**  
-   Stellen Sie die richtigen Pfadeinstellungen für Dokumente und Lizenzen sicher und verwalten Sie die Ressourcen sorgfältig, um Speicherlecks zu vermeiden.
+
+**Wofür wird Aspose.Slides für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von PowerPoint-Präsentationen.
+
+**Wie kann ich eine Lizenz für Aspose.Slides erhalten?**  
+Sie können eine kostenlose Testversion erhalten oder Lizenzen erwerben über die [Aspose-Website](https://purchase.aspose.com/buy).
+
+**Ist es möglich, die Diagrammerstellung in PowerPoint mit Aspose.Slides zu automatisieren?**  
+Ja, Sie können das Hinzufügen und Ändern von Diagrammen mit Aspose.Slides für .NET automatisieren.
+
+**Kann ich mehrere Diagramme gleichzeitig anpassen?**  
+Während sich dieses Tutorial auf einzelne Diagramme konzentriert, ist eine Stapelverarbeitung durch Iteration durch Folien und Formen möglich.
+
+**Auf welche häufigen Fehler muss man bei Aspose.Slides achten?**  
+Stellen Sie die richtigen Pfadeinstellungen für Dokumente und Lizenzen sicher und verwalten Sie die Ressourcen sorgfältig, um Speicherlecks zu vermeiden.
 
 ## Ressourcen
 - [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

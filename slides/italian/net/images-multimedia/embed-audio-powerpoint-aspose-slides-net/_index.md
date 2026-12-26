@@ -147,20 +147,21 @@ Ora hai imparato come aggiungere una cornice audio incorporata a una diapositiva
 Per ampliare le tue competenze, sperimenta altri elementi multimediali o automatizza la generazione di presentazioni nei tuoi progetti. Consulta la documentazione fornita da Aspose per funzionalità più avanzate.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per .NET?**
-   - Per aggiungerlo al progetto, utilizza uno dei comandi del gestore pacchetti descritti in precedenza.
 
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, ma con limitazioni. Per usufruire di tutte le funzionalità, si consiglia una prova gratuita o una licenza temporanea.
+**Come faccio a installare Aspose.Slides per .NET?**  
+Per aggiungerlo al progetto, utilizza uno dei comandi del gestore pacchetti descritti in precedenza.
 
-3. **Quali formati audio sono supportati da Aspose.Slides?**
-   - In genere sono supportati i formati più comuni, come MP3 e WAV; per i dettagli, fare riferimento alla documentazione.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con limitazioni. Per usufruire di tutte le funzionalità, si consiglia una prova gratuita o una licenza temporanea.
 
-4. **Come posso risolvere i problemi di riproduzione audio nelle diapositive?**
-   - Assicurare i percorsi dei file corretti, controllare le impostazioni del volume e verificare la compatibilità dei supporti con le versioni di PowerPoint.
+**Quali formati audio sono supportati da Aspose.Slides?**  
+In genere sono supportati i formati più comuni, come MP3 e WAV; per i dettagli, fare riferimento alla documentazione.
 
-5. **È possibile automatizzare la creazione di presentazioni utilizzando Aspose.Slides?**
-   - Assolutamente sì! Aspose.Slides supporta un'automazione estesa tramite la sua API, ideale per l'elaborazione in batch o la generazione di contenuti dinamici.
+**Come posso risolvere i problemi di riproduzione audio nelle diapositive?**  
+Assicurare i percorsi dei file corretti, controllare le impostazioni del volume e verificare la compatibilità dei supporti con le versioni di PowerPoint.
+
+**È possibile automatizzare la creazione di presentazioni utilizzando Aspose.Slides?**  
+Assolutamente sì! Aspose.Slides supporta un'automazione estesa tramite la sua API, ideale per l'elaborazione in batch o la generazione di contenuti dinamici.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

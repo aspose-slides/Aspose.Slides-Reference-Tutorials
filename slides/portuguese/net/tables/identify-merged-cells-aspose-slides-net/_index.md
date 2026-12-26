@@ -139,20 +139,20 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto e ve
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente.
 
-2. **Como instalo o Aspose.Slides para .NET?**
-   - Siga as instruções de instalação fornecidas acima usando o .NET CLI, o Package Manager Console ou a NuGet UI.
+**Como instalo o Aspose.Slides para .NET?**  
+Siga as instruções de instalação fornecidas acima usando o .NET CLI, o Package Manager Console ou a NuGet UI.
 
-3. **Posso usar este código com qualquer versão do .NET?**
-   - Sim, mas garanta a compatibilidade com a estrutura de destino do seu projeto.
+**Posso usar este código com qualquer versão do .NET?**  
+Sim, mas garanta a compatibilidade com a estrutura de destino do seu projeto.
 
-4. **E se minha tabela não estiver no primeiro formato do slide?**
-   - Ajuste o índice em `pres.Slides[0].Shapes` para apontar para a forma correta.
+**E se minha tabela não estiver no primeiro formato do slide?**  
+Ajuste o índice em `pres.Slides[0].Shapes` para apontar para a forma correta.
 
-5. **Como lidar com tabelas espalhadas em vários slides?**
-   - Percorra cada slide e aplique a mesma lógica para identificar células mescladas.
+**Como lidar com tabelas espalhadas em vários slides?**  
+Percorra cada slide e aplique a mesma lógica para identificar células mescladas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

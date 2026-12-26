@@ -148,16 +148,21 @@ Mostanra már jól felkészültnek kell lenned ahhoz, hogy optimalizáld a Power
 Következő lépésként fedezd fel az Aspose.Slides további funkcióit, például a diakonvertálást vagy a speciális szerkesztési funkciókat. Készen állsz a kipróbálásra? Vezesd be ezeket a megoldásokat még ma, és győződj meg róla saját szemeddel!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Java-t?**
-   - PowerPoint-bemutatók programozott kezelésére használják, lehetővé téve olyan feladatokat, mint a nem használt diák eltávolítása.
-2. **Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**
-   - Kezdje azzal, hogy függőségként adja hozzá a könyvtárat a projekthez, és kövesse a fent vázolt beállítási lépéseket.
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a funkcióinak kiértékeléséhez.
-4. **Milyen gyakori problémák merülhetnek fel a nem használt diák eltávolításakor?**
-   - Győződjön meg a helyes fájlútvonalakról és a kompatibilis JDK verziókról. `Presentation` tárgyak a memóriaszivárgás elkerülése érdekében.
-5. **Hogyan javítja a teljesítményt a nem használt diák eltávolítása?**
-   - Csökkenti a fájlméretet, felgyorsítja a betöltési időt, és javítja a prezentáció általános hatékonyságát.
+
+**Mire használják az Aspose.Slides Java-t?**  
+PowerPoint-bemutatók programozott kezelésére használják, lehetővé téve olyan feladatokat, mint a nem használt diák eltávolítása.
+
+**Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
+Kezdje azzal, hogy függőségként adja hozzá a könyvtárat a projekthez, és kövesse a fent vázolt beállítási lépéseket.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a funkcióinak kiértékeléséhez.
+
+**Milyen gyakori problémák merülhetnek fel a nem használt diák eltávolításakor?**  
+Győződjön meg a helyes fájlútvonalakról és a kompatibilis JDK verziókról. `Presentation` tárgyak a memóriaszivárgás elkerülése érdekében.
+
+**Hogyan javítja a teljesítményt a nem használt diák eltávolítása?**  
+Csökkenti a fájlméretet, felgyorsítja a betöltési időt, és javítja a prezentáció általános hatékonyságát.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

@@ -146,16 +146,21 @@ Al dominar estas técnicas, mejorará significativamente la calidad visual de su
 - Explora posibilidades de integración como la automatización de la generación de presentaciones dentro de aplicaciones web.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los tipos de archivos de fuentes personalizados admitidos?**
-   - Aspose.Slides admite fuentes TrueType (.ttf) y OpenType (.otf), entre otras.
-2. **¿Cómo puedo resolver problemas con fuentes que no se muestran correctamente en mi presentación?**
-   - Asegúrese de que los archivos de fuentes sean accesibles y compatibles; verifique que las especificaciones de ruta sean correctas.
-3. **¿Puedo usar este método para aplicar fuentes personalizadas en varias presentaciones a la vez?**
-   - Sí, itere a través de una colección de archivos de presentación dentro del directorio especificado.
-4. **¿Cuál es la mejor manera de administrar las licencias de fuentes en Aspose.Slides?**
-   - Revise y renueve periódicamente su licencia según sea necesario; consulte la documentación de licencias de Aspose para obtener detalles específicos.
-5. **¿Cómo optimizo el rendimiento cuando trabajo con un gran número de fuentes personalizadas?**
-   - Limite la cantidad de fuentes cargadas simultáneamente y borre los cachés después del uso para mejorar la eficiencia.
+
+**¿Cuáles son los tipos de archivos de fuentes personalizados admitidos?**  
+Aspose.Slides admite fuentes TrueType (.ttf) y OpenType (.otf), entre otras.
+
+**¿Cómo puedo resolver problemas con fuentes que no se muestran correctamente en mi presentación?**  
+Asegúrese de que los archivos de fuentes sean accesibles y compatibles; verifique que las especificaciones de ruta sean correctas.
+
+**¿Puedo usar este método para aplicar fuentes personalizadas en varias presentaciones a la vez?**  
+Sí, itere a través de una colección de archivos de presentación dentro del directorio especificado.
+
+**¿Cuál es la mejor manera de administrar las licencias de fuentes en Aspose.Slides?**  
+Revise y renueve periódicamente su licencia según sea necesario; consulte la documentación de licencias de Aspose para obtener detalles específicos.
+
+**¿Cómo optimizo el rendimiento cuando trabajo con un gran número de fuentes personalizadas?**  
+Limite la cantidad de fuentes cargadas simultáneamente y borre los cachés después del uso para mejorar la eficiencia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

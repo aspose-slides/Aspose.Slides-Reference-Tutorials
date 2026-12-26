@@ -151,20 +151,20 @@ Anda kini telah mempelajari cara menyesuaikan tingkat zoom dalam presentasi Powe
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides .NET?**
-   - Pustaka yang hebat untuk memanipulasi presentasi PowerPoint secara terprogram, menawarkan fitur-fitur seperti mengatur tingkat zoom, menambahkan animasi, dan banyak lagi.
+**Apa itu Aspose.Slides .NET?**  
+Pustaka yang hebat untuk memanipulasi presentasi PowerPoint secara terprogram, menawarkan fitur-fitur seperti mengatur tingkat zoom, menambahkan animasi, dan banyak lagi.
 
-2. **Bagaimana cara menangani resolusi layar yang berbeda saat mengatur tingkat zoom?**
-   - Uji presentasi Anda di beberapa perangkat untuk memastikan visibilitas pada berbagai resolusi. Sesuaikan nilai skala untuk tampilan yang optimal.
+**Bagaimana cara menangani resolusi layar yang berbeda saat mengatur tingkat zoom?**  
+Uji presentasi Anda di beberapa perangkat untuk memastikan visibilitas pada berbagai resolusi. Sesuaikan nilai skala untuk tampilan yang optimal.
 
-3. **Dapatkah saya menyesuaikan pengaturan zoom setelah menyimpan presentasi?**
-   - Ya, buka presentasi yang disimpan dengan Aspose.Slides dan ubah `Scale` properti sesuai kebutuhan sebelum menyimpannya kembali.
+**Dapatkah saya menyesuaikan pengaturan zoom setelah menyimpan presentasi?**  
+Ya, buka presentasi yang disimpan dengan Aspose.Slides dan ubah `Scale` properti sesuai kebutuhan sebelum menyimpannya kembali.
 
-4. **Bagaimana jika perubahan saya tidak terlihat di layar selama presentasi?**
-   - Pastikan Anda menggunakan versi PowerPoint yang benar yang mendukung pengaturan zoom Anda, dan periksa kembali nilai skala untuk keakuratan.
+**Bagaimana jika perubahan saya tidak terlihat di layar selama presentasi?**  
+Pastikan Anda menggunakan versi PowerPoint yang benar yang mendukung pengaturan zoom Anda, dan periksa kembali nilai skala untuk keakuratan.
 
-5. **Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk menjelajahi panduan lengkap dan referensi API.
+**Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk menjelajahi panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).

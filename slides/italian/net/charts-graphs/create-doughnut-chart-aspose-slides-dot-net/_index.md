@@ -141,20 +141,20 @@ Pronti a provarlo? Andate alla sezione risorse qui sotto e iniziate a sperimenta
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per .NET?**  
-   È una libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
+**A cosa serve Aspose.Slides per .NET?**  
+È una libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
 
-2. **Come posso cambiare il colore degli spicchi di ciambella?**  
-   Utilizzo `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` per regolare le proprietà di riempimento.
+**Come posso cambiare il colore degli spicchi di ciambella?**  
+Utilizzo `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` per regolare le proprietà di riempimento.
 
-3. **Posso creare più grafici in una presentazione?**  
-   Sì, puoi aggiungere tutti i grafici di cui hai bisogno ripetendo i passaggi per la creazione dei grafici su diapositive o posizioni diverse.
+**Posso creare più grafici in una presentazione?**  
+Sì, puoi aggiungere tutti i grafici di cui hai bisogno ripetendo i passaggi per la creazione dei grafici su diapositive o posizioni diverse.
 
-4. **Come posso ottenere la licenza di Aspose.Slides per .NET per uso commerciale?**  
-   Per utilizzarlo a fini commerciali, acquista una licenza tramite il sito Web ufficiale di Aspose.
+**Come posso ottenere la licenza di Aspose.Slides per .NET per uso commerciale?**  
+Per utilizzarlo a fini commerciali, acquista una licenza tramite il sito Web ufficiale di Aspose.
 
-5. **Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
-   Controlla i permessi del percorso del file e assicurati che i riferimenti al progetto siano aggiornati.
+**Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
+Controlla i permessi del percorso del file e assicurati che i riferimenti al progetto siano aggiornati.
 
 ## Risorse
 

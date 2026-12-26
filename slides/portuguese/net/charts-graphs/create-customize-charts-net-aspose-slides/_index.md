@@ -165,16 +165,21 @@ Agora você aprendeu a criar e personalizar gráficos em apresentações .NET us
 - Integre o Aspose.Slides em aplicativos .NET existentes para geração automatizada de relatórios.
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Slides?**
-   - Ele é usado para criar, modificar e gerenciar apresentações programaticamente em ambientes .NET.
-2. **Posso personalizar os tipos de gráfico usando o Aspose.Slides?**
-   - Sim, você pode adicionar vários tipos de gráficos, incluindo barras, linhas, pizza, etc., com opções de personalização disponíveis.
-3. **Como lidar com grandes conjuntos de dados em gráficos?**
-   - Otimize seus pontos de dados e considere resumir os dados para melhor desempenho.
-4. **Há suporte para outros formatos do Microsoft Office?**
-   - Sim, o Aspose.Slides suporta conversão entre diferentes formatos do Office, como PowerPoint para PDF.
-5. **Onde posso obter ajuda se tiver problemas?**
-   - O [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) é um ótimo recurso para suporte e discussões.
+
+**Qual é o uso principal do Aspose.Slides?**  
+Ele é usado para criar, modificar e gerenciar apresentações programaticamente em ambientes .NET.
+
+**Posso personalizar os tipos de gráfico usando o Aspose.Slides?**  
+Sim, você pode adicionar vários tipos de gráficos, incluindo barras, linhas, pizza, etc., com opções de personalização disponíveis.
+
+**Como lidar com grandes conjuntos de dados em gráficos?**  
+Otimize seus pontos de dados e considere resumir os dados para melhor desempenho.
+
+**Há suporte para outros formatos do Microsoft Office?**  
+Sim, o Aspose.Slides suporta conversão entre diferentes formatos do Office, como PowerPoint para PDF.
+
+**Onde posso obter ajuda se tiver problemas?**  
+O [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) é um ótimo recurso para suporte e discussões.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

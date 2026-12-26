@@ -127,16 +127,21 @@ Aspose.Slides for .NET'i entegre ederek, Excel çalışma kitaplarından gelen v
 Bir sonraki adım olarak, sunumlarınızı daha da geliştirmek için Aspose.Slides içindeki diğer grafik türlerini ve işlevleri keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Birden fazla çalışma kitabı hücresini tek seferde nasıl bağlarım?**
-   - Yukarıda gösterilen benzer mantığı kullanarak hücreler arasında dolaşabilir ve değerleri sırayla atayabilirsiniz.
-2. **Bu özelliği farklı grafik tipleriyle kullanabilir miyim?**
-   - Evet, süreç diğer Aspose.Slides destekli grafik türleri için de benzerdir.
-3. **Bu kodu çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Bilgisayarınızda .NET ve uyumlu bir IDE'nin yüklü olduğundan emin olun.
-4. **Çalışma kitabı hücrelerinden etiketleyebileceğim veri noktası sayısında bir sınır var mı?**
-   - Açık bir sınır yok, ancak çok büyük veri kümelerinde performans düşebilir.
-5. **Grafik oluşturmayla ilgili sorunları nasıl giderebilirim?**
-   - Giriş dosyalarınızın bütünlüğünü doğrulayın ve tüm yolların doğru şekilde belirtildiğinden emin olun.
+
+**Birden fazla çalışma kitabı hücresini tek seferde nasıl bağlarım?**  
+Yukarıda gösterilen benzer mantığı kullanarak hücreler arasında dolaşabilir ve değerleri sırayla atayabilirsiniz.
+
+**Bu özelliği farklı grafik tipleriyle kullanabilir miyim?**  
+Evet, süreç diğer Aspose.Slides destekli grafik türleri için de benzerdir.
+
+**Bu kodu çalıştırmak için sistem gereksinimleri nelerdir?**  
+Bilgisayarınızda .NET ve uyumlu bir IDE'nin yüklü olduğundan emin olun.
+
+**Çalışma kitabı hücrelerinden etiketleyebileceğim veri noktası sayısında bir sınır var mı?**  
+Açık bir sınır yok, ancak çok büyük veri kümelerinde performans düşebilir.
+
+**Grafik oluşturmayla ilgili sorunları nasıl giderebilirim?**  
+Giriş dosyalarınızın bütünlüğünü doğrulayın ve tüm yolların doğru şekilde belirtildiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

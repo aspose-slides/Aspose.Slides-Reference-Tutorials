@@ -139,16 +139,21 @@ Agora você aprendeu a integrar recursos modernos de comentários em slides do P
 Sinta-se encorajado a tentar implementar esta solução em seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Posso adicionar comentários a todos os slides de uma só vez?**
-   - Sim, itere através do `Slides` coleção para aplicar comentários a vários slides.
-2. **Como posso alterar a posição de um comentário dinamicamente?**
-   - Use cálculos dinâmicos com as dimensões do slide para ajustar `PointF`.
-3. **É possível remover ou editar comentários mais tarde?**
-   - Com certeza. Acesse e modifique os comentários usando seu índice no `Comments` coleção.
-4. **E se minha licença expirar durante o desenvolvimento?**
-   - Considere renovar sua licença ou explorar opções de teste para acesso contínuo.
-5. **O Aspose.Slides pode ser integrado a outras bibliotecas .NET?**
-   - Sim, ele se integra perfeitamente com muitas ferramentas e frameworks .NET populares.
+
+**Posso adicionar comentários a todos os slides de uma só vez?**  
+Sim, itere através do `Slides` coleção para aplicar comentários a vários slides.
+
+**Como posso alterar a posição de um comentário dinamicamente?**  
+Use cálculos dinâmicos com as dimensões do slide para ajustar `PointF`.
+
+**É possível remover ou editar comentários mais tarde?**  
+Com certeza. Acesse e modifique os comentários usando seu índice no `Comments` coleção.
+
+**E se minha licença expirar durante o desenvolvimento?**  
+Considere renovar sua licença ou explorar opções de teste para acesso contínuo.
+
+**O Aspose.Slides pode ser integrado a outras bibliotecas .NET?**  
+Sim, ele se integra perfeitamente com muitas ferramentas e frameworks .NET populares.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

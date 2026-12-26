@@ -137,20 +137,20 @@ En suivant ce guide, vous avez réussi à personnaliser un nœud SmartArt avec u
 
 ## Section FAQ
 
-1. **Comment puis-je modifier la taille de l'image de la puce ?**
-   - Ajuster le `Stretch` mode pour s'adapter à différentes tailles ou redimensionner manuellement les images avant de les ajouter.
+**Comment puis-je modifier la taille de l'image de la puce ?**  
+Ajuster le `Stretch` mode pour s'adapter à différentes tailles ou redimensionner manuellement les images avant de les ajouter.
 
-2. **Quels formats de fichiers sont pris en charge pour les puces personnalisées ?**
-   - Les formats courants tels que JPEG, PNG et BMP sont pris en charge ; assurez la compatibilité en convertissant les fichiers selon vos besoins.
+**Quels formats de fichiers sont pris en charge pour les puces personnalisées ?**  
+Les formats courants tels que JPEG, PNG et BMP sont pris en charge ; assurez la compatibilité en convertissant les fichiers selon vos besoins.
 
-3. **Puis-je appliquer cette personnalisation à tous les nœuds d’un graphique SmartArt ?**
-   - Oui, itérer à travers `smart.AllNodes` et appliquez des paramètres similaires à chaque nœud.
+**Puis-je appliquer cette personnalisation à tous les nœuds d’un graphique SmartArt ?**  
+Oui, itérer à travers `smart.AllNodes` et appliquez des paramètres similaires à chaque nœud.
 
-4. **Que dois-je faire si mon image ne se charge pas ?**
-   - Vérifiez que le chemin du fichier est correct et assurez-vous que l’image existe à cet emplacement.
+**Que dois-je faire si mon image ne se charge pas ?**  
+Vérifiez que le chemin du fichier est correct et assurez-vous que l’image existe à cet emplacement.
 
-5. **Comment puis-je personnaliser davantage mes graphiques SmartArt ?**
-   - Explorez d'autres propriétés de `ISmartArt` et `ISmartArtNode` pour ajuster les couleurs, les styles et plus encore.
+**Comment puis-je personnaliser davantage mes graphiques SmartArt ?**  
+Explorez d'autres propriétés de `ISmartArt` et `ISmartArtNode` pour ajuster les couleurs, les styles et plus encore.
 
 ## Ressources
 

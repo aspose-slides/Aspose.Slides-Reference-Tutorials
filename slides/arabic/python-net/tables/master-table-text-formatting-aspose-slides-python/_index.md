@@ -230,8 +230,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Slides Python؟**
-   - يستخدم `pip install aspose.slides` لإعداد بيئتك بسرعة.
+**كيف أقوم بتثبيت Aspose.Slides Python؟**  
+يستخدم `pip install aspose.slides` لإعداد بيئتك بسرعة.
 
-2. **هل يمكنني تنسيق النص داخل الأشكال؟**
-   - نعم، يمكنك إضافة نص وتصميمه بأشكال مختلفة للتأكيد على النقاط المهمة.
+**هل يمكنني تنسيق النص داخل الأشكال؟**  
+نعم، يمكنك إضافة نص وتصميمه بأشكال مختلفة للتأكيد على النقاط المهمة.

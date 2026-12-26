@@ -192,14 +192,14 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Tera
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Ini adalah pustaka hebat yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
-   
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan manajer paket seperti .NET CLI atau NuGet Package Manager untuk menambahkannya sebagai dependensi.
+**Apa itu Aspose.Slides untuk .NET?**  
+Ini adalah pustaka hebat yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
 
-3. **Bisakah saya menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Ya, dengan mengelola sumber daya dan menggunakan praktik hemat memori seperti pemrosesan batch.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan manajer paket seperti .NET CLI atau NuGet Package Manager untuk menambahkannya sebagai dependensi.
 
-4. **Apa saja masalah umum saat bekerja dengan gambar di PowerPoint menggunakan Aspose.Slides?**
-   - Masalah umum meliputi penanganan koleksi gambar nol, mengoptimalkan penggunaan sumber daya, dan memastikan kompatibilitas di berbagai versi .NET.
+**Bisakah saya menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Ya, dengan mengelola sumber daya dan menggunakan praktik hemat memori seperti pemrosesan batch.
+
+**Apa saja masalah umum saat bekerja dengan gambar di PowerPoint menggunakan Aspose.Slides?**  
+Masalah umum meliputi penanganan koleksi gambar nol, mengoptimalkan penggunaan sumber daya, dan memastikan kompatibilitas di berbagai versi .NET.

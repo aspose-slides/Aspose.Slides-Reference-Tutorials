@@ -112,16 +112,20 @@ Az útmutató követésével megtanultad, hogyan oszthatod oszlopokra a szövege
 
 ## GYIK szekció
 
-1. **Hogyan oszthatok szöveget kettőnél több oszlopra?**
-   - Állítsa be a paramétereket a `SplitTextByColumns()` a kívánt oszlopok számának megadásához.
-2. **Mi történik, ha az alakzatom nem automatikus alakzat?**
-   - Győződjön meg arról, hogy olyan alakzathoz fér hozzá, amely támogatja a szövegkereteket, például `AutoShape`.
-3. **Használhatom ezt a funkciót mások által készített prezentációkban?**
-   - Igen, amennyiben jogosult vagy módosítani és menteni azokat.
-4. **Milyen gyakori hibák fordulnak elő az Aspose.Slides .NET-hez való használatakor?**
-   - A problémák gyakran hiányzó függőségeket vagy helytelen fájlelérési utakat tartalmaznak. Győződjön meg arról, hogy a környezete megfelelően van beállítva.
-5. **Ingyenesen használható az Aspose.Slides kereskedelmi projektekben?**
-   - Bár van egy ingyenes próbaverzió, kereskedelmi célú felhasználáshoz licenc szükséges.
+**Hogyan oszthatok szöveget kettőnél több oszlopra?**  
+Állítsa be a paramétereket a `SplitTextByColumns()` a kívánt oszlopok számának megadásához.
+
+**Mi történik, ha az alakzatom nem automatikus alakzat?**  
+Győződjön meg arról, hogy olyan alakzathoz fér hozzá, amely támogatja a szövegkereteket, például `AutoShape`.
+
+**Használhatom ezt a funkciót mások által készített prezentációkban?**  
+Igen, amennyiben jogosult vagy módosítani és menteni azokat.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Slides .NET-hez való használatakor?**  
+A problémák gyakran hiányzó függőségeket vagy helytelen fájlelérési utakat tartalmaznak. Győződjön meg arról, hogy a környezete megfelelően van beállítva.
+
+**Ingyenesen használható az Aspose.Slides kereskedelmi projektekben?**  
+Bár van egy ingyenes próbaverzió, kereskedelmi célú felhasználáshoz licenc szükséges.
 
 ## Erőforrás
 

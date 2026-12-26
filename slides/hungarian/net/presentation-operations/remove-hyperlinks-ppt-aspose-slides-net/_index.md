@@ -141,16 +141,20 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben, és nézd 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?** 
-   Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-bemutatók programozott kezelését.
-2. **Eltávolíthatok csak bizonyos hiperhivatkozásokat?**
-   Igen, használja a(z) által biztosított egyéb módszereket `HyperlinkQueries` hogy konkrét linkeket célozzon meg.
-3. **Van-e korlátja annak, hogy az Aspose.Slides hány diákat tud kezelni?**
-   Bár nincs explicit korlát, a teljesítmény nagyon nagyméretű prezentációk esetén változhat.
-4. **Hogyan kezdjek bele a bonyolultabb prezentációs manipulációkba?**
-   Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
-5. **Hol tehetek fel kérdéseket, ha problémákba ütközöm?**
-   Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) a közösség és a fejlesztők támogatásáért.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-bemutatók programozott kezelését.
+
+**Eltávolíthatok csak bizonyos hiperhivatkozásokat?**  
+Igen, használja a(z) által biztosított egyéb módszereket `HyperlinkQueries` hogy konkrét linkeket célozzon meg.
+
+**Van-e korlátja annak, hogy az Aspose.Slides hány diákat tud kezelni?**  
+Bár nincs explicit korlát, a teljesítmény nagyon nagyméretű prezentációk esetén változhat.
+
+**Hogyan kezdjek bele a bonyolultabb prezentációs manipulációkba?**  
+Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
+
+**Hol tehetek fel kérdéseket, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) a közösség és a fejlesztők támogatásáért.
 
 ## Erőforrás
 

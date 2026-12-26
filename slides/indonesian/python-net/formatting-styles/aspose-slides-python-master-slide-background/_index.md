@@ -138,20 +138,21 @@ Jelajahi lebih banyak fitur Aspose.Slides dengan memeriksa [dokumentasi](https:/
 Siap untuk melangkah lebih jauh? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menerapkan warna yang berbeda pada setiap slide dan bukan pada slide master?**
-   - Menggunakan `slide.background` properti serupa dengan yang digunakan untuk slide master, tetapi pada slide tertentu dalam satu putaran melalui semua slide.
 
-2. **Bisakah Aspose.Slides diintegrasikan dengan pustaka Python lainnya?**
-   - Ya, ia dapat bekerja bersama pustaka seperti pandas atau matplotlib untuk manipulasi data dan integrasi visualisasi.
+**Bagaimana cara menerapkan warna yang berbeda pada setiap slide dan bukan pada slide master?**  
+Menggunakan `slide.background` properti serupa dengan yang digunakan untuk slide master, tetapi pada slide tertentu dalam satu putaran melalui semua slide.
 
-3. **Apa yang harus saya lakukan jika instalasi Aspose.Slides saya gagal?**
-   - Periksa koneksi internet Anda, pastikan pip diperbarui (`pip install --upgrade pip`), dan coba lagi. Jika masalah masih berlanjut, konsultasikan [panduan pemecahan masalah](https://docs.aspose.com/slides/python-net/installation/).
+**Bisakah Aspose.Slides diintegrasikan dengan pustaka Python lainnya?**  
+Ya, ia dapat bekerja bersama pustaka seperti pandas atau matplotlib untuk manipulasi data dan integrasi visualisasi.
 
-4. **Apakah ada batasan berapa banyak slide yang dapat saya modifikasi dengan pustaka ini?**
-   - Tidak ada batasan khusus yang diberlakukan oleh Aspose.Slides untuk Python pada modifikasi slide; kinerja akan bergantung pada sumber daya sistem.
+**Apa yang harus saya lakukan jika instalasi Aspose.Slides saya gagal?**  
+Periksa koneksi internet Anda, pastikan pip diperbarui (`pip install --upgrade pip`), dan coba lagi. Jika masalah masih berlanjut, konsultasikan [panduan pemecahan masalah](https://docs.aspose.com/slides/python-net/installation/).
 
-5. **Bagaimana cara mengembalikan perubahan jika terjadi kesalahan?**
-   - Selalu simpan cadangan presentasi asli Anda sebelum menjalankan skrip yang membuat perubahan massal.
+**Apakah ada batasan berapa banyak slide yang dapat saya modifikasi dengan pustaka ini?**  
+Tidak ada batasan khusus yang diberlakukan oleh Aspose.Slides untuk Python pada modifikasi slide; kinerja akan bergantung pada sumber daya sistem.
+
+**Bagaimana cara mengembalikan perubahan jika terjadi kesalahan?**  
+Selalu simpan cadangan presentasi asli Anda sebelum menjalankan skrip yang membuat perubahan massal.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

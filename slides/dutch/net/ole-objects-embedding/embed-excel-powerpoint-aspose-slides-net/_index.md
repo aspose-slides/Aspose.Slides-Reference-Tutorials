@@ -147,20 +147,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u OLE-objectkaders in PowerPoin
 
 ## FAQ-sectie
 
-1. **Welke bestandsindelingen worden ondersteund voor insluiting als OLE-objecten?**
-   - Veelgebruikte formaten zijn Excel, Word-documenten, PDF's, enzovoort.
+**Welke bestandsindelingen worden ondersteund voor insluiting als OLE-objecten?**  
+Veelgebruikte formaten zijn Excel, Word-documenten, PDF's, enzovoort.
 
-2. **Hoe kan ik het ingesloten object dynamisch bijwerken?**
-   - U kunt een bijgewerkte versie van het bestand opnieuw insluiten door het bestaande OLE-objectkader te vervangen.
+**Hoe kan ik het ingesloten object dynamisch bijwerken?**  
+U kunt een bijgewerkte versie van het bestand opnieuw insluiten door het bestaande OLE-objectkader te vervangen.
 
-3. **Kan ik meerdere OLE-objecten in één dia insluiten?**
-   - Ja, u kunt meerdere frames toevoegen door `AddOleObjectFrame` voor elk object.
+**Kan ik meerdere OLE-objecten in één dia insluiten?**  
+Ja, u kunt meerdere frames toevoegen door `AddOleObjectFrame` voor elk object.
 
-4. **Wat gebeurt er als het bron-Excelbestand na het insluiten wordt gewijzigd?**
-   - Wijzigingen in het bronbestand worden pas doorgevoerd als PowerPoint wordt bijgewerkt met de nieuwe versie van het bestand.
+**Wat gebeurt er als het bron-Excelbestand na het insluiten wordt gewijzigd?**  
+Wijzigingen in het bronbestand worden pas doorgevoerd als PowerPoint wordt bijgewerkt met de nieuwe versie van het bestand.
 
-5. **Zit er een limiet aan de grootte van de bestanden die ik kan insluiten met Aspose.Slides?**
-   - Hoewel er geen strikte limiet is, kunnen zeer grote bestanden de prestaties beïnvloeden. Indien mogelijk moeten deze worden geoptimaliseerd.
+**Zit er een limiet aan de grootte van de bestanden die ik kan insluiten met Aspose.Slides?**  
+Hoewel er geen strikte limiet is, kunnen zeer grote bestanden de prestaties beïnvloeden. Indien mogelijk moeten deze worden geoptimaliseerd.
 
 ## Bronnen
 

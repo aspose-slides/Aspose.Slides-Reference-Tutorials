@@ -141,16 +141,22 @@ Az Aspose.Slides for .NET segítségével PowerPoint-bemutatókban animált diag
 ### Cselekvésre ösztönzés
 Készen állsz, hogy a PowerPoint prezentációidat a következő szintre emeld? Alkalmazd ezeket a technikákat a következő projektedben, és nézd meg, hogyan alakíthatják át az animációk a diagramjaidat!
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**
-   - Telepítse a NuGet használatával a fent leírtak szerint, és szerezzen be egy licencet a weboldalukról.
-2. **Animálhatok mindenféle diagramot PowerPointban az Aspose.Slides segítségével?**
-   - Igen, az Aspose.Slides különféle diagramtípusokat támogat az animációhoz.
-3. **Mi van, ha a prezentációmban több diagram van egy dián?**
-   - Hozzáférésükhöz iterációval érheti el a `shapes` gyűjtés és típusuk ellenőrzése.
-4. **Hogyan tudom tovább testreszabni az animációkat?**
-   - További effektusok és testreszabási lehetőségek megismeréséhez tekintse meg az Aspose.Slides dokumentációját.
-5. **Az Aspose.Slides for .NET kompatibilis a PowerPoint összes verziójával?**
-   - A legújabb verziókat támogatja, de ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) a konkrét részletekért.
+
+**Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**  
+Telepítse a NuGet használatával a fent leírtak szerint, és szerezzen be egy licencet a weboldalukról.
+
+**Animálhatok mindenféle diagramot PowerPointban az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides különféle diagramtípusokat támogat az animációhoz.
+
+**Mi van, ha a prezentációmban több diagram van egy dián?**  
+Hozzáférésükhöz iterációval érheti el a `shapes` gyűjtés és típusuk ellenőrzése.
+
+**Hogyan tudom tovább testreszabni az animációkat?**  
+További effektusok és testreszabási lehetőségek megismeréséhez tekintse meg az Aspose.Slides dokumentációját.
+
+**Az Aspose.Slides for .NET kompatibilis a PowerPoint összes verziójával?**  
+A legújabb verziókat támogatja, de ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) a konkrét részletekért.
+
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a teljes funkcióválasztékot itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 - **Aspose.Slides letöltése**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/net/).

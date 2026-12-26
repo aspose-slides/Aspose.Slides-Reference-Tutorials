@@ -146,16 +146,21 @@ Genom att bemästra dessa tekniker kommer du avsevärt att förbättra den visue
 - Utforska integrationsmöjligheter, såsom att automatisera generering av presentationer i webbapplikationer.
 
 ## FAQ-sektion
-1. **Vilka anpassade teckensnittsfiler stöds?**
-   - Aspose.Slides stöder bland annat TrueType (.ttf) och OpenType (.otf).
-2. **Hur löser jag problem med teckensnitt som inte visas korrekt i min presentation?**
-   - Se till att teckensnittsfilerna är tillgängliga och kompatibla; kontrollera att sökvägen är korrekt.
-3. **Kan jag använda den här metoden för att tillämpa anpassade teckensnitt i flera presentationer samtidigt?**
-   - Ja, iterera igenom en samling presentationsfiler i din angivna katalog.
-4. **Vilket är det bästa sättet att hantera typsnittslicenser i Aspose.Slides?**
-   - Granska och förnya din licens regelbundet vid behov; se Asposes licensdokumentation för mer information.
-5. **Hur optimerar jag prestandan när jag arbetar med ett stort antal anpassade teckensnitt?**
-   - Begränsa antalet samtidigt laddade teckensnitt och rensa cacheminnen efter användning för att förbättra effektiviteten.
+
+**Vilka anpassade teckensnittsfiler stöds?**  
+Aspose.Slides stöder bland annat TrueType (.ttf) och OpenType (.otf).
+
+**Hur löser jag problem med teckensnitt som inte visas korrekt i min presentation?**  
+Se till att teckensnittsfilerna är tillgängliga och kompatibla; kontrollera att sökvägen är korrekt.
+
+**Kan jag använda den här metoden för att tillämpa anpassade teckensnitt i flera presentationer samtidigt?**  
+Ja, iterera igenom en samling presentationsfiler i din angivna katalog.
+
+**Vilket är det bästa sättet att hantera typsnittslicenser i Aspose.Slides?**  
+Granska och förnya din licens regelbundet vid behov; se Asposes licensdokumentation för mer information.
+
+**Hur optimerar jag prestandan när jag arbetar med ett stort antal anpassade teckensnitt?**  
+Begränsa antalet samtidigt laddade teckensnitt och rensa cacheminnen efter användning för att förbättra effektiviteten.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

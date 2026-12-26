@@ -163,20 +163,20 @@ create_directory_if_not_exists("YOUR_OUTPUT_DIRECTORY")
 
 ## 常見問題部分
 
-1. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 並按照說明進行申請。
-   
-2. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用，但功能有限。
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 並按照說明進行申請。
 
-3. **自訂筆記投影片時常見問題有哪些？**
-   - 確保您的簡報檔案路徑正確；檢查是否有任何遺失的目錄或不正確的權限。
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，但功能有限。
 
-4. **如何將 Aspose.Slides 與其他系統整合？**
-   - 使用庫的廣泛 API 來連接和操作來自各種平台的簡報。
-   
-5. **在 Python 專案中使用 Aspose.Slides 的最佳實踐是什麼？**
-   - 明智地管理資源，及時關閉演示對象，並確保您的腳本能夠優雅地處理異常。
+**自訂筆記投影片時常見問題有哪些？**  
+確保您的簡報檔案路徑正確；檢查是否有任何遺失的目錄或不正確的權限。
+
+**如何將 Aspose.Slides 與其他系統整合？**  
+使用庫的廣泛 API 來連接和操作來自各種平台的簡報。
+
+**在 Python 專案中使用 Aspose.Slides 的最佳實踐是什麼？**  
+明智地管理資源，及時關閉演示對象，並確保您的腳本能夠優雅地處理異常。
 
 ## 資源
 

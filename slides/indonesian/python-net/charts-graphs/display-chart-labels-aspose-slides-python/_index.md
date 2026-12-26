@@ -119,16 +119,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menampilkan label bag
 **Langkah Berikutnya:** Cobalah menerapkan teknik ini dalam proyek presentasi Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides untuk Python tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fungsionalitas dasar.
-2. **Bagaimana cara menyesuaikan jenis bagan di luar bagan pai?**
-   - Jelajahi lainnya `ChartType` pilihan yang tersedia di pustaka Aspose.Slides.
-3. **Bagaimana jika label saya tumpang tindih atau mengacaukan bagan?**
-   - Sesuaikan posisi dan ukuran label, atau ubah jenis bagan untuk kejelasan yang lebih baik.
-4. **Bisakah saya mengotomatiskan proses ini untuk beberapa slide?**
-   - Ya, ulangi slide secara terprogram untuk menerapkan pengaturan ini.
-5. **Di mana saya dapat menemukan fitur yang lebih canggih?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk tutorial dan panduan mendalam.
+
+**Bisakah saya menggunakan Aspose.Slides untuk Python tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fungsionalitas dasar.
+
+**Bagaimana cara menyesuaikan jenis bagan di luar bagan pai?**  
+Jelajahi lainnya `ChartType` pilihan yang tersedia di pustaka Aspose.Slides.
+
+**Bagaimana jika label saya tumpang tindih atau mengacaukan bagan?**  
+Sesuaikan posisi dan ukuran label, atau ubah jenis bagan untuk kejelasan yang lebih baik.
+
+**Bisakah saya mengotomatiskan proses ini untuk beberapa slide?**  
+Ya, ulangi slide secara terprogram untuk menerapkan pengaturan ini.
+
+**Di mana saya dapat menemukan fitur yang lebih canggih?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk tutorial dan panduan mendalam.
 
 ## Sumber daya
 - Dokumentasi: [Referensi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

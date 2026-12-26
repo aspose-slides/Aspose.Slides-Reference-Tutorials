@@ -134,16 +134,20 @@ Redo att dyka djupare? Implementera den här lösningen i dina projekt idag och 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag felaktiga lösenord?**
-   - Kontrollera att lösenordet är korrekt och försök igen. Överväg att lägga till felhantering för autentiseringsfel.
-2. **Kan Aspose.Slides hantera andra filformat?**
-   - Ja, den stöder olika format inklusive PPTX, PDF och mer.
-3. **Finns det någon prestandaskillnad med stora presentationer?**
-   - Prestandan kan variera; överväg att optimera din kod enligt beskrivningen i prestandaavsnittet.
-4. **Vilka är några vanliga problem när man öppnar skyddade filer?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller lösenord. Kontrollera dessa innan du felsöker vidare.
-5. **Kan jag använda Aspose.Slides gratis?**
-   - Du kan börja med en gratis provperiod för att utforska grundläggande funktioner.
+**Hur hanterar jag felaktiga lösenord?**  
+Kontrollera att lösenordet är korrekt och försök igen. Överväg att lägga till felhantering för autentiseringsfel.
+
+**Kan Aspose.Slides hantera andra filformat?**  
+Ja, den stöder olika format inklusive PPTX, PDF och mer.
+
+**Finns det någon prestandaskillnad med stora presentationer?**  
+Prestandan kan variera; överväg att optimera din kod enligt beskrivningen i prestandaavsnittet.
+
+**Vilka är några vanliga problem när man öppnar skyddade filer?**  
+Vanliga problem inkluderar felaktiga sökvägar eller lösenord. Kontrollera dessa innan du felsöker vidare.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Du kan börja med en gratis provperiod för att utforska grundläggande funktioner.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

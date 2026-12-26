@@ -120,11 +120,15 @@ Selamat! Anda telah menguasai pemformatan teks di dalam kolom tabel menggunakan 
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelajari dokumentasinya yang luas dan bereksperimen dengan fitur lain seperti animasi dan transisi.
 Siap menerapkan teknik ini? Cobalah menerapkan solusinya dalam proyek PowerPoint Anda berikutnya!
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python jika pip gagal?**
-   - Pastikan Anda memiliki koneksi internet yang stabil, atau pertimbangkan untuk menggunakan penginstal paket alternatif seperti `conda`.
-2. **Apa saja kesalahan umum saat memformat tabel dengan Aspose.Slides?**
-   - Periksa apakah berkas PowerPoint Anda berisi struktur tabel yang diharapkan dan indeks sesuai dengan asumsi skrip Anda.
-3. **Bisakah saya menggunakan metode ini untuk file Excel juga?**
-   - Aspose.Slides dirancang untuk presentasi PowerPoint; pertimbangkan untuk menggunakan Aspose.Cells untuk tugas-tugas terkait Excel.
-4. **Bagaimana cara menangani tabel besar secara efisien dengan Aspose.Slides?**
-   - Memproses data dalam potongan-potongan dan mengoptimalkan penggunaan sumber daya dengan menutup objek segera.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python jika pip gagal?**  
+Pastikan Anda memiliki koneksi internet yang stabil, atau pertimbangkan untuk menggunakan penginstal paket alternatif seperti `conda`.
+
+**Apa saja kesalahan umum saat memformat tabel dengan Aspose.Slides?**  
+Periksa apakah berkas PowerPoint Anda berisi struktur tabel yang diharapkan dan indeks sesuai dengan asumsi skrip Anda.
+
+**Bisakah saya menggunakan metode ini untuk file Excel juga?**  
+Aspose.Slides dirancang untuk presentasi PowerPoint; pertimbangkan untuk menggunakan Aspose.Cells untuk tugas-tugas terkait Excel.
+
+**Bagaimana cara menangani tabel besar secara efisien dengan Aspose.Slides?**  
+Memproses data dalam potongan-potongan dan mengoptimalkan penggunaan sumber daya dengan menutup objek segera.

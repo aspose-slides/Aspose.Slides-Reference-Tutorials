@@ -123,16 +123,21 @@ In questo tutorial, abbiamo esplorato come salvare presentazioni e file di elenc
 **Prossimi passi:** Prova a implementare un'applicazione completa che automatizzi l'intero flusso di lavoro della tua presentazione!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides?**
-   - Una potente libreria per gestire presentazioni in vari formati utilizzando Python.
-2. **Come posso configurare Aspose.Slides sul mio computer?**
-   - Installa tramite pip e segui i passaggi per la licenza descritti sopra.
-3. **Posso salvare una presentazione in formati diversi?**
-   - Sì, esplora `slides.export.SaveFormat` per le opzioni supportate.
-4. **Cosa succede se la mia directory non esiste quando elenco i file?**
-   - Gestire le eccezioni utilizzando blocchi try-except per gestire gli errori in modo efficiente.
-5. **Ci sono ripercussioni sulle prestazioni se si salvano frequentemente presentazioni di grandi dimensioni?**
-   - Per ridurre al minimo l'impatto, si consiglia di ottimizzare le operazioni sui file e di gestire le risorse in modo efficace.
+
+**Che cos'è Aspose.Slides?**  
+Una potente libreria per gestire presentazioni in vari formati utilizzando Python.
+
+**Come posso configurare Aspose.Slides sul mio computer?**  
+Installa tramite pip e segui i passaggi per la licenza descritti sopra.
+
+**Posso salvare una presentazione in formati diversi?**  
+Sì, esplora `slides.export.SaveFormat` per le opzioni supportate.
+
+**Cosa succede se la mia directory non esiste quando elenco i file?**  
+Gestire le eccezioni utilizzando blocchi try-except per gestire gli errori in modo efficiente.
+
+**Ci sono ripercussioni sulle prestazioni se si salvano frequentemente presentazioni di grandi dimensioni?**  
+Per ridurre al minimo l'impatto, si consiglia di ottimizzare le operazioni sui file e di gestire le risorse in modo efficace.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

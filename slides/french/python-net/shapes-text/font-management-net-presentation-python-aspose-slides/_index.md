@@ -123,16 +123,22 @@ Vous maîtrisez désormais la gestion des polices dans les présentations .NET g
 - Expérimentez différentes présentations pour consolider votre compréhension.
 **Appel à l'action**:Mettez en œuvre ces techniques dans votre prochain projet et améliorez votre jeu de présentation !
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Slides pour Python ?**
-   - Il simplifie la manipulation des fichiers PowerPoint, rendant la gestion des polices plus efficace.
-2. **Comment puis-je m’assurer que mes polices s’affichent correctement sur tous les appareils ?**
-   - Vérifiez et définissez les niveaux d’intégration de police appropriés.
-3. **Puis-je utiliser Aspose.Slides pour gérer les polices dans les anciens formats de présentation ?**
-   - Oui, Aspose.Slides prend en charge une large gamme de formats PowerPoint.
-4. **Que dois-je faire si je rencontre des problèmes de performances lors de la gestion de présentations volumineuses ?**
-   - Optimisez votre code en traitant les données par morceaux et en gérant efficacement la mémoire.
-5. **Où puis-je trouver des fonctionnalités plus avancées pour la gestion des présentations ?**
-   - Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/) pour des guides détaillés sur des fonctionnalités supplémentaires.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Slides pour Python ?**  
+Il simplifie la manipulation des fichiers PowerPoint, rendant la gestion des polices plus efficace.
+
+**Comment puis-je m’assurer que mes polices s’affichent correctement sur tous les appareils ?**  
+Vérifiez et définissez les niveaux d’intégration de police appropriés.
+
+**Puis-je utiliser Aspose.Slides pour gérer les polices dans les anciens formats de présentation ?**  
+Oui, Aspose.Slides prend en charge une large gamme de formats PowerPoint.
+
+**Que dois-je faire si je rencontre des problèmes de performances lors de la gestion de présentations volumineuses ?**  
+Optimisez votre code en traitant les données par morceaux et en gérant efficacement la mémoire.
+
+**Où puis-je trouver des fonctionnalités plus avancées pour la gestion des présentations ?**  
+Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/) pour des guides détaillés sur des fonctionnalités supplémentaires.
+
 ## Ressources
 - **Documentation**: [Référence Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/python-net/)

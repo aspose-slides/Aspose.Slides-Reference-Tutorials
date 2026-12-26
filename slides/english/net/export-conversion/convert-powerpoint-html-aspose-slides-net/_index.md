@@ -134,16 +134,21 @@ By following this guide, you can now convert PowerPoint presentations into HTML 
 - Integrate converted presentations into existing systems.
 
 ## FAQ Section
-1. **How do I troubleshoot file path errors?**
-   - Ensure paths are correct and accessible from your application's runtime environment.
-2. **What if my HTML output doesn't include notes?**
-   - Verify `htmlOpt.HtmlFormatter` is set to include document structure with notes.
-3. **Can I convert presentations in bulk?**
-   - Yes, use a loop or batch processing for efficiency.
-4. **Is Aspose.Slides free to use?**
-   - A free trial is available; long-term use requires a license purchase or temporary license acquisition.
-5. **What are common performance issues with large presentations?**
-   - Memory management and processing time can be challenging; optimize resources and consider asynchronous methods.
+
+**How do I troubleshoot file path errors?**  
+Ensure paths are correct and accessible from your application's runtime environment.
+
+**What if my HTML output doesn't include notes?**  
+Verify `htmlOpt.HtmlFormatter` is set to include document structure with notes.
+
+**Can I convert presentations in bulk?**  
+Yes, use a loop or batch processing for efficiency.
+
+**Is Aspose.Slides free to use?**  
+A free trial is available; long-term use requires a license purchase or temporary license acquisition.
+
+**What are common performance issues with large presentations?**  
+Memory management and processing time can be challenging; optimize resources and consider asynchronous methods.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

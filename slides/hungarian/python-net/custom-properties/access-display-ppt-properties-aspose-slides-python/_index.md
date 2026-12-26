@@ -139,16 +139,20 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 
 ## GYIK szekció
 
-1. **Hozzáférhetek a dokumentum tulajdonságaihoz jelszóval védett fájlokból?**
-   - Igen, de be kell állítani a `password` paraméter `LoadOptions`.
-2. **Mi van, ha az Aspose.Slides nem tölti be a prezentációmat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy a Python környezet megfelelően van-e konfigurálva.
-3. **Hogyan telepíthetem az Aspose.Slides-t, ha a pip hibát jelez?**
-   - Ellenőrizze az internetkapcsolatát, győződjön meg arról, hogy rendelkezik a megfelelő jogosultságokkal, vagy próbáljon meg virtuális környezetet használni.
-4. **Vannak korlátozások az Aspose.Slides ingyenes próbaverziójának?**
-   - Az ingyenes próbaverzió bizonyos funkciók használatát korlátozhatja; a teljes hozzáférés érdekében érdemes licencet vásárolni.
-5. **Hogyan járulhatok hozzá a közösséghez, ha új használati eseteket fejlesztek ki?**
-   - Oszd meg tapasztalataidat és kódrészleteidet olyan fórumokon, mint például [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11).
+**Hozzáférhetek a dokumentum tulajdonságaihoz jelszóval védett fájlokból?**  
+Igen, de be kell állítani a `password` paraméter `LoadOptions`.
+
+**Mi van, ha az Aspose.Slides nem tölti be a prezentációmat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy a Python környezet megfelelően van-e konfigurálva.
+
+**Hogyan telepíthetem az Aspose.Slides-t, ha a pip hibát jelez?**  
+Ellenőrizze az internetkapcsolatát, győződjön meg arról, hogy rendelkezik a megfelelő jogosultságokkal, vagy próbáljon meg virtuális környezetet használni.
+
+**Vannak korlátozások az Aspose.Slides ingyenes próbaverziójának?**  
+Az ingyenes próbaverzió bizonyos funkciók használatát korlátozhatja; a teljes hozzáférés érdekében érdemes licencet vásárolni.
+
+**Hogyan járulhatok hozzá a közösséghez, ha új használati eseteket fejlesztek ki?**  
+Oszd meg tapasztalataidat és kódrészleteidet olyan fórumokon, mint például [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 

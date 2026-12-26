@@ -189,16 +189,20 @@ Xin chúc mừng! Bạn đã học cách thêm siêu liên kết vào khung văn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cập nhật URL của siêu liên kết sau khi đã thiết lập?**
-   - Truy cập lại phần đó và sửa đổi `HyperlinkClick` tài sản.
-2. **Tôi có thể thêm siêu liên kết vào các thành phần không phải văn bản trong Aspose.Slides không?**
-   - Hiện tại, siêu liên kết chủ yếu được hỗ trợ cho khung văn bản.
-3. **Điều gì xảy ra nếu tôi cố xóa một slide không tồn tại?**
-   - Hoạt động này sẽ bị bỏ qua mà không có lỗi; hãy đảm bảo kiểm tra chỉ mục của bạn là chính xác.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các tính năng quản lý bộ nhớ của Aspose.Slides, như phát trực tuyến.
-5. **Có giới hạn số lượng slide hoặc siêu liên kết trong một bài thuyết trình không?**
-   - Nhìn chung, không có giới hạn nghiêm ngặt nào, nhưng hiệu suất có thể giảm sút khi trình bày quá lớn.
+**Làm thế nào để cập nhật URL của siêu liên kết sau khi đã thiết lập?**  
+Truy cập lại phần đó và sửa đổi `HyperlinkClick` tài sản.
+
+**Tôi có thể thêm siêu liên kết vào các thành phần không phải văn bản trong Aspose.Slides không?**  
+Hiện tại, siêu liên kết chủ yếu được hỗ trợ cho khung văn bản.
+
+**Điều gì xảy ra nếu tôi cố xóa một slide không tồn tại?**  
+Hoạt động này sẽ bị bỏ qua mà không có lỗi; hãy đảm bảo kiểm tra chỉ mục của bạn là chính xác.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các tính năng quản lý bộ nhớ của Aspose.Slides, như phát trực tuyến.
+
+**Có giới hạn số lượng slide hoặc siêu liên kết trong một bài thuyết trình không?**  
+Nhìn chung, không có giới hạn nghiêm ngặt nào, nhưng hiệu suất có thể giảm sút khi trình bày quá lớn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

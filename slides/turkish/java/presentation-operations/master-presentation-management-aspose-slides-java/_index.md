@@ -150,16 +150,21 @@ Bu özellikleri öğrenerek, Aspose.Slides'ı kullanarak Java uygulamalarınız�
 - İş ihtiyaçlarınızı tamamlayan diğer Aspose ürünlerini keşfedin.
 
 ## SSS Bölümü
-1. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını, şu işlemleri yaparak optimize edin: `Presentation` nesneleri derhal işleme ve slaytları gruplar halinde işleme.
-2. **Aspose.Slides'ı Java web uygulamalarıyla kullanabilir miyim?**
-   - Evet, web ortamlarıyla tamamen uyumludur. Sunucunuzun sunum dosyalarını işleyebilecek yeterli kaynaklara sahip olduğundan emin olun.
-3. **Ücretsiz deneme sürümünün sınırlamaları nelerdir?**
-   - Ücretsiz deneme genellikle filigranlama ve belge başına sınırlı sayıda işlem içerir.
-4. **Küçük resimleri etkili bir şekilde nasıl güncelleyebilirim?**
-   - Kullanmak `setRefreshThumbnail(true)` yalnızca gerektiğinde, çünkü küçük resimleri yenilemek kaynak yoğun olabilir.
-5. **Şekilleri kaldırmak dışında slaytları temizlemenin alternatif yöntemleri var mı?**
-   - Şekilleri temizlemek oldukça basit olsa da, daha ayrıntılı bir kontrol için tek tek öğeleri program aracılığıyla değiştirebilir veya değiştirebilirsiniz.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını, şu işlemleri yaparak optimize edin: `Presentation` nesneleri derhal işleme ve slaytları gruplar halinde işleme.
+
+**Aspose.Slides'ı Java web uygulamalarıyla kullanabilir miyim?**  
+Evet, web ortamlarıyla tamamen uyumludur. Sunucunuzun sunum dosyalarını işleyebilecek yeterli kaynaklara sahip olduğundan emin olun.
+
+**Ücretsiz deneme sürümünün sınırlamaları nelerdir?**  
+Ücretsiz deneme genellikle filigranlama ve belge başına sınırlı sayıda işlem içerir.
+
+**Küçük resimleri etkili bir şekilde nasıl güncelleyebilirim?**  
+Kullanmak `setRefreshThumbnail(true)` yalnızca gerektiğinde, çünkü küçük resimleri yenilemek kaynak yoğun olabilir.
+
+**Şekilleri kaldırmak dışında slaytları temizlemenin alternatif yöntemleri var mı?**  
+Şekilleri temizlemek oldukça basit olsa da, daha ayrıntılı bir kontrol için tek tek öğeleri program aracılığıyla değiştirebilir veya değiştirebilirsiniz.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

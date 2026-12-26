@@ -135,16 +135,21 @@ Aspose.Slides for .NET kullanarak SmartArt grafikleri oluşturma ve düzenlemeni
 Projelerinizde SmartArt'ın daha yaratıcı kullanımlarını keşfetmek için farklı düzenler ve düğüm düzenlemeleri deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, deneme lisansı aracılığıyla kullanabilirsiniz ancak tam sürüme göre bazı kısıtlamalar bulunmaktadır.
-3. **SmartArt'a düğümleri nasıl eklerim?**
-   - Kullanın `AddNode` Mevcut bir SmartArt nesnesi üzerindeki yöntem.
-4. **SmartArt'ta bir düğümün gizli olup olmadığını kontrol etmek mümkün müdür?**
-   - Evet, erişim sağlayarak `IsHidden` SmartArt düğümünün özelliği.
-5. **Aspose.Slides'ın bazı kullanım örnekleri nelerdir?**
-   - Sunum oluşturmayı otomatikleştirme, rapor görsellerini geliştirme ve daha fazlası.
+
+**Aspose.Slides for .NET nedir?**  
+PowerPoint dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, deneme lisansı aracılığıyla kullanabilirsiniz ancak tam sürüme göre bazı kısıtlamalar bulunmaktadır.
+
+**SmartArt'a düğümleri nasıl eklerim?**  
+Kullanın `AddNode` Mevcut bir SmartArt nesnesi üzerindeki yöntem.
+
+**SmartArt'ta bir düğümün gizli olup olmadığını kontrol etmek mümkün müdür?**  
+Evet, erişim sağlayarak `IsHidden` SmartArt düğümünün özelliği.
+
+**Aspose.Slides'ın bazı kullanım örnekleri nelerdir?**  
+Sunum oluşturmayı otomatikleştirme, rapor görsellerini geliştirme ve daha fazlası.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

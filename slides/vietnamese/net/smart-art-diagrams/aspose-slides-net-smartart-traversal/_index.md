@@ -136,16 +136,21 @@ Bạn đã học thành công cách tải bản trình bày PowerPoint và duy�
 **Kêu gọi hành động:** Áp dụng những kỹ thuật này vào dự án của bạn để tận mắt trải nghiệm những lợi ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình sử dụng C#.
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng trình quản lý gói như .NET CLI, Package Manager hoặc NuGet UI như đã nêu chi tiết ở trên.
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, hãy bắt đầu bằng bản dùng thử để đánh giá các tính năng của nó.
-4. **Làm thế nào để tôi có thể loại bỏ các đối tượng Presentation một cách hợp lý?**
-   - Sử dụng `using` các tuyên bố hoặc gọi một cách rõ ràng `Dispose()` phương pháp trên của bạn `Presentation` sự vật.
-5. **Một số lỗi thường gặp khi tải bài thuyết trình là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và phiên bản .pptx không tương thích.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình sử dụng C#.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng trình quản lý gói như .NET CLI, Package Manager hoặc NuGet UI như đã nêu chi tiết ở trên.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, hãy bắt đầu bằng bản dùng thử để đánh giá các tính năng của nó.
+
+**Làm thế nào để tôi có thể loại bỏ các đối tượng Presentation một cách hợp lý?**  
+Sử dụng `using` các tuyên bố hoặc gọi một cách rõ ràng `Dispose()` phương pháp trên của bạn `Presentation` sự vật.
+
+**Một số lỗi thường gặp khi tải bài thuyết trình là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và phiên bản .pptx không tương thích.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

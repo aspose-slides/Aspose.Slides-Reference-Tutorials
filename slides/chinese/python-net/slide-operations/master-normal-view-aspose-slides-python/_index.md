@@ -97,16 +97,22 @@ pres.save("YOUR_OUTPUT_DIRECTORY/presentation_normal_view_state.pptx", slides.ex
 现在您应该已经掌握了如何使用 Aspose.Slides for Python 优化演示文稿中的常规视图状态。这些技能可以提升演示文稿在各种场景中的美观度和可用性。
 接下来，您可以尝试 Aspose.Slides 的其他功能，或将这些配置集成到您现有的工作流程中。尝试实施此解决方案，看看它的效果！
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 一个用于在 Python 中管理 PowerPoint 文件的强大库。
-2. **如何安装 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以使用免费试用版吗？**
-   - 是的，先免费试用一下，探索所有功能。
-4. **对于水平条来说，“恢复”状态意味着什么？**
-   - 它在默认视图中并排显示多张幻灯片。
-5. **轮廓图标如何帮助演示？**
-   - 它们提供了幻灯片结构的概述，使导航更加容易。
+
+**什么是 Aspose.Slides？**  
+一个用于在 Python 中管理 PowerPoint 文件的强大库。
+
+**如何安装 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以使用免费试用版吗？**  
+是的，先免费试用一下，探索所有功能。
+
+**对于水平条来说，“恢复”状态意味着什么？**  
+它在默认视图中并排显示多张幻灯片。
+
+**轮廓图标如何帮助演示？**  
+它们提供了幻灯片结构的概述，使导航更加容易。
+
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - **下载**： [Aspose.Slides 发布](https://releases.aspose.com/slides/python-net/)

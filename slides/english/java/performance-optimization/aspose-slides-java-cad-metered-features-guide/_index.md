@@ -181,20 +181,20 @@ Next steps include exploring more advanced functionalities of the library or int
 
 ## FAQ Section
 
-1. **What is Aspose.Slides Java?**
-   - A powerful library for managing and converting presentations in Java applications.
+**What is Aspose.Slides Java?**  
+A powerful library for managing and converting presentations in Java applications.
 
-2. **How do I set up a free trial of Aspose.Slides?**
-   - Visit the [free trial page](https://releases.aspose.com/slides/java/) to download and try before purchasing.
+**How do I set up a free trial of Aspose.Slides?**  
+Visit the [free trial page](https://releases.aspose.com/slides/java/) to download and try before purchasing.
 
-3. **Can I use Aspose.Slides without a license for testing purposes?**
-   - Yes, you can start with a free temporary license available on their site.
+**Can I use Aspose.Slides without a license for testing purposes?**  
+Yes, you can start with a free temporary license available on their site.
 
-4. **What are the benefits of using CAD Metered features?**
-   - They allow you to track and manage API usage effectively, preventing unexpected data consumption costs.
+**What are the benefits of using CAD Metered features?**  
+They allow you to track and manage API usage effectively, preventing unexpected data consumption costs.
 
-5. **Where can I find more information about Aspose.Slides Java documentation?**
-   - Comprehensive documentation is available at [Aspose.Slides for Java](https://reference.aspose.com/slides/java/).
+**Where can I find more information about Aspose.Slides Java documentation?**  
+Comprehensive documentation is available at [Aspose.Slides for Java](https://reference.aspose.com/slides/java/).
 
 ## Resources
 

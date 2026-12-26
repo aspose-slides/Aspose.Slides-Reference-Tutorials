@@ -121,16 +121,22 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak harici bir çal�
 - Farklı grafik türleri ve veri yapılandırmalarıyla denemeler yapın.
 Bu teknikleri projelerinizde uygulamaya çalışmanızı öneririz. Daha fazla bilgi edinmek için, [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/) veya topluluk desteği için forumlarını keşfedin.
 ## SSS Bölümü
-1. **Ağ sürücüsünde bulunan harici bir çalışma kitabını nasıl bağlarım?**
-   - Uygulama ortamınızdan erişim için uygun izinlerin ve yolların ayarlandığından emin olun.
-2. **Grafik verilerini gerçek zamanlı olarak güncelleyebilir miyim?**
-   - Aspose.Slides gerçek zamanlı güncellemeleri doğrudan desteklemese de, sık yenilemeler bu etkiyi simüle edebilir.
-3. **Bağlayabileceğim harici çalışma kitaplarının sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur, ancak performans sisteminizin yeteneklerine ve çalışma kitabınızın karmaşıklığına bağlı olarak değişebilir.
-4. **Grafiğim verileri doğru şekilde göstermiyorsa sorunu nasıl giderebilirim?**
-   - Kodunuzdaki hücre referanslarının Excel dosyanızla karşılaştırılarak doğruluğunu kontrol edin.
-5. **Harici çalışma kitapları için hangi formatlar destekleniyor?**
-   - Aspose.Slides öncelikle şunları destekler: `.xlsx` dosyaları, ancak belirli çalışma kitabı ayarlarınıza göre uyumluluğu sağlayın.
+
+**Ağ sürücüsünde bulunan harici bir çalışma kitabını nasıl bağlarım?**  
+Uygulama ortamınızdan erişim için uygun izinlerin ve yolların ayarlandığından emin olun.
+
+**Grafik verilerini gerçek zamanlı olarak güncelleyebilir miyim?**  
+Aspose.Slides gerçek zamanlı güncellemeleri doğrudan desteklemese de, sık yenilemeler bu etkiyi simüle edebilir.
+
+**Bağlayabileceğim harici çalışma kitaplarının sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak performans sisteminizin yeteneklerine ve çalışma kitabınızın karmaşıklığına bağlı olarak değişebilir.
+
+**Grafiğim verileri doğru şekilde göstermiyorsa sorunu nasıl giderebilirim?**  
+Kodunuzdaki hücre referanslarının Excel dosyanızla karşılaştırılarak doğruluğunu kontrol edin.
+
+**Harici çalışma kitapları için hangi formatlar destekleniyor?**  
+Aspose.Slides öncelikle şunları destekler: `.xlsx` dosyaları, ancak belirli çalışma kitabı ayarlarınıza göre uyumluluğu sağlayın.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

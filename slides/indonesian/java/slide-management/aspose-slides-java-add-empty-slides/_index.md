@@ -144,16 +144,21 @@ Untuk lebih meningkatkan keterampilan Anda dengan Aspose.Slides, jelajahi fitur-
 **Langkah Berikutnya:** Terapkan teknik ini dalam proyek Anda, sesuaikan opsi, dan bagikan pengalaman Anda!
 
 ## Bagian FAQ
-1. **Apa manfaat utama menggunakan Aspose.Slides untuk Java?**
-   - Ini mengotomatiskan tugas-tugas berulang seperti menambahkan slide, meningkatkan produktivitas.
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan teknik manajemen memori dan proses secara berkelompok.
-3. **Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Ya, ia menawarkan API untuk integrasi ke aplikasi atau alur kerja yang lebih besar.
-4. **Bagaimana jika pembuatan direktori gagal?**
-   - Pastikan aplikasi Anda memiliki izin yang cukup untuk membuat direktori di server atau mesin lokal.
-5. **Apakah lisensi diperlukan untuk penggunaan produksi?**
-   - Lisensi komersial direkomendasikan untuk menghilangkan batasan dan tanda air di lingkungan produksi.
+
+**Apa manfaat utama menggunakan Aspose.Slides untuk Java?**  
+Ini mengotomatiskan tugas-tugas berulang seperti menambahkan slide, meningkatkan produktivitas.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan teknik manajemen memori dan proses secara berkelompok.
+
+**Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Ya, ia menawarkan API untuk integrasi ke aplikasi atau alur kerja yang lebih besar.
+
+**Bagaimana jika pembuatan direktori gagal?**  
+Pastikan aplikasi Anda memiliki izin yang cukup untuk membuat direktori di server atau mesin lokal.
+
+**Apakah lisensi diperlukan untuk penggunaan produksi?**  
+Lisensi komersial direkomendasikan untuk menghilangkan batasan dan tanda air di lingkungan produksi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

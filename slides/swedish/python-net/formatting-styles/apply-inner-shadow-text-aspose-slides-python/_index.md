@@ -120,16 +120,21 @@ Att använda en inre skuggeffekt med Aspose.Slides för Python kan avsevärt fö
 För att utforska vad Aspose.Slides erbjuder ytterligare, överväg att experimentera med andra effekter och funktioner som finns tillgängliga i biblioteket.
 
 ## FAQ-sektion
-1. **Kan jag tillämpa flera effekter på en enda textram?**
-   - Ja, Aspose.Slides stöder att olika effekter tillämpas samtidigt för att förbättra presentationens visuella utseende.
-2. **Hur justerar jag skuggfärgskomponenter individuellt?**
-   - Ändra `shadow_color` attribut (t.ex. `.r`, `.g`, `.b`) direkt för exakt färgkontroll.
-3. **Är det möjligt att tillämpa dessa effekter samtidigt på flera bilder?**
-   - Ja, iterera över bildsamlingar och använd effekter programmatiskt efter behov.
-4. **Vad händer om min installation av Aspose.Slides misslyckas?**
-   - Verifiera dina Python-miljöinställningar och säkerställ kompatibilitet med den biblioteksversion du installerar.
-5. **Hur kan jag bidra till eller föreslå förbättringar för Aspose.Slides?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) att dela feedback eller förslag.
+
+**Kan jag tillämpa flera effekter på en enda textram?**  
+Ja, Aspose.Slides stöder att olika effekter tillämpas samtidigt för att förbättra presentationens visuella utseende.
+
+**Hur justerar jag skuggfärgskomponenter individuellt?**  
+Ändra `shadow_color` attribut (t.ex. `.r`, `.g`, `.b`) direkt för exakt färgkontroll.
+
+**Är det möjligt att tillämpa dessa effekter samtidigt på flera bilder?**  
+Ja, iterera över bildsamlingar och använd effekter programmatiskt efter behov.
+
+**Vad händer om min installation av Aspose.Slides misslyckas?**  
+Verifiera dina Python-miljöinställningar och säkerställ kompatibilitet med den biblioteksversion du installerar.
+
+**Hur kan jag bidra till eller föreslå förbättringar för Aspose.Slides?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) att dela feedback eller förslag.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

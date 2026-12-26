@@ -144,20 +144,20 @@ Klaar om je PowerPoint-verwerking naar een hoger niveau te tillen? Probeer deze 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor Java gebruikt?**
-   - Het is een krachtige bibliotheek voor het programmatisch maken, wijzigen en converteren van presentaties in Java.
+**Waarvoor wordt Aspose.Slides voor Java gebruikt?**  
+Het is een krachtige bibliotheek voor het programmatisch maken, wijzigen en converteren van presentaties in Java.
 
-2. **Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**
-   - Verwerk dia's sequentieel en geef bronnen snel vrij om het geheugengebruik effectief te beheren.
+**Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**  
+Verwerk dia's sequentieel en geef bronnen snel vrij om het geheugengebruik effectief te beheren.
 
-3. **Kan ik afbeeldingen uit alle vormen in een dia halen?**
-   - Ja, maar zorg ervoor dat u het vormtype controleert met behulp van `getShapeType()` voordat u een afbeelding extraheert.
+**Kan ik afbeeldingen uit alle vormen in een dia halen?**  
+Ja, maar zorg ervoor dat u het vormtype controleert met behulp van `getShapeType()` voordat u een afbeelding extraheert.
 
-4. **Wordt er ondersteuning geboden voor verschillende afbeeldingsformaten?**
-   - Aspose.Slides ondersteunt verschillende afbeeldingsformaten zoals PNG, JPEG, BMP, enz., via de `ImageFormat` klas.
+**Wordt er ondersteuning geboden voor verschillende afbeeldingsformaten?**  
+Aspose.Slides ondersteunt verschillende afbeeldingsformaten zoals PNG, JPEG, BMP, enz., via de `ImageFormat` klas.
 
-5. **Wat als ik fouten tegenkom tijdens de implementatie?**
-   - Controleer op veelvoorkomende problemen, zoals bestandspaden en zorg ervoor dat vormen afbeeldingen bevatten voordat u ze extraheert.
+**Wat als ik fouten tegenkom tijdens de implementatie?**  
+Controleer op veelvoorkomende problemen, zoals bestandspaden en zorg ervoor dat vormen afbeeldingen bevatten voordat u ze extraheert.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

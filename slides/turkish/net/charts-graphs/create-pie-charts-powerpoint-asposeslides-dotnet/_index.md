@@ -181,9 +181,12 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint'te pasta grafikleri oluştur
 - Otomatik veri görselleştirmenin gücünü göstermek için yaratımlarınızı paylaşın.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz. Uzun süreli kullanım için lisans satın almayı düşünün.
-2. **Pasta grafiklerinde grafik renklerini nasıl özelleştirebilirim?**
-   - Kullanmak `IsColorVaried` üzerinde `ParentSeriesGroup` çeşitli dilim renklerini etkinleştirmek için.
-3. **Çok sayıda grafikle çalışırken sunumum yavaşlarsa ne olur?**
-   - Veri karmaşıklığını azaltarak ve mümkün olduğunda grafik nesnelerini yeniden kullanarak optimize edin.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz. Uzun süreli kullanım için lisans satın almayı düşünün.
+
+**Pasta grafiklerinde grafik renklerini nasıl özelleştirebilirim?**  
+Kullanmak `IsColorVaried` üzerinde `ParentSeriesGroup` çeşitli dilim renklerini etkinleştirmek için.
+
+**Çok sayıda grafikle çalışırken sunumum yavaşlarsa ne olur?**  
+Veri karmaşıklığını azaltarak ve mümkün olduğunda grafik nesnelerini yeniden kullanarak optimize edin.

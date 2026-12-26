@@ -153,20 +153,20 @@ using (Presentation pres = new Presentation())
 
 ## 常見問題部分
 
-1. **Aspose.Slides for .NET 的主要用途是什麼？**
-   - 它用於以程式設計方式建立、修改和轉換 PowerPoint 簡報。
+**Aspose.Slides for .NET 的主要用途是什麼？**  
+它用於以程式設計方式建立、修改和轉換 PowerPoint 簡報。
 
-2. **如何在 C# 中檢查目錄是否存在？**
-   - 使用 `Directory.Exists(path)` 驗證目錄的存在。
+**如何在 C# 中檢查目錄是否存在？**  
+使用 `Directory.Exists(path)` 驗證目錄的存在。
 
-3. **我可以添加矩形以外的其他形狀嗎？**
-   - 是的，Aspose.Slides 支援各種形狀類型，例如橢圓和線條。
+**我可以添加矩形以外的其他形狀嗎？**  
+是的，Aspose.Slides 支援各種形狀類型，例如橢圓和線條。
 
-4. **將簡報儲存為 PPTX 格式和 PDF 格式有什麼不同？**
-   - PPTX 保留幻燈片動畫和過渡，而 PDF 是靜態的但普遍可查看。
+**將簡報儲存為 PPTX 格式和 PDF 格式有什麼不同？**  
+PPTX 保留幻燈片動畫和過渡，而 PDF 是靜態的但普遍可查看。
 
-5. **如何使用 Aspose.Slides 進行記憶體管理？**
-   - 使用 `using` 當不再需要物件時，語句會自動處理它們。
+**如何使用 Aspose.Slides 進行記憶體管理？**  
+使用 `using` 當不再需要物件時，語句會自動處理它們。
 
 ## 資源
 

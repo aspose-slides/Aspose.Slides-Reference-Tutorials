@@ -98,16 +98,22 @@ Tutorial ini membahas cara menyimpan presentasi sebagai PDF sambil mengelola gay
 - Selidiki kemungkinan integrasi untuk mengotomatiskan tugas terkait presentasi.
 Siap menerapkan solusi ini? Cobalah di proyek Anda hari ini!
 ## Bagian FAQ
-1. **Apa itu rasterisasi dalam konversi PDF?**
-   - Rasterisasi mengubah teks menjadi gambar, memastikan font yang tidak didukung ditampilkan dengan benar.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, uji coba gratis tersedia untuk menguji fungsionalitas dasar.
-3. **Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**
-   - Optimalkan konten dan kelola memori secara efisien.
-4. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk .NET?**
-   - Kunjungi [dokumentasi](https://reference.aspose.com/slides/net/) untuk panduan terperinci.
-5. **Bagaimana jika konversi PDF saya gagal?**
-   - Periksa masalah umum seperti font yang hilang atau izin yang tidak memadai dan lihat kiat pemecahan masalah yang disediakan dalam panduan ini.
+
+**Apa itu rasterisasi dalam konversi PDF?**  
+Rasterisasi mengubah teks menjadi gambar, memastikan font yang tidak didukung ditampilkan dengan benar.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, uji coba gratis tersedia untuk menguji fungsionalitas dasar.
+
+**Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**  
+Optimalkan konten dan kelola memori secara efisien.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk .NET?**  
+Kunjungi [dokumentasi](https://reference.aspose.com/slides/net/) untuk panduan terperinci.
+
+**Bagaimana jika konversi PDF saya gagal?**  
+Periksa masalah umum seperti font yang hilang atau izin yang tidak memadai dan lihat kiat pemecahan masalah yang disediakan dalam panduan ini.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilis Aspose.Slides](https://releases.aspose.com/slides/net/)

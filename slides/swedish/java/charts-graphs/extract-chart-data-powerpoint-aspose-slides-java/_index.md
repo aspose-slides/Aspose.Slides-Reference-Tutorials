@@ -179,16 +179,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man extraherar di
 Redo att ta dina kunskaper vidare? Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides Java till?**
-   - Det är ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
-2. **Kan jag extrahera diagramdata från flera bilder samtidigt?**
-   - Ja, gå igenom `presentation.getSlides()` samling för att komma åt diagram på olika bilder.
-3. **Hur hanterar jag stora PowerPoint-filer med Aspose.Slides Java?**
-   - Säkerställ tillräcklig minnesallokering och överväg att dela upp uppgifter i mindre delar om det behövs.
-4. **Vilka är begränsningarna med att använda en gratis provperiod för Aspose.Slides?**
-   - Den kostnadsfria provperioden kan innebära begränsningar för filstorlek eller antal bearbetade bilder.
-5. **Hur kan jag få support om jag stöter på problem med Aspose.Slides Java?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp och samhällsrådgivning.
+
+**Vad används Aspose.Slides Java till?**  
+Det är ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+
+**Kan jag extrahera diagramdata från flera bilder samtidigt?**  
+Ja, gå igenom `presentation.getSlides()` samling för att komma åt diagram på olika bilder.
+
+**Hur hanterar jag stora PowerPoint-filer med Aspose.Slides Java?**  
+Säkerställ tillräcklig minnesallokering och överväg att dela upp uppgifter i mindre delar om det behövs.
+
+**Vilka är begränsningarna med att använda en gratis provperiod för Aspose.Slides?**  
+Den kostnadsfria provperioden kan innebära begränsningar för filstorlek eller antal bearbetade bilder.
+
+**Hur kan jag få support om jag stöter på problem med Aspose.Slides Java?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp och samhällsrådgivning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

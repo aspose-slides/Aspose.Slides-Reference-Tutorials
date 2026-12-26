@@ -139,16 +139,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint slaytlarına modern yorumlam
 Bu çözümü projelerinize uygulamayı denemenizi öneririz!
 
 ## SSS Bölümü
-1. **Tüm slaytlara aynı anda yorum ekleyebilir miyim?**
-   - Evet, yinelemeyi deneyin `Slides` birden fazla slayda yorum uygulamak için koleksiyon.
-2. **Bir yorumun konumunu dinamik olarak nasıl değiştirebilirim?**
-   - Slayt boyutlarını ayarlamak için dinamik hesaplamaları kullanın `PointF`.
-3. **Yorumları daha sonra silmek veya düzenlemek mümkün mü?**
-   - Kesinlikle. Yorumlara, dizinlerini kullanarak erişin ve değiştirin `Comments` koleksiyon.
-4. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   - Lisansınızı yenilemeyi veya sürekli erişim için deneme seçeneklerini keşfetmeyi düşünün.
-5. **Aspose.Slides diğer .NET kütüphaneleriyle entegre olabilir mi?**
-   - Evet, pek çok popüler .NET framework ve aracıyla sorunsuz bir şekilde entegre olur.
+
+**Tüm slaytlara aynı anda yorum ekleyebilir miyim?**  
+Evet, yinelemeyi deneyin `Slides` birden fazla slayda yorum uygulamak için koleksiyon.
+
+**Bir yorumun konumunu dinamik olarak nasıl değiştirebilirim?**  
+Slayt boyutlarını ayarlamak için dinamik hesaplamaları kullanın `PointF`.
+
+**Yorumları daha sonra silmek veya düzenlemek mümkün mü?**  
+Kesinlikle. Yorumlara, dizinlerini kullanarak erişin ve değiştirin `Comments` koleksiyon.
+
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Lisansınızı yenilemeyi veya sürekli erişim için deneme seçeneklerini keşfetmeyi düşünün.
+
+**Aspose.Slides diğer .NET kütüphaneleriyle entegre olabilir mi?**  
+Evet, pek çok popüler .NET framework ve aracıyla sorunsuz bir şekilde entegre olur.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

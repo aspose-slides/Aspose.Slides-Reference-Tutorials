@@ -155,16 +155,20 @@ You've now mastered converting PowerPoint files to PDFs with custom settings usi
 
 ## FAQ Section
 
-1. **Can I adjust PDF compliance levels?**
-   - Yes, use `pdf_options.compliance` to set different PDF standards like PDF/A-1b or PDF 1.7.
-2. **Is it possible to convert multiple PPTX files at once?**
-   - While Aspose.Slides processes one file at a time, you can loop through directories and apply this code for batch processing.
-3. **How do I handle large presentations without memory issues?**
-   - Process slides in smaller batches or optimize image resolutions before conversion.
-4. **What if my PDF output lacks quality in text rendering?**
-   - Ensure the `text_compression` is set to FLATE and review font embedding settings.
-5. **Can Aspose.Slides handle encrypted PPTX files?**
-   - Yes, load encrypted presentations by supplying a password during initialization.
+**Can I adjust PDF compliance levels?**  
+Yes, use `pdf_options.compliance` to set different PDF standards like PDF/A-1b or PDF 1.7.
+
+**Is it possible to convert multiple PPTX files at once?**  
+While Aspose.Slides processes one file at a time, you can loop through directories and apply this code for batch processing.
+
+**How do I handle large presentations without memory issues?**  
+Process slides in smaller batches or optimize image resolutions before conversion.
+
+**What if my PDF output lacks quality in text rendering?**  
+Ensure the `text_compression` is set to FLATE and review font embedding settings.
+
+**Can Aspose.Slides handle encrypted PPTX files?**  
+Yes, load encrypted presentations by supplying a password during initialization.
 
 ## Resources
 

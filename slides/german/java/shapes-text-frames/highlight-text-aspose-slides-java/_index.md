@@ -155,16 +155,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java die Te
 - Integrieren Sie Aspose.Slides in vorhandene Java-Anwendungen zur automatischen Berichterstellung.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert in verschiedenen Sprachen, einschließlich Java, zu erstellen, zu ändern und zu konvertieren.
-2. **Kann ich Aspose.Slides mit anderen Dateiformaten verwenden?**
-   - Ja, es unterstützt PPTX-Dateien, PPT, PDF, ODP und mehr.
-3. **Gibt es eine kostenlose Version von Aspose.Slides?**
-   - Sie können mit einer temporären Lizenz zur Evaluierung ohne Funktionseinschränkungen beginnen.
-4. **Wie behebe ich häufige Fehler mit Aspose.Slides?**
-   - Überprüfen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) für Lösungen und Tipps aus den Erfahrungen anderer Entwickler.
-5. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Ja, es ist auf Leistung optimiert. Berücksichtigen Sie bewährte Methoden wie die Verwendung von Try-with-Resources für die Speicherverwaltung.
+
+**Was ist Aspose.Slides?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert in verschiedenen Sprachen, einschließlich Java, zu erstellen, zu ändern und zu konvertieren.
+
+**Kann ich Aspose.Slides mit anderen Dateiformaten verwenden?**  
+Ja, es unterstützt PPTX-Dateien, PPT, PDF, ODP und mehr.
+
+**Gibt es eine kostenlose Version von Aspose.Slides?**  
+Sie können mit einer temporären Lizenz zur Evaluierung ohne Funktionseinschränkungen beginnen.
+
+**Wie behebe ich häufige Fehler mit Aspose.Slides?**  
+Überprüfen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) für Lösungen und Tipps aus den Erfahrungen anderer Entwickler.
+
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, es ist auf Leistung optimiert. Berücksichtigen Sie bewährte Methoden wie die Verwendung von Try-with-Resources für die Speicherverwaltung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

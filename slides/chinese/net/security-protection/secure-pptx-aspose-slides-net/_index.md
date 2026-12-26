@@ -142,16 +142,21 @@ tPresentation.Save(dataDir + "Saved_Presentation_out.pptx", Aspose.Slides.Export
 **号召性用语**：今天在您当前的项目中实施这些安全措施并观察它带来的不同！
 
 ## 常见问题解答部分
-1. **如何使用密码更新现有演示文稿？**
-   - 使用 Aspose.Slides 加载演示文稿，应用 `Encrypt` 方法，然后保存。
-2. **我可以从文档属性中删除密码保护吗？**
-   - 是的，使用 `DecryptDocumentProperties` 删除密码保护的方法。
-3. **保存演示文稿时常见问题有哪些？**
-   - 确保文件路径正确并且设置了写入文件的权限。
-4. **Aspose.Slides 是否与所有 .NET 版本兼容？**
-   - 它支持多种.NET框架，包括.NET Core和.NET 5+。
-5. **如何解决演示文稿中的加密错误？**
-   - 检查密码是否正确，并且代码中没有拼写错误或语法问题。
+
+**如何使用密码更新现有演示文稿？**  
+使用 Aspose.Slides 加载演示文稿，应用 `Encrypt` 方法，然后保存。
+
+**我可以从文档属性中删除密码保护吗？**  
+是的，使用 `DecryptDocumentProperties` 删除密码保护的方法。
+
+**保存演示文稿时常见问题有哪些？**  
+确保文件路径正确并且设置了写入文件的权限。
+
+**Aspose.Slides 是否与所有 .NET 版本兼容？**  
+它支持多种.NET框架，包括.NET Core和.NET 5+。
+
+**如何解决演示文稿中的加密错误？**  
+检查密码是否正确，并且代码中没有拼写错误或语法问题。
 
 ## 资源
 - **文档**： [Aspose.Slides for .NET 文档](https://reference.aspose.com/slides/net/)

@@ -122,16 +122,22 @@ För att säkerställa optimal prestanda:
 Du har nu bemästrat hur man lägger till, öppnar och tar bort anpassade dokumentegenskaper i PowerPoint med hjälp av Aspose.Slides för Java. Dessa färdigheter hjälper dig att hantera presentationsmetadata effektivt och förbättrar din förmåga att leverera skräddarsytt innehåll.
 Nästa steg? Experimentera med att integrera dessa tekniker i dina projekt eller utforska fler funktioner i Aspose.Slides för Java. Lycka till med kodningen!
 ## FAQ-sektion
-1. **Kan jag lägga till egenskaper som inte är strängar?**
-   - Ja, Aspose.Slides stöder olika datatyper, inklusive heltal och strängar.
-2. **Vad händer om en anpassad egenskap redan finns?**
-   - Den befintliga egenskapen kommer att skrivas över med det nya värdet du anger.
-3. **Hur hanterar jag stora presentationer?**
-   - Optimera genom att minska onödiga egenskaper och hantera minne effektivt.
-4. **Är Aspose.Slides gratis att använda?**
-   - Du kan börja med en gratis provperiod eller begära en tillfällig licens för åtkomst till alla funktioner.
-5. **Kan jag integrera detta med andra system?**
-   - Ja, anpassade egenskaper kan användas som integrationspunkter med andra programvarulösningar.
+
+**Kan jag lägga till egenskaper som inte är strängar?**  
+Ja, Aspose.Slides stöder olika datatyper, inklusive heltal och strängar.
+
+**Vad händer om en anpassad egenskap redan finns?**  
+Den befintliga egenskapen kommer att skrivas över med det nya värdet du anger.
+
+**Hur hanterar jag stora presentationer?**  
+Optimera genom att minska onödiga egenskaper och hantera minne effektivt.
+
+**Är Aspose.Slides gratis att använda?**  
+Du kan börja med en gratis provperiod eller begära en tillfällig licens för åtkomst till alla funktioner.
+
+**Kan jag integrera detta med andra system?**  
+Ja, anpassade egenskaper kan användas som integrationspunkter med andra programvarulösningar.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner:** [Senaste Aspose.Slides-utgåvan](https://releases.aspose.com/slides/java/)

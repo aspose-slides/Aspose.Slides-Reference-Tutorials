@@ -171,20 +171,20 @@ Probeer deze technieken uit bij uw volgende project en zie hoe automatisering he
 
 ## FAQ-sectie (H2)
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en manipuleren.
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en manipuleren.
 
-2. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Installeer via de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals getoond in het installatiegedeelte.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Installeer via de .NET CLI, Package Manager Console of NuGet Package Manager UI zoals getoond in het installatiegedeelte.
 
-3. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een gratis proefversie of tijdelijke licentie aan te schaffen voor volledige toegang tot de functies.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een gratis proefversie of tijdelijke licentie aan te schaffen voor volledige toegang tot de functies.
 
-4. **Hoe sla ik een presentatie programmatisch op?**
-   - Gebruik de `Save` methode op uw `Presentation` object, waarbij het bestandspad en de indeling worden opgegeven (bijvoorbeeld SaveFormat.Pptx).
+**Hoe sla ik een presentatie programmatisch op?**  
+Gebruik de `Save` methode op uw `Presentation` object, waarbij het bestandspad en de indeling worden opgegeven (bijvoorbeeld SaveFormat.Pptx).
 
-5. **Wat als mijn map niet bestaat wanneer ik een bestand opsla?**
-   - Voer directorycontroles uit zoals in deze tutorial wordt getoond om indien nodig directory's aan te maken.
+**Wat als mijn map niet bestaat wanneer ik een bestand opsla?**  
+Voer directorycontroles uit zoals in deze tutorial wordt getoond om indien nodig directory's aan te maken.
 
 ## Bronnen
 

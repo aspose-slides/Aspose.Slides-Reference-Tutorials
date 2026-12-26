@@ -133,16 +133,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu 
 Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm cao mới chưa? Hãy bắt đầu triển khai biểu đồ bản đồ ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
-3. **Làm thế nào để thêm điểm dữ liệu vào biểu đồ bản đồ?**
-   - Sử dụng `ChartDataWorkbook` đối tượng liên kết các điểm dữ liệu với các thực thể địa lý trong chuỗi của bạn.
-4. **Một số vấn đề thường gặp khi tạo biểu đồ là gì?**
-   - Đảm bảo bạn có dữ liệu chính xác và kiểm tra xem có bất kỳ tham chiếu bị thiếu hoặc cấu hình không chính xác nào trong mã của bạn không.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+
+**Làm thế nào để thêm điểm dữ liệu vào biểu đồ bản đồ?**  
+Sử dụng `ChartDataWorkbook` đối tượng liên kết các điểm dữ liệu với các thực thể địa lý trong chuỗi của bạn.
+
+**Một số vấn đề thường gặp khi tạo biểu đồ là gì?**  
+Đảm bảo bạn có dữ liệu chính xác và kiểm tra xem có bất kỳ tham chiếu bị thiếu hoặc cấu hình không chính xác nào trong mã của bạn không.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/slides/net/

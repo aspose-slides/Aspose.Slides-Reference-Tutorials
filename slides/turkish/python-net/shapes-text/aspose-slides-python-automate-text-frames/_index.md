@@ -150,16 +150,21 @@ Python için Aspose.Slides'ın sunumlarda metin çerçevesi ayarlamalarını nas
 **Sonraki Adımlar**:Bu teknikleri kendi projelerinize entegre etmeyi deneyin veya Aspose.Slides kitaplığındaki ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Ortamınıza eklemek için komut satırınıza yazın.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici veya tam lisans almayı düşünün.
-3. **Otomatik sığdırılan metin çerçevelerini kullanmanın başlıca faydaları nelerdir?**
-   - Metni şekillere uyacak şekilde otomatik olarak ayarlayarak tutarlı ve profesyonel görünümlü sunumlar sağlar.
-4. **Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - Çeşitli formatlarda okuma ve yazmayı destekler, ancak her zaman çalıştığınız belirli dosya sürümleriyle uyumluluğu doğrulayın.
-5. **Büyük dosyaları kullanırken performansı nasıl optimize edebilirim?**
-   - Kullanılmayan nesneleri elden çıkararak ve verimliliği artırmak için kodunuzun profilini çıkararak kaynakları akıllıca yönetin.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Ortamınıza eklemek için komut satırınıza yazın.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici veya tam lisans almayı düşünün.
+
+**Otomatik sığdırılan metin çerçevelerini kullanmanın başlıca faydaları nelerdir?**  
+Metni şekillere uyacak şekilde otomatik olarak ayarlayarak tutarlı ve profesyonel görünümlü sunumlar sağlar.
+
+**Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+Çeşitli formatlarda okuma ve yazmayı destekler, ancak her zaman çalıştığınız belirli dosya sürümleriyle uyumluluğu doğrulayın.
+
+**Büyük dosyaları kullanırken performansı nasıl optimize edebilirim?**  
+Kullanılmayan nesneleri elden çıkararak ve verimliliği artırmak için kodunuzun profilini çıkararak kaynakları akıllıca yönetin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

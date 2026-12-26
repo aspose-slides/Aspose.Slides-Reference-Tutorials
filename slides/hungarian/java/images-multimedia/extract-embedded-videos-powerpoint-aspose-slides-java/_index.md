@@ -144,20 +144,20 @@ Fedezze fel az Aspose.Slides további funkcióit a prezentációs feladatok tov�
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Slides-t Java-hoz?**
-   - Kövesd a „Az Aspose.Slides beállítása Java rendszerhez” című részben található telepítési utasításokat.
+**Hogyan tudom beállítani az Aspose.Slides-t Java-hoz?**  
+Kövesd a „Az Aspose.Slides beállítása Java rendszerhez” című részben található telepítési utasításokat.
 
-2. **Ki tudok nyerni videókat PPTX fájlokból, amelyek nem PowerPoint 2010-es vagy újabb verziójúak?**
-   - Igen, amennyiben beágyazott videoképkockákat tartalmaznak.
+**Ki tudok nyerni videókat PPTX fájlokból, amelyek nem PowerPoint 2010-es vagy újabb verziójúak?**  
+Igen, amennyiben beágyazott videoképkockákat tartalmaznak.
 
-3. **Milyen fájlformátumokat lehet kinyerni?**
-   - videoképkocka tartalomtípusa által támogatott bármely formátum.
+**Milyen fájlformátumokat lehet kinyerni?**  
+videoképkocka tartalomtípusa által támogatott bármely formátum.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány videót tudok egyetlen prezentációból kinyerni?**
-   - Nem, de a feldolgozási idő több videóval megnőhet.
+**Van-e korlátozás arra vonatkozóan, hogy hány videót tudok egyetlen prezentációból kinyerni?**  
+Nem, de a feldolgozási idő több videóval megnőhet.
 
-5. **Hogyan kezeljem a hibákat videofájlok írásakor?**
-   - Használj try-catch blokkokat a fájlműveletek körül, és győződj meg az elérési utak helyességéről.
+**Hogyan kezeljem a hibákat videofájlok írásakor?**  
+Használj try-catch blokkokat a fájlműveletek körül, és győződj meg az elérési utak helyességéről.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

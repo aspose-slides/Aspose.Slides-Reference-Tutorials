@@ -173,20 +173,21 @@ Sometimes, you need to align only certain shapes within a group. This feature al
 By mastering shape alignment with Aspose.Slides for Java, you can create professional and visually appealing PowerPoint presentations. Experiment with different alignments and groupings to find what works best for your needs. Ready to take your presentation skills to the next level? Try implementing these techniques in your next project!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Java?**
-   - Use Maven or Gradle dependencies, or download directly from the Aspose website.
 
-2. **Can I align shapes across multiple slides?**
-   - Yes, iterate through slides and apply alignment methods as needed.
+**How do I install Aspose.Slides for Java?**  
+Use Maven or Gradle dependencies, or download directly from the Aspose website.
 
-3. **What are common issues with shape alignment?**
-   - Ensure coordinates are correct; misalignment often results from incorrect positioning values.
+**Can I align shapes across multiple slides?**  
+Yes, iterate through slides and apply alignment methods as needed.
 
-4. **How do I manage large presentations efficiently?**
-   - Dispose of resources properly and use batch processing for performance optimization.
+**What are common issues with shape alignment?**  
+Ensure coordinates are correct; misalignment often results from incorrect positioning values.
 
-5. **Is Aspose.Slides free to use?**
-   - A free trial is available, but a license is required for full access.
+**How do I manage large presentations efficiently?**  
+Dispose of resources properly and use batch processing for performance optimization.
+
+**Is Aspose.Slides free to use?**  
+A free trial is available, but a license is required for full access.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Java API Reference](https://reference.aspose.com/slides/java/)

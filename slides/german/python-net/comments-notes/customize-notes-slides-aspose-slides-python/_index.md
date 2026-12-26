@@ -163,20 +163,20 @@ Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Versuchen
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**
-   - Besuchen [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen zur Bewerbung.
-   
-2. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, allerdings mit eingeschränkter Funktionalität.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Besuchen [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen zur Bewerbung.
 
-3. **Welche Probleme treten häufig beim Anpassen von Notizfolien auf?**
-   - Stellen Sie sicher, dass der Dateipfad Ihrer Präsentation korrekt ist. Überprüfen Sie, ob Verzeichnisse fehlen oder die Berechtigungen falsch sind.
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, allerdings mit eingeschränkter Funktionalität.
 
-4. **Wie integriere ich Aspose.Slides mit anderen Systemen?**
-   - Verwenden Sie die umfangreiche API der Bibliothek, um Präsentationen von verschiedenen Plattformen zu verbinden und zu bearbeiten.
-   
-5. **Was sind die Best Practices für die Verwendung von Aspose.Slides in Python-Projekten?**
-   - Verwalten Sie Ressourcen mit Bedacht, schließen Sie Präsentationsobjekte umgehend und stellen Sie sicher, dass Ihr Skript Ausnahmen ordnungsgemäß verarbeitet.
+**Welche Probleme treten häufig beim Anpassen von Notizfolien auf?**  
+Stellen Sie sicher, dass der Dateipfad Ihrer Präsentation korrekt ist. Überprüfen Sie, ob Verzeichnisse fehlen oder die Berechtigungen falsch sind.
+
+**Wie integriere ich Aspose.Slides mit anderen Systemen?**  
+Verwenden Sie die umfangreiche API der Bibliothek, um Präsentationen von verschiedenen Plattformen zu verbinden und zu bearbeiten.
+
+**Was sind die Best Practices für die Verwendung von Aspose.Slides in Python-Projekten?**  
+Verwalten Sie Ressourcen mit Bedacht, schließen Sie Präsentationsobjekte umgehend und stellen Sie sicher, dass Ihr Skript Ausnahmen ordnungsgemäß verarbeitet.
 
 ## Ressourcen
 

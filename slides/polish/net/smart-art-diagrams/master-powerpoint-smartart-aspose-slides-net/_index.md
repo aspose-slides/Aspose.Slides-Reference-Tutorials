@@ -166,20 +166,20 @@ Gotowy, aby przenieść swoje umiejętności automatyzacji PowerPoint na wyższy
 
 ## Sekcja FAQ
 
-1. **Jak skutecznie prowadzić duże prezentacje?**
-   - Rozłóż operacje, załaduj tylko niezbędne slajdy i wykorzystaj `using` oświadczenia dotyczące efektywnego zarządzania zasobami.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Rozłóż operacje, załaduj tylko niezbędne slajdy i wykorzystaj `using` oświadczenia dotyczące efektywnego zarządzania zasobami.
 
-2. **Czy Aspose.Slides pozwala modyfikować inne elementy, takie jak wykresy i tabele?**
-   - Tak! Przeglądaj obszerną dokumentację biblioteki, aby poznać funkcje wykraczające poza modyfikacje SmartArt.
+**Czy Aspose.Slides pozwala modyfikować inne elementy, takie jak wykresy i tabele?**  
+Tak! Przeglądaj obszerną dokumentację biblioteki, aby poznać funkcje wykraczające poza modyfikacje SmartArt.
 
-3. **Jakie są typowe wskazówki dotyczące rozwiązywania problemów, gdy prezentacja nie zapisuje się prawidłowo?**
-   - Przed zapisaniem sprawdź, czy ścieżki do plików są poprawne, sprawdź uprawnienia zapisu i potwierdź, że wszystkie obiekty zostały prawidłowo usunięte.
+**Jakie są typowe wskazówki dotyczące rozwiązywania problemów, gdy prezentacja nie zapisuje się prawidłowo?**  
+Przed zapisaniem sprawdź, czy ścieżki do plików są poprawne, sprawdź uprawnienia zapisu i potwierdź, że wszystkie obiekty zostały prawidłowo usunięte.
 
-4. **Jak aktualizować wiele prezentacji jednocześnie?**
-   - Wdrażaj przetwarzanie wsadowe, przeglądając kolekcję plików i stosując zmiany w ramach tej samej sesji.
+**Jak aktualizować wiele prezentacji jednocześnie?**  
+Wdrażaj przetwarzanie wsadowe, przeglądając kolekcję plików i stosując zmiany w ramach tej samej sesji.
 
-5. **Gdzie mogę znaleźć dodatkową pomoc dotyczącą Aspose.Slides?**
-   - Odwiedzać [Forum Aspose'a](https://forum.aspose.com/c/slides/11) lub zapoznaj się z ich szczegółową dokumentacją, aby uzyskać wskazówki.
+**Gdzie mogę znaleźć dodatkową pomoc dotyczącą Aspose.Slides?**  
+Odwiedzać [Forum Aspose'a](https://forum.aspose.com/c/slides/11) lub zapoznaj się z ich szczegółową dokumentacją, aby uzyskać wskazówki.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)

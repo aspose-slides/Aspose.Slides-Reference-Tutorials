@@ -135,20 +135,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_get_values_and_unit_scale_from_axis_out.
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Slides؟**
-   - مكتبة قوية للتعامل مع عروض PowerPoint في مختلف لغات البرمجة، بما في ذلك Python.
+**ما هو Aspose.Slides؟**  
+مكتبة قوية للتعامل مع عروض PowerPoint في مختلف لغات البرمجة، بما في ذلك Python.
 
-2. **هل يمكنني استخراج قيم المحور من جميع أنواع المخططات؟**
-   - نعم، تسمح معظم أنواع المخططات التي يدعمها Aspose.Slides باستخراج القيمة.
+**هل يمكنني استخراج قيم المحور من جميع أنواع المخططات؟**  
+نعم، تسمح معظم أنواع المخططات التي يدعمها Aspose.Slides باستخراج القيمة.
 
-3. **هل أحتاج إلى ترخيص لاستخدام Aspose.Slides للإنتاج؟**
-   - على الرغم من أنه يمكنك البدء بإصدار تجريبي مجاني، إلا أنه يلزم الحصول على ترخيص تم شراؤه أو مؤقت للاستخدام التجاري طويل الأمد.
+**هل أحتاج إلى ترخيص لاستخدام Aspose.Slides للإنتاج؟**  
+على الرغم من أنه يمكنك البدء بإصدار تجريبي مجاني، إلا أنه يلزم الحصول على ترخيص تم شراؤه أو مؤقت للاستخدام التجاري طويل الأمد.
 
-4. **كيف أقوم بتحديث Aspose.Slides؟**
-   - استخدم pip: `pip install --upgrade aspose.slides`.
+**كيف أقوم بتحديث Aspose.Slides؟**  
+استخدم pip: `pip install --upgrade aspose.slides`.
 
-5. **أين يمكنني العثور على المزيد من الموارد على Aspose.Slides؟**
-   - التحقق من المسؤول [وثائق Aspose](https://reference.aspose.com/slides/python-net/).
+**أين يمكنني العثور على المزيد من الموارد على Aspose.Slides؟**  
+التحقق من المسؤول [وثائق Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## موارد
 - **التوثيق:** [توثيق Aspose Slides لـ Python.NET](https://reference.aspose.com/slides/python-net/)

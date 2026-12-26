@@ -151,16 +151,20 @@ Bây giờ bạn đã biết cách chuyển đổi ghi chú slide PowerPoint th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tập tin PowerPoint lớn như thế nào?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ như mô tả trong phần cân nhắc về hiệu suất.
-2. **Aspose.Slides có thể chuyển đổi các slide không có ghi chú thành PDF không?**
-   - Có, bạn có thể lưu bài thuyết trình mà không cần chỉ định bố cục ghi chú nếu không cần thiết.
-3. **Sự khác biệt giữa là gì? `BottomFull` và các vị trí nốt nhạc khác?**
-   - `BottomFull` đặt toàn bộ phần ghi chú bên dưới mỗi trang chiếu trong tệp PDF.
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử, nhưng để sử dụng lâu dài, bạn cần có giấy phép.
-5. **Làm thế nào để tôi có thể khắc phục những sự cố thường gặp với Aspose.Slides?**
-   - Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) và tài liệu hỗ trợ.
+**Tôi phải xử lý các tập tin PowerPoint lớn như thế nào?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ như mô tả trong phần cân nhắc về hiệu suất.
+
+**Aspose.Slides có thể chuyển đổi các slide không có ghi chú thành PDF không?**  
+Có, bạn có thể lưu bài thuyết trình mà không cần chỉ định bố cục ghi chú nếu không cần thiết.
+
+**Sự khác biệt giữa là gì? `BottomFull` và các vị trí nốt nhạc khác?**  
+`BottomFull` đặt toàn bộ phần ghi chú bên dưới mỗi trang chiếu trong tệp PDF.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có phiên bản dùng thử, nhưng để sử dụng lâu dài, bạn cần có giấy phép.
+
+**Làm thế nào để tôi có thể khắc phục những sự cố thường gặp với Aspose.Slides?**  
+Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) và tài liệu hỗ trợ.
 
 ## Tài nguyên
 

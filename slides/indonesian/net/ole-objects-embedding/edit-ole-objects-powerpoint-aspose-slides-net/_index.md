@@ -180,16 +180,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekstrak, memodifik
 Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Slides yang lebih canggih atau mengintegrasikan fungsi ini ke dalam alur kerja otomatisasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu objek OLE?**
-   - Objek OLE memungkinkan penyematan objek seperti lembar kerja Excel dalam slide PowerPoint, memfasilitasi presentasi yang interaktif dan dinamis.
-2. **Bisakah saya mengedit beberapa objek OLE dalam satu presentasi?**
-   - Ya, ulangi semua slide dan bentuk untuk menemukan dan memodifikasi setiap objek OLE yang tertanam sesuai kebutuhan.
-3. **Bagaimana jika data yang tertanam bukan berkas Excel?**
-   - Aspose.Slides mendukung berbagai jenis berkas; pastikan Anda menggunakan pustaka yang sesuai (misalnya, Aspose.Words untuk dokumen Word).
-4. **Bagaimana cara menangani presentasi besar dengan banyak objek OLE?**
-   - Optimalkan penggunaan memori dan pertimbangkan pemrosesan secara batch untuk mempertahankan kinerja aplikasi.
-5. **Apakah ada dukungan untuk format PowerPoint lainnya?**
-   - Ya, Aspose.Slides mendukung berbagai format termasuk PPTX, PPTM, dan lainnya; lihat dokumentasi untuk spesifikasinya.
+
+**Apa itu objek OLE?**  
+Objek OLE memungkinkan penyematan objek seperti lembar kerja Excel dalam slide PowerPoint, memfasilitasi presentasi yang interaktif dan dinamis.
+
+**Bisakah saya mengedit beberapa objek OLE dalam satu presentasi?**  
+Ya, ulangi semua slide dan bentuk untuk menemukan dan memodifikasi setiap objek OLE yang tertanam sesuai kebutuhan.
+
+**Bagaimana jika data yang tertanam bukan berkas Excel?**  
+Aspose.Slides mendukung berbagai jenis berkas; pastikan Anda menggunakan pustaka yang sesuai (misalnya, Aspose.Words untuk dokumen Word).
+
+**Bagaimana cara menangani presentasi besar dengan banyak objek OLE?**  
+Optimalkan penggunaan memori dan pertimbangkan pemrosesan secara batch untuk mempertahankan kinerja aplikasi.
+
+**Apakah ada dukungan untuk format PowerPoint lainnya?**  
+Ya, Aspose.Slides mendukung berbagai format termasuk PPTX, PPTM, dan lainnya; lihat dokumentasi untuk spesifikasinya.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

@@ -135,16 +135,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menyem
 **Langkah Berikutnya**: Bereksperimenlah dengan sumber video yang berbeda atau jelajahi fitur tambahan di Aspose.Slides untuk lebih memperkaya presentasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan metode ini dengan layanan hosting video lainnya?**
-   - Ya, sesuaikan format URL untuk platform seperti Vimeo atau Dailymotion.
-2. **Bagaimana cara menangani batas waktu jaringan secara efektif?**
-   - Tetapkan batas waktu koneksi dan pembacaan yang wajar seperti yang ditunjukkan dalam kode untuk mengelola stabilitas jaringan.
-3. **Bagaimana jika presentasi saya macet saat menyematkan video berukuran besar?**
-   - Optimalkan ukuran berkas video atau pertimbangkan untuk streaming klip yang lebih kecil.
-4. **Bisakah metode ini diintegrasikan dengan pustaka lain?**
-   - Ya, Aspose.Slides bekerja dengan baik bersama kerangka kerja GUI Java seperti Swing atau JavaFX untuk aplikasi yang lebih komprehensif.
-5. **Apakah ada batasan jumlah video yang dapat saya sematkan?**
-   - Meskipun secara teknis memungkinkan, pertimbangkan implikasi kinerja dan uji secara menyeluruh dengan beberapa video tertanam.
+
+**Bisakah saya menggunakan metode ini dengan layanan hosting video lainnya?**  
+Ya, sesuaikan format URL untuk platform seperti Vimeo atau Dailymotion.
+
+**Bagaimana cara menangani batas waktu jaringan secara efektif?**  
+Tetapkan batas waktu koneksi dan pembacaan yang wajar seperti yang ditunjukkan dalam kode untuk mengelola stabilitas jaringan.
+
+**Bagaimana jika presentasi saya macet saat menyematkan video berukuran besar?**  
+Optimalkan ukuran berkas video atau pertimbangkan untuk streaming klip yang lebih kecil.
+
+**Bisakah metode ini diintegrasikan dengan pustaka lain?**  
+Ya, Aspose.Slides bekerja dengan baik bersama kerangka kerja GUI Java seperti Swing atau JavaFX untuk aplikasi yang lebih komprehensif.
+
+**Apakah ada batasan jumlah video yang dapat saya sematkan?**  
+Meskipun secara teknis memungkinkan, pertimbangkan implikasi kinerja dan uji secara menyeluruh dengan beberapa video tertanam.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

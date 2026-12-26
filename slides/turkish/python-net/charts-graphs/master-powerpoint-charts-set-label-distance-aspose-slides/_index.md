@@ -156,20 +156,20 @@ Sonraki adımlar arasında diğer grafik özelleştirme seçeneklerini keşfetme
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python'da PowerPoint dosyalarının programlı olarak düzenlenmesini sağlayan bir kütüphane.
-   
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans edinmeyi düşünün.
+**Python için Aspose.Slides nedir?**  
+Python'da PowerPoint dosyalarının programlı olarak düzenlenmesini sağlayan bir kütüphane.
 
-3. **Büyük sunumları nasıl yönetirim?**
-   - Yukarıda açıklandığı gibi grafik kullanımını optimize edin ve bellek yönetimi uygulamalarını uygulayın.
-   
-4. **Aspose.Slides ile hangi grafik türlerini oluşturabilirim?**
-   - Kümelenmiş sütun, çizgi, pasta vb. gibi çeşitli grafikler oluşturabilirsiniz. `ChartType` sayım.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans edinmeyi düşünün.
 
-5. **Aspose.Slides diğer Python kütüphaneleriyle entegre edilebilir mi?**
-   - Evet, dinamik grafik oluşturma için Pandas gibi veri işleme kütüphaneleriyle iyi çalışır.
+**Büyük sunumları nasıl yönetirim?**  
+Yukarıda açıklandığı gibi grafik kullanımını optimize edin ve bellek yönetimi uygulamalarını uygulayın.
+
+**Aspose.Slides ile hangi grafik türlerini oluşturabilirim?**  
+Kümelenmiş sütun, çizgi, pasta vb. gibi çeşitli grafikler oluşturabilirsiniz. `ChartType` sayım.
+
+**Aspose.Slides diğer Python kütüphaneleriyle entegre edilebilir mi?**  
+Evet, dinamik grafik oluşturma için Pandas gibi veri işleme kütüphaneleriyle iyi çalışır.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

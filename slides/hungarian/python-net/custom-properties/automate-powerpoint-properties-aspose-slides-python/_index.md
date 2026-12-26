@@ -119,16 +119,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan kezelheted hatékonyan a PowerPoint
 Készen állsz arra, hogy átvedd az irányítást a prezentációd szerkesztése felett? Merülj el ebben a hatékony eszközben, és kezdd el automatizálni a munkafolyamatodat még ma!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használja a parancsot `pip install aspose.slides`.
-2. **Módosíthatok más tulajdonságokat is a szerzőn és a címen kívül?**
-   - Igen, az Aspose.Slides lehetővé teszi a dokumentumtulajdonságok széles skálájának szerkesztését.
-3. **Mi van, ha a prezentációm nem kerül mentésre a módosítások után?**
-   - Győződjön meg róla, hogy felhívja `write_binded_presentation` a helyes fájlútvonallal.
-4. **Vannak-e korlátozások az ingyenes próbaverzió használatára vonatkozóan?**
-   - Az ingyenes próbaverziónak lehetnek korlátozásai, például vízjelek vagy korlátozott számú művelet.
-5. **Hogyan járulhatok hozzá az Aspose.Slides dokumentációjához vagy fejlesztéséhez?**
-   - Látogassa meg a [támogató fórum](https://forum.aspose.com/c/slides/11) további információkért arról, hogyan vehet részt.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használja a parancsot `pip install aspose.slides`.
+
+**Módosíthatok más tulajdonságokat is a szerzőn és a címen kívül?**  
+Igen, az Aspose.Slides lehetővé teszi a dokumentumtulajdonságok széles skálájának szerkesztését.
+
+**Mi van, ha a prezentációm nem kerül mentésre a módosítások után?**  
+Győződjön meg róla, hogy felhívja `write_binded_presentation` a helyes fájlútvonallal.
+
+**Vannak-e korlátozások az ingyenes próbaverzió használatára vonatkozóan?**  
+Az ingyenes próbaverziónak lehetnek korlátozásai, például vízjelek vagy korlátozott számú művelet.
+
+**Hogyan járulhatok hozzá az Aspose.Slides dokumentációjához vagy fejlesztéséhez?**  
+Látogassa meg a [támogató fórum](https://forum.aspose.com/c/slides/11) további információkért arról, hogyan vehet részt.
 
 ## Erőforrás
 - **Dokumentáció**: Tekintse meg az átfogó útmutatókat és API-referenciákat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

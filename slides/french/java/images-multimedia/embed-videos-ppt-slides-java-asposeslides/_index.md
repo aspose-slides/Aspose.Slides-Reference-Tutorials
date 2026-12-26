@@ -139,16 +139,21 @@ En suivant ce guide, vous avez appris à créer des répertoires s'ils n'existen
 Découvrez plus de fonctionnalités d'Aspose.Slides en visitant le [Documentation Aspose](https://reference.aspose.com/slides/java/)Expérimentez différents éléments multimédias pour améliorer davantage vos présentations.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?** 
-   Une bibliothèque puissante pour gérer les présentations PowerPoint dans les applications Java.
-2. **Comment gérer des fichiers vidéo volumineux lors de leur intégration dans des diapositives ?**
-   Optimisez la taille des fichiers vidéo et utilisez des formats efficaces pour garantir des performances fluides.
-3. **Puis-je personnaliser les paramètres de lecture des vidéos intégrées ?**
-   Oui, Aspose.Slides vous permet de définir diverses options de lecture telles que la lecture automatique et le contrôle du volume.
-4. **Que se passe-t-il si la création de mon répertoire échoue en raison de problèmes d’autorisation ?**
-   Assurez-vous que votre application dispose des autorisations nécessaires ou gérez les exceptions de manière appropriée dans votre code.
-5. **Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer la présentation ?**
-   Utilisez les capacités de rendu d'Aspose.Slides pour prévisualiser les diapositives dans votre environnement Java.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint dans les applications Java.
+
+**Comment gérer des fichiers vidéo volumineux lors de leur intégration dans des diapositives ?**  
+Optimisez la taille des fichiers vidéo et utilisez des formats efficaces pour garantir des performances fluides.
+
+**Puis-je personnaliser les paramètres de lecture des vidéos intégrées ?**  
+Oui, Aspose.Slides vous permet de définir diverses options de lecture telles que la lecture automatique et le contrôle du volume.
+
+**Que se passe-t-il si la création de mon répertoire échoue en raison de problèmes d’autorisation ?**  
+Assurez-vous que votre application dispose des autorisations nécessaires ou gérez les exceptions de manière appropriée dans votre code.
+
+**Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer la présentation ?**  
+Utilisez les capacités de rendu d'Aspose.Slides pour prévisualiser les diapositives dans votre environnement Java.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

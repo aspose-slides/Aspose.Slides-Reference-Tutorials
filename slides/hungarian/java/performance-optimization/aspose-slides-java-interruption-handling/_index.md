@@ -142,20 +142,21 @@ Az Aspose.Slides for Java segítségével megvalósított megszakítási tokenke
 Fedezze fel a lehetőségeket különböző megszakítási forgatókönyvek kísérletezésével, vagy integrálja ezt a funkciót nagyobb projektekbe. Fontolja meg a Java többszálú kezelésével kapcsolatos ismereteinek bővítését a hatékonyság maximalizálása érdekében.
 
 ## GYIK szekció
-1. **Mi az a megszakítási token?**
-   A megszakítási token segít a feladatok megszakításának kezelésében, lehetővé téve az alkalmazások számára a folyamatban lévő műveletek szabályos szüneteltetését.
 
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   licenc megvásárlása előtt ingyenes próbaverzióval ismerkedhet meg a funkcióival.
+**Mi az a megszakítási token?**  
+A megszakítási token segít a feladatok megszakításának kezelésében, lehetővé téve az alkalmazások számára a folyamatban lévő műveletek szabályos szüneteltetését.
 
-3. **Erőforrás-igényes a megszakítások kezelése?**
-   Megfelelő megvalósítás esetén hatékony, és nem okoz jelentős többletterhelést az alkalmazásodnak.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+licenc megvásárlása előtt ingyenes próbaverzióval ismerkedhet meg a funkcióival.
 
-4. **Hol találok további információt az Aspose.Slides-ról?**
-   Nézd meg a [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/) részletes útmutatókért és API-referenciákért.
+**Erőforrás-igényes a megszakítások kezelése?**  
+Megfelelő megvalósítás esetén hatékony, és nem okoz jelentős többletterhelést az alkalmazásodnak.
 
-5. **Mi van, ha a feladatomnak folytatnia kell a megszakítás után?**
-   Az alkalmazás logikáját úgy kell megtervezni, hogy kezelje a folytatást, és szükség esetén tárolja a megszakítás előtti állapotot.
+**Hol találok további információt az Aspose.Slides-ról?**  
+Nézd meg a [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/) részletes útmutatókért és API-referenciákért.
+
+**Mi van, ha a feladatomnak folytatnia kell a megszakítás után?**  
+Az alkalmazás logikáját úgy kell megtervezni, hogy kezelje a folytatást, és szükség esetén tárolja a megszakítás előtti állapotot.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

@@ -116,16 +116,21 @@ Most már megtanultad, hogyan állíthatod be egy diagram vízszintes tengelyén
 Kísérletezz különböző diagramtípusokkal és konfigurációkkal, hogy megtaláld, mi működik a legjobban az igényeidnek megfelelően. Fontold meg az Aspose.Slides egyéb funkcióinak felfedezését a prezentációk további fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Be tudom állítani a tengely pozícióját bármelyik diagramtípuson?**
-   - Igen, ez a funkció az Aspose.Slides által támogatott különféle diagramtípusokra alkalmazható.
-2. **Mi van, ha a módosításaim nem jelennek meg a mentett bemutatóban?**
-   - Győződjön meg róla, hogy a prezentációt a következővel mentette el: `pres.save()` miután elvégezte a módosításait.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon hatékony adatkezelési gyakorlatokat, és selejtezzen az objektumokat, amikor már nincs rájuk szükség.
-4. **Integrálhatom az Aspose.Slides-t más Java könyvtárakkal?**
-   - Az Aspose.Slides természetesen zökkenőmentesen integrálható más Java eszközökkel és keretrendszerekkel.
-5. **Hol találok további példákat a diagramok testreszabására?**
-   - Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és további kódmintákért.
+
+**Be tudom állítani a tengely pozícióját bármelyik diagramtípuson?**  
+Igen, ez a funkció az Aspose.Slides által támogatott különféle diagramtípusokra alkalmazható.
+
+**Mi van, ha a módosításaim nem jelennek meg a mentett bemutatóban?**  
+Győződjön meg róla, hogy a prezentációt a következővel mentette el: `pres.save()` miután elvégezte a módosításait.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon hatékony adatkezelési gyakorlatokat, és selejtezzen az objektumokat, amikor már nincs rájuk szükség.
+
+**Integrálhatom az Aspose.Slides-t más Java könyvtárakkal?**  
+Az Aspose.Slides természetesen zökkenőmentesen integrálható más Java eszközökkel és keretrendszerekkel.
+
+**Hol találok további példákat a diagramok testreszabására?**  
+Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és további kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

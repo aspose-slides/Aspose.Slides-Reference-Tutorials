@@ -152,16 +152,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for 
 Hãy thử áp dụng những gì bạn đã học bằng cách tùy chỉnh bài thuyết trình cho một dự án thực tế. Chia sẻ kinh nghiệm của bạn trên diễn đàn cộng đồng hoặc phương tiện truyền thông xã hội để giúp đỡ những người khác trên hành trình của họ!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Cài đặt thông qua pip bằng cách sử dụng `pip install aspose.slides`.
-2. **Tôi có thể thiết lập các thuộc tính phông chữ khác nhau cho nhiều phần văn bản không?**
-   - Có, bạn có thể tùy chỉnh từng phần trong TextFrame riêng lẻ.
-3. **Nếu phông chữ tôi mong muốn không có sẵn thì sao?**
-   - Sử dụng phông chữ tương thích với hệ thống hoặc đảm bảo tệp phông chữ được cài đặt trên máy của bạn.
-4. **Làm thế nào để lưu bài thuyết trình ở định dạng khác ngoài PPTX?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy chỉ định định dạng bằng cách sử dụng `SaveFormat`.
-5. **Có giới hạn số lượng hình dạng tôi có thể thêm vào một slide không?**
-   - Mặc dù không có giới hạn rõ ràng nào được đặt ra, hiệu suất có thể giảm sút nếu hình dạng quá mức.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Cài đặt thông qua pip bằng cách sử dụng `pip install aspose.slides`.
+
+**Tôi có thể thiết lập các thuộc tính phông chữ khác nhau cho nhiều phần văn bản không?**  
+Có, bạn có thể tùy chỉnh từng phần trong TextFrame riêng lẻ.
+
+**Nếu phông chữ tôi mong muốn không có sẵn thì sao?**  
+Sử dụng phông chữ tương thích với hệ thống hoặc đảm bảo tệp phông chữ được cài đặt trên máy của bạn.
+
+**Làm thế nào để lưu bài thuyết trình ở định dạng khác ngoài PPTX?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy chỉ định định dạng bằng cách sử dụng `SaveFormat`.
+
+**Có giới hạn số lượng hình dạng tôi có thể thêm vào một slide không?**  
+Mặc dù không có giới hạn rõ ràng nào được đặt ra, hiệu suất có thể giảm sút nếu hình dạng quá mức.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

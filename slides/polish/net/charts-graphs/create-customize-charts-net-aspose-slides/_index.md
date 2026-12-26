@@ -165,16 +165,21 @@ Teraz wiesz, jak tworzyć i dostosowywać wykresy w prezentacjach .NET przy uży
 - Zintegruj Aspose.Slides z istniejącymi aplikacjami .NET w celu automatycznego generowania raportów.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Slides?**
-   - Służy do tworzenia, modyfikowania i zarządzania prezentacjami programowo w środowiskach .NET.
-2. **Czy mogę dostosować typy wykresów za pomocą Aspose.Slides?**
-   - Tak, możesz dodać różne typy wykresów, w tym słupkowe, liniowe, kołowe itp., korzystając z dostępnych opcji dostosowywania.
-3. **Jak radzić sobie z dużymi zbiorami danych na wykresach?**
-   - Zoptymalizuj punkty danych i rozważ podsumowanie danych w celu uzyskania lepszej wydajności.
-4. **Czy są obsługiwane inne formaty pakietu Microsoft Office?**
-   - Tak, Aspose.Slides obsługuje konwersję pomiędzy różnymi formatami pakietu Office, np. PowerPoint i PDF.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Ten [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) jest świetnym źródłem wsparcia i dyskusji.
+
+**Jakie jest główne zastosowanie Aspose.Slides?**  
+Służy do tworzenia, modyfikowania i zarządzania prezentacjami programowo w środowiskach .NET.
+
+**Czy mogę dostosować typy wykresów za pomocą Aspose.Slides?**  
+Tak, możesz dodać różne typy wykresów, w tym słupkowe, liniowe, kołowe itp., korzystając z dostępnych opcji dostosowywania.
+
+**Jak radzić sobie z dużymi zbiorami danych na wykresach?**  
+Zoptymalizuj punkty danych i rozważ podsumowanie danych w celu uzyskania lepszej wydajności.
+
+**Czy są obsługiwane inne formaty pakietu Microsoft Office?**  
+Tak, Aspose.Slides obsługuje konwersję pomiędzy różnymi formatami pakietu Office, np. PowerPoint i PDF.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Ten [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) jest świetnym źródłem wsparcia i dyskusji.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

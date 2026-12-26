@@ -173,16 +173,20 @@ Seguendo questa guida, hai imparato a ridimensionare le diapositive di PowerPoin
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Python?**
-   - È una libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
-2. **Come posso ottenere una licenza Aspose.Slides?**
-   - Inizia con una prova gratuita o acquista una licenza temporanea/completa tramite le pagine di acquisto.
-3. **Posso ridimensionare le diapositive in formati diversi dall'A4?**
-   - Sì, regola il `SlideSizeType` parametro per diversi formati di carta.
-4. **Cosa succede se la mia presentazione non viene ridimensionata correttamente?**
-   - Assicurarsi che le dimensioni siano calcolate correttamente e che il ridimensionamento sia impostato su "non ridimensionare" il contenuto.
-5. **Dove posso trovare risorse aggiuntive per Aspose.Slides?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) o i loro forum di supporto per ulteriori informazioni e assistenza.
+**A cosa serve Aspose.Slides per Python?**  
+È una libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
+
+**Come posso ottenere una licenza Aspose.Slides?**  
+Inizia con una prova gratuita o acquista una licenza temporanea/completa tramite le pagine di acquisto.
+
+**Posso ridimensionare le diapositive in formati diversi dall'A4?**  
+Sì, regola il `SlideSizeType` parametro per diversi formati di carta.
+
+**Cosa succede se la mia presentazione non viene ridimensionata correttamente?**  
+Assicurarsi che le dimensioni siano calcolate correttamente e che il ridimensionamento sia impostato su "non ridimensionare" il contenuto.
+
+**Dove posso trovare risorse aggiuntive per Aspose.Slides?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) o i loro forum di supporto per ulteriori informazioni e assistenza.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

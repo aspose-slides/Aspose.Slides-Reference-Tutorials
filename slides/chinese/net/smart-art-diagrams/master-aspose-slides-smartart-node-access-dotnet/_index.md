@@ -152,16 +152,21 @@ Aspose.Slides 可用于各种实际场景：
 您已经学习了如何使用 Aspose.Slides for .NET 加载和遍历演示文稿、访问 SmartArt 节点以及提取其详细信息。这些技能可以显著提升您在 .NET 环境中自动执行演示文稿操作任务的能力。探索该库的更多高级功能，进一步扩展您的能力。
 
 ## 常见问题解答部分
-1. **我可以在不完全加载 PowerPoint 幻灯片的情况下对其进行操作吗？**
-   - 是的，通过使用 Aspose.Slides 的部分加载功能选择性地加载演示文稿的各个部分。
-2. **访问 SmartArt 中的节点时如何处理异常？**
-   - 在节点访问逻辑周围实现 try-catch 块以优雅地处理错误。
-3. **是否可以使用 Aspose.Slides 从头开始创建 SmartArt？**
-   - 当然，您可以通过编程方式创建和自定义新的 SmartArt 对象。
-4. **我可以使用 Aspose.Slides 将演示文稿转换成不同的格式吗？**
-   - 是的，Aspose.Slides 支持转换为各种格式，如 PDF、图像等。
-5. **如何更新存储在云端的演示文稿？**
-   - 与云存储 API 集成并使用 Aspose.Slides 直接从云端处理文件。
+
+**我可以在不完全加载 PowerPoint 幻灯片的情况下对其进行操作吗？**  
+是的，通过使用 Aspose.Slides 的部分加载功能选择性地加载演示文稿的各个部分。
+
+**访问 SmartArt 中的节点时如何处理异常？**  
+在节点访问逻辑周围实现 try-catch 块以优雅地处理错误。
+
+**是否可以使用 Aspose.Slides 从头开始创建 SmartArt？**  
+当然，您可以通过编程方式创建和自定义新的 SmartArt 对象。
+
+**我可以使用 Aspose.Slides 将演示文稿转换成不同的格式吗？**  
+是的，Aspose.Slides 支持转换为各种格式，如 PDF、图像等。
+
+**如何更新存储在云端的演示文稿？**  
+与云存储 API 集成并使用 Aspose.Slides 直接从云端处理文件。
 
 ## 资源
 - **文档**： [Aspose.Slides .NET API 参考](https://reference.aspose.com/slides/net/)

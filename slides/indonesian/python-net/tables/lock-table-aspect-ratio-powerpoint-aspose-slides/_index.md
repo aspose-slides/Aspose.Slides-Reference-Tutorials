@@ -137,16 +137,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengunci rasio aspek tabel dalam
 ## Bagian FAQ
 
 ### Pertanyaan Umum Tentang Mengunci Rasio Aspek Tabel
-1. **Bisakah saya mengunci rasio aspek untuk beberapa tabel secara bersamaan?**
-   - Ya, ulangi semua bentuk pada slide dan terapkan `aspect_ratio_locked` ke setiap meja.
-2. **Bagaimana saya mengetahui apakah lisensi saya diterapkan dengan benar?**
-   - Periksa dengan menggunakan fitur yang memerlukan lisensi tanpa batasan.
-3. **Apa yang terjadi jika kunci rasio aspek tidak didukung untuk suatu bentuk?**
-   - Itu tidak akan memengaruhi bentuk yang tidak didukung; pastikan itu adalah bentuk tabel atau grup.
-4. **Bagaimana cara menangani pengecualian saat menyimpan presentasi?**
-   - Gunakan blok try-except untuk menangkap dan mengelola kesalahan terkait IO dengan baik.
-5. **Bisakah kunci rasio aspek diterapkan selama pembuatan presentasi?**
-   - Ya, terapkan segera setelah tabel dibuat atau diubah dalam alur kerja.
+
+**Bisakah saya mengunci rasio aspek untuk beberapa tabel secara bersamaan?**  
+Ya, ulangi semua bentuk pada slide dan terapkan `aspect_ratio_locked` ke setiap meja.
+
+**Bagaimana saya mengetahui apakah lisensi saya diterapkan dengan benar?**  
+Periksa dengan menggunakan fitur yang memerlukan lisensi tanpa batasan.
+
+**Apa yang terjadi jika kunci rasio aspek tidak didukung untuk suatu bentuk?**  
+Itu tidak akan memengaruhi bentuk yang tidak didukung; pastikan itu adalah bentuk tabel atau grup.
+
+**Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Gunakan blok try-except untuk menangkap dan mengelola kesalahan terkait IO dengan baik.
+
+**Bisakah kunci rasio aspek diterapkan selama pembuatan presentasi?**  
+Ya, terapkan segera setelah tabel dibuat atau diubah dalam alur kerja.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

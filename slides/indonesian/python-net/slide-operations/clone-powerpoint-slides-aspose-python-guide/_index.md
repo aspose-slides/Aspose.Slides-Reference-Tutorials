@@ -145,16 +145,20 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Slides, seperti membua
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka untuk mengelola berkas PowerPoint secara terprogram dalam Python.
-2. **Bagaimana cara saya menangani perizinan untuk Aspose.Slides?**
-   - Mulailah dengan uji coba gratis, minta lisensi sementara, atau beli berdasarkan kebutuhan Anda.
-3. **Bisakah saya mengkloning beberapa slide sekaligus?**
-   - Ya, ulangi melalui koleksi slide dan gunakan `insert_clone` untuk setiap slide yang diinginkan.
-4. **Bagaimana jika slide kloning saya tidak muncul pada posisi yang diharapkan?**
-   - Verifikasi bahwa Anda menggunakan pengindeksan berbasis nol saat menentukan posisi.
-5. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Ya, ini mendukung berbagai format PowerPoint.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka untuk mengelola berkas PowerPoint secara terprogram dalam Python.
+
+**Bagaimana cara saya menangani perizinan untuk Aspose.Slides?**  
+Mulailah dengan uji coba gratis, minta lisensi sementara, atau beli berdasarkan kebutuhan Anda.
+
+**Bisakah saya mengkloning beberapa slide sekaligus?**  
+Ya, ulangi melalui koleksi slide dan gunakan `insert_clone` untuk setiap slide yang diinginkan.
+
+**Bagaimana jika slide kloning saya tidak muncul pada posisi yang diharapkan?**  
+Verifikasi bahwa Anda menggunakan pengindeksan berbasis nol saat menentukan posisi.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Ya, ini mendukung berbagai format PowerPoint.
 
 ## Sumber daya
 

@@ -155,16 +155,20 @@ Ya dominas la configuración de modos de diseño de gráficos en PowerPoint con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Slides para Python sobre las funciones nativas de PowerPoint?**
-   - Aspose.Slides permite el control y la automatización programática, ideal para el procesamiento por lotes y la personalización compleja.
-2. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-   - Sí, Aspose proporciona bibliotecas para .NET, Java y más, lo que lo hace versátil en diferentes plataformas.
-3. **¿Cómo puedo asegurarme de que mis gráficos respondan en presentaciones de PowerPoint?**
-   - Utilice unidades relativas para posicionar y dimensionar, como se muestra en este tutorial.
-4. **¿Existe un límite en la cantidad de diapositivas o gráficos que puedo crear con Aspose.Slides?**
-   - Aspose.Slides no impone ningún límite inherente; sin embargo, los recursos del sistema pueden convertirse en una restricción con presentaciones muy grandes.
-5. **¿Qué debo hacer si mi presentación no se guarda correctamente?**
-   - Asegúrese de tener permisos de escritura para el directorio de salida y de que no haya controladores de archivos abiertos para el objeto de presentación.
+**¿Cuál es la principal ventaja de utilizar Aspose.Slides para Python sobre las funciones nativas de PowerPoint?**  
+Aspose.Slides permite el control y la automatización programática, ideal para el procesamiento por lotes y la personalización compleja.
+
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, Aspose proporciona bibliotecas para .NET, Java y más, lo que lo hace versátil en diferentes plataformas.
+
+**¿Cómo puedo asegurarme de que mis gráficos respondan en presentaciones de PowerPoint?**  
+Utilice unidades relativas para posicionar y dimensionar, como se muestra en este tutorial.
+
+**¿Existe un límite en la cantidad de diapositivas o gráficos que puedo crear con Aspose.Slides?**  
+Aspose.Slides no impone ningún límite inherente; sin embargo, los recursos del sistema pueden convertirse en una restricción con presentaciones muy grandes.
+
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Asegúrese de tener permisos de escritura para el directorio de salida y de que no haya controladores de archivos abiertos para el objeto de presentación.
 
 ## Recursos
 

@@ -162,16 +162,21 @@ Considere explorar características adicionales de Aspose.Slides, como agregar g
 ¡Te animamos a experimentar con estas capacidades y a integrarlas en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo establecer diferentes colores de borde para cada celda?**
-   - Modificar el `setCellBorder` Método para aplicar colores únicos por celda.
-2. **¿Puedo fusionar celdas no adyacentes?**
-   - Actualmente, Aspose.Slides solo admite la fusión de celdas adyacentes.
-3. **¿Es posible agregar más de una tabla en una diapositiva?**
-   - Sí, simplemente repita el proceso de agregar tablas usando `addTable`.
-4. **¿Qué pasa si mi presentación tiene varias diapositivas?**
-   - Acceda a cualquier diapositiva por su índice usando `get_Item(index)`.
-5. **¿Cómo manejo las excepciones al guardar presentaciones?**
-   - Implemente bloques try-catch alrededor de su lógica de guardado para gestionar errores potenciales con elegancia.
+
+**¿Cómo puedo establecer diferentes colores de borde para cada celda?**  
+Modificar el `setCellBorder` Método para aplicar colores únicos por celda.
+
+**¿Puedo fusionar celdas no adyacentes?**  
+Actualmente, Aspose.Slides solo admite la fusión de celdas adyacentes.
+
+**¿Es posible agregar más de una tabla en una diapositiva?**  
+Sí, simplemente repita el proceso de agregar tablas usando `addTable`.
+
+**¿Qué pasa si mi presentación tiene varias diapositivas?**  
+Acceda a cualquier diapositiva por su índice usando `get_Item(index)`.
+
+**¿Cómo manejo las excepciones al guardar presentaciones?**  
+Implemente bloques try-catch alrededor de su lógica de guardado para gestionar errores potenciales con elegancia.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

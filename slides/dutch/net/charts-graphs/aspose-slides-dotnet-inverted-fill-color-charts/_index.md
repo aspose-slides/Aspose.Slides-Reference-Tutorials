@@ -120,16 +120,22 @@ Deze use cases laten zien hoe de integratie van deze functie inzicht en duidelij
 Je hebt nu geleerd hoe je een grafiek opzet en een functie voor omgekeerde vulkleur implementeert met Aspose.Slides voor .NET. Deze functionaliteit kan de datavisualisatiemogelijkheden van je presentatie aanzienlijk verbeteren. 
 Voor verdere verkenning kunt u overwegen grafieken te integreren in dynamische presentaties of andere grafiektypen te verkennen die Aspose.Slides aanbiedt.
 ## FAQ-sectie
-1. **Hoe ga ik om met meerdere reeksen in een grafiek?**
-   - Voeg elke reeks toe met behulp van `chart.ChartData.Series.Add` en vul deze met individuele datapunten zoals hierboven weergegeven.
-2. **Kan ik de kleur ook aanpassen voor positieve waarden?**
-   - Ja, aanpassen `series.Format.Fill.SolidFillColor.Color` om een specifieke kleur in te stellen voor alle niet-negatieve waarden.
-3. **Wat moet ik doen als mijn grafiek negatieve waarden niet correct weergeeft?**
-   - Ervoor zorgen `InvertIfNegative` is ingesteld op true en controleer of aan uw datapunten correct negatieve waarden zijn toegewezen.
-4. **Hoe kan ik presentaties in verschillende formaten opslaan?**
-   - Gebruik de juiste waarde uit de `SaveFormat` opsomming bij het aanroepen `Save`.
-5. **Is er een manier om grafiekupdates te automatiseren met live gegevens?**
-   - Hoewel Aspose.Slides geen live-gegevensbinding ondersteunt, kunt u grafieken programmatisch bijwerken door gegevenspunten te wijzigen en wijzigingen op te slaan.
+
+**Hoe ga ik om met meerdere reeksen in een grafiek?**  
+Voeg elke reeks toe met behulp van `chart.ChartData.Series.Add` en vul deze met individuele datapunten zoals hierboven weergegeven.
+
+**Kan ik de kleur ook aanpassen voor positieve waarden?**  
+Ja, aanpassen `series.Format.Fill.SolidFillColor.Color` om een specifieke kleur in te stellen voor alle niet-negatieve waarden.
+
+**Wat moet ik doen als mijn grafiek negatieve waarden niet correct weergeeft?**  
+Ervoor zorgen `InvertIfNegative` is ingesteld op true en controleer of aan uw datapunten correct negatieve waarden zijn toegewezen.
+
+**Hoe kan ik presentaties in verschillende formaten opslaan?**  
+Gebruik de juiste waarde uit de `SaveFormat` opsomming bij het aanroepen `Save`.
+
+**Is er een manier om grafiekupdates te automatiseren met live gegevens?**  
+Hoewel Aspose.Slides geen live-gegevensbinding ondersteunt, kunt u grafieken programmatisch bijwerken door gegevenspunten te wijzigen en wijzigingen op te slaan.
+
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 - **Download**: Ontvang de nieuwste releases van [Aspose-releases](https://releases.aspose.com/slides/net/).

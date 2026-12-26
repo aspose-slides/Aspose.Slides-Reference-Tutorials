@@ -170,20 +170,20 @@ Bạn đã sẵn sàng tạo các slide toán học tuyệt đẹp chưa? Hãy b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
-   Khuyến nghị sử dụng JDK 16, nhưng có thể hoạt động với các phiên bản cũ hơn tùy thuộc vào khả năng tương thích.
+**Phiên bản Java tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Khuyến nghị sử dụng JDK 16, nhưng có thể hoạt động với các phiên bản cũ hơn tùy thuộc vào khả năng tương thích.
 
-2. **Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**  
-   Mua giấy phép hoặc yêu cầu giấy phép tạm thời từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
+**Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**  
+Mua giấy phép hoặc yêu cầu giấy phép tạm thời từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
-   Có, với các kỹ thuật quản lý và tối ưu hóa bộ nhớ phù hợp.
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý và tối ưu hóa bộ nhớ phù hợp.
 
-4. **Có thể thêm hình ảnh vào các hình dạng toán học không?**  
-   Mặc dù không nhúng trực tiếp vào các hình dạng toán học, bạn vẫn có thể nhúng hình ảnh vào các thành phần xung quanh slide.
+**Có thể thêm hình ảnh vào các hình dạng toán học không?**  
+Mặc dù không nhúng trực tiếp vào các hình dạng toán học, bạn vẫn có thể nhúng hình ảnh vào các thành phần xung quanh slide.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**  
-   Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và các mẫu mã bổ sung.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và các mẫu mã bổ sung.
 
 ## Tài nguyên
 

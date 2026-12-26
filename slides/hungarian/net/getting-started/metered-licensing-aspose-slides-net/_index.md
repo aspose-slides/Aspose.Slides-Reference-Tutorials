@@ -144,16 +144,20 @@ Miért ne próbálnád ki a mért licencelés bevezetését a következő projek
 
 ## GYIK szekció
 
-1. **Mi az a mért licencelés?**
-   - Lehetővé teszi, hogy a tényleges használat alapján fizessen, optimalizálva a költségeket a túlhasználat megelőzésével.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat.
-3. **Használható a mért licencelés más Aspose termékekkel?**
-   - Igen, hasonló funkciók érhetők el a különböző Aspose API-kon keresztül, különböző platformokon.
-4. **Mi történik, ha túllépem az API-korlátaimat?**
-   - A használat a következő számlázási ciklusig vagy a további erőforrások lefoglalásáig szünetel.
-5. **Hogyan tudom elhárítani a mért licenceléssel kapcsolatos problémákat?**
-   - Ellenőrizze kulcsai érvényességét és figyelje az API-használatot a lehetséges problémák azonosítása érdekében.
+**Mi az a mért licencelés?**  
+Lehetővé teszi, hogy a tényleges használat alapján fizessen, optimalizálva a költségeket a túlhasználat megelőzésével.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat.
+
+**Használható a mért licencelés más Aspose termékekkel?**  
+Igen, hasonló funkciók érhetők el a különböző Aspose API-kon keresztül, különböző platformokon.
+
+**Mi történik, ha túllépem az API-korlátaimat?**  
+A használat a következő számlázási ciklusig vagy a további erőforrások lefoglalásáig szünetel.
+
+**Hogyan tudom elhárítani a mért licenceléssel kapcsolatos problémákat?**  
+Ellenőrizze kulcsai érvényességét és figyelje az API-használatot a lehetséges problémák azonosítása érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

@@ -134,16 +134,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java benutz
 - Experimentieren Sie mit verschiedenen Schriftarten, um herauszufinden, was Ihren Anforderungen am besten entspricht.
 **Handlungsaufforderung**: Implementieren Sie diese Lösungen in Ihrem nächsten Präsentationsprojekt und erleben Sie eine Veränderung in seinem Erscheinungsbild!
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Java?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Präsentationen in Java.
-2. **Wie lade ich benutzerdefinierte Schriftarten mit Aspose.Slides?**
-   - Verwenden `FontsLoader.loadExternalFonts` mit dem Pfad zu Ihren Schriftdateien.
-3. **Kann ich in einer einzigen Präsentation mehrere benutzerdefinierte Schriftarten verwenden?**
-   - Ja, geben Sie beim Laden alle erforderlichen Schriftartpfade an.
-4. **Was soll ich tun, wenn meine benutzerdefinierten Schriftarten nicht richtig angezeigt werden?**
-   - Stellen Sie sicher, dass auf die Schriftdateien zugegriffen werden kann, und leeren Sie bei Bedarf den Schriftartcache.
-5. **Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**
-   - Verwalten Sie regelmäßig Ressourcen, leeren Sie Caches und befolgen Sie die Best Practices für die Java-Speicherverwaltung.
+
+**Was ist Aspose.Slides für Java?**  
+Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Präsentationen in Java.
+
+**Wie lade ich benutzerdefinierte Schriftarten mit Aspose.Slides?**  
+Verwenden `FontsLoader.loadExternalFonts` mit dem Pfad zu Ihren Schriftdateien.
+
+**Kann ich in einer einzigen Präsentation mehrere benutzerdefinierte Schriftarten verwenden?**  
+Ja, geben Sie beim Laden alle erforderlichen Schriftartpfade an.
+
+**Was soll ich tun, wenn meine benutzerdefinierten Schriftarten nicht richtig angezeigt werden?**  
+Stellen Sie sicher, dass auf die Schriftdateien zugegriffen werden kann, und leeren Sie bei Bedarf den Schriftartcache.
+
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**  
+Verwalten Sie regelmäßig Ressourcen, leeren Sie Caches und befolgen Sie die Best Practices für die Java-Speicherverwaltung.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)

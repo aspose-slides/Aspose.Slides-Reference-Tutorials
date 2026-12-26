@@ -111,16 +111,22 @@ W tym samouczku dowiedziałeś się, jak wyodrębnić osadzone filmy z prezentac
 - Poznaj dodatkowe funkcje Aspose.Slides.
 **Wezwanie do działania**Zacznij wdrażać to rozwiązanie już dziś, aby usprawnić procesy zarządzania wideo!
 ## Sekcja FAQ
-1. **Jak obsługiwać różne formaty wideo?**
-   - Wyodrębnione filmy będą używać swojego oryginalnego formatu na podstawie `ContentType`.
-2. **Czy mogę wyodrębnić również dźwięk z programu PowerPoint?**
-   - Tak, podobne metody można stosować do wyodrębniania osadzonych plików audio.
-3. **Co zrobić, jeśli moja prezentacja jest chroniona hasłem?**
-   - Najpierw otwórz prezentację, korzystając z funkcji odszyfrowywania Aspose.Slides.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Przetwarzaj slajdy w partiach i w miarę możliwości wykorzystuj operacje asynchroniczne.
-5. **Czy istnieje ograniczenie rozmiaru pliku wideo, który można wyodrębnić?**
-   - Nie ma konkretnych ograniczeń, ale upewnij się, że masz dostępną wystarczającą ilość zasobów pamięci.
+
+**Jak obsługiwać różne formaty wideo?**  
+Wyodrębnione filmy będą używać swojego oryginalnego formatu na podstawie `ContentType`.
+
+**Czy mogę wyodrębnić również dźwięk z programu PowerPoint?**  
+Tak, podobne metody można stosować do wyodrębniania osadzonych plików audio.
+
+**Co zrobić, jeśli moja prezentacja jest chroniona hasłem?**  
+Najpierw otwórz prezentację, korzystając z funkcji odszyfrowywania Aspose.Slides.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Przetwarzaj slajdy w partiach i w miarę możliwości wykorzystuj operacje asynchroniczne.
+
+**Czy istnieje ograniczenie rozmiaru pliku wideo, który można wyodrębnić?**  
+Nie ma konkretnych ograniczeń, ale upewnij się, że masz dostępną wystarczającą ilość zasobów pamięci.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/net/)

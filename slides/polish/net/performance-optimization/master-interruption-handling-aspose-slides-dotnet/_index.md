@@ -151,20 +151,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest InterruptionToken w Aspose.Slides?**
-   - Jakiś `InterruptionToken` umożliwia kontrolowanie przepływu wykonywania długotrwałych zadań, zapewniając możliwość ich łagodnego wstrzymania lub zatrzymania.
+**Czym jest InterruptionToken w Aspose.Slides?**  
+Jakiś `InterruptionToken` umożliwia kontrolowanie przepływu wykonywania długotrwałych zadań, zapewniając możliwość ich łagodnego wstrzymania lub zatrzymania.
 
-2. **Jak obsługiwać wyjątki podczas przerwania?**
-   - Zaimplementuj bloki try-catch w logice zadań, aby sprawnie zarządzać potencjalnymi przerwami i zwalniać zasoby w razie potrzeby.
+**Jak obsługiwać wyjątki podczas przerwania?**  
+Zaimplementuj bloki try-catch w logice zadań, aby sprawnie zarządzać potencjalnymi przerwami i zwalniać zasoby w razie potrzeby.
 
-3. **Czy InterruptionTokens można ponownie wykorzystać w różnych zadaniach?**
-   - Tak, tokeny można ponownie wykorzystać, ale należy upewnić się, że są one poprawnie resetowane dla każdego nowego wystąpienia zadania.
+**Czy InterruptionTokens można ponownie wykorzystać w różnych zadaniach?**  
+Tak, tokeny można ponownie wykorzystać, ale należy upewnić się, że są one poprawnie resetowane dla każdego nowego wystąpienia zadania.
 
-4. **Jakie są ograniczenia stosowania InterruptionTokens z Aspose.Slides?**
-   - Choć tokeny przerwania są bardzo skuteczne, działają przede wszystkim w środowiskach .NET i mogą wymagać dodatkowej obsługi w aplikacjach wielowątkowych.
+**Jakie są ograniczenia stosowania InterruptionTokens z Aspose.Slides?**  
+Choć tokeny przerwania są bardzo skuteczne, działają przede wszystkim w środowiskach .NET i mogą wymagać dodatkowej obsługi w aplikacjach wielowątkowych.
 
-5. **W jaki sposób przerwanie działania aplikacji poprawia jej wydajność?**
-   - Dzięki możliwości wstrzymywania i zatrzymywania zadań w razie potrzeby przerwy mogą uwolnić zasoby i umożliwić realizację innych operacji, co z kolei poprawia ogólną responsywność aplikacji.
+**W jaki sposób przerwanie działania aplikacji poprawia jej wydajność?**  
+Dzięki możliwości wstrzymywania i zatrzymywania zadań w razie potrzeby przerwy mogą uwolnić zasoby i umożliwić realizację innych operacji, co z kolei poprawia ogólną responsywność aplikacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

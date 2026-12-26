@@ -95,16 +95,22 @@ Beachten Sie bei der Arbeit mit Aspose.Slides die folgenden Tipps:
 Durch die Einstellung des Drehwinkels eines Diagrammachsentitels mit Aspose.Slides für .NET können Sie die Übersichtlichkeit und Ästhetik Ihrer Präsentationen deutlich verbessern. Diese Funktion ist nur ein Teil der leistungsstarken Anpassungsmöglichkeiten von Aspose.Slides. Entdecken Sie weitere erweiterte Funktionen!
 **Nächste Schritte**: Versuchen Sie, diese Lösung in Ihrem nächsten Präsentationsprojekt zu implementieren und sehen Sie, wie sie Ihr Data Storytelling verbessert.
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche wie oben gezeigt.
-2. **Kann ich beide Achsentitel gleichzeitig drehen?**
-   - Ja, wenden Sie ähnliche Methoden auf den Titel der horizontalen Achse an.
-3. **Was ist, wenn mein Diagramm nach dem Ändern der Einstellungen nicht aktualisiert wird?**
-   - Stellen Sie sicher, dass Sie Ihre Präsentation speichern und Ihren Code auf Syntaxfehler überprüfen.
-4. **Gibt es eine Begrenzung, wie weit ich einen Achsentitel drehen kann?**
-   - Der Drehwinkel reicht von -180 bis 180 Grad.
-5. **Wo finde ich weitere Ressourcen zur Aspose.Slides-Anpassung?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für detaillierte Anleitungen und Beispiele.
+
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche wie oben gezeigt.
+
+**Kann ich beide Achsentitel gleichzeitig drehen?**  
+Ja, wenden Sie ähnliche Methoden auf den Titel der horizontalen Achse an.
+
+**Was ist, wenn mein Diagramm nach dem Ändern der Einstellungen nicht aktualisiert wird?**  
+Stellen Sie sicher, dass Sie Ihre Präsentation speichern und Ihren Code auf Syntaxfehler überprüfen.
+
+**Gibt es eine Begrenzung, wie weit ich einen Achsentitel drehen kann?**  
+Der Drehwinkel reicht von -180 bis 180 Grad.
+
+**Wo finde ich weitere Ressourcen zur Aspose.Slides-Anpassung?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für detaillierte Anleitungen und Beispiele.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides .NET-Referenz](https://reference.aspose.com/slides/net/)
 - **Herunterladen**: [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/)

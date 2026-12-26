@@ -150,20 +150,20 @@ Deze tutorial biedt een stapsgewijze handleiding voor het opmaken van tekst in P
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik tekst in cellen in meerdere rijen tegelijk opmaken?**
-   - Ja, u kunt binnen een lus over de rijen itereren die u wilt wijzigen.
+**Kan ik tekst in cellen in meerdere rijen tegelijk opmaken?**  
+Ja, u kunt binnen een lus over de rijen itereren die u wilt wijzigen.
 
-2. **Wat als mijn tabel niet op de eerste dia staat?**
-   - U kunt het bereiken via de index: `presentation.slides[index].shapes[0]`.
+**Wat als mijn tabel niet op de eerste dia staat?**  
+U kunt het bereiken via de index: `presentation.slides[index].shapes[0]`.
 
-3. **Hoe verander ik de tekstkleur in Aspose.Slides Python?**
-   - Gebruik `PortionFormat().fill_format.fill_type` en stel de gewenste kleur in.
+**Hoe verander ik de tekstkleur in Aspose.Slides Python?**  
+Gebruik `PortionFormat().fill_format.fill_type` en stel de gewenste kleur in.
 
-4. **Is het mogelijk om vetgedrukte opmaak toe te passen met Aspose.Slides?**
-   - Ja, gebruik `portion_format.font_bold = slides.NullableBool.True`.
+**Is het mogelijk om vetgedrukte opmaak toe te passen met Aspose.Slides?**  
+Ja, gebruik `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Wat zijn de beperkingen van tekstopmaak met Aspose.Slides Python?**
-   - Hoewel ze veelzijdig zijn, vereisen sommige zeer specifieke lettertype-effecten mogelijk handmatige aanpassing in PowerPoint.
+**Wat zijn de beperkingen van tekstopmaak met Aspose.Slides Python?**  
+Hoewel ze veelzijdig zijn, vereisen sommige zeer specifieke lettertype-effecten mogelijk handmatige aanpassing in PowerPoint.
 
 ## Bronnen
 

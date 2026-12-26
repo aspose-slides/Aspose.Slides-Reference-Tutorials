@@ -152,16 +152,21 @@ Bây giờ, bạn đã có thể thoải mái triển khai các mẫu tô trên 
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc thử nghiệm các tính năng khác như hoạt ảnh hoặc chuyển tiếp.
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng Aspose.Slides là gì?**
-   - Nó cung cấp một API toàn diện để tạo và thao tác các tệp PowerPoint theo chương trình.
-2. **Tôi có thể áp dụng mẫu cho các hình dạng khác ngoài hình chữ nhật không?**
-   - Có, có thể áp dụng họa tiết tô cho bất kỳ loại hình dạng nào được Aspose.Slides hỗ trợ.
-3. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Kiểm tra xem đường dẫn tệp của bạn có chính xác không và đảm bảo bạn có quyền ghi cần thiết.
-4. **Làm thế nào để thay đổi kiểu mẫu một cách linh hoạt?**
-   - Sử dụng các thuộc tính như `PatternFormat.PatternStyle` để thiết lập các kiểu khác nhau theo chương trình.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và mẫu mã.
+
+**Lợi ích chính của việc sử dụng Aspose.Slides là gì?**  
+Nó cung cấp một API toàn diện để tạo và thao tác các tệp PowerPoint theo chương trình.
+
+**Tôi có thể áp dụng mẫu cho các hình dạng khác ngoài hình chữ nhật không?**  
+Có, có thể áp dụng họa tiết tô cho bất kỳ loại hình dạng nào được Aspose.Slides hỗ trợ.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Kiểm tra xem đường dẫn tệp của bạn có chính xác không và đảm bảo bạn có quyền ghi cần thiết.
+
+**Làm thế nào để thay đổi kiểu mẫu một cách linh hoạt?**  
+Sử dụng các thuộc tính như `PatternFormat.PatternStyle` để thiết lập các kiểu khác nhau theo chương trình.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)

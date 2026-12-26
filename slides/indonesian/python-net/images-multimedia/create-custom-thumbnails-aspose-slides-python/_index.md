@@ -107,16 +107,21 @@ Anda kini telah mempelajari cara membuat gambar mini berukuran khusus menggunaka
 Coba terapkan solusi ini dalam skenario dunia nyata atau perluas untuk menghasilkan gambar mini untuk semua slide dalam presentasi.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
-3. **Bagaimana cara menangani kesalahan saat pembuatan gambar mini?**
-   - Pastikan jalur dan dimensi Anda diatur dengan benar dan periksa masalah umum seperti izin akses file.
-4. **Apakah mungkin untuk membuat gambar mini dalam format selain JPEG?**
-   - Aspose.Slides mendukung berbagai format gambar; lihat dokumentasi untuk detail lebih lanjut.
-5. **Dapatkah saya mengotomatiskan pembuatan gambar mini untuk semua slide?**
-   - Tentu saja, ulangi lagi `pres.slides` untuk memproses setiap slide.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
+
+**Bagaimana cara menangani kesalahan saat pembuatan gambar mini?**  
+Pastikan jalur dan dimensi Anda diatur dengan benar dan periksa masalah umum seperti izin akses file.
+
+**Apakah mungkin untuk membuat gambar mini dalam format selain JPEG?**  
+Aspose.Slides mendukung berbagai format gambar; lihat dokumentasi untuk detail lebih lanjut.
+
+**Dapatkah saya mengotomatiskan pembuatan gambar mini untuk semua slide?**  
+Tentu saja, ulangi lagi `pres.slides` untuk memproses setiap slide.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

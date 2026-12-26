@@ -111,16 +111,22 @@ Dans ce tutoriel, vous avez appris à extraire des vidéos intégrées de prése
 - Découvrez les fonctionnalités supplémentaires d'Aspose.Slides.
 **Appel à l'action**: Commencez à mettre en œuvre cette solution dès aujourd’hui pour rationaliser vos processus de gestion vidéo !
 ## Section FAQ
-1. **Comment gérer les différents formats vidéo ?**
-   - Les vidéos extraites utiliseront leur format d'origine en fonction de `ContentType`.
-2. **Puis-je également extraire l’audio de PowerPoint ?**
-   - Oui, des méthodes similaires peuvent être utilisées pour extraire des fichiers audio intégrés.
-3. **Que faire si ma présentation est protégée par un mot de passe ?**
-   - Utilisez les fonctionnalités de décryptage d'Aspose.Slides pour ouvrir d'abord la présentation.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez les diapositives par lots et utilisez des opérations asynchrones lorsque cela est possible.
-5. **Existe-t-il une limite à la taille des vidéos pouvant être extraites ?**
-   - Aucune limite spécifique, mais assurez-vous de disposer de ressources mémoire adéquates.
+
+**Comment gérer les différents formats vidéo ?**  
+Les vidéos extraites utiliseront leur format d'origine en fonction de `ContentType`.
+
+**Puis-je également extraire l’audio de PowerPoint ?**  
+Oui, des méthodes similaires peuvent être utilisées pour extraire des fichiers audio intégrés.
+
+**Que faire si ma présentation est protégée par un mot de passe ?**  
+Utilisez les fonctionnalités de décryptage d'Aspose.Slides pour ouvrir d'abord la présentation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez les diapositives par lots et utilisez des opérations asynchrones lorsque cela est possible.
+
+**Existe-t-il une limite à la taille des vidéos pouvant être extraites ?**  
+Aucune limite spécifique, mais assurez-vous de disposer de ressources mémoire adéquates.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/net/)

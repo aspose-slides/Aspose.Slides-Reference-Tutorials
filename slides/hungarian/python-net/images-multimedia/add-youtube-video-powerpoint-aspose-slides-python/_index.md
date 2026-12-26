@@ -145,20 +145,20 @@ Fedezze fel az Aspose.Slides további funkcióit a prezentációs munkafolyamato
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom a videók kompatibilitását a PowerPointban?** 
-   Győződj meg róla, hogy a beágyazott YouTube-link helyes, és a beágyazás után teszteld a lejátszást a PowerPointban.
+**Hogyan biztosíthatom a videók kompatibilitását a PowerPointban?**  
+Győződj meg róla, hogy a beágyazott YouTube-link helyes, és a beágyazás után teszteld a lejátszást a PowerPointban.
 
-2. **Hozzáadhatok videókat a YouTube-on kívüli forrásokból?**
-   Igen, bármilyen forrásból beágyazhatsz videókat az URL formátumának megfelelő módosításával.
+**Hozzáadhatok videókat a YouTube-on kívüli forrásokból?**  
+Igen, bármilyen forrásból beágyazhatsz videókat az URL formátumának megfelelő módosításával.
 
-3. **Milyen gyakori problémák vannak a videoképkockák beágyazásával kapcsolatban?**
-   Gyakori problémák lehetnek a helytelen URL-címek vagy a videóhozzáférést blokkoló hálózati korlátozások.
+**Milyen gyakori problémák vannak a videoképkockák beágyazásával kapcsolatban?**  
+Gyakori problémák lehetnek a helytelen URL-címek vagy a videóhozzáférést blokkoló hálózati korlátozások.
 
-4. **Hogyan oldhatom meg az indexképek betöltésével kapcsolatos hibákat?**
-   Ellenőrizd a YouTube-link és az indexkép URI-ját, és ellenőrizd az internetkapcsolatodat.
+**Hogyan oldhatom meg az indexképek betöltésével kapcsolatos hibákat?**  
+Ellenőrizd a YouTube-link és az indexkép URI-ját, és ellenőrizd az internetkapcsolatodat.
 
-5. **Az Aspose.Slides minden funkciója ingyenesen használható?**
-   Bár ingyenes próbaverzió érhető el, egyes speciális funkciókhoz licenc vásárlása szükséges.
+**Az Aspose.Slides minden funkciója ingyenesen használható?**  
+Bár ingyenes próbaverzió érhető el, egyes speciális funkciókhoz licenc vásárlása szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -143,16 +143,21 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 **Kêu gọi hành động**Áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và trải nghiệm sức mạnh của tự động hóa!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**
-   - Cài đặt bằng một trong những phương pháp nêu trên và tải xuống giấy phép dùng thử miễn phí để khám phá các tính năng.
-2. **Tôi có thể sử dụng cách này cho các bài thuyết trình lớn không?**
-   - Có, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất như quản lý tài nguyên hiệu quả và xử lý hàng loạt.
-3. **Nếu đường dẫn thư mục của tôi không đúng thì sao?**
-   - Đảm bảo của bạn `dataDir` biến trỏ đến một vị trí hiện có hoặc có thể truy cập được trên hệ thống của bạn.
-4. **Làm thế nào tôi có thể tùy chỉnh slide hơn nữa bằng Aspose.Slides?**
-   - Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có thêm nhiều tính năng nâng cao và tùy chọn tùy chỉnh.
-5. **Một số vấn đề thường gặp khi lưu bài thuyết trình là gì?**
-   - Kiểm tra quyền đối với tệp, đảm bảo đường dẫn được định dạng đúng và xử lý mọi ngoại lệ phát sinh trong quá trình xử lý tệp.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**  
+Cài đặt bằng một trong những phương pháp nêu trên và tải xuống giấy phép dùng thử miễn phí để khám phá các tính năng.
+
+**Tôi có thể sử dụng cách này cho các bài thuyết trình lớn không?**  
+Có, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất như quản lý tài nguyên hiệu quả và xử lý hàng loạt.
+
+**Nếu đường dẫn thư mục của tôi không đúng thì sao?**  
+Đảm bảo của bạn `dataDir` biến trỏ đến một vị trí hiện có hoặc có thể truy cập được trên hệ thống của bạn.
+
+**Làm thế nào tôi có thể tùy chỉnh slide hơn nữa bằng Aspose.Slides?**  
+Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có thêm nhiều tính năng nâng cao và tùy chọn tùy chỉnh.
+
+**Một số vấn đề thường gặp khi lưu bài thuyết trình là gì?**  
+Kiểm tra quyền đối với tệp, đảm bảo đường dẫn được định dạng đúng và xử lý mọi ngoại lệ phát sinh trong quá trình xử lý tệp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

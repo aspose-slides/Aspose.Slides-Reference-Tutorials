@@ -127,16 +127,20 @@ tym samouczku dowiedziałeś się, jak usunąć slajd z prezentacji PowerPoint z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca modyfikowanie prezentacji PowerPoint w języku Python.
-2. **Czy mogę usunąć kilka slajdów jednocześnie?**
-   - Tak, powtórz `pres.slides` zbieranie i stosowanie `remove()` do każdego żądanego slajdu.
-3. **Czy istnieje ograniczenie liczby slajdów, które mogę przetworzyć?**
-   - Wydajność może się różnić w przypadku bardzo dużych prezentacji; należy odpowiednio monitorować wykorzystanie zasobów.
-4. **Jak radzić sobie z wyjątkami podczas usuwania slajdów?**
-   - Użyj bloków try-except do wychwytywania i obsługi błędów podczas pracy ze slajdami.
-5. **Czy mogę używać Aspose.Slides za darmo?**
-   - Dostępna jest wersja próbna, jednak pełny dostęp do funkcji wymaga licencji.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca modyfikowanie prezentacji PowerPoint w języku Python.
+
+**Czy mogę usunąć kilka slajdów jednocześnie?**  
+Tak, powtórz `pres.slides` zbieranie i stosowanie `remove()` do każdego żądanego slajdu.
+
+**Czy istnieje ograniczenie liczby slajdów, które mogę przetworzyć?**  
+Wydajność może się różnić w przypadku bardzo dużych prezentacji; należy odpowiednio monitorować wykorzystanie zasobów.
+
+**Jak radzić sobie z wyjątkami podczas usuwania slajdów?**  
+Użyj bloków try-except do wychwytywania i obsługi błędów podczas pracy ze slajdami.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Dostępna jest wersja próbna, jednak pełny dostęp do funkcji wymaga licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

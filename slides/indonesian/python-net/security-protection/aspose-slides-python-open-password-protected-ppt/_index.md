@@ -121,16 +121,21 @@ Jelajahi lebih banyak fitur Aspose.Slides dengan mempelajari dokumentasinya yang
 **Panggilan untuk bertindak**:Coba terapkan solusinya di proyek Anda berikutnya, dan buka dunia kemungkinan dengan presentasi yang dilindungi kata sandi!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides Python digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan membuka presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides di lingkungan Python saya?**
-   - Gunakan perintah pip: `pip install aspose.slides`.
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, ada lisensi uji coba gratis yang tersedia yang memungkinkan akses penuh ke fitur-fiturnya untuk sementara.
-4. **Apa yang harus saya lakukan jika kata sandi tidak berfungsi?**
-   - Periksa kembali kata sandi dan pastikan kata sandinya sama persis dengan yang ditetapkan saat proteksi.
-5. **Bagaimana saya dapat mengelola presentasi besar secara efisien?**
-   - Memanfaatkan teknik manajemen memori Python, seperti memproses slide secara individual alih-alih memuat semuanya sekaligus.
+
+**Untuk apa Aspose.Slides Python digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan membuka presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides di lingkungan Python saya?**  
+Gunakan perintah pip: `pip install aspose.slides`.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, ada lisensi uji coba gratis yang tersedia yang memungkinkan akses penuh ke fitur-fiturnya untuk sementara.
+
+**Apa yang harus saya lakukan jika kata sandi tidak berfungsi?**  
+Periksa kembali kata sandi dan pastikan kata sandinya sama persis dengan yang ditetapkan saat proteksi.
+
+**Bagaimana saya dapat mengelola presentasi besar secara efisien?**  
+Memanfaatkan teknik manajemen memori Python, seperti memproses slide secara individual alih-alih memuat semuanya sekaligus.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

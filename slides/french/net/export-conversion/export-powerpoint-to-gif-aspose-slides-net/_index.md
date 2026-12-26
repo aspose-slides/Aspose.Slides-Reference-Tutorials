@@ -138,20 +138,21 @@ Vous avez maintenant appris à convertir des présentations PowerPoint en GIF av
 Prêt à vous lancer ? Suivez ces étapes et découvrez comment le partage de vos présentations va changer !
 
 ## Section FAQ
-1. **Quels formats Aspose.Slides prend-il en charge en plus du GIF ?**
-   - Aspose.Slides prend en charge l'exportation vers PDF, images (JPEG/PNG), HTML, etc.
 
-2. **Puis-je ajuster la qualité du GIF exporté ?**
-   - Oui, modifier `TransitionFps` pour des animations plus fluides ou modifier la taille de l'image pour le contrôle de la qualité.
+**Quels formats Aspose.Slides prend-il en charge en plus du GIF ?**  
+Aspose.Slides prend en charge l'exportation vers PDF, images (JPEG/PNG), HTML, etc.
 
-3. **Existe-t-il une limite au nombre de diapositives pouvant être converties ?**
-   - La principale contrainte concerne les ressources système ; les présentations plus volumineuses peuvent nécessiter davantage de mémoire et de puissance de traitement.
+**Puis-je ajuster la qualité du GIF exporté ?**  
+Oui, modifier `TransitionFps` pour des animations plus fluides ou modifier la taille de l'image pour le contrôle de la qualité.
 
-4. **Comment gérer les licences pour les projets à long terme ?**
-   - Envisagez d’acheter une licence commerciale auprès d’Aspose pour garantir une utilisation ininterrompue sans limitations d’essai.
+**Existe-t-il une limite au nombre de diapositives pouvant être converties ?**  
+La principale contrainte concerne les ressources système ; les présentations plus volumineuses peuvent nécessiter davantage de mémoire et de puissance de traitement.
 
-5. **Cette fonctionnalité peut-elle être utilisée dans les applications Web ?**
-   - Oui, intégrez-le dans ASP.NET ou d’autres services Web basés sur .NET.
+**Comment gérer les licences pour les projets à long terme ?**  
+Envisagez d’acheter une licence commerciale auprès d’Aspose pour garantir une utilisation ininterrompue sans limitations d’essai.
+
+**Cette fonctionnalité peut-elle être utilisée dans les applications Web ?**  
+Oui, intégrez-le dans ASP.NET ou d’autres services Web basés sur .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

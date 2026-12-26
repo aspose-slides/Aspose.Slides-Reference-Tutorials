@@ -126,20 +126,20 @@ Volgende stappen? Probeer deze functie te integreren met andere systemen of verk
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek waarmee u programmatisch PowerPoint-bestanden kunt maken, wijzigen en beheren.
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek waarmee u programmatisch PowerPoint-bestanden kunt maken, wijzigen en beheren.
 
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik het commando `pip install aspose.slides` om het via pip te installeren.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik het commando `pip install aspose.slides` om het via pip te installeren.
 
-3. **Kan ik mediabediening inschakelen zonder licentie?**
-   - Ja, maar met beperkte functionaliteit. Overweeg een tijdelijke licentie aan te vragen of een volledige licentie aan te schaffen voor uitgebreidere functies.
+**Kan ik mediabediening inschakelen zonder licentie?**  
+Ja, maar met beperkte functionaliteit. Overweeg een tijdelijke licentie aan te vragen of een volledige licentie aan te schaffen voor uitgebreidere functies.
 
-4. **Welke mediatypen kunnen met deze functie worden bediend?**
-   - U kunt de ingesloten video- en audiobestanden in uw dia's beheren.
+**Welke mediatypen kunnen met deze functie worden bediend?**  
+U kunt de ingesloten video- en audiobestanden in uw dia's beheren.
 
-5. **Is Aspose.Slides compatibel met alle versies van PowerPoint?**
-   - Ja, het ondersteunt verschillende formaten, waaronder PPT, PPTX en meer.
+**Is Aspose.Slides compatibel met alle versies van PowerPoint?**  
+Ja, het ondersteunt verschillende formaten, waaronder PPT, PPTX en meer.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Python-documentatie](https://reference.aspose.com/slides/python-net/)

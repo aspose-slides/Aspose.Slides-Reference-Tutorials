@@ -164,20 +164,20 @@ In deze tutorial heb je geleerd hoe je ingesloten lettertypen kunt beheren en di
 
 ## FAQ-sectie
 
-1. **Hoe verwijder ik meerdere lettertypen tegelijk?**
-   - Loop door de `embeddedFonts` array en call `removeEmbeddedFont()` voor elk lettertype dat u wilt verwijderen.
+**Hoe verwijder ik meerdere lettertypen tegelijk?**  
+Loop door de `embeddedFonts` array en call `removeEmbeddedFont()` voor elk lettertype dat u wilt verwijderen.
 
-2. **Kan ik dia's in andere formaten dan PNG weergeven?**
-   - Ja, Aspose.Slides ondersteunt verschillende afbeeldingsformaten zoals JPEG, BMP, GIF, enz. Gebruik `ImageIO.write(image, "FORMAT", file)` met de gewenste opmaakreeks.
+**Kan ik dia's in andere formaten dan PNG weergeven?**  
+Ja, Aspose.Slides ondersteunt verschillende afbeeldingsformaten zoals JPEG, BMP, GIF, enz. Gebruik `ImageIO.write(image, "FORMAT", file)` met de gewenste opmaakreeks.
 
-3. **Wat als 'Calibri' niet in mijn presentatie voorkomt?**
-   - De code slaat de verwijderingsstap gewoon over en gaat zonder fouten verder.
+**Wat als 'Calibri' niet in mijn presentatie voorkomt?**  
+De code slaat de verwijderingsstap gewoon over en gaat zonder fouten verder.
 
-4. **Hoe kan ik ervoor zorgen dat de afbeeldingen die ik maak van hoge kwaliteit zijn bij het renderen van dia's?**
-   - Pas de `Dimension` waarden doorgegeven aan `getThumbnail()` voor uitvoer met een hogere resolutie.
+**Hoe kan ik ervoor zorgen dat de afbeeldingen die ik maak van hoge kwaliteit zijn bij het renderen van dia's?**  
+Pas de `Dimension` waarden doorgegeven aan `getThumbnail()` voor uitvoer met een hogere resolutie.
 
-5. **Wat zijn enkele veelvoorkomende problemen met de installatie van Aspose.Slides?**
-   - Zorg ervoor dat uw JDK-versie overeenkomt met de classificatie in uw afhankelijkheid en controleer of alle paden in codefragmenten correct zijn ingesteld.
+**Wat zijn enkele veelvoorkomende problemen met de installatie van Aspose.Slides?**  
+Zorg ervoor dat uw JDK-versie overeenkomt met de classificatie in uw afhankelijkheid en controleer of alle paden in codefragmenten correct zijn ingesteld.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

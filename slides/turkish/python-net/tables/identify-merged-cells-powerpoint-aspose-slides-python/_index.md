@@ -117,20 +117,20 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Çözümü mevcut projelerinizd
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
 
-2. **Birleştirilmiş hücre nedir?**
-   - Birleştirilmiş hücre, bir tablo içerisinde birden fazla hücreyi tek bir büyük hücrede birleştirir.
+**Birleştirilmiş hücre nedir?**  
+Birleştirilmiş hücre, bir tablo içerisinde birden fazla hücreyi tek bir büyük hücrede birleştirir.
 
-3. **Bu özelliği diğer programlama dilleriyle de kullanabilir miyim?**
-   - Aspose.Slides ayrıca .NET, Java ve daha fazlasını destekler; ayrıntılar için belgelere bakın.
+**Bu özelliği diğer programlama dilleriyle de kullanabilir miyim?**  
+Aspose.Slides ayrıca .NET, Java ve daha fazlasını destekler; ayrıntılar için belgelere bakın.
 
-4. **Kurulum sorunlarını nasıl giderebilirim?**
-   - Pip kurulumu sırasında Python'un doğru şekilde kurulduğundan ve aktif bir internet bağlantınızın olduğundan emin olun.
+**Kurulum sorunlarını nasıl giderebilirim?**  
+Pip kurulumu sırasında Python'un doğru şekilde kurulduğundan ve aktif bir internet bağlantınızın olduğundan emin olun.
 
-5. **Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**
-   - Ziyaret etmek [Aspose.Slides Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
+**Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**  
+Ziyaret etmek [Aspose.Slides Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/slides/python-net/

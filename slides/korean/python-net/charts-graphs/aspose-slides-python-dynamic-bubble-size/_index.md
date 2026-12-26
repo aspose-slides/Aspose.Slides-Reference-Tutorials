@@ -142,16 +142,20 @@ Aspose.Slides를 사용할 때 코드와 리소스를 최적화하면 효율성�
 
 ## FAQ 섹션
 
-1. **Aspose.Slides란 무엇인가요?**
-   Python에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
-2. **너비 대신 높이를 나타내도록 거품 크기를 어떻게 조정할 수 있나요?**
-   변화 `BubbleSizeRepresentationType.WIDTH` 에게 `BubbleSizeRepresentationType.HEIGHT`.
-3. **Aspose.Slides를 다른 언어로 사용할 수 있나요?**
-   네, .NET과 Java를 포함한 다양한 프로그래밍 환경을 지원합니다.
-4. **Aspose.Slides를 사용하면 어떤 주요 이점이 있나요?**
-   프레젠테이션을 원활하게 만들고, 수정하고, 내보내는 과정을 자동화할 수 있습니다.
-5. **Python에서 Aspose.Slides를 사용하는 데 비용이 들까요?**
-   무료 체험판은 제공되지만, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
+**Aspose.Slides란 무엇인가요?**  
+Python에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+
+**너비 대신 높이를 나타내도록 거품 크기를 어떻게 조정할 수 있나요?**  
+변화 `BubbleSizeRepresentationType.WIDTH` 에게 `BubbleSizeRepresentationType.HEIGHT`.
+
+**Aspose.Slides를 다른 언어로 사용할 수 있나요?**  
+네, .NET과 Java를 포함한 다양한 프로그래밍 환경을 지원합니다.
+
+**Aspose.Slides를 사용하면 어떤 주요 이점이 있나요?**  
+프레젠테이션을 원활하게 만들고, 수정하고, 내보내는 과정을 자동화할 수 있습니다.
+
+**Python에서 Aspose.Slides를 사용하는 데 비용이 들까요?**  
+무료 체험판은 제공되지만, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
 
 ## 자원
 

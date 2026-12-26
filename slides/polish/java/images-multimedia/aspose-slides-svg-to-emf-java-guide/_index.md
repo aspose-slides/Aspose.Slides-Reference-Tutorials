@@ -138,16 +138,21 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Slides:
 tym przewodniku dowiedziałeś się, jak konwertować pliki SVG na pliki EMF za pomocą Aspose.Slides dla Javy. Dzięki tym umiejętnościom możesz wzbogacić swoje aplikacje o bogate możliwości grafiki wektorowej. Aby lepiej poznać ofertę Aspose.Slides, rozważ eksperymentowanie z innymi funkcjami i integrowanie ich ze swoimi projektami.
 
 ## Sekcja FAQ
-1. **Jaki jest cel konwersji SVG do EMF?**
-   - Konwersja SVG do EMF pozwala na lepszą zgodność z systemami Windows wymagającymi rozszerzonych metaplików.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Przed zakupem możesz skorzystać z tymczasowej licencji zapewniającej dostęp do pełnego zakresu funkcji.
-3. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides Java?**
-   - Do obsługi dużych plików niezbędne jest zgodne środowisko JDK oraz odpowiednie zasoby pamięci.
-4. **Jak rozwiązywać problemy związane z błędami konwersji?**
-   - Sprawdź ścieżki plików i upewnij się, że wszystkie zależności są poprawnie skonfigurowane. Zapoznaj się z dokumentacją Aspose, aby uzyskać szczegółowe kody błędów.
-5. **Czy ten proces można zautomatyzować w ramach przepływu pracy wsadowej?**
-   - Tak, możesz utworzyć skrypt procesu konwersji, który automatycznie obsłuży wiele plików SVG.
+
+**Jaki jest cel konwersji SVG do EMF?**  
+Konwersja SVG do EMF pozwala na lepszą zgodność z systemami Windows wymagającymi rozszerzonych metaplików.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Przed zakupem możesz skorzystać z tymczasowej licencji zapewniającej dostęp do pełnego zakresu funkcji.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides Java?**  
+Do obsługi dużych plików niezbędne jest zgodne środowisko JDK oraz odpowiednie zasoby pamięci.
+
+**Jak rozwiązywać problemy związane z błędami konwersji?**  
+Sprawdź ścieżki plików i upewnij się, że wszystkie zależności są poprawnie skonfigurowane. Zapoznaj się z dokumentacją Aspose, aby uzyskać szczegółowe kody błędów.
+
+**Czy ten proces można zautomatyzować w ramach przepływu pracy wsadowej?**  
+Tak, możesz utworzyć skrypt procesu konwersji, który automatycznie obsłuży wiele plików SVG.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

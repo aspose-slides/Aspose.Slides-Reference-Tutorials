@@ -107,11 +107,21 @@ Den här handledningen har visat hur man laddar externa teckensnitt med Aspose.S
 Utforska fler funktioner i Aspose.Slides eller integrera andra anpassade element i dina presentationer.
 
 ## FAQ-sektion
-1. **Vilka typsnittsformat stöds av Aspose.Slides?** TrueType (TTF) och OpenType (OTF).
-2. **Hur säkerställer jag att ett teckensnitt laddas korrekt?** Verifiera filsökväg, formatkompatibilitet och hantera undantag.
-3. **Kan jag ladda flera teckensnitt i en presentation?** Ja, upprepa laddningsprocessen vid behov.
-4. **Finns det en gräns för hur många teckensnitt Aspose.Slides kan hantera?** Ingen hård gräns, men tänk på prestandapåverkan.
-5. **Vad ska jag göra om mitt typsnitt inte visas korrekt?** Kontrollera om det finns fel under inläsningen, verifiera formatet och konsultera dokumentationen eller supportforumen.
+
+**Vilka typsnittsformat stöds av Aspose.Slides?**  
+TrueType (TTF) och OpenType (OTF).
+
+**Hur säkerställer jag att ett teckensnitt laddas korrekt?**  
+Verifiera filsökväg, formatkompatibilitet och hantera undantag.
+
+**Kan jag ladda flera teckensnitt i en presentation?**  
+Ja, upprepa laddningsprocessen vid behov.
+
+**Finns det en gräns för hur många teckensnitt Aspose.Slides kan hantera?**  
+Ingen hård gräns, men tänk på prestandapåverkan.
+
+**Vad ska jag göra om mitt typsnitt inte visas korrekt?**  
+Kontrollera om det finns fel under inläsningen, verifiera formatet och konsultera dokumentationen eller supportforumen.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

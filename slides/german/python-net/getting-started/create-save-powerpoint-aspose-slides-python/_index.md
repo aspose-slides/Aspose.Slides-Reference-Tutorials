@@ -136,20 +136,20 @@ Wir empfehlen Ihnen, die in diesem Handbuch beschriebene Implementierung auszupr
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides`.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides`.
 
-2. **Kann ich Präsentationen mithilfe von Streams in anderen Formaten als PPTX speichern?**
-   - Ja, geben Sie das gewünschte Format in `SaveFormat` beim Anrufen `save()`.
+**Kann ich Präsentationen mithilfe von Streams in anderen Formaten als PPTX speichern?**  
+Ja, geben Sie das gewünschte Format in `SaveFormat` beim Anrufen `save()`.
 
-3. **Was sind einige häufige Probleme mit Aspose.Slides für Python?**
-   - Häufig treten Probleme bei der Installation oder Lizenzierung auf. Stellen Sie sicher, dass Sie die Schritte zur Einrichtung und zum Erwerb der Lizenz korrekt befolgen.
+**Was sind einige häufige Probleme mit Aspose.Slides für Python?**  
+Häufig treten Probleme bei der Installation oder Lizenzierung auf. Stellen Sie sicher, dass Sie die Schritte zur Einrichtung und zum Erwerb der Lizenz korrekt befolgen.
 
-4. **Ist es möglich, mit dieser Methode Multimedia-Elemente hinzuzufügen?**
-   - Ja, Sie können Bilder, Audio- und Videoframes programmgesteuert hinzufügen.
+**Ist es möglich, mit dieser Methode Multimedia-Elemente hinzuzufügen?**  
+Ja, Sie können Bilder, Audio- und Videoframes programmgesteuert hinzufügen.
 
-5. **Wo finde ich weitere Ressourcen für Aspose.Slides für Python?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für detaillierte Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen für Aspose.Slides für Python?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 

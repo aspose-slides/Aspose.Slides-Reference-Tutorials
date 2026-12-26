@@ -132,20 +132,20 @@ Készen állsz a továbblépésre? Alkalmazd ezeket a technikákat a következő
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését Python használatával.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését Python használatával.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
 
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, az ingyenes próbaverzió vagy az ideiglenes licenc opciók korlátozásaival.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, az ingyenes próbaverzió vagy az ideiglenes licenc opciók korlátozásaival.
 
-4. **Milyen típusú diagramokat hozhatok létre az Aspose.Slides segítségével?**
-   - Különböző diagramtípusok, beleértve a fürtözött oszlop-, sáv-, vonal- és kördiagramokat.
+**Milyen típusú diagramokat hozhatok létre az Aspose.Slides segítségével?**  
+Különböző diagramtípusok, beleértve a fürtözött oszlop-, sáv-, vonal- és kördiagramokat.
 
-5. **Hogyan menthetem a PowerPoint-bemutatóm módosításait?**
-   - Használat `pres.save()` metódust a kívánt fájlútvonallal és formátummal.
+**Hogyan menthetem a PowerPoint-bemutatóm módosításait?**  
+Használat `pres.save()` metódust a kívánt fájlútvonallal és formátummal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

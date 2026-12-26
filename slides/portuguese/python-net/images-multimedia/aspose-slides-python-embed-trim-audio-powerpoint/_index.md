@@ -124,16 +124,21 @@ Neste tutorial, você aprendeu a aprimorar suas apresentações do PowerPoint in
 Os próximos passos incluem explorar recursos adicionais do Aspose.Slides, como adicionar quadros de vídeo ou criar transições de slides. Experimente implementar a solução discutida aqui e explore as vastas possibilidades que ela oferece!
 
 ## Seção de perguntas frequentes
-1. **P: Posso incorporar vários arquivos de áudio em uma apresentação?**
-   - R: Sim, você pode adicionar quantos arquivos de áudio forem necessários usando o `add_audio` método.
-2. **P: Como posso garantir que meu arquivo de áudio seja compatível com o Aspose.Slides?**
-   - R: Use formatos comuns como MP3 ou M4A para compatibilidade.
-3. **P: Existe uma maneira de automatizar o corte de vários clipes de áudio de uma só vez?**
-   - R: Você pode percorrer seus quadros de áudio e aplicar as configurações de corte programaticamente.
-4. **P: O que acontece se eu encontrar um erro ao salvar minha apresentação?**
-   - R: Verifique os caminhos dos arquivos, as permissões e certifique-se de que todos os recursos estejam fechados corretamente antes de salvar.
-5. **P: Como obtenho ajuda com problemas específicos do Aspose.Slides?**
-   - A: Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para obter assistência de especialistas e desenvolvedores da comunidade.
+
+**Posso incorporar vários arquivos de áudio em uma apresentação?**  
+Sim, você pode adicionar quantos arquivos de áudio forem necessários usando o `add_audio` método.
+
+**Como posso garantir que meu arquivo de áudio seja compatível com o Aspose.Slides?**  
+Use formatos comuns como MP3 ou M4A para compatibilidade.
+
+**Existe uma maneira de automatizar o corte de vários clipes de áudio de uma só vez?**  
+Você pode percorrer seus quadros de áudio e aplicar as configurações de corte programaticamente.
+
+**O que acontece se eu encontrar um erro ao salvar minha apresentação?**  
+Verifique os caminhos dos arquivos, as permissões e certifique-se de que todos os recursos estejam fechados corretamente antes de salvar.
+
+**Como obtenho ajuda com problemas específicos do Aspose.Slides?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para obter assistência de especialistas e desenvolvedores da comunidade.
 
 ## Recursos
 - **Documentação**: Para referência detalhada da API, visite [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

@@ -148,16 +148,21 @@ Aspose.Slides for Java kullanarak PowerPoint slaytlarındaki yorumlara erişmek 
 Aspose.Slides'ı keşfetmeye devam etmek için slayt düzenleme veya sunumları farklı formatlara dönüştürme gibi diğer işlevleri denemeyi düşünün.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java'da PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Birden fazla slayttaki yorumlara aynı anda erişebilir miyim?**
-   - Evet, sunum boyunca tüm yazarları ve onlarla ilişkili yorumları inceleyin.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Elden çıkarmak `Presentation` nesneleri hemen işleyin ve gerekirse slaytları parçalar halinde işlemeyi düşünün.
-4. **Aspose.Slides kullanarak slayt yorumlarını değiştirmek mümkün müdür?**
-   - Şu anda yorumlara erişebilirsiniz ancak doğrudan değiştiremezsiniz. Ancak, güncellenmiş içerikle slaytları yeniden oluşturabilirsiniz.
-5. **Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+
+**Java için Aspose.Slides nedir?**  
+Java'da PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Birden fazla slayttaki yorumlara aynı anda erişebilir miyim?**  
+Evet, sunum boyunca tüm yazarları ve onlarla ilişkili yorumları inceleyin.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Elden çıkarmak `Presentation` nesneleri hemen işleyin ve gerekirse slaytları parçalar halinde işlemeyi düşünün.
+
+**Aspose.Slides kullanarak slayt yorumlarını değiştirmek mümkün müdür?**  
+Şu anda yorumlara erişebilirsiniz ancak doğrudan değiştiremezsiniz. Ancak, güncellenmiş içerikle slaytları yeniden oluşturabilirsiniz.
+
+**Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

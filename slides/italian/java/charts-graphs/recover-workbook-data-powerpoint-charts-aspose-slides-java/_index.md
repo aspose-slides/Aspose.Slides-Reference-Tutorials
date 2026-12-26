@@ -136,16 +136,21 @@ In questo tutorial, hai imparato come recuperare i dati delle cartelle di lavoro
 **invito all'azione**Prova a implementare questa soluzione nel tuo prossimo progetto PowerPoint e scopri la differenza!
 
 ## Sezione FAQ
-1. **Posso recuperare i dati della cartella di lavoro dai grafici in tutte le versioni di PowerPoint?**
-   - Sì, purché contengano dati di cache del grafico.
-2. **Cosa succede se le mie presentazioni non hanno cartelle di lavoro incorporate?**
-   - Questa funzionalità semplicemente salterà il processo di recupero.
-3. **Come posso gestire presentazioni di grandi dimensioni con più grafici?**
-   - Ottimizza il tuo ambiente Java e gestisci le risorse in modo efficace.
-4. **È possibile automatizzare questo processo di recupero per i file batch?**
-   - Certamente, integra questi passaggi in uno script o in un'applicazione per l'elaborazione batch.
-5. **Cosa devo fare se riscontro degli errori durante il processo di caricamento?**
-   - Controlla la configurazione di LoadOptions e assicurati che tutte le dipendenze siano impostate correttamente.
+
+**Posso recuperare i dati della cartella di lavoro dai grafici in tutte le versioni di PowerPoint?**  
+Sì, purché contengano dati di cache del grafico.
+
+**Cosa succede se le mie presentazioni non hanno cartelle di lavoro incorporate?**  
+Questa funzionalità semplicemente salterà il processo di recupero.
+
+**Come posso gestire presentazioni di grandi dimensioni con più grafici?**  
+Ottimizza il tuo ambiente Java e gestisci le risorse in modo efficace.
+
+**È possibile automatizzare questo processo di recupero per i file batch?**  
+Certamente, integra questi passaggi in uno script o in un'applicazione per l'elaborazione batch.
+
+**Cosa devo fare se riscontro degli errori durante il processo di caricamento?**  
+Controlla la configurazione di LoadOptions e assicurati che tutte le dipendenze siano impostate correttamente.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

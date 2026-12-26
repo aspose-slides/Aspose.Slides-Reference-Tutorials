@@ -153,20 +153,20 @@ Bây giờ bạn đã khám phá cách tự động tạo thư mục và bản t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Slides cho .NET là gì?**
-   - Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+**Công dụng chính của Aspose.Slides cho .NET là gì?**  
+Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để kiểm tra xem một thư mục có tồn tại trong C# không?**
-   - Sử dụng `Directory.Exists(path)` để xác minh sự tồn tại của một thư mục.
+**Làm thế nào để kiểm tra xem một thư mục có tồn tại trong C# không?**  
+Sử dụng `Directory.Exists(path)` để xác minh sự tồn tại của một thư mục.
 
-3. **Tôi có thể thêm các hình dạng khác ngoài hình chữ nhật không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình elip và đường thẳng.
+**Tôi có thể thêm các hình dạng khác ngoài hình chữ nhật không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình elip và đường thẳng.
 
-4. **Sự khác biệt giữa lưu bài thuyết trình ở định dạng PPTX và PDF là gì?**
-   - PPTX vẫn giữ nguyên hiệu ứng động và chuyển tiếp trong khi PDF thì tĩnh nhưng có thể xem được ở mọi nơi.
+**Sự khác biệt giữa lưu bài thuyết trình ở định dạng PPTX và PDF là gì?**  
+PPTX vẫn giữ nguyên hiệu ứng động và chuyển tiếp trong khi PDF thì tĩnh nhưng có thể xem được ở mọi nơi.
 
-5. **Tôi phải quản lý bộ nhớ bằng Aspose.Slides như thế nào?**
-   - Sử dụng `using` các câu lệnh tự động loại bỏ các đối tượng khi chúng không còn cần thiết nữa.
+**Tôi phải quản lý bộ nhớ bằng Aspose.Slides như thế nào?**  
+Sử dụng `using` các câu lệnh tự động loại bỏ các đối tượng khi chúng không còn cần thiết nữa.
 
 ## Tài nguyên
 

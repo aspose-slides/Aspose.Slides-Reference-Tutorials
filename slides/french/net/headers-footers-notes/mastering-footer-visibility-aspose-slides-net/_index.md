@@ -156,20 +156,20 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos propres 
 
 ## Section FAQ
 
-1. **Quelle est la version minimale de .NET requise pour Aspose.Slides ?**
-   - La bibliothèque prend en charge .NET Framework 4.5 ou version ultérieure.
+**Quelle est la version minimale de .NET requise pour Aspose.Slides ?**  
+La bibliothèque prend en charge .NET Framework 4.5 ou version ultérieure.
 
-2. **Puis-je définir la visibilité du pied de page dans une présentation avec plusieurs diapositives principales ?**
-   - Oui, parcourez chaque diapositive principale pour appliquer les paramètres individuellement.
+**Puis-je définir la visibilité du pied de page dans une présentation avec plusieurs diapositives principales ?**  
+Oui, parcourez chaque diapositive principale pour appliquer les paramètres individuellement.
 
-3. **Comment gérer les présentations sans diapositive principale ?**
-   - Vous pouvez en créer un en utilisant `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Comment gérer les présentations sans diapositive principale ?**  
+Vous pouvez en créer un en utilisant `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Que faire si mon texte de pied de page n'est pas visible après avoir défini la visibilité ?**
-   - Assurez-vous que le contenu du pied de page est correctement défini sur chaque diapositive principale et de mise en page.
+**Que faire si mon texte de pied de page n'est pas visible après avoir défini la visibilité ?**  
+Assurez-vous que le contenu du pied de page est correctement défini sur chaque diapositive principale et de mise en page.
 
-5. **Existe-t-il un moyen de tester Aspose.Slides sans l'acheter immédiatement ?**
-   - Oui, commencez par un essai gratuit ou demandez une licence temporaire à des fins d'évaluation.
+**Existe-t-il un moyen de tester Aspose.Slides sans l'acheter immédiatement ?**  
+Oui, commencez par un essai gratuit ou demandez une licence temporaire à des fins d'évaluation.
 
 ## Ressources
 

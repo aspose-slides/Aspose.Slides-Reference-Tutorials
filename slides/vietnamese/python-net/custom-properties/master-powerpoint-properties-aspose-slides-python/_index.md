@@ -175,9 +175,12 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập, s
 **Các bước tiếp theo**:Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Slides, chẳng hạn như thao tác slide hoặc xử lý đa phương tiện, để nâng cao hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình trong Python.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Aspose.Slides là gì?**  
+Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình trong Python.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có quyền truy cập đầy đủ.

@@ -138,20 +138,20 @@ Vous avez appris à ajouter et configurer dynamiquement des colonnes dans le tex
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez NuGet ou le gestionnaire de packages comme décrit dans la section de configuration.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez NuGet ou le gestionnaire de packages comme décrit dans la section de configuration.
 
-2. **Puis-je ajouter plus de trois colonnes de texte ?**
-   - Oui, ajuster `format.ColumnCount` au nombre de colonnes souhaité.
+**Puis-je ajouter plus de trois colonnes de texte ?**  
+Oui, ajuster `format.ColumnCount` au nombre de colonnes souhaité.
 
-3. **Que faire si mon texte déborde dans une colonne ?**
-   - Pensez à ajuster la taille du texte ou les dimensions du conteneur.
+**Que faire si mon texte déborde dans une colonne ?**  
+Pensez à ajuster la taille du texte ou les dimensions du conteneur.
 
-4. **Est-il possible de modifier l’espacement des colonnes de manière dynamique ?**
-   - Absolument, modifier `format.ColumnSpacing` selon les besoins pour différentes mises en page.
+**Est-il possible de modifier l’espacement des colonnes de manière dynamique ?**  
+Absolument, modifier `format.ColumnSpacing` selon les besoins pour différentes mises en page.
 
-5. **Aspose.Slides peut-il être utilisé dans des projets commerciaux ?**
-   - Oui, après avoir acquis une licence valide auprès d'Aspose.
+**Aspose.Slides peut-il être utilisé dans des projets commerciaux ?**  
+Oui, après avoir acquis une licence valide auprès d'Aspose.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

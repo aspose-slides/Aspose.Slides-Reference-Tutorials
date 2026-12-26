@@ -173,5 +173,6 @@ Bu eğitimde, Aspose.Slides for Python'ın PowerPoint sunumlarında başlık ve 
 Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın diğer özelliklerini deneyin. Daha otomatik ve verimli sunum yönetimi için mevcut iş akışlarınıza veya projelerinize entegre etmeyi düşünün.
 
 ## SSS Bölümü (H2)
-1. **Özel bir altbilgi metni nasıl ayarlarım?**
-   - Kullanın `set_footer_and_child_footers_text` İstediğiniz metni parametre olarak kullanarak metodunuzu oluşturun.
+
+**Özel bir altbilgi metni nasıl ayarlarım?**  
+Kullanın `set_footer_and_child_footers_text` İstediğiniz metni parametre olarak kullanarak metodunuzu oluşturun.

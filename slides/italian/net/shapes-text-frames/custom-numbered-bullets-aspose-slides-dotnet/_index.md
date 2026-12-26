@@ -123,16 +123,21 @@ Per garantire un'implementazione efficiente:
 Hai imparato a impostare elenchi puntati numerati personalizzati in PowerPoint utilizzando Aspose.Slides .NET. Questa funzionalità è preziosa per creare presentazioni strutturate e personalizzate. Esplora altre funzionalità di Aspose.Slides o integralo con diversi sistemi per la generazione automatica di report. Per domande, visita il sito [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides .NET?**
-   - Utilizzare NuGet Package Manager o i comandi .NET CLI come descritto in questo tutorial.
-2. **Posso impostare la numerazione puntata per tutte le diapositive contemporaneamente?**
-   - Sì, scorrere ogni diapositiva e applicare la stessa logica di formattazione.
-3. **Quali sono alcuni problemi comuni con i proiettili personalizzati?**
-   - Tra i problemi più comuni rientrano sequenze di numerazione errate o formati di testo non corrispondenti; assicurarsi che i parametri siano impostati correttamente.
-4. **Come gestisco le eccezioni quando salvo le presentazioni?**
-   - Implementare blocchi try-catch per gestire in modo efficiente eventuali errori correlati al file system.
-5. **C'è un limite al numero di proiettili che posso personalizzare?**
-   - No, puoi personalizzare tutti i punti elenco di cui hai bisogno; le considerazioni sulle prestazioni si applicano in base alle capacità del tuo computer.
+
+**Come faccio a installare Aspose.Slides .NET?**  
+Utilizzare NuGet Package Manager o i comandi .NET CLI come descritto in questo tutorial.
+
+**Posso impostare la numerazione puntata per tutte le diapositive contemporaneamente?**  
+Sì, scorrere ogni diapositiva e applicare la stessa logica di formattazione.
+
+**Quali sono alcuni problemi comuni con i proiettili personalizzati?**  
+Tra i problemi più comuni rientrano sequenze di numerazione errate o formati di testo non corrispondenti; assicurarsi che i parametri siano impostati correttamente.
+
+**Come gestisco le eccezioni quando salvo le presentazioni?**  
+Implementare blocchi try-catch per gestire in modo efficiente eventuali errori correlati al file system.
+
+**C'è un limite al numero di proiettili che posso personalizzare?**  
+No, puoi personalizzare tutti i punti elenco di cui hai bisogno; le considerazioni sulle prestazioni si applicano in base alle capacità del tuo computer.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

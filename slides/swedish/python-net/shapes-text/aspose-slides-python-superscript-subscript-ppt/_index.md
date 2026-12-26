@@ -165,16 +165,20 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Slides eller i
 
 ## FAQ-sektion
 
-1. **Hur ställer jag in escapement-värden korrekt?**
-   - Upphöjd: Positiva värden (t.ex. 30). Nedsänkt: Negativa värden (t.ex. -25).
-2. **Kan jag lägga till mer än en upphöjd eller nedhöjd text i ett enda stycke?**
-   - Ja, skapa flera `Portion` objekt inom samma stycke.
-3. **Vilka är några vanliga problem med Aspose.Slides Python-integration?**
-   - Se till att din miljö är korrekt konfigurerad och att du använder kompatibla biblioteksversioner.
-4. **Hur kan jag licensiera min användning av Aspose.Slides för Python i ett kommersiellt projekt?**
-   - Besök köpsidan för att få en kommersiell licens: [Köplicens](https://purchase.aspose.com/buy).
-5. **Vad händer om jag stöter på fel när jag sparar presentationer?**
-   - Verifiera sökvägarna till filerna och se till att du har skrivbehörighet för din utdatakatalog.
+**Hur ställer jag in escapement-värden korrekt?**  
+Upphöjd: Positiva värden (t.ex. 30). Nedsänkt: Negativa värden (t.ex. -25).
+
+**Kan jag lägga till mer än en upphöjd eller nedhöjd text i ett enda stycke?**  
+Ja, skapa flera `Portion` objekt inom samma stycke.
+
+**Vilka är några vanliga problem med Aspose.Slides Python-integration?**  
+Se till att din miljö är korrekt konfigurerad och att du använder kompatibla biblioteksversioner.
+
+**Hur kan jag licensiera min användning av Aspose.Slides för Python i ett kommersiellt projekt?**  
+Besök köpsidan för att få en kommersiell licens: [Köplicens](https://purchase.aspose.com/buy).
+
+**Vad händer om jag stöter på fel när jag sparar presentationer?**  
+Verifiera sökvägarna till filerna och se till att du har skrivbehörighet för din utdatakatalog.
 
 ## Resurser
 

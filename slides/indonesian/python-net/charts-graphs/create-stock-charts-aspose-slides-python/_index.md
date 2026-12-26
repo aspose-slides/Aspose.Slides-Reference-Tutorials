@@ -140,16 +140,21 @@ Mengadopsi praktik-praktik ini menjamin kinerja yang lancar bahkan saat menangan
 Membuat grafik saham menggunakan Aspose.Slides untuk Python adalah cara yang mudah namun ampuh untuk memvisualisasikan data keuangan. Dengan mengikuti panduan ini, Anda telah mempelajari cara menyiapkan lingkungan, menambahkan dan mengonfigurasi grafik, serta menyesuaikan tampilannya. Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk bereksperimen dengan berbagai jenis grafik atau mengintegrasikan sumber data tambahan.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi sementara untuk mengevaluasi semua fitur tanpa batasan.
-2. **Apa saja jenis bagan yang didukung di Aspose.Slides?**
-   - Selain grafik saham, aplikasi ini mendukung berbagai jenis grafik lain seperti batang, garis, pai, dan lain-lain.
-3. **Bagaimana cara memperbarui data grafik yang ada?**
-   - Akses dan modifikasi titik data seri seperti yang ditunjukkan di atas.
-4. **Apakah mungkin untuk mengekspor bagan dalam format selain PowerPoint?**
-   - Aspose.Slides terutama berfokus pada format presentasi; namun, Anda dapat menyajikan bagan menjadi gambar untuk penggunaan lain.
-5. **Bisakah saya mengintegrasikan pembuatan grafik saham dengan aplikasi web?**
-   - Ya, dengan menggunakan kerangka kerja seperti Flask atau Django, Anda dapat membuat dan menyajikan presentasi secara dinamis.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi sementara untuk mengevaluasi semua fitur tanpa batasan.
+
+**Apa saja jenis bagan yang didukung di Aspose.Slides?**  
+Selain grafik saham, aplikasi ini mendukung berbagai jenis grafik lain seperti batang, garis, pai, dan lain-lain.
+
+**Bagaimana cara memperbarui data grafik yang ada?**  
+Akses dan modifikasi titik data seri seperti yang ditunjukkan di atas.
+
+**Apakah mungkin untuk mengekspor bagan dalam format selain PowerPoint?**  
+Aspose.Slides terutama berfokus pada format presentasi; namun, Anda dapat menyajikan bagan menjadi gambar untuk penggunaan lain.
+
+**Bisakah saya mengintegrasikan pembuatan grafik saham dengan aplikasi web?**  
+Ya, dengan menggunakan kerangka kerja seperti Flask atau Django, Anda dapat membuat dan menyajikan presentasi secara dinamis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

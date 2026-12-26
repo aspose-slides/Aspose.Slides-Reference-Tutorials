@@ -148,16 +148,20 @@ Come passo successivo, potresti provare a sperimentare le funzionalità più ava
 
 ## Sezione FAQ
 
-1. **Posso usarlo per i PDF?**
-   - Sì, Aspose.Slides supporta vari formati, inclusi i PDF. Consulta la documentazione per i metodi specifici.
-2. **Come posso gestire in modo efficiente le sostituzioni multiple di testo?**
-   - Utilizza l'elaborazione in batch e ottimizza i criteri di ricerca.
-3. **Cosa succede se le mie presentazioni sono molto grandi?**
-   - Si consiglia di suddividerli in parti più piccole o di ottimizzare l'utilizzo della memoria, come illustrato nelle considerazioni sulle prestazioni.
-4. **Questa funzionalità è disponibile per tutte le versioni di Aspose.Slides?**
-   - Controlla sempre la documentazione più recente per garantire la compatibilità con la tua versione.
-5. **Come posso risolvere i problemi di callback?**
-   - Garantire la corretta attuazione di `IFindResultCallback` e verifica che i criteri di ricerca corrispondano al testo desiderato.
+**Posso usarlo per i PDF?**  
+Sì, Aspose.Slides supporta vari formati, inclusi i PDF. Consulta la documentazione per i metodi specifici.
+
+**Come posso gestire in modo efficiente le sostituzioni multiple di testo?**  
+Utilizza l'elaborazione in batch e ottimizza i criteri di ricerca.
+
+**Cosa succede se le mie presentazioni sono molto grandi?**  
+Si consiglia di suddividerli in parti più piccole o di ottimizzare l'utilizzo della memoria, come illustrato nelle considerazioni sulle prestazioni.
+
+**Questa funzionalità è disponibile per tutte le versioni di Aspose.Slides?**  
+Controlla sempre la documentazione più recente per garantire la compatibilità con la tua versione.
+
+**Come posso risolvere i problemi di callback?**  
+Garantire la corretta attuazione di `IFindResultCallback` e verifica che i criteri di ricerca corrispondano al testo desiderato.
 
 ## Risorse
 

@@ -107,16 +107,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für Python Miniaturansichten i
 Versuchen Sie, diese Lösung in einem realen Szenario zu implementieren, oder erweitern Sie sie, um Miniaturansichten für alle Folien einer Präsentation zu generieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
-2. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen.
-3. **Wie gehe ich mit Fehlern bei der Miniaturbildgenerierung um?**
-   - Stellen Sie sicher, dass Ihre Pfade und Abmessungen richtig eingestellt sind, und überprüfen Sie, ob häufige Probleme wie Dateizugriffsberechtigungen vorliegen.
-4. **Ist es möglich, Miniaturansichten in anderen Formaten als JPEG zu generieren?**
-   - Aspose.Slides unterstützt mehrere Bildformate. Weitere Einzelheiten finden Sie in der Dokumentation.
-5. **Kann ich die Erstellung von Miniaturansichten für alle Folien automatisieren?**
-   - Unbedingt wiederholen `pres.slides` um jede Folie zu verarbeiten.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen.
+
+**Wie gehe ich mit Fehlern bei der Miniaturbildgenerierung um?**  
+Stellen Sie sicher, dass Ihre Pfade und Abmessungen richtig eingestellt sind, und überprüfen Sie, ob häufige Probleme wie Dateizugriffsberechtigungen vorliegen.
+
+**Ist es möglich, Miniaturansichten in anderen Formaten als JPEG zu generieren?**  
+Aspose.Slides unterstützt mehrere Bildformate. Weitere Einzelheiten finden Sie in der Dokumentation.
+
+**Kann ich die Erstellung von Miniaturansichten für alle Folien automatisieren?**  
+Unbedingt wiederholen `pres.slides` um jede Folie zu verarbeiten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

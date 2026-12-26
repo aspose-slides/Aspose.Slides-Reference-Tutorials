@@ -146,16 +146,21 @@ Khi xử lý đa phương tiện trong bài thuyết trình:
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách nhúng video YouTube vào bài thuyết trình PowerPoint hiệu quả bằng Aspose.Slides for .NET. Khả năng này có thể biến đổi bài thuyết trình của bạn bằng cách thêm một thành phần động và tương tác. Để tiếp tục nâng cao kỹ năng của bạn, hãy khám phá các tính năng khác của thư viện Aspose.Slides, chẳng hạn như thao tác biểu đồ hoặc chuyển tiếp slide.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể nhúng video từ các nguồn khác ngoài YouTube không?**
-   - Có, bạn có thể nhúng bất kỳ video nào có thể truy cập thông qua URL ở định dạng tương thích với iframe.
-2. **Làm thế nào để xử lý các tệp video lớn trong bài thuyết trình?**
-   - Hãy cân nhắc sử dụng liên kết phát trực tuyến và tối ưu hóa bài thuyết trình của bạn để xem trên web nhằm giảm thời gian tải.
-3. **Có thể thêm nhiều video vào một slide không?**
-   - Hoàn toàn có thể lặp lại `AddVideoFrame` phương pháp để có thêm video.
-4. **Nếu URL video không thể truy cập công khai thì sao?**
-   - Đảm bảo rằng URL không yêu cầu xác thực hoặc quyền đặc biệt.
-5. **Tôi có thể tùy chỉnh thêm các tùy chọn phát lại như thế nào?**
-   - Khám phá tài liệu của Aspose.Slides để biết các điều khiển nâng cao như cài đặt vòng lặp và âm lượng.
+
+**Tôi có thể nhúng video từ các nguồn khác ngoài YouTube không?**  
+Có, bạn có thể nhúng bất kỳ video nào có thể truy cập thông qua URL ở định dạng tương thích với iframe.
+
+**Làm thế nào để xử lý các tệp video lớn trong bài thuyết trình?**  
+Hãy cân nhắc sử dụng liên kết phát trực tuyến và tối ưu hóa bài thuyết trình của bạn để xem trên web nhằm giảm thời gian tải.
+
+**Có thể thêm nhiều video vào một slide không?**  
+Hoàn toàn có thể lặp lại `AddVideoFrame` phương pháp để có thêm video.
+
+**Nếu URL video không thể truy cập công khai thì sao?**  
+Đảm bảo rằng URL không yêu cầu xác thực hoặc quyền đặc biệt.
+
+**Tôi có thể tùy chỉnh thêm các tùy chọn phát lại như thế nào?**  
+Khám phá tài liệu của Aspose.Slides để biết các điều khiển nâng cao như cài đặt vòng lặp và âm lượng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

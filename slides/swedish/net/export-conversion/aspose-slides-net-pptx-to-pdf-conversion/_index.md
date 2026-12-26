@@ -130,16 +130,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Slides för .N
 - Utforska ytterligare exportalternativ som HTML eller bildsekvenser.
 
 ## FAQ-sektion
-1. **Hur hanterar jag licensiering i Aspose.Slides?**
-   - Du kan börja med en gratis provlicens och senare uppgradera till en fullständig licens om det behövs genom att följa instruktionerna på deras webbplats.
-2. **Kan jag konvertera PowerPoint-presentationer till andra format än PDF?**
-   - Ja, Aspose.Slides stöder olika format som bilder (PNG, JPEG), HTML och mer.
-3. **Vad ska jag göra om min konverterade PDF ser annorlunda ut än den ursprungliga PPTX-filen?**
-   - Se till att dina konverteringsalternativ är korrekt inställda för önskad utskriftskvalitet och kontrollera om det finns några funktioner som inte stöds i PPTX-filen.
-4. **Är det möjligt att konvertera en specifik bild istället för hela presentationen?**
-   - Absolut, du kan välja enskilda bilder genom att använda deras index under sparprocessen.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Dela upp presentationen i mindre avsnitt eller optimera resursanvändningen i ditt program för bättre prestanda.
+
+**Hur hanterar jag licensiering i Aspose.Slides?**  
+Du kan börja med en gratis provlicens och senare uppgradera till en fullständig licens om det behövs genom att följa instruktionerna på deras webbplats.
+
+**Kan jag konvertera PowerPoint-presentationer till andra format än PDF?**  
+Ja, Aspose.Slides stöder olika format som bilder (PNG, JPEG), HTML och mer.
+
+**Vad ska jag göra om min konverterade PDF ser annorlunda ut än den ursprungliga PPTX-filen?**  
+Se till att dina konverteringsalternativ är korrekt inställda för önskad utskriftskvalitet och kontrollera om det finns några funktioner som inte stöds i PPTX-filen.
+
+**Är det möjligt att konvertera en specifik bild istället för hela presentationen?**  
+Absolut, du kan välja enskilda bilder genom att använda deras index under sparprocessen.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Dela upp presentationen i mindre avsnitt eller optimera resursanvändningen i ditt program för bättre prestanda.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

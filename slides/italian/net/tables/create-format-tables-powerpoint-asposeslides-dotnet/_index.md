@@ -144,20 +144,20 @@ I prossimi passi prevedono la sperimentazione di diversi stili di tabella o l'in
 
 ## Sezione FAQ
 
-1. **Come applico la formattazione condizionale alle celle della tabella?**
-   - Utilizza le proprietà e le condizioni delle celle all'interno della logica del ciclo per formattare dinamicamente in base al contenuto.
+**Come applico la formattazione condizionale alle celle della tabella?**  
+Utilizza le proprietà e le condizioni delle celle all'interno della logica del ciclo per formattare dinamicamente in base al contenuto.
 
-2. **Posso esportare le tabelle in altri formati come PDF o Excel?**
-   - Sì, Aspose.Slides supporta l'esportazione di presentazioni e dei relativi elementi in vari formati utilizzando metodi specifici forniti dalla libreria.
+**Posso esportare le tabelle in altri formati come PDF o Excel?**  
+Sì, Aspose.Slides supporta l'esportazione di presentazioni e dei relativi elementi in vari formati utilizzando metodi specifici forniti dalla libreria.
 
-3. **Cosa succede se il mio tavolo non è allineato correttamente?**
-   - Ricontrolla le definizioni delle larghezze delle colonne e delle altezze delle righe; assicurati che non ci siano forme sovrapposte nella diapositiva.
+**Cosa succede se il mio tavolo non è allineato correttamente?**  
+Ricontrolla le definizioni delle larghezze delle colonne e delle altezze delle righe; assicurati che non ci siano forme sovrapposte nella diapositiva.
 
-4. **È possibile unire le celle di una tabella tramite programmazione?**
-   - Sì, puoi usare il `Merge` metodo disponibile per gli oggetti cella in Aspose.Slides.
+**È possibile unire le celle di una tabella tramite programmazione?**  
+Sì, puoi usare il `Merge` metodo disponibile per gli oggetti cella in Aspose.Slides.
 
-5. **Come posso gestire in modo efficiente set di dati di grandi dimensioni durante il popolamento delle tabelle?**
-   - Ottimizza il recupero e l'elaborazione dei dati tramite operazioni in batch o utilizzando metodi asincroni, se supportati.
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni durante il popolamento delle tabelle?**  
+Ottimizza il recupero e l'elaborazione dei dati tramite operazioni in batch o utilizzando metodi asincroni, se supportati.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

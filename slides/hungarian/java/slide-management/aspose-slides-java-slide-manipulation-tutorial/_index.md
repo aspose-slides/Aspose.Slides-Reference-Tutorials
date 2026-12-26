@@ -167,20 +167,20 @@ Ebben az oktatóanyagban az Aspose.Slides Java-alapú beállításának alapjait
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Kövesd a telepítési útmutatót Maven, Gradle vagy közvetlen letöltési lehetőségek használatával a korábban leírtak szerint.
-   
-2. **Az Aspose.Slides képes manipulálni a meglévő prezentációkat?**
-   - Abszolút! Támogatja a meglévő PPT/PPTX fájlok tartalmának olvasását és módosítását.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Kövesd a telepítési útmutatót Maven, Gradle vagy közvetlen letöltési lehetőségek használatával a korábban leírtak szerint.
 
-3. **Milyen gyakori problémák merülhetnek fel az Aspose.Slides használatának megkezdésekor?**
-   - Győződjön meg arról, hogy a függőségek megfelelően vannak konfigurálva; ellenőrizze a licencelési követelményeket, ha korlátozásokba ütközik.
+**Az Aspose.Slides képes manipulálni a meglévő prezentációkat?**  
+Abszolút! Támogatja a meglévő PPT/PPTX fájlok tartalmának olvasását és módosítását.
 
-4. **Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használata közben?**
-   - Kövesse a Teljesítménnyel kapcsolatos szempontok részben említett erőforrás-használati irányelveket és ajánlott eljárásokat.
-   
-5. **Milyen integrációk javíthatják az Aspose.Slides használatát?**
-   - Integrálható adatbázis-rendszerekkel a dinamikus tartalomgeneráláshoz, vagy projektmenedzsment eszközökkel az automatizált jelentésterjesztéshez.
+**Milyen gyakori problémák merülhetnek fel az Aspose.Slides használatának megkezdésekor?**  
+Győződjön meg arról, hogy a függőségek megfelelően vannak konfigurálva; ellenőrizze a licencelési követelményeket, ha korlátozásokba ütközik.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használata közben?**  
+Kövesse a Teljesítménnyel kapcsolatos szempontok részben említett erőforrás-használati irányelveket és ajánlott eljárásokat.
+
+**Milyen integrációk javíthatják az Aspose.Slides használatát?**  
+Integrálható adatbázis-rendszerekkel a dinamikus tartalomgeneráláshoz, vagy projektmenedzsment eszközökkel az automatizált jelentésterjesztéshez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

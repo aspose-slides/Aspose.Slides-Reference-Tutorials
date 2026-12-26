@@ -125,16 +125,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatod be dinamikusan a bubor
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Alkalmazd ezeket a technikákat a projektjeidben, és nézd meg, hogyan alakítják át az adatalapú történetmesélést!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy átfogó .NET könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
-2. **Hogyan módosíthatom a buborékok méretét egy másik adattulajdonság alapján?**
-   - Használd a `BubbleSizeRepresentationType` váltani között `Width`, `Height`, vagy `Volume`.
-3. **Képes az Aspose.Slides nagy adathalmazokat kezelni diagramokban?**
-   - Igen, de biztosítson hatékony memóriakezelést és vegye figyelembe a teljesítményoptimalizálási technikákat.
-4. **Vannak-e költségei az Aspose.Slides használatának?**
-   - Ingyenes próbaverzió érhető el; hosszabb használathoz licencek vásárolhatók.
-5. **Hol találok további forrásokat a diagramok testreszabásával kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és tippekért és támogatásért böngésszen a közösségi fórumokon.
+
+**Mi az Aspose.Slides?**  
+Egy átfogó .NET könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
+
+**Hogyan módosíthatom a buborékok méretét egy másik adattulajdonság alapján?**  
+Használd a `BubbleSizeRepresentationType` váltani között `Width`, `Height`, vagy `Volume`.
+
+**Képes az Aspose.Slides nagy adathalmazokat kezelni diagramokban?**  
+Igen, de biztosítson hatékony memóriakezelést és vegye figyelembe a teljesítményoptimalizálási technikákat.
+
+**Vannak-e költségei az Aspose.Slides használatának?**  
+Ingyenes próbaverzió érhető el; hosszabb használathoz licencek vásárolhatók.
+
+**Hol találok további forrásokat a diagramok testreszabásával kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és tippekért és támogatásért böngésszen a közösségi fórumokon.
 
 ## Erőforrás
 - **Dokumentáció**: [Tudjon meg többet itt](https://reference.aspose.com/slides/net/)

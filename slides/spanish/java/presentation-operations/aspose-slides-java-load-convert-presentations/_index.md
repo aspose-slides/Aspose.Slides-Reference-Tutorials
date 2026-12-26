@@ -127,20 +127,20 @@ Para ampliar aún más sus conocimientos, explore la página oficial [Documentac
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo presentaciones grandes con Aspose.Slides?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como agrupar archivos y desechar objetos rápidamente.
+**¿Cómo manejo presentaciones grandes con Aspose.Slides?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como agrupar archivos y desechar objetos rápidamente.
 
-2. **¿Puedo guardar presentaciones en formatos distintos a XPS usando Aspose.Slides Java?**
-   - Sí, Aspose.Slides admite múltiples formatos de salida, incluidos PDF, imágenes y más.
+**¿Puedo guardar presentaciones en formatos distintos a XPS usando Aspose.Slides Java?**  
+Sí, Aspose.Slides admite múltiples formatos de salida, incluidos PDF, imágenes y más.
 
-3. **¿Qué pasa si encuentro un error durante la carga de la presentación?**
-   - Asegúrese de que la ruta del archivo sea correcta y verifique que tenga permisos suficientes para acceder al archivo.
+**¿Qué pasa si encuentro un error durante la carga de la presentación?**  
+Asegúrese de que la ruta del archivo sea correcta y verifique que tenga permisos suficientes para acceder al archivo.
 
-4. **¿Hay alguna forma de modificar las diapositivas antes de convertirlas?**
-   - ¡Por supuesto! Puedes editar presentaciones con varios métodos de Aspose.Slides.
+**¿Hay alguna forma de modificar las diapositivas antes de convertirlas?**  
+¡Por supuesto! Puedes editar presentaciones con varios métodos de Aspose.Slides.
 
-5. **¿Cómo obtengo una licencia temporal para acceder a todas las funciones?**
-   - Solicítelo a través de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
+**¿Cómo obtengo una licencia temporal para acceder a todas las funciones?**  
+Solicítelo a través de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

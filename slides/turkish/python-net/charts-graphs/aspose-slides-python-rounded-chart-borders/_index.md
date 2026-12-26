@@ -141,16 +141,21 @@ Artık Aspose.Slides for Python kullanarak yuvarlak kenarlıklı grafikler içer
 Bu teknikleri bir sonraki sunum projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Tüm grafik türlerine yuvarlak kenarlıklar uygulayabilir miyim?**
-   - Evet, `has_rounded_corners` özellik Aspose.Slides tarafından desteklenen çeşitli grafik türleri için geçerlidir.
-2. **Ya grafiğim beklendiği gibi yuvarlatılmış köşelerle görüntülenmezse?**
-   - Satır biçimini doğru ayarladığınızdan ve Aspose.Slides sürümünüzün bu özelliği desteklediğinden emin olun.
-3. **Aspose.Slides'ı mevcut Python projelerine nasıl entegre edebilirim?**
-   - Pip aracılığıyla kurulumunu yapın ve projenizin dosyalarına aktararak özelliklerinden yararlanmaya başlayın.
-4. **Aspose.Slides'ı üretimde kullanmak için lisans gerekli mi?**
-   - Kütüphaneyi deneme modunda kullanabilirsiniz ancak tüm işlevlerden sınırsız bir şekilde faydalanmak için satın alınmış veya geçici bir lisans almanız önerilir.
-5. **Aspose.Slides'ta grafikler için gelişmiş özelleştirme seçenekleri nelerdir?**
-   - Şu gibi özellikleri keşfedin: `fill_format` Ve `line_format` yuvarlatılmış sınırların ötesinde daha derin özelleştirmeler için.
+
+**Tüm grafik türlerine yuvarlak kenarlıklar uygulayabilir miyim?**  
+Evet, `has_rounded_corners` özellik Aspose.Slides tarafından desteklenen çeşitli grafik türleri için geçerlidir.
+
+**Ya grafiğim beklendiği gibi yuvarlatılmış köşelerle görüntülenmezse?**  
+Satır biçimini doğru ayarladığınızdan ve Aspose.Slides sürümünüzün bu özelliği desteklediğinden emin olun.
+
+**Aspose.Slides'ı mevcut Python projelerine nasıl entegre edebilirim?**  
+Pip aracılığıyla kurulumunu yapın ve projenizin dosyalarına aktararak özelliklerinden yararlanmaya başlayın.
+
+**Aspose.Slides'ı üretimde kullanmak için lisans gerekli mi?**  
+Kütüphaneyi deneme modunda kullanabilirsiniz ancak tüm işlevlerden sınırsız bir şekilde faydalanmak için satın alınmış veya geçici bir lisans almanız önerilir.
+
+**Aspose.Slides'ta grafikler için gelişmiş özelleştirme seçenekleri nelerdir?**  
+Şu gibi özellikleri keşfedin: `fill_format` Ve `line_format` yuvarlatılmış sınırların ötesinde daha derin özelleştirmeler için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

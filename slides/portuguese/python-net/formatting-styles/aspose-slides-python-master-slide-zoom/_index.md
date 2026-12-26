@@ -124,19 +124,19 @@ Pronto para aplicar essas habilidades? Experimente-as no seu próximo projeto e 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o nível de zoom padrão para slides no Aspose.Slides?**
+**Qual é o nível de zoom padrão para slides no Aspose.Slides?**  
 O nível de zoom padrão é 100%, o que significa que nenhum zoom é aplicado, a menos que especificado de outra forma.
 
-2. **Posso definir diferentes níveis de zoom para slides individuais?**
+**Posso definir diferentes níveis de zoom para slides individuais?**  
 Sim, você pode percorrer cada slide e aplicar configurações de zoom específicas conforme necessário.
 
-3. **Como lidar com apresentações com um grande número de slides de forma eficiente?**
+**Como lidar com apresentações com um grande número de slides de forma eficiente?**  
 Use os mecanismos de carregamento eficientes do Aspose.Slides para gerenciar o uso de memória de forma eficaz.
 
-4. **É possível automatizar a geração de níveis de zoom com base no tamanho do conteúdo?**
+**É possível automatizar a geração de níveis de zoom com base no tamanho do conteúdo?**  
 Embora a configuração manual seja recomendada, você pode criar scripts que ajustem o zoom com base nas dimensões do slide.
 
-5. **Quais são as melhores práticas para integrar o Aspose.Slides com outros aplicativos?**
+**Quais são as melhores práticas para integrar o Aspose.Slides com outros aplicativos?**  
 Use APIs e soluções de middleware para conectar apresentações perfeitamente entre plataformas.
 
 ## Recursos

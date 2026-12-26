@@ -129,16 +129,21 @@ Ora hai imparato ad aggiungere e ritagliare immagini all'interno delle celle del
 **Prossimi passi**Sperimenta diversi formati di immagine ed esplora le funzionalità aggiuntive di Aspose.Slides per migliorare ulteriormente le tue capacità di presentazione.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, inizia con una licenza temporanea o utilizza la versione di valutazione.
-2. **Come gestire i diversi formati di immagine?**
-   - Aspose.Slides supporta vari formati come JPEG, PNG e GIF. Assicurati che le tue immagini siano compatibili controllandone il formato prima di caricarle.
-3. **È possibile regolare dinamicamente le dimensioni della tabella in base al contenuto?**
-   - Sì, imposta programmaticamente le dimensioni delle celle in base alle dimensioni dell'immagine o ad altri contenuti.
-4. **Cosa succede se riscontro un errore con la licenza?**
-   - Verifica il percorso del file di licenza e assicurati che l'abbonamento sia attivo.
-5. **Come faccio a ritagliare le immagini in dimensioni specifiche?**
-   - Utilizzo `crop_right`, `crop_left`, `crop_top`, E `crop_bottom` proprietà per specificare parametri di ritaglio esatti in punti.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, inizia con una licenza temporanea o utilizza la versione di valutazione.
+
+**Come gestire i diversi formati di immagine?**  
+Aspose.Slides supporta vari formati come JPEG, PNG e GIF. Assicurati che le tue immagini siano compatibili controllandone il formato prima di caricarle.
+
+**È possibile regolare dinamicamente le dimensioni della tabella in base al contenuto?**  
+Sì, imposta programmaticamente le dimensioni delle celle in base alle dimensioni dell'immagine o ad altri contenuti.
+
+**Cosa succede se riscontro un errore con la licenza?**  
+Verifica il percorso del file di licenza e assicurati che l'abbonamento sia attivo.
+
+**Come faccio a ritagliare le immagini in dimensioni specifiche?**  
+Utilizzo `crop_right`, `crop_left`, `crop_top`, E `crop_bottom` proprietà per specificare parametri di ritaglio esatti in punti.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -199,10 +199,11 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Slides für Java einrichten
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Slides in Java?**
-   - Automatisieren Sie die Erstellung, Bearbeitung und Verwaltung von Präsentationen in Java-Anwendungen.
-2. **Kann ich mit Aspose.Slides komplexe Folienlayouts erstellen?**
-   - Ja, Sie können komplizierte Foliendesigns erstellen, indem Sie verschiedene Formen kombinieren,
+**Was ist die Hauptverwendung von Aspose.Slides in Java?**  
+Automatisieren Sie die Erstellung, Bearbeitung und Verwaltung von Präsentationen in Java-Anwendungen.
+
+**Kann ich mit Aspose.Slides komplexe Folienlayouts erstellen?**  
+Ja, Sie können komplizierte Foliendesigns erstellen, indem Sie verschiedene Formen kombinieren,
 
 ## Keyword-Empfehlungen
 - „Aspose.Slides für Java“

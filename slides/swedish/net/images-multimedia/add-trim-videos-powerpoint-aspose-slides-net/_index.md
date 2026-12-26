@@ -166,16 +166,21 @@ Genom att följa den här handledningen har du lärt dig hur du sömlöst lägge
 Nästa steg: Utforska fler funktioner i Aspose.Slides, som bildövergångar eller animationer, för att ytterligare berika dina presentationer!
 
 ## FAQ-sektion
-1. **Kan jag använda olika videoformat med Aspose.Slides?**
-   Ja, Aspose.Slides stöder en mängd olika videoformat, inklusive MP4 och AVI.
-2. **Hur hanterar jag licensiering för stora team?**
-   Köp en volymlicens från Aspose för att täcka flera användare i din organisation.
-3. **Vad ska jag göra om min presentationsfil är för stor?**
-   Optimera mediefiler innan du bäddar in dem och överväg att dela upp presentationen i mindre avsnitt.
-4. **Kan jag automatisera den här processen för flera bilder?**
-   Ja, du kan loopa igenom bildsamlingar för att tillämpa videobildrutor programmatiskt.
-5. **Var kan jag hitta fler resurser om Aspose.Slides?**
-   Besök [Asposes officiella dokumentation](https://reference.aspose.com/slides/net/) och communityforum för ytterligare stöd.
+
+**Kan jag använda olika videoformat med Aspose.Slides?**  
+Ja, Aspose.Slides stöder en mängd olika videoformat, inklusive MP4 och AVI.
+
+**Hur hanterar jag licensiering för stora team?**  
+Köp en volymlicens från Aspose för att täcka flera användare i din organisation.
+
+**Vad ska jag göra om min presentationsfil är för stor?**  
+Optimera mediefiler innan du bäddar in dem och överväg att dela upp presentationen i mindre avsnitt.
+
+**Kan jag automatisera den här processen för flera bilder?**  
+Ja, du kan loopa igenom bildsamlingar för att tillämpa videobildrutor programmatiskt.
+
+**Var kan jag hitta fler resurser om Aspose.Slides?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/slides/net/) och communityforum för ytterligare stöd.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

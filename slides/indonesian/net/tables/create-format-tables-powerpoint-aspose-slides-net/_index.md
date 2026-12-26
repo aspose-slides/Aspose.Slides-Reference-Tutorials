@@ -154,16 +154,21 @@ Anda kini telah menguasai pembuatan dan pemformatan tabel di PowerPoint mengguna
 Langkah selanjutnya termasuk menjelajahi opsi penyesuaian slide tingkat lanjut atau mengintegrasikan Aspose.Slides ke dalam aplikasi yang lebih besar. Cobalah di proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
-2. **Dapatkah saya menggunakan Aspose.Slides untuk tujuan komersial?**
-   - Ya, dengan lisensi yang sesuai yang dibeli dari Aspose.
-3. **Bagaimana cara menangani kumpulan data besar dalam tabel?**
-   - Pertimbangkan untuk membagi data menjadi beberapa slide atau menggunakan teknik manajemen memori yang efisien.
-4. **Apakah ada dukungan untuk format file lain selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format PowerPoint dan presentasi seperti PDF dan gambar.
-5. **Bagaimana jika batas tabel saya tidak ditampilkan seperti yang diharapkan?**
-   - Pastikan pengaturan perbatasan Anda ditentukan dengan benar; periksa pembaruan atau lihat dokumentasi untuk masalah yang diketahui.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Dapatkah saya menggunakan Aspose.Slides untuk tujuan komersial?**  
+Ya, dengan lisensi yang sesuai yang dibeli dari Aspose.
+
+**Bagaimana cara menangani kumpulan data besar dalam tabel?**  
+Pertimbangkan untuk membagi data menjadi beberapa slide atau menggunakan teknik manajemen memori yang efisien.
+
+**Apakah ada dukungan untuk format file lain selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint dan presentasi seperti PDF dan gambar.
+
+**Bagaimana jika batas tabel saya tidak ditampilkan seperti yang diharapkan?**  
+Pastikan pengaturan perbatasan Anda ditentukan dengan benar; periksa pembaruan atau lihat dokumentasi untuk masalah yang diketahui.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

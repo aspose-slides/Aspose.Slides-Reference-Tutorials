@@ -147,20 +147,21 @@ Agora você aprendeu como adicionar um quadro de áudio incorporado a um slide d
 Para aprimorar suas habilidades, experimente outros elementos multimídia ou automatize a geração de apresentações em seus projetos. Explore a documentação fornecida pela Aspose para funcionalidades mais avançadas.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Use um dos comandos do gerenciador de pacotes detalhados anteriormente para adicioná-lo ao seu projeto.
 
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com limitações. Recomenda-se um teste gratuito ou uma licença temporária para todos os recursos.
+**Como instalo o Aspose.Slides para .NET?**  
+Use um dos comandos do gerenciador de pacotes detalhados anteriormente para adicioná-lo ao seu projeto.
 
-3. **Quais formatos de áudio são suportados pelo Aspose.Slides?**
-   - Formatos comuns como MP3 e WAV geralmente são suportados; consulte a documentação para obter detalhes.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Recomenda-se um teste gratuito ou uma licença temporária para todos os recursos.
 
-4. **Como soluciono problemas de reprodução de áudio em slides?**
-   - Garanta os caminhos de arquivo corretos, verifique as configurações de volume e verifique a compatibilidade da mídia com as versões do PowerPoint.
+**Quais formatos de áudio são suportados pelo Aspose.Slides?**  
+Formatos comuns como MP3 e WAV geralmente são suportados; consulte a documentação para obter detalhes.
 
-5. **É possível automatizar a criação de apresentações usando o Aspose.Slides?**
-   - Com certeza! O Aspose.Slides suporta ampla automação por meio de sua API, ideal para processamento em lote ou geração de conteúdo dinâmico.
+**Como soluciono problemas de reprodução de áudio em slides?**  
+Garanta os caminhos de arquivo corretos, verifique as configurações de volume e verifique a compatibilidade da mídia com as versões do PowerPoint.
+
+**É possível automatizar a criação de apresentações usando o Aspose.Slides?**  
+Com certeza! O Aspose.Slides suporta ampla automação por meio de sua API, ideal para processamento em lote ou geração de conteúdo dinâmico.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

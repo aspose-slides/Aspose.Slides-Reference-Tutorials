@@ -135,20 +135,20 @@ Ahora domina el acceso y la gestión del texto alternativo en formas de PowerPoi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para Python?**
-   - Es una biblioteca para automatizar tareas de PowerPoint en Python, incluida la creación, edición y conversión de presentaciones.
+**¿Para qué se utiliza Aspose.Slides para Python?**  
+Es una biblioteca para automatizar tareas de PowerPoint en Python, incluida la creación, edición y conversión de presentaciones.
 
-2. **¿Cómo manejo múltiples diapositivas con formas?**
-   - Iterar sobre cada diapositiva usando `pres.slides` y aplicar el proceso de recuperación de forma a cada uno.
+**¿Cómo manejo múltiples diapositivas con formas?**  
+Iterar sobre cada diapositiva usando `pres.slides` y aplicar el proceso de recuperación de forma a cada uno.
 
-3. **¿Puedo recuperar texto alternativo de imágenes dentro de formas de grupo?**
-   - Sí, iterando a través de formas anidadas como se muestra en la guía.
+**¿Puedo recuperar texto alternativo de imágenes dentro de formas de grupo?**  
+Sí, iterando a través de formas anidadas como se muestra en la guía.
 
-4. **¿Qué debo hacer si falta texto alternativo para algunas formas?**
-   - Implementar una verificación y proporcionar texto predeterminado o de marcador de posición cuando sea necesario.
+**¿Qué debo hacer si falta texto alternativo para algunas formas?**  
+Implementar una verificación y proporcionar texto predeterminado o de marcador de posición cuando sea necesario.
 
-5. **¿Cómo puedo integrar Aspose.Slides con otras bibliotecas de Python?**
-   - Aproveche su compatibilidad con bibliotecas de manejo de datos estándar como pandas para obtener una funcionalidad mejorada.
+**¿Cómo puedo integrar Aspose.Slides con otras bibliotecas de Python?**  
+Aproveche su compatibilidad con bibliotecas de manejo de datos estándar como pandas para obtener una funcionalidad mejorada.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

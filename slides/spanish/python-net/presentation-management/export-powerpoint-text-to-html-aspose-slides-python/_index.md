@@ -151,20 +151,20 @@ Siguiendo esta guía, ha aprendido a exportar texto de diapositivas de PowerPoin
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Para qué se utiliza Aspose.Slides Python?** 
-   Es una biblioteca para manejar presentaciones de PowerPoint programáticamente en Python, perfecta para tareas de automatización.
+**¿Para qué se utiliza Aspose.Slides Python?**  
+Es una biblioteca para manejar presentaciones de PowerPoint programáticamente en Python, perfecta para tareas de automatización.
 
-2. **¿Puedo exportar varias diapositivas a la vez?**
-   Sí, puedes iterar a través de las diapositivas y aplicar el mismo proceso de conversión de texto a HTML en cada una.
+**¿Puedo exportar varias diapositivas a la vez?**  
+Sí, puedes iterar a través de las diapositivas y aplicar el mismo proceso de conversión de texto a HTML en cada una.
 
-3. **¿Aspose.Slides es de uso gratuito?**
-   Hay una prueba gratuita disponible, pero se requiere licencia para uso extendido o comercial.
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero se requiere licencia para uso extendido o comercial.
 
-4. **¿A qué formatos puedo convertir contenido de PowerPoint usando Aspose?**
-   Además de HTML, puedes exportar a PDF, imágenes y más.
+**¿A qué formatos puedo convertir contenido de PowerPoint usando Aspose?**  
+Además de HTML, puedes exportar a PDF, imágenes y más.
 
-5. **¿Cómo manejo los errores durante la conversión?**
-   Implemente bloques try-except alrededor de su código para administrar las excepciones con elegancia.
+**¿Cómo manejo los errores durante la conversión?**  
+Implemente bloques try-except alrededor de su código para administrar las excepciones con elegancia.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

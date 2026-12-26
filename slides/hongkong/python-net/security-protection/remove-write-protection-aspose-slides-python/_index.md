@@ -119,20 +119,20 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 
 ## 常見問題部分
 
-1. **如果我的 PowerPoint 檔案在刪除後仍然顯示為寫入保護，該怎麼辦？**
-   - 確保您擁有有效的許可證並且沒有套用任何額外的保護層。
-   
-2. **我可以在多個平台上使用 Aspose.Slides for Python 嗎？**
-   - 是的，它與 Windows、macOS 和 Linux 跨平台相容。
+**如果我的 PowerPoint 檔案在刪除後仍然顯示為寫入保護，該怎麼辦？**  
+確保您擁有有效的許可證並且沒有套用任何額外的保護層。
 
-3. **如何處理大型簡報而不出現效能問題？**
-   - 優化您的程式碼並考慮將任務分解為更小的操作。
+**我可以在多個平台上使用 Aspose.Slides for Python 嗎？**  
+是的，它與 Windows、macOS 和 Linux 跨平台相容。
 
-4. **在哪裡可以找到更多 Aspose.Slides Python 使用的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得詳細的指南和範例。
+**如何處理大型簡報而不出現效能問題？**  
+優化您的程式碼並考慮將任務分解為更小的操作。
 
-5. **安裝過程中遇到錯誤怎麼辦？**
-   - 檢查您的 Python 版本相容性並確保所有相依性都已正確安裝。
+**在哪裡可以找到更多 Aspose.Slides Python 使用的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得詳細的指南和範例。
+
+**安裝過程中遇到錯誤怎麼辦？**  
+檢查您的 Python 版本相容性並確保所有相依性都已正確安裝。
 
 ## 資源
 

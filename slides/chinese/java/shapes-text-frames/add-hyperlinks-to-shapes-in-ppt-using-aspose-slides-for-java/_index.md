@@ -176,20 +176,20 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 它是一个库，允许您使用 Java 以编程方式处理 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for Java？**  
+它是一个库，允许您使用 Java 以编程方式处理 PowerPoint 演示文稿。
 
-2. **如何向形状中的文本添加超链接？**
-   - 使用 `setHyperlinkClick` 方法应用于自选图形中的部分文本。
+**如何向形状中的文本添加超链接？**  
+使用 `setHyperlinkClick` 方法应用于自选图形中的部分文本。
 
-3. **我可以链接到外部 URL 吗？**
-   - 是的，您可以将任何有效的 URL 设置为形状文本的超链接目标。
+**我可以链接到外部 URL 吗？**  
+是的，您可以将任何有效的 URL 设置为形状文本的超链接目标。
 
-4. **如果我的演示文稿无法正确保存怎么办？**
-   - 确保输出目录可访问且可写。检查保存过程中是否存在异常。
+**如果我的演示文稿无法正确保存怎么办？**  
+确保输出目录可访问且可写。检查保存过程中是否存在异常。
 
-5. **如何管理 Aspose.Slides 许可证？**
-   - 通过 Aspose 网站获取临时或完整许可证，以解锁完整功能，而不受试用限制。
+**如何管理 Aspose.Slides 许可证？**  
+通过 Aspose 网站获取临时或完整许可证，以解锁完整功能，而不受试用限制。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

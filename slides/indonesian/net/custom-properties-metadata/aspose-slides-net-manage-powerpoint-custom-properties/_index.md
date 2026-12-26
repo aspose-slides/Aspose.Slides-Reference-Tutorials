@@ -144,16 +144,21 @@ Jelajahi lebih banyak fitur Aspose.Slides dengan mempelajari dokumentasinya yang
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan lihat bagaimana mereka memperlancar alur kerja Anda!
 
 ## Bagian FAQ
-1. **Apa itu properti kustom di PowerPoint?**
-   - Properti kustom adalah pasangan kunci-nilai yang menyimpan metadata tambahan tentang presentasi.
-2. **Bisakah Aspose.Slides digunakan untuk presentasi besar?**
-   - Ya, tetapi pertimbangkan tips kinerja untuk mengoptimalkan penggunaan sumber daya.
-3. **Apakah mungkin untuk menambahkan properti kustom baru?**
-   - Tentu saja! Anda dapat membuat dan mengatur properti kustom baru menggunakan `documentProperties.AddCustomPropertyValue`.
-4. **Bagaimana cara menangani kesalahan selama modifikasi properti?**
-   - Terapkan blok try-catch untuk mengelola pengecualian seperti masalah akses berkas atau operasi yang tidak valid.
-5. **Bisakah Aspose.Slides diintegrasikan dengan pustaka .NET lainnya?**
-   - Ya, ini dirancang untuk integrasi yang mulus dalam ekosistem .NET.
+
+**Apa itu properti kustom di PowerPoint?**  
+Properti kustom adalah pasangan kunci-nilai yang menyimpan metadata tambahan tentang presentasi.
+
+**Bisakah Aspose.Slides digunakan untuk presentasi besar?**  
+Ya, tetapi pertimbangkan tips kinerja untuk mengoptimalkan penggunaan sumber daya.
+
+**Apakah mungkin untuk menambahkan properti kustom baru?**  
+Tentu saja! Anda dapat membuat dan mengatur properti kustom baru menggunakan `documentProperties.AddCustomPropertyValue`.
+
+**Bagaimana cara menangani kesalahan selama modifikasi properti?**  
+Terapkan blok try-catch untuk mengelola pengecualian seperti masalah akses berkas atau operasi yang tidak valid.
+
+**Bisakah Aspose.Slides diintegrasikan dengan pustaka .NET lainnya?**  
+Ya, ini dirancang untuk integrasi yang mulus dalam ekosistem .NET.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -139,20 +139,20 @@ Aspose.Slides의 더 많은 기능을 알아보려면 포괄적인 설명서를 
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - .NET 환경에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+.NET 환경에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
 
-2. **같은 표 행에 여러 서식을 적용할 수 있나요?**
-   - 네, 다음과 같은 다양한 형식 설정을 쌓을 수 있습니다. `PortionFormat`, `ParagraphFormat`, 그리고 `TextFrameFormat`.
+**같은 표 행에 여러 서식을 적용할 수 있나요?**  
+네, 다음과 같은 다양한 형식 설정을 쌓을 수 있습니다. `PortionFormat`, `ParagraphFormat`, 그리고 `TextFrameFormat`.
 
-3. **Aspose.Slides는 무료로 사용할 수 있나요?**
-   - 무료 체험판을 시작하거나 평가 목적으로 임시 라이선스를 요청할 수 있습니다.
+**Aspose.Slides는 무료로 사용할 수 있나요?**  
+무료 체험판을 시작하거나 평가 목적으로 임시 라이선스를 요청할 수 있습니다.
 
-4. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 객체를 즉시 삭제하고 일괄 작업을 적용하여 메모리 사용을 최적화하는 것을 고려하세요.
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+객체를 즉시 삭제하고 일괄 작업을 적용하여 메모리 사용을 최적화하는 것을 고려하세요.
 
-5. **Aspose.Slides에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/slides/net/) 또는 그들의 것을 확인하세요 [지원 포럼](https://forum.aspose.com/c/slides/11).
+**Aspose.Slides에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/slides/net/) 또는 그들의 것을 확인하세요 [지원 포럼](https://forum.aspose.com/c/slides/11).
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Slides 참조](https://reference.aspose.com/slides/net/)

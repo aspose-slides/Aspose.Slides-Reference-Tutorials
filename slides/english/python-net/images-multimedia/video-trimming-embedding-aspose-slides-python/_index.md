@@ -138,16 +138,20 @@ You now have the knowledge to trim and embed videos into PowerPoint slides using
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A library that allows you to manipulate PowerPoint presentations programmatically using Python.
-2. **How do I get started with video trimming in Aspose.Slides?**
-   - Install Aspose.Slides, set up your environment as outlined above, and follow the implementation steps provided.
-3. **Can I trim any part of a video for my presentation?**
-   - Yes, by adjusting `trim_from_start` and `trim_from_end`, you can specify which sections to include in your presentation.
-4. **Are there limitations on video file sizes or formats?**
-   - While Aspose.Slides supports various video formats, be mindful of system resources when handling large files.
-5. **Where can I find more information about Aspose.Slides features?**
-   - Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and API references.
+**What is Aspose.Slides for Python?**  
+A library that allows you to manipulate PowerPoint presentations programmatically using Python.
+
+**How do I get started with video trimming in Aspose.Slides?**  
+Install Aspose.Slides, set up your environment as outlined above, and follow the implementation steps provided.
+
+**Can I trim any part of a video for my presentation?**  
+Yes, by adjusting `trim_from_start` and `trim_from_end`, you can specify which sections to include in your presentation.
+
+**Are there limitations on video file sizes or formats?**  
+While Aspose.Slides supports various video formats, be mindful of system resources when handling large files.
+
+**Where can I find more information about Aspose.Slides features?**  
+Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and API references.
 
 ## Resources
 

@@ -190,20 +190,20 @@ Explore additional features in the [Aspose.Slides documentation](https://referen
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - A powerful library for creating, editing, and converting PowerPoint presentations programmatically in Java applications.
+**What is Aspose.Slides for Java?**  
+A powerful library for creating, editing, and converting PowerPoint presentations programmatically in Java applications.
 
-2. **How do I install Aspose.Slides for Java using Maven?**
-   - Add the dependency to your `pom.xml` file as shown in the setup section above.
+**How do I install Aspose.Slides for Java using Maven?**  
+Add the dependency to your `pom.xml` file as shown in the setup section above.
 
-3. **Can I use Aspose.Slides without a license?**
-   - Yes, but with limitations. Consider obtaining a temporary or full license for advanced features.
+**Can I use Aspose.Slides without a license?**  
+Yes, but with limitations. Consider obtaining a temporary or full license for advanced features.
 
-4. **What is the purpose of the 3D effects in presentations?**
-   - To add depth and visual interest to your slides, making them more engaging.
+**What is the purpose of the 3D effects in presentations?**  
+To add depth and visual interest to your slides, making them more engaging.
 
-5. **How do I save my presentation as an image?**
-   - Use the `save` method on a slide object with the desired format.
+**How do I save my presentation as an image?**  
+Use the `save` method on a slide object with the desired format.
 
 ## Keyword Recommendations
 - "Aspose.Slides for Java"

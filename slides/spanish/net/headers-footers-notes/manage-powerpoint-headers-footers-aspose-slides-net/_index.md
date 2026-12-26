@@ -162,16 +162,20 @@ Te animamos a que pruebes a implementar estas soluciones en tus proyectos y comp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Es una biblioteca .NET para administrar presentaciones de PowerPoint mediante programación.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, hay una prueba gratuita disponible para probar las funciones antes de comprar una licencia.
-3. **¿Es posible actualizar los pies de página sólo en diapositivas individuales?**
-   - Sí, accediendo a cada diapositiva individualmente a través del `Slide` objeto y configuración del texto del pie de página utilizando `HeaderFooterManager`.
-4. **¿Cómo puedo aplicar diferentes encabezados para varias secciones de mi presentación?**
-   - Cree diapositivas maestras distintas para cada sección y personalice la configuración de su encabezado.
-5. **¿Puede Aspose.Slides manejar otros elementos de PowerPoint como animaciones?**
-   - Sí, Aspose.Slides proporciona soporte integral para administrar presentaciones, incluidas animaciones y contenido multimedia.
+**¿Qué es Aspose.Slides?**  
+Es una biblioteca .NET para administrar presentaciones de PowerPoint mediante programación.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, hay una prueba gratuita disponible para probar las funciones antes de comprar una licencia.
+
+**¿Es posible actualizar los pies de página sólo en diapositivas individuales?**  
+Sí, accediendo a cada diapositiva individualmente a través del `Slide` objeto y configuración del texto del pie de página utilizando `HeaderFooterManager`.
+
+**¿Cómo puedo aplicar diferentes encabezados para varias secciones de mi presentación?**  
+Cree diapositivas maestras distintas para cada sección y personalice la configuración de su encabezado.
+
+**¿Puede Aspose.Slides manejar otros elementos de PowerPoint como animaciones?**  
+Sí, Aspose.Slides proporciona soporte integral para administrar presentaciones, incluidas animaciones y contenido multimedia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

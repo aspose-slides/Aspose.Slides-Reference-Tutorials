@@ -137,20 +137,20 @@ Seguendo questa guida, hai personalizzato con successo un nodo SmartArt con un'i
 
 ## Sezione FAQ
 
-1. **Come posso modificare la dimensione dell'immagine del punto elenco?**
-   - Regolare il `Stretch` modalità per adattare le immagini a dimensioni diverse o ridimensionarle manualmente prima di aggiungerle.
+**Come posso modificare la dimensione dell'immagine del punto elenco?**  
+Regolare il `Stretch` modalità per adattare le immagini a dimensioni diverse o ridimensionarle manualmente prima di aggiungerle.
 
-2. **Quali formati di file sono supportati per i punti elenco personalizzati?**
-   - Sono supportati i formati più comuni, come JPEG, PNG e BMP; assicura la compatibilità convertendo i file secondo necessità.
+**Quali formati di file sono supportati per i punti elenco personalizzati?**  
+Sono supportati i formati più comuni, come JPEG, PNG e BMP; assicura la compatibilità convertendo i file secondo necessità.
 
-3. **Posso applicare questa personalizzazione a tutti i nodi in un elemento grafico SmartArt?**
-   - Sì, iterare `smart.AllNodes` e applicare impostazioni simili a ciascun nodo.
+**Posso applicare questa personalizzazione a tutti i nodi in un elemento grafico SmartArt?**  
+Sì, iterare `smart.AllNodes` e applicare impostazioni simili a ciascun nodo.
 
-4. **Cosa devo fare se la mia immagine non si carica?**
-   - Verificare che il percorso del file sia corretto e che l'immagine sia presente in quella posizione.
+**Cosa devo fare se la mia immagine non si carica?**  
+Verificare che il percorso del file sia corretto e che l'immagine sia presente in quella posizione.
 
-5. **Come posso personalizzare ulteriormente la mia grafica SmartArt?**
-   - Esplora altre proprietà di `ISmartArt` E `ISmartArtNode` per regolare colori, stili e altro ancora.
+**Come posso personalizzare ulteriormente la mia grafica SmartArt?**  
+Esplora altre proprietà di `ISmartArt` E `ISmartArtNode` per regolare colori, stili e altro ancora.
 
 ## Risorse
 

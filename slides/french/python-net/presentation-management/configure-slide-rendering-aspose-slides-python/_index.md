@@ -144,16 +144,21 @@ Envisagez d'explorer d'autres fonctionnalités d'Aspose.Slides, comme les transi
 **Appel à l'action**Essayez ces techniques dans vos projets dès aujourd'hui ! Partagez vos expériences et les difficultés rencontrées.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre projet.
-2. **Puis-je modifier les paramètres de police pour des diapositives spécifiques uniquement ?**
-   - Oui, appliquez les options de rendu par diapositive dans la boucle gérant chaque diapositive.
-3. **Quels sont les problèmes courants lors de l’enregistrement d’images de diapositives ?**
-   - Assurez-vous que les chemins existent et vérifiez que vous disposez des autorisations d’écriture dans le répertoire de sortie.
-4. **Comment obtenir une licence temporaire pour Aspose.Slides ?**
-   - Visitez le site officiel pour demander une licence d'essai gratuite de 30 jours.
-5. **Puis-je rendre des diapositives dans des formats autres que des images ?**
-   - Absolument, explorez des options comme l'exportation PDF en utilisant `pres.save()` avec différents formats.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre projet.
+
+**Puis-je modifier les paramètres de police pour des diapositives spécifiques uniquement ?**  
+Oui, appliquez les options de rendu par diapositive dans la boucle gérant chaque diapositive.
+
+**Quels sont les problèmes courants lors de l’enregistrement d’images de diapositives ?**  
+Assurez-vous que les chemins existent et vérifiez que vous disposez des autorisations d’écriture dans le répertoire de sortie.
+
+**Comment obtenir une licence temporaire pour Aspose.Slides ?**  
+Visitez le site officiel pour demander une licence d'essai gratuite de 30 jours.
+
+**Puis-je rendre des diapositives dans des formats autres que des images ?**  
+Absolument, explorez des options comme l'exportation PDF en utilisant `pres.save()` avec différents formats.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

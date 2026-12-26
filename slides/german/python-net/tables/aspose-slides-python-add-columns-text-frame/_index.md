@@ -133,16 +133,21 @@ Sie sollten nun gut verstehen, wie Sie mit Aspose.Slides für Python Spalten in 
 **Nächste Schritte**: Versuchen Sie, diese Lösung in einem Ihrer Projekte zu implementieren, und erkunden Sie die erweiterten Anpassungsoptionen, die in Aspose.Slides verfügbar sind.
 
 ## FAQ-Bereich
-1. **Kann ich mehr als zwei Spalten hinzufügen?**
-   - Ja, anpassen `column_count` an jede gewünschte Nummer.
-2. **Was ist, wenn mein Text nicht gut passt?**
-   - Ändern Sie die Formgröße oder verringern Sie die Schriftgröße für eine bessere Passform.
-3. **Benötige ich für alle Funktionen eine Lizenz?**
-   - Während einige Funktionen im Testmodus verfügbar sind, wird für den Produktionseinsatz eine Volllizenz empfohlen.
-4. **Kann ich dies in andere Python-Bibliotheken integrieren?**
-   - Absolut! Aspose.Slides funktioniert gut mit anderen Datenverarbeitungs- und Präsentationsbibliotheken.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/slides/11) oder schlagen Sie in der umfassenden Dokumentation nach, um Hilfe zu erhalten.
+
+**Kann ich mehr als zwei Spalten hinzufügen?**  
+Ja, anpassen `column_count` an jede gewünschte Nummer.
+
+**Was ist, wenn mein Text nicht gut passt?**  
+Ändern Sie die Formgröße oder verringern Sie die Schriftgröße für eine bessere Passform.
+
+**Benötige ich für alle Funktionen eine Lizenz?**  
+Während einige Funktionen im Testmodus verfügbar sind, wird für den Produktionseinsatz eine Volllizenz empfohlen.
+
+**Kann ich dies in andere Python-Bibliotheken integrieren?**  
+Absolut! Aspose.Slides funktioniert gut mit anderen Datenverarbeitungs- und Präsentationsbibliotheken.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/slides/11) oder schlagen Sie in der umfassenden Dokumentation nach, um Hilfe zu erhalten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

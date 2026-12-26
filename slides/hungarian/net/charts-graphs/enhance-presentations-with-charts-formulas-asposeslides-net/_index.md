@@ -148,20 +148,21 @@ Az optimális teljesítmény biztosítása érdekében:
 Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre PowerPoint prezentációkat diagramokkal és képletekkel az Aspose.Slides for .NET segítségével. Ezen feladatok automatizálásával időt takaríthatsz meg, és jelentősen javíthatod prezentációid minőségét. Érdemes lehet az Aspose.Slides további funkcióit is felfedezni, hogy még több lehetőséget kiaknázhass a prezentációautomatizálási erőfeszítéseidben.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-fájlok programozott létrehozását, szerkesztését és kezelését.
 
-2. **Használhatom az Aspose.Slides-t a .NET Framework bármely verziójával?**
-   - Igen, több verziót is támogat, beleértve a .NET Core-t is.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-fájlok programozott létrehozását, szerkesztését és kezelését.
 
-3. **Hogyan kezelhetem az összetett képleteket a diagramokban?**
-   - Használd a `CalculateFormulas` módszert a képlet beállítása után a pontos számítások biztosítása érdekében.
+**Használhatom az Aspose.Slides-t a .NET Framework bármely verziójával?**  
+Igen, több verziót is támogat, beleértve a .NET Core-t is.
 
-4. **Mi a legjobb módja a memória kezelésének az Aspose.Slides használatakor?**
-   - Használd `using` utasítások az objektumok automatikus megsemmisítésére és a nagy objektumfoglalások minimalizálására.
+**Hogyan kezelhetem az összetett képleteket a diagramokban?**  
+Használd a `CalculateFormulas` módszert a képlet beállítása után a pontos számítások biztosítása érdekében.
 
-5. **Lehetséges az Aspose.Slides integrálása más rendszerekkel?**
-   - Igen, automatizálhatja az adatok adatbázisokból vagy API-kból történő lekérését, és beépítheti azokat a prezentációkba.
+**Mi a legjobb módja a memória kezelésének az Aspose.Slides használatakor?**  
+Használd `using` utasítások az objektumok automatikus megsemmisítésére és a nagy objektumfoglalások minimalizálására.
+
+**Lehetséges az Aspose.Slides integrálása más rendszerekkel?**  
+Igen, automatizálhatja az adatok adatbázisokból vagy API-kból történő lekérését, és beépítheti azokat a prezentációkba.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -157,16 +157,21 @@ Xin chúc mừng vì đã tạo biểu đồ phễu với Aspose.Slides cho Pyth
 **Kêu gọi hành động**:Hãy thử áp dụng giải pháp này vào dự án thuyết trình tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tạo biểu đồ phễu cho nhiều slide không?**
-   - Có, hãy lặp lại quy trình tạo biểu đồ trên các slide khác nhau nếu cần.
-2. **Làm thế nào để cập nhật dữ liệu một cách linh hoạt?**
-   - Truy cập và sửa đổi các ô trong bảng tính trước khi thêm chúng vào chuỗi.
-3. **Có giới hạn số lượng danh mục không?**
-   - Mặc dù giới hạn thực tế phụ thuộc vào khả năng đọc của bản trình bày, Aspose.Slides hỗ trợ danh sách danh mục mở rộng.
-4. **Có những loại biểu đồ nào trong Aspose.Slides?**
-   - Aspose.Slides cung cấp nhiều biểu đồ khác nhau như biểu đồ thanh, biểu đồ đường, biểu đồ tròn và nhiều biểu đồ khác. Kiểm tra [Các loại biểu đồ của Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Tôi phải xử lý lỗi như thế nào trong quá trình tạo biểu đồ?**
-   - Sử dụng khối try-except để phát hiện và gỡ lỗi ngoại lệ một cách hiệu quả.
+
+**Tôi có thể tạo biểu đồ phễu cho nhiều slide không?**  
+Có, hãy lặp lại quy trình tạo biểu đồ trên các slide khác nhau nếu cần.
+
+**Làm thế nào để cập nhật dữ liệu một cách linh hoạt?**  
+Truy cập và sửa đổi các ô trong bảng tính trước khi thêm chúng vào chuỗi.
+
+**Có giới hạn số lượng danh mục không?**  
+Mặc dù giới hạn thực tế phụ thuộc vào khả năng đọc của bản trình bày, Aspose.Slides hỗ trợ danh sách danh mục mở rộng.
+
+**Có những loại biểu đồ nào trong Aspose.Slides?**  
+Aspose.Slides cung cấp nhiều biểu đồ khác nhau như biểu đồ thanh, biểu đồ đường, biểu đồ tròn và nhiều biểu đồ khác. Kiểm tra [Các loại biểu đồ của Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình tạo biểu đồ?**  
+Sử dụng khối try-except để phát hiện và gỡ lỗi ngoại lệ một cách hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

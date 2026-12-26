@@ -147,16 +147,20 @@ Készen állsz arra, hogy automatizáld a prezentációid szerkesztését? Haszn
 
 ## GYIK szekció
 
-1. **Módosíthatom a szöveget a csomópontokban több dián egyszerre?**
-   - Igen, az egyes diák alakzatain végighaladva alkalmazza a szükséges módosításokat.
-2. **Hogyan kezelhetem a különböző SmartArt-elrendezéseket?**
-   - Használja a megfelelő `SmartArtLayoutType` amikor SmartArt-grafikát adsz hozzá.
-3. **Mi van, ha a prezentációm jelszóval védett?**
-   - Győződjön meg arról, hogy rendelkezik a megfelelő jelszóval vagy jogosultságokkal a prezentáció módosításához.
-4. **Lehetséges más elemekben lévő szöveget módosítani az Aspose.Slides használatával?**
-   - Abszolút! Az Aspose.Slides segítségével szövegdobozokat, diagramokat és egyebeket is manipulálhatsz.
-5. **Mi történik, ha elfelejtem megszabadulni a Presentation objektumomtól?**
-   - A megsemmisítés elmulasztása memóriaszivárgást okozhat, ezért mindig gondoskodjon az erőforrások felszabadításáról.
+**Módosíthatom a szöveget a csomópontokban több dián egyszerre?**  
+Igen, az egyes diák alakzatain végighaladva alkalmazza a szükséges módosításokat.
+
+**Hogyan kezelhetem a különböző SmartArt-elrendezéseket?**  
+Használja a megfelelő `SmartArtLayoutType` amikor SmartArt-grafikát adsz hozzá.
+
+**Mi van, ha a prezentációm jelszóval védett?**  
+Győződjön meg arról, hogy rendelkezik a megfelelő jelszóval vagy jogosultságokkal a prezentáció módosításához.
+
+**Lehetséges más elemekben lévő szöveget módosítani az Aspose.Slides használatával?**  
+Abszolút! Az Aspose.Slides segítségével szövegdobozokat, diagramokat és egyebeket is manipulálhatsz.
+
+**Mi történik, ha elfelejtem megszabadulni a Presentation objektumomtól?**  
+A megsemmisítés elmulasztása memóriaszivárgást okozhat, ezért mindig gondoskodjon az erőforrások felszabadításáról.
 
 ## Erőforrás
 

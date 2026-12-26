@@ -149,16 +149,20 @@ Du har nu lärt dig hur man konverterar PPTX-filer till HTML med hjälp av Aspos
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora presentationer?**
-   - Överväg att dela upp dem i mindre sektioner för att optimera laddningstiderna.
-2. **Kan jag konvertera PPTX-filer till andra format med Aspose.Slides?**
-   - Ja, Aspose.Slides stöder flera utdataformat, inklusive PDF- och bildformat.
-3. **Vad händer om min utdatakatalog inte är skrivbar?**
-   - Se till att din applikation har nödvändiga behörigheter eller hantera undantag på rätt sätt.
-4. **Hur kan jag felsöka konverteringsproblem?**
-   - Kontrollera vanliga fel som felkonfigurationer av filsökvägar eller resursbegränsningar.
-5. **Är Aspose.Slides Java kompatibelt med alla Java-versioner?**
-   - Den stöder flera JDK-versioner, men verifiera kompatibiliteten med din specifika miljö.
+**Hur hanterar jag stora presentationer?**  
+Överväg att dela upp dem i mindre sektioner för att optimera laddningstiderna.
+
+**Kan jag konvertera PPTX-filer till andra format med Aspose.Slides?**  
+Ja, Aspose.Slides stöder flera utdataformat, inklusive PDF- och bildformat.
+
+**Vad händer om min utdatakatalog inte är skrivbar?**  
+Se till att din applikation har nödvändiga behörigheter eller hantera undantag på rätt sätt.
+
+**Hur kan jag felsöka konverteringsproblem?**  
+Kontrollera vanliga fel som felkonfigurationer av filsökvägar eller resursbegränsningar.
+
+**Är Aspose.Slides Java kompatibelt med alla Java-versioner?**  
+Den stöder flera JDK-versioner, men verifiera kompatibiliteten med din specifika miljö.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

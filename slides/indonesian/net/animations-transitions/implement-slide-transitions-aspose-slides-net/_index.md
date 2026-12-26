@@ -126,16 +126,21 @@ Kini Anda memiliki keterampilan untuk menerapkan transisi slide menggunakan Aspo
 - Integrasikan Aspose.Slides ke dalam proyek atau sistem yang lebih besar.
 
 ## Bagian FAQ
-1. **Bisakah saya menerapkan beberapa jenis transisi pada satu slide?**
-   - Ya, konfigurasikan beberapa efek secara hemat demi kejelasan.
-2. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Mendukung banyak kerangka kerja; periksa panduan kompatibilitas di situs web mereka.
-3. **Bagaimana cara menangani pengecualian saat menyimpan presentasi?**
-   - Gunakan blok try-catch untuk mengelola kesalahan terkait file selama runtime.
-4. **Apa saja fitur lanjutan di Aspose.Slides?**
-   - Jelajahi integrasi bagan, elemen multimedia, dan animasi khusus.
-5. **Di mana saya dapat menemukan sumber daya atau dukungan tambahan?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan komunitas atau periksa dokumentasi mereka di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
+
+**Bisakah saya menerapkan beberapa jenis transisi pada satu slide?**  
+Ya, konfigurasikan beberapa efek secara hemat demi kejelasan.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Mendukung banyak kerangka kerja; periksa panduan kompatibilitas di situs web mereka.
+
+**Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Gunakan blok try-catch untuk mengelola kesalahan terkait file selama runtime.
+
+**Apa saja fitur lanjutan di Aspose.Slides?**  
+Jelajahi integrasi bagan, elemen multimedia, dan animasi khusus.
+
+**Di mana saya dapat menemukan sumber daya atau dukungan tambahan?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan komunitas atau periksa dokumentasi mereka di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 
 ## Sumber daya
 - **Dokumentasi:** Akses panduan dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).

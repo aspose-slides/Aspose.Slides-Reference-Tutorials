@@ -155,20 +155,20 @@ Om uw begrip te verdiepen, kunt u meer functies van Aspose.Slides verkennen door
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn SmartArt-knooppunten correct worden bijgewerkt?**
-   Zorg ervoor dat u over elk knooppunt itereert, de eigenschappen ervan ophaalt en deze indien nodig binnen de lusstructuur bijwerkt.
+**Hoe zorg ik ervoor dat mijn SmartArt-knooppunten correct worden bijgewerkt?**  
+Zorg ervoor dat u over elk knooppunt itereert, de eigenschappen ervan ophaalt en deze indien nodig binnen de lusstructuur bijwerkt.
 
-2. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   Ja, het is ontworpen om grote bestanden effectief te beheren. Het is echter essentieel om uw code te optimaliseren voor betere prestaties.
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, het is ontworpen om grote bestanden effectief te beheren. Het is echter essentieel om uw code te optimaliseren voor betere prestaties.
 
-3. **Wat moet ik doen als mijn SmartArt-vorm niet wordt herkend door Aspose.Slides?**
-   Zorg ervoor dat u de juiste versie van Aspose.Slides gebruikt die de PowerPoint-functies ondersteunt die u nodig hebt.
+**Wat moet ik doen als mijn SmartArt-vorm niet wordt herkend door Aspose.Slides?**  
+Zorg ervoor dat u de juiste versie van Aspose.Slides gebruikt die de PowerPoint-functies ondersteunt die u nodig hebt.
 
-4. **Hoe pas ik het uiterlijk van SmartArt-vormen aan?**
-   Gebruik methoden die worden aangeboden door `ISmartArt` om stijlen, kleuren en lay-outs programmatisch te wijzigen.
+**Hoe pas ik het uiterlijk van SmartArt-vormen aan?**  
+Gebruik methoden die worden aangeboden door `ISmartArt` om stijlen, kleuren en lay-outs programmatisch te wijzigen.
 
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   Bezoek [Aspose's forum](https://forum.aspose.com/c/slides/11) voor gemeenschaps- en professionele ondersteuning.
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek [Aspose's forum](https://forum.aspose.com/c/slides/11) voor gemeenschaps- en professionele ondersteuning.
 
 ## Bronnen
 

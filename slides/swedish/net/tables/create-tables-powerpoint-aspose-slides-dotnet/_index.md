@@ -146,16 +146,21 @@ Grattis! Nu vet du hur du skapar och anpassar tabeller i PowerPoint med Aspose.S
 - Försök att integrera Aspose.Slides i ett större projekt eller program.
 
 ## FAQ-sektion
-1. **Kan jag ändra tabellformat dynamiskt?**
-   - Ja, du kan ändra tabellegenskaper i kod innan du sparar presentationen.
-2. **Är det möjligt att sammanfoga fler än två celler?**
-   - Absolut. Justera indexen i `MergeCells` för bredare intervall.
-3. **Vad händer om jag stöter på ett körtidsfel med Aspose.Slides?**
-   - Se till att alla beroenden är korrekt installerade och kontrollera [Asposes supportforum](https://forum.aspose.com/c/slides/11) för lösningar.
-4. **Hur kan jag formatera text i tabellceller?**
-   - Använd `TextFrame` egenskapen för en cell för att tillämpa teckensnittsstilar, storlekar och färger.
-5. **Finns det begränsningar för tabellstorlek med Aspose.Slides?**
-   - Även om Aspose.Slides hanterar stora presentationer bra, bör du alltid testa prestandan med dina specifika datamängder.
+
+**Kan jag ändra tabellformat dynamiskt?**  
+Ja, du kan ändra tabellegenskaper i kod innan du sparar presentationen.
+
+**Är det möjligt att sammanfoga fler än två celler?**  
+Absolut. Justera indexen i `MergeCells` för bredare intervall.
+
+**Vad händer om jag stöter på ett körtidsfel med Aspose.Slides?**  
+Se till att alla beroenden är korrekt installerade och kontrollera [Asposes supportforum](https://forum.aspose.com/c/slides/11) för lösningar.
+
+**Hur kan jag formatera text i tabellceller?**  
+Använd `TextFrame` egenskapen för en cell för att tillämpa teckensnittsstilar, storlekar och färger.
+
+**Finns det begränsningar för tabellstorlek med Aspose.Slides?**  
+Även om Aspose.Slides hanterar stora presentationer bra, bör du alltid testa prestandan med dina specifika datamängder.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

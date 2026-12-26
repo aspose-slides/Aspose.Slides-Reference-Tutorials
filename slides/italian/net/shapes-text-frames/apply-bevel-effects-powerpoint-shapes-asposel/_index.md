@@ -162,16 +162,21 @@ In questo tutorial abbiamo esplorato come applicare effetti smussati alle forme 
 - Esplora le funzionalità aggiuntive di Aspose.Slides per avere ancora più opzioni di personalizzazione.
 
 ## Sezione FAQ
-1. **Posso applicare effetti smussati a qualsiasi forma?**
-   Sì, puoi applicare effetti smussati alla maggior parte delle forme supportate da Aspose.Slides.
-2. **Quali sono i requisiti di sistema per utilizzare Aspose.Slides?**
-   È necessario .NET Framework o Core e un IDE compatibile come Visual Studio.
-3. **Come posso gestire le licenze per Aspose.Slides?**
-   Gestisci la tua licenza tramite [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) oppure acquistare la versione completa dal loro sito.
-4. **C'è supporto disponibile se riscontro problemi?**
-   Sì, visita il [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
-5. **Aspose.Slides può essere integrato con altri sistemi?**
-   Sì, può essere utilizzato insieme a varie applicazioni e servizi .NET per migliorarne le funzionalità.
+
+**Posso applicare effetti smussati a qualsiasi forma?**  
+Sì, puoi applicare effetti smussati alla maggior parte delle forme supportate da Aspose.Slides.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Slides?**  
+È necessario .NET Framework o Core e un IDE compatibile come Visual Studio.
+
+**Come posso gestire le licenze per Aspose.Slides?**  
+Gestisci la tua licenza tramite [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) oppure acquistare la versione completa dal loro sito.
+
+**C'è supporto disponibile se riscontro problemi?**  
+Sì, visita il [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
+
+**Aspose.Slides può essere integrato con altri sistemi?**  
+Sì, può essere utilizzato insieme a varie applicazioni e servizi .NET per migliorarne le funzionalità.
 
 ## Risorse
 - **Documentazione:** Esplora le guide dettagliate su [Documentazione di Aspose Slides](https://reference.aspose.com/slides/net/).

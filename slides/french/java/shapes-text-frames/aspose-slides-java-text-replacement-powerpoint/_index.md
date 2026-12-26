@@ -125,16 +125,21 @@ En suivant ce guide, vous maîtrisez désormais les compétences nécessaires po
 **Prochaines étapes**: Explorez d’autres fonctionnalités d’Aspose.Slides, telles que le clonage de diapositives ou l’ajout d’animations, pour améliorer davantage vos présentations.
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Slides ?**
-   - Commencez par configurer la bibliothèque dans votre projet Java via Maven, Gradle ou téléchargement direct.
-2. **Puis-je remplacer du texte sur plusieurs diapositives ?**
-   - Oui, parcourez toutes les diapositives et appliquez la même logique à chacune d’elles.
-3. **Que faire si une diapositive ne comporte pas d’espaces réservés ?**
-   - Vérifiez pour `null` valeurs dans `getPlaceholder()` avant de tenter de remplacer du texte.
-4. **Comment gérer différents formats de fichiers ?**
-   - Aspose.Slides prend en charge divers formats PowerPoint ; assurez-vous d'enregistrer avec le format correct en utilisant `SaveFormat`.
-5. **Y a-t-il une limite au nombre de diapositives que je peux traiter ?**
-   - Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources de votre système.
+
+**Comment démarrer avec Aspose.Slides ?**  
+Commencez par configurer la bibliothèque dans votre projet Java via Maven, Gradle ou téléchargement direct.
+
+**Puis-je remplacer du texte sur plusieurs diapositives ?**  
+Oui, parcourez toutes les diapositives et appliquez la même logique à chacune d’elles.
+
+**Que faire si une diapositive ne comporte pas d’espaces réservés ?**  
+Vérifiez pour `null` valeurs dans `getPlaceholder()` avant de tenter de remplacer du texte.
+
+**Comment gérer différents formats de fichiers ?**  
+Aspose.Slides prend en charge divers formats PowerPoint ; assurez-vous d'enregistrer avec le format correct en utilisant `SaveFormat`.
+
+**Y a-t-il une limite au nombre de diapositives que je peux traiter ?**  
+Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources de votre système.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

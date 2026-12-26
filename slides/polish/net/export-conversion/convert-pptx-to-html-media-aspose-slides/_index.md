@@ -140,20 +140,20 @@ Gotowy, aby to wypróbować? Zacznij od zastosowania tych technik w projekcie i 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Biblioteka umożliwiająca programowe tworzenie, edycję i konwersję plików PowerPoint w aplikacjach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programowe tworzenie, edycję i konwersję plików PowerPoint w aplikacjach .NET.
 
-2. **Jak postępować z dużymi plikami PPTX podczas konwersji?**
-   - Optymalizuj zawartość multimedialną i stosuj efektywne praktyki zarządzania pamięcią.
+**Jak postępować z dużymi plikami PPTX podczas konwersji?**  
+Optymalizuj zawartość multimedialną i stosuj efektywne praktyki zarządzania pamięcią.
 
-3. **Czy mogę dodatkowo dostosować wynik HTML?**
-   - Tak, używanie niestandardowych kontrolerów pozwala na szeroką personalizację wyników HTML.
+**Czy mogę dodatkowo dostosować wynik HTML?**  
+Tak, używanie niestandardowych kontrolerów pozwala na szeroką personalizację wyników HTML.
 
-4. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
 
-5. **Czy można zautomatyzować proces konwersji w trybie wsadowym?**
-   - Oczywiście, możesz utworzyć skrypt konwersji wielu plików za pomocą pętli lub harmonogramów zadań.
+**Czy można zautomatyzować proces konwersji w trybie wsadowym?**  
+Oczywiście, możesz utworzyć skrypt konwersji wielu plików za pomocą pętli lub harmonogramów zadań.
 
 ## Zasoby
 

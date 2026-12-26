@@ -173,16 +173,21 @@ Sie sollten nun gut verstehen, wie Sie mit Aspose.Slides für Java Untertitel zu
 Bereit, Ihre Fähigkeiten zu erweitern? Setzen Sie diese Techniken noch heute in Ihren Projekten ein!
 
 ## FAQ-Bereich
-1. **Was ist die neueste Version von Aspose.Slides für Java?**
-   - Die neueste Version dieses Handbuchs ist 25.4, aber überprüfen Sie [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/java/) für Updates.
-2. **Wie gehe ich mit großen Videodateien mit Untertiteln in PowerPoint um?**
-   - Verwenden Sie gepufferte Streams und optimieren Sie Dateipfade, um den Speicher effektiv zu verwalten.
-3. **Kann ich einem einzelnen VideoFrame mehrere Untertitelspuren hinzufügen?**
-   - Ja, Aspose.Slides unterstützt das Hinzufügen mehrerer Untertitelspuren, um die Zugänglichkeit der Inhalte zu verbessern.
-4. **Welche Formate werden für Untertiteldateien unterstützt?**
-   - Es wird hauptsächlich das VTT-Format verwendet, stellen Sie jedoch sicher, dass die Kompatibilität mit Ihren Präsentationsanforderungen gegeben ist.
-5. **Gibt es Unterstützung für verschiedene Sprachen in Untertiteln mit Aspose.Slides?**
-   - Ja, Sie können mehrsprachige Untertitel direkt in Ihre Videobilder einbetten.
+
+**Was ist die neueste Version von Aspose.Slides für Java?**  
+Die neueste Version dieses Handbuchs ist 25.4, aber überprüfen Sie [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/java/) für Updates.
+
+**Wie gehe ich mit großen Videodateien mit Untertiteln in PowerPoint um?**  
+Verwenden Sie gepufferte Streams und optimieren Sie Dateipfade, um den Speicher effektiv zu verwalten.
+
+**Kann ich einem einzelnen VideoFrame mehrere Untertitelspuren hinzufügen?**  
+Ja, Aspose.Slides unterstützt das Hinzufügen mehrerer Untertitelspuren, um die Zugänglichkeit der Inhalte zu verbessern.
+
+**Welche Formate werden für Untertiteldateien unterstützt?**  
+Es wird hauptsächlich das VTT-Format verwendet, stellen Sie jedoch sicher, dass die Kompatibilität mit Ihren Präsentationsanforderungen gegeben ist.
+
+**Gibt es Unterstützung für verschiedene Sprachen in Untertiteln mit Aspose.Slides?**  
+Ja, Sie können mehrsprachige Untertitel direkt in Ihre Videobilder einbetten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/java/)

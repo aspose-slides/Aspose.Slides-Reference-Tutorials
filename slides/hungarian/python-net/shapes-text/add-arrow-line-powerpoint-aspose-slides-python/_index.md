@@ -147,16 +147,21 @@ Kísérletezz különböző stílusokkal és konfigurációkkal, hogy megtaláld
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben, és tapasztald meg a hatását első kézből!
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni a vonal színét?**
-   - Módosítás `shape.line_format.fill_format.solid_fill_color.color` bármilyen kívánt `drawing.Color`.
-2. **Hozzáadhatok több nyíl alakú vonalat egy dián?**
-   - Igen, ismételje meg a folyamatot minden hozzáadni kívánt sorhoz.
-3. **Lehetséges egyszerre különböző nyílhegystílusokat használni?**
-   - Természetesen! A sor mindkét végén különálló stílusokat és hosszúságokat állíthatsz be.
-4. **Mi van, ha a prezentációs fájlom nagy?**
-   - A jobb teljesítmény érdekében érdemes lehet összetett prezentációkat kisebb fájlokra vagy részekre bontani.
-5. **Hogyan oldhatom meg az Aspose.Slides telepítésével kapcsolatos problémákat?**
-   - Győződjön meg róla, hogy a legújabb verzió van telepítve, ellenőrizze a kompatibilitást a Python verziójával, és a hibaelhárítási tippekért tekintse meg a hivatalos dokumentációt.
+
+**Hogyan tudom megváltoztatni a vonal színét?**  
+Módosítás `shape.line_format.fill_format.solid_fill_color.color` bármilyen kívánt `drawing.Color`.
+
+**Hozzáadhatok több nyíl alakú vonalat egy dián?**  
+Igen, ismételje meg a folyamatot minden hozzáadni kívánt sorhoz.
+
+**Lehetséges egyszerre különböző nyílhegystílusokat használni?**  
+Természetesen! A sor mindkét végén különálló stílusokat és hosszúságokat állíthatsz be.
+
+**Mi van, ha a prezentációs fájlom nagy?**  
+A jobb teljesítmény érdekében érdemes lehet összetett prezentációkat kisebb fájlokra vagy részekre bontani.
+
+**Hogyan oldhatom meg az Aspose.Slides telepítésével kapcsolatos problémákat?**  
+Győződjön meg róla, hogy a legújabb verzió van telepítve, ellenőrizze a kompatibilitást a Python verziójával, és a hibaelhárítási tippekért tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

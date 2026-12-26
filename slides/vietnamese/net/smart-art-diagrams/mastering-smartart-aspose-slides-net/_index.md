@@ -127,16 +127,21 @@ Thử nghiệm thêm bằng cách khám phá các kiểu bố cục khác và t�
 Tại sao không thử áp dụng những kỹ thuật này vào bài thuyết trình tiếp theo của bạn? Hãy chia sẻ kết quả hoặc bất kỳ thách thức nào bạn gặp phải—chúng tôi rất muốn lắng nghe ý kiến của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa bố cục BasicBlockList và BasicProcess là gì?**
-   - `BasicBlockList` là lý tưởng cho các điểm bullet đơn giản, trong khi `BasicProcess` phù hợp với quy trình từng bước.
-2. **Tôi có thể thay đổi màu SmartArt bằng Aspose.Slides không?**
-   - Có, bạn có thể tùy chỉnh màu sắc thông qua thuộc tính của đối tượng SmartArt.
-3. **Làm thế nào để đảm bảo hiệu suất tối ưu khi làm việc với các bài thuyết trình lớn?**
-   - Xử lý các đối tượng đúng cách và theo dõi việc sử dụng bộ nhớ để duy trì hiệu quả.
-4. **Có cần phải có giấy phép cho mọi mục đích sử dụng Aspose.Slides không?**
-   - Cần có giấy phép tạm thời hoặc giấy phép đầy đủ cho mục đích sử dụng thương mại, không dùng thử.
-5. **Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
+
+**Sự khác biệt giữa bố cục BasicBlockList và BasicProcess là gì?**  
+`BasicBlockList` là lý tưởng cho các điểm bullet đơn giản, trong khi `BasicProcess` phù hợp với quy trình từng bước.
+
+**Tôi có thể thay đổi màu SmartArt bằng Aspose.Slides không?**  
+Có, bạn có thể tùy chỉnh màu sắc thông qua thuộc tính của đối tượng SmartArt.
+
+**Làm thế nào để đảm bảo hiệu suất tối ưu khi làm việc với các bài thuyết trình lớn?**  
+Xử lý các đối tượng đúng cách và theo dõi việc sử dụng bộ nhớ để duy trì hiệu quả.
+
+**Có cần phải có giấy phép cho mọi mục đích sử dụng Aspose.Slides không?**  
+Cần có giấy phép tạm thời hoặc giấy phép đầy đủ cho mục đích sử dụng thương mại, không dùng thử.
+
+**Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/slides/net/

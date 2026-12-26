@@ -100,16 +100,22 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be az Aspose.Slides-t 
 - Integrálja az Aspose.Slides-t más könyvtárakkal az átfogó alkalmazásmegoldások érdekében.
 Készen állsz, hogy a prezentációkezelésedet a következő szintre emeld? Kezdj el kísérletezni az Aspose.Slides-szal még ma!
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Telepítés pip-en keresztül: `pip install aspose.slides`.
-2. **Hozzáférhetek az elsőn kívüli diákhoz is?**
-   - Igen, diaindexek használatával bármely adott dia elérhető (pl. `pres.slides[1]` a második diához).
-3. **Mi van, ha a prezentációs fájlom elérési útja helytelen?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető; ellenőrizze az esetleges elgépeléseket vagy jogosultsági problémákat.
-4. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk kezelésekor?**
-   - A diák kötegelt feldolgozása, az erőforrások hatékony kezelése kontextuskezelők segítségével, és az alkalmazások teljesítményének monitorozása.
-5. **Hol találok további Aspose.Slides dokumentációt?**
-   - Látogassa meg a hivatalos [Aspose.Slides Pythonhoz dokumentáció](https://reference.aspose.com/slides/python-net/) részletesebb útmutatásért.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Telepítés pip-en keresztül: `pip install aspose.slides`.
+
+**Hozzáférhetek az elsőn kívüli diákhoz is?**  
+Igen, diaindexek használatával bármely adott dia elérhető (pl. `pres.slides[1]` a második diához).
+
+**Mi van, ha a prezentációs fájlom elérési útja helytelen?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető; ellenőrizze az esetleges elgépeléseket vagy jogosultsági problémákat.
+
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk kezelésekor?**  
+A diák kötegelt feldolgozása, az erőforrások hatékony kezelése kontextuskezelők segítségével, és az alkalmazások teljesítményének monitorozása.
+
+**Hol találok további Aspose.Slides dokumentációt?**  
+Látogassa meg a hivatalos [Aspose.Slides Pythonhoz dokumentáció](https://reference.aspose.com/slides/python-net/) részletesebb útmutatásért.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/slides/python-net/)

@@ -146,16 +146,20 @@ Pour une exploration plus approfondie, essayez d'implémenter des fonctionnalit�
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser pip : `pip install aspose.slides`.
-2. **Quel est le rôle des gestionnaires de contexte dans ce tutoriel ?**
-   - Les gestionnaires de contexte garantissent que les fichiers de présentation sont correctement fermés, évitant ainsi les fuites de ressources.
-3. **Puis-je modifier les formes SmartArt à l’aide d’Aspose.Slides ?**
-   - Oui, Aspose.Slides vous permet de modifier et de mettre à jour les éléments SmartArt par programmation.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez les diapositives par lots et utilisez des gestionnaires de contexte pour une gestion optimale des ressources.
-5. **Quels sont les conseils de dépannage courants lorsque vous travaillez avec Aspose.Slides ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects, gérez correctement les exceptions et vérifiez les problèmes de compatibilité entre les versions de la bibliothèque.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser pip : `pip install aspose.slides`.
+
+**Quel est le rôle des gestionnaires de contexte dans ce tutoriel ?**  
+Les gestionnaires de contexte garantissent que les fichiers de présentation sont correctement fermés, évitant ainsi les fuites de ressources.
+
+**Puis-je modifier les formes SmartArt à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides vous permet de modifier et de mettre à jour les éléments SmartArt par programmation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez les diapositives par lots et utilisez des gestionnaires de contexte pour une gestion optimale des ressources.
+
+**Quels sont les conseils de dépannage courants lorsque vous travaillez avec Aspose.Slides ?**  
+Assurez-vous que vos chemins de fichiers sont corrects, gérez correctement les exceptions et vérifiez les problèmes de compatibilité entre les versions de la bibliothèque.
 
 ## Ressources
 - **Documentation:** [Documentation Python des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

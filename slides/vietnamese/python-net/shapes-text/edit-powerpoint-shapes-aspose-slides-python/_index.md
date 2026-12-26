@@ -178,20 +178,20 @@ Hãy thử áp dụng những gì bạn đã học vào một dự án thực t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides`.
 
-2. **Tôi có thể chỉnh sửa hình dạng mà không làm thay đổi đường dẫn ban đầu của chúng không?**
-   - Có, bạn có thể chồng các đường dẫn mới trong khi vẫn giữ nguyên đường dẫn gốc.
+**Tôi có thể chỉnh sửa hình dạng mà không làm thay đổi đường dẫn ban đầu của chúng không?**  
+Có, bạn có thể chồng các đường dẫn mới trong khi vẫn giữ nguyên đường dẫn gốc.
 
-3. **Một số vấn đề thường gặp khi chỉnh sửa hình dạng hình học là gì?**
-   - Đảm bảo đường dẫn được định dạng chính xác và tương thích với kích thước trang chiếu.
+**Một số vấn đề thường gặp khi chỉnh sửa hình dạng hình học là gì?**  
+Đảm bảo đường dẫn được định dạng chính xác và tương thích với kích thước trang chiếu.
 
-4. **Tôi phải xử lý nhiều slide như thế nào?**
-   - Vòng lặp qua `pres.slides` để áp dụng thay đổi trên tất cả các slide.
+**Tôi phải xử lý nhiều slide như thế nào?**  
+Vòng lặp qua `pres.slides` để áp dụng thay đổi trên tất cả các slide.
 
-5. **Tôi có thể sử dụng ShapeUtil cho đồ họa không phải văn bản không?**
-   - Hoàn toàn có thể! Tạo hình dạng hoặc sơ đồ tùy chỉnh bằng các kỹ thuật tương tự.
+**Tôi có thể sử dụng ShapeUtil cho đồ họa không phải văn bản không?**  
+Hoàn toàn có thể! Tạo hình dạng hoặc sơ đồ tùy chỉnh bằng các kỹ thuật tương tự.
 
 ## Tài nguyên
 

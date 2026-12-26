@@ -139,20 +139,20 @@ Bu eğitimde, Java için Aspose.Slides'ı kullanarak sunum formatlarını etkili
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamaları içerisinde sunumları yönetmek için kapsamlı format desteği ve düzenleme yetenekleri sunan güçlü bir kütüphane.
+**Java için Aspose.Slides nedir?**  
+Java uygulamaları içerisinde sunumları yönetmek için kapsamlı format desteği ve düzenleme yetenekleri sunan güçlü bir kütüphane.
 
-2. **Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-   - Veritabanlarına, bulut hizmetlerine veya web uygulamalarına bağlanmak için API'leri kullanın veya işlevselliği dışa aktarın.
+**Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+Veritabanlarına, bulut hizmetlerine veya web uygulamalarına bağlanmak için API'leri kullanın veya işlevselliği dışa aktarın.
 
-3. **Aspose.Slides'ı ticari bir projede kullanabilir miyim?**
-   - Evet, uygun lisansı satın aldıktan sonra.
+**Aspose.Slides'ı ticari bir projede kullanabilir miyim?**  
+Evet, uygun lisansı satın aldıktan sonra.
 
-4. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX ve PPT gibi PowerPoint formatlarının yanı sıra PDF, ODP ve daha fazlasını destekler.
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX ve PPT gibi PowerPoint formatlarının yanı sıra PDF, ODP ve daha fazlasını destekler.
 
-5. **Dosyaları Aspose.Slides ile doğrulamanın performans üzerinde herhangi bir etkisi var mı?**
-   - Kullandığımız yaklaşım, tam dosya yüklemelerinden kaçınarak kaynak kullanımını en aza indirir.
+**Dosyaları Aspose.Slides ile doğrulamanın performans üzerinde herhangi bir etkisi var mı?**  
+Kullandığımız yaklaşım, tam dosya yüklemelerinden kaçınarak kaynak kullanımını en aza indirir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

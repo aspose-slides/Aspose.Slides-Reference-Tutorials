@@ -144,16 +144,20 @@ Ontdek de mogelijkheden nog verder door de uitgebreide documentatie van Aspose.S
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik pip: `pip install aspose.slides`.
-2. **Kan ik Aspose.Slides gebruiken zonder iets te kopen?**
-   - Ja, er is een gratis proefperiode beschikbaar.
-3. **Wat is het doel van het wijzigen van de vormbreedte in het aantal regels?**
-   - Als u de afmetingen van de vorm wijzigt, kan dit gevolgen hebben voor de tekstomloop en het aantal regels.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Beheer het geheugen door ongebruikte objecten weg te gooien en uw bibliotheek up-to-date te houden.
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik pip: `pip install aspose.slides`.
+
+**Kan ik Aspose.Slides gebruiken zonder iets te kopen?**  
+Ja, er is een gratis proefperiode beschikbaar.
+
+**Wat is het doel van het wijzigen van de vormbreedte in het aantal regels?**  
+Als u de afmetingen van de vorm wijzigt, kan dit gevolgen hebben voor de tekstomloop en het aantal regels.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Beheer het geheugen door ongebruikte objecten weg te gooien en uw bibliotheek up-to-date te houden.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
 
 ## Bronnen
 - **Documentatie**: [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

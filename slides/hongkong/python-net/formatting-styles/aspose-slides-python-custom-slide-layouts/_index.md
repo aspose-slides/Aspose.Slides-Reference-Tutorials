@@ -177,20 +177,20 @@ def save_presentation(pres, output_path):
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將其添加到您的環境中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將其添加到您的環境中。
 
-2. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，但有限制。考慮獲取臨時或完整許可證以擴展功能。
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，但有限制。考慮獲取臨時或完整許可證以擴展功能。
 
-3. **我可以添加哪些類型的佔位符？**
-   - 內容、文字（垂直）、圖表和表格佔位符均可使用。
+**我可以添加哪些類型的佔位符？**  
+內容、文字（垂直）、圖表和表格佔位符均可使用。
 
-4. **如何以不同的格式儲存我的簡報？**
-   - 使用 `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` 指定格式。
+**如何以不同的格式儲存我的簡報？**  
+使用 `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` 指定格式。
 
-5. **在哪裡可以找到有關 Aspose.Slides for Python 的更詳細文件？**
-   - 訪問 [Aspose 的文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和 API 參考。
+**在哪裡可以找到有關 Aspose.Slides for Python 的更詳細文件？**  
+訪問 [Aspose 的文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件:** [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

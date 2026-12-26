@@ -142,16 +142,20 @@ Hãy thử nghiệm nhiều bố cục slide khác nhau và các tính năng b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp SVG là gì?**
-   Tệp SVG (Đồ họa vectơ có thể mở rộng) chứa hình ảnh vectơ có thể thay đổi kích thước mà không làm giảm chất lượng, lý tưởng cho đồ họa chi tiết trong bài thuyết trình.
-2. **Tôi có thể chèn nhiều tệp SVG vào một bản trình bày không?**
-   Có, bạn có thể lặp qua nhiều đường dẫn SVG và thêm từng đường dẫn vào các slide khác nhau bằng phương pháp đã nêu.
-3. **Tôi phải xử lý các tệp SVG lớn như thế nào?**
-   Tối ưu hóa SVG của bạn bằng cách đơn giản hóa độ phức tạp của chúng hoặc nén chúng trước khi chèn.
-4. **Những lỗi thường gặp khi làm việc với Aspose.Slides cho Python là gì?**
-   Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, thiếu phụ thuộc và phiên bản thư viện không khớp.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   Có, chúng tôi có tài liệu chi tiết và diễn đàn cộng đồng hỗ trợ để hỗ trợ bạn.
+**Tệp SVG là gì?**  
+Tệp SVG (Đồ họa vectơ có thể mở rộng) chứa hình ảnh vectơ có thể thay đổi kích thước mà không làm giảm chất lượng, lý tưởng cho đồ họa chi tiết trong bài thuyết trình.
+
+**Tôi có thể chèn nhiều tệp SVG vào một bản trình bày không?**  
+Có, bạn có thể lặp qua nhiều đường dẫn SVG và thêm từng đường dẫn vào các slide khác nhau bằng phương pháp đã nêu.
+
+**Tôi phải xử lý các tệp SVG lớn như thế nào?**  
+Tối ưu hóa SVG của bạn bằng cách đơn giản hóa độ phức tạp của chúng hoặc nén chúng trước khi chèn.
+
+**Những lỗi thường gặp khi làm việc với Aspose.Slides cho Python là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, thiếu phụ thuộc và phiên bản thư viện không khớp.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, chúng tôi có tài liệu chi tiết và diễn đàn cộng đồng hỗ trợ để hỗ trợ bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

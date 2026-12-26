@@ -161,17 +161,20 @@ Essayez d’implémenter ces solutions dans votre prochain projet et découvrez 
 
 ## Section FAQ
 
-1. **Comment modifier la langue du texte d’une diapositive existante ?**
-   - Utiliser `PortionFormat.LanguageId` pour modifier les langues de texte dans les formes.
-   
-2. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, avec des techniques appropriées de gestion des ressources et d’optimisation.
-3. **Quels formats de fichiers sont pris en charge par Aspose.Slides pour .NET ?**
-   - Il prend en charge une large gamme de formats, notamment PPTX, PDF et SVG.
-4. **Comment résoudre les problèmes de texte qui ne s’affiche pas correctement ?**
-   - Assurez-vous que la forme `TextFrame` est correctement configuré et les polices sont accessibles.
-5. **Est-il possible d'intégrer Aspose.Slides avec d'autres systèmes ?**
-   - Oui, via des API et des bibliothèques compatibles avec les écosystèmes .NET.
+**Comment modifier la langue du texte d’une diapositive existante ?**  
+Utiliser `PortionFormat.LanguageId` pour modifier les langues de texte dans les formes.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, avec des techniques appropriées de gestion des ressources et d’optimisation.
+
+**Quels formats de fichiers sont pris en charge par Aspose.Slides pour .NET ?**  
+Il prend en charge une large gamme de formats, notamment PPTX, PDF et SVG.
+
+**Comment résoudre les problèmes de texte qui ne s’affiche pas correctement ?**  
+Assurez-vous que la forme `TextFrame` est correctement configuré et les polices sont accessibles.
+
+**Est-il possible d'intégrer Aspose.Slides avec d'autres systèmes ?**  
+Oui, via des API et des bibliothèques compatibles avec les écosystèmes .NET.
 
 ## Ressources
 

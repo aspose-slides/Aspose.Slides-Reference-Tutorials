@@ -127,16 +127,21 @@ foreach (IRow row in table.Rows) {
 **后续步骤**：尝试实现额外的表格格式化选项或探索将 Aspose.Slides 与其他系统（如数据库）集成。
 
 ## 常见问题解答部分
-1. **如何动态自定义边框颜色？**
-   - 使用 `Color.FromArgb()` 根据用户输入或数据条件设置边框。
-2. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，通过管理资源和使用内存管理的最佳实践。
-3. **有哪些可用于 PowerPoint 自动化的 Aspose.Slides for .NET 替代品？**
-   - OpenXML SDK 等库提供类似的功能，但需要更多的手动处理。
-4. **如何将不同的样式应用于特定的单元格？**
-   - 在循环中使用条件逻辑根据单元格内容或位置设置属性。
-5. **可以将这些演示文稿导出为 PDF 吗？**
-   - 是的，Aspose.Slides 提供了将 PowerPoint 文件转换为 PDF 格式的方法。
+
+**如何动态自定义边框颜色？**  
+使用 `Color.FromArgb()` 根据用户输入或数据条件设置边框。
+
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，通过管理资源和使用内存管理的最佳实践。
+
+**有哪些可用于 PowerPoint 自动化的 Aspose.Slides for .NET 替代品？**  
+OpenXML SDK 等库提供类似的功能，但需要更多的手动处理。
+
+**如何将不同的样式应用于特定的单元格？**  
+在循环中使用条件逻辑根据单元格内容或位置设置属性。
+
+**可以将这些演示文稿导出为 PDF 吗？**  
+是的，Aspose.Slides 提供了将 PowerPoint 文件转换为 PDF 格式的方法。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

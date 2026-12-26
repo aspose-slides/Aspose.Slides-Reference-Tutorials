@@ -120,16 +120,20 @@ Los próximos pasos podrían incluir explorar otras funciones de Aspose.Slides o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un objeto OLE?**
-   - Un objeto OLE (vinculación e incrustación de objetos) permite incrustar contenido de otras aplicaciones dentro de las diapositivas de PowerPoint.
-2. **¿Puedo extraer varios objetos OLE a la vez?**
-   - Sí, itere sobre las formas en la diapositiva para acceder y extraer datos de cada marco de objeto OLE.
-3. **¿Qué tipos de archivos se pueden extraer?**
-   - Cualquier archivo incrustado como un objeto OLE, como hojas de cálculo de Excel o archivos PDF.
-4. **¿Cómo puedo solucionar errores de extracción?**
-   - Verifique que la forma sea realmente un OleObjectFrame y asegúrese de que las rutas de archivo sean correctas.
-5. **¿Aspose.Slides es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero necesitará una licencia para uso continuo o comercial.
+**¿Qué es un objeto OLE?**  
+Un objeto OLE (vinculación e incrustación de objetos) permite incrustar contenido de otras aplicaciones dentro de las diapositivas de PowerPoint.
+
+**¿Puedo extraer varios objetos OLE a la vez?**  
+Sí, itere sobre las formas en la diapositiva para acceder y extraer datos de cada marco de objeto OLE.
+
+**¿Qué tipos de archivos se pueden extraer?**  
+Cualquier archivo incrustado como un objeto OLE, como hojas de cálculo de Excel o archivos PDF.
+
+**¿Cómo puedo solucionar errores de extracción?**  
+Verifique que la forma sea realmente un OleObjectFrame y asegúrese de que las rutas de archivo sean correctas.
+
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero necesitará una licencia para uso continuo o comercial.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

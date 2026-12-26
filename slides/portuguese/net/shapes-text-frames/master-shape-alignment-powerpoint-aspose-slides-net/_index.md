@@ -163,20 +163,21 @@ Ao dominar o alinhamento de formas com o Aspose.Slides para .NET, você pode apr
 Pronto para levar suas habilidades de apresentação para o próximo nível? Implemente essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Instale-o via NuGet usando `Install-Package Aspose.Slides`.
 
-2. **Posso alinhar formas dentro de um grupo de formas seletivamente?**
-   - Sim, use o `AlignShapes` método com índices específicos.
+**Como instalo o Aspose.Slides para .NET?**  
+Instale-o via NuGet usando `Install-Package Aspose.Slides`.
 
-3. **Quais são alguns problemas comuns ao usar o Aspose.Slides?**
-   - Garanta a compatibilidade correta da versão e gerencie o descarte de objetos para evitar vazamentos de memória.
+**Posso alinhar formas dentro de um grupo de formas seletivamente?**  
+Sim, use o `AlignShapes` método com índices específicos.
 
-4. **Como obtenho uma licença temporária para acesso a todos os recursos?**
-   - Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) no site da Aspose.
+**Quais são alguns problemas comuns ao usar o Aspose.Slides?**  
+Garanta a compatibilidade correta da versão e gerencie o descarte de objetos para evitar vazamentos de memória.
 
-5. **Onde posso encontrar mais recursos ou documentação?**
-   - Confira [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Como obtenho uma licença temporária para acesso a todos os recursos?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) no site da Aspose.
+
+**Onde posso encontrar mais recursos ou documentação?**  
+Confira [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Recursos
 - **Documentação**: Explore guias e referências detalhadas em [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net)

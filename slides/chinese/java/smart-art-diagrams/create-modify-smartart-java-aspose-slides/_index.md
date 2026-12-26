@@ -143,16 +143,21 @@ Presentation presentation = new Presentation();
 **后续步骤：** 探索 Aspose.Slides 的其他功能，进一步增强您的演示文稿！
 
 ## 常见问题解答部分
-1. **我可以将 SmartArt 添加到新幻灯片吗？**
-   - 是的，您可以创建一个新幻灯片，然后添加 SmartArt，如上所示。
-2. **SmartArt 有哪些不同的布局类型？**
-   - Aspose.Slides 提供各种布局，如 BasicBlockList、BasicProcess 等。
-3. **我如何确保我的演示文稿文件被正确保存？**
-   - 总是使用 `presentation.save(outputPath, SaveFormat.Pptx);` 具有有效的路径和格式。
-4. **如果我的幻灯片中没有出现 SmartArt，我该怎么办？**
-   - 仔细检查尺寸和位置；确保它们在幻灯片的边界内。
-5. **如何了解有关 Aspose.Slides 功能的更多信息？**
-   - 参观他们的 [官方文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例。
+
+**我可以将 SmartArt 添加到新幻灯片吗？**  
+是的，您可以创建一个新幻灯片，然后添加 SmartArt，如上所示。
+
+**SmartArt 有哪些不同的布局类型？**  
+Aspose.Slides 提供各种布局，如 BasicBlockList、BasicProcess 等。
+
+**我如何确保我的演示文稿文件被正确保存？**  
+总是使用 `presentation.save(outputPath, SaveFormat.Pptx);` 具有有效的路径和格式。
+
+**如果我的幻灯片中没有出现 SmartArt，我该怎么办？**  
+仔细检查尺寸和位置；确保它们在幻灯片的边界内。
+
+**如何了解有关 Aspose.Slides 功能的更多信息？**  
+参观他们的 [官方文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

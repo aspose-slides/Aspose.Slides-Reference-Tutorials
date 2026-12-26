@@ -196,20 +196,20 @@ Próbáld ki ezeket a technikákat a következő projektedben, és aknázd ki az
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install aspose.slides`.
 
-2. **Testreszabhatok más diagramtípusokat az Aspose.Slides segítségével?**
-   - Igen, az Aspose.Slides számos diagramtípust támogat.
+**Testreszabhatok más diagramtípusokat az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides számos diagramtípust támogat.
 
-3. **Melyek az Aspose.Slides éles környezetben történő használatának legjobb gyakorlatai?**
-   - Mindig hatékonyan kezelje az erőforrásokat, és frissítsen a legújabb verzióra.
+**Melyek az Aspose.Slides éles környezetben történő használatának legjobb gyakorlatai?**  
+Mindig hatékonyan kezelje az erőforrásokat, és frissítsen a legújabb verzióra.
 
-4. **Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides használatával?**
-   - Látogassa meg az Aspose fórumokat, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálatukkal.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides használatával?**  
+Látogassa meg az Aspose fórumokat, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálatukkal.
 
-5. **Van mód PowerPoint prezentációk generálásának automatizálására Python szkriptek használatával?**
-   - Az Aspose.Slides-t abszolút az automatizálásra és a munkafolyamatokba való integrációra tervezték.
+**Van mód PowerPoint prezentációk generálásának automatizálására Python szkriptek használatával?**  
+Az Aspose.Slides-t abszolút az automatizálásra és a munkafolyamatokba való integrációra tervezték.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

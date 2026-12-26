@@ -125,16 +125,20 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Slides pour personnalise
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un effet de biseau dans PowerPoint ?**
-   - Un biseau ajoute de la profondeur, donnant aux formes une apparence tridimensionnelle.
-2. **Puis-je appliquer ces techniques à tous les types de diapositives ?**
-   - Oui, si la forme prend en charge les fonctionnalités de formatage 3D.
-3. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluation.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez uniquement les éléments nécessaires et gérez efficacement l'utilisation de la mémoire.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/net/).
+**Qu'est-ce qu'un effet de biseau dans PowerPoint ?**  
+Un biseau ajoute de la profondeur, donnant aux formes une apparence tridimensionnelle.
+
+**Puis-je appliquer ces techniques à tous les types de diapositives ?**  
+Oui, si la forme prend en charge les fonctionnalités de formatage 3D.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez uniquement les éléments nécessaires et gérez efficacement l'utilisation de la mémoire.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/net/).
 
 ## Ressources
 - **Documentation:** [Documentation Aspose Slides .NET](https://reference.aspose.com/slides/net/)

@@ -129,16 +129,21 @@ Exploramos a adição e a manipulação de séries de gráficos usando o Aspose.
 Pronto para levar suas apresentações para o próximo nível? Experimente implementar esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com uma licença de teste gratuita para explorar seus recursos.
-2. **Quais tipos de gráficos o Aspose.Slides suporta?**
-   - Ele suporta vários tipos de gráficos, incluindo colunas, linhas, pizza e muito mais.
-3. **Como lidar com grandes conjuntos de dados em gráficos?**
-   - Otimize processando dados em lotes e garantindo um gerenciamento de memória eficiente.
-4. **Há suporte para valores negativos em gráficos?**
-   - Sim, você pode incluir valores negativos ao adicionar pontos de dados a séries.
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) e explore mais tutoriais e exemplos.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com uma licença de teste gratuita para explorar seus recursos.
+
+**Quais tipos de gráficos o Aspose.Slides suporta?**  
+Ele suporta vários tipos de gráficos, incluindo colunas, linhas, pizza e muito mais.
+
+**Como lidar com grandes conjuntos de dados em gráficos?**  
+Otimize processando dados em lotes e garantindo um gerenciamento de memória eficiente.
+
+**Há suporte para valores negativos em gráficos?**  
+Sim, você pode incluir valores negativos ao adicionar pontos de dados a séries.
+
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) e explore mais tutoriais e exemplos.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Slides](https://reference.aspose.com/slides/net/)

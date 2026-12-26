@@ -168,16 +168,20 @@ Eksperymentuj z różnymi tekstami zastępczymi i poznaj dodatkowe funkcje Aspos
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli muszę zarządzać nagłówkami na wielu slajdach?**
-   - Użyj pętli `presentation.getSlides()` i zastosuj zmiany do każdego slajdu `HeaderFooterManager`.
-2. **Czy mogę dynamicznie zmieniać tekst stopki na podstawie jej zawartości?**
-   - Tak, możesz ustawić różne teksty, uzyskując dostęp do konkretnych informacji o slajdzie w swoim kodzie.
-3. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Przetwarzaj slajdy w partiach i efektywnie wykorzystuj funkcję zbierania śmieci Javy do zarządzania wykorzystaniem pamięci.
-4. **Jakie są ograniczenia bezpłatnej wersji próbnej Aspose.Slides?**
-   - Bezpłatna wersja próbna umożliwia dostęp do wszystkich funkcji, ale może wiązać się z ograniczeniami dotyczącymi rozmiaru pliku lub czasu jego trwania.
-5. **Czy mogę zintegrować Aspose.Slides z innymi systemami?**
-   - Oczywiście! Możesz używać go wraz z frameworkami Java dla aplikacji internetowych, aplikacji desktopowych itp.
+**Co zrobić, jeśli muszę zarządzać nagłówkami na wielu slajdach?**  
+Użyj pętli `presentation.getSlides()` i zastosuj zmiany do każdego slajdu `HeaderFooterManager`.
+
+**Czy mogę dynamicznie zmieniać tekst stopki na podstawie jej zawartości?**  
+Tak, możesz ustawić różne teksty, uzyskując dostęp do konkretnych informacji o slajdzie w swoim kodzie.
+
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Przetwarzaj slajdy w partiach i efektywnie wykorzystuj funkcję zbierania śmieci Javy do zarządzania wykorzystaniem pamięci.
+
+**Jakie są ograniczenia bezpłatnej wersji próbnej Aspose.Slides?**  
+Bezpłatna wersja próbna umożliwia dostęp do wszystkich funkcji, ale może wiązać się z ograniczeniami dotyczącymi rozmiaru pliku lub czasu jego trwania.
+
+**Czy mogę zintegrować Aspose.Slides z innymi systemami?**  
+Oczywiście! Możesz używać go wraz z frameworkami Java dla aplikacji internetowych, aplikacji desktopowych itp.
 
 ## Zasoby
 

@@ -103,16 +103,21 @@ Dengan mengikuti panduan ini, Anda kini memiliki pengetahuan untuk mengonversi p
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur lain yang ditawarkan oleh Aspose.Slides atau mengintegrasikannya dengan sistem pemrosesan data lain dalam proyek Anda. Jangan ragu untuk mencoba menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka hebat yang memungkinkan Anda memanipulasi presentasi PowerPoint dalam aplikasi Python.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan perintah `pip install aspose.slides`.
-3. **Bisakah saya mengonversi slide tanpa yang tersembunyi?**
-   - Ya, cukup atur saja `pdf_options.show_hidden_slides = False`.
-4. **Apakah fitur ini tersedia gratis?**
-   - Versi uji coba tersedia dengan kemampuan terbatas.
-5. **Apa yang harus saya lakukan jika konversi saya gagal?**
-   - Periksa jalur berkas Anda dan pastikan Anda memiliki lisensi yang valid jika diperlukan.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka hebat yang memungkinkan Anda memanipulasi presentasi PowerPoint dalam aplikasi Python.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan perintah `pip install aspose.slides`.
+
+**Bisakah saya mengonversi slide tanpa yang tersembunyi?**  
+Ya, cukup atur saja `pdf_options.show_hidden_slides = False`.
+
+**Apakah fitur ini tersedia gratis?**  
+Versi uji coba tersedia dengan kemampuan terbatas.
+
+**Apa yang harus saya lakukan jika konversi saya gagal?**  
+Periksa jalur berkas Anda dan pastikan Anda memiliki lisensi yang valid jika diperlukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

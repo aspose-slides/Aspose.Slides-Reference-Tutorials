@@ -127,20 +127,20 @@ W kolejnym kroku zapoznaj się z innymi funkcjami, takimi jak przejścia slajdó
 
 ## Sekcja FAQ
 
-1. **Czym jest „blob” w tym kontekście?**
-   - Blob to duży obiekt binarny, np. plik wideo, osadzony w prezentacji.
+**Czym jest „blob” w tym kontekście?**  
+Blob to duży obiekt binarny, np. plik wideo, osadzony w prezentacji.
 
-2. **Czy mogę używać Aspose.Slides dla .NET na wszystkich systemach operacyjnych?**
-   - Tak, można go używać w systemach Windows, macOS i Linux po zainstalowaniu odpowiednich środowisk uruchomieniowych.
+**Czy mogę używać Aspose.Slides dla .NET na wszystkich systemach operacyjnych?**  
+Tak, można go używać w systemach Windows, macOS i Linux po zainstalowaniu odpowiednich środowisk uruchomieniowych.
 
-3. **Jak radzić sobie z błędami podczas dodawania filmów?**
-   - Upewnij się, że ścieżka do pliku wideo jest poprawna i dostępna. Sprawdź, czy masz wystarczająco dużo pamięci do przetwarzania dużych plików.
+**Jak radzić sobie z błędami podczas dodawania filmów?**  
+Upewnij się, że ścieżka do pliku wideo jest poprawna i dostępna. Sprawdź, czy masz wystarczająco dużo pamięci do przetwarzania dużych plików.
 
-4. **Jakie formaty Aspose.Slides obsługuje przy osadzaniu filmów?**
-   - Obsługuje różne formaty, takie jak MP4, AVI, WMV itp., ale sprawdź, czy pasuje do Twojego konkretnego przypadku.
+**Jakie formaty Aspose.Slides obsługuje przy osadzaniu filmów?**  
+Obsługuje różne formaty, takie jak MP4, AVI, WMV itp., ale sprawdź, czy pasuje do Twojego konkretnego przypadku.
 
-5. **Czy istnieje ograniczenie rozmiaru filmu, który mogę dodać?**
-   - Chociaż nie ma konkretnego limitu rozmiaru, większe pliki wymagają więcej pamięci i mocy obliczeniowej; upewnij się, że Twój system może sobie z nimi wydajnie poradzić.
+**Czy istnieje ograniczenie rozmiaru filmu, który mogę dodać?**  
+Chociaż nie ma konkretnego limitu rozmiaru, większe pliki wymagają więcej pamięci i mocy obliczeniowej; upewnij się, że Twój system może sobie z nimi wydajnie poradzić.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

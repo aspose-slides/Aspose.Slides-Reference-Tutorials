@@ -140,20 +140,20 @@ Je hebt geleerd hoe je groepsvormen in PowerPoint kunt maken en configureren met
 
 ## FAQ-sectie
 
-1. **Wat is een groepsvorm?**
-   - Een container voor meerdere vormen, zodat u ze samen kunt verplaatsen, de grootte ervan kunt wijzigen en ze kunt opmaken.
+**Wat is een groepsvorm?**  
+Een container voor meerdere vormen, zodat u ze samen kunt verplaatsen, de grootte ervan kunt wijzigen en ze kunt opmaken.
 
-2. **Kan ik andere soorten vormen aan de groep toevoegen?**
-   - Ja, u kunt verschillende vormen, zoals cirkels, lijnen of tekstvakken, in uw groepsvorm opnemen.
+**Kan ik andere soorten vormen aan de groep toevoegen?**  
+Ja, u kunt verschillende vormen, zoals cirkels, lijnen of tekstvakken, in uw groepsvorm opnemen.
 
-3. **Hoe verander ik de kleur van het groepskader?**
-   - Gebruik `ShapeFrame` Eigenschappen om de opvulkleur en zichtbaarheid te specificeren.
+**Hoe verander ik de kleur van het groepskader?**  
+Gebruik `ShapeFrame` Eigenschappen om de opvulkleur en zichtbaarheid te specificeren.
 
-4. **Wat zijn veelvoorkomende problemen bij het maken van groepsvormen?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn opgenomen. Er kunnen geheugenlekken optreden als bronnen niet op de juiste manier worden verwijderd.
+**Wat zijn veelvoorkomende problemen bij het maken van groepsvormen?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn opgenomen. Er kunnen geheugenlekken optreden als bronnen niet op de juiste manier worden verwijderd.
 
-5. **Kan ik geneste groepsvormen maken?**
-   - Ja, u kunt groepsvormen in elkaar nesten voor complexe lay-outstructuren.
+**Kan ik geneste groepsvormen maken?**  
+Ja, u kunt groepsvormen in elkaar nesten voor complexe lay-outstructuren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

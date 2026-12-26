@@ -124,16 +124,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarını video kareleri
 - PDF dönüştürme veya slayt klonlama gibi ek Aspose.Slides işlevlerini keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarını yönetmek ve dönüştürmek için tasarlanmış güçlü bir kütüphane.
-2. **Video oluştururken saniye başına kare (FPS) değerini nasıl ayarlarım?**
-   - Ayarla `FPS` başlatırken istediğiniz kare hızına göre değişken `PresentationPlayer`.
-3. **Bu özelliği JDK'nın eski sürümlerinde kullanabilir miyim?**
-   - JDK 16 veya üzerini destekleyen bir sürüm kullanarak uyumluluğu sağlayın.
-4. **Slaytları video karelerine dönüştürmenin faydaları nelerdir?**
-   - Etkileşimi artırır ve statik sunumların ötesinde çok yönlü medya formatlarına olanak tanır.
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını yönetmek ve dönüştürmek için tasarlanmış güçlü bir kütüphane.
+
+**Video oluştururken saniye başına kare (FPS) değerini nasıl ayarlarım?**  
+Ayarla `FPS` başlatırken istediğiniz kare hızına göre değişken `PresentationPlayer`.
+
+**Bu özelliği JDK'nın eski sürümlerinde kullanabilir miyim?**  
+JDK 16 veya üzerini destekleyen bir sürüm kullanarak uyumluluğu sağlayın.
+
+**Slaytları video karelerine dönüştürmenin faydaları nelerdir?**  
+Etkileşimi artırır ve statik sunumların ötesinde çok yönlü medya formatlarına olanak tanır.
+
+**Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

@@ -199,10 +199,11 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar Asp
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Slides i Java?**
-   - Automatisera skapande, redigering och hantering av presentationer i Java-applikationer.
-2. **Kan jag skapa komplexa bildlayouter med Aspose.Slides?**
-   - Ja, du kan bygga invecklade bilddesigner genom att kombinera olika former,
+**Vad är den primära användningen av Aspose.Slides i Java?**  
+Automatisera skapande, redigering och hantering av presentationer i Java-applikationer.
+
+**Kan jag skapa komplexa bildlayouter med Aspose.Slides?**  
+Ja, du kan bygga invecklade bilddesigner genom att kombinera olika former,
 
 ## Nyckelordsrekommendationer
 - "Aspose.Slides för Java"

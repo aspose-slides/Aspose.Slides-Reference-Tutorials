@@ -160,16 +160,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Alkalmazd e
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Használhatom az Aspose.Slides-t bármilyen méretű képpel?**
-   - Igen, de a képméretek optimalizálása javíthatja a teljesítményt.
-4. **Mire használják a nyújtási eltolásokat?**
-   - Ezek állítják be, hogy egy kép hogyan illeszkedjen egy alakzat határain belül a diákon.
-5. **Van támogatás, ha problémákba ütközöm?**
-   - Segítségért tekintse meg az Aspose közösségi fórumot vagy a hivatalos dokumentációjukat.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Használhatom az Aspose.Slides-t bármilyen méretű képpel?**  
+Igen, de a képméretek optimalizálása javíthatja a teljesítményt.
+
+**Mire használják a nyújtási eltolásokat?**  
+Ezek állítják be, hogy egy kép hogyan illeszkedjen egy alakzat határain belül a diákon.
+
+**Van támogatás, ha problémákba ütközöm?**  
+Segítségért tekintse meg az Aspose közösségi fórumot vagy a hivatalos dokumentációjukat.
 
 ## Erőforrás
 

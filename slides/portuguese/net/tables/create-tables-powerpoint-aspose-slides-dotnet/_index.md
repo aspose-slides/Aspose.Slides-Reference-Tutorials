@@ -146,16 +146,21 @@ Parabéns! Agora você sabe como criar e personalizar tabelas no PowerPoint usan
 - Tente integrar o Aspose.Slides em um projeto ou aplicativo maior.
 
 ## Seção de perguntas frequentes
-1. **Posso alterar estilos de tabela dinamicamente?**
-   - Sim, você pode modificar as propriedades da tabela no código antes de salvar a apresentação.
-2. **É possível mesclar mais de duas células?**
-   - Com certeza. Ajuste os índices em `MergeCells` para intervalos mais amplos.
-3. **E se eu encontrar um erro de tempo de execução com o Aspose.Slides?**
-   - Certifique-se de que todas as dependências estejam instaladas corretamente e verifique [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11) para soluções.
-4. **Como posso formatar texto dentro de células de tabela?**
-   - Use o `TextFrame` propriedade de uma célula para aplicar estilos, tamanhos e cores de fonte.
-5. **Existem limitações no tamanho da tabela com o Aspose.Slides?**
-   - Embora o Aspose.Slides lide bem com apresentações grandes, sempre teste o desempenho com seus conjuntos de dados específicos.
+
+**Posso alterar estilos de tabela dinamicamente?**  
+Sim, você pode modificar as propriedades da tabela no código antes de salvar a apresentação.
+
+**É possível mesclar mais de duas células?**  
+Com certeza. Ajuste os índices em `MergeCells` para intervalos mais amplos.
+
+**E se eu encontrar um erro de tempo de execução com o Aspose.Slides?**  
+Certifique-se de que todas as dependências estejam instaladas corretamente e verifique [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11) para soluções.
+
+**Como posso formatar texto dentro de células de tabela?**  
+Use o `TextFrame` propriedade de uma célula para aplicar estilos, tamanhos e cores de fonte.
+
+**Existem limitações no tamanho da tabela com o Aspose.Slides?**  
+Embora o Aspose.Slides lide bem com apresentações grandes, sempre teste o desempenho com seus conjuntos de dados específicos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

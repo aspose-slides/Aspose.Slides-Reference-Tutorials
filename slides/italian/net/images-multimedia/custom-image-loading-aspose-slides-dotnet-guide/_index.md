@@ -161,20 +161,20 @@ Perché non provi a implementare questa soluzione nel tuo prossimo progetto? Le 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?**
-   Una potente libreria per la gestione programmatica delle presentazioni PowerPoint, che offre un'ampia gamma di funzionalità per l'automazione e la personalizzazione.
+**Che cos'è Aspose.Slides per .NET?**  
+Una potente libreria per la gestione programmatica delle presentazioni PowerPoint, che offre un'ampia gamma di funzionalità per l'automazione e la personalizzazione.
 
-2. **Come faccio a sostituire le immagini durante il caricamento della presentazione?**
-   Utilizzare il `IResourceLoadingCallback` interfaccia per intercettare e personalizzare i processi di caricamento delle immagini.
+**Come faccio a sostituire le immagini durante il caricamento della presentazione?**  
+Utilizzare il `IResourceLoadingCallback` interfaccia per intercettare e personalizzare i processi di caricamento delle immagini.
 
-3. **Posso usare Aspose.Slides per presentazioni di grandi dimensioni?**
-   Sì, ma bisogna fare attenzione all'utilizzo della memoria e ottimizzare di conseguenza la gestione delle risorse.
+**Posso usare Aspose.Slides per presentazioni di grandi dimensioni?**  
+Sì, ma bisogna fare attenzione all'utilizzo della memoria e ottimizzare di conseguenza la gestione delle risorse.
 
-4. **Quali formati supporta Aspose.Slides per le immagini?**
-   Supporta numerosi formati immagine, tra cui JPEG, PNG, BMP, GIF e altri.
+**Quali formati supporta Aspose.Slides per le immagini?**  
+Supporta numerosi formati immagine, tra cui JPEG, PNG, BMP, GIF e altri.
 
-5. **Come posso gestire con eleganza le risorse mancanti?**
-   Implementare callback personalizzati per fornire opzioni di fallback o saltare del tutto il caricamento di risorse problematiche.
+**Come posso gestire con eleganza le risorse mancanti?**  
+Implementare callback personalizzati per fornire opzioni di fallback o saltare del tutto il caricamento di risorse problematiche.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

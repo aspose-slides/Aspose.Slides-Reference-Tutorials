@@ -126,20 +126,20 @@ Du har lärt dig hur du automatiserar textmarkering i PowerPoint-presentationer 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` från kommandoraden.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` från kommandoraden.
 
-2. **Vad är ett regex-mönster?**
-   - Ett regex-mönster används för att matcha teckenkombinationer i strängar, vilket möjliggör textmanipulation och sökning.
+**Vad är ett regex-mönster?**  
+Ett regex-mönster används för att matcha teckenkombinationer i strängar, vilket möjliggör textmanipulation och sökning.
 
-3. **Kan jag markera flera former eller bilder samtidigt?**
-   - Ja, iterera över alla former eller bilder och använd markeringen efter behov.
+**Kan jag markera flera former eller bilder samtidigt?**  
+Ja, iterera över alla former eller bilder och använd markeringen efter behov.
 
-4. **Hur hanterar jag fel när jag sparar en presentation?**
-   - Se till att filsökvägarna är korrekta och att kataloger finns innan du sparar för att undvika behörighetsproblem.
+**Hur hanterar jag fel när jag sparar en presentation?**  
+Se till att filsökvägarna är korrekta och att kataloger finns innan du sparar för att undvika behörighetsproblem.
 
-5. **Vad händer om mitt regex-mönster inte markerar någonting?**
-   - Dubbelkolla din regex-syntax för noggrannhet och se till att den matchar ord i ditt textinnehåll.
+**Vad händer om mitt regex-mönster inte markerar någonting?**  
+Dubbelkolla din regex-syntax för noggrannhet och se till att den matchar ord i ditt textinnehåll.
 
 ## Resurser
 

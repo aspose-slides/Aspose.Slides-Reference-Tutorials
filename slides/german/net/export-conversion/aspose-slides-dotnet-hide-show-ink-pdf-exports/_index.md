@@ -166,16 +166,21 @@ Sie beherrschen nun die Steuerung von Freihandanmerkungen beim PDF-Export mit As
 Sind Sie bereit, diese Lösungen in Ihren Projekten zu implementieren? Probieren Sie es aus und erleben Sie, wie sich Ihr Dokumentenmanagementprozess dadurch verändert!
 
 ## FAQ-Bereich
-1. **Wie verstecke ich Tintenanmerkungen beim Exportieren in PDF mit Aspose.Slides für .NET?**
-   - Satz `HideInk` wahr in der `PdfOptions`.
-2. **Kann ich Rasteroperationseinstellungen für Tintenobjekte in Aspose.Slides konfigurieren?**
-   - Ja, verwenden Sie die `InterpretMaskOpAsOpacity` Eigentum innerhalb `InkOptions`.
-3. **Welche häufigen Probleme treten beim Exportieren von Präsentationen mit Aspose.Slides auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und eine nicht optimierte Ressourcennutzung.
-4. **Wie verwalte ich den Speicher effektiv, wenn ich Aspose.Slides für .NET verwende?**
-   - Nutzen Sie die `using` Erklärung zur ordnungsgemäßen Entsorgung der Gegenstände.
-5. **Wo finde ich weitere Informationen zur Lizenzierung von Aspose.Slides?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für detaillierte Lizenzierungsoptionen.
+
+**Wie verstecke ich Tintenanmerkungen beim Exportieren in PDF mit Aspose.Slides für .NET?**  
+Satz `HideInk` wahr in der `PdfOptions`.
+
+**Kann ich Rasteroperationseinstellungen für Tintenobjekte in Aspose.Slides konfigurieren?**  
+Ja, verwenden Sie die `InterpretMaskOpAsOpacity` Eigentum innerhalb `InkOptions`.
+
+**Welche häufigen Probleme treten beim Exportieren von Präsentationen mit Aspose.Slides auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und eine nicht optimierte Ressourcennutzung.
+
+**Wie verwalte ich den Speicher effektiv, wenn ich Aspose.Slides für .NET verwende?**  
+Nutzen Sie die `using` Erklärung zur ordnungsgemäßen Entsorgung der Gegenstände.
+
+**Wo finde ich weitere Informationen zur Lizenzierung von Aspose.Slides?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für detaillierte Lizenzierungsoptionen.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/slides/net/

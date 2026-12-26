@@ -120,16 +120,21 @@ Hai imparato con successo come rimuovere le macro VBA dalle presentazioni di Pow
 **Prossimi passi**: Prova ad applicare queste tecniche a diversi tipi di presentazioni o integra questa funzionalità in un flusso di lavoro di automazione più ampio.
 
 ## Sezione FAQ
-1. **Posso rimuovere tutti i moduli VBA contemporaneamente?**
-   - Sì, ripeti `document.vba_project.modules` e rimuoverne uno all'interno del ciclo.
-2. **Cosa succede se la mia presentazione non contiene macro?**
-   - Lo script non apporterà modifiche; assicurati che il file di input contenga codice VBA.
-3. **Come posso gestire le presentazioni con più moduli macro?**
-   - Utilizzare un ciclo per scorrere tutto `document.vba_project.modules` e rimuoverli a seconda delle necessità.
-4. **Aspose.Slides per Python è adatto a file di grandi dimensioni?**
-   - Sì, è progettato per gestire in modo efficiente file PowerPoint di grandi dimensioni.
-5. **Dove posso trovare maggiori informazioni sulle funzionalità avanzate?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide ed esempi completi.
+
+**Posso rimuovere tutti i moduli VBA contemporaneamente?**  
+Sì, ripeti `document.vba_project.modules` e rimuoverne uno all'interno del ciclo.
+
+**Cosa succede se la mia presentazione non contiene macro?**  
+Lo script non apporterà modifiche; assicurati che il file di input contenga codice VBA.
+
+**Come posso gestire le presentazioni con più moduli macro?**  
+Utilizzare un ciclo per scorrere tutto `document.vba_project.modules` e rimuoverli a seconda delle necessità.
+
+**Aspose.Slides per Python è adatto a file di grandi dimensioni?**  
+Sì, è progettato per gestire in modo efficiente file PowerPoint di grandi dimensioni.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità avanzate?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: [Riferimento Python .NET per Aspose.Slides](https://reference.aspose.com/slides/python-net/)

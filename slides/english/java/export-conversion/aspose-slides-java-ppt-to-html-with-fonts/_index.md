@@ -166,16 +166,21 @@ You've learned how to convert PowerPoint presentations into HTML format while pr
 Ready to give it a try? Implement this solution in your projects today!
 
 ## FAQ Section
-1. **What are the benefits of using Aspose.Slides for Java?**
-   - It offers high-fidelity conversions and extensive customization options.
-2. **Can I convert presentations with embedded multimedia into HTML?**
-   - Yes, but ensure your output environment supports the media types.
-3. **Is it possible to exclude specific slides during conversion?**
-   - Aspose.Slides allows slide-level control; you can programmatically select which slides to include or exclude.
-4. **How do I handle licensing for a commercial project?**
-   - Purchase a license through [Aspose's purchase portal](https://purchase.aspose.com/buy).
-5. **What if the fonts aren't displaying correctly in the HTML output?**
-   - Check your font exclusion list and verify that necessary fonts are installed on your system.
+
+**What are the benefits of using Aspose.Slides for Java?**  
+It offers high-fidelity conversions and extensive customization options.
+
+**Can I convert presentations with embedded multimedia into HTML?**  
+Yes, but ensure your output environment supports the media types.
+
+**Is it possible to exclude specific slides during conversion?**  
+Aspose.Slides allows slide-level control; you can programmatically select which slides to include or exclude.
+
+**How do I handle licensing for a commercial project?**  
+Purchase a license through [Aspose's purchase portal](https://purchase.aspose.com/buy).
+
+**What if the fonts aren't displaying correctly in the HTML output?**  
+Check your font exclusion list and verify that necessary fonts are installed on your system.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose.Slides Java Documentation](https://reference.aspose.com/slides/java/).

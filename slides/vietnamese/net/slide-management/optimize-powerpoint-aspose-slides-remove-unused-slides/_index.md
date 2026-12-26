@@ -148,20 +148,20 @@ Hãy khám phá thêm các tính năng trong thư viện Aspose.Slides để nâ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Slide master là gì?**
-   - Các slide chính đóng vai trò như các mẫu xác định thiết kế và bố cục được sử dụng trong toàn bộ bài thuyết trình PowerPoint.
+**Slide master là gì?**  
+Các slide chính đóng vai trò như các mẫu xác định thiết kế và bố cục được sử dụng trong toàn bộ bài thuyết trình PowerPoint.
 
-2. **Làm thế nào để tôi áp dụng giấy phép cho Aspose.Slides?**
-   - Thực hiện theo các bước được nêu trong phần "Thiết lập Aspose.Slides cho .NET" để áp dụng tệp giấy phép đã mua hoặc dùng thử của bạn.
+**Làm thế nào để tôi áp dụng giấy phép cho Aspose.Slides?**  
+Thực hiện theo các bước được nêu trong phần "Thiết lập Aspose.Slides cho .NET" để áp dụng tệp giấy phép đã mua hoặc dùng thử của bạn.
 
-3. **Liệu việc tối ưu hóa này có thể cải thiện thời gian tải không?**
-   - Có, việc xóa nội dung không sử dụng sẽ làm giảm kích thước tệp và có thể giúp thời gian tải nhanh hơn trong khi thuyết trình.
+**Liệu việc tối ưu hóa này có thể cải thiện thời gian tải không?**  
+Có, việc xóa nội dung không sử dụng sẽ làm giảm kích thước tệp và có thể giúp thời gian tải nhanh hơn trong khi thuyết trình.
 
-4. **Có an toàn khi tự động xóa slide chính không?**
-   - Aspose.Slides đảm bảo chỉ xóa những slide chính thực sự chưa sử dụng, bảo vệ tính toàn vẹn của bài thuyết trình.
+**Có an toàn khi tự động xóa slide chính không?**  
+Aspose.Slides đảm bảo chỉ xóa những slide chính thực sự chưa sử dụng, bảo vệ tính toàn vẹn của bài thuyết trình.
 
-5. **Tôi phải xử lý các bài thuyết trình lớn có nhiều slide như thế nào?**
-   - Hãy cân nhắc việc chia nhỏ các bài thuyết trình lớn thành các phân đoạn nhỏ hơn hoặc tối ưu hóa từng bước để quản lý việc sử dụng tài nguyên một cách hiệu quả.
+**Tôi phải xử lý các bài thuyết trình lớn có nhiều slide như thế nào?**  
+Hãy cân nhắc việc chia nhỏ các bài thuyết trình lớn thành các phân đoạn nhỏ hơn hoặc tối ưu hóa từng bước để quản lý việc sử dụng tài nguyên một cách hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

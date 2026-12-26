@@ -100,16 +100,22 @@ Bu eğitimde, PowerPoint sunumlarında özel belge özelliklerinin nasıl eklene
 - Projenizin ihtiyaçlarına uygun farklı türde özel özellikler ekleyerek denemeler yapın.
 Bu çözümleri bir sonraki projenizde uygulamaya çalışmanızı öneririz. Başka sorularınız varsa, şuraya bakın: [SSS Bölümü](#faq-section).
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Kütüphaneyi kolayca kurmak için.
-2. **Özel özellikler herhangi bir veri türünde olabilir mi?**
-   - Evet, PowerPoint dizeler, tam sayılar ve tarihler dahil olmak üzere bir dizi türü destekler.
-3. **Var olmayan bir özelliği kaldırmaya çalışırsam ne olur?**
-   - Yöntem bir hataya neden olacaktır; kaldırmayı denemeden önce özelliğin mevcut olduğundan emin olun.
-4. **Eklenecek özel mülk sayısında bir sınır var mı?**
-   - Aspose.Slides katı sınırlamalar getirmese de, sisteminizin belleğine bağlı olarak pratik kısıtlamalar ortaya çıkabilir.
-5. **Mevcut kütüphanemi daha yeni bir sürüme nasıl güncelleyebilirim?**
-   - Kullanmak `pip install --upgrade aspose.slides` en son sürüme güncellemek için.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Kütüphaneyi kolayca kurmak için.
+
+**Özel özellikler herhangi bir veri türünde olabilir mi?**  
+Evet, PowerPoint dizeler, tam sayılar ve tarihler dahil olmak üzere bir dizi türü destekler.
+
+**Var olmayan bir özelliği kaldırmaya çalışırsam ne olur?**  
+Yöntem bir hataya neden olacaktır; kaldırmayı denemeden önce özelliğin mevcut olduğundan emin olun.
+
+**Eklenecek özel mülk sayısında bir sınır var mı?**  
+Aspose.Slides katı sınırlamalar getirmese de, sisteminizin belleğine bağlı olarak pratik kısıtlamalar ortaya çıkabilir.
+
+**Mevcut kütüphanemi daha yeni bir sürüme nasıl güncelleyebilirim?**  
+Kullanmak `pip install --upgrade aspose.slides` en son sürüme güncellemek için.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)
 - [Python için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)

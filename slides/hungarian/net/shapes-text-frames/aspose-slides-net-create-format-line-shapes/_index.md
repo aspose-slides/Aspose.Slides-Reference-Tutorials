@@ -176,11 +176,11 @@ A következő lépések közé tartozhat az Aspose.Slides fejlettebb funkcióina
 
 ## GYIK szekció
 
-1. **Mi a minimális .NET verzió, amire szüksége van az Aspose.Slides-nak?**
-   - Az Aspose.Slides támogatja a .NET Framework 4.0-s és újabb verzióit, valamint a .NET Core 2.0+-t.
+**Mi a minimális .NET verzió, amire szüksége van az Aspose.Slides-nak?**  
+Az Aspose.Slides támogatja a .NET Framework 4.0-s és újabb verzióit, valamint a .NET Core 2.0+-t.
 
-2. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, az Aspose hasonló könyvtárakat kínál Java, C++, PHP, Python és egyebekhez.
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál Java, C++, PHP, Python és egyebekhez.
 
-3. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon hatékony adatszerkezeteket, kötegelt feldolgozást, és használat után selejtezzen objektumokat a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Használjon hatékony adatszerkezeteket, kötegelt feldolgozást, és használat után selejtezzen objektumokat a teljesítmény optimalizálása érdekében.

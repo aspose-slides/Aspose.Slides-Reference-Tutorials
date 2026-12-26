@@ -139,16 +139,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć katalogi, jeśli nie i
 Odkryj więcej funkcji Aspose.Slides odwiedzając stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/java/)Eksperymentuj z różnymi elementami multimedialnymi, aby jeszcze bardziej udoskonalić swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?** 
-   Potężna biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach Java.
-2. **Jak postępować z dużymi plikami wideo podczas osadzania ich w slajdach?**
-   Zoptymalizuj rozmiary plików wideo i wykorzystaj wydajne formaty, aby zapewnić płynne działanie.
-3. **Czy mogę dostosować ustawienia odtwarzania osadzonych filmów?**
-   Tak, Aspose.Slides pozwala na ustawienie różnych opcji odtwarzania, takich jak automatyczne odtwarzanie i kontrola głośności.
-4. **Co się stanie, jeśli utworzenie katalogu nie powiedzie się z powodu problemów z uprawnieniami?**
-   Upewnij się, że Twoja aplikacja ma niezbędne uprawnienia i odpowiednio obsługuje wyjątki w kodzie.
-5. **Czy istnieje możliwość podglądu zmian przed zapisaniem prezentacji?**
-   Użyj możliwości renderowania Aspose.Slides, aby wyświetlić podgląd slajdów w środowisku Java.
+
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka do zarządzania prezentacjami PowerPoint w aplikacjach Java.
+
+**Jak postępować z dużymi plikami wideo podczas osadzania ich w slajdach?**  
+Zoptymalizuj rozmiary plików wideo i wykorzystaj wydajne formaty, aby zapewnić płynne działanie.
+
+**Czy mogę dostosować ustawienia odtwarzania osadzonych filmów?**  
+Tak, Aspose.Slides pozwala na ustawienie różnych opcji odtwarzania, takich jak automatyczne odtwarzanie i kontrola głośności.
+
+**Co się stanie, jeśli utworzenie katalogu nie powiedzie się z powodu problemów z uprawnieniami?**  
+Upewnij się, że Twoja aplikacja ma niezbędne uprawnienia i odpowiednio obsługuje wyjątki w kodzie.
+
+**Czy istnieje możliwość podglądu zmian przed zapisaniem prezentacji?**  
+Użyj możliwości renderowania Aspose.Slides, aby wyświetlić podgląd slajdów w środowisku Java.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

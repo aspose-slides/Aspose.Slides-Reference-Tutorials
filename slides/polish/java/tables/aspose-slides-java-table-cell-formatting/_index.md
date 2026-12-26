@@ -206,5 +206,5 @@ Gotowy, aby zastosować te techniki w praktyce? Zacznij od zastosowania ich w sw
 
 ## Sekcja FAQ
 
-1. **Jak zmienić rozmiar czcionki całego tekstu w komórce tabeli?**
-   - Używać `PortionFormat.setFontHeight()` aby ustawić żądaną wysokość czcionki we wszystkich komórkach.
+**Jak zmienić rozmiar czcionki całego tekstu w komórce tabeli?**  
+Używać `PortionFormat.setFontHeight()` aby ustawić żądaną wysokość czcionki we wszystkich komórkach.

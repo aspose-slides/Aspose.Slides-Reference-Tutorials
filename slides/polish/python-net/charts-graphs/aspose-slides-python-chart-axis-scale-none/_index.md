@@ -94,16 +94,21 @@ Nauczyłeś się, jak dostosowywać skale osi wykresu za pomocą Aspose.Slides d
 Wdróż to rozwiązanie w projekcie, aby udoskonalić prezentację danych!
 
 ## Sekcja FAQ
-1. **Jak zaktualizować Aspose.Slides?**
-   - Używać `pip install --upgrade aspose.slides`.
-2. **Czy mogę ustawić skalę osi poziomej i pionowej na BRAK?**
-   - Tak, użyj `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Co zrobić, jeśli mój wykres nie zostanie zapisany prawidłowo?**
-   - Sprawdź ścieżki plików i upewnij się, że katalog wyjściowy jest zapisywalny.
-4. **Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**
-   - Aspose.Slides nie oferuje bezpośredniego podglądu, ale pozwala na iteracyjną pracę nad mniejszymi skryptami, aż do uzyskania oczekiwanego efektu.
-5. **Jak obsługiwać różne typy wykresów?**
-   - Zastępować `ChartType.AREA` z innymi typami jak `Bar`, `Line`itp., w zależności od potrzeb.
+
+**Jak zaktualizować Aspose.Slides?**  
+Używać `pip install --upgrade aspose.slides`.
+
+**Czy mogę ustawić skalę osi poziomej i pionowej na BRAK?**  
+Tak, użyj `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Co zrobić, jeśli mój wykres nie zostanie zapisany prawidłowo?**  
+Sprawdź ścieżki plików i upewnij się, że katalog wyjściowy jest zapisywalny.
+
+**Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**  
+Aspose.Slides nie oferuje bezpośredniego podglądu, ale pozwala na iteracyjną pracę nad mniejszymi skryptami, aż do uzyskania oczekiwanego efektu.
+
+**Jak obsługiwać różne typy wykresów?**  
+Zastępować `ChartType.AREA` z innymi typami jak `Bar`, `Line`itp., w zależności od potrzeb.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

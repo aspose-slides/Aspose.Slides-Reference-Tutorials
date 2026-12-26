@@ -143,20 +143,20 @@ Teraz wiesz, jak ustawić domyślny język tekstu w prezentacjach PowerPoint za 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka do tworzenia, modyfikowania i konwertowania prezentacji PowerPoint za pomocą języka Python.
-   
-2. **Jak ustawić inny język tekstu niż angielski?**
-   - Użyj odpowiedniego kodu BCP-47 (np. „fr-FR” dla języka francuskiego).
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka do tworzenia, modyfikowania i konwertowania prezentacji PowerPoint za pomocą języka Python.
 
-3. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, przy odpowiednim zarządzaniu zasobami i technikach optymalizacji.
+**Jak ustawić inny język tekstu niż angielski?**  
+Użyj odpowiedniego kodu BCP-47 (np. „fr-FR” dla języka francuskiego).
 
-4. **Czym jest LoadOptions w Aspose.Slides?**
-   - Jest to obiekt konfiguracyjny umożliwiający określenie ustawień, takich jak domyślny język tekstu, podczas ładowania prezentacji.
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, przy odpowiednim zarządzaniu zasobami i technikach optymalizacji.
 
-5. **Czy konieczny jest zakup licencji w celach programistycznych?**
-   - Licencję tymczasową można nabyć w celu krótkoterminowego testowania i rozwoju bez ograniczeń.
+**Czym jest LoadOptions w Aspose.Slides?**  
+Jest to obiekt konfiguracyjny umożliwiający określenie ustawień, takich jak domyślny język tekstu, podczas ładowania prezentacji.
+
+**Czy konieczny jest zakup licencji w celach programistycznych?**  
+Licencję tymczasową można nabyć w celu krótkoterminowego testowania i rozwoju bez ograniczeń.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

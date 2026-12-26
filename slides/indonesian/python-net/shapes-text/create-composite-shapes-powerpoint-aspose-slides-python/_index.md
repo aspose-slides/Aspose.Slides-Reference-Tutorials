@@ -125,16 +125,21 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur Aspose.Slides lainnya
 **Langkah Berikutnya**Cobalah menerapkan teknik ini di salah satu proyek Anda yang akan datang. Bereksperimenlah dengan konfigurasi jalur yang berbeda untuk menemukan kemungkinan kreatif!
 
 ## Bagian FAQ
-1. **Apa itu bentuk kustom komposit?**
-   - Bentuk komposit menggabungkan beberapa jalur geometris menjadi satu bentuk terpadu, memungkinkan terciptanya desain yang rumit.
-2. **Bisakah saya menggunakan Aspose.Slides untuk Python tanpa lisensi?**
-   - Ya, mulailah dengan uji coba gratis untuk menjelajahi fitur-fitur dasar. Untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara atau permanen.
-3. **Bagaimana cara menambahkan animasi ke bentuk saya?**
-   - Aspose.Slides mendukung animasi melalui API animasinya. Lihat dokumentasi untuk detailnya.
-4. **Apakah mungkin untuk mengekspor presentasi yang dibuat dengan Aspose.Slides ke format lain?**
-   - Ya, Aspose.Slides mendukung ekspor ke berbagai format seperti PDF dan PNG.
-5. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan jalur direktori Anda benar dan Anda memiliki izin menulis untuk folder yang ditentukan.
+
+**Apa itu bentuk kustom komposit?**  
+Bentuk komposit menggabungkan beberapa jalur geometris menjadi satu bentuk terpadu, memungkinkan terciptanya desain yang rumit.
+
+**Bisakah saya menggunakan Aspose.Slides untuk Python tanpa lisensi?**  
+Ya, mulailah dengan uji coba gratis untuk menjelajahi fitur-fitur dasar. Untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara atau permanen.
+
+**Bagaimana cara menambahkan animasi ke bentuk saya?**  
+Aspose.Slides mendukung animasi melalui API animasinya. Lihat dokumentasi untuk detailnya.
+
+**Apakah mungkin untuk mengekspor presentasi yang dibuat dengan Aspose.Slides ke format lain?**  
+Ya, Aspose.Slides mendukung ekspor ke berbagai format seperti PDF dan PNG.
+
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan jalur direktori Anda benar dan Anda memiliki izin menulis untuk folder yang ditentukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

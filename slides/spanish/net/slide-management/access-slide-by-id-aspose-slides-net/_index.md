@@ -129,16 +129,20 @@ Considere explorar otras funciones de Aspose.Slides para optimizar la gestión d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice los comandos de instalación proporcionados a través de .NET CLI o la consola del administrador de paquetes.
-3. **¿Puedo acceder a las diapositivas sin saber sus identificaciones de antemano?**
-   - Si bien es posible, el acceso mediante identificación es más eficiente para operaciones específicas.
-4. **¿Cuáles son algunos problemas de rendimiento comunes al utilizar Aspose.Slides?**
-   - Los problemas a menudo surgen debido a una gestión inadecuada de los recursos y al manejo de archivos de gran tamaño.
-5. **¿Dónde puedo encontrar recursos adicionales en Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías completas y ejemplos.
+**¿Qué es Aspose.Slides para .NET?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides?**  
+Utilice los comandos de instalación proporcionados a través de .NET CLI o la consola del administrador de paquetes.
+
+**¿Puedo acceder a las diapositivas sin saber sus identificaciones de antemano?**  
+Si bien es posible, el acceso mediante identificación es más eficiente para operaciones específicas.
+
+**¿Cuáles son algunos problemas de rendimiento comunes al utilizar Aspose.Slides?**  
+Los problemas a menudo surgen debido a una gestión inadecuada de los recursos y al manejo de archivos de gran tamaño.
+
+**¿Dónde puedo encontrar recursos adicionales en Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Documentos .NET de Aspose.Slides](https://reference.aspose.com/slides/net/)

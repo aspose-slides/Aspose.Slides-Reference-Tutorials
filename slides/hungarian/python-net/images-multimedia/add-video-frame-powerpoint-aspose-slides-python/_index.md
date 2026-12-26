@@ -169,16 +169,21 @@ Most már megtanultad, hogyan adhatsz hozzá videokeretet egy PowerPoint diához
 Tedd meg a lépést, és kezdd el alkalmazni ezeket a fejlesztéseket a következő prezentációdban!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár PowerPoint prezentációk programozott kezeléséhez Python használatával.
-2. **Hogyan kezelhetek nagy videofájlokat az Aspose.Slides segítségével?**
-   - Optimalizálja a videofájl méretét és használjon hatékony memóriakezelési technikákat.
-3. **Hozzáadhatok több videót egyetlen diához?**
-   - Igen, szükség szerint több videoképkockát is hozzáadhat a következő meghívásával: `add_video_frame` többször.
-4. **Hogyan kezeljem a videólicencelést a prezentációkban?**
-   - Győződjön meg arról, hogy minden felhasznált multimédiás tartalom megfelel a vonatkozó szerzői jogi és felhasználási irányelveknek.
-5. **Integrálható az Aspose.Slides webes alkalmazásokba?**
-   - Igen, beépíthető Python-alapú backendekbe, hogy menet közben lehessen prezentációkat generálni.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár PowerPoint prezentációk programozott kezeléséhez Python használatával.
+
+**Hogyan kezelhetek nagy videofájlokat az Aspose.Slides segítségével?**  
+Optimalizálja a videofájl méretét és használjon hatékony memóriakezelési technikákat.
+
+**Hozzáadhatok több videót egyetlen diához?**  
+Igen, szükség szerint több videoképkockát is hozzáadhat a következő meghívásával: `add_video_frame` többször.
+
+**Hogyan kezeljem a videólicencelést a prezentációkban?**  
+Győződjön meg arról, hogy minden felhasznált multimédiás tartalom megfelel a vonatkozó szerzői jogi és felhasználási irányelveknek.
+
+**Integrálható az Aspose.Slides webes alkalmazásokba?**  
+Igen, beépíthető Python-alapú backendekbe, hogy menet közben lehessen prezentációkat generálni.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

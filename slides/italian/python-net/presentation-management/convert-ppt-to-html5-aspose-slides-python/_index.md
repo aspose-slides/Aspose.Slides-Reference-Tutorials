@@ -103,20 +103,21 @@ Convertindo le presentazioni PowerPoint in formato HTML5 utilizzando Aspose.Slid
 I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanzate di Aspose.Slides o l'integrazione di questa funzionalità in applicazioni più grandi.
 
 ## Sezione FAQ
-1. **Che cos'è HTML5?**  
-   HTML5 è un linguaggio di markup utilizzato per strutturare e presentare contenuti sul web, supportando in modo nativo gli elementi multimediali.
 
-2. **Posso personalizzare le animazioni durante la conversione?**  
-   Sì, configura le impostazioni di animazione utilizzando `html5_options` in Aspose.Slides.
+**Che cos'è HTML5?**  
+HTML5 è un linguaggio di markup utilizzato per strutturare e presentare contenuti sul web, supportando in modo nativo gli elementi multimediali.
 
-3. **È possibile convertire presentazioni senza animazioni?**  
-   Assolutamente, imposta entrambi `animate_shapes` E `animate_transitions` A `False`.
+**Posso personalizzare le animazioni durante la conversione?**  
+Sì, configura le impostazioni di animazione utilizzando `html5_options` in Aspose.Slides.
 
-4. **Cosa succede se riscontro degli errori durante la conversione?**  
-   Controlla i percorsi delle directory e assicurati che il file di input sia accessibile e formattato correttamente.
+**È possibile convertire presentazioni senza animazioni?**  
+Assolutamente, imposta entrambi `animate_shapes` E `animate_transitions` A `False`.
 
-5. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
-   Ottimizza l'utilizzo della memoria eseguendo la conversione in lotti più piccoli o regolando le impostazioni di animazione per migliorare le prestazioni.
+**Cosa succede se riscontro degli errori durante la conversione?**  
+Controlla i percorsi delle directory e assicurati che il file di input sia accessibile e formattato correttamente.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria eseguendo la conversione in lotti più piccoli o regolando le impostazioni di animazione per migliorare le prestazioni.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -138,16 +138,20 @@ Probeer deze wijzigingen eens door te voeren in uw volgende PowerPoint-project e
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik pip: `pip install aspose.slides`.
-2. **Kan ik andere typen assen in mijn diagrammen wijzigen?**
-   - Ja, u kunt verticale assen of secundaire assen verkennen met behulp van vergelijkbare methoden.
-3. **Wat als de grafiek niet op de eerste dia staat?**
-   - Pas uw code aan om toegang te krijgen tot de juiste dia-index.
-4. **Hoe ga ik om met presentaties met meerdere grafieken?**
-   - Doorloop de vormen en identificeer diagrammen op type voordat u ze wijzigt.
-5. **Zijn er beperkingen bij het gebruik van een gratis proeflicentie?**
-   - Gratis proefversies hebben mogelijk wel beperkingen qua gebruik, maar bieden wel de mogelijkheid om de volledige functionaliteit te testen.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik pip: `pip install aspose.slides`.
+
+**Kan ik andere typen assen in mijn diagrammen wijzigen?**  
+Ja, u kunt verticale assen of secundaire assen verkennen met behulp van vergelijkbare methoden.
+
+**Wat als de grafiek niet op de eerste dia staat?**  
+Pas uw code aan om toegang te krijgen tot de juiste dia-index.
+
+**Hoe ga ik om met presentaties met meerdere grafieken?**  
+Doorloop de vormen en identificeer diagrammen op type voordat u ze wijzigt.
+
+**Zijn er beperkingen bij het gebruik van een gratis proeflicentie?**  
+Gratis proefversies hebben mogelijk wel beperkingen qua gebruik, maar bieden wel de mogelijkheid om de volledige functionaliteit te testen.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides voor Python-documentatie](https://reference.aspose.com/slides/python-net/)

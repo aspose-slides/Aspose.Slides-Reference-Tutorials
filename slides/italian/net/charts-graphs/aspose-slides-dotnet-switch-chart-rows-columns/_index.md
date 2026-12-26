@@ -160,16 +160,20 @@ Scambiare righe e colonne nei grafici utilizzando Aspose.Slides per .NET è un m
 
 ## Sezione FAQ
 
-1. **Come faccio a scambiare righe e colonne in tutti i grafici di una presentazione?**
-   - Scorrere ogni diapositiva, identificare i grafici e applicarli `SwitchRowColumn()` metodo.
-2. **Questa funzionalità può gestire set di dati di grandi dimensioni?**
-   - Sì, ma ottimizza le prestazioni gestendo la memoria in modo efficace, come spiegato.
-3. **Cosa succede se i dati del grafico sono vuoti?**
-   - Il metodo verrà eseguito senza errori; tuttavia, non influirà sulla visualizzazione finché i dati non saranno popolati.
-4. **È compatibile con altri framework .NET?**
-   - Aspose.Slides per .NET supporta più versioni di .NET; verificare le note di compatibilità nella documentazione.
-5. **Come posso ripristinare l'orientamento originale riga-colonna?**
-   - Riapplicare il `SwitchRowColumn()` metodo nuovamente sugli stessi dati del grafico.
+**Come faccio a scambiare righe e colonne in tutti i grafici di una presentazione?**  
+Scorrere ogni diapositiva, identificare i grafici e applicarli `SwitchRowColumn()` metodo.
+
+**Questa funzionalità può gestire set di dati di grandi dimensioni?**  
+Sì, ma ottimizza le prestazioni gestendo la memoria in modo efficace, come spiegato.
+
+**Cosa succede se i dati del grafico sono vuoti?**  
+Il metodo verrà eseguito senza errori; tuttavia, non influirà sulla visualizzazione finché i dati non saranno popolati.
+
+**È compatibile con altri framework .NET?**  
+Aspose.Slides per .NET supporta più versioni di .NET; verificare le note di compatibilità nella documentazione.
+
+**Come posso ripristinare l'orientamento originale riga-colonna?**  
+Riapplicare il `SwitchRowColumn()` metodo nuovamente sugli stessi dati del grafico.
 
 ## Risorse
 

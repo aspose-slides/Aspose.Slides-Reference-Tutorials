@@ -120,16 +120,22 @@ Diese Anwendungsfälle zeigen, wie die Integration dieser Funktion in verschiede
 Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET ein Diagramm erstellen und eine invertierte Füllfarbenfunktion implementieren. Diese Funktionalität kann die Datenvisualisierung Ihrer Präsentation erheblich verbessern. 
 Erwägen Sie zur weiteren Erkundung die Integration von Diagrammen in dynamische Präsentationen oder erkunden Sie andere von Aspose.Slides angebotene Diagrammtypen.
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren Reihen in einem Diagramm um?**
-   - Addieren Sie jede Serie mit `chart.ChartData.Series.Add` und füllen Sie es mit einzelnen Datenpunkten, wie oben gezeigt.
-2. **Kann ich die Farbe auch für positive Werte anpassen?**
-   - Ja, ändern `series.Format.Fill.SolidFillColor.Color` um für alle nicht-negativen Werte eine bestimmte Farbe festzulegen.
-3. **Was ist, wenn mein Diagramm negative Werte nicht richtig anzeigt?**
-   - Sicherstellen `InvertIfNegative` auf „true“ gesetzt ist, und überprüfen Sie, ob Ihren Datenpunkten korrekt negative Werte zugewiesen sind.
-4. **Wie kann ich Präsentationen in verschiedenen Formaten speichern?**
-   - Verwenden Sie den entsprechenden Wert aus der `SaveFormat` Aufzählung beim Aufruf `Save`.
-5. **Gibt es eine Möglichkeit, Diagrammaktualisierungen mit Live-Daten zu automatisieren?**
-   - Obwohl Aspose.Slides keine Live-Datenbindung unterstützt, können Sie Diagramme programmgesteuert aktualisieren, indem Sie Datenpunkte ändern und Änderungen speichern.
+
+**Wie gehe ich mit mehreren Reihen in einem Diagramm um?**  
+Addieren Sie jede Serie mit `chart.ChartData.Series.Add` und füllen Sie es mit einzelnen Datenpunkten, wie oben gezeigt.
+
+**Kann ich die Farbe auch für positive Werte anpassen?**  
+Ja, ändern `series.Format.Fill.SolidFillColor.Color` um für alle nicht-negativen Werte eine bestimmte Farbe festzulegen.
+
+**Was ist, wenn mein Diagramm negative Werte nicht richtig anzeigt?**  
+Sicherstellen `InvertIfNegative` auf „true“ gesetzt ist, und überprüfen Sie, ob Ihren Datenpunkten korrekt negative Werte zugewiesen sind.
+
+**Wie kann ich Präsentationen in verschiedenen Formaten speichern?**  
+Verwenden Sie den entsprechenden Wert aus der `SaveFormat` Aufzählung beim Aufruf `Save`.
+
+**Gibt es eine Möglichkeit, Diagrammaktualisierungen mit Live-Daten zu automatisieren?**  
+Obwohl Aspose.Slides keine Live-Datenbindung unterstützt, können Sie Diagramme programmgesteuert aktualisieren, indem Sie Datenpunkte ändern und Änderungen speichern.
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
 - **Herunterladen**: Holen Sie sich die neuesten Veröffentlichungen von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/).

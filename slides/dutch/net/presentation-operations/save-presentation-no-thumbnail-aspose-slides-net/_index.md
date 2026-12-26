@@ -124,20 +124,20 @@ De volgende stappen zijn het verkennen van meer functies van Aspose.Slides en he
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een bibliotheek voor het programmatisch beheren van PowerPoint-presentaties met behulp van .NET.
+**Wat is Aspose.Slides?**  
+Een bibliotheek voor het programmatisch beheren van PowerPoint-presentaties met behulp van .NET.
 
-2. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik de meegeleverde installatieopdrachten in de pakketbeheerder van uw ontwikkelomgeving.
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik de meegeleverde installatieopdrachten in de pakketbeheerder van uw ontwikkelomgeving.
 
-3. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, er is een proefversie beschikbaar om de kernfunctionaliteiten te testen.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, er is een proefversie beschikbaar om de kernfunctionaliteiten te testen.
 
-4. **Heeft deze methode invloed op andere presentatiefuncties?**
-   - Nee, dit heeft alleen invloed op de generatie van miniaturen tijdens het opslaan.
+**Heeft deze methode invloed op andere presentatiefuncties?**  
+Nee, dit heeft alleen invloed op de generatie van miniaturen tijdens het opslaan.
 
-5. **Wat als mijn presentaties aangepaste miniaturen hebben?**
-   - Met deze instelling blijven bestaande miniaturen behouden door deze niet te overschrijven.
+**Wat als mijn presentaties aangepaste miniaturen hebben?**  
+Met deze instelling blijven bestaande miniaturen behouden door deze niet te overschrijven.
 
 ## Bronnen
 

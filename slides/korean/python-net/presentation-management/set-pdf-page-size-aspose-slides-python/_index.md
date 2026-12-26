@@ -141,20 +141,20 @@ Python용 Aspose.Slides를 사용하여 PDF 페이지 크기를 설정하면 프
 
 ## FAQ 섹션
 
-1. **내 콘텐츠가 PDF 페이지 크기에 맞는지 어떻게 확인할 수 있나요?**
-   - 사용 `slides.SlideSizeScaleType.ENSURE_FIT` 슬라이드 크기를 설정할 때.
+**내 콘텐츠가 PDF 페이지 크기에 맞는지 어떻게 확인할 수 있나요?**  
+사용 `slides.SlideSizeScaleType.ENSURE_FIT` 슬라이드 크기를 설정할 때.
 
-2. **A4나 Letter 외에 다른 사용자 정의 페이지 크기를 설정할 수 있나요?**
-   - 예, Aspose.Slides에서는 사용자 정의 차원을 허용합니다. `set_size()` 특정 너비와 높이 매개변수를 사용합니다.
+**A4나 Letter 외에 다른 사용자 정의 페이지 크기를 설정할 수 있나요?**  
+예, Aspose.Slides에서는 사용자 정의 차원을 허용합니다. `set_size()` 특정 너비와 높이 매개변수를 사용합니다.
 
-3. **PDF로 내보낼 때 충분한 해상도는 무엇입니까?**
-   - 고품질 출력을 위해서는 600 DPI(인치당 도트 수)의 해상도가 권장됩니다.
+**PDF로 내보낼 때 충분한 해상도는 무엇입니까?**  
+고품질 출력을 위해서는 600 DPI(인치당 도트 수)의 해상도가 권장됩니다.
 
-4. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 내보내기 전에 큰 파일을 분할하거나 이미지 해상도를 최적화하는 것을 고려하세요.
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+내보내기 전에 큰 파일을 분할하거나 이미지 해상도를 최적화하는 것을 고려하세요.
 
-5. **Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11).
+**Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11).
 
 ## 자원
 

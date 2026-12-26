@@ -120,11 +120,15 @@ Gratulacje! Opanowałeś formatowanie tekstu wewnątrz kolumn tabeli za pomocą 
 Aby jeszcze lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z jego obszerną dokumentacją i poeksperymentuj z innymi funkcjami, takimi jak animacje i przejścia.
 Gotowy do zastosowania tych technik? Spróbuj wdrożyć rozwiązanie w swoim następnym projekcie PowerPoint!
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python, jeśli pip się nie powiedzie?**
-   - Upewnij się, że masz stabilne połączenie internetowe lub rozważ użycie alternatywnego instalatora pakietów, takiego jak `conda`.
-2. **Jakie są najczęstsze błędy występujące przy formatowaniu tabel w Aspose.Slides?**
-   - Sprawdź, czy plik programu PowerPoint zawiera oczekiwaną strukturę tabeli i czy indeksy odpowiadają założeniom skryptu.
-3. **Czy mogę użyć tej metody również w przypadku plików Excel?**
-   - Aspose.Slides jest przeznaczony do prezentacji PowerPoint. Do zadań związanych z programem Excel warto użyć Aspose.Cells.
-4. **Jak wydajnie obsługiwać duże tabele za pomocą Aspose.Slides?**
-   - Przetwarzaj dane w blokach i optymalizuj wykorzystanie zasobów, szybko zamykając obiekty.
+
+**Jak zainstalować Aspose.Slides dla języka Python, jeśli pip się nie powiedzie?**  
+Upewnij się, że masz stabilne połączenie internetowe lub rozważ użycie alternatywnego instalatora pakietów, takiego jak `conda`.
+
+**Jakie są najczęstsze błędy występujące przy formatowaniu tabel w Aspose.Slides?**  
+Sprawdź, czy plik programu PowerPoint zawiera oczekiwaną strukturę tabeli i czy indeksy odpowiadają założeniom skryptu.
+
+**Czy mogę użyć tej metody również w przypadku plików Excel?**  
+Aspose.Slides jest przeznaczony do prezentacji PowerPoint. Do zadań związanych z programem Excel warto użyć Aspose.Cells.
+
+**Jak wydajnie obsługiwać duże tabele za pomocą Aspose.Slides?**  
+Przetwarzaj dane w blokach i optymalizuj wykorzystanie zasobów, szybko zamykając obiekty.

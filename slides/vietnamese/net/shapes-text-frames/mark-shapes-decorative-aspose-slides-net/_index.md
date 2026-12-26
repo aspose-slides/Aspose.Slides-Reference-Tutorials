@@ -129,16 +129,20 @@ Tại sao không thử áp dụng giải pháp này vào dự án thuyết trìn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc đánh dấu một hình dạng là trang trí là gì?**
-   - Nó đảm bảo các yếu tố trực quan không ảnh hưởng đến trình đọc màn hình, tăng cường khả năng truy cập.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để khám phá các tính năng của phần mềm.
-3. **Làm sao để đảm bảo bài thuyết trình của tôi dễ hiểu?**
-   - Đánh dấu các hình dạng không cần thiết là hình trang trí và kiểm tra bài thuyết trình của bạn bằng các công cụ trợ năng.
-4. **Nếu đường dẫn đầu ra không tồn tại thì sao?**
-   - Đảm bảo rằng thư mục được chỉ định trong `outFilePath` tồn tại hoặc tạo ra nó trước khi lưu.
-5. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý bộ nhớ phù hợp, bạn có thể làm việc hiệu quả trên các tập tin lớn.
+**Mục đích của việc đánh dấu một hình dạng là trang trí là gì?**  
+Nó đảm bảo các yếu tố trực quan không ảnh hưởng đến trình đọc màn hình, tăng cường khả năng truy cập.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để khám phá các tính năng của phần mềm.
+
+**Làm sao để đảm bảo bài thuyết trình của tôi dễ hiểu?**  
+Đánh dấu các hình dạng không cần thiết là hình trang trí và kiểm tra bài thuyết trình của bạn bằng các công cụ trợ năng.
+
+**Nếu đường dẫn đầu ra không tồn tại thì sao?**  
+Đảm bảo rằng thư mục được chỉ định trong `outFilePath` tồn tại hoặc tạo ra nó trước khi lưu.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ phù hợp, bạn có thể làm việc hiệu quả trên các tập tin lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

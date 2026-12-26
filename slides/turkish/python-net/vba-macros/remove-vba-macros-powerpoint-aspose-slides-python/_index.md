@@ -120,16 +120,21 @@ Aspose.Slides for Python kullanarak PowerPoint sunumlarından VBA makrolarını 
 **Sonraki Adımlar**: Bu teknikleri farklı sunum türlerine uygulamayı deneyin veya bu işlevselliği daha geniş bir otomasyon iş akışına entegre edin.
 
 ## SSS Bölümü
-1. **Tüm VBA modüllerini aynı anda kaldırabilir miyim?**
-   - Evet, tekrarla `document.vba_project.modules` ve döngünün içindeki her birini kaldırın.
-2. **Sunumumda makro yoksa ne olur?**
-   - Komut dosyası değişiklik yapmayacaktır; giriş dosyanızın VBA kodu içerdiğinden emin olun.
-3. **Birden fazla makro modülü içeren sunumları nasıl yönetebilirim?**
-   - Tümünü yinelemek için bir döngü kullanın `document.vba_project.modules` ve gerektiğinde her birini çıkarın.
-4. **Aspose.Slides for Python büyük dosyalar için uygun mudur?**
-   - Evet, kapsamlı PowerPoint dosyalarını etkili bir şekilde işleyecek şekilde tasarlanmıştır.
-5. **Gelişmiş özellikler hakkında daha fazla bilgiyi nereden alabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Tüm VBA modüllerini aynı anda kaldırabilir miyim?**  
+Evet, tekrarla `document.vba_project.modules` ve döngünün içindeki her birini kaldırın.
+
+**Sunumumda makro yoksa ne olur?**  
+Komut dosyası değişiklik yapmayacaktır; giriş dosyanızın VBA kodu içerdiğinden emin olun.
+
+**Birden fazla makro modülü içeren sunumları nasıl yönetebilirim?**  
+Tümünü yinelemek için bir döngü kullanın `document.vba_project.modules` ve gerektiğinde her birini çıkarın.
+
+**Aspose.Slides for Python büyük dosyalar için uygun mudur?**  
+Evet, kapsamlı PowerPoint dosyalarını etkili bir şekilde işleyecek şekilde tasarlanmıştır.
+
+**Gelişmiş özellikler hakkında daha fazla bilgiyi nereden alabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python .NET Referansı](https://reference.aspose.com/slides/python-net/)

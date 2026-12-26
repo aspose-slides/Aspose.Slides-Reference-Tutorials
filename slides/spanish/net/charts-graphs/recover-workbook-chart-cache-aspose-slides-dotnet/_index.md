@@ -126,16 +126,21 @@ Siguiendo esta guía, ha aprendido a recuperar datos de libros de trabajo de las
 ¿Listo para probarlo? ¡Implementa esta solución en tus proyectos y nota la diferencia en tus flujos de trabajo de presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo recuperar libros de trabajo desde gráficos vinculados a archivos en unidades de red?**
-   - Sí, siempre que las rutas de los archivos sean accesibles en tiempo de ejecución.
-2. **¿Qué pasa si los datos de mi gráfico no se recuperan correctamente?**
-   - Verifique nuevamente sus opciones de carga y asegúrese de que las referencias externas en el gráfico estén configuradas correctamente antes de la recuperación.
-3. **¿Existe un límite en la cantidad de gráficos de los que puedo recuperar datos en una presentación?**
-   - No, pero el rendimiento puede variar según los recursos del sistema.
-4. **¿Cómo maneja Aspose.Slides las diferentes versiones de archivos de PowerPoint?**
-   - Admite una amplia gama de formatos, lo que garantiza la compatibilidad entre varias versiones.
-5. **¿Puedo utilizar esta función con otros tipos de gráficos además de los gráficos de Excel?**
-   - Diseñado principalmente para datos vinculados a Excel, pero consulte la documentación para obtener soporte para otros tipos de gráficos.
+
+**¿Puedo recuperar libros de trabajo desde gráficos vinculados a archivos en unidades de red?**  
+Sí, siempre que las rutas de los archivos sean accesibles en tiempo de ejecución.
+
+**¿Qué pasa si los datos de mi gráfico no se recuperan correctamente?**  
+Verifique nuevamente sus opciones de carga y asegúrese de que las referencias externas en el gráfico estén configuradas correctamente antes de la recuperación.
+
+**¿Existe un límite en la cantidad de gráficos de los que puedo recuperar datos en una presentación?**  
+No, pero el rendimiento puede variar según los recursos del sistema.
+
+**¿Cómo maneja Aspose.Slides las diferentes versiones de archivos de PowerPoint?**  
+Admite una amplia gama de formatos, lo que garantiza la compatibilidad entre varias versiones.
+
+**¿Puedo utilizar esta función con otros tipos de gráficos además de los gráficos de Excel?**  
+Diseñado principalmente para datos vinculados a Excel, pero consulte la documentación para obtener soporte para otros tipos de gráficos.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

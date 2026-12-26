@@ -134,17 +134,20 @@ Prêt à l'essayer ? Commencez à convertir vos présentations dès aujourd'hui
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il s'agit d'une bibliothèque permettant de gérer et de manipuler des présentations PowerPoint par programmation en Python, y compris leur exportation sous forme d'images comme TIFF.
-   
-2. **Puis-je convertir plusieurs diapositives à la fois ?**
-   - Oui, la présentation entière peut être enregistrée sous forme de fichier TIFF unique contenant toutes les diapositives.
-3. **Quels sont les formats de pixels courants disponibles dans TiffOptions ?**
-   - Les options courantes incluent `FORMAT_8BPP_INDEXED` pour les couleurs indexées et les profondeurs de bits plus élevées comme 24 ou 32 bits par pixel pour les images en vraies couleurs.
-4. **Comment gérer les erreurs lors de la conversion ?**
-   - Utilisez les blocs try-except pour intercepter les exceptions, ce qui vous permet de consigner les erreurs ou de prendre des mesures correctives sans faire planter votre application.
-5. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Une version d'essai est disponible avec des fonctionnalités limitées. Pour un accès complet, pensez à acheter une licence ou à obtenir une licence temporaire à des fins d'évaluation.
+**À quoi sert Aspose.Slides pour Python ?**  
+Il s'agit d'une bibliothèque permettant de gérer et de manipuler des présentations PowerPoint par programmation en Python, y compris leur exportation sous forme d'images comme TIFF.
+
+**Puis-je convertir plusieurs diapositives à la fois ?**  
+Oui, la présentation entière peut être enregistrée sous forme de fichier TIFF unique contenant toutes les diapositives.
+
+**Quels sont les formats de pixels courants disponibles dans TiffOptions ?**  
+Les options courantes incluent `FORMAT_8BPP_INDEXED` pour les couleurs indexées et les profondeurs de bits plus élevées comme 24 ou 32 bits par pixel pour les images en vraies couleurs.
+
+**Comment gérer les erreurs lors de la conversion ?**  
+Utilisez les blocs try-except pour intercepter les exceptions, ce qui vous permet de consigner les erreurs ou de prendre des mesures correctives sans faire planter votre application.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Une version d'essai est disponible avec des fonctionnalités limitées. Pour un accès complet, pensez à acheter une licence ou à obtenir une licence temporaire à des fins d'évaluation.
 
 ## Ressources
 

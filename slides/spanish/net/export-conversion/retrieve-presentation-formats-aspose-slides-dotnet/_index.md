@@ -153,20 +153,20 @@ Ya aprendió a usar Aspose.Slides para .NET para recuperar el formato de archivo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para .NET?**
-   - Es una biblioteca para administrar presentaciones de PowerPoint mediante programación, que ofrece capacidades como leer, escribir y convertir archivos.
+**¿Para qué se utiliza Aspose.Slides para .NET?**  
+Es una biblioteca para administrar presentaciones de PowerPoint mediante programación, que ofrece capacidades como leer, escribir y convertir archivos.
 
-2. **¿Cómo manejo los formatos no compatibles en Aspose.Slides?**
-   - Utilice el `LoadFormat.Unknown` caso para administrar o registrar archivos que no coinciden con los formatos reconocidos.
+**¿Cómo manejo los formatos no compatibles en Aspose.Slides?**  
+Utilice el `LoadFormat.Unknown` caso para administrar o registrar archivos que no coinciden con los formatos reconocidos.
 
-3. **¿Puede Aspose.Slides convertir formatos de presentación?**
-   - Sí, admite la conversión entre varios formatos como PPTX a PDF y viceversa.
+**¿Puede Aspose.Slides convertir formatos de presentación?**  
+Sí, admite la conversión entre varios formatos como PPTX a PDF y viceversa.
 
-4. **¿Qué debo hacer si encuentro problemas de rendimiento?**
-   - Optimice su código administrando los recursos de manera efectiva y utilizando técnicas de manejo de datos eficientes proporcionadas por la biblioteca.
+**¿Qué debo hacer si encuentro problemas de rendimiento?**  
+Optimice su código administrando los recursos de manera efectiva y utilizando técnicas de manejo de datos eficientes proporcionadas por la biblioteca.
 
-5. **¿Cómo puedo ampliar esta función para diferentes tipos de archivos?**
-   - Explore la documentación de Aspose.Slides para manejar formatos adicionales e integrar funciones más avanzadas en su aplicación.
+**¿Cómo puedo ampliar esta función para diferentes tipos de archivos?**  
+Explore la documentación de Aspose.Slides para manejar formatos adicionales e integrar funciones más avanzadas en su aplicación.
 
 ## Recursos
 

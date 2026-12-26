@@ -152,16 +152,21 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 Aspose.Slides의 기능을 더욱 자세히 알아보려면 애니메이션이나 전환과 같은 다른 기능을 실험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides를 사용하는 주요 이점은 무엇입니까?**
-   - PowerPoint 파일을 프로그래밍 방식으로 만들고 조작하기 위한 포괄적인 API를 제공합니다.
-2. **직사각형 이외의 모양에도 패턴을 적용할 수 있나요?**
-   - 네, 패턴 채우기는 Aspose.Slides에서 지원하는 모든 모양 유형에 적용할 수 있습니다.
-3. **프레젠테이션이 제대로 저장되지 않으면 어떻게 되나요?**
-   - 파일 경로가 올바른지 확인하고 필요한 쓰기 권한이 있는지 확인하세요.
-4. **패턴 스타일을 동적으로 변경하려면 어떻게 해야 하나요?**
-   - 다음과 같은 속성을 사용하세요 `PatternFormat.PatternStyle` 프로그래밍 방식으로 다양한 스타일을 설정합니다.
-5. **Aspose.Slides 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 자세한 가이드와 코드 샘플을 확인하세요.
+
+**Aspose.Slides를 사용하는 주요 이점은 무엇입니까?**  
+PowerPoint 파일을 프로그래밍 방식으로 만들고 조작하기 위한 포괄적인 API를 제공합니다.
+
+**직사각형 이외의 모양에도 패턴을 적용할 수 있나요?**  
+네, 패턴 채우기는 Aspose.Slides에서 지원하는 모든 모양 유형에 적용할 수 있습니다.
+
+**프레젠테이션이 제대로 저장되지 않으면 어떻게 되나요?**  
+파일 경로가 올바른지 확인하고 필요한 쓰기 권한이 있는지 확인하세요.
+
+**패턴 스타일을 동적으로 변경하려면 어떻게 해야 하나요?**  
+다음과 같은 속성을 사용하세요 `PatternFormat.PatternStyle` 프로그래밍 방식으로 다양한 스타일을 설정합니다.
+
+**Aspose.Slides 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 자세한 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Slides .NET 참조](https://reference.aspose.com/slides/net/)

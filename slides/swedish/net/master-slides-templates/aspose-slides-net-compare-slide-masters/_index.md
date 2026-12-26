@@ -137,20 +137,20 @@ Experimentera med ytterligare funktioner i Aspose.Slides, som att sammanfoga pre
 
 ## FAQ-sektion
 
-1. **Kan jag även jämföra bildlayouter?**
-   - Ja, du kan utöka den här metoden för att jämföra bildlayouter genom att iterera över `presentation.Slides` i stället för `Masters`.
+**Kan jag även jämföra bildlayouter?**  
+Ja, du kan utöka den här metoden för att jämföra bildlayouter genom att iterera över `presentation.Slides` i stället för `Masters`.
 
-2. **Vad händer om mina presentationer är lösenordsskyddade?**
-   - Använd `LoadOptions` parametern i `Presentation` konstruktorn för att tillhandahålla ett lösenord.
+**Vad händer om mina presentationer är lösenordsskyddade?**  
+Använd `LoadOptions` parametern i `Presentation` konstruktorn för att tillhandahålla ett lösenord.
 
-3. **Hur hanterar jag skillnader i bildmallar?**
-   - Överväg att skapa en detaljerad rapport som belyser skillnaderna för manuell granskning.
+**Hur hanterar jag skillnader i bildmallar?**  
+Överväg att skapa en detaljerad rapport som belyser skillnaderna för manuell granskning.
 
-4. **Är Aspose.Slides gratis att använda?**
-   - En testversion finns tillgänglig, men du behöver en licens för att få full funktionalitet.
+**Är Aspose.Slides gratis att använda?**  
+En testversion finns tillgänglig, men du behöver en licens för att få full funktionalitet.
 
-5. **Kan den här koden anpassas för webbapplikationer?**
-   - Absolut! Denna logik kan integreras i ASP.NET eller andra .NET-baserade webbramverk.
+**Kan den här koden anpassas för webbapplikationer?**  
+Absolut! Denna logik kan integreras i ASP.NET eller andra .NET-baserade webbramverk.
 
 ## Resurser
 

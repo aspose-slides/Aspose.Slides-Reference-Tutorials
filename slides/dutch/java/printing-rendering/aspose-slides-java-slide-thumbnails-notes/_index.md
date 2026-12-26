@@ -135,16 +135,22 @@ Om de prestaties te optimaliseren bij het gebruik van Aspose.Slides:
 ## Conclusie
 Je zou nu een goed begrip moeten hebben van hoe je Aspose.Slides voor Java kunt gebruiken om miniaturen van dia's met notities te maken en standaardlettertypen te wijzigen. Deze functies kunnen het presentatiebeheerproces in verschillende applicaties aanzienlijk verbeteren. Overweeg om te experimenteren met andere renderingopties die beschikbaar zijn in Aspose.Slides voor verdere verkenning.
 ## FAQ-sectie
-1. **Kan ik de lettergrootte wijzigen als ik een standaardlettertype instel?**
-   - Ja, u kunt de lettergrootte en -stijl aanpassen door toegang te krijgen tot specifieke tekstelementen in dia's.
-2. **Is het mogelijk om miniaturen weer te geven voor alle dia's in een presentatie?**
-   - Absoluut! Loop door elke dia met behulp van `pres.getSlides().size()` en pas de renderinglogica dienovereenkomstig toe.
-3. **Hoe ga ik om met uitzonderingen bij het opslaan van afbeeldingen?**
-   - Gebruik try-catch-blokken in uw code voor het opslaan van afbeeldingen om potentiële IOExceptions op een elegante manier te beheren.
-4. **Kan Aspose.Slides met andere programmeertalen gebruikt worden?**
-   - Ja, het ondersteunt meerdere talen, waaronder .NET, C++ en meer.
-5. **Welke licentieopties zijn er voor het gebruik van Aspose.Slides na de proefperiode?**
-   - U kunt een licentie aanschaffen of kiezen voor een abonnement om alle functies te ontgrendelen.
+
+**Kan ik de lettergrootte wijzigen als ik een standaardlettertype instel?**  
+Ja, u kunt de lettergrootte en -stijl aanpassen door toegang te krijgen tot specifieke tekstelementen in dia's.
+
+**Is het mogelijk om miniaturen weer te geven voor alle dia's in een presentatie?**  
+Absoluut! Loop door elke dia met behulp van `pres.getSlides().size()` en pas de renderinglogica dienovereenkomstig toe.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van afbeeldingen?**  
+Gebruik try-catch-blokken in uw code voor het opslaan van afbeeldingen om potentiële IOExceptions op een elegante manier te beheren.
+
+**Kan Aspose.Slides met andere programmeertalen gebruikt worden?**  
+Ja, het ondersteunt meerdere talen, waaronder .NET, C++ en meer.
+
+**Welke licentieopties zijn er voor het gebruik van Aspose.Slides na de proefperiode?**  
+U kunt een licentie aanschaffen of kiezen voor een abonnement om alle functies te ontgrendelen.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)
 - [Download nieuwste versie](https://releases.aspose.com/slides/java/)

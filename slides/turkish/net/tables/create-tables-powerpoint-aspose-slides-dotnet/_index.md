@@ -146,16 +146,21 @@ Tebrikler! Artık Aspose.Slides for .NET kullanarak PowerPoint'te tabloları nas
 - Aspose.Slides'ı daha büyük bir projeye veya uygulamaya entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Tablo stillerini dinamik olarak değiştirebilir miyim?**
-   - Evet, sunumu kaydetmeden önce kodda tablo özelliklerini değiştirebilirsiniz.
-2. **İkiden fazla hücreyi birleştirmek mümkün müdür?**
-   - Kesinlikle. Endeksleri ayarlayın `MergeCells` daha geniş aralıklar için.
-3. **Aspose.Slides'ta çalışma zamanı hatasıyla karşılaşırsam ne olur?**
-   - Tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun ve kontrol edin [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) Çözümler için.
-4. **Tablo hücrelerindeki metni nasıl biçimlendirebilirim?**
-   - Kullanın `TextFrame` Bir hücrenin yazı tipi stilleri, boyutları ve renklerini uygulama özelliği.
-5. **Aspose.Slides'ta tablo boyutunda sınırlama var mı?**
-   - Aspose.Slides büyük sunumlarla iyi başa çıksa da, performansını her zaman belirli veri kümelerinizle test edin.
+
+**Tablo stillerini dinamik olarak değiştirebilir miyim?**  
+Evet, sunumu kaydetmeden önce kodda tablo özelliklerini değiştirebilirsiniz.
+
+**İkiden fazla hücreyi birleştirmek mümkün müdür?**  
+Kesinlikle. Endeksleri ayarlayın `MergeCells` daha geniş aralıklar için.
+
+**Aspose.Slides'ta çalışma zamanı hatasıyla karşılaşırsam ne olur?**  
+Tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun ve kontrol edin [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) Çözümler için.
+
+**Tablo hücrelerindeki metni nasıl biçimlendirebilirim?**  
+Kullanın `TextFrame` Bir hücrenin yazı tipi stilleri, boyutları ve renklerini uygulama özelliği.
+
+**Aspose.Slides'ta tablo boyutunda sınırlama var mı?**  
+Aspose.Slides büyük sunumlarla iyi başa çıksa da, performansını her zaman belirli veri kümelerinizle test edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

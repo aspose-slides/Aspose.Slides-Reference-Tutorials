@@ -163,20 +163,21 @@ Opanowując wyrównywanie kształtów za pomocą Aspose.Slides dla .NET, możesz
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Wdrażaj te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Zainstaluj go za pomocą NuGet, używając `Install-Package Aspose.Slides`.
 
-2. **Czy mogę selektywnie wyrównywać kształty w obrębie grupy kształtów?**
-   - Tak, użyj `AlignShapes` metoda z określonymi indeksami.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Zainstaluj go za pomocą NuGet, używając `Install-Package Aspose.Slides`.
 
-3. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**
-   - Zapewnij poprawną zgodność wersji i zarządzaj usuwaniem obiektów, aby zapobiec wyciekom pamięci.
+**Czy mogę selektywnie wyrównywać kształty w obrębie grupy kształtów?**  
+Tak, użyj `AlignShapes` metoda z określonymi indeksami.
 
-4. **Jak uzyskać tymczasową licencję zapewniającą pełny dostęp do funkcji?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose.
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**  
+Zapewnij poprawną zgodność wersji i zarządzaj usuwaniem obiektów, aby zapobiec wyciekom pamięci.
 
-5. **Gdzie mogę znaleźć więcej materiałów i dokumentacji?**
-   - Wymeldować się [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Jak uzyskać tymczasową licencję zapewniającą pełny dostęp do funkcji?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose.
+
+**Gdzie mogę znaleźć więcej materiałów i dokumentacji?**  
+Wymeldować się [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i materiały referencyjne na stronie [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net)

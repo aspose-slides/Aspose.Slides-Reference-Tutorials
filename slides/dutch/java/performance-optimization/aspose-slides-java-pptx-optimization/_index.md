@@ -152,20 +152,20 @@ Je hebt geleerd hoe je Aspose.Slides voor Java kunt gebruiken om PPTX-bestanden 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een bibliotheek voor het beheren van PowerPoint-presentaties in Java-toepassingen, met functies voor het maken, bewerken en opslaan van PPTX-bestanden.
+**Wat is Aspose.Slides?**  
+Een bibliotheek voor het beheren van PowerPoint-presentaties in Java-toepassingen, met functies voor het maken, bewerken en opslaan van PPTX-bestanden.
 
-2. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Gebruik de `dispose` Methode om bronnen direct vrij te maken na het verwerken van elke presentatie.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Gebruik de `dispose` Methode om bronnen direct vrij te maken na het verwerken van elke presentatie.
 
-3. **Kan Aspose.Slides andere elementen dan JavaScript-links overslaan?**
-   - Ja, verken aanvullende opties in de `PptxOptions` klasse voor verdere aanpassing.
+**Kan Aspose.Slides andere elementen dan JavaScript-links overslaan?**  
+Ja, verken aanvullende opties in de `PptxOptions` klasse voor verdere aanpassing.
 
-4. **Wat moet ik doen als er een fout optreedt bij het opslaan van een bestand?**
-   - Controleer de bestandspaden en zorg dat u over de juiste rechten beschikt om bestanden naar de opgegeven directory te schrijven.
+**Wat moet ik doen als er een fout optreedt bij het opslaan van een bestand?**  
+Controleer de bestandspaden en zorg dat u over de juiste rechten beschikt om bestanden naar de opgegeven directory te schrijven.
 
-5. **Hoe kan ik Aspose.Slides testen zonder het meteen te kopen?**
-   - Begin met de gratis proefversie, die alle functies bevat voor evaluatiedoeleinden.
+**Hoe kan ik Aspose.Slides testen zonder het meteen te kopen?**  
+Begin met de gratis proefversie, die alle functies bevat voor evaluatiedoeleinden.
 
 ## Bronnen
 - **Documentatie:** [Aspose-documentatie](https://reference.aspose.com/slides/java/)

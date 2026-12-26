@@ -91,16 +91,22 @@ Agora você sabe como adicionar guias de desenho verticais e horizontais no Powe
 **Próximos passos:**
 - Implemente essas etapas e observe melhorias no design das suas apresentações!
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides para Python?**
-   - Ele permite a manipulação programática de apresentações do PowerPoint, incluindo a adição de guias de desenho e a modificação de caixas de texto.
-2. **Como posso começar a usar o Aspose.Slides?**
-   - Instale-o usando pip e siga o guia de configuração deste tutorial.
-3. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, comece com uma avaliação gratuita ou uma licença temporária para ter acesso total aos recursos.
-4. **Existem limitações com guias de desenho?**
-   - É necessário um cálculo preciso de deslocamentos e posições.
-5. **E se eu encontrar erros ao salvar apresentações?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos, acessíveis e que nenhum outro aplicativo use esses arquivos.
+
+**Para que é usado o Aspose.Slides para Python?**  
+Ele permite a manipulação programática de apresentações do PowerPoint, incluindo a adição de guias de desenho e a modificação de caixas de texto.
+
+**Como posso começar a usar o Aspose.Slides?**  
+Instale-o usando pip e siga o guia de configuração deste tutorial.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, comece com uma avaliação gratuita ou uma licença temporária para ter acesso total aos recursos.
+
+**Existem limitações com guias de desenho?**  
+É necessário um cálculo preciso de deslocamentos e posições.
+
+**E se eu encontrar erros ao salvar apresentações?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos, acessíveis e que nenhum outro aplicativo use esses arquivos.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Baixe Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)

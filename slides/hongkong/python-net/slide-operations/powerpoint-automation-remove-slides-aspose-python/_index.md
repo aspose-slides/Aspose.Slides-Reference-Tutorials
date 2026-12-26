@@ -113,16 +113,21 @@ current_presentation.save(output_directory + "modified-presentation.pptx", slide
 **號召性用語：** 在您的下一個專案中實施此解決方案以簡化 PowerPoint 編輯！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides Python？**
-   - 使用 `pip install aspose.slides` 將庫新增到您的環境中。
-2. **我可以一次刪除多張投影片嗎？**
-   - 目前，您需要致電 `remove_at()` 每張幻燈片都以索引單獨顯示。
-3. **如果我嘗試刪除不存在的幻燈片索引會怎麼樣？**
-   - 你會遇到一個錯誤；確保指數在現有範圍內。
-4. **如何取得臨時執照？**
-   - 訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 了解詳情。
-5. **在哪裡可以找到有關 Aspose.Slides 功能的更多資訊？**
-   - 查看 [官方文檔](https://reference。aspose.com/slides/python-net/).
+
+**如何安裝 Aspose.Slides Python？**  
+使用 `pip install aspose.slides` 將庫新增到您的環境中。
+
+**我可以一次刪除多張投影片嗎？**  
+目前，您需要致電 `remove_at()` 每張幻燈片都以索引單獨顯示。
+
+**如果我嘗試刪除不存在的幻燈片索引會怎麼樣？**  
+你會遇到一個錯誤；確保指數在現有範圍內。
+
+**如何取得臨時執照？**  
+訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 了解詳情。
+
+**在哪裡可以找到有關 Aspose.Slides 功能的更多資訊？**  
+查看 [官方文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - 文件: [官方 Aspose.Slides 文檔](https://reference.aspose.com/slides/python-net/)

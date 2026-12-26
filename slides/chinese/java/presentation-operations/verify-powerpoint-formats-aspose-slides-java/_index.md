@@ -139,20 +139,20 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 一个用于管理 Java 应用程序内的演示文稿的强大库，提供广泛的格式支持和操作功能。
+**什么是 Aspose.Slides for Java？**  
+一个用于管理 Java 应用程序内的演示文稿的强大库，提供广泛的格式支持和操作功能。
 
-2. **如何将 Aspose.Slides 与其他系统集成？**
-   - 利用 API 或导出功能连接数据库、云服务或 Web 应用程序。
+**如何将 Aspose.Slides 与其他系统集成？**  
+利用 API 或导出功能连接数据库、云服务或 Web 应用程序。
 
-3. **我可以在商业项目中使用 Aspose.Slides 吗？**
-   - 是的，购买适当的许可证后。
+**我可以在商业项目中使用 Aspose.Slides 吗？**  
+是的，购买适当的许可证后。
 
-4. **Aspose.Slides 支持哪些文件格式？**
-   - 除了 PPTX 和 PPT 等 PowerPoint 格式外，它还支持 PDF、ODP 等。
+**Aspose.Slides 支持哪些文件格式？**  
+除了 PPTX 和 PPT 等 PowerPoint 格式外，它还支持 PDF、ODP 等。
 
-5. **使用 Aspose.Slides 验证文件时会对性能产生影响吗？**
-   - 我们使用的方法通过避免完整文件加载来最大限度地减少资源使用。
+**使用 Aspose.Slides 验证文件时会对性能产生影响吗？**  
+我们使用的方法通过避免完整文件加载来最大限度地减少资源使用。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/java/)

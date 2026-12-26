@@ -147,16 +147,21 @@ Chúng tôi đã khám phá cách xóa slide bằng cách sử dụng tham chi�
 Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp giải pháp này vào các dự án lớn hơn. Hãy thử triển khai giải pháp này trong các ứng dụng của riêng bạn và khám phá cách nó có thể cải thiện hiệu quả!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện toàn diện để quản lý bài thuyết trình theo chương trình.
-2. **Tôi phải xử lý những trường hợp ngoại lệ khi xóa slide như thế nào?**
-   - Sử dụng khối try-catch-finally để quản lý tài nguyên hiệu quả.
-3. **Tôi có thể xóa nhiều slide cùng lúc không?**
-   - Có, lặp lại bộ sưu tập slide và xóa khi cần thiết.
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Nó cung cấp bản dùng thử miễn phí để đánh giá; giấy phép có thể được mua.
-5. **Aspose.Slides hỗ trợ những định dạng nào?**
-   - Hỗ trợ PPT, PPTX, PDF, v.v., giúp nó trở nên linh hoạt cho nhiều ứng dụng khác nhau.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện toàn diện để quản lý bài thuyết trình theo chương trình.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi xóa slide như thế nào?**  
+Sử dụng khối try-catch-finally để quản lý tài nguyên hiệu quả.
+
+**Tôi có thể xóa nhiều slide cùng lúc không?**  
+Có, lặp lại bộ sưu tập slide và xóa khi cần thiết.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Nó cung cấp bản dùng thử miễn phí để đánh giá; giấy phép có thể được mua.
+
+**Aspose.Slides hỗ trợ những định dạng nào?**  
+Hỗ trợ PPT, PPTX, PDF, v.v., giúp nó trở nên linh hoạt cho nhiều ứng dụng khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

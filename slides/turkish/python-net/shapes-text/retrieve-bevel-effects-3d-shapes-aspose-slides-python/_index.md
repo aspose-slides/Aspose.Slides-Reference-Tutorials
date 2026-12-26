@@ -131,20 +131,20 @@ Bu eğitim, Python için Aspose.Slides kullanarak PowerPoint'te 3B şekillerdeki
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python ile PowerPoint dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+Python ile PowerPoint dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
 
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Pip ile kurulum: `pip install aspose.slides`.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Pip ile kurulum: `pip install aspose.slides`.
 
-3. **Aspose.Slides'ı satın almadan bu özelliği kullanabilir miyim?**
-   - Evet, işlevselliği test etmek için ücretsiz denemeyle başlayın.
+**Aspose.Slides'ı satın almadan bu özelliği kullanabilir miyim?**  
+Evet, işlevselliği test etmek için ücretsiz denemeyle başlayın.
 
-4. **PowerPoint'te eğim özellikleri nelerdir?**
-   - Şekil kenarlarını değiştirerek derinlik ve doku eklerler.
+**PowerPoint'te eğim özellikleri nelerdir?**  
+Şekil kenarlarını değiştirerek derinlik ve doku eklerler.
 
-5. **Birden fazla slayt veya şekli nasıl idare edebilirim?**
-   - Sunum dosyalarınızdaki slaytlar ve şekiller üzerinde yineleme yapmak için döngüleri kullanın.
+**Birden fazla slayt veya şekli nasıl idare edebilirim?**  
+Sunum dosyalarınızdaki slaytlar ve şekiller üzerinde yineleme yapmak için döngüleri kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -107,16 +107,21 @@ Vous avez appris à créer des miniatures de formes dans PowerPoint avec Aspose.
 Prêt à commencer ? Essayez-le et découvrez comment améliorer vos présentations PowerPoint dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque permettant de créer, de modifier et de convertir des fichiers PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour explorer ses fonctionnalités.
-3. **Comment gérer plusieurs diapositives dans ma présentation ?**
-   - Itérer à travers `presentation.slides` et appliquez la logique de génération de vignettes en conséquence.
-4. **Quels formats sont pris en charge pour l’enregistrement des miniatures ?**
-   - Aspose.Slides prend en charge divers formats d'image tels que PNG, JPEG, etc.
-5. **Puis-je personnaliser l'échelle des vignettes ?**
-   - Oui, ajustez les paramètres de largeur et de hauteur dans `get_image(...)` pour changer la taille de la vignette.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque permettant de créer, de modifier et de convertir des fichiers PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour explorer ses fonctionnalités.
+
+**Comment gérer plusieurs diapositives dans ma présentation ?**  
+Itérer à travers `presentation.slides` et appliquez la logique de génération de vignettes en conséquence.
+
+**Quels formats sont pris en charge pour l’enregistrement des miniatures ?**  
+Aspose.Slides prend en charge divers formats d'image tels que PNG, JPEG, etc.
+
+**Puis-je personnaliser l'échelle des vignettes ?**  
+Oui, ajustez les paramètres de largeur et de hauteur dans `get_image(...)` pour changer la taille de la vignette.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

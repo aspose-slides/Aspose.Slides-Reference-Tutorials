@@ -147,20 +147,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi presentasi ke PDF de
 
 ## Bagian FAQ
 
-1. **Bagaimana saya dapat mengotomatiskan konversi PDF untuk beberapa presentasi?**
-   - Anda dapat melakukan pengulangan melalui direktori yang berisi file PPTX, menerapkan fungsi yang sama ke setiap file.
+**Bagaimana saya dapat mengotomatiskan konversi PDF untuk beberapa presentasi?**  
+Anda dapat melakukan pengulangan melalui direktori yang berisi file PPTX, menerapkan fungsi yang sama ke setiap file.
 
-2. **Bagaimana jika catatan saya tidak muncul dengan benar dalam PDF?**
-   - Periksa Anda `NotesCommentsLayoutingOptions` pengaturan dan pastikan semuanya sesuai dengan format keluaran yang Anda inginkan.
+**Bagaimana jika catatan saya tidak muncul dengan benar dalam PDF?**  
+Periksa Anda `NotesCommentsLayoutingOptions` pengaturan dan pastikan semuanya sesuai dengan format keluaran yang Anda inginkan.
 
-3. **Bisakah saya menyertakan komentar beserta catatan?**
-   - Ya, konfigurasikan `comments_position` properti mirip dengan cara Anda mengaturnya `notes_position`.
+**Bisakah saya menyertakan komentar beserta catatan?**  
+Ya, konfigurasikan `comments_position` properti mirip dengan cara Anda mengaturnya `notes_position`.
 
-4. **Apakah ada cara untuk menyesuaikan tata letak PDF lebih lanjut?**
-   - Jelajahi lebih lanjut `PdfOptions` pengaturan untuk opsi penyesuaian lebih lanjut seperti margin dan orientasi.
+**Apakah ada cara untuk menyesuaikan tata letak PDF lebih lanjut?**  
+Jelajahi lebih lanjut `PdfOptions` pengaturan untuk opsi penyesuaian lebih lanjut seperti margin dan orientasi.
 
-5. **Apa yang terjadi jika berkas presentasi saya sangat besar?**
-   - Pertimbangkan untuk membaginya menjadi beberapa bagian yang lebih kecil atau menggunakan fitur pengoptimalan memori Aspose.Slides.
+**Apa yang terjadi jika berkas presentasi saya sangat besar?**  
+Pertimbangkan untuk membaginya menjadi beberapa bagian yang lebih kecil atau menggunakan fitur pengoptimalan memori Aspose.Slides.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

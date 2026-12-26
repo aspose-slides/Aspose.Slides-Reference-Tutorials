@@ -101,16 +101,22 @@ Nous avons expliqué comment automatiser le remplacement des polices dans les fi
 ### Prochaines étapes :
 Essayez d’expérimenter d’autres fonctionnalités d’Aspose.Slides pour améliorer encore vos compétences en gestion de présentation !
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Slides pour Python ?**
-   - Il est utilisé pour créer, éditer et convertir des présentations PowerPoint par programmation.
-2. **Puis-je remplacer plusieurs polices à la fois ?**
-   - Oui, vous pouvez exécuter plusieurs `replace_font` appels au sein d'une session pour modifier plusieurs polices.
-3. **Comment gérer les problèmes de licence de polices ?**
-   - Assurez-vous que les polices de remplacement sont sous licence pour une utilisation dans votre environnement. Aspose gère le rendu des polices, mais pas la gestion des licences.
-4. **Que faire si ma présentation n’est pas enregistrée après des modifications ?**
-   - Vérifiez les chemins d’accès et les autorisations des répertoires et assurez-vous que le script s’exécute sans erreur avant de tenter de sauvegarder.
-5. **Existe-t-il une limite au nombre de diapositives ou de polices que je peux traiter ?**
-   - Bien qu'Aspose.Slides soit robuste, le traitement de très grandes présentations peut nécessiter des techniques d'optimisation telles que la gestion de la mémoire.
+
+**Quelle est l’utilisation principale d’Aspose.Slides pour Python ?**  
+Il est utilisé pour créer, éditer et convertir des présentations PowerPoint par programmation.
+
+**Puis-je remplacer plusieurs polices à la fois ?**  
+Oui, vous pouvez exécuter plusieurs `replace_font` appels au sein d'une session pour modifier plusieurs polices.
+
+**Comment gérer les problèmes de licence de polices ?**  
+Assurez-vous que les polices de remplacement sont sous licence pour une utilisation dans votre environnement. Aspose gère le rendu des polices, mais pas la gestion des licences.
+
+**Que faire si ma présentation n’est pas enregistrée après des modifications ?**  
+Vérifiez les chemins d’accès et les autorisations des répertoires et assurez-vous que le script s’exécute sans erreur avant de tenter de sauvegarder.
+
+**Existe-t-il une limite au nombre de diapositives ou de polices que je peux traiter ?**  
+Bien qu'Aspose.Slides soit robuste, le traitement de très grandes présentations peut nécessiter des techniques d'optimisation telles que la gestion de la mémoire.
+
 ## Ressources
 - [Documentation des diapositives Aspose](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides pour Python](https://releases.aspose.com/slides/python-net/)

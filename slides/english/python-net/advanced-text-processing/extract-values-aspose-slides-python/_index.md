@@ -128,16 +128,20 @@ Try implementing these techniques in your projects today!
 
 ## FAQ Section
 
-1. **What is "Aspose.Slides Python"?**
-   - A powerful library to create, modify, and manage PowerPoint presentations programmatically using Python.
-2. **How do I handle multiple slides?**
-   - Loop through `pres.slides` to access each slide individually.
-3. **Can I extract values from all text frames in a presentation?**
-   - Yes, iterate over `pres.slides[].shapes[]` to reach every shape and check for text frame properties.
-4. **What are effective values useful for?**
-   - They help determine the final applied styles, crucial for ensuring consistent formatting.
-5. **Is Aspose.Slides free to use?**
-   - A trial version is available; full functionality requires a purchased license or temporary permit.
+**What is "Aspose.Slides Python"?**  
+A powerful library to create, modify, and manage PowerPoint presentations programmatically using Python.
+
+**How do I handle multiple slides?**  
+Loop through `pres.slides` to access each slide individually.
+
+**Can I extract values from all text frames in a presentation?**  
+Yes, iterate over `pres.slides[].shapes[]` to reach every shape and check for text frame properties.
+
+**What are effective values useful for?**  
+They help determine the final applied styles, crucial for ensuring consistent formatting.
+
+**Is Aspose.Slides free to use?**  
+A trial version is available; full functionality requires a purchased license or temporary permit.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

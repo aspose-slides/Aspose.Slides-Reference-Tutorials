@@ -120,16 +120,20 @@ Vous pouvez désormais améliorer l'expérience audio de vos présentations Powe
 
 ## Section FAQ
 
-1. **Comment garantir des transitions audio fluides dans mes présentations ?**
-   - Utilisez Aspose.Slides pour gérer efficacement les paramètres sonores, comme indiqué dans ce didacticiel.
-2. **Puis-je appliquer ces modifications à toutes les diapositives automatiquement ?**
-   - Oui, parcourez toutes les séquences de diapositives et appliquez une logique similaire par programmation.
-3. **Que faire si la présentation est trop volumineuse pour la mémoire de mon système ?**
-   - Optimisez en traitant uniquement les diapositives nécessaires ou en décomposant les tâches en parties plus petites.
-4. **Y a-t-il une limite au nombre d’animations que je peux modifier à la fois ?**
-   - Aucune limite pratique, mais l'efficacité diminue avec des opérations excessives.
-5. **Aspose.Slides peut-il s'intégrer à d'autres outils ?**
-   - Oui, il prend en charge diverses intégrations pour des fonctionnalités améliorées dans les flux de travail.
+**Comment garantir des transitions audio fluides dans mes présentations ?**  
+Utilisez Aspose.Slides pour gérer efficacement les paramètres sonores, comme indiqué dans ce didacticiel.
+
+**Puis-je appliquer ces modifications à toutes les diapositives automatiquement ?**  
+Oui, parcourez toutes les séquences de diapositives et appliquez une logique similaire par programmation.
+
+**Que faire si la présentation est trop volumineuse pour la mémoire de mon système ?**  
+Optimisez en traitant uniquement les diapositives nécessaires ou en décomposant les tâches en parties plus petites.
+
+**Y a-t-il une limite au nombre d’animations que je peux modifier à la fois ?**  
+Aucune limite pratique, mais l'efficacité diminue avec des opérations excessives.
+
+**Aspose.Slides peut-il s'intégrer à d'autres outils ?**  
+Oui, il prend en charge diverses intégrations pour des fonctionnalités améliorées dans les flux de travail.
 
 ## Ressources
 

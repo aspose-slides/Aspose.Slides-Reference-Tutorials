@@ -143,16 +143,21 @@ Opanowałeś już dodawanie slajdów, zarządzanie sekcjami i implementację ram
 Odkryj więcej funkcji Aspose.Slides, zagłębiając się w jego [dokumentacja](https://reference.aspose.com/slides/net/). Eksperymentuj z różnymi układami, typami mediów i przejściami, aby ulepszyć projekty prezentacji.
 
 ## Sekcja FAQ
-1. **Czy mogę dodać kilka sekcji na jednym slajdzie?**
-   Tak, możesz powiązać wiele slajdów z sekcją za pomocą `AddSection`.
-2. **Jakie formaty oprócz PPTX obsługuje Aspose.Slides?**
-   Obsługuje różne formaty, w tym PPT, ODP i PDF.
-3. **Jak zmienić układ istniejącego slajdu?**
-   Możesz modyfikować układy slajdów za pomocą kolekcji LayoutSlide w obiekcie prezentacji.
-4. **Czy mogę używać Aspose.Slides do przetwarzania wsadowego prezentacji?**
-   Oczywiście, jest on zaprojektowany do wydajnego zarządzania masowymi operacjami.
-5. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   Rozważ złożenie wniosku o tymczasową licencję lub odnowienie istniejącej licencji za pośrednictwem [Portal zakupowy Aspose](https://purchase.aspose.com/buy).
+
+**Czy mogę dodać kilka sekcji na jednym slajdzie?**  
+Tak, możesz powiązać wiele slajdów z sekcją za pomocą `AddSection`.
+
+**Jakie formaty oprócz PPTX obsługuje Aspose.Slides?**  
+Obsługuje różne formaty, w tym PPT, ODP i PDF.
+
+**Jak zmienić układ istniejącego slajdu?**  
+Możesz modyfikować układy slajdów za pomocą kolekcji LayoutSlide w obiekcie prezentacji.
+
+**Czy mogę używać Aspose.Slides do przetwarzania wsadowego prezentacji?**  
+Oczywiście, jest on zaprojektowany do wydajnego zarządzania masowymi operacjami.
+
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Rozważ złożenie wniosku o tymczasową licencję lub odnowienie istniejącej licencji za pośrednictwem [Portal zakupowy Aspose](https://purchase.aspose.com/buy).
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

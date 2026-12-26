@@ -117,16 +117,21 @@ Thiết lập đơn vị hiển thị trục biểu đồ bằng Aspose.Slides g
 Thử nghiệm với các loại biểu đồ và cấu hình khác nhau để nâng cao hơn nữa kỹ năng trình bày của bạn. Cân nhắc tích hợp các tính năng này vào quy trình tạo báo cáo tự động để tăng hiệu quả.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng đơn vị khác ngoài hàng triệu không?**
-   - Có, Aspose.Slides hỗ trợ nhiều đơn vị hiển thị khác nhau như hàng nghìn hoặc hàng tỷ.
-2. **Làm thế nào để tích hợp tính năng này vào các dự án hiện có?**
-   - Nhập khẩu `aspose.slides` mô-đun và làm theo các bước tương tự để thêm biểu đồ vào slide của bạn theo cách lập trình.
-3. **Nếu cài đặt của tôi không thành công thì sao?**
-   - Đảm bảo Python và pip được cài đặt đúng cách, sau đó thử cài đặt lại Aspose.Slides.
-4. **Tôi có thể áp dụng tính năng này cho các biểu đồ hiện có trong bài thuyết trình không?**
-   - Có, bạn có thể mở một bài thuyết trình hiện có và chỉnh sửa biểu đồ theo nhu cầu.
-5. **Có giới hạn về số lượng slide hoặc biểu đồ không?**
-   - Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi đối với các bài thuyết trình có dung lượng rất lớn.
+
+**Tôi có thể sử dụng đơn vị khác ngoài hàng triệu không?**  
+Có, Aspose.Slides hỗ trợ nhiều đơn vị hiển thị khác nhau như hàng nghìn hoặc hàng tỷ.
+
+**Làm thế nào để tích hợp tính năng này vào các dự án hiện có?**  
+Nhập khẩu `aspose.slides` mô-đun và làm theo các bước tương tự để thêm biểu đồ vào slide của bạn theo cách lập trình.
+
+**Nếu cài đặt của tôi không thành công thì sao?**  
+Đảm bảo Python và pip được cài đặt đúng cách, sau đó thử cài đặt lại Aspose.Slides.
+
+**Tôi có thể áp dụng tính năng này cho các biểu đồ hiện có trong bài thuyết trình không?**  
+Có, bạn có thể mở một bài thuyết trình hiện có và chỉnh sửa biểu đồ theo nhu cầu.
+
+**Có giới hạn về số lượng slide hoặc biểu đồ không?**  
+Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi đối với các bài thuyết trình có dung lượng rất lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

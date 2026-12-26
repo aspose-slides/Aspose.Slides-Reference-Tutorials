@@ -149,16 +149,21 @@ Genom att följa den här guiden har du lärt dig hur du utnyttjar kraften i Asp
 Experimentera med olika former och effekter eller utforska ytterligare Aspose.Slides-funktioner för att ytterligare anpassa dina presentationer.
 
 ## FAQ-sektion
-1. **Hur använder jag skuggeffekter på andra former?**
-   - Använd `EffectFormat` egenskapen som är tillgänglig på vilken form som helst för att tillämpa liknande effekter som visas för rektanglar.
-2. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, med korrekt resurshantering och med hjälp av Asposes optimerade metoder.
-3. **Är det möjligt att automatisera bildövergångar?**
-   - Absolut! Du kan ställa in anpassade animationer och övergångar programmatiskt.
-4. **Vilka andra filformat stöder Aspose.Slides?**
-   - Utöver PowerPoint-filer stöder den PDF, bilder och mer.
-5. **Hur felsöker jag installationsproblem?**
-   - Se till att din miljö uppfyller alla krav och hänvisa till Asposes officiella dokumentation för felsökningstips.
+
+**Hur använder jag skuggeffekter på andra former?**  
+Använd `EffectFormat` egenskapen som är tillgänglig på vilken form som helst för att tillämpa liknande effekter som visas för rektanglar.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, med korrekt resurshantering och med hjälp av Asposes optimerade metoder.
+
+**Är det möjligt att automatisera bildövergångar?**  
+Absolut! Du kan ställa in anpassade animationer och övergångar programmatiskt.
+
+**Vilka andra filformat stöder Aspose.Slides?**  
+Utöver PowerPoint-filer stöder den PDF, bilder och mer.
+
+**Hur felsöker jag installationsproblem?**  
+Se till att din miljö uppfyller alla krav och hänvisa till Asposes officiella dokumentation för felsökningstips.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -139,20 +139,20 @@ Kini Anda tahu cara mengekstrak makro VBA dari presentasi PowerPoint menggunakan
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka tangguh yang memungkinkan manipulasi presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka tangguh yang memungkinkan manipulasi presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan pip: `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan pip: `pip install aspose.slides`.
 
-3. **Dapatkah saya mengekstrak makro dari presentasi yang tidak mendukung makro?**
-   - Tidak, kamu butuh `.pptm` file dengan proyek VBA tertanam.
+**Dapatkah saya mengekstrak makro dari presentasi yang tidak mendukung makro?**  
+Tidak, kamu butuh `.pptm` file dengan proyek VBA tertanam.
 
-4. **Apa saja fitur utama Aspose.Slides?**
-   - Selain mengekstrak makro, aplikasi ini juga memungkinkan Anda membuat dan mengedit slide, menambahkan konten multimedia, dan banyak lagi.
+**Apa saja fitur utama Aspose.Slides?**  
+Selain mengekstrak makro, aplikasi ini juga memungkinkan Anda membuat dan mengedit slide, menambahkan konten multimedia, dan banyak lagi.
 
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

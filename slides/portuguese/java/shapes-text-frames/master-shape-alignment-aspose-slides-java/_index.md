@@ -166,20 +166,21 @@ Agrupar formas permite que você gerencie diversas formas como uma única entida
 Ao dominar o alinhamento de formas com o Aspose.Slides para Java, você pode criar apresentações de PowerPoint profissionais e visualmente atraentes. Experimente diferentes alinhamentos e agrupamentos para encontrar o que melhor atende às suas necessidades. Pronto para levar suas habilidades de apresentação para o próximo nível? Experimente implementar essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Java?**
-   - Use dependências do Maven ou Gradle ou baixe diretamente do site da Aspose.
 
-2. **Posso alinhar formas em vários slides?**
-   - Sim, itere pelos slides e aplique métodos de alinhamento conforme necessário.
+**Como instalo o Aspose.Slides para Java?**  
+Use dependências do Maven ou Gradle ou baixe diretamente do site da Aspose.
 
-3. **Quais são os problemas comuns com o alinhamento de formas?**
-   - Certifique-se de que as coordenadas estejam corretas; o desalinhamento geralmente resulta de valores de posicionamento incorretos.
+**Posso alinhar formas em vários slides?**  
+Sim, itere pelos slides e aplique métodos de alinhamento conforme necessário.
 
-4. **Como gerenciar apresentações grandes com eficiência?**
-   - Descarte os recursos adequadamente e use o processamento em lote para otimizar o desempenho.
+**Quais são os problemas comuns com o alinhamento de formas?**  
+Certifique-se de que as coordenadas estejam corretas; o desalinhamento geralmente resulta de valores de posicionamento incorretos.
 
-5. **O Aspose.Slides é gratuito?**
-   - Um teste gratuito está disponível, mas uma licença é necessária para acesso total.
+**Como gerenciar apresentações grandes com eficiência?**  
+Descarte os recursos adequadamente e use o processamento em lote para otimizar o desempenho.
+
+**O Aspose.Slides é gratuito?**  
+Um teste gratuito está disponível, mas uma licença é necessária para acesso total.
 
 ## Recursos
 - **Documentação**: [Referência da API Java Aspose.Slides](https://reference.aspose.com/slides/java/)

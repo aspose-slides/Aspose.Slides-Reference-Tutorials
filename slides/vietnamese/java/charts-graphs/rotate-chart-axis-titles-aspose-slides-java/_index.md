@@ -94,16 +94,22 @@ Thực hiện theo các biện pháp tốt nhất sẽ giúp duy trì hiệu su�
 Trong hướng dẫn này, chúng tôi đã đề cập đến cách xoay tiêu đề trục biểu đồ bằng Aspose.Slides for Java. Tính năng này có thể cải thiện đáng kể tác động trực quan của bài thuyết trình PowerPoint của bạn. Để tiếp tục khám phá thêm các tính năng khác, hãy xem [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Các bước tiếp theo**:Thử nghiệm các loại biểu đồ và cấu hình khác nhau để khám phá những cách mới nhằm nâng cao bài thuyết trình của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint trong các ứng dụng Java.
-2. **Làm thế nào để xoay các thành phần khác ngoài tiêu đề trục?**
-   - Sử dụng các phương pháp định dạng khối văn bản tương tự trên các đối tượng slide khác nhau.
-3. **Chức năng này có thể sử dụng với các phiên bản cũ hơn của Aspose.Slides không?**
-   - Nếu có thể, hãy kiểm tra tài liệu để biết các tính năng và khả năng tương thích cụ thể của từng phiên bản.
-4. **Nếu biểu đồ của tôi không hiển thị sau khi lưu thì sao?**
-   - Đảm bảo tất cả tài nguyên được quản lý và lưu đúng cách trong các khối try-finally.
-5. **Làm thế nào để xoay tiêu đề trục ngang?**
-   - Áp dụng các phương pháp tương tự trên `HorizontalAxis` đối tượng của biểu đồ của bạn.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint trong các ứng dụng Java.
+
+**Làm thế nào để xoay các thành phần khác ngoài tiêu đề trục?**  
+Sử dụng các phương pháp định dạng khối văn bản tương tự trên các đối tượng slide khác nhau.
+
+**Chức năng này có thể sử dụng với các phiên bản cũ hơn của Aspose.Slides không?**  
+Nếu có thể, hãy kiểm tra tài liệu để biết các tính năng và khả năng tương thích cụ thể của từng phiên bản.
+
+**Nếu biểu đồ của tôi không hiển thị sau khi lưu thì sao?**  
+Đảm bảo tất cả tài nguyên được quản lý và lưu đúng cách trong các khối try-finally.
+
+**Làm thế nào để xoay tiêu đề trục ngang?**  
+Áp dụng các phương pháp tương tự trên `HorizontalAxis` đối tượng của biểu đồ của bạn.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)

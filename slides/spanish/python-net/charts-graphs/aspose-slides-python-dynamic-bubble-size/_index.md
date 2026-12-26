@@ -142,16 +142,20 @@ Para explorar más, sumérjase en el [Documentación de Aspose.Slides](https://r
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación en Python.
-2. **¿Cómo puedo ajustar el tamaño de la burbuja para representar la altura en lugar del ancho?**
-   Cambiar `BubbleSizeRepresentationType.WIDTH` a `BubbleSizeRepresentationType.HEIGHT`.
-3. **¿Puedo usar Aspose.Slides con otros idiomas?**
-   Sí, admite múltiples entornos de programación, incluidos .NET y Java.
-4. **¿Cuáles son las principales ventajas de utilizar Aspose.Slides?**
-   Permite la automatización en la creación, modificación y exportación de presentaciones sin problemas.
-5. **¿Hay algún costo por utilizar Aspose.Slides para Python?**
-   Hay una prueba gratuita disponible; sin embargo, el uso comercial requiere la compra de una licencia.
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación en Python.
+
+**¿Cómo puedo ajustar el tamaño de la burbuja para representar la altura en lugar del ancho?**  
+Cambiar `BubbleSizeRepresentationType.WIDTH` a `BubbleSizeRepresentationType.HEIGHT`.
+
+**¿Puedo usar Aspose.Slides con otros idiomas?**  
+Sí, admite múltiples entornos de programación, incluidos .NET y Java.
+
+**¿Cuáles son las principales ventajas de utilizar Aspose.Slides?**  
+Permite la automatización en la creación, modificación y exportación de presentaciones sin problemas.
+
+**¿Hay algún costo por utilizar Aspose.Slides para Python?**  
+Hay una prueba gratuita disponible; sin embargo, el uso comercial requiere la compra de una licencia.
 
 ## Recursos
 

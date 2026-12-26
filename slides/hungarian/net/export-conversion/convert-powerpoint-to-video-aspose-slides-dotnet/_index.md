@@ -143,20 +143,20 @@ Készen állsz a továbblépésre? Alkalmazd ezt a konverziót a következő pro
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides for .NET-et?**
-   - Ez egy könyvtár, amellyel programozottan lehet PowerPoint-bemutatókat manipulálni, beleértve a diák videó formátumba konvertálását is.
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy könyvtár, amellyel programozottan lehet PowerPoint-bemutatókat manipulálni, beleértve a diák videó formátumba konvertálását is.
 
-2. **Hogyan állíthatom be a kimeneti videóm képkockasebességét?**
-   - Változtasd meg a `FPS` konstans a kódban a különböző képkockasebességek beállításához.
+**Hogyan állíthatom be a kimeneti videóm képkockasebességét?**  
+Változtasd meg a `FPS` konstans a kódban a különböző képkockasebességek beállításához.
 
-3. **Képes az Aspose.Slides teljesítményproblémák nélkül kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő memóriakezeléssel és kötegelt feldolgozási technikákkal.
+**Képes az Aspose.Slides teljesítményproblémák nélkül kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő memóriakezeléssel és kötegelt feldolgozási technikákkal.
 
-4. **Szükséges licenc az Aspose.Slides összes funkciójának használatához?**
-   - Az ingyenes próbaverzió korlátozott funkciókat biztosít; a teljes hozzáféréshez megvásárolt vagy ideiglenes licenc szükséges.
+**Szükséges licenc az Aspose.Slides összes funkciójának használatához?**  
+Az ingyenes próbaverzió korlátozott funkciókat biztosít; a teljes hozzáféréshez megvásárolt vagy ideiglenes licenc szükséges.
 
-5. **Hogyan integrálhatom ezt a videókonvertálást más rendszerekbe?**
-   - Exportáld a létrehozott képkockákat, és videószerkesztő eszközök vagy API-k segítségével videókká állíthatod össze őket a meglévő munkafolyamataidon belül.
+**Hogyan integrálhatom ezt a videókonvertálást más rendszerekbe?**  
+Exportáld a létrehozott képkockákat, és videószerkesztő eszközök vagy API-k segítségével videókká állíthatod össze őket a meglévő munkafolyamataidon belül.
 
 ## Erőforrás
 

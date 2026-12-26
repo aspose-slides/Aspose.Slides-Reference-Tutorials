@@ -124,16 +124,21 @@ Befolgen Sie Best Practices für die .NET-Speicherverwaltung, um die Anwendungse
 In diesem Tutorial haben Sie gelernt, wie Sie Diagrammdatenpunkte laden und anzeigen können mit **Aspose.Slides für .NET**Mit diesen Schritten können Sie Präsentationsdiagramme in Ihren Anwendungen effizient bearbeiten. Entdecken Sie weitere Funktionen von Aspose.Slides, z. B. das Erstellen von Präsentationen von Grund auf oder das Bearbeiten bestehender Präsentationen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren Reihen in einem Diagramm um?**
-   - Iterieren Sie durch `chart.ChartData.Series` um auf jede Serie einzeln zuzugreifen.
-2. **Kann ich Datenpunkte aus Diagrammen auf verschiedenen Folien extrahieren?**
-   - Ja, Durchschleifen `presentation.Slides` und wiederholen Sie den Diagrammextraktionsprozess für jede Folie.
-3. **Was ist, wenn meine Präsentation keine Diagramme enthält?**
-   - Implementieren Sie Kontrollen, um sicherzustellen, dass die Formen gegossen werden auf `Chart` Objekte nur, wenn es angebracht ist.
-4. **Wie aktualisiere ich einen Datenpunktwert im Diagramm?**
-   - Greifen Sie auf die gewünschten `IChartDataPoint` und ändern Sie seine `Value` Eigentum entsprechend.
-5. **Gibt es eine Möglichkeit, Änderungen wieder in der Präsentation zu speichern?**
-   - Ja, verwenden Sie die `presentation.Save()` Methode mit dem gewünschten Format nach der Durchführung von Änderungen.
+
+**Wie gehe ich mit mehreren Reihen in einem Diagramm um?**  
+Iterieren Sie durch `chart.ChartData.Series` um auf jede Serie einzeln zuzugreifen.
+
+**Kann ich Datenpunkte aus Diagrammen auf verschiedenen Folien extrahieren?**  
+Ja, Durchschleifen `presentation.Slides` und wiederholen Sie den Diagrammextraktionsprozess für jede Folie.
+
+**Was ist, wenn meine Präsentation keine Diagramme enthält?**  
+Implementieren Sie Kontrollen, um sicherzustellen, dass die Formen gegossen werden auf `Chart` Objekte nur, wenn es angebracht ist.
+
+**Wie aktualisiere ich einen Datenpunktwert im Diagramm?**  
+Greifen Sie auf die gewünschten `IChartDataPoint` und ändern Sie seine `Value` Eigentum entsprechend.
+
+**Gibt es eine Möglichkeit, Änderungen wieder in der Präsentation zu speichern?**  
+Ja, verwenden Sie die `presentation.Save()` Methode mit dem gewünschten Format nach der Durchführung von Änderungen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

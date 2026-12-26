@@ -131,20 +131,20 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python zwischen PPTX- und FODP
 
 ## FAQ-Bereich
 
-1. **Was ist FODP?**
-   - Fluent Open Document Presentation (FODP) ist ein offenes Dokumentformat für Präsentationen, ähnlich wie .pptx, aber kompatibler mit Open-Source-Plattformen.
+**Was ist FODP?**  
+Fluent Open Document Presentation (FODP) ist ein offenes Dokumentformat für Präsentationen, ähnlich wie .pptx, aber kompatibler mit Open-Source-Plattformen.
 
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, Sie können mit der kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, Sie können mit der kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
 
-3. **Ist es möglich, mit Aspose.Slides andere Präsentationsformate zu konvertieren?**
-   - Tatsächlich unterstützt Aspose.Slides verschiedene Formate, einschließlich PDF und Bildkonvertierungen.
+**Ist es möglich, mit Aspose.Slides andere Präsentationsformate zu konvertieren?**  
+Tatsächlich unterstützt Aspose.Slides verschiedene Formate, einschließlich PDF und Bildkonvertierungen.
 
-4. **Wie behebe ich Konvertierungsfehler?**
-   - Stellen Sie sicher, dass die Pfade korrekt sind und Sie über ausreichende Berechtigungen für Dateioperationen verfügen. Weitere Informationen finden Sie in den von Python bereitgestellten Fehlerprotokollen.
+**Wie behebe ich Konvertierungsfehler?**  
+Stellen Sie sicher, dass die Pfade korrekt sind und Sie über ausreichende Berechtigungen für Dateioperationen verfügen. Weitere Informationen finden Sie in den von Python bereitgestellten Fehlerprotokollen.
 
-5. **Was ist, wenn ich Präsentationen in großen Mengen konvertieren muss?**
-   - Sie können Verzeichnisse mit mehreren PPTX-Dateien durchlaufen und die gleiche Konvertierungslogik programmgesteuert anwenden.
+**Was ist, wenn ich Präsentationen in großen Mengen konvertieren muss?**  
+Sie können Verzeichnisse mit mehreren PPTX-Dateien durchlaufen und die gleiche Konvertierungslogik programmgesteuert anwenden.
 
 ## Ressourcen
 

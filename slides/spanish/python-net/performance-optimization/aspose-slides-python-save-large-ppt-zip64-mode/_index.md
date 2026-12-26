@@ -134,16 +134,20 @@ Ya dominas el guardado de presentaciones de PowerPoint en modo ZIP64 con Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el modo ZIP64 y por qué es importante?**
-   - El modo ZIP64 permite guardar archivos grandes sin alcanzar los límites de tamaño, algo esencial para presentaciones de datos extensas.
-2. **¿Cómo sé si mi presentación necesita compresión ZIP64?**
-   - Si el tamaño de su archivo supera los 4 GB o si trabaja con muchos medios integrados, considere usar ZIP64.
-3. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, una prueba gratuita permite utilizar la funcionalidad completa para fines de prueba.
-4. **¿Cuáles son algunos problemas comunes al guardar presentaciones en Python?**
-   - Las limitaciones de tamaño de archivos y los conflictos de versiones de bibliotecas son preocupaciones frecuentes.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides con Python?**
-   - Comprueba el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y ejemplos.
+**¿Qué es el modo ZIP64 y por qué es importante?**  
+El modo ZIP64 permite guardar archivos grandes sin alcanzar los límites de tamaño, algo esencial para presentaciones de datos extensas.
+
+**¿Cómo sé si mi presentación necesita compresión ZIP64?**  
+Si el tamaño de su archivo supera los 4 GB o si trabaja con muchos medios integrados, considere usar ZIP64.
+
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, una prueba gratuita permite utilizar la funcionalidad completa para fines de prueba.
+
+**¿Cuáles son algunos problemas comunes al guardar presentaciones en Python?**  
+Las limitaciones de tamaño de archivos y los conflictos de versiones de bibliotecas son preocupaciones frecuentes.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides con Python?**  
+Comprueba el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y ejemplos.
 
 ## Recursos
 

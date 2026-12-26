@@ -150,16 +150,21 @@ Grâce à Aspose.Slides pour .NET, vous pouvez facilement convertir des diaposit
 Prêt à passer à l'étape suivante ? Explorez les autres fonctionnalités d'Aspose.Slides en consultant notre documentation et en expérimentant d'autres !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une puissante bibliothèque .NET pour la gestion des présentations PowerPoint.
-2. **Comment gérer les licences pour une utilisation intensive ?**
-   - Envisagez d’acheter une licence ou d’en obtenir une temporaire pour accéder à toutes les fonctionnalités.
-3. **Puis-je convertir plusieurs diapositives à la fois ?**
-   - Oui, modifiez la boucle pour inclure des diapositives supplémentaires de votre présentation.
-4. **Que faire si ma sortie PDF manque de notes ?**
-   - Assurer `NotesPositions.BottomFull` se déroule dans `PdfOptions`.
-5. **Comment intégrer Aspose.Slides avec d'autres applications ?**
-   - Utilisez les API et les SDK fournis par Aspose pour une intégration transparente.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une puissante bibliothèque .NET pour la gestion des présentations PowerPoint.
+
+**Comment gérer les licences pour une utilisation intensive ?**  
+Envisagez d’acheter une licence ou d’en obtenir une temporaire pour accéder à toutes les fonctionnalités.
+
+**Puis-je convertir plusieurs diapositives à la fois ?**  
+Oui, modifiez la boucle pour inclure des diapositives supplémentaires de votre présentation.
+
+**Que faire si ma sortie PDF manque de notes ?**  
+Assurer `NotesPositions.BottomFull` se déroule dans `PdfOptions`.
+
+**Comment intégrer Aspose.Slides avec d'autres applications ?**  
+Utilisez les API et les SDK fournis par Aspose pour une intégration transparente.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

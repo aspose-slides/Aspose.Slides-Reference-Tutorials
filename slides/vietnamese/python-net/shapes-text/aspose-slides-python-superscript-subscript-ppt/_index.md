@@ -165,16 +165,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập giá trị thoát đúng cách?**
-   - Chỉ số trên: Giá trị dương (ví dụ: 30). Chỉ số dưới: Giá trị âm (ví dụ: -25).
-2. **Tôi có thể thêm nhiều hơn một chỉ số trên hoặc chỉ số dưới trong một đoạn văn không?**
-   - Có, tạo nhiều `Portion` các đối tượng trong cùng một đoạn văn.
-3. **Một số vấn đề phổ biến khi tích hợp Aspose.Slides Python là gì?**
-   - Đảm bảo môi trường của bạn được cấu hình đúng và bạn đang sử dụng các phiên bản thư viện tương thích.
-4. **Làm thế nào tôi có thể cấp phép sử dụng Aspose.Slides cho Python trong một dự án thương mại?**
-   - Truy cập trang mua hàng để lấy giấy phép thương mại: [Mua giấy phép](https://purchase.aspose.com/buy).
-5. **Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**
-   - Xác minh đường dẫn tệp và đảm bảo bạn có quyền ghi vào thư mục đầu ra.
+**Làm thế nào để thiết lập giá trị thoát đúng cách?**  
+Chỉ số trên: Giá trị dương (ví dụ: 30). Chỉ số dưới: Giá trị âm (ví dụ: -25).
+
+**Tôi có thể thêm nhiều hơn một chỉ số trên hoặc chỉ số dưới trong một đoạn văn không?**  
+Có, tạo nhiều `Portion` các đối tượng trong cùng một đoạn văn.
+
+**Một số vấn đề phổ biến khi tích hợp Aspose.Slides Python là gì?**  
+Đảm bảo môi trường của bạn được cấu hình đúng và bạn đang sử dụng các phiên bản thư viện tương thích.
+
+**Làm thế nào tôi có thể cấp phép sử dụng Aspose.Slides cho Python trong một dự án thương mại?**  
+Truy cập trang mua hàng để lấy giấy phép thương mại: [Mua giấy phép](https://purchase.aspose.com/buy).
+
+**Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**  
+Xác minh đường dẫn tệp và đảm bảo bạn có quyền ghi vào thư mục đầu ra.
 
 ## Tài nguyên
 

@@ -127,20 +127,20 @@ W tym samouczku nauczyłeś się, jak tworzyć i sprawdzać układ wykresu za po
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` w swoim terminalu.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` w swoim terminalu.
 
-2. **Czy mogę używać bezpłatnej wersji próbnej w celach komercyjnych?**
-   - Bezpłatna wersja próbna nadaje się do celów ewaluacyjnych, jednak wymaga licencji w środowiskach produkcyjnych.
+**Czy mogę używać bezpłatnej wersji próbnej w celach komercyjnych?**  
+Bezpłatna wersja próbna nadaje się do celów ewaluacyjnych, jednak wymaga licencji w środowiskach produkcyjnych.
 
-3. **Jakie typy wykresów są obsługiwane?**
-   - Aspose.Slides obsługuje różne typy wykresów, w tym wykresy kolumnowe, słupkowe, liniowe i kołowe.
+**Jakie typy wykresów są obsługiwane?**  
+Aspose.Slides obsługuje różne typy wykresów, w tym wykresy kolumnowe, słupkowe, liniowe i kołowe.
 
-4. **Jak mogę dostosować wygląd moich wykresów?**
-   - Użyj właściwości takich jak `chart.chart_title.text_frame.text` aby zmienić tytuły lub `chart.series[i].format.fill.fore_color` dla kolorów.
+**Jak mogę dostosować wygląd moich wykresów?**  
+Użyj właściwości takich jak `chart.chart_title.text_frame.text` aby zmienić tytuły lub `chart.series[i].format.fill.fore_color` dla kolorów.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej dokumentacji?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

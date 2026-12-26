@@ -145,16 +145,20 @@ print("Real External Hyperlink:", external_url_original)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的庫，用於以程式設計方式操作 PowerPoint 文件。
-2. **如何使用 Aspose.Slides 處理斷開的連結？**
-   - 提取當前和原始 URL 以識別差異。
-3. **我可以一次從所有幻燈片中提取超連結嗎？**
-   - 是的，根據需要迭代每張投影片和形狀。
-4. **是否可以透過程式更新連結？**
-   - 當然，使用 Aspose.Slides 的 API 方法來更新超連結屬性。
-5. **如果我的許可證文件遺失了，我該怎麼辦？**
-   - 您仍然可以在試用模式下嘗試這些功能，但可能會有一些限制。
+**什麼是 Aspose.Slides for Python？**  
+一個強大的庫，用於以程式設計方式操作 PowerPoint 文件。
+
+**如何使用 Aspose.Slides 處理斷開的連結？**  
+提取當前和原始 URL 以識別差異。
+
+**我可以一次從所有幻燈片中提取超連結嗎？**  
+是的，根據需要迭代每張投影片和形狀。
+
+**是否可以透過程式更新連結？**  
+當然，使用 Aspose.Slides 的 API 方法來更新超連結屬性。
+
+**如果我的許可證文件遺失了，我該怎麼辦？**  
+您仍然可以在試用模式下嘗試這些功能，但可能會有一些限制。
 
 ## 資源
 - **文件:** [Aspose.Slides Python文檔](https://reference.aspose.com/slides/python-net/)

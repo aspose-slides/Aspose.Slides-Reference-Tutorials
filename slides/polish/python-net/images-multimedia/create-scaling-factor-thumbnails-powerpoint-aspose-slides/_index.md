@@ -100,20 +100,20 @@ Następne kroki obejmują eksperymentowanie z różnymi kształtami i współczy
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides Python?**
-   - Jest to biblioteka do edycji prezentacji PowerPoint w Pythonie, umożliwiająca tworzenie, edycję i konwersję slajdów.
+**Czym jest Aspose.Slides Python?**  
+Jest to biblioteka do edycji prezentacji PowerPoint w Pythonie, umożliwiająca tworzenie, edycję i konwersję slajdów.
 
-2. **Jak zainstalować Aspose.Slides Python?**
-   - Użyj pip: `pip install aspose.slides`.
+**Jak zainstalować Aspose.Slides Python?**  
+Użyj pip: `pip install aspose.slides`.
 
-3. **Czy mogę użyć tej metody do innych formatów plików?**
-   - Aspose.Slides jest dostosowany do plików PPTX, ale obsługuje także inne formaty. Więcej szczegółów można znaleźć w dokumentacji.
+**Czy mogę użyć tej metody do innych formatów plików?**  
+Aspose.Slides jest dostosowany do plików PPTX, ale obsługuje także inne formaty. Więcej szczegółów można znaleźć w dokumentacji.
 
-4. **Jakie są najczęstsze problemy przy generowaniu miniatur?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i błędy uprawnień.
+**Jakie są najczęstsze problemy przy generowaniu miniatur?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i błędy uprawnień.
 
-5. **Gdzie mogę znaleźć więcej samouczków na temat Aspose.Slides Python?**
-   - Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej samouczków na temat Aspose.Slides Python?**  
+Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

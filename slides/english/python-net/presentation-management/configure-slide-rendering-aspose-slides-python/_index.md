@@ -149,16 +149,21 @@ Consider exploring other features of Aspose.Slides, such as slide transitions or
 **Call-to-Action**: Try these techniques in your projects today! Share your experiences and any challenges you encounter.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your project.
-2. **Can I change font settings for specific slides only?**
-   - Yes, apply rendering options per slide within the loop handling each slide.
-3. **What are common issues when saving images of slides?**
-   - Ensure paths exist and check that you have write permissions in the output directory.
-4. **How do I obtain a temporary license for Aspose.Slides?**
-   - Visit the official site to apply for a 30-day free trial license.
-5. **Can I render slides into formats other than images?**
-   - Absolutely, explore options like PDF export using `pres.save()` with different formats.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your project.
+
+**Can I change font settings for specific slides only?**  
+Yes, apply rendering options per slide within the loop handling each slide.
+
+**What are common issues when saving images of slides?**  
+Ensure paths exist and check that you have write permissions in the output directory.
+
+**How do I obtain a temporary license for Aspose.Slides?**  
+Visit the official site to apply for a 30-day free trial license.
+
+**Can I render slides into formats other than images?**  
+Absolutely, explore options like PDF export using `pres.save()` with different formats.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

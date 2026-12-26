@@ -139,16 +139,21 @@ In this tutorial, we explored how to access built-in presentation properties usi
 - Explore other features of Aspose.Slides to further enhance your presentations programmatically.
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   - A library that allows developers to manage PowerPoint files in .NET applications, including creating, editing, and converting presentations.
-2. **How do I get started with Aspose.Slides for .NET?**
-   - Install the library via NuGet Package Manager or using the .NET CLI commands provided above.
-3. **Can I access custom properties in PPTX files?**
-   - Yes, Aspose.Slides supports accessing both built-in and custom document properties.
-4. **What are some common use cases for accessing presentation properties?**
-   - Use it for document version tracking, metadata analysis, or integrating with other enterprise systems.
-5. **Are there any limitations to the free trial of Aspose.Slides?**
-   - The free trial allows you to test features but might have usage restrictions like watermarks on output files.
+
+**What is Aspose.Slides for .NET?**  
+A library that allows developers to manage PowerPoint files in .NET applications, including creating, editing, and converting presentations.
+
+**How do I get started with Aspose.Slides for .NET?**  
+Install the library via NuGet Package Manager or using the .NET CLI commands provided above.
+
+**Can I access custom properties in PPTX files?**  
+Yes, Aspose.Slides supports accessing both built-in and custom document properties.
+
+**What are some common use cases for accessing presentation properties?**  
+Use it for document version tracking, metadata analysis, or integrating with other enterprise systems.
+
+**Are there any limitations to the free trial of Aspose.Slides?**  
+The free trial allows you to test features but might have usage restrictions like watermarks on output files.
 
 ## Resources
 - **Documentation:** [Aspose.Slides for .NET Documentation](https://reference.aspose.com/slides/net/)

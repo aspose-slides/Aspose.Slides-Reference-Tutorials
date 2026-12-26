@@ -164,16 +164,21 @@ Anda kini telah mempelajari cara menambahkan dan menyembunyikan bentuk secara te
 Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang memungkinkan pengembang Java untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint.
-2. **Bagaimana cara menambahkan bentuk khusus ke slide saya?**
-   - Gunakan `addAutoShape` metode dengan berbeda `ShapeType` enums untuk menambahkan berbagai bentuk.
-3. **Bisakah saya menyembunyikan bentuk secara dinamis berdasarkan kondisi?**
-   - Ya, dengan menggunakan teks alternatif dan memeriksanya terhadap kondisi tertentu dalam kode Anda.
-4. **Apa saja masalah umum saat menyimpan presentasi?**
-   - Pastikan direktori keluaran ditentukan dengan benar dan dapat ditulis.
-5. **Bagaimana saya dapat mengelola kinerja dengan presentasi besar?**
-   - Optimalkan rendering bentuk dan kelola memori secara efisien untuk menjaga kinerja tetap lancar.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang memungkinkan pengembang Java untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint.
+
+**Bagaimana cara menambahkan bentuk khusus ke slide saya?**  
+Gunakan `addAutoShape` metode dengan berbeda `ShapeType` enums untuk menambahkan berbagai bentuk.
+
+**Bisakah saya menyembunyikan bentuk secara dinamis berdasarkan kondisi?**  
+Ya, dengan menggunakan teks alternatif dan memeriksanya terhadap kondisi tertentu dalam kode Anda.
+
+**Apa saja masalah umum saat menyimpan presentasi?**  
+Pastikan direktori keluaran ditentukan dengan benar dan dapat ditulis.
+
+**Bagaimana saya dapat mengelola kinerja dengan presentasi besar?**  
+Optimalkan rendering bentuk dan kelola memori secara efisien untuk menjaga kinerja tetap lancar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

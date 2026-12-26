@@ -133,16 +133,21 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mempelajari fitur-fitur lanju
 Siap untuk mulai mengonversi berkas Anda sendiri? Cobalah dan jelajahi semua yang ditawarkan Aspose.Slides!
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk mengevaluasi fitur-fiturnya.
-2. **Apakah ada batasan jumlah slide yang dapat saya konversi?**
-   - Tidak ada batasan khusus yang diberlakukan oleh Aspose.Slides untuk mengonversi berkas presentasi.
-3. **Bagaimana jika lingkungan Java saya tidak kompatibel?**
-   - Pastikan versi JDK Anda cocok atau melebihi yang disyaratkan oleh Aspose.Slides (JDK 16 dalam contoh ini).
-4. **Bagaimana cara menangani kesalahan konversi?**
-   - Terapkan penanganan kesalahan menggunakan blok try-catch untuk mengelola pengecualian selama operasi file.
-5. **Bisakah fitur ini diintegrasikan ke aplikasi web?**
-   - Tentu saja! Java Aspose.Slides dapat digunakan dalam logika sisi server untuk mengotomatiskan konversi presentasi dalam aplikasi web.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk mengevaluasi fitur-fiturnya.
+
+**Apakah ada batasan jumlah slide yang dapat saya konversi?**  
+Tidak ada batasan khusus yang diberlakukan oleh Aspose.Slides untuk mengonversi berkas presentasi.
+
+**Bagaimana jika lingkungan Java saya tidak kompatibel?**  
+Pastikan versi JDK Anda cocok atau melebihi yang disyaratkan oleh Aspose.Slides (JDK 16 dalam contoh ini).
+
+**Bagaimana cara menangani kesalahan konversi?**  
+Terapkan penanganan kesalahan menggunakan blok try-catch untuk mengelola pengecualian selama operasi file.
+
+**Bisakah fitur ini diintegrasikan ke aplikasi web?**  
+Tentu saja! Java Aspose.Slides dapat digunakan dalam logika sisi server untuk mengotomatiskan konversi presentasi dalam aplikasi web.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

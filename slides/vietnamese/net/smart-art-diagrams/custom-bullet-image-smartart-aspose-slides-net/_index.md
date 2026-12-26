@@ -137,20 +137,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã tùy chỉnh thành công
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi kích thước hình ảnh dấu đầu dòng?**
-   - Điều chỉnh `Stretch` chế độ phù hợp với các kích cỡ khác nhau hoặc thay đổi kích thước hình ảnh theo cách thủ công trước khi thêm chúng.
+**Làm thế nào để thay đổi kích thước hình ảnh dấu đầu dòng?**  
+Điều chỉnh `Stretch` chế độ phù hợp với các kích cỡ khác nhau hoặc thay đổi kích thước hình ảnh theo cách thủ công trước khi thêm chúng.
 
-2. **Định dạng tệp nào được hỗ trợ cho dấu đầu dòng tùy chỉnh?**
-   - Các định dạng phổ biến như JPEG, PNG và BMP đều được hỗ trợ; đảm bảo khả năng tương thích bằng cách chuyển đổi tệp khi cần.
+**Định dạng tệp nào được hỗ trợ cho dấu đầu dòng tùy chỉnh?**  
+Các định dạng phổ biến như JPEG, PNG và BMP đều được hỗ trợ; đảm bảo khả năng tương thích bằng cách chuyển đổi tệp khi cần.
 
-3. **Tôi có thể áp dụng tùy chỉnh này cho tất cả các nút trong đồ họa SmartArt không?**
-   - Vâng, lặp lại qua `smart.AllNodes` và áp dụng các thiết lập tương tự cho mỗi nút.
+**Tôi có thể áp dụng tùy chỉnh này cho tất cả các nút trong đồ họa SmartArt không?**  
+Vâng, lặp lại qua `smart.AllNodes` và áp dụng các thiết lập tương tự cho mỗi nút.
 
-4. **Tôi phải làm gì nếu hình ảnh của tôi không tải được?**
-   - Xác minh đường dẫn tệp là chính xác và đảm bảo hình ảnh tồn tại ở vị trí đó.
+**Tôi phải làm gì nếu hình ảnh của tôi không tải được?**  
+Xác minh đường dẫn tệp là chính xác và đảm bảo hình ảnh tồn tại ở vị trí đó.
 
-5. **Tôi có thể tùy chỉnh đồ họa SmartArt của mình như thế nào?**
-   - Khám phá các thuộc tính khác của `ISmartArt` Và `ISmartArtNode` để điều chỉnh màu sắc, kiểu dáng và nhiều thứ khác.
+**Tôi có thể tùy chỉnh đồ họa SmartArt của mình như thế nào?**  
+Khám phá các thuộc tính khác của `ISmartArt` Và `ISmartArtNode` để điều chỉnh màu sắc, kiểu dáng và nhiều thứ khác.
 
 ## Tài nguyên
 

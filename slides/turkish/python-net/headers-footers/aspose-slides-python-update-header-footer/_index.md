@@ -134,16 +134,20 @@ Bu kılavuzu takip ederek, Python için Aspose.Slides kullanarak başlıkları v
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Hızlı kurulum için.
-2. **Lisans satın almadan bu aracı kullanabilir miyim?**
-   - Evet, özellikleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
-3. **Aspose.Slides hangi formatları destekliyor?**
-   - PPT ve PPTX dahil olmak üzere çeşitli sunum dosya formatlarını destekler.
-4. **Yalnızca belirli slaytlar için alt bilgi metnini nasıl güncellerim?**
-   - Değiştir `set_all_footers_text` Belirli slaytları hedeflemek için yöntem mantığı.
-5. **Aspose.Slides hakkında daha detaylı dokümanları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un dokümantasyon sayfası](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Hızlı kurulum için.
+
+**Lisans satın almadan bu aracı kullanabilir miyim?**  
+Evet, özellikleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
+
+**Aspose.Slides hangi formatları destekliyor?**  
+PPT ve PPTX dahil olmak üzere çeşitli sunum dosya formatlarını destekler.
+
+**Yalnızca belirli slaytlar için alt bilgi metnini nasıl güncellerim?**  
+Değiştir `set_all_footers_text` Belirli slaytları hedeflemek için yöntem mantığı.
+
+**Aspose.Slides hakkında daha detaylı dokümanları nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un dokümantasyon sayfası](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları Python Belgeleri](https://reference.aspose.com/slides/python-net/)

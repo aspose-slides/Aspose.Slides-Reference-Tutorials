@@ -181,9 +181,11 @@ Om uw vaardigheden te blijven verbeteren:
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch maken en bewerken van presentaties binnen het .NET Framework.
-2. **Hoe installeer ik Aspose.Slides voor mijn project?**
-   - Gebruik NuGet Package Manager of de .NET CLI om het pakket aan uw project toe te voegen, zoals beschreven in het installatiegedeelte.
-3. **Kan ik Aspose.Slides gebruiken voor commerciële toepassingen?**
-   - Ja, u kunt een licentie voor commercieel gebruik kopen bij [Aspose's aankooppagina](https://purchase.aspose.com/slide).
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch maken en bewerken van presentaties binnen het .NET Framework.
+
+**Hoe installeer ik Aspose.Slides voor mijn project?**  
+Gebruik NuGet Package Manager of de .NET CLI om het pakket aan uw project toe te voegen, zoals beschreven in het installatiegedeelte.
+
+**Kan ik Aspose.Slides gebruiken voor commerciële toepassingen?**  
+Ja, u kunt een licentie voor commercieel gebruik kopen bij [Aspose's aankooppagina](https://purchase.aspose.com/slide).

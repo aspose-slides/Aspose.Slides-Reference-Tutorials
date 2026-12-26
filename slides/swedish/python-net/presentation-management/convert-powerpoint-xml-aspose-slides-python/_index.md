@@ -151,16 +151,21 @@ Du har lärt dig hur du konverterar PowerPoint-filer till XML, laddar befintliga
 Redo att testa det? Börja implementera och se hur Aspose.Slides kan effektivisera ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för Python till?**
-   - Den används för att hantera PowerPoint-filer programmatiskt, inklusive att konvertera format och manipulera bilder.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, du kan prova den kostnadsfria testversionen för att utforska dess funktioner.
-3. **Hur konverterar jag presentationer till andra filformat?**
-   - Använd `save` metod med olika parametrar i `SaveFormat` klass.
-4. **Vilka är några vanliga fel när man använder Aspose.Slides?**
-   - Vanliga problem inkluderar felaktiga sökvägsspecifikationer och ohanterade undantag under filåtgärder.
-5. **Kan jag lägga till anpassat innehåll i en ny bild?**
-   - Ja, du kan anpassa bilder genom att lägga till former, text eller andra element programmatiskt.
+
+**Vad används Aspose.Slides för Python till?**  
+Den används för att hantera PowerPoint-filer programmatiskt, inklusive att konvertera format och manipulera bilder.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, du kan prova den kostnadsfria testversionen för att utforska dess funktioner.
+
+**Hur konverterar jag presentationer till andra filformat?**  
+Använd `save` metod med olika parametrar i `SaveFormat` klass.
+
+**Vilka är några vanliga fel när man använder Aspose.Slides?**  
+Vanliga problem inkluderar felaktiga sökvägsspecifikationer och ohanterade undantag under filåtgärder.
+
+**Kan jag lägga till anpassat innehåll i en ny bild?**  
+Ja, du kan anpassa bilder genom att lägga till former, text eller andra element programmatiskt.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

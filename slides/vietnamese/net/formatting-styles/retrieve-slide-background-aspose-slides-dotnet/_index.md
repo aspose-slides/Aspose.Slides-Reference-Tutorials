@@ -138,20 +138,20 @@ Bây giờ bạn đã biết cách truy xuất và thao tác các thuộc tính 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của việc lấy thuộc tính nền của slide là gì?**
-   - Nó cho phép tùy chỉnh và phân tích tự động các kiểu trình bày.
+**Công dụng chính của việc lấy thuộc tính nền của slide là gì?**  
+Nó cho phép tùy chỉnh và phân tích tự động các kiểu trình bày.
 
-2. **Tôi có thể chỉnh sửa hình nền slide theo chương trình không?**
-   - Có, Aspose.Slides cung cấp API để thay đổi cài đặt nền một cách linh hoạt.
+**Tôi có thể chỉnh sửa hình nền slide theo chương trình không?**  
+Có, Aspose.Slides cung cấp API để thay đổi cài đặt nền một cách linh hoạt.
 
-3. **Aspose.Slides chỉ dành cho ứng dụng .NET phải không?**
-   - Không, nó hỗ trợ nhiều ngôn ngữ bao gồm Java, C++, v.v.
+**Aspose.Slides chỉ dành cho ứng dụng .NET phải không?**  
+Không, nó hỗ trợ nhiều ngôn ngữ bao gồm Java, C++, v.v.
 
-4. **Tôi có thể xử lý lỗi khi truy cập thuộc tính trang chiếu như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
+**Tôi có thể xử lý lỗi khi truy cập thuộc tính trang chiếu như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
 
-5. **Có những tùy chọn cấp phép nào cho Aspose.Slides?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép vĩnh viễn.
+**Có những tùy chọn cấp phép nào cho Aspose.Slides?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép vĩnh viễn.
 
 ## Tài nguyên
 

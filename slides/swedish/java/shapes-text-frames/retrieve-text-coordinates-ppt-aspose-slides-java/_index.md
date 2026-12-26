@@ -124,16 +124,20 @@ Att hämta koordinater för textdelar med Aspose.Slides för Java möjliggör au
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Ett bibliotek för att hantera PowerPoint-filer programmatiskt, med ett brett utbud av funktioner från att skapa presentationer till att extrahera data.
-2. **Hur kommer jag igång med Aspose.Slides för Java?**
-   - Börja med att integrera biblioteket i ditt projekt med hjälp av Maven eller Gradle och utforska [officiell dokumentation](https://reference.aspose.com/slides/java/).
-3. **Kan den här funktionen användas i kommersiella projekt?**
-   - Ja, den kan användas kommersiellt med en köpt licens.
-4. **Vilka är några vanliga problem vid extrahering av koordinater?**
-   - Vanliga fallgropar inkluderar felaktiga form- eller styckeindex och hantering av delar som inte har definierade koordinater.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd från samhället och officiellt stöd i alla utmaningar du möter.
+**Vad är Aspose.Slides för Java?**  
+Ett bibliotek för att hantera PowerPoint-filer programmatiskt, med ett brett utbud av funktioner från att skapa presentationer till att extrahera data.
+
+**Hur kommer jag igång med Aspose.Slides för Java?**  
+Börja med att integrera biblioteket i ditt projekt med hjälp av Maven eller Gradle och utforska [officiell dokumentation](https://reference.aspose.com/slides/java/).
+
+**Kan den här funktionen användas i kommersiella projekt?**  
+Ja, den kan användas kommersiellt med en köpt licens.
+
+**Vilka är några vanliga problem vid extrahering av koordinater?**  
+Vanliga fallgropar inkluderar felaktiga form- eller styckeindex och hantering av delar som inte har definierade koordinater.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd från samhället och officiellt stöd i alla utmaningar du möter.
 
 ## Resurser
 

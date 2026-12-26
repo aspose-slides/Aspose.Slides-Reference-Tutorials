@@ -141,16 +141,22 @@ presentation.Save(dataDir + "/AnimatingCategoriesElements_out.pptx", SaveFormat.
 ### 號召性用語
 準備好將您的 PowerPoint 簡報提升到一個新的水平嗎？在您的下一個專案中實施這些技術，看看動畫如何改變您的圖表！
 ## 常見問題部分
-1. **如何開始使用 Aspose.Slides for .NET？**
-   - 請按照上面詳細說明使用 NuGet 進行安裝，並從其網站取得許可證。
-2. **我可以使用 Aspose.Slides 為 PowerPoint 中的所有類型的圖表製作動畫嗎？**
-   - 是的，Aspose.Slides 支援各種動畫圖表類型。
-3. **如果我的簡報在一張投影片上有多個圖表怎麼辦？**
-   - 透過迭代訪問它們 `shapes` 收集並檢查其類型。
-4. **我該如何進一步自訂動畫？**
-   - 瀏覽 Aspose.Slides 文件以發現其他效果和自訂選項。
-5. **Aspose.Slides for .NET 是否與所有版本的 PowerPoint 相容？**
-   - 它支援最新版本，但請檢查 [官方文檔](https://reference.aspose.com/slides/net/) 了解具體細節。
+
+**如何開始使用 Aspose.Slides for .NET？**  
+請按照上面詳細說明使用 NuGet 進行安裝，並從其網站取得許可證。
+
+**我可以使用 Aspose.Slides 為 PowerPoint 中的所有類型的圖表製作動畫嗎？**  
+是的，Aspose.Slides 支援各種動畫圖表類型。
+
+**如果我的簡報在一張投影片上有多個圖表怎麼辦？**  
+透過迭代訪問它們 `shapes` 收集並檢查其類型。
+
+**我該如何進一步自訂動畫？**  
+瀏覽 Aspose.Slides 文件以發現其他效果和自訂選項。
+
+**Aspose.Slides for .NET 是否與所有版本的 PowerPoint 相容？**  
+它支援最新版本，但請檢查 [官方文檔](https://reference.aspose.com/slides/net/) 了解具體細節。
+
 ## 資源
 - **文件**：探索全部功能 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 - **下載 Aspose.Slides**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/net/).

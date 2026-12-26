@@ -139,16 +139,20 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng khác
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể truy cập vào thuộc tính tài liệu từ các tệp được bảo vệ bằng mật khẩu không?**
-   - Có, nhưng bạn sẽ cần phải thiết lập `password` tham số trong `LoadOptions`.
-2. **Phải làm sao nếu Aspose.Slides không tải được bài thuyết trình của tôi?**
-   - Đảm bảo đường dẫn tệp chính xác và kiểm tra xem môi trường Python của bạn đã được cấu hình đúng chưa.
-3. **Tôi phải cài đặt Aspose.Slides như thế nào nếu pip bị lỗi?**
-   - Xác minh kết nối internet của bạn, đảm bảo bạn có đủ quyền hoặc thử sử dụng môi trường ảo.
-4. **Phiên bản dùng thử miễn phí của Aspose.Slides có hạn chế gì không?**
-   - Bản dùng thử miễn phí có thể hạn chế việc sử dụng một số tính năng nhất định; hãy cân nhắc mua giấy phép để có quyền truy cập đầy đủ.
-5. **Tôi có thể đóng góp cho cộng đồng như thế nào nếu tôi phát triển các trường hợp sử dụng mới?**
-   - Chia sẻ kinh nghiệm và đoạn mã của bạn trên các diễn đàn như [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11).
+**Tôi có thể truy cập vào thuộc tính tài liệu từ các tệp được bảo vệ bằng mật khẩu không?**  
+Có, nhưng bạn sẽ cần phải thiết lập `password` tham số trong `LoadOptions`.
+
+**Phải làm sao nếu Aspose.Slides không tải được bài thuyết trình của tôi?**  
+Đảm bảo đường dẫn tệp chính xác và kiểm tra xem môi trường Python của bạn đã được cấu hình đúng chưa.
+
+**Tôi phải cài đặt Aspose.Slides như thế nào nếu pip bị lỗi?**  
+Xác minh kết nối internet của bạn, đảm bảo bạn có đủ quyền hoặc thử sử dụng môi trường ảo.
+
+**Phiên bản dùng thử miễn phí của Aspose.Slides có hạn chế gì không?**  
+Bản dùng thử miễn phí có thể hạn chế việc sử dụng một số tính năng nhất định; hãy cân nhắc mua giấy phép để có quyền truy cập đầy đủ.
+
+**Tôi có thể đóng góp cho cộng đồng như thế nào nếu tôi phát triển các trường hợp sử dụng mới?**  
+Chia sẻ kinh nghiệm và đoạn mã của bạn trên các diễn đàn như [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Tài nguyên
 

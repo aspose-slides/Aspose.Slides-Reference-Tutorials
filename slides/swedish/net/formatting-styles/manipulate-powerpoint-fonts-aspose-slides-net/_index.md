@@ -134,20 +134,20 @@ Experimentera med olika typsnitt och färger för att se vad som fungerar bäst 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett .NET-bibliotek som möjliggör manipulation av PowerPoint-presentationer.
+**Vad är Aspose.Slides?**  
+Ett .NET-bibliotek som möjliggör manipulation av PowerPoint-presentationer.
 
-2. **Hur ändrar jag textfärg i en bild?**
-   - Använd `SolidFillColor` egendom inom `FillFormat` av en del.
+**Hur ändrar jag textfärg i en bild?**  
+Använd `SolidFillColor` egendom inom `FillFormat` av en del.
 
-3. **Kan jag använda flera teckensnitt samtidigt?**
-   - Ja, du kan ställa in fetstil och kursiv stil samtidigt på delar.
+**Kan jag använda flera teckensnitt samtidigt?**  
+Ja, du kan ställa in fetstil och kursiv stil samtidigt på delar.
 
-4. **Vad händer om jag stöter på ett fel när jag sparar min presentation?**
-   - Kontrollera att filsökvägarna är korrekta och kontrollera om det finns behörighetsproblem.
+**Vad händer om jag stöter på ett fel när jag sparar min presentation?**  
+Kontrollera att filsökvägarna är korrekta och kontrollera om det finns behörighetsproblem.
 
-5. **Hur uppdaterar jag Aspose.Slides i mitt projekt?**
-   - Använd NuGet-pakethanteraren för att hitta och installera uppdateringar.
+**Hur uppdaterar jag Aspose.Slides i mitt projekt?**  
+Använd NuGet-pakethanteraren för att hitta och installera uppdateringar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

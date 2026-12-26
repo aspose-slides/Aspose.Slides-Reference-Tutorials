@@ -164,16 +164,20 @@ Je hebt nu geleerd hoe je ingesloten bestanden uit PowerPoint-presentaties kunt 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere bestandstypen uit een PowerPoint-presentatie halen?**
-   - Ja, Aspose.Slides ondersteunt het extraheren van verschillende bestandstypen die zijn opgeslagen als OLE-objecten.
-2. **Wat moet ik doen als er fouten optreden tijdens het uitpakken van bestanden?**
-   - Controleer de foutmeldingen op aanwijzingen en zorg dat uw paden en machtigingen correct zijn ingesteld.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om dia's in batches te verwerken om het geheugengebruik effectief te beheren.
-4. **Zit er een limiet aan het aantal OLE-objecten dat ik kan extraheren?**
-   - Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de complexiteit van de presentatie en de systeembronnen.
-5. **Kan deze methode worden geïntegreerd met andere systemen?**
-   - Ja, u kunt het extraheren van bestanden automatiseren als onderdeel van grotere workflows waarbij databases of cloudopslagoplossingen betrokken zijn.
+**Kan ik meerdere bestandstypen uit een PowerPoint-presentatie halen?**  
+Ja, Aspose.Slides ondersteunt het extraheren van verschillende bestandstypen die zijn opgeslagen als OLE-objecten.
+
+**Wat moet ik doen als er fouten optreden tijdens het uitpakken van bestanden?**  
+Controleer de foutmeldingen op aanwijzingen en zorg dat uw paden en machtigingen correct zijn ingesteld.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om dia's in batches te verwerken om het geheugengebruik effectief te beheren.
+
+**Zit er een limiet aan het aantal OLE-objecten dat ik kan extraheren?**  
+Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de complexiteit van de presentatie en de systeembronnen.
+
+**Kan deze methode worden geïntegreerd met andere systemen?**  
+Ja, u kunt het extraheren van bestanden automatiseren als onderdeel van grotere workflows waarbij databases of cloudopslagoplossingen betrokken zijn.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

@@ -146,20 +146,21 @@ Félicitations ! Vous avez appris à appliquer des effets de biseau aux formes 
 Prêt à améliorer vos compétences en présentation ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides Python ?**
-   - Il s'agit d'une bibliothèque conçue pour créer et manipuler des présentations PowerPoint par programmation, vous permettant d'automatiser la création de diapositives et d'améliorer les effets visuels.
 
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utilisez le gestionnaire de paquets pip : `pip install aspose.slides`.
+**À quoi sert Aspose.Slides Python ?**  
+Il s'agit d'une bibliothèque conçue pour créer et manipuler des présentations PowerPoint par programmation, vous permettant d'automatiser la création de diapositives et d'améliorer les effets visuels.
 
-3. **Puis-je appliquer d’autres effets 3D à l’aide d’Aspose.Slides ?**
-   - Oui, outre les effets de biseau, vous pouvez explorer différents formats 3D et préréglages pour personnaliser vos diapositives.
+**Comment installer Aspose.Slides pour Python ?**  
+Utilisez le gestionnaire de paquets pip : `pip install aspose.slides`.
 
-4. **Une licence est-elle requise pour bénéficier de toutes les fonctionnalités d'Aspose.Slides ?**
-   - Bien que vous puissiez utiliser la bibliothèque en mode d’essai avec des limitations, l’acquisition d’une licence vous permet de libérer tout son potentiel.
+**Puis-je appliquer d’autres effets 3D à l’aide d’Aspose.Slides ?**  
+Oui, outre les effets de biseau, vous pouvez explorer différents formats 3D et préréglages pour personnaliser vos diapositives.
 
-5. **Comment résoudre les problèmes de rendu de forme ?**
-   - Assurez-vous que toutes les bibliothèques sont correctement installées et que votre environnement Python est correctement configuré. Vérifiez l'absence d'erreurs de frappe ou de syntaxe dans votre code.
+**Une licence est-elle requise pour bénéficier de toutes les fonctionnalités d'Aspose.Slides ?**  
+Bien que vous puissiez utiliser la bibliothèque en mode d’essai avec des limitations, l’acquisition d’une licence vous permet de libérer tout son potentiel.
+
+**Comment résoudre les problèmes de rendu de forme ?**  
+Assurez-vous que toutes les bibliothèques sont correctement installées et que votre environnement Python est correctement configuré. Vérifiez l'absence d'erreurs de frappe ou de syntaxe dans votre code.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

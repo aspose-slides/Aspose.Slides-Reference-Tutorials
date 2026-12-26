@@ -190,20 +190,20 @@ Ya domina cómo cargar, recorrer, modificar y guardar presentaciones con SmartAr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las excepciones al cargar una presentación?**
-   - Utilice bloques try-catch para administrar excepciones relacionadas con IO y garantizar mensajes de error adecuados para la resolución de problemas.
+**¿Cómo manejo las excepciones al cargar una presentación?**  
+Utilice bloques try-catch para administrar excepciones relacionadas con IO y garantizar mensajes de error adecuados para la resolución de problemas.
 
-2. **¿Puede Aspose.Slides editar otros formatos de archivos además de PowerPoint?**
-   - Sí, admite varios formatos como PDF, TIFF y HTML, entre otros.
+**¿Puede Aspose.Slides editar otros formatos de archivos además de PowerPoint?**  
+Sí, admite varios formatos como PDF, TIFF y HTML, entre otros.
 
-3. **¿Cuáles son las opciones de licencia para Aspose.Slides?**
-   - Puede comenzar con una licencia de prueba gratuita o solicitar una temporal para fines de evaluación.
+**¿Cuáles son las opciones de licencia para Aspose.Slides?**  
+Puede comenzar con una licencia de prueba gratuita o solicitar una temporal para fines de evaluación.
 
-4. **¿Cómo puedo garantizar que mi aplicación funcione de manera eficiente con presentaciones grandes?**
-   - Utilice construcciones de bucle eficientes y descarte objetos rápidamente para administrar el uso de memoria de manera efectiva.
+**¿Cómo puedo garantizar que mi aplicación funcione de manera eficiente con presentaciones grandes?**  
+Utilice construcciones de bucle eficientes y descarte objetos rápidamente para administrar el uso de memoria de manera efectiva.
 
-5. **¿Es posible integrar Aspose.Slides en una aplicación Java basada en la nube?**
-   - Sí, al configurar la biblioteca dentro del código del lado del servidor, puede aprovechar sus funciones en entornos de nube.
+**¿Es posible integrar Aspose.Slides en una aplicación Java basada en la nube?**  
+Sí, al configurar la biblioteca dentro del código del lado del servidor, puede aprovechar sus funciones en entornos de nube.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

@@ -130,16 +130,20 @@ Consider exploring further features of Aspose.Slides, such as slide manipulation
 
 ## FAQ Section
 
-1. **Can I import multiple PDFs into a single PowerPoint presentation?**
-   - Yes, you can call `add_from_pdf` multiple times for different PDF files.
-2. **What file formats are supported by Aspose.Slides?**
-   - Aspose.Slides supports various formats including PPTX and PDF for input/output operations.
-3. **Is a paid license necessary to use Aspose.Slides Python?**
-   - A free trial license is available, but a paid version offers more features and support.
-4. **How can I troubleshoot import errors?**
-   - Check file paths, ensure your PDFs are not password-protected, and verify that Aspose.Slides is correctly installed.
-5. **Can this feature be integrated with other Python libraries or applications?**
-   - Yes, Aspose.Slides can be easily integrated into larger workflows using its comprehensive API.
+**Can I import multiple PDFs into a single PowerPoint presentation?**  
+Yes, you can call `add_from_pdf` multiple times for different PDF files.
+
+**What file formats are supported by Aspose.Slides?**  
+Aspose.Slides supports various formats including PPTX and PDF for input/output operations.
+
+**Is a paid license necessary to use Aspose.Slides Python?**  
+A free trial license is available, but a paid version offers more features and support.
+
+**How can I troubleshoot import errors?**  
+Check file paths, ensure your PDFs are not password-protected, and verify that Aspose.Slides is correctly installed.
+
+**Can this feature be integrated with other Python libraries or applications?**  
+Yes, Aspose.Slides can be easily integrated into larger workflows using its comprehensive API.
 
 ## Resources
 

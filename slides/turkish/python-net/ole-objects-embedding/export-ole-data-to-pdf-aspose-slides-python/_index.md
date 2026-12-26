@@ -139,16 +139,20 @@ Bunu kendiniz denemeye hazır mısınız? Bu adımları uygulayın ve belge yön
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Python kullanarak OLE verileri olmadan sunumları dışarı aktarabilir miyim?**
-   - Evet, ayarlayabilirsiniz `include_ole_data` PDF'de OLE nesnelerine ihtiyaç duyulmuyorsa False değerine ayarlanır.
-2. **İşleyebileceğim PowerPoint dosyalarının boyutunda bir sınır var mı?**
-   - Belirli bir sınır yoktur, ancak daha büyük dosyalar daha fazla bellek ve işlem süresi gerektirebilir.
-3. **Birden fazla gömülü nesnenin bulunduğu sunumları nasıl işlerim?**
-   - Aynı prosedür geçerlidir; tüm OLE verilerinin dışa aktarma seçeneklerinize dahil edildiğinden emin olun.
-4. **Bu yöntemle sunumları PDF dışındaki formatlara dönüştürmek mümkün müdür?**
-   - Aspose.Slides çeşitli formatları destekler, ancak belirli yöntemler değişiklik gösterebilir.
-5. **Karmaşık sunum öğelerinin kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Slides Python kullanarak OLE verileri olmadan sunumları dışarı aktarabilir miyim?**  
+Evet, ayarlayabilirsiniz `include_ole_data` PDF'de OLE nesnelerine ihtiyaç duyulmuyorsa False değerine ayarlanır.
+
+**İşleyebileceğim PowerPoint dosyalarının boyutunda bir sınır var mı?**  
+Belirli bir sınır yoktur, ancak daha büyük dosyalar daha fazla bellek ve işlem süresi gerektirebilir.
+
+**Birden fazla gömülü nesnenin bulunduğu sunumları nasıl işlerim?**  
+Aynı prosedür geçerlidir; tüm OLE verilerinin dışa aktarma seçeneklerinize dahil edildiğinden emin olun.
+
+**Bu yöntemle sunumları PDF dışındaki formatlara dönüştürmek mümkün müdür?**  
+Aspose.Slides çeşitli formatları destekler, ancak belirli yöntemler değişiklik gösterebilir.
+
+**Karmaşık sunum öğelerinin kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

@@ -154,20 +154,20 @@ Genom att följa den här handledningen har du lärt dig hur du anpassar teckens
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och hantera PowerPoint-presentationer programmatiskt med hjälp av Python.
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och hantera PowerPoint-presentationer programmatiskt med hjälp av Python.
 
-2. **Hur använder jag olika teckensnittsstilar i min diagramdatatabell?**
-   - Använd `font_name` egendom inom `portion_format` för att ställa in specifika teckensnitt som Arial eller Times New Roman.
+**Hur använder jag olika teckensnittsstilar i min diagramdatatabell?**  
+Använd `font_name` egendom inom `portion_format` för att ställa in specifika teckensnitt som Arial eller Times New Roman.
 
-3. **Kan jag använda Aspose.Slides gratis?**
-   - Du kan ladda ner och använda en testversion med begränsningar. En tillfällig licens finns tillgänglig för längre användning under utvecklingstiden.
+**Kan jag använda Aspose.Slides gratis?**  
+Du kan ladda ner och använda en testversion med begränsningar. En tillfällig licens finns tillgänglig för längre användning under utvecklingstiden.
 
-4. **Är det möjligt att ändra teckenfärgen i diagramdatatabeller?**
-   - Ja, justera `portion_format.fill_format.fill_type` och ställ in önskade färger med RGB-värden.
+**Är det möjligt att ändra teckenfärgen i diagramdatatabeller?**  
+Ja, justera `portion_format.fill_format.fill_type` och ställ in önskade färger med RGB-värden.
 
-5. **Hur hanterar jag fel när jag anpassar teckensnitt i Aspose.Slides?**
-   - Se till att alla egenskaper är korrekt refererade och initierade innan du tillämpar dem. Sök efter uppdateringar eller patchar till biblioteket om problemen kvarstår.
+**Hur hanterar jag fel när jag anpassar teckensnitt i Aspose.Slides?**  
+Se till att alla egenskaper är korrekt refererade och initierade innan du tillämpar dem. Sök efter uppdateringar eller patchar till biblioteket om problemen kvarstår.
 
 ## Resurser
 

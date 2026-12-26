@@ -163,16 +163,21 @@ In this tutorial, we've explored how to create and configure charts in presentat
 **Next Steps:** Try implementing these concepts in a real-world project to solidify your understanding.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to download and install it easily.
-2. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial or apply for a temporary license.
-3. **Is it possible to customize chart data labels further?**
-   - Absolutely! You can explore more formatting options provided by the library's API.
-4. **What are some common issues when creating charts?**
-   - Ensure all data points are correctly formatted and linked to the appropriate series.
-5. **How do I integrate Aspose.Slides with other systems?**
-   - Use its comprehensive API for seamless integration into your existing Python projects.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to download and install it easily.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial or apply for a temporary license.
+
+**Is it possible to customize chart data labels further?**  
+Absolutely! You can explore more formatting options provided by the library's API.
+
+**What are some common issues when creating charts?**  
+Ensure all data points are correctly formatted and linked to the appropriate series.
+
+**How do I integrate Aspose.Slides with other systems?**  
+Use its comprehensive API for seamless integration into your existing Python projects.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

@@ -123,16 +123,20 @@ Aprendió a crear y agregar un gráfico de columnas agrupadas en una presentaci�
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar el tipo de gráfico en Aspose.Slides para .NET?**
-   - Utilice diferentes `ChartType` enumeraciones como `Bar`, `Pie`, o `Line`.
-2. **¿Qué pasa si mi presentación no se puede guardar?**
-   - Asegúrese de tener permisos de escritura en el directorio especificado.
-3. **¿Puedo personalizar la apariencia del gráfico?**
-   - Sí, Aspose.Slides permite la personalización de colores, etiquetas y más.
-4. **¿Dónde puedo encontrar más documentación sobre Aspose.Slides para .NET?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/slides/net/).
-5. **¿Cómo manejo conjuntos de datos grandes en gráficos?**
-   - Divida los datos en series más pequeñas o utilice el filtrado de datos.
+**¿Cómo puedo cambiar el tipo de gráfico en Aspose.Slides para .NET?**  
+Utilice diferentes `ChartType` enumeraciones como `Bar`, `Pie`, o `Line`.
+
+**¿Qué pasa si mi presentación no se puede guardar?**  
+Asegúrese de tener permisos de escritura en el directorio especificado.
+
+**¿Puedo personalizar la apariencia del gráfico?**  
+Sí, Aspose.Slides permite la personalización de colores, etiquetas y más.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Slides para .NET?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/slides/net/).
+
+**¿Cómo manejo conjuntos de datos grandes en gráficos?**  
+Divida los datos en series más pequeñas o utilice el filtrado de datos.
 
 ## Recursos
 - **Documentación:** [Diapositivas de Aspose para referencia de .NET](https://reference.aspose.com/slides/net/)

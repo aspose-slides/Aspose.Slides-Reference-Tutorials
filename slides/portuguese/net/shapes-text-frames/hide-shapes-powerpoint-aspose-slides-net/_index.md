@@ -140,16 +140,21 @@ Seguindo este guia, você aprendeu a ocultar formas específicas no PowerPoint u
 Incentivamos você a implementar esta solução em seus projetos. Para desafios, consulte os recursos abaixo ou busque suporte no fórum.
 
 ## Seção de perguntas frequentes
-1. **O que é texto alternativo?**
-   O texto alternativo permite atribuir um rótulo descritivo às formas para facilitar a identificação e a manipulação dentro do código.
-2. **Posso ocultar formas com diferentes tipos de texto?**
-   Sim, qualquer sequência de caracteres atribuída como texto alternativo pode ser usada para fins de ocultação.
-3. **Existe um limite para o número de formas que posso ocultar?**
-   Não existe limite inerente, mas o desempenho pode variar com apresentações maiores.
-4. **Como posso garantir que meu aplicativo lide com apresentações grandes de forma eficiente?**
-   Otimize o uso de recursos gerenciando a memória de forma eficaz e atualizando o Aspose.Slides regularmente.
-5. **Onde posso encontrar suporte adicional, se necessário?**
-   Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) ou consulte a documentação abrangente para obter mais assistência.
+
+**O que é texto alternativo?**  
+O texto alternativo permite atribuir um rótulo descritivo às formas para facilitar a identificação e a manipulação dentro do código.
+
+**Posso ocultar formas com diferentes tipos de texto?**  
+Sim, qualquer sequência de caracteres atribuída como texto alternativo pode ser usada para fins de ocultação.
+
+**Existe um limite para o número de formas que posso ocultar?**  
+Não existe limite inerente, mas o desempenho pode variar com apresentações maiores.
+
+**Como posso garantir que meu aplicativo lide com apresentações grandes de forma eficiente?**  
+Otimize o uso de recursos gerenciando a memória de forma eficaz e atualizando o Aspose.Slides regularmente.
+
+**Onde posso encontrar suporte adicional, se necessário?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) ou consulte a documentação abrangente para obter mais assistência.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

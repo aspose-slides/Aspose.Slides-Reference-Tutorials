@@ -123,16 +123,20 @@ Klaar om wat je hebt geleerd in de praktijk te brengen? Experimenteer met versch
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek voor het programmatisch beheren van PowerPoint-bestanden, met functies als conversie tussen formaten.
-2. **Kan ik meerdere dia's tegelijk converteren?**
-   - Ja, u kunt de dia-indexen als een array opgeven bij het opslaan.
-3. **Welke invloed heeft CCITT4-compressie op de beeldkwaliteit?**
-   - Het is geoptimaliseerd voor zwart-witafbeeldingen, waardoor de bestandsgrootte wordt verkleind maar de helderheid behouden blijft.
-4. **Wat is het voordeel van het gebruik van Dithering bij conversie?**
-   - Dithering verbetert de weergave van grijstinten door tussenliggende tinten te simuleren.
-5. **Is Aspose.Slides .NET gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor commerciële projecten is een licentie vereist.
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek voor het programmatisch beheren van PowerPoint-bestanden, met functies als conversie tussen formaten.
+
+**Kan ik meerdere dia's tegelijk converteren?**  
+Ja, u kunt de dia-indexen als een array opgeven bij het opslaan.
+
+**Welke invloed heeft CCITT4-compressie op de beeldkwaliteit?**  
+Het is geoptimaliseerd voor zwart-witafbeeldingen, waardoor de bestandsgrootte wordt verkleind maar de helderheid behouden blijft.
+
+**Wat is het voordeel van het gebruik van Dithering bij conversie?**  
+Dithering verbetert de weergave van grijstinten door tussenliggende tinten te simuleren.
+
+**Is Aspose.Slides .NET gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor commerciële projecten is een licentie vereist.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

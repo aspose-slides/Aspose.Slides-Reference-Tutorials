@@ -141,16 +141,20 @@ Redo att testa det? Implementera lösningen i dina projekt och se hur mycket tid
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?** 
-   Ett kraftfullt bibliotek som låter utvecklare hantera PowerPoint-presentationer programmatiskt.
-2. **Kan jag bara ta bort specifika hyperlänkar?**
-   Ja, använd andra metoder som tillhandahålls av `HyperlinkQueries` att rikta in sig på specifika länkar.
-3. **Finns det en gräns för antalet bilder som Aspose.Slides kan hantera?**
-   Även om det inte finns någon uttrycklig gräns kan prestandan variera med mycket stora presentationer.
-4. **Hur kommer jag igång med mer komplexa presentationsmanipulationer?**
-   Utforska [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och exempel.
-5. **Var kan jag ställa frågor om jag stöter på problem?**
-   Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för stöd från communityn och utvecklare.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare hantera PowerPoint-presentationer programmatiskt.
+
+**Kan jag bara ta bort specifika hyperlänkar?**  
+Ja, använd andra metoder som tillhandahålls av `HyperlinkQueries` att rikta in sig på specifika länkar.
+
+**Finns det en gräns för antalet bilder som Aspose.Slides kan hantera?**  
+Även om det inte finns någon uttrycklig gräns kan prestandan variera med mycket stora presentationer.
+
+**Hur kommer jag igång med mer komplexa presentationsmanipulationer?**  
+Utforska [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och exempel.
+
+**Var kan jag ställa frågor om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för stöd från communityn och utvecklare.
 
 ## Resurser
 

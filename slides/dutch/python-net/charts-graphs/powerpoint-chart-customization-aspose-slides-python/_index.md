@@ -169,7 +169,9 @@ Je hebt nu een solide basis voor het maken, aanpassen en opslaan van PowerPoint-
 **Volgende stappen**: Experimenteer met verschillende grafiekconfiguraties of ontdek extra functies in Aspose.Slides om uw presentaties verder aan te passen.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
-2. **Kan ik deze bibliotheek gebruiken met andere grafiektypen?**
-   - Ja, Aspose.Slides ondersteunt verschillende grafiektypen. Raadpleeg de documentatie voor meer informatie.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
+
+**Kan ik deze bibliotheek gebruiken met andere grafiektypen?**  
+Ja, Aspose.Slides ondersteunt verschillende grafiektypen. Raadpleeg de documentatie voor meer informatie.

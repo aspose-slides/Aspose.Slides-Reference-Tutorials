@@ -121,16 +121,21 @@ license.set_license("Aspose.Total.lic")
 **号召性用语**：尝试在您的下一个项目中实施该解决方案，并通过受密码保护的演示文稿解锁无限可能的世界！
 
 ## 常见问题解答部分
-1. **Aspose.Slides Python 用于什么？**
-   - 它是一个功能强大的库，可以以编程方式创建、修改和打开 PowerPoint 演示文稿。
-2. **如何在我的 Python 环境中安装 Aspose.Slides？**
-   - 使用 pip 命令： `pip install aspose。slides`.
-3. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，有一个免费试用许可证可供使用，允许暂时完全访问其功能。
-4. **如果密码无效，我该怎么办？**
-   - 仔细检查密码并确保其与保护期间设置的密码完全匹配。
-5. **如何才能有效地管理大型演示文稿？**
-   - 利用 Python 的内存管理技术，例如单独处理幻灯片而不是一次加载所有内容。
+
+**Aspose.Slides Python 用于什么？**  
+它是一个功能强大的库，可以以编程方式创建、修改和打开 PowerPoint 演示文稿。
+
+**如何在我的 Python 环境中安装 Aspose.Slides？**  
+使用 pip 命令： `pip install aspose。slides`.
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，有一个免费试用许可证可供使用，允许暂时完全访问其功能。
+
+**如果密码无效，我该怎么办？**  
+仔细检查密码并确保其与保护期间设置的密码完全匹配。
+
+**如何才能有效地管理大型演示文稿？**  
+利用 Python 的内存管理技术，例如单独处理幻灯片而不是一次加载所有内容。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

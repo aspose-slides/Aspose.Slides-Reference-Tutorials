@@ -134,17 +134,20 @@ Klaar om het uit te proberen? Begin vandaag nog met het converteren van uw prese
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor Python gebruikt?**
-   - Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch in Python kunt beheren en bewerken. U kunt ze ook exporteren als afbeeldingen zoals TIFF.
-   
-2. **Kan ik meerdere dia's tegelijk converteren?**
-   - Ja, de volledige presentatie kan worden opgeslagen als één TIFF-bestand met alle dia's.
-3. **Welke veelvoorkomende pixelformaten zijn beschikbaar in TiffOptions?**
-   - Veelvoorkomende opties zijn onder meer: `FORMAT_8BPP_INDEXED` voor geïndexeerde kleuren en hogere bitdieptes, zoals 24 of 32 bits per pixel voor afbeeldingen met echte kleuren.
-4. **Hoe ga ik om met fouten tijdens de conversie?**
-   - Gebruik try-except-blokken om uitzonderingen op te sporen, zodat u fouten kunt loggen of corrigerende maatregelen kunt nemen zonder dat uw toepassing crasht.
-5. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een proefversie beschikbaar met beperkte functionaliteit. Voor volledige toegang kunt u overwegen een licentie aan te schaffen of een tijdelijke licentie aan te schaffen voor evaluatiedoeleinden.
+**Waarvoor wordt Aspose.Slides voor Python gebruikt?**  
+Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch in Python kunt beheren en bewerken. U kunt ze ook exporteren als afbeeldingen zoals TIFF.
+
+**Kan ik meerdere dia's tegelijk converteren?**  
+Ja, de volledige presentatie kan worden opgeslagen als één TIFF-bestand met alle dia's.
+
+**Welke veelvoorkomende pixelformaten zijn beschikbaar in TiffOptions?**  
+Veelvoorkomende opties zijn onder meer: `FORMAT_8BPP_INDEXED` voor geïndexeerde kleuren en hogere bitdieptes, zoals 24 of 32 bits per pixel voor afbeeldingen met echte kleuren.
+
+**Hoe ga ik om met fouten tijdens de conversie?**  
+Gebruik try-except-blokken om uitzonderingen op te sporen, zodat u fouten kunt loggen of corrigerende maatregelen kunt nemen zonder dat uw toepassing crasht.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een proefversie beschikbaar met beperkte functionaliteit. Voor volledige toegang kunt u overwegen een licentie aan te schaffen of een tijdelijke licentie aan te schaffen voor evaluatiedoeleinden.
 
 ## Bronnen
 

@@ -145,20 +145,20 @@ Dzięki temu przewodnikowi nauczyłeś się tworzyć i dostosowywać SmartArt w 
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy układ diagramu przepływu procesu?**
-   - Ten `BasicProcess` układ jest idealny dla prostych procesów.
+**Jaki jest najlepszy układ diagramu przepływu procesu?**  
+Ten `BasicProcess` układ jest idealny dla prostych procesów.
 
-2. **Jak programowo odwrócić kierunek SmartArt?**
-   - Użyj `setReversed(true)` metoda zmiany orientacji.
+**Jak programowo odwrócić kierunek SmartArt?**  
+Użyj `setReversed(true)` metoda zmiany orientacji.
 
-3. **Czy mogę używać Aspose.Slides bez konieczności natychmiastowego zakupu licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego lub zdobądź tymczasową licencję w celach testowych.
+**Czy mogę używać Aspose.Slides bez konieczności natychmiastowego zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego lub zdobądź tymczasową licencję w celach testowych.
 
-4. **Gdzie mogę znaleźć więcej przykładów manipulacji SmartArt?**
-   - Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej przykładów manipulacji SmartArt?**  
+Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe przewodniki i przykłady.
 
-5. **Jakie są wymagania systemowe do uruchomienia Aspose.Slides w Javie?**
-   - Upewnij się, że zainstalowany jest JDK 16 lub nowszy i że Twoje środowisko obsługuje Maven/Gradle.
+**Jakie są wymagania systemowe do uruchomienia Aspose.Slides w Javie?**  
+Upewnij się, że zainstalowany jest JDK 16 lub nowszy i że Twoje środowisko obsługuje Maven/Gradle.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

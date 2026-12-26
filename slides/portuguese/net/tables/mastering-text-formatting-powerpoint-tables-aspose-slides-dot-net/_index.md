@@ -139,20 +139,20 @@ Explore mais recursos do Aspose.Slides analisando sua documentação abrangente 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca robusta para gerenciar apresentações do PowerPoint programaticamente em ambientes .NET.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca robusta para gerenciar apresentações do PowerPoint programaticamente em ambientes .NET.
 
-2. **Posso aplicar vários formatos à mesma linha da tabela?**
-   - Sim, você pode empilhar várias configurações de formato como `PortionFormat`, `ParagraphFormat`, e `TextFrameFormat`.
+**Posso aplicar vários formatos à mesma linha da tabela?**  
+Sim, você pode empilhar várias configurações de formato como `PortionFormat`, `ParagraphFormat`, e `TextFrameFormat`.
 
-3. **O Aspose.Slides é gratuito?**
-   - Você pode começar com um teste gratuito ou solicitar uma licença temporária para fins de avaliação.
+**O Aspose.Slides é gratuito?**  
+Você pode começar com um teste gratuito ou solicitar uma licença temporária para fins de avaliação.
 
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Considere otimizar o uso de memória descartando objetos prontamente e aplicando operações em lote.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Considere otimizar o uso de memória descartando objetos prontamente e aplicando operações em lote.
 
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visite o [documentação oficial](https://reference.aspose.com/slides/net/) ou confira seus [fórum de suporte](https://forum.aspose.com/c/slides/11).
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visite o [documentação oficial](https://reference.aspose.com/slides/net/) ou confira seus [fórum de suporte](https://forum.aspose.com/c/slides/11).
 
 ## Recursos
 - **Documentação**: [Referência do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

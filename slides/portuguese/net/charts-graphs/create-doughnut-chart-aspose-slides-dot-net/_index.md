@@ -141,20 +141,20 @@ Pronto para experimentar? Acesse a seção de recursos abaixo e comece a experim
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para .NET?**  
-   É uma biblioteca para criar, modificar e converter apresentações do PowerPoint programaticamente.
+**Para que é usado o Aspose.Slides para .NET?**  
+É uma biblioteca para criar, modificar e converter apresentações do PowerPoint programaticamente.
 
-2. **Como posso alterar a cor dos segmentos do donut?**  
-   Usar `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` para ajustar as propriedades de preenchimento.
+**Como posso alterar a cor dos segmentos do donut?**  
+Usar `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` para ajustar as propriedades de preenchimento.
 
-3. **Posso criar vários gráficos em uma apresentação?**  
-   Sim, adicione quantos gráficos forem necessários repetindo as etapas de criação do gráfico em diferentes slides ou posições.
+**Posso criar vários gráficos em uma apresentação?**  
+Sim, adicione quantos gráficos forem necessários repetindo as etapas de criação do gráfico em diferentes slides ou posições.
 
-4. **Como licencio o Aspose.Slides for .NET para uso comercial?**  
-   Compre uma licença através do site oficial da Aspose para usá-la comercialmente.
+**Como licencio o Aspose.Slides for .NET para uso comercial?**  
+Compre uma licença através do site oficial da Aspose para usá-la comercialmente.
 
-5. **O que devo fazer se minha apresentação não for salva corretamente?**  
-   Verifique as permissões do caminho do arquivo e certifique-se de que as referências do seu projeto estejam atualizadas.
+**O que devo fazer se minha apresentação não for salva corretamente?**  
+Verifique as permissões do caminho do arquivo e certifique-se de que as referências do seu projeto estejam atualizadas.
 
 ## Recursos
 

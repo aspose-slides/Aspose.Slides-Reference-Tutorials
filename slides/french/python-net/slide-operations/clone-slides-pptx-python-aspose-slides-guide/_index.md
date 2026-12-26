@@ -124,20 +124,21 @@ Félicitations ! Vous maîtrisez l'art du clonage de diapositives dans vos pré
 Prêt à passer à l'étape suivante ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Slides pour Python ?** 
-   Utiliser `pip install aspose.slides` pour commencer.
 
-2. **Puis-je cloner plusieurs diapositives à la fois ?**
-   Oui, parcourez les diapositives que vous souhaitez cloner et utilisez le `add_clone()` méthode dans une boucle.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour commencer.
 
-3. **Que faire si je rencontre une erreur lors du clonage ?**
-   Vérifiez vos chemins de fichiers et assurez-vous que toutes les dépendances sont correctement installées.
+**Puis-je cloner plusieurs diapositives à la fois ?**  
+Oui, parcourez les diapositives que vous souhaitez cloner et utilisez le `add_clone()` méthode dans une boucle.
 
-4. **Est-il possible de cloner des diapositives entre différentes présentations ?**
-   Absolument ! Chargez les présentations source et cible, puis effectuez l'opération de clonage correspondante.
+**Que faire si je rencontre une erreur lors du clonage ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que toutes les dépendances sont correctement installées.
 
-5. **Comment optimiser les performances lors du traitement de fichiers volumineux ?**
-   Utilisez des techniques efficaces de gestion de la mémoire et traitez les diapositives par lots gérables.
+**Est-il possible de cloner des diapositives entre différentes présentations ?**  
+Absolument ! Chargez les présentations source et cible, puis effectuez l'opération de clonage correspondante.
+
+**Comment optimiser les performances lors du traitement de fichiers volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et traitez les diapositives par lots gérables.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

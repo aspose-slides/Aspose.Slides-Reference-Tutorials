@@ -163,20 +163,20 @@ Ya dominas la personalización de diapositivas de notas en presentaciones de Pow
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.Slides?**
-   - Visita [Licencia temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para aplicar.
-   
-2. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita pero con funcionalidad limitada.
+**¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
+Visita [Licencia temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para aplicar.
 
-3. **¿Cuáles son algunos problemas comunes al personalizar diapositivas de notas?**
-   - Asegúrese de que la ruta del archivo de presentación sea correcta; verifique si faltan directorios o hay permisos incorrectos.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita pero con funcionalidad limitada.
 
-4. **¿Cómo integro Aspose.Slides con otros sistemas?**
-   - Utilice la extensa API de la biblioteca para conectar y manipular presentaciones desde varias plataformas.
-   
-5. **¿Cuáles son las mejores prácticas para utilizar Aspose.Slides en proyectos de Python?**
-   - Administre los recursos de manera inteligente, cierre los objetos de presentación rápidamente y asegúrese de que su script maneje las excepciones correctamente.
+**¿Cuáles son algunos problemas comunes al personalizar diapositivas de notas?**  
+Asegúrese de que la ruta del archivo de presentación sea correcta; verifique si faltan directorios o hay permisos incorrectos.
+
+**¿Cómo integro Aspose.Slides con otros sistemas?**  
+Utilice la extensa API de la biblioteca para conectar y manipular presentaciones desde varias plataformas.
+
+**¿Cuáles son las mejores prácticas para utilizar Aspose.Slides en proyectos de Python?**  
+Administre los recursos de manera inteligente, cierre los objetos de presentación rápidamente y asegúrese de que su script maneje las excepciones correctamente.
 
 ## Recursos
 

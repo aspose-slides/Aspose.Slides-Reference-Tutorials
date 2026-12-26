@@ -143,16 +143,20 @@ Sie haben gelernt, wie Sie Aspose.Slides einrichten, gefälschte und echte Hyper
 
 ## FAQ-Bereich
 
-1. **Kann ich Hyperlinks aus allen Folien gleichzeitig extrahieren?**
-   - Ja, durchlaufen Sie jede Folie und wenden Sie dieselbe Extraktionslogik an.
-2. **Ist es möglich, extrahierte Links zu ändern?**
-   - Absolut! Sie können Hyperlinks nach Bedarf mithilfe von Aspose.Slides-Methoden ersetzen oder aktualisieren.
-3. **Wie gehe ich mit defekten Links um?**
-   - Verwenden Sie nach der Extraktion Validierungsprüfungen, um defekte URLs zu identifizieren und zu korrigieren.
-4. **Kann diese Methode in der Stapelverarbeitung verwendet werden?**
-   - Ja, integrieren Sie die Logik in Skripte zur automatisierten Stapelverarbeitung.
-5. **Welche Probleme treten häufig beim Extrahieren von Hyperlinks auf?**
-   - Zu den häufigsten Problemen zählen falsche Formindizes und unzugängliche Dateien. Stellen Sie sicher, dass Pfade und Indizes validiert werden.
+**Kann ich Hyperlinks aus allen Folien gleichzeitig extrahieren?**  
+Ja, durchlaufen Sie jede Folie und wenden Sie dieselbe Extraktionslogik an.
+
+**Ist es möglich, extrahierte Links zu ändern?**  
+Absolut! Sie können Hyperlinks nach Bedarf mithilfe von Aspose.Slides-Methoden ersetzen oder aktualisieren.
+
+**Wie gehe ich mit defekten Links um?**  
+Verwenden Sie nach der Extraktion Validierungsprüfungen, um defekte URLs zu identifizieren und zu korrigieren.
+
+**Kann diese Methode in der Stapelverarbeitung verwendet werden?**  
+Ja, integrieren Sie die Logik in Skripte zur automatisierten Stapelverarbeitung.
+
+**Welche Probleme treten häufig beim Extrahieren von Hyperlinks auf?**  
+Zu den häufigsten Problemen zählen falsche Formindizes und unzugängliche Dateien. Stellen Sie sicher, dass Pfade und Indizes validiert werden.
 
 ## Ressourcen
 

@@ -171,20 +171,20 @@ Próbáld ki ezeket a technikákat a következő projektedben, és nézd meg, ho
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, módosítását és kezelését.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, módosítását és kezelését.
 
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Telepítse a .NET CLI-n, a Package Manager konzolon vagy a NuGet Package Manager felhasználói felületén keresztül a beállítási szakaszban látható módon.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Telepítse a .NET CLI-n, a Package Manager konzolon vagy a NuGet Package Manager felhasználói felületén keresztül a beállítási szakaszban látható módon.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy ideiglenes licenc beszerzését a teljes funkciók eléréséhez.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy ideiglenes licenc beszerzését a teljes funkciók eléréséhez.
 
-4. **Hogyan menthetek el egy prezentációt programozottan?**
-   - Használd a `Save` módszer a `Presentation` objektum, megadva a fájl elérési útját és formátumát (pl. SaveFormat.Pptx).
+**Hogyan menthetek el egy prezentációt programozottan?**  
+Használd a `Save` módszer a `Presentation` objektum, megadva a fájl elérési útját és formátumát (pl. SaveFormat.Pptx).
 
-5. **Mi van, ha a könyvtáram nem létezik egy fájl mentésekor?**
-   - A szükséges könyvtárak létrehozásához implementálja a könyvtár-ellenőrzéseket az ebben az oktatóanyagban látható módon.
+**Mi van, ha a könyvtáram nem létezik egy fájl mentésekor?**  
+A szükséges könyvtárak létrehozásához implementálja a könyvtár-ellenőrzéseket az ebben az oktatóanyagban látható módon.
 
 ## Erőforrás
 

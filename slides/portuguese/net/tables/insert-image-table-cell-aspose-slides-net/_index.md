@@ -164,16 +164,21 @@ Agora você aprendeu a automatizar a inserção de imagens em células de tabela
 Pronto para implementar essas técnicas? Comece baixando a versão mais recente do Aspose.Slides para .NET do site oficial. Boa programação!
 
 ## Seção de perguntas frequentes
-1. **Como adiciono um formato de imagem diferente em uma célula de tabela?**
-   - Converta sua imagem para um formato compatível, como JPEG ou PNG, antes de carregá-la.
-2. **Posso redimensionar imagens dinamicamente ao inseri-las em células?**
-   - Sim, ajuste o `dblCols` e `dblRows` matrizes para alterar as dimensões das células de acordo.
-3. **E se minha apresentação não for salva corretamente?**
-   - Certifique-se de que todos os caminhos de arquivo estejam corretos e que você tenha permissões de gravação para o diretório de saída.
-4. **Como posso aplicar diferentes modos de preenchimento a imagens em células?**
-   - Explorar outros `PictureFillMode` opções como Lado a lado ou Centro para obter os efeitos desejados.
-5. **Existe um limite para quantos slides ou tabelas eu posso criar?**
-   - O Aspose.Slides lida com apresentações de forma eficiente, mas fique de olho no uso de memória para arquivos extremamente grandes.
+
+**Como adiciono um formato de imagem diferente em uma célula de tabela?**  
+Converta sua imagem para um formato compatível, como JPEG ou PNG, antes de carregá-la.
+
+**Posso redimensionar imagens dinamicamente ao inseri-las em células?**  
+Sim, ajuste o `dblCols` e `dblRows` matrizes para alterar as dimensões das células de acordo.
+
+**E se minha apresentação não for salva corretamente?**  
+Certifique-se de que todos os caminhos de arquivo estejam corretos e que você tenha permissões de gravação para o diretório de saída.
+
+**Como posso aplicar diferentes modos de preenchimento a imagens em células?**  
+Explorar outros `PictureFillMode` opções como Lado a lado ou Centro para obter os efeitos desejados.
+
+**Existe um limite para quantos slides ou tabelas eu posso criar?**  
+O Aspose.Slides lida com apresentações de forma eficiente, mas fique de olho no uso de memória para arquivos extremamente grandes.
 
 ## Recursos
 - [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

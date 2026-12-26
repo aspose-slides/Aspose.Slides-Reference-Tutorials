@@ -125,19 +125,19 @@ Aspose.Slides for Python 提供了一系列应用程序，包括：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个用于以编程方式管理 PowerPoint 演示文稿的强大库。
+**什么是 Aspose.Slides for Python？**  
+一个用于以编程方式管理 PowerPoint 演示文稿的强大库。
 
-2. **如何安装 Aspose.Slides？**
-   - 使用 `pip install aspose.slides` 下载并安装该软件包。
+**如何安装 Aspose.Slides？**  
+使用 `pip install aspose.slides` 下载并安装该软件包。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，使用免费试用版或临时许可证进行完全访问有一些限制。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，使用免费试用版或临时许可证进行完全访问有一些限制。
 
-4. **如何高效地处理大型 PowerPoint 文件？**
-   - 通过有效管理内存和及时关闭对象来优化资源使用情况。
+**如何高效地处理大型 PowerPoint 文件？**  
+通过有效管理内存和及时关闭对象来优化资源使用情况。
 
-5. **在哪里可以找到有关 Aspose.Slides 的其他资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细的指南和示例。
+**在哪里可以找到有关 Aspose.Slides 的其他资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细的指南和示例。
 
 立即踏上 Aspose.Slides for Python 之旅，改变您以编程方式管理 PowerPoint 演示文稿的方式！

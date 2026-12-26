@@ -165,16 +165,20 @@ Gotowy do wdrożenia? Wypróbuj w swoim następnym projekcie!
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.Slides?**
-   - Potrzebne jest środowisko programistyczne .NET i podstawowa znajomość języka C#.
-2. **Jak poradzić sobie z błędami podczas zamiany tekstu?**
-   - Sprawdź, czy nie ma odwołań zerowych i upewnij się, że ścieżki plików są poprawne.
-3. **Czy ta metoda działa we wszystkich wersjach programu PowerPoint?**
-   - Tak, Aspose.Slides obsługuje różne formaty PowerPoint.
-4. **Co zrobić, gdy moja prezentacja ma wiele slajdów do zaktualizowania?**
-   - Przejrzyj każdy slajd, stosując podejście podobne do zaprezentowanego na zdjęciu.
-5. **Czy korzystanie z Aspose.Slides dla .NET wiąże się z jakimiś kosztami?**
-   - Choć dostępna jest bezpłatna wersja próbna, pełny dostęp wymaga zakupu licencji.
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.Slides?**  
+Potrzebne jest środowisko programistyczne .NET i podstawowa znajomość języka C#.
+
+**Jak poradzić sobie z błędami podczas zamiany tekstu?**  
+Sprawdź, czy nie ma odwołań zerowych i upewnij się, że ścieżki plików są poprawne.
+
+**Czy ta metoda działa we wszystkich wersjach programu PowerPoint?**  
+Tak, Aspose.Slides obsługuje różne formaty PowerPoint.
+
+**Co zrobić, gdy moja prezentacja ma wiele slajdów do zaktualizowania?**  
+Przejrzyj każdy slajd, stosując podejście podobne do zaprezentowanego na zdjęciu.
+
+**Czy korzystanie z Aspose.Slides dla .NET wiąże się z jakimiś kosztami?**  
+Choć dostępna jest bezpłatna wersja próbna, pełny dostęp wymaga zakupu licencji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

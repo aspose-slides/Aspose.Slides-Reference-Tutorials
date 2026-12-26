@@ -148,16 +148,21 @@ Ao usar o Aspose.Slides para Java, considere o seguinte para otimizar o desempen
 Neste tutorial, exploramos como adicionar e recuperar hiperlinks de macro usando o Aspose.Slides para Java. Seguindo esses passos, você pode criar apresentações interativas e dinâmicas que aumentam o engajamento do usuário. Para explorar mais a fundo, considere explorar os recursos adicionais do Aspose.Slides ou integrá-lo a outros sistemas.
 
 ## Seção de perguntas frequentes
-1. **O que é um hiperlink de macro?**
-   - Um hiperlink de macro aciona um código específico quando clicado em uma apresentação.
-2. **Como posso alterar o tamanho e a posição das formas nos meus slides?**
-   - Use o `addAutoShape` parâmetros do método para ajustar dimensões e posicionamento.
-3. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, mas certifique-se de seguir as práticas recomendadas para gerenciamento de memória.
-4. **E se eu encontrar um erro ao definir um hiperlink?**
-   - Verifique se a sua forma foi adicionada corretamente e se o nome da macro existe.
-5. **Como posso aprender mais sobre os recursos avançados do Aspose.Slides?**
-   - Explorar [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias detalhados e referências de API.
+
+**O que é um hiperlink de macro?**  
+Um hiperlink de macro aciona um código específico quando clicado em uma apresentação.
+
+**Como posso alterar o tamanho e a posição das formas nos meus slides?**  
+Use o `addAutoShape` parâmetros do método para ajustar dimensões e posicionamento.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, mas certifique-se de seguir as práticas recomendadas para gerenciamento de memória.
+
+**E se eu encontrar um erro ao definir um hiperlink?**  
+Verifique se a sua forma foi adicionada corretamente e se o nome da macro existe.
+
+**Como posso aprender mais sobre os recursos avançados do Aspose.Slides?**  
+Explorar [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias detalhados e referências de API.
 
 ## Recursos
 - **Documentação**: Guia completo para usar o Aspose.Slides para Java: [Documentação Oficial](https://reference.aspose.com/slides/java/)

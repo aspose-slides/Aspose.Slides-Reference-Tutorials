@@ -138,20 +138,20 @@ Seguindo este guia, você aprendeu a compactar fontes incorporadas em apresenta�
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito de compactar fontes incorporadas?**
-   Reduzindo o tamanho do arquivo, mantendo a qualidade da apresentação.
+**Qual é o propósito de compactar fontes incorporadas?**  
+Reduzindo o tamanho do arquivo, mantendo a qualidade da apresentação.
 
-2. **Posso usar esse método com arquivos não PPTX?**
-   Este tutorial se concentra em arquivos PPTX, mas o Aspose.Slides também suporta outros formatos.
+**Posso usar esse método com arquivos não PPTX?**  
+Este tutorial se concentra em arquivos PPTX, mas o Aspose.Slides também suporta outros formatos.
 
-3. **Como a compactação de fontes afeta a legibilidade do texto?**
-   Mantém a mesma aparência visual; apenas o tamanho do arquivo é reduzido.
+**Como a compactação de fontes afeta a legibilidade do texto?**  
+Mantém a mesma aparência visual; apenas o tamanho do arquivo é reduzido.
 
-4. **O que acontece se eu encontrar erros durante a compactação?**
-   Verifique caminhos e permissões e trate exceções no seu código.
+**O que acontece se eu encontrar erros durante a compactação?**  
+Verifique caminhos e permissões e trate exceções no seu código.
 
-5. **O Aspose.Slides é gratuito para uso comercial?**
-   Uma versão de teste está disponível, mas é necessária a compra de uma licença para uso comercial.
+**O Aspose.Slides é gratuito para uso comercial?**  
+Uma versão de teste está disponível, mas é necessária a compra de uma licença para uso comercial.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

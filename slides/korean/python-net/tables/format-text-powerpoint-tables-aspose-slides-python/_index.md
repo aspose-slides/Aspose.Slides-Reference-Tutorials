@@ -150,20 +150,20 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 
 ## FAQ 섹션(H2)
 
-1. **여러 행에 걸쳐 셀의 텍스트를 동시에 서식 지정할 수 있나요?**
-   - 네, 루프 내에서 수정하려는 행을 반복합니다.
+**여러 행에 걸쳐 셀의 텍스트를 동시에 서식 지정할 수 있나요?**  
+네, 루프 내에서 수정하려는 행을 반복합니다.
 
-2. **제 표가 첫 번째 슬라이드에 없으면 어떻게 되나요?**
-   - 인덱스를 통해 접근하세요: `presentation.slides[index].shapes[0]`.
+**제 표가 첫 번째 슬라이드에 없으면 어떻게 되나요?**  
+인덱스를 통해 접근하세요: `presentation.slides[index].shapes[0]`.
 
-3. **Aspose.Slides Python에서 텍스트 색상을 어떻게 변경합니까?**
-   - 사용 `PortionFormat().fill_format.fill_type` 원하는 색상을 설정하세요.
+**Aspose.Slides Python에서 텍스트 색상을 어떻게 변경합니까?**  
+사용 `PortionFormat().fill_format.fill_type` 원하는 색상을 설정하세요.
 
-4. **Aspose.Slides를 사용하여 굵은 서식을 적용할 수 있나요?**
-   - 네, 사용하세요 `portion_format.font_bold = slides.NullableBool.True`.
+**Aspose.Slides를 사용하여 굵은 서식을 적용할 수 있나요?**  
+네, 사용하세요 `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Aspose.Slides Python을 사용하여 텍스트를 서식 지정하는 데에는 어떤 제한이 있습니까?**
-   - 다재다능하지만, 일부 특수한 글꼴 효과는 PowerPoint에서 수동으로 조정해야 할 수도 있습니다.
+**Aspose.Slides Python을 사용하여 텍스트를 서식 지정하는 데에는 어떤 제한이 있습니까?**  
+다재다능하지만, 일부 특수한 글꼴 효과는 PowerPoint에서 수동으로 조정해야 할 수도 있습니다.
 
 ## 자원
 

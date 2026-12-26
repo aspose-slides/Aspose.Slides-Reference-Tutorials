@@ -149,16 +149,20 @@ Wir ermutigen Sie, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
 
-1. **Was ist der Standardüberlappungswert für Serien?**
-   - Der Standardwert ist 0, was bedeutet, dass keine Überlappung vorliegt.
-2. **Kann ich Überschneidungen für mehrere Serien gleichzeitig anpassen?**
-   - Ja, durchlaufen Sie jede Serie und legen Sie den gewünschten Überlappungswert fest.
-3. **Gibt es einen maximalen negativen Überlappungswert?**
-   - Überlappungswerte liegen normalerweise in einem Bereich von -100 bis 100. Extreme Werte können jedoch die Darstellung des Diagramms verzerren.
-4. **Kann ich Aspose.Slides in Nicht-.NET-Umgebungen verwenden?**
-   - Aspose.Slides ist hauptsächlich für .NET- und Java-Plattformen konzipiert.
-5. **Wie behebe ich Probleme mit überlappenden Diagrammen?**
-   - Stellen Sie sicher, dass alle Serien richtig konfiguriert sind, und prüfen Sie, ob in Ihren Diagrammtypeinstellungen Kompatibilitätsprobleme vorliegen.
+**Was ist der Standardüberlappungswert für Serien?**  
+Der Standardwert ist 0, was bedeutet, dass keine Überlappung vorliegt.
+
+**Kann ich Überschneidungen für mehrere Serien gleichzeitig anpassen?**  
+Ja, durchlaufen Sie jede Serie und legen Sie den gewünschten Überlappungswert fest.
+
+**Gibt es einen maximalen negativen Überlappungswert?**  
+Überlappungswerte liegen normalerweise in einem Bereich von -100 bis 100. Extreme Werte können jedoch die Darstellung des Diagramms verzerren.
+
+**Kann ich Aspose.Slides in Nicht-.NET-Umgebungen verwenden?**  
+Aspose.Slides ist hauptsächlich für .NET- und Java-Plattformen konzipiert.
+
+**Wie behebe ich Probleme mit überlappenden Diagrammen?**  
+Stellen Sie sicher, dass alle Serien richtig konfiguriert sind, und prüfen Sie, ob in Ihren Diagrammtypeinstellungen Kompatibilitätsprobleme vorliegen.
 
 ## Ressourcen
 

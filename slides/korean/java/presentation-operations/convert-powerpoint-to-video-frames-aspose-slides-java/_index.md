@@ -124,16 +124,21 @@ try {
 - PDF 변환이나 슬라이드 복제와 같은 추가적인 Aspose.Slides 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Slides란 무엇인가요?**
-   - Java 애플리케이션에서 PowerPoint 프레젠테이션을 관리하고 변환하도록 설계된 강력한 라이브러리입니다.
-2. **비디오 제작 시 초당 프레임 수(FPS)를 어떻게 설정하나요?**
-   - 설정하다 `FPS` 초기화 시 원하는 프레임 속도로 변수를 설정합니다. `PresentationPlayer`.
-3. **이 기능을 이전 버전의 JDK에서도 사용할 수 있나요?**
-   - JDK 16 이상을 지원하는 버전을 사용하여 호환성을 확보하세요.
-4. **슬라이드를 비디오 프레임으로 변환하면 어떤 이점이 있나요?**
-   - 참여도를 높이고 정적인 프레젠테이션을 넘어 다양한 미디어 형식을 허용합니다.
-5. **Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Java용 Aspose.Slides란 무엇인가요?**  
+Java 애플리케이션에서 PowerPoint 프레젠테이션을 관리하고 변환하도록 설계된 강력한 라이브러리입니다.
+
+**비디오 제작 시 초당 프레임 수(FPS)를 어떻게 설정하나요?**  
+설정하다 `FPS` 초기화 시 원하는 프레임 속도로 변수를 설정합니다. `PresentationPlayer`.
+
+**이 기능을 이전 버전의 JDK에서도 사용할 수 있나요?**  
+JDK 16 이상을 지원하는 버전을 사용하여 호환성을 확보하세요.
+
+**슬라이드를 비디오 프레임으로 변환하면 어떤 이점이 있나요?**  
+참여도를 높이고 정적인 프레젠테이션을 넘어 다양한 미디어 형식을 허용합니다.
+
+**Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Java 참조](https://reference.aspose.com/slides/java/)

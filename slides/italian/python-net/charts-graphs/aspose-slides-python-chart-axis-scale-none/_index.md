@@ -94,16 +94,21 @@ Hai imparato a personalizzare le scale degli assi dei grafici utilizzando Aspose
 Implementa questa soluzione in un progetto per migliorare la presentazione dei dati!
 
 ## Sezione FAQ
-1. **Come posso aggiornare Aspose.Slides?**
-   - Utilizzo `pip install --upgrade aspose.slides`.
-2. **Posso impostare su NESSUNO sia la scala dell'asse orizzontale che quella di quello verticale?**
-   - Sì, usa `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Cosa succede se il mio grafico non viene salvato correttamente?**
-   - Controllare i percorsi dei file e assicurarsi che la directory di output sia scrivibile.
-4. **C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**
-   - Aspose.Slides non fornisce un'anteprima diretta, ma esegue iterazioni con script più piccoli fino a ottenere risultati soddisfacenti.
-5. **Come gestire i diversi tipi di grafici?**
-   - Sostituire `ChartType.AREA` con altri tipi come `Bar`, `Line`, ecc., a seconda delle necessità.
+
+**Come posso aggiornare Aspose.Slides?**  
+Utilizzo `pip install --upgrade aspose.slides`.
+
+**Posso impostare su NESSUNO sia la scala dell'asse orizzontale che quella di quello verticale?**  
+Sì, usa `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Cosa succede se il mio grafico non viene salvato correttamente?**  
+Controllare i percorsi dei file e assicurarsi che la directory di output sia scrivibile.
+
+**C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**  
+Aspose.Slides non fornisce un'anteprima diretta, ma esegue iterazioni con script più piccoli fino a ottenere risultati soddisfacenti.
+
+**Come gestire i diversi tipi di grafici?**  
+Sostituire `ChartType.AREA` con altri tipi come `Bar`, `Line`, ecc., a seconda delle necessità.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

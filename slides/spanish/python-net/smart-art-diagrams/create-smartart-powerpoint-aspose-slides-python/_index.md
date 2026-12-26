@@ -88,16 +88,22 @@ Aprendiste a crear una forma SmartArt con Aspose.Slides para Python, lo que real
 ¿Listo para mejorar tus diapositivas? ¡Crea presentaciones atractivas hoy mismo!
 ## Sección de preguntas frecuentes
 ### Preguntas frecuentes sobre el uso de Aspose.Slides para Python
-1. **¿Cómo instalo Aspose.Slides en mi sistema?**
-   - Utilice el comando pip: `pip install aspose.slides`.
-2. **¿Cuáles son algunos diseños de SmartArt comunes disponibles en Aspose.Slides?**
-   - Los más populares incluyen Lista de bloques básica, Flujo de proceso y Jerarquía.
-3. **¿Puedo modificar archivos de PowerPoint existentes con esta biblioteca?**
-   - Sí, puedes abrir, editar y guardar presentaciones usando Aspose.Slides.
-4. **¿Qué debo hacer si falla mi instalación?**
-   - Verifique la compatibilidad del entorno de Python y asegúrese de que pip esté actualizado.
-5. **¿Cómo obtengo una licencia temporal para funciones extendidas?**
-   - Visita [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) Para aplicar.
+
+**¿Cómo instalo Aspose.Slides en mi sistema?**  
+Utilice el comando pip: `pip install aspose.slides`.
+
+**¿Cuáles son algunos diseños de SmartArt comunes disponibles en Aspose.Slides?**  
+Los más populares incluyen Lista de bloques básica, Flujo de proceso y Jerarquía.
+
+**¿Puedo modificar archivos de PowerPoint existentes con esta biblioteca?**  
+Sí, puedes abrir, editar y guardar presentaciones usando Aspose.Slides.
+
+**¿Qué debo hacer si falla mi instalación?**  
+Verifique la compatibilidad del entorno de Python y asegúrese de que pip esté actualizado.
+
+**¿Cómo obtengo una licencia temporal para funciones extendidas?**  
+Visita [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) Para aplicar.
+
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
 - **Descargar Aspose.Slides**:Acceda a la última versión desde [Lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/).

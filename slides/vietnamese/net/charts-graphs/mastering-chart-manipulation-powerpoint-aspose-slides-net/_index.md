@@ -138,16 +138,21 @@ Bây giờ bạn có thể thoải mái trích xuất hình ảnh biểu đồ v
 Khám phá các tính năng khác như chuyển tiếp slide hoặc hoạt ảnh để nâng cao hơn nữa bài thuyết trình của bạn. Cân nhắc tích hợp các chức năng này vào một ứng dụng lớn hơn để tạo báo cáo tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể trích xuất hình ảnh từ biểu đồ trên bất kỳ slide nào không?**
-   - Có, miễn là biểu đồ có thể truy cập được bằng mã bằng cách sử dụng các chỉ số thích hợp.
-2. **Làm thế nào để tôi có thể lựa chọn giữa các loại biểu đồ khác nhau?**
-   - Lựa chọn dựa trên nhu cầu biểu diễn dữ liệu—biểu đồ thanh để so sánh, biểu đồ hình tròn để biểu diễn tỷ lệ.
-3. **Có giới hạn số lượng biểu đồ có thể thêm vào không?**
-   - Trên thực tế, nó bị giới hạn bởi kích thước tệp bài thuyết trình và các cân nhắc về hiệu suất.
-4. **Làm thế nào để khắc phục sự cố thường gặp khi trích xuất biểu đồ?**
-   - Đảm bảo biểu đồ không bị khóa hoặc được bảo vệ trong cài đặt PowerPoint trước khi thử trích xuất.
-5. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Phần mềm này xử lý tốt hầu hết các tình huống, nhưng đối với các tệp rất lớn, hãy cân nhắc tối ưu hóa bằng cách xử lý từng slide riêng lẻ.
+
+**Tôi có thể trích xuất hình ảnh từ biểu đồ trên bất kỳ slide nào không?**  
+Có, miễn là biểu đồ có thể truy cập được bằng mã bằng cách sử dụng các chỉ số thích hợp.
+
+**Làm thế nào để tôi có thể lựa chọn giữa các loại biểu đồ khác nhau?**  
+Lựa chọn dựa trên nhu cầu biểu diễn dữ liệu—biểu đồ thanh để so sánh, biểu đồ hình tròn để biểu diễn tỷ lệ.
+
+**Có giới hạn số lượng biểu đồ có thể thêm vào không?**  
+Trên thực tế, nó bị giới hạn bởi kích thước tệp bài thuyết trình và các cân nhắc về hiệu suất.
+
+**Làm thế nào để khắc phục sự cố thường gặp khi trích xuất biểu đồ?**  
+Đảm bảo biểu đồ không bị khóa hoặc được bảo vệ trong cài đặt PowerPoint trước khi thử trích xuất.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Phần mềm này xử lý tốt hầu hết các tình huống, nhưng đối với các tệp rất lớn, hãy cân nhắc tối ưu hóa bằng cách xử lý từng slide riêng lẻ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)

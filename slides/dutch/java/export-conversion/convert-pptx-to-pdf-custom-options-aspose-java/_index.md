@@ -154,20 +154,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PPTX-bestanden kunt conver
 Klaar om het zelf te proberen? Download de bibliotheek en stel je project in zoals hierboven beschreven!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides voor Java gebruikt?**
-   - Met Aspose.Slides voor Java kunnen ontwikkelaars PowerPoint-presentaties maken, wijzigen, converteren en manipuleren in Java-toepassingen zonder dat ze Microsoft Office nodig hebben.
 
-2. **Hoe pas ik de JPEG-kwaliteit aan tijdens de conversie?**
-   - Gebruik `pdfOptions.setJpegQuality((byte) desiredQuality);` waar `desiredQuality` is een bytewaarde die uw gewenste kwaliteitsniveau (0-100) weergeeft.
+**Waarvoor wordt Aspose.Slides voor Java gebruikt?**  
+Met Aspose.Slides voor Java kunnen ontwikkelaars PowerPoint-presentaties maken, wijzigen, converteren en manipuleren in Java-toepassingen zonder dat ze Microsoft Office nodig hebben.
 
-3. **Kan ik andere formaten naar PDF converteren met Aspose.Slides voor Java?**
-   - Hoewel Aspose.Slides zich voornamelijk richt op PowerPoint-bestanden, ondersteunt het ook de conversie van andere presentatieformaten, zoals ODP en PPSX, naar PDF.
+**Hoe pas ik de JPEG-kwaliteit aan tijdens de conversie?**  
+Gebruik `pdfOptions.setJpegQuality((byte) desiredQuality);` waar `desiredQuality` is een bytewaarde die uw gewenste kwaliteitsniveau (0-100) weergeeft.
 
-4. **Is er een manier om specifieke nalevingsniveaus in te stellen voor de uitvoer-PDF?**
-   - Ja, gebruik `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` waar `PDF_VERSION` is een van de beschikbare PdfCompliance-constanten.
+**Kan ik andere formaten naar PDF converteren met Aspose.Slides voor Java?**  
+Hoewel Aspose.Slides zich voornamelijk richt op PowerPoint-bestanden, ondersteunt het ook de conversie van andere presentatieformaten, zoals ODP en PPSX, naar PDF.
 
-5. **Wat moet ik doen als mijn geconverteerde PDF een evaluatiewatermerk heeft?**
-   - Zorg ervoor dat u een geldige licentie voor uw toepassing hebt aangevraagd, conform de licentiedocumentatie van Aspose.
+**Is er een manier om specifieke nalevingsniveaus in te stellen voor de uitvoer-PDF?**  
+Ja, gebruik `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` waar `PDF_VERSION` is een van de beschikbare PdfCompliance-constanten.
+
+**Wat moet ik doen als mijn geconverteerde PDF een evaluatiewatermerk heeft?**  
+Zorg ervoor dat u een geldige licentie voor uw toepassing hebt aangevraagd, conform de licentiedocumentatie van Aspose.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

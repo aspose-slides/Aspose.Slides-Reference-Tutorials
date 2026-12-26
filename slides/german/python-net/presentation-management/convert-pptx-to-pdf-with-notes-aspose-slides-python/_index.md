@@ -147,20 +147,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python eine
 
 ## FAQ-Bereich
 
-1. **Wie kann ich die PDF-Konvertierung für mehrere Präsentationen automatisieren?**
-   - Sie können ein Verzeichnis mit PPTX-Dateien durchlaufen und dabei auf jede Datei dieselbe Funktion anwenden.
+**Wie kann ich die PDF-Konvertierung für mehrere Präsentationen automatisieren?**  
+Sie können ein Verzeichnis mit PPTX-Dateien durchlaufen und dabei auf jede Datei dieselbe Funktion anwenden.
 
-2. **Was ist, wenn meine Notizen im PDF nicht richtig angezeigt werden?**
-   - Überprüfen Sie Ihre `NotesCommentsLayoutingOptions` Einstellungen und stellen Sie sicher, dass sie mit dem gewünschten Ausgabeformat übereinstimmen.
+**Was ist, wenn meine Notizen im PDF nicht richtig angezeigt werden?**  
+Überprüfen Sie Ihre `NotesCommentsLayoutingOptions` Einstellungen und stellen Sie sicher, dass sie mit dem gewünschten Ausgabeformat übereinstimmen.
 
-3. **Kann ich neben Notizen auch Kommentare hinzufügen?**
-   - Ja, konfigurieren Sie die `comments_position` Eigenschaft ähnlich wie Sie `notes_position`.
+**Kann ich neben Notizen auch Kommentare hinzufügen?**  
+Ja, konfigurieren Sie die `comments_position` Eigenschaft ähnlich wie Sie `notes_position`.
 
-4. **Gibt es eine Möglichkeit, das PDF-Layout weiter anzupassen?**
-   - Weitere Informationen `PdfOptions` Einstellungen für weitere Anpassungsoptionen wie Ränder und Ausrichtung.
+**Gibt es eine Möglichkeit, das PDF-Layout weiter anzupassen?**  
+Weitere Informationen `PdfOptions` Einstellungen für weitere Anpassungsoptionen wie Ränder und Ausrichtung.
 
-5. **Was passiert, wenn meine Präsentationsdatei sehr groß ist?**
-   - Erwägen Sie, es in kleinere Abschnitte aufzuteilen oder die Speicheroptimierungsfunktionen von Aspose.Slides zu verwenden.
+**Was passiert, wenn meine Präsentationsdatei sehr groß ist?**  
+Erwägen Sie, es in kleinere Abschnitte aufzuteilen oder die Speicheroptimierungsfunktionen von Aspose.Slides zu verwenden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -138,16 +138,20 @@ A további felfedezéshez érdemes lehet ezt a funkciót nagyobb rendszerekbe in
 
 ## GYIK szekció
 
-1. **Mi van, ha a prezentációmhoz nem tartozik hozzászólás?**
-   - A `commentAuthors` A gyűjtemény üres lesz, ezért a feldolgozás előtt ellenőrizze a darabszámát.
-2. **Hogyan kezelhetem a kivételeket fájlok elérésekor?**
-   - Használj try-catch blokkokat a fájlhozzáférési kód körül a potenciális IO-hibák szabályos kezeléséhez.
-3. **Az Aspose.Slides képes kötegelt módban prezentációkat feldolgozni?**
-   - Igen, végigmehetsz egy prezentációs fájlokból álló könyvtáron, és alkalmazhatod ugyanazt a logikát.
-4. **Van-e korlátozás a feldolgozható hozzászólások számára?**
-   - Míg az Aspose.Slides hatékonyan kezeli a nagyméretű dokumentumokat, a rendkívül nagy mennyiségű dokumentum feldolgozása optimalizálási stratégiákat igényelhet.
-5. **Hol találok további példákat az Aspose.Slides-hez?**
-   - Fizetés [Az Aspose dokumentációja](https://reference.aspose.com/slides/net/) és fórumok átfogó útmutatókhoz és közösségi támogatáshoz.
+**Mi van, ha a prezentációmhoz nem tartozik hozzászólás?**  
+A `commentAuthors` A gyűjtemény üres lesz, ezért a feldolgozás előtt ellenőrizze a darabszámát.
+
+**Hogyan kezelhetem a kivételeket fájlok elérésekor?**  
+Használj try-catch blokkokat a fájlhozzáférési kód körül a potenciális IO-hibák szabályos kezeléséhez.
+
+**Az Aspose.Slides képes kötegelt módban prezentációkat feldolgozni?**  
+Igen, végigmehetsz egy prezentációs fájlokból álló könyvtáron, és alkalmazhatod ugyanazt a logikát.
+
+**Van-e korlátozás a feldolgozható hozzászólások számára?**  
+Míg az Aspose.Slides hatékonyan kezeli a nagyméretű dokumentumokat, a rendkívül nagy mennyiségű dokumentum feldolgozása optimalizálási stratégiákat igényelhet.
+
+**Hol találok további példákat az Aspose.Slides-hez?**  
+Fizetés [Az Aspose dokumentációja](https://reference.aspose.com/slides/net/) és fórumok átfogó útmutatókhoz és közösségi támogatáshoz.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

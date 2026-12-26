@@ -181,9 +181,12 @@ Opanowałeś już podstawy tworzenia i konfigurowania wykresów kołowych w prog
 - Podziel się swoimi dziełami, aby pokazać możliwości automatycznej wizualizacji danych.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego. Do dłuższego użytkowania rozważ zakup licencji.
-2. **Jak dostosować kolory wykresów kołowych?**
-   - Używać `IsColorVaried` na `ParentSeriesGroup` aby umożliwić różnorodność kolorów plasterków.
-3. **Co zrobić, gdy prezentacja jest powolna przy obsłudze wielu wykresów?**
-   - Zoptymalizuj dane, redukując ich złożoność i wykorzystując ponownie obiekty wykresu, gdzie to możliwe.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego. Do dłuższego użytkowania rozważ zakup licencji.
+
+**Jak dostosować kolory wykresów kołowych?**  
+Używać `IsColorVaried` na `ParentSeriesGroup` aby umożliwić różnorodność kolorów plasterków.
+
+**Co zrobić, gdy prezentacja jest powolna przy obsłudze wielu wykresów?**  
+Zoptymalizuj dane, redukując ich złożoność i wykorzystując ponownie obiekty wykresu, gdzie to możliwe.

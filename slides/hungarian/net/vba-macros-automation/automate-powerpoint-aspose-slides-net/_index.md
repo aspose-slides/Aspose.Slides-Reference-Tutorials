@@ -143,16 +143,21 @@ Ebben az oktatóanyagban megtanultad, hogyan automatizálhatod a PowerPoint prez
 - Integrálja ezeket a megoldásokat nagyobb vállalati alkalmazásokba az átfogó dokumentumkezelés érdekében.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?** 
-   Kompatibilis a .NET Framework 4.5-ös és újabb verzióival, valamint a .NET Core 2.0+ verziókkal.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   Igen, elérhető egy próbaverzió, amellyel korlátozások nélkül felfedezhetőek az alapfunkciók.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   Használjon memóriakezelési gyakorlatokat, és csak a legszükségesebb adatokat töltse be, amikor ez lehetséges.
-4. **Lehetséges a diák elrendezésének testreszabása az Aspose.Slides segítségével?**
-   Természetesen! Programozottan definiálhatsz egyéni elrendezéseket a személyre szabott prezentációs tervekhez.
-5. **Integrálható az Aspose.Slides felhőszolgáltatásokkal?**
-   Igen, támogatja a különféle felhőalapú tárolási megoldásokkal való integrációt a prezentációk egyszerű elérése és kezelése érdekében.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Kompatibilis a .NET Framework 4.5-ös és újabb verzióival, valamint a .NET Core 2.0+ verziókkal.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elérhető egy próbaverzió, amellyel korlátozások nélkül felfedezhetőek az alapfunkciók.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriakezelési gyakorlatokat, és csak a legszükségesebb adatokat töltse be, amikor ez lehetséges.
+
+**Lehetséges a diák elrendezésének testreszabása az Aspose.Slides segítségével?**  
+Természetesen! Programozottan definiálhatsz egyéni elrendezéseket a személyre szabott prezentációs tervekhez.
+
+**Integrálható az Aspose.Slides felhőszolgáltatásokkal?**  
+Igen, támogatja a különféle felhőalapú tárolási megoldásokkal való integrációt a prezentációk egyszerű elérése és kezelése érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

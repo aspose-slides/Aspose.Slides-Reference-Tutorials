@@ -162,16 +162,20 @@ public static void UpdateHeaderFooterText(IBaseSlide master) {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides？**
-   - 它是一個用於以程式設計方式管理 PowerPoint 簡報的 .NET 程式庫。
-2. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，在購買許可證之前可以免費試用以測試其功能。
-3. **是否可以僅更新單一投影片上的頁尾？**
-   - 是的，透過 `Slide` 物件並使用設定頁尾文本 `HeaderFooterManager`。
-4. **如何為簡報中的各個部分套用不同的標題？**
-   - 為每個部分建立不同的主投影片並自訂其標題設定。
-5. **Aspose.Slides 可以處理動畫等其他 PowerPoint 元素嗎？**
-   - 是的，Aspose.Slides 為管理簡報提供了全面的支持，包括動畫和多媒體內容。
+**什麼是 Aspose.Slides？**  
+它是一個用於以程式設計方式管理 PowerPoint 簡報的 .NET 程式庫。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，在購買許可證之前可以免費試用以測試其功能。
+
+**是否可以僅更新單一投影片上的頁尾？**  
+是的，透過 `Slide` 物件並使用設定頁尾文本 `HeaderFooterManager`。
+
+**如何為簡報中的各個部分套用不同的標題？**  
+為每個部分建立不同的主投影片並自訂其標題設定。
+
+**Aspose.Slides 可以處理動畫等其他 PowerPoint 元素嗎？**  
+是的，Aspose.Slides 為管理簡報提供了全面的支持，包括動畫和多媒體內容。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

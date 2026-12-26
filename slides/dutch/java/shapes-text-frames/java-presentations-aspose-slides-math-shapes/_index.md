@@ -170,20 +170,20 @@ Klaar om verbluffende, op wiskunde gebaseerde dia's te maken? Begin vandaag nog 
 
 ## FAQ-sectie
 
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Slides?**  
-   JDK 16 wordt aanbevolen, maar kan ook met eerdere versies werken, afhankelijk van de compatibiliteit.
+**Wat is de minimale Java-versie die vereist is voor Aspose.Slides?**  
+JDK 16 wordt aanbevolen, maar kan ook met eerdere versies werken, afhankelijk van de compatibiliteit.
 
-2. **Hoe ga ik om met licenties voor commercieel gebruik?**  
-   Koop een licentie of vraag een tijdelijke licentie aan bij [Aspose](https://purchase.aspose.com/temporary-license/).
+**Hoe ga ik om met licenties voor commercieel gebruik?**  
+Koop een licentie of vraag een tijdelijke licentie aan bij [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
-   Ja, met de juiste geheugenbeheer- en optimalisatietechnieken.
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheer- en optimalisatietechnieken.
 
-4. **Is het mogelijk om afbeeldingen aan de wiskundige vormen toe te voegen?**  
-   U kunt afbeeldingen in omliggende dia-elementen insluiten, ook al gebeurt dit niet rechtstreeks in wiskundige vormen.
+**Is het mogelijk om afbeeldingen aan de wiskundige vormen toe te voegen?**  
+U kunt afbeeldingen in omliggende dia-elementen insluiten, ook al gebeurt dit niet rechtstreeks in wiskundige vormen.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides voor Java?**  
-   Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor een uitgebreide handleiding en extra codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides voor Java?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor een uitgebreide handleiding en extra codevoorbeelden.
 
 ## Bronnen
 

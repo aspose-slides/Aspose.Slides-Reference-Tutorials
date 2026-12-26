@@ -159,16 +159,21 @@ Az Aspose.Slides használatakor:
 Most már elsajátítottad a kördiagramok létrehozását és testreszabását az Aspose.Slides for Java használatával. A környezet inicializálásától a kifinomult prezentációk mentéséig ezek a készségek növelik az adatvizualizációs képességeidet. Fedezd fel tovább az Aspose.Slides kiterjedt funkcióit, hogy tovább fejlesszd projektjeidet!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár PowerPoint fájlok Java nyelven történő kezeléséhez.
-2. **Hogyan igényelhetek licencet az Aspose.Slides-hoz?**
-   - Használd a `setLicense` metódust a licencfájl elérési útjával.
-3. **Testreszabhatok más diagramtípusokat is a kördiagramokon kívül?**
-   - Igen, az Aspose.Slides különféle diagramtípusokat támogat, beleértve a sáv-, vonal- és szóródási diagramokat.
-4. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár írható, és a mentési műveletek során ellenőrizze a kivételeket.
-5. **Van elérhető támogatás az Aspose.Slides problémáinak elhárításához?**
-   - Igen, látogassa meg [Aspose Fórumok](https://forum.aspose.com/c/slides/11) segítségért.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint fájlok Java nyelven történő kezeléséhez.
+
+**Hogyan igényelhetek licencet az Aspose.Slides-hoz?**  
+Használd a `setLicense` metódust a licencfájl elérési útjával.
+
+**Testreszabhatok más diagramtípusokat is a kördiagramokon kívül?**  
+Igen, az Aspose.Slides különféle diagramtípusokat támogat, beleértve a sáv-, vonal- és szóródási diagramokat.
+
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár írható, és a mentési műveletek során ellenőrizze a kivételeket.
+
+**Van elérhető támogatás az Aspose.Slides problémáinak elhárításához?**  
+Igen, látogassa meg [Aspose Fórumok](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

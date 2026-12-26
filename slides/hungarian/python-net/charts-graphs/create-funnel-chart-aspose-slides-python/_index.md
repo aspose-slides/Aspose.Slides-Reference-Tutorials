@@ -157,16 +157,21 @@ Gratulálunk, hogy létrehoztál egy tölcsérdiagramot az Aspose.Slides Pythonh
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a következő prezentációs projektedben!
 
 ## GYIK szekció
-1. **Létrehozhatok tölcsérdiagramokat több diához?**
-   - Igen, ismételje meg a diagram létrehozási folyamatát a különböző diákon szükség szerint.
-2. **Hogyan frissíthetem dinamikusan az adatokat?**
-   - A munkafüzet celláinak elérése és módosítása a sorozathoz való hozzáadás előtt.
-3. **Van-e korlát a kategóriák számára?**
-   - Bár a gyakorlati korlátok a prezentáció olvashatóságától függenek, az Aspose.Slides támogatja a kiterjedt kategórialistákat.
-4. **Milyen diagramtípusok érhetők el az Aspose.Slides-ban?**
-   - Az Aspose.Slides különféle diagramokat kínál, például oszlop-, vonal-, kördiagramokat és egyebeket. Nézd meg [Aspose diagramtípusai](https://reference.aspose.com/slides/python-net/).
-5. **Hogyan kezeljem a diagram létrehozása során előforduló hibákat?**
-   - Használj try-except blokkokat a kivételek hatékony észleléséhez és hibakereséséhez.
+
+**Létrehozhatok tölcsérdiagramokat több diához?**  
+Igen, ismételje meg a diagram létrehozási folyamatát a különböző diákon szükség szerint.
+
+**Hogyan frissíthetem dinamikusan az adatokat?**  
+A munkafüzet celláinak elérése és módosítása a sorozathoz való hozzáadás előtt.
+
+**Van-e korlát a kategóriák számára?**  
+Bár a gyakorlati korlátok a prezentáció olvashatóságától függenek, az Aspose.Slides támogatja a kiterjedt kategórialistákat.
+
+**Milyen diagramtípusok érhetők el az Aspose.Slides-ban?**  
+Az Aspose.Slides különféle diagramokat kínál, például oszlop-, vonal-, kördiagramokat és egyebeket. Nézd meg [Aspose diagramtípusai](https://reference.aspose.com/slides/python-net/).
+
+**Hogyan kezeljem a diagram létrehozása során előforduló hibákat?**  
+Használj try-except blokkokat a kivételek hatékony észleléséhez és hibakereséséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

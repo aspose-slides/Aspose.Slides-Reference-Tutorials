@@ -126,16 +126,21 @@ Eksperymentuj dalej, eksperymentując z innymi efektami w Aspose.Slides lub inte
 **Wezwanie do działania**:Zanurz się głębiej w [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i zacznij tworzyć bardziej dynamiczne prezentacje już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę stosować różne poziomy przezroczystości?**
-   - Tak, dostosuj wartość alfa w `Color.from_argb` aby ustawić dowolny poziom przezroczystości.
-2. **Jak mogę zarządzać wieloma slajdami za pomocą tej funkcji?**
-   - Przejrzyj każdy slajd, używając `for slide in pres.slides`.
-3. **Co zrobić, jeśli mój tekst nie ma cieni?**
-   - Przed zastosowaniem zmian programowo upewnij się, że efekty cienia w tekście są włączone w interfejsie programu PowerPoint.
-4. **Czy istnieje sposób na zautomatyzowanie przetwarzania wsadowego prezentacji?**
-   - Tak, skrypty operacji wsadowych wykorzystują pętle i obsługę plików w Pythonie.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) Jeśli potrzebujesz pomocy społeczności, skontaktuj się z Aspose bezpośrednio.
+
+**Czy mogę stosować różne poziomy przezroczystości?**  
+Tak, dostosuj wartość alfa w `Color.from_argb` aby ustawić dowolny poziom przezroczystości.
+
+**Jak mogę zarządzać wieloma slajdami za pomocą tej funkcji?**  
+Przejrzyj każdy slajd, używając `for slide in pres.slides`.
+
+**Co zrobić, jeśli mój tekst nie ma cieni?**  
+Przed zastosowaniem zmian programowo upewnij się, że efekty cienia w tekście są włączone w interfejsie programu PowerPoint.
+
+**Czy istnieje sposób na zautomatyzowanie przetwarzania wsadowego prezentacji?**  
+Tak, skrypty operacji wsadowych wykorzystują pętle i obsługę plików w Pythonie.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) Jeśli potrzebujesz pomocy społeczności, skontaktuj się z Aspose bezpośrednio.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

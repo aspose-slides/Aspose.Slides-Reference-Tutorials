@@ -148,20 +148,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_TextBox_out.pptx")
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？** 
-   一个允许您使用 Python 以编程方式操作 PowerPoint 演示文稿的库。
+**什么是 Aspose.Slides for Python？**  
+一个允许您使用 Python 以编程方式操作 PowerPoint 演示文稿的库。
 
-2. **我可以仅将此代码用于现有幻灯片吗？**
-   是的，修改 `pres.slides[0]` 行来定位不同的幻灯片索引或名称。
+**我可以仅将此代码用于现有幻灯片吗？**  
+是的，修改 `pres.slides[0]` 行来定位不同的幻灯片索引或名称。
 
-3. **如何自定义文本框样式？**
-   使用其他 Aspose.Slides 属性和方法来调整字体大小、颜色和其他格式选项。
+**如何自定义文本框样式？**  
+使用其他 Aspose.Slides 属性和方法来调整字体大小、颜色和其他格式选项。
 
-4. **如果我的许可证在开发过程中过期怎么办？**
-   您需要通过 Aspose 的购买门户进行更新，或者继续使用有限制的试用版。
+**如果我的许可证在开发过程中过期怎么办？**  
+您需要通过 Aspose 的购买门户进行更新，或者继续使用有限制的试用版。
 
-5. **有没有适用于 Python 的 Aspose.Slides 替代品？**
-   其他库如 `python-pptx` 提供类似的功能，但可能不支持 Aspose.Slides 提供的所有功能。
+**有没有适用于 Python 的 Aspose.Slides 替代品？**  
+其他库如 `python-pptx` 提供类似的功能，但可能不支持 Aspose.Slides 提供的所有功能。
 
 ## 资源
 

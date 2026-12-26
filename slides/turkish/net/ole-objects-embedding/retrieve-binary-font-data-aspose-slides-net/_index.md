@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarından ikili yazı tipi verilerini çıkarma konusunda ustalaştınız. Bu yetenek, yazı tiplerini ayrıntılı düzeyde yönetmek ve düzenlemek için sayısız olasılık sunar.
 Sonraki adımlar, slayt düzenleme veya diğer formatlara dönüştürme gibi Aspose.Slides'ın daha fazla özelliğini keşfetmeyi içerebilir. Farklı sunumlarla denemeler yapın ve bu özelliği projelerinize nasıl entegre edebileceğinizi görün.
 ## SSS Bölümü
-1. **Sunum dosyam bozulursa ne olur?**
-   - İşlemeden önce PPTX dosyalarınızın bütünlüğünden emin olun. PowerPoint'in kendi onarım işlevi gibi araçları kullanın.
-2. **Parola korumalı sunumlardan yazı tiplerini çıkarabilir miyim?**
-   - Evet, ancak öncelikle Aspose.Slides'ın şifre çözme yöntemlerini kullanarak bunların kilidini açmanız gerekir.
-3. **Tek bir sunumda birden fazla yazı tipi stilini nasıl kullanırım?**
-   - Üzerinde yineleme yapın `fonts` dizi ve kullanım `GetFontBytes()` her stil için gerektiği gibi.
-4. **Çıkarım sırasında hangi potansiyel hatalar meydana gelebilir?**
-   - Yaygın sorunlar arasında dosya bulunamadı, erişim engellendi veya desteklenmeyen yazı tipi biçimleri yer alır.
-5. **Bu süreç kaynak yoğun mudur?**
-   - Yazı tipi sayısına ve sunum boyutuna bağlı olarak değişebilir; mümkün olduğunca optimize edin.
+
+**Sunum dosyam bozulursa ne olur?**  
+İşlemeden önce PPTX dosyalarınızın bütünlüğünden emin olun. PowerPoint'in kendi onarım işlevi gibi araçları kullanın.
+
+**Parola korumalı sunumlardan yazı tiplerini çıkarabilir miyim?**  
+Evet, ancak öncelikle Aspose.Slides'ın şifre çözme yöntemlerini kullanarak bunların kilidini açmanız gerekir.
+
+**Tek bir sunumda birden fazla yazı tipi stilini nasıl kullanırım?**  
+Üzerinde yineleme yapın `fonts` dizi ve kullanım `GetFontBytes()` her stil için gerektiği gibi.
+
+**Çıkarım sırasında hangi potansiyel hatalar meydana gelebilir?**  
+Yaygın sorunlar arasında dosya bulunamadı, erişim engellendi veya desteklenmeyen yazı tipi biçimleri yer alır.
+
+**Bu süreç kaynak yoğun mudur?**  
+Yazı tipi sayısına ve sunum boyutuna bağlı olarak değişebilir; mümkün olduğunca optimize edin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [En Son Aspose.Slides Sürümleri](https://releases.aspose.com/slides/net/)

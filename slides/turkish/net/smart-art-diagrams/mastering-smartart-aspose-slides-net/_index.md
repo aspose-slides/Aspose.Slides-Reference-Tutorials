@@ -127,16 +127,21 @@ Diğer düzen türlerini keşfederek ve SmartArt grafiklerinizin görünümünü
 Bu teknikleri bir sonraki sunumunuzda uygulamaya ne dersiniz? Sonuçlarınızı veya karşılaştığınız zorlukları paylaşın; sizden haber almak isteriz!
 
 ## SSS Bölümü
-1. **BasicBlockList ve BasicProcess düzenleri arasındaki fark nedir?**
-   - `BasicBlockList` basit madde işaretleri için idealdir, `BasicProcess` adım adım ilerleyen süreçlere uygundur.
-2. **Aspose.Slides'ı kullanarak SmartArt renklerini değiştirebilir miyim?**
-   - Evet, SmartArt nesnesinin özelliklerini kullanarak renkleri özelleştirebilirsiniz.
-3. **Büyük sunumlarla çalışırken optimum performansı nasıl sağlayabilirim?**
-   - Verimliliği korumak için nesneleri uygun şekilde elden çıkarın ve bellek kullanımını izleyin.
-4. **Aspose.Slides'ın tüm kullanımları için lisans gerekli midir?**
-   - Deneme amaçlı olmayan ticari kullanım için geçici veya tam lisansa ihtiyaç vardır.
-5. **Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
+
+**BasicBlockList ve BasicProcess düzenleri arasındaki fark nedir?**  
+`BasicBlockList` basit madde işaretleri için idealdir, `BasicProcess` adım adım ilerleyen süreçlere uygundur.
+
+**Aspose.Slides'ı kullanarak SmartArt renklerini değiştirebilir miyim?**  
+Evet, SmartArt nesnesinin özelliklerini kullanarak renkleri özelleştirebilirsiniz.
+
+**Büyük sunumlarla çalışırken optimum performansı nasıl sağlayabilirim?**  
+Verimliliği korumak için nesneleri uygun şekilde elden çıkarın ve bellek kullanımını izleyin.
+
+**Aspose.Slides'ın tüm kullanımları için lisans gerekli midir?**  
+Deneme amaçlı olmayan ticari kullanım için geçici veya tam lisansa ihtiyaç vardır.
+
+**Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/slides/net/

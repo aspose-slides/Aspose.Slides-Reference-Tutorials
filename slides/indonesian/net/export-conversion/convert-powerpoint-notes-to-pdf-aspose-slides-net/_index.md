@@ -133,20 +133,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides lainny
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint dalam aplikasi .NET.
 
-2. **Bisakah saya mengonversi slide tanpa catatan ke PDF menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menyimpan tampilan slide apa pun ke PDF dengan opsi konfigurasi yang serupa.
+**Bisakah saya mengonversi slide tanpa catatan ke PDF menggunakan Aspose.Slides?**  
+Ya, Anda dapat menyimpan tampilan slide apa pun ke PDF dengan opsi konfigurasi yang serupa.
 
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk memproses slide secara berkelompok dan mengoptimalkan penggunaan sumber daya.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk memproses slide secara berkelompok dan mengoptimalkan penggunaan sumber daya.
 
-4. **Apakah ada cara untuk memposisikan catatan secara berbeda dalam keluaran PDF?**
-   - Menggunakan `NotesCommentsLayoutingOptions` untuk menyesuaikan posisi catatan, seperti `Top`Bahasa Indonesia: `BottomTrimmed`.
+**Apakah ada cara untuk memposisikan catatan secara berbeda dalam keluaran PDF?**  
+Menggunakan `NotesCommentsLayoutingOptions` untuk menyesuaikan posisi catatan, seperti `Top`Bahasa Indonesia: `BottomTrimmed`.
 
-5. **Bagaimana jika saya mengalami kesalahan selama konversi?**
-   - Pastikan semua jalur sudah benar dan lisensi Anda sudah diatur dengan benar.
+**Bagaimana jika saya mengalami kesalahan selama konversi?**  
+Pastikan semua jalur sudah benar dan lisensi Anda sudah diatur dengan benar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

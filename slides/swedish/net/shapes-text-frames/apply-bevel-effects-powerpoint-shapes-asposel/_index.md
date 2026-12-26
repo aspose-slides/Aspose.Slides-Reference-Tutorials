@@ -162,16 +162,21 @@ den här handledningen utforskade vi hur man använder avfasningseffekter på fo
 - Utforska ytterligare funktioner i Aspose.Slides för ännu fler anpassningsalternativ.
 
 ## FAQ-sektion
-1. **Kan jag tillämpa avfasningseffekter på vilken form som helst?**
-   Ja, du kan tillämpa avfasningseffekter på de flesta former som stöds av Aspose.Slides.
-2. **Vilka systemkrav finns det för att använda Aspose.Slides?**
-   Du behöver .NET Framework eller Core och en kompatibel IDE som Visual Studio.
-3. **Hur hanterar jag licenser för Aspose.Slides?**
-   Hantera din licens via [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig version från deras webbplats.
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   Ja, besök [Aspose supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
-5. **Kan Aspose.Slides integreras med andra system?**
-   Ja, det kan användas tillsammans med olika .NET-applikationer och tjänster för att förbättra funktionaliteten.
+
+**Kan jag tillämpa avfasningseffekter på vilken form som helst?**  
+Ja, du kan tillämpa avfasningseffekter på de flesta former som stöds av Aspose.Slides.
+
+**Vilka systemkrav finns det för att använda Aspose.Slides?**  
+Du behöver .NET Framework eller Core och en kompatibel IDE som Visual Studio.
+
+**Hur hanterar jag licenser för Aspose.Slides?**  
+Hantera din licens via [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig version från deras webbplats.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, besök [Aspose supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
+
+**Kan Aspose.Slides integreras med andra system?**  
+Ja, det kan användas tillsammans med olika .NET-applikationer och tjänster för att förbättra funktionaliteten.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose Slides-dokumentation](https://reference.aspose.com/slides/net/).

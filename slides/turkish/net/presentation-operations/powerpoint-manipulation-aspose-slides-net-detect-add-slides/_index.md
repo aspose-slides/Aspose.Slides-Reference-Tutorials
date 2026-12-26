@@ -168,20 +168,20 @@ PowerPoint yönetiminizi bir üst seviyeye taşımaya hazır mısınız? Bu çö
 
 ## SSS Bölümü
 
-1. **Aspose.Slides hangi PowerPoint sürümlerini destekliyor?**
-   - PPT95 gibi eski formatlardan PPTX ve ODP gibi yeni formatlara kadar geniş bir yelpazeyi destekler.
+**Aspose.Slides hangi PowerPoint sürümlerini destekliyor?**  
+PPT95 gibi eski formatlardan PPTX ve ODP gibi yeni formatlara kadar geniş bir yelpazeyi destekler.
 
-2. **Aspose.Slides'ı kullanarak slayt içeriğini değiştirebilir miyim?**
-   - Kesinlikle! Metinleri, görselleri, şekilleri ve daha fazlasını programatik olarak güncelleyebilirsiniz.
+**Aspose.Slides'ı kullanarak slayt içeriğini değiştirebilir miyim?**  
+Kesinlikle! Metinleri, görselleri, şekilleri ve daha fazlasını programatik olarak güncelleyebilirsiniz.
 
-3. **Aspose.Slides'ta istisnaları nasıl ele alırım?**
-   - Özellikle dosya G/Ç işlemleriyle uğraşırken olası hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+**Aspose.Slides'ta istisnaları nasıl ele alırım?**  
+Özellikle dosya G/Ç işlemleriyle uğraşırken olası hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-4. **Sunumları farklı formatlara dönüştürmek mümkün mü?**
-   - Evet, sunumlarınızı PDF ve resim dosyaları da dahil olmak üzere çeşitli formatlara aktarabilirsiniz.
+**Sunumları farklı formatlara dönüştürmek mümkün mü?**  
+Evet, sunumlarınızı PDF ve resim dosyaları da dahil olmak üzere çeşitli formatlara aktarabilirsiniz.
 
-5. **Aspose.Slides web uygulamalarında kullanılabilir mi?**
-   - Kesinlikle! .NET Core ile uyumludur, bu sayede hem masaüstü hem de web ortamlarında kullanılabilir.
+**Aspose.Slides web uygulamalarında kullanılabilir mi?**  
+Kesinlikle! .NET Core ile uyumludur, bu sayede hem masaüstü hem de web ortamlarında kullanılabilir.
 
 ## Kaynaklar
 

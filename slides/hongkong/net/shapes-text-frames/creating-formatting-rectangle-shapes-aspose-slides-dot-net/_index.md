@@ -107,16 +107,22 @@ pres.Save(dataDir + "/RectShp2_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 您已經了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立和格式化矩形形狀。本教程涵蓋了設定環境、實現程式碼以及探索實際應用。為了進一步探索，請考慮使用這個強大的庫深入研究更複雜的形狀或自動化整個投影片。
 嘗試使用不同的顏色和邊框樣式，看看它們如何增強您的簡報！
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個綜合庫，允許開發人員以程式設計方式建立、修改和操作 PowerPoint 簡報。
-2. **如何安裝 Aspose.Slides？**
-   - 使用 .NET CLI 或套件管理器，如上面的設定部分所述。
-3. **我可以使用此方法套用其他形狀嗎？**
-   - 是的，你可以使用類似的程式碼來創造各種形狀，如圓形和橢圓形，只需改變 `ShapeType`。
-4. **格式化形狀時常見的問題有哪些？**
-   - 常見問題包括由於參數配置錯誤而導致定位或大小不正確。
-5. **如何有效率地處理大型簡報？**
-   - 優化資源使用，有效管理內存，並使用性能部分中討論的高效編碼實踐。
+
+**什麼是 Aspose.Slides for .NET？**  
+一個綜合庫，允許開發人員以程式設計方式建立、修改和操作 PowerPoint 簡報。
+
+**如何安裝 Aspose.Slides？**  
+使用 .NET CLI 或套件管理器，如上面的設定部分所述。
+
+**我可以使用此方法套用其他形狀嗎？**  
+是的，你可以使用類似的程式碼來創造各種形狀，如圓形和橢圓形，只需改變 `ShapeType`。
+
+**格式化形狀時常見的問題有哪些？**  
+常見問題包括由於參數配置錯誤而導致定位或大小不正確。
+
+**如何有效率地處理大型簡報？**  
+優化資源使用，有效管理內存，並使用性能部分中討論的高效編碼實踐。
+
 ## 資源
 - [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)
 - [下載 Aspose.Slides for .NET](https://releases.aspose.com/slides/net/)

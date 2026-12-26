@@ -139,16 +139,21 @@ Anda kini telah mempelajari cara mengintegrasikan fitur komentar modern ke dalam
 Jangan ragu untuk mencoba menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya menambahkan komentar ke semua slide sekaligus?**
-   - Ya, ulangi melalui `Slides` koleksi untuk menerapkan komentar ke beberapa slide.
-2. **Bagaimana cara mengubah posisi komentar secara dinamis?**
-   - Gunakan perhitungan dinamis dengan dimensi slide untuk menyesuaikan `PointF`.
-3. **Apakah mungkin untuk menghapus atau mengedit komentar nanti?**
-   - Tentu saja. Akses dan ubah komentar menggunakan indeksnya di `Comments` koleksi.
-4. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Pertimbangkan untuk memperbarui lisensi Anda atau mencari opsi uji coba untuk akses berkelanjutan.
-5. **Bisakah Aspose.Slides terintegrasi dengan pustaka .NET lainnya?**
-   - Ya, ia terintegrasi secara mulus dengan banyak kerangka kerja dan alat .NET yang populer.
+
+**Bisakah saya menambahkan komentar ke semua slide sekaligus?**  
+Ya, ulangi melalui `Slides` koleksi untuk menerapkan komentar ke beberapa slide.
+
+**Bagaimana cara mengubah posisi komentar secara dinamis?**  
+Gunakan perhitungan dinamis dengan dimensi slide untuk menyesuaikan `PointF`.
+
+**Apakah mungkin untuk menghapus atau mengedit komentar nanti?**  
+Tentu saja. Akses dan ubah komentar menggunakan indeksnya di `Comments` koleksi.
+
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Pertimbangkan untuk memperbarui lisensi Anda atau mencari opsi uji coba untuk akses berkelanjutan.
+
+**Bisakah Aspose.Slides terintegrasi dengan pustaka .NET lainnya?**  
+Ya, ia terintegrasi secara mulus dengan banyak kerangka kerja dan alat .NET yang populer.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

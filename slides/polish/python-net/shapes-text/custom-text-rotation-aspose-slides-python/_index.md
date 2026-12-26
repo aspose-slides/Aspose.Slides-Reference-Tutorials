@@ -179,16 +179,20 @@ Aby pogłębić swoją wiedzę, poznaj bardziej zaawansowane możliwości manipu
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać bibliotekę do swojego środowiska.
-2. **Czy mogę obrócić tekst w dowolnym formacie prezentacji?**
-   - Tak, Aspose.Slides obsługuje formaty PPT i PPTX.
-3. **Co się stanie, jeśli obrócony tekst będzie nachodził na inne elementy?**
-   - Dostosuj położenie i rozmiar ramek wykresu/tekstu, aby zapobiec ich nakładaniu się.
-4. **Czy istnieje ograniczenie dotyczące zakresu, w jakim mogę obracać tekst?**
-   - Obrót tekstu jest elastyczny, ale zapewnia czytelność i najlepsze rezultaty.
-5. **Jak zastosować to w rzeczywistych projektach?**
-   - Zintegruj Aspose.Slides z aplikacjami wymagającymi automatycznego tworzenia lub edycji prezentacji.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać bibliotekę do swojego środowiska.
+
+**Czy mogę obrócić tekst w dowolnym formacie prezentacji?**  
+Tak, Aspose.Slides obsługuje formaty PPT i PPTX.
+
+**Co się stanie, jeśli obrócony tekst będzie nachodził na inne elementy?**  
+Dostosuj położenie i rozmiar ramek wykresu/tekstu, aby zapobiec ich nakładaniu się.
+
+**Czy istnieje ograniczenie dotyczące zakresu, w jakim mogę obracać tekst?**  
+Obrót tekstu jest elastyczny, ale zapewnia czytelność i najlepsze rezultaty.
+
+**Jak zastosować to w rzeczywistych projektach?**  
+Zintegruj Aspose.Slides z aplikacjami wymagającymi automatycznego tworzenia lub edycji prezentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

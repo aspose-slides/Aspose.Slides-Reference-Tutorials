@@ -121,16 +121,21 @@ En suivant ce guide, vous avez appris à créer un graphique en anneau avec une 
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, n'hésitez pas à tester d'autres types de graphiques et fonctionnalités de présentation. Bon codage !
 
 ## Section FAQ
-1. **Quelle est la taille maximale du trou que je peux définir pour un graphique en anneau ?**
-   - Vous pouvez le régler jusqu'à 100 % pour un graphique circulaire complet.
-2. **Puis-je modifier des graphiques existants dans un fichier PowerPoint à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez charger et modifier des présentations existantes.
-3. **Comment gérer les erreurs lors de l’enregistrement des présentations ?**
-   - Assurez-vous que le chemin de sortie est accessible en écriture et vérifiez les problèmes d’autorisation.
-4. **Existe-t-il un support pour d’autres types de graphiques en plus des graphiques en anneau ?**
-   - Absolument, Aspose.Slides prend en charge une grande variété de types de graphiques.
-5. **Aspose.Slides peut-il être utilisé avec des applications Web ?**
-   - Oui, son API peut être intégrée dans les systèmes backend et exposée via des services Web.
+
+**Quelle est la taille maximale du trou que je peux définir pour un graphique en anneau ?**  
+Vous pouvez le régler jusqu'à 100 % pour un graphique circulaire complet.
+
+**Puis-je modifier des graphiques existants dans un fichier PowerPoint à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez charger et modifier des présentations existantes.
+
+**Comment gérer les erreurs lors de l’enregistrement des présentations ?**  
+Assurez-vous que le chemin de sortie est accessible en écriture et vérifiez les problèmes d’autorisation.
+
+**Existe-t-il un support pour d’autres types de graphiques en plus des graphiques en anneau ?**  
+Absolument, Aspose.Slides prend en charge une grande variété de types de graphiques.
+
+**Aspose.Slides peut-il être utilisé avec des applications Web ?**  
+Oui, son API peut être intégrée dans les systèmes backend et exposée via des services Web.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

@@ -94,16 +94,21 @@ Python için Aspose.Slides'ı kullanarak grafik eksen ölçeklerini nasıl özel
 Veri sunumunu iyileştirmek için bu çözümü bir projede uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı nasıl güncellerim?**
-   - Kullanmak `pip install --upgrade aspose.slides`.
-2. **Hem yatay hem de dikey eksen ölçeklerini HİÇBİRİ olarak ayarlayabilir miyim?**
-   - Evet, kullan `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Ya grafiğim düzgün kaydedilmezse?**
-   - Dosya yollarını kontrol edin ve çıktı dizininizin yazılabilir olduğundan emin olun.
-4. **Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**
-   - Aspose.Slides doğrudan önizleme sağlamaz, ancak memnun kalana kadar daha küçük betiklerle yineleme yapar.
-5. **Farklı grafik türlerini nasıl kullanırım?**
-   - Yer değiştirmek `ChartType.AREA` diğer türlerle birlikte `Bar`, `Line`, vb. ihtiyaç duyulduğu takdirde.
+
+**Aspose.Slides'ı nasıl güncellerim?**  
+Kullanmak `pip install --upgrade aspose.slides`.
+
+**Hem yatay hem de dikey eksen ölçeklerini HİÇBİRİ olarak ayarlayabilir miyim?**  
+Evet, kullan `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Ya grafiğim düzgün kaydedilmezse?**  
+Dosya yollarını kontrol edin ve çıktı dizininizin yazılabilir olduğundan emin olun.
+
+**Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
+Aspose.Slides doğrudan önizleme sağlamaz, ancak memnun kalana kadar daha küçük betiklerle yineleme yapar.
+
+**Farklı grafik türlerini nasıl kullanırım?**  
+Yer değiştirmek `ChartType.AREA` diğer türlerle birlikte `Bar`, `Line`, vb. ihtiyaç duyulduğu takdirde.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

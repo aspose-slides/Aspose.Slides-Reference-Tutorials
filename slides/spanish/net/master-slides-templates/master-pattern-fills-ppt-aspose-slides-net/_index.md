@@ -152,16 +152,21 @@ A estas alturas, ya deberías sentirte cómodo implementando rellenos de patrón
 Para explorar más a fondo las capacidades de Aspose.Slides, considere experimentar con otras funciones como animaciones o transiciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el principal beneficio de utilizar Aspose.Slides?**
-   - Proporciona una API integral para crear y manipular archivos de PowerPoint mediante programación.
-2. **¿Puedo aplicar patrones a formas distintas a los rectángulos?**
-   - Sí, los rellenos de patrón se pueden aplicar a cualquier tipo de forma compatible con Aspose.Slides.
-3. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Verifique que las rutas de sus archivos sean correctas y asegúrese de tener los permisos de escritura necesarios.
-4. **¿Cómo cambio el estilo del patrón dinámicamente?**
-   - Utilice propiedades como `PatternFormat.PatternStyle` para establecer diferentes estilos mediante programación.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos de código.
+
+**¿Cuál es el principal beneficio de utilizar Aspose.Slides?**  
+Proporciona una API integral para crear y manipular archivos de PowerPoint mediante programación.
+
+**¿Puedo aplicar patrones a formas distintas a los rectángulos?**  
+Sí, los rellenos de patrón se pueden aplicar a cualquier tipo de forma compatible con Aspose.Slides.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Verifique que las rutas de sus archivos sean correctas y asegúrese de tener los permisos de escritura necesarios.
+
+**¿Cómo cambio el estilo del patrón dinámicamente?**  
+Utilice propiedades como `PatternFormat.PatternStyle` para establecer diferentes estilos mediante programación.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos de código.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose Slides .NET](https://reference.aspose.com/slides/net/)

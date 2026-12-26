@@ -131,16 +131,21 @@ Explore más opciones de personalización dentro de Aspose.Slides, como agregar 
 ¡Intenta implementar estos pasos en tu próximo proyecto para ver con qué facilidad puedes crear presentaciones visuales de calidad profesional!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice los comandos de instalación proporcionados para .NET CLI o el Administrador de paquetes.
-2. **¿Puedo aplicar diferentes estilos de degradado además de los degradados de dos colores?**
-   - Sí, explorar `GradientStyle` configuraciones para personalizar aún más.
-3. **¿Qué debo hacer si mis imágenes renderizadas se ven distorsionadas?**
-   - Verifique las dimensiones de renderizado y asegúrese de que se mantengan las relaciones de aspecto correctas.
-4. **¿Es Aspose.Slides compatible con .NET Core?**
-   - ¡Por supuesto! Está diseñado tanto para .NET Framework como para .NET Core.
-5. **¿Dónde puedo encontrar más recursos sobre funciones avanzadas?**
-   - Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para guías completas y ejemplos.
+
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice los comandos de instalación proporcionados para .NET CLI o el Administrador de paquetes.
+
+**¿Puedo aplicar diferentes estilos de degradado además de los degradados de dos colores?**  
+Sí, explorar `GradientStyle` configuraciones para personalizar aún más.
+
+**¿Qué debo hacer si mis imágenes renderizadas se ven distorsionadas?**  
+Verifique las dimensiones de renderizado y asegúrese de que se mantengan las relaciones de aspecto correctas.
+
+**¿Es Aspose.Slides compatible con .NET Core?**  
+¡Por supuesto! Está diseñado tanto para .NET Framework como para .NET Core.
+
+**¿Dónde puedo encontrar más recursos sobre funciones avanzadas?**  
+Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Slides](https://reference.aspose.com/slides/net/)

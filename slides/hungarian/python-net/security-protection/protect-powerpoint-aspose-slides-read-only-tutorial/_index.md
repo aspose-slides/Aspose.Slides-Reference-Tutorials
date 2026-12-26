@@ -122,16 +122,20 @@ Nyugodtan próbálja ki ezt a megoldást a projektjeiben még ma!
 
 ## GYIK szekció
 
-1. **Mi a célja annak, hogy egy PowerPoint-bejegyzést írásvédettre állítok be?**
-   - Azt javasolja, hogy a dokumentumot ne szerkesszék, így védelmet nyújtva a jogosulatlan változtatások ellen.
-2. **Hogyan vásárolhatok Aspose.Slides licencet kiterjesztett használatra?**
-   - Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) licencelési lehetőségekért.
-3. **Működhet ez a funkció nagyméretű prezentációkkal?**
-   - Igen, de érdemes lehet optimalizálni a teljesítményt a bemutatóban leírtak szerint.
-4. **Van mód a csak olvasható állapot szigorú érvényesítésére?**
-   - Szigorú védelmi beállításokat állíthat be az Aspose.Slides védelemkezelő funkcióival.
-5. **Hol találok további forrásokat az Aspose.Slides for Pythonról?**
-   - Tekintse meg a dokumentációt itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
+**Mi a célja annak, hogy egy PowerPoint-bejegyzést írásvédettre állítok be?**  
+Azt javasolja, hogy a dokumentumot ne szerkesszék, így védelmet nyújtva a jogosulatlan változtatások ellen.
+
+**Hogyan vásárolhatok Aspose.Slides licencet kiterjesztett használatra?**  
+Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) licencelési lehetőségekért.
+
+**Működhet ez a funkció nagyméretű prezentációkkal?**  
+Igen, de érdemes lehet optimalizálni a teljesítményt a bemutatóban leírtak szerint.
+
+**Van mód a csak olvasható állapot szigorú érvényesítésére?**  
+Szigorú védelmi beállításokat állíthat be az Aspose.Slides védelemkezelő funkcióival.
+
+**Hol találok további forrásokat az Aspose.Slides for Pythonról?**  
+Tekintse meg a dokumentációt itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

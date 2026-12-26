@@ -199,5 +199,6 @@ Dalam tutorial ini, kami mengeksplorasi cara membuat dan menyesuaikan diagram 3D
 Cobalah menerapkan solusi ini dalam proyek presentasi Anda berikutnya dan rasakan kekuatan visualisasi data yang dinamis!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.

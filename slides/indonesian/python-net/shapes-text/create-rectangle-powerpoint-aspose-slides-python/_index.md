@@ -95,16 +95,22 @@ Anda telah mempelajari cara membuat persegi panjang sederhana di PowerPoint meng
 Pertimbangkan untuk mempelajari lebih dalam dokumentasi Aspose.Slides, di mana Anda akan menemukan fitur-fitur lanjutan seperti menambahkan teks ke bentuk, menerapkan gaya, atau bahkan mengubah slide menjadi gambar.
 **Ajakan Bertindak**:Bereksperimenlah dengan skrip ini dengan memodifikasi properti bentuk dan lihat presentasi kreatif apa yang dapat Anda buat!
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan beberapa bentuk dalam satu slide?**
-   - Gunakan `add_auto_shape` metode beberapa kali untuk berbagai jenis bentuk atau posisi.
-2. **Dapatkah saya menggunakan Aspose.Slides untuk mengedit file PPT yang ada?**
-   - Ya, muat file yang ada dengan meneruskan jalurnya ke `Presentation` konstruktor.
-3. **Apa saja tipe bentuk lain yang tersedia di Aspose.Slides?**
-   - Selain persegi panjang, Anda dapat membuat elips, garis, dan banyak lagi menggunakan metode serupa.
-4. **Bagaimana cara mengubah warna isian persegi panjang?**
-   - Setelah membuat bentuk, akses `fill_format` properti untuk mengatur warna.
-5. **Apakah ada cara untuk mengotomatiskan presentasi PowerPoint sepenuhnya dengan Aspose.Slides Python?**
-   - Ya, Anda dapat menangani hampir setiap aspek pembuatan dan manipulasi slide secara terprogram.
+
+**Bagaimana cara menambahkan beberapa bentuk dalam satu slide?**  
+Gunakan `add_auto_shape` metode beberapa kali untuk berbagai jenis bentuk atau posisi.
+
+**Dapatkah saya menggunakan Aspose.Slides untuk mengedit file PPT yang ada?**  
+Ya, muat file yang ada dengan meneruskan jalurnya ke `Presentation` konstruktor.
+
+**Apa saja tipe bentuk lain yang tersedia di Aspose.Slides?**  
+Selain persegi panjang, Anda dapat membuat elips, garis, dan banyak lagi menggunakan metode serupa.
+
+**Bagaimana cara mengubah warna isian persegi panjang?**  
+Setelah membuat bentuk, akses `fill_format` properti untuk mengatur warna.
+
+**Apakah ada cara untuk mengotomatiskan presentasi PowerPoint sepenuhnya dengan Aspose.Slides Python?**  
+Ya, Anda dapat menangani hampir setiap aspek pembuatan dan manipulasi slide secara terprogram.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/python-net/)

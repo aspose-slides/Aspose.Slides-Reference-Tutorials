@@ -152,16 +152,21 @@ Sie beherrschen nun die Kunst, unnötige Diagrammelemente in Aspose.Slides für 
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben? Versuchen Sie noch heute, diese Lösungen umzusetzen!
 
 ## FAQ-Bereich
-1. **Wie verstecke ich eine bestimmte Achse in meinem Diagramm?**
-   - Satz `IsVisible` Eigenschaft der gewünschten Achse auf `false`.
-2. **Kann ich die Farbe von Datenbeschriftungen ändern?**
-   - Ja, verwenden `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` zur individuellen Anpassung.
-3. **Was ist, wenn ich die Gitternetzlinien später erneut anzeigen muss?**
-   - Einfach einstellen `FillType` zurück zu einer sichtbaren Option wie `Solid`.
-4. **Wie kann ich diese Anpassungen auf mehrere Diagramme in einer Präsentation anwenden?**
-   - Gehen Sie jede Folie durch und wenden Sie die Änderungen auf die gleiche Weise an.
-5. **Gibt es Unterstützung für andere Diagrammtypen mit ähnlichen Anpassungsoptionen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen. Einzelheiten finden Sie in der Dokumentation.
+
+**Wie verstecke ich eine bestimmte Achse in meinem Diagramm?**  
+Satz `IsVisible` Eigenschaft der gewünschten Achse auf `false`.
+
+**Kann ich die Farbe von Datenbeschriftungen ändern?**  
+Ja, verwenden `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` zur individuellen Anpassung.
+
+**Was ist, wenn ich die Gitternetzlinien später erneut anzeigen muss?**  
+Einfach einstellen `FillType` zurück zu einer sichtbaren Option wie `Solid`.
+
+**Wie kann ich diese Anpassungen auf mehrere Diagramme in einer Präsentation anwenden?**  
+Gehen Sie jede Folie durch und wenden Sie die Änderungen auf die gleiche Weise an.
+
+**Gibt es Unterstützung für andere Diagrammtypen mit ähnlichen Anpassungsoptionen?**  
+Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen. Einzelheiten finden Sie in der Dokumentation.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

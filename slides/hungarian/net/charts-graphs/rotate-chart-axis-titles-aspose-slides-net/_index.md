@@ -95,16 +95,22 @@ Az Aspose.Slides használatakor a következő tippeket érdemes figyelembe venni
 Az Aspose.Slides for .NET segítségével a diagramtengely címének elforgatási szögének beállításával jelentősen javíthatja prezentációinak érthetőségét és esztétikai megjelenését. Ez a funkció csak egy része az Aspose.Slides hatékony testreszabási lehetőségeinek. Fedezze fel a további fejlett funkciókat!
 **Következő lépések**Próbáld meg megvalósítani ezt a megoldást a következő prezentációs projektedben, és nézd meg, hogyan javítja az adatalapú történetmesélést.
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a fent látható módon.
-2. **Elforgathatom mindkét tengelycímet egyszerre?**
-   - Igen, hasonló módszereket alkalmazzon a vízszintes tengely címére.
-3. **Mi van, ha a diagramom nem frissül a beállítások módosítása után?**
-   - Mentsd el a prezentációdat, és ellenőrizd a kódodban található szintaktikai hibákat.
-4. **Van-e korlátozás arra vonatkozóan, hogy mennyire forgathatom el a tengelycímet?**
-   - A forgásszög -180 és 180 fok között mozog.
-5. **Hol találok további forrásokat az Aspose.Slides testreszabásával kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a fent látható módon.
+
+**Elforgathatom mindkét tengelycímet egyszerre?**  
+Igen, hasonló módszereket alkalmazzon a vízszintes tengely címére.
+
+**Mi van, ha a diagramom nem frissül a beállítások módosítása után?**  
+Mentsd el a prezentációdat, és ellenőrizd a kódodban található szintaktikai hibákat.
+
+**Van-e korlátozás arra vonatkozóan, hogy mennyire forgathatom el a tengelycímet?**  
+A forgásszög -180 és 180 fok között mozog.
+
+**Hol találok további forrásokat az Aspose.Slides testreszabásával kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)
 - **Letöltés**: [Aspose kiadások](https://releases.aspose.com/slides/net/)

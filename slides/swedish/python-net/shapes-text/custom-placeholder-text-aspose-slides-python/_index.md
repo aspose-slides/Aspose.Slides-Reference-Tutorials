@@ -134,16 +134,21 @@ Den här guiden beskriver hur man lägger till anpassad platshållartext i Power
 Försök att implementera dessa lösningar i ditt nästa presentationsprojekt!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer med Python.
-2. **Hur kan jag komma igång med Aspose.Slides?**
-   - Börja med att installera det via pip: `pip install aspose.slides`.
-3. **Kan jag lägga till anpassad text till vilken platshållartyp som helst?**
-   - Ja, du kan rikta in dig på olika typer av platsmarkörer som titlar och undertexter.
-4. **Vilka licensalternativ finns det för Aspose.Slides?**
-   - Alternativen inkluderar en gratis provperiod, tillfälliga licenser för utvärdering eller köp av en prenumeration för förlängd användning.
-5. **Hur hanterar jag stora presentationer effektivt i Python?**
-   - Optimera ditt skript genom att hantera resurser noggrant och använda effektiva kodningsmetoder.
+
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer med Python.
+
+**Hur kan jag komma igång med Aspose.Slides?**  
+Börja med att installera det via pip: `pip install aspose.slides`.
+
+**Kan jag lägga till anpassad text till vilken platshållartyp som helst?**  
+Ja, du kan rikta in dig på olika typer av platsmarkörer som titlar och undertexter.
+
+**Vilka licensalternativ finns det för Aspose.Slides?**  
+Alternativen inkluderar en gratis provperiod, tillfälliga licenser för utvärdering eller köp av en prenumeration för förlängd användning.
+
+**Hur hanterar jag stora presentationer effektivt i Python?**  
+Optimera ditt skript genom att hantera resurser noggrant och använda effektiva kodningsmetoder.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

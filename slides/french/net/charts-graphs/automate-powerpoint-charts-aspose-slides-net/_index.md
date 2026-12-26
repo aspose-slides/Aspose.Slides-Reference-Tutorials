@@ -140,16 +140,21 @@ Vous possédez désormais les connaissances nécessaires pour automatiser la man
 Pour une exploration plus approfondie, pensez à intégrer des fonctionnalités supplémentaires, comme l'ajout de nouveaux graphiques ou la manipulation d'autres éléments de diapositives. Consultez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour élargir vos capacités.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une puissante bibliothèque .NET pour gérer les présentations PowerPoint par programmation, prenant en charge les fonctionnalités de chargement, d'édition et d'enregistrement.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez télécharger une version d'essai pour tester ses capacités avant d'acheter.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Concentrez-vous sur l’accès et la manipulation uniquement des parties nécessaires de votre présentation pour optimiser les performances.
-4. **Est-il possible d'ajouter de nouveaux graphiques à l'aide d'Aspose.Slides ?**
-   - Absolument, vous pouvez créer et insérer de nouveaux graphiques dans vos diapositives par programmation.
-5. **Quels sont les problèmes courants lors de la modification des données d’un graphique ?**
-   - Assurez-vous que les indices de diapositives et les types de formes corrects sont référencés ; une indexation incorrecte entraîne souvent des erreurs.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une puissante bibliothèque .NET pour gérer les présentations PowerPoint par programmation, prenant en charge les fonctionnalités de chargement, d'édition et d'enregistrement.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez télécharger une version d'essai pour tester ses capacités avant d'acheter.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Concentrez-vous sur l’accès et la manipulation uniquement des parties nécessaires de votre présentation pour optimiser les performances.
+
+**Est-il possible d'ajouter de nouveaux graphiques à l'aide d'Aspose.Slides ?**  
+Absolument, vous pouvez créer et insérer de nouveaux graphiques dans vos diapositives par programmation.
+
+**Quels sont les problèmes courants lors de la modification des données d’un graphique ?**  
+Assurez-vous que les indices de diapositives et les types de formes corrects sont référencés ; une indexation incorrecte entraîne souvent des erreurs.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

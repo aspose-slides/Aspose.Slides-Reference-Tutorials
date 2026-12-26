@@ -154,16 +154,21 @@ By following this guide, you've learned how to harness the power of Aspose.Slide
 Experiment with different shapes and effects or explore additional Aspose.Slides features to further customize your presentations.
 
 ## FAQ Section
-1. **How do I apply shadow effects to other shapes?**
-   - Use the `EffectFormat` property available on any shape to apply similar effects as shown for rectangles.
-2. **Can Aspose.Slides handle large presentations efficiently?**
-   - Yes, with proper resource management and using Aspose’s optimized methods.
-3. **Is it possible to automate slide transitions?**
-   - Absolutely! You can set custom animations and transitions programmatically.
-4. **What other file formats does Aspose.Slides support?**
-   - Beyond PowerPoint files, it supports PDF, images, and more.
-5. **How do I troubleshoot installation issues?**
-   - Ensure your environment meets all prerequisites and refer to Aspose’s official documentation for troubleshooting tips.
+
+**How do I apply shadow effects to other shapes?**  
+Use the `EffectFormat` property available on any shape to apply similar effects as shown for rectangles.
+
+**Can Aspose.Slides handle large presentations efficiently?**  
+Yes, with proper resource management and using Aspose’s optimized methods.
+
+**Is it possible to automate slide transitions?**  
+Absolutely! You can set custom animations and transitions programmatically.
+
+**What other file formats does Aspose.Slides support?**  
+Beyond PowerPoint files, it supports PDF, images, and more.
+
+**How do I troubleshoot installation issues?**  
+Ensure your environment meets all prerequisites and refer to Aspose’s official documentation for troubleshooting tips.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

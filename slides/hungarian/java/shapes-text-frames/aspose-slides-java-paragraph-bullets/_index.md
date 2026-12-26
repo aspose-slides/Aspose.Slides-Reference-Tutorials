@@ -156,16 +156,21 @@ A bekezdésjelek Aspose.Slides segítségével Java nyelven történő megvalós
 Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbáld ki ezeket a funkciókat még ma, és nézd meg, milyen különbséget jelentenek!
 
 ## GYIK szekció
-1. **Hogyan tudom jobban testreszabni a felsorolásjelek szimbólumait az Aspose.Slides-ban?**
-   - A felsorolásjelek karaktereit, színeit és méretét a ParagraphFormat osztályban elérhető metódusok használatával módosíthatja.
-2. **Használhatok számozott felsorolásjeleket az allistákhoz?**
-   - Igen, létrehozhat beágyazott számozott listákat további bekezdések hozzáadásával különböző stílusokkal vagy behúzási szintekkel.
-3. **Mi van, ha a prezentációm teljesítménye idővel romlik?**
-   - Az optimális teljesítmény érdekében rendszeresen szabadulj meg a prezentációs objektumoktól, és tartsd naprakészen az Aspose.Slides könyvtáradat.
-4. **Vannak korlátozások a létrehozható diák számára vonatkozóan?**
-   - Bár az Aspose.Slides nagyszámú diát támogat, mindig vedd figyelembe a rendszermemória-korlátokat, amikor kiterjedt prezentációkkal dolgozol.
-5. **Hogyan kezeljem a licencelési problémákat?**
-   - Az értékelés alatti ideiglenes hozzáféréshez igényeljen ideiglenes licencet az Aspose weboldalán. Hosszú távú használatra vásárlási lehetőségek állnak rendelkezésre.
+
+**Hogyan tudom jobban testreszabni a felsorolásjelek szimbólumait az Aspose.Slides-ban?**  
+A felsorolásjelek karaktereit, színeit és méretét a ParagraphFormat osztályban elérhető metódusok használatával módosíthatja.
+
+**Használhatok számozott felsorolásjeleket az allistákhoz?**  
+Igen, létrehozhat beágyazott számozott listákat további bekezdések hozzáadásával különböző stílusokkal vagy behúzási szintekkel.
+
+**Mi van, ha a prezentációm teljesítménye idővel romlik?**  
+Az optimális teljesítmény érdekében rendszeresen szabadulj meg a prezentációs objektumoktól, és tartsd naprakészen az Aspose.Slides könyvtáradat.
+
+**Vannak korlátozások a létrehozható diák számára vonatkozóan?**  
+Bár az Aspose.Slides nagyszámú diát támogat, mindig vedd figyelembe a rendszermemória-korlátokat, amikor kiterjedt prezentációkkal dolgozol.
+
+**Hogyan kezeljem a licencelési problémákat?**  
+Az értékelés alatti ideiglenes hozzáféréshez igényeljen ideiglenes licencet az Aspose weboldalán. Hosszú távú használatra vásárlási lehetőségek állnak rendelkezésre.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

@@ -117,16 +117,21 @@ Aspose.Slides kullanarak grafik ekseni görüntüleme birimlerini ayarlamak, Pow
 Sunum becerilerinizi daha da geliştirmek için farklı grafik türleri ve yapılandırmaları deneyin. Daha fazla verimlilik için bu özellikleri otomatik rapor oluşturma iş akışlarına entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Milyonlar dışında başka birimler kullanabilir miyim?**
-   - Evet, Aspose.Slides binlerce veya milyarlarca gibi çeşitli görüntüleme birimlerini destekler.
-2. **Bu özelliği mevcut projelerimle nasıl entegre edebilirim?**
-   - İçe aktar `aspose.slides` modülünü kullanın ve slaytlarınıza programlı olarak grafik eklemek için benzer adımları izleyin.
-3. **Kurulumum başarısız olursa ne olur?**
-   - Python ve pip'in doğru şekilde yüklendiğinden emin olun, ardından Aspose.Slides'ı tekrar yüklemeyi deneyin.
-4. **Bu özelliği bir sunumdaki mevcut grafiklere uygulayabilir miyim?**
-   - Evet, mevcut bir sunumu açabilir ve grafiklerini gerektiği gibi değiştirebilirsiniz.
-5. **Slayt veya grafik sayısında bir sınırlama var mı?**
-   - Belirli bir sınırlama yoktur ancak çok büyük sunumlarda performans değişiklik gösterebilir.
+
+**Milyonlar dışında başka birimler kullanabilir miyim?**  
+Evet, Aspose.Slides binlerce veya milyarlarca gibi çeşitli görüntüleme birimlerini destekler.
+
+**Bu özelliği mevcut projelerimle nasıl entegre edebilirim?**  
+İçe aktar `aspose.slides` modülünü kullanın ve slaytlarınıza programlı olarak grafik eklemek için benzer adımları izleyin.
+
+**Kurulumum başarısız olursa ne olur?**  
+Python ve pip'in doğru şekilde yüklendiğinden emin olun, ardından Aspose.Slides'ı tekrar yüklemeyi deneyin.
+
+**Bu özelliği bir sunumdaki mevcut grafiklere uygulayabilir miyim?**  
+Evet, mevcut bir sunumu açabilir ve grafiklerini gerektiği gibi değiştirebilirsiniz.
+
+**Slayt veya grafik sayısında bir sınırlama var mı?**  
+Belirli bir sınırlama yoktur ancak çok büyük sunumlarda performans değişiklik gösterebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

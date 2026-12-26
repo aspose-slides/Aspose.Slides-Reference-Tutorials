@@ -134,20 +134,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cái gì làm `GetLinesCount()` LÀM?**
-   - Hàm này trả về số dòng trong một đoạn văn, dựa trên kích thước và định dạng của khung văn bản hiện tại.
+**Cái gì làm `GetLinesCount()` LÀM?**  
+Hàm này trả về số dòng trong một đoạn văn, dựa trên kích thước và định dạng của khung văn bản hiện tại.
 
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để khám phá tất cả các tính năng.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để khám phá tất cả các tính năng.
 
-3. **Làm thế nào để thay đổi kích thước slide?**
-   - Điều chỉnh các thuộc tính về chiều rộng và chiều cao của hình dạng hoặc đối tượng trang chiếu trong bản trình bày.
+**Làm thế nào để thay đổi kích thước slide?**  
+Điều chỉnh các thuộc tính về chiều rộng và chiều cao của hình dạng hoặc đối tượng trang chiếu trong bản trình bày.
 
-4. **Tôi phải làm gì nếu số dòng không chính xác?**
-   - Kiểm tra định dạng văn bản, chẳng hạn như kích thước phông chữ và khoảng cách đoạn văn, vì những yếu tố này có thể ảnh hưởng đến cách tính số dòng.
+**Tôi phải làm gì nếu số dòng không chính xác?**  
+Kiểm tra định dạng văn bản, chẳng hạn như kích thước phông chữ và khoảng cách đoạn văn, vì những yếu tố này có thể ảnh hưởng đến cách tính số dòng.
 
-5. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều loại .NET framework, bao gồm .NET Core và .NET 5+.
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều loại .NET framework, bao gồm .NET Core và .NET 5+.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

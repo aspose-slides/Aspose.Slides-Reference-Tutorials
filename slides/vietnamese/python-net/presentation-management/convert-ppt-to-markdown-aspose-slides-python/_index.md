@@ -157,16 +157,20 @@ Bước tiếp theo, hãy thử nghiệm với các bài thuyết trình khác n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu đường dẫn đầu ra của tôi không tồn tại thì sao?**
-   - Đảm bảo thư mục tồn tại trước khi chạy tập lệnh hoặc sửa đổi mã để tạo thư mục động.
-2. **Tôi có thể chuyển đổi tệp PPT thay vì PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint; chỉ cần đảm bảo bạn cung cấp tệp tương thích.
-3. **Tôi phải xử lý các slide có hình ảnh động phức tạp như thế nào?**
-   - Markdown có hạn chế về hình ảnh động; hãy tập trung vào việc xuất nội dung tĩnh để có độ chính xác.
-4. **Những biện pháp tốt nhất để quản lý các bài thuyết trình lớn là gì?**
-   - Hãy cân nhắc việc chia nhỏ nội dung thành các phân đoạn nhỏ hơn hoặc tối ưu hóa hình ảnh trang chiếu để giảm kích thước và thời gian xử lý.
-5. **Có vấn đề tương thích nào giữa các nền tảng khác nhau không?**
-   - Aspose.Slides hoạt động đa nền tảng; tuy nhiên, hãy luôn kiểm tra đầu ra của bạn trên các môi trường mục tiêu để đảm bảo tính nhất quán.
+**Nếu đường dẫn đầu ra của tôi không tồn tại thì sao?**  
+Đảm bảo thư mục tồn tại trước khi chạy tập lệnh hoặc sửa đổi mã để tạo thư mục động.
+
+**Tôi có thể chuyển đổi tệp PPT thay vì PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint; chỉ cần đảm bảo bạn cung cấp tệp tương thích.
+
+**Tôi phải xử lý các slide có hình ảnh động phức tạp như thế nào?**  
+Markdown có hạn chế về hình ảnh động; hãy tập trung vào việc xuất nội dung tĩnh để có độ chính xác.
+
+**Những biện pháp tốt nhất để quản lý các bài thuyết trình lớn là gì?**  
+Hãy cân nhắc việc chia nhỏ nội dung thành các phân đoạn nhỏ hơn hoặc tối ưu hóa hình ảnh trang chiếu để giảm kích thước và thời gian xử lý.
+
+**Có vấn đề tương thích nào giữa các nền tảng khác nhau không?**  
+Aspose.Slides hoạt động đa nền tảng; tuy nhiên, hãy luôn kiểm tra đầu ra của bạn trên các môi trường mục tiêu để đảm bảo tính nhất quán.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

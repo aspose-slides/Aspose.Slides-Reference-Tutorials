@@ -141,16 +141,20 @@ Bạn đã sẵn sàng bắt đầu bảo mật các tệp PowerPoint của mìn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể tải xuống phiên bản dùng thử từ [Trang phát hành của Aspose](https://releases.aspose.com/slides/net/).
-2. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng PowerPoint bao gồm PPT và PPTX.
-3. **Làm thế nào để xóa chế độ bảo vệ ghi?**
-   - Sử dụng `SetWriteProtection` phương pháp với chuỗi rỗng hoặc mật khẩu khác để sửa đổi quyền truy cập.
-4. **Có giới hạn số lượng slide không?**
-   - Aspose.Slides hỗ trợ các bài thuyết trình có số lượng slide lớn, mặc dù hiệu suất có thể thay đổi tùy theo tài nguyên.
-5. **Tôi có thể tích hợp Aspose.Slides vào các ứng dụng .NET hiện có không?**
-   - Chắc chắn rồi! Nó tích hợp liền mạch với bất kỳ ứng dụng .NET nào.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể tải xuống phiên bản dùng thử từ [Trang phát hành của Aspose](https://releases.aspose.com/slides/net/).
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng PowerPoint bao gồm PPT và PPTX.
+
+**Làm thế nào để xóa chế độ bảo vệ ghi?**  
+Sử dụng `SetWriteProtection` phương pháp với chuỗi rỗng hoặc mật khẩu khác để sửa đổi quyền truy cập.
+
+**Có giới hạn số lượng slide không?**  
+Aspose.Slides hỗ trợ các bài thuyết trình có số lượng slide lớn, mặc dù hiệu suất có thể thay đổi tùy theo tài nguyên.
+
+**Tôi có thể tích hợp Aspose.Slides vào các ứng dụng .NET hiện có không?**  
+Chắc chắn rồi! Nó tích hợp liền mạch với bất kỳ ứng dụng .NET nào.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

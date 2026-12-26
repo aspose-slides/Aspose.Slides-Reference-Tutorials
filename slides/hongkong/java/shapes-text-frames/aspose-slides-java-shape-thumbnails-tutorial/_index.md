@@ -144,20 +144,20 @@ img.save(dataDir + "/Shape_thumbnail_out.png", ImageFormat.Png);
 
 ## 常見問題部分
 
-1. **Aspose.Slides for Java 用於什麼？**
-   - 它是一個強大的庫，用於以 Java 以程式設計方式建立、修改和轉換簡報。
+**Aspose.Slides for Java 用於什麼？**  
+它是一個強大的庫，用於以 Java 以程式設計方式建立、修改和轉換簡報。
 
-2. **如何使用 Aspose.Slides 高效處理大型簡報？**
-   - 按順序處理幻燈片並及時釋放資源以有效管理記憶體使用情況。
+**如何使用 Aspose.Slides 高效處理大型簡報？**  
+按順序處理幻燈片並及時釋放資源以有效管理記憶體使用情況。
 
-3. **我可以從幻燈片中的所有形狀中提取圖像嗎？**
-   - 是的，但請確保使用以下方法檢查形狀類型 `getShapeType()` 在提取圖像之前。
+**我可以從幻燈片中的所有形狀中提取圖像嗎？**  
+是的，但請確保使用以下方法檢查形狀類型 `getShapeType()` 在提取圖像之前。
 
-4. **是否支援不同的圖像格式？**
-   - Aspose.Slides 透過以下方式支援各種圖片格式，如 PNG、JPEG、BMP 等 `ImageFormat` 班級。
+**是否支援不同的圖像格式？**  
+Aspose.Slides 透過以下方式支援各種圖片格式，如 PNG、JPEG、BMP 等 `ImageFormat` 班級。
 
-5. **如果我在實施過程中遇到錯誤怎麼辦？**
-   - 檢查檔案路徑等常見問題，並確保形狀在提取之前包含圖像。
+**如果我在實施過程中遇到錯誤怎麼辦？**  
+檢查檔案路徑等常見問題，並確保形狀在提取之前包含圖像。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

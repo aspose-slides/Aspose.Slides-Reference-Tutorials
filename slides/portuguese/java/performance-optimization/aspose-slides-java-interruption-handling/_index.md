@@ -142,20 +142,21 @@ A implementação do tratamento de tokens de interrupção com o Aspose.Slides p
 Explore mais a fundo experimentando diferentes cenários de interrupção ou integrando esse recurso a projetos maiores. Considere expandir seus conhecimentos sobre multithreading em Java para maximizar a eficiência.
 
 ## Seção de perguntas frequentes
-1. **O que é um Token de Interrupção?**
-   Um token de interrupção ajuda a gerenciar o cancelamento de tarefas, permitindo que os aplicativos pausem operações em andamento sem problemas.
 
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   Você pode começar com um teste gratuito para explorar seus recursos antes de comprar uma licença.
+**O que é um Token de Interrupção?**  
+Um token de interrupção ajuda a gerenciar o cancelamento de tarefas, permitindo que os aplicativos pausem operações em andamento sem problemas.
 
-3. **O tratamento de interrupções exige muitos recursos?**
-   Implementado corretamente, ele é eficiente e não adiciona sobrecarga significativa ao seu aplicativo.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Você pode começar com um teste gratuito para explorar seus recursos antes de comprar uma licença.
 
-4. **Onde encontro mais informações sobre o Aspose.Slides?**
-   Confira o [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias detalhados e referências de API.
+**O tratamento de interrupções exige muitos recursos?**  
+Implementado corretamente, ele é eficiente e não adiciona sobrecarga significativa ao seu aplicativo.
 
-5. **E se minha tarefa precisar ser retomada após uma interrupção?**
-   Você precisará projetar a lógica do seu aplicativo para lidar com a retomada, armazenando o estado antes da interrupção, se necessário.
+**Onde encontro mais informações sobre o Aspose.Slides?**  
+Confira o [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias detalhados e referências de API.
+
+**E se minha tarefa precisar ser retomada após uma interrupção?**  
+Você precisará projetar a lógica do seu aplicativo para lidar com a retomada, armazenando o estado antes da interrupção, se necessário.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

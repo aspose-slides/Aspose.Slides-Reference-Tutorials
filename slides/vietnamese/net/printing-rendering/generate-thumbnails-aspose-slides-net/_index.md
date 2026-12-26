@@ -123,16 +123,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo hình t
 Khám phá thêm các tính năng của Aspose.Slides và cân nhắc tích hợp nó vào các dự án lớn hơn yêu cầu giải pháp quản lý PowerPoint toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích sử dụng chính của việc tạo hình thu nhỏ trong bài thuyết trình là gì?**
-   - Hình thu nhỏ được sử dụng để xem trước nội dung một cách nhanh chóng, nâng cao khả năng sử dụng trong các ứng dụng web hoặc hệ thống quản lý tài liệu.
-2. **Tôi có thể tạo hình thu nhỏ cho tất cả hình dạng trên một trang chiếu không?**
-   - Vâng, lặp lại qua `slide.Shapes` để chụp ảnh từng hình dạng.
-3. **Có yêu cầu cấp phép nào cho Aspose.Slides không?**
-   - Cần có giấy phép để có đầy đủ chức năng. Hãy cân nhắc bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
-4. **Có thể lưu những định dạng tập tin nào dưới dạng hình thu nhỏ?**
-   - Các định dạng phổ biến bao gồm PNG, JPEG và BMP. Tham khảo `Save` tài liệu về phương pháp này để biết thêm chi tiết.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ hình ảnh và hình dạng ngay sau khi xử lý.
+
+**Mục đích sử dụng chính của việc tạo hình thu nhỏ trong bài thuyết trình là gì?**  
+Hình thu nhỏ được sử dụng để xem trước nội dung một cách nhanh chóng, nâng cao khả năng sử dụng trong các ứng dụng web hoặc hệ thống quản lý tài liệu.
+
+**Tôi có thể tạo hình thu nhỏ cho tất cả hình dạng trên một trang chiếu không?**  
+Vâng, lặp lại qua `slide.Shapes` để chụp ảnh từng hình dạng.
+
+**Có yêu cầu cấp phép nào cho Aspose.Slides không?**  
+Cần có giấy phép để có đầy đủ chức năng. Hãy cân nhắc bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
+
+**Có thể lưu những định dạng tập tin nào dưới dạng hình thu nhỏ?**  
+Các định dạng phổ biến bao gồm PNG, JPEG và BMP. Tham khảo `Save` tài liệu về phương pháp này để biết thêm chi tiết.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ hình ảnh và hình dạng ngay sau khi xử lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -96,16 +96,22 @@ Seguir estas prácticas recomendadas garantiza un comportamiento fluido y eficie
 Siguiendo esta guía, ha aprendido a generar miniaturas a partir de notas de diapositivas con Aspose.Slides para .NET. Esta función puede mejorar significativamente la gestión de sus presentaciones. Explore más funciones de Aspose.Slides para enriquecer aún más sus aplicaciones.
 Para seguir mejorando tus habilidades, profundiza en el [Documentación de Aspose](https://reference.aspose.com/slides/net/) y experimentar con otras funcionalidades que ofrece la biblioteca.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca completa para administrar presentaciones de PowerPoint en aplicaciones .NET.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice NuGet, .NET CLI o el Administrador de paquetes como se detalla anteriormente.
-3. **¿Puedo generar miniaturas de todas las diapositivas a la vez?**
-   - Sí, iterar a través de `pres.Slides` y aplicar la misma lógica para cada diapositiva.
-4. **¿Qué formatos de imagen son compatibles para guardar miniaturas?**
-   - Aspose.Slides admite varios formatos como JPEG, PNG, BMP, etc.
-5. **¿Existe un impacto en el rendimiento al generar miniaturas de presentaciones grandes?**
-   - Optimice su código como se explica en la sección Consideraciones de rendimiento para mitigar posibles ralentizaciones.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca completa para administrar presentaciones de PowerPoint en aplicaciones .NET.
+
+**¿Cómo instalo Aspose.Slides?**  
+Utilice NuGet, .NET CLI o el Administrador de paquetes como se detalla anteriormente.
+
+**¿Puedo generar miniaturas de todas las diapositivas a la vez?**  
+Sí, iterar a través de `pres.Slides` y aplicar la misma lógica para cada diapositiva.
+
+**¿Qué formatos de imagen son compatibles para guardar miniaturas?**  
+Aspose.Slides admite varios formatos como JPEG, PNG, BMP, etc.
+
+**¿Existe un impacto en el rendimiento al generar miniaturas de presentaciones grandes?**  
+Optimice su código como se explica en la sección Consideraciones de rendimiento para mitigar posibles ralentizaciones.
+
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides](https://releases.aspose.com/slides/net/)

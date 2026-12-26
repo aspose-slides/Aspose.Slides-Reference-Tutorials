@@ -137,16 +137,21 @@ Anda telah mempelajari cara menyesuaikan tajuk HTML dan menyematkan font menggun
 Siap untuk mencobanya? Terapkan solusinya pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan pendekatan ini dalam aplikasi web?** 
-   Ya, Anda dapat mengintegrasikan teknik ini ke dalam aplikasi ASP.NET untuk konversi HTML dinamis.
-2. **Bagaimana jika jalur berkas CSS saya salah?**
-   Pastikan jalurnya relatif terhadap direktori proyek atau berikan jalur absolut.
-3. **Bagaimana cara menangani lisensi font yang berbeda?**
-   Periksa perjanjian lisensi font Anda sebelum menanamkannya dalam dokumen yang didistribusikan di luar organisasi Anda.
-4. **Apakah ini kompatibel dengan semua versi .NET?**
-   Aspose.Slides untuk .NET mendukung berbagai versi .NET Framework dan Core, tetapi selalu periksa matriks kompatibilitas.
-5. **Apa saja alternatif Aspose.Slides untuk penyematan font?**
-   Pustaka lain seperti OpenXML mungkin menawarkan fungsionalitas serupa, meskipun dengan pendekatan implementasi berbeda.
+
+**Bisakah saya menggunakan pendekatan ini dalam aplikasi web?**  
+Ya, Anda dapat mengintegrasikan teknik ini ke dalam aplikasi ASP.NET untuk konversi HTML dinamis.
+
+**Bagaimana jika jalur berkas CSS saya salah?**  
+Pastikan jalurnya relatif terhadap direktori proyek atau berikan jalur absolut.
+
+**Bagaimana cara menangani lisensi font yang berbeda?**  
+Periksa perjanjian lisensi font Anda sebelum menanamkannya dalam dokumen yang didistribusikan di luar organisasi Anda.
+
+**Apakah ini kompatibel dengan semua versi .NET?**  
+Aspose.Slides untuk .NET mendukung berbagai versi .NET Framework dan Core, tetapi selalu periksa matriks kompatibilitas.
+
+**Apa saja alternatif Aspose.Slides untuk penyematan font?**  
+Pustaka lain seperti OpenXML mungkin menawarkan fungsionalitas serupa, meskipun dengan pendekatan implementasi berbeda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

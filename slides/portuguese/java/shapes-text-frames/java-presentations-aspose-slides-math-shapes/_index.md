@@ -170,20 +170,20 @@ Pronto para criar slides incríveis baseados em matemática? Comece a implementa
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mínima do Java necessária para o Aspose.Slides?**  
-   O JDK 16 é recomendado, mas pode funcionar com versões anteriores, dependendo da compatibilidade.
+**Qual é a versão mínima do Java necessária para o Aspose.Slides?**  
+O JDK 16 é recomendado, mas pode funcionar com versões anteriores, dependendo da compatibilidade.
 
-2. **Como lidar com o licenciamento para uso comercial?**  
-   Compre uma licença ou solicite uma temporária em [Aspose](https://purchase.aspose.com/temporary-license/).
+**Como lidar com o licenciamento para uso comercial?**  
+Compre uma licença ou solicite uma temporária em [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
-   Sim, com técnicas adequadas de gerenciamento e otimização de memória.
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, com técnicas adequadas de gerenciamento e otimização de memória.
 
-4. **É possível adicionar imagens às formas matemáticas?**  
-   Embora não esteja diretamente dentro de formas matemáticas, você pode incorporar imagens em elementos de slides ao redor.
+**É possível adicionar imagens às formas matemáticas?**  
+Embora não esteja diretamente dentro de formas matemáticas, você pode incorporar imagens em elementos de slides ao redor.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides para Java?**  
-   Visita [Documentação Aspose](https://reference.aspose.com/slides/java/) para um guia abrangente e exemplos de código adicionais.
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides para Java?**  
+Visita [Documentação Aspose](https://reference.aspose.com/slides/java/) para um guia abrangente e exemplos de código adicionais.
 
 ## Recursos
 

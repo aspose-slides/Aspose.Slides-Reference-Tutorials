@@ -149,16 +149,21 @@ Explore more features of Aspose.Slides by diving into its comprehensive document
 Try implementing these techniques in your next project and see how they streamline your workflow!
 
 ## FAQ Section
-1. **What is a custom property in PowerPoint?**
-   - Custom properties are key-value pairs that store additional metadata about the presentation.
-2. **Can Aspose.Slides be used for large presentations?**
-   - Yes, but consider performance tips to optimize resource usage.
-3. **Is it possible to add new custom properties?**
-   - Absolutely! You can create and set new custom properties using `documentProperties.AddCustomPropertyValue`.
-4. **How do I handle errors during property modification?**
-   - Implement try-catch blocks to manage exceptions like file access issues or invalid operations.
-5. **Can Aspose.Slides be integrated with other .NET libraries?**
-   - Yes, it’s designed for seamless integration within the .NET ecosystem.
+
+**What is a custom property in PowerPoint?**  
+Custom properties are key-value pairs that store additional metadata about the presentation.
+
+**Can Aspose.Slides be used for large presentations?**  
+Yes, but consider performance tips to optimize resource usage.
+
+**Is it possible to add new custom properties?**  
+Absolutely! You can create and set new custom properties using `documentProperties.AddCustomPropertyValue`.
+
+**How do I handle errors during property modification?**  
+Implement try-catch blocks to manage exceptions like file access issues or invalid operations.
+
+**Can Aspose.Slides be integrated with other .NET libraries?**  
+Yes, it’s designed for seamless integration within the .NET ecosystem.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -148,20 +148,20 @@ class SlideCommentExtractor(PresentationContext):
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?** 
-   사용 `pip install aspose.slides` 터미널이나 명령 프롬프트에서.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 터미널이나 명령 프롬프트에서.
 
-2. **내 프레젠테이션에 코멘트가 없다면 어떻게 되나요?**
-   스크립트는 출력을 생성하지 않으므로 실행하기 전에 PowerPoint 파일에 주석이 포함되어 있는지 확인하세요.
+**내 프레젠테이션에 코멘트가 없다면 어떻게 되나요?**  
+스크립트는 출력을 생성하지 않으므로 실행하기 전에 PowerPoint 파일에 주석이 포함되어 있는지 확인하세요.
 
-3. **다른 버전의 Microsoft PowerPoint에서 만든 프레젠테이션에도 이 기능을 사용할 수 있나요?**
-   예, Aspose.Slides는 다음을 포함한 다양한 PowerPoint 형식을 지원합니다. `.ppt`, `.pptx`, 그리고 더 많은 것들.
+**다른 버전의 Microsoft PowerPoint에서 만든 프레젠테이션에도 이 기능을 사용할 수 있나요?**  
+예, Aspose.Slides는 다음을 포함한 다양한 PowerPoint 형식을 지원합니다. `.ppt`, `.pptx`, 그리고 더 많은 것들.
 
-4. **처리할 수 있는 슬라이드나 댓글 수에 제한이 있나요?**
-   Aspose.Slides는 강력하지만, 매우 큰 파일의 경우 성능이 달라질 수 있습니다. 이런 경우 파일 처리를 최적화하는 것을 고려하세요.
+**처리할 수 있는 슬라이드나 댓글 수에 제한이 있나요?**  
+Aspose.Slides는 강력하지만, 매우 큰 파일의 경우 성능이 달라질 수 있습니다. 이런 경우 파일 처리를 최적화하는 것을 고려하세요.
 
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   탐구하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 그리고 아래에 나열된 다른 리소스도 있습니다.
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+탐구하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 그리고 아래에 나열된 다른 리소스도 있습니다.
 
 ## 자원
 

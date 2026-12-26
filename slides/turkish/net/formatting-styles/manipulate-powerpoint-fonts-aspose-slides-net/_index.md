@@ -134,20 +134,20 @@ Sizin için en uygun olanı bulmak için farklı yazı tipleri ve renkleri deney
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarının düzenlenmesine olanak sağlayan bir .NET kütüphanesi.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarının düzenlenmesine olanak sağlayan bir .NET kütüphanesi.
 
-2. **Slayttaki metin rengini nasıl değiştiririm?**
-   - Kullanın `SolidFillColor` mülk içinde `FillFormat` bir kısmın.
+**Slayttaki metin rengini nasıl değiştiririm?**  
+Kullanın `SolidFillColor` mülk içinde `FillFormat` bir kısmın.
 
-3. **Birden fazla yazı tipi stilini aynı anda uygulayabilir miyim?**
-   - Evet, bölümlerde aynı anda kalın ve italik özelliklerini ayarlayabilirsiniz.
+**Birden fazla yazı tipi stilini aynı anda uygulayabilir miyim?**  
+Evet, bölümlerde aynı anda kalın ve italik özelliklerini ayarlayabilirsiniz.
 
-4. **Sunumumu kaydederken bir hatayla karşılaşırsam ne olur?**
-   - Dosya yollarının doğru olduğundan emin olun ve izin sorunlarını kontrol edin.
+**Sunumumu kaydederken bir hatayla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan emin olun ve izin sorunlarını kontrol edin.
 
-5. **Projemdeki Aspose.Slides'ı nasıl güncellerim?**
-   - Güncelleştirmeleri bulmak ve yüklemek için NuGet Paket Yöneticisi'ni kullanın.
+**Projemdeki Aspose.Slides'ı nasıl güncellerim?**  
+Güncelleştirmeleri bulmak ve yüklemek için NuGet Paket Yöneticisi'ni kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

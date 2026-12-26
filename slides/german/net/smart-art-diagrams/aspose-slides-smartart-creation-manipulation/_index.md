@@ -135,16 +135,21 @@ Wir haben die Grundlagen der Erstellung und Bearbeitung von SmartArt-Grafiken mi
 Experimentieren Sie mit verschiedenen Layouts und Knotenmanipulationen, um weitere kreative Einsatzmöglichkeiten für SmartArt in Ihren Projekten zu entdecken.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien.
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, über eine Testlizenz, allerdings gibt es Einschränkungen gegenüber der Vollversion.
-3. **Wie füge ich Knoten zu SmartArt hinzu?**
-   - Verwenden Sie die `AddNode` -Methode auf einem vorhandenen SmartArt-Objekt.
-4. **Kann man überprüfen, ob ein Knoten in SmartArt ausgeblendet ist?**
-   - Ja, durch den Zugriff auf die `IsHidden` Eigenschaft eines SmartArt-Knotens.
-5. **Was sind einige Anwendungsfälle für Aspose.Slides?**
-   - Automatisieren Sie die Erstellung von Präsentationen, verbessern Sie die visuelle Darstellung von Berichten und mehr.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, über eine Testlizenz, allerdings gibt es Einschränkungen gegenüber der Vollversion.
+
+**Wie füge ich Knoten zu SmartArt hinzu?**  
+Verwenden Sie die `AddNode` -Methode auf einem vorhandenen SmartArt-Objekt.
+
+**Kann man überprüfen, ob ein Knoten in SmartArt ausgeblendet ist?**  
+Ja, durch den Zugriff auf die `IsHidden` Eigenschaft eines SmartArt-Knotens.
+
+**Was sind einige Anwendungsfälle für Aspose.Slides?**  
+Automatisieren Sie die Erstellung von Präsentationen, verbessern Sie die visuelle Darstellung von Berichten und mehr.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

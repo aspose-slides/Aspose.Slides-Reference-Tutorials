@@ -195,12 +195,14 @@ Seguendo questa guida, hai imparato a creare un grafico a torta in PowerPoint ut
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una potente libreria che consente la creazione e la manipolazione di presentazioni PowerPoint a livello di programmazione.
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una licenza di prova o valutarne le funzionalità prima di acquistarla.
-3. **Quali altri tipi di grafici posso creare?**
-   - Oltre ai grafici a torta, con Aspose.Slides puoi creare grafici a barre, grafici a linee, grafici a dispersione e altro ancora.
+**Che cos'è Aspose.Slides?**  
+Una potente libreria che consente la creazione e la manipolazione di presentazioni PowerPoint a livello di programmazione.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una licenza di prova o valutarne le funzionalità prima di acquistarla.
+
+**Quali altri tipi di grafici posso creare?**  
+Oltre ai grafici a torta, con Aspose.Slides puoi creare grafici a barre, grafici a linee, grafici a dispersione e altro ancora.
 
 ## Consigli per le parole chiave
 - "Aspose.Slides per Python"

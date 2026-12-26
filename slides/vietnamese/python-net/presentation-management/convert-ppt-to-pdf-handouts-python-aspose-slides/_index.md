@@ -151,20 +151,20 @@ Hãy cân nhắc khám phá thêm nhiều tính năng của Aspose.Slides hoặc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để chuyển đổi nhiều bài thuyết trình cùng một lúc?**
-   - Lặp qua thư mục chứa các bài thuyết trình của bạn, áp dụng chức năng chuyển đổi cho từng tệp.
+**Làm thế nào để chuyển đổi nhiều bài thuyết trình cùng một lúc?**  
+Lặp qua thư mục chứa các bài thuyết trình của bạn, áp dụng chức năng chuyển đổi cho từng tệp.
 
-2. **Tôi có thể tùy chỉnh nhiều hơn là chỉ bố cục slide không?**
-   - Có, Aspose.Slides cho phép nhiều tùy chọn tùy chỉnh, bao gồm phông chữ, màu sắc và hình mờ.
+**Tôi có thể tùy chỉnh nhiều hơn là chỉ bố cục slide không?**  
+Có, Aspose.Slides cho phép nhiều tùy chọn tùy chỉnh, bao gồm phông chữ, màu sắc và hình mờ.
 
-3. **Nếu bài thuyết trình của tôi chứa các thành phần đa phương tiện thì sao?**
-   - Nội dung đa phương tiện thường được chuyển đổi thành hình ảnh đại diện trong PDF.
+**Nếu bài thuyết trình của tôi chứa các thành phần đa phương tiện thì sao?**  
+Nội dung đa phương tiện thường được chuyển đổi thành hình ảnh đại diện trong PDF.
 
-4. **Có cách nào để xem trước tài liệu trước khi lưu không?**
-   - Mặc dù Aspose.Slides không hỗ trợ trực tiếp tính năng xem trước, bạn vẫn có thể lưu các đầu ra trung gian để xem lại.
+**Có cách nào để xem trước tài liệu trước khi lưu không?**  
+Mặc dù Aspose.Slides không hỗ trợ trực tiếp tính năng xem trước, bạn vẫn có thể lưu các đầu ra trung gian để xem lại.
 
-5. **Tôi phải xử lý các bài thuyết trình có định dạng phức tạp như thế nào?**
-   - Trước tiên, hãy thử nghiệm quy trình chuyển đổi trên các mẫu nhỏ và điều chỉnh cài đặt nếu cần.
+**Tôi phải xử lý các bài thuyết trình có định dạng phức tạp như thế nào?**  
+Trước tiên, hãy thử nghiệm quy trình chuyển đổi trên các mẫu nhỏ và điều chỉnh cài đặt nếu cần.
 
 ## Tài nguyên
 

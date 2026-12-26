@@ -129,16 +129,21 @@ Most már megtanultad, hogyan távolíthatsz el diajegyzeteket az első diáról
 következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak felfedezése, például animációk hozzáadása vagy a diaelrendezések programozott testreszabása. Próbálja ki ezt a megoldást a következő projektjében a munkafolyamat egyszerűsítése érdekében!
 
 ## GYIK szekció
-1. **Mi van, ha „a fájl nem található” hibát kapok?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető.
-2. **Hogyan kezeljem a jegyzetek nélküli diákat?**
-   - Ellenőrizd, hogy `getNotesSlideManager()` null értéket ad vissza hívás előtt `removeNotesSlide()`.
-3. **Ez a módszer minden diatípushoz használható?**
-   - Igen, amennyiben a diához tartozik egy jegyzetdia.
-4. **Mely Java verziók kompatibilisek?**
-   - Az Aspose a JDK 16-ot ajánlja, de a többi támogatott verzióért tekintse meg a dokumentációjukat.
-5. **Hogyan tudom ezt a funkciót több diára is kiterjeszteni?**
-   - Végigmegy az összes dián a következővel: `presentation.getSlides()` és ugyanazt a logikát alkalmazza.
+
+**Mi van, ha „a fájl nem található” hibát kapok?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető.
+
+**Hogyan kezeljem a jegyzetek nélküli diákat?**  
+Ellenőrizd, hogy `getNotesSlideManager()` null értéket ad vissza hívás előtt `removeNotesSlide()`.
+
+**Ez a módszer minden diatípushoz használható?**  
+Igen, amennyiben a diához tartozik egy jegyzetdia.
+
+**Mely Java verziók kompatibilisek?**  
+Az Aspose a JDK 16-ot ajánlja, de a többi támogatott verzióért tekintse meg a dokumentációjukat.
+
+**Hogyan tudom ezt a funkciót több diára is kiterjeszteni?**  
+Végigmegy az összes dián a következővel: `presentation.getSlides()` és ugyanazt a logikát alkalmazza.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

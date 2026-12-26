@@ -164,16 +164,20 @@ Készen állsz fejleszteni prezentációs készségeidet? Vezesd be ezeket a meg
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?** 
-   Igen, kezdje egy ingyenes próbaverzióval, majd szükség szerint igényeljen ideiglenes vagy teljes licencet.
-2. **Hogyan szabhatom testre a PieOfPie diagramom színsémáját?**
-   Színek testreszabása a következőn keresztül: `FillFormat` tulajdonságok sorozat adatpontokon.
-3. **Lehetséges több diagramot hozzáadni egy prezentációhoz?**
-   Feltétlenül! Több diagramot is hozzáadhatsz a diákon való végighaladva a fent bemutatott módszerekhez hasonló módon.
-4. **Exportálhatok prezentációkat PPTX-től eltérő formátumba?**
-   Igen, az Aspose.Slides számos formátumot támogat, beleértve a PDF, PNG, JPEG stb.
-5. **Milyen rendszerkövetelmények vannak az Aspose.Slides futtatásához?**
-   .NET Framework vagy .NET Core környezeteket és egy kompatibilis IDE-t, például a Visual Studio-t igényel.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, kezdje egy ingyenes próbaverzióval, majd szükség szerint igényeljen ideiglenes vagy teljes licencet.
+
+**Hogyan szabhatom testre a PieOfPie diagramom színsémáját?**  
+Színek testreszabása a következőn keresztül: `FillFormat` tulajdonságok sorozat adatpontokon.
+
+**Lehetséges több diagramot hozzáadni egy prezentációhoz?**  
+Feltétlenül! Több diagramot is hozzáadhatsz a diákon való végighaladva a fent bemutatott módszerekhez hasonló módon.
+
+**Exportálhatok prezentációkat PPTX-től eltérő formátumba?**  
+Igen, az Aspose.Slides számos formátumot támogat, beleértve a PDF, PNG, JPEG stb.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides futtatásához?**  
+.NET Framework vagy .NET Core környezeteket és egy kompatibilis IDE-t, például a Visual Studio-t igényel.
 
 ## Erőforrás
 

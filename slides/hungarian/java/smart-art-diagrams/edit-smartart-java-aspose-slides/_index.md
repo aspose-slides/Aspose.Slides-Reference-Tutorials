@@ -190,20 +190,20 @@ Most már elsajátítottad, hogyan tölthetsz be, haladhatsz be, módosíthatsz 
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a kivételeket egy prezentáció betöltésekor?**
-   - Használj try-catch blokkokat az IO-val kapcsolatos kivételek kezelésére és a megfelelő hibaüzenetek biztosítására a hibaelhárításhoz.
+**Hogyan kezeljem a kivételeket egy prezentáció betöltésekor?**  
+Használj try-catch blokkokat az IO-val kapcsolatos kivételek kezelésére és a megfelelő hibaüzenetek biztosítására a hibaelhárításhoz.
 
-2. **Az Aspose.Slides szerkeszthet más fájlformátumokat is a PowerPointon kívül?**
-   - Igen, támogatja a különféle formátumokat, például a PDF-et, a TIFF-et és a HTML-t.
+**Az Aspose.Slides szerkeszthet más fájlformátumokat is a PowerPointon kívül?**  
+Igen, támogatja a különféle formátumokat, például a PDF-et, a TIFF-et és a HTML-t.
 
-3. **Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**
-   - Kezdhet egy ingyenes próbalicenccel, vagy kérhet egy ideigleneset kiértékelési célokra.
+**Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**  
+Kezdhet egy ingyenes próbalicenccel, vagy kérhet egy ideigleneset kiértékelési célokra.
 
-4. **Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan fusson nagyméretű prezentációk esetén?**
-   - Használjon hatékony ciklusszerkezeteket és az objektumok gyors eltávolítását a memóriahasználat hatékony kezelése érdekében.
+**Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan fusson nagyméretű prezentációk esetén?**  
+Használjon hatékony ciklusszerkezeteket és az objektumok gyors eltávolítását a memóriahasználat hatékony kezelése érdekében.
 
-5. **Lehetséges az Aspose.Slides integrálása egy felhőalapú Java alkalmazásba?**
-   - Igen, a függvénytár szerveroldali kódon belüli beállításával kihasználhatja annak funkcióit felhőalapú környezetekben.
+**Lehetséges az Aspose.Slides integrálása egy felhőalapú Java alkalmazásba?**  
+Igen, a függvénytár szerveroldali kódon belüli beállításával kihasználhatja annak funkcióit felhőalapú környezetekben.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

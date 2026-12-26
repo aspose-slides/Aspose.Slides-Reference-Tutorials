@@ -131,20 +131,20 @@ Fedezze fel az Aspose.Slides további funkcióit, vagy integrálja ezt a funkci�
 
 ## GYIK szekció
 
-1. **Mi az SVG, és miért érdemes prezentációkhoz használni?**
-   - Az SVG a Scalable Vector Graphics (skálázható vektorgrafika) rövidítése, amely ideális a kiváló minőségű webes grafikákhoz a minőségromlás nélküli skálázhatóságának köszönhetően.
+**Mi az SVG, és miért érdemes prezentációkhoz használni?**  
+Az SVG a Scalable Vector Graphics (skálázható vektorgrafika) rövidítése, amely ideális a kiváló minőségű webes grafikákhoz a minőségromlás nélküli skálázhatóságának köszönhetően.
 
-2. **Hogyan kezelhetek több dia egyidejű renderelését?**
-   - Használjon ciklusokat a prezentáció minden diáján való végighaladáshoz, ugyanazt alkalmazva `SVGOptions`.
+**Hogyan kezelhetek több dia egyidejű renderelését?**  
+Használjon ciklusokat a prezentáció minden diáján való végighaladáshoz, ugyanazt alkalmazva `SVGOptions`.
 
-3. **Módosíthatok más alakzattulajdonságokat az SVG konvertálás során?**
-   - Az Aspose.Slides a keretméreten és az elforgatáson túlmutató lehetőségeket kínál az alakzatok testreszabására.
+**Módosíthatok más alakzattulajdonságokat az SVG konvertálás során?**  
+Az Aspose.Slides a keretméreten és az elforgatáson túlmutató lehetőségeket kínál az alakzatok testreszabására.
 
-4. **Milyen gyakori problémák merülnek fel SVG-k Aspose.Slides-szal történő renderelésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem támogatott alakzattípusok. Győződjön meg róla, hogy a kódja ezeket szabályosan kezeli.
+**Milyen gyakori problémák merülnek fel SVG-k Aspose.Slides-szal történő renderelésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem támogatott alakzattípusok. Győződjön meg róla, hogy a kódja ezeket szabályosan kezeli.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**
-   - Optimalizálás a diák kötegelt feldolgozásával és a hatékony memóriakezelés biztosításával az objektumok megfelelő megsemmisítésével.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**  
+Optimalizálás a diák kötegelt feldolgozásával és a hatékony memóriakezelés biztosításával az objektumok megfelelő megsemmisítésével.
 
 ## Erőforrás
 

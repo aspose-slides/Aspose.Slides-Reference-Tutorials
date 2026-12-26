@@ -154,20 +154,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyesuaikan properti
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram menggunakan Python.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram menggunakan Python.
 
-2. **Bagaimana cara menerapkan gaya font yang berbeda pada tabel data bagan saya?**
-   - Gunakan `font_name` properti dalam `portion_format` untuk mengatur font tertentu seperti Arial atau Times New Roman.
+**Bagaimana cara menerapkan gaya font yang berbeda pada tabel data bagan saya?**  
+Gunakan `font_name` properti dalam `portion_format` untuk mengatur font tertentu seperti Arial atau Times New Roman.
 
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Anda dapat mengunduh dan menggunakan versi uji coba dengan batasan. Lisensi sementara tersedia untuk penggunaan lebih lama selama pengembangan.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat mengunduh dan menggunakan versi uji coba dengan batasan. Lisensi sementara tersedia untuk penggunaan lebih lama selama pengembangan.
 
-4. **Apakah mungkin untuk mengubah warna font tabel data grafik?**
-   - Ya, sesuaikan `portion_format.fill_format.fill_type` dan mengatur warna yang diinginkan menggunakan nilai RGB.
+**Apakah mungkin untuk mengubah warna font tabel data grafik?**  
+Ya, sesuaikan `portion_format.fill_format.fill_type` dan mengatur warna yang diinginkan menggunakan nilai RGB.
 
-5. **Bagaimana cara menangani kesalahan saat menyesuaikan font di Aspose.Slides?**
-   - Pastikan semua properti direferensikan dan diinisialisasi dengan benar sebelum menerapkannya. Periksa pembaruan atau patch pada pustaka jika masalah masih ada.
+**Bagaimana cara menangani kesalahan saat menyesuaikan font di Aspose.Slides?**  
+Pastikan semua properti direferensikan dan diinisialisasi dengan benar sebelum menerapkannya. Periksa pembaruan atau patch pada pustaka jika masalah masih ada.
 
 ## Sumber daya
 

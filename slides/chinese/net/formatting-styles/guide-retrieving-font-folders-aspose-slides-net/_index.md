@@ -126,20 +126,20 @@ string[] fontFolders = FontsLoader.GetFontFolders();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 一个强大的 .NET 库，用于以编程方式处理 PowerPoint 演示文稿。
-   
-2. **如何确保字体在不同系统中可用？**
-   - 通过检索和管理字体目录，如所示。
-   
-3. **我可以使用系统默认未安装的自定义字体吗？**
-   - 是的，您可以使用指定外部字体文件夹 `FontsLoader。GetFontFolders()`.
+**什么是 Aspose.Slides？**  
+一个强大的 .NET 库，用于以编程方式处理 PowerPoint 演示文稿。
 
-4. **如果 Aspose.Slides 无法找到指定的字体怎么办？**
-   - 检查字体路径是否正确添加且可访问。
-   
-5. **处理多种字体时如何管理性能？**
-   - 预加载必要的字体，保持库更新，并有效地管理内存。
+**如何确保字体在不同系统中可用？**  
+通过检索和管理字体目录，如所示。
+
+**我可以使用系统默认未安装的自定义字体吗？**  
+是的，您可以使用指定外部字体文件夹 `FontsLoader。GetFontFolders()`.
+
+**如果 Aspose.Slides 无法找到指定的字体怎么办？**  
+检查字体路径是否正确添加且可访问。
+
+**处理多种字体时如何管理性能？**  
+预加载必要的字体，保持库更新，并有效地管理内存。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

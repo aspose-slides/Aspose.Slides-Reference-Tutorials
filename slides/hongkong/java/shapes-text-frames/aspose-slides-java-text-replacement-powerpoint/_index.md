@@ -125,16 +125,21 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 **後續步驟**：探索 Aspose.Slides 的其他功能，例如幻燈片複製或添加動畫，以進一步增強您的簡報。
 
 ## 常見問題部分
-1. **如何開始使用 Aspose.Slides？**
-   - 首先透過 Maven、Gradle 或直接下載在您的 Java 專案中設定庫。
-2. **我可以替換多張投影片中的文字嗎？**
-   - 是的，循環遍歷所有投影片並對每張投影片應用相同的邏輯。
-3. **如果投影片沒有佔位符怎麼辦？**
-   - 檢查 `null` 中的值 `getPlaceholder()` 在嘗試文字替換之前。
-4. **如何處理不同的文件格式？**
-   - Aspose.Slides支援各種PowerPoint格式；確保使用正確的格式儲存 `SaveFormat`。
-5. **我可以處理的幻燈片數量有限制嗎？**
-   - 沒有具體限制，但效能可能會根據系統資源而有所不同。
+
+**如何開始使用 Aspose.Slides？**  
+首先透過 Maven、Gradle 或直接下載在您的 Java 專案中設定庫。
+
+**我可以替換多張投影片中的文字嗎？**  
+是的，循環遍歷所有投影片並對每張投影片應用相同的邏輯。
+
+**如果投影片沒有佔位符怎麼辦？**  
+檢查 `null` 中的值 `getPlaceholder()` 在嘗試文字替換之前。
+
+**如何處理不同的文件格式？**  
+Aspose.Slides支援各種PowerPoint格式；確保使用正確的格式儲存 `SaveFormat`。
+
+**我可以處理的幻燈片數量有限制嗎？**  
+沒有具體限制，但效能可能會根據系統資源而有所不同。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

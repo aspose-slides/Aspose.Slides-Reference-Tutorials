@@ -195,13 +195,17 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak dodawać i dostoso
 
 ## Sekcja FAQ
 
-1. **Czy mogę osadzać pliki PDF za pomocą Aspose.Slides?**
-   - Tak, wykonując podobne kroki jak w przypadku osadzania dokumentów Excel lub Word.
-2. **Jak radzić sobie z dużymi prezentacjami zawierającymi wiele obiektów OLE?**
-   - Zoptymalizuj swój kod pod kątem zarządzania pamięcią i rozważ podział prezentacji, jeśli to konieczne.
-3. **Jakie formaty plików są obsługiwane w przypadku osadzania obiektów OLE?**
-   - Aspose.Slides obsługuje wiele formatów plików, w tym Excel, Word, PDF i inne.
-4. **Czy można edytować osadzone dokumenty bezpośrednio w programie PowerPoint?**
-   - Choć możliwa jest interakcja z osadzonym dokumentem, jego edycja wymaga otwarcia oryginalnego formatu pliku.
-5. **Czy mogę używać Aspose.Slides dla .NET bez licencji?**
-   - Można wypróbować aplikację z pewnymi ograniczeniami; nabycie licencji usuwa znaki wodne i odblokowuje pełną funkcjonalność.
+**Czy mogę osadzać pliki PDF za pomocą Aspose.Slides?**  
+Tak, wykonując podobne kroki jak w przypadku osadzania dokumentów Excel lub Word.
+
+**Jak radzić sobie z dużymi prezentacjami zawierającymi wiele obiektów OLE?**  
+Zoptymalizuj swój kod pod kątem zarządzania pamięcią i rozważ podział prezentacji, jeśli to konieczne.
+
+**Jakie formaty plików są obsługiwane w przypadku osadzania obiektów OLE?**  
+Aspose.Slides obsługuje wiele formatów plików, w tym Excel, Word, PDF i inne.
+
+**Czy można edytować osadzone dokumenty bezpośrednio w programie PowerPoint?**  
+Choć możliwa jest interakcja z osadzonym dokumentem, jego edycja wymaga otwarcia oryginalnego formatu pliku.
+
+**Czy mogę używać Aspose.Slides dla .NET bez licencji?**  
+Można wypróbować aplikację z pewnymi ograniczeniami; nabycie licencji usuwa znaki wodne i odblokowuje pełną funkcjonalność.

@@ -137,16 +137,21 @@ In this tutorial, we've covered how to set slide backgrounds using Aspose.Slides
 Explore more features of Aspose.Slides like adding animations or integrating multimedia elements into your slides. Experiment with different background colors to see what works best for your audience.
 
 ## FAQ Section
-1. **What is the purpose of setting a slide's background color?**
-   - It enhances visual appeal and can convey specific themes or emotions.
-2. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a free trial to test its features.
-3. **How do I change the background color to something other than blue?**
-   - Simply replace `System.Drawing.Color.Blue` with your desired color.
-4. **Is it possible to set gradient backgrounds instead of solid colors?**
-   - Yes, Aspose.Slides supports various fill types, including gradients.
-5. **What if my directory paths are incorrect?**
-   - Ensure the specified directories exist or create them before saving files.
+
+**What is the purpose of setting a slide's background color?**  
+It enhances visual appeal and can convey specific themes or emotions.
+
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a free trial to test its features.
+
+**How do I change the background color to something other than blue?**  
+Simply replace `System.Drawing.Color.Blue` with your desired color.
+
+**Is it possible to set gradient backgrounds instead of solid colors?**  
+Yes, Aspose.Slides supports various fill types, including gradients.
+
+**What if my directory paths are incorrect?**  
+Ensure the specified directories exist or create them before saving files.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

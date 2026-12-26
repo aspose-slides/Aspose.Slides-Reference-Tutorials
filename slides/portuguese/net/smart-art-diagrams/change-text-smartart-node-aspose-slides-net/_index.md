@@ -140,16 +140,21 @@ Agora você já domina como alterar texto em um nó SmartArt usando o Aspose.Sli
 Próximos passos? Explore outros recursos do Aspose.Slides ou considere integrar essa funcionalidade aos seus aplicativos existentes.
 
 ## Seção de perguntas frequentes
-1. **Posso alterar o texto em vários nós SmartArt de uma só vez?**
-   - Sim, itere sobre `smart.Nodes` para modificar cada nó conforme necessário.
-2. **Quais são os layouts SmartArt suportados?**
-   - O Aspose.Slides suporta uma variedade de layouts SmartArt, como BasicCycle, List e muito mais.
-3. **Como lidar com erros ao modificar nós?**
-   - Implemente blocos try-catch em seu código para lidar com exceções de forma elegante.
-4. **Posso usar esse recurso com versões do PowerPoint diferentes da mais recente?**
-   - Sim, o Aspose.Slides é compatível com vários formatos de arquivo do PowerPoint.
-5. **E se minha apresentação tiver vários slides?**
-   - Acesse cada slide usando `presentation.Slides[index]` para modificar os nós SmartArt adequadamente.
+
+**Posso alterar o texto em vários nós SmartArt de uma só vez?**  
+Sim, itere sobre `smart.Nodes` para modificar cada nó conforme necessário.
+
+**Quais são os layouts SmartArt suportados?**  
+O Aspose.Slides suporta uma variedade de layouts SmartArt, como BasicCycle, List e muito mais.
+
+**Como lidar com erros ao modificar nós?**  
+Implemente blocos try-catch em seu código para lidar com exceções de forma elegante.
+
+**Posso usar esse recurso com versões do PowerPoint diferentes da mais recente?**  
+Sim, o Aspose.Slides é compatível com vários formatos de arquivo do PowerPoint.
+
+**E se minha apresentação tiver vários slides?**  
+Acesse cada slide usando `presentation.Slides[index]` para modificar os nós SmartArt adequadamente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

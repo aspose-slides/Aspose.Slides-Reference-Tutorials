@@ -130,20 +130,20 @@ Aspose.Slides for .NET kullanarak PowerPoint notlarını TIFF'e nasıl dönüşt
 
 ## SSS Bölümü
 
-1. **Birden fazla sunumu aynı anda dönüştürebilir miyim?**
-   - Evet, toplu olarak işlemek için bir dizindeki dosyalar üzerinde yineleme yapın.
+**Birden fazla sunumu aynı anda dönüştürebilir miyim?**  
+Evet, toplu olarak işlemek için bir dizindeki dosyalar üzerinde yineleme yapın.
 
-2. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX, PDF, XPS ve daha fazlasını destekler. Kontrol edin [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılar için.
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX, PDF, XPS ve daha fazlasını destekler. Kontrol edin [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılar için.
 
-3. **Görüntüleme sorunlarını nasıl giderebilirim?**
-   - En son kütüphane sürümünü kullandığınızdan emin olun ve dosya yollarını kontrol edin.
+**Görüntüleme sorunlarını nasıl giderebilirim?**  
+En son kütüphane sürümünü kullandığınızdan emin olun ve dosya yollarını kontrol edin.
 
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Bir deneme sürümü mevcuttur, ancak tüm özellikler için lisans gerekir. Bunu şuradan edinin: [Aspose Satın Alma](https://purchase.aspose.com/buy).
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Bir deneme sürümü mevcuttur, ancak tüm özellikler için lisans gerekir. Bunu şuradan edinin: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 
-5. **Bu özelliği mevcut bir .NET uygulamasına entegre edebilir miyim?**
-   - Kesinlikle! Aspose.Slides .NET uygulamalarıyla kusursuz bir şekilde entegre olur.
+**Bu özelliği mevcut bir .NET uygulamasına entegre edebilir miyim?**  
+Kesinlikle! Aspose.Slides .NET uygulamalarıyla kusursuz bir şekilde entegre olur.
 
 ## Kaynaklar
 

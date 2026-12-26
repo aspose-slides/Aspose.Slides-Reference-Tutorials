@@ -135,16 +135,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak osadzać filmy z YouTube w slaj
 **Następne kroki**:Eksperymentuj z różnymi źródłami wideo lub poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej wzbogacić swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Czy mogę używać tej metody w przypadku innych usług hostingu wideo?**
-   - Tak, dostosuj format adresu URL odpowiednio do platform takich jak Vimeo czy Dailymotion.
-2. **Jak skutecznie radzić sobie z przekroczeniami limitu czasu sieci?**
-   - Ustaw rozsądne limity połączenia i odczytu, jak pokazano w kodzie, aby zarządzać stabilnością sieci.
-3. **Co się stanie, jeśli prezentacja ulegnie awarii podczas osadzania dużych filmów?**
-   - Zoptymalizuj rozmiary plików wideo lub rozważ przesyłanie strumieniowe mniejszych klipów.
-4. **Czy tę metodę można zintegrować z innymi bibliotekami?**
-   - Tak, Aspose.Slides dobrze współpracuje z frameworkami Java GUI, takimi jak Swing czy JavaFX, w przypadku bardziej kompleksowych aplikacji.
-5. **Czy istnieje ograniczenie liczby filmów, które mogę osadzić?**
-   - Choć jest to technicznie wykonalne, weź pod uwagę wpływ na wydajność i przeprowadź dokładne testy z wykorzystaniem wielu osadzonych filmów.
+
+**Czy mogę używać tej metody w przypadku innych usług hostingu wideo?**  
+Tak, dostosuj format adresu URL odpowiednio do platform takich jak Vimeo czy Dailymotion.
+
+**Jak skutecznie radzić sobie z przekroczeniami limitu czasu sieci?**  
+Ustaw rozsądne limity połączenia i odczytu, jak pokazano w kodzie, aby zarządzać stabilnością sieci.
+
+**Co się stanie, jeśli prezentacja ulegnie awarii podczas osadzania dużych filmów?**  
+Zoptymalizuj rozmiary plików wideo lub rozważ przesyłanie strumieniowe mniejszych klipów.
+
+**Czy tę metodę można zintegrować z innymi bibliotekami?**  
+Tak, Aspose.Slides dobrze współpracuje z frameworkami Java GUI, takimi jak Swing czy JavaFX, w przypadku bardziej kompleksowych aplikacji.
+
+**Czy istnieje ograniczenie liczby filmów, które mogę osadzić?**  
+Choć jest to technicznie wykonalne, weź pod uwagę wpływ na wydajność i przeprowadź dokładne testy z wykorzystaniem wielu osadzonych filmów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

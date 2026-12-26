@@ -160,16 +160,20 @@ Pronti a mettere in pratica queste conoscenze? Implementate queste tecniche nell
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria per la manipolazione programmatica delle presentazioni PowerPoint.
-2. **Come faccio a installare Aspose.Slides?**
-   - Usa pip: `pip install aspose.slides`.
-3. **Posso usare Aspose.Slides con immagini di qualsiasi dimensione?**
-   - Sì, ma l'ottimizzazione delle dimensioni delle immagini può migliorare le prestazioni.
-4. **A cosa servono gli offset di allungamento?**
-   - Regolano il modo in cui un'immagine si adatta ai confini di una forma nelle diapositive.
-5. **C'è supporto in caso di problemi?**
-   - Per assistenza, consultare il forum della community Aspose o la documentazione ufficiale.
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria per la manipolazione programmatica delle presentazioni PowerPoint.
+
+**Come faccio a installare Aspose.Slides?**  
+Usa pip: `pip install aspose.slides`.
+
+**Posso usare Aspose.Slides con immagini di qualsiasi dimensione?**  
+Sì, ma l'ottimizzazione delle dimensioni delle immagini può migliorare le prestazioni.
+
+**A cosa servono gli offset di allungamento?**  
+Regolano il modo in cui un'immagine si adatta ai confini di una forma nelle diapositive.
+
+**C'è supporto in caso di problemi?**  
+Per assistenza, consultare il forum della community Aspose o la documentazione ufficiale.
 
 ## Risorse
 

@@ -196,7 +196,8 @@ Következő lépésként próbálja meg integrálni ezeket a technikákat a proj
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Ez egy hatékony könyvtár a Java prezentációs fájlok kezeléséhez.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Kövesd a beállítási lépéseket Maven, Gradle vagy közvetlen letöltés használatával a fent leírtak szerint.
+**Mi az Aspose.Slides?**  
+Ez egy hatékony könyvtár a Java prezentációs fájlok kezeléséhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Kövesd a beállítási lépéseket Maven, Gradle vagy közvetlen letöltés használatával a fent leírtak szerint.

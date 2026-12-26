@@ -129,16 +129,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint'e çizim kılavuzlarının n
 Aspose.Slides'ın diğer işlevlerini keşfedin veya daha dinamik sunumlar için diğer sistemlerle entegre edin. Bu çözümü uygulayın ve PowerPoint kreasyonlarınızdaki farkı görün!
 
 ## SSS Bölümü
-1. **Çizim kılavuzlarını kullanarak nesneleri nasıl hizalarım?**
-   - Öğeleri slaydınızda tam olarak konumlandırmak için referans noktaları olarak kılavuzları kullanın.
-2. **Aspose.Slides her slayda birden fazla kılavuz ekleyebilir mi?**
-   - Evet, ihtiyacınıza göre birden fazla dikey ve yatay kılavuz ekleyebilirsiniz.
-3. **Aspose.Slides for Java 25.4 ile hangi Java sürümleri uyumludur?**
-   - JDK 16 önerilir; ancak uyumluluk kurulumunuza göre değişebilir.
-4. **Büyük sunumlara kılavuz eklerken performans sorunları yaşanıyor mu?**
-   - Olağanüstü büyük dosyalarla veya karmaşık işlemlerle uğraşılmadığı sürece performansın istikrarlı kalması gerekir.
-5. **Gelişmiş özellikler hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Ek işlevler hakkında kapsamlı rehberlik için.
+
+**Çizim kılavuzlarını kullanarak nesneleri nasıl hizalarım?**  
+Öğeleri slaydınızda tam olarak konumlandırmak için referans noktaları olarak kılavuzları kullanın.
+
+**Aspose.Slides her slayda birden fazla kılavuz ekleyebilir mi?**  
+Evet, ihtiyacınıza göre birden fazla dikey ve yatay kılavuz ekleyebilirsiniz.
+
+**Aspose.Slides for Java 25.4 ile hangi Java sürümleri uyumludur?**  
+JDK 16 önerilir; ancak uyumluluk kurulumunuza göre değişebilir.
+
+**Büyük sunumlara kılavuz eklerken performans sorunları yaşanıyor mu?**  
+Olağanüstü büyük dosyalarla veya karmaşık işlemlerle uğraşılmadığı sürece performansın istikrarlı kalması gerekir.
+
+**Gelişmiş özellikler hakkında daha fazla kaynağı nerede bulabilirim?**  
+Keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Ek işlevler hakkında kapsamlı rehberlik için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

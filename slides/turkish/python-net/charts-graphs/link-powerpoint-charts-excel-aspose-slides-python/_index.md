@@ -143,16 +143,20 @@ Bu öğreticiyi takip ederek, Python için Aspose.Slides kullanarak PowerPoint s
 
 ## SSS Bölümü
 
-1. **Harici çalışma kitabı yolunu nasıl güncellerim?**
-   - Dosya yolu dizesini değiştirin `set_external_workbook()` yeni Excel dosya konumunuzu belirtmek için.
-2. **Excel dosyası kaybolursa ne olur?**
-   - Belirtilen dosyanın mevcut olduğundan emin olun; aksi takdirde, Aspose.Slides verilere erişmeye çalışırken hata verebilir.
-3. **Birden fazla grafiği farklı çalışma kitaplarına bağlayabilir miyim?**
-   - Evet, her grafik kendi çalışma kitabına bağlanabilir. `set_external_workbook()` yöntem.
-4. **Otomatik veri güncelleme mevcut mu?**
-   - Şu anda özellik otomatik güncellemeleri devre dışı bırakmayı destekliyor; yeni özellikler için Aspose.Slides belgelerinde güncellemeleri kontrol edin.
-5. **Excel dosyalarındaki bağlantı sorunlarını nasıl giderebilirim?**
-   - Dosya yollarını ve izinlerini doğrulayın; Python ortamınızın çalışma kitabının saklandığı dizine erişebildiğinden emin olun.
+**Harici çalışma kitabı yolunu nasıl güncellerim?**  
+Dosya yolu dizesini değiştirin `set_external_workbook()` yeni Excel dosya konumunuzu belirtmek için.
+
+**Excel dosyası kaybolursa ne olur?**  
+Belirtilen dosyanın mevcut olduğundan emin olun; aksi takdirde, Aspose.Slides verilere erişmeye çalışırken hata verebilir.
+
+**Birden fazla grafiği farklı çalışma kitaplarına bağlayabilir miyim?**  
+Evet, her grafik kendi çalışma kitabına bağlanabilir. `set_external_workbook()` yöntem.
+
+**Otomatik veri güncelleme mevcut mu?**  
+Şu anda özellik otomatik güncellemeleri devre dışı bırakmayı destekliyor; yeni özellikler için Aspose.Slides belgelerinde güncellemeleri kontrol edin.
+
+**Excel dosyalarındaki bağlantı sorunlarını nasıl giderebilirim?**  
+Dosya yollarını ve izinlerini doğrulayın; Python ortamınızın çalışma kitabının saklandığı dizine erişebildiğinden emin olun.
 
 ## Kaynaklar
 

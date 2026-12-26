@@ -143,16 +143,21 @@ Artık Aspose.Slides for Java kullanarak sunumlarda SmartArt oluşturma, düzenl
 **Sonraki Adımlar:** Sunumlarınızı daha da zenginleştirmek için Aspose.Slides'ın ek özelliklerini keşfedin!
 
 ## SSS Bölümü
-1. **Yeni bir slayda SmartArt ekleyebilir miyim?**
-   - Evet, yeni bir slayt oluşturabilir ve ardından yukarıda gösterildiği gibi SmartArt ekleyebilirsiniz.
-2. **SmartArt için hangi farklı düzen türleri mevcuttur?**
-   - Aspose.Slides, BasicBlockList, BasicProcess gibi çeşitli düzenler sunar.
-3. **Sunum dosyamın doğru şekilde kaydedildiğinden nasıl emin olabilirim?**
-   - Her zaman kullan `presentation.save(outputPath, SaveFormat.Pptx);` geçerli bir yol ve formatla.
-4. **Slaydımda SmartArt görünmüyorsa ne yapmalıyım?**
-   - Boyutları ve konumları iki kez kontrol edin; slaydınızın sınırları içinde olduğundan emin olun.
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**
-   - Onları ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Yeni bir slayda SmartArt ekleyebilir miyim?**  
+Evet, yeni bir slayt oluşturabilir ve ardından yukarıda gösterildiği gibi SmartArt ekleyebilirsiniz.
+
+**SmartArt için hangi farklı düzen türleri mevcuttur?**  
+Aspose.Slides, BasicBlockList, BasicProcess gibi çeşitli düzenler sunar.
+
+**Sunum dosyamın doğru şekilde kaydedildiğinden nasıl emin olabilirim?**  
+Her zaman kullan `presentation.save(outputPath, SaveFormat.Pptx);` geçerli bir yol ve formatla.
+
+**Slaydımda SmartArt görünmüyorsa ne yapmalıyım?**  
+Boyutları ve konumları iki kez kontrol edin; slaydınızın sınırları içinde olduğundan emin olun.
+
+**Aspose.Slides özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**  
+Onları ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

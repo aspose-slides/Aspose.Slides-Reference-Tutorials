@@ -126,20 +126,20 @@ Pourquoi ne pas essayer de mettre en œuvre ces solutions dans votre prochain pr
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une puissante bibliothèque .NET pour travailler avec des présentations PowerPoint par programmation.
-   
-2. **Comment puis-je garantir que les polices sont disponibles sur différents systèmes ?**
-   - En récupérant et en gérant les répertoires de polices comme démontré.
-   
-3. **Puis-je utiliser des polices personnalisées non installées par défaut sur le système ?**
-   - Oui, vous pouvez spécifier des dossiers de polices externes à l'aide de `FontsLoader.GetFontFolders()`.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une puissante bibliothèque .NET pour travailler avec des présentations PowerPoint par programmation.
 
-4. **Que se passe-t-il si Aspose.Slides ne parvient pas à trouver une police spécifiée ?**
-   - Vérifiez que le chemin de la police est correctement ajouté et accessible.
-   
-5. **Comment gérer les performances lors de la manipulation de nombreuses polices ?**
-   - Préchargez les polices nécessaires, maintenez vos bibliothèques à jour et gérez efficacement la mémoire.
+**Comment puis-je garantir que les polices sont disponibles sur différents systèmes ?**  
+En récupérant et en gérant les répertoires de polices comme démontré.
+
+**Puis-je utiliser des polices personnalisées non installées par défaut sur le système ?**  
+Oui, vous pouvez spécifier des dossiers de polices externes à l'aide de `FontsLoader.GetFontFolders()`.
+
+**Que se passe-t-il si Aspose.Slides ne parvient pas à trouver une police spécifiée ?**  
+Vérifiez que le chemin de la police est correctement ajouté et accessible.
+
+**Comment gérer les performances lors de la manipulation de nombreuses polices ?**  
+Préchargez les polices nécessaires, maintenez vos bibliothèques à jour et gérez efficacement la mémoire.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

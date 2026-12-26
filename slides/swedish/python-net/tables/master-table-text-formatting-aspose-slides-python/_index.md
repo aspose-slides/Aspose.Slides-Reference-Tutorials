@@ -230,8 +230,8 @@ Nästa steg inkluderar att experimentera med olika tabelllayouter, formstilar oc
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides Python?**
-   - Använda `pip install aspose.slides` för att snabbt konfigurera din miljö.
+**Hur installerar jag Aspose.Slides Python?**  
+Använda `pip install aspose.slides` för att snabbt konfigurera din miljö.
 
-2. **Kan jag formatera text i former?**
-   - Ja, du kan lägga till och formatera text i olika former för att betona viktiga punkter.
+**Kan jag formatera text i former?**  
+Ja, du kan lägga till och formatera text i olika former för att betona viktiga punkter.

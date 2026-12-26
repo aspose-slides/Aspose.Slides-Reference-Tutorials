@@ -147,16 +147,20 @@ Sind Sie bereit, Ihre Präsentationsbearbeitung zu automatisieren? Implementiere
 
 ## FAQ-Bereich
 
-1. **Kann ich Text in Knoten auf mehreren Folien gleichzeitig ändern?**
-   - Ja, durchlaufen Sie die Formen jeder Folie, um bei Bedarf Änderungen vorzunehmen.
-2. **Wie gehe ich mit verschiedenen SmartArt-Layouts um?**
-   - Verwenden Sie die entsprechende `SmartArtLayoutType` beim Hinzufügen Ihrer SmartArt-Grafik.
-3. **Was ist, wenn meine Präsentation passwortgeschützt ist?**
-   - Stellen Sie sicher, dass Sie über das richtige Kennwort oder die richtigen Berechtigungen zum Ändern der Präsentation verfügen.
-4. **Ist es möglich, mit Aspose.Slides Text in anderen Elementen zu ändern?**
-   - Absolut! Mit Aspose.Slides können Sie Textfelder, Diagramme und mehr bearbeiten.
-5. **Was passiert, wenn ich vergesse, mein Präsentationsobjekt zu entsorgen?**
-   - Wenn die Entsorgung fehlschlägt, kann es zu Speicherlecks kommen. Stellen Sie daher immer sicher, dass Ressourcen freigegeben werden.
+**Kann ich Text in Knoten auf mehreren Folien gleichzeitig ändern?**  
+Ja, durchlaufen Sie die Formen jeder Folie, um bei Bedarf Änderungen vorzunehmen.
+
+**Wie gehe ich mit verschiedenen SmartArt-Layouts um?**  
+Verwenden Sie die entsprechende `SmartArtLayoutType` beim Hinzufügen Ihrer SmartArt-Grafik.
+
+**Was ist, wenn meine Präsentation passwortgeschützt ist?**  
+Stellen Sie sicher, dass Sie über das richtige Kennwort oder die richtigen Berechtigungen zum Ändern der Präsentation verfügen.
+
+**Ist es möglich, mit Aspose.Slides Text in anderen Elementen zu ändern?**  
+Absolut! Mit Aspose.Slides können Sie Textfelder, Diagramme und mehr bearbeiten.
+
+**Was passiert, wenn ich vergesse, mein Präsentationsobjekt zu entsorgen?**  
+Wenn die Entsorgung fehlschlägt, kann es zu Speicherlecks kommen. Stellen Sie daher immer sicher, dass Ressourcen freigegeben werden.
 
 ## Ressourcen
 

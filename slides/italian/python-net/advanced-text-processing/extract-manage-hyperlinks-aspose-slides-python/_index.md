@@ -145,16 +145,20 @@ Vi invitiamo a sperimentare queste tecniche nei vostri progetti!
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria per manipolare programmaticamente i file PowerPoint.
-2. **Come posso gestire i link non funzionanti utilizzando Aspose.Slides?**
-   - Estrarre sia gli URL correnti che quelli originali per identificare eventuali discrepanze.
-3. **Posso estrarre i collegamenti ipertestuali da tutte le diapositive contemporaneamente?**
-   - Sì, ripeti l'operazione su ogni diapositiva e forma secondo necessità.
-4. **È possibile aggiornare i link a livello di programmazione?**
-   - Assolutamente sì, usa i metodi API di Aspose.Slides per aggiornare le proprietà dei collegamenti ipertestuali.
-5. **Cosa devo fare se il mio file di licenza risulta mancante?**
-   - Puoi comunque provare le funzionalità in modalità di prova, ma potrebbero essere applicate alcune limitazioni.
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria per manipolare programmaticamente i file PowerPoint.
+
+**Come posso gestire i link non funzionanti utilizzando Aspose.Slides?**  
+Estrarre sia gli URL correnti che quelli originali per identificare eventuali discrepanze.
+
+**Posso estrarre i collegamenti ipertestuali da tutte le diapositive contemporaneamente?**  
+Sì, ripeti l'operazione su ogni diapositiva e forma secondo necessità.
+
+**È possibile aggiornare i link a livello di programmazione?**  
+Assolutamente sì, usa i metodi API di Aspose.Slides per aggiornare le proprietà dei collegamenti ipertestuali.
+
+**Cosa devo fare se il mio file di licenza risulta mancante?**  
+Puoi comunque provare le funzionalità in modalità di prova, ma potrebbero essere applicate alcune limitazioni.
 
 ## Risorse
 - **Documentazione:** [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

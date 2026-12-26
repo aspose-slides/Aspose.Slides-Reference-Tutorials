@@ -124,16 +124,21 @@ Anda telah mempelajari cara menyiapkan direktori dan membuat presentasi mengguna
 Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?** 
-   Ya, tetapi Anda akan menghadapi keterbatasan evaluasi.
-2. **Bagaimana cara memperbarui Aspose.Slides setelah diinstal?**
-   Gunakan manajer paket untuk menemukan dan menginstal pembaruan.
-3. **Format apa yang dapat digunakan Aspose.Slides untuk menyimpan presentasi?**
-   Berbagai format termasuk .pptx, .pdf, dan banyak lagi.
-4. **Apakah pembuatan direktori aman dengan metode ini?**
-   Ya, ia memeriksa keberadaan sebelum menciptakan, untuk menghindari kesalahan.
-5. **Bisakah saya mengotomatiskan pembaruan presentasi menggunakan Aspose.Slides?**
-   Tentu saja! Otomatiskan modifikasi slide dan simpan sesuai kebutuhan.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi Anda akan menghadapi keterbatasan evaluasi.
+
+**Bagaimana cara memperbarui Aspose.Slides setelah diinstal?**  
+Gunakan manajer paket untuk menemukan dan menginstal pembaruan.
+
+**Format apa yang dapat digunakan Aspose.Slides untuk menyimpan presentasi?**  
+Berbagai format termasuk .pptx, .pdf, dan banyak lagi.
+
+**Apakah pembuatan direktori aman dengan metode ini?**  
+Ya, ia memeriksa keberadaan sebelum menciptakan, untuk menghindari kesalahan.
+
+**Bisakah saya mengotomatiskan pembaruan presentasi menggunakan Aspose.Slides?**  
+Tentu saja! Otomatiskan modifikasi slide dan simpan sesuai kebutuhan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

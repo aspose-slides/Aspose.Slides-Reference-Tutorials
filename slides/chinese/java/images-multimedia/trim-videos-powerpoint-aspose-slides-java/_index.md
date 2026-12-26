@@ -164,20 +164,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 用于在 Java 应用程序中管理 PowerPoint 演示文稿的强大库。
+**什么是 Aspose.Slides for Java？**  
+用于在 Java 应用程序中管理 PowerPoint 演示文稿的强大库。
 
-2. **如何使用 Aspose.Slides 将视频集成到我的演示文稿中？**
-   - 按照概述的步骤无缝添加和修剪视频内容。
+**如何使用 Aspose.Slides 将视频集成到我的演示文稿中？**  
+按照概述的步骤无缝添加和修剪视频内容。
 
-3. **我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-   - 是的，它支持多种平台，包括.NET、C++、Python 等。
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，它支持多种平台，包括.NET、C++、Python 等。
 
-4. **添加视频时有哪些常见问题？**
-   - 不正确的文件路径或不支持的格式可能会导致错误；请务必先检查这些。
+**添加视频时有哪些常见问题？**  
+不正确的文件路径或不支持的格式可能会导致错误；请务必先检查这些。
 
-5. **如何使用 Aspose.Slides 优化演示性能？**
-   - 使用压缩视频文件并通过适当处理对象来有效地管理内存。
+**如何使用 Aspose.Slides 优化演示性能？**  
+使用压缩视频文件并通过适当处理对象来有效地管理内存。
 
 ## 资源
 - [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)

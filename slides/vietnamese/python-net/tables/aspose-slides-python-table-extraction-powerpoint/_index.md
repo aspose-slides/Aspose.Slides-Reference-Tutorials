@@ -128,20 +128,21 @@ Bây giờ, bạn đã hiểu rõ cách sử dụng Aspose.Slides Python để t
 Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và mở ra những khả năng mới với tính năng tự động hóa của PowerPoint!
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các bài thuyết trình lớn là gì?**
-   - Chỉ tải các slide cần thiết và sử dụng các phương pháp xử lý dữ liệu hiệu quả.
 
-2. **Tôi có thể lấy giá trị từ nhiều bảng trong một bài thuyết trình không?**
-   - Có, lặp qua từng trang chiếu và hình dạng của trang chiếu để truy cập nhiều bảng.
+**Cách tốt nhất để xử lý các bài thuyết trình lớn là gì?**  
+Chỉ tải các slide cần thiết và sử dụng các phương pháp xử lý dữ liệu hiệu quả.
 
-3. **Làm sao để đảm bảo hình dạng bảng của tôi được xác định chính xác?**
-   - Sử dụng `shape.type` thuộc tính để xác minh xem đó có phải là bảng hay không trước khi truy cập định dạng.
+**Tôi có thể lấy giá trị từ nhiều bảng trong một bài thuyết trình không?**  
+Có, lặp qua từng trang chiếu và hình dạng của trang chiếu để truy cập nhiều bảng.
 
-4. **Tôi phải làm gì nếu gặp lỗi khi lấy giá trị định dạng?**
-   - Kiểm tra đường dẫn trình bày và xác minh sự hiện diện của bảng trong trang chiếu của bạn.
+**Làm sao để đảm bảo hình dạng bảng của tôi được xác định chính xác?**  
+Sử dụng `shape.type` thuộc tính để xác minh xem đó có phải là bảng hay không trước khi truy cập định dạng.
 
-5. **Có giới hạn số lượng bảng tôi có thể xử lý cùng một lúc không?**
-   - Giới hạn thường được xác định bởi các tài nguyên hệ thống có sẵn, do đó hãy tối ưu hóa cho phù hợp.
+**Tôi phải làm gì nếu gặp lỗi khi lấy giá trị định dạng?**  
+Kiểm tra đường dẫn trình bày và xác minh sự hiện diện của bảng trong trang chiếu của bạn.
+
+**Có giới hạn số lượng bảng tôi có thể xử lý cùng một lúc không?**  
+Giới hạn thường được xác định bởi các tài nguyên hệ thống có sẵn, do đó hãy tối ưu hóa cho phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

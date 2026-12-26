@@ -148,16 +148,21 @@ Lorsque vous utilisez Aspose.Slides pour Java, tenez compte des éléments suiva
 Dans ce tutoriel, nous avons exploré comment ajouter et récupérer des hyperliens macro avec Aspose.Slides pour Java. En suivant ces étapes, vous pouvez créer des présentations interactives et dynamiques qui améliorent l'engagement des utilisateurs. Pour approfondir vos connaissances, n'hésitez pas à explorer les fonctionnalités supplémentaires d'Aspose.Slides ou à l'intégrer à d'autres systèmes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un hyperlien macro ?**
-   - Un lien hypertexte macro déclenche un code spécifique lorsqu'il est cliqué dans une présentation.
-2. **Comment puis-je modifier la taille et la position des formes dans mes diapositives ?**
-   - Utilisez le `addAutoShape` paramètres de la méthode pour ajuster les dimensions et le positionnement.
-3. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, mais assurez-vous de suivre les meilleures pratiques en matière de gestion de la mémoire.
-4. **Que faire si je rencontre une erreur lors de la définition d’un lien hypertexte ?**
-   - Vérifiez que votre forme est correctement ajoutée et que le nom de la macro existe.
-5. **Comment puis-je en savoir plus sur les fonctionnalités avancées d'Aspose.Slides ?**
-   - Explorer [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des références API.
+
+**Qu'est-ce qu'un hyperlien macro ?**  
+Un lien hypertexte macro déclenche un code spécifique lorsqu'il est cliqué dans une présentation.
+
+**Comment puis-je modifier la taille et la position des formes dans mes diapositives ?**  
+Utilisez le `addAutoShape` paramètres de la méthode pour ajuster les dimensions et le positionnement.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, mais assurez-vous de suivre les meilleures pratiques en matière de gestion de la mémoire.
+
+**Que faire si je rencontre une erreur lors de la définition d’un lien hypertexte ?**  
+Vérifiez que votre forme est correctement ajoutée et que le nom de la macro existe.
+
+**Comment puis-je en savoir plus sur les fonctionnalités avancées d'Aspose.Slides ?**  
+Explorer [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des références API.
 
 ## Ressources
 - **Documentation**:Guide complet d'utilisation d'Aspose.Slides pour Java : [Documentation officielle](https://reference.aspose.com/slides/java/)

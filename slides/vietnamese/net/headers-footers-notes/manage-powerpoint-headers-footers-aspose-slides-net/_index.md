@@ -162,16 +162,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Đây là thư viện .NET dùng để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí để kiểm tra các tính năng trước khi mua giấy phép.
-3. **Có thể cập nhật chân trang trên từng slide riêng lẻ không?**
-   - Có, bằng cách truy cập từng slide riêng lẻ thông qua `Slide` đối tượng và thiết lập văn bản chân trang bằng cách sử dụng `HeaderFooterManager`.
-4. **Làm thế nào để áp dụng các tiêu đề khác nhau cho các phần khác nhau trong bài thuyết trình của tôi?**
-   - Tạo các slide chính riêng biệt cho từng phần và tùy chỉnh cài đặt tiêu đề của chúng.
-5. **Aspose.Slides có thể xử lý các thành phần khác của PowerPoint như hoạt ảnh không?**
-   - Có, Aspose.Slides cung cấp hỗ trợ toàn diện cho việc quản lý bài thuyết trình, bao gồm hoạt ảnh và nội dung đa phương tiện.
+**Aspose.Slides là gì?**  
+Đây là thư viện .NET dùng để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí để kiểm tra các tính năng trước khi mua giấy phép.
+
+**Có thể cập nhật chân trang trên từng slide riêng lẻ không?**  
+Có, bằng cách truy cập từng slide riêng lẻ thông qua `Slide` đối tượng và thiết lập văn bản chân trang bằng cách sử dụng `HeaderFooterManager`.
+
+**Làm thế nào để áp dụng các tiêu đề khác nhau cho các phần khác nhau trong bài thuyết trình của tôi?**  
+Tạo các slide chính riêng biệt cho từng phần và tùy chỉnh cài đặt tiêu đề của chúng.
+
+**Aspose.Slides có thể xử lý các thành phần khác của PowerPoint như hoạt ảnh không?**  
+Có, Aspose.Slides cung cấp hỗ trợ toàn diện cho việc quản lý bài thuyết trình, bao gồm hoạt ảnh và nội dung đa phương tiện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

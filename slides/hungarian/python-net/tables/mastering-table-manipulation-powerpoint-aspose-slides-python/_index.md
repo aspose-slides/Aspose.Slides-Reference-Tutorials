@@ -111,16 +111,21 @@ Ez az útmutató bemutatta, hogyan használhatod az Aspose.Slides Pythonhoz kés
 Készen állsz a PowerPoint-frissítések automatizálására? Hajtsd végre ezeket a lépéseket még ma, és nézd, ahogy a termelékenységed az egekbe szökik!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy könyvtár PowerPoint fájlok programozott kezeléséhez.
-2. **Lehet diagramokat manipulálni az Aspose.Slides segítségével?**
-   - Igen, a diagramok is kezelhetők ezzel a könyvtárral.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány dia dolgozható fel?**
-   - A korlátot általában a rendszermemória és a feldolgozási teljesítmény határozza meg.
-4. **Hogyan kezelhetek több táblázatot egy dián belül?**
-   - Használjon beágyazott ciklusokat a dián belüli táblázatok végigkeresésére.
-5. **Mi van, ha a prezentációm fájlformátuma nem PPTX?**
-   - Az Aspose.Slides számos formátumot támogat, de a nem PPTX fájlokhoz konvertáló eszközökre lehet szükség.
+
+**Mi az Aspose.Slides?**  
+Egy könyvtár PowerPoint fájlok programozott kezeléséhez.
+
+**Lehet diagramokat manipulálni az Aspose.Slides segítségével?**  
+Igen, a diagramok is kezelhetők ezzel a könyvtárral.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány dia dolgozható fel?**  
+A korlátot általában a rendszermemória és a feldolgozási teljesítmény határozza meg.
+
+**Hogyan kezelhetek több táblázatot egy dián belül?**  
+Használjon beágyazott ciklusokat a dián belüli táblázatok végigkeresésére.
+
+**Mi van, ha a prezentációm fájlformátuma nem PPTX?**  
+Az Aspose.Slides számos formátumot támogat, de a nem PPTX fájlokhoz konvertáló eszközökre lehet szükség.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python API referencia](https://reference.aspose.com/slides/python-net/)

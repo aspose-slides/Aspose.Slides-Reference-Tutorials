@@ -171,11 +171,14 @@ Untuk mengeksplorasi fitur Aspose.Slides lebih lanjut, pertimbangkan untuk mempe
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang memungkinkan Anda mengelola presentasi PowerPoint secara terprogram dalam aplikasi Java.
-2. **Bagaimana cara mengatur lisensi sementara untuk pengujian?**
-   - Mengunjungi [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
-3. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk .NET, C++, PHP, Python, Android, Node.js, dan banyak lagi.
-4. **Bagaimana jika font saya tidak ditampilkan dengan benar setelah konversi?**
-   - Pastikan berkas font dapat diakses dan memiliki referensi yang benar.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang memungkinkan Anda mengelola presentasi PowerPoint secara terprogram dalam aplikasi Java.
+
+**Bagaimana cara mengatur lisensi sementara untuk pengujian?**  
+Mengunjungi [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
+
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk .NET, C++, PHP, Python, Android, Node.js, dan banyak lagi.
+
+**Bagaimana jika font saya tidak ditampilkan dengan benar setelah konversi?**  
+Pastikan berkas font dapat diakses dan memiliki referensi yang benar.

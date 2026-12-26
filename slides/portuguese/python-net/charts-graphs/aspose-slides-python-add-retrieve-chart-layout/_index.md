@@ -129,20 +129,20 @@ Pronto para implementar esta solução em seus projetos? Explore os recursos aba
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os diferentes tipos de gráficos disponíveis com o Aspose.Slides Python?**
-   - Você pode usar vários tipos de gráficos, como gráficos de barras, de pizza, de linhas e de área.
+**Quais são os diferentes tipos de gráficos disponíveis com o Aspose.Slides Python?**  
+Você pode usar vários tipos de gráficos, como gráficos de barras, de pizza, de linhas e de área.
 
-2. **Posso personalizar a aparência dos meus gráficos no Aspose.Slides?**
-   - Sim, amplas opções de personalização permitem que você modifique cores, fontes e rótulos de dados.
+**Posso personalizar a aparência dos meus gráficos no Aspose.Slides?**  
+Sim, amplas opções de personalização permitem que você modifique cores, fontes e rótulos de dados.
 
-3. **Existe um limite para o número de slides ou gráficos que posso adicionar usando o Aspose.Slides Python?**
-   - Não há limites específicos impostos; no entanto, o desempenho pode variar com base nos recursos do sistema.
+**Existe um limite para o número de slides ou gráficos que posso adicionar usando o Aspose.Slides Python?**  
+Não há limites específicos impostos; no entanto, o desempenho pode variar com base nos recursos do sistema.
 
-4. **Como soluciono problemas com a renderização de gráficos no Aspose.Slides?**
-   - Verifique se há atualizações de API e certifique-se de que seus dados de entrada estejam formatados corretamente.
+**Como soluciono problemas com a renderização de gráficos no Aspose.Slides?**  
+Verifique se há atualizações de API e certifique-se de que seus dados de entrada estejam formatados corretamente.
 
-5. **E se minha apresentação precisar incluir elementos interativos além dos gráficos?**
-   - O Aspose.Slides suporta diversas integrações multimídia, incluindo hiperlinks e animações.
+**E se minha apresentação precisar incluir elementos interativos além dos gráficos?**  
+O Aspose.Slides suporta diversas integrações multimídia, incluindo hiperlinks e animações.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

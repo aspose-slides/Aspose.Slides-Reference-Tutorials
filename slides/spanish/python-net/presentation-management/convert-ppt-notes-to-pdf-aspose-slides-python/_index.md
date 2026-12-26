@@ -114,16 +114,21 @@ En este tutorial, exploramos cómo convertir notas de PowerPoint a PDF con Aspos
 Los próximos pasos incluyen experimentar con otras funciones de Aspose.Slides o integrarlo en tus flujos de trabajo actuales. ¡Pruébalo en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Slides?**
-   - Descargue la biblioteca a través de pip y configure su entorno como se describe.
-2. **¿Puedo convertir varias presentaciones a la vez?**
-   - Sí, itere a través de los archivos y aplique la lógica de conversión a cada uno.
-3. **¿Qué pasa si mis notas no aparecen en el PDF?**
-   - Asegúrese de que su presentación realmente contenga notas; de lo contrario, no se convertirán.
-4. **¿Existen limitaciones con las licencias gratuitas?**
-   - Las pruebas gratuitas pueden tener límites de uso o marcas de agua; considere una licencia temporal para obtener funcionalidad completa durante las pruebas.
-5. **¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Slides?**
-   - Administre los recursos del sistema con cuidado y siga los consejos proporcionados en la sección Consideraciones de rendimiento.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides?**  
+Descargue la biblioteca a través de pip y configure su entorno como se describe.
+
+**¿Puedo convertir varias presentaciones a la vez?**  
+Sí, itere a través de los archivos y aplique la lógica de conversión a cada uno.
+
+**¿Qué pasa si mis notas no aparecen en el PDF?**  
+Asegúrese de que su presentación realmente contenga notas; de lo contrario, no se convertirán.
+
+**¿Existen limitaciones con las licencias gratuitas?**  
+Las pruebas gratuitas pueden tener límites de uso o marcas de agua; considere una licencia temporal para obtener funcionalidad completa durante las pruebas.
+
+**¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Slides?**  
+Administre los recursos del sistema con cuidado y siga los consejos proporcionados en la sección Consideraciones de rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

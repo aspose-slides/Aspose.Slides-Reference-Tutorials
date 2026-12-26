@@ -150,20 +150,20 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 
 ## 常見問題部分（H2）
 
-1. **我可以同時格式化多行單元格中的文字嗎？**
-   - 是的，在循環中迭代您想要修改的行。
+**我可以同時格式化多行單元格中的文字嗎？**  
+是的，在循環中迭代您想要修改的行。
 
-2. **如果我的表格不在第一張投影片上怎麼辦？**
-   - 透過索引存取它： `presentation。slides[index].shapes[0]`.
+**如果我的表格不在第一張投影片上怎麼辦？**  
+透過索引存取它： `presentation。slides[index].shapes[0]`.
 
-3. **如何在 Aspose.Slides Python 中更改文字顏色？**
-   - 使用 `PortionFormat().fill_format.fill_type` 並設定所需的顏色。
+**如何在 Aspose.Slides Python 中更改文字顏色？**  
+使用 `PortionFormat().fill_format.fill_type` 並設定所需的顏色。
 
-4. **是否可以使用 Aspose.Slides 套用粗體格式？**
-   - 是的，使用 `portion_format。font_bold = slides.NullableBool.True`.
+**是否可以使用 Aspose.Slides 套用粗體格式？**  
+是的，使用 `portion_format。font_bold = slides.NullableBool.True`.
 
-5. **使用 Aspose.Slides Python 進行文字格式化有哪些限制？**
-   - 雖然用途廣泛，但一些非常小眾的字體效果可能需要在 PowerPoint 中手動調整。
+**使用 Aspose.Slides Python 進行文字格式化有哪些限制？**  
+雖然用途廣泛，但一些非常小眾的字體效果可能需要在 PowerPoint 中手動調整。
 
 ## 資源
 

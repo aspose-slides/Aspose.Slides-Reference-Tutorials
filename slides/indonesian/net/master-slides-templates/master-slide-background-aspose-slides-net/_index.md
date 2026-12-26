@@ -110,17 +110,21 @@ Untuk mengoptimalkan penggunaan Aspose.Slides Anda:
 Anda kini telah menguasai pengaturan latar belakang slide utama menggunakan Aspose.Slides untuk .NET. Keterampilan ini meningkatkan kemampuan Anda untuk membuat presentasi yang konsisten dan profesional. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur-fitur Aspose.Slides lainnya atau mengintegrasikannya dengan sistem lain dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa kegunaan utama pengaturan latar belakang slide utama?**
-   - Ini memastikan konsistensi visual di semua slide dalam presentasi.
-   
-2. **Bisakah saya mengubah warna latar belakang menjadi selain Hijau Hutan?**
-   - Ya, Anda dapat mengaturnya ke apa pun `System.Drawing.Color` nilai.
-3. **Apakah saya memerlukan Aspose.Slides for .NET untuk fitur ini?**
-   - Meskipun khusus untuk Aspose.Slides, fungsionalitas serupa mungkin ada di pustaka lain dengan sintaksis berbeda.
-4. **Bagaimana cara menangani beberapa slide master?**
-   - Ulangi lagi `Masters` koleksi dan terapkan perubahan sesuai kebutuhan.
-5. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan jalur berkas sudah benar dan direktori ada sebelum menyimpan.
+
+**Apa kegunaan utama pengaturan latar belakang slide utama?**  
+Ini memastikan konsistensi visual di semua slide dalam presentasi.
+
+**Bisakah saya mengubah warna latar belakang menjadi selain Hijau Hutan?**  
+Ya, Anda dapat mengaturnya ke apa pun `System.Drawing.Color` nilai.
+
+**Apakah saya memerlukan Aspose.Slides for .NET untuk fitur ini?**  
+Meskipun khusus untuk Aspose.Slides, fungsionalitas serupa mungkin ada di pustaka lain dengan sintaksis berbeda.
+
+**Bagaimana cara menangani beberapa slide master?**  
+Ulangi lagi `Masters` koleksi dan terapkan perubahan sesuai kebutuhan.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan jalur berkas sudah benar dan direktori ada sebelum menyimpan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -137,16 +137,20 @@ Redo att ta det vidare? Försök att implementera den här lösningen i ditt nä
 
 ## FAQ-sektion
 
-1. **Kan jag lägga till flera videor till en enda bild?**
-   - Ja, du kan infoga flera videorutor i samma bild genom att upprepa `add_video_frame` metod.
-2. **Vilka är filformatsbegränsningarna för videor?**
-   - Aspose.Slides stöder vanliga format som MP4 och AVI. Kontrollera specifik dokumentation för eventuella uppdateringar om vilka typer som stöds.
-3. **Hur felsöker jag uppspelningsproblem i PowerPoint?**
-   - Se till att din videokodek är kompatibel med PowerPoint, eller konvertera den till ett format som stöds allmänt.
-4. **Finns det en gräns för hur stor video som kan bäddas in?**
-   - Även om Aspose.Slides hanterar stora filer bra, bör filstorleken beaktas av prestanda- och portabilitetsskäl.
-5. **Kan jag använda den här funktionen i andra Python-program?**
-   - Absolut! Den här funktionen är mångsidig och kan integreras i alla Python-baserade projekt som kräver PowerPoint-manipulation.
+**Kan jag lägga till flera videor till en enda bild?**  
+Ja, du kan infoga flera videorutor i samma bild genom att upprepa `add_video_frame` metod.
+
+**Vilka är filformatsbegränsningarna för videor?**  
+Aspose.Slides stöder vanliga format som MP4 och AVI. Kontrollera specifik dokumentation för eventuella uppdateringar om vilka typer som stöds.
+
+**Hur felsöker jag uppspelningsproblem i PowerPoint?**  
+Se till att din videokodek är kompatibel med PowerPoint, eller konvertera den till ett format som stöds allmänt.
+
+**Finns det en gräns för hur stor video som kan bäddas in?**  
+Även om Aspose.Slides hanterar stora filer bra, bör filstorleken beaktas av prestanda- och portabilitetsskäl.
+
+**Kan jag använda den här funktionen i andra Python-program?**  
+Absolut! Den här funktionen är mångsidig och kan integreras i alla Python-baserade projekt som kräver PowerPoint-manipulation.
 
 ## Resurser
 

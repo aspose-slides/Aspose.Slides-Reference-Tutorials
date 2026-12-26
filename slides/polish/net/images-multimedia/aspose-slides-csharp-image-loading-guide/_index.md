@@ -137,16 +137,20 @@ Wypróbuj to rozwiązanie i zobacz, jak odmieni ono Twój proces tworzenia preze
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**
-   - Zgodność z .NET Framework 4.0 i nowszymi wersjami.
-2. **Jak radzić sobie z dużymi plikami graficznymi w prezentacji?**
-   - Aby zoptymalizować wydajność, rozważ zmianę rozmiaru obrazów przed ich załadowaniem.
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje.
-4. **Jakie formaty plików obsługuje Aspose.Slides w zakresie ładowania obrazów?**
-   - Obsługuje różne formaty, takie jak JPEG, PNG, BMP i inne.
-5. **Jak rozwiązywać problemy występujące podczas zapisywania prezentacji?**
-   - Sprawdź, czy wszystkie ścieżki są prawidłowe i czy uprawnienia do katalogów są ustawione poprawnie.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**  
+Zgodność z .NET Framework 4.0 i nowszymi wersjami.
+
+**Jak radzić sobie z dużymi plikami graficznymi w prezentacji?**  
+Aby zoptymalizować wydajność, rozważ zmianę rozmiaru obrazów przed ich załadowaniem.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje.
+
+**Jakie formaty plików obsługuje Aspose.Slides w zakresie ładowania obrazów?**  
+Obsługuje różne formaty, takie jak JPEG, PNG, BMP i inne.
+
+**Jak rozwiązywać problemy występujące podczas zapisywania prezentacji?**  
+Sprawdź, czy wszystkie ścieżki są prawidłowe i czy uprawnienia do katalogów są ustawione poprawnie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

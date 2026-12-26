@@ -140,16 +140,20 @@ Sonraki adımlar arasında etiket ekleme, grafik türlerini değiştirme veya et
 
 ## SSS Bölümü
 
-1. **.NET Core projesine Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanın `dotnet add package` Daha önce gösterildiği gibi komutu kullanarak sorunsuz bir şekilde entegre edebilirsiniz.
-2. **Birden fazla veri noktasının rengini aynı anda değiştirebilir miyim?**
-   - Evet, veri noktalarınız arasında bir döngü oluşturun ve değişiklikleri bu döngü içerisinde uygulayın.
-3. **Bir sunumda değiştirebileceğim grafik sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak çok büyük sunumlarda performans değişebilir.
-4. **Renk doğru görünmüyorsa değişiklikleri nasıl geri alabilirim?**
-   - Orijinal dosyanızı yeniden yükleyin ve gerekli değişiklikleri tekrar uygulayın.
-5. **Aspose.Slides başka hangi özellikleri sunuyor?**
-   - Slayt düzenleme, metin biçimlendirme ve medya yönetimi gibi geniş yelpazede işlevleri destekler.
+**.NET Core projesine Aspose.Slides'ı nasıl yüklerim?**  
+Kullanın `dotnet add package` Daha önce gösterildiği gibi komutu kullanarak sorunsuz bir şekilde entegre edebilirsiniz.
+
+**Birden fazla veri noktasının rengini aynı anda değiştirebilir miyim?**  
+Evet, veri noktalarınız arasında bir döngü oluşturun ve değişiklikleri bu döngü içerisinde uygulayın.
+
+**Bir sunumda değiştirebileceğim grafik sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak çok büyük sunumlarda performans değişebilir.
+
+**Renk doğru görünmüyorsa değişiklikleri nasıl geri alabilirim?**  
+Orijinal dosyanızı yeniden yükleyin ve gerekli değişiklikleri tekrar uygulayın.
+
+**Aspose.Slides başka hangi özellikleri sunuyor?**  
+Slayt düzenleme, metin biçimlendirme ve medya yönetimi gibi geniş yelpazede işlevleri destekler.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

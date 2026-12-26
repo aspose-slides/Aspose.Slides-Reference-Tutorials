@@ -153,16 +153,21 @@ A teljesítmény optimalizálása az Aspose.Slides használatakor:
 Az Aspose.Slides for .NET segítségével testreszabott diagramjelmagyarázatok jelentősen javíthatják prezentációd vizuális megjelenését és információs értékét. Az útmutató követésével megtanultad, hogyan állíthatsz be hatékonyan egyéni jelmagyarázat-beállításokat és integrálhatsz alakzatokat PowerPoint-prezentációkba. Fedezd fel tovább az Aspose.Slides képességeit, hogy tovább fokozhasd prezentációid minőségét.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
-   Használja a NuGetet vagy a Package Manager Console-t a beállítási szakaszban leírtak szerint.
-2. **Testreszabhatom a diagram más tulajdonságait az Aspose.Slides segítségével?**  
-   Igen, módosíthatja a különböző aspektusokat, például a színeket, betűtípusokat és adatpontokat.
-3. **Milyen gyakori problémák merülnek fel a jelmagyarázatok létrehozásakor?**  
-   Az átfedés elkerülése érdekében ügyeljen arra, hogy a jelmagyarázat méretei ne lépjék túl a diagram határait.
-4. **Van mód más alakzatok hozzáadására is a téglalapokon kívül?**  
-   Abszolút! Az Aspose.Slides számos alakzattípust támogat, például ellipsziseket, vonalakat és egyebeket.
-5. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
-   Használd az Aspose memóriakezelési funkcióit, és a diákat lehetőség szerint tartsd tömören.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a NuGetet vagy a Package Manager Console-t a beállítási szakaszban leírtak szerint.
+
+**Testreszabhatom a diagram más tulajdonságait az Aspose.Slides segítségével?**  
+Igen, módosíthatja a különböző aspektusokat, például a színeket, betűtípusokat és adatpontokat.
+
+**Milyen gyakori problémák merülnek fel a jelmagyarázatok létrehozásakor?**  
+Az átfedés elkerülése érdekében ügyeljen arra, hogy a jelmagyarázat méretei ne lépjék túl a diagram határait.
+
+**Van mód más alakzatok hozzáadására is a téglalapokon kívül?**  
+Abszolút! Az Aspose.Slides számos alakzattípust támogat, például ellipsziseket, vonalakat és egyebeket.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Használd az Aspose memóriakezelési funkcióit, és a diákat lehetőség szerint tartsd tömören.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

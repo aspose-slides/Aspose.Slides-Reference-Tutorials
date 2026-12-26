@@ -122,16 +122,20 @@ Hãy thử áp dụng giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc thiết lập chế độ chỉ đọc trong PowerPoint là gì?**
-   - Điều này cho thấy tài liệu không nên được chỉnh sửa, tạo ra lớp bảo vệ chống lại những thay đổi trái phép.
-2. **Làm thế nào tôi có thể mua giấy phép Aspose.Slides để sử dụng lâu dài?**
-   - Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
-3. **Tính năng này có hoạt động được với các bài thuyết trình lớn không?**
-   - Có, nhưng hãy cân nhắc việc tối ưu hóa hiệu suất như đã thảo luận trong hướng dẫn.
-4. **Có cách nào để thực thi trạng thái chỉ đọc một cách nghiêm ngặt không?**
-   - Bạn có thể thiết lập cài đặt bảo vệ nghiêm ngặt bằng các tính năng quản lý bảo vệ của Aspose.Slides.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   - Khám phá tài liệu tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
+**Mục đích của việc thiết lập chế độ chỉ đọc trong PowerPoint là gì?**  
+Điều này cho thấy tài liệu không nên được chỉnh sửa, tạo ra lớp bảo vệ chống lại những thay đổi trái phép.
+
+**Làm thế nào tôi có thể mua giấy phép Aspose.Slides để sử dụng lâu dài?**  
+Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
+
+**Tính năng này có hoạt động được với các bài thuyết trình lớn không?**  
+Có, nhưng hãy cân nhắc việc tối ưu hóa hiệu suất như đã thảo luận trong hướng dẫn.
+
+**Có cách nào để thực thi trạng thái chỉ đọc một cách nghiêm ngặt không?**  
+Bạn có thể thiết lập cài đặt bảo vệ nghiêm ngặt bằng các tính năng quản lý bảo vệ của Aspose.Slides.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Khám phá tài liệu tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

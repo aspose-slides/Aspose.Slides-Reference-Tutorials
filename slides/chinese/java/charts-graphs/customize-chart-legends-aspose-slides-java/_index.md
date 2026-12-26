@@ -207,20 +207,21 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 准备提升您的演示文稿了吗？实施上述步骤，立即看到差异！
 
 ## 常见问题解答
-1. **如何更改图例项文本的颜色？**  
-   对图例项的文本格式使用 `getFillFormat().setFillType(FillType.Solid)`，然后调用 `setSolidFillColor(Color.YOUR_COLOR)`。
 
-2. **我可以将这些更改应用于演示文稿中的所有图例吗？**  
-   可以——遍历每张幻灯片，定位每个图表，并在循环中更新其图例项。
+**如何更改图例项文本的颜色？**  
+对图例项的文本格式使用 `getFillFormat().setFillType(FillType.Solid)`，然后调用 `setSolidFillColor(Color.YOUR_COLOR)`。
 
-3. **是否可以根据文本长度动态调整字体大小？**  
-   您可以使用 `TextFrame.getTextFrameFormat().getFontHeight()` 计算所需大小，并通过 `setFontHeight(double)` 设置。
+**我可以将这些更改应用于演示文稿中的所有图例吗？**  
+可以——遍历每张幻灯片，定位每个图表，并在循环中更新其图例项。
 
-4. **如果遇到图例项索引问题怎么办？**  
-   请再次确认您使用的索引与系列顺序匹配；记住索引是从零开始的。
+**是否可以根据文本长度动态调整字体大小？**  
+您可以使用 `TextFrame.getTextFrameFormat().getFontHeight()` 计算所需大小，并通过 `setFontHeight(double)` 设置。
 
-5. **在哪里可以找到更多 Aspose.Slides 示例？**  
-   请浏览 [Aspose 文档](https://reference.aspose.com/slides/java/) 获取完整指南和 API 参考。
+**如果遇到图例项索引问题怎么办？**  
+请再次确认您使用的索引与系列顺序匹配；记住索引是从零开始的。
+
+**在哪里可以找到更多 Aspose.Slides 示例？**  
+请浏览 [Aspose 文档](https://reference.aspose.com/slides/java/) 获取完整指南和 API 参考。
 
 **附加问答**
 

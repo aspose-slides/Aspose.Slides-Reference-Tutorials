@@ -166,16 +166,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Videos nahtlos in Ihre PowerPoint-
 Nächste Schritte: Entdecken Sie weitere Funktionen von Aspose.Slides wie Folienübergänge oder Animationen, um Ihre Präsentationen noch weiter zu bereichern!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.Slides verschiedene Videoformate verwenden?**
-   Ja, Aspose.Slides unterstützt eine Vielzahl von Videoformaten, einschließlich MP4 und AVI.
-2. **Wie handhabe ich die Lizenzierung für große Teams?**
-   Erwerben Sie eine Volumenlizenz von Aspose, um mehrere Benutzer in Ihrer Organisation abzudecken.
-3. **Was soll ich tun, wenn meine Präsentationsdatei zu groß ist?**
-   Optimieren Sie Mediendateien, bevor Sie sie einbetten, und erwägen Sie, die Präsentation in kleinere Abschnitte zu unterteilen.
-4. **Kann ich diesen Vorgang für mehrere Folien automatisieren?**
-   Ja, Sie können Foliensammlungen durchlaufen, um Videoframes programmgesteuert anzuwenden.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/net/) und Community-Foren für zusätzliche Unterstützung.
+
+**Kann ich mit Aspose.Slides verschiedene Videoformate verwenden?**  
+Ja, Aspose.Slides unterstützt eine Vielzahl von Videoformaten, einschließlich MP4 und AVI.
+
+**Wie handhabe ich die Lizenzierung für große Teams?**  
+Erwerben Sie eine Volumenlizenz von Aspose, um mehrere Benutzer in Ihrer Organisation abzudecken.
+
+**Was soll ich tun, wenn meine Präsentationsdatei zu groß ist?**  
+Optimieren Sie Mediendateien, bevor Sie sie einbetten, und erwägen Sie, die Präsentation in kleinere Abschnitte zu unterteilen.
+
+**Kann ich diesen Vorgang für mehrere Folien automatisieren?**  
+Ja, Sie können Foliensammlungen durchlaufen, um Videoframes programmgesteuert anzuwenden.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/net/) und Community-Foren für zusätzliche Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

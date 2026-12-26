@@ -156,20 +156,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tùy chọn tùy ch
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác theo chương trình các tệp PowerPoint trong Python.
-   
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác theo chương trình các tệp PowerPoint trong Python.
 
-3. **Tôi phải xử lý các bài thuyết trình lớn như thế nào?**
-   - Tối ưu hóa việc sử dụng biểu đồ và áp dụng các biện pháp quản lý bộ nhớ như mô tả ở trên.
-   
-4. **Tôi có thể tạo loại biểu đồ nào bằng Aspose.Slides?**
-   - Bạn có thể tạo nhiều biểu đồ khác nhau như biểu đồ cột, biểu đồ đường, biểu đồ tròn, v.v. bằng cách sử dụng `ChartType` sự liệt kê.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời.
 
-5. **Aspose.Slides có thể tích hợp với các thư viện Python khác không?**
-   - Có, nó hoạt động tốt với các thư viện xử lý dữ liệu như Pandas để tạo biểu đồ động.
+**Tôi phải xử lý các bài thuyết trình lớn như thế nào?**  
+Tối ưu hóa việc sử dụng biểu đồ và áp dụng các biện pháp quản lý bộ nhớ như mô tả ở trên.
+
+**Tôi có thể tạo loại biểu đồ nào bằng Aspose.Slides?**  
+Bạn có thể tạo nhiều biểu đồ khác nhau như biểu đồ cột, biểu đồ đường, biểu đồ tròn, v.v. bằng cách sử dụng `ChartType` sự liệt kê.
+
+**Aspose.Slides có thể tích hợp với các thư viện Python khác không?**  
+Có, nó hoạt động tốt với các thư viện xử lý dữ liệu như Pandas để tạo biểu đồ động.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -143,16 +143,20 @@ Je hebt geleerd hoe je Aspose.Slides instelt, nep- en echte hyperlinks uit Power
 
 ## FAQ-sectie
 
-1. **Kan ik hyperlinks uit alle dia's tegelijk halen?**
-   - Ja, loop door elke dia en pas dezelfde extractielogica toe.
-2. **Is het mogelijk om geëxtraheerde links te wijzigen?**
-   - Absoluut! Je kunt hyperlinks indien nodig vervangen of bijwerken met behulp van Aspose.Slides-methoden.
-3. **Hoe ga ik om met kapotte links?**
-   - Gebruik validatiecontroles na extractie om kapotte URL's te identificeren en te corrigeren.
-4. **Kan deze methode worden gebruikt bij batchverwerking?**
-   - Ja, integreer de logica in scripts voor geautomatiseerde batchverwerking.
-5. **Wat zijn veelvoorkomende problemen bij het extraheren van hyperlinks?**
-   - Veelvoorkomende uitdagingen zijn onder meer onjuiste vormindices en ontoegankelijke bestanden. Zorg ervoor dat paden en indices gevalideerd zijn.
+**Kan ik hyperlinks uit alle dia's tegelijk halen?**  
+Ja, loop door elke dia en pas dezelfde extractielogica toe.
+
+**Is het mogelijk om geëxtraheerde links te wijzigen?**  
+Absoluut! Je kunt hyperlinks indien nodig vervangen of bijwerken met behulp van Aspose.Slides-methoden.
+
+**Hoe ga ik om met kapotte links?**  
+Gebruik validatiecontroles na extractie om kapotte URL's te identificeren en te corrigeren.
+
+**Kan deze methode worden gebruikt bij batchverwerking?**  
+Ja, integreer de logica in scripts voor geautomatiseerde batchverwerking.
+
+**Wat zijn veelvoorkomende problemen bij het extraheren van hyperlinks?**  
+Veelvoorkomende uitdagingen zijn onder meer onjuiste vormindices en ontoegankelijke bestanden. Zorg ervoor dat paden en indices gevalideerd zijn.
 
 ## Bronnen
 

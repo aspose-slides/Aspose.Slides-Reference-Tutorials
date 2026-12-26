@@ -140,16 +140,20 @@ Anda telah mempelajari cara mengonversi paragraf matematika ke LaTeX menggunakan
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, uji coba gratis tersedia tetapi ada batasannya.
-2. **Jenis matematika apa yang dapat dikonversi ke LaTeX?**
-   - Ekspresi apa pun yang dapat direpresentasikan menggunakan sintaksis LaTeX.
-3. **Bagaimana cara menangani presentasi besar dengan banyak persamaan?**
-   - Optimalkan kinerja dengan mengelola sumber daya dan membuang objek dengan benar.
-4. **Apakah ada dukungan untuk bahasa pemrograman lain?**
-   - Aspose.Slides terutama tersedia untuk .NET, tetapi pustaka serupa tersedia untuk Java dan platform lainnya.
-5. **Di mana saya dapat menemukan fitur yang lebih canggih?**
-   - Kunjungi dokumentasi resmi di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, uji coba gratis tersedia tetapi ada batasannya.
+
+**Jenis matematika apa yang dapat dikonversi ke LaTeX?**  
+Ekspresi apa pun yang dapat direpresentasikan menggunakan sintaksis LaTeX.
+
+**Bagaimana cara menangani presentasi besar dengan banyak persamaan?**  
+Optimalkan kinerja dengan mengelola sumber daya dan membuang objek dengan benar.
+
+**Apakah ada dukungan untuk bahasa pemrograman lain?**  
+Aspose.Slides terutama tersedia untuk .NET, tetapi pustaka serupa tersedia untuk Java dan platform lainnya.
+
+**Di mana saya dapat menemukan fitur yang lebih canggih?**  
+Kunjungi dokumentasi resmi di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

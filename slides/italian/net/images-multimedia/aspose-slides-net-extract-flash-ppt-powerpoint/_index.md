@@ -141,16 +141,20 @@ Prova a implementare queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una libreria che consente la manipolazione programmatica delle presentazioni di PowerPoint, comprese le attività di estrazione e modifica.
-2. **Come posso estrarre altri tipi di contenuti multimediali utilizzando Aspose.Slides?**
-   - Si applicano metodi simili; utilizzare i nomi di controllo e le proprietà pertinenti.
-3. **Posso automatizzare questo processo per più diapositive o file?**
-   - Sì, iterando su tutte le diapositive e le presentazioni a livello di programmazione.
-4. **Cosa devo fare se un oggetto Flash non viene trovato nella mia diapositiva?**
-   - Controllare attentamente il nome dell'oggetto Flash e assicurarsi che sia presente nella diapositiva desiderata.
-5. **Aspose.Slides è gratuito per scopi commerciali?**
-   - È disponibile una versione di prova, ma per l'uso commerciale è richiesta una licenza.
+**Che cos'è Aspose.Slides?**  
+Una libreria che consente la manipolazione programmatica delle presentazioni di PowerPoint, comprese le attività di estrazione e modifica.
+
+**Come posso estrarre altri tipi di contenuti multimediali utilizzando Aspose.Slides?**  
+Si applicano metodi simili; utilizzare i nomi di controllo e le proprietà pertinenti.
+
+**Posso automatizzare questo processo per più diapositive o file?**  
+Sì, iterando su tutte le diapositive e le presentazioni a livello di programmazione.
+
+**Cosa devo fare se un oggetto Flash non viene trovato nella mia diapositiva?**  
+Controllare attentamente il nome dell'oggetto Flash e assicurarsi che sia presente nella diapositiva desiderata.
+
+**Aspose.Slides è gratuito per scopi commerciali?**  
+È disponibile una versione di prova, ma per l'uso commerciale è richiesta una licenza.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

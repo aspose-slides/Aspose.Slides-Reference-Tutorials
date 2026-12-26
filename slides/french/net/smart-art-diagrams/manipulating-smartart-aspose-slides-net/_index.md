@@ -138,20 +138,21 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte des éléments suivants
 Tout au long de ce tutoriel, vous avez appris à manipuler SmartArt dans des présentations .NET avec Aspose.Slides. Du chargement de fichiers à l'enregistrement de vos modifications, ces compétences vous permettront de créer des présentations plus efficaces et visuellement plus attrayantes. Poursuivez votre exploration des autres fonctionnalités de la bibliothèque en visitant leur site. [documentation](https://reference.aspose.com/slides/net/).
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Slides ?** 
-   Nécessite .NET Framework 4.6.1 ou version ultérieure.
 
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   Oui, mais avec des limitations de fonctionnalités et de taille.
+**Quelle est la configuration système requise pour utiliser Aspose.Slides ?**  
+Nécessite .NET Framework 4.6.1 ou version ultérieure.
 
-3. **Comment faire pivoter les formes SmartArt ?**
-   Utilisez le `Rotation` propriété d'une forme dans l'objet SmartArt.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec des limitations de fonctionnalités et de taille.
 
-4. **Est-il possible de déplacer plusieurs formes simultanément dans Aspose.Slides ?**
-   Pas directement ; vous devrez parcourir chaque forme individuellement.
+**Comment faire pivoter les formes SmartArt ?**  
+Utilisez le `Rotation` propriété d'une forme dans l'objet SmartArt.
 
-5. **Puis-je intégrer Aspose.Slides avec d’autres bibliothèques pour des fonctionnalités étendues ?**
-   Oui, l’intégration est possible avec de nombreuses bibliothèques compatibles .NET.
+**Est-il possible de déplacer plusieurs formes simultanément dans Aspose.Slides ?**  
+Pas directement ; vous devrez parcourir chaque forme individuellement.
+
+**Puis-je intégrer Aspose.Slides avec d’autres bibliothèques pour des fonctionnalités étendues ?**  
+Oui, l’intégration est possible avec de nombreuses bibliothèques compatibles .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

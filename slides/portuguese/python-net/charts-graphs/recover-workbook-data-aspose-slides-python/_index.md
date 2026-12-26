@@ -110,16 +110,20 @@ Agora você aprendeu a recuperar dados de uma pasta de trabalho a partir de um c
 
 ## Seção de perguntas frequentes
 
-1. **que é recuperação de cache de gráfico?** 
-   É o processo de recuperação de dados incorporados em um gráfico do PowerPoint quando a pasta de trabalho externa original está inacessível.
-2. **Como instalo o Aspose.Slides para Python?**
-   Usar `pip install aspose.slides` para instalá-lo via pip.
-3. **Posso recuperar todos os tipos de pastas de trabalho usando este método?**
-   Este método funciona principalmente com gráficos que armazenam dados localmente por meio do mecanismo de cache no PowerPoint.
-4. **Quais são alguns problemas comuns durante a recuperação da pasta de trabalho?**
-   Problemas comuns incluem caminhos de arquivo incorretos ou caches de gráficos corrompidos, o que pode impedir a recuperação bem-sucedida de dados.
-5. **Onde posso encontrar mais informações sobre o Aspose.Slides para Python?**
-   O [documentação oficial](https://reference.aspose.com/slides/python-net/) é um ótimo lugar para começar a obter detalhes e exemplos abrangentes.
+**que é recuperação de cache de gráfico?**  
+É o processo de recuperação de dados incorporados em um gráfico do PowerPoint quando a pasta de trabalho externa original está inacessível.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para instalá-lo via pip.
+
+**Posso recuperar todos os tipos de pastas de trabalho usando este método?**  
+Este método funciona principalmente com gráficos que armazenam dados localmente por meio do mecanismo de cache no PowerPoint.
+
+**Quais são alguns problemas comuns durante a recuperação da pasta de trabalho?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou caches de gráficos corrompidos, o que pode impedir a recuperação bem-sucedida de dados.
+
+**Onde posso encontrar mais informações sobre o Aspose.Slides para Python?**  
+O [documentação oficial](https://reference.aspose.com/slides/python-net/) é um ótimo lugar para começar a obter detalhes e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

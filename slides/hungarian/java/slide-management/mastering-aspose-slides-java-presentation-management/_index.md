@@ -206,5 +206,5 @@ Fedezzen fel további fejlett funkciókat a következővel: [Aspose.Slides dokum
 
 ## GYIK szekció
 
-1. **K: Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**
-   - A: A kivételek kezelésére és az erőforrások megfelelő megsemmisítésének biztosítására try-catch-finally blokkokat használjon.
+**Hogyan kezeljem a kivételeket az Aspose.Slides használatakor?**  
+A kivételek kezelésére és az erőforrások megfelelő megsemmisítésének biztosítására try-catch-finally blokkokat használjon.

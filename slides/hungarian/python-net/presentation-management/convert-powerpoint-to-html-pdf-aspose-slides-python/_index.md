@@ -159,16 +159,20 @@ A következő lépések közé tartozik az Aspose.Slides által biztosított egy
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagyméretű prezentációkat a konvertálás során?**
-   - Szükség esetén érdemes lehet módosítani a minőségi beállításokat, és a diákat kisebb kötegekre bontani.
-2. **Testreszabhatom a HTML kimenetek megjelenését?**
-   - Igen, a HTML-t a kezdeti konvertálás után CSS-sel formázd tovább.
-3. **Mi van, ha lassú a PDF konvertálás?**
-   - Ellenőrizze a rendszer teljesítménymutatóit, és fontolja meg a prezentációs fájlméret optimalizálását a konvertálás előtt.
-4. **Van mód több prezentáció egyidejű kötegelt feldolgozására?**
-   - Végigmegy egy könyvtár fájljain, programozottan ugyanazt a konverziós logikát alkalmazva mindegyikre.
-5. **Hogyan oldhatom meg a licencproblémákat az Aspose.Slides használatával?**
-   - Győződjön meg arról, hogy a licencfájl helyesen van megadva és betöltve a fent látható módon.
+**Hogyan kezeljem a nagyméretű prezentációkat a konvertálás során?**  
+Szükség esetén érdemes lehet módosítani a minőségi beállításokat, és a diákat kisebb kötegekre bontani.
+
+**Testreszabhatom a HTML kimenetek megjelenését?**  
+Igen, a HTML-t a kezdeti konvertálás után CSS-sel formázd tovább.
+
+**Mi van, ha lassú a PDF konvertálás?**  
+Ellenőrizze a rendszer teljesítménymutatóit, és fontolja meg a prezentációs fájlméret optimalizálását a konvertálás előtt.
+
+**Van mód több prezentáció egyidejű kötegelt feldolgozására?**  
+Végigmegy egy könyvtár fájljain, programozottan ugyanazt a konverziós logikát alkalmazva mindegyikre.
+
+**Hogyan oldhatom meg a licencproblémákat az Aspose.Slides használatával?**  
+Győződjön meg arról, hogy a licencfájl helyesen van megadva és betöltve a fent látható módon.
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

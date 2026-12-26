@@ -173,20 +173,20 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için animasyon veya slayt
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ın tüm işlevleri için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) ücretsiz geçici lisans başvurusunda bulunmak.
+**Aspose.Slides'ın tüm işlevleri için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) ücretsiz geçici lisans başvurusunda bulunmak.
 
-2. **Aspose.Slides ile başka geometrik şekiller kullanabilir miyim?**
-   - Evet, herhangi bir özel şekil için yolları hesaplayabilir ve bunları benzer şekilde entegre edebilirsiniz.
+**Aspose.Slides ile başka geometrik şekiller kullanabilir miyim?**  
+Evet, herhangi bir özel şekil için yolları hesaplayabilir ve bunları benzer şekilde entegre edebilirsiniz.
 
-3. **Sunumum doğru şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Dosya izinlerini kontrol edin ve çıktı dizini yolunun doğru olduğundan emin olun.
+**Sunumum doğru şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Dosya izinlerini kontrol edin ve çıktı dizini yolunun doğru olduğundan emin olun.
 
-4. **Aspose.Slides tarafından desteklenen tek dil Python mudur?**
-   - Hayır, C#, Java ve diğerleri de dahil olmak üzere birçok dili destekler.
+**Aspose.Slides tarafından desteklenen tek dil Python mudur?**  
+Hayır, C#, Java ve diğerleri de dahil olmak üzere birçok dili destekler.
 
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim veya soru sorabilirim?**
-   - Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve [destek forumu](https://forum.aspose.com/c/slides/11) Topluluk yardımı için.
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim veya soru sorabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve [destek forumu](https://forum.aspose.com/c/slides/11) Topluluk yardımı için.
 
 ## Kaynaklar
 

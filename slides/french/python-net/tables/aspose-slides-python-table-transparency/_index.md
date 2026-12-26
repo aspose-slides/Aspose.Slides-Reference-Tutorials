@@ -126,16 +126,20 @@ Prêt à l'essayer ? Plongez dans le code et commencez à personnaliser vos pr�
 
 ## Section FAQ
 
-1. **Puis-je régler la transparence sur plusieurs tableaux à la fois ?**
-   - Oui, parcourez toutes les formes de tableau dans une diapositive et appliquez le paramètre de transparence individuellement.
-2. **Que faire si mon tableau n’est pas la deuxième forme de ma diapositive ?**
-   - Ajustez l'index pour qu'il corresponde à la position de votre table ou parcourez-le `pres.slides[0].shapes` pour le localiser de manière dynamique.
-3. **Comment la modification de la transparence affecte-t-elle l’impression ?**
-   - La transparence peut ne pas être visible à l'impression ; assurez-vous de la clarté du contenu imprimé en effectuant un test au préalable.
-4. **Puis-je rétablir ultérieurement l'opacité complète d'un tableau ?**
-   - Oui, remettez la valeur de transparence à 0 pour une opacité totale.
-5. **Quelles autres options de personnalisation sont disponibles avec Aspose.Slides ?**
-   - Explorez des fonctionnalités telles que le redimensionnement des formes, la mise en forme du texte et les transitions de diapositives pour enrichir davantage vos présentations.
+**Puis-je régler la transparence sur plusieurs tableaux à la fois ?**  
+Oui, parcourez toutes les formes de tableau dans une diapositive et appliquez le paramètre de transparence individuellement.
+
+**Que faire si mon tableau n’est pas la deuxième forme de ma diapositive ?**  
+Ajustez l'index pour qu'il corresponde à la position de votre table ou parcourez-le `pres.slides[0].shapes` pour le localiser de manière dynamique.
+
+**Comment la modification de la transparence affecte-t-elle l’impression ?**  
+La transparence peut ne pas être visible à l'impression ; assurez-vous de la clarté du contenu imprimé en effectuant un test au préalable.
+
+**Puis-je rétablir ultérieurement l'opacité complète d'un tableau ?**  
+Oui, remettez la valeur de transparence à 0 pour une opacité totale.
+
+**Quelles autres options de personnalisation sont disponibles avec Aspose.Slides ?**  
+Explorez des fonctionnalités telles que le redimensionnement des formes, la mise en forme du texte et les transitions de diapositives pour enrichir davantage vos présentations.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)

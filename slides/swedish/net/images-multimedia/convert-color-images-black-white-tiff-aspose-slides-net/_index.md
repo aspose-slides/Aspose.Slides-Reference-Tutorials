@@ -123,16 +123,20 @@ Redo att omsätta det du lärt dig i praktiken? Börja experimentera med olika p
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett bibliotek för att hantera PowerPoint-filer programmatiskt, med funktioner som konvertering mellan format.
-2. **Kan jag konvertera flera bilder samtidigt?**
-   - Ja, ange bildindex som en array när du sparar.
-3. **Hur påverkar CCITT4-komprimering bildkvaliteten?**
-   - Den är optimerad för svartvita bilder, vilket minskar filstorleken samtidigt som den bibehåller skärpan.
-4. **Vad är fördelen med att använda dithering vid konvertering?**
-   - Dithering förbättrar gråskalerepresentationen genom att simulera mellantoner.
-5. **Är Aspose.Slides .NET gratis att använda?**
-   - En testversion finns tillgänglig; kommersiella projekt kräver köp av licens.
+**Vad är Aspose.Slides för .NET?**  
+Ett bibliotek för att hantera PowerPoint-filer programmatiskt, med funktioner som konvertering mellan format.
+
+**Kan jag konvertera flera bilder samtidigt?**  
+Ja, ange bildindex som en array när du sparar.
+
+**Hur påverkar CCITT4-komprimering bildkvaliteten?**  
+Den är optimerad för svartvita bilder, vilket minskar filstorleken samtidigt som den bibehåller skärpan.
+
+**Vad är fördelen med att använda dithering vid konvertering?**  
+Dithering förbättrar gråskalerepresentationen genom att simulera mellantoner.
+
+**Är Aspose.Slides .NET gratis att använda?**  
+En testversion finns tillgänglig; kommersiella projekt kräver köp av licens.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

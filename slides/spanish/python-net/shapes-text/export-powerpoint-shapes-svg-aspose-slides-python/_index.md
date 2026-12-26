@@ -137,20 +137,20 @@ Has aprendido a exportar formas de PowerPoint a SVG usando Aspose.Slides en Pyth
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es SVG?**
-   - SVG significa Gráficos vectoriales escalables, un formato compatible con la web que permite escalar las imágenes sin perder calidad.
+**¿Qué es SVG?**  
+SVG significa Gráficos vectoriales escalables, un formato compatible con la web que permite escalar las imágenes sin perder calidad.
 
-2. **¿Puedo exportar varias formas a la vez?**
-   - Si bien este tutorial se centra en exportar una sola forma, puedes iterar a través de todas las formas y repetir el proceso.
+**¿Puedo exportar varias formas a la vez?**  
+Si bien este tutorial se centra en exportar una sola forma, puedes iterar a través de todas las formas y repetir el proceso.
 
-3. **¿Aspose.Slides es de uso gratuito?**
-   - Hay una versión de prueba disponible para evaluación, con opciones para comprar una licencia para funciones ampliadas.
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una versión de prueba disponible para evaluación, con opciones para comprar una licencia para funciones ampliadas.
 
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Considere procesar diapositivas en lotes o utilizar prácticas de administración de memoria eficientes dentro de su código.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere procesar diapositivas en lotes o utilizar prácticas de administración de memoria eficientes dentro de su código.
 
-5. **¿Puedo usar Aspose.Slides en Linux?**
-   - Sí, Aspose.Slides es compatible con entornos Python que se ejecutan en Linux.
+**¿Puedo usar Aspose.Slides en Linux?**  
+Sí, Aspose.Slides es compatible con entornos Python que se ejecutan en Linux.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

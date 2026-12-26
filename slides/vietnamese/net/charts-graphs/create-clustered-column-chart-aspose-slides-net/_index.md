@@ -123,16 +123,20 @@ Sẵn sàng dùng thử chưa? Hãy bắt đầu với các đoạn mã được
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có thể thay đổi loại biểu đồ trong Aspose.Slides cho .NET?**
-   - Sử dụng khác nhau `ChartType` các enum như `Bar`, `Pie`, hoặc `Line`.
-2. **Phải làm sao nếu bài thuyết trình của tôi không lưu được?**
-   - Đảm bảo bạn có quyền ghi vào thư mục đã chỉ định.
-3. **Tôi có thể tùy chỉnh giao diện của biểu đồ không?**
-   - Có, Aspose.Slides cho phép tùy chỉnh màu sắc, nhãn và nhiều tính năng khác.
-4. **Tôi có thể tìm thêm tài liệu về Aspose.Slides cho .NET ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/net/).
-5. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**
-   - Chia dữ liệu thành các chuỗi nhỏ hơn hoặc sử dụng bộ lọc dữ liệu.
+**Làm thế nào để tôi có thể thay đổi loại biểu đồ trong Aspose.Slides cho .NET?**  
+Sử dụng khác nhau `ChartType` các enum như `Bar`, `Pie`, hoặc `Line`.
+
+**Phải làm sao nếu bài thuyết trình của tôi không lưu được?**  
+Đảm bảo bạn có quyền ghi vào thư mục đã chỉ định.
+
+**Tôi có thể tùy chỉnh giao diện của biểu đồ không?**  
+Có, Aspose.Slides cho phép tùy chỉnh màu sắc, nhãn và nhiều tính năng khác.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Slides cho .NET ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/net/).
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**  
+Chia dữ liệu thành các chuỗi nhỏ hơn hoặc sử dụng bộ lọc dữ liệu.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose Slides cho .NET](https://reference.aspose.com/slides/net/)

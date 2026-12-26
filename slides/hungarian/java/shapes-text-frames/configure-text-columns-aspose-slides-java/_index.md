@@ -190,20 +190,20 @@ Most, hogy megtanultad, hogyan konfigurálhatsz szövegoszlopokat az Aspose.Slid
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Slides-t Java-ban más programozási nyelvekkel?**
-   Igen, az Aspose több nyelvhez is biztosít könyvtárakat, beleértve a .NET-et és a C++-t is.
+**Használhatom az Aspose.Slides-t Java-ban más programozási nyelvekkel?**  
+Igen, az Aspose több nyelvhez is biztosít könyvtárakat, beleértve a .NET-et és a C++-t is.
 
-2. **Melyek a szöveges oszlopok fő felhasználási módjai a prezentációkban?**
-   A szövegoszlopok segítenek a tartalom rendezett rendszerezésében egyetlen dián, így könnyebben olvasható és világosan megjeleníthető az adat.
+**Melyek a szöveges oszlopok fő felhasználási módjai a prezentációkban?**  
+A szövegoszlopok segítenek a tartalom rendezett rendszerezésében egyetlen dián, így könnyebben olvasható és világosan megjeleníthető az adat.
 
-3. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   Látogatás [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal a [támogatási oldal](https://purchase.aspose.com/support).
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal a [támogatási oldal](https://purchase.aspose.com/support).
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány oszlopot tudok beállítani egy szövegkeretben?**
-   Bár a gyakorlati korlátok az adott felhasználási esettől függenek, a könyvtár hatékonyan kezel több oszlopot.
+**Van-e korlátozás arra vonatkozóan, hogy hány oszlopot tudok beállítani egy szövegkeretben?**  
+Bár a gyakorlati korlátok az adott felhasználási esettől függenek, a könyvtár hatékonyan kezel több oszlopot.
 
-5. **Hogyan frissíthetem az Aspose.Slides könyvtár verzióját?**
-   Kövesd a fenti Maven vagy Gradle telepítési lépéseket, hogy biztosan a legújabb verzióval rendelkezz. [Aspose kiadások](https://releases.aspose.com/slides/java/).
+**Hogyan frissíthetem az Aspose.Slides könyvtár verzióját?**  
+Kövesd a fenti Maven vagy Gradle telepítési lépéseket, hogy biztosan a legújabb verzióval rendelkezz. [Aspose kiadások](https://releases.aspose.com/slides/java/).
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

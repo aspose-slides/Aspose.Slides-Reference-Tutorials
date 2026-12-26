@@ -135,16 +135,20 @@ pres.save(output_pptx_path, slides.export.SaveFormat.PPTX)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 它是一個允許您以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **我可以將此腳本與不同版本的 PowerPoint 文件一起使用嗎？**
-   - 是的，只要檔案格式與 Aspose.Slides 相容。
-3. **如果我的表格沒有標題怎麼辦？**
-   - 腳本將根據其位置將第一行設定為標題。
-4. **如何處理多張有表格的投影片？**
-   - 修改腳本以遍歷簡報中的所有投影片。
-5. **使用 Aspose.Slides for Python 有什麼限制嗎？**
-   - 查看官方文件以了解具體用例和限制。
+**什麼是 Aspose.Slides for Python？**  
+它是一個允許您以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**我可以將此腳本與不同版本的 PowerPoint 文件一起使用嗎？**  
+是的，只要檔案格式與 Aspose.Slides 相容。
+
+**如果我的表格沒有標題怎麼辦？**  
+腳本將根據其位置將第一行設定為標題。
+
+**如何處理多張有表格的投影片？**  
+修改腳本以遍歷簡報中的所有投影片。
+
+**使用 Aspose.Slides for Python 有什麼限制嗎？**  
+查看官方文件以了解具體用例和限制。
 
 ## 資源
 

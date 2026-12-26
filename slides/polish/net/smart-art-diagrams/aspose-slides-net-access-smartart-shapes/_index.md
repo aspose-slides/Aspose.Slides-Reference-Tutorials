@@ -140,20 +140,20 @@ Poznaj więcej funkcji Aspose.Slides, sprawdzając [dokumentacja](https://refere
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**  
-   Jest to biblioteka umożliwiająca programistom tworzenie, edycję, konwertowanie i modyfikowanie prezentacji PowerPoint programowo, przy użyciu języka C# i innych języków programowania .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Jest to biblioteka umożliwiająca programistom tworzenie, edycję, konwertowanie i modyfikowanie prezentacji PowerPoint programowo, przy użyciu języka C# i innych języków programowania .NET.
 
-2. **Czy mogę używać Aspose.Slides bez konieczności zakupu?**  
-   Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach ewaluacyjnych.
+**Czy mogę używać Aspose.Slides bez konieczności zakupu?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach ewaluacyjnych.
 
-3. **Jak programowo aktualizować zawartość obiektów SmartArt?**  
-   Po uzyskaniu dostępu do kształtu SmartArt w sposób pokazany na ilustracji, możesz skorzystać z różnych metod udostępnionych przez `ISmartArt` aby zmodyfikować jego zawartość.
+**Jak programowo aktualizować zawartość obiektów SmartArt?**  
+Po uzyskaniu dostępu do kształtu SmartArt w sposób pokazany na ilustracji, możesz skorzystać z różnych metod udostępnionych przez `ISmartArt` aby zmodyfikować jego zawartość.
 
-4. **Jakie formaty plików obsługuje Aspose.Slides?**  
-   Obsługuje szeroką gamę formatów prezentacji, w tym PPT, PPTX i ODP.
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Obsługuje szeroką gamę formatów prezentacji, w tym PPT, PPTX i ODP.
 
-5. **Czy wersja próbna ma jakieś ograniczenia?**  
-   Wersja próbna może mieć pewne ograniczenia, takie jak ograniczenia dotyczące znaków wodnych lub funkcji, które pozwolą w pełni ocenić możliwości biblioteki.
+**Czy wersja próbna ma jakieś ograniczenia?**  
+Wersja próbna może mieć pewne ograniczenia, takie jak ograniczenia dotyczące znaków wodnych lub funkcji, które pozwolą w pełni ocenić możliwości biblioteki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

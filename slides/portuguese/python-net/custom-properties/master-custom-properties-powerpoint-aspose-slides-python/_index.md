@@ -151,16 +151,20 @@ Pronto para experimentar? Siga nosso guia passo a passo para começar a gerencia
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para criar, editar e converter apresentações do PowerPoint programaticamente.
-2. **Como começo a modificar propriedades em uma apresentação?**
-   - Instale a biblioteca via pip e siga o guia de implementação para acessar e modificar propriedades personalizadas.
-3. **Posso atualizar várias propriedades de uma só vez?**
-   - Sim, itere sobre cada propriedade usando um loop, conforme demonstrado em nossos trechos de código.
-4. **Quais são alguns problemas comuns ao acessar propriedades personalizadas?**
-   - Certifique-se de que seu arquivo de apresentação não esteja corrompido e que você esteja acessando índices válidos dentro da coleção de propriedades.
-5. **Existe algum custo para usar o Aspose.Slides para Python?**
-   - Embora um teste gratuito esteja disponível, o uso contínuo pode exigir a compra de uma licença.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para criar, editar e converter apresentações do PowerPoint programaticamente.
+
+**Como começo a modificar propriedades em uma apresentação?**  
+Instale a biblioteca via pip e siga o guia de implementação para acessar e modificar propriedades personalizadas.
+
+**Posso atualizar várias propriedades de uma só vez?**  
+Sim, itere sobre cada propriedade usando um loop, conforme demonstrado em nossos trechos de código.
+
+**Quais são alguns problemas comuns ao acessar propriedades personalizadas?**  
+Certifique-se de que seu arquivo de apresentação não esteja corrompido e que você esteja acessando índices válidos dentro da coleção de propriedades.
+
+**Existe algum custo para usar o Aspose.Slides para Python?**  
+Embora um teste gratuito esteja disponível, o uso contínuo pode exigir a compra de uma licença.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

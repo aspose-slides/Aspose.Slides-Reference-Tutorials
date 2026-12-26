@@ -134,16 +134,21 @@ Esta guía explica cómo añadir texto de marcador de posición personalizado en
 ¡Pruebe implementar estas soluciones en su próximo proyecto de presentación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca para crear, modificar y convertir presentaciones de PowerPoint usando Python.
-2. **¿Cómo puedo empezar a utilizar Aspose.Slides?**
-   - Comience instalándolo a través de pip: `pip install aspose.slides`.
-3. **¿Puedo agregar texto personalizado a cualquier tipo de marcador de posición?**
-   - Sí, puedes orientar distintos tipos de marcadores de posición, como títulos y subtítulos.
-4. **¿Cuáles son las opciones de licencia para Aspose.Slides?**
-   - Las opciones incluyen una prueba gratuita, licencias temporales para evaluación o la compra de una suscripción para uso prolongado.
-5. **¿Cómo manejo presentaciones grandes de manera eficiente en Python?**
-   - Optimice su script administrando los recursos con cuidado y utilizando prácticas de codificación eficientes.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca para crear, modificar y convertir presentaciones de PowerPoint usando Python.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides?**  
+Comience instalándolo a través de pip: `pip install aspose.slides`.
+
+**¿Puedo agregar texto personalizado a cualquier tipo de marcador de posición?**  
+Sí, puedes orientar distintos tipos de marcadores de posición, como títulos y subtítulos.
+
+**¿Cuáles son las opciones de licencia para Aspose.Slides?**  
+Las opciones incluyen una prueba gratuita, licencias temporales para evaluación o la compra de una suscripción para uso prolongado.
+
+**¿Cómo manejo presentaciones grandes de manera eficiente en Python?**  
+Optimice su script administrando los recursos con cuidado y utilizando prácticas de codificación eficientes.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

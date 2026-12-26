@@ -150,16 +150,20 @@ Artık Aspose.Slides for .NET kullanarak SVG dosyalarını EMF formatına nasıl
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme mevcuttur. Genişletilmiş özellikler ve ticari kullanım için bir lisans satın almayı düşünün.
-2. **Büyük SVG dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için parçalar halinde işlemeyi veya akış kullanmayı düşünün.
-3. **Aspose.Slides SVG'leri EMF dışında hangi formatlara dönüştürebilir?**
-   - Aspose.Slides PNG, JPEG, PDF ve PowerPoint slaytları dahil olmak üzere çeşitli resim ve belge formatlarını destekler.
-4. **Aspose.Slides için özel bir geliştirme ortamına ihtiyacım var mı?**
-   - Visual Studio gibi .NET uyumlu bir IDE gereklidir, ancak kütüphane birçok .NET sürümünde çalışır.
-5. **Üretim ortamlarında lisansları yönetmenin en iyi yolu nedir?**
-   - Lisans dosyalarınızı güvenli bir şekilde saklayın ve Aspose'un dokümanlarına göre uygulama başlangıcında uygulayın.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur. Genişletilmiş özellikler ve ticari kullanım için bir lisans satın almayı düşünün.
+
+**Büyük SVG dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için parçalar halinde işlemeyi veya akış kullanmayı düşünün.
+
+**Aspose.Slides SVG'leri EMF dışında hangi formatlara dönüştürebilir?**  
+Aspose.Slides PNG, JPEG, PDF ve PowerPoint slaytları dahil olmak üzere çeşitli resim ve belge formatlarını destekler.
+
+**Aspose.Slides için özel bir geliştirme ortamına ihtiyacım var mı?**  
+Visual Studio gibi .NET uyumlu bir IDE gereklidir, ancak kütüphane birçok .NET sürümünde çalışır.
+
+**Üretim ortamlarında lisansları yönetmenin en iyi yolu nedir?**  
+Lisans dosyalarınızı güvenli bir şekilde saklayın ve Aspose'un dokümanlarına göre uygulama başlangıcında uygulayın.
 
 ## Kaynaklar
 

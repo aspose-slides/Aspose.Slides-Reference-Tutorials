@@ -157,11 +157,15 @@ Anda kini telah mempelajari cara menggunakan Aspose.Slides untuk Python guna men
 Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides yang lebih canggih atau pengintegrasian fungsi-fungsi ini ke dalam aplikasi yang lebih besar. Cobalah menerapkan solusi ini dalam proyek Anda dan lihat bagaimana solusi ini meningkatkan manajemen dokumen!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka lengkap untuk membuat, memodifikasi, dan mengonversi presentasi.
-2. **Bagaimana cara menangani font yang tidak didukung dalam konversi PDF?**
-   - Aktifkan rasterisasi gaya font yang tidak didukung menggunakan `PdfOptions`.
-3. **Bisakah saya menyimpan presentasi PowerPoint dalam format selain PDF?**
-   - Ya, Aspose.Slides mendukung berbagai format ekspor seperti PPTX, XLSX, dan banyak lagi.
-4. **Bagaimana jika presentasi saya berisi gambar atau berkas multimedia?**
-   - Aspose.Slides secara efisien menangani media yang tertanam dalam presentasi selama konversi.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka lengkap untuk membuat, memodifikasi, dan mengonversi presentasi.
+
+**Bagaimana cara menangani font yang tidak didukung dalam konversi PDF?**  
+Aktifkan rasterisasi gaya font yang tidak didukung menggunakan `PdfOptions`.
+
+**Bisakah saya menyimpan presentasi PowerPoint dalam format selain PDF?**  
+Ya, Aspose.Slides mendukung berbagai format ekspor seperti PPTX, XLSX, dan banyak lagi.
+
+**Bagaimana jika presentasi saya berisi gambar atau berkas multimedia?**  
+Aspose.Slides secara efisien menangani media yang tertanam dalam presentasi selama konversi.

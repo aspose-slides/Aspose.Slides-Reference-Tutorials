@@ -135,16 +135,21 @@ Explorez les fonctionnalités d'Aspose.Slides pour automatiser et personnaliser 
 Prêt à mettre cela en pratique ? Essayez d'implémenter cette solution dans votre prochain projet et constatez le gain de temps !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides Java ?**
-   - C'est une bibliothèque qui permet la manipulation programmatique des fichiers PowerPoint dans les applications Java.
-2. **Puis-je cloner des formes à partir de plusieurs diapositives à la fois ?**
-   - Oui, parcourez les diapositives et appliquez la logique de clonage à chaque forme souhaitée.
-3. **Ai-je besoin d'un logiciel spécifique pour exécuter le code Aspose.Slides ?**
-   - Vous n'avez besoin que d'un environnement de développement Java configuré avec Maven ou Gradle pour gérer les dépendances.
-4. **Comment puis-je m'assurer que mes formes clonées sont correctement positionnées ?**
-   - Utilisez les paramètres x et y dans `addClone` et `insertClone` méthodes soigneusement pour les positionner selon les besoins.
-5. **Aspose.Slides Java est-il gratuit à utiliser ?**
-   - Il est disponible sous forme d'essai gratuit, mais une licence est requise pour une utilisation commerciale à long terme.
+
+**À quoi sert Aspose.Slides Java ?**  
+C'est une bibliothèque qui permet la manipulation programmatique des fichiers PowerPoint dans les applications Java.
+
+**Puis-je cloner des formes à partir de plusieurs diapositives à la fois ?**  
+Oui, parcourez les diapositives et appliquez la logique de clonage à chaque forme souhaitée.
+
+**Ai-je besoin d'un logiciel spécifique pour exécuter le code Aspose.Slides ?**  
+Vous n'avez besoin que d'un environnement de développement Java configuré avec Maven ou Gradle pour gérer les dépendances.
+
+**Comment puis-je m'assurer que mes formes clonées sont correctement positionnées ?**  
+Utilisez les paramètres x et y dans `addClone` et `insertClone` méthodes soigneusement pour les positionner selon les besoins.
+
+**Aspose.Slides Java est-il gratuit à utiliser ?**  
+Il est disponible sous forme d'essai gratuit, mais une licence est requise pour une utilisation commerciale à long terme.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

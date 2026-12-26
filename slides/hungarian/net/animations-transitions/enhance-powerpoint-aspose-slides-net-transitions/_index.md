@@ -165,20 +165,20 @@ Készen állsz, hogy új szintre emeld a prezentációs készségeidet? Próbál
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides .NET-et?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, szerkesztését és konvertálását .NET-alkalmazásokban.
+**Mire használják az Aspose.Slides .NET-et?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, szerkesztését és konvertálását .NET-alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.Slides .NET-et?**
-   - A fentiek szerint a .NET CLI-n vagy a NuGet csomagkezelőn keresztül adhatod hozzá.
+**Hogyan telepíthetem az Aspose.Slides .NET-et?**  
+A fentiek szerint a .NET CLI-n vagy a NuGet csomagkezelőn keresztül adhatod hozzá.
 
-3. **Alkalmazhatok átmeneteket egyszerre az összes diára?**
-   - Igen, programozottan végigmehetsz az összes diákon, és alkalmazhatod a kívánt átmeneteket.
+**Alkalmazhatok átmeneteket egyszerre az összes diára?**  
+Igen, programozottan végigmehetsz az összes diákon, és alkalmazhatod a kívánt átmeneteket.
 
-4. **Milyen gyakori problémák vannak a diaátmenetekkel?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak, az írási jogosultságok hiánya vagy bizonyos diák inkompatibilis átmenettípusai.
+**Milyen gyakori problémák vannak a diaátmenetekkel?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak, az írási jogosultságok hiánya vagy bizonyos diák inkompatibilis átmenettípusai.
 
-5. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.Slides-hoz?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

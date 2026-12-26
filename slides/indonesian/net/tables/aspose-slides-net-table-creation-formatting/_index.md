@@ -127,16 +127,21 @@ Kami telah membahas cara membuat dan memformat tabel secara terprogram dalam pre
 **Langkah Berikutnya**: Cobalah menerapkan opsi pemformatan tabel tambahan atau jelajahi integrasi Aspose.Slides dengan sistem lain seperti database.
 
 ## Bagian FAQ
-1. **Bagaimana cara menyesuaikan warna batas secara dinamis?**
-   - Menggunakan `Color.FromArgb()` untuk menetapkan batas berdasarkan masukan pengguna atau kondisi data.
-2. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan mengelola sumber daya dan menggunakan praktik terbaik untuk manajemen memori.
-3. **Apa saja alternatif Aspose.Slides for .NET untuk otomatisasi PowerPoint?**
-   - Pustaka seperti OpenXML SDK menawarkan fungsionalitas serupa tetapi memerlukan penanganan manual yang lebih banyak.
-4. **Bagaimana cara menerapkan gaya yang berbeda pada sel tertentu?**
-   - Gunakan logika kondisional dalam loop Anda untuk menetapkan properti berdasarkan konten atau posisi sel.
-5. **Apakah mungkin untuk mengekspor presentasi ini ke PDF?**
-   - Ya, Aspose.Slides menyediakan metode untuk mengonversi file PowerPoint ke format PDF.
+
+**Bagaimana cara menyesuaikan warna batas secara dinamis?**  
+Menggunakan `Color.FromArgb()` untuk menetapkan batas berdasarkan masukan pengguna atau kondisi data.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan mengelola sumber daya dan menggunakan praktik terbaik untuk manajemen memori.
+
+**Apa saja alternatif Aspose.Slides for .NET untuk otomatisasi PowerPoint?**  
+Pustaka seperti OpenXML SDK menawarkan fungsionalitas serupa tetapi memerlukan penanganan manual yang lebih banyak.
+
+**Bagaimana cara menerapkan gaya yang berbeda pada sel tertentu?**  
+Gunakan logika kondisional dalam loop Anda untuk menetapkan properti berdasarkan konten atau posisi sel.
+
+**Apakah mungkin untuk mengekspor presentasi ini ke PDF?**  
+Ya, Aspose.Slides menyediakan metode untuk mengonversi file PowerPoint ke format PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -144,16 +144,20 @@ Warum nicht in Ihrem nächsten Projekt eine mengengesteuerte Lizenzierung implem
 
 ## FAQ-Bereich
 
-1. **Was ist eine zählerbasierte Lizenzierung?**
-   - Sie können auf Grundlage Ihrer tatsächlichen Nutzung bezahlen und so die Kosten optimieren, indem Sie eine übermäßige Nutzung verhindern.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen.
-3. **Kann die zählerbasierte Lizenzierung mit anderen Aspose-Produkten verwendet werden?**
-   - Ja, ähnliche Funktionen sind über verschiedene Aspose-APIs für unterschiedliche Plattformen verfügbar.
-4. **Was passiert, wenn meine API-Limits überschritten werden?**
-   - Die Nutzung wird bis zu Ihrem nächsten Abrechnungszeitraum oder bis zur Zuweisung zusätzlicher Ressourcen ausgesetzt.
-5. **Wie kann ich Probleme mit der getakteten Lizenzierung beheben?**
-   - Überprüfen Sie die Gültigkeit Ihrer Schlüssel und überwachen Sie die API-Nutzung, um potenzielle Probleme zu erkennen.
+**Was ist eine zählerbasierte Lizenzierung?**  
+Sie können auf Grundlage Ihrer tatsächlichen Nutzung bezahlen und so die Kosten optimieren, indem Sie eine übermäßige Nutzung verhindern.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen.
+
+**Kann die zählerbasierte Lizenzierung mit anderen Aspose-Produkten verwendet werden?**  
+Ja, ähnliche Funktionen sind über verschiedene Aspose-APIs für unterschiedliche Plattformen verfügbar.
+
+**Was passiert, wenn meine API-Limits überschritten werden?**  
+Die Nutzung wird bis zu Ihrem nächsten Abrechnungszeitraum oder bis zur Zuweisung zusätzlicher Ressourcen ausgesetzt.
+
+**Wie kann ich Probleme mit der getakteten Lizenzierung beheben?**  
+Überprüfen Sie die Gültigkeit Ihrer Schlüssel und überwachen Sie die API-Nutzung, um potenzielle Probleme zu erkennen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -150,20 +150,21 @@ Sie beherrschen nun den Zugriff auf und die Änderung von Dokumenteigenschaften 
 Erwägen Sie, erweiterte Funktionen von Aspose.Slides zu erkunden oder es in andere Systeme zu integrieren, um Ihren Arbeitsablauf weiter zu optimieren.
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.Slides für Java?**
-   - Beginnen Sie mit der Einrichtung der Bibliothek in Ihrem Projekt mithilfe von Maven, Gradle oder einem direkten Download, wie oben beschrieben.
 
-2. **Kann ich alle Arten von Dokumenteigenschaften ändern?**
-   - Es können hauptsächlich boolesche Eigenschaften und einige Metadateneigenschaften geändert werden; schreibgeschützte Eigenschaften können nicht direkt geändert werden.
+**Wie beginne ich mit Aspose.Slides für Java?**  
+Beginnen Sie mit der Einrichtung der Bibliothek in Ihrem Projekt mithilfe von Maven, Gradle oder einem direkten Download, wie oben beschrieben.
 
-3. **Wofür wird IPresentationInfo verwendet?**
-   - Es bietet erweiterte Funktionen zur Interaktion mit Präsentationseigenschaften über die Standard-API hinaus.
+**Kann ich alle Arten von Dokumenteigenschaften ändern?**  
+Es können hauptsächlich boolesche Eigenschaften und einige Metadateneigenschaften geändert werden; schreibgeschützte Eigenschaften können nicht direkt geändert werden.
 
-4. **Ist Aspose.Slides für groß angelegte Anwendungen geeignet?**
-   - Ja, es ist darauf ausgelegt, bei richtiger Verwaltung die Anforderungen auf Unternehmensebene effizient zu erfüllen.
+**Wofür wird IPresentationInfo verwendet?**  
+Es bietet erweiterte Funktionen zur Interaktion mit Präsentationseigenschaften über die Standard-API hinaus.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides für Java?**
-   - Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) und andere verknüpfte Ressourcen für umfassende Anleitungen und Support.
+**Ist Aspose.Slides für groß angelegte Anwendungen geeignet?**  
+Ja, es ist darauf ausgelegt, bei richtiger Verwaltung die Anforderungen auf Unternehmensebene effizient zu erfüllen.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides für Java?**  
+Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) und andere verknüpfte Ressourcen für umfassende Anleitungen und Support.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Slides Java API-Referenz](https://reference.aspose.com/slides/java/)

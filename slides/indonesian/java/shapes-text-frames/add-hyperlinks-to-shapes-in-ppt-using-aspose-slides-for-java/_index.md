@@ -176,20 +176,20 @@ Anda telah mempelajari cara menambahkan hyperlink ke bentuk di PowerPoint menggu
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Ini adalah pustaka yang memungkinkan Anda bekerja dengan presentasi PowerPoint secara terprogram menggunakan Java.
+**Apa itu Aspose.Slides untuk Java?**  
+Ini adalah pustaka yang memungkinkan Anda bekerja dengan presentasi PowerPoint secara terprogram menggunakan Java.
 
-2. **Bagaimana cara menambahkan hyperlink ke teks dalam bentuk?**
-   - Gunakan `setHyperlinkClick` metode pada bagian teks dalam BentukOtomatis.
+**Bagaimana cara menambahkan hyperlink ke teks dalam bentuk?**  
+Gunakan `setHyperlinkClick` metode pada bagian teks dalam BentukOtomatis.
 
-3. **Bisakah saya menautkan ke URL eksternal?**
-   - Ya, Anda dapat menetapkan URL yang valid sebagai target hyperlink untuk teks bentuk Anda.
+**Bisakah saya menautkan ke URL eksternal?**  
+Ya, Anda dapat menetapkan URL yang valid sebagai target hyperlink untuk teks bentuk Anda.
 
-4. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan direktori output dapat diakses dan ditulis. Periksa pengecualian selama proses penyimpanan.
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan direktori output dapat diakses dan ditulis. Periksa pengecualian selama proses penyimpanan.
 
-5. **Bagaimana cara mengelola lisensi Aspose.Slides?**
-   - Dapatkan lisensi sementara atau penuh melalui situs web Aspose untuk membuka fitur lengkap tanpa batasan uji coba.
+**Bagaimana cara mengelola lisensi Aspose.Slides?**  
+Dapatkan lisensi sementara atau penuh melalui situs web Aspose untuk membuka fitur lengkap tanpa batasan uji coba.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

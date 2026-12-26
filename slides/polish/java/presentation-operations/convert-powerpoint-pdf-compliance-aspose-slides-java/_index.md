@@ -143,20 +143,20 @@ Teraz wiesz, jak konwertować prezentacje PowerPoint do plików PDF z określony
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści ze stosowania zgodności ze standardem PDF/A-2a?**
-   - Zapewnia długoterminową archiwizację i dostępność.
+**Jakie są korzyści ze stosowania zgodności ze standardem PDF/A-2a?**  
+Zapewnia długoterminową archiwizację i dostępność.
 
-2. **Czy mogę konwertować prezentacje zawierające elementy multimedialne do formatu PDF?**
-   - Tak, ale upewnij się, że wszystkie elementy są obsługiwane przez wybrany poziom zgodności PDF.
+**Czy mogę konwertować prezentacje zawierające elementy multimedialne do formatu PDF?**  
+Tak, ale upewnij się, że wszystkie elementy są obsługiwane przez wybrany poziom zgodności PDF.
 
-3. **Jak efektywnie obsługiwać duże pliki w Javie za pomocą Aspose.Slides?**
-   - Zoptymalizuj wykorzystanie pamięci i rozważ użycie strumieni do obsługi danych.
+**Jak efektywnie obsługiwać duże pliki w Javie za pomocą Aspose.Slides?**  
+Zoptymalizuj wykorzystanie pamięci i rozważ użycie strumieni do obsługi danych.
 
-4. **Co się stanie, jeśli moja aplikacja ulegnie awarii w trakcie konwersji?**
-   - Sprawdź konfigurację swojego środowiska, upewnij się, że używasz zgodnych wersji bibliotek i prawidłowo zarządzaj zasobami.
+**Co się stanie, jeśli moja aplikacja ulegnie awarii w trakcie konwersji?**  
+Sprawdź konfigurację swojego środowiska, upewnij się, że używasz zgodnych wersji bibliotek i prawidłowo zarządzaj zasobami.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
 
 ## Zasoby
 

@@ -126,16 +126,21 @@ Posiadasz teraz umiejętności implementacji przejść slajdów za pomocą Aspos
 - Zintegruj Aspose.Slides z większymi projektami lub systemami.
 
 ## Sekcja FAQ
-1. **Czy mogę zastosować wiele typów przejść na jednym slajdzie?**
-   - Tak, konfiguruj efekty oszczędnie, aby zachować przejrzystość.
-2. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje wiele frameworków; zapoznaj się z wytycznymi dotyczącymi zgodności na ich stronie internetowej.
-3. **Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**
-   - Użyj bloków try-catch do zarządzania błędami związanymi z plikami w czasie wykonywania.
-4. **Jakie zaawansowane funkcje są dostępne w Aspose.Slides?**
-   - Poznaj integrację wykresów, elementy multimedialne i niestandardowe animacje.
-5. **Gdzie mogę znaleźć dodatkowe zasoby i pomoc?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc społeczności lub sprawdzić ich dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
+
+**Czy mogę zastosować wiele typów przejść na jednym slajdzie?**  
+Tak, konfiguruj efekty oszczędnie, aby zachować przejrzystość.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje wiele frameworków; zapoznaj się z wytycznymi dotyczącymi zgodności na ich stronie internetowej.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Użyj bloków try-catch do zarządzania błędami związanymi z plikami w czasie wykonywania.
+
+**Jakie zaawansowane funkcje są dostępne w Aspose.Slides?**  
+Poznaj integrację wykresów, elementy multimedialne i niestandardowe animacje.
+
+**Gdzie mogę znaleźć dodatkowe zasoby i pomoc?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc społeczności lub sprawdzić ich dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 
 ## Zasoby
 - **Dokumentacja:** Dostęp do przewodników i referencji API jest możliwy pod adresem [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).

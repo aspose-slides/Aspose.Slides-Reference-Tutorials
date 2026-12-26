@@ -146,16 +146,21 @@ Aspose.Slides untuk .NET menawarkan banyak aplikasi dunia nyata:
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membuat dan mengonfigurasi slide presentasi dengan Aspose.Slides .NET. Anda telah mempelajari tentang cara menambahkan latar belakang khusus, mengatur bagian, dan menerapkan fitur lanjutan seperti SummaryZoomFrames. Untuk terus mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mendalami fungsi yang lebih kompleks seperti animasi atau mengintegrasikan presentasi Anda dengan sistem lain.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah warna latar belakang secara dinamis?**
-   - Anda dapat mengatur warna menggunakan yang telah ditentukan sebelumnya `Color` objek dalam C# atau menggunakan nilai RGB untuk warna khusus.
-2. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, ini dioptimalkan untuk kinerja tetapi perhatikan penggunaan sumber daya dengan presentasi yang sangat besar.
-3. **Apa saja alternatif untuk SummaryZoomFrames?**
-   - Anda dapat menggunakan gambar mini atau slide ikhtisar sebagai metode alternatif untuk memberikan tampilan ringkasan.
-4. **Apakah ada dukungan untuk mengekspor presentasi dalam format selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format ekspor termasuk berkas PDF dan gambar.
-5. **Bagaimana saya dapat memecahkan masalah dengan Aspose.Slides?**
-   - Periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk solusi atau posting pertanyaan Anda di sana.
+
+**Bagaimana cara mengubah warna latar belakang secara dinamis?**  
+Anda dapat mengatur warna menggunakan yang telah ditentukan sebelumnya `Color` objek dalam C# atau menggunakan nilai RGB untuk warna khusus.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, ini dioptimalkan untuk kinerja tetapi perhatikan penggunaan sumber daya dengan presentasi yang sangat besar.
+
+**Apa saja alternatif untuk SummaryZoomFrames?**  
+Anda dapat menggunakan gambar mini atau slide ikhtisar sebagai metode alternatif untuk memberikan tampilan ringkasan.
+
+**Apakah ada dukungan untuk mengekspor presentasi dalam format selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format ekspor termasuk berkas PDF dan gambar.
+
+**Bagaimana saya dapat memecahkan masalah dengan Aspose.Slides?**  
+Periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk solusi atau posting pertanyaan Anda di sana.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

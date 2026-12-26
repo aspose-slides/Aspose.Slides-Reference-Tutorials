@@ -154,16 +154,20 @@ data += "Sonuca ulaşıldı."
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Python'da PowerPoint dosyalarını programlı olarak işlemek için sağlam bir kütüphane.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` terminalden veya komut isteminden yüklemek için.
-3. **Tam lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın ve uzun süreli kullanım için geçici veya tam lisans satın almayı düşünün.
-4. **Aspose.Slides ile hangi tür grafikler oluşturabilirim?**
-   - Kümelenmiş sütun, satır, pasta vb. gibi çeşitli tipler desteklenmektedir.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları daha küçük gruplar halinde işleyin ve bellek yönetiminin en iyi uygulamalarını kullanın.
+**Aspose.Slides nedir?**  
+Python'da PowerPoint dosyalarını programlı olarak işlemek için sağlam bir kütüphane.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` terminalden veya komut isteminden yüklemek için.
+
+**Tam lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın ve uzun süreli kullanım için geçici veya tam lisans satın almayı düşünün.
+
+**Aspose.Slides ile hangi tür grafikler oluşturabilirim?**  
+Kümelenmiş sütun, satır, pasta vb. gibi çeşitli tipler desteklenmektedir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları daha küçük gruplar halinde işleyin ve bellek yönetiminin en iyi uygulamalarını kullanın.
 
 data += "SSS güncellendi."
 

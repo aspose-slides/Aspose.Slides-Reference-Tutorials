@@ -141,20 +141,20 @@ Pronto para experimentar? Comece a implementar estes passos e explore as possibi
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com apresentações grandes de forma eficiente?**
-   - Utilize o processamento em lote e garanta que você descarte os recursos imediatamente.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Utilize o processamento em lote e garanta que você descarte os recursos imediatamente.
 
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas será em modo de teste com limitações.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas será em modo de teste com limitações.
 
-3. **Quais são alguns erros comuns ao carregar arquivos PPTX?**
-   - Verifique se os caminhos dos arquivos estão corretos e se o formato da apresentação é compatível com o Aspose.Slides.
+**Quais são alguns erros comuns ao carregar arquivos PPTX?**  
+Verifique se os caminhos dos arquivos estão corretos e se o formato da apresentação é compatível com o Aspose.Slides.
 
-4. **Como faço para atualizar para uma versão mais recente do Aspose.Slides?**
-   - Altere sua configuração de dependência no Maven ou Gradle para o número de versão desejado.
+**Como faço para atualizar para uma versão mais recente do Aspose.Slides?**  
+Altere sua configuração de dependência no Maven ou Gradle para o número de versão desejado.
 
-5. **E se meu aplicativo travar devido a problemas de memória?**
-   - Implemente práticas adequadas de gerenciamento de recursos, como descartar objetos e otimizar as configurações de heap Java.
+**E se meu aplicativo travar devido a problemas de memória?**  
+Implemente práticas adequadas de gerenciamento de recursos, como descartar objetos e otimizar as configurações de heap Java.
 
 ## Recursos
 - **Documentação**: [Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

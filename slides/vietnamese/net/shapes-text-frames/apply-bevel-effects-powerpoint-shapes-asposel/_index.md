@@ -162,16 +162,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách áp dụng hiệu �
 - Khám phá các tính năng bổ sung trong Aspose.Slides để có thêm nhiều tùy chọn tùy chỉnh hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng hiệu ứng vát cho bất kỳ hình dạng nào không?**
-   Có, bạn có thể áp dụng hiệu ứng vát cho hầu hết các hình dạng được Aspose.Slides hỗ trợ.
-2. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**
-   Bạn cần .NET Framework hoặc Core và một IDE tương thích như Visual Studio.
-3. **Làm thế nào để quản lý giấy phép cho Aspose.Slides?**
-   Quản lý giấy phép của bạn thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc mua phiên bản đầy đủ từ trang web của họ.
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-5. **Aspose.Slides có thể tích hợp với các hệ thống khác không?**
-   Có, nó có thể được sử dụng cùng với nhiều ứng dụng và dịch vụ .NET khác nhau để tăng cường chức năng.
+
+**Tôi có thể áp dụng hiệu ứng vát cho bất kỳ hình dạng nào không?**  
+Có, bạn có thể áp dụng hiệu ứng vát cho hầu hết các hình dạng được Aspose.Slides hỗ trợ.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Bạn cần .NET Framework hoặc Core và một IDE tương thích như Visual Studio.
+
+**Làm thế nào để quản lý giấy phép cho Aspose.Slides?**  
+Quản lý giấy phép của bạn thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc mua phiên bản đầy đủ từ trang web của họ.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+
+**Aspose.Slides có thể tích hợp với các hệ thống khác không?**  
+Có, nó có thể được sử dụng cùng với nhiều ứng dụng và dịch vụ .NET khác nhau để tăng cường chức năng.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Slides Aspose](https://reference.aspose.com/slides/net/).

@@ -138,16 +138,20 @@ Prova ad applicare queste modifiche al tuo prossimo progetto PowerPoint e nota l
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Usa pip: `pip install aspose.slides`.
-2. **Posso modificare altri tipi di assi nei miei grafici?**
-   - Sì, esplora gli assi verticali o gli assi secondari utilizzando metodi simili.
-3. **Cosa succede se il grafico non è nella prima diapositiva?**
-   - Modifica il codice per accedere all'indice corretto delle diapositive.
-4. **Come posso gestire le presentazioni con più grafici?**
-   - Scorrere le forme e identificare i grafici in base al tipo prima di modificarli.
-5. **Ci sono delle limitazioni nell'utilizzo di una licenza di prova gratuita?**
-   - Le prove gratuite potrebbero avere dei limiti di utilizzo, ma offrono la possibilità di testare tutte le funzionalità.
+**Come faccio a installare Aspose.Slides per Python?**  
+Usa pip: `pip install aspose.slides`.
+
+**Posso modificare altri tipi di assi nei miei grafici?**  
+Sì, esplora gli assi verticali o gli assi secondari utilizzando metodi simili.
+
+**Cosa succede se il grafico non è nella prima diapositiva?**  
+Modifica il codice per accedere all'indice corretto delle diapositive.
+
+**Come posso gestire le presentazioni con più grafici?**  
+Scorrere le forme e identificare i grafici in base al tipo prima di modificarli.
+
+**Ci sono delle limitazioni nell'utilizzo di una licenza di prova gratuita?**  
+Le prove gratuite potrebbero avere dei limiti di utilizzo, ma offrono la possibilità di testare tutte le funzionalità.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides per Python](https://reference.aspose.com/slides/python-net/)

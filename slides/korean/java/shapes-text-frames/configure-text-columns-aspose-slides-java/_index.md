@@ -190,20 +190,20 @@ Aspose.Slides를 사용할 때 다음 팁을 염두에 두세요.
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for Java를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   네, Aspose는 .NET, C++ 등 여러 언어에 대한 라이브러리를 제공합니다.
+**Aspose.Slides for Java를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, C++ 등 여러 언어에 대한 라이브러리를 제공합니다.
 
-2. **프레젠테이션에서 텍스트 열의 주요 용도는 무엇입니까?**
-   텍스트 열을 사용하면 단일 슬라이드에 있는 콘텐츠를 깔끔하게 정리하여 데이터를 더 쉽게 읽고 명확하게 표현할 수 있습니다.
+**프레젠테이션에서 텍스트 열의 주요 용도는 무엇입니까?**  
+텍스트 열을 사용하면 단일 슬라이드에 있는 콘텐츠를 깔끔하게 정리하여 데이터를 더 쉽게 읽고 명확하게 표현할 수 있습니다.
 
-3. **문제가 발생하면 어떻게 지원을 받을 수 있나요?**
-   방문하다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 원하시거나 Aspose에 직접 문의하세요. [지원 페이지](https://purchase.aspose.com/support).
+**문제가 발생하면 어떻게 지원을 받을 수 있나요?**  
+방문하다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 원하시거나 Aspose에 직접 문의하세요. [지원 페이지](https://purchase.aspose.com/support).
 
-4. **텍스트 프레임에 설정할 수 있는 열 수에 제한이 있나요?**
-   실제적인 제한은 구체적인 사용 사례에 따라 다르지만, 라이브러리는 여러 열을 효율적으로 처리합니다.
+**텍스트 프레임에 설정할 수 있는 열 수에 제한이 있나요?**  
+실제적인 제한은 구체적인 사용 사례에 따라 다르지만, 라이브러리는 여러 열을 효율적으로 처리합니다.
 
-5. **Aspose.Slides 라이브러리 버전을 어떻게 업데이트합니까?**
-   Maven 또는 Gradle의 경우 위의 설치 단계를 따라 최신 버전을 확보하세요. [Aspose 출시](https://releases.aspose.com/slides/java/).
+**Aspose.Slides 라이브러리 버전을 어떻게 업데이트합니까?**  
+Maven 또는 Gradle의 경우 위의 설치 단계를 따라 최신 버전을 확보하세요. [Aspose 출시](https://releases.aspose.com/slides/java/).
 
 ## 자원
 - **선적 서류 비치:** 자세한 가이드와 API 참조를 살펴보세요. [Aspose.Slides 문서](https://reference.aspose.com/slides/java/).

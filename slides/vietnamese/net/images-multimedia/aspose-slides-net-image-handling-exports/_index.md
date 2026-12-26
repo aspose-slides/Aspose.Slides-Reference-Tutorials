@@ -192,14 +192,14 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm ca
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển lập trình thao tác các bài thuyết trình PowerPoint trong các ứng dụng .NET.
-   
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng trình quản lý gói như .NET CLI hoặc NuGet Package Manager để thêm nó dưới dạng phần phụ thuộc.
+**Aspose.Slides dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển lập trình thao tác các bài thuyết trình PowerPoint trong các ứng dụng .NET.
 
-3. **Tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides không?**
-   - Có, bằng cách quản lý tài nguyên và sử dụng các biện pháp tiết kiệm bộ nhớ như xử lý hàng loạt.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng trình quản lý gói như .NET CLI hoặc NuGet Package Manager để thêm nó dưới dạng phần phụ thuộc.
 
-4. **Một số vấn đề thường gặp khi làm việc với hình ảnh trong PowerPoint bằng Aspose.Slides là gì?**
-   - Các vấn đề phổ biến bao gồm xử lý bộ sưu tập hình ảnh null, tối ưu hóa việc sử dụng tài nguyên và đảm bảo khả năng tương thích giữa các phiên bản .NET khác nhau.
+**Tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides không?**  
+Có, bằng cách quản lý tài nguyên và sử dụng các biện pháp tiết kiệm bộ nhớ như xử lý hàng loạt.
+
+**Một số vấn đề thường gặp khi làm việc với hình ảnh trong PowerPoint bằng Aspose.Slides là gì?**  
+Các vấn đề phổ biến bao gồm xử lý bộ sưu tập hình ảnh null, tối ưu hóa việc sử dụng tài nguyên và đảm bảo khả năng tương thích giữa các phiên bản .NET khác nhau.

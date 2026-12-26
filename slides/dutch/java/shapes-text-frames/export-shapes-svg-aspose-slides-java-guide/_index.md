@@ -189,16 +189,20 @@ Als u de functies van Aspose.Slides verder wilt ontdekken, kunt u de uitgebreide
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het beheren van PowerPoint-presentaties in Java.
-2. **Hoe kan ik een gratis proeflicentie verkrijgen?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
-3. **Kan ik meerdere vormen tegelijk exporteren?**
-   - Ja, u kunt over de vormenverzameling itereren en ze indien nodig exporteren.
-4. **Wat zijn veelvoorkomende fouten tijdens SVG-export?**
-   - Controleer bestandspaden, zorg dat de juiste bibliotheekversies compatibel zijn en verwerk uitzonderingen op de juiste manier.
-5. **Is Aspose.Slides Java geschikt voor grootschalige toepassingen?**
-   - Absoluut, met het juiste resourcebeheer is het goed schaalbaar in zakelijke omgevingen.
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het beheren van PowerPoint-presentaties in Java.
+
+**Hoe kan ik een gratis proeflicentie verkrijgen?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
+
+**Kan ik meerdere vormen tegelijk exporteren?**  
+Ja, u kunt over de vormenverzameling itereren en ze indien nodig exporteren.
+
+**Wat zijn veelvoorkomende fouten tijdens SVG-export?**  
+Controleer bestandspaden, zorg dat de juiste bibliotheekversies compatibel zijn en verwerk uitzonderingen op de juiste manier.
+
+**Is Aspose.Slides Java geschikt voor grootschalige toepassingen?**  
+Absoluut, met het juiste resourcebeheer is het goed schaalbaar in zakelijke omgevingen.
 
 ## Bronnen
 

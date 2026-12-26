@@ -181,20 +181,20 @@ Congratulations! You've learned how to create sketch-style shapes in PowerPoint 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Java on my machine?**
-   - Add it as a Maven or Gradle dependency, or download the JAR from their releases page.
+**How do I install Aspose.Slides for Java on my machine?**  
+Add it as a Maven or Gradle dependency, or download the JAR from their releases page.
 
-2. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, start with a free trial to test its capabilities before deciding to purchase a license.
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, start with a free trial to test its capabilities before deciding to purchase a license.
 
-3. **What sketch effects are available in Aspose.Slides?**
-   - Sketch effects include styles like scribble and hand-drawn lines for creative flair on shapes.
+**What sketch effects are available in Aspose.Slides?**  
+Sketch effects include styles like scribble and hand-drawn lines for creative flair on shapes.
 
-4. **How do I export slides as images?**
-   - Use the `getImage` method on an `ISlide` object with specified dimensions, then save it using your desired image format.
+**How do I export slides as images?**  
+Use the `getImage` method on an `ISlide` object with specified dimensions, then save it using your desired image format.
 
-5. **What are common issues when working with Aspose.Slides for Java?**
-   - Common issues include license validation errors and memory leaks; ensure correct disposal of objects to manage resources efficiently.
+**What are common issues when working with Aspose.Slides for Java?**  
+Common issues include license validation errors and memory leaks; ensure correct disposal of objects to manage resources efficiently.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/).

@@ -116,16 +116,20 @@ W kolejnym kroku rozważ zapoznanie się z innymi zaawansowanymi funkcjami Aspos
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do programowego zarządzania prezentacjami.
-2. **Czy mogę załadować wiele czcionek jednocześnie?**
-   - Tak, możesz załadować kilka czcionek, dzwoniąc `load_external_font` dla każdego.
-3. **Czy istnieje ograniczenie rozmiaru pliku czcionki?**
-   - Chociaż Aspose.Slides sprawnie obsługuje różne rozmiary plików, duże pliki mogą mieć wpływ na wydajność.
-4. **Jak rozwiązywać problemy z ładowaniem?**
-   - Sprawdź ścieżki plików i upewnij się, że czcionki nie są uszkodzone lub nie są w nieobsługiwanym formacie.
-5. **Jakie są typowe przypadki użycia czcionek zewnętrznych?**
-   - Branding, prezentacje tematyczne i wydarzenia zawodowe często wymagają użycia niestandardowych czcionek.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do programowego zarządzania prezentacjami.
+
+**Czy mogę załadować wiele czcionek jednocześnie?**  
+Tak, możesz załadować kilka czcionek, dzwoniąc `load_external_font` dla każdego.
+
+**Czy istnieje ograniczenie rozmiaru pliku czcionki?**  
+Chociaż Aspose.Slides sprawnie obsługuje różne rozmiary plików, duże pliki mogą mieć wpływ na wydajność.
+
+**Jak rozwiązywać problemy z ładowaniem?**  
+Sprawdź ścieżki plików i upewnij się, że czcionki nie są uszkodzone lub nie są w nieobsługiwanym formacie.
+
+**Jakie są typowe przypadki użycia czcionek zewnętrznych?**  
+Branding, prezentacje tematyczne i wydarzenia zawodowe często wymagają użycia niestandardowych czcionek.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

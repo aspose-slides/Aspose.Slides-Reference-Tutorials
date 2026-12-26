@@ -150,16 +150,21 @@ Wykorzystując Aspose.Slides dla .NET, możesz bez wysiłku konwertować slajdy 
 Gotowy na kolejny krok? Odkryj więcej funkcjonalności Aspose.Slides, zagłębiając się w naszą dokumentację i eksperymentując z innymi funkcjami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka .NET do zarządzania prezentacjami PowerPoint.
-2. **Jak postępować w przypadku licencjonowania w celu rozszerzonego użytkowania?**
-   - Rozważ zakup licencji lub uzyskanie licencji tymczasowej zapewniającej dostęp do wszystkich funkcji.
-3. **Czy mogę przekonwertować wiele slajdów jednocześnie?**
-   - Tak, zmodyfikuj pętlę, aby uwzględnić dodatkowe slajdy z prezentacji.
-4. **Co zrobić, jeśli w moim pliku PDF brakuje notatek?**
-   - Zapewnić `NotesPositions.BottomFull` jest ustawiony w `PdfOptions`.
-5. **Jak zintegrować Aspose.Slides z innymi aplikacjami?**
-   - Skorzystaj z interfejsów API i zestawów SDK udostępnianych przez Aspose, aby zapewnić bezproblemową integrację.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka .NET do zarządzania prezentacjami PowerPoint.
+
+**Jak postępować w przypadku licencjonowania w celu rozszerzonego użytkowania?**  
+Rozważ zakup licencji lub uzyskanie licencji tymczasowej zapewniającej dostęp do wszystkich funkcji.
+
+**Czy mogę przekonwertować wiele slajdów jednocześnie?**  
+Tak, zmodyfikuj pętlę, aby uwzględnić dodatkowe slajdy z prezentacji.
+
+**Co zrobić, jeśli w moim pliku PDF brakuje notatek?**  
+Zapewnić `NotesPositions.BottomFull` jest ustawiony w `PdfOptions`.
+
+**Jak zintegrować Aspose.Slides z innymi aplikacjami?**  
+Skorzystaj z interfejsów API i zestawów SDK udostępnianych przez Aspose, aby zapewnić bezproblemową integrację.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

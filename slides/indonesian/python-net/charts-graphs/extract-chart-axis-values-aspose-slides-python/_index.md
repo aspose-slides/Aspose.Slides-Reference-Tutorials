@@ -135,20 +135,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekstrak dan menamp
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang hebat untuk memanipulasi presentasi PowerPoint dalam berbagai bahasa pemrograman, termasuk Python.
+**Apa itu Aspose.Slides?**  
+Pustaka yang hebat untuk memanipulasi presentasi PowerPoint dalam berbagai bahasa pemrograman, termasuk Python.
 
-2. **Bisakah saya mengekstrak nilai sumbu dari semua jenis bagan?**
-   - Ya, sebagian besar jenis bagan yang didukung oleh Aspose.Slides memungkinkan ekstraksi nilai.
+**Bisakah saya mengekstrak nilai sumbu dari semua jenis bagan?**  
+Ya, sebagian besar jenis bagan yang didukung oleh Aspose.Slides memungkinkan ekstraksi nilai.
 
-3. **Apakah saya memerlukan lisensi untuk menggunakan Aspose.Slides untuk produksi?**
-   - Meskipun Anda dapat memulai dengan uji coba gratis, lisensi yang dibeli atau sementara diperlukan untuk penggunaan jangka panjang dan komersial.
+**Apakah saya memerlukan lisensi untuk menggunakan Aspose.Slides untuk produksi?**  
+Meskipun Anda dapat memulai dengan uji coba gratis, lisensi yang dibeli atau sementara diperlukan untuk penggunaan jangka panjang dan komersial.
 
-4. **Bagaimana cara memperbarui Aspose.Slides?**
-   - Gunakan pip: `pip install --upgrade aspose.slides`.
+**Bagaimana cara memperbarui Aspose.Slides?**  
+Gunakan pip: `pip install --upgrade aspose.slides`.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Periksa resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Periksa resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Slides untuk Python.NET](https://reference.aspose.com/slides/python-net/)

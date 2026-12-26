@@ -141,20 +141,20 @@ Prêt à aller plus loin ? Explorez d'autres types de graphiques ou personnalis
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il s'agit d'une bibliothèque permettant de créer, de modifier et de convertir des présentations PowerPoint par programmation.
+**À quoi sert Aspose.Slides pour Python ?**  
+Il s'agit d'une bibliothèque permettant de créer, de modifier et de convertir des présentations PowerPoint par programmation.
 
-2. **Comment ajuster la taille des bulles au-delà de 150 % ?**
-   - Ajuster le `bubble_size_scale` propriété à la valeur souhaitée dans des limites raisonnables pour maintenir la lisibilité.
+**Comment ajuster la taille des bulles au-delà de 150 % ?**  
+Ajuster le `bubble_size_scale` propriété à la valeur souhaitée dans des limites raisonnables pour maintenir la lisibilité.
 
-3. **Aspose.Slides peut-il gérer efficacement de grands ensembles de données ?**
-   - Oui, avec une optimisation et une structure appropriées, il peut gérer efficacement des volumes de données substantiels.
+**Aspose.Slides peut-il gérer efficacement de grands ensembles de données ?**  
+Oui, avec une optimisation et une structure appropriées, il peut gérer efficacement des volumes de données substantiels.
 
-4. **Où puis-je trouver d’autres types de graphiques pris en charge par Aspose.Slides ?**
-   - Se référer à la [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour une liste complète des options de graphiques.
+**Où puis-je trouver d’autres types de graphiques pris en charge par Aspose.Slides ?**  
+Se référer à la [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour une liste complète des options de graphiques.
 
-5. **Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**
-   - Vérifiez le chemin d’accès et les autorisations de votre fichier et assurez-vous que vous disposez de l’accès en écriture nécessaire dans votre répertoire.
+**Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**  
+Vérifiez le chemin d’accès et les autorisations de votre fichier et assurez-vous que vous disposez de l’accès en écriture nécessaire dans votre répertoire.
 
 ## Ressources
 

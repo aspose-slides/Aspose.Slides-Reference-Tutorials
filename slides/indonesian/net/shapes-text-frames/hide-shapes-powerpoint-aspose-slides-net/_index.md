@@ -140,16 +140,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyembunyikan bentuk 
 Kami menganjurkan Anda untuk menerapkan solusi ini dalam proyek Anda. Untuk tantangan, lihat sumber daya di bawah ini atau cari dukungan di forum.
 
 ## Bagian FAQ
-1. **Apa itu teks alternatif?**
-   Teks alternatif memungkinkan pemberian label deskriptif pada bentuk untuk memudahkan identifikasi dan manipulasi dalam kode.
-2. **Bisakah saya menyembunyikan bentuk dengan jenis teks yang berbeda?**
-   Ya, string apa pun yang ditetapkan sebagai teks alternatif dapat digunakan untuk tujuan penyembunyian.
-3. **Apakah ada batasan jumlah bentuk yang dapat saya sembunyikan?**
-   Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan presentasi yang lebih besar.
-4. **Bagaimana cara memastikan aplikasi saya menangani presentasi besar secara efisien?**
-   Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan memperbarui Aspose.Slides secara berkala.
-5. **Di mana saya dapat menemukan dukungan tambahan jika diperlukan?**
-   Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi lengkapnya untuk bantuan lebih lanjut.
+
+**Apa itu teks alternatif?**  
+Teks alternatif memungkinkan pemberian label deskriptif pada bentuk untuk memudahkan identifikasi dan manipulasi dalam kode.
+
+**Bisakah saya menyembunyikan bentuk dengan jenis teks yang berbeda?**  
+Ya, string apa pun yang ditetapkan sebagai teks alternatif dapat digunakan untuk tujuan penyembunyian.
+
+**Apakah ada batasan jumlah bentuk yang dapat saya sembunyikan?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan presentasi yang lebih besar.
+
+**Bagaimana cara memastikan aplikasi saya menangani presentasi besar secara efisien?**  
+Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan memperbarui Aspose.Slides secara berkala.
+
+**Di mana saya dapat menemukan dukungan tambahan jika diperlukan?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi lengkapnya untuk bantuan lebih lanjut.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

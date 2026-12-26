@@ -140,16 +140,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint'te belir
 Bu çözümü projelerinizde uygulamanızı öneririz. Zorluklar için aşağıdaki kaynaklara bakın veya forumda destek arayın.
 
 ## SSS Bölümü
-1. **Alternatif metin nedir?**
-   Alternatif metin, kod içerisinde daha kolay tanımlama ve düzenleme için şekillere açıklayıcı bir etiket atamanıza olanak tanır.
-2. **Farklı metin türlerine sahip şekilleri gizleyebilir miyim?**
-   Evet, alternatif metin olarak atanan herhangi bir dize gizleme amacıyla kullanılabilir.
-3. **Gizleyebileceğim şekil sayısında bir sınır var mı?**
-   Doğal bir sınır yoktur, ancak daha büyük sunumlarda performans değişebilir.
-4. **Uygulamamın büyük sunumları verimli bir şekilde işleyebildiğinden nasıl emin olabilirim?**
-   Belleği etkili bir şekilde yöneterek ve Aspose.Slides'ı düzenli olarak güncelleyerek kaynak kullanımını optimize edin.
-5. **Gerektiğinde ek desteği nereden bulabilirim?**
-   Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) veya daha fazla yardım için kapsamlı dokümanlarına başvurun.
+
+**Alternatif metin nedir?**  
+Alternatif metin, kod içerisinde daha kolay tanımlama ve düzenleme için şekillere açıklayıcı bir etiket atamanıza olanak tanır.
+
+**Farklı metin türlerine sahip şekilleri gizleyebilir miyim?**  
+Evet, alternatif metin olarak atanan herhangi bir dize gizleme amacıyla kullanılabilir.
+
+**Gizleyebileceğim şekil sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak daha büyük sunumlarda performans değişebilir.
+
+**Uygulamamın büyük sunumları verimli bir şekilde işleyebildiğinden nasıl emin olabilirim?**  
+Belleği etkili bir şekilde yöneterek ve Aspose.Slides'ı düzenli olarak güncelleyerek kaynak kullanımını optimize edin.
+
+**Gerektiğinde ek desteği nereden bulabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) veya daha fazla yardım için kapsamlı dokümanlarına başvurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

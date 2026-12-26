@@ -144,16 +144,20 @@ Um die Funktionen noch weiter zu erkunden, können Sie sich auch mit anderen Fun
 
 ## FAQ-Bereich
 
-1. **Was bedeutet der `OfficeInteropShapeId` Eigentum darstellen?**
-   - Es bietet eine eindeutige Kennung für Formen, die in verschiedenen Versionen und Plattformen von PowerPoint verwendet werden können.
-2. **Kann ich die Form-IDs für alle Formen in einer Folie abrufen?**
-   - Ja, durchlaufen Sie jede Form in der Foliensammlung, um ihre jeweiligen IDs abzurufen.
-3. **Ist es möglich, Formeigenschaften mit Aspose.Slides zu ändern?**
-   - Absolut! Sie können verschiedene Attribute wie Größe, Farbe und Textinhalt programmgesteuert ändern.
-4. **Wie gehe ich mit Ausnahmen bei der Arbeit mit Präsentationen um?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler elegant zu bewältigen und so ein reibungsloses Benutzererlebnis zu gewährleisten.
-5. **Funktioniert diese Methode mit aus PowerPoint konvertierten PDF-Dateien?**
-   - Während Aspose.Slides in erster Linie auf PowerPoint-Formate abzielt, können Sie Aspose.PDF für verwandte Aufgaben mit PDFs erkunden.
+**Was bedeutet der `OfficeInteropShapeId` Eigentum darstellen?**  
+Es bietet eine eindeutige Kennung für Formen, die in verschiedenen Versionen und Plattformen von PowerPoint verwendet werden können.
+
+**Kann ich die Form-IDs für alle Formen in einer Folie abrufen?**  
+Ja, durchlaufen Sie jede Form in der Foliensammlung, um ihre jeweiligen IDs abzurufen.
+
+**Ist es möglich, Formeigenschaften mit Aspose.Slides zu ändern?**  
+Absolut! Sie können verschiedene Attribute wie Größe, Farbe und Textinhalt programmgesteuert ändern.
+
+**Wie gehe ich mit Ausnahmen bei der Arbeit mit Präsentationen um?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler elegant zu bewältigen und so ein reibungsloses Benutzererlebnis zu gewährleisten.
+
+**Funktioniert diese Methode mit aus PowerPoint konvertierten PDF-Dateien?**  
+Während Aspose.Slides in erster Linie auf PowerPoint-Formate abzielt, können Sie Aspose.PDF für verwandte Aufgaben mit PDFs erkunden.
 
 ## Ressourcen
 

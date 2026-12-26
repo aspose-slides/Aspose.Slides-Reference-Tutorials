@@ -123,16 +123,22 @@ Anda kini telah menguasai manajemen font dalam presentasi .NET menggunakan Aspos
 - Bereksperimenlah dengan berbagai presentasi untuk memperkuat pemahaman Anda.
 **Panggilan untuk bertindak**Terapkan teknik ini dalam proyek Anda berikutnya dan tingkatkan permainan presentasi Anda!
 ## Bagian FAQ
-1. **Apa manfaat utama menggunakan Aspose.Slides untuk Python?**
-   - Ini menyederhanakan manipulasi berkas PowerPoint, membuat manajemen font lebih efisien.
-2. **Bagaimana cara memastikan font saya ditampilkan dengan benar di semua perangkat?**
-   - Periksa dan atur tingkat penempatan font yang sesuai.
-3. **Dapatkah saya menggunakan Aspose.Slides untuk mengelola font dalam format presentasi lama?**
-   - Ya, Aspose.Slides mendukung berbagai format PowerPoint.
-4. **Apa yang harus saya lakukan jika saya mengalami masalah kinerja saat mengelola presentasi besar?**
-   - Optimalkan kode Anda dengan memproses data dalam potongan-potongan dan mengelola memori secara efisien.
-5. **Di mana saya dapat menemukan fitur yang lebih canggih untuk manajemen presentasi?**
-   - Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci tentang kemampuan tambahan.
+
+**Apa manfaat utama menggunakan Aspose.Slides untuk Python?**  
+Ini menyederhanakan manipulasi berkas PowerPoint, membuat manajemen font lebih efisien.
+
+**Bagaimana cara memastikan font saya ditampilkan dengan benar di semua perangkat?**  
+Periksa dan atur tingkat penempatan font yang sesuai.
+
+**Dapatkah saya menggunakan Aspose.Slides untuk mengelola font dalam format presentasi lama?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint.
+
+**Apa yang harus saya lakukan jika saya mengalami masalah kinerja saat mengelola presentasi besar?**  
+Optimalkan kode Anda dengan memproses data dalam potongan-potongan dan mengelola memori secara efisien.
+
+**Di mana saya dapat menemukan fitur yang lebih canggih untuk manajemen presentasi?**  
+Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci tentang kemampuan tambahan.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Rilis Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -128,20 +128,21 @@ Vous maîtrisez désormais le remplissage de formes avec des couleurs unies grâ
 - Explorez des fonctionnalités plus avancées dans Aspose.Slides pour personnaliser davantage vos présentations.
 
 ## Section FAQ
-1. **Comment modifier la couleur de la forme de manière dynamique en fonction des données ?**
-   - Utilisez la logique conditionnelle dans votre code C# pour attribuer des couleurs par programmation en fonction de critères spécifiques ou de valeurs d'ensemble de données.
 
-2. **Aspose.Slides peut-il s'intégrer à d'autres applications .NET ?**
-   - Absolument ! Aspose.Slides s'intègre parfaitement à divers projets .NET, améliorant ainsi des fonctionnalités telles que les systèmes de reporting automatisés et les outils pédagogiques.
+**Comment modifier la couleur de la forme de manière dynamique en fonction des données ?**  
+Utilisez la logique conditionnelle dans votre code C# pour attribuer des couleurs par programmation en fonction de critères spécifiques ou de valeurs d'ensemble de données.
 
-3. **Que faire si je rencontre une erreur lors de l’enregistrement de la présentation ?**
-   - Assurez-vous que le chemin d'accès à votre fichier est valide et accessible. Vérifiez que les autorisations d'écriture sont suffisantes dans le répertoire spécifié.
+**Aspose.Slides peut-il s'intégrer à d'autres applications .NET ?**  
+Absolument ! Aspose.Slides s'intègre parfaitement à divers projets .NET, améliorant ainsi des fonctionnalités telles que les systèmes de reporting automatisés et les outils pédagogiques.
 
-4. **Comment appliquer différentes couleurs à plusieurs formes sur une diapositive ?**
-   - Parcourez chaque forme dans une diapositive, en appliquant des remplissages de couleurs uniques selon vos besoins à l'aide de boucles et de conditions.
+**Que faire si je rencontre une erreur lors de l’enregistrement de la présentation ?**  
+Assurez-vous que le chemin d'accès à votre fichier est valide et accessible. Vérifiez que les autorisations d'écriture sont suffisantes dans le répertoire spécifié.
 
-5. **Existe-t-il un support pour les remplissages en dégradé ou en motif avec Aspose.Slides ?**
-   - Oui ! Explorer `FillType.Gradient` ou `FillType.Pattern` pour appliquer des styles de remplissage plus complexes au-delà des couleurs unies.
+**Comment appliquer différentes couleurs à plusieurs formes sur une diapositive ?**  
+Parcourez chaque forme dans une diapositive, en appliquant des remplissages de couleurs uniques selon vos besoins à l'aide de boucles et de conditions.
+
+**Existe-t-il un support pour les remplissages en dégradé ou en motif avec Aspose.Slides ?**  
+Oui ! Explorer `FillType.Gradient` ou `FillType.Pattern` pour appliquer des styles de remplissage plus complexes au-delà des couleurs unies.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -119,16 +119,21 @@ tym samouczku dowiedziałeś się, jak konwertować pliki PowerPoint do formatu 
 Gotowy, aby rozpocząć swoją podróż konwersji? Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak rozwiązać problemy, jeśli ścieżki plików są nieprawidłowe?**
-   - Upewnij się, że katalogi istnieją i dla przejrzystości użyj ścieżek bezwzględnych.
-2. **Czy mogę konwertować wiele plików PPT jednocześnie za pomocą Aspose.Slides?**
-   - Tak, należy przejść przez listę nazw plików i zastosować proces konwersji do każdej z nich.
-3. **Czy istnieje ograniczenie rozmiaru prezentacji, które można przekonwertować?**
-   - Aspose.Slides dobrze radzi sobie z dużymi plikami, jednak wydajność może się różnić w zależności od zasobów systemowych.
-4. **Do jakich formatów innych niż XPS mogę konwertować prezentacje PPT za pomocą Aspose.Slides?**
-   - Można również eksportować do formatów PDF, obrazów (JPEG, PNG) i innych.
-5. **Gdzie znajdę zaawansowane funkcje Aspose.Slides?**
-   - Odkryj [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe przewodniki dotyczące dodatkowych funkcjonalności.
+
+**Jak rozwiązać problemy, jeśli ścieżki plików są nieprawidłowe?**  
+Upewnij się, że katalogi istnieją i dla przejrzystości użyj ścieżek bezwzględnych.
+
+**Czy mogę konwertować wiele plików PPT jednocześnie za pomocą Aspose.Slides?**  
+Tak, należy przejść przez listę nazw plików i zastosować proces konwersji do każdej z nich.
+
+**Czy istnieje ograniczenie rozmiaru prezentacji, które można przekonwertować?**  
+Aspose.Slides dobrze radzi sobie z dużymi plikami, jednak wydajność może się różnić w zależności od zasobów systemowych.
+
+**Do jakich formatów innych niż XPS mogę konwertować prezentacje PPT za pomocą Aspose.Slides?**  
+Można również eksportować do formatów PDF, obrazów (JPEG, PNG) i innych.
+
+**Gdzie znajdę zaawansowane funkcje Aspose.Slides?**  
+Odkryj [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe przewodniki dotyczące dodatkowych funkcjonalności.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

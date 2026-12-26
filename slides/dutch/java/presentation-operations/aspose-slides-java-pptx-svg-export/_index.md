@@ -146,15 +146,21 @@ In deze tutorial hebben we behandeld hoe je een PPTX-presentatie laadt en dia's 
 - Experimenteer met verschillende SVG-opties om de uitvoer aan te passen.
 Klaar om dieper te duiken? Implementeer deze oplossingen in uw projecten en deel uw ervaringen!
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Aspose.Slides voor Java is een krachtige bibliotheek die is ontworpen voor het beheren van presentaties, waarmee gebruikers PowerPoint-bestanden kunnen maken, wijzigen en converteren binnen Java-toepassingen.
-2. **Kan ik PPTX-bestanden laden vanaf een online bron?**
-   - Ja, u kunt de inhoud van het bestand streamen als uw applicatie dit ondersteunt. Zorg ervoor dat netwerkbronnen en uitzonderingen op de juiste manier worden verwerkt.
-3. **Hoe exporteer ik meerdere dia's naar SVG?**
-   - Herhaal over `pres.getSlides()` en bel `writeAsSvg` voor elke dia binnen een lus.
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Slides?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, licentiefouten (zorg ervoor dat uw licentie correct is ingesteld) of compatibiliteitsproblemen met de Java-versie.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, u kunt via de community en professionele ondersteuning toegang krijgen tot [Aspose-forum](https://forum.aspose.com/c/slides/11).
+
+**Wat is Aspose.Slides?**  
+Aspose.Slides voor Java is een krachtige bibliotheek die is ontworpen voor het beheren van presentaties, waarmee gebruikers PowerPoint-bestanden kunnen maken, wijzigen en converteren binnen Java-toepassingen.
+
+**Kan ik PPTX-bestanden laden vanaf een online bron?**  
+Ja, u kunt de inhoud van het bestand streamen als uw applicatie dit ondersteunt. Zorg ervoor dat netwerkbronnen en uitzonderingen op de juiste manier worden verwerkt.
+
+**Hoe exporteer ik meerdere dia's naar SVG?**  
+Herhaal over `pres.getSlides()` en bel `writeAsSvg` voor elke dia binnen een lus.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Slides?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, licentiefouten (zorg ervoor dat uw licentie correct is ingesteld) of compatibiliteitsproblemen met de Java-versie.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, u kunt via de community en professionele ondersteuning toegang krijgen tot [Aspose-forum](https://forum.aspose.com/c/slides/11).
+
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

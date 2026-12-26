@@ -148,20 +148,20 @@ Per migliorare ulteriormente le tue capacità di presentazione, valuta la possib
 
 ## Sezione FAQ
 
-1. **Cosa sono le diapositive master?**
-   - Le diapositive master fungono da modelli che definiscono il design e il layout utilizzati in una presentazione PowerPoint.
+**Cosa sono le diapositive master?**  
+Le diapositive master fungono da modelli che definiscono il design e il layout utilizzati in una presentazione PowerPoint.
 
-2. **Come posso richiedere una licenza per Aspose.Slides?**
-   - Per applicare il file di licenza acquistato o di prova, seguire i passaggi descritti nella sezione "Configurazione di Aspose.Slides per .NET".
+**Come posso richiedere una licenza per Aspose.Slides?**  
+Per applicare il file di licenza acquistato o di prova, seguire i passaggi descritti nella sezione "Configurazione di Aspose.Slides per .NET".
 
-3. **Questa ottimizzazione può migliorare i tempi di caricamento?**
-   - Sì, la rimozione dei contenuti inutilizzati riduce le dimensioni del file e può comportare tempi di caricamento più rapidi durante le presentazioni.
+**Questa ottimizzazione può migliorare i tempi di caricamento?**  
+Sì, la rimozione dei contenuti inutilizzati riduce le dimensioni del file e può comportare tempi di caricamento più rapidi durante le presentazioni.
 
-4. **È sicuro rimuovere automaticamente le diapositive master?**
-   - Aspose.Slides garantisce che vengano rimosse solo le diapositive master realmente inutilizzate, salvaguardando l'integrità della presentazione.
+**È sicuro rimuovere automaticamente le diapositive master?**  
+Aspose.Slides garantisce che vengano rimosse solo le diapositive master realmente inutilizzate, salvaguardando l'integrità della presentazione.
 
-5. **Come posso gestire presentazioni di grandi dimensioni con molte diapositive?**
-   - Si consiglia di suddividere le presentazioni di grandi dimensioni in segmenti più piccoli o di ottimizzarle in modo incrementale per gestire efficacemente l'utilizzo delle risorse.
+**Come posso gestire presentazioni di grandi dimensioni con molte diapositive?**  
+Si consiglia di suddividere le presentazioni di grandi dimensioni in segmenti più piccoli o di ottimizzarle in modo incrementale per gestire efficacemente l'utilizzo delle risorse.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

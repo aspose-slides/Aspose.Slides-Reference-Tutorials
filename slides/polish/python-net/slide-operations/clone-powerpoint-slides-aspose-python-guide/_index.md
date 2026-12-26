@@ -145,16 +145,20 @@ Rozważ zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Slides, takimi ja
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint w języku Python.
-2. **Jak uzyskać licencję na Aspose.Slides?**
-   - Zacznij od bezpłatnego okresu próbnego, poproś o tymczasową licencję lub kup licencję dostosowaną do Twoich potrzeb.
-3. **Czy mogę klonować wiele slajdów jednocześnie?**
-   - Tak, przejrzyj kolekcję slajdów i użyj `insert_clone` dla każdego żądanego slajdu.
-4. **Co zrobić, jeśli sklonowany slajd nie pojawi się w oczekiwanym miejscu?**
-   - Sprawdź, czy używasz indeksowania od zera podczas określania pozycji.
-5. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Tak, obsługuje szeroką gamę formatów PowerPoint.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint w języku Python.
+
+**Jak uzyskać licencję na Aspose.Slides?**  
+Zacznij od bezpłatnego okresu próbnego, poproś o tymczasową licencję lub kup licencję dostosowaną do Twoich potrzeb.
+
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Tak, przejrzyj kolekcję slajdów i użyj `insert_clone` dla każdego żądanego slajdu.
+
+**Co zrobić, jeśli sklonowany slajd nie pojawi się w oczekiwanym miejscu?**  
+Sprawdź, czy używasz indeksowania od zera podczas określania pozycji.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Tak, obsługuje szeroką gamę formatów PowerPoint.
 
 ## Zasoby
 

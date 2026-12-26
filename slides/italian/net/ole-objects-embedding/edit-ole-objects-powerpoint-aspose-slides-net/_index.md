@@ -180,16 +180,21 @@ Seguendo questa guida, hai imparato come estrarre, modificare e aggiornare ogget
 I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanzate di Aspose.Slides o l'integrazione di queste funzionalità in flussi di lavoro di automazione più ampi.
 
 ## Sezione FAQ
-1. **Che cos'è un oggetto OLE?**
-   - Un oggetto OLE consente di incorporare oggetti come fogli di calcolo Excel nelle diapositive di PowerPoint, facilitando presentazioni interattive e dinamiche.
-2. **Posso modificare più oggetti OLE in una singola presentazione?**
-   - Sì, è possibile scorrere tutte le diapositive e le forme per individuare e modificare ogni oggetto OLE incorporato in base alle proprie esigenze.
-3. **Cosa succede se i dati incorporati non sono un file Excel?**
-   - Aspose.Slides supporta vari tipi di file; assicurarsi di utilizzare la libreria appropriata (ad esempio, Aspose.Words per i documenti Word).
-4. **Come posso gestire presentazioni di grandi dimensioni con molti oggetti OLE?**
-   - Ottimizzare l'utilizzo della memoria e prendere in considerazione l'elaborazione in batch per mantenere le prestazioni dell'applicazione.
-5. **Sono supportati altri formati di PowerPoint?**
-   - Sì, Aspose.Slides supporta vari formati, tra cui PPTX, PPTM e altri; per i dettagli, consultare la documentazione.
+
+**Che cos'è un oggetto OLE?**  
+Un oggetto OLE consente di incorporare oggetti come fogli di calcolo Excel nelle diapositive di PowerPoint, facilitando presentazioni interattive e dinamiche.
+
+**Posso modificare più oggetti OLE in una singola presentazione?**  
+Sì, è possibile scorrere tutte le diapositive e le forme per individuare e modificare ogni oggetto OLE incorporato in base alle proprie esigenze.
+
+**Cosa succede se i dati incorporati non sono un file Excel?**  
+Aspose.Slides supporta vari tipi di file; assicurarsi di utilizzare la libreria appropriata (ad esempio, Aspose.Words per i documenti Word).
+
+**Come posso gestire presentazioni di grandi dimensioni con molti oggetti OLE?**  
+Ottimizzare l'utilizzo della memoria e prendere in considerazione l'elaborazione in batch per mantenere le prestazioni dell'applicazione.
+
+**Sono supportati altri formati di PowerPoint?**  
+Sì, Aspose.Slides supporta vari formati, tra cui PPTX, PPTM e altri; per i dettagli, consultare la documentazione.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/net/)

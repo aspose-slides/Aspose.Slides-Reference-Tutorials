@@ -177,16 +177,20 @@ Prochaines étapes ? Essayez d'intégrer ces compétences à vos projets ou exp
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de formater du texte dans PowerPoint à l’aide de Python ?**
-   - Utilisez Aspose.Slides pour un contrôle précis du formatage des paragraphes et des puces.
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Courir `pip install aspose.slides` dans votre terminal ou invite de commande.
-3. **Puis-je personnaliser les symboles de puces avec Aspose.Slides ?**
-   - Oui, utilisez le `bullet.char` attribut pour définir des symboles personnalisés.
-4. **Que dois-je prendre en compte pour les performances lors de l’utilisation d’Aspose.Slides ?**
-   - Optimisez l’utilisation des ressources et suivez les pratiques de gestion de la mémoire Python.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés.
+**Quelle est la meilleure façon de formater du texte dans PowerPoint à l’aide de Python ?**  
+Utilisez Aspose.Slides pour un contrôle précis du formatage des paragraphes et des puces.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Courir `pip install aspose.slides` dans votre terminal ou invite de commande.
+
+**Puis-je personnaliser les symboles de puces avec Aspose.Slides ?**  
+Oui, utilisez le `bullet.char` attribut pour définir des symboles personnalisés.
+
+**Que dois-je prendre en compte pour les performances lors de l’utilisation d’Aspose.Slides ?**  
+Optimisez l’utilisation des ressources et suivez les pratiques de gestion de la mémoire Python.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés.
 
 ## Ressources
 

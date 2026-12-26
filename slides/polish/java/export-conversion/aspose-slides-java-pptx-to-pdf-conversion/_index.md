@@ -127,16 +127,21 @@ Poznaj więcej funkcji Aspose.Slides, takich jak manipulacja slajdami lub dodawa
 **Wezwanie do działania**: Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie i podziel się swoimi doświadczeniami!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć pracę z Aspose.Slides Java?**
-   - Zacznij od skonfigurowania biblioteki jako zależności w projekcie Java.
-2. **Czy mogę konwertować prezentacje do formatów innych niż PDF?**
-   - Tak, Aspose.Slides obsługuje różne formaty, w tym obrazy i różne typy dokumentów.
-3. **Jakie są najczęstsze problemy przy konwersji do formatu PDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia do katalogów.
-4. **Czy można przeprowadzić konwersję zbiorczą wielu prezentacji jednocześnie?**
-   - Oczywiście! Możesz przejść przez katalog prezentacji i zastosować proces konwersji do każdej z nich.
-5. **Jak mogę mieć pewność, że moje przekonwertowane pliki PDF zachowają jakość?**
-   - Upewnij się, że Twoje prezentacje źródłowe są poprawnie sformatowane i użyj odpowiednich opcji zapisu udostępnianych przez Aspose.Slides.
+
+**Jak rozpocząć pracę z Aspose.Slides Java?**  
+Zacznij od skonfigurowania biblioteki jako zależności w projekcie Java.
+
+**Czy mogę konwertować prezentacje do formatów innych niż PDF?**  
+Tak, Aspose.Slides obsługuje różne formaty, w tym obrazy i różne typy dokumentów.
+
+**Jakie są najczęstsze problemy przy konwersji do formatu PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia do katalogów.
+
+**Czy można przeprowadzić konwersję zbiorczą wielu prezentacji jednocześnie?**  
+Oczywiście! Możesz przejść przez katalog prezentacji i zastosować proces konwersji do każdej z nich.
+
+**Jak mogę mieć pewność, że moje przekonwertowane pliki PDF zachowają jakość?**  
+Upewnij się, że Twoje prezentacje źródłowe są poprawnie sformatowane i użyj odpowiednich opcji zapisu udostępnianych przez Aspose.Slides.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

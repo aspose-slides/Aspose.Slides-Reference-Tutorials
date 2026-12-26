@@ -163,20 +163,20 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve başvurunuzu yapmak için talimatları izleyin.
-   
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz ancak sınırlı işlevselliğe sahip olacaksınız.
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve başvurunuzu yapmak için talimatları izleyin.
 
-3. **Not slaytlarını özelleştirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sunum dosya yolunuzun doğru olduğundan emin olun; eksik dizinler veya yanlış izinler olup olmadığını kontrol edin.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz ancak sınırlı işlevselliğe sahip olacaksınız.
 
-4. **Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-   - Sunumları çeşitli platformlardan birbirine bağlamak ve düzenlemek için kütüphanenin kapsamlı API'sini kullanın.
-   
-5. **Python projelerinde Aspose.Slides'ı kullanmak için en iyi uygulamalar nelerdir?**
-   - Kaynakları akıllıca yönetin, sunum nesnelerini derhal kapatın ve betiğinizin istisnaları zarif bir şekilde ele aldığından emin olun.
+**Not slaytlarını özelleştirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Sunum dosya yolunuzun doğru olduğundan emin olun; eksik dizinler veya yanlış izinler olup olmadığını kontrol edin.
+
+**Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+Sunumları çeşitli platformlardan birbirine bağlamak ve düzenlemek için kütüphanenin kapsamlı API'sini kullanın.
+
+**Python projelerinde Aspose.Slides'ı kullanmak için en iyi uygulamalar nelerdir?**  
+Kaynakları akıllıca yönetin, sunum nesnelerini derhal kapatın ve betiğinizin istisnaları zarif bir şekilde ele aldığından emin olun.
 
 ## Kaynaklar
 

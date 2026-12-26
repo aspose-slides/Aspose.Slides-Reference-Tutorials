@@ -112,16 +112,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chia văn b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để chia văn bản thành nhiều hơn hai cột?**
-   - Điều chỉnh các thông số trong `SplitTextByColumns()` để chỉ định số cột mong muốn.
-2. **Điều gì xảy ra nếu hình dạng của tôi không phải là AutoShape?**
-   - Đảm bảo bạn đang truy cập vào một hình dạng hỗ trợ khung văn bản, như `AutoShape`.
-3. **Tôi có thể sử dụng tính năng này trong bài thuyết trình do người khác tạo không?**
-   - Có, miễn là bạn có quyền chỉnh sửa và lưu chúng.
-4. **Những lỗi thường gặp khi sử dụng Aspose.Slides cho .NET là gì?**
-   - Các vấn đề thường bao gồm thiếu sự phụ thuộc hoặc đường dẫn tệp không chính xác. Đảm bảo môi trường của bạn được thiết lập đúng.
-5. **Aspose.Slides có miễn phí sử dụng trong các dự án thương mại không?**
-   - Mặc dù có bản dùng thử miễn phí nhưng bạn vẫn cần phải có giấy phép để sử dụng cho mục đích thương mại.
+**Làm thế nào để chia văn bản thành nhiều hơn hai cột?**  
+Điều chỉnh các thông số trong `SplitTextByColumns()` để chỉ định số cột mong muốn.
+
+**Điều gì xảy ra nếu hình dạng của tôi không phải là AutoShape?**  
+Đảm bảo bạn đang truy cập vào một hình dạng hỗ trợ khung văn bản, như `AutoShape`.
+
+**Tôi có thể sử dụng tính năng này trong bài thuyết trình do người khác tạo không?**  
+Có, miễn là bạn có quyền chỉnh sửa và lưu chúng.
+
+**Những lỗi thường gặp khi sử dụng Aspose.Slides cho .NET là gì?**  
+Các vấn đề thường bao gồm thiếu sự phụ thuộc hoặc đường dẫn tệp không chính xác. Đảm bảo môi trường của bạn được thiết lập đúng.
+
+**Aspose.Slides có miễn phí sử dụng trong các dự án thương mại không?**  
+Mặc dù có bản dùng thử miễn phí nhưng bạn vẫn cần phải có giấy phép để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 

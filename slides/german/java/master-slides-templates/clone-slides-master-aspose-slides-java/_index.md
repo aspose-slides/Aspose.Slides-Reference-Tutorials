@@ -154,16 +154,21 @@ Mit dieser Anleitung können Sie Folien und ihre Masterlayouts mit Aspose.Slides
 Sind Sie bereit, diese Lösung zu implementieren? Richten Sie Aspose.Slides noch heute in Ihrem Projekt ein!
 
 ## FAQ-Bereich
-1. **Welche Java-Version ist für Aspose.Slides mindestens erforderlich?**
-   - Aspose.Slides für Java erfordert JDK 7 oder höher.
-2. **Kann ich mehrere Folien gleichzeitig klonen?**
-   - Ja, Sie können die Foliensammlung durchlaufen und jede nach Bedarf klonen.
-3. **Wie gehe ich mit Ausnahmen beim Klonen um?**
-   - Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich klonen kann?**
-   - Die einzige Einschränkung ist der verfügbare Speicher Ihres Systems; größere Präsentationen erfordern mehr Ressourcen.
-5. **Kann Aspose.Slides kommerziell genutzt werden?**
-   - Ja, nach dem Erwerb einer kommerziellen Lizenz von Aspose.
+
+**Welche Java-Version ist für Aspose.Slides mindestens erforderlich?**  
+Aspose.Slides für Java erfordert JDK 7 oder höher.
+
+**Kann ich mehrere Folien gleichzeitig klonen?**  
+Ja, Sie können die Foliensammlung durchlaufen und jede nach Bedarf klonen.
+
+**Wie gehe ich mit Ausnahmen beim Klonen um?**  
+Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich klonen kann?**  
+Die einzige Einschränkung ist der verfügbare Speicher Ihres Systems; größere Präsentationen erfordern mehr Ressourcen.
+
+**Kann Aspose.Slides kommerziell genutzt werden?**  
+Ja, nach dem Erwerb einer kommerziellen Lizenz von Aspose.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

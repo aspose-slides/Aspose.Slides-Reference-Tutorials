@@ -117,16 +117,21 @@ Agora você tem um conhecimento sólido de como dividir texto em colunas usando 
 Pronto para implementar esta solução? Experimente e veja a diferença no seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca que permite a manipulação de apresentações do PowerPoint programaticamente.
-2. **Como lidar com arquivos grandes de forma eficiente?**
-   - Processe os slides de forma incremental e utilize operações em lote sempre que possível.
-3. **Posso personalizar a largura das colunas ao dividir o texto?**
-   - Atualmente, o foco está na distribuição de conteúdo; ajustes manuais podem ser necessários após a divisão.
-4. **O Aspose.Slides é compatível com todas as versões do PowerPoint?**
-   - Sim, ele suporta uma ampla variedade de formatos e versões.
-5. **Onde posso encontrar mais recursos para o Aspose.Slides?**
-   - Verifique o [documentação oficial](https://reference.aspose.com/slides/python-net/) e fóruns de suporte.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca que permite a manipulação de apresentações do PowerPoint programaticamente.
+
+**Como lidar com arquivos grandes de forma eficiente?**  
+Processe os slides de forma incremental e utilize operações em lote sempre que possível.
+
+**Posso personalizar a largura das colunas ao dividir o texto?**  
+Atualmente, o foco está na distribuição de conteúdo; ajustes manuais podem ser necessários após a divisão.
+
+**O Aspose.Slides é compatível com todas as versões do PowerPoint?**  
+Sim, ele suporta uma ampla variedade de formatos e versões.
+
+**Onde posso encontrar mais recursos para o Aspose.Slides?**  
+Verifique o [documentação oficial](https://reference.aspose.com/slides/python-net/) e fóruns de suporte.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

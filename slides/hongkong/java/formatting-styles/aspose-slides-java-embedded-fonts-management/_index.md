@@ -164,20 +164,20 @@ ImageIO.write(image, "PNG", new File("path/to/your/picture1_out.png"));
 
 ## 常見問題部分
 
-1. **如何一次刪除多種字體？**
-   - 循環遍歷 `embeddedFonts` 數組和調用 `removeEmbeddedFont()` 對於您想要刪除的每種字體。
+**如何一次刪除多種字體？**  
+循環遍歷 `embeddedFonts` 數組和調用 `removeEmbeddedFont()` 對於您想要刪除的每種字體。
 
-2. **我可以使用 PNG 以外的格式渲染投影片嗎？**
-   - 是的，Aspose.Slides 支援各種影像格式，如 JPEG、BMP、GIF 等。使用 `ImageIO.write(image, "FORMAT", file)` 使用所需的格式字串。
+**我可以使用 PNG 以外的格式渲染投影片嗎？**  
+是的，Aspose.Slides 支援各種影像格式，如 JPEG、BMP、GIF 等。使用 `ImageIO.write(image, "FORMAT", file)` 使用所需的格式字串。
 
-3. **如果在我的簡報中找不到「Calibri」怎麼辦？**
-   - 程式碼將直接跳過刪除步驟並繼續執行而不會出現錯誤。
+**如果在我的簡報中找不到「Calibri」怎麼辦？**  
+程式碼將直接跳過刪除步驟並繼續執行而不會出現錯誤。
 
-4. **渲染投影片時如何確保影像的高品質？**
-   - 調整 `Dimension` 傳遞給的值 `getThumbnail()` 以獲得更高解析度的輸出。
+**渲染投影片時如何確保影像的高品質？**  
+調整 `Dimension` 傳遞給的值 `getThumbnail()` 以獲得更高解析度的輸出。
 
-5. **Aspose.Slides 設定中有哪些常見問題？**
-   - 確保您的 JDK 版本與依賴項中的分類器匹配，並驗證程式碼片段中的所有路徑都已正確設定。
+**Aspose.Slides 設定中有哪些常見問題？**  
+確保您的 JDK 版本與依賴項中的分類器匹配，並驗證程式碼片段中的所有路徑都已正確設定。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)

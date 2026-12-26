@@ -153,16 +153,20 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć rozwiązanie w 
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Java?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint, umożliwiająca wykrywanie formatu, tworzenie i edycję slajdów.
-2. **Jak sprawdzić, czy mój plik PowerPoint jest zgodny ze starszymi wersjami przy użyciu Java?**
-   - Użyj `PresentationFactory` aby pobrać format ładowania pliku i porównać go ze starymi, znanymi formatami, takimi jak PPT95.
-3. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, dzięki zarządzaniu wykorzystaniem pamięci i przetwarzaniu plików w partiach można wydajnie obsługiwać duże prezentacje.
-4. **Czy istnieje darmowy sposób wypróbowania Aspose.Slides dla Java?**
-   - Możesz pobrać bezpłatną wersję próbną lub uzyskać tymczasową licencję, aby zapoznać się z jej funkcjami bez konieczności dokonywania zakupu.
-5. **Jak zintegrować Aspose.Slides z istniejącym projektem Java?**
-   - Dodaj bibliotekę jako zależność za pomocą Maven, Gradle lub bezpośredniego pobrania i odpowiednio skonfiguruj swoje środowisko.
+**Do czego służy Aspose.Slides for Java?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint, umożliwiająca wykrywanie formatu, tworzenie i edycję slajdów.
+
+**Jak sprawdzić, czy mój plik PowerPoint jest zgodny ze starszymi wersjami przy użyciu Java?**  
+Użyj `PresentationFactory` aby pobrać format ładowania pliku i porównać go ze starymi, znanymi formatami, takimi jak PPT95.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, dzięki zarządzaniu wykorzystaniem pamięci i przetwarzaniu plików w partiach można wydajnie obsługiwać duże prezentacje.
+
+**Czy istnieje darmowy sposób wypróbowania Aspose.Slides dla Java?**  
+Możesz pobrać bezpłatną wersję próbną lub uzyskać tymczasową licencję, aby zapoznać się z jej funkcjami bez konieczności dokonywania zakupu.
+
+**Jak zintegrować Aspose.Slides z istniejącym projektem Java?**  
+Dodaj bibliotekę jako zależność za pomocą Maven, Gradle lub bezpośredniego pobrania i odpowiednio skonfiguruj swoje środowisko.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

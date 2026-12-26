@@ -148,16 +148,21 @@ You've now mastered the basics of creating, modifying, and saving SmartArt in pr
 **Next Steps:** Explore additional features of Aspose.Slides to enhance your presentations even more!
 
 ## FAQ Section
-1. **Can I add SmartArt to a new slide?**
-   - Yes, you can create a new slide and then add SmartArt as demonstrated above.
-2. **What are the different layout types available for SmartArt?**
-   - Aspose.Slides offers various layouts like BasicBlockList, BasicProcess, etc.
-3. **How do I ensure my presentation file is saved correctly?**
-   - Always use `presentation.save(outputPath, SaveFormat.Pptx);` with a valid path and format.
-4. **What should I do if SmartArt isn't appearing in my slide?**
-   - Double-check the dimensions and positions; ensure they're within your slide's boundaries.
-5. **How can I learn more about Aspose.Slides features?**
-   - Visit their [official documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and examples.
+
+**Can I add SmartArt to a new slide?**  
+Yes, you can create a new slide and then add SmartArt as demonstrated above.
+
+**What are the different layout types available for SmartArt?**  
+Aspose.Slides offers various layouts like BasicBlockList, BasicProcess, etc.
+
+**How do I ensure my presentation file is saved correctly?**  
+Always use `presentation.save(outputPath, SaveFormat.Pptx);` with a valid path and format.
+
+**What should I do if SmartArt isn't appearing in my slide?**  
+Double-check the dimensions and positions; ensure they're within your slide's boundaries.
+
+**How can I learn more about Aspose.Slides features?**  
+Visit their [official documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and examples.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

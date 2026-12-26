@@ -91,16 +91,22 @@ Opanowałeś tworzenie i formatowanie wykresów z precyzją przy użyciu Aspose.
 - Poznaj dodatkowe opcje formatowania dostępne w Aspose.Slides.
 Gotowy, aby to wypróbować? Wdróż te techniki w swojej następnej prezentacji i zobacz, jak Twoje dane ożywają!
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj polecenia: `pip install aspose.slides`.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na rozszerzoną funkcjonalność.
-3. **Jakie typy wykresów są obsługiwane?**
-   - Różne typy, w tym liniowy, słupkowy, kołowy i inne.
-4. **Jak sformatować liczby na wykresach?**
-   - Użyj `number_format_of_values` atrybut umożliwiający ustawienie precyzji.
-5. **Czy Aspose.Slides nadaje się do dużych prezentacji?**
-   - Tak, jest on zaprojektowany z myślą o wydajności nawet w przypadku dużej ilości danych.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj polecenia: `pip install aspose.slides`.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na rozszerzoną funkcjonalność.
+
+**Jakie typy wykresów są obsługiwane?**  
+Różne typy, w tym liniowy, słupkowy, kołowy i inne.
+
+**Jak sformatować liczby na wykresach?**  
+Użyj `number_format_of_values` atrybut umożliwiający ustawienie precyzji.
+
+**Czy Aspose.Slides nadaje się do dużych prezentacji?**  
+Tak, jest on zaprojektowany z myślą o wydajności nawet w przypadku dużej ilości danych.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)
 - [Pobierać](https://releases.aspose.com/slides/python-net/)

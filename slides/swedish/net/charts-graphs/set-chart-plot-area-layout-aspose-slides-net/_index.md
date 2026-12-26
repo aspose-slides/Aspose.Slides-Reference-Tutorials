@@ -125,16 +125,21 @@ Du har lärt dig hur du ställer in layouten för ett diagrams plottområde i Po
 För att utforska Aspose.Slides funktioner ytterligare, överväg att experimentera med ytterligare diagramtyper eller integrera din lösning i större projekt. Möjligheterna är oändliga!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides utan en kommersiell licens?**
-   - Ja, du kan börja med en gratis provperiod för att testa funktionerna.
-2. **Vilka format stöder Aspose.Slides?**
-   - Förutom PowerPoint-filer stöder den andra format som PDF och SVG.
-3. **Stöds .NET Core av Aspose.Slides?**
-   - Absolut, Aspose.Slides är kompatibel med både .NET Framework och .NET Core.
-4. **Hur kan jag justera diagramtypen i min presentation?**
-   - Använda `ChartType` uppräkning för att ange olika diagramstilar när du lägger till ett nytt diagram.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/slides/net/) och utforska communityforum för kodexempel.
+
+**Kan jag använda Aspose.Slides utan en kommersiell licens?**  
+Ja, du kan börja med en gratis provperiod för att testa funktionerna.
+
+**Vilka format stöder Aspose.Slides?**  
+Förutom PowerPoint-filer stöder den andra format som PDF och SVG.
+
+**Stöds .NET Core av Aspose.Slides?**  
+Absolut, Aspose.Slides är kompatibel med både .NET Framework och .NET Core.
+
+**Hur kan jag justera diagramtypen i min presentation?**  
+Använda `ChartType` uppräkning för att ange olika diagramstilar när du lägger till ett nytt diagram.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**  
+Besök [officiell dokumentation](https://reference.aspose.com/slides/net/) och utforska communityforum för kodexempel.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

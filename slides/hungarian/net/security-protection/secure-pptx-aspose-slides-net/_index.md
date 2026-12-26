@@ -142,16 +142,21 @@ Következő lépésként érdemes lehet az Aspose.Slides speciális funkcióit i
 **Cselekvésre ösztönzés**: Alkalmazza ezeket a biztonsági intézkedéseket a jelenlegi projektjeiben még ma, és figyelje meg a különbséget!
 
 ## GYIK szekció
-1. **Hogyan frissíthetek egy meglévő prezentációt jelszóval?**
-   - Töltsd be a prezentációt az Aspose.Slides segítségével, alkalmazd a `Encrypt` metódust, majd mentsd el.
-2. **Eltávolíthatom a jelszóvédelmet a dokumentum tulajdonságai közül?**
-   - Igen, használd a `DecryptDocumentProperties` Jelszóvédelem eltávolításának módja.
-3. **Milyen gyakori problémák merülnek fel prezentációk mentésekor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy az engedélyek be vannak állítva a fájlok írásához.
-4. **Az Aspose.Slides kompatibilis az összes .NET verzióval?**
-   - Több .NET keretrendszert is támogat, beleértve a .NET Core-t és a .NET 5+-t.
-5. **Hogyan javíthatom ki a prezentációimban előforduló titkosítási hibákat?**
-   - Ellenőrizd, hogy a jelszó helyes-e, és nincsenek-e elgépelések vagy szintaktikai hibák a kódodban.
+
+**Hogyan frissíthetek egy meglévő prezentációt jelszóval?**  
+Töltsd be a prezentációt az Aspose.Slides segítségével, alkalmazd a `Encrypt` metódust, majd mentsd el.
+
+**Eltávolíthatom a jelszóvédelmet a dokumentum tulajdonságai közül?**  
+Igen, használd a `DecryptDocumentProperties` Jelszóvédelem eltávolításának módja.
+
+**Milyen gyakori problémák merülnek fel prezentációk mentésekor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy az engedélyek be vannak állítva a fájlok írásához.
+
+**Az Aspose.Slides kompatibilis az összes .NET verzióval?**  
+Több .NET keretrendszert is támogat, beleértve a .NET Core-t és a .NET 5+-t.
+
+**Hogyan javíthatom ki a prezentációimban előforduló titkosítási hibákat?**  
+Ellenőrizd, hogy a jelszó helyes-e, és nincsenek-e elgépelések vagy szintaktikai hibák a kódodban.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)

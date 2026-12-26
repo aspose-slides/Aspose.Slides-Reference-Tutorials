@@ -128,20 +128,21 @@ Mostanra már alaposan ismerned kell az Aspose.Slides Python használatát a Pow
 Próbáld ki ezeket a technikákat a következő projektedben, és tárj fel új lehetőségeket a PowerPoint automatizálásával!
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagyméretű prezentációk kezelésének?**
-   - Csak a szükséges diákat töltse be, és használjon hatékony adatfeldolgozási módszereket.
 
-2. **Lekérhetek értékeket több táblázatból egy prezentációban?**
-   - Igen, ismételje meg az egyes diákat és azok alakzatait több táblázat eléréséhez.
+**Mi a legjobb módja a nagyméretű prezentációk kezelésének?**  
+Csak a szükséges diákat töltse be, és használjon hatékony adatfeldolgozási módszereket.
 
-3. **Hogyan biztosíthatom, hogy a táblázat alakja helyesen legyen azonosítva?**
-   - Használd a `shape.type` attribútumot, hogy a formázás elérése előtt ellenőrizze, hogy táblázatról van-e szó.
+**Lekérhetek értékeket több táblázatból egy prezentációban?**  
+Igen, ismételje meg az egyes diákat és azok alakzatait több táblázat eléréséhez.
 
-4. **Mit tegyek, ha hibákat tapasztalok a formátumértékek lekérésekor?**
-   - Ellenőrizd a prezentációs útvonalat, és győződj meg arról, hogy vannak-e táblázatok a diákon.
+**Hogyan biztosíthatom, hogy a táblázat alakja helyesen legyen azonosítva?**  
+Használd a `shape.type` attribútumot, hogy a formázás elérése előtt ellenőrizze, hogy táblázatról van-e szó.
 
-5. **Van-e korlátozás arra vonatkozóan, hogy hány táblát dolgozhatok fel egyszerre?**
-   - A korlátot általában az elérhető rendszererőforrások határozzák meg, ezért ennek megfelelően optimalizáljon.
+**Mit tegyek, ha hibákat tapasztalok a formátumértékek lekérésekor?**  
+Ellenőrizd a prezentációs útvonalat, és győződj meg arról, hogy vannak-e táblázatok a diákon.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány táblát dolgozhatok fel egyszerre?**  
+A korlátot általában az elérhető rendszererőforrások határozzák meg, ezért ennek megfelelően optimalizáljon.
 
 ## Erőforrás
 - [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

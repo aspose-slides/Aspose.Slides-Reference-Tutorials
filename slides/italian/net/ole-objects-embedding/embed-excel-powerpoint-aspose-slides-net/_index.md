@@ -147,20 +147,20 @@ Seguendo questo tutorial, hai imparato come incorporare frame di oggetti OLE nel
 
 ## Sezione FAQ
 
-1. **Quali formati di file sono supportati per l'incorporamento come oggetti OLE?**
-   - I formati comunemente supportati includono Excel, documenti Word, PDF, ecc.
+**Quali formati di file sono supportati per l'incorporamento come oggetti OLE?**  
+I formati comunemente supportati includono Excel, documenti Word, PDF, ecc.
 
-2. **Come posso aggiornare dinamicamente l'oggetto incorporato?**
-   - È possibile reincorporare una versione aggiornata del file sostituendo la cornice dell'oggetto OLE esistente.
+**Come posso aggiornare dinamicamente l'oggetto incorporato?**  
+È possibile reincorporare una versione aggiornata del file sostituendo la cornice dell'oggetto OLE esistente.
 
-3. **Posso incorporare più oggetti OLE in una singola diapositiva?**
-   - Sì, puoi aggiungere più frame chiamando `AddOleObjectFrame` per ogni oggetto.
+**Posso incorporare più oggetti OLE in una singola diapositiva?**  
+Sì, puoi aggiungere più frame chiamando `AddOleObjectFrame` per ogni oggetto.
 
-4. **Cosa succede se il file Excel di origine viene modificato dopo l'incorporamento?**
-   - Le modifiche apportate al file sorgente non verranno applicate a meno che PowerPoint non venga aggiornato con la nuova versione del file.
+**Cosa succede se il file Excel di origine viene modificato dopo l'incorporamento?**  
+Le modifiche apportate al file sorgente non verranno applicate a meno che PowerPoint non venga aggiornato con la nuova versione del file.
 
-5. **Esiste un limite alla dimensione dei file che posso incorporare utilizzando Aspose.Slides?**
-   - Sebbene non ci siano limiti rigorosi, i file di grandi dimensioni possono influire sulle prestazioni e, se possibile, dovrebbero essere ottimizzati.
+**Esiste un limite alla dimensione dei file che posso incorporare utilizzando Aspose.Slides?**  
+Sebbene non ci siano limiti rigorosi, i file di grandi dimensioni possono influire sulle prestazioni e, se possibile, dovrebbero essere ottimizzati.
 
 ## Risorse
 

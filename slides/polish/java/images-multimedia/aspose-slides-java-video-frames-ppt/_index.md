@@ -171,16 +171,20 @@ Opanowałeś już podstawy dodawania ramek wideo do prezentacji PowerPoint za po
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Slides w moim pierwszym projekcie?**
-   - Użyj Maven lub Gradle, aby uwzględnić bibliotekę w zależnościach projektu.
-2. **Czy mogę dodawać filmy w różnych formatach?**
-   - Tak, Aspose.Slides obsługuje różne formaty wideo.
-3. **O czym należy pamiętać dodając długie filmy?**
-   - Zoptymalizuj pliki wideo pod względem rozmiaru i wydajności.
-4. **Jak rozwiązywać problemy z odtwarzaniem wideo na slajdach?**
-   - Upewnij się, że format wideo jest obsługiwany i sprawdź ścieżki plików.
-5. **Czy istnieją ograniczenia dotyczące rozmiaru klatek wideo?**
-   - Rozmiary ramek powinny odpowiadać wymiarom slajdów. Aby uzyskać najlepsze rezultaty, przetestuj różne konfiguracje.
+**Jak skonfigurować Aspose.Slides w moim pierwszym projekcie?**  
+Użyj Maven lub Gradle, aby uwzględnić bibliotekę w zależnościach projektu.
+
+**Czy mogę dodawać filmy w różnych formatach?**  
+Tak, Aspose.Slides obsługuje różne formaty wideo.
+
+**O czym należy pamiętać dodając długie filmy?**  
+Zoptymalizuj pliki wideo pod względem rozmiaru i wydajności.
+
+**Jak rozwiązywać problemy z odtwarzaniem wideo na slajdach?**  
+Upewnij się, że format wideo jest obsługiwany i sprawdź ścieżki plików.
+
+**Czy istnieją ograniczenia dotyczące rozmiaru klatek wideo?**  
+Rozmiary ramek powinny odpowiadać wymiarom slajdów. Aby uzyskać najlepsze rezultaty, przetestuj różne konfiguracje.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

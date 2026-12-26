@@ -282,22 +282,20 @@ Ja. Verwenden Sie serverseitiges Java, um PPTX‑Dateien bei Bedarf zu generiere
 **4. How do I customize chart styles using Aspose.Slides?**  
 Sie können Farben, Schriftarten, Linienstile und Markierungsformen direkt über die `IChart`‑Objekteigenschaften `ChartData` und `ChartFormat` anpassen.
 
-## Häufig gestellte Fragen
+**Can I create other chart types besides Area charts?**  
+Absolutely. Aspose.Slides unterstützt **50+ Diagrammtypen**, darunter Säulen, Balken, Linien, Kreis, Radar und Wasserfall.
 
-**Q: Can I create other chart types besides Area charts?**  
-A: Absolutely. Aspose.Slides unterstützt **50+ Diagrammtypen**, darunter Säulen, Balken, Linien, Kreis, Radar und Wasserfall.
+**Is it possible to bind chart data directly from a database?**  
+Yes. Retrieve data via JDBC or JPA, then populate the chart series programmatically using the `ChartData` API.
 
-**Q: Is it possible to bind chart data directly from a database?**  
-A: Yes. Retrieve data via JDBC or JPA, then populate the chart series programmatically using the `ChartData` API.
+**What Java versions are supported?**  
+Aspose.Slides für Java works with **JDK 8** and newer; the examples target **JDK 16** for optimal performance.
 
-**Q: What Java versions are supported?**  
-A: Aspose.Slides für Java works with **JDK 8** and newer; the examples target **JDK 16** for optimal performance.
+**How can I ensure the generated PPTX works on older PowerPoint versions?**  
+Save using `SaveFormat.Ppt` for legacy compatibility, or stick with `SaveFormat.Pptx` for modern Office suites.
 
-**Q: How can I ensure the generated PPTX works on older PowerPoint versions?**  
-A: Save using `SaveFormat.Ppt` for legacy compatibility, or stick with `SaveFormat.Pptx` for modern Office suites.
-
-**Q: Does Aspose.Slides handle localization of chart labels?**  
-A: Yes. You can set the chart’s locale or manually provide translated strings for titles, axis labels, and data point legends.
+**Does Aspose.Slides handle localization of chart labels?**  
+Yes. You can set the chart’s locale or manually provide translated strings for titles, axis labels, and data point legends.
 
 ## Fazit
 

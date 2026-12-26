@@ -123,16 +123,21 @@ pres.Save(outputDir + "/ContentBG_Grad_out.pptx");
 准备好进一步了解了吗？探索 Aspose.Slides 提供的更多功能和自定义选项。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？** 
-   允许开发人员在 .NET 应用程序中创建、修改和转换 PowerPoint 演示文稿的库。
-2. **如何安装 Aspose.Slides？**
-   通过 NuGet 包管理器或使用 .NET CLI 安装，如上所示。
-3. **除了渐变之外，我还可以设置其他类型的背景吗？**
-   是的，您可以使用纯色、图像和图案。
-4. **使用渐变背景有什么好处？**
-   渐变为幻灯片增加了深度和视觉趣味，使其更具吸引力。
-5. **在哪里可以找到 Aspose.Slides 文档？**
-   访问 [Aspose的官方文档](https://reference.aspose.com/slides/net/) 以获取详细指南和 API 参考。
+
+**什么是 Aspose.Slides for .NET？**  
+允许开发人员在 .NET 应用程序中创建、修改和转换 PowerPoint 演示文稿的库。
+
+**如何安装 Aspose.Slides？**  
+通过 NuGet 包管理器或使用 .NET CLI 安装，如上所示。
+
+**除了渐变之外，我还可以设置其他类型的背景吗？**  
+是的，您可以使用纯色、图像和图案。
+
+**使用渐变背景有什么好处？**  
+渐变为幻灯片增加了深度和视觉趣味，使其更具吸引力。
+
+**在哪里可以找到 Aspose.Slides 文档？**  
+访问 [Aspose的官方文档](https://reference.aspose.com/slides/net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - **文档：** [Aspose Slides .NET 文档](https://reference.aspose.com/slides/net/)

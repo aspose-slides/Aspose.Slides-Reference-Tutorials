@@ -117,20 +117,20 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Slides für .NET PowerPoint
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn der angegebene Pfad nicht existiert?**
-   - Stellen Sie sicher, dass sowohl das Quell- als auch das Ausgabeverzeichnis richtig eingerichtet sind, bevor Sie den Code ausführen.
+**Was passiert, wenn der angegebene Pfad nicht existiert?**  
+Stellen Sie sicher, dass sowohl das Quell- als auch das Ausgabeverzeichnis richtig eingerichtet sind, bevor Sie den Code ausführen.
 
-2. **Kann ich diese Funktion mit großen PowerPoint-Dateien verwenden?**
-   - Ja, aber laden Sie zur Leistungsoptimierung nur die erforderlichen Folien.
+**Kann ich diese Funktion mit großen PowerPoint-Dateien verwenden?**  
+Ja, aber laden Sie zur Leistungsoptimierung nur die erforderlichen Folien.
 
-3. **Wie gehe ich mit Ausnahmen beim Speichern um?**
-   - Implementieren Sie Try-Catch-Blöcke rund um den Speichervorgang, um potenzielle Fehler effektiv zu verwalten.
+**Wie gehe ich mit Ausnahmen beim Speichern um?**  
+Implementieren Sie Try-Catch-Blöcke rund um den Speichervorgang, um potenzielle Fehler effektiv zu verwalten.
 
-4. **Gibt es eine Möglichkeit, übersprungene Links zu protokollieren?**
-   - Derzeit bietet Aspose.Slides keine Protokollierung für übersprungene Links, Sie können jedoch vor der Verarbeitung jedes Links eine benutzerdefinierte Protokollierung implementieren.
+**Gibt es eine Möglichkeit, übersprungene Links zu protokollieren?**  
+Derzeit bietet Aspose.Slides keine Protokollierung für übersprungene Links, Sie können jedoch vor der Verarbeitung jedes Links eine benutzerdefinierte Protokollierung implementieren.
 
-5. **Kann diese Funktion in andere Systeme integriert werden?**
-   - Auf jeden Fall! Erwägen Sie die Integration in Dokumentenmanagementsysteme oder die Automatisierung des Prozesses innerhalb größerer Anwendungen.
+**Kann diese Funktion in andere Systeme integriert werden?**  
+Auf jeden Fall! Erwägen Sie die Integration in Dokumentenmanagementsysteme oder die Automatisierung des Prozesses innerhalb größerer Anwendungen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

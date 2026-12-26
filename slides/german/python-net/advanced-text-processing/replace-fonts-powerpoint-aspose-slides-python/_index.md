@@ -101,16 +101,22 @@ Wir haben erläutert, wie Sie den Schriftartenaustausch in PowerPoint-Dateien mi
 ### Nächste Schritte:
 Experimentieren Sie mit anderen Funktionen von Aspose.Slides, um Ihre Fähigkeiten im Präsentationsmanagement weiter zu verbessern!
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck von Aspose.Slides für Python?**
-   - Es wird zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Präsentationen verwendet.
-2. **Kann ich mehrere Schriftarten gleichzeitig ersetzen?**
-   - Ja, Sie können mehrere `replace_font` Aufrufe innerhalb einer Sitzung zum Ändern mehrerer Schriftarten.
-3. **Wie gehe ich mit Problemen bei der Schriftartlizenzierung um?**
-   - Stellen Sie sicher, dass die Ersatzschriftarten für die Verwendung in Ihrer Umgebung lizenziert sind. Aspose übernimmt die Schriftartdarstellung, jedoch nicht die Lizenzierung.
-4. **Was passiert, wenn meine Präsentation nach Änderungen nicht gespeichert wird?**
-   - Überprüfen Sie Verzeichnispfade und Berechtigungen und stellen Sie sicher, dass das Skript ohne Fehler ausgeführt wird, bevor Sie versuchen, es zu speichern.
-5. **Gibt es eine Begrenzung hinsichtlich der Anzahl der Folien oder Schriftarten, die ich verarbeiten kann?**
-   - Obwohl Aspose.Slides robust ist, kann die Verarbeitung sehr großer Präsentationen Optimierungstechniken wie Speicherverwaltung erfordern.
+
+**Was ist der Hauptzweck von Aspose.Slides für Python?**  
+Es wird zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Präsentationen verwendet.
+
+**Kann ich mehrere Schriftarten gleichzeitig ersetzen?**  
+Ja, Sie können mehrere `replace_font` Aufrufe innerhalb einer Sitzung zum Ändern mehrerer Schriftarten.
+
+**Wie gehe ich mit Problemen bei der Schriftartlizenzierung um?**  
+Stellen Sie sicher, dass die Ersatzschriftarten für die Verwendung in Ihrer Umgebung lizenziert sind. Aspose übernimmt die Schriftartdarstellung, jedoch nicht die Lizenzierung.
+
+**Was passiert, wenn meine Präsentation nach Änderungen nicht gespeichert wird?**  
+Überprüfen Sie Verzeichnispfade und Berechtigungen und stellen Sie sicher, dass das Skript ohne Fehler ausgeführt wird, bevor Sie versuchen, es zu speichern.
+
+**Gibt es eine Begrenzung hinsichtlich der Anzahl der Folien oder Schriftarten, die ich verarbeiten kann?**  
+Obwohl Aspose.Slides robust ist, kann die Verarbeitung sehr großer Präsentationen Optimierungstechniken wie Speicherverwaltung erfordern.
+
 ## Ressourcen
 - [Aspose Slides Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides für Python herunter](https://releases.aspose.com/slides/python-net/)

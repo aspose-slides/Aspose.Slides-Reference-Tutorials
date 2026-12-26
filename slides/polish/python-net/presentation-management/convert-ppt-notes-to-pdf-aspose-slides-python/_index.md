@@ -114,16 +114,21 @@ W tym samouczku sprawdziliśmy, jak przekonwertować notatki programu PowerPoint
 Następne kroki obejmują eksperymentowanie z innymi funkcjami Aspose.Slides lub integrację z istniejącymi przepływami pracy. Wypróbuj to w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Slides?**
-   - Pobierz bibliotekę za pomocą pip i skonfiguruj środowisko zgodnie z opisem.
-2. **Czy mogę konwertować wiele prezentacji jednocześnie?**
-   - Tak, przejrzyj pliki i zastosuj logikę konwersji do każdego z nich.
-3. **Co zrobić, jeśli moje notatki nie pojawiają się w pliku PDF?**
-   - Upewnij się, że Twoja prezentacja faktycznie zawiera notatki; w przeciwnym razie nie zostaną one przekonwertowane.
-4. **Czy istnieją jakieś ograniczenia dotyczące wolnych licencji?**
-   - Bezpłatne wersje próbne mogą mieć ograniczenia użytkowania lub znaki wodne. Aby korzystać z pełnej funkcjonalności wersji testowej, należy rozważyć wykupienie tymczasowej licencji.
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**
-   - Zarządzaj zasobami systemowymi z rozwagą i postępuj zgodnie ze wskazówkami podanymi w sekcji poświęconej wydajności.
+
+**Jak rozpocząć korzystanie z Aspose.Slides?**  
+Pobierz bibliotekę za pomocą pip i skonfiguruj środowisko zgodnie z opisem.
+
+**Czy mogę konwertować wiele prezentacji jednocześnie?**  
+Tak, przejrzyj pliki i zastosuj logikę konwersji do każdego z nich.
+
+**Co zrobić, jeśli moje notatki nie pojawiają się w pliku PDF?**  
+Upewnij się, że Twoja prezentacja faktycznie zawiera notatki; w przeciwnym razie nie zostaną one przekonwertowane.
+
+**Czy istnieją jakieś ograniczenia dotyczące wolnych licencji?**  
+Bezpłatne wersje próbne mogą mieć ograniczenia użytkowania lub znaki wodne. Aby korzystać z pełnej funkcjonalności wersji testowej, należy rozważyć wykupienie tymczasowej licencji.
+
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**  
+Zarządzaj zasobami systemowymi z rozwagą i postępuj zgodnie ze wskazówkami podanymi w sekcji poświęconej wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

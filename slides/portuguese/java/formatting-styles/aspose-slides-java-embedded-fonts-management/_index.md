@@ -164,20 +164,20 @@ Neste tutorial, você aprendeu a gerenciar fontes incorporadas e renderizar slid
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para remover várias fontes de uma só vez?**
-   - Faça um loop através do `embeddedFonts` array e chamada `removeEmbeddedFont()` para cada fonte que você deseja remover.
+**Como faço para remover várias fontes de uma só vez?**  
+Faça um loop através do `embeddedFonts` array e chamada `removeEmbeddedFont()` para cada fonte que você deseja remover.
 
-2. **Posso renderizar slides em formatos diferentes de PNG?**
-   - Sim, o Aspose.Slides suporta vários formatos de imagem como JPEG, BMP, GIF, etc. Use `ImageIO.write(image, "FORMAT", file)` com a sequência de formato desejada.
+**Posso renderizar slides em formatos diferentes de PNG?**  
+Sim, o Aspose.Slides suporta vários formatos de imagem como JPEG, BMP, GIF, etc. Use `ImageIO.write(image, "FORMAT", file)` com a sequência de formato desejada.
 
-3. **E se "Calibri" não for encontrado na minha apresentação?**
-   - O código simplesmente pulará a etapa de remoção e prosseguirá sem erros.
+**E se "Calibri" não for encontrado na minha apresentação?**  
+O código simplesmente pulará a etapa de remoção e prosseguirá sem erros.
 
-4. **Como posso garantir imagens de alta qualidade ao renderizar slides?**
-   - Ajuste o `Dimension` valores passados para `getThumbnail()` para saídas de resolução mais alta.
+**Como posso garantir imagens de alta qualidade ao renderizar slides?**  
+Ajuste o `Dimension` valores passados para `getThumbnail()` para saídas de resolução mais alta.
 
-5. **Quais são alguns problemas comuns com a configuração do Aspose.Slides?**
-   - Certifique-se de que sua versão do JDK corresponda ao classificador em sua dependência e verifique se todos os caminhos nos trechos de código estão definidos corretamente.
+**Quais são alguns problemas comuns com a configuração do Aspose.Slides?**  
+Certifique-se de que sua versão do JDK corresponda ao classificador em sua dependência e verifique se todos os caminhos nos trechos de código estão definidos corretamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

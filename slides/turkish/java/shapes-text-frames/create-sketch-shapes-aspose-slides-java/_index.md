@@ -176,20 +176,20 @@ Tebrikler! Aspose.Slides for Java kullanarak PowerPoint'te taslak tarzı şekill
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for Java'yı bilgisayarıma nasıl yüklerim?**
-   - Bunu Maven veya Gradle bağımlılığı olarak ekleyin veya JAR'ı bunların sürüm sayfalarından indirin.
+**Aspose.Slides for Java'yı bilgisayarıma nasıl yüklerim?**  
+Bunu Maven veya Gradle bağımlılığı olarak ekleyin veya JAR'ı bunların sürüm sayfalarından indirin.
 
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, lisans satın almaya karar vermeden önce yeteneklerini test etmek için ücretsiz deneme sürümünü kullanın.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, lisans satın almaya karar vermeden önce yeteneklerini test etmek için ücretsiz deneme sürümünü kullanın.
 
-3. **Aspose.Slides'ta hangi çizim efektleri mevcuttur?**
-   - Çizim efektleri, şekiller üzerinde yaratıcı bir hava yaratmak için karalama ve elle çizilmiş çizgiler gibi stilleri içerir.
+**Aspose.Slides'ta hangi çizim efektleri mevcuttur?**  
+Çizim efektleri, şekiller üzerinde yaratıcı bir hava yaratmak için karalama ve elle çizilmiş çizgiler gibi stilleri içerir.
 
-4. **Slaytları resim olarak nasıl dışa aktarabilirim?**
-   - Kullanın `getImage` bir yöntem üzerinde `ISlide` Nesneyi belirtilen boyutlarla oluşturun, ardından istediğiniz görüntü biçimini kullanarak kaydedin.
+**Slaytları resim olarak nasıl dışa aktarabilirim?**  
+Kullanın `getImage` bir yöntem üzerinde `ISlide` Nesneyi belirtilen boyutlarla oluşturun, ardından istediğiniz görüntü biçimini kullanarak kaydedin.
 
-5. **Java için Aspose.Slides ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında lisans doğrulama hataları ve bellek sızıntıları yer alır; kaynakları verimli bir şekilde yönetmek için nesnelerin doğru şekilde elden çıkarıldığından emin olun.
+**Java için Aspose.Slides ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında lisans doğrulama hataları ve bellek sızıntıları yer alır; kaynakları verimli bir şekilde yönetmek için nesnelerin doğru şekilde elden çıkarıldığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).

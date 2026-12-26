@@ -164,20 +164,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengelola font yang disematkan d
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menghapus beberapa font sekaligus?**
-   - Ulangi melalui `embeddedFonts` array dan panggilan `removeEmbeddedFont()` untuk setiap font yang ingin Anda hapus.
+**Bagaimana cara menghapus beberapa font sekaligus?**  
+Ulangi melalui `embeddedFonts` array dan panggilan `removeEmbeddedFont()` untuk setiap font yang ingin Anda hapus.
 
-2. **Bisakah saya menampilkan slide dalam format selain PNG?**
-   - Ya, Aspose.Slides mendukung berbagai format gambar seperti JPEG, BMP, GIF, dll. Gunakan `ImageIO.write(image, "FORMAT", file)` dengan format string yang diinginkan.
+**Bisakah saya menampilkan slide dalam format selain PNG?**  
+Ya, Aspose.Slides mendukung berbagai format gambar seperti JPEG, BMP, GIF, dll. Gunakan `ImageIO.write(image, "FORMAT", file)` dengan format string yang diinginkan.
 
-3. **Bagaimana jika 'Calibri' tidak ditemukan dalam presentasi saya?**
-   - Kode tersebut akan melewati langkah penghapusan dan berjalan tanpa kesalahan.
+**Bagaimana jika 'Calibri' tidak ditemukan dalam presentasi saya?**  
+Kode tersebut akan melewati langkah penghapusan dan berjalan tanpa kesalahan.
 
-4. **Bagaimana saya dapat memastikan gambar berkualitas tinggi saat merender slide?**
-   - Sesuaikan `Dimension` nilai yang diteruskan ke `getThumbnail()` untuk keluaran resolusi yang lebih tinggi.
+**Bagaimana saya dapat memastikan gambar berkualitas tinggi saat merender slide?**  
+Sesuaikan `Dimension` nilai yang diteruskan ke `getThumbnail()` untuk keluaran resolusi yang lebih tinggi.
 
-5. **Apa saja masalah umum dengan pengaturan Aspose.Slides?**
-   - Pastikan versi JDK Anda cocok dengan pengklasifikasi dalam dependensi Anda, dan verifikasi semua jalur dalam cuplikan kode telah ditetapkan dengan benar.
+**Apa saja masalah umum dengan pengaturan Aspose.Slides?**  
+Pastikan versi JDK Anda cocok dengan pengklasifikasi dalam dependensi Anda, dan verifikasi semua jalur dalam cuplikan kode telah ditetapkan dengan benar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

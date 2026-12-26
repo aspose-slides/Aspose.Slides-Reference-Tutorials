@@ -154,16 +154,21 @@ Je beheerst nu het maken en opmaken van tabellen in PowerPoint met Aspose.Slides
 De volgende stappen omvatten het verkennen van geavanceerde opties voor dia-aanpassing of het integreren van Aspose.Slides in grotere applicaties. Probeer het vandaag nog uit in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen bewerken.
-2. **Mag ik Aspose.Slides voor commerciële doeleinden gebruiken?**
-   - Ja, met een geschikte licentie aangeschaft bij Aspose.
-3. **Hoe ga ik om met grote datasets in tabellen?**
-   - Overweeg om gegevens over meerdere dia's te verdelen of gebruik te maken van efficiënte geheugenbeheertechnieken.
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten dan PPTX?**
-   - Ja, Aspose.Slides ondersteunt diverse PowerPoint- en presentatieformaten zoals PDF en afbeeldingen.
-5. **Wat moet ik doen als mijn tabelranden niet worden weergegeven zoals verwacht?**
-   - Zorg ervoor dat de randinstellingen correct zijn opgegeven. Controleer op updates of raadpleeg de documentatie voor bekende problemen.
+
+**Wat is Aspose.Slides voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen bewerken.
+
+**Mag ik Aspose.Slides voor commerciële doeleinden gebruiken?**  
+Ja, met een geschikte licentie aangeschaft bij Aspose.
+
+**Hoe ga ik om met grote datasets in tabellen?**  
+Overweeg om gegevens over meerdere dia's te verdelen of gebruik te maken van efficiënte geheugenbeheertechnieken.
+
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan PPTX?**  
+Ja, Aspose.Slides ondersteunt diverse PowerPoint- en presentatieformaten zoals PDF en afbeeldingen.
+
+**Wat moet ik doen als mijn tabelranden niet worden weergegeven zoals verwacht?**  
+Zorg ervoor dat de randinstellingen correct zijn opgegeven. Controleer op updates of raadpleeg de documentatie voor bekende problemen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

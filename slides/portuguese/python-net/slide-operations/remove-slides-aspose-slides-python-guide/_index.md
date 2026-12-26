@@ -127,16 +127,20 @@ Neste tutorial, você aprendeu a remover um slide de uma apresentação do Power
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca que permite a manipulação de apresentações do PowerPoint em Python.
-2. **Posso remover vários slides de uma só vez?**
-   - Sim, itere através do `pres.slides` coleta e aplicação do `remove()` método para cada slide desejado.
-3. **Existe um limite para o número de slides que posso processar?**
-   - O desempenho pode variar com apresentações muito grandes; monitore o uso de recursos adequadamente.
-4. **Como lidar com exceções ao remover slides?**
-   - Use blocos try-except para capturar e tratar quaisquer erros durante a manipulação de slides.
-5. **Posso usar o Aspose.Slides gratuitamente?**
-   - Uma versão de teste está disponível, mas os recursos completos exigem uma licença.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca que permite a manipulação de apresentações do PowerPoint em Python.
+
+**Posso remover vários slides de uma só vez?**  
+Sim, itere através do `pres.slides` coleta e aplicação do `remove()` método para cada slide desejado.
+
+**Existe um limite para o número de slides que posso processar?**  
+O desempenho pode variar com apresentações muito grandes; monitore o uso de recursos adequadamente.
+
+**Como lidar com exceções ao remover slides?**  
+Use blocos try-except para capturar e tratar quaisquer erros durante a manipulação de slides.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Uma versão de teste está disponível, mas os recursos completos exigem uma licença.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

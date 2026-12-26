@@ -206,5 +206,5 @@ Siap untuk menerapkan teknik-teknik ini? Mulailah dengan menerapkannya pada proy
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah ukuran font untuk semua teks dalam sel tabel?**
-   - Menggunakan `PortionFormat.setFontHeight()` untuk mengatur tinggi font yang diinginkan di semua sel.
+**Bagaimana cara mengubah ukuran font untuk semua teks dalam sel tabel?**  
+Menggunakan `PortionFormat.setFontHeight()` untuk mengatur tinggi font yang diinginkan di semua sel.

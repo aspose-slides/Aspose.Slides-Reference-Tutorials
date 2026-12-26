@@ -122,16 +122,21 @@ You now have a solid understanding of how to split text into columns using Aspos
 Ready to implement this solution? Give it a try and see the difference it makes in your workflow!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - A library enabling manipulation of PowerPoint presentations programmatically.
-2. **How do I handle large files efficiently?**
-   - Process slides incrementally and utilize batch operations where possible.
-3. **Can I customize column widths when splitting text?**
-   - Currently, the focus is on content distribution; manual adjustments may be necessary post-splitting.
-4. **Is Aspose.Slides compatible with all versions of PowerPoint?**
-   - Yes, it supports a wide range of formats and versions.
-5. **Where can I find more resources for Aspose.Slides?**
-   - Check the [official documentation](https://reference.aspose.com/slides/python-net/) and support forums.
+
+**What is Aspose.Slides for Python?**  
+A library enabling manipulation of PowerPoint presentations programmatically.
+
+**How do I handle large files efficiently?**  
+Process slides incrementally and utilize batch operations where possible.
+
+**Can I customize column widths when splitting text?**  
+Currently, the focus is on content distribution; manual adjustments may be necessary post-splitting.
+
+**Is Aspose.Slides compatible with all versions of PowerPoint?**  
+Yes, it supports a wide range of formats and versions.
+
+**Where can I find more resources for Aspose.Slides?**  
+Check the [official documentation](https://reference.aspose.com/slides/python-net/) and support forums.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

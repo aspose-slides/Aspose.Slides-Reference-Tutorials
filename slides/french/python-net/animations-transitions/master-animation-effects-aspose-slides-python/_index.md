@@ -130,16 +130,21 @@ Explorez des fonctionnalités plus avancées telles que des animations personnal
 **Appel à l'action :** Commencez à mettre en œuvre ces techniques dès aujourd’hui et améliorez votre jeu de présentation !
 
 ## Section FAQ
-1. **Qu'est-ce que `EffectType` dans Aspose.Slides ?**
-   - Il s'agit d'une énumération qui définit différents effets d'animation que vous pouvez appliquer aux présentations.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, un essai gratuit est disponible. Pour des tests prolongés ou une utilisation en production, procurez-vous une licence temporaire ou complète.
-3. **Python est-il le seul langage pris en charge par Aspose.Slides ?**
-   - Non, il prend en charge plusieurs langages, notamment .NET et Java.
-4. **Comment intégrer des animations dans des présentations existantes ?**
-   - Chargez votre présentation à l'aide de l'API d'Aspose.Slides et appliquez des animations à des diapositives ou des éléments spécifiques.
-5. **Quels sont les problèmes courants lors du démarrage avec Aspose.Slides en Python ?**
-   - Les problèmes courants incluent les erreurs d’installation, les importations incorrectes et les problèmes d’activation de licence.
+
+**Qu'est-ce que `EffectType` dans Aspose.Slides ?**  
+Il s'agit d'une énumération qui définit différents effets d'animation que vous pouvez appliquer aux présentations.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit est disponible. Pour des tests prolongés ou une utilisation en production, procurez-vous une licence temporaire ou complète.
+
+**Python est-il le seul langage pris en charge par Aspose.Slides ?**  
+Non, il prend en charge plusieurs langages, notamment .NET et Java.
+
+**Comment intégrer des animations dans des présentations existantes ?**  
+Chargez votre présentation à l'aide de l'API d'Aspose.Slides et appliquez des animations à des diapositives ou des éléments spécifiques.
+
+**Quels sont les problèmes courants lors du démarrage avec Aspose.Slides en Python ?**  
+Les problèmes courants incluent les erreurs d’installation, les importations incorrectes et les problèmes d’activation de licence.
 
 ## Ressources
 - [Documentation des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

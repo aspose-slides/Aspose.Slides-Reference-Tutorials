@@ -148,16 +148,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat presentasi Powe
 
 ## Bagian FAQ
 
-1. **Bagaimana jika font saya tidak dapat dimuat?**
-   - Periksa jalur berkas dan pastikan array byte dimuat dengan benar.
-2. **Bisakah saya menggunakan ini dengan aplikasi web?**
-   - Ya, tetapi pastikan berkas font Anda dapat diakses dalam lingkungan server Anda.
-3. **Bagaimana cara menangani masalah perizinan?**
-   - Lihat Aspose [dokumentasi lisensi](https://purchase.aspose.com/buy) untuk bantuan.
-4. **Apakah ada batasan jumlah font yang dapat saya muat?**
-   - Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika terlalu banyak font.
-5. **Bisakah metode ini digunakan pada aplikasi .NET lainnya?**
-   - Tentu saja, ini berlaku di berbagai proyek .NET.
+**Bagaimana jika font saya tidak dapat dimuat?**  
+Periksa jalur berkas dan pastikan array byte dimuat dengan benar.
+
+**Bisakah saya menggunakan ini dengan aplikasi web?**  
+Ya, tetapi pastikan berkas font Anda dapat diakses dalam lingkungan server Anda.
+
+**Bagaimana cara menangani masalah perizinan?**  
+Lihat Aspose [dokumentasi lisensi](https://purchase.aspose.com/buy) untuk bantuan.
+
+**Apakah ada batasan jumlah font yang dapat saya muat?**  
+Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika terlalu banyak font.
+
+**Bisakah metode ini digunakan pada aplikasi .NET lainnya?**  
+Tentu saja, ini berlaku di berbagai proyek .NET.
 
 ## Sumber daya
 

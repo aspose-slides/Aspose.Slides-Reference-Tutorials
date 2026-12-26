@@ -134,16 +134,20 @@ En suivant ce guide, vous avez appris à définir les autorisations d'accès à 
 
 ## Section FAQ
 
-1. **Puis-je définir plusieurs mots de passe pour un PDF ?**
-   - Non, Aspose.Slides prend en charge un mot de passe utilisateur pour ouvrir le document.
-2. **Comment puis-je modifier les autorisations une fois qu'elles sont définies ?**
-   - Réenregistrez la présentation avec la mise à jour `PdfOptions`.
-3. **Est-il possible de supprimer entièrement toutes les restrictions d’accès ?**
-   - Oui, en définissant `pdfOptions.AccessPermissions` à 0.
-4. **Que se passe-t-il si mon PDF s'imprime toujours malgré les restrictions ?**
-   - Assurez-vous que votre visionneuse PDF prend en charge et applique ces paramètres d’autorisation.
-5. **Puis-je appliquer cette fonctionnalité aux PDF existants ?**
-   - Ce didacticiel se concentre sur la génération de nouveaux PDF à partir de présentations ; la modification de PDF existants nécessiterait Aspose.PDF pour .NET.
+**Puis-je définir plusieurs mots de passe pour un PDF ?**  
+Non, Aspose.Slides prend en charge un mot de passe utilisateur pour ouvrir le document.
+
+**Comment puis-je modifier les autorisations une fois qu'elles sont définies ?**  
+Réenregistrez la présentation avec la mise à jour `PdfOptions`.
+
+**Est-il possible de supprimer entièrement toutes les restrictions d’accès ?**  
+Oui, en définissant `pdfOptions.AccessPermissions` à 0.
+
+**Que se passe-t-il si mon PDF s'imprime toujours malgré les restrictions ?**  
+Assurez-vous que votre visionneuse PDF prend en charge et applique ces paramètres d’autorisation.
+
+**Puis-je appliquer cette fonctionnalité aux PDF existants ?**  
+Ce didacticiel se concentre sur la génération de nouveaux PDF à partir de présentations ; la modification de PDF existants nécessiterait Aspose.PDF pour .NET.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

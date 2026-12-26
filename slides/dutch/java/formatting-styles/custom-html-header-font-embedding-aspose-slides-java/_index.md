@@ -171,11 +171,14 @@ Als u de functies van Aspose.Slides verder wilt verkennen, kunt u de uitgebreide
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt beheren in Java-toepassingen.
-2. **Hoe stel ik een tijdelijke testlicentie in?**
-   - Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) en volg de instructies.
-3. **Kan ik Aspose.Slides gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor .NET, C++, PHP, Python, Android, Node.js en meer.
-4. **Wat moet ik doen als mijn lettertypen na de conversie niet correct worden weergegeven?**
-   - Zorg ervoor dat de lettertypebestanden toegankelijk zijn en dat er naar behoren naar wordt verwezen.
+**Wat is Aspose.Slides voor Java?**  
+Een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt beheren in Java-toepassingen.
+
+**Hoe stel ik een tijdelijke testlicentie in?**  
+Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+
+**Kan ik Aspose.Slides gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor .NET, C++, PHP, Python, Android, Node.js en meer.
+
+**Wat moet ik doen als mijn lettertypen na de conversie niet correct worden weergegeven?**  
+Zorg ervoor dat de lettertypebestanden toegankelijk zijn en dat er naar behoren naar wordt verwezen.

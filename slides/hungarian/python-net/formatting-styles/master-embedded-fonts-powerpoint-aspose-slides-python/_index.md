@@ -146,16 +146,20 @@ Javasoljuk, hogy alkalmazza ezeket a technikákat a projektjeiben, és fedezze f
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a betűtípusok megfelelően eltávolításra kerüljenek?**
-   A végrehajtás után ellenőrizze az eltávolítást a beágyazott betűtípusok listájának ellenőrzésével. `remove_embedded_font()`.
-2. **Ez a módszer PDF fájloknál is használható?**
-   Igen, az Aspose.Slides hasonló műveleteket támogat PDF dokumentumok esetén, bár további lépésekre lehet szükség.
-3. **Mi van, ha hibákba ütközöm a betűtípus eltávolítása során?**
-   Győződjön meg arról, hogy a prezentációs fájl nem sérült, és hogy rendelkezik a módosításához szükséges engedélyekkel.
-4. **Van-e korlátozás a beágyazható betűtípusok számára?**
-   Bár az Aspose.Slides nem szab szigorú korlátokat, túl sok betűtípus beágyazása befolyásolhatja a teljesítményt és növelheti a fájlméretet.
-5. **Hogyan oldhatom meg a betűtípus-megjelenítési problémákat?**
-   Keresd a frissítéseket az Aspose.Slides könyvtárban, és konkrét útmutatásért fordulj a támogatási fórumukhoz.
+**Hogyan biztosíthatom, hogy a betűtípusok megfelelően eltávolításra kerüljenek?**  
+A végrehajtás után ellenőrizze az eltávolítást a beágyazott betűtípusok listájának ellenőrzésével. `remove_embedded_font()`.
+
+**Ez a módszer PDF fájloknál is használható?**  
+Igen, az Aspose.Slides hasonló műveleteket támogat PDF dokumentumok esetén, bár további lépésekre lehet szükség.
+
+**Mi van, ha hibákba ütközöm a betűtípus eltávolítása során?**  
+Győződjön meg arról, hogy a prezentációs fájl nem sérült, és hogy rendelkezik a módosításához szükséges engedélyekkel.
+
+**Van-e korlátozás a beágyazható betűtípusok számára?**  
+Bár az Aspose.Slides nem szab szigorú korlátokat, túl sok betűtípus beágyazása befolyásolhatja a teljesítményt és növelheti a fájlméretet.
+
+**Hogyan oldhatom meg a betűtípus-megjelenítési problémákat?**  
+Keresd a frissítéseket az Aspose.Slides könyvtárban, és konkrét útmutatásért fordulj a támogatási fórumukhoz.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Python .NET dokumentáció](https://reference.aspose.com/slides/python-net/)

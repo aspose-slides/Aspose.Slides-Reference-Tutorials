@@ -151,20 +151,21 @@ You've now learned how to leverage Aspose.Slides for Java to manage tables in PP
 - Integrate these techniques into larger projects or automate presentation workflows.
 
 ## FAQ Section (H2)
-1. **How do I install Aspose.Slides for Java?** 
-   Use Maven, Gradle, or download the JAR directly from the official site.
 
-2. **Can I use Aspose.Slides on a Linux system?**
-   Yes, Aspose.Slides is cross-platform and works with any environment supporting JDK 16 or later.
+**How do I install Aspose.Slides for Java?**  
+Use Maven, Gradle, or download the JAR directly from the official site.
 
-3. **What should I do if my table isn't identified correctly?**
-   Ensure all shapes are iterated properly, and verify the file path to your PPTX document.
+**Can I use Aspose.Slides on a Linux system?**  
+Yes, Aspose.Slides is cross-platform and works with any environment supporting JDK 16 or later.
 
-4. **Is there a way to handle very large presentations efficiently?**
-   Yes, manage resources carefully by disposing of objects when done and optimizing data processing loops.
+**What should I do if my table isn't identified correctly?**  
+Ensure all shapes are iterated properly, and verify the file path to your PPTX document.
 
-5. **How can I get support for Aspose.Slides issues?**
-   Visit the [Aspose forums](https://forum.aspose.com/c/slides/11) to ask questions or find existing solutions.
+**Is there a way to handle very large presentations efficiently?**  
+Yes, manage resources carefully by disposing of objects when done and optimizing data processing loops.
+
+**How can I get support for Aspose.Slides issues?**  
+Visit the [Aspose forums](https://forum.aspose.com/c/slides/11) to ask questions or find existing solutions.
 
 ## Resources
 - **Documentation:** https://reference.aspose.com/slides/java/

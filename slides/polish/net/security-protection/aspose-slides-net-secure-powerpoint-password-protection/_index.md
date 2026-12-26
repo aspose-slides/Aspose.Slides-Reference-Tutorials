@@ -125,16 +125,21 @@ Zabezpieczanie prezentacji za pomocą ochrony hasłem przy użyciu Aspose.Slides
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie ochrony hasłem podczas prezentacji?**
-   - Aby zabezpieczyć poufne informacje przed nieautoryzowanym dostępem.
-2. **W jaki sposób mogę dostosować proces szyfrowania w Aspose.Slides dla platformy .NET?**
-   - Możesz ustawić różne poziomy ochrony i zarządzać uprawnieniami, korzystając z dodatkowych metod udostępnianych przez `ProtectionManager`.
-3. **Co mam zrobić, jeśli moja prezentacja nie zapisze się poprawnie po ustawieniu hasła?**
-   - Sprawdź dokładnie ścieżkę pliku, upewnij się, że wszystkie obiekty są poprawnie zainicjowane i zweryfikuj składnię metody szyfrowania.
-4. **Czy mogę użyć Aspose.Slides for .NET do odszyfrowania chronionej prezentacji?**
-   - Tak, podając prawidłowe hasło, możesz otwierać i modyfikować zaszyfrowane pliki według potrzeb.
-5. **Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Slides dla .NET pod względem rozmiaru pliku lub formatu?**
-   - Chociaż Aspose.Slides obsługuje różne formaty, bardzo duże pliki mogą wymagać większej mocy przetwarzania. Zawsze upewnij się, że Twoje środowisko ma odpowiednie zasoby.
+
+**Jakie jest główne zastosowanie ochrony hasłem podczas prezentacji?**  
+Aby zabezpieczyć poufne informacje przed nieautoryzowanym dostępem.
+
+**W jaki sposób mogę dostosować proces szyfrowania w Aspose.Slides dla platformy .NET?**  
+Możesz ustawić różne poziomy ochrony i zarządzać uprawnieniami, korzystając z dodatkowych metod udostępnianych przez `ProtectionManager`.
+
+**Co mam zrobić, jeśli moja prezentacja nie zapisze się poprawnie po ustawieniu hasła?**  
+Sprawdź dokładnie ścieżkę pliku, upewnij się, że wszystkie obiekty są poprawnie zainicjowane i zweryfikuj składnię metody szyfrowania.
+
+**Czy mogę użyć Aspose.Slides for .NET do odszyfrowania chronionej prezentacji?**  
+Tak, podając prawidłowe hasło, możesz otwierać i modyfikować zaszyfrowane pliki według potrzeb.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Slides dla .NET pod względem rozmiaru pliku lub formatu?**  
+Chociaż Aspose.Slides obsługuje różne formaty, bardzo duże pliki mogą wymagać większej mocy przetwarzania. Zawsze upewnij się, że Twoje środowisko ma odpowiednie zasoby.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/)

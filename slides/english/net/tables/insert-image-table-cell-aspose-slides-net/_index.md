@@ -169,16 +169,21 @@ You've now learned how to automate the insertion of images into table cells usin
 Ready to implement these techniques? Start by downloading the latest version of Aspose.Slides for .NET from their official site. Happy coding!
 
 ## FAQ Section
-1. **How do I add a different image format into a table cell?**
-   - Convert your image to a compatible format like JPEG or PNG before loading it.
-2. **Can I resize images dynamically when inserting them into cells?**
-   - Yes, adjust the `dblCols` and `dblRows` arrays to change cell dimensions accordingly.
-3. **What if my presentation doesn't save correctly?**
-   - Ensure all file paths are correct and that you have write permissions for the output directory.
-4. **How can I apply different fill modes to images in cells?**
-   - Explore other `PictureFillMode` options like Tile or Center to achieve desired effects.
-5. **Is there a limit to how many slides or tables I can create?**
-   - Aspose.Slides handles presentations efficiently, but keep an eye on memory usage for extremely large files.
+
+**How do I add a different image format into a table cell?**  
+Convert your image to a compatible format like JPEG or PNG before loading it.
+
+**Can I resize images dynamically when inserting them into cells?**  
+Yes, adjust the `dblCols` and `dblRows` arrays to change cell dimensions accordingly.
+
+**What if my presentation doesn't save correctly?**  
+Ensure all file paths are correct and that you have write permissions for the output directory.
+
+**How can I apply different fill modes to images in cells?**  
+Explore other `PictureFillMode` options like Tile or Center to achieve desired effects.
+
+**Is there a limit to how many slides or tables I can create?**  
+Aspose.Slides handles presentations efficiently, but keep an eye on memory usage for extremely large files.
 
 ## Resources
 - [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)

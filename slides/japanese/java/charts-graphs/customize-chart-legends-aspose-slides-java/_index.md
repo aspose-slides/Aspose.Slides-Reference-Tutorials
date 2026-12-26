@@ -209,20 +209,21 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 プレゼンテーションを格上げする準備はできましたか？上記の手順を実装して、すぐに違いを実感してください！
 
 ## FAQ セクション
-1. **凡例エントリのテキストカラーを変更するには？**  
-   凡例エントリのテキスト形式で `getFillFormat().setFillType(FillType.Solid)` を使用し、続けて `setSolidFillColor(Color.YOUR_COLOR)` を設定します。
 
-2. **プレゼンテーション内のすべての凡例にこれらの変更を適用できますか？**  
-   はい – 各スライドをループし、各チャートを見つけて、ループ内で凡例エントリを更新します。
+**凡例エントリのテキストカラーを変更するには？**  
+凡例エントリのテキスト形式で `getFillFormat().setFillType(FillType.Solid)` を使用し、続けて `setSolidFillColor(Color.YOUR_COLOR)` を設定します。
 
-3. **テキスト長に応じてフォントサイズを動的に調整できますか？**  
-   `TextFrame.getTextFrameFormat().getFontHeight()` で必要なサイズを計算し、`setFontHeight(double)` で設定できます。
+**プレゼンテーション内のすべての凡例にこれらの変更を適用できますか？**  
+はい – 各スライドをループし、各チャートを見つけて、ループ内で凡例エントリを更新します。
 
-4. **凡例エントリのインデックスに問題がある場合は？**  
-   使用しているインデックスが系列順序と一致しているか再確認してください。インデックスはゼロベースであることを忘れないでください。
+**テキスト長に応じてフォントサイズを動的に調整できますか？**  
+`TextFrame.getTextFrameFormat().getFontHeight()` で必要なサイズを計算し、`setFontHeight(double)` で設定できます。
 
-5. **他の Aspose.Slides のサンプルはどこで見つけられますか？**  
-   包括的なガイドと API リファレンスは [Aspose Documentation](https://reference.aspose.com/slides/java/) をご覧ください。
+**凡例エントリのインデックスに問題がある場合は？**  
+使用しているインデックスが系列順序と一致しているか再確認してください。インデックスはゼロベースであることを忘れないでください。
+
+**他の Aspose.Slides のサンプルはどこで見つけられますか？**  
+包括的なガイドと API リファレンスは [Aspose Documentation](https://reference.aspose.com/slides/java/) をご覧ください。
 
 **追加の Q&A**
 

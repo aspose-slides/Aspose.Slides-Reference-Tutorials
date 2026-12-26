@@ -130,16 +130,21 @@ Vous avez appris à récupérer des données efficaces sur les installations d'�
 - Explorez des fonctionnalités supplémentaires telles que les animations ou les transitions.
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale des données de montage d’éclairage dans PowerPoint ?**
-   - Il définit les effets d'éclairage sur les formes 3D, améliorant l'attrait visuel.
-2. **Puis-je récupérer les données de la plate-forme d'éclairage à partir de n'importe quelle diapositive ?**
-   - Oui, s'il contient une forme avec le formatage 3D activé.
-3. **Que se passe-t-il si `getEffective()` renvoie null ?**
-   - Indique qu'aucune propriété 3D efficace n'est appliquée ou que la forme est absente.
-4. **Comment gérer les exceptions dans Aspose.Slides ?**
-   - Utilisez des blocs try-catch pour la gestion des erreurs pendant le traitement.
-5. **Existe-t-il une limite au nombre de diapositives que je peux traiter avec Aspose.Slides ?**
-   - Aucune limite inhérente, mais surveillez l'utilisation de la mémoire pour les présentations volumineuses ou les fichiers multimédias.
+
+**Quelle est l’utilisation principale des données de montage d’éclairage dans PowerPoint ?**  
+Il définit les effets d'éclairage sur les formes 3D, améliorant l'attrait visuel.
+
+**Puis-je récupérer les données de la plate-forme d'éclairage à partir de n'importe quelle diapositive ?**  
+Oui, s'il contient une forme avec le formatage 3D activé.
+
+**Que se passe-t-il si `getEffective()` renvoie null ?**  
+Indique qu'aucune propriété 3D efficace n'est appliquée ou que la forme est absente.
+
+**Comment gérer les exceptions dans Aspose.Slides ?**  
+Utilisez des blocs try-catch pour la gestion des erreurs pendant le traitement.
+
+**Existe-t-il une limite au nombre de diapositives que je peux traiter avec Aspose.Slides ?**  
+Aucune limite inhérente, mais surveillez l'utilisation de la mémoire pour les présentations volumineuses ou les fichiers multimédias.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

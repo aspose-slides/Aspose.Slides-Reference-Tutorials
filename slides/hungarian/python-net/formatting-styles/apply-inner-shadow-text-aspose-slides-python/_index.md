@@ -120,16 +120,21 @@ Egy belső árnyék effektus alkalmazása az Aspose.Slides Pythonhoz segítség�
 Az Aspose.Slides további funkcióinak felfedezéséhez érdemes lehet kipróbálni a könyvtárban elérhető egyéb effektusokat és funkciókat.
 
 ## GYIK szekció
-1. **Alkalmazhatok több effektust egyetlen szövegkeretre?**
-   - Igen, az Aspose.Slides támogatja a különböző effektek egyidejű alkalmazását a prezentáció vizuális megjelenésének javítása érdekében.
-2. **Hogyan tudom egyenként beállítani az árnyék színösszetevőit?**
-   - Módosítsa a `shadow_color` attribútumok (pl. `.r`, `.g`, `.b`) közvetlenül a precíz színszabályozás érdekében.
-3. **Lehetséges ezeket az effekteket tömegesen alkalmazni több diákra?**
-   - Igen, programozottan végigmehet a diagyűjteményeken, és szükség szerint alkalmazhat effektusokat.
-4. **Mi van, ha az Aspose.Slides telepítése sikertelen?**
-   - Ellenőrizze a Python környezet beállításait, és győződjön meg arról, hogy kompatibilisek a telepítendő függvénytár verziójával.
-5. **Hogyan járulhatok hozzá az Aspose.Slides fejlesztéséhez, vagy hogyan javasolhatok fejlesztéseket hozzá?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) visszajelzések vagy javaslatok megosztására.
+
+**Alkalmazhatok több effektust egyetlen szövegkeretre?**  
+Igen, az Aspose.Slides támogatja a különböző effektek egyidejű alkalmazását a prezentáció vizuális megjelenésének javítása érdekében.
+
+**Hogyan tudom egyenként beállítani az árnyék színösszetevőit?**  
+Módosítsa a `shadow_color` attribútumok (pl. `.r`, `.g`, `.b`) közvetlenül a precíz színszabályozás érdekében.
+
+**Lehetséges ezeket az effekteket tömegesen alkalmazni több diákra?**  
+Igen, programozottan végigmehet a diagyűjteményeken, és szükség szerint alkalmazhat effektusokat.
+
+**Mi van, ha az Aspose.Slides telepítése sikertelen?**  
+Ellenőrizze a Python környezet beállításait, és győződjön meg arról, hogy kompatibilisek a telepítendő függvénytár verziójával.
+
+**Hogyan járulhatok hozzá az Aspose.Slides fejlesztéséhez, vagy hogyan javasolhatok fejlesztéseket hozzá?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) visszajelzések vagy javaslatok megosztására.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

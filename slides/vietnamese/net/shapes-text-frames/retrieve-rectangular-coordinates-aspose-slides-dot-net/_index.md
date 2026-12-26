@@ -108,16 +108,21 @@ Trong hướng dẫn này, bạn đã học cách lấy tọa độ hình chữ 
 Các bước tiếp theo có thể bao gồm khám phá các tính năng khác của Aspose.Slides, chẳng hạn như thao tác hình dạng hoặc tích hợp với các giải pháp lưu trữ đám mây để tự động hóa quy trình làm việc tốt hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Trường hợp sử dụng chính để lấy tọa độ đoạn văn là gì?**
-   - Để đạt được vị trí văn bản chính xác khi tạo và tùy chỉnh PowerPoint tự động.
-2. **Tính năng này có thể sử dụng với các phiên bản cũ hơn của Aspose.Slides không?**
-   - Hướng dẫn này sử dụng phiên bản 21.10 trở lên; hãy kiểm tra tính tương thích nếu sử dụng phiên bản cũ hơn.
-3. **Làm thế nào để xử lý nhiều đoạn văn trong một hình dạng duy nhất?**
-   - Lặp lại qua `textFrame.Paragraphs` thu thập và áp dụng `GetRect()` phương pháp cho từng đoạn văn.
-4. **Tôi phải làm gì nếu tọa độ văn bản của tôi không chính xác?**
-   - Xác minh rằng chỉ mục trang chiếu, chỉ mục hình dạng và phương pháp truy cập đoạn văn của bạn được triển khai chính xác.
-5. **Có bất kỳ hạn chế nào khi lấy tọa độ đoạn văn không?**
-   - Đảm bảo rằng bài thuyết trình của bạn không bị hỏng và tất cả các trang chiếu đều chứa các hình dạng mong muốn có khung văn bản.
+
+**Trường hợp sử dụng chính để lấy tọa độ đoạn văn là gì?**  
+Để đạt được vị trí văn bản chính xác khi tạo và tùy chỉnh PowerPoint tự động.
+
+**Tính năng này có thể sử dụng với các phiên bản cũ hơn của Aspose.Slides không?**  
+Hướng dẫn này sử dụng phiên bản 21.10 trở lên; hãy kiểm tra tính tương thích nếu sử dụng phiên bản cũ hơn.
+
+**Làm thế nào để xử lý nhiều đoạn văn trong một hình dạng duy nhất?**  
+Lặp lại qua `textFrame.Paragraphs` thu thập và áp dụng `GetRect()` phương pháp cho từng đoạn văn.
+
+**Tôi phải làm gì nếu tọa độ văn bản của tôi không chính xác?**  
+Xác minh rằng chỉ mục trang chiếu, chỉ mục hình dạng và phương pháp truy cập đoạn văn của bạn được triển khai chính xác.
+
+**Có bất kỳ hạn chế nào khi lấy tọa độ đoạn văn không?**  
+Đảm bảo rằng bài thuyết trình của bạn không bị hỏng và tất cả các trang chiếu đều chứa các hình dạng mong muốn có khung văn bản.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

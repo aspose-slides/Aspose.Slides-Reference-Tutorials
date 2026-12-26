@@ -171,20 +171,20 @@ Félicitations, vous maîtrisez l'ajout et la mise en forme de cadres photo dans
 
 ## Section FAQ (H2)
 
-1. **Comment changer la couleur de la bordure d'un cadre photo ?**
-   - Ajuster `cf.line_format.fill_format.solid_fill_color.color` à tout désiré `drawing.Color`.
+**Comment changer la couleur de la bordure d'un cadre photo ?**  
+Ajuster `cf.line_format.fill_format.solid_fill_color.color` à tout désiré `drawing.Color`.
 
-2. **Puis-je faire pivoter les images dans les cadres ?**
-   - Oui, utilisez le `cf.rotation` propriété pour définir votre angle préféré.
+**Puis-je faire pivoter les images dans les cadres ?**  
+Oui, utilisez le `cf.rotation` propriété pour définir votre angle préféré.
 
-3. **Est-il possible d'ajouter plusieurs cadres photo dans une diapositive ?**
-   - Absolument ! Répétez les étapes 4 et 5 pour chaque image à encadrer.
+**Est-il possible d'ajouter plusieurs cadres photo dans une diapositive ?**  
+Absolument ! Répétez les étapes 4 et 5 pour chaque image à encadrer.
 
-4. **Que faire si mon image ne correspond pas aux dimensions par défaut ?**
-   - Modifier les paramètres de largeur et de hauteur lors de l'appel `add_picture_frame`.
+**Que faire si mon image ne correspond pas aux dimensions par défaut ?**  
+Modifier les paramètres de largeur et de hauteur lors de l'appel `add_picture_frame`.
 
-5. **Comment résoudre les erreurs lors de l'installation d'Aspose.Slides ?**
-   - Vérifiez la compatibilité de votre version Python, assurez-vous que toutes les dépendances sont installées et consultez [Forums Aspose](https://forum.aspose.com/c/slides/11) pour un soutien supplémentaire.
+**Comment résoudre les erreurs lors de l'installation d'Aspose.Slides ?**  
+Vérifiez la compatibilité de votre version Python, assurez-vous que toutes les dépendances sont installées et consultez [Forums Aspose](https://forum.aspose.com/c/slides/11) pour un soutien supplémentaire.
 
 ## Ressources
 - **Documentation**: Plongez plus profondément dans les fonctionnalités d'Aspose.Slides sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

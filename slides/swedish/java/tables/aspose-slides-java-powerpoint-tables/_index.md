@@ -181,14 +181,17 @@ Experimentera med olika tabellstilar och layouter, integrera diagram i dina tabe
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Ett bibliotek för att skapa, modifiera och konvertera presentationer programmatiskt i Java.
-2. **Hur installerar jag Aspose.Slides med hjälp av Maven?**
-   - Lägg till det angivna beroendekodssnippet till din `pom.xml`.
-3. **Kan jag ändra kantfärger till andra än röda?**
-   - Ja, använd `setColor()` med valfritt önskat färgvärde.
-4. **Vilka är några vanliga användningsområden för att sammanfoga celler i en tabell?**
-   - Att sammanfoga celler är användbart för att skapa rubriker eller kombinera information över flera kolumner/rader.
+**Vad är Aspose.Slides för Java?**  
+Ett bibliotek för att skapa, modifiera och konvertera presentationer programmatiskt i Java.
+
+**Hur installerar jag Aspose.Slides med hjälp av Maven?**  
+Lägg till det angivna beroendekodssnippet till din `pom.xml`.
+
+**Kan jag ändra kantfärger till andra än röda?**  
+Ja, använd `setColor()` med valfritt önskat färgvärde.
+
+**Vilka är några vanliga användningsområden för att sammanfoga celler i en tabell?**  
+Att sammanfoga celler är användbart för att skapa rubriker eller kombinera information över flera kolumner/rader.
 
 ## Nyckelordsrekommendationer
 - "Aspose.Slides för Java"

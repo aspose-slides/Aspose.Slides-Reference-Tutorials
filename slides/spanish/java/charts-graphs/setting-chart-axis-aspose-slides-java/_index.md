@@ -116,16 +116,21 @@ Ya aprendiste a establecer la posición del eje horizontal de un gráfico con As
 Experimente con diferentes tipos de gráficos y configuraciones para ver cuál se adapta mejor a sus necesidades. Considere explorar otras funciones de Aspose.Slides para mejorar aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo configurar la posición del eje en cualquier tipo de gráfico?**
-   - Sí, esta función se puede aplicar a varios tipos de gráficos compatibles con Aspose.Slides.
-2. **¿Qué pasa si mis cambios no aparecen en la presentación guardada?**
-   - Asegúrese de guardar la presentación utilizando `pres.save()` después de realizar sus modificaciones.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice prácticas de gestión de datos eficientes y deseche los objetos cuando ya no sean necesarios.
-4. **¿Puedo integrar Aspose.Slides con otras bibliotecas Java?**
-   - Por supuesto, Aspose.Slides se puede integrar perfectamente con otras herramientas y marcos de Java.
-5. **¿Dónde puedo encontrar más ejemplos de personalización de gráficos?**
-   - Explora el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y ejemplos de código adicionales.
+
+**¿Puedo configurar la posición del eje en cualquier tipo de gráfico?**  
+Sí, esta función se puede aplicar a varios tipos de gráficos compatibles con Aspose.Slides.
+
+**¿Qué pasa si mis cambios no aparecen en la presentación guardada?**  
+Asegúrese de guardar la presentación utilizando `pres.save()` después de realizar sus modificaciones.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice prácticas de gestión de datos eficientes y deseche los objetos cuando ya no sean necesarios.
+
+**¿Puedo integrar Aspose.Slides con otras bibliotecas Java?**  
+Por supuesto, Aspose.Slides se puede integrar perfectamente con otras herramientas y marcos de Java.
+
+**¿Dónde puedo encontrar más ejemplos de personalización de gráficos?**  
+Explora el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y ejemplos de código adicionales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

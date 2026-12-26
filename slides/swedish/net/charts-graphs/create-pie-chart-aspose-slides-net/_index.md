@@ -107,16 +107,22 @@ Genom att följa den här handledningen har du lärt dig hur du programmatiskt s
 ### Nästa steg
 Utforska vidare genom att anpassa diagramstilar, lägga till fler diagramtyper eller integrera andra Aspose-komponenter som Aspose.Cells för förbättrade datahanteringsmöjligheter.
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**  
-   Ett robust bibliotek för att programmatiskt manipulera PowerPoint-presentationer i .NET.
-2. **Kan jag använda Aspose.Slides utan licens?**  
-   Ja, men med begränsningar. Överväg att skaffa en gratis provperiod eller köpa en licens för alla funktioner.
-3. **Hur uppdaterar jag diagramdata dynamiskt?**  
-   Använd externa arbetsböcker och ange deras URL:er i `SetExternalWorkbook` metod.
-4. **Kan Aspose.Slides användas på flera plattformar?**  
-   Ja, den stöder .NET Framework och .NET Core/.NET 5+ i Windows, macOS och Linux.
-5. **Vilka andra diagramtyper stöds?**  
-   Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram och mer med Aspose.Slides.
+
+**Vad är Aspose.Slides?**  
+Ett robust bibliotek för att programmatiskt manipulera PowerPoint-presentationer i .NET.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en gratis provperiod eller köpa en licens för alla funktioner.
+
+**Hur uppdaterar jag diagramdata dynamiskt?**  
+Använd externa arbetsböcker och ange deras URL:er i `SetExternalWorkbook` metod.
+
+**Kan Aspose.Slides användas på flera plattformar?**  
+Ja, den stöder .NET Framework och .NET Core/.NET 5+ i Windows, macOS och Linux.
+
+**Vilka andra diagramtyper stöds?**  
+Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram och mer med Aspose.Slides.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner senaste versionen](https://releases.aspose.com/slides/net/)

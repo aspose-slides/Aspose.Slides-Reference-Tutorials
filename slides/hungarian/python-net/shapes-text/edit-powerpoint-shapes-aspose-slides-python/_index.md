@@ -178,20 +178,20 @@ Próbáld ki a tanultakat egy valós projektben, vagy hozz létre saját prezent
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
 
-2. **Szerkeszthetem az alakzatokat az eredeti útvonalak módosítása nélkül?**
-   - Igen, új útvonalakat is ráhelyezhetsz, miközben megtartod az eredetieket.
+**Szerkeszthetem az alakzatokat az eredeti útvonalak módosítása nélkül?**  
+Igen, új útvonalakat is ráhelyezhetsz, miközben megtartod az eredetieket.
 
-3. **Milyen gyakori problémák merülnek fel az alakzatok geometriájának szerkesztésekor?**
-   - Győződjön meg arról, hogy az elérési utak megfelelően vannak formázva, és kompatibilisek a dia méreteivel.
+**Milyen gyakori problémák merülnek fel az alakzatok geometriájának szerkesztésekor?**  
+Győződjön meg arról, hogy az elérési utak megfelelően vannak formázva, és kompatibilisek a dia méreteivel.
 
-4. **Hogyan kezelhetek több diát?**
-   - Hurok végig `pres.slides` a módosítások alkalmazásához az összes dián.
+**Hogyan kezelhetek több diát?**  
+Hurok végig `pres.slides` a módosítások alkalmazásához az összes dián.
 
-5. **Használhatom a ShapeUtil-t nem szöveges grafikákhoz?**
-   - Természetesen! Hozzon létre egyedi alakzatokat vagy diagramokat hasonló technikákkal.
+**Használhatom a ShapeUtil-t nem szöveges grafikákhoz?**  
+Természetesen! Hozzon létre egyedi alakzatokat vagy diagramokat hasonló technikákkal.
 
 ## Erőforrás
 

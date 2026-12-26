@@ -137,16 +137,21 @@ Teraz masz wiedzę, aby określić formaty plików prezentacji za pomocą Aspose
 - Rozważ integrację z systemami zarządzania dokumentacją.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   Potężna biblioteka do pracy z plikami prezentacji, obsługująca formaty PPTX i ODP.
-2. **Jak radzić sobie z różnymi formatami prezentacji?**
-   Użyj `LoadFormat` wyliczenie umożliwiające dynamiczne przetwarzanie różnych typów plików.
-3. **Czy Aspose.Slides może przetwarzać uszkodzone pliki?**
-   Próbuje przetworzyć jak najwięcej danych, jednak poważnie uszkodzone pliki mogą okazać się nieodwracalne.
-4. **Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**
-   Zacznij od bezpłatnego okresu próbnego lub kup licencję, aby uzyskać pełny dostęp do funkcji i wsparcia.
-5. **Jak zoptymalizować wydajność Aspose.Slides w aplikacjach Java?**
-   Zarządzaj pamięcią w sposób efektywny, szybko zwalniaj zasoby i konfiguruj opcje JVM, aby uzyskać lepszą wydajność.
+
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka do pracy z plikami prezentacji, obsługująca formaty PPTX i ODP.
+
+**Jak radzić sobie z różnymi formatami prezentacji?**  
+Użyj `LoadFormat` wyliczenie umożliwiające dynamiczne przetwarzanie różnych typów plików.
+
+**Czy Aspose.Slides może przetwarzać uszkodzone pliki?**  
+Próbuje przetworzyć jak najwięcej danych, jednak poważnie uszkodzone pliki mogą okazać się nieodwracalne.
+
+**Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**  
+Zacznij od bezpłatnego okresu próbnego lub kup licencję, aby uzyskać pełny dostęp do funkcji i wsparcia.
+
+**Jak zoptymalizować wydajność Aspose.Slides w aplikacjach Java?**  
+Zarządzaj pamięcią w sposób efektywny, szybko zwalniaj zasoby i konfiguruj opcje JVM, aby uzyskać lepszą wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

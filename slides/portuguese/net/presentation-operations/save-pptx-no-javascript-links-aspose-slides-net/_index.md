@@ -117,20 +117,20 @@ Seguindo este guia, você aprendeu a usar o Aspose.Slides para .NET para salvar 
 
 ## Seção de perguntas frequentes
 
-1. **E se o caminho especificado não existir?**
-   - Certifique-se de que os diretórios de origem e de saída estejam configurados corretamente antes de executar o código.
+**E se o caminho especificado não existir?**  
+Certifique-se de que os diretórios de origem e de saída estejam configurados corretamente antes de executar o código.
 
-2. **Posso usar esse recurso com arquivos grandes do PowerPoint?**
-   - Sim, mas considere carregar apenas os slides necessários para otimizar o desempenho.
+**Posso usar esse recurso com arquivos grandes do PowerPoint?**  
+Sim, mas considere carregar apenas os slides necessários para otimizar o desempenho.
 
-3. **Como lidar com exceções durante o salvamento?**
-   - Implemente blocos try-catch em torno da operação de salvamento para gerenciar possíveis erros de forma eficaz.
+**Como lidar com exceções durante o salvamento?**  
+Implemente blocos try-catch em torno da operação de salvamento para gerenciar possíveis erros de forma eficaz.
 
-4. **Existe uma maneira de registrar links ignorados?**
-   - Atualmente, o Aspose.Slides não fornece registro para links ignorados, mas você pode implementar registro personalizado antes de processar cada link.
+**Existe uma maneira de registrar links ignorados?**  
+Atualmente, o Aspose.Slides não fornece registro para links ignorados, mas você pode implementar registro personalizado antes de processar cada link.
 
-5. **Esse recurso pode ser integrado a outros sistemas?**
-   - Com certeza! Considere integrar com sistemas de gerenciamento de documentos ou automatizar o processo em aplicativos maiores.
+**Esse recurso pode ser integrado a outros sistemas?**  
+Com certeza! Considere integrar com sistemas de gerenciamento de documentos ou automatizar o processo em aplicativos maiores.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

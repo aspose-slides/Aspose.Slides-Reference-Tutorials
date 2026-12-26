@@ -154,20 +154,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Schrifteigenschaften von Diagr
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PowerPoint-Präsentationen mit Python.
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PowerPoint-Präsentationen mit Python.
 
-2. **Wie wende ich verschiedene Schriftarten auf meine Diagrammdatentabelle an?**
-   - Verwenden Sie die `font_name` Eigentum innerhalb `portion_format` um bestimmte Schriftarten wie Arial oder Times New Roman einzustellen.
+**Wie wende ich verschiedene Schriftarten auf meine Diagrammdatentabelle an?**  
+Verwenden Sie die `font_name` Eigentum innerhalb `portion_format` um bestimmte Schriftarten wie Arial oder Times New Roman einzustellen.
 
-3. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Sie können eine Testversion mit Einschränkungen herunterladen und nutzen. Für die erweiterte Nutzung während der Entwicklung steht eine temporäre Lizenz zur Verfügung.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Sie können eine Testversion mit Einschränkungen herunterladen und nutzen. Für die erweiterte Nutzung während der Entwicklung steht eine temporäre Lizenz zur Verfügung.
 
-4. **Ist es möglich, die Schriftfarbe von Diagrammdatentabellen zu ändern?**
-   - Ja, anpassen `portion_format.fill_format.fill_type` und stellen Sie die gewünschten Farben mithilfe von RGB-Werten ein.
+**Ist es möglich, die Schriftfarbe von Diagrammdatentabellen zu ändern?**  
+Ja, anpassen `portion_format.fill_format.fill_type` und stellen Sie die gewünschten Farben mithilfe von RGB-Werten ein.
 
-5. **Wie gehe ich mit Fehlern beim Anpassen von Schriftarten in Aspose.Slides um?**
-   - Stellen Sie sicher, dass alle Eigenschaften korrekt referenziert und initialisiert sind, bevor Sie sie anwenden. Suchen Sie nach Updates oder Patches für die Bibliothek, falls weiterhin Probleme bestehen.
+**Wie gehe ich mit Fehlern beim Anpassen von Schriftarten in Aspose.Slides um?**  
+Stellen Sie sicher, dass alle Eigenschaften korrekt referenziert und initialisiert sind, bevor Sie sie anwenden. Suchen Sie nach Updates oder Patches für die Bibliothek, falls weiterhin Probleme bestehen.
 
 ## Ressourcen
 

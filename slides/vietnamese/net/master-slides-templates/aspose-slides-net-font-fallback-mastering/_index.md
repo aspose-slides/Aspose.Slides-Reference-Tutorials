@@ -175,20 +175,20 @@ Sẵn sàng áp dụng những gì bạn đã học? Hãy tìm hiểu sâu hơn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Quy tắc dự phòng phông chữ trong Aspose.Slides là gì?**
-   - Nó chỉ định phông chữ thay thế cho các ký tự không được phông chữ chính hỗ trợ, đảm bảo hiển thị nhất quán trên các hệ thống.
+**Quy tắc dự phòng phông chữ trong Aspose.Slides là gì?**  
+Nó chỉ định phông chữ thay thế cho các ký tự không được phông chữ chính hỗ trợ, đảm bảo hiển thị nhất quán trên các hệ thống.
 
-2. **Làm thế nào để kiểm tra phông chữ hiển thị của bài thuyết trình?**
-   - Hiển thị slide dưới dạng hình ảnh và xem lại trên các thiết bị khác nhau để kiểm tra sự không nhất quán.
+**Làm thế nào để kiểm tra phông chữ hiển thị của bài thuyết trình?**  
+Hiển thị slide dưới dạng hình ảnh và xem lại trên các thiết bị khác nhau để kiểm tra sự không nhất quán.
 
-3. **Tôi có thể tự động hóa quy trình này trong một loạt bài thuyết trình không?**
-   - Có, hãy viết kịch bản áp dụng các quy tắc dự phòng cho nhiều tệp bằng cách sử dụng các chức năng của .NET.
+**Tôi có thể tự động hóa quy trình này trong một loạt bài thuyết trình không?**  
+Có, hãy viết kịch bản áp dụng các quy tắc dự phòng cho nhiều tệp bằng cách sử dụng các chức năng của .NET.
 
-4. **Tôi phải làm gì nếu bản trình bày của tôi vẫn hiển thị phông chữ không đúng?**
-   - Xác minh phạm vi quy tắc dự phòng và đảm bảo phông chữ chính xác được cài đặt trên tất cả các hệ thống mục tiêu.
+**Tôi phải làm gì nếu bản trình bày của tôi vẫn hiển thị phông chữ không đúng?**  
+Xác minh phạm vi quy tắc dự phòng và đảm bảo phông chữ chính xác được cài đặt trên tất cả các hệ thống mục tiêu.
 
-5. **Aspose.Slides có phù hợp cho các ứng dụng quy mô lớn không?**
-   - Hoàn toàn đúng, nó được thiết kế để xử lý khối lượng lớn tài liệu với hiệu quả cao.
+**Aspose.Slides có phù hợp cho các ứng dụng quy mô lớn không?**  
+Hoàn toàn đúng, nó được thiết kế để xử lý khối lượng lớn tài liệu với hiệu quả cao.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

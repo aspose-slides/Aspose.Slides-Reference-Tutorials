@@ -117,20 +117,20 @@ presentation = slides.Presentation()
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將其添加到您的環境中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將其添加到您的環境中。
 
-2. **什麼是合併儲存格？**
-   - 合併儲存格將表格中的多個儲存格組合成一個較大的儲存格。
+**什麼是合併儲存格？**  
+合併儲存格將表格中的多個儲存格組合成一個較大的儲存格。
 
-3. **我可以將此功能與其他程式語言一起使用嗎？**
-   - Aspose.Slides 也支援.NET、Java 等；查看文件以了解具體資訊。
+**我可以將此功能與其他程式語言一起使用嗎？**  
+Aspose.Slides 也支援.NET、Java 等；查看文件以了解具體資訊。
 
-4. **如何解決安裝問題？**
-   - 確保 Python 已正確安裝，並且在 pip 安裝期間具有有效的網路連線。
+**如何解決安裝問題？**  
+確保 Python 已正確安裝，並且在 pip 安裝期間具有有效的網路連線。
 
-5. **如果需要的話我可以在哪裡找到進一步的幫助？**
-   - 訪問 [Aspose.Slides 支援論壇](https://forum.aspose.com/c/slides/11) 獲得社區和官方支持。
+**如果需要的話我可以在哪裡找到進一步的幫助？**  
+訪問 [Aspose.Slides 支援論壇](https://forum.aspose.com/c/slides/11) 獲得社區和官方支持。
 
 ## 資源
 - **文件:** https://reference.aspose.com/slides/python-net/

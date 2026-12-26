@@ -113,16 +113,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak usuwać slajdy za pomocą ich i
 **Wezwanie do działania:** Wdróż to rozwiązanie w swoim kolejnym projekcie, aby usprawnić edycję programu PowerPoint!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides Python?**
-   - Używać `pip install aspose.slides` aby dodać bibliotekę do swojego środowiska.
-2. **Czy mogę usunąć kilka slajdów jednocześnie?**
-   - Obecnie musisz zadzwonić `remove_at()` dla każdego slajdu osobno według indeksu.
-3. **Co się stanie, jeśli spróbuję usunąć nieistniejący indeks slajdu?**
-   - Napotkasz błąd. Upewnij się, że indeksy mieszczą się w istniejącym zakresie.
-4. **Jak uzyskać tymczasową licencję?**
-   - Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) Więcej szczegółów.
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Slides?**
-   - Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/).
+
+**Jak zainstalować Aspose.Slides Python?**  
+Używać `pip install aspose.slides` aby dodać bibliotekę do swojego środowiska.
+
+**Czy mogę usunąć kilka slajdów jednocześnie?**  
+Obecnie musisz zadzwonić `remove_at()` dla każdego slajdu osobno według indeksu.
+
+**Co się stanie, jeśli spróbuję usunąć nieistniejący indeks slajdu?**  
+Napotkasz błąd. Upewnij się, że indeksy mieszczą się w istniejącym zakresie.
+
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) Więcej szczegółów.
+
+**Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Slides?**  
+Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - Dokumentacja: [Oficjalna dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

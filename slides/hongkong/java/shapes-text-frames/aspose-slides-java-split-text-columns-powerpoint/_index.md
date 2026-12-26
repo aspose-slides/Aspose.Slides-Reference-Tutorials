@@ -164,20 +164,20 @@ String[] columnsText = textFrame.splitTextByColumns();
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Java？**
-   - 使用 Maven、Gradle，或直接從 [Aspose](https://releases。aspose.com/slides/java/).
+**如何安裝 Aspose.Slides for Java？**  
+使用 Maven、Gradle，或直接從 [Aspose](https://releases。aspose.com/slides/java/).
 
-2. **我可以將此庫與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供 .NET、C++ 等版本。
+**我可以將此庫與其他程式語言一起使用嗎？**  
+是的，Aspose 提供 .NET、C++ 等版本。
 
-3. **如果我的文字沒有正確分成列怎麼辦？**
-   - 確保您的 `TextFrame` 分割前內容格式正確。
+**如果我的文字沒有正確分成列怎麼辦？**  
+確保您的 `TextFrame` 分割前內容格式正確。
 
-4. **如何獲得完全存取權限的臨時許可證？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 以取得說明。
+**如何獲得完全存取權限的臨時許可證？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 以取得說明。
 
-5. **在哪裡可以找到更多範例和文件？**
-   - 探索 [Aspose.Slides Java文檔](https://reference。aspose.com/slides/java/).
+**在哪裡可以找到更多範例和文件？**  
+探索 [Aspose.Slides Java文檔](https://reference。aspose.com/slides/java/).
 
 ## 資源
 

@@ -134,20 +134,20 @@ Siap untuk meningkatkan keterampilan otomatisasi PowerPoint Anda ke tingkat beri
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
 
-2. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, ia mendukung banyak platform termasuk Java, C++, dan banyak lagi.
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, ia mendukung banyak platform termasuk Java, C++, dan banyak lagi.
 
-3. **Bagaimana cara menangani berkas presentasi besar secara efisien?**
-   - Gunakan tips kinerja yang disarankan untuk mengelola penggunaan memori dan mengoptimalkan waktu pemrosesan.
+**Bagaimana cara menangani berkas presentasi besar secara efisien?**  
+Gunakan tips kinerja yang disarankan untuk mengelola penggunaan memori dan mengoptimalkan waktu pemrosesan.
 
-4. **Apa saja tata letak SmartArt yang tersedia di Aspose.Slides?**
-   - Berbagai tata letak seperti BasicCycle, BlockList, dll., dapat digunakan untuk beragam kebutuhan desain.
+**Apa saja tata letak SmartArt yang tersedia di Aspose.Slides?**  
+Berbagai tata letak seperti BasicCycle, BlockList, dll., dapat digunakan untuk beragam kebutuhan desain.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi situs resminya [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) dan forum untuk bantuan lebih lanjut.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi situs resminya [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) dan forum untuk bantuan lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

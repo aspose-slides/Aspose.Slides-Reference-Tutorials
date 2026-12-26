@@ -130,8 +130,9 @@ Vous savez maintenant comment créer des formes et ajouter des cadres de texte a
 Pour explorer davantage les capacités d'Aspose.Slides, pensez à vous plonger dans sa documentation complète ou à expérimenter d'autres fonctionnalités telles que les transitions de diapositives et les animations.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides pour .NET dans des projets commerciaux ?**
-   - Oui, mais vous aurez besoin d'une licence appropriée pour une utilisation commerciale.
-   
-2. **Comment enregistrer la présentation après avoir apporté des modifications ?**
-   - Utilisez `presentation.Save("filename.pptx\
+
+**Puis-je utiliser Aspose.Slides pour .NET dans des projets commerciaux ?**  
+Oui, mais vous aurez besoin d'une licence appropriée pour une utilisation commerciale.
+
+**Comment enregistrer la présentation après avoir apporté des modifications ?**  
+Utilisez `presentation.Save("filename.pptx\

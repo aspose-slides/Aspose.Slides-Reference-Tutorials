@@ -156,20 +156,20 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren eigenen Projekten zu implementiere
 
 ## FAQ-Bereich
 
-1. **Welche .NET-Version ist mindestens für Aspose.Slides erforderlich?**
-   - Die Bibliothek unterstützt .NET Framework 4.5 oder höher.
+**Welche .NET-Version ist mindestens für Aspose.Slides erforderlich?**  
+Die Bibliothek unterstützt .NET Framework 4.5 oder höher.
 
-2. **Kann ich die Sichtbarkeit der Fußzeile in einer Präsentation mit mehreren Masterfolien festlegen?**
-   - Ja, durchlaufen Sie jede Masterfolie, um die Einstellungen einzeln anzuwenden.
+**Kann ich die Sichtbarkeit der Fußzeile in einer Präsentation mit mehreren Masterfolien festlegen?**  
+Ja, durchlaufen Sie jede Masterfolie, um die Einstellungen einzeln anzuwenden.
 
-3. **Wie gehe ich mit Präsentationen ohne Masterfolie um?**
-   - Sie können eine erstellen mit `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Wie gehe ich mit Präsentationen ohne Masterfolie um?**  
+Sie können eine erstellen mit `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Was passiert, wenn mein Fußzeilentext nach dem Festlegen der Sichtbarkeit nicht sichtbar ist?**
-   - Stellen Sie sicher, dass der Fußzeileninhalt auf allen Master- und Layoutfolien richtig eingestellt ist.
+**Was passiert, wenn mein Fußzeilentext nach dem Festlegen der Sichtbarkeit nicht sichtbar ist?**  
+Stellen Sie sicher, dass der Fußzeileninhalt auf allen Master- und Layoutfolien richtig eingestellt ist.
 
-5. **Gibt es eine Möglichkeit, Aspose.Slides zu testen, ohne es sofort zu kaufen?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
+**Gibt es eine Möglichkeit, Aspose.Slides zu testen, ohne es sofort zu kaufen?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
 
 ## Ressourcen
 

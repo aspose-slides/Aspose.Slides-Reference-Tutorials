@@ -131,16 +131,20 @@ Python için Aspose.Slides ile mürekkep kontrolünde ustalaşarak, sunumların�
 
 ## SSS Bölümü
 
-1. **Mürekkep nesnelerinin dışa aktarımlarda her zaman gizli olduğundan nasıl emin olabilirim?**
-   - Ayarlamak `pdf_options.ink_options.hide_ink` ile `True`.
-2. **Mürekkep nesnelerini göstermeden ROP işlemlerini kullanabilir miyim?**
-   - Hayır, ROP işlemleri yalnızca mürekkep nesnelerini görüntülerken uygulanabilir.
-3. **PDF dışa aktarımım yavaşsa veya çok fazla bellek kullanıyorsa ne yapmalıyım?**
-   - Büyük dosyaları segmentler halinde işleyerek ve dışa aktarma ayarlarını ince ayarlayarak kodunuzu optimize edin.
-4. **Aspose.Slides özelliklerini kullanmanın lisans maliyeti var mı?**
-   - Evet, deneme süresinin ardından tüm özelliklere erişim için bir lisans satın almanız gerekecektir.
-5. **Aspose.Slides Python entegrasyonu hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) ve destek forumları.
+**Mürekkep nesnelerinin dışa aktarımlarda her zaman gizli olduğundan nasıl emin olabilirim?**  
+Ayarlamak `pdf_options.ink_options.hide_ink` ile `True`.
+
+**Mürekkep nesnelerini göstermeden ROP işlemlerini kullanabilir miyim?**  
+Hayır, ROP işlemleri yalnızca mürekkep nesnelerini görüntülerken uygulanabilir.
+
+**PDF dışa aktarımım yavaşsa veya çok fazla bellek kullanıyorsa ne yapmalıyım?**  
+Büyük dosyaları segmentler halinde işleyerek ve dışa aktarma ayarlarını ince ayarlayarak kodunuzu optimize edin.
+
+**Aspose.Slides özelliklerini kullanmanın lisans maliyeti var mı?**  
+Evet, deneme süresinin ardından tüm özelliklere erişim için bir lisans satın almanız gerekecektir.
+
+**Aspose.Slides Python entegrasyonu hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) ve destek forumları.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -122,16 +122,22 @@ Az optimális teljesítmény biztosítása érdekében:
 Most már elsajátítottad, hogyan adhatsz hozzá, érhetsz el és távolíthatsz el egyéni dokumentumtulajdonságokat PowerPointban az Aspose.Slides for Java használatával. Ezek a készségek segítenek a prezentációk metaadatainak hatékony kezelésében, és javítják a személyre szabott tartalom megjelenítésének képességét.
 Következő lépések? Kísérletezz ezen technikák integrálásával a projektjeidbe, vagy fedezd fel az Aspose.Slides for Java további funkcióit. Jó kódolást!
 ## GYIK szekció
-1. **Hozzáadhatok nem karakterlánc tulajdonságokat?**
-   - Igen, az Aspose.Slides különféle adattípusokat támogat, beleértve az egész számokat és a karakterláncokat.
-2. **Mi történik, ha már létezik egyéni tulajdonság?**
-   - A meglévő tulajdonság felülírásra kerül az újonnan beállított értékkel.
-3. **Hogyan kezeljem a nagyméretű prezentációkat?**
-   - Optimalizálás a felesleges tulajdonságok csökkentésével és a memória hatékony kezelésével.
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzióval kezdheted, vagy kérhetsz ideiglenes licencet a teljes funkcionalitás eléréséhez.
-5. **Integrálhatom ezt más rendszerekkel?**
-   - Igen, az egyéni tulajdonságok integrációs pontként használhatók más szoftvermegoldásokkal.
+
+**Hozzáadhatok nem karakterlánc tulajdonságokat?**  
+Igen, az Aspose.Slides különféle adattípusokat támogat, beleértve az egész számokat és a karakterláncokat.
+
+**Mi történik, ha már létezik egyéni tulajdonság?**  
+A meglévő tulajdonság felülírásra kerül az újonnan beállított értékkel.
+
+**Hogyan kezeljem a nagyméretű prezentációkat?**  
+Optimalizálás a felesleges tulajdonságok csökkentésével és a memória hatékony kezelésével.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzióval kezdheted, vagy kérhetsz ideiglenes licencet a teljes funkcionalitás eléréséhez.
+
+**Integrálhatom ezt más rendszerekkel?**  
+Igen, az egyéni tulajdonságok integrációs pontként használhatók más szoftvermegoldásokkal.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)
 - **Letöltés:** [Legújabb Aspose.Slides kiadás](https://releases.aspose.com/slides/java/)

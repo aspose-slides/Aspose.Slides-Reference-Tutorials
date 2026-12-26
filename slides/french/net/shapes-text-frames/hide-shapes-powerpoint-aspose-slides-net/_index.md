@@ -140,16 +140,21 @@ En suivant ce guide, vous avez appris à masquer des formes spécifiques dans Po
 Nous vous encourageons à implémenter cette solution dans vos projets. Pour les difficultés, consultez les ressources ci-dessous ou demandez de l'aide sur le forum.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un texte alternatif ?**
-   Le texte alternatif permet d'attribuer une étiquette descriptive aux formes pour une identification et une manipulation plus faciles dans le code.
-2. **Puis-je masquer des formes avec différents types de texte ?**
-   Oui, toute chaîne attribuée comme texte alternatif peut être utilisée à des fins de masquage.
-3. **Y a-t-il une limite au nombre de formes que je peux masquer ?**
-   Il n’existe aucune limite inhérente, mais les performances peuvent varier avec des présentations plus grandes.
-4. **Comment puis-je m’assurer que mon application gère efficacement les présentations volumineuses ?**
-   Optimisez l'utilisation des ressources en gérant efficacement la mémoire et en mettant à jour Aspose.Slides régulièrement.
-5. **Où puis-je trouver une assistance supplémentaire si nécessaire ?**
-   Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) ou consultez leur documentation complète pour obtenir une assistance supplémentaire.
+
+**Qu'est-ce qu'un texte alternatif ?**  
+Le texte alternatif permet d'attribuer une étiquette descriptive aux formes pour une identification et une manipulation plus faciles dans le code.
+
+**Puis-je masquer des formes avec différents types de texte ?**  
+Oui, toute chaîne attribuée comme texte alternatif peut être utilisée à des fins de masquage.
+
+**Y a-t-il une limite au nombre de formes que je peux masquer ?**  
+Il n’existe aucune limite inhérente, mais les performances peuvent varier avec des présentations plus grandes.
+
+**Comment puis-je m’assurer que mon application gère efficacement les présentations volumineuses ?**  
+Optimisez l'utilisation des ressources en gérant efficacement la mémoire et en mettant à jour Aspose.Slides régulièrement.
+
+**Où puis-je trouver une assistance supplémentaire si nécessaire ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) ou consultez leur documentation complète pour obtenir une assistance supplémentaire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

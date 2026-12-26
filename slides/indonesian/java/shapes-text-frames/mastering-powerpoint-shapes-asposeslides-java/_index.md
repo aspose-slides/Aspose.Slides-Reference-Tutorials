@@ -165,12 +165,14 @@ Anda kini telah menguasai dasar-dasar membuat dan menghubungkan bentuk di PowerP
 
 ## Bagian FAQ
 
-1. **Bagaimana jika bentuk saya tidak terhubung?**
-   - Pastikan indeks situs koneksi berada dalam batas yang valid.
-2. **Bisakah saya menggunakan tipe bentuk lainnya?**
-   - Ya, jelajahi berbagai `ShapeType` pilihan yang tersedia di Aspose.Slides.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Terapkan strategi pengoptimalan kinerja yang dibahas sebelumnya.
+**Bagaimana jika bentuk saya tidak terhubung?**  
+Pastikan indeks situs koneksi berada dalam batas yang valid.
+
+**Bisakah saya menggunakan tipe bentuk lainnya?**  
+Ya, jelajahi berbagai `ShapeType` pilihan yang tersedia di Aspose.Slides.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Terapkan strategi pengoptimalan kinerja yang dibahas sebelumnya.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

@@ -98,16 +98,22 @@ Ez az oktatóanyag bemutatta, hogyan menthet prezentációkat PDF formátumban, 
 - Vizsgálja meg az integrációs lehetőségeket a prezentációkkal kapcsolatos feladatok automatizálására.
 Készen állsz a megoldás bevezetésére? Próbáld ki még ma a projektjeidben!
 ## GYIK szekció
-1. **Mi a raszterizálás a PDF konvertálásában?**
-   - A raszterizálás képpé alakítja a szöveget, biztosítva, hogy a nem támogatott betűtípusok helyesen jelenjenek meg.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzió áll rendelkezésre az alapvető funkciók teszteléséhez.
-3. **Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Optimalizálja a tartalmat és hatékonyan kezelje a memóriát.
-4. **Hol találok további forrásokat az Aspose.Slides for .NET-hez?**
-   - Látogassa meg a [dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatásért.
-5. **Mi van, ha a PDF konvertálás sikertelen?**
-   - Keressen gyakori problémákat, például hiányzó betűtípusokat vagy nem megfelelő jogosultságokat, és tekintse meg az ebben az útmutatóban található hibaelhárítási tippeket.
+
+**Mi a raszterizálás a PDF konvertálásában?**  
+A raszterizálás képpé alakítja a szöveget, biztosítva, hogy a nem támogatott betűtípusok helyesen jelenjenek meg.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzió áll rendelkezésre az alapvető funkciók teszteléséhez.
+
+**Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Optimalizálja a tartalmat és hatékonyan kezelje a memóriát.
+
+**Hol találok további forrásokat az Aspose.Slides for .NET-hez?**  
+Látogassa meg a [dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatásért.
+
+**Mi van, ha a PDF konvertálás sikertelen?**  
+Keressen gyakori problémákat, például hiányzó betűtípusokat vagy nem megfelelő jogosultságokat, és tekintse meg az ebben az útmutatóban található hibaelhárítási tippeket.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)
 - **Letöltés**: [Aspose.Slides kiadások](https://releases.aspose.com/slides/net/)

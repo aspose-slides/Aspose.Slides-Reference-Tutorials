@@ -133,16 +133,21 @@ Bây giờ, bạn hẳn đã hiểu rõ cách thêm cột vào khung văn bản 
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này vào một trong các dự án của bạn và khám phá thêm các tùy chọn tùy chỉnh nâng cao có sẵn trong Aspose.Slides.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm nhiều hơn hai cột không?**
-   - Vâng, điều chỉnh `column_count` đến bất kỳ số nào mong muốn.
-2. **Nếu văn bản của tôi không phù hợp thì sao?**
-   - Thay đổi kích thước hình dạng hoặc giảm kích thước phông chữ để phù hợp hơn.
-3. **Tôi có cần giấy phép cho tất cả các tính năng không?**
-   - Mặc dù một số tính năng có sẵn ở chế độ dùng thử, nhưng nên sử dụng giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
-4. **Tôi có thể tích hợp nó với các thư viện Python khác không?**
-   - Chắc chắn rồi! Aspose.Slides hoạt động tốt cùng các thư viện xử lý dữ liệu và trình bày khác.
-5. **Có hỗ trợ nào nếu tôi gặp vấn đề không?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu toàn diện của họ để được hỗ trợ.
+
+**Tôi có thể thêm nhiều hơn hai cột không?**  
+Vâng, điều chỉnh `column_count` đến bất kỳ số nào mong muốn.
+
+**Nếu văn bản của tôi không phù hợp thì sao?**  
+Thay đổi kích thước hình dạng hoặc giảm kích thước phông chữ để phù hợp hơn.
+
+**Tôi có cần giấy phép cho tất cả các tính năng không?**  
+Mặc dù một số tính năng có sẵn ở chế độ dùng thử, nhưng nên sử dụng giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
+
+**Tôi có thể tích hợp nó với các thư viện Python khác không?**  
+Chắc chắn rồi! Aspose.Slides hoạt động tốt cùng các thư viện xử lý dữ liệu và trình bày khác.
+
+**Có hỗ trợ nào nếu tôi gặp vấn đề không?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu toàn diện của họ để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Slides Aspose](https://reference.aspose.com/slides/python-net/)

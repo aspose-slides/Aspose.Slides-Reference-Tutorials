@@ -138,20 +138,20 @@ En suivant ce guide, vous avez appris à compresser les polices intégrées dans
 
 ## Section FAQ
 
-1. **Quel est le but de la compression des polices intégrées ?**
-   Réduire la taille du fichier tout en maintenant la qualité de la présentation.
+**Quel est le but de la compression des polices intégrées ?**  
+Réduire la taille du fichier tout en maintenant la qualité de la présentation.
 
-2. **Puis-je utiliser cette méthode avec des fichiers non PPTX ?**
-   Ce tutoriel se concentre sur les fichiers PPTX, mais Aspose.Slides prend également en charge d'autres formats.
+**Puis-je utiliser cette méthode avec des fichiers non PPTX ?**  
+Ce tutoriel se concentre sur les fichiers PPTX, mais Aspose.Slides prend également en charge d'autres formats.
 
-3. **Comment la compression des polices affecte-t-elle la lisibilité du texte ?**
-   Il conserve la même apparence visuelle ; seule la taille du fichier est réduite.
+**Comment la compression des polices affecte-t-elle la lisibilité du texte ?**  
+Il conserve la même apparence visuelle ; seule la taille du fichier est réduite.
 
-4. **Que se passe-t-il si je rencontre des erreurs lors de la compression ?**
-   Vérifiez les chemins et les autorisations, et gérez les exceptions dans votre code.
+**Que se passe-t-il si je rencontre des erreurs lors de la compression ?**  
+Vérifiez les chemins et les autorisations, et gérez les exceptions dans votre code.
 
-5. **Aspose.Slides est-il gratuit à utiliser à des fins commerciales ?**
-   Une version d'essai est disponible, mais l'achat d'une licence est requis pour une utilisation commerciale.
+**Aspose.Slides est-il gratuit à utiliser à des fins commerciales ?**  
+Une version d'essai est disponible, mais l'achat d'une licence est requis pour une utilisation commerciale.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

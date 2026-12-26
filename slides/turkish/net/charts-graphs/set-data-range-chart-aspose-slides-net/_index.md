@@ -116,16 +116,21 @@ Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak bir grafikte programati
 Uygulamaya başlamaya hazır mısınız? Çözümü bugün deneyin ve sunum güncellemelerinizi kolaylaştırın!
 
 ## SSS Bölümü
-1. **Ya grafiğim ilk slaytta değilse?**
-   - Slayt dizinini ayarlayın `presentation.Slides[index]` buna göre.
-2. **Birden fazla grafik için aynı anda aralık belirleyebilir miyim?**
-   - Evet, her grafik nesnesi üzerinde yineleme yapın ve uygulayın `SetRange`.
-3. **Aspose.Slides'ta büyük veri kümelerini nasıl işlerim?**
-   - Verileri daha küçük parçalara ayırın veya işleme mantığınızı optimize edin.
-4. **Excel'i doğrudan Aspose.Slides'a bağlamak mümkün müdür?**
-   - Şimdilik aralığı yukarıda gösterildiği gibi manuel olarak ayarlamanız gerekiyor.
-5. **Grafik veri aralıklarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış aralık sözdizimi ve yanlış tanımlanmış slayt dizinleri yer alır.
+
+**Ya grafiğim ilk slaytta değilse?**  
+Slayt dizinini ayarlayın `presentation.Slides[index]` buna göre.
+
+**Birden fazla grafik için aynı anda aralık belirleyebilir miyim?**  
+Evet, her grafik nesnesi üzerinde yineleme yapın ve uygulayın `SetRange`.
+
+**Aspose.Slides'ta büyük veri kümelerini nasıl işlerim?**  
+Verileri daha küçük parçalara ayırın veya işleme mantığınızı optimize edin.
+
+**Excel'i doğrudan Aspose.Slides'a bağlamak mümkün müdür?**  
+Şimdilik aralığı yukarıda gösterildiği gibi manuel olarak ayarlamanız gerekiyor.
+
+**Grafik veri aralıklarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış aralık sözdizimi ve yanlış tanımlanmış slayt dizinleri yer alır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

@@ -134,20 +134,20 @@ Redo att dyka djupare? Försök att implementera den här lösningen i ditt näs
 
 ## FAQ-sektion
 
-1. **Vad gör `GetLinesCount()` do?**
-   - Den returnerar antalet rader i ett stycke, baserat på den aktuella textramstorleken och formateringen.
+**Vad gör `GetLinesCount()` do?**  
+Den returnerar antalet rader i ett stycke, baserat på den aktuella textramstorleken och formateringen.
 
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för att utforska alla funktioner.
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för att utforska alla funktioner.
 
-3. **Hur ändrar jag bildstorlekar?**
-   - Justera bredd- och höjdegenskaperna för din form eller bildobjekt i presentationen.
+**Hur ändrar jag bildstorlekar?**  
+Justera bredd- och höjdegenskaperna för din form eller bildobjekt i presentationen.
 
-4. **Vad ska jag göra om radantalet är felaktigt?**
-   - Kontrollera textformatering, såsom teckenstorlek och styckeavstånd, vilket kan påverka hur rader beräknas.
+**Vad ska jag göra om radantalet är felaktigt?**  
+Kontrollera textformatering, såsom teckenstorlek och styckeavstånd, vilket kan påverka hur rader beräknas.
 
-5. **Är Aspose.Slides kompatibel med alla .NET-versioner?**
-   - Ja, den stöder ett brett utbud av .NET-ramverk, inklusive .NET Core och .NET 5+.
+**Är Aspose.Slides kompatibel med alla .NET-versioner?**  
+Ja, den stöder ett brett utbud av .NET-ramverk, inklusive .NET Core och .NET 5+.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

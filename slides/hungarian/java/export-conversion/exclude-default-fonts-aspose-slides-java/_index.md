@@ -101,16 +101,22 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Slides egyéb funkci
 **Következő lépések:**
 Kísérletezzen különböző betűtípus-kizárásokkal, és figyelje meg, hogyan befolyásolják a végső HTML-kimenetet. Fontolja meg ezen technikák integrálását az automatizált munkafolyamatokba a dokumentumkonverziós folyamatok egyszerűsítése érdekében.
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár Java alkalmazásokban történő prezentációk kezeléséhez.
-2. **Hogyan szerezhetek hosszú távú használatra jogosító engedélyt?**
-   - Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) licencelési lehetőségek megvásárlásához vagy érdeklődéséhez.
-3. **Kizárhatok egyszerre több betűtípust?**
-   - Igen, adja hozzá az összes kizárni kívánt betűtípusnevet a `fontNameExcludeList` sor.
-4. **Mit tegyek, ha a HTML-kimenetemből hiányoznak a betűtípusok?**
-   - Győződjön meg arról, hogy az egyéni HTML-vezérlő megfelelően van konfigurálva, és az elérési utak pontosan vannak megadva.
-5. **Van-e teljesítménybeli hatása a betűtípusok kizárásának?**
-   - A teljesítményt befolyásolhatják a nagy betűtípus-könyvtárak; szükség szerint optimalizálja az Aspose memóriakezelési funkcióival.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár Java alkalmazásokban történő prezentációk kezeléséhez.
+
+**Hogyan szerezhetek hosszú távú használatra jogosító engedélyt?**  
+Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) licencelési lehetőségek megvásárlásához vagy érdeklődéséhez.
+
+**Kizárhatok egyszerre több betűtípust?**  
+Igen, adja hozzá az összes kizárni kívánt betűtípusnevet a `fontNameExcludeList` sor.
+
+**Mit tegyek, ha a HTML-kimenetemből hiányoznak a betűtípusok?**  
+Győződjön meg arról, hogy az egyéni HTML-vezérlő megfelelően van konfigurálva, és az elérési utak pontosan vannak megadva.
+
+**Van-e teljesítménybeli hatása a betűtípusok kizárásának?**  
+A teljesítményt befolyásolhatják a nagy betűtípus-könyvtárak; szükség szerint optimalizálja az Aspose memóriakezelési funkcióival.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)
 - [Letöltési könyvtár](https://releases.aspose.com/slides/java/)

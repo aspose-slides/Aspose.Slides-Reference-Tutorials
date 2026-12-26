@@ -165,20 +165,20 @@ Prêt à améliorer vos présentations ? Essayez ces transitions dès aujourd'h
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides .NET ?**
-   - Il s'agit d'une bibliothèque qui permet aux développeurs de créer, de modifier et de convertir des présentations PowerPoint dans des applications .NET.
+**À quoi sert Aspose.Slides .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de créer, de modifier et de convertir des présentations PowerPoint dans des applications .NET.
 
-2. **Comment puis-je installer Aspose.Slides .NET ?**
-   - Vous pouvez l'ajouter via l'interface de ligne de commande .NET ou le gestionnaire de packages NuGet comme indiqué ci-dessus.
+**Comment puis-je installer Aspose.Slides .NET ?**  
+Vous pouvez l'ajouter via l'interface de ligne de commande .NET ou le gestionnaire de packages NuGet comme indiqué ci-dessus.
 
-3. **Puis-je appliquer des transitions à toutes les diapositives à la fois ?**
-   - Oui, vous pouvez parcourir toutes les diapositives et appliquer les transitions souhaitées par programmation.
+**Puis-je appliquer des transitions à toutes les diapositives à la fois ?**  
+Oui, vous pouvez parcourir toutes les diapositives et appliquer les transitions souhaitées par programmation.
 
-4. **Quels sont les problèmes courants liés aux transitions de diapositives ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects, un manque d’autorisations d’écriture ou des types de transition incompatibles pour certaines diapositives.
+**Quels sont les problèmes courants liés aux transitions de diapositives ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects, un manque d’autorisations d’écriture ou des types de transition incompatibles pour certaines diapositives.
 
-5. **Comment obtenir une licence d'essai gratuite pour Aspose.Slides ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
+**Comment obtenir une licence d'essai gratuite pour Aspose.Slides ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

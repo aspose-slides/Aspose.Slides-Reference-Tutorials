@@ -175,9 +175,12 @@ def use_ipresentationinfo_to_modify_properties():
 **后续步骤**：考虑探索 Aspose.Slides 的其他功能，例如幻灯片操作或多媒体处理，以进一步提升您的演示文稿。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 它是一个强大的库，用于使用 Python 以编程方式创建、编辑和转换 PowerPoint 文件。
-2. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 将其添加到您的项目中。
-3. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，或者获取临时许可证以获得完全访问权限。
+
+**什么是 Aspose.Slides？**  
+它是一个强大的库，用于使用 Python 以编程方式创建、编辑和转换 PowerPoint 文件。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 将其添加到您的项目中。
+
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，或者获取临时许可证以获得完全访问权限。

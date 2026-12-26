@@ -99,16 +99,22 @@ try (Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/Convert_XPS.p
 ## 結論
 現在，您已經掌握了使用 Aspose.Slides for Java 轉換簡報的基本知識，同時確保高效的資源管理。為了進一步提高您的技能，請考慮探索 Aspose.Slides 提供的其他功能或將其與您使用的其他系統整合。準備好在您自己的專案中實施此解決方案了嗎？試試一下，看看它如何簡化您的簡報轉換任務！
 ## 常見問題部分
-1. **使用 Aspose.Slides for Java 的系統需求是什麼？**
-   - 您需要 JDK 16 或更高版本以及相容的 IDE，如 IntelliJ IDEA 或 Eclipse。
-2. **如何開始免費試用 Aspose.Slides？**
-   - 訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/slides/java/) 下載庫並開始實驗。
-3. **我可以將簡報轉換為 XPS 以外的格式嗎？**
-   - 是的，Aspose.Slides 支援各種輸出格式，包括 PDF、PNG 等。
-4. **如果我的簡報轉換失敗，我該怎麼辦？**
-   - 確保您的檔案路徑正確，並檢查 try 區塊中可能提供線索的異常。
-5. **我一次可以轉換的簡報數量有限制嗎？**
-   - 雖然 Aspose.Slides 本身沒有施加限制，但係統資源可能會影響批次效率。
+
+**使用 Aspose.Slides for Java 的系統需求是什麼？**  
+您需要 JDK 16 或更高版本以及相容的 IDE，如 IntelliJ IDEA 或 Eclipse。
+
+**如何開始免費試用 Aspose.Slides？**  
+訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/slides/java/) 下載庫並開始實驗。
+
+**我可以將簡報轉換為 XPS 以外的格式嗎？**  
+是的，Aspose.Slides 支援各種輸出格式，包括 PDF、PNG 等。
+
+**如果我的簡報轉換失敗，我該怎麼辦？**  
+確保您的檔案路徑正確，並檢查 try 區塊中可能提供線索的異常。
+
+**我一次可以轉換的簡報數量有限制嗎？**  
+雖然 Aspose.Slides 本身沒有施加限制，但係統資源可能會影響批次效率。
+
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)
 - [下載](https://releases.aspose.com/slides/java/)

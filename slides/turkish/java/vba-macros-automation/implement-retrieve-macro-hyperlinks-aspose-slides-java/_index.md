@@ -148,16 +148,21 @@ Java için Aspose.Slides'ı kullanırken performansı iyileştirmek için aşağ
 Bu eğitimde, Java için Aspose.Slides kullanarak makro köprülerinin nasıl ekleneceğini ve alınacağını inceledik. Bu adımları izleyerek, kullanıcı etkileşimini artıran etkileşimli ve dinamik sunumlar oluşturabilirsiniz. Daha fazla araştırma için, Aspose.Slides'ın ek özelliklerine dalmayı veya diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Makro köprü metni nedir?**
-   - Bir sunumda tıklandığında makro köprü metni belirli bir kodu tetikler.
-2. **Slaytlarımdaki şekillerin boyutunu ve konumunu nasıl değiştirebilirim?**
-   - Kullanın `addAutoShape` Boyutları ve konumlandırmayı ayarlamak için yöntemin parametreleri.
-3. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, ancak bellek yönetimi için en iyi uygulamaları takip ettiğinizden emin olun.
-4. **Bir köprü metni ayarlarken hatayla karşılaşırsam ne olur?**
-   - Şeklinizin doğru şekilde eklendiğinden ve makro adının mevcut olduğundan emin olun.
-5. **Aspose.Slides'ın gelişmiş özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**
-   - Keşfetmek [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**Makro köprü metni nedir?**  
+Bir sunumda tıklandığında makro köprü metni belirli bir kodu tetikler.
+
+**Slaytlarımdaki şekillerin boyutunu ve konumunu nasıl değiştirebilirim?**  
+Kullanın `addAutoShape` Boyutları ve konumlandırmayı ayarlamak için yöntemin parametreleri.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, ancak bellek yönetimi için en iyi uygulamaları takip ettiğinizden emin olun.
+
+**Bir köprü metni ayarlarken hatayla karşılaşırsam ne olur?**  
+Şeklinizin doğru şekilde eklendiğinden ve makro adının mevcut olduğundan emin olun.
+
+**Aspose.Slides'ın gelişmiş özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**  
+Keşfetmek [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Java için Aspose.Slides'ı kullanmaya yönelik kapsamlı kılavuz: [Resmi Belgeler](https://reference.aspose.com/slides/java/)

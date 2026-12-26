@@ -119,16 +119,21 @@ Langkah selanjutnya termasuk menjelajahi jenis bagan lain dan fitur lanjutan yan
 **Ajakan Bertindak:** Cobalah menerapkan teknik ini dalam proyek Anda berikutnya untuk menyederhanakan proses pembuatan presentasi Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya menambahkan beberapa grafik pada satu slide?**
-   - Ya, Anda dapat menambahkan beberapa contoh bagan menggunakan metode yang sama untuk memposisikannya sesuai kebutuhan.
-2. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Mendukung .NET Framework dan .NET Core. Selalu periksa catatan kompatibilitas dalam dokumentasi.
-3. **Bagaimana cara mengubah jenis grafik?**
-   - Gunakan yang berbeda `ChartType` pencacahan seperti `Bar`Bahasa Indonesia: `Line`, atau `Pie`.
-4. **Bagaimana jika berkas presentasi saya terlalu besar?**
-   - Optimalkan dengan mengurangi jumlah slide, menggunakan lebih sedikit grafik, dan memastikan penggunaan memori yang efisien.
-5. **Bisakah Aspose.Slides menangani berkas PowerPoint yang rumit?**
-   - Ya, ia mendukung fitur-fitur lanjutan seperti animasi, transisi, dan elemen multimedia.
+
+**Bisakah saya menambahkan beberapa grafik pada satu slide?**  
+Ya, Anda dapat menambahkan beberapa contoh bagan menggunakan metode yang sama untuk memposisikannya sesuai kebutuhan.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Mendukung .NET Framework dan .NET Core. Selalu periksa catatan kompatibilitas dalam dokumentasi.
+
+**Bagaimana cara mengubah jenis grafik?**  
+Gunakan yang berbeda `ChartType` pencacahan seperti `Bar`Bahasa Indonesia: `Line`, atau `Pie`.
+
+**Bagaimana jika berkas presentasi saya terlalu besar?**  
+Optimalkan dengan mengurangi jumlah slide, menggunakan lebih sedikit grafik, dan memastikan penggunaan memori yang efisien.
+
+**Bisakah Aspose.Slides menangani berkas PowerPoint yang rumit?**  
+Ya, ia mendukung fitur-fitur lanjutan seperti animasi, transisi, dan elemen multimedia.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

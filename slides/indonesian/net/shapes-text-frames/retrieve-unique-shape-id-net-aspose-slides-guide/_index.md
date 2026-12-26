@@ -144,16 +144,20 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mencoba fitur Aspose.Slides
 
 ## Bagian FAQ
 
-1. **Apa yang dimaksud dengan `OfficeInteropShapeId` properti mewakili?**
-   - Ini menyediakan pengenal unik untuk bentuk yang dapat digunakan di berbagai versi dan platform PowerPoint.
-2. **Bisakah saya mengambil ID bentuk untuk semua bentuk dalam slide?**
-   - Ya, ulangi setiap bentuk dalam koleksi slide untuk mengambil ID masing-masing.
-3. **Apakah mungkin untuk mengubah properti bentuk menggunakan Aspose.Slides?**
-   - Tentu saja! Anda dapat mengubah berbagai atribut seperti ukuran, warna, dan konten teks secara terprogram.
-4. **Bagaimana cara menangani pengecualian saat bekerja dengan presentasi?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan dengan baik, guna memastikan pengalaman pengguna yang lancar.
-5. **Apakah metode ini dapat bekerja dengan berkas PDF yang dikonversi dari PowerPoint?**
-   - Sementara Aspose.Slides terutama menargetkan format PowerPoint, Anda dapat menjelajahi Aspose.PDF untuk tugas terkait yang melibatkan PDF.
+**Apa yang dimaksud dengan `OfficeInteropShapeId` properti mewakili?**  
+Ini menyediakan pengenal unik untuk bentuk yang dapat digunakan di berbagai versi dan platform PowerPoint.
+
+**Bisakah saya mengambil ID bentuk untuk semua bentuk dalam slide?**  
+Ya, ulangi setiap bentuk dalam koleksi slide untuk mengambil ID masing-masing.
+
+**Apakah mungkin untuk mengubah properti bentuk menggunakan Aspose.Slides?**  
+Tentu saja! Anda dapat mengubah berbagai atribut seperti ukuran, warna, dan konten teks secara terprogram.
+
+**Bagaimana cara menangani pengecualian saat bekerja dengan presentasi?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan dengan baik, guna memastikan pengalaman pengguna yang lancar.
+
+**Apakah metode ini dapat bekerja dengan berkas PDF yang dikonversi dari PowerPoint?**  
+Sementara Aspose.Slides terutama menargetkan format PowerPoint, Anda dapat menjelajahi Aspose.PDF untuk tugas terkait yang melibatkan PDF.
 
 ## Sumber daya
 

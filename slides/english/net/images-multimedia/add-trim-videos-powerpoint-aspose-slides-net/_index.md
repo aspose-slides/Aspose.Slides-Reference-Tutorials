@@ -172,16 +172,21 @@ By following this tutorial, you've learned how to seamlessly add videos to your 
 Next steps: Explore more features of Aspose.Slides like slide transitions or animations to further enrich your presentations!
 
 ## FAQ Section
-1. **Can I use different video formats with Aspose.Slides?**
-   Yes, Aspose.Slides supports a variety of video formats including MP4 and AVI.
-2. **How do I handle licensing for large teams?**
-   Purchase a volume license from Aspose to cover multiple users in your organization.
-3. **What should I do if my presentation file is too large?**
-   Optimize media files before embedding them and consider breaking the presentation into smaller sections.
-4. **Can I automate this process for multiple slides?**
-   Yes, you can loop through slide collections to apply video frames programmatically.
-5. **Where can I find more resources on Aspose.Slides?**
-   Visit [Aspose's official documentation](https://reference.aspose.com/slides/net/) and community forums for additional support.
+
+**Can I use different video formats with Aspose.Slides?**  
+Yes, Aspose.Slides supports a variety of video formats including MP4 and AVI.
+
+**How do I handle licensing for large teams?**  
+Purchase a volume license from Aspose to cover multiple users in your organization.
+
+**What should I do if my presentation file is too large?**  
+Optimize media files before embedding them and consider breaking the presentation into smaller sections.
+
+**Can I automate this process for multiple slides?**  
+Yes, you can loop through slide collections to apply video frames programmatically.
+
+**Where can I find more resources on Aspose.Slides?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/slides/net/) and community forums for additional support.
 
 ## Resources
 - **Documentation**: [Aspose Slides .NET Documentation](https://reference.aspose.com/slides/net/)

@@ -162,20 +162,21 @@ In questo tutorial, hai imparato come automatizzare la colorazione delle serie d
 Successivamente, valuta la possibilità di esplorare funzionalità più avanzate di Aspose.Slides o di integrarlo con altri strumenti di visualizzazione dei dati.
 
 ## Sezione FAQ
-1. **Come posso cambiare il tipo di grafico in Aspose.Slides?**
-   - Utilizzare valori diversi da `ChartType` per creare vari tipi di grafici, come a torta, a linee, ecc.
 
-2. **Posso applicare questo metodo alle presentazioni esistenti?**
-   - Sì, è sufficiente caricare una presentazione esistente e seguire passaggi simili per modificare i grafici.
+**Come posso cambiare il tipo di grafico in Aspose.Slides?**  
+Utilizzare valori diversi da `ChartType` per creare vari tipi di grafici, come a torta, a linee, ecc.
 
-3. **Cosa succede se la mia fonte dati è dinamica?**
-   - Adattare il codice per estrarre i dati dai database o da altre fonti prima di popolare le serie di grafici.
+**Posso applicare questo metodo alle presentazioni esistenti?**  
+Sì, è sufficiente caricare una presentazione esistente e seguire passaggi simili per modificare i grafici.
 
-4. **Come posso gestire set di dati di grandi dimensioni in Aspose.Slides?**
-   - Ottimizza la gestione del tuo set di dati con cicli efficienti e valuta la possibilità di suddividere le presentazioni di grandi dimensioni in presentazioni più piccole.
+**Cosa succede se la mia fonte dati è dinamica?**  
+Adattare il codice per estrarre i dati dai database o da altre fonti prima di popolare le serie di grafici.
 
-5. **Quali sono alcuni problemi comuni quando si lavora con i grafici in Aspose.Slides?**
-   - Assicurare i tipi di dati corretti per i valori del grafico e verificare che gli indici di serie e di categoria corrispondano agli intervalli previsti.
+**Come posso gestire set di dati di grandi dimensioni in Aspose.Slides?**  
+Ottimizza la gestione del tuo set di dati con cicli efficienti e valuta la possibilità di suddividere le presentazioni di grandi dimensioni in presentazioni più piccole.
+
+**Quali sono alcuni problemi comuni quando si lavora con i grafici in Aspose.Slides?**  
+Assicurare i tipi di dati corretti per i valori del grafico e verificare che gli indici di serie e di categoria corrispondano agli intervalli previsti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

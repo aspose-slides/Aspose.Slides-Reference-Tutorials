@@ -150,16 +150,21 @@ En maîtrisant ces fonctionnalités, vous pouvez enrichir vos applications Java 
 - Découvrez d’autres produits Aspose qui répondent aux besoins de votre entreprise.
 
 ## Section FAQ
-1. **Comment gérer efficacement de grandes présentations ?**
-   - Optimiser l'utilisation de la mémoire en éliminant `Presentation` objets rapidement et traitement des diapositives par lots.
-2. **Puis-je utiliser Aspose.Slides avec des applications Web Java ?**
-   - Oui, il est entièrement compatible avec les environnements web. Assurez-vous que votre serveur dispose de ressources suffisantes pour gérer les fichiers de présentation.
-3. **Quelles sont les limites de la version d’essai gratuite ?**
-   - L'essai gratuit comprend généralement le filigrane et un nombre limité d'opérations par document.
-4. **Comment mettre à jour efficacement les vignettes ?**
-   - Utiliser `setRefreshThumbnail(true)` uniquement lorsque cela est nécessaire, car l'actualisation des vignettes peut être gourmande en ressources.
-5. **Existe-t-il d’autres méthodes pour effacer les diapositives que la suppression des formes ?**
-   - Bien que la suppression des formes soit simple, vous pouvez également remplacer ou modifier des éléments individuels par programmation pour un contrôle plus précis.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimiser l'utilisation de la mémoire en éliminant `Presentation` objets rapidement et traitement des diapositives par lots.
+
+**Puis-je utiliser Aspose.Slides avec des applications Web Java ?**  
+Oui, il est entièrement compatible avec les environnements web. Assurez-vous que votre serveur dispose de ressources suffisantes pour gérer les fichiers de présentation.
+
+**Quelles sont les limites de la version d’essai gratuite ?**  
+L'essai gratuit comprend généralement le filigrane et un nombre limité d'opérations par document.
+
+**Comment mettre à jour efficacement les vignettes ?**  
+Utiliser `setRefreshThumbnail(true)` uniquement lorsque cela est nécessaire, car l'actualisation des vignettes peut être gourmande en ressources.
+
+**Existe-t-il d’autres méthodes pour effacer les diapositives que la suppression des formes ?**  
+Bien que la suppression des formes soit simple, vous pouvez également remplacer ou modifier des éléments individuels par programmation pour un contrôle plus précis.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -181,9 +181,12 @@ Du har nu bemästrat grunderna i att skapa och konfigurera cirkeldiagram i Power
 - Dela dina skapelser för att demonstrera kraften i automatiserad datavisualisering.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod. För längre tids användning kan du överväga att köpa en licens.
-2. **Hur anpassar jag diagramfärger i cirkeldiagram?**
-   - Använda `IsColorVaried` på `ParentSeriesGroup` för att möjliggöra varierade segmentfärger.
-3. **Vad händer om min presentation är långsam när jag hanterar många diagram?**
-   - Optimera genom att minska datakomplexiteten och återanvända diagramobjekt där det är möjligt.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod. För längre tids användning kan du överväga att köpa en licens.
+
+**Hur anpassar jag diagramfärger i cirkeldiagram?**  
+Använda `IsColorVaried` på `ParentSeriesGroup` för att möjliggöra varierade segmentfärger.
+
+**Vad händer om min presentation är långsam när jag hanterar många diagram?**  
+Optimera genom att minska datakomplexiteten och återanvända diagramobjekt där det är möjligt.

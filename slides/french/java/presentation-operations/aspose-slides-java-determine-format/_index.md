@@ -137,16 +137,21 @@ Vous savez désormais déterminer les formats de fichiers de présentation avec 
 - Envisagez l’intégration avec les systèmes de gestion de documents.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   Une bibliothèque puissante pour travailler avec des fichiers de présentation, prenant en charge des formats tels que PPTX et ODP.
-2. **Comment gérer les différents formats de présentation ?**
-   Utilisez le `LoadFormat` énumération pour traiter dynamiquement différents types de fichiers.
-3. **Aspose.Slides peut-il traiter des fichiers corrompus ?**
-   Il tente de traiter autant que possible, mais les fichiers gravement corrompus peuvent ne pas être entièrement récupérables.
-4. **Y a-t-il un coût associé à l’utilisation d’Aspose.Slides ?**
-   Commencez par un essai gratuit ou achetez des licences pour un accès complet aux fonctionnalités et à l'assistance.
-5. **Comment optimiser les performances d'Aspose.Slides dans les applications Java ?**
-   Gérez efficacement la mémoire, libérez rapidement les ressources et configurez les options JVM pour de meilleures performances.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour travailler avec des fichiers de présentation, prenant en charge des formats tels que PPTX et ODP.
+
+**Comment gérer les différents formats de présentation ?**  
+Utilisez le `LoadFormat` énumération pour traiter dynamiquement différents types de fichiers.
+
+**Aspose.Slides peut-il traiter des fichiers corrompus ?**  
+Il tente de traiter autant que possible, mais les fichiers gravement corrompus peuvent ne pas être entièrement récupérables.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Slides ?**  
+Commencez par un essai gratuit ou achetez des licences pour un accès complet aux fonctionnalités et à l'assistance.
+
+**Comment optimiser les performances d'Aspose.Slides dans les applications Java ?**  
+Gérez efficacement la mémoire, libérez rapidement les ressources et configurez les options JVM pour de meilleures performances.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

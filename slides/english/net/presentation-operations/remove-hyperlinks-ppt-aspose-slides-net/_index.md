@@ -146,16 +146,20 @@ Ready to try it out? Implement the solution in your projects and see how much ti
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?** 
-   A powerful library that allows developers to manage PowerPoint presentations programmatically.
-2. **Can I remove only specific hyperlinks?**
-   Yes, use other methods provided by `HyperlinkQueries` to target specific links.
-3. **Is there a limit on the number of slides Aspose.Slides can handle?**
-   While there's no explicit limit, performance may vary with very large presentations.
-4. **How do I get started with more complex presentation manipulations?**
-   Explore the [Aspose Documentation](https://reference.aspose.com/slides/net/) for detailed guides and examples.
-5. **Where can I ask questions if I encounter issues?**
-   Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for support from the community and developers.
+**What is Aspose.Slides for .NET?**  
+A powerful library that allows developers to manage PowerPoint presentations programmatically.
+
+**Can I remove only specific hyperlinks?**  
+Yes, use other methods provided by `HyperlinkQueries` to target specific links.
+
+**Is there a limit on the number of slides Aspose.Slides can handle?**  
+While there's no explicit limit, performance may vary with very large presentations.
+
+**How do I get started with more complex presentation manipulations?**  
+Explore the [Aspose Documentation](https://reference.aspose.com/slides/net/) for detailed guides and examples.
+
+**Where can I ask questions if I encounter issues?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for support from the community and developers.
 
 ## Resources
 

@@ -146,20 +146,21 @@ Vous savez maintenant comment utiliser Aspose.Slides pour Java pour gérer effic
 - Intégrez ces techniques dans des projets plus vastes ou automatisez les flux de travail de présentation.
 
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Slides pour Java ?** 
-   Utilisez Maven, Gradle ou téléchargez le JAR directement depuis le site officiel.
 
-2. **Puis-je utiliser Aspose.Slides sur un système Linux ?**
-   Oui, Aspose.Slides est multiplateforme et fonctionne avec n'importe quel environnement prenant en charge JDK 16 ou version ultérieure.
+**Comment installer Aspose.Slides pour Java ?**  
+Utilisez Maven, Gradle ou téléchargez le JAR directement depuis le site officiel.
 
-3. **Que dois-je faire si ma table n'est pas correctement identifiée ?**
-   Assurez-vous que toutes les formes sont correctement itérées et vérifiez le chemin d'accès au fichier vers votre document PPTX.
+**Puis-je utiliser Aspose.Slides sur un système Linux ?**  
+Oui, Aspose.Slides est multiplateforme et fonctionne avec n'importe quel environnement prenant en charge JDK 16 ou version ultérieure.
 
-4. **Existe-t-il un moyen de gérer efficacement des présentations très volumineuses ?**
-   Oui, gérez soigneusement les ressources en éliminant les objets une fois terminés et en optimisant les boucles de traitement des données.
+**Que dois-je faire si ma table n'est pas correctement identifiée ?**  
+Assurez-vous que toutes les formes sont correctement itérées et vérifiez le chemin d'accès au fichier vers votre document PPTX.
 
-5. **Comment puis-je obtenir de l'aide pour les problèmes liés à Aspose.Slides ?**
-   Visitez le [Forums Aspose](https://forum.aspose.com/c/slides/11) pour poser des questions ou trouver des solutions existantes.
+**Existe-t-il un moyen de gérer efficacement des présentations très volumineuses ?**  
+Oui, gérez soigneusement les ressources en éliminant les objets une fois terminés et en optimisant les boucles de traitement des données.
+
+**Comment puis-je obtenir de l'aide pour les problèmes liés à Aspose.Slides ?**  
+Visitez le [Forums Aspose](https://forum.aspose.com/c/slides/11) pour poser des questions ou trouver des solutions existantes.
 
 ## Ressources
 - **Documentation:** https://reference.aspose.com/slides/java/

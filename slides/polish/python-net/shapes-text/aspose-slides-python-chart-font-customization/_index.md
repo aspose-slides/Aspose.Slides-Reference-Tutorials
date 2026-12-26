@@ -154,20 +154,20 @@ Dzięki temu samouczkowi nauczyłeś się dostosowywać właściwości czcionek 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka do tworzenia, modyfikowania i zarządzania prezentacjami PowerPoint programowo przy użyciu języka Python.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka do tworzenia, modyfikowania i zarządzania prezentacjami PowerPoint programowo przy użyciu języka Python.
 
-2. **Jak zastosować różne style czcionek w tabeli danych wykresu?**
-   - Użyj `font_name` nieruchomość w `portion_format` aby ustawić konkretne czcionki, takie jak Arial lub Times New Roman.
+**Jak zastosować różne style czcionek w tabeli danych wykresu?**  
+Użyj `font_name` nieruchomość w `portion_format` aby ustawić konkretne czcionki, takie jak Arial lub Times New Roman.
 
-3. **Czy mogę używać Aspose.Slides za darmo?**
-   - Możesz pobrać i używać wersji próbnej z ograniczeniami. Tymczasowa licencja jest dostępna do rozszerzonego użytkowania podczas rozwoju.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Możesz pobrać i używać wersji próbnej z ograniczeniami. Tymczasowa licencja jest dostępna do rozszerzonego użytkowania podczas rozwoju.
 
-4. **Czy można zmienić kolor czcionki w tabelach danych wykresu?**
-   - Tak, dostosuj `portion_format.fill_format.fill_type` i ustaw żądane kolory za pomocą wartości RGB.
+**Czy można zmienić kolor czcionki w tabelach danych wykresu?**  
+Tak, dostosuj `portion_format.fill_format.fill_type` i ustaw żądane kolory za pomocą wartości RGB.
 
-5. **Jak radzić sobie z błędami podczas dostosowywania czcionek w Aspose.Slides?**
-   - Upewnij się, że wszystkie właściwości są poprawnie odwołane i zainicjowane przed ich zastosowaniem. Sprawdź, czy biblioteka jest aktualizowana lub ma poprawki, jeśli problemy nadal występują.
+**Jak radzić sobie z błędami podczas dostosowywania czcionek w Aspose.Slides?**  
+Upewnij się, że wszystkie właściwości są poprawnie odwołane i zainicjowane przed ich zastosowaniem. Sprawdź, czy biblioteka jest aktualizowana lub ma poprawki, jeśli problemy nadal występują.
 
 ## Zasoby
 

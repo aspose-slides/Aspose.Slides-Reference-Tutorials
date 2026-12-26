@@ -173,20 +173,20 @@ Bu çözümleri kendi projelerinizde uygulamaya hazır mısınız? Bugün Aspose
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides ne için kullanılır?**
-   - Aspose.Slides for Java, geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve kaydetmelerine olanak tanıyan bir kütüphanedir.
+**Java için Aspose.Slides ne için kullanılır?**  
+Aspose.Slides for Java, geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve kaydetmelerine olanak tanıyan bir kütüphanedir.
 
-2. **Slaytlarımdaki SmartArt şekillerini nasıl tanımlarım?**
-   - Slaytın şekillerini kullanarak yineleyin `slide.getShapes()` ve her şeklin bir örneği olup olmadığını kontrol edin `ISmartArt`.
+**Slaytlarımdaki SmartArt şekillerini nasıl tanımlarım?**  
+Slaytın şekillerini kullanarak yineleyin `slide.getShapes()` ve her şeklin bir örneği olup olmadığını kontrol edin `ISmartArt`.
 
-3. **SmartArt düğümünün renk veya metin gibi özelliklerini değiştirebilir miyim?**
-   - Evet, Aspose.Slides, SmartArt düğümlerinin görünüm ve içerikleri de dahil olmak üzere çeşitli yönlerini değiştirmek için yöntemler sağlar.
+**SmartArt düğümünün renk veya metin gibi özelliklerini değiştirebilir miyim?**  
+Evet, Aspose.Slides, SmartArt düğümlerinin görünüm ve içerikleri de dahil olmak üzere çeşitli yönlerini değiştirmek için yöntemler sağlar.
 
-4. **Sunumum düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Çıktı dizininiz için doğru yolu belirttiğinizden ve uygulamanızın bu konuma yazma izinlerine sahip olduğundan emin olun.
+**Sunumum düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Çıktı dizininiz için doğru yolu belirttiğinizden ve uygulamanızın bu konuma yazma izinlerine sahip olduğundan emin olun.
 
-5. **Büyük sunumları işlerken performansı nasıl optimize edebilirim?**
-   - Elden çıkarmak `Presentation` Artık ihtiyaç duyulmayan nesneleri hemen silin ve verimsizlikleri bulup gidermek için kodunuzun profilini çıkarın.
+**Büyük sunumları işlerken performansı nasıl optimize edebilirim?**  
+Elden çıkarmak `Presentation` Artık ihtiyaç duyulmayan nesneleri hemen silin ve verimsizlikleri bulup gidermek için kodunuzun profilini çıkarın.
 
 ## Kaynaklar
 

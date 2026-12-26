@@ -141,16 +141,20 @@ presentation.Dispose();
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，您可以从下载试用版 [Aspose 的发布页面](https://releases。aspose.com/slides/net/).
-2. **Aspose.Slides 支持哪些文件格式？**
-   - 它支持各种 PowerPoint 格式，包括 PPT 和 PPTX。
-3. **如何取消写保护？**
-   - 使用 `SetWriteProtection` 用空字符串或不同的密码来修改访问权限。
-4. **幻灯片数量有限制吗？**
-   - Aspose.Slides 支持包含大量幻灯片的演示文稿，但性能可能因资源而异。
-5. **我可以将 Aspose.Slides 集成到现有的 .NET 应用程序中吗？**
-   - 当然！它可以与任何 .NET 应用程序无缝集成。
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，您可以从下载试用版 [Aspose 的发布页面](https://releases。aspose.com/slides/net/).
+
+**Aspose.Slides 支持哪些文件格式？**  
+它支持各种 PowerPoint 格式，包括 PPT 和 PPTX。
+
+**如何取消写保护？**  
+使用 `SetWriteProtection` 用空字符串或不同的密码来修改访问权限。
+
+**幻灯片数量有限制吗？**  
+Aspose.Slides 支持包含大量幻灯片的演示文稿，但性能可能因资源而异。
+
+**我可以将 Aspose.Slides 集成到现有的 .NET 应用程序中吗？**  
+当然！它可以与任何 .NET 应用程序无缝集成。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

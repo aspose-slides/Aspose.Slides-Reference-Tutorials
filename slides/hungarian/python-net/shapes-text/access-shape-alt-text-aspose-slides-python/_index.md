@@ -135,20 +135,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Alkalm
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy könyvtár PowerPoint-feladatok automatizálására Pythonban, beleértve a prezentációk létrehozását, szerkesztését és konvertálását.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy könyvtár PowerPoint-feladatok automatizálására Pythonban, beleértve a prezentációk létrehozását, szerkesztését és konvertálását.
 
-2. **Hogyan kezelhetek több alakzatokat tartalmazó diát?**
-   - Iteráljon végig minden dián a következővel: `pres.slides` és mindegyikre alkalmazd az alak-visszanyerési folyamatot.
+**Hogyan kezelhetek több alakzatokat tartalmazó diát?**  
+Iteráljon végig minden dián a következővel: `pres.slides` és mindegyikre alkalmazd az alak-visszanyerési folyamatot.
 
-3. **Lekérhetek helyettesítő szöveget a csoportos alakzatokon belüli képekből?**
-   - Igen, a beágyazott alakzatokon keresztüli iterációval, ahogy az az útmutatóban is látható.
+**Lekérhetek helyettesítő szöveget a csoportos alakzatokon belüli képekből?**  
+Igen, a beágyazott alakzatokon keresztüli iterációval, ahogy az az útmutatóban is látható.
 
-4. **Mit tegyek, ha egyes alakzatoknál hiányzik az alternatív szöveg?**
-   - Végezzen el egy ellenőrzést, és szükség esetén adjon meg alapértelmezett vagy helyőrző szöveget.
+**Mit tegyek, ha egyes alakzatoknál hiányzik az alternatív szöveg?**  
+Végezzen el egy ellenőrzést, és szükség esetén adjon meg alapértelmezett vagy helyőrző szöveget.
 
-5. **Hogyan integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**
-   - Használja ki a szabványos adatkezelési könyvtárakkal, például a pandákkal való kompatibilitását a továbbfejlesztett funkcionalitás érdekében.
+**Hogyan integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Használja ki a szabványos adatkezelési könyvtárakkal, például a pandákkal való kompatibilitását a továbbfejlesztett funkcionalitás érdekében.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

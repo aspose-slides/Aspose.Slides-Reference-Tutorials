@@ -156,20 +156,20 @@ A következő lépések magukban foglalhatják más diagram-testreszabási lehet
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár, amely lehetővé teszi PowerPoint fájlok programozott kezelését Pythonban.
-   
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy ideiglenes licenc beszerzését.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár, amely lehetővé teszi PowerPoint fájlok programozott kezelését Pythonban.
 
-3. **Hogyan kezeljem a nagyméretű prezentációkat?**
-   - Optimalizálja a diagramhasználatot és alkalmazza a memóriakezelési gyakorlatokat a fent leírtak szerint.
-   
-4. **Milyen diagramtípusokat hozhatok létre az Aspose.Slides segítségével?**
-   - Különféle diagramokat hozhat létre, például csoportosított oszlop-, vonal-, kördiagramokat stb. a segítségével. `ChartType` felsorolás.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy ideiglenes licenc beszerzését.
 
-5. **Integrálható az Aspose.Slides más Python könyvtárakkal?**
-   - Igen, jól működik olyan adatfeldolgozó könyvtárakkal, mint a Pandas, dinamikus diagramkészítéshez.
+**Hogyan kezeljem a nagyméretű prezentációkat?**  
+Optimalizálja a diagramhasználatot és alkalmazza a memóriakezelési gyakorlatokat a fent leírtak szerint.
+
+**Milyen diagramtípusokat hozhatok létre az Aspose.Slides segítségével?**  
+Különféle diagramokat hozhat létre, például csoportosított oszlop-, vonal-, kördiagramokat stb. a segítségével. `ChartType` felsorolás.
+
+**Integrálható az Aspose.Slides más Python könyvtárakkal?**  
+Igen, jól működik olyan adatfeldolgozó könyvtárakkal, mint a Pandas, dinamikus diagramkészítéshez.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

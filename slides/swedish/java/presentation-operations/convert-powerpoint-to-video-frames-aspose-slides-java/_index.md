@@ -124,16 +124,21 @@ Du har nu lärt dig hur du konverterar PowerPoint-presentationer till videobildr
 - Utforska ytterligare Aspose.Slides-funktioner som PDF-konvertering eller kloning av bilder.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek utformat för att hantera och konvertera PowerPoint-presentationer i Java-applikationer.
-2. **Hur ställer jag in bildrutor per sekund (FPS) för videoskapande?**
-   - Ställ in `FPS` variabeln till önskad bildhastighet när du initialiserar `PresentationPlayer`.
-3. **Kan jag använda den här funktionen med äldre versioner av JDK?**
-   - Säkerställ kompatibilitet genom att använda en version som stöder JDK 16 eller senare.
-4. **Vilka är fördelarna med att konvertera bilder till videobildrutor?**
-   - Ökar engagemanget och möjliggör mångsidiga medieformat utöver statiska presentationer.
-5. **Var kan jag hitta mer information om Aspose.Slides funktioner?**
-   - Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och API-referenser.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek utformat för att hantera och konvertera PowerPoint-presentationer i Java-applikationer.
+
+**Hur ställer jag in bildrutor per sekund (FPS) för videoskapande?**  
+Ställ in `FPS` variabeln till önskad bildhastighet när du initialiserar `PresentationPlayer`.
+
+**Kan jag använda den här funktionen med äldre versioner av JDK?**  
+Säkerställ kompatibilitet genom att använda en version som stöder JDK 16 eller senare.
+
+**Vilka är fördelarna med att konvertera bilder till videobildrutor?**  
+Ökar engagemanget och möjliggör mångsidiga medieformat utöver statiska presentationer.
+
+**Var kan jag hitta mer information om Aspose.Slides funktioner?**  
+Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

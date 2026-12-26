@@ -97,16 +97,22 @@ Vid det här laget borde du vara bekväm med att justera PowerPoint-rutnätsegen
 - Utforska ytterligare funktioner i Aspose.Slides som ytterligare kan förbättra dina PowerPoint-filer.
 Redo att prova? Implementera dessa tekniker och se förvandlingen i dina bilder!
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?** 
-   Ett kraftfullt bibliotek för att manipulera PowerPoint-filer programmatiskt.
-2. **Kan jag använda Aspose.Slides på flera plattformar?** 
-   Ja, det stöder Python i olika operativsystem.
-3. **Hur hanterar jag licensfrågor?** 
-   Börja med en gratis provperiod eller begär en tillfällig licens för att utvärdera produkten innan köp.
-4. **Vilka är vanliga fel när man anger rutnätsegenskaper?** 
-   Vanliga problem inkluderar felaktiga sökvägsinställningar för att spara filer och otillräckliga behörigheter.
-5. **Kan Aspose.Slides integreras med andra verktyg?** 
-   Ja, det kan integreras med många databehandlingsbibliotek i Python.
+
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att manipulera PowerPoint-filer programmatiskt.
+
+**Kan jag använda Aspose.Slides på flera plattformar?**  
+Ja, det stöder Python i olika operativsystem.
+
+**Hur hanterar jag licensfrågor?**  
+Börja med en gratis provperiod eller begär en tillfällig licens för att utvärdera produkten innan köp.
+
+**Vilka är vanliga fel när man anger rutnätsegenskaper?**  
+Vanliga problem inkluderar felaktiga sökvägsinställningar för att spara filer och otillräckliga behörigheter.
+
+**Kan Aspose.Slides integreras med andra verktyg?**  
+Ja, det kan integreras med många databehandlingsbibliotek i Python.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner**: [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -155,16 +155,20 @@ Tente implementar essas técnicas em seus projetos!
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca para trabalhar com apresentações do PowerPoint programaticamente usando Python.
-2. **Como instalo o Aspose.Slides?**
-   - Usar pip: `pip install aspose.slides`.
-3. **Posso aplicar gradientes a outras formas?**
-   - Sim, preenchimentos de gradiente podem ser aplicados a várias formas suportadas pelo Aspose.Slides.
-4. **Quais são algumas alternativas para criar apresentações em Python?**
-   - Outras bibliotecas incluem `python-pptx` e `pptx`.
-5. **Como lidar com erros com preenchimentos de gradiente?**
-   - Verifique as mensagens de erro, garanta os parâmetros corretos e verifique a instalação do Aspose.Slides.
+**O que é Aspose.Slides?**  
+Uma biblioteca para trabalhar com apresentações do PowerPoint programaticamente usando Python.
+
+**Como instalo o Aspose.Slides?**  
+Usar pip: `pip install aspose.slides`.
+
+**Posso aplicar gradientes a outras formas?**  
+Sim, preenchimentos de gradiente podem ser aplicados a várias formas suportadas pelo Aspose.Slides.
+
+**Quais são algumas alternativas para criar apresentações em Python?**  
+Outras bibliotecas incluem `python-pptx` e `pptx`.
+
+**Como lidar com erros com preenchimentos de gradiente?**  
+Verifique as mensagens de erro, garanta os parâmetros corretos e verifique a instalação do Aspose.Slides.
 
 ## Recursos
 

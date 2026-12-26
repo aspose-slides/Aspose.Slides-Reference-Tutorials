@@ -170,20 +170,20 @@ Ready to level up your presentation game? Try implementing these transitions tod
 
 ## FAQ Section
 
-1. **What is Aspose.Slides .NET used for?**
-   - It’s a library that allows developers to create, edit, and convert PowerPoint presentations in .NET applications.
+**What is Aspose.Slides .NET used for?**  
+It’s a library that allows developers to create, edit, and convert PowerPoint presentations in .NET applications.
 
-2. **How can I install Aspose.Slides .NET?**
-   - You can add it via the .NET CLI or NuGet Package Manager as shown above.
+**How can I install Aspose.Slides .NET?**  
+You can add it via the .NET CLI or NuGet Package Manager as shown above.
 
-3. **Can I apply transitions to all slides at once?**
-   - Yes, you can loop through all slides and apply desired transitions programmatically.
+**Can I apply transitions to all slides at once?**  
+Yes, you can loop through all slides and apply desired transitions programmatically.
 
-4. **What are some common issues with slide transitions?**
-   - Common issues include incorrect file paths, lack of write permissions, or incompatible transition types for certain slides.
+**What are some common issues with slide transitions?**  
+Common issues include incorrect file paths, lack of write permissions, or incompatible transition types for certain slides.
 
-5. **How do I get a free trial license for Aspose.Slides?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
+**How do I get a free trial license for Aspose.Slides?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

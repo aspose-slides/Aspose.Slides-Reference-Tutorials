@@ -149,16 +149,20 @@ Ahora ha aprendido a ajustar la superposición de series de gráficos con **Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el valor de superposición predeterminado para las series?**
-   - El valor predeterminado es 0, lo que significa que no hay superposición.
-2. **¿Puedo ajustar las superposiciones para varias series simultáneamente?**
-   - Sí, recorra cada serie y configure el valor de superposición deseado.
-3. **¿Existe un valor negativo máximo para la superposición?**
-   - Los valores de superposición normalmente están dentro de un rango de -100 a 100; sin embargo, los valores extremos pueden distorsionar la apariencia del gráfico.
-4. **¿Puedo utilizar Aspose.Slides en entornos que no sean .NET?**
-   - Aspose.Slides está diseñado principalmente para plataformas .NET y Java.
-5. **¿Cómo puedo solucionar problemas con gráficos superpuestos?**
-   - Asegúrese de que todas las series estén configuradas correctamente y verifique si hay problemas de compatibilidad dentro de la configuración del tipo de gráfico.
+**¿Cuál es el valor de superposición predeterminado para las series?**  
+El valor predeterminado es 0, lo que significa que no hay superposición.
+
+**¿Puedo ajustar las superposiciones para varias series simultáneamente?**  
+Sí, recorra cada serie y configure el valor de superposición deseado.
+
+**¿Existe un valor negativo máximo para la superposición?**  
+Los valores de superposición normalmente están dentro de un rango de -100 a 100; sin embargo, los valores extremos pueden distorsionar la apariencia del gráfico.
+
+**¿Puedo utilizar Aspose.Slides en entornos que no sean .NET?**  
+Aspose.Slides está diseñado principalmente para plataformas .NET y Java.
+
+**¿Cómo puedo solucionar problemas con gráficos superpuestos?**  
+Asegúrese de que todas las series estén configuradas correctamente y verifique si hay problemas de compatibilidad dentro de la configuración del tipo de gráfico.
 
 ## Recursos
 

@@ -169,20 +169,20 @@ Siap untuk meningkatkan presentasi Anda? Pelajari Aspose.Slides untuk .NET dan b
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**  
-   Pustaka canggih yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bisakah saya menambahkan jenis bagan lain menggunakan metode ini?**  
-   Ya! Ganti `ChartType.ClusteredColumn` dengan jenis grafik lain yang didukung seperti `Pie`Bahasa Indonesia: `Bar`, dll.
+**Bisakah saya menambahkan jenis bagan lain menggunakan metode ini?**  
+Ya! Ganti `ChartType.ClusteredColumn` dengan jenis grafik lain yang didukung seperti `Pie`Bahasa Indonesia: `Bar`, dll.
 
-3. **Apakah mungkin untuk memvalidasi hanya bagian tertentu dari tata letak bagan?**  
-   Itu `ValidateChartLayout()` metode memeriksa seluruh tata letak bagan untuk konsistensi, tetapi validasi khusus dapat diterapkan dengan mengakses properti individual.
+**Apakah mungkin untuk memvalidasi hanya bagian tertentu dari tata letak bagan?**  
+Itu `ValidateChartLayout()` metode memeriksa seluruh tata letak bagan untuk konsistensi, tetapi validasi khusus dapat diterapkan dengan mengakses properti individual.
 
-4. **Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
-   Gunakan blok try-catch di sekitar operasi penyimpanan Anda untuk menangani dengan baik setiap potensi masalah akses berkas atau format.
+**Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Gunakan blok try-catch di sekitar operasi penyimpanan Anda untuk menangani dengan baik setiap potensi masalah akses berkas atau format.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**  
-   Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk panduan lengkap, referensi API, dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**  
+Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk panduan lengkap, referensi API, dan contoh kode.
 
 ## Sumber daya
 

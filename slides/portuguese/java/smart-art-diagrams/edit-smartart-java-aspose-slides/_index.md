@@ -190,20 +190,20 @@ Agora você já domina como carregar, percorrer, modificar e salvar apresentaç�
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com exceções ao carregar uma apresentação?**
-   - Use blocos try-catch para gerenciar exceções relacionadas a E/S e garantir mensagens de erro adequadas para solução de problemas.
+**Como lidar com exceções ao carregar uma apresentação?**  
+Use blocos try-catch para gerenciar exceções relacionadas a E/S e garantir mensagens de erro adequadas para solução de problemas.
 
-2. **O Aspose.Slides pode editar outros formatos de arquivo além do PowerPoint?**
-   - Sim, ele suporta vários formatos como PDF, TIFF e HTML, entre outros.
+**O Aspose.Slides pode editar outros formatos de arquivo além do PowerPoint?**  
+Sim, ele suporta vários formatos como PDF, TIFF e HTML, entre outros.
 
-3. **Quais são as opções de licenciamento para o Aspose.Slides?**
-   - Você pode começar com uma licença de teste gratuita ou solicitar uma temporária para fins de avaliação.
+**Quais são as opções de licenciamento para o Aspose.Slides?**  
+Você pode começar com uma licença de teste gratuita ou solicitar uma temporária para fins de avaliação.
 
-4. **Como posso garantir que meu aplicativo seja executado de forma eficiente com apresentações grandes?**
-   - Use construções de loop eficientes e descarte objetos prontamente para gerenciar o uso de memória de forma eficaz.
+**Como posso garantir que meu aplicativo seja executado de forma eficiente com apresentações grandes?**  
+Use construções de loop eficientes e descarte objetos prontamente para gerenciar o uso de memória de forma eficaz.
 
-5. **É possível integrar o Aspose.Slides em um aplicativo Java baseado em nuvem?**
-   - Sim, ao configurar a biblioteca no código do lado do servidor, você pode aproveitar seus recursos em ambientes de nuvem.
+**É possível integrar o Aspose.Slides em um aplicativo Java baseado em nuvem?**  
+Sim, ao configurar a biblioteca no código do lado do servidor, você pode aproveitar seus recursos em ambientes de nuvem.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

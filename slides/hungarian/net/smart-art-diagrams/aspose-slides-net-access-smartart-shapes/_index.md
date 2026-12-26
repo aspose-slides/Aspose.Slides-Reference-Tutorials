@@ -140,20 +140,20 @@ Fedezze fel az Aspose.Slides további funkcióit a következő linken keresztül
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**  
-   Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre, szerkeszthessenek, konvertálhassanak és manipulálhassanak programozottan C# és más .NET nyelvek használatával.
+**Mi az Aspose.Slides .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre, szerkeszthessenek, konvertálhassanak és manipulálhassanak programozottan C# és más .NET nyelvek használatával.
 
-2. **Használhatom az Aspose.Slides-t megvásárlás nélkül?**  
-   Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet kiértékelési célokra.
+**Használhatom az Aspose.Slides-t megvásárlás nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet kiértékelési célokra.
 
-3. **Hogyan frissíthetem programozottan a SmartArt tartalmakat?**  
-   Miután a bemutatott módon hozzáférhet a SmartArt alakzathoz, használhatja a következő által biztosított különféle módszereket: `ISmartArt` hogy módosítsa a tartalmát.
+**Hogyan frissíthetem programozottan a SmartArt tartalmakat?**  
+Miután a bemutatott módon hozzáférhet a SmartArt alakzathoz, használhatja a következő által biztosított különféle módszereket: `ISmartArt` hogy módosítsa a tartalmát.
 
-4. **Milyen fájlformátumokat támogat az Aspose.Slides?**  
-   Számos prezentációs formátumot támogat, beleértve a PPT-t, PPTX-et és ODP-t.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Számos prezentációs formátumot támogat, beleértve a PPT-t, PPTX-et és ODP-t.
 
-5. **Vannak-e korlátozások a próbaverzióval kapcsolatban?**  
-   A próbaverzió bizonyos korlátozásokkal rendelkezhet, például vízjelezéssel vagy funkciókorlátozásokkal, amelyek lehetővé teszik a könyvtár teljes képességeinek kiértékelését.
+**Vannak-e korlátozások a próbaverzióval kapcsolatban?**  
+A próbaverzió bizonyos korlátozásokkal rendelkezhet, például vízjelezéssel vagy funkciókorlátozásokkal, amelyek lehetővé teszik a könyvtár teljes képességeinek kiértékelését.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

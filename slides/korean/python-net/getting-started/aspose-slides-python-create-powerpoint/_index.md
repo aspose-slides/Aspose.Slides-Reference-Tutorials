@@ -125,16 +125,20 @@ Aspose.Slides는 다양한 시나리오에서 사용할 수 있습니다.
 
 ## FAQ 섹션
 
-1. **슬라이드를 더 추가하려면 어떻게 해야 하나요?**
-   - 사용 `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` 새로운 슬라이드를 추가하려면.
-2. **모양 유형을 변경할 수 있나요?**
-   - 네, 교체합니다 `ShapeType.ELLIPSE` 다른 유형과 같은 `RECTANGLE`.
-3. **프레젠테이션 파일이 저장되지 않으면 어떻게 해야 하나요?**
-   - 출력 디렉토리 경로가 올바르고 쓰기 권한이 있는지 확인하세요.
-4. **채우기 색상을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**
-   - 탐구하다 `drawing.Color.FromArgb()` 사용자 정의 색상을 생성합니다.
-5. **Aspose.Slides는 모든 기능이 무료인가요?**
-   - 체험판은 제한된 기능만 제공하며, 라이선스를 구매하면 모든 기능을 사용할 수 있습니다.
+**슬라이드를 더 추가하려면 어떻게 해야 하나요?**  
+사용 `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` 새로운 슬라이드를 추가하려면.
+
+**모양 유형을 변경할 수 있나요?**  
+네, 교체합니다 `ShapeType.ELLIPSE` 다른 유형과 같은 `RECTANGLE`.
+
+**프레젠테이션 파일이 저장되지 않으면 어떻게 해야 하나요?**  
+출력 디렉토리 경로가 올바르고 쓰기 권한이 있는지 확인하세요.
+
+**채우기 색상을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**  
+탐구하다 `drawing.Color.FromArgb()` 사용자 정의 색상을 생성합니다.
+
+**Aspose.Slides는 모든 기능이 무료인가요?**  
+체험판은 제한된 기능만 제공하며, 라이선스를 구매하면 모든 기능을 사용할 수 있습니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

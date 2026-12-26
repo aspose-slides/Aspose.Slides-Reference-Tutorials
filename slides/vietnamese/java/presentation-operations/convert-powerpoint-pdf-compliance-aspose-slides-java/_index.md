@@ -143,20 +143,20 @@ Bây giờ bạn đã biết cách chuyển đổi các bài thuyết trình Pow
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng chuẩn PDF/A-2a là gì?**
-   - Đảm bảo lưu trữ và truy cập lâu dài.
+**Lợi ích của việc sử dụng chuẩn PDF/A-2a là gì?**  
+Đảm bảo lưu trữ và truy cập lâu dài.
 
-2. **Tôi có thể chuyển đổi bài thuyết trình có thành phần đa phương tiện sang PDF không?**
-   - Có, nhưng hãy đảm bảo tất cả các thành phần đều được hỗ trợ theo mức tuân thủ PDF đã chọn.
+**Tôi có thể chuyển đổi bài thuyết trình có thành phần đa phương tiện sang PDF không?**  
+Có, nhưng hãy đảm bảo tất cả các thành phần đều được hỗ trợ theo mức tuân thủ PDF đã chọn.
 
-3. **Làm thế nào để xử lý các tệp lớn một cách hiệu quả trong Java bằng Aspose.Slides?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc sử dụng luồng để xử lý dữ liệu.
+**Làm thế nào để xử lý các tệp lớn một cách hiệu quả trong Java bằng Aspose.Slides?**  
+Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc sử dụng luồng để xử lý dữ liệu.
 
-4. **Nếu ứng dụng của tôi gặp sự cố trong quá trình chuyển đổi thì sao?**
-   - Kiểm tra thiết lập môi trường, đảm bảo bạn đang sử dụng phiên bản thư viện tương thích và quản lý tài nguyên đúng cách.
+**Nếu ứng dụng của tôi gặp sự cố trong quá trình chuyển đổi thì sao?**  
+Kiểm tra thiết lập môi trường, đảm bảo bạn đang sử dụng phiên bản thư viện tương thích và quản lý tài nguyên đúng cách.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 

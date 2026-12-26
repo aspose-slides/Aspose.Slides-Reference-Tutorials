@@ -151,20 +151,20 @@ presentation.Save(outputDir + "/Zoom_out.pptx", SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides .NET？**
-   - 一個強大的庫，可以以程式設計方式操作 PowerPoint 演示文稿，提供設定縮放等級、新增動畫等功能。
+**什麼是 Aspose.Slides .NET？**  
+一個強大的庫，可以以程式設計方式操作 PowerPoint 演示文稿，提供設定縮放等級、新增動畫等功能。
 
-2. **設定縮放等級時如何處理不同的螢幕解析度？**
-   - 在多個裝置上測試您的簡報，以確保在各種解析度下的可見性。相應地調整比例值以獲得最佳觀看效果。
+**設定縮放等級時如何處理不同的螢幕解析度？**  
+在多個裝置上測試您的簡報，以確保在各種解析度下的可見性。相應地調整比例值以獲得最佳觀看效果。
 
-3. **儲存簡報後我可以調整縮放設定嗎？**
-   - 是的，使用 Aspose.Slides 開啟已儲存的簡報並修改 `Scale` 重新儲存之前根據需要修改屬性。
+**儲存簡報後我可以調整縮放設定嗎？**  
+是的，使用 Aspose.Slides 開啟已儲存的簡報並修改 `Scale` 重新儲存之前根據需要修改屬性。
 
-4. **如果我的更改在演示過程中沒有反映在螢幕上，該怎麼辦？**
-   - 確保您使用的是正確的 PowerPoint 版本，該版本支援您的縮放設置，並重新檢查比例值的準確性。
+**如果我的更改在演示過程中沒有反映在螢幕上，該怎麼辦？**  
+確保您使用的是正確的 PowerPoint 版本，該版本支援您的縮放設置，並重新檢查比例值的準確性。
 
-5. **如何了解有關 Aspose.Slides 功能的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 探索全面的指南和 API 參考。
+**如何了解有關 Aspose.Slides 功能的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 探索全面的指南和 API 參考。
 
 ## 資源
 - **文件**：查看詳細指南和 API 參考 [Aspose.Slides文檔](https://reference。aspose.com/slides/net/).

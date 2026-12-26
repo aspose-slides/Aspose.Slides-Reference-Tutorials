@@ -142,11 +142,21 @@ Vous avez appris à convertir des diapositives PowerPoint au format EMF avec Asp
 Découvrez d'autres fonctionnalités d'Aspose.Slides, comme la conversion de présentations entières ou d'autres formats de fichiers. Consultez la documentation et testez différentes configurations selon vos besoins.
 
 ## Section FAQ
-1. **Qu'est-ce que le format EMF ?** Enhanced Metafile (EMF) est un format de fichier graphique vectoriel qui offre une évolutivité sans perte de qualité.
-2. **Comment puis-je convertir plusieurs diapositives à la fois ?** Parcourez la collection de diapositives et appliquez `writeAsEmf()` à chaque diapositive.
-3. **Cela peut-il être intégré dans des applications Web ?** Oui, en utilisant des backends basés sur Java comme Spring Boot ou Jakarta EE.
-4. **Que se passe-t-il si ma conversion échoue silencieusement ?** Vérifiez vos chemins de fichiers et assurez-vous que vous disposez des autorisations nécessaires.
-5. **Existe-t-il une limite au nombre de diapositives que je peux convertir ?** Il n’existe aucune limite inhérente ; cependant, il faut tenir compte des impacts sur les performances avec des présentations volumineuses.
+
+**Qu'est-ce que le format EMF ?**  
+Enhanced Metafile (EMF) est un format de fichier graphique vectoriel qui offre une évolutivité sans perte de qualité.
+
+**Comment puis-je convertir plusieurs diapositives à la fois ?**  
+Parcourez la collection de diapositives et appliquez `writeAsEmf()` à chaque diapositive.
+
+**Cela peut-il être intégré dans des applications Web ?**  
+Oui, en utilisant des backends basés sur Java comme Spring Boot ou Jakarta EE.
+
+**Que se passe-t-il si ma conversion échoue silencieusement ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que vous disposez des autorisations nécessaires.
+
+**Existe-t-il une limite au nombre de diapositives que je peux convertir ?**  
+Il n’existe aucune limite inhérente ; cependant, il faut tenir compte des impacts sur les performances avec des présentations volumineuses.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

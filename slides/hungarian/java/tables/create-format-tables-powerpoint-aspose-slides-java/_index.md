@@ -162,16 +162,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és kezelhetsz 
 Arra biztatunk, hogy kísérletezzen ezekkel a képességekkel, és integrálja azokat projektjeibe!
 
 ## GYIK szekció
-1. **Hogyan állíthatok be különböző szegélyszíneket minden cellához?**
-   - Módosítsa a `setCellBorder` módszer cellánként egyedi színek alkalmazására.
-2. **Egyesíthetek nem szomszédos cellákat?**
-   - Az Aspose.Slides jelenleg csak a szomszédos cellák egyesítését támogatja.
-3. **Lehetséges egynél több táblázatot hozzáadni egy diához?**
-   - Igen, egyszerűen ismételje meg a táblázatok hozzáadásának folyamatát a következővel: `addTable`.
-4. **Mi van, ha a prezentációm több diából áll?**
-   - Bármely diához hozzáférhet az indexe alapján a következővel: `get_Item(index)`.
-5. **Hogyan kezeljem a kivételeket prezentációk mentésekor?**
-   - A mentési logika köré építs be try-catch blokkokat a potenciális hibák szabályos kezelése érdekében.
+
+**Hogyan állíthatok be különböző szegélyszíneket minden cellához?**  
+Módosítsa a `setCellBorder` módszer cellánként egyedi színek alkalmazására.
+
+**Egyesíthetek nem szomszédos cellákat?**  
+Az Aspose.Slides jelenleg csak a szomszédos cellák egyesítését támogatja.
+
+**Lehetséges egynél több táblázatot hozzáadni egy diához?**  
+Igen, egyszerűen ismételje meg a táblázatok hozzáadásának folyamatát a következővel: `addTable`.
+
+**Mi van, ha a prezentációm több diából áll?**  
+Bármely diához hozzáférhet az indexe alapján a következővel: `get_Item(index)`.
+
+**Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+A mentési logika köré építs be try-catch blokkokat a potenciális hibák szabályos kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)

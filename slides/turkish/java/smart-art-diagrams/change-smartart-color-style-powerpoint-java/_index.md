@@ -137,16 +137,21 @@ PowerPoint'te Aspose.Slides for Java kullanarak bir SmartArt şeklinin renk stil
 **Harekete Geçme Çağrısı:** Görsel açıdan çarpıcı sunumlar için bu çözümü bugün projelerinize uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint dosyalarının programlı olarak düzenlenmesine olanak tanıyan, içerik düzenleme, slayt biçimlendirme gibi çeşitli işlemleri destekleyen güçlü bir kütüphane.
-2. **Bir sunudaki tüm SmartArt şekillerinin renk stilini nasıl değiştiririm?**
-   - Her slayt ve şekil üzerinde yineleme yaparak, yukarıda her bir şekil için gösterildiği gibi renk değişikliklerini uygulayın.
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Geliştirme sırasında tam işlevsellik için geçici bir lisans edinmeyi düşünün.
-4. **Sunumum birden fazla slayttan oluşuyorsa ne yapmalıyım?**
-   - Kodu, değiştirerek tüm slaytlarda döngü oluşturacak şekilde uyarlayın `get_Item(0)` ile `presentation.getSlides()` ve bu koleksiyon üzerinde yinelemeler yapıyoruz.
-5. **Aspose.Slides'ta istisnaları nasıl ele alırım?**
-   - Yürütme sırasında oluşabilecek hataları zarif bir şekilde ele almak için Aspose.Slides işlemleriniz etrafında try-catch bloklarını kullanın.
+
+**Aspose.Slides nedir?**  
+PowerPoint dosyalarının programlı olarak düzenlenmesine olanak tanıyan, içerik düzenleme, slayt biçimlendirme gibi çeşitli işlemleri destekleyen güçlü bir kütüphane.
+
+**Bir sunudaki tüm SmartArt şekillerinin renk stilini nasıl değiştiririm?**  
+Her slayt ve şekil üzerinde yineleme yaparak, yukarıda her bir şekil için gösterildiği gibi renk değişikliklerini uygulayın.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Geliştirme sırasında tam işlevsellik için geçici bir lisans edinmeyi düşünün.
+
+**Sunumum birden fazla slayttan oluşuyorsa ne yapmalıyım?**  
+Kodu, değiştirerek tüm slaytlarda döngü oluşturacak şekilde uyarlayın `get_Item(0)` ile `presentation.getSlides()` ve bu koleksiyon üzerinde yinelemeler yapıyoruz.
+
+**Aspose.Slides'ta istisnaları nasıl ele alırım?**  
+Yürütme sırasında oluşabilecek hataları zarif bir şekilde ele almak için Aspose.Slides işlemleriniz etrafında try-catch bloklarını kullanın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

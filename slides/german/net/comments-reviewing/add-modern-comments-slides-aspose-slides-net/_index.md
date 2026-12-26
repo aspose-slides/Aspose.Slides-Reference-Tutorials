@@ -139,16 +139,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET moderne Kommentarfunk
 Fühlen Sie sich ermutigt, diese Lösung in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Kann ich allen Folien gleichzeitig Kommentare hinzufügen?**
-   - Ja, iterieren Sie durch die `Slides` Sammlung, um Kommentare auf mehrere Folien anzuwenden.
-2. **Wie ändere ich die Position eines Kommentars dynamisch?**
-   - Verwenden Sie dynamische Berechnungen mit den Folienabmessungen, um `PointF`.
-3. **Ist es möglich, Kommentare nachträglich zu entfernen oder zu bearbeiten?**
-   - Absolut. Zugriff und Änderung von Kommentaren über den Index im `Comments` Sammlung.
-4. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Erwägen Sie die Erneuerung Ihrer Lizenz oder prüfen Sie Testoptionen für den fortgesetzten Zugriff.
-5. **Kann Aspose.Slides in andere .NET-Bibliotheken integriert werden?**
-   - Ja, es lässt sich nahtlos in viele beliebte .NET-Frameworks und -Tools integrieren.
+
+**Kann ich allen Folien gleichzeitig Kommentare hinzufügen?**  
+Ja, iterieren Sie durch die `Slides` Sammlung, um Kommentare auf mehrere Folien anzuwenden.
+
+**Wie ändere ich die Position eines Kommentars dynamisch?**  
+Verwenden Sie dynamische Berechnungen mit den Folienabmessungen, um `PointF`.
+
+**Ist es möglich, Kommentare nachträglich zu entfernen oder zu bearbeiten?**  
+Absolut. Zugriff und Änderung von Kommentaren über den Index im `Comments` Sammlung.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Erwägen Sie die Erneuerung Ihrer Lizenz oder prüfen Sie Testoptionen für den fortgesetzten Zugriff.
+
+**Kann Aspose.Slides in andere .NET-Bibliotheken integriert werden?**  
+Ja, es lässt sich nahtlos in viele beliebte .NET-Frameworks und -Tools integrieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

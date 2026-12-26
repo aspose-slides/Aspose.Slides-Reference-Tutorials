@@ -131,16 +131,20 @@ Python용 Aspose.Slides를 사용하여 잉크 제어를 완벽하게 구현하�
 
 ## FAQ 섹션
 
-1. **내보내기 할 때 잉크 개체가 항상 숨겨지도록 하려면 어떻게 해야 하나요?**
-   - 세트 `pdf_options.ink_options.hide_ink` 에게 `True`.
-2. **잉크 객체를 표시하지 않고 ROP 작업을 사용할 수 있나요?**
-   - 아니요, ROP 작업은 잉크 객체를 표시할 때만 적용할 수 있습니다.
-3. **PDF 내보내기 속도가 느리거나 메모리를 너무 많이 사용하면 어떻게 되나요?**
-   - 대용량 파일을 세그먼트로 나누어 처리하고 내보내기 설정을 미세 조정하여 코드를 최적화하세요.
-4. **Aspose.Slides 기능을 사용하는 데 라이선스 비용이 있습니까?**
-   - 네, 체험 기간 이후에는 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
-5. **Aspose.Slides Python 통합에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 및 지원 포럼.
+**내보내기 할 때 잉크 개체가 항상 숨겨지도록 하려면 어떻게 해야 하나요?**  
+세트 `pdf_options.ink_options.hide_ink` 에게 `True`.
+
+**잉크 객체를 표시하지 않고 ROP 작업을 사용할 수 있나요?**  
+아니요, ROP 작업은 잉크 객체를 표시할 때만 적용할 수 있습니다.
+
+**PDF 내보내기 속도가 느리거나 메모리를 너무 많이 사용하면 어떻게 되나요?**  
+대용량 파일을 세그먼트로 나누어 처리하고 내보내기 설정을 미세 조정하여 코드를 최적화하세요.
+
+**Aspose.Slides 기능을 사용하는 데 라이선스 비용이 있습니까?**  
+네, 체험 기간 이후에는 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
+
+**Aspose.Slides Python 통합에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 및 지원 포럼.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Slides 문서](https://reference.aspose.com/slides/python-net/)

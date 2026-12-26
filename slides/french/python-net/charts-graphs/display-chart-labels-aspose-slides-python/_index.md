@@ -119,16 +119,21 @@ En suivant ce tutoriel, vous avez appris à afficher des étiquettes de graphiqu
 **Prochaines étapes :** Essayez de mettre en œuvre ces techniques dans votre prochain projet de présentation !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides pour Python sans licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
-2. **Comment personnaliser les types de graphiques au-delà des graphiques à secteurs ?**
-   - Explorez d'autres `ChartType` options disponibles dans la bibliothèque Aspose.Slides.
-3. **Que se passe-t-il si mes étiquettes se chevauchent ou encombrent le graphique ?**
-   - Ajustez les positions et les tailles des étiquettes ou modifiez le type de graphique pour une meilleure clarté.
-4. **Puis-je automatiser ce processus pour plusieurs diapositives ?**
-   - Oui, parcourez les diapositives par programmation pour appliquer ces paramètres.
-5. **Où puis-je trouver des fonctionnalités plus avancées ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/slides/python-net/) pour des tutoriels et des guides approfondis.
+
+**Puis-je utiliser Aspose.Slides pour Python sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
+
+**Comment personnaliser les types de graphiques au-delà des graphiques à secteurs ?**  
+Explorez d'autres `ChartType` options disponibles dans la bibliothèque Aspose.Slides.
+
+**Que se passe-t-il si mes étiquettes se chevauchent ou encombrent le graphique ?**  
+Ajustez les positions et les tailles des étiquettes ou modifiez le type de graphique pour une meilleure clarté.
+
+**Puis-je automatiser ce processus pour plusieurs diapositives ?**  
+Oui, parcourez les diapositives par programmation pour appliquer ces paramètres.
+
+**Où puis-je trouver des fonctionnalités plus avancées ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/slides/python-net/) pour des tutoriels et des guides approfondis.
 
 ## Ressources
 - Documentation: [Référence Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

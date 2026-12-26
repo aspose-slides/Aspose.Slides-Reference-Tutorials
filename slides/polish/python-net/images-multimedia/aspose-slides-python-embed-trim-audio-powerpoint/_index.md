@@ -124,16 +124,21 @@ tym samouczku nauczyłeś się, jak ulepszyć swoje prezentacje PowerPoint, osad
 Następne kroki obejmują eksplorację dodatkowych funkcji Aspose.Slides, takich jak dodawanie klatek wideo lub tworzenie przejść slajdów. Spróbuj wdrożyć rozwiązanie omówione tutaj i odkryj ogromne możliwości, jakie oferuje!
 
 ## Sekcja FAQ
-1. **P: Czy mogę osadzić wiele plików audio w jednej prezentacji?**
-   - O: Tak, możesz dodać dowolną liczbę plików audio za pomocą `add_audio` metoda.
-2. **P: Jak mogę mieć pewność, że mój plik audio jest zgodny z Aspose.Slides?**
-   - A: Aby zapewnić kompatybilność, użyj popularnych formatów, takich jak MP3 lub M4A.
-3. **P: Czy istnieje sposób na zautomatyzowanie przycinania wielu klipów audio jednocześnie?**
-   - A: Możesz przeglądać klatki audio i programowo stosować ustawienia przycinania.
-4. **P: Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**
-   - A: Sprawdź ścieżki plików, uprawnienia i upewnij się, że wszystkie zasoby są poprawnie zamknięte przed zapisaniem.
-5. **P: Gdzie mogę uzyskać pomoc w rozwiązaniu konkretnych problemów z Aspose.Slides?**
-   - A: Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od ekspertów społeczności i deweloperów.
+
+**Czy mogę osadzić wiele plików audio w jednej prezentacji?**  
+Tak, możesz dodać dowolną liczbę plików audio za pomocą `add_audio` metoda.
+
+**Jak mogę mieć pewność, że mój plik audio jest zgodny z Aspose.Slides?**  
+Aby zapewnić kompatybilność, użyj popularnych formatów, takich jak MP3 lub M4A.
+
+**Czy istnieje sposób na zautomatyzowanie przycinania wielu klipów audio jednocześnie?**  
+Możesz przeglądać klatki audio i programowo stosować ustawienia przycinania.
+
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**  
+Sprawdź ścieżki plików, uprawnienia i upewnij się, że wszystkie zasoby są poprawnie zamknięte przed zapisaniem.
+
+**Gdzie mogę uzyskać pomoc w rozwiązaniu konkretnych problemów z Aspose.Slides?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od ekspertów społeczności i deweloperów.
 
 ## Zasoby
 - **Dokumentacja**:Aby uzyskać szczegółowe informacje na temat interfejsu API, odwiedź stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

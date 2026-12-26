@@ -138,16 +138,20 @@ Bereit, Ihre eigenen Formvorschaubilder zu erstellen? Probieren Sie diese Lösun
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer temporären Lizenz oder einer Testversion beginnen, die auf deren [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite.
-2. **Wie gehe ich mit Präsentationen mit mehreren Folien um?**
-   - Durchschleifen `presentation.slides` und wenden Sie bei Bedarf dieselbe Logik auf jede Folie an.
-3. **Ist es möglich, Bilder aus anderen Dateiformaten zu extrahieren?**
-   - Aspose.Slides unterstützt verschiedene Formate, darunter PPT, PPTX und ODP. Passen Sie Ihre Eingabedatei entsprechend an.
-4. **Was ist, wenn meine Form kein Bild enthält?**
-   - Stellen Sie sicher, dass die Zielform mit der Bildextraktion kompatibel ist, oder ändern Sie Ihren Code, um solche Fälle reibungslos zu handhaben.
-5. **Kann ich Aspose.Slides in eine Webanwendung integrieren?**
-   - Absolut! Aspose.Slides kann zur dynamischen Präsentationsverarbeitung und -wiedergabe in Webanwendungen integriert werden.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer temporären Lizenz oder einer Testversion beginnen, die auf deren [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite.
+
+**Wie gehe ich mit Präsentationen mit mehreren Folien um?**  
+Durchschleifen `presentation.slides` und wenden Sie bei Bedarf dieselbe Logik auf jede Folie an.
+
+**Ist es möglich, Bilder aus anderen Dateiformaten zu extrahieren?**  
+Aspose.Slides unterstützt verschiedene Formate, darunter PPT, PPTX und ODP. Passen Sie Ihre Eingabedatei entsprechend an.
+
+**Was ist, wenn meine Form kein Bild enthält?**  
+Stellen Sie sicher, dass die Zielform mit der Bildextraktion kompatibel ist, oder ändern Sie Ihren Code, um solche Fälle reibungslos zu handhaben.
+
+**Kann ich Aspose.Slides in eine Webanwendung integrieren?**  
+Absolut! Aspose.Slides kann zur dynamischen Präsentationsverarbeitung und -wiedergabe in Webanwendungen integriert werden.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

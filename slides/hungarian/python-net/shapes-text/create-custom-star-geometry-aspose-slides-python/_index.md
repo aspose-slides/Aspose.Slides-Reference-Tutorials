@@ -173,20 +173,20 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet elmél
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides teljes funkcionalitásához?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítványért folyamodni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides teljes funkcionalitásához?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítványért folyamodni.
 
-2. **Használhatok más geometriai alakzatokat az Aspose.Slides-szal?**
-   - Igen, kiszámíthatod az útvonalakat bármilyen egyéni alakzathoz, és hasonlóképpen integrálhatod őket.
+**Használhatok más geometriai alakzatokat az Aspose.Slides-szal?**  
+Igen, kiszámíthatod az útvonalakat bármilyen egyéni alakzathoz, és hasonlóképpen integrálhatod őket.
 
-3. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-   - Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy a kimeneti könyvtár elérési útja helyes.
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy a kimeneti könyvtár elérési útja helyes.
 
-4. **A Python az egyetlen nyelv, amit az Aspose.Slides támogat?**
-   - Nem, számos nyelvet támogat, beleértve a C#-ot, a Java-t és másokat.
+**A Python az egyetlen nyelv, amit az Aspose.Slides támogat?**  
+Nem, számos nyelvet támogat, beleértve a C#-ot, a Java-t és másokat.
 
-5. **Hol találok további forrásokat vagy hol tehetek fel kérdéseket az Aspose.Slides-szal kapcsolatban?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és a [támogató fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért.
+**Hol találok további forrásokat vagy hol tehetek fel kérdéseket az Aspose.Slides-szal kapcsolatban?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és a [támogató fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért.
 
 ## Erőforrás
 

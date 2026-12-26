@@ -140,16 +140,21 @@ Agora você tem o conhecimento necessário para automatizar manipulações de gr
 Para uma exploração mais aprofundada, considere integrar recursos adicionais, como adicionar novos gráficos ou manipular outros elementos de slides. Confira o [Documentação Aspose](https://reference.aspose.com/slides/net/) para expandir suas capacidades.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma poderosa biblioteca .NET para manipular apresentações do PowerPoint programaticamente, suportando recursos de carregamento, edição e salvamento.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode baixar uma versão de teste para testar seus recursos antes de comprar.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Concentre-se em acessar e manipular apenas as partes necessárias da sua apresentação para otimizar o desempenho.
-4. **É possível adicionar novos gráficos usando o Aspose.Slides?**
-   - Claro, você pode criar e inserir novos gráficos em seus slides programaticamente.
-5. **Quais são alguns problemas comuns ao editar dados de gráficos?**
-   - Certifique-se de que os índices de slides e os tipos de formas corretos sejam referenciados; a indexação incorreta geralmente leva a erros.
+
+**O que é Aspose.Slides?**  
+Uma poderosa biblioteca .NET para manipular apresentações do PowerPoint programaticamente, suportando recursos de carregamento, edição e salvamento.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode baixar uma versão de teste para testar seus recursos antes de comprar.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Concentre-se em acessar e manipular apenas as partes necessárias da sua apresentação para otimizar o desempenho.
+
+**É possível adicionar novos gráficos usando o Aspose.Slides?**  
+Claro, você pode criar e inserir novos gráficos em seus slides programaticamente.
+
+**Quais são alguns problemas comuns ao editar dados de gráficos?**  
+Certifique-se de que os índices de slides e os tipos de formas corretos sejam referenciados; a indexação incorreta geralmente leva a erros.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

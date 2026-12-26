@@ -175,20 +175,20 @@ Gotowy, aby przenieść swoją grę prezentacyjną na wyższy poziom? Spróbuj w
 
 ## Sekcja FAQ
 
-1. **Jak wybrać odpowiedni typ przejścia slajdów?**
-   - Weź pod uwagę kontekst prezentacji i wybierz przejście, które będzie pasować do stylu Twojej prezentacji.
+**Jak wybrać odpowiedni typ przejścia slajdów?**  
+Weź pod uwagę kontekst prezentacji i wybierz przejście, które będzie pasować do stylu Twojej prezentacji.
 
-2. **Czy mogę zastosować wiele przejść do jednego slajdu?**
-   - Tak, w ramach jednej prezentacji można skonfigurować wiele przejść, aby uzyskać różne efekty.
+**Czy mogę zastosować wiele przejść do jednego slajdu?**  
+Tak, w ramach jednej prezentacji można skonfigurować wiele przejść, aby uzyskać różne efekty.
 
-3. **Co zrobić, jeśli ścieżka do pliku prezentacji jest nieprawidłowa?**
-   - Upewnij się, że ścieżki są poprawnie określone i pliki są dostępne z poziomu katalogu roboczego skryptu.
+**Co zrobić, jeśli ścieżka do pliku prezentacji jest nieprawidłowa?**  
+Upewnij się, że ścieżki są poprawnie określone i pliki są dostępne z poziomu katalogu roboczego skryptu.
 
-4. **Jak radzić sobie z dużymi prezentacjami z wieloma slajdami?**
-   - Podczas pracy z większymi plikami należy stosować techniki przetwarzania wsadowego, aby efektywnie zarządzać zasobami.
+**Jak radzić sobie z dużymi prezentacjami z wieloma slajdami?**  
+Podczas pracy z większymi plikami należy stosować techniki przetwarzania wsadowego, aby efektywnie zarządzać zasobami.
 
-5. **Czy istnieją jakieś ograniczenia dotyczące typów przejść w Aspose.Slides?**
-   - Aspose.Slides obsługuje szeroką gamę przejść, ale zgodność może się różnić w zależności od wersji programu PowerPoint.
+**Czy istnieją jakieś ograniczenia dotyczące typów przejść w Aspose.Slides?**  
+Aspose.Slides obsługuje szeroką gamę przejść, ale zgodność może się różnić w zależności od wersji programu PowerPoint.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

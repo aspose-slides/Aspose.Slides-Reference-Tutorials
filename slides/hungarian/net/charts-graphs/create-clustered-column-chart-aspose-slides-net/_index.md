@@ -123,16 +123,20 @@ Készen állsz kipróbálni? Kezdd a mellékelt kódrészletekkel, és igazítsd
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni a diagram típusát az Aspose.Slides for .NET programban?**
-   - Használjon különböző `ChartType` felsorolások, mint például `Bar`, `Pie`, vagy `Line`.
-2. **Mi van, ha a prezentációm mentése sikertelen?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a megadott könyvtárban.
-3. **Testreszabhatom a diagram megjelenését?**
-   - Igen, az Aspose.Slides lehetővé teszi a színek, címkék és egyebek testreszabását.
-4. **Hol találok további dokumentációt az Aspose.Slides for .NET-ről?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/net/).
-5. **Hogyan kezelhetek nagy adathalmazokat diagramokban?**
-   - Bontsa le az adatokat kisebb sorozatokra, vagy használjon adatszűrést.
+**Hogyan tudom megváltoztatni a diagram típusát az Aspose.Slides for .NET programban?**  
+Használjon különböző `ChartType` felsorolások, mint például `Bar`, `Pie`, vagy `Line`.
+
+**Mi van, ha a prezentációm mentése sikertelen?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a megadott könyvtárban.
+
+**Testreszabhatom a diagram megjelenését?**  
+Igen, az Aspose.Slides lehetővé teszi a színek, címkék és egyebek testreszabását.
+
+**Hol találok további dokumentációt az Aspose.Slides for .NET-ről?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/net/).
+
+**Hogyan kezelhetek nagy adathalmazokat diagramokban?**  
+Bontsa le az adatokat kisebb sorozatokra, vagy használjon adatszűrést.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose diák .NET referenciaként](https://reference.aspose.com/slides/net/)

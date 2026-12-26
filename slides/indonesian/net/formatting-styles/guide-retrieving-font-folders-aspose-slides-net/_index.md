@@ -126,20 +126,20 @@ Mengapa tidak mencoba menerapkan solusi ini dalam proyek presentasi Anda berikut
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka .NET yang canggih untuk bekerja dengan presentasi PowerPoint secara terprogram.
-   
-2. **Bagaimana cara memastikan font tersedia di berbagai sistem?**
-   - Dengan mengambil dan mengelola direktori font seperti yang ditunjukkan.
-   
-3. **Bisakah saya menggunakan font khusus yang tidak terinstal pada sistem secara default?**
-   - Ya, Anda dapat menentukan folder font eksternal menggunakan `FontsLoader.GetFontFolders()`.
+**Apa itu Aspose.Slides?**  
+Pustaka .NET yang canggih untuk bekerja dengan presentasi PowerPoint secara terprogram.
 
-4. **Bagaimana jika Aspose.Slides gagal menemukan font yang ditentukan?**
-   - Periksa apakah jalur font ditambahkan dengan benar dan dapat diakses.
-   
-5. **Bagaimana cara mengelola kinerja saat menangani banyak font?**
-   - Muat terlebih dahulu font yang diperlukan, perbarui perpustakaan Anda, dan kelola memori secara efisien.
+**Bagaimana cara memastikan font tersedia di berbagai sistem?**  
+Dengan mengambil dan mengelola direktori font seperti yang ditunjukkan.
+
+**Bisakah saya menggunakan font khusus yang tidak terinstal pada sistem secara default?**  
+Ya, Anda dapat menentukan folder font eksternal menggunakan `FontsLoader.GetFontFolders()`.
+
+**Bagaimana jika Aspose.Slides gagal menemukan font yang ditentukan?**  
+Periksa apakah jalur font ditambahkan dengan benar dan dapat diakses.
+
+**Bagaimana cara mengelola kinerja saat menangani banyak font?**  
+Muat terlebih dahulu font yang diperlukan, perbarui perpustakaan Anda, dan kelola memori secara efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

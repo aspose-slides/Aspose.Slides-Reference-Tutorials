@@ -140,16 +140,20 @@ Aspose.Slides for .NET kullanarak matematiksel paragrafları LaTeX'e nasıl dön
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü mevcut ancak bazı sınırlamaları var.
-2. **Hangi matematik türleri LaTeX'e dönüştürülebilir?**
-   - LaTeX sözdizimini kullanarak temsil edilebilen herhangi bir ifade.
-3. **Çok sayıda denklemin olduğu büyük sunumlarla nasıl başa çıkabilirim?**
-   - Kaynakları yöneterek ve nesneleri doğru şekilde elden çıkararak performansı optimize edin.
-4. **Diğer programlama dilleri için destek var mı?**
-   - Aspose.Slides öncelikli olarak .NET için mevcuttur, ancak Java ve diğer platformlar için de benzer kütüphaneler mevcuttur.
-5. **Daha gelişmiş özellikleri nerede bulabilirim?**
-   - Resmi belgeleri şu adreste ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut ancak bazı sınırlamaları var.
+
+**Hangi matematik türleri LaTeX'e dönüştürülebilir?**  
+LaTeX sözdizimini kullanarak temsil edilebilen herhangi bir ifade.
+
+**Çok sayıda denklemin olduğu büyük sunumlarla nasıl başa çıkabilirim?**  
+Kaynakları yöneterek ve nesneleri doğru şekilde elden çıkararak performansı optimize edin.
+
+**Diğer programlama dilleri için destek var mı?**  
+Aspose.Slides öncelikli olarak .NET için mevcuttur, ancak Java ve diğer platformlar için de benzer kütüphaneler mevcuttur.
+
+**Daha gelişmiş özellikleri nerede bulabilirim?**  
+Resmi belgeleri şu adreste ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

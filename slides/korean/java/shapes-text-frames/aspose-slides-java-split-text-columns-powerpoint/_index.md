@@ -164,20 +164,20 @@ Aspose.Slides의 추가 기능을 살펴보거나 이 솔루션을 더 큰 프�
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Slides를 어떻게 설치합니까?**
-   - Maven, Gradle을 사용하거나 JAR을 직접 다운로드하세요. [아스포제](https://releases.aspose.com/slides/java/).
+**Java용 Aspose.Slides를 어떻게 설치합니까?**  
+Maven, Gradle을 사용하거나 JAR을 직접 다운로드하세요. [아스포제](https://releases.aspose.com/slides/java/).
 
-2. **이 라이브러리를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 .NET, C++ 등의 버전을 제공합니다.
+**이 라이브러리를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, C++ 등의 버전을 제공합니다.
 
-3. **텍스트가 열로 올바르게 분할되지 않으면 어떻게 되나요?**
-   - 귀하의 것을 확인하십시오 `TextFrame` 분할하기 전에 콘텐츠가 올바르게 형식화되어 있는지 확인하세요.
+**텍스트가 열로 올바르게 분할되지 않으면 어떻게 되나요?**  
+귀하의 것을 확인하십시오 `TextFrame` 분할하기 전에 콘텐츠가 올바르게 형식화되어 있는지 확인하세요.
 
-4. **전체 액세스를 위한 임시 라이센스를 얻으려면 어떻게 해야 합니까?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 지침을 보려면.
+**전체 액세스를 위한 임시 라이센스를 얻으려면 어떻게 해야 합니까?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 지침을 보려면.
 
-5. **더 많은 예와 문서는 어디에서 찾을 수 있나요?**
-   - 탐색하다 [Aspose.Slides Java 문서](https://reference.aspose.com/slides/java/).
+**더 많은 예와 문서는 어디에서 찾을 수 있나요?**  
+탐색하다 [Aspose.Slides Java 문서](https://reference.aspose.com/slides/java/).
 
 ## 자원
 

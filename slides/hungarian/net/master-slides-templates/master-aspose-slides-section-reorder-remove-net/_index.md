@@ -154,20 +154,20 @@ Készen állsz kipróbálni? Vezesd be ezeket a megoldásokat még ma, és vedd 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides fő funkciója .NET-ben?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint prezentációk kezelését C# használatával.
+**Mi az Aspose.Slides fő funkciója .NET-ben?**  
+Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint prezentációk kezelését C# használatával.
 
-2. **Átrendezhetem a szakaszokat bármely prezentációs fájlformátumban?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például a PPTX-et és a PDF-et.
+**Átrendezhetem a szakaszokat bármely prezentációs fájlformátumban?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például a PPTX-et és a PDF-et.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon teljesítménynövelő tippeket, például az erőforrás-felhasználás optimalizálását és a memória hatékony kezelését.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon teljesítménynövelő tippeket, például az erőforrás-felhasználás optimalizálását és a memória hatékony kezelését.
 
-4. **Mit tegyek, ha egy szakasz nem a várt módon mozog?**
-   - Ellenőrizze az indexeket, és győződjön meg arról, hogy a prezentációs fájl elérési útja helyes.
+**Mit tegyek, ha egy szakasz nem a várt módon mozog?**  
+Ellenőrizze az indexeket, és győződjön meg arról, hogy a prezentációs fájl elérési útja helyes.
 
-5. **Lehetséges az Aspose.Slides integrálása más alkalmazásokkal?**
-   - Az Aspose.Slides természetesen integrálható egyedi szoftvermegoldásokba a dokumentumfeldolgozási képességek fejlesztése érdekében.
+**Lehetséges az Aspose.Slides integrálása más alkalmazásokkal?**  
+Az Aspose.Slides természetesen integrálható egyedi szoftvermegoldásokba a dokumentumfeldolgozási képességek fejlesztése érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

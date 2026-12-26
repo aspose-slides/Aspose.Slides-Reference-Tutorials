@@ -176,11 +176,11 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides yang l
 
 ## Bagian FAQ
 
-1. **Berapa versi .NET minimum yang diperlukan untuk Aspose.Slides?**
-   - Aspose.Slides mendukung .NET Framework 4.0 dan yang lebih baru, serta .NET Core 2.0+.
+**Berapa versi .NET minimum yang diperlukan untuk Aspose.Slides?**  
+Aspose.Slides mendukung .NET Framework 4.0 dan yang lebih baru, serta .NET Core 2.0+.
 
-2. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka serupa untuk Java, C++, PHP, Python, dan banyak lagi.
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka serupa untuk Java, C++, PHP, Python, dan banyak lagi.
 
-3. **Bagaimana cara mengelola presentasi besar secara efisien?**
-   - Gunakan struktur data yang efisien, pemrosesan batch, dan buang objek setelah digunakan untuk mengoptimalkan kinerja.
+**Bagaimana cara mengelola presentasi besar secara efisien?**  
+Gunakan struktur data yang efisien, pemrosesan batch, dan buang objek setelah digunakan untuk mengoptimalkan kinerja.

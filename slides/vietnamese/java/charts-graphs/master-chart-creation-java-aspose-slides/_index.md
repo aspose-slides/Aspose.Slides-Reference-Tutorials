@@ -201,16 +201,20 @@ Bạn đã sẵn sàng nâng cao bài thuyết trình của mình chưa? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện để tạo và thao tác các bài thuyết trình PowerPoint trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.Slides bằng Maven?**
-   - Thêm sự phụ thuộc vào bạn `pom.xml` tập tin như hiển thị ở trên.
-3. **Tôi có thể tùy chỉnh màu biểu đồ không?**
-   - Có, bạn có thể thiết lập màu tô cho các điểm dữ liệu chuỗi.
-4. **Có thể lưu bài thuyết trình ở định dạng khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF và PNG.
-5. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**
-   - Tối ưu hóa hiệu suất bằng cách sử dụng các kỹ thuật xử lý dữ liệu hiệu quả.
+**Aspose.Slides for Java là gì?**  
+Một thư viện để tạo và thao tác các bài thuyết trình PowerPoint trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.Slides bằng Maven?**  
+Thêm sự phụ thuộc vào bạn `pom.xml` tập tin như hiển thị ở trên.
+
+**Tôi có thể tùy chỉnh màu biểu đồ không?**  
+Có, bạn có thể thiết lập màu tô cho các điểm dữ liệu chuỗi.
+
+**Có thể lưu bài thuyết trình ở định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF và PNG.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**  
+Tối ưu hóa hiệu suất bằng cách sử dụng các kỹ thuật xử lý dữ liệu hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)

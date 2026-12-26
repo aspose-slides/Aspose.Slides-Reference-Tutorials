@@ -123,16 +123,21 @@ In deze tutorial hebben we onderzocht hoe je presentaties en lijstbestanden kunt
 **Volgende stappen:** Probeer eens een toepassing met alle functies die uw volledige presentatieworkflow automatiseert!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het beheren van presentaties in verschillende formaten met behulp van Python.
-2. **Hoe installeer ik Aspose.Slides op mijn computer?**
-   - Installeer via pip en volg de hierboven beschreven licentiestappen.
-3. **Kan ik een presentatie in verschillende formaten opslaan?**
-   - Ja, verkennen `slides.export.SaveFormat` voor ondersteunde opties.
-4. **Wat als mijn map niet bestaat wanneer ik de bestanden weergeef?**
-   - Verwerk uitzonderingen met behulp van try-except-blokken om fouten op een elegante manier te beheren.
-5. **Heeft het frequent opslaan van grote presentaties gevolgen voor de prestaties?**
-   - Overweeg om bestandsbewerkingen te optimaliseren en bronnen effectief te beheren om de impact te minimaliseren.
+
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het beheren van presentaties in verschillende formaten met behulp van Python.
+
+**Hoe installeer ik Aspose.Slides op mijn computer?**  
+Installeer via pip en volg de hierboven beschreven licentiestappen.
+
+**Kan ik een presentatie in verschillende formaten opslaan?**  
+Ja, verkennen `slides.export.SaveFormat` voor ondersteunde opties.
+
+**Wat als mijn map niet bestaat wanneer ik de bestanden weergeef?**  
+Verwerk uitzonderingen met behulp van try-except-blokken om fouten op een elegante manier te beheren.
+
+**Heeft het frequent opslaan van grote presentaties gevolgen voor de prestaties?**  
+Overweeg om bestandsbewerkingen te optimaliseren en bronnen effectief te beheren om de impact te minimaliseren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

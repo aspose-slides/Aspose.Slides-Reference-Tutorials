@@ -109,16 +109,21 @@ Je hebt met succes geleerd hoe je specifieke dia's uit een PowerPoint-bestand na
 Om uw vaardigheden te blijven verbeteren, kunt u andere functies van Aspose.Slides verkennen en deze integreren in uw projecten voor robuustere oplossingen voor documentbeheer.
 
 ## FAQ-sectie
-1. **Hoe stel ik een licentie in voor Aspose.Slides?**
-   - Volg de stappen onder 'Licentie aanschaffen' om uw licentiebestand in uw project toe te passen.
-2. **Kan ik andere dia's dan 1 en 3 converteren?**
-   - Ja, geef alle dia-indexen op die u nodig hebt binnen de `slidesToConvert` reeks.
-3. **Wat als mijn presentatie erg groot is?**
-   - Overweeg het geheugengebruik te optimaliseren zoals beschreven in het gedeelte 'Prestatieoverwegingen'.
-4. **Is het mogelijk om dia's van meerdere presentaties naar één PDF te converteren?**
-   - Hoewel deze tutorial zich richt op één enkel bestand, kunt u de resultaten samenvoegen met behulp van aanvullende Java-code.
-5. **Waar kan ik meer bronnen of ondersteuning voor Aspose.Slides vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en neem deel aan communityforums voor verdere ondersteuning.
+
+**Hoe stel ik een licentie in voor Aspose.Slides?**  
+Volg de stappen onder 'Licentie aanschaffen' om uw licentiebestand in uw project toe te passen.
+
+**Kan ik andere dia's dan 1 en 3 converteren?**  
+Ja, geef alle dia-indexen op die u nodig hebt binnen de `slidesToConvert` reeks.
+
+**Wat als mijn presentatie erg groot is?**  
+Overweeg het geheugengebruik te optimaliseren zoals beschreven in het gedeelte 'Prestatieoverwegingen'.
+
+**Is het mogelijk om dia's van meerdere presentaties naar één PDF te converteren?**  
+Hoewel deze tutorial zich richt op één enkel bestand, kunt u de resultaten samenvoegen met behulp van aanvullende Java-code.
+
+**Waar kan ik meer bronnen of ondersteuning voor Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en neem deel aan communityforums voor verdere ondersteuning.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/java/).

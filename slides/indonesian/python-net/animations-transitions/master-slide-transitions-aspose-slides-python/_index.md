@@ -175,20 +175,20 @@ Siap untuk membawa presentasi Anda ke tingkat berikutnya? Cobalah menerapkan tra
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memilih jenis transisi slide yang tepat?**
-   - Pertimbangkan konteks presentasi Anda dan pilih transisi yang melengkapi gaya konten Anda.
+**Bagaimana cara memilih jenis transisi slide yang tepat?**  
+Pertimbangkan konteks presentasi Anda dan pilih transisi yang melengkapi gaya konten Anda.
 
-2. **Bisakah saya menerapkan beberapa transisi pada satu slide?**
-   - Ya, Anda dapat mengonfigurasi beberapa transisi untuk efek berbeda dalam satu presentasi.
+**Bisakah saya menerapkan beberapa transisi pada satu slide?**  
+Ya, Anda dapat mengonfigurasi beberapa transisi untuk efek berbeda dalam satu presentasi.
 
-3. **Bagaimana jika jalur file presentasi saya salah?**
-   - Pastikan jalur ditentukan dengan benar dan file dapat diakses dari direktori kerja skrip Anda.
+**Bagaimana jika jalur file presentasi saya salah?**  
+Pastikan jalur ditentukan dengan benar dan file dapat diakses dari direktori kerja skrip Anda.
 
-4. **Bagaimana cara menangani presentasi besar dengan banyak slide?**
-   - Gunakan teknik pemrosesan batch untuk mengelola sumber daya secara efisien saat menangani file yang lebih besar.
+**Bagaimana cara menangani presentasi besar dengan banyak slide?**  
+Gunakan teknik pemrosesan batch untuk mengelola sumber daya secara efisien saat menangani file yang lebih besar.
 
-5. **Apakah ada batasan pada jenis transisi di Aspose.Slides?**
-   - Aspose.Slides mendukung berbagai transisi, tetapi kompatibilitas dapat bervariasi berdasarkan versi PowerPoint.
+**Apakah ada batasan pada jenis transisi di Aspose.Slides?**  
+Aspose.Slides mendukung berbagai transisi, tetapi kompatibilitas dapat bervariasi berdasarkan versi PowerPoint.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

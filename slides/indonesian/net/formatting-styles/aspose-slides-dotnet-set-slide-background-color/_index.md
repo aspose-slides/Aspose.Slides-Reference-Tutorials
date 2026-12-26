@@ -132,16 +132,21 @@ Dalam tutorial ini, kami telah membahas cara mengatur latar belakang slide mengg
 Jelajahi lebih banyak fitur Aspose.Slides seperti menambahkan animasi atau mengintegrasikan elemen multimedia ke dalam slide Anda. Bereksperimenlah dengan warna latar belakang yang berbeda untuk melihat apa yang paling cocok untuk audiens Anda.
 
 ## Bagian FAQ
-1. **Apa tujuan pengaturan warna latar belakang slide?**
-   - Ini meningkatkan daya tarik visual dan dapat menyampaikan tema atau emosi tertentu.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya.
-3. **Bagaimana cara mengubah warna latar belakang menjadi selain biru?**
-   - Cukup ganti `System.Drawing.Color.Blue` dengan warna yang Anda inginkan.
-4. **Bisakah saya mengatur latar belakang gradien sebagai pengganti warna solid?**
-   - Ya, Aspose.Slides mendukung berbagai jenis isian, termasuk gradien.
-5. **Bagaimana jika jalur direktori saya salah?**
-   - Pastikan direktori yang ditentukan ada atau buat sebelum menyimpan file.
+
+**Apa tujuan pengaturan warna latar belakang slide?**  
+Ini meningkatkan daya tarik visual dan dapat menyampaikan tema atau emosi tertentu.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya.
+
+**Bagaimana cara mengubah warna latar belakang menjadi selain biru?**  
+Cukup ganti `System.Drawing.Color.Blue` dengan warna yang Anda inginkan.
+
+**Bisakah saya mengatur latar belakang gradien sebagai pengganti warna solid?**  
+Ya, Aspose.Slides mendukung berbagai jenis isian, termasuk gradien.
+
+**Bagaimana jika jalur direktori saya salah?**  
+Pastikan direktori yang ditentukan ada atau buat sebelum menyimpan file.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -112,16 +112,20 @@ Genom att följa den här guiden har du lärt dig hur du delar upp text i kolumn
 
 ## FAQ-sektion
 
-1. **Hur kan jag dela upp text i fler än två kolumner?**
-   - Justera parametrarna inom `SplitTextByColumns()` för att ange antalet önskade kolumner.
-2. **Vad händer om min form inte är en autoform?**
-   - Se till att du använder en form som stöder textramar, som `AutoShape`.
-3. **Kan jag använda den här funktionen i presentationer som skapats av andra?**
-   - Ja, så länge du har rätt att ändra och spara dem.
-4. **Vilka är vanliga fel när man använder Aspose.Slides för .NET?**
-   - Problemen inkluderar ofta saknade beroenden eller felaktiga filsökvägar. Se till att din miljö är korrekt konfigurerad.
-5. **Är Aspose.Slides gratis att använda i kommersiella projekt?**
-   - Även om det finns en gratis provperiod krävs en licens för kommersiell användning.
+**Hur kan jag dela upp text i fler än två kolumner?**  
+Justera parametrarna inom `SplitTextByColumns()` för att ange antalet önskade kolumner.
+
+**Vad händer om min form inte är en autoform?**  
+Se till att du använder en form som stöder textramar, som `AutoShape`.
+
+**Kan jag använda den här funktionen i presentationer som skapats av andra?**  
+Ja, så länge du har rätt att ändra och spara dem.
+
+**Vilka är vanliga fel när man använder Aspose.Slides för .NET?**  
+Problemen inkluderar ofta saknade beroenden eller felaktiga filsökvägar. Se till att din miljö är korrekt konfigurerad.
+
+**Är Aspose.Slides gratis att använda i kommersiella projekt?**  
+Även om det finns en gratis provperiod krävs en licens för kommersiell användning.
 
 ## Resurser
 

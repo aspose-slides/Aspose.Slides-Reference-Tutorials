@@ -127,16 +127,21 @@ Dengan mengintegrasikan Aspose.Slides untuk .NET, Anda dapat membuat presentasi 
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi jenis bagan dan fungsi lain dalam Aspose.Slides untuk lebih menyempurnakan presentasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menautkan beberapa sel buku kerja sekaligus?**
-   - Anda dapat melakukan pengulangan melalui sel dan menetapkan nilai secara berurutan menggunakan logika yang sama seperti yang ditunjukkan di atas.
-2. **Dapatkah saya menggunakan fitur ini dengan jenis grafik yang berbeda?**
-   - Ya, prosesnya serupa untuk jenis bagan lain yang didukung Aspose.Slides.
-3. **Apa persyaratan sistem untuk menjalankan kode ini?**
-   - Pastikan Anda telah menginstal .NET dan IDE yang kompatibel di komputer Anda.
-4. **Apakah ada batasan berapa banyak titik data yang dapat saya beri label dari sel buku kerja?**
-   - Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika kumpulan data sangat besar.
-5. **Bagaimana cara memecahkan masalah pada rendering grafik?**
-   - Verifikasi integritas file masukan Anda dan pastikan semua jalur ditentukan dengan benar.
+
+**Bagaimana cara menautkan beberapa sel buku kerja sekaligus?**  
+Anda dapat melakukan pengulangan melalui sel dan menetapkan nilai secara berurutan menggunakan logika yang sama seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan fitur ini dengan jenis grafik yang berbeda?**  
+Ya, prosesnya serupa untuk jenis bagan lain yang didukung Aspose.Slides.
+
+**Apa persyaratan sistem untuk menjalankan kode ini?**  
+Pastikan Anda telah menginstal .NET dan IDE yang kompatibel di komputer Anda.
+
+**Apakah ada batasan berapa banyak titik data yang dapat saya beri label dari sel buku kerja?**  
+Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika kumpulan data sangat besar.
+
+**Bagaimana cara memecahkan masalah pada rendering grafik?**  
+Verifikasi integritas file masukan Anda dan pastikan semua jalur ditentukan dengan benar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

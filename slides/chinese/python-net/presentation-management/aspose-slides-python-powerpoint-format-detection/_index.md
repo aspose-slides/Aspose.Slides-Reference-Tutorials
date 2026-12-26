@@ -114,20 +114,20 @@ print(file_format)
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 在您的系统上设置库。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 在您的系统上设置库。
 
-2. **访问演示信息时常见的问题有哪些？**
-   - 确保文件路径正确并处理诸如文件丢失或格式不正确等异常情况。
+**访问演示信息时常见的问题有哪些？**  
+确保文件路径正确并处理诸如文件丢失或格式不正确等异常情况。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，先免费试用一下，探索基本功能。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，先免费试用一下，探索基本功能。
 
-4. **如何有效管理大型 PowerPoint 文件的内存？**
-   - 处理完成后处置对象并释放资源。
+**如何有效管理大型 PowerPoint 文件的内存？**  
+处理完成后处置对象并释放资源。
 
-5. **Aspose.Slides 支持哪些其他文件格式？**
-   - 除了 PPTX，它还支持各种 Microsoft Office 格式，如 PPT、PDF 等。
+**Aspose.Slides 支持哪些其他文件格式？**  
+除了 PPTX，它还支持各种 Microsoft Office 格式，如 PPT、PDF 等。
 
 ## 资源
 

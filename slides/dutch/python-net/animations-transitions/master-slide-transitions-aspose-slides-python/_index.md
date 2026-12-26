@@ -175,20 +175,20 @@ Klaar om je presentatie naar een hoger niveau te tillen? Probeer deze overgangen
 
 ## FAQ-sectie
 
-1. **Hoe kies ik het juiste dia-overgangstype?**
-   - Houd rekening met de context van uw presentatie en selecteer een overgang die past bij de stijl van uw inhoud.
+**Hoe kies ik het juiste dia-overgangstype?**  
+Houd rekening met de context van uw presentatie en selecteer een overgang die past bij de stijl van uw inhoud.
 
-2. **Kan ik meerdere overgangen op één dia toepassen?**
-   - Ja, u kunt meerdere overgangen voor verschillende effecten binnen één presentatie configureren.
+**Kan ik meerdere overgangen op één dia toepassen?**  
+Ja, u kunt meerdere overgangen voor verschillende effecten binnen één presentatie configureren.
 
-3. **Wat moet ik doen als het pad naar mijn presentatiebestand onjuist is?**
-   - Zorg ervoor dat de paden correct zijn opgegeven en dat de bestanden toegankelijk zijn vanuit de werkmap van uw script.
+**Wat moet ik doen als het pad naar mijn presentatiebestand onjuist is?**  
+Zorg ervoor dat de paden correct zijn opgegeven en dat de bestanden toegankelijk zijn vanuit de werkmap van uw script.
 
-4. **Hoe ga ik om met grote presentaties met veel dia's?**
-   - Gebruik batchverwerkingstechnieken om bronnen efficiënt te beheren bij het verwerken van grotere bestanden.
+**Hoe ga ik om met grote presentaties met veel dia's?**  
+Gebruik batchverwerkingstechnieken om bronnen efficiënt te beheren bij het verwerken van grotere bestanden.
 
-5. **Zijn er beperkingen voor de overgangstypen in Aspose.Slides?**
-   - Aspose.Slides ondersteunt een breed scala aan overgangen, maar de compatibiliteit kan variëren afhankelijk van de PowerPoint-versie.
+**Zijn er beperkingen voor de overgangstypen in Aspose.Slides?**  
+Aspose.Slides ondersteunt een breed scala aan overgangen, maar de compatibiliteit kan variëren afhankelijk van de PowerPoint-versie.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -161,17 +161,20 @@ license.SetLicense("your-license-file.lic");
 
 ## 常見問題部分
 
-1. **如何更改現有投影片的文字語言？**
-   - 使用 `PortionFormat.LanguageId` 修改形狀內的文字語言。
-   
-2. **Aspose.Slides 能否有效處理大型簡報？**
-   - 是的，採用適當的資源管理和最佳化技術。
-3. **Aspose.Slides for .NET 支援哪些文件格式？**
-   - 它支援多種格式，包括 PPTX、PDF 和 SVG。
-4. **如何解決文字顯示不正確的問題？**
-   - 確保形狀的 `TextFrame` 已正確設定且字體可用。
-5. **是否可以將 Aspose.Slides 與其他系統整合？**
-   - 是的，透過與 .NET 生態系統相容的 API 和函式庫。
+**如何更改現有投影片的文字語言？**  
+使用 `PortionFormat.LanguageId` 修改形狀內的文字語言。
+
+**Aspose.Slides 能否有效處理大型簡報？**  
+是的，採用適當的資源管理和最佳化技術。
+
+**Aspose.Slides for .NET 支援哪些文件格式？**  
+它支援多種格式，包括 PPTX、PDF 和 SVG。
+
+**如何解決文字顯示不正確的問題？**  
+確保形狀的 `TextFrame` 已正確設定且字體可用。
+
+**是否可以將 Aspose.Slides 與其他系統整合？**  
+是的，透過與 .NET 生態系統相容的 API 和函式庫。
 
 ## 資源
 

@@ -139,20 +139,20 @@ Trong hướng dẫn này, bạn đã học cách xác minh định dạng trìn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình trong các ứng dụng Java, cung cấp khả năng hỗ trợ định dạng và thao tác mở rộng.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình trong các ứng dụng Java, cung cấp khả năng hỗ trợ định dạng và thao tác mở rộng.
 
-2. **Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**
-   - Sử dụng API hoặc chức năng xuất để kết nối với cơ sở dữ liệu, dịch vụ đám mây hoặc ứng dụng web.
+**Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**  
+Sử dụng API hoặc chức năng xuất để kết nối với cơ sở dữ liệu, dịch vụ đám mây hoặc ứng dụng web.
 
-3. **Tôi có thể sử dụng Aspose.Slides trong dự án thương mại không?**
-   - Có, sau khi mua giấy phép phù hợp.
+**Tôi có thể sử dụng Aspose.Slides trong dự án thương mại không?**  
+Có, sau khi mua giấy phép phù hợp.
 
-4. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Bên cạnh các định dạng PowerPoint như PPTX và PPT, nó còn hỗ trợ PDF, ODP, v.v.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Bên cạnh các định dạng PowerPoint như PPTX và PPT, nó còn hỗ trợ PDF, ODP, v.v.
 
-5. **Có ảnh hưởng gì đến hiệu suất khi xác minh tệp bằng Aspose.Slides không?**
-   - Phương pháp chúng tôi sử dụng là giảm thiểu việc sử dụng tài nguyên bằng cách tránh tải toàn bộ tệp.
+**Có ảnh hưởng gì đến hiệu suất khi xác minh tệp bằng Aspose.Slides không?**  
+Phương pháp chúng tôi sử dụng là giảm thiểu việc sử dụng tài nguyên bằng cách tránh tải toàn bộ tệp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

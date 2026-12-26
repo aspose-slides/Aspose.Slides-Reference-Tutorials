@@ -136,20 +136,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-1. **Mi az Office Interop alakzatazonosítók lekérésének célja?**
-   - Alakzatok egyedi azonosítása és kezelése PowerPoint-bemutatókon belül programozott módon.
+**Mi az Office Interop alakzatazonosítók lekérésének célja?**  
+Alakzatok egyedi azonosítása és kezelése PowerPoint-bemutatókon belül programozott módon.
 
-2. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides for Java segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, és azonnal szabaduljon meg az erőforrásoktól.
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides for Java segítségével?**  
+Használjon hatékony memóriakezelési technikákat, és azonnal szabaduljon meg az erőforrásoktól.
 
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet a hosszabbított értékeléshez.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet a hosszabbított értékeléshez.
 
-4. **Milyen gyakori problémák merülhetnek fel az Aspose.Slides beállításakor?**
-   - Hibás függőségek a build konfigurációjában, valamint verzióeltérések a JDK és az Aspose.Slides között.
+**Milyen gyakori problémák merülhetnek fel az Aspose.Slides beállításakor?**  
+Hibás függőségek a build konfigurációjában, valamint verzióeltérések a JDK és az Aspose.Slides között.
 
-5. **Hogyan integrálhatom az Aspose.Slides-t egy meglévő Java alkalmazásba?**
-   - Adja hozzá a könyvtárat függőségként Maven, Gradle vagy közvetlen letöltés segítségével, majd inicializálja a `Presentation` osztály a fájljaiddal.
+**Hogyan integrálhatom az Aspose.Slides-t egy meglévő Java alkalmazásba?**  
+Adja hozzá a könyvtárat függőségként Maven, Gradle vagy közvetlen letöltés segítségével, majd inicializálja a `Presentation` osztály a fájljaiddal.
 
 ## Erőforrás
 

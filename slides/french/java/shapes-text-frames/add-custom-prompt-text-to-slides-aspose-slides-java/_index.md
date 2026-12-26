@@ -128,20 +128,20 @@ Prêt à optimiser votre flux de travail PowerPoint ? Essayez cette solution d�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante pour gérer les présentations PowerPoint dans les applications Java.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint dans les applications Java.
 
-2. **Comment gérer les différents types d’espaces réservés ?**
-   - Vérifiez le `getPlaceholder().getType()` méthode et personnaliser le texte en conséquence.
+**Comment gérer les différents types d’espaces réservés ?**  
+Vérifiez le `getPlaceholder().getType()` méthode et personnaliser le texte en conséquence.
 
-3. **Puis-je appliquer cela à toutes les diapositives ?**
-   - Oui, parcourez chaque diapositive en utilisant `pres.getSlides()` et appliquer les modifications de manière itérative.
+**Puis-je appliquer cela à toutes les diapositives ?**  
+Oui, parcourez chaque diapositive en utilisant `pres.getSlides()` et appliquer les modifications de manière itérative.
 
-4. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Il propose un essai gratuit avec des fonctionnalités limitées ; envisagez de l'acheter pour un accès complet.
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Il propose un essai gratuit avec des fonctionnalités limitées ; envisagez de l'acheter pour un accès complet.
 
-5. **Que faire si ma présentation n’a pas d’espaces réservés ?**
-   - Vous devrez peut-être créer ou ajuster manuellement des espaces réservés avant d'appliquer un texte personnalisé.
+**Que faire si ma présentation n’a pas d’espaces réservés ?**  
+Vous devrez peut-être créer ou ajuster manuellement des espaces réservés avant d'appliquer un texte personnalisé.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

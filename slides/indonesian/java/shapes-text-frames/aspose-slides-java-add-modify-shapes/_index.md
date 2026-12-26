@@ -184,7 +184,9 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Slides:
 Menguasai Aspose.Slides untuk Java memungkinkan Anda mengotomatiskan pembuatan slide, penambahan bentuk, dan modifikasi properti secara efisien. Ini menghemat waktu dan memastikan konsistensi di seluruh presentasi. Jelajahi lebih jauh dengan mengintegrasikan teknik-teknik ini ke dalam proyek atau alur kerja yang lebih besar untuk memanfaatkan sepenuhnya kemampuan pustaka.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani pengecualian di Aspose.Slides?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik dan menyediakan mekanisme cadangan.
-2. **Bisakah saya menambahkan bentuk khusus menggunakan Aspose.Slides untuk Java?**
-   - Ya, Anda dapat membuat bentuk khusus dengan menentukan koordinat dan propertinya.
+
+**Bagaimana cara menangani pengecualian di Aspose.Slides?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik dan menyediakan mekanisme cadangan.
+
+**Bisakah saya menambahkan bentuk khusus menggunakan Aspose.Slides untuk Java?**  
+Ya, Anda dapat membuat bentuk khusus dengan menentukan koordinat dan propertinya.

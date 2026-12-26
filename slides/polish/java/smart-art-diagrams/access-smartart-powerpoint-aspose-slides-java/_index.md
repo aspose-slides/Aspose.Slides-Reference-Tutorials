@@ -155,20 +155,20 @@ Aby pogłębić zrozumienie, zapoznaj się z większą liczbą funkcji Aspose.Sl
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że moje węzły SmartArt są prawidłowo aktualizowane?**
-   Pamiętaj o iterowaniu po każdym węźle, pobieraniu jego właściwości i aktualizowaniu ich w razie potrzeby w strukturze pętli.
+**Jak mogę mieć pewność, że moje węzły SmartArt są prawidłowo aktualizowane?**  
+Pamiętaj o iterowaniu po każdym węźle, pobieraniu jego właściwości i aktualizowaniu ich w razie potrzeby w strukturze pętli.
 
-2. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   Tak, jest on przeznaczony do efektywnego zarządzania dużymi plikami, jednak optymalizacja kodu pod kątem wydajności jest kluczowa.
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, jest on przeznaczony do efektywnego zarządzania dużymi plikami, jednak optymalizacja kodu pod kątem wydajności jest kluczowa.
 
-3. **Co zrobić, jeśli mój kształt SmartArt nie zostanie rozpoznany przez Aspose.Slides?**
-   Upewnij się, że używasz odpowiedniej wersji Aspose.Slides, która obsługuje potrzebne Ci funkcje programu PowerPoint.
+**Co zrobić, jeśli mój kształt SmartArt nie zostanie rozpoznany przez Aspose.Slides?**  
+Upewnij się, że używasz odpowiedniej wersji Aspose.Slides, która obsługuje potrzebne Ci funkcje programu PowerPoint.
 
-4. **Jak dostosować wygląd kształtów SmartArt?**
-   Użyj metod dostarczonych przez `ISmartArt` aby programowo modyfikować style, kolory i układy.
+**Jak dostosować wygląd kształtów SmartArt?**  
+Użyj metod dostarczonych przez `ISmartArt` aby programowo modyfikować style, kolory i układy.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   Odwiedzać [Forum Aspose'a](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i profesjonalistów.
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum Aspose'a](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i profesjonalistów.
 
 ## Zasoby
 

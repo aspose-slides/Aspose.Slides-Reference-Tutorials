@@ -102,16 +102,22 @@ Podczas korzystania z Aspose.Slides dla platformy .NET należy wziąć pod uwag�
 Nauczyłeś się, jak dodawać niestandardowe notatki do slajdów programu PowerPoint za pomocą Aspose.Slides dla .NET. Ta funkcja zwiększa głębię i interaktywność prezentacji. Poznaj inne funkcjonalności lub zintegruj je z większymi projektami.
 **Następne kroki**:Zaimplementuj te funkcje w istniejącym projekcie lub utwórz nową prezentację, aby przećwiczyć dodawanie niestandardowych notatek.
 ## Sekcja FAQ (H2)
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
-2. **Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Zoptymalizuj działanie, ładując tylko niezbędne slajdy lub sekcje i efektywnie zarządzając zasobami.
-3. **Czy mogę dostosować styl notatek dodawanych za pomocą Aspose.Slides?**
-   - Tak, możesz modyfikować formatowanie i układ tekstu w `NotesTextFrame`.
-4. **Czy można dodawać notatki programowo, nie otwierając programu PowerPoint?**
-   - Oczywiście! Aspose.Slides pozwala na pełną manipulację prezentacjami za pomocą kodu.
-5. **Jak rozwiązać problemy z licencją podczas korzystania z Aspose.Slides?**
-   - Sprawdź konfigurację pliku licencji i upewnij się, że jest ona prawidłowo przywoływana w Twojej aplikacji.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+
+**Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Zoptymalizuj działanie, ładując tylko niezbędne slajdy lub sekcje i efektywnie zarządzając zasobami.
+
+**Czy mogę dostosować styl notatek dodawanych za pomocą Aspose.Slides?**  
+Tak, możesz modyfikować formatowanie i układ tekstu w `NotesTextFrame`.
+
+**Czy można dodawać notatki programowo, nie otwierając programu PowerPoint?**  
+Oczywiście! Aspose.Slides pozwala na pełną manipulację prezentacjami za pomocą kodu.
+
+**Jak rozwiązać problemy z licencją podczas korzystania z Aspose.Slides?**  
+Sprawdź konfigurację pliku licencji i upewnij się, że jest ona prawidłowo przywoływana w Twojej aplikacji.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/net/)

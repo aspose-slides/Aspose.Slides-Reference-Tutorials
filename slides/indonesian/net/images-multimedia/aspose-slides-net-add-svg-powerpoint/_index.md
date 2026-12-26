@@ -148,16 +148,21 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides atau menangani kasus pengguna
 - Jelajahi rangkaian lengkap API Aspose untuk menyempurnakan solusi manajemen dokumen Anda.
 
 ## Bagian FAQ
-1. **Apa itu gambar SVG?**
-   - Format file SVG (Scalable Vector Graphics) untuk gambar yang mendukung penskalaan tanpa kehilangan kualitas, sempurna untuk diagram dan ilustrasi.
-2. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai bahasa termasuk Java dan C++.
-3. **Bagaimana cara menangani sumber daya eksternal dalam SVG?**
-   - Terapkan kebiasaan `IExternalResourceResolver` untuk secara dinamis menyelesaikan jalur ke sumber daya eksternal seperti gambar atau lembar gaya.
-4. **Apa batasan penggunaan SVG di PowerPoint?**
-   - Meskipun Aspose.Slides mendukung sebagian besar fitur SVG, beberapa animasi kompleks mungkin tidak ditampilkan seperti yang diharapkan.
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan atau lihat dokumentasi lengkapnya.
+
+**Apa itu gambar SVG?**  
+Format file SVG (Scalable Vector Graphics) untuk gambar yang mendukung penskalaan tanpa kehilangan kualitas, sempurna untuk diagram dan ilustrasi.
+
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai bahasa termasuk Java dan C++.
+
+**Bagaimana cara menangani sumber daya eksternal dalam SVG?**  
+Terapkan kebiasaan `IExternalResourceResolver` untuk secara dinamis menyelesaikan jalur ke sumber daya eksternal seperti gambar atau lembar gaya.
+
+**Apa batasan penggunaan SVG di PowerPoint?**  
+Meskipun Aspose.Slides mendukung sebagian besar fitur SVG, beberapa animasi kompleks mungkin tidak ditampilkan seperti yang diharapkan.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan atau lihat dokumentasi lengkapnya.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi lebih lanjut di Aspose.Slides [Dokumentasi .NET](https://reference.aspose.com/slides/net/)

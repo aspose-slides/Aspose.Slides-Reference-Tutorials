@@ -97,16 +97,22 @@ Mostanra már magabiztosan kell tudnod módosítani a PowerPoint rács tulajdons
 - Fedezze fel az Aspose.Slides további funkcióit, amelyekkel tovább javíthatja PowerPoint-fájljai minőségét.
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat, és nézd meg az átalakulást a diáidon!
 ## GYIK szekció
-1. **Mi az Aspose.Slides?** 
-   Egy hatékony könyvtár PowerPoint fájlok programozott kezeléséhez.
-2. **Használhatom az Aspose.Slides-t több platformon?** 
-   Igen, támogatja a Pythont a különböző operációs rendszereken.
-3. **Hogyan kezeljem a licencelési problémákat?** 
-   Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a termék vásárlás előtti kipróbálásához.
-4. **Milyen gyakori hibák fordulnak elő a rács tulajdonságainak beállításakor?** 
-   Gyakori problémák közé tartoznak a fájlok mentéséhez szükséges helytelen elérési út beállítások és a nem megfelelő jogosultságok.
-5. **Integrálható az Aspose.Slides más eszközökkel?** 
-   Igen, számos Python adatfeldolgozó könyvtárral integrálható.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint fájlok programozott kezeléséhez.
+
+**Használhatom az Aspose.Slides-t több platformon?**  
+Igen, támogatja a Pythont a különböző operációs rendszereken.
+
+**Hogyan kezeljem a licencelési problémákat?**  
+Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a termék vásárlás előtti kipróbálásához.
+
+**Milyen gyakori hibák fordulnak elő a rács tulajdonságainak beállításakor?**  
+Gyakori problémák közé tartoznak a fájlok mentéséhez szükséges helytelen elérési út beállítások és a nem megfelelő jogosultságok.
+
+**Integrálható az Aspose.Slides más eszközökkel?**  
+Igen, számos Python adatfeldolgozó könyvtárral integrálható.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose.Slides letöltések](https://releases.aspose.com/slides/python-net/)

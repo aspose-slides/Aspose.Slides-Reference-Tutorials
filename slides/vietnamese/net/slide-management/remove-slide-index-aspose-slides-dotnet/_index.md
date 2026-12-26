@@ -132,16 +132,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xóa hiệu q
 Chúng tôi khuyến khích bạn áp dụng những kỹ năng này vào thực tế và khám phá thêm những gì Aspose.Slides có thể cung cấp!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa nhiều slide cùng lúc không?**
-   - Có, bằng cách gọi `RemoveAt()` trong một vòng lặp với các chỉ số thích hợp.
-2. **Tôi phải xử lý những trường hợp ngoại lệ khi xóa slide như thế nào?**
-   - Bọc mã của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
-3. **Có thể hoàn tác thao tác xóa slide không?**
-   - Mặc dù Aspose.Slides không hỗ trợ tính năng 'hoàn tác', bạn vẫn có thể tạo bản sao lưu trước khi thực hiện thay đổi.
-4. **Nếu chỉ số nằm ngoài phạm vi thì sao?**
-   - Đảm bảo chỉ số của bạn nằm trong phạm vi hợp lệ bằng cách kiểm tra tổng số trang chiếu trước.
-5. **Phương pháp này có thể sử dụng cho các bài thuyết trình lớn không?**
-   - Có, nhưng hãy cân nhắc việc tối ưu hóa hiệu suất như chỉ tải những phần cần thiết của bản trình bày khi làm việc với các tệp rất lớn.
+
+**Tôi có thể xóa nhiều slide cùng lúc không?**  
+Có, bằng cách gọi `RemoveAt()` trong một vòng lặp với các chỉ số thích hợp.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi xóa slide như thế nào?**  
+Bọc mã của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
+
+**Có thể hoàn tác thao tác xóa slide không?**  
+Mặc dù Aspose.Slides không hỗ trợ tính năng 'hoàn tác', bạn vẫn có thể tạo bản sao lưu trước khi thực hiện thay đổi.
+
+**Nếu chỉ số nằm ngoài phạm vi thì sao?**  
+Đảm bảo chỉ số của bạn nằm trong phạm vi hợp lệ bằng cách kiểm tra tổng số trang chiếu trước.
+
+**Phương pháp này có thể sử dụng cho các bài thuyết trình lớn không?**  
+Có, nhưng hãy cân nhắc việc tối ưu hóa hiệu suất như chỉ tải những phần cần thiết của bản trình bày khi làm việc với các tệp rất lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

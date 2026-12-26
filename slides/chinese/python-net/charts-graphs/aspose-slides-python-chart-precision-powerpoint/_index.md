@@ -91,16 +91,22 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_precision_of_data_out.pptx", slides.expo
 - 探索 Aspose.Slides 中可用的其他格式化选项。
 准备好尝试了吗？在下次演示中运用这些技巧，看看你的数据如何栩栩如生！
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用命令： `pip install aspose。slides`.
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。您可以考虑购买临时许可证或完整许可证以扩展功能。
-3. **支持哪些图表类型？**
-   - 各种类型包括线形图、条形图、饼图等。
-4. **如何格式化图表中的数字？**
-   - 使用 `number_format_of_values` 属性来设置精度。
-5. **Aspose.Slides 适合大型演示吗？**
-   - 是的，它的设计即使在处理大量数据时也能保证效率。
+
+**如何安装 Aspose.Slides for Python？**  
+使用命令： `pip install aspose。slides`.
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。您可以考虑购买临时许可证或完整许可证以扩展功能。
+
+**支持哪些图表类型？**  
+各种类型包括线形图、条形图、饼图等。
+
+**如何格式化图表中的数字？**  
+使用 `number_format_of_values` 属性来设置精度。
+
+**Aspose.Slides 适合大型演示吗？**  
+是的，它的设计即使在处理大量数据时也能保证效率。
+
 ## 资源
 - [文档](https://reference.aspose.com/slides/python-net/)
 - [下载](https://releases.aspose.com/slides/python-net/)

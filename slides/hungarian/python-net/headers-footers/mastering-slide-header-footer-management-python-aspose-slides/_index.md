@@ -173,5 +173,6 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan egyszerűsíti az Aspose.Sl
 Kísérletezz az Aspose.Slides más funkcióival a prezentációk további testreszabásához. Fontold meg a meglévő munkafolyamatokba vagy projektekbe való integrálását az automatizáltabb és hatékonyabb prezentációkezelés érdekében.
 
 ## GYIK szekció (H2)
-1. **Hogyan állíthatok be egyéni láblécszöveget?**
-   - Használd a `set_footer_and_child_footers_text` metódus, amelynek paramétere a kívánt szöveg.
+
+**Hogyan állíthatok be egyéni láblécszöveget?**  
+Használd a `set_footer_and_child_footers_text` metódus, amelynek paramétere a kívánt szöveg.

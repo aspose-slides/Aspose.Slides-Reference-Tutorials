@@ -155,16 +155,21 @@ Neste tutorial, você aprendeu a usar o Aspose.Slides para Java para automatizar
 - Integre o Aspose.Slides em aplicativos Java existentes para geração automatizada de relatórios.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint programaticamente em várias linguagens, incluindo Java.
-2. **Posso usar o Aspose.Slides com outros formatos de arquivo?**
-   - Sim, ele suporta arquivos PPTX, PPT, PDF, ODP e muito mais.
-3. **Existe uma versão gratuita do Aspose.Slides?**
-   - Você pode começar com uma licença temporária para avaliação sem limitações de recursos.
-4. **Como posso solucionar erros comuns no Aspose.Slides?**
-   - Verifique o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para soluções e dicas de experiências de outros desenvolvedores.
-5. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, ele é otimizado para desempenho; considere práticas recomendadas, como usar try-with-resources para gerenciamento de memória.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint programaticamente em várias linguagens, incluindo Java.
+
+**Posso usar o Aspose.Slides com outros formatos de arquivo?**  
+Sim, ele suporta arquivos PPTX, PPT, PDF, ODP e muito mais.
+
+**Existe uma versão gratuita do Aspose.Slides?**  
+Você pode começar com uma licença temporária para avaliação sem limitações de recursos.
+
+**Como posso solucionar erros comuns no Aspose.Slides?**  
+Verifique o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para soluções e dicas de experiências de outros desenvolvedores.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, ele é otimizado para desempenho; considere práticas recomendadas, como usar try-with-resources para gerenciamento de memória.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

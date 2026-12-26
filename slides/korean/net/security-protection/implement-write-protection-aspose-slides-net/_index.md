@@ -141,16 +141,20 @@ PowerPoint 파일 보안을 시작할 준비가 되셨나요? 지금 바로 솔�
 
 ## FAQ 섹션
 
-1. **Aspose.Slides를 무료로 사용할 수 있나요?**
-   - 네, 체험판을 다운로드할 수 있습니다. [Aspose의 릴리스 페이지](https://releases.aspose.com/slides/net/).
-2. **Aspose.Slides는 어떤 파일 형식을 지원하나요?**
-   - PPT, PPTX를 포함한 다양한 PowerPoint 형식을 지원합니다.
-3. **쓰기 보호를 해제하려면 어떻게 해야 하나요?**
-   - 사용하세요 `SetWriteProtection` 빈 문자열이나 다른 비밀번호를 사용하여 액세스를 수정하는 방법입니다.
-4. **슬라이드 수에 제한이 있나요?**
-   - Aspose.Slides는 많은 수의 슬라이드가 포함된 프레젠테이션을 지원하지만, 리소스에 따라 성능이 달라질 수 있습니다.
-5. **Aspose.Slides를 기존 .NET 애플리케이션에 통합할 수 있나요?**
-   - 물론입니다! 모든 .NET 애플리케이션과 완벽하게 통합됩니다.
+**Aspose.Slides를 무료로 사용할 수 있나요?**  
+네, 체험판을 다운로드할 수 있습니다. [Aspose의 릴리스 페이지](https://releases.aspose.com/slides/net/).
+
+**Aspose.Slides는 어떤 파일 형식을 지원하나요?**  
+PPT, PPTX를 포함한 다양한 PowerPoint 형식을 지원합니다.
+
+**쓰기 보호를 해제하려면 어떻게 해야 하나요?**  
+사용하세요 `SetWriteProtection` 빈 문자열이나 다른 비밀번호를 사용하여 액세스를 수정하는 방법입니다.
+
+**슬라이드 수에 제한이 있나요?**  
+Aspose.Slides는 많은 수의 슬라이드가 포함된 프레젠테이션을 지원하지만, 리소스에 따라 성능이 달라질 수 있습니다.
+
+**Aspose.Slides를 기존 .NET 애플리케이션에 통합할 수 있나요?**  
+물론입니다! 모든 .NET 애플리케이션과 완벽하게 통합됩니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

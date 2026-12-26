@@ -115,16 +115,21 @@ den här handledningen har du lärt dig hur du anpassar diagramförklaringar i P
 Nästa steg inkluderar att utforska andra Aspose.Slides-funktioner eller fördjupa dig i Pythons datavisualiseringsmöjligheter. Försök att implementera dessa tekniker i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Det är ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer med hjälp av Python.
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd pip: `pip install aspose.slides`.
-3. **Kan jag använda detta på flera diagramtyper?**
-   - Ja, anpassningsteknikerna gäller för olika diagramtyper som finns i Aspose.Slides.
-4. **Vad händer om min anpassning av förklaringen inte visas korrekt?**
-   - Dubbelkolla dina bråkberäkningar och se till att ingen parameter överskrider diagrammets dimensioner.
-5. **Var kan jag hitta fler resurser om Aspose.Slides för Python?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och API-referenser.
+
+**Vad är Aspose.Slides för Python?**  
+Det är ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer med hjälp av Python.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd pip: `pip install aspose.slides`.
+
+**Kan jag använda detta på flera diagramtyper?**  
+Ja, anpassningsteknikerna gäller för olika diagramtyper som finns i Aspose.Slides.
+
+**Vad händer om min anpassning av förklaringen inte visas korrekt?**  
+Dubbelkolla dina bråkberäkningar och se till att ingen parameter överskrider diagrammets dimensioner.
+
+**Var kan jag hitta fler resurser om Aspose.Slides för Python?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python-referens](https://reference.aspose.com/slides/python-net/)

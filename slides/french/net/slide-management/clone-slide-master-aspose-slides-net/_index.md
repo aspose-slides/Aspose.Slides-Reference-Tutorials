@@ -162,20 +162,20 @@ N'hésitez pas à appliquer cette solution dans vos projets et voyez comment ell
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Slides ?**  
-   Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose.
+**Comment obtenir une licence temporaire pour Aspose.Slides ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose.
 
-2. **Puis-je cloner des diapositives sans copier la diapositive principale ?**  
-   Oui, utilisez `slds.AddClone(SourceSlide)` pour cloner uniquement le contenu de la diapositive.
+**Puis-je cloner des diapositives sans copier la diapositive principale ?**  
+Oui, utilisez `slds.AddClone(SourceSlide)` pour cloner uniquement le contenu de la diapositive.
 
-3. **Quelles sont les limites du clonage de diapositives avec des masters ?**  
-   Assurez-vous que les mises en page personnalisées ou les éléments de diapositives maîtres uniques sont pris en charge dans les présentations source et de destination.
+**Quelles sont les limites du clonage de diapositives avec des masters ?**  
+Assurez-vous que les mises en page personnalisées ou les éléments de diapositives maîtres uniques sont pris en charge dans les présentations source et de destination.
 
-4. **Comment gérer les erreurs lors du clonage ?**  
-   Implémentez des blocs try-catch pour gérer les exceptions, en particulier pour les opérations d'E/S et les problèmes de licence.
+**Comment gérer les erreurs lors du clonage ?**  
+Implémentez des blocs try-catch pour gérer les exceptions, en particulier pour les opérations d'E/S et les problèmes de licence.
 
-5. **Puis-je cloner plusieurs diapositives à la fois ?**  
-   Parcourez les diapositives souhaitées à l'aide d'une boucle et appliquez `AddClone()` à l'intérieur de chaque itération.
+**Puis-je cloner plusieurs diapositives à la fois ?**  
+Parcourez les diapositives souhaitées à l'aide d'une boucle et appliquez `AddClone()` à l'intérieur de chaque itération.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -125,20 +125,20 @@ Siap untuk mencobanya? Pelajari sumber daya di bawah ini dan mulailah menerapkan
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan font apa pun untuk konversi?**
-   Ya, asalkan font tersebut terinstal di sistem Anda atau tersedia dalam konteks aplikasi.
+**Bisakah saya menggunakan font apa pun untuk konversi?**  
+Ya, asalkan font tersebut terinstal di sistem Anda atau tersedia dalam konteks aplikasi.
 
-2. **Bagaimana jika HTML saya yang dikonversi tidak ditampilkan dengan benar?**
-   Pastikan semua font tertanam dengan benar dan jalur ke sumber daya sudah benar.
+**Bagaimana jika HTML saya yang dikonversi tidak ditampilkan dengan benar?**  
+Pastikan semua font tertanam dengan benar dan jalur ke sumber daya sudah benar.
 
-3. **Bagaimana cara menangani presentasi besar selama konversi?**
-   Pertimbangkan untuk memecah file besar menjadi beberapa bagian yang lebih kecil agar konversi lebih mudah dikelola.
+**Bagaimana cara menangani presentasi besar selama konversi?**  
+Pertimbangkan untuk memecah file besar menjadi beberapa bagian yang lebih kecil agar konversi lebih mudah dikelola.
 
-4. **Apakah mungkin untuk mengotomatisasi proses ini?**
-   Tentu saja! Anda dapat membuat skrip proses konversi menggunakan kemampuan otomatisasi .NET.
+**Apakah mungkin untuk mengotomatisasi proses ini?**  
+Tentu saja! Anda dapat membuat skrip proses konversi menggunakan kemampuan otomatisasi .NET.
 
-5. **Bisakah saya mengubah font secara dinamis berdasarkan konten?**
-   Ya, tetapi Anda perlu menerapkan logika tambahan untuk menangani perubahan font secara terprogram.
+**Bisakah saya mengubah font secara dinamis berdasarkan konten?**  
+Ya, tetapi Anda perlu menerapkan logika tambahan untuk menangani perubahan font secara terprogram.
 
 ## Sumber daya
 

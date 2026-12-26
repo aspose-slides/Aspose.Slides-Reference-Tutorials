@@ -192,5 +192,5 @@ Pronto a portare le tue competenze al livello successivo? Prova a implementare u
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?**
-   Aspose.Slides per .NET è una libreria che consente agli sviluppatori di creare, modificare e manipolare le presentazioni di PowerPoint a livello di programmazione.
+**Che cos'è Aspose.Slides per .NET?**  
+Aspose.Slides per .NET è una libreria che consente agli sviluppatori di creare, modificare e manipolare le presentazioni di PowerPoint a livello di programmazione.

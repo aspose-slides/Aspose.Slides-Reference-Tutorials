@@ -130,20 +130,20 @@ Anda telah mempelajari cara mengonversi catatan PowerPoint ke TIFF menggunakan A
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi beberapa presentasi sekaligus?**
-   - Ya, ulangi file-file dalam suatu direktori untuk memprosesnya secara batch.
+**Bisakah saya mengonversi beberapa presentasi sekaligus?**  
+Ya, ulangi file-file dalam suatu direktori untuk memprosesnya secara batch.
 
-2. **Format file apa yang didukung Aspose.Slides?**
-   - Mendukung PPTX, PDF, XPS, dan banyak lagi. Periksa [dokumentasi](https://reference.aspose.com/slides/net/) untuk rinciannya.
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung PPTX, PDF, XPS, dan banyak lagi. Periksa [dokumentasi](https://reference.aspose.com/slides/net/) untuk rinciannya.
 
-3. **Bagaimana cara memecahkan masalah rendering?**
-   - Pastikan Anda menggunakan versi pustaka terbaru dan periksa jalur berkas.
+**Bagaimana cara memecahkan masalah rendering?**  
+Pastikan Anda menggunakan versi pustaka terbaru dan periksa jalur berkas.
 
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Uji coba tersedia, tetapi fitur lengkap memerlukan lisensi. Dapatkan melalui [Aspose Pembelian](https://purchase.aspose.com/buy).
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Uji coba tersedia, tetapi fitur lengkap memerlukan lisensi. Dapatkan melalui [Aspose Pembelian](https://purchase.aspose.com/buy).
 
-5. **Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi .NET yang ada?**
-   - Tentu saja! Aspose.Slides terintegrasi dengan lancar dengan aplikasi .NET.
+**Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi .NET yang ada?**  
+Tentu saja! Aspose.Slides terintegrasi dengan lancar dengan aplikasi .NET.
 
 ## Sumber daya
 

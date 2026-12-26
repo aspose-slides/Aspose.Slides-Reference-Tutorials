@@ -134,16 +134,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak modyfikować wykresy w programi
 **Następne kroki**:Spróbuj zastosować te modyfikacje do różnych typów wykresów i zapoznaj się z rozbudowanymi opcjami dostosowywania dostępnymi w Aspose.Slides.
 
 ## Sekcja FAQ
-1. **Jak postępować w przypadku licencjonowania na potrzeby długoterminowego użytkowania?**
-   - Złóż wniosek o tymczasową licencję lub zakup subskrypcję za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-2. **Czy mogę modyfikować wiele wykresów w jednej prezentacji?**
-   - Tak, możesz przeglądać slajdy i kształty, aby uzyskać dostęp do wszystkich wykresów.
-3. **Co się stanie, jeśli dane na wykresie przekroczą liczbę dostępnych wierszy w arkuszu kalkulacyjnym?**
-   - Upewnij się, że skoroszyt jest wystarczająco duży lub dynamicznie zwiększ jego rozmiar przed aktualizacją wartości.
-4. **Jak rozwiązywać problemy z instalacją Aspose.Slides?**
-   - Sprawdzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby znaleźć typowe rozwiązania i wskazówki.
-5. **Czy istnieje sposób na automatyzację modyfikacji wykresów w prezentacjach wsadowych?**
-   - Tak, użyj skryptów do przeglądania plików prezentacji i stosowania tych samych modyfikacji.
+
+**Jak postępować w przypadku licencjonowania na potrzeby długoterminowego użytkowania?**  
+Złóż wniosek o tymczasową licencję lub zakup subskrypcję za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+
+**Czy mogę modyfikować wiele wykresów w jednej prezentacji?**  
+Tak, możesz przeglądać slajdy i kształty, aby uzyskać dostęp do wszystkich wykresów.
+
+**Co się stanie, jeśli dane na wykresie przekroczą liczbę dostępnych wierszy w arkuszu kalkulacyjnym?**  
+Upewnij się, że skoroszyt jest wystarczająco duży lub dynamicznie zwiększ jego rozmiar przed aktualizacją wartości.
+
+**Jak rozwiązywać problemy z instalacją Aspose.Slides?**  
+Sprawdzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby znaleźć typowe rozwiązania i wskazówki.
+
+**Czy istnieje sposób na automatyzację modyfikacji wykresów w prezentacjach wsadowych?**  
+Tak, użyj skryptów do przeglądania plików prezentacji i stosowania tych samych modyfikacji.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).

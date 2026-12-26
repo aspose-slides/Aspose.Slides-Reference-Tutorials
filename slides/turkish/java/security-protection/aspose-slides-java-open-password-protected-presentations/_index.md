@@ -134,16 +134,20 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün projelerinize uyg
 
 ## SSS Bölümü
 
-1. **Hatalı şifrelerle nasıl başa çıkabilirim?**
-   - Parolanın doğru olduğundan emin olun ve tekrar deneyin. Kimlik doğrulama hataları için hata işleme eklemeyi düşünün.
-2. **Aspose.Slides diğer dosya formatlarını da destekler mi?**
-   - Evet, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-3. **Büyük sunumlarda performans farkı oluyor mu?**
-   - Performans değişebilir; performans bölümünde tartışıldığı gibi kodunuzu optimize etmeyi düşünün.
-4. **Korunan dosyaları açarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış yollar veya parolalar bulunur. Daha fazla sorun gidermeden önce bunları doğrulayın.
-5. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Temel özellikleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
+**Hatalı şifrelerle nasıl başa çıkabilirim?**  
+Parolanın doğru olduğundan emin olun ve tekrar deneyin. Kimlik doğrulama hataları için hata işleme eklemeyi düşünün.
+
+**Aspose.Slides diğer dosya formatlarını da destekler mi?**  
+Evet, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Büyük sunumlarda performans farkı oluyor mu?**  
+Performans değişebilir; performans bölümünde tartışıldığı gibi kodunuzu optimize etmeyi düşünün.
+
+**Korunan dosyaları açarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış yollar veya parolalar bulunur. Daha fazla sorun gidermeden önce bunları doğrulayın.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Temel özellikleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

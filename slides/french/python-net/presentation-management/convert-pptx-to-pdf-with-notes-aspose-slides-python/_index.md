@@ -147,20 +147,20 @@ Dans ce tutoriel, vous avez appris à convertir une présentation au format PDF 
 
 ## Section FAQ
 
-1. **Comment puis-je automatiser la conversion PDF pour plusieurs présentations ?**
-   - Vous pouvez parcourir un répertoire contenant des fichiers PPTX, en appliquant la même fonction à chaque fichier.
+**Comment puis-je automatiser la conversion PDF pour plusieurs présentations ?**  
+Vous pouvez parcourir un répertoire contenant des fichiers PPTX, en appliquant la même fonction à chaque fichier.
 
-2. **Que faire si mes notes n'apparaissent pas correctement dans le PDF ?**
-   - Vérifiez votre `NotesCommentsLayoutingOptions` paramètres et assurez-vous qu'ils correspondent au format de sortie souhaité.
+**Que faire si mes notes n'apparaissent pas correctement dans le PDF ?**  
+Vérifiez votre `NotesCommentsLayoutingOptions` paramètres et assurez-vous qu'ils correspondent au format de sortie souhaité.
 
-3. **Puis-je inclure des commentaires avec des notes ?**
-   - Oui, configurez le `comments_position` propriété de la même manière que vous définissez `notes_position`.
+**Puis-je inclure des commentaires avec des notes ?**  
+Oui, configurez le `comments_position` propriété de la même manière que vous définissez `notes_position`.
 
-4. **Existe-t-il un moyen de personnaliser davantage la mise en page du PDF ?**
-   - Explorez davantage `PdfOptions` paramètres pour plus d'options de personnalisation comme les marges et l'orientation.
+**Existe-t-il un moyen de personnaliser davantage la mise en page du PDF ?**  
+Explorez davantage `PdfOptions` paramètres pour plus d'options de personnalisation comme les marges et l'orientation.
 
-5. **Que se passe-t-il si mon fichier de présentation est très volumineux ?**
-   - Envisagez de le diviser en sections plus petites ou d'utiliser les fonctionnalités d'optimisation de la mémoire d'Aspose.Slides.
+**Que se passe-t-il si mon fichier de présentation est très volumineux ?**  
+Envisagez de le diviser en sections plus petites ou d'utiliser les fonctionnalités d'optimisation de la mémoire d'Aspose.Slides.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -138,16 +138,21 @@ Animating text letter-by-letter using Aspose.Slides for .NET can significantly e
 **Call-to-action**: Try implementing these animations today and see the difference they can make!
 
 ## FAQ Section
-1. **Can I animate text by words instead of letters?**
-   - Yes, you can use `AnimateTextType.ByWord` for word-by-word animation.
-2. **What are the system requirements for Aspose.Slides?**
-   - Requires .NET Framework 4.6.1 or higher and a compatible IDE.
-3. **How do I troubleshoot animation issues?**
-   - Check API documentation, ensure correct parameters, and review error logs.
-4. **Is there support available if I encounter problems?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
-5. **Can Aspose.Slides work with other .NET libraries?**
-   - Yes, it integrates well with various .NET components and libraries.
+
+**Can I animate text by words instead of letters?**  
+Yes, you can use `AnimateTextType.ByWord` for word-by-word animation.
+
+**What are the system requirements for Aspose.Slides?**  
+Requires .NET Framework 4.6.1 or higher and a compatible IDE.
+
+**How do I troubleshoot animation issues?**  
+Check API documentation, ensure correct parameters, and review error logs.
+
+**Is there support available if I encounter problems?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
+
+**Can Aspose.Slides work with other .NET libraries?**  
+Yes, it integrates well with various .NET components and libraries.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/slides/net/).

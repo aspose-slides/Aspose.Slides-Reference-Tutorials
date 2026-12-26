@@ -123,16 +123,20 @@ Gotowy, aby to wypróbować? Zacznij od dostarczonych fragmentów kodu i dostosu
 
 ## Sekcja FAQ
 
-1. **Jak mogę zmienić typ wykresu w Aspose.Slides dla .NET?**
-   - Użyj różnych `ChartType` wyliczenia takie jak `Bar`, `Pie`, Lub `Line`.
-2. **Co zrobić, jeśli mojej prezentacji nie uda się zapisać?**
-   - Upewnij się, że masz uprawnienia do zapisu w określonym katalogu.
-3. **Czy mogę dostosować wygląd wykresu?**
-   - Tak, Aspose.Slides umożliwia dostosowywanie kolorów, etykiet i innych elementów.
-4. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Slides dla .NET?**
-   - Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/net/).
-5. **Jak radzić sobie z dużymi zbiorami danych na wykresach?**
-   - Podziel dane na mniejsze serie lub skorzystaj z filtrowania danych.
+**Jak mogę zmienić typ wykresu w Aspose.Slides dla .NET?**  
+Użyj różnych `ChartType` wyliczenia takie jak `Bar`, `Pie`, Lub `Line`.
+
+**Co zrobić, jeśli mojej prezentacji nie uda się zapisać?**  
+Upewnij się, że masz uprawnienia do zapisu w określonym katalogu.
+
+**Czy mogę dostosować wygląd wykresu?**  
+Tak, Aspose.Slides umożliwia dostosowywanie kolorów, etykiet i innych elementów.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Slides dla .NET?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/net/).
+
+**Jak radzić sobie z dużymi zbiorami danych na wykresach?**  
+Podziel dane na mniejsze serie lub skorzystaj z filtrowania danych.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Slides dla .NET Reference](https://reference.aspose.com/slides/net/)

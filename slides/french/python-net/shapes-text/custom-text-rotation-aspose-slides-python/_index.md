@@ -179,16 +179,20 @@ Explorez des manipulations de graphiques plus avancées ou d'autres fonctionnali
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour ajouter la bibliothèque à votre environnement.
-2. **Puis-je faire pivoter du texte dans n’importe quel format de présentation ?**
-   - Oui, Aspose.Slides prend en charge les formats PPT et PPTX.
-3. **Que faire si mon texte pivoté chevauche d’autres éléments ?**
-   - Ajustez la position ou la taille de vos cadres de graphique/texte pour éviter les chevauchements.
-4. **Existe-t-il une limite à la rotation du texte que je peux effectuer ?**
-   - La rotation du texte est flexible, mais garantit la lisibilité pour de meilleurs résultats.
-5. **Comment puis-je appliquer cela dans des projets réels ?**
-   - Intégrez Aspose.Slides dans des applications nécessitant la création ou l’édition automatisée de présentations.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour ajouter la bibliothèque à votre environnement.
+
+**Puis-je faire pivoter du texte dans n’importe quel format de présentation ?**  
+Oui, Aspose.Slides prend en charge les formats PPT et PPTX.
+
+**Que faire si mon texte pivoté chevauche d’autres éléments ?**  
+Ajustez la position ou la taille de vos cadres de graphique/texte pour éviter les chevauchements.
+
+**Existe-t-il une limite à la rotation du texte que je peux effectuer ?**  
+La rotation du texte est flexible, mais garantit la lisibilité pour de meilleurs résultats.
+
+**Comment puis-je appliquer cela dans des projets réels ?**  
+Intégrez Aspose.Slides dans des applications nécessitant la création ou l’édition automatisée de présentations.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

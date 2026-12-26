@@ -121,16 +121,21 @@ By following this guide, you've learned how to programmatically set a data range
 Ready to start implementing? Try out the solution today and streamline your presentation updates!
 
 ## FAQ Section
-1. **What if my chart isn't on the first slide?**
-   - Adjust the slide index in `presentation.Slides[index]` accordingly.
-2. **Can I set ranges for multiple charts at once?**
-   - Yes, iterate over each chart object and apply `SetRange`.
-3. **How do I handle large datasets in Aspose.Slides?**
-   - Break down data into smaller chunks or optimize your processing logic.
-4. **Is it possible to connect Excel directly with Aspose.Slides?**
-   - Currently, you must manually set the range as shown above.
-5. **What are some common issues when setting chart data ranges?**
-   - Common problems include incorrect range syntax and misidentified slide indices.
+
+**What if my chart isn't on the first slide?**  
+Adjust the slide index in `presentation.Slides[index]` accordingly.
+
+**Can I set ranges for multiple charts at once?**  
+Yes, iterate over each chart object and apply `SetRange`.
+
+**How do I handle large datasets in Aspose.Slides?**  
+Break down data into smaller chunks or optimize your processing logic.
+
+**Is it possible to connect Excel directly with Aspose.Slides?**  
+Currently, you must manually set the range as shown above.
+
+**What are some common issues when setting chart data ranges?**  
+Common problems include incorrect range syntax and misidentified slide indices.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

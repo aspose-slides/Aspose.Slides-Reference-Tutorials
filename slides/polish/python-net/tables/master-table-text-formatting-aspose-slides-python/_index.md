@@ -230,8 +230,8 @@ Kolejne kroki obejmują eksperymentowanie z różnymi układami tabel, stylami k
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides Python?**
-   - Używać `pip install aspose.slides` aby szybko skonfigurować środowisko.
+**Jak zainstalować Aspose.Slides Python?**  
+Używać `pip install aspose.slides` aby szybko skonfigurować środowisko.
 
-2. **Czy mogę formatować tekst w kształtach?**
-   - Tak, możesz dodawać i formatować tekst w różnych kształtach, aby podkreślić ważne punkty.
+**Czy mogę formatować tekst w kształtach?**  
+Tak, możesz dodawać i formatować tekst w różnych kształtach, aby podkreślić ważne punkty.

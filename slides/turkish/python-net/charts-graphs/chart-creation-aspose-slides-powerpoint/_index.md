@@ -132,20 +132,20 @@ Daha ileri gitmeye hazır mısınız? Bu teknikleri bir sonraki sunumunuzda uygu
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak PowerPoint dosyalarını düzenlemeye olanak sağlayan bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint dosyalarını düzenlemeye olanak sağlayan bir kütüphane.
 
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
 
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz deneme veya geçici lisans seçenekleri kapsamında kısıtlamalar var.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz deneme veya geçici lisans seçenekleri kapsamında kısıtlamalar var.
 
-4. **Aspose.Slides kullanarak hangi tür grafikler oluşturabilirim?**
-   - Kümelenmiş sütun, çubuk, çizgi ve pasta grafikleri dahil olmak üzere çeşitli grafik türleri.
+**Aspose.Slides kullanarak hangi tür grafikler oluşturabilirim?**  
+Kümelenmiş sütun, çubuk, çizgi ve pasta grafikleri dahil olmak üzere çeşitli grafik türleri.
 
-5. **PowerPoint sunumumda yaptığım değişiklikleri nasıl kaydederim?**
-   - Kullanmak `pres.save()` İstenilen dosya yolu ve biçimiyle yöntem.
+**PowerPoint sunumumda yaptığım değişiklikleri nasıl kaydederim?**  
+Kullanmak `pres.save()` İstenilen dosya yolu ve biçimiyle yöntem.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -151,16 +151,21 @@ Você aprendeu a converter arquivos do PowerPoint para XML, carregar apresentaç
 Pronto para experimentar? Comece a implementar e veja como o Aspose.Slides pode otimizar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides para Python?**
-   - Ele é usado para gerenciar arquivos do PowerPoint programaticamente, incluindo conversão de formatos e manipulação de slides.
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, você pode experimentar a versão de teste gratuita para explorar seus recursos.
-3. **Como faço para converter apresentações para outros formatos de arquivo?**
-   - Use o `save` método com parâmetros diferentes no `SaveFormat` aula.
-4. **Quais são alguns erros comuns ao usar o Aspose.Slides?**
-   - Problemas comuns incluem especificações de caminho incorretas e exceções não tratadas durante operações de arquivo.
-5. **Posso adicionar conteúdo personalizado a um novo slide?**
-   - Sim, você pode personalizar slides adicionando formas, texto ou outros elementos programaticamente.
+
+**Para que é usado o Aspose.Slides para Python?**  
+Ele é usado para gerenciar arquivos do PowerPoint programaticamente, incluindo conversão de formatos e manipulação de slides.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, você pode experimentar a versão de teste gratuita para explorar seus recursos.
+
+**Como faço para converter apresentações para outros formatos de arquivo?**  
+Use o `save` método com parâmetros diferentes no `SaveFormat` aula.
+
+**Quais são alguns erros comuns ao usar o Aspose.Slides?**  
+Problemas comuns incluem especificações de caminho incorretas e exceções não tratadas durante operações de arquivo.
+
+**Posso adicionar conteúdo personalizado a um novo slide?**  
+Sim, você pode personalizar slides adicionando formas, texto ou outros elementos programaticamente.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

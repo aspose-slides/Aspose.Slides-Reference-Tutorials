@@ -156,16 +156,20 @@ You've now learned how to convert PowerPoint slide notes into PDFs using Aspose.
 
 ## FAQ Section
 
-1. **How do I handle large PowerPoint files?**
-   - Use batch processing and optimize memory usage as described in the performance considerations section.
-2. **Can Aspose.Slides convert slides without notes into PDF?**
-   - Yes, you can save presentations without specifying note layouts if they are not needed.
-3. **What is the difference between `BottomFull` and other note positions?**
-   - `BottomFull` places the entire notes section below each slide in the PDF.
-4. **Is Aspose.Slides free to use?**
-   - A trial version is available, but for extended use, you need a license.
-5. **How can I troubleshoot common issues with Aspose.Slides?**
-   - Refer to the [Aspose Forums](https://forum.aspose.com/c/slides/11) and documentation for support.
+**How do I handle large PowerPoint files?**  
+Use batch processing and optimize memory usage as described in the performance considerations section.
+
+**Can Aspose.Slides convert slides without notes into PDF?**  
+Yes, you can save presentations without specifying note layouts if they are not needed.
+
+**What is the difference between `BottomFull` and other note positions?**  
+`BottomFull` places the entire notes section below each slide in the PDF.
+
+**Is Aspose.Slides free to use?**  
+A trial version is available, but for extended use, you need a license.
+
+**How can I troubleshoot common issues with Aspose.Slides?**  
+Refer to the [Aspose Forums](https://forum.aspose.com/c/slides/11) and documentation for support.
 
 ## Resources
 

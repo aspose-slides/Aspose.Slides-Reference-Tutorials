@@ -128,16 +128,21 @@ Dengan mengikuti tutorial ini, Anda sekarang tahu cara mengakses slide dalam pre
 Jelajahi lebih jauh dengan bereksperimen dengan fitur Aspose.Slides lainnya seperti kloning slide atau penambahan elemen multimedia secara terprogram.
 
 ## Bagian FAQ
-1. **Apa versi terbaru Aspose.Slides untuk Java?**
-   - Selalu periksa [Halaman rilis resmi Aspose](https://releases.aspose.com/slides/java/) untuk pembaruan terkini.
-2. **Bisakah saya menggunakan ini dengan versi JDK yang lebih lama?**
-   - Panduan ini menggunakan JDK 16, tetapi Anda dapat menemukan versi yang kompatibel dengan memeriksa dokumentasi Aspose.
-3. **Bagaimana cara menangani kesalahan saat mengakses slide?**
-   - Pastikan jalur berkas Anda benar dan Anda menangani pengecualian dengan tepat dalam kode Anda.
-4. **Apa keuntungan mengakses slide secara terprogram?**
-   - Memungkinkan otomatisasi, manipulasi data yang tepat, dan integrasi ke dalam sistem yang lebih besar.
-5. **Di mana saya dapat menemukan lebih banyak contoh atau dukungan?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan forum komunitas mereka untuk sumber daya dan bantuan tambahan.
+
+**Apa versi terbaru Aspose.Slides untuk Java?**  
+Selalu periksa [Halaman rilis resmi Aspose](https://releases.aspose.com/slides/java/) untuk pembaruan terkini.
+
+**Bisakah saya menggunakan ini dengan versi JDK yang lebih lama?**  
+Panduan ini menggunakan JDK 16, tetapi Anda dapat menemukan versi yang kompatibel dengan memeriksa dokumentasi Aspose.
+
+**Bagaimana cara menangani kesalahan saat mengakses slide?**  
+Pastikan jalur berkas Anda benar dan Anda menangani pengecualian dengan tepat dalam kode Anda.
+
+**Apa keuntungan mengakses slide secara terprogram?**  
+Memungkinkan otomatisasi, manipulasi data yang tepat, dan integrasi ke dalam sistem yang lebih besar.
+
+**Di mana saya dapat menemukan lebih banyak contoh atau dukungan?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan forum komunitas mereka untuk sumber daya dan bantuan tambahan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

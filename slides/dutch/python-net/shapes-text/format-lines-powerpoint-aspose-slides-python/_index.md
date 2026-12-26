@@ -183,20 +183,20 @@ Neem deze inzichten mee naar uw volgende presentatieproject en verhoog de visuel
 
 ## FAQ-sectie
 
-1. **Hoe verander ik de lijnkleur van een vorm?**
-   - Gebruik `shape.line_format.fill_format.solid_fill_color.color` om de gewenste kleur in te stellen.
+**Hoe verander ik de lijnkleur van een vorm?**  
+Gebruik `shape.line_format.fill_format.solid_fill_color.color` om de gewenste kleur in te stellen.
 
-2. **Kan ik verschillende lijnstijlen toepassen op meerdere vormen in een dia?**
-   - Ja, u kunt de lijnopmaak van elke vorm binnen een lus of functie afzonderlijk aanpassen.
+**Kan ik verschillende lijnstijlen toepassen op meerdere vormen in een dia?**  
+Ja, u kunt de lijnopmaak van elke vorm binnen een lus of functie afzonderlijk aanpassen.
 
-3. **Wat als mijn lijnen niet verschijnen zoals verwacht?**
-   - Zorg ervoor dat de vorm een zichtbare omtrek heeft door `fill_format.fill_type` en het controleren van de kleurinstellingen.
+**Wat als mijn lijnen niet verschijnen zoals verwacht?**  
+Zorg ervoor dat de vorm een zichtbare omtrek heeft door `fill_format.fill_type` en het controleren van de kleurinstellingen.
 
-4. **Zit er een limiet aan het aantal vormen dat ik aan een dia kan toevoegen?**
-   - Hoewel er geen strikte limiet is, kunnen de prestaties afnemen als er te veel complexe vormen worden weergegeven.
+**Zit er een limiet aan het aantal vormen dat ik aan een dia kan toevoegen?**  
+Hoewel er geen strikte limiet is, kunnen de prestaties afnemen als er te veel complexe vormen worden weergegeven.
 
-5. **Hoe zorg ik voor compatibiliteit tussen verschillende PowerPoint-versies?**
-   - Aspose.Slides ondersteunt verschillende formaten; bekijk de [documentatie](https://reference.aspose.com/slides/python-net/) voor versiespecifieke functies.
+**Hoe zorg ik voor compatibiliteit tussen verschillende PowerPoint-versies?**  
+Aspose.Slides ondersteunt verschillende formaten; bekijk de [documentatie](https://reference.aspose.com/slides/python-net/) voor versiespecifieke functies.
 
 ## Bronnen
 - **Documentatie**Ontdek gedetailleerde handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).

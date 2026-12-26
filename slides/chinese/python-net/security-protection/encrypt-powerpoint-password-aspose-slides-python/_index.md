@@ -125,16 +125,21 @@ def save_encrypted_presentation(pres, output_path):
 **号召性用语**：在您的下一个项目中实施此解决方案，以有效保护敏感信息！
 
 ## 常见问题解答部分
-1. **使用 Aspose.Slides 所需的最低 Python 版本是多少？**
-   - 建议使用 Python 3.6 或更高版本。
-2. **我可以加密 PowerPoint 文件而不添加任何幻灯片吗？**
-   - 是的，但确保至少有一张幻灯片可以保存。
-3. **加密密码设置后如何更改？**
-   - 使用当前密码解密并使用新密码重新加密。
-4. **Aspose.Slides 是否与所有 PowerPoint 文件格式兼容？**
-   - 它支持大多数 PPT、PPTX 和 ODP 格式。
-5. **优化大型演示文稿有哪些技巧？**
-   - 加密前减小图像尺寸并删除不必要的元素。
+
+**使用 Aspose.Slides 所需的最低 Python 版本是多少？**  
+建议使用 Python 3.6 或更高版本。
+
+**我可以加密 PowerPoint 文件而不添加任何幻灯片吗？**  
+是的，但确保至少有一张幻灯片可以保存。
+
+**加密密码设置后如何更改？**  
+使用当前密码解密并使用新密码重新加密。
+
+**Aspose.Slides 是否与所有 PowerPoint 文件格式兼容？**  
+它支持大多数 PPT、PPTX 和 ODP 格式。
+
+**优化大型演示文稿有哪些技巧？**  
+加密前减小图像尺寸并删除不必要的元素。
 
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)

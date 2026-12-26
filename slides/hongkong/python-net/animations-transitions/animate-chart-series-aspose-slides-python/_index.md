@@ -146,16 +146,20 @@ with slides.Presentation(DOCUMENT_DIRECTORY + "charts_existing_chart.pptx") as p
 
 ## 常見問題部分
 
-1. **使用 Aspose.Slides 的最佳 Python 版本是什麼？**
-   - 為了相容性，建議使用 Python 3.6 或更高版本。
-2. **我可以為現有 PowerPoint 文件中的圖表製作動畫嗎？**
-   - 是的，您可以按照本教學所示載入和修改現有的簡報。
-3. **如何取得 Aspose.Slides 的授權？**
-   - 訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 或從他們的網站購買完整許可證。
-4. **如果我的圖表不是投影片上的第一個形狀怎麼辦？**
-   - 調整 `shapes` 索引以針對您的特定圖表。
-5. **如何處理動畫過程中的錯誤？**
-   - 確保您的路徑和索引正確，並參閱 Aspose 文件以取得故障排除提示。
+**使用 Aspose.Slides 的最佳 Python 版本是什麼？**  
+為了相容性，建議使用 Python 3.6 或更高版本。
+
+**我可以為現有 PowerPoint 文件中的圖表製作動畫嗎？**  
+是的，您可以按照本教學所示載入和修改現有的簡報。
+
+**如何取得 Aspose.Slides 的授權？**  
+訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 或從他們的網站購買完整許可證。
+
+**如果我的圖表不是投影片上的第一個形狀怎麼辦？**  
+調整 `shapes` 索引以針對您的特定圖表。
+
+**如何處理動畫過程中的錯誤？**  
+確保您的路徑和索引正確，並參閱 Aspose 文件以取得故障排除提示。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

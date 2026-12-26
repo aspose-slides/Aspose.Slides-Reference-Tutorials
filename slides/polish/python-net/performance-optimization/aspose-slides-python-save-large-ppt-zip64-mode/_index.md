@@ -134,16 +134,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i d
 
 ## Sekcja FAQ
 
-1. **Czym jest tryb ZIP64 i dlaczego jest ważny?**
-   - Tryb ZIP64 umożliwia zapisywanie dużych plików bez przekraczania limitu rozmiaru, co jest niezwykle istotne w przypadku obszernych prezentacji danych.
-2. **Skąd mam wiedzieć, czy moja prezentacja wymaga kompresji ZIP64?**
-   - Jeśli rozmiar pliku przekracza 4 GB lub masz do czynienia z dużą ilością osadzonych multimediów, rozważ użycie formatu ZIP64.
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, bezpłatna wersja próbna umożliwia korzystanie ze wszystkich funkcji w celach testowych.
-4. **Jakie są najczęstsze problemy przy zapisywaniu prezentacji w Pythonie?**
-   - Częstymi problemami są ograniczenia rozmiaru pliku i konflikty wersji bibliotek.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides w języku Python?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Czym jest tryb ZIP64 i dlaczego jest ważny?**  
+Tryb ZIP64 umożliwia zapisywanie dużych plików bez przekraczania limitu rozmiaru, co jest niezwykle istotne w przypadku obszernych prezentacji danych.
+
+**Skąd mam wiedzieć, czy moja prezentacja wymaga kompresji ZIP64?**  
+Jeśli rozmiar pliku przekracza 4 GB lub masz do czynienia z dużą ilością osadzonych multimediów, rozważ użycie formatu ZIP64.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, bezpłatna wersja próbna umożliwia korzystanie ze wszystkich funkcji w celach testowych.
+
+**Jakie są najczęstsze problemy przy zapisywaniu prezentacji w Pythonie?**  
+Częstymi problemami są ograniczenia rozmiaru pliku i konflikty wersji bibliotek.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides w języku Python?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

@@ -131,16 +131,20 @@ Durch die Beherrschung der Tintensteuerung mit Aspose.Slides für Python können
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass Tintenobjekte beim Exportieren immer ausgeblendet sind?**
-   - Satz `pdf_options.ink_options.hide_ink` Zu `True`.
-2. **Kann ich ROP-Operationen verwenden, ohne Tintenobjekte anzuzeigen?**
-   - Nein, ROP-Operationen sind nur beim Anzeigen von Tintenobjekten anwendbar.
-3. **Was ist, wenn mein PDF-Export langsam ist oder zu viel Speicher verbraucht?**
-   - Optimieren Sie Ihren Code, indem Sie große Dateien in Segmenten verarbeiten und die Exporteinstellungen optimieren.
-4. **Fallen Lizenzkosten für die Nutzung der Aspose.Slides-Funktionen an?**
-   - Ja, nach einer Testphase müssen Sie eine Lizenz erwerben, um auf alle Funktionen zugreifen zu können.
-5. **Wo finde ich weitere Ressourcen zur Aspose.Slides Python-Integration?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) und Support-Foren.
+**Wie stelle ich sicher, dass Tintenobjekte beim Exportieren immer ausgeblendet sind?**  
+Satz `pdf_options.ink_options.hide_ink` Zu `True`.
+
+**Kann ich ROP-Operationen verwenden, ohne Tintenobjekte anzuzeigen?**  
+Nein, ROP-Operationen sind nur beim Anzeigen von Tintenobjekten anwendbar.
+
+**Was ist, wenn mein PDF-Export langsam ist oder zu viel Speicher verbraucht?**  
+Optimieren Sie Ihren Code, indem Sie große Dateien in Segmenten verarbeiten und die Exporteinstellungen optimieren.
+
+**Fallen Lizenzkosten für die Nutzung der Aspose.Slides-Funktionen an?**  
+Ja, nach einer Testphase müssen Sie eine Lizenz erwerben, um auf alle Funktionen zugreifen zu können.
+
+**Wo finde ich weitere Ressourcen zur Aspose.Slides Python-Integration?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) und Support-Foren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -151,20 +151,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy triển khai giải pháp này nga
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Slides Python được sử dụng để làm gì?** 
-   Đây là thư viện xử lý các bài thuyết trình PowerPoint theo chương trình bằng Python, hoàn hảo cho các tác vụ tự động hóa.
+**Aspose.Slides Python được sử dụng để làm gì?**  
+Đây là thư viện xử lý các bài thuyết trình PowerPoint theo chương trình bằng Python, hoàn hảo cho các tác vụ tự động hóa.
 
-2. **Tôi có thể xuất nhiều slide cùng lúc không?**
-   Có, bạn có thể lặp lại các slide và áp dụng cùng một quy trình chuyển đổi văn bản sang HTML cho từng slide.
+**Tôi có thể xuất nhiều slide cùng lúc không?**  
+Có, bạn có thể lặp lại các slide và áp dụng cùng một quy trình chuyển đổi văn bản sang HTML cho từng slide.
 
-3. **Aspose.Slides có miễn phí sử dụng không?**
-   Có bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
 
-4. **Tôi có thể chuyển đổi nội dung PowerPoint sang định dạng nào bằng Aspose?**
-   Ngoài HTML, bạn có thể xuất sang PDF, hình ảnh, v.v.
+**Tôi có thể chuyển đổi nội dung PowerPoint sang định dạng nào bằng Aspose?**  
+Ngoài HTML, bạn có thể xuất sang PDF, hình ảnh, v.v.
 
-5. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   Triển khai các khối try-except xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-except xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

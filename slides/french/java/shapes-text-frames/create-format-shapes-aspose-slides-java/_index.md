@@ -199,10 +199,11 @@ En suivant ce tutoriel, vous avez appris à configurer Aspose.Slides pour Java, 
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.Slides en Java ?**
-   - Automatisez la création, l’édition et la gestion des présentations dans les applications Java.
-2. **Puis-je créer des mises en page de diapositives complexes à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez créer des conceptions de diapositives complexes en combinant différentes formes,
+**Quelle est l’utilisation principale d’Aspose.Slides en Java ?**  
+Automatisez la création, l’édition et la gestion des présentations dans les applications Java.
+
+**Puis-je créer des mises en page de diapositives complexes à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez créer des conceptions de diapositives complexes en combinant différentes formes,
 
 ## Recommandations de mots clés
 - « Aspose.Slides pour Java »

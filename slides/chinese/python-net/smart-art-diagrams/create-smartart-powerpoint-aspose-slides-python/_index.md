@@ -88,16 +88,22 @@ def create_smart_art_shape():
 准备好提升你的幻灯片质量了吗？立即开始制作引人入胜的演示文稿！
 ## 常见问题解答部分
 ### 关于使用 Aspose.slides for Python 的常见问题
-1. **如何在我的系统上安装 Aspose.Slides？**
-   - 使用 pip 命令： `pip install aspose。slides`.
-2. **Aspose.Slides 中有哪些常见的 SmartArt 布局？**
-   - 流行的包括基本块列表、流程和层次结构。
-3. **我可以使用此库修改现有的 PowerPoint 文件吗？**
-   - 是的，您可以使用 Aspose.Slides 打开、编辑和保存演示文稿。
-4. **如果安装失败我该怎么办？**
-   - 检查 Python 环境兼容性并确保 pip 已更新。
-5. **如何获得扩展功能的临时许可证？**
-   - 访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 申请。
+
+**如何在我的系统上安装 Aspose.Slides？**  
+使用 pip 命令： `pip install aspose。slides`.
+
+**Aspose.Slides 中有哪些常见的 SmartArt 布局？**  
+流行的包括基本块列表、流程和层次结构。
+
+**我可以使用此库修改现有的 PowerPoint 文件吗？**  
+是的，您可以使用 Aspose.Slides 打开、编辑和保存演示文稿。
+
+**如果安装失败我该怎么办？**  
+检查 Python 环境兼容性并确保 pip 已更新。
+
+**如何获得扩展功能的临时许可证？**  
+访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 申请。
+
 ## 资源
 - **文档**：查看详细指南 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 - **下载 Aspose.Slides**：访问最新版本 [Aspose 版本](https://releases。aspose.com/slides/python-net/).

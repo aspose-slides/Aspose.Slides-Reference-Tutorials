@@ -133,20 +133,21 @@ Neste tutorial, exploramos como recuperar e acessar as propriedades de forma de 
 Pronto para colocar esse conhecimento em prática? Experimente implementar a solução em seus próprios projetos e veja como ela pode transformar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que é uma forma de tinta no PowerPoint?**
-   - Uma forma de tinta permite que os usuários desenhem linhas livres diretamente nos slides, o que é útil para anotações ou designs criativos.
 
-2. **Como posso garantir que o Aspose.Slides funcione corretamente com meu projeto .NET?**
-   - Verifique a compatibilidade da versão .NET do seu projeto e certifique-se de que todas as dependências estejam instaladas.
+**O que é uma forma de tinta no PowerPoint?**  
+Uma forma de tinta permite que os usuários desenhem linhas livres diretamente nos slides, o que é útil para anotações ou designs criativos.
 
-3. **Posso modificar várias formas de tinta de uma só vez?**
-   - Sim, ao iterar pela coleção de formas do slide, você pode aplicar alterações a cada objeto Ink programaticamente.
+**Como posso garantir que o Aspose.Slides funcione corretamente com meu projeto .NET?**  
+Verifique a compatibilidade da versão .NET do seu projeto e certifique-se de que todas as dependências estejam instaladas.
 
-4. **E se minha apresentação não contiver nenhuma forma de tinta?**
-   - Certifique-se de que sua apresentação inclua pelo menos uma forma de tinta ou ajuste o código para lidar com esses cenários com elegância.
+**Posso modificar várias formas de tinta de uma só vez?**  
+Sim, ao iterar pela coleção de formas do slide, você pode aplicar alterações a cada objeto Ink programaticamente.
 
-5. **Como lidar com o licenciamento do Aspose.Slides em um ambiente de produção?**
-   - Adquira uma licença de assinatura e aplique-a usando `License.SetLicense()` método conforme demonstrado anteriormente.
+**E se minha apresentação não contiver nenhuma forma de tinta?**  
+Certifique-se de que sua apresentação inclua pelo menos uma forma de tinta ou ajuste o código para lidar com esses cenários com elegância.
+
+**Como lidar com o licenciamento do Aspose.Slides em um ambiente de produção?**  
+Adquira uma licença de assinatura e aplique-a usando `License.SetLicense()` método conforme demonstrado anteriormente.
 
 ## Recursos
 - [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

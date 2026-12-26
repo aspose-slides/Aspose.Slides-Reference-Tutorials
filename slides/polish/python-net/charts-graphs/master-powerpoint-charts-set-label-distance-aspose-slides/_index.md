@@ -156,20 +156,20 @@ Kolejne kroki mogą obejmować zbadanie innych opcji dostosowywania wykresów lu
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programową manipulację plikami PowerPoint w języku Python.
-   
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programową manipulację plikami PowerPoint w języku Python.
 
-3. **Jak radzić sobie z dużymi prezentacjami?**
-   - Zoptymalizuj wykorzystanie wykresów i zastosuj praktyki zarządzania pamięcią, jak opisano powyżej.
-   
-4. **Jakie typy wykresów mogę tworzyć za pomocą Aspose.Slides?**
-   - Możesz tworzyć różne wykresy, takie jak wykresy kolumnowe, liniowe, kołowe itp., korzystając z `ChartType` wyliczenie.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji.
 
-5. **Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**
-   - Tak, działa dobrze z bibliotekami przetwarzania danych, takimi jak Pandas, w celu dynamicznego tworzenia wykresów.
+**Jak radzić sobie z dużymi prezentacjami?**  
+Zoptymalizuj wykorzystanie wykresów i zastosuj praktyki zarządzania pamięcią, jak opisano powyżej.
+
+**Jakie typy wykresów mogę tworzyć za pomocą Aspose.Slides?**  
+Możesz tworzyć różne wykresy, takie jak wykresy kolumnowe, liniowe, kołowe itp., korzystając z `ChartType` wyliczenie.
+
+**Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**  
+Tak, działa dobrze z bibliotekami przetwarzania danych, takimi jak Pandas, w celu dynamicznego tworzenia wykresów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -151,20 +151,20 @@ Klaar om deze oplossing te implementeren? Probeer het vandaag nog!
 
 ## FAQ-sectie
 
-1. **Wat is een InterruptionToken in Aspose.Slides?**
-   - Een `InterruptionToken` Hiermee kunt u de uitvoering van langlopende taken beheren, door ze op een elegante manier te pauzeren of te stoppen.
+**Wat is een InterruptionToken in Aspose.Slides?**  
+Een `InterruptionToken` Hiermee kunt u de uitvoering van langlopende taken beheren, door ze op een elegante manier te pauzeren of te stoppen.
 
-2. **Hoe ga ik om met uitzonderingen tijdens een onderbreking?**
-   - Implementeer try-catch-blokken in uw taaklogica om potentiële onderbrekingen soepel te beheren en bronnen vrij te geven wanneer dat nodig is.
+**Hoe ga ik om met uitzonderingen tijdens een onderbreking?**  
+Implementeer try-catch-blokken in uw taaklogica om potentiële onderbrekingen soepel te beheren en bronnen vrij te geven wanneer dat nodig is.
 
-3. **Kunnen InterruptionTokens hergebruikt worden voor verschillende taken?**
-   - Ja, tokens kunnen opnieuw worden gebruikt, maar zorg ervoor dat ze voor elke nieuwe taakinstantie correct worden gereset.
+**Kunnen InterruptionTokens hergebruikt worden voor verschillende taken?**  
+Ja, tokens kunnen opnieuw worden gebruikt, maar zorg ervoor dat ze voor elke nieuwe taakinstantie correct worden gereset.
 
-4. **Wat zijn de beperkingen bij het gebruik van InterruptionTokens met Aspose.Slides?**
-   - Hoewel onderbrekingstokens zeer effectief zijn, werken ze voornamelijk in .NET-omgevingen en vereisen ze mogelijk aanvullende verwerking in toepassingen met meerdere threads.
+**Wat zijn de beperkingen bij het gebruik van InterruptionTokens met Aspose.Slides?**  
+Hoewel onderbrekingstokens zeer effectief zijn, werken ze voornamelijk in .NET-omgevingen en vereisen ze mogelijk aanvullende verwerking in toepassingen met meerdere threads.
 
-5. **Hoe verbetert onderbreking de applicatieprestaties?**
-   - Door taken naar behoefte te pauzeren of te stoppen, kunnen bij onderbrekingen bronnen vrijkomen voor andere bewerkingen. Hierdoor wordt de algehele responsiviteit van de applicatie verbeterd.
+**Hoe verbetert onderbreking de applicatieprestaties?**  
+Door taken naar behoefte te pauzeren of te stoppen, kunnen bij onderbrekingen bronnen vrijkomen voor andere bewerkingen. Hierdoor wordt de algehele responsiviteit van de applicatie verbeterd.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

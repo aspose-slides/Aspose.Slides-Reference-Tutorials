@@ -139,25 +139,20 @@ Para explorar mais os recursos do Aspose.Slides, considere explorar recursos mai
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma regra de fallback de fonte?**
-   
-   Uma regra de fallback de fonte especifica fontes alternativas a serem usadas quando uma fonte primária não está disponível para determinados caracteres.
+**O que é uma regra de fallback de fonte?**  
+Uma regra de fallback de fonte especifica fontes alternativas a serem usadas quando uma fonte primária não está disponível para determinados caracteres.
 
-2. **Como posso testar minhas regras de fallback de fontes?**
-   
-   Crie documentos de amostra contendo os intervalos Unicode específicos e verifique sua renderização em diferentes plataformas.
+**Como posso testar minhas regras de fallback de fontes?**  
+Crie documentos de amostra contendo os intervalos Unicode específicos e verifique sua renderização em diferentes plataformas.
 
-3. **O Aspose.Slides pode manipular todos os intervalos Unicode?**
-   
-   Sim, mas certifique-se de mapear cada intervalo necessário para fontes apropriadas.
+**O Aspose.Slides pode manipular todos os intervalos Unicode?**  
+Sim, mas certifique-se de mapear cada intervalo necessário para fontes apropriadas.
 
-4. **O que devo fazer se uma fonte não estiver disponível?**
-   
-   Certifique-se de que as regras de fallback estejam configuradas corretamente ou inclua as fontes necessárias no seu pacote de distribuição.
+**O que devo fazer se uma fonte não estiver disponível?**  
+Certifique-se de que as regras de fallback estejam configuradas corretamente ou inclua as fontes necessárias no seu pacote de distribuição.
 
-5. **Existe um limite para o número de regras de fallback?**
-   
-   Não há um limite rígido, mas regras excessivas podem afetar o desempenho e o uso de memória.
+**Existe um limite para o número de regras de fallback?**  
+Não há um limite rígido, mas regras excessivas podem afetar o desempenho e o uso de memória.
 
 ## Recursos
 

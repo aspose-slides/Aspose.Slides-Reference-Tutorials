@@ -284,22 +284,20 @@ Sí. Usa Java del lado del servidor para generar archivos PPTX bajo demanda y tr
 **4. ¿Cómo personalizo los estilos de los gráficos usando Aspose.Slides?**  
 Puedes modificar colores, fuentes, estilos de línea y formas de marcadores directamente a través de las propiedades `ChartData` y `ChartFormat` del objeto `IChart`.
 
-## Preguntas frecuentes
+**¿Puedo crear otros tipos de gráficos además de los de Área?**  
+Absolutamente. Aspose.Slides soporta **más de 50 tipos de gráficos**, incluidos Columnas, Barras, Líneas, Pastel, Radar y Cascada.
 
-**P: ¿Puedo crear otros tipos de gráficos además de los de Área?**  
-R: Absolutamente. Aspose.Slides soporta **más de 50 tipos de gráficos**, incluidos Columnas, Barras, Líneas, Pastel, Radar y Cascada.
+**¿Es posible enlazar datos del gráfico directamente desde una base de datos?**  
+Sí. Recupera datos mediante JDBC o JPA y luego rellena las series del gráfico programáticamente usando la API `ChartData`.
 
-**P: ¿Es posible enlazar datos del gráfico directamente desde una base de datos?**  
-R: Sí. Recupera datos mediante JDBC o JPA y luego rellena las series del gráfico programáticamente usando la API `ChartData`.
+**¿Qué versiones de Java son compatibles?**  
+Aspose.Slides for Java funciona con **JDK 8** y versiones posteriores; los ejemplos están dirigidos a **JDK 16** para un rendimiento óptimo.
 
-**P: ¿Qué versiones de Java son compatibles?**  
-R: Aspose.Slides for Java funciona con **JDK 8** y versiones posteriores; los ejemplos están dirigidos a **JDK 16** para un rendimiento óptimo.
+**¿Cómo garantizo que el PPTX generado funcione en versiones antiguas de PowerPoint?**  
+Guarda usando `SaveFormat.Ppt` para compatibilidad heredada, o utiliza `SaveFormat.Pptx` para suites de Office modernas.
 
-**P: ¿Cómo garantizo que el PPTX generado funcione en versiones antiguas de PowerPoint?**  
-R: Guarda usando `SaveFormat.Ppt` para compatibilidad heredada, o utiliza `SaveFormat.Pptx` para suites de Office modernas.
-
-**P: ¿Aspose.Slides gestiona la localización de etiquetas de los gráficos?**  
-R: Sí. Puedes establecer la configuración regional del gráfico o proporcionar manualmente cadenas traducidas para títulos, etiquetas de ejes y leyendas de puntos de datos.
+**¿Aspose.Slides gestiona la localización de etiquetas de los gráficos?**  
+Sí. Puedes establecer la configuración regional del gráfico o proporcionar manualmente cadenas traducidas para títulos, etiquetas de ejes y leyendas de puntos de datos.
 
 ## Conclusión
 

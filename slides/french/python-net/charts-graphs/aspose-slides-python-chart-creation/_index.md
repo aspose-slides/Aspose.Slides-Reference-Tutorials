@@ -98,16 +98,22 @@ Vous avez appris à ajouter un graphique à secteurs à vos diapositives de pré
 Pour explorer davantage ce qu'Aspose.Slides peut faire pour vous, pensez à vous plonger dans sa documentation complète ou à expérimenter différents types et configurations de graphiques.
 **Prochaines étapes**Essayez d'appliquer ces techniques à votre prochain projet de présentation. Les possibilités sont infinies en matière de visualisation de données !
 ## Section FAQ
-1. **Comment personnaliser les couleurs du graphique à secteurs ?**
-   - Utiliser `chart.chart_data.categories` pour définir des plages de couleurs spécifiques pour chaque segment.
-2. **Puis-je exporter des présentations vers différents formats à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez enregistrer des présentations dans différents formats, notamment PDF, PNG, etc.
-3. **Que dois-je faire si ma source de données graphique change fréquemment ?**
-   - Liez le graphique directement à une source de données dynamique comme un fichier Excel ou une base de données pour des mises à jour en temps réel.
-4. **Comment Aspose.Slides gère-t-il les grands ensembles de données ?**
-   - Optimisez en traitant les données par lots et en utilisant des techniques efficaces de gestion de la mémoire.
-5. **Est-il possible d'ajouter plusieurs graphiques sur une seule diapositive ?**
-   - Oui, vous pouvez créer et positionner autant de graphiques que nécessaire sur une diapositive.
+
+**Comment personnaliser les couleurs du graphique à secteurs ?**  
+Utiliser `chart.chart_data.categories` pour définir des plages de couleurs spécifiques pour chaque segment.
+
+**Puis-je exporter des présentations vers différents formats à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez enregistrer des présentations dans différents formats, notamment PDF, PNG, etc.
+
+**Que dois-je faire si ma source de données graphique change fréquemment ?**  
+Liez le graphique directement à une source de données dynamique comme un fichier Excel ou une base de données pour des mises à jour en temps réel.
+
+**Comment Aspose.Slides gère-t-il les grands ensembles de données ?**  
+Optimisez en traitant les données par lots et en utilisant des techniques efficaces de gestion de la mémoire.
+
+**Est-il possible d'ajouter plusieurs graphiques sur une seule diapositive ?**  
+Oui, vous pouvez créer et positionner autant de graphiques que nécessaire sur une diapositive.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Téléchargements Aspose.Slides](https://releases.aspose.com/slides/python-net/)

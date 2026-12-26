@@ -138,20 +138,20 @@ Agora você aprendeu a recuperar e manipular as propriedades do plano de fundo d
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal da recuperação de propriedades de plano de fundo do slide?**
-   - Ele permite personalização e análise automatizadas de estilos de apresentação.
+**Qual é o uso principal da recuperação de propriedades de plano de fundo do slide?**  
+Ele permite personalização e análise automatizadas de estilos de apresentação.
 
-2. **Posso modificar os fundos dos slides programaticamente?**
-   - Sim, o Aspose.Slides fornece APIs para alterar as configurações de fundo dinamicamente.
+**Posso modificar os fundos dos slides programaticamente?**  
+Sim, o Aspose.Slides fornece APIs para alterar as configurações de fundo dinamicamente.
 
-3. **O Aspose.Slides é apenas para aplicativos .NET?**
-   - Não, ele suporta várias linguagens, incluindo Java, C++ e mais.
+**O Aspose.Slides é apenas para aplicativos .NET?**  
+Não, ele suporta várias linguagens, incluindo Java, C++ e mais.
 
-4. **Como posso lidar com erros ao acessar propriedades do slide?**
-   - Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
+**Como posso lidar com erros ao acessar propriedades do slide?**  
+Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
 
-5. **Quais são as opções de licenciamento para o Aspose.Slides?**
-   - As opções incluem um teste gratuito, uma licença temporária ou a compra de uma licença permanente.
+**Quais são as opções de licenciamento para o Aspose.Slides?**  
+As opções incluem um teste gratuito, uma licença temporária ou a compra de uma licença permanente.
 
 ## Recursos
 

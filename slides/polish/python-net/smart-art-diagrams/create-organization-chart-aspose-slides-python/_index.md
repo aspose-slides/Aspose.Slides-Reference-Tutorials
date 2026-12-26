@@ -115,20 +115,20 @@ Udało Ci się nauczyć, jak tworzyć schemat organizacyjny za pomocą Aspose.Sl
 
 ## Sekcja FAQ
 
-1. **Jak dostosować schemat organizacyjny?**
-   - Modyfikuj układ i dodawaj węzły, uzyskując dostęp do określonych właściwości obiektu SmartArt.
+**Jak dostosować schemat organizacyjny?**  
+Modyfikuj układ i dodawaj węzły, uzyskując dostęp do określonych właściwości obiektu SmartArt.
 
-2. **Czy Aspose.Slides obsługuje duże prezentacje?**
-   - Tak, ale w celu uzyskania optymalnej wydajności należy efektywnie zarządzać pamięcią.
+**Czy Aspose.Slides obsługuje duże prezentacje?**  
+Tak, ale w celu uzyskania optymalnej wydajności należy efektywnie zarządzać pamięcią.
 
-3. **Czy istnieje możliwość eksportowania do formatów innych niż PPTX?**
-   - Chociaż ten samouczek skupia się na formacie PPTX, Aspose.Slides obsługuje wiele formatów eksportu.
+**Czy istnieje możliwość eksportowania do formatów innych niż PPTX?**  
+Chociaż ten samouczek skupia się na formacie PPTX, Aspose.Slides obsługuje wiele formatów eksportu.
 
-4. **Co zrobić, jeśli w trakcie okresu próbnego wystąpią problemy z licencją?**
-   - Upewnij się, że plik licencji jest prawidłowo umieszczony i powiązany z kodem.
+**Co zrobić, jeśli w trakcie okresu próbnego wystąpią problemy z licencją?**  
+Upewnij się, że plik licencji jest prawidłowo umieszczony i powiązany z kodem.
 
-5. **Jak mogę zintegrować tę funkcję z innymi systemami?**
-   - Rozważ użycie interfejsów API lub eksportowanie danych do formatów zgodnych z innymi narzędziami programowymi.
+**Jak mogę zintegrować tę funkcję z innymi systemami?**  
+Rozważ użycie interfejsów API lub eksportowanie danych do formatów zgodnych z innymi narzędziami programowymi.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

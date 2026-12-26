@@ -140,16 +140,21 @@ Explore more features of Aspose.Slides to further automate and customize your pr
 Ready to put this into action? Try implementing the solution in your next project, and see how much time you save!
 
 ## FAQ Section
-1. **What is Aspose.Slides Java used for?**
-   - It's a library that enables programmatic manipulation of PowerPoint files in Java applications.
-2. **Can I clone shapes from multiple slides at once?**
-   - Yes, loop through the slides and apply the cloning logic to each desired shape.
-3. **Do I need any specific software to run Aspose.Slides code?**
-   - You only need a Java development environment set up with Maven or Gradle to manage dependencies.
-4. **How do I ensure my cloned shapes are positioned correctly?**
-   - Use the x and y parameters in `addClone` and `insertClone` methods carefully to position them as needed.
-5. **Is Aspose.Slides Java free to use?**
-   - It’s available under a free trial, but a license is required for long-term commercial use.
+
+**What is Aspose.Slides Java used for?**  
+It's a library that enables programmatic manipulation of PowerPoint files in Java applications.
+
+**Can I clone shapes from multiple slides at once?**  
+Yes, loop through the slides and apply the cloning logic to each desired shape.
+
+**Do I need any specific software to run Aspose.Slides code?**  
+You only need a Java development environment set up with Maven or Gradle to manage dependencies.
+
+**How do I ensure my cloned shapes are positioned correctly?**  
+Use the x and y parameters in `addClone` and `insertClone` methods carefully to position them as needed.
+
+**Is Aspose.Slides Java free to use?**  
+It’s available under a free trial, but a license is required for long-term commercial use.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

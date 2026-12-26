@@ -171,20 +171,20 @@ Aspose.Slides for Python을 사용하여 PowerPoint에서 그림 프레임을 �
 
 ## FAQ 섹션(H2)
 
-1. **그림 프레임의 테두리 색상을 어떻게 바꾸나요?**
-   - 조정하다 `cf.line_format.fill_format.solid_fill_color.color` 원하는 대로 `drawing.Color`.
+**그림 프레임의 테두리 색상을 어떻게 바꾸나요?**  
+조정하다 `cf.line_format.fill_format.solid_fill_color.color` 원하는 대로 `drawing.Color`.
 
-2. **프레임 안에서 이미지를 회전할 수 있나요?**
-   - 네, 사용하세요 `cf.rotation` 원하는 각도를 설정하려면 속성을 클릭하세요.
+**프레임 안에서 이미지를 회전할 수 있나요?**  
+네, 사용하세요 `cf.rotation` 원하는 각도를 설정하려면 속성을 클릭하세요.
 
-3. **하나의 슬라이드에 여러 개의 사진 프레임을 추가할 수 있나요?**
-   - 물론입니다! 프레임을 만들고 싶은 각 이미지에 대해 4단계와 5단계를 반복하세요.
+**하나의 슬라이드에 여러 개의 사진 프레임을 추가할 수 있나요?**  
+물론입니다! 프레임을 만들고 싶은 각 이미지에 대해 4단계와 5단계를 반복하세요.
 
-4. **이미지가 기본 크기에 맞지 않으면 어떻게 되나요?**
-   - 호출 시 너비 및 높이 매개변수를 수정합니다. `add_picture_frame`.
+**이미지가 기본 크기에 맞지 않으면 어떻게 되나요?**  
+호출 시 너비 및 높이 매개변수를 수정합니다. `add_picture_frame`.
 
-5. **Aspose.Slides 설치와 관련된 오류를 해결하려면 어떻게 해야 하나요?**
-   - Python 버전 호환성을 확인하고 모든 종속성이 설치되어 있는지 확인하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11) 추가 지원을 원하시면.
+**Aspose.Slides 설치와 관련된 오류를 해결하려면 어떻게 해야 하나요?**  
+Python 버전 호환성을 확인하고 모든 종속성이 설치되어 있는지 확인하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11) 추가 지원을 원하시면.
 
 ## 자원
 - **선적 서류 비치**: Aspose.Slides 기능을 더 자세히 알아보세요. [Aspose 문서](https://reference.aspose.com/slides/python-net/).

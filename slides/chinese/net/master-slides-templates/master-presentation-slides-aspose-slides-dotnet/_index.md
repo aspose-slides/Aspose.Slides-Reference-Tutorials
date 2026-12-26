@@ -160,16 +160,21 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 下一步是什么？尝试通过添加更复杂的幻灯片布局或集成用户输入来扩展此功能，以创建动态内容。
 
 ## 常见问题解答部分
-1. **如何有效地处理大型演示文件？**
-   - 使用对象处置等内存管理技术来优化性能。
-2. **我可以进一步自定义幻灯片的外观吗？**
-   - 是的，请在 Aspose.Slides 文档中探索其他格式选项。
-3. **可以将演示文稿导出为其他格式吗？**
-   - 当然！查看 [Aspose.Slides 导出选项](https://reference。aspose.com/slides/net/).
-4. **在哪里可以找到更多示例和教程？**
-   - 访问 Aspose 文档 [文档](https://reference。aspose.com/slides/net/).
-5. **如果在保存演示文稿时遇到错误怎么办？**
-   - 确保您的文档目录设置正确且可写。
+
+**如何有效地处理大型演示文件？**  
+使用对象处置等内存管理技术来优化性能。
+
+**我可以进一步自定义幻灯片的外观吗？**  
+是的，请在 Aspose.Slides 文档中探索其他格式选项。
+
+**可以将演示文稿导出为其他格式吗？**  
+当然！查看 [Aspose.Slides 导出选项](https://reference。aspose.com/slides/net/).
+
+**在哪里可以找到更多示例和教程？**  
+访问 Aspose 文档 [文档](https://reference。aspose.com/slides/net/).
+
+**如果在保存演示文稿时遇到错误怎么办？**  
+确保您的文档目录设置正确且可写。
 
 ## 资源
 - **[Aspose.Slides文档](https://reference.aspose.com/slides/net/)**

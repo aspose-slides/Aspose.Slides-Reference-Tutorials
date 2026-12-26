@@ -123,16 +123,20 @@ Pronti a potenziare le vostre competenze? Implementate questa soluzione e scopri
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Si tratta di una potente libreria che consente la manipolazione e la gestione delle presentazioni PowerPoint a livello di programmazione.
-2. **Come posso ottenere una licenza di prova gratuita?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
-3. **Posso aprire anche i file .ppt?**
-   - Sì, Aspose.Slides supporta vari formati PowerPoint, tra cui .ppt e .pptx.
-4. **Cosa devo fare se il conteggio delle diapositive non è corretto?**
-   - Assicurati che il file della presentazione non sia danneggiato e che tu stia utilizzando la versione più recente di Aspose.Slides.
-5. **Ci sono delle limitazioni con la prova gratuita?**
-   - La prova gratuita potrebbe prevedere delle restrizioni sulle funzionalità, che vengono revocate con l'acquisto di una licenza o con l'ottenimento di una licenza temporanea.
+**Che cos'è Aspose.Slides per Python?**  
+Si tratta di una potente libreria che consente la manipolazione e la gestione delle presentazioni PowerPoint a livello di programmazione.
+
+**Come posso ottenere una licenza di prova gratuita?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
+
+**Posso aprire anche i file .ppt?**  
+Sì, Aspose.Slides supporta vari formati PowerPoint, tra cui .ppt e .pptx.
+
+**Cosa devo fare se il conteggio delle diapositive non è corretto?**  
+Assicurati che il file della presentazione non sia danneggiato e che tu stia utilizzando la versione più recente di Aspose.Slides.
+
+**Ci sono delle limitazioni con la prova gratuita?**  
+La prova gratuita potrebbe prevedere delle restrizioni sulle funzionalità, che vengono revocate con l'acquisto di una licenza o con l'ottenimento di una licenza temporanea.
 
 ## Risorse
 - **Documentazione:** [Documentazione Python di Aspose Slides](https://reference.aspose.com/slides/python-net/)

@@ -139,16 +139,21 @@ By following this guide, you’ve learned how to modify charts in PowerPoint usi
 **Next Steps**: Try applying these modifications to different chart types and explore the extensive customization options available with Aspose.Slides.
 
 ## FAQ Section
-1. **How do I handle licensing for long-term use?**
-   - Apply for a temporary license or purchase a subscription via [Aspose's website](https://purchase.aspose.com/buy).
-2. **Can I modify multiple charts in one presentation?**
-   - Yes, loop through slides and shapes to access all charts.
-3. **What if my chart data exceeds available rows in the worksheet?**
-   - Ensure your workbook is large enough or dynamically increase its size before updating values.
-4. **How can I troubleshoot issues with Aspose.Slides installations?**
-   - Check [Aspose’s support forum](https://forum.aspose.com/c/slides/11) for common solutions and tips.
-5. **Is there a way to automate chart modifications in batch presentations?**
-   - Yes, use scripts to iterate through presentation files applying the same modifications.
+
+**How do I handle licensing for long-term use?**  
+Apply for a temporary license or purchase a subscription via [Aspose's website](https://purchase.aspose.com/buy).
+
+**Can I modify multiple charts in one presentation?**  
+Yes, loop through slides and shapes to access all charts.
+
+**What if my chart data exceeds available rows in the worksheet?**  
+Ensure your workbook is large enough or dynamically increase its size before updating values.
+
+**How can I troubleshoot issues with Aspose.Slides installations?**  
+Check [Aspose’s support forum](https://forum.aspose.com/c/slides/11) for common solutions and tips.
+
+**Is there a way to automate chart modifications in batch presentations?**  
+Yes, use scripts to iterate through presentation files applying the same modifications.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/).

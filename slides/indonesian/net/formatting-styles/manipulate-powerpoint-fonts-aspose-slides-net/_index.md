@@ -134,20 +134,20 @@ Bereksperimenlah dengan berbagai gaya dan warna font untuk melihat mana yang pal
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka .NET yang memungkinkan manipulasi presentasi PowerPoint.
+**Apa itu Aspose.Slides?**  
+Pustaka .NET yang memungkinkan manipulasi presentasi PowerPoint.
 
-2. **Bagaimana cara mengubah warna teks pada slide?**
-   - Gunakan `SolidFillColor` properti dalam `FillFormat` dari suatu porsi.
+**Bagaimana cara mengubah warna teks pada slide?**  
+Gunakan `SolidFillColor` properti dalam `FillFormat` dari suatu porsi.
 
-3. **Bisakah saya menerapkan beberapa gaya font sekaligus?**
-   - Ya, Anda dapat mengatur properti tebal dan miring secara bersamaan pada beberapa bagian.
+**Bisakah saya menerapkan beberapa gaya font sekaligus?**  
+Ya, Anda dapat mengatur properti tebal dan miring secara bersamaan pada beberapa bagian.
 
-4. **Bagaimana jika saya mengalami kesalahan saat menyimpan presentasi saya?**
-   - Pastikan jalur berkas sudah benar dan periksa masalah izin.
+**Bagaimana jika saya mengalami kesalahan saat menyimpan presentasi saya?**  
+Pastikan jalur berkas sudah benar dan periksa masalah izin.
 
-5. **Bagaimana cara memperbarui Aspose.Slides di proyek saya?**
-   - Gunakan NuGet Package Manager untuk menemukan dan menginstal pembaruan.
+**Bagaimana cara memperbarui Aspose.Slides di proyek saya?**  
+Gunakan NuGet Package Manager untuk menemukan dan menginstal pembaruan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

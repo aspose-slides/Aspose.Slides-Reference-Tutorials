@@ -155,20 +155,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengekstrak beberapa slide menggunakan Aspose.Slides untuk Java?**
-   - Ulangi koleksi slide dan klon setiap slide yang diinginkan ke presentasi baru sebelum menyimpan.
-   
-2. **Bisakah saya menyesuaikan posisi nada lebih lanjut?**
-   - Ya, jelajahi `NotesCommentsLayoutingOptions` untuk penyesuaian lebih lanjut.
+**Bagaimana cara mengekstrak beberapa slide menggunakan Aspose.Slides untuk Java?**  
+Ulangi koleksi slide dan klon setiap slide yang diinginkan ke presentasi baru sebelum menyimpan.
 
-3. **Bagaimana jika hasil PDF saya terlalu besar?**
-   - Sesuaikan dimensi slide atau kompres gambar dalam slide.
+**Bisakah saya menyesuaikan posisi nada lebih lanjut?**  
+Ya, jelajahi `NotesCommentsLayoutingOptions` untuk penyesuaian lebih lanjut.
 
-4. **Apakah ada dukungan untuk format file lainnya?**
-   - Aspose.Slides mendukung berbagai format; periksa [dokumentasi](https://reference.aspose.com/slides/java/).
+**Bagaimana jika hasil PDF saya terlalu besar?**  
+Sesuaikan dimensi slide atau kompres gambar dalam slide.
 
-5. **Bagaimana cara mengintegrasikan fitur ini ke aplikasi Java yang ada?**
-   - Tambahkan Aspose.Slides sebagai dependensi, dan gunakan struktur kode serupa dalam logika proyek Anda.
+**Apakah ada dukungan untuk format file lainnya?**  
+Aspose.Slides mendukung berbagai format; periksa [dokumentasi](https://reference.aspose.com/slides/java/).
+
+**Bagaimana cara mengintegrasikan fitur ini ke aplikasi Java yang ada?**  
+Tambahkan Aspose.Slides sebagai dependensi, dan gunakan struktur kode serupa dalam logika proyek Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

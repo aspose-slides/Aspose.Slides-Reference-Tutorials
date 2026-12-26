@@ -149,16 +149,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Giá trị chồng chéo mặc định cho chuỗi là gì?**
-   - Giá trị mặc định là 0, nghĩa là không có sự chồng chéo.
-2. **Tôi có thể điều chỉnh phần chồng chéo cho nhiều chuỗi cùng lúc không?**
-   - Có, lặp qua từng chuỗi và đặt giá trị chồng chéo mong muốn.
-3. **Có giá trị âm tối đa cho sự chồng chéo không?**
-   - Giá trị chồng chéo thường nằm trong khoảng từ -100 đến 100; tuy nhiên, các giá trị cực đoan có thể làm biến dạng hình ảnh biểu đồ.
-4. **Tôi có thể sử dụng Aspose.Slides trong môi trường không phải .NET không?**
-   - Aspose.Slides chủ yếu được thiết kế cho nền tảng .NET và Java.
-5. **Làm thế nào để khắc phục sự cố liên quan đến biểu đồ chồng chéo?**
-   - Đảm bảo tất cả các chuỗi được cấu hình chính xác và kiểm tra các vấn đề về khả năng tương thích trong cài đặt loại biểu đồ của bạn.
+**Giá trị chồng chéo mặc định cho chuỗi là gì?**  
+Giá trị mặc định là 0, nghĩa là không có sự chồng chéo.
+
+**Tôi có thể điều chỉnh phần chồng chéo cho nhiều chuỗi cùng lúc không?**  
+Có, lặp qua từng chuỗi và đặt giá trị chồng chéo mong muốn.
+
+**Có giá trị âm tối đa cho sự chồng chéo không?**  
+Giá trị chồng chéo thường nằm trong khoảng từ -100 đến 100; tuy nhiên, các giá trị cực đoan có thể làm biến dạng hình ảnh biểu đồ.
+
+**Tôi có thể sử dụng Aspose.Slides trong môi trường không phải .NET không?**  
+Aspose.Slides chủ yếu được thiết kế cho nền tảng .NET và Java.
+
+**Làm thế nào để khắc phục sự cố liên quan đến biểu đồ chồng chéo?**  
+Đảm bảo tất cả các chuỗi được cấu hình chính xác và kiểm tra các vấn đề về khả năng tương thích trong cài đặt loại biểu đồ của bạn.
 
 ## Tài nguyên
 

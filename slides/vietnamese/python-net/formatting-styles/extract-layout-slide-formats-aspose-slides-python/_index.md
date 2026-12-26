@@ -125,16 +125,20 @@ Khám phá thêm bằng cách tích hợp Aspose.Slides với các hệ thống 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**
-   - Hãy cân nhắc xử lý các slide theo từng đợt và tối ưu hóa mã của bạn để quản lý bộ nhớ.
-3. **Tôi có thể tùy chỉnh định dạng slide tự động không?**
-   - Có, bạn có thể lập trình để điều chỉnh định dạng tô và đường kẻ để đáp ứng các thông số kỹ thuật thiết kế.
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides với Python ở đâu?**
-   - Khám phá tài liệu toàn diện tại [Trang web tham khảo của Aspose](https://reference.aspose.com/slides/python-net/).
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**  
+Hãy cân nhắc xử lý các slide theo từng đợt và tối ưu hóa mã của bạn để quản lý bộ nhớ.
+
+**Tôi có thể tùy chỉnh định dạng slide tự động không?**  
+Có, bạn có thể lập trình để điều chỉnh định dạng tô và đường kẻ để đáp ứng các thông số kỹ thuật thiết kế.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides với Python ở đâu?**  
+Khám phá tài liệu toàn diện tại [Trang web tham khảo của Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

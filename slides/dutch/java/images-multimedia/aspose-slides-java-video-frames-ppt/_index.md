@@ -171,16 +171,20 @@ Je beheerst nu de basisprincipes van het toevoegen van videoframes aan PowerPoin
 
 ## FAQ-sectie
 
-1. **Hoe stel ik Aspose.Slides in voor mijn eerste project?**
-   - Gebruik Maven of Gradle om de bibliotheek in uw projectafhankelijkheden op te nemen.
-2. **Kan ik video's van verschillende formaten toevoegen?**
-   - Ja, Aspose.Slides ondersteunt verschillende videoformaten.
-3. **Waar moet ik op letten bij het toevoegen van grote video's?**
-   - Optimaliseer uw videobestanden qua grootte en prestaties.
-4. **Hoe los ik problemen op met het afspelen van video's in dia's?**
-   - Controleer of het videoformaat wordt ondersteund en controleer de bestandspaden.
-5. **Zijn er beperkingen aan de videoframegrootte?**
-   - De framegrootte moet binnen de afmetingen van uw dia passen. Test verschillende configuraties voor het beste resultaat.
+**Hoe stel ik Aspose.Slides in voor mijn eerste project?**  
+Gebruik Maven of Gradle om de bibliotheek in uw projectafhankelijkheden op te nemen.
+
+**Kan ik video's van verschillende formaten toevoegen?**  
+Ja, Aspose.Slides ondersteunt verschillende videoformaten.
+
+**Waar moet ik op letten bij het toevoegen van grote video's?**  
+Optimaliseer uw videobestanden qua grootte en prestaties.
+
+**Hoe los ik problemen op met het afspelen van video's in dia's?**  
+Controleer of het videoformaat wordt ondersteund en controleer de bestandspaden.
+
+**Zijn er beperkingen aan de videoframegrootte?**  
+De framegrootte moet binnen de afmetingen van uw dia passen. Test verschillende configuraties voor het beste resultaat.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

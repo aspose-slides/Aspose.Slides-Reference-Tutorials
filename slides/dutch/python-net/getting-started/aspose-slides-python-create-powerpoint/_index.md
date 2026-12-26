@@ -125,16 +125,20 @@ Probeer extra dia's toe te voegen of integreer deze code in grotere automatiseri
 
 ## FAQ-sectie
 
-1. **Hoe voeg ik meer dia's toe?**
-   - Gebruik `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` om een nieuwe dia toe te voegen.
-2. **Kan ik het vormtype wijzigen?**
-   - Ja, vervangen `ShapeType.ELLIPSE` met andere typen zoals `RECTANGLE`.
-3. **Wat moet ik doen als mijn presentatiebestand niet wordt opgeslagen?**
-   - Zorg ervoor dat het pad naar de uitvoermap correct is en dat u schrijfrechten heeft.
-4. **Hoe kan ik de vulkleuren verder aanpassen?**
-   - Ontdekken `drawing.Color.FromArgb()` om aangepaste kleuren te maken.
-5. **Zijn alle functies van Aspose.Slides gratis?**
-   - De proefversie biedt beperkte functionaliteit; met een licentieaankoop krijgt u toegang tot alle mogelijkheden.
+**Hoe voeg ik meer dia's toe?**  
+Gebruik `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` om een nieuwe dia toe te voegen.
+
+**Kan ik het vormtype wijzigen?**  
+Ja, vervangen `ShapeType.ELLIPSE` met andere typen zoals `RECTANGLE`.
+
+**Wat moet ik doen als mijn presentatiebestand niet wordt opgeslagen?**  
+Zorg ervoor dat het pad naar de uitvoermap correct is en dat u schrijfrechten heeft.
+
+**Hoe kan ik de vulkleuren verder aanpassen?**  
+Ontdekken `drawing.Color.FromArgb()` om aangepaste kleuren te maken.
+
+**Zijn alle functies van Aspose.Slides gratis?**  
+De proefversie biedt beperkte functionaliteit; met een licentieaankoop krijgt u toegang tot alle mogelijkheden.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

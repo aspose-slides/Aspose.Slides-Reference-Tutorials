@@ -125,20 +125,20 @@ def save_presentation():
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 將其添加到您的環境中。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 將其添加到您的環境中。
 
-2. **我可以編輯 SmartArt 節點而不影響其他元素嗎？**
-   - 是的，透過專門針對 SmartArt 物件及其子節點。
+**我可以編輯 SmartArt 節點而不影響其他元素嗎？**  
+是的，透過專門針對 SmartArt 物件及其子節點。
 
-3. **如果我在訪問節點時遇到錯誤怎麼辦？**
-   - 確保造型是 SmartArt 物件。
+**如果我在訪問節點時遇到錯誤怎麼辦？**  
+確保造型是 SmartArt 物件。
 
-4. **是否可以使用此方法自動更新簡報？**
-   - 絕對地！自動化 SmartArt 結構內的資料驅動更新以提高效率。
+**是否可以使用此方法自動更新簡報？**  
+絕對地！自動化 SmartArt 結構內的資料驅動更新以提高效率。
 
-5. **我可以在哪裡找到額外的資源或支援？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 和 [支援論壇](https://forum.aspose.com/c/slides/11) 了解更多。
+**我可以在哪裡找到額外的資源或支援？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 和 [支援論壇](https://forum.aspose.com/c/slides/11) 了解更多。
 
 ## 資源
 - **文件**： [Aspose.Slides 參考](https://reference.aspose.com/slides/python-net/)

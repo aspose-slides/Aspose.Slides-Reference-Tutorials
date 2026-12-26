@@ -163,20 +163,21 @@ Aspose.Slides for .NET을 사용하여 모양 정렬을 완벽하게 구현하�
 프레젠테이션 실력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바로 이 솔루션을 프로젝트에 적용해 보세요!
 
 ## FAQ 섹션(H2)
-1. **.NET용 Aspose.Slides를 어떻게 설치하나요?**
-   - NuGet을 사용하여 설치하세요 `Install-Package Aspose.Slides`.
 
-2. **그룹 모양 내에서 모양을 선택적으로 정렬할 수 있나요?**
-   - 네, 사용하세요 `AlignShapes` 특정 인덱스를 사용한 방법.
+**.NET용 Aspose.Slides를 어떻게 설치하나요?**  
+NuGet을 사용하여 설치하세요 `Install-Package Aspose.Slides`.
 
-3. **Aspose.Slides를 사용할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 올바른 버전 호환성을 보장하고 객체 폐기를 관리하여 메모리 누수를 방지합니다.
+**그룹 모양 내에서 모양을 선택적으로 정렬할 수 있나요?**  
+네, 사용하세요 `AlignShapes` 특정 인덱스를 사용한 방법.
 
-4. **모든 기능을 사용할 수 있는 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트에서.
+**Aspose.Slides를 사용할 때 흔히 발생하는 문제는 무엇인가요?**  
+올바른 버전 호환성을 보장하고 객체 폐기를 관리하여 메모리 누수를 방지합니다.
 
-5. **더 많은 자료나 문서는 어디에서 찾을 수 있나요?**
-   - 체크 아웃 [Aspose.Slides 문서](https://reference.aspose.com/slides/net/).
+**모든 기능을 사용할 수 있는 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트에서.
+
+**더 많은 자료나 문서는 어디에서 찾을 수 있나요?**  
+체크 아웃 [Aspose.Slides 문서](https://reference.aspose.com/slides/net/).
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드와 참고 자료를 살펴보세요. [Aspose.Slides .NET 문서](https://reference.aspose.com/slides/net)

@@ -108,16 +108,21 @@ In questo tutorial, hai imparato come recuperare le coordinate rettangolari dei 
 prossimi passi potrebbero includere l'esplorazione di altre funzionalità di Aspose.Slides, come la manipolazione di forme o l'integrazione con soluzioni di archiviazione cloud per una migliore automazione del flusso di lavoro.
 
 ## Sezione FAQ
-1. **Qual è il caso d'uso principale per il recupero delle coordinate del paragrafo?**
-   - Per ottenere un posizionamento preciso del testo nella generazione e personalizzazione automatizzata di PowerPoint.
-2. **Questa funzionalità può essere utilizzata con le versioni precedenti di Aspose.Slides?**
-   - Questo tutorial utilizza la versione 21.10 o successiva; se si utilizza una versione precedente, verificare la compatibilità.
-3. **Come posso gestire più paragrafi all'interno di una singola forma?**
-   - Iterare su `textFrame.Paragraphs` raccolta e applicare il `GetRect()` metodo per ogni paragrafo.
-4. **Cosa devo fare se le coordinate del mio testo non sono precise?**
-   - Verificare che l'indice delle diapositive, gli indici delle forme e i metodi di accesso ai paragrafi siano implementati correttamente.
-5. **Ci sono delle limitazioni nel recupero delle coordinate del paragrafo?**
-   - Assicurati che la presentazione non sia danneggiata e che tutte le diapositive contengano le forme previste con cornici di testo.
+
+**Qual è il caso d'uso principale per il recupero delle coordinate del paragrafo?**  
+Per ottenere un posizionamento preciso del testo nella generazione e personalizzazione automatizzata di PowerPoint.
+
+**Questa funzionalità può essere utilizzata con le versioni precedenti di Aspose.Slides?**  
+Questo tutorial utilizza la versione 21.10 o successiva; se si utilizza una versione precedente, verificare la compatibilità.
+
+**Come posso gestire più paragrafi all'interno di una singola forma?**  
+Iterare su `textFrame.Paragraphs` raccolta e applicare il `GetRect()` metodo per ogni paragrafo.
+
+**Cosa devo fare se le coordinate del mio testo non sono precise?**  
+Verificare che l'indice delle diapositive, gli indici delle forme e i metodi di accesso ai paragrafi siano implementati correttamente.
+
+**Ci sono delle limitazioni nel recupero delle coordinate del paragrafo?**  
+Assicurati che la presentazione non sia danneggiata e che tutte le diapositive contengano le forme previste con cornici di testo.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

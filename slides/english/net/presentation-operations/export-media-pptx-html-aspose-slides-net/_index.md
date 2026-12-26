@@ -158,16 +158,20 @@ As next steps, consider exploring other features of Aspose.Slides or integrating
 
 ## FAQ Section
 
-1. **How do I handle large presentations?**
-   - Optimize by segmenting tasks and using efficient memory management techniques in .NET.
-2. **Can I customize the HTML output further?**
-   - Yes, explore additional `HtmlOptions` settings for more customization options.
-3. **What are the system requirements for Aspose.Slides?**
-   - Compatible with most modern .NET environments; check specific version compatibility on the [official site](https://reference.aspose.com/slides/net/).
-4. **Is there a cost to using Aspose.Slides?**
-   - A free trial is available, and various licensing options are provided based on your needs.
-5. **How do I troubleshoot export issues?**
-   - Check file paths, ensure proper license setup, and review any error messages for clues.
+**How do I handle large presentations?**  
+Optimize by segmenting tasks and using efficient memory management techniques in .NET.
+
+**Can I customize the HTML output further?**  
+Yes, explore additional `HtmlOptions` settings for more customization options.
+
+**What are the system requirements for Aspose.Slides?**  
+Compatible with most modern .NET environments; check specific version compatibility on the [official site](https://reference.aspose.com/slides/net/).
+
+**Is there a cost to using Aspose.Slides?**  
+A free trial is available, and various licensing options are provided based on your needs.
+
+**How do I troubleshoot export issues?**  
+Check file paths, ensure proper license setup, and review any error messages for clues.
 
 ## Resources
 

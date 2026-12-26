@@ -117,16 +117,21 @@ Bây giờ bạn đã hiểu rõ cách chia văn bản thành các cột bằng 
 Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử và xem sự khác biệt mà nó mang lại cho quy trình làm việc của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Xử lý slide theo từng bước và sử dụng thao tác hàng loạt khi có thể.
-3. **Tôi có thể tùy chỉnh độ rộng cột khi tách văn bản không?**
-   - Hiện tại, trọng tâm là phân phối nội dung; có thể cần phải điều chỉnh thủ công sau khi chia tách.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Có, nó hỗ trợ nhiều định dạng và phiên bản khác nhau.
-5. **Tôi có thể tìm thêm tài nguyên cho Aspose.Slides ở đâu?**
-   - Kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) và diễn đàn hỗ trợ.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Xử lý slide theo từng bước và sử dụng thao tác hàng loạt khi có thể.
+
+**Tôi có thể tùy chỉnh độ rộng cột khi tách văn bản không?**  
+Hiện tại, trọng tâm là phân phối nội dung; có thể cần phải điều chỉnh thủ công sau khi chia tách.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Có, nó hỗ trợ nhiều định dạng và phiên bản khác nhau.
+
+**Tôi có thể tìm thêm tài nguyên cho Aspose.Slides ở đâu?**  
+Kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) và diễn đàn hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

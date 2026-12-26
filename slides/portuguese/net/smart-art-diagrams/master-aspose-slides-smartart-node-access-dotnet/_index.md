@@ -152,16 +152,21 @@ O Aspose.Slides pode ser usado em vários cenários do mundo real:
 Você aprendeu a carregar e percorrer apresentações, acessar nós SmartArt e extrair seus detalhes usando o Aspose.Slides para .NET. Essas habilidades podem aprimorar significativamente sua capacidade de automatizar tarefas de manipulação de apresentações em um ambiente .NET. Explore recursos mais avançados da biblioteca para ampliar ainda mais suas capacidades.
 
 ## Seção de perguntas frequentes
-1. **Posso manipular slides do PowerPoint sem carregá-los completamente?**
-   - Sim, carregando seletivamente partes da apresentação usando o recurso de carregamento parcial do Aspose.Slides.
-2. **Como lidar com exceções ao acessar nós no SmartArt?**
-   - Implemente blocos try-catch em torno da lógica de acesso ao nó para lidar com erros de forma elegante.
-3. **É possível criar SmartArt do zero com o Aspose.Slides?**
-   - Com certeza, você pode criar e personalizar novos objetos SmartArt programaticamente.
-4. **Posso converter apresentações em formatos diferentes usando o Aspose.Slides?**
-   - Sim, o Aspose.Slides suporta conversão para vários formatos, como PDF, imagens, etc.
-5. **Como atualizo uma apresentação armazenada na nuvem?**
-   - Integre com APIs de armazenamento em nuvem e use o Aspose.Slides para processar arquivos diretamente da nuvem.
+
+**Posso manipular slides do PowerPoint sem carregá-los completamente?**  
+Sim, carregando seletivamente partes da apresentação usando o recurso de carregamento parcial do Aspose.Slides.
+
+**Como lidar com exceções ao acessar nós no SmartArt?**  
+Implemente blocos try-catch em torno da lógica de acesso ao nó para lidar com erros de forma elegante.
+
+**É possível criar SmartArt do zero com o Aspose.Slides?**  
+Com certeza, você pode criar e personalizar novos objetos SmartArt programaticamente.
+
+**Posso converter apresentações em formatos diferentes usando o Aspose.Slides?**  
+Sim, o Aspose.Slides suporta conversão para vários formatos, como PDF, imagens, etc.
+
+**Como atualizo uma apresentação armazenada na nuvem?**  
+Integre com APIs de armazenamento em nuvem e use o Aspose.Slides para processar arquivos diretamente da nuvem.
 
 ## Recursos
 - **Documentação**: [Referência da API .NET do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -130,16 +130,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides for 
 - Fedezzen fel további exportálási lehetőségeket, például HTML-t vagy képsorozatokat.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a licencelést az Aspose.Slides-ban?**
-   - Kezdhetsz egy ingyenes próbalicenccel, majd később, ha szükséges, frissíthetsz teljes licencre a weboldalukon található utasításokat követve.
-2. **Átalakíthatom a PowerPoint prezentációkat PDF-től eltérő formátumba?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például képeket (PNG, JPEG), HTML-t és egyebeket.
-3. **Mit tegyek, ha a konvertált PDF fájlom másképp néz ki, mint az eredeti PPTX fájl?**
-   - Győződjön meg arról, hogy a konvertálási beállítások megfelelően vannak beállítva a kívánt kimeneti minőségnek, és ellenőrizze a PPTX fájlban található nem támogatott funkciókat.
-4. **Lehetséges egy adott diát konvertálni a teljes prezentáció helyett?**
-   - Természetesen kijelölhetsz egyes diákat az indexük segítségével a mentési folyamat során.
-5. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - Oszd fel a prezentációt kisebb részekre, vagy optimalizáld az erőforrás-felhasználást az alkalmazásodon belül a jobb teljesítmény érdekében.
+
+**Hogyan kezelhetem a licencelést az Aspose.Slides-ban?**  
+Kezdhetsz egy ingyenes próbalicenccel, majd később, ha szükséges, frissíthetsz teljes licencre a weboldalukon található utasításokat követve.
+
+**Átalakíthatom a PowerPoint prezentációkat PDF-től eltérő formátumba?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például képeket (PNG, JPEG), HTML-t és egyebeket.
+
+**Mit tegyek, ha a konvertált PDF fájlom másképp néz ki, mint az eredeti PPTX fájl?**  
+Győződjön meg arról, hogy a konvertálási beállítások megfelelően vannak beállítva a kívánt kimeneti minőségnek, és ellenőrizze a PPTX fájlban található nem támogatott funkciókat.
+
+**Lehetséges egy adott diát konvertálni a teljes prezentáció helyett?**  
+Természetesen kijelölhetsz egyes diákat az indexük segítségével a mentési folyamat során.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Oszd fel a prezentációt kisebb részekre, vagy optimalizáld az erőforrás-felhasználást az alkalmazásodon belül a jobb teljesítmény érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

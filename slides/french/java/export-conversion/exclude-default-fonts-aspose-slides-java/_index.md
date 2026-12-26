@@ -101,16 +101,22 @@ Pour améliorer davantage vos compétences, explorez d’autres fonctionnalités
 **Prochaines étapes :**
 Expérimentez différentes exclusions de polices et observez leur impact sur le rendu HTML final. Envisagez d'intégrer ces techniques à des flux de travail automatisés pour optimiser les processus de conversion de documents.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante pour manipuler les présentations dans les applications Java.
-2. **Comment obtenir une licence pour une utilisation à long terme ?**
-   - Visitez le [page d'achat](https://purchase.aspose.com/buy) pour acheter ou vous renseigner sur les options de licence.
-3. **Puis-je exclure plusieurs polices simultanément ?**
-   - Oui, ajoutez tous les noms de polices que vous souhaitez exclure dans le `fontNameExcludeList` tableau.
-4. **Que dois-je faire si ma sortie HTML comporte des polices manquantes ?**
-   - Assurez-vous que votre contrôleur HTML personnalisé est correctement configuré et que les chemins sont définis avec précision.
-5. **Y a-t-il des impacts sur les performances lors de l’exclusion des polices ?**
-   - Les performances peuvent être affectées par de grandes bibliothèques de polices ; optimisez-les si nécessaire à l'aide des fonctionnalités de gestion de la mémoire d'Aspose.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour manipuler les présentations dans les applications Java.
+
+**Comment obtenir une licence pour une utilisation à long terme ?**  
+Visitez le [page d'achat](https://purchase.aspose.com/buy) pour acheter ou vous renseigner sur les options de licence.
+
+**Puis-je exclure plusieurs polices simultanément ?**  
+Oui, ajoutez tous les noms de polices que vous souhaitez exclure dans le `fontNameExcludeList` tableau.
+
+**Que dois-je faire si ma sortie HTML comporte des polices manquantes ?**  
+Assurez-vous que votre contrôleur HTML personnalisé est correctement configuré et que les chemins sont définis avec précision.
+
+**Y a-t-il des impacts sur les performances lors de l’exclusion des polices ?**  
+Les performances peuvent être affectées par de grandes bibliothèques de polices ; optimisez-les si nécessaire à l'aide des fonctionnalités de gestion de la mémoire d'Aspose.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)
 - [Télécharger la bibliothèque](https://releases.aspose.com/slides/java/)

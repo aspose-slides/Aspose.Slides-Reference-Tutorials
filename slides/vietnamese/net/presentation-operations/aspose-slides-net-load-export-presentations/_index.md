@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Bằng cách tích hợp Aspose.Slides for .NET vào các dự án của bạn, bạn có thể quản lý hiệu quả các bài thuyết trình với phông chữ tùy chỉnh và xuất chúng liền mạch sang nhiều định dạng khác nhau. Hướng dẫn này đã trang bị cho bạn kiến thức để tải các bài thuyết trình với phông chữ mặc định được chỉ định và tạo hình thu nhỏ hoặc chuyển đổi tệp sang PDF/XPS.
 **Các bước tiếp theo**: Khám phá các tính năng bổ sung của Aspose.Slides như hoạt ảnh slide và tích hợp đa phương tiện. Thử nghiệm với các cấu hình khác nhau để điều chỉnh quy trình quản lý bản trình bày của bạn hơn nữa.
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi phải xử lý thế nào khi thiếu phông chữ khi tải bài thuyết trình?**
-   - Sử dụng `LoadOptions` để chỉ định phông chữ dự phòng mặc định, đảm bảo tính nhất quán ngay cả khi một số phông chữ không khả dụng.
-2. **Tôi có thể xuất từng slide dưới dạng hình ảnh không?**
-   - Vâng, sử dụng `GetThumbnail` phương pháp cho mỗi slide bạn muốn xuất.
-3. **Aspose.Slides có thể xuất bài thuyết trình sang những định dạng nào?**
-   - Ngoài PDF và XPS, nó còn hỗ trợ xuất sang các định dạng hình ảnh như PNG, JPEG và BMP.
-4. **Làm sao để đảm bảo hình thu nhỏ có chất lượng cao?**
-   - Điều chỉnh kích thước trong `GetThumbnail` để có hình ảnh có độ phân giải cao hơn.
-5. **Có giới hạn về kích thước tệp hoặc số lượng slide khi sử dụng Aspose.Slides không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi đối với các tệp lớn hơn; hãy tối ưu hóa cho phù hợp.
+
+**Tôi phải xử lý thế nào khi thiếu phông chữ khi tải bài thuyết trình?**  
+Sử dụng `LoadOptions` để chỉ định phông chữ dự phòng mặc định, đảm bảo tính nhất quán ngay cả khi một số phông chữ không khả dụng.
+
+**Tôi có thể xuất từng slide dưới dạng hình ảnh không?**  
+Vâng, sử dụng `GetThumbnail` phương pháp cho mỗi slide bạn muốn xuất.
+
+**Aspose.Slides có thể xuất bài thuyết trình sang những định dạng nào?**  
+Ngoài PDF và XPS, nó còn hỗ trợ xuất sang các định dạng hình ảnh như PNG, JPEG và BMP.
+
+**Làm sao để đảm bảo hình thu nhỏ có chất lượng cao?**  
+Điều chỉnh kích thước trong `GetThumbnail` để có hình ảnh có độ phân giải cao hơn.
+
+**Có giới hạn về kích thước tệp hoặc số lượng slide khi sử dụng Aspose.Slides không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi đối với các tệp lớn hơn; hãy tối ưu hóa cho phù hợp.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/net/)

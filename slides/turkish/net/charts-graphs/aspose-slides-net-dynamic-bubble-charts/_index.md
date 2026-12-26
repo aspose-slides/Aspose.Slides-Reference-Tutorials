@@ -125,16 +125,21 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak grafiklerdeki ka
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri projelerinize uygulayın ve veri anlatımınızı nasıl dönüştürdüklerini görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesine olanak tanıyan kapsamlı bir .NET kütüphanesi.
-2. **Farklı bir veri özelliğine göre baloncuk boyutlarını nasıl değiştirebilirim?**
-   - Kullanın `BubbleSizeRepresentationType` arasında geçiş yapmak `Width`, `Height`, veya `Volume`.
-3. **Aspose.Slides grafiklerdeki büyük veri kümelerini işleyebilir mi?**
-   - Evet, ancak verimli bellek yönetimi sağlayın ve performans optimizasyon tekniklerini göz önünde bulundurun.
-4. **Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; daha uzun süreli kullanım için lisans satın alabilirsiniz.
-5. **Grafik özelleştirme hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) ve ipuçları ve destek için topluluk forumlarını keşfedin.
+
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesine olanak tanıyan kapsamlı bir .NET kütüphanesi.
+
+**Farklı bir veri özelliğine göre baloncuk boyutlarını nasıl değiştirebilirim?**  
+Kullanın `BubbleSizeRepresentationType` arasında geçiş yapmak `Width`, `Height`, veya `Volume`.
+
+**Aspose.Slides grafiklerdeki büyük veri kümelerini işleyebilir mi?**  
+Evet, ancak verimli bellek yönetimi sağlayın ve performans optimizasyon tekniklerini göz önünde bulundurun.
+
+**Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; daha uzun süreli kullanım için lisans satın alabilirsiniz.
+
+**Grafik özelleştirme hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) ve ipuçları ve destek için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Daha Fazlasını Buradan Öğrenin](https://reference.aspose.com/slides/net/)

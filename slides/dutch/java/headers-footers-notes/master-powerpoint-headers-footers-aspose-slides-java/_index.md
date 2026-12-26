@@ -168,16 +168,20 @@ Experimenteer met verschillende tijdelijke tekstvormen en ontdek de extra functi
 
 ## FAQ-sectie
 
-1. **Wat als ik kopteksten op meerdere dia's moet beheren?**
-   - Gebruik een lus door `presentation.getSlides()` en pas wijzigingen toe op elke dia `HeaderFooterManager`.
-2. **Kan ik de voettekst dynamisch wijzigen op basis van de inhoud?**
-   - Ja, u kunt verschillende teksten instellen door specifieke dia-informatie in uw code op te vragen.
-3. **Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**
-   - Verwerk dia's in batches en gebruik Java's garbage collection effectief om het geheugengebruik te beheren.
-4. **Wat zijn de beperkingen van een gratis proefversie van Aspose.Slides?**
-   - Met de gratis proefperiode krijgt u toegang tot alle functies, maar er kunnen beperkingen gelden voor de bestandsgrootte of duur.
-5. **Kan ik Aspose.Slides integreren met andere systemen?**
-   - Absoluut! Je kunt het gebruiken naast Java-frameworks voor webapplicaties, desktop-apps, enzovoort.
+**Wat als ik kopteksten op meerdere dia's moet beheren?**  
+Gebruik een lus door `presentation.getSlides()` en pas wijzigingen toe op elke dia `HeaderFooterManager`.
+
+**Kan ik de voettekst dynamisch wijzigen op basis van de inhoud?**  
+Ja, u kunt verschillende teksten instellen door specifieke dia-informatie in uw code op te vragen.
+
+**Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**  
+Verwerk dia's in batches en gebruik Java's garbage collection effectief om het geheugengebruik te beheren.
+
+**Wat zijn de beperkingen van een gratis proefversie van Aspose.Slides?**  
+Met de gratis proefperiode krijgt u toegang tot alle functies, maar er kunnen beperkingen gelden voor de bestandsgrootte of duur.
+
+**Kan ik Aspose.Slides integreren met andere systemen?**  
+Absoluut! Je kunt het gebruiken naast Java-frameworks voor webapplicaties, desktop-apps, enzovoort.
 
 ## Bronnen
 

@@ -127,16 +127,21 @@ Abordamos como criar e formatar tabelas programaticamente em apresentações do 
 **Próximos passos**: Tente implementar opções adicionais de formatação de tabela ou explore a integração do Aspose.Slides com outros sistemas, como bancos de dados.
 
 ## Seção de perguntas frequentes
-1. **Como posso personalizar as cores das bordas dinamicamente?**
-   - Usar `Color.FromArgb()` para definir bordas com base na entrada do usuário ou nas condições de dados.
-2. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, gerenciando recursos e usando as melhores práticas para gerenciamento de memória.
-3. **Quais são as alternativas ao Aspose.Slides for .NET para automação do PowerPoint?**
-   - Bibliotecas como o OpenXML SDK oferecem funcionalidades semelhantes, mas exigem mais manuseio manual.
-4. **Como aplico estilos diferentes a células específicas?**
-   - Use lógica condicional dentro do seu loop para definir propriedades com base no conteúdo ou na posição da célula.
-5. **É possível exportar essas apresentações para PDF?**
-   - Sim, o Aspose.Slides fornece métodos para converter arquivos do PowerPoint para o formato PDF.
+
+**Como posso personalizar as cores das bordas dinamicamente?**  
+Usar `Color.FromArgb()` para definir bordas com base na entrada do usuário ou nas condições de dados.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, gerenciando recursos e usando as melhores práticas para gerenciamento de memória.
+
+**Quais são as alternativas ao Aspose.Slides for .NET para automação do PowerPoint?**  
+Bibliotecas como o OpenXML SDK oferecem funcionalidades semelhantes, mas exigem mais manuseio manual.
+
+**Como aplico estilos diferentes a células específicas?**  
+Use lógica condicional dentro do seu loop para definir propriedades com base no conteúdo ou na posição da célula.
+
+**É possível exportar essas apresentações para PDF?**  
+Sim, o Aspose.Slides fornece métodos para converter arquivos do PowerPoint para o formato PDF.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

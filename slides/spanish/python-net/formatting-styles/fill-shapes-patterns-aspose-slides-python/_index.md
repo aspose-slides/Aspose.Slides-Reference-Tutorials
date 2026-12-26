@@ -127,16 +127,21 @@ Ya has aprendido a rellenar formas con patrones usando Aspose.Slides para Python
 Te animamos a aplicar estas habilidades en tu próximo proyecto y a ver cuánto más impactantes pueden ser tus presentaciones. ¡Feliz programación!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Slides en Windows y Mac?**
-   - Sí, es compatible con varias plataformas.
-2. **¿Cuáles son los mejores estilos de patrones para facilitar la legibilidad?**
-   - Los patrones claros como enrejados o rayas simples funcionan bien para mantener la claridad.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Divídalos en segmentos más pequeños cuando sea posible y optimice el uso de recursos.
-4. **¿Existe un límite en la cantidad de formas que puedo rellenar con patrones?**
-   - El rendimiento puede degradarse con el uso excesivo, por lo que el equilibrio es clave.
-5. **¿Puedo exportar mi presentación a otros formatos que no sean PPTX?**
-   - Sí, Aspose.Slides admite varios formatos como PDF e imágenes.
+
+**¿Puedo usar Aspose.Slides en Windows y Mac?**  
+Sí, es compatible con varias plataformas.
+
+**¿Cuáles son los mejores estilos de patrones para facilitar la legibilidad?**  
+Los patrones claros como enrejados o rayas simples funcionan bien para mantener la claridad.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Divídalos en segmentos más pequeños cuando sea posible y optimice el uso de recursos.
+
+**¿Existe un límite en la cantidad de formas que puedo rellenar con patrones?**  
+El rendimiento puede degradarse con el uso excesivo, por lo que el equilibrio es clave.
+
+**¿Puedo exportar mi presentación a otros formatos que no sean PPTX?**  
+Sí, Aspose.Slides admite varios formatos como PDF e imágenes.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

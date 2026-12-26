@@ -177,20 +177,20 @@ In dieser Anleitung haben wir die Erstellung benutzerdefinierter Folienlayouts m
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
 
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, mit Einschränkungen. Für erweiterte Funktionen können Sie eine temporäre oder Volllizenz erwerben.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, mit Einschränkungen. Für erweiterte Funktionen können Sie eine temporäre oder Volllizenz erwerben.
 
-3. **Welche Arten von Platzhaltern kann ich hinzufügen?**
-   - Es stehen Platzhalter für Inhalte, Text (vertikal), Diagramme und Tabellen zur Verfügung.
+**Welche Arten von Platzhaltern kann ich hinzufügen?**  
+Es stehen Platzhalter für Inhalte, Text (vertikal), Diagramme und Tabellen zur Verfügung.
 
-4. **Wie speichere ich meine Präsentation in verschiedenen Formaten?**
-   - Verwenden `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` um das Format anzugeben.
+**Wie speichere ich meine Präsentation in verschiedenen Formaten?**  
+Verwenden `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` um das Format anzugeben.
 
-5. **Wo finde ich eine ausführlichere Dokumentation zu Aspose.Slides für Python?**
-   - Besuchen [Asposes Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und API-Referenzen.
+**Wo finde ich eine ausführlichere Dokumentation zu Aspose.Slides für Python?**  
+Besuchen [Asposes Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

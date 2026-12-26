@@ -190,20 +190,20 @@ Du har nu bemästrat hur man laddar, bläddrar i, ändrar och sparar presentatio
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag undantag när jag laddar en presentation?**
-   - Använd try-catch-block för att hantera IO-relaterade undantag och säkerställa korrekta felmeddelanden för felsökning.
+**Hur hanterar jag undantag när jag laddar en presentation?**  
+Använd try-catch-block för att hantera IO-relaterade undantag och säkerställa korrekta felmeddelanden för felsökning.
 
-2. **Kan Aspose.Slides redigera andra filformat förutom PowerPoint?**
-   - Ja, den stöder olika format som PDF, TIFF och HTML bland andra.
+**Kan Aspose.Slides redigera andra filformat förutom PowerPoint?**  
+Ja, den stöder olika format som PDF, TIFF och HTML bland andra.
 
-3. **Vilka licensalternativ finns det för Aspose.Slides?**
-   - Du kan börja med en gratis provlicens eller begära en tillfällig för utvärderingsändamål.
+**Vilka licensalternativ finns det för Aspose.Slides?**  
+Du kan börja med en gratis provlicens eller begära en tillfällig för utvärderingsändamål.
 
-4. **Hur säkerställer jag att mitt program körs effektivt med stora presentationer?**
-   - Använd effektiva loopkonstruktioner och kassera objekt snabbt för att hantera minnesanvändningen effektivt.
+**Hur säkerställer jag att mitt program körs effektivt med stora presentationer?**  
+Använd effektiva loopkonstruktioner och kassera objekt snabbt för att hantera minnesanvändningen effektivt.
 
-5. **Är det möjligt att integrera Aspose.Slides i en molnbaserad Java-applikation?**
-   - Ja, genom att konfigurera biblioteket i din serverkod kan du utnyttja dess funktioner i molnmiljöer.
+**Är det möjligt att integrera Aspose.Slides i en molnbaserad Java-applikation?**  
+Ja, genom att konfigurera biblioteket i din serverkod kan du utnyttja dess funktioner i molnmiljöer.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

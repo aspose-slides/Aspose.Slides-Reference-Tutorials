@@ -127,16 +127,21 @@ Bây giờ bạn đã học cách tô hình dạng bằng các mẫu bằng Aspo
 Chúng tôi khuyến khích bạn áp dụng những kỹ năng này vào dự án tiếp theo của mình và xem bài thuyết trình của bạn có thể có sức ảnh hưởng lớn đến mức nào. Chúc bạn lập trình vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides trên Windows và Mac không?**
-   - Có, nó tương thích với nhiều nền tảng.
-2. **Kiểu mẫu nào là tốt nhất để dễ đọc?**
-   - Các họa tiết nhẹ như lưới mắt cáo hoặc sọc đơn giản có tác dụng duy trì độ rõ nét.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Chia chúng thành các phân đoạn nhỏ hơn khi có thể và tối ưu hóa việc sử dụng tài nguyên.
-4. **Có giới hạn về số lượng hình dạng mà tôi có thể tô bằng hoa văn không?**
-   - Hiệu suất có thể giảm sút khi sử dụng quá mức, do đó sự cân bằng là rất quan trọng.
-5. **Tôi có thể xuất bản bài thuyết trình của mình sang các định dạng khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF và hình ảnh.
+
+**Tôi có thể sử dụng Aspose.Slides trên Windows và Mac không?**  
+Có, nó tương thích với nhiều nền tảng.
+
+**Kiểu mẫu nào là tốt nhất để dễ đọc?**  
+Các họa tiết nhẹ như lưới mắt cáo hoặc sọc đơn giản có tác dụng duy trì độ rõ nét.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Chia chúng thành các phân đoạn nhỏ hơn khi có thể và tối ưu hóa việc sử dụng tài nguyên.
+
+**Có giới hạn về số lượng hình dạng mà tôi có thể tô bằng hoa văn không?**  
+Hiệu suất có thể giảm sút khi sử dụng quá mức, do đó sự cân bằng là rất quan trọng.
+
+**Tôi có thể xuất bản bài thuyết trình của mình sang các định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF và hình ảnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

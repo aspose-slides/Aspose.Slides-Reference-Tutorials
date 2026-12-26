@@ -155,20 +155,20 @@ Aspose.Slides를 사용할 때 성능을 최적화하는 것은 애플리케이�
 
 ## FAQ 섹션
 
-1. **슬라이드에 여러 개의 표를 어떻게 처리하나요?**
-   - 필요에 따라 각 테이블을 처리하면서 표시된 대로 모든 모양을 반복합니다.
+**슬라이드에 여러 개의 표를 어떻게 처리하나요?**  
+필요에 따라 각 테이블을 처리하면서 표시된 대로 모든 모양을 반복합니다.
 
-2. **Aspose.Slides는 프레젠테이션 내의 차트를 업데이트할 수 있나요?**
-   - 네, Aspose.Slides는 차트 데이터를 프로그래밍 방식으로 업데이트하는 것을 지원합니다.
+**Aspose.Slides는 프레젠테이션 내의 차트를 업데이트할 수 있나요?**  
+네, Aspose.Slides는 차트 데이터를 프로그래밍 방식으로 업데이트하는 것을 지원합니다.
 
-3. **Aspose.Slides를 사용하여 두 개의 PowerPoint 파일을 병합할 수 있나요?**
-   - 물론입니다! 한 프레젠테이션의 슬라이드를 다른 프레젠테이션에 첨부할 수 있습니다.
+**Aspose.Slides를 사용하여 두 개의 PowerPoint 파일을 병합할 수 있나요?**  
+물론입니다! 한 프레젠테이션의 슬라이드를 다른 프레젠테이션에 첨부할 수 있습니다.
 
-4. **Aspose.Slides를 사용할 때 리소스 누수가 발생하면 어떻게 해야 하나요?**
-   - 모든 것을 닫아야 합니다. `Presentation` 사용 후 객체를 호출하여 `dispose()` 방법.
+**Aspose.Slides를 사용할 때 리소스 누수가 발생하면 어떻게 해야 하나요?**  
+모든 것을 닫아야 합니다. `Presentation` 사용 후 객체를 호출하여 `dispose()` 방법.
 
-5. **Java로 PowerPoint 표를 다루는 더 많은 예는 어디에서 찾을 수 있나요?**
-   - 확인해 보세요 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
+**Java로 PowerPoint 표를 다루는 더 많은 예는 어디에서 찾을 수 있나요?**  
+확인해 보세요 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
 
 ## 자원
 

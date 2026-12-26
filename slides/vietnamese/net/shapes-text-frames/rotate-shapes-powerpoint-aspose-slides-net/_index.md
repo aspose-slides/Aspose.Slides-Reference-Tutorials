@@ -134,20 +134,20 @@ Các bước tiếp theo bao gồm tìm hiểu sâu hơn về các tính năng m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể xoay các hình dạng khác ngoài hình chữ nhật không?**
-   Có, áp dụng cùng một logic xoay cho bất kỳ hình dạng tự động nào được Aspose.Slides hỗ trợ.
+**Tôi có thể xoay các hình dạng khác ngoài hình chữ nhật không?**  
+Có, áp dụng cùng một logic xoay cho bất kỳ hình dạng tự động nào được Aspose.Slides hỗ trợ.
 
-2. **Phải làm sao nếu tệp thuyết trình của tôi không được lưu đúng cách?**
-   Đảm bảo rằng của bạn `dataDir` đường dẫn chính xác và có thể truy cập được.
+**Phải làm sao nếu tệp thuyết trình của tôi không được lưu đúng cách?**  
+Đảm bảo rằng của bạn `dataDir` đường dẫn chính xác và có thể truy cập được.
 
-3. **Làm thế nào để xoay một hình dạng theo một góc tùy ý?**
-   Đặt `Rotation` tính chất theo bất kỳ giá trị mong muốn nào tính theo độ.
+**Làm thế nào để xoay một hình dạng theo một góc tùy ý?**  
+Đặt `Rotation` tính chất theo bất kỳ giá trị mong muốn nào tính theo độ.
 
-4. **Aspose.Slides cho .NET có phù hợp cho các bài thuyết trình lớn không?**
-   Có, nhưng hãy cân nhắc các kỹ thuật tối ưu hóa hiệu suất đã đề cập trước đó.
+**Aspose.Slides cho .NET có phù hợp cho các bài thuyết trình lớn không?**  
+Có, nhưng hãy cân nhắc các kỹ thuật tối ưu hóa hiệu suất đã đề cập trước đó.
 
-5. **Có những giải pháp thay thế nào cho Aspose.Slides?**
-   Các thư viện như OpenXML SDK hoặc Microsoft Interop cũng có thể thao tác với các tệp PowerPoint bằng nhiều cách tiếp cận và thiết lập khác nhau.
+**Có những giải pháp thay thế nào cho Aspose.Slides?**  
+Các thư viện như OpenXML SDK hoặc Microsoft Interop cũng có thể thao tác với các tệp PowerPoint bằng nhiều cách tiếp cận và thiết lập khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

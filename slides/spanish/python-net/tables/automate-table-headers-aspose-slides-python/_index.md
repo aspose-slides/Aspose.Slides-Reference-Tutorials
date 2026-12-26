@@ -135,16 +135,20 @@ Explora más funcionalidades de Aspose.Slides para mejorar tus habilidades de au
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Es una biblioteca que permite manipular presentaciones de PowerPoint mediante programación.
-2. **¿Puedo usar este script con diferentes versiones de archivos de PowerPoint?**
-   - Sí, siempre que el formato del archivo sea compatible con Aspose.Slides.
-3. **¿Qué pasa si mi tabla no tiene encabezados?**
-   - El script establecerá la primera fila como encabezado en función de su posición.
-4. **¿Cómo manejo múltiples diapositivas con tablas?**
-   - Modifique el script para iterar a través de todas las diapositivas de la presentación.
-5. **¿Existen limitaciones para utilizar Aspose.Slides para Python?**
-   - Consulte la documentación oficial para conocer casos de uso y limitaciones específicos.
+**¿Qué es Aspose.Slides para Python?**  
+Es una biblioteca que permite manipular presentaciones de PowerPoint mediante programación.
+
+**¿Puedo usar este script con diferentes versiones de archivos de PowerPoint?**  
+Sí, siempre que el formato del archivo sea compatible con Aspose.Slides.
+
+**¿Qué pasa si mi tabla no tiene encabezados?**  
+El script establecerá la primera fila como encabezado en función de su posición.
+
+**¿Cómo manejo múltiples diapositivas con tablas?**  
+Modifique el script para iterar a través de todas las diapositivas de la presentación.
+
+**¿Existen limitaciones para utilizar Aspose.Slides para Python?**  
+Consulte la documentación oficial para conocer casos de uso y limitaciones específicos.
 
 ## Recursos
 

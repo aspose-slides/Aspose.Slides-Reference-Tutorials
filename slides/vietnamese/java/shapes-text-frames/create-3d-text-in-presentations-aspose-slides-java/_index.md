@@ -185,20 +185,20 @@ Khám phá các tính năng bổ sung trong [Tài liệu Aspose.Slides](https://
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng Java.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng Java.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**
-   - Thêm sự phụ thuộc vào bạn `pom.xml` tập tin như được hiển thị trong phần thiết lập ở trên.
+**Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**  
+Thêm sự phụ thuộc vào bạn `pom.xml` tập tin như được hiển thị trong phần thiết lập ở trên.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ cho các tính năng nâng cao.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ cho các tính năng nâng cao.
 
-4. **Mục đích của hiệu ứng 3D trong bài thuyết trình là gì?**
-   - Để thêm chiều sâu và sự thú vị về mặt thị giác cho các slide của bạn, khiến chúng hấp dẫn hơn.
+**Mục đích của hiệu ứng 3D trong bài thuyết trình là gì?**  
+Để thêm chiều sâu và sự thú vị về mặt thị giác cho các slide của bạn, khiến chúng hấp dẫn hơn.
 
-5. **Làm thế nào để lưu bài thuyết trình của tôi dưới dạng hình ảnh?**
-   - Sử dụng `save` phương pháp trên một đối tượng slide có định dạng mong muốn.
+**Làm thế nào để lưu bài thuyết trình của tôi dưới dạng hình ảnh?**  
+Sử dụng `save` phương pháp trên một đối tượng slide có định dạng mong muốn.
 
 ## Khuyến nghị từ khóa
 - "Aspose.Slides cho Java"

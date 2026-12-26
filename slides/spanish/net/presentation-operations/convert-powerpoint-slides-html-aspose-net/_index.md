@@ -180,16 +180,20 @@ Siguiendo esta guía, ha aprendido a convertir eficazmente diapositivas de Power
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos grandes de PowerPoint?**
-   - Considere optimizar el contenido de la diapositiva antes de la conversión o utilizar técnicas de procesamiento por lotes.
-2. **¿Puedo convertir diapositivas con elementos multimedia?**
-   - Sí, Aspose.Slides admite contenido multimedia; asegúrese de que su salida HTML pueda reproducirlo correctamente.
-3. **¿Cuál es la mejor manera de administrar las licencias para Aspose.Slides?**
-   - Utilice licencias temporales durante el desarrollo y compre una licencia completa para entornos de producción.
-4. **¿Cómo puedo solucionar errores de conversión?**
-   - Verifique los registros de errores, asegúrese de que las rutas de los archivos sean correctas y verifique que su entorno cumpla con todos los requisitos.
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Sí, visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+**¿Cómo manejo archivos grandes de PowerPoint?**  
+Considere optimizar el contenido de la diapositiva antes de la conversión o utilizar técnicas de procesamiento por lotes.
+
+**¿Puedo convertir diapositivas con elementos multimedia?**  
+Sí, Aspose.Slides admite contenido multimedia; asegúrese de que su salida HTML pueda reproducirlo correctamente.
+
+**¿Cuál es la mejor manera de administrar las licencias para Aspose.Slides?**  
+Utilice licencias temporales durante el desarrollo y compre una licencia completa para entornos de producción.
+
+**¿Cómo puedo solucionar errores de conversión?**  
+Verifique los registros de errores, asegúrese de que las rutas de los archivos sean correctas y verifique que su entorno cumpla con todos los requisitos.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 
 ## Recursos
 - Documentación: [Documentos .NET de Aspose Slides](https://reference.aspose.com/slides/net/)

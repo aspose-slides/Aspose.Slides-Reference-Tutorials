@@ -156,20 +156,20 @@ Pronti a migliorare la vostra presentazione? Provate a implementare queste tecni
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per .NET?**
-   - Utilizzare .NET CLI, Package Manager o NuGet UI come descritto sopra.
+**Come faccio a installare Aspose.Slides per .NET?**  
+Utilizzare .NET CLI, Package Manager o NuGet UI come descritto sopra.
 
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, ma con delle limitazioni. Valuta l'acquisto di una licenza temporanea o completa per un accesso illimitato.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con delle limitazioni. Valuta l'acquisto di una licenza temporanea o completa per un accesso illimitato.
 
-3. **Quali sono le opzioni di allineamento del testo in Aspose.Slides?**
-   - Oltre all'allineamento centrale, è possibile impostare l'allineamento del testo a sinistra, a destra o giustificato utilizzando `TextAlignment`.
+**Quali sono le opzioni di allineamento del testo in Aspose.Slides?**  
+Oltre all'allineamento centrale, è possibile impostare l'allineamento del testo a sinistra, a destra o giustificato utilizzando `TextAlignment`.
 
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Elaborare le diapositive in modo incrementale ed eliminare prontamente gli oggetti per gestire in modo efficace l'utilizzo della memoria.
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Elaborare le diapositive in modo incrementale ed eliminare prontamente gli oggetti per gestire in modo efficace l'utilizzo della memoria.
 
-5. **Dove posso trovare altre risorse su Aspose.Slides?**
-   - Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide e supporto completi.
+**Dove posso trovare altre risorse su Aspose.Slides?**  
+Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/slides/net/) per guide e supporto completi.
 
 ## Risorse
 

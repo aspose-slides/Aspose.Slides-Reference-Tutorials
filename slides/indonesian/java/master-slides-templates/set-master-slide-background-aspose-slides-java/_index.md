@@ -147,16 +147,20 @@ Siap untuk meningkatkan presentasi Anda? Mulailah menerapkan langkah-langkah ini
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang tangguh untuk mengelola berkas PowerPoint secara terprogram dalam aplikasi Java.
-2. **Bisakah saya mengatur gambar latar belakang sebagai pengganti warna?**
-   - Ya, Aspose.Slides mendukung pengaturan gambar sebagai latar belakang slide melalui metode tambahan.
-3. **Bagaimana cara menerapkan perubahan pada semua slide secara otomatis?**
-   - Dengan memodifikasi slide utama, perubahan diterapkan ke semua slide terkait secara otomatis.
-4. **Apakah ada dukungan untuk versi JDK yang berbeda?**
-   - Periksa kompatibilitas pada [Halaman rilis Aspose.Slides](https://releases.aspose.com/slides/java/).
-5. **Bagaimana jika saya mengalami kesalahan selama pengaturan?**
-   - Pastikan semua dependensi terpasang dengan benar dan jalur disiapkan dengan benar.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang tangguh untuk mengelola berkas PowerPoint secara terprogram dalam aplikasi Java.
+
+**Bisakah saya mengatur gambar latar belakang sebagai pengganti warna?**  
+Ya, Aspose.Slides mendukung pengaturan gambar sebagai latar belakang slide melalui metode tambahan.
+
+**Bagaimana cara menerapkan perubahan pada semua slide secara otomatis?**  
+Dengan memodifikasi slide utama, perubahan diterapkan ke semua slide terkait secara otomatis.
+
+**Apakah ada dukungan untuk versi JDK yang berbeda?**  
+Periksa kompatibilitas pada [Halaman rilis Aspose.Slides](https://releases.aspose.com/slides/java/).
+
+**Bagaimana jika saya mengalami kesalahan selama pengaturan?**  
+Pastikan semua dependensi terpasang dengan benar dan jalur disiapkan dengan benar.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi lebih lanjut tentang fitur Aspose.Slides di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).

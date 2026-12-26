@@ -117,16 +117,21 @@ Az Aspose.Slides for .NET használatával frissített prezentációs tulajdonsá
 - Integrálja ezt a funkciót nagyobb alkalmazásokba.
 
 ## GYIK szekció
-1. **Frissíthetem egy PPTX fájl tulajdonságait mentés nélkül?**
-   - A tulajdonságok frissülnek a memóriában, de a módosításokat menteni kell a megőrzéshez.
-2. **Van-e korlátozás arra vonatkozóan, hogy hány prezentációt dolgozhatok fel egyszerre?**
-   - A korlát a rendszer erőforrásaitól és az alkalmazás felépítésétől függ.
-3. **Mi történik, ha a prezentációs fájl meg van nyitva feldolgozás közben?**
-   - A hozzáférés sikertelen lesz; a tulajdonságok frissítése előtt győződjön meg arról, hogy a fájlok be vannak zárva.
-4. **Hogyan kezeljem a hibákat az Aspose.Slides műveletekben?**
-   - Használj try-catch blokkokat a kivételek hatékony kezeléséhez.
-5. **Használhatom ezt a funkciót más szoftverekkel létrehozott prezentációkkal?**
-   - Igen, az Aspose.Slides támogatja a különféle forrásokból származó PPTX fájlokat.
+
+**Frissíthetem egy PPTX fájl tulajdonságait mentés nélkül?**  
+A tulajdonságok frissülnek a memóriában, de a módosításokat menteni kell a megőrzéshez.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány prezentációt dolgozhatok fel egyszerre?**  
+A korlát a rendszer erőforrásaitól és az alkalmazás felépítésétől függ.
+
+**Mi történik, ha a prezentációs fájl meg van nyitva feldolgozás közben?**  
+A hozzáférés sikertelen lesz; a tulajdonságok frissítése előtt győződjön meg arról, hogy a fájlok be vannak zárva.
+
+**Hogyan kezeljem a hibákat az Aspose.Slides műveletekben?**  
+Használj try-catch blokkokat a kivételek hatékony kezeléséhez.
+
+**Használhatom ezt a funkciót más szoftverekkel létrehozott prezentációkkal?**  
+Igen, az Aspose.Slides támogatja a különféle forrásokból származó PPTX fájlokat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

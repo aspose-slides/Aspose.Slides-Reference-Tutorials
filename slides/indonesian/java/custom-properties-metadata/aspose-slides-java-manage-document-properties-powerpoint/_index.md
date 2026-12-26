@@ -122,16 +122,22 @@ Untuk memastikan kinerja yang optimal:
 Anda kini telah menguasai cara menambahkan, mengakses, dan menghapus properti dokumen kustom di PowerPoint menggunakan Aspose.Slides untuk Java. Keterampilan ini akan membantu Anda mengelola metadata presentasi secara efektif, meningkatkan kemampuan Anda untuk menyampaikan konten yang disesuaikan.
 Langkah selanjutnya? Bereksperimenlah dengan mengintegrasikan teknik-teknik ini ke dalam proyek Anda atau jelajahi lebih banyak fitur Aspose.Slides untuk Java. Selamat membuat kode!
 ## Bagian FAQ
-1. **Bisakah saya menambahkan properti non-string?**
-   - Ya, Aspose.Slides mendukung berbagai tipe data termasuk integer dan string.
-2. **Apa yang terjadi jika properti khusus sudah ada?**
-   - Properti yang ada akan ditimpa dengan nilai baru yang Anda tetapkan.
-3. **Bagaimana cara menangani presentasi besar?**
-   - Optimalkan dengan mengurangi properti yang tidak diperlukan dan kelola memori secara efektif.
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk akses fitur lengkap.
-5. **Bisakah saya mengintegrasikan ini dengan sistem lain?**
-   - Ya, properti kustom dapat digunakan sebagai titik integrasi dengan solusi perangkat lunak lainnya.
+
+**Bisakah saya menambahkan properti non-string?**  
+Ya, Aspose.Slides mendukung berbagai tipe data termasuk integer dan string.
+
+**Apa yang terjadi jika properti khusus sudah ada?**  
+Properti yang ada akan ditimpa dengan nilai baru yang Anda tetapkan.
+
+**Bagaimana cara menangani presentasi besar?**  
+Optimalkan dengan mengurangi properti yang tidak diperlukan dan kelola memori secara efektif.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk akses fitur lengkap.
+
+**Bisakah saya mengintegrasikan ini dengan sistem lain?**  
+Ya, properti kustom dapat digunakan sebagai titik integrasi dengan solusi perangkat lunak lainnya.
+
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh:** [Rilis Aspose.Slides Terbaru](https://releases.aspose.com/slides/java/)

@@ -135,20 +135,21 @@ PowerPoint slaytlarında medya denetimlerini açıp kapatma becerisinde ustalaş
 Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET ne için kullanılır?**
-   - Aspose.Slides for .NET, PowerPoint dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphanedir ve geliştiricilerin slaytlar oluşturmasına ve düzenlemesine olanak tanır.
 
-2. **Aspose.Slides'ı kullanarak sunumumda medya denetimlerini nasıl etkinleştirebilirim?**
-   - Ayarla `ShowMediaControls` mülkiyeti `SlideShowSettings` ile `true`.
+**Aspose.Slides for .NET ne için kullanılır?**  
+Aspose.Slides for .NET, PowerPoint dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphanedir ve geliştiricilerin slaytlar oluşturmasına ve düzenlemesine olanak tanır.
 
-3. **Medya kontrollerini etkinleştirdikten sonra devre dışı bırakabilir miyim?**
-   - Evet, basitçe ayarlayın `ShowMediaControls` ile `false` onları gizlemek istediğinizde.
+**Aspose.Slides'ı kullanarak sunumumda medya denetimlerini nasıl etkinleştirebilirim?**  
+Ayarla `ShowMediaControls` mülkiyeti `SlideShowSettings` ile `true`.
 
-4. **Aspose.Slides kullanırken performans açısından hangi hususlara dikkat edilmelidir?**
-   - .NET uygulamanızda sunum boyutunuzu optimize edin ve kaynakları verimli bir şekilde yönetin.
+**Medya kontrollerini etkinleştirdikten sonra devre dışı bırakabilir miyim?**  
+Evet, basitçe ayarlayın `ShowMediaControls` ile `false` onları gizlemek istediğinizde.
 
-5. **Aspose.Slides for .NET hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/).
+**Aspose.Slides kullanırken performans açısından hangi hususlara dikkat edilmelidir?**  
+.NET uygulamanızda sunum boyutunuzu optimize edin ve kaynakları verimli bir şekilde yönetin.
+
+**Aspose.Slides for .NET hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -134,16 +134,21 @@ Para un rendimiento óptimo, tenga en cuenta estos consejos:
 Clonar diapositivas con Aspose.Slides para .NET es una técnica eficaz para mejorar tu productividad. Siguiendo esta guía, podrás integrar esta funcionalidad sin problemas en tus proyectos y explorar otras funciones de Aspose.Slides. ¿Listo para empezar a clonar? ¡Implementa estos pasos en tu próximo proyecto de presentación!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**
-   - Se requiere un entorno de desarrollo .NET compatible.
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Optimice el uso de la memoria eliminando objetos y considere procesar diapositivas en lotes.
-3. **¿Puedo clonar varias diapositivas a la vez?**
-   - Sí, itere a través de la colección de diapositivas para clonar varias diapositivas.
-4. **¿Qué pasa si mi diapositiva clonada necesita personalización?**
-   - Modifique la diapositiva después de clonarla utilizando las ricas funciones de API de Aspose.Slides.
-5. **¿Hay soporte para diferentes formatos de presentación?**
-   - Aspose.Slides admite una variedad de formatos, incluidos PPTX y PDF.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**  
+Se requiere un entorno de desarrollo .NET compatible.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Optimice el uso de la memoria eliminando objetos y considere procesar diapositivas en lotes.
+
+**¿Puedo clonar varias diapositivas a la vez?**  
+Sí, itere a través de la colección de diapositivas para clonar varias diapositivas.
+
+**¿Qué pasa si mi diapositiva clonada necesita personalización?**  
+Modifique la diapositiva después de clonarla utilizando las ricas funciones de API de Aspose.Slides.
+
+**¿Hay soporte para diferentes formatos de presentación?**  
+Aspose.Slides admite una variedad de formatos, incluidos PPTX y PDF.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

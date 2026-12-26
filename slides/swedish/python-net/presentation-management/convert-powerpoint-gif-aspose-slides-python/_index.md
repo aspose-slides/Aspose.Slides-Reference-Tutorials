@@ -118,16 +118,21 @@ Du har nu bemästrat hur man konverterar PowerPoint-presentationer till animerad
 Nästa steg inkluderar att utforska fler funktioner i Aspose.Slides eller integrera den här funktionen med andra system du använder. Försök att implementera din egen lösning och se hur den kan förändra hur du hanterar presentationer!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek för att hantera PowerPoint-presentationer programmatiskt.
-2. **Kan jag anpassa bildfrekvensen för min GIF?**
-   - Ja, genom att ställa in `gif_options.transition_fps`.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera inställningarna och se till att ditt system har tillräckliga resurser.
-4. **Vilka är några användningsområden för den här konverteringsfunktionen?**
-   - Skapande av marknadsföringsinnehåll, utbildningsmaterial, produktdemonstrationer.
-5. **Var kan jag hitta mer information om Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
+
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+
+**Kan jag anpassa bildfrekvensen för min GIF?**  
+Ja, genom att ställa in `gif_options.transition_fps`.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera inställningarna och se till att ditt system har tillräckliga resurser.
+
+**Vilka är några användningsområden för den här konverteringsfunktionen?**  
+Skapande av marknadsföringsinnehåll, utbildningsmaterial, produktdemonstrationer.
+
+**Var kan jag hitta mer information om Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/)

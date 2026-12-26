@@ -134,20 +134,20 @@ Gotowy, aby przenieść swoje umiejętności automatyzacji PowerPoint na wyższy
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
 
-2. **Czy mogę używać Aspose.Slides z innymi językami programowania?**
-   - Tak, obsługuje wiele platform, w tym Java, C++ i inne.
+**Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+Tak, obsługuje wiele platform, w tym Java, C++ i inne.
 
-3. **Jak wydajnie obsługiwać duże pliki prezentacji?**
-   - Skorzystaj z zalecanych wskazówek dotyczących wydajności, aby zarządzać wykorzystaniem pamięci i optymalizować czas przetwarzania.
+**Jak wydajnie obsługiwać duże pliki prezentacji?**  
+Skorzystaj z zalecanych wskazówek dotyczących wydajności, aby zarządzać wykorzystaniem pamięci i optymalizować czas przetwarzania.
 
-4. **Jakie układy SmartArt są dostępne w Aspose.Slides?**
-   - Do różnych potrzeb projektowych można wykorzystać różnorodne układy, takie jak BasicCycle, BlockList itp.
+**Jakie układy SmartArt są dostępne w Aspose.Slides?**  
+Do różnych potrzeb projektowych można wykorzystać różnorodne układy, takie jak BasicCycle, BlockList itp.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) i fora, gdzie możesz uzyskać dalszą pomoc.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) i fora, gdzie możesz uzyskać dalszą pomoc.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

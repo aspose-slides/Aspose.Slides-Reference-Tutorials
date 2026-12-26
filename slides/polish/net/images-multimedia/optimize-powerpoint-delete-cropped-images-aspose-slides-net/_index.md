@@ -135,16 +135,20 @@ Teraz wiesz, jak skutecznie usuwać przycięte obszary obrazu z prezentacji Powe
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programowe zarządzanie plikami PowerPoint w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, możesz pobrać bezpłatną wersję próbną, aby przetestować jej funkcje, ale pliki wyjściowe będą opatrzone znakami wodnymi.
-3. **Jak usunąć znak wodny z prezentacji?**
-   - Kup lub uzyskaj tymczasową licencję do użytku komercyjnego, która usuwa znaki wodne.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje różne wersje .NET; szczegóły można znaleźć w oficjalnej dokumentacji.
-5. **Co powinienem zrobić, jeśli `DeletePictureCroppedAreas` zwraca null?**
-   - Upewnij się, że kształt jest prawidłowy `IPictureFrame` i że istnieją obszary przycięte, które należy usunąć.
+**Czym jest Aspose.Slides dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programowe zarządzanie plikami PowerPoint w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, możesz pobrać bezpłatną wersję próbną, aby przetestować jej funkcje, ale pliki wyjściowe będą opatrzone znakami wodnymi.
+
+**Jak usunąć znak wodny z prezentacji?**  
+Kup lub uzyskaj tymczasową licencję do użytku komercyjnego, która usuwa znaki wodne.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje różne wersje .NET; szczegóły można znaleźć w oficjalnej dokumentacji.
+
+**Co powinienem zrobić, jeśli `DeletePictureCroppedAreas` zwraca null?**  
+Upewnij się, że kształt jest prawidłowy `IPictureFrame` i że istnieją obszary przycięte, które należy usunąć.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

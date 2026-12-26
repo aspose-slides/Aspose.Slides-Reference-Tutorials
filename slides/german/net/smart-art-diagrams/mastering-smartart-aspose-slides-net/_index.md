@@ -127,16 +127,21 @@ Experimentieren Sie weiter, indem Sie andere Layouttypen ausprobieren und das Er
 Warum setzen Sie diese Techniken nicht in Ihrer nächsten Präsentation ein? Teilen Sie uns Ihre Ergebnisse oder Ihre Herausforderungen mit – wir freuen uns auf Ihre Rückmeldung!
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen den Layouts „BasicBlockList“ und „BasicProcess“?**
-   - `BasicBlockList` ist ideal für einfache Aufzählungspunkte, während `BasicProcess` eignet sich für schrittweise Prozesse.
-2. **Kann ich SmartArt-Farben mit Aspose.Slides ändern?**
-   - Ja, Sie können Farben über die Eigenschaften des SmartArt-Objekts anpassen.
-3. **Wie stelle ich eine optimale Leistung bei der Arbeit mit großen Präsentationen sicher?**
-   - Entsorgen Sie Objekte ordnungsgemäß und überwachen Sie die Speichernutzung, um die Effizienz aufrechtzuerhalten.
-4. **Ist für alle Verwendungen von Aspose.Slides eine Lizenz erforderlich?**
-   - Für die nicht testweise, kommerzielle Nutzung ist eine temporäre oder Volllizenz erforderlich.
-5. **Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung durch die Community und von offizieller Seite.
+
+**Was ist der Unterschied zwischen den Layouts „BasicBlockList“ und „BasicProcess“?**  
+`BasicBlockList` ist ideal für einfache Aufzählungspunkte, während `BasicProcess` eignet sich für schrittweise Prozesse.
+
+**Kann ich SmartArt-Farben mit Aspose.Slides ändern?**  
+Ja, Sie können Farben über die Eigenschaften des SmartArt-Objekts anpassen.
+
+**Wie stelle ich eine optimale Leistung bei der Arbeit mit großen Präsentationen sicher?**  
+Entsorgen Sie Objekte ordnungsgemäß und überwachen Sie die Speichernutzung, um die Effizienz aufrechtzuerhalten.
+
+**Ist für alle Verwendungen von Aspose.Slides eine Lizenz erforderlich?**  
+Für die nicht testweise, kommerzielle Nutzung ist eine temporäre oder Volllizenz erforderlich.
+
+**Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung durch die Community und von offizieller Seite.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/slides/net/

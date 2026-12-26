@@ -141,16 +141,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp vào dự án của bạn và
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?** 
-   Một thư viện mạnh mẽ cho phép các nhà phát triển quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể chỉ xóa những siêu liên kết cụ thể không?**
-   Có, sử dụng các phương pháp khác được cung cấp bởi `HyperlinkQueries` để nhắm mục tiêu vào các liên kết cụ thể.
-3. **Có giới hạn số lượng slide mà Aspose.Slides có thể xử lý không?**
-   Mặc dù không có giới hạn rõ ràng, hiệu suất có thể thay đổi đối với các bài thuyết trình rất lớn.
-4. **Tôi phải bắt đầu với những thao tác trình bày phức tạp hơn như thế nào?**
-   Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và ví dụ.
-5. **Tôi có thể hỏi ở đâu nếu gặp vấn đề?**
-   Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và nhà phát triển hỗ trợ.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể chỉ xóa những siêu liên kết cụ thể không?**  
+Có, sử dụng các phương pháp khác được cung cấp bởi `HyperlinkQueries` để nhắm mục tiêu vào các liên kết cụ thể.
+
+**Có giới hạn số lượng slide mà Aspose.Slides có thể xử lý không?**  
+Mặc dù không có giới hạn rõ ràng, hiệu suất có thể thay đổi đối với các bài thuyết trình rất lớn.
+
+**Tôi phải bắt đầu với những thao tác trình bày phức tạp hơn như thế nào?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và ví dụ.
+
+**Tôi có thể hỏi ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và nhà phát triển hỗ trợ.
 
 ## Tài nguyên
 

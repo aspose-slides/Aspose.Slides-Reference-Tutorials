@@ -100,16 +100,22 @@ Dalam tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Slides untuk P
 - Integrasikan Aspose.Slides dengan pustaka lain untuk solusi aplikasi yang komprehensif.
 Siap membawa penanganan presentasi Anda ke tingkat berikutnya? Mulailah bereksperimen dengan Aspose.Slides hari ini!
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Instal melalui pip: `pip install aspose.slides`.
-2. **Bisakah saya mengakses slide selain yang pertama?**
-   - Ya, gunakan indeks slide untuk mengakses slide tertentu (misalnya, `pres.slides[1]` untuk slide kedua).
-3. **Bagaimana jika jalur file presentasi saya salah?**
-   - Pastikan jalur berkas Anda benar dan dapat diakses; periksa kesalahan ketik atau masalah izin.
-4. **Bagaimana saya dapat mengoptimalkan kinerja saat menangani presentasi besar?**
-   - Proses slide secara batch, kelola sumber daya secara efisien menggunakan pengelola konteks, dan pantau kinerja aplikasi.
-5. **Di mana saya dapat menemukan dokumentasi Aspose.Slides tambahan?**
-   - Kunjungi situs resminya [Aspose.Slides untuk dokumentasi Python](https://reference.aspose.com/slides/python-net/) untuk panduan lebih rinci.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Instal melalui pip: `pip install aspose.slides`.
+
+**Bisakah saya mengakses slide selain yang pertama?**  
+Ya, gunakan indeks slide untuk mengakses slide tertentu (misalnya, `pres.slides[1]` untuk slide kedua).
+
+**Bagaimana jika jalur file presentasi saya salah?**  
+Pastikan jalur berkas Anda benar dan dapat diakses; periksa kesalahan ketik atau masalah izin.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menangani presentasi besar?**  
+Proses slide secara batch, kelola sumber daya secara efisien menggunakan pengelola konteks, dan pantau kinerja aplikasi.
+
+**Di mana saya dapat menemukan dokumentasi Aspose.Slides tambahan?**  
+Kunjungi situs resminya [Aspose.Slides untuk dokumentasi Python](https://reference.aspose.com/slides/python-net/) untuk panduan lebih rinci.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/python-net/)

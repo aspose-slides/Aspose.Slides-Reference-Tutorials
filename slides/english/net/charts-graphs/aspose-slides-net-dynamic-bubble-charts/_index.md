@@ -130,16 +130,21 @@ By following this tutorial, you've learned how to dynamically adjust bubble size
 Ready to take your presentation skills to the next level? Implement these techniques in your projects and see how they transform your data storytelling!
 
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - A comprehensive library for .NET that allows manipulation of PowerPoint presentations programmatically.
-2. **How do I change bubble sizes based on a different data property?**
-   - Use the `BubbleSizeRepresentationType` to switch between `Width`, `Height`, or `Volume`.
-3. **Can Aspose.Slides handle large datasets in charts?**
-   - Yes, but ensure efficient memory management and consider performance optimization techniques.
-4. **Is there a cost associated with using Aspose.Slides?**
-   - A free trial is available; purchase licenses for extended use.
-5. **Where can I find more resources on chart customization?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/net/) and explore community forums for tips and support.
+
+**What is Aspose.Slides?**  
+A comprehensive library for .NET that allows manipulation of PowerPoint presentations programmatically.
+
+**How do I change bubble sizes based on a different data property?**  
+Use the `BubbleSizeRepresentationType` to switch between `Width`, `Height`, or `Volume`.
+
+**Can Aspose.Slides handle large datasets in charts?**  
+Yes, but ensure efficient memory management and consider performance optimization techniques.
+
+**Is there a cost associated with using Aspose.Slides?**  
+A free trial is available; purchase licenses for extended use.
+
+**Where can I find more resources on chart customization?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/net/) and explore community forums for tips and support.
 
 ## Resources
 - **Documentation**: [Learn More Here](https://reference.aspose.com/slides/net/)

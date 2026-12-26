@@ -156,20 +156,20 @@ Prêt à améliorer vos présentations ? Essayez d'appliquer ces techniques à 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
 
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour un accès illimité.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour un accès illimité.
 
-3. **Quelles sont les options d’alignement du texte dans Aspose.Slides ?**
-   - Outre l'alignement central, vous pouvez définir le texte sur des alignements à gauche, à droite ou justifiés à l'aide de `TextAlignment`.
+**Quelles sont les options d’alignement du texte dans Aspose.Slides ?**  
+Outre l'alignement central, vous pouvez définir le texte sur des alignements à gauche, à droite ou justifiés à l'aide de `TextAlignment`.
 
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez les diapositives de manière incrémentielle et supprimez rapidement les objets pour gérer efficacement l'utilisation de la mémoire.
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez les diapositives de manière incrémentielle et supprimez rapidement les objets pour gérer efficacement l'utilisation de la mémoire.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides et une assistance complets.
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides et une assistance complets.
 
 ## Ressources
 

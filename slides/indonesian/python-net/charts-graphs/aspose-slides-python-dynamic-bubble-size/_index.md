@@ -142,16 +142,20 @@ Untuk menjelajahi lebih lanjut, selami [Dokumentasi Aspose.Slides](https://refer
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram dalam Python.
-2. **Bagaimana saya dapat menyesuaikan ukuran gelembung untuk mewakili tinggi, bukan lebar?**
-   Mengubah `BubbleSizeRepresentationType.WIDTH` ke `BubbleSizeRepresentationType.HEIGHT`.
-3. **Bisakah saya menggunakan Aspose.Slides dengan bahasa lain?**
-   Ya, ia mendukung berbagai lingkungan pemrograman termasuk .NET dan Java.
-4. **Apa keuntungan utama menggunakan Aspose.Slides?**
-   Memungkinkan otomatisasi dalam membuat, memodifikasi, dan mengekspor presentasi dengan mulus.
-5. **Apakah ada biaya untuk menggunakan Aspose.Slides untuk Python?**
-   Uji coba gratis tersedia; namun, penggunaan komersial memerlukan pembelian lisensi.
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram dalam Python.
+
+**Bagaimana saya dapat menyesuaikan ukuran gelembung untuk mewakili tinggi, bukan lebar?**  
+Mengubah `BubbleSizeRepresentationType.WIDTH` ke `BubbleSizeRepresentationType.HEIGHT`.
+
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa lain?**  
+Ya, ia mendukung berbagai lingkungan pemrograman termasuk .NET dan Java.
+
+**Apa keuntungan utama menggunakan Aspose.Slides?**  
+Memungkinkan otomatisasi dalam membuat, memodifikasi, dan mengekspor presentasi dengan mulus.
+
+**Apakah ada biaya untuk menggunakan Aspose.Slides untuk Python?**  
+Uji coba gratis tersedia; namun, penggunaan komersial memerlukan pembelian lisensi.
 
 ## Sumber daya
 

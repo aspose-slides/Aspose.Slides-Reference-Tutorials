@@ -135,20 +135,20 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides란 무엇인가요?**
-   - Python을 포함한 다양한 프로그래밍 언어로 PowerPoint 프레젠테이션을 조작할 수 있는 강력한 라이브러리입니다.
+**Aspose.Slides란 무엇인가요?**  
+Python을 포함한 다양한 프로그래밍 언어로 PowerPoint 프레젠테이션을 조작할 수 있는 강력한 라이브러리입니다.
 
-2. **모든 차트 유형에서 축 값을 추출할 수 있나요?**
-   - 네, Aspose.Slides가 지원하는 대부분의 차트 유형은 값 추출을 허용합니다.
+**모든 차트 유형에서 축 값을 추출할 수 있나요?**  
+네, Aspose.Slides가 지원하는 대부분의 차트 유형은 값 추출을 허용합니다.
 
-3. **Aspose.Slides를 프로덕션에 사용하려면 라이선스가 필요합니까?**
-   - 무료 체험판으로 시작할 수 있지만, 장기적이고 상업적으로 사용하려면 구매한 라이선스나 임시 라이선스가 필요합니다.
+**Aspose.Slides를 프로덕션에 사용하려면 라이선스가 필요합니까?**  
+무료 체험판으로 시작할 수 있지만, 장기적이고 상업적으로 사용하려면 구매한 라이선스나 임시 라이선스가 필요합니다.
 
-4. **Aspose.Slides를 어떻게 업데이트하나요?**
-   - pip를 사용하세요: `pip install --upgrade aspose.slides`.
+**Aspose.Slides를 어떻게 업데이트하나요?**  
+pip를 사용하세요: `pip install --upgrade aspose.slides`.
 
-5. **Aspose.Slides에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 공식을 확인하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
+**Aspose.Slides에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+공식을 확인하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - **선적 서류 비치:** [Python.NET용 Aspose Slides 문서](https://reference.aspose.com/slides/python-net/)

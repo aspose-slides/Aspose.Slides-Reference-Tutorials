@@ -125,20 +125,20 @@ Redo att testa det? Utforska resurserna nedan och börja implementera dina anpas
 
 ## FAQ-sektion
 
-1. **Kan jag använda vilket typsnitt som helst för konvertering?**
-   Ja, förutsatt att teckensnittet är installerat på ditt system eller tillgängligt i programkontexten.
+**Kan jag använda vilket typsnitt som helst för konvertering?**  
+Ja, förutsatt att teckensnittet är installerat på ditt system eller tillgängligt i programkontexten.
 
-2. **Vad händer om min konverterade HTML-fil inte visas korrekt?**
-   Se till att alla teckensnitt är korrekt inbäddade och att sökvägarna till resurserna är korrekta.
+**Vad händer om min konverterade HTML-fil inte visas korrekt?**  
+Se till att alla teckensnitt är korrekt inbäddade och att sökvägarna till resurserna är korrekta.
 
-3. **Hur hanterar jag stora presentationer under konvertering?**
-   Överväg att dela upp stora filer i mindre avsnitt för mer hanterbara konverteringar.
+**Hur hanterar jag stora presentationer under konvertering?**  
+Överväg att dela upp stora filer i mindre avsnitt för mer hanterbara konverteringar.
 
-4. **Är det möjligt att automatisera den här processen?**
-   Absolut! Du kan skripta konverteringsprocessen med hjälp av .NETs automatiseringsfunktioner.
+**Är det möjligt att automatisera den här processen?**  
+Absolut! Du kan skripta konverteringsprocessen med hjälp av .NETs automatiseringsfunktioner.
 
-5. **Kan jag ändra teckensnitt dynamiskt baserat på innehåll?**
-   Ja, men du måste implementera ytterligare logik för att hantera teckensnittsändringar programmatiskt.
+**Kan jag ändra teckensnitt dynamiskt baserat på innehåll?**  
+Ja, men du måste implementera ytterligare logik för att hantera teckensnittsändringar programmatiskt.
 
 ## Resurser
 

@@ -140,16 +140,22 @@ To optimize performance when using Aspose.Slides:
 ## Conclusion
 By now, you should have a solid understanding of how to use Aspose.Slides for Java to create slide thumbnails with notes and alter default fonts. These features can greatly enhance the presentation management process in various applications. For further exploration, consider experimenting with other rendering options available within Aspose.Slides.
 ## FAQ Section
-1. **Can I change the font size when setting a default regular font?**
-   - Yes, you can customize font sizes and styles by accessing specific text elements within slides.
-2. **Is it possible to render thumbnails for all slides in a presentation?**
-   - Absolutely! Loop through each slide using `pres.getSlides().size()` and apply the rendering logic accordingly.
-3. **How do I handle exceptions when saving images?**
-   - Use try-catch blocks around your image-saving code to manage potential IOExceptions gracefully.
-4. **Can Aspose.Slides be used with other programming languages?**
-   - Yes, it supports multiple languages including .NET, C++, and more.
-5. **What are the licensing options for using Aspose.Slides beyond the trial period?**
-   - You can purchase a license or opt for subscription-based models to unlock full features.
+
+**Can I change the font size when setting a default regular font?**  
+Yes, you can customize font sizes and styles by accessing specific text elements within slides.
+
+**Is it possible to render thumbnails for all slides in a presentation?**  
+Absolutely! Loop through each slide using `pres.getSlides().size()` and apply the rendering logic accordingly.
+
+**How do I handle exceptions when saving images?**  
+Use try-catch blocks around your image-saving code to manage potential IOExceptions gracefully.
+
+**Can Aspose.Slides be used with other programming languages?**  
+Yes, it supports multiple languages including .NET, C++, and more.
+
+**What are the licensing options for using Aspose.Slides beyond the trial period?**  
+You can purchase a license or opt for subscription-based models to unlock full features.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)
 - [Download Latest Version](https://releases.aspose.com/slides/java/)

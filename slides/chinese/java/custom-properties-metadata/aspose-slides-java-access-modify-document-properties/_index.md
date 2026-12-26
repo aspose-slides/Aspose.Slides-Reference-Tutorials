@@ -150,20 +150,21 @@ documentProperties.setLinksUpToDate（true）；
 考虑探索 Aspose.Slides 的更多高级功能或将其与其他系统集成以进一步简化您的工作流程。
 
 ## 常见问题解答部分
-1. **如何开始使用 Aspose.Slides for Java？**
-   - 首先使用 Maven、Gradle 或直接下载在您的项目中设置库，如上所述。
 
-2. **我可以修改所有类型的文档属性吗？**
-   - 主要布尔值和一些元数据属性可以修改；只读属性不能直接更改。
+**如何开始使用 Aspose.Slides for Java？**  
+首先使用 Maven、Gradle 或直接下载在您的项目中设置库，如上所述。
 
-3. **IPresentationInfo 有什么用处？**
-   - 它提供了超出标准 API 的与演示属性进行交互的高级功能。
+**我可以修改所有类型的文档属性吗？**  
+主要布尔值和一些元数据属性可以修改；只读属性不能直接更改。
 
-4. **Aspose.Slides 适合大型应用吗？**
-   - 是的，只要管理得当，它就能有效地处理企业级需求。
+**IPresentationInfo 有什么用处？**  
+它提供了超出标准 API 的与演示属性进行交互的高级功能。
 
-5. **在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**
-   - 探索 [Aspose 文档](https://reference.aspose.com/slides/java/) 以及其他相关资源，提供全面的指导和支持。
+**Aspose.Slides 适合大型应用吗？**  
+是的，只要管理得当，它就能有效地处理企业级需求。
+
+**在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**  
+探索 [Aspose 文档](https://reference.aspose.com/slides/java/) 以及其他相关资源，提供全面的指导和支持。
 
 ## 资源
 - **文档：** [Aspose Slides Java API 参考](https://reference.aspose.com/slides/java/)

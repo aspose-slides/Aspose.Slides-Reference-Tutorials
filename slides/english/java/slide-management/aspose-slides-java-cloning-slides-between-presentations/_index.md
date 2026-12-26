@@ -176,16 +176,21 @@ To further enhance your skills:
 Ready to take the next step? Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **How do I clone multiple slides at once?**
-   - Use a loop to iterate over desired slide indices and apply `addClone` for each.
-2. **Can I modify a cloned slide before adding it to another presentation?**
-   - Yes, manipulate the slide using Aspose.Slides' API methods before cloning.
-3. **What if my presentations are in different formats?**
-   - Ensure consistent formats or convert them as needed using Aspose.Slides’ conversion features.
-4. **Is there a limit to how many slides I can clone?**
-   - The practical limit is dictated by your system’s memory and performance capabilities.
-5. **How do I handle exceptions during cloning?**
-   - Use try-catch blocks around critical operations to manage potential errors gracefully.
+
+**How do I clone multiple slides at once?**  
+Use a loop to iterate over desired slide indices and apply `addClone` for each.
+
+**Can I modify a cloned slide before adding it to another presentation?**  
+Yes, manipulate the slide using Aspose.Slides' API methods before cloning.
+
+**What if my presentations are in different formats?**  
+Ensure consistent formats or convert them as needed using Aspose.Slides’ conversion features.
+
+**Is there a limit to how many slides I can clone?**  
+The practical limit is dictated by your system’s memory and performance capabilities.
+
+**How do I handle exceptions during cloning?**  
+Use try-catch blocks around critical operations to manage potential errors gracefully.
 
 ## Resources
 - [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)

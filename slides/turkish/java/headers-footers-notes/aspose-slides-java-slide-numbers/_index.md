@@ -138,16 +138,21 @@ Bu eğitimde, Java için Aspose.Slides'ta slayt numaralarının nasıl etkili bi
 Sunum yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Belirli sunumlar için farklı bir başlangıç slayt numarası nasıl ayarlarım?**
-   - Kullanmak `setFirstSlideNumber(int)` Sunuyu kaydetmeden önce istediğiniz değerle değiştirin.
-2. **Sunum nesnesini elden çıkarmayı unutursam ne olur?**
-   - Uygulama daha fazla bellek tüketebilir ve bu da performans sorunlarına yol açabilir.
-3. **Aspose.Slides for Java'yı bir web uygulamasında kullanabilir miyim?**
-   - Evet, doğru kurulumla sunucu taraflı uygulamalara entegre edilebilir.
-4. **Birden fazla sunumda slayt numaralandırmasını otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Birkaç dosya arasında yineleme yapabilir ve aynı mantığı programatik olarak uygulayabilirsiniz.
-5. **Büyük sunum dosyalarını işlemek için en iyi uygulamalar nelerdir?**
-   - Slaytları gruplar halinde işlemeyi ve nesneleri derhal elden çıkarmayı düşünün.
+
+**Belirli sunumlar için farklı bir başlangıç slayt numarası nasıl ayarlarım?**  
+Kullanmak `setFirstSlideNumber(int)` Sunuyu kaydetmeden önce istediğiniz değerle değiştirin.
+
+**Sunum nesnesini elden çıkarmayı unutursam ne olur?**  
+Uygulama daha fazla bellek tüketebilir ve bu da performans sorunlarına yol açabilir.
+
+**Aspose.Slides for Java'yı bir web uygulamasında kullanabilir miyim?**  
+Evet, doğru kurulumla sunucu taraflı uygulamalara entegre edilebilir.
+
+**Birden fazla sunumda slayt numaralandırmasını otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Birkaç dosya arasında yineleme yapabilir ve aynı mantığı programatik olarak uygulayabilirsiniz.
+
+**Büyük sunum dosyalarını işlemek için en iyi uygulamalar nelerdir?**  
+Slaytları gruplar halinde işlemeyi ve nesneleri derhal elden çıkarmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

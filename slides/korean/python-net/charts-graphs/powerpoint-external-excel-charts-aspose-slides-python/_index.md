@@ -140,16 +140,21 @@ Aspose.Slides for Python을 워크플로에 통합하면 동적이고 데이터 
 한 단계 더 발전시킬 준비가 되셨나요? 다음 프로젝트에 이 기술들을 적용해 보세요!
 
 ## FAQ 섹션
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - pip 명령을 사용하세요: `pip install aspose.slides`.
-2. **Excel 외에 다른 데이터 소스에도 Aspose.Slides를 사용할 수 있나요?**
-   - 네, Aspose.Slides는 다양한 데이터 형식을 지원하지만, 이 튜토리얼에서는 Excel 통합 문서에 중점을 둡니다.
-3. **프레젠테이션에서 차트가 제대로 표시되지 않으면 어떻게 해야 하나요?**
-   - 셀 참조를 다시 한 번 확인하고 런타임에 외부 통합 문서에 액세스할 수 있는지 확인하세요.
-4. **Aspose.Slides에 대한 임시 라이선스를 어떻게 받을 수 있나요?**
-   - 방문하다 [Aspose의 라이선스 페이지](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
-5. **Aspose.Slides의 무료 평가판 기능을 사용하는 데 제한이 있습니까?**
-   - 무료 평가판에는 내보낸 파일에 워터마크가 삽입되는 등 일부 사용 제한이 있을 수 있습니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+pip 명령을 사용하세요: `pip install aspose.slides`.
+
+**Excel 외에 다른 데이터 소스에도 Aspose.Slides를 사용할 수 있나요?**  
+네, Aspose.Slides는 다양한 데이터 형식을 지원하지만, 이 튜토리얼에서는 Excel 통합 문서에 중점을 둡니다.
+
+**프레젠테이션에서 차트가 제대로 표시되지 않으면 어떻게 해야 하나요?**  
+셀 참조를 다시 한 번 확인하고 런타임에 외부 통합 문서에 액세스할 수 있는지 확인하세요.
+
+**Aspose.Slides에 대한 임시 라이선스를 어떻게 받을 수 있나요?**  
+방문하다 [Aspose의 라이선스 페이지](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
+
+**Aspose.Slides의 무료 평가판 기능을 사용하는 데 제한이 있습니까?**  
+무료 평가판에는 내보낸 파일에 워터마크가 삽입되는 등 일부 사용 제한이 있을 수 있습니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

@@ -163,11 +163,15 @@ Bu eğitim boyunca, Aspose.Slides for Java'nın PowerPoint sunumlarındaki göm�
 Bir sonraki adım olarak, farklı gömülü nesne türlerini denemeyi veya bu teknikleri daha geniş uygulamalara entegre etmeyi düşünün. Herhangi bir sorunuz varsa, Aspose topluluk forumlarına danışmaktan veya aşağıda listelenen ek kaynaklara göz atmaktan çekinmeyin.
 
 ## SSS Bölümü
-1. **Bir slaytta birden fazla OLE nesnesini nasıl işlerim?**
-   - Tüm şekillerin üzerinden geçin ve her birini işleyin `OleObjectFrame` Ayrı ayrı.
-2. **PowerPoint'te Excel dışındaki dosyaları değiştirebilir miyim?**
-   - Evet, Aspose çeşitli dosya türlerini destekler; kendi formatınız için doğru işleme yöntemlerini kullandığınızdan emin olun.
-3. **Sunumum düzenlemeden sonra açılmazsa ne olur?**
-   - Tüm akışların düzgün bir şekilde kapatıldığını ve verilerin OLE nesnesine doğru şekilde yazıldığını doğrulayın.
-4. **Bu yöntemi kullanarak değiştirebileceğim dosyaların boyutunda herhangi bir sınırlama var mı?**
-   - Kesin bir sınır olmamakla birlikte, sisteminizin büyük dosya işlemleri için yeterli belleğe sahip olduğundan emin olun.
+
+**Bir slaytta birden fazla OLE nesnesini nasıl işlerim?**  
+Tüm şekillerin üzerinden geçin ve her birini işleyin `OleObjectFrame` Ayrı ayrı.
+
+**PowerPoint'te Excel dışındaki dosyaları değiştirebilir miyim?**  
+Evet, Aspose çeşitli dosya türlerini destekler; kendi formatınız için doğru işleme yöntemlerini kullandığınızdan emin olun.
+
+**Sunumum düzenlemeden sonra açılmazsa ne olur?**  
+Tüm akışların düzgün bir şekilde kapatıldığını ve verilerin OLE nesnesine doğru şekilde yazıldığını doğrulayın.
+
+**Bu yöntemi kullanarak değiştirebileceğim dosyaların boyutunda herhangi bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, sisteminizin büyük dosya işlemleri için yeterli belleğe sahip olduğundan emin olun.

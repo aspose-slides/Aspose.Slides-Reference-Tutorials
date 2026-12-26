@@ -125,16 +125,21 @@ Você aprendeu a recuperar e exibir cores duotônicas eficazes usando o Aspose.S
 - Considere automatizar a criação de apresentações para relatórios ou atualizações regulares.
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.Slides?**
-   - Instale via pip e explore o [documentação](https://reference.aspose.com/slides/python-net/) para um guia completo.
-2. **Posso usar efeitos duotônicos em todos os tipos de slides?**
-   - Os efeitos duotônicos são aplicáveis a slides com imagens de fundo definidas no formato de preenchimento de imagem.
-3. **E se minha apresentação não exibir as cores corretamente?**
-   - Certifique-se de que seu arquivo de apresentação esteja formatado corretamente e suporte os recursos necessários.
-4. **Como posso estender a licença de teste gratuita?**
-   - Considere comprar uma licença temporária ou completa para uso prolongado.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para assistência comunitária e aconselhamento especializado.
+
+**Como começar a usar o Aspose.Slides?**  
+Instale via pip e explore o [documentação](https://reference.aspose.com/slides/python-net/) para um guia completo.
+
+**Posso usar efeitos duotônicos em todos os tipos de slides?**  
+Os efeitos duotônicos são aplicáveis a slides com imagens de fundo definidas no formato de preenchimento de imagem.
+
+**E se minha apresentação não exibir as cores corretamente?**  
+Certifique-se de que seu arquivo de apresentação esteja formatado corretamente e suporte os recursos necessários.
+
+**Como posso estender a licença de teste gratuita?**  
+Considere comprar uma licença temporária ou completa para uso prolongado.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para assistência comunitária e aconselhamento especializado.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

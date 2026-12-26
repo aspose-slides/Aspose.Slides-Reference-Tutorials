@@ -142,20 +142,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint tablolarını nasıl 
 **Harekete Geçirici Mesaj**:Bu çözümleri bugün projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Kullanıcı Arayüzünü kullanın.
 
-2. **Birden fazla tabloyu aynı anda güncelleyebilir miyim?**
-   - Evet, her tabloyu ayrı ayrı bulup güncellemek için tüm slaytlar ve şekiller arasında gezinin.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet Kullanıcı Arayüzünü kullanın.
 
-3. **Sunumumda tablo yoksa ne olur?**
-   - Güncellemeleri denemeden önce kodunuzun null olup olmadığını kontrol ettiğinden emin olun.
+**Birden fazla tabloyu aynı anda güncelleyebilir miyim?**  
+Evet, her tabloyu ayrı ayrı bulup güncellemek için tüm slaytlar ve şekiller arasında gezinin.
 
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü sunuluyor; ancak tüm özelliklerden faydalanabilmek için satın alma veya geçici lisans edinmeniz gerekiyor.
+**Sunumumda tablo yoksa ne olur?**  
+Güncellemeleri denemeden önce kodunuzun null olup olmadığını kontrol ettiğinden emin olun.
 
-5. **Aspose.Slides ile tablo hücrelerini biçimlendirebilir miyim?**
-   - Evet, kütüphanenin API'sini kullanarak yazı tipi boyutu ve rengi gibi çeşitli biçimlendirme seçeneklerini uygulayabilirsiniz.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü sunuluyor; ancak tüm özelliklerden faydalanabilmek için satın alma veya geçici lisans edinmeniz gerekiyor.
+
+**Aspose.Slides ile tablo hücrelerini biçimlendirebilir miyim?**  
+Evet, kütüphanenin API'sini kullanarak yazı tipi boyutu ve rengi gibi çeşitli biçimlendirme seçeneklerini uygulayabilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

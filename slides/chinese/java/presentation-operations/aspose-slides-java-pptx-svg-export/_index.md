@@ -146,15 +146,21 @@ import com.aspose.slides.Presentation;
 - 尝试不同的 SVG 选项来定制输出。
 准备好深入研究了吗？在您的项目中实施这些解决方案并分享您的经验！
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - Aspose.Slides for Java 是一个功能强大的库，专为管理演示文稿而设计，允许用户在 Java 应用程序中创建、修改和转换 PowerPoint 文件。
-2. **我可以从在线来源加载 PPTX 文件吗？**
-   - 是的，如果您的应用程序支持，您可以流式传输文件内容；确保正确处理网络资源和异常。
-3. **如何处理多张幻灯片导出为 SVG？**
-   - 迭代 `pres.getSlides()` 并致电 `writeAsSvg` 对于循环内的每个幻灯片。
-4. **使用 Aspose.Slides 时常见问题有哪些？**
-   - 常见问题包括文件路径不正确、许可错误（确保您的许可证设置正确）或 Java 版本兼容性问题。
-5. **如果我遇到问题，可以获得支持吗？**
-   - 是的，您可以通过以下方式获得社区和专业支持 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
+
+**什么是 Aspose.Slides？**  
+Aspose.Slides for Java 是一个功能强大的库，专为管理演示文稿而设计，允许用户在 Java 应用程序中创建、修改和转换 PowerPoint 文件。
+
+**我可以从在线来源加载 PPTX 文件吗？**  
+是的，如果您的应用程序支持，您可以流式传输文件内容；确保正确处理网络资源和异常。
+
+**如何处理多张幻灯片导出为 SVG？**  
+迭代 `pres.getSlides()` 并致电 `writeAsSvg` 对于循环内的每个幻灯片。
+
+**使用 Aspose.Slides 时常见问题有哪些？**  
+常见问题包括文件路径不正确、许可错误（确保您的许可证设置正确）或 Java 版本兼容性问题。
+
+**如果我遇到问题，可以获得支持吗？**  
+是的，您可以通过以下方式获得社区和专业支持 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
+
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

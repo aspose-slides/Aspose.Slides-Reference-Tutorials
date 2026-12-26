@@ -137,16 +137,21 @@ I den här handledningen har du lärt dig hur du låser tabellers bildförhålla
 ## FAQ-sektion
 
 ### Vanliga frågor om att låsa tabellers bildförhållanden
-1. **Kan jag låsa bildförhållandet för flera tabeller samtidigt?**
-   - Ja, iterera över alla former på en bild och tillämpa `aspect_ratio_locked` till varje bord.
-2. **Hur vet jag om min licens är korrekt tillämpad?**
-   - Kontrollera genom att använda funktioner som kräver licens utan begränsningar.
-3. **Vad händer om bildförhållandelåset inte stöds för en form?**
-   - Det påverkar inte former som inte stöds; se till att det är en tabell- eller gruppform.
-4. **Hur hanterar jag undantag när jag sparar presentationer?**
-   - Använd try-except-block för att fånga och hantera IO-relaterade fel på ett smidigt sätt.
-5. **Kan bildförhållandelås tillämpas när presentationer skapas?**
-   - Ja, tillämpa dem så snart tabeller skapas eller ändras i arbetsflödet.
+
+**Kan jag låsa bildförhållandet för flera tabeller samtidigt?**  
+Ja, iterera över alla former på en bild och tillämpa `aspect_ratio_locked` till varje bord.
+
+**Hur vet jag om min licens är korrekt tillämpad?**  
+Kontrollera genom att använda funktioner som kräver licens utan begränsningar.
+
+**Vad händer om bildförhållandelåset inte stöds för en form?**  
+Det påverkar inte former som inte stöds; se till att det är en tabell- eller gruppform.
+
+**Hur hanterar jag undantag när jag sparar presentationer?**  
+Använd try-except-block för att fånga och hantera IO-relaterade fel på ett smidigt sätt.
+
+**Kan bildförhållandelås tillämpas när presentationer skapas?**  
+Ja, tillämpa dem så snart tabeller skapas eller ändras i arbetsflödet.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

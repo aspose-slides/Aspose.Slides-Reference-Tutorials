@@ -131,16 +131,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre vázlatos alakz
 Ezután érdemes lehet más funkciókat is kipróbálni, például animációkat vagy interaktív elemeket, hogy a diák még lebilincselőbbek legyenek.
 
 ## GYIK szekció
-1. **Mi a vázlatos alakzatok használatának fő célja a prezentációkban?**
-   - Egy egyedi és kreatív vizuális elem hozzáadása, amely megragadja a figyelmet.
-2. **Hogyan módosíthatom az alakzat típusát téglalapról egy másik formára?**
-   - Használat `ShapeType` felsorolás különböző alakzatok megadásához, mint például `ELLIPSE`, `STAR`, stb.
-3. **A szövegdobozokra is alkalmazhatok vázlateffektusokat?**
-   - Igen, hasonló módszerek alkalmazhatók a diákon belüli bármely alakzatra vagy objektumra.
-4. **Lehetséges a firka effekt intenzitásának beállítása?**
-   - Bár az intenzitás feletti közvetlen szabályozás nem biztosított, a vonalvastagsággal és a színnel való kísérletezéssel elérhető a kívánt eredmény.
-5. **Hogyan oldhatom meg az Aspose.Slides importálási hibáit?**
-   - Győződjön meg arról, hogy helyesen telepítette a könyvtárat pip-en keresztül, és hogy nincsenek elgépelések a kódban.
+
+**Mi a vázlatos alakzatok használatának fő célja a prezentációkban?**  
+Egy egyedi és kreatív vizuális elem hozzáadása, amely megragadja a figyelmet.
+
+**Hogyan módosíthatom az alakzat típusát téglalapról egy másik formára?**  
+Használat `ShapeType` felsorolás különböző alakzatok megadásához, mint például `ELLIPSE`, `STAR`, stb.
+
+**A szövegdobozokra is alkalmazhatok vázlateffektusokat?**  
+Igen, hasonló módszerek alkalmazhatók a diákon belüli bármely alakzatra vagy objektumra.
+
+**Lehetséges a firka effekt intenzitásának beállítása?**  
+Bár az intenzitás feletti közvetlen szabályozás nem biztosított, a vonalvastagsággal és a színnel való kísérletezéssel elérhető a kívánt eredmény.
+
+**Hogyan oldhatom meg az Aspose.Slides importálási hibáit?**  
+Győződjön meg arról, hogy helyesen telepítette a könyvtárat pip-en keresztül, és hogy nincsenek elgépelések a kódban.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

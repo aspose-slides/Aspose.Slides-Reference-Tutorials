@@ -181,20 +181,20 @@ Pronto para criar apresentações de slides envolventes? Comece a implementar es
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com apresentações grandes de forma eficiente no Aspose.Slides?**
-   - Otimize o uso da memória descartando objetos desnecessários e reduzindo contagens de clones sempre que possível.
+**Como lidar com apresentações grandes de forma eficiente no Aspose.Slides?**  
+Otimize o uso da memória descartando objetos desnecessários e reduzindo contagens de clones sempre que possível.
 
-2. **Posso usar tempos personalizados para transições de slides?**
-   - Sim, configurando `UseTimings` para falso, você pode controlar as durações das transições manualmente.
+**Posso usar tempos personalizados para transições de slides?**  
+Sim, configurando `UseTimings` para falso, você pode controlar as durações das transições manualmente.
 
-3. **É possível alterar as cores da caneta dinamicamente durante uma apresentação?**
-   - Modificar o `PenColor` propriedade antes de salvar ou exibir slides conforme necessário.
+**É possível alterar as cores da caneta dinamicamente durante uma apresentação?**  
+Modificar o `PenColor` propriedade antes de salvar ou exibir slides conforme necessário.
 
-4. **E se eu precisar salvar apresentações em formatos diferentes do PPTX?**
-   - Aspose.Slides suporta vários formatos; use o apropriado `SaveFormat` valor de enumeração.
+**E se eu precisar salvar apresentações em formatos diferentes do PPTX?**  
+Aspose.Slides suporta vários formatos; use o apropriado `SaveFormat` valor de enumeração.
 
-5. **Como obtenho uma licença temporária para avaliação estendida?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como obtenho uma licença temporária para avaliação estendida?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
 ## Recursos
 

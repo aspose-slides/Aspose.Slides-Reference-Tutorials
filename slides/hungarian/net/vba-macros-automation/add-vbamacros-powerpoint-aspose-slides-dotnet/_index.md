@@ -145,16 +145,21 @@ Amikor az Aspose.Slides-szal és a VBA-val dolgozol .NET-ben:
 Az útmutató követésével megtanultad, hogyan adhatsz hozzá VBA-makrókat egy PowerPoint-bemutatóhoz az Aspose.Slides for .NET használatával. Ez a funkció nagymértékben javíthatja a bemutatóidat és hatékonyan automatizálhatja a feladatokat. Fedezz fel többet összetett makrók hozzáadásával vagy más API-kkal való integrációval.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, használhatod kiértékelési módban, de bizonyos funkciók korlátozottak.
-2. **Mi van, ha a `stdole` A könyvtár nem elérhető a rendszeremen?**
-   - Győződjön meg arról, hogy az Office telepítése befejeződött, és a könyvtárak elérési útja helyesen van beállítva.
-3. **Hogyan kezeljem a hibákat a makró végrehajtása során?**
-   - Használj try-catch blokkokat a VBA kódodban a hibakezeléshez.
-4. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, de fontos az erőforrások kezelése és a teljesítmény optimalizálása a megbeszéltek szerint.
-5. **Van-e korlátozás a hozzáadható makrók számára?**
-   - Nincsenek konkrét korlátozások, de a karbantarthatóság érdekében kövesse a legjobb gyakorlatokat.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, használhatod kiértékelési módban, de bizonyos funkciók korlátozottak.
+
+**Mi van, ha a `stdole` A könyvtár nem elérhető a rendszeremen?**  
+Győződjön meg arról, hogy az Office telepítése befejeződött, és a könyvtárak elérési útja helyesen van beállítva.
+
+**Hogyan kezeljem a hibákat a makró végrehajtása során?**  
+Használj try-catch blokkokat a VBA kódodban a hibakezeléshez.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, de fontos az erőforrások kezelése és a teljesítmény optimalizálása a megbeszéltek szerint.
+
+**Van-e korlátozás a hozzáadható makrók számára?**  
+Nincsenek konkrét korlátozások, de a karbantarthatóság érdekében kövesse a legjobb gyakorlatokat.
 
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

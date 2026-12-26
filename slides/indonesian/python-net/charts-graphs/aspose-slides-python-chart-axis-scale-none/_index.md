@@ -94,16 +94,21 @@ Anda telah mempelajari cara menyesuaikan skala sumbu bagan menggunakan Aspose.Sl
 Terapkan solusi ini dalam proyek untuk meningkatkan penyajian data!
 
 ## Bagian FAQ
-1. **Bagaimana cara memperbarui Aspose.Slides?**
-   - Menggunakan `pip install --upgrade aspose.slides`.
-2. **Bisakah saya mengatur skala sumbu horizontal dan vertikal ke NONE?**
-   - Ya, gunakan `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Bagaimana jika bagan saya tidak tersimpan dengan benar?**
-   - Periksa jalur berkas dan pastikan direktori keluaran Anda dapat ditulis.
-4. **Apakah ada cara untuk melihat dulu perubahan sebelum menyimpan?**
-   - Aspose.Slides tidak menyediakan pratinjau langsung, tetapi mengulangi dengan skrip yang lebih kecil hingga puas.
-5. **Bagaimana cara menangani berbagai jenis grafik?**
-   - Mengganti `ChartType.AREA` dengan tipe lain seperti `Bar`Bahasa Indonesia: `Line`, dll., bila diperlukan.
+
+**Bagaimana cara memperbarui Aspose.Slides?**  
+Menggunakan `pip install --upgrade aspose.slides`.
+
+**Bisakah saya mengatur skala sumbu horizontal dan vertikal ke NONE?**  
+Ya, gunakan `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Bagaimana jika bagan saya tidak tersimpan dengan benar?**  
+Periksa jalur berkas dan pastikan direktori keluaran Anda dapat ditulis.
+
+**Apakah ada cara untuk melihat dulu perubahan sebelum menyimpan?**  
+Aspose.Slides tidak menyediakan pratinjau langsung, tetapi mengulangi dengan skrip yang lebih kecil hingga puas.
+
+**Bagaimana cara menangani berbagai jenis grafik?**  
+Mengganti `ChartType.AREA` dengan tipe lain seperti `Bar`Bahasa Indonesia: `Line`, dll., bila diperlukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

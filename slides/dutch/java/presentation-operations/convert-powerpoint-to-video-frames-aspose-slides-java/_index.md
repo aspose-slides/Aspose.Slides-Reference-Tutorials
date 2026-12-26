@@ -124,16 +124,21 @@ Je hebt nu geleerd hoe je PowerPoint-presentaties kunt omzetten naar videoframes
 - Ontdek extra Aspose.Slides-functionaliteiten zoals PDF-conversie of het klonen van dia's.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek voor het beheren en converteren van PowerPoint-presentaties in Java-toepassingen.
-2. **Hoe stel ik het aantal frames per seconde (FPS) in voor het maken van video's?**
-   - Stel de `FPS` variabel naar uw gewenste framesnelheid bij het initialiseren van de `PresentationPlayer`.
-3. **Kan ik deze functie gebruiken met oudere versies van JDK?**
-   - Zorg voor compatibiliteit door een versie te gebruiken die JDK 16 of hoger ondersteunt.
-4. **Wat zijn de voordelen van het converteren van dia's naar videoframes?**
-   - Vergroot de betrokkenheid en maakt veelzijdige mediaformaten mogelijk die verder gaan dan statische presentaties.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**
-   - Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek voor het beheren en converteren van PowerPoint-presentaties in Java-toepassingen.
+
+**Hoe stel ik het aantal frames per seconde (FPS) in voor het maken van video's?**  
+Stel de `FPS` variabel naar uw gewenste framesnelheid bij het initialiseren van de `PresentationPlayer`.
+
+**Kan ik deze functie gebruiken met oudere versies van JDK?**  
+Zorg voor compatibiliteit door een versie te gebruiken die JDK 16 of hoger ondersteunt.
+
+**Wat zijn de voordelen van het converteren van dia's naar videoframes?**  
+Vergroot de betrokkenheid en maakt veelzijdige mediaformaten mogelijk die verder gaan dan statische presentaties.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**  
+Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

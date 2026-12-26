@@ -138,20 +138,21 @@ Bây giờ bạn đã học thành công cách chuyển đổi bản trình bày
 Sẵn sàng bắt đầu chuyển đổi chưa? Thực hiện các bước này và xem nó biến đổi việc chia sẻ bài thuyết trình của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides hỗ trợ những định dạng nào ngoài GIF?**
-   - Aspose.Slides hỗ trợ xuất sang PDF, hình ảnh (JPEG/PNG), HTML, v.v.
 
-2. **Tôi có thể điều chỉnh chất lượng của ảnh GIF đã xuất không?**
-   - Có, sửa đổi `TransitionFps` để có hình ảnh động mượt mà hơn hoặc thay đổi kích thước khung hình để kiểm soát chất lượng.
+**Aspose.Slides hỗ trợ những định dạng nào ngoài GIF?**  
+Aspose.Slides hỗ trợ xuất sang PDF, hình ảnh (JPEG/PNG), HTML, v.v.
 
-3. **Có giới hạn số lượng slide có thể chuyển đổi không?**
-   - Hạn chế chính là tài nguyên hệ thống; các bài thuyết trình lớn hơn có thể cần nhiều bộ nhớ và sức mạnh xử lý hơn.
+**Tôi có thể điều chỉnh chất lượng của ảnh GIF đã xuất không?**  
+Có, sửa đổi `TransitionFps` để có hình ảnh động mượt mà hơn hoặc thay đổi kích thước khung hình để kiểm soát chất lượng.
 
-4. **Tôi phải xử lý việc cấp phép cho các dự án dài hạn như thế nào?**
-   - Hãy cân nhắc mua giấy phép thương mại từ Aspose để đảm bảo sử dụng liên tục mà không bị giới hạn dùng thử.
+**Có giới hạn số lượng slide có thể chuyển đổi không?**  
+Hạn chế chính là tài nguyên hệ thống; các bài thuyết trình lớn hơn có thể cần nhiều bộ nhớ và sức mạnh xử lý hơn.
 
-5. **Tính năng này có thể sử dụng trong ứng dụng web không?**
-   - Có, tích hợp nó vào ASP.NET hoặc các dịch vụ web dựa trên .NET khác.
+**Tôi phải xử lý việc cấp phép cho các dự án dài hạn như thế nào?**  
+Hãy cân nhắc mua giấy phép thương mại từ Aspose để đảm bảo sử dụng liên tục mà không bị giới hạn dùng thử.
+
+**Tính năng này có thể sử dụng trong ứng dụng web không?**  
+Có, tích hợp nó vào ASP.NET hoặc các dịch vụ web dựa trên .NET khác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

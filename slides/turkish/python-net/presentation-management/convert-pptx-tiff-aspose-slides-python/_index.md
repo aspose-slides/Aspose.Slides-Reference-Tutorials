@@ -134,17 +134,20 @@ Denemeye hazır mısınız? Sunumlarınızı bugün dönüştürmeye başlayın!
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - PowerPoint sunumlarını Python'da programatik olarak yönetmek ve düzenlemek, ayrıca bunları TIFF gibi resim olarak dışa aktarmak için bir kütüphanedir.
-   
-2. **Birden fazla slaydı aynı anda dönüştürebilir miyim?**
-   - Evet, sunumun tamamı tüm slaytları içeren tek bir TIFF dosyası olarak kaydedilebilir.
-3. **TiffOptions'da hangi yaygın piksel formatları mevcuttur?**
-   - Yaygın seçenekler şunları içerir: `FORMAT_8BPP_INDEXED` indeksli renkler ve gerçek renkli görüntüler için piksel başına 24 veya 32 bit gibi daha yüksek bit derinlikleri için.
-4. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları yakalamak için try-except bloklarını kullanın; böylece uygulamanızın çökmesine neden olmadan hataları günlüğe kaydedebilir veya düzeltici eylemler gerçekleştirebilirsiniz.
-5. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Sınırlı işlevselliğe sahip bir deneme sürümü mevcuttur. Tam erişim için bir lisans satın almayı veya değerlendirme amaçlı geçici bir lisans edinmeyi düşünün.
+**Python için Aspose.Slides ne için kullanılır?**  
+PowerPoint sunumlarını Python'da programatik olarak yönetmek ve düzenlemek, ayrıca bunları TIFF gibi resim olarak dışa aktarmak için bir kütüphanedir.
+
+**Birden fazla slaydı aynı anda dönüştürebilir miyim?**  
+Evet, sunumun tamamı tüm slaytları içeren tek bir TIFF dosyası olarak kaydedilebilir.
+
+**TiffOptions'da hangi yaygın piksel formatları mevcuttur?**  
+Yaygın seçenekler şunları içerir: `FORMAT_8BPP_INDEXED` indeksli renkler ve gerçek renkli görüntüler için piksel başına 24 veya 32 bit gibi daha yüksek bit derinlikleri için.
+
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları yakalamak için try-except bloklarını kullanın; böylece uygulamanızın çökmesine neden olmadan hataları günlüğe kaydedebilir veya düzeltici eylemler gerçekleştirebilirsiniz.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Sınırlı işlevselliğe sahip bir deneme sürümü mevcuttur. Tam erişim için bir lisans satın almayı veya değerlendirme amaçlı geçici bir lisans edinmeyi düşünün.
 
 ## Kaynaklar
 

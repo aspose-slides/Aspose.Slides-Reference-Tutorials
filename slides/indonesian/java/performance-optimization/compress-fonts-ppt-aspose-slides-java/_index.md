@@ -138,20 +138,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengompresi font yang 
 
 ## Bagian FAQ
 
-1. **Apa tujuan mengompresi font yang tertanam?**
-   Mengurangi ukuran file sambil mempertahankan kualitas presentasi.
+**Apa tujuan mengompresi font yang tertanam?**  
+Mengurangi ukuran file sambil mempertahankan kualitas presentasi.
 
-2. **Bisakah saya menggunakan metode ini dengan file non-PPTX?**
-   Tutorial ini berfokus pada file PPTX, tetapi Aspose.Slides juga mendukung format lain.
+**Bisakah saya menggunakan metode ini dengan file non-PPTX?**  
+Tutorial ini berfokus pada file PPTX, tetapi Aspose.Slides juga mendukung format lain.
 
-3. **Bagaimana kompresi font memengaruhi keterbacaan teks?**
-   Tampilan visualnya tetap sama; hanya ukuran filenya yang dikurangi.
+**Bagaimana kompresi font memengaruhi keterbacaan teks?**  
+Tampilan visualnya tetap sama; hanya ukuran filenya yang dikurangi.
 
-4. **Apa yang terjadi jika saya menemukan kesalahan selama kompresi?**
-   Periksa jalur dan izin, serta tangani pengecualian dalam kode Anda.
+**Apa yang terjadi jika saya menemukan kesalahan selama kompresi?**  
+Periksa jalur dan izin, serta tangani pengecualian dalam kode Anda.
 
-5. **Apakah Aspose.Slides gratis untuk digunakan untuk tujuan komersial?**
-   Versi uji coba tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan komersial.
+**Apakah Aspose.Slides gratis untuk digunakan untuk tujuan komersial?**  
+Versi uji coba tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan komersial.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -134,16 +134,21 @@ Anda telah mempelajari cara menggunakan Aspose.Slides untuk Java guna mengonvers
 Siap untuk memulai? Pelajari sumber daya di bawah ini untuk memperdalam pengetahuan Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi beberapa PDF sekaligus?**
-   - Saat ini, Anda perlu menjalankan proses secara individual untuk setiap berkas PDF.
-2. **Apakah ada versi gratis Aspose.Slides?**
-   - Ya, versi uji coba tersedia untuk tujuan pengujian.
-3. **Format apa yang dapat dikonversi selain PPTX?**
-   - Aspose.Slides mendukung berbagai format presentasi seperti PPT dan ODP.
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Pastikan sistem Anda memiliki memori yang cukup dan pertimbangkan untuk memecah berkas menjadi bagian-bagian yang lebih kecil jika memungkinkan.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides untuk Java?**
-   - Itu [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) menyediakan panduan lengkap dan contoh kode.
+
+**Bisakah saya mengonversi beberapa PDF sekaligus?**  
+Saat ini, Anda perlu menjalankan proses secara individual untuk setiap berkas PDF.
+
+**Apakah ada versi gratis Aspose.Slides?**  
+Ya, versi uji coba tersedia untuk tujuan pengujian.
+
+**Format apa yang dapat dikonversi selain PPTX?**  
+Aspose.Slides mendukung berbagai format presentasi seperti PPT dan ODP.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pastikan sistem Anda memiliki memori yang cukup dan pertimbangkan untuk memecah berkas menjadi bagian-bagian yang lebih kecil jika memungkinkan.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides untuk Java?**  
+Itu [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) menyediakan panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).

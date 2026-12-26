@@ -166,20 +166,20 @@ Készen állsz egyedi vázlatos formák létrehozására? Próbáld ki ezt a meg
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a megadott telepítési parancsokat a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületén keresztül.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a megadott telepítési parancsokat a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületén keresztül.
 
-2. **Alkalmazhatok vázlateffektusokat más alakzatokra?**
-   - Igen, ugyanaz a metódus alkalmazható az Aspose.Slides által támogatott különféle alakzattípusokra.
+**Alkalmazhatok vázlateffektusokat más alakzatokra?**  
+Igen, ugyanaz a metódus alkalmazható az Aspose.Slides által támogatott különféle alakzattípusokra.
 
-3. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képeket, például a PNG-t.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képeket, például a PNG-t.
 
-4. **Vannak licencköltségek az Aspose.Slides használatához?**
-   - Ingyenes próbaverzió érhető el; a kibővített funkciókért és használatért licencet kell vásárolni.
+**Vannak licencköltségek az Aspose.Slides használatához?**  
+Ingyenes próbaverzió érhető el; a kibővített funkciókért és használatért licencet kell vásárolni.
 
-5. **Integrálhatom az Aspose.Slides-t más alkalmazásokkal?**
-   - Igen, jól integrálható különféle .NET alapú rendszerekkel és platformokkal.
+**Integrálhatom az Aspose.Slides-t más alkalmazásokkal?**  
+Igen, jól integrálható különféle .NET alapú rendszerekkel és platformokkal.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

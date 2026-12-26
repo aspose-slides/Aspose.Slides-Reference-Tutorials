@@ -132,20 +132,21 @@ You've learned how to set a chart axis scale using TimeUnitType in Aspose.Slides
 Experiment with different `TimeUnitType` values and explore additional features of Aspose.Slides to enrich your presentations further.
 
 ## FAQ Section
-1. **What is TimeUnitType in Aspose.Slides?**
-   - It’s an enumeration that allows you to define the scale of time units on a chart's axis, such as Days or Months.
-  
-2. **How do I install Aspose.Slides for .NET?**
-   - Use any package manager like NuGet, CLI, or Package Manager Console as outlined above.
 
-3. **Can I use TimeUnitType with all types of charts?**
-   - Yes, it’s applicable to various chart types that support time-based data representation.
-  
-4. **What if my presentation doesn’t render correctly after setting axis scales?**
-   - Ensure your Aspose.Slides library is up-to-date and verify the chart initialization steps.
+**What is TimeUnitType in Aspose.Slides?**  
+It’s an enumeration that allows you to define the scale of time units on a chart's axis, such as Days or Months.
 
-5. **Where can I get more resources on using Aspose.Slides?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and examples.
+**How do I install Aspose.Slides for .NET?**  
+Use any package manager like NuGet, CLI, or Package Manager Console as outlined above.
+
+**Can I use TimeUnitType with all types of charts?**  
+Yes, it’s applicable to various chart types that support time-based data representation.
+
+**What if my presentation doesn’t render correctly after setting axis scales?**  
+Ensure your Aspose.Slides library is up-to-date and verify the chart initialization steps.
+
+**Where can I get more resources on using Aspose.Slides?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation:** [Aspose Slides .NET Reference](https://reference.aspose.com/slides/net/)

@@ -159,16 +159,21 @@ La définition des propriétés de police de texte avec Aspose.Slides pour Pytho
 N'hésitez pas à approfondir en essayant des implémentations plus complexes ou en les intégrant à d'autres systèmes !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque qui permet aux développeurs de manipuler par programmation des fichiers PowerPoint.
-2. **Comment modifier la taille de la police dans une zone de texte ?**
-   - Utiliser `portion_format.font_height` pour définir la taille souhaitée en points.
-3. **Puis-je utiliser des polices personnalisées non installées sur mon système ?**
-   - Oui, mais ils doivent être accessibles par Aspose.Slides pendant l'exécution.
-4. **Est-il possible d’appliquer différents styles à plusieurs paragraphes ?**
-   - Absolument, vous pouvez accéder et modifier chaque paragraphe individuellement en utilisant le `paragraphs` collection.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Implémentez le traitement par lots et gérez les ressources avec des gestionnaires de contexte.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque qui permet aux développeurs de manipuler par programmation des fichiers PowerPoint.
+
+**Comment modifier la taille de la police dans une zone de texte ?**  
+Utiliser `portion_format.font_height` pour définir la taille souhaitée en points.
+
+**Puis-je utiliser des polices personnalisées non installées sur mon système ?**  
+Oui, mais ils doivent être accessibles par Aspose.Slides pendant l'exécution.
+
+**Est-il possible d’appliquer différents styles à plusieurs paragraphes ?**  
+Absolument, vous pouvez accéder et modifier chaque paragraphe individuellement en utilisant le `paragraphs` collection.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Implémentez le traitement par lots et gérez les ressources avec des gestionnaires de contexte.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

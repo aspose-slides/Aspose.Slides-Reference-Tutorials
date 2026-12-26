@@ -206,5 +206,5 @@ Pronti a mettere in pratica queste tecniche? Iniziate applicandole al vostro pro
 
 ## Sezione FAQ
 
-1. **Come faccio a modificare la dimensione del carattere per tutto il testo in una cella di una tabella?**
-   - Utilizzo `PortionFormat.setFontHeight()` per impostare l'altezza desiderata del carattere in tutte le celle.
+**Come faccio a modificare la dimensione del carattere per tutto il testo in una cella di una tabella?**  
+Utilizzo `PortionFormat.setFontHeight()` per impostare l'altezza desiderata del carattere in tutte le celle.

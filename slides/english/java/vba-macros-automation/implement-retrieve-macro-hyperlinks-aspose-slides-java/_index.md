@@ -153,16 +153,21 @@ When using Aspose.Slides for Java, consider the following to optimize performanc
 In this tutorial, we explored how to add and retrieve macro hyperlinks using Aspose.Slides for Java. By following these steps, you can create interactive and dynamic presentations that enhance user engagement. For further exploration, consider diving into additional features of Aspose.Slides or integrating it with other systems.
 
 ## FAQ Section
-1. **What is a macro hyperlink?**
-   - A macro hyperlink triggers specific code when clicked in a presentation.
-2. **How can I change the size and position of shapes in my slides?**
-   - Use the `addAutoShape` method's parameters to adjust dimensions and positioning.
-3. **Can Aspose.Slides handle large presentations efficiently?**
-   - Yes, but ensure you follow best practices for memory management.
-4. **What if I encounter an error while setting a hyperlink?**
-   - Check that your shape is correctly added and the macro name exists.
-5. **How can I learn more about advanced features of Aspose.Slides?**
-   - Explore [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed guides and API references.
+
+**What is a macro hyperlink?**  
+A macro hyperlink triggers specific code when clicked in a presentation.
+
+**How can I change the size and position of shapes in my slides?**  
+Use the `addAutoShape` method's parameters to adjust dimensions and positioning.
+
+**Can Aspose.Slides handle large presentations efficiently?**  
+Yes, but ensure you follow best practices for memory management.
+
+**What if I encounter an error while setting a hyperlink?**  
+Check that your shape is correctly added and the macro name exists.
+
+**How can I learn more about advanced features of Aspose.Slides?**  
+Explore [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed guides and API references.
 
 ## Resources
 - **Documentation**: Comprehensive guide to using Aspose.Slides for Java: [Official Documentation](https://reference.aspose.com/slides/java/)

@@ -141,20 +141,20 @@ Pronti a iniziare a esportare le vostre presentazioni come dei professionisti? P
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che il mio contenuto si adatti alle dimensioni della pagina PDF?**
-   - Utilizzo `slides.SlideSizeScaleType.ENSURE_FIT` quando si imposta la dimensione della diapositiva.
+**Come posso assicurarmi che il mio contenuto si adatti alle dimensioni della pagina PDF?**  
+Utilizzo `slides.SlideSizeScaleType.ENSURE_FIT` quando si imposta la dimensione della diapositiva.
 
-2. **Posso impostare dimensioni di pagina personalizzate diverse da A4 o Lettera?**
-   - Sì, Aspose.Slides consente dimensioni personalizzate tramite `set_size()` con parametri specifici di larghezza e altezza.
+**Posso impostare dimensioni di pagina personalizzate diverse da A4 o Lettera?**  
+Sì, Aspose.Slides consente dimensioni personalizzate tramite `set_size()` con parametri specifici di larghezza e altezza.
 
-3. **Qual è una risoluzione sufficiente per le esportazioni in formato PDF?**
-   - Per un output di alta qualità si consiglia una risoluzione di 600 DPI (punti per pollice).
+**Qual è una risoluzione sufficiente per le esportazioni in formato PDF?**  
+Per un output di alta qualità si consiglia una risoluzione di 600 DPI (punti per pollice).
 
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Si consiglia di suddividere i file di grandi dimensioni o di ottimizzare la risoluzione delle immagini prima dell'esportazione.
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Si consiglia di suddividere i file di grandi dimensioni o di ottimizzare la risoluzione delle immagini prima dell'esportazione.
 
-5. **Dove posso trovare risorse aggiuntive e supporto per Aspose.Slides?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) E [Forum di supporto](https://forum.aspose.com/c/slides/11).
+**Dove posso trovare risorse aggiuntive e supporto per Aspose.Slides?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) E [Forum di supporto](https://forum.aspose.com/c/slides/11).
 
 ## Risorse
 

@@ -166,16 +166,21 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak PowerPoint slayt
 Sonraki adımlar: Sunumlarınızı daha da zenginleştirmek için slayt geçişleri veya animasyonlar gibi Aspose.Slides'ın diğer özelliklerini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Slides ile farklı video formatlarını kullanabilir miyim?**
-   Evet, Aspose.Slides MP4 ve AVI dahil olmak üzere çeşitli video formatlarını destekler.
-2. **Büyük ekipler için lisanslamayı nasıl hallederim?**
-   Kuruluşunuzdaki birden fazla kullanıcıyı kapsayacak şekilde Aspose'dan toplu lisans satın alın.
-3. **Sunum dosyam çok büyükse ne yapmalıyım?**
-   Medya dosyalarını yerleştirmeden önce optimize edin ve sunumu daha küçük bölümlere ayırmayı düşünün.
-4. **Bu işlemi birden fazla slayt için otomatikleştirebilir miyim?**
-   Evet, video karelerini program aracılığıyla uygulamak için slayt koleksiyonları arasında geçiş yapabilirsiniz.
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/net/) ve ek destek için topluluk forumları.
+
+**Aspose.Slides ile farklı video formatlarını kullanabilir miyim?**  
+Evet, Aspose.Slides MP4 ve AVI dahil olmak üzere çeşitli video formatlarını destekler.
+
+**Büyük ekipler için lisanslamayı nasıl hallederim?**  
+Kuruluşunuzdaki birden fazla kullanıcıyı kapsayacak şekilde Aspose'dan toplu lisans satın alın.
+
+**Sunum dosyam çok büyükse ne yapmalıyım?**  
+Medya dosyalarını yerleştirmeden önce optimize edin ve sunumu daha küçük bölümlere ayırmayı düşünün.
+
+**Bu işlemi birden fazla slayt için otomatikleştirebilir miyim?**  
+Evet, video karelerini program aracılığıyla uygulamak için slayt koleksiyonları arasında geçiş yapabilirsiniz.
+
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/net/) ve ek destek için topluluk forumları.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları .NET Belgeleri](https://reference.aspose.com/slides/net/)

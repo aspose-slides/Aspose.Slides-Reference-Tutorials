@@ -114,16 +114,22 @@ This guide has equipped you with the knowledge to enhance your PowerPoint presen
 **Next Steps:**
 Try implementing these steps and experiment with different configurations. Don't forget to explore the extensive documentation available on Aspose's website for more advanced functionalities!
 ## FAQ Section
-1. **What are some common issues when adding columns?**
-   - Ensure your text frame format is correctly accessed before setting column properties.
-2. **Can I change column width manually?**
-   - Currently, Aspose.Slides manages column widths automatically based on content.
-3. **Is it possible to apply different font styles per column?**
-   - Text styling can be applied uniformly within a shape; individual column styling isn't supported.
-4. **How do I handle large text volumes in columns?**
-   - Ensure the container is appropriately sized or break text into smaller sections.
-5. **Can I convert existing PowerPoint files to include these features?**
-   - Yes, load your file and apply the column settings as demonstrated.
+
+**What are some common issues when adding columns?**  
+Ensure your text frame format is correctly accessed before setting column properties.
+
+**Can I change column width manually?**  
+Currently, Aspose.Slides manages column widths automatically based on content.
+
+**Is it possible to apply different font styles per column?**  
+Text styling can be applied uniformly within a shape; individual column styling isn't supported.
+
+**How do I handle large text volumes in columns?**  
+Ensure the container is appropriately sized or break text into smaller sections.
+
+**Can I convert existing PowerPoint files to include these features?**  
+Yes, load your file and apply the column settings as demonstrated.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides for .NET](https://releases.aspose.com/slides/net/)

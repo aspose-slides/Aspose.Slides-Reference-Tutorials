@@ -175,9 +175,12 @@ Python용 Aspose.Slides를 사용할 때 다음 팁을 고려하세요.
 **다음 단계**: 프레젠테이션을 더욱 향상시키기 위해 슬라이드 조작이나 멀티미디어 처리와 같은 Aspose.Slides의 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides란 무엇인가요?**
-   - 이는 Python에서 프로그래밍 방식으로 PowerPoint 파일을 만들고, 편집하고, 변환하기 위한 강력한 라이브러리입니다.
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 프로젝트에 추가하세요.
-3. **라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작하거나 전체 기능에 대한 임시 라이선스를 받을 수 있습니다.
+
+**Aspose.Slides란 무엇인가요?**  
+이는 Python에서 프로그래밍 방식으로 PowerPoint 파일을 만들고, 편집하고, 변환하기 위한 강력한 라이브러리입니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 프로젝트에 추가하세요.
+
+**라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작하거나 전체 기능에 대한 임시 라이선스를 받을 수 있습니다.

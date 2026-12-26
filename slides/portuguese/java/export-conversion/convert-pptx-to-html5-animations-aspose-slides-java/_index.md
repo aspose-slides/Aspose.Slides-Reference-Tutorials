@@ -149,16 +149,21 @@ Este guia orientou você na inicialização de um objeto de apresentação, na c
 Pronto para experimentar? Mergulhe de cabeça e comece a transformar suas apresentações hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Use streaming ou processamento em blocos para gerenciar o uso de memória de forma eficaz.
-2. **Posso personalizar ainda mais as animações para formas específicas?**
-   - Sim, explore o `Shape` métodos de classe para ajustar as configurações de animação.
-3. **Existe uma maneira de visualizar a saída HTML5 antes de salvar?**
-   - Embora o Aspose.Slides não forneça visualizações diretas, você pode renderizar partes da sua apresentação para testar saídas.
-4. **Quais são os requisitos de sistema para executar aplicativos Java Aspose.Slides?**
-   - Certifique-se de que o JDK16 ou posterior esteja instalado e configurado corretamente com seu ambiente de compilação.
-5. **Posso integrar esta solução a um pipeline de CI/CD?**
-   - Com certeza, use scripts Maven ou Gradle para automatizar tarefas de conversão no seu fluxo de trabalho de desenvolvimento.
+
+**Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Use streaming ou processamento em blocos para gerenciar o uso de memória de forma eficaz.
+
+**Posso personalizar ainda mais as animações para formas específicas?**  
+Sim, explore o `Shape` métodos de classe para ajustar as configurações de animação.
+
+**Existe uma maneira de visualizar a saída HTML5 antes de salvar?**  
+Embora o Aspose.Slides não forneça visualizações diretas, você pode renderizar partes da sua apresentação para testar saídas.
+
+**Quais são os requisitos de sistema para executar aplicativos Java Aspose.Slides?**  
+Certifique-se de que o JDK16 ou posterior esteja instalado e configurado corretamente com seu ambiente de compilação.
+
+**Posso integrar esta solução a um pipeline de CI/CD?**  
+Com certeza, use scripts Maven ou Gradle para automatizar tarefas de conversão no seu fluxo de trabalho de desenvolvimento.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -166,20 +166,21 @@ Ibland behöver du bara justera vissa former inom en grupp. Den här funktionen 
 Genom att bemästra formjustering med Aspose.Slides för Java kan du skapa professionella och visuellt tilltalande PowerPoint-presentationer. Experimentera med olika justeringar och grupperingar för att hitta det som fungerar bäst för dina behov. Redo att ta dina presentationsfärdigheter till nästa nivå? Försök att implementera dessa tekniker i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Java?**
-   - Använd Maven- eller Gradle-beroenden, eller ladda ner direkt från Aspose-webbplatsen.
 
-2. **Kan jag justera former över flera bilder?**
-   - Ja, iterera genom bilderna och använd justeringsmetoder efter behov.
+**Hur installerar jag Aspose.Slides för Java?**  
+Använd Maven- eller Gradle-beroenden, eller ladda ner direkt från Aspose-webbplatsen.
 
-3. **Vilka är vanliga problem med formjustering?**
-   - Se till att koordinaterna är korrekta; feljustering beror ofta på felaktiga positioneringsvärden.
+**Kan jag justera former över flera bilder?**  
+Ja, iterera genom bilderna och använd justeringsmetoder efter behov.
 
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Kassera resurser på rätt sätt och använd batchbearbetning för prestandaoptimering.
+**Vilka är vanliga problem med formjustering?**  
+Se till att koordinaterna är korrekta; feljustering beror ofta på felaktiga positioneringsvärden.
 
-5. **Är Aspose.Slides gratis att använda?**
-   - En gratis provperiod är tillgänglig, men en licens krävs för fullständig åtkomst.
+**Hur hanterar jag stora presentationer effektivt?**  
+Kassera resurser på rätt sätt och använd batchbearbetning för prestandaoptimering.
+
+**Är Aspose.Slides gratis att använda?**  
+En gratis provperiod är tillgänglig, men en licens krävs för fullständig åtkomst.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java API-referens](https://reference.aspose.com/slides/java/)

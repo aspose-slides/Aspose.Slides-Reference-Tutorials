@@ -116,16 +116,21 @@ Artık Aspose.Slides for Java kullanarak bir grafiğin yatay ekseninin konumunu 
 Belirli ihtiyaçlarınız için en iyi sonucu vereni görmek için farklı grafik türleri ve yapılandırmaları deneyin. Sunumlarınızı daha da geliştirmek için Aspose.Slides'ın diğer özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Herhangi bir grafik türünde eksen konumunu ayarlayabilir miyim?**
-   - Evet, bu özellik Aspose.Slides tarafından desteklenen çeşitli grafik türlerinde geçerlidir.
-2. **Kaydedilen sunumda değişikliklerim görünmezse ne olur?**
-   - Sunumu kullanarak kaydettiğinizden emin olun `pres.save()` değişikliklerinizi yaptıktan sonra.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Verimli veri yönetimi uygulamalarını kullanın ve artık ihtiyaç duyulmayan nesnelerden kurtulun.
-4. **Aspose.Slides'ı diğer Java kütüphaneleriyle entegre edebilir miyim?**
-   - Kesinlikle, Aspose.Slides diğer Java araçları ve çerçeveleriyle sorunsuz bir şekilde entegre edilebilir.
-5. **Grafik özelleştirmeye ilişkin daha fazla örneği nerede bulabilirim?**
-   - Keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve ek kod örnekleri için.
+
+**Herhangi bir grafik türünde eksen konumunu ayarlayabilir miyim?**  
+Evet, bu özellik Aspose.Slides tarafından desteklenen çeşitli grafik türlerinde geçerlidir.
+
+**Kaydedilen sunumda değişikliklerim görünmezse ne olur?**  
+Sunumu kullanarak kaydettiğinizden emin olun `pres.save()` değişikliklerinizi yaptıktan sonra.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Verimli veri yönetimi uygulamalarını kullanın ve artık ihtiyaç duyulmayan nesnelerden kurtulun.
+
+**Aspose.Slides'ı diğer Java kütüphaneleriyle entegre edebilir miyim?**  
+Kesinlikle, Aspose.Slides diğer Java araçları ve çerçeveleriyle sorunsuz bir şekilde entegre edilebilir.
+
+**Grafik özelleştirmeye ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve ek kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

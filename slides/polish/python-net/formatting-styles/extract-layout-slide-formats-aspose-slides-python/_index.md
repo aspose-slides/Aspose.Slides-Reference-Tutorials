@@ -125,16 +125,20 @@ Poznaj więcej możliwości, integrując Aspose.Slides z innymi systemami lub ro
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - To solidna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
-2. **Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Rozważ przetwarzanie slajdów w partiach i optymalizację kodu pod kątem zarządzania pamięcią.
-3. **Czy mogę automatycznie dostosowywać formaty slajdów?**
-   - Tak, można programowo dostosować formaty wypełnienia i linii, aby spełnić wymagania projektu.
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides z Pythonem?**
-   - Zapoznaj się z kompleksową dokumentacją na stronie [Witryna referencyjna Aspose](https://reference.aspose.com/slides/python-net/).
+**Do czego służy Aspose.Slides for Python?**  
+To solidna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+
+**Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Rozważ przetwarzanie slajdów w partiach i optymalizację kodu pod kątem zarządzania pamięcią.
+
+**Czy mogę automatycznie dostosowywać formaty slajdów?**  
+Tak, można programowo dostosować formaty wypełnienia i linii, aby spełnić wymagania projektu.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides z Pythonem?**  
+Zapoznaj się z kompleksową dokumentacją na stronie [Witryna referencyjna Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

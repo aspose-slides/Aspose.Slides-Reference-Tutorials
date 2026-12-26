@@ -199,20 +199,20 @@ Dans ce tutoriel, vous avez appris à créer et mettre en forme des tableaux dan
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Ajoutez la dépendance via Maven ou Gradle, ou téléchargez-la directement depuis la page des versions d'Aspose.
+**Comment installer Aspose.Slides pour Java ?**  
+Ajoutez la dépendance via Maven ou Gradle, ou téléchargez-la directement depuis la page des versions d'Aspose.
 
-2. **Puis-je fusionner plus de deux cellules adjacentes ?**
-   - Oui, vous pouvez spécifier une plage de lignes et de colonnes à fusionner à l'aide de `mergeCells()` méthode.
+**Puis-je fusionner plus de deux cellules adjacentes ?**  
+Oui, vous pouvez spécifier une plage de lignes et de colonnes à fusionner à l'aide de `mergeCells()` méthode.
 
-3. **Que dois-je faire si mon fichier de présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que le chemin de sortie est correct et que votre application dispose des autorisations d’écriture pour ce répertoire.
+**Que dois-je faire si mon fichier de présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que le chemin de sortie est correct et que votre application dispose des autorisations d’écriture pour ce répertoire.
 
-4. **Comment la division cellulaire affecte-t-elle les cellules fusionnées ?**
-   - La division d'une cellule fusionnée la divise en unités plus petites, qui peuvent être personnalisées selon les besoins.
+**Comment la division cellulaire affecte-t-elle les cellules fusionnées ?**  
+La division d'une cellule fusionnée la divise en unités plus petites, qui peuvent être personnalisées selon les besoins.
 
-5. **Aspose.Slides Java est-il gratuit à utiliser ?**
-   - Vous pouvez commencer avec une version d'essai ; cependant, pour une utilisation continue au-delà de la période d'évaluation, vous devez acheter une licence ou en demander une temporaire.
+**Aspose.Slides Java est-il gratuit à utiliser ?**  
+Vous pouvez commencer avec une version d'essai ; cependant, pour une utilisation continue au-delà de la période d'évaluation, vous devez acheter une licence ou en demander une temporaire.
 
 ## Ressources
 - [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

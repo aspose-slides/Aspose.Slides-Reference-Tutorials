@@ -143,16 +143,21 @@ A questo punto, dovresti avere una solida conoscenza di come aggiungere cornici 
 **Prossimi passi**: Prova a implementare queste tecniche nei tuoi progetti ed esplora funzionalità aggiuntive, come animazioni o transizioni, offerte da Aspose.Slides.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per iniziare l'installazione.
-2. **Posso aggiungere immagini da URL invece che da file locali?**
-   - Attualmente, Aspose.Slides carica le immagini dal file system; se sono ospitate online, sarà necessario prima scaricarle.
-3. **Esiste un modo per regolare dinamicamente sia la scala che la posizione in base al contenuto della diapositiva?**
-   - Sì, puoi calcolare posizioni e scale a livello di programmazione in base alle tue esigenze specifiche prima di impostarle nel codice.
-4. **Cosa succede se il percorso del file immagine non è corretto?**
-   - Aspose.Slides genererà un'eccezione. Assicurarsi sempre che i percorsi dei file siano corretti e accessibili.
-5. **Posso usare Aspose.Slides gratuitamente?**
-   - È possibile scaricare una versione di prova, ma per sfruttare tutte le funzionalità è necessario acquistare una licenza o ottenerne una temporanea.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per iniziare l'installazione.
+
+**Posso aggiungere immagini da URL invece che da file locali?**  
+Attualmente, Aspose.Slides carica le immagini dal file system; se sono ospitate online, sarà necessario prima scaricarle.
+
+**Esiste un modo per regolare dinamicamente sia la scala che la posizione in base al contenuto della diapositiva?**  
+Sì, puoi calcolare posizioni e scale a livello di programmazione in base alle tue esigenze specifiche prima di impostarle nel codice.
+
+**Cosa succede se il percorso del file immagine non è corretto?**  
+Aspose.Slides genererà un'eccezione. Assicurarsi sempre che i percorsi dei file siano corretti e accessibili.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+È possibile scaricare una versione di prova, ma per sfruttare tutte le funzionalità è necessario acquistare una licenza o ottenerne una temporanea.
 
 ## Risorse
 - **Documentazione**: Esplora la completa [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/).

@@ -100,16 +100,21 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 다음 단계로 Aspose.Slides 라이브러리의 기능을 더 탐색하거나 이를 대규모 프로젝트에 통합하는 것을 고려하세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides란 무엇인가요?**
-   - PowerPoint 파일을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Slides 무료 체험판을 시작하려면 어떻게 해야 하나요?**
-   - 체험판을 다운로드하세요 [Aspose 릴리스](https://releases.aspose.com/slides/python-net/).
-3. **어떤 유형의 SmartArt 스타일을 변경할 수 있나요?**
-   - SIMPLE_FILL, CARTOON 등 다양한 스타일이 있습니다.
-4. **Aspose.Slides를 사용하여 다른 PowerPoint 요소를 수정할 수 있나요?**
-   - 네, 텍스트, 이미지, 모양, 애니메이션 등을 조작할 수 있습니다.
-5. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 슬라이드를 선택적으로 처리하고 메모리 사용량을 신중하게 관리합니다.
+
+**Aspose.Slides란 무엇인가요?**  
+PowerPoint 파일을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Slides 무료 체험판을 시작하려면 어떻게 해야 하나요?**  
+체험판을 다운로드하세요 [Aspose 릴리스](https://releases.aspose.com/slides/python-net/).
+
+**어떤 유형의 SmartArt 스타일을 변경할 수 있나요?**  
+SIMPLE_FILL, CARTOON 등 다양한 스타일이 있습니다.
+
+**Aspose.Slides를 사용하여 다른 PowerPoint 요소를 수정할 수 있나요?**  
+네, 텍스트, 이미지, 모양, 애니메이션 등을 조작할 수 있습니다.
+
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+슬라이드를 선택적으로 처리하고 메모리 사용량을 신중하게 관리합니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

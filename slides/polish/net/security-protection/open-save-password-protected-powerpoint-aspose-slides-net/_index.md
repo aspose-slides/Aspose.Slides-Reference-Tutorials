@@ -142,20 +142,21 @@ Kolejne kroki obejmują eksplorację dodatkowych funkcji Aspose.Slides, takich j
 **Wezwanie do działania**: Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś! Podziel się swoimi doświadczeniami i wszelkimi wyzwaniami, jakie napotkasz po drodze.
 
 ## Sekcja FAQ (H2)
-1. **Jak postępować w przypadku podania nieprawidłowego hasła przy otwieraniu prezentacji?**
-   - Użyj bloków try-catch, aby sprawnie zarządzać wyjątkami wynikającymi z nieprawidłowych haseł.
 
-2. **Czy Aspose.Slides otwiera wszystkie formaty PowerPoint?**
-   - Tak, obsługuje różne formaty, w tym PPTX, PPTM (zabezpieczony) i inne.
+**Jak postępować w przypadku podania nieprawidłowego hasła przy otwieraniu prezentacji?**  
+Użyj bloków try-catch, aby sprawnie zarządzać wyjątkami wynikającymi z nieprawidłowych haseł.
 
-3. **Co się stanie, jeśli podczas zapisywania prezentacji katalog wyjściowy nie istnieje?**
-   - Przed zapisaniem sprawdź, czy określona ścieżka istnieje lub utwórz niezbędne katalogi programowo.
+**Czy Aspose.Slides otwiera wszystkie formaty PowerPoint?**  
+Tak, obsługuje różne formaty, w tym PPTX, PPTM (zabezpieczony) i inne.
 
-4. **Czy istnieje możliwość przetwarzania wsadowego wielu prezentacji za pomocą Aspose.Slides?**
-   - Tak, możesz przeglądać pliki i wykonywać operacje, takie jak otwieranie i zapisywanie, w partiach.
+**Co się stanie, jeśli podczas zapisywania prezentacji katalog wyjściowy nie istnieje?**  
+Przed zapisaniem sprawdź, czy określona ścieżka istnieje lub utwórz niezbędne katalogi programowo.
 
-5. **W jaki sposób mogę uzyskać tymczasową licencję w celu przetestowania pełnej funkcjonalności?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Czy istnieje możliwość przetwarzania wsadowego wielu prezentacji za pomocą Aspose.Slides?**  
+Tak, możesz przeglądać pliki i wykonywać operacje, takie jak otwieranie i zapisywanie, w partiach.
+
+**W jaki sposób mogę uzyskać tymczasową licencję w celu przetestowania pełnej funkcjonalności?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
 ## Zasoby
 - **Dokumentacja**: Dowiedz się więcej o Aspose.Slides na stronie [oficjalna dokumentacja](https://reference.aspose.com/slides/net/).

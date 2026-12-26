@@ -171,11 +171,14 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att dyka ner i
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Ett bibliotek som låter dig hantera PowerPoint-presentationer programmatiskt i Java-applikationer.
-2. **Hur skapar jag en tillfällig licens för testning?**
-   - Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
-3. **Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för .NET, C++, PHP, Python, Android, Node.js och mer.
-4. **Vad händer om mina teckensnitt inte visas korrekt efter konvertering?**
-   - Se till att typsnittsfilerna är tillgängliga och korrekt refererade.
+**Vad är Aspose.Slides för Java?**  
+Ett bibliotek som låter dig hantera PowerPoint-presentationer programmatiskt i Java-applikationer.
+
+**Hur skapar jag en tillfällig licens för testning?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+
+**Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för .NET, C++, PHP, Python, Android, Node.js och mer.
+
+**Vad händer om mina teckensnitt inte visas korrekt efter konvertering?**  
+Se till att typsnittsfilerna är tillgängliga och korrekt refererade.

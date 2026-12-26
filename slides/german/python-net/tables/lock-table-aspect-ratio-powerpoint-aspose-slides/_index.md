@@ -137,16 +137,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Tabellenseitenverhältnisse in Pow
 ## FAQ-Bereich
 
 ### Häufige Fragen zum Sperren von Tabellenseitenverhältnissen
-1. **Kann ich das Seitenverhältnis für mehrere Tabellen gleichzeitig sperren?**
-   - Ja, iterieren Sie über alle Formen auf einer Folie und wenden Sie `aspect_ratio_locked` zu jedem Tisch.
-2. **Woher weiß ich, ob meine Lizenz richtig angewendet wird?**
-   - Prüfen Sie dies, indem Sie Funktionen verwenden, für die eine Lizenzierung ohne Einschränkungen erforderlich ist.
-3. **Was passiert, wenn die Seitenverhältnissperre für eine Form nicht unterstützt wird?**
-   - Nicht unterstützte Formen sind davon nicht betroffen. Stellen Sie sicher, dass es sich um eine Tabellen- oder Gruppenform handelt.
-4. **Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**
-   - Verwenden Sie Try-Except-Blöcke, um E/A-bezogene Fehler ordnungsgemäß abzufangen und zu verwalten.
-5. **Können beim Erstellen einer Präsentation Sperren des Seitenverhältnisses angewendet werden?**
-   - Ja, wenden Sie sie an, sobald Tabellen im Workflow erstellt oder geändert werden.
+
+**Kann ich das Seitenverhältnis für mehrere Tabellen gleichzeitig sperren?**  
+Ja, iterieren Sie über alle Formen auf einer Folie und wenden Sie `aspect_ratio_locked` zu jedem Tisch.
+
+**Woher weiß ich, ob meine Lizenz richtig angewendet wird?**  
+Prüfen Sie dies, indem Sie Funktionen verwenden, für die eine Lizenzierung ohne Einschränkungen erforderlich ist.
+
+**Was passiert, wenn die Seitenverhältnissperre für eine Form nicht unterstützt wird?**  
+Nicht unterstützte Formen sind davon nicht betroffen. Stellen Sie sicher, dass es sich um eine Tabellen- oder Gruppenform handelt.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**  
+Verwenden Sie Try-Except-Blöcke, um E/A-bezogene Fehler ordnungsgemäß abzufangen und zu verwalten.
+
+**Können beim Erstellen einer Präsentation Sperren des Seitenverhältnisses angewendet werden?**  
+Ja, wenden Sie sie an, sobald Tabellen im Workflow erstellt oder geändert werden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

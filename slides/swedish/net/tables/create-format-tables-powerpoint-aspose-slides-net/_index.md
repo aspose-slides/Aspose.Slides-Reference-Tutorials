@@ -154,16 +154,21 @@ Du har nu bemästrat hur du skapar och formaterar tabeller i PowerPoint med hjä
 Nästa steg inkluderar att utforska avancerade alternativ för anpassning av bildformat eller integrera Aspose.Slides i större applikationer. Testa det i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   - Det är ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda Aspose.Slides för kommersiella ändamål?**
-   - Ja, med en lämplig licens köpt från Aspose.
-3. **Hur hanterar jag stora datamängder i tabeller?**
-   - Överväg att dela upp data i flera bilder eller använda effektiva minneshanteringstekniker.
-4. **Finns det stöd för andra filformat förutom PPTX?**
-   - Ja, Aspose.Slides stöder olika PowerPoint- och presentationsformat som PDF och bilder.
-5. **Vad händer om mina tabellkanter inte visas som förväntat?**
-   - Se till att dina kantinställningar är korrekt angivna; sök efter uppdateringar eller läs dokumentationen för kända problem.
+
+**Vad är Aspose.Slides för .NET?**  
+Det är ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda Aspose.Slides för kommersiella ändamål?**  
+Ja, med en lämplig licens köpt från Aspose.
+
+**Hur hanterar jag stora datamängder i tabeller?**  
+Överväg att dela upp data i flera bilder eller använda effektiva minneshanteringstekniker.
+
+**Finns det stöd för andra filformat förutom PPTX?**  
+Ja, Aspose.Slides stöder olika PowerPoint- och presentationsformat som PDF och bilder.
+
+**Vad händer om mina tabellkanter inte visas som förväntat?**  
+Se till att dina kantinställningar är korrekt angivna; sök efter uppdateringar eller läs dokumentationen för kända problem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -155,20 +155,20 @@ pres.save(out_dir + "convert_to_html_with_preserving_original_fonts_out.html",
 
 ## FAQ 섹션
 
-1. **Aspose.Slides Python을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - 라이브러리 설치를 위해 pip와 함께 Python 3.x의 호환 버전이 필요합니다.
+**Aspose.Slides Python을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+라이브러리 설치를 위해 pip와 함께 Python 3.x의 호환 버전이 필요합니다.
 
-2. **두 개 이상의 글꼴을 임베드에서 제외할 수 있나요?**
-   - 네, 수정할 수 있습니다 `font_name_exclude_list` 원하는 수의 글꼴을 제외할 수 있습니다.
+**두 개 이상의 글꼴을 임베드에서 제외할 수 있나요?**  
+네, 수정할 수 있습니다 `font_name_exclude_list` 원하는 수의 글꼴을 제외할 수 있습니다.
 
-3. **변환하는 동안 큰 PPTX 파일을 어떻게 처리합니까?**
-   - 성능 고려 사항에서 설명한 대로 세그먼트로 처리하거나 리소스 사용을 최적화하는 것을 고려하세요.
+**변환하는 동안 큰 PPTX 파일을 어떻게 처리합니까?**  
+성능 고려 사항에서 설명한 대로 세그먼트로 처리하거나 리소스 사용을 최적화하는 것을 고려하세요.
 
-4. **Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 그만큼 [공식 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 제공합니다.
+**Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+그만큼 [공식 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 제공합니다.
 
-5. **문제가 발생하면 어떤 지원 옵션을 이용할 수 있나요?**
-   - 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 중심 솔루션을 찾거나 해당 채널을 통해 공식 지원을 받으세요.
+**문제가 발생하면 어떤 지원 옵션을 이용할 수 있나요?**  
+참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 중심 솔루션을 찾거나 해당 채널을 통해 공식 지원을 받으세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

@@ -107,16 +107,22 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Slides 
 Vous avez appris à créer et mettre en forme une forme rectangulaire dans PowerPoint avec Aspose.Slides pour .NET. Ce tutoriel a abordé la configuration de votre environnement, l'implémentation du code et l'exploration d'applications pratiques. Pour approfondir vos connaissances, envisagez de vous plonger dans des formes plus complexes ou d'automatiser des diapositives entières grâce à cette puissante bibliothèque.
 Essayez d’expérimenter différentes couleurs et styles de bordures pour voir comment ils peuvent améliorer vos présentations !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque complète qui permet aux développeurs de créer, modifier et manipuler des présentations PowerPoint par programmation.
-2. **Comment installer Aspose.Slides ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration ci-dessus.
-3. **Puis-je appliquer d’autres formes en utilisant cette méthode ?**
-   - Oui, vous pouvez utiliser un code similaire pour créer diverses formes comme des cercles et des ellipses en modifiant le `ShapeType`.
-4. **Quels sont les problèmes courants lors du formatage des formes ?**
-   - Les problèmes courants incluent un positionnement ou un dimensionnement incorrect en raison d'une mauvaise configuration des paramètres.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez l’utilisation des ressources, gérez efficacement la mémoire et utilisez des pratiques de codage efficaces comme indiqué dans la section sur les performances.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque complète qui permet aux développeurs de créer, modifier et manipuler des présentations PowerPoint par programmation.
+
+**Comment installer Aspose.Slides ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration ci-dessus.
+
+**Puis-je appliquer d’autres formes en utilisant cette méthode ?**  
+Oui, vous pouvez utiliser un code similaire pour créer diverses formes comme des cercles et des ellipses en modifiant le `ShapeType`.
+
+**Quels sont les problèmes courants lors du formatage des formes ?**  
+Les problèmes courants incluent un positionnement ou un dimensionnement incorrect en raison d'une mauvaise configuration des paramètres.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez l’utilisation des ressources, gérez efficacement la mémoire et utilisez des pratiques de codage efficaces comme indiqué dans la section sur les performances.
+
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides pour .NET](https://releases.aspose.com/slides/net/)

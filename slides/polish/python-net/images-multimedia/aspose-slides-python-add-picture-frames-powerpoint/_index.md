@@ -171,20 +171,20 @@ Gratulacje opanowania sztuki dodawania i formatowania ramek obrazów w programie
 
 ## Sekcja FAQ (H2)
 
-1. **Jak zmienić kolor obramowania ramki zdjęcia?**
-   - Regulować `cf.line_format.fill_format.solid_fill_color.color` do dowolnego pożądanego `drawing.Color`.
+**Jak zmienić kolor obramowania ramki zdjęcia?**  
+Regulować `cf.line_format.fill_format.solid_fill_color.color` do dowolnego pożądanego `drawing.Color`.
 
-2. **Czy mogę obracać obrazy w ramkach?**
-   - Tak, użyj `cf.rotation` aby ustawić preferowany kąt.
+**Czy mogę obracać obrazy w ramkach?**  
+Tak, użyj `cf.rotation` aby ustawić preferowany kąt.
 
-3. **Czy można dodać wiele ramek obrazów do jednego slajdu?**
-   - Oczywiście! Powtórz kroki 4 i 5 dla każdego obrazu, który chcesz oprawić.
+**Czy można dodać wiele ramek obrazów do jednego slajdu?**  
+Oczywiście! Powtórz kroki 4 i 5 dla każdego obrazu, który chcesz oprawić.
 
-4. **Co zrobić, jeśli mój obraz nie pasuje do domyślnych wymiarów?**
-   - Modyfikuj parametry szerokości i wysokości podczas wywoływania `add_picture_frame`.
+**Co zrobić, jeśli mój obraz nie pasuje do domyślnych wymiarów?**  
+Modyfikuj parametry szerokości i wysokości podczas wywoływania `add_picture_frame`.
 
-5. **Jak rozwiązywać problemy z instalacją Aspose.Slides?**
-   - Sprawdź zgodność swojej wersji języka Python, upewnij się, że wszystkie zależności są zainstalowane i skonsultuj się z [Fora Aspose](https://forum.aspose.com/c/slides/11) Aby uzyskać dodatkowe wsparcie.
+**Jak rozwiązywać problemy z instalacją Aspose.Slides?**  
+Sprawdź zgodność swojej wersji języka Python, upewnij się, że wszystkie zależności są zainstalowane i skonsultuj się z [Fora Aspose](https://forum.aspose.com/c/slides/11) Aby uzyskać dodatkowe wsparcie.
 
 ## Zasoby
 - **Dokumentacja**:Zanurz się głębiej w funkcjach Aspose.Slides na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

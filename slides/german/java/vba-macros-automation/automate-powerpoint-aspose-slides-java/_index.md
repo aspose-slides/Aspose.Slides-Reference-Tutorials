@@ -167,17 +167,21 @@ Durch die Automatisierung von PowerPoint-Präsentationen mit Aspose.Slides für 
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben? Versuchen Sie, diese Lösungen noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Slides ein, wenn ich neu bei Java bin?**
-   - Beginnen Sie mit der Installation von JDK und der Einrichtung einer Java-IDE wie IntelliJ IDEA oder Eclipse.
-   
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
-3. **Welche Dateiformate unterstützt Aspose.Slides für die Eingabe/Ausgabe?**
-   - Es unterstützt PPT, PPTX und andere gängige Präsentationsformate.
-4. **Wie gehe ich mit Fehlern beim Laden von Präsentationen um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ressourcen ordnungsgemäß freigegeben werden.
-5. **Ist es möglich, Folienübergänge mit Aspose.Slides zu automatisieren?**
-   - Ja, Sie können Folienübergänge programmgesteuert einrichten, um einen reibungsloseren Präsentationsablauf zu gewährleisten.
+
+**Wie richte ich Aspose.Slides ein, wenn ich neu bei Java bin?**  
+Beginnen Sie mit der Installation von JDK und der Einrichtung einer Java-IDE wie IntelliJ IDEA oder Eclipse.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
+
+**Welche Dateiformate unterstützt Aspose.Slides für die Eingabe/Ausgabe?**  
+Es unterstützt PPT, PPTX und andere gängige Präsentationsformate.
+
+**Wie gehe ich mit Fehlern beim Laden von Präsentationen um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ressourcen ordnungsgemäß freigegeben werden.
+
+**Ist es möglich, Folienübergänge mit Aspose.Slides zu automatisieren?**  
+Ja, Sie können Folienübergänge programmgesteuert einrichten, um einen reibungsloseren Präsentationsablauf zu gewährleisten.
 
 ## Ressourcen
 - [Aspose.Slides Java-Dokumentation](https://reference.aspose.com/slides/java/)

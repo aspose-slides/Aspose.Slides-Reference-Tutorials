@@ -91,16 +91,22 @@ Sie wissen nun, wie Sie mit Aspose.Slides für Python vertikale und horizontale 
 **Nächste Schritte:**
 - Setzen Sie diese Schritte um und beobachten Sie Verbesserungen in Ihren Präsentationsdesigns!
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides für Python verwendet?**
-   - Es ermöglicht die programmgesteuerte Bearbeitung von PowerPoint-Präsentationen, einschließlich des Hinzufügens von Zeichenhilfslinien und der Änderung von Textfeldern.
-2. **Wie kann ich mit Aspose.Slides beginnen?**
-   - Installieren Sie es mit pip und folgen Sie der Einrichtungsanleitung in diesem Tutorial.
-3. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz für den vollständigen Zugriff auf die Funktionen.
-4. **Gibt es Einschränkungen bei Zeichenhilfen?**
-   - Eine genaue Berechnung der Offsets und Positionen ist erforderlich.
-5. **Was passiert, wenn beim Speichern von Präsentationen Fehler auftreten?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt und zugänglich sind und dass keine anderen Anwendungen diese Dateien verwenden.
+
+**Wofür wird Aspose.Slides für Python verwendet?**  
+Es ermöglicht die programmgesteuerte Bearbeitung von PowerPoint-Präsentationen, einschließlich des Hinzufügens von Zeichenhilfslinien und der Änderung von Textfeldern.
+
+**Wie kann ich mit Aspose.Slides beginnen?**  
+Installieren Sie es mit pip und folgen Sie der Einrichtungsanleitung in diesem Tutorial.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz für den vollständigen Zugriff auf die Funktionen.
+
+**Gibt es Einschränkungen bei Zeichenhilfen?**  
+Eine genaue Berechnung der Offsets und Positionen ist erforderlich.
+
+**Was passiert, wenn beim Speichern von Präsentationen Fehler auftreten?**  
+Stellen Sie sicher, dass die Dateipfade korrekt und zugänglich sind und dass keine anderen Anwendungen diese Dateien verwenden.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides für Python herunter](https://releases.aspose.com/slides/python-net/)

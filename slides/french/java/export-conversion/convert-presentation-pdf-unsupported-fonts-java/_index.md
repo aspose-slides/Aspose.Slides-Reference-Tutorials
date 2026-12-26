@@ -142,16 +142,21 @@ Pour explorer davantage de fonctionnalités telles que l'exportation d'animation
 Prêt à l'essayer ? Consultez les ressources ci-dessous et commencez à l'utiliser dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce que la pixellisation dans la conversion PDF ?** 
-   La pixellisation convertit le texte en images, garantissant que les polices non prises en charge s'affichent correctement.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   Oui, un essai gratuit vous permet d'explorer ses fonctionnalités.
-3. **Comment gérer efficacement de grandes présentations ?**
-   Utilisez des pratiques de gestion de la mémoire et un traitement par lots lorsque cela est possible.
-4. **Quels sont les problèmes de conversion courants ?**
-   Des problèmes de rendu de police et des erreurs de chemin de fichier se produisent fréquemment.
-5. **Où puis-je trouver plus d'informations sur Aspose.Slides pour Java ?**
-   Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides détaillés.
+
+**Qu'est-ce que la pixellisation dans la conversion PDF ?**  
+La pixellisation convertit le texte en images, garantissant que les polices non prises en charge s'affichent correctement.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit vous permet d'explorer ses fonctionnalités.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des pratiques de gestion de la mémoire et un traitement par lots lorsque cela est possible.
+
+**Quels sont les problèmes de conversion courants ?**  
+Des problèmes de rendu de police et des erreurs de chemin de fichier se produisent fréquemment.
+
+**Où puis-je trouver plus d'informations sur Aspose.Slides pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides détaillés.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

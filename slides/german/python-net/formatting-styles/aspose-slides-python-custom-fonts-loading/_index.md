@@ -146,16 +146,21 @@ Durch die Beherrschung dieser Techniken verbessern Sie die visuelle Qualität Ih
 - Erkunden Sie Integrationsmöglichkeiten wie die Automatisierung der Präsentationserstellung innerhalb von Webanwendungen.
 
 ## FAQ-Bereich
-1. **Welche benutzerdefinierten Schriftartdateitypen werden unterstützt?**
-   - Aspose.Slides unterstützt unter anderem TrueType- (.ttf) und OpenType-Schriftarten (.otf).
-2. **Wie behebe ich Probleme mit Schriftarten, die in meiner Präsentation nicht richtig angezeigt werden?**
-   - Stellen Sie sicher, dass die Schriftdateien zugänglich und kompatibel sind. Überprüfen Sie die Pfadangaben auf Richtigkeit.
-3. **Kann ich mit dieser Methode benutzerdefinierte Schriftarten auf mehrere Präsentationen gleichzeitig anwenden?**
-   - Ja, durchlaufen Sie eine Sammlung von Präsentationsdateien in Ihrem angegebenen Verzeichnis.
-4. **Wie verwalte ich Schriftlizenzen in Aspose.Slides am besten?**
-   - Überprüfen und erneuern Sie Ihre Lizenz regelmäßig nach Bedarf. Einzelheiten finden Sie in der Lizenzdokumentation von Aspose.
-5. **Wie optimiere ich die Leistung, wenn ich mit einer großen Anzahl benutzerdefinierter Schriftarten arbeite?**
-   - Begrenzen Sie die Anzahl gleichzeitig geladener Schriftarten und leeren Sie die Caches nach der Verwendung, um die Effizienz zu steigern.
+
+**Welche benutzerdefinierten Schriftartdateitypen werden unterstützt?**  
+Aspose.Slides unterstützt unter anderem TrueType- (.ttf) und OpenType-Schriftarten (.otf).
+
+**Wie behebe ich Probleme mit Schriftarten, die in meiner Präsentation nicht richtig angezeigt werden?**  
+Stellen Sie sicher, dass die Schriftdateien zugänglich und kompatibel sind. Überprüfen Sie die Pfadangaben auf Richtigkeit.
+
+**Kann ich mit dieser Methode benutzerdefinierte Schriftarten auf mehrere Präsentationen gleichzeitig anwenden?**  
+Ja, durchlaufen Sie eine Sammlung von Präsentationsdateien in Ihrem angegebenen Verzeichnis.
+
+**Wie verwalte ich Schriftlizenzen in Aspose.Slides am besten?**  
+Überprüfen und erneuern Sie Ihre Lizenz regelmäßig nach Bedarf. Einzelheiten finden Sie in der Lizenzdokumentation von Aspose.
+
+**Wie optimiere ich die Leistung, wenn ich mit einer großen Anzahl benutzerdefinierter Schriftarten arbeite?**  
+Begrenzen Sie die Anzahl gleichzeitig geladener Schriftarten und leeren Sie die Caches nach der Verwendung, um die Effizienz zu steigern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

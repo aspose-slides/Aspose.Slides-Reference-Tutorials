@@ -189,20 +189,20 @@ Ready to try it out? Implement this solution in your next project and see the di
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library for manipulating PowerPoint presentations programmatically.
+**What is Aspose.Slides for .NET?**  
+A powerful library for manipulating PowerPoint presentations programmatically.
 
-2. **How do I obtain a license for Aspose.Slides?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to buy or get a temporary trial license.
+**How do I obtain a license for Aspose.Slides?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to buy or get a temporary trial license.
 
-3. **Can I change bullet styles in real-time during a presentation?**
-   - While dynamic changes require specific setup, you can prepare slides with varied styles beforehand using this feature.
+**Can I change bullet styles in real-time during a presentation?**  
+While dynamic changes require specific setup, you can prepare slides with varied styles beforehand using this feature.
 
-4. **What file formats does Aspose.Slides support?**
-   - It supports various formats like PPTX, PDF, and more; refer to [Aspose documentation](https://reference.aspose.com/slides/net/) for details.
+**What file formats does Aspose.Slides support?**  
+It supports various formats like PPTX, PDF, and more; refer to [Aspose documentation](https://reference.aspose.com/slides/net/) for details.
 
-5. **Where can I find support if I encounter issues?**
-   - Visit the [Aspose community forum](https://forum.aspose.com/c/slides/11) for assistance from other developers and Aspose staff.
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose community forum](https://forum.aspose.com/c/slides/11) for assistance from other developers and Aspose staff.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

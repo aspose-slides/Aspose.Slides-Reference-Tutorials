@@ -112,16 +112,20 @@ Dzięki temu przewodnikowi nauczyłeś się dzielić tekst na kolumny w slajdach
 
 ## Sekcja FAQ
 
-1. **Jak mogę podzielić tekst na więcej niż dwie kolumny?**
-   - Dostosuj parametry w `SplitTextByColumns()` aby określić liczbę żądanych kolumn.
-2. **Co się stanie, jeśli mój kształt nie jest Autokształtem?**
-   - Upewnij się, że uzyskujesz dostęp do kształtu obsługującego ramki tekstowe, takie jak `AutoShape`.
-3. **Czy mogę używać tej funkcji w prezentacjach utworzonych przez innych?**
-   - Tak, o ile masz prawo do ich modyfikowania i zapisywania.
-4. **Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides dla .NET?**
-   - Problemy często obejmują brakujące zależności lub nieprawidłowe ścieżki plików. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane.
-5. **Czy Aspose.Slides można bezpłatnie używać w projektach komercyjnych?**
-   - Choć dostępna jest bezpłatna wersja próbna, do użytku komercyjnego wymagana jest licencja.
+**Jak mogę podzielić tekst na więcej niż dwie kolumny?**  
+Dostosuj parametry w `SplitTextByColumns()` aby określić liczbę żądanych kolumn.
+
+**Co się stanie, jeśli mój kształt nie jest Autokształtem?**  
+Upewnij się, że uzyskujesz dostęp do kształtu obsługującego ramki tekstowe, takie jak `AutoShape`.
+
+**Czy mogę używać tej funkcji w prezentacjach utworzonych przez innych?**  
+Tak, o ile masz prawo do ich modyfikowania i zapisywania.
+
+**Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides dla .NET?**  
+Problemy często obejmują brakujące zależności lub nieprawidłowe ścieżki plików. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane.
+
+**Czy Aspose.Slides można bezpłatnie używać w projektach komercyjnych?**  
+Choć dostępna jest bezpłatna wersja próbna, do użytku komercyjnego wymagana jest licencja.
 
 ## Zasoby
 

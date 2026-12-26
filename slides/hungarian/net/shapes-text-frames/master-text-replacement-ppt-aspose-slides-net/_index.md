@@ -148,16 +148,20 @@ Következő lépésként fontold meg az Aspose.Slides fejlettebb funkcióinak ki
 
 ## GYIK szekció
 
-1. **Használhatom ezt PDF-ekhez?**
-   - Igen, az Aspose.Slides számos formátumot támogat, beleértve a PDF fájlokat is. A konkrét módszereket lásd a dokumentációban.
-2. **Hogyan kezelhetek hatékonyan több szövegcserét?**
-   - Használja a kötegelt feldolgozást és optimalizálja a keresési feltételeket.
-3. **Mi van, ha a prezentációim nagyon nagyok?**
-   - Fontolja meg a kisebb részekre bontásukat vagy a memóriahasználat optimalizálását a teljesítménybeli szempontok részben tárgyaltak szerint.
-4. **Ez a funkció az Aspose.Slides összes verziójában elérhető?**
-   - Mindig ellenőrizd a legújabb dokumentációt, hogy biztosan kompatibilis legyen a verzióddal.
-5. **Hogyan oldhatom meg a visszahívási problémákat?**
-   - Biztosítsa a megfelelő végrehajtást `IFindResultCallback` és ellenőrizze, hogy a keresési feltételek megfelelnek-e a kívánt szövegnek.
+**Használhatom ezt PDF-ekhez?**  
+Igen, az Aspose.Slides számos formátumot támogat, beleértve a PDF fájlokat is. A konkrét módszereket lásd a dokumentációban.
+
+**Hogyan kezelhetek hatékonyan több szövegcserét?**  
+Használja a kötegelt feldolgozást és optimalizálja a keresési feltételeket.
+
+**Mi van, ha a prezentációim nagyon nagyok?**  
+Fontolja meg a kisebb részekre bontásukat vagy a memóriahasználat optimalizálását a teljesítménybeli szempontok részben tárgyaltak szerint.
+
+**Ez a funkció az Aspose.Slides összes verziójában elérhető?**  
+Mindig ellenőrizd a legújabb dokumentációt, hogy biztosan kompatibilis legyen a verzióddal.
+
+**Hogyan oldhatom meg a visszahívási problémákat?**  
+Biztosítsa a megfelelő végrehajtást `IFindResultCallback` és ellenőrizze, hogy a keresési feltételek megfelelnek-e a kívánt szövegnek.
 
 ## Erőforrás
 

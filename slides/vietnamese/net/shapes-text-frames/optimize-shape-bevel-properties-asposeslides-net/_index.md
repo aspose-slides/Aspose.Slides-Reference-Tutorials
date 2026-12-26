@@ -125,16 +125,20 @@ Khám phá các tính năng bổ sung của Aspose.Slides để tùy chỉnh th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hiệu ứng vát trong PowerPoint là gì?**
-   - Góc vát tạo thêm chiều sâu, làm cho hình dạng trông có vẻ ba chiều.
-2. **Tôi có thể áp dụng những kỹ thuật này cho tất cả các loại slide không?**
-   - Có, nếu hình dạng hỗ trợ tính năng định dạng 3D.
-3. **Aspose.Slides có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Chỉ xử lý những thành phần cần thiết và quản lý việc sử dụng bộ nhớ một cách hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
+**Hiệu ứng vát trong PowerPoint là gì?**  
+Góc vát tạo thêm chiều sâu, làm cho hình dạng trông có vẻ ba chiều.
+
+**Tôi có thể áp dụng những kỹ thuật này cho tất cả các loại slide không?**  
+Có, nếu hình dạng hỗ trợ tính năng định dạng 3D.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Chỉ xử lý những thành phần cần thiết và quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose Slides .NET](https://reference.aspose.com/slides/net/)

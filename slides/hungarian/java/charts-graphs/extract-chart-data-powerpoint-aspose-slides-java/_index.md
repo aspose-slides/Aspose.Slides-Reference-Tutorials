@@ -179,16 +179,21 @@ Mostanra már alaposan ismerned kell, hogyan lehet diagramadatokat kinyerni a Po
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Java-t?**
-   - Ez egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Ki tudom nyerni a diagram adatait több diáról egyszerre?**
-   - Igen, ismételje meg a `presentation.getSlides()` gyűjtemény a különböző diákon található diagramok eléréséhez.
-3. **Hogyan kezelhetek nagy PowerPoint fájlokat az Aspose.Slides Java segítségével?**
-   - Gondoskodjon a megfelelő memória-elosztásról, és szükség esetén fontolja meg a feladatok kisebb részekre bontását.
-4. **Milyen korlátai vannak az Aspose.Slides ingyenes próbaverziójának használatának?**
-   - Az ingyenes próbaverzió korlátozásokat tartalmazhat a fájlméretre vagy a feldolgozható diák számára vonatkozóan.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides Java használatával?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért és közösségi tanácsért.
+
+**Mire használják az Aspose.Slides Java-t?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Ki tudom nyerni a diagram adatait több diáról egyszerre?**  
+Igen, ismételje meg a `presentation.getSlides()` gyűjtemény a különböző diákon található diagramok eléréséhez.
+
+**Hogyan kezelhetek nagy PowerPoint fájlokat az Aspose.Slides Java segítségével?**  
+Gondoskodjon a megfelelő memória-elosztásról, és szükség esetén fontolja meg a feladatok kisebb részekre bontását.
+
+**Milyen korlátai vannak az Aspose.Slides ingyenes próbaverziójának használatának?**  
+Az ingyenes próbaverzió korlátozásokat tartalmazhat a fájlméretre vagy a feldolgozható diák számára vonatkozóan.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Slides Java használatával?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért és közösségi tanácsért.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

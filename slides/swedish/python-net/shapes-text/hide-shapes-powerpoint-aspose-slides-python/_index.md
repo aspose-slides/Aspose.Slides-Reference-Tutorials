@@ -151,20 +151,20 @@ Som nästa steg, utforska andra funktioner som Aspose.Slides erbjuder för att a
 
 ## FAQ-sektion
 
-1. **Vad är alternativ text i Aspose.Slides?**
-   - Alternativtext fungerar som en identifierare för former i en bild, vilket gör att du kan referera till och manipulera dem programmatiskt.
+**Vad är alternativ text i Aspose.Slides?**  
+Alternativtext fungerar som en identifierare för former i en bild, vilket gör att du kan referera till och manipulera dem programmatiskt.
 
-2. **Kan jag dölja flera former samtidigt baserat på olika kriterier?**
-   - Ja, iterera igenom formsamlingen med specifika villkor för att dölja flera former samtidigt.
+**Kan jag dölja flera former samtidigt baserat på olika kriterier?**  
+Ja, iterera igenom formsamlingen med specifika villkor för att dölja flera former samtidigt.
 
-3. **Är det möjligt att visa former med hjälp av Aspose.Slides för Python?**
-   - Absolut! Ställ in `hidden` egenskapen hos en form tillbaka till `False` för att göra den synlig igen.
+**Är det möjligt att visa former med hjälp av Aspose.Slides för Python?**  
+Absolut! Ställ in `hidden` egenskapen hos en form tillbaka till `False` för att göra den synlig igen.
 
-4. **Hur hanterar jag undantag när jag sparar presentationer?**
-   - Använd try-except-block runt din sparoperation för att effektivt upptäcka och hantera eventuella fel.
+**Hur hanterar jag undantag när jag sparar presentationer?**  
+Använd try-except-block runt din sparoperation för att effektivt upptäcka och hantera eventuella fel.
 
-5. **Kan Aspose.Slides fungera med andra filformat förutom PPTX?**
-   - Ja, Aspose.Slides stöder en mängd olika presentationsformat, inklusive PPT, PDF och mer.
+**Kan Aspose.Slides fungera med andra filformat förutom PPTX?**  
+Ja, Aspose.Slides stöder en mängd olika presentationsformat, inklusive PPT, PDF och mer.
 
 ## Resurser
 

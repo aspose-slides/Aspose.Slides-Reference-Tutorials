@@ -143,16 +143,20 @@ Você aprendeu a configurar o Aspose.Slides, extrair hiperlinks falsos e reais d
 
 ## Seção de perguntas frequentes
 
-1. **Posso extrair hiperlinks de todos os slides de uma só vez?**
-   - Sim, faça um loop em cada slide e aplique a mesma lógica de extração.
-2. **É possível modificar links extraídos?**
-   - Com certeza! Você pode substituir ou atualizar hiperlinks conforme necessário usando os métodos Aspose.Slides.
-3. **Como lidar com links quebrados?**
-   - Use verificações de validação após a extração para identificar e corrigir URLs quebradas.
-4. **Este método pode ser usado no processamento em lote?**
-   - Sim, integre a lógica em scripts para processamento automatizado em lote.
-5. **Quais são os problemas comuns ao extrair hiperlinks?**
-   - Desafios comuns incluem índices de forma incorretos e arquivos inacessíveis — garanta que os caminhos e índices sejam validados.
+**Posso extrair hiperlinks de todos os slides de uma só vez?**  
+Sim, faça um loop em cada slide e aplique a mesma lógica de extração.
+
+**É possível modificar links extraídos?**  
+Com certeza! Você pode substituir ou atualizar hiperlinks conforme necessário usando os métodos Aspose.Slides.
+
+**Como lidar com links quebrados?**  
+Use verificações de validação após a extração para identificar e corrigir URLs quebradas.
+
+**Este método pode ser usado no processamento em lote?**  
+Sim, integre a lógica em scripts para processamento automatizado em lote.
+
+**Quais são os problemas comuns ao extrair hiperlinks?**  
+Desafios comuns incluem índices de forma incorretos e arquivos inacessíveis — garanta que os caminhos e índices sejam validados.
 
 ## Recursos
 

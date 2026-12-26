@@ -155,20 +155,20 @@ Essayez de mettre en œuvre cette solution dans votre prochain projet pour déco
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une image blob ?**
-   - Un blob (objet binaire volumineux) stocke des données sous forme de flux binaire, idéal pour gérer des images ou des fichiers volumineux au sein d'applications.
-   
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
+**Qu'est-ce qu'une image blob ?**  
+Un blob (objet binaire volumineux) stocke des données sous forme de flux binaire, idéal pour gérer des images ou des fichiers volumineux au sein d'applications.
 
-3. **Quels sont les avantages de l’utilisation de flux dans .NET ?**
-   - Les flux permettent une gestion efficace des données et réduisent l'utilisation de la mémoire en traitant les données de manière séquentielle plutôt qu'en les chargeant toutes en même temps.
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
 
-4. **Comment résoudre le problème si mon image n’apparaît pas dans la présentation ?**
-   - Vérifiez le chemin de votre image, assurez-vous que le flux est correctement géré et recherchez d'éventuelles erreurs pendant le processus. `AddImage` processus.
+**Quels sont les avantages de l’utilisation de flux dans .NET ?**  
+Les flux permettent une gestion efficace des données et réduisent l'utilisation de la mémoire en traitant les données de manière séquentielle plutôt qu'en les chargeant toutes en même temps.
 
-5. **Existe-t-il des limites quant à la taille des images que je peux utiliser ?**
-   - Bien qu'Aspose.Slides gère efficacement les fichiers volumineux, soyez attentif aux contraintes de mémoire système et optimisez la résolution de l'image si nécessaire.
+**Comment résoudre le problème si mon image n’apparaît pas dans la présentation ?**  
+Vérifiez le chemin de votre image, assurez-vous que le flux est correctement géré et recherchez d'éventuelles erreurs pendant le processus. `AddImage` processus.
+
+**Existe-t-il des limites quant à la taille des images que je peux utiliser ?**  
+Bien qu'Aspose.Slides gère efficacement les fichiers volumineux, soyez attentif aux contraintes de mémoire système et optimisez la résolution de l'image si nécessaire.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

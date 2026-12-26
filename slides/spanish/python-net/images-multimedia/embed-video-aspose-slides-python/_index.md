@@ -161,20 +161,20 @@ Insertar videos en diapositivas de PowerPoint con Aspose.Slides para Python pued
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo incrustar varios vídeos en una diapositiva?**
-   - Sí, puedes agregar varios fotogramas de vídeo repitiendo el proceso para cada archivo de vídeo.
+**¿Puedo incrustar varios vídeos en una diapositiva?**  
+Sí, puedes agregar varios fotogramas de vídeo repitiendo el proceso para cada archivo de vídeo.
 
-2. **¿Qué formatos son compatibles con los archivos de vídeo?**
-   - Aspose.Slides admite varios formatos comunes como MP4 y WMV.
+**¿Qué formatos son compatibles con los archivos de vídeo?**  
+Aspose.Slides admite varios formatos comunes como MP4 y WMV.
 
-3. **¿Cómo puedo solucionar problemas de reproducción en PowerPoint?**
-   - Verifique que el formato de video sea compatible, asegúrese de que la configuración de cuadros sea correcta y verifique las rutas de archivos.
+**¿Cómo puedo solucionar problemas de reproducción en PowerPoint?**  
+Verifique que el formato de video sea compatible, asegúrese de que la configuración de cuadros sea correcta y verifique las rutas de archivos.
 
-4. **¿Es posible incrustar vídeos desde una fuente en línea?**
-   - Actualmente, Aspose.Slides admite la incrustación de vídeos almacenados localmente en su dispositivo.
+**¿Es posible incrustar vídeos desde una fuente en línea?**  
+Actualmente, Aspose.Slides admite la incrustación de vídeos almacenados localmente en su dispositivo.
 
-5. **¿Puedo modificar presentaciones existentes para agregar videos?**
-   - Sí, puedes abrir cualquier presentación existente y usar el mismo método para incrustar nuevos fotogramas de vídeo.
+**¿Puedo modificar presentaciones existentes para agregar videos?**  
+Sí, puedes abrir cualquier presentación existente y usar el mismo método para incrustar nuevos fotogramas de vídeo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

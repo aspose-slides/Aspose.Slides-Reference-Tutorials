@@ -158,16 +158,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre új prezentációka
 **Következő lépések:** Kísérletezz különböző SmartArt-elrendezésekkel, és fedezd fel az Aspose.Slides könyvtár további funkcióit a prezentációk további fejlesztéséhez.
 
 ## GYIK szekció (H2)
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elérhető próbaverzió. A teljes funkcionalitás eléréséhez érdemes megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
-2. **Hogyan szabhatom testre a SmartArt színeit az Aspose.Slides-ban?**
-   - Használd a `ISmartArtNode` tulajdonságok segítségével programozottan állíthat be csomópont-specifikus színeket és stílusokat.
-3. **Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**
-   - Támogatja a legújabb formátumokat, biztosítva a kompatibilitást a különböző PowerPoint verziók között.
-4. **Integrálhatom az Aspose.Slides-t más .NET könyvtárakkal?**
-   - Igen, zökkenőmentesen integrálható különféle .NET technológiákkal a fokozott funkcionalitás érdekében.
-5. **Hogyan oldhatom meg a SmartArt-tal kapcsolatos gyakori problémákat az Aspose.Slides-ben?**
-   - A megvalósítás során felmerülő gyakori problémák vagy hibák megoldásaiért tekintse meg a dokumentációt és a fórumokat.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elérhető próbaverzió. A teljes funkcionalitás eléréséhez érdemes megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
+
+**Hogyan szabhatom testre a SmartArt színeit az Aspose.Slides-ban?**  
+Használd a `ISmartArtNode` tulajdonságok segítségével programozottan állíthat be csomópont-specifikus színeket és stílusokat.
+
+**Az Aspose.Slides kompatibilis az összes PowerPoint verzióval?**  
+Támogatja a legújabb formátumokat, biztosítva a kompatibilitást a különböző PowerPoint verziók között.
+
+**Integrálhatom az Aspose.Slides-t más .NET könyvtárakkal?**  
+Igen, zökkenőmentesen integrálható különféle .NET technológiákkal a fokozott funkcionalitás érdekében.
+
+**Hogyan oldhatom meg a SmartArt-tal kapcsolatos gyakori problémákat az Aspose.Slides-ben?**  
+A megvalósítás során felmerülő gyakori problémák vagy hibák megoldásaiért tekintse meg a dokumentációt és a fórumokat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/net/)

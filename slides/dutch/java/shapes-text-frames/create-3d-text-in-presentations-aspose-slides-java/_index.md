@@ -185,20 +185,20 @@ Ontdek extra functies in de [Aspose.Slides-documentatie](https://reference.aspos
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-presentaties in Java-toepassingen.
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-presentaties in Java-toepassingen.
 
-2. **Hoe installeer ik Aspose.Slides voor Java met Maven?**
-   - Voeg de afhankelijkheid toe aan uw `pom.xml` bestand zoals weergegeven in het installatiegedeelte hierboven.
+**Hoe installeer ik Aspose.Slides voor Java met Maven?**  
+Voeg de afhankelijkheid toe aan uw `pom.xml` bestand zoals weergegeven in het installatiegedeelte hierboven.
 
-3. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor geavanceerde functies.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor geavanceerde functies.
 
-4. **Wat is het doel van 3D-effecten in presentaties?**
-   - Om diepte en visuele interesse aan uw dia's toe te voegen, waardoor ze aantrekkelijker worden.
+**Wat is het doel van 3D-effecten in presentaties?**  
+Om diepte en visuele interesse aan uw dia's toe te voegen, waardoor ze aantrekkelijker worden.
 
-5. **Hoe sla ik mijn presentatie op als afbeelding?**
-   - Gebruik de `save` methode op een dia-object met het gewenste formaat.
+**Hoe sla ik mijn presentatie op als afbeelding?**  
+Gebruik de `save` methode op een dia-object met het gewenste formaat.
 
 ## Aanbevelingen voor trefwoorden
 - "Aspose.Slides voor Java"

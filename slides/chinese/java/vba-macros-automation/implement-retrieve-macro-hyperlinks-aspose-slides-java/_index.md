@@ -148,16 +148,21 @@ System.out.println("Shape action type is " + actionType);
 在本教程中，我们探索了如何使用 Aspose.Slides for Java 添加和检索宏超链接。按照这些步骤，您可以创建交互式动态演示文稿，从而增强用户参与度。如需进一步探索，您可以考虑深入了解 Aspose.Slides 的其他功能或将其与其他系统集成。
 
 ## 常见问题解答部分
-1. **什么是宏超链接？**
-   - 在演示文稿中单击宏超链接时会触发特定代码。
-2. **如何更改幻灯片中形状的大小和位置？**
-   - 使用 `addAutoShape` 方法的参数来调整尺寸和定位。
-3. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，但请确保遵循内存管理的最佳实践。
-4. **如果我在设置超链接时遇到错误怎么办？**
-   - 检查您的形状是否正确添加并且宏名称是否存在。
-5. **如何了解有关 Aspose.Slides 的更多信息？**
-   - 探索 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获取详细指南和 API 参考。
+
+**什么是宏超链接？**  
+在演示文稿中单击宏超链接时会触发特定代码。
+
+**如何更改幻灯片中形状的大小和位置？**  
+使用 `addAutoShape` 方法的参数来调整尺寸和定位。
+
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，但请确保遵循内存管理的最佳实践。
+
+**如果我在设置超链接时遇到错误怎么办？**  
+检查您的形状是否正确添加并且宏名称是否存在。
+
+**如何了解有关 Aspose.Slides 的更多信息？**  
+探索 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获取详细指南和 API 参考。
 
 ## 资源
 - **文档**：使用 Aspose.Slides for Java 的综合指南： [官方文档](https://reference.aspose.com/slides/java/)

@@ -134,16 +134,21 @@ Este guia abordou como adicionar texto de espaço reservado personalizado em apr
 Tente implementar essas soluções em seu próximo projeto de apresentação!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint usando Python.
-2. **Como posso começar a usar o Aspose.Slides?**
-   - Comece instalando-o via pip: `pip install aspose.slides`.
-3. **Posso adicionar texto personalizado a qualquer tipo de espaço reservado?**
-   - Sim, você pode segmentar diferentes tipos de marcadores de posição, como títulos e subtítulos.
-4. **Quais são as opções de licença para o Aspose.Slides?**
-   - As opções incluem um teste gratuito, licenças temporárias para avaliação ou compra de uma assinatura para uso estendido.
-5. **Como lidar com apresentações grandes de forma eficiente em Python?**
-   - Otimize seu script gerenciando os recursos cuidadosamente e usando práticas de codificação eficientes.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint usando Python.
+
+**Como posso começar a usar o Aspose.Slides?**  
+Comece instalando-o via pip: `pip install aspose.slides`.
+
+**Posso adicionar texto personalizado a qualquer tipo de espaço reservado?**  
+Sim, você pode segmentar diferentes tipos de marcadores de posição, como títulos e subtítulos.
+
+**Quais são as opções de licença para o Aspose.Slides?**  
+As opções incluem um teste gratuito, licenças temporárias para avaliação ou compra de uma assinatura para uso estendido.
+
+**Como lidar com apresentações grandes de forma eficiente em Python?**  
+Otimize seu script gerenciando os recursos cuidadosamente e usando práticas de codificação eficientes.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

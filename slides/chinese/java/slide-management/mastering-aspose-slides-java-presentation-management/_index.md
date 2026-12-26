@@ -206,5 +206,5 @@ try {
 
 ## 常见问题解答部分
 
-1. **问：使用 Aspose.Slides 时如何处理异常？**
-   - 答：使用 try-catch-finally 块来管理异常并确保正确处理资源。
+**使用 Aspose.Slides 时如何处理异常？**  
+使用 try-catch-finally 块来管理异常并确保正确处理资源。

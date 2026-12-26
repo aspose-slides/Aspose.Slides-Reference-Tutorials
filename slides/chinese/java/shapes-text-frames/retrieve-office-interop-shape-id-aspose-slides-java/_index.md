@@ -136,20 +136,20 @@ long officeInteropShapeId = firstSlideShapes.get_Item(0).getOfficeInteropShapeId
 
 ## 常见问题解答部分
 
-1. **检索 Office Interop Shape ID 的目的是什么？**
-   - 以编程方式唯一地标识和操作 PowerPoint 演示文稿中的形状。
+**检索 Office Interop Shape ID 的目的是什么？**  
+以编程方式唯一地标识和操作 PowerPoint 演示文稿中的形状。
 
-2. **如何使用 Aspose.Slides for Java 高效管理大型演示文稿？**
-   - 利用高效的内存管理技术并及时处理资源。
+**如何使用 Aspose.Slides for Java 高效管理大型演示文稿？**  
+利用高效的内存管理技术并及时处理资源。
 
-3. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，或者申请临时许可证以进行延长评估。
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，或者申请临时许可证以进行延长评估。
 
-4. **设置 Aspose.Slides 时有哪些常见问题？**
-   - 构建配置中的依赖关系不正确，并且 JDK 与 Aspose.Slides 之间的版本不匹配。
+**设置 Aspose.Slides 时有哪些常见问题？**  
+构建配置中的依赖关系不正确，并且 JDK 与 Aspose.Slides 之间的版本不匹配。
 
-5. **如何将 Aspose.Slides 集成到现有的 Java 应用程序中？**
-   - 通过 Maven、Gradle 或直接下载将库添加为依赖项，然后初始化 `Presentation` 与您的文件一起分类。
+**如何将 Aspose.Slides 集成到现有的 Java 应用程序中？**  
+通过 Maven、Gradle 或直接下载将库添加为依赖项，然后初始化 `Presentation` 与您的文件一起分类。
 
 ## 资源
 

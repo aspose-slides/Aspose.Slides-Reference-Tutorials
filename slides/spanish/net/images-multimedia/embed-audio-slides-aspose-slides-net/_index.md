@@ -139,16 +139,20 @@ Siguiendo esta guía, podrá agregar sin problemas marcos de audio a sus present
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo incrustar vídeo junto con audio usando Aspose.Slides?**
-   - Sí, puedes agregar fotogramas de vídeo de manera similar usando el `AddVideoFrameEmbedded` método.
-2. **¿Qué formatos son compatibles con el audio incrustado?**
-   - Normalmente se admiten formatos comunes como MP3 y WAV.
-3. **¿Cómo manejo las excepciones durante las operaciones con archivos?**
-   - Utilice bloques try-catch para administrar excepciones relacionadas con el acceso a archivos o problemas de E/S.
-4. **¿Es posible automatizar este proceso para múltiples presentaciones?**
-   - Sí, puedes recorrer una colección de archivos de presentación y aplicar la misma lógica.
-5. **¿Puede Aspose.Slides ejecutarse en cualquier entorno .NET?**
-   - Es compatible con varias versiones de .NET Framework y .NET Core, lo que lo hace versátil para diferentes entornos.
+**¿Puedo incrustar vídeo junto con audio usando Aspose.Slides?**  
+Sí, puedes agregar fotogramas de vídeo de manera similar usando el `AddVideoFrameEmbedded` método.
+
+**¿Qué formatos son compatibles con el audio incrustado?**  
+Normalmente se admiten formatos comunes como MP3 y WAV.
+
+**¿Cómo manejo las excepciones durante las operaciones con archivos?**  
+Utilice bloques try-catch para administrar excepciones relacionadas con el acceso a archivos o problemas de E/S.
+
+**¿Es posible automatizar este proceso para múltiples presentaciones?**  
+Sí, puedes recorrer una colección de archivos de presentación y aplicar la misma lógica.
+
+**¿Puede Aspose.Slides ejecutarse en cualquier entorno .NET?**  
+Es compatible con varias versiones de .NET Framework y .NET Core, lo que lo hace versátil para diferentes entornos.
 
 ## Recursos
 

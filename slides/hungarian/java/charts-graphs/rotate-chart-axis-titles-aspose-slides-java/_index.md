@@ -94,16 +94,22 @@ A legjobb gyakorlatok követése segít az optimális teljesítmény fenntartás
 Ebben az oktatóanyagban bemutattuk, hogyan forgathatjuk el a diagramtengelyek címeit az Aspose.Slides for Java használatával. Ez a funkció jelentősen javíthatja PowerPoint-bemutatóid vizuális hatását. További funkciók felfedezéséhez tekintsd meg a következőt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 **Következő lépések**Kísérletezzen különböző diagramtípusokkal és konfigurációkkal, hogy új módszereket fedezzen fel prezentációi fejlesztésére.
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy könyvtár PowerPoint fájlok létrehozásához, módosításához és konvertálásához Java alkalmazásokban.
-2. **Hogyan forgathatok el más elemeket a tengelycímeken kívül?**
-   - Használjon hasonló szövegblokk-formázási módszereket különböző diaobjektumokon.
-3. **Használható ez a funkció az Aspose.Slides régebbi verzióival?**
-   - Ha lehetséges, ellenőrizze a dokumentációt a verzióspecifikus funkciók és kompatibilitás tekintetében.
-4. **Mi van, ha a diagramom nem jelenik meg mentés után?**
-   - Győződjön meg arról, hogy minden erőforrás megfelelően van kezelve és a try-finally blokkokon belül tárolva.
-5. **Hogyan forgathatom el a vízszintes tengelyek címeit?**
-   - Alkalmazzon hasonló módszereket a `HorizontalAxis` a diagramod objektuma.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy könyvtár PowerPoint fájlok létrehozásához, módosításához és konvertálásához Java alkalmazásokban.
+
+**Hogyan forgathatok el más elemeket a tengelycímeken kívül?**  
+Használjon hasonló szövegblokk-formázási módszereket különböző diaobjektumokon.
+
+**Használható ez a funkció az Aspose.Slides régebbi verzióival?**  
+Ha lehetséges, ellenőrizze a dokumentációt a verzióspecifikus funkciók és kompatibilitás tekintetében.
+
+**Mi van, ha a diagramom nem jelenik meg mentés után?**  
+Győződjön meg arról, hogy minden erőforrás megfelelően van kezelve és a try-finally blokkokon belül tárolva.
+
+**Hogyan forgathatom el a vízszintes tengelyek címeit?**  
+Alkalmazzon hasonló módszereket a `HorizontalAxis` a diagramod objektuma.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)

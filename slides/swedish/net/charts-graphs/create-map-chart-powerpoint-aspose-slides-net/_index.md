@@ -133,16 +133,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar ett interaktivt 
 Redo att ta dina presentationer till nästa nivå? Börja implementera kartdiagram idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för .NET till?**
-   - Det är ett kraftfullt bibliotek för att skapa och manipulera PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Du kan börja med en gratis provperiod för att utvärdera dess funktioner.
-3. **Hur lägger jag till datapunkter i ett kartdiagram?**
-   - Använd `ChartDataWorkbook` objekt för att associera datapunkter med geografiska enheter i din serie.
-4. **Vilka är några vanliga problem när man skapar diagram?**
-   - Se till att du har korrekta data och kontrollera om det finns några saknade referenser eller felaktiga konfigurationer i din kod.
-5. **Var kan jag hitta fler resurser om Aspose.Slides?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och API-referenser.
+
+**Vad används Aspose.Slides för .NET till?**  
+Det är ett kraftfullt bibliotek för att skapa och manipulera PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Du kan börja med en gratis provperiod för att utvärdera dess funktioner.
+
+**Hur lägger jag till datapunkter i ett kartdiagram?**  
+Använd `ChartDataWorkbook` objekt för att associera datapunkter med geografiska enheter i din serie.
+
+**Vilka är några vanliga problem när man skapar diagram?**  
+Se till att du har korrekta data och kontrollera om det finns några saknade referenser eller felaktiga konfigurationer i din kod.
+
+**Var kan jag hitta fler resurser om Aspose.Slides?**  
+Besök [officiell dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/slides/net/

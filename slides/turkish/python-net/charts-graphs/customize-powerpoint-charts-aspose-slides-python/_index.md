@@ -185,20 +185,21 @@ Python için Aspose.Slides ile PowerPoint'te grafik efsanelerini ve eksenleri ö
 Daha fazla keşif için Aspose.Slides'ın daha gelişmiş özelliklerini inceleyin veya sunum becerilerinizi geliştirmek için diğer grafik türlerini deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı birden fazla işletim sisteminde kullanabilir miyim?**
-   - Evet! Windows, macOS ve Linux ile uyumludur.
-   
-2. **Peki ya yazı tipi boyutu beklendiği gibi değişmiyorsa?**
-   - Doğru efsane nesnesini değiştirdiğinizden ve sunumunuzun kaydedildiğinden emin olun.
 
-3. **Bir veri kaynağından grafik güncellemelerini nasıl otomatikleştirebilirim?**
-   - Veri işleme için Aspose.Slides'ı pandas gibi Python kütüphaneleriyle entegre etmeyi düşünün.
+**Aspose.Slides'ı birden fazla işletim sisteminde kullanabilir miyim?**  
+Evet! Windows, macOS ve Linux ile uyumludur.
 
-4. **Kümelenmiş sütunların dışında diğer grafik türleri için destek var mı?**
-   - Kesinlikle! Farklı keşfedin `ChartType` Aspose belgelerindeki seçenekler.
+**Peki ya yazı tipi boyutu beklendiği gibi değişmiyorsa?**  
+Doğru efsane nesnesini değiştirdiğinizden ve sunumunuzun kaydedildiğinden emin olun.
 
-5. **Ehliyetim doğru şekilde uygulanmıyorsa ne yapmalıyım?**
-   - Lisans dosyanızın betiğinizde doğru şekilde referanslandırıldığını doğrulayın ve ipucu için hata mesajlarını kontrol edin.
+**Bir veri kaynağından grafik güncellemelerini nasıl otomatikleştirebilirim?**  
+Veri işleme için Aspose.Slides'ı pandas gibi Python kütüphaneleriyle entegre etmeyi düşünün.
+
+**Kümelenmiş sütunların dışında diğer grafik türleri için destek var mı?**  
+Kesinlikle! Farklı keşfedin `ChartType` Aspose belgelerindeki seçenekler.
+
+**Ehliyetim doğru şekilde uygulanmıyorsa ne yapmalıyım?**  
+Lisans dosyanızın betiğinizde doğru şekilde referanslandırıldığını doğrulayın ve ipucu için hata mesajlarını kontrol edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Referansı](https://reference.aspose.com/slides/python-net/)

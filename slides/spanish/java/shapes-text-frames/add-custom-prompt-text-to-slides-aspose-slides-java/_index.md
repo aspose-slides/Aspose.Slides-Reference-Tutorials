@@ -128,20 +128,20 @@ Ya sabe cómo añadir texto de aviso personalizado a las diapositivas de PowerPo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
 
-2. **¿Cómo manejo los diferentes tipos de marcadores de posición?**
-   - Comprueba el `getPlaceholder().getType()` método y personalizar el texto en consecuencia.
+**¿Cómo manejo los diferentes tipos de marcadores de posición?**  
+Comprueba el `getPlaceholder().getType()` método y personalizar el texto en consecuencia.
 
-3. **¿Puedo aplicar esto a todas las diapositivas?**
-   - Sí, recorra cada diapositiva usando `pres.getSlides()` y aplicar los cambios iterativamente.
+**¿Puedo aplicar esto a todas las diapositivas?**  
+Sí, recorra cada diapositiva usando `pres.getSlides()` y aplicar los cambios iterativamente.
 
-4. **¿Aspose.Slides es de uso gratuito?**
-   - Ofrece una prueba gratuita con funcionalidad limitada; considere comprarla para tener acceso completo.
+**¿Aspose.Slides es de uso gratuito?**  
+Ofrece una prueba gratuita con funcionalidad limitada; considere comprarla para tener acceso completo.
 
-5. **¿Qué pasa si mi presentación no tiene marcadores de posición?**
-   - Es posible que necesite crear o ajustar manualmente los marcadores de posición antes de aplicar texto personalizado.
+**¿Qué pasa si mi presentación no tiene marcadores de posición?**  
+Es posible que necesite crear o ajustar manualmente los marcadores de posición antes de aplicar texto personalizado.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

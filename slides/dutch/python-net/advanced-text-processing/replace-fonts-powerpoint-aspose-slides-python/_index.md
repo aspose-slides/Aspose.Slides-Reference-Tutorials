@@ -101,16 +101,22 @@ We hebben besproken hoe je lettertypevervanging in PowerPoint-bestanden kunt aut
 ### Volgende stappen:
 Experimenteer met andere functies van Aspose.Slides om uw presentatievaardigheden verder te verbeteren!
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Slides voor Python?**
-   - Het wordt gebruikt voor het programmatisch maken, bewerken en converteren van PowerPoint-presentaties.
-2. **Kan ik meerdere lettertypen tegelijk vervangen?**
-   - Ja, u kunt meerdere `replace_font` oproepen binnen een sessie om meerdere lettertypen te wijzigen.
-3. **Hoe ga ik om met problemen met lettertypelicenties?**
-   - Zorg ervoor dat de vervangende lettertypen een licentie hebben voor gebruik in uw omgeving. Aspose verzorgt de weergave van lettertypen, maar niet de licentie.
-4. **Wat moet ik doen als mijn presentatie niet wordt opgeslagen nadat ik wijzigingen heb aangebracht?**
-   - Controleer de directorypaden en machtigingen en zorg dat het script zonder fouten wordt uitgevoerd voordat u het script opslaat.
-5. **Zit er een limiet aan het aantal dia's of lettertypen dat ik kan verwerken?**
-   - Hoewel Aspose.Slides robuust is, zijn voor de verwerking van zeer grote presentaties mogelijk optimalisatietechnieken zoals geheugenbeheer nodig.
+
+**Wat is het primaire gebruik van Aspose.Slides voor Python?**  
+Het wordt gebruikt voor het programmatisch maken, bewerken en converteren van PowerPoint-presentaties.
+
+**Kan ik meerdere lettertypen tegelijk vervangen?**  
+Ja, u kunt meerdere `replace_font` oproepen binnen een sessie om meerdere lettertypen te wijzigen.
+
+**Hoe ga ik om met problemen met lettertypelicenties?**  
+Zorg ervoor dat de vervangende lettertypen een licentie hebben voor gebruik in uw omgeving. Aspose verzorgt de weergave van lettertypen, maar niet de licentie.
+
+**Wat moet ik doen als mijn presentatie niet wordt opgeslagen nadat ik wijzigingen heb aangebracht?**  
+Controleer de directorypaden en machtigingen en zorg dat het script zonder fouten wordt uitgevoerd voordat u het script opslaat.
+
+**Zit er een limiet aan het aantal dia's of lettertypen dat ik kan verwerken?**  
+Hoewel Aspose.Slides robuust is, zijn voor de verwerking van zeer grote presentaties mogelijk optimalisatietechnieken zoals geheugenbeheer nodig.
+
 ## Bronnen
 - [Aspose Slides-documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides voor Python](https://releases.aspose.com/slides/python-net/)

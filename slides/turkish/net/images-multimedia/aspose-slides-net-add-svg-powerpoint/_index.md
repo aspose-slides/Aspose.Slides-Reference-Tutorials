@@ -148,16 +148,21 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek veya daha karmaşık kulla
 - Belge yönetimi çözümlerinizi geliştirmek için Aspose API'lerinin tam paketini keşfedin.
 
 ## SSS Bölümü
-1. **SVG resmi nedir?**
-   - Kalite kaybı olmadan ölçeklemeyi destekleyen, diyagramlar ve çizimler için mükemmel bir SVG (Ölçeklenebilir Vektör Grafikleri) dosya formatı.
-2. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Aspose Java ve C++ da dahil olmak üzere birçok dil için kütüphaneler sağlar.
-3. **SVG'lerde harici kaynakları nasıl kullanırım?**
-   - Özel bir uygulama yapın `IExternalResourceResolver` Görüntüler veya stil sayfaları gibi harici kaynaklara giden yolları dinamik olarak çözmek için.
-4. **PowerPoint'te SVG kullanımının sınırlamaları nelerdir?**
-   - Aspose.Slides çoğu SVG özelliğini desteklese de bazı karmaşık animasyonlar beklendiği gibi işlenmeyebilir.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Kontrol et [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için bize ulaşın veya kapsamlı dokümanlarına bakın.
+
+**SVG resmi nedir?**  
+Kalite kaybı olmadan ölçeklemeyi destekleyen, diyagramlar ve çizimler için mükemmel bir SVG (Ölçeklenebilir Vektör Grafikleri) dosya formatı.
+
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose Java ve C++ da dahil olmak üzere birçok dil için kütüphaneler sağlar.
+
+**SVG'lerde harici kaynakları nasıl kullanırım?**  
+Özel bir uygulama yapın `IExternalResourceResolver` Görüntüler veya stil sayfaları gibi harici kaynaklara giden yolları dinamik olarak çözmek için.
+
+**PowerPoint'te SVG kullanımının sınırlamaları nelerdir?**  
+Aspose.Slides çoğu SVG özelliğini desteklese de bazı karmaşık animasyonlar beklendiği gibi işlenmeyebilir.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Kontrol et [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için bize ulaşın veya kapsamlı dokümanlarına bakın.
 
 ## Kaynaklar
 - **Belgeler:** Aspose.Slides'ta daha fazlasını keşfedin [.NET Belgeleri](https://reference.aspose.com/slides/net/)

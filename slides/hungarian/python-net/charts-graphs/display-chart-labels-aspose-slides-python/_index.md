@@ -119,16 +119,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan jeleníthetsz meg diagramfeliratoka
 **Következő lépések:** Próbáld meg alkalmazni ezeket a technikákat a következő prezentációs projektedben!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t Pythonban licenc nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted az alapvető funkciókat.
-2. **Hogyan szabhatom testre a kördiagramokon túlmutató diagramtípusokat?**
-   - Fedezzen fel másokat `ChartType` az Aspose.Slides könyvtárban elérhető opciók.
-3. **Mi van, ha a címkéim átfedésben vannak vagy eltorzítják a diagramot?**
-   - Módosítsa a feliratok pozícióját és méretét, vagy módosítsa a diagram típusát a jobb áttekinthetőség érdekében.
-4. **Automatizálhatom ezt a folyamatot több diára vonatkozóan?**
-   - Igen, programozottan haladjon végig a diákon a beállítások alkalmazásához.
-5. **Hol találok további haladó funkciókat?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) részletes oktatóanyagokért és útmutatókért.
+
+**Használhatom az Aspose.Slides-t Pythonban licenc nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted az alapvető funkciókat.
+
+**Hogyan szabhatom testre a kördiagramokon túlmutató diagramtípusokat?**  
+Fedezzen fel másokat `ChartType` az Aspose.Slides könyvtárban elérhető opciók.
+
+**Mi van, ha a címkéim átfedésben vannak vagy eltorzítják a diagramot?**  
+Módosítsa a feliratok pozícióját és méretét, vagy módosítsa a diagram típusát a jobb áttekinthetőség érdekében.
+
+**Automatizálhatom ezt a folyamatot több diára vonatkozóan?**  
+Igen, programozottan haladjon végig a diákon a beállítások alkalmazásához.
+
+**Hol találok további haladó funkciókat?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) részletes oktatóanyagokért és útmutatókért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Slides Python referencia](https://reference.aspose.com/slides/python-net/)

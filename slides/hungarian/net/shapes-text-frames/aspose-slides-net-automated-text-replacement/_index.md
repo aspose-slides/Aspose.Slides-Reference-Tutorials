@@ -158,16 +158,21 @@ Készen állsz a gyakorlatba ültetni? Kísérletezz különböző szövegekkel 
 ## GYIK szekció
 
 ### Gyakori kérdések:
-1. **Hogyan kezeljem a kis- és nagybetűk megkülönböztetését szöveg cseréjekor?**
-   - Az Aspose.Slides alapértelmezés szerint kis- és nagybetűérzékeny keresést végez, de a logikát módosíthatod úgy, hogy a kis- és nagybetűket figyelmen kívül hagyd.
-2. **Lecserélhetek szöveget egyszerre több prezentációban?**
-   - Igen, ismételd végig a prezentációs fájljaidat egy ciklusban, és alkalmazd ugyanazt a logikát.
-3. **Mi van, ha a helykitöltőm egy másik szó részeként jelenik meg?**
-   - Módosítsa a keresési feltételeket, vagy használjon reguláris kifejezéseket a pontosabb egyezés érdekében.
-4. **Van támogatás képek szöveg helyett történő lecserélésére?**
-   - Bár ez az oktatóanyag a szövegre összpontosít, az Aspose.Slides API-kat is kínál a képek kezeléséhez és cseréjéhez a prezentációkban.
-5. **Hogyan kezelhetem a helyőrzők nélküli diákat?**
-   - A cserék megkísérlése előtt győződjön meg arról, hogy a logikája ellenőrzi a helyőrzők meglétét.
+
+**Hogyan kezeljem a kis- és nagybetűk megkülönböztetését szöveg cseréjekor?**  
+Az Aspose.Slides alapértelmezés szerint kis- és nagybetűérzékeny keresést végez, de a logikát módosíthatod úgy, hogy a kis- és nagybetűket figyelmen kívül hagyd.
+
+**Lecserélhetek szöveget egyszerre több prezentációban?**  
+Igen, ismételd végig a prezentációs fájljaidat egy ciklusban, és alkalmazd ugyanazt a logikát.
+
+**Mi van, ha a helykitöltőm egy másik szó részeként jelenik meg?**  
+Módosítsa a keresési feltételeket, vagy használjon reguláris kifejezéseket a pontosabb egyezés érdekében.
+
+**Van támogatás képek szöveg helyett történő lecserélésére?**  
+Bár ez az oktatóanyag a szövegre összpontosít, az Aspose.Slides API-kat is kínál a képek kezeléséhez és cseréjéhez a prezentációkban.
+
+**Hogyan kezelhetem a helyőrzők nélküli diákat?**  
+A cserék megkísérlése előtt győződjön meg arról, hogy a logikája ellenőrzi a helyőrzők meglétét.
 
 ## Erőforrás
 

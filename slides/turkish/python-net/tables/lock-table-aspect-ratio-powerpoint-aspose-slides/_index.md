@@ -137,16 +137,21 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint sunumlarında tablo
 ## SSS Bölümü
 
 ### Kilitli Masa En Boy Oranları Hakkında Sık Sorulan Sorular
-1. **Birden fazla tablonun en boy oranını aynı anda kilitleyebilir miyim?**
-   - Evet, slayttaki tüm şekiller üzerinde yineleme yapın ve uygulayın `aspect_ratio_locked` her masaya.
-2. **Lisansımın doğru bir şekilde başvurulduğunu nasıl anlarım?**
-   - Lisans gerektiren özellikleri sınırsız kullanarak kontrol edin.
-3. **Bir şekil için en boy oranı kilidi desteklenmiyorsa ne olur?**
-   - Desteklenmeyen şekilleri etkilemez; tablo veya grup şekli olduğundan emin olun.
-4. **Sunumları kaydederken istisnaları nasıl ele alabilirim?**
-   - IO ile ilgili hataları zarif bir şekilde yakalamak ve yönetmek için try-except bloklarını kullanın.
-5. **Sunum oluşturma sırasında en boy oranı kilidi uygulanabilir mi?**
-   - Evet, iş akışında tablolar oluşturulduğunda veya değiştirildiğinde bunları hemen uygulayın.
+
+**Birden fazla tablonun en boy oranını aynı anda kilitleyebilir miyim?**  
+Evet, slayttaki tüm şekiller üzerinde yineleme yapın ve uygulayın `aspect_ratio_locked` her masaya.
+
+**Lisansımın doğru bir şekilde başvurulduğunu nasıl anlarım?**  
+Lisans gerektiren özellikleri sınırsız kullanarak kontrol edin.
+
+**Bir şekil için en boy oranı kilidi desteklenmiyorsa ne olur?**  
+Desteklenmeyen şekilleri etkilemez; tablo veya grup şekli olduğundan emin olun.
+
+**Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+IO ile ilgili hataları zarif bir şekilde yakalamak ve yönetmek için try-except bloklarını kullanın.
+
+**Sunum oluşturma sırasında en boy oranı kilidi uygulanabilir mi?**  
+Evet, iş akışında tablolar oluşturulduğunda veya değiştirildiğinde bunları hemen uygulayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

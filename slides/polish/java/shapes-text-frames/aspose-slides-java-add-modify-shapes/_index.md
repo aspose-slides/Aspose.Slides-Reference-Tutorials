@@ -184,7 +184,9 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Slides:
 Opanowanie Aspose.Slides for Java umożliwia wydajne automatyzowanie tworzenia slajdów, dodawania kształtów i modyfikacji właściwości. Oszczędza to czas i zapewnia spójność prezentacji. Poznaj je dalej, integrując te techniki w większych projektach lub przepływach pracy, aby w pełni wykorzystać możliwości biblioteki.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wyjątki w Aspose.Slides?**
-   - Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać wyjątkami i zapewnić mechanizmy zapasowe.
-2. **Czy mogę dodawać niestandardowe kształty za pomocą Aspose.Slides dla Java?**
-   - Tak, możesz tworzyć niestandardowe kształty, definiując ich współrzędne i właściwości.
+
+**Jak obsługiwać wyjątki w Aspose.Slides?**  
+Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać wyjątkami i zapewnić mechanizmy zapasowe.
+
+**Czy mogę dodawać niestandardowe kształty za pomocą Aspose.Slides dla Java?**  
+Tak, możesz tworzyć niestandardowe kształty, definiując ich współrzędne i właściwości.

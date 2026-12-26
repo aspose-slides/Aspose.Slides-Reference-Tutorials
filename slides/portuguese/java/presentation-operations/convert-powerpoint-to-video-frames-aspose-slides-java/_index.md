@@ -124,16 +124,21 @@ Agora você aprendeu a converter apresentações do PowerPoint em quadros de ví
 - Explore funcionalidades adicionais do Aspose.Slides, como conversão de PDF ou clonagem de slides.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca poderosa projetada para gerenciar e converter apresentações do PowerPoint em aplicativos Java.
-2. **Como defino os quadros por segundo (FPS) para criação de vídeo?**
-   - Defina o `FPS` variável para a taxa de quadros desejada ao inicializar o `PresentationPlayer`.
-3. **Posso usar esse recurso com versões mais antigas do JDK?**
-   - Garanta a compatibilidade usando uma versão compatível com JDK 16 ou superior.
-4. **Quais são os benefícios de converter slides em quadros de vídeo?**
-   - Aumenta o envolvimento e permite formatos de mídia versáteis além de apresentações estáticas.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Slides?**
-   - Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias abrangentes e referências de API.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa projetada para gerenciar e converter apresentações do PowerPoint em aplicativos Java.
+
+**Como defino os quadros por segundo (FPS) para criação de vídeo?**  
+Defina o `FPS` variável para a taxa de quadros desejada ao inicializar o `PresentationPlayer`.
+
+**Posso usar esse recurso com versões mais antigas do JDK?**  
+Garanta a compatibilidade usando uma versão compatível com JDK 16 ou superior.
+
+**Quais são os benefícios de converter slides em quadros de vídeo?**  
+Aumenta o envolvimento e permite formatos de mídia versáteis além de apresentações estáticas.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Slides?**  
+Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

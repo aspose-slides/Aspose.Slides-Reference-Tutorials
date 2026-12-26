@@ -180,16 +180,21 @@ pres.Save(outputDir + "/OleEdit_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 下一步可能包括探索 Aspose.Slides 的更多高級功能或將這些功能整合到更大的自動化工作流程中。
 
 ## 常見問題部分
-1. **什麼是 OLE 物件？**
-   - OLE 物件允許在 PowerPoint 投影片中嵌入 Excel 電子表格等對象，從而實現互動式和動態簡報。
-2. **我可以在單一簡報中編輯多個 OLE 物件嗎？**
-   - 是的，遍歷所有投影片和形狀以根據需要定位和修改每個嵌入的 OLE 物件。
-3. **如果嵌入的資料不是 Excel 檔案怎麼辦？**
-   - Aspose.Slides 支援各種文件類型；確保使用適當的庫（例如，用於 Word 文件的 Aspose.Words）。
-4. **如何處理包含許多 OLE 物件的大型簡報？**
-   - 優化記憶體使用，並考慮批量處理以保持應用程式效能。
-5. **是否支援其他 PowerPoint 格式？**
-   - 是的，Aspose.Slides 支援各種格式，包括 PPTX、PPTM 等；有關詳細信息，請參閱文件。
+
+**什麼是 OLE 物件？**  
+OLE 物件允許在 PowerPoint 投影片中嵌入 Excel 電子表格等對象，從而實現互動式和動態簡報。
+
+**我可以在單一簡報中編輯多個 OLE 物件嗎？**  
+是的，遍歷所有投影片和形狀以根據需要定位和修改每個嵌入的 OLE 物件。
+
+**如果嵌入的資料不是 Excel 檔案怎麼辦？**  
+Aspose.Slides 支援各種文件類型；確保使用適當的庫（例如，用於 Word 文件的 Aspose.Words）。
+
+**如何處理包含許多 OLE 物件的大型簡報？**  
+優化記憶體使用，並考慮批量處理以保持應用程式效能。
+
+**是否支援其他 PowerPoint 格式？**  
+是的，Aspose.Slides 支援各種格式，包括 PPTX、PPTM 等；有關詳細信息，請參閱文件。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/slides/net/)

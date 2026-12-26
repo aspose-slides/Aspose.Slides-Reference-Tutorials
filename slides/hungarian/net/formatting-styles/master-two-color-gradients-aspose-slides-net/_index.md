@@ -131,16 +131,21 @@ Fedezzen fel további testreszabási lehetőségeket az Aspose.Slides-on belül,
 Próbáld ki ezeket a lépéseket a következő projektedben, hogy meglásd, milyen könnyen készíthetsz professzionális minőségű prezentációs vizuális elemeket!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a .NET CLI vagy a Package Manager telepítési parancsait.
-2. **Alkalmazhatok a kétszínű színátmeneteken kívül más színátmenet stílusokat is?**
-   - Igen, fedezd fel `GradientStyle` beállítások további testreszabásához.
-3. **Mit tegyek, ha a renderelt képeim torznak tűnnek?**
-   - Ellenőrizd a renderelési méreteket, és ügyelj a helyes képarányok betartására.
-4. **Az Aspose.Slides kompatibilis a .NET Core-ral?**
-   - Abszolút! .NET Framework és .NET Core rendszerekhez egyaránt tervezték.
-5. **Hol találok további forrásokat a speciális funkciókról?**
-   - Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a .NET CLI vagy a Package Manager telepítési parancsait.
+
+**Alkalmazhatok a kétszínű színátmeneteken kívül más színátmenet stílusokat is?**  
+Igen, fedezd fel `GradientStyle` beállítások további testreszabásához.
+
+**Mit tegyek, ha a renderelt képeim torznak tűnnek?**  
+Ellenőrizd a renderelési méreteket, és ügyelj a helyes képarányok betartására.
+
+**Az Aspose.Slides kompatibilis a .NET Core-ral?**  
+Abszolút! .NET Framework és .NET Core rendszerekhez egyaránt tervezték.
+
+**Hol találok további forrásokat a speciális funkciókról?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides referencia](https://reference.aspose.com/slides/net/)

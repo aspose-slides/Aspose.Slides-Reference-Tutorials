@@ -169,20 +169,20 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah terapkan teknik-tekn
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Ini adalah pustaka yang memungkinkan manipulasi berkas presentasi secara terprogram dalam Python.
+**Apa itu Aspose.Slides untuk Python?**  
+Ini adalah pustaka yang memungkinkan manipulasi berkas presentasi secara terprogram dalam Python.
 
-2. **Bisakah saya mengelompokkan berbagai jenis bentuk menjadi satu?**
-   - Ya, berbagai jenis bentuk dapat dikelompokkan dalam wadah yang sama.
+**Bisakah saya mengelompokkan berbagai jenis bentuk menjadi satu?**  
+Ya, berbagai jenis bentuk dapat dikelompokkan dalam wadah yang sama.
 
-3. **Bagaimana cara menangani beberapa slide dengan bentuk grup?**
-   - Anda dapat mengulangi koleksi slide dan menerapkan pengelompokan sebagaimana diperlukan untuk masing-masing koleksi.
+**Bagaimana cara menangani beberapa slide dengan bentuk grup?**  
+Anda dapat mengulangi koleksi slide dan menerapkan pengelompokan sebagaimana diperlukan untuk masing-masing koleksi.
 
-4. **Apa masalah umum saat menggunakan Aspose.Slides?**
-   - Masalah umum mencakup kesalahan urutan bentuk atau kesalahan perizinan, yang dapat diatasi dengan mengikuti panduan pengaturan.
+**Apa masalah umum saat menggunakan Aspose.Slides?**  
+Masalah umum mencakup kesalahan urutan bentuk atau kesalahan perizinan, yang dapat diatasi dengan mengikuti panduan pengaturan.
 
-5. **Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Memanfaatkan API dan metode pertukaran data yang didukung oleh sistem target Anda untuk integrasi yang mulus.
+**Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Memanfaatkan API dan metode pertukaran data yang didukung oleh sistem target Anda untuk integrasi yang mulus.
 
 ## Sumber daya
 

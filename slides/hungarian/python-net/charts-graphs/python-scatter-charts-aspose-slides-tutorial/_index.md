@@ -177,16 +177,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és szabhatsz testr
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használat `pip install aspose.slides` a csomag telepítéséhez.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését vagy teljes licenc vásárlását a teljes funkcionalitás érdekében.
-3. **Milyen diagramtípusokat támogat az Aspose.Slides?**
-   - Széles választék, beleértve sáv-, vonal-, kör- és szóródási diagramokat.
-4. **Hogyan szabhatom testre a diagramjelölőket?**
-   - Használd a `marker` tulajdonság a méret és a szimbólumtípus beállításához.
-5. **Vannak-e korlátozások az Aspose.Slides Pythonnal való használatának?**
-   - A teljesítmény a rendszer erőforrásaitól és a megjelenítés összetettségétől függően változhat. Optimalizálja az ebben az útmutatóban ismertetett legjobb gyakorlatokat követve.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használat `pip install aspose.slides` a csomag telepítéséhez.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését vagy teljes licenc vásárlását a teljes funkcionalitás érdekében.
+
+**Milyen diagramtípusokat támogat az Aspose.Slides?**  
+Széles választék, beleértve sáv-, vonal-, kör- és szóródási diagramokat.
+
+**Hogyan szabhatom testre a diagramjelölőket?**  
+Használd a `marker` tulajdonság a méret és a szimbólumtípus beállításához.
+
+**Vannak-e korlátozások az Aspose.Slides Pythonnal való használatának?**  
+A teljesítmény a rendszer erőforrásaitól és a megjelenítés összetettségétől függően változhat. Optimalizálja az ebben az útmutatóban ismertetett legjobb gyakorlatokat követve.
 
 ## Erőforrás
 

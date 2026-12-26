@@ -173,20 +173,20 @@ Pronto para implementar essas soluções em seus próprios projetos? Experimente
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Java?**
-   - Aspose.Slides para Java é uma biblioteca que permite aos desenvolvedores criar, modificar e salvar apresentações do PowerPoint programaticamente.
+**Para que é usado o Aspose.Slides para Java?**  
+Aspose.Slides para Java é uma biblioteca que permite aos desenvolvedores criar, modificar e salvar apresentações do PowerPoint programaticamente.
 
-2. **Como identifico formas SmartArt nos meus slides?**
-   - Percorra as formas do slide usando `slide.getShapes()` e verificar se cada forma é uma instância de `ISmartArt`.
+**Como identifico formas SmartArt nos meus slides?**  
+Percorra as formas do slide usando `slide.getShapes()` e verificar se cada forma é uma instância de `ISmartArt`.
 
-3. **Posso alterar propriedades do nó SmartArt, como cor ou texto?**
-   - Sim, o Aspose.Slides fornece métodos para modificar vários aspectos dos nós SmartArt, incluindo sua aparência e conteúdo.
+**Posso alterar propriedades do nó SmartArt, como cor ou texto?**  
+Sim, o Aspose.Slides fornece métodos para modificar vários aspectos dos nós SmartArt, incluindo sua aparência e conteúdo.
 
-4. **O que devo fazer se minha apresentação não estiver salvando corretamente?**
-   - Certifique-se de ter especificado o caminho correto para o diretório de saída e de que seu aplicativo tenha permissões de gravação nesse local.
+**O que devo fazer se minha apresentação não estiver salvando corretamente?**  
+Certifique-se de ter especificado o caminho correto para o diretório de saída e de que seu aplicativo tenha permissões de gravação nesse local.
 
-5. **Como posso otimizar o desempenho ao processar apresentações grandes?**
-   - Descarte de `Presentation` objetos assim que eles não forem mais necessários e crie um perfil do seu código para encontrar e corrigir quaisquer ineficiências.
+**Como posso otimizar o desempenho ao processar apresentações grandes?**  
+Descarte de `Presentation` objetos assim que eles não forem mais necessários e crie um perfil do seu código para encontrar e corrigir quaisquer ineficiências.
 
 ## Recursos
 

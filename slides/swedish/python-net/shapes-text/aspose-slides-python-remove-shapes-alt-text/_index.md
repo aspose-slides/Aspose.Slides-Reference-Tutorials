@@ -128,16 +128,20 @@ Vid det här laget bör du ha en gedigen förståelse för hur man tar bort form
 
 ## FAQ-sektion
 
-1. **Vad är alternativ text i PowerPoint?**
-   - Alternativ text fungerar som en beskrivning för former, vilket möjliggör identifiering och manipulation genom skript.
-2. **Kan jag ta bort flera former med samma alternativa text samtidigt?**
-   - Ja, genom att iterera över formlistan kan du rikta in dig på att ta bort alla matchningar.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera minnesanvändningen genom att kassera objekt på rätt sätt och bearbeta bilder i omgångar om det behövs.
-4. **Är det möjligt att ändra andra formegenskaper med hjälp av Aspose.Slides?**
-   - Absolut, biblioteket erbjuder omfattande funktionalitet för att modifiera olika attribut för former.
-5. **Vilka är några vanliga fel när man tar bort former?**
-   - Vanliga problem inkluderar felaktig matchning av alternativ text och försök att utföra åtgärder på kasserade presentationer.
+**Vad är alternativ text i PowerPoint?**  
+Alternativ text fungerar som en beskrivning för former, vilket möjliggör identifiering och manipulation genom skript.
+
+**Kan jag ta bort flera former med samma alternativa text samtidigt?**  
+Ja, genom att iterera över formlistan kan du rikta in dig på att ta bort alla matchningar.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera minnesanvändningen genom att kassera objekt på rätt sätt och bearbeta bilder i omgångar om det behövs.
+
+**Är det möjligt att ändra andra formegenskaper med hjälp av Aspose.Slides?**  
+Absolut, biblioteket erbjuder omfattande funktionalitet för att modifiera olika attribut för former.
+
+**Vilka är några vanliga fel när man tar bort former?**  
+Vanliga problem inkluderar felaktig matchning av alternativ text och försök att utföra åtgärder på kasserade presentationer.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

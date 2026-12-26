@@ -144,16 +144,21 @@ Rozważ zbadanie innych funkcji Aspose.Slides, takich jak przejścia slajdów lu
 **Wezwanie do działania**: Wypróbuj te techniki w swoich projektach już dziś! Podziel się swoimi doświadczeniami i wszelkimi wyzwaniami, na które natrafisz.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego projektu.
-2. **Czy mogę zmienić ustawienia czcionki tylko dla wybranych slajdów?**
-   - Tak, zastosuj opcje renderowania dla każdego slajdu w pętli obsługującej każdy slajd.
-3. **Jakie są najczęstsze problemy przy zapisywaniu obrazów slajdów?**
-   - Sprawdź, czy ścieżki istnieją i czy masz uprawnienia do zapisu w katalogu wyjściowym.
-4. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   - Wejdź na oficjalną stronę i złóż wniosek o 30-dniową bezpłatną licencję próbną.
-5. **Czy mogę renderować slajdy w formatach innych niż obrazy?**
-   - Zdecydowanie, sprawdź opcje takie jak eksportowanie do formatu PDF `pres.save()` w różnych formatach.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego projektu.
+
+**Czy mogę zmienić ustawienia czcionki tylko dla wybranych slajdów?**  
+Tak, zastosuj opcje renderowania dla każdego slajdu w pętli obsługującej każdy slajd.
+
+**Jakie są najczęstsze problemy przy zapisywaniu obrazów slajdów?**  
+Sprawdź, czy ścieżki istnieją i czy masz uprawnienia do zapisu w katalogu wyjściowym.
+
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Wejdź na oficjalną stronę i złóż wniosek o 30-dniową bezpłatną licencję próbną.
+
+**Czy mogę renderować slajdy w formatach innych niż obrazy?**  
+Zdecydowanie, sprawdź opcje takie jak eksportowanie do formatu PDF `pres.save()` w różnych formatach.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

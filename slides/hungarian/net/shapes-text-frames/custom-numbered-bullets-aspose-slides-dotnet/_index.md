@@ -123,16 +123,21 @@ A hatékony végrehajtás biztosítása érdekében:
 Elsajátítottad az egyéni számozott felsorolásjelek beállítását PowerPointban az Aspose.Slides .NET használatával. Ez a funkció felbecsülhetetlen értékű strukturált és testreszabott prezentációk készítéséhez. Fedezd fel az Aspose.Slides további funkcióit, vagy integráld különböző rendszerekkel az automatikus jelentéskészítéshez. Kérdések esetén látogass el a következő oldalra: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-et?**
-   - Használja a NuGet Package Manager vagy a .NET CLI parancsokat az ebben az oktatóanyagban leírtak szerint.
-2. **Beállíthatok felsorolásjeles számozást egyszerre az összes diára?**
-   - Igen, haladj végig minden diákon, és alkalmazd ugyanazt a formázási logikát.
-3. **Milyen gyakori problémák vannak az egyéni felsorolásjelekkel?**
-   - Gyakori problémák lehetnek a helytelen számozási sorozatok vagy a szövegformátum-eltérések; győződjön meg arról, hogy a paraméterek helyesen vannak beállítva.
-4. **Hogyan kezeljem a kivételeket prezentációk mentésekor?**
-   - Implementáljon try-catch blokkokat a fájlrendszerrel kapcsolatos hibák szabályos kezeléséhez.
-5. **Van-e korlátozás a testreszabható felsorolásjelek számára?**
-   - Nem, annyi felsoroláspontot testreszabhat, amennyire szüksége van; a teljesítményre vonatkozó szempontok a gép képességeitől függenek.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-et?**  
+Használja a NuGet Package Manager vagy a .NET CLI parancsokat az ebben az oktatóanyagban leírtak szerint.
+
+**Beállíthatok felsorolásjeles számozást egyszerre az összes diára?**  
+Igen, haladj végig minden diákon, és alkalmazd ugyanazt a formázási logikát.
+
+**Milyen gyakori problémák vannak az egyéni felsorolásjelekkel?**  
+Gyakori problémák lehetnek a helytelen számozási sorozatok vagy a szövegformátum-eltérések; győződjön meg arról, hogy a paraméterek helyesen vannak beállítva.
+
+**Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+Implementáljon try-catch blokkokat a fájlrendszerrel kapcsolatos hibák szabályos kezeléséhez.
+
+**Van-e korlátozás a testreszabható felsorolásjelek számára?**  
+Nem, annyi felsoroláspontot testreszabhat, amennyire szüksége van; a teljesítményre vonatkozó szempontok a gép képességeitől függenek.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

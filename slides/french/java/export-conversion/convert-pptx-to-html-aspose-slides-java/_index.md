@@ -149,16 +149,20 @@ Vous savez maintenant comment convertir des fichiers PPTX en HTML avec Aspose.Sl
 
 ## Section FAQ
 
-1. **Comment gérer de grandes présentations ?**
-   - Pensez à les diviser en sections plus petites pour optimiser les temps de chargement.
-2. **Puis-je convertir des fichiers PPTX vers d’autres formats à l’aide d’Aspose.Slides ?**
-   - Oui, Aspose.Slides prend en charge plusieurs formats de sortie, notamment les formats PDF et image.
-3. **Que faire si mon répertoire de sortie n’est pas accessible en écriture ?**
-   - Assurez-vous que votre application dispose des autorisations nécessaires ou gérez les exceptions de manière appropriée.
-4. **Comment puis-je résoudre les problèmes de conversion ?**
-   - Recherchez les erreurs courantes telles que les erreurs de configuration du chemin de fichier ou les limitations de ressources.
-5. **Aspose.Slides Java est-il compatible avec toutes les versions Java ?**
-   - Il prend en charge plusieurs versions de JDK, mais vérifiez la compatibilité avec votre environnement spécifique.
+**Comment gérer de grandes présentations ?**  
+Pensez à les diviser en sections plus petites pour optimiser les temps de chargement.
+
+**Puis-je convertir des fichiers PPTX vers d’autres formats à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats de sortie, notamment les formats PDF et image.
+
+**Que faire si mon répertoire de sortie n’est pas accessible en écriture ?**  
+Assurez-vous que votre application dispose des autorisations nécessaires ou gérez les exceptions de manière appropriée.
+
+**Comment puis-je résoudre les problèmes de conversion ?**  
+Recherchez les erreurs courantes telles que les erreurs de configuration du chemin de fichier ou les limitations de ressources.
+
+**Aspose.Slides Java est-il compatible avec toutes les versions Java ?**  
+Il prend en charge plusieurs versions de JDK, mais vérifiez la compatibilité avec votre environnement spécifique.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

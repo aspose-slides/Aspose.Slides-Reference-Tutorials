@@ -98,16 +98,22 @@ Nauczyłeś się, jak dodać wykres kołowy do slajdów prezentacji za pomocą A
 Aby dowiedzieć się więcej o możliwościach Aspose.Slides, zapoznaj się z jego kompleksową dokumentacją lub poeksperymentuj z różnymi typami i konfiguracjami wykresów.
 **Następne kroki**: Spróbuj wdrożyć te techniki w swoim kolejnym projekcie prezentacji. Możliwości są nieograniczone, jeśli chodzi o wizualizację danych!
 ## Sekcja FAQ
-1. **Jak dostosować kolory wykresu kołowego?**
-   - Używać `chart.chart_data.categories` aby ustawić konkretne zakresy kolorów dla każdego segmentu.
-2. **Czy mogę eksportować prezentacje do różnych formatów za pomocą Aspose.Slides?**
-   - Tak, możesz zapisywać prezentacje w różnych formatach, w tym PDF, PNG i innych.
-3. **Co powinienem zrobić, jeśli źródło danych wykresu często się zmienia?**
-   - Połącz wykres bezpośrednio z dynamicznym źródłem danych, takim jak plik Excel lub baza danych, aby otrzymywać aktualizacje w czasie rzeczywistym.
-4. **W jaki sposób Aspose.Slides obsługuje duże zbiory danych?**
-   - Optymalizacja poprzez przetwarzanie danych w partiach i stosowanie efektywnych technik zarządzania pamięcią.
-5. **Czy można dodać wiele wykresów na jednym slajdzie?**
-   - Tak, na jednym slajdzie możesz utworzyć i umieścić dowolną liczbę wykresów.
+
+**Jak dostosować kolory wykresu kołowego?**  
+Używać `chart.chart_data.categories` aby ustawić konkretne zakresy kolorów dla każdego segmentu.
+
+**Czy mogę eksportować prezentacje do różnych formatów za pomocą Aspose.Slides?**  
+Tak, możesz zapisywać prezentacje w różnych formatach, w tym PDF, PNG i innych.
+
+**Co powinienem zrobić, jeśli źródło danych wykresu często się zmienia?**  
+Połącz wykres bezpośrednio z dynamicznym źródłem danych, takim jak plik Excel lub baza danych, aby otrzymywać aktualizacje w czasie rzeczywistym.
+
+**W jaki sposób Aspose.Slides obsługuje duże zbiory danych?**  
+Optymalizacja poprzez przetwarzanie danych w partiach i stosowanie efektywnych technik zarządzania pamięcią.
+
+**Czy można dodać wiele wykresów na jednym slajdzie?**  
+Tak, na jednym slajdzie możesz utworzyć i umieścić dowolną liczbę wykresów.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Pobieranie Aspose.Slides](https://releases.aspose.com/slides/python-net/)

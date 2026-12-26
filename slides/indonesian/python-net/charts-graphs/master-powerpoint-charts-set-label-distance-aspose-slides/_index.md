@@ -156,20 +156,20 @@ Langkah selanjutnya dapat mencakup penjelajahan opsi penyesuaian bagan lain atau
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi terprogram berkas PowerPoint dalam Python.
-   
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi terprogram berkas PowerPoint dalam Python.
 
-3. **Bagaimana cara menangani presentasi besar?**
-   - Optimalkan penggunaan grafik dan terapkan praktik manajemen memori seperti dijelaskan di atas.
-   
-4. **Jenis bagan apa yang dapat saya buat dengan Aspose.Slides?**
-   - Anda dapat membuat berbagai grafik seperti kolom berkelompok, garis, pai, dll., menggunakan `ChartType` enumerasi.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara.
 
-5. **Bisakah Aspose.Slides terintegrasi dengan pustaka Python lainnya?**
-   - Ya, ini bekerja baik dengan pustaka pemrosesan data seperti Pandas untuk pembuatan bagan dinamis.
+**Bagaimana cara menangani presentasi besar?**  
+Optimalkan penggunaan grafik dan terapkan praktik manajemen memori seperti dijelaskan di atas.
+
+**Jenis bagan apa yang dapat saya buat dengan Aspose.Slides?**  
+Anda dapat membuat berbagai grafik seperti kolom berkelompok, garis, pai, dll., menggunakan `ChartType` enumerasi.
+
+**Bisakah Aspose.Slides terintegrasi dengan pustaka Python lainnya?**  
+Ya, ini bekerja baik dengan pustaka pemrosesan data seperti Pandas untuk pembuatan bagan dinamis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

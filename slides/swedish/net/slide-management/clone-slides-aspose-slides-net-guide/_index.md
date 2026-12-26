@@ -134,20 +134,20 @@ Utforska ytterligare funktioner i Aspose.Slides för att förbättra dina färdi
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett bibliotek för att programmatiskt manipulera PowerPoint-presentationer i .NET-applikationer.
+**Vad är Aspose.Slides för .NET?**  
+Ett bibliotek för att programmatiskt manipulera PowerPoint-presentationer i .NET-applikationer.
 
-2. **Hur klonar jag bilder med C#?**
-   - Använd `AddClone` metod från `ISlideCollection` klass.
+**Hur klonar jag bilder med C#?**  
+Använd `AddClone` metod från `ISlideCollection` klass.
 
-3. **Kan jag klona flera bilder samtidigt?**
-   - Ja, du kan iterera över ett antal bilder och klona dem efter behov.
+**Kan jag klona flera bilder samtidigt?**  
+Ja, du kan iterera över ett antal bilder och klona dem efter behov.
 
-4. **Vilka är vanliga problem vid kloning av diabilder?**
-   - Felaktiga filsökvägar eller saknade beroenden kan leda till fel.
+**Vilka är vanliga problem vid kloning av diabilder?**  
+Felaktiga filsökvägar eller saknade beroenden kan leda till fel.
 
-5. **Var hittar jag fler resurser om Aspose.Slides?**
-   - Checka ut [Asposes dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och handledningar.
+**Var hittar jag fler resurser om Aspose.Slides?**  
+Checka ut [Asposes dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och handledningar.
 
 ## Resurser
 

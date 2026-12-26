@@ -199,10 +199,11 @@ Bu öğreticiyi takip ederek, Java için Aspose.Slides'ı nasıl kuracağınız�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ın Java'daki birincil kullanımı nedir?**
-   - Java uygulamalarında sunum oluşturma, düzenleme ve yönetimini otomatikleştirin.
-2. **Aspose.Slides kullanarak karmaşık slayt düzenleri oluşturabilir miyim?**
-   - Evet, çeşitli şekilleri birleştirerek karmaşık slayt tasarımları oluşturabilirsiniz.
+**Aspose.Slides'ın Java'daki birincil kullanımı nedir?**  
+Java uygulamalarında sunum oluşturma, düzenleme ve yönetimini otomatikleştirin.
+
+**Aspose.Slides kullanarak karmaşık slayt düzenleri oluşturabilir miyim?**  
+Evet, çeşitli şekilleri birleştirerek karmaşık slayt tasarımları oluşturabilirsiniz.
 
 ## Anahtar Kelime Önerileri
 - "Java için Aspose.Slides"

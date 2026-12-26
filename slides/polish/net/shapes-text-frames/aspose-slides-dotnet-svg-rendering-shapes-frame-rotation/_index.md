@@ -131,20 +131,20 @@ Poznaj więcej funkcji Aspose.Slides lub zintegruj tę funkcjonalność ze swoim
 
 ## Sekcja FAQ
 
-1. **Czym jest SVG i dlaczego warto go używać w prezentacjach?**
-   - SVG to skrót od Scalable Vector Graphics (skalowalna grafika wektorowa), idealny do tworzenia wysokiej jakości grafik internetowych ze względu na skalowalność bez utraty jakości.
+**Czym jest SVG i dlaczego warto go używać w prezentacjach?**  
+SVG to skrót od Scalable Vector Graphics (skalowalna grafika wektorowa), idealny do tworzenia wysokiej jakości grafik internetowych ze względu na skalowalność bez utraty jakości.
 
-2. **Jak poradzić sobie z renderowaniem wielu slajdów jednocześnie?**
-   - Użyj pętli, aby przejść przez każdy slajd prezentacji, stosując te same zasady `SVGOptions`.
+**Jak poradzić sobie z renderowaniem wielu slajdów jednocześnie?**  
+Użyj pętli, aby przejść przez każdy slajd prezentacji, stosując te same zasady `SVGOptions`.
 
-3. **Czy mogę modyfikować inne właściwości kształtu podczas konwersji SVG?**
-   - Aspose.Slides oferuje rozbudowane opcje dostosowywania kształtów wykraczające poza sam rozmiar ramki i obrót.
+**Czy mogę modyfikować inne właściwości kształtu podczas konwersji SVG?**  
+Aspose.Slides oferuje rozbudowane opcje dostosowywania kształtów wykraczające poza sam rozmiar ramki i obrót.
 
-4. **Jakie typowe problemy występują podczas renderowania plików SVG za pomocą Aspose.Slides?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki plików lub nieobsługiwane typy kształtów. Upewnij się, że Twój kod obsługuje je płynnie.
+**Jakie typowe problemy występują podczas renderowania plików SVG za pomocą Aspose.Slides?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików lub nieobsługiwane typy kształtów. Upewnij się, że Twój kod obsługuje je płynnie.
 
-5. **Jak mogę zoptymalizować wydajność pracy z dużymi prezentacjami?**
-   - Optymalizacja poprzez przetwarzanie slajdów w partiach i zapewnienie efektywnego zarządzania pamięcią poprzez odpowiednią utylizację obiektów.
+**Jak mogę zoptymalizować wydajność pracy z dużymi prezentacjami?**  
+Optymalizacja poprzez przetwarzanie slajdów w partiach i zapewnienie efektywnego zarządzania pamięcią poprzez odpowiednią utylizację obiektów.
 
 ## Zasoby
 

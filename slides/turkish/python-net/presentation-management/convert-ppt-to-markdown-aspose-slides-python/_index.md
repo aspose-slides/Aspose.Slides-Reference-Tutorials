@@ -157,16 +157,20 @@ Bir sonraki adım olarak, farklı sunumlar deneyin veya bu işlevselliği iş ak
 
 ## SSS Bölümü
 
-1. **Çıkış yolum yoksa ne olur?**
-   - Betiği çalıştırmadan önce dizinin mevcut olduğundan emin olun veya dizinleri dinamik olarak oluşturmak için kodu değiştirin.
-2. **PPTX yerine PPT dosyalarını dönüştürebilir miyim?**
-   - Evet, Aspose.Slides çeşitli PowerPoint formatlarını destekler; sadece uyumlu bir dosya sağladığınızdan emin olun.
-3. **Karmaşık animasyonlara sahip slaytları nasıl işlerim?**
-   - Markdown'un animasyonlar konusunda kısıtlamaları vardır; doğruluk için statik içeriği dışa aktarmaya odaklanın.
-4. **Büyük sunumları yönetmek için en iyi uygulamalar nelerdir?**
-   - Boyutu ve işlem süresini azaltmak için slayt resimlerini daha küçük parçalara ayırmayı veya optimize etmeyi düşünün.
-5. **Farklı platformlar arasında uyumluluk sorunları yaşanıyor mu?**
-   - Aspose.Slides platformlar arasıdır; ancak tutarlılığı sağlamak için çıktınızı her zaman hedef ortamlarda test edin.
+**Çıkış yolum yoksa ne olur?**  
+Betiği çalıştırmadan önce dizinin mevcut olduğundan emin olun veya dizinleri dinamik olarak oluşturmak için kodu değiştirin.
+
+**PPTX yerine PPT dosyalarını dönüştürebilir miyim?**  
+Evet, Aspose.Slides çeşitli PowerPoint formatlarını destekler; sadece uyumlu bir dosya sağladığınızdan emin olun.
+
+**Karmaşık animasyonlara sahip slaytları nasıl işlerim?**  
+Markdown'un animasyonlar konusunda kısıtlamaları vardır; doğruluk için statik içeriği dışa aktarmaya odaklanın.
+
+**Büyük sunumları yönetmek için en iyi uygulamalar nelerdir?**  
+Boyutu ve işlem süresini azaltmak için slayt resimlerini daha küçük parçalara ayırmayı veya optimize etmeyi düşünün.
+
+**Farklı platformlar arasında uyumluluk sorunları yaşanıyor mu?**  
+Aspose.Slides platformlar arasıdır; ancak tutarlılığı sağlamak için çıktınızı her zaman hedef ortamlarda test edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

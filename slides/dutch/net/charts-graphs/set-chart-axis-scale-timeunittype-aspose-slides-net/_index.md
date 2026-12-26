@@ -127,20 +127,21 @@ U hebt geleerd hoe u de schaal van een grafiekas instelt met TimeUnitType in Asp
 Experimenteer met verschillende `TimeUnitType` waarden en verken de extra functies van Aspose.Slides om uw presentaties verder te verrijken.
 
 ## FAQ-sectie
-1. **Wat is TimeUnitType in Aspose.Slides?**
-   - Het is een opsomming waarmee u de schaal van tijdseenheden op de as van een grafiek kunt definiëren, bijvoorbeeld dagen of maanden.
-  
-2. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik een pakketbeheerder zoals NuGet, CLI of Package Manager Console zoals hierboven beschreven.
 
-3. **Kan ik TimeUnitType gebruiken met alle soorten grafieken?**
-   - Ja, het is toepasbaar op verschillende grafiektypen die tijdgebaseerde gegevensrepresentatie ondersteunen.
-  
-4. **Wat moet ik doen als mijn presentatie niet correct wordt weergegeven nadat ik de asschalen heb ingesteld?**
-   - Zorg ervoor dat uw Aspose.Slides-bibliotheek up-to-date is en controleer de initialisatiestappen voor de grafiek.
+**Wat is TimeUnitType in Aspose.Slides?**  
+Het is een opsomming waarmee u de schaal van tijdseenheden op de as van een grafiek kunt definiëren, bijvoorbeeld dagen of maanden.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik een pakketbeheerder zoals NuGet, CLI of Package Manager Console zoals hierboven beschreven.
+
+**Kan ik TimeUnitType gebruiken met alle soorten grafieken?**  
+Ja, het is toepasbaar op verschillende grafiektypen die tijdgebaseerde gegevensrepresentatie ondersteunen.
+
+**Wat moet ik doen als mijn presentatie niet correct wordt weergegeven nadat ik de asschalen heb ingesteld?**  
+Zorg ervoor dat uw Aspose.Slides-bibliotheek up-to-date is en controleer de initialisatiestappen voor de grafiek.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides .NET-referentie](https://reference.aspose.com/slides/net/)

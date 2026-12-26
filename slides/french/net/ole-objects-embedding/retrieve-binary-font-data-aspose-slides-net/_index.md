@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Vous maîtrisez désormais l'extraction de données de polices binaires à partir de présentations PowerPoint grâce à Aspose.Slides pour .NET. Cette fonctionnalité ouvre de nombreuses possibilités de gestion et de manipulation des polices à un niveau granulaire.
 Les prochaines étapes pourraient inclure l'exploration de nouvelles fonctionnalités d'Aspose.Slides, comme la manipulation de diapositives ou la conversion vers d'autres formats. Testez différentes présentations et découvrez comment intégrer cette fonctionnalité à vos projets.
 ## Section FAQ
-1. **Que faire si mon fichier de présentation est corrompu ?**
-   - Assurez l'intégrité de vos fichiers PPTX avant de les traiter. Utilisez des outils comme la fonction de réparation de PowerPoint.
-2. **Puis-je extraire des polices à partir de présentations protégées par mot de passe ?**
-   - Oui, mais vous devrez d'abord les déverrouiller à l'aide des méthodes de décryptage d'Aspose.Slides.
-3. **Comment gérer plusieurs styles de police dans une seule présentation ?**
-   - Itérer sur le `fonts` tableau et utilisation `GetFontBytes()` pour chaque style selon les besoins.
-4. **Quelles sont les erreurs potentielles lors de l’extraction ?**
-   - Les problèmes courants incluent un fichier introuvable, un accès refusé ou des formats de police non pris en charge.
-5. **Ce processus nécessite-t-il beaucoup de ressources ?**
-   - Cela peut dépendre du nombre de polices et de la taille de la présentation ; optimisez-les lorsque cela est possible.
+
+**Que faire si mon fichier de présentation est corrompu ?**  
+Assurez l'intégrité de vos fichiers PPTX avant de les traiter. Utilisez des outils comme la fonction de réparation de PowerPoint.
+
+**Puis-je extraire des polices à partir de présentations protégées par mot de passe ?**  
+Oui, mais vous devrez d'abord les déverrouiller à l'aide des méthodes de décryptage d'Aspose.Slides.
+
+**Comment gérer plusieurs styles de police dans une seule présentation ?**  
+Itérer sur le `fonts` tableau et utilisation `GetFontBytes()` pour chaque style selon les besoins.
+
+**Quelles sont les erreurs potentielles lors de l’extraction ?**  
+Les problèmes courants incluent un fichier introuvable, un accès refusé ou des formats de police non pris en charge.
+
+**Ce processus nécessite-t-il beaucoup de ressources ?**  
+Cela peut dépendre du nombre de polices et de la taille de la présentation ; optimisez-les lorsque cela est possible.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Dernières versions d'Aspose.Slides](https://releases.aspose.com/slides/net/)

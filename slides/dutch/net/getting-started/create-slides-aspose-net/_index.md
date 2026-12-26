@@ -180,20 +180,20 @@ In deze tutorial hebben we onderzocht hoe je dia's kunt maken en configureren me
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar er zijn enkele beperkingen tijdens de evaluatiemodus.
-   
-2. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om het geheugengebruik te optimaliseren en batchverwerkingstechnieken te gebruiken.
-   
-3. **Is het mogelijk om dia's naar andere formaten te exporteren?**
-   - Absoluut! Aspose.Slides ondersteunt meerdere exportformaten, waaronder PDF en afbeeldingen.
-   
-4. **Kan ik de opsommingstekens in mijn tekst aanpassen?**
-   - Ja, u kunt aangepaste opsommingstekens instellen met behulp van de `Bullet.Char` eigendom.
-   
-5. **Wat zijn veelvoorkomende problemen bij het starten met Aspose.Slides?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en dat de licenties correct zijn geconfigureerd.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar er zijn enkele beperkingen tijdens de evaluatiemodus.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om het geheugengebruik te optimaliseren en batchverwerkingstechnieken te gebruiken.
+
+**Is het mogelijk om dia's naar andere formaten te exporteren?**  
+Absoluut! Aspose.Slides ondersteunt meerdere exportformaten, waaronder PDF en afbeeldingen.
+
+**Kan ik de opsommingstekens in mijn tekst aanpassen?**  
+Ja, u kunt aangepaste opsommingstekens instellen met behulp van de `Bullet.Char` eigendom.
+
+**Wat zijn veelvoorkomende problemen bij het starten met Aspose.Slides?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en dat de licenties correct zijn geconfigureerd.
 
 ## Bronnen
 

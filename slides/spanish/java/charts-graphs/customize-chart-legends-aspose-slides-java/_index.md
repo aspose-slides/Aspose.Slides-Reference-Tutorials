@@ -211,20 +211,21 @@ Ahora sabe cómo **change legend font color** y **modify chart legend text** usa
 ¿Listo para elevar sus presentaciones? ¡Implemente los pasos anteriores y vea la diferencia al instante!
 
 ## Sección de Preguntas Frecuentes
-1. **¿Cómo cambio el color del texto de una entrada de la leyenda?**  
-   Use `getFillFormat().setFillType(FillType.Solid)` y luego `setSolidFillColor(Color.YOUR_COLOR)` en el formato de texto de la entrada de la leyenda.
 
-2. **¿Puedo aplicar estos cambios a todas las leyendas de una presentación?**  
-   Sí – itere a través de cada diapositiva, localice cada gráfico y actualice sus entradas de leyenda dentro de un bucle.
+**¿Cómo cambio el color del texto de una entrada de la leyenda?**  
+Use `getFillFormat().setFillType(FillType.Solid)` y luego `setSolidFillColor(Color.YOUR_COLOR)` en el formato de texto de la entrada de la leyenda.
 
-3. **¿Es posible ajustar el tamaño de fuente dinámicamente según la longitud del texto?**  
-   Puede calcular el tamaño necesario con `TextFrame.getTextFrameFormat().getFontHeight()` y establecerlo mediante `setFontHeight(double)`.
+**¿Puedo aplicar estos cambios a todas las leyendas de una presentación?**  
+Sí – itere a través de cada diapositiva, localice cada gráfico y actualice sus entradas de leyenda dentro de un bucle.
 
-4. **¿Qué hago si encuentro problemas con el indexado de entradas de la leyenda?**  
-   Verifique que el índice que usa coincida con el orden de las series; recuerde que los índices comienzan en cero.
+**¿Es posible ajustar el tamaño de fuente dinámicamente según la longitud del texto?**  
+Puede calcular el tamaño necesario con `TextFrame.getTextFrameFormat().getFontHeight()` y establecerlo mediante `setFontHeight(double)`.
 
-5. **¿Dónde encuentro más ejemplos de Aspose.Slides?**  
-   Explore la [Aspose Documentation](https://reference.aspose.com/slides/java/) para guías completas y referencias de API.
+**¿Qué hago si encuentro problemas con el indexado de entradas de la leyenda?**  
+Verifique que el índice que usa coincida con el orden de las series; recuerde que los índices comienzan en cero.
+
+**¿Dónde encuentro más ejemplos de Aspose.Slides?**  
+Explore la [Aspose Documentation](https://reference.aspose.com/slides/java/) para guías completas y referencias de API.
 
 **Preguntas y Respuestas Adicionales**
 

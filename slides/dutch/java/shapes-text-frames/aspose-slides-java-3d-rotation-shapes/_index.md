@@ -132,20 +132,20 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Probeer wat
 
 ## FAQ-sectie
 
-1. **Welke versies van JDK zijn compatibel met Aspose.Slides voor Java 25.4?**
-   - JDK 16 of hoger wordt aanbevolen.
+**Welke versies van JDK zijn compatibel met Aspose.Slides voor Java 25.4?**  
+JDK 16 of hoger wordt aanbevolen.
 
-2. **Hoe kan ik een tijdelijke licentie voor Aspose.Slides verkrijgen?**
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Hoe kan ik een tijdelijke licentie voor Aspose.Slides verkrijgen?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-3. **Is er ondersteuning voor 3D-rotatie op andere vormen dan rechthoeken?**
-   - Ja, vergelijkbare methoden zijn van toepassing op andere AutoVormen die beschikbaar zijn in Aspose.Slides.
+**Is er ondersteuning voor 3D-rotatie op andere vormen dan rechthoeken?**  
+Ja, vergelijkbare methoden zijn van toepassing op andere AutoVormen die beschikbaar zijn in Aspose.Slides.
 
-4. **Kan ik de lichteffecten verder aanpassen?**
-   - De bibliotheek biedt diverse voorinstellingen voor lichtinstallaties en aanpassingsopties.
+**Kan ik de lichteffecten verder aanpassen?**  
+De bibliotheek biedt diverse voorinstellingen voor lichtinstallaties en aanpassingsopties.
 
-5. **Wat moet ik doen als mijn presentatie niet kan worden opgeslagen met toegepaste 3D-effecten?**
-   - Zorg ervoor dat alle bronnen correct zijn geïnitialiseerd en controleer de bestandspadmachtigingen.
+**Wat moet ik doen als mijn presentatie niet kan worden opgeslagen met toegepaste 3D-effecten?**  
+Zorg ervoor dat alle bronnen correct zijn geïnitialiseerd en controleer de bestandspadmachtigingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

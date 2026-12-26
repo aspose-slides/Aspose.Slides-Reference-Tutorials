@@ -137,20 +137,20 @@ Ready to take it further? Implement these techniques in your next presentation!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A library enabling manipulation of PowerPoint files using Python.
+**What is Aspose.Slides for Python?**  
+A library enabling manipulation of PowerPoint files using Python.
 
-2. **How do I install Aspose.Slides?**
-   - Use `pip install aspose.slides` to add it to your environment.
+**How do I install Aspose.Slides?**  
+Use `pip install aspose.slides` to add it to your environment.
 
-3. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, with limitations under the free trial or temporary license options.
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, with limitations under the free trial or temporary license options.
 
-4. **What types of charts can I create using Aspose.Slides?**
-   - Various chart types including clustered column, bar, line, and pie charts.
+**What types of charts can I create using Aspose.Slides?**  
+Various chart types including clustered column, bar, line, and pie charts.
 
-5. **How do I save changes to my PowerPoint presentation?**
-   - Use `pres.save()` method with the desired file path and format.
+**How do I save changes to my PowerPoint presentation?**  
+Use `pres.save()` method with the desired file path and format.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

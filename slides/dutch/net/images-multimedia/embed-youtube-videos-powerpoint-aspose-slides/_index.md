@@ -146,16 +146,21 @@ Bij het werken met multimedia in presentaties:
 Door deze tutorial te volgen, heb je geleerd hoe je YouTube-video's effectief kunt insluiten in PowerPoint-presentaties met Aspose.Slides voor .NET. Deze mogelijkheid kan je presentaties transformeren door een dynamisch en interactief element toe te voegen. Om je vaardigheden verder te verbeteren, kun je andere functies van de Aspose.Slides-bibliotheek verkennen, zoals diagrammanipulatie of dia-overgangen.
 
 ## FAQ-sectie
-1. **Kan ik video's van andere bronnen dan YouTube insluiten?**
-   - Ja, u kunt elke video die toegankelijk is via een URL in een iframe-compatibel formaat insluiten.
-2. **Hoe ga ik om met grote videobestanden in presentaties?**
-   - Overweeg streaming-koppelingen en optimaliseer uw presentatie voor weergave op internet om de laadtijden te verkorten.
-3. **Is het mogelijk om meerdere video's aan één dia toe te voegen?**
-   - Absoluut, je kunt de `AddVideoFrame` methode voor extra video's.
-4. **Wat als de video-URL niet openbaar toegankelijk is?**
-   - Zorg ervoor dat de URL geen verificatie of speciale machtigingen vereist.
-5. **Hoe kan ik de afspeelopties verder aanpassen?**
-   - Raadpleeg de documentatie van Aspose.Slides voor geavanceerde bedieningselementen zoals looping en volume-instellingen.
+
+**Kan ik video's van andere bronnen dan YouTube insluiten?**  
+Ja, u kunt elke video die toegankelijk is via een URL in een iframe-compatibel formaat insluiten.
+
+**Hoe ga ik om met grote videobestanden in presentaties?**  
+Overweeg streaming-koppelingen en optimaliseer uw presentatie voor weergave op internet om de laadtijden te verkorten.
+
+**Is het mogelijk om meerdere video's aan één dia toe te voegen?**  
+Absoluut, je kunt de `AddVideoFrame` methode voor extra video's.
+
+**Wat als de video-URL niet openbaar toegankelijk is?**  
+Zorg ervoor dat de URL geen verificatie of speciale machtigingen vereist.
+
+**Hoe kan ik de afspeelopties verder aanpassen?**  
+Raadpleeg de documentatie van Aspose.Slides voor geavanceerde bedieningselementen zoals looping en volume-instellingen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

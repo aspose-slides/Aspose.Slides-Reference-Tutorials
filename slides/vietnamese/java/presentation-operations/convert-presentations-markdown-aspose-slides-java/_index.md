@@ -156,16 +156,20 @@ Bây giờ bạn đã có các công cụ và kiến thức để chuyển đổ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi bài thuyết trình từ định dạng khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau như PPT và PDF để chuyển đổi.
-2. **Nếu Markdown đã chuyển đổi của tôi trông không đúng thì sao?**
-   - Kiểm tra cài đặt xuất của bạn và đảm bảo bạn đã chọn đúng `MarkdownExportType`.
-3. **Tôi phải xử lý các bài thuyết trình lớn trong quá trình chuyển đổi như thế nào?**
-   - Hãy cân nhắc việc chia nhỏ các bài thuyết trình hoặc tăng phân bổ bộ nhớ JVM.
-4. **Phương pháp này có thể được tự động hóa trong quy trình CI/CD không?**
-   - Chắc chắn rồi! Aspose.Slides có thể được tích hợp vào các tập lệnh xây dựng để tự động hóa.
-5. **Có hỗ trợ nào nếu tôi gặp vấn đề không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Tôi có thể chuyển đổi bài thuyết trình từ định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau như PPT và PDF để chuyển đổi.
+
+**Nếu Markdown đã chuyển đổi của tôi trông không đúng thì sao?**  
+Kiểm tra cài đặt xuất của bạn và đảm bảo bạn đã chọn đúng `MarkdownExportType`.
+
+**Tôi phải xử lý các bài thuyết trình lớn trong quá trình chuyển đổi như thế nào?**  
+Hãy cân nhắc việc chia nhỏ các bài thuyết trình hoặc tăng phân bổ bộ nhớ JVM.
+
+**Phương pháp này có thể được tự động hóa trong quy trình CI/CD không?**  
+Chắc chắn rồi! Aspose.Slides có thể được tích hợp vào các tập lệnh xây dựng để tự động hóa.
+
+**Có hỗ trợ nào nếu tôi gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá các tham chiếu API chi tiết tại [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/).

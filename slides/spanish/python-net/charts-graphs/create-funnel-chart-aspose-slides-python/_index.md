@@ -157,16 +157,21 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 **Llamada a la acción**¡Pruebe implementar esta solución en su próximo proyecto de presentación!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo crear gráficos de embudo para varias diapositivas?**
-   - Sí, repita el proceso de creación del gráfico en diferentes diapositivas según sea necesario.
-2. **¿Cómo actualizo datos dinámicamente?**
-   - Acceder y modificar las celdas del libro antes de agregarlas a la serie.
-3. **¿Existe un límite en el número de categorías?**
-   - Si bien los límites prácticos dependen de la legibilidad de la presentación, Aspose.Slides admite listas de categorías extensas.
-4. **¿Qué tipos de gráficos están disponibles en Aspose.Slides?**
-   - Aspose.Slides ofrece varios gráficos, como de barras, de líneas, circulares y más. Consultar [Tipos de gráficos de Aspose](https://reference.aspose.com/slides/python-net/).
-5. **¿Cómo manejo los errores durante la creación de gráficos?**
-   - Utilice bloques try-except para capturar y depurar excepciones de manera efectiva.
+
+**¿Puedo crear gráficos de embudo para varias diapositivas?**  
+Sí, repita el proceso de creación del gráfico en diferentes diapositivas según sea necesario.
+
+**¿Cómo actualizo datos dinámicamente?**  
+Acceder y modificar las celdas del libro antes de agregarlas a la serie.
+
+**¿Existe un límite en el número de categorías?**  
+Si bien los límites prácticos dependen de la legibilidad de la presentación, Aspose.Slides admite listas de categorías extensas.
+
+**¿Qué tipos de gráficos están disponibles en Aspose.Slides?**  
+Aspose.Slides ofrece varios gráficos, como de barras, de líneas, circulares y más. Consultar [Tipos de gráficos de Aspose](https://reference.aspose.com/slides/python-net/).
+
+**¿Cómo manejo los errores durante la creación de gráficos?**  
+Utilice bloques try-except para capturar y depurar excepciones de manera efectiva.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

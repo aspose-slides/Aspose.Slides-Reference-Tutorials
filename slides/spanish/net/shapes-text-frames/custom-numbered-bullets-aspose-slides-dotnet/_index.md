@@ -123,16 +123,21 @@ Para garantizar una implementación eficiente:
 Ya domina la configuración de viñetas numeradas personalizadas en PowerPoint con Aspose.Slides .NET. Esta función es invaluable para crear presentaciones estructuradas y personalizadas. Explore otras funciones de Aspose.Slides o intégrelo con diferentes sistemas para la generación automatizada de informes. Si tiene alguna pregunta, visite [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides .NET?**
-   - Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET como se describe en este tutorial.
-2. **¿Puedo configurar la numeración de viñetas para todas las diapositivas a la vez?**
-   - Sí, itere a través de cada diapositiva y aplique la misma lógica de formato.
-3. **¿Cuáles son algunos problemas comunes con las balas personalizadas?**
-   - Los problemas comunes incluyen secuencias de numeración incorrectas o discrepancias en el formato de texto; asegúrese de que los parámetros estén configurados correctamente.
-4. **¿Cómo manejo las excepciones al guardar presentaciones?**
-   - Implemente bloques try-catch para administrar con elegancia cualquier error relacionado con el sistema de archivos.
-5. **¿Existe un límite en la cantidad de balas que puedo personalizar?**
-   - No, puedes personalizar tantos puntos como necesites; se aplican consideraciones de rendimiento según las capacidades de tu máquina.
+
+**¿Cómo instalo Aspose.Slides .NET?**  
+Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET como se describe en este tutorial.
+
+**¿Puedo configurar la numeración de viñetas para todas las diapositivas a la vez?**  
+Sí, itere a través de cada diapositiva y aplique la misma lógica de formato.
+
+**¿Cuáles son algunos problemas comunes con las balas personalizadas?**  
+Los problemas comunes incluyen secuencias de numeración incorrectas o discrepancias en el formato de texto; asegúrese de que los parámetros estén configurados correctamente.
+
+**¿Cómo manejo las excepciones al guardar presentaciones?**  
+Implemente bloques try-catch para administrar con elegancia cualquier error relacionado con el sistema de archivos.
+
+**¿Existe un límite en la cantidad de balas que puedo personalizar?**  
+No, puedes personalizar tantos puntos como necesites; se aplican consideraciones de rendimiento según las capacidades de tu máquina.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

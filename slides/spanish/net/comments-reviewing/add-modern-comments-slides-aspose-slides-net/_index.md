@@ -139,16 +139,21 @@ Ya aprendiste a integrar funciones modernas de comentarios en las diapositivas d
 ¡Anímate a intentar implementar esta solución en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo agregar comentarios a todas las diapositivas a la vez?**
-   - Sí, iterar a través de la `Slides` Colección para aplicar comentarios a múltiples diapositivas.
-2. **¿Cómo puedo cambiar la posición de un comentario dinámicamente?**
-   - Utilice cálculos dinámicos con las dimensiones de la diapositiva para ajustar `PointF`.
-3. **¿Es posible eliminar o editar comentarios más tarde?**
-   - Por supuesto. Acceda y modifique los comentarios utilizando su índice en el `Comments` recopilación.
-4. **¿Qué pasa si mi licencia expira durante el desarrollo?**
-   - Considere renovar su licencia o explorar opciones de prueba para obtener acceso continuo.
-5. **¿Puede Aspose.Slides integrarse con otras bibliotecas .NET?**
-   - Sí, se integra perfectamente con muchos frameworks y herramientas .NET populares.
+
+**¿Puedo agregar comentarios a todas las diapositivas a la vez?**  
+Sí, iterar a través de la `Slides` Colección para aplicar comentarios a múltiples diapositivas.
+
+**¿Cómo puedo cambiar la posición de un comentario dinámicamente?**  
+Utilice cálculos dinámicos con las dimensiones de la diapositiva para ajustar `PointF`.
+
+**¿Es posible eliminar o editar comentarios más tarde?**  
+Por supuesto. Acceda y modifique los comentarios utilizando su índice en el `Comments` recopilación.
+
+**¿Qué pasa si mi licencia expira durante el desarrollo?**  
+Considere renovar su licencia o explorar opciones de prueba para obtener acceso continuo.
+
+**¿Puede Aspose.Slides integrarse con otras bibliotecas .NET?**  
+Sí, se integra perfectamente con muchos frameworks y herramientas .NET populares.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

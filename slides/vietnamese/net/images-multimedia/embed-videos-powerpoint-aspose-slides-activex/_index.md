@@ -146,20 +146,20 @@ Hướng dẫn này bao gồm thiết lập mẫu PowerPoint, sao chép slide b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả trong phần thiết lập.
 
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có bản dùng thử miễn phí nhưng hãy cân nhắc mua giấy phép để có nhiều tính năng mở rộng.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có bản dùng thử miễn phí nhưng hãy cân nhắc mua giấy phép để có nhiều tính năng mở rộng.
 
-3. **Những loại phương tiện nào có thể được liên kết bằng ActiveX Controls?**
-   - Video ở các định dạng được hỗ trợ như MP4 có thể được liên kết trực tiếp trong bài thuyết trình.
+**Những loại phương tiện nào có thể được liên kết bằng ActiveX Controls?**  
+Video ở các định dạng được hỗ trợ như MP4 có thể được liên kết trực tiếp trong bài thuyết trình.
 
-4. **Làm thế nào để khắc phục lỗi thiếu video trong bài thuyết trình của tôi?**
-   - Kiểm tra đường dẫn tệp và đảm bảo PowerPoint của bạn hỗ trợ định dạng video được sử dụng.
+**Làm thế nào để khắc phục lỗi thiếu video trong bài thuyết trình của tôi?**  
+Kiểm tra đường dẫn tệp và đảm bảo PowerPoint của bạn hỗ trợ định dạng video được sử dụng.
 
-5. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Nó tương thích với nhiều môi trường .NET, bao gồm .NET Framework và .NET Core/5+.
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Nó tương thích với nhiều môi trường .NET, bao gồm .NET Framework và .NET Core/5+.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

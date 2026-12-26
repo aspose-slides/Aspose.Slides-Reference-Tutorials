@@ -153,11 +153,20 @@ Most már elsajátítottad a FODP PPTX-be és vissza konvertálásának folyamat
 
 ## GYIK szekció
 
-1. **Mi az a FODP?** A Frame OpenDocument Presentation (FODP) egy nyílt szabványú formátum prezentációkhoz, amelyet az ODF csomag részeként fejlesztettek ki.
-2. **Konvertálhatok más formátumokat az Aspose.Slides segítségével?** Igen, az Aspose.Slides számos formátumot támogat, beleértve a PDF-et, a TIFF-et és a képeket.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?** A teljesítmény javítása érdekében érdemes lehet a nagyméretű prezentációkat kisebb részekre bontani az átalakításhoz.
-4. **Van-e fájlméret-korlátozás a prezentációk konvertálásakor?** Bár az Aspose.Slides robusztus, a rendkívül nagy fájlok befolyásolhatják a teljesítményt; érdemes lehet optimalizálni a tartalmat a konvertálás előtt.
-5. **Hol találok további forrásokat az Aspose.Slides funkcióiról?** Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
+**Mi az a FODP?**  
+A Frame OpenDocument Presentation (FODP) egy nyílt szabványú formátum prezentációkhoz, amelyet az ODF csomag részeként fejlesztettek ki.
+
+**Konvertálhatok más formátumokat az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides számos formátumot támogat, beleértve a PDF-et, a TIFF-et és a képeket.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A teljesítmény javítása érdekében érdemes lehet a nagyméretű prezentációkat kisebb részekre bontani az átalakításhoz.
+
+**Van-e fájlméret-korlátozás a prezentációk konvertálásakor?**  
+Bár az Aspose.Slides robusztus, a rendkívül nagy fájlok befolyásolhatják a teljesítményt; érdemes lehet optimalizálni a tartalmat a konvertálás előtt.
+
+**Hol találok további forrásokat az Aspose.Slides funkcióiról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

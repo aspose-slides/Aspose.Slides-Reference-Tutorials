@@ -141,16 +141,21 @@ We hebben besproken hoe je een SmartArt-afbeelding in een presentatie kunt maken
 Wij moedigen u aan om met deze mogelijkheden te experimenteren en te ontdekken hoe ze het beste aansluiten bij uw behoeften!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - U kunt het installeren via Maven, Gradle of direct downloaden zoals beschreven in het installatiegedeelte.
-2. **Kan ik de lay-out van SmartArt-vormen aanpassen?**
-   - Ja, Aspose.Slides ondersteunt verschillende lay-outs, zoals BasicCycle. Meer informatie hierover vindt u in de documentatie.
-3. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van miniaturen?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of machtigingsfouten. Controleer of de uitvoermap correct is ingesteld.
-4. **Is het mogelijk om deze functie te gebruiken met andere Java-frameworks?**
-   - Absoluut! Aspose.Slides kan in elk Java-project worden geïntegreerd, ongeacht het gebruikte framework.
-5. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om taken op te splitsen en objecten na verwerking op de juiste manier af te voeren, om het geheugengebruik effectief te beheren.
+
+**Hoe installeer ik Aspose.Slides voor Java?**  
+U kunt het installeren via Maven, Gradle of direct downloaden zoals beschreven in het installatiegedeelte.
+
+**Kan ik de lay-out van SmartArt-vormen aanpassen?**  
+Ja, Aspose.Slides ondersteunt verschillende lay-outs, zoals BasicCycle. Meer informatie hierover vindt u in de documentatie.
+
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van miniaturen?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of machtigingsfouten. Controleer of de uitvoermap correct is ingesteld.
+
+**Is het mogelijk om deze functie te gebruiken met andere Java-frameworks?**  
+Absoluut! Aspose.Slides kan in elk Java-project worden geïntegreerd, ongeacht het gebruikte framework.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om taken op te splitsen en objecten na verwerking op de juiste manier af te voeren, om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

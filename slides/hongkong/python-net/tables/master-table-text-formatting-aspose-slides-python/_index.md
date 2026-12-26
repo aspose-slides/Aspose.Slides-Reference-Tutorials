@@ -230,8 +230,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides Python？**
-   - 使用 `pip install aspose.slides` 快速設定您的環境。
+**如何安裝 Aspose.Slides Python？**  
+使用 `pip install aspose.slides` 快速設定您的環境。
 
-2. **我可以在形狀內格式化文字嗎？**
-   - 是的，您可以添加和設定各種形狀的文字來強調重點。
+**我可以在形狀內格式化文字嗎？**  
+是的，您可以添加和設定各種形狀的文字來強調重點。

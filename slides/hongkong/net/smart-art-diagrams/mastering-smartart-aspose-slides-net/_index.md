@@ -127,16 +127,21 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 為什麼不在下次示範中嘗試運用這些技巧呢？分享您的結果或遇到的任何挑戰—我們很樂意聽到您的聲音！
 
 ## 常見問題部分
-1. **BasicBlockList 和 BasicProcess 佈局之間有什麼區別？**
-   - `BasicBlockList` 非常適合簡單的要點，而 `BasicProcess` 適合逐步的過程。
-2. **我可以使用 Aspose.Slides 更改 SmartArt 顏色嗎？**
-   - 是的，您可以透過 SmartArt 物件的屬性自訂顏色。
-3. **處理大型簡報時如何確保最佳效能？**
-   - 正確處理物件並監控記憶體使用情況以保持效率。
-4. **所有使用 Aspose.Slides 的情況都需要許可證嗎？**
-   - 非試用、商業用途需要臨時或完整許可證。
-5. **如果我遇到問題，有哪些支援選項？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 獲得社區和官方支持。
+
+**BasicBlockList 和 BasicProcess 佈局之間有什麼區別？**  
+`BasicBlockList` 非常適合簡單的要點，而 `BasicProcess` 適合逐步的過程。
+
+**我可以使用 Aspose.Slides 更改 SmartArt 顏色嗎？**  
+是的，您可以透過 SmartArt 物件的屬性自訂顏色。
+
+**處理大型簡報時如何確保最佳效能？**  
+正確處理物件並監控記憶體使用情況以保持效率。
+
+**所有使用 Aspose.Slides 的情況都需要許可證嗎？**  
+非試用、商業用途需要臨時或完整許可證。
+
+**如果我遇到問題，有哪些支援選項？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 獲得社區和官方支持。
 
 ## 資源
 - **文件**：https://reference.aspose.com/slides/net/

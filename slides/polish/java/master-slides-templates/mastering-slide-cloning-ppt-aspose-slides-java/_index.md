@@ -106,16 +106,22 @@ Podczas pracy z Aspose.Slides dla Java należy pamiętać o następujących wska
 ## Wniosek
 tym samouczku nauczyłeś się, jak klonować slajdy w prezentacji PowerPoint za pomocą Aspose.Slides dla Java. Ta potężna funkcja może zaoszczędzić czas i zapewnić spójność między prezentacjami. Aby kontynuować odkrywanie tego, co oferuje Aspose.Slides, rozważ zanurzenie się w bardziej zaawansowanych funkcjach, takich jak przejścia slajdów lub generowanie treści oparte na danych.
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja JDK wymagana dla Aspose.Slides?**
-   - Zalecany jest JDK 16 lub nowszy.
-2. **Jak rozwiązać problem „ClassNotFoundException” podczas korzystania z Maven?**
-   - Upewnij się, że `pom.xml` plik zawiera właściwe zależności i czy ponownie załadowałeś zależności projektu.
-3. **Czy mogę klonować slajdy pomiędzy różnymi prezentacjami?**
-   - Tak, możesz osiągnąć ten sam cel za pomocą podobnych metod, ładując obie prezentacje do oddzielnych obiektów.
-4. **Jakie są najczęstsze problemy z wydajnością Aspose.Slides?**
-   - Wycieki pamięci z powodu nieusunięcia `Presentation` wystąpień i nadmiernego wykorzystania zasobów podczas obsługi dużych plików.
-5. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Jaka jest minimalna wersja JDK wymagana dla Aspose.Slides?**  
+Zalecany jest JDK 16 lub nowszy.
+
+**Jak rozwiązać problem „ClassNotFoundException” podczas korzystania z Maven?**  
+Upewnij się, że `pom.xml` plik zawiera właściwe zależności i czy ponownie załadowałeś zależności projektu.
+
+**Czy mogę klonować slajdy pomiędzy różnymi prezentacjami?**  
+Tak, możesz osiągnąć ten sam cel za pomocą podobnych metod, ładując obie prezentacje do oddzielnych obiektów.
+
+**Jakie są najczęstsze problemy z wydajnością Aspose.Slides?**  
+Wycieki pamięci z powodu nieusunięcia `Presentation` wystąpień i nadmiernego wykorzystania zasobów podczas obsługi dużych plików.
+
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
 ## Zasoby
 - Dokumentacja: [Aspose.Slides Dokumentacja API Java](https://reference.aspose.com/slides/java/)
 - Pobierać: [Aspose.Slides dla wydań Java](https://releases.aspose.com/slides/java/)

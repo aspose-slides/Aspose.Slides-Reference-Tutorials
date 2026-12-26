@@ -130,8 +130,9 @@ Agora você aprendeu a criar formas e adicionar molduras de texto usando o Aspos
 Para explorar mais os recursos do Aspose.Slides, considere consultar sua documentação abrangente ou experimentar outros recursos, como transições de slides e animações.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides para .NET em projetos comerciais?**
-   - Sim, mas você precisará de uma licença adequada para uso comercial.
-   
-2. **Como faço para salvar a apresentação depois de fazer alterações?**
-   - Use `presentation.Save("nomedoarquivo.pptx\
+
+**Posso usar o Aspose.Slides para .NET em projetos comerciais?**  
+Sim, mas você precisará de uma licença adequada para uso comercial.
+
+**Como faço para salvar a apresentação depois de fazer alterações?**  
+Use `presentation.Save("nomedoarquivo.pptx\

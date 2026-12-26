@@ -144,16 +144,21 @@ Utforska fler funktioner i Aspose.Slides genom att dyka ner i dess omfattande do
 Försök att implementera dessa tekniker i ditt nästa projekt och se hur de effektiviserar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad är en anpassad egenskap i PowerPoint?**
-   - Anpassade egenskaper är nyckel-värde-par som lagrar ytterligare metadata om presentationen.
-2. **Kan Aspose.Slides användas för stora presentationer?**
-   - Ja, men överväg prestandatips för att optimera resursanvändningen.
-3. **Är det möjligt att lägga till nya anpassade egenskaper?**
-   - Absolut! Du kan skapa och ange nya anpassade egenskaper med hjälp av `documentProperties.AddCustomPropertyValue`.
-4. **Hur hanterar jag fel vid ändring av egenskap?**
-   - Implementera try-catch-block för att hantera undantag som filåtkomstproblem eller ogiltiga operationer.
-5. **Kan Aspose.Slides integreras med andra .NET-bibliotek?**
-   - Ja, den är utformad för sömlös integration inom .NET-ekosystemet.
+
+**Vad är en anpassad egenskap i PowerPoint?**  
+Anpassade egenskaper är nyckel-värde-par som lagrar ytterligare metadata om presentationen.
+
+**Kan Aspose.Slides användas för stora presentationer?**  
+Ja, men överväg prestandatips för att optimera resursanvändningen.
+
+**Är det möjligt att lägga till nya anpassade egenskaper?**  
+Absolut! Du kan skapa och ange nya anpassade egenskaper med hjälp av `documentProperties.AddCustomPropertyValue`.
+
+**Hur hanterar jag fel vid ändring av egenskap?**  
+Implementera try-catch-block för att hantera undantag som filåtkomstproblem eller ogiltiga operationer.
+
+**Kan Aspose.Slides integreras med andra .NET-bibliotek?**  
+Ja, den är utformad för sömlös integration inom .NET-ekosystemet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

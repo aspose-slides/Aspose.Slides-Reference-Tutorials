@@ -136,16 +136,20 @@ Bu eğitimde, Java için Aspose.Slides kullanarak bir sunuma büyük bir blob re
 
 ## SSS Bölümü
 
-1. **Blob görüntü nedir?**
-   - "Blob", genellikle resimler gibi büyük dosyaları depolamak için kullanılan ikili büyük bir nesneyi ifade eder.
-2. **Birden fazla görseli aynı anda ekleyebilir miyim?**
-   - Evet, birden fazla dosya yolunu yineleyin ve her bir görüntü için ekleme işlemini tekrarlayın.
-3. **Resim eklerken istisnaları nasıl ele alabilirim?**
-   - Dosya işlemleri sırasında istisnaları yönetmek için try-catch bloklarını kullanın.
-4. **Bellek kullanımını daha da optimize etmenin bir yolu var mı?**
-   - Kullanmanın ötesinde `KeepLocked`, görüntüleri yerleştirmeden önce sıkıştırmayı düşünün.
-5. **Sunumda görsel düzgün görünmüyorsa ne yapmalıyım?**
-   - Yolu doğrulayın ve görüntünün erişilebilir olduğundan emin olun; dosya okuma sırasında hata olup olmadığını kontrol edin.
+**Blob görüntü nedir?**  
+"Blob", genellikle resimler gibi büyük dosyaları depolamak için kullanılan ikili büyük bir nesneyi ifade eder.
+
+**Birden fazla görseli aynı anda ekleyebilir miyim?**  
+Evet, birden fazla dosya yolunu yineleyin ve her bir görüntü için ekleme işlemini tekrarlayın.
+
+**Resim eklerken istisnaları nasıl ele alabilirim?**  
+Dosya işlemleri sırasında istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Bellek kullanımını daha da optimize etmenin bir yolu var mı?**  
+Kullanmanın ötesinde `KeepLocked`, görüntüleri yerleştirmeden önce sıkıştırmayı düşünün.
+
+**Sunumda görsel düzgün görünmüyorsa ne yapmalıyım?**  
+Yolu doğrulayın ve görüntünün erişilebilir olduğundan emin olun; dosya okuma sırasında hata olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

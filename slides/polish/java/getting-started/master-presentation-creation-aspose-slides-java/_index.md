@@ -156,16 +156,20 @@ Aby jeszcze lepiej poznać jego możliwości, warto zapoznać się z bardziej za
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides na innych platformach?**
-   - Tak, Aspose.Slides jest dostępny również dla platformy .NET i innych języków.
-2. **W jakich formatach mogę zapisywać prezentacje za pomocą Aspose.Slides Java?**
-   - Można zapisywać w różnych formatach, w tym PPTX, PDF, PNG itp.
-3. **Czy liczba slajdów, które mogę utworzyć programowo, jest ograniczona?**
-   - Nie, możesz utworzyć tyle slajdów, na ile pozwalają zasoby Twojego systemu.
-4. **Jak obsłużyć licencjonowanie Aspose.Slides Java?**
-   - Zacznij od licencji próbnej lub kup pełną licencję na stronie internetowej.
-5. **Czy Aspose.Slides można zintegrować z usługami w chmurze?**
-   - Tak, można je zintegrować z różnymi środowiskami chmurowymi i przepływami pracy.
+**Czy mogę używać Aspose.Slides na innych platformach?**  
+Tak, Aspose.Slides jest dostępny również dla platformy .NET i innych języków.
+
+**W jakich formatach mogę zapisywać prezentacje za pomocą Aspose.Slides Java?**  
+Można zapisywać w różnych formatach, w tym PPTX, PDF, PNG itp.
+
+**Czy liczba slajdów, które mogę utworzyć programowo, jest ograniczona?**  
+Nie, możesz utworzyć tyle slajdów, na ile pozwalają zasoby Twojego systemu.
+
+**Jak obsłużyć licencjonowanie Aspose.Slides Java?**  
+Zacznij od licencji próbnej lub kup pełną licencję na stronie internetowej.
+
+**Czy Aspose.Slides można zintegrować z usługami w chmurze?**  
+Tak, można je zintegrować z różnymi środowiskami chmurowymi i przepływami pracy.
 
 ## Zasoby
 - [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

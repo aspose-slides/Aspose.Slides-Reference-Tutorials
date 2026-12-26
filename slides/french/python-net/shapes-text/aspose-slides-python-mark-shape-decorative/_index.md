@@ -112,16 +112,20 @@ Vous avez appris à utiliser Aspose.Slides pour Python pour ajouter et marquer d
 
 ## Section FAQ
 
-1. **À quoi sert le fait de marquer une forme comme décorative ?**
-   - Il garantit que la position et la taille de la forme restent inchangées pendant les ajustements de mise en page.
-2. **Comment puis-je tester cette fonctionnalité sans limitations ?**
-   - Obtenez une licence temporaire auprès d'Aspose pour débloquer toutes les fonctionnalités à des fins de test.
-3. **Puis-je utiliser Aspose.Slides avec d’autres bibliothèques Python ?**
-   - Oui, il s’intègre bien avec divers outils de traitement et de visualisation de données.
-4. **Que faire si la forme n'est pas correctement marquée comme décorative ?**
-   - Assurez-vous d'avoir défini `is_decorative = True` immédiatement après la création de la forme.
-5. **Existe-t-il des limites au marquage des formes comme décoratives ?**
-   - Les propriétés décoratives s'appliquent principalement lors des modifications de mise en page et peuvent ne pas affecter les ajustements manuels après la création.
+**À quoi sert le fait de marquer une forme comme décorative ?**  
+Il garantit que la position et la taille de la forme restent inchangées pendant les ajustements de mise en page.
+
+**Comment puis-je tester cette fonctionnalité sans limitations ?**  
+Obtenez une licence temporaire auprès d'Aspose pour débloquer toutes les fonctionnalités à des fins de test.
+
+**Puis-je utiliser Aspose.Slides avec d’autres bibliothèques Python ?**  
+Oui, il s’intègre bien avec divers outils de traitement et de visualisation de données.
+
+**Que faire si la forme n'est pas correctement marquée comme décorative ?**  
+Assurez-vous d'avoir défini `is_decorative = True` immédiatement après la création de la forme.
+
+**Existe-t-il des limites au marquage des formes comme décoratives ?**  
+Les propriétés décoratives s'appliquent principalement lors des modifications de mise en page et peuvent ne pas affecter les ajustements manuels après la création.
 
 ## Ressources
 

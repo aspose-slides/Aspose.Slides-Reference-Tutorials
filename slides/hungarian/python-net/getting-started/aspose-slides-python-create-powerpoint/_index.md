@@ -125,16 +125,20 @@ Próbáljon meg további diákat beépíteni, vagy integrálja ezt a kódot nagy
 
 ## GYIK szekció
 
-1. **Hogyan adhatok hozzá több diákat?**
-   - Használat `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` új dia hozzáadásához.
-2. **Meg tudom változtatni az alakzat típusát?**
-   - Igen, cserélje ki `ShapeType.ELLIPSE` más típusokkal, mint például `RECTANGLE`.
-3. **Mi van, ha a prezentációs fájlom nem mentődik?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és rendelkezik írási jogosultságokkal.
-4. **Hogyan szabhatom testre a kitöltőszíneket?**
-   - Felfedezés `drawing.Color.FromArgb()` egyedi színek létrehozásához.
-5. **Az Aspose.Slides minden funkciója ingyenes?**
-   - A próbaverzió korlátozott funkciókat kínál; a licenc megvásárlásával a program teljes funkcionalitást biztosít.
+**Hogyan adhatok hozzá több diákat?**  
+Használat `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` új dia hozzáadásához.
+
+**Meg tudom változtatni az alakzat típusát?**  
+Igen, cserélje ki `ShapeType.ELLIPSE` más típusokkal, mint például `RECTANGLE`.
+
+**Mi van, ha a prezentációs fájlom nem mentődik?**  
+Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és rendelkezik írási jogosultságokkal.
+
+**Hogyan szabhatom testre a kitöltőszíneket?**  
+Felfedezés `drawing.Color.FromArgb()` egyedi színek létrehozásához.
+
+**Az Aspose.Slides minden funkciója ingyenes?**  
+A próbaverzió korlátozott funkciókat kínál; a licenc megvásárlásával a program teljes funkcionalitást biztosít.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -131,20 +131,20 @@ Utforska fler funktioner i Aspose.Slides eller integrera den här funktionen i d
 
 ## FAQ-sektion
 
-1. **Vad är SVG och varför ska man använda det i presentationer?**
-   - SVG står för Scalable Vector Graphics, idealisk för högkvalitativ webbgrafik tack vare dess skalbarhet utan kvalitetsförlust.
+**Vad är SVG och varför ska man använda det i presentationer?**  
+SVG står för Scalable Vector Graphics, idealisk för högkvalitativ webbgrafik tack vare dess skalbarhet utan kvalitetsförlust.
 
-2. **Hur hanterar jag rendering av flera bilder samtidigt?**
-   - Använd loopar för att iterera över varje bild i din presentation och tillämpa samma `SVGOptions`.
+**Hur hanterar jag rendering av flera bilder samtidigt?**  
+Använd loopar för att iterera över varje bild i din presentation och tillämpa samma `SVGOptions`.
 
-3. **Kan jag ändra andra formegenskaper under SVG-konvertering?**
-   - Aspose.Slides erbjuder omfattande alternativ för att anpassa former utöver bara ramstorlek och rotation.
+**Kan jag ändra andra formegenskaper under SVG-konvertering?**  
+Aspose.Slides erbjuder omfattande alternativ för att anpassa former utöver bara ramstorlek och rotation.
 
-4. **Vilka är vanliga problem när man renderar SVG-filer med Aspose.Slides?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller formtyper som inte stöds. Se till att din kod hanterar dessa på ett korrekt sätt.
+**Vilka är vanliga problem när man renderar SVG-filer med Aspose.Slides?**  
+Vanliga problem inkluderar felaktiga sökvägar eller formtyper som inte stöds. Se till att din kod hanterar dessa på ett korrekt sätt.
 
-5. **Hur kan jag optimera prestandan när jag arbetar med stora presentationer?**
-   - Optimera genom att bearbeta bilder i omgångar och säkerställa effektiv minneshantering genom korrekt kassering av objekt.
+**Hur kan jag optimera prestandan när jag arbetar med stora presentationer?**  
+Optimera genom att bearbeta bilder i omgångar och säkerställa effektiv minneshantering genom korrekt kassering av objekt.
 
 ## Resurser
 

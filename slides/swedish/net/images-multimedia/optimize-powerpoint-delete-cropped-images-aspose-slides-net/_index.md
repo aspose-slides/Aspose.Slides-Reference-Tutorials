@@ -135,16 +135,20 @@ Du har nu lärt dig hur du effektivt tar bort beskurna bildområden från PowerP
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett omfattande bibliotek för att hantera PowerPoint-filer programmatiskt i .NET-applikationer.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, du kan ladda ner en gratis provperiod för att testa dess funktioner, men den kommer att inkludera vattenstämplar på utdatafiler.
-3. **Hur tar jag bort en vattenstämpel från min presentation?**
-   - Köp eller skaffa en tillfällig licens för kommersiellt bruk som tar bort vattenstämplar.
-4. **Är Aspose.Slides kompatibelt med alla versioner av .NET?**
-   - Ja, den stöder olika .NET-versioner; kontrollera den officiella dokumentationen för mer information.
-5. **Vad ska jag göra om `DeletePictureCroppedAreas` returnerar null?**
-   - Se till att formen är giltig `IPictureFrame` och att det finns beskurna områden att ta bort.
+**Vad är Aspose.Slides för .NET?**  
+Ett omfattande bibliotek för att hantera PowerPoint-filer programmatiskt i .NET-applikationer.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, du kan ladda ner en gratis provperiod för att testa dess funktioner, men den kommer att inkludera vattenstämplar på utdatafiler.
+
+**Hur tar jag bort en vattenstämpel från min presentation?**  
+Köp eller skaffa en tillfällig licens för kommersiellt bruk som tar bort vattenstämplar.
+
+**Är Aspose.Slides kompatibelt med alla versioner av .NET?**  
+Ja, den stöder olika .NET-versioner; kontrollera den officiella dokumentationen för mer information.
+
+**Vad ska jag göra om `DeletePictureCroppedAreas` returnerar null?**  
+Se till att formen är giltig `IPictureFrame` och att det finns beskurna områden att ta bort.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

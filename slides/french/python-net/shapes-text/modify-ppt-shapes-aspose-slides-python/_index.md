@@ -116,16 +116,21 @@ En maîtrisant les modifications de forme avec Aspose.Slides pour Python, vous p
 Explorez davantage en expérimentant différentes formes et ajustements ou en intégrant cette fonctionnalité à des projets plus vastes. Commencez à la mettre en œuvre dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je modifier d’autres propriétés de forme en plus des ajustements ?**
-   - Oui, Aspose.Slides permet de manipuler divers attributs de forme tels que la couleur de remplissage, le style de ligne et le contenu du texte.
-2. **Comment puis-je gérer les erreurs lors de la modification de forme ?**
-   - Implémentez des blocs try-except pour intercepter les exceptions et consigner les messages d’erreur pour le dépannage.
-3. **Est-il possible d’annuler les modifications apportées aux formes ?**
-   - Oui, en stockant les valeurs d'origine avant les modifications, vous pouvez y revenir si nécessaire.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**
-   - Les problèmes typiques incluent des erreurs de chemin de fichier ou des indices de forme incorrects ; assurez-vous que les chemins et les références d'index sont exacts.
-5. **Comment intégrer cette fonctionnalité dans une application Web ?**
-   - Utilisez des frameworks comme Flask ou Django pour créer des points de terminaison qui traitent les fichiers PowerPoint via Aspose.Slides.
+
+**Puis-je modifier d’autres propriétés de forme en plus des ajustements ?**  
+Oui, Aspose.Slides permet de manipuler divers attributs de forme tels que la couleur de remplissage, le style de ligne et le contenu du texte.
+
+**Comment puis-je gérer les erreurs lors de la modification de forme ?**  
+Implémentez des blocs try-except pour intercepter les exceptions et consigner les messages d’erreur pour le dépannage.
+
+**Est-il possible d’annuler les modifications apportées aux formes ?**  
+Oui, en stockant les valeurs d'origine avant les modifications, vous pouvez y revenir si nécessaire.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**  
+Les problèmes typiques incluent des erreurs de chemin de fichier ou des indices de forme incorrects ; assurez-vous que les chemins et les références d'index sont exacts.
+
+**Comment intégrer cette fonctionnalité dans une application Web ?**  
+Utilisez des frameworks comme Flask ou Django pour créer des points de terminaison qui traitent les fichiers PowerPoint via Aspose.Slides.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -181,9 +181,11 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách trích xuất
 Sẵn sàng bắt đầu trích xuất phương tiện từ bản trình bày PowerPoint? Hãy thử triển khai giải pháp ngay hôm nay và xem nó biến đổi quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích của việc sử dụng Aspose.Slides .NET để trích xuất phương tiện là gì?**
-   - Sử dụng bộ nhớ hiệu quả.
-   - Xử lý liền mạch các tập tin trình bày lớn.
-   - API mạnh mẽ với tài liệu hướng dẫn chi tiết.
-2. **Tôi có thể trích xuất các loại phương tiện khác từ bản trình bày không?**
-   - Hiện tại, hướng dẫn này tập trung vào video và âm thanh. Tuy nhiên, Aspose.Slides hỗ trợ trích xuất nhiều loại phương tiện khác nhau.
+
+**Lợi ích của việc sử dụng Aspose.Slides .NET để trích xuất phương tiện là gì?**  
+Sử dụng bộ nhớ hiệu quả.
+- Xử lý liền mạch các tập tin trình bày lớn.
+- API mạnh mẽ với tài liệu hướng dẫn chi tiết.
+
+**Tôi có thể trích xuất các loại phương tiện khác từ bản trình bày không?**  
+Hiện tại, hướng dẫn này tập trung vào video và âm thanh. Tuy nhiên, Aspose.Slides hỗ trợ trích xuất nhiều loại phương tiện khác nhau.

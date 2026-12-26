@@ -151,20 +151,20 @@ Készen áll a megoldás bevezetésére? Próbálja ki még ma!
 
 ## GYIK szekció
 
-1. **Mi az az InterruptionToken az Aspose.Slides-ban?**
-   - Egy `InterruptionToken` lehetővé teszi a hosszan futó feladatok végrehajtási folyamatának szabályozását, lehetővé téve azok szabályos szüneteltetését vagy leállítását.
+**Mi az az InterruptionToken az Aspose.Slides-ban?**  
+Egy `InterruptionToken` lehetővé teszi a hosszan futó feladatok végrehajtási folyamatának szabályozását, lehetővé téve azok szabályos szüneteltetését vagy leállítását.
 
-2. **Hogyan kezeljem a kivételeket megszakítás közben?**
-   - Implementáljon try-catch blokkokat a feladatlogikáján belül a potenciális megszakítások zökkenőmentes kezelése és az erőforrások szükség szerinti felszabadítása érdekében.
+**Hogyan kezeljem a kivételeket megszakítás közben?**  
+Implementáljon try-catch blokkokat a feladatlogikáján belül a potenciális megszakítások zökkenőmentes kezelése és az erőforrások szükség szerinti felszabadítása érdekében.
 
-3. **Felhasználhatók-e az InterruptionToken-ek különböző feladatok között?**
-   - Igen, a tokenek újrafelhasználhatók, de ügyeljen arra, hogy minden új feladatpéldánynál megfelelően alaphelyzetbe legyenek állítva.
+**Felhasználhatók-e az InterruptionToken-ek különböző feladatok között?**  
+Igen, a tokenek újrafelhasználhatók, de ügyeljen arra, hogy minden új feladatpéldánynál megfelelően alaphelyzetbe legyenek állítva.
 
-4. **Milyen korlátai vannak az InterruptionTokens Aspose.Slides használatával?**
-   - Bár a megszakítási tokenek rendkívül hatékonyak, elsősorban .NET környezetekben működnek, és többszálú alkalmazásokban további kezelést igényelhetnek.
+**Milyen korlátai vannak az InterruptionTokens Aspose.Slides használatával?**  
+Bár a megszakítási tokenek rendkívül hatékonyak, elsősorban .NET környezetekben működnek, és többszálú alkalmazásokban további kezelést igényelhetnek.
 
-5. **Hogyan javítja a megszakítás az alkalmazás teljesítményét?**
-   - Azzal, hogy a feladatok szükség szerint szüneteltethetők vagy leállíthatók, a megszakítások erőforrásokat szabadíthatnak fel más műveletekhez, ezáltal javítva az alkalmazások általános válaszidejét.
+**Hogyan javítja a megszakítás az alkalmazás teljesítményét?**  
+Azzal, hogy a feladatok szükség szerint szüneteltethetők vagy leállíthatók, a megszakítások erőforrásokat szabadíthatnak fel más műveletekhez, ezáltal javítva az alkalmazások általános válaszidejét.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

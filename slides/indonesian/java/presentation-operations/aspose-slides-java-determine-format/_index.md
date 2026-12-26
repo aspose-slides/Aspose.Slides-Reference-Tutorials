@@ -137,16 +137,21 @@ Kini Anda memiliki pengetahuan untuk menentukan format file presentasi menggunak
 - Pertimbangkan untuk mengintegrasikan dengan sistem manajemen dokumen.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   Pustaka yang canggih untuk bekerja dengan berkas presentasi, mendukung format seperti PPTX dan ODP.
-2. **Bagaimana cara menangani format presentasi yang berbeda?**
-   Gunakan `LoadFormat` enumerasi untuk memproses berbagai jenis file secara dinamis.
-3. **Bisakah Aspose.Slides memproses berkas yang rusak?**
-   Ia mencoba memproses sebanyak mungkin, tetapi file yang rusak parah mungkin tidak dapat dipulihkan sepenuhnya.
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**
-   Mulailah dengan uji coba gratis atau beli lisensi untuk akses fitur lengkap dan dukungan.
-5. **Bagaimana cara mengoptimalkan kinerja Aspose.Slides dalam aplikasi Java?**
-   Kelola memori secara efisien, lepaskan sumber daya dengan segera, dan konfigurasikan opsi JVM untuk kinerja yang lebih baik.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk bekerja dengan berkas presentasi, mendukung format seperti PPTX dan ODP.
+
+**Bagaimana cara menangani format presentasi yang berbeda?**  
+Gunakan `LoadFormat` enumerasi untuk memproses berbagai jenis file secara dinamis.
+
+**Bisakah Aspose.Slides memproses berkas yang rusak?**  
+Ia mencoba memproses sebanyak mungkin, tetapi file yang rusak parah mungkin tidak dapat dipulihkan sepenuhnya.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**  
+Mulailah dengan uji coba gratis atau beli lisensi untuk akses fitur lengkap dan dukungan.
+
+**Bagaimana cara mengoptimalkan kinerja Aspose.Slides dalam aplikasi Java?**  
+Kelola memori secara efisien, lepaskan sumber daya dengan segera, dan konfigurasikan opsi JVM untuk kinerja yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

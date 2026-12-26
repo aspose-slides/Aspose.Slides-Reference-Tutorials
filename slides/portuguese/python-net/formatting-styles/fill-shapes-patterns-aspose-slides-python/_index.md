@@ -127,16 +127,21 @@ Agora você aprendeu a preencher formas com padrões usando o Aspose.Slides para
 Incentivamos você a aplicar essas habilidades em seu próximo projeto e ver o quanto suas apresentações podem se tornar mais impactantes. Boa programação!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides no Windows e no Mac?**
-   - Sim, é compatível com várias plataformas.
-2. **Quais são os melhores estilos de padrão para legibilidade?**
-   - Padrões de luz como treliças ou listras simples funcionam bem para manter a clareza.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Divida-os em segmentos menores sempre que possível e otimize o uso de recursos.
-4. **Existe um limite para quantas formas posso preencher com padrões?**
-   - O desempenho pode diminuir com o uso excessivo, portanto, o equilíbrio é fundamental.
-5. **Posso exportar minha apresentação para outros formatos além do PPTX?**
-   - Sim, o Aspose.Slides suporta vários formatos, como PDF e imagens.
+
+**Posso usar o Aspose.Slides no Windows e no Mac?**  
+Sim, é compatível com várias plataformas.
+
+**Quais são os melhores estilos de padrão para legibilidade?**  
+Padrões de luz como treliças ou listras simples funcionam bem para manter a clareza.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Divida-os em segmentos menores sempre que possível e otimize o uso de recursos.
+
+**Existe um limite para quantas formas posso preencher com padrões?**  
+O desempenho pode diminuir com o uso excessivo, portanto, o equilíbrio é fundamental.
+
+**Posso exportar minha apresentação para outros formatos além do PPTX?**  
+Sim, o Aspose.Slides suporta vários formatos, como PDF e imagens.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

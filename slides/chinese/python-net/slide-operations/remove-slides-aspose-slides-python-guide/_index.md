@@ -127,16 +127,20 @@ def remove_slides_using_reference():
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个允许使用 Python 操作 PowerPoint 演示文稿的库。
-2. **我可以一次删除多张幻灯片吗？**
-   - 是的，迭代 `pres.slides` 收集并应用 `remove()` 方法到每个所需的幻灯片。
-3. **我可以处理的幻灯片数量有限制吗？**
-   - 演示规模很大时性能可能会有所不同；请相应地监控资源使用情况。
-4. **删除幻灯片时如何处理异常？**
-   - 使用 try-except 块来捕获和处理幻灯片操作期间的任何错误。
-5. **我可以免费使用 Aspose.Slides 吗？**
-   - 有试用版可用，但完整功能需要许可证。
+**什么是 Aspose.Slides for Python？**  
+一个允许使用 Python 操作 PowerPoint 演示文稿的库。
+
+**我可以一次删除多张幻灯片吗？**  
+是的，迭代 `pres.slides` 收集并应用 `remove()` 方法到每个所需的幻灯片。
+
+**我可以处理的幻灯片数量有限制吗？**  
+演示规模很大时性能可能会有所不同；请相应地监控资源使用情况。
+
+**删除幻灯片时如何处理异常？**  
+使用 try-except 块来捕获和处理幻灯片操作期间的任何错误。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+有试用版可用，但完整功能需要许可证。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

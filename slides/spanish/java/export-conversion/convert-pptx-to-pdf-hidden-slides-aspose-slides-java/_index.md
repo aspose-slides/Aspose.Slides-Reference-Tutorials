@@ -139,16 +139,20 @@ Implementa esta solución en tu próximo proyecto. Si tienes algún problema, ¡
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo incluir sólo diapositivas ocultas específicas?**
-   - Aspose.Slides permite habilitar todas las diapositivas ocultas globalmente. Para una inclusión selectiva, considere la gestión manual de diapositivas.
-2. **¿Es posible automatizar este proceso en modo batch?**
-   - Sí, automatice la conversión de múltiples archivos PPTX iterando a través de un directorio y aplicando la misma lógica a cada archivo.
-3. **¿Qué pasa si encuentro problemas de licencia durante la evaluación?**
-   - Asegúrese de que su licencia esté configurada correctamente utilizando `License` clase o considere obtener una licencia temporal para acceso completo.
-4. **¿Cómo puedo personalizar la calidad de salida del PDF?**
-   - Explorar otros `PdfOptions` configuraciones como la calidad JPEG y el nivel de cumplimiento para adaptar la salida según sea necesario.
-5. **¿Existen limitaciones en el tamaño de archivo al convertir diapositivas?**
-   - Aspose.Slides maneja archivos grandes de manera eficiente, pero asegúrese siempre de que su sistema tenga recursos suficientes para un rendimiento óptimo.
+**¿Cómo puedo incluir sólo diapositivas ocultas específicas?**  
+Aspose.Slides permite habilitar todas las diapositivas ocultas globalmente. Para una inclusión selectiva, considere la gestión manual de diapositivas.
+
+**¿Es posible automatizar este proceso en modo batch?**  
+Sí, automatice la conversión de múltiples archivos PPTX iterando a través de un directorio y aplicando la misma lógica a cada archivo.
+
+**¿Qué pasa si encuentro problemas de licencia durante la evaluación?**  
+Asegúrese de que su licencia esté configurada correctamente utilizando `License` clase o considere obtener una licencia temporal para acceso completo.
+
+**¿Cómo puedo personalizar la calidad de salida del PDF?**  
+Explorar otros `PdfOptions` configuraciones como la calidad JPEG y el nivel de cumplimiento para adaptar la salida según sea necesario.
+
+**¿Existen limitaciones en el tamaño de archivo al convertir diapositivas?**  
+Aspose.Slides maneja archivos grandes de manera eficiente, pero asegúrese siempre de que su sistema tenga recursos suficientes para un rendimiento óptimo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

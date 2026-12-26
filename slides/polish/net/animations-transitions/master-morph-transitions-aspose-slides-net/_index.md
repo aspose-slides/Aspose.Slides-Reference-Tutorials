@@ -149,16 +149,21 @@ Opanowałeś już ustawianie przejść typu morph w prezentacjach PowerPoint prz
 Gotowy, aby to wypróbować? Wdróż te zmiany w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest przejście morfingowe w programie PowerPoint?**
-   - Przejście, które płynnie animuje elementy z jednego slajdu do drugiego na podstawie określonych kryteriów, takich jak słowa lub kształty.
-2. **Jak stosować przejścia do wielu slajdów?**
-   - Przejdź przez każdy slajd i ustaw typ przejścia indywidualnie, korzystając z podobnych fragmentów kodu podanych powyżej.
-3. **Czy Aspose.Slides obsługuje inne typy plików PowerPoint?**
-   - Tak, obsługuje różne formaty, w tym PPTX, PDF i eksport obrazów.
-4. **Czy korzystanie z Aspose.Slides dla .NET jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu długoterminowego użytkowania konieczne jest zakupienie licencji.
-5. **Jak rozwiązywać problemy z Aspose.Slides?**
-   - Sprawdź [Forum Aspose](https://forum.aspose.com/c/slides/11) aby poznać typowe problemy i ich rozwiązania lub zapoznać się z dokumentacją.
+
+**Czym jest przejście morfingowe w programie PowerPoint?**  
+Przejście, które płynnie animuje elementy z jednego slajdu do drugiego na podstawie określonych kryteriów, takich jak słowa lub kształty.
+
+**Jak stosować przejścia do wielu slajdów?**  
+Przejdź przez każdy slajd i ustaw typ przejścia indywidualnie, korzystając z podobnych fragmentów kodu podanych powyżej.
+
+**Czy Aspose.Slides obsługuje inne typy plików PowerPoint?**  
+Tak, obsługuje różne formaty, w tym PPTX, PDF i eksport obrazów.
+
+**Czy korzystanie z Aspose.Slides dla .NET jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu długoterminowego użytkowania konieczne jest zakupienie licencji.
+
+**Jak rozwiązywać problemy z Aspose.Slides?**  
+Sprawdź [Forum Aspose](https://forum.aspose.com/c/slides/11) aby poznać typowe problemy i ich rozwiązania lub zapoznać się z dokumentacją.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/slides/net/

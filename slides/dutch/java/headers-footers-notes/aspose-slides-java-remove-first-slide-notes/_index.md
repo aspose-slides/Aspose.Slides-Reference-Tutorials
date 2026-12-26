@@ -129,16 +129,21 @@ Je hebt nu geleerd hoe je dia-aantekeningen van de eerste dia verwijdert met Asp
 De volgende stappen omvatten het verkennen van andere functies van Aspose.Slides, zoals het toevoegen van animaties of het programmatisch aanpassen van dia-indelingen. Probeer deze oplossing in uw volgende project om uw workflow te stroomlijnen!
 
 ## FAQ-sectie
-1. **Wat moet ik doen als ik de foutmelding 'bestand niet gevonden' krijg?**
-   - Zorg ervoor dat het bestandspad correct en toegankelijk is.
-2. **Hoe ga ik om met dia's zonder notities?**
-   - Controleer of `getNotesSlideManager()` retourneert null voordat er wordt aangeroepen `removeNotesSlide()`.
-3. **Kan deze methode voor alle soorten dia's worden gebruikt?**
-   - Ja, zolang er aan de dia een notitiedia is gekoppeld.
-4. **Welke versies van Java zijn compatibel?**
-   - JDK 16 wordt aanbevolen door Aspose, maar raadpleeg hun documentatie voor andere ondersteunde versies.
-5. **Hoe kan ik deze functie uitbreiden naar meerdere dia's?**
-   - Doorloop alle dia's met behulp van `presentation.getSlides()` en dezelfde logica toepassen.
+
+**Wat moet ik doen als ik de foutmelding 'bestand niet gevonden' krijg?**  
+Zorg ervoor dat het bestandspad correct en toegankelijk is.
+
+**Hoe ga ik om met dia's zonder notities?**  
+Controleer of `getNotesSlideManager()` retourneert null voordat er wordt aangeroepen `removeNotesSlide()`.
+
+**Kan deze methode voor alle soorten dia's worden gebruikt?**  
+Ja, zolang er aan de dia een notitiedia is gekoppeld.
+
+**Welke versies van Java zijn compatibel?**  
+JDK 16 wordt aanbevolen door Aspose, maar raadpleeg hun documentatie voor andere ondersteunde versies.
+
+**Hoe kan ik deze functie uitbreiden naar meerdere dia's?**  
+Doorloop alle dia's met behulp van `presentation.getSlides()` en dezelfde logica toepassen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

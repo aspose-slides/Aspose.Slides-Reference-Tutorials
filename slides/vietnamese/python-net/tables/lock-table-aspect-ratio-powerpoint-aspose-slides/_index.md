@@ -137,16 +137,21 @@ Trong hướng dẫn này, bạn đã học cách khóa tỷ lệ khung hình c�
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp về tỷ lệ khung hình của bảng khóa
-1. **Tôi có thể khóa tỷ lệ khung hình cho nhiều bảng cùng lúc không?**
-   - Có, lặp lại tất cả các hình dạng trên một slide và áp dụng `aspect_ratio_locked` đến từng bàn.
-2. **Làm sao tôi biết được giấy phép của tôi đã được áp dụng đúng chưa?**
-   - Kiểm tra bằng cách sử dụng các tính năng yêu cầu cấp phép không giới hạn.
-3. **Điều gì xảy ra nếu khóa tỷ lệ khung hình không được hỗ trợ cho một hình dạng?**
-   - Nó sẽ không ảnh hưởng đến các hình dạng không được hỗ trợ; hãy đảm bảo đó là hình dạng bảng hoặc nhóm.
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**
-   - Sử dụng các khối try-except để phát hiện và quản lý các lỗi liên quan đến IO một cách khéo léo.
-5. **Có thể áp dụng khóa tỷ lệ khung hình trong quá trình tạo bài thuyết trình không?**
-   - Có, hãy áp dụng chúng ngay khi bảng được tạo hoặc sửa đổi trong quy trình làm việc.
+
+**Tôi có thể khóa tỷ lệ khung hình cho nhiều bảng cùng lúc không?**  
+Có, lặp lại tất cả các hình dạng trên một slide và áp dụng `aspect_ratio_locked` đến từng bàn.
+
+**Làm sao tôi biết được giấy phép của tôi đã được áp dụng đúng chưa?**  
+Kiểm tra bằng cách sử dụng các tính năng yêu cầu cấp phép không giới hạn.
+
+**Điều gì xảy ra nếu khóa tỷ lệ khung hình không được hỗ trợ cho một hình dạng?**  
+Nó sẽ không ảnh hưởng đến các hình dạng không được hỗ trợ; hãy đảm bảo đó là hình dạng bảng hoặc nhóm.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
+Sử dụng các khối try-except để phát hiện và quản lý các lỗi liên quan đến IO một cách khéo léo.
+
+**Có thể áp dụng khóa tỷ lệ khung hình trong quá trình tạo bài thuyết trình không?**  
+Có, hãy áp dụng chúng ngay khi bảng được tạo hoặc sửa đổi trong quy trình làm việc.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

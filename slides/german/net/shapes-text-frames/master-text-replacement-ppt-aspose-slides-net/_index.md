@@ -148,16 +148,20 @@ Erwägen Sie als nächsten Schritt, mit erweiterten Funktionen von Aspose.Slides
 
 ## FAQ-Bereich
 
-1. **Kann ich dies für PDFs verwenden?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formate, einschließlich PDFs. Informationen zu spezifischen Methoden finden Sie in der Dokumentation.
-2. **Wie gehe ich effizient mit mehreren Textersetzungen um?**
-   - Nutzen Sie die Stapelverarbeitung und optimieren Sie Ihre Suchkriterien.
-3. **Was ist, wenn meine Präsentationen sehr groß sind?**
-   - Erwägen Sie, sie in kleinere Teile aufzuteilen oder die Speichernutzung zu optimieren, wie in den Leistungsüberlegungen beschrieben.
-4. **Ist diese Funktion für alle Versionen von Aspose.Slides verfügbar?**
-   - Überprüfen Sie immer die neueste Dokumentation, um die Kompatibilität mit Ihrer Version sicherzustellen.
-5. **Wie behebe ich Rückrufprobleme?**
-   - Sicherstellung der ordnungsgemäßen Umsetzung von `IFindResultCallback` und überprüfen Sie, ob Ihre Suchkriterien mit dem gewünschten Text übereinstimmen.
+**Kann ich dies für PDFs verwenden?**  
+Ja, Aspose.Slides unterstützt verschiedene Formate, einschließlich PDFs. Informationen zu spezifischen Methoden finden Sie in der Dokumentation.
+
+**Wie gehe ich effizient mit mehreren Textersetzungen um?**  
+Nutzen Sie die Stapelverarbeitung und optimieren Sie Ihre Suchkriterien.
+
+**Was ist, wenn meine Präsentationen sehr groß sind?**  
+Erwägen Sie, sie in kleinere Teile aufzuteilen oder die Speichernutzung zu optimieren, wie in den Leistungsüberlegungen beschrieben.
+
+**Ist diese Funktion für alle Versionen von Aspose.Slides verfügbar?**  
+Überprüfen Sie immer die neueste Dokumentation, um die Kompatibilität mit Ihrer Version sicherzustellen.
+
+**Wie behebe ich Rückrufprobleme?**  
+Sicherstellung der ordnungsgemäßen Umsetzung von `IFindResultCallback` und überprüfen Sie, ob Ihre Suchkriterien mit dem gewünschten Text übereinstimmen.
 
 ## Ressourcen
 

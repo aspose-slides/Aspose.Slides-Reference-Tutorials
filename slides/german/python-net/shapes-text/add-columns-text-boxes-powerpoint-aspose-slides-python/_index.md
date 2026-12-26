@@ -140,16 +140,20 @@ Um die Möglichkeiten weiter zu erkunden, können Sie mit anderen von Aspose.Sli
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Präsentationen in Python.
-2. **Kann ich Spalten über mehrere Folien hinweg gleichzeitig verwenden?**
-   - Jedes Textfeld kann unabhängig pro Folie konfiguriert werden.
-3. **Wie gehe ich mit großen Texten und begrenztem Platz um?**
-   - Passen Sie die Spaltenanzahl und den Abstand an, um den Textfluss innerhalb des Containers zu optimieren.
-4. **Welche Probleme treten häufig bei der Verwendung von Aspose.Slides auf?**
-   - Es können Installationsfehler, Pfadfehlkonfigurationen oder Versionsinkompatibilitäten auftreten.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**
-   - Kasse [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/python-net/) und Support-Foren.
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Präsentationen in Python.
+
+**Kann ich Spalten über mehrere Folien hinweg gleichzeitig verwenden?**  
+Jedes Textfeld kann unabhängig pro Folie konfiguriert werden.
+
+**Wie gehe ich mit großen Texten und begrenztem Platz um?**  
+Passen Sie die Spaltenanzahl und den Abstand an, um den Textfluss innerhalb des Containers zu optimieren.
+
+**Welche Probleme treten häufig bei der Verwendung von Aspose.Slides auf?**  
+Es können Installationsfehler, Pfadfehlkonfigurationen oder Versionsinkompatibilitäten auftreten.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**  
+Kasse [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/python-net/) und Support-Foren.
 
 ## Ressourcen
 

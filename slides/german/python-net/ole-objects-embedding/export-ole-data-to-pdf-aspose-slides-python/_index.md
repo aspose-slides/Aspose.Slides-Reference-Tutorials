@@ -139,16 +139,20 @@ Bereit, es selbst auszuprobieren? Setzen Sie diese Schritte um und sehen Sie, wi
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.Slides Python Präsentationen ohne OLE-Daten exportieren?**
-   - Ja, Sie können einstellen `include_ole_data` auf „False“, wenn im PDF keine OLE-Objekte benötigt werden.
-2. **Gibt es eine Größenbeschränkung für die PowerPoint-Dateien, die ich verarbeiten kann?**
-   - Es gibt keine bestimmte Begrenzung, aber größere Dateien benötigen möglicherweise mehr Speicher und Verarbeitungszeit.
-3. **Wie gehe ich mit Präsentationen mit mehreren eingebetteten Objekten um?**
-   - Es gilt das gleiche Verfahren; stellen Sie sicher, dass alle OLE-Daten in Ihren Exportoptionen enthalten sind.
-4. **Kann diese Methode verwendet werden, um Präsentationen in andere Formate als PDF zu konvertieren?**
-   - Aspose.Slides unterstützt verschiedene Formate, die spezifischen Methoden können jedoch variieren.
-5. **Wo finde ich weitere Informationen zum Umgang mit komplexen Präsentationselementen?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für ausführliche Anleitungen und API-Referenzen.
+**Kann ich mit Aspose.Slides Python Präsentationen ohne OLE-Daten exportieren?**  
+Ja, Sie können einstellen `include_ole_data` auf „False“, wenn im PDF keine OLE-Objekte benötigt werden.
+
+**Gibt es eine Größenbeschränkung für die PowerPoint-Dateien, die ich verarbeiten kann?**  
+Es gibt keine bestimmte Begrenzung, aber größere Dateien benötigen möglicherweise mehr Speicher und Verarbeitungszeit.
+
+**Wie gehe ich mit Präsentationen mit mehreren eingebetteten Objekten um?**  
+Es gilt das gleiche Verfahren; stellen Sie sicher, dass alle OLE-Daten in Ihren Exportoptionen enthalten sind.
+
+**Kann diese Methode verwendet werden, um Präsentationen in andere Formate als PDF zu konvertieren?**  
+Aspose.Slides unterstützt verschiedene Formate, die spezifischen Methoden können jedoch variieren.
+
+**Wo finde ich weitere Informationen zum Umgang mit komplexen Präsentationselementen?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

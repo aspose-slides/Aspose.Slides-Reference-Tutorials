@@ -138,16 +138,20 @@ Prêt à créer vos propres miniatures de formes ? Essayez cette solution et d�
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer avec une licence temporaire ou une version d'essai disponible sur leur [Permis temporaire](https://purchase.aspose.com/temporary-license/) page.
-2. **Comment gérer les présentations avec plusieurs diapositives ?**
-   - Boucle à travers `presentation.slides` et appliquez la même logique à chaque diapositive selon les besoins.
-3. **Est-il possible d'extraire des images à partir d'autres formats de fichiers ?**
-   - Aspose.Slides prend en charge différents formats, notamment PPT, PPTX et ODP. Adaptez votre fichier d'entrée en conséquence.
-4. **Que faire si ma forme ne contient pas d’image ?**
-   - Assurez-vous que la forme cible est compatible avec l'extraction d'images ou modifiez votre code pour gérer ces cas avec élégance.
-5. **Puis-je intégrer Aspose.Slides dans une application Web ?**
-   - Absolument ! Aspose.Slides peut être intégré aux applications web pour le traitement et le rendu dynamiques des présentations.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer avec une licence temporaire ou une version d'essai disponible sur leur [Permis temporaire](https://purchase.aspose.com/temporary-license/) page.
+
+**Comment gérer les présentations avec plusieurs diapositives ?**  
+Boucle à travers `presentation.slides` et appliquez la même logique à chaque diapositive selon les besoins.
+
+**Est-il possible d'extraire des images à partir d'autres formats de fichiers ?**  
+Aspose.Slides prend en charge différents formats, notamment PPT, PPTX et ODP. Adaptez votre fichier d'entrée en conséquence.
+
+**Que faire si ma forme ne contient pas d’image ?**  
+Assurez-vous que la forme cible est compatible avec l'extraction d'images ou modifiez votre code pour gérer ces cas avec élégance.
+
+**Puis-je intégrer Aspose.Slides dans une application Web ?**  
+Absolument ! Aspose.Slides peut être intégré aux applications web pour le traitement et le rendu dynamiques des présentations.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

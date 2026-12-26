@@ -159,16 +159,21 @@ Gratulacje opanowania klonowania slajdów i zarządzania prezentacjami za pomoc�
 Gotowy na kolejny krok? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for Java?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
-2. **Jak skutecznie zarządzać dużymi prezentacjami?**
-   - Prawidłowo pozbywać się przedmiotów i wykonywać operacje partiami.
-3. **Czy mogę klonować slajdy pomiędzy różnymi formatami?**
-   - Tak, Aspose.Slides obsługuje różne formaty prezentacji.
-4. **Jakie są najczęstsze problemy występujące podczas klonowania slajdów?**
-   - Upewnij się, że ścieżki są poprawne i prezentacje są dostępne.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla Java?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Do czego służy Aspose.Slides for Java?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+
+**Jak skutecznie zarządzać dużymi prezentacjami?**  
+Prawidłowo pozbywać się przedmiotów i wykonywać operacje partiami.
+
+**Czy mogę klonować slajdy pomiędzy różnymi formatami?**  
+Tak, Aspose.Slides obsługuje różne formaty prezentacji.
+
+**Jakie są najczęstsze problemy występujące podczas klonowania slajdów?**  
+Upewnij się, że ścieżki są poprawne i prezentacje są dostępne.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla Java?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

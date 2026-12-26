@@ -137,16 +137,21 @@ En este tutorial, aprendiste a bloquear las relaciones de aspecto de las tablas 
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes sobre el bloqueo de las relaciones de aspecto de las mesas
-1. **¿Puedo bloquear la relación de aspecto de varias tablas simultáneamente?**
-   - Sí, itera sobre todas las formas en una diapositiva y aplica `aspect_ratio_locked` A cada mesa.
-2. **¿Cómo sé si mi licencia está correctamente aplicada?**
-   - Verifique mediante el uso funciones que requieren licencia sin limitaciones.
-3. **¿Qué sucede si el bloqueo de la relación de aspecto no es compatible con una forma?**
-   - No afectará a las formas no compatibles; asegúrese de que sea una forma de tabla o de grupo.
-4. **¿Cómo manejo las excepciones al guardar presentaciones?**
-   - Utilice bloques try-except para detectar y gestionar errores relacionados con IO de forma elegante.
-5. **¿Se pueden aplicar bloqueos de relación de aspecto durante la creación de una presentación?**
-   - Sí, aplíquelos tan pronto como se creen o modifiquen las tablas en el flujo de trabajo.
+
+**¿Puedo bloquear la relación de aspecto de varias tablas simultáneamente?**  
+Sí, itera sobre todas las formas en una diapositiva y aplica `aspect_ratio_locked` A cada mesa.
+
+**¿Cómo sé si mi licencia está correctamente aplicada?**  
+Verifique mediante el uso funciones que requieren licencia sin limitaciones.
+
+**¿Qué sucede si el bloqueo de la relación de aspecto no es compatible con una forma?**  
+No afectará a las formas no compatibles; asegúrese de que sea una forma de tabla o de grupo.
+
+**¿Cómo manejo las excepciones al guardar presentaciones?**  
+Utilice bloques try-except para detectar y gestionar errores relacionados con IO de forma elegante.
+
+**¿Se pueden aplicar bloqueos de relación de aspecto durante la creación de una presentación?**  
+Sí, aplíquelos tan pronto como se creen o modifiquen las tablas en el flujo de trabajo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

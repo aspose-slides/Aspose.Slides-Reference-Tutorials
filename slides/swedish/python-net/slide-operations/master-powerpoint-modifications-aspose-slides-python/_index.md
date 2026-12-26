@@ -140,16 +140,21 @@ Genom att bemästra dessa tekniker för att ersätta text och ändra former med 
 Utforska ytterligare funktioner i Aspose.Slides för att upptäcka fler möjligheter, som att sammanfoga presentationer eller konvertera bilder till olika format.
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera bilder i en presentation?**
-   - Iterera över `pres.slides` och tillämpa liknande logik inom varje bildslinga.
-2. **Kan jag använda detta för storskaliga PowerPoint-projekt?**
-   - Ja, batchbehandling kan implementeras för att hantera stora filer effektivt.
-3. **Vad händer om min textersättning inte fungerar som förväntat?**
-   - Se till att formen innehåller en platshållare; annars ändrar du din logik för att hantera olika typer av former.
-4. **Är Aspose.Slides kompatibelt med alla PowerPoint-versioner?**
-   - Ja, den stöder olika versioner från PowerPoint 2007 och framåt.
-5. **Kan jag integrera detta i mina befintliga Python-applikationer?**
-   - Absolut! Biblioteket kan integreras sömlöst i dina nuvarande projekt.
+
+**Hur hanterar jag flera bilder i en presentation?**  
+Iterera över `pres.slides` och tillämpa liknande logik inom varje bildslinga.
+
+**Kan jag använda detta för storskaliga PowerPoint-projekt?**  
+Ja, batchbehandling kan implementeras för att hantera stora filer effektivt.
+
+**Vad händer om min textersättning inte fungerar som förväntat?**  
+Se till att formen innehåller en platshållare; annars ändrar du din logik för att hantera olika typer av former.
+
+**Är Aspose.Slides kompatibelt med alla PowerPoint-versioner?**  
+Ja, den stöder olika versioner från PowerPoint 2007 och framåt.
+
+**Kan jag integrera detta i mina befintliga Python-applikationer?**  
+Absolut! Biblioteket kan integreras sömlöst i dina nuvarande projekt.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

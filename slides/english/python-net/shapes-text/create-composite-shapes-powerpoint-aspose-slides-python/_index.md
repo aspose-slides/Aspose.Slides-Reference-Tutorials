@@ -130,16 +130,21 @@ To further enhance your skills, explore other features of Aspose.Slides, such as
 **Next Steps**: Try implementing this technique in one of your upcoming projects. Experiment with different path configurations to discover creative possibilities!
 
 ## FAQ Section
-1. **What is a composite custom shape?**
-   - A composite shape combines multiple geometric paths into one unified form, allowing for intricate designs.
-2. **Can I use Aspose.Slides for Python without a license?**
-   - Yes, start with a free trial to explore basic features. For full functionality, consider acquiring a temporary or permanent license.
-3. **How do I add animations to my shapes?**
-   - Aspose.Slides supports animations through its animation APIs. Refer to the documentation for details.
-4. **Is it possible to export presentations created with Aspose.Slides to other formats?**
-   - Yes, Aspose.Slides supports exporting to various formats like PDF and PNG.
-5. **What should I do if my presentation doesn't save correctly?**
-   - Ensure your directory path is correct and that you have write permissions for the specified folder.
+
+**What is a composite custom shape?**  
+A composite shape combines multiple geometric paths into one unified form, allowing for intricate designs.
+
+**Can I use Aspose.Slides for Python without a license?**  
+Yes, start with a free trial to explore basic features. For full functionality, consider acquiring a temporary or permanent license.
+
+**How do I add animations to my shapes?**  
+Aspose.Slides supports animations through its animation APIs. Refer to the documentation for details.
+
+**Is it possible to export presentations created with Aspose.Slides to other formats?**  
+Yes, Aspose.Slides supports exporting to various formats like PDF and PNG.
+
+**What should I do if my presentation doesn't save correctly?**  
+Ensure your directory path is correct and that you have write permissions for the specified folder.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

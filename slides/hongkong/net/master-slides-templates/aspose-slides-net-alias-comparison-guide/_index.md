@@ -116,16 +116,21 @@ Console.WriteLine(type == EffectType.FloatUp);   // 預期：正確
 今天就嘗試在您自己的簡報中實作此解決方案！
 
 ## 常見問題部分
-1. **我如何知道 EffectType 是否是別名？**
-   - 查看 Aspose.Slides 文件以取得與每個相關的別名列表 `EffectType`。
-2. **我可以將任何版本的 .NET 與 Aspose.Slides 一起使用嗎？**
-   - 是的，但請透過檢查文件中的具體要求來確保相容性。
-3. **如果我的別名比較沒有如預期般運作怎麼辦？**
-   - 驗證您的 Aspose.Slides 庫是否是最新的並且配置正確。
-4. **如何獲得高級功能的支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求專家的指導。
-5. **使用多重別名會對效能產生影響嗎？**
-   - 別名的使用本身不會影響效能；但是，請最佳化程式碼和資源管理以保持效率。
+
+**我如何知道 EffectType 是否是別名？**  
+查看 Aspose.Slides 文件以取得與每個相關的別名列表 `EffectType`。
+
+**我可以將任何版本的 .NET 與 Aspose.Slides 一起使用嗎？**  
+是的，但請透過檢查文件中的具體要求來確保相容性。
+
+**如果我的別名比較沒有如預期般運作怎麼辦？**  
+驗證您的 Aspose.Slides 庫是否是最新的並且配置正確。
+
+**如何獲得高級功能的支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求專家的指導。
+
+**使用多重別名會對效能產生影響嗎？**  
+別名的使用本身不會影響效能；但是，請最佳化程式碼和資源管理以保持效率。
 
 ## 資源
 - **文件:** [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)

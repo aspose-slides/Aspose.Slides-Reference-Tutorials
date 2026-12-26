@@ -151,16 +151,21 @@ presentation.save(updated_output_path, slides.export.SaveFormat.PPTX)
 准备好尝试一下了吗？立即开始实施，看看 Aspose.Slides 如何简化您的工作流程！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for Python 用于什么？**
-   - 它用于以编程方式管理 PowerPoint 文件，包括转换格式和操作幻灯片。
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以尝试免费试用版来探索其功能。
-3. **如何将演示文稿转换为其他文件格式？**
-   - 使用 `save` 方法中使用不同的参数 `SaveFormat` 班级。
-4. **使用 Aspose.Slides 时常见错误有哪些？**
-   - 常见问题包括路径规范不正确和文件操作期间未处理的异常。
-5. **我可以向新幻灯片添加自定义内容吗？**
-   - 是的，您可以通过以编程方式添加形状、文本或其他元素来自定义幻灯片。
+
+**Aspose.Slides for Python 用于什么？**  
+它用于以编程方式管理 PowerPoint 文件，包括转换格式和操作幻灯片。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以尝试免费试用版来探索其功能。
+
+**如何将演示文稿转换为其他文件格式？**  
+使用 `save` 方法中使用不同的参数 `SaveFormat` 班级。
+
+**使用 Aspose.Slides 时常见错误有哪些？**  
+常见问题包括路径规范不正确和文件操作期间未处理的异常。
+
+**我可以向新幻灯片添加自定义内容吗？**  
+是的，您可以通过以编程方式添加形状、文本或其他元素来自定义幻灯片。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/slides/python-net/)

@@ -146,20 +146,20 @@ Klaar om het uit te proberen? Begin vandaag nog met experimenteren met je projec
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als er een fout in het bestandspad optreedt?**
-   - Controleer nogmaals of de directorypaden correct zijn en toegankelijk zijn voor uw toepassing.
+**Wat moet ik doen als er een fout in het bestandspad optreedt?**  
+Controleer nogmaals of de directorypaden correct zijn en toegankelijk zijn voor uw toepassing.
 
-2. **Kan ik meerdere dia's tegelijk wijzigen?**
-   - Ja, u kunt door de diaverzameling bladeren om meerdere dia's achter elkaar aan te passen.
+**Kan ik meerdere dia's tegelijk wijzigen?**  
+Ja, u kunt door de diaverzameling bladeren om meerdere dia's achter elkaar aan te passen.
 
-3. **Hoe kan ik wijzigingen in de diaposities ongedaan maken?**
-   - Maak een back-up van uw originele presentatie voordat u wijzigingen aanbrengt.
+**Hoe kan ik wijzigingen in de diaposities ongedaan maken?**  
+Maak een back-up van uw originele presentatie voordat u wijzigingen aanbrengt.
 
-4. **Wat zijn enkele alternatieven voor Aspose.Slides voor Java?**
-   - Overweeg Apache POI of JSlideShow, maar houd er rekening mee dat deze mogelijk niet over uitgebreide functies beschikken.
+**Wat zijn enkele alternatieven voor Aspose.Slides voor Java?**  
+Overweeg Apache POI of JSlideShow, maar houd er rekening mee dat deze mogelijk niet over uitgebreide functies beschikken.
 
-5. **Is Aspose.Slides gratis te gebruiken?**
-   - De bibliotheek biedt een proefversie met beperkingen aan; voor volledige functionaliteit is aanschaf vereist.
+**Is Aspose.Slides gratis te gebruiken?**  
+De bibliotheek biedt een proefversie met beperkingen aan; voor volledige functionaliteit is aanschaf vereist.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

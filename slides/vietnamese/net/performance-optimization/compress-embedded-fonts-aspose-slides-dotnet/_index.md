@@ -120,16 +120,21 @@ Hướng dẫn này trình bày cách nén phông chữ nhúng bằng Aspose.Sli
 Sẵn sàng để tối ưu hóa hơn nữa? Hãy thử nghiệm với các bài thuyết trình khác nhau và hợp lý hóa quy trình làm việc của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides .NET được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng .NET, cho phép thao tác nội dung, slide và các tài nguyên nhúng như phông chữ.
-2. **Nén phông chữ cải thiện hiệu suất trình bày như thế nào?**
-   - Bằng cách giảm kích thước tệp, nó sẽ cải thiện thời gian tải và đảm bảo khả năng tương thích trên nhiều thiết bị có dung lượng lưu trữ hạn chế.
-3. **Tôi có thể nén phông chữ trong tệp PDF bằng Aspose.Slides .NET không?**
-   - Trong khi Aspose.Slides dành cho các tệp PowerPoint, hãy cân nhắc Aspose.PDF cho các tác vụ tương tự với tài liệu PDF.
-4. **Nén phông chữ có mất dữ liệu không?**
-   - Có, chất lượng phông chữ vẫn được giữ nguyên; chỉ có phương pháp lưu trữ là thay đổi để giảm kích thước.
-5. **Một số vấn đề thường gặp khi nén phông chữ là gì?**
-   - Đường dẫn tệp không đúng hoặc phiên bản thư viện lỗi thời có thể gây ra lỗi. Luôn kiểm tra thiết lập của bạn và đảm bảo bạn có bản cập nhật mới nhất.
+
+**Aspose.Slides .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng .NET, cho phép thao tác nội dung, slide và các tài nguyên nhúng như phông chữ.
+
+**Nén phông chữ cải thiện hiệu suất trình bày như thế nào?**  
+Bằng cách giảm kích thước tệp, nó sẽ cải thiện thời gian tải và đảm bảo khả năng tương thích trên nhiều thiết bị có dung lượng lưu trữ hạn chế.
+
+**Tôi có thể nén phông chữ trong tệp PDF bằng Aspose.Slides .NET không?**  
+Trong khi Aspose.Slides dành cho các tệp PowerPoint, hãy cân nhắc Aspose.PDF cho các tác vụ tương tự với tài liệu PDF.
+
+**Nén phông chữ có mất dữ liệu không?**  
+Có, chất lượng phông chữ vẫn được giữ nguyên; chỉ có phương pháp lưu trữ là thay đổi để giảm kích thước.
+
+**Một số vấn đề thường gặp khi nén phông chữ là gì?**  
+Đường dẫn tệp không đúng hoặc phiên bản thư viện lỗi thời có thể gây ra lỗi. Luôn kiểm tra thiết lập của bạn và đảm bảo bạn có bản cập nhật mới nhất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

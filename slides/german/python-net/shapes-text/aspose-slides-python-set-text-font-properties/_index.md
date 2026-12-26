@@ -159,16 +159,21 @@ Das Festlegen von Textschrifteigenschaften mit Aspose.Slides für Python verbess
 Tauchen Sie ruhig tiefer ein, indem Sie komplexere Implementierungen ausprobieren oder die Integration mit anderen Systemen durchführen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien programmgesteuert zu bearbeiten.
-2. **Wie ändere ich die Schriftgröße in einem Textfeld?**
-   - Verwenden `portion_format.font_height` um die gewünschte Größe in Punkten einzustellen.
-3. **Kann ich benutzerdefinierte Schriftarten verwenden, die nicht auf meinem System installiert sind?**
-   - Ja, aber sie müssen während der Laufzeit für Aspose.Slides zugänglich sein.
-4. **Ist es möglich, mehreren Absätzen unterschiedliche Stile zuzuweisen?**
-   - Natürlich können Sie jeden Absatz einzeln aufrufen und ändern, indem Sie `paragraphs` Sammlung.
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Implementieren Sie Stapelverarbeitung und verwalten Sie Ressourcen mit Kontextmanagern.
+
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien programmgesteuert zu bearbeiten.
+
+**Wie ändere ich die Schriftgröße in einem Textfeld?**  
+Verwenden `portion_format.font_height` um die gewünschte Größe in Punkten einzustellen.
+
+**Kann ich benutzerdefinierte Schriftarten verwenden, die nicht auf meinem System installiert sind?**  
+Ja, aber sie müssen während der Laufzeit für Aspose.Slides zugänglich sein.
+
+**Ist es möglich, mehreren Absätzen unterschiedliche Stile zuzuweisen?**  
+Natürlich können Sie jeden Absatz einzeln aufrufen und ändern, indem Sie `paragraphs` Sammlung.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Implementieren Sie Stapelverarbeitung und verwalten Sie Ressourcen mit Kontextmanagern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

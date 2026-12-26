@@ -206,5 +206,5 @@ Esplora funzionalità più avanzate immergendoti in [Documentazione di Aspose.Sl
 
 ## Sezione FAQ
 
-1. **D: Come gestisco le eccezioni quando lavoro con Aspose.Slides?**
-   - A: Utilizzare i blocchi try-catch-finally per gestire le eccezioni e garantire che le risorse vengano eliminate correttamente.
+**Come gestisco le eccezioni quando lavoro con Aspose.Slides?**  
+Utilizzare i blocchi try-catch-finally per gestire le eccezioni e garantire che le risorse vengano eliminate correttamente.

@@ -143,16 +143,21 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Slides
 **Nächste Schritte**: Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, und erkunden Sie zusätzliche Funktionen wie Animationen oder Übergänge, die Aspose.Slides bietet.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um mit der Installation zu beginnen.
-2. **Kann ich Bilder von URLs statt von lokalen Dateien hinzufügen?**
-   - Derzeit lädt Aspose.Slides Bilder aus dem Dateisystem. Sie müssen sie zuerst herunterladen, wenn sie online gehostet werden.
-3. **Gibt es eine Möglichkeit, sowohl Skalierung als auch Position dynamisch basierend auf dem Folieninhalt anzupassen?**
-   - Ja, Sie können Positionen und Skalen programmgesteuert basierend auf Ihren spezifischen Anforderungen berechnen, bevor Sie sie im Code festlegen.
-4. **Was passiert, wenn der Bilddateipfad falsch ist?**
-   - Aspose.Slides löst eine Ausnahme aus. Stellen Sie immer sicher, dass die Dateipfade korrekt und zugänglich sind.
-5. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Sie können eine Testversion herunterladen, für die volle Funktionalität ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um mit der Installation zu beginnen.
+
+**Kann ich Bilder von URLs statt von lokalen Dateien hinzufügen?**  
+Derzeit lädt Aspose.Slides Bilder aus dem Dateisystem. Sie müssen sie zuerst herunterladen, wenn sie online gehostet werden.
+
+**Gibt es eine Möglichkeit, sowohl Skalierung als auch Position dynamisch basierend auf dem Folieninhalt anzupassen?**  
+Ja, Sie können Positionen und Skalen programmgesteuert basierend auf Ihren spezifischen Anforderungen berechnen, bevor Sie sie im Code festlegen.
+
+**Was passiert, wenn der Bilddateipfad falsch ist?**  
+Aspose.Slides löst eine Ausnahme aus. Stellen Sie immer sicher, dass die Dateipfade korrekt und zugänglich sind.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Sie können eine Testversion herunterladen, für die volle Funktionalität ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie die umfassende [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/python-net/).

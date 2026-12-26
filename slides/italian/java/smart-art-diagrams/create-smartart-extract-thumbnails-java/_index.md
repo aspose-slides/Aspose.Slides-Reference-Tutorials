@@ -141,16 +141,21 @@ Abbiamo spiegato come creare un'immagine SmartArt in una presentazione utilizzan
 Ti invitiamo a sperimentare queste funzionalità e a scoprire come possono soddisfare al meglio le tue esigenze!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Java?**
-   - Puoi installarlo tramite Maven, Gradle o tramite download diretto, come mostrato nella sezione di installazione.
-2. **Posso personalizzare il layout delle forme SmartArt?**
-   - Sì, Aspose.Slides supporta vari layout come BasicCycle, che puoi approfondire nella relativa documentazione.
-3. **Quali sono alcuni problemi comuni durante l'estrazione delle miniature?**
-   - Tra i problemi più comuni rientrano percorsi di file errati o errori di autorizzazione; assicurarsi che la directory di output sia impostata correttamente.
-4. **È possibile utilizzare questa funzionalità con altri framework Java?**
-   - Assolutamente sì! Aspose.Slides può essere integrato in qualsiasi progetto Java, indipendentemente dal framework utilizzato.
-5. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Per gestire in modo efficace l'utilizzo della memoria, si consiglia di suddividere le attività e di smaltire correttamente gli oggetti dopo l'elaborazione.
+
+**Come faccio a installare Aspose.Slides per Java?**  
+Puoi installarlo tramite Maven, Gradle o tramite download diretto, come mostrato nella sezione di installazione.
+
+**Posso personalizzare il layout delle forme SmartArt?**  
+Sì, Aspose.Slides supporta vari layout come BasicCycle, che puoi approfondire nella relativa documentazione.
+
+**Quali sono alcuni problemi comuni durante l'estrazione delle miniature?**  
+Tra i problemi più comuni rientrano percorsi di file errati o errori di autorizzazione; assicurarsi che la directory di output sia impostata correttamente.
+
+**È possibile utilizzare questa funzionalità con altri framework Java?**  
+Assolutamente sì! Aspose.Slides può essere integrato in qualsiasi progetto Java, indipendentemente dal framework utilizzato.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Per gestire in modo efficace l'utilizzo della memoria, si consiglia di suddividere le attività e di smaltire correttamente gli oggetti dopo l'elaborazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

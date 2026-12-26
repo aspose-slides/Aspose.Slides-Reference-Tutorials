@@ -109,16 +109,22 @@ Este guia equipou você com o conhecimento necessário para aprimorar suas apres
 **Próximos passos:**
 Tente implementar essas etapas e experimente diferentes configurações. Não se esqueça de explorar a extensa documentação disponível no site do Aspose para funcionalidades mais avançadas!
 ## Seção de perguntas frequentes
-1. **Quais são alguns problemas comuns ao adicionar colunas?**
-   - Certifique-se de que o formato do quadro de texto seja acessado corretamente antes de definir as propriedades da coluna.
-2. **Posso alterar a largura da coluna manualmente?**
-   - Atualmente, o Aspose.Slides gerencia as larguras das colunas automaticamente com base no conteúdo.
-3. **É possível aplicar diferentes estilos de fonte por coluna?**
-   - O estilo de texto pode ser aplicado uniformemente dentro de uma forma; o estilo de coluna individual não é suportado.
-4. **Como lidar com grandes volumes de texto em colunas?**
-   - Certifique-se de que o contêiner tenha o tamanho apropriado ou divida o texto em seções menores.
-5. **Posso converter arquivos existentes do PowerPoint para incluir esses recursos?**
-   - Sim, carregue seu arquivo e aplique as configurações de coluna conforme demonstrado.
+
+**Quais são alguns problemas comuns ao adicionar colunas?**  
+Certifique-se de que o formato do quadro de texto seja acessado corretamente antes de definir as propriedades da coluna.
+
+**Posso alterar a largura da coluna manualmente?**  
+Atualmente, o Aspose.Slides gerencia as larguras das colunas automaticamente com base no conteúdo.
+
+**É possível aplicar diferentes estilos de fonte por coluna?**  
+O estilo de texto pode ser aplicado uniformemente dentro de uma forma; o estilo de coluna individual não é suportado.
+
+**Como lidar com grandes volumes de texto em colunas?**  
+Certifique-se de que o contêiner tenha o tamanho apropriado ou divida o texto em seções menores.
+
+**Posso converter arquivos existentes do PowerPoint para incluir esses recursos?**  
+Sim, carregue seu arquivo e aplique as configurações de coluna conforme demonstrado.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)
 - [Baixe Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)

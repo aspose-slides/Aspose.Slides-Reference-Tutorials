@@ -167,20 +167,20 @@ W tym samouczku omówiliśmy podstawy konfiguracji Aspose.Slides dla Java i zag�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Postępuj zgodnie z instrukcją konfiguracji, korzystając z Maven, Gradle lub opcji bezpośredniego pobierania, jak opisano wcześniej.
-   
-2. **Czy Aspose.Slides pozwala modyfikować istniejące prezentacje?**
-   - Oczywiście! Obsługuje odczytywanie i modyfikowanie treści w istniejących plikach PPT/PPTX.
+**Jak zainstalować Aspose.Slides dla Java?**  
+Postępuj zgodnie z instrukcją konfiguracji, korzystając z Maven, Gradle lub opcji bezpośredniego pobierania, jak opisano wcześniej.
 
-3. **Jakie typowe problemy można napotkać rozpoczynając pracę z Aspose.Slides?**
-   - Sprawdź, czy zależności są poprawnie skonfigurowane; w przypadku napotkania ograniczeń sprawdź wymagania licencyjne.
+**Czy Aspose.Slides pozwala modyfikować istniejące prezentacje?**  
+Oczywiście! Obsługuje odczytywanie i modyfikowanie treści w istniejących plikach PPT/PPTX.
 
-4. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**
-   - Należy postępować zgodnie z wytycznymi dotyczącymi wykorzystania zasobów i najlepszymi praktykami opisanymi w sekcji Zagadnienia dotyczące wydajności.
-   
-5. **Jakie integracje mogą usprawnić korzystanie z Aspose.Slides?**
-   - Zintegruj się z systemami baz danych, aby dynamicznie generować treści, lub z narzędziami do zarządzania projektami, aby zautomatyzować rozpowszechnianie raportów.
+**Jakie typowe problemy można napotkać rozpoczynając pracę z Aspose.Slides?**  
+Sprawdź, czy zależności są poprawnie skonfigurowane; w przypadku napotkania ograniczeń sprawdź wymagania licencyjne.
+
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**  
+Należy postępować zgodnie z wytycznymi dotyczącymi wykorzystania zasobów i najlepszymi praktykami opisanymi w sekcji Zagadnienia dotyczące wydajności.
+
+**Jakie integracje mogą usprawnić korzystanie z Aspose.Slides?**  
+Zintegruj się z systemami baz danych, aby dynamicznie generować treści, lub z narzędziami do zarządzania projektami, aby zautomatyzować rozpowszechnianie raportów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

@@ -134,16 +134,21 @@ Hướng dẫn này đề cập đến cách thêm văn bản giữ chỗ tùy c
 Hãy thử áp dụng những giải pháp này vào dự án thuyết trình tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi bài thuyết trình PowerPoint bằng Python.
-2. **Tôi có thể bắt đầu sử dụng Aspose.Slides như thế nào?**
-   - Bắt đầu bằng cách cài đặt thông qua pip: `pip install aspose.slides`.
-3. **Tôi có thể thêm văn bản tùy chỉnh vào bất kỳ loại chỗ giữ chỗ nào không?**
-   - Có, bạn có thể nhắm mục tiêu vào nhiều loại chỗ giữ chỗ khác nhau như tiêu đề và phụ đề.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Slides?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá hoặc mua đăng ký để sử dụng lâu dài.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Python?**
-   - Tối ưu hóa tập lệnh của bạn bằng cách quản lý tài nguyên cẩn thận và sử dụng các phương pháp mã hóa hiệu quả.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi bài thuyết trình PowerPoint bằng Python.
+
+**Tôi có thể bắt đầu sử dụng Aspose.Slides như thế nào?**  
+Bắt đầu bằng cách cài đặt thông qua pip: `pip install aspose.slides`.
+
+**Tôi có thể thêm văn bản tùy chỉnh vào bất kỳ loại chỗ giữ chỗ nào không?**  
+Có, bạn có thể nhắm mục tiêu vào nhiều loại chỗ giữ chỗ khác nhau như tiêu đề và phụ đề.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Slides?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá hoặc mua đăng ký để sử dụng lâu dài.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Python?**  
+Tối ưu hóa tập lệnh của bạn bằng cách quản lý tài nguyên cẩn thận và sử dụng các phương pháp mã hóa hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

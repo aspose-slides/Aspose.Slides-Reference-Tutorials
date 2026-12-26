@@ -134,16 +134,21 @@ Para um desempenho ideal, considere estas dicas:
 Clonar slides com o Aspose.Slides para .NET é uma técnica poderosa para aumentar sua produtividade. Seguindo este guia, você poderá integrar essa funcionalidade aos seus projetos e explorar outros recursos oferecidos pelo Aspose.Slides. Pronto para começar a clonar? Implemente estas etapas no seu próximo projeto de apresentação!
 
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.Slides?**
-   - É necessário um ambiente de desenvolvimento .NET compatível.
-2. **Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Otimize o uso da memória descartando objetos e considere processar slides em lotes.
-3. **Posso clonar vários slides de uma vez?**
-   - Sim, percorra a coleção de slides para clonar vários slides.
-4. **E se meu slide clonado precisar de personalização?**
-   - Modifique o slide após a clonagem usando os recursos avançados da API do Aspose.Slides.
-5. **Há suporte para diferentes formatos de apresentação?**
-   - O Aspose.Slides suporta uma variedade de formatos, incluindo PPTX e PDF.
+
+**Quais são os requisitos de sistema para usar o Aspose.Slides?**  
+É necessário um ambiente de desenvolvimento .NET compatível.
+
+**Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Otimize o uso da memória descartando objetos e considere processar slides em lotes.
+
+**Posso clonar vários slides de uma vez?**  
+Sim, percorra a coleção de slides para clonar vários slides.
+
+**E se meu slide clonado precisar de personalização?**  
+Modifique o slide após a clonagem usando os recursos avançados da API do Aspose.Slides.
+
+**Há suporte para diferentes formatos de apresentação?**  
+O Aspose.Slides suporta uma variedade de formatos, incluindo PPTX e PDF.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

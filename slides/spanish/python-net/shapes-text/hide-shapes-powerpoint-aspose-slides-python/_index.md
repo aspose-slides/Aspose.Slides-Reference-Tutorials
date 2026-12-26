@@ -151,20 +151,20 @@ Como siguiente paso, explora otras funciones de Aspose.Slides para automatizar y
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el texto alternativo en Aspose.Slides?**
-   - El texto alternativo actúa como un identificador de formas dentro de una diapositiva, lo que le permite hacer referencia a ellas y manipularlas mediante programación.
+**¿Qué es el texto alternativo en Aspose.Slides?**  
+El texto alternativo actúa como un identificador de formas dentro de una diapositiva, lo que le permite hacer referencia a ellas y manipularlas mediante programación.
 
-2. **¿Puedo ocultar varias formas a la vez en función de diferentes criterios?**
-   - Sí, itere a través de la colección de formas con condiciones específicas para ocultar múltiples formas simultáneamente.
+**¿Puedo ocultar varias formas a la vez en función de diferentes criterios?**  
+Sí, itere a través de la colección de formas con condiciones específicas para ocultar múltiples formas simultáneamente.
 
-3. **¿Es posible mostrar formas ocultas usando Aspose.Slides para Python?**
-   - ¡Por supuesto! Establezca el `hidden` propiedad de una forma de vuelta a `False` para hacerlo visible de nuevo.
+**¿Es posible mostrar formas ocultas usando Aspose.Slides para Python?**  
+¡Por supuesto! Establezca el `hidden` propiedad de una forma de vuelta a `False` para hacerlo visible de nuevo.
 
-4. **¿Cómo manejo las excepciones al guardar presentaciones?**
-   - Utilice bloques try-except alrededor de su operación de guardado para detectar y gestionar eficazmente cualquier error potencial.
+**¿Cómo manejo las excepciones al guardar presentaciones?**  
+Utilice bloques try-except alrededor de su operación de guardado para detectar y gestionar eficazmente cualquier error potencial.
 
-5. **¿Puede Aspose.Slides funcionar con otros formatos de archivos además de PPTX?**
-   - Sí, Aspose.Slides admite una variedad de formatos de presentación, incluidos PPT, PDF y más.
+**¿Puede Aspose.Slides funcionar con otros formatos de archivos además de PPTX?**  
+Sí, Aspose.Slides admite una variedad de formatos de presentación, incluidos PPT, PDF y más.
 
 ## Recursos
 

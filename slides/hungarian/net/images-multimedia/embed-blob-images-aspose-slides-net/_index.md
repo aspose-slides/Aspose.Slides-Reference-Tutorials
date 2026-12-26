@@ -155,20 +155,20 @@ Próbáld ki ezt a megoldást a következő projektedben, hogy első kézből ta
 
 ## GYIK szekció
 
-1. **Mi az a blob kép?**
-   - A blob (bináris nagy objektum) bináris adatfolyamként tárolja az adatokat, ami ideális nagyméretű képek vagy fájlok alkalmazásokon belüli kezeléséhez.
-   
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted az alapvető funkciókat.
+**Mi az a blob kép?**  
+A blob (bináris nagy objektum) bináris adatfolyamként tárolja az adatokat, ami ideális nagyméretű képek vagy fájlok alkalmazásokon belüli kezeléséhez.
 
-3. **Milyen előnyei vannak a streamek használatának a .NET-ben?**
-   - A streamek hatékony adatkezelést biztosítanak és csökkentik a memóriahasználatot azáltal, hogy az adatokat szekvenciálisan dolgozzák fel, ahelyett, hogy egyszerre töltenék be őket.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted az alapvető funkciókat.
 
-4. **Hogyan oldjam meg a problémát, ha a képem nem jelenik meg a prezentációban?**
-   - Ellenőrizze a kép elérési útját, gondoskodjon a megfelelő adatfolyam-kezelésről, és keressen hibákat a folyamat során. `AddImage` folyamat.
+**Milyen előnyei vannak a streamek használatának a .NET-ben?**  
+A streamek hatékony adatkezelést biztosítanak és csökkentik a memóriahasználatot azáltal, hogy az adatokat szekvenciálisan dolgozzák fel, ahelyett, hogy egyszerre töltenék be őket.
 
-5. **Vannak-e korlátozások a felhasználható képek méretére vonatkozóan?**
-   - Bár az Aspose.Slides hatékonyan kezeli a nagy fájlokat, vegye figyelembe a rendszermemória-korlátokat, és szükség esetén optimalizálja a képfelbontást.
+**Hogyan oldjam meg a problémát, ha a képem nem jelenik meg a prezentációban?**  
+Ellenőrizze a kép elérési útját, gondoskodjon a megfelelő adatfolyam-kezelésről, és keressen hibákat a folyamat során. `AddImage` folyamat.
+
+**Vannak-e korlátozások a felhasználható képek méretére vonatkozóan?**  
+Bár az Aspose.Slides hatékonyan kezeli a nagy fájlokat, vegye figyelembe a rendszermemória-korlátokat, és szükség esetén optimalizálja a képfelbontást.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

@@ -164,20 +164,20 @@ String[] columnsText = textFrame.splitTextByColumns();
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Slides لـ Java؟**
-   - استخدم Maven أو Gradle أو قم بتنزيل ملف JAR مباشرةً من [أسبوزي](https://releases.aspose.com/slides/java/).
+**كيف أقوم بتثبيت Aspose.Slides لـ Java؟**  
+استخدم Maven أو Gradle أو قم بتنزيل ملف JAR مباشرةً من [أسبوزي](https://releases.aspose.com/slides/java/).
 
-2. **هل يمكنني استخدام هذه المكتبة مع لغات برمجة أخرى؟**
-   - نعم، تقدم Aspose إصدارات لـ .NET، وC++، والمزيد.
+**هل يمكنني استخدام هذه المكتبة مع لغات برمجة أخرى؟**  
+نعم، تقدم Aspose إصدارات لـ .NET، وC++، والمزيد.
 
-3. **ماذا لو لم يتم تقسيم النص الخاص بي إلى أعمدة بشكل صحيح؟**
-   - تأكد من `TextFrame` تم تنسيق المحتوى بشكل صحيح قبل تقسيمه.
+**ماذا لو لم يتم تقسيم النص الخاص بي إلى أعمدة بشكل صحيح؟**  
+تأكد من `TextFrame` تم تنسيق المحتوى بشكل صحيح قبل تقسيمه.
 
-4. **كيف أحصل على ترخيص مؤقت للوصول الكامل؟**
-   - يزور [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) للحصول على التعليمات.
+**كيف أحصل على ترخيص مؤقت للوصول الكامل؟**  
+يزور [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) للحصول على التعليمات.
 
-5. **أين يمكنني العثور على المزيد من الأمثلة والوثائق؟**
-   - استكشف [وثائق Aspose.Slides Java](https://reference.aspose.com/slides/java/).
+**أين يمكنني العثور على المزيد من الأمثلة والوثائق؟**  
+استكشف [وثائق Aspose.Slides Java](https://reference.aspose.com/slides/java/).
 
 ## موارد
 

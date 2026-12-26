@@ -156,11 +156,15 @@ Aspose.Slides for Java ile özel piksel formatlarını kullanarak PPTX sunumlar�
 Bu çözümleri uygulamaya hazır mısınız? Yukarıda özetlenen adımları kullanarak bugün sunumlarınızdan birkaçını dönüştürmeyi deneyin ve Aspose.Slides for Java'nın gücünü ilk elden deneyimleyin!
 
 ## SSS Bölümü
-1. **TIFF dönüşümüm için doğru piksel formatını nasıl seçerim?**
-   - Görüntü kalitesi ve dosya boyutu konusundaki ihtiyaçlarınızı göz önünde bulundurun. `Format8bppIndexed` iyi bir başlangıç noktasıdır.
-2. **Aspose.Slides kullanarak sunumlarımı başka formatlara dönüştürebilir miyim?**
-   - Evet, PDF, PNG, JPEG ve daha fazlası gibi çeşitli formatlara dönüştürebilirsiniz.
-3. **Dönüştürdüğüm TIFF dosyaları çok büyükse ne olur?**
-   - Piksel biçimini veya çözünürlük ayarlarını düzenleyin `TiffOptions` daha küçük dosya boyutları için.
-4. **Dönüştürme sırasında istisnaları nasıl ele alırım?**
-   - İstisnaları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**TIFF dönüşümüm için doğru piksel formatını nasıl seçerim?**  
+Görüntü kalitesi ve dosya boyutu konusundaki ihtiyaçlarınızı göz önünde bulundurun. `Format8bppIndexed` iyi bir başlangıç noktasıdır.
+
+**Aspose.Slides kullanarak sunumlarımı başka formatlara dönüştürebilir miyim?**  
+Evet, PDF, PNG, JPEG ve daha fazlası gibi çeşitli formatlara dönüştürebilirsiniz.
+
+**Dönüştürdüğüm TIFF dosyaları çok büyükse ne olur?**  
+Piksel biçimini veya çözünürlük ayarlarını düzenleyin `TiffOptions` daha küçük dosya boyutları için.
+
+**Dönüştürme sırasında istisnaları nasıl ele alırım?**  
+İstisnaları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.

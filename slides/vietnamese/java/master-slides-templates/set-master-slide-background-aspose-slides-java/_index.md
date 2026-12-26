@@ -147,16 +147,20 @@ Bạn đã sẵn sàng nâng cao khả năng thuyết trình của mình chưa? 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp PowerPoint theo chương trình trong các ứng dụng Java.
-2. **Tôi có thể đặt hình nền thay vì màu sắc không?**
-   - Có, Aspose.Slides hỗ trợ cài đặt hình ảnh làm hình nền cho slide thông qua các phương pháp bổ sung.
-3. **Làm thế nào để tự động áp dụng thay đổi cho tất cả các slide?**
-   - Bằng cách sửa đổi slide chính, những thay đổi sẽ được tự động áp dụng cho tất cả các slide liên quan.
-4. **Có hỗ trợ cho các phiên bản JDK khác nhau không?**
-   - Kiểm tra khả năng tương thích trên [Trang phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình thiết lập?**
-   - Đảm bảo tất cả các phần phụ thuộc được cài đặt đúng cách và đường dẫn được thiết lập đúng.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp PowerPoint theo chương trình trong các ứng dụng Java.
+
+**Tôi có thể đặt hình nền thay vì màu sắc không?**  
+Có, Aspose.Slides hỗ trợ cài đặt hình ảnh làm hình nền cho slide thông qua các phương pháp bổ sung.
+
+**Làm thế nào để tự động áp dụng thay đổi cho tất cả các slide?**  
+Bằng cách sửa đổi slide chính, những thay đổi sẽ được tự động áp dụng cho tất cả các slide liên quan.
+
+**Có hỗ trợ cho các phiên bản JDK khác nhau không?**  
+Kiểm tra khả năng tương thích trên [Trang phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình thiết lập?**  
+Đảm bảo tất cả các phần phụ thuộc được cài đặt đúng cách và đường dẫn được thiết lập đúng.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm về các tính năng của Aspose.Slides tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).

@@ -177,16 +177,20 @@ W tym samouczku nauczyłeś się, jak tworzyć i dostosowywać wykresy punktowe 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides?**
-   - Używać `pip install aspose.slides` aby zainstalować pakiet.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ poproszenie o tymczasową lub zakup pełnej licencji, aby uzyskać pełną funkcjonalność.
-3. **Jakie typy wykresów są obsługiwane przez Aspose.Slides?**
-   - Szeroka gama funkcji obejmująca wykresy słupkowe, liniowe, kołowe i punktowe.
-4. **Jak dostosować znaczniki wykresu?**
-   - Użyj `marker` Właściwość umożliwiająca ustawienie rozmiaru i typu symbolu.
-5. **Czy istnieją jakieś ograniczenia przy używaniu Aspose.Slides z Pythonem?**
-   - Wydajność może się różnić w zależności od zasobów systemowych i złożoności prezentacji. Optymalizuj, postępując zgodnie z najlepszymi praktykami opisanymi w tym przewodniku.
+**Jak zainstalować Aspose.Slides?**  
+Używać `pip install aspose.slides` aby zainstalować pakiet.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ poproszenie o tymczasową lub zakup pełnej licencji, aby uzyskać pełną funkcjonalność.
+
+**Jakie typy wykresów są obsługiwane przez Aspose.Slides?**  
+Szeroka gama funkcji obejmująca wykresy słupkowe, liniowe, kołowe i punktowe.
+
+**Jak dostosować znaczniki wykresu?**  
+Użyj `marker` Właściwość umożliwiająca ustawienie rozmiaru i typu symbolu.
+
+**Czy istnieją jakieś ograniczenia przy używaniu Aspose.Slides z Pythonem?**  
+Wydajność może się różnić w zależności od zasobów systemowych i złożoności prezentacji. Optymalizuj, postępując zgodnie z najlepszymi praktykami opisanymi w tym przewodniku.
 
 ## Zasoby
 

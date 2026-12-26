@@ -121,16 +121,20 @@ As next steps, consider exploring other advanced features of Aspose.Slides or in
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A powerful library for managing presentations programmatically.
-2. **Can I load multiple fonts at once?**
-   - Yes, you can load several fonts by calling `load_external_font` for each one.
-3. **Is there a limit to the font file size?**
-   - While Aspose.Slides efficiently handles various sizes, large files may impact performance.
-4. **How do I troubleshoot loading issues?**
-   - Check file paths and ensure your fonts are not corrupted or in unsupported formats.
-5. **What are some common use cases for external fonts?**
-   - Branding, thematic presentations, and professional events often require custom font usage.
+**What is Aspose.Slides?**  
+A powerful library for managing presentations programmatically.
+
+**Can I load multiple fonts at once?**  
+Yes, you can load several fonts by calling `load_external_font` for each one.
+
+**Is there a limit to the font file size?**  
+While Aspose.Slides efficiently handles various sizes, large files may impact performance.
+
+**How do I troubleshoot loading issues?**  
+Check file paths and ensure your fonts are not corrupted or in unsupported formats.
+
+**What are some common use cases for external fonts?**  
+Branding, thematic presentations, and professional events often require custom font usage.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

@@ -131,16 +131,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie skizzenhafte Formen erstellen mit
 Erwägen Sie als Nächstes, andere Funktionen wie Animationen oder interaktive Elemente zu erkunden, um Ihre Folien noch ansprechender zu gestalten.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck der Verwendung skizzenhafter Formen in Präsentationen?**
-   - Um ein einzigartiges und kreatives visuelles Element hinzuzufügen, das die Aufmerksamkeit auf sich zieht.
-2. **Wie ändere ich den Formtyp von einem Rechteck in eine andere Form?**
-   - Verwenden `ShapeType` Aufzählung zur Angabe verschiedener Formen wie `ELLIPSE`, `STAR`, usw.
-3. **Kann ich Skizzeneffekte auch auf Textfelder anwenden?**
-   - Ja, ähnliche Methoden können auf jede Form oder jedes Objekt in Ihren Folien angewendet werden.
-4. **Ist es möglich, die Intensität des Kritzeleffekts anzupassen?**
-   - Obwohl keine direkte Kontrolle über die Intensität möglich ist, können durch Experimentieren mit Linienstärke und Farbe die gewünschten Ergebnisse erzielt werden.
-5. **Wie behebe ich Importfehler für Aspose.Slides?**
-   - Stellen Sie sicher, dass Sie die Bibliothek korrekt über Pip installiert haben und Ihr Code keine Tippfehler enthält.
+
+**Was ist der Hauptzweck der Verwendung skizzenhafter Formen in Präsentationen?**  
+Um ein einzigartiges und kreatives visuelles Element hinzuzufügen, das die Aufmerksamkeit auf sich zieht.
+
+**Wie ändere ich den Formtyp von einem Rechteck in eine andere Form?**  
+Verwenden `ShapeType` Aufzählung zur Angabe verschiedener Formen wie `ELLIPSE`, `STAR`, usw.
+
+**Kann ich Skizzeneffekte auch auf Textfelder anwenden?**  
+Ja, ähnliche Methoden können auf jede Form oder jedes Objekt in Ihren Folien angewendet werden.
+
+**Ist es möglich, die Intensität des Kritzeleffekts anzupassen?**  
+Obwohl keine direkte Kontrolle über die Intensität möglich ist, können durch Experimentieren mit Linienstärke und Farbe die gewünschten Ergebnisse erzielt werden.
+
+**Wie behebe ich Importfehler für Aspose.Slides?**  
+Stellen Sie sicher, dass Sie die Bibliothek korrekt über Pip installiert haben und Ihr Code keine Tippfehler enthält.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

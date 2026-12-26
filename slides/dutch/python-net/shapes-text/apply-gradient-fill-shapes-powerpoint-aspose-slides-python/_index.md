@@ -155,16 +155,20 @@ Probeer deze technieken in uw projecten te implementeren!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een bibliotheek voor het programmatisch werken met PowerPoint-presentaties met behulp van Python.
-2. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik pip: `pip install aspose.slides`.
-3. **Kan ik verlopen toepassen op andere vormen?**
-   - Ja, u kunt verloopvullingen toepassen op verschillende vormen die door Aspose.Slides worden ondersteund.
-4. **Wat zijn enkele alternatieven voor het maken van presentaties in Python?**
-   - Andere bibliotheken zijn onder meer: `python-pptx` En `pptx`.
-5. **Hoe ga ik om met fouten bij het opvullen van kleurverlopen?**
-   - Controleer foutmeldingen, zorg dat de parameters correct zijn en verifieer de installatie van Aspose.Slides.
+**Wat is Aspose.Slides?**  
+Een bibliotheek voor het programmatisch werken met PowerPoint-presentaties met behulp van Python.
+
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik pip: `pip install aspose.slides`.
+
+**Kan ik verlopen toepassen op andere vormen?**  
+Ja, u kunt verloopvullingen toepassen op verschillende vormen die door Aspose.Slides worden ondersteund.
+
+**Wat zijn enkele alternatieven voor het maken van presentaties in Python?**  
+Andere bibliotheken zijn onder meer: `python-pptx` En `pptx`.
+
+**Hoe ga ik om met fouten bij het opvullen van kleurverlopen?**  
+Controleer foutmeldingen, zorg dat de parameters correct zijn en verifieer de installatie van Aspose.Slides.
 
 ## Bronnen
 

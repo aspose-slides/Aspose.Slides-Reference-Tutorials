@@ -131,20 +131,20 @@ Aspose.Slides'ın daha fazla özelliğini keşfedin veya bu işlevselliği proje
 
 ## SSS Bölümü
 
-1. **SVG nedir ve sunumlarda neden kullanılır?**
-   - SVG, ölçeklenebilir vektör grafikleri anlamına gelir ve kalite kaybı olmadan ölçeklenebilir olması nedeniyle yüksek kaliteli web grafikleri için idealdir.
+**SVG nedir ve sunumlarda neden kullanılır?**  
+SVG, ölçeklenebilir vektör grafikleri anlamına gelir ve kalite kaybı olmadan ölçeklenebilir olması nedeniyle yüksek kaliteli web grafikleri için idealdir.
 
-2. **Birden fazla slaytın aynı anda görüntülenmesini nasıl sağlarım?**
-   - Sununuzdaki her slayt üzerinde yineleme yapmak için döngüleri kullanın ve aynısını uygulayın `SVGOptions`.
+**Birden fazla slaytın aynı anda görüntülenmesini nasıl sağlarım?**  
+Sununuzdaki her slayt üzerinde yineleme yapmak için döngüleri kullanın ve aynısını uygulayın `SVGOptions`.
 
-3. **SVG dönüşümü sırasında diğer şekil özelliklerini değiştirebilir miyim?**
-   - Aspose.Slides, çerçeve boyutu ve döndürmenin ötesinde şekilleri özelleştirmek için kapsamlı seçenekler sunar.
+**SVG dönüşümü sırasında diğer şekil özelliklerini değiştirebilir miyim?**  
+Aspose.Slides, çerçeve boyutu ve döndürmenin ötesinde şekilleri özelleştirmek için kapsamlı seçenekler sunar.
 
-4. **Aspose.Slides ile SVG'leri işlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen şekil türleri bulunur. Kodunuzun bunları zarif bir şekilde işlediğinden emin olun.
+**Aspose.Slides ile SVG'leri işlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya desteklenmeyen şekil türleri bulunur. Kodunuzun bunları zarif bir şekilde işlediğinden emin olun.
 
-5. **Büyük sunumlarla çalışırken performansı nasıl optimize edebilirim?**
-   - Slaytları gruplar halinde işleyerek ve nesnelerin uygun şekilde atılmasıyla verimli bellek yönetimini sağlayarak optimize edin.
+**Büyük sunumlarla çalışırken performansı nasıl optimize edebilirim?**  
+Slaytları gruplar halinde işleyerek ve nesnelerin uygun şekilde atılmasıyla verimli bellek yönetimini sağlayarak optimize edin.
 
 ## Kaynaklar
 

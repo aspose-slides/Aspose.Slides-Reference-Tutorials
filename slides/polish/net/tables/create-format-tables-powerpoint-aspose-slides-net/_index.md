@@ -154,16 +154,21 @@ Opanowałeś już tworzenie i formatowanie tabel w programie PowerPoint przy uż
 Następne kroki obejmują eksplorację zaawansowanych opcji dostosowywania slajdów lub integrację Aspose.Slides z większymi aplikacjami. Wypróbuj to w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Jest to biblioteka umożliwiająca programistom programowe modyfikowanie prezentacji PowerPoint.
-2. **Czy mogę używać Aspose.Slides w celach komercyjnych?**
-   - Tak, po zakupieniu odpowiedniej licencji od Aspose.
-3. **Jak obsługiwać duże zbiory danych w tabelach?**
-   - Rozważ podzielenie danych na kilka slajdów lub skorzystaj z efektywnych technik zarządzania pamięcią.
-4. **Czy są obsługiwane inne formaty plików oprócz PPTX?**
-   - Tak, Aspose.Slides obsługuje różne formaty prezentacji PowerPoint, takie jak PDF i obrazy.
-5. **Co zrobić, jeśli obramowanie tabeli nie jest wyświetlane zgodnie z oczekiwaniami?**
-   - Upewnij się, że ustawienia obramowania są poprawnie określone; sprawdź dostępność aktualizacji lub zapoznaj się z dokumentacją w celu zapoznania się ze znanymi problemami.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programowe modyfikowanie prezentacji PowerPoint.
+
+**Czy mogę używać Aspose.Slides w celach komercyjnych?**  
+Tak, po zakupieniu odpowiedniej licencji od Aspose.
+
+**Jak obsługiwać duże zbiory danych w tabelach?**  
+Rozważ podzielenie danych na kilka slajdów lub skorzystaj z efektywnych technik zarządzania pamięcią.
+
+**Czy są obsługiwane inne formaty plików oprócz PPTX?**  
+Tak, Aspose.Slides obsługuje różne formaty prezentacji PowerPoint, takie jak PDF i obrazy.
+
+**Co zrobić, jeśli obramowanie tabeli nie jest wyświetlane zgodnie z oczekiwaniami?**  
+Upewnij się, że ustawienia obramowania są poprawnie określone; sprawdź dostępność aktualizacji lub zapoznaj się z dokumentacją w celu zapoznania się ze znanymi problemami.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -160,9 +160,12 @@ Quando lavori con Aspose.Slides, tieni presente questi suggerimenti sulle presta
 Ora hai imparato come controllare la protezione da scrittura delle presentazioni utilizzando Aspose.Slides per Java. Sfruttando `IPresentationInfo` E `IProtectionManager` Grazie alle interfacce, puoi proteggere efficacemente le tue presentazioni PowerPoint. Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiuntive di Aspose.Slides o sperimenta diverse configurazioni.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides?**  
-   Aspose.Slides per Java è una libreria che fornisce funzionalità estese per manipolare le presentazioni di PowerPoint a livello di programmazione.
-2. **Come posso impostare Aspose.Slides nel mio progetto?**  
-   Puoi aggiungerlo come dipendenza Maven o Gradle oppure scaricare i file JAR direttamente dalla pagina delle versioni.
-3. **Posso controllare separatamente la protezione tramite password per le azioni di apertura e di salvataggio?**  
-   Sì, usa `IPresentationInfo` per password aperte e `IProtectionManager` per gestire la protezione da scrittura correlata al salvataggio.
+
+**Che cos'è Aspose.Slides?**  
+Aspose.Slides per Java è una libreria che fornisce funzionalità estese per manipolare le presentazioni di PowerPoint a livello di programmazione.
+
+**Come posso impostare Aspose.Slides nel mio progetto?**  
+Puoi aggiungerlo come dipendenza Maven o Gradle oppure scaricare i file JAR direttamente dalla pagina delle versioni.
+
+**Posso controllare separatamente la protezione tramite password per le azioni di apertura e di salvataggio?**  
+Sì, usa `IPresentationInfo` per password aperte e `IProtectionManager` per gestire la protezione da scrittura correlata al salvataggio.

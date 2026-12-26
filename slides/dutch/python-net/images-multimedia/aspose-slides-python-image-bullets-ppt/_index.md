@@ -159,16 +159,20 @@ Klaar om het uit te proberen? Implementeer deze technieken in je volgende presen
 
 ## FAQ-sectie
 
-1. **Hoe ga ik aan de slag met Aspose.Slides?**
-   - Installeer de bibliotheek via pip en verken de [documentatie](https://reference.aspose.com/slides/python-net/).
-2. **Kan ik verschillende afbeeldingsformaten gebruiken voor opsommingstekens?**
-   - Ja, zolang ze door PowerPoint worden ondersteund.
-3. **Wat moet ik doen als mijn afbeeldingen niet correct worden weergegeven?**
-   - Controleer de bestandspaden en zorg dat de afbeeldingen correct worden geladen.
-4. **Zit er een limiet aan het aantal dia's dat ik kan wijzigen?**
-   - Er is geen inherente limiet, maar houd rekening met prestatiegevolgen bij zeer grote presentaties.
-5. **Hoe los ik problemen met Aspose.Slides op?**
-   - Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) of raadpleeg de documentatie voor veelvoorkomende oplossingen.
+**Hoe ga ik aan de slag met Aspose.Slides?**  
+Installeer de bibliotheek via pip en verken de [documentatie](https://reference.aspose.com/slides/python-net/).
+
+**Kan ik verschillende afbeeldingsformaten gebruiken voor opsommingstekens?**  
+Ja, zolang ze door PowerPoint worden ondersteund.
+
+**Wat moet ik doen als mijn afbeeldingen niet correct worden weergegeven?**  
+Controleer de bestandspaden en zorg dat de afbeeldingen correct worden geladen.
+
+**Zit er een limiet aan het aantal dia's dat ik kan wijzigen?**  
+Er is geen inherente limiet, maar houd rekening met prestatiegevolgen bij zeer grote presentaties.
+
+**Hoe los ik problemen met Aspose.Slides op?**  
+Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) of raadpleeg de documentatie voor veelvoorkomende oplossingen.
 
 ## Bronnen
 

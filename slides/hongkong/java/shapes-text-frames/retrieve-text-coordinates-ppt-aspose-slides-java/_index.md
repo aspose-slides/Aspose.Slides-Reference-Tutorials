@@ -124,16 +124,20 @@ if (presentation != null) presentation.dispose();
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Java？**
-   - 以程式設計方式管理 PowerPoint 文件的庫，提供從建立簡報到提取資料的廣泛功能。
-2. **如何開始使用 Aspose.Slides for Java？**
-   - 首先使用 Maven 或 Gradle 將庫整合到您的專案中，然後探索 [官方文檔](https://reference。aspose.com/slides/java/).
-3. **這個功能可以用於商業專案嗎？**
-   - 是的，購買許可證後即可用於商業用途。
-4. **提取座標時有哪些常見問題？**
-   - 常見的陷阱包括不正確的形狀或段落索引以及處理沒有定義座標的部分。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 對於您面臨的任何挑戰，社群和官方都會提供支援。
+**什麼是 Aspose.Slides for Java？**  
+以程式設計方式管理 PowerPoint 文件的庫，提供從建立簡報到提取資料的廣泛功能。
+
+**如何開始使用 Aspose.Slides for Java？**  
+首先使用 Maven 或 Gradle 將庫整合到您的專案中，然後探索 [官方文檔](https://reference。aspose.com/slides/java/).
+
+**這個功能可以用於商業專案嗎？**  
+是的，購買許可證後即可用於商業用途。
+
+**提取座標時有哪些常見問題？**  
+常見的陷阱包括不正確的形狀或段落索引以及處理沒有定義座標的部分。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 對於您面臨的任何挑戰，社群和官方都會提供支援。
 
 ## 資源
 

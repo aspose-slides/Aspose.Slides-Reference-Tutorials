@@ -209,20 +209,21 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 프레젠테이션을 한 단계 끌어올릴 준비가 되셨나요? 위 단계들을 구현하고 즉시 차이를 확인하세요!
 
 ## FAQ 섹션
-1. **범례 항목 텍스트 색상을 어떻게 변경하나요?**  
-   범례 항목의 텍스트 형식에 `getFillFormat().setFillType(FillType.Solid)`를 사용한 다음 `setSolidFillColor(Color.YOUR_COLOR)`를 호출합니다.
 
-2. **프레젠테이션의 모든 범례에 이러한 변경을 적용할 수 있나요?**  
-   예 – 각 슬라이드를 순회하고 각 차트를 찾아 루프 내에서 범례 항목을 업데이트합니다.
+**범례 항목 텍스트 색상을 어떻게 변경하나요?**  
+범례 항목의 텍스트 형식에 `getFillFormat().setFillType(FillType.Solid)`를 사용한 다음 `setSolidFillColor(Color.YOUR_COLOR)`를 호출합니다.
 
-3. **텍스트 길이에 따라 글꼴 크기를 동적으로 조정할 수 있나요?**  
-   `TextFrame.getTextFrameFormat().getFontHeight()`를 사용해 필요한 크기를 계산하고 `setFontHeight(double)`로 설정할 수 있습니다.
+**프레젠테이션의 모든 범례에 이러한 변경을 적용할 수 있나요?**  
+예 – 각 슬라이드를 순회하고 각 차트를 찾아 루프 내에서 범례 항목을 업데이트합니다.
 
-4. **범례 항목 인덱싱에 문제가 발생하면 어떻게 해야 하나요?**  
-   사용 중인 인덱스가 시리즈 순서와 일치하는지 다시 확인하십시오; 인덱스는 0부터 시작한다는 점을 기억하세요.
+**텍스트 길이에 따라 글꼴 크기를 동적으로 조정할 수 있나요?**  
+`TextFrame.getTextFrameFormat().getFontHeight()`를 사용해 필요한 크기를 계산하고 `setFontHeight(double)`로 설정할 수 있습니다.
 
-5. **더 많은 Aspose.Slides 예제를 어디서 찾을 수 있나요?**  
-   포괄적인 가이드와 API 레퍼런스를 위해 [Aspose 문서](https://reference.aspose.com/slides/java/)를 살펴보세요.
+**범례 항목 인덱싱에 문제가 발생하면 어떻게 해야 하나요?**  
+사용 중인 인덱스가 시리즈 순서와 일치하는지 다시 확인하십시오; 인덱스는 0부터 시작한다는 점을 기억하세요.
+
+**더 많은 Aspose.Slides 예제를 어디서 찾을 수 있나요?**  
+포괄적인 가이드와 API 레퍼런스를 위해 [Aspose 문서](https://reference.aspose.com/slides/java/)를 살펴보세요.
 
 **추가 Q&A**
 

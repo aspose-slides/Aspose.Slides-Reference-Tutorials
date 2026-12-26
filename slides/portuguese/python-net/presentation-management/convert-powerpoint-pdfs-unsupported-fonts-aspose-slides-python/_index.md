@@ -157,11 +157,15 @@ Agora você aprendeu a usar o Aspose.Slides para Python para converter apresenta
 Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Slides ou integrar essas funcionalidades a um aplicativo maior. Experimente implementar esta solução em seus projetos e veja como ela aprimora a gestão de documentos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca abrangente para criar, modificar e converter apresentações.
-2. **Como lidar com fontes não suportadas em conversões de PDF?**
-   - Habilitar a rasterização de estilos de fonte não suportados usando `PdfOptions`.
-3. **Posso salvar apresentações do PowerPoint em formatos diferentes de PDF?**
-   - Sim, o Aspose.Slides suporta vários formatos de exportação, como PPTX, XLSX e mais.
-4. **E se minha apresentação contiver imagens ou arquivos multimídia?**
-   - O Aspose.Slides manipula com eficiência mídia incorporada em apresentações durante a conversão.
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca abrangente para criar, modificar e converter apresentações.
+
+**Como lidar com fontes não suportadas em conversões de PDF?**  
+Habilitar a rasterização de estilos de fonte não suportados usando `PdfOptions`.
+
+**Posso salvar apresentações do PowerPoint em formatos diferentes de PDF?**  
+Sim, o Aspose.Slides suporta vários formatos de exportação, como PPTX, XLSX e mais.
+
+**E se minha apresentação contiver imagens ou arquivos multimídia?**  
+O Aspose.Slides manipula com eficiência mídia incorporada em apresentações durante a conversão.

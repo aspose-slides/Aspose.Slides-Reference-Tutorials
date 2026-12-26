@@ -116,16 +116,21 @@ Teraz już wiesz, jak porównywać alias `EffectTypes` używając Aspose.Slides 
 Spróbuj zastosować to rozwiązanie we własnych prezentacjach już dziś!
 
 ## Sekcja FAQ
-1. **Skąd mam wiedzieć, czy EffectType jest aliasem?**
-   - Sprawdź dokumentację Aspose.Slides, aby uzyskać listę aliasów powiązanych z każdym z nich `EffectType`.
-2. **Czy mogę używać dowolnej wersji .NET z Aspose.Slides?**
-   - Tak, ale należy zapewnić zgodność, sprawdzając szczegółowe wymagania w dokumentacji.
-3. **Co zrobić, jeśli porównanie aliasów nie działa zgodnie z oczekiwaniami?**
-   - Sprawdź, czy biblioteka Aspose.Slides jest aktualna i prawidłowo skonfigurowana.
-4. **Jak mogę uzyskać pomoc dotyczącą zaawansowanych funkcji?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać wskazówki od ekspertów.
-5. **Czy używanie wielu aliasów ma wpływ na wydajność?**
-   - Samo używanie aliasów nie ma wpływu na wydajność, jednak należy zoptymalizować kod i zarządzanie zasobami, aby utrzymać wydajność.
+
+**Skąd mam wiedzieć, czy EffectType jest aliasem?**  
+Sprawdź dokumentację Aspose.Slides, aby uzyskać listę aliasów powiązanych z każdym z nich `EffectType`.
+
+**Czy mogę używać dowolnej wersji .NET z Aspose.Slides?**  
+Tak, ale należy zapewnić zgodność, sprawdzając szczegółowe wymagania w dokumentacji.
+
+**Co zrobić, jeśli porównanie aliasów nie działa zgodnie z oczekiwaniami?**  
+Sprawdź, czy biblioteka Aspose.Slides jest aktualna i prawidłowo skonfigurowana.
+
+**Jak mogę uzyskać pomoc dotyczącą zaawansowanych funkcji?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać wskazówki od ekspertów.
+
+**Czy używanie wielu aliasów ma wpływ na wydajność?**  
+Samo używanie aliasów nie ma wpływu na wydajność, jednak należy zoptymalizować kod i zarządzanie zasobami, aby utrzymać wydajność.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

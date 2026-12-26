@@ -141,20 +141,20 @@ Gotowy, aby to wypróbować? Przejdź do sekcji zasobów poniżej i zacznij eksp
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for .NET?**  
-   Jest to biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
+**Do czego służy Aspose.Slides for .NET?**  
+Jest to biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
 
-2. **Jak mogę zmienić kolor segmentów pączka?**  
-   Używać `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` aby dostosować właściwości wypełnienia.
+**Jak mogę zmienić kolor segmentów pączka?**  
+Używać `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` aby dostosować właściwości wypełnienia.
 
-3. **Czy mogę utworzyć wiele wykresów w jednej prezentacji?**  
-   Tak, możesz dodać tyle wykresów, ile potrzebujesz, powtarzając kroki tworzenia wykresów na różnych slajdach lub w różnych pozycjach.
+**Czy mogę utworzyć wiele wykresów w jednej prezentacji?**  
+Tak, możesz dodać tyle wykresów, ile potrzebujesz, powtarzając kroki tworzenia wykresów na różnych slajdach lub w różnych pozycjach.
 
-4. **W jaki sposób mogę uzyskać licencję Aspose.Slides dla platformy .NET do użytku komercyjnego?**  
-   Aby korzystać z oprogramowania komercyjnie, należy zakupić licencję na oficjalnej stronie internetowej Aspose.
+**W jaki sposób mogę uzyskać licencję Aspose.Slides dla platformy .NET do użytku komercyjnego?**  
+Aby korzystać z oprogramowania komercyjnie, należy zakupić licencję na oficjalnej stronie internetowej Aspose.
 
-5. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
-   Sprawdź uprawnienia ścieżki dostępu do pliku i upewnij się, że odniesienia do projektu są aktualne.
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Sprawdź uprawnienia ścieżki dostępu do pliku i upewnij się, że odniesienia do projektu są aktualne.
 
 ## Zasoby
 

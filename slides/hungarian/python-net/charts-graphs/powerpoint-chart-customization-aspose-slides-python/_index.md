@@ -169,7 +169,9 @@ Most már szilárd alapokkal rendelkezik a PowerPoint-diagramok létrehozásáho
 **Következő lépések**Kísérletezz különböző diagrambeállításokkal, vagy fedezd fel az Aspose.Slides további funkcióit a prezentációk további testreszabásához.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
-2. **Használhatom ezt a könyvtárat más diagramtípusokkal?**
-   - Igen, az Aspose.Slides különféle diagramtípusokat támogat; további részletekért lásd a dokumentációt.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+
+**Használhatom ezt a könyvtárat más diagramtípusokkal?**  
+Igen, az Aspose.Slides különféle diagramtípusokat támogat; további részletekért lásd a dokumentációt.

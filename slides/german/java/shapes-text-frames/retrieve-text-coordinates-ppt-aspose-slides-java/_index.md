@@ -124,16 +124,20 @@ Das Abrufen von Textabschnittskoordinaten mit Aspose.Slides für Java ermöglich
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Eine Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Dateien, die eine breite Palette von Funktionen vom Erstellen von Präsentationen bis zum Extrahieren von Daten bietet.
-2. **Wie beginne ich mit Aspose.Slides für Java?**
-   - Beginnen Sie mit der Integration der Bibliothek in Ihr Projekt mit Maven oder Gradle und erkunden Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/java/).
-3. **Kann diese Funktion in kommerziellen Projekten verwendet werden?**
-   - Ja, es kann mit einer erworbenen Lizenz kommerziell genutzt werden.
-4. **Welche Probleme treten häufig beim Extrahieren von Koordinaten auf?**
-   - Zu den üblichen Fehlern zählen falsche Form- oder Absatzindizes und die Handhabung von Abschnitten ohne definierte Koordinaten.
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose.Slides-Foren](https://forum.aspose.com/c/slides/11) für gemeinschaftliche und offizielle Unterstützung bei allen Herausforderungen, denen Sie gegenüberstehen.
+**Was ist Aspose.Slides für Java?**  
+Eine Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Dateien, die eine breite Palette von Funktionen vom Erstellen von Präsentationen bis zum Extrahieren von Daten bietet.
+
+**Wie beginne ich mit Aspose.Slides für Java?**  
+Beginnen Sie mit der Integration der Bibliothek in Ihr Projekt mit Maven oder Gradle und erkunden Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/java/).
+
+**Kann diese Funktion in kommerziellen Projekten verwendet werden?**  
+Ja, es kann mit einer erworbenen Lizenz kommerziell genutzt werden.
+
+**Welche Probleme treten häufig beim Extrahieren von Koordinaten auf?**  
+Zu den üblichen Fehlern zählen falsche Form- oder Absatzindizes und die Handhabung von Abschnitten ohne definierte Koordinaten.
+
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose.Slides-Foren](https://forum.aspose.com/c/slides/11) für gemeinschaftliche und offizielle Unterstützung bei allen Herausforderungen, denen Sie gegenüberstehen.
 
 ## Ressourcen
 

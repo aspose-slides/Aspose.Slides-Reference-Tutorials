@@ -135,20 +135,21 @@ Khám phá thêm bằng cách thử nghiệm với các thành phần slide khá
 **Bạn đã sẵn sàng nâng cao kỹ năng thuyết trình của mình chưa?** Hãy khám phá Aspose.Slides ngay hôm nay và thay đổi cách bạn tạo slide!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để tùy chỉnh màu chữ trong Aspose.Slides?**
-   - Sử dụng `PortionFormat.FillFormat` thuộc tính để thiết lập màu tô mong muốn cho các phần văn bản.
 
-2. **Tôi có thể thêm dấu đầu dòng bằng Aspose.Slides không?**
-   - Có, cấu hình `Paragraph.ParagraphFormat.Bullet.Type` Và `Paragraph.ParagraphFormat.Bullet.Char` của cải.
+**Làm thế nào để tùy chỉnh màu chữ trong Aspose.Slides?**  
+Sử dụng `PortionFormat.FillFormat` thuộc tính để thiết lập màu tô mong muốn cho các phần văn bản.
 
-3. **Có thể định dạng nhiều đoạn văn cùng một lúc không?**
-   - Trong khi việc tùy chỉnh riêng lẻ khá đơn giản, hãy cân nhắc việc lặp qua các đoạn văn để áp dụng các thay đổi định dạng hàng loạt.
+**Tôi có thể thêm dấu đầu dòng bằng Aspose.Slides không?**  
+Có, cấu hình `Paragraph.ParagraphFormat.Bullet.Type` Và `Paragraph.ParagraphFormat.Bullet.Char` của cải.
 
-4. **Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa bằng cách giảm thiểu các thành phần tốn nhiều tài nguyên và thường xuyên loại bỏ các đối tượng không sử dụng.
+**Có thể định dạng nhiều đoạn văn cùng một lúc không?**  
+Trong khi việc tùy chỉnh riêng lẻ khá đơn giản, hãy cân nhắc việc lặp qua các đoạn văn để áp dụng các thay đổi định dạng hàng loạt.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Kiểm tra các [Kho lưu trữ GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) đối với các mẫu do cộng đồng đóng góp.
+**Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa bằng cách giảm thiểu các thành phần tốn nhiều tài nguyên và thường xuyên loại bỏ các đối tượng không sử dụng.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Kiểm tra các [Kho lưu trữ GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) đối với các mẫu do cộng đồng đóng góp.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).

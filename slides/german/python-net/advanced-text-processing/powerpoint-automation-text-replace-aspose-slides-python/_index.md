@@ -142,20 +142,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, z. B. das Hinzufügen von Mu
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
 
-2. **Kann ich eine kostenlose Testlizenz für kommerzielle Zwecke nutzen?**
-   - Die kostenlose Testversion dient zum Testen. Für die kommerzielle Nutzung benötigen Sie eine kostenpflichtige Lizenz.
+**Kann ich eine kostenlose Testlizenz für kommerzielle Zwecke nutzen?**  
+Die kostenlose Testversion dient zum Testen. Für die kommerzielle Nutzung benötigen Sie eine kostenpflichtige Lizenz.
 
-3. **Was passiert, wenn der Text nicht richtig ersetzt wird?**
-   - Stellen Sie sicher, dass die Suchzeichenfolge genau übereinstimmt, einschließlich Groß- und Kleinschreibung und Leerzeichen.
+**Was passiert, wenn der Text nicht richtig ersetzt wird?**  
+Stellen Sie sicher, dass die Suchzeichenfolge genau übereinstimmt, einschließlich Groß- und Kleinschreibung und Leerzeichen.
 
-4. **Wie kann ich die Schriftarten weiter ändern?**
-   - Entdecken Sie weitere Eigenschaften von `PortionFormat` wie `font_bold`, `underline_style`.
+**Wie kann ich die Schriftarten weiter ändern?**  
+Entdecken Sie weitere Eigenschaften von `PortionFormat` wie `font_bold`, `underline_style`.
 
-5. **Wo finde ich eine umfassende Dokumentation für Aspose.Slides?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/python-net/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich eine umfassende Dokumentation für Aspose.Slides?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/slides/python-net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

@@ -149,16 +149,20 @@ Nós encorajamos você a tentar implementar essas soluções em seus projetos!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o valor de sobreposição padrão para séries?**
-   - O valor padrão é 0, o que significa que não há sobreposição.
-2. **Posso ajustar sobreposições para várias séries simultaneamente?**
-   - Sim, faça um loop em cada série e defina o valor de sobreposição desejado.
-3. **Existe um valor negativo máximo para sobreposição?**
-   - Os valores de sobreposição geralmente estão dentro de um intervalo de -100 a 100; no entanto, valores extremos podem distorcer a aparência do gráfico.
-4. **Posso usar o Aspose.Slides em ambientes não .NET?**
-   - O Aspose.Slides foi projetado principalmente para plataformas .NET e Java.
-5. **Como solucionar problemas com gráficos sobrepostos?**
-   - Certifique-se de que todas as séries estejam configuradas corretamente e verifique se há problemas de compatibilidade nas configurações do tipo de gráfico.
+**Qual é o valor de sobreposição padrão para séries?**  
+O valor padrão é 0, o que significa que não há sobreposição.
+
+**Posso ajustar sobreposições para várias séries simultaneamente?**  
+Sim, faça um loop em cada série e defina o valor de sobreposição desejado.
+
+**Existe um valor negativo máximo para sobreposição?**  
+Os valores de sobreposição geralmente estão dentro de um intervalo de -100 a 100; no entanto, valores extremos podem distorcer a aparência do gráfico.
+
+**Posso usar o Aspose.Slides em ambientes não .NET?**  
+O Aspose.Slides foi projetado principalmente para plataformas .NET e Java.
+
+**Como solucionar problemas com gráficos sobrepostos?**  
+Certifique-se de que todas as séries estejam configuradas corretamente e verifique se há problemas de compatibilidade nas configurações do tipo de gráfico.
 
 ## Recursos
 

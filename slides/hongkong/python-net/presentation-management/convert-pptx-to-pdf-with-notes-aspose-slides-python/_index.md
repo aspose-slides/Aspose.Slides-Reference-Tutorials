@@ -147,20 +147,20 @@ def convert_to_pdf_notes（）：
 
 ## 常見問題部分
 
-1. **如何自動將多個簡報轉換為 PDF？**
-   - 您可以循環遍歷包含 PPTX 檔案的目錄，並對每個檔案套用相同的功能。
+**如何自動將多個簡報轉換為 PDF？**  
+您可以循環遍歷包含 PPTX 檔案的目錄，並對每個檔案套用相同的功能。
 
-2. **如果我的筆記在 PDF 中顯示不正確怎麼辦？**
-   - 檢查你的 `NotesCommentsLayoutingOptions` 設定並確保它們符合您想要的輸出格式。
+**如果我的筆記在 PDF 中顯示不正確怎麼辦？**  
+檢查你的 `NotesCommentsLayoutingOptions` 設定並確保它們符合您想要的輸出格式。
 
-3. **我可以在註釋中添加評論嗎？**
-   - 是的，配置 `comments_position` 屬性類似於你設定的方式 `notes_position`。
+**我可以在註釋中添加評論嗎？**  
+是的，配置 `comments_position` 屬性類似於你設定的方式 `notes_position`。
 
-4. **有沒有辦法進一步自訂 PDF 佈局？**
-   - 探索更多 `PdfOptions` 設定更多自訂選項，如邊距和方向。
+**有沒有辦法進一步自訂 PDF 佈局？**  
+探索更多 `PdfOptions` 設定更多自訂選項，如邊距和方向。
 
-5. **如果我的簡報文件很大會發生什麼？**
-   - 考慮將其分成更小的部分或使用 Aspose.Slides 的記憶體優化功能。
+**如果我的簡報文件很大會發生什麼？**  
+考慮將其分成更小的部分或使用 Aspose.Slides 的記憶體優化功能。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

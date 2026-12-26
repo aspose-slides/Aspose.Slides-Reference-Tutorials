@@ -148,16 +148,21 @@ Bạn đã học cách thao tác SmartArt trong các bài thuyết trình PowerP
 **Các bước tiếp theo:** Khám phá các tính năng khác của Aspose.Slides cho .NET bằng cách xem tài liệu toàn diện của họ tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thao tác SmartArt trong bài thuyết trình mà không cần giấy phép không?**
-   - Bạn có thể sử dụng thư viện có giới hạn bằng cách sử dụng giấy phép dùng thử miễn phí.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa bằng cách xử lý các phần nhỏ hơn của bài thuyết trình tại một thời điểm và loại bỏ các đối tượng khi không cần thiết.
-3. **Aspose.Slides có tương thích với tất cả các định dạng PowerPoint không?**
-   - Có, nó hỗ trợ hầu hết các định dạng phổ biến như PPTX, PPTM, v.v.
-4. **Tôi có thể thao tác với các hình dạng khác ngoài SmartArt không?**
-   - Chắc chắn rồi! Aspose.Slides cho phép thao tác nhiều loại hình dạng khác nhau.
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình xóa nút?**
-   - Đảm bảo bạn kiểm tra sự tồn tại và số lượng các nút con trước khi cố gắng xóa chúng.
+
+**Tôi có thể thao tác SmartArt trong bài thuyết trình mà không cần giấy phép không?**  
+Bạn có thể sử dụng thư viện có giới hạn bằng cách sử dụng giấy phép dùng thử miễn phí.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa bằng cách xử lý các phần nhỏ hơn của bài thuyết trình tại một thời điểm và loại bỏ các đối tượng khi không cần thiết.
+
+**Aspose.Slides có tương thích với tất cả các định dạng PowerPoint không?**  
+Có, nó hỗ trợ hầu hết các định dạng phổ biến như PPTX, PPTM, v.v.
+
+**Tôi có thể thao tác với các hình dạng khác ngoài SmartArt không?**  
+Chắc chắn rồi! Aspose.Slides cho phép thao tác nhiều loại hình dạng khác nhau.
+
+**Tôi phải làm gì nếu gặp lỗi trong quá trình xóa nút?**  
+Đảm bảo bạn kiểm tra sự tồn tại và số lượng các nút con trước khi cố gắng xóa chúng.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

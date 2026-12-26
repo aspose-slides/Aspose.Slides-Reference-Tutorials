@@ -179,16 +179,21 @@ Bây giờ, bạn đã hiểu rõ cách trích xuất dữ liệu biểu đồ t
 Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử triển khai giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides Java được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể trích xuất dữ liệu biểu đồ từ nhiều slide cùng một lúc không?**
-   - Vâng, lặp lại qua `presentation.getSlides()` bộ sưu tập để truy cập biểu đồ trên các trang chiếu khác nhau.
-3. **Làm thế nào để xử lý các tệp PowerPoint lớn bằng Aspose.Slides Java?**
-   - Đảm bảo phân bổ bộ nhớ đầy đủ và cân nhắc chia nhỏ các tác vụ thành các phần nhỏ hơn nếu cần.
-4. **Những hạn chế khi sử dụng bản dùng thử miễn phí của Aspose.Slides là gì?**
-   - Bản dùng thử miễn phí có thể áp dụng những hạn chế về kích thước tệp hoặc số lượng slide được xử lý.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Slides Java?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ và tư vấn từ cộng đồng.
+
+**Aspose.Slides Java được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể trích xuất dữ liệu biểu đồ từ nhiều slide cùng một lúc không?**  
+Vâng, lặp lại qua `presentation.getSlides()` bộ sưu tập để truy cập biểu đồ trên các trang chiếu khác nhau.
+
+**Làm thế nào để xử lý các tệp PowerPoint lớn bằng Aspose.Slides Java?**  
+Đảm bảo phân bổ bộ nhớ đầy đủ và cân nhắc chia nhỏ các tác vụ thành các phần nhỏ hơn nếu cần.
+
+**Những hạn chế khi sử dụng bản dùng thử miễn phí của Aspose.Slides là gì?**  
+Bản dùng thử miễn phí có thể áp dụng những hạn chế về kích thước tệp hoặc số lượng slide được xử lý.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Slides Java?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ và tư vấn từ cộng đồng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

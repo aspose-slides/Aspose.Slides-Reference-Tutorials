@@ -144,16 +144,21 @@ By following this guide, you’ve learned how to create directories if they don'
 Explore more features of Aspose.Slides by visiting the [Aspose documentation](https://reference.aspose.com/slides/java/). Experiment with different multimedia elements to enhance your presentations further.
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java?** 
-   A powerful library for managing PowerPoint presentations in Java applications.
-2. **How do I handle large video files when embedding them into slides?**
-   Optimize video file sizes and use efficient formats to ensure smooth performance.
-3. **Can I customize the playback settings of embedded videos?**
-   Yes, Aspose.Slides allows you to set various playback options like autoplay and volume control.
-4. **What if my directory creation fails due to permission issues?**
-   Ensure your application has the necessary permissions or handle exceptions appropriately in your code.
-5. **Is there a way to preview changes before saving the presentation?**
-   Use Aspose.Slides' rendering capabilities to preview slides within your Java environment.
+
+**What is Aspose.Slides for Java?**  
+A powerful library for managing PowerPoint presentations in Java applications.
+
+**How do I handle large video files when embedding them into slides?**  
+Optimize video file sizes and use efficient formats to ensure smooth performance.
+
+**Can I customize the playback settings of embedded videos?**  
+Yes, Aspose.Slides allows you to set various playback options like autoplay and volume control.
+
+**What if my directory creation fails due to permission issues?**  
+Ensure your application has the necessary permissions or handle exceptions appropriately in your code.
+
+**Is there a way to preview changes before saving the presentation?**  
+Use Aspose.Slides' rendering capabilities to preview slides within your Java environment.
 
 ## Resources
 - **Documentation:** [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)

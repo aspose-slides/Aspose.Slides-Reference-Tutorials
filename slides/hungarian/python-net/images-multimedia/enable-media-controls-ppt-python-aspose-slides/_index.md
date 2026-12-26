@@ -126,20 +126,20 @@ Következő lépések? Próbáld meg integrálni ezt a funkciót más rendszerek
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-fájlok programozott létrehozását, módosítását és kezelését.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-fájlok programozott létrehozását, módosítását és kezelését.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használja a parancsot `pip install aspose.slides` pip-en keresztül telepíteni.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használja a parancsot `pip install aspose.slides` pip-en keresztül telepíteni.
 
-3. **Engedélyezhetem a médiavezérlőket licenc nélkül?**
-   - Igen, de korlátozott funkcionalitással. Fontolja meg ideiglenes licenc igénylését vagy teljes licenc vásárlását a kibővített funkciókhoz.
+**Engedélyezhetem a médiavezérlőket licenc nélkül?**  
+Igen, de korlátozott funkcionalitással. Fontolja meg ideiglenes licenc igénylését vagy teljes licenc vásárlását a kibővített funkciókhoz.
 
-4. **Milyen típusú médiatartalmakat lehet vezérelni ezzel a funkcióval?**
-   - A diákba beágyazott video- és hangfájlokat vezérelheti.
+**Milyen típusú médiatartalmakat lehet vezérelni ezzel a funkcióval?**  
+A diákba beágyazott video- és hangfájlokat vezérelheti.
 
-5. **Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-   - Igen, különféle formátumokat támogat, beleértve a PPT-t, a PPTX-et és egyebeket.
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+Igen, különféle formátumokat támogat, beleértve a PPT-t, a PPTX-et és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

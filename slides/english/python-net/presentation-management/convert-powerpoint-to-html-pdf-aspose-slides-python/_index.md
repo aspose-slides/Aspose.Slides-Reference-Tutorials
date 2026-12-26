@@ -164,16 +164,20 @@ Next steps include exploring other functionalities provided by Aspose.Slides or 
 
 ## FAQ Section
 
-1. **How do I handle large presentations during conversion?**
-   - Consider adjusting quality settings and breaking slides into smaller batches if needed.
-2. **Can I customize the appearance of HTML outputs?**
-   - Yes, further style your HTML using CSS after initial conversion.
-3. **What if my PDF conversion is slow?**
-   - Check system performance metrics and consider optimizing presentation file size before conversion.
-4. **Is there a way to batch process multiple presentations at once?**
-   - Loop through files in a directory, applying the same conversion logic for each programmatically.
-5. **How do I troubleshoot license issues with Aspose.Slides?**
-   - Ensure your license file is correctly specified and loaded as shown above.
+**How do I handle large presentations during conversion?**  
+Consider adjusting quality settings and breaking slides into smaller batches if needed.
+
+**Can I customize the appearance of HTML outputs?**  
+Yes, further style your HTML using CSS after initial conversion.
+
+**What if my PDF conversion is slow?**  
+Check system performance metrics and consider optimizing presentation file size before conversion.
+
+**Is there a way to batch process multiple presentations at once?**  
+Loop through files in a directory, applying the same conversion logic for each programmatically.
+
+**How do I troubleshoot license issues with Aspose.Slides?**  
+Ensure your license file is correctly specified and loaded as shown above.
 
 ## Resources
 - **Documentation**: Explore more at [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

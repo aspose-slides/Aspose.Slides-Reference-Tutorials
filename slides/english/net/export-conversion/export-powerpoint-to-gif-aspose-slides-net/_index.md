@@ -143,20 +143,21 @@ You've now successfully learned how to convert PowerPoint presentations into GIF
 Ready to start converting? Implement these steps and see how it transforms your presentation sharing!
 
 ## FAQ Section
-1. **What formats does Aspose.Slides support besides GIF?**
-   - Aspose.Slides supports exporting to PDF, images (JPEG/PNG), HTML, etc.
 
-2. **Can I adjust the quality of the exported GIF?**
-   - Yes, modify `TransitionFps` for smoother animations or change frame size for quality control.
+**What formats does Aspose.Slides support besides GIF?**  
+Aspose.Slides supports exporting to PDF, images (JPEG/PNG), HTML, etc.
 
-3. **Is there a limit on slides that can be converted?**
-   - The primary constraint is system resources; larger presentations may require more memory and processing power.
+**Can I adjust the quality of the exported GIF?**  
+Yes, modify `TransitionFps` for smoother animations or change frame size for quality control.
 
-4. **How do I handle licensing for long-term projects?**
-   - Consider purchasing a commercial license from Aspose to ensure uninterrupted use without trial limitations.
+**Is there a limit on slides that can be converted?**  
+The primary constraint is system resources; larger presentations may require more memory and processing power.
 
-5. **Can this feature be used in web applications?**
-   - Yes, integrate it into ASP.NET or other .NET-based web services.
+**How do I handle licensing for long-term projects?**  
+Consider purchasing a commercial license from Aspose to ensure uninterrupted use without trial limitations.
+
+**Can this feature be used in web applications?**  
+Yes, integrate it into ASP.NET or other .NET-based web services.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -160,9 +160,12 @@ if (presentationInfo.isPasswordProtected()) {
 现在您已经学习了如何使用 Aspose.Slides for Java 检查演示文稿的写保护。通过利用 `IPresentationInfo` 和 `IProtectionManager` 通过这些接口，您可以有效地保护您的 PowerPoint 演示文稿。为了进一步提升您的技能，您可以探索 Aspose.Slides 的其他功能或尝试不同的配置。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**  
-   Aspose.Slides for Java 是一个库，它提供了以编程方式操作 PowerPoint 演示文稿的广泛功能。
-2. **如何在我的项目中设置 Aspose.Slides？**  
-   您可以将其添加为 Maven 或 Gradle 依赖项，或直接从其发布页面下载 JAR 文件。
-3. **我可以分别检查打开和保存操作的密码保护吗？**  
-   是的，使用 `IPresentationInfo` 打开密码和 `IProtectionManager` 管理与保存相关的写保护。
+
+**什么是 Aspose.Slides？**  
+Aspose.Slides for Java 是一个库，它提供了以编程方式操作 PowerPoint 演示文稿的广泛功能。
+
+**如何在我的项目中设置 Aspose.Slides？**  
+您可以将其添加为 Maven 或 Gradle 依赖项，或直接从其发布页面下载 JAR 文件。
+
+**我可以分别检查打开和保存操作的密码保护吗？**  
+是的，使用 `IPresentationInfo` 打开密码和 `IProtectionManager` 管理与保存相关的写保护。

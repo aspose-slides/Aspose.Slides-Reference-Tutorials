@@ -182,7 +182,9 @@ Zu den nächsten Schritten gehört das Experimentieren mit verschiedenen Vorlage
 **Handlungsaufforderung**: Versuchen Sie, diese Lösung in Ihrem Projekt zu implementieren, um zu sehen, wie sie die Produktivität und Genauigkeit steigert!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit PowerPoint-Präsentationen zu arbeiten, ohne dass Microsoft Office installiert sein muss.
-2. **Wie erhalte ich eine Lizenz für Aspose.Slides?**
-   - Besuchen [Kaufen Sie aspose.com](https://purchase.aspose.com/buy) um weitere Informationen zum Kauf oder zur Anforderung einer Testlizenz zu erhalten.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit PowerPoint-Präsentationen zu arbeiten, ohne dass Microsoft Office installiert sein muss.
+
+**Wie erhalte ich eine Lizenz für Aspose.Slides?**  
+Besuchen [Kaufen Sie aspose.com](https://purchase.aspose.com/buy) um weitere Informationen zum Kauf oder zur Anforderung einer Testlizenz zu erhalten.

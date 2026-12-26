@@ -103,16 +103,21 @@ En suivant ce guide, vous savez désormais comment convertir des présentations 
 Pour approfondir vos recherches, n'hésitez pas à tester d'autres fonctionnalités d'Aspose.Slides ou à l'intégrer à d'autres systèmes de traitement de données dans vos projets. N'hésitez pas à implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante qui vous permet de manipuler des présentations PowerPoint dans des applications Python.
-2. **Comment installer Aspose.Slides ?**
-   - Utilisez la commande `pip install aspose.slides`.
-3. **Puis-je convertir des diapositives sans les masquer ?**
-   - Oui, il suffit de régler `pdf_options.show_hidden_slides = False`.
-4. **Cette fonctionnalité est-elle disponible gratuitement ?**
-   - Une version d'essai est disponible avec des capacités limitées.
-5. **Que dois-je faire si ma conversion échoue ?**
-   - Vérifiez vos chemins de fichiers et assurez-vous que vous disposez d'une licence valide si nécessaire.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante qui vous permet de manipuler des présentations PowerPoint dans des applications Python.
+
+**Comment installer Aspose.Slides ?**  
+Utilisez la commande `pip install aspose.slides`.
+
+**Puis-je convertir des diapositives sans les masquer ?**  
+Oui, il suffit de régler `pdf_options.show_hidden_slides = False`.
+
+**Cette fonctionnalité est-elle disponible gratuitement ?**  
+Une version d'essai est disponible avec des capacités limitées.
+
+**Que dois-je faire si ma conversion échoue ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que vous disposez d'une licence valide si nécessaire.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

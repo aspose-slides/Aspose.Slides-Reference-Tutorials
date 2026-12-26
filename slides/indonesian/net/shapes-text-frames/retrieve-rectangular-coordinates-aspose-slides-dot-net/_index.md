@@ -108,16 +108,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengambil koordinat persegi panj
 Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Slides lainnya, seperti memanipulasi bentuk atau mengintegrasikan dengan solusi penyimpanan cloud untuk otomatisasi alur kerja yang lebih baik.
 
 ## Bagian FAQ
-1. **Apa penggunaan utama untuk mengambil koordinat paragraf?**
-   - Untuk mencapai penempatan teks yang tepat dalam pembuatan dan penyesuaian PowerPoint otomatis.
-2. **Bisakah fitur ini digunakan dengan versi Aspose.Slides yang lebih lama?**
-   - Tutorial ini menggunakan versi 21.10 atau yang lebih baru; periksa kompatibilitas jika menggunakan versi sebelumnya.
-3. **Bagaimana cara menangani beberapa paragraf dalam satu bentuk?**
-   - Ulangi lagi `textFrame.Paragraphs` koleksi dan menerapkan `GetRect()` metode untuk setiap paragraf.
-4. **Apa yang harus saya lakukan jika koordinat teks saya tidak akurat?**
-   - Verifikasi bahwa indeks slide, indeks bentuk, dan metode akses paragraf Anda diterapkan dengan benar.
-5. **Apakah ada batasan saat mengambil koordinat paragraf?**
-   - Pastikan presentasi Anda tidak rusak dan semua slide berisi bentuk yang diharapkan dengan bingkai teks.
+
+**Apa penggunaan utama untuk mengambil koordinat paragraf?**  
+Untuk mencapai penempatan teks yang tepat dalam pembuatan dan penyesuaian PowerPoint otomatis.
+
+**Bisakah fitur ini digunakan dengan versi Aspose.Slides yang lebih lama?**  
+Tutorial ini menggunakan versi 21.10 atau yang lebih baru; periksa kompatibilitas jika menggunakan versi sebelumnya.
+
+**Bagaimana cara menangani beberapa paragraf dalam satu bentuk?**  
+Ulangi lagi `textFrame.Paragraphs` koleksi dan menerapkan `GetRect()` metode untuk setiap paragraf.
+
+**Apa yang harus saya lakukan jika koordinat teks saya tidak akurat?**  
+Verifikasi bahwa indeks slide, indeks bentuk, dan metode akses paragraf Anda diterapkan dengan benar.
+
+**Apakah ada batasan saat mengambil koordinat paragraf?**  
+Pastikan presentasi Anda tidak rusak dan semua slide berisi bentuk yang diharapkan dengan bingkai teks.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

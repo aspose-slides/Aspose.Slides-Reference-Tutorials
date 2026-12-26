@@ -146,16 +146,21 @@ W przypadku prezentacji multimedialnych:
 Dzięki temu samouczkowi nauczyłeś się, jak skutecznie osadzać filmy z YouTube w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ta możliwość może przekształcić Twoje prezentacje, dodając dynamiczny i interaktywny element. Aby nadal rozwijać swoje umiejętności, zapoznaj się z innymi funkcjami biblioteki Aspose.Slides, takimi jak manipulacja wykresami lub przejścia slajdów.
 
 ## Sekcja FAQ
-1. **Czy mogę osadzać filmy ze źródeł innych niż YouTube?**
-   - Tak, możesz osadzić dowolny film dostępny za pośrednictwem adresu URL w formacie zgodnym z iframe.
-2. **Jak radzić sobie z dużymi plikami wideo w prezentacjach?**
-   - Rozważ podłączenie łączy do transmisji strumieniowej i zoptymalizuj prezentację pod kątem przeglądania w Internecie, aby skrócić czas ładowania.
-3. **Czy można dodać wiele filmów na jednym slajdzie?**
-   - Oczywiście, możesz powtórzyć `AddVideoFrame` metoda dla dodatkowych filmów.
-4. **Co zrobić, jeśli adres URL filmu nie jest publicznie dostępny?**
-   - Upewnij się, że adres URL nie wymaga uwierzytelnienia ani specjalnych uprawnień.
-5. **W jaki sposób mogę dodatkowo dostosować opcje odtwarzania?**
-   - Zapoznaj się z dokumentacją Aspose.Slides, aby uzyskać informacje na temat zaawansowanych funkcji sterujących, takich jak zapętlanie i ustawienia głośności.
+
+**Czy mogę osadzać filmy ze źródeł innych niż YouTube?**  
+Tak, możesz osadzić dowolny film dostępny za pośrednictwem adresu URL w formacie zgodnym z iframe.
+
+**Jak radzić sobie z dużymi plikami wideo w prezentacjach?**  
+Rozważ podłączenie łączy do transmisji strumieniowej i zoptymalizuj prezentację pod kątem przeglądania w Internecie, aby skrócić czas ładowania.
+
+**Czy można dodać wiele filmów na jednym slajdzie?**  
+Oczywiście, możesz powtórzyć `AddVideoFrame` metoda dla dodatkowych filmów.
+
+**Co zrobić, jeśli adres URL filmu nie jest publicznie dostępny?**  
+Upewnij się, że adres URL nie wymaga uwierzytelnienia ani specjalnych uprawnień.
+
+**W jaki sposób mogę dodatkowo dostosować opcje odtwarzania?**  
+Zapoznaj się z dokumentacją Aspose.Slides, aby uzyskać informacje na temat zaawansowanych funkcji sterujących, takich jak zapętlanie i ustawienia głośności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

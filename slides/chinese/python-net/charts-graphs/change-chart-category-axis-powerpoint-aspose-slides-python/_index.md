@@ -138,16 +138,20 @@ presentation.save(out_dir + "charts_change_chart_category_axis_out.pptx", slides
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
-2. **我可以更改图表中的其他类型的轴吗？**
-   - 是的，使用类似的方法探索垂直轴或次轴。
-3. **如果图表不在第一张幻灯片上怎么办？**
-   - 调整您的代码以访问正确的幻灯片索引。
-4. **如何处理包含多个图表的演示文稿？**
-   - 循环遍历形状并在修改图表之前按类型识别图表。
-5. **使用免费试用许可证有什么限制吗？**
-   - 免费试用可能有使用限制，但它们提供完整的功能测试。
+**如何安装 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以更改图表中的其他类型的轴吗？**  
+是的，使用类似的方法探索垂直轴或次轴。
+
+**如果图表不在第一张幻灯片上怎么办？**  
+调整您的代码以访问正确的幻灯片索引。
+
+**如何处理包含多个图表的演示文稿？**  
+循环遍历形状并在修改图表之前按类型识别图表。
+
+**使用免费试用许可证有什么限制吗？**  
+免费试用可能有使用限制，但它们提供完整的功能测试。
 
 ## 资源
 - **文档：** [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/)

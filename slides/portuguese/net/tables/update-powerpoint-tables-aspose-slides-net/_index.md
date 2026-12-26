@@ -142,20 +142,21 @@ Neste tutorial, você aprendeu a atualizar tabelas do PowerPoint com eficiência
 **Chamada para ação**: Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Use o .NET CLI, o Package Manager Console ou a NuGet UI, conforme descrito acima.
 
-2. **Posso atualizar várias tabelas de uma vez?**
-   - Sim, itere por todos os slides e formas para localizar e atualizar cada tabela individualmente.
+**Como instalo o Aspose.Slides para .NET?**  
+Use o .NET CLI, o Package Manager Console ou a NuGet UI, conforme descrito acima.
 
-3. **E se minha apresentação não tiver nenhuma tabela?**
-   - Certifique-se de que seu código verifique se há valores nulos antes de tentar atualizações.
+**Posso atualizar várias tabelas de uma vez?**  
+Sim, itere por todos os slides e formas para localizar e atualizar cada tabela individualmente.
 
-4. **O Aspose.Slides é gratuito?**
-   - Ele oferece um teste gratuito; no entanto, os recursos completos exigem compra ou obtenção de uma licença temporária.
+**E se minha apresentação não tiver nenhuma tabela?**  
+Certifique-se de que seu código verifique se há valores nulos antes de tentar atualizações.
 
-5. **Posso formatar células de tabela com o Aspose.Slides?**
-   - Sim, você pode aplicar várias opções de formatação, como tamanho e cor da fonte, usando a API da biblioteca.
+**O Aspose.Slides é gratuito?**  
+Ele oferece um teste gratuito; no entanto, os recursos completos exigem compra ou obtenção de uma licença temporária.
+
+**Posso formatar células de tabela com o Aspose.Slides?**  
+Sim, você pode aplicar várias opções de formatação, como tamanho e cor da fonte, usando a API da biblioteca.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

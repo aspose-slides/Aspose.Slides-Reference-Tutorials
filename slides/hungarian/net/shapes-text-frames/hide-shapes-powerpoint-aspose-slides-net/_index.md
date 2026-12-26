@@ -140,16 +140,21 @@ Az útmutató követésével megtanultad, hogyan rejthetsz el bizonyos alakzatok
 Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben. Kihívások esetén tekintse meg az alábbi forrásokat, vagy kérjen segítséget a fórumon.
 
 ## GYIK szekció
-1. **Mi az alternatív szöveg?**
-   Az alternatív szöveg lehetővé teszi az alakzatokhoz leíró címkék hozzárendelését a kódon belüli könnyebb azonosítás és kezelés érdekében.
-2. **Elrejthetek alakzatokat különböző szövegtípusokkal?**
-   Igen, bármely alternatív szövegként hozzárendelt karakterlánc használható elrejtési célokra.
-3. **Van-e korlátja az elrejthető alakzatok számának?**
-   Nincsenek inherens korlátok, de a teljesítmény nagyobb prezentációk esetén változhat.
-4. **Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagyméretű prezentációkat?**
-   Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és az Aspose.Slides rendszeres frissítésével.
-5. **Hol találok további támogatást, ha szükségem van rá?**
-   Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) vagy további segítségért tekintse meg átfogó dokumentációjukat.
+
+**Mi az alternatív szöveg?**  
+Az alternatív szöveg lehetővé teszi az alakzatokhoz leíró címkék hozzárendelését a kódon belüli könnyebb azonosítás és kezelés érdekében.
+
+**Elrejthetek alakzatokat különböző szövegtípusokkal?**  
+Igen, bármely alternatív szövegként hozzárendelt karakterlánc használható elrejtési célokra.
+
+**Van-e korlátja az elrejthető alakzatok számának?**  
+Nincsenek inherens korlátok, de a teljesítmény nagyobb prezentációk esetén változhat.
+
+**Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagyméretű prezentációkat?**  
+Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és az Aspose.Slides rendszeres frissítésével.
+
+**Hol találok további támogatást, ha szükségem van rá?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) vagy további segítségért tekintse meg átfogó dokumentációjukat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

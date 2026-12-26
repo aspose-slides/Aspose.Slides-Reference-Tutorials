@@ -143,16 +143,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengatur buku kerja e
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memperbarui jalur buku kerja eksternal?**
-   - Ubah string jalur file di dalam `set_external_workbook()` untuk menunjuk ke lokasi file Excel baru Anda.
-2. **Apa yang terjadi jika file Excel hilang?**
-   - Pastikan berkas yang ditentukan ada; jika tidak, Aspose.Slides mungkin memunculkan kesalahan saat mencoba mengakses data.
-3. **Bisakah saya menautkan beberapa bagan ke buku kerja yang berbeda?**
-   - Ya, setiap bagan dapat dihubungkan ke buku kerja terpisah menggunakan `set_external_workbook()` metode.
-4. **Apakah pembaruan data otomatis tersedia?**
-   - Saat ini, fitur tersebut mendukung penonaktifan pembaruan otomatis; periksa pembaruan dalam dokumentasi Aspose.Slides untuk fitur baru.
-5. **Bagaimana cara memecahkan masalah koneksi dengan file Excel?**
-   - Verifikasi jalur berkas dan izin; pastikan lingkungan Python Anda dapat mengakses direktori tempat buku kerja disimpan.
+**Bagaimana cara memperbarui jalur buku kerja eksternal?**  
+Ubah string jalur file di dalam `set_external_workbook()` untuk menunjuk ke lokasi file Excel baru Anda.
+
+**Apa yang terjadi jika file Excel hilang?**  
+Pastikan berkas yang ditentukan ada; jika tidak, Aspose.Slides mungkin memunculkan kesalahan saat mencoba mengakses data.
+
+**Bisakah saya menautkan beberapa bagan ke buku kerja yang berbeda?**  
+Ya, setiap bagan dapat dihubungkan ke buku kerja terpisah menggunakan `set_external_workbook()` metode.
+
+**Apakah pembaruan data otomatis tersedia?**  
+Saat ini, fitur tersebut mendukung penonaktifan pembaruan otomatis; periksa pembaruan dalam dokumentasi Aspose.Slides untuk fitur baru.
+
+**Bagaimana cara memecahkan masalah koneksi dengan file Excel?**  
+Verifikasi jalur berkas dan izin; pastikan lingkungan Python Anda dapat mengakses direktori tempat buku kerja disimpan.
 
 ## Sumber daya
 

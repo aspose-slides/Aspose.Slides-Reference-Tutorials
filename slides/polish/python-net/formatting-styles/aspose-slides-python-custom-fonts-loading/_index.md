@@ -146,16 +146,21 @@ Opanowując te techniki, znacznie poprawisz jakość wizualną swoich prezentacj
 - Poznaj możliwości integracji, takie jak automatyzacja generowania prezentacji w aplikacjach internetowych.
 
 ## Sekcja FAQ
-1. **Jakie typy plików czcionek niestandardowych są obsługiwane?**
-   - Aspose.Slides obsługuje m.in. czcionki TrueType (.ttf) i OpenType (.otf).
-2. **Jak rozwiązać problem nieprawidłowego wyświetlania czcionek w prezentacji?**
-   - Upewnij się, że pliki czcionek są dostępne i kompatybilne; sprawdź poprawność specyfikacji ścieżki.
-3. **Czy mogę użyć tej metody, aby zastosować niestandardowe czcionki w wielu prezentacjach jednocześnie?**
-   - Tak, przeglądaj kolekcję plików prezentacji w określonym katalogu.
-4. **Jaki jest najlepszy sposób zarządzania licencjami czcionek w Aspose.Slides?**
-   - Regularnie przeglądaj swoją licencję i w razie potrzeby ją odnawiaj. Szczegółowe informacje znajdziesz w dokumentacji licencyjnej Aspose.
-5. **Jak zoptymalizować wydajność podczas pracy z dużą liczbą niestandardowych czcionek?**
-   - Ogranicz liczbę jednocześnie ładowanych czcionek i czyść pamięć podręczną po ich użyciu, aby zwiększyć wydajność.
+
+**Jakie typy plików czcionek niestandardowych są obsługiwane?**  
+Aspose.Slides obsługuje m.in. czcionki TrueType (.ttf) i OpenType (.otf).
+
+**Jak rozwiązać problem nieprawidłowego wyświetlania czcionek w prezentacji?**  
+Upewnij się, że pliki czcionek są dostępne i kompatybilne; sprawdź poprawność specyfikacji ścieżki.
+
+**Czy mogę użyć tej metody, aby zastosować niestandardowe czcionki w wielu prezentacjach jednocześnie?**  
+Tak, przeglądaj kolekcję plików prezentacji w określonym katalogu.
+
+**Jaki jest najlepszy sposób zarządzania licencjami czcionek w Aspose.Slides?**  
+Regularnie przeglądaj swoją licencję i w razie potrzeby ją odnawiaj. Szczegółowe informacje znajdziesz w dokumentacji licencyjnej Aspose.
+
+**Jak zoptymalizować wydajność podczas pracy z dużą liczbą niestandardowych czcionek?**  
+Ogranicz liczbę jednocześnie ładowanych czcionek i czyść pamięć podręczną po ich użyciu, aby zwiększyć wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -119,16 +119,21 @@ De volgende stappen omvatten het verkennen van andere grafiektypen en geavanceer
 **Oproep tot actie:** Probeer deze technieken in uw volgende project toe te passen en uw presentatiecreatieproces te stroomlijnen!
 
 ## FAQ-sectie
-1. **Kan ik meerdere grafieken op één dia toevoegen?**
-   - Ja, u kunt meerdere grafiekexemplaren toevoegen met vergelijkbare methoden om ze naar wens te positioneren.
-2. **Is Aspose.Slides compatibel met alle .NET-versies?**
-   - Het ondersteunt zowel .NET Framework als .NET Core. Controleer altijd de compatibiliteitsopmerkingen in de documentatie.
-3. **Hoe verander ik het grafiektype?**
-   - Gebruik verschillende `ChartType` opsommingen zoals `Bar`, `Line`, of `Pie`.
-4. **Wat als mijn presentatiebestand te groot is?**
-   - Optimaliseer uw presentatie door het aantal dia's te beperken, minder afbeeldingen te gebruiken en het geheugen efficiënt te gebruiken.
-5. **Kan Aspose.Slides complexe PowerPoint-bestanden verwerken?**
-   - Ja, het ondersteunt geavanceerde functies zoals animaties, overgangen en multimedia-elementen.
+
+**Kan ik meerdere grafieken op één dia toevoegen?**  
+Ja, u kunt meerdere grafiekexemplaren toevoegen met vergelijkbare methoden om ze naar wens te positioneren.
+
+**Is Aspose.Slides compatibel met alle .NET-versies?**  
+Het ondersteunt zowel .NET Framework als .NET Core. Controleer altijd de compatibiliteitsopmerkingen in de documentatie.
+
+**Hoe verander ik het grafiektype?**  
+Gebruik verschillende `ChartType` opsommingen zoals `Bar`, `Line`, of `Pie`.
+
+**Wat als mijn presentatiebestand te groot is?**  
+Optimaliseer uw presentatie door het aantal dia's te beperken, minder afbeeldingen te gebruiken en het geheugen efficiënt te gebruiken.
+
+**Kan Aspose.Slides complexe PowerPoint-bestanden verwerken?**  
+Ja, het ondersteunt geavanceerde functies zoals animaties, overgangen en multimedia-elementen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

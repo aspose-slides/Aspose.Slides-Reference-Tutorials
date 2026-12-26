@@ -140,16 +140,21 @@ Aspose.Slides for Python'ı iş akışınıza entegre ederek dinamik ve veri oda
 Bir adım daha ileri gitmeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip komutunu kullanın: `pip install aspose.slides`.
-2. **Aspose.Slides'ı Excel dışında başka veri kaynaklarıyla da kullanabilir miyim?**
-   - Evet, Aspose.Slides çeşitli veri formatlarını destekler, ancak bu eğitim Excel çalışma kitaplarına odaklanmaktadır.
-3. **Sunumda grafiğim doğru görüntülenmezse ne olur?**
-   - Hücre referanslarınızı iki kez kontrol edin ve harici çalışma kitabının çalışma zamanında erişilebilir olduğundan emin olun.
-4. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un lisanslama sayfası](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
-5. **Aspose.Slides'ın ücretsiz deneme özelliklerini kullanmada herhangi bir sınırlama var mı?**
-   - Ücretsiz denemede, dışa aktarılan dosyalarda filigran gibi bazı kullanım kısıtlamaları olabilir.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip komutunu kullanın: `pip install aspose.slides`.
+
+**Aspose.Slides'ı Excel dışında başka veri kaynaklarıyla da kullanabilir miyim?**  
+Evet, Aspose.Slides çeşitli veri formatlarını destekler, ancak bu eğitim Excel çalışma kitaplarına odaklanmaktadır.
+
+**Sunumda grafiğim doğru görüntülenmezse ne olur?**  
+Hücre referanslarınızı iki kez kontrol edin ve harici çalışma kitabının çalışma zamanında erişilebilir olduğundan emin olun.
+
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un lisanslama sayfası](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+
+**Aspose.Slides'ın ücretsiz deneme özelliklerini kullanmada herhangi bir sınırlama var mı?**  
+Ücretsiz denemede, dışa aktarılan dosyalarda filigran gibi bazı kullanım kısıtlamaları olabilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

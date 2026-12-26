@@ -123,16 +123,20 @@ Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui 
 
 ## Section FAQ
 
-1. **Qu'est-ce que « Aspose.Slides Python » ?**
-   - Une bibliothèque puissante pour créer, modifier et gérer des présentations PowerPoint par programmation à l'aide de Python.
-2. **Comment gérer plusieurs diapositives ?**
-   - Boucle à travers `pres.slides` pour accéder à chaque diapositive individuellement.
-3. **Puis-je extraire des valeurs de tous les blocs de texte d’une présentation ?**
-   - Oui, itérer sur `pres.slides[].shapes[]` pour atteindre chaque forme et vérifier les propriétés du cadre de texte.
-4. **À quoi servent les valeurs effectives ?**
-   - Ils aident à déterminer les styles finaux appliqués, essentiels pour garantir un formatage cohérent.
-5. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Une version d'essai est disponible ; toutes les fonctionnalités nécessitent une licence achetée ou un permis temporaire.
+**Qu'est-ce que « Aspose.Slides Python » ?**  
+Une bibliothèque puissante pour créer, modifier et gérer des présentations PowerPoint par programmation à l'aide de Python.
+
+**Comment gérer plusieurs diapositives ?**  
+Boucle à travers `pres.slides` pour accéder à chaque diapositive individuellement.
+
+**Puis-je extraire des valeurs de tous les blocs de texte d’une présentation ?**  
+Oui, itérer sur `pres.slides[].shapes[]` pour atteindre chaque forme et vérifier les propriétés du cadre de texte.
+
+**À quoi servent les valeurs effectives ?**  
+Ils aident à déterminer les styles finaux appliqués, essentiels pour garantir un formatage cohérent.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Une version d'essai est disponible ; toutes les fonctionnalités nécessitent une licence achetée ou un permis temporaire.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -112,16 +112,20 @@ Hai imparato a utilizzare Aspose.Slides per Python per aggiungere e contrassegna
 
 ## Sezione FAQ
 
-1. **A cosa serve contrassegnare una forma come decorativa?**
-   - Garantisce che la posizione e le dimensioni della forma rimangano invariate durante le modifiche al layout.
-2. **Come posso testare questa funzionalità senza limitazioni?**
-   - Ottieni una licenza temporanea da Aspose per sbloccare tutte le funzionalità a scopo di test.
-3. **Posso usare Aspose.Slides con altre librerie Python?**
-   - Sì, si integra bene con vari strumenti di elaborazione e visualizzazione dei dati.
-4. **Cosa succede se la forma non è contrassegnata correttamente come decorativa?**
-   - Assicurati di aver impostato `is_decorative = True` subito dopo aver creato la forma.
-5. **Esistono delle limitazioni per contrassegnare le forme come decorative?**
-   - Le proprietà decorative si applicano principalmente durante le modifiche al layout e potrebbero non influire sulle regolazioni manuali successive alla creazione.
+**A cosa serve contrassegnare una forma come decorativa?**  
+Garantisce che la posizione e le dimensioni della forma rimangano invariate durante le modifiche al layout.
+
+**Come posso testare questa funzionalità senza limitazioni?**  
+Ottieni una licenza temporanea da Aspose per sbloccare tutte le funzionalità a scopo di test.
+
+**Posso usare Aspose.Slides con altre librerie Python?**  
+Sì, si integra bene con vari strumenti di elaborazione e visualizzazione dei dati.
+
+**Cosa succede se la forma non è contrassegnata correttamente come decorativa?**  
+Assicurati di aver impostato `is_decorative = True` subito dopo aver creato la forma.
+
+**Esistono delle limitazioni per contrassegnare le forme come decorative?**  
+Le proprietà decorative si applicano principalmente durante le modifiche al layout e potrebbero non influire sulle regolazioni manuali successive alla creazione.
 
 ## Risorse
 

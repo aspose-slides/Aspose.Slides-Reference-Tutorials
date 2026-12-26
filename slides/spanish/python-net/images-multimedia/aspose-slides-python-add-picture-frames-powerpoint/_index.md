@@ -171,20 +171,20 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo cambio el color del borde de un marco de imagen?**
-   - Ajustar `cf.line_format.fill_format.solid_fill_color.color` a cualquier deseado `drawing.Color`.
+**¿Cómo cambio el color del borde de un marco de imagen?**  
+Ajustar `cf.line_format.fill_format.solid_fill_color.color` a cualquier deseado `drawing.Color`.
 
-2. **¿Puedo rotar imágenes dentro de los marcos?**
-   - Sí, usa el `cf.rotation` propiedad para establecer su ángulo preferido.
+**¿Puedo rotar imágenes dentro de los marcos?**  
+Sí, usa el `cf.rotation` propiedad para establecer su ángulo preferido.
 
-3. **¿Es posible agregar varios marcos de imágenes en una diapositiva?**
-   - ¡Por supuesto! Repite los pasos 4 y 5 para cada imagen que quieras enmarcar.
+**¿Es posible agregar varios marcos de imágenes en una diapositiva?**  
+¡Por supuesto! Repite los pasos 4 y 5 para cada imagen que quieras enmarcar.
 
-4. **¿Qué pasa si mi imagen no se ajusta a las dimensiones predeterminadas?**
-   - Modificar los parámetros de ancho y alto al llamar `add_picture_frame`.
+**¿Qué pasa si mi imagen no se ajusta a las dimensiones predeterminadas?**  
+Modificar los parámetros de ancho y alto al llamar `add_picture_frame`.
 
-5. **¿Cómo puedo solucionar errores con la instalación de Aspose.Slides?**
-   - Verifique la compatibilidad de su versión de Python, asegúrese de que todas las dependencias estén instaladas y consulte [Foros de Aspose](https://forum.aspose.com/c/slides/11) para soporte adicional.
+**¿Cómo puedo solucionar errores con la instalación de Aspose.Slides?**  
+Verifique la compatibilidad de su versión de Python, asegúrese de que todas las dependencias estén instaladas y consulte [Foros de Aspose](https://forum.aspose.com/c/slides/11) para soporte adicional.
 
 ## Recursos
 - **Documentación**: Profundice en las funciones de Aspose.Slides en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

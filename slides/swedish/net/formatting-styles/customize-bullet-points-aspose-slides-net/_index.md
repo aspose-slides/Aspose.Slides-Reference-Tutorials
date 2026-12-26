@@ -184,20 +184,20 @@ Redo att testa det? Implementera den här lösningen i ditt nästa projekt och s
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett kraftfullt bibliotek för att manipulera PowerPoint-presentationer programmatiskt.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek för att manipulera PowerPoint-presentationer programmatiskt.
 
-2. **Hur får jag en licens för Aspose.Slides?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) att köpa eller få en tillfällig provlicens.
+**Hur får jag en licens för Aspose.Slides?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) att köpa eller få en tillfällig provlicens.
 
-3. **Kan jag ändra punktformat i realtid under en presentation?**
-   - Även om dynamiska ändringar kräver specifika inställningar kan du förbereda bilder med olika stilar i förväg med den här funktionen.
+**Kan jag ändra punktformat i realtid under en presentation?**  
+Även om dynamiska ändringar kräver specifika inställningar kan du förbereda bilder med olika stilar i förväg med den här funktionen.
 
-4. **Vilka filformat stöder Aspose.Slides?**
-   - Den stöder olika format som PPTX, PDF och mer; se [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljer.
+**Vilka filformat stöder Aspose.Slides?**  
+Den stöder olika format som PPTX, PDF och mer; se [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljer.
 
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose community forum](https://forum.aspose.com/c/slides/11) för hjälp från andra utvecklare och Aspose-personal.
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose community forum](https://forum.aspose.com/c/slides/11) för hjälp från andra utvecklare och Aspose-personal.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

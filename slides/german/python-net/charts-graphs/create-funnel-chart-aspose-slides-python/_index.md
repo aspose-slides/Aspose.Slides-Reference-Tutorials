@@ -157,16 +157,21 @@ Herzlichen Glückwunsch zum Erstellen eines Trichterdiagramms mit Aspose.Slides 
 **Aufruf zum Handeln**: Versuchen Sie, diese Lösung in Ihrem nächsten Präsentationsprojekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Kann ich Trichterdiagramme für mehrere Folien erstellen?**
-   - Ja, wiederholen Sie den Diagrammerstellungsprozess nach Bedarf auf verschiedenen Folien.
-2. **Wie aktualisiere ich Daten dynamisch?**
-   - Greifen Sie auf Arbeitsmappenzellen zu und ändern Sie diese, bevor Sie sie der Reihe hinzufügen.
-3. **Gibt es eine Begrenzung für die Anzahl der Kategorien?**
-   - Während praktische Grenzen von der Lesbarkeit der Präsentation abhängen, unterstützt Aspose.Slides umfangreiche Kategorienlisten.
-4. **Welche Diagrammtypen sind in Aspose.Slides verfügbar?**
-   - Aspose.Slides bietet verschiedene Diagramme wie Balken-, Linien-, Kreis- und mehr. Überprüfen Sie [Diagrammtypen von Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Wie gehe ich mit Fehlern bei der Diagrammerstellung um?**
-   - Verwenden Sie Try-Except-Blöcke, um Ausnahmen effektiv abzufangen und zu debuggen.
+
+**Kann ich Trichterdiagramme für mehrere Folien erstellen?**  
+Ja, wiederholen Sie den Diagrammerstellungsprozess nach Bedarf auf verschiedenen Folien.
+
+**Wie aktualisiere ich Daten dynamisch?**  
+Greifen Sie auf Arbeitsmappenzellen zu und ändern Sie diese, bevor Sie sie der Reihe hinzufügen.
+
+**Gibt es eine Begrenzung für die Anzahl der Kategorien?**  
+Während praktische Grenzen von der Lesbarkeit der Präsentation abhängen, unterstützt Aspose.Slides umfangreiche Kategorienlisten.
+
+**Welche Diagrammtypen sind in Aspose.Slides verfügbar?**  
+Aspose.Slides bietet verschiedene Diagramme wie Balken-, Linien-, Kreis- und mehr. Überprüfen Sie [Diagrammtypen von Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Wie gehe ich mit Fehlern bei der Diagrammerstellung um?**  
+Verwenden Sie Try-Except-Blöcke, um Ausnahmen effektiv abzufangen und zu debuggen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

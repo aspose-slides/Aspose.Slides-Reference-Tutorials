@@ -134,16 +134,21 @@ Most már rendelkezel azzal a tudással, hogy PowerPoint és ODP formátumok kö
 Készen állsz a gyakorlatba ültetni? Próbáld ki a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok kezelését és konvertálását Python használatával.
-2. **Programozottan konvertálhatok prezentációkat tömegesen?**
-   - Igen, egy könyvtáron belüli több fájlon keresztül iterálva.
-3. **Vannak-e költségek az Aspose.Slides használatának?**
-   - Az ingyenes próbaverzió korlátozott funkciókat kínál, de kiterjesztett használatra licenceket vásárolhat.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációs fájlokat?**
-   - Győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik, és fontolja meg a feladatok kisebb részekre bontását.
-5. **Milyen formátumokat támogat az Aspose.Slides a PPTX és ODP mellett?**
-   - Számos formátumot támogat, beleértve a PDF-et, a TIFF-et és egyebeket.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok kezelését és konvertálását Python használatával.
+
+**Programozottan konvertálhatok prezentációkat tömegesen?**  
+Igen, egy könyvtáron belüli több fájlon keresztül iterálva.
+
+**Vannak-e költségek az Aspose.Slides használatának?**  
+Az ingyenes próbaverzió korlátozott funkciókat kínál, de kiterjesztett használatra licenceket vásárolhat.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációs fájlokat?**  
+Győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik, és fontolja meg a feladatok kisebb részekre bontását.
+
+**Milyen formátumokat támogat az Aspose.Slides a PPTX és ODP mellett?**  
+Számos formátumot támogat, beleértve a PDF-et, a TIFF-et és egyebeket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

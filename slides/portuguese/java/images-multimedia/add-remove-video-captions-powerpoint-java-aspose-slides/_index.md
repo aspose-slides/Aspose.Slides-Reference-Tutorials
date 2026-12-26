@@ -173,16 +173,21 @@ Agora, você já deve ter um conhecimento sólido sobre como adicionar e remover
 Pronto para aprimorar suas habilidades? Implemente essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mais recente do Aspose.Slides para Java?**
-   - A versão mais recente deste guia é 25.4, mas verifique [Lançamentos da Aspose](https://releases.aspose.com/slides/java/) para atualizações.
-2. **Como lidar com arquivos de vídeo grandes com legendas no PowerPoint?**
-   - Use fluxos em buffer e otimize caminhos de arquivo para gerenciar a memória de forma eficaz.
-3. **Posso adicionar várias faixas de legenda a um único VideoFrame?**
-   - Sim, o Aspose.Slides suporta a adição de múltiplas faixas de legendas para melhorar a acessibilidade do conteúdo.
-4. **Quais formatos são suportados para arquivos de legenda?**
-   - O formato usado principalmente é o VTT, mas garanta a compatibilidade com suas necessidades de apresentação.
-5. **Há suporte para diferentes idiomas nas legendas usando o Aspose.Slides?**
-   - Sim, você pode incorporar legendas multilíngues diretamente nos quadros do seu vídeo.
+
+**Qual é a versão mais recente do Aspose.Slides para Java?**  
+A versão mais recente deste guia é 25.4, mas verifique [Lançamentos da Aspose](https://releases.aspose.com/slides/java/) para atualizações.
+
+**Como lidar com arquivos de vídeo grandes com legendas no PowerPoint?**  
+Use fluxos em buffer e otimize caminhos de arquivo para gerenciar a memória de forma eficaz.
+
+**Posso adicionar várias faixas de legenda a um único VideoFrame?**  
+Sim, o Aspose.Slides suporta a adição de múltiplas faixas de legendas para melhorar a acessibilidade do conteúdo.
+
+**Quais formatos são suportados para arquivos de legenda?**  
+O formato usado principalmente é o VTT, mas garanta a compatibilidade com suas necessidades de apresentação.
+
+**Há suporte para diferentes idiomas nas legendas usando o Aspose.Slides?**  
+Sim, você pode incorporar legendas multilíngues diretamente nos quadros do seu vídeo.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://docs.aspose.com/slides/java/)

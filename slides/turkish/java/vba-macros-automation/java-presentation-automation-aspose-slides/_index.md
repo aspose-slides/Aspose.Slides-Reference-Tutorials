@@ -199,14 +199,14 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve n
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for Java'nın birincil kullanımı nedir?**
-   - Java için Aspose.Slides, sunum oluşturma, düzenleme ve biçimlendirme görevlerini programatik olarak otomatikleştirir.
+**Aspose.Slides for Java'nın birincil kullanımı nedir?**  
+Java için Aspose.Slides, sunum oluşturma, düzenleme ve biçimlendirme görevlerini programatik olarak otomatikleştirir.
 
-2. **Bu kodla dizinleri dinamik olarak oluşturabilir miyim?**
-   - Evet, kod dizin varlığını kontrol eder ve gerekirse yeni dizin oluşturarak dosyalarınızın düzenli olmasını sağlar.
+**Bu kodla dizinleri dinamik olarak oluşturabilir miyim?**  
+Evet, kod dizin varlığını kontrol eder ve gerekirse yeni dizin oluşturarak dosyalarınızın düzenli olmasını sağlar.
 
-3. **Dikdörtgenlerin ötesinde şekilleri nasıl özelleştirebilirim?**
-   - Aspose.Slides, daireler, çizgiler ve daha fazlası gibi çeşitli şekil türlerini destekler; belirli yöntemler için belgelere bakın.
+**Dikdörtgenlerin ötesinde şekilleri nasıl özelleştirebilirim?**  
+Aspose.Slides, daireler, çizgiler ve daha fazlası gibi çeşitli şekil türlerini destekler; belirli yöntemler için belgelere bakın.
 
-4. **Bu kütüphaneyle oluşturabileceğim slayt sayısında bir sınırlama var mı?**
-   - Pratik sınırlar sistem kaynaklarınıza bağlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.
+**Bu kütüphaneyle oluşturabileceğim slayt sayısında bir sınırlama var mı?**  
+Pratik sınırlar sistem kaynaklarınıza bağlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.

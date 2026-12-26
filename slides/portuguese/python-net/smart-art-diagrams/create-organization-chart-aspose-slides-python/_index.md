@@ -115,20 +115,20 @@ Você aprendeu com sucesso a criar um organograma usando o Aspose.Slides para Py
 
 ## Seção de perguntas frequentes
 
-1. **Como posso personalizar meu organograma?**
-   - Modifique o layout e adicione nós acessando propriedades específicas do objeto SmartArt.
+**Como posso personalizar meu organograma?**  
+Modifique o layout e adicione nós acessando propriedades específicas do objeto SmartArt.
 
-2. **O Aspose.Slides suporta apresentações grandes?**
-   - Sim, mas gerencie a memória de forma eficiente para obter um desempenho ideal.
+**O Aspose.Slides suporta apresentações grandes?**  
+Sim, mas gerencie a memória de forma eficiente para obter um desempenho ideal.
 
-3. **Há suporte para exportação em outros formatos além do PPTX?**
-   - Embora este tutorial se concentre no PPTX, o Aspose.Slides suporta vários formatos de exportação.
+**Há suporte para exportação em outros formatos além do PPTX?**  
+Embora este tutorial se concentre no PPTX, o Aspose.Slides suporta vários formatos de exportação.
 
-4. **E se eu tiver problemas de licenciamento durante o teste?**
-   - Certifique-se de que seu arquivo de licença esteja corretamente posicionado e referenciado em seu código.
+**E se eu tiver problemas de licenciamento durante o teste?**  
+Certifique-se de que seu arquivo de licença esteja corretamente posicionado e referenciado em seu código.
 
-5. **Como posso integrar esse recurso com outros sistemas?**
-   - Considere usar APIs ou exportar dados para formatos compatíveis com outras ferramentas de software.
+**Como posso integrar esse recurso com outros sistemas?**  
+Considere usar APIs ou exportar dados para formatos compatíveis com outras ferramentas de software.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

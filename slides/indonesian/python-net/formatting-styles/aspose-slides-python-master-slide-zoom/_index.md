@@ -124,19 +124,19 @@ Siap menerapkan keterampilan ini? Cobalah di proyek Anda berikutnya dan rasakan 
 
 ## Bagian FAQ
 
-1. **Berapa tingkat zoom default untuk slide di Aspose.Slides?**
+**Berapa tingkat zoom default untuk slide di Aspose.Slides?**  
 Tingkat zoom default adalah 100%, artinya tidak ada zoom yang diterapkan kecuali ditentukan lain.
 
-2. **Dapatkah saya mengatur tingkat zoom yang berbeda untuk setiap slide?**
+**Dapatkah saya mengatur tingkat zoom yang berbeda untuk setiap slide?**  
 Ya, Anda dapat mengulangi setiap slide dan menerapkan pengaturan zoom tertentu sesuai kebutuhan.
 
-3. **Bagaimana cara menangani presentasi dengan banyak slide secara efisien?**
+**Bagaimana cara menangani presentasi dengan banyak slide secara efisien?**  
 Gunakan mekanisme pemuatan Aspose.Slides yang efisien untuk mengelola penggunaan memori secara efektif.
 
-4. **Apakah mungkin untuk mengotomatiskan pembuatan tingkat zoom berdasarkan ukuran konten?**
+**Apakah mungkin untuk mengotomatiskan pembuatan tingkat zoom berdasarkan ukuran konten?**  
 Meskipun konfigurasi manual direkomendasikan, Anda dapat membuat skrip yang menyesuaikan zoom berdasarkan dimensi slide.
 
-5. **Apa praktik terbaik untuk mengintegrasikan Aspose.Slides dengan aplikasi lain?**
+**Apa praktik terbaik untuk mengintegrasikan Aspose.Slides dengan aplikasi lain?**  
 Gunakan API dan solusi middleware untuk menghubungkan presentasi secara mulus di seluruh platform.
 
 ## Sumber daya

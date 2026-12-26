@@ -153,16 +153,21 @@ Om de prestaties bij het werken met Aspose.Slides te optimaliseren:
 Het aanpassen van grafieklegenda's met Aspose.Slides voor .NET kan de visuele aantrekkingskracht en informatieve waarde van uw presentatie aanzienlijk verbeteren. Door deze handleiding te volgen, hebt u geleerd hoe u effectief aangepaste legenda-opties instelt en vormen integreert in PowerPoint-presentaties. Blijf de mogelijkheden van Aspose.Slides ontdekken om uw presentaties verder te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor .NET?**  
-   Gebruik NuGet of de Package Manager Console zoals beschreven in het installatiegedeelte.
-2. **Kan ik andere grafiekeigenschappen aanpassen met Aspose.Slides?**  
-   Ja, u kunt verschillende aspecten wijzigen, zoals kleuren, lettertypen en gegevenspunten.
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van legendes?**  
-   Zorg ervoor dat de afmetingen van de legenda de grenzen van het diagram niet overschrijden om overlapping te voorkomen.
-4. **Is er een manier om andere vormen dan rechthoeken toe te voegen?**  
-   Absoluut! Aspose.Slides ondersteunt talloze vormtypen zoals ellipsen, lijnen en meer.
-5. **Hoe kan ik grote presentaties efficiënt beheren?**  
-   Maak gebruik van de geheugenbeheerfuncties van Aspose en houd dia's waar mogelijk beknopt.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik NuGet of de Package Manager Console zoals beschreven in het installatiegedeelte.
+
+**Kan ik andere grafiekeigenschappen aanpassen met Aspose.Slides?**  
+Ja, u kunt verschillende aspecten wijzigen, zoals kleuren, lettertypen en gegevenspunten.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van legendes?**  
+Zorg ervoor dat de afmetingen van de legenda de grenzen van het diagram niet overschrijden om overlapping te voorkomen.
+
+**Is er een manier om andere vormen dan rechthoeken toe te voegen?**  
+Absoluut! Aspose.Slides ondersteunt talloze vormtypen zoals ellipsen, lijnen en meer.
+
+**Hoe kan ik grote presentaties efficiënt beheren?**  
+Maak gebruik van de geheugenbeheerfuncties van Aspose en houd dia's waar mogelijk beknopt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

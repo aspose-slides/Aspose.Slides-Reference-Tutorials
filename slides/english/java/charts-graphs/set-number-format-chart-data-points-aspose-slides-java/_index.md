@@ -190,20 +190,20 @@ Ready to dive deeper? Check out more resources:
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java used for?**
-   - It's a powerful library for creating, editing, and converting presentations programmatically.
+**What is Aspose.Slides for Java used for?**  
+It's a powerful library for creating, editing, and converting presentations programmatically.
 
-2. **How do I handle large datasets in charts?**
-   - Consider optimizing data structures and limiting the number of series or points to improve performance.
+**How do I handle large datasets in charts?**  
+Consider optimizing data structures and limiting the number of series or points to improve performance.
 
-3. **Can I use Aspose.Slides with other Java libraries?**
-   - Yes, it integrates well with libraries like Apache POI for handling Office documents.
+**Can I use Aspose.Slides with other Java libraries?**  
+Yes, it integrates well with libraries like Apache POI for handling Office documents.
 
-4. **What are some common issues when formatting chart numbers?**
-   - Ensure you're using the correct format code; refer to the Aspose documentation for details.
+**What are some common issues when formatting chart numbers?**  
+Ensure you're using the correct format code; refer to the Aspose documentation for details.
 
-5. **How do I troubleshoot file saving errors in Aspose.Slides?**
-   - Verify directory permissions and ensure that paths are correctly specified.
+**How do I troubleshoot file saving errors in Aspose.Slides?**  
+Verify directory permissions and ensure that paths are correctly specified.
 
 ## Resources
 

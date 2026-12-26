@@ -169,16 +169,21 @@ Anda sekarang telah mempelajari cara menambahkan bingkai video ke slide PowerPoi
 Ambil langkah maju dan mulailah menerapkan penyempurnaan ini dalam presentasi Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk memanipulasi presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara menangani berkas video besar dengan Aspose.Slides?**
-   - Optimalkan ukuran berkas video dan gunakan teknik manajemen memori yang efisien.
-3. **Bisakah saya menambahkan beberapa video ke satu slide?**
-   - Ya, Anda dapat menambahkan beberapa bingkai video sesuai kebutuhan dengan memanggil `add_video_frame` berulang-kali.
-4. **Bagaimana cara menangani lisensi video dalam presentasi?**
-   - Pastikan bahwa semua konten multimedia yang digunakan mematuhi hak cipta dan kebijakan penggunaan yang relevan.
-5. **Bisakah Aspose.Slides diintegrasikan ke aplikasi web?**
-   - Ya, ini dapat digabungkan ke backend berbasis Python untuk membuat presentasi dengan cepat.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk memanipulasi presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara menangani berkas video besar dengan Aspose.Slides?**  
+Optimalkan ukuran berkas video dan gunakan teknik manajemen memori yang efisien.
+
+**Bisakah saya menambahkan beberapa video ke satu slide?**  
+Ya, Anda dapat menambahkan beberapa bingkai video sesuai kebutuhan dengan memanggil `add_video_frame` berulang-kali.
+
+**Bagaimana cara menangani lisensi video dalam presentasi?**  
+Pastikan bahwa semua konten multimedia yang digunakan mematuhi hak cipta dan kebijakan penggunaan yang relevan.
+
+**Bisakah Aspose.Slides diintegrasikan ke aplikasi web?**  
+Ya, ini dapat digabungkan ke backend berbasis Python untuk membuat presentasi dengan cepat.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

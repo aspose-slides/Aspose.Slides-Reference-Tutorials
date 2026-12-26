@@ -154,16 +154,21 @@ Siap untuk memulai? Terapkan perubahan ini pada proyek presentasi Anda berikutny
 ## Bagian FAQ
 
 ### Pertanyaan Umum:
-1. **Apa itu properti 'keep_text_flat'?**
-   - Menentukan apakah pemformatan teks harus dipertahankan atau diratakan agar tampilan lebih sederhana.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
-3. **Dapatkah saya menggunakan fitur ini dalam pemrosesan slide secara batch?**
-   - Ya, Anda dapat mengotomatiskan modifikasi di beberapa presentasi dengan struktur loop.
-4. **Apa saja pilihan lisensi untuk Aspose.Slides?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara, dan lisensi komersial penuh.
-5. **Bagaimana cara memecahkan masalah saat memodifikasi bingkai teks?**
-   - Periksa jalur berkas Anda, pastikan inisialisasi objek yang tepat, dan verifikasi keberadaan bentuk dalam slide.
+
+**Apa itu properti 'keep_text_flat'?**  
+Menentukan apakah pemformatan teks harus dipertahankan atau diratakan agar tampilan lebih sederhana.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+
+**Dapatkah saya menggunakan fitur ini dalam pemrosesan slide secara batch?**  
+Ya, Anda dapat mengotomatiskan modifikasi di beberapa presentasi dengan struktur loop.
+
+**Apa saja pilihan lisensi untuk Aspose.Slides?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara, dan lisensi komersial penuh.
+
+**Bagaimana cara memecahkan masalah saat memodifikasi bingkai teks?**  
+Periksa jalur berkas Anda, pastikan inisialisasi objek yang tepat, dan verifikasi keberadaan bentuk dalam slide.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)

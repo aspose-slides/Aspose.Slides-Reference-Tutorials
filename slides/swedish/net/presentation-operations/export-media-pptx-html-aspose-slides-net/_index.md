@@ -153,16 +153,20 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Slides eller i
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora presentationer?**
-   - Optimera genom att segmentera uppgifter och använda effektiva minneshanteringstekniker i .NET.
-2. **Kan jag anpassa HTML-utdata ytterligare?**
-   - Ja, utforska ytterligare `HtmlOptions` inställningar för fler anpassningsalternativ.
-3. **Vilka är systemkraven för Aspose.Slides?**
-   - Kompatibel med de flesta moderna .NET-miljöer; kontrollera specifik versionskompatibilitet på [officiell webbplats](https://reference.aspose.com/slides/net/).
-4. **Kostar det något att använda Aspose.Slides?**
-   - En gratis provperiod är tillgänglig, och olika licensalternativ erbjuds baserat på dina behov.
-5. **Hur felsöker jag exportproblem?**
-   - Kontrollera filsökvägarna, se till att licensen är korrekt konfigurerad och granska eventuella felmeddelanden för att hitta ledtrådar.
+**Hur hanterar jag stora presentationer?**  
+Optimera genom att segmentera uppgifter och använda effektiva minneshanteringstekniker i .NET.
+
+**Kan jag anpassa HTML-utdata ytterligare?**  
+Ja, utforska ytterligare `HtmlOptions` inställningar för fler anpassningsalternativ.
+
+**Vilka är systemkraven för Aspose.Slides?**  
+Kompatibel med de flesta moderna .NET-miljöer; kontrollera specifik versionskompatibilitet på [officiell webbplats](https://reference.aspose.com/slides/net/).
+
+**Kostar det något att använda Aspose.Slides?**  
+En gratis provperiod är tillgänglig, och olika licensalternativ erbjuds baserat på dina behov.
+
+**Hur felsöker jag exportproblem?**  
+Kontrollera filsökvägarna, se till att licensen är korrekt konfigurerad och granska eventuella felmeddelanden för att hitta ledtrådar.
 
 ## Resurser
 

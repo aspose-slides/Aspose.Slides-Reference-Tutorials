@@ -172,20 +172,20 @@ private static void UpdateByTemplate(string path, IDocumentProperties template) 
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，然后申请临时许可证以进行延长测试。
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，然后申请临时许可证以进行延长测试。
 
-2. **Aspose.Slides 支持哪些文件格式？**
-   - 它支持各种演示格式，包括 PPTX、ODP 等。
+**Aspose.Slides 支持哪些文件格式？**  
+它支持各种演示格式，包括 PPTX、ODP 等。
 
-3. **如何处理代码中的许可错误？**
-   - 在使用该库的任何功能之前，请确保您的许可证文件被正确引用和初始化。
+**如何处理代码中的许可错误？**  
+在使用该库的任何功能之前，请确保您的许可证文件被正确引用和初始化。
 
-4. **我可以将 Aspose.Slides 与其他 .NET 应用程序一起使用吗？**
-   - 是的，它兼容各种.NET 环境，例如.NET Core 和.NET 5/6。
+**我可以将 Aspose.Slides 与其他 .NET 应用程序一起使用吗？**  
+是的，它兼容各种.NET 环境，例如.NET Core 和.NET 5/6。
 
-5. **在哪里可以找到有关 Aspose.Slides 的更详细文档？**
-   - 访问官方 [Aspose.Slides文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和示例。
+**在哪里可以找到有关 Aspose.Slides 的更详细文档？**  
+访问官方 [Aspose.Slides文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** 探索更多 [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

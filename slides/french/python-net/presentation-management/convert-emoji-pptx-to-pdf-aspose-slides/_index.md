@@ -122,16 +122,21 @@ Dans ce tutoriel, vous avez appris à convertir des présentations PowerPoint ri
 Prêt à l'essayer ? Implémentez cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` dans votre terminal ou invite de commande.
-2. **Quels formats de fichiers puis-je convertir à l'aide d'Aspose.Slides ?**
-   - Principalement des fichiers PowerPoint (PPTX), avec des options d'exportation vers PDF, formats d'image, etc.
-3. **Puis-je utiliser des émojis dans mes présentations lors de la conversion au format PDF ?**
-   - Oui, Aspose.Slides gère le rendu des emojis de manière transparente pendant la conversion.
-4. **Ai-je besoin d’une licence payante pour les fonctionnalités de base ?**
-   - Vous pouvez essayer la version d'essai gratuite avec un accès limité ; l'achat est requis pour bénéficier de toutes les fonctionnalités.
-5. **Que faire si le PDF de sortie n'affiche pas correctement les emojis ?**
-   - Assurez-vous que votre bibliothèque Aspose.Slides est à jour et vérifiez que vous avez défini le format d'enregistrement correct.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` dans votre terminal ou invite de commande.
+
+**Quels formats de fichiers puis-je convertir à l'aide d'Aspose.Slides ?**  
+Principalement des fichiers PowerPoint (PPTX), avec des options d'exportation vers PDF, formats d'image, etc.
+
+**Puis-je utiliser des émojis dans mes présentations lors de la conversion au format PDF ?**  
+Oui, Aspose.Slides gère le rendu des emojis de manière transparente pendant la conversion.
+
+**Ai-je besoin d’une licence payante pour les fonctionnalités de base ?**  
+Vous pouvez essayer la version d'essai gratuite avec un accès limité ; l'achat est requis pour bénéficier de toutes les fonctionnalités.
+
+**Que faire si le PDF de sortie n'affiche pas correctement les emojis ?**  
+Assurez-vous que votre bibliothèque Aspose.Slides est à jour et vérifiez que vous avez défini le format d'enregistrement correct.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

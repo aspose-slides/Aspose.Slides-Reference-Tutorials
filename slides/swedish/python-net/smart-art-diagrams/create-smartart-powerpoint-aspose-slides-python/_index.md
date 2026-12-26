@@ -88,16 +88,22 @@ Du har lärt dig hur du skapar en SmartArt-form med Aspose.Slides för Python, v
 Redo att förbättra dina bilder? Börja skapa fängslande presentationer idag!
 ## FAQ-sektion
 ### Vanliga frågor om att använda Aspose.Slides för Python
-1. **Hur installerar jag Aspose.Slides på mitt system?**
-   - Använd pip-kommandot: `pip install aspose.slides`.
-2. **Vilka vanliga SmartArt-layouter finns i Aspose.Slides?**
-   - Populära inkluderar grundläggande blocklista, processflöde och hierarki.
-3. **Kan jag ändra befintliga PowerPoint-filer med det här biblioteket?**
-   - Ja, du kan öppna, redigera och spara presentationer med Aspose.Slides.
-4. **Vad ska jag göra om min installation misslyckas?**
-   - Kontrollera kompatibiliteten med Python-miljön och se till att pip är uppdaterad.
-5. **Hur får jag en tillfällig licens för utökade funktioner?**
-   - Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
+
+**Hur installerar jag Aspose.Slides på mitt system?**  
+Använd pip-kommandot: `pip install aspose.slides`.
+
+**Vilka vanliga SmartArt-layouter finns i Aspose.Slides?**  
+Populära inkluderar grundläggande blocklista, processflöde och hierarki.
+
+**Kan jag ändra befintliga PowerPoint-filer med det här biblioteket?**  
+Ja, du kan öppna, redigera och spara presentationer med Aspose.Slides.
+
+**Vad ska jag göra om min installation misslyckas?**  
+Kontrollera kompatibiliteten med Python-miljön och se till att pip är uppdaterad.
+
+**Hur får jag en tillfällig licens för utökade funktioner?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
+
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
 - **Ladda ner Aspose.Slides**Få tillgång till den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/).

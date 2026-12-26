@@ -149,20 +149,20 @@ Pronto para se aprofundar? Implemente essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o tipo de compactação padrão para conversão de TIFF?**
-   - O padrão é LZW (Lempel-Ziv-Welch), equilibrando qualidade e tamanho do arquivo.
+**Qual é o tipo de compactação padrão para conversão de TIFF?**  
+O padrão é LZW (Lempel-Ziv-Welch), equilibrando qualidade e tamanho do arquivo.
 
-2. **Posso ajustar as configurações de DPI de forma independente?**
-   - Sim, `DpiX` e `DpiY` permite que você defina o DPI horizontal e vertical separadamente.
+**Posso ajustar as configurações de DPI de forma independente?**  
+Sim, `DpiX` e `DpiY` permite que você defina o DPI horizontal e vertical separadamente.
 
-3. **Como posso incluir notas de slides na saída TIFF?**
-   - Usar `NotesCommentsLayoutingOptions` para posicionar notas na parte inferior de cada slide.
+**Como posso incluir notas de slides na saída TIFF?**  
+Usar `NotesCommentsLayoutingOptions` para posicionar notas na parte inferior de cada slide.
 
-4. **E se meus arquivos TIFF de saída forem muito grandes?**
-   - Considere diminuir a resolução (DPI) ou ajustar as configurações de compactação.
+**E se meus arquivos TIFF de saída forem muito grandes?**  
+Considere diminuir a resolução (DPI) ou ajustar as configurações de compactação.
 
-5. **O Aspose.Slides para .NET é gratuito?**
-   - Uma licença temporária está disponível para fins de teste; adquira uma licença completa para uso prolongado.
+**O Aspose.Slides para .NET é gratuito?**  
+Uma licença temporária está disponível para fins de teste; adquira uma licença completa para uso prolongado.
 
 ## Recursos
 

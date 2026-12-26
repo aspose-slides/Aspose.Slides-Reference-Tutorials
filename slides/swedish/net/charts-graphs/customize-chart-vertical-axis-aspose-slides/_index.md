@@ -121,16 +121,21 @@ Den här handledningen visade hur du anpassar diagramaxlar i PowerPoint med hjä
 - Överväg att integrera Aspose.Slides-funktionalitet i webb- eller skrivbordsapplikationer för automatiserad presentationsgenerering.
 
 ## FAQ-sektion
-1. **Kan jag ange en annan anpassad enhet än miljoner?**
-   - Ja, du kan använda olika `DisplayUnitType` värden som tusentals, miljarder osv., beroende på dina datas skala.
-2. **Är det möjligt att formatera axeletiketterna ytterligare?**
-   - Absolut. Aspose.Slides tillåter omfattande anpassning av diagramelement, inklusive axeletiketter.
-3. **Hur hanterar jag stora datamängder i diagram utan prestandaproblem?**
-   - Överväg att sammanfatta eller segmentera dina data och använd Aspose.Slides effektiva minneshanteringsmetoder.
-4. **Kan den här funktionen fungera med diagram i bilder som skapats med andra metoder?**
-   - Ja, när ett diagram har lagts till i en bild kan du ändra dess egenskaper med Aspose.Slides oavsett skapandemetod.
-5. **Vilka supportalternativ finns tillgängliga om jag stöter på problem?**
-   - Asposes forum och dokumentation erbjuder omfattande resurser för felsökning. För specifika frågor rekommenderas det att kontakta dem via deras supportkanaler.
+
+**Kan jag ange en annan anpassad enhet än miljoner?**  
+Ja, du kan använda olika `DisplayUnitType` värden som tusentals, miljarder osv., beroende på dina datas skala.
+
+**Är det möjligt att formatera axeletiketterna ytterligare?**  
+Absolut. Aspose.Slides tillåter omfattande anpassning av diagramelement, inklusive axeletiketter.
+
+**Hur hanterar jag stora datamängder i diagram utan prestandaproblem?**  
+Överväg att sammanfatta eller segmentera dina data och använd Aspose.Slides effektiva minneshanteringsmetoder.
+
+**Kan den här funktionen fungera med diagram i bilder som skapats med andra metoder?**  
+Ja, när ett diagram har lagts till i en bild kan du ändra dess egenskaper med Aspose.Slides oavsett skapandemetod.
+
+**Vilka supportalternativ finns tillgängliga om jag stöter på problem?**  
+Asposes forum och dokumentation erbjuder omfattande resurser för felsökning. För specifika frågor rekommenderas det att kontakta dem via deras supportkanaler.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

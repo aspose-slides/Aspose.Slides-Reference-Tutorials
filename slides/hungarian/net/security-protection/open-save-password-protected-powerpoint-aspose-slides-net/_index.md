@@ -142,20 +142,21 @@ A következő lépések közé tartozik az Aspose.Slides további funkcióinak f
 **Cselekvésre ösztönzés**Próbáld meg alkalmazni ezeket a megoldásokat a projektjeidben még ma! Oszd meg tapasztalataidat és a kihívásokat, amelyekkel útközben szembesülsz.
 
 ## GYIK szekció (H2)
-1. **Hogyan kezeljem a helytelen jelszavakat prezentációk megnyitásakor?**
-   - Használj try-catch blokkokat a helytelen jelszavak miatti kivételek szabályos kezeléséhez.
 
-2. **Az Aspose.Slides megnyitja az összes PowerPoint formátumot?**
-   - Igen, különféle formátumokat támogat, beleértve a PPTX-et, a PPTM-et (védett) és egyebeket.
+**Hogyan kezeljem a helytelen jelszavakat prezentációk megnyitásakor?**  
+Használj try-catch blokkokat a helytelen jelszavak miatti kivételek szabályos kezeléséhez.
 
-3. **Mi van, ha a kimeneti könyvtár nem létezik egy prezentáció mentésekor?**
-   - Mentés előtt győződjön meg arról, hogy a megadott elérési út létezik, vagy hozza létre a szükséges könyvtárakat programozottan.
+**Az Aspose.Slides megnyitja az összes PowerPoint formátumot?**  
+Igen, különféle formátumokat támogat, beleértve a PPTX-et, a PPTM-et (védett) és egyebeket.
 
-4. **Van mód több prezentáció kötegelt feldolgozására az Aspose.Slides segítségével?**
-   - Igen, végigmehetsz a fájlokon, és olyan műveleteket alkalmazhatsz rajtuk, mint a kötegelt megnyitás és mentés.
+**Mi van, ha a kimeneti könyvtár nem létezik egy prezentáció mentésekor?**  
+Mentés előtt győződjön meg arról, hogy a megadott elérési út létezik, vagy hozza létre a szükséges könyvtárakat programozottan.
 
-5. **Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás teszteléséhez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Van mód több prezentáció kötegelt feldolgozására az Aspose.Slides segítségével?**  
+Igen, végigmehetsz a fájlokon, és olyan műveleteket alkalmazhatsz rajtuk, mint a kötegelt megnyitás és mentés.
+
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás teszteléséhez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
 ## Erőforrás
 - **Dokumentáció**Tudjon meg többet az Aspose.Slides-ról a következő címen: [hivatalos dokumentáció](https://reference.aspose.com/slides/net/).

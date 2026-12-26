@@ -144,16 +144,21 @@ Vous savez maintenant comment ajouter une signature numérique à vos présentat
 **Essayez d’implémenter cette solution dans votre prochain projet et découvrez les avantages de première main !**
 
 ## Section FAQ
-1. **Qu'est-ce qu'une signature numérique ?**
-   - Une signature numérique garantit l’intégrité du document, prouvant qu’il n’a pas été modifié depuis la signature.
-2. **Puis-je utiliser Aspose.Slides pour d’autres formats en plus de PPTX ?**
-   - Oui, Aspose.Slides prend en charge divers formats de présentation, notamment PPT et PDF.
-3. **Comment obtenir un essai gratuit d'Aspose.Slides ?**
-   - Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/slides/java/) pour commencer à tester la bibliothèque.
-4. **Que dois-je faire si le mot de passe de mon certificat est incorrect ?**
-   - Vérifiez votre mot de passe et assurez-vous qu’il correspond à celui dont vous disposez pour accéder au certificat numérique.
-5. **Comment puis-je intégrer Aspose.Slides avec d’autres systèmes ?**
-   - Explorez les possibilités d’intégration à l’aide d’API REST ou de solutions middleware compatibles avec les applications Java.
+
+**Qu'est-ce qu'une signature numérique ?**  
+Une signature numérique garantit l’intégrité du document, prouvant qu’il n’a pas été modifié depuis la signature.
+
+**Puis-je utiliser Aspose.Slides pour d’autres formats en plus de PPTX ?**  
+Oui, Aspose.Slides prend en charge divers formats de présentation, notamment PPT et PDF.
+
+**Comment obtenir un essai gratuit d'Aspose.Slides ?**  
+Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/slides/java/) pour commencer à tester la bibliothèque.
+
+**Que dois-je faire si le mot de passe de mon certificat est incorrect ?**  
+Vérifiez votre mot de passe et assurez-vous qu’il correspond à celui dont vous disposez pour accéder au certificat numérique.
+
+**Comment puis-je intégrer Aspose.Slides avec d’autres systèmes ?**  
+Explorez les possibilités d’intégration à l’aide d’API REST ou de solutions middleware compatibles avec les applications Java.
 
 ## Ressources
 - **Documentation**:Pour plus de détails, reportez-vous à [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

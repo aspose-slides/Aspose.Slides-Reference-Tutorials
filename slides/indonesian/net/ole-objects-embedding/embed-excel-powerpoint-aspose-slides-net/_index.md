@@ -147,20 +147,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyematkan bingkai o
 
 ## Bagian FAQ
 
-1. **Format file apa yang didukung untuk disematkan sebagai objek OLE?**
-   - Format yang umum didukung meliputi Excel, dokumen Word, PDF, dll.
+**Format file apa yang didukung untuk disematkan sebagai objek OLE?**  
+Format yang umum didukung meliputi Excel, dokumen Word, PDF, dll.
 
-2. **Bagaimana saya dapat memperbarui objek yang tertanam secara dinamis?**
-   - Anda dapat menanamkan kembali versi berkas yang diperbarui dengan mengganti bingkai objek OLE yang ada.
+**Bagaimana saya dapat memperbarui objek yang tertanam secara dinamis?**  
+Anda dapat menanamkan kembali versi berkas yang diperbarui dengan mengganti bingkai objek OLE yang ada.
 
-3. **Bisakah saya menanamkan beberapa objek OLE pada satu slide?**
-   - Ya, Anda dapat menambahkan beberapa bingkai dengan memanggil `AddOleObjectFrame` untuk setiap objek.
+**Bisakah saya menanamkan beberapa objek OLE pada satu slide?**  
+Ya, Anda dapat menambahkan beberapa bingkai dengan memanggil `AddOleObjectFrame` untuk setiap objek.
 
-4. **Apa yang terjadi jika berkas Excel sumber diubah setelah disematkan?**
-   - Perubahan pada file sumber tidak akan terlihat kecuali PowerPoint diperbarui dengan versi file baru.
+**Apa yang terjadi jika berkas Excel sumber diubah setelah disematkan?**  
+Perubahan pada file sumber tidak akan terlihat kecuali PowerPoint diperbarui dengan versi file baru.
 
-5. **Apakah ada batasan ukuran file yang dapat saya sematkan menggunakan Aspose.Slides?**
-   - Meskipun tidak ada batasan yang ketat, file yang sangat besar dapat memengaruhi kinerja dan harus dioptimalkan jika memungkinkan.
+**Apakah ada batasan ukuran file yang dapat saya sematkan menggunakan Aspose.Slides?**  
+Meskipun tidak ada batasan yang ketat, file yang sangat besar dapat memengaruhi kinerja dan harus dioptimalkan jika memungkinkan.
 
 ## Sumber daya
 

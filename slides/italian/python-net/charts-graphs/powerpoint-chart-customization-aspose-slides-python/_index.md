@@ -169,7 +169,9 @@ Ora hai solide basi per creare, personalizzare e salvare grafici di PowerPoint u
 **Prossimi passi**: sperimenta diverse configurazioni di grafici o esplora le funzionalità aggiuntive di Aspose.Slides per personalizzare ulteriormente le tue presentazioni.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
-2. **Posso usare questa libreria con altri tipi di grafici?**
-   - Sì, Aspose.Slides supporta vari tipi di grafici; per maggiori dettagli, fare riferimento alla documentazione.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
+
+**Posso usare questa libreria con altri tipi di grafici?**  
+Sì, Aspose.Slides supporta vari tipi di grafici; per maggiori dettagli, fare riferimento alla documentazione.

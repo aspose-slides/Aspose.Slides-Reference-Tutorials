@@ -132,20 +132,20 @@ Prêt à approfondir vos connaissances ? Explorez les fonctionnalités supplém
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une expression régulière (regex) ?**
-   - Une expression régulière est une séquence de caractères définissant un modèle de recherche, largement utilisé pour la correspondance et la manipulation de chaînes.
+**Qu'est-ce qu'une expression régulière (regex) ?**  
+Une expression régulière est une séquence de caractères définissant un modèle de recherche, largement utilisé pour la correspondance et la manipulation de chaînes.
 
-2. **Puis-je surligner du texte en fonction de différents critères ?**
-   - Oui, modifiez le modèle regex pour qu'il corresponde à vos besoins de mise en évidence spécifiques.
+**Puis-je surligner du texte en fonction de différents critères ?**  
+Oui, modifiez le modèle regex pour qu'il corresponde à vos besoins de mise en évidence spécifiques.
 
-3. **Comment gérer les erreurs lors de la mise en œuvre ?**
-   - Vérifiez attentivement les messages d'erreur ; ils indiquent souvent ce qui s'est mal passé (par exemple, un type de forme non valide ou une expression régulière incorrecte).
+**Comment gérer les erreurs lors de la mise en œuvre ?**  
+Vérifiez attentivement les messages d'erreur ; ils indiquent souvent ce qui s'est mal passé (par exemple, un type de forme non valide ou une expression régulière incorrecte).
 
-4. **Aspose.Slides .NET est-il compatible avec toutes les versions de PowerPoint ?**
-   - Il prend en charge une large gamme de formats PowerPoint, mais vérifiez toujours les derniers détails de compatibilité.
+**Aspose.Slides .NET est-il compatible avec toutes les versions de PowerPoint ?**  
+Il prend en charge une large gamme de formats PowerPoint, mais vérifiez toujours les derniers détails de compatibilité.
 
-5. **Puis-je appliquer plusieurs motifs de surbrillance en une seule fois ?**
-   - Oui, parcourez différents modèles et appliquez-les de manière séquentielle pour y parvenir.
+**Puis-je appliquer plusieurs motifs de surbrillance en une seule fois ?**  
+Oui, parcourez différents modèles et appliquez-les de manière séquentielle pour y parvenir.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

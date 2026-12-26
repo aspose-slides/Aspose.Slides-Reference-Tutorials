@@ -139,16 +139,21 @@ Most már megtanultad, hogyan integrálhatsz modern kommentelési funkciókat a 
 Érezd bátorítást, hogy próbáld meg megvalósítani ezt a megoldást a projektjeidben!
 
 ## GYIK szekció
-1. **Hozzáadhatok megjegyzéseket egyszerre az összes diához?**
-   - Igen, ismételje meg a `Slides` gyűjtemény, hogy megjegyzéseket tudjon alkalmazni több diára.
-2. **Hogyan tudom dinamikusan megváltoztatni egy hozzászólás pozícióját?**
-   - Dinamikus számítások használata a dia méreteivel a beállításhoz `PointF`.
-3. **Lehetséges a hozzászólások utólagos eltávolítása vagy szerkesztése?**
-   - Teljesen. Hozzáférhetsz és módosíthatod a megjegyzéseket az indexük segítségével a `Comments` gyűjtemény.
-4. **Mi van, ha a licencem lejár fejlesztés közben?**
-   - Fontolja meg licence megújítását, vagy próbálja ki a próbaverzió lehetőségeit a folyamatos hozzáférés érdekében.
-5. **Integrálható az Aspose.Slides más .NET könyvtárakkal?**
-   - Igen, zökkenőmentesen integrálható számos népszerű .NET keretrendszerrel és eszközzel.
+
+**Hozzáadhatok megjegyzéseket egyszerre az összes diához?**  
+Igen, ismételje meg a `Slides` gyűjtemény, hogy megjegyzéseket tudjon alkalmazni több diára.
+
+**Hogyan tudom dinamikusan megváltoztatni egy hozzászólás pozícióját?**  
+Dinamikus számítások használata a dia méreteivel a beállításhoz `PointF`.
+
+**Lehetséges a hozzászólások utólagos eltávolítása vagy szerkesztése?**  
+Teljesen. Hozzáférhetsz és módosíthatod a megjegyzéseket az indexük segítségével a `Comments` gyűjtemény.
+
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Fontolja meg licence megújítását, vagy próbálja ki a próbaverzió lehetőségeit a folyamatos hozzáférés érdekében.
+
+**Integrálható az Aspose.Slides más .NET könyvtárakkal?**  
+Igen, zökkenőmentesen integrálható számos népszerű .NET keretrendszerrel és eszközzel.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

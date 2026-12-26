@@ -166,16 +166,21 @@ Agora você domina o controle de anotações à tinta durante exportações de P
 Pronto para implementar essas soluções em seus projetos? Experimente e veja como elas transformam seu processo de gerenciamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **Como ocultar anotações de tinta ao exportar para PDF usando o Aspose.Slides para .NET?**
-   - Definir `HideInk` para a verdade no `PdfOptions`.
-2. **Posso configurar as definições da Operação Raster para objetos de tinta no Aspose.Slides?**
-   - Sim, use o `InterpretMaskOpAsOpacity` propriedade dentro `InkOptions`.
-3. **Quais são alguns problemas comuns ao exportar apresentações com o Aspose.Slides?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e uso não otimizado de recursos.
-4. **Como gerencio a memória de forma eficaz ao usar o Aspose.Slides para .NET?**
-   - Utilize o `using` declaração para garantir o descarte adequado de objetos.
-5. **Onde posso encontrar mais informações sobre o licenciamento do Aspose.Slides?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para opções detalhadas de licenciamento.
+
+**Como ocultar anotações de tinta ao exportar para PDF usando o Aspose.Slides para .NET?**  
+Definir `HideInk` para a verdade no `PdfOptions`.
+
+**Posso configurar as definições da Operação Raster para objetos de tinta no Aspose.Slides?**  
+Sim, use o `InterpretMaskOpAsOpacity` propriedade dentro `InkOptions`.
+
+**Quais são alguns problemas comuns ao exportar apresentações com o Aspose.Slides?**  
+Problemas comuns incluem caminhos de arquivo incorretos e uso não otimizado de recursos.
+
+**Como gerencio a memória de forma eficaz ao usar o Aspose.Slides para .NET?**  
+Utilize o `using` declaração para garantir o descarte adequado de objetos.
+
+**Onde posso encontrar mais informações sobre o licenciamento do Aspose.Slides?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para opções detalhadas de licenciamento.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/slides/net/

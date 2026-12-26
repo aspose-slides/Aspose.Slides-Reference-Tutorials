@@ -146,20 +146,20 @@ public class ExportToHTMLWithResponsiveLayout {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 一个强大的库，允许您在 Java 应用程序内操作和转换 PowerPoint 文件。
+**什么是 Aspose.Slides for Java？**  
+一个强大的库，允许您在 Java 应用程序内操作和转换 PowerPoint 文件。
 
-2. **如何使导出的 HTML 具有响应性？**
-   - 通过设置 `setSvgResponsiveLayout(true)` 在你的 `HtmlOptions` 对象，确保 SVG 元素适应各种设备。
+**如何使导出的 HTML 具有响应性？**  
+通过设置 `setSvgResponsiveLayout(true)` 在你的 `HtmlOptions` 对象，确保 SVG 元素适应各种设备。
 
-3. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，或者申请临时许可证来访问全部功能。
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，或者申请临时许可证来访问全部功能。
 
-4. **使用 Aspose.Slides 时，管理 Java 资源的最佳方法是什么？**
-   - 始终丢弃 `Presentation` 对象使用完毕后释放系统资源。
+**使用 Aspose.Slides 时，管理 Java 资源的最佳方法是什么？**  
+始终丢弃 `Presentation` 对象使用完毕后释放系统资源。
 
-5. **如何高效地处理大型演示文稿？**
-   - 优化媒体文件，考虑分成多个 HTML 导出，并利用高效的内存管理实践。
+**如何高效地处理大型演示文稿？**  
+优化媒体文件，考虑分成多个 HTML 导出，并利用高效的内存管理实践。
 
 ## 资源
 

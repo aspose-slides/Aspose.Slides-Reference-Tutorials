@@ -139,16 +139,20 @@ Pronti a spingervi oltre? Esplorate altre funzionalità di Aspose.Slides o prova
 
 ## Sezione FAQ
 
-1. **Posso incorporare video insieme all'audio utilizzando Aspose.Slides?**
-   - Sì, puoi aggiungere fotogrammi video in modo simile utilizzando `AddVideoFrameEmbedded` metodo.
-2. **Quali formati sono supportati per l'audio incorporato?**
-   - In genere sono supportati i formati più comuni, come MP3 e WAV.
-3. **Come gestisco le eccezioni durante le operazioni sui file?**
-   - Utilizzare blocchi try-catch per gestire le eccezioni relative all'accesso ai file o a problemi di I/O.
-4. **È possibile automatizzare questo processo per più presentazioni?**
-   - Sì, è possibile scorrere una raccolta di file di presentazione e applicare la stessa logica.
-5. **Aspose.Slides può essere eseguito su qualsiasi ambiente .NET?**
-   - Supporta varie versioni di .NET Framework e .NET Core, rendendolo versatile per diversi ambienti.
+**Posso incorporare video insieme all'audio utilizzando Aspose.Slides?**  
+Sì, puoi aggiungere fotogrammi video in modo simile utilizzando `AddVideoFrameEmbedded` metodo.
+
+**Quali formati sono supportati per l'audio incorporato?**  
+In genere sono supportati i formati più comuni, come MP3 e WAV.
+
+**Come gestisco le eccezioni durante le operazioni sui file?**  
+Utilizzare blocchi try-catch per gestire le eccezioni relative all'accesso ai file o a problemi di I/O.
+
+**È possibile automatizzare questo processo per più presentazioni?**  
+Sì, è possibile scorrere una raccolta di file di presentazione e applicare la stessa logica.
+
+**Aspose.Slides può essere eseguito su qualsiasi ambiente .NET?**  
+Supporta varie versioni di .NET Framework e .NET Core, rendendolo versatile per diversi ambienti.
 
 ## Risorse
 

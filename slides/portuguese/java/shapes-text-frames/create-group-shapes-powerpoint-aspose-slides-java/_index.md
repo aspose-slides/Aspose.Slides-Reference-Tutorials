@@ -140,20 +140,20 @@ Você aprendeu a criar e configurar formas de grupo no PowerPoint usando o Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma forma de grupo?**
-   - Um contêiner para diversas formas que permite que elas sejam movidas, redimensionadas e formatadas juntas.
+**O que é uma forma de grupo?**  
+Um contêiner para diversas formas que permite que elas sejam movidas, redimensionadas e formatadas juntas.
 
-2. **Posso adicionar outros tipos de formas dentro do grupo?**
-   - Sim, você pode incluir várias formas, como círculos, linhas ou caixas de texto, na sua forma de grupo.
+**Posso adicionar outros tipos de formas dentro do grupo?**  
+Sim, você pode incluir várias formas, como círculos, linhas ou caixas de texto, na sua forma de grupo.
 
-3. **Como altero a cor do quadro do grupo?**
-   - Usar `ShapeFrame` propriedades para especificar cor de preenchimento e visibilidade.
+**Como altero a cor do quadro do grupo?**  
+Usar `ShapeFrame` propriedades para especificar cor de preenchimento e visibilidade.
 
-4. **Quais são os problemas comuns ao criar formas de grupo?**
-   - Certifique-se de que todas as dependências estejam incluídas corretamente; vazamentos de memória podem ocorrer se os recursos não forem descartados corretamente.
+**Quais são os problemas comuns ao criar formas de grupo?**  
+Certifique-se de que todas as dependências estejam incluídas corretamente; vazamentos de memória podem ocorrer se os recursos não forem descartados corretamente.
 
-5. **Posso criar formas de grupos aninhados?**
-   - Sim, você pode aninhar formas de grupo umas dentro das outras para criar estruturas de layout complexas.
+**Posso criar formas de grupos aninhados?**  
+Sim, você pode aninhar formas de grupo umas dentro das outras para criar estruturas de layout complexas.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

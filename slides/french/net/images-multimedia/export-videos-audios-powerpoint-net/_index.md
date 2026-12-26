@@ -181,9 +181,11 @@ En suivant ce guide, vous avez appris à extraire efficacement des vidéos et de
 Prêt à extraire des médias de vos présentations PowerPoint ? Essayez la solution dès aujourd'hui et découvrez comment elle transforme votre flux de travail !
 
 ## Section FAQ
-1. **Quels sont les avantages de l’utilisation d’Aspose.Slides .NET pour l’extraction multimédia ?**
-   - Utilisation efficace de la mémoire.
-   - Gestion transparente des fichiers de présentation volumineux.
-   - API robuste avec une documentation complète.
-2. **Puis-je extraire d’autres types de médias à partir de présentations ?**
-   - Actuellement, ce tutoriel se concentre sur les vidéos et les fichiers audio. Cependant, Aspose.Slides prend en charge l'extraction de différents types de médias.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Slides .NET pour l’extraction multimédia ?**  
+Utilisation efficace de la mémoire.
+- Gestion transparente des fichiers de présentation volumineux.
+- API robuste avec une documentation complète.
+
+**Puis-je extraire d’autres types de médias à partir de présentations ?**  
+Actuellement, ce tutoriel se concentre sur les vidéos et les fichiers audio. Cependant, Aspose.Slides prend en charge l'extraction de différents types de médias.

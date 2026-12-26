@@ -134,16 +134,21 @@ I den här handledningen utforskade vi hur man lägger till felstaplar i diagram
 - Integrera den här funktionen i större projekt för att förbättra datapresentationer dynamiskt.
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för .NET till?**
-   - Det är ett kraftfullt bibliotek för att skapa och manipulera PowerPoint-presentationer programmatiskt.
-2. **Hur använder jag olika typer av felstaplar?**
-   - Du kan ställa in `ValueType` till Fast eller Procentuell baserat på dina datakrav.
-3. **Kan jag lägga till felstaplar till alla diagramtyper i Aspose.Slides?**
-   - Felstaplar stöds vanligtvis för linje-, punkt- och bubbeldiagram.
-4. **Vad ska jag göra om mina felstaplar inte visas?**
-   - Se till att `IsVisible` är satt till sant och kontrollera din seriedatasökväg.
-5. **Hur kan jag få hjälp med Aspose.Slides-problem?**
-   - Besök [Aspose supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
+
+**Vad används Aspose.Slides för .NET till?**  
+Det är ett kraftfullt bibliotek för att skapa och manipulera PowerPoint-presentationer programmatiskt.
+
+**Hur använder jag olika typer av felstaplar?**  
+Du kan ställa in `ValueType` till Fast eller Procentuell baserat på dina datakrav.
+
+**Kan jag lägga till felstaplar till alla diagramtyper i Aspose.Slides?**  
+Felstaplar stöds vanligtvis för linje-, punkt- och bubbeldiagram.
+
+**Vad ska jag göra om mina felstaplar inte visas?**  
+Se till att `IsVisible` är satt till sant och kontrollera din seriedatasökväg.
+
+**Hur kan jag få hjälp med Aspose.Slides-problem?**  
+Besök [Aspose supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
 
 ## Resurser
 - **Dokumentation:** Utforska mer på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

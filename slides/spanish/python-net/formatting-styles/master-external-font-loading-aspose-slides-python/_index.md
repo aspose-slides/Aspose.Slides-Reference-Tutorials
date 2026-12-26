@@ -116,16 +116,20 @@ Como próximos pasos, considere explorar otras características avanzadas de Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para gestionar presentaciones mediante programación.
-2. **¿Puedo cargar varias fuentes a la vez?**
-   - Sí, puedes cargar varias fuentes llamando `load_external_font` para cada uno.
-3. **¿Existe un límite para el tamaño del archivo de fuente?**
-   - Si bien Aspose.Slides maneja eficientemente varios tamaños, los archivos grandes pueden afectar el rendimiento.
-4. **¿Cómo puedo solucionar problemas de carga?**
-   - Verifique las rutas de archivos y asegúrese de que sus fuentes no estén dañadas o en formatos no compatibles.
-5. **¿Cuáles son algunos casos de uso comunes de fuentes externas?**
-   - Las marcas, las presentaciones temáticas y los eventos profesionales a menudo requieren el uso de fuentes personalizadas.
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para gestionar presentaciones mediante programación.
+
+**¿Puedo cargar varias fuentes a la vez?**  
+Sí, puedes cargar varias fuentes llamando `load_external_font` para cada uno.
+
+**¿Existe un límite para el tamaño del archivo de fuente?**  
+Si bien Aspose.Slides maneja eficientemente varios tamaños, los archivos grandes pueden afectar el rendimiento.
+
+**¿Cómo puedo solucionar problemas de carga?**  
+Verifique las rutas de archivos y asegúrese de que sus fuentes no estén dañadas o en formatos no compatibles.
+
+**¿Cuáles son algunos casos de uso comunes de fuentes externas?**  
+Las marcas, las presentaciones temáticas y los eventos profesionales a menudo requieren el uso de fuentes personalizadas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

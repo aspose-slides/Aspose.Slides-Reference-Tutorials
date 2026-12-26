@@ -162,20 +162,20 @@ Sie haben nun gelernt, wie Sie AutoFormen in Java mit Aspose.Slides erstellen un
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern, um alle Funktionen zu testen.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern, um alle Funktionen zu testen.
 
-2. **Wie formatiere ich Text in einer AutoForm?**
-   - Verwenden `IPortion` Objekte und konfigurieren Sie Eigenschaften wie `FillFormat`, `Color`, usw.
+**Wie formatiere ich Text in einer AutoForm?**  
+Verwenden `IPortion` Objekte und konfigurieren Sie Eigenschaften wie `FillFormat`, `Color`, usw.
 
-3. **Ist es möglich, auf alle Folien einer Präsentation zuzugreifen?**
-   - Verwenden Sie unbedingt die `getSlides()` Methode zum Durchlaufen jeder Folie.
+**Ist es möglich, auf alle Folien einer Präsentation zuzugreifen?**  
+Verwenden Sie unbedingt die `getSlides()` Methode zum Durchlaufen jeder Folie.
 
-4. **Welche Arten der automatischen Textanpassung werden unterstützt?**
-   - Zu den Optionen gehören `Shape`, `Text` (passt die Schriftgröße an) und `None`.
+**Welche Arten der automatischen Textanpassung werden unterstützt?**  
+Zu den Optionen gehören `Shape`, `Text` (passt die Schriftgröße an) und `None`.
 
-5. **Wie kann ich Aspose.Slides in andere Anwendungen integrieren?**
-   - Nutzen Sie die Java-API-Kompatibilität von Aspose, um eine Verbindung mit Datenbanken, Webdiensten oder Dateisystemen herzustellen.
+**Wie kann ich Aspose.Slides in andere Anwendungen integrieren?**  
+Nutzen Sie die Java-API-Kompatibilität von Aspose, um eine Verbindung mit Datenbanken, Webdiensten oder Dateisystemen herzustellen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

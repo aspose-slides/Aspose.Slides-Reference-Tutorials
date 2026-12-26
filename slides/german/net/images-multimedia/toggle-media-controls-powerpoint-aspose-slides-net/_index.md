@@ -135,20 +135,21 @@ Das Beherrschen der Mediensteuerung in PowerPoint-Folien kann Ihre Präsentation
 Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Versuchen Sie noch heute, diese Lösungen umzusetzen!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides für .NET verwendet?**
-   - Aspose.Slides für .NET ist eine umfassende Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien, die es Entwicklern ermöglicht, Folien zu erstellen und zu bearbeiten.
 
-2. **Wie aktiviere ich Mediensteuerungen in meiner Präsentation mit Aspose.Slides?**
-   - Legen Sie die `ShowMediaControls` Eigentum von `SlideShowSettings` Zu `true`.
+**Wofür wird Aspose.Slides für .NET verwendet?**  
+Aspose.Slides für .NET ist eine umfassende Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien, die es Entwicklern ermöglicht, Folien zu erstellen und zu bearbeiten.
 
-3. **Kann ich Mediensteuerungen deaktivieren, nachdem sie aktiviert wurden?**
-   - Ja, einfach einstellen `ShowMediaControls` Zu `false` wenn Sie sie ausblenden möchten.
+**Wie aktiviere ich Mediensteuerungen in meiner Präsentation mit Aspose.Slides?**  
+Legen Sie die `ShowMediaControls` Eigentum von `SlideShowSettings` Zu `true`.
 
-4. **Welche Leistungsaspekte gibt es bei der Verwendung von Aspose.Slides?**
-   - Optimieren Sie Ihre Präsentationsgröße und verwalten Sie Ressourcen effizient innerhalb Ihrer .NET-Anwendung.
+**Kann ich Mediensteuerungen deaktivieren, nachdem sie aktiviert wurden?**  
+Ja, einfach einstellen `ShowMediaControls` Zu `false` wenn Sie sie ausblenden möchten.
 
-5. **Wo finde ich weitere Informationen zu Aspose.Slides für .NET?**
-   - Besuchen Sie die offizielle [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/).
+**Welche Leistungsaspekte gibt es bei der Verwendung von Aspose.Slides?**  
+Optimieren Sie Ihre Präsentationsgröße und verwalten Sie Ressourcen effizient innerhalb Ihrer .NET-Anwendung.
+
+**Wo finde ich weitere Informationen zu Aspose.Slides für .NET?**  
+Besuchen Sie die offizielle [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/).
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

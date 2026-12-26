@@ -190,20 +190,21 @@ With Aspose.Slides for Python, customizing chart legends and axes in PowerPoint 
 For further exploration, delve into more advanced features of Aspose.Slides or experiment with other chart types to expand your presentation skills.
 
 ## FAQ Section
-1. **Can I use Aspose.Slides on multiple operating systems?**
-   - Yes! It's compatible with Windows, macOS, and Linux.
-   
-2. **What if the font size isn't changing as expected?**
-   - Ensure you're modifying the correct legend object and that your presentation is saved.
 
-3. **How can I automate chart updates from a data source?**
-   - Consider integrating Aspose.Slides with Python libraries like pandas for data manipulation.
+**Can I use Aspose.Slides on multiple operating systems?**  
+Yes! It's compatible with Windows, macOS, and Linux.
 
-4. **Is there support for other chart types besides clustered columns?**
-   - Absolutely! Explore different `ChartType` options in the Aspose documentation.
+**What if the font size isn't changing as expected?**  
+Ensure you're modifying the correct legend object and that your presentation is saved.
 
-5. **What should I do if my license isn't applying correctly?**
-   - Verify that your license file is properly referenced in your script and check any error messages for clues.
+**How can I automate chart updates from a data source?**  
+Consider integrating Aspose.Slides with Python libraries like pandas for data manipulation.
+
+**Is there support for other chart types besides clustered columns?**  
+Absolutely! Explore different `ChartType` options in the Aspose documentation.
+
+**What should I do if my license isn't applying correctly?**  
+Verify that your license file is properly referenced in your script and check any error messages for clues.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Reference](https://reference.aspose.com/slides/python-net/)

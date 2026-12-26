@@ -129,16 +129,20 @@ Perché non provi a implementare questa soluzione nel tuo prossimo progetto di p
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo di contrassegnare una forma come decorativa?**
-   - Garantisce che gli elementi visivi non interferiscano con gli screen reader, migliorando l'accessibilità.
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per esplorarne le funzionalità.
-3. **Come posso assicurarmi che la mia presentazione sia accessibile?**
-   - Contrassegna le forme non essenziali come decorative e testa le tue presentazioni utilizzando strumenti di accessibilità.
-4. **Cosa succede se il percorso di output non esiste?**
-   - Assicurarsi che la directory specificata in `outFilePath` esiste oppure crearlo prima di salvarlo.
-5. **Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**
-   - Sì, con le opportune tecniche di gestione della memoria è possibile lavorare efficacemente su file di grandi dimensioni.
+**Qual è lo scopo di contrassegnare una forma come decorativa?**  
+Garantisce che gli elementi visivi non interferiscano con gli screen reader, migliorando l'accessibilità.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per esplorarne le funzionalità.
+
+**Come posso assicurarmi che la mia presentazione sia accessibile?**  
+Contrassegna le forme non essenziali come decorative e testa le tue presentazioni utilizzando strumenti di accessibilità.
+
+**Cosa succede se il percorso di output non esiste?**  
+Assicurarsi che la directory specificata in `outFilePath` esiste oppure crearlo prima di salvarlo.
+
+**Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**  
+Sì, con le opportune tecniche di gestione della memoria è possibile lavorare efficacemente su file di grandi dimensioni.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

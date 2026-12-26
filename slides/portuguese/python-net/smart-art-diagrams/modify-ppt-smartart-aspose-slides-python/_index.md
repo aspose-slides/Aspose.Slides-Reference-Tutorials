@@ -135,16 +135,20 @@ Próximos passos:
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para criar, modificar e converter apresentações programaticamente usando Python.
-2. **Como atualizo vários nós SmartArt simultaneamente?**
-   - Iterar sobre `all_nodes` e aplicar alterações dentro de uma estrutura de loop.
-3. **Posso usar o Aspose.Slides gratuitamente?**
-   - Você pode começar com um teste gratuito e depois obter uma licença temporária ou completa, conforme necessário.
-4. **Quais são os requisitos de sistema para usar o Aspose.Slides para Python?**
-   - Requer Python 3.6+ e sistemas operacionais compatíveis (Windows, macOS, Linux).
-5. **Como lidar com erros ao acessar nós SmartArt inexistentes?**
-   - Implementar tratamento de exceções para gerenciar `IndexError` ou exceções semelhantes.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para criar, modificar e converter apresentações programaticamente usando Python.
+
+**Como atualizo vários nós SmartArt simultaneamente?**  
+Iterar sobre `all_nodes` e aplicar alterações dentro de uma estrutura de loop.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Você pode começar com um teste gratuito e depois obter uma licença temporária ou completa, conforme necessário.
+
+**Quais são os requisitos de sistema para usar o Aspose.Slides para Python?**  
+Requer Python 3.6+ e sistemas operacionais compatíveis (Windows, macOS, Linux).
+
+**Como lidar com erros ao acessar nós SmartArt inexistentes?**  
+Implementar tratamento de exceções para gerenciar `IndexError` ou exceções semelhantes.
 
 ## Recursos
 

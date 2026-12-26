@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Seguendo questa guida, hai imparato come incorporare efficacemente file Excel come oggetti OLE utilizzando Aspose.Slides per Java. Sperimenta diverse configurazioni ed esplora ulteriori funzionalità offerte dalla libreria. I passaggi successivi includono l'integrazione di queste tecniche in progetti più ampi o l'esplorazione di ulteriori funzionalità di Aspose.Slides. Ti invitiamo a implementare queste soluzioni nelle tue presentazioni!
 
 ## Sezione FAQ
-1. **Che cosa è un frame di oggetto OLE?**
-   - Un frame di oggetti OLE consente di incorporare documenti esterni, come file Excel, all'interno di una diapositiva di una presentazione.
-2. **Posso personalizzare le dimensioni dell'oggetto incorporato?**
-   - Sì, specifica le dimensioni quando aggiungi la cornice dell'oggetto OLE nel codice.
-3. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Utilizzare pratiche efficienti di gestione della memoria e smaltire le risorse tempestivamente.
-4. **Quali tipi di file possono essere incorporati come oggetti OLE con Aspose.Slides?**
-   - I formati comunemente supportati includono Excel, Word, PDF, ecc.
-5. **Dove posso trovare altri esempi e documentazione?**
-   - Visita il [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
+
+**Che cosa è un frame di oggetto OLE?**  
+Un frame di oggetti OLE consente di incorporare documenti esterni, come file Excel, all'interno di una diapositiva di una presentazione.
+
+**Posso personalizzare le dimensioni dell'oggetto incorporato?**  
+Sì, specifica le dimensioni quando aggiungi la cornice dell'oggetto OLE nel codice.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Utilizzare pratiche efficienti di gestione della memoria e smaltire le risorse tempestivamente.
+
+**Quali tipi di file possono essere incorporati come oggetti OLE con Aspose.Slides?**  
+I formati comunemente supportati includono Excel, Word, PDF, ecc.
+
+**Dove posso trovare altri esempi e documentazione?**  
+Visita il [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
 
 ## Risorse
 - **Documentazione**: Guide complete su [Documentazione di Aspose](https://reference.aspose.com/slides/java/)

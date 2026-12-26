@@ -156,16 +156,20 @@ A képességeinek további felfedezéséhez érdemes lehet belemerülni a fejlet
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Slides-t más platformokon?**
-   - Igen, az Aspose.Slides elérhető .NET-hez és más nyelvekhez is.
-2. **Milyen formátumokban menthetek prezentációkat az Aspose.Slides Java-val?**
-   - Különböző formátumokban menthet, például PPTX, PDF, PNG stb.
-3. **Van-e korlátozás a programozottan létrehozható diák számára?**
-   - Nem, annyi diát hozhatsz létre, amennyit a rendszer erőforrásai engednek.
-4. **Hogyan kezeljem az Aspose.Slides Java licencelését?**
-   - Kezdj egy próbalicenccel, vagy vásárolj teljes licencet a weboldalukon keresztül.
-5. **Integrálható az Aspose.Slides felhőszolgáltatásokkal?**
-   - Igen, integrálható különféle felhőalapú környezetekbe és munkafolyamatokba.
+**Használhatom az Aspose.Slides-t más platformokon?**  
+Igen, az Aspose.Slides elérhető .NET-hez és más nyelvekhez is.
+
+**Milyen formátumokban menthetek prezentációkat az Aspose.Slides Java-val?**  
+Különböző formátumokban menthet, például PPTX, PDF, PNG stb.
+
+**Van-e korlátozás a programozottan létrehozható diák számára?**  
+Nem, annyi diát hozhatsz létre, amennyit a rendszer erőforrásai engednek.
+
+**Hogyan kezeljem az Aspose.Slides Java licencelését?**  
+Kezdj egy próbalicenccel, vagy vásárolj teljes licencet a weboldalukon keresztül.
+
+**Integrálható az Aspose.Slides felhőszolgáltatásokkal?**  
+Igen, integrálható különféle felhőalapú környezetekbe és munkafolyamatokba.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

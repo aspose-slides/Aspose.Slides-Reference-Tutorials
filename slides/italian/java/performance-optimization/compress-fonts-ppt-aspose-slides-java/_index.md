@@ -138,20 +138,20 @@ Seguendo questa guida, hai imparato a comprimere i font incorporati nelle presen
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo della compressione dei font incorporati?**
-   Riduzione delle dimensioni del file mantenendo la qualità della presentazione.
+**Qual è lo scopo della compressione dei font incorporati?**  
+Riduzione delle dimensioni del file mantenendo la qualità della presentazione.
 
-2. **Posso usare questo metodo con file non PPTX?**
-   Questo tutorial si concentra sui file PPTX, ma Aspose.Slides supporta anche altri formati.
+**Posso usare questo metodo con file non PPTX?**  
+Questo tutorial si concentra sui file PPTX, ma Aspose.Slides supporta anche altri formati.
 
-3. **In che modo la compressione dei caratteri influisce sulla leggibilità del testo?**
-   Mantiene lo stesso aspetto visivo; solo le dimensioni del file sono ridotte.
+**In che modo la compressione dei caratteri influisce sulla leggibilità del testo?**  
+Mantiene lo stesso aspetto visivo; solo le dimensioni del file sono ridotte.
 
-4. **Cosa succede se riscontro errori durante la compressione?**
-   Controlla percorsi e permessi e gestisci le eccezioni nel tuo codice.
+**Cosa succede se riscontro errori durante la compressione?**  
+Controlla percorsi e permessi e gestisci le eccezioni nel tuo codice.
 
-5. **Aspose.Slides è gratuito per scopi commerciali?**
-   È disponibile una versione di prova, ma per l'uso commerciale è necessario acquistare una licenza.
+**Aspose.Slides è gratuito per scopi commerciali?**  
+È disponibile una versione di prova, ma per l'uso commerciale è necessario acquistare una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

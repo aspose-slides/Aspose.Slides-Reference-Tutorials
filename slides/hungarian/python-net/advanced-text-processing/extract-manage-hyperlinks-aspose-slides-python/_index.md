@@ -145,16 +145,20 @@ Javasoljuk, hogy kísérletezzen ezekkel a technikákkal a projektjeiben!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár PowerPoint fájlok programozott kezeléséhez.
-2. **Hogyan kezelhetem a hibás linkeket az Aspose.Slides használatával?**
-   - Az eltérések azonosítása érdekében vonja ki mind a jelenlegi, mind az eredeti URL-címeket.
-3. **Ki tudom nyerni a hiperhivatkozásokat egyszerre az összes diáról?**
-   - Igen, szükség szerint ismételje meg az egyes diákon és alakzatokon.
-4. **Lehetséges programozottan frissíteni a linkeket?**
-   - Feltétlenül használd az Aspose.Slides API metódusait a hiperhivatkozások tulajdonságainak frissítéséhez.
-5. **Mit tegyek, ha hiányzik a licencfájlom?**
-   - Próba üzemmódban továbbra is kipróbálhatja a funkciókat, de bizonyos korlátozások érvényesek lehetnek.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár PowerPoint fájlok programozott kezeléséhez.
+
+**Hogyan kezelhetem a hibás linkeket az Aspose.Slides használatával?**  
+Az eltérések azonosítása érdekében vonja ki mind a jelenlegi, mind az eredeti URL-címeket.
+
+**Ki tudom nyerni a hiperhivatkozásokat egyszerre az összes diáról?**  
+Igen, szükség szerint ismételje meg az egyes diákon és alakzatokon.
+
+**Lehetséges programozottan frissíteni a linkeket?**  
+Feltétlenül használd az Aspose.Slides API metódusait a hiperhivatkozások tulajdonságainak frissítéséhez.
+
+**Mit tegyek, ha hiányzik a licencfájlom?**  
+Próba üzemmódban továbbra is kipróbálhatja a funkciókat, de bizonyos korlátozások érvényesek lehetnek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

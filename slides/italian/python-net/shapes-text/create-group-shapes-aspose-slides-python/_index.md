@@ -169,20 +169,20 @@ Pronti a portare le vostre presentazioni a un livello superiore? Provate a mette
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - È una libreria che consente la manipolazione di file di presentazione a livello di programmazione in Python.
+**Che cos'è Aspose.Slides per Python?**  
+È una libreria che consente la manipolazione di file di presentazione a livello di programmazione in Python.
 
-2. **Posso raggruppare insieme diversi tipi di forme?**
-   - Sì, è possibile raggruppare diversi tipi di forme nello stesso contenitore.
+**Posso raggruppare insieme diversi tipi di forme?**  
+Sì, è possibile raggruppare diversi tipi di forme nello stesso contenitore.
 
-3. **Come faccio a gestire più diapositive con forme di gruppo?**
-   - È possibile scorrere le raccolte di diapositive e applicare a ciascuna il raggruppamento desiderato.
+**Come faccio a gestire più diapositive con forme di gruppo?**  
+È possibile scorrere le raccolte di diapositive e applicare a ciascuna il raggruppamento desiderato.
 
-4. **Quali sono i problemi più comuni quando si utilizza Aspose.Slides?**
-   - Tra i problemi più comuni rientrano l'ordinamento errato delle forme o errori di licenza, che possono essere risolti seguendo le linee guida di configurazione.
+**Quali sono i problemi più comuni quando si utilizza Aspose.Slides?**  
+Tra i problemi più comuni rientrano l'ordinamento errato delle forme o errori di licenza, che possono essere risolti seguendo le linee guida di configurazione.
 
-5. **Come posso integrare Aspose.Slides con altri sistemi?**
-   - Utilizza le API e i metodi di scambio dati supportati dal tuo sistema di destinazione per un'integrazione perfetta.
+**Come posso integrare Aspose.Slides con altri sistemi?**  
+Utilizza le API e i metodi di scambio dati supportati dal tuo sistema di destinazione per un'integrazione perfetta.
 
 ## Risorse
 

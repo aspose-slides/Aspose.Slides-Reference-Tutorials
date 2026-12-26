@@ -143,20 +143,20 @@ By now, you should be comfortable changing chart category colors in PowerPoint p
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A .NET library for creating, editing, and converting PowerPoint files programmatically.
+**What is Aspose.Slides?**  
+A .NET library for creating, editing, and converting PowerPoint files programmatically.
 
-2. **Can I change colors of multiple data points at once?**
-   - Yes, iterate through data points to apply color changes in a loop.
+**Can I change colors of multiple data points at once?**  
+Yes, iterate through data points to apply color changes in a loop.
 
-3. **Is there any cost associated with using Aspose.Slides?**
-   - A free trial is available; however, advanced features require purchasing a license.
+**Is there any cost associated with using Aspose.Slides?**  
+A free trial is available; however, advanced features require purchasing a license.
 
-4. **How do I handle exceptions when modifying charts?**
-   - Use try-catch blocks around your code to gracefully manage errors.
+**How do I handle exceptions when modifying charts?**  
+Use try-catch blocks around your code to gracefully manage errors.
 
-5. **Can this feature be used for online presentations?**
-   - Yes, as long as the presentation file is accessible in your application environment.
+**Can this feature be used for online presentations?**  
+Yes, as long as the presentation file is accessible in your application environment.
 
 ## Resources
 

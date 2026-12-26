@@ -165,20 +165,20 @@ Próbálja ki ezt a megoldást még ma, és tárjon fel új lehetőségeket prez
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-fájlok programozott létrehozását, szerkesztését, konvertálását és kezelését.
+**Mi az Aspose.Slides?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-fájlok programozott létrehozását, szerkesztését, konvertálását és kezelését.
 
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Az erőforrásokat megfelelően kezelje try-finally blokkok használatával, és optimalizálja a memóriahasználatot.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Az erőforrásokat megfelelően kezelje try-finally blokkok használatával, és optimalizálja a memóriahasználatot.
 
-4. **Milyen gyakori problémák merülnek fel a PPTX HTML5-vé konvertálásakor?**
-   - A helytelenül konfigurált útvonalak vagy a helytelen elrendezési beállítások problémákat okozhatnak. Győződjön meg arról, hogy minden beállítás helyesen van megadva.
+**Milyen gyakori problémák merülnek fel a PPTX HTML5-vé konvertálásakor?**  
+A helytelenül konfigurált útvonalak vagy a helytelen elrendezési beállítások problémákat okozhatnak. Győződjön meg arról, hogy minden beállítás helyesen van megadva.
 
-5. **Az Aspose.Slides kompatibilis más Java keretrendszerekkel?**
-   - Igen, jól integrálható olyan népszerű keretrendszerekkel, mint a Spring és a Maven, a zökkenőmentes fejlesztési munkafolyamatok érdekében.
+**Az Aspose.Slides kompatibilis más Java keretrendszerekkel?**  
+Igen, jól integrálható olyan népszerű keretrendszerekkel, mint a Spring és a Maven, a zökkenőmentes fejlesztési munkafolyamatok érdekében.
 
 ## Erőforrás
 

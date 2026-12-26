@@ -197,16 +197,20 @@ Explore other features of Aspose.Slides or integrate it into larger projects to 
 
 ## FAQ Section
 
-1. **How do I ensure my directory path is correct?** 
-   - Always verify the path by checking if it exists using `File.exists()` before attempting creation.
-2. **Can I apply different text formats in Aspose.Slides?**
-   - Yes, various formatting options like font style, size, and color are customizable.
-3. **What should I do if my presentation fails to save?**
-   - Ensure the directory exists or is writable, and check for any errors during the save operation.
-4. **How can I extend this tutorial for more complex presentations?**
-   - Experiment with adding multiple slides and shapes or integrate multimedia elements using Aspose.Slides' extensive API.
-5. **Where can I find additional resources for learning Aspose.Slides?**
-   - Visit the official documentation at [Aspose Documentation](https://reference.aspose.com/slides/java/).
+**How do I ensure my directory path is correct?**  
+Always verify the path by checking if it exists using `File.exists()` before attempting creation.
+
+**Can I apply different text formats in Aspose.Slides?**  
+Yes, various formatting options like font style, size, and color are customizable.
+
+**What should I do if my presentation fails to save?**  
+Ensure the directory exists or is writable, and check for any errors during the save operation.
+
+**How can I extend this tutorial for more complex presentations?**  
+Experiment with adding multiple slides and shapes or integrate multimedia elements using Aspose.Slides' extensive API.
+
+**Where can I find additional resources for learning Aspose.Slides?**  
+Visit the official documentation at [Aspose Documentation](https://reference.aspose.com/slides/java/).
 
 ## Resources
 - **Documentation:** Explore in-depth guide

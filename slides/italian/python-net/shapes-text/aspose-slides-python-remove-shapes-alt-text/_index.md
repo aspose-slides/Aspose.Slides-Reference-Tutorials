@@ -128,16 +128,20 @@ A questo punto, dovresti avere una solida conoscenza di come rimuovere le forme 
 
 ## Sezione FAQ
 
-1. **Cos'è il testo alternativo in PowerPoint?**
-   - Il testo alternativo serve a descrivere le forme, consentendone l'identificazione e la manipolazione tramite script.
-2. **Posso rimuovere più forme con lo stesso testo alternativo contemporaneamente?**
-   - Sì, scorrendo l'elenco delle forme è possibile individuare tutte le corrispondenze da rimuovere.
-3. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Ottimizzare l'utilizzo della memoria eliminando correttamente gli oggetti ed elaborando le diapositive in batch, se necessario.
-4. **È possibile modificare altre proprietà delle forme utilizzando Aspose.Slides?**
-   - Certamente, la libreria offre ampie funzionalità per modificare vari attributi delle forme.
-5. **Quali sono alcuni errori comuni quando si rimuovono le forme?**
-   - I problemi più comuni includono la corrispondenza errata del testo alternativo e il tentativo di eseguire operazioni su presentazioni eliminate.
+**Cos'è il testo alternativo in PowerPoint?**  
+Il testo alternativo serve a descrivere le forme, consentendone l'identificazione e la manipolazione tramite script.
+
+**Posso rimuovere più forme con lo stesso testo alternativo contemporaneamente?**  
+Sì, scorrendo l'elenco delle forme è possibile individuare tutte le corrispondenze da rimuovere.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizzare l'utilizzo della memoria eliminando correttamente gli oggetti ed elaborando le diapositive in batch, se necessario.
+
+**È possibile modificare altre proprietà delle forme utilizzando Aspose.Slides?**  
+Certamente, la libreria offre ampie funzionalità per modificare vari attributi delle forme.
+
+**Quali sono alcuni errori comuni quando si rimuovono le forme?**  
+I problemi più comuni includono la corrispondenza errata del testo alternativo e il tentativo di eseguire operazioni su presentazioni eliminate.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

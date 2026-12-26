@@ -150,16 +150,20 @@ Anda kini telah menguasai cara mengonversi file PowerPoint ke PDF dengan pengatu
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menyesuaikan tingkat kepatuhan PDF?**
-   - Ya, gunakan `pdf_options.compliance` untuk menetapkan standar PDF yang berbeda seperti PDF/A-1b atau PDF 1.7.
-2. **Apakah mungkin untuk mengonversi beberapa file PPTX sekaligus?**
-   - Sementara Aspose.Slides memproses satu berkas dalam satu waktu, Anda dapat mengulang direktori dan menerapkan kode ini untuk pemrosesan batch.
-3. **Bagaimana cara menangani presentasi besar tanpa masalah memori?**
-   - Proses slide dalam kelompok yang lebih kecil atau optimalkan resolusi gambar sebelum konversi.
-4. **Bagaimana jika hasil keluaran PDF saya kurang berkualitas saat ditampilkan dalam teks?**
-   - Pastikan `text_compression` diatur ke FLATE dan meninjau pengaturan penyematan font.
-5. **Bisakah Aspose.Slides menangani file PPTX yang terenkripsi?**
-   - Ya, muat presentasi terenkripsi dengan memberikan kata sandi selama inisialisasi.
+**Dapatkah saya menyesuaikan tingkat kepatuhan PDF?**  
+Ya, gunakan `pdf_options.compliance` untuk menetapkan standar PDF yang berbeda seperti PDF/A-1b atau PDF 1.7.
+
+**Apakah mungkin untuk mengonversi beberapa file PPTX sekaligus?**  
+Sementara Aspose.Slides memproses satu berkas dalam satu waktu, Anda dapat mengulang direktori dan menerapkan kode ini untuk pemrosesan batch.
+
+**Bagaimana cara menangani presentasi besar tanpa masalah memori?**  
+Proses slide dalam kelompok yang lebih kecil atau optimalkan resolusi gambar sebelum konversi.
+
+**Bagaimana jika hasil keluaran PDF saya kurang berkualitas saat ditampilkan dalam teks?**  
+Pastikan `text_compression` diatur ke FLATE dan meninjau pengaturan penyematan font.
+
+**Bisakah Aspose.Slides menangani file PPTX yang terenkripsi?**  
+Ya, muat presentasi terenkripsi dengan memberikan kata sandi selama inisialisasi.
 
 ## Sumber daya
 

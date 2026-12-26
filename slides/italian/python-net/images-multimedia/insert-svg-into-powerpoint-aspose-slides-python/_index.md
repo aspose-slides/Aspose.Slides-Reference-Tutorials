@@ -142,16 +142,20 @@ Per personalizzare ulteriormente le tue presentazioni, puoi sperimentare diversi
 
 ## Sezione FAQ
 
-1. **Che cos'è un file SVG?**
-   Un file SVG (Scalable Vector Graphics) contiene immagini vettoriali che possono essere ridimensionate senza perdita di qualità, ideali per la grafica dettagliata nelle presentazioni.
-2. **Posso inserire più file SVG in una singola presentazione?**
-   Sì, puoi scorrere più percorsi SVG e aggiungerne ciascuno a diapositive diverse utilizzando il metodo descritto.
-3. **Come gestire i file SVG di grandi dimensioni?**
-   Ottimizza i tuoi SVG semplificandone la complessità o comprimendoli prima di inserirli.
-4. **Quali sono gli errori più comuni quando si lavora con Aspose.Slides per Python?**
-   Tra i problemi più comuni rientrano percorsi di file errati, dipendenze mancanti e mancate corrispondenze di versione delle librerie.
-5. **C'è supporto disponibile se riscontro dei problemi?**
-   Sì, sono disponibili documentazione dettagliata e un forum di supporto della comunità per assisterti.
+**Che cos'è un file SVG?**  
+Un file SVG (Scalable Vector Graphics) contiene immagini vettoriali che possono essere ridimensionate senza perdita di qualità, ideali per la grafica dettagliata nelle presentazioni.
+
+**Posso inserire più file SVG in una singola presentazione?**  
+Sì, puoi scorrere più percorsi SVG e aggiungerne ciascuno a diapositive diverse utilizzando il metodo descritto.
+
+**Come gestire i file SVG di grandi dimensioni?**  
+Ottimizza i tuoi SVG semplificandone la complessità o comprimendoli prima di inserirli.
+
+**Quali sono gli errori più comuni quando si lavora con Aspose.Slides per Python?**  
+Tra i problemi più comuni rientrano percorsi di file errati, dipendenze mancanti e mancate corrispondenze di versione delle librerie.
+
+**C'è supporto disponibile se riscontro dei problemi?**  
+Sì, sono disponibili documentazione dettagliata e un forum di supporto della comunità per assisterti.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

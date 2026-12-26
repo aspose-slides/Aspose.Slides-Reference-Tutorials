@@ -128,20 +128,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menggu
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan buka kemungkinan baru dengan otomatisasi PowerPoint!
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani presentasi besar?**
-   - Muat hanya slide yang diperlukan, dan manfaatkan metode pemrosesan data yang efisien.
 
-2. **Bisakah saya mengambil nilai dari beberapa tabel dalam presentasi?**
-   - Ya, ulangi setiap slide dan bentuknya untuk mengakses beberapa tabel.
+**Apa cara terbaik untuk menangani presentasi besar?**  
+Muat hanya slide yang diperlukan, dan manfaatkan metode pemrosesan data yang efisien.
 
-3. **Bagaimana cara memastikan bentuk tabel saya teridentifikasi dengan benar?**
-   - Gunakan `shape.type` atribut untuk memverifikasi apakah itu tabel sebelum mengakses pemformatan.
+**Bisakah saya mengambil nilai dari beberapa tabel dalam presentasi?**  
+Ya, ulangi setiap slide dan bentuknya untuk mengakses beberapa tabel.
 
-4. **Apa yang harus saya lakukan jika saya menemukan kesalahan saat mengambil nilai format?**
-   - Periksa jalur presentasi dan verifikasi keberadaan tabel di slide Anda.
+**Bagaimana cara memastikan bentuk tabel saya teridentifikasi dengan benar?**  
+Gunakan `shape.type` atribut untuk memverifikasi apakah itu tabel sebelum mengakses pemformatan.
 
-5. **Apakah ada batasan berapa banyak tabel yang dapat saya proses sekaligus?**
-   - Batasannya umumnya ditentukan oleh sumber daya sistem yang tersedia, jadi optimalkan sebagaimana mestinya.
+**Apa yang harus saya lakukan jika saya menemukan kesalahan saat mengambil nilai format?**  
+Periksa jalur presentasi dan verifikasi keberadaan tabel di slide Anda.
+
+**Apakah ada batasan berapa banyak tabel yang dapat saya proses sekaligus?**  
+Batasannya umumnya ditentukan oleh sumber daya sistem yang tersedia, jadi optimalkan sebagaimana mestinya.
 
 ## Sumber daya
 - [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -135,16 +135,22 @@ So optimieren Sie die Leistung bei der Verwendung von Aspose.Slides:
 ## Abschluss
 Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Slides für Java Folienvorschaubilder mit Notizen erstellen und Standardschriftarten ändern können. Diese Funktionen können die Präsentationsverwaltung in verschiedenen Anwendungen erheblich verbessern. Für weitere Informationen können Sie auch mit anderen Rendering-Optionen in Aspose.Slides experimentieren.
 ## FAQ-Bereich
-1. **Kann ich die Schriftgröße ändern, wenn ich eine normale Standardschriftart festlege?**
-   - Ja, Sie können Schriftgrößen und -stile anpassen, indem Sie auf bestimmte Textelemente in Folien zugreifen.
-2. **Ist es möglich, Miniaturansichten für alle Folien einer Präsentation zu rendern?**
-   - Absolut! Durchlaufen Sie jede Folie mit `pres.getSlides().size()` und wenden Sie die Rendering-Logik entsprechend an.
-3. **Wie gehe ich mit Ausnahmen beim Speichern von Bildern um?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Bildspeichercode, um potenzielle IOExceptions ordnungsgemäß zu verwalten.
-4. **Kann Aspose.Slides mit anderen Programmiersprachen verwendet werden?**
-   - Ja, es unterstützt mehrere Sprachen, darunter .NET, C++ und mehr.
-5. **Welche Lizenzoptionen gibt es für die Nutzung von Aspose.Slides nach dem Testzeitraum?**
-   - Sie können eine Lizenz erwerben oder sich für abonnementbasierte Modelle entscheiden, um alle Funktionen freizuschalten.
+
+**Kann ich die Schriftgröße ändern, wenn ich eine normale Standardschriftart festlege?**  
+Ja, Sie können Schriftgrößen und -stile anpassen, indem Sie auf bestimmte Textelemente in Folien zugreifen.
+
+**Ist es möglich, Miniaturansichten für alle Folien einer Präsentation zu rendern?**  
+Absolut! Durchlaufen Sie jede Folie mit `pres.getSlides().size()` und wenden Sie die Rendering-Logik entsprechend an.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von Bildern um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Bildspeichercode, um potenzielle IOExceptions ordnungsgemäß zu verwalten.
+
+**Kann Aspose.Slides mit anderen Programmiersprachen verwendet werden?**  
+Ja, es unterstützt mehrere Sprachen, darunter .NET, C++ und mehr.
+
+**Welche Lizenzoptionen gibt es für die Nutzung von Aspose.Slides nach dem Testzeitraum?**  
+Sie können eine Lizenz erwerben oder sich für abonnementbasierte Modelle entscheiden, um alle Funktionen freizuschalten.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)
 - [Lade die neueste Version herunter](https://releases.aspose.com/slides/java/)

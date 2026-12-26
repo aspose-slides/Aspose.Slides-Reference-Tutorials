@@ -134,16 +134,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak bir PowerPoint sunu
 
 ## SSS Bölümü
 
-1. **Bir PDF için birden fazla şifre belirleyebilir miyim?**
-   - Hayır, Aspose.Slides belgeyi açmak için tek kullanıcı şifresini destekler.
-2. **İzinler ayarlandıktan sonra bunları nasıl değiştirebilirim?**
-   - Sunuyu güncellenmiş haliyle yeniden kaydedin `PdfOptions`.
-3. **Tüm erişim kısıtlamalarını tamamen kaldırmak mümkün müdür?**
-   - Evet, ayarlayarak `pdfOptions.AccessPermissions` 0'a.
-4. **Ya kısıtlamalara rağmen PDF'im yazdırılmaya devam ederse?**
-   - PDF görüntüleyicinizin bu izin ayarlarını desteklediğinden ve uyguladığından emin olun.
-5. **Bu özelliği mevcut PDF'lere uygulayabilir miyim?**
-   - Bu eğitim, sunumlardan yeni PDF'ler oluşturmaya odaklanmaktadır; mevcut PDF'leri düzenlemek için Aspose.PDF for .NET gereklidir.
+**Bir PDF için birden fazla şifre belirleyebilir miyim?**  
+Hayır, Aspose.Slides belgeyi açmak için tek kullanıcı şifresini destekler.
+
+**İzinler ayarlandıktan sonra bunları nasıl değiştirebilirim?**  
+Sunuyu güncellenmiş haliyle yeniden kaydedin `PdfOptions`.
+
+**Tüm erişim kısıtlamalarını tamamen kaldırmak mümkün müdür?**  
+Evet, ayarlayarak `pdfOptions.AccessPermissions` 0'a.
+
+**Ya kısıtlamalara rağmen PDF'im yazdırılmaya devam ederse?**  
+PDF görüntüleyicinizin bu izin ayarlarını desteklediğinden ve uyguladığından emin olun.
+
+**Bu özelliği mevcut PDF'lere uygulayabilir miyim?**  
+Bu eğitim, sunumlardan yeni PDF'ler oluşturmaya odaklanmaktadır; mevcut PDF'leri düzenlemek için Aspose.PDF for .NET gereklidir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

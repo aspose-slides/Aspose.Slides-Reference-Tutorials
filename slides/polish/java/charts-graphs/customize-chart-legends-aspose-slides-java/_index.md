@@ -211,20 +211,21 @@ Teraz wiesz, jak **change legend font color** i **modify chart legend text** prz
 Gotowy, aby podnieść jakość swoich prezentacji? Zaimplementuj powyższe kroki i zobacz natychmiastową różnicę!
 
 ## Sekcja FAQ
-1. **Jak zmienić kolor tekstu pozycji legendy?**  
-   Użyj `getFillFormat().setFillType(FillType.Solid)` i następnie `setSolidFillColor(Color.YOUR_COLOR)` na formacie tekstu pozycji legendy.
 
-2. **Czy mogę zastosować te zmiany do wszystkich legend w prezentacji?**  
-   Tak – iteruj po każdym slajdzie, znajdź każdy wykres i zaktualizuj pozycje legend w pętli.
+**Jak zmienić kolor tekstu pozycji legendy?**  
+Użyj `getFillFormat().setFillType(FillType.Solid)` i następnie `setSolidFillColor(Color.YOUR_COLOR)` na formacie tekstu pozycji legendy.
 
-3. **Czy można dynamicznie dostosować rozmiar czcionki w zależności od długości tekstu?**  
-   Możesz obliczyć wymaganą wielkość za pomocą `TextFrame.getTextFrameFormat().getFontHeight()` i ustawić ją metodą `setFontHeight(double)`.
+**Czy mogę zastosować te zmiany do wszystkich legend w prezentacji?**  
+Tak – iteruj po każdym slajdzie, znajdź każdy wykres i zaktualizuj pozycje legend w pętli.
 
-4. **Co zrobić, gdy napotkam problemy z indeksowaniem pozycji legendy?**  
-   Sprawdź, czy używany indeks odpowiada kolejności serii; pamiętaj, że indeksy zaczynają się od zera.
+**Czy można dynamicznie dostosować rozmiar czcionki w zależności od długości tekstu?**  
+Możesz obliczyć wymaganą wielkość za pomocą `TextFrame.getTextFrameFormat().getFontHeight()` i ustawić ją metodą `setFontHeight(double)`.
 
-5. **Gdzie znajdę więcej przykładów Aspose.Slides?**  
-   Przeglądaj [Aspose Documentation](https://reference.aspose.com/slides/java/) w poszukiwaniu kompleksowych przewodników i referencji API.
+**Co zrobić, gdy napotkam problemy z indeksowaniem pozycji legendy?**  
+Sprawdź, czy używany indeks odpowiada kolejności serii; pamiętaj, że indeksy zaczynają się od zera.
+
+**Gdzie znajdę więcej przykładów Aspose.Slides?**  
+Przeglądaj [Aspose Documentation](https://reference.aspose.com/slides/java/) w poszukiwaniu kompleksowych przewodników i referencji API.
 
 **Dodatkowe Q&A**
 

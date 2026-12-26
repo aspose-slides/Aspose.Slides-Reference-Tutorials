@@ -149,16 +149,21 @@ Esta guía le ha guiado a través de la inicialización de un objeto de presenta
 ¿Listo para probarlo? ¡Anímate y empieza a transformar tus presentaciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Utilice el procesamiento de streaming o de fragmentos para administrar el uso de memoria de manera eficaz.
-2. **¿Puedo personalizar aún más las animaciones para formas específicas?**
-   - Sí, explora el `Shape` Métodos de clase para ajustar la configuración de la animación.
-3. **¿Hay alguna forma de obtener una vista previa de la salida HTML5 antes de guardar?**
-   - Si bien Aspose.Slides no proporciona vistas previas directas, puedes renderizar partes de tu presentación para probar los resultados.
-4. **¿Cuáles son los requisitos del sistema para ejecutar aplicaciones Java Aspose.Slides?**
-   - Asegúrese de que JDK16 o posterior esté instalado y configurado correctamente con su entorno de compilación.
-5. **¿Puedo integrar esta solución en un pipeline de CI/CD?**
-   - Por supuesto, utilice scripts Maven o Gradle para automatizar las tareas de conversión dentro de su flujo de trabajo de desarrollo.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Utilice el procesamiento de streaming o de fragmentos para administrar el uso de memoria de manera eficaz.
+
+**¿Puedo personalizar aún más las animaciones para formas específicas?**  
+Sí, explora el `Shape` Métodos de clase para ajustar la configuración de la animación.
+
+**¿Hay alguna forma de obtener una vista previa de la salida HTML5 antes de guardar?**  
+Si bien Aspose.Slides no proporciona vistas previas directas, puedes renderizar partes de tu presentación para probar los resultados.
+
+**¿Cuáles son los requisitos del sistema para ejecutar aplicaciones Java Aspose.Slides?**  
+Asegúrese de que JDK16 o posterior esté instalado y configurado correctamente con su entorno de compilación.
+
+**¿Puedo integrar esta solución en un pipeline de CI/CD?**  
+Por supuesto, utilice scripts Maven o Gradle para automatizar las tareas de conversión dentro de su flujo de trabajo de desarrollo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -130,16 +130,21 @@ Fedezze fel az Aspose.Slides fejlettebb funkcióit, például az animációkat �
 Készen állsz arra, hogy online is fejlesszd prezentációs készségeidet? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a sok diából álló nagyméretű prezentációkat?**
-   - Optimalizálás a nem létfontosságú betűtípusok kizárásával és elegendő memória biztosításával.
-2. **Testreszabhatom, hogy mely betűtípusok legyenek beágyazva a HTML-be?**
-   - Igen, a használatával `fontNameExcludeList` a kizárt betűtípusok megadásához.
-3. **Ez a módszer kompatibilis a régebbi PowerPoint fájlokkal?**
-   - Az Aspose.Slides számos PPTX formátumot és verziót támogat.
-4. **Mi van, ha hibákba ütközöm a konvertálás során?**
-   - Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az összes függőség megfelelően telepítve van.
-5. **Az Aspose.Slides más formátumokba is tud prezentációkat konvertálni?**
-   - Igen, több exportálási lehetőséget is támogat, beleértve a PDF-et, képeket és egyebeket.
+
+**Hogyan kezeljem a sok diából álló nagyméretű prezentációkat?**  
+Optimalizálás a nem létfontosságú betűtípusok kizárásával és elegendő memória biztosításával.
+
+**Testreszabhatom, hogy mely betűtípusok legyenek beágyazva a HTML-be?**  
+Igen, a használatával `fontNameExcludeList` a kizárt betűtípusok megadásához.
+
+**Ez a módszer kompatibilis a régebbi PowerPoint fájlokkal?**  
+Az Aspose.Slides számos PPTX formátumot és verziót támogat.
+
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy az összes függőség megfelelően telepítve van.
+
+**Az Aspose.Slides más formátumokba is tud prezentációkat konvertálni?**  
+Igen, több exportálási lehetőséget is támogat, beleértve a PDF-et, képeket és egyebeket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

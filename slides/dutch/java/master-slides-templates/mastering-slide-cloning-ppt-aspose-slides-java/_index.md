@@ -106,16 +106,22 @@ Houd bij het werken met Aspose.Slides voor Java rekening met de volgende tips om
 ## Conclusie
 In deze tutorial heb je geleerd hoe je dia's in een PowerPoint-presentatie kunt klonen met Aspose.Slides voor Java. Deze krachtige functie bespaart tijd en zorgt voor consistentie in presentaties. Om verder te ontdekken wat Aspose.Slides te bieden heeft, kun je je verdiepen in geavanceerdere functies zoals dia-overgangen of datagestuurde contentgeneratie.
 ## FAQ-sectie
-1. **Wat is de minimale JDK-versie die vereist is voor Aspose.Slides?**
-   - JDK 16 of hoger wordt aanbevolen.
-2. **Hoe los ik "ClassNotFoundException" op bij gebruik van Maven?**
-   - Zorg ervoor dat uw `pom.xml` bestand de juiste afhankelijkheid bevat en dat u de afhankelijkheden van uw project opnieuw hebt geladen.
-3. **Kan ik dia's klonen tussen verschillende presentaties?**
-   - Ja, u kunt vergelijkbare methoden gebruiken om dit te bereiken door beide presentaties in afzonderlijke objecten te laden.
-4. **Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Slides?**
-   - Geheugenlekken door het niet weggooien van `Presentation` instanties en overmatig resourcegebruik bij het verwerken van grote bestanden.
-5. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Wat is de minimale JDK-versie die vereist is voor Aspose.Slides?**  
+JDK 16 of hoger wordt aanbevolen.
+
+**Hoe los ik "ClassNotFoundException" op bij gebruik van Maven?**  
+Zorg ervoor dat uw `pom.xml` bestand de juiste afhankelijkheid bevat en dat u de afhankelijkheden van uw project opnieuw hebt geladen.
+
+**Kan ik dia's klonen tussen verschillende presentaties?**  
+Ja, u kunt vergelijkbare methoden gebruiken om dit te bereiken door beide presentaties in afzonderlijke objecten te laden.
+
+**Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Slides?**  
+Geheugenlekken door het niet weggooien van `Presentation` instanties en overmatig resourcegebruik bij het verwerken van grote bestanden.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
 ## Bronnen
 - Documentatie: [Aspose.Slides Java API-referentie](https://reference.aspose.com/slides/java/)
 - Downloaden: [Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/)

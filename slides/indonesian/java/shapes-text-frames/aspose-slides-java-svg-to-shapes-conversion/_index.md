@@ -124,16 +124,22 @@ Saat bekerja dengan Aspose.Slides, pertimbangkan kiat-kiat berikut untuk mengopt
 ## Kesimpulan
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi gambar SVG ke dalam kelompok bentuk menggunakan Aspose.Slides untuk Java. Kemampuan ini membuka kemungkinan baru untuk membuat presentasi yang dinamis dan menarik. Untuk memperdalam pemahaman Anda, jelajahi fitur tambahan yang ditawarkan oleh Aspose.Slides dan bereksperimenlah dengan mengintegrasikan teknik-teknik ini ke dalam proyek yang lebih kompleks.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan manipulasi terprogram presentasi PowerPoint dalam Java.
-2. **Bagaimana cara memulai mengonversi SVG ke bentuk?**
-   - Ikuti langkah-langkah pengaturan dan implementasi yang diuraikan dalam panduan ini.
-3. **Bisakah saya menggunakan Aspose.Slides dengan framework Java lainnya?**
-   - Ya, kompatibel dengan sebagian besar lingkungan pengembangan berbasis Java.
-4. **Apa saja batasan penggunaan Aspose.Slides untuk Java?**
-   - Lisensi diperlukan untuk akses fitur penuh; kinerja dapat bervariasi berdasarkan sumber daya sistem.
-5. **Bagaimana saya dapat memecahkan masalah umum dalam proses konversi?**
-   - Pastikan jalur dan jenis objek sudah benar, dan gunakan alat debugging untuk melacak kesalahan.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan manipulasi terprogram presentasi PowerPoint dalam Java.
+
+**Bagaimana cara memulai mengonversi SVG ke bentuk?**  
+Ikuti langkah-langkah pengaturan dan implementasi yang diuraikan dalam panduan ini.
+
+**Bisakah saya menggunakan Aspose.Slides dengan framework Java lainnya?**  
+Ya, kompatibel dengan sebagian besar lingkungan pengembangan berbasis Java.
+
+**Apa saja batasan penggunaan Aspose.Slides untuk Java?**  
+Lisensi diperlukan untuk akses fitur penuh; kinerja dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bagaimana saya dapat memecahkan masalah umum dalam proses konversi?**  
+Pastikan jalur dan jenis objek sudah benar, dan gunakan alat debugging untuk melacak kesalahan.
+
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/slides/java/)

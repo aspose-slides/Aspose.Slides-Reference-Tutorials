@@ -152,16 +152,21 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 準備好將您的演講技巧提升到一個新的水平嗎？今天就嘗試實施這些解決方案吧！
 
 ## 常見問題部分
-1. **如何隱藏圖表中的特定軸？**
-   - 放 `IsVisible` 所需軸的屬性 `false`。
-2. **我可以更改資料標籤的顏色嗎？**
-   - 是的，使用 `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` 進行客製化。
-3. **如果我稍後需要再次顯示網格線怎麼辦？**
-   - 簡單設定 `FillType` 傳回可見選項，例如 `Solid`。
-4. **如何將這些自訂功能套用至一個簡報中的多個圖表？**
-   - 遍歷每張投影片並套用類似的變更。
-5. **是否支援具有類似自訂選項的其他圖表類型？**
-   - 是的，Aspose.Slides 支援各種圖表類型；有關詳細信息，請參閱文件。
+
+**如何隱藏圖表中的特定軸？**  
+放 `IsVisible` 所需軸的屬性 `false`。
+
+**我可以更改資料標籤的顏色嗎？**  
+是的，使用 `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` 進行客製化。
+
+**如果我稍後需要再次顯示網格線怎麼辦？**  
+簡單設定 `FillType` 傳回可見選項，例如 `Solid`。
+
+**如何將這些自訂功能套用至一個簡報中的多個圖表？**  
+遍歷每張投影片並套用類似的變更。
+
+**是否支援具有類似自訂選項的其他圖表類型？**  
+是的，Aspose.Slides 支援各種圖表類型；有關詳細信息，請參閱文件。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

@@ -184,16 +184,21 @@ In questo tutorial hai imparato come sfruttare **Aspose.Slides per Java** Creare
 Pronti a iniziare? Provate a implementare queste soluzioni nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita e richiedere una licenza temporanea per una valutazione estesa.
-2. **Come posso aggiungere altre diapositive alla mia presentazione?**
-   - Utilizzo `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` per aggiungere nuove diapositive.
-3. **Cosa succede se le dimensioni della tabella sono errate dopo averla aggiunta?**
-   - Controlla attentamente la larghezza delle colonne e l'altezza delle righe e, se necessario, modificale.
-4. **C'è un limite al numero di tabelle che posso aggiungere?**
-   - Non esiste un limite specifico, ma le prestazioni possono variare in base alle risorse del sistema.
-5. **Come gestisco le eccezioni in Aspose.Slides?**
-   - Utilizzare blocchi try-catch per gestire potenziali eccezioni durante la manipolazione della presentazione.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita e richiedere una licenza temporanea per una valutazione estesa.
+
+**Come posso aggiungere altre diapositive alla mia presentazione?**  
+Utilizzo `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` per aggiungere nuove diapositive.
+
+**Cosa succede se le dimensioni della tabella sono errate dopo averla aggiunta?**  
+Controlla attentamente la larghezza delle colonne e l'altezza delle righe e, se necessario, modificale.
+
+**C'è un limite al numero di tabelle che posso aggiungere?**  
+Non esiste un limite specifico, ma le prestazioni possono variare in base alle risorse del sistema.
+
+**Come gestisco le eccezioni in Aspose.Slides?**  
+Utilizzare blocchi try-catch per gestire potenziali eccezioni durante la manipolazione della presentazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)

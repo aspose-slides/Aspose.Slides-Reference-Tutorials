@@ -133,16 +133,21 @@ Die buchstabenweise Textanimation mit Aspose.Slides für .NET kann Ihre Präsent
 **Handlungsaufforderung**: Versuchen Sie, diese Animationen noch heute zu implementieren und sehen Sie, welchen Unterschied sie machen können!
 
 ## FAQ-Bereich
-1. **Kann ich Text mit Wörtern statt mit Buchstaben animieren?**
-   - Ja, Sie können `AnimateTextType.ByWord` für Wort-für-Wort-Animation.
-2. **Was sind die Systemanforderungen für Aspose.Slides?**
-   - Erfordert .NET Framework 4.6.1 oder höher und eine kompatible IDE.
-3. **Wie behebe ich Animationsprobleme?**
-   - Prüfen Sie die API-Dokumentation, stellen Sie sicher, dass die Parameter korrekt sind, und überprüfen Sie die Fehlerprotokolle.
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
-5. **Kann Aspose.Slides mit anderen .NET-Bibliotheken zusammenarbeiten?**
-   - Ja, es lässt sich gut in verschiedene .NET-Komponenten und -Bibliotheken integrieren.
+
+**Kann ich Text mit Wörtern statt mit Buchstaben animieren?**  
+Ja, Sie können `AnimateTextType.ByWord` für Wort-für-Wort-Animation.
+
+**Was sind die Systemanforderungen für Aspose.Slides?**  
+Erfordert .NET Framework 4.6.1 oder höher und eine kompatible IDE.
+
+**Wie behebe ich Animationsprobleme?**  
+Prüfen Sie die API-Dokumentation, stellen Sie sicher, dass die Parameter korrekt sind, und überprüfen Sie die Fehlerprotokolle.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
+
+**Kann Aspose.Slides mit anderen .NET-Bibliotheken zusammenarbeiten?**  
+Ja, es lässt sich gut in verschiedene .NET-Komponenten und -Bibliotheken integrieren.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).

@@ -160,20 +160,20 @@ Try implementing this solution in your next project to experience the benefits f
 
 ## FAQ Section
 
-1. **What is a blob image?**
-   - A blob (binary large object) stores data as a binary stream, ideal for handling large images or files within applications.
-   
-2. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial to explore basic functionalities.
+**What is a blob image?**  
+A blob (binary large object) stores data as a binary stream, ideal for handling large images or files within applications.
 
-3. **What are the benefits of using streams in .NET?**
-   - Streams provide efficient data handling and reduce memory usage by processing data sequentially rather than loading it all at once.
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial to explore basic functionalities.
 
-4. **How do I troubleshoot if my image doesn’t appear in the presentation?**
-   - Verify your image path, ensure proper stream handling, and check for any errors during the `AddImage` process.
+**What are the benefits of using streams in .NET?**  
+Streams provide efficient data handling and reduce memory usage by processing data sequentially rather than loading it all at once.
 
-5. **Are there limitations to the size of images I can use?**
-   - While Aspose.Slides handles large files efficiently, be mindful of system memory constraints and optimize image resolution when necessary.
+**How do I troubleshoot if my image doesn’t appear in the presentation?**  
+Verify your image path, ensure proper stream handling, and check for any errors during the `AddImage` process.
+
+**Are there limitations to the size of images I can use?**  
+While Aspose.Slides handles large files efficiently, be mindful of system memory constraints and optimize image resolution when necessary.
 
 ## Resources
 - **Documentation**: [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)

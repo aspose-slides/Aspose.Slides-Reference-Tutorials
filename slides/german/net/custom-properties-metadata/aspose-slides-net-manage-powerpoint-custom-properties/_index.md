@@ -144,16 +144,21 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in die umfassende 
 Versuchen Sie, diese Techniken in Ihrem nächsten Projekt zu implementieren und sehen Sie, wie sie Ihren Arbeitsablauf optimieren!
 
 ## FAQ-Bereich
-1. **Was ist eine benutzerdefinierte Eigenschaft in PowerPoint?**
-   - Benutzerdefinierte Eigenschaften sind Schlüssel-Wert-Paare, die zusätzliche Metadaten zur Präsentation speichern.
-2. **Kann Aspose.Slides für große Präsentationen verwendet werden?**
-   - Ja, aber beachten Sie Leistungstipps zur Optimierung der Ressourcennutzung.
-3. **Ist es möglich, neue benutzerdefinierte Eigenschaften hinzuzufügen?**
-   - Absolut! Sie können neue benutzerdefinierte Eigenschaften erstellen und festlegen mit `documentProperties.AddCustomPropertyValue`.
-4. **Wie gehe ich mit Fehlern bei der Eigenschaftsänderung um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen wie Dateizugriffsprobleme oder ungültige Vorgänge zu verwalten.
-5. **Kann Aspose.Slides in andere .NET-Bibliotheken integriert werden?**
-   - Ja, es ist für die nahtlose Integration in das .NET-Ökosystem konzipiert.
+
+**Was ist eine benutzerdefinierte Eigenschaft in PowerPoint?**  
+Benutzerdefinierte Eigenschaften sind Schlüssel-Wert-Paare, die zusätzliche Metadaten zur Präsentation speichern.
+
+**Kann Aspose.Slides für große Präsentationen verwendet werden?**  
+Ja, aber beachten Sie Leistungstipps zur Optimierung der Ressourcennutzung.
+
+**Ist es möglich, neue benutzerdefinierte Eigenschaften hinzuzufügen?**  
+Absolut! Sie können neue benutzerdefinierte Eigenschaften erstellen und festlegen mit `documentProperties.AddCustomPropertyValue`.
+
+**Wie gehe ich mit Fehlern bei der Eigenschaftsänderung um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen wie Dateizugriffsprobleme oder ungültige Vorgänge zu verwalten.
+
+**Kann Aspose.Slides in andere .NET-Bibliotheken integriert werden?**  
+Ja, es ist für die nahtlose Integration in das .NET-Ökosystem konzipiert.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -152,16 +152,21 @@ Experiment with different styles and configurations to see what best suits your 
 Ready to give it a try? Implement this solution in your next project and witness the impact firsthand!
 
 ## FAQ Section
-1. **How do I change the line color?**
-   - Modify `shape.line_format.fill_format.solid_fill_color.color` with any desired `drawing.Color`.
-2. **Can I add multiple arrow-shaped lines on one slide?**
-   - Yes, repeat the process for each line you need to add.
-3. **Is it possible to use different arrowhead styles simultaneously?**
-   - Absolutely! You can set distinct styles and lengths at both ends of the line.
-4. **What if my presentation file is large?**
-   - Consider breaking complex presentations into smaller files or sections for better performance.
-5. **How do I troubleshoot issues with Aspose.Slides installation?**
-   - Ensure you have the latest version installed, check compatibility with your Python version, and consult the official documentation for troubleshooting tips.
+
+**How do I change the line color?**  
+Modify `shape.line_format.fill_format.solid_fill_color.color` with any desired `drawing.Color`.
+
+**Can I add multiple arrow-shaped lines on one slide?**  
+Yes, repeat the process for each line you need to add.
+
+**Is it possible to use different arrowhead styles simultaneously?**  
+Absolutely! You can set distinct styles and lengths at both ends of the line.
+
+**What if my presentation file is large?**  
+Consider breaking complex presentations into smaller files or sections for better performance.
+
+**How do I troubleshoot issues with Aspose.Slides installation?**  
+Ensure you have the latest version installed, check compatibility with your Python version, and consult the official documentation for troubleshooting tips.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

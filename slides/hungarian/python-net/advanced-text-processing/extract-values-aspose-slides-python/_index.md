@@ -123,16 +123,20 @@ Próbáld ki ezeket a technikákat a mai projektjeidben is!
 
 ## GYIK szekció
 
-1. **Mi az az „Aspose.Slides Python”?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez Python használatával.
-2. **Hogyan kezelhetek több diát?**
-   - Hurok végig `pres.slides` hogy minden diákat egyenként elérhessen.
-3. **Kinyerhetek értékeket egy prezentáció összes szövegkeretéből?**
-   - Igen, ismételje meg újra `pres.slides[].shapes[]` hogy minden alakzatot elérjen, és ellenőrizze a szövegkeret tulajdonságait.
-4. **Mire jók a hatékony értékek?**
-   - Segítenek meghatározni a végső alkalmazott stílusokat, ami elengedhetetlen az egységes formázás biztosításához.
-5. **Ingyenesen használható az Aspose.Slides?**
-   - Próbaverzió érhető el; a teljes funkcionalitáshoz megvásárolt licenc vagy ideiglenes engedély szükséges.
+**Mi az az „Aspose.Slides Python”?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez Python használatával.
+
+**Hogyan kezelhetek több diát?**  
+Hurok végig `pres.slides` hogy minden diákat egyenként elérhessen.
+
+**Kinyerhetek értékeket egy prezentáció összes szövegkeretéből?**  
+Igen, ismételje meg újra `pres.slides[].shapes[]` hogy minden alakzatot elérjen, és ellenőrizze a szövegkeret tulajdonságait.
+
+**Mire jók a hatékony értékek?**  
+Segítenek meghatározni a végső alkalmazott stílusokat, ami elengedhetetlen az egységes formázás biztosításához.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Próbaverzió érhető el; a teljes funkcionalitáshoz megvásárolt licenc vagy ideiglenes engedély szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

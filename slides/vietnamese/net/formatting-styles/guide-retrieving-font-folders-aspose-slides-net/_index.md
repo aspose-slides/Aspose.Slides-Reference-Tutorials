@@ -126,20 +126,20 @@ Tại sao không thử áp dụng những giải pháp này vào dự án thuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện .NET mạnh mẽ để làm việc với các bài thuyết trình PowerPoint theo chương trình.
-   
-2. **Làm sao để đảm bảo phông chữ có sẵn trên nhiều hệ thống khác nhau?**
-   - Bằng cách truy xuất và quản lý các thư mục phông chữ như đã trình bày.
-   
-3. **Tôi có thể sử dụng phông chữ tùy chỉnh không được cài đặt sẵn trên hệ thống theo mặc định không?**
-   - Có, bạn có thể chỉ định thư mục phông chữ bên ngoài bằng cách sử dụng `FontsLoader.GetFontFolders()`.
+**Aspose.Slides là gì?**  
+Một thư viện .NET mạnh mẽ để làm việc với các bài thuyết trình PowerPoint theo chương trình.
 
-4. **Phải làm sao nếu Aspose.Slides không tìm thấy phông chữ được chỉ định?**
-   - Kiểm tra xem đường dẫn phông chữ đã được thêm chính xác và có thể truy cập được chưa.
-   
-5. **Làm thế nào để quản lý hiệu suất khi xử lý nhiều phông chữ?**
-   - Tải trước các phông chữ cần thiết, cập nhật thư viện và quản lý bộ nhớ hiệu quả.
+**Làm sao để đảm bảo phông chữ có sẵn trên nhiều hệ thống khác nhau?**  
+Bằng cách truy xuất và quản lý các thư mục phông chữ như đã trình bày.
+
+**Tôi có thể sử dụng phông chữ tùy chỉnh không được cài đặt sẵn trên hệ thống theo mặc định không?**  
+Có, bạn có thể chỉ định thư mục phông chữ bên ngoài bằng cách sử dụng `FontsLoader.GetFontFolders()`.
+
+**Phải làm sao nếu Aspose.Slides không tìm thấy phông chữ được chỉ định?**  
+Kiểm tra xem đường dẫn phông chữ đã được thêm chính xác và có thể truy cập được chưa.
+
+**Làm thế nào để quản lý hiệu suất khi xử lý nhiều phông chữ?**  
+Tải trước các phông chữ cần thiết, cập nhật thư viện và quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

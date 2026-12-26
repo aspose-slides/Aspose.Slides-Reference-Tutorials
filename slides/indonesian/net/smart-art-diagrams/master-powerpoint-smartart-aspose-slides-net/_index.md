@@ -166,20 +166,20 @@ Siap untuk meningkatkan keterampilan otomatisasi PowerPoint Anda ke tingkat beri
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Hancurkan operasi, muat hanya slide yang diperlukan, dan manfaatkan `using` pernyataan untuk mengelola sumber daya secara efektif.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Hancurkan operasi, muat hanya slide yang diperlukan, dan manfaatkan `using` pernyataan untuk mengelola sumber daya secara efektif.
 
-2. **Bisakah Aspose.Slides memodifikasi elemen lain seperti bagan atau tabel?**
-   - Ya! Jelajahi dokumentasi pustaka yang lengkap untuk fitur-fitur di luar modifikasi SmartArt.
+**Bisakah Aspose.Slides memodifikasi elemen lain seperti bagan atau tabel?**  
+Ya! Jelajahi dokumentasi pustaka yang lengkap untuk fitur-fitur di luar modifikasi SmartArt.
 
-3. **Apa saja kiat pemecahan masalah umum saat presentasi tidak tersimpan dengan benar?**
-   - Pastikan jalur berkas sudah benar, periksa izin menulis, dan verifikasi bahwa semua objek dibuang dengan benar sebelum menyimpan.
+**Apa saja kiat pemecahan masalah umum saat presentasi tidak tersimpan dengan benar?**  
+Pastikan jalur berkas sudah benar, periksa izin menulis, dan verifikasi bahwa semua objek dibuang dengan benar sebelum menyimpan.
 
-4. **Bagaimana cara memperbarui beberapa presentasi secara bersamaan?**
-   - Terapkan pemrosesan batch dengan mengulangi kumpulan file dan menerapkan modifikasi Anda dalam sesi yang sama.
+**Bagaimana cara memperbarui beberapa presentasi secara bersamaan?**  
+Terapkan pemrosesan batch dengan mengulangi kumpulan file dan menerapkan modifikasi Anda dalam sesi yang sama.
 
-5. **Di mana saya dapat menemukan dukungan tambahan untuk Aspose.Slides?**
-   - Mengunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi lengkapnya untuk panduan.
+**Di mana saya dapat menemukan dukungan tambahan untuk Aspose.Slides?**  
+Mengunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi lengkapnya untuk panduan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

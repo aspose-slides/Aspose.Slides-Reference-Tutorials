@@ -177,16 +177,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menyesuaikan diagram
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides?**
-   - Menggunakan `pip install aspose.slides` untuk menginstal paket.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk meminta lisensi sementara atau membeli lisensi penuh untuk fungsionalitas lengkap.
-3. **Jenis bagan apa yang didukung oleh Aspose.Slides?**
-   - Beraneka ragam termasuk diagram batang, garis, lingkaran, dan sebaran.
-4. **Bagaimana cara menyesuaikan penanda grafik?**
-   - Gunakan `marker` properti untuk mengatur ukuran dan jenis simbol.
-5. **Apakah ada batasan saat menggunakan Aspose.Slides dengan Python?**
-   - Performa dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas presentasi. Optimalkan dengan mengikuti praktik terbaik yang diuraikan dalam panduan ini.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Menggunakan `pip install aspose.slides` untuk menginstal paket.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk meminta lisensi sementara atau membeli lisensi penuh untuk fungsionalitas lengkap.
+
+**Jenis bagan apa yang didukung oleh Aspose.Slides?**  
+Beraneka ragam termasuk diagram batang, garis, lingkaran, dan sebaran.
+
+**Bagaimana cara menyesuaikan penanda grafik?**  
+Gunakan `marker` properti untuk mengatur ukuran dan jenis simbol.
+
+**Apakah ada batasan saat menggunakan Aspose.Slides dengan Python?**  
+Performa dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas presentasi. Optimalkan dengan mengikuti praktik terbaik yang diuraikan dalam panduan ini.
 
 ## Sumber daya
 

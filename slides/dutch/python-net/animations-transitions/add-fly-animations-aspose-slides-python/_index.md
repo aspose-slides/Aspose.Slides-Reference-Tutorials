@@ -171,13 +171,17 @@ Klaar om te beginnen met animeren? Probeer deze technieken eens in je volgende p
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere animaties op één alinea toepassen?**
-   - Ja, u kunt verschillende effecten opeenvolgend aan een enkel tekstelement toevoegen voor een betere animatie.
-2. **Hoe ga ik om met presentaties met complexe diastructuren?**
-   - Gebruik de robuuste API van Aspose.Slides om programmatisch door geneste vormen en dia's te navigeren.
-3. **Is het mogelijk om een voorbeeld van animaties te bekijken voordat ik ze opsla?**
-   - Er zijn geen directe voorbeelden beschikbaar, maar u kunt wel tussenliggende versies opslaan om te testen in PowerPoint.
-4. **Wat als mijn presentatie te groot is voor het geheugen?**
-   - Optimaliseer door kleinere secties afzonderlijk te verwerken of pas de inhoud van de dia's indien nodig aan.
-5. **Hoe kan ik repetitieve taken automatiseren met Aspose.Slides?**
-   - Gebruik Python-scripts om veelvoorkomende taken te automatiseren en uw workflow te stroomlijnen.
+**Kan ik meerdere animaties op één alinea toepassen?**  
+Ja, u kunt verschillende effecten opeenvolgend aan een enkel tekstelement toevoegen voor een betere animatie.
+
+**Hoe ga ik om met presentaties met complexe diastructuren?**  
+Gebruik de robuuste API van Aspose.Slides om programmatisch door geneste vormen en dia's te navigeren.
+
+**Is het mogelijk om een voorbeeld van animaties te bekijken voordat ik ze opsla?**  
+Er zijn geen directe voorbeelden beschikbaar, maar u kunt wel tussenliggende versies opslaan om te testen in PowerPoint.
+
+**Wat als mijn presentatie te groot is voor het geheugen?**  
+Optimaliseer door kleinere secties afzonderlijk te verwerken of pas de inhoud van de dia's indien nodig aan.
+
+**Hoe kan ik repetitieve taken automatiseren met Aspose.Slides?**  
+Gebruik Python-scripts om veelvoorkomende taken te automatiseren en uw workflow te stroomlijnen.

@@ -174,20 +174,20 @@ Ready to take your presentations to the next level? Try implementing these techn
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - It's a library enabling manipulation of presentation files programmatically in Python.
+**What is Aspose.Slides for Python?**  
+It's a library enabling manipulation of presentation files programmatically in Python.
 
-2. **Can I group different types of shapes together?**
-   - Yes, various shape types can be grouped within the same container.
+**Can I group different types of shapes together?**  
+Yes, various shape types can be grouped within the same container.
 
-3. **How do I handle multiple slides with group shapes?**
-   - You can iterate over slide collections and apply grouping as needed for each one.
+**How do I handle multiple slides with group shapes?**  
+You can iterate over slide collections and apply grouping as needed for each one.
 
-4. **What are common issues when using Aspose.Slides?**
-   - Common problems include incorrect shape ordering or licensing errors, which can be resolved by following setup guidelines.
+**What are common issues when using Aspose.Slides?**  
+Common problems include incorrect shape ordering or licensing errors, which can be resolved by following setup guidelines.
 
-5. **How do I integrate Aspose.Slides with other systems?**
-   - Utilize APIs and data exchange methods supported by your target system for seamless integration.
+**How do I integrate Aspose.Slides with other systems?**  
+Utilize APIs and data exchange methods supported by your target system for seamless integration.
 
 ## Resources
 

@@ -139,16 +139,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-1. **Posso accedere alle proprietà dei documenti da file protetti da password?**
-   - Sì, ma dovrai impostare il `password` parametro in `LoadOptions`.
-2. **Cosa succede se Aspose.Slides non carica la mia presentazione?**
-   - Assicurati che il percorso del file sia corretto e controlla che l'ambiente Python sia configurato correttamente.
-3. **Come faccio a installare Aspose.Slides se pip fallisce?**
-   - Verifica la tua connessione Internet, assicurati di avere autorizzazioni sufficienti o prova a utilizzare un ambiente virtuale.
-4. **Ci sono delle limitazioni con la versione di prova gratuita di Aspose.Slides?**
-   - La prova gratuita potrebbe limitare l'utilizzo a funzionalità specifiche; per ottenere l'accesso completo, si consiglia di acquistare una licenza.
-5. **Come posso dare il mio contributo alla comunità se sviluppo nuovi casi d'uso?**
-   - Condividi le tue esperienze e frammenti di codice su forum come [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11).
+**Posso accedere alle proprietà dei documenti da file protetti da password?**  
+Sì, ma dovrai impostare il `password` parametro in `LoadOptions`.
+
+**Cosa succede se Aspose.Slides non carica la mia presentazione?**  
+Assicurati che il percorso del file sia corretto e controlla che l'ambiente Python sia configurato correttamente.
+
+**Come faccio a installare Aspose.Slides se pip fallisce?**  
+Verifica la tua connessione Internet, assicurati di avere autorizzazioni sufficienti o prova a utilizzare un ambiente virtuale.
+
+**Ci sono delle limitazioni con la versione di prova gratuita di Aspose.Slides?**  
+La prova gratuita potrebbe limitare l'utilizzo a funzionalità specifiche; per ottenere l'accesso completo, si consiglia di acquistare una licenza.
+
+**Come posso dare il mio contributo alla comunità se sviluppo nuovi casi d'uso?**  
+Condividi le tue esperienze e frammenti di codice su forum come [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Risorse
 

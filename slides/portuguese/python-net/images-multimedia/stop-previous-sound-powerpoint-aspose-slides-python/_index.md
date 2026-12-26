@@ -120,16 +120,20 @@ Agora você pode aprimorar a experiência de áudio em apresentações do PowerP
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir transições de áudio suaves em minhas apresentações?**
-   - Use o Aspose.Slides para gerenciar as configurações de som de forma eficaz, como mostrado neste tutorial.
-2. **Posso aplicar essas alterações a todos os slides automaticamente?**
-   - Sim, itere sobre todas as sequências de slides e aplique lógica semelhante programaticamente.
-3. **E se a apresentação for muito grande para a memória do meu sistema?**
-   - Otimize processando apenas os slides necessários ou dividindo as tarefas em partes menores.
-4. **Existe um limite de quantas animações posso modificar de uma vez?**
-   - Não há limite prático, mas a eficiência diminui com operações excessivas.
-5. **O Aspose.Slides pode ser integrado a outras ferramentas?**
-   - Sim, ele suporta várias integrações para funcionalidade aprimorada em fluxos de trabalho.
+**Como posso garantir transições de áudio suaves em minhas apresentações?**  
+Use o Aspose.Slides para gerenciar as configurações de som de forma eficaz, como mostrado neste tutorial.
+
+**Posso aplicar essas alterações a todos os slides automaticamente?**  
+Sim, itere sobre todas as sequências de slides e aplique lógica semelhante programaticamente.
+
+**E se a apresentação for muito grande para a memória do meu sistema?**  
+Otimize processando apenas os slides necessários ou dividindo as tarefas em partes menores.
+
+**Existe um limite de quantas animações posso modificar de uma vez?**  
+Não há limite prático, mas a eficiência diminui com operações excessivas.
+
+**O Aspose.Slides pode ser integrado a outras ferramentas?**  
+Sim, ele suporta várias integrações para funcionalidade aprimorada em fluxos de trabalho.
 
 ## Recursos
 

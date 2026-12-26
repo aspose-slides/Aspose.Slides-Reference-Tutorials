@@ -109,16 +109,22 @@ Ez az útmutató felvértezi Önt azzal a tudással, amellyel PowerPoint-bemutat
 **Következő lépések:**
 Próbáld meg megvalósítani ezeket a lépéseket, és kísérletezz különböző konfigurációkkal. Ne felejtsd el áttekinteni az Aspose weboldalán elérhető részletes dokumentációt a fejlettebb funkciókért!
 ## GYIK szekció
-1. **Milyen gyakori problémák merülhetnek fel oszlopok hozzáadásakor?**
-   - Az oszloptulajdonságok beállítása előtt győződjön meg arról, hogy a szövegkeret formátuma megfelelően van-e elérve.
-2. **Manuálisan módosíthatom az oszlopszélességet?**
-   - Jelenleg az Aspose.Slides automatikusan kezeli az oszlopszélességeket a tartalom alapján.
-3. **Lehetséges oszloponként különböző betűtípusokat alkalmazni?**
-   - A szövegstílusok egységesen alkalmazhatók egy alakzaton belül; az egyes oszlopok stílusának módosítása nem támogatott.
-4. **Hogyan kezeljem a nagy szövegmennyiségeket hasábokban?**
-   - Győződjön meg arról, hogy a tároló megfelelő méretű, vagy bontsa a szöveget kisebb részekre.
-5. **Átalakíthatom a meglévő PowerPoint fájlokat, hogy tartalmazzák ezeket a funkciókat?**
-   - Igen, töltse be a fájlt, és alkalmazza az oszlopbeállításokat a bemutatott módon.
+
+**Milyen gyakori problémák merülhetnek fel oszlopok hozzáadásakor?**  
+Az oszloptulajdonságok beállítása előtt győződjön meg arról, hogy a szövegkeret formátuma megfelelően van-e elérve.
+
+**Manuálisan módosíthatom az oszlopszélességet?**  
+Jelenleg az Aspose.Slides automatikusan kezeli az oszlopszélességeket a tartalom alapján.
+
+**Lehetséges oszloponként különböző betűtípusokat alkalmazni?**  
+A szövegstílusok egységesen alkalmazhatók egy alakzaton belül; az egyes oszlopok stílusának módosítása nem támogatott.
+
+**Hogyan kezeljem a nagy szövegmennyiségeket hasábokban?**  
+Győződjön meg arról, hogy a tároló megfelelő méretű, vagy bontsa a szöveget kisebb részekre.
+
+**Átalakíthatom a meglévő PowerPoint fájlokat, hogy tartalmazzák ezeket a funkciókat?**  
+Igen, töltse be a fájlt, és alkalmazza az oszlopbeállításokat a bemutatott módon.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése .NET-hez](https://releases.aspose.com/slides/net/)

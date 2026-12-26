@@ -145,20 +145,20 @@ Redo att förbättra dina applikationer? Testa att implementera dessa lösningar
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Slides?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
 
-2. **Kan jag använda Aspose.Slides i ett kommersiellt projekt?**
-   - Ja, efter att ha köpt en giltig licens från [Köpsida](https://purchase.aspose.com/buy).
+**Kan jag använda Aspose.Slides i ett kommersiellt projekt?**  
+Ja, efter att ha köpt en giltig licens från [Köpsida](https://purchase.aspose.com/buy).
 
-3. **Vad händer om skapandet av min katalog misslyckas på grund av behörigheter?**
-   - Se till att ditt program har nödvändiga filsystembehörigheter för målsökvägen.
+**Vad händer om skapandet av min katalog misslyckas på grund av behörigheter?**  
+Se till att ditt program har nödvändiga filsystembehörigheter för målsökvägen.
 
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Använd Aspose.Slides inbyggda metoder för att hantera resurser och optimera minnesanvändningen.
+**Hur hanterar jag stora presentationer effektivt?**  
+Använd Aspose.Slides inbyggda metoder för att hantera resurser och optimera minnesanvändningen.
 
-5. **Är det möjligt att lägga till flera bilder som former i en och samma presentation?**
-   - Absolut! Utför repetitionen i din bildsamling och använd samma logik för varje bild.
+**Är det möjligt att lägga till flera bilder som former i en och samma presentation?**  
+Absolut! Utför repetitionen i din bildsamling och använd samma logik för varje bild.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET API-referens](https://reference.aspose.com/slides/net/)

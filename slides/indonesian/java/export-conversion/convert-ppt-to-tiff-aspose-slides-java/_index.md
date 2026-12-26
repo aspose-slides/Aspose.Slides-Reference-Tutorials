@@ -115,16 +115,21 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke gambar TIF
 **Langkah Berikutnya**Pertimbangkan untuk menjelajahi format file tambahan yang didukung oleh Aspose.Slides, seperti PDF atau konversi gambar, untuk memperluas kemampuan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan pengembang untuk bekerja dengan berkas PowerPoint dalam aplikasi Java.
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan teknik manajemen memori seperti pembuangan objek dan pemrosesan batch untuk mengoptimalkan kinerja.
-3. **Bisakah saya menyesuaikan pengaturan konversi TIFF?**
-   - Ya, Aspose.Slides menawarkan berbagai opsi konfigurasi untuk kebutuhan keluaran yang berbeda.
-4. **Apakah mungkin untuk mengonversi format file lain dengan Aspose.Slides?**
-   - Tentu saja! Jelajahi juga cara mengonversi presentasi ke PDF atau berkas gambar.
-5. **Di mana saya dapat menemukan dokumentasi dan dukungan lebih lanjut?**
-   - Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan forum komunitas untuk pertanyaan dukungan.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan pengembang untuk bekerja dengan berkas PowerPoint dalam aplikasi Java.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan teknik manajemen memori seperti pembuangan objek dan pemrosesan batch untuk mengoptimalkan kinerja.
+
+**Bisakah saya menyesuaikan pengaturan konversi TIFF?**  
+Ya, Aspose.Slides menawarkan berbagai opsi konfigurasi untuk kebutuhan keluaran yang berbeda.
+
+**Apakah mungkin untuk mengonversi format file lain dengan Aspose.Slides?**  
+Tentu saja! Jelajahi juga cara mengonversi presentasi ke PDF atau berkas gambar.
+
+**Di mana saya dapat menemukan dokumentasi dan dukungan lebih lanjut?**  
+Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan forum komunitas untuk pertanyaan dukungan.
 
 ## Sumber daya
 - **Dokumentasi**:Panduan lengkap dan referensi API tersedia di [Situs resmi Aspose](https://reference.aspose.com/slides/java/).

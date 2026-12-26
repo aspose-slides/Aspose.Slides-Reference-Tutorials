@@ -98,16 +98,22 @@ Aprendió a agregar un gráfico circular a las diapositivas de su presentación 
 Para explorar más a fondo lo que Aspose.Slides puede hacer por usted, considere sumergirse en su documentación completa o experimentar con diferentes tipos de gráficos y configuraciones.
 **Próximos pasos**Intenta implementar estas técnicas en tu próximo proyecto de presentación. ¡Las posibilidades de visualización de datos son infinitas!
 ## Sección de preguntas frecuentes
-1. **¿Cómo personalizo los colores del gráfico circular?**
-   - Usar `chart.chart_data.categories` para establecer rangos de colores específicos para cada segmento.
-2. **¿Puedo exportar presentaciones a diferentes formatos usando Aspose.Slides?**
-   - Sí, puedes guardar presentaciones en varios formatos, incluidos PDF, PNG y más.
-3. **¿Qué debo hacer si la fuente de datos de mi gráfico cambia con frecuencia?**
-   - Vincula el gráfico directamente a una fuente de datos dinámica, como un archivo de Excel o una base de datos, para obtener actualizaciones en tiempo real.
-4. **¿Cómo maneja Aspose.Slides conjuntos de datos grandes?**
-   - Optimice procesando datos en lotes y utilizando técnicas de gestión de memoria eficientes.
-5. **¿Es posible agregar varios gráficos en una sola diapositiva?**
-   - Sí, puedes crear y colocar tantos gráficos como necesites en una diapositiva.
+
+**¿Cómo personalizo los colores del gráfico circular?**  
+Usar `chart.chart_data.categories` para establecer rangos de colores específicos para cada segmento.
+
+**¿Puedo exportar presentaciones a diferentes formatos usando Aspose.Slides?**  
+Sí, puedes guardar presentaciones en varios formatos, incluidos PDF, PNG y más.
+
+**¿Qué debo hacer si la fuente de datos de mi gráfico cambia con frecuencia?**  
+Vincula el gráfico directamente a una fuente de datos dinámica, como un archivo de Excel o una base de datos, para obtener actualizaciones en tiempo real.
+
+**¿Cómo maneja Aspose.Slides conjuntos de datos grandes?**  
+Optimice procesando datos en lotes y utilizando técnicas de gestión de memoria eficientes.
+
+**¿Es posible agregar varios gráficos en una sola diapositiva?**  
+Sí, puedes crear y colocar tantos gráficos como necesites en una diapositiva.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)
 - **Descargar**: [Descargas de Aspose.Slides](https://releases.aspose.com/slides/python-net/)

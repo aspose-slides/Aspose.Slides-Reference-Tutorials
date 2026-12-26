@@ -135,16 +135,21 @@ Utforska fler funktioner i Aspose.Slides för att ytterligare automatisera och a
 Redo att omsätta detta i praktiken? Försök att implementera lösningen i ditt nästa projekt och se hur mycket tid du sparar!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides Java till?**
-   - Det är ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-filer i Java-applikationer.
-2. **Kan jag klona former från flera bilder samtidigt?**
-   - Ja, loopa igenom bilderna och tillämpa kloningslogiken på varje önskad form.
-3. **Behöver jag någon specifik programvara för att köra Aspose.Slides-kod?**
-   - Du behöver bara en Java-utvecklingsmiljö konfigurerad med Maven eller Gradle för att hantera beroenden.
-4. **Hur säkerställer jag att mina klonade former är korrekt placerade?**
-   - Använd x- och y-parametrarna i `addClone` och `insertClone` metoder noggrant för att placera dem efter behov.
-5. **Är Aspose.Slides Java gratis att använda?**
-   - Den är tillgänglig som en gratis provperiod, men en licens krävs för långvarig kommersiell användning.
+
+**Vad används Aspose.Slides Java till?**  
+Det är ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-filer i Java-applikationer.
+
+**Kan jag klona former från flera bilder samtidigt?**  
+Ja, loopa igenom bilderna och tillämpa kloningslogiken på varje önskad form.
+
+**Behöver jag någon specifik programvara för att köra Aspose.Slides-kod?**  
+Du behöver bara en Java-utvecklingsmiljö konfigurerad med Maven eller Gradle för att hantera beroenden.
+
+**Hur säkerställer jag att mina klonade former är korrekt placerade?**  
+Använd x- och y-parametrarna i `addClone` och `insertClone` metoder noggrant för att placera dem efter behov.
+
+**Är Aspose.Slides Java gratis att använda?**  
+Den är tillgänglig som en gratis provperiod, men en licens krävs för långvarig kommersiell användning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

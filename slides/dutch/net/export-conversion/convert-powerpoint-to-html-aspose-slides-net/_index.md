@@ -143,16 +143,20 @@ Klaar om deze kennis in de praktijk te brengen? Probeer deze oplossingen vandaag
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?** 
-   Een uitgebreide bibliotheek voor het beheren en converteren van PowerPoint-presentaties in .NET-toepassingen.
-2. **Kan ik specifieke lettertypen uitsluiten van insluiting?**
-   Ja, door lettertypenamen in de `fontNameExcludeList`.
-3. **Zit er een limiet aan het aantal dia's dat ik tegelijk kan converteren?**
-   Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van de dia's.
-4. **Hoe ga ik om met presentaties met multimediainhoud?**
-   Aspose.Slides ondersteunt het insluiten van multimedia. Zorg ervoor dat de paden voor bronbestanden correct zijn ingesteld.
-5. **Kan deze methode worden geïntegreerd met webapplicaties?**
-   Absoluut! De HTML-uitvoer kan direct door webservers worden weergegeven of in webapps worden geïntegreerd.
+**Wat is Aspose.Slides voor .NET?**  
+Een uitgebreide bibliotheek voor het beheren en converteren van PowerPoint-presentaties in .NET-toepassingen.
+
+**Kan ik specifieke lettertypen uitsluiten van insluiting?**  
+Ja, door lettertypenamen in de `fontNameExcludeList`.
+
+**Zit er een limiet aan het aantal dia's dat ik tegelijk kan converteren?**  
+Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van de dia's.
+
+**Hoe ga ik om met presentaties met multimediainhoud?**  
+Aspose.Slides ondersteunt het insluiten van multimedia. Zorg ervoor dat de paden voor bronbestanden correct zijn ingesteld.
+
+**Kan deze methode worden geïntegreerd met webapplicaties?**  
+Absoluut! De HTML-uitvoer kan direct door webservers worden weergegeven of in webapps worden geïntegreerd.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

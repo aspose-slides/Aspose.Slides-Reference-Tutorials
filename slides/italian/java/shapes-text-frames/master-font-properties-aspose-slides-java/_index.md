@@ -119,16 +119,21 @@ Esplora ulteriormente sperimentando altre funzionalità offerte da Aspose.Slides
 Pronto ad applicare ciò che hai imparato? Inizia a implementare queste tecniche nel tuo prossimo progetto!
 
 ## Sezione FAQ
-1. **Come faccio ad aggiungere un nuovo stile di carattere?**
-   - Utilizzo `FontData` per specificare la nuova famiglia di font e applicarla alle parti mostrate sopra.
-2. **Posso cambiare il colore del testo di più porzioni contemporaneamente?**
-   - Sì, è possibile scorrere più parti di un paragrafo o di una diapositiva per applicare le modifiche in modo collettivo.
-3. **Cosa succede se la mia presentazione non viene salvata correttamente?**
-   - Assicurati che il percorso del file sia corretto e di avere i permessi di scrittura.
-4. **Come posso gestire i problemi di disponibilità dei font?**
-   - Verifica che i font siano installati sul tuo sistema; in caso contrario, utilizza le opzioni di fallback in Aspose.Slides.
-5. **C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**
-   - Sebbene le anteprime dirette non siano disponibili, è possibile aprire manualmente le presentazioni in PowerPoint dopo aver apportato modifiche programmatiche per verificarle.
+
+**Come faccio ad aggiungere un nuovo stile di carattere?**  
+Utilizzo `FontData` per specificare la nuova famiglia di font e applicarla alle parti mostrate sopra.
+
+**Posso cambiare il colore del testo di più porzioni contemporaneamente?**  
+Sì, è possibile scorrere più parti di un paragrafo o di una diapositiva per applicare le modifiche in modo collettivo.
+
+**Cosa succede se la mia presentazione non viene salvata correttamente?**  
+Assicurati che il percorso del file sia corretto e di avere i permessi di scrittura.
+
+**Come posso gestire i problemi di disponibilità dei font?**  
+Verifica che i font siano installati sul tuo sistema; in caso contrario, utilizza le opzioni di fallback in Aspose.Slides.
+
+**C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**  
+Sebbene le anteprime dirette non siano disponibili, è possibile aprire manualmente le presentazioni in PowerPoint dopo aver apportato modifiche programmatiche per verificarle.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/java/)

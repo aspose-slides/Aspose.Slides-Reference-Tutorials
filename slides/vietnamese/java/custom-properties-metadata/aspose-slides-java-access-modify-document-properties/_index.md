@@ -150,20 +150,21 @@ Bây giờ bạn đã thành thạo việc truy cập và sửa đổi các thu�
 Hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.Slides hoặc tích hợp nó với các hệ thống khác để hợp lý hóa quy trình làm việc của bạn hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides for Java?**
-   - Bắt đầu bằng cách thiết lập thư viện trong dự án của bạn bằng Maven, Gradle hoặc tải xuống trực tiếp như mô tả ở trên.
 
-2. **Tôi có thể sửa đổi tất cả các loại thuộc tính của tài liệu không?**
-   - Chủ yếu là boolean và một số thuộc tính siêu dữ liệu có thể được sửa đổi; các thuộc tính chỉ đọc không thể được thay đổi trực tiếp.
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides for Java?**  
+Bắt đầu bằng cách thiết lập thư viện trong dự án của bạn bằng Maven, Gradle hoặc tải xuống trực tiếp như mô tả ở trên.
 
-3. **IPresentationInfo được sử dụng để làm gì?**
-   - Nó cung cấp các khả năng nâng cao để tương tác với các thuộc tính trình bày ngoài API tiêu chuẩn.
+**Tôi có thể sửa đổi tất cả các loại thuộc tính của tài liệu không?**  
+Chủ yếu là boolean và một số thuộc tính siêu dữ liệu có thể được sửa đổi; các thuộc tính chỉ đọc không thể được thay đổi trực tiếp.
 
-4. **Aspose.Slides có phù hợp cho các ứng dụng quy mô lớn không?**
-   - Có, nó được thiết kế để xử lý hiệu quả các yêu cầu cấp doanh nghiệp khi được quản lý đúng cách.
+**IPresentationInfo được sử dụng để làm gì?**  
+Nó cung cấp các khả năng nâng cao để tương tác với các thuộc tính trình bày ngoài API tiêu chuẩn.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**
-   - Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và các nguồn liên kết khác để có hướng dẫn và hỗ trợ toàn diện.
+**Aspose.Slides có phù hợp cho các ứng dụng quy mô lớn không?**  
+Có, nó được thiết kế để xử lý hiệu quả các yêu cầu cấp doanh nghiệp khi được quản lý đúng cách.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và các nguồn liên kết khác để có hướng dẫn và hỗ trợ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java API của Aspose Slides](https://reference.aspose.com/slides/java/)

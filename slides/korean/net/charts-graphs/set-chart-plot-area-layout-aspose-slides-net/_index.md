@@ -125,16 +125,21 @@ Aspose.Slides for .NET을 사용하여 PowerPoint에서 차트의 플롯 영역 
 Aspose.Slides의 기능을 더욱 자세히 알아보려면 추가 차트 유형을 실험해 보거나 솔루션을 대규모 프로젝트에 통합해 보세요. 가능성은 무궁무진합니다!
 
 ## FAQ 섹션
-1. **상업용 라이선스 없이 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 테스트해 보실 수 있습니다.
-2. **Aspose.Slides는 어떤 형식을 지원하나요?**
-   - PowerPoint 파일 외에도 PDF, SVG 등 다른 형식도 지원합니다.
-3. **Aspose.Slides는 .NET Core를 지원합니까?**
-   - 물론입니다. Aspose.Slides는 .NET Framework와 .NET Core와 모두 호환됩니다.
-4. **프레젠테이션에서 차트 유형을 어떻게 조정할 수 있나요?**
-   - 사용 `ChartType` 새로운 차트를 추가할 때 다양한 차트 스타일을 지정하기 위한 열거형입니다.
-5. **Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/slides/net/) 그리고 코드 샘플을 보려면 커뮤니티 포럼을 탐색하세요.
+
+**상업용 라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 테스트해 보실 수 있습니다.
+
+**Aspose.Slides는 어떤 형식을 지원하나요?**  
+PowerPoint 파일 외에도 PDF, SVG 등 다른 형식도 지원합니다.
+
+**Aspose.Slides는 .NET Core를 지원합니까?**  
+물론입니다. Aspose.Slides는 .NET Framework와 .NET Core와 모두 호환됩니다.
+
+**프레젠테이션에서 차트 유형을 어떻게 조정할 수 있나요?**  
+사용 `ChartType` 새로운 차트를 추가할 때 다양한 차트 스타일을 지정하기 위한 열거형입니다.
+
+**Aspose.Slides를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/slides/net/) 그리고 코드 샘플을 보려면 커뮤니티 포럼을 탐색하세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/slides/net/)

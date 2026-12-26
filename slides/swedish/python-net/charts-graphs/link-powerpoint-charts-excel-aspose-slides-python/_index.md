@@ -143,16 +143,20 @@ Genom att följa den här handledningen har du lärt dig hur du ställer in en e
 
 ## FAQ-sektion
 
-1. **Hur uppdaterar jag sökvägen till den externa arbetsboken?**
-   - Ändra sökvägssträngen för filen inom `set_external_workbook()` för att peka på din nya Excel-fils plats.
-2. **Vad händer om Excel-filen saknas?**
-   - Se till att den angivna filen finns, annars kan Aspose.Slides ge ett felmeddelande vid försök att komma åt data.
-3. **Kan jag länka flera diagram till olika arbetsböcker?**
-   - Ja, varje diagram kan länkas till en separat arbetsbok med hjälp av dess `set_external_workbook()` metod.
-4. **Finns automatisk datauppdatering tillgänglig?**
-   - För närvarande stöder funktionen inaktivering av automatiska uppdateringar; sök efter uppdateringar i Aspose.Slides-dokumentationen för nya funktioner.
-5. **Hur felsöker jag anslutningsproblem med Excel-filer?**
-   - Verifiera sökvägar och behörigheter; se till att din Python-miljö har åtkomst till katalogen där arbetsboken lagras.
+**Hur uppdaterar jag sökvägen till den externa arbetsboken?**  
+Ändra sökvägssträngen för filen inom `set_external_workbook()` för att peka på din nya Excel-fils plats.
+
+**Vad händer om Excel-filen saknas?**  
+Se till att den angivna filen finns, annars kan Aspose.Slides ge ett felmeddelande vid försök att komma åt data.
+
+**Kan jag länka flera diagram till olika arbetsböcker?**  
+Ja, varje diagram kan länkas till en separat arbetsbok med hjälp av dess `set_external_workbook()` metod.
+
+**Finns automatisk datauppdatering tillgänglig?**  
+För närvarande stöder funktionen inaktivering av automatiska uppdateringar; sök efter uppdateringar i Aspose.Slides-dokumentationen för nya funktioner.
+
+**Hur felsöker jag anslutningsproblem med Excel-filer?**  
+Verifiera sökvägar och behörigheter; se till att din Python-miljö har åtkomst till katalogen där arbetsboken lagras.
 
 ## Resurser
 

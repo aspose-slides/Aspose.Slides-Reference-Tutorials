@@ -124,16 +124,21 @@ Suivez les meilleures pratiques de gestion de la mémoire .NET pour améliorer l
 Tout au long de ce didacticiel, vous avez appris à charger et à afficher des points de données de graphique à l'aide de **Aspose.Slides pour .NET**En suivant ces étapes, vous pourrez manipuler efficacement les graphiques de présentation dans vos applications. N'hésitez pas à explorer les fonctionnalités supplémentaires d'Aspose.Slides, comme la création de présentations à partir de zéro ou la modification de présentations existantes.
 
 ## Section FAQ
-1. **Comment gérer plusieurs séries dans un graphique ?**
-   - Itérer à travers `chart.ChartData.Series` pour accéder à chaque série individuellement.
-2. **Puis-je extraire des points de données à partir de graphiques sur différentes diapositives ?**
-   - Oui, boucle à travers `presentation.Slides` et répétez le processus d'extraction du graphique pour chaque diapositive.
-3. **Que faire si ma présentation ne contient aucun graphique ?**
-   - Mettre en œuvre des contrôles pour garantir que les formes sont moulées `Chart` objets uniquement lorsque cela est approprié.
-4. **Comment mettre à jour la valeur d’un point de données dans le graphique ?**
-   - Accéder au souhaité `IChartDataPoint` et modifier son `Value` propriété en conséquence.
-5. **Existe-t-il un moyen de sauvegarder les modifications dans la présentation ?**
-   - Oui, utilisez le `presentation.Save()` méthode avec le format souhaité après avoir apporté des modifications.
+
+**Comment gérer plusieurs séries dans un graphique ?**  
+Itérer à travers `chart.ChartData.Series` pour accéder à chaque série individuellement.
+
+**Puis-je extraire des points de données à partir de graphiques sur différentes diapositives ?**  
+Oui, boucle à travers `presentation.Slides` et répétez le processus d'extraction du graphique pour chaque diapositive.
+
+**Que faire si ma présentation ne contient aucun graphique ?**  
+Mettre en œuvre des contrôles pour garantir que les formes sont moulées `Chart` objets uniquement lorsque cela est approprié.
+
+**Comment mettre à jour la valeur d’un point de données dans le graphique ?**  
+Accéder au souhaité `IChartDataPoint` et modifier son `Value` propriété en conséquence.
+
+**Existe-t-il un moyen de sauvegarder les modifications dans la présentation ?**  
+Oui, utilisez le `presentation.Save()` méthode avec le format souhaité après avoir apporté des modifications.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -120,11 +120,15 @@ Aspose.Slides 效率很高，优化性能可以增强其实用性：
 为了进一步探索 Aspose.Slides 的功能，请考虑深入研究其广泛的文档并尝试动画和过渡等其他功能。
 准备好应用这些技巧了吗？尝试在下一个 PowerPoint 项目中实施该解决方案！
 ## 常见问题解答部分
-1. **如果 pip 失败，我该如何安装 Aspose.Slides for Python？**
-   - 确保您拥有稳定的互联网连接，或者考虑使用其他软件包安装程序，例如 `conda`。
-2. **使用 Aspose.Slides 格式化表格时常见哪些错误？**
-   - 检查您的 PowerPoint 文件是否包含预期的表结构以及索引是否符合脚本的假设。
-3. **我可以将此方法用于 Excel 文件吗？**
-   - Aspose.Slides 专为 PowerPoint 演示文稿而设计；考虑使用 Aspose.Cells 执行与 Excel 相关的任务。
-4. **如何使用 Aspose.Slides 高效处理大型表格？**
-   - 分块处理数据并通过及时关闭对象来优化资源使用。
+
+**如果 pip 失败，我该如何安装 Aspose.Slides for Python？**  
+确保您拥有稳定的互联网连接，或者考虑使用其他软件包安装程序，例如 `conda`。
+
+**使用 Aspose.Slides 格式化表格时常见哪些错误？**  
+检查您的 PowerPoint 文件是否包含预期的表结构以及索引是否符合脚本的假设。
+
+**我可以将此方法用于 Excel 文件吗？**  
+Aspose.Slides 专为 PowerPoint 演示文稿而设计；考虑使用 Aspose.Cells 执行与 Excel 相关的任务。
+
+**如何使用 Aspose.Slides 高效处理大型表格？**  
+分块处理数据并通过及时关闭对象来优化资源使用。

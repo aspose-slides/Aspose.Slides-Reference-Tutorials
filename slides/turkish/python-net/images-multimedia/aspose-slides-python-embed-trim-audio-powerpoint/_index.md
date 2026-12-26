@@ -124,16 +124,21 @@ Bu eğitimde, Aspose.Slides for Python kullanarak sesi gömerek ve kırparak Pow
 Sonraki adımlar arasında Aspose.Slides'ın video kareleri ekleme veya slayt geçişleri oluşturma gibi ek özelliklerini keşfetmek yer alıyor. Burada tartışılan çözümü uygulamaya çalışın ve sunduğu geniş olasılıkları keşfedin!
 
 ## SSS Bölümü
-1. **S: Tek bir sunuma birden fazla ses dosyası yerleştirebilir miyim?**
-   - A: Evet, ihtiyacınız olduğu kadar çok ses dosyası ekleyebilirsiniz. `add_audio` yöntem.
-2. **S: Ses dosyamın Aspose.Slides ile uyumlu olduğundan nasıl emin olabilirim?**
-   - A: Uyumluluk için MP3 veya M4A gibi yaygın formatları kullanın.
-3. **S: Birden fazla ses klibinin aynı anda otomatik olarak kesilmesinin bir yolu var mı?**
-   - A: Ses kareleriniz arasında geçiş yapabilir ve kırpma ayarlarını programlı olarak uygulayabilirsiniz.
-4. **S: Sunumumu kaydederken bir hatayla karşılaşırsam ne olur?**
-   - A: Kaydetmeden önce dosya yollarını, izinleri kontrol edin ve tüm kaynakların düzgün şekilde kapatıldığından emin olun.
-5. **S: Aspose.Slides sorunlarıyla ilgili nasıl yardım alabilirim?**
-   - A: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk uzmanlarından ve geliştiricilerden yardım isteyin.
+
+**Tek bir sunuma birden fazla ses dosyası yerleştirebilir miyim?**  
+Evet, ihtiyacınız olduğu kadar çok ses dosyası ekleyebilirsiniz. `add_audio` yöntem.
+
+**Ses dosyamın Aspose.Slides ile uyumlu olduğundan nasıl emin olabilirim?**  
+Uyumluluk için MP3 veya M4A gibi yaygın formatları kullanın.
+
+**Birden fazla ses klibinin aynı anda otomatik olarak kesilmesinin bir yolu var mı?**  
+Ses kareleriniz arasında geçiş yapabilir ve kırpma ayarlarını programlı olarak uygulayabilirsiniz.
+
+**Sunumumu kaydederken bir hatayla karşılaşırsam ne olur?**  
+Kaydetmeden önce dosya yollarını, izinleri kontrol edin ve tüm kaynakların düzgün şekilde kapatıldığından emin olun.
+
+**Aspose.Slides sorunlarıyla ilgili nasıl yardım alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk uzmanlarından ve geliştiricilerden yardım isteyin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referansı için şu adresi ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

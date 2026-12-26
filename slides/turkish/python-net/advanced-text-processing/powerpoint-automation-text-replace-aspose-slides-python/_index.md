@@ -142,20 +142,20 @@ Aspose.Slides'ın multimedya öğeleri ekleme veya sıfırdan programlı sunumla
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
 
-2. **Ücretsiz deneme lisansını ticari amaçlarla kullanabilir miyim?**
-   - Ücretsiz deneme sürümü yalnızca test amaçlıdır; ticari kullanım için lisans satın almanız gerekir.
+**Ücretsiz deneme lisansını ticari amaçlarla kullanabilir miyim?**  
+Ücretsiz deneme sürümü yalnızca test amaçlıdır; ticari kullanım için lisans satın almanız gerekir.
 
-3. **Peki ya metin doğru şekilde değiştirilmezse?**
-   - Arama dizesinin tam olarak eşleştiğinden, büyük/küçük harf duyarlılığı ve boşluklar dahil olmak üzere emin olun.
+**Peki ya metin doğru şekilde değiştirilmezse?**  
+Arama dizesinin tam olarak eşleştiğinden, büyük/küçük harf duyarlılığı ve boşluklar dahil olmak üzere emin olun.
 
-4. **Yazı tiplerini nasıl değiştirebilirim?**
-   - Diğer niteliklerini keşfedin `PortionFormat` beğenmek `font_bold`, `underline_style`.
+**Yazı tiplerini nasıl değiştirebilirim?**  
+Diğer niteliklerini keşfedin `PortionFormat` beğenmek `font_bold`, `underline_style`.
 
-5. **Aspose.Slides için kapsamlı dokümantasyonu nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Slides için kapsamlı dokümantasyonu nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

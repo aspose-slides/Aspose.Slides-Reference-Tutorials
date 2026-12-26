@@ -157,16 +157,21 @@ Aspose.Slides kullanırken en iyi performansı sağlamak için:
 Bu kılavuzu takip ederek, Python için Aspose.Slides kullanarak dinamik halka grafikleri oluşturmayı öğrendiniz. Bu görselleştirmeler, verileri daha sindirilebilir ve ilgi çekici hale getirerek sunumlarınızı geliştirebilir. Grafiklerinizi daha fazla özelleştirmek ve optimize etmek için kütüphanenin özelliklerini keşfetmeye devam edin.
 
 ## SSS Bölümü
-1. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı ücretsiz deneme lisansıyla başlayabilirsiniz.
-2. **Aspose.Slides'ta grafik renklerini nasıl değiştiririm?**
-   - Kullanın `fill_format` Grafik öğeleriniz için istediğiniz rengi ayarlamanızı sağlayan özellik.
-3. **Grafikleri resim olarak dışarı aktarmak mümkün mü?**
-   - Evet, kütüphanenin işleme yeteneklerini kullanarak grafik içeren slaytları resim formatlarına dönüştürebilirsiniz.
-4. **Grafik eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Grafiğinizi kaydetmeye veya görüntülemeye çalışmadan önce tüm veri noktalarının ve kategorilerin doğru şekilde eklendiğinden emin olun.
-5. **Aspose.Slides'ı diğer Python kütüphaneleriyle entegre edebilir miyim?**
-   - Kesinlikle! Gelişmiş veri işleme yetenekleri için Pandas gibi kütüphanelerle birlikte kullanabilirsiniz.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, değerlendirme amaçlı ücretsiz deneme lisansıyla başlayabilirsiniz.
+
+**Aspose.Slides'ta grafik renklerini nasıl değiştiririm?**  
+Kullanın `fill_format` Grafik öğeleriniz için istediğiniz rengi ayarlamanızı sağlayan özellik.
+
+**Grafikleri resim olarak dışarı aktarmak mümkün mü?**  
+Evet, kütüphanenin işleme yeteneklerini kullanarak grafik içeren slaytları resim formatlarına dönüştürebilirsiniz.
+
+**Grafik eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Grafiğinizi kaydetmeye veya görüntülemeye çalışmadan önce tüm veri noktalarının ve kategorilerin doğru şekilde eklendiğinden emin olun.
+
+**Aspose.Slides'ı diğer Python kütüphaneleriyle entegre edebilir miyim?**  
+Kesinlikle! Gelişmiş veri işleme yetenekleri için Pandas gibi kütüphanelerle birlikte kullanabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

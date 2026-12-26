@@ -94,16 +94,22 @@ Durch Befolgen bewährter Methoden können Sie bei der Arbeit mit Aspose.Slides 
 In diesem Tutorial haben wir das Drehen von Diagrammachsentiteln mit Aspose.Slides für Java erläutert. Diese Funktion kann die visuelle Wirkung Ihrer PowerPoint-Präsentationen deutlich verbessern. Weitere Funktionen finden Sie unter [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/).
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Diagrammtypen und -konfigurationen, um neue Möglichkeiten zur Verbesserung Ihrer Präsentationen zu entdecken.
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Java?**
-   - Eine Bibliothek zum Erstellen, Ändern und Konvertieren von PowerPoint-Dateien in Java-Anwendungen.
-2. **Wie drehe ich neben Achsentiteln auch andere Elemente?**
-   - Verwenden Sie ähnliche Textblockformatierungsmethoden für verschiedene Folienobjekte.
-3. **Kann diese Funktionalität mit älteren Versionen von Aspose.Slides verwendet werden?**
-   - Überprüfen Sie, wenn möglich, die Dokumentation auf versionsspezifische Funktionen und Kompatibilität.
-4. **Was passiert, wenn mein Diagramm nach dem Speichern nicht angezeigt wird?**
-   - Stellen Sie sicher, dass alle Ressourcen ordnungsgemäß verwaltet und in Try-Finally-Blöcken gespeichert werden.
-5. **Wie drehe ich horizontale Achsentitel?**
-   - Wenden Sie ähnliche Methoden an auf `HorizontalAxis` Objekt Ihres Diagramms.
+
+**Was ist Aspose.Slides für Java?**  
+Eine Bibliothek zum Erstellen, Ändern und Konvertieren von PowerPoint-Dateien in Java-Anwendungen.
+
+**Wie drehe ich neben Achsentiteln auch andere Elemente?**  
+Verwenden Sie ähnliche Textblockformatierungsmethoden für verschiedene Folienobjekte.
+
+**Kann diese Funktionalität mit älteren Versionen von Aspose.Slides verwendet werden?**  
+Überprüfen Sie, wenn möglich, die Dokumentation auf versionsspezifische Funktionen und Kompatibilität.
+
+**Was passiert, wenn mein Diagramm nach dem Speichern nicht angezeigt wird?**  
+Stellen Sie sicher, dass alle Ressourcen ordnungsgemäß verwaltet und in Try-Finally-Blöcken gespeichert werden.
+
+**Wie drehe ich horizontale Achsentitel?**  
+Wenden Sie ähnliche Methoden an auf `HorizontalAxis` Objekt Ihres Diagramms.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)

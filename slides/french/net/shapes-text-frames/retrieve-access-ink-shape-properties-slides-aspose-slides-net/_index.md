@@ -133,20 +133,21 @@ Dans ce tutoriel, nous avons découvert comment récupérer et accéder aux prop
 Prêt à mettre ces connaissances en pratique ? Essayez d'implémenter la solution dans vos propres projets et découvrez comment elle peut transformer votre flux de travail !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une forme d'encre dans PowerPoint ?**
-   - Une forme d'encre permet aux utilisateurs de dessiner des lignes de forme libre directement sur les diapositives, utiles pour les annotations ou les conceptions créatives.
 
-2. **Comment puis-je m'assurer qu'Aspose.Slides fonctionne correctement avec mon projet .NET ?**
-   - Vérifiez la compatibilité de la version .NET de votre projet et assurez-vous que toutes les dépendances sont installées.
+**Qu'est-ce qu'une forme d'encre dans PowerPoint ?**  
+Une forme d'encre permet aux utilisateurs de dessiner des lignes de forme libre directement sur les diapositives, utiles pour les annotations ou les conceptions créatives.
 
-3. **Puis-je modifier plusieurs formes d'encre à la fois ?**
-   - Oui, en parcourant la collection de formes de la diapositive, vous pouvez appliquer des modifications à chaque objet Ink par programmation.
+**Comment puis-je m'assurer qu'Aspose.Slides fonctionne correctement avec mon projet .NET ?**  
+Vérifiez la compatibilité de la version .NET de votre projet et assurez-vous que toutes les dépendances sont installées.
 
-4. **Que faire si ma présentation ne contient aucune forme d'encre ?**
-   - Assurez-vous que votre présentation inclut au moins une forme d'encre ou ajustez le code pour gérer de tels scénarios avec élégance.
+**Puis-je modifier plusieurs formes d'encre à la fois ?**  
+Oui, en parcourant la collection de formes de la diapositive, vous pouvez appliquer des modifications à chaque objet Ink par programmation.
 
-5. **Comment gérer les licences pour Aspose.Slides dans un environnement de production ?**
-   - Achetez une licence d'abonnement et appliquez-la en utilisant `License.SetLicense()` méthode telle que démontrée précédemment.
+**Que faire si ma présentation ne contient aucune forme d'encre ?**  
+Assurez-vous que votre présentation inclut au moins une forme d'encre ou ajustez le code pour gérer de tels scénarios avec élégance.
+
+**Comment gérer les licences pour Aspose.Slides dans un environnement de production ?**  
+Achetez une licence d'abonnement et appliquez-la en utilisant `License.SetLicense()` méthode telle que démontrée précédemment.
 
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

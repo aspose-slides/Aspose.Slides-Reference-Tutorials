@@ -134,16 +134,20 @@ Készen áll a mélyebb elmélyülésre? Vezesse be ezt a megoldást még ma a p
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a helytelen jelszavakat?**
-   - Győződjön meg a jelszó helyességéről, és próbálja újra. Fontolja meg a hitelesítési hibákhoz kapcsolódó hibakezelés hozzáadását.
-2. **Az Aspose.Slides tud más fájlformátumokat is kezelni?**
-   - Igen, számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeket.
-3. **Van teljesítménybeli különbség a nagyméretű prezentációk esetén?**
-   - A teljesítmény változhat; érdemes lehet optimalizálni a kódot a teljesítményről szóló részben leírtak szerint.
-4. **Milyen gyakori problémák merülhetnek fel védett fájlok megnyitásakor?**
-   - Gyakori problémák lehetnek a helytelen elérési utak vagy jelszavak. A további hibaelhárítás előtt ellenőrizze ezeket.
-5. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Ingyenes próbaverzióval kezdheted, hogy felfedezd az alapvető funkciókat.
+**Hogyan kezeljem a helytelen jelszavakat?**  
+Győződjön meg a jelszó helyességéről, és próbálja újra. Fontolja meg a hitelesítési hibákhoz kapcsolódó hibakezelés hozzáadását.
+
+**Az Aspose.Slides tud más fájlformátumokat is kezelni?**  
+Igen, számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeket.
+
+**Van teljesítménybeli különbség a nagyméretű prezentációk esetén?**  
+A teljesítmény változhat; érdemes lehet optimalizálni a kódot a teljesítményről szóló részben leírtak szerint.
+
+**Milyen gyakori problémák merülhetnek fel védett fájlok megnyitásakor?**  
+Gyakori problémák lehetnek a helytelen elérési utak vagy jelszavak. A további hibaelhárítás előtt ellenőrizze ezeket.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Ingyenes próbaverzióval kezdheted, hogy felfedezd az alapvető funkciókat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

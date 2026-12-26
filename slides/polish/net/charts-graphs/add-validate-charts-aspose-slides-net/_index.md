@@ -169,20 +169,20 @@ Gotowy, aby podnieść poziom swojej prezentacji? Zanurz się w Aspose.Slides dl
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**  
-   Potężna biblioteka umożliwiająca programistom programistyczne manipulowanie prezentacjami PowerPoint w aplikacjach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programistyczne manipulowanie prezentacjami PowerPoint w aplikacjach .NET.
 
-2. **Czy mogę dodać inne typy wykresów za pomocą tej metody?**  
-   Tak! Zastąp `ChartType.ClusteredColumn` z dowolnym innym obsługiwanym typem wykresu, takim jak `Pie`, `Bar`itd.
+**Czy mogę dodać inne typy wykresów za pomocą tej metody?**  
+Tak! Zastąp `ChartType.ClusteredColumn` z dowolnym innym obsługiwanym typem wykresu, takim jak `Pie`, `Bar`itd.
 
-3. **Czy można sprawdzić poprawność tylko wybranych części układu wykresu?**  
-   Ten `ValidateChartLayout()` Metoda ta sprawdza spójność całego układu wykresu, ale można zaimplementować niestandardową walidację, uzyskując dostęp do poszczególnych właściwości.
+**Czy można sprawdzić poprawność tylko wybranych części układu wykresu?**  
+Ten `ValidateChartLayout()` Metoda ta sprawdza spójność całego układu wykresu, ale można zaimplementować niestandardową walidację, uzyskując dostęp do poszczególnych właściwości.
 
-4. **Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
-   Stosuj bloki try-catch przy operacjach zapisywania, aby sprawnie poradzić sobie z potencjalnymi problemami z dostępem do plików lub ich formatem.
+**Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Stosuj bloki try-catch przy operacjach zapisywania, aby sprawnie poradzić sobie z potencjalnymi problemami z dostępem do plików lub ich formatem.
 
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji?**  
-   Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) gdzie znajdziesz kompleksowe przewodniki, odniesienia do interfejsów API i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji?**  
+Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) gdzie znajdziesz kompleksowe przewodniki, odniesienia do interfejsów API i przykłady kodu.
 
 ## Zasoby
 

@@ -166,16 +166,21 @@ Ya domina el control de las anotaciones de tinta durante las exportaciones de PD
 ¿Listo para implementar estas soluciones en tus proyectos? ¡Pruébalas y descubre cómo transforman tu proceso de gestión documental!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo ocultar las anotaciones de tinta al exportar a PDF usando Aspose.Slides para .NET?**
-   - Colocar `HideInk` a la verdad en el `PdfOptions`.
-2. **¿Puedo configurar los ajustes de Operación Raster para objetos de tinta en Aspose.Slides?**
-   - Sí, usa el `InterpretMaskOpAsOpacity` propiedad dentro `InkOptions`.
-3. **¿Cuáles son algunos problemas comunes al exportar presentaciones con Aspose.Slides?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y uso de recursos no optimizado.
-4. **¿Cómo administro la memoria de manera efectiva cuando uso Aspose.Slides para .NET?**
-   - Utilice el `using` Declaración para garantizar la correcta eliminación de los objetos.
-5. **¿Dónde puedo encontrar más información sobre la licencia de Aspose.Slides?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para conocer las opciones de licencia detalladas.
+
+**¿Cómo puedo ocultar las anotaciones de tinta al exportar a PDF usando Aspose.Slides para .NET?**  
+Colocar `HideInk` a la verdad en el `PdfOptions`.
+
+**¿Puedo configurar los ajustes de Operación Raster para objetos de tinta en Aspose.Slides?**  
+Sí, usa el `InterpretMaskOpAsOpacity` propiedad dentro `InkOptions`.
+
+**¿Cuáles son algunos problemas comunes al exportar presentaciones con Aspose.Slides?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y uso de recursos no optimizado.
+
+**¿Cómo administro la memoria de manera efectiva cuando uso Aspose.Slides para .NET?**  
+Utilice el `using` Declaración para garantizar la correcta eliminación de los objetos.
+
+**¿Dónde puedo encontrar más información sobre la licencia de Aspose.Slides?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para conocer las opciones de licencia detalladas.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/slides/net/

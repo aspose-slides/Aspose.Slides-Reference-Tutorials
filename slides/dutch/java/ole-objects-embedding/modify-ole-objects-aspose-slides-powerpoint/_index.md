@@ -163,11 +163,15 @@ In deze tutorial hebben we onderzocht hoe Aspose.Slides voor Java je in staat st
 Overweeg als volgende stap om te experimenteren met verschillende typen ingebedde objecten of deze technieken te integreren in bredere toepassingen. Heeft u vragen? Aarzel dan niet om de Aspose communityforums te raadplegen of de onderstaande aanvullende bronnen te bekijken.
 
 ## FAQ-sectie
-1. **Hoe verwerk ik meerdere OLE-objecten in één dia?**
-   - Herhaal alle vormen en verwerk ze allemaal `OleObjectFrame` afzonderlijk.
-2. **Kan ik bestanden die niet in Excel staan, wijzigen in PowerPoint?**
-   - Ja, Aspose ondersteunt verschillende bestandstypen. Zorg ervoor dat u de juiste verwerkingsmethoden voor uw specifieke formaat gebruikt.
-3. **Wat als mijn presentatie na wijziging niet opent?**
-   - Controleer of alle stromen correct zijn gesloten en of de gegevens correct naar het OLE-object zijn geschreven.
-4. **Zijn er beperkingen aan de bestandsgrootte die ik met deze methode kan wijzigen?**
-   - Hoewel er geen strikte limiet is, moet u ervoor zorgen dat uw systeem voldoende geheugen heeft voor grote bestandsbewerkingen.
+
+**Hoe verwerk ik meerdere OLE-objecten in één dia?**  
+Herhaal alle vormen en verwerk ze allemaal `OleObjectFrame` afzonderlijk.
+
+**Kan ik bestanden die niet in Excel staan, wijzigen in PowerPoint?**  
+Ja, Aspose ondersteunt verschillende bestandstypen. Zorg ervoor dat u de juiste verwerkingsmethoden voor uw specifieke formaat gebruikt.
+
+**Wat als mijn presentatie na wijziging niet opent?**  
+Controleer of alle stromen correct zijn gesloten en of de gegevens correct naar het OLE-object zijn geschreven.
+
+**Zijn er beperkingen aan de bestandsgrootte die ik met deze methode kan wijzigen?**  
+Hoewel er geen strikte limiet is, moet u ervoor zorgen dat uw systeem voldoende geheugen heeft voor grote bestandsbewerkingen.

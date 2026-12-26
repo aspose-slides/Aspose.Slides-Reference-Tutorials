@@ -138,20 +138,20 @@ Vous savez maintenant comment récupérer et manipuler les propriétés d'arriè
 
 ## Section FAQ
 
-1. **Quelle est l’utilité principale de la récupération des propriétés d’arrière-plan des diapositives ?**
-   - Il permet la personnalisation et l'analyse automatisées des styles de présentation.
+**Quelle est l’utilité principale de la récupération des propriétés d’arrière-plan des diapositives ?**  
+Il permet la personnalisation et l'analyse automatisées des styles de présentation.
 
-2. **Puis-je modifier les arrière-plans des diapositives par programmation ?**
-   - Oui, Aspose.Slides fournit des API pour modifier les paramètres d'arrière-plan de manière dynamique.
+**Puis-je modifier les arrière-plans des diapositives par programmation ?**  
+Oui, Aspose.Slides fournit des API pour modifier les paramètres d'arrière-plan de manière dynamique.
 
-3. **Aspose.Slides est-il uniquement destiné aux applications .NET ?**
-   - Non, il prend en charge plusieurs langages, notamment Java, C++, etc.
+**Aspose.Slides est-il uniquement destiné aux applications .NET ?**  
+Non, il prend en charge plusieurs langages, notamment Java, C++, etc.
 
-4. **Comment puis-je gérer les erreurs lors de l’accès aux propriétés des diapositives ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
+**Comment puis-je gérer les erreurs lors de l’accès aux propriétés des diapositives ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
 
-5. **Quelles sont les options de licence pour Aspose.Slides ?**
-   - Les options incluent un essai gratuit, une licence temporaire ou l’achat d’une licence permanente.
+**Quelles sont les options de licence pour Aspose.Slides ?**  
+Les options incluent un essai gratuit, une licence temporaire ou l’achat d’une licence permanente.
 
 ## Ressources
 

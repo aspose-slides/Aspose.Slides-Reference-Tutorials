@@ -153,20 +153,20 @@ Vous avez maintenant découvert comment automatiser la création de répertoires
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.Slides pour .NET ?**
-   - Il est utilisé pour créer, modifier et convertir des présentations PowerPoint par programmation.
+**Quelle est l’utilisation principale d’Aspose.Slides pour .NET ?**  
+Il est utilisé pour créer, modifier et convertir des présentations PowerPoint par programmation.
 
-2. **Comment vérifier si un répertoire existe en C# ?**
-   - Utiliser `Directory.Exists(path)` pour vérifier l'existence d'un répertoire.
+**Comment vérifier si un répertoire existe en C# ?**  
+Utiliser `Directory.Exists(path)` pour vérifier l'existence d'un répertoire.
 
-3. **Puis-je ajouter des formes différentes autres que des rectangles ?**
-   - Oui, Aspose.Slides prend en charge différents types de formes tels que les ellipses et les lignes.
+**Puis-je ajouter des formes différentes autres que des rectangles ?**  
+Oui, Aspose.Slides prend en charge différents types de formes tels que les ellipses et les lignes.
 
-4. **Quelle est la différence entre l’enregistrement de présentations au format PPTX et au format PDF ?**
-   - PPTX conserve les animations et les transitions des diapositives tandis que les PDF sont statiques mais universellement visibles.
+**Quelle est la différence entre l’enregistrement de présentations au format PPTX et au format PDF ?**  
+PPTX conserve les animations et les transitions des diapositives tandis que les PDF sont statiques mais universellement visibles.
 
-5. **Comment gérer la gestion de la mémoire avec Aspose.Slides ?**
-   - Utiliser `using` instructions permettant de supprimer automatiquement les objets lorsqu'ils ne sont plus nécessaires.
+**Comment gérer la gestion de la mémoire avec Aspose.Slides ?**  
+Utiliser `using` instructions permettant de supprimer automatiquement les objets lorsqu'ils ne sont plus nécessaires.
 
 ## Ressources
 

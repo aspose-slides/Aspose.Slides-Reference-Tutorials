@@ -145,16 +145,21 @@ Al trabajar con Aspose.Slides y VBA en .NET:
 Siguiendo esta guía, ha aprendido a agregar macros de VBA a una presentación de PowerPoint con Aspose.Slides para .NET. Esta función puede mejorar considerablemente sus presentaciones y automatizar tareas de forma eficiente. Explore más añadiendo macros complejas o integrándolas con otras API.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes usarlo en modo de evaluación, pero algunas funciones son limitadas.
-2. **¿Qué pasa si el `stdole` ¿La biblioteca no está disponible en mi sistema?**
-   - Asegúrese de que la instalación de Office esté completa y que las rutas a las bibliotecas estén configuradas correctamente.
-3. **¿Cómo manejo los errores durante la ejecución de una macro?**
-   - Utilice bloques try-catch en su código VBA para el manejo de errores.
-4. **¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**
-   - Sí, pero es importante gestionar los recursos y optimizar el rendimiento como se discutió.
-5. **¿Existe un límite en la cantidad de macros que puedo agregar?**
-   - No existe un límite específico, pero siga las mejores prácticas para facilitar el mantenimiento.
+
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes usarlo en modo de evaluación, pero algunas funciones son limitadas.
+
+**¿Qué pasa si el `stdole` ¿La biblioteca no está disponible en mi sistema?**  
+Asegúrese de que la instalación de Office esté completa y que las rutas a las bibliotecas estén configuradas correctamente.
+
+**¿Cómo manejo los errores durante la ejecución de una macro?**  
+Utilice bloques try-catch en su código VBA para el manejo de errores.
+
+**¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**  
+Sí, pero es importante gestionar los recursos y optimizar el rendimiento como se discutió.
+
+**¿Existe un límite en la cantidad de macros que puedo agregar?**  
+No existe un límite específico, pero siga las mejores prácticas para facilitar el mantenimiento.
 
 ## Recursos
 - [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

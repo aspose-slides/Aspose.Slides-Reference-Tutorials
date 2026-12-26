@@ -141,20 +141,20 @@ Pronto para ir mais longe? Explore outros tipos de gráficos ou personalize suas
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca para criar, modificar e converter apresentações do PowerPoint programaticamente.
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca para criar, modificar e converter apresentações do PowerPoint programaticamente.
 
-2. **Como ajusto tamanhos de bolhas além de 150%?**
-   - Ajuste o `bubble_size_scale` propriedade ao valor desejado dentro de limites razoáveis para manter a legibilidade.
+**Como ajusto tamanhos de bolhas além de 150%?**  
+Ajuste o `bubble_size_scale` propriedade ao valor desejado dentro de limites razoáveis para manter a legibilidade.
 
-3. **O Aspose.Slides pode manipular grandes conjuntos de dados com eficiência?**
-   - Sim, com otimização e estrutura adequadas, ele pode gerenciar volumes substanciais de dados de forma eficaz.
+**O Aspose.Slides pode manipular grandes conjuntos de dados com eficiência?**  
+Sim, com otimização e estrutura adequadas, ele pode gerenciar volumes substanciais de dados de forma eficaz.
 
-4. **Onde posso encontrar mais tipos de gráficos suportados pelo Aspose.Slides?**
-   - Consulte o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para uma lista abrangente de opções de gráficos.
+**Onde posso encontrar mais tipos de gráficos suportados pelo Aspose.Slides?**  
+Consulte o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para uma lista abrangente de opções de gráficos.
 
-5. **O que devo fazer se minha apresentação não for salva corretamente?**
-   - Verifique o caminho do arquivo e as permissões e certifique-se de ter o acesso de gravação necessário no seu diretório.
+**O que devo fazer se minha apresentação não for salva corretamente?**  
+Verifique o caminho do arquivo e as permissões e certifique-se de ter o acesso de gravação necessário no seu diretório.
 
 ## Recursos
 

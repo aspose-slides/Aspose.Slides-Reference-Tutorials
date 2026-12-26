@@ -123,16 +123,20 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Hatékony könyvtár PowerPoint-fájlok programozott kezeléséhez.
-2. **Ki tudok vonni hangot egy dián lévő hiperhivatkozásból?**
-   - Csak akkor, ha a hiperhivatkozás hangadatokat tartalmaz.
-3. **Van-e költsége az Aspose.Slides használatának?**
-   - Igen, de elkezdheted egy ingyenes próbaverzióval vagy ideiglenes licenccel.
-4. **Milyen fájlformátumok támogatottak a kibontott hanganyagok mentéséhez?**
-   - Elsősorban MP3; igény szerint konverzióra lehet szükség.
-5. **Ki tudok más médiatípusokat is kinyerni ezzel a módszerrel?**
-   - Ez a módszer kifejezetten a hiperhivatkozásokon keresztül csatolt hanganyagokra vonatkozik.
+**Mi az Aspose.Slides?**  
+Hatékony könyvtár PowerPoint-fájlok programozott kezeléséhez.
+
+**Ki tudok vonni hangot egy dián lévő hiperhivatkozásból?**  
+Csak akkor, ha a hiperhivatkozás hangadatokat tartalmaz.
+
+**Van-e költsége az Aspose.Slides használatának?**  
+Igen, de elkezdheted egy ingyenes próbaverzióval vagy ideiglenes licenccel.
+
+**Milyen fájlformátumok támogatottak a kibontott hanganyagok mentéséhez?**  
+Elsősorban MP3; igény szerint konverzióra lehet szükség.
+
+**Ki tudok más médiatípusokat is kinyerni ezzel a módszerrel?**  
+Ez a módszer kifejezetten a hiperhivatkozásokon keresztül csatolt hanganyagokra vonatkozik.
 
 ## Erőforrás
 

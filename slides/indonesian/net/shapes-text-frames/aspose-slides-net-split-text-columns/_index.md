@@ -112,16 +112,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membagi teks ke dalam 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara membagi teks menjadi lebih dari dua kolom?**
-   - Sesuaikan parameter di dalam `SplitTextByColumns()` untuk menentukan jumlah kolom yang diinginkan.
-2. **Apa yang terjadi jika bentuk saya bukan BentukOtomatis?**
-   - Pastikan Anda mengakses bentuk yang mendukung bingkai teks, seperti `AutoShape`.
-3. **Dapatkah saya menggunakan fitur ini dalam presentasi yang dibuat oleh orang lain?**
-   - Ya, selama Anda memiliki hak untuk mengubah dan menyimpannya.
-4. **Apa saja kesalahan umum saat menggunakan Aspose.Slides untuk .NET?**
-   - Masalah yang sering terjadi adalah hilangnya dependensi atau jalur file yang salah. Pastikan lingkungan Anda telah diatur dengan benar.
-5. **Apakah Aspose.Slides gratis untuk digunakan dalam proyek komersial?**
-   - Meskipun ada uji coba gratis, lisensi diperlukan untuk penggunaan komersial.
+**Bagaimana cara membagi teks menjadi lebih dari dua kolom?**  
+Sesuaikan parameter di dalam `SplitTextByColumns()` untuk menentukan jumlah kolom yang diinginkan.
+
+**Apa yang terjadi jika bentuk saya bukan BentukOtomatis?**  
+Pastikan Anda mengakses bentuk yang mendukung bingkai teks, seperti `AutoShape`.
+
+**Dapatkah saya menggunakan fitur ini dalam presentasi yang dibuat oleh orang lain?**  
+Ya, selama Anda memiliki hak untuk mengubah dan menyimpannya.
+
+**Apa saja kesalahan umum saat menggunakan Aspose.Slides untuk .NET?**  
+Masalah yang sering terjadi adalah hilangnya dependensi atau jalur file yang salah. Pastikan lingkungan Anda telah diatur dengan benar.
+
+**Apakah Aspose.Slides gratis untuk digunakan dalam proyek komersial?**  
+Meskipun ada uji coba gratis, lisensi diperlukan untuk penggunaan komersial.
 
 ## Sumber daya
 

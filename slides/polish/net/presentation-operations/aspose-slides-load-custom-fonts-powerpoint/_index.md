@@ -148,16 +148,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ładować prezen
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli moje czcionki się nie ładują?**
-   - Sprawdź ścieżki plików i upewnij się, że tablice bajtów są prawidłowo załadowane.
-2. **Czy mogę używać tego w aplikacjach internetowych?**
-   - Tak, ale upewnij się, że pliki czcionek są dostępne w środowisku Twojego serwera.
-3. **Jak rozwiązać problemy z licencją?**
-   - Zobacz Aspose'a [dokumentacja licencyjna](https://purchase.aspose.com/buy) po pomoc.
-4. **Czy liczba czcionek, które mogę załadować, jest ograniczona?**
-   - Nie ma wyraźnego limitu, ale wydajność może się zmniejszyć przy zbyt dużej liczbie czcionek.
-5. **Czy tę metodę można stosować w innych aplikacjach .NET?**
-   - Oczywiście, można to zastosować w różnych projektach .NET.
+**Co zrobić, jeśli moje czcionki się nie ładują?**  
+Sprawdź ścieżki plików i upewnij się, że tablice bajtów są prawidłowo załadowane.
+
+**Czy mogę używać tego w aplikacjach internetowych?**  
+Tak, ale upewnij się, że pliki czcionek są dostępne w środowisku Twojego serwera.
+
+**Jak rozwiązać problemy z licencją?**  
+Zobacz Aspose'a [dokumentacja licencyjna](https://purchase.aspose.com/buy) po pomoc.
+
+**Czy liczba czcionek, które mogę załadować, jest ograniczona?**  
+Nie ma wyraźnego limitu, ale wydajność może się zmniejszyć przy zbyt dużej liczbie czcionek.
+
+**Czy tę metodę można stosować w innych aplikacjach .NET?**  
+Oczywiście, można to zastosować w różnych projektach .NET.
 
 ## Zasoby
 

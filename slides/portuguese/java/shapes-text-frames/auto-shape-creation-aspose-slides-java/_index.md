@@ -162,20 +162,20 @@ Agora você aprendeu a criar e formatar AutoFormas em Java usando o Aspose.Slide
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para avaliar todos os recursos.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para avaliar todos os recursos.
 
-2. **Como formato texto em uma AutoForma?**
-   - Usar `IPortion` objetos e configurar propriedades como `FillFormat`, `Color`, etc.
+**Como formato texto em uma AutoForma?**  
+Usar `IPortion` objetos e configurar propriedades como `FillFormat`, `Color`, etc.
 
-3. **É possível acessar todos os slides de uma apresentação?**
-   - Com certeza, use o `getSlides()` método para iterar em cada slide.
+**É possível acessar todos os slides de uma apresentação?**  
+Com certeza, use o `getSlides()` método para iterar em cada slide.
 
-4. **Quais são os tipos de ajuste automático de texto suportados?**
-   - As opções incluem `Shape`, `Text` (ajusta o tamanho da fonte) e `None`.
+**Quais são os tipos de ajuste automático de texto suportados?**  
+As opções incluem `Shape`, `Text` (ajusta o tamanho da fonte) e `None`.
 
-5. **Como posso integrar o Aspose.Slides com outros aplicativos?**
-   - Use a compatibilidade da API Java do Aspose para se conectar com bancos de dados, serviços web ou sistemas de arquivos.
+**Como posso integrar o Aspose.Slides com outros aplicativos?**  
+Use a compatibilidade da API Java do Aspose para se conectar com bancos de dados, serviços web ou sistemas de arquivos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -140,16 +140,21 @@ Posiadasz teraz wiedzę, aby zautomatyzować manipulacje wykresami PowerPoint pr
 W celu dalszej eksploracji rozważ integrację dodatkowych funkcji, takich jak dodawanie nowych wykresów lub manipulowanie innymi elementami slajdów. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby rozszerzyć swoje możliwości.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka .NET do programowej obsługi prezentacji PowerPoint, obsługująca funkcje ładowania, edycji i zapisywania.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz pobrać wersję próbną, aby przetestować jej możliwości przed zakupem.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Skoncentruj się na dostępie i modyfikowaniu tylko niezbędnych części prezentacji, aby zoptymalizować jej wydajność.
-4. **Czy można dodawać nowe wykresy za pomocą Aspose.Slides?**
-   - Oczywiście, możesz tworzyć i wstawiać nowe wykresy do slajdów programowo.
-5. **Jakie są najczęstsze problemy występujące podczas edycji danych wykresu?**
-   - Upewnij się, że zastosowano prawidłowe indeksy slajdów i typy kształtów; nieprawidłowe indeksowanie często prowadzi do błędów.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka .NET do programowej obsługi prezentacji PowerPoint, obsługująca funkcje ładowania, edycji i zapisywania.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz pobrać wersję próbną, aby przetestować jej możliwości przed zakupem.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Skoncentruj się na dostępie i modyfikowaniu tylko niezbędnych części prezentacji, aby zoptymalizować jej wydajność.
+
+**Czy można dodawać nowe wykresy za pomocą Aspose.Slides?**  
+Oczywiście, możesz tworzyć i wstawiać nowe wykresy do slajdów programowo.
+
+**Jakie są najczęstsze problemy występujące podczas edycji danych wykresu?**  
+Upewnij się, że zastosowano prawidłowe indeksy slajdów i typy kształtów; nieprawidłowe indeksowanie często prowadzi do błędów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

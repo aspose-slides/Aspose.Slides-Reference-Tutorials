@@ -146,16 +146,20 @@ Zachęcamy do wdrożenia tych technik w swoich projektach i zapoznania się z da
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że czcionki zostaną usunięte prawidłowo?**
-   Po wykonaniu sprawdź usunięcie, sprawdzając listę osadzonych czcionek `remove_embedded_font()`.
-2. **Czy tę metodę można stosować również do plików PDF?**
-   Tak, Aspose.Slides obsługuje podobne operacje na dokumentach PDF, choć mogą być wymagane dodatkowe czynności.
-3. **Co zrobić, jeśli podczas usuwania czcionki wystąpią błędy?**
-   Sprawdź, czy plik prezentacji nie jest uszkodzony i czy masz uprawnienia do jego modyfikacji.
-4. **Czy istnieje ograniczenie liczby czcionek, które mogę osadzić?**
-   Chociaż Aspose.Slides nie narzuca ścisłych ograniczeń, osadzanie zbyt wielu czcionek może mieć wpływ na wydajność i zwiększyć rozmiar pliku.
-5. **Jak rozwiązywać problemy z renderowaniem czcionek?**
-   Sprawdź dostępność aktualizacji w bibliotece Aspose.Slides i zajrzyj na fora wsparcia, aby uzyskać szczegółowe wskazówki.
+**Jak mogę mieć pewność, że czcionki zostaną usunięte prawidłowo?**  
+Po wykonaniu sprawdź usunięcie, sprawdzając listę osadzonych czcionek `remove_embedded_font()`.
+
+**Czy tę metodę można stosować również do plików PDF?**  
+Tak, Aspose.Slides obsługuje podobne operacje na dokumentach PDF, choć mogą być wymagane dodatkowe czynności.
+
+**Co zrobić, jeśli podczas usuwania czcionki wystąpią błędy?**  
+Sprawdź, czy plik prezentacji nie jest uszkodzony i czy masz uprawnienia do jego modyfikacji.
+
+**Czy istnieje ograniczenie liczby czcionek, które mogę osadzić?**  
+Chociaż Aspose.Slides nie narzuca ścisłych ograniczeń, osadzanie zbyt wielu czcionek może mieć wpływ na wydajność i zwiększyć rozmiar pliku.
+
+**Jak rozwiązywać problemy z renderowaniem czcionek?**  
+Sprawdź dostępność aktualizacji w bibliotece Aspose.Slides i zajrzyj na fora wsparcia, aby uzyskać szczegółowe wskazówki.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Python .NET](https://reference.aspose.com/slides/python-net/)

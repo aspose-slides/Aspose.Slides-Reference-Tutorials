@@ -151,16 +151,20 @@ Je hebt nu geleerd hoe je PowerPoint-dia-notities naar PDF's kunt converteren me
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote PowerPoint-bestanden?**
-   - Gebruik batchverwerking en optimaliseer het geheugengebruik zoals beschreven in het gedeelte Prestatieoverwegingen.
-2. **Kan Aspose.Slides dia's zonder notities naar PDF converteren?**
-   - Ja, u kunt presentaties opslaan zonder notitie-indelingen op te geven als deze niet nodig zijn.
-3. **Wat is het verschil tussen `BottomFull` en andere nootposities?**
-   - `BottomFull` plaatst de volledige notitiesectie onder elke dia in de PDF.
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor uitgebreid gebruik hebt u een licentie nodig.
-5. **Hoe kan ik veelvoorkomende problemen met Aspose.Slides oplossen?**
-   - Raadpleeg de [Aspose Forums](https://forum.aspose.com/c/slides/11) en documentatie voor ondersteuning.
+**Hoe ga ik om met grote PowerPoint-bestanden?**  
+Gebruik batchverwerking en optimaliseer het geheugengebruik zoals beschreven in het gedeelte Prestatieoverwegingen.
+
+**Kan Aspose.Slides dia's zonder notities naar PDF converteren?**  
+Ja, u kunt presentaties opslaan zonder notitie-indelingen op te geven als deze niet nodig zijn.
+
+**Wat is het verschil tussen `BottomFull` en andere nootposities?**  
+`BottomFull` plaatst de volledige notitiesectie onder elke dia in de PDF.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor uitgebreid gebruik hebt u een licentie nodig.
+
+**Hoe kan ik veelvoorkomende problemen met Aspose.Slides oplossen?**  
+Raadpleeg de [Aspose Forums](https://forum.aspose.com/c/slides/11) en documentatie voor ondersteuning.
 
 ## Bronnen
 

@@ -172,16 +172,20 @@ Bereit zum Ausprobieren? Tauchen Sie ein in die Dokumentation unter [Aspose-Doku
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Präsentationen in Java zu erstellen, zu ändern und zu konvertieren.
-2. **Wie gehe ich mit Fehlern beim Erstellen von Verzeichnissen um?**
-   - Überprüfen Sie den Rückgabewert von `mkdirs()` und implementieren Sie bei Bedarf eine Fehlerbehandlungslogik.
-3. **Kann ich außer Rechtecken auch andere Formen hinzufügen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formtypen wie Kreise, Linien und mehr.
-4. **Ist für die Nutzung von Aspose.Slides für Java eine Lizenz erforderlich?**
-   - Sie können zwar mit einer kostenlosen Testversion beginnen, für die uneingeschränkte Nutzung in der Produktion ist jedoch eine Lizenz erforderlich.
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) und durchsuchen Sie ihre Support-Foren nach zusätzlicher Hilfe.
+**Was ist Aspose.Slides für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Präsentationen in Java zu erstellen, zu ändern und zu konvertieren.
+
+**Wie gehe ich mit Fehlern beim Erstellen von Verzeichnissen um?**  
+Überprüfen Sie den Rückgabewert von `mkdirs()` und implementieren Sie bei Bedarf eine Fehlerbehandlungslogik.
+
+**Kann ich außer Rechtecken auch andere Formen hinzufügen?**  
+Ja, Aspose.Slides unterstützt verschiedene Formtypen wie Kreise, Linien und mehr.
+
+**Ist für die Nutzung von Aspose.Slides für Java eine Lizenz erforderlich?**  
+Sie können zwar mit einer kostenlosen Testversion beginnen, für die uneingeschränkte Nutzung in der Produktion ist jedoch eine Lizenz erforderlich.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Slides?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) und durchsuchen Sie ihre Support-Foren nach zusätzlicher Hilfe.
 
 ## Ressourcen
 

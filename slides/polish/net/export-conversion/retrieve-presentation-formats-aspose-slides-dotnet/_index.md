@@ -153,20 +153,20 @@ Teraz wiesz, jak używać Aspose.Slides dla .NET do pobierania formatu pliku dok
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for .NET?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint, oferująca takie możliwości, jak czytanie, pisanie i konwertowanie plików.
+**Do czego służy Aspose.Slides for .NET?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint, oferująca takie możliwości, jak czytanie, pisanie i konwertowanie plików.
 
-2. **Jak obsługiwać nieobsługiwane formaty w Aspose.Slides?**
-   - Użyj `LoadFormat.Unknown` umożliwia zarządzanie i rejestrowanie plików, które nie odpowiadają rozpoznawanym formatom.
+**Jak obsługiwać nieobsługiwane formaty w Aspose.Slides?**  
+Użyj `LoadFormat.Unknown` umożliwia zarządzanie i rejestrowanie plików, które nie odpowiadają rozpoznawanym formatom.
 
-3. **Czy Aspose.Slides umożliwia konwersję formatów prezentacji?**
-   - Tak, obsługuje konwersję pomiędzy różnymi formatami, np. PPTX na PDF i odwrotnie.
+**Czy Aspose.Slides umożliwia konwersję formatów prezentacji?**  
+Tak, obsługuje konwersję pomiędzy różnymi formatami, np. PPTX na PDF i odwrotnie.
 
-4. **Co powinienem zrobić, jeśli wystąpią problemy z wydajnością?**
-   - Zoptymalizuj swój kod, efektywnie zarządzając zasobami i stosując wydajne techniki obsługi danych udostępniane przez bibliotekę.
+**Co powinienem zrobić, jeśli wystąpią problemy z wydajnością?**  
+Zoptymalizuj swój kod, efektywnie zarządzając zasobami i stosując wydajne techniki obsługi danych udostępniane przez bibliotekę.
 
-5. **W jaki sposób mogę rozszerzyć tę funkcję o inne typy plików?**
-   - Zapoznaj się z dokumentacją Aspose.Slides, aby dowiedzieć się, jak obsługiwać dodatkowe formaty i integrować bardziej zaawansowane funkcje w swojej aplikacji.
+**W jaki sposób mogę rozszerzyć tę funkcję o inne typy plików?**  
+Zapoznaj się z dokumentacją Aspose.Slides, aby dowiedzieć się, jak obsługiwać dodatkowe formaty i integrować bardziej zaawansowane funkcje w swojej aplikacji.
 
 ## Zasoby
 

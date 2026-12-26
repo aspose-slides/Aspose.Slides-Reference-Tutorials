@@ -131,20 +131,20 @@ Jelajahi lebih banyak fitur Aspose.Slides atau integrasikan fungsionalitas ini k
 
 ## Bagian FAQ
 
-1. **Apa itu SVG dan mengapa menggunakannya dalam presentasi?**
-   - SVG adalah singkatan dari Scalable Vector Graphics, ideal untuk grafis web berkualitas tinggi karena skalabilitasnya tanpa kehilangan kualitas.
+**Apa itu SVG dan mengapa menggunakannya dalam presentasi?**  
+SVG adalah singkatan dari Scalable Vector Graphics, ideal untuk grafis web berkualitas tinggi karena skalabilitasnya tanpa kehilangan kualitas.
 
-2. **Bagaimana cara menangani beberapa slide yang ditampilkan sekaligus?**
-   - Gunakan loop untuk mengulang setiap slide dalam presentasi Anda, terapkan hal yang sama `SVGOptions`.
+**Bagaimana cara menangani beberapa slide yang ditampilkan sekaligus?**  
+Gunakan loop untuk mengulang setiap slide dalam presentasi Anda, terapkan hal yang sama `SVGOptions`.
 
-3. **Bisakah saya mengubah properti bentuk lainnya selama konversi SVG?**
-   - Aspose.Slides menyediakan opsi luas untuk menyesuaikan bentuk di luar sekadar ukuran bingkai dan rotasi.
+**Bisakah saya mengubah properti bentuk lainnya selama konversi SVG?**  
+Aspose.Slides menyediakan opsi luas untuk menyesuaikan bentuk di luar sekadar ukuran bingkai dan rotasi.
 
-4. **Apa saja masalah umum saat merender SVG dengan Aspose.Slides?**
-   - Masalah umum meliputi jalur file yang salah atau jenis bentuk yang tidak didukung. Pastikan kode Anda menanganinya dengan baik.
+**Apa saja masalah umum saat merender SVG dengan Aspose.Slides?**  
+Masalah umum meliputi jalur file yang salah atau jenis bentuk yang tidak didukung. Pastikan kode Anda menanganinya dengan baik.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan presentasi besar?**
-   - Optimalkan dengan memproses slide secara bertahap dan pastikan manajemen memori yang efisien melalui pembuangan objek yang tepat.
+**Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan presentasi besar?**  
+Optimalkan dengan memproses slide secara bertahap dan pastikan manajemen memori yang efisien melalui pembuangan objek yang tepat.
 
 ## Sumber daya
 

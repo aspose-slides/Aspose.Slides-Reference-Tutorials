@@ -131,16 +131,20 @@ Opanowując kontrolę nad tuszem za pomocą Aspose.Slides dla Pythona, możesz z
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że obiekty atramentowe będą zawsze ukryte podczas eksportowania?**
-   - Ustawić `pdf_options.ink_options.hide_ink` Do `True`.
-2. **Czy mogę używać operacji ROP bez wyświetlania obiektów atramentowych?**
-   - Nie, operacje ROP można stosować tylko przy wyświetlaniu obiektów atramentowych.
-3. **Co zrobić, gdy eksportowanie pliku PDF jest powolne lub wykorzystuje zbyt dużo pamięci?**
-   - Zoptymalizuj swój kod, dzieląc duże pliki na segmenty i dostosowując ustawienia eksportu.
-4. **Czy korzystanie z funkcji Aspose.Slides wiąże się z kosztami licencyjnymi?**
-   - Tak, po okresie próbnym będziesz musiał zakupić licencję, aby uzyskać dostęp do pełnego zakresu funkcji.
-5. **Gdzie mogę znaleźć więcej materiałów o integracji Aspose.Slides z Pythonem?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i fora wsparcia.
+**Jak mogę mieć pewność, że obiekty atramentowe będą zawsze ukryte podczas eksportowania?**  
+Ustawić `pdf_options.ink_options.hide_ink` Do `True`.
+
+**Czy mogę używać operacji ROP bez wyświetlania obiektów atramentowych?**  
+Nie, operacje ROP można stosować tylko przy wyświetlaniu obiektów atramentowych.
+
+**Co zrobić, gdy eksportowanie pliku PDF jest powolne lub wykorzystuje zbyt dużo pamięci?**  
+Zoptymalizuj swój kod, dzieląc duże pliki na segmenty i dostosowując ustawienia eksportu.
+
+**Czy korzystanie z funkcji Aspose.Slides wiąże się z kosztami licencyjnymi?**  
+Tak, po okresie próbnym będziesz musiał zakupić licencję, aby uzyskać dostęp do pełnego zakresu funkcji.
+
+**Gdzie mogę znaleźć więcej materiałów o integracji Aspose.Slides z Pythonem?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i fora wsparcia.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/python-net/)

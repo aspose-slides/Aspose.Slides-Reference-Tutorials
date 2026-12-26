@@ -147,20 +147,21 @@ Dieses Tutorial behandelte das Entfernen von Notizen aus allen Folien mit Aspose
 Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Projekt und steigern Sie so die Effizienz!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Es handelt sich um eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert bearbeiten können und die Funktionen wie das Entfernen von Notizen bietet.
 
-2. **Kann ich diese Funktion bei großen Präsentationen verwenden?**
-   - Ja, achten Sie jedoch auf die Speichernutzung und ziehen Sie in Erwägung, Folien bei Bedarf in Stapeln zu verarbeiten.
+**Was ist Aspose.Slides für .NET?**  
+Es handelt sich um eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert bearbeiten können und die Funktionen wie das Entfernen von Notizen bietet.
 
-3. **Wie gehe ich mit Fehlern um, wenn auf einigen Folien keine Notizen vorhanden sind?**
-   - Um Ausnahmen zu vermeiden, prüft der Code, ob Notizen vorhanden sind, bevor er versucht, sie zu entfernen.
+**Kann ich diese Funktion bei großen Präsentationen verwenden?**  
+Ja, achten Sie jedoch auf die Speichernutzung und ziehen Sie in Erwägung, Folien bei Bedarf in Stapeln zu verarbeiten.
 
-4. **Wo finde ich weitere Informationen zu Aspose.Slides .NET?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und API-Referenzen.
+**Wie gehe ich mit Fehlern um, wenn auf einigen Folien keine Notizen vorhanden sind?**  
+Um Ausnahmen zu vermeiden, prüft der Code, ob Notizen vorhanden sind, bevor er versucht, sie zu entfernen.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Hilfe finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/slides/11) oder konsultieren Sie die Dokumentation.
+**Wo finde ich weitere Informationen zu Aspose.Slides .NET?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und API-Referenzen.
+
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Hilfe finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/slides/11) oder konsultieren Sie die Dokumentation.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Funktionen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).

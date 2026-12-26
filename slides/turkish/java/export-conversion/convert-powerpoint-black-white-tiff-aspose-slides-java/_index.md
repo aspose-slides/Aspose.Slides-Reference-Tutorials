@@ -155,16 +155,21 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarını siyah beyaz TIFF gör
 Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Birden fazla slaydı aynı anda dönüştürebilir miyim?**
-   Evet, sunuyu kaydederken slayt numaralarının dizisini belirtin.
-2. **CCITT4 sıkıştırması nedir?**
-   Monokrom resimler için ideal olan kayıpsız bir sıkıştırma yöntemidir.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   Toplu olarak işlemeyi ve kaynakları derhal serbest bırakmayı düşünün `dispose()`.
-4. **Aspose.Slides tarafından desteklenen başka resim formatları var mı?**
-   Evet, JPEG, PNG, BMP gibi çeşitli formatları destekler.
-5. **Çıktı dosyası çok büyükse ne olur?**
-   Boyutu yönetmek için sıkıştırma ayarlarını düzenleyin veya tek tek slaytları ayrı ayrı dönüştürün.
+
+**Birden fazla slaydı aynı anda dönüştürebilir miyim?**  
+Evet, sunuyu kaydederken slayt numaralarının dizisini belirtin.
+
+**CCITT4 sıkıştırması nedir?**  
+Monokrom resimler için ideal olan kayıpsız bir sıkıştırma yöntemidir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Toplu olarak işlemeyi ve kaynakları derhal serbest bırakmayı düşünün `dispose()`.
+
+**Aspose.Slides tarafından desteklenen başka resim formatları var mı?**  
+Evet, JPEG, PNG, BMP gibi çeşitli formatları destekler.
+
+**Çıktı dosyası çok büyükse ne olur?**  
+Boyutu yönetmek için sıkıştırma ayarlarını düzenleyin veya tek tek slaytları ayrı ayrı dönüştürün.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

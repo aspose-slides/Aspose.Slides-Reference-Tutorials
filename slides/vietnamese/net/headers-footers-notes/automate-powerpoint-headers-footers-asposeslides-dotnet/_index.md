@@ -108,16 +108,22 @@ Bây giờ bạn đã biết cách tự động quản lý tiêu đề, chân tr
 - Thử nghiệm nhiều cấu hình khác nhau để phù hợp với nhu cầu cụ thể của bạn.
 Hãy thoải mái áp dụng những kỹ thuật này vào dự án tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tùy chỉnh văn bản chân trang cho từng trang chiếu?**
-   - Bạn có thể truy cập `HeaderFooterManager` cho từng trang chiếu riêng biệt và thiết lập văn bản tùy chỉnh cho phù hợp.
-2. **Có thể thêm tiêu đề một cách động được không?**
-   - Có, hãy sử dụng Aspose.Slides để thao tác nội dung tiêu đề theo chương trình dựa trên logic của bạn.
-3. **Giấy phép tạm thời là gì?**
-   - Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng của Aspose.Slides cho mục đích thử nghiệm mà không có giới hạn đánh giá.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ của Aspose và tối ưu hóa việc sử dụng tài nguyên bằng cách sắp xếp các đối tượng một cách hợp lý.
-5. **Có thể áp dụng số trang chiếu chỉ cho một số trang chiếu cụ thể không?**
-   - Có, thiết lập có chọn lọc khả năng hiển thị số trang chiếu trên mỗi trang chiếu bằng cách sử dụng `HeaderFooterManager`.
+
+**Làm thế nào để tùy chỉnh văn bản chân trang cho từng trang chiếu?**  
+Bạn có thể truy cập `HeaderFooterManager` cho từng trang chiếu riêng biệt và thiết lập văn bản tùy chỉnh cho phù hợp.
+
+**Có thể thêm tiêu đề một cách động được không?**  
+Có, hãy sử dụng Aspose.Slides để thao tác nội dung tiêu đề theo chương trình dựa trên logic của bạn.
+
+**Giấy phép tạm thời là gì?**  
+Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng của Aspose.Slides cho mục đích thử nghiệm mà không có giới hạn đánh giá.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ của Aspose và tối ưu hóa việc sử dụng tài nguyên bằng cách sắp xếp các đối tượng một cách hợp lý.
+
+**Có thể áp dụng số trang chiếu chỉ cho một số trang chiếu cụ thể không?**  
+Có, thiết lập có chọn lọc khả năng hiển thị số trang chiếu trên mỗi trang chiếu bằng cách sử dụng `HeaderFooterManager`.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/net/)

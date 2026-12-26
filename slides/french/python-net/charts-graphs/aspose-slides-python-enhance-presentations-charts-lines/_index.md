@@ -161,16 +161,21 @@ Dans ce tutoriel, nous avons expliqué comment ajouter des graphiques et des lig
 **Appel à l'action :** Essayez de mettre en œuvre ces solutions dans votre prochaine présentation de projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque qui permet la manipulation programmatique des présentations PowerPoint.
-2. **Comment puis-je démarrer avec une licence temporaire ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'essai gratuite.
-3. **Aspose.Slides peut-il gérer de grands ensembles de données dans des graphiques ?**
-   - Oui, mais assurez-vous d’optimiser la gestion des données pour une efficacité optimale des performances.
-4. **Quels types de formes puis-je ajouter à mes graphiques ?**
-   - Outre les lignes, vous pouvez ajouter des rectangles, des ellipses et d’autres types de formes prédéfinis.
-5. **Comment résoudre les problèmes de rendu des graphiques ?**
-   - Assurez-vous que toutes les dépendances sont correctement installées et vérifiez le [Forums Aspose](https://forum.aspose.com/c/slides/11) pour des problèmes similaires.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque qui permet la manipulation programmatique des présentations PowerPoint.
+
+**Comment puis-je démarrer avec une licence temporaire ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'essai gratuite.
+
+**Aspose.Slides peut-il gérer de grands ensembles de données dans des graphiques ?**  
+Oui, mais assurez-vous d’optimiser la gestion des données pour une efficacité optimale des performances.
+
+**Quels types de formes puis-je ajouter à mes graphiques ?**  
+Outre les lignes, vous pouvez ajouter des rectangles, des ellipses et d’autres types de formes prédéfinis.
+
+**Comment résoudre les problèmes de rendu des graphiques ?**  
+Assurez-vous que toutes les dépendances sont correctement installées et vérifiez le [Forums Aspose](https://forum.aspose.com/c/slides/11) pour des problèmes similaires.
 
 ## Ressources
 - **Documentation:** Pour des références API détaillées, visitez [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/).

@@ -162,16 +162,21 @@ Erwägen Sie die Erkundung zusätzlicher Funktionen von Aspose.Slides, wie etwa 
 Wir ermutigen Sie, mit diesen Funktionen zu experimentieren und sie in Ihre Projekte zu integrieren!
 
 ## FAQ-Bereich
-1. **Wie stelle ich für jede Zelle eine andere Rahmenfarbe ein?**
-   - Ändern Sie die `setCellBorder` Methode zum Anwenden eindeutiger Farben pro Zelle.
-2. **Kann ich nicht benachbarte Zellen zusammenführen?**
-   - Derzeit unterstützt Aspose.Slides nur das Zusammenführen benachbarter Zellen.
-3. **Ist es möglich, einer Folie mehr als eine Tabelle hinzuzufügen?**
-   - Ja, wiederholen Sie einfach den Vorgang des Hinzufügens von Tabellen mit `addTable`.
-4. **Was ist, wenn meine Präsentation mehrere Folien hat?**
-   - Greifen Sie über den Index auf jede Folie zu, indem Sie `get_Item(index)`.
-5. **Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihre Speicherlogik, um potenzielle Fehler elegant zu bewältigen.
+
+**Wie stelle ich für jede Zelle eine andere Rahmenfarbe ein?**  
+Ändern Sie die `setCellBorder` Methode zum Anwenden eindeutiger Farben pro Zelle.
+
+**Kann ich nicht benachbarte Zellen zusammenführen?**  
+Derzeit unterstützt Aspose.Slides nur das Zusammenführen benachbarter Zellen.
+
+**Ist es möglich, einer Folie mehr als eine Tabelle hinzuzufügen?**  
+Ja, wiederholen Sie einfach den Vorgang des Hinzufügens von Tabellen mit `addTable`.
+
+**Was ist, wenn meine Präsentation mehrere Folien hat?**  
+Greifen Sie über den Index auf jede Folie zu, indem Sie `get_Item(index)`.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre Speicherlogik, um potenzielle Fehler elegant zu bewältigen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für Java-Referenz](https://reference.aspose.com/slides/java/)

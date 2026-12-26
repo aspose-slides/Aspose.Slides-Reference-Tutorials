@@ -145,20 +145,20 @@ Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya daha fazla ür
 
 ## SSS Bölümü
 
-1. **Özel belge özellikleri nelerdir?**
-   Özel özellikler, bir sunum dosyasında ek verileri depolamanıza olanak tanır.
-   
-2. **Sunumumdaki tüm özel özellikleri nasıl listeleyebilirim?**
-   Kullanmak `IDocumentProperties` ve koleksiyonunda şu yöntemlerle döngü oluşturur: `GetCustomPropertyName`.
+**Özel belge özellikleri nelerdir?**  
+Özel özellikler, bir sunum dosyasında ek verileri depolamanıza olanak tanır.
 
-3. **Aspose.Slides for .NET'i birden fazla platformda kullanabilir miyim?**
-   Evet, Windows, Linux ve macOS'u destekliyor.
+**Sunumumdaki tüm özel özellikleri nasıl listeleyebilirim?**  
+Kullanmak `IDocumentProperties` ve koleksiyonunda şu yöntemlerle döngü oluşturur: `GetCustomPropertyName`.
 
-4. **Çok sayıda özel özellik kullanmanın bir performans maliyeti var mıdır?**
-   Yönetilebilir olsa da, aşırı kullanım performansı etkileyebilir; bunları konuyla ilgili ve öz tutun.
+**Aspose.Slides for .NET'i birden fazla platformda kullanabilir miyim?**  
+Evet, Windows, Linux ve macOS'u destekliyor.
 
-5. **Özel belge özelliklerinde hangi tür verileri depolayabilirim?**
-   Tam sayılar, dizeler, tarihler ve Boole değerleri de dahil olmak üzere çeşitli türleri depolayabilirsiniz.
+**Çok sayıda özel özellik kullanmanın bir performans maliyeti var mıdır?**  
+Yönetilebilir olsa da, aşırı kullanım performansı etkileyebilir; bunları konuyla ilgili ve öz tutun.
+
+**Özel belge özelliklerinde hangi tür verileri depolayabilirim?**  
+Tam sayılar, dizeler, tarihler ve Boole değerleri de dahil olmak üzere çeşitli türleri depolayabilirsiniz.
 
 ## Kaynaklar
 

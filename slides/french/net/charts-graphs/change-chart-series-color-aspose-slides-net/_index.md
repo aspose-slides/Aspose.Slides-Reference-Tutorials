@@ -140,16 +140,20 @@ Les prochaines étapes incluent l’exploration d’autres personnalisations de 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides dans un projet .NET Core ?**
-   - Utilisez le `dotnet add package` commande comme indiqué précédemment pour l'intégrer de manière transparente.
-2. **Puis-je modifier les couleurs de plusieurs points de données à la fois ?**
-   - Oui, parcourez vos points de données et appliquez les modifications dans cette boucle.
-3. **Existe-t-il une limite au nombre de graphiques que je peux modifier dans une présentation ?**
-   - Il n’existe aucune limite inhérente, mais les performances peuvent varier avec des présentations très volumineuses.
-4. **Comment puis-je annuler les modifications si la couleur ne semble pas correcte ?**
-   - Rechargez simplement votre fichier d'origine et réappliquez les modifications nécessaires.
-5. **Quelles autres fonctionnalités propose Aspose.Slides ?**
-   - Il prend en charge une large gamme de fonctionnalités, notamment la manipulation de diapositives, la mise en forme de texte et la gestion des médias.
+**Comment installer Aspose.Slides dans un projet .NET Core ?**  
+Utilisez le `dotnet add package` commande comme indiqué précédemment pour l'intégrer de manière transparente.
+
+**Puis-je modifier les couleurs de plusieurs points de données à la fois ?**  
+Oui, parcourez vos points de données et appliquez les modifications dans cette boucle.
+
+**Existe-t-il une limite au nombre de graphiques que je peux modifier dans une présentation ?**  
+Il n’existe aucune limite inhérente, mais les performances peuvent varier avec des présentations très volumineuses.
+
+**Comment puis-je annuler les modifications si la couleur ne semble pas correcte ?**  
+Rechargez simplement votre fichier d'origine et réappliquez les modifications nécessaires.
+
+**Quelles autres fonctionnalités propose Aspose.Slides ?**  
+Il prend en charge une large gamme de fonctionnalités, notamment la manipulation de diapositives, la mise en forme de texte et la gestion des médias.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

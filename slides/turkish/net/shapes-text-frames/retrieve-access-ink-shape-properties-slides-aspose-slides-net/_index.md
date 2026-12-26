@@ -133,20 +133,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki Ink �
 Bu bilgiyi uygulamaya koymaya hazır mısınız? Çözümü kendi projelerinizde uygulamaya çalışın ve iş akışınızı nasıl dönüştürebileceğini görün!
 
 ## SSS Bölümü
-1. **PowerPoint'te Mürekkep şekli nedir?**
-   - Mürekkep şekli, kullanıcıların slaytlar üzerine doğrudan serbest biçimli çizgiler çizmesine olanak tanır; bu, açıklamalar veya yaratıcı tasarımlar için kullanışlıdır.
 
-2. **Aspose.Slides'ın .NET projemle doğru şekilde çalışmasını nasıl sağlayabilirim?**
-   - Projenizin .NET sürüm uyumluluğunu doğrulayın ve tüm bağımlılıkların yüklendiğinden emin olun.
+**PowerPoint'te Mürekkep şekli nedir?**  
+Mürekkep şekli, kullanıcıların slaytlar üzerine doğrudan serbest biçimli çizgiler çizmesine olanak tanır; bu, açıklamalar veya yaratıcı tasarımlar için kullanışlıdır.
 
-3. **Birden fazla Ink şeklini aynı anda değiştirebilir miyim?**
-   - Evet, slaydın şekil koleksiyonunda yineleme yaparak, her Ink nesnesine programlı olarak değişiklikler uygulayabilirsiniz.
+**Aspose.Slides'ın .NET projemle doğru şekilde çalışmasını nasıl sağlayabilirim?**  
+Projenizin .NET sürüm uyumluluğunu doğrulayın ve tüm bağımlılıkların yüklendiğinden emin olun.
 
-4. **Sunumumda hiçbir Mürekkep şekli yoksa ne olur?**
-   - Sunumunuzun en azından bir Ink şekli içerdiğinden emin olun veya kodu bu tür senaryoları zarif bir şekilde ele alacak şekilde ayarlayın.
+**Birden fazla Ink şeklini aynı anda değiştirebilir miyim?**  
+Evet, slaydın şekil koleksiyonunda yineleme yaparak, her Ink nesnesine programlı olarak değişiklikler uygulayabilirsiniz.
 
-5. **Üretim ortamında Aspose.Slides için lisanslamayı nasıl hallederim?**
-   - Bir abonelik lisansı satın alın ve bunu kullanarak uygulayın `License.SetLicense()` Yöntem daha önce gösterildiği gibidir.
+**Sunumumda hiçbir Mürekkep şekli yoksa ne olur?**  
+Sunumunuzun en azından bir Ink şekli içerdiğinden emin olun veya kodu bu tür senaryoları zarif bir şekilde ele alacak şekilde ayarlayın.
+
+**Üretim ortamında Aspose.Slides için lisanslamayı nasıl hallederim?**  
+Bir abonelik lisansı satın alın ve bunu kullanarak uygulayın `License.SetLicense()` Yöntem daha önce gösterildiği gibidir.
 
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

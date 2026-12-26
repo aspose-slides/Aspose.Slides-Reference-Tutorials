@@ -155,20 +155,20 @@ Bạn đã sẵn sàng đưa trò chơi thuyết trình của mình lên một t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có thể thay đổi màu chữ của nút SmartArt?**
-   - Sử dụng `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` để điều chỉnh màu chữ.
+**Làm thế nào để tôi có thể thay đổi màu chữ của nút SmartArt?**  
+Sử dụng `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` để điều chỉnh màu chữ.
 
-2. **Một số bố cục SmartArt phổ biến có sẵn trong Aspose.Slides cho .NET là gì?**
-   - Các bố cục phổ biến bao gồm Phân cấp, Quy trình, Chu kỳ, Ma trận và Kim tự tháp.
+**Một số bố cục SmartArt phổ biến có sẵn trong Aspose.Slides cho .NET là gì?**  
+Các bố cục phổ biến bao gồm Phân cấp, Quy trình, Chu kỳ, Ma trận và Kim tự tháp.
 
-3. **Tôi có thể thêm hình ảnh vào các nút SmartArt không?**
-   - Có, sử dụng `Shapes.AddPictureFrame()` trong nút để chèn hình ảnh.
+**Tôi có thể thêm hình ảnh vào các nút SmartArt không?**  
+Có, sử dụng `Shapes.AddPictureFrame()` trong nút để chèn hình ảnh.
 
-4. **Làm thế nào để khắc phục lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo tất cả các đối tượng được khởi tạo và hủy bỏ đúng cách trước khi lưu.
+**Làm thế nào để khắc phục lỗi khi lưu bài thuyết trình?**  
+Đảm bảo tất cả các đối tượng được khởi tạo và hủy bỏ đúng cách trước khi lưu.
 
-5. **Aspose.Slides cho .NET có phù hợp cho các bài thuyết trình quy mô lớn không?**
-   - Hoàn toàn đúng, nó được thiết kế để xử lý các bài thuyết trình phức tạp một cách hiệu quả với các tính năng mạnh mẽ.
+**Aspose.Slides cho .NET có phù hợp cho các bài thuyết trình quy mô lớn không?**  
+Hoàn toàn đúng, nó được thiết kế để xử lý các bài thuyết trình phức tạp một cách hiệu quả với các tính năng mạnh mẽ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

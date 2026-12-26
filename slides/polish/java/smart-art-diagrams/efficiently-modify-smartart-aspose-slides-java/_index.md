@@ -173,20 +173,20 @@ Gotowy wdrożyć te rozwiązania w swoich projektach? Wypróbuj Aspose.Slides fo
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Java?**
-   - Aspose.Slides for Java to biblioteka umożliwiająca programistom programistyczne tworzenie, modyfikowanie i zapisywanie prezentacji PowerPoint.
+**Do czego służy Aspose.Slides for Java?**  
+Aspose.Slides for Java to biblioteka umożliwiająca programistom programistyczne tworzenie, modyfikowanie i zapisywanie prezentacji PowerPoint.
 
-2. **Jak rozpoznawać kształty SmartArt na slajdach?**
-   - Przechodź przez kształty slajdu za pomocą `slide.getShapes()` i sprawdź, czy każdy kształt jest wystąpieniem `ISmartArt`.
+**Jak rozpoznawać kształty SmartArt na slajdach?**  
+Przechodź przez kształty slajdu za pomocą `slide.getShapes()` i sprawdź, czy każdy kształt jest wystąpieniem `ISmartArt`.
 
-3. **Czy mogę zmienić właściwości węzła SmartArt, takie jak kolor lub tekst?**
-   - Tak, Aspose.Slides udostępnia metody umożliwiające modyfikację różnych aspektów węzłów SmartArt, w tym ich wyglądu i zawartości.
+**Czy mogę zmienić właściwości węzła SmartArt, takie jak kolor lub tekst?**  
+Tak, Aspose.Slides udostępnia metody umożliwiające modyfikację różnych aspektów węzłów SmartArt, w tym ich wyglądu i zawartości.
 
-4. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**
-   - Sprawdź, czy określono prawidłową ścieżkę do katalogu wyjściowego i czy aplikacja ma uprawnienia do zapisu w tej lokalizacji.
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Sprawdź, czy określono prawidłową ścieżkę do katalogu wyjściowego i czy aplikacja ma uprawnienia do zapisu w tej lokalizacji.
 
-5. **Jak mogę zoptymalizować wydajność przetwarzania dużych prezentacji?**
-   - Pozbyć się `Presentation` obiektów, gdy tylko nie są już potrzebne, a następnie profiluj kod w celu znalezienia i rozwiązania wszelkich problemów z efektywnością.
+**Jak mogę zoptymalizować wydajność przetwarzania dużych prezentacji?**  
+Pozbyć się `Presentation` obiektów, gdy tylko nie są już potrzebne, a następnie profiluj kod w celu znalezienia i rozwiązania wszelkich problemów z efektywnością.
 
 ## Zasoby
 

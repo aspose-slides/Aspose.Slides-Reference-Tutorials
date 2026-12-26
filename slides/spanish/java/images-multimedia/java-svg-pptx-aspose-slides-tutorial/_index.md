@@ -152,16 +152,21 @@ Siguiendo esta guía, has aprendido a integrar imágenes SVG sin problemas en tu
 **Próximos pasos:** Experimente con diferentes diseños SVG, explore transiciones de diapositivas o profundice en la documentación de la API de Aspose para obtener técnicas avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos SVG grandes?**
-   - Optimice el contenido SVG eliminando los metadatos innecesarios antes de incrustarlo.
-2. **¿Puedo agregar varias imágenes SVG a una sola diapositiva?**
-   - Sí, crear por separado `ISvgImage` objetos y uso `addPictureFrame` para cada uno.
-3. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de tener la ruta de archivo y los permisos correctos y verifique si hay excepciones durante el proceso de guardado.
-4. **¿Existen limitaciones para los archivos SVG en PPTX?**
-   - Si bien Aspose.Slides admite muchas funciones SVG, es posible que algunas animaciones complejas no se representen como se espera.
-5. **¿Cómo puedo obtener una licencia para una funcionalidad completa?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) o solicitar una licencia temporal para probar todas las capacidades.
+
+**¿Cómo manejo archivos SVG grandes?**  
+Optimice el contenido SVG eliminando los metadatos innecesarios antes de incrustarlo.
+
+**¿Puedo agregar varias imágenes SVG a una sola diapositiva?**  
+Sí, crear por separado `ISvgImage` objetos y uso `addPictureFrame` para cada uno.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de tener la ruta de archivo y los permisos correctos y verifique si hay excepciones durante el proceso de guardado.
+
+**¿Existen limitaciones para los archivos SVG en PPTX?**  
+Si bien Aspose.Slides admite muchas funciones SVG, es posible que algunas animaciones complejas no se representen como se espera.
+
+**¿Cómo puedo obtener una licencia para una funcionalidad completa?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) o solicitar una licencia temporal para probar todas las capacidades.
 
 ## Recursos
 - Documentación: [Referencia de la API de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

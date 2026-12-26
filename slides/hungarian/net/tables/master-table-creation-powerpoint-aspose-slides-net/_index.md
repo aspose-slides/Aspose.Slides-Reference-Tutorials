@@ -185,16 +185,20 @@ Készen állsz a továbblépésre? Próbáld ki ezeket a funkciókat a következ
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagy asztalokat?**
-   - Optimalizálja a memóriahasználatot a nem szükséges objektumok eltávolításával.
-2. **Használható az Aspose.Slides PowerPoint fájlok kötegelt feldolgozására?**
-   - Igen, támogatja több fájl programozott feldolgozását.
-3. **Mi van, ha a prezentációmnak a szokásos beállításokon kívüli speciális formázásra van szüksége?**
-   - Az Aspose.Slides széleskörű testreszabási lehetőségeket kínál az API-ján keresztül.
-4. **Az Aspose.Slides támogatja a PPTX-en kívül más fájlformátumokat is?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például PDF-et és TIFF-et.
-5. **Hogyan oldhatom meg a táblázatkezelés során felmerülő problémákat?**
-   - Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/) megoldásokért, vagy tegye fel kérdéseit.
+**Hogyan kezeljem hatékonyan a nagy asztalokat?**  
+Optimalizálja a memóriahasználatot a nem szükséges objektumok eltávolításával.
+
+**Használható az Aspose.Slides PowerPoint fájlok kötegelt feldolgozására?**  
+Igen, támogatja több fájl programozott feldolgozását.
+
+**Mi van, ha a prezentációmnak a szokásos beállításokon kívüli speciális formázásra van szüksége?**  
+Az Aspose.Slides széleskörű testreszabási lehetőségeket kínál az API-ján keresztül.
+
+**Az Aspose.Slides támogatja a PPTX-en kívül más fájlformátumokat is?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például PDF-et és TIFF-et.
+
+**Hogyan oldhatom meg a táblázatkezelés során felmerülő problémákat?**  
+Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/) megoldásokért, vagy tegye fel kérdéseit.
 
 ## Erőforrás
 - [Hivatalos Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -88,16 +88,22 @@ Vous avez appris à créer une forme SmartArt avec Aspose.Slides pour Python, su
 Prêt à améliorer vos diapositives ? Créez des présentations captivantes dès aujourd'hui !
 ## Section FAQ
 ### Questions fréquentes sur l'utilisation d'Aspose.Slides pour Python
-1. **Comment installer Aspose.Slides sur mon système ?**
-   - Utilisez la commande pip : `pip install aspose.slides`.
-2. **Quelles sont les mises en page SmartArt courantes disponibles dans Aspose.Slides ?**
-   - Les plus populaires incluent la liste de blocage de base, le flux de processus et la hiérarchie.
-3. **Puis-je modifier des fichiers PowerPoint existants avec cette bibliothèque ?**
-   - Oui, vous pouvez ouvrir, modifier et enregistrer des présentations à l’aide d’Aspose.Slides.
-4. **Que dois-je faire si mon installation échoue ?**
-   - Vérifiez la compatibilité de l'environnement Python et assurez-vous que pip est mis à jour.
-5. **Comment obtenir une licence temporaire pour des fonctionnalités étendues ?**
-   - Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) postuler.
+
+**Comment installer Aspose.Slides sur mon système ?**  
+Utilisez la commande pip : `pip install aspose.slides`.
+
+**Quelles sont les mises en page SmartArt courantes disponibles dans Aspose.Slides ?**  
+Les plus populaires incluent la liste de blocage de base, le flux de processus et la hiérarchie.
+
+**Puis-je modifier des fichiers PowerPoint existants avec cette bibliothèque ?**  
+Oui, vous pouvez ouvrir, modifier et enregistrer des présentations à l’aide d’Aspose.Slides.
+
+**Que dois-je faire si mon installation échoue ?**  
+Vérifiez la compatibilité de l'environnement Python et assurez-vous que pip est mis à jour.
+
+**Comment obtenir une licence temporaire pour des fonctionnalités étendues ?**  
+Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) postuler.
+
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
 - **Télécharger Aspose.Slides**:Accédez à la dernière version de [Sorties d'Aspose](https://releases.aspose.com/slides/python-net/).

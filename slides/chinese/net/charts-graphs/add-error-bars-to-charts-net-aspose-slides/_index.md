@@ -134,16 +134,21 @@ presentation.Save(dataDir + "ErrorBars_out.pptx");
 - 将此功能集成到更大的项目中以动态增强数据呈现。
 
 ## 常见问题解答部分
-1. **Aspose.Slides for .NET 用于什么？**
-   - 它是一个功能强大的库，用于以编程方式创建和操作 PowerPoint 演示文稿。
-2. **如何应用不同类型的误差线？**
-   - 您可以设置 `ValueType` 根据您的数据要求设置为固定或百分比。
-3. **我可以在 Aspose.Slides 中为所有图表类型添加误差线吗？**
-   - 误差线通常支持折线图、散点图和气泡图。
-4. **如果我的误差线没有出现，我该怎么办？**
-   - 确保 `IsVisible` 设置为 true 并检查您的系列数据路径。
-5. **我如何获得有关 Aspose.Slides 问题的帮助？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
+
+**Aspose.Slides for .NET 用于什么？**  
+它是一个功能强大的库，用于以编程方式创建和操作 PowerPoint 演示文稿。
+
+**如何应用不同类型的误差线？**  
+您可以设置 `ValueType` 根据您的数据要求设置为固定或百分比。
+
+**我可以在 Aspose.Slides 中为所有图表类型添加误差线吗？**  
+误差线通常支持折线图、散点图和气泡图。
+
+**如果我的误差线没有出现，我该怎么办？**  
+确保 `IsVisible` 设置为 true 并检查您的系列数据路径。
+
+**我如何获得有关 Aspose.Slides 问题的帮助？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
 
 ## 资源
 - **文档：** 探索更多 [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

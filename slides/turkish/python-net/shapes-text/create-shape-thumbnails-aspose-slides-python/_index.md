@@ -138,16 +138,20 @@ Kendi şekil küçük resimlerinizi oluşturmaya hazır mısınız? Bu çözüm�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, kendi sitelerinde bulunan geçici lisans veya deneme sürümüyle başlayabilirsiniz. [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfa.
-2. **Çok slaytlı sunumları nasıl yaparım?**
-   - Döngüden geç `presentation.slides` ve aynı mantığı gerektiği gibi her slayta uygulayın.
-3. **Diğer dosya formatlarından resim çıkarmak mümkün müdür?**
-   - Aspose.Slides, PPT, PPTX ve ODP dahil olmak üzere çeşitli formatları destekler. Giriş dosyanızı buna göre ayarlayın.
-4. **Ya şeklim bir resim içermiyorsa?**
-   - Hedef şeklin görüntü çıkarma işlemiyle uyumlu olduğundan emin olun veya kodunuzu bu tür durumları zarif bir şekilde ele alacak şekilde değiştirin.
-5. **Aspose.Slides'ı bir web uygulamasına entegre edebilir miyim?**
-   - Kesinlikle! Aspose.Slides, dinamik sunum işleme ve oluşturma için web uygulamalarına entegre edilebilir.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, kendi sitelerinde bulunan geçici lisans veya deneme sürümüyle başlayabilirsiniz. [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfa.
+
+**Çok slaytlı sunumları nasıl yaparım?**  
+Döngüden geç `presentation.slides` ve aynı mantığı gerektiği gibi her slayta uygulayın.
+
+**Diğer dosya formatlarından resim çıkarmak mümkün müdür?**  
+Aspose.Slides, PPT, PPTX ve ODP dahil olmak üzere çeşitli formatları destekler. Giriş dosyanızı buna göre ayarlayın.
+
+**Ya şeklim bir resim içermiyorsa?**  
+Hedef şeklin görüntü çıkarma işlemiyle uyumlu olduğundan emin olun veya kodunuzu bu tür durumları zarif bir şekilde ele alacak şekilde değiştirin.
+
+**Aspose.Slides'ı bir web uygulamasına entegre edebilir miyim?**  
+Kesinlikle! Aspose.Slides, dinamik sunum işleme ve oluşturma için web uygulamalarına entegre edilebilir.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

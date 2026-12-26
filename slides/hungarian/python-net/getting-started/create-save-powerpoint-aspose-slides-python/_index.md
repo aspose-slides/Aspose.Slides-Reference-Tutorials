@@ -136,20 +136,20 @@ Javasoljuk, hogy próbálja ki az ebben az útmutatóban tárgyalt megvalósít�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
 
-2. **Menthetek prezentációkat PPTX-től eltérő formátumban streamek használatával?**
-   - Igen, adja meg a kívánt formátumot `SaveFormat` híváskor `save()`.
+**Menthetek prezentációkat PPTX-től eltérő formátumban streamek használatával?**  
+Igen, adja meg a kívánt formátumot `SaveFormat` híváskor `save()`.
 
-3. **Milyen gyakori problémák vannak az Aspose.Slides for Python használatával?**
-   - Gyakran előfordulnak telepítési vagy licencelési problémák; győződjön meg arról, hogy a telepítési és licencszerzési lépéseket megfelelően követte.
+**Milyen gyakori problémák vannak az Aspose.Slides for Python használatával?**  
+Gyakran előfordulnak telepítési vagy licencelési problémák; győződjön meg arról, hogy a telepítési és licencszerzési lépéseket megfelelően követte.
 
-4. **Lehetséges multimédiás elemeket hozzáadni ezzel a módszerrel?**
-   - Igen, programozottan is hozzáadhat képeket, hang- és videokereteket.
+**Lehetséges multimédiás elemeket hozzáadni ezzel a módszerrel?**  
+Igen, programozottan is hozzáadhat képeket, hang- és videokereteket.
 
-5. **Hol találok további forrásokat az Aspose.Slides for Pythonhoz?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Slides for Pythonhoz?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

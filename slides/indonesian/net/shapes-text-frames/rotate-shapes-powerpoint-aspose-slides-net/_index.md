@@ -134,20 +134,20 @@ Langkah berikutnya termasuk menyelami lebih dalam fitur-fitur Aspose.Slides yang
 
 ## Bagian FAQ
 
-1. **Bisakah saya memutar bentuk selain persegi panjang?**
-   Ya, terapkan logika rotasi yang sama ke bentuk otomatis apa pun yang didukung oleh Aspose.Slides.
+**Bisakah saya memutar bentuk selain persegi panjang?**  
+Ya, terapkan logika rotasi yang sama ke bentuk otomatis apa pun yang didukung oleh Aspose.Slides.
 
-2. **Bagaimana jika berkas presentasi saya tidak tersimpan dengan benar?**
-   Pastikan Anda `dataDir` jalurnya benar dan dapat diakses.
+**Bagaimana jika berkas presentasi saya tidak tersimpan dengan benar?**  
+Pastikan Anda `dataDir` jalurnya benar dan dapat diakses.
 
-3. **Bagaimana cara memutar bentuk ke sudut yang sembarangan?**
-   Mengatur `Rotation` properti ke nilai yang diinginkan dalam derajat.
+**Bagaimana cara memutar bentuk ke sudut yang sembarangan?**  
+Mengatur `Rotation` properti ke nilai yang diinginkan dalam derajat.
 
-4. **Apakah Aspose.Slides untuk .NET cocok untuk presentasi besar?**
-   Ya, tetapi pertimbangkan teknik pengoptimalan kinerja yang disebutkan sebelumnya.
+**Apakah Aspose.Slides untuk .NET cocok untuk presentasi besar?**  
+Ya, tetapi pertimbangkan teknik pengoptimalan kinerja yang disebutkan sebelumnya.
 
-5. **Apa sajakah alternatif untuk Aspose.Slides?**
-   Pustaka seperti OpenXML SDK atau Microsoft Interop juga dapat memanipulasi file PowerPoint dengan pendekatan dan pengaturan yang berbeda.
+**Apa sajakah alternatif untuk Aspose.Slides?**  
+Pustaka seperti OpenXML SDK atau Microsoft Interop juga dapat memanipulasi file PowerPoint dengan pendekatan dan pengaturan yang berbeda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

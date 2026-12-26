@@ -129,16 +129,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn có thể chuyển
 - Tích hợp các bài thuyết trình đã chuyển đổi vào hệ thống hiện có.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục lỗi đường dẫn tệp?**
-   - Đảm bảo đường dẫn chính xác và có thể truy cập được từ môi trường thời gian chạy của ứng dụng.
-2. **Nếu đầu ra HTML của tôi không có ghi chú thì sao?**
-   - Xác minh `htmlOpt.HtmlFormatter` được thiết lập để bao gồm cấu trúc tài liệu có ghi chú.
-3. **Tôi có thể chuyển đổi hàng loạt bài thuyết trình không?**
-   - Có, hãy sử dụng vòng lặp hoặc xử lý hàng loạt để tăng hiệu quả.
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí; để sử dụng lâu dài, bạn phải mua giấy phép hoặc giấy phép tạm thời.
-5. **Những vấn đề hiệu suất thường gặp với các bài thuyết trình lớn là gì?**
-   - Quản lý bộ nhớ và thời gian xử lý có thể là một thách thức; hãy tối ưu hóa tài nguyên và cân nhắc các phương pháp không đồng bộ.
+
+**Làm thế nào để khắc phục lỗi đường dẫn tệp?**  
+Đảm bảo đường dẫn chính xác và có thể truy cập được từ môi trường thời gian chạy của ứng dụng.
+
+**Nếu đầu ra HTML của tôi không có ghi chú thì sao?**  
+Xác minh `htmlOpt.HtmlFormatter` được thiết lập để bao gồm cấu trúc tài liệu có ghi chú.
+
+**Tôi có thể chuyển đổi hàng loạt bài thuyết trình không?**  
+Có, hãy sử dụng vòng lặp hoặc xử lý hàng loạt để tăng hiệu quả.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí; để sử dụng lâu dài, bạn phải mua giấy phép hoặc giấy phép tạm thời.
+
+**Những vấn đề hiệu suất thường gặp với các bài thuyết trình lớn là gì?**  
+Quản lý bộ nhớ và thời gian xử lý có thể là một thách thức; hãy tối ưu hóa tài nguyên và cân nhắc các phương pháp không đồng bộ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

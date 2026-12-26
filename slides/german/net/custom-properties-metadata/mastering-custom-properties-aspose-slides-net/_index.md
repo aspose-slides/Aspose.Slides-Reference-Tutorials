@@ -145,20 +145,20 @@ Erwägen Sie, erweiterte Funktionen von Aspose.Slides zu erkunden oder diese Fun
 
 ## FAQ-Bereich
 
-1. **Was sind benutzerdefinierte Dokumenteigenschaften?**
-   Mit benutzerdefinierten Eigenschaften können Sie zusätzliche Daten in einer Präsentationsdatei speichern.
-   
-2. **Wie kann ich alle benutzerdefinierten Eigenschaften in meiner Präsentation auflisten?**
-   Verwenden `IDocumentProperties` und durchlaufen die Sammlung mit Methoden wie `GetCustomPropertyName`.
+**Was sind benutzerdefinierte Dokumenteigenschaften?**  
+Mit benutzerdefinierten Eigenschaften können Sie zusätzliche Daten in einer Präsentationsdatei speichern.
 
-3. **Kann ich Aspose.Slides für .NET auf mehreren Plattformen verwenden?**
-   Ja, es unterstützt Windows, Linux und macOS.
+**Wie kann ich alle benutzerdefinierten Eigenschaften in meiner Präsentation auflisten?**  
+Verwenden `IDocumentProperties` und durchlaufen die Sammlung mit Methoden wie `GetCustomPropertyName`.
 
-4. **Ist die Verwendung vieler benutzerdefinierter Eigenschaften mit Leistungseinbußen verbunden?**
-   Obwohl dies beherrschbar ist, kann übermäßiger Gebrauch die Leistung beeinträchtigen. Halten Sie die Elemente relevant und prägnant.
+**Kann ich Aspose.Slides für .NET auf mehreren Plattformen verwenden?**  
+Ja, es unterstützt Windows, Linux und macOS.
 
-5. **Welche Datentypen kann ich in benutzerdefinierten Dokumenteigenschaften speichern?**
-   Sie können verschiedene Typen speichern, darunter Ganzzahlen, Zeichenfolgen, Datumsangaben und Boolesche Werte.
+**Ist die Verwendung vieler benutzerdefinierter Eigenschaften mit Leistungseinbußen verbunden?**  
+Obwohl dies beherrschbar ist, kann übermäßiger Gebrauch die Leistung beeinträchtigen. Halten Sie die Elemente relevant und prägnant.
+
+**Welche Datentypen kann ich in benutzerdefinierten Dokumenteigenschaften speichern?**  
+Sie können verschiedene Typen speichern, darunter Ganzzahlen, Zeichenfolgen, Datumsangaben und Boolesche Werte.
 
 ## Ressourcen
 

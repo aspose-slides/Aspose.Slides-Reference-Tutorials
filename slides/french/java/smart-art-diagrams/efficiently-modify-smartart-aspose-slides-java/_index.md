@@ -173,20 +173,20 @@ Prêt à implémenter ces solutions dans vos propres projets ? Essayez Aspose.S
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Java ?**
-   - Aspose.Slides pour Java est une bibliothèque qui permet aux développeurs de créer, modifier et enregistrer par programmation des présentations PowerPoint.
+**À quoi sert Aspose.Slides pour Java ?**  
+Aspose.Slides pour Java est une bibliothèque qui permet aux développeurs de créer, modifier et enregistrer par programmation des présentations PowerPoint.
 
-2. **Comment identifier les formes SmartArt dans mes diapositives ?**
-   - Parcourez les formes de la diapositive en utilisant `slide.getShapes()` et vérifiez si chaque forme est une instance de `ISmartArt`.
+**Comment identifier les formes SmartArt dans mes diapositives ?**  
+Parcourez les formes de la diapositive en utilisant `slide.getShapes()` et vérifiez si chaque forme est une instance de `ISmartArt`.
 
-3. **Puis-je modifier les propriétés du nœud SmartArt comme la couleur ou le texte ?**
-   - Oui, Aspose.Slides fournit des méthodes pour modifier divers aspects des nœuds SmartArt, y compris leur apparence et leur contenu.
+**Puis-je modifier les propriétés du nœud SmartArt comme la couleur ou le texte ?**  
+Oui, Aspose.Slides fournit des méthodes pour modifier divers aspects des nœuds SmartArt, y compris leur apparence et leur contenu.
 
-4. **Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous d’avoir spécifié le chemin correct pour votre répertoire de sortie et que votre application dispose des autorisations d’écriture sur cet emplacement.
+**Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous d’avoir spécifié le chemin correct pour votre répertoire de sortie et que votre application dispose des autorisations d’écriture sur cet emplacement.
 
-5. **Comment puis-je optimiser les performances lors du traitement de présentations volumineuses ?**
-   - Jeter `Presentation` objets dès qu'ils ne sont plus nécessaires et profilez votre code pour trouver et corriger toute inefficacité.
+**Comment puis-je optimiser les performances lors du traitement de présentations volumineuses ?**  
+Jeter `Presentation` objets dès qu'ils ne sont plus nécessaires et profilez votre code pour trouver et corriger toute inefficacité.
 
 ## Ressources
 

@@ -149,20 +149,21 @@ In questo tutorial, abbiamo illustrato il processo di allineamento del testo nel
 Pronti a implementarlo nei vostri progetti? Esplorate le risorse qui sotto e iniziate a sperimentare con l'allineamento del testo oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso allineare al centro il testo orizzontalmente e verticalmente?**
-   Utilizzo `TextAnchorType.Center` per il centraggio orizzontale e `TextVerticalType.Vertical270` per il posizionamento verticale.
 
-2. **Aspose.Slides può manipolare presentazioni esistenti?**
-   Sì, puoi caricare una presentazione esistente e modificarla a seconda delle tue esigenze.
+**Come posso allineare al centro il testo orizzontalmente e verticalmente?**  
+Utilizzo `TextAnchorType.Center` per il centraggio orizzontale e `TextVerticalType.Vertical270` per il posizionamento verticale.
 
-3. **Quali sono i principali vantaggi dell'utilizzo di Aspose.Slides rispetto alla manipolazione nativa di PowerPoint?**
-   Aspose.Slides offre controllo programmatico, semplificando l'automazione di attività ripetitive e l'integrazione con altri sistemi.
+**Aspose.Slides può manipolare presentazioni esistenti?**  
+Sì, puoi caricare una presentazione esistente e modificarla a seconda delle tue esigenze.
 
-4. **C'è una differenza di prestazioni tra i metodi di allineamento del testo in Aspose.Slides?**
-   L'allineamento del testo è ottimizzato all'interno della libreria; tuttavia, è sempre consigliabile testarlo nei casi d'uso specifici per garantirne l'efficienza.
+**Quali sono i principali vantaggi dell'utilizzo di Aspose.Slides rispetto alla manipolazione nativa di PowerPoint?**  
+Aspose.Slides offre controllo programmatico, semplificando l'automazione di attività ripetitive e l'integrazione con altri sistemi.
 
-5. **Posso ruotare il testo in qualsiasi angolazione utilizzando Aspose.Slides?**
-   SÌ, `TextVerticalType` supporta vari angoli di rotazione, incluso Vertical270 per l'allineamento verticale.
+**C'è una differenza di prestazioni tra i metodi di allineamento del testo in Aspose.Slides?**  
+L'allineamento del testo è ottimizzato all'interno della libreria; tuttavia, è sempre consigliabile testarlo nei casi d'uso specifici per garantirne l'efficienza.
+
+**Posso ruotare il testo in qualsiasi angolazione utilizzando Aspose.Slides?**  
+SÌ, `TextVerticalType` supporta vari angoli di rotazione, incluso Vertical270 per l'allineamento verticale.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

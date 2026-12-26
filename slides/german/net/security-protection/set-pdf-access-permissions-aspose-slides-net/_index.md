@@ -134,16 +134,20 @@ In dieser Anleitung erfahren Sie, wie Sie Zugriffsberechtigungen für eine PDF-D
 
 ## FAQ-Bereich
 
-1. **Kann ich für ein PDF mehrere Passwörter festlegen?**
-   - Nein, Aspose.Slides unterstützt ein Benutzerkennwort zum Öffnen des Dokuments.
-2. **Wie ändere ich Berechtigungen, nachdem sie festgelegt wurden?**
-   - Speichern Sie die Präsentation erneut mit aktualisierten `PdfOptions`.
-3. **Ist es möglich, alle Zugriffsbeschränkungen vollständig aufzuheben?**
-   - Ja, durch die Einstellung `pdfOptions.AccessPermissions` auf 0.
-4. **Was passiert, wenn mein PDF trotz Einschränkungen noch gedruckt wird?**
-   - Stellen Sie sicher, dass Ihr PDF-Viewer diese Berechtigungseinstellungen unterstützt und durchsetzt.
-5. **Kann ich diese Funktion auf vorhandene PDFs anwenden?**
-   - In diesem Tutorial geht es darum, aus Präsentationen neue PDF-Dateien zu erstellen. Zum Bearbeiten vorhandener PDF-Dateien ist Aspose.PDF für .NET erforderlich.
+**Kann ich für ein PDF mehrere Passwörter festlegen?**  
+Nein, Aspose.Slides unterstützt ein Benutzerkennwort zum Öffnen des Dokuments.
+
+**Wie ändere ich Berechtigungen, nachdem sie festgelegt wurden?**  
+Speichern Sie die Präsentation erneut mit aktualisierten `PdfOptions`.
+
+**Ist es möglich, alle Zugriffsbeschränkungen vollständig aufzuheben?**  
+Ja, durch die Einstellung `pdfOptions.AccessPermissions` auf 0.
+
+**Was passiert, wenn mein PDF trotz Einschränkungen noch gedruckt wird?**  
+Stellen Sie sicher, dass Ihr PDF-Viewer diese Berechtigungseinstellungen unterstützt und durchsetzt.
+
+**Kann ich diese Funktion auf vorhandene PDFs anwenden?**  
+In diesem Tutorial geht es darum, aus Präsentationen neue PDF-Dateien zu erstellen. Zum Bearbeiten vorhandener PDF-Dateien ist Aspose.PDF für .NET erforderlich.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

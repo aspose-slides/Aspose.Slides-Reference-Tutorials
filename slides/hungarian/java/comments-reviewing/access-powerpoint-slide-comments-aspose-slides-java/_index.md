@@ -148,16 +148,21 @@ A PowerPoint diákhoz fűzött megjegyzések elérése az Aspose.Slides for Java
 Az Aspose.Slides további felfedezéséhez érdemes lehet kipróbálni más funkciókat is, például a diák manipulálását vagy a prezentációk különböző formátumokba konvertálását.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint fájlok programozott kezeléséhez Java nyelven.
-2. **Hozzáférhetek több diáról származó megjegyzésekhez egyszerre?**
-   - Igen, menj végig az összes szerzőn és a hozzájuk tartozó megjegyzéseken a teljes prezentációban.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Ártalmatlanítsa `Presentation` objektumokat azonnal, és szükség esetén fontolja meg a diák darabokban történő feldolgozását.
-4. **Lehetséges módosítani a diákhoz fűzött megjegyzéseket az Aspose.Slides segítségével?**
-   - Jelenleg hozzáférhetsz a megjegyzésekhez, de közvetlenül nem módosíthatod őket. A diákat azonban frissített tartalommal újra létrehozhatod.
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint fájlok programozott kezeléséhez Java nyelven.
+
+**Hozzáférhetek több diáról származó megjegyzésekhez egyszerre?**  
+Igen, menj végig az összes szerzőn és a hozzájuk tartozó megjegyzéseken a teljes prezentációban.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Ártalmatlanítsa `Presentation` objektumokat azonnal, és szükség esetén fontolja meg a diák darabokban történő feldolgozását.
+
+**Lehetséges módosítani a diákhoz fűzött megjegyzéseket az Aspose.Slides segítségével?**  
+Jelenleg hozzáférhetsz a megjegyzésekhez, de közvetlenül nem módosíthatod őket. A diákat azonban frissített tartalommal újra létrehozhatod.
+
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

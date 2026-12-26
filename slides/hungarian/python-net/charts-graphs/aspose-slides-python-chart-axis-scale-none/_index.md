@@ -94,16 +94,21 @@ Megtanultad, hogyan szabhatod testre a diagramtengelyek skáláit az Aspose.Slid
 Implementálja ezt a megoldást egy projektben az adatmegjelenítés javítása érdekében!
 
 ## GYIK szekció
-1. **Hogyan frissíthetem az Aspose.Slides-t?**
-   - Használat `pip install --upgrade aspose.slides`.
-2. **Beállíthatom mind a vízszintes, mind a függőleges tengely skáláját NINCS értékre?**
-   - Igen, használom `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Mi van, ha a diagramom nem mentődik el megfelelően?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a kimeneti könyvtár írható.
-4. **Van mód a változtatások előnézetére mentés előtt?**
-   - Az Aspose.Slides nem biztosít közvetlen előnézetet, hanem kisebb szkriptekkel iterál, amíg elégedett nem lesz.
-5. **Hogyan kezelhetem a különböző diagramtípusokat?**
-   - Csere `ChartType.AREA` más típusokkal, mint például `Bar`, `Line`stb., szükség szerint.
+
+**Hogyan frissíthetem az Aspose.Slides-t?**  
+Használat `pip install --upgrade aspose.slides`.
+
+**Beállíthatom mind a vízszintes, mind a függőleges tengely skáláját NINCS értékre?**  
+Igen, használom `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Mi van, ha a diagramom nem mentődik el megfelelően?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a kimeneti könyvtár írható.
+
+**Van mód a változtatások előnézetére mentés előtt?**  
+Az Aspose.Slides nem biztosít közvetlen előnézetet, hanem kisebb szkriptekkel iterál, amíg elégedett nem lesz.
+
+**Hogyan kezelhetem a különböző diagramtípusokat?**  
+Csere `ChartType.AREA` más típusokkal, mint például `Bar`, `Line`stb., szükség szerint.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

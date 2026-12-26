@@ -125,16 +125,20 @@ Sunumlarınızı daha da geliştirmek için slayt düzenleme ve gelişmiş biçi
 
 ## SSS Bölümü
 
-1. **Birden fazla PDF'i tek bir PowerPoint sunumuna aktarabilir miyim?**
-   - Evet, arayabilirsiniz `add_from_pdf` Farklı PDF dosyaları için birden fazla kez.
-2. **Aspose.Slides hangi dosya formatlarını destekliyor?**
-   - Aspose.Slides, giriş/çıkış işlemleri için PPTX ve PDF dahil olmak üzere çeşitli formatları destekler.
-3. **Aspose.Slides Python'u kullanmak için ücretli lisans gerekli mi?**
-   - Ücretsiz deneme lisansı mevcuttur, ancak ücretli sürüm daha fazla özellik ve destek sunar.
-4. **İçe aktarma hatalarını nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin, PDF'lerinizin parola korumalı olmadığından emin olun ve Aspose.Slides'ın doğru şekilde yüklendiğini doğrulayın.
-5. **Bu özellik diğer Python kütüphaneleri veya uygulamalarıyla entegre edilebilir mi?**
-   - Evet, Aspose.Slides kapsamlı API'si kullanılarak daha büyük iş akışlarına kolayca entegre edilebilir.
+**Birden fazla PDF'i tek bir PowerPoint sunumuna aktarabilir miyim?**  
+Evet, arayabilirsiniz `add_from_pdf` Farklı PDF dosyaları için birden fazla kez.
+
+**Aspose.Slides hangi dosya formatlarını destekliyor?**  
+Aspose.Slides, giriş/çıkış işlemleri için PPTX ve PDF dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Slides Python'u kullanmak için ücretli lisans gerekli mi?**  
+Ücretsiz deneme lisansı mevcuttur, ancak ücretli sürüm daha fazla özellik ve destek sunar.
+
+**İçe aktarma hatalarını nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, PDF'lerinizin parola korumalı olmadığından emin olun ve Aspose.Slides'ın doğru şekilde yüklendiğini doğrulayın.
+
+**Bu özellik diğer Python kütüphaneleri veya uygulamalarıyla entegre edilebilir mi?**  
+Evet, Aspose.Slides kapsamlı API'si kullanılarak daha büyük iş akışlarına kolayca entegre edilebilir.
 
 ## Kaynaklar
 

@@ -148,20 +148,20 @@ Próbáld meg megvalósítani az oktatóanyag kódját, hogy automatizált vissz
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?** 
-   Használat `pip install aspose.slides` a terminálban vagy a parancssorban.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a terminálban vagy a parancssorban.
 
-2. **Mi van, ha a prezentációmhoz nem tartozik hozzászólás?**
-   A szkript nem fog kimenetet produkálni, ezért a futtatás előtt győződjön meg arról, hogy a PowerPoint fájl tartalmaz megjegyzéseket.
+**Mi van, ha a prezentációmhoz nem tartozik hozzászólás?**  
+A szkript nem fog kimenetet produkálni, ezért a futtatás előtt győződjön meg arról, hogy a PowerPoint fájl tartalmaz megjegyzéseket.
 
-3. **Használhatom ezt a funkciót a Microsoft PowerPoint különböző verzióiban létrehozott prezentációkkal?**
-   Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a következőket: `.ppt`, `.pptx`, és még sok más.
+**Használhatom ezt a funkciót a Microsoft PowerPoint különböző verzióiban létrehozott prezentációkkal?**  
+Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a következőket: `.ppt`, `.pptx`, és még sok más.
 
-4. **Van-e korlátozás a feldolgozható diák vagy megjegyzések számára?**
-   Bár az Aspose.Slides robusztus, a teljesítménye rendkívül nagy fájlok esetén változhat; ilyen esetekben érdemes lehet optimalizálni a fájlkezelést.
+**Van-e korlátozás a feldolgozható diák vagy megjegyzések számára?**  
+Bár az Aspose.Slides robusztus, a teljesítménye rendkívül nagy fájlok esetén változhat; ilyen esetekben érdemes lehet optimalizálni a fájlkezelést.
 
-5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**
-   Felfedezés [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és az alábbiakban felsorolt egyéb források.
+**Hol találok további forrásokat az Aspose.Slides for Python témában?**  
+Felfedezés [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és az alábbiakban felsorolt egyéb források.
 
 ## Erőforrás
 

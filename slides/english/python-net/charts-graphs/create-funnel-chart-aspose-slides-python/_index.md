@@ -162,16 +162,21 @@ Congratulations on creating a funnel chart with Aspose.Slides for Python! You've
 **Call to Action**: Try implementing this solution in your next presentation project!
 
 ## FAQ Section
-1. **Can I create funnel charts for multiple slides?**
-   - Yes, repeat the chart creation process on different slides as needed.
-2. **How do I update data dynamically?**
-   - Access and modify workbook cells before adding them to the series.
-3. **Is there a limit to the number of categories?**
-   - While practical limits depend on presentation readability, Aspose.Slides supports extensive category lists.
-4. **What chart types are available in Aspose.Slides?**
-   - Aspose.Slides offers various charts like bar, line, pie, and more. Check [Aspose's Chart Types](https://reference.aspose.com/slides/python-net/).
-5. **How do I handle errors during chart creation?**
-   - Use try-except blocks to catch and debug exceptions effectively.
+
+**Can I create funnel charts for multiple slides?**  
+Yes, repeat the chart creation process on different slides as needed.
+
+**How do I update data dynamically?**  
+Access and modify workbook cells before adding them to the series.
+
+**Is there a limit to the number of categories?**  
+While practical limits depend on presentation readability, Aspose.Slides supports extensive category lists.
+
+**What chart types are available in Aspose.Slides?**  
+Aspose.Slides offers various charts like bar, line, pie, and more. Check [Aspose's Chart Types](https://reference.aspose.com/slides/python-net/).
+
+**How do I handle errors during chart creation?**  
+Use try-except blocks to catch and debug exceptions effectively.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

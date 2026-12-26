@@ -169,20 +169,20 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri b
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python'da sunum dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
+**Python için Aspose.Slides nedir?**  
+Python'da sunum dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
 
-2. **Farklı şekil türlerini bir arada gruplayabilir miyim?**
-   - Evet, çeşitli şekil tipleri aynı kap içerisinde gruplandırılabilir.
+**Farklı şekil türlerini bir arada gruplayabilir miyim?**  
+Evet, çeşitli şekil tipleri aynı kap içerisinde gruplandırılabilir.
 
-3. **Grup şekilleriyle birden fazla slaytı nasıl idare ederim?**
-   - Slayt koleksiyonları üzerinde yineleme yapabilir ve her biri için gerektiği şekilde gruplama uygulayabilirsiniz.
+**Grup şekilleriyle birden fazla slaytı nasıl idare ederim?**  
+Slayt koleksiyonları üzerinde yineleme yapabilir ve her biri için gerektiği şekilde gruplama uygulayabilirsiniz.
 
-4. **Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış şekil sıralaması veya lisanslama hataları yer alır ve bu sorunlar kurulum yönergelerini izleyerek çözülebilir.
+**Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış şekil sıralaması veya lisanslama hataları yer alır ve bu sorunlar kurulum yönergelerini izleyerek çözülebilir.
 
-5. **Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-   - Kusursuz entegrasyon için hedef sisteminizin desteklediği API'leri ve veri değişim yöntemlerini kullanın.
+**Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+Kusursuz entegrasyon için hedef sisteminizin desteklediği API'leri ve veri değişim yöntemlerini kullanın.
 
 ## Kaynaklar
 

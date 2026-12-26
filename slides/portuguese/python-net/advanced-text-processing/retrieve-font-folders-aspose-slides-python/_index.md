@@ -117,17 +117,20 @@ Neste tutorial, abordamos como recuperar pastas de fontes usando o Aspose.Slides
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa para gerenciar arquivos do PowerPoint em vários ambientes de programação, incluindo Python.
-   
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para baixar e configurar a biblioteca.
-3. **Posso recuperar apenas pastas de fontes personalizadas?**
-   - Sim, usando chamadas de API específicas adaptadas para fontes externas.
-4. **Preciso de uma licença para ter funcionalidade completa?**
-   - Uma avaliação gratuita ou licença temporária fornece acesso limitado; é necessário comprá-la para obter todos os recursos.
-5. **O que devo fazer se uma fonte não estiver carregando corretamente?**
-   - Verifique os caminhos do diretório e certifique-se de que todas as dependências estejam configuradas corretamente.
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para gerenciar arquivos do PowerPoint em vários ambientes de programação, incluindo Python.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para baixar e configurar a biblioteca.
+
+**Posso recuperar apenas pastas de fontes personalizadas?**  
+Sim, usando chamadas de API específicas adaptadas para fontes externas.
+
+**Preciso de uma licença para ter funcionalidade completa?**  
+Uma avaliação gratuita ou licença temporária fornece acesso limitado; é necessário comprá-la para obter todos os recursos.
+
+**O que devo fazer se uma fonte não estiver carregando corretamente?**  
+Verifique os caminhos do diretório e certifique-se de que todas as dependências estejam configuradas corretamente.
 
 ## Recursos
 

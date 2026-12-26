@@ -135,20 +135,20 @@ Voor verdere verkenning kunt u zich verdiepen in andere functies van Aspose.Slid
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI.
 
-2. **Kan ik meerdere tabellen aan een dia toevoegen?**
-   - Ja, u kunt bellen `AddTable` meerdere keren met verschillende parameters.
+**Kan ik meerdere tabellen aan een dia toevoegen?**  
+Ja, u kunt bellen `AddTable` meerdere keren met verschillende parameters.
 
-3. **Welke bestandsindelingen worden ondersteund door Aspose.Slides voor .NET?**
-   - Ondersteunt PPTX, PDF, SVG en meer.
+**Welke bestandsindelingen worden ondersteund door Aspose.Slides voor .NET?**  
+Ondersteunt PPTX, PDF, SVG en meer.
 
-4. **Hoe ga ik om met licenties in mijn applicatie?**
-   - Stel de licentie in met behulp van de `License` les verzorgd door Aspose.
+**Hoe ga ik om met licenties in mijn applicatie?**  
+Stel de licentie in met behulp van de `License` les verzorgd door Aspose.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde handleidingen en voorbeelden.
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde handleidingen en voorbeelden.
 
 ## Bronnen
 

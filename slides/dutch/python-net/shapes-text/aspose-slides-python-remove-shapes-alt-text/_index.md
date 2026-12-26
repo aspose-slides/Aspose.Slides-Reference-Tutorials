@@ -128,16 +128,20 @@ Je zou nu een goed begrip moeten hebben van hoe je vormen uit PowerPoint-dia's k
 
 ## FAQ-sectie
 
-1. **Wat is alternatieve tekst in PowerPoint?**
-   - Alternatieve tekst dient als beschrijving voor vormen, waardoor ze met behulp van scripts geïdentificeerd en gemanipuleerd kunnen worden.
-2. **Kan ik meerdere vormen met dezelfde alternatieve tekst in één keer verwijderen?**
-   - Ja, door over de lijst met vormen te itereren, kunt u alle overeenkomsten selecteren om te verwijderen.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer het geheugengebruik door objecten op de juiste manier af te voeren en indien nodig dia's in batches te verwerken.
-4. **Is het mogelijk om andere vormeigenschappen te wijzigen met Aspose.Slides?**
-   - Jazeker, de bibliotheek biedt uitgebreide functionaliteit voor het wijzigen van verschillende kenmerken van vormen.
-5. **Wat zijn enkele veelvoorkomende fouten bij het verwijderen van vormen?**
-   - Veelvoorkomende problemen zijn onder andere het onjuist matchen van alternatieve tekst en het uitvoeren van bewerkingen op verwijderde presentaties.
+**Wat is alternatieve tekst in PowerPoint?**  
+Alternatieve tekst dient als beschrijving voor vormen, waardoor ze met behulp van scripts geïdentificeerd en gemanipuleerd kunnen worden.
+
+**Kan ik meerdere vormen met dezelfde alternatieve tekst in één keer verwijderen?**  
+Ja, door over de lijst met vormen te itereren, kunt u alle overeenkomsten selecteren om te verwijderen.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer het geheugengebruik door objecten op de juiste manier af te voeren en indien nodig dia's in batches te verwerken.
+
+**Is het mogelijk om andere vormeigenschappen te wijzigen met Aspose.Slides?**  
+Jazeker, de bibliotheek biedt uitgebreide functionaliteit voor het wijzigen van verschillende kenmerken van vormen.
+
+**Wat zijn enkele veelvoorkomende fouten bij het verwijderen van vormen?**  
+Veelvoorkomende problemen zijn onder andere het onjuist matchen van alternatieve tekst en het uitvoeren van bewerkingen op verwijderde presentaties.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

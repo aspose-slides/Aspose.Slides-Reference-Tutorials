@@ -105,20 +105,20 @@ Next steps include experimenting with different shapes and scaling factors or in
 
 ## FAQ Section
 
-1. **What is Aspose.Slides Python?**
-   - It's a library for manipulating PowerPoint presentations in Python, allowing creation, editing, and conversion of slides.
+**What is Aspose.Slides Python?**  
+It's a library for manipulating PowerPoint presentations in Python, allowing creation, editing, and conversion of slides.
 
-2. **How do I install Aspose.Slides Python?**
-   - Use pip: `pip install aspose.slides`.
+**How do I install Aspose.Slides Python?**  
+Use pip: `pip install aspose.slides`.
 
-3. **Can I use this method with other file formats?**
-   - While tailored for PPTX files, Aspose.Slides supports various formats; refer to documentation for specifics.
+**Can I use this method with other file formats?**  
+While tailored for PPTX files, Aspose.Slides supports various formats; refer to documentation for specifics.
 
-4. **What are common issues when generating thumbnails?**
-   - Common issues include incorrect file paths and permissions errors.
+**What are common issues when generating thumbnails?**  
+Common issues include incorrect file paths and permissions errors.
 
-5. **Where can I find more tutorials on Aspose.Slides Python?**
-   - Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
+**Where can I find more tutorials on Aspose.Slides Python?**  
+Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
 
 ## Resources
 

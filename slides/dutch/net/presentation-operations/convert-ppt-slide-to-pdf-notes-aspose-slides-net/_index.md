@@ -150,16 +150,21 @@ Met Aspose.Slides voor .NET kunt u PowerPoint-dia's moeiteloos converteren naar 
 Klaar voor de volgende stap? Ontdek meer functionaliteiten van Aspose.Slides door onze documentatie te bekijken en met andere functies te experimenteren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een krachtige .NET-bibliotheek voor het beheren van PowerPoint-presentaties.
-2. **Hoe ga ik om met licenties voor uitgebreid gebruik?**
-   - Overweeg om een licentie aan te schaffen of een tijdelijke licentie aan te vragen voor volledige toegang tot de functies.
-3. **Kan ik meerdere dia's tegelijk converteren?**
-   - Ja, u kunt de lus aanpassen om extra dia's uit uw presentatie op te nemen.
-4. **Wat als er geen notities in mijn PDF-bestand staan?**
-   - Ervoor zorgen `NotesPositions.BottomFull` speelt zich af in `PdfOptions`.
-5. **Hoe integreer ik Aspose.Slides met andere applicaties?**
-   - Gebruik API's en SDK's van Aspose voor naadloze integratie.
+
+**Wat is Aspose.Slides?**  
+Een krachtige .NET-bibliotheek voor het beheren van PowerPoint-presentaties.
+
+**Hoe ga ik om met licenties voor uitgebreid gebruik?**  
+Overweeg om een licentie aan te schaffen of een tijdelijke licentie aan te vragen voor volledige toegang tot de functies.
+
+**Kan ik meerdere dia's tegelijk converteren?**  
+Ja, u kunt de lus aanpassen om extra dia's uit uw presentatie op te nemen.
+
+**Wat als er geen notities in mijn PDF-bestand staan?**  
+Ervoor zorgen `NotesPositions.BottomFull` speelt zich af in `PdfOptions`.
+
+**Hoe integreer ik Aspose.Slides met andere applicaties?**  
+Gebruik API's en SDK's van Aspose voor naadloze integratie.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

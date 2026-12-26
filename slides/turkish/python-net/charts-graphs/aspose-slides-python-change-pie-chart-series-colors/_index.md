@@ -157,20 +157,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz!
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?** 
-   Kullanmak `pip install aspose.slides` projenize kolayca eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` projenize kolayca eklemek için.
 
-2. **Birden fazla veri noktasının rengini değiştirebilir miyim?**
-   Evet, veri noktaları üzerinde yineleme yapın ve benzer özelleştirme yöntemlerini uygulayın.
+**Birden fazla veri noktasının rengini değiştirebilir miyim?**  
+Evet, veri noktaları üzerinde yineleme yapın ve benzer özelleştirme yöntemlerini uygulayın.
 
-3. **Aspose.Slides ile hangi grafik türleri özelleştirilebilir?**
-   Pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler ve daha fazlası özelleştirilebilir.
+**Aspose.Slides ile hangi grafik türleri özelleştirilebilir?**  
+Pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler ve daha fazlası özelleştirilebilir.
 
-4. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   Bunu şuradan talep edin: [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Bunu şuradan talep edin: [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 

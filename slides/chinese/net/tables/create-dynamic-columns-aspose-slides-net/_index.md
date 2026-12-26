@@ -138,20 +138,20 @@ format.ColumnSpacing = 10; // 间距为 10 点。
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for .NET？**
-   - 按照设置部分所述使用 NuGet 或包管理器。
+**如何安装 Aspose.Slides for .NET？**  
+按照设置部分所述使用 NuGet 或包管理器。
 
-2. **我可以添加三列以上的文本吗？**
-   - 是的，调整 `format.ColumnCount` 到您想要的列数。
+**我可以添加三列以上的文本吗？**  
+是的，调整 `format.ColumnCount` 到您想要的列数。
 
-3. **如果我的文本溢出到列内该怎么办？**
-   - 考虑调整文本大小或容器尺寸。
+**如果我的文本溢出到列内该怎么办？**  
+考虑调整文本大小或容器尺寸。
 
-4. **是否可以动态改变列间距？**
-   - 绝对修改 `format.ColumnSpacing` 根据不同布局的需要。
+**是否可以动态改变列间距？**  
+绝对修改 `format.ColumnSpacing` 根据不同布局的需要。
 
-5. **Aspose.Slides 可以用于商业项目吗？**
-   - 是的，在从 Aspose 获得有效许可证后。
+**Aspose.Slides 可以用于商业项目吗？**  
+是的，在从 Aspose 获得有效许可证后。
 
 ## 资源
 - **文档：** [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)

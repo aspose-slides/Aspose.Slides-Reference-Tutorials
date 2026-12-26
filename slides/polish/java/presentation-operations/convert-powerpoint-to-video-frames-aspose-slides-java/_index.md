@@ -124,16 +124,21 @@ Teraz wiesz, jak konwertować prezentacje PowerPoint na klatki wideo za pomocą 
 - Poznaj dodatkowe funkcje pakietu Aspose.Slides, takie jak konwersja plików PDF i klonowanie slajdów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka przeznaczona do zarządzania prezentacjami PowerPoint i konwertowania ich w aplikacjach Java.
-2. **Jak ustawić liczbę klatek na sekundę (FPS) podczas tworzenia wideo?**
-   - Ustaw `FPS` zmienna do żądanej liczby klatek na sekundę podczas inicjowania `PresentationPlayer`.
-3. **Czy mogę używać tej funkcji ze starszymi wersjami JDK?**
-   - Aby zagwarantować zgodność, należy użyć wersji obsługującej JDK 16 lub nowszy.
-4. **Jakie są korzyści ze konwersji slajdów na klatki wideo?**
-   - Zwiększa zaangażowanie i umożliwia stosowanie różnorodnych formatów multimedialnych wykraczających poza statyczne prezentacje.
-5. **Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Slides?**
-   - Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka przeznaczona do zarządzania prezentacjami PowerPoint i konwertowania ich w aplikacjach Java.
+
+**Jak ustawić liczbę klatek na sekundę (FPS) podczas tworzenia wideo?**  
+Ustaw `FPS` zmienna do żądanej liczby klatek na sekundę podczas inicjowania `PresentationPlayer`.
+
+**Czy mogę używać tej funkcji ze starszymi wersjami JDK?**  
+Aby zagwarantować zgodność, należy użyć wersji obsługującej JDK 16 lub nowszy.
+
+**Jakie są korzyści ze konwersji slajdów na klatki wideo?**  
+Zwiększa zaangażowanie i umożliwia stosowanie różnorodnych formatów multimedialnych wykraczających poza statyczne prezentacje.
+
+**Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Slides?**  
+Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

@@ -125,16 +125,20 @@ Fedezze fel az Aspose.Slides további funkcióit a prezentációk további testr
 
 ## GYIK szekció
 
-1. **Mi az a fazettaeffektus a PowerPointban?**
-   - A ferde él mélységet ad, így a formák háromdimenziósnak tűnnek.
-2. **Alkalmazhatom ezeket a technikákat minden diatípusra?**
-   - Igen, ha az alakzat támogatja a 3D formázási funkciókat.
-3. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzióval vagy ideiglenes licenccel kezdheted a kiértékelést.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Csak a szükséges elemeket dolgozza fel, és hatékonyan kezelje a memóriahasználatot.
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
+**Mi az a fazettaeffektus a PowerPointban?**  
+A ferde él mélységet ad, így a formák háromdimenziósnak tűnnek.
+
+**Alkalmazhatom ezeket a technikákat minden diatípusra?**  
+Igen, ha az alakzat támogatja a 3D formázási funkciókat.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzióval vagy ideiglenes licenccel kezdheted a kiértékelést.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Csak a szükséges elemeket dolgozza fel, és hatékonyan kezelje a memóriahasználatot.
+
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

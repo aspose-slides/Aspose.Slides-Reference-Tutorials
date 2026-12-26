@@ -115,20 +115,20 @@ Du har framgångsrikt lärt dig hur man skapar ett organisationsschema med Aspos
 
 ## FAQ-sektion
 
-1. **Hur anpassar jag mitt organisationsschema?**
-   - Ändra layouten och lägg till noder genom att komma åt specifika egenskaper för SmartArt-objektet.
+**Hur anpassar jag mitt organisationsschema?**  
+Ändra layouten och lägg till noder genom att komma åt specifika egenskaper för SmartArt-objektet.
 
-2. **Kan Aspose.Slides hantera stora presentationer?**
-   - Ja, men hantera minnet effektivt för optimal prestanda.
+**Kan Aspose.Slides hantera stora presentationer?**  
+Ja, men hantera minnet effektivt för optimal prestanda.
 
-3. **Finns det stöd för export i andra format än PPTX?**
-   - Även om den här handledningen fokuserar på PPTX, stöder Aspose.Slides flera exportformat.
+**Finns det stöd för export i andra format än PPTX?**  
+Även om den här handledningen fokuserar på PPTX, stöder Aspose.Slides flera exportformat.
 
-4. **Vad händer om jag stöter på licensproblem under testperioden?**
-   - Se till att din licensfil är korrekt placerad och refererad i din kod.
+**Vad händer om jag stöter på licensproblem under testperioden?**  
+Se till att din licensfil är korrekt placerad och refererad i din kod.
 
-5. **Hur kan jag integrera den här funktionen med andra system?**
-   - Överväg att använda API:er eller exportera data till format som är kompatibla med andra programvaruverktyg.
+**Hur kan jag integrera den här funktionen med andra system?**  
+Överväg att använda API:er eller exportera data till format som är kompatibla med andra programvaruverktyg.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

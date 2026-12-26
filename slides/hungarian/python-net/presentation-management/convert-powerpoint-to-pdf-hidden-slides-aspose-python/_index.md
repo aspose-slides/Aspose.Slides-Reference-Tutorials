@@ -103,16 +103,21 @@ Az útmutató követésével most már rendelkezik azzal a tudással, hogy Power
 További felfedezéshez érdemes lehet kipróbálni az Aspose.Slides által kínált egyéb funkciókat, vagy integrálni más adatfeldolgozó rendszerekkel a projektjeidben. Ne habozz, próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatók kezelését Python-alkalmazásokon belül.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használja a parancsot `pip install aspose.slides`.
-3. **Átalakíthatok diákat rejtett elemek nélkül?**
-   - Igen, egyszerűen beállítható `pdf_options.show_hidden_slides = False`.
-4. **Ingyenesen elérhető ez a funkció?**
-   - Korlátozott képességekkel rendelkező próbaverzió érhető el.
-5. **Mit tegyek, ha a konverzió sikertelen?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy érvényes licenccel rendelkezel, ha szükséges.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatók kezelését Python-alkalmazásokon belül.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használja a parancsot `pip install aspose.slides`.
+
+**Átalakíthatok diákat rejtett elemek nélkül?**  
+Igen, egyszerűen beállítható `pdf_options.show_hidden_slides = False`.
+
+**Ingyenesen elérhető ez a funkció?**  
+Korlátozott képességekkel rendelkező próbaverzió érhető el.
+
+**Mit tegyek, ha a konverzió sikertelen?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy érvényes licenccel rendelkezel, ha szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

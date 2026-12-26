@@ -153,20 +153,20 @@ Bây giờ bạn đã học cách sử dụng Aspose.Slides cho .NET để lấy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các bài thuyết trình PowerPoint theo chương trình, cung cấp các chức năng như đọc, viết và chuyển đổi tệp.
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các bài thuyết trình PowerPoint theo chương trình, cung cấp các chức năng như đọc, viết và chuyển đổi tệp.
 
-2. **Tôi phải xử lý các định dạng không được hỗ trợ trong Aspose.Slides như thế nào?**
-   - Sử dụng `LoadFormat.Unknown` trường hợp quản lý hoặc ghi nhật ký các tệp không khớp với định dạng được nhận dạng.
+**Tôi phải xử lý các định dạng không được hỗ trợ trong Aspose.Slides như thế nào?**  
+Sử dụng `LoadFormat.Unknown` trường hợp quản lý hoặc ghi nhật ký các tệp không khớp với định dạng được nhận dạng.
 
-3. **Aspose.Slides có thể chuyển đổi định dạng bài thuyết trình không?**
-   - Có, nó hỗ trợ chuyển đổi giữa nhiều định dạng khác nhau như PPTX sang PDF và ngược lại.
+**Aspose.Slides có thể chuyển đổi định dạng bài thuyết trình không?**  
+Có, nó hỗ trợ chuyển đổi giữa nhiều định dạng khác nhau như PPTX sang PDF và ngược lại.
 
-4. **Tôi phải làm gì nếu gặp phải vấn đề về hiệu suất?**
-   - Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên hiệu quả và sử dụng các kỹ thuật xử lý dữ liệu hiệu quả do thư viện cung cấp.
+**Tôi phải làm gì nếu gặp phải vấn đề về hiệu suất?**  
+Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên hiệu quả và sử dụng các kỹ thuật xử lý dữ liệu hiệu quả do thư viện cung cấp.
 
-5. **Làm thế nào tôi có thể mở rộng tính năng này cho các loại tệp khác nhau?**
-   - Khám phá tài liệu Aspose.Slides để xử lý các định dạng bổ sung và tích hợp nhiều tính năng nâng cao hơn vào ứng dụng của bạn.
+**Làm thế nào tôi có thể mở rộng tính năng này cho các loại tệp khác nhau?**  
+Khám phá tài liệu Aspose.Slides để xử lý các định dạng bổ sung và tích hợp nhiều tính năng nâng cao hơn vào ứng dụng của bạn.
 
 ## Tài nguyên
 

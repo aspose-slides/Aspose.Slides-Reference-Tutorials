@@ -164,17 +164,18 @@ Sau đây là một số tình huống thực tế mà việc thay đổi kích 
 Trong hướng dẫn này, bạn đã học cách thay đổi kích thước bản trình bày PowerPoint thành định dạng A4 bằng Aspose.Slides cho .NET. Tự động hóa này không chỉ tiết kiệm thời gian mà còn đảm bảo độ chính xác trong định dạng tài liệu. Nếu bạn muốn khám phá thêm các khả năng của Aspose.Slides hoặc tích hợp nó với các hệ thống khác, hãy cân nhắc xem [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các hướng slide khác nhau như thế nào?**
-   - Điều chỉnh kích thước ban đầu để ghi lại logic nhằm tính đến sự khác biệt về hướng.
 
-2. **Tôi có thể thay đổi kích thước bài thuyết trình ở chế độ hàng loạt không?**
-   - Có, lặp lại nhiều tệp trong một thư mục và áp dụng logic thay đổi kích thước.
+**Tôi phải xử lý các hướng slide khác nhau như thế nào?**  
+Điều chỉnh kích thước ban đầu để ghi lại logic nhằm tính đến sự khác biệt về hướng.
 
-3. **Nếu các hình dạng chồng lên nhau sau khi thay đổi kích thước thì sao?**
-   - Thực hiện các kiểm tra bổ sung để điều chỉnh vị trí dựa trên yêu cầu bố trí của bạn.
+**Tôi có thể thay đổi kích thước bài thuyết trình ở chế độ hàng loạt không?**  
+Có, lặp lại nhiều tệp trong một thư mục và áp dụng logic thay đổi kích thước.
 
-4. **Aspose.Slides có miễn phí cho mục đích thương mại không?**
-   - Có thể dùng thử nhưng cần có giấy phép để sử dụng thương mại.
+**Nếu các hình dạng chồng lên nhau sau khi thay đổi kích thước thì sao?**  
+Thực hiện các kiểm tra bổ sung để điều chỉnh vị trí dựa trên yêu cầu bố trí của bạn.
 
-5. **Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**
-   - Sử dụng các tính năng tương tác của .NET hoặc REST API để kết nối với các dịch vụ bên ngoài.
+**Aspose.Slides có miễn phí cho mục đích thương mại không?**  
+Có thể dùng thử nhưng cần có giấy phép để sử dụng thương mại.
+
+**Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**  
+Sử dụng các tính năng tương tác của .NET hoặc REST API để kết nối với các dịch vụ bên ngoài.

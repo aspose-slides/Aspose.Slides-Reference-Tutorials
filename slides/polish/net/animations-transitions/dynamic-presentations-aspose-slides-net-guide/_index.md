@@ -181,20 +181,20 @@ Gotowy na tworzenie fascynujących pokazów slajdów? Zacznij wdrażać te techn
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże prezentacje w Aspose.Slides?**
-   - Zoptymalizuj wykorzystanie pamięci, usuwając niepotrzebne obiekty i zmniejszając liczbę klonów, gdzie to możliwe.
+**Jak efektywnie obsługiwać duże prezentacje w Aspose.Slides?**  
+Zoptymalizuj wykorzystanie pamięci, usuwając niepotrzebne obiekty i zmniejszając liczbę klonów, gdzie to możliwe.
 
-2. **Czy mogę ustawić niestandardowe czasy przejść między slajdami?**
-   - Tak, poprzez ustawienie `UseTimings` jeśli ustawisz wartość false, możesz ręcznie kontrolować czas trwania przejścia.
+**Czy mogę ustawić niestandardowe czasy przejść między slajdami?**  
+Tak, poprzez ustawienie `UseTimings` jeśli ustawisz wartość false, możesz ręcznie kontrolować czas trwania przejścia.
 
-3. **Czy można dynamicznie zmieniać kolory pióra w trakcie prezentacji?**
-   - Modyfikuj `PenColor` właściwość przed zapisaniem lub wyświetleniem slajdów, jeśli to konieczne.
+**Czy można dynamicznie zmieniać kolory pióra w trakcie prezentacji?**  
+Modyfikuj `PenColor` właściwość przed zapisaniem lub wyświetleniem slajdów, jeśli to konieczne.
 
-4. **Co zrobić, jeśli muszę zapisać prezentacje w formatach innych niż PPTX?**
-   - Aspose.Slides obsługuje wiele formatów; użyj odpowiedniego `SaveFormat` wartość wyliczeniowa.
+**Co zrobić, jeśli muszę zapisać prezentacje w formatach innych niż PPTX?**  
+Aspose.Slides obsługuje wiele formatów; użyj odpowiedniego `SaveFormat` wartość wyliczeniowa.
 
-5. **W jaki sposób mogę uzyskać tymczasową licencję na rozszerzoną ocenę?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
+**W jaki sposób mogę uzyskać tymczasową licencję na rozszerzoną ocenę?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
 
 ## Zasoby
 

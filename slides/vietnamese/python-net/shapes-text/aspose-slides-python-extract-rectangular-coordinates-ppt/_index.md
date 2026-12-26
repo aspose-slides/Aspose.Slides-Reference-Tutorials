@@ -154,20 +154,20 @@ Hãy thử áp dụng giải pháp này vào tác vụ xử lý bài thuyết tr
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể trích xuất tọa độ từ nhiều đoạn văn không?**
-   - Vâng, lặp lại `text_frame.paragraphs` để truy cập vào tọa độ của từng người.
+**Tôi có thể trích xuất tọa độ từ nhiều đoạn văn không?**  
+Vâng, lặp lại `text_frame.paragraphs` để truy cập vào tọa độ của từng người.
 
-2. **Nếu hình dạng không có văn bản thì sao?**
-   - Xử lý những trường hợp như vậy bằng cách quản lý ngoại lệ hoặc kiểm tra có điều kiện.
+**Nếu hình dạng không có văn bản thì sao?**  
+Xử lý những trường hợp như vậy bằng cách quản lý ngoại lệ hoặc kiểm tra có điều kiện.
 
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc chia nhỏ quá trình xử lý trình bày thành các tác vụ nhỏ hơn hoặc song song hóa các hoạt động khi có thể.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia nhỏ quá trình xử lý trình bày thành các tác vụ nhỏ hơn hoặc song song hóa các hoạt động khi có thể.
 
-4. **Có thể thao tác tọa độ sau khi đã trích xuất được không?**
-   - Có, bạn có thể sử dụng các tọa độ này để thao tác và điều chỉnh bố cục theo chương trình.
+**Có thể thao tác tọa độ sau khi đã trích xuất được không?**  
+Có, bạn có thể sử dụng các tọa độ này để thao tác và điều chỉnh bố cục theo chương trình.
 
-5. **Một số lỗi thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp, thiếu khung văn bản hoặc thiết lập giấy phép không đúng.
+**Một số lỗi thường gặp khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp, thiếu khung văn bản hoặc thiết lập giấy phép không đúng.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

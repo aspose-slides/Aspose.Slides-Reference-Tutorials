@@ -139,17 +139,20 @@ Ready to try it out? Start converting your presentations today!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python used for?**
-   - It's a library for managing and manipulating PowerPoint presentations programmatically in Python, including exporting them as images like TIFF.
-   
-2. **Can I convert multiple slides at once?**
-   - Yes, the entire presentation can be saved as a single TIFF file containing all slides.
-3. **What are some common pixel formats available in TiffOptions?**
-   - Common options include `FORMAT_8BPP_INDEXED` for indexed colors and higher bit depths like 24 or 32 bits per pixel for true color images.
-4. **How do I handle errors during conversion?**
-   - Use try-except blocks to catch exceptions, allowing you to log errors or take corrective actions without crashing your application.
-5. **Is Aspose.Slides free to use?**
-   - A trial version is available with limited functionality. For full access, consider purchasing a license or obtaining a temporary one for evaluation purposes.
+**What is Aspose.Slides for Python used for?**  
+It's a library for managing and manipulating PowerPoint presentations programmatically in Python, including exporting them as images like TIFF.
+
+**Can I convert multiple slides at once?**  
+Yes, the entire presentation can be saved as a single TIFF file containing all slides.
+
+**What are some common pixel formats available in TiffOptions?**  
+Common options include `FORMAT_8BPP_INDEXED` for indexed colors and higher bit depths like 24 or 32 bits per pixel for true color images.
+
+**How do I handle errors during conversion?**  
+Use try-except blocks to catch exceptions, allowing you to log errors or take corrective actions without crashing your application.
+
+**Is Aspose.Slides free to use?**  
+A trial version is available with limited functionality. For full access, consider purchasing a license or obtaining a temporary one for evaluation purposes.
 
 ## Resources
 

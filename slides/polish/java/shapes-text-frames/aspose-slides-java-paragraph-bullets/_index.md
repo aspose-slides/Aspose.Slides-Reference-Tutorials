@@ -156,16 +156,21 @@ Implementacja punktów akapitu za pomocą Aspose.Slides w Javie to prosty proces
 Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć te funkcje już dziś i zobacz, jaką różnicę robią!
 
 ## Sekcja FAQ
-1. **W jaki sposób mogę dodatkowo dostosować symbole punktorów w Aspose.Slides?**
-   - Znaki, kolory i rozmiary punktorów można modyfikować za pomocą dostępnych metod klasy ParagraphFormat.
-2. **Czy mogę używać numerowanych punktów w podlistach?**
-   - Tak, możesz tworzyć zagnieżdżone listy numerowane, dodając dodatkowe akapity z różnymi stylami lub poziomami wcięcia.
-3. **Co się stanie, jeśli jakość mojej prezentacji z czasem ulegnie pogorszeniu?**
-   - Regularnie usuwaj obiekty Presentation i aktualizuj bibliotekę Aspose.Slides, aby zapewnić optymalną wydajność.
-4. **Czy istnieją ograniczenia co do liczby slajdów, które mogę utworzyć?**
-   - Chociaż Aspose.Slides obsługuje dużą liczbę slajdów, należy zawsze brać pod uwagę ograniczenia pamięci systemu podczas pracy nad rozbudowanymi prezentacjami.
-5. **Jak rozwiązać problemy z licencją?**
-   - Aby uzyskać tymczasowy dostęp podczas oceny, poproś o tymczasową licencję na stronie internetowej Aspose. Opcje zakupu są dostępne do długoterminowego użytkowania.
+
+**W jaki sposób mogę dodatkowo dostosować symbole punktorów w Aspose.Slides?**  
+Znaki, kolory i rozmiary punktorów można modyfikować za pomocą dostępnych metod klasy ParagraphFormat.
+
+**Czy mogę używać numerowanych punktów w podlistach?**  
+Tak, możesz tworzyć zagnieżdżone listy numerowane, dodając dodatkowe akapity z różnymi stylami lub poziomami wcięcia.
+
+**Co się stanie, jeśli jakość mojej prezentacji z czasem ulegnie pogorszeniu?**  
+Regularnie usuwaj obiekty Presentation i aktualizuj bibliotekę Aspose.Slides, aby zapewnić optymalną wydajność.
+
+**Czy istnieją ograniczenia co do liczby slajdów, które mogę utworzyć?**  
+Chociaż Aspose.Slides obsługuje dużą liczbę slajdów, należy zawsze brać pod uwagę ograniczenia pamięci systemu podczas pracy nad rozbudowanymi prezentacjami.
+
+**Jak rozwiązać problemy z licencją?**  
+Aby uzyskać tymczasowy dostęp podczas oceny, poproś o tymczasową licencję na stronie internetowej Aspose. Opcje zakupu są dostępne do długoterminowego użytkowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

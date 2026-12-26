@@ -283,22 +283,20 @@ Evet. Sunucu‑tarafı Java kullanarak isteğe bağlı PPTX dosyaları oluştura
 **4. Aspose.Slides kullanarak grafik stillerini nasıl özelleştiririm?**  
 `IChart` nesnesinin `ChartData` ve `ChartFormat` özellikleri üzerinden renkler, yazı tipleri, çizgi stilleri ve işaretçi şekilleri doğrudan değiştirebilirsiniz.
 
-## Sıkça Sorulan Sorular
+**Alan grafikleri dışında başka grafik türleri oluşturabilir miyim?**  
+Kesinlikle. Aspose.Slides **50+ chart types** destekler; Column, Bar, Line, Pie, Radar ve Waterfall gibi birçok seçenek mevcuttur.
 
-**S: Alan grafikleri dışında başka grafik türleri oluşturabilir miyim?**  
-A: Kesinlikle. Aspose.Slides **50+ chart types** destekler; Column, Bar, Line, Pie, Radar ve Waterfall gibi birçok seçenek mevcuttur.
+**Grafik verilerini doğrudan bir veritabanından bağlamak mümkün mü?**  
+Evet. JDBC veya JPA aracılığıyla veri alıp, `ChartData` API'si ile programatik olarak grafik serilerine doldurabilirsiniz.
 
-**S: Grafik verilerini doğrudan bir veritabanından bağlamak mümkün mü?**  
-A: Evet. JDBC veya JPA aracılığıyla veri alıp, `ChartData` API'si ile programatik olarak grafik serilerine doldurabilirsiniz.
+**Hangi Java sürümleri destekleniyor?**  
+Aspose.Slides for Java **JDK 8** ve üzeri sürümlerle çalışır; örnekler optimum performans için **JDK 16** hedeflenmiştir.
 
-**S: Hangi Java sürümleri destekleniyor?**  
-A: Aspose.Slides for Java **JDK 8** ve üzeri sürümlerle çalışır; örnekler optimum performans için **JDK 16** hedeflenmiştir.
+**Oluşturulan PPTX'in eski PowerPoint sürümlerinde çalışmasını nasıl sağlayabilirim?**  
+Eski uyumluluk için `SaveFormat.Ppt` kullanarak kaydedin veya modern Office paketleri için `SaveFormat.Pptx` tercih edin.
 
-**S: Oluşturulan PPTX'in eski PowerPoint sürümlerinde çalışmasını nasıl sağlayabilirim?**  
-A: Eski uyumluluk için `SaveFormat.Ppt` kullanarak kaydedin veya modern Office paketleri için `SaveFormat.Pptx` tercih edin.
-
-**S: Aspose.Slides grafik etiketlerinin yerelleştirilmesini yönetiyor mu?**  
-A: Evet. Grafik başlıkları, eksen etiketleri ve veri noktası açıklamaları için yerel ayarları belirleyebilir veya manuel olarak çevrilmiş metinler sağlayabilirsiniz.
+**Aspose.Slides grafik etiketlerinin yerelleştirilmesini yönetiyor mu?**  
+Evet. Grafik başlıkları, eksen etiketleri ve veri noktası açıklamaları için yerel ayarları belirleyebilir veya manuel olarak çevrilmiş metinler sağlayabilirsiniz.
 
 ## Sonuç
 

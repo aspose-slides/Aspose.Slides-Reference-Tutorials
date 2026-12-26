@@ -138,20 +138,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie eingebettete Schriftarten in Powe
 
 ## FAQ-Bereich
 
-1. **Was ist der Zweck der Komprimierung eingebetteter Schriftarten?**
-   Reduzierung der Dateigröße bei gleichbleibender Präsentationsqualität.
+**Was ist der Zweck der Komprimierung eingebetteter Schriftarten?**  
+Reduzierung der Dateigröße bei gleichbleibender Präsentationsqualität.
 
-2. **Kann ich diese Methode mit Nicht-PPTX-Dateien verwenden?**
-   Dieses Tutorial konzentriert sich auf PPTX-Dateien, aber Aspose.Slides unterstützt auch andere Formate.
+**Kann ich diese Methode mit Nicht-PPTX-Dateien verwenden?**  
+Dieses Tutorial konzentriert sich auf PPTX-Dateien, aber Aspose.Slides unterstützt auch andere Formate.
 
-3. **Wie wirkt sich die Schriftkomprimierung auf die Lesbarkeit von Text aus?**
-   Das visuelle Erscheinungsbild bleibt unverändert, lediglich die Dateigröße wird reduziert.
+**Wie wirkt sich die Schriftkomprimierung auf die Lesbarkeit von Text aus?**  
+Das visuelle Erscheinungsbild bleibt unverändert, lediglich die Dateigröße wird reduziert.
 
-4. **Was passiert, wenn beim Komprimieren Fehler auftreten?**
-   Überprüfen Sie Pfade und Berechtigungen und behandeln Sie Ausnahmen in Ihrem Code.
+**Was passiert, wenn beim Komprimieren Fehler auftreten?**  
+Überprüfen Sie Pfade und Berechtigungen und behandeln Sie Ausnahmen in Ihrem Code.
 
-5. **Ist die Nutzung von Aspose.Slides für kommerzielle Zwecke kostenlos?**
-   Eine Testversion ist verfügbar, für die kommerzielle Nutzung ist jedoch der Erwerb einer Lizenz erforderlich.
+**Ist die Nutzung von Aspose.Slides für kommerzielle Zwecke kostenlos?**  
+Eine Testversion ist verfügbar, für die kommerzielle Nutzung ist jedoch der Erwerb einer Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

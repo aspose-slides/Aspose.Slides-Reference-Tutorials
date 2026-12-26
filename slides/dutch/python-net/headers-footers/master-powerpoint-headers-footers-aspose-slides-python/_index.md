@@ -155,20 +155,20 @@ Probeer deze technieken voor header- en footerbeheer in je volgende project. Dee
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek waarmee u PowerPoint-bestanden programmatisch kunt bewerken.
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek waarmee u PowerPoint-bestanden programmatisch kunt bewerken.
 
-2. **Kan ik kopteksten en voetteksten eenvoudig over meerdere dia's beheren?**
-   - Ja, met behulp van de instellingen voor masternotedia's kunt u de wijzigingen op alle dia's tegelijk toepassen.
+**Kan ik kopteksten en voetteksten eenvoudig over meerdere dia's beheren?**  
+Ja, met behulp van de instellingen voor masternotedia's kunt u de wijzigingen op alle dia's tegelijk toepassen.
 
-3. **Is het mogelijk om aangepaste tekst voor afzonderlijke dia's in te stellen?**
-   - Jazeker, de kop-/voettekstbeheerder van elke dia biedt unieke aanpassingsmogelijkheden.
+**Is het mogelijk om aangepaste tekst voor afzonderlijke dia's in te stellen?**  
+Jazeker, de kop-/voettekstbeheerder van elke dia biedt unieke aanpassingsmogelijkheden.
 
-4. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik de pip-opdracht: `pip install aspose.slides`.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik de pip-opdracht: `pip install aspose.slides`.
 
-5. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - U kunt beginnen met een gratis proefperiode, maar voor alle functies raden wij u aan een licentie aan te schaffen.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+U kunt beginnen met een gratis proefperiode, maar voor alle functies raden wij u aan een licentie aan te schaffen.
 
 ## Bronnen
 

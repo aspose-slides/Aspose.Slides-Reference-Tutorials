@@ -152,16 +152,21 @@ Opanowałeś już sztukę ukrywania niepotrzebnych elementów wykresu w prezenta
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Spróbuj wdrożyć te rozwiązania już dziś!
 
 ## Sekcja FAQ
-1. **Jak ukryć określoną oś na wykresie?**
-   - Ustawić `IsVisible` właściwość żądanej osi do `false`.
-2. **Czy mogę zmienić kolor etykiet danych?**
-   - Tak, użyj `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` w celu personalizacji.
-3. **Co się stanie, jeśli później będę chciał ponownie wyświetlić linie siatki?**
-   - Po prostu ustaw `FillType` powrót do widocznej opcji, takiej jak `Solid`.
-4. **Jak mogę zastosować te dostosowania do wielu wykresów w jednej prezentacji?**
-   - Powtórz czynności na każdym slajdzie i zastosuj zmiany w podobny sposób.
-5. **Czy istnieją inne typy wykresów z podobnymi opcjami dostosowywania?**
-   - Tak, Aspose.Slides obsługuje różne typy wykresów. Więcej szczegółów można znaleźć w dokumentacji.
+
+**Jak ukryć określoną oś na wykresie?**  
+Ustawić `IsVisible` właściwość żądanej osi do `false`.
+
+**Czy mogę zmienić kolor etykiet danych?**  
+Tak, użyj `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` w celu personalizacji.
+
+**Co się stanie, jeśli później będę chciał ponownie wyświetlić linie siatki?**  
+Po prostu ustaw `FillType` powrót do widocznej opcji, takiej jak `Solid`.
+
+**Jak mogę zastosować te dostosowania do wielu wykresów w jednej prezentacji?**  
+Powtórz czynności na każdym slajdzie i zastosuj zmiany w podobny sposób.
+
+**Czy istnieją inne typy wykresów z podobnymi opcjami dostosowywania?**  
+Tak, Aspose.Slides obsługuje różne typy wykresów. Więcej szczegółów można znaleźć w dokumentacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

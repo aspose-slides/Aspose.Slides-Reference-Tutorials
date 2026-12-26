@@ -144,16 +144,20 @@ Para explorar más a fondo, considere profundizar en otras características de A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué significa el? `OfficeInteropShapeId` ¿Qué representa la propiedad?**
-   - Proporciona un identificador único para formas que se pueden utilizar en diferentes versiones y plataformas de PowerPoint.
-2. **¿Puedo recuperar los identificadores de formas de todas las formas en una diapositiva?**
-   - Sí, itere a través de cada forma en la colección de la diapositiva para recuperar sus respectivas identificaciones.
-3. **¿Es posible modificar las propiedades de forma utilizando Aspose.Slides?**
-   - ¡Por supuesto! Puedes cambiar varios atributos, como el tamaño, el color y el contenido del texto, mediante programación.
-4. **¿Cómo manejo las excepciones cuando trabajo con presentaciones?**
-   - Utilice bloques try-catch para gestionar posibles errores con elegancia y garantizar una experiencia de usuario fluida.
-5. **¿Puede este método funcionar con archivos PDF convertidos desde PowerPoint?**
-   - Si bien Aspose.Slides se enfoca principalmente en formatos de PowerPoint, puedes explorar Aspose.PDF para tareas relacionadas que involucren archivos PDF.
+**¿Qué significa el? `OfficeInteropShapeId` ¿Qué representa la propiedad?**  
+Proporciona un identificador único para formas que se pueden utilizar en diferentes versiones y plataformas de PowerPoint.
+
+**¿Puedo recuperar los identificadores de formas de todas las formas en una diapositiva?**  
+Sí, itere a través de cada forma en la colección de la diapositiva para recuperar sus respectivas identificaciones.
+
+**¿Es posible modificar las propiedades de forma utilizando Aspose.Slides?**  
+¡Por supuesto! Puedes cambiar varios atributos, como el tamaño, el color y el contenido del texto, mediante programación.
+
+**¿Cómo manejo las excepciones cuando trabajo con presentaciones?**  
+Utilice bloques try-catch para gestionar posibles errores con elegancia y garantizar una experiencia de usuario fluida.
+
+**¿Puede este método funcionar con archivos PDF convertidos desde PowerPoint?**  
+Si bien Aspose.Slides se enfoca principalmente en formatos de PowerPoint, puedes explorar Aspose.PDF para tareas relacionadas que involucren archivos PDF.
 
 ## Recursos
 

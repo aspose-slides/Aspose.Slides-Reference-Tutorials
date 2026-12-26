@@ -117,16 +117,21 @@ Définir les unités d'affichage des axes de graphique avec Aspose.Slides améli
 Expérimentez différents types et configurations de graphiques pour améliorer vos compétences en présentation. Pensez à intégrer ces fonctionnalités à vos workflows de génération de rapports automatisés pour plus d'efficacité.
 
 ## Section FAQ
-1. **Puis-je utiliser d’autres unités en plus des millions ?**
-   - Oui, Aspose.Slides prend en charge différentes unités d'affichage comme des milliers ou des milliards.
-2. **Comment intégrer cette fonctionnalité à des projets existants ?**
-   - Importer le `aspose.slides` module et suivez des étapes similaires pour ajouter des graphiques à vos diapositives par programmation.
-3. **Que se passe-t-il si mon installation échoue ?**
-   - Assurez-vous que Python et pip sont correctement installés, puis essayez à nouveau d'installer Aspose.Slides.
-4. **Puis-je appliquer cette fonctionnalité aux graphiques existants dans une présentation ?**
-   - Oui, vous pouvez ouvrir une présentation existante et modifier ses graphiques selon vos besoins.
-5. **Existe-t-il des limites quant au nombre de diapositives ou de graphiques ?**
-   - Il n'y a pas de limites spécifiques, mais les performances peuvent varier avec des présentations très volumineuses.
+
+**Puis-je utiliser d’autres unités en plus des millions ?**  
+Oui, Aspose.Slides prend en charge différentes unités d'affichage comme des milliers ou des milliards.
+
+**Comment intégrer cette fonctionnalité à des projets existants ?**  
+Importer le `aspose.slides` module et suivez des étapes similaires pour ajouter des graphiques à vos diapositives par programmation.
+
+**Que se passe-t-il si mon installation échoue ?**  
+Assurez-vous que Python et pip sont correctement installés, puis essayez à nouveau d'installer Aspose.Slides.
+
+**Puis-je appliquer cette fonctionnalité aux graphiques existants dans une présentation ?**  
+Oui, vous pouvez ouvrir une présentation existante et modifier ses graphiques selon vos besoins.
+
+**Existe-t-il des limites quant au nombre de diapositives ou de graphiques ?**  
+Il n'y a pas de limites spécifiques, mais les performances peuvent varier avec des présentations très volumineuses.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

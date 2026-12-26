@@ -152,16 +152,20 @@ Következő lépésként érdemes lehet az Aspose.Slides által kínált egyéb 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, ingyenes próbaverzióval kezdheti, és felfedezheti a könyvtár lehetőségeit.
-2. **Milyen diagramtípusokat támogat az Aspose.Slides?**
-   - Az Aspose.Slides különféle diagramtípusokat támogat, beleértve a fürtözött oszlop-, kör-, vonal- és sávdiagramokat, valamint egyebeket.
-3. **Hogyan kezeljem a kivételeket a diagramérvényesítés során?**
-   - Implementáljon try-except blokkokat az érvényesítési metódus köré, hogy a hibákat szabályosan észlelhesse és kezelhesse.
-4. **Lehetséges a diagram megjelenését tovább testre szabni?**
-   - Abszolút! Az Aspose.Slides lehetővé teszi a diagramelemek, például a színek, betűtípusok és stílusok széleskörű testreszabását.
-5. **Exportálhatok diagramokat PPTX-től eltérő formátumban?**
-   - Igen, az Aspose.Slides több fájlformátumot is támogat, beleértve a PDF-et, SVG-t és a képfájlokat, például a PNG-t vagy a JPEG-et.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval kezdheti, és felfedezheti a könyvtár lehetőségeit.
+
+**Milyen diagramtípusokat támogat az Aspose.Slides?**  
+Az Aspose.Slides különféle diagramtípusokat támogat, beleértve a fürtözött oszlop-, kör-, vonal- és sávdiagramokat, valamint egyebeket.
+
+**Hogyan kezeljem a kivételeket a diagramérvényesítés során?**  
+Implementáljon try-except blokkokat az érvényesítési metódus köré, hogy a hibákat szabályosan észlelhesse és kezelhesse.
+
+**Lehetséges a diagram megjelenését tovább testre szabni?**  
+Abszolút! Az Aspose.Slides lehetővé teszi a diagramelemek, például a színek, betűtípusok és stílusok széleskörű testreszabását.
+
+**Exportálhatok diagramokat PPTX-től eltérő formátumban?**  
+Igen, az Aspose.Slides több fájlformátumot is támogat, beleértve a PDF-et, SVG-t és a képfájlokat, például a PNG-t vagy a JPEG-et.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -131,16 +131,21 @@ Bu eğitimde, .NET için Aspose.Slides kullanarak tablo sütunlarındaki metni n
 Aspose.Slides yeteneklerini daha fazla keşfetmek için animasyon efektleri veya grafik düzenleme gibi daha gelişmiş özelliklere dalmayı düşünün. Bu teknikleri bugün projelerinizde uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisini veya CLI'yi kullanarak bunu projenize ekleyin.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, sınırlamalarla. Geliştirme sırasında tam işlevsellik için geçici bir lisans edinin.
-3. **Tablolardaki metinleri biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tablonun mevcut olduğundan ve doğru şekilde indekslendiğinden emin olun; parametre değerlerinde sözdizimi hataları olup olmadığını kontrol edin.
-4. **Çok dilli sunumlar için destek var mı?**
-   - Kesinlikle. Aspose.Slides, dikey metin biçimleri de dahil olmak üzere çeşitli dilleri destekler.
-5. **Bir sunum dosyasındaki değişiklikleri nasıl kaydederim?**
-   - Kullanmak `SaveFormat.Pptx` ile `Save()` yönteminiz `Presentation` nesne.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisini veya CLI'yi kullanarak bunu projenize ekleyin.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, sınırlamalarla. Geliştirme sırasında tam işlevsellik için geçici bir lisans edinin.
+
+**Tablolardaki metinleri biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Tablonun mevcut olduğundan ve doğru şekilde indekslendiğinden emin olun; parametre değerlerinde sözdizimi hataları olup olmadığını kontrol edin.
+
+**Çok dilli sunumlar için destek var mı?**  
+Kesinlikle. Aspose.Slides, dikey metin biçimleri de dahil olmak üzere çeşitli dilleri destekler.
+
+**Bir sunum dosyasındaki değişiklikleri nasıl kaydederim?**  
+Kullanmak `SaveFormat.Pptx` ile `Save()` yönteminiz `Presentation` nesne.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

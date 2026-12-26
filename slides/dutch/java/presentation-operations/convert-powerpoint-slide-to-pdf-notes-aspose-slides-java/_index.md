@@ -155,20 +155,20 @@ Klaar om er dieper op in te gaan? Probeer deze oplossing vandaag nog in uw proje
 
 ## FAQ-sectie
 
-1. **Hoe extraheer ik meerdere dia's met Aspose.Slides voor Java?**
-   - Herhaal de diaverzameling en kloon elke gewenste dia naar een nieuwe presentatie voordat u deze opslaat.
-   
-2. **Kan ik de positie van noten verder aanpassen?**
-   - Ja, verkennen `NotesCommentsLayoutingOptions` voor meer personalisatie.
+**Hoe extraheer ik meerdere dia's met Aspose.Slides voor Java?**  
+Herhaal de diaverzameling en kloon elke gewenste dia naar een nieuwe presentatie voordat u deze opslaat.
 
-3. **Wat moet ik doen als mijn PDF-bestand te groot is?**
-   - Pas de dia-afmetingen aan of comprimeer afbeeldingen in de dia's.
+**Kan ik de positie van noten verder aanpassen?**  
+Ja, verkennen `NotesCommentsLayoutingOptions` voor meer personalisatie.
 
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten?**
-   - Aspose.Slides ondersteunt een verscheidenheid aan formaten; bekijk de [documentatie](https://reference.aspose.com/slides/java/).
+**Wat moet ik doen als mijn PDF-bestand te groot is?**  
+Pas de dia-afmetingen aan of comprimeer afbeeldingen in de dia's.
 
-5. **Hoe integreer ik deze functie in een bestaande Java-applicatie?**
-   - Voeg Aspose.Slides toe als afhankelijkheid en gebruik vergelijkbare codestructuren binnen de logica van uw project.
+**Wordt er ondersteuning geboden voor andere bestandsformaten?**  
+Aspose.Slides ondersteunt een verscheidenheid aan formaten; bekijk de [documentatie](https://reference.aspose.com/slides/java/).
+
+**Hoe integreer ik deze functie in een bestaande Java-applicatie?**  
+Voeg Aspose.Slides toe als afhankelijkheid en gebruik vergelijkbare codestructuren binnen de logica van uw project.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

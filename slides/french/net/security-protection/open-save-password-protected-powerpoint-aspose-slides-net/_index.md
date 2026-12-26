@@ -142,20 +142,21 @@ Les prochaines étapes incluent l’exploration de fonctionnalités supplémenta
 **Appel à l'action**Essayez d'implémenter ces solutions dans vos projets dès aujourd'hui ! Partagez vos expériences et les difficultés rencontrées.
 
 ## Section FAQ (H2)
-1. **Comment gérer les mots de passe incorrects lors de l’ouverture de présentations ?**
-   - Utilisez les blocs try-catch pour gérer les exceptions dues à des mots de passe erronés de manière élégante.
 
-2. **Aspose.Slides peut-il ouvrir tous les formats PowerPoint ?**
-   - Oui, il prend en charge divers formats, notamment PPTX, PPTM (protégé) et bien d'autres.
+**Comment gérer les mots de passe incorrects lors de l’ouverture de présentations ?**  
+Utilisez les blocs try-catch pour gérer les exceptions dues à des mots de passe erronés de manière élégante.
 
-3. **Que faire si le répertoire de sortie n’existe pas lors de l’enregistrement d’une présentation ?**
-   - Assurez-vous que le chemin spécifié existe ou créez les répertoires nécessaires par programmation avant d'enregistrer.
+**Aspose.Slides peut-il ouvrir tous les formats PowerPoint ?**  
+Oui, il prend en charge divers formats, notamment PPTX, PPTM (protégé) et bien d'autres.
 
-4. **Existe-t-il un moyen de traiter par lots plusieurs présentations avec Aspose.Slides ?**
-   - Oui, vous pouvez parcourir les fichiers et appliquer des opérations telles que l'ouverture et l'enregistrement par lots.
+**Que faire si le répertoire de sortie n’existe pas lors de l’enregistrement d’une présentation ?**  
+Assurez-vous que le chemin spécifié existe ou créez les répertoires nécessaires par programmation avant d'enregistrer.
 
-5. **Comment obtenir une licence temporaire pour tester toutes les fonctionnalités ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Existe-t-il un moyen de traiter par lots plusieurs présentations avec Aspose.Slides ?**  
+Oui, vous pouvez parcourir les fichiers et appliquer des opérations telles que l'ouverture et l'enregistrement par lots.
+
+**Comment obtenir une licence temporaire pour tester toutes les fonctionnalités ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
 ## Ressources
 - **Documentation**: Apprenez-en plus sur Aspose.Slides sur le [documentation officielle](https://reference.aspose.com/slides/net/).

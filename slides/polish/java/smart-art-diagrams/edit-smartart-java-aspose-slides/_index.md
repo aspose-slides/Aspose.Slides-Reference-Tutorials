@@ -190,20 +190,20 @@ Teraz opanowałeś ładowanie, przechodzenie, modyfikowanie i zapisywanie prezen
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z wyjątkami podczas ładowania prezentacji?**
-   - Użyj bloków try-catch do zarządzania wyjątkami związanymi z wejściem/wyjściem i zapewnienia prawidłowych komunikatów o błędach na potrzeby rozwiązywania problemów.
+**Jak poradzić sobie z wyjątkami podczas ładowania prezentacji?**  
+Użyj bloków try-catch do zarządzania wyjątkami związanymi z wejściem/wyjściem i zapewnienia prawidłowych komunikatów o błędach na potrzeby rozwiązywania problemów.
 
-2. **Czy Aspose.Slides pozwala edytować inne formaty plików niż PowerPoint?**
-   - Tak, obsługuje różne formaty, m.in. PDF, TIFF i HTML.
+**Czy Aspose.Slides pozwala edytować inne formaty plików niż PowerPoint?**  
+Tak, obsługuje różne formaty, m.in. PDF, TIFF i HTML.
 
-3. **Jakie są opcje licencjonowania Aspose.Slides?**
-   - Możesz zacząć od bezpłatnej licencji próbnej lub poprosić o licencję tymczasową w celach ewaluacyjnych.
+**Jakie są opcje licencjonowania Aspose.Slides?**  
+Możesz zacząć od bezpłatnej licencji próbnej lub poprosić o licencję tymczasową w celach ewaluacyjnych.
 
-4. **Jak zapewnić wydajne działanie aplikacji w przypadku dużych prezentacji?**
-   - Stosuj wydajne konstrukcje pętli i szybko usuwaj obiekty, aby skutecznie zarządzać wykorzystaniem pamięci.
+**Jak zapewnić wydajne działanie aplikacji w przypadku dużych prezentacji?**  
+Stosuj wydajne konstrukcje pętli i szybko usuwaj obiekty, aby skutecznie zarządzać wykorzystaniem pamięci.
 
-5. **Czy można zintegrować Aspose.Slides z aplikacją Java w chmurze?**
-   - Tak, instalując bibliotekę w kodzie po stronie serwera, możesz wykorzystać jej funkcje w środowiskach chmurowych.
+**Czy można zintegrować Aspose.Slides z aplikacją Java w chmurze?**  
+Tak, instalując bibliotekę w kodzie po stronie serwera, możesz wykorzystać jej funkcje w środowiskach chmurowych.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

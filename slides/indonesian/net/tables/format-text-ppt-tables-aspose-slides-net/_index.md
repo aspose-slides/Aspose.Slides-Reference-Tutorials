@@ -131,16 +131,21 @@ Dalam tutorial ini, kami telah membahas cara memformat teks dalam kolom tabel me
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelajari fitur yang lebih canggih seperti efek animasi atau manipulasi grafik. Mulailah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan NuGet Package Manager atau CLI untuk menambahkannya ke proyek Anda.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, dengan batasan. Dapatkan lisensi sementara untuk fungsionalitas penuh selama pengembangan.
-3. **Apa saja masalah umum saat memformat teks dalam tabel?**
-   - Pastikan tabel ada dan diindeks dengan benar; periksa nilai parameter untuk kesalahan sintaksis.
-4. **Apakah ada dukungan untuk presentasi multibahasa?**
-   - Tentu saja. Aspose.Slides mendukung berbagai bahasa, termasuk format teks vertikal.
-5. **Bagaimana cara menyimpan perubahan pada berkas presentasi?**
-   - Menggunakan `SaveFormat.Pptx` dengan `Save()` metode pada Anda `Presentation` obyek.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan NuGet Package Manager atau CLI untuk menambahkannya ke proyek Anda.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, dengan batasan. Dapatkan lisensi sementara untuk fungsionalitas penuh selama pengembangan.
+
+**Apa saja masalah umum saat memformat teks dalam tabel?**  
+Pastikan tabel ada dan diindeks dengan benar; periksa nilai parameter untuk kesalahan sintaksis.
+
+**Apakah ada dukungan untuk presentasi multibahasa?**  
+Tentu saja. Aspose.Slides mendukung berbagai bahasa, termasuk format teks vertikal.
+
+**Bagaimana cara menyimpan perubahan pada berkas presentasi?**  
+Menggunakan `SaveFormat.Pptx` dengan `Save()` metode pada Anda `Presentation` obyek.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

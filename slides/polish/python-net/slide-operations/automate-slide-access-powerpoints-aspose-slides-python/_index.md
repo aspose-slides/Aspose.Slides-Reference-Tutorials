@@ -100,16 +100,22 @@ tym samouczku nauczyłeś się, jak skonfigurować Aspose.Slides dla Pythona, uz
 - Zintegruj Aspose.Slides z innymi bibliotekami, aby uzyskać kompleksowe rozwiązania aplikacyjne.
 Gotowy, aby przenieść obsługę prezentacji na wyższy poziom? Zacznij eksperymentować z Aspose.Slides już dziś!
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Instalacja za pomocą pip: `pip install aspose.slides`.
-2. **Czy mogę uzyskać dostęp do innych slajdów niż pierwszy?**
-   - Tak, użyj indeksów slajdów, aby uzyskać dostęp do dowolnego konkretnego slajdu (np. `pres.slides[1]` (dla drugiego slajdu).
-3. **Co zrobić, jeśli ścieżka do pliku prezentacji jest nieprawidłowa?**
-   - Upewnij się, że ścieżka do pliku jest prawidłowa i dostępna; sprawdź, czy nie ma literówek i problemów z uprawnieniami.
-4. **Jak mogę zoptymalizować wydajność podczas obsługi dużych prezentacji?**
-   - Przetwarzaj slajdy w partiach, efektywnie zarządzaj zasobami, korzystając z menedżerów kontekstu, i monitoruj wydajność aplikacji.
-5. **Gdzie mogę znaleźć dodatkową dokumentację Aspose.Slides?**
-   - Odwiedź oficjalną stronę [Aspose.Slides dla dokumentacji Pythona](https://reference.aspose.com/slides/python-net/) Aby uzyskać bardziej szczegółowe wskazówki.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Instalacja za pomocą pip: `pip install aspose.slides`.
+
+**Czy mogę uzyskać dostęp do innych slajdów niż pierwszy?**  
+Tak, użyj indeksów slajdów, aby uzyskać dostęp do dowolnego konkretnego slajdu (np. `pres.slides[1]` (dla drugiego slajdu).
+
+**Co zrobić, jeśli ścieżka do pliku prezentacji jest nieprawidłowa?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i dostępna; sprawdź, czy nie ma literówek i problemów z uprawnieniami.
+
+**Jak mogę zoptymalizować wydajność podczas obsługi dużych prezentacji?**  
+Przetwarzaj slajdy w partiach, efektywnie zarządzaj zasobami, korzystając z menedżerów kontekstu, i monitoruj wydajność aplikacji.
+
+**Gdzie mogę znaleźć dodatkową dokumentację Aspose.Slides?**  
+Odwiedź oficjalną stronę [Aspose.Slides dla dokumentacji Pythona](https://reference.aspose.com/slides/python-net/) Aby uzyskać bardziej szczegółowe wskazówki.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/python-net/)

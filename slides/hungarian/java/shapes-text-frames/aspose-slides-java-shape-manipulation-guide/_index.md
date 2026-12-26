@@ -145,15 +145,20 @@ A teljesítmény optimalizálása érdekében:
 Most már elsajátítottad a prezentációk inicializálását, a különféle alakzatok hozzáadását és az alternatív szövegek beállítását az Aspose.Slides Java használatával. Ezek a készségek felbecsülhetetlen értékűek a könnyen hozzáférhető és vizuálisan vonzó PowerPoint-fájlok programozott létrehozásához. A további lépések érdekében fedezd fel az Aspose.Slides további funkcióit, és fontold meg más rendszerekkel való integrálását az átfogó megoldások érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides legújabb verziója Java-hoz?**
+
+**Mi az Aspose.Slides legújabb verziója Java-hoz?**  
 A legújabb verzió a jelen oktatóanyag szerint a 25.4.
-2. **Hogyan állíthatok be ideiglenes licencet az Aspose.Slides-hoz?**
+
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Slides-hoz?**  
 Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
-3. **Hozzáadhatok egyéni alakzatokat az Aspose.Slides-ben?**
+
+**Hozzáadhatok egyéni alakzatokat az Aspose.Slides-ben?**  
 Igen, használhatod `ShapeType` vagy definiáljon saját útvonal alapú alakzatot.
-4. **Miért fontos az alternatív szöveg beállítása?**
+
+**Miért fontos az alternatív szöveg beállítása?**  
 Javítja az akadálymentességet azáltal, hogy lehetővé teszi a képernyőolvasók számára a vizuális elemek leírását.
-5. **Hol találok további forrásokat az Aspose.Slides for Java-hoz?**
+
+**Hol találok további forrásokat az Aspose.Slides for Java-hoz?**  
 Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és fórumok részletes útmutatókért és közösségi támogatásért.
 
 ## Erőforrás

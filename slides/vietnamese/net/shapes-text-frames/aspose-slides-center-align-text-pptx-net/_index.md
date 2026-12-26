@@ -156,20 +156,20 @@ Sẵn sàng cải thiện trò chơi thuyết trình của bạn? Hãy thử áp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả ở trên.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả ở trên.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để truy cập không giới hạn.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để truy cập không giới hạn.
 
-3. **Có những tùy chọn căn chỉnh văn bản nào trong Aspose.Slides?**
-   - Bên cạnh căn giữa, bạn có thể căn chỉnh văn bản sang trái, phải hoặc căn đều bằng cách sử dụng `TextAlignment`.
+**Có những tùy chọn căn chỉnh văn bản nào trong Aspose.Slides?**  
+Bên cạnh căn giữa, bạn có thể căn chỉnh văn bản sang trái, phải hoặc căn đều bằng cách sử dụng `TextAlignment`.
 
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý slide theo từng bước và loại bỏ các đối tượng kịp thời để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý slide theo từng bước và loại bỏ các đối tượng kịp thời để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để được hướng dẫn và hỗ trợ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để được hướng dẫn và hỗ trợ toàn diện.
 
 ## Tài nguyên
 

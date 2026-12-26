@@ -157,16 +157,21 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Slide
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python dynamische Ringdiagramme erstellen. Diese Visualisierungen verbessern Ihre Präsentationen, indem sie Daten verständlicher und ansprechender gestalten. Entdecken Sie die Funktionen der Bibliothek, um Ihre Diagramme weiter anzupassen und zu optimieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können zu Evaluierungszwecken mit einer kostenlosen Testlizenz beginnen.
-2. **Wie ändere ich die Diagrammfarben in Aspose.Slides?**
-   - Verwenden Sie die `fill_format` -Eigenschaft, um die gewünschte Farbe für Ihre Diagrammelemente festzulegen.
-3. **Ist es möglich, Diagramme als Bilder zu exportieren?**
-   - Ja, Sie können Folien mit Diagrammen mithilfe der Rendering-Funktionen der Bibliothek in Bildformate rendern.
-4. **Welche Probleme treten häufig beim Hinzufügen von Diagrammen auf?**
-   - Stellen Sie sicher, dass alle Datenpunkte und Kategorien ordnungsgemäß hinzugefügt wurden, bevor Sie versuchen, Ihr Diagramm zu speichern oder anzuzeigen.
-5. **Kann ich Aspose.Slides in andere Python-Bibliotheken integrieren?**
-   - Absolut! Sie können es zusammen mit Bibliotheken wie Pandas verwenden, um erweiterte Datenmanipulationsmöglichkeiten zu erhalten.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können zu Evaluierungszwecken mit einer kostenlosen Testlizenz beginnen.
+
+**Wie ändere ich die Diagrammfarben in Aspose.Slides?**  
+Verwenden Sie die `fill_format` -Eigenschaft, um die gewünschte Farbe für Ihre Diagrammelemente festzulegen.
+
+**Ist es möglich, Diagramme als Bilder zu exportieren?**  
+Ja, Sie können Folien mit Diagrammen mithilfe der Rendering-Funktionen der Bibliothek in Bildformate rendern.
+
+**Welche Probleme treten häufig beim Hinzufügen von Diagrammen auf?**  
+Stellen Sie sicher, dass alle Datenpunkte und Kategorien ordnungsgemäß hinzugefügt wurden, bevor Sie versuchen, Ihr Diagramm zu speichern oder anzuzeigen.
+
+**Kann ich Aspose.Slides in andere Python-Bibliotheken integrieren?**  
+Absolut! Sie können es zusammen mit Bibliotheken wie Pandas verwenden, um erweiterte Datenmanipulationsmöglichkeiten zu erhalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

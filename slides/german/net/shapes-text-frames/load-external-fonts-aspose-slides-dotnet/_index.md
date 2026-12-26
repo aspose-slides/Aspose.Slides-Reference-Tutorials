@@ -107,11 +107,21 @@ Dieses Tutorial zeigt Ihnen, wie Sie externe Schriftarten mit Aspose.Slides für
 Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie andere benutzerdefinierte Elemente in Ihre Präsentationen.
 
 ## FAQ-Bereich
-1. **Welche Schriftformate werden von Aspose.Slides unterstützt?** TrueType (TTF) und OpenType (OTF).
-2. **Wie stelle ich sicher, dass eine Schriftart korrekt geladen wird?** Überprüfen Sie den Dateipfad, die Formatkompatibilität und behandeln Sie Ausnahmen.
-3. **Kann ich mehrere Schriftarten in einer Präsentation laden?** Ja, wiederholen Sie den Ladevorgang bei Bedarf.
-4. **Gibt es eine Begrenzung für die Anzahl der Schriftarten, die Aspose.Slides verarbeiten kann?** Keine feste Grenze, aber berücksichtigen Sie die Auswirkungen auf die Leistung.
-5. **Was soll ich tun, wenn meine Schriftart nicht richtig angezeigt wird?** Suchen Sie beim Laden nach Fehlern, überprüfen Sie das Format und konsultieren Sie die Dokumentation oder Supportforen.
+
+**Welche Schriftformate werden von Aspose.Slides unterstützt?**  
+TrueType (TTF) und OpenType (OTF).
+
+**Wie stelle ich sicher, dass eine Schriftart korrekt geladen wird?**  
+Überprüfen Sie den Dateipfad, die Formatkompatibilität und behandeln Sie Ausnahmen.
+
+**Kann ich mehrere Schriftarten in einer Präsentation laden?**  
+Ja, wiederholen Sie den Ladevorgang bei Bedarf.
+
+**Gibt es eine Begrenzung für die Anzahl der Schriftarten, die Aspose.Slides verarbeiten kann?**  
+Keine feste Grenze, aber berücksichtigen Sie die Auswirkungen auf die Leistung.
+
+**Was soll ich tun, wenn meine Schriftart nicht richtig angezeigt wird?**  
+Suchen Sie beim Laden nach Fehlern, überprüfen Sie das Format und konsultieren Sie die Dokumentation oder Supportforen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

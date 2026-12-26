@@ -133,16 +133,21 @@ Je zou nu een goed begrip moeten hebben van hoe je kolommen toevoegt in tekstkad
 **Volgende stappen**: Probeer deze oplossing in een van uw projecten te implementeren en verken de geavanceerdere aanpassingsopties die beschikbaar zijn in Aspose.Slides.
 
 ## FAQ-sectie
-1. **Kan ik meer dan twee kolommen toevoegen?**
-   - Ja, aanpassen `column_count` naar elk gewenst aantal.
-2. **Wat als mijn tekst niet goed past?**
-   - Pas de vormgrootte aan of verklein het lettertype voor een betere pasvorm.
-3. **Heb ik een licentie nodig voor alle functies?**
-   - Hoewel sommige functies beschikbaar zijn in de proefmodus, wordt een volledige licentie aanbevolen voor gebruik in productieomgevingen.
-4. **Kan ik dit integreren met andere Python-bibliotheken?**
-   - Absoluut! Aspose.Slides werkt goed samen met andere gegevensverwerkings- en presentatiebibliotheken.
-5. **Is er ondersteuning als ik problemen ondervind?**
-   - Bezoek de [Aspose-forums](https://forum.aspose.com/c/slides/11) of raadpleeg hun uitgebreide documentatie voor hulp.
+
+**Kan ik meer dan twee kolommen toevoegen?**  
+Ja, aanpassen `column_count` naar elk gewenst aantal.
+
+**Wat als mijn tekst niet goed past?**  
+Pas de vormgrootte aan of verklein het lettertype voor een betere pasvorm.
+
+**Heb ik een licentie nodig voor alle functies?**  
+Hoewel sommige functies beschikbaar zijn in de proefmodus, wordt een volledige licentie aanbevolen voor gebruik in productieomgevingen.
+
+**Kan ik dit integreren met andere Python-bibliotheken?**  
+Absoluut! Aspose.Slides werkt goed samen met andere gegevensverwerkings- en presentatiebibliotheken.
+
+**Is er ondersteuning als ik problemen ondervind?**  
+Bezoek de [Aspose-forums](https://forum.aspose.com/c/slides/11) of raadpleeg hun uitgebreide documentatie voor hulp.
 
 ## Bronnen
 - **Documentatie**: [Aspose Slides-documentatie](https://reference.aspose.com/slides/python-net/)

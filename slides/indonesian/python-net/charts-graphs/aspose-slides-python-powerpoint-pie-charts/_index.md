@@ -195,12 +195,14 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat diagram pai di
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka canggih yang memungkinkan pembuatan dan manipulasi presentasi PowerPoint secara terprogram.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba atau mengevaluasi kemampuannya sebelum membeli.
-3. **Apa saja jenis bagan lain yang dapat saya buat?**
-   - Selain diagram lingkaran, Anda dapat membuat diagram batang, diagram garis, diagram sebar, dan lainnya menggunakan Aspose.Slides.
+**Apa itu Aspose.Slides?**  
+Pustaka canggih yang memungkinkan pembuatan dan manipulasi presentasi PowerPoint secara terprogram.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi uji coba atau mengevaluasi kemampuannya sebelum membeli.
+
+**Apa saja jenis bagan lain yang dapat saya buat?**  
+Selain diagram lingkaran, Anda dapat membuat diagram batang, diagram garis, diagram sebar, dan lainnya menggunakan Aspose.Slides.
 
 ## Rekomendasi Kata Kunci
 - "Aspose.Slides untuk Python"

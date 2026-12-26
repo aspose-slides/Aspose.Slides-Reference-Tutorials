@@ -155,20 +155,20 @@ Próbáld ki ezeket a fejléc- és lábléckezelési technikákat a következő 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését.
 
-2. **Könnyen kezelhetem a fejléceket és lábléceket több dián keresztül?**
-   - Igen, a fő jegyzetek diabeállításainak használatával egyszerre alkalmazhatja a módosításokat az összes diára.
+**Könnyen kezelhetem a fejléceket és lábléceket több dián keresztül?**  
+Igen, a fő jegyzetek diabeállításainak használatával egyszerre alkalmazhatja a módosításokat az összes diára.
 
-3. **Lehetséges egyéni szöveget beállítani az egyes diákhoz?**
-   - Természetesen minden dia fejléc-/lábléckezelője egyedi testreszabást tesz lehetővé.
+**Lehetséges egyéni szöveget beállítani az egyes diákhoz?**  
+Természetesen minden dia fejléc-/lábléckezelője egyedi testreszabást tesz lehetővé.
 
-4. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használd a pip parancsot: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használd a pip parancsot: `pip install aspose.slides`.
 
-5. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Ingyenes próbaverzióval kezdheted, de a teljes funkciók eléréséhez licenc beszerzése ajánlott.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Ingyenes próbaverzióval kezdheted, de a teljes funkciók eléréséhez licenc beszerzése ajánlott.
 
 ## Erőforrás
 

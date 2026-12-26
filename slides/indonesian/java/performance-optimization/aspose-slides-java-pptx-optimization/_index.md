@@ -152,20 +152,20 @@ Anda telah mempelajari cara menggunakan Aspose.Slides untuk Java guna mengoptima
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka untuk mengelola presentasi PowerPoint dalam aplikasi Java, menawarkan fitur untuk membuat, mengedit, dan menyimpan file PPTX.
+**Apa itu Aspose.Slides?**  
+Pustaka untuk mengelola presentasi PowerPoint dalam aplikasi Java, menawarkan fitur untuk membuat, mengedit, dan menyimpan file PPTX.
 
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan `dispose` metode untuk membebaskan sumber daya segera setelah memproses setiap presentasi.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan `dispose` metode untuk membebaskan sumber daya segera setelah memproses setiap presentasi.
 
-3. **Bisakah Aspose.Slides melewati elemen selain tautan JavaScript?**
-   - Ya, jelajahi opsi tambahan di `PptxOptions` kelas untuk penyesuaian lebih lanjut.
+**Bisakah Aspose.Slides melewati elemen selain tautan JavaScript?**  
+Ya, jelajahi opsi tambahan di `PptxOptions` kelas untuk penyesuaian lebih lanjut.
 
-4. **Bagaimana jika saya mengalami kesalahan saat menyimpan berkas?**
-   - Periksa jalur berkas Anda dan pastikan Anda memiliki izin yang memadai untuk menulis berkas ke direktori yang ditentukan.
+**Bagaimana jika saya mengalami kesalahan saat menyimpan berkas?**  
+Periksa jalur berkas Anda dan pastikan Anda memiliki izin yang memadai untuk menulis berkas ke direktori yang ditentukan.
 
-5. **Bagaimana cara menguji Aspose.Slides tanpa langsung membelinya?**
-   - Mulailah dengan versi uji coba gratis, yang mencakup semua fitur untuk tujuan evaluasi.
+**Bagaimana cara menguji Aspose.Slides tanpa langsung membelinya?**  
+Mulailah dengan versi uji coba gratis, yang mencakup semua fitur untuk tujuan evaluasi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose](https://reference.aspose.com/slides/java/)

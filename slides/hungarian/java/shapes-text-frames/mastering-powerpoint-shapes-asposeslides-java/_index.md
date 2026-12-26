@@ -165,12 +165,14 @@ Most már elsajátítottad az alakzatok létrehozásának és összekapcsolásá
 
 ## GYIK szekció
 
-1. **Mi van, ha az alakzataim nem kapcsolódnak egymáshoz?**
-   - Győződjön meg arról, hogy a csatlakozási webhely indexei érvényes határokon belül vannak.
-2. **Használhatok más alakzatokat is?**
-   - Igen, fedezz fel különféle `ShapeType` az Aspose.Slides-ban elérhető opciók.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Alkalmazza a korábban tárgyalt teljesítményoptimalizálási stratégiákat.
+**Mi van, ha az alakzataim nem kapcsolódnak egymáshoz?**  
+Győződjön meg arról, hogy a csatlakozási webhely indexei érvényes határokon belül vannak.
+
+**Használhatok más alakzatokat is?**  
+Igen, fedezz fel különféle `ShapeType` az Aspose.Slides-ban elérhető opciók.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Alkalmazza a korábban tárgyalt teljesítményoptimalizálási stratégiákat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

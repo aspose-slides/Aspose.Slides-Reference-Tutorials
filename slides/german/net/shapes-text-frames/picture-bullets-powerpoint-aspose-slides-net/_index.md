@@ -151,16 +151,21 @@ Sie haben gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für .NE
 **Nächste Schritte**: Versuchen Sie, diese Techniken in ein reales Projekt zu integrieren, oder erkunden Sie zusätzliche Anpassungsmöglichkeiten wie Animationen und Folienübergänge.
 
 ## FAQ-Bereich
-1. **Wie ändere ich die Größe des Aufzählungsbildes?**
-   - Passen Sie die `paragraph.ParagraphFormat.Bullet.Height` Eigentum.
-2. **Kann ich in einer Präsentation mehrere Bilder für Aufzählungszeichen hinzufügen?**
-   - Ja, laden Sie unterschiedliche Bilder hoch und ordnen Sie diese je nach Bedarf Absätzen zu.
-3. **Welche Dateiformate unterstützt Aspose.Slides?**
-   - Neben PPTX und PPT unterstützt es PDFs, SVGs und mehr.
-4. **Gibt es Beschränkungen hinsichtlich der Bildgröße für Aufzählungszeichen?**
-   - Keine bestimmte Begrenzung, aber größere Bilder können die Leistung beeinträchtigen.
-5. **Kann ich die Folienerstellung mit Aspose.Slides automatisieren?**
-   - Absolut! Sie können ganze Präsentationen programmgesteuert skripten.
+
+**Wie ändere ich die Größe des Aufzählungsbildes?**  
+Passen Sie die `paragraph.ParagraphFormat.Bullet.Height` Eigentum.
+
+**Kann ich in einer Präsentation mehrere Bilder für Aufzählungszeichen hinzufügen?**  
+Ja, laden Sie unterschiedliche Bilder hoch und ordnen Sie diese je nach Bedarf Absätzen zu.
+
+**Welche Dateiformate unterstützt Aspose.Slides?**  
+Neben PPTX und PPT unterstützt es PDFs, SVGs und mehr.
+
+**Gibt es Beschränkungen hinsichtlich der Bildgröße für Aufzählungszeichen?**  
+Keine bestimmte Begrenzung, aber größere Bilder können die Leistung beeinträchtigen.
+
+**Kann ich die Folienerstellung mit Aspose.Slides automatisieren?**  
+Absolut! Sie können ganze Präsentationen programmgesteuert skripten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -135,16 +135,22 @@ För att optimera prestandan när du använder Aspose.Slides:
 ## Slutsats
 Vid det här laget bör du ha en god förståelse för hur man använder Aspose.Slides för Java för att skapa miniatyrbilder med anteckningar och ändra standardteckensnitt. Dessa funktioner kan avsevärt förbättra presentationshanteringsprocessen i olika applikationer. För vidare utforskning kan du experimentera med andra renderingsalternativ som finns tillgängliga i Aspose.Slides.
 ## FAQ-sektion
-1. **Kan jag ändra teckenstorleken när jag ställer in ett vanligt standardteckensnitt?**
-   - Ja, du kan anpassa teckenstorlekar och stilar genom att komma åt specifika textelement i bilder.
-2. **Är det möjligt att rendera miniatyrbilder för alla bilder i en presentation?**
-   - Absolut! Gå igenom varje bild med hjälp av `pres.getSlides().size()` och tillämpa renderingslogiken därefter.
-3. **Hur hanterar jag undantag när jag sparar bilder?**
-   - Använd try-catch-block runt din bildsparande kod för att hantera potentiella IOExceptions på ett smidigt sätt.
-4. **Kan Aspose.Slides användas med andra programmeringsspråk?**
-   - Ja, den stöder flera språk inklusive .NET, C++ och fler.
-5. **Vilka licensalternativ finns det för att använda Aspose.Slides efter provperioden?**
-   - Du kan köpa en licens eller välja prenumerationsbaserade modeller för att låsa upp alla funktioner.
+
+**Kan jag ändra teckenstorleken när jag ställer in ett vanligt standardteckensnitt?**  
+Ja, du kan anpassa teckenstorlekar och stilar genom att komma åt specifika textelement i bilder.
+
+**Är det möjligt att rendera miniatyrbilder för alla bilder i en presentation?**  
+Absolut! Gå igenom varje bild med hjälp av `pres.getSlides().size()` och tillämpa renderingslogiken därefter.
+
+**Hur hanterar jag undantag när jag sparar bilder?**  
+Använd try-catch-block runt din bildsparande kod för att hantera potentiella IOExceptions på ett smidigt sätt.
+
+**Kan Aspose.Slides användas med andra programmeringsspråk?**  
+Ja, den stöder flera språk inklusive .NET, C++ och fler.
+
+**Vilka licensalternativ finns det för att använda Aspose.Slides efter provperioden?**  
+Du kan köpa en licens eller välja prenumerationsbaserade modeller för att låsa upp alla funktioner.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner senaste versionen](https://releases.aspose.com/slides/java/)

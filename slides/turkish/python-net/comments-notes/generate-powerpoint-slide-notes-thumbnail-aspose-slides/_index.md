@@ -125,16 +125,21 @@ Sonraki adımlar arasında Aspose.Slides'ın daha fazla özelliğini keşfetmek 
 **Harekete Geçme Çağrısı:** Bu çözümü bir sonraki projenizde uygulamaya çalışın ve sunum yönetiminizi nasıl geliştirdiğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için sağlam bir kütüphane.
-2. **Küçük resim boyutlarını nasıl özelleştirebilirim?**
-   - Ayarlamak `desired_x` Ve `desired_y` Ölçekleme hesaplamalarında.
-3. **Bu komut dosyası aynı anda birden fazla slaydı işleyebilir mi?**
-   - Evet, gerekirse döngüyü tüm slaytlar üzerinde yineleyecek şekilde değiştirin.
-4. **Küçük resim oluştururken sık karşılaşılan hatalar nelerdir?**
-   - Dosya yollarını, kitaplık sürümlerini ve bellek yönetimi uygulamalarını kontrol edin.
-5. **Küçük resmimdeki ölçekleme sorunlarını nasıl giderebilirim?**
-   - Ölçek hesaplamalarınızı tekrar gözden geçirerek, bunların istenen çıktı boyutlarıyla eşleştiğinden emin olun.
+
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için sağlam bir kütüphane.
+
+**Küçük resim boyutlarını nasıl özelleştirebilirim?**  
+Ayarlamak `desired_x` Ve `desired_y` Ölçekleme hesaplamalarında.
+
+**Bu komut dosyası aynı anda birden fazla slaydı işleyebilir mi?**  
+Evet, gerekirse döngüyü tüm slaytlar üzerinde yineleyecek şekilde değiştirin.
+
+**Küçük resim oluştururken sık karşılaşılan hatalar nelerdir?**  
+Dosya yollarını, kitaplık sürümlerini ve bellek yönetimi uygulamalarını kontrol edin.
+
+**Küçük resmimdeki ölçekleme sorunlarını nasıl giderebilirim?**  
+Ölçek hesaplamalarınızı tekrar gözden geçirerek, bunların istenen çıktı boyutlarıyla eşleştiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

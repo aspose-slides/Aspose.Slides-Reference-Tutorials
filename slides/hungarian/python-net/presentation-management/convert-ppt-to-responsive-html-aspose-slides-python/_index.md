@@ -134,16 +134,20 @@ Ezután érdemes lehet az Aspose.Slides további funkcióit is felfedezni, vagy 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
-2. **Átalakíthatom a PPTX fájlokat reszponzív HTML-lé a minőség romlása nélkül?**
-   - Igen, amennyiben helyesen konfigurálja a beállításokat, és a mellékelt eszközöket használja, mint például a `ResponsiveHtmlController`.
-3. **Ingyenesen elérhető az Aspose.Slides Pythonban?**
-   - Próbaverzió érhető el bizonyos korlátozásokkal; a teljes licenc megvásárlásához szükséges.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Előzetesen optimalizálja a fájlokat, figyelje az erőforrás-felhasználást, és alkalmazzon hatékony kódolási gyakorlatokat.
-5. **Milyen platformokon működik a reszponzív HTML?**
-   - A reszponzív HTML kompatibilis a modern webböngészőkkel asztali számítógépeken, táblagépeken és okostelefonokon.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
+
+**Átalakíthatom a PPTX fájlokat reszponzív HTML-lé a minőség romlása nélkül?**  
+Igen, amennyiben helyesen konfigurálja a beállításokat, és a mellékelt eszközöket használja, mint például a `ResponsiveHtmlController`.
+
+**Ingyenesen elérhető az Aspose.Slides Pythonban?**  
+Próbaverzió érhető el bizonyos korlátozásokkal; a teljes licenc megvásárlásához szükséges.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Előzetesen optimalizálja a fájlokat, figyelje az erőforrás-felhasználást, és alkalmazzon hatékony kódolási gyakorlatokat.
+
+**Milyen platformokon működik a reszponzív HTML?**  
+A reszponzív HTML kompatibilis a modern webböngészőkkel asztali számítógépeken, táblagépeken és okostelefonokon.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

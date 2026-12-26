@@ -206,5 +206,5 @@ Aspose.Slides를 사용할 때:
 
 ## FAQ 섹션
 
-1. **표 셀의 모든 텍스트의 글꼴 크기를 변경하려면 어떻게 해야 하나요?**
-   - 사용 `PortionFormat.setFontHeight()` 모든 셀에 걸쳐 원하는 글꼴 높이를 설정합니다.
+**표 셀의 모든 텍스트의 글꼴 크기를 변경하려면 어떻게 해야 하나요?**  
+사용 `PortionFormat.setFontHeight()` 모든 셀에 걸쳐 원하는 글꼴 높이를 설정합니다.

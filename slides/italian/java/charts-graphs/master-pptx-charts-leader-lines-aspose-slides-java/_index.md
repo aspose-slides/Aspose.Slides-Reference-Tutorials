@@ -177,20 +177,21 @@ Abbiamo esplorato la configurazione di presentazioni, l'accesso ai grafici, la p
 Per approfondire ulteriormente, esplora l'ampio [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) oppure prova nuove sfide con la biblioteca.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Java?**
-   - Utilizzare le dipendenze Maven o Gradle come mostrato sopra, oppure scaricare direttamente da [Sito web di Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Posso modificare più grafici in una singola presentazione?**
-   - Sì, è possibile scorrere diapositive e forme per accedere a più grafici.
+**Come faccio a installare Aspose.Slides per Java?**  
+Utilizzare le dipendenze Maven o Gradle come mostrato sopra, oppure scaricare direttamente da [Sito web di Aspose](https://releases.aspose.com/slides/java/).
 
-3. **Cosa succede se le linee guida non sono visibili?**
-   - Assicurarsi che le etichette dei dati abbiano `showLeaderLines` impostato su vero.
+**Posso modificare più grafici in una singola presentazione?**  
+Sì, è possibile scorrere diapositive e forme per accedere a più grafici.
 
-4. **Come posso risolvere i problemi di installazione?**
-   - Verificare che le versioni delle dipendenze corrispondano alla configurazione del progetto; consultare [Forum di Aspose](https://forum.aspose.com/c/slides/11) per supporto.
+**Cosa succede se le linee guida non sono visibili?**  
+Assicurarsi che le etichette dei dati abbiano `showLeaderLines` impostato su vero.
 
-5. **Aspose.Slides Java è compatibile con tutti i formati PowerPoint?**
-   - Supporta vari formati, tra cui PPT e PPTX. Consulta la documentazione per i dettagli.
+**Come posso risolvere i problemi di installazione?**  
+Verificare che le versioni delle dipendenze corrispondano alla configurazione del progetto; consultare [Forum di Aspose](https://forum.aspose.com/c/slides/11) per supporto.
+
+**Aspose.Slides Java è compatibile con tutti i formati PowerPoint?**  
+Supporta vari formati, tra cui PPT e PPTX. Consulta la documentazione per i dettagli.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

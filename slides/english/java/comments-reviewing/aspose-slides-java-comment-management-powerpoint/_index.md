@@ -179,15 +179,20 @@ This tutorial has guided you through adding and removing parent comments in Powe
 - Consider integrating Aspose.Slides Java with other tools to automate presentation tasks.
 
 ## FAQ Section
-1. **What are parent comments?**
-   - Parent comments serve as primary annotations on a slide, to which replies can be attached, fostering structured feedback.
-2. **How do I handle multiple authors for comments?**
-   - Add different `ICommentAuthor` instances representing each author and attach their respective comments.
-3. **Can I remove only specific replies without affecting the main comment?**
-   - Currently, removing a parent comment also deletes its replies. Consider manually managing comments if selective removal is needed.
-4. **What are some common issues with Aspose.Slides Java performance?**
-   - Performance may degrade with very large presentations; optimize by managing memory and processing efficiently.
-5. **Where can I get support for advanced usage of Aspose.Slides?**
-   - Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for community support or contact their customer service for more assistance.
+
+**What are parent comments?**  
+Parent comments serve as primary annotations on a slide, to which replies can be attached, fostering structured feedback.
+
+**How do I handle multiple authors for comments?**  
+Add different `ICommentAuthor` instances representing each author and attach their respective comments.
+
+**Can I remove only specific replies without affecting the main comment?**  
+Currently, removing a parent comment also deletes its replies. Consider manually managing comments if selective removal is needed.
+
+**What are some common issues with Aspose.Slides Java performance?**  
+Performance may degrade with very large presentations; optimize by managing memory and processing efficiently.
+
+**Where can I get support for advanced usage of Aspose.Slides?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for community support or contact their customer service for more assistance.
 
 ## Resources

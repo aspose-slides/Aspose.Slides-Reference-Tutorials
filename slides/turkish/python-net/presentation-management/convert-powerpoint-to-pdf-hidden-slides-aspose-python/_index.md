@@ -103,16 +103,21 @@ Bu kılavuzu takip ederek, artık gizli olanlar da dahil olmak üzere tüm slayt
 Daha fazla araştırma için Aspose.Slides tarafından sunulan diğer özellikleri denemeyi veya projelerinizde diğer veri işleme sistemleriyle entegre etmeyi düşünün. Bu çözümü bir sonraki projenizde uygulamaktan çekinmeyin!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarınızı Python uygulamaları içerisinde düzenlemenize olanak sağlayan güçlü bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Komutu kullanın `pip install aspose.slides`.
-3. **Gizli slaytlar olmadan slaytları dönüştürebilir miyim?**
-   - Evet, basitçe ayarlayın `pdf_options.show_hidden_slides = False`.
-4. **Bu özellik ücretsiz olarak mı sunuluyor?**
-   - Sınırlı özelliklere sahip bir deneme sürümü mevcuttur.
-5. **Dönüşümüm başarısız olursa ne yapmalıyım?**
-   - Dosya yollarınızı kontrol edin ve gerekiyorsa geçerli bir lisansa sahip olduğunuzdan emin olun.
+
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarınızı Python uygulamaları içerisinde düzenlemenize olanak sağlayan güçlü bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Komutu kullanın `pip install aspose.slides`.
+
+**Gizli slaytlar olmadan slaytları dönüştürebilir miyim?**  
+Evet, basitçe ayarlayın `pdf_options.show_hidden_slides = False`.
+
+**Bu özellik ücretsiz olarak mı sunuluyor?**  
+Sınırlı özelliklere sahip bir deneme sürümü mevcuttur.
+
+**Dönüşümüm başarısız olursa ne yapmalıyım?**  
+Dosya yollarınızı kontrol edin ve gerekiyorsa geçerli bir lisansa sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -143,16 +143,21 @@ pres.Save(resultPath, SaveFormat.Pptx);
 深入了解 Aspose.Slides 的更多功能 [文件](https://reference.aspose.com/slides/net/)。嘗試不同的佈局、媒體類型和過渡來增強您的簡報設計。
 
 ## 常見問題部分
-1. **我可以在一張投影片中新增多個部分嗎？**
-   是的，您可以使用 `AddSection`。
-2. **除了 PPTX 之外，Aspose.Slides 還支援哪些格式？**
-   它支援多種格式，包括PPT、ODP和PDF。
-3. **如何更改現有投影片的版面？**
-   您可以使用簡報物件中的 LayoutSlide 集合來修改投影片佈局。
-4. **我可以使用 Aspose.Slides 進行批次簡報嗎？**
-   當然，它的設計目的是有效率地處理批量操作。
-5. **如果我的授權在開發過程中過期怎麼辦？**
-   考慮申請臨時駕照或透過以下方式續簽現有駕照 [Aspose 的購買門戶](https://purchase。aspose.com/buy).
+
+**我可以在一張投影片中新增多個部分嗎？**  
+是的，您可以使用 `AddSection`。
+
+**除了 PPTX 之外，Aspose.Slides 還支援哪些格式？**  
+它支援多種格式，包括PPT、ODP和PDF。
+
+**如何更改現有投影片的版面？**  
+您可以使用簡報物件中的 LayoutSlide 集合來修改投影片佈局。
+
+**我可以使用 Aspose.Slides 進行批次簡報嗎？**  
+當然，它的設計目的是有效率地處理批量操作。
+
+**如果我的授權在開發過程中過期怎麼辦？**  
+考慮申請臨時駕照或透過以下方式續簽現有駕照 [Aspose 的購買門戶](https://purchase。aspose.com/buy).
 
 ## 資源
 - **文件**：了解更多信息 [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

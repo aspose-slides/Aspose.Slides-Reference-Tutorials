@@ -173,20 +173,20 @@ Per esplorare ulteriormente le potenzialità di Aspose.Slides, valuta la possibi
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per tutte le funzionalità di Aspose.Slides?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea gratuita.
+**Come posso ottenere una licenza temporanea per tutte le funzionalità di Aspose.Slides?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea gratuita.
 
-2. **Posso usare altre forme geometriche con Aspose.Slides?**
-   - Sì, puoi calcolare i percorsi per qualsiasi forma personalizzata e integrarli in modo simile.
+**Posso usare altre forme geometriche con Aspose.Slides?**  
+Sì, puoi calcolare i percorsi per qualsiasi forma personalizzata e integrarli in modo simile.
 
-3. **Cosa devo fare se la mia presentazione non viene salvata correttamente?**
-   - Controllare i permessi dei file e assicurarsi che il percorso della directory di output sia corretto.
+**Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
+Controllare i permessi dei file e assicurarsi che il percorso della directory di output sia corretto.
 
-4. **Python è l'unico linguaggio supportato da Aspose.Slides?**
-   - No, supporta vari linguaggi tra cui C#, Java e altri.
+**Python è l'unico linguaggio supportato da Aspose.Slides?**  
+No, supporta vari linguaggi tra cui C#, Java e altri.
 
-5. **Dove posso trovare altre risorse o porre domande su Aspose.Slides?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e [forum di supporto](https://forum.aspose.com/c/slides/11) per ottenere aiuto dalla comunità.
+**Dove posso trovare altre risorse o porre domande su Aspose.Slides?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e [forum di supporto](https://forum.aspose.com/c/slides/11) per ottenere aiuto dalla comunità.
 
 ## Risorse
 

@@ -139,16 +139,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép tạo, xử lý và trích xuất thông tin từ các tệp PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể trích xuất ID hình dạng từ tất cả các slide cùng một lúc không?**
-   - Vâng, lặp lại `presentation.slides` để truy cập vào từng slide và hình dạng của nó.
-4. **Một số vấn đề thường gặp khi truy cập hình dạng là gì?**
-   - Đảm bảo đường dẫn tệp chính xác, quyền được thiết lập và các phần phụ thuộc được cài đặt.
-5. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Thăm nom [trang này](https://purchase.aspose.com/buy) để mua hoặc yêu cầu cấp giấy phép tạm thời.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép tạo, xử lý và trích xuất thông tin từ các tệp PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể trích xuất ID hình dạng từ tất cả các slide cùng một lúc không?**  
+Vâng, lặp lại `presentation.slides` để truy cập vào từng slide và hình dạng của nó.
+
+**Một số vấn đề thường gặp khi truy cập hình dạng là gì?**  
+Đảm bảo đường dẫn tệp chính xác, quyền được thiết lập và các phần phụ thuộc được cài đặt.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Thăm nom [trang này](https://purchase.aspose.com/buy) để mua hoặc yêu cầu cấp giấy phép tạm thời.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

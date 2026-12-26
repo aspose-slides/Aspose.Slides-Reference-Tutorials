@@ -132,20 +132,20 @@ Sẵn sàng để tiến xa hơn? Áp dụng các kỹ thuật này vào bài th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác các tệp PowerPoint bằng Python.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác các tệp PowerPoint bằng Python.
 
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, với những hạn chế theo tùy chọn dùng thử miễn phí hoặc giấy phép tạm thời.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, với những hạn chế theo tùy chọn dùng thử miễn phí hoặc giấy phép tạm thời.
 
-4. **Tôi có thể tạo loại biểu đồ nào bằng Aspose.Slides?**
-   - Nhiều loại biểu đồ bao gồm biểu đồ cột, biểu đồ thanh, biểu đồ đường và biểu đồ hình tròn.
+**Tôi có thể tạo loại biểu đồ nào bằng Aspose.Slides?**  
+Nhiều loại biểu đồ bao gồm biểu đồ cột, biểu đồ thanh, biểu đồ đường và biểu đồ hình tròn.
 
-5. **Làm thế nào để lưu những thay đổi vào bài thuyết trình PowerPoint của tôi?**
-   - Sử dụng `pres.save()` phương pháp với đường dẫn tập tin và định dạng mong muốn.
+**Làm thế nào để lưu những thay đổi vào bài thuyết trình PowerPoint của tôi?**  
+Sử dụng `pres.save()` phương pháp với đường dẫn tập tin và định dạng mong muốn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

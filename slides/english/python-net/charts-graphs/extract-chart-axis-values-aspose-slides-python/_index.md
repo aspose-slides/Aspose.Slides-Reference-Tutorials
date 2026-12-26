@@ -140,20 +140,20 @@ By following this guide, you've learned how to extract and display axis values f
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A powerful library for manipulating PowerPoint presentations in various programming languages, including Python.
+**What is Aspose.Slides?**  
+A powerful library for manipulating PowerPoint presentations in various programming languages, including Python.
 
-2. **Can I extract axis values from all chart types?**
-   - Yes, most chart types supported by Aspose.Slides allow for value extraction.
+**Can I extract axis values from all chart types?**  
+Yes, most chart types supported by Aspose.Slides allow for value extraction.
 
-3. **Do I need a license to use Aspose.Slides for production?**
-   - While you can start with a free trial, a purchased or temporary license is needed for long-term and commercial usage.
+**Do I need a license to use Aspose.Slides for production?**  
+While you can start with a free trial, a purchased or temporary license is needed for long-term and commercial usage.
 
-4. **How do I update Aspose.Slides?**
-   - Use pip: `pip install --upgrade aspose.slides`.
+**How do I update Aspose.Slides?**  
+Use pip: `pip install --upgrade aspose.slides`.
 
-5. **Where can I find more resources on Aspose.Slides?**
-   - Check the official [Aspose documentation](https://reference.aspose.com/slides/python-net/).
+**Where can I find more resources on Aspose.Slides?**  
+Check the official [Aspose documentation](https://reference.aspose.com/slides/python-net/).
 
 ## Resources
 - **Documentation:** [Aspose Slides for Python.NET Documentation](https://reference.aspose.com/slides/python-net/)

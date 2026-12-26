@@ -148,16 +148,21 @@ Jeśli chcesz dowiedzieć się więcej, rozważ poeksperymentowanie z innymi fun
 - Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać dostęp do bardziej zaawansowanych funkcji.
 
 ## Sekcja FAQ
-1. **Jak zastosować funkcję rozciągania do wielu slajdów?**
-   - Przejrzyj zbiór slajdów i powtórz proces dla każdego slajdu.
-2. **Czy mogę używać tej funkcji także w przypadku innych formatów obrazów?**
-   - Tak, Aspose.Slides obsługuje różne formaty obrazów, takie jak PNG, JPEG i BMP.
-3. **Co się stanie, jeśli moja prezentacja ulegnie awarii w trakcie przetwarzania?**
-   - Upewnij się, że przydzielono wystarczającą ilość pamięci i sprawdź ścieżki plików pod kątem błędów.
-4. **Jak zaktualizować istniejący slajd, dodając nowe wypełnienie obrazem?**
-   - Uzyskaj dostęp do wybranego slajdu i zamień jego bieżącą ramkę obrazu za pomocą `addPictureFrame`.
-5. **Czy liczba zdjęć, które mogę dodać, jest ograniczona?**
-   - Wydajność może się różnić w zależności od zasobów systemowych, ale Aspose.Slides sprawnie obsługuje duże prezentacje.
+
+**Jak zastosować funkcję rozciągania do wielu slajdów?**  
+Przejrzyj zbiór slajdów i powtórz proces dla każdego slajdu.
+
+**Czy mogę używać tej funkcji także w przypadku innych formatów obrazów?**  
+Tak, Aspose.Slides obsługuje różne formaty obrazów, takie jak PNG, JPEG i BMP.
+
+**Co się stanie, jeśli moja prezentacja ulegnie awarii w trakcie przetwarzania?**  
+Upewnij się, że przydzielono wystarczającą ilość pamięci i sprawdź ścieżki plików pod kątem błędów.
+
+**Jak zaktualizować istniejący slajd, dodając nowe wypełnienie obrazem?**  
+Uzyskaj dostęp do wybranego slajdu i zamień jego bieżącą ramkę obrazu za pomocą `addPictureFrame`.
+
+**Czy liczba zdjęć, które mogę dodać, jest ograniczona?**  
+Wydajność może się różnić w zależności od zasobów systemowych, ale Aspose.Slides sprawnie obsługuje duże prezentacje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

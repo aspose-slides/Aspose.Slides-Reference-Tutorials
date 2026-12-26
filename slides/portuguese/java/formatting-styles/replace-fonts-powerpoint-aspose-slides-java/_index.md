@@ -144,16 +144,20 @@ Nós encorajamos você a tentar implementar esta solução em seus projetos!
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Posso substituir várias fontes de uma só vez?**
-   - Sim, repita o `replaceFont` método para cada par de fontes de origem e destino.
-2. **Funciona com todas as versões de arquivos do PowerPoint?**
-   - O Aspose.Slides suporta uma ampla variedade de formatos do PowerPoint. No entanto, sempre teste suas apresentações após as alterações.
-3. **E se a fonte que desejo substituir não estiver instalada na minha máquina?**
-   - Certifique-se de que as fontes de origem e de destino estejam disponíveis no diretório de fontes do seu sistema.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Considere o processamento em lote e a otimização da alocação de memória, conforme discutido em Considerações de desempenho acima.
-5. **Onde posso encontrar mais recursos sobre o Aspose.Slides para Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias e exemplos abrangentes.
+**Posso substituir várias fontes de uma só vez?**  
+Sim, repita o `replaceFont` método para cada par de fontes de origem e destino.
+
+**Funciona com todas as versões de arquivos do PowerPoint?**  
+O Aspose.Slides suporta uma ampla variedade de formatos do PowerPoint. No entanto, sempre teste suas apresentações após as alterações.
+
+**E se a fonte que desejo substituir não estiver instalada na minha máquina?**  
+Certifique-se de que as fontes de origem e de destino estejam disponíveis no diretório de fontes do seu sistema.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Considere o processamento em lote e a otimização da alocação de memória, conforme discutido em Considerações de desempenho acima.
+
+**Onde posso encontrar mais recursos sobre o Aspose.Slides para Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/slides/java/

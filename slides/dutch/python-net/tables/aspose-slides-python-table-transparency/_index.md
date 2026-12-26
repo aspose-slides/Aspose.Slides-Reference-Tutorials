@@ -126,16 +126,20 @@ Klaar om het uit te proberen? Duik in de code en begin vandaag nog met het aanpa
 
 ## FAQ-sectie
 
-1. **Kan ik de transparantie van meerdere tabellen tegelijk aanpassen?**
-   - Ja, u kunt over alle tabelvormen in een dia herhalen en de transparantie-instelling afzonderlijk toepassen.
-2. **Wat als mijn tabel niet de tweede vorm op mijn dia is?**
-   - Pas de index aan zodat deze overeenkomt met de positie van uw tabel of loop erdoorheen `pres.slides[0].shapes` om het dynamisch te lokaliseren.
-3. **Welke invloed heeft het wijzigen van de transparantie op het afdrukken?**
-   - Transparantie is mogelijk niet zichtbaar in gedrukte vorm. Controleer de duidelijkheid van de gedrukte inhoud door dit vooraf te testen.
-4. **Kan ik een tabel later weer volledig ondoorzichtig maken?**
-   - Ja, stel de transparantiewaarde terug naar 0 voor volledige dekking.
-5. **Welke andere aanpassingsopties zijn beschikbaar voor Aspose.Slides?**
-   - Ontdek functies zoals het aanpassen van de vormgrootte, het opmaken van tekst en dia-overgangen om uw presentaties nog aantrekkelijker te maken.
+**Kan ik de transparantie van meerdere tabellen tegelijk aanpassen?**  
+Ja, u kunt over alle tabelvormen in een dia herhalen en de transparantie-instelling afzonderlijk toepassen.
+
+**Wat als mijn tabel niet de tweede vorm op mijn dia is?**  
+Pas de index aan zodat deze overeenkomt met de positie van uw tabel of loop erdoorheen `pres.slides[0].shapes` om het dynamisch te lokaliseren.
+
+**Welke invloed heeft het wijzigen van de transparantie op het afdrukken?**  
+Transparantie is mogelijk niet zichtbaar in gedrukte vorm. Controleer de duidelijkheid van de gedrukte inhoud door dit vooraf te testen.
+
+**Kan ik een tabel later weer volledig ondoorzichtig maken?**  
+Ja, stel de transparantiewaarde terug naar 0 voor volledige dekking.
+
+**Welke andere aanpassingsopties zijn beschikbaar voor Aspose.Slides?**  
+Ontdek functies zoals het aanpassen van de vormgrootte, het opmaken van tekst en dia-overgangen om uw presentaties nog aantrekkelijker te maken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Python-documentatie](https://reference.aspose.com/slides/python-net/)

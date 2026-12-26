@@ -143,20 +143,20 @@ Prêt à aller plus loin ? Implémentez cette conversion dans votre prochain pr
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de manipuler des présentations PowerPoint par programmation, notamment en convertissant des diapositives en formats vidéo.
+**À quoi sert Aspose.Slides pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de manipuler des présentations PowerPoint par programmation, notamment en convertissant des diapositives en formats vidéo.
 
-2. **Comment régler la fréquence d'images de ma vidéo de sortie ?**
-   - Changer le `FPS` constante dans votre code pour définir différentes fréquences d'images.
+**Comment régler la fréquence d'images de ma vidéo de sortie ?**  
+Changer le `FPS` constante dans votre code pour définir différentes fréquences d'images.
 
-3. **Aspose.Slides peut-il gérer de grandes présentations sans problèmes de performances ?**
-   - Oui, avec une gestion appropriée de la mémoire et des techniques de traitement par lots.
+**Aspose.Slides peut-il gérer de grandes présentations sans problèmes de performances ?**  
+Oui, avec une gestion appropriée de la mémoire et des techniques de traitement par lots.
 
-4. **Une licence est-elle requise pour utiliser toutes les fonctionnalités d'Aspose.Slides ?**
-   - Un essai gratuit permet des fonctionnalités limitées ; pour un accès complet, une licence achetée ou temporaire est nécessaire.
+**Une licence est-elle requise pour utiliser toutes les fonctionnalités d'Aspose.Slides ?**  
+Un essai gratuit permet des fonctionnalités limitées ; pour un accès complet, une licence achetée ou temporaire est nécessaire.
 
-5. **Comment intégrer cette conversion vidéo dans d’autres systèmes ?**
-   - Exportez les images générées et utilisez des outils de montage vidéo ou des API pour les compiler en vidéos dans vos flux de travail existants.
+**Comment intégrer cette conversion vidéo dans d’autres systèmes ?**  
+Exportez les images générées et utilisez des outils de montage vidéo ou des API pour les compiler en vidéos dans vos flux de travail existants.
 
 ## Ressources
 

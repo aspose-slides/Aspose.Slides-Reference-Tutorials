@@ -127,20 +127,20 @@ Python용 Aspose.Slides를 시작하려면:
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 터미널에서.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 터미널에서.
 
-2. **무료 체험판을 상업적 목적으로 사용할 수 있나요?**
-   - 무료 평가판은 평가에 적합하지만 프로덕션 환경에서는 라이선스가 필요합니다.
+**무료 체험판을 상업적 목적으로 사용할 수 있나요?**  
+무료 평가판은 평가에 적합하지만 프로덕션 환경에서는 라이선스가 필요합니다.
 
-3. **어떤 차트 유형이 지원되나요?**
-   - Aspose.Slides는 클러스터형 막대형, 막대형, 선형, 원형 차트를 포함한 다양한 차트 유형을 지원합니다.
+**어떤 차트 유형이 지원되나요?**  
+Aspose.Slides는 클러스터형 막대형, 막대형, 선형, 원형 차트를 포함한 다양한 차트 유형을 지원합니다.
 
-4. **차트의 모양을 사용자 지정하려면 어떻게 해야 하나요?**
-   - 다음과 같은 속성을 사용하세요 `chart.chart_title.text_frame.text` 제목을 수정하거나 `chart.series[i].format.fill.fore_color` 색상을 위해서.
+**차트의 모양을 사용자 지정하려면 어떻게 해야 하나요?**  
+다음과 같은 속성을 사용하세요 `chart.chart_title.text_frame.text` 제목을 수정하거나 `chart.series[i].format.fill.fore_color` 색상을 위해서.
 
-5. **더 많은 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
+**더 많은 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 

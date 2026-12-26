@@ -147,20 +147,21 @@ Bu eğitim, Aspose.Slides for .NET kullanarak tüm slaytlardan notları kaldırm
 Denemeye hazır mısınız? Verimliliğinizi artırmak için çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint sunumlarınızı programlı bir şekilde düzenlemenize olanak sağlayan, not kaldırma gibi işlevler sunan bir kütüphanedir.
 
-2. **Bu özelliği büyük sunumlarda kullanabilir miyim?**
-   - Evet, ancak bellek kullanımına dikkat edin ve gerekirse slaytları gruplar halinde işlemeyi düşünün.
+**Aspose.Slides for .NET nedir?**  
+PowerPoint sunumlarınızı programlı bir şekilde düzenlemenize olanak sağlayan, not kaldırma gibi işlevler sunan bir kütüphanedir.
 
-3. **Bazı slaytlarda not bulunmadığında oluşan hataları nasıl düzeltebilirim?**
-   - Kod, istisnaları önlemek için kaldırmaya çalışmadan önce notların varlığını kontrol eder.
+**Bu özelliği büyük sunumlarda kullanabilir miyim?**  
+Evet, ancak bellek kullanımına dikkat edin ve gerekirse slaytları gruplar halinde işlemeyi düşünün.
 
-4. **Aspose.Slides .NET hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/net/) kapsamlı kılavuzlar ve API referansları için.
+**Bazı slaytlarda not bulunmadığında oluşan hataları nasıl düzeltebilirim?**  
+Kod, istisnaları önlemek için kaldırmaya çalışmadan önce notların varlığını kontrol eder.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Yardım için şunu kontrol edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) veya belgelere bakın.
+**Aspose.Slides .NET hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Yardım için şunu kontrol edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) veya belgelere bakın.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı özellikleri keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/).

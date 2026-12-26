@@ -125,20 +125,20 @@ pres.Save(outPath + "/Presentation-out-ArialBlack.html", SaveFormat.Html, htmlOp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar cualquier fuente para la conversión?**
-   Sí, siempre que la fuente esté instalada en su sistema o disponible en el contexto de la aplicación.
+**¿Puedo utilizar cualquier fuente para la conversión?**  
+Sí, siempre que la fuente esté instalada en su sistema o disponible en el contexto de la aplicación.
 
-2. **¿Qué pasa si mi HTML convertido no se muestra correctamente?**
-   Asegúrese de que todas las fuentes estén correctamente incrustadas y que las rutas a los recursos sean correctas.
+**¿Qué pasa si mi HTML convertido no se muestra correctamente?**  
+Asegúrese de que todas las fuentes estén correctamente incrustadas y que las rutas a los recursos sean correctas.
 
-3. **¿Cómo manejo presentaciones grandes durante la conversión?**
-   Considere dividir archivos grandes en secciones más pequeñas para realizar conversiones más manejables.
+**¿Cómo manejo presentaciones grandes durante la conversión?**  
+Considere dividir archivos grandes en secciones más pequeñas para realizar conversiones más manejables.
 
-4. **¿Es posible automatizar este proceso?**
-   ¡Por supuesto! Puedes programar el proceso de conversión usando las funciones de automatización de .NET.
+**¿Es posible automatizar este proceso?**  
+¡Por supuesto! Puedes programar el proceso de conversión usando las funciones de automatización de .NET.
 
-5. **¿Puedo cambiar las fuentes dinámicamente según el contenido?**
-   Sí, pero necesitarás implementar lógica adicional para manejar los cambios de fuente programáticamente.
+**¿Puedo cambiar las fuentes dinámicamente según el contenido?**  
+Sí, pero necesitarás implementar lógica adicional para manejar los cambios de fuente programáticamente.
 
 ## Recursos
 

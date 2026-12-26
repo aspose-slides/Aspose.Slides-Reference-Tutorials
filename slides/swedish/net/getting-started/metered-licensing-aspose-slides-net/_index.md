@@ -144,16 +144,20 @@ Varför inte prova att implementera mätlicensiering i ditt nästa projekt? För
 
 ## FAQ-sektion
 
-1. **Vad är mätlicensering?**
-   - Det låter dig betala baserat på din faktiska användning, vilket optimerar kostnaderna genom att förhindra överanvändning.
-2. **Hur får jag en tillfällig licens för Aspose.Slides?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna.
-3. **Kan mätlicensering användas med andra Aspose-produkter?**
-   - Ja, liknande funktioner finns tillgängliga i olika Aspose API:er för olika plattformar.
-4. **Vad händer om mina API-gränser överskrids?**
-   - Användningen kommer att upphöra tills din nästa faktureringscykel eller när ytterligare resurser har allokerats.
-5. **Hur kan jag felsöka problem med mätad licensering?**
-   - Kontrollera giltigheten för dina nycklar och övervaka API-användningen för att identifiera potentiella problem.
+**Vad är mätlicensering?**  
+Det låter dig betala baserat på din faktiska användning, vilket optimerar kostnaderna genom att förhindra överanvändning.
+
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna.
+
+**Kan mätlicensering användas med andra Aspose-produkter?**  
+Ja, liknande funktioner finns tillgängliga i olika Aspose API:er för olika plattformar.
+
+**Vad händer om mina API-gränser överskrids?**  
+Användningen kommer att upphöra tills din nästa faktureringscykel eller när ytterligare resurser har allokerats.
+
+**Hur kan jag felsöka problem med mätad licensering?**  
+Kontrollera giltigheten för dina nycklar och övervaka API-användningen för att identifiera potentiella problem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

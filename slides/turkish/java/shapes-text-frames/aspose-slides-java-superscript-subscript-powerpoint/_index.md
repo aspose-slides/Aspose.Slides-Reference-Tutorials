@@ -199,17 +199,17 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bir sonraki pro
 
 ## SSS Bölümü
 
-1. **Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml` dosya.
+**Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml` dosya.
 
-2. **Pozitif kaçış değeri neyi temsil eder?**
-   - Pozitif çıkış, metni yukarı doğru kaydırarak üst simge efekti yaratır.
+**Pozitif kaçış değeri neyi temsil eder?**  
+Pozitif çıkış, metni yukarı doğru kaydırarak üst simge efekti yaratır.
 
-3. **Aspose.Slides'ı hem .NET hem de Java için kullanabilir miyim?**
-   - Evet, Aspose .NET ve Java dahil olmak üzere birçok platform için kütüphaneler sağlar.
+**Aspose.Slides'ı hem .NET hem de Java için kullanabilir miyim?**  
+Evet, Aspose .NET ve Java dahil olmak üzere birçok platform için kütüphaneler sağlar.
 
-4. **Slaytlarda üst simge/alt simge kullanımında herhangi bir sınırlama var mı?**
-   - Metin boyutunuzun uygun olduğundan emin olun, çünkü aşırı kaçış değerleri okunabilirliği etkileyebilir.
+**Slaytlarda üst simge/alt simge kullanımında herhangi bir sınırlama var mı?**  
+Metin boyutunuzun uygun olduğundan emin olun, çünkü aşırı kaçış değerleri okunabilirliği etkileyebilir.
 
 ## Ek Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/java/)

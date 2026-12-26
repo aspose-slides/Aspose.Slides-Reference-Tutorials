@@ -146,20 +146,21 @@ Artık PPTX dosyalarındaki tabloları etkili bir şekilde yönetmek için Aspos
 - Bu teknikleri daha büyük projelere entegre edin veya sunum iş akışlarını otomatikleştirin.
 
 ## SSS Bölümü (H2)
-1. **Java için Aspose.Slides'ı nasıl yüklerim?** 
-   Maven veya Gradle kullanın veya JAR'ı doğrudan resmi siteden indirin.
 
-2. **Aspose.Slides'ı Linux sisteminde kullanabilir miyim?**
-   Evet, Aspose.Slides platformlar arasıdır ve JDK 16 ve üzerini destekleyen her türlü ortamda çalışır.
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Maven veya Gradle kullanın veya JAR'ı doğrudan resmi siteden indirin.
 
-3. **Tablom doğru tanımlanmamışsa ne yapmalıyım?**
-   Tüm şekillerin düzgün bir şekilde yinelendiğinden emin olun ve PPTX belgenizin dosya yolunu doğrulayın.
+**Aspose.Slides'ı Linux sisteminde kullanabilir miyim?**  
+Evet, Aspose.Slides platformlar arasıdır ve JDK 16 ve üzerini destekleyen her türlü ortamda çalışır.
 
-4. **Çok büyük sunumları verimli bir şekilde yönetmenin bir yolu var mı?**
-   Evet, işiniz bittiğinde nesneleri elden çıkararak ve veri işleme döngülerini optimize ederek kaynakları dikkatli bir şekilde yönetin.
+**Tablom doğru tanımlanmamışsa ne yapmalıyım?**  
+Tüm şekillerin düzgün bir şekilde yinelendiğinden emin olun ve PPTX belgenizin dosya yolunu doğrulayın.
 
-5. **Aspose.Slides sorunları için nasıl destek alabilirim?**
-   Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/slides/11) Soru sormak veya mevcut çözümleri bulmak için.
+**Çok büyük sunumları verimli bir şekilde yönetmenin bir yolu var mı?**  
+Evet, işiniz bittiğinde nesneleri elden çıkararak ve veri işleme döngülerini optimize ederek kaynakları dikkatli bir şekilde yönetin.
+
+**Aspose.Slides sorunları için nasıl destek alabilirim?**  
+Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/slides/11) Soru sormak veya mevcut çözümleri bulmak için.
 
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/slides/java/

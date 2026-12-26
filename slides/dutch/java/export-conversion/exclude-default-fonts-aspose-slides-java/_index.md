@@ -101,16 +101,22 @@ Om uw vaardigheden verder te verbeteren, kunt u andere functies van Aspose.Slide
 **Volgende stappen:**
 Experimenteer met verschillende lettertype-uitsluitingen en zie hoe ze de uiteindelijke HTML-uitvoer beïnvloeden. Overweeg deze technieken te integreren in geautomatiseerde workflows om documentconversieprocessen te stroomlijnen.
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek voor het bewerken van presentaties in Java-toepassingen.
-2. **Hoe verkrijg ik een licentie voor langdurig gebruik?**
-   - Bezoek de [aankooppagina](https://purchase.aspose.com/buy) om licentieopties te kopen of er informatie over op te vragen.
-3. **Kan ik meerdere lettertypen tegelijk uitsluiten?**
-   - Ja, voeg alle lettertypenamen toe die u wilt uitsluiten in de `fontNameExcludeList` reeks.
-4. **Wat moet ik doen als er lettertypen ontbreken in mijn HTML-uitvoer?**
-   - Zorg ervoor dat uw aangepaste HTML-controller correct is geconfigureerd en dat de paden nauwkeurig zijn ingesteld.
-5. **Heeft het uitsluiten van lettertypen gevolgen voor de prestaties?**
-   - Grote lettertypebibliotheken kunnen de prestaties beïnvloeden. Optimaliseer indien nodig met de geheugenbeheerfuncties van Aspose.
+
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek voor het bewerken van presentaties in Java-toepassingen.
+
+**Hoe verkrijg ik een licentie voor langdurig gebruik?**  
+Bezoek de [aankooppagina](https://purchase.aspose.com/buy) om licentieopties te kopen of er informatie over op te vragen.
+
+**Kan ik meerdere lettertypen tegelijk uitsluiten?**  
+Ja, voeg alle lettertypenamen toe die u wilt uitsluiten in de `fontNameExcludeList` reeks.
+
+**Wat moet ik doen als er lettertypen ontbreken in mijn HTML-uitvoer?**  
+Zorg ervoor dat uw aangepaste HTML-controller correct is geconfigureerd en dat de paden nauwkeurig zijn ingesteld.
+
+**Heeft het uitsluiten van lettertypen gevolgen voor de prestaties?**  
+Grote lettertypebibliotheken kunnen de prestaties beïnvloeden. Optimaliseer indien nodig met de geheugenbeheerfuncties van Aspose.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)
 - [Download Bibliotheek](https://releases.aspose.com/slides/java/)

@@ -158,16 +158,21 @@ Redo att omsätta detta i praktiken? Experimentera med olika texter och scenarie
 ## FAQ-sektion
 
 ### Vanliga frågor:
-1. **Hur hanterar jag skiftlägeskänslighet när jag ersätter text?**
-   - Aspose.Slides utför en skiftlägeskänslig sökning som standard, men du kan ändra logiken för att ignorera skiftlägen.
-2. **Kan jag ersätta text i flera presentationer samtidigt?**
-   - Ja, iterera över dina presentationsfiler i en loop och tillämpa samma logik.
-3. **Vad händer om min platsmarkör visas som en del av ett annat ord?**
-   - Justera dina sökkriterier eller använd reguljära uttryck för mer exakt matchning.
-4. **Finns det stöd för att ersätta bilder istället för text?**
-   - Även om den här handledningen fokuserar på text, erbjuder Aspose.Slides även API:er för att hantera och ersätta bilder i presentationer.
-5. **Hur hanterar jag bilder utan platsmarkörer?**
-   - Se till att din logik inkluderar kontroller av förekomsten av platshållare innan du försöker ersätta dem.
+
+**Hur hanterar jag skiftlägeskänslighet när jag ersätter text?**  
+Aspose.Slides utför en skiftlägeskänslig sökning som standard, men du kan ändra logiken för att ignorera skiftlägen.
+
+**Kan jag ersätta text i flera presentationer samtidigt?**  
+Ja, iterera över dina presentationsfiler i en loop och tillämpa samma logik.
+
+**Vad händer om min platsmarkör visas som en del av ett annat ord?**  
+Justera dina sökkriterier eller använd reguljära uttryck för mer exakt matchning.
+
+**Finns det stöd för att ersätta bilder istället för text?**  
+Även om den här handledningen fokuserar på text, erbjuder Aspose.Slides även API:er för att hantera och ersätta bilder i presentationer.
+
+**Hur hanterar jag bilder utan platsmarkörer?**  
+Se till att din logik inkluderar kontroller av förekomsten av platshållare innan du försöker ersätta dem.
 
 ## Resurser
 

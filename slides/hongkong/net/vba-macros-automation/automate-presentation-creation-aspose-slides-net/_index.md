@@ -182,7 +182,9 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 **號召性用語**：嘗試在您的專案中實施此解決方案，看看它如何提高生產力和準確性！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個庫，使開發人員能夠以程式設計方式處理 PowerPoint 簡報，而無需安裝 Microsoft Office。
-2. **如何取得 Aspose.Slides 的授權？**
-   - 訪問 [購買 aspose.com](https://purchase.aspose.com/buy) 取得更多有關購買或申請試用許可證的資訊。
+
+**什麼是 Aspose.Slides for .NET？**  
+一個庫，使開發人員能夠以程式設計方式處理 PowerPoint 簡報，而無需安裝 Microsoft Office。
+
+**如何取得 Aspose.Slides 的授權？**  
+訪問 [購買 aspose.com](https://purchase.aspose.com/buy) 取得更多有關購買或申請試用許可證的資訊。

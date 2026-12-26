@@ -125,16 +125,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyesuaikan ukuran g
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Terapkan teknik-teknik ini dalam proyek Anda dan lihat bagaimana teknik-teknik ini mengubah penceritaan data Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka lengkap untuk .NET yang memungkinkan manipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara mengubah ukuran gelembung berdasarkan properti data yang berbeda?**
-   - Gunakan `BubbleSizeRepresentationType` untuk beralih di antara `Width`Bahasa Indonesia: `Height`, atau `Volume`.
-3. **Bisakah Aspose.Slides menangani kumpulan data besar dalam bagan?**
-   - Ya, tetapi pastikan manajemen memori yang efisien dan pertimbangkan teknik pengoptimalan kinerja.
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**
-   - Uji coba gratis tersedia; beli lisensi untuk penggunaan lebih lama.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penyesuaian bagan?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan menjelajahi forum komunitas untuk mendapatkan tips dan dukungan.
+
+**Apa itu Aspose.Slides?**  
+Pustaka lengkap untuk .NET yang memungkinkan manipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara mengubah ukuran gelembung berdasarkan properti data yang berbeda?**  
+Gunakan `BubbleSizeRepresentationType` untuk beralih di antara `Width`Bahasa Indonesia: `Height`, atau `Volume`.
+
+**Bisakah Aspose.Slides menangani kumpulan data besar dalam bagan?**  
+Ya, tetapi pastikan manajemen memori yang efisien dan pertimbangkan teknik pengoptimalan kinerja.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**  
+Uji coba gratis tersedia; beli lisensi untuk penggunaan lebih lama.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penyesuaian bagan?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan menjelajahi forum komunitas untuk mendapatkan tips dan dukungan.
 
 ## Sumber daya
 - **Dokumentasi**: [Pelajari Lebih Lanjut di Sini](https://reference.aspose.com/slides/net/)

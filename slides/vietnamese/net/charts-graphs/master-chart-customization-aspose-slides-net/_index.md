@@ -152,16 +152,21 @@ Bây giờ bạn đã thành thạo nghệ thuật ẩn các thành phần biể
 Bạn đã sẵn sàng nâng cao kỹ năng thuyết trình của mình chưa? Hãy thử triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để ẩn một trục cụ thể trong biểu đồ của tôi?**
-   - Bộ `IsVisible` tính chất của trục mong muốn `false`.
-2. **Tôi có thể thay đổi màu của nhãn dữ liệu không?**
-   - Có, sử dụng `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` để tùy chỉnh.
-3. **Nếu sau này tôi cần hiển thị lại đường lưới thì sao?**
-   - Chỉ cần thiết lập `FillType` trở lại tùy chọn hiển thị như `Solid`.
-4. **Làm thế nào tôi có thể áp dụng những tùy chỉnh này cho nhiều biểu đồ trong một bài thuyết trình?**
-   - Lặp lại từng slide và áp dụng các thay đổi tương tự.
-5. **Có hỗ trợ cho các loại biểu đồ khác có tùy chọn tùy chỉnh tương tự không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau; hãy tham khảo tài liệu để biết thông tin chi tiết.
+
+**Làm thế nào để ẩn một trục cụ thể trong biểu đồ của tôi?**  
+Bộ `IsVisible` tính chất của trục mong muốn `false`.
+
+**Tôi có thể thay đổi màu của nhãn dữ liệu không?**  
+Có, sử dụng `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` để tùy chỉnh.
+
+**Nếu sau này tôi cần hiển thị lại đường lưới thì sao?**  
+Chỉ cần thiết lập `FillType` trở lại tùy chọn hiển thị như `Solid`.
+
+**Làm thế nào tôi có thể áp dụng những tùy chỉnh này cho nhiều biểu đồ trong một bài thuyết trình?**  
+Lặp lại từng slide và áp dụng các thay đổi tương tự.
+
+**Có hỗ trợ cho các loại biểu đồ khác có tùy chọn tùy chỉnh tương tự không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau; hãy tham khảo tài liệu để biết thông tin chi tiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

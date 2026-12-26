@@ -132,20 +132,20 @@ Siap untuk menyelami lebih dalam? Coba terapkan solusi ini dengan contoh file Po
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk memulai.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk memulai.
 
-2. **Apa itu lisensi sementara, dan bagaimana cara mendapatkannya?**
-   - Lisensi sementara memungkinkan akses penuh ke fitur tanpa batasan. Ajukan melalui [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/).
+**Apa itu lisensi sementara, dan bagaimana cara mendapatkannya?**  
+Lisensi sementara memungkinkan akses penuh ke fitur tanpa batasan. Ajukan melalui [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Bisakah saya mengekstrak koordinat dari beberapa slide?**
-   - Ya, ulangi lagi `presentation.slides` untuk memproses setiap slide secara individual.
+**Bisakah saya mengekstrak koordinat dari beberapa slide?**  
+Ya, ulangi lagi `presentation.slides` untuk memproses setiap slide secara individual.
 
-4. **Bagaimana jika indeks bentuk teks saya salah?**
-   - Periksa kembali struktur presentasi Anda dan sesuaikan indeks sebagaimana mestinya.
+**Bagaimana jika indeks bentuk teks saya salah?**  
+Periksa kembali struktur presentasi Anda dan sesuaikan indeks sebagaimana mestinya.
 
-5. **Apakah ada batasan dalam mengekstrak koordinat dengan Aspose.Slides?**
-   - Meskipun hebat, pastikan Anda memiliki lisensi yang valid untuk fungsionalitas penuh di luar masa uji coba.
+**Apakah ada batasan dalam mengekstrak koordinat dengan Aspose.Slides?**  
+Meskipun hebat, pastikan Anda memiliki lisensi yang valid untuk fungsionalitas penuh di luar masa uji coba.
 
 ## Sumber daya
 

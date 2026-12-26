@@ -155,20 +155,20 @@ Siguiendo esta guía, ya posee las habilidades para agregar y personalizar fáci
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar el color del texto de un nodo SmartArt?**
-   - Usar `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` para ajustar el color del texto.
+**¿Cómo puedo cambiar el color del texto de un nodo SmartArt?**  
+Usar `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` para ajustar el color del texto.
 
-2. **¿Cuáles son algunos diseños de SmartArt comunes disponibles en Aspose.Slides para .NET?**
-   - Los diseños más populares incluyen: jerárquico, de proceso, de ciclo, matricial y piramidal.
+**¿Cuáles son algunos diseños de SmartArt comunes disponibles en Aspose.Slides para .NET?**  
+Los diseños más populares incluyen: jerárquico, de proceso, de ciclo, matricial y piramidal.
 
-3. **¿Puedo agregar imágenes a los nodos SmartArt?**
-   - Sí, usar `Shapes.AddPictureFrame()` dentro del nodo para insertar imágenes.
+**¿Puedo agregar imágenes a los nodos SmartArt?**  
+Sí, usar `Shapes.AddPictureFrame()` dentro del nodo para insertar imágenes.
 
-4. **¿Cómo puedo solucionar errores al guardar una presentación?**
-   - Asegúrese de que todos los objetos estén correctamente inicializados y eliminados antes de guardar.
+**¿Cómo puedo solucionar errores al guardar una presentación?**  
+Asegúrese de que todos los objetos estén correctamente inicializados y eliminados antes de guardar.
 
-5. **¿Es Aspose.Slides para .NET adecuado para presentaciones a gran escala?**
-   - Por supuesto, está diseñado para manejar presentaciones complejas de manera eficiente y con funciones robustas.
+**¿Es Aspose.Slides para .NET adecuado para presentaciones a gran escala?**  
+Por supuesto, está diseñado para manejar presentaciones complejas de manera eficiente y con funciones robustas.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

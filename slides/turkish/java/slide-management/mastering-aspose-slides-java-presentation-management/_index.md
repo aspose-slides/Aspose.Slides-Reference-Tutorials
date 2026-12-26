@@ -206,5 +206,5 @@ Daha gelişmiş özellikleri keşfetmek için derinlemesine inceleme yapın [Asp
 
 ## SSS Bölümü
 
-1. **S: Aspose.Slides ile çalışırken istisnaları nasıl ele alabilirim?**
-   - A: İstisnaları yönetmek ve kaynakların doğru şekilde atıldığından emin olmak için try-catch-finally bloklarını kullanın.
+**Aspose.Slides ile çalışırken istisnaları nasıl ele alabilirim?**  
+İstisnaları yönetmek ve kaynakların doğru şekilde atıldığından emin olmak için try-catch-finally bloklarını kullanın.

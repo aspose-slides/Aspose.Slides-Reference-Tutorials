@@ -100,16 +100,22 @@ Trong hướng dẫn này, bạn đã học cách thêm, truy xuất và xóa c�
 - Thử nghiệm bằng cách thêm các loại thuộc tính tùy chỉnh khác nhau để phù hợp với nhu cầu của dự án.
 Chúng tôi khuyến khích bạn thử triển khai các giải pháp này trong dự án tiếp theo của bạn. Nếu bạn có thêm câu hỏi, hãy tham khảo [Phần Câu hỏi thường gặp](#faq-section).
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thiết lập thư viện một cách dễ dàng.
-2. **Thuộc tính tùy chỉnh có thể thuộc bất kỳ kiểu dữ liệu nào không?**
-   - Có, PowerPoint hỗ trợ nhiều kiểu dữ liệu bao gồm chuỗi, số nguyên và ngày tháng.
-3. **Điều gì xảy ra nếu tôi cố xóa một thuộc tính không tồn tại?**
-   - Phương pháp này sẽ báo lỗi; hãy đảm bảo thuộc tính tồn tại trước khi thử xóa.
-4. **Có giới hạn về số lượng thuộc tính tùy chỉnh có thể thêm vào không?**
-   - Mặc dù Aspose.Slides không áp đặt giới hạn nghiêm ngặt nhưng vẫn có thể phát sinh những hạn chế thực tế dựa trên bộ nhớ hệ thống của bạn.
-5. **Làm thế nào để cập nhật thư viện hiện tại của tôi lên phiên bản mới hơn?**
-   - Sử dụng `pip install --upgrade aspose.slides` để cập nhật lên phiên bản mới nhất.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thiết lập thư viện một cách dễ dàng.
+
+**Thuộc tính tùy chỉnh có thể thuộc bất kỳ kiểu dữ liệu nào không?**  
+Có, PowerPoint hỗ trợ nhiều kiểu dữ liệu bao gồm chuỗi, số nguyên và ngày tháng.
+
+**Điều gì xảy ra nếu tôi cố xóa một thuộc tính không tồn tại?**  
+Phương pháp này sẽ báo lỗi; hãy đảm bảo thuộc tính tồn tại trước khi thử xóa.
+
+**Có giới hạn về số lượng thuộc tính tùy chỉnh có thể thêm vào không?**  
+Mặc dù Aspose.Slides không áp đặt giới hạn nghiêm ngặt nhưng vẫn có thể phát sinh những hạn chế thực tế dựa trên bộ nhớ hệ thống của bạn.
+
+**Làm thế nào để cập nhật thư viện hiện tại của tôi lên phiên bản mới hơn?**  
+Sử dụng `pip install --upgrade aspose.slides` để cập nhật lên phiên bản mới nhất.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)

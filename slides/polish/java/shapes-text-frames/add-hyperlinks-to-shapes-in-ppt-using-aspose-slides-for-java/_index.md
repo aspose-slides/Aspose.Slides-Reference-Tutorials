@@ -176,20 +176,20 @@ Nauczyłeś się, jak dodawać hiperłącza do kształtów w programie PowerPoin
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Jest to biblioteka umożliwiająca programową pracę z prezentacjami PowerPoint przy użyciu języka Java.
+**Czym jest Aspose.Slides dla Java?**  
+Jest to biblioteka umożliwiająca programową pracę z prezentacjami PowerPoint przy użyciu języka Java.
 
-2. **Jak dodać hiperłącza do tekstu w kształtach?**
-   - Użyj `setHyperlinkClick` metodę na fragmencie tekstu w Autokształcie.
+**Jak dodać hiperłącza do tekstu w kształtach?**  
+Użyj `setHyperlinkClick` metodę na fragmencie tekstu w Autokształcie.
 
-3. **Czy mogę linkować do zewnętrznych adresów URL?**
-   - Tak, możesz ustawić dowolny prawidłowy adres URL jako cel hiperłącza dla tekstu swojego kształtu.
+**Czy mogę linkować do zewnętrznych adresów URL?**  
+Tak, możesz ustawić dowolny prawidłowy adres URL jako cel hiperłącza dla tekstu swojego kształtu.
 
-4. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**
-   - Upewnij się, że katalog wyjściowy jest dostępny i zapisywalny. Sprawdź, czy nie ma wyjątków podczas procesu zapisywania.
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Upewnij się, że katalog wyjściowy jest dostępny i zapisywalny. Sprawdź, czy nie ma wyjątków podczas procesu zapisywania.
 
-5. **Jak zarządzać licencjami Aspose.Slides?**
-   - Aby odblokować wszystkie funkcje bez ograniczeń wersji próbnej, możesz nabyć tymczasową lub pełną licencję na stronie internetowej Aspose.
+**Jak zarządzać licencjami Aspose.Slides?**  
+Aby odblokować wszystkie funkcje bez ograniczeń wersji próbnej, możesz nabyć tymczasową lub pełną licencję na stronie internetowej Aspose.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

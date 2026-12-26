@@ -122,16 +122,22 @@ Para garantir um desempenho ideal:
 Agora você já domina como adicionar, acessar e remover propriedades personalizadas de documentos no PowerPoint usando o Aspose.Slides para Java. Essas habilidades ajudarão você a gerenciar metadados de apresentações de forma eficaz, aprimorando sua capacidade de entregar conteúdo personalizado.
 Próximos passos? Experimente integrar essas técnicas aos seus projetos ou explore mais recursos do Aspose.Slides para Java. Boa programação!
 ## Seção de perguntas frequentes
-1. **Posso adicionar propriedades que não sejam de sequência de caracteres?**
-   - Sim, o Aspose.Slides suporta vários tipos de dados, incluindo números inteiros e strings.
-2. **O que acontece se uma propriedade personalizada já existir?**
-   - A propriedade existente será substituída pelo novo valor que você definir.
-3. **Como lidar com apresentações grandes?**
-   - Otimize reduzindo propriedades desnecessárias e gerenciando a memória de forma eficaz.
-4. **O Aspose.Slides é gratuito?**
-   - Você pode começar com um teste gratuito ou solicitar uma licença temporária para acesso a todos os recursos.
-5. **Posso integrar isso com outros sistemas?**
-   - Sim, propriedades personalizadas podem ser usadas como pontos de integração com outras soluções de software.
+
+**Posso adicionar propriedades que não sejam de sequência de caracteres?**  
+Sim, o Aspose.Slides suporta vários tipos de dados, incluindo números inteiros e strings.
+
+**O que acontece se uma propriedade personalizada já existir?**  
+A propriedade existente será substituída pelo novo valor que você definir.
+
+**Como lidar com apresentações grandes?**  
+Otimize reduzindo propriedades desnecessárias e gerenciando a memória de forma eficaz.
+
+**O Aspose.Slides é gratuito?**  
+Você pode começar com um teste gratuito ou solicitar uma licença temporária para acesso a todos os recursos.
+
+**Posso integrar isso com outros sistemas?**  
+Sim, propriedades personalizadas podem ser usadas como pontos de integração com outras soluções de software.
+
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Download:** [Último lançamento do Aspose.Slides](https://releases.aspose.com/slides/java/)

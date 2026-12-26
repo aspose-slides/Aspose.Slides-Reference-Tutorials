@@ -162,20 +162,21 @@ W tym samouczku dowiedziałeś się, jak zautomatyzować kolorowanie serii wykre
 Następnie rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Slides lub zintegrowanie go z innymi narzędziami do wizualizacji danych.
 
 ## Sekcja FAQ
-1. **Jak zmienić typ wykresu w Aspose.Slides?**
-   - Użyj różnych wartości z `ChartType` aby tworzyć różne typy wykresów, takie jak kołowy, liniowy, itp.
 
-2. **Czy mogę zastosować tę metodę do istniejących prezentacji?**
-   - Tak, po prostu wczytaj istniejącą prezentację i wykonaj podobne kroki, aby zmodyfikować wykresy.
+**Jak zmienić typ wykresu w Aspose.Slides?**  
+Użyj różnych wartości z `ChartType` aby tworzyć różne typy wykresów, takie jak kołowy, liniowy, itp.
 
-3. **A co jeśli moje źródło danych jest dynamiczne?**
-   - Dostosuj kod tak, aby pobierał dane z baz danych lub innych źródeł przed wypełnieniem serii wykresów.
+**Czy mogę zastosować tę metodę do istniejących prezentacji?**  
+Tak, po prostu wczytaj istniejącą prezentację i wykonaj podobne kroki, aby zmodyfikować wykresy.
 
-4. **Jak mogę obsługiwać duże zbiory danych w Aspose.Slides?**
-   - Zoptymalizuj przetwarzanie zbiorów danych za pomocą wydajnych pętli i rozważ podzielenie dużych prezentacji na mniejsze.
+**A co jeśli moje źródło danych jest dynamiczne?**  
+Dostosuj kod tak, aby pobierał dane z baz danych lub innych źródeł przed wypełnieniem serii wykresów.
 
-5. **Jakie są najczęstsze problemy podczas pracy z wykresami w Aspose.Slides?**
-   - Upewnij się, że typy danych są prawidłowe dla wartości wykresu i zweryfikuj, czy indeksy serii i kategorii odpowiadają oczekiwanym zakresom.
+**Jak mogę obsługiwać duże zbiory danych w Aspose.Slides?**  
+Zoptymalizuj przetwarzanie zbiorów danych za pomocą wydajnych pętli i rozważ podzielenie dużych prezentacji na mniejsze.
+
+**Jakie są najczęstsze problemy podczas pracy z wykresami w Aspose.Slides?**  
+Upewnij się, że typy danych są prawidłowe dla wartości wykresu i zweryfikuj, czy indeksy serii i kategorii odpowiadają oczekiwanym zakresom.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

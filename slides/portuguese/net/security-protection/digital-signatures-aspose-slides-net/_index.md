@@ -127,20 +127,21 @@ Para explorar mais o que o Aspose.Slides pode oferecer, considere explorar outro
 Pronto para começar a proteger seus documentos? Implemente assinaturas digitais hoje mesmo e mantenha a integridade das suas apresentações!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   *Aspose.Slides para .NET* é uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e gerenciar apresentações do PowerPoint programaticamente.
 
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   Sim, você pode começar com uma avaliação gratuita, mas certos recursos podem ser limitados ou ter marca d'água.
+**O que é Aspose.Slides para .NET?**  
+*Aspose.Slides para .NET* é uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e gerenciar apresentações do PowerPoint programaticamente.
 
-3. **Como soluciono problemas com assinaturas digitais no Aspose.Slides?**
-   Verifique a precisão do caminho do arquivo PFX e da senha e certifique-se de que as permissões necessárias sejam concedidas para leitura e gravação de arquivos.
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita, mas certos recursos podem ser limitados ou ter marca d'água.
 
-4. **Quais são alguns casos de uso comuns para assinatura digital de apresentações?**
-   Os casos de uso incluem a proteção de documentos comerciais, acordos legais, materiais educacionais e muito mais.
+**Como soluciono problemas com assinaturas digitais no Aspose.Slides?**  
+Verifique a precisão do caminho do arquivo PFX e da senha e certifique-se de que as permissões necessárias sejam concedidas para leitura e gravação de arquivos.
 
-5. **Posso integrar o Aspose.Slides com outros sistemas?**
-   Sim, o Aspose.Slides pode ser integrado a vários fluxos de trabalho de gerenciamento de documentos para automatizar tarefas como assinatura ou conversão de arquivos.
+**Quais são alguns casos de uso comuns para assinatura digital de apresentações?**  
+Os casos de uso incluem a proteção de documentos comerciais, acordos legais, materiais educacionais e muito mais.
+
+**Posso integrar o Aspose.Slides com outros sistemas?**  
+Sim, o Aspose.Slides pode ser integrado a vários fluxos de trabalho de gerenciamento de documentos para automatizar tarefas como assinatura ou conversão de arquivos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

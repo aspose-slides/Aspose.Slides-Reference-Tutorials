@@ -140,11 +140,21 @@ Du har nu bemästrat hur man styr ljud i animationseffekter med Aspose.Slides f�
 Implementera gärna dessa lösningar i dina projekt och dela med dig av eventuell feedback eller frågor!
 
 ## FAQ-sektion
-1. **Vad är `StopPreviousSound` egendom?** Den stoppar alla tidigare ljud när en ny animeringseffekt utlöses på en bild.
-2. **Hur installerar jag Aspose.Slides för .NET?** Använda `.NET CLI`, Pakethanterarkonsolen eller NuGet-gränssnittet som visats tidigare i den här guiden.
-3. **Burk `StopPreviousSound` användas med alla typer av ljud?** Ja, det fungerar med alla ljud som är kopplade till animeringseffekter på en bild.
-4. **Var kan jag hitta fler resurser för Aspose.Slides?** Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) och andra tillhandahållna resurslänkar.
-5. **Vad ska jag göra om min presentation inte sparas korrekt?** Se till att alla sökvägar till filer är korrekta och kontrollera dina behörigheter att skriva filer i den angivna katalogen.
+
+**Vad är `StopPreviousSound` egendom?**  
+Den stoppar alla tidigare ljud när en ny animeringseffekt utlöses på en bild.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använda `.NET CLI`, Pakethanterarkonsolen eller NuGet-gränssnittet som visats tidigare i den här guiden.
+
+**Burk `StopPreviousSound` användas med alla typer av ljud?**  
+Ja, det fungerar med alla ljud som är kopplade till animeringseffekter på en bild.
+
+**Var kan jag hitta fler resurser för Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) och andra tillhandahållna resurslänkar.
+
+**Vad ska jag göra om min presentation inte sparas korrekt?**  
+Se till att alla sökvägar till filer är korrekta och kontrollera dina behörigheter att skriva filer i den angivna katalogen.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

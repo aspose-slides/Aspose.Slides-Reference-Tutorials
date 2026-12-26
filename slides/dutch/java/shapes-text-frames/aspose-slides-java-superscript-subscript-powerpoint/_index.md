@@ -199,17 +199,17 @@ Klaar om je presentaties naar een hoger niveau te tillen? Implementeer deze tech
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Java met Maven?**
-   - Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml` bestand.
+**Hoe installeer ik Aspose.Slides voor Java met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml` bestand.
 
-2. **Wat betekent een positieve echappementwaarde?**
-   - Bij een positief echappement verschuift de tekst naar boven, waardoor een superscripteffect ontstaat.
+**Wat betekent een positieve echappementwaarde?**  
+Bij een positief echappement verschuift de tekst naar boven, waardoor een superscripteffect ontstaat.
 
-3. **Kan ik Aspose.Slides gebruiken voor zowel .NET als Java?**
-   - Ja, Aspose biedt bibliotheken voor meerdere platforms, waaronder .NET en Java.
+**Kan ik Aspose.Slides gebruiken voor zowel .NET als Java?**  
+Ja, Aspose biedt bibliotheken voor meerdere platforms, waaronder .NET en Java.
 
-4. **Zijn er beperkingen aan het gebruik van superscript/subscript in dia's?**
-   - Zorg ervoor dat de tekstgrootte geschikt is, aangezien extreme waarden voor het echappement de leesbaarheid kunnen beïnvloeden.
+**Zijn er beperkingen aan het gebruik van superscript/subscript in dia's?**  
+Zorg ervoor dat de tekstgrootte geschikt is, aangezien extreme waarden voor het echappement de leesbaarheid kunnen beïnvloeden.
 
 ## Aanvullende bronnen
 - [Aspose.Slides-documentatie](https://docs.aspose.com/slides/java/)

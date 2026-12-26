@@ -134,16 +134,21 @@ Ya domina la carga de presentaciones de PowerPoint y la extracción de efectos d
 Para explorar más, considere integrar esta funcionalidad con otras herramientas o API que use a diario. Experimente con las diferentes funciones que ofrece Aspose.Slides para descubrir aún más maneras de optimizar sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la versión mínima de Python requerida para Aspose.Slides?**
-   - Se recomienda Python 3.x para una compatibilidad óptima.
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Procese las diapositivas en lotes más pequeños y asegúrese de que los recursos se liberen rápidamente.
-3. **¿Puedo extraer detalles de la animación de todos los tipos de diapositivas?**
-   - Sí, siempre que las animaciones se apliquen a las formas dentro de esas diapositivas.
-4. **¿Qué debo hacer si falla mi instalación?**
-   - Verifique su versión de Python e intente reinstalarla usando `pip install --force-reinstall aspose.slides`.
-5. **¿Cómo puedo obtener soporte para funciones avanzadas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda de expertos de la comunidad.
+
+**¿Cuál es la versión mínima de Python requerida para Aspose.Slides?**  
+Se recomienda Python 3.x para una compatibilidad óptima.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Procese las diapositivas en lotes más pequeños y asegúrese de que los recursos se liberen rápidamente.
+
+**¿Puedo extraer detalles de la animación de todos los tipos de diapositivas?**  
+Sí, siempre que las animaciones se apliquen a las formas dentro de esas diapositivas.
+
+**¿Qué debo hacer si falla mi instalación?**  
+Verifique su versión de Python e intente reinstalarla usando `pip install --force-reinstall aspose.slides`.
+
+**¿Cómo puedo obtener soporte para funciones avanzadas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda de expertos de la comunidad.
 
 ## Recursos
 - **Documentación**:Para obtener referencias detalladas de la API, visite [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

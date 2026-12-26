@@ -149,16 +149,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarında biçim türü 
 Denemeye hazır mısınız? Bu değişiklikleri bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **PowerPoint'te Morph Geçişi Nedir?**
-   - Belirli ölçütlere (örneğin kelimeler veya şekiller) göre öğeleri bir slayttan diğerine sorunsuz bir şekilde hareketlendiren bir geçiş.
-2. **Birden fazla slayda geçişleri nasıl uygularım?**
-   - Her slaytta dolaşın ve yukarıda verilen benzer kod parçacıklarını kullanarak geçiş türünü ayrı ayrı ayarlayın.
-3. **Aspose.Slides diğer PowerPoint dosya türlerini de işleyebilir mi?**
-   - Evet, PPTX, PDF ve resim dosyaları da dahil olmak üzere çeşitli formatları destekler.
-4. **Aspose.Slides for .NET'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın almak gerekiyor.
-5. **Aspose.Slides ile ilgili hataları nasıl giderebilirim?**
-   - Kontrol et [Aspose forumu](https://forum.aspose.com/c/slides/11) Yaygın sorunlar ve çözümleri için veya belgelere bakın.
+
+**PowerPoint'te Morph Geçişi Nedir?**  
+Belirli ölçütlere (örneğin kelimeler veya şekiller) göre öğeleri bir slayttan diğerine sorunsuz bir şekilde hareketlendiren bir geçiş.
+
+**Birden fazla slayda geçişleri nasıl uygularım?**  
+Her slaytta dolaşın ve yukarıda verilen benzer kod parçacıklarını kullanarak geçiş türünü ayrı ayrı ayarlayın.
+
+**Aspose.Slides diğer PowerPoint dosya türlerini de işleyebilir mi?**  
+Evet, PPTX, PDF ve resim dosyaları da dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Slides for .NET'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın almak gerekiyor.
+
+**Aspose.Slides ile ilgili hataları nasıl giderebilirim?**  
+Kontrol et [Aspose forumu](https://forum.aspose.com/c/slides/11) Yaygın sorunlar ve çözümleri için veya belgelere bakın.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/slides/net/

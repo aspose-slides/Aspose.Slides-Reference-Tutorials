@@ -162,16 +162,20 @@ public static void UpdateHeaderFooterText(IBaseSlide master) {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 它是一个用于以编程方式管理 PowerPoint 演示文稿的 .NET 库。
-2. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，在购买许可证之前可以免费试用以测试其功能。
-3. **是否可以仅更新单个幻灯片上的页脚？**
-   - 是的，通过 `Slide` 对象并使用设置页脚文本 `HeaderFooterManager`。
-4. **如何为演示文稿中的各个部分应用不同的标题？**
-   - 为每个部分创建不同的主幻灯片并自定义其标题设置。
-5. **Aspose.Slides 可以处理动画等其他 PowerPoint 元素吗？**
-   - 是的，Aspose.Slides 为管理演示文稿提供了全面的支持，包括动画和多媒体内容。
+**什么是 Aspose.Slides？**  
+它是一个用于以编程方式管理 PowerPoint 演示文稿的 .NET 库。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，在购买许可证之前可以免费试用以测试其功能。
+
+**是否可以仅更新单个幻灯片上的页脚？**  
+是的，通过 `Slide` 对象并使用设置页脚文本 `HeaderFooterManager`。
+
+**如何为演示文稿中的各个部分应用不同的标题？**  
+为每个部分创建不同的主幻灯片并自定义其标题设置。
+
+**Aspose.Slides 可以处理动画等其他 PowerPoint 元素吗？**  
+是的，Aspose.Slides 为管理演示文稿提供了全面的支持，包括动画和多媒体内容。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

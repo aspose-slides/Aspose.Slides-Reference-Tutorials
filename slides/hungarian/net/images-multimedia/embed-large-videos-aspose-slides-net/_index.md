@@ -127,20 +127,20 @@ Következő lépésként fedezzen fel további funkciókat, például a diaátme
 
 ## GYIK szekció
 
-1. **Mi a blob ebben az összefüggésben?**
-   - A blob egy nagyméretű bináris objektumra, például egy videofájlra utal, amely beágyazódik a bemutatóba.
+**Mi a blob ebben az összefüggésben?**  
+A blob egy nagyméretű bináris objektumra, például egy videofájlra utal, amely beágyazódik a bemutatóba.
 
-2. **Használhatom az Aspose.Slides for .NET-et minden operációs rendszeren?**
-   - Igen, Windows, macOS és Linux rendszereken is használható a szükséges futási környezetekkel.
+**Használhatom az Aspose.Slides for .NET-et minden operációs rendszeren?**  
+Igen, Windows, macOS és Linux rendszereken is használható a szükséges futási környezetekkel.
 
-3. **Hogyan kezeljem a hibákat videók hozzáadásakor?**
-   - Győződjön meg arról, hogy a videofájl elérési útja helyes és elérhető. Ellenőrizze, hogy van-e elég memória nagy fájlok feldolgozásához.
+**Hogyan kezeljem a hibákat videók hozzáadásakor?**  
+Győződjön meg arról, hogy a videofájl elérési útja helyes és elérhető. Ellenőrizze, hogy van-e elég memória nagy fájlok feldolgozásához.
 
-4. **Milyen formátumokat támogat az Aspose.Slides a videók beágyazásához?**
-   - Különböző formátumokat támogat, például MP4, AVI, WMV stb., de ellenőrizze a kompatibilitást az adott felhasználási esettel.
+**Milyen formátumokat támogat az Aspose.Slides a videók beágyazásához?**  
+Különböző formátumokat támogat, például MP4, AVI, WMV stb., de ellenőrizze a kompatibilitást az adott felhasználási esettel.
 
-5. **Van méretkorlátozás a hozzáadható videókra?**
-   - Bár nincs explicit méretkorlát, a nagyobb fájlok több memóriát és feldolgozási teljesítményt igényelnek; győződjön meg róla, hogy a rendszere hatékonyan tudja kezelni őket.
+**Van méretkorlátozás a hozzáadható videókra?**  
+Bár nincs explicit méretkorlát, a nagyobb fájlok több memóriát és feldolgozási teljesítményt igényelnek; győződjön meg róla, hogy a rendszere hatékonyan tudja kezelni őket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -137,20 +137,20 @@ Mit dieser Anleitung haben Sie erfolgreich einen SmartArt-Knoten mit einem benut
 
 ## FAQ-Bereich
 
-1. **Wie kann ich die Größe des Aufzählungszeichenbildes ändern?**
-   - Passen Sie die `Stretch` Modus, um verschiedene Größen anzupassen oder die Größe von Bildern vor dem Hinzufügen manuell anzupassen.
+**Wie kann ich die Größe des Aufzählungszeichenbildes ändern?**  
+Passen Sie die `Stretch` Modus, um verschiedene Größen anzupassen oder die Größe von Bildern vor dem Hinzufügen manuell anzupassen.
 
-2. **Welche Dateiformate werden für benutzerdefinierte Aufzählungszeichen unterstützt?**
-   - Gängige Formate wie JPEG, PNG und BMP werden unterstützt. Stellen Sie die Kompatibilität sicher, indem Sie die Dateien nach Bedarf konvertieren.
+**Welche Dateiformate werden für benutzerdefinierte Aufzählungszeichen unterstützt?**  
+Gängige Formate wie JPEG, PNG und BMP werden unterstützt. Stellen Sie die Kompatibilität sicher, indem Sie die Dateien nach Bedarf konvertieren.
 
-3. **Kann ich diese Anpassung auf alle Knoten in einer SmartArt-Grafik anwenden?**
-   - Ja, iterieren Sie durch `smart.AllNodes` und wenden Sie auf jeden Knoten ähnliche Einstellungen an.
+**Kann ich diese Anpassung auf alle Knoten in einer SmartArt-Grafik anwenden?**  
+Ja, iterieren Sie durch `smart.AllNodes` und wenden Sie auf jeden Knoten ähnliche Einstellungen an.
 
-4. **Was soll ich tun, wenn mein Bild nicht geladen wird?**
-   - Überprüfen Sie, ob der Dateipfad korrekt ist und stellen Sie sicher, dass das Bild an diesem Speicherort vorhanden ist.
+**Was soll ich tun, wenn mein Bild nicht geladen wird?**  
+Überprüfen Sie, ob der Dateipfad korrekt ist und stellen Sie sicher, dass das Bild an diesem Speicherort vorhanden ist.
 
-5. **Wie kann ich meine SmartArt-Grafiken weiter anpassen?**
-   - Entdecken Sie weitere Eigenschaften von `ISmartArt` Und `ISmartArtNode` um Farben, Stile und mehr anzupassen.
+**Wie kann ich meine SmartArt-Grafiken weiter anpassen?**  
+Entdecken Sie weitere Eigenschaften von `ISmartArt` Und `ISmartArtNode` um Farben, Stile und mehr anzupassen.
 
 ## Ressourcen
 

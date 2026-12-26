@@ -129,16 +129,20 @@ Sunum yönetimi yeteneklerinizi daha da geliştirmek için Aspose.Slides'ın di�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Sağlanan kurulum komutlarını .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla kullanın.
-3. **Slaytların ID'lerini önceden bilmeden slaytlara erişebilir miyim?**
-   - Hedefli operasyonlar için mümkün olduğu kadar kimlikle erişim daha verimlidir.
-4. **Aspose.Slides kullanırken karşılaşılan yaygın performans sorunları nelerdir?**
-   - Sorunlar genellikle uygunsuz kaynak yönetimi ve büyük dosya kullanımından kaynaklanır.
-5. **Aspose.Slides hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Slides for .NET nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Sağlanan kurulum komutlarını .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla kullanın.
+
+**Slaytların ID'lerini önceden bilmeden slaytlara erişebilir miyim?**  
+Hedefli operasyonlar için mümkün olduğu kadar kimlikle erişim daha verimlidir.
+
+**Aspose.Slides kullanırken karşılaşılan yaygın performans sorunları nelerdir?**  
+Sorunlar genellikle uygunsuz kaynak yönetimi ve büyük dosya kullanımından kaynaklanır.
+
+**Aspose.Slides hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

@@ -192,16 +192,20 @@ Jelajahi fitur Aspose.Slides lainnya atau integrasikan ke dalam proyek yang lebi
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan jalur direktori saya benar?** 
-   - Selalu verifikasi jalur dengan memeriksa apakah jalur tersebut ada menggunakan `File.exists()` sebelum mencoba pembuatan.
-2. **Bisakah saya menerapkan format teks yang berbeda di Aspose.Slides?**
-   - Ya, berbagai opsi pemformatan seperti gaya font, ukuran, dan warna dapat disesuaikan.
-3. **Apa yang harus saya lakukan jika presentasi saya gagal disimpan?**
-   - Pastikan direktori tersebut ada atau dapat ditulis, dan periksa apakah ada kesalahan selama operasi penyimpanan.
-4. **Bagaimana saya dapat memperluas tutorial ini untuk presentasi yang lebih kompleks?**
-   - Bereksperimenlah dengan menambahkan beberapa slide dan bentuk atau integrasikan elemen multimedia menggunakan API Aspose.Slides yang ekstensif.
-5. **Di mana saya dapat menemukan sumber daya tambahan untuk mempelajari Aspose.Slides?**
-   - Kunjungi dokumentasi resmi di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).
+**Bagaimana cara memastikan jalur direktori saya benar?**  
+Selalu verifikasi jalur dengan memeriksa apakah jalur tersebut ada menggunakan `File.exists()` sebelum mencoba pembuatan.
+
+**Bisakah saya menerapkan format teks yang berbeda di Aspose.Slides?**  
+Ya, berbagai opsi pemformatan seperti gaya font, ukuran, dan warna dapat disesuaikan.
+
+**Apa yang harus saya lakukan jika presentasi saya gagal disimpan?**  
+Pastikan direktori tersebut ada atau dapat ditulis, dan periksa apakah ada kesalahan selama operasi penyimpanan.
+
+**Bagaimana saya dapat memperluas tutorial ini untuk presentasi yang lebih kompleks?**  
+Bereksperimenlah dengan menambahkan beberapa slide dan bentuk atau integrasikan elemen multimedia menggunakan API Aspose.Slides yang ekstensif.
+
+**Di mana saya dapat menemukan sumber daya tambahan untuk mempelajari Aspose.Slides?**  
+Kunjungi dokumentasi resmi di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan mendalam

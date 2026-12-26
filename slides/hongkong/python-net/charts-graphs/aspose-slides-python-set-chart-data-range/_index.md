@@ -167,16 +167,20 @@ Aspose.Slides 為各個領域提供多種解決方案：
 
 ## 常見問題部分
 
-1. **Aspose.Slides for Python 用於什麼？**
-   - 它是一個強大的庫，用於以程式設計方式建立、操作和匯出 PowerPoint 簡報。
-2. **如何安裝 Aspose.Slides？**
-   - 使用 `pip install aspose.slides` 在您的命令提示字元或終端機中。
-3. **我可以將圖表連結到多個工作簿嗎？**
-   - 是的，您可以為連結到各種外部 Excel 檔案的每個圖表設定不同的資料範圍。
-4. **我可以修改的投影片數量有限制嗎？**
-   - 沒有固有限制；這取決於您的系統資源和效能考慮。
-5. **如何解決 Aspose.Slides 的常見錯誤？**
-   - 檢查形狀類型，確保文件路徑準確，並參考官方文件以了解錯誤訊息。
+**Aspose.Slides for Python 用於什麼？**  
+它是一個強大的庫，用於以程式設計方式建立、操作和匯出 PowerPoint 簡報。
+
+**如何安裝 Aspose.Slides？**  
+使用 `pip install aspose.slides` 在您的命令提示字元或終端機中。
+
+**我可以將圖表連結到多個工作簿嗎？**  
+是的，您可以為連結到各種外部 Excel 檔案的每個圖表設定不同的資料範圍。
+
+**我可以修改的投影片數量有限制嗎？**  
+沒有固有限制；這取決於您的系統資源和效能考慮。
+
+**如何解決 Aspose.Slides 的常見錯誤？**  
+檢查形狀類型，確保文件路徑準確，並參考官方文件以了解錯誤訊息。
 
 ## 資源
 - **文件**： [Aspose Slides Python 文檔](https://reference.aspose.com/slides/python-net/)

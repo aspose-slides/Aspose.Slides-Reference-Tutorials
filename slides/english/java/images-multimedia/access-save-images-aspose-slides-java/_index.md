@@ -159,16 +159,21 @@ By following this guide, you've learned how to effectively load, access, and sav
 Next steps could include exploring more advanced features of Aspose.Slides or integrating these image handling capabilities into larger projects. Experiment with different scenarios to deepen your understanding and application skills.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Java?**
-   - Follow the Maven/Gradle setup instructions provided in this guide.
-2. **Can I adjust image quality when saving images?**
-   - Yes, use the `qualityLevel` parameter to set your desired JPEG quality from 0 to 100.
-3. **What if my presentation file is not loading correctly?**
-   - Verify the file path and ensure your application has read permissions for the directory.
-4. **How can I handle large presentations efficiently?**
-   - Consider optimizing memory usage by disposing of objects promptly and adjusting image quality settings.
-5. **Where can I find more documentation on Aspose.Slides features?**
-   - Visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides.
+
+**How do I install Aspose.Slides for Java?**  
+Follow the Maven/Gradle setup instructions provided in this guide.
+
+**Can I adjust image quality when saving images?**  
+Yes, use the `qualityLevel` parameter to set your desired JPEG quality from 0 to 100.
+
+**What if my presentation file is not loading correctly?**  
+Verify the file path and ensure your application has read permissions for the directory.
+
+**How can I handle large presentations efficiently?**  
+Consider optimizing memory usage by disposing of objects promptly and adjusting image quality settings.
+
+**Where can I find more documentation on Aspose.Slides features?**  
+Visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)

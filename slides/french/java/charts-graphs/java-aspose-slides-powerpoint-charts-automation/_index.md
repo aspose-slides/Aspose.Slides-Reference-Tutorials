@@ -141,16 +141,21 @@ L'optimisation des performances est cruciale lorsque l'on travaille avec des pr�
 Vous avez appris à créer et personnaliser des graphiques PowerPoint avec Aspose.Slides pour Java. En maîtrisant ces techniques, vous améliorerez considérablement vos compétences en automatisation de présentations. Vous pourriez ensuite explorer d'autres types de graphiques ou intégrer Aspose.Slides à vos pipelines de données existants pour des mises à jour en temps réel. N'hésitez pas à essayer !
 
 ## Section FAQ
-1. **Comment puis-je demander une licence temporaire ?**
-   - Obtenir un permis temporaire auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) et appliquez-le dans votre code.
-2. **Aspose.Slides peut-il gérer d’autres types de graphiques ?**
-   - Oui, Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques linéaires, à secteurs, à barres, etc.
-3. **Quels sont les problèmes courants lors de l’ajout de graphiques ?**
-   - Assurez-vous d'avoir ajouté les dépendances correctes et initialisé les objets avant la manipulation.
-4. **Comment mettre à jour les données dans les graphiques existants ?**
-   - Accédez aux séries de données du graphique et modifiez les valeurs directement à l'aide des API Aspose.Slides.
-5. **Est-il possible d'intégrer Aspose.Slides avec d'autres bibliothèques Java ?**
-   - Oui, il peut être intégré de manière transparente pour des fonctionnalités améliorées, telles que l'ajout de fonctionnalités de traitement de données ou de visualisation personnalisées.
+
+**Comment puis-je demander une licence temporaire ?**  
+Obtenir un permis temporaire auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) et appliquez-le dans votre code.
+
+**Aspose.Slides peut-il gérer d’autres types de graphiques ?**  
+Oui, Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques linéaires, à secteurs, à barres, etc.
+
+**Quels sont les problèmes courants lors de l’ajout de graphiques ?**  
+Assurez-vous d'avoir ajouté les dépendances correctes et initialisé les objets avant la manipulation.
+
+**Comment mettre à jour les données dans les graphiques existants ?**  
+Accédez aux séries de données du graphique et modifiez les valeurs directement à l'aide des API Aspose.Slides.
+
+**Est-il possible d'intégrer Aspose.Slides avec d'autres bibliothèques Java ?**  
+Oui, il peut être intégré de manière transparente pour des fonctionnalités améliorées, telles que l'ajout de fonctionnalités de traitement de données ou de visualisation personnalisées.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

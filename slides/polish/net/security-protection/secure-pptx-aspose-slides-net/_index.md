@@ -142,16 +142,21 @@ Następnym krokiem może być zapoznanie się z zaawansowanymi funkcjami Aspose.
 **Wezwanie do działania**:Wdróż te środki bezpieczeństwa w swoich bieżących projektach już dziś i zobacz, jaką różnicę to zrobi!
 
 ## Sekcja FAQ
-1. **Jak zaktualizować istniejącą prezentację za pomocą hasła?**
-   - Załaduj prezentację za pomocą Aspose.Slides i zastosuj `Encrypt` metodę, a następnie ją zapisz.
-2. **Czy mogę usunąć ochronę hasłem z właściwości dokumentu?**
-   - Tak, użyj `DecryptDocumentProperties` metoda usuwania zabezpieczenia hasłem.
-3. **Jakie są najczęstsze problemy przy zapisywaniu prezentacji?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy ustawiono uprawnienia do zapisu plików.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje wiele środowisk .NET, w tym .NET Core i .NET 5+.
-5. **Jak rozwiązywać problemy z szyfrowaniem w prezentacjach?**
-   - Sprawdź, czy hasło jest poprawne i czy w kodzie nie ma literówek ani błędów składniowych.
+
+**Jak zaktualizować istniejącą prezentację za pomocą hasła?**  
+Załaduj prezentację za pomocą Aspose.Slides i zastosuj `Encrypt` metodę, a następnie ją zapisz.
+
+**Czy mogę usunąć ochronę hasłem z właściwości dokumentu?**  
+Tak, użyj `DecryptDocumentProperties` metoda usuwania zabezpieczenia hasłem.
+
+**Jakie są najczęstsze problemy przy zapisywaniu prezentacji?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy ustawiono uprawnienia do zapisu plików.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje wiele środowisk .NET, w tym .NET Core i .NET 5+.
+
+**Jak rozwiązywać problemy z szyfrowaniem w prezentacjach?**  
+Sprawdź, czy hasło jest poprawne i czy w kodzie nie ma literówek ani błędów składniowych.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/)

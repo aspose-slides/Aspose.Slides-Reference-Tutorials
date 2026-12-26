@@ -144,16 +144,21 @@ Overweeg om andere functies van Aspose.Slides te verkennen, zoals dia-overgangen
 **Oproep tot actie**: Probeer deze technieken vandaag nog in uw projecten! Deel uw ervaringen en eventuele uitdagingen.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw project toe te voegen.
-2. **Kan ik de lettertype-instellingen alleen voor specifieke dia's wijzigen?**
-   - Ja, u kunt de renderingopties per dia toepassen binnen de lus die elke dia verwerkt.
-3. **Wat zijn veelvoorkomende problemen bij het opslaan van afbeeldingen van dia's?**
-   - Controleer of de paden bestaan en of u schrijfrechten hebt voor de uitvoermap.
-4. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**
-   - Bezoek de officiële site om een gratis proeflicentie van 30 dagen aan te vragen.
-5. **Kan ik dia's in andere formaten dan afbeeldingen weergeven?**
-   - Zeker, verken opties zoals PDF-export met behulp van `pres.save()` met verschillende formaten.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw project toe te voegen.
+
+**Kan ik de lettertype-instellingen alleen voor specifieke dia's wijzigen?**  
+Ja, u kunt de renderingopties per dia toepassen binnen de lus die elke dia verwerkt.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van afbeeldingen van dia's?**  
+Controleer of de paden bestaan en of u schrijfrechten hebt voor de uitvoermap.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**  
+Bezoek de officiële site om een gratis proeflicentie van 30 dagen aan te vragen.
+
+**Kan ik dia's in andere formaten dan afbeeldingen weergeven?**  
+Zeker, verken opties zoals PDF-export met behulp van `pres.save()` met verschillende formaten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

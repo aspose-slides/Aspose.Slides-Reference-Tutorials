@@ -148,16 +148,20 @@ As next steps, consider experimenting with different font combinations to discov
 
 ## FAQ Section
 
-1. **What are the system requirements for using Aspose.Slides Java?**
-   - You need JDK16 or later and a compatible IDE like IntelliJ IDEA or Eclipse.
-2. **Can I use custom fonts that aren’t installed on my machine?**
-   - Yes, you can load them from memory or specify directories as shown in this guide.
-3. **What if the font files are not found during loading?**
-   - Ensure correct file paths and check for typos or access permissions.
-4. **How does using custom fonts affect presentation performance?**
-   - Loading fonts from memory is generally faster, but excessive use can increase memory usage.
-5. **Where can I find more resources on Aspose.Slides Java?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/slides/java/) and their support forums for additional help.
+**What are the system requirements for using Aspose.Slides Java?**  
+You need JDK16 or later and a compatible IDE like IntelliJ IDEA or Eclipse.
+
+**Can I use custom fonts that aren’t installed on my machine?**  
+Yes, you can load them from memory or specify directories as shown in this guide.
+
+**What if the font files are not found during loading?**  
+Ensure correct file paths and check for typos or access permissions.
+
+**How does using custom fonts affect presentation performance?**  
+Loading fonts from memory is generally faster, but excessive use can increase memory usage.
+
+**Where can I find more resources on Aspose.Slides Java?**  
+Visit the [Aspose documentation](https://reference.aspose.com/slides/java/) and their support forums for additional help.
 
 ## Resources
 - Documentation: [Aspose Slides Documentation](https://reference.aspose.com/slides/java/)

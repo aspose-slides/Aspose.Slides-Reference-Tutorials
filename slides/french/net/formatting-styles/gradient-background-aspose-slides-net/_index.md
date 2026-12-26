@@ -123,16 +123,21 @@ En suivant ce guide, vous avez appris à définir un arrière-plan dégradé dan
 Prêt à aller plus loin ? Découvrez les fonctionnalités supplémentaires et les options de personnalisation disponibles avec Aspose.Slides.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?** 
-   Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint dans des applications .NET.
-2. **Comment installer Aspose.Slides ?**
-   Installez via le gestionnaire de packages NuGet ou à l’aide de l’interface de ligne de commande .NET comme indiqué ci-dessus.
-3. **Puis-je définir d’autres types d’arrière-plans en plus des dégradés ?**
-   Oui, vous pouvez utiliser des couleurs unies, des images et des motifs.
-4. **Quels sont les avantages d’utiliser un arrière-plan dégradé ?**
-   Les dégradés ajoutent de la profondeur et un intérêt visuel aux diapositives, les rendant plus attrayantes.
-5. **Où puis-je trouver la documentation Aspose.Slides ?**
-   Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des références API.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint dans des applications .NET.
+
+**Comment installer Aspose.Slides ?**  
+Installez via le gestionnaire de packages NuGet ou à l’aide de l’interface de ligne de commande .NET comme indiqué ci-dessus.
+
+**Puis-je définir d’autres types d’arrière-plans en plus des dégradés ?**  
+Oui, vous pouvez utiliser des couleurs unies, des images et des motifs.
+
+**Quels sont les avantages d’utiliser un arrière-plan dégradé ?**  
+Les dégradés ajoutent de la profondeur et un intérêt visuel aux diapositives, les rendant plus attrayantes.
+
+**Où puis-je trouver la documentation Aspose.Slides ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose Slides .NET](https://reference.aspose.com/slides/net/)

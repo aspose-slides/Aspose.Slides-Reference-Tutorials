@@ -131,20 +131,20 @@ Explorez les autres fonctionnalités d'Aspose.Slides ou intégrez-les à vos pro
 
 ## Section FAQ
 
-1. **Qu'est-ce que SVG et pourquoi l'utiliser avec des présentations ?**
-   - SVG signifie Scalable Vector Graphics, idéal pour les graphiques Web de haute qualité en raison de son évolutivité sans perte de qualité.
+**Qu'est-ce que SVG et pourquoi l'utiliser avec des présentations ?**  
+SVG signifie Scalable Vector Graphics, idéal pour les graphiques Web de haute qualité en raison de son évolutivité sans perte de qualité.
 
-2. **Comment gérer le rendu de plusieurs diapositives à la fois ?**
-   - Utilisez des boucles pour parcourir chaque diapositive de votre présentation, en appliquant la même `SVGOptions`.
+**Comment gérer le rendu de plusieurs diapositives à la fois ?**  
+Utilisez des boucles pour parcourir chaque diapositive de votre présentation, en appliquant la même `SVGOptions`.
 
-3. **Puis-je modifier d’autres propriétés de forme pendant la conversion SVG ?**
-   - Aspose.Slides fournit de nombreuses options pour personnaliser les formes au-delà de la simple taille du cadre et de la rotation.
+**Puis-je modifier d’autres propriétés de forme pendant la conversion SVG ?**  
+Aspose.Slides fournit de nombreuses options pour personnaliser les formes au-delà de la simple taille du cadre et de la rotation.
 
-4. **Quels sont les problèmes courants lors du rendu de SVG avec Aspose.Slides ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des types de formes non pris en charge. Assurez-vous que votre code les gère correctement.
+**Quels sont les problèmes courants lors du rendu de SVG avec Aspose.Slides ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des types de formes non pris en charge. Assurez-vous que votre code les gère correctement.
 
-5. **Comment puis-je optimiser les performances lorsque je travaille avec de grandes présentations ?**
-   - Optimisez en traitant les diapositives par lots et en assurant une gestion efficace de la mémoire grâce à une élimination appropriée des objets.
+**Comment puis-je optimiser les performances lorsque je travaille avec de grandes présentations ?**  
+Optimisez en traitant les diapositives par lots et en assurant une gestion efficace de la mémoire grâce à une élimination appropriée des objets.
 
 ## Ressources
 

@@ -153,16 +153,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar a sol
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Java?**
-   - É uma biblioteca para gerenciar arquivos do PowerPoint programaticamente, permitindo detecção de formato, criação e edição de slides.
-2. **Como posso verificar se meu arquivo do PowerPoint é compatível com versões mais antigas usando Java?**
-   - Use o `PresentationFactory` para recuperar o formato de carga do arquivo e compará-lo com formatos antigos conhecidos, como PPT95.
-3. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, gerenciando o uso de memória e processando arquivos em lotes, você pode lidar com apresentações grandes com eficiência.
-4. **Existe uma maneira gratuita de testar o Aspose.Slides para Java?**
-   - Você pode baixar uma versão de avaliação gratuita ou obter uma licença temporária para explorar seus recursos sem precisar comprar.
-5. **Como integro o Aspose.Slides a um projeto Java existente?**
-   - Adicione a biblioteca como uma dependência usando Maven, Gradle ou downloads diretos e configure seu ambiente adequadamente.
+**Para que é usado o Aspose.Slides para Java?**  
+É uma biblioteca para gerenciar arquivos do PowerPoint programaticamente, permitindo detecção de formato, criação e edição de slides.
+
+**Como posso verificar se meu arquivo do PowerPoint é compatível com versões mais antigas usando Java?**  
+Use o `PresentationFactory` para recuperar o formato de carga do arquivo e compará-lo com formatos antigos conhecidos, como PPT95.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, gerenciando o uso de memória e processando arquivos em lotes, você pode lidar com apresentações grandes com eficiência.
+
+**Existe uma maneira gratuita de testar o Aspose.Slides para Java?**  
+Você pode baixar uma versão de avaliação gratuita ou obter uma licença temporária para explorar seus recursos sem precisar comprar.
+
+**Como integro o Aspose.Slides a um projeto Java existente?**  
+Adicione a biblioteca como uma dependência usando Maven, Gradle ou downloads diretos e configure seu ambiente adequadamente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

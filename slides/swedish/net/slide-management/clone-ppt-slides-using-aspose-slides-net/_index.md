@@ -134,16 +134,21 @@ För optimal prestanda, överväg dessa tips:
 Att klona bilder med Aspose.Slides för .NET är en kraftfull teknik för att förbättra din produktivitet. Genom att följa den här guiden kan du sömlöst integrera den här funktionen i dina projekt och utforska ytterligare funktioner som erbjuds av Aspose.Slides. Redo att börja klona? Implementera dessa steg i ditt nästa presentationsprojekt!
 
 ## FAQ-sektion
-1. **Vilka systemkrav finns det för att använda Aspose.Slides?**
-   - En kompatibel .NET-utvecklingsmiljö krävs.
-2. **Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**
-   - Optimera minnesanvändningen genom att kassera objekt och överväg att bearbeta bilder i omgångar.
-3. **Kan jag klona flera bilder samtidigt?**
-   - Ja, iterera genom bildsamlingen för att klona flera bilder.
-4. **Vad händer om min klonade bild behöver anpassas?**
-   - Modifiera bilden efter kloning med hjälp av Aspose.Slides omfattande API-funktioner.
-5. **Finns det stöd för olika presentationsformat?**
-   - Aspose.Slides stöder en mängd olika format, inklusive PPTX och PDF.
+
+**Vilka systemkrav finns det för att använda Aspose.Slides?**  
+En kompatibel .NET-utvecklingsmiljö krävs.
+
+**Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**  
+Optimera minnesanvändningen genom att kassera objekt och överväg att bearbeta bilder i omgångar.
+
+**Kan jag klona flera bilder samtidigt?**  
+Ja, iterera genom bildsamlingen för att klona flera bilder.
+
+**Vad händer om min klonade bild behöver anpassas?**  
+Modifiera bilden efter kloning med hjälp av Aspose.Slides omfattande API-funktioner.
+
+**Finns det stöd för olika presentationsformat?**  
+Aspose.Slides stöder en mängd olika format, inklusive PPTX och PDF.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

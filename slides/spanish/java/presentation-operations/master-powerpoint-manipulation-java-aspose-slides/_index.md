@@ -195,17 +195,17 @@ estas alturas, ya deberías tener un conocimiento sólido de cómo manipular pre
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**  
-   Una biblioteca que permite a los desarrolladores crear, manipular y guardar presentaciones de PowerPoint en Java sin necesidad de Microsoft Office.
-   
-2. **¿Puedo usar Aspose.Slides con cualquier versión de JDK?**  
-   Esta guía utiliza JDK16; sin embargo, puede consultar la [Documentación de Aspose](https://docs.aspose.com/slides/java/) para compatibilidad con otras versiones.
+**¿Qué es Aspose.Slides para Java?**  
+Una biblioteca que permite a los desarrolladores crear, manipular y guardar presentaciones de PowerPoint en Java sin necesidad de Microsoft Office.
 
-3. **¿Se requiere una licencia para utilizar Aspose.Slides?**  
-   Sí, se necesita una licencia para disfrutar de todas las funciones. Puede empezar con una prueba gratuita o solicitar una licencia temporal para probarla.
+**¿Puedo usar Aspose.Slides con cualquier versión de JDK?**  
+Esta guía utiliza JDK16; sin embargo, puede consultar la [Documentación de Aspose](https://docs.aspose.com/slides/java/) para compatibilidad con otras versiones.
 
-4. **¿Cómo manejo las excepciones al manipular presentaciones?**  
-   Utilice los bloques try-catch de Java para gestionar posibles errores durante las operaciones de archivos y las manipulaciones de presentaciones.
+**¿Se requiere una licencia para utilizar Aspose.Slides?**  
+Sí, se necesita una licencia para disfrutar de todas las funciones. Puede empezar con una prueba gratuita o solicitar una licencia temporal para probarla.
 
-5. **¿Puede Aspose.Slides integrarse en aplicaciones existentes?**  
-   Sí, se puede integrar fácilmente con varias aplicaciones Java, mejorando las capacidades de automatización de PowerPoint.
+**¿Cómo manejo las excepciones al manipular presentaciones?**  
+Utilice los bloques try-catch de Java para gestionar posibles errores durante las operaciones de archivos y las manipulaciones de presentaciones.
+
+**¿Puede Aspose.Slides integrarse en aplicaciones existentes?**  
+Sí, se puede integrar fácilmente con varias aplicaciones Java, mejorando las capacidades de automatización de PowerPoint.

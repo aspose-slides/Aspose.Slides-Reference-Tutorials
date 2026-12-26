@@ -118,16 +118,21 @@ Deze tutorial behandelde het instellen van diaformaten in PowerPoint met Aspose.
 **Volgende stappen**: Experimenteer met verschillende diaformaten in uw projecten en integreer deze functionaliteit in grotere automatiseringsworkflows.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides`.
-2. **Wat zijn de licentieopties voor Aspose.Slides?**
-   - U kunt een volledige licentie aanschaffen of een tijdelijke licentie verkrijgen voor evaluatiedoeleinden.
-3. **Kan ik met Aspose.Slides andere diaformaten dan A4 instellen?**
-   - Ja, u kunt aangepaste afmetingen opgeven met behulp van `set_size(width, height)` methode.
-4. **Wat als mijn inhoud niet past nadat ik de diagrootte heb aangepast?**
-   - Gebruik `slides.SlideSizeScaleType.ENSURE_FIT` om de inhoud aan te passen zonder vervorming.
-5. **Is Aspose.Slides compatibel met alle PowerPoint-versies?**
-   - Ja, het ondersteunt een breed scala aan PowerPoint-formaten, waaronder PPT en PPTX.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides`.
+
+**Wat zijn de licentieopties voor Aspose.Slides?**  
+U kunt een volledige licentie aanschaffen of een tijdelijke licentie verkrijgen voor evaluatiedoeleinden.
+
+**Kan ik met Aspose.Slides andere diaformaten dan A4 instellen?**  
+Ja, u kunt aangepaste afmetingen opgeven met behulp van `set_size(width, height)` methode.
+
+**Wat als mijn inhoud niet past nadat ik de diagrootte heb aangepast?**  
+Gebruik `slides.SlideSizeScaleType.ENSURE_FIT` om de inhoud aan te passen zonder vervorming.
+
+**Is Aspose.Slides compatibel met alle PowerPoint-versies?**  
+Ja, het ondersteunt een breed scala aan PowerPoint-formaten, waaronder PPT en PPTX.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

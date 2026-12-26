@@ -167,17 +167,17 @@ Siguiendo esta guía, ha aprendido a integrar eficazmente datos de Excel en pres
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar errores de ruta de archivo al copiar libros de trabajo?**
-   - Asegúrese de que las rutas estén especificadas correctamente, utilice rutas absolutas para mayor claridad si es necesario y verifique los permisos del directorio.
+**¿Cómo puedo solucionar errores de ruta de archivo al copiar libros de trabajo?**  
+Asegúrese de que las rutas estén especificadas correctamente, utilice rutas absolutas para mayor claridad si es necesario y verifique los permisos del directorio.
 
-2. **¿Puede Aspose.Slides manejar grandes conjuntos de datos en gráficos?**
-   - Sí, pero el rendimiento puede variar según los recursos del sistema. Considere optimizar los conjuntos de datos antes de la integración.
+**¿Puede Aspose.Slides manejar grandes conjuntos de datos en gráficos?**  
+Sí, pero el rendimiento puede variar según los recursos del sistema. Considere optimizar los conjuntos de datos antes de la integración.
 
-3. **¿Es posible actualizar gráficos dinámicamente durante una presentación?**
-   - Los gráficos vinculados a libros de trabajo externos se pueden actualizar actualizando el archivo Excel de origen y abriendo de nuevo la presentación en PowerPoint.
+**¿Es posible actualizar gráficos dinámicamente durante una presentación?**  
+Los gráficos vinculados a libros de trabajo externos se pueden actualizar actualizando el archivo Excel de origen y abriendo de nuevo la presentación en PowerPoint.
 
-4. **¿Cuáles son los problemas comunes al configurar Aspose.Slides para Python?**
-   - Los problemas comunes incluyen errores de instalación, confusión en la configuración de licencias y problemas de compatibilidad de versiones con Python.
+**¿Cuáles son los problemas comunes al configurar Aspose.Slides para Python?**  
+Los problemas comunes incluyen errores de instalación, confusión en la configuración de licencias y problemas de compatibilidad de versiones con Python.
 
-5. **¿Cómo obtengo una licencia temporal para tener acceso a todas las funciones?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) solicitar uno, proporcionando tiempo adicional para evaluar las capacidades del producto.
+**¿Cómo obtengo una licencia temporal para tener acceso a todas las funciones?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) solicitar uno, proporcionando tiempo adicional para evaluar las capacidades del producto.

@@ -117,16 +117,21 @@ Definir as unidades de exibição dos eixos do gráfico usando o Aspose.Slides m
 Experimente diferentes tipos e configurações de gráficos para aprimorar ainda mais suas habilidades de apresentação. Considere integrar esses recursos aos fluxos de trabalho de geração automatizada de relatórios para maior eficiência.
 
 ## Seção de perguntas frequentes
-1. **Posso usar outras unidades além de milhões?**
-   - Sim, o Aspose.Slides suporta várias unidades de exibição, como milhares ou bilhões.
-2. **Como integro esse recurso com projetos existentes?**
-   - Importar o `aspose.slides` módulo e siga etapas semelhantes para adicionar gráficos aos seus slides programaticamente.
-3. **E se minha instalação falhar?**
-   - Certifique-se de que o Python e o pip estejam instalados corretamente e tente instalar o Aspose.Slides novamente.
-4. **Posso aplicar esse recurso a gráficos existentes em uma apresentação?**
-   - Sim, você pode abrir uma apresentação existente e modificar seus gráficos conforme necessário.
-5. **Há limitações quanto ao número de slides ou gráficos?**
-   - Não há limites específicos, mas o desempenho pode variar com apresentações muito grandes.
+
+**Posso usar outras unidades além de milhões?**  
+Sim, o Aspose.Slides suporta várias unidades de exibição, como milhares ou bilhões.
+
+**Como integro esse recurso com projetos existentes?**  
+Importar o `aspose.slides` módulo e siga etapas semelhantes para adicionar gráficos aos seus slides programaticamente.
+
+**E se minha instalação falhar?**  
+Certifique-se de que o Python e o pip estejam instalados corretamente e tente instalar o Aspose.Slides novamente.
+
+**Posso aplicar esse recurso a gráficos existentes em uma apresentação?**  
+Sim, você pode abrir uma apresentação existente e modificar seus gráficos conforme necessário.
+
+**Há limitações quanto ao número de slides ou gráficos?**  
+Não há limites específicos, mas o desempenho pode variar com apresentações muito grandes.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

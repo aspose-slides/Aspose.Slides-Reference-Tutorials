@@ -156,16 +156,20 @@ Untuk mengeksplorasi kemampuannya lebih jauh, pertimbangkan untuk mempelajari fi
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Slides pada platform lain?**
-   - Ya, Aspose.Slides tersedia untuk .NET dan bahasa lainnya juga.
-2. **Format apa yang dapat saya simpan presentasi dengan Aspose.Slides Java?**
-   - Anda dapat menyimpan dalam berbagai format termasuk PPTX, PDF, PNG, dll.
-3. **Apakah ada batasan jumlah slide yang dapat saya buat secara terprogram?**
-   - Tidak, Anda dapat membuat slide sebanyak-banyaknya sesuai dengan sumber daya sistem Anda.
-4. **Bagaimana cara menangani lisensi untuk Aspose.Slides Java?**
-   - Mulailah dengan lisensi uji coba atau beli lisensi penuh melalui situs web mereka.
-5. **Bisakah Aspose.Slides terintegrasi dengan layanan cloud?**
-   - Ya, dapat diintegrasikan ke berbagai lingkungan dan alur kerja cloud.
+**Bisakah saya menggunakan Aspose.Slides pada platform lain?**  
+Ya, Aspose.Slides tersedia untuk .NET dan bahasa lainnya juga.
+
+**Format apa yang dapat saya simpan presentasi dengan Aspose.Slides Java?**  
+Anda dapat menyimpan dalam berbagai format termasuk PPTX, PDF, PNG, dll.
+
+**Apakah ada batasan jumlah slide yang dapat saya buat secara terprogram?**  
+Tidak, Anda dapat membuat slide sebanyak-banyaknya sesuai dengan sumber daya sistem Anda.
+
+**Bagaimana cara menangani lisensi untuk Aspose.Slides Java?**  
+Mulailah dengan lisensi uji coba atau beli lisensi penuh melalui situs web mereka.
+
+**Bisakah Aspose.Slides terintegrasi dengan layanan cloud?**  
+Ya, dapat diintegrasikan ke berbagai lingkungan dan alur kerja cloud.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

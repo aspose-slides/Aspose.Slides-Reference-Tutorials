@@ -149,16 +149,21 @@ Dans ce tutoriel, vous avez appris à localiser des formes dans des présentatio
 Pour explorer davantage les possibilités d'Aspose.Slides, envisagez d'explorer des fonctionnalités plus avancées ou de l'intégrer à d'autres systèmes, comme des bases de données, pour des mises à jour dynamiques de contenu. Essayez d'implémenter cette solution dans votre prochain projet et constatez ses avantages par vous-même !
 
 ## Section FAQ
-1. **Puis-je utiliser cette fonctionnalité avec des présentations créées dans PowerPoint 2019 ?**
-   - Oui, Aspose.Slides prend en charge une large gamme de versions de PowerPoint.
-2. **Que faire si ma présentation comporte plusieurs diapositives avec des formes similaires ?**
-   - Étendez votre fonction de recherche pour parcourir toutes les diapositives et collecter les formes correspondantes.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez en traitant uniquement les diapositives nécessaires et en envisageant les mises à jour par lots.
-4. **Est-il possible de modifier le texte alternatif d'une forme ?**
-   - Oui, vous pouvez définir `shape.alternative_text = "NewText"` après avoir localisé la forme souhaitée.
-5. **Cette fonctionnalité peut-elle être intégrée à d’autres bibliothèques Python ?**
-   - Absolument ! Aspose.Slides fonctionne parfaitement avec les bibliothèques de manipulation de données et de fichiers comme Pandas ou OpenCV.
+
+**Puis-je utiliser cette fonctionnalité avec des présentations créées dans PowerPoint 2019 ?**  
+Oui, Aspose.Slides prend en charge une large gamme de versions de PowerPoint.
+
+**Que faire si ma présentation comporte plusieurs diapositives avec des formes similaires ?**  
+Étendez votre fonction de recherche pour parcourir toutes les diapositives et collecter les formes correspondantes.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez en traitant uniquement les diapositives nécessaires et en envisageant les mises à jour par lots.
+
+**Est-il possible de modifier le texte alternatif d'une forme ?**  
+Oui, vous pouvez définir `shape.alternative_text = "NewText"` après avoir localisé la forme souhaitée.
+
+**Cette fonctionnalité peut-elle être intégrée à d’autres bibliothèques Python ?**  
+Absolument ! Aspose.Slides fonctionne parfaitement avec les bibliothèques de manipulation de données et de fichiers comme Pandas ou OpenCV.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

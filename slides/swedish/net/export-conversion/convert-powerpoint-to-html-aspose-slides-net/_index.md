@@ -143,16 +143,20 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera dessa lö
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?** 
-   Ett omfattande bibliotek för att hantera och konvertera PowerPoint-presentationer i .NET-applikationer.
-2. **Kan jag undanta specifika teckensnitt från att bäddas in?**
-   Ja, genom att ange teckensnittsnamn i `fontNameExcludeList`.
-3. **Finns det en gräns för hur många bilder jag kan konvertera samtidigt?**
-   Ingen inneboende begränsning, men prestandan kan variera beroende på systemresurser och bildkomplexitet.
-4. **Hur hanterar jag presentationer med multimediainnehåll?**
-   Aspose.Slides stöder inbäddning av multimedia; se till att sökvägarna är korrekt inställda för resursfiler.
-5. **Kan den här metoden integreras med webbapplikationer?**
-   Absolut! HTML-utdata kan serveras direkt av webbservrar eller integreras i webbappar.
+**Vad är Aspose.Slides för .NET?**  
+Ett omfattande bibliotek för att hantera och konvertera PowerPoint-presentationer i .NET-applikationer.
+
+**Kan jag undanta specifika teckensnitt från att bäddas in?**  
+Ja, genom att ange teckensnittsnamn i `fontNameExcludeList`.
+
+**Finns det en gräns för hur många bilder jag kan konvertera samtidigt?**  
+Ingen inneboende begränsning, men prestandan kan variera beroende på systemresurser och bildkomplexitet.
+
+**Hur hanterar jag presentationer med multimediainnehåll?**  
+Aspose.Slides stöder inbäddning av multimedia; se till att sökvägarna är korrekt inställda för resursfiler.
+
+**Kan den här metoden integreras med webbapplikationer?**  
+Absolut! HTML-utdata kan serveras direkt av webbservrar eller integreras i webbappar.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

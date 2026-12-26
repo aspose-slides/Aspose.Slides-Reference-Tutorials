@@ -140,16 +140,21 @@ L’adoption de ces pratiques garantit des performances fluides même lors de la
 Créer des graphiques boursiers avec Aspose.Slides pour Python est une méthode simple et performante pour visualiser des données financières. En suivant ce guide, vous avez appris à configurer votre environnement, à ajouter et configurer un graphique, et à personnaliser son apparence. Pour explorer davantage les fonctionnalités d'Aspose.Slides, n'hésitez pas à tester différents types de graphiques ou à intégrer des sources de données supplémentaires.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer avec une licence temporaire pour évaluer toutes les fonctionnalités sans restrictions.
-2. **Quels sont les types de graphiques pris en charge dans Aspose.Slides ?**
-   - Outre les graphiques boursiers, il prend en charge divers autres types tels que les graphiques à barres, les graphiques linéaires, les graphiques à secteurs, etc.
-3. **Comment mettre à jour les données d'un graphique existant ?**
-   - Accédez et modifiez les points de données de la série comme indiqué ci-dessus.
-4. **Est-il possible d'exporter des graphiques dans d'autres formats que PowerPoint ?**
-   - Aspose.Slides se concentre principalement sur les formats de présentation ; cependant, vous pouvez restituer des graphiques en images pour d'autres utilisations.
-5. **Puis-je intégrer la création de graphiques boursiers à une application Web ?**
-   - Oui, en utilisant des frameworks comme Flask ou Django, vous pouvez générer et diffuser des présentations de manière dynamique.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer avec une licence temporaire pour évaluer toutes les fonctionnalités sans restrictions.
+
+**Quels sont les types de graphiques pris en charge dans Aspose.Slides ?**  
+Outre les graphiques boursiers, il prend en charge divers autres types tels que les graphiques à barres, les graphiques linéaires, les graphiques à secteurs, etc.
+
+**Comment mettre à jour les données d'un graphique existant ?**  
+Accédez et modifiez les points de données de la série comme indiqué ci-dessus.
+
+**Est-il possible d'exporter des graphiques dans d'autres formats que PowerPoint ?**  
+Aspose.Slides se concentre principalement sur les formats de présentation ; cependant, vous pouvez restituer des graphiques en images pour d'autres utilisations.
+
+**Puis-je intégrer la création de graphiques boursiers à une application Web ?**  
+Oui, en utilisant des frameworks comme Flask ou Django, vous pouvez générer et diffuser des présentations de manière dynamique.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

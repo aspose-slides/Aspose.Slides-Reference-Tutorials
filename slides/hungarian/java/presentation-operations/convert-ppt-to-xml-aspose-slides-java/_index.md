@@ -137,16 +137,20 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes lehet mélyebbe
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-ban?**
-   - Egy hatékony könyvtár Java alkalmazásokban található prezentációs fájlok kezeléséhez.
-2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Kezdj egy ingyenes próbaverzióval, vagy igényelj ideiglenes licencet a weboldalukon keresztül.
-3. **PPTX-et is át lehet konvertálni XML-be?**
-   - Igen, ugyanaz a módszer működik mind a PPT, mind a PPTX formátumok esetében.
-4. **Milyen alternatívái vannak az Aspose.Slides-nek prezentációk konvertálásához?**
-   - Fontolja meg az OpenXML SDK vagy az Apache POI használatát hasonló funkciók eléréséhez Java nyelven.
-5. **Van-e korlátozás a konvertálható diák számára?**
-   - Nem, de nagyon nagy fájlok esetén ügyelj a memóriahasználatra.
+**Mi az Aspose.Slides Java-ban?**  
+Egy hatékony könyvtár Java alkalmazásokban található prezentációs fájlok kezeléséhez.
+
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Kezdj egy ingyenes próbaverzióval, vagy igényelj ideiglenes licencet a weboldalukon keresztül.
+
+**PPTX-et is át lehet konvertálni XML-be?**  
+Igen, ugyanaz a módszer működik mind a PPT, mind a PPTX formátumok esetében.
+
+**Milyen alternatívái vannak az Aspose.Slides-nek prezentációk konvertálásához?**  
+Fontolja meg az OpenXML SDK vagy az Apache POI használatát hasonló funkciók eléréséhez Java nyelven.
+
+**Van-e korlátozás a konvertálható diák számára?**  
+Nem, de nagyon nagy fájlok esetén ügyelj a memóriahasználatra.
 
 ## Erőforrás
 

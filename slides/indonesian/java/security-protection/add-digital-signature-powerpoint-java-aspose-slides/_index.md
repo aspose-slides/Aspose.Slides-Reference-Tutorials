@@ -144,16 +144,21 @@ Anda kini telah mempelajari cara menambahkan tanda tangan digital ke presentasi 
 **Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan rasakan manfaatnya secara langsung!**
 
 ## Bagian FAQ
-1. **Apa itu tanda tangan digital?**
-   - Tanda tangan digital memastikan integritas dokumen, membuktikan bahwa dokumen tersebut belum diubah sejak ditandatangani.
-2. **Bisakah saya menggunakan Aspose.Slides untuk format lain selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format presentasi termasuk PPT dan PDF.
-3. **Bagaimana cara mendapatkan uji coba gratis Aspose.Slides?**
-   - Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/slides/java/) untuk mulai menguji pustaka.
-4. **Apa yang harus saya lakukan jika kata sandi sertifikat saya salah?**
-   - Periksa kembali kata sandi Anda dan pastikan cocok dengan kata sandi yang Anda miliki untuk mengakses sertifikat digital.
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Jelajahi kemungkinan integrasi menggunakan REST API atau solusi middleware yang kompatibel dengan aplikasi Java.
+
+**Apa itu tanda tangan digital?**  
+Tanda tangan digital memastikan integritas dokumen, membuktikan bahwa dokumen tersebut belum diubah sejak ditandatangani.
+
+**Bisakah saya menggunakan Aspose.Slides untuk format lain selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format presentasi termasuk PPT dan PDF.
+
+**Bagaimana cara mendapatkan uji coba gratis Aspose.Slides?**  
+Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/slides/java/) untuk mulai menguji pustaka.
+
+**Apa yang harus saya lakukan jika kata sandi sertifikat saya salah?**  
+Periksa kembali kata sandi Anda dan pastikan cocok dengan kata sandi yang Anda miliki untuk mengakses sertifikat digital.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Jelajahi kemungkinan integrasi menggunakan REST API atau solusi middleware yang kompatibel dengan aplikasi Java.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk detail lebih lanjut, lihat [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

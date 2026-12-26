@@ -136,25 +136,20 @@ Teraz wiesz, jak konwertować prezentacje PowerPoint do formatu Markdown za pomo
 
 ## Sekcja FAQ
 
-1. **Czy mogę konwertować prezentacje bez obrazów?**
-   
-   Tak, dostosuj `ExportType` oraz opcje związane z obrazami, umożliwiające wykluczanie obrazów lub traktowanie ich w inny sposób podczas konwersji.
+**Czy mogę konwertować prezentacje bez obrazów?**  
+Tak, dostosuj `ExportType` oraz opcje związane z obrazami, umożliwiające wykluczanie obrazów lub traktowanie ich w inny sposób podczas konwersji.
 
-2. **Jakie formaty są obsługiwane przez Aspose.Slides dla .NET?**
-   
-   Oprócz plików PowerPoint obsługuje różne formaty, takie jak PDF, SVG i inne.
+**Jakie formaty są obsługiwane przez Aspose.Slides dla .NET?**  
+Oprócz plików PowerPoint obsługuje różne formaty, takie jak PDF, SVG i inne.
 
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   
-   Rozważ przetwarzanie slajdów w częściach lub optymalizację wykorzystania pamięci, jak omówiono wcześniej.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Rozważ przetwarzanie slajdów w częściach lub optymalizację wykorzystania pamięci, jak omówiono wcześniej.
 
-4. **Czy liczba slajdów, które można przekonwertować, jest ograniczona?**
-   
-   Aspose.Slides dobrze radzi sobie z dużymi plikami, ale wydajność zależy od zasobów systemu.
+**Czy liczba slajdów, które można przekonwertować, jest ograniczona?**  
+Aspose.Slides dobrze radzi sobie z dużymi plikami, ale wydajność zależy od zasobów systemu.
 
-5. **Czy ta konwersja może zachować animacje i przejścia?**
-   
-   Format Markdown nie obsługuje animacji, dlatego zazwyczaj są one pomijane lub zamieniane na tekst opisowy.
+**Czy ta konwersja może zachować animacje i przejścia?**  
+Format Markdown nie obsługuje animacji, dlatego zazwyczaj są one pomijane lub zamieniane na tekst opisowy.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

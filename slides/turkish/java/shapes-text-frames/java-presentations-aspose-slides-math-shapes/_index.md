@@ -170,20 +170,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak matematiksel içeri
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için gereken minimum Java sürümü nedir?**  
-   JDK 16 önerilir, ancak uyumluluğa bağlı olarak daha önceki sürümlerle de çalışabilir.
+**Aspose.Slides için gereken minimum Java sürümü nedir?**  
+JDK 16 önerilir, ancak uyumluluğa bağlı olarak daha önceki sürümlerle de çalışabilir.
 
-2. **Ticari kullanım için lisanslamayı nasıl hallederim?**  
-   Bir lisans satın alın veya geçici bir lisans talep edin [Aspose](https://purchase.aspose.com/temporary-license/).
+**Ticari kullanım için lisanslamayı nasıl hallederim?**  
+Bir lisans satın alın veya geçici bir lisans talep edin [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
-   Evet, doğru bellek yönetimi ve optimizasyon teknikleriyle.
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, doğru bellek yönetimi ve optimizasyon teknikleriyle.
 
-4. **Matematiksel şekillere resim eklemek mümkün müdür?**  
-   Doğrudan matematiksel şekillerin içinde olmasa da, çevreleyen slayt öğelerine resimler yerleştirebilirsiniz.
+**Matematiksel şekillere resim eklemek mümkün müdür?**  
+Doğrudan matematiksel şekillerin içinde olmasa da, çevreleyen slayt öğelerine resimler yerleştirebilirsiniz.
 
-5. **Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
-   Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/java/) kapsamlı bir kılavuz ve ek kod örnekleri için.
+**Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/java/) kapsamlı bir kılavuz ve ek kod örnekleri için.
 
 ## Kaynaklar
 

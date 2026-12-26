@@ -164,17 +164,18 @@ Az Aspose.Slides használata közben a teljesítmény optimalizálásához vegye
 Ebben az útmutatóban megtanultad, hogyan méretezhetsz át egy PowerPoint prezentációt A4-es formátumra az Aspose.Slides for .NET segítségével. Ez az automatizálás nemcsak időt takarít meg, hanem a dokumentumok formázásának pontosságát is biztosítja. Ha szeretnéd jobban megismerni az Aspose.Slides lehetőségeit, vagy integrálni más rendszerekkel, érdemes megnézned a következőt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a különböző diák tájolását?**
-   - Módosítsa a kezdeti méretek rögzítésének logikáját az orientációs különbségek figyelembevételével.
 
-2. **Átméretezhetem a prezentációkat kötegelt módban?**
-   - Igen, menj végig több fájlon egy könyvtáron belül, és alkalmazd az átméretezési logikát.
+**Hogyan kezelhetem a különböző diák tájolását?**  
+Módosítsa a kezdeti méretek rögzítésének logikáját az orientációs különbségek figyelembevételével.
 
-3. **Mi van, ha az alakzatok átfedik egymást átméretezés után?**
-   - Végezzen el további ellenőrzéseket a pozíciók beállításához az elrendezési követelmények alapján.
+**Átméretezhetem a prezentációkat kötegelt módban?**  
+Igen, menj végig több fájlon egy könyvtáron belül, és alkalmazd az átméretezési logikát.
 
-4. **Ingyenes az Aspose.Slides kereskedelmi célú felhasználásra?**
-   - Próbaverzió elérhető, de kereskedelmi alkalmazásokhoz licenc szükséges.
+**Mi van, ha az alakzatok átfedik egymást átméretezés után?**  
+Végezzen el további ellenőrzéseket a pozíciók beállításához az elrendezési követelmények alapján.
 
-5. **Hogyan tudom ezt más rendszerekkel integrálni?**
-   - Használja a .NET interoperabilitási funkcióit vagy a REST API-kat a külső szolgáltatásokhoz való csatlakozáshoz.
+**Ingyenes az Aspose.Slides kereskedelmi célú felhasználásra?**  
+Próbaverzió elérhető, de kereskedelmi alkalmazásokhoz licenc szükséges.
+
+**Hogyan tudom ezt más rendszerekkel integrálni?**  
+Használja a .NET interoperabilitási funkcióit vagy a REST API-kat a külső szolgáltatásokhoz való csatlakozáshoz.

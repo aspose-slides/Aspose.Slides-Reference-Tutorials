@@ -137,16 +137,20 @@ Cobalah menerapkan solusi ini dan lihat bagaimana solusi ini mengubah proses pem
 
 ## Bagian FAQ
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Slides?**
-   - Kompatibel dengan .NET Framework 4.0 dan di atasnya.
-2. **Bagaimana cara menangani berkas gambar besar dalam presentasi saya?**
-   - Pertimbangkan untuk mengubah ukuran gambar sebelum memuatnya untuk mengoptimalkan kinerja.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya.
-4. **Format file apa yang didukung Aspose.Slides untuk memuat gambar?**
-   - Mendukung berbagai format seperti JPEG, PNG, BMP, dan banyak lagi.
-5. **Bagaimana cara mengatasi kesalahan saat menyimpan presentasi?**
-   - Pastikan semua jalur valid dan izin ditetapkan dengan benar pada direktori.
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides?**  
+Kompatibel dengan .NET Framework 4.0 dan di atasnya.
+
+**Bagaimana cara menangani berkas gambar besar dalam presentasi saya?**  
+Pertimbangkan untuk mengubah ukuran gambar sebelum memuatnya untuk mengoptimalkan kinerja.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya.
+
+**Format file apa yang didukung Aspose.Slides untuk memuat gambar?**  
+Mendukung berbagai format seperti JPEG, PNG, BMP, dan banyak lagi.
+
+**Bagaimana cara mengatasi kesalahan saat menyimpan presentasi?**  
+Pastikan semua jalur valid dan izin ditetapkan dengan benar pada direktori.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

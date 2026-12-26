@@ -141,16 +141,22 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki grafikleri canland�
 ### Harekete Geçirici Mesaj
 PowerPoint sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bir sonraki projenizde uygulayın ve animasyonların grafiklerinizi nasıl dönüştürebileceğini görün!
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**
-   - Yukarıda anlatıldığı gibi NuGet kullanarak kurulum yapın ve web sitelerinden lisans alın.
-2. **Aspose.Slides'ı kullanarak PowerPoint'te her türlü grafiği canlandırabilir miyim?**
-   - Evet, Aspose.Slides animasyon için çeşitli grafik tiplerini destekler.
-3. **Sunumumun bir slaytında birden fazla grafik varsa ne yapmalıyım?**
-   - Bunlara yineleme yaparak erişin `shapes` toplanması ve tiplerinin kontrol edilmesi.
-4. **Animasyonları daha fazla nasıl özelleştirebilirim?**
-   - Ek efektleri ve özelleştirme seçeneklerini keşfetmek için Aspose.Slides belgelerini inceleyin.
-5. **Aspose.Slides for .NET, PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - En son sürümleri destekler, ancak şunu kontrol edin: [resmi belgeler](https://reference.aspose.com/slides/net/) Ayrıntılı bilgi için.
+
+**Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**  
+Yukarıda anlatıldığı gibi NuGet kullanarak kurulum yapın ve web sitelerinden lisans alın.
+
+**Aspose.Slides'ı kullanarak PowerPoint'te her türlü grafiği canlandırabilir miyim?**  
+Evet, Aspose.Slides animasyon için çeşitli grafik tiplerini destekler.
+
+**Sunumumun bir slaytında birden fazla grafik varsa ne yapmalıyım?**  
+Bunlara yineleme yaparak erişin `shapes` toplanması ve tiplerinin kontrol edilmesi.
+
+**Animasyonları daha fazla nasıl özelleştirebilirim?**  
+Ek efektleri ve özelleştirme seçeneklerini keşfetmek için Aspose.Slides belgelerini inceleyin.
+
+**Aspose.Slides for .NET, PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+En son sürümleri destekler, ancak şunu kontrol edin: [resmi belgeler](https://reference.aspose.com/slides/net/) Ayrıntılı bilgi için.
+
 ## Kaynaklar
 - **Belgeleme**: Tüm yetenekleri keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 - **Aspose.Slides'ı indirin**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/net/).

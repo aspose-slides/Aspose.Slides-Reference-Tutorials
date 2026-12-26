@@ -129,16 +129,21 @@ We hebben het toevoegen en bewerken van grafiekreeksen met Aspose.Slides .NET on
 Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proeflicentie om de functies te verkennen.
-2. **Welke typen diagrammen ondersteunt Aspose.Slides?**
-   - Het ondersteunt verschillende grafiektypen, waaronder kolom-, lijn-, cirkeldiagrammen en meer.
-3. **Hoe verwerk ik grote datasets in diagrammen?**
-   - Optimaliseer door gegevens in batches te verwerken en efficiënt geheugenbeheer te garanderen.
-4. **Is er ondersteuning voor negatieve waarden in grafieken?**
-   - Ja, u kunt negatieve waarden opnemen wanneer u datapunten aan reeksen toevoegt.
-5. **Waar kan ik meer informatie over Aspose.Slides vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) en bekijk verdere tutorials en voorbeelden.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proeflicentie om de functies te verkennen.
+
+**Welke typen diagrammen ondersteunt Aspose.Slides?**  
+Het ondersteunt verschillende grafiektypen, waaronder kolom-, lijn-, cirkeldiagrammen en meer.
+
+**Hoe verwerk ik grote datasets in diagrammen?**  
+Optimaliseer door gegevens in batches te verwerken en efficiënt geheugenbeheer te garanderen.
+
+**Is er ondersteuning voor negatieve waarden in grafieken?**  
+Ja, u kunt negatieve waarden opnemen wanneer u datapunten aan reeksen toevoegt.
+
+**Waar kan ik meer informatie over Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) en bekijk verdere tutorials en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose Slides-documentatie](https://reference.aspose.com/slides/net/)

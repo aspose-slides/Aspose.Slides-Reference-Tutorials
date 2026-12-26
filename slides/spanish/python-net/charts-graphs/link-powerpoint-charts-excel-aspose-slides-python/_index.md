@@ -143,16 +143,20 @@ Siguiendo este tutorial, aprendiste a configurar un libro de trabajo externo par
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo actualizo la ruta del libro de trabajo externo?**
-   - Modificar la cadena de ruta del archivo dentro `set_external_workbook()` para señalar la nueva ubicación del archivo Excel.
-2. **¿Qué pasa si falta el archivo Excel?**
-   - Asegúrese de que el archivo especificado exista; de lo contrario, Aspose.Slides puede generar un error al intentar acceder a los datos.
-3. **¿Puedo vincular varios gráficos a diferentes libros de trabajo?**
-   - Sí, cada gráfico se puede vincular a un libro de trabajo separado mediante su `set_external_workbook()` método.
-4. **¿Está disponible la actualización automática de datos?**
-   - Actualmente, la función permite deshabilitar las actualizaciones automáticas; busque actualizaciones en la documentación de Aspose.Slides para conocer las nuevas funciones.
-5. **¿Cómo puedo solucionar problemas de conexión con archivos de Excel?**
-   - Verifique las rutas y los permisos de los archivos; asegúrese de que su entorno Python pueda acceder al directorio donde está almacenado el libro de trabajo.
+**¿Cómo actualizo la ruta del libro de trabajo externo?**  
+Modificar la cadena de ruta del archivo dentro `set_external_workbook()` para señalar la nueva ubicación del archivo Excel.
+
+**¿Qué pasa si falta el archivo Excel?**  
+Asegúrese de que el archivo especificado exista; de lo contrario, Aspose.Slides puede generar un error al intentar acceder a los datos.
+
+**¿Puedo vincular varios gráficos a diferentes libros de trabajo?**  
+Sí, cada gráfico se puede vincular a un libro de trabajo separado mediante su `set_external_workbook()` método.
+
+**¿Está disponible la actualización automática de datos?**  
+Actualmente, la función permite deshabilitar las actualizaciones automáticas; busque actualizaciones en la documentación de Aspose.Slides para conocer las nuevas funciones.
+
+**¿Cómo puedo solucionar problemas de conexión con archivos de Excel?**  
+Verifique las rutas y los permisos de los archivos; asegúrese de que su entorno Python pueda acceder al directorio donde está almacenado el libro de trabajo.
 
 ## Recursos
 

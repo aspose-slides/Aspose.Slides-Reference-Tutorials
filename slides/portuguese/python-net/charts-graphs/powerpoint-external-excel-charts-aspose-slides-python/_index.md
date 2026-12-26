@@ -140,16 +140,21 @@ Ao integrar o Aspose.Slides para Python ao seu fluxo de trabalho, você pode cri
 Pronto para dar um passo adiante? Experimente implementar essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Use o comando pip: `pip install aspose.slides`.
-2. **Posso usar o Aspose.Slides com outras fontes de dados além do Excel?**
-   - Sim, o Aspose.Slides suporta vários formatos de dados, embora este tutorial se concentre em pastas de trabalho do Excel.
-3. **E se meu gráfico não for exibido corretamente na apresentação?**
-   - Verifique novamente suas referências de célula e certifique-se de que a pasta de trabalho externa esteja acessível em tempo de execução.
-4. **Como posso obter uma licença temporária para o Aspose.Slides?**
-   - Visita [Página de licenciamento da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
-5. **Existem limitações no uso dos recursos de teste gratuito do Aspose.Slides?**
-   - O teste gratuito pode ter algumas restrições de uso, como marca d'água em arquivos exportados.
+
+**Como instalo o Aspose.Slides para Python?**  
+Use o comando pip: `pip install aspose.slides`.
+
+**Posso usar o Aspose.Slides com outras fontes de dados além do Excel?**  
+Sim, o Aspose.Slides suporta vários formatos de dados, embora este tutorial se concentre em pastas de trabalho do Excel.
+
+**E se meu gráfico não for exibido corretamente na apresentação?**  
+Verifique novamente suas referências de célula e certifique-se de que a pasta de trabalho externa esteja acessível em tempo de execução.
+
+**Como posso obter uma licença temporária para o Aspose.Slides?**  
+Visita [Página de licenciamento da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+
+**Existem limitações no uso dos recursos de teste gratuito do Aspose.Slides?**  
+O teste gratuito pode ter algumas restrições de uso, como marca d'água em arquivos exportados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

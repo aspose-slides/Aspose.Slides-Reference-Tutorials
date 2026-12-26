@@ -134,20 +134,20 @@ pres.Save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides？**
-   - 允許操作 PowerPoint 簡報的 .NET 程式庫。
+**什麼是 Aspose.Slides？**  
+允許操作 PowerPoint 簡報的 .NET 程式庫。
 
-2. **如何更改幻燈片中的文字顏色？**
-   - 使用 `SolidFillColor` 財產 `FillFormat` 的一部分。
+**如何更改幻燈片中的文字顏色？**  
+使用 `SolidFillColor` 財產 `FillFormat` 的一部分。
 
-3. **我可以一次套用多種字體樣式嗎？**
-   - 是的，您可以同時對部分內容設定粗體和斜體屬性。
+**我可以一次套用多種字體樣式嗎？**  
+是的，您可以同時對部分內容設定粗體和斜體屬性。
 
-4. **如果我在儲存簡報時遇到錯誤怎麼辦？**
-   - 確保檔案路徑正確並檢查權限問題。
+**如果我在儲存簡報時遇到錯誤怎麼辦？**  
+確保檔案路徑正確並檢查權限問題。
 
-5. **如何在我的專案中更新 Aspose.Slides？**
-   - 使用 NuGet 套件管理器尋找並安裝更新。
+**如何在我的專案中更新 Aspose.Slides？**  
+使用 NuGet 套件管理器尋找並安裝更新。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

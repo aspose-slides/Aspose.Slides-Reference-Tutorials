@@ -130,16 +130,21 @@ Explore more features offered by Aspose.Slides such as slide manipulation and co
 **Call-to-Action**: Implement this solution in your next project to effectively safeguard sensitive information!
 
 ## FAQ Section
-1. **What is the minimum Python version required for using Aspose.Slides?**
-   - Python 3.6 or later is recommended.
-2. **Can I encrypt a PowerPoint file without adding any slides?**
-   - Yes, but ensure there's at least one slide to allow saving.
-3. **How do I change the encryption password after it's set?**
-   - Decrypt using the current password and re-encrypt with a new one.
-4. **Is Aspose.Slides compatible with all PowerPoint file formats?**
-   - It supports most PPT, PPTX, and ODP formats.
-5. **What are some tips for optimizing large presentations?**
-   - Reduce image sizes and remove unnecessary elements before encryption.
+
+**What is the minimum Python version required for using Aspose.Slides?**  
+Python 3.6 or later is recommended.
+
+**Can I encrypt a PowerPoint file without adding any slides?**  
+Yes, but ensure there's at least one slide to allow saving.
+
+**How do I change the encryption password after it's set?**  
+Decrypt using the current password and re-encrypt with a new one.
+
+**Is Aspose.Slides compatible with all PowerPoint file formats?**  
+It supports most PPT, PPTX, and ODP formats.
+
+**What are some tips for optimizing large presentations?**  
+Reduce image sizes and remove unnecessary elements before encryption.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

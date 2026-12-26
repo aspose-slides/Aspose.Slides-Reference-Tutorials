@@ -171,20 +171,20 @@ Congratulazioni per aver padroneggiato l'arte di aggiungere e formattare cornici
 
 ## Sezione FAQ (H2)
 
-1. **Come faccio a cambiare il colore del bordo di una cornice?**
-   - Regolare `cf.line_format.fill_format.solid_fill_color.color` a qualsiasi desiderato `drawing.Color`.
+**Come faccio a cambiare il colore del bordo di una cornice?**  
+Regolare `cf.line_format.fill_format.solid_fill_color.color` a qualsiasi desiderato `drawing.Color`.
 
-2. **Posso ruotare le immagini all'interno delle cornici?**
-   - Sì, usa il `cf.rotation` proprietà per impostare l'angolazione preferita.
+**Posso ruotare le immagini all'interno delle cornici?**  
+Sì, usa il `cf.rotation` proprietà per impostare l'angolazione preferita.
 
-3. **È possibile aggiungere più cornici in una diapositiva?**
-   - Assolutamente! Ripeti i passaggi 4 e 5 per ogni immagine che vuoi incorniciare.
+**È possibile aggiungere più cornici in una diapositiva?**  
+Assolutamente! Ripeti i passaggi 4 e 5 per ogni immagine che vuoi incorniciare.
 
-4. **Cosa succede se la mia immagine non rientra nelle dimensioni predefinite?**
-   - Modificare i parametri di larghezza e altezza durante la chiamata `add_picture_frame`.
+**Cosa succede se la mia immagine non rientra nelle dimensioni predefinite?**  
+Modificare i parametri di larghezza e altezza durante la chiamata `add_picture_frame`.
 
-5. **Come posso risolvere gli errori durante l'installazione di Aspose.Slides?**
-   - Controlla la compatibilità della tua versione Python, assicurati che tutte le dipendenze siano installate e consulta [Forum di Aspose](https://forum.aspose.com/c/slides/11) per ulteriore supporto.
+**Come posso risolvere gli errori durante l'installazione di Aspose.Slides?**  
+Controlla la compatibilità della tua versione Python, assicurati che tutte le dipendenze siano installate e consulta [Forum di Aspose](https://forum.aspose.com/c/slides/11) per ulteriore supporto.
 
 ## Risorse
 - **Documentazione**: Approfondisci le funzionalità di Aspose.Slides su [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).

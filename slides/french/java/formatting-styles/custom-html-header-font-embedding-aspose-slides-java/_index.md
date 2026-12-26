@@ -171,11 +171,14 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à vous plo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque qui vous permet de gérer des présentations PowerPoint par programmation dans des applications Java.
-2. **Comment configurer une licence temporaire pour les tests ?**
-   - Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
-3. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, Aspose fournit des bibliothèques pour .NET, C++, PHP, Python, Android, Node.js, et plus encore.
-4. **Que faire si mes polices ne s’affichent pas correctement après la conversion ?**
-   - Assurez-vous que les fichiers de polices sont accessibles et correctement référencés.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque qui vous permet de gérer des présentations PowerPoint par programmation dans des applications Java.
+
+**Comment configurer une licence temporaire pour les tests ?**  
+Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
+
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour .NET, C++, PHP, Python, Android, Node.js, et plus encore.
+
+**Que faire si mes polices ne s’affichent pas correctement après la conversion ?**  
+Assurez-vous que les fichiers de polices sont accessibles et correctement référencés.

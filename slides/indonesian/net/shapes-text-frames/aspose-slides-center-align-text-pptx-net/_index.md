@@ -156,20 +156,20 @@ Siap untuk meningkatkan presentasi Anda? Cobalah menerapkan teknik-teknik ini da
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan .NET CLI, Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan .NET CLI, Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk akses tanpa batas.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk akses tanpa batas.
 
-3. **Apa saja pilihan perataan teks di Aspose.Slides?**
-   - Selain perataan tengah, Anda dapat mengatur teks ke perataan kiri, kanan, atau rata kanan menggunakan `TextAlignment`.
+**Apa saja pilihan perataan teks di Aspose.Slides?**  
+Selain perataan tengah, Anda dapat mengatur teks ke perataan kiri, kanan, atau rata kanan menggunakan `TextAlignment`.
 
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide secara bertahap dan buang objek segera untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide secara bertahap dan buang objek segera untuk mengelola penggunaan memori secara efektif.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan dukungan yang komprehensif.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan dukungan yang komprehensif.
 
 ## Sumber daya
 

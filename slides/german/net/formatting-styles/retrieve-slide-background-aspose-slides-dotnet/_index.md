@@ -138,20 +138,20 @@ Sie haben nun gelernt, wie Sie Folienhintergrundeigenschaften mit Aspose.Slides 
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck des Abrufens von Folienhintergrundeigenschaften?**
-   - Es ermöglicht die automatische Anpassung und Analyse von Präsentationsstilen.
+**Was ist der Hauptzweck des Abrufens von Folienhintergrundeigenschaften?**  
+Es ermöglicht die automatische Anpassung und Analyse von Präsentationsstilen.
 
-2. **Kann ich Folienhintergründe programmgesteuert ändern?**
-   - Ja, Aspose.Slides bietet APIs zum dynamischen Ändern der Hintergrundeinstellungen.
+**Kann ich Folienhintergründe programmgesteuert ändern?**  
+Ja, Aspose.Slides bietet APIs zum dynamischen Ändern der Hintergrundeinstellungen.
 
-3. **Ist Aspose.Slides nur für .NET-Anwendungen?**
-   - Nein, es unterstützt mehrere Sprachen, darunter Java, C++ und mehr.
+**Ist Aspose.Slides nur für .NET-Anwendungen?**  
+Nein, es unterstützt mehrere Sprachen, darunter Java, C++ und mehr.
 
-4. **Wie kann ich Fehler beim Zugriff auf Folieneigenschaften behandeln?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
+**Wie kann ich Fehler beim Zugriff auf Folieneigenschaften behandeln?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
 
-5. **Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**
-   - Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz oder der Kauf einer unbefristeten Lizenz.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**  
+Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz oder der Kauf einer unbefristeten Lizenz.
 
 ## Ressourcen
 

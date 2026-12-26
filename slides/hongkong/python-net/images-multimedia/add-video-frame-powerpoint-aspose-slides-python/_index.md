@@ -169,16 +169,21 @@ class PresentationManager:
 大膽嘗試並在下一次演示中開始實施這些增強功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的函式庫，使用 Python 以程式設計方式操作 PowerPoint 簡報。
-2. **如何使用 Aspose.Slides 處理大型影片檔案？**
-   - 優化視訊檔案大小並使用高效的記憶體管理技術。
-3. **我可以在一張投影片中新增多個影片嗎？**
-   - 是的，您可以根據需要透過呼叫添加多個視訊幀 `add_video_frame` 反覆。
-4. **如何處理簡報中的影片授權？**
-   - 確保所使用的所有多媒體內容符合相關的版權和使用政策。
-5. **Aspose.Slides 可以整合到 Web 應用程式中嗎？**
-   - 是的，它可以合併到基於 Python 的後端以動態生成簡報。
+
+**什麼是 Aspose.Slides for Python？**  
+一個強大的函式庫，使用 Python 以程式設計方式操作 PowerPoint 簡報。
+
+**如何使用 Aspose.Slides 處理大型影片檔案？**  
+優化視訊檔案大小並使用高效的記憶體管理技術。
+
+**我可以在一張投影片中新增多個影片嗎？**  
+是的，您可以根據需要透過呼叫添加多個視訊幀 `add_video_frame` 反覆。
+
+**如何處理簡報中的影片授權？**  
+確保所使用的所有多媒體內容符合相關的版權和使用政策。
+
+**Aspose.Slides 可以整合到 Web 應用程式中嗎？**  
+是的，它可以合併到基於 Python 的後端以動態生成簡報。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

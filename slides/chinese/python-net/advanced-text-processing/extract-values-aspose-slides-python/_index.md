@@ -123,16 +123,20 @@ def get_effective_values():
 
 ## 常见问题解答部分
 
-1. **什么是“Aspose.Slides Python”？**
-   - 一个强大的库，使用 Python 以编程方式创建、修改和管理 PowerPoint 演示文稿。
-2. **如何处理多张幻灯片？**
-   - 循环 `pres.slides` 单独访问每张幻灯片。
-3. **我可以从演示文稿中的所有文本框中提取值吗？**
-   - 是的，迭代 `pres.slides[].shapes[]` 到达每个形状并检查文本框架属性。
-4. **有效值有什么用处？**
-   - 它们有助于确定最终应用的样式，这对于确保格式一致至关重要。
-5. **Aspose.Slides 可以免费使用吗？**
-   - 有试用版可用；完整功能需要购买许可证或临时许可证。
+**什么是“Aspose.Slides Python”？**  
+一个强大的库，使用 Python 以编程方式创建、修改和管理 PowerPoint 演示文稿。
+
+**如何处理多张幻灯片？**  
+循环 `pres.slides` 单独访问每张幻灯片。
+
+**我可以从演示文稿中的所有文本框中提取值吗？**  
+是的，迭代 `pres.slides[].shapes[]` 到达每个形状并检查文本框架属性。
+
+**有效值有什么用处？**  
+它们有助于确定最终应用的样式，这对于确保格式一致至关重要。
+
+**Aspose.Slides 可以免费使用吗？**  
+有试用版可用；完整功能需要购买许可证或临时许可证。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

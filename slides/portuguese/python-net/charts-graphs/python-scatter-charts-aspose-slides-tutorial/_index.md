@@ -177,16 +177,20 @@ Neste tutorial, você aprendeu a criar e personalizar gráficos de dispersão no
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides?**
-   - Usar `pip install aspose.slides` para instalar o pacote.
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com limitações. Considere solicitar uma licença temporária ou adquirir uma licença completa para obter a funcionalidade completa.
-3. **Quais tipos de gráficos são suportados pelo Aspose.Slides?**
-   - Uma ampla variedade, incluindo gráficos de barras, linhas, pizza e dispersão.
-4. **Como posso personalizar marcadores de gráfico?**
-   - Use o `marker` propriedade para definir tamanho e tipo de símbolo.
-5. **Há alguma limitação ao usar Aspose.Slides com Python?**
-   - O desempenho pode variar de acordo com os recursos do sistema e a complexidade da apresentação. Otimize seguindo as práticas recomendadas descritas neste guia.
+**Como instalo o Aspose.Slides?**  
+Usar `pip install aspose.slides` para instalar o pacote.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere solicitar uma licença temporária ou adquirir uma licença completa para obter a funcionalidade completa.
+
+**Quais tipos de gráficos são suportados pelo Aspose.Slides?**  
+Uma ampla variedade, incluindo gráficos de barras, linhas, pizza e dispersão.
+
+**Como posso personalizar marcadores de gráfico?**  
+Use o `marker` propriedade para definir tamanho e tipo de símbolo.
+
+**Há alguma limitação ao usar Aspose.Slides com Python?**  
+O desempenho pode variar de acordo com os recursos do sistema e a complexidade da apresentação. Otimize seguindo as práticas recomendadas descritas neste guia.
 
 ## Recursos
 

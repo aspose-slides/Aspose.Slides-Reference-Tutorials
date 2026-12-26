@@ -143,16 +143,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menamb
 **Langkah Berikutnya**:Coba terapkan teknik ini dalam proyek Anda dan jelajahi fungsionalitas tambahan seperti animasi atau transisi yang ditawarkan Aspose.Slides.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk memulai instalasi.
-2. **Bisakah saya menambahkan gambar dari URL, bukan dari file lokal?**
-   - Saat ini, Aspose.Slides memuat gambar dari sistem berkas; Anda harus mengunduhnya terlebih dahulu jika dihosting secara daring.
-3. **Apakah ada cara untuk menyesuaikan skala dan posisi secara dinamis berdasarkan konten slide?**
-   - Ya, Anda dapat menghitung posisi dan skala secara terprogram berdasarkan kebutuhan spesifik Anda sebelum memasukkannya ke dalam kode.
-4. **Apa yang terjadi jika jalur berkas gambar salah?**
-   - Aspose.Slides akan memunculkan pengecualian. Selalu pastikan bahwa jalur file sudah benar dan dapat diakses.
-5. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Anda dapat mengunduh versi uji coba, tetapi fungsionalitas penuh memerlukan pembelian lisensi atau memperoleh lisensi sementara.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk memulai instalasi.
+
+**Bisakah saya menambahkan gambar dari URL, bukan dari file lokal?**  
+Saat ini, Aspose.Slides memuat gambar dari sistem berkas; Anda harus mengunduhnya terlebih dahulu jika dihosting secara daring.
+
+**Apakah ada cara untuk menyesuaikan skala dan posisi secara dinamis berdasarkan konten slide?**  
+Ya, Anda dapat menghitung posisi dan skala secara terprogram berdasarkan kebutuhan spesifik Anda sebelum memasukkannya ke dalam kode.
+
+**Apa yang terjadi jika jalur berkas gambar salah?**  
+Aspose.Slides akan memunculkan pengecualian. Selalu pastikan bahwa jalur file sudah benar dan dapat diakses.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat mengunduh versi uji coba, tetapi fungsionalitas penuh memerlukan pembelian lisensi atau memperoleh lisensi sementara.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi yang komprehensif [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/).

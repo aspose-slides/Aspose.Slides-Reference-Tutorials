@@ -160,9 +160,12 @@ Az Aspose.Slides használatakor vegye figyelembe a következő teljesítménynö
 Most már megtanultad, hogyan ellenőrizheted a prezentáció írásvédelmét az Aspose.Slides for Java segítségével. A `IPresentationInfo` és `IProtectionManager` felületekkel hatékonyan védheti PowerPoint prezentációit. Készségei további fejlesztéséhez fedezze fel az Aspose.Slides további funkcióit, vagy kísérletezzen különböző konfigurációkkal.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**  
-   Az Aspose.Slides for Java egy olyan könyvtár, amely kiterjedt funkciókat biztosít a PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan tudom beállítani az Aspose.Slides-t a projektemben?**  
-   Hozzáadhatod Maven vagy Gradle függőségként, vagy letöltheted a JAR fájlokat közvetlenül a kiadási oldalukról.
-3. **Ellenőrizhetem külön a jelszóvédelmet a megnyitási és mentési műveleteknél?**  
-   Igen, használom `IPresentationInfo` nyílt jelszavakért és `IProtectionManager` a mentéssel kapcsolatos írásvédelem kezelésére.
+
+**Mi az Aspose.Slides?**  
+Az Aspose.Slides for Java egy olyan könyvtár, amely kiterjedt funkciókat biztosít a PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan tudom beállítani az Aspose.Slides-t a projektemben?**  
+Hozzáadhatod Maven vagy Gradle függőségként, vagy letöltheted a JAR fájlokat közvetlenül a kiadási oldalukról.
+
+**Ellenőrizhetem külön a jelszóvédelmet a megnyitási és mentési műveleteknél?**  
+Igen, használom `IPresentationInfo` nyílt jelszavakért és `IProtectionManager` a mentéssel kapcsolatos írásvédelem kezelésére.

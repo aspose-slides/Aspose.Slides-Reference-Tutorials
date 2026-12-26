@@ -144,20 +144,20 @@ Bạn đã sẵn sàng đưa kỹ thuật xử lý PowerPoint của mình lên m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các bài thuyết trình theo chương trình trong Java.
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các bài thuyết trình theo chương trình trong Java.
 
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Xử lý các slide theo trình tự và giải phóng tài nguyên kịp thời để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Xử lý các slide theo trình tự và giải phóng tài nguyên kịp thời để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-3. **Tôi có thể trích xuất hình ảnh từ tất cả các hình dạng trong một slide không?**
-   - Có, nhưng hãy đảm bảo bạn kiểm tra loại hình dạng bằng cách sử dụng `getShapeType()` trước khi trích xuất hình ảnh.
+**Tôi có thể trích xuất hình ảnh từ tất cả các hình dạng trong một slide không?**  
+Có, nhưng hãy đảm bảo bạn kiểm tra loại hình dạng bằng cách sử dụng `getShapeType()` trước khi trích xuất hình ảnh.
 
-4. **Có hỗ trợ nhiều định dạng hình ảnh khác nhau không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG, BMP, v.v., thông qua `ImageFormat` lớp học.
+**Có hỗ trợ nhiều định dạng hình ảnh khác nhau không?**  
+Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG, BMP, v.v., thông qua `ImageFormat` lớp học.
 
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình triển khai?**
-   - Kiểm tra các vấn đề phổ biến như đường dẫn tệp và đảm bảo hình dạng chứa hình ảnh trước khi trích xuất.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình triển khai?**  
+Kiểm tra các vấn đề phổ biến như đường dẫn tệp và đảm bảo hình dạng chứa hình ảnh trước khi trích xuất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

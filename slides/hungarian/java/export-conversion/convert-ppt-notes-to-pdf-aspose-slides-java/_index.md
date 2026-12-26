@@ -151,16 +151,20 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint diákból jegyzeteket P
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy PowerPoint fájlokat?**
-   - Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a teljesítményszempontok részben leírtak szerint.
-2. **Az Aspose.Slides konvertálhat diákat jegyzetek nélkül PDF formátumba?**
-   - Igen, mentheti a prezentációkat jegyzetelrendezések megadása nélkül, ha nincs rájuk szükség.
-3. **Mi a különbség a következők között: `BottomFull` és egyéb hangjegypozíciók?**
-   - `BottomFull` a teljes jegyzetrészt a PDF minden egyes dia alá helyezi.
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Létezik próbaverzió, de hosszabb távú használathoz licenc szükséges.
-5. **Hogyan oldhatom meg az Aspose.Slides gyakori problémáit?**
-   - Lásd a [Aspose Fórumok](https://forum.aspose.com/c/slides/11) és a támogatáshoz szükséges dokumentációt.
+**Hogyan kezeljem a nagy PowerPoint fájlokat?**  
+Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a teljesítményszempontok részben leírtak szerint.
+
+**Az Aspose.Slides konvertálhat diákat jegyzetek nélkül PDF formátumba?**  
+Igen, mentheti a prezentációkat jegyzetelrendezések megadása nélkül, ha nincs rájuk szükség.
+
+**Mi a különbség a következők között: `BottomFull` és egyéb hangjegypozíciók?**  
+`BottomFull` a teljes jegyzetrészt a PDF minden egyes dia alá helyezi.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Létezik próbaverzió, de hosszabb távú használathoz licenc szükséges.
+
+**Hogyan oldhatom meg az Aspose.Slides gyakori problémáit?**  
+Lásd a [Aspose Fórumok](https://forum.aspose.com/c/slides/11) és a támogatáshoz szükséges dokumentációt.
 
 ## Erőforrás
 

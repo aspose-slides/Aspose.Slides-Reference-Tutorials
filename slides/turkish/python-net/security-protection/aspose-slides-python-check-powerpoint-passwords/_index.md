@@ -178,16 +178,20 @@ Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keş
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-3. **Bu kütüphaneyi kullanarak OpenXML formatındaki şifreleri kontrol edebilir miyim?**
-   - Evet, Aspose.Slides OpenXML de dahil olmak üzere çeşitli Microsoft Office dosya formatlarını destekler.
-4. **Ya sunumum bozulursa?**
-   - Uygulamanızın kararlı kalmasını sağlamak için istisnaları zarif bir şekilde işleyin.
-5. **İşleyebileceğim dosya sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur; ancak performans, sistem kaynaklarına ve dosya karmaşıklığına bağlı olarak değişebilir.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Bu kütüphaneyi kullanarak OpenXML formatındaki şifreleri kontrol edebilir miyim?**  
+Evet, Aspose.Slides OpenXML de dahil olmak üzere çeşitli Microsoft Office dosya formatlarını destekler.
+
+**Ya sunumum bozulursa?**  
+Uygulamanızın kararlı kalmasını sağlamak için istisnaları zarif bir şekilde işleyin.
+
+**İşleyebileceğim dosya sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur; ancak performans, sistem kaynaklarına ve dosya karmaşıklığına bağlı olarak değişebilir.
 
 ## Kaynaklar
 

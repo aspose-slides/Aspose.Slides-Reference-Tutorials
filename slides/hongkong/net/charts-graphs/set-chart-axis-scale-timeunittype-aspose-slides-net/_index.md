@@ -127,20 +127,21 @@ xAxis.MajorUnitScale = TimeUnitType.Days;
 嘗試不同的 `TimeUnitType` 價值觀並探索 Aspose.Slides 的其他功能以進一步豐富您的簡報。
 
 ## 常見問題部分
-1. **Aspose.Slides 中的 TimeUnitType 是什麼？**
-   - 它是一個枚舉，可讓您定義圖表軸上的時間單位比例，例如天或月。
-  
-2. **如何安裝 Aspose.Slides for .NET？**
-   - 使用任何套件管理器，如 NuGet、CLI 或套件管理器控制台，如上所述。
 
-3. **我可以將 TimeUnitType 與所有類型的圖表一起使用嗎？**
-   - 是的，它適用於支援基於時間的資料表示的各種圖表類型。
-  
-4. **如果設定軸刻度後我的簡報無法正確呈現怎麼辦？**
-   - 確保您的 Aspose.Slides 庫是最新的，並驗證圖表初始化步驟。
+**Aspose.Slides 中的 TimeUnitType 是什麼？**  
+它是一個枚舉，可讓您定義圖表軸上的時間單位比例，例如天或月。
 
-5. **在哪裡可以獲得更多有關使用 Aspose.Slides 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和範例。
+**如何安裝 Aspose.Slides for .NET？**  
+使用任何套件管理器，如 NuGet、CLI 或套件管理器控制台，如上所述。
+
+**我可以將 TimeUnitType 與所有類型的圖表一起使用嗎？**  
+是的，它適用於支援基於時間的資料表示的各種圖表類型。
+
+**如果設定軸刻度後我的簡報無法正確呈現怎麼辦？**  
+確保您的 Aspose.Slides 庫是最新的，並驗證圖表初始化步驟。
+
+**在哪裡可以獲得更多有關使用 Aspose.Slides 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** [Aspose Slides .NET 參考](https://reference.aspose.com/slides/net/)

@@ -201,16 +201,20 @@ Sunumlarınızı yükseltmeye hazır mısınız? Bu çözümleri bugün uygulama
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumları oluşturmak ve düzenlemek için bir kütüphane.
-2. **Maven kullanarak Aspose.Slides'ı nasıl yüklerim?**
-   - Bağımlılığınızı ekleyin `pom.xml` dosya yukarıda gösterildiği gibidir.
-3. **Grafik renklerini özelleştirebilir miyim?**
-   - Evet, seri veri noktaları için dolgu renkleri ayarlayabilirsiniz.
-4. **Sunumları PPTX dışındaki formatlarda kaydetmek mümkün müdür?**
-   - Evet, Aspose.Slides PDF ve PNG gibi çeşitli formatları destekler.
-5. **Grafiklerde büyük veri kümelerini nasıl işlerim?**
-   - Verimli veri işleme tekniklerini kullanarak performansı optimize edin.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumları oluşturmak ve düzenlemek için bir kütüphane.
+
+**Maven kullanarak Aspose.Slides'ı nasıl yüklerim?**  
+Bağımlılığınızı ekleyin `pom.xml` dosya yukarıda gösterildiği gibidir.
+
+**Grafik renklerini özelleştirebilir miyim?**  
+Evet, seri veri noktaları için dolgu renkleri ayarlayabilirsiniz.
+
+**Sunumları PPTX dışındaki formatlarda kaydetmek mümkün müdür?**  
+Evet, Aspose.Slides PDF ve PNG gibi çeşitli formatları destekler.
+
+**Grafiklerde büyük veri kümelerini nasıl işlerim?**  
+Verimli veri işleme tekniklerini kullanarak performansı optimize edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/java/)

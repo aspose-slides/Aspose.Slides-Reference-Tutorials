@@ -199,17 +199,17 @@ Pronto para levar suas apresentações para o próximo nível? Comece a implemen
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Java usando o Maven?**
-   - Adicione o snippet de dependência fornecido acima ao seu `pom.xml` arquivo.
+**Como instalo o Aspose.Slides para Java usando o Maven?**  
+Adicione o snippet de dependência fornecido acima ao seu `pom.xml` arquivo.
 
-2. **O que representa um valor de escape positivo?**
-   - Um escape positivo desloca o texto para cima, criando um efeito sobrescrito.
+**O que representa um valor de escape positivo?**  
+Um escape positivo desloca o texto para cima, criando um efeito sobrescrito.
 
-3. **Posso usar o Aspose.Slides para .NET e Java?**
-   - Sim, o Aspose fornece bibliotecas para diversas plataformas, incluindo .NET e Java.
+**Posso usar o Aspose.Slides para .NET e Java?**  
+Sim, o Aspose fornece bibliotecas para diversas plataformas, incluindo .NET e Java.
 
-4. **Há alguma limitação quanto ao uso de sobrescrito/subscrito em slides?**
-   - Certifique-se de que o tamanho do texto seja apropriado, pois valores extremos de escape podem afetar a legibilidade.
+**Há alguma limitação quanto ao uso de sobrescrito/subscrito em slides?**  
+Certifique-se de que o tamanho do texto seja apropriado, pois valores extremos de escape podem afetar a legibilidade.
 
 ## Recursos adicionais
 - [Documentação do Aspose.Slides](https://docs.aspose.com/slides/java/)

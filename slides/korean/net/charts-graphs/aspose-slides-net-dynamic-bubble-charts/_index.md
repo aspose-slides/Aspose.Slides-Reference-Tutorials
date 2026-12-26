@@ -125,16 +125,21 @@ using (Presentation pres = new Presentation())
 프레젠테이션 실력을 한 단계 끌어올릴 준비가 되셨나요? 이 기법들을 여러분의 프로젝트에 적용하고 데이터 스토리텔링이 어떻게 변화하는지 직접 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 포괄적인 .NET 라이브러리입니다.
-2. **다른 데이터 속성에 따라 버블 크기를 변경하려면 어떻게 해야 하나요?**
-   - 사용하세요 `BubbleSizeRepresentationType` 전환하다 `Width`, `Height`, 또는 `Volume`.
-3. **Aspose.Slides는 차트에서 대용량 데이터 세트를 처리할 수 있나요?**
-   - 네, 하지만 효율적인 메모리 관리를 보장하고 성능 최적화 기술을 고려하세요.
-4. **Aspose.Slides를 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판을 이용할 수 있으며, 장기 사용을 원하면 라이선스를 구매하세요.
-5. **차트 사용자 정의에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 그리고 커뮤니티 포럼에서 팁과 지원을 찾아보세요.
+
+**Aspose.Slides란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 포괄적인 .NET 라이브러리입니다.
+
+**다른 데이터 속성에 따라 버블 크기를 변경하려면 어떻게 해야 하나요?**  
+사용하세요 `BubbleSizeRepresentationType` 전환하다 `Width`, `Height`, 또는 `Volume`.
+
+**Aspose.Slides는 차트에서 대용량 데이터 세트를 처리할 수 있나요?**  
+네, 하지만 효율적인 메모리 관리를 보장하고 성능 최적화 기술을 고려하세요.
+
+**Aspose.Slides를 사용하는 데 비용이 발생합니까?**  
+무료 체험판을 이용할 수 있으며, 장기 사용을 원하면 라이선스를 구매하세요.
+
+**차트 사용자 정의에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 그리고 커뮤니티 포럼에서 팁과 지원을 찾아보세요.
 
 ## 자원
 - **선적 서류 비치**: [자세히 알아보기](https://reference.aspose.com/slides/net/)

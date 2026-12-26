@@ -112,16 +112,20 @@ Siguiendo esta guía, ha aprendido a dividir texto en columnas dentro de las dia
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo dividir el texto en más de dos columnas?**
-   - Ajuste los parámetros dentro `SplitTextByColumns()` para especificar el número de columnas deseadas.
-2. **¿Qué sucede si mi forma no es una autoforma?**
-   - Asegúrese de acceder a una forma que admita marcos de texto, como `AutoShape`.
-3. **¿Puedo utilizar esta función en presentaciones creadas por otros?**
-   - Sí, siempre que tengas derecho a modificarlos y guardarlos.
-4. **¿Cuáles son los errores comunes al utilizar Aspose.Slides para .NET?**
-   - Los problemas suelen incluir dependencias faltantes o rutas de archivo incorrectas. Asegúrese de que su entorno esté configurado correctamente.
-5. **¿Aspose.Slides se puede utilizar de forma gratuita en proyectos comerciales?**
-   - Si bien hay una prueba gratuita, se necesita una licencia para uso comercial.
+**¿Cómo puedo dividir el texto en más de dos columnas?**  
+Ajuste los parámetros dentro `SplitTextByColumns()` para especificar el número de columnas deseadas.
+
+**¿Qué sucede si mi forma no es una autoforma?**  
+Asegúrese de acceder a una forma que admita marcos de texto, como `AutoShape`.
+
+**¿Puedo utilizar esta función en presentaciones creadas por otros?**  
+Sí, siempre que tengas derecho a modificarlos y guardarlos.
+
+**¿Cuáles son los errores comunes al utilizar Aspose.Slides para .NET?**  
+Los problemas suelen incluir dependencias faltantes o rutas de archivo incorrectas. Asegúrese de que su entorno esté configurado correctamente.
+
+**¿Aspose.Slides se puede utilizar de forma gratuita en proyectos comerciales?**  
+Si bien hay una prueba gratuita, se necesita una licencia para uso comercial.
 
 ## Recursos
 

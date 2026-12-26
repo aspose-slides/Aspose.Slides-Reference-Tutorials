@@ -150,20 +150,20 @@ Este tutorial ofrece una guía paso a paso sobre cómo dar formato al texto en l
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Puedo dar formato al texto en celdas de varias filas simultáneamente?**
-   - Sí, itere sobre las filas que desea modificar dentro de un bucle.
+**¿Puedo dar formato al texto en celdas de varias filas simultáneamente?**  
+Sí, itere sobre las filas que desea modificar dentro de un bucle.
 
-2. **¿Qué pasa si mi tabla no está en la primera diapositiva?**
-   - Accede a él por su índice: `presentation.slides[index].shapes[0]`.
+**¿Qué pasa si mi tabla no está en la primera diapositiva?**  
+Accede a él por su índice: `presentation.slides[index].shapes[0]`.
 
-3. **¿Cómo cambio el color del texto en Aspose.Slides Python?**
-   - Usar `PortionFormat().fill_format.fill_type` y establece el color deseado.
+**¿Cómo cambio el color del texto en Aspose.Slides Python?**  
+Usar `PortionFormat().fill_format.fill_type` y establece el color deseado.
 
-4. **¿Es posible aplicar formato en negrita usando Aspose.Slides?**
-   - Sí, usar `portion_format.font_bold = slides.NullableBool.True`.
+**¿Es posible aplicar formato en negrita usando Aspose.Slides?**  
+Sí, usar `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **¿Cuáles son las limitaciones del formato de texto con Aspose.Slides Python?**
-   - Si bien son versátiles, algunos efectos de fuente muy específicos pueden requerir un ajuste manual en PowerPoint.
+**¿Cuáles son las limitaciones del formato de texto con Aspose.Slides Python?**  
+Si bien son versátiles, algunos efectos de fuente muy específicos pueden requerir un ajuste manual en PowerPoint.
 
 ## Recursos
 

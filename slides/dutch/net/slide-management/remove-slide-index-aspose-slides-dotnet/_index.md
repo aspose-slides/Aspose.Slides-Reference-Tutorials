@@ -132,16 +132,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u effectief dia's uit PowerP
 Wij moedigen u aan om deze vaardigheden in de praktijk te brengen en meer te ontdekken over wat Aspose.Slides te bieden heeft!
 
 ## FAQ-sectie
-1. **Kan ik meerdere dia's tegelijk verwijderen?**
-   - Ja, door te bellen `RemoveAt()` in een lus met de juiste indices.
-2. **Hoe ga ik om met uitzonderingen bij het verwijderen van dia's?**
-   - Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier te beheren.
-3. **Is het mogelijk om het verwijderen van dia's ongedaan te maken?**
-   - Hoewel Aspose.Slides geen functie voor ongedaan maken ondersteunt, kunt u een back-up maken voordat u wijzigingen aanbrengt.
-4. **Wat als de index buiten het bereik ligt?**
-   - Zorg ervoor dat uw indices binnen het geldige bereik vallen door eerst het totale aantal dia's te controleren.
-5. **Kan deze methode gebruikt worden voor grote presentaties?**
-   - Ja, maar overweeg prestatie-optimalisaties, zoals het laden van alleen de noodzakelijke delen van de presentatie wanneer u met zeer grote bestanden werkt.
+
+**Kan ik meerdere dia's tegelijk verwijderen?**  
+Ja, door te bellen `RemoveAt()` in een lus met de juiste indices.
+
+**Hoe ga ik om met uitzonderingen bij het verwijderen van dia's?**  
+Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier te beheren.
+
+**Is het mogelijk om het verwijderen van dia's ongedaan te maken?**  
+Hoewel Aspose.Slides geen functie voor ongedaan maken ondersteunt, kunt u een back-up maken voordat u wijzigingen aanbrengt.
+
+**Wat als de index buiten het bereik ligt?**  
+Zorg ervoor dat uw indices binnen het geldige bereik vallen door eerst het totale aantal dia's te controleren.
+
+**Kan deze methode gebruikt worden voor grote presentaties?**  
+Ja, maar overweeg prestatie-optimalisaties, zoals het laden van alleen de noodzakelijke delen van de presentatie wanneer u met zeer grote bestanden werkt.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

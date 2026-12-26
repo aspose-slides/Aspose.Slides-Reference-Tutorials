@@ -140,16 +140,21 @@ Vous avez appris à créer et personnaliser des graphiques à colonnes groupées
 Prêt à mettre vos compétences en pratique ? Essayez d'appliquer ces techniques dans votre prochain projet !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` dans votre terminal.
-2. **Puis-je personnaliser davantage les couleurs et les formes des graphiques ?**
-   - Oui, explorez d'autres propriétés dans le [Documentation de l'API](https://reference.aspose.com/slides/python-net/).
-3. **Quels sont les problèmes courants lors de la définition des positions des étiquettes de données ?**
-   - Assurez-vous que les étiquettes ne se chevauchent pas ; ajustez `position` paramètres pour plus de clarté.
-4. **Comment gérer efficacement de grands ensembles de données ?**
-   - Utilisez le filtrage des données et le traitement des blocs pour gérer efficacement les ressources.
-5. **Où puis-je trouver d’autres types de graphiques à expérimenter ?**
-   - Se référer à la [Guide des graphiques Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` dans votre terminal.
+
+**Puis-je personnaliser davantage les couleurs et les formes des graphiques ?**  
+Oui, explorez d'autres propriétés dans le [Documentation de l'API](https://reference.aspose.com/slides/python-net/).
+
+**Quels sont les problèmes courants lors de la définition des positions des étiquettes de données ?**  
+Assurez-vous que les étiquettes ne se chevauchent pas ; ajustez `position` paramètres pour plus de clarté.
+
+**Comment gérer efficacement de grands ensembles de données ?**  
+Utilisez le filtrage des données et le traitement des blocs pour gérer efficacement les ressources.
+
+**Où puis-je trouver d’autres types de graphiques à expérimenter ?**  
+Se référer à la [Guide des graphiques Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Ressources
 - **Documentation**: Des guides complets et des références API sont disponibles sur [Documentation des diapositives Aspose](https://reference.aspose.com/slides/python-net/).

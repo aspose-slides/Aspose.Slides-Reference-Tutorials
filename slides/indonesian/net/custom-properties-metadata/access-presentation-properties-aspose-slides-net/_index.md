@@ -134,16 +134,20 @@ Jangan ragu untuk mencoba menerapkan pendekatan ini dalam proyek Anda berikutnya
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan saat memuat properti?**
-   - Pastikan jalur berkas sudah benar, dan opsi muat diatur dengan benar.
-2. **Bisakah saya menggunakan Aspose.Slides dengan framework .NET lainnya?**
-   - Ya, ini mendukung beberapa versi .NET Framework.
-3. **Apakah mengakses metadata tanpa kata sandi aman?**
-   - Metode ini berfokus pada pembacaan properti saja, tidak mengorbankan keamanan berkas.
-4. **Manfaat kinerja apa yang ditawarkan fitur ini?**
-   - Ini mengurangi penggunaan memori dengan memuat data minimal yang dibutuhkan untuk tugas Anda.
-5. **Bagaimana cara membuang objek dengan benar di Aspose.Slides?**
-   - Gunakan `Dispose` metode atau `using` pernyataan untuk melepaskan sumber daya secara efisien.
+**Bagaimana cara menangani kesalahan saat memuat properti?**  
+Pastikan jalur berkas sudah benar, dan opsi muat diatur dengan benar.
+
+**Bisakah saya menggunakan Aspose.Slides dengan framework .NET lainnya?**  
+Ya, ini mendukung beberapa versi .NET Framework.
+
+**Apakah mengakses metadata tanpa kata sandi aman?**  
+Metode ini berfokus pada pembacaan properti saja, tidak mengorbankan keamanan berkas.
+
+**Manfaat kinerja apa yang ditawarkan fitur ini?**  
+Ini mengurangi penggunaan memori dengan memuat data minimal yang dibutuhkan untuk tugas Anda.
+
+**Bagaimana cara membuang objek dengan benar di Aspose.Slides?**  
+Gunakan `Dispose` metode atau `using` pernyataan untuk melepaskan sumber daya secara efisien.
 
 ## Sumber daya
 

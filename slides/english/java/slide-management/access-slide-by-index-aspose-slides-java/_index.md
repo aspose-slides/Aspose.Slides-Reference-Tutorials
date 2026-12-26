@@ -170,16 +170,20 @@ Ready to dive deeper? Start experimenting with Aspose.Slides in your projects to
 
 ## FAQ Section
 
-1. **What is the primary use case for accessing a slide by index?**
-   - Automating specific slide manipulations and customizing presentation navigation.
-2. **Can I access slides dynamically based on runtime conditions?**
-   - Yes, you can determine which slide to access using conditional logic in your code.
-3. **How do I handle exceptions when accessing non-existent slides?**
-   - Use try-catch blocks to manage `IndexOutOfBoundsException` gracefully.
-4. **Is it possible to modify a slide once accessed by index?**
-   - Absolutely! Once you have an ISlide object, you can update its content as needed.
-5. **What are some common issues when setting up Aspose.Slides for Java?**
-   - Incorrect dependencies or missing licenses often lead to runtime errors.
+**What is the primary use case for accessing a slide by index?**  
+Automating specific slide manipulations and customizing presentation navigation.
+
+**Can I access slides dynamically based on runtime conditions?**  
+Yes, you can determine which slide to access using conditional logic in your code.
+
+**How do I handle exceptions when accessing non-existent slides?**  
+Use try-catch blocks to manage `IndexOutOfBoundsException` gracefully.
+
+**Is it possible to modify a slide once accessed by index?**  
+Absolutely! Once you have an ISlide object, you can update its content as needed.
+
+**What are some common issues when setting up Aspose.Slides for Java?**  
+Incorrect dependencies or missing licenses often lead to runtime errors.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

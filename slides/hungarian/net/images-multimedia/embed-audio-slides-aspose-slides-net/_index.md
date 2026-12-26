@@ -139,16 +139,20 @@ Készen állsz a továbblépésre? Fedezd fel az Aspose.Slides további funkció
 
 ## GYIK szekció
 
-1. **Beágyazhatok videót hanganyaggal együtt az Aspose.Slides segítségével?**
-   - Igen, hasonlóképpen adhatsz hozzá videoképkockákat a használatával. `AddVideoFrameEmbedded` módszer.
-2. **Milyen formátumok támogatottak a beágyazott hanganyagok esetében?**
-   - Az olyan elterjedt formátumok, mint az MP3 és a WAV, általában támogatottak.
-3. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - A try-catch blokkok segítségével kezelheti a fájlhozzáféréssel vagy I/O problémákkal kapcsolatos kivételeket.
-4. **Lehetséges ez a folyamat automatizálni több prezentáció esetén?**
-   - Igen, végigmehetsz egy prezentációs fájlgyűjteményen, és alkalmazhatod ugyanazt a logikát.
-5. **Az Aspose.Slides bármilyen .NET környezetben futtatható?**
-   - Támogatja a .NET Framework és a .NET Core különböző verzióit, így sokoldalúan használható különböző környezetekben.
+**Beágyazhatok videót hanganyaggal együtt az Aspose.Slides segítségével?**  
+Igen, hasonlóképpen adhatsz hozzá videoképkockákat a használatával. `AddVideoFrameEmbedded` módszer.
+
+**Milyen formátumok támogatottak a beágyazott hanganyagok esetében?**  
+Az olyan elterjedt formátumok, mint az MP3 és a WAV, általában támogatottak.
+
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+A try-catch blokkok segítségével kezelheti a fájlhozzáféréssel vagy I/O problémákkal kapcsolatos kivételeket.
+
+**Lehetséges ez a folyamat automatizálni több prezentáció esetén?**  
+Igen, végigmehetsz egy prezentációs fájlgyűjteményen, és alkalmazhatod ugyanazt a logikát.
+
+**Az Aspose.Slides bármilyen .NET környezetben futtatható?**  
+Támogatja a .NET Framework és a .NET Core különböző verzióit, így sokoldalúan használható különböző környezetekben.
 
 ## Erőforrás
 

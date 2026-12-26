@@ -177,20 +177,20 @@ In deze handleiding hebben we het maken van aangepaste dia-indelingen met Aspose
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
 
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor uitgebreide functies.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor uitgebreide functies.
 
-3. **Welke soorten tijdelijke aanduidingen kan ik toevoegen?**
-   - Er zijn tijdelijke aanduidingen voor inhoud, tekst (verticaal), grafieken en tabellen beschikbaar.
+**Welke soorten tijdelijke aanduidingen kan ik toevoegen?**  
+Er zijn tijdelijke aanduidingen voor inhoud, tekst (verticaal), grafieken en tabellen beschikbaar.
 
-4. **Hoe kan ik mijn presentatie in verschillende formaten opslaan?**
-   - Gebruik `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` om het formaat te specificeren.
+**Hoe kan ik mijn presentatie in verschillende formaten opslaan?**  
+Gebruik `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` om het formaat te specificeren.
 
-5. **Waar kan ik meer gedetailleerde documentatie over Aspose.Slides voor Python vinden?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
+**Waar kan ik meer gedetailleerde documentatie over Aspose.Slides voor Python vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

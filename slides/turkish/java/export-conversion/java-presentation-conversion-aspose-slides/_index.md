@@ -99,16 +99,22 @@ Bu yapı, bir istisna oluşsa bile kaynakların otomatik olarak serbest bırakı
 ## Çözüm
 Artık Aspose.Slides for Java kullanarak sunumları dönüştürmenin temellerine hakim oldunuz ve aynı zamanda verimli kaynak yönetimini garanti altına aldınız. Becerilerinizi daha da geliştirmek için Aspose.Slides tarafından sağlanan ek özellikleri keşfetmeyi veya kullandığınız diğer sistemlerle entegre etmeyi düşünün. Bu çözümü kendi projelerinizde uygulamaya hazır mısınız? Deneyin ve sunum dönüştürme görevlerinizi nasıl kolaylaştırdığını görün!
 ## SSS Bölümü
-1. **Aspose.Slides for Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK 16 veya üzeri bir sürüme ve IntelliJ IDEA veya Eclipse gibi uyumlu bir IDE'ye ihtiyacınız var.
-2. **Aspose.Slides'ın ücretsiz deneme sürümüne nasıl başlayabilirim?**
-   - Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/slides/java/) Kütüphaneyi indirmek ve denemeye başlamak için.
-3. **Sunumları XPS dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Slides PDF, PNG ve daha fazlası dahil olmak üzere çeşitli çıktı formatlarını destekler.
-4. **Sunum dönüşümüm başarısız olursa ne yapmalıyım?**
-   - Dosya yollarınızın doğru olduğundan emin olun ve ipucu sağlayabilecek try bloğundaki istisnaları kontrol edin.
-5. **Aynı anda dönüştürebileceğim sunum sayısında bir sınır var mı?**
-   - Aspose.Slides'ın kendisi sınırlama getirmese de sistem kaynakları toplu işlem verimliliğini etkileyebilir.
+
+**Aspose.Slides for Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 16 veya üzeri bir sürüme ve IntelliJ IDEA veya Eclipse gibi uyumlu bir IDE'ye ihtiyacınız var.
+
+**Aspose.Slides'ın ücretsiz deneme sürümüne nasıl başlayabilirim?**  
+Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/slides/java/) Kütüphaneyi indirmek ve denemeye başlamak için.
+
+**Sunumları XPS dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Slides PDF, PNG ve daha fazlası dahil olmak üzere çeşitli çıktı formatlarını destekler.
+
+**Sunum dönüşümüm başarısız olursa ne yapmalıyım?**  
+Dosya yollarınızın doğru olduğundan emin olun ve ipucu sağlayabilecek try bloğundaki istisnaları kontrol edin.
+
+**Aynı anda dönüştürebileceğim sunum sayısında bir sınır var mı?**  
+Aspose.Slides'ın kendisi sınırlama getirmese de sistem kaynakları toplu işlem verimliliğini etkileyebilir.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)
 - [İndirmek](https://releases.aspose.com/slides/java/)

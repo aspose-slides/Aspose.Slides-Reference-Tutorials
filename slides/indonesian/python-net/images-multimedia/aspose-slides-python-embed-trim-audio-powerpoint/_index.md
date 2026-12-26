@@ -124,16 +124,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menyempurnakan presentasi PowerP
 Langkah selanjutnya termasuk menjelajahi fitur-fitur tambahan Aspose.Slides seperti menambahkan bingkai video atau membuat transisi slide. Cobalah menerapkan solusi yang dibahas di sini dan jelajahi berbagai kemungkinan yang ditawarkannya!
 
 ## Bagian FAQ
-1. **T: Dapatkah saya menyematkan beberapa berkas audio dalam satu presentasi?**
-   - A: Ya, Anda dapat menambahkan file audio sebanyak yang diperlukan menggunakan `add_audio` metode.
-2. **T: Bagaimana cara memastikan berkas audio saya kompatibel dengan Aspose.Slides?**
-   - J: Gunakan format umum seperti MP3 atau M4A untuk kompatibilitas.
-3. **T: Apakah ada cara untuk mengotomatiskan pemotongan beberapa klip audio sekaligus?**
-   - A: Anda dapat mengulang bingkai audio dan menerapkan pengaturan pemangkasan secara terprogram.
-4. **T: Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi saya?**
-   - A: Periksa jalur berkas, izin, dan pastikan semua sumber daya ditutup dengan benar sebelum menyimpan.
-5. **T: Bagaimana cara mendapatkan bantuan untuk masalah Aspose.Slides tertentu?**
-   - A: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pakar dan pengembang komunitas.
+
+**Dapatkah saya menyematkan beberapa berkas audio dalam satu presentasi?**  
+Ya, Anda dapat menambahkan file audio sebanyak yang diperlukan menggunakan `add_audio` metode.
+
+**Bagaimana cara memastikan berkas audio saya kompatibel dengan Aspose.Slides?**  
+Gunakan format umum seperti MP3 atau M4A untuk kompatibilitas.
+
+**Apakah ada cara untuk mengotomatiskan pemotongan beberapa klip audio sekaligus?**  
+Anda dapat mengulang bingkai audio dan menerapkan pengaturan pemangkasan secara terprogram.
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi saya?**  
+Periksa jalur berkas, izin, dan pastikan semua sumber daya ditutup dengan benar sebelum menyimpan.
+
+**Bagaimana cara mendapatkan bantuan untuk masalah Aspose.Slides tertentu?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari pakar dan pengembang komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk referensi API terperinci, kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

@@ -115,16 +115,21 @@ try {
 **後續步驟**：考慮探索 Aspose.Slides 支援的其他檔案格式，如 PDF 或影像轉換，以擴展應用程式的功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Java？**
-   - 它是一個強大的庫，使開發人員能夠在 Java 應用程式中處理 PowerPoint 文件。
-2. **如何有效率地處理大型簡報？**
-   - 使用物件處置和批次等記憶體管理技術來優化效能。
-3. **我可以自訂 TIFF 轉換設定嗎？**
-   - 是的，Aspose.Slides 針對不同的輸出需求提供了各種配置選項。
-4. **是否可以使用 Aspose.Slides 轉換其他檔案格式？**
-   - 絕對地！探索將簡報轉換為 PDF 或影像檔案。
-5. **在哪裡可以找到更多文件和支援？**
-   - 訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以獲取詳細指南和社區論壇以獲取支援查詢。
+
+**什麼是 Aspose.Slides for Java？**  
+它是一個強大的庫，使開發人員能夠在 Java 應用程式中處理 PowerPoint 文件。
+
+**如何有效率地處理大型簡報？**  
+使用物件處置和批次等記憶體管理技術來優化效能。
+
+**我可以自訂 TIFF 轉換設定嗎？**  
+是的，Aspose.Slides 針對不同的輸出需求提供了各種配置選項。
+
+**是否可以使用 Aspose.Slides 轉換其他檔案格式？**  
+絕對地！探索將簡報轉換為 PDF 或影像檔案。
+
+**在哪裡可以找到更多文件和支援？**  
+訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以獲取詳細指南和社區論壇以獲取支援查詢。
 
 ## 資源
 - **文件**：綜合指南和 API 參考可在 [Aspose 官方網站](https://reference。aspose.com/slides/java/).

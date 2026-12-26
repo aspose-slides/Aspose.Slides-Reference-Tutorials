@@ -171,20 +171,20 @@ Selamat karena telah menguasai seni menambahkan dan memformat bingkai foto di Po
 
 ## Bagian FAQ (H2)
 
-1. **Bagaimana cara mengubah warna tepi bingkai foto?**
-   - Menyesuaikan `cf.line_format.fill_format.solid_fill_color.color` ke apa pun yang diinginkan `drawing.Color`.
+**Bagaimana cara mengubah warna tepi bingkai foto?**  
+Menyesuaikan `cf.line_format.fill_format.solid_fill_color.color` ke apa pun yang diinginkan `drawing.Color`.
 
-2. **Bisakah saya memutar gambar dalam bingkai?**
-   - Ya, gunakan `cf.rotation` properti untuk mengatur sudut yang Anda inginkan.
+**Bisakah saya memutar gambar dalam bingkai?**  
+Ya, gunakan `cf.rotation` properti untuk mengatur sudut yang Anda inginkan.
 
-3. **Apakah mungkin untuk menambahkan beberapa bingkai gambar dalam satu slide?**
-   - Tentu saja! Ulangi Langkah 4 dan 5 untuk setiap gambar yang ingin Anda bingkai.
+**Apakah mungkin untuk menambahkan beberapa bingkai gambar dalam satu slide?**  
+Tentu saja! Ulangi Langkah 4 dan 5 untuk setiap gambar yang ingin Anda bingkai.
 
-4. **Bagaimana jika gambar saya tidak sesuai dengan dimensi default?**
-   - Ubah parameter lebar dan tinggi saat memanggil `add_picture_frame`.
+**Bagaimana jika gambar saya tidak sesuai dengan dimensi default?**  
+Ubah parameter lebar dan tinggi saat memanggil `add_picture_frame`.
 
-5. **Bagaimana cara memecahkan masalah kesalahan pada instalasi Aspose.Slides?**
-   - Periksa kompatibilitas versi Python Anda, pastikan semua dependensi terinstal, dan konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan tambahan.
+**Bagaimana cara memecahkan masalah kesalahan pada instalasi Aspose.Slides?**  
+Periksa kompatibilitas versi Python Anda, pastikan semua dependensi terinstal, dan konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan tambahan.
 
 ## Sumber daya
 - **Dokumentasi**: Pelajari lebih lanjut fitur Aspose.Slides di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

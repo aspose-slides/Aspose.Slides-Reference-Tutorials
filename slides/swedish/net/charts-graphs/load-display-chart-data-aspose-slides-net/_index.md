@@ -124,16 +124,21 @@ Följ bästa praxis för .NET-minneshantering för att förbättra programeffekt
 Under den här handledningen har du lärt dig hur du laddar och visar diagramdatapunkter med hjälp av **Aspose.Slides för .NET**Genom att följa dessa steg kan du effektivt manipulera presentationsdiagram i dina applikationer. Överväg att utforska ytterligare funktioner i Aspose.Slides, till exempel att skapa presentationer från grunden eller modifiera befintliga.
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera serier i ett diagram?**
-   - Iterera igenom `chart.ChartData.Series` för att komma åt varje serie individuellt.
-2. **Kan jag extrahera datapunkter från diagram på olika bilder?**
-   - Ja, loopa igenom `presentation.Slides` och upprepa diagramextraheringsprocessen för varje bild.
-3. **Vad händer om min presentation inte innehåller några diagram?**
-   - Genomför kontroller för att säkerställa att former gjuts till `Chart` föremål endast när det är lämpligt.
-4. **Hur uppdaterar jag ett datapunktvärde i diagrammet?**
-   - Få åtkomst till önskad `IChartDataPoint` och modifiera dess `Value` egendom i enlighet därmed.
-5. **Finns det något sätt att spara ändringarna tillbaka till presentationen?**
-   - Ja, använd `presentation.Save()` metod med önskat format efter att ha gjort ändringar.
+
+**Hur hanterar jag flera serier i ett diagram?**  
+Iterera igenom `chart.ChartData.Series` för att komma åt varje serie individuellt.
+
+**Kan jag extrahera datapunkter från diagram på olika bilder?**  
+Ja, loopa igenom `presentation.Slides` och upprepa diagramextraheringsprocessen för varje bild.
+
+**Vad händer om min presentation inte innehåller några diagram?**  
+Genomför kontroller för att säkerställa att former gjuts till `Chart` föremål endast när det är lämpligt.
+
+**Hur uppdaterar jag ett datapunktvärde i diagrammet?**  
+Få åtkomst till önskad `IChartDataPoint` och modifiera dess `Value` egendom i enlighet därmed.
+
+**Finns det något sätt att spara ändringarna tillbaka till presentationen?**  
+Ja, använd `presentation.Save()` metod med önskat format efter att ha gjort ändringar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

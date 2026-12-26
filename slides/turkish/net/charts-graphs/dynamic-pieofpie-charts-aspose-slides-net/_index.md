@@ -164,16 +164,20 @@ Sunum becerilerinizi geliştirmeye hazır mısınız? Bu çözümleri bugün uyg
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?** 
-   Evet, ücretsiz denemeyle başlayın ve daha sonra ihtiyaç duyduğunuzda geçici veya tam lisans için başvuruda bulunun.
-2. **PieOfPie grafiğimin renk şemasını nasıl özelleştirebilirim?**
-   Renkleri özelleştirin `FillFormat` Seri veri noktalarındaki özellikler.
-3. **Bir sunuma birden fazla grafik eklemek mümkün müdür?**
-   Kesinlikle! Yukarıda gösterilen benzer yöntemleri kullanarak slaytlar üzerinde yineleme yaparak birden fazla grafik ekleyin.
-4. **Sunumları PPTX dışındaki formatlara aktarabilir miyim?**
-   Evet, Aspose.Slides PDF, PNG, JPEG vb. gibi çeşitli formatları destekler.
-5. **Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**
-   .NET Framework veya .NET Core ortamlarına ve Visual Studio gibi uyumlu bir IDE'ye ihtiyaç vardır.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın ve daha sonra ihtiyaç duyduğunuzda geçici veya tam lisans için başvuruda bulunun.
+
+**PieOfPie grafiğimin renk şemasını nasıl özelleştirebilirim?**  
+Renkleri özelleştirin `FillFormat` Seri veri noktalarındaki özellikler.
+
+**Bir sunuma birden fazla grafik eklemek mümkün müdür?**  
+Kesinlikle! Yukarıda gösterilen benzer yöntemleri kullanarak slaytlar üzerinde yineleme yaparak birden fazla grafik ekleyin.
+
+**Sunumları PPTX dışındaki formatlara aktarabilir miyim?**  
+Evet, Aspose.Slides PDF, PNG, JPEG vb. gibi çeşitli formatları destekler.
+
+**Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**  
+.NET Framework veya .NET Core ortamlarına ve Visual Studio gibi uyumlu bir IDE'ye ihtiyaç vardır.
 
 ## Kaynaklar
 

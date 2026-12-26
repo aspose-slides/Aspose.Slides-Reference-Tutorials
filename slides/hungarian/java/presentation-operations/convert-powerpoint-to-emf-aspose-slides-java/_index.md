@@ -142,11 +142,21 @@ Megtanultad, hogyan konvertálhatsz PowerPoint diákat EMF formátumba az Aspose
 Fedezze fel az Aspose.Slides további funkcióit, például a teljes prezentációk vagy más fájlformátumok konvertálását. Tekintse át a dokumentációt, és kísérletezzen a különböző konfigurációkkal az igényeinek megfelelően.
 
 ## GYIK szekció
-1. **Mi az EMF formátum?** Az Enhanced Metafile (EMF) egy vektorgrafikus fájlformátum, amely minőségromlás nélkül kínál skálázhatóságot.
-2. **Hogyan konvertálhatok egyszerre több diát?** Ismételje át a diagyűjteményt, és alkalmazza `writeAsEmf()` minden diára.
-3. **Ez integrálható webes alkalmazásokba?** Igen, Java-alapú backendeket használva, mint például a Spring Boot vagy a Jakarta EE.
-4. **Mi van, ha a konverzióm csendben meghiúsul?** Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy rendelkezel a szükséges jogosultságokkal.
-5. **Van-e korlátozás a konvertálható diák számára?** Nincsenek benne rejlő korlátok; azonban a nagyméretű prezentációk teljesítményére gyakorolt hatásokat vegye figyelembe.
+
+**Mi az EMF formátum?**  
+Az Enhanced Metafile (EMF) egy vektorgrafikus fájlformátum, amely minőségromlás nélkül kínál skálázhatóságot.
+
+**Hogyan konvertálhatok egyszerre több diát?**  
+Ismételje át a diagyűjteményt, és alkalmazza `writeAsEmf()` minden diára.
+
+**Ez integrálható webes alkalmazásokba?**  
+Igen, Java-alapú backendeket használva, mint például a Spring Boot vagy a Jakarta EE.
+
+**Mi van, ha a konverzióm csendben meghiúsul?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy rendelkezel a szükséges jogosultságokkal.
+
+**Van-e korlátozás a konvertálható diák számára?**  
+Nincsenek benne rejlő korlátok; azonban a nagyméretű prezentációk teljesítményére gyakorolt hatásokat vegye figyelembe.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

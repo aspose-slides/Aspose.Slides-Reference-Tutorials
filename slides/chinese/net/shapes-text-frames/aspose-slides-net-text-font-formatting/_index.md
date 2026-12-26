@@ -182,16 +182,21 @@ using (Presentation pres = new Presentation())
 通过尝试动画或集成多媒体元素等附加功能来进一步探索。
 
 ## 常见问题解答部分
-1. **如何在 Linux 上安装 Aspose.Slides？**
-   - 使用与您的发行版兼容的 .NET Core SDK。
-2. **我可以为每个部分设置不同的字体样式吗？**
-   - 是的，使用 `PortionFormat` 属性来单独定制字体。
-3. **如果文本格式没有按预期应用怎么办？**
-   - 检查段落和形状层次结构；确保不存在覆盖样式。
-4. **有免费版本的 Aspose.Slides 吗？**
-   - 试用版仅提供有限的功能。
-5. **如何将 Aspose.Slides 与 PowerPoint 集成？**
-   - 使用它以编程方式自动化或生成演示文稿，然后在 PowerPoint 中打开。
+
+**如何在 Linux 上安装 Aspose.Slides？**  
+使用与您的发行版兼容的 .NET Core SDK。
+
+**我可以为每个部分设置不同的字体样式吗？**  
+是的，使用 `PortionFormat` 属性来单独定制字体。
+
+**如果文本格式没有按预期应用怎么办？**  
+检查段落和形状层次结构；确保不存在覆盖样式。
+
+**有免费版本的 Aspose.Slides 吗？**  
+试用版仅提供有限的功能。
+
+**如何将 Aspose.Slides 与 PowerPoint 集成？**  
+使用它以编程方式自动化或生成演示文稿，然后在 PowerPoint 中打开。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

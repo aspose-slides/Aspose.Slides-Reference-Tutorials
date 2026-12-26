@@ -159,16 +159,20 @@ Bereit, es auszuprobieren? Setzen Sie diese Techniken in Ihrem nächsten Präsen
 
 ## FAQ-Bereich
 
-1. **Wie fange ich mit Aspose.Slides an?**
-   - Installieren Sie die Bibliothek über pip und erkunden Sie die [Dokumentation](https://reference.aspose.com/slides/python-net/).
-2. **Kann ich für Aufzählungszeichen unterschiedliche Bildformate verwenden?**
-   - Ja, sofern sie von PowerPoint unterstützt werden.
-3. **Was soll ich tun, wenn meine Bilder nicht richtig angezeigt werden?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass die Bilder ordnungsgemäß geladen werden.
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich ändern kann?**
-   - Keine inhärente Begrenzung, aber bedenken Sie die Auswirkungen auf die Leistung bei sehr großen Präsentationen.
-5. **Wie behebe ich Probleme mit Aspose.Slides?**
-   - Weitere Informationen finden Sie im [Support-Forum](https://forum.aspose.com/c/slides/11) oder suchen Sie in der Dokumentation nach allgemeinen Lösungen.
+**Wie fange ich mit Aspose.Slides an?**  
+Installieren Sie die Bibliothek über pip und erkunden Sie die [Dokumentation](https://reference.aspose.com/slides/python-net/).
+
+**Kann ich für Aufzählungszeichen unterschiedliche Bildformate verwenden?**  
+Ja, sofern sie von PowerPoint unterstützt werden.
+
+**Was soll ich tun, wenn meine Bilder nicht richtig angezeigt werden?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass die Bilder ordnungsgemäß geladen werden.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich ändern kann?**  
+Keine inhärente Begrenzung, aber bedenken Sie die Auswirkungen auf die Leistung bei sehr großen Präsentationen.
+
+**Wie behebe ich Probleme mit Aspose.Slides?**  
+Weitere Informationen finden Sie im [Support-Forum](https://forum.aspose.com/c/slides/11) oder suchen Sie in der Dokumentation nach allgemeinen Lösungen.
 
 ## Ressourcen
 

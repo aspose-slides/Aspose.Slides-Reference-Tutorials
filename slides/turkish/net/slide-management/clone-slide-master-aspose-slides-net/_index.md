@@ -162,20 +162,20 @@ Bu çözümü projelerinizde uygulayabilir ve sunum yönetimi süreçlerinizi na
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için geçici lisansı nasıl alabilirim?**  
-   Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Aspose web sitesinde.
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Aspose web sitesinde.
 
-2. **Ana slaydı kopyalamadan slaytları klonlayabilir miyim?**  
-   Evet, kullan `slds.AddClone(SourceSlide)` yalnızca slayt içeriğini kopyalamak için.
+**Ana slaydı kopyalamadan slaytları klonlayabilir miyim?**  
+Evet, kullan `slds.AddClone(SourceSlide)` yalnızca slayt içeriğini kopyalamak için.
 
-3. **Ana slaytlarla slayt klonlamanın bazı sınırlamaları nelerdir?**  
-   Hem kaynak hem de hedef sunumlarda özel düzenlerin veya benzersiz ana slayt öğelerinin desteklendiğinden emin olun.
+**Ana slaytlarla slayt klonlamanın bazı sınırlamaları nelerdir?**  
+Hem kaynak hem de hedef sunumlarda özel düzenlerin veya benzersiz ana slayt öğelerinin desteklendiğinden emin olun.
 
-4. **Klonlama sırasında oluşan hataları nasıl çözerim?**  
-   Özellikle IO işlemleri ve lisanslama sorunları için istisnaları yönetmek amacıyla try-catch bloklarını uygulayın.
+**Klonlama sırasında oluşan hataları nasıl çözerim?**  
+Özellikle IO işlemleri ve lisanslama sorunları için istisnaları yönetmek amacıyla try-catch bloklarını uygulayın.
 
-5. **Birden fazla slaydı aynı anda klonlayabilir miyim?**  
-   Bir döngü kullanarak istenilen slaytlar üzerinde yineleme yapın ve uygulayın `AddClone()` her yinelemede.
+**Birden fazla slaydı aynı anda klonlayabilir miyim?**  
+Bir döngü kullanarak istenilen slaytlar üzerinde yineleme yapın ve uygulayın `AddClone()` her yinelemede.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

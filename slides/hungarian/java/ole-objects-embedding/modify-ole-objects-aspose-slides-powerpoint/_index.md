@@ -163,11 +163,15 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogy az Aspose.Slides Java-verzió
 Következő lépésként fontolja meg a különböző típusú beágyazott objektumokkal való kísérletezést, vagy ezen technikák integrálását szélesebb körű alkalmazásokba. Ha bármilyen kérdése van, forduljon bizalommal az Aspose közösségi fórumokhoz, vagy tekintse meg az alább felsorolt további forrásokat.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több OLE objektumot egy dián belül?**
-   - Iterálja az összes alakzatot, és dolgozza fel mindegyiket `OleObjectFrame` külön.
-2. **Módosíthatok nem Excel fájlokat a PowerPointban?**
-   - Igen, az Aspose különféle fájltípusokat támogat; ügyeljen arra, hogy az adott formátumnak megfelelő kezelési módszereket használja.
-3. **Mi van, ha a prezentációm nem nyílik meg a módosítás után?**
-   - Ellenőrizze, hogy minden adatfolyam megfelelően le van-e zárva, és az adatok helyesen vannak-e írva az OLE objektumba.
-4. **Vannak-e korlátozások a módosítható fájlok méretére vonatkozóan ezzel a módszerrel?**
-   - Bár nincsenek szigorú korlátok, győződjön meg arról, hogy a rendszere elegendő memóriával rendelkezik a nagyméretű fájlműveletekhez.
+
+**Hogyan kezelhetek több OLE objektumot egy dián belül?**  
+Iterálja az összes alakzatot, és dolgozza fel mindegyiket `OleObjectFrame` külön.
+
+**Módosíthatok nem Excel fájlokat a PowerPointban?**  
+Igen, az Aspose különféle fájltípusokat támogat; ügyeljen arra, hogy az adott formátumnak megfelelő kezelési módszereket használja.
+
+**Mi van, ha a prezentációm nem nyílik meg a módosítás után?**  
+Ellenőrizze, hogy minden adatfolyam megfelelően le van-e zárva, és az adatok helyesen vannak-e írva az OLE objektumba.
+
+**Vannak-e korlátozások a módosítható fájlok méretére vonatkozóan ezzel a módszerrel?**  
+Bár nincsenek szigorú korlátok, győződjön meg arról, hogy a rendszere elegendő memóriával rendelkezik a nagyméretű fájlműveletekhez.

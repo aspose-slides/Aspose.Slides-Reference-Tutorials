@@ -130,16 +130,21 @@ Anda telah mempelajari cara mengambil data yang efektif dan ringan dari slide Po
 - Jelajahi fitur tambahan seperti animasi atau transisi.
 
 ## Bagian FAQ
-1. **Apa penggunaan utama data rig lampu di PowerPoint?**
-   - Ini mendefinisikan efek pencahayaan pada bentuk 3D, meningkatkan daya tarik visual.
-2. **Bisakah saya mengambil data rig lampu dari slide mana saja?**
-   - Ya, jika berisi bentuk dengan format 3D yang diaktifkan.
-3. **Apa yang terjadi jika `getEffective()` mengembalikan null?**
-   - Menunjukkan tidak ada properti 3D yang efektif yang diterapkan atau bentuknya tidak ada.
-4. **Bagaimana cara menangani pengecualian di Aspose.Slides?**
-   - Gunakan blok try-catch untuk manajemen kesalahan selama pemrosesan.
-5. **Apakah ada batasan berapa banyak slide yang dapat saya proses dengan Aspose.Slides?**
-   - Tidak ada batasan yang melekat, tetapi pantau penggunaan memori untuk presentasi atau berkas media yang besar.
+
+**Apa penggunaan utama data rig lampu di PowerPoint?**  
+Ini mendefinisikan efek pencahayaan pada bentuk 3D, meningkatkan daya tarik visual.
+
+**Bisakah saya mengambil data rig lampu dari slide mana saja?**  
+Ya, jika berisi bentuk dengan format 3D yang diaktifkan.
+
+**Apa yang terjadi jika `getEffective()` mengembalikan null?**  
+Menunjukkan tidak ada properti 3D yang efektif yang diterapkan atau bentuknya tidak ada.
+
+**Bagaimana cara menangani pengecualian di Aspose.Slides?**  
+Gunakan blok try-catch untuk manajemen kesalahan selama pemrosesan.
+
+**Apakah ada batasan berapa banyak slide yang dapat saya proses dengan Aspose.Slides?**  
+Tidak ada batasan yang melekat, tetapi pantau penggunaan memori untuk presentasi atau berkas media yang besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

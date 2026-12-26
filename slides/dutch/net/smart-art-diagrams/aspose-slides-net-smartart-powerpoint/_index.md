@@ -155,20 +155,20 @@ Klaar om je presentatie naar een hoger niveau te tillen? Implementeer deze oplos
 
 ## FAQ-sectie
 
-1. **Hoe kan ik de tekstkleur van een SmartArt-knooppunt wijzigen?**
-   - Gebruik `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` om de tekstkleur aan te passen.
+**Hoe kan ik de tekstkleur van een SmartArt-knooppunt wijzigen?**  
+Gebruik `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` om de tekstkleur aan te passen.
 
-2. **Wat zijn enkele veelvoorkomende SmartArt-lay-outs die beschikbaar zijn in Aspose.Slides voor .NET?**
-   - Populaire indelingen zijn onder meer hiërarchisch, proces, cyclus, matrix en piramide.
+**Wat zijn enkele veelvoorkomende SmartArt-lay-outs die beschikbaar zijn in Aspose.Slides voor .NET?**  
+Populaire indelingen zijn onder meer hiërarchisch, proces, cyclus, matrix en piramide.
 
-3. **Kan ik afbeeldingen toevoegen aan SmartArt-knooppunten?**
-   - Ja, gebruik `Shapes.AddPictureFrame()` binnen het knooppunt om afbeeldingen in te voegen.
+**Kan ik afbeeldingen toevoegen aan SmartArt-knooppunten?**  
+Ja, gebruik `Shapes.AddPictureFrame()` binnen het knooppunt om afbeeldingen in te voegen.
 
-4. **Hoe los ik fouten op bij het opslaan van een presentatie?**
-   - Zorg ervoor dat alle objecten correct zijn geïnitialiseerd en verwijderd voordat u ze opslaat.
+**Hoe los ik fouten op bij het opslaan van een presentatie?**  
+Zorg ervoor dat alle objecten correct zijn geïnitialiseerd en verwijderd voordat u ze opslaat.
 
-5. **Is Aspose.Slides voor .NET geschikt voor presentaties op grote schaal?**
-   - Absoluut, het is ontworpen om complexe presentaties efficiënt te verwerken met robuuste functies.
+**Is Aspose.Slides voor .NET geschikt voor presentaties op grote schaal?**  
+Absoluut, het is ontworpen om complexe presentaties efficiënt te verwerken met robuuste functies.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

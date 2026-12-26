@@ -140,20 +140,20 @@ Sẵn sàng thử chưa? Hãy bắt đầu bằng cách áp dụng các kỹ thu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện cho phép bạn tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện cho phép bạn tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi phải xử lý các tệp PPTX lớn như thế nào trong quá trình chuyển đổi?**
-   - Tối ưu hóa nội dung phương tiện và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+**Tôi phải xử lý các tệp PPTX lớn như thế nào trong quá trình chuyển đổi?**  
+Tối ưu hóa nội dung phương tiện và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
 
-3. **Tôi có thể tùy chỉnh thêm đầu ra HTML không?**
-   - Có, việc sử dụng bộ điều khiển tùy chỉnh cho phép tùy chỉnh rộng rãi đầu ra HTML.
+**Tôi có thể tùy chỉnh thêm đầu ra HTML không?**  
+Có, việc sử dụng bộ điều khiển tùy chỉnh cho phép tùy chỉnh rộng rãi đầu ra HTML.
 
-4. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
 
-5. **Có thể tự động hóa quá trình chuyển đổi này ở chế độ hàng loạt không?**
-   - Hoàn toàn có thể, bạn có thể lập trình chuyển đổi nhiều tệp bằng cách sử dụng vòng lặp hoặc trình lập lịch tác vụ.
+**Có thể tự động hóa quá trình chuyển đổi này ở chế độ hàng loạt không?**  
+Hoàn toàn có thể, bạn có thể lập trình chuyển đổi nhiều tệp bằng cách sử dụng vòng lặp hoặc trình lập lịch tác vụ.
 
 ## Tài nguyên
 

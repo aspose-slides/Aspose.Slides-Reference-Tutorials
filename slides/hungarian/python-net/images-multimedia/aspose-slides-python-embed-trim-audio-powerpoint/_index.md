@@ -124,16 +124,21 @@ Ebben az oktatóanyagban megtanultad, hogyan teheted jobbá PowerPoint-bemutató
 A következő lépések közé tartozik az Aspose.Slides további funkcióinak felfedezése, mint például a videokeretek hozzáadása vagy a diaátmenetek létrehozása. Próbáld ki az itt tárgyalt megoldás megvalósítását, és fedezd fel a benne rejlő hatalmas lehetőségeket!
 
 ## GYIK szekció
-1. **K: Beágyazhatok több hangfájlt egyetlen prezentációba?**
-   - V: Igen, annyi hangfájlt adhatsz hozzá, amennyire szükséged van a `add_audio` módszer.
-2. **K: Hogyan biztosíthatom, hogy a hangfájlom kompatibilis az Aspose.Slides-szal?**
-   - A: A kompatibilitás érdekében használjon elterjedt formátumokat, például MP3-at vagy M4A-t.
-3. **K: Van mód arra, hogy egyszerre több hangklip vágása automatizálható legyen?**
-   - V: Programozottan végigjátszhatja a hangkockákat, és alkalmazhatja a vágási beállításokat.
-4. **K: Mi van, ha hibát tapasztalok a prezentáció mentése közben?**
-   - A: Mentés előtt ellenőrizze a fájlelérési utakat, az engedélyeket, és győződjön meg arról, hogy az összes erőforrás megfelelően le van zárva.
-5. **K: Hogyan kaphatok segítséget az Aspose.Slides-szel kapcsolatos konkrét problémákkal kapcsolatban?**
-   - V: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) közösségi szakértők és fejlesztők segítségét kérni.
+
+**Beágyazhatok több hangfájlt egyetlen prezentációba?**  
+Igen, annyi hangfájlt adhatsz hozzá, amennyire szükséged van a `add_audio` módszer.
+
+**Hogyan biztosíthatom, hogy a hangfájlom kompatibilis az Aspose.Slides-szal?**  
+A kompatibilitás érdekében használjon elterjedt formátumokat, például MP3-at vagy M4A-t.
+
+**Van mód arra, hogy egyszerre több hangklip vágása automatizálható legyen?**  
+Programozottan végigjátszhatja a hangkockákat, és alkalmazhatja a vágási beállításokat.
+
+**Mi van, ha hibát tapasztalok a prezentáció mentése közben?**  
+Mentés előtt ellenőrizze a fájlelérési utakat, az engedélyeket, és győződjön meg arról, hogy az összes erőforrás megfelelően le van zárva.
+
+**Hogyan kaphatok segítséget az Aspose.Slides-szel kapcsolatos konkrét problémákkal kapcsolatban?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) közösségi szakértők és fejlesztők segítségét kérni.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciáért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

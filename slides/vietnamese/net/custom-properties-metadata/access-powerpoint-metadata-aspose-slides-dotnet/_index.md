@@ -134,16 +134,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách truy cập các thu
 - Khám phá các tính năng khác của Aspose.Slides để nâng cao hơn nữa bài thuyết trình của bạn theo cách lập trình.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển quản lý các tệp PowerPoint trong các ứng dụng .NET, bao gồm tạo, chỉnh sửa và chuyển đổi các bài thuyết trình.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**
-   - Cài đặt thư viện thông qua NuGet Package Manager hoặc sử dụng lệnh .NET CLI được cung cấp ở trên.
-3. **Tôi có thể truy cập các thuộc tính tùy chỉnh trong tệp PPTX không?**
-   - Có, Aspose.Slides hỗ trợ truy cập cả thuộc tính tài liệu tùy chỉnh và tích hợp sẵn.
-4. **Một số trường hợp sử dụng phổ biến để truy cập vào các thuộc tính trình bày là gì?**
-   - Sử dụng để theo dõi phiên bản tài liệu, phân tích siêu dữ liệu hoặc tích hợp với các hệ thống doanh nghiệp khác.
-5. **Có giới hạn nào đối với bản dùng thử miễn phí Aspose.Slides không?**
-   - Bản dùng thử miễn phí cho phép bạn kiểm tra các tính năng nhưng có thể có những hạn chế về cách sử dụng như thêm hình mờ vào tệp đầu ra.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển quản lý các tệp PowerPoint trong các ứng dụng .NET, bao gồm tạo, chỉnh sửa và chuyển đổi các bài thuyết trình.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**  
+Cài đặt thư viện thông qua NuGet Package Manager hoặc sử dụng lệnh .NET CLI được cung cấp ở trên.
+
+**Tôi có thể truy cập các thuộc tính tùy chỉnh trong tệp PPTX không?**  
+Có, Aspose.Slides hỗ trợ truy cập cả thuộc tính tài liệu tùy chỉnh và tích hợp sẵn.
+
+**Một số trường hợp sử dụng phổ biến để truy cập vào các thuộc tính trình bày là gì?**  
+Sử dụng để theo dõi phiên bản tài liệu, phân tích siêu dữ liệu hoặc tích hợp với các hệ thống doanh nghiệp khác.
+
+**Có giới hạn nào đối với bản dùng thử miễn phí Aspose.Slides không?**  
+Bản dùng thử miễn phí cho phép bạn kiểm tra các tính năng nhưng có thể có những hạn chế về cách sử dụng như thêm hình mờ vào tệp đầu ra.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/)

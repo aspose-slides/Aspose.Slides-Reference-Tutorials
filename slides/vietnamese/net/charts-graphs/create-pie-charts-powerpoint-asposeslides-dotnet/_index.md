@@ -181,9 +181,12 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 - Chia sẻ sáng tạo của bạn để chứng minh sức mạnh của hình ảnh hóa dữ liệu tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Để sử dụng lâu dài, hãy cân nhắc mua giấy phép.
-2. **Làm thế nào để tùy chỉnh màu biểu đồ trong biểu đồ hình tròn?**
-   - Sử dụng `IsColorVaried` trên `ParentSeriesGroup` để tạo ra nhiều màu lát cắt khác nhau.
-3. **Nếu bài thuyết trình của tôi chậm khi xử lý nhiều biểu đồ thì sao?**
-   - Tối ưu hóa bằng cách giảm độ phức tạp của dữ liệu và sử dụng lại các đối tượng biểu đồ khi có thể.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Để sử dụng lâu dài, hãy cân nhắc mua giấy phép.
+
+**Làm thế nào để tùy chỉnh màu biểu đồ trong biểu đồ hình tròn?**  
+Sử dụng `IsColorVaried` trên `ParentSeriesGroup` để tạo ra nhiều màu lát cắt khác nhau.
+
+**Nếu bài thuyết trình của tôi chậm khi xử lý nhiều biểu đồ thì sao?**  
+Tối ưu hóa bằng cách giảm độ phức tạp của dữ liệu và sử dụng lại các đối tượng biểu đồ khi có thể.

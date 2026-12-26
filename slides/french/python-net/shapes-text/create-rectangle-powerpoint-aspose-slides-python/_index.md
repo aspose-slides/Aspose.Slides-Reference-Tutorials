@@ -95,16 +95,22 @@ Vous avez appris à créer un rectangle simple dans PowerPoint avec Aspose.Slide
 Envisagez de plonger plus profondément dans la documentation Aspose.Slides, où vous trouverez des fonctionnalités avancées telles que l'ajout de texte aux formes, l'application de styles ou même la conversion de diapositives en images.
 **Appel à l'action**:Expérimentez ce script en modifiant les propriétés de la forme et voyez quelles présentations créatives vous pouvez créer !
 ## Section FAQ
-1. **Comment ajouter plusieurs formes dans une diapositive ?**
-   - Utilisez le `add_auto_shape` méthode plusieurs fois pour différents types de formes ou de positions.
-2. **Puis-je utiliser Aspose.Slides pour modifier des fichiers PPT existants ?**
-   - Oui, chargez un fichier existant en passant son chemin au `Presentation` constructeur.
-3. **Quels sont les autres types de formes disponibles dans Aspose.Slides ?**
-   - Outre les rectangles, vous pouvez créer des ellipses, des lignes et bien plus encore en utilisant des méthodes similaires.
-4. **Comment changer la couleur de remplissage d'un rectangle ?**
-   - Après avoir créé une forme, accédez à son `fill_format` propriété pour définir les couleurs.
-5. **Existe-t-il un moyen d'automatiser entièrement les présentations PowerPoint avec Aspose.Slides Python ?**
-   - Oui, vous pouvez gérer par programmation presque tous les aspects de la création et de la manipulation de diapositives.
+
+**Comment ajouter plusieurs formes dans une diapositive ?**  
+Utilisez le `add_auto_shape` méthode plusieurs fois pour différents types de formes ou de positions.
+
+**Puis-je utiliser Aspose.Slides pour modifier des fichiers PPT existants ?**  
+Oui, chargez un fichier existant en passant son chemin au `Presentation` constructeur.
+
+**Quels sont les autres types de formes disponibles dans Aspose.Slides ?**  
+Outre les rectangles, vous pouvez créer des ellipses, des lignes et bien plus encore en utilisant des méthodes similaires.
+
+**Comment changer la couleur de remplissage d'un rectangle ?**  
+Après avoir créé une forme, accédez à son `fill_format` propriété pour définir les couleurs.
+
+**Existe-t-il un moyen d'automatiser entièrement les présentations PowerPoint avec Aspose.Slides Python ?**  
+Oui, vous pouvez gérer par programmation presque tous les aspects de la création et de la manipulation de diapositives.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/python-net/)

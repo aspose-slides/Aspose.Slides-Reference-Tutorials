@@ -147,20 +147,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan ágyazhatsz be OLE objektumkereteke
 
 ## GYIK szekció
 
-1. **Milyen fájlformátumok támogatottak OLE objektumként való beágyazáshoz?**
-   - A gyakran támogatott formátumok közé tartozik az Excel, a Word, a PDF stb.
+**Milyen fájlformátumok támogatottak OLE objektumként való beágyazáshoz?**  
+A gyakran támogatott formátumok közé tartozik az Excel, a Word, a PDF stb.
 
-2. **Hogyan frissíthetem dinamikusan a beágyazott objektumot?**
-   - A fájl frissített verzióját újra beágyazhatja a meglévő OLE objektumkeret lecserélésével.
+**Hogyan frissíthetem dinamikusan a beágyazott objektumot?**  
+A fájl frissített verzióját újra beágyazhatja a meglévő OLE objektumkeret lecserélésével.
 
-3. **Beágyazhatok több OLE objektumot egyetlen diára?**
-   - Igen, több keretet is hozzáadhatsz a meghívással `AddOleObjectFrame` minden egyes objektumhoz.
+**Beágyazhatok több OLE objektumot egyetlen diára?**  
+Igen, több keretet is hozzáadhatsz a meghívással `AddOleObjectFrame` minden egyes objektumhoz.
 
-4. **Mi történik, ha a forrás Excel fájlt a beágyazás után módosítják?**
-   - A forrásfájlban végrehajtott módosítások csak akkor jelennek meg, ha a PowerPoint frissítve van az új fájlverzióval.
+**Mi történik, ha a forrás Excel fájlt a beágyazás után módosítják?**  
+A forrásfájlban végrehajtott módosítások csak akkor jelennek meg, ha a PowerPoint frissítve van az új fájlverzióval.
 
-5. **Van-e korlátozás az Aspose.Slides segítségével beágyazható fájlok méretére vonatkozóan?**
-   - Bár nincsenek szigorú korlátok, a nagyon nagy fájlok befolyásolhatják a teljesítményt, ezért lehetőség szerint optimalizálni kell őket.
+**Van-e korlátozás az Aspose.Slides segítségével beágyazható fájlok méretére vonatkozóan?**  
+Bár nincsenek szigorú korlátok, a nagyon nagy fájlok befolyásolhatják a teljesítményt, ezért lehetőség szerint optimalizálni kell őket.
 
 ## Erőforrás
 

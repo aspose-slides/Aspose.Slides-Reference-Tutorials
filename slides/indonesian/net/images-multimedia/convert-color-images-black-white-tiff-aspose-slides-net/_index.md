@@ -123,16 +123,20 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Mulailah bereksperimen de
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka untuk mengelola berkas PowerPoint secara terprogram, menyediakan fitur seperti konversi antarformat.
-2. **Bisakah saya mengonversi beberapa slide sekaligus?**
-   - Ya, tentukan indeks slide sebagai array saat menyimpan.
-3. **Bagaimana kompresi CCITT4 memengaruhi kualitas gambar?**
-   - Dioptimalkan untuk gambar hitam-putih, mengurangi ukuran file sambil mempertahankan kejelasan.
-4. **Apa keuntungan menggunakan Dithering dalam konversi?**
-   - Dithering meningkatkan representasi skala abu-abu dengan mensimulasikan nada antara.
-5. **Apakah Aspose.Slides .NET gratis untuk digunakan?**
-   - Versi uji coba tersedia; proyek komersial memerlukan pembelian lisensi.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka untuk mengelola berkas PowerPoint secara terprogram, menyediakan fitur seperti konversi antarformat.
+
+**Bisakah saya mengonversi beberapa slide sekaligus?**  
+Ya, tentukan indeks slide sebagai array saat menyimpan.
+
+**Bagaimana kompresi CCITT4 memengaruhi kualitas gambar?**  
+Dioptimalkan untuk gambar hitam-putih, mengurangi ukuran file sambil mempertahankan kejelasan.
+
+**Apa keuntungan menggunakan Dithering dalam konversi?**  
+Dithering meningkatkan representasi skala abu-abu dengan mensimulasikan nada antara.
+
+**Apakah Aspose.Slides .NET gratis untuk digunakan?**  
+Versi uji coba tersedia; proyek komersial memerlukan pembelian lisensi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

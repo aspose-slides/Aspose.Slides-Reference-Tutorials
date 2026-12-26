@@ -135,16 +135,20 @@ Poznaj dalsze funkcjonalności Aspose.Slides, aby udoskonalić swoje umiejętno�
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Jest to biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
-2. **Czy mogę używać tego skryptu z różnymi wersjami plików PowerPoint?**
-   - Tak, pod warunkiem, że format pliku jest zgodny z Aspose.Slides.
-3. **Co zrobić, jeśli moja tabela nie ma nagłówków?**
-   - Skrypt ustawi pierwszy wiersz jako nagłówek na podstawie jego pozycji.
-4. **Jak obsługiwać wiele slajdów z tabelami?**
-   - Zmodyfikuj skrypt tak, aby można było przeglądać wszystkie slajdy prezentacji.
-5. **Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Slides w Pythonie?**
-   - Zapoznaj się z oficjalną dokumentacją, aby poznać konkretne przypadki użycia i ograniczenia.
+**Czym jest Aspose.Slides dla języka Python?**  
+Jest to biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+
+**Czy mogę używać tego skryptu z różnymi wersjami plików PowerPoint?**  
+Tak, pod warunkiem, że format pliku jest zgodny z Aspose.Slides.
+
+**Co zrobić, jeśli moja tabela nie ma nagłówków?**  
+Skrypt ustawi pierwszy wiersz jako nagłówek na podstawie jego pozycji.
+
+**Jak obsługiwać wiele slajdów z tabelami?**  
+Zmodyfikuj skrypt tak, aby można było przeglądać wszystkie slajdy prezentacji.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Slides w Pythonie?**  
+Zapoznaj się z oficjalną dokumentacją, aby poznać konkretne przypadki użycia i ograniczenia.
 
 ## Zasoby
 

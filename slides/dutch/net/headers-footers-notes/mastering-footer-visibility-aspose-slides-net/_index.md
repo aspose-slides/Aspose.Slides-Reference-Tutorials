@@ -156,20 +156,20 @@ We raden u aan deze oplossingen in uw eigen projecten te implementeren. Ontdek m
 
 ## FAQ-sectie
 
-1. **Wat is de minimale versie van .NET die vereist is voor Aspose.Slides?**
-   - De bibliotheek ondersteunt .NET Framework 4.5 of hoger.
+**Wat is de minimale versie van .NET die vereist is voor Aspose.Slides?**  
+De bibliotheek ondersteunt .NET Framework 4.5 of hoger.
 
-2. **Kan ik de zichtbaarheid van de voettekst instellen in een presentatie met meerdere hoofdslides?**
-   - Ja, u kunt door elke hoofddia lopen om de instellingen afzonderlijk toe te passen.
+**Kan ik de zichtbaarheid van de voettekst instellen in een presentatie met meerdere hoofdslides?**  
+Ja, u kunt door elke hoofddia lopen om de instellingen afzonderlijk toe te passen.
 
-3. **Hoe ga ik om met presentaties zonder masterslide?**
-   - Je kunt er een maken met behulp van `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Hoe ga ik om met presentaties zonder masterslide?**  
+Je kunt er een maken met behulp van `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Wat moet ik doen als mijn voettekst niet zichtbaar is nadat ik de zichtbaarheid heb ingesteld?**
-   - Zorg ervoor dat de inhoud van de voettekst op elke master- en lay-outslide correct is ingesteld.
+**Wat moet ik doen als mijn voettekst niet zichtbaar is nadat ik de zichtbaarheid heb ingesteld?**  
+Zorg ervoor dat de inhoud van de voettekst op elke master- en lay-outslide correct is ingesteld.
 
-5. **Is er een manier om Aspose.Slides te testen zonder het meteen te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
+**Is er een manier om Aspose.Slides te testen zonder het meteen te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
 
 ## Bronnen
 

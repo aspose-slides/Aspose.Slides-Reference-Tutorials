@@ -107,11 +107,21 @@ Ten samouczek pokazał, jak ładować zewnętrzne czcionki za pomocą Aspose.Sli
 Poznaj więcej funkcji Aspose.Slides lub zintegruj inne niestandardowe elementy ze swoimi prezentacjami.
 
 ## Sekcja FAQ
-1. **Jakie formaty czcionek są obsługiwane przez Aspose.Slides?** TrueType (TTF) i OpenType (OTF).
-2. **Jak upewnić się, że czcionka załaduje się prawidłowo?** Sprawdź ścieżkę pliku, zgodność formatu i obsługuj wyjątki.
-3. **Czy mogę załadować wiele czcionek do jednej prezentacji?** Tak, powtórz proces ładowania, jeśli zajdzie taka potrzeba.
-4. **Czy istnieje ograniczenie liczby czcionek obsługiwanych przez Aspose.Slides?** Nie ma sztywnego limitu, ale należy wziąć pod uwagę wpływ na wydajność.
-5. **Co zrobić, jeśli czcionka nie jest wyświetlana prawidłowo?** Sprawdź, czy podczas ładowania nie wystąpiły błędy, zweryfikuj format i zapoznaj się z dokumentacją lub forami pomocy technicznej.
+
+**Jakie formaty czcionek są obsługiwane przez Aspose.Slides?**  
+TrueType (TTF) i OpenType (OTF).
+
+**Jak upewnić się, że czcionka załaduje się prawidłowo?**  
+Sprawdź ścieżkę pliku, zgodność formatu i obsługuj wyjątki.
+
+**Czy mogę załadować wiele czcionek do jednej prezentacji?**  
+Tak, powtórz proces ładowania, jeśli zajdzie taka potrzeba.
+
+**Czy istnieje ograniczenie liczby czcionek obsługiwanych przez Aspose.Slides?**  
+Nie ma sztywnego limitu, ale należy wziąć pod uwagę wpływ na wydajność.
+
+**Co zrobić, jeśli czcionka nie jest wyświetlana prawidłowo?**  
+Sprawdź, czy podczas ładowania nie wystąpiły błędy, zweryfikuj format i zapoznaj się z dokumentacją lub forami pomocy technicznej.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

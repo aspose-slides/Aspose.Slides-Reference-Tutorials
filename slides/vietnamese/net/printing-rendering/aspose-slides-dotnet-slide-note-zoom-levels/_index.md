@@ -151,20 +151,20 @@ Bây giờ bạn đã biết cách tùy chỉnh mức thu phóng trong bản tr�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides .NET là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình, cung cấp các tính năng như thiết lập mức thu phóng, thêm hình ảnh động, v.v.
+**Aspose.Slides .NET là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình, cung cấp các tính năng như thiết lập mức thu phóng, thêm hình ảnh động, v.v.
 
-2. **Làm thế nào để xử lý các độ phân giải màn hình khác nhau khi cài đặt mức thu phóng?**
-   - Kiểm tra bản trình bày của bạn trên nhiều thiết bị để đảm bảo khả năng hiển thị trên nhiều độ phân giải khác nhau. Điều chỉnh giá trị tỷ lệ cho phù hợp để có chế độ xem tối ưu.
+**Làm thế nào để xử lý các độ phân giải màn hình khác nhau khi cài đặt mức thu phóng?**  
+Kiểm tra bản trình bày của bạn trên nhiều thiết bị để đảm bảo khả năng hiển thị trên nhiều độ phân giải khác nhau. Điều chỉnh giá trị tỷ lệ cho phù hợp để có chế độ xem tối ưu.
 
-3. **Tôi có thể điều chỉnh cài đặt thu phóng sau khi lưu bài thuyết trình không?**
-   - Có, hãy mở bản trình bày đã lưu bằng Aspose.Slides và sửa đổi `Scale` thuộc tính theo nhu cầu trước khi lưu lại.
+**Tôi có thể điều chỉnh cài đặt thu phóng sau khi lưu bài thuyết trình không?**  
+Có, hãy mở bản trình bày đã lưu bằng Aspose.Slides và sửa đổi `Scale` thuộc tính theo nhu cầu trước khi lưu lại.
 
-4. **Phải làm sao nếu những thay đổi của tôi không hiển thị trên màn hình trong khi thuyết trình?**
-   - Đảm bảo bạn đang sử dụng đúng phiên bản PowerPoint hỗ trợ cài đặt thu phóng và kiểm tra lại giá trị tỷ lệ để đảm bảo độ chính xác.
+**Phải làm sao nếu những thay đổi của tôi không hiển thị trên màn hình trong khi thuyết trình?**  
+Đảm bảo bạn đang sử dụng đúng phiên bản PowerPoint hỗ trợ cài đặt thu phóng và kiểm tra lại giá trị tỷ lệ để đảm bảo độ chính xác.
 
-5. **Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Slides bằng cách nào?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để khám phá các hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Slides bằng cách nào?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để khám phá các hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/).

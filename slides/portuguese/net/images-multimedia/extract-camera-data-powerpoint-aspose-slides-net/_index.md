@@ -130,20 +130,21 @@ Seguindo este guia, você aprendeu a recuperar e utilizar dados de câmera de fo
 Pronto para se aprofundar? Experimente implementar essas técnicas no seu próximo projeto de PowerPoint!
 
 ## Seção de perguntas frequentes
-1. **O que é uma licença temporária para o Aspose.Slides?**
-   - Uma licença temporária permite que você use o Aspose.Slides sem limitações de avaliação por um período definido.
-  
-2. **Como faço para solucionar problemas se nenhum dado da câmera for recuperado?**
-   - Certifique-se de que a forma tenha efeitos 3D aplicados e que seus índices façam referência correta aos slides e formas existentes.
 
-3. **Posso recuperar dados da câmera de todos os slides de uma só vez?**
-   - Sim, você pode iterar em cada slide para extrair propriedades da câmera para cada forma aplicável.
+**O que é uma licença temporária para o Aspose.Slides?**  
+Uma licença temporária permite que você use o Aspose.Slides sem limitações de avaliação por um período definido.
 
-4. **Quais são algumas práticas recomendadas ao usar o Aspose.Slides?**
-   - Gerencie sempre a memória de forma eficaz descartando objetos de apresentação e trate as exceções com elegância.
+**Como faço para solucionar problemas se nenhum dado da câmera for recuperado?**  
+Certifique-se de que a forma tenha efeitos 3D aplicados e que seus índices façam referência correta aos slides e formas existentes.
 
-5. **Como a compreensão de dados 3D eficazes melhora as apresentações?**
-   - Ele permite que você refine animações, garantindo que elas estejam alinhadas com seus objetivos de narrativa visual.
+**Posso recuperar dados da câmera de todos os slides de uma só vez?**  
+Sim, você pode iterar em cada slide para extrair propriedades da câmera para cada forma aplicável.
+
+**Quais são algumas práticas recomendadas ao usar o Aspose.Slides?**  
+Gerencie sempre a memória de forma eficaz descartando objetos de apresentação e trate as exceções com elegância.
+
+**Como a compreensão de dados 3D eficazes melhora as apresentações?**  
+Ele permite que você refine animações, garantindo que elas estejam alinhadas com seus objetivos de narrativa visual.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

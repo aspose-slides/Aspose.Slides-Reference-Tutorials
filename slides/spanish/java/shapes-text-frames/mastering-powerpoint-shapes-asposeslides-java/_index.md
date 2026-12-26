@@ -165,12 +165,14 @@ Ya dominas los conceptos básicos de creación y conexión de formas en PowerPoi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mis formas no se conectan?**
-   - Asegúrese de que los índices del sitio de conexión estén dentro de límites válidos.
-2. **¿Puedo utilizar otros tipos de formas?**
-   - Sí, explora varios `ShapeType` Opciones disponibles en Aspose.Slides.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Implementar las estrategias de optimización del rendimiento discutidas anteriormente.
+**¿Qué pasa si mis formas no se conectan?**  
+Asegúrese de que los índices del sitio de conexión estén dentro de límites válidos.
+
+**¿Puedo utilizar otros tipos de formas?**  
+Sí, explora varios `ShapeType` Opciones disponibles en Aspose.Slides.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Implementar las estrategias de optimización del rendimiento discutidas anteriormente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

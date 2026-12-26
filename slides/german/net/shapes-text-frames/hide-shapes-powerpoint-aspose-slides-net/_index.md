@@ -140,16 +140,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für .NET besti
 Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Bei Herausforderungen nutzen Sie die unten aufgeführten Ressourcen oder suchen Sie Unterstützung im Forum.
 
 ## FAQ-Bereich
-1. **Was ist Alternativtext?**
-   Alternativtext ermöglicht die Zuweisung einer beschreibenden Bezeichnung zu Formen, um die Identifizierung und Bearbeitung im Code zu erleichtern.
-2. **Kann ich Formen mit unterschiedlichen Textarten ausblenden?**
-   Ja, jede als Alternativtext zugewiesene Zeichenfolge kann zum Ausblenden verwendet werden.
-3. **Gibt es eine Begrenzung für die Anzahl der Formen, die ich ausblenden kann?**
-   Es gibt keine inhärente Begrenzung, aber die Leistung kann bei größeren Präsentationen variieren.
-4. **Wie stelle ich sicher, dass meine Anwendung große Präsentationen effizient verarbeitet?**
-   Optimieren Sie die Ressourcennutzung, indem Sie den Speicher effektiv verwalten und Aspose.Slides regelmäßig aktualisieren.
-5. **Wo finde ich bei Bedarf zusätzliche Unterstützung?**
-   Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) oder konsultieren Sie die umfassende Dokumentation für weitere Unterstützung.
+
+**Was ist Alternativtext?**  
+Alternativtext ermöglicht die Zuweisung einer beschreibenden Bezeichnung zu Formen, um die Identifizierung und Bearbeitung im Code zu erleichtern.
+
+**Kann ich Formen mit unterschiedlichen Textarten ausblenden?**  
+Ja, jede als Alternativtext zugewiesene Zeichenfolge kann zum Ausblenden verwendet werden.
+
+**Gibt es eine Begrenzung für die Anzahl der Formen, die ich ausblenden kann?**  
+Es gibt keine inhärente Begrenzung, aber die Leistung kann bei größeren Präsentationen variieren.
+
+**Wie stelle ich sicher, dass meine Anwendung große Präsentationen effizient verarbeitet?**  
+Optimieren Sie die Ressourcennutzung, indem Sie den Speicher effektiv verwalten und Aspose.Slides regelmäßig aktualisieren.
+
+**Wo finde ich bei Bedarf zusätzliche Unterstützung?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) oder konsultieren Sie die umfassende Dokumentation für weitere Unterstützung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

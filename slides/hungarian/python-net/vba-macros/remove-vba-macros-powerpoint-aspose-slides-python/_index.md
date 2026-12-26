@@ -120,16 +120,21 @@ Sikeresen megtanultad, hogyan távolíthatsz el VBA-makrókat PowerPoint-bemutat
 **Következő lépések**Próbálja ki ezeket a technikákat különböző típusú prezentációkra alkalmazni, vagy integrálja ezt a funkciót egy nagyobb automatizálási munkafolyamatba.
 
 ## GYIK szekció
-1. **Eltávolíthatom az összes VBA modult egyszerre?**
-   - Igen, ismételje meg újra `document.vba_project.modules` és távolíts el mindegyiket a cikluson belül.
-2. **Mi van, ha a prezentációmban nincsenek makrók?**
-   - A szkript nem fog változtatásokat végrehajtani; győződjön meg arról, hogy a bemeneti fájl VBA kódot tartalmaz.
-3. **Hogyan kezelhetek több makrómodult tartalmazó prezentációkat?**
-   - Használjon ciklust az összes iterációhoz `document.vba_project.modules` és szükség szerint távolítsa el mindegyiket.
-4. **Alkalmas nagy fájlokhoz az Aspose.Slides Pythonhoz?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a terjedelmes PowerPoint fájlokat.
-5. **Hol találok további információt a speciális funkciókról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
+
+**Eltávolíthatom az összes VBA modult egyszerre?**  
+Igen, ismételje meg újra `document.vba_project.modules` és távolíts el mindegyiket a cikluson belül.
+
+**Mi van, ha a prezentációmban nincsenek makrók?**  
+A szkript nem fog változtatásokat végrehajtani; győződjön meg arról, hogy a bemeneti fájl VBA kódot tartalmaz.
+
+**Hogyan kezelhetek több makrómodult tartalmazó prezentációkat?**  
+Használjon ciklust az összes iterációhoz `document.vba_project.modules` és szükség szerint távolítsa el mindegyiket.
+
+**Alkalmas nagy fájlokhoz az Aspose.Slides Pythonhoz?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a terjedelmes PowerPoint fájlokat.
+
+**Hol találok további információt a speciális funkciókról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python .NET referencia](https://reference.aspose.com/slides/python-net/)

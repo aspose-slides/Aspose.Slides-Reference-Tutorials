@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 En intégrant Aspose.Slides pour .NET à vos projets, vous pouvez gérer efficacement vos présentations avec des polices personnalisées et les exporter facilement vers différents formats. Ce tutoriel vous a permis d'acquérir les connaissances nécessaires pour charger des présentations avec des polices par défaut spécifiques, générer des vignettes ou convertir des fichiers au format PDF/XPS.
 **Prochaines étapes**: Explorez les fonctionnalités supplémentaires d'Aspose.Slides, telles que les animations de diapositives et l'intégration multimédia. Testez différentes configurations pour personnaliser davantage votre processus de gestion des présentations.
 ## Section FAQ (H2)
-1. **Comment gérer les polices manquantes lors du chargement des présentations ?**
-   - Utiliser `LoadOptions` pour spécifier les polices de secours par défaut, garantissant la cohérence même si certaines polices ne sont pas disponibles.
-2. **Puis-je exporter des diapositives individuellement sous forme d'images ?**
-   - Oui, utilisez le `GetThumbnail` méthode pour chaque diapositive que vous souhaitez exporter.
-3. **Dans quels formats Aspose.Slides peut-il exporter des présentations ?**
-   - Outre PDF et XPS, il prend en charge l'exportation vers des formats d'image tels que PNG, JPEG et BMP.
-4. **Comment garantir des vignettes de haute qualité ?**
-   - Ajustez les dimensions dans `GetThumbnail` pour des images en haute résolution.
-5. **Existe-t-il une limite sur la taille du fichier ou le nombre de diapositives lors de l'utilisation d'Aspose.Slides ?**
-   - Il n'y a pas de limites inhérentes, mais les performances peuvent varier avec des fichiers plus volumineux ; optimisez en conséquence.
+
+**Comment gérer les polices manquantes lors du chargement des présentations ?**  
+Utiliser `LoadOptions` pour spécifier les polices de secours par défaut, garantissant la cohérence même si certaines polices ne sont pas disponibles.
+
+**Puis-je exporter des diapositives individuellement sous forme d'images ?**  
+Oui, utilisez le `GetThumbnail` méthode pour chaque diapositive que vous souhaitez exporter.
+
+**Dans quels formats Aspose.Slides peut-il exporter des présentations ?**  
+Outre PDF et XPS, il prend en charge l'exportation vers des formats d'image tels que PNG, JPEG et BMP.
+
+**Comment garantir des vignettes de haute qualité ?**  
+Ajustez les dimensions dans `GetThumbnail` pour des images en haute résolution.
+
+**Existe-t-il une limite sur la taille du fichier ou le nombre de diapositives lors de l'utilisation d'Aspose.Slides ?**  
+Il n'y a pas de limites inhérentes, mais les performances peuvent varier avec des fichiers plus volumineux ; optimisez en conséquence.
+
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/slides/net/)

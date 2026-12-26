@@ -162,16 +162,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och manipulerar 
 Vi uppmuntrar dig att experimentera med dessa funktioner och integrera dem i dina projekt!
 
 ## FAQ-sektion
-1. **Hur ställer jag in olika kantfärger för varje cell?**
-   - Ändra `setCellBorder` metod för att applicera unika färger per cell.
-2. **Kan jag sammanfoga celler som inte ligger intill varandra?**
-   - För närvarande stöder Aspose.Slides endast sammanslagning av intilliggande celler.
-3. **Är det möjligt att lägga till mer än en tabell på en bild?**
-   - Ja, upprepa bara processen att lägga till tabeller med `addTable`.
-4. **Vad händer om min presentation har flera bilder?**
-   - Få åtkomst till en bild via dess index med hjälp av `get_Item(index)`.
-5. **Hur hanterar jag undantag när jag sparar presentationer?**
-   - Implementera try-catch-block runt din sparlogik för att hantera potentiella fel på ett smidigt sätt.
+
+**Hur ställer jag in olika kantfärger för varje cell?**  
+Ändra `setCellBorder` metod för att applicera unika färger per cell.
+
+**Kan jag sammanfoga celler som inte ligger intill varandra?**  
+För närvarande stöder Aspose.Slides endast sammanslagning av intilliggande celler.
+
+**Är det möjligt att lägga till mer än en tabell på en bild?**  
+Ja, upprepa bara processen att lägga till tabeller med `addTable`.
+
+**Vad händer om min presentation har flera bilder?**  
+Få åtkomst till en bild via dess index med hjälp av `get_Item(index)`.
+
+**Hur hanterar jag undantag när jag sparar presentationer?**  
+Implementera try-catch-block runt din sparlogik för att hantera potentiella fel på ett smidigt sätt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Java-referens](https://reference.aspose.com/slides/java/)

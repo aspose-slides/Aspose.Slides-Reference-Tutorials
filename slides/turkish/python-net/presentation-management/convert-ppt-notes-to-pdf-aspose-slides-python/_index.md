@@ -114,16 +114,21 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint notlarının PDF do
 Sonraki adımlar arasında Aspose.Slides'ın diğer özelliklerini denemek veya mevcut iş akışlarınıza entegre etmek yer alıyor. Bir sonraki projenizde deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı kullanmaya nasıl başlarım?**
-   - Kütüphaneyi pip aracılığıyla indirin ve ortamınızı anlatıldığı şekilde ayarlayın.
-2. **Birden fazla sunumu aynı anda dönüştürebilir miyim?**
-   - Evet, dosyalar arasında gezinin ve dönüştürme mantığını her birine uygulayın.
-3. **Notlarım PDF'de görünmüyorsa ne yapmalıyım?**
-   - Sunumunuzun gerçekten notlar içerdiğinden emin olun; aksi takdirde notlar dönüştürülmeyecektir.
-4. **Ücretsiz lisanslarda herhangi bir sınırlama var mı?**
-   - Ücretsiz denemelerde kullanım sınırlamaları veya filigranlar olabilir; test sırasında tam işlevsellik için geçici bir lisans almayı düşünün.
-5. **Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**
-   - Sistem kaynaklarını dikkatli bir şekilde yönetin ve Performans Hususları bölümünde verilen ipuçlarını izleyin.
+
+**Aspose.Slides'ı kullanmaya nasıl başlarım?**  
+Kütüphaneyi pip aracılığıyla indirin ve ortamınızı anlatıldığı şekilde ayarlayın.
+
+**Birden fazla sunumu aynı anda dönüştürebilir miyim?**  
+Evet, dosyalar arasında gezinin ve dönüştürme mantığını her birine uygulayın.
+
+**Notlarım PDF'de görünmüyorsa ne yapmalıyım?**  
+Sunumunuzun gerçekten notlar içerdiğinden emin olun; aksi takdirde notlar dönüştürülmeyecektir.
+
+**Ücretsiz lisanslarda herhangi bir sınırlama var mı?**  
+Ücretsiz denemelerde kullanım sınırlamaları veya filigranlar olabilir; test sırasında tam işlevsellik için geçici bir lisans almayı düşünün.
+
+**Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**  
+Sistem kaynaklarını dikkatli bir şekilde yönetin ve Performans Hususları bölümünde verilen ipuçlarını izleyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

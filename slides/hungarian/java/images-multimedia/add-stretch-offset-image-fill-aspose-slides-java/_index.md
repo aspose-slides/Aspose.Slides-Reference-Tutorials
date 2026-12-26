@@ -148,16 +148,21 @@ A további felfedezéshez érdemes lehet más Aspose.Slides funkciókkal is kís
 - Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) a fejlettebb funkciókért.
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok nyújtási eltolást több diára?**
-   - Ismételje meg a folyamatot minden diánál, és haladjon végig a diagyűjteményen.
-2. **Használhatom ezt a funkciót más képformátumokkal?**
-   - Igen, az Aspose.Slides különféle képformátumokat támogat, például PNG, JPEG és BMP.
-3. **Mi van, ha a prezentációm összeomlik feldolgozás közben?**
-   - Győződjön meg arról, hogy elegendő memória van-e lefoglalva, és ellenőrizze a fájlelérési utakat hibák szempontjából.
-4. **Hogyan frissíthetek egy meglévő diát új képkitöltéssel?**
-   - Nyissa meg a kívánt diát, és cserélje ki az aktuális képkeretét a következővel: `addPictureFrame`.
-5. **Van-e korlátozás a hozzáadható képek számára?**
-   - A teljesítmény a rendszer erőforrásaitól függően változhat, de az Aspose.Slides hatékonyan kezeli a nagyméretű prezentációkat.
+
+**Hogyan alkalmazhatok nyújtási eltolást több diára?**  
+Ismételje meg a folyamatot minden diánál, és haladjon végig a diagyűjteményen.
+
+**Használhatom ezt a funkciót más képformátumokkal?**  
+Igen, az Aspose.Slides különféle képformátumokat támogat, például PNG, JPEG és BMP.
+
+**Mi van, ha a prezentációm összeomlik feldolgozás közben?**  
+Győződjön meg arról, hogy elegendő memória van-e lefoglalva, és ellenőrizze a fájlelérési utakat hibák szempontjából.
+
+**Hogyan frissíthetek egy meglévő diát új képkitöltéssel?**  
+Nyissa meg a kívánt diát, és cserélje ki az aktuális képkeretét a következővel: `addPictureFrame`.
+
+**Van-e korlátozás a hozzáadható képek számára?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat, de az Aspose.Slides hatékonyan kezeli a nagyméretű prezentációkat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

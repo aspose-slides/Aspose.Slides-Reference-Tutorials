@@ -206,5 +206,5 @@ Bu teknikleri uygulamaya koymaya hazır mısınız? Bir sonraki projenize uygula
 
 ## SSS Bölümü
 
-1. **Bir tablo hücresindeki tüm metnin yazı tipi boyutunu nasıl değiştiririm?**
-   - Kullanmak `PortionFormat.setFontHeight()` Tüm hücrelerde istenilen yazı tipi yüksekliğini ayarlamak için.
+**Bir tablo hücresindeki tüm metnin yazı tipi boyutunu nasıl değiştiririm?**  
+Kullanmak `PortionFormat.setFontHeight()` Tüm hücrelerde istenilen yazı tipi yüksekliğini ayarlamak için.

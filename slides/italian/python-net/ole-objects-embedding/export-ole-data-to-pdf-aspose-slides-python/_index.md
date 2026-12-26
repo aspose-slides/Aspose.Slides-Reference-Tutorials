@@ -139,16 +139,20 @@ Pronti a provarlo voi stessi? Implementate questi passaggi e scoprite come migli
 
 ## Sezione FAQ
 
-1. **Posso esportare presentazioni senza dati OLE utilizzando Aspose.Slides Python?**
-   - Sì, puoi impostare `include_ole_data` su False se gli oggetti OLE non sono necessari nel PDF.
-2. **Esiste un limite alla dimensione dei file PowerPoint che posso elaborare?**
-   - Non esiste un limite specifico, ma i file più grandi potrebbero richiedere più memoria e tempo di elaborazione.
-3. **Come gestire le presentazioni con più oggetti incorporati?**
-   - Si applica la stessa procedura: assicurarsi che tutti i dati OLE siano inclusi nelle opzioni di esportazione.
-4. **Questo metodo può essere utilizzato per convertire le presentazioni in formati diversi dal PDF?**
-   - Aspose.Slides supporta vari formati, anche se i metodi specifici possono variare.
-5. **Dove posso trovare maggiori informazioni sulla gestione di elementi di presentazione complessi?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e riferimenti API.
+**Posso esportare presentazioni senza dati OLE utilizzando Aspose.Slides Python?**  
+Sì, puoi impostare `include_ole_data` su False se gli oggetti OLE non sono necessari nel PDF.
+
+**Esiste un limite alla dimensione dei file PowerPoint che posso elaborare?**  
+Non esiste un limite specifico, ma i file più grandi potrebbero richiedere più memoria e tempo di elaborazione.
+
+**Come gestire le presentazioni con più oggetti incorporati?**  
+Si applica la stessa procedura: assicurarsi che tutti i dati OLE siano inclusi nelle opzioni di esportazione.
+
+**Questo metodo può essere utilizzato per convertire le presentazioni in formati diversi dal PDF?**  
+Aspose.Slides supporta vari formati, anche se i metodi specifici possono variare.
+
+**Dove posso trovare maggiori informazioni sulla gestione di elementi di presentazione complessi?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 

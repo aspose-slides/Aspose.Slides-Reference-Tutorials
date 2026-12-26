@@ -129,16 +129,21 @@ Bây giờ bạn đã học cách xóa ghi chú slide khỏi slide đầu tiên 
 Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspose.Slides, chẳng hạn như thêm hoạt ảnh hoặc tùy chỉnh bố cục slide theo chương trình. Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn để hợp lý hóa quy trình làm việc của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm gì nếu gặp lỗi "không tìm thấy tệp"?**
-   - Đảm bảo đường dẫn tệp chính xác và có thể truy cập được.
-2. **Tôi phải xử lý các slide không có ghi chú như thế nào?**
-   - Kiểm tra xem `getNotesSlideManager()` trả về null trước khi gọi `removeNotesSlide()`.
-3. **Phương pháp này có thể áp dụng cho mọi loại slide không?**
-   - Có, miễn là slide đó có slide ghi chú đi kèm.
-4. **Phiên bản Java nào tương thích?**
-   - Aspose khuyến nghị sử dụng JDK 16, nhưng hãy kiểm tra tài liệu của họ để biết các phiên bản được hỗ trợ khác.
-5. **Làm thế nào tôi có thể mở rộng tính năng này cho nhiều slide?**
-   - Lặp qua tất cả các slide bằng cách sử dụng `presentation.getSlides()` và áp dụng cùng một logic.
+
+**Tôi phải làm gì nếu gặp lỗi "không tìm thấy tệp"?**  
+Đảm bảo đường dẫn tệp chính xác và có thể truy cập được.
+
+**Tôi phải xử lý các slide không có ghi chú như thế nào?**  
+Kiểm tra xem `getNotesSlideManager()` trả về null trước khi gọi `removeNotesSlide()`.
+
+**Phương pháp này có thể áp dụng cho mọi loại slide không?**  
+Có, miễn là slide đó có slide ghi chú đi kèm.
+
+**Phiên bản Java nào tương thích?**  
+Aspose khuyến nghị sử dụng JDK 16, nhưng hãy kiểm tra tài liệu của họ để biết các phiên bản được hỗ trợ khác.
+
+**Làm thế nào tôi có thể mở rộng tính năng này cho nhiều slide?**  
+Lặp qua tất cả các slide bằng cách sử dụng `presentation.getSlides()` và áp dụng cùng một logic.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

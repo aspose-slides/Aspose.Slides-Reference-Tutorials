@@ -100,16 +100,21 @@ Du har lärt dig hur du konverterar PowerPoint-presentationer till lösenordssky
 Utforska ytterligare funktioner i Aspose.Slides för Java, såsom bildmanipulationer och avancerade konverteringar. Experimentera med konfigurationer som bäst passar dina behov.
 
 ## FAQ-sektion
-1. **Hur hanterar jag licensvalideringsfel i Aspose.Slides?**
-   - Se till att licensfilen är korrekt placerad och laddad med hjälp av `License.setLicense()` vid ansökningsstart.
-2. **Kan jag konvertera flera PPTX-filer till PDF-filer samtidigt?**
-   - Ja, loopa igenom en katalog med PPTX-filer med hjälp av denna konverteringslogik i varje iteration.
-3. **Vilka är vanliga problem när man sparar PDF-filer med Aspose.Slides?**
-   - Problemen inkluderar felaktiga sökvägar eller minnesläckor från ohanterade resurser. Verifiera alltid sökvägar och använd `presentation.dispose()` lämpligt.
-4. **Är det möjligt att ange olika lösenord för delar av PDF-filen?**
-   - Aspose.Slides stöder inte sektionsspecifika lösenord direkt, men du kan dela upp presentationer i separata filer med distinkta lösenord om det behövs.
-5. **Hur kan jag justera kvaliteten eller komprimeringen av den utgående PDF-filen?**
-   - Använda `pdfOptions.setJpegQuality()` för att kontrollera bildkvaliteten i PDF-filen och utforska andra alternativ i `PdfOptions` för ytterligare inställningar.
+
+**Hur hanterar jag licensvalideringsfel i Aspose.Slides?**  
+Se till att licensfilen är korrekt placerad och laddad med hjälp av `License.setLicense()` vid ansökningsstart.
+
+**Kan jag konvertera flera PPTX-filer till PDF-filer samtidigt?**  
+Ja, loopa igenom en katalog med PPTX-filer med hjälp av denna konverteringslogik i varje iteration.
+
+**Vilka är vanliga problem när man sparar PDF-filer med Aspose.Slides?**  
+Problemen inkluderar felaktiga sökvägar eller minnesläckor från ohanterade resurser. Verifiera alltid sökvägar och använd `presentation.dispose()` lämpligt.
+
+**Är det möjligt att ange olika lösenord för delar av PDF-filen?**  
+Aspose.Slides stöder inte sektionsspecifika lösenord direkt, men du kan dela upp presentationer i separata filer med distinkta lösenord om det behövs.
+
+**Hur kan jag justera kvaliteten eller komprimeringen av den utgående PDF-filen?**  
+Använda `pdfOptions.setJpegQuality()` för att kontrollera bildkvaliteten i PDF-filen och utforska andra alternativ i `PdfOptions` för ytterligare inställningar.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

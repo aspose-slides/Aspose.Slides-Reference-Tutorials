@@ -131,16 +131,20 @@ Door inktbeheer onder de knie te krijgen met Aspose.Slides voor Python, kunt u d
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat inktobjecten altijd verborgen zijn in exports?**
-   - Set `pdf_options.ink_options.hide_ink` naar `True`.
-2. **Kan ik ROP-bewerkingen gebruiken zonder dat inktobjecten worden weergegeven?**
-   - Nee, ROP-bewerkingen zijn alleen van toepassing bij het weergeven van inktobjecten.
-3. **Wat moet ik doen als mijn PDF-export traag is of te veel geheugen gebruikt?**
-   - Optimaliseer uw code door grote bestanden in segmenten te verwerken en de exportinstellingen nauwkeurig af te stemmen.
-4. **Zijn er licentiekosten verbonden aan het gebruik van Aspose.Slides-functies?**
-   - Ja, na een proefperiode moet u een licentie aanschaffen om toegang te krijgen tot de volledige functies.
-5. **Waar kan ik meer informatie vinden over Aspose.Slides Python-integratie?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) en ondersteuningsforums.
+**Hoe zorg ik ervoor dat inktobjecten altijd verborgen zijn in exports?**  
+Set `pdf_options.ink_options.hide_ink` naar `True`.
+
+**Kan ik ROP-bewerkingen gebruiken zonder dat inktobjecten worden weergegeven?**  
+Nee, ROP-bewerkingen zijn alleen van toepassing bij het weergeven van inktobjecten.
+
+**Wat moet ik doen als mijn PDF-export traag is of te veel geheugen gebruikt?**  
+Optimaliseer uw code door grote bestanden in segmenten te verwerken en de exportinstellingen nauwkeurig af te stemmen.
+
+**Zijn er licentiekosten verbonden aan het gebruik van Aspose.Slides-functies?**  
+Ja, na een proefperiode moet u een licentie aanschaffen om toegang te krijgen tot de volledige functies.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides Python-integratie?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) en ondersteuningsforums.
 
 ## Bronnen
 - **Documentatie**: [Aspose Slides-documentatie](https://reference.aspose.com/slides/python-net/)

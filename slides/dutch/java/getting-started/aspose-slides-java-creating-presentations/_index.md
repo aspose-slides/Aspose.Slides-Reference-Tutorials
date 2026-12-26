@@ -155,20 +155,20 @@ Voor verdere verkenning kunt u zich verdiepen in extra functies, zoals het toevo
 
 ## FAQ-sectie
 
-1. **Hoe voeg ik tekst toe aan een vorm?**
-   - Gebruik de `addTextFrame` op uw vormobject nadat u het hebt gemaakt.
+**Hoe voeg ik tekst toe aan een vorm?**  
+Gebruik de `addTextFrame` op uw vormobject nadat u het hebt gemaakt.
 
-2. **Kan ik de kleur van een autovorm wijzigen?**
-   - Ja, gebruik de `FillFormat` klasse om vulkleuren en patronen aan te passen.
+**Kan ik de kleur van een autovorm wijzigen?**  
+Ja, gebruik de `FillFormat` klasse om vulkleuren en patronen aan te passen.
 
-3. **Wat is het maximale aantal dia's dat in een presentatie wordt ondersteund?**
-   - Aspose.Slides ondersteunt presentaties met duizenden dia's, afhankelijk van de systeembronnen.
+**Wat is het maximale aantal dia's dat in een presentatie wordt ondersteund?**  
+Aspose.Slides ondersteunt presentaties met duizenden dia's, afhankelijk van de systeembronnen.
 
-4. **Hoe ga ik om met licenties voor commerciële projecten?**
-   - Verkrijg een commerciële licentie van de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
+**Hoe ga ik om met licenties voor commerciële projecten?**  
+Verkrijg een commerciële licentie van de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
 
-5. **Kan ik presentaties exporteren naar PDF-formaat?**
-   - Absoluut, gebruik `SaveFormat.Pdf` in uw save-methodeaanroep.
+**Kan ik presentaties exporteren naar PDF-formaat?**  
+Absoluut, gebruik `SaveFormat.Pdf` in uw save-methodeaanroep.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde handleidingen en API-referenties op [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/).

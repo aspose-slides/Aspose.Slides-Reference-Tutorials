@@ -95,16 +95,22 @@ Saat bekerja dengan Aspose.Slides, pertimbangkan tips berikut:
 Dengan mengatur sudut rotasi judul sumbu bagan menggunakan Aspose.Slides untuk .NET, Anda dapat meningkatkan kejelasan dan daya tarik estetika presentasi Anda secara signifikan. Fitur ini hanyalah satu bagian dari opsi penyesuaian canggih yang tersedia dengan Aspose.Slides. Jelajahi lebih lanjut untuk menemukan fitur yang lebih canggih!
 **Langkah Berikutnya**:Coba terapkan solusi ini dalam proyek presentasi Anda berikutnya dan lihat bagaimana solusi ini menyempurnakan penceritaan data Anda.
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan .NET CLI, Package Manager, atau NuGet UI seperti yang ditunjukkan di atas.
-2. **Bisakah saya memutar kedua judul sumbu secara bersamaan?**
-   - Ya, terapkan metode serupa pada judul sumbu horizontal.
-3. **Bagaimana jika bagan saya tidak diperbarui setelah mengubah pengaturan?**
-   - Pastikan Anda menyimpan presentasi Anda dan memeriksa apakah ada kesalahan sintaksis dalam kode Anda.
-4. **Apakah ada batasan seberapa banyak saya dapat memutar judul sumbu?**
-   - Sudut putarannya berkisar antara -180 hingga 180 derajat.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang kustomisasi Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh terperinci.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan .NET CLI, Package Manager, atau NuGet UI seperti yang ditunjukkan di atas.
+
+**Bisakah saya memutar kedua judul sumbu secara bersamaan?**  
+Ya, terapkan metode serupa pada judul sumbu horizontal.
+
+**Bagaimana jika bagan saya tidak diperbarui setelah mengubah pengaturan?**  
+Pastikan Anda menyimpan presentasi Anda dan memeriksa apakah ada kesalahan sintaksis dalam kode Anda.
+
+**Apakah ada batasan seberapa banyak saya dapat memutar judul sumbu?**  
+Sudut putarannya berkisar antara -180 hingga 180 derajat.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang kustomisasi Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh terperinci.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilis Aspose](https://releases.aspose.com/slides/net/)

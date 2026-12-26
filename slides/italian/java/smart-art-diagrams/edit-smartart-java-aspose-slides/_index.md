@@ -190,20 +190,20 @@ Ora hai imparato come caricare, scorrere, modificare e salvare presentazioni con
 
 ## Sezione FAQ
 
-1. **Come gestisco le eccezioni durante il caricamento di una presentazione?**
-   - Utilizzare blocchi try-catch per gestire le eccezioni correlate all'I/O e garantire messaggi di errore appropriati per la risoluzione dei problemi.
+**Come gestisco le eccezioni durante il caricamento di una presentazione?**  
+Utilizzare blocchi try-catch per gestire le eccezioni correlate all'I/O e garantire messaggi di errore appropriati per la risoluzione dei problemi.
 
-2. **Aspose.Slides può modificare altri formati di file oltre a PowerPoint?**
-   - Sì, supporta vari formati come PDF, TIFF e HTML, tra gli altri.
+**Aspose.Slides può modificare altri formati di file oltre a PowerPoint?**  
+Sì, supporta vari formati come PDF, TIFF e HTML, tra gli altri.
 
-3. **Quali sono le opzioni di licenza per Aspose.Slides?**
-   - È possibile iniziare con una licenza di prova gratuita o richiederne una temporanea a scopo di valutazione.
+**Quali sono le opzioni di licenza per Aspose.Slides?**  
+È possibile iniziare con una licenza di prova gratuita o richiederne una temporanea a scopo di valutazione.
 
-4. **Come posso garantire che la mia applicazione funzioni in modo efficiente con presentazioni di grandi dimensioni?**
-   - Utilizzare strutture di loop efficienti ed eliminare prontamente gli oggetti per gestire efficacemente l'utilizzo della memoria.
+**Come posso garantire che la mia applicazione funzioni in modo efficiente con presentazioni di grandi dimensioni?**  
+Utilizzare strutture di loop efficienti ed eliminare prontamente gli oggetti per gestire efficacemente l'utilizzo della memoria.
 
-5. **È possibile integrare Aspose.Slides in un'applicazione Java basata su cloud?**
-   - Sì, configurando la libreria all'interno del codice lato server, puoi sfruttarne le funzionalità negli ambienti cloud.
+**È possibile integrare Aspose.Slides in un'applicazione Java basata su cloud?**  
+Sì, configurando la libreria all'interno del codice lato server, puoi sfruttarne le funzionalità negli ambienti cloud.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)

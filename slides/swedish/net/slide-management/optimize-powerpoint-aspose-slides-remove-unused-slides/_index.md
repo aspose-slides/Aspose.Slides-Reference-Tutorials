@@ -148,20 +148,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt tar bort oanv
 
 ## FAQ-sektion
 
-1. **Vad är masterbilder?**
-   - Masterbilder fungerar som mallar som definierar designen och layouten som används i en PowerPoint-presentation.
+**Vad är masterbilder?**  
+Masterbilder fungerar som mallar som definierar designen och layouten som används i en PowerPoint-presentation.
 
-2. **Hur ansöker jag om en licens för Aspose.Slides?**
-   - Följ stegen som beskrivs i avsnittet "Konfigurera Aspose.Slides för .NET" för att tillämpa din köpta licensfil eller testlicensfil.
+**Hur ansöker jag om en licens för Aspose.Slides?**  
+Följ stegen som beskrivs i avsnittet "Konfigurera Aspose.Slides för .NET" för att tillämpa din köpta licensfil eller testlicensfil.
 
-3. **Kan den här optimeringen förbättra laddningstiderna?**
-   - Ja, att ta bort oanvänt innehåll minskar filstorleken och kan leda till snabbare laddningstider under presentationer.
+**Kan den här optimeringen förbättra laddningstiderna?**  
+Ja, att ta bort oanvänt innehåll minskar filstorleken och kan leda till snabbare laddningstider under presentationer.
 
-4. **Är det säkert att ta bort mallbilder automatiskt?**
-   - Aspose.Slides säkerställer att endast verkligt oanvända sidmallar tas bort, vilket skyddar din presentations integritet.
+**Är det säkert att ta bort mallbilder automatiskt?**  
+Aspose.Slides säkerställer att endast verkligt oanvända sidmallar tas bort, vilket skyddar din presentations integritet.
 
-5. **Hur hanterar jag stora presentationer med många bilder?**
-   - Överväg att dela upp stora presentationer i mindre segment eller optimera stegvis för att hantera resursanvändningen effektivt.
+**Hur hanterar jag stora presentationer med många bilder?**  
+Överväg att dela upp stora presentationer i mindre segment eller optimera stegvis för att hantera resursanvändningen effektivt.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

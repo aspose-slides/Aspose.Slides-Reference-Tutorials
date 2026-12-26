@@ -107,16 +107,22 @@ When using Aspose.Slides for .NET, consider these optimization tips:
 You’ve learned how to add custom notes to PowerPoint slides using Aspose.Slides for .NET. This feature enhances the depth and interactivity of your presentations. Explore other functionalities or integrate them into larger projects.
 **Next Steps**: Implement these features in an existing project or create a new presentation to practice adding custom notes.
 ## FAQ Section (H2)
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library for managing PowerPoint presentations programmatically.
-2. **How do I handle large presentations with Aspose.Slides?**
-   - Optimize by loading only necessary slides or sections and managing resources efficiently.
-3. **Can I customize the style of notes added using Aspose.Slides?**
-   - Yes, you can modify text formatting and layout within the `NotesTextFrame`.
-4. **Is it possible to add notes programmatically without opening PowerPoint?**
-   - Absolutely! Aspose.Slides allows full manipulation of presentations via code.
-5. **How do I resolve licensing issues when using Aspose.Slides?**
-   - Check your license file setup and ensure it's correctly referenced in your application.
+
+**What is Aspose.Slides for .NET?**  
+A powerful library for managing PowerPoint presentations programmatically.
+
+**How do I handle large presentations with Aspose.Slides?**  
+Optimize by loading only necessary slides or sections and managing resources efficiently.
+
+**Can I customize the style of notes added using Aspose.Slides?**  
+Yes, you can modify text formatting and layout within the `NotesTextFrame`.
+
+**Is it possible to add notes programmatically without opening PowerPoint?**  
+Absolutely! Aspose.Slides allows full manipulation of presentations via code.
+
+**How do I resolve licensing issues when using Aspose.Slides?**  
+Check your license file setup and ensure it's correctly referenced in your application.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

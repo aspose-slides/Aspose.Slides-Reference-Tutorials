@@ -156,20 +156,20 @@ Incentivamos você a experimentar implementar essas soluções em seus próprios
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mínima do .NET necessária para o Aspose.Slides?**
-   - A biblioteca suporta o .NET Framework 4.5 ou posterior.
+**Qual é a versão mínima do .NET necessária para o Aspose.Slides?**  
+A biblioteca suporta o .NET Framework 4.5 ou posterior.
 
-2. **Posso definir a visibilidade do rodapé em uma apresentação com vários slides mestres?**
-   - Sim, itere em cada slide mestre para aplicar as configurações individualmente.
+**Posso definir a visibilidade do rodapé em uma apresentação com vários slides mestres?**  
+Sim, itere em cada slide mestre para aplicar as configurações individualmente.
 
-3. **Como lidar com apresentações sem um slide mestre?**
-   - Você pode criar um usando `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Como lidar com apresentações sem um slide mestre?**  
+Você pode criar um usando `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **E se o texto do meu rodapé não estiver visível depois de definir a visibilidade?**
-   - Certifique-se de que o conteúdo do rodapé esteja definido corretamente em cada slide mestre e de layout.
+**E se o texto do meu rodapé não estiver visível depois de definir a visibilidade?**  
+Certifique-se de que o conteúdo do rodapé esteja definido corretamente em cada slide mestre e de layout.
 
-5. **Existe uma maneira de testar o Aspose.Slides sem comprar imediatamente?**
-   - Sim, comece com um teste gratuito ou solicite uma licença temporária para fins de avaliação.
+**Existe uma maneira de testar o Aspose.Slides sem comprar imediatamente?**  
+Sim, comece com um teste gratuito ou solicite uma licença temporária para fins de avaliação.
 
 ## Recursos
 

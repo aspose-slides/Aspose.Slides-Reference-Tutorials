@@ -160,20 +160,20 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Fedezz fel további funk
 
 ## GYIK szekció
 
-1. **Konvertálhatok PPTX fájlokat közvetlenül SWF-be?**
-   - Igen, az Aspose.Slides támogatja a PPTX és más formátumok zökkenőmentes SWF formátumba konvertálását.
+**Konvertálhatok PPTX fájlokat közvetlenül SWF-be?**  
+Igen, az Aspose.Slides támogatja a PPTX és más formátumok zökkenőmentes SWF formátumba konvertálását.
 
-2. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**
-   - Győződjön meg róla, hogy a .NET telepítve van a gépén az Aspose.Slides hatékony használatához.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Győződjön meg róla, hogy a .NET telepítve van a gépén az Aspose.Slides hatékony használatához.
 
-3. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Ellenőrizd a fájl elérési útját, győződj meg róla, hogy minden szükséges csomag telepítve van, és a hibákra vonatkozó megoldásokért tekintsd meg az Aspose dokumentációját.
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizd a fájl elérési útját, győződj meg róla, hogy minden szükséges csomag telepítve van, és a hibákra vonatkozó megoldásokért tekintsd meg az Aspose dokumentációját.
 
-4. **Testreszabhatom az SWF-megjelenítő funkcióit?**
-   - Bár korlátozott testreszabás lehetséges a `SwfOptions`a kiterjedt módosításokhoz konvertálás utáni szerkesztőeszközökre van szükség.
+**Testreszabhatom az SWF-megjelenítő funkcióit?**  
+Bár korlátozott testreszabás lehetséges a `SwfOptions`a kiterjedt módosításokhoz konvertálás utáni szerkesztőeszközökre van szükség.
 
-5. **Van ingyenes verziója az Aspose.Slides-nak?**
-   - Ingyenes próbaverzió és ideiglenes licenc tesztelési célokra elérhető a következő címen: [Aspose](https://releases.aspose.com/slides/net/).
+**Van ingyenes verziója az Aspose.Slides-nak?**  
+Ingyenes próbaverzió és ideiglenes licenc tesztelési célokra elérhető a következő címen: [Aspose](https://releases.aspose.com/slides/net/).
 
 ## Erőforrás
 

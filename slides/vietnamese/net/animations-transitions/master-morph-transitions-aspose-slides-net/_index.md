@@ -149,16 +149,21 @@ Bây giờ bạn đã thành thạo việc thiết lập chuyển đổi kiểu 
 Sẵn sàng thử chưa? Hãy áp dụng những thay đổi này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Chuyển đổi Morph trong PowerPoint là gì?**
-   - Một chuyển tiếp giúp làm chuyển động mượt mà các thành phần từ slide này sang slide khác dựa trên các tiêu chí cụ thể như từ ngữ hoặc hình dạng.
-2. **Làm thế nào để áp dụng hiệu ứng chuyển tiếp cho nhiều slide?**
-   - Lặp lại từng slide và thiết lập loại chuyển tiếp riêng lẻ bằng các đoạn mã tương tự được cung cấp ở trên.
-3. **Aspose.Slides có thể xử lý các loại tệp PowerPoint khác không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF và xuất hình ảnh.
-4. **Sử dụng Aspose.Slides cho .NET có mất phí không?**
-   - Có bản dùng thử miễn phí, nhưng cần phải mua giấy phép để sử dụng lâu dài.
-5. **Làm thế nào để khắc phục lỗi với Aspose.Slides?**
-   - Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để biết các vấn đề phổ biến và giải pháp hoặc tham khảo tài liệu.
+
+**Chuyển đổi Morph trong PowerPoint là gì?**  
+Một chuyển tiếp giúp làm chuyển động mượt mà các thành phần từ slide này sang slide khác dựa trên các tiêu chí cụ thể như từ ngữ hoặc hình dạng.
+
+**Làm thế nào để áp dụng hiệu ứng chuyển tiếp cho nhiều slide?**  
+Lặp lại từng slide và thiết lập loại chuyển tiếp riêng lẻ bằng các đoạn mã tương tự được cung cấp ở trên.
+
+**Aspose.Slides có thể xử lý các loại tệp PowerPoint khác không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF và xuất hình ảnh.
+
+**Sử dụng Aspose.Slides cho .NET có mất phí không?**  
+Có bản dùng thử miễn phí, nhưng cần phải mua giấy phép để sử dụng lâu dài.
+
+**Làm thế nào để khắc phục lỗi với Aspose.Slides?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để biết các vấn đề phổ biến và giải pháp hoặc tham khảo tài liệu.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/slides/net/

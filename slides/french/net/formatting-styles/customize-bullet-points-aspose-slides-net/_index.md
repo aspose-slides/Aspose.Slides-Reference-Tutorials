@@ -184,20 +184,20 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante pour manipuler des présentations PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante pour manipuler des présentations PowerPoint par programmation.
 
-2. **Comment obtenir une licence pour Aspose.Slides ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour acheter ou obtenir une licence d'essai temporaire.
+**Comment obtenir une licence pour Aspose.Slides ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour acheter ou obtenir une licence d'essai temporaire.
 
-3. **Puis-je modifier les styles de puces en temps réel pendant une présentation ?**
-   - Bien que les modifications dynamiques nécessitent une configuration spécifique, vous pouvez préparer à l'avance des diapositives avec des styles variés à l'aide de cette fonctionnalité.
+**Puis-je modifier les styles de puces en temps réel pendant une présentation ?**  
+Bien que les modifications dynamiques nécessitent une configuration spécifique, vous pouvez préparer à l'avance des diapositives avec des styles variés à l'aide de cette fonctionnalité.
 
-4. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Il prend en charge divers formats tels que PPTX, PDF, etc. ; reportez-vous à [Documentation Aspose](https://reference.aspose.com/slides/net/) pour plus de détails.
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Il prend en charge divers formats tels que PPTX, PDF, etc. ; reportez-vous à [Documentation Aspose](https://reference.aspose.com/slides/net/) pour plus de détails.
 
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour obtenir l'aide d'autres développeurs et du personnel d'Aspose.
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour obtenir l'aide d'autres développeurs et du personnel d'Aspose.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -146,16 +146,21 @@ Ezen technikák elsajátításával jelentősen javíthatod prezentációid vizu
 - Fedezze fel az integrációs lehetőségeket, például a prezentációk generálásának automatizálását webes alkalmazásokon belül.
 
 ## GYIK szekció
-1. **Melyek a támogatott egyéni betűtípusfájl-típusok?**
-   - Az Aspose.Slides többek között a TrueType (.ttf) és az OpenType (.otf) betűtípusokat is támogatja.
-2. **Hogyan oldhatom meg a betűtípusok hibáit, amelyek nem jelennek meg megfelelően a bemutatómban?**
-   - Győződjön meg arról, hogy a betűtípusfájlok elérhetők és kompatibilisek; ellenőrizze a helyes elérési utat.
-3. **Használhatom ezt a módszert egyéni betűtípusok egyszerre több prezentációra történő alkalmazására?**
-   - Igen, haladjon végig a megadott könyvtárban található prezentációs fájlok gyűjteményén.
-4. **Mi a legjobb módja a betűtípus-licencek kezelésének az Aspose.Slides-ban?**
-   - Rendszeresen ellenőrizze és szükség szerint újítsa meg licencét; a részletekért tekintse meg az Aspose licencelési dokumentációját.
-5. **Hogyan optimalizálhatom a teljesítményt nagyszámú egyéni betűtípus használata esetén?**
-   - Korlátozza az egyidejűleg betöltött betűtípusok számát, és használat után törölje a gyorsítótárakat a hatékonyság növelése érdekében.
+
+**Melyek a támogatott egyéni betűtípusfájl-típusok?**  
+Az Aspose.Slides többek között a TrueType (.ttf) és az OpenType (.otf) betűtípusokat is támogatja.
+
+**Hogyan oldhatom meg a betűtípusok hibáit, amelyek nem jelennek meg megfelelően a bemutatómban?**  
+Győződjön meg arról, hogy a betűtípusfájlok elérhetők és kompatibilisek; ellenőrizze a helyes elérési utat.
+
+**Használhatom ezt a módszert egyéni betűtípusok egyszerre több prezentációra történő alkalmazására?**  
+Igen, haladjon végig a megadott könyvtárban található prezentációs fájlok gyűjteményén.
+
+**Mi a legjobb módja a betűtípus-licencek kezelésének az Aspose.Slides-ban?**  
+Rendszeresen ellenőrizze és szükség szerint újítsa meg licencét; a részletekért tekintse meg az Aspose licencelési dokumentációját.
+
+**Hogyan optimalizálhatom a teljesítményt nagyszámú egyéni betűtípus használata esetén?**  
+Korlátozza az egyidejűleg betöltött betűtípusok számát, és használat után törölje a gyorsítótárakat a hatékonyság növelése érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

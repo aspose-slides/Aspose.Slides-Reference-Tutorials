@@ -131,20 +131,20 @@ import aspose.slides as slides
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個允許使用 Python 以程式設計方式操作 PowerPoint 文件的函式庫。
+**什麼是 Aspose.Slides for Python？**  
+一個允許使用 Python 以程式設計方式操作 PowerPoint 文件的函式庫。
 
-2. **如何安裝 Aspose.Slides？**
-   - 透過 pip 安裝： `pip install aspose。slides`.
+**如何安裝 Aspose.Slides？**  
+透過 pip 安裝： `pip install aspose。slides`.
 
-3. **我可以在不購買 Aspose.Slides 的情況下使用此功能嗎？**
-   - 是的，先免費試用一下，測試一下功能。
+**我可以在不購買 Aspose.Slides 的情況下使用此功能嗎？**  
+是的，先免費試用一下，測試一下功能。
 
-4. **PowerPoint 中的斜面屬性是什麼？**
-   - 它們透過修改形狀邊緣來增加深度和紋理。
+**PowerPoint 中的斜面屬性是什麼？**  
+它們透過修改形狀邊緣來增加深度和紋理。
 
-5. **如何處理多張投影片或形狀？**
-   - 使用循環來迭代簡報文件中的投影片和形狀。
+**如何處理多張投影片或形狀？**  
+使用循環來迭代簡報文件中的投影片和形狀。
 
 ## 資源
 - **文件**： [Aspose.Slides Python文檔](https://reference.aspose.com/slides/python-net/)

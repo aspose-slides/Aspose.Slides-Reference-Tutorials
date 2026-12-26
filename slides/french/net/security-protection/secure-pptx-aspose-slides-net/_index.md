@@ -142,16 +142,21 @@ Dans une prochaine étape, envisagez d’explorer les fonctionnalités avancées
 **Appel à l'action**:Implémentez ces mesures de sécurité dans vos projets actuels dès aujourd’hui et observez la différence que cela fait !
 
 ## Section FAQ
-1. **Comment mettre à jour une présentation existante avec un mot de passe ?**
-   - Chargez la présentation à l'aide d'Aspose.Slides, appliquez le `Encrypt` méthode, puis enregistrez-la.
-2. **Puis-je supprimer la protection par mot de passe des propriétés du document ?**
-   - Oui, utilisez le `DecryptDocumentProperties` méthode pour supprimer la protection par mot de passe.
-3. **Quels sont les problèmes courants lors de l’enregistrement de présentations ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les autorisations sont définies pour l’écriture des fichiers.
-4. **Aspose.Slides est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge plusieurs frameworks .NET, notamment .NET Core et .NET 5+.
-5. **Comment résoudre les erreurs de cryptage dans mes présentations ?**
-   - Vérifiez que le mot de passe est correct et qu’il n’y a pas de fautes de frappe ou de problèmes de syntaxe dans votre code.
+
+**Comment mettre à jour une présentation existante avec un mot de passe ?**  
+Chargez la présentation à l'aide d'Aspose.Slides, appliquez le `Encrypt` méthode, puis enregistrez-la.
+
+**Puis-je supprimer la protection par mot de passe des propriétés du document ?**  
+Oui, utilisez le `DecryptDocumentProperties` méthode pour supprimer la protection par mot de passe.
+
+**Quels sont les problèmes courants lors de l’enregistrement de présentations ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les autorisations sont définies pour l’écriture des fichiers.
+
+**Aspose.Slides est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge plusieurs frameworks .NET, notamment .NET Core et .NET 5+.
+
+**Comment résoudre les erreurs de cryptage dans mes présentations ?**  
+Vérifiez que le mot de passe est correct et qu’il n’y a pas de fautes de frappe ou de problèmes de syntaxe dans votre code.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)

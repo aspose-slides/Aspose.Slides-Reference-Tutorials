@@ -124,20 +124,20 @@ Siap untuk menerapkannya? Cobalah terapkan solusinya hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi berkas PowerPoint dalam Python, mendukung berbagai format termasuk PPT dan PPTX.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi berkas PowerPoint dalam Python, mendukung berbagai format termasuk PPT dan PPTX.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan perintah pip: `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan perintah pip: `pip install aspose.slides`.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Dapatkan uji coba gratis atau lisensi sementara untuk membuka fitur lengkap.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Dapatkan uji coba gratis atau lisensi sementara untuk membuka fitur lengkap.
 
-4. **Apa saja masalah umum saat mendeteksi format PPT95?**
-   - Jalur berkas yang salah dan lisensi yang tidak diterapkan dapat menyebabkan kesalahan.
+**Apa saja masalah umum saat mendeteksi format PPT95?**  
+Jalur berkas yang salah dan lisensi yang tidak diterapkan dapat menyebabkan kesalahan.
 
-5. **Bagaimana cara saya menangani kinerja dengan presentasi besar?**
-   - Optimalkan penggunaan memori dengan memproses file dalam kelompok yang lebih kecil dan mengelola sumber daya secara efisien.
+**Bagaimana cara saya menangani kinerja dengan presentasi besar?**  
+Optimalkan penggunaan memori dengan memproses file dalam kelompok yang lebih kecil dan mengelola sumber daya secara efisien.
 
 ## Sumber daya
 

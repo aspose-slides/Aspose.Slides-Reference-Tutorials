@@ -176,20 +176,20 @@ Parabéns! Você aprendeu a criar formas em estilo de esboço no PowerPoint usan
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Java na minha máquina?**
-   - Adicione-o como uma dependência do Maven ou Gradle, ou baixe o JAR da página de lançamentos.
+**Como instalo o Aspose.Slides para Java na minha máquina?**  
+Adicione-o como uma dependência do Maven ou Gradle, ou baixe o JAR da página de lançamentos.
 
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, comece com um teste gratuito para testar seus recursos antes de decidir comprar uma licença.
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, comece com um teste gratuito para testar seus recursos antes de decidir comprar uma licença.
 
-3. **Quais efeitos de esboço estão disponíveis no Aspose.Slides?**
-   - Os efeitos de esboço incluem estilos como rabiscos e linhas desenhadas à mão para dar um toque criativo às formas.
+**Quais efeitos de esboço estão disponíveis no Aspose.Slides?**  
+Os efeitos de esboço incluem estilos como rabiscos e linhas desenhadas à mão para dar um toque criativo às formas.
 
-4. **Como faço para exportar slides como imagens?**
-   - Use o `getImage` método em um `ISlide` objeto com dimensões especificadas e salve-o usando o formato de imagem desejado.
+**Como faço para exportar slides como imagens?**  
+Use o `getImage` método em um `ISlide` objeto com dimensões especificadas e salve-o usando o formato de imagem desejado.
 
-5. **Quais são os problemas comuns ao trabalhar com o Aspose.Slides para Java?**
-   - Problemas comuns incluem erros de validação de licença e vazamentos de memória; garanta o descarte correto de objetos para gerenciar recursos com eficiência.
+**Quais são os problemas comuns ao trabalhar com o Aspose.Slides para Java?**  
+Problemas comuns incluem erros de validação de licença e vazamentos de memória; garanta o descarte correto de objetos para gerenciar recursos com eficiência.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).

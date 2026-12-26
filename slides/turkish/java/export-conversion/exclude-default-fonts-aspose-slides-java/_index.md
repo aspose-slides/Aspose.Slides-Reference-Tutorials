@@ -101,16 +101,22 @@ Becerilerinizi daha da geliştirmek için Aspose.Slides'ın diğer özelliklerin
 **Sonraki Adımlar:**
 Farklı yazı tipi hariç tutmalarını deneyin ve bunların nihai HTML çıktısını nasıl etkilediğini görün. Belge dönüştürme süreçlerini kolaylaştırmak için bu teknikleri otomatik iş akışlarına entegre etmeyi düşünün.
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında sunumları düzenlemek için güçlü bir kütüphane.
-2. **Uzun süreli kullanım için lisans nasıl alınır?**
-   - Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) Lisanslama seçeneklerini satın almak veya sorgulamak için.
-3. **Birden fazla yazı tipini aynı anda hariç tutabilir miyim?**
-   - Evet, hariç tutmak istediğiniz tüm yazı tipi adlarını ekleyin `fontNameExcludeList` sıralamak.
-4. **HTML çıktımda eksik fontlar varsa ne yapmalıyım?**
-   - Özel HTML denetleyicinizin doğru şekilde yapılandırıldığından ve yolların doğru şekilde ayarlandığından emin olun.
-5. **Yazı tiplerini hariç tutmanın performans üzerinde etkileri var mı?**
-   - Büyük font kütüphaneleri performansı etkileyebilir; Aspose'un bellek yönetimi özelliklerini kullanarak gerektiği gibi optimize edin.
+
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında sunumları düzenlemek için güçlü bir kütüphane.
+
+**Uzun süreli kullanım için lisans nasıl alınır?**  
+Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) Lisanslama seçeneklerini satın almak veya sorgulamak için.
+
+**Birden fazla yazı tipini aynı anda hariç tutabilir miyim?**  
+Evet, hariç tutmak istediğiniz tüm yazı tipi adlarını ekleyin `fontNameExcludeList` sıralamak.
+
+**HTML çıktımda eksik fontlar varsa ne yapmalıyım?**  
+Özel HTML denetleyicinizin doğru şekilde yapılandırıldığından ve yolların doğru şekilde ayarlandığından emin olun.
+
+**Yazı tiplerini hariç tutmanın performans üzerinde etkileri var mı?**  
+Büyük font kütüphaneleri performansı etkileyebilir; Aspose'un bellek yönetimi özelliklerini kullanarak gerektiği gibi optimize edin.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)
 - [Kütüphaneyi İndir](https://releases.aspose.com/slides/java/)

@@ -88,16 +88,22 @@ Aspose.Slides for Python kullanarak bir SmartArt şekli oluşturmayı öğrendin
 Slaytlarınızı geliştirmeye hazır mısınız? Bugünden itibaren ilgi çekici sunumlar oluşturmaya başlayın!
 ## SSS Bölümü
 ### Python için Aspose.Slides Kullanımıyla İlgili Genel Sorular
-1. **Aspose.Slides'ı sistemime nasıl kurarım?**
-   - Pip komutunu kullanın: `pip install aspose.slides`.
-2. **Aspose.Slides'ta kullanılabilen bazı yaygın SmartArt düzenleri nelerdir?**
-   - Popüler olanlar arasında Temel Blok Listesi, İşlem Akışı ve Hiyerarşi bulunur.
-3. **Bu kütüphaneyle mevcut PowerPoint dosyalarında değişiklik yapabilir miyim?**
-   - Evet, Aspose.Slides'ı kullanarak sunuları açabilir, düzenleyebilir ve kaydedebilirsiniz.
-4. **Kurulumum başarısız olursa ne yapmalıyım?**
-   - Python ortam uyumluluğunu kontrol edin ve pip'in güncel olduğundan emin olun.
-5. **Genişletilmiş özellikler için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) başvurmak.
+
+**Aspose.Slides'ı sistemime nasıl kurarım?**  
+Pip komutunu kullanın: `pip install aspose.slides`.
+
+**Aspose.Slides'ta kullanılabilen bazı yaygın SmartArt düzenleri nelerdir?**  
+Popüler olanlar arasında Temel Blok Listesi, İşlem Akışı ve Hiyerarşi bulunur.
+
+**Bu kütüphaneyle mevcut PowerPoint dosyalarında değişiklik yapabilir miyim?**  
+Evet, Aspose.Slides'ı kullanarak sunuları açabilir, düzenleyebilir ve kaydedebilirsiniz.
+
+**Kurulumum başarısız olursa ne yapmalıyım?**  
+Python ortam uyumluluğunu kontrol edin ve pip'in güncel olduğundan emin olun.
+
+**Genişletilmiş özellikler için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) başvurmak.
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
 - **Aspose.Slides'ı indirin**: En son sürüme şu adresten erişin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).

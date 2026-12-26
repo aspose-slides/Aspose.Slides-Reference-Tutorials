@@ -146,16 +146,21 @@ Xin chúc mừng! Bây giờ bạn đã biết cách tạo và tùy chỉnh bả
 - Hãy thử tích hợp Aspose.Slides vào một dự án hoặc ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thay đổi kiểu bảng một cách linh hoạt không?**
-   - Có, bạn có thể sửa đổi thuộc tính bảng trong mã trước khi lưu bản trình bày.
-2. **Có thể hợp nhất nhiều hơn hai ô không?**
-   - Hoàn toàn. Điều chỉnh các chỉ số trong `MergeCells` cho phạm vi rộng hơn.
-3. **Tôi phải làm sao nếu gặp lỗi thời gian chạy với Aspose.Slides?**
-   - Đảm bảo tất cả các phụ thuộc được cài đặt đúng và kiểm tra [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để tìm giải pháp.
-4. **Làm thế nào để định dạng văn bản trong các ô của bảng?**
-   - Sử dụng `TextFrame` thuộc tính của ô để áp dụng kiểu phông chữ, kích thước và màu sắc.
-5. **Có giới hạn về kích thước bảng với Aspose.Slides không?**
-   - Mặc dù Aspose.Slides xử lý tốt các bài thuyết trình lớn, hãy luôn kiểm tra hiệu suất với các tập dữ liệu cụ thể của bạn.
+
+**Tôi có thể thay đổi kiểu bảng một cách linh hoạt không?**  
+Có, bạn có thể sửa đổi thuộc tính bảng trong mã trước khi lưu bản trình bày.
+
+**Có thể hợp nhất nhiều hơn hai ô không?**  
+Hoàn toàn. Điều chỉnh các chỉ số trong `MergeCells` cho phạm vi rộng hơn.
+
+**Tôi phải làm sao nếu gặp lỗi thời gian chạy với Aspose.Slides?**  
+Đảm bảo tất cả các phụ thuộc được cài đặt đúng và kiểm tra [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để tìm giải pháp.
+
+**Làm thế nào để định dạng văn bản trong các ô của bảng?**  
+Sử dụng `TextFrame` thuộc tính của ô để áp dụng kiểu phông chữ, kích thước và màu sắc.
+
+**Có giới hạn về kích thước bảng với Aspose.Slides không?**  
+Mặc dù Aspose.Slides xử lý tốt các bài thuyết trình lớn, hãy luôn kiểm tra hiệu suất với các tập dữ liệu cụ thể của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

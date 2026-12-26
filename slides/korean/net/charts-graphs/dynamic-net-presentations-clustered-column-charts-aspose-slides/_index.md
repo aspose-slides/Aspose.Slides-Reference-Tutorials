@@ -181,9 +181,11 @@ Aspose.Slides를 사용할 때 최적의 성능을 얻으려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - .NET 프레임워크 내에서 프로그래밍 방식으로 프레젠테이션을 만들고 조작할 수 있는 강력한 라이브러리입니다.
-2. **내 프로젝트에 Aspose.Slides를 어떻게 설치하나요?**
-   - 설치 섹션에 자세히 설명된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하여 프로젝트에 패키지를 추가합니다.
-3. **Aspose.Slides를 상업용으로 사용할 수 있나요?**
-   - 네, 상업적 사용을 위한 라이센스를 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/slide).
+**Aspose.Slides for .NET이란 무엇인가요?**  
+.NET 프레임워크 내에서 프로그래밍 방식으로 프레젠테이션을 만들고 조작할 수 있는 강력한 라이브러리입니다.
+
+**내 프로젝트에 Aspose.Slides를 어떻게 설치하나요?**  
+설치 섹션에 자세히 설명된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하여 프로젝트에 패키지를 추가합니다.
+
+**Aspose.Slides를 상업용으로 사용할 수 있나요?**  
+네, 상업적 사용을 위한 라이센스를 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/slide).

@@ -158,16 +158,21 @@ I den här handledningen har vi utforskat hur man skapar och konfigurerar diagra
 **Nästa steg:** Försök att implementera dessa koncept i ett verkligt projekt för att stärka din förståelse.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` att enkelt ladda ner och installera det.
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller ansöka om en tillfällig licens.
-3. **Är det möjligt att anpassa diagramdataetiketter ytterligare?**
-   - Absolut! Du kan utforska fler formateringsalternativ som tillhandahålls av bibliotekets API.
-4. **Vilka är några vanliga problem när man skapar diagram?**
-   - Se till att alla datapunkter är korrekt formaterade och länkade till rätt serie.
-5. **Hur integrerar jag Aspose.Slides med andra system?**
-   - Använd dess omfattande API för sömlös integration i dina befintliga Python-projekt.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` att enkelt ladda ner och installera det.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller ansöka om en tillfällig licens.
+
+**Är det möjligt att anpassa diagramdataetiketter ytterligare?**  
+Absolut! Du kan utforska fler formateringsalternativ som tillhandahålls av bibliotekets API.
+
+**Vilka är några vanliga problem när man skapar diagram?**  
+Se till att alla datapunkter är korrekt formaterade och länkade till rätt serie.
+
+**Hur integrerar jag Aspose.Slides med andra system?**  
+Använd dess omfattande API för sömlös integration i dina befintliga Python-projekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

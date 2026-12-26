@@ -140,16 +140,20 @@ Aby kontynuować eksplorację, rozważ eksperymentowanie z różnymi ustawieniam
 
 ## Sekcja FAQ
 
-1. **Jak ustawić wiele uprawnień dla pliku PDF?**
-   - Połącz uprawnienia za pomocą operatora bitowego OR, jak pokazano w samouczku.
-2. **Czy mogę zmienić hasło po jego ustawieniu?**
-   - Tak, możesz ponownie skonfigurować `PdfOptions` i zapisz ponownie podając nowe hasło.
-3. **Co się stanie, jeśli nie usunę obiektu Prezentacja?**
-   - Może to doprowadzić do wycieków pamięci, dlatego zawsze używaj bloku try-finally w celu oczyszczenia zasobów.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami Java?**
-   - Zaleca się używanie Javy 8 lub nowszej, ale w celu zapewnienia kompatybilności należy zapoznać się z oficjalną dokumentacją.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Jak ustawić wiele uprawnień dla pliku PDF?**  
+Połącz uprawnienia za pomocą operatora bitowego OR, jak pokazano w samouczku.
+
+**Czy mogę zmienić hasło po jego ustawieniu?**  
+Tak, możesz ponownie skonfigurować `PdfOptions` i zapisz ponownie podając nowe hasło.
+
+**Co się stanie, jeśli nie usunę obiektu Prezentacja?**  
+Może to doprowadzić do wycieków pamięci, dlatego zawsze używaj bloku try-finally w celu oczyszczenia zasobów.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami Java?**  
+Zaleca się używanie Javy 8 lub nowszej, ale w celu zapewnienia kompatybilności należy zapoznać się z oficjalną dokumentacją.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

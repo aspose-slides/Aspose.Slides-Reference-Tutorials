@@ -125,16 +125,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak dynamicznie dostosowywać rozmiar
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Wdrażaj te techniki w swoich projektach i zobacz, jak przekształcają one Twoje opowiadanie historii danych!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Kompleksowa biblioteka dla platformy .NET umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
-2. **Jak zmienić rozmiary bąbelków na podstawie innej właściwości danych?**
-   - Użyj `BubbleSizeRepresentationType` przełączać się między `Width`, `Height`, Lub `Volume`.
-3. **Czy Aspose.Slides obsługuje duże zbiory danych w wykresach?**
-   - Tak, ale należy zadbać o efektywne zarządzanie pamięcią i rozważyć techniki optymalizacji wydajności.
-4. **Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna. Aby korzystać z usługi dłużej, należy zakupić licencję.
-5. **Gdzie mogę znaleźć więcej materiałów na temat dostosowywania wykresów?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i przejrzyj fora społecznościowe, aby znaleźć porady i wsparcie.
+
+**Czym jest Aspose.Slides?**  
+Kompleksowa biblioteka dla platformy .NET umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+
+**Jak zmienić rozmiary bąbelków na podstawie innej właściwości danych?**  
+Użyj `BubbleSizeRepresentationType` przełączać się między `Width`, `Height`, Lub `Volume`.
+
+**Czy Aspose.Slides obsługuje duże zbiory danych w wykresach?**  
+Tak, ale należy zadbać o efektywne zarządzanie pamięcią i rozważyć techniki optymalizacji wydajności.
+
+**Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna. Aby korzystać z usługi dłużej, należy zakupić licencję.
+
+**Gdzie mogę znaleźć więcej materiałów na temat dostosowywania wykresów?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i przejrzyj fora społecznościowe, aby znaleźć porady i wsparcie.
 
 ## Zasoby
 - **Dokumentacja**: [Dowiedz się więcej tutaj](https://reference.aspose.com/slides/net/)

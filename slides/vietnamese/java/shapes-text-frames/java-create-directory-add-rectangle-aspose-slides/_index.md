@@ -172,16 +172,20 @@ Sẵn sàng để thử nó? Hãy xem tài liệu tại [Tài liệu Aspose](htt
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình trong Java.
-2. **Tôi phải xử lý lỗi như thế nào khi tạo thư mục?**
-   - Kiểm tra giá trị trả về của `mkdirs()` và triển khai logic xử lý lỗi khi cần thiết.
-3. **Tôi có thể thêm các hình dạng khác ngoài hình chữ nhật không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình tròn, đường thẳng, v.v.
-4. **Có cần giấy phép để sử dụng Aspose.Slides cho Java không?**
-   - Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng chính thức mà không có giới hạn.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và khám phá diễn đàn hỗ trợ của họ để được trợ giúp thêm.
+**Aspose.Slides for Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình trong Java.
+
+**Tôi phải xử lý lỗi như thế nào khi tạo thư mục?**  
+Kiểm tra giá trị trả về của `mkdirs()` và triển khai logic xử lý lỗi khi cần thiết.
+
+**Tôi có thể thêm các hình dạng khác ngoài hình chữ nhật không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình tròn, đường thẳng, v.v.
+
+**Có cần giấy phép để sử dụng Aspose.Slides cho Java không?**  
+Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng chính thức mà không có giới hạn.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và khám phá diễn đàn hỗ trợ của họ để được trợ giúp thêm.
 
 ## Tài nguyên
 

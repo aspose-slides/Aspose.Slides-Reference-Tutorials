@@ -176,20 +176,20 @@ Grattis! Du har lärt dig hur man skapar skissliknande former i PowerPoint med h
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Java på min dator?**
-   - Lägg till det som ett Maven- eller Gradle-beroende, eller ladda ner JAR-filen från deras versionssida.
+**Hur installerar jag Aspose.Slides för Java på min dator?**  
+Lägg till det som ett Maven- eller Gradle-beroende, eller ladda ner JAR-filen från deras versionssida.
 
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, börja med en gratis provperiod för att testa dess funktioner innan du bestämmer dig för att köpa en licens.
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, börja med en gratis provperiod för att testa dess funktioner innan du bestämmer dig för att köpa en licens.
 
-3. **Vilka skisseffekter finns tillgängliga i Aspose.Slides?**
-   - Skisseffekter inkluderar stilar som klotter och handritade linjer för kreativ stil på former.
+**Vilka skisseffekter finns tillgängliga i Aspose.Slides?**  
+Skisseffekter inkluderar stilar som klotter och handritade linjer för kreativ stil på former.
 
-4. **Hur exporterar jag bilder?**
-   - Använd `getImage` metod på en `ISlide` objekt med angivna dimensioner och spara det sedan med önskat bildformat.
+**Hur exporterar jag bilder?**  
+Använd `getImage` metod på en `ISlide` objekt med angivna dimensioner och spara det sedan med önskat bildformat.
 
-5. **Vilka är vanliga problem när man arbetar med Aspose.Slides för Java?**
-   - Vanliga problem inkluderar licensvalideringsfel och minnesläckor; säkerställ korrekt kassering av objekt för att hantera resurser effektivt.
+**Vilka är vanliga problem när man arbetar med Aspose.Slides för Java?**  
+Vanliga problem inkluderar licensvalideringsfel och minnesläckor; säkerställ korrekt kassering av objekt för att hantera resurser effektivt.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).

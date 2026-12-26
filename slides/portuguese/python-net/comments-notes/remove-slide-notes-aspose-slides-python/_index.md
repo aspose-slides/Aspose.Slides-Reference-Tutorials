@@ -114,16 +114,20 @@ Como próximos passos, explore mais recursos do Aspose.Slides ou integre-o em sc
 
 ## Seção de perguntas frequentes
 
-1. **Posso remover notas de vários slides de uma só vez?**
-   - Sim, itere por todos os slides e aplique `remove_notes_slide` para cada um.
-2. **Como lidar com arquivos grandes do PowerPoint de forma eficiente?**
-   - Otimize o uso da memória e divida as tarefas em partes menores.
-3. **Existe uma maneira de automatizar a remoção de notas em várias apresentações?**
-   - Automatize com scripts Python que processam diretórios de arquivos em modo de lote.
-4. **Quais são algumas práticas recomendadas para gerenciar licenças do Aspose.Slides?**
-   - Renove ou atualize sua licença regularmente se estiver usando a versão paga.
-5. **Posso reverter alterações após remover notas?**
-   - Salve cópias originais antes de fazer modificações, pois as alterações são permanentes depois de salvas.
+**Posso remover notas de vários slides de uma só vez?**  
+Sim, itere por todos os slides e aplique `remove_notes_slide` para cada um.
+
+**Como lidar com arquivos grandes do PowerPoint de forma eficiente?**  
+Otimize o uso da memória e divida as tarefas em partes menores.
+
+**Existe uma maneira de automatizar a remoção de notas em várias apresentações?**  
+Automatize com scripts Python que processam diretórios de arquivos em modo de lote.
+
+**Quais são algumas práticas recomendadas para gerenciar licenças do Aspose.Slides?**  
+Renove ou atualize sua licença regularmente se estiver usando a versão paga.
+
+**Posso reverter alterações após remover notas?**  
+Salve cópias originais antes de fazer modificações, pois as alterações são permanentes depois de salvas.
 
 ## Recursos
 

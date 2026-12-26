@@ -160,16 +160,21 @@ Most már rendelkezik a szükséges tudással ahhoz, hogy professzionális preze
 Mi a következő lépés? Próbálja meg kibővíteni ezt a funkciót összetettebb diaelrendezések hozzáadásával vagy felhasználói bevitel integrálásával a dinamikus tartalomkészítés érdekében.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációs fájlokat?**
-   - Használjon memóriakezelési technikákat, például objektumeldobást a teljesítmény optimalizálása érdekében.
-2. **Testreszabhatom a diák megjelenését?**
-   - Igen, további formázási lehetőségeket az Aspose.Slides dokumentációjában találsz.
-3. **Lehetséges prezentációkat más formátumokba exportálni?**
-   - Feltétlenül! Nézd meg [Aspose.Slides exportálási beállításai](https://reference.aspose.com/slides/net/).
-4. **Hol találok további példákat és oktatóanyagokat?**
-   - Látogassa meg az Aspose dokumentációját a következő címen: [Dokumentáció](https://reference.aspose.com/slides/net/).
-5. **Mi van, ha hibát tapasztalok egy prezentáció mentése közben?**
-   - Győződjön meg arról, hogy a dokumentumkönyvtár megfelelően van beállítva és írható.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációs fájlokat?**  
+Használjon memóriakezelési technikákat, például objektumeldobást a teljesítmény optimalizálása érdekében.
+
+**Testreszabhatom a diák megjelenését?**  
+Igen, további formázási lehetőségeket az Aspose.Slides dokumentációjában találsz.
+
+**Lehetséges prezentációkat más formátumokba exportálni?**  
+Feltétlenül! Nézd meg [Aspose.Slides exportálási beállításai](https://reference.aspose.com/slides/net/).
+
+**Hol találok további példákat és oktatóanyagokat?**  
+Látogassa meg az Aspose dokumentációját a következő címen: [Dokumentáció](https://reference.aspose.com/slides/net/).
+
+**Mi van, ha hibát tapasztalok egy prezentáció mentése közben?**  
+Győződjön meg arról, hogy a dokumentumkönyvtár megfelelően van beállítva és írható.
 
 ## Erőforrás
 - **[Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)**

@@ -120,16 +120,20 @@ Nästa steg kan innefatta att utforska andra funktioner i Aspose.Slides eller in
 
 ## FAQ-sektion
 
-1. **Vad är ett OLE-objekt?**
-   - Ett OLE-objekt (Object Linking and Embedding) gör det möjligt att bädda in innehåll från andra program i PowerPoint-bilder.
-2. **Kan jag extrahera flera OLE-objekt samtidigt?**
-   - Ja, iterera över former i bilden för att komma åt och extrahera data från varje OLE-objektram.
-3. **Vilka typer av filer kan extraheras?**
-   - Alla filer som är inbäddade som ett OLE-objekt, till exempel Excel-kalkylblad eller PDF-filer.
-4. **Hur felsöker jag extraktionsfel?**
-   - Verifiera att formen verkligen är en OleObjectFrame och se till att filsökvägarna är korrekta.
-5. **Är Aspose.Slides gratis att använda?**
-   - Det finns en gratis provperiod tillgänglig, men du behöver en licens för fortsatt eller kommersiell användning.
+**Vad är ett OLE-objekt?**  
+Ett OLE-objekt (Object Linking and Embedding) gör det möjligt att bädda in innehåll från andra program i PowerPoint-bilder.
+
+**Kan jag extrahera flera OLE-objekt samtidigt?**  
+Ja, iterera över former i bilden för att komma åt och extrahera data från varje OLE-objektram.
+
+**Vilka typer av filer kan extraheras?**  
+Alla filer som är inbäddade som ett OLE-objekt, till exempel Excel-kalkylblad eller PDF-filer.
+
+**Hur felsöker jag extraktionsfel?**  
+Verifiera att formen verkligen är en OleObjectFrame och se till att filsökvägarna är korrekta.
+
+**Är Aspose.Slides gratis att använda?**  
+Det finns en gratis provperiod tillgänglig, men du behöver en licens för fortsatt eller kommersiell användning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

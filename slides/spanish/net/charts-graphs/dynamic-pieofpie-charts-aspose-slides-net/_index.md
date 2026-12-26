@@ -164,16 +164,20 @@ Ya dominas la creación de gráficos PieOfPie con Aspose.Slides para .NET. Esta 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Slides gratis?** 
-   Sí, comience con una prueba gratuita y luego solicite una licencia temporal o completa según sea necesario.
-2. **¿Cómo personalizo el esquema de colores de mi gráfico PieOfPie?**
-   Personaliza los colores a través de `FillFormat` Propiedades en puntos de datos de series.
-3. **¿Es posible agregar varios gráficos en una presentación?**
-   ¡Por supuesto! Agregue varios gráficos iterando sobre las diapositivas con métodos similares a los mostrados arriba.
-4. **¿Puedo exportar presentaciones a formatos distintos a PPTX?**
-   Sí, Aspose.Slides admite varios formatos, incluidos PDF, PNG, JPEG, etc.
-5. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Slides?**
-   Requiere entornos .NET Framework o .NET Core y un IDE compatible como Visual Studio.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, comience con una prueba gratuita y luego solicite una licencia temporal o completa según sea necesario.
+
+**¿Cómo personalizo el esquema de colores de mi gráfico PieOfPie?**  
+Personaliza los colores a través de `FillFormat` Propiedades en puntos de datos de series.
+
+**¿Es posible agregar varios gráficos en una presentación?**  
+¡Por supuesto! Agregue varios gráficos iterando sobre las diapositivas con métodos similares a los mostrados arriba.
+
+**¿Puedo exportar presentaciones a formatos distintos a PPTX?**  
+Sí, Aspose.Slides admite varios formatos, incluidos PDF, PNG, JPEG, etc.
+
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Slides?**  
+Requiere entornos .NET Framework o .NET Core y un IDE compatible como Visual Studio.
 
 ## Recursos
 

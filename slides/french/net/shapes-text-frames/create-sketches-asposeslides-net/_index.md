@@ -166,20 +166,20 @@ Prêt à créer des formes esquissées uniques ? Essayez d'intégrer cette solu
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez les commandes d’installation fournies via .NET CLI, Package Manager ou NuGet Package Manager UI.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez les commandes d’installation fournies via .NET CLI, Package Manager ou NuGet Package Manager UI.
 
-2. **Puis-je appliquer des effets d’esquisse à d’autres formes ?**
-   - Oui, la même méthode peut être appliquée à différents types de formes pris en charge par Aspose.Slides.
+**Puis-je appliquer des effets d’esquisse à d’autres formes ?**  
+Oui, la même méthode peut être appliquée à différents types de formes pris en charge par Aspose.Slides.
 
-3. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Il prend en charge plusieurs formats, notamment PPTX, PDF et des images comme PNG.
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Il prend en charge plusieurs formats, notamment PPTX, PDF et des images comme PNG.
 
-4. **Y a-t-il des frais de licence pour Aspose.Slides ?**
-   - Un essai gratuit est disponible ; achetez une licence pour des fonctionnalités et une utilisation étendues.
+**Y a-t-il des frais de licence pour Aspose.Slides ?**  
+Un essai gratuit est disponible ; achetez une licence pour des fonctionnalités et une utilisation étendues.
 
-5. **Puis-je intégrer Aspose.Slides avec d’autres applications ?**
-   - Oui, il s’intègre bien avec divers systèmes et plates-formes basés sur .NET.
+**Puis-je intégrer Aspose.Slides avec d’autres applications ?**  
+Oui, il s’intègre bien avec divers systèmes et plates-formes basés sur .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -126,16 +126,21 @@ En suivant ce guide, vous avez appris à récupérer les données d'un classeur 
 Prêt à l'essayer ? Implémentez cette solution dans vos projets et constatez la différence dans vos présentations !
 
 ## Section FAQ
-1. **Puis-je récupérer des classeurs à partir de graphiques liés à des fichiers sur des lecteurs réseau ?**
-   - Oui, tant que les chemins d’accès aux fichiers sont accessibles au moment de l’exécution.
-2. **Que faire si mes données graphiques ne sont pas récupérées correctement ?**
-   - Vérifiez vos options de chargement et assurez-vous que les références externes dans le graphique sont correctement configurées avant la récupération.
-3. **Existe-t-il une limite au nombre de graphiques à partir desquels je peux récupérer des données dans une présentation ?**
-   - Non, mais les performances peuvent varier en fonction des ressources système.
-4. **Comment Aspose.Slides gère-t-il les différentes versions des fichiers PowerPoint ?**
-   - Il prend en charge une large gamme de formats, garantissant la compatibilité entre différentes versions.
-5. **Puis-je utiliser cette fonctionnalité avec d’autres types de graphiques en plus des graphiques Excel ?**
-   - Conçu principalement pour les données liées à Excel, mais consultez la documentation pour obtenir de l'aide sur d'autres types de graphiques.
+
+**Puis-je récupérer des classeurs à partir de graphiques liés à des fichiers sur des lecteurs réseau ?**  
+Oui, tant que les chemins d’accès aux fichiers sont accessibles au moment de l’exécution.
+
+**Que faire si mes données graphiques ne sont pas récupérées correctement ?**  
+Vérifiez vos options de chargement et assurez-vous que les références externes dans le graphique sont correctement configurées avant la récupération.
+
+**Existe-t-il une limite au nombre de graphiques à partir desquels je peux récupérer des données dans une présentation ?**  
+Non, mais les performances peuvent varier en fonction des ressources système.
+
+**Comment Aspose.Slides gère-t-il les différentes versions des fichiers PowerPoint ?**  
+Il prend en charge une large gamme de formats, garantissant la compatibilité entre différentes versions.
+
+**Puis-je utiliser cette fonctionnalité avec d’autres types de graphiques en plus des graphiques Excel ?**  
+Conçu principalement pour les données liées à Excel, mais consultez la documentation pour obtenir de l'aide sur d'autres types de graphiques.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

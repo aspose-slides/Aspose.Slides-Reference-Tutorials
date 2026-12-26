@@ -155,20 +155,20 @@ Spróbuj wdrożyć te techniki zarządzania nagłówkami i stopkami w swoim nast
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe manipulowanie plikami programu PowerPoint.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe manipulowanie plikami programu PowerPoint.
 
-2. **Czy mogę łatwo zarządzać nagłówkami i stopkami na wielu slajdach?**
-   - Tak, korzystając z ustawień slajdów notatek głównych, możesz zastosować zmiany do wszystkich slajdów jednocześnie.
+**Czy mogę łatwo zarządzać nagłówkami i stopkami na wielu slajdach?**  
+Tak, korzystając z ustawień slajdów notatek głównych, możesz zastosować zmiany do wszystkich slajdów jednocześnie.
 
-3. **Czy można ustawić niestandardowy tekst dla poszczególnych slajdów?**
-   - Oczywiście, każdy menedżer nagłówków/stopek slajdów umożliwia wyjątkową personalizację.
+**Czy można ustawić niestandardowy tekst dla poszczególnych slajdów?**  
+Oczywiście, każdy menedżer nagłówków/stopek slajdów umożliwia wyjątkową personalizację.
 
-4. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj polecenia pip: `pip install aspose.slides`.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj polecenia pip: `pip install aspose.slides`.
 
-5. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, jednak aby uzyskać dostęp do wszystkich funkcji, zaleca się nabycie licencji.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Możesz zacząć od bezpłatnego okresu próbnego, jednak aby uzyskać dostęp do wszystkich funkcji, zaleca się nabycie licencji.
 
 ## Zasoby
 

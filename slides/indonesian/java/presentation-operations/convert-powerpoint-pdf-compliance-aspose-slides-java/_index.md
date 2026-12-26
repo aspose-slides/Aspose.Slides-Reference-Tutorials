@@ -143,20 +143,20 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke PDF dengan
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan kepatuhan PDF/A-2a?**
-   - Memastikan pengarsipan dan aksesibilitas jangka panjang.
+**Apa keuntungan menggunakan kepatuhan PDF/A-2a?**  
+Memastikan pengarsipan dan aksesibilitas jangka panjang.
 
-2. **Bisakah saya mengonversi presentasi dengan elemen multimedia ke PDF?**
-   - Ya, tetapi pastikan semua elemen didukung oleh tingkat kepatuhan PDF yang dipilih.
+**Bisakah saya mengonversi presentasi dengan elemen multimedia ke PDF?**  
+Ya, tetapi pastikan semua elemen didukung oleh tingkat kepatuhan PDF yang dipilih.
 
-3. **Bagaimana cara menangani file besar secara efisien di Java dengan Aspose.Slides?**
-   - Optimalkan penggunaan memori dan pertimbangkan penggunaan aliran untuk menangani data.
+**Bagaimana cara menangani file besar secara efisien di Java dengan Aspose.Slides?**  
+Optimalkan penggunaan memori dan pertimbangkan penggunaan aliran untuk menangani data.
 
-4. **Bagaimana jika aplikasi saya mogok selama konversi?**
-   - Periksa pengaturan lingkungan Anda, pastikan Anda menggunakan versi pustaka yang kompatibel, dan kelola sumber daya dengan benar.
+**Bagaimana jika aplikasi saya mogok selama konversi?**  
+Periksa pengaturan lingkungan Anda, pastikan Anda menggunakan versi pustaka yang kompatibel, dan kelola sumber daya dengan benar.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan contoh kode.
 
 ## Sumber daya
 

@@ -96,16 +96,22 @@ Bu en iyi uygulamalara uyulması, uygulamanın sorunsuz ve verimli bir şekilde 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak slayt notlarından küçük resim resimlerinin nasıl oluşturulacağını öğrendiniz. Bu işlevsellik, sunum yönetimi yeteneklerinizi önemli ölçüde artırabilir. Uygulamalarınızı daha da zenginleştirmek için Aspose.Slides'ın diğer özelliklerini keşfedin.
 Becerilerinizi geliştirmeye devam etmek için, [Aspose belgeleri](https://reference.aspose.com/slides/net/) ve kütüphanenin sunduğu diğer işlevleri deneyin.
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint sunumlarını yönetmek için kapsamlı bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi NuGet, .NET CLI veya Paket Yöneticisini kullanın.
-3. **Tüm slaytlardan aynı anda küçük resim oluşturabilir miyim?**
-   - Evet, yineleyin `pres.Slides` ve her slayt için aynı mantığı uygulayın.
-4. **Küçük resimleri kaydetmek için hangi görüntü biçimleri destekleniyor?**
-   - Aspose.Slides JPEG, PNG, BMP gibi çeşitli formatları destekler.
-5. **Büyük sunumlardan küçük resim oluşturmanın performans üzerinde bir etkisi var mı?**
-   - Olası yavaşlamaları azaltmak için Performans Hususları bölümünde tartışıldığı gibi kodunuzu optimize edin.
+
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint sunumlarını yönetmek için kapsamlı bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Yukarıda açıklandığı gibi NuGet, .NET CLI veya Paket Yöneticisini kullanın.
+
+**Tüm slaytlardan aynı anda küçük resim oluşturabilir miyim?**  
+Evet, yineleyin `pres.Slides` ve her slayt için aynı mantığı uygulayın.
+
+**Küçük resimleri kaydetmek için hangi görüntü biçimleri destekleniyor?**  
+Aspose.Slides JPEG, PNG, BMP gibi çeşitli formatları destekler.
+
+**Büyük sunumlardan küçük resim oluşturmanın performans üzerinde bir etkisi var mı?**  
+Olası yavaşlamaları azaltmak için Performans Hususları bölümünde tartışıldığı gibi kodunuzu optimize edin.
+
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

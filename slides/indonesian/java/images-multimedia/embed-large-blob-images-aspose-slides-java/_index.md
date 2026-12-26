@@ -136,16 +136,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan gambar blob besar ke
 
 ## Bagian FAQ
 
-1. **Apa itu gambar gumpalan?**
-   - "Blob" merujuk pada objek biner besar yang sering digunakan untuk menyimpan berkas besar seperti gambar.
-2. **Bisakah saya menambahkan beberapa gambar sekaligus?**
-   - Ya, ulangi beberapa jalur file dan ulangi proses penambahan untuk setiap gambar.
-3. **Bagaimana cara menangani pengecualian saat menambahkan gambar?**
-   - Gunakan blok try-catch untuk mengelola pengecualian selama operasi file.
-4. **Apakah ada cara untuk mengoptimalkan penggunaan memori lebih lanjut?**
-   - Selain menggunakan `KeepLocked`, pertimbangkan untuk mengompres gambar sebelum menanamkannya.
-5. **Apa yang harus saya lakukan jika gambar tidak muncul dengan benar dalam presentasi?**
-   - Verifikasi jalur dan pastikan gambar dapat diakses; periksa kesalahan selama pembacaan berkas.
+**Apa itu gambar gumpalan?**  
+"Blob" merujuk pada objek biner besar yang sering digunakan untuk menyimpan berkas besar seperti gambar.
+
+**Bisakah saya menambahkan beberapa gambar sekaligus?**  
+Ya, ulangi beberapa jalur file dan ulangi proses penambahan untuk setiap gambar.
+
+**Bagaimana cara menangani pengecualian saat menambahkan gambar?**  
+Gunakan blok try-catch untuk mengelola pengecualian selama operasi file.
+
+**Apakah ada cara untuk mengoptimalkan penggunaan memori lebih lanjut?**  
+Selain menggunakan `KeepLocked`, pertimbangkan untuk mengompres gambar sebelum menanamkannya.
+
+**Apa yang harus saya lakukan jika gambar tidak muncul dengan benar dalam presentasi?**  
+Verifikasi jalur dan pastikan gambar dapat diakses; periksa kesalahan selama pembacaan berkas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -123,16 +123,21 @@ Aby zapewnić skuteczną realizację:
 Opanowałeś ustawianie niestandardowych numerowanych punktów w programie PowerPoint przy użyciu Aspose.Slides .NET. Ta funkcja jest nieoceniona przy tworzeniu ustrukturyzowanych i dostosowanych prezentacji. Poznaj inne funkcje Aspose.Slides lub zintegruj je z różnymi systemami w celu automatycznego generowania raportów. W przypadku pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides .NET?**
-   - Użyj Menedżera pakietów NuGet lub poleceń .NET CLI, jak opisano w tym samouczku.
-2. **Czy mogę ustawić numerację punktów dla wszystkich slajdów jednocześnie?**
-   - Tak, przejrzyj każdy slajd i zastosuj tę samą logikę formatowania.
-3. **Jakie są najczęstsze problemy z niestandardowymi punktami?**
-   - Do typowych problemów zaliczają się nieprawidłowa kolejność numeracji i niezgodność formatu tekstu; należy upewnić się, że parametry są ustawione poprawnie.
-4. **Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**
-   - Zaimplementuj bloki try-catch, aby sprawnie zarządzać błędami związanymi z systemem plików.
-5. **Czy istnieje limit liczby punktów, które mogę dostosować?**
-   - Nie, możesz dostosować dowolną liczbę punktów wypunktowanych; względy wydajnościowe zależą od możliwości Twojego komputera.
+
+**Jak zainstalować Aspose.Slides .NET?**  
+Użyj Menedżera pakietów NuGet lub poleceń .NET CLI, jak opisano w tym samouczku.
+
+**Czy mogę ustawić numerację punktów dla wszystkich slajdów jednocześnie?**  
+Tak, przejrzyj każdy slajd i zastosuj tę samą logikę formatowania.
+
+**Jakie są najczęstsze problemy z niestandardowymi punktami?**  
+Do typowych problemów zaliczają się nieprawidłowa kolejność numeracji i niezgodność formatu tekstu; należy upewnić się, że parametry są ustawione poprawnie.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Zaimplementuj bloki try-catch, aby sprawnie zarządzać błędami związanymi z systemem plików.
+
+**Czy istnieje limit liczby punktów, które mogę dostosować?**  
+Nie, możesz dostosować dowolną liczbę punktów wypunktowanych; względy wydajnościowe zależą od możliwości Twojego komputera.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

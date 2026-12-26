@@ -192,14 +192,14 @@ Készen állsz arra, hogy prezentációs készségeidet a következő szintre em
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint-bemutatókat .NET-alkalmazásokban.
-   
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használjon csomagkezelőket, például a .NET CLI-t vagy a NuGet Package Managert, hogy függőségként adja hozzá.
+**Mi az Aspose.Slides .NET-hez?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint-bemutatókat .NET-alkalmazásokban.
 
-3. **Hatékonyan tudok nagyméretű prezentációkat kezelni az Aspose.Slides segítségével?**
-   - Igen, az erőforrások kezelésével és memóriahatékony gyakorlatok, például a kötegelt feldolgozás alkalmazásával.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használjon csomagkezelőket, például a .NET CLI-t vagy a NuGet Package Managert, hogy függőségként adja hozzá.
 
-4. **Milyen gyakori problémák merülnek fel, amikor képekkel dolgozom PowerPointban az Aspose.Slides használatával?**
-   - Gyakori problémák közé tartozik a null képgyűjtemények kezelése, az erőforrás-felhasználás optimalizálása és a különböző .NET-verziók közötti kompatibilitás biztosítása.
+**Hatékonyan tudok nagyméretű prezentációkat kezelni az Aspose.Slides segítségével?**  
+Igen, az erőforrások kezelésével és memóriahatékony gyakorlatok, például a kötegelt feldolgozás alkalmazásával.
+
+**Milyen gyakori problémák merülnek fel, amikor képekkel dolgozom PowerPointban az Aspose.Slides használatával?**  
+Gyakori problémák közé tartozik a null képgyűjtemények kezelése, az erőforrás-felhasználás optimalizálása és a különböző .NET-verziók közötti kompatibilitás biztosítása.

@@ -117,16 +117,21 @@ Cập nhật thuộc tính trình bày bằng Aspose.Slides cho .NET có thể c
 - Tích hợp chức năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể cập nhật thuộc tính của tệp PPTX mà không cần lưu nó không?**
-   - Thuộc tính được cập nhật trong bộ nhớ, nhưng những thay đổi phải được lưu lại để duy trì.
-2. **Có giới hạn số lượng bài thuyết trình tôi có thể xử lý cùng một lúc không?**
-   - Giới hạn phụ thuộc vào tài nguyên hệ thống và thiết kế ứng dụng của bạn.
-3. **Điều gì xảy ra nếu tệp trình bày được mở trong khi xử lý?**
-   - Truy cập sẽ không thành công; hãy đảm bảo đóng tệp trước khi cập nhật thuộc tính.
-4. **Tôi phải xử lý lỗi trong hoạt động của Aspose.Slides như thế nào?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ một cách hiệu quả.
-5. **Tôi có thể sử dụng tính năng này với các bài thuyết trình được tạo bằng phần mềm khác không?**
-   - Có, Aspose.Slides hỗ trợ các tệp PPTX từ nhiều nguồn khác nhau.
+
+**Tôi có thể cập nhật thuộc tính của tệp PPTX mà không cần lưu nó không?**  
+Thuộc tính được cập nhật trong bộ nhớ, nhưng những thay đổi phải được lưu lại để duy trì.
+
+**Có giới hạn số lượng bài thuyết trình tôi có thể xử lý cùng một lúc không?**  
+Giới hạn phụ thuộc vào tài nguyên hệ thống và thiết kế ứng dụng của bạn.
+
+**Điều gì xảy ra nếu tệp trình bày được mở trong khi xử lý?**  
+Truy cập sẽ không thành công; hãy đảm bảo đóng tệp trước khi cập nhật thuộc tính.
+
+**Tôi phải xử lý lỗi trong hoạt động của Aspose.Slides như thế nào?**  
+Sử dụng khối try-catch để quản lý ngoại lệ một cách hiệu quả.
+
+**Tôi có thể sử dụng tính năng này với các bài thuyết trình được tạo bằng phần mềm khác không?**  
+Có, Aspose.Slides hỗ trợ các tệp PPTX từ nhiều nguồn khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

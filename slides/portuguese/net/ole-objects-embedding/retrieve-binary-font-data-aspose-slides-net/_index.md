@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Agora você domina a extração de dados binários de fontes de apresentações do PowerPoint usando o Aspose.Slides para .NET. Esse recurso abre inúmeras possibilidades para gerenciar e manipular fontes em um nível granular.
 Os próximos passos podem incluir explorar mais recursos do Aspose.Slides, como manipulação de slides ou conversão para outros formatos. Experimente diferentes apresentações e veja como você pode integrar esse recurso aos seus projetos.
 ## Seção de perguntas frequentes
-1. **E se meu arquivo de apresentação estiver corrompido?**
-   - Garanta a integridade dos seus arquivos PPTX antes do processamento. Use ferramentas como a função de reparo do PowerPoint.
-2. **Posso extrair fontes de apresentações protegidas por senha?**
-   - Sim, mas você precisará desbloqueá-los primeiro usando os métodos de descriptografia do Aspose.Slides.
-3. **Como lidar com vários estilos de fonte em uma única apresentação?**
-   - Iterar sobre o `fonts` matriz e uso `GetFontBytes()` para cada estilo, conforme necessário.
-4. **Quais são alguns erros potenciais durante a extração?**
-   - Problemas comuns incluem arquivo não encontrado, acesso negado ou formatos de fonte não suportados.
-5. **Esse processo exige muitos recursos?**
-   - Pode depender do número de fontes e do tamanho da apresentação; otimize sempre que possível.
+
+**E se meu arquivo de apresentação estiver corrompido?**  
+Garanta a integridade dos seus arquivos PPTX antes do processamento. Use ferramentas como a função de reparo do PowerPoint.
+
+**Posso extrair fontes de apresentações protegidas por senha?**  
+Sim, mas você precisará desbloqueá-los primeiro usando os métodos de descriptografia do Aspose.Slides.
+
+**Como lidar com vários estilos de fonte em uma única apresentação?**  
+Iterar sobre o `fonts` matriz e uso `GetFontBytes()` para cada estilo, conforme necessário.
+
+**Quais são alguns erros potenciais durante a extração?**  
+Problemas comuns incluem arquivo não encontrado, acesso negado ou formatos de fonte não suportados.
+
+**Esse processo exige muitos recursos?**  
+Pode depender do número de fontes e do tamanho da apresentação; otimize sempre que possível.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Download**: [Últimos lançamentos do Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -157,11 +157,15 @@ Artık Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarını desteklen
 Sonraki adımlar Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya bu işlevleri daha büyük bir uygulamaya entegre etmeyi içerebilir. Bu çözümü projelerinize uygulamayı deneyin ve belge yönetimini nasıl geliştirdiğini görün!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - Sunumları oluşturmak, değiştirmek ve dönüştürmek için kapsamlı bir kütüphane.
-2. **PDF dönüştürmelerinde desteklenmeyen yazı tiplerini nasıl hallederim?**
-   - Desteklenmeyen yazı tipi stillerinin rasterleştirilmesini kullanarak etkinleştirin `PdfOptions`.
-3. **PowerPoint sunumlarını PDF dışındaki formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Slides PPTX, XLSX ve daha fazlası gibi çeşitli dışa aktarma formatlarını destekler.
-4. **Sunumum resim veya multimedya dosyaları içeriyorsa ne yapmalıyım?**
-   - Aspose.Slides, dönüştürme sırasında sunumlar içindeki gömülü medyayı etkili bir şekilde işler.
+
+**Python için Aspose.Slides nedir?**  
+Sunumları oluşturmak, değiştirmek ve dönüştürmek için kapsamlı bir kütüphane.
+
+**PDF dönüştürmelerinde desteklenmeyen yazı tiplerini nasıl hallederim?**  
+Desteklenmeyen yazı tipi stillerinin rasterleştirilmesini kullanarak etkinleştirin `PdfOptions`.
+
+**PowerPoint sunumlarını PDF dışındaki formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Slides PPTX, XLSX ve daha fazlası gibi çeşitli dışa aktarma formatlarını destekler.
+
+**Sunumum resim veya multimedya dosyaları içeriyorsa ne yapmalıyım?**  
+Aspose.Slides, dönüştürme sırasında sunumlar içindeki gömülü medyayı etkili bir şekilde işler.

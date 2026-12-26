@@ -143,16 +143,20 @@ Hai imparato a configurare Aspose.Slides, a estrarre collegamenti ipertestuali v
 
 ## Sezione FAQ
 
-1. **Posso estrarre i collegamenti ipertestuali da tutte le diapositive contemporaneamente?**
-   - Sì, esegui un ciclo su ogni diapositiva e applica la stessa logica di estrazione.
-2. **È possibile modificare i link estratti?**
-   - Assolutamente! Puoi sostituire o aggiornare i collegamenti ipertestuali secondo necessità utilizzando i metodi di Aspose.Slides.
-3. **Come gestisco i link non funzionanti?**
-   - Utilizzare controlli di convalida dopo l'estrazione per identificare e correggere gli URL non funzionanti.
-4. **Questo metodo può essere utilizzato nell'elaborazione batch?**
-   - Sì, integra la logica negli script per l'elaborazione batch automatizzata.
-5. **Quali sono i problemi più comuni durante l'estrazione dei collegamenti ipertestuali?**
-   - Le sfide più comuni includono indici di forma errati e file inaccessibili: assicurarsi che percorsi e indici siano convalidati.
+**Posso estrarre i collegamenti ipertestuali da tutte le diapositive contemporaneamente?**  
+Sì, esegui un ciclo su ogni diapositiva e applica la stessa logica di estrazione.
+
+**È possibile modificare i link estratti?**  
+Assolutamente! Puoi sostituire o aggiornare i collegamenti ipertestuali secondo necessità utilizzando i metodi di Aspose.Slides.
+
+**Come gestisco i link non funzionanti?**  
+Utilizzare controlli di convalida dopo l'estrazione per identificare e correggere gli URL non funzionanti.
+
+**Questo metodo può essere utilizzato nell'elaborazione batch?**  
+Sì, integra la logica negli script per l'elaborazione batch automatizzata.
+
+**Quali sono i problemi più comuni durante l'estrazione dei collegamenti ipertestuali?**  
+Le sfide più comuni includono indici di forma errati e file inaccessibili: assicurarsi che percorsi e indici siano convalidati.
 
 ## Risorse
 

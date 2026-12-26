@@ -146,20 +146,20 @@ IChartCategory leaf = chart.ChartData.Categories.Add(wb.GetCell(0, "C1", "Catego
 
 ## 常見問題部分
 
-1. **什麼是旭日圖？**
-   - 旭日圖以同心環的形式直觀地表示分層數據，非常適合顯示類別之間的關係。
+**什麼是旭日圖？**  
+旭日圖以同心環的形式直觀地表示分層數據，非常適合顯示類別之間的關係。
 
-2. **我可以自訂旭日圖的顏色嗎？**
-   - 是的，Aspose.Slides 允許廣泛的定制，包括不同級別的配色方案。
+**我可以自訂旭日圖的顏色嗎？**  
+是的，Aspose.Slides 允許廣泛的定制，包括不同級別的配色方案。
 
-3. **是否可以將旭日圖與即時資料饋送整合在一起？**
-   - 雖然無法立即使用直接集成，但您可以手動或透過腳本更新資料。
+**是否可以將旭日圖與即時資料饋送整合在一起？**  
+雖然無法立即使用直接集成，但您可以手動或透過腳本更新資料。
 
-4. **如何處理旭日圖中的大型資料集？**
-   - 透過聚合類別並專注於關鍵層次結構來簡化，以保持可讀性。
+**如何處理旭日圖中的大型資料集？**  
+透過聚合類別並專注於關鍵層次結構來簡化，以保持可讀性。
 
-5. **除了 Aspose.Slides 之外，還有哪些其他可用於在 .NET 中建立圖表的替代方案？**
-   - 其他程式庫包括 Microsoft Office Interop、Open XML SDK 和第三方工具（如 DevExpress 或 Telerik）。
+**除了 Aspose.Slides 之外，還有哪些其他可用於在 .NET 中建立圖表的替代方案？**  
+其他程式庫包括 Microsoft Office Interop、Open XML SDK 和第三方工具（如 DevExpress 或 Telerik）。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

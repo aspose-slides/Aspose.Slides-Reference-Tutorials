@@ -138,16 +138,20 @@ Hãy thử áp dụng những thay đổi này vào dự án PowerPoint tiếp t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
-2. **Tôi có thể thay đổi các loại trục khác trong biểu đồ của mình không?**
-   - Có, hãy khám phá trục dọc hoặc trục phụ bằng các phương pháp tương tự.
-3. **Nếu biểu đồ không có ở trang chiếu đầu tiên thì sao?**
-   - Điều chỉnh mã của bạn để truy cập vào đúng chỉ mục trang chiếu.
-4. **Tôi phải xử lý bài thuyết trình có nhiều biểu đồ như thế nào?**
-   - Lặp qua các hình dạng và xác định biểu đồ theo loại trước khi sửa đổi chúng.
-5. **Có giới hạn nào khi sử dụng bản dùng thử miễn phí không?**
-   - Bản dùng thử miễn phí có thể có giới hạn sử dụng, nhưng vẫn cung cấp đầy đủ tính năng để thử nghiệm.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể thay đổi các loại trục khác trong biểu đồ của mình không?**  
+Có, hãy khám phá trục dọc hoặc trục phụ bằng các phương pháp tương tự.
+
+**Nếu biểu đồ không có ở trang chiếu đầu tiên thì sao?**  
+Điều chỉnh mã của bạn để truy cập vào đúng chỉ mục trang chiếu.
+
+**Tôi phải xử lý bài thuyết trình có nhiều biểu đồ như thế nào?**  
+Lặp qua các hình dạng và xác định biểu đồ theo loại trước khi sửa đổi chúng.
+
+**Có giới hạn nào khi sử dụng bản dùng thử miễn phí không?**  
+Bản dùng thử miễn phí có thể có giới hạn sử dụng, nhưng vẫn cung cấp đầy đủ tính năng để thử nghiệm.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

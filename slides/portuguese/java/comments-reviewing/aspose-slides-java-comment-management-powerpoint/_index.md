@@ -174,15 +174,20 @@ Este tutorial guiou você na adição e remoção de comentários principais em 
 - Considere integrar o Aspose.Slides Java com outras ferramentas para automatizar tarefas de apresentação.
 
 ## Seção de perguntas frequentes
-1. **O que são comentários dos pais?**
-   - Os comentários dos pais servem como anotações principais em um slide, às quais as respostas podem ser anexadas, promovendo um feedback estruturado.
-2. **Como lidar com vários autores para comentários?**
-   - Adicionar diferente `ICommentAuthor` instâncias representando cada autor e anexar seus respectivos comentários.
-3. **Posso remover apenas respostas específicas sem afetar o comentário principal?**
-   - Atualmente, remover um comentário pai também exclui suas respostas. Considere gerenciar os comentários manualmente se precisar de remoção seletiva.
-4. **Quais são alguns problemas comuns com o desempenho do Aspose.Slides Java?**
-   - O desempenho pode diminuir com apresentações muito grandes; otimize gerenciando a memória e o processamento de forma eficiente.
-5. **Onde posso obter suporte para uso avançado do Aspose.Slides?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para obter suporte da comunidade ou entre em contato com o serviço de atendimento ao cliente para obter mais assistência.
+
+**O que são comentários dos pais?**  
+Os comentários dos pais servem como anotações principais em um slide, às quais as respostas podem ser anexadas, promovendo um feedback estruturado.
+
+**Como lidar com vários autores para comentários?**  
+Adicionar diferente `ICommentAuthor` instâncias representando cada autor e anexar seus respectivos comentários.
+
+**Posso remover apenas respostas específicas sem afetar o comentário principal?**  
+Atualmente, remover um comentário pai também exclui suas respostas. Considere gerenciar os comentários manualmente se precisar de remoção seletiva.
+
+**Quais são alguns problemas comuns com o desempenho do Aspose.Slides Java?**  
+O desempenho pode diminuir com apresentações muito grandes; otimize gerenciando a memória e o processamento de forma eficiente.
+
+**Onde posso obter suporte para uso avançado do Aspose.Slides?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para obter suporte da comunidade ou entre em contato com o serviço de atendimento ao cliente para obter mais assistência.
 
 ## Recursos

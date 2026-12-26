@@ -130,20 +130,20 @@ Megtanultad, hogyan konvertálhatsz PowerPoint jegyzeteket TIFF formátumba az A
 
 ## GYIK szekció
 
-1. **Konvertálhatok egyszerre több prezentációt?**
-   - Igen, a fájlok kötegelt feldolgozásához ismételje meg a könyvtárban lévő fájlokat.
+**Konvertálhatok egyszerre több prezentációt?**  
+Igen, a fájlok kötegelt feldolgozásához ismételje meg a könyvtárban lévő fájlokat.
 
-2. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Támogatja a PPTX, PDF, XPS és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Támogatja a PPTX, PDF, XPS és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
 
-3. **Hogyan oldhatom meg a renderelési problémákat?**
-   - Győződjön meg róla, hogy a legújabb könyvtárverziót használja, és ellenőrizze a fájlelérési utakat.
+**Hogyan oldhatom meg a renderelési problémákat?**  
+Győződjön meg róla, hogy a legújabb könyvtárverziót használja, és ellenőrizze a fájlelérési utakat.
 
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Próbaverzió elérhető, de a teljes funkcióhasználathoz licenc szükséges. Szerezze be a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
+**Ingyenesen használható az Aspose.Slides?**  
+Próbaverzió elérhető, de a teljes funkcióhasználathoz licenc szükséges. Szerezze be a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 
-5. **Integrálhatom ezt a funkciót egy meglévő .NET alkalmazásba?**
-   - Abszolút! Az Aspose.Slides zökkenőmentesen integrálható a .NET alkalmazásokkal.
+**Integrálhatom ezt a funkciót egy meglévő .NET alkalmazásba?**  
+Abszolút! Az Aspose.Slides zökkenőmentesen integrálható a .NET alkalmazásokkal.
 
 ## Erőforrás
 

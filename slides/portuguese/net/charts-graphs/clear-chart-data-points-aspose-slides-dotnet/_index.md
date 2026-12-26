@@ -130,16 +130,21 @@ Você aprendeu a limpar pontos de dados específicos de uma série de gráficos 
 Pronto para colocar esse conhecimento em prática? Experimente implementar a solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Posso limpar todos os pontos de dados de uma só vez?**
-   - Sim, use `chart.ChartData.Series[0].DataPoints.Clear()` para remover todos os pontos de dados de uma série.
-2. **É possível modificar vários gráficos dentro de uma apresentação?**
-   - Com certeza! Repita os slides e as coleções de formas para acessar e modificar cada gráfico.
-3. **Como lidar com exceções durante operações de arquivo?**
-   - Use blocos try-catch para gerenciar erros relacionados ao acesso a arquivos ou formatos inválidos.
-4. **Quais são os requisitos de sistema para usar o Aspose.Slides?**
-   - Certifique-se de que seu ambiente de desenvolvimento seja compatível com o .NET Framework 4.5+ e tenha memória suficiente para apresentações grandes.
-5. **Posso usar o Aspose.Slides em um aplicativo web?**
-   - Sim, ele é totalmente compatível com aplicativos ASP.NET, permitindo manipulações de apresentação no lado do servidor.
+
+**Posso limpar todos os pontos de dados de uma só vez?**  
+Sim, use `chart.ChartData.Series[0].DataPoints.Clear()` para remover todos os pontos de dados de uma série.
+
+**É possível modificar vários gráficos dentro de uma apresentação?**  
+Com certeza! Repita os slides e as coleções de formas para acessar e modificar cada gráfico.
+
+**Como lidar com exceções durante operações de arquivo?**  
+Use blocos try-catch para gerenciar erros relacionados ao acesso a arquivos ou formatos inválidos.
+
+**Quais são os requisitos de sistema para usar o Aspose.Slides?**  
+Certifique-se de que seu ambiente de desenvolvimento seja compatível com o .NET Framework 4.5+ e tenha memória suficiente para apresentações grandes.
+
+**Posso usar o Aspose.Slides em um aplicativo web?**  
+Sim, ele é totalmente compatível com aplicativos ASP.NET, permitindo manipulações de apresentação no lado do servidor.
 
 ## Recursos
 - **Documentação**: Guias completos estão disponíveis em [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

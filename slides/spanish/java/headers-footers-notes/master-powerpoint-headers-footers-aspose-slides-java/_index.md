@@ -168,16 +168,20 @@ Experimente con diferentes textos de marcador de posición y explore caracterís
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si necesito administrar encabezados en varias diapositivas?**
-   - Utilice un bucle a través `presentation.getSlides()` y aplicar cambios a cada diapositiva `HeaderFooterManager`.
-2. **¿Puedo cambiar el texto del pie de página dinámicamente según el contenido?**
-   - Sí, puedes configurar diferentes textos accediendo a información de diapositiva específica dentro de tu código.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Procese las diapositivas en lotes y utilice la recolección de basura de Java de manera efectiva para administrar el uso de la memoria.
-4. **¿Cuáles son las limitaciones de una versión de prueba gratuita de Aspose.Slides?**
-   - La prueba gratuita permite acceder a todas las funciones, pero puede tener restricciones en el tamaño o la duración del archivo.
-5. **¿Puedo integrar Aspose.Slides con otros sistemas?**
-   - ¡Por supuesto! Puedes usarlo junto con frameworks Java para aplicaciones web, de escritorio, etc.
+**¿Qué pasa si necesito administrar encabezados en varias diapositivas?**  
+Utilice un bucle a través `presentation.getSlides()` y aplicar cambios a cada diapositiva `HeaderFooterManager`.
+
+**¿Puedo cambiar el texto del pie de página dinámicamente según el contenido?**  
+Sí, puedes configurar diferentes textos accediendo a información de diapositiva específica dentro de tu código.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Procese las diapositivas en lotes y utilice la recolección de basura de Java de manera efectiva para administrar el uso de la memoria.
+
+**¿Cuáles son las limitaciones de una versión de prueba gratuita de Aspose.Slides?**  
+La prueba gratuita permite acceder a todas las funciones, pero puede tener restricciones en el tamaño o la duración del archivo.
+
+**¿Puedo integrar Aspose.Slides con otros sistemas?**  
+¡Por supuesto! Puedes usarlo junto con frameworks Java para aplicaciones web, de escritorio, etc.
 
 ## Recursos
 

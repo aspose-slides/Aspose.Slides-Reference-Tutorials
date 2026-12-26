@@ -149,20 +149,20 @@ Cobalah dan lihat bagaimana fitur ini dapat mengoptimalkan alur kerja Anda!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani format file yang tidak didukung?**
-   - Pastikan format presentasi didukung dengan memeriksa [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
+**Bagaimana cara menangani format file yang tidak didukung?**  
+Pastikan format presentasi didukung dengan memeriksa [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 
-2. **Bisakah saya memperbarui slide satu per satu?**
-   - Tutorial ini berfokus pada properti tingkat dokumen, tetapi Anda dapat memanipulasi slide individual menggunakan metode Aspose.Slides.
+**Bisakah saya memperbarui slide satu per satu?**  
+Tutorial ini berfokus pada properti tingkat dokumen, tetapi Anda dapat memanipulasi slide individual menggunakan metode Aspose.Slides.
 
-3. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba gratis menawarkan fungsionalitas penuh tetapi mungkin memiliki tanda air evaluasi. Pertimbangkan untuk memperoleh lisensi sementara atau permanen untuk penggunaan produksi.
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba gratis menawarkan fungsionalitas penuh tetapi mungkin memiliki tanda air evaluasi. Pertimbangkan untuk memperoleh lisensi sementara atau permanen untuk penggunaan produksi.
 
-4. **Bagaimana cara mengatasi masalah instalasi dengan paket NuGet?**
-   - Pastikan proyek Anda menargetkan versi .NET framework yang kompatibel dan Anda memiliki akses internet untuk mencapai repositori NuGet.
+**Bagaimana cara mengatasi masalah instalasi dengan paket NuGet?**  
+Pastikan proyek Anda menargetkan versi .NET framework yang kompatibel dan Anda memiliki akses internet untuk mencapai repositori NuGet.
 
-5. **Bisakah Aspose.Slides diintegrasikan ke aplikasi web?**
-   - Ya, ini dapat digunakan di lingkungan desktop dan web dalam proyek ASP.NET.
+**Bisakah Aspose.Slides diintegrasikan ke aplikasi web?**  
+Ya, ini dapat digunakan di lingkungan desktop dan web dalam proyek ASP.NET.
 
 ## Sumber daya
 

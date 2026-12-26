@@ -139,16 +139,20 @@ Daha ileri gitmeye hazır mısınız? Aspose.Slides'daki diğer özellikleri ke�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı kullanarak sesle birlikte video da ekleyebilir miyim?**
-   - Evet, benzer şekilde video kareleri ekleyebilirsiniz. `AddVideoFrameEmbedded` yöntem.
-2. **Gömülü ses için hangi formatlar destekleniyor?**
-   - Genellikle MP3 ve WAV gibi yaygın formatlar desteklenir.
-3. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Dosya erişimi veya G/Ç sorunlarıyla ilgili istisnaları yönetmek için try-catch bloklarını kullanın.
-4. **Bu süreci birden fazla sunum için otomatikleştirmek mümkün müdür?**
-   - Evet, bir dizi sunum dosyası arasında geçiş yapabilir ve aynı mantığı uygulayabilirsiniz.
-5. **Aspose.Slides herhangi bir .NET ortamında çalışabilir mi?**
-   - .NET Framework ve .NET Core'un çeşitli sürümlerini destekler, bu da onu farklı ortamlar için çok yönlü hale getirir.
+**Aspose.Slides'ı kullanarak sesle birlikte video da ekleyebilir miyim?**  
+Evet, benzer şekilde video kareleri ekleyebilirsiniz. `AddVideoFrameEmbedded` yöntem.
+
+**Gömülü ses için hangi formatlar destekleniyor?**  
+Genellikle MP3 ve WAV gibi yaygın formatlar desteklenir.
+
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Dosya erişimi veya G/Ç sorunlarıyla ilgili istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Bu süreci birden fazla sunum için otomatikleştirmek mümkün müdür?**  
+Evet, bir dizi sunum dosyası arasında geçiş yapabilir ve aynı mantığı uygulayabilirsiniz.
+
+**Aspose.Slides herhangi bir .NET ortamında çalışabilir mi?**  
+.NET Framework ve .NET Core'un çeşitli sürümlerini destekler, bu da onu farklı ortamlar için çok yönlü hale getirir.
 
 ## Kaynaklar
 

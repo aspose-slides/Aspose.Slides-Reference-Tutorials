@@ -168,20 +168,20 @@ Siap membawa manajemen PowerPoint Anda ke tingkat berikutnya? Mulailah menerapka
 
 ## Bagian FAQ
 
-1. **Versi PowerPoint apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai macam format, dari format lama seperti PPT95 hingga format baru seperti PPTX dan ODP.
+**Versi PowerPoint apa yang didukung Aspose.Slides?**  
+Mendukung berbagai macam format, dari format lama seperti PPT95 hingga format baru seperti PPTX dan ODP.
 
-2. **Bisakah saya mengubah konten slide menggunakan Aspose.Slides?**
-   - Tentu saja! Anda dapat memperbarui teks, gambar, bentuk, dan lainnya secara terprogram.
+**Bisakah saya mengubah konten slide menggunakan Aspose.Slides?**  
+Tentu saja! Anda dapat memperbarui teks, gambar, bentuk, dan lainnya secara terprogram.
 
-3. **Bagaimana cara menangani pengecualian di Aspose.Slides?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan dengan baik, terutama saat menangani operasi I/O file.
+**Bagaimana cara menangani pengecualian di Aspose.Slides?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan dengan baik, terutama saat menangani operasi I/O file.
 
-4. **Apakah mungkin untuk mengubah presentasi ke dalam format yang berbeda?**
-   - Ya, Anda dapat mengekspor presentasi ke berbagai format termasuk file PDF dan gambar.
+**Apakah mungkin untuk mengubah presentasi ke dalam format yang berbeda?**  
+Ya, Anda dapat mengekspor presentasi ke berbagai format termasuk file PDF dan gambar.
 
-5. **Bisakah Aspose.Slides digunakan dalam aplikasi web?**
-   - Pasti! Kompatibel dengan .NET Core, sehingga cocok untuk lingkungan desktop dan web.
+**Bisakah Aspose.Slides digunakan dalam aplikasi web?**  
+Pasti! Kompatibel dengan .NET Core, sehingga cocok untuk lingkungan desktop dan web.
 
 ## Sumber daya
 

@@ -157,16 +157,21 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Az útmutató követésével megtanultad, hogyan hozhatsz létre dinamikus fánkdiagramokat az Aspose.Slides for Python segítségével. Ezek a vizualizációk javíthatják a prezentációidat azáltal, hogy emészthetőbbé és lebilincselőbbé teszik az adatokat. Folytasd a könyvtár funkcióinak felfedezését a diagramok további testreszabása és optimalizálása érdekében.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, kipróbálási célból ingyenes próbalicenccel kezdhet.
-2. **Hogyan változtathatom meg a diagram színeit az Aspose.Slides-ban?**
-   - Használd a `fill_format` tulajdonsággal beállíthatja a diagramelemek kívánt színét.
-3. **Lehetséges diagramokat képként exportálni?**
-   - Igen, a diagramokat tartalmazó diákat képformátumokba renderelheti a könyvtár renderelési funkcióinak használatával.
-4. **Milyen gyakori problémák merülnek fel diagramok hozzáadásakor?**
-   - A diagram mentése vagy megjelenítése előtt győződjön meg arról, hogy minden adatpont és kategória megfelelően hozzáadva van.
-5. **Integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**
-   - Abszolút! Használhatod olyan könyvtárakkal együtt, mint a Panda, a továbbfejlesztett adatkezelési képességek érdekében.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, kipróbálási célból ingyenes próbalicenccel kezdhet.
+
+**Hogyan változtathatom meg a diagram színeit az Aspose.Slides-ban?**  
+Használd a `fill_format` tulajdonsággal beállíthatja a diagramelemek kívánt színét.
+
+**Lehetséges diagramokat képként exportálni?**  
+Igen, a diagramokat tartalmazó diákat képformátumokba renderelheti a könyvtár renderelési funkcióinak használatával.
+
+**Milyen gyakori problémák merülnek fel diagramok hozzáadásakor?**  
+A diagram mentése vagy megjelenítése előtt győződjön meg arról, hogy minden adatpont és kategória megfelelően hozzáadva van.
+
+**Integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Abszolút! Használhatod olyan könyvtárakkal együtt, mint a Panda, a továbbfejlesztett adatkezelési képességek érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

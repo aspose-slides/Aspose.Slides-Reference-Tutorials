@@ -137,16 +137,21 @@ Mengubah gaya warna bentuk SmartArt di PowerPoint menggunakan Aspose.Slides untu
 **Ajakan Bertindak:** Mulailah menerapkan solusi ini dalam proyek Anda hari ini untuk presentasi yang memukau secara visual!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka canggih yang memungkinkan manipulasi file PowerPoint secara terprogram, mendukung berbagai operasi seperti mengedit konten, memformat slide, dan banyak lagi.
-2. **Bagaimana cara mengubah gaya warna semua bentuk SmartArt dalam presentasi?**
-   - Ulangi setiap slide dan bentuk, terapkan perubahan warna seperti yang ditunjukkan di atas untuk setiap bentuk.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara agar fungsionalitas penuh dapat digunakan selama pengembangan.
-4. **Bagaimana jika presentasi saya berisi beberapa slide?**
-   - Sesuaikan kode untuk mengulang semua slide dengan mengganti `get_Item(0)` dengan `presentation.getSlides()` dan mengulangi koleksi ini.
-5. **Bagaimana cara menangani pengecualian di Aspose.Slides?**
-   - Gunakan blok try-catch di sekitar operasi Aspose.Slides Anda untuk menangani dengan baik kesalahan apa pun yang mungkin terjadi selama eksekusi.
+
+**Apa itu Aspose.Slides?**  
+Pustaka canggih yang memungkinkan manipulasi file PowerPoint secara terprogram, mendukung berbagai operasi seperti mengedit konten, memformat slide, dan banyak lagi.
+
+**Bagaimana cara mengubah gaya warna semua bentuk SmartArt dalam presentasi?**  
+Ulangi setiap slide dan bentuk, terapkan perubahan warna seperti yang ditunjukkan di atas untuk setiap bentuk.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara agar fungsionalitas penuh dapat digunakan selama pengembangan.
+
+**Bagaimana jika presentasi saya berisi beberapa slide?**  
+Sesuaikan kode untuk mengulang semua slide dengan mengganti `get_Item(0)` dengan `presentation.getSlides()` dan mengulangi koleksi ini.
+
+**Bagaimana cara menangani pengecualian di Aspose.Slides?**  
+Gunakan blok try-catch di sekitar operasi Aspose.Slides Anda untuk menangani dengan baik kesalahan apa pun yang mungkin terjadi selama eksekusi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

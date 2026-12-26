@@ -133,20 +133,21 @@ W tym samouczku przyjrzeliśmy się sposobowi pobierania i uzyskiwania dostępu 
 Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć rozwiązanie w swoich projektach i zobacz, jak może ono zmienić Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Czym jest kształt Ink w programie PowerPoint?**
-   - Kształt Ink pozwala użytkownikom rysować linie o dowolnym kształcie bezpośrednio na slajdach, co przydaje się przy dodawaniu adnotacji i tworzeniu projektów kreatywnych.
 
-2. **Jak upewnić się, że Aspose.Slides będzie działać prawidłowo z moim projektem .NET?**
-   - Sprawdź zgodność wersji .NET swojego projektu i upewnij się, że wszystkie zależności zostały zainstalowane.
+**Czym jest kształt Ink w programie PowerPoint?**  
+Kształt Ink pozwala użytkownikom rysować linie o dowolnym kształcie bezpośrednio na slajdach, co przydaje się przy dodawaniu adnotacji i tworzeniu projektów kreatywnych.
 
-3. **Czy mogę modyfikować wiele kształtów Ink jednocześnie?**
-   - Tak, przeglądając kolekcję kształtów slajdu, można programowo wprowadzać zmiany do każdego obiektu Ink.
+**Jak upewnić się, że Aspose.Slides będzie działać prawidłowo z moim projektem .NET?**  
+Sprawdź zgodność wersji .NET swojego projektu i upewnij się, że wszystkie zależności zostały zainstalowane.
 
-4. **Co zrobić, jeśli moja prezentacja nie zawiera żadnych kształtów Ink?**
-   - Zadbaj o to, aby Twoja prezentacja zawierała przynajmniej jeden kształt Ink lub dostosuj kod, aby sprawnie obsługiwał takie scenariusze.
+**Czy mogę modyfikować wiele kształtów Ink jednocześnie?**  
+Tak, przeglądając kolekcję kształtów slajdu, można programowo wprowadzać zmiany do każdego obiektu Ink.
 
-5. **Jak obsługiwać licencjonowanie Aspose.Slides w środowisku produkcyjnym?**
-   - Kup licencję subskrypcyjną i zastosuj ją za pomocą `License.SetLicense()` metoda pokazana wcześniej.
+**Co zrobić, jeśli moja prezentacja nie zawiera żadnych kształtów Ink?**  
+Zadbaj o to, aby Twoja prezentacja zawierała przynajmniej jeden kształt Ink lub dostosuj kod, aby sprawnie obsługiwał takie scenariusze.
+
+**Jak obsługiwać licencjonowanie Aspose.Slides w środowisku produkcyjnym?**  
+Kup licencję subskrypcyjną i zastosuj ją za pomocą `License.SetLicense()` metoda pokazana wcześniej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -144,16 +144,21 @@ Ontdek meer functies van Aspose.Slides door de uitgebreide documentatie te raadp
 Probeer deze technieken eens uit in uw volgende project en zie hoe ze uw workflow stroomlijnen!
 
 ## FAQ-sectie
-1. **Wat is een aangepaste eigenschap in PowerPoint?**
-   - Aangepaste eigenschappen zijn sleutel-waardeparen waarin aanvullende metagegevens over de presentatie worden opgeslagen.
-2. **Kan Aspose.Slides gebruikt worden voor grote presentaties?**
-   - Ja, maar houd rekening met prestatietips om het gebruik van bronnen te optimaliseren.
-3. **Is het mogelijk om nieuwe aangepaste eigenschappen toe te voegen?**
-   - Absoluut! U kunt nieuwe aangepaste eigenschappen maken en instellen met `documentProperties.AddCustomPropertyValue`.
-4. **Hoe ga ik om met fouten tijdens het wijzigen van een eigenschap?**
-   - Implementeer try-catch-blokken om uitzonderingen zoals problemen met bestandstoegang of ongeldige bewerkingen te beheren.
-5. **Kan Aspose.Slides worden geïntegreerd met andere .NET-bibliotheken?**
-   - Ja, het is ontworpen voor naadloze integratie binnen het .NET-ecosysteem.
+
+**Wat is een aangepaste eigenschap in PowerPoint?**  
+Aangepaste eigenschappen zijn sleutel-waardeparen waarin aanvullende metagegevens over de presentatie worden opgeslagen.
+
+**Kan Aspose.Slides gebruikt worden voor grote presentaties?**  
+Ja, maar houd rekening met prestatietips om het gebruik van bronnen te optimaliseren.
+
+**Is het mogelijk om nieuwe aangepaste eigenschappen toe te voegen?**  
+Absoluut! U kunt nieuwe aangepaste eigenschappen maken en instellen met `documentProperties.AddCustomPropertyValue`.
+
+**Hoe ga ik om met fouten tijdens het wijzigen van een eigenschap?**  
+Implementeer try-catch-blokken om uitzonderingen zoals problemen met bestandstoegang of ongeldige bewerkingen te beheren.
+
+**Kan Aspose.Slides worden geïntegreerd met andere .NET-bibliotheken?**  
+Ja, het is ontworpen voor naadloze integratie binnen het .NET-ecosysteem.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

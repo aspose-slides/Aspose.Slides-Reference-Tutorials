@@ -112,16 +112,20 @@ Bạn đã học cách sử dụng Aspose.Slides for Python để thêm và đá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Đánh dấu một hình dạng để trang trí có tác dụng gì?**
-   - Nó đảm bảo vị trí và kích thước của hình dạng không thay đổi trong quá trình điều chỉnh bố cục.
-2. **Tôi có thể thử nghiệm tính năng này mà không có giới hạn như thế nào?**
-   - Nhận giấy phép tạm thời từ Aspose để mở khóa toàn bộ chức năng cho mục đích thử nghiệm.
-3. **Tôi có thể sử dụng Aspose.Slides với các thư viện Python khác không?**
-   - Có, nó tích hợp tốt với nhiều công cụ xử lý và trực quan hóa dữ liệu.
-4. **Nếu hình dạng không được đánh dấu chính xác là hình trang trí thì sao?**
-   - Đảm bảo bạn đã thiết lập `is_decorative = True` ngay sau khi tạo hình.
-5. **Có hạn chế nào khi đánh dấu hình dạng là hình trang trí không?**
-   - Thuộc tính trang trí chủ yếu được áp dụng trong quá trình thay đổi bố cục và có thể không ảnh hưởng đến các điều chỉnh thủ công sau khi tạo.
+**Đánh dấu một hình dạng để trang trí có tác dụng gì?**  
+Nó đảm bảo vị trí và kích thước của hình dạng không thay đổi trong quá trình điều chỉnh bố cục.
+
+**Tôi có thể thử nghiệm tính năng này mà không có giới hạn như thế nào?**  
+Nhận giấy phép tạm thời từ Aspose để mở khóa toàn bộ chức năng cho mục đích thử nghiệm.
+
+**Tôi có thể sử dụng Aspose.Slides với các thư viện Python khác không?**  
+Có, nó tích hợp tốt với nhiều công cụ xử lý và trực quan hóa dữ liệu.
+
+**Nếu hình dạng không được đánh dấu chính xác là hình trang trí thì sao?**  
+Đảm bảo bạn đã thiết lập `is_decorative = True` ngay sau khi tạo hình.
+
+**Có hạn chế nào khi đánh dấu hình dạng là hình trang trí không?**  
+Thuộc tính trang trí chủ yếu được áp dụng trong quá trình thay đổi bố cục và có thể không ảnh hưởng đến các điều chỉnh thủ công sau khi tạo.
 
 ## Tài nguyên
 

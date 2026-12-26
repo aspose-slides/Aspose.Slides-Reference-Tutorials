@@ -149,20 +149,20 @@ Siguiendo esta guía, ha aprendido a convertir eficazmente presentaciones de Pow
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el tipo de compresión predeterminado para la conversión TIFF?**
-   - El valor predeterminado es LZW (Lempel-Ziv-Welch), que equilibra la calidad y el tamaño del archivo.
+**¿Cuál es el tipo de compresión predeterminado para la conversión TIFF?**  
+El valor predeterminado es LZW (Lempel-Ziv-Welch), que equilibra la calidad y el tamaño del archivo.
 
-2. **¿Puedo ajustar la configuración de DPI de forma independiente?**
-   - Sí, `DpiX` y `DpiY` le permite configurar DPI horizontal y vertical por separado.
+**¿Puedo ajustar la configuración de DPI de forma independiente?**  
+Sí, `DpiX` y `DpiY` le permite configurar DPI horizontal y vertical por separado.
 
-3. **¿Cómo puedo incluir notas de diapositivas en la salida TIFF?**
-   - Usar `NotesCommentsLayoutingOptions` para colocar notas en la parte inferior de cada diapositiva.
+**¿Cómo puedo incluir notas de diapositivas en la salida TIFF?**  
+Usar `NotesCommentsLayoutingOptions` para colocar notas en la parte inferior de cada diapositiva.
 
-4. **¿Qué pasa si mis archivos TIFF de salida son demasiado grandes?**
-   - Considere reducir la resolución (DPI) o ajustar la configuración de compresión.
+**¿Qué pasa si mis archivos TIFF de salida son demasiado grandes?**  
+Considere reducir la resolución (DPI) o ajustar la configuración de compresión.
 
-5. **¿Aspose.Slides para .NET es de uso gratuito?**
-   - Hay una licencia temporal disponible para fines de prueba; compre una licencia completa para un uso extendido.
+**¿Aspose.Slides para .NET es de uso gratuito?**  
+Hay una licencia temporal disponible para fines de prueba; compre una licencia completa para un uso extendido.
 
 ## Recursos
 

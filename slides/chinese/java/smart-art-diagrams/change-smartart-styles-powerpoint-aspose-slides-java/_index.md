@@ -139,16 +139,21 @@ if (presentation != null) presentation.dispose();
 - 加入 [Aspose 社区论坛](https://forum.aspose.com/c/slides/11) 讨论想法并获得支持。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 一个强大的库，允许您使用 Java 以编程方式创建、修改和转换 PowerPoint 演示文稿。
-2. **除了 SmartArt 样式之外，我还可以更改其他元素吗？**
-   - 是的，Aspose.Slides 支持各种演示元素的广泛自定义选项。
-3. **如何解决演示文稿加载问题？**
-   - 确保文件路径正确并且您具有访问文件的必要权限。
-4. **在大型项目中使用 Aspose.Slides 有哪些最佳实践？**
-   - 通过有效管理内存和及时处理对象来优化资源使用。
-5. **在哪里可以找到更多示例和教程？**
-   - 访问 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和代码示例。
+
+**什么是 Aspose.Slides for Java？**  
+一个强大的库，允许您使用 Java 以编程方式创建、修改和转换 PowerPoint 演示文稿。
+
+**除了 SmartArt 样式之外，我还可以更改其他元素吗？**  
+是的，Aspose.Slides 支持各种演示元素的广泛自定义选项。
+
+**如何解决演示文稿加载问题？**  
+确保文件路径正确并且您具有访问文件的必要权限。
+
+**在大型项目中使用 Aspose.Slides 有哪些最佳实践？**  
+通过有效管理内存和及时处理对象来优化资源使用。
+
+**在哪里可以找到更多示例和教程？**  
+访问 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和代码示例。
 
 ## 资源
 - **文档：** [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)

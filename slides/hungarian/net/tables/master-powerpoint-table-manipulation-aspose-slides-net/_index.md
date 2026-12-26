@@ -117,16 +117,22 @@ Ebben az oktatóanyagban áttekintettük, hogyan férhet hozzá és módosíthat
 Készen állsz a megvalósításra? Próbáld ki a megoldást, és nézd meg, hogyan alakíthatja át PowerPoint munkafolyamatodat!
 ## GYIK szekció (H2)
 Íme néhány gyakori kérdés, ami felmerülhet benned:
-1. **Hogyan kezelhetem az egyesített cellákat tartalmazó táblázatokat az Aspose.Slides for .NET használatával?**
-   - Az egyesített cellák hasonlóképpen érhetők el; ügyeljen a helyes indexek azonosítására.
-2. **Formázhatom a táblázat celláit programozottan?**
-   - Igen, az Aspose.Slides lehetővé teszi a cellaformázást, beleértve a betűméretet, színt és szegélyeket.
-3. **Lehetséges új táblázatokat hozzáadni egy diához az Aspose.Slides for .NET segítségével?**
-   - Természetesen! Szükség szerint létrehozhatsz és beszúrhatsz új táblázatokat.
-4. **Milyen korlátai vannak az Aspose.Slides for .NET használatának PowerPoint fájlok módosításakor?**
-   - Bár nagy teljesítményű, a teljesítmény fenntartása érdekében ügyeljen a fájlméret-korlátok és a bonyolultsági követelmények betartására.
-5. **Hogyan frissíthetek csak bizonyos diákat a táblázat módosításaival?**
-   - A diaindexelés segítségével a frissítéseket a bemutató adott diákra irányíthatja.
+
+**Hogyan kezelhetem az egyesített cellákat tartalmazó táblázatokat az Aspose.Slides for .NET használatával?**  
+Az egyesített cellák hasonlóképpen érhetők el; ügyeljen a helyes indexek azonosítására.
+
+**Formázhatom a táblázat celláit programozottan?**  
+Igen, az Aspose.Slides lehetővé teszi a cellaformázást, beleértve a betűméretet, színt és szegélyeket.
+
+**Lehetséges új táblázatokat hozzáadni egy diához az Aspose.Slides for .NET segítségével?**  
+Természetesen! Szükség szerint létrehozhatsz és beszúrhatsz új táblázatokat.
+
+**Milyen korlátai vannak az Aspose.Slides for .NET használatának PowerPoint fájlok módosításakor?**  
+Bár nagy teljesítményű, a teljesítmény fenntartása érdekében ügyeljen a fájlméret-korlátok és a bonyolultsági követelmények betartására.
+
+**Hogyan frissíthetek csak bizonyos diákat a táblázat módosításaival?**  
+A diaindexelés segítségével a frissítéseket a bemutató adott diákra irányíthatja.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése .NET-hez](https://releases.aspose.com/slides/net/)

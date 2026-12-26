@@ -178,16 +178,20 @@ Los próximos pasos incluyen explorar características más avanzadas de Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca para gestionar presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice pip: `pip install aspose.slides`.
-3. **¿Puedo comprobar contraseñas en formatos OpenXML usando esta biblioteca?**
-   - Sí, Aspose.Slides admite varios formatos de archivos de Microsoft Office, incluido OpenXML.
-4. **¿Qué pasa si mi presentación está dañada?**
-   - Maneje las excepciones con elegancia para garantizar que su aplicación permanezca estable.
-5. **¿Existe un límite en la cantidad de archivos que puedo procesar?**
-   - No hay límites inherentes; sin embargo, el rendimiento puede variar según los recursos del sistema y la complejidad del archivo.
+**¿Qué es Aspose.Slides?**  
+Una biblioteca para gestionar presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo comprobar contraseñas en formatos OpenXML usando esta biblioteca?**  
+Sí, Aspose.Slides admite varios formatos de archivos de Microsoft Office, incluido OpenXML.
+
+**¿Qué pasa si mi presentación está dañada?**  
+Maneje las excepciones con elegancia para garantizar que su aplicación permanezca estable.
+
+**¿Existe un límite en la cantidad de archivos que puedo procesar?**  
+No hay límites inherentes; sin embargo, el rendimiento puede variar según los recursos del sistema y la complejidad del archivo.
 
 ## Recursos
 

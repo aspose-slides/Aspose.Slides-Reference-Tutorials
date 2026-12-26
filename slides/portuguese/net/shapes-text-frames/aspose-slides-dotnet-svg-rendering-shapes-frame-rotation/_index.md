@@ -131,20 +131,20 @@ Explore mais recursos do Aspose.Slides ou integre esta funcionalidade aos seus p
 
 ## Seção de perguntas frequentes
 
-1. **O que é SVG e por que usá-lo em apresentações?**
-   - SVG significa Scalable Vector Graphics, ideal para gráficos web de alta qualidade devido à sua escalabilidade sem perda de qualidade.
+**O que é SVG e por que usá-lo em apresentações?**  
+SVG significa Scalable Vector Graphics, ideal para gráficos web de alta qualidade devido à sua escalabilidade sem perda de qualidade.
 
-2. **Como posso lidar com a renderização de vários slides ao mesmo tempo?**
-   - Use loops para iterar sobre cada slide da sua apresentação, aplicando o mesmo `SVGOptions`.
+**Como posso lidar com a renderização de vários slides ao mesmo tempo?**  
+Use loops para iterar sobre cada slide da sua apresentação, aplicando o mesmo `SVGOptions`.
 
-3. **Posso modificar outras propriedades de forma durante a conversão de SVG?**
-   - Aspose.Slides oferece amplas opções para personalizar formas além do tamanho do quadro e da rotação.
+**Posso modificar outras propriedades de forma durante a conversão de SVG?**  
+Aspose.Slides oferece amplas opções para personalizar formas além do tamanho do quadro e da rotação.
 
-4. **Quais são os problemas comuns ao renderizar SVGs com Aspose.Slides?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou tipos de forma não suportados. Certifique-se de que seu código lide com esses problemas com eficiência.
+**Quais são os problemas comuns ao renderizar SVGs com Aspose.Slides?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou tipos de forma não suportados. Certifique-se de que seu código lide com esses problemas com eficiência.
 
-5. **Como posso otimizar o desempenho ao trabalhar com apresentações grandes?**
-   - Otimize processando slides em lotes e garantindo o gerenciamento eficiente da memória por meio do descarte adequado de objetos.
+**Como posso otimizar o desempenho ao trabalhar com apresentações grandes?**  
+Otimize processando slides em lotes e garantindo o gerenciamento eficiente da memória por meio do descarte adequado de objetos.
 
 ## Recursos
 

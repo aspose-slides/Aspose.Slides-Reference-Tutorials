@@ -149,16 +149,20 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit, vagy 
 
 ## GYIK szekció
 
-1. **Hogyan állíthatom be az Aspose.Slides-t egy nagy projekthez?**
-   - Használj Mavent vagy Gradle-t a függőségek hatékony kezeléséhez.
-2. **Testreszabhatom tovább a PDF kimenetet?**
-   - Igen, `PdfOptions` különféle beállításokat kínál, például a megfelelőségi szinteket és a titkosítást.
-3. **Mi van, ha a konverzióm félúton meghiúsul?**
-   - A részleges konverziók szabályos kezeléséhez implementáljon hibakezelést a folyamathíváson belül.
-4. **Alkalmas ez a módszer valós idejű webes alkalmazásokhoz?**
-   - Nagy teljesítményű igények esetén érdemes megfontolni az aszinkron feldolgozást vagy a felhőalapú megoldásokat.
-5. **Hogyan kezeljem a rendelkezésre álló memóriánál nagyobb fájlokat?**
-   - Optimalizálja a Java virtuális gép beállításait és alkalmazzon hatékony fájlkezelési gyakorlatokat.
+**Hogyan állíthatom be az Aspose.Slides-t egy nagy projekthez?**  
+Használj Mavent vagy Gradle-t a függőségek hatékony kezeléséhez.
+
+**Testreszabhatom tovább a PDF kimenetet?**  
+Igen, `PdfOptions` különféle beállításokat kínál, például a megfelelőségi szinteket és a titkosítást.
+
+**Mi van, ha a konverzióm félúton meghiúsul?**  
+A részleges konverziók szabályos kezeléséhez implementáljon hibakezelést a folyamathíváson belül.
+
+**Alkalmas ez a módszer valós idejű webes alkalmazásokhoz?**  
+Nagy teljesítményű igények esetén érdemes megfontolni az aszinkron feldolgozást vagy a felhőalapú megoldásokat.
+
+**Hogyan kezeljem a rendelkezésre álló memóriánál nagyobb fájlokat?**  
+Optimalizálja a Java virtuális gép beállításait és alkalmazzon hatékony fájlkezelési gyakorlatokat.
 
 ## Erőforrás
 

@@ -154,20 +154,20 @@ Bu öğreticiyi takip ederek, Python için Aspose.Slides kullanarak sunumlardaki
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
 
-2. **Grafik veri tabloma farklı yazı tipleri nasıl uygularım?**
-   - Kullanın `font_name` mülk içinde `portion_format` Arial veya Times New Roman gibi belirli yazı tiplerini ayarlamak için.
+**Grafik veri tabloma farklı yazı tipleri nasıl uygularım?**  
+Kullanın `font_name` mülk içinde `portion_format` Arial veya Times New Roman gibi belirli yazı tiplerini ayarlamak için.
 
-3. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Sınırlamalarla deneme sürümünü indirip kullanabilirsiniz. Geliştirme sırasında genişletilmiş kullanım için geçici bir lisans mevcuttur.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Sınırlamalarla deneme sürümünü indirip kullanabilirsiniz. Geliştirme sırasında genişletilmiş kullanım için geçici bir lisans mevcuttur.
 
-4. **Grafik veri tablolarının yazı rengini değiştirmek mümkün müdür?**
-   - Evet, ayarla `portion_format.fill_format.fill_type` ve RGB değerlerini kullanarak istediğiniz renkleri ayarlayın.
+**Grafik veri tablolarının yazı rengini değiştirmek mümkün müdür?**  
+Evet, ayarla `portion_format.fill_format.fill_type` ve RGB değerlerini kullanarak istediğiniz renkleri ayarlayın.
 
-5. **Aspose.Slides'ta yazı tiplerini özelleştirirken oluşan hataları nasıl çözerim?**
-   - Tüm özelliklerin doğru şekilde referanslandığından ve uygulanmadan önce başlatıldığından emin olun. Sorunlar devam ederse kütüphaneye yönelik güncellemeleri veya yamaları kontrol edin.
+**Aspose.Slides'ta yazı tiplerini özelleştirirken oluşan hataları nasıl çözerim?**  
+Tüm özelliklerin doğru şekilde referanslandığından ve uygulanmadan önce başlatıldığından emin olun. Sorunlar devam ederse kütüphaneye yönelik güncellemeleri veya yamaları kontrol edin.
 
 ## Kaynaklar
 

@@ -88,16 +88,22 @@ Bạn đã học cách tạo hình dạng SmartArt bằng Aspose.Slides for Pyth
 Bạn đã sẵn sàng cải thiện slide của mình chưa? Hãy bắt đầu tạo các bài thuyết trình hấp dẫn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
 ### Những câu hỏi thường gặp về việc sử dụng Aspose.Slides cho Python
-1. **Làm thế nào để cài đặt Aspose.Slides trên hệ thống của tôi?**
-   - Sử dụng lệnh pip: `pip install aspose.slides`.
-2. **Một số bố cục SmartArt phổ biến có sẵn trong Aspose.Slides là gì?**
-   - Những loại phổ biến bao gồm Danh sách khối cơ bản, Luồng quy trình và Phân cấp.
-3. **Tôi có thể chỉnh sửa các tệp PowerPoint hiện có bằng thư viện này không?**
-   - Có, bạn có thể mở, chỉnh sửa và lưu bài thuyết trình bằng Aspose.Slides.
-4. **Tôi phải làm gì nếu cài đặt không thành công?**
-   - Kiểm tra khả năng tương thích với môi trường Python và đảm bảo pip được cập nhật.
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho các tính năng mở rộng?**
-   - Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để áp dụng.
+
+**Làm thế nào để cài đặt Aspose.Slides trên hệ thống của tôi?**  
+Sử dụng lệnh pip: `pip install aspose.slides`.
+
+**Một số bố cục SmartArt phổ biến có sẵn trong Aspose.Slides là gì?**  
+Những loại phổ biến bao gồm Danh sách khối cơ bản, Luồng quy trình và Phân cấp.
+
+**Tôi có thể chỉnh sửa các tệp PowerPoint hiện có bằng thư viện này không?**  
+Có, bạn có thể mở, chỉnh sửa và lưu bài thuyết trình bằng Aspose.Slides.
+
+**Tôi phải làm gì nếu cài đặt không thành công?**  
+Kiểm tra khả năng tương thích với môi trường Python và đảm bảo pip được cập nhật.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho các tính năng mở rộng?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để áp dụng.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 - **Tải xuống Aspose.Slides**: Truy cập bản phát hành mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/).

@@ -131,16 +131,20 @@ Genom att bemästra bläckkontroll med Aspose.Slides för Python kan du avsevär
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att bläckobjekt alltid är dolda i exporter?**
-   - Uppsättning `pdf_options.ink_options.hide_ink` till `True`.
-2. **Kan jag använda ROP-operationer utan att visa bläckobjekt?**
-   - Nej, ROP-operationer är endast tillämpliga när bläckobjekt visas.
-3. **Vad händer om min PDF-export är långsam eller använder för mycket minne?**
-   - Optimera din kod genom att hantera stora filer i segment och finjustera exportinställningar.
-4. **Finns det licenskostnader för att använda Aspose.Slides-funktioner?**
-   - Ja, efter en provperiod måste du köpa en licens för att få tillgång till alla funktioner.
-5. **Var kan jag hitta fler resurser om Aspose.Slides Python-integration?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) och supportforum.
+**Hur säkerställer jag att bläckobjekt alltid är dolda i exporter?**  
+Uppsättning `pdf_options.ink_options.hide_ink` till `True`.
+
+**Kan jag använda ROP-operationer utan att visa bläckobjekt?**  
+Nej, ROP-operationer är endast tillämpliga när bläckobjekt visas.
+
+**Vad händer om min PDF-export är långsam eller använder för mycket minne?**  
+Optimera din kod genom att hantera stora filer i segment och finjustera exportinställningar.
+
+**Finns det licenskostnader för att använda Aspose.Slides-funktioner?**  
+Ja, efter en provperiod måste du köpa en licens för att få tillgång till alla funktioner.
+
+**Var kan jag hitta fler resurser om Aspose.Slides Python-integration?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) och supportforum.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

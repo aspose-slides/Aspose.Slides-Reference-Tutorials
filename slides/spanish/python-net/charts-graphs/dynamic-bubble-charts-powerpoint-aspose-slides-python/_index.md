@@ -141,20 +141,20 @@ En este tutorial, explicamos cómo crear y escalar gráficos de burbujas dinámi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para Python?**
-   - Es una biblioteca para crear, modificar y convertir presentaciones de PowerPoint mediante programación.
+**¿Para qué se utiliza Aspose.Slides para Python?**  
+Es una biblioteca para crear, modificar y convertir presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo puedo ajustar el tamaño de las burbujas más allá del 150%?**
-   - Ajustar el `bubble_size_scale` propiedad a su valor deseado dentro de límites razonables para mantener la legibilidad.
+**¿Cómo puedo ajustar el tamaño de las burbujas más allá del 150%?**  
+Ajustar el `bubble_size_scale` propiedad a su valor deseado dentro de límites razonables para mantener la legibilidad.
 
-3. **¿Puede Aspose.Slides gestionar grandes conjuntos de datos de manera eficiente?**
-   - Sí, con una optimización y una estructura adecuadas, se pueden gestionar grandes volúmenes de datos de forma eficaz.
+**¿Puede Aspose.Slides gestionar grandes conjuntos de datos de manera eficiente?**  
+Sí, con una optimización y una estructura adecuadas, se pueden gestionar grandes volúmenes de datos de forma eficaz.
 
-4. **¿Dónde puedo encontrar más tipos de gráficos compatibles con Aspose.Slides?**
-   - Consulte la [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para obtener una lista completa de opciones de gráficos.
+**¿Dónde puedo encontrar más tipos de gráficos compatibles con Aspose.Slides?**  
+Consulte la [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para obtener una lista completa de opciones de gráficos.
 
-5. **¿Qué debo hacer si mi presentación no se guarda correctamente?**
-   - Verifique la ruta de su archivo y sus permisos, y asegúrese de tener el acceso de escritura necesario en su directorio.
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Verifique la ruta de su archivo y sus permisos, y asegúrese de tener el acceso de escritura necesario en su directorio.
 
 ## Recursos
 

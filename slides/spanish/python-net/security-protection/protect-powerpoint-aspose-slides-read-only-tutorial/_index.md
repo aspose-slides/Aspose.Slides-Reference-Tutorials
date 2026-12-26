@@ -122,16 +122,20 @@ En este tutorial, aprendiste a configurar presentaciones como de solo lectura re
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito recomendado de configurar una presentación de PowerPoint como de sólo lectura?**
-   - Sugiere que el documento no debe editarse, proporcionando una capa de protección contra cambios no autorizados.
-2. **¿Cómo puedo comprar una licencia de Aspose.Slides para uso extendido?**
-   - Visita [Compra de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
-3. **¿Puede esta función funcionar con presentaciones grandes?**
-   - Sí, pero considere optimizar el rendimiento como se analiza en el tutorial.
-4. **¿Hay alguna forma de aplicar estrictamente el estado de solo lectura?**
-   - Puede establecer configuraciones de protección estrictas utilizando las funciones del administrador de protección de Aspose.Slides.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Python?**
-   - Explora la documentación en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
+**¿Cuál es el propósito recomendado de configurar una presentación de PowerPoint como de sólo lectura?**  
+Sugiere que el documento no debe editarse, proporcionando una capa de protección contra cambios no autorizados.
+
+**¿Cómo puedo comprar una licencia de Aspose.Slides para uso extendido?**  
+Visita [Compra de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
+
+**¿Puede esta función funcionar con presentaciones grandes?**  
+Sí, pero considere optimizar el rendimiento como se analiza en el tutorial.
+
+**¿Hay alguna forma de aplicar estrictamente el estado de solo lectura?**  
+Puede establecer configuraciones de protección estrictas utilizando las funciones del administrador de protección de Aspose.Slides.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Python?**  
+Explora la documentación en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentación:** [Documentación de Python de Aspose Slides](https://reference.aspose.com/slides/python-net/)

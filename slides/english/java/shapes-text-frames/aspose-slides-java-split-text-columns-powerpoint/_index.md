@@ -169,20 +169,20 @@ Consider exploring further features of Aspose.Slides or integrating this solutio
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Java?**
-   - Use Maven, Gradle, or download the JAR directly from [Aspose](https://releases.aspose.com/slides/java/).
+**How do I install Aspose.Slides for Java?**  
+Use Maven, Gradle, or download the JAR directly from [Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Can I use this library with other programming languages?**
-   - Yes, Aspose offers versions for .NET, C++, and more.
+**Can I use this library with other programming languages?**  
+Yes, Aspose offers versions for .NET, C++, and more.
 
-3. **What if my text doesn't split correctly into columns?**
-   - Ensure your `TextFrame` content is formatted properly before splitting.
+**What if my text doesn't split correctly into columns?**  
+Ensure your `TextFrame` content is formatted properly before splitting.
 
-4. **How do I obtain a temporary license for full access?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/temporary-license/) for instructions.
+**How do I obtain a temporary license for full access?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/temporary-license/) for instructions.
 
-5. **Where can I find more examples and documentation?**
-   - Explore the [Aspose.Slides Java Docs](https://reference.aspose.com/slides/java/).
+**Where can I find more examples and documentation?**  
+Explore the [Aspose.Slides Java Docs](https://reference.aspose.com/slides/java/).
 
 ## Resources
 

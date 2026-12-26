@@ -150,20 +150,20 @@ Ez az oktatóanyag lépésről lépésre bemutatta a PowerPoint táblázatsorokb
 
 ## GYIK szekció (H2)
 
-1. **Formázhatok szöveget több sorban lévő cellákban egyszerre?**
-   - Igen, iterálj végig a módosítani kívánt sorokon egy cikluson belül.
+**Formázhatok szöveget több sorban lévő cellákban egyszerre?**  
+Igen, iterálj végig a módosítani kívánt sorokon egy cikluson belül.
 
-2. **Mi van, ha a táblázatom nem az első dián van?**
-   - Hozzáférés az indexével: `presentation.slides[index].shapes[0]`.
+**Mi van, ha a táblázatom nem az első dián van?**  
+Hozzáférés az indexével: `presentation.slides[index].shapes[0]`.
 
-3. **Hogyan változtathatom meg a szöveg színét az Aspose.Slides Pythonban?**
-   - Használat `PortionFormat().fill_format.fill_type` és állítsa be a kívánt színt.
+**Hogyan változtathatom meg a szöveg színét az Aspose.Slides Pythonban?**  
+Használat `PortionFormat().fill_format.fill_type` és állítsa be a kívánt színt.
 
-4. **Lehetséges félkövér formázást alkalmazni az Aspose.Slides segítségével?**
-   - Igen, használom `portion_format.font_bold = slides.NullableBool.True`.
+**Lehetséges félkövér formázást alkalmazni az Aspose.Slides segítségével?**  
+Igen, használom `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Milyen korlátai vannak a szövegformázásnak az Aspose.Slides Python használatával?**
-   - Bár sokoldalúak, egyes nagyon réstípusú betűtípus-effektusok manuális beállítást igényelhetnek a PowerPointban.
+**Milyen korlátai vannak a szövegformázásnak az Aspose.Slides Python használatával?**  
+Bár sokoldalúak, egyes nagyon réstípusú betűtípus-effektusok manuális beállítást igényelhetnek a PowerPointban.
 
 ## Erőforrás
 

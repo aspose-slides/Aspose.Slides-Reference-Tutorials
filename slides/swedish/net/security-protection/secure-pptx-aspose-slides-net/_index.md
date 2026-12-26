@@ -142,16 +142,21 @@ Som nästa steg kan du överväga att utforska avancerade funktioner i Aspose.Sl
 **Uppmaning till handling**Implementera dessa säkerhetsåtgärder i dina nuvarande projekt idag och se vilken skillnad det gör!
 
 ## FAQ-sektion
-1. **Hur uppdaterar jag en befintlig presentation med ett lösenord?**
-   - Ladda presentationen med Aspose.Slides, använd `Encrypt` metod och spara den sedan.
-2. **Kan jag ta bort lösenordsskyddet från dokumentegenskaperna?**
-   - Ja, använd `DecryptDocumentProperties` metod för att ta bort lösenordsskydd.
-3. **Vilka är vanliga problem när man sparar presentationer?**
-   - Se till att filsökvägarna är korrekta och att behörigheter är inställda för att skriva filer.
-4. **Är Aspose.Slides kompatibel med alla .NET-versioner?**
-   - Den stöder flera .NET-ramverk, inklusive .NET Core och .NET 5+.
-5. **Hur felsöker jag krypteringsfel i mina presentationer?**
-   - Kontrollera att lösenordet är korrekt och att det inte finns några stavfel eller syntaxfel i din kod.
+
+**Hur uppdaterar jag en befintlig presentation med ett lösenord?**  
+Ladda presentationen med Aspose.Slides, använd `Encrypt` metod och spara den sedan.
+
+**Kan jag ta bort lösenordsskyddet från dokumentegenskaperna?**  
+Ja, använd `DecryptDocumentProperties` metod för att ta bort lösenordsskydd.
+
+**Vilka är vanliga problem när man sparar presentationer?**  
+Se till att filsökvägarna är korrekta och att behörigheter är inställda för att skriva filer.
+
+**Är Aspose.Slides kompatibel med alla .NET-versioner?**  
+Den stöder flera .NET-ramverk, inklusive .NET Core och .NET 5+.
+
+**Hur felsöker jag krypteringsfel i mina presentationer?**  
+Kontrollera att lösenordet är korrekt och att det inte finns några stavfel eller syntaxfel i din kod.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/)

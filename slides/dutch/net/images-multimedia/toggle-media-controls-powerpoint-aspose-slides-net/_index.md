@@ -135,20 +135,21 @@ Het beheersen van de mogelijkheid om mediabediening in PowerPoint-dia's te bedie
 Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze oplossingen vandaag nog!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides voor .NET gebruikt?**
-   - Aspose.Slides voor .NET is een uitgebreide bibliotheek voor het programmatisch beheren van PowerPoint-bestanden, waarmee ontwikkelaars dia's kunnen maken en bewerken.
 
-2. **Hoe schakel ik mediabediening in mijn presentatie in met Aspose.Slides?**
-   - Stel de `ShowMediaControls` eigendom van `SlideShowSettings` naar `true`.
+**Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
+Aspose.Slides voor .NET is een uitgebreide bibliotheek voor het programmatisch beheren van PowerPoint-bestanden, waarmee ontwikkelaars dia's kunnen maken en bewerken.
 
-3. **Kan ik mediabedieningen uitschakelen nadat ik ze heb ingeschakeld?**
-   - Ja, gewoon instellen `ShowMediaControls` naar `false` wanneer je ze wilt verbergen.
+**Hoe schakel ik mediabediening in mijn presentatie in met Aspose.Slides?**  
+Stel de `ShowMediaControls` eigendom van `SlideShowSettings` naar `true`.
 
-4. **Wat zijn enkele prestatieoverwegingen bij het gebruik van Aspose.Slides?**
-   - Optimaliseer de grootte van uw presentatie en beheer bronnen efficiënt binnen uw .NET-toepassing.
+**Kan ik mediabedieningen uitschakelen nadat ik ze heb ingeschakeld?**  
+Ja, gewoon instellen `ShowMediaControls` naar `false` wanneer je ze wilt verbergen.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?**
-   - Bezoek de officiële [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/).
+**Wat zijn enkele prestatieoverwegingen bij het gebruik van Aspose.Slides?**  
+Optimaliseer de grootte van uw presentatie en beheer bronnen efficiënt binnen uw .NET-toepassing.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?**  
+Bezoek de officiële [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/).
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

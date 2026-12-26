@@ -190,20 +190,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **我可以将 Aspose.Slides for Java 与其他编程语言一起使用吗？**
-   是的，Aspose 提供多种语言的库，包括 .NET 和 C++。
+**我可以将 Aspose.Slides for Java 与其他编程语言一起使用吗？**  
+是的，Aspose 提供多种语言的库，包括 .NET 和 C++。
 
-2. **演示文稿中文本列的主要用途是什么？**
-   文本列有助于在单张幻灯片上整齐地组织内容，使其更易于阅读并清晰地呈现数据。
+**演示文稿中文本列的主要用途是什么？**  
+文本列有助于在单张幻灯片上整齐地组织内容，使其更易于阅读并清晰地呈现数据。
 
-3. **如果遇到问题，如何获得支持？**
-   访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 获得社区支持或直接通过其联系 Aspose [支持页面](https://purchase。aspose.com/support).
+**如果遇到问题，如何获得支持？**  
+访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 获得社区支持或直接通过其联系 Aspose [支持页面](https://purchase。aspose.com/support).
 
-4. **我可以在文本框架中设置的列数有限制吗？**
-   虽然实际限制取决于您的具体用例，但该库可以有效地处理多列。
+**我可以在文本框架中设置的列数有限制吗？**  
+虽然实际限制取决于您的具体用例，但该库可以有效地处理多列。
 
-5. **如何更新我的 Aspose.Slides 库版本？**
-   按照上述 Maven 或 Gradle 的安装步骤，确保您拥有最新版本 [Aspose 发布](https://releases。aspose.com/slides/java/).
+**如何更新我的 Aspose.Slides 库版本？**  
+按照上述 Maven 或 Gradle 的安装步骤，确保您拥有最新版本 [Aspose 发布](https://releases。aspose.com/slides/java/).
 
 ## 资源
 - **文档：** 探索详细指南和 API 参考 [Aspose.Slides 文档](https://reference。aspose.com/slides/java/).

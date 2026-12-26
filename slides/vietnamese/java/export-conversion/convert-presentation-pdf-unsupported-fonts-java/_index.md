@@ -142,16 +142,21 @@ Bây giờ bạn có kỹ năng chuyển đổi bài thuyết trình thành PDF 
 Bạn đã sẵn sàng thử chưa? Hãy truy cập các tài nguyên bên dưới và bắt đầu triển khai ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Rasterizing trong chuyển đổi PDF là gì?** 
-   Quá trình raster hóa chuyển đổi văn bản thành hình ảnh, đảm bảo các phông chữ không được hỗ trợ sẽ hiển thị chính xác.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   Có, bản dùng thử miễn phí sẽ cho phép bạn khám phá các tính năng của nó.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   Sử dụng các biện pháp quản lý bộ nhớ và xử lý hàng loạt khi có thể.
-4. **Những vấn đề chuyển đổi thường gặp là gì?**
-   Thường xuyên xảy ra lỗi hiển thị phông chữ và lỗi đường dẫn tệp.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?**
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn chi tiết.
+
+**Rasterizing trong chuyển đổi PDF là gì?**  
+Quá trình raster hóa chuyển đổi văn bản thành hình ảnh, đảm bảo các phông chữ không được hỗ trợ sẽ hiển thị chính xác.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bản dùng thử miễn phí sẽ cho phép bạn khám phá các tính năng của nó.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ và xử lý hàng loạt khi có thể.
+
+**Những vấn đề chuyển đổi thường gặp là gì?**  
+Thường xuyên xảy ra lỗi hiển thị phông chữ và lỗi đường dẫn tệp.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

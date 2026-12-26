@@ -137,16 +137,21 @@ Jelajahi lebih banyak fitur Aspose.Slides atau integrasikan dengan sistem lain u
 Kami menganjurkan Anda untuk mencoba memodifikasi slide PowerPoint Anda sendiri sekarang! Jika Anda memiliki pertanyaan, jangan ragu untuk menjelajahi sumber daya kami atau menghubungi kami di forum dukungan.
 
 ## Bagian FAQ
-1. **Bisakah saya mengubah teks di semua jenis placeholder?**
-   - Ya, selama mereka dikenali oleh Aspose.Slides dan dapat ditransmisikan ke `AutoShape`.
-2. **Apakah mungkin untuk mengubah teks perintah untuk beberapa slide?**
-   - Tentu saja! Perluas loop untuk mengulang semua slide.
-3. **Bagaimana cara menangani tata letak khusus?**
-   - Tata letak khusus mungkin memerlukan identifikasi placeholder secara manual.
-4. **Bagaimana jika presentasi saya tidak dapat dimuat?**
-   - Pastikan jalur berkas sudah benar dan Anda mempunyai izin yang sesuai.
-5. **Bisakah Aspose.Slides bekerja dengan penyimpanan cloud?**
-   - Ya, dapat terintegrasi dengan berbagai layanan cloud untuk pengoperasian yang lancar.
+
+**Bisakah saya mengubah teks di semua jenis placeholder?**  
+Ya, selama mereka dikenali oleh Aspose.Slides dan dapat ditransmisikan ke `AutoShape`.
+
+**Apakah mungkin untuk mengubah teks perintah untuk beberapa slide?**  
+Tentu saja! Perluas loop untuk mengulang semua slide.
+
+**Bagaimana cara menangani tata letak khusus?**  
+Tata letak khusus mungkin memerlukan identifikasi placeholder secara manual.
+
+**Bagaimana jika presentasi saya tidak dapat dimuat?**  
+Pastikan jalur berkas sudah benar dan Anda mempunyai izin yang sesuai.
+
+**Bisakah Aspose.Slides bekerja dengan penyimpanan cloud?**  
+Ya, dapat terintegrasi dengan berbagai layanan cloud untuk pengoperasian yang lancar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -148,16 +148,21 @@ Az Aspose.Slides Java-beli használatakor a teljesítmény optimalizálása érd
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk hozzá és kérhetünk le makró hiperhivatkozásokat az Aspose.Slides for Java használatával. A következő lépéseket követve interaktív és dinamikus prezentációkat hozhat létre, amelyek fokozzák a felhasználói elköteleződést. További információkért érdemes lehet az Aspose.Slides további funkcióit megismerni, vagy más rendszerekkel integrálni.
 
 ## GYIK szekció
-1. **Mi az a makróhivatkozás?**
-   - Egy makróhivatkozás egy adott kódot indít el, ha rákattintunk egy bemutatóban.
-2. **Hogyan tudom megváltoztatni az alakzatok méretét és pozícióját a diákon?**
-   - Használd a `addAutoShape` a metódus paramétereit a méretek és a pozicionálás beállításához.
-3. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, de ügyeljen arra, hogy kövesse a memóriakezelés legjobb gyakorlatait.
-4. **Mi van, ha hibát tapasztalok egy hiperhivatkozás beállításakor?**
-   - Ellenőrizd, hogy az alakzat megfelelően van-e hozzáadva, és a makró neve létezik-e.
-5. **Hogyan tudhatok meg többet az Aspose.Slides haladó funkcióiról?**
-   - Felfedezés [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és API-referenciákért.
+
+**Mi az a makróhivatkozás?**  
+Egy makróhivatkozás egy adott kódot indít el, ha rákattintunk egy bemutatóban.
+
+**Hogyan tudom megváltoztatni az alakzatok méretét és pozícióját a diákon?**  
+Használd a `addAutoShape` a metódus paramétereit a méretek és a pozicionálás beállításához.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, de ügyeljen arra, hogy kövesse a memóriakezelés legjobb gyakorlatait.
+
+**Mi van, ha hibát tapasztalok egy hiperhivatkozás beállításakor?**  
+Ellenőrizd, hogy az alakzat megfelelően van-e hozzáadva, és a makró neve létezik-e.
+
+**Hogyan tudhatok meg többet az Aspose.Slides haladó funkcióiról?**  
+Felfedezés [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutató az Aspose.Slides Java-beli használatához: [Hivatalos dokumentáció](https://reference.aspose.com/slides/java/)

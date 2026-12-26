@@ -119,16 +119,21 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint dosyalarını XPS f
 Dönüşüm yolculuğunuza başlamaya hazır mısınız? Bu çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Dosya yollarım yanlışsa sorunu nasıl giderebilirim?**
-   - Dizinlerin mevcut olduğundan emin olun ve açıklık için mutlak yollar kullanın.
-2. **Aspose.Slides kullanarak birden fazla PPT dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, dosya adları listesini yineleyerek ve dönüştürme işlemini her birine uygulayarak.
-3. **Dönüştürülebilecek sunumların boyutunda bir sınır var mı?**
-   - Aspose.Slides büyük dosyaları iyi yönetir; ancak performans sistem kaynaklarına bağlı olarak değişebilir.
-4. **Aspose.Slides kullanarak PPT'lerimi XPS dışında hangi formatlara dönüştürebilirim?**
-   - Ayrıca PDF, resim formatları (JPEG, PNG) ve daha fazlasına da aktarabilirsiniz.
-5. **Aspose.Slides'ın gelişmiş özelliklerini nerede bulabilirim?**
-   - Keşfedin [resmi belgeler](https://reference.aspose.com/slides/python-net/) Ek işlevler hakkında kapsamlı kılavuzlar için.
+
+**Dosya yollarım yanlışsa sorunu nasıl giderebilirim?**  
+Dizinlerin mevcut olduğundan emin olun ve açıklık için mutlak yollar kullanın.
+
+**Aspose.Slides kullanarak birden fazla PPT dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, dosya adları listesini yineleyerek ve dönüştürme işlemini her birine uygulayarak.
+
+**Dönüştürülebilecek sunumların boyutunda bir sınır var mı?**  
+Aspose.Slides büyük dosyaları iyi yönetir; ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**Aspose.Slides kullanarak PPT'lerimi XPS dışında hangi formatlara dönüştürebilirim?**  
+Ayrıca PDF, resim formatları (JPEG, PNG) ve daha fazlasına da aktarabilirsiniz.
+
+**Aspose.Slides'ın gelişmiş özelliklerini nerede bulabilirim?**  
+Keşfedin [resmi belgeler](https://reference.aspose.com/slides/python-net/) Ek işlevler hakkında kapsamlı kılavuzlar için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları Python Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -158,16 +158,21 @@ Ya dominas el arte de reemplazar texto en diapositivas de PowerPoint con Aspose.
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes:
-1. **¿Cómo manejo la distinción entre mayúsculas y minúsculas al reemplazar texto?**
-   - Aspose.Slides realiza una búsqueda que distingue entre mayúsculas y minúsculas de manera predeterminada, pero puede modificar la lógica para ignorarlas.
-2. **¿Puedo reemplazar texto en varias presentaciones a la vez?**
-   - Sí, itere sobre sus archivos de presentación en un bucle y aplique la misma lógica.
-3. **¿Qué pasa si mi marcador de posición aparece como parte de otra palabra?**
-   - Ajuste sus criterios de búsqueda o utilice expresiones regulares para una coincidencia más precisa.
-4. **¿Existe soporte para reemplazar imágenes en lugar de texto?**
-   - Si bien este tutorial se centra en el texto, Aspose.Slides también ofrece API para administrar y reemplazar imágenes dentro de las presentaciones.
-5. **¿Cómo manejo diapositivas sin marcadores de posición?**
-   - Asegúrese de que su lógica incluya comprobaciones de la existencia de marcadores de posición antes de intentar realizar reemplazos.
+
+**¿Cómo manejo la distinción entre mayúsculas y minúsculas al reemplazar texto?**  
+Aspose.Slides realiza una búsqueda que distingue entre mayúsculas y minúsculas de manera predeterminada, pero puede modificar la lógica para ignorarlas.
+
+**¿Puedo reemplazar texto en varias presentaciones a la vez?**  
+Sí, itere sobre sus archivos de presentación en un bucle y aplique la misma lógica.
+
+**¿Qué pasa si mi marcador de posición aparece como parte de otra palabra?**  
+Ajuste sus criterios de búsqueda o utilice expresiones regulares para una coincidencia más precisa.
+
+**¿Existe soporte para reemplazar imágenes en lugar de texto?**  
+Si bien este tutorial se centra en el texto, Aspose.Slides también ofrece API para administrar y reemplazar imágenes dentro de las presentaciones.
+
+**¿Cómo manejo diapositivas sin marcadores de posición?**  
+Asegúrese de que su lógica incluya comprobaciones de la existencia de marcadores de posición antes de intentar realizar reemplazos.
 
 ## Recursos
 

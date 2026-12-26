@@ -126,20 +126,20 @@ Pertimbangkan untuk menjelajahi fitur lebih lanjut yang ditawarkan oleh Aspose.S
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` dari baris perintah.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` dari baris perintah.
 
-2. **Apa itu pola regex?**
-   - Pola regex digunakan untuk mencocokkan kombinasi karakter dalam string, memungkinkan manipulasi dan pencarian teks.
+**Apa itu pola regex?**  
+Pola regex digunakan untuk mencocokkan kombinasi karakter dalam string, memungkinkan manipulasi dan pencarian teks.
 
-3. **Bisakah saya menyorot beberapa bentuk atau slide sekaligus?**
-   - Ya, ulangi semua bentuk atau slide dan terapkan penyorotan sesuai kebutuhan.
+**Bisakah saya menyorot beberapa bentuk atau slide sekaligus?**  
+Ya, ulangi semua bentuk atau slide dan terapkan penyorotan sesuai kebutuhan.
 
-4. **Bagaimana cara menangani kesalahan saat menyimpan presentasi?**
-   - Pastikan jalur berkas sudah benar dan direktori ada sebelum menyimpan untuk menghindari masalah izin.
+**Bagaimana cara menangani kesalahan saat menyimpan presentasi?**  
+Pastikan jalur berkas sudah benar dan direktori ada sebelum menyimpan untuk menghindari masalah izin.
 
-5. **Bagaimana jika pola regex saya tidak menyorot apa pun?**
-   - Periksa kembali sintaksis regex Anda untuk memastikan keakuratannya dan pastikan cocok dengan kata-kata dalam konten teks Anda.
+**Bagaimana jika pola regex saya tidak menyorot apa pun?**  
+Periksa kembali sintaksis regex Anda untuk memastikan keakuratannya dan pastikan cocok dengan kata-kata dalam konten teks Anda.
 
 ## Sumber daya
 

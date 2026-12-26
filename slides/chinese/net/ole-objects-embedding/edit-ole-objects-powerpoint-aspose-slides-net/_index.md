@@ -180,16 +180,21 @@ pres.Save(outputDir + "/OleEdit_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 下一步可能包括探索 Aspose.Slides 的更多高级功能或将这些功能集成到更大的自动化工作流程中。
 
 ## 常见问题解答部分
-1. **什么是 OLE 对象？**
-   - OLE 对象允许在 PowerPoint 幻灯片中嵌入 Excel 电子表格等对象，从而实现交互式和动态演示。
-2. **我可以在单个演示文稿中编辑多个 OLE 对象吗？**
-   - 是的，遍历所有幻灯片和形状以根据需要定位和修改每个嵌入的 OLE 对象。
-3. **如果嵌入的数据不是 Excel 文件怎么办？**
-   - Aspose.Slides 支持各种文件类型；确保您使用适当的库（例如，用于 Word 文档的 Aspose.Words）。
-4. **如何处理包含许多 OLE 对象的大型演示文稿？**
-   - 优化内存使用，并考虑批量处理以保持应用程序性能。
-5. **是否支持其他 PowerPoint 格式？**
-   - 是的，Aspose.Slides 支持各种格式，包括 PPTX、PPTM 等；有关详细信息，请参阅文档。
+
+**什么是 OLE 对象？**  
+OLE 对象允许在 PowerPoint 幻灯片中嵌入 Excel 电子表格等对象，从而实现交互式和动态演示。
+
+**我可以在单个演示文稿中编辑多个 OLE 对象吗？**  
+是的，遍历所有幻灯片和形状以根据需要定位和修改每个嵌入的 OLE 对象。
+
+**如果嵌入的数据不是 Excel 文件怎么办？**  
+Aspose.Slides 支持各种文件类型；确保您使用适当的库（例如，用于 Word 文档的 Aspose.Words）。
+
+**如何处理包含许多 OLE 对象的大型演示文稿？**  
+优化内存使用，并考虑批量处理以保持应用程序性能。
+
+**是否支持其他 PowerPoint 格式？**  
+是的，Aspose.Slides 支持各种格式，包括 PPTX、PPTM 等；有关详细信息，请参阅文档。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/slides/net/)

@@ -153,16 +153,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld k
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Ez egy olyan könyvtár, amely PowerPoint-fájlok programozott kezeléséhez használható, lehetővé téve a diák formátumfelismerését, létrehozását és szerkesztését.
-2. **Hogyan ellenőrizhetem, hogy a PowerPoint fájlom kompatibilis-e a régebbi, Java-t használó verziókkal?**
-   - Használd a `PresentationFactory` a fájl betöltési formátumának lekérése és összehasonlítása az ismert régi formátumokkal, például a PPT95-tel.
-3. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, a memóriahasználat kezelésével és a fájlok kötegelt feldolgozásával hatékonyan kezelhet nagyméretű prezentációkat.
-4. **Van ingyenes módja az Aspose.Slides Java-beli kipróbálásának?**
-   - Letölthetsz egy ingyenes próbaverziót, vagy ideiglenes licencet szerezhetsz be, hogy vásárlás nélkül felfedezhesd a funkcióit.
-5. **Hogyan integrálhatom az Aspose.Slides-t egy meglévő Java projektbe?**
-   - Adja hozzá a függvénykönyvtárat függőségként Maven, Gradle vagy közvetlen letöltések használatával, és ennek megfelelően konfigurálja a környezetét.
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Ez egy olyan könyvtár, amely PowerPoint-fájlok programozott kezeléséhez használható, lehetővé téve a diák formátumfelismerését, létrehozását és szerkesztését.
+
+**Hogyan ellenőrizhetem, hogy a PowerPoint fájlom kompatibilis-e a régebbi, Java-t használó verziókkal?**  
+Használd a `PresentationFactory` a fájl betöltési formátumának lekérése és összehasonlítása az ismert régi formátumokkal, például a PPT95-tel.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, a memóriahasználat kezelésével és a fájlok kötegelt feldolgozásával hatékonyan kezelhet nagyméretű prezentációkat.
+
+**Van ingyenes módja az Aspose.Slides Java-beli kipróbálásának?**  
+Letölthetsz egy ingyenes próbaverziót, vagy ideiglenes licencet szerezhetsz be, hogy vásárlás nélkül felfedezhesd a funkcióit.
+
+**Hogyan integrálhatom az Aspose.Slides-t egy meglévő Java projektbe?**  
+Adja hozzá a függvénykönyvtárat függőségként Maven, Gradle vagy közvetlen letöltések használatával, és ennek megfelelően konfigurálja a környezetét.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

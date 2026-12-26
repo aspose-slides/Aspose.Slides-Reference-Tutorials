@@ -101,16 +101,22 @@ Abordamos como automatizar a substituição de fontes em arquivos do PowerPoint 
 ### Próximos passos:
 Experimente outros recursos do Aspose.Slides para aprimorar ainda mais suas habilidades de gerenciamento de apresentações!
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Slides para Python?**
-   - Ele é usado para criar, editar e converter apresentações do PowerPoint programaticamente.
-2. **Posso substituir várias fontes de uma só vez?**
-   - Sim, você pode executar vários `replace_font` chamadas dentro de uma sessão para alterar diversas fontes.
-3. **Como lidar com problemas de licenciamento de fontes?**
-   - Certifique-se de que as fontes de substituição estejam licenciadas para uso em seu ambiente. O Aspose cuida da renderização das fontes, mas não do licenciamento.
-4. **E se minha apresentação não for salva após as alterações?**
-   - Verifique os caminhos e permissões do diretório e certifique-se de que o script seja executado sem erros antes de tentar salvar.
-5. **Existe um limite para o número de slides ou fontes que posso processar?**
-   - Embora o Aspose.Slides seja robusto, o processamento de apresentações muito grandes pode exigir técnicas de otimização, como gerenciamento de memória.
+
+**Qual é o uso principal do Aspose.Slides para Python?**  
+Ele é usado para criar, editar e converter apresentações do PowerPoint programaticamente.
+
+**Posso substituir várias fontes de uma só vez?**  
+Sim, você pode executar vários `replace_font` chamadas dentro de uma sessão para alterar diversas fontes.
+
+**Como lidar com problemas de licenciamento de fontes?**  
+Certifique-se de que as fontes de substituição estejam licenciadas para uso em seu ambiente. O Aspose cuida da renderização das fontes, mas não do licenciamento.
+
+**E se minha apresentação não for salva após as alterações?**  
+Verifique os caminhos e permissões do diretório e certifique-se de que o script seja executado sem erros antes de tentar salvar.
+
+**Existe um limite para o número de slides ou fontes que posso processar?**  
+Embora o Aspose.Slides seja robusto, o processamento de apresentações muito grandes pode exigir técnicas de otimização, como gerenciamento de memória.
+
 ## Recursos
 - [Documentação do Aspose Slides](https://reference.aspose.com/slides/python-net/)
 - [Baixe Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)

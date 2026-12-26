@@ -126,20 +126,20 @@ Nästa steg? Försök att integrera den här funktionen med andra system eller u
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek som låter dig skapa, ändra och hantera PowerPoint-filer programmatiskt.
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek som låter dig skapa, ändra och hantera PowerPoint-filer programmatiskt.
 
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd kommandot `pip install aspose.slides` för att installera det via pip.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd kommandot `pip install aspose.slides` för att installera det via pip.
 
-3. **Kan jag aktivera mediekontroller utan licens?**
-   - Ja, men med begränsad funktionalitet. Överväg att ansöka om en tillfällig eller köpa en fullständig licens för utökade funktioner.
+**Kan jag aktivera mediekontroller utan licens?**  
+Ja, men med begränsad funktionalitet. Överväg att ansöka om en tillfällig eller köpa en fullständig licens för utökade funktioner.
 
-4. **Vilka typer av media kan styras med den här funktionen?**
-   - Du kan styra inbäddade video- och ljudfiler i dina bilder.
+**Vilka typer av media kan styras med den här funktionen?**  
+Du kan styra inbäddade video- och ljudfiler i dina bilder.
 
-5. **Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**
-   - Ja, den stöder olika format inklusive PPT, PPTX och mer.
+**Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**  
+Ja, den stöder olika format inklusive PPT, PPTX och mer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/)

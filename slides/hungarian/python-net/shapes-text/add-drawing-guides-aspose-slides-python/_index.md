@@ -91,16 +91,22 @@ Most már tudja, hogyan adhat hozzá függőleges és vízszintes rajzsegédvona
 **Következő lépések:**
 - Hajtsa végre ezeket a lépéseket, és figyelje meg a prezentációtervek fejlődését!
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Lehetővé teszi a PowerPoint-bemutatók programozott kezelését, beleértve a rajzsegédvonalak hozzáadását és a szövegdobozok módosítását.
-2. **Hogyan kezdhetem el az Aspose.Slides használatát?**
-   - Telepítsd a pip használatával, és kövesd a telepítési útmutatót ebben az oktatóanyagban.
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel a funkciók teljes eléréséhez.
-4. **Vannak-e korlátozások a rajzolási útmutatókkal kapcsolatban?**
-   - Az eltolások és pozíciók pontos kiszámítása szükséges.
-5. **Mi van, ha hibákba ütközöm a prezentációk mentése közben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők, valamint hogy más alkalmazások nem használják ezeket a fájlokat.
+
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Lehetővé teszi a PowerPoint-bemutatók programozott kezelését, beleértve a rajzsegédvonalak hozzáadását és a szövegdobozok módosítását.
+
+**Hogyan kezdhetem el az Aspose.Slides használatát?**  
+Telepítsd a pip használatával, és kövesd a telepítési útmutatót ebben az oktatóanyagban.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel a funkciók teljes eléréséhez.
+
+**Vannak-e korlátozások a rajzolási útmutatókkal kapcsolatban?**  
+Az eltolások és pozíciók pontos kiszámítása szükséges.
+
+**Mi van, ha hibákba ütközöm a prezentációk mentése közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők, valamint hogy más alkalmazások nem használják ezeket a fájlokat.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése Pythonhoz](https://releases.aspose.com/slides/python-net/)

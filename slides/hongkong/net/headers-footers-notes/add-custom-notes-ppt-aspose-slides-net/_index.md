@@ -102,16 +102,22 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 您已經了解如何使用 Aspose.Slides for .NET 為 PowerPoint 投影片新增自訂註解。此功能增強了簡報的深度和互動性。探索其他功能或將其整合到更大的項目中。
 **後續步驟**：在現有專案中實作這些功能或建立新的簡報來練習新增自訂註解。
 ## 常見問題部分（H2）
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個用於以程式設計方式管理 PowerPoint 簡報的強大函式庫。
-2. **如何使用 Aspose.Slides 處理大型簡報？**
-   - 透過僅載入必要的幻燈片或部分並有效管理資源進行最佳化。
-3. **我可以自訂使用 Aspose.Slides 新增的註解樣式嗎？**
-   - 是的，您可以在 `NotesTextFrame`。
-4. **是否可以在不開啟 PowerPoint 的情況下以程式設計方式新增註解？**
-   - 絕對地！ Aspose.Slides 允許透過程式碼完全操作簡報。
-5. **使用 Aspose.Slides 時如何解決授權問題？**
-   - 檢查您的許可證文件設定並確保它在您的應用程式中被正確引用。
+
+**什麼是 Aspose.Slides for .NET？**  
+一個用於以程式設計方式管理 PowerPoint 簡報的強大函式庫。
+
+**如何使用 Aspose.Slides 處理大型簡報？**  
+透過僅載入必要的幻燈片或部分並有效管理資源進行最佳化。
+
+**我可以自訂使用 Aspose.Slides 新增的註解樣式嗎？**  
+是的，您可以在 `NotesTextFrame`。
+
+**是否可以在不開啟 PowerPoint 的情況下以程式設計方式新增註解？**  
+絕對地！ Aspose.Slides 允許透過程式碼完全操作簡報。
+
+**使用 Aspose.Slides 時如何解決授權問題？**  
+檢查您的許可證文件設定並確保它在您的應用程式中被正確引用。
+
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)
 - [下載 Aspose.Slides](https://releases.aspose.com/slides/net/)

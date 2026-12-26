@@ -89,11 +89,22 @@ Bu kılavuzu takip ederek, Python için Aspose.Slides kullanarak sunumlarda yaz�
 - Sunum yeteneklerinizi geliştirmek için Aspose.Slides'ın diğer özelliklerini keşfedin.
 Denemeye hazır mısınız? Bu adımları bir sonraki projenizde uygulayın ve farkı görün!
 ## SSS Bölümü
-1. **Font Geri Dönüş Kuralı Nedir?** Desteklenmeyen Unicode aralıkları için alternatif yazı tiplerini belirten bir kural.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?** Kullanmak `pip install aspose.slides` pip aracılığıyla kurmak için.
-3. **Bir kuralda birden fazla yedek yazı tipi kullanabilir miyim?** Evet, virgülle ayrılmış bir yedek yazı tipleri listesi belirtebilirsiniz.
-4. **Peki ya yedek yazı tipi de mevcut değilse?** Sistem diğer yüklü yazı tiplerini deneyecek veya temel bir yazı tipine varsayılan olarak ayarlayacaktır.
-5. **Tam işlevsellik için Aspose lisansını nasıl edinebilirim?** Kalıcı lisans almak için Aspose'un satın alma sayfasını ziyaret edin.
+
+**Font Geri Dönüş Kuralı Nedir?**  
+Desteklenmeyen Unicode aralıkları için alternatif yazı tiplerini belirten bir kural.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` pip aracılığıyla kurmak için.
+
+**Bir kuralda birden fazla yedek yazı tipi kullanabilir miyim?**  
+Evet, virgülle ayrılmış bir yedek yazı tipleri listesi belirtebilirsiniz.
+
+**Peki ya yedek yazı tipi de mevcut değilse?**  
+Sistem diğer yüklü yazı tiplerini deneyecek veya temel bir yazı tipine varsayılan olarak ayarlayacaktır.
+
+**Tam işlevsellik için Aspose lisansını nasıl edinebilirim?**  
+Kalıcı lisans almak için Aspose'un satın alma sayfasını ziyaret edin.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)
 - [İndirmek](https://releases.aspose.com/slides/python-net/)

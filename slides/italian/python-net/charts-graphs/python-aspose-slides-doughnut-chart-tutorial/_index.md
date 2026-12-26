@@ -157,16 +157,21 @@ Per garantire prestazioni ottimali durante l'utilizzo di Aspose.Slides:
 Seguendo questa guida, hai imparato a creare grafici a ciambella dinamici utilizzando Aspose.Slides per Python. Queste visualizzazioni possono migliorare le tue presentazioni rendendo i dati più comprensibili e coinvolgenti. Continua a esplorare le funzionalità della libreria per personalizzare e ottimizzare ulteriormente i tuoi grafici.
 
 ## Sezione FAQ
-1. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi iniziare con una licenza di prova gratuita a scopo di valutazione.
-2. **Come posso cambiare i colori dei grafici in Aspose.Slides?**
-   - Utilizzare il `fill_format` proprietà per impostare il colore desiderato per gli elementi del grafico.
-3. **È possibile esportare i grafici come immagini?**
-   - Sì, è possibile convertire le diapositive contenenti grafici in formati immagine utilizzando le funzionalità di rendering della libreria.
-4. **Quali sono alcuni problemi comuni quando si aggiungono grafici?**
-   - Prima di tentare di salvare o visualizzare il grafico, assicurarsi che tutti i punti dati e le categorie siano stati aggiunti correttamente.
-5. **Posso integrare Aspose.Slides con altre librerie Python?**
-   - Assolutamente! Puoi usarlo insieme a librerie come Pandas per migliorare le capacità di manipolazione dei dati.
+
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi iniziare con una licenza di prova gratuita a scopo di valutazione.
+
+**Come posso cambiare i colori dei grafici in Aspose.Slides?**  
+Utilizzare il `fill_format` proprietà per impostare il colore desiderato per gli elementi del grafico.
+
+**È possibile esportare i grafici come immagini?**  
+Sì, è possibile convertire le diapositive contenenti grafici in formati immagine utilizzando le funzionalità di rendering della libreria.
+
+**Quali sono alcuni problemi comuni quando si aggiungono grafici?**  
+Prima di tentare di salvare o visualizzare il grafico, assicurarsi che tutti i punti dati e le categorie siano stati aggiunti correttamente.
+
+**Posso integrare Aspose.Slides con altre librerie Python?**  
+Assolutamente! Puoi usarlo insieme a librerie come Pandas per migliorare le capacità di manipolazione dei dati.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

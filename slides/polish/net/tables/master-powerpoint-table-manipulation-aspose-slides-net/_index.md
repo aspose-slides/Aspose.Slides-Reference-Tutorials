@@ -117,16 +117,22 @@ W tym samouczku omówiliśmy, jak uzyskać dostęp do tabel i je modyfikować w 
 Gotowy do wdrożenia? Wypróbuj rozwiązanie i zobacz, jak może ono przekształcić Twój przepływ pracy w programie PowerPoint!
 ## Sekcja FAQ (H2)
 Oto kilka typowych pytań, które możesz mieć:
-1. **Jak obsługiwać tabele zawierające połączone komórki przy użyciu Aspose.Slides dla platformy .NET?**
-   - Dostęp do połączonych komórek można uzyskać w podobny sposób, należy jednak upewnić się, że wybrano prawidłowe indeksy.
-2. **Czy mogę formatować komórki tabeli programowo?**
-   - Tak, Aspose.Slides pozwala na formatowanie komórek, w tym zmianę rozmiaru czcionki, koloru i obramowań.
-3. **Czy za pomocą Aspose.Slides dla platformy .NET można dodawać nowe tabele do slajdów?**
-   - Oczywiście! Możesz tworzyć i wstawiać nowe tabele w razie potrzeby.
-4. **Jakie są ograniczenia stosowania Aspose.Slides for .NET podczas modyfikowania plików PowerPoint?**
-   - Mimo że jest to narzędzie wydajne, należy przestrzegać ograniczeń dotyczących rozmiaru pliku i ograniczeń złożoności, aby zachować wydajność.
-5. **Jak mogę aktualizować tylko wybrane slajdy zmianami w tabeli?**
-   - Użyj indeksowania slajdów, aby przypisać aktualizacje do konkretnych slajdów prezentacji.
+
+**Jak obsługiwać tabele zawierające połączone komórki przy użyciu Aspose.Slides dla platformy .NET?**  
+Dostęp do połączonych komórek można uzyskać w podobny sposób, należy jednak upewnić się, że wybrano prawidłowe indeksy.
+
+**Czy mogę formatować komórki tabeli programowo?**  
+Tak, Aspose.Slides pozwala na formatowanie komórek, w tym zmianę rozmiaru czcionki, koloru i obramowań.
+
+**Czy za pomocą Aspose.Slides dla platformy .NET można dodawać nowe tabele do slajdów?**  
+Oczywiście! Możesz tworzyć i wstawiać nowe tabele w razie potrzeby.
+
+**Jakie są ograniczenia stosowania Aspose.Slides for .NET podczas modyfikowania plików PowerPoint?**  
+Mimo że jest to narzędzie wydajne, należy przestrzegać ograniczeń dotyczących rozmiaru pliku i ograniczeń złożoności, aby zachować wydajność.
+
+**Jak mogę aktualizować tylko wybrane slajdy zmianami w tabeli?**  
+Użyj indeksowania slajdów, aby przypisać aktualizacje do konkretnych slajdów prezentacji.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides dla .NET](https://releases.aspose.com/slides/net/)

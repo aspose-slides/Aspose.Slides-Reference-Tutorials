@@ -125,16 +125,20 @@ Ek slaytlar eklemeyi veya bu kodu daha büyük otomasyon komut dosyalarına ente
 
 ## SSS Bölümü
 
-1. **Daha fazla slayt nasıl eklerim?**
-   - Kullanmak `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` yeni bir slayt eklemek için.
-2. **Şekil türünü değiştirebilir miyim?**
-   - Evet, değiştir `ShapeType.ELLIPSE` diğer türlerle birlikte `RECTANGLE`.
-3. **Sunum dosyam kaydedilmiyorsa ne yapmalıyım?**
-   - Çıktı dizin yolunuzun doğru olduğundan ve yazma izinlerine sahip olduğundan emin olun.
-4. **Dolgu renklerini nasıl daha fazla özelleştirebilirim?**
-   - Keşfetmek `drawing.Color.FromArgb()` özel renkler oluşturmak için.
-5. **Aspose.Slides'ın tüm özellikleri ücretsiz mi?**
-   - Deneme sürümü sınırlı işlevsellik sunar; lisans satın alındığında tüm özellikler açılır.
+**Daha fazla slayt nasıl eklerim?**  
+Kullanmak `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` yeni bir slayt eklemek için.
+
+**Şekil türünü değiştirebilir miyim?**  
+Evet, değiştir `ShapeType.ELLIPSE` diğer türlerle birlikte `RECTANGLE`.
+
+**Sunum dosyam kaydedilmiyorsa ne yapmalıyım?**  
+Çıktı dizin yolunuzun doğru olduğundan ve yazma izinlerine sahip olduğundan emin olun.
+
+**Dolgu renklerini nasıl daha fazla özelleştirebilirim?**  
+Keşfetmek `drawing.Color.FromArgb()` özel renkler oluşturmak için.
+
+**Aspose.Slides'ın tüm özellikleri ücretsiz mi?**  
+Deneme sürümü sınırlı işlevsellik sunar; lisans satın alındığında tüm özellikler açılır.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

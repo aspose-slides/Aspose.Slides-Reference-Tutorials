@@ -126,20 +126,20 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的庫，可讓您以程式設計方式建立、修改和管理 PowerPoint 文件。
+**什麼是 Aspose.Slides for Python？**  
+一個強大的庫，可讓您以程式設計方式建立、修改和管理 PowerPoint 文件。
 
-2. **如何安裝 Aspose.Slides for Python？**
-   - 使用命令 `pip install aspose.slides` 透過 pip 安裝它。
+**如何安裝 Aspose.Slides for Python？**  
+使用命令 `pip install aspose.slides` 透過 pip 安裝它。
 
-3. **我可以在沒有許可證的情況下啟用媒體控制嗎？**
-   - 是的，但功能有限。考慮申請臨時許可證或購買完整許可證以擴展功能。
+**我可以在沒有許可證的情況下啟用媒體控制嗎？**  
+是的，但功能有限。考慮申請臨時許可證或購買完整許可證以擴展功能。
 
-4. **使用此功能可以控制哪些類型的媒體？**
-   - 您可以控制幻燈片中嵌入的視訊和音訊檔案。
+**使用此功能可以控制哪些類型的媒體？**  
+您可以控制幻燈片中嵌入的視訊和音訊檔案。
 
-5. **Aspose.Slides 是否與所有版本的 PowerPoint 相容？**
-   - 是的，它支援各種格式，包括 PPT、PPTX 等。
+**Aspose.Slides 是否與所有版本的 PowerPoint 相容？**  
+是的，它支援各種格式，包括 PPT、PPTX 等。
 
 ## 資源
 - **文件**： [Aspose.Slides for Python文檔](https://reference.aspose.com/slides/python-net/)

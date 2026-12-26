@@ -138,20 +138,20 @@ Incrustar audio en PowerPoint con Aspose.Slides para Python es sencillo y abre u
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregarlo a tu proyecto.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo a tu proyecto.
 
-2. **¿Puedo utilizar esta función sin comprar una licencia?**
-   - Sí, comience con la prueba gratuita para probar sus capacidades.
+**¿Puedo utilizar esta función sin comprar una licencia?**  
+Sí, comience con la prueba gratuita para probar sus capacidades.
 
-3. **¿Qué formatos de audio son compatibles?**
-   - Aspose.Slides admite formatos de audio comunes como WAV y MP3.
+**¿Qué formatos de audio son compatibles?**  
+Aspose.Slides admite formatos de audio comunes como WAV y MP3.
 
-4. **¿Cómo puedo solucionar problemas de reproducción en presentaciones?**
-   - Verifique las rutas de archivos y los permisos, asegúrese de utilizar el formato de audio correcto y verifique que la configuración de la presentación se alinee con el resultado deseado.
+**¿Cómo puedo solucionar problemas de reproducción en presentaciones?**  
+Verifique las rutas de archivos y los permisos, asegúrese de utilizar el formato de audio correcto y verifique que la configuración de la presentación se alinee con el resultado deseado.
 
-5. **¿Es posible incrustar vídeo junto con cuadros de audio?**
-   - Sí, Aspose.Slides permite integrar ambos tipos de medios, mejorando las posibilidades de integración multimedia.
+**¿Es posible incrustar vídeo junto con cuadros de audio?**  
+Sí, Aspose.Slides permite integrar ambos tipos de medios, mejorando las posibilidades de integración multimedia.
 
 ## Recursos
 

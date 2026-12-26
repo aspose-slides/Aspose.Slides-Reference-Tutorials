@@ -138,20 +138,20 @@ Genom att följa den här guiden har du lärt dig hur du komprimerar inbäddade 
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att komprimera inbäddade teckensnitt?**
-   Minska filstorleken samtidigt som presentationskvaliteten bibehålls.
+**Vad är syftet med att komprimera inbäddade teckensnitt?**  
+Minska filstorleken samtidigt som presentationskvaliteten bibehålls.
 
-2. **Kan jag använda den här metoden med filer som inte är PPTX?**
-   Den här handledningen fokuserar på PPTX-filer, men Aspose.Slides stöder även andra format.
+**Kan jag använda den här metoden med filer som inte är PPTX?**  
+Den här handledningen fokuserar på PPTX-filer, men Aspose.Slides stöder även andra format.
 
-3. **Hur påverkar teckensnittskomprimering textläsbarhet?**
-   Den bibehåller samma visuella utseende; endast filstorleken minskas.
+**Hur påverkar teckensnittskomprimering textläsbarhet?**  
+Den bibehåller samma visuella utseende; endast filstorleken minskas.
 
-4. **Vad händer om jag stöter på fel under komprimeringen?**
-   Kontrollera sökvägar och behörigheter och hantera undantag i din kod.
+**Vad händer om jag stöter på fel under komprimeringen?**  
+Kontrollera sökvägar och behörigheter och hantera undantag i din kod.
 
-5. **Är Aspose.Slides fri att använda för kommersiella ändamål?**
-   En testversion finns tillgänglig, men en licens krävs för kommersiellt bruk.
+**Är Aspose.Slides fri att använda för kommersiella ändamål?**  
+En testversion finns tillgänglig, men en licens krävs för kommersiellt bruk.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

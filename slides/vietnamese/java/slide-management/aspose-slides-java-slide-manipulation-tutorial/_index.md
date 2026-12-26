@@ -167,20 +167,20 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá những điều c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Thực hiện theo hướng dẫn thiết lập bằng Maven, Gradle hoặc các tùy chọn tải xuống trực tiếp như đã mô tả trước đó.
-   
-2. **Aspose.Slides có thể chỉnh sửa các bài thuyết trình hiện có không?**
-   - Hoàn toàn có thể! Nó hỗ trợ đọc và chỉnh sửa nội dung trong các tệp PPT/PPTX hiện có.
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Thực hiện theo hướng dẫn thiết lập bằng Maven, Gradle hoặc các tùy chọn tải xuống trực tiếp như đã mô tả trước đó.
 
-3. **Một số vấn đề thường gặp khi bắt đầu sử dụng Aspose.Slides là gì?**
-   - Đảm bảo các phụ thuộc được cấu hình đúng; kiểm tra các yêu cầu cấp phép nếu gặp phải hạn chế.
+**Aspose.Slides có thể chỉnh sửa các bài thuyết trình hiện có không?**  
+Hoàn toàn có thể! Nó hỗ trợ đọc và chỉnh sửa nội dung trong các tệp PPT/PPTX hiện có.
 
-4. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**
-   - Thực hiện theo các hướng dẫn sử dụng tài nguyên và các biện pháp tốt nhất được đề cập trong phần Cân nhắc về hiệu suất.
-   
-5. **Những tích hợp nào có thể nâng cao khả năng sử dụng Aspose.Slides của tôi?**
-   - Tích hợp với hệ thống cơ sở dữ liệu để tạo nội dung động hoặc với các công cụ quản lý dự án để tự động phổ biến báo cáo.
+**Một số vấn đề thường gặp khi bắt đầu sử dụng Aspose.Slides là gì?**  
+Đảm bảo các phụ thuộc được cấu hình đúng; kiểm tra các yêu cầu cấp phép nếu gặp phải hạn chế.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**  
+Thực hiện theo các hướng dẫn sử dụng tài nguyên và các biện pháp tốt nhất được đề cập trong phần Cân nhắc về hiệu suất.
+
+**Những tích hợp nào có thể nâng cao khả năng sử dụng Aspose.Slides của tôi?**  
+Tích hợp với hệ thống cơ sở dữ liệu để tạo nội dung động hoặc với các công cụ quản lý dự án để tự động phổ biến báo cáo.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

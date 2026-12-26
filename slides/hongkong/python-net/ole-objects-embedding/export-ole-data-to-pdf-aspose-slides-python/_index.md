@@ -139,16 +139,20 @@ pres.save(output_directory + "PresOleExample.pdf", slides.export.SaveFormat.PDF,
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.Slides Python 匯出沒有 OLE 資料的簡報嗎？**
-   - 是的，你可以設定 `include_ole_data` 如果 PDF 中不需要 OLE 對象，則為 False。
-2. **我可以處理的 PowerPoint 文件的大小有限制嗎？**
-   - 沒有特定的限制，但較大的檔案可能需要更多的記憶體和處理時間。
-3. **如何處理具有多個嵌入物件的簡報？**
-   - 適用相同程式；確保所有 OLE 資料都包含在您的匯出選項中。
-4. **此方法可以將簡報轉換為 PDF 以外的格式嗎？**
-   - Aspose.Slides 支援各種格式，但具體方法可能有所不同。
-5. **在哪裡可以找到有關處理複雜演示元素的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以取得詳細指南和 API 參考。
+**我可以使用 Aspose.Slides Python 匯出沒有 OLE 資料的簡報嗎？**  
+是的，你可以設定 `include_ole_data` 如果 PDF 中不需要 OLE 對象，則為 False。
+
+**我可以處理的 PowerPoint 文件的大小有限制嗎？**  
+沒有特定的限制，但較大的檔案可能需要更多的記憶體和處理時間。
+
+**如何處理具有多個嵌入物件的簡報？**  
+適用相同程式；確保所有 OLE 資料都包含在您的匯出選項中。
+
+**此方法可以將簡報轉換為 PDF 以外的格式嗎？**  
+Aspose.Slides 支援各種格式，但具體方法可能有所不同。
+
+**在哪裡可以找到有關處理複雜演示元素的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 

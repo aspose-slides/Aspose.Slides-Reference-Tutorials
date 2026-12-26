@@ -149,16 +149,22 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 
 准备好更进一步了吗？尝试在下一个演示项目中运用这些技巧！
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   Aspose.Slides 是一个强大的库，允许您使用 Python 以编程方式创建、操作和转换 PowerPoint 演示文稿。
-2. **我可以使用其他编程语言来操作 SmartArt 形状吗？**
-   是的，Aspose.Slides 支持多种语言，包括 .NET、Java、C++ 等。
-3. **如何高效地处理大型演示文稿？**
-   通过限制同时节点操作和有效管理内存进行优化。
-4. **Aspose.Slides 有哪些许可选项？**
-   选项包括免费试用、临时许可证或购买完整许可证。
-5. **在哪里可以找到有关使用 Aspose.Slides for Python 的更多资源？**
-   访问官方文档和论坛以获取全面的指南和社区支持。
+
+**什么是 Aspose.Slides for Python？**  
+Aspose.Slides 是一个强大的库，允许您使用 Python 以编程方式创建、操作和转换 PowerPoint 演示文稿。
+
+**我可以使用其他编程语言来操作 SmartArt 形状吗？**  
+是的，Aspose.Slides 支持多种语言，包括 .NET、Java、C++ 等。
+
+**如何高效地处理大型演示文稿？**  
+通过限制同时节点操作和有效管理内存进行优化。
+
+**Aspose.Slides 有哪些许可选项？**  
+选项包括免费试用、临时许可证或购买完整许可证。
+
+**在哪里可以找到有关使用 Aspose.Slides for Python 的更多资源？**  
+访问官方文档和论坛以获取全面的指南和社区支持。
+
 ## 资源
 - **文档**： [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/)
 - **下载**： [Aspose.Slides 发布](https://releases.aspose.com/slides/python-net/)

@@ -123,16 +123,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze oplossing en z
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Het is een krachtige bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt manipuleren en beheren.
-2. **Hoe kan ik een gratis proeflicentie verkrijgen?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-3. **Kan ik ook .ppt-bestanden openen?**
-   - Ja, Aspose.Slides ondersteunt verschillende PowerPoint-formaten, waaronder .ppt en .pptx.
-4. **Wat moet ik doen als het aantal dia's onjuist is?**
-   - Controleer of uw presentatiebestand niet beschadigd is en of u de nieuwste versie van Aspose.Slides gebruikt.
-5. **Zijn er beperkingen aan de gratis proefperiode?**
-   - Bij de gratis proefperiode kunnen er functiebeperkingen gelden. Deze worden opgeheven zodra u een licentie aanschaft of een tijdelijke licentie krijgt.
+**Wat is Aspose.Slides voor Python?**  
+Het is een krachtige bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt manipuleren en beheren.
+
+**Hoe kan ik een gratis proeflicentie verkrijgen?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Kan ik ook .ppt-bestanden openen?**  
+Ja, Aspose.Slides ondersteunt verschillende PowerPoint-formaten, waaronder .ppt en .pptx.
+
+**Wat moet ik doen als het aantal dia's onjuist is?**  
+Controleer of uw presentatiebestand niet beschadigd is en of u de nieuwste versie van Aspose.Slides gebruikt.
+
+**Zijn er beperkingen aan de gratis proefperiode?**  
+Bij de gratis proefperiode kunnen er functiebeperkingen gelden. Deze worden opgeheven zodra u een licentie aanschaft of een tijdelijke licentie krijgt.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

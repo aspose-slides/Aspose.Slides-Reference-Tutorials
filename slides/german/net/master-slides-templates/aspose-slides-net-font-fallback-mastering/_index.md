@@ -175,20 +175,20 @@ Bereit, das Gelernte anzuwenden? Tauchen Sie tiefer ein, indem Sie mit komplexer
 
 ## FAQ-Bereich
 
-1. **Was ist eine Schriftart-Fallback-Regel in Aspose.Slides?**
-   - Es gibt alternative Schriftarten für Zeichen an, die von der primären Schriftart nicht unterstützt werden, und gewährleistet so eine konsistente Anzeige auf allen Systemen.
+**Was ist eine Schriftart-Fallback-Regel in Aspose.Slides?**  
+Es gibt alternative Schriftarten für Zeichen an, die von der primären Schriftart nicht unterstützt werden, und gewährleistet so eine konsistente Anzeige auf allen Systemen.
 
-2. **Wie teste ich die Schriftartdarstellung meiner Präsentation?**
-   - Rendern Sie Folien als Bilder und überprüfen Sie sie auf verschiedenen Geräten, um auf Inkonsistenzen zu prüfen.
+**Wie teste ich die Schriftartdarstellung meiner Präsentation?**  
+Rendern Sie Folien als Bilder und überprüfen Sie sie auf verschiedenen Geräten, um auf Inkonsistenzen zu prüfen.
 
-3. **Kann ich diesen Vorgang in einer Reihe von Präsentationen automatisieren?**
-   - Ja, Skripten Sie die Anwendung von Fallback-Regeln auf mehrere Dateien mithilfe von .NET-Funktionen.
+**Kann ich diesen Vorgang in einer Reihe von Präsentationen automatisieren?**  
+Ja, Skripten Sie die Anwendung von Fallback-Regeln auf mehrere Dateien mithilfe von .NET-Funktionen.
 
-4. **Was kann ich tun, wenn in meiner Präsentation immer noch falsche Schriftarten angezeigt werden?**
-   - Überprüfen Sie Ihre Fallback-Regelbereiche und stellen Sie sicher, dass auf allen Zielsystemen die richtigen Schriftarten installiert sind.
+**Was kann ich tun, wenn in meiner Präsentation immer noch falsche Schriftarten angezeigt werden?**  
+Überprüfen Sie Ihre Fallback-Regelbereiche und stellen Sie sicher, dass auf allen Zielsystemen die richtigen Schriftarten installiert sind.
 
-5. **Ist Aspose.Slides für groß angelegte Anwendungen geeignet?**
-   - Auf jeden Fall, es ist für die hocheffiziente Verarbeitung umfangreicher Dokumente konzipiert.
+**Ist Aspose.Slides für groß angelegte Anwendungen geeignet?**  
+Auf jeden Fall, es ist für die hocheffiziente Verarbeitung umfangreicher Dokumente konzipiert.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

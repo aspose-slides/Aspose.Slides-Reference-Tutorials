@@ -206,5 +206,5 @@ Entdecken Sie erweiterte Funktionen, indem Sie eintauchen in die [Aspose.Slides-
 
 ## FAQ-Bereich
 
-1. **F: Wie gehe ich mit Ausnahmen bei der Arbeit mit Aspose.Slides um?**
-   - A: Verwenden Sie Try-Catch-Finally-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ressourcen ordnungsgemäß entsorgt werden.
+**Wie gehe ich mit Ausnahmen bei der Arbeit mit Aspose.Slides um?**  
+Verwenden Sie Try-Catch-Finally-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ressourcen ordnungsgemäß entsorgt werden.

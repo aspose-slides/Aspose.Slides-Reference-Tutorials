@@ -119,16 +119,21 @@ Khám phá thêm bằng cách thử nghiệm các tính năng khác do Aspose.Sl
 Bạn đã sẵn sàng áp dụng những gì đã học chưa? Hãy bắt đầu áp dụng những kỹ thuật này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm kiểu phông chữ mới?**
-   - Sử dụng `FontData` để chỉ định phông chữ mới và áp dụng nó vào các phần như hiển thị ở trên.
-2. **Tôi có thể thay đổi màu văn bản cho nhiều phần cùng một lúc không?**
-   - Có, lặp qua các phần trong một đoạn văn hoặc trang chiếu để áp dụng các thay đổi một cách tổng thể.
-3. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và bạn có quyền ghi.
-4. **Tôi phải xử lý vấn đề về tính khả dụng của phông chữ như thế nào?**
-   - Kiểm tra phông chữ đã được cài đặt trên hệ thống của bạn; nếu không, hãy sử dụng tùy chọn dự phòng trong Aspose.Slides.
-5. **Có cách nào để xem trước những thay đổi trước khi lưu không?**
-   - Mặc dù không có bản xem trước trực tiếp, bạn vẫn có thể mở thủ công các bài thuyết trình trong PowerPoint sau khi thực hiện các thay đổi theo chương trình để xác minh chúng.
+
+**Làm thế nào để thêm kiểu phông chữ mới?**  
+Sử dụng `FontData` để chỉ định phông chữ mới và áp dụng nó vào các phần như hiển thị ở trên.
+
+**Tôi có thể thay đổi màu văn bản cho nhiều phần cùng một lúc không?**  
+Có, lặp qua các phần trong một đoạn văn hoặc trang chiếu để áp dụng các thay đổi một cách tổng thể.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và bạn có quyền ghi.
+
+**Tôi phải xử lý vấn đề về tính khả dụng của phông chữ như thế nào?**  
+Kiểm tra phông chữ đã được cài đặt trên hệ thống của bạn; nếu không, hãy sử dụng tùy chọn dự phòng trong Aspose.Slides.
+
+**Có cách nào để xem trước những thay đổi trước khi lưu không?**  
+Mặc dù không có bản xem trước trực tiếp, bạn vẫn có thể mở thủ công các bài thuyết trình trong PowerPoint sau khi thực hiện các thay đổi theo chương trình để xác minh chúng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

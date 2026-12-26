@@ -132,16 +132,20 @@ Teraz masz wiedzę, jak przycinać i osadzać filmy w slajdach programu PowerPoi
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint za pomocą języka Python.
-2. **Jak rozpocząć przycinanie wideo w Aspose.Slides?**
-   - Zainstaluj Aspose.Slides, skonfiguruj środowisko zgodnie z powyższym opisem i wykonaj podane kroki implementacji.
-3. **Czy mogę przyciąć dowolny fragment filmu na potrzeby mojej prezentacji?**
-   - Tak, poprzez regulację `trim_from_start` I `trim_from_end`, możesz określić, które sekcje mają znaleźć się w prezentacji.
-4. **Czy istnieją ograniczenia dotyczące rozmiarów lub formatów plików wideo?**
-   - Chociaż Aspose.Slides obsługuje wiele formatów wideo, należy pamiętać o zasobach systemowych podczas obsługi dużych plików.
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint za pomocą języka Python.
+
+**Jak rozpocząć przycinanie wideo w Aspose.Slides?**  
+Zainstaluj Aspose.Slides, skonfiguruj środowisko zgodnie z powyższym opisem i wykonaj podane kroki implementacji.
+
+**Czy mogę przyciąć dowolny fragment filmu na potrzeby mojej prezentacji?**  
+Tak, poprzez regulację `trim_from_start` I `trim_from_end`, możesz określić, które sekcje mają znaleźć się w prezentacji.
+
+**Czy istnieją ograniczenia dotyczące rozmiarów lub formatów plików wideo?**  
+Chociaż Aspose.Slides obsługuje wiele formatów wideo, należy pamiętać o zasobach systemowych podczas obsługi dużych plików.
+
+**Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

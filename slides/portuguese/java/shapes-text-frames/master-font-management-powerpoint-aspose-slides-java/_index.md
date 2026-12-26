@@ -165,13 +165,18 @@ Seguindo este guia, você aprendeu a utilizar o Aspose.Slides Java para gerencia
 **Próximos passos:** Explore recursos adicionais do Aspose.Slides, como manipulação de slides ou adição de elementos multimídia para aprimorar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Quais são os benefícios de usar fontes incorporadas em apresentações?**
-   - Garante consistência visual e evita problemas de substituição de fontes.
-2. **Posso usar esse método com versões mais antigas do PowerPoint?**
-   - Sim, desde que suportem fontes incorporadas.
-3. **Como lidar com fontes que não estão disponíveis no meu sistema?**
-   - Incorpore as fontes usando o Aspose.Slides para incluí-las no seu arquivo de apresentação.
-4. **Qual é o impacto no tamanho do arquivo ao incorporar fontes?**
-   - O tamanho dos arquivos pode aumentar, então incorpore apenas caracteres e fontes necessários.
-5. **É possível automatizar o gerenciamento de fontes em várias apresentações?**
-   - Sim, integrando esse código em scripts ou aplicativos de processamento em lote.
+
+**Quais são os benefícios de usar fontes incorporadas em apresentações?**  
+Garante consistência visual e evita problemas de substituição de fontes.
+
+**Posso usar esse método com versões mais antigas do PowerPoint?**  
+Sim, desde que suportem fontes incorporadas.
+
+**Como lidar com fontes que não estão disponíveis no meu sistema?**  
+Incorpore as fontes usando o Aspose.Slides para incluí-las no seu arquivo de apresentação.
+
+**Qual é o impacto no tamanho do arquivo ao incorporar fontes?**  
+O tamanho dos arquivos pode aumentar, então incorpore apenas caracteres e fontes necessários.
+
+**É possível automatizar o gerenciamento de fontes em várias apresentações?**  
+Sim, integrando esse código em scripts ou aplicativos de processamento em lote.

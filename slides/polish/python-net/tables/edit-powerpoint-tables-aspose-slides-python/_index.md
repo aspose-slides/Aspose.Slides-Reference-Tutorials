@@ -140,16 +140,20 @@ Teraz wiesz, jak usuwać określone wiersze i kolumny z tabel w programie PowerP
 
 ## Sekcja FAQ
 
-1. **Jaki jest domyślny czas trwania licencji dla Aspose.Slides?**
-   - Licencję tymczasową można używać bez ograniczeń przez okres 30 dni.
-2. **Czy mogę używać Aspose.Slides na wielu komputerach?**
-   - Tak, o ile posiadasz ważny klucz licencyjny, który obsługuje Twój przypadek użycia.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Przetwarzaj slajdy w partiach i zarządzaj pamięcią, zamykając obiekty po zakończeniu.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Obsługuje najnowsze wersje, ale sprawdź dokumentację, aby uzyskać szczegóły dotyczące zgodności.
-5. **Co zrobić, jeśli wiersz lub kolumna nie zostaną usunięte zgodnie z oczekiwaniami?**
-   - Przed podjęciem próby modyfikacji sprawdź indeksy i upewnij się, że tabela istnieje na slajdzie.
+**Jaki jest domyślny czas trwania licencji dla Aspose.Slides?**  
+Licencję tymczasową można używać bez ograniczeń przez okres 30 dni.
+
+**Czy mogę używać Aspose.Slides na wielu komputerach?**  
+Tak, o ile posiadasz ważny klucz licencyjny, który obsługuje Twój przypadek użycia.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Przetwarzaj slajdy w partiach i zarządzaj pamięcią, zamykając obiekty po zakończeniu.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Obsługuje najnowsze wersje, ale sprawdź dokumentację, aby uzyskać szczegóły dotyczące zgodności.
+
+**Co zrobić, jeśli wiersz lub kolumna nie zostaną usunięte zgodnie z oczekiwaniami?**  
+Przed podjęciem próby modyfikacji sprawdź indeksy i upewnij się, że tabela istnieje na slajdzie.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

@@ -144,16 +144,21 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Slides, chẳng 
 **Kêu gọi hành động**: Hãy thử những kỹ thuật này trong dự án của bạn ngay hôm nay! Chia sẻ kinh nghiệm và bất kỳ thách thức nào bạn gặp phải.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào dự án của bạn.
-2. **Tôi có thể thay đổi cài đặt phông chữ chỉ cho một số trang chiếu cụ thể không?**
-   - Có, áp dụng các tùy chọn hiển thị cho từng slide trong vòng lặp xử lý từng slide.
-3. **Những vấn đề thường gặp khi lưu hình ảnh slide là gì?**
-   - Đảm bảo đường dẫn tồn tại và kiểm tra xem bạn có quyền ghi vào thư mục đầu ra hay không.
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Truy cập trang web chính thức để đăng ký bản quyền dùng thử miễn phí 30 ngày.
-5. **Tôi có thể hiển thị slide ở định dạng khác ngoài hình ảnh không?**
-   - Chắc chắn rồi, hãy khám phá các tùy chọn như xuất PDF bằng cách sử dụng `pres.save()` với nhiều định dạng khác nhau.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào dự án của bạn.
+
+**Tôi có thể thay đổi cài đặt phông chữ chỉ cho một số trang chiếu cụ thể không?**  
+Có, áp dụng các tùy chọn hiển thị cho từng slide trong vòng lặp xử lý từng slide.
+
+**Những vấn đề thường gặp khi lưu hình ảnh slide là gì?**  
+Đảm bảo đường dẫn tồn tại và kiểm tra xem bạn có quyền ghi vào thư mục đầu ra hay không.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Truy cập trang web chính thức để đăng ký bản quyền dùng thử miễn phí 30 ngày.
+
+**Tôi có thể hiển thị slide ở định dạng khác ngoài hình ảnh không?**  
+Chắc chắn rồi, hãy khám phá các tùy chọn như xuất PDF bằng cách sử dụng `pres.save()` với nhiều định dạng khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

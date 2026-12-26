@@ -138,16 +138,20 @@ Ya dominas la modificación del eje de categorías de un gráfico en PowerPoint 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip: `pip install aspose.slides`.
-2. **¿Puedo cambiar otros tipos de ejes en mis gráficos?**
-   - Sí, explore ejes verticales o ejes secundarios utilizando métodos similares.
-3. **¿Qué pasa si el gráfico no está en la primera diapositiva?**
-   - Ajuste su código para acceder al índice de diapositivas correcto.
-4. **¿Cómo manejo presentaciones con múltiples gráficos?**
-   - Recorra las formas e identifique los gráficos por tipo antes de modificarlos.
-5. **¿Existen limitaciones en el uso de una licencia de prueba gratuita?**
-   - Las pruebas gratuitas pueden tener límites de uso, pero ofrecen pruebas de funciones completas.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo cambiar otros tipos de ejes en mis gráficos?**  
+Sí, explore ejes verticales o ejes secundarios utilizando métodos similares.
+
+**¿Qué pasa si el gráfico no está en la primera diapositiva?**  
+Ajuste su código para acceder al índice de diapositivas correcto.
+
+**¿Cómo manejo presentaciones con múltiples gráficos?**  
+Recorra las formas e identifique los gráficos por tipo antes de modificarlos.
+
+**¿Existen limitaciones en el uso de una licencia de prueba gratuita?**  
+Las pruebas gratuitas pueden tener límites de uso, pero ofrecen pruebas de funciones completas.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

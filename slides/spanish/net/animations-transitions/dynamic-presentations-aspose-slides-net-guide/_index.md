@@ -181,20 +181,20 @@ Ya domina la configuración y optimización de presentaciones con Aspose.Slides 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar presentaciones grandes de manera eficiente en Aspose.Slides?**
-   - Optimice el uso de la memoria eliminando objetos innecesarios y reduciendo el número de clones cuando sea posible.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente en Aspose.Slides?**  
+Optimice el uso de la memoria eliminando objetos innecesarios y reduciendo el número de clones cuando sea posible.
 
-2. **¿Puedo utilizar tiempos personalizados para las transiciones de diapositivas?**
-   - Sí, mediante la configuración `UseTimings` Si es falso, puedes controlar las duraciones de las transiciones manualmente.
+**¿Puedo utilizar tiempos personalizados para las transiciones de diapositivas?**  
+Sí, mediante la configuración `UseTimings` Si es falso, puedes controlar las duraciones de las transiciones manualmente.
 
-3. **¿Es posible cambiar los colores de los lápices dinámicamente durante una presentación?**
-   - Modificar el `PenColor` propiedad antes de guardar o mostrar diapositivas según sea necesario.
+**¿Es posible cambiar los colores de los lápices dinámicamente durante una presentación?**  
+Modificar el `PenColor` propiedad antes de guardar o mostrar diapositivas según sea necesario.
 
-4. **¿Qué pasa si necesito guardar presentaciones en formatos distintos de PPTX?**
-   - Aspose.Slides admite varios formatos; utilice el apropiado `SaveFormat` valor de enumeración.
+**¿Qué pasa si necesito guardar presentaciones en formatos distintos de PPTX?**  
+Aspose.Slides admite varios formatos; utilice el apropiado `SaveFormat` valor de enumeración.
 
-5. **¿Cómo obtengo una licencia temporal para evaluación extendida?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+**¿Cómo obtengo una licencia temporal para evaluación extendida?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
 
 ## Recursos
 

@@ -165,16 +165,20 @@ Bây giờ bạn đã biết cách thêm hình ảnh SVG vào bản trình bày 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Bản dùng thử miễn phí cho phép bạn kiểm tra khả năng của nó.
-2. **Có thể thêm nhiều hình ảnh SVG vào một bài thuyết trình không?**
-   - Hoàn toàn đúng! Lặp lại các bước thêm hình ảnh cho mỗi tệp SVG.
-3. **Tôi có thể xuất bài thuyết trình của mình sang những định dạng nào?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF, v.v.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tập trung vào việc tối ưu hóa hình ảnh và sử dụng các biện pháp quản lý bộ nhớ.
-5. **Có thể thêm trực tiếp hình ảnh động SVG vào slide không?**
-   - Trong khi Aspose.Slides có thể nhúng SVG tĩnh, các tính năng SVG động có thể cần xử lý bổ sung.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Bản dùng thử miễn phí cho phép bạn kiểm tra khả năng của nó.
+
+**Có thể thêm nhiều hình ảnh SVG vào một bài thuyết trình không?**  
+Hoàn toàn đúng! Lặp lại các bước thêm hình ảnh cho mỗi tệp SVG.
+
+**Tôi có thể xuất bài thuyết trình của mình sang những định dạng nào?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF, v.v.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tập trung vào việc tối ưu hóa hình ảnh và sử dụng các biện pháp quản lý bộ nhớ.
+
+**Có thể thêm trực tiếp hình ảnh động SVG vào slide không?**  
+Trong khi Aspose.Slides có thể nhúng SVG tĩnh, các tính năng SVG động có thể cần xử lý bổ sung.
 
 ## Tài nguyên
 

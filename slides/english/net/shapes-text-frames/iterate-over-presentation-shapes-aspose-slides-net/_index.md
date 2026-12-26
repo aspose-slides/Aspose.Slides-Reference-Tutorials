@@ -147,20 +147,20 @@ Why not try implementing this solution today and see how it streamlines your wor
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library that allows developers to create, modify, and convert presentation files programmatically in .NET applications.
+**What is Aspose.Slides for .NET?**  
+A powerful library that allows developers to create, modify, and convert presentation files programmatically in .NET applications.
 
-2. **How do I install Aspose.Slides for .NET?**
-   - Use package managers like NuGet or .NET CLI as shown above.
+**How do I install Aspose.Slides for .NET?**  
+Use package managers like NuGet or .NET CLI as shown above.
 
-3. **Can Aspose.Slides handle large presentations efficiently?**
-   - Yes, with proper memory management and performance optimizations, it can handle large files effectively.
+**Can Aspose.Slides handle large presentations efficiently?**  
+Yes, with proper memory management and performance optimizations, it can handle large files effectively.
 
-4. **What types of shapes can I identify using this method?**
-   - The code identifies `AutoShape` objects; you may extend this to other shape types as needed.
+**What types of shapes can I identify using this method?**  
+The code identifies `AutoShape` objects; you may extend this to other shape types as needed.
 
-5. **Where can I get support if I encounter issues?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance and community help.
+**Where can I get support if I encounter issues?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance and community help.
 
 ## Resources
 

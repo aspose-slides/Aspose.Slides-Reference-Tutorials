@@ -161,20 +161,20 @@ Bạn đã sẵn sàng thử chưa? Hãy thử nhúng video vào PowerPoint nhé
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhúng nhiều video vào một slide không?**
-   - Có, bạn có thể thêm nhiều khung hình video bằng cách lặp lại quy trình cho từng tệp video.
+**Tôi có thể nhúng nhiều video vào một slide không?**  
+Có, bạn có thể thêm nhiều khung hình video bằng cách lặp lại quy trình cho từng tệp video.
 
-2. **Những định dạng nào được hỗ trợ cho tệp video?**
-   - Aspose.Slides hỗ trợ nhiều định dạng phổ biến như MP4 và WMV.
+**Những định dạng nào được hỗ trợ cho tệp video?**  
+Aspose.Slides hỗ trợ nhiều định dạng phổ biến như MP4 và WMV.
 
-3. **Làm thế nào để khắc phục sự cố phát lại trong PowerPoint?**
-   - Kiểm tra xem định dạng video có được hỗ trợ không, đảm bảo cài đặt khung hình chính xác và xác minh đường dẫn tệp.
+**Làm thế nào để khắc phục sự cố phát lại trong PowerPoint?**  
+Kiểm tra xem định dạng video có được hỗ trợ không, đảm bảo cài đặt khung hình chính xác và xác minh đường dẫn tệp.
 
-4. **Có thể nhúng video từ nguồn trực tuyến không?**
-   - Hiện tại, Aspose.Slides hỗ trợ nhúng video được lưu trữ cục bộ trên thiết bị của bạn.
+**Có thể nhúng video từ nguồn trực tuyến không?**  
+Hiện tại, Aspose.Slides hỗ trợ nhúng video được lưu trữ cục bộ trên thiết bị của bạn.
 
-5. **Tôi có thể sửa đổi bài thuyết trình hiện có để thêm video không?**
-   - Có, bạn có thể mở bất kỳ bản trình bày hiện có nào và sử dụng phương pháp tương tự để nhúng khung video mới.
+**Tôi có thể sửa đổi bài thuyết trình hiện có để thêm video không?**  
+Có, bạn có thể mở bất kỳ bản trình bày hiện có nào và sử dụng phương pháp tương tự để nhúng khung video mới.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

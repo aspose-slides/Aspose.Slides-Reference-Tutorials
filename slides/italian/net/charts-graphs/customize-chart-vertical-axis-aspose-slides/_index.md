@@ -121,16 +121,21 @@ Questo tutorial ti ha guidato nella personalizzazione degli assi dei grafici in 
 - Si consiglia di integrare la funzionalità Aspose.Slides nelle applicazioni web o desktop per la generazione automatizzata di presentazioni.
 
 ## Sezione FAQ
-1. **Posso impostare un'unità personalizzata diversa da milioni?**
-   - Sì, puoi utilizzare vari `DisplayUnitType` valori come migliaia, miliardi, ecc., a seconda della scala dei dati.
-2. **È possibile formattare ulteriormente le etichette degli assi?**
-   - Assolutamente sì. Aspose.Slides consente un'ampia personalizzazione degli elementi del grafico, comprese le etichette degli assi.
-3. **Come posso gestire grandi set di dati nei grafici senza problemi di prestazioni?**
-   - Prendi in considerazione la possibilità di riassumere o segmentare i tuoi dati e sfrutta le efficienti pratiche di gestione della memoria di Aspose.Slides.
-4. **Questa funzionalità può funzionare con i grafici nelle diapositive create con altri metodi?**
-   - Sì, una volta aggiunto un grafico a una diapositiva, è possibile modificarne le proprietà utilizzando Aspose.Slides, indipendentemente dal metodo di creazione.
-5. **Quali opzioni di supporto sono disponibili se riscontro problemi?**
-   - Il forum e la documentazione di Aspose offrono ampie risorse per la risoluzione dei problemi. Per domande specifiche, si consiglia di contattare i canali di supporto.
+
+**Posso impostare un'unità personalizzata diversa da milioni?**  
+Sì, puoi utilizzare vari `DisplayUnitType` valori come migliaia, miliardi, ecc., a seconda della scala dei dati.
+
+**È possibile formattare ulteriormente le etichette degli assi?**  
+Assolutamente sì. Aspose.Slides consente un'ampia personalizzazione degli elementi del grafico, comprese le etichette degli assi.
+
+**Come posso gestire grandi set di dati nei grafici senza problemi di prestazioni?**  
+Prendi in considerazione la possibilità di riassumere o segmentare i tuoi dati e sfrutta le efficienti pratiche di gestione della memoria di Aspose.Slides.
+
+**Questa funzionalità può funzionare con i grafici nelle diapositive create con altri metodi?**  
+Sì, una volta aggiunto un grafico a una diapositiva, è possibile modificarne le proprietà utilizzando Aspose.Slides, indipendentemente dal metodo di creazione.
+
+**Quali opzioni di supporto sono disponibili se riscontro problemi?**  
+Il forum e la documentazione di Aspose offrono ampie risorse per la risoluzione dei problemi. Per domande specifiche, si consiglia di contattare i canali di supporto.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

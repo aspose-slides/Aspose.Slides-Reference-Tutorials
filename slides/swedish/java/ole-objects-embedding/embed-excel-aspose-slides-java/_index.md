@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Genom att följa den här guiden har du lärt dig hur du effektivt bäddar in Excel-filer som OLE-objekt med hjälp av Aspose.Slides för Java. Experimentera med olika konfigurationer och utforska ytterligare funktioner som erbjuds av biblioteket. Nästa steg inkluderar att integrera dessa tekniker i större projekt eller utforska ytterligare Aspose.Slides-funktioner. Vi uppmuntrar dig att implementera dessa lösningar i dina presentationer!
 
 ## FAQ-sektion
-1. **Vad är en OLE-objektram?**
-   - En OLE-objektram gör det möjligt att bädda in externa dokument som Excel-filer i en presentationsbild.
-2. **Kan jag anpassa storleken på det inbäddade objektet?**
-   - Ja, ange dimensioner när du lägger till OLE-objektramen i din kod.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Använd effektiva minneshanteringsmetoder och kassera resurser snabbt.
-4. **Vilka filtyper kan bäddas in som OLE-objekt med Aspose.Slides?**
-   - Vanligt förekommande format inkluderar Excel, Word, PDF etc.
-5. **Var kan jag hitta fler exempel och dokumentation?**
-   - Besök [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/).
+
+**Vad är en OLE-objektram?**  
+En OLE-objektram gör det möjligt att bädda in externa dokument som Excel-filer i en presentationsbild.
+
+**Kan jag anpassa storleken på det inbäddade objektet?**  
+Ja, ange dimensioner när du lägger till OLE-objektramen i din kod.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Använd effektiva minneshanteringsmetoder och kassera resurser snabbt.
+
+**Vilka filtyper kan bäddas in som OLE-objekt med Aspose.Slides?**  
+Vanligt förekommande format inkluderar Excel, Word, PDF etc.
+
+**Var kan jag hitta fler exempel och dokumentation?**  
+Besök [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/).
 
 ## Resurser
 - **Dokumentation**Omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/slides/java/)

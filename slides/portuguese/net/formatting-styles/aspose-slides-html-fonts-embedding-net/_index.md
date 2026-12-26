@@ -137,16 +137,21 @@ Você aprendeu a personalizar cabeçalhos HTML e incorporar fontes usando o Aspo
 Pronto para experimentar? Implemente a solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Posso usar essa abordagem em um aplicativo web?** 
-   Sim, você pode integrar essas técnicas em aplicativos ASP.NET para conversão dinâmica de HTML.
-2. **E se o caminho do meu arquivo CSS estiver incorreto?**
-   Certifique-se de que o caminho seja relativo ao diretório do projeto ou forneça um caminho absoluto.
-3. **Como lidar com diferentes licenças de fontes?**
-   Verifique o contrato de licença da sua fonte antes de incorporá-la em documentos distribuídos fora da sua organização.
-4. **Isso é compatível com todas as versões do .NET?**
-   O Aspose.Slides para .NET oferece suporte a uma ampla variedade de versões do .NET Framework e Core, mas sempre verifique a matriz de compatibilidade.
-5. **Quais são as alternativas ao Aspose.Slides para incorporação de fontes?**
-   Outras bibliotecas como o OpenXML podem oferecer funcionalidades semelhantes, embora com abordagens de implementação diferentes.
+
+**Posso usar essa abordagem em um aplicativo web?**  
+Sim, você pode integrar essas técnicas em aplicativos ASP.NET para conversão dinâmica de HTML.
+
+**E se o caminho do meu arquivo CSS estiver incorreto?**  
+Certifique-se de que o caminho seja relativo ao diretório do projeto ou forneça um caminho absoluto.
+
+**Como lidar com diferentes licenças de fontes?**  
+Verifique o contrato de licença da sua fonte antes de incorporá-la em documentos distribuídos fora da sua organização.
+
+**Isso é compatível com todas as versões do .NET?**  
+O Aspose.Slides para .NET oferece suporte a uma ampla variedade de versões do .NET Framework e Core, mas sempre verifique a matriz de compatibilidade.
+
+**Quais são as alternativas ao Aspose.Slides para incorporação de fontes?**  
+Outras bibliotecas como o OpenXML podem oferecer funcionalidades semelhantes, embora com abordagens de implementação diferentes.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -148,16 +148,21 @@ Bây giờ, bạn đã được trang bị đầy đủ để tối ưu hóa cá
 Bước tiếp theo, hãy khám phá các chức năng bổ sung của Aspose.Slides như chuyển đổi slide hoặc các tính năng chỉnh sửa nâng cao. Sẵn sàng dùng thử chưa? Triển khai các giải pháp này ngay hôm nay và tự mình xem sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides Java được sử dụng để làm gì?**
-   - Nó được sử dụng để quản lý các bài thuyết trình PowerPoint theo chương trình, cho phép thực hiện các tác vụ như xóa các slide không sử dụng.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Slides for Java?**
-   - Bắt đầu bằng cách thêm thư viện dưới dạng phần phụ thuộc vào dự án của bạn và làm theo các bước thiết lập được nêu ở trên.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để đánh giá các tính năng của nó.
-4. **Một số vấn đề thường gặp khi xóa các slide không sử dụng là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và phiên bản JDK tương thích. Loại bỏ `Presentation` các đối tượng để tránh rò rỉ bộ nhớ.
-5. **Việc xóa các slide không sử dụng sẽ cải thiện hiệu suất như thế nào?**
-   - Nó làm giảm kích thước tệp, tăng tốc thời gian tải và nâng cao hiệu quả trình bày tổng thể.
+
+**Aspose.Slides Java được sử dụng để làm gì?**  
+Nó được sử dụng để quản lý các bài thuyết trình PowerPoint theo chương trình, cho phép thực hiện các tác vụ như xóa các slide không sử dụng.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides for Java?**  
+Bắt đầu bằng cách thêm thư viện dưới dạng phần phụ thuộc vào dự án của bạn và làm theo các bước thiết lập được nêu ở trên.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để đánh giá các tính năng của nó.
+
+**Một số vấn đề thường gặp khi xóa các slide không sử dụng là gì?**  
+Đảm bảo đường dẫn tệp chính xác và phiên bản JDK tương thích. Loại bỏ `Presentation` các đối tượng để tránh rò rỉ bộ nhớ.
+
+**Việc xóa các slide không sử dụng sẽ cải thiện hiệu suất như thế nào?**  
+Nó làm giảm kích thước tệp, tăng tốc thời gian tải và nâng cao hiệu quả trình bày tổng thể.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

@@ -181,14 +181,17 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 一个使用 Java 以编程方式创建、修改和转换演示文稿的库。
-2. **如何使用 Maven 安装 Aspose.Slides？**
-   - 将给定的依赖片段添加到您的 `pom。xml`.
-3. **我可以更改红色以外的边框颜色吗？**
-   - 是的，使用 `setColor()` 具有任何所需的颜色值。
-4. **合并表格中的单元格有哪些常见用途？**
-   - 合并单元格对于创建标题或合并多列/行的信息很有用。
+**什么是 Aspose.Slides for Java？**  
+一个使用 Java 以编程方式创建、修改和转换演示文稿的库。
+
+**如何使用 Maven 安装 Aspose.Slides？**  
+将给定的依赖片段添加到您的 `pom。xml`.
+
+**我可以更改红色以外的边框颜色吗？**  
+是的，使用 `setColor()` 具有任何所需的颜色值。
+
+**合并表格中的单元格有哪些常见用途？**  
+合并单元格对于创建标题或合并多列/行的信息很有用。
 
 ## 关键词推荐
 - “Aspose.Slides for Java”

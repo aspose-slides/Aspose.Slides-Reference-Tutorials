@@ -122,16 +122,20 @@ N'hésitez pas à essayer d'implémenter cette solution dans vos projets dès au
 
 ## Section FAQ
 
-1. **Quel est l'intérêt de définir un PowerPoint en lecture seule recommandé ?**
-   - Cela suggère que le document ne doit pas être modifié, offrant ainsi une couche de protection contre les modifications non autorisées.
-2. **Comment puis-je acheter une licence Aspose.Slides pour une utilisation prolongée ?**
-   - Visite [Achat Aspose](https://purchase.aspose.com/buy) pour les options de licence.
-3. **Cette fonctionnalité peut-elle fonctionner avec de grandes présentations ?**
-   - Oui, mais pensez à optimiser les performances comme indiqué dans le didacticiel.
-4. **Existe-t-il un moyen d’appliquer strictement le statut de lecture seule ?**
-   - Vous pouvez définir des paramètres de protection stricts à l'aide des fonctionnalités du gestionnaire de protection d'Aspose.Slides.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides pour Python ?**
-   - Explorez la documentation sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
+**Quel est l'intérêt de définir un PowerPoint en lecture seule recommandé ?**  
+Cela suggère que le document ne doit pas être modifié, offrant ainsi une couche de protection contre les modifications non autorisées.
+
+**Comment puis-je acheter une licence Aspose.Slides pour une utilisation prolongée ?**  
+Visite [Achat Aspose](https://purchase.aspose.com/buy) pour les options de licence.
+
+**Cette fonctionnalité peut-elle fonctionner avec de grandes présentations ?**  
+Oui, mais pensez à optimiser les performances comme indiqué dans le didacticiel.
+
+**Existe-t-il un moyen d’appliquer strictement le statut de lecture seule ?**  
+Vous pouvez définir des paramètres de protection stricts à l'aide des fonctionnalités du gestionnaire de protection d'Aspose.Slides.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides pour Python ?**  
+Explorez la documentation sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Ressources
 - **Documentation:** [Documentation Python des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

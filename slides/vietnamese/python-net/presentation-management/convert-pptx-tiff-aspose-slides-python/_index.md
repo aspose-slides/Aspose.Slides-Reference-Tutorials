@@ -134,17 +134,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu chuyển đổi bài thuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý và thao tác các bài thuyết trình PowerPoint theo chương trình trong Python, bao gồm xuất chúng dưới dạng hình ảnh như TIFF.
-   
-2. **Tôi có thể chuyển đổi nhiều slide cùng lúc không?**
-   - Có, toàn bộ bài thuyết trình có thể được lưu dưới dạng một tệp TIFF duy nhất chứa tất cả các trang chiếu.
-3. **Một số định dạng pixel phổ biến có sẵn trong TiffOptions là gì?**
-   - Các tùy chọn phổ biến bao gồm `FORMAT_8BPP_INDEXED` đối với màu được lập chỉ mục và độ sâu bit cao hơn như 24 hoặc 32 bit cho mỗi pixel để có hình ảnh màu thực.
-4. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Sử dụng các khối try-except để phát hiện ngoại lệ, cho phép bạn ghi lại lỗi hoặc thực hiện hành động khắc phục mà không làm ứng dụng bị sập.
-5. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử với chức năng hạn chế. Để có quyền truy cập đầy đủ, hãy cân nhắc mua giấy phép hoặc lấy giấy phép tạm thời để đánh giá.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý và thao tác các bài thuyết trình PowerPoint theo chương trình trong Python, bao gồm xuất chúng dưới dạng hình ảnh như TIFF.
+
+**Tôi có thể chuyển đổi nhiều slide cùng lúc không?**  
+Có, toàn bộ bài thuyết trình có thể được lưu dưới dạng một tệp TIFF duy nhất chứa tất cả các trang chiếu.
+
+**Một số định dạng pixel phổ biến có sẵn trong TiffOptions là gì?**  
+Các tùy chọn phổ biến bao gồm `FORMAT_8BPP_INDEXED` đối với màu được lập chỉ mục và độ sâu bit cao hơn như 24 hoặc 32 bit cho mỗi pixel để có hình ảnh màu thực.
+
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Sử dụng các khối try-except để phát hiện ngoại lệ, cho phép bạn ghi lại lỗi hoặc thực hiện hành động khắc phục mà không làm ứng dụng bị sập.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có phiên bản dùng thử với chức năng hạn chế. Để có quyền truy cập đầy đủ, hãy cân nhắc mua giấy phép hoặc lấy giấy phép tạm thời để đánh giá.
 
 ## Tài nguyên
 

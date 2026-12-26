@@ -160,16 +160,20 @@ Bereit, dieses Wissen in die Praxis umzusetzen? Setzen Sie diese Techniken in Ih
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen.
-2. **Wie installiere ich Aspose.Slides?**
-   - Verwenden Sie pip: `pip install aspose.slides`.
-3. **Kann ich Aspose.Slides mit Bildern jeder Größe verwenden?**
-   - Ja, aber die Optimierung der Bildgrößen kann die Leistung verbessern.
-4. **Wofür werden Dehnungsoffsets verwendet?**
-   - Sie passen an, wie ein Bild in die Grenzen einer Form in Ihren Folien passt.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Hilfe finden Sie im Aspose-Community-Forum oder in der offiziellen Dokumentation.
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen.
+
+**Wie installiere ich Aspose.Slides?**  
+Verwenden Sie pip: `pip install aspose.slides`.
+
+**Kann ich Aspose.Slides mit Bildern jeder Größe verwenden?**  
+Ja, aber die Optimierung der Bildgrößen kann die Leistung verbessern.
+
+**Wofür werden Dehnungsoffsets verwendet?**  
+Sie passen an, wie ein Bild in die Grenzen einer Form in Ihren Folien passt.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Hilfe finden Sie im Aspose-Community-Forum oder in der offiziellen Dokumentation.
 
 ## Ressourcen
 

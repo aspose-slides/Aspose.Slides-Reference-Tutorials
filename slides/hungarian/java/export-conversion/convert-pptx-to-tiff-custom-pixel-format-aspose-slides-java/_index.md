@@ -156,11 +156,15 @@ Megtanultad, hogyan konvertálhatsz PPTX prezentációkat TIFF képekké az Aspo
 Készen állsz a megoldások bevezetésére? Próbáld ki még ma néhány prezentációd konvertálását a fent vázolt lépésekkel, és tapasztald meg első kézből az Aspose.Slides for Java erejét!
 
 ## GYIK szekció
-1. **Hogyan válasszam ki a megfelelő pixelformátumot a TIFF konverzióhoz?**
-   - Vegye figyelembe a képminőséggel és a fájlmérettel kapcsolatos igényeit. `Format8bppIndexed` jó kiindulópont.
-2. **Átalakíthatok prezentációkat más formátumokba az Aspose.Slides segítségével?**
-   - Igen, konvertálhatsz különféle formátumokba, például PDF, PNG, JPEG és egyebekbe.
-3. **Mi van, ha a konvertált TIFF fájljaim túl nagyok?**
-   - Módosítsa a pixelformátum vagy a felbontás beállításait a `TiffOptions` kisebb fájlméretek esetén.
-4. **Hogyan kezeljem a kivételeket az átalakítás során?**
-   - Implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.
+
+**Hogyan válasszam ki a megfelelő pixelformátumot a TIFF konverzióhoz?**  
+Vegye figyelembe a képminőséggel és a fájlmérettel kapcsolatos igényeit. `Format8bppIndexed` jó kiindulópont.
+
+**Átalakíthatok prezentációkat más formátumokba az Aspose.Slides segítségével?**  
+Igen, konvertálhatsz különféle formátumokba, például PDF, PNG, JPEG és egyebekbe.
+
+**Mi van, ha a konvertált TIFF fájljaim túl nagyok?**  
+Módosítsa a pixelformátum vagy a felbontás beállításait a `TiffOptions` kisebb fájlméretek esetén.
+
+**Hogyan kezeljem a kivételeket az átalakítás során?**  
+Implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.

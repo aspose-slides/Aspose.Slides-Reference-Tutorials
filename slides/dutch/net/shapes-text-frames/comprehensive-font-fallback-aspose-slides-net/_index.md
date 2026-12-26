@@ -139,25 +139,20 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u zich verd
 
 ## FAQ-sectie
 
-1. **Wat is een lettertype-fallbackregel?**
-   
-   Met een lettertype-fallbackregel worden alternatieve lettertypen opgegeven die moeten worden gebruikt wanneer een primair lettertype niet beschikbaar is voor bepaalde tekens.
+**Wat is een lettertype-fallbackregel?**  
+Met een lettertype-fallbackregel worden alternatieve lettertypen opgegeven die moeten worden gebruikt wanneer een primair lettertype niet beschikbaar is voor bepaalde tekens.
 
-2. **Hoe test ik mijn lettertype-fallbackregels?**
-   
-   Maak voorbeelddocumenten met de specifieke Unicode-bereiken en controleer de weergave ervan op verschillende platforms.
+**Hoe test ik mijn lettertype-fallbackregels?**  
+Maak voorbeelddocumenten met de specifieke Unicode-bereiken en controleer de weergave ervan op verschillende platforms.
 
-3. **Kan Aspose.Slides alle Unicode-bereiken verwerken?**
-   
-   Ja, maar zorg ervoor dat u elk vereist bereik toewijst aan de juiste lettertypen.
+**Kan Aspose.Slides alle Unicode-bereiken verwerken?**  
+Ja, maar zorg ervoor dat u elk vereist bereik toewijst aan de juiste lettertypen.
 
-4. **Wat moet ik doen als een lettertype niet beschikbaar is?**
-   
-   Zorg ervoor dat de fallback-regels correct zijn ingesteld of dat u de benodigde lettertypen in uw distributiepakket opneemt.
+**Wat moet ik doen als een lettertype niet beschikbaar is?**  
+Zorg ervoor dat de fallback-regels correct zijn ingesteld of dat u de benodigde lettertypen in uw distributiepakket opneemt.
 
-5. **Is er een limiet aan het aantal fallback-regels?**
-   
-   Er is geen strikte limiet, maar overmatige regels kunnen gevolgen hebben voor de prestaties en het geheugengebruik.
+**Is er een limiet aan het aantal fallback-regels?**  
+Er is geen strikte limiet, maar overmatige regels kunnen gevolgen hebben voor de prestaties en het geheugengebruik.
 
 ## Bronnen
 

@@ -173,20 +173,20 @@ Redo att implementera dessa lösningar i dina egna projekt? Testa Aspose.Slides 
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för Java till?**
-   - Aspose.Slides för Java är ett bibliotek som låter utvecklare programmatiskt skapa, modifiera och spara PowerPoint-presentationer.
+**Vad används Aspose.Slides för Java till?**  
+Aspose.Slides för Java är ett bibliotek som låter utvecklare programmatiskt skapa, modifiera och spara PowerPoint-presentationer.
 
-2. **Hur identifierar jag SmartArt-former i mina bilder?**
-   - Iterera genom bildens former med hjälp av `slide.getShapes()` och kontrollera om varje form är en instans av `ISmartArt`.
+**Hur identifierar jag SmartArt-former i mina bilder?**  
+Iterera genom bildens former med hjälp av `slide.getShapes()` och kontrollera om varje form är en instans av `ISmartArt`.
 
-3. **Kan jag ändra egenskaper för SmartArt-noden, som färg eller text?**
-   - Ja, Aspose.Slides tillhandahåller metoder för att modifiera olika aspekter av SmartArt-noder, inklusive deras utseende och innehåll.
+**Kan jag ändra egenskaper för SmartArt-noden, som färg eller text?**  
+Ja, Aspose.Slides tillhandahåller metoder för att modifiera olika aspekter av SmartArt-noder, inklusive deras utseende och innehåll.
 
-4. **Vad ska jag göra om min presentation inte sparas korrekt?**
-   - Se till att du har angett rätt sökväg för din utdatakatalog och att ditt program har skrivbehörighet till den platsen.
+**Vad ska jag göra om min presentation inte sparas korrekt?**  
+Se till att du har angett rätt sökväg för din utdatakatalog och att ditt program har skrivbehörighet till den platsen.
 
-5. **Hur kan jag optimera prestandan vid bearbetning av stora presentationer?**
-   - Förfoga över `Presentation` objekt så snart de inte längre behövs, och profilera din kod för att hitta och åtgärda eventuella ineffektiviteter.
+**Hur kan jag optimera prestandan vid bearbetning av stora presentationer?**  
+Förfoga över `Presentation` objekt så snart de inte längre behövs, och profilera din kod för att hitta och åtgärda eventuella ineffektiviteter.
 
 ## Resurser
 

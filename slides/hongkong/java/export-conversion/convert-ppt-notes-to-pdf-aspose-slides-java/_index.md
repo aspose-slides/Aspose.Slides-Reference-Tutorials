@@ -151,16 +151,20 @@ import com.aspose.slides.NotesPositions;
 
 ## 常見問題部分
 
-1. **如何處理大型 PowerPoint 文件？**
-   - 依照效能注意事項部分所述使用批次並最佳化記憶體使用情況。
-2. **Aspose.Slides 可以將沒有註解的投影片轉換為 PDF 嗎？**
-   - 是的，如果不需要，您可以儲存簡報而不指定註釋佈局。
-3. **有什麼區別 `BottomFull` 以及其他音符位置？**
-   - `BottomFull` 將整個註解部分放在 PDF 中每張投影片的下方。
-4. **Aspose.Slides 可以免費使用嗎？**
-   - 有試用版可用，但要延長使用時間，您需要許可證。
-5. **如何解決 Aspose.Slides 的常見問題？**
-   - 請參閱 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以及支援文件。
+**如何處理大型 PowerPoint 文件？**  
+依照效能注意事項部分所述使用批次並最佳化記憶體使用情況。
+
+**Aspose.Slides 可以將沒有註解的投影片轉換為 PDF 嗎？**  
+是的，如果不需要，您可以儲存簡報而不指定註釋佈局。
+
+**有什麼區別 `BottomFull` 以及其他音符位置？**  
+`BottomFull` 將整個註解部分放在 PDF 中每張投影片的下方。
+
+**Aspose.Slides 可以免費使用嗎？**  
+有試用版可用，但要延長使用時間，您需要許可證。
+
+**如何解決 Aspose.Slides 的常見問題？**  
+請參閱 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以及支援文件。
 
 ## 資源
 

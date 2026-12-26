@@ -125,20 +125,20 @@ Bereit zum Ausprobieren? Entdecken Sie die folgenden Ressourcen und beginnen Sie
 
 ## FAQ-Bereich
 
-1. **Kann ich für die Konvertierung jede beliebige Schriftart verwenden?**
-   Ja, sofern die Schriftart auf Ihrem System installiert ist oder im Anwendungskontext verfügbar ist.
+**Kann ich für die Konvertierung jede beliebige Schriftart verwenden?**  
+Ja, sofern die Schriftart auf Ihrem System installiert ist oder im Anwendungskontext verfügbar ist.
 
-2. **Was ist, wenn mein konvertiertes HTML nicht richtig angezeigt wird?**
-   Stellen Sie sicher, dass alle Schriftarten ordnungsgemäß eingebettet sind und die Pfade zu den Ressourcen korrekt sind.
+**Was ist, wenn mein konvertiertes HTML nicht richtig angezeigt wird?**  
+Stellen Sie sicher, dass alle Schriftarten ordnungsgemäß eingebettet sind und die Pfade zu den Ressourcen korrekt sind.
 
-3. **Wie gehe ich bei der Konvertierung mit großen Präsentationen um?**
-   Erwägen Sie, große Dateien in kleinere Abschnitte aufzuteilen, um die Konvertierungen einfacher zu handhaben.
+**Wie gehe ich bei der Konvertierung mit großen Präsentationen um?**  
+Erwägen Sie, große Dateien in kleinere Abschnitte aufzuteilen, um die Konvertierungen einfacher zu handhaben.
 
-4. **Ist es möglich, diesen Prozess zu automatisieren?**
-   Absolut! Sie können den Konvertierungsprozess mithilfe der Automatisierungsfunktionen von .NET skripten.
+**Ist es möglich, diesen Prozess zu automatisieren?**  
+Absolut! Sie können den Konvertierungsprozess mithilfe der Automatisierungsfunktionen von .NET skripten.
 
-5. **Kann ich Schriftarten dynamisch basierend auf dem Inhalt ändern?**
-   Ja, aber Sie müssen zusätzliche Logik implementieren, um Schriftartänderungen programmgesteuert zu verarbeiten.
+**Kann ich Schriftarten dynamisch basierend auf dem Inhalt ändern?**  
+Ja, aber Sie müssen zusätzliche Logik implementieren, um Schriftartänderungen programmgesteuert zu verarbeiten.
 
 ## Ressourcen
 

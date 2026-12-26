@@ -116,16 +116,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur rentang data 
 Siap untuk mulai menerapkan? Cobalah solusinya hari ini dan percepat pembaruan presentasi Anda!
 
 ## Bagian FAQ
-1. **Bagaimana jika bagan saya tidak ada pada slide pertama?**
-   - Sesuaikan indeks slide di `presentation.Slides[index]` demikian.
-2. **Dapatkah saya mengatur rentang untuk beberapa grafik sekaligus?**
-   - Ya, ulangi setiap objek bagan dan terapkan `SetRange`.
-3. **Bagaimana cara menangani kumpulan data besar di Aspose.Slides?**
-   - Memecah data menjadi potongan-potongan yang lebih kecil atau mengoptimalkan logika pemrosesan Anda.
-4. **Apakah mungkin untuk menghubungkan Excel langsung dengan Aspose.Slides?**
-   - Saat ini, Anda harus mengatur rentang secara manual seperti yang ditunjukkan di atas.
-5. **Apa saja masalah umum saat mengatur rentang data bagan?**
-   - Masalah yang umum meliputi sintaksis rentang yang salah dan indeks slide yang salah diidentifikasi.
+
+**Bagaimana jika bagan saya tidak ada pada slide pertama?**  
+Sesuaikan indeks slide di `presentation.Slides[index]` demikian.
+
+**Dapatkah saya mengatur rentang untuk beberapa grafik sekaligus?**  
+Ya, ulangi setiap objek bagan dan terapkan `SetRange`.
+
+**Bagaimana cara menangani kumpulan data besar di Aspose.Slides?**  
+Memecah data menjadi potongan-potongan yang lebih kecil atau mengoptimalkan logika pemrosesan Anda.
+
+**Apakah mungkin untuk menghubungkan Excel langsung dengan Aspose.Slides?**  
+Saat ini, Anda harus mengatur rentang secara manual seperti yang ditunjukkan di atas.
+
+**Apa saja masalah umum saat mengatur rentang data bagan?**  
+Masalah yang umum meliputi sintaksis rentang yang salah dan indeks slide yang salah diidentifikasi.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -140,16 +140,21 @@ Kini Anda memiliki pengetahuan untuk mengotomatiskan manipulasi diagram PowerPoi
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fitur tambahan seperti menambahkan grafik baru atau memanipulasi elemen slide lainnya. Lihat [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk memperluas kemampuan Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka .NET yang canggih untuk menangani presentasi PowerPoint secara terprogram, mendukung fitur pemuatan, pengeditan, dan penyimpanan.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat mengunduh versi uji coba untuk menguji kemampuannya sebelum membeli.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Berfokuslah pada akses dan manipulasi hanya bagian-bagian yang diperlukan dalam presentasi Anda untuk mengoptimalkan kinerja.
-4. **Apakah mungkin untuk menambahkan grafik baru menggunakan Aspose.Slides?**
-   - Tentu saja, Anda dapat membuat dan menyisipkan bagan baru ke dalam slide Anda secara terprogram.
-5. **Apa saja masalah umum saat mengedit data bagan?**
-   - Pastikan indeks slide dan jenis bentuk yang benar direferensikan; pengindeksan yang tidak tepat sering kali menyebabkan kesalahan.
+
+**Apa itu Aspose.Slides?**  
+Pustaka .NET yang canggih untuk menangani presentasi PowerPoint secara terprogram, mendukung fitur pemuatan, pengeditan, dan penyimpanan.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat mengunduh versi uji coba untuk menguji kemampuannya sebelum membeli.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Berfokuslah pada akses dan manipulasi hanya bagian-bagian yang diperlukan dalam presentasi Anda untuk mengoptimalkan kinerja.
+
+**Apakah mungkin untuk menambahkan grafik baru menggunakan Aspose.Slides?**  
+Tentu saja, Anda dapat membuat dan menyisipkan bagan baru ke dalam slide Anda secara terprogram.
+
+**Apa saja masalah umum saat mengedit data bagan?**  
+Pastikan indeks slide dan jenis bentuk yang benar direferensikan; pengindeksan yang tidak tepat sering kali menyebabkan kesalahan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -150,16 +150,21 @@ Opanowując te funkcje, możesz ulepszyć swoje aplikacje Java o potężne możl
 - Poznaj inne produkty Aspose, które spełnią potrzeby Twojej firmy.
 
 ## Sekcja FAQ
-1. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj wykorzystanie pamięci, usuwając `Presentation` obiektów na bieżąco i przetwarzanie slajdów w partiach.
-2. **Czy mogę używać Aspose.Slides z aplikacjami internetowymi Java?**
-   - Tak, jest w pełni kompatybilny ze środowiskami internetowymi. Upewnij się, że Twój serwer ma wystarczające zasoby do obsługi plików prezentacji.
-3. **Jakie są ograniczenia bezpłatnej wersji próbnej?**
-   - Bezpłatna wersja próbna zazwyczaj obejmuje znakowanie wodne i ograniczoną liczbę operacji na dokument.
-4. **Jak skutecznie aktualizować miniatury?**
-   - Używać `setRefreshThumbnail(true)` tylko wtedy, gdy jest to konieczne, gdyż odświeżanie miniatur może wymagać dużej ilości zasobów.
-5. **Czy istnieją alternatywne metody czyszczenia slajdów, inne niż usuwanie kształtów?**
-   - Chociaż czyszczenie kształtów jest proste, można również zastępować lub modyfikować poszczególne elementy programowo, co zapewnia większą kontrolę.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj wykorzystanie pamięci, usuwając `Presentation` obiektów na bieżąco i przetwarzanie slajdów w partiach.
+
+**Czy mogę używać Aspose.Slides z aplikacjami internetowymi Java?**  
+Tak, jest w pełni kompatybilny ze środowiskami internetowymi. Upewnij się, że Twój serwer ma wystarczające zasoby do obsługi plików prezentacji.
+
+**Jakie są ograniczenia bezpłatnej wersji próbnej?**  
+Bezpłatna wersja próbna zazwyczaj obejmuje znakowanie wodne i ograniczoną liczbę operacji na dokument.
+
+**Jak skutecznie aktualizować miniatury?**  
+Używać `setRefreshThumbnail(true)` tylko wtedy, gdy jest to konieczne, gdyż odświeżanie miniatur może wymagać dużej ilości zasobów.
+
+**Czy istnieją alternatywne metody czyszczenia slajdów, inne niż usuwanie kształtów?**  
+Chociaż czyszczenie kształtów jest proste, można również zastępować lub modyfikować poszczególne elementy programowo, co zapewnia większą kontrolę.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

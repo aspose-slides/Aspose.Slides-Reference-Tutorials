@@ -135,16 +135,21 @@ Ontdek meer functies van Aspose.Slides om je presentaties verder te automatisere
 Klaar om dit in de praktijk te brengen? Probeer de oplossing eens in je volgende project en zie hoeveel tijd je bespaart!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides Java gebruikt?**
-   - Het is een bibliotheek waarmee u PowerPoint-bestanden in Java-toepassingen programmatisch kunt manipuleren.
-2. **Kan ik vormen uit meerdere dia's tegelijk klonen?**
-   - Ja, loop door de dia's en pas de kloonlogica toe op elke gewenste vorm.
-3. **Heb ik specifieke software nodig om Aspose.Slides-code uit te voeren?**
-   - Voor het beheren van afhankelijkheden hebt u alleen een Java-ontwikkelomgeving nodig die is ingesteld met Maven of Gradle.
-4. **Hoe zorg ik ervoor dat mijn gekloonde vormen correct worden gepositioneerd?**
-   - Gebruik de x- en y-parameters in `addClone` En `insertClone` methoden zorgvuldig om ze indien nodig te positioneren.
-5. **Is Aspose.Slides Java gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik op de lange termijn is een licentie vereist.
+
+**Waarvoor wordt Aspose.Slides Java gebruikt?**  
+Het is een bibliotheek waarmee u PowerPoint-bestanden in Java-toepassingen programmatisch kunt manipuleren.
+
+**Kan ik vormen uit meerdere dia's tegelijk klonen?**  
+Ja, loop door de dia's en pas de kloonlogica toe op elke gewenste vorm.
+
+**Heb ik specifieke software nodig om Aspose.Slides-code uit te voeren?**  
+Voor het beheren van afhankelijkheden hebt u alleen een Java-ontwikkelomgeving nodig die is ingesteld met Maven of Gradle.
+
+**Hoe zorg ik ervoor dat mijn gekloonde vormen correct worden gepositioneerd?**  
+Gebruik de x- en y-parameters in `addClone` En `insertClone` methoden zorgvuldig om ze indien nodig te positioneren.
+
+**Is Aspose.Slides Java gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik op de lange termijn is een licentie vereist.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

@@ -163,20 +163,21 @@ Aspose.Slides for .NET ile şekil hizalamada ustalaşarak, PowerPoint sunumları
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - NuGet kullanarak yükleyin `Install-Package Aspose.Slides`.
 
-2. **Bir grup şekli içindeki şekilleri seçici olarak hizalayabilir miyim?**
-   - Evet, kullanın `AlignShapes` Belirli indekslere sahip yöntem.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+NuGet kullanarak yükleyin `Install-Package Aspose.Slides`.
 
-3. **Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru sürüm uyumluluğunu sağlayın ve bellek sızıntılarını önlemek için nesne imhasını yönetin.
+**Bir grup şekli içindeki şekilleri seçici olarak hizalayabilir miyim?**  
+Evet, kullanın `AlignShapes` Belirli indekslere sahip yöntem.
 
-4. **Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Aspose'un web sitesinde.
+**Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru sürüm uyumluluğunu sağlayın ve bellek sızıntılarını önlemek için nesne imhasını yönetin.
 
-5. **Daha fazla kaynak veya belgeyi nerede bulabilirim?**
-   - Çıkış yapmak [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/).
+**Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Aspose'un web sitesinde.
+
+**Daha fazla kaynak veya belgeyi nerede bulabilirim?**  
+Çıkış yapmak [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/).
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları ve referansları şu adreste keşfedin: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net)

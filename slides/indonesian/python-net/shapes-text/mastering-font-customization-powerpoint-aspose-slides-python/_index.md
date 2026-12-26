@@ -152,16 +152,21 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelaj
 Cobalah terapkan apa yang telah Anda pelajari dengan menyesuaikan presentasi untuk proyek di dunia nyata. Bagikan pengalaman Anda di forum komunitas atau media sosial untuk membantu orang lain dalam perjalanan mereka!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Instal melalui pip menggunakan `pip install aspose.slides`.
-2. **Dapatkah saya mengatur properti font yang berbeda untuk beberapa bagian teks?**
-   - Ya, Anda dapat menyesuaikan setiap bagian dalam TextFrame secara individual.
-3. **Bagaimana jika font yang saya inginkan tidak tersedia?**
-   - Gunakan font yang kompatibel dengan sistem atau pastikan berkas font terinstal di komputer Anda.
-4. **Bagaimana cara menyimpan presentasi dalam format selain PPTX?**
-   - Aspose.Slides mendukung berbagai format; tentukan format menggunakan `SaveFormat`.
-5. **Apakah ada batasan berapa banyak bentuk yang dapat saya tambahkan ke slide?**
-   - Meskipun tidak ada batasan yang ditetapkan secara eksplisit, kinerja dapat menurun jika bentuknya berlebihan.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Instal melalui pip menggunakan `pip install aspose.slides`.
+
+**Dapatkah saya mengatur properti font yang berbeda untuk beberapa bagian teks?**  
+Ya, Anda dapat menyesuaikan setiap bagian dalam TextFrame secara individual.
+
+**Bagaimana jika font yang saya inginkan tidak tersedia?**  
+Gunakan font yang kompatibel dengan sistem atau pastikan berkas font terinstal di komputer Anda.
+
+**Bagaimana cara menyimpan presentasi dalam format selain PPTX?**  
+Aspose.Slides mendukung berbagai format; tentukan format menggunakan `SaveFormat`.
+
+**Apakah ada batasan berapa banyak bentuk yang dapat saya tambahkan ke slide?**  
+Meskipun tidak ada batasan yang ditetapkan secara eksplisit, kinerja dapat menurun jika bentuknya berlebihan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

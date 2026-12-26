@@ -151,16 +151,21 @@ Hai imparato come migliorare le presentazioni di PowerPoint utilizzando Aspose.S
 **Prossimi passi**: Prova a integrare queste tecniche in un progetto reale oppure esplora personalizzazioni aggiuntive, come animazioni e transizioni tra diapositive.
 
 ## Sezione FAQ
-1. **Come faccio a modificare la dimensione dell'immagine puntata?**
-   - Regolare il `paragraph.ParagraphFormat.Bullet.Height` proprietà.
-2. **Posso aggiungere più immagini per i punti elenco in una presentazione?**
-   - Sì, carica immagini diverse e assegnale ai paragrafi in base alle tue esigenze.
-3. **Quali formati di file supporta Aspose.Slides?**
-   - Oltre a PPTX e PPT, supporta PDF, SVG e altro ancora.
-4. **Esistono limiti per le dimensioni delle immagini nei punti elenco?**
-   - Non esiste un limite specifico, ma le immagini più grandi potrebbero influire sulle prestazioni.
-5. **Posso automatizzare la creazione di diapositive con Aspose.Slides?**
-   - Assolutamente! Puoi programmare intere presentazioni.
+
+**Come faccio a modificare la dimensione dell'immagine puntata?**  
+Regolare il `paragraph.ParagraphFormat.Bullet.Height` proprietà.
+
+**Posso aggiungere più immagini per i punti elenco in una presentazione?**  
+Sì, carica immagini diverse e assegnale ai paragrafi in base alle tue esigenze.
+
+**Quali formati di file supporta Aspose.Slides?**  
+Oltre a PPTX e PPT, supporta PDF, SVG e altro ancora.
+
+**Esistono limiti per le dimensioni delle immagini nei punti elenco?**  
+Non esiste un limite specifico, ma le immagini più grandi potrebbero influire sulle prestazioni.
+
+**Posso automatizzare la creazione di diapositive con Aspose.Slides?**  
+Assolutamente! Puoi programmare intere presentazioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

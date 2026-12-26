@@ -160,9 +160,12 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan memformat 
 Langkah selanjutnya dapat mencakup penjelajahan jenis bentuk lain atau pengintegrasian pembuatan presentasi ke dalam aplikasi yang sudah ada. Cobalah menerapkan teknik ini di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   Aspose.Slides untuk .NET adalah pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   Instal melalui NuGet, Konsol Manajer Paket, atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
-3. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Aspose.Slides untuk .NET adalah pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Instal melalui NuGet, Konsol Manajer Paket, atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
+
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.

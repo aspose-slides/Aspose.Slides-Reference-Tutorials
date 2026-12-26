@@ -98,16 +98,22 @@ Bu eğitim, Aspose.Slides .NET kullanarak desteklenmeyen yazı tiplerini yöneti
 - Sunumla ilgili görevlerin otomatikleştirilmesine yönelik entegrasyon olanaklarını araştırın.
 Bu çözümü uygulamaya hazır mısınız? Bugün projelerinizde deneyin!
 ## SSS Bölümü
-1. **PDF dönüştürmede rasterleştirme nedir?**
-   - Rasterleştirme, metni görüntüye dönüştürerek desteklenmeyen yazı tiplerinin doğru şekilde görüntülenmesini sağlar.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, temel işlevleri test edebilmeniz için ücretsiz deneme sürümü mevcuttur.
-3. **Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**
-   - İçeriği optimize edin ve belleği verimli bir şekilde yönetin.
-4. **Aspose.Slides for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılı rehberlik için.
-5. **PDF dönüştürmem başarısız olursa ne olur?**
-   - Eksik yazı tipleri veya yetersiz izinler gibi yaygın sorunları kontrol edin ve bu kılavuzda sunulan sorun giderme ipuçlarına başvurun.
+
+**PDF dönüştürmede rasterleştirme nedir?**  
+Rasterleştirme, metni görüntüye dönüştürerek desteklenmeyen yazı tiplerinin doğru şekilde görüntülenmesini sağlar.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, temel işlevleri test edebilmeniz için ücretsiz deneme sürümü mevcuttur.
+
+**Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**  
+İçeriği optimize edin ve belleği verimli bir şekilde yönetin.
+
+**Aspose.Slides for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılı rehberlik için.
+
+**PDF dönüştürmem başarısız olursa ne olur?**  
+Eksik yazı tipleri veya yetersiz izinler gibi yaygın sorunları kontrol edin ve bu kılavuzda sunulan sorun giderme ipuçlarına başvurun.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/net/)

@@ -134,16 +134,21 @@ Bây giờ bạn đã thành thạo việc tải bản trình bày PowerPoint v�
 Để khám phá thêm, hãy cân nhắc tích hợp chức năng này với các công cụ hoặc API khác mà bạn sử dụng hàng ngày. Thử nghiệm các tính năng khác nhau do Aspose.Slides cung cấp để khám phá thêm nhiều cách khác nữa mà nó có thể cải thiện dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Python tối thiểu cần có cho Aspose.Slides là bao nhiêu?**
-   - Python 3.x được khuyến nghị để có khả năng tương thích tối ưu.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Xử lý các slide theo từng đợt nhỏ hơn và đảm bảo giải phóng tài nguyên kịp thời.
-3. **Tôi có thể trích xuất chi tiết hoạt hình từ tất cả các loại slide không?**
-   - Có, miễn là các hình ảnh động được áp dụng cho các hình dạng trong các slide đó.
-4. **Tôi phải làm gì nếu cài đặt không thành công?**
-   - Kiểm tra phiên bản Python của bạn và thử cài đặt lại bằng `pip install --force-reinstall aspose.slides`.
-5. **Tôi có thể nhận được hỗ trợ cho các tính năng nâng cao như thế nào?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các chuyên gia cộng đồng.
+
+**Phiên bản Python tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Python 3.x được khuyến nghị để có khả năng tương thích tối ưu.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Xử lý các slide theo từng đợt nhỏ hơn và đảm bảo giải phóng tài nguyên kịp thời.
+
+**Tôi có thể trích xuất chi tiết hoạt hình từ tất cả các loại slide không?**  
+Có, miễn là các hình ảnh động được áp dụng cho các hình dạng trong các slide đó.
+
+**Tôi phải làm gì nếu cài đặt không thành công?**  
+Kiểm tra phiên bản Python của bạn và thử cài đặt lại bằng `pip install --force-reinstall aspose.slides`.
+
+**Tôi có thể nhận được hỗ trợ cho các tính năng nâng cao như thế nào?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các chuyên gia cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Để biết thông tin tham khảo API chi tiết, hãy truy cập [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

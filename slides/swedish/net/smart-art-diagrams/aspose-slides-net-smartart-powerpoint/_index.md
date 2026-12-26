@@ -155,20 +155,20 @@ Redo att ta ditt presentationsspel till nästa nivå? Implementera dessa lösnin
 
 ## FAQ-sektion
 
-1. **Hur kan jag ändra textfärgen på en SmartArt-nod?**
-   - Använda `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` för att justera textfärgen.
+**Hur kan jag ändra textfärgen på en SmartArt-nod?**  
+Använda `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` för att justera textfärgen.
 
-2. **Vilka vanliga SmartArt-layouter finns i Aspose.Slides för .NET?**
-   - Populära layouter inkluderar hierarkisk, process, cykel, matris och pyramid.
+**Vilka vanliga SmartArt-layouter finns i Aspose.Slides för .NET?**  
+Populära layouter inkluderar hierarkisk, process, cykel, matris och pyramid.
 
-3. **Kan jag lägga till bilder i SmartArt-noder?**
-   - Ja, använd `Shapes.AddPictureFrame()` inom noden för att infoga bilder.
+**Kan jag lägga till bilder i SmartArt-noder?**  
+Ja, använd `Shapes.AddPictureFrame()` inom noden för att infoga bilder.
 
-4. **Hur felsöker jag fel när jag sparar en presentation?**
-   - Se till att alla objekt är korrekt initierade och kasserade innan du sparar.
+**Hur felsöker jag fel när jag sparar en presentation?**  
+Se till att alla objekt är korrekt initierade och kasserade innan du sparar.
 
-5. **Är Aspose.Slides för .NET lämpligt för storskaliga presentationer?**
-   - Absolut, den är utformad för att hantera komplexa presentationer effektivt med robusta funktioner.
+**Är Aspose.Slides för .NET lämpligt för storskaliga presentationer?**  
+Absolut, den är utformad för att hantera komplexa presentationer effektivt med robusta funktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

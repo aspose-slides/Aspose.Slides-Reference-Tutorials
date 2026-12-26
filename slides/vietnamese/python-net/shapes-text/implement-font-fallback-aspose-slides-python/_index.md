@@ -89,11 +89,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 - Khám phá thêm nhiều tính năng của Aspose.Slides để nâng cao khả năng thuyết trình của bạn.
 Sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án tiếp theo của bạn và xem sự khác biệt nhé!
 ## Phần Câu hỏi thường gặp
-1. **Quy tắc dự phòng phông chữ là gì?** Quy tắc chỉ định phông chữ thay thế cho các phạm vi Unicode không được hỗ trợ.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?** Sử dụng `pip install aspose.slides` để cài đặt thông qua pip.
-3. **Tôi có thể sử dụng nhiều phông chữ dự phòng trong một quy tắc không?** Có, bạn có thể chỉ định danh sách phông chữ dự phòng được phân tách bằng dấu phẩy.
-4. **Còn nếu phông chữ dự phòng cũng không khả dụng thì sao?** Hệ thống sẽ thử các phông chữ đã cài đặt khác hoặc mặc định sử dụng phông chữ cơ bản.
-5. **Làm thế nào để tôi có thể có được giấy phép Aspose với đầy đủ chức năng?** Truy cập trang mua hàng của Aspose để mua giấy phép vĩnh viễn.
+
+**Quy tắc dự phòng phông chữ là gì?**  
+Quy tắc chỉ định phông chữ thay thế cho các phạm vi Unicode không được hỗ trợ.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để cài đặt thông qua pip.
+
+**Tôi có thể sử dụng nhiều phông chữ dự phòng trong một quy tắc không?**  
+Có, bạn có thể chỉ định danh sách phông chữ dự phòng được phân tách bằng dấu phẩy.
+
+**Còn nếu phông chữ dự phòng cũng không khả dụng thì sao?**  
+Hệ thống sẽ thử các phông chữ đã cài đặt khác hoặc mặc định sử dụng phông chữ cơ bản.
+
+**Làm thế nào để tôi có thể có được giấy phép Aspose với đầy đủ chức năng?**  
+Truy cập trang mua hàng của Aspose để mua giấy phép vĩnh viễn.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)
 - [Tải về](https://releases.aspose.com/slides/python-net/)

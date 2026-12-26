@@ -154,16 +154,21 @@ Ora hai imparato a creare e formattare tabelle in PowerPoint utilizzando Aspose.
 I prossimi passi includono l'esplorazione di opzioni avanzate di personalizzazione delle diapositive o l'integrazione di Aspose.Slides in applicazioni più grandi. Provalo subito nei tuoi progetti!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per .NET?**
-   - È una libreria che consente agli sviluppatori di manipolare le presentazioni di PowerPoint a livello di programmazione.
-2. **Posso utilizzare Aspose.Slides per scopi commerciali?**
-   - Sì, con una licenza appropriata acquistata da Aspose.
-3. **Come posso gestire grandi set di dati nelle tabelle?**
-   - Si consiglia di suddividere i dati in più diapositive o di utilizzare tecniche efficienti di gestione della memoria.
-4. **Sono supportati anche altri formati di file oltre a PPTX?**
-   - Sì, Aspose.Slides supporta vari formati di PowerPoint e di presentazione, come PDF e immagini.
-5. **Cosa succede se i bordi della tabella non vengono visualizzati come previsto?**
-   - Assicurati che le impostazioni dei bordi siano specificate correttamente; controlla gli aggiornamenti o consulta la documentazione per problemi noti.
+
+**Che cos'è Aspose.Slides per .NET?**  
+È una libreria che consente agli sviluppatori di manipolare le presentazioni di PowerPoint a livello di programmazione.
+
+**Posso utilizzare Aspose.Slides per scopi commerciali?**  
+Sì, con una licenza appropriata acquistata da Aspose.
+
+**Come posso gestire grandi set di dati nelle tabelle?**  
+Si consiglia di suddividere i dati in più diapositive o di utilizzare tecniche efficienti di gestione della memoria.
+
+**Sono supportati anche altri formati di file oltre a PPTX?**  
+Sì, Aspose.Slides supporta vari formati di PowerPoint e di presentazione, come PDF e immagini.
+
+**Cosa succede se i bordi della tabella non vengono visualizzati come previsto?**  
+Assicurati che le impostazioni dei bordi siano specificate correttamente; controlla gli aggiornamenti o consulta la documentazione per problemi noti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

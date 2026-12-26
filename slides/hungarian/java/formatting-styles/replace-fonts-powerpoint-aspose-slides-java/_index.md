@@ -144,16 +144,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 
 ## GYIK szekció (H2)
 
-1. **Több betűtípust is le lehet cserélni egyszerre?**
-   - Igen, ismételje meg `replaceFont` metódus minden forrás- és célbetűtípus-párhoz.
-2. **A PowerPoint fájlok összes verziójával működik?**
-   - Az Aspose.Slides számos PowerPoint formátumot támogat. A prezentációkat azonban mindig teszteld a módosítások után.
-3. **Mi van, ha a lecserélni kívánt betűtípus nincs telepítve a gépemen?**
-   - Győződjön meg arról, hogy mind a forrás-, mind a célbetűtípusok elérhetők a rendszer betűtípus-könyvtárában.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Vegye figyelembe a kötegelt feldolgozást és a memória-elosztás optimalizálását a fenti Teljesítményszempontok részben tárgyaltak szerint.
-5. **Hol találok további forrásokat az Aspose.Slides for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
+**Több betűtípust is le lehet cserélni egyszerre?**  
+Igen, ismételje meg `replaceFont` metódus minden forrás- és célbetűtípus-párhoz.
+
+**A PowerPoint fájlok összes verziójával működik?**  
+Az Aspose.Slides számos PowerPoint formátumot támogat. A prezentációkat azonban mindig teszteld a módosítások után.
+
+**Mi van, ha a lecserélni kívánt betűtípus nincs telepítve a gépemen?**  
+Győződjön meg arról, hogy mind a forrás-, mind a célbetűtípusok elérhetők a rendszer betűtípus-könyvtárában.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Vegye figyelembe a kötegelt feldolgozást és a memória-elosztás optimalizálását a fenti Teljesítményszempontok részben tárgyaltak szerint.
+
+**Hol találok további forrásokat az Aspose.Slides for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/slides/java/

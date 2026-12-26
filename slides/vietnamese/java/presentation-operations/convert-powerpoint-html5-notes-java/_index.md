@@ -165,20 +165,20 @@ Hãy thử triển khai giải pháp này ngay hôm nay và mở ra những kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và quản lý các tệp PowerPoint theo chương trình.
+**Aspose.Slides là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và quản lý các tệp PowerPoint theo chương trình.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
 
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý tài nguyên hợp lý bằng cách sử dụng các khối try-finally và tối ưu hóa việc sử dụng bộ nhớ.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý tài nguyên hợp lý bằng cách sử dụng các khối try-finally và tối ưu hóa việc sử dụng bộ nhớ.
 
-4. **Một số vấn đề thường gặp khi chuyển đổi PPTX sang HTML5 là gì?**
-   - Đường dẫn cấu hình sai hoặc tùy chọn bố cục không chính xác có thể gây ra sự cố. Đảm bảo tất cả các cài đặt được xác định chính xác.
+**Một số vấn đề thường gặp khi chuyển đổi PPTX sang HTML5 là gì?**  
+Đường dẫn cấu hình sai hoặc tùy chọn bố cục không chính xác có thể gây ra sự cố. Đảm bảo tất cả các cài đặt được xác định chính xác.
 
-5. **Aspose.Slides có tương thích với các framework Java khác không?**
-   - Có, nó tích hợp tốt với các framework phổ biến như Spring và Maven để tạo nên quy trình phát triển liền mạch.
+**Aspose.Slides có tương thích với các framework Java khác không?**  
+Có, nó tích hợp tốt với các framework phổ biến như Spring và Maven để tạo nên quy trình phát triển liền mạch.
 
 ## Tài nguyên
 

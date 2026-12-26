@@ -116,16 +116,21 @@ Bây giờ bạn đã học cách thiết lập vị trí trục ngang của bi�
 Thử nghiệm với các loại biểu đồ và cấu hình khác nhau để xem loại nào phù hợp nhất với nhu cầu cụ thể của bạn. Hãy cân nhắc khám phá các tính năng khác của Aspose.Slides để nâng cao hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thiết lập vị trí trục trên bất kỳ loại biểu đồ nào không?**
-   - Có, tính năng này áp dụng cho nhiều loại biểu đồ khác nhau được Aspose.Slides hỗ trợ.
-2. **Phải làm sao nếu những thay đổi của tôi không xuất hiện trong bản trình bày đã lưu?**
-   - Đảm bảo bạn lưu bản trình bày bằng cách sử dụng `pres.save()` sau khi thực hiện các sửa đổi của bạn.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp quản lý dữ liệu hiệu quả và loại bỏ các đối tượng khi không còn cần thiết.
-4. **Tôi có thể tích hợp Aspose.Slides với các thư viện Java khác không?**
-   - Hoàn toàn có thể, Aspose.Slides có thể được tích hợp liền mạch với các công cụ và khung Java khác.
-5. **Tôi có thể tìm thêm ví dụ về tùy chỉnh biểu đồ ở đâu?**
-   - Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và các mẫu mã bổ sung.
+
+**Tôi có thể thiết lập vị trí trục trên bất kỳ loại biểu đồ nào không?**  
+Có, tính năng này áp dụng cho nhiều loại biểu đồ khác nhau được Aspose.Slides hỗ trợ.
+
+**Phải làm sao nếu những thay đổi của tôi không xuất hiện trong bản trình bày đã lưu?**  
+Đảm bảo bạn lưu bản trình bày bằng cách sử dụng `pres.save()` sau khi thực hiện các sửa đổi của bạn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý dữ liệu hiệu quả và loại bỏ các đối tượng khi không còn cần thiết.
+
+**Tôi có thể tích hợp Aspose.Slides với các thư viện Java khác không?**  
+Hoàn toàn có thể, Aspose.Slides có thể được tích hợp liền mạch với các công cụ và khung Java khác.
+
+**Tôi có thể tìm thêm ví dụ về tùy chỉnh biểu đồ ở đâu?**  
+Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và các mẫu mã bổ sung.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

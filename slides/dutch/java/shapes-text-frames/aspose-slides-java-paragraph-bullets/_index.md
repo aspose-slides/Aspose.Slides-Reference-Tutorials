@@ -156,16 +156,21 @@ Het implementeren van alineaopsommingstekens met Aspose.Slides in Java is een ee
 Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze functies vandaag nog en zie het verschil!
 
 ## FAQ-sectie
-1. **Hoe kan ik opsommingstekens in Aspose.Slides verder aanpassen?**
-   - U kunt opsommingstekens, kleuren en grootten wijzigen met de beschikbare methoden in de klasse ParagraphFormat.
-2. **Kan ik genummerde opsommingstekens gebruiken voor sublijsten?**
-   - Ja, u kunt geneste genummerde lijsten maken door extra alinea's toe te voegen met verschillende stijlen of inspringniveaus.
-3. **Wat als de prestaties van mijn presentatie na verloop van tijd verslechteren?**
-   - Verwijder regelmatig presentatieobjecten en zorg dat uw Aspose.Slides-bibliotheek up-to-date is voor optimale prestaties.
-4. **Zijn er beperkingen aan het aantal dia's dat ik kan maken?**
-   - Hoewel Aspose.Slides een groot aantal dia's ondersteunt, moet u bij het werken met uitgebreide presentaties altijd rekening houden met de limieten van het systeemgeheugen.
-5. **Hoe ga ik om met licentieproblemen?**
-   - Voor tijdelijke toegang tijdens de evaluatieperiode kunt u een tijdelijke licentie aanvragen via de website van Aspose. Voor langdurig gebruik zijn er aankoopopties beschikbaar.
+
+**Hoe kan ik opsommingstekens in Aspose.Slides verder aanpassen?**  
+U kunt opsommingstekens, kleuren en grootten wijzigen met de beschikbare methoden in de klasse ParagraphFormat.
+
+**Kan ik genummerde opsommingstekens gebruiken voor sublijsten?**  
+Ja, u kunt geneste genummerde lijsten maken door extra alinea's toe te voegen met verschillende stijlen of inspringniveaus.
+
+**Wat als de prestaties van mijn presentatie na verloop van tijd verslechteren?**  
+Verwijder regelmatig presentatieobjecten en zorg dat uw Aspose.Slides-bibliotheek up-to-date is voor optimale prestaties.
+
+**Zijn er beperkingen aan het aantal dia's dat ik kan maken?**  
+Hoewel Aspose.Slides een groot aantal dia's ondersteunt, moet u bij het werken met uitgebreide presentaties altijd rekening houden met de limieten van het systeemgeheugen.
+
+**Hoe ga ik om met licentieproblemen?**  
+Voor tijdelijke toegang tijdens de evaluatieperiode kunt u een tijdelijke licentie aanvragen via de website van Aspose. Voor langdurig gebruik zijn er aankoopopties beschikbaar.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

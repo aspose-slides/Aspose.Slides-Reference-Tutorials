@@ -135,16 +135,22 @@ Aspose.Slides kullanırken performansı optimize etmek için:
 ## Çözüm
 Artık, notlarla slayt küçük resimleri oluşturmak ve varsayılan yazı tiplerini değiştirmek için Aspose.Slides for Java'yı nasıl kullanacağınıza dair sağlam bir anlayışa sahip olmalısınız. Bu özellikler, çeşitli uygulamalarda sunum yönetimi sürecini büyük ölçüde iyileştirebilir. Daha fazla araştırma için, Aspose.Slides içinde mevcut diğer işleme seçeneklerini denemeyi düşünün.
 ## SSS Bölümü
-1. **Varsayılan normal yazı tipini ayarlarken yazı tipi boyutunu değiştirebilir miyim?**
-   - Evet, slaytlardaki belirli metin öğelerine erişerek yazı tipi boyutlarını ve stillerini özelleştirebilirsiniz.
-2. **Bir sunumdaki tüm slaytların küçük resimlerini oluşturmak mümkün müdür?**
-   - Kesinlikle! Her slaytta gezinmek için şunu kullanın: `pres.getSlides().size()` ve buna göre işleme mantığını uygulayın.
-3. **Resimleri kaydederken istisnaları nasıl hallederim?**
-   - Olası IOException'ları zarif bir şekilde yönetmek için görüntü kaydetme kodunuzun etrafında try-catch bloklarını kullanın.
-4. **Aspose.Slides diğer programlama dilleriyle kullanılabilir mi?**
-   - Evet, .NET, C++ ve daha fazlası dahil olmak üzere birden fazla dili destekler.
-5. **Aspose.Slides'ı deneme süresinden sonra da kullanmak için lisanslama seçenekleri nelerdir?**
-   - Tüm özelliklerin kilidini açmak için lisans satın alabilir veya abonelik tabanlı modelleri tercih edebilirsiniz.
+
+**Varsayılan normal yazı tipini ayarlarken yazı tipi boyutunu değiştirebilir miyim?**  
+Evet, slaytlardaki belirli metin öğelerine erişerek yazı tipi boyutlarını ve stillerini özelleştirebilirsiniz.
+
+**Bir sunumdaki tüm slaytların küçük resimlerini oluşturmak mümkün müdür?**  
+Kesinlikle! Her slaytta gezinmek için şunu kullanın: `pres.getSlides().size()` ve buna göre işleme mantığını uygulayın.
+
+**Resimleri kaydederken istisnaları nasıl hallederim?**  
+Olası IOException'ları zarif bir şekilde yönetmek için görüntü kaydetme kodunuzun etrafında try-catch bloklarını kullanın.
+
+**Aspose.Slides diğer programlama dilleriyle kullanılabilir mi?**  
+Evet, .NET, C++ ve daha fazlası dahil olmak üzere birden fazla dili destekler.
+
+**Aspose.Slides'ı deneme süresinden sonra da kullanmak için lisanslama seçenekleri nelerdir?**  
+Tüm özelliklerin kilidini açmak için lisans satın alabilir veya abonelik tabanlı modelleri tercih edebilirsiniz.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - [En Son Sürümü İndirin](https://releases.aspose.com/slides/java/)

@@ -206,5 +206,5 @@ Ontdek meer geavanceerde functies door in de [Aspose.Slides-documentatie](https:
 
 ## FAQ-sectie
 
-1. **V: Hoe ga ik om met uitzonderingen bij het werken met Aspose.Slides?**
-   - A: Gebruik try-catch-finally-blokken om uitzonderingen te beheren en ervoor te zorgen dat bronnen correct worden verwijderd.
+**Hoe ga ik om met uitzonderingen bij het werken met Aspose.Slides?**  
+Gebruik try-catch-finally-blokken om uitzonderingen te beheren en ervoor te zorgen dat bronnen correct worden verwijderd.

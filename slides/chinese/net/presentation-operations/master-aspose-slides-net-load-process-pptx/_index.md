@@ -185,20 +185,20 @@ class LineDirectionCalculator
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides .NET？**
-   - 它是一个在 .NET 应用程序中以编程方式处理 PowerPoint 文件的库。
+**什么是 Aspose.Slides .NET？**  
+它是一个在 .NET 应用程序中以编程方式处理 PowerPoint 文件的库。
 
-2. **如何获得 Aspose.Slides 的许可证？**
-   - 您可以申请临时许可证或从 [Aspose 网站](https://purchase。aspose.com/buy).
+**如何获得 Aspose.Slides 的许可证？**  
+您可以申请临时许可证或从 [Aspose 网站](https://purchase。aspose.com/buy).
 
-3. **我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-   - 是的，Aspose 为各种平台（如 Java、C++ 等）提供库。
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，Aspose 为各种平台（如 Java、C++ 等）提供库。
 
-4. **我可以处理的幻灯片或形状的数量有限制吗？**
-   - Aspose.Slides 旨在高效处理大型演示文稿，但性能可能会根据系统资源而有所不同。
+**我可以处理的幻灯片或形状的数量有限制吗？**  
+Aspose.Slides 旨在高效处理大型演示文稿，但性能可能会根据系统资源而有所不同。
 
-5. **在哪里可以找到更多使用 Aspose.Slides 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和代码示例。
+**在哪里可以找到更多使用 Aspose.Slides 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和代码示例。
 
 ## 资源
 - **文档：** 探索详细的 API 参考 [Aspose 文档](https://reference.aspose.com/slides/net/)

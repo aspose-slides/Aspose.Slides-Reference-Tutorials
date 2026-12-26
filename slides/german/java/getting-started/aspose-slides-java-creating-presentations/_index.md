@@ -155,20 +155,20 @@ Für weitere Informationen können Sie zusätzliche Funktionen wie das Hinzufüg
 
 ## FAQ-Bereich
 
-1. **Wie füge ich einer Form Text hinzu?**
-   - Verwenden Sie die `addTextFrame` Methode für Ihr Formobjekt, nachdem Sie es erstellt haben.
+**Wie füge ich einer Form Text hinzu?**  
+Verwenden Sie die `addTextFrame` Methode für Ihr Formobjekt, nachdem Sie es erstellt haben.
 
-2. **Kann ich die Farbe einer Autoform ändern?**
-   - Ja, verwenden Sie die `FillFormat` Klasse zum Anpassen von Füllfarben und Mustern.
+**Kann ich die Farbe einer Autoform ändern?**  
+Ja, verwenden Sie die `FillFormat` Klasse zum Anpassen von Füllfarben und Mustern.
 
-3. **Wie viele Folien werden in einer Präsentation maximal unterstützt?**
-   - Aspose.Slides unterstützt Präsentationen mit Tausenden von Folien, abhängig von den Systemressourcen.
+**Wie viele Folien werden in einer Präsentation maximal unterstützt?**  
+Aspose.Slides unterstützt Präsentationen mit Tausenden von Folien, abhängig von den Systemressourcen.
 
-4. **Wie handhabe ich die Lizenzierung für kommerzielle Projekte?**
-   - Erhalten Sie eine kommerzielle Lizenz von der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
+**Wie handhabe ich die Lizenzierung für kommerzielle Projekte?**  
+Erhalten Sie eine kommerzielle Lizenz von der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 
-5. **Kann ich Präsentationen in das PDF-Format exportieren?**
-   - Unbedingt verwenden `SaveFormat.Pdf` in Ihrem Speichermethodenaufruf.
+**Kann ich Präsentationen in das PDF-Format exportieren?**  
+Unbedingt verwenden `SaveFormat.Pdf` in Ihrem Speichermethodenaufruf.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose.Slides Java-Dokumentation](https://reference.aspose.com/slides/java/).

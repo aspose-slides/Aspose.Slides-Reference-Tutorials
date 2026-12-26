@@ -125,16 +125,21 @@ passaggi successivi potrebbero includere l'esplorazione di altre funzionalità d
 **Invito all'azione:** Prova a implementare questa soluzione nel tuo prossimo progetto e scopri come migliora la gestione delle tue presentazioni!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides?**
-   - Una libreria robusta per la gestione programmatica delle presentazioni PowerPoint.
-2. **Come posso personalizzare le dimensioni delle miniature?**
-   - Regolare `desired_x` E `desired_y` nei calcoli di scala.
-3. **Questo script può gestire più diapositive contemporaneamente?**
-   - Sì, se necessario, modifica il ciclo per iterare su tutte le diapositive.
-4. **Quali sono gli errori più comuni durante la generazione delle miniature?**
-   - Controllare i percorsi dei file, le versioni delle librerie e le pratiche di gestione della memoria.
-5. **Come posso risolvere i problemi di ridimensionamento della mia miniatura?**
-   - Rivedi i calcoli della scala assicurandoti che corrispondano alle dimensioni di output desiderate.
+
+**Che cos'è Aspose.Slides?**  
+Una libreria robusta per la gestione programmatica delle presentazioni PowerPoint.
+
+**Come posso personalizzare le dimensioni delle miniature?**  
+Regolare `desired_x` E `desired_y` nei calcoli di scala.
+
+**Questo script può gestire più diapositive contemporaneamente?**  
+Sì, se necessario, modifica il ciclo per iterare su tutte le diapositive.
+
+**Quali sono gli errori più comuni durante la generazione delle miniature?**  
+Controllare i percorsi dei file, le versioni delle librerie e le pratiche di gestione della memoria.
+
+**Come posso risolvere i problemi di ridimensionamento della mia miniatura?**  
+Rivedi i calcoli della scala assicurandoti che corrispondano alle dimensioni di output desiderate.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

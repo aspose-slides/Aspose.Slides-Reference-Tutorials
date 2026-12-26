@@ -189,16 +189,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.Slides, approfondisci la 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una potente libreria per la gestione delle presentazioni PowerPoint in Java.
-2. **Come posso ottenere una licenza di prova gratuita?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per candidarsi.
-3. **Posso esportare più forme contemporaneamente?**
-   - Sì, puoi scorrere la raccolta di forme ed esportarle una per una, se necessario.
-4. **Quali sono gli errori più comuni durante l'esportazione SVG?**
-   - Controllare i percorsi dei file, garantire la corretta compatibilità della versione della libreria e gestire correttamente le eccezioni.
-5. **Aspose.Slides Java è adatto ad applicazioni su larga scala?**
-   - Assolutamente sì, con un'adeguata gestione delle risorse, è ben scalabile negli ambienti aziendali.
+**Che cos'è Aspose.Slides?**  
+Una potente libreria per la gestione delle presentazioni PowerPoint in Java.
+
+**Come posso ottenere una licenza di prova gratuita?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per candidarsi.
+
+**Posso esportare più forme contemporaneamente?**  
+Sì, puoi scorrere la raccolta di forme ed esportarle una per una, se necessario.
+
+**Quali sono gli errori più comuni durante l'esportazione SVG?**  
+Controllare i percorsi dei file, garantire la corretta compatibilità della versione della libreria e gestire correttamente le eccezioni.
+
+**Aspose.Slides Java è adatto ad applicazioni su larga scala?**  
+Assolutamente sì, con un'adeguata gestione delle risorse, è ben scalabile negli ambienti aziendali.
 
 ## Risorse
 

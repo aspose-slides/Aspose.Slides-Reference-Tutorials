@@ -135,20 +135,20 @@ Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 팁을 고려�
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Slides를 어떻게 설치하나요?**
-   - .NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 사용하세요.
+**.NET용 Aspose.Slides를 어떻게 설치하나요?**  
+.NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 사용하세요.
 
-2. **슬라이드에 여러 개의 표를 추가할 수 있나요?**
-   - 네, 전화하실 수 있습니다 `AddTable` 다양한 매개변수로 여러 번.
+**슬라이드에 여러 개의 표를 추가할 수 있나요?**  
+네, 전화하실 수 있습니다 `AddTable` 다양한 매개변수로 여러 번.
 
-3. **Aspose.Slides for .NET에서는 어떤 파일 형식을 지원합니까?**
-   - PPTX, PDF, SVG 등을 지원합니다.
+**Aspose.Slides for .NET에서는 어떤 파일 형식을 지원합니까?**  
+PPTX, PDF, SVG 등을 지원합니다.
 
-4. **신청서에서 라이센스를 어떻게 처리하나요?**
-   - 라이센스를 설정하려면 다음을 사용하세요. `License` Aspose가 제공하는 클래스입니다.
+**신청서에서 라이센스를 어떻게 처리하나요?**  
+라이센스를 설정하려면 다음을 사용하세요. `License` Aspose가 제공하는 클래스입니다.
 
-5. **Aspose.Slides 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 자세한 가이드와 예시를 확인하세요.
+**Aspose.Slides 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 

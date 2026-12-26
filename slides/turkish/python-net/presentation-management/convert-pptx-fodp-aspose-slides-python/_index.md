@@ -131,20 +131,20 @@ Python için Aspose.Slides'ı kullanarak PPTX ve FODP formatları arasında dön
 
 ## SSS Bölümü
 
-1. **FODP Nedir?**
-   - Akıcı Açık Belge Sunumu (FODP), .pptx'e benzer ancak açık kaynaklı platformlarla daha uyumlu, sunumlar için açık bir belge biçimidir.
+**FODP Nedir?**  
+Akıcı Açık Belge Sunumu (FODP), .pptx'e benzer ancak açık kaynaklı platformlarla daha uyumlu, sunumlar için açık bir belge biçimidir.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, temel işlevleri keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, temel işlevleri keşfetmek için ücretsiz denemeye başlayabilirsiniz.
 
-3. **Aspose.Slides kullanarak diğer sunum formatlarını dönüştürmek mümkün müdür?**
-   - Aspose.Slides, PDF ve resim dönüştürmeleri de dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Slides kullanarak diğer sunum formatlarını dönüştürmek mümkün müdür?**  
+Aspose.Slides, PDF ve resim dönüştürmeleri de dahil olmak üzere çeşitli formatları destekler.
 
-4. **Dönüştürme hatalarını nasıl giderebilirim?**
-   - Yolların doğru olduğundan ve dosya işlemleri için yeterli izinlere sahip olduğunuzdan emin olun. Daha fazla ayrıntı için Python tarafından sağlanan hata günlüklerini kontrol edin.
+**Dönüştürme hatalarını nasıl giderebilirim?**  
+Yolların doğru olduğundan ve dosya işlemleri için yeterli izinlere sahip olduğunuzdan emin olun. Daha fazla ayrıntı için Python tarafından sağlanan hata günlüklerini kontrol edin.
 
-5. **Toplu olarak sunumları dönüştürmem gerekirse ne olur?**
-   - Birden fazla PPTX dosyası içeren dizinler arasında döngü kurabilir ve aynı dönüştürme mantığını programlı olarak uygulayabilirsiniz.
+**Toplu olarak sunumları dönüştürmem gerekirse ne olur?**  
+Birden fazla PPTX dosyası içeren dizinler arasında döngü kurabilir ve aynı dönüştürme mantığını programlı olarak uygulayabilirsiniz.
 
 ## Kaynaklar
 

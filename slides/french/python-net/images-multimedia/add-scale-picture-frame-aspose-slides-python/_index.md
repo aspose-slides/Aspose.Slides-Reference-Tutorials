@@ -143,16 +143,21 @@ Vous devriez maintenant maîtriser l'ajout de cadres d'image avec une mise à l'
 **Prochaines étapes**:Essayez d'implémenter ces techniques dans vos projets et explorez des fonctionnalités supplémentaires telles que des animations ou des transitions proposées par Aspose.Slides.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour commencer l'installation.
-2. **Puis-je ajouter des images à partir d’URL au lieu de fichiers locaux ?**
-   - Actuellement, Aspose.Slides charge les images à partir du système de fichiers ; vous devrez d'abord les télécharger si elles sont hébergées en ligne.
-3. **Existe-t-il un moyen d’ajuster dynamiquement l’échelle et la position en fonction du contenu de la diapositive ?**
-   - Oui, vous pouvez calculer les positions et les échelles par programmation en fonction de vos besoins spécifiques avant de les définir dans le code.
-4. **Que se passe-t-il si le chemin du fichier image est incorrect ?**
-   - Aspose.Slides générera une exception. Assurez-vous toujours que les chemins d'accès aux fichiers sont corrects et accessibles.
-5. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Vous pouvez télécharger une version d'essai, mais toutes les fonctionnalités nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour commencer l'installation.
+
+**Puis-je ajouter des images à partir d’URL au lieu de fichiers locaux ?**  
+Actuellement, Aspose.Slides charge les images à partir du système de fichiers ; vous devrez d'abord les télécharger si elles sont hébergées en ligne.
+
+**Existe-t-il un moyen d’ajuster dynamiquement l’échelle et la position en fonction du contenu de la diapositive ?**  
+Oui, vous pouvez calculer les positions et les échelles par programmation en fonction de vos besoins spécifiques avant de les définir dans le code.
+
+**Que se passe-t-il si le chemin du fichier image est incorrect ?**  
+Aspose.Slides générera une exception. Assurez-vous toujours que les chemins d'accès aux fichiers sont corrects et accessibles.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Vous pouvez télécharger une version d'essai, mais toutes les fonctionnalités nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire.
 
 ## Ressources
 - **Documentation**: Explorez le programme complet [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/).

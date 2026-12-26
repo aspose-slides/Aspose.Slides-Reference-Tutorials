@@ -124,16 +124,21 @@ Siga as práticas recomendadas para gerenciamento de memória do .NET para melho
 Ao longo deste tutorial, você aprendeu como carregar e exibir pontos de dados do gráfico usando **Aspose.Slides para .NET**Seguindo estes passos, você poderá manipular gráficos de apresentação com eficiência em seus aplicativos. Considere explorar recursos adicionais do Aspose.Slides, como criar apresentações do zero ou modificar as existentes.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com várias séries em um gráfico?**
-   - Iterar através de `chart.ChartData.Series` para acessar cada série individualmente.
-2. **Posso extrair pontos de dados de gráficos em slides diferentes?**
-   - Sim, faça um loop `presentation.Slides` e repita o processo de extração do gráfico para cada slide.
-3. **E se minha apresentação não contiver gráficos?**
-   - Implementar verificações para garantir que as formas sejam moldadas para `Chart` objetos somente quando apropriado.
-4. **Como atualizo um valor de ponto de dados no gráfico?**
-   - Acesse o desejado `IChartDataPoint` e modificar seu `Value` propriedade de acordo.
-5. **Existe uma maneira de salvar as alterações na apresentação?**
-   - Sim, use o `presentation.Save()` método com o formato desejado após fazer modificações.
+
+**Como lidar com várias séries em um gráfico?**  
+Iterar através de `chart.ChartData.Series` para acessar cada série individualmente.
+
+**Posso extrair pontos de dados de gráficos em slides diferentes?**  
+Sim, faça um loop `presentation.Slides` e repita o processo de extração do gráfico para cada slide.
+
+**E se minha apresentação não contiver gráficos?**  
+Implementar verificações para garantir que as formas sejam moldadas para `Chart` objetos somente quando apropriado.
+
+**Como atualizo um valor de ponto de dados no gráfico?**  
+Acesse o desejado `IChartDataPoint` e modificar seu `Value` propriedade de acordo.
+
+**Existe uma maneira de salvar as alterações na apresentação?**  
+Sim, use o `presentation.Save()` método com o formato desejado após fazer modificações.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -94,11 +94,22 @@ By following this guide, you've learned how to set up font fallback rules in pre
 - Explore more features of Aspose.Slides to enhance your presentation capabilities.
 Ready to try it out? Implement these steps in your next project and see the difference!
 ## FAQ Section
-1. **What is a Font Fallback Rule?** A rule that specifies alternative fonts for unsupported Unicode ranges.
-2. **How do I install Aspose.Slides for Python?** Use `pip install aspose.slides` to install it via pip.
-3. **Can I use multiple fallback fonts in one rule?** Yes, you can specify a list of fallback fonts separated by commas.
-4. **What if the fallback font is also not available?** The system will attempt other installed fonts or default to a basic font.
-5. **How do I obtain an Aspose license for full functionality?** Visit Aspose's purchase page to acquire a permanent license.
+
+**What is a Font Fallback Rule?**  
+A rule that specifies alternative fonts for unsupported Unicode ranges.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to install it via pip.
+
+**Can I use multiple fallback fonts in one rule?**  
+Yes, you can specify a list of fallback fonts separated by commas.
+
+**What if the fallback font is also not available?**  
+The system will attempt other installed fonts or default to a basic font.
+
+**How do I obtain an Aspose license for full functionality?**  
+Visit Aspose's purchase page to acquire a permanent license.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Download](https://releases.aspose.com/slides/python-net/)

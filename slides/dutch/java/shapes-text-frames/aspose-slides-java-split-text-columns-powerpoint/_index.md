@@ -164,20 +164,20 @@ Overweeg om de verdere mogelijkheden van Aspose.Slides te verkennen of deze oplo
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - Gebruik Maven, Gradle of download de JAR rechtstreeks van [Aspose](https://releases.aspose.com/slides/java/).
+**Hoe installeer ik Aspose.Slides voor Java?**  
+Gebruik Maven, Gradle of download de JAR rechtstreeks van [Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Kan ik deze bibliotheek met andere programmeertalen gebruiken?**
-   - Ja, Aspose biedt versies voor .NET, C++ en meer.
+**Kan ik deze bibliotheek met andere programmeertalen gebruiken?**  
+Ja, Aspose biedt versies voor .NET, C++ en meer.
 
-3. **Wat moet ik doen als mijn tekst niet correct in kolommen wordt gesplitst?**
-   - Zorg ervoor dat uw `TextFrame` inhoud correct wordt opgemaakt voordat deze wordt gesplitst.
+**Wat moet ik doen als mijn tekst niet correct in kolommen wordt gesplitst?**  
+Zorg ervoor dat uw `TextFrame` inhoud correct wordt opgemaakt voordat deze wordt gesplitst.
 
-4. **Hoe krijg ik een tijdelijke licentie voor volledige toegang?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) voor instructies.
+**Hoe krijg ik een tijdelijke licentie voor volledige toegang?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) voor instructies.
 
-5. **Waar kan ik meer voorbeelden en documentatie vinden?**
-   - Ontdek de [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/).
+**Waar kan ik meer voorbeelden en documentatie vinden?**  
+Ontdek de [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/).
 
 ## Bronnen
 

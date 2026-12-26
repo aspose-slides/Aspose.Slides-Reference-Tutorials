@@ -122,16 +122,21 @@ In this tutorial, you've learned how to leverage Aspose.Slides for Java to add s
 Explore other features of Aspose.Slides such as animations or custom slide transitions to further enhance your presentation skills.
 
 ## FAQ Section
-1. **Can I customize the colors of the SmartArt graphic?**
-   - Yes, you can apply styles and color schemes programmatically using `smart.setStyle()`.
-2. **Is it possible to add multiple organization charts in a single presentation?**
-   - Absolutely! You can create multiple slides or add different SmartArt shapes within the same slide as needed.
-3. **How do I handle errors during presentation saving?**
-   - Implement try-catch blocks around your save operations to manage exceptions effectively.
-4. **Can Aspose.Slides be used for batch processing of presentations?**
-   - Yes, you can automate repetitive tasks across multiple files by iterating through a directory of presentation files.
-5. **What are the system requirements for running Aspose.Slides efficiently?**
-   - A modern Java development environment with at least 2GB RAM is recommended for handling large or complex presentations.
+
+**Can I customize the colors of the SmartArt graphic?**  
+Yes, you can apply styles and color schemes programmatically using `smart.setStyle()`.
+
+**Is it possible to add multiple organization charts in a single presentation?**  
+Absolutely! You can create multiple slides or add different SmartArt shapes within the same slide as needed.
+
+**How do I handle errors during presentation saving?**  
+Implement try-catch blocks around your save operations to manage exceptions effectively.
+
+**Can Aspose.Slides be used for batch processing of presentations?**  
+Yes, you can automate repetitive tasks across multiple files by iterating through a directory of presentation files.
+
+**What are the system requirements for running Aspose.Slides efficiently?**  
+A modern Java development environment with at least 2GB RAM is recommended for handling large or complex presentations.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)

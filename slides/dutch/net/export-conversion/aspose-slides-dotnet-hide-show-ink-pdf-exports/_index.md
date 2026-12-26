@@ -166,16 +166,21 @@ Je beheerst nu de controle over inktannotaties tijdens PDF-exporten met Aspose.S
 Klaar om deze oplossingen in uw projecten te implementeren? Probeer het eens uit en zie hoe het uw documentbeheerproces transformeert!
 
 ## FAQ-sectie
-1. **Hoe verberg ik inkt-annotaties bij het exporteren naar PDF met Aspose.Slides voor .NET?**
-   - Set `HideInk` om waar te zijn in de `PdfOptions`.
-2. **Kan ik rasterbewerkingsinstellingen voor inktobjecten in Aspose.Slides configureren?**
-   - Ja, gebruik de `InterpretMaskOpAsOpacity` eigendom binnen `InkOptions`.
-3. **Wat zijn enkele veelvoorkomende problemen bij het exporteren van presentaties met Aspose.Slides?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en niet-geoptimaliseerd resourcegebruik.
-4. **Hoe beheer ik het geheugen effectief bij gebruik van Aspose.Slides voor .NET?**
-   - Gebruik de `using` verklaring om ervoor te zorgen dat de voorwerpen op de juiste manier worden afgevoerd.
-5. **Waar kan ik meer informatie vinden over de licentie voor Aspose.Slides?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor gedetailleerde licentieopties.
+
+**Hoe verberg ik inkt-annotaties bij het exporteren naar PDF met Aspose.Slides voor .NET?**  
+Set `HideInk` om waar te zijn in de `PdfOptions`.
+
+**Kan ik rasterbewerkingsinstellingen voor inktobjecten in Aspose.Slides configureren?**  
+Ja, gebruik de `InterpretMaskOpAsOpacity` eigendom binnen `InkOptions`.
+
+**Wat zijn enkele veelvoorkomende problemen bij het exporteren van presentaties met Aspose.Slides?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en niet-geoptimaliseerd resourcegebruik.
+
+**Hoe beheer ik het geheugen effectief bij gebruik van Aspose.Slides voor .NET?**  
+Gebruik de `using` verklaring om ervoor te zorgen dat de voorwerpen op de juiste manier worden afgevoerd.
+
+**Waar kan ik meer informatie vinden over de licentie voor Aspose.Slides?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor gedetailleerde licentieopties.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/slides/net/

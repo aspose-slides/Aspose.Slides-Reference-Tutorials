@@ -140,20 +140,20 @@ Készen állsz kipróbálni? Kezdd azzal, hogy alkalmazod ezeket a technikákat 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi PowerPoint-fájlok programozott létrehozását, szerkesztését és konvertálását .NET-alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi PowerPoint-fájlok programozott létrehozását, szerkesztését és konvertálását .NET-alkalmazásokban.
 
-2. **Hogyan kezeljem a nagy PPTX fájlokat a konvertálás során?**
-   - Optimalizálja a médiatartalmakat és alkalmazzon hatékony memóriakezelési gyakorlatokat.
+**Hogyan kezeljem a nagy PPTX fájlokat a konvertálás során?**  
+Optimalizálja a médiatartalmakat és alkalmazzon hatékony memóriakezelési gyakorlatokat.
 
-3. **Testreszabhatom tovább a HTML kimenetet?**
-   - Igen, az egyéni vezérlők használata lehetővé teszi a HTML-kimenet széleskörű testreszabását.
+**Testreszabhatom tovább a HTML kimenetet?**  
+Igen, az egyéni vezérlők használata lehetővé teszi a HTML-kimenet széleskörű testreszabását.
 
-4. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
 
-5. **Lehetséges kötegelt módban automatizálni ezt az átalakítási folyamatot?**
-   - Természetesen több fájl konvertálását is szkriptelheted ciklusok vagy feladatütemezők segítségével.
+**Lehetséges kötegelt módban automatizálni ezt az átalakítási folyamatot?**  
+Természetesen több fájl konvertálását is szkriptelheted ciklusok vagy feladatütemezők segítségével.
 
 ## Erőforrás
 

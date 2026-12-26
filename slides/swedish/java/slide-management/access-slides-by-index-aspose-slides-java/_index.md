@@ -128,16 +128,21 @@ Genom att följa den här handledningen vet du nu hur du kommer åt bilder i en 
 Utforska vidare genom att experimentera med andra Aspose.Slides-funktioner som kloning av bilder eller att lägga till multimediaelement programmatiskt.
 
 ## FAQ-sektion
-1. **Vilken är den senaste versionen av Aspose.Slides för Java?**
-   - Kontrollera alltid [Asposes officiella utgivningssida](https://releases.aspose.com/slides/java/) för de senaste uppdateringarna.
-2. **Kan jag använda detta med äldre versioner av JDK?**
-   - Den här guiden använder JDK 16, men du kan hitta kompatibla versioner genom att kontrollera Asposes dokumentation.
-3. **Hur hanterar jag fel när jag öppnar bilder?**
-   - Se till att din filsökväg är korrekt och att du hanterar undantag på rätt sätt i din kod.
-4. **Vilka är fördelarna med att komma åt bilder programmatiskt?**
-   - Det möjliggör automatisering, exakt datamanipulation och integration i större system.
-5. **Var kan jag hitta fler exempel eller stöd?**
-   - Besök [Asposes dokumentation](https://reference.aspose.com/slides/java/) och deras communityforum för ytterligare resurser och hjälp.
+
+**Vilken är den senaste versionen av Aspose.Slides för Java?**  
+Kontrollera alltid [Asposes officiella utgivningssida](https://releases.aspose.com/slides/java/) för de senaste uppdateringarna.
+
+**Kan jag använda detta med äldre versioner av JDK?**  
+Den här guiden använder JDK 16, men du kan hitta kompatibla versioner genom att kontrollera Asposes dokumentation.
+
+**Hur hanterar jag fel när jag öppnar bilder?**  
+Se till att din filsökväg är korrekt och att du hanterar undantag på rätt sätt i din kod.
+
+**Vilka är fördelarna med att komma åt bilder programmatiskt?**  
+Det möjliggör automatisering, exakt datamanipulation och integration i större system.
+
+**Var kan jag hitta fler exempel eller stöd?**  
+Besök [Asposes dokumentation](https://reference.aspose.com/slides/java/) och deras communityforum för ytterligare resurser och hjälp.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-dokumentation](https://reference.aspose.com/slides/java/)

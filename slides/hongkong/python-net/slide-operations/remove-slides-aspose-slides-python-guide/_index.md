@@ -127,16 +127,20 @@ def remove_slides_using_reference():
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個允許使用 Python 操作 PowerPoint 簡報的函式庫。
-2. **我可以一次刪除多張投影片嗎？**
-   - 是的，迭代 `pres.slides` 收集並應用 `remove()` 方法到每個所需的幻燈片。
-3. **我可以處理的幻燈片數量有限制嗎？**
-   - 演示規模非常大時，效能可能會有所不同；相應地監控資源使用情況。
-4. **刪除投影片時如何處理異常？**
-   - 使用 try-except 區塊來擷取和處理投影片操作期間的任何錯誤。
-5. **我可以免費使用 Aspose.Slides 嗎？**
-   - 有試用版可用，但完整功能需要許可證。
+**什麼是 Aspose.Slides for Python？**  
+一個允許使用 Python 操作 PowerPoint 簡報的函式庫。
+
+**我可以一次刪除多張投影片嗎？**  
+是的，迭代 `pres.slides` 收集並應用 `remove()` 方法到每個所需的幻燈片。
+
+**我可以處理的幻燈片數量有限制嗎？**  
+演示規模非常大時，效能可能會有所不同；相應地監控資源使用情況。
+
+**刪除投影片時如何處理異常？**  
+使用 try-except 區塊來擷取和處理投影片操作期間的任何錯誤。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+有試用版可用，但完整功能需要許可證。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

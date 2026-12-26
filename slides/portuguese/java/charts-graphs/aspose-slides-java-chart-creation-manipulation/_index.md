@@ -284,22 +284,20 @@ Sim. Use Java no lado do servidor para gerar arquivos PPTX sob demanda e transmi
 **4. Como personalizar estilos de gráfico usando Aspose.Slides?**  
 É possível modificar cores, fontes, estilos de linha e formas de marcadores diretamente através das propriedades `ChartData` e `ChartFormat` do objeto `IChart`.
 
-## Perguntas Frequentes
+**Posso criar outros tipos de gráfico além de Área?**  
+Absolutamente. Aspose.Slides suporta **mais de 50 tipos de gráfico**, incluindo Coluna, Barra, Linha, Pizza, Radar e Cascata.
 
-**P: Posso criar outros tipos de gráfico além de Área?**  
-R: Absolutamente. Aspose.Slides suporta **mais de 50 tipos de gráfico**, incluindo Coluna, Barra, Linha, Pizza, Radar e Cascata.
+**É possível vincular dados do gráfico diretamente a um banco de dados?**  
+Sim. Recupere dados via JDBC ou JPA e preencha as séries do gráfico programaticamente usando a API `ChartData`.
 
-**P: É possível vincular dados do gráfico diretamente a um banco de dados?**  
-R: Sim. Recupere dados via JDBC ou JPA e preencha as séries do gráfico programaticamente usando a API `ChartData`.
+**Quais versões do Java são suportadas?**  
+Aspose.Slides for Java funciona com **JDK 8** e superiores; os exemplos visam **JDK 16** para desempenho ideal.
 
-**P: Quais versões do Java são suportadas?**  
-R: Aspose.Slides for Java funciona com **JDK 8** e superiores; os exemplos visam **JDK 16** para desempenho ideal.
+**Como garantir que o PPTX gerado funcione em versões antigas do PowerPoint?**  
+Salve usando `SaveFormat.Ppt` para compatibilidade legada, ou continue com `SaveFormat.Pptx` para suítes Office modernas.
 
-**P: Como garantir que o PPTX gerado funcione em versões antigas do PowerPoint?**  
-R: Salve usando `SaveFormat.Ppt` para compatibilidade legada, ou continue com `SaveFormat.Pptx` para suítes Office modernas.
-
-**P: O Aspose.Slides trata da localização de rótulos de gráfico?**  
-R: Sim. Você pode definir a localidade do gráfico ou fornecer manualmente strings traduzidas para títulos, rótulos de eixo e legendas de pontos de dados.
+**O Aspose.Slides trata da localização de rótulos de gráfico?**  
+Sim. Você pode definir a localidade do gráfico ou fornecer manualmente strings traduzidas para títulos, rótulos de eixo e legendas de pontos de dados.
 
 ## Conclusão
 

@@ -123,16 +123,21 @@ Untuk memastikan implementasi yang efisien:
 Anda telah menguasai pengaturan poin bernomor kustom di PowerPoint menggunakan Aspose.Slides .NET. Fitur ini sangat berharga untuk membuat presentasi terstruktur dan sesuai kebutuhan. Jelajahi fitur Aspose.Slides lainnya atau integrasikan dengan sistem lain untuk pembuatan laporan otomatis. Untuk pertanyaan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides .NET?**
-   - Gunakan perintah NuGet Package Manager atau .NET CLI seperti yang diuraikan dalam tutorial ini.
-2. **Bisakah saya mengatur penomoran poin untuk semua slide sekaligus?**
-   - Ya, ulangi setiap slide dan terapkan logika pemformatan yang sama.
-3. **Apa saja masalah umum dengan peluru khusus?**
-   - Masalah umum meliputi urutan penomoran yang salah atau ketidakcocokan format teks; pastikan parameter ditetapkan dengan benar.
-4. **Bagaimana cara menangani pengecualian saat menyimpan presentasi?**
-   - Terapkan blok try-catch untuk mengelola kesalahan apa pun yang terkait dengan sistem berkas dengan baik.
-5. **Apakah ada batasan jumlah peluru yang dapat saya sesuaikan?**
-   - Tidak, Anda dapat menyesuaikan poin-poin penting sebanyak yang diperlukan; pertimbangan kinerja berlaku berdasarkan kemampuan mesin Anda.
+
+**Bagaimana cara menginstal Aspose.Slides .NET?**  
+Gunakan perintah NuGet Package Manager atau .NET CLI seperti yang diuraikan dalam tutorial ini.
+
+**Bisakah saya mengatur penomoran poin untuk semua slide sekaligus?**  
+Ya, ulangi setiap slide dan terapkan logika pemformatan yang sama.
+
+**Apa saja masalah umum dengan peluru khusus?**  
+Masalah umum meliputi urutan penomoran yang salah atau ketidakcocokan format teks; pastikan parameter ditetapkan dengan benar.
+
+**Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Terapkan blok try-catch untuk mengelola kesalahan apa pun yang terkait dengan sistem berkas dengan baik.
+
+**Apakah ada batasan jumlah peluru yang dapat saya sesuaikan?**  
+Tidak, Anda dapat menyesuaikan poin-poin penting sebanyak yang diperlukan; pertimbangan kinerja berlaku berdasarkan kemampuan mesin Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

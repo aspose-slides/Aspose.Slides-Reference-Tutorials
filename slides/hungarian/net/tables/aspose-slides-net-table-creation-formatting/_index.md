@@ -127,16 +127,21 @@ Nagyobb prezentációk készítésekor vegye figyelembe a következőket:
 **Következő lépések**Próbáljon meg további táblázatformázási beállításokat megvalósítani, vagy vizsgálja meg az Aspose.Slides integrálását más rendszerekkel, például adatbázisokkal.
 
 ## GYIK szekció
-1. **Hogyan szabhatom testre dinamikusan a szegélyszíneket?**
-   - Használat `Color.FromArgb()` szegélyek beállításához a felhasználói bevitel vagy az adatfeltételek alapján.
-2. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, az erőforrások kezelésével és a memóriakezelés legjobb gyakorlatainak alkalmazásával.
-3. **Milyen alternatívái vannak az Aspose.Slides for .NET-nek PowerPoint automatizáláshoz?**
-   - Az olyan könyvtárak, mint az OpenXML SDK, hasonló funkciókat kínálnak, de több manuális kezelést igényelnek.
-4. **Hogyan alkalmazhatok különböző stílusokat adott cellákra?**
-   - Használj feltételes logikát a ciklusodban a cella tartalmán vagy pozícióján alapuló tulajdonságok beállításához.
-5. **Lehetséges ezeket a prezentációkat PDF-be exportálni?**
-   - Igen, az Aspose.Slides metódusokat kínál PowerPoint fájlok PDF formátumba konvertálására.
+
+**Hogyan szabhatom testre dinamikusan a szegélyszíneket?**  
+Használat `Color.FromArgb()` szegélyek beállításához a felhasználói bevitel vagy az adatfeltételek alapján.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, az erőforrások kezelésével és a memóriakezelés legjobb gyakorlatainak alkalmazásával.
+
+**Milyen alternatívái vannak az Aspose.Slides for .NET-nek PowerPoint automatizáláshoz?**  
+Az olyan könyvtárak, mint az OpenXML SDK, hasonló funkciókat kínálnak, de több manuális kezelést igényelnek.
+
+**Hogyan alkalmazhatok különböző stílusokat adott cellákra?**  
+Használj feltételes logikát a ciklusodban a cella tartalmán vagy pozícióján alapuló tulajdonságok beállításához.
+
+**Lehetséges ezeket a prezentációkat PDF-be exportálni?**  
+Igen, az Aspose.Slides metódusokat kínál PowerPoint fájlok PDF formátumba konvertálására.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

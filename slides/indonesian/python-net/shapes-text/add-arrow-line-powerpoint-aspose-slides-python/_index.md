@@ -147,16 +147,21 @@ Bereksperimenlah dengan berbagai gaya dan konfigurasi untuk melihat mana yang pa
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan saksikan sendiri dampaknya!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah warna garis?**
-   - Memodifikasi `shape.line_format.fill_format.solid_fill_color.color` dengan apa pun yang diinginkan `drawing.Color`.
-2. **Bisakah saya menambahkan beberapa garis berbentuk panah pada satu slide?**
-   - Ya, ulangi proses untuk setiap baris yang perlu Anda tambahkan.
-3. **Apakah mungkin untuk menggunakan gaya mata panah yang berbeda secara bersamaan?**
-   - Tentu saja! Anda dapat mengatur gaya dan panjang yang berbeda di kedua ujung garis.
-4. **Bagaimana jika berkas presentasi saya besar?**
-   - Pertimbangkan untuk memecah presentasi yang rumit menjadi file atau bagian yang lebih kecil untuk kinerja yang lebih baik.
-5. **Bagaimana cara memecahkan masalah dengan instalasi Aspose.Slides?**
-   - Pastikan Anda telah menginstal versi terbaru, periksa kompatibilitas dengan versi Python Anda, dan lihat dokumentasi resmi untuk mendapatkan kiat pemecahan masalah.
+
+**Bagaimana cara mengubah warna garis?**  
+Memodifikasi `shape.line_format.fill_format.solid_fill_color.color` dengan apa pun yang diinginkan `drawing.Color`.
+
+**Bisakah saya menambahkan beberapa garis berbentuk panah pada satu slide?**  
+Ya, ulangi proses untuk setiap baris yang perlu Anda tambahkan.
+
+**Apakah mungkin untuk menggunakan gaya mata panah yang berbeda secara bersamaan?**  
+Tentu saja! Anda dapat mengatur gaya dan panjang yang berbeda di kedua ujung garis.
+
+**Bagaimana jika berkas presentasi saya besar?**  
+Pertimbangkan untuk memecah presentasi yang rumit menjadi file atau bagian yang lebih kecil untuk kinerja yang lebih baik.
+
+**Bagaimana cara memecahkan masalah dengan instalasi Aspose.Slides?**  
+Pastikan Anda telah menginstal versi terbaru, periksa kompatibilitas dengan versi Python Anda, dan lihat dokumentasi resmi untuk mendapatkan kiat pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

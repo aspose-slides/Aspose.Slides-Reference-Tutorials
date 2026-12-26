@@ -130,20 +130,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie pobierać i wykorzys
 Gotowy na głębsze zanurzenie? Spróbuj zastosować te techniki w swoim kolejnym projekcie PowerPoint!
 
 ## Sekcja FAQ
-1. **Czym jest tymczasowa licencja na Aspose.Slides?**
-   - Tymczasowa licencja umożliwia korzystanie z Aspose.Slides bez ograniczeń dotyczących wersji próbnej przez określony czas.
-  
-2. **Jak rozwiązać problem, jeśli nie udało się pobrać danych z kamery?**
-   - Upewnij się, że do kształtu zastosowano efekty 3D i że indeksy prawidłowo odwołują się do istniejących slajdów i kształtów.
 
-3. **Czy mogę pobrać dane z kamery ze wszystkich slajdów jednocześnie?**
-   - Tak, możesz przeglądać każdy slajd, aby wyodrębnić właściwości kamery dla każdego stosownego kształtu.
+**Czym jest tymczasowa licencja na Aspose.Slides?**  
+Tymczasowa licencja umożliwia korzystanie z Aspose.Slides bez ograniczeń dotyczących wersji próbnej przez określony czas.
 
-4. **Jakie są najlepsze praktyki przy korzystaniu z Aspose.Slides?**
-   - Zawsze skutecznie zarządzaj pamięcią, usuwając obiekty prezentacji i obsługując wyjątki w sposób elegancki.
+**Jak rozwiązać problem, jeśli nie udało się pobrać danych z kamery?**  
+Upewnij się, że do kształtu zastosowano efekty 3D i że indeksy prawidłowo odwołują się do istniejących slajdów i kształtów.
 
-5. **W jaki sposób zrozumienie efektywnych danych 3D może poprawić jakość prezentacji?**
-   - Umożliwia udoskonalanie animacji i zapewnienie, że są zgodne z celami opowiadania historii za pomocą obrazu.
+**Czy mogę pobrać dane z kamery ze wszystkich slajdów jednocześnie?**  
+Tak, możesz przeglądać każdy slajd, aby wyodrębnić właściwości kamery dla każdego stosownego kształtu.
+
+**Jakie są najlepsze praktyki przy korzystaniu z Aspose.Slides?**  
+Zawsze skutecznie zarządzaj pamięcią, usuwając obiekty prezentacji i obsługując wyjątki w sposób elegancki.
+
+**W jaki sposób zrozumienie efektywnych danych 3D może poprawić jakość prezentacji?**  
+Umożliwia udoskonalanie animacji i zapewnienie, że są zgodne z celami opowiadania historii za pomocą obrazu.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -157,16 +157,21 @@ Parabéns por criar um gráfico de funil com o Aspose.Slides para Python! Você 
 **Chamada para ação**:Tente implementar esta solução em seu próximo projeto de apresentação!
 
 ## Seção de perguntas frequentes
-1. **Posso criar gráficos de funil para vários slides?**
-   - Sim, repita o processo de criação do gráfico em slides diferentes, conforme necessário.
-2. **Como atualizo dados dinamicamente?**
-   - Acesse e modifique células da pasta de trabalho antes de adicioná-las à série.
-3. **Existe um limite para o número de categorias?**
-   - Embora os limites práticos dependam da legibilidade da apresentação, o Aspose.Slides suporta extensas listas de categorias.
-4. **Quais tipos de gráficos estão disponíveis no Aspose.Slides?**
-   - O Aspose.Slides oferece diversos gráficos, como barras, linhas, pizza e muito mais. Confira [Tipos de gráficos do Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Como lidar com erros durante a criação do gráfico?**
-   - Use blocos try-except para capturar e depurar exceções de forma eficaz.
+
+**Posso criar gráficos de funil para vários slides?**  
+Sim, repita o processo de criação do gráfico em slides diferentes, conforme necessário.
+
+**Como atualizo dados dinamicamente?**  
+Acesse e modifique células da pasta de trabalho antes de adicioná-las à série.
+
+**Existe um limite para o número de categorias?**  
+Embora os limites práticos dependam da legibilidade da apresentação, o Aspose.Slides suporta extensas listas de categorias.
+
+**Quais tipos de gráficos estão disponíveis no Aspose.Slides?**  
+O Aspose.Slides oferece diversos gráficos, como barras, linhas, pizza e muito mais. Confira [Tipos de gráficos do Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Como lidar com erros durante a criação do gráfico?**  
+Use blocos try-except para capturar e depurar exceções de forma eficaz.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

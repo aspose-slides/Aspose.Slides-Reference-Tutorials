@@ -142,16 +142,21 @@ Como próximos passos, explore mais recursos fornecidos pelo Aspose.Slides, como
 ## Seção de perguntas frequentes
 
 Aqui estão algumas perguntas comuns para orientá-lo melhor:
-1. **Como posso converter vários arquivos PPT de uma só vez?**
-   - Use uma estrutura de loop para iterar por um diretório de arquivos, aplicando o processo de conversão a cada um deles.
-2. **Posso ajustar a qualidade da saída TIFF?**
-   - Sim, explore configurações adicionais dentro `Export` métodos para ajustar a qualidade e a resolução da imagem.
-3. **O Aspose.Slides é compatível com versões mais antigas do .NET Framework?**
-   - Verifique a matriz de compatibilidade no site da Aspose para obter detalhes específicos de suporte à estrutura.
-4. **E se eu tiver problemas de licenciamento durante o desenvolvimento?**
-   - Certifique-se de que sua licença de teste ou temporária seja aplicada corretamente em seu projeto e consulte [Fórum de Suporte da Aspose](https://forum.aspose.com/c/slides/11) para assistência.
-5. **Como posso converter arquivos PPTX com multimídia incorporada para TIFF?**
-   - O processo de conversão lidará com elementos básicos de mídia; garanta que todas as mídias sejam suportadas no formato TIFF.
+
+**Como posso converter vários arquivos PPT de uma só vez?**  
+Use uma estrutura de loop para iterar por um diretório de arquivos, aplicando o processo de conversão a cada um deles.
+
+**Posso ajustar a qualidade da saída TIFF?**  
+Sim, explore configurações adicionais dentro `Export` métodos para ajustar a qualidade e a resolução da imagem.
+
+**O Aspose.Slides é compatível com versões mais antigas do .NET Framework?**  
+Verifique a matriz de compatibilidade no site da Aspose para obter detalhes específicos de suporte à estrutura.
+
+**E se eu tiver problemas de licenciamento durante o desenvolvimento?**  
+Certifique-se de que sua licença de teste ou temporária seja aplicada corretamente em seu projeto e consulte [Fórum de Suporte da Aspose](https://forum.aspose.com/c/slides/11) para assistência.
+
+**Como posso converter arquivos PPTX com multimídia incorporada para TIFF?**  
+O processo de conversão lidará com elementos básicos de mídia; garanta que todas as mídias sejam suportadas no formato TIFF.
 
 ## Recursos
 

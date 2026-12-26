@@ -138,16 +138,21 @@ In diesem Tutorial haben wir untersucht, wie Sie Foliennummern in Aspose.Slides 
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf die nächste Stufe zu heben? Beginnen Sie noch heute mit der Umsetzung dieser Techniken!
 
 ## FAQ-Bereich
-1. **Wie lege ich für bestimmte Präsentationen eine andere Startfoliennummer fest?**
-   - Verwenden `setFirstSlideNumber(int)` mit Ihrem gewünschten Wert, bevor Sie die Präsentation speichern.
-2. **Was passiert, wenn ich vergesse, das Präsentationsobjekt zu entsorgen?**
-   - Die Anwendung verbraucht möglicherweise mehr Speicher, was möglicherweise zu Leistungsproblemen führt.
-3. **Kann ich Aspose.Slides für Java in einer Webanwendung verwenden?**
-   - Ja, es kann mit der richtigen Einrichtung in serverseitige Anwendungen integriert werden.
-4. **Ist es möglich, die Foliennummerierung über mehrere Präsentationen hinweg zu automatisieren?**
-   - Absolut! Sie können mehrere Dateien durchlaufen und die gleiche Logik programmgesteuert anwenden.
-5. **Was sind bewährte Vorgehensweisen für den Umgang mit großen Präsentationsdateien?**
-   - Erwägen Sie, die Objektträger stapelweise zu verarbeiten und die Objekte umgehend zu entsorgen.
+
+**Wie lege ich für bestimmte Präsentationen eine andere Startfoliennummer fest?**  
+Verwenden `setFirstSlideNumber(int)` mit Ihrem gewünschten Wert, bevor Sie die Präsentation speichern.
+
+**Was passiert, wenn ich vergesse, das Präsentationsobjekt zu entsorgen?**  
+Die Anwendung verbraucht möglicherweise mehr Speicher, was möglicherweise zu Leistungsproblemen führt.
+
+**Kann ich Aspose.Slides für Java in einer Webanwendung verwenden?**  
+Ja, es kann mit der richtigen Einrichtung in serverseitige Anwendungen integriert werden.
+
+**Ist es möglich, die Foliennummerierung über mehrere Präsentationen hinweg zu automatisieren?**  
+Absolut! Sie können mehrere Dateien durchlaufen und die gleiche Logik programmgesteuert anwenden.
+
+**Was sind bewährte Vorgehensweisen für den Umgang mit großen Präsentationsdateien?**  
+Erwägen Sie, die Objektträger stapelweise zu verarbeiten und die Objekte umgehend zu entsorgen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

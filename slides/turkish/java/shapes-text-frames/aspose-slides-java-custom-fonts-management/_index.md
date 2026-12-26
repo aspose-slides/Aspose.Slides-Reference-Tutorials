@@ -134,16 +134,22 @@ Bu eğitimde, Aspose.Slides for Java kullanarak sunumlarda özel yazı tiplerini
 - İhtiyaçlarınıza en uygun olanı bulmak için farklı yazı tipleri deneyin.
 **Harekete Geçirici Mesaj**:Bu çözümleri bir sonraki sunum projenizde uygulayın ve görünümündeki dönüşüme tanık olun!
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java'da PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides'ı kullanarak özel yazı tiplerini nasıl yüklerim?**
-   - Kullanmak `FontsLoader.loadExternalFonts` yazı tipi dosyalarınızın yolunu içerir.
-3. **Tek bir sunumda birden fazla özel yazı tipi kullanabilir miyim?**
-   - Evet, yüklerken tüm gerekli font yollarını belirtin.
-4. **Özel yazı tiplerim düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Yazı tipi dosyalarının erişilebilir olduğundan emin olun ve gerekirse yazı tipi önbelleğini temizleyin.
-5. **Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**
-   - Kaynakları düzenli olarak yönetin, önbellekleri temizleyin ve Java bellek yönetimi en iyi uygulamalarını izleyin.
+
+**Java için Aspose.Slides nedir?**  
+Java'da PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides'ı kullanarak özel yazı tiplerini nasıl yüklerim?**  
+Kullanmak `FontsLoader.loadExternalFonts` yazı tipi dosyalarınızın yolunu içerir.
+
+**Tek bir sunumda birden fazla özel yazı tipi kullanabilir miyim?**  
+Evet, yüklerken tüm gerekli font yollarını belirtin.
+
+**Özel yazı tiplerim düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Yazı tipi dosyalarının erişilebilir olduğundan emin olun ve gerekirse yazı tipi önbelleğini temizleyin.
+
+**Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**  
+Kaynakları düzenli olarak yönetin, önbellekleri temizleyin ve Java bellek yönetimi en iyi uygulamalarını izleyin.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)

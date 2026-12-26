@@ -126,16 +126,20 @@ Siap untuk mencobanya? Pelajari kodenya dan mulailah menyesuaikan presentasi And
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyesuaikan transparansi pada beberapa tabel sekaligus?**
-   - Ya, ulangi semua bentuk tabel dalam slide dan terapkan pengaturan transparansi satu per satu.
-2. **Bagaimana jika tabel saya bukan bentuk kedua pada slide saya?**
-   - Sesuaikan indeks agar sesuai dengan posisi tabel Anda atau lakukan pengulangan `pres.slides[0].shapes` untuk menemukannya secara dinamis.
-3. **Bagaimana perubahan transparansi memengaruhi pencetakan?**
-   - Transparansi mungkin tidak terlihat saat dicetak; pastikan kejelasan konten yang dicetak dengan menguji terlebih dahulu.
-4. **Bisakah saya mengembalikan tabel ke opasitas penuh nanti?**
-   - Ya, atur kembali nilai transparansi ke 0 untuk opasitas penuh.
-5. **Apa saja pilihan penyesuaian lain yang tersedia pada Aspose.Slides?**
-   - Jelajahi fitur-fitur seperti pengubahan ukuran bentuk, pemformatan teks, dan transisi slide untuk semakin memperkaya presentasi Anda.
+**Bisakah saya menyesuaikan transparansi pada beberapa tabel sekaligus?**  
+Ya, ulangi semua bentuk tabel dalam slide dan terapkan pengaturan transparansi satu per satu.
+
+**Bagaimana jika tabel saya bukan bentuk kedua pada slide saya?**  
+Sesuaikan indeks agar sesuai dengan posisi tabel Anda atau lakukan pengulangan `pres.slides[0].shapes` untuk menemukannya secara dinamis.
+
+**Bagaimana perubahan transparansi memengaruhi pencetakan?**  
+Transparansi mungkin tidak terlihat saat dicetak; pastikan kejelasan konten yang dicetak dengan menguji terlebih dahulu.
+
+**Bisakah saya mengembalikan tabel ke opasitas penuh nanti?**  
+Ya, atur kembali nilai transparansi ke 0 untuk opasitas penuh.
+
+**Apa saja pilihan penyesuaian lain yang tersedia pada Aspose.Slides?**  
+Jelajahi fitur-fitur seperti pengubahan ukuran bentuk, pemformatan teks, dan transisi slide untuk semakin memperkaya presentasi Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)

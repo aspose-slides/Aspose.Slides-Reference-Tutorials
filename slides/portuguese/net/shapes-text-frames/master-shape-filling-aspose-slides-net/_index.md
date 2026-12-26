@@ -128,20 +128,21 @@ Agora você domina o preenchimento de formas com cores sólidas usando o Aspose.
 - Explore recursos mais avançados no Aspose.Slides para personalizar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Como posso alterar a cor da forma dinamicamente com base nos dados?**
-   - Utilize lógica condicional no seu código C# para atribuir cores programaticamente com base em critérios específicos ou valores de conjuntos de dados.
 
-2. **Aspose.Slides pode ser integrado a outros aplicativos .NET?**
-   - Com certeza! O Aspose.Slides pode ser perfeitamente integrado a diversos projetos .NET, aprimorando funcionalidades como sistemas de relatórios automatizados e ferramentas educacionais.
+**Como posso alterar a cor da forma dinamicamente com base nos dados?**  
+Utilize lógica condicional no seu código C# para atribuir cores programaticamente com base em critérios específicos ou valores de conjuntos de dados.
 
-3. **E se eu encontrar um erro ao salvar a apresentação?**
-   - Certifique-se de que o caminho do arquivo seja válido e acessível. Verifique se há permissões suficientes para gravar arquivos no diretório especificado.
+**Aspose.Slides pode ser integrado a outros aplicativos .NET?**  
+Com certeza! O Aspose.Slides pode ser perfeitamente integrado a diversos projetos .NET, aprimorando funcionalidades como sistemas de relatórios automatizados e ferramentas educacionais.
 
-4. **Como aplico cores diferentes a várias formas em um slide?**
-   - Repita cada forma dentro de um slide, aplicando preenchimentos de cores exclusivos conforme suas necessidades usando loops e condicionais.
+**E se eu encontrar um erro ao salvar a apresentação?**  
+Certifique-se de que o caminho do arquivo seja válido e acessível. Verifique se há permissões suficientes para gravar arquivos no diretório especificado.
 
-5. **Há suporte para preenchimentos de gradiente ou padrão com o Aspose.Slides?**
-   - Sim! Explore `FillType.Gradient` ou `FillType.Pattern` para aplicar estilos de preenchimento mais complexos além de cores sólidas.
+**Como aplico cores diferentes a várias formas em um slide?**  
+Repita cada forma dentro de um slide, aplicando preenchimentos de cores exclusivos conforme suas necessidades usando loops e condicionais.
+
+**Há suporte para preenchimentos de gradiente ou padrão com o Aspose.Slides?**  
+Sim! Explore `FillType.Gradient` ou `FillType.Pattern` para aplicar estilos de preenchimento mais complexos além de cores sólidas.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -165,16 +165,20 @@ Overweeg als volgende stap om andere functies van Aspose.Slides te verkennen of 
 
 ## FAQ-sectie
 
-1. **Hoe stel ik de waarden van het echappement correct in?**
-   - Superscript: Positieve waarden (bijv. 30). Subscript: Negatieve waarden (bijv. -25).
-2. **Kan ik meer dan één superscript of subscript in één alinea gebruiken?**
-   - Ja, maak meerdere `Portion` objecten binnen dezelfde alinea.
-3. **Wat zijn enkele veelvoorkomende problemen met de Python-integratie van Aspose.Slides?**
-   - Zorg ervoor dat uw omgeving correct is geconfigureerd en dat u compatibele bibliotheekversies gebruikt.
-4. **Hoe kan ik mijn gebruik van Aspose.Slides voor Python in een commercieel project licentiëren?**
-   - Bezoek de aankooppagina om een commerciële licentie te verkrijgen: [Aankooplicentie](https://purchase.aspose.com/buy).
-5. **Wat moet ik doen als er fouten optreden bij het opslaan van presentaties?**
-   - Controleer de bestandspaden en zorg dat u schrijfrechten hebt voor de uitvoermap.
+**Hoe stel ik de waarden van het echappement correct in?**  
+Superscript: Positieve waarden (bijv. 30). Subscript: Negatieve waarden (bijv. -25).
+
+**Kan ik meer dan één superscript of subscript in één alinea gebruiken?**  
+Ja, maak meerdere `Portion` objecten binnen dezelfde alinea.
+
+**Wat zijn enkele veelvoorkomende problemen met de Python-integratie van Aspose.Slides?**  
+Zorg ervoor dat uw omgeving correct is geconfigureerd en dat u compatibele bibliotheekversies gebruikt.
+
+**Hoe kan ik mijn gebruik van Aspose.Slides voor Python in een commercieel project licentiëren?**  
+Bezoek de aankooppagina om een commerciële licentie te verkrijgen: [Aankooplicentie](https://purchase.aspose.com/buy).
+
+**Wat moet ik doen als er fouten optreden bij het opslaan van presentaties?**  
+Controleer de bestandspaden en zorg dat u schrijfrechten hebt voor de uitvoermap.
 
 ## Bronnen
 

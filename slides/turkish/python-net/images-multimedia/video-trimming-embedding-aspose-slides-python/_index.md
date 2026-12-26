@@ -132,16 +132,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint slaytlarına videoları k�
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak PowerPoint sunumlarınızı programlı bir şekilde düzenlemenize olanak sağlayan bir kütüphane.
-2. **Aspose.Slides'ta video kırpmaya nasıl başlarım?**
-   - Aspose.Slides'ı yükleyin, ortamınızı yukarıda belirtildiği gibi ayarlayın ve verilen uygulama adımlarını izleyin.
-3. **Sunumum için videonun herhangi bir bölümünü kesebilir miyim?**
-   - Evet, ayarlayarak `trim_from_start` Ve `trim_from_end`, sununuzda hangi bölümlerin yer alacağını belirleyebilirsiniz.
-4. **Video dosya boyutları veya formatları konusunda herhangi bir sınırlama var mı?**
-   - Aspose.Slides çeşitli video formatlarını desteklese de büyük dosyaları işlerken sistem kaynaklarını göz önünde bulundurun.
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
+**Python için Aspose.Slides nedir?**  
+Python kullanarak PowerPoint sunumlarınızı programlı bir şekilde düzenlemenize olanak sağlayan bir kütüphane.
+
+**Aspose.Slides'ta video kırpmaya nasıl başlarım?**  
+Aspose.Slides'ı yükleyin, ortamınızı yukarıda belirtildiği gibi ayarlayın ve verilen uygulama adımlarını izleyin.
+
+**Sunumum için videonun herhangi bir bölümünü kesebilir miyim?**  
+Evet, ayarlayarak `trim_from_start` Ve `trim_from_end`, sununuzda hangi bölümlerin yer alacağını belirleyebilirsiniz.
+
+**Video dosya boyutları veya formatları konusunda herhangi bir sınırlama var mı?**  
+Aspose.Slides çeşitli video formatlarını desteklese de büyük dosyaları işlerken sistem kaynaklarını göz önünde bulundurun.
+
+**Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

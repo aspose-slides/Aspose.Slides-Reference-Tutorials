@@ -206,5 +206,5 @@ Prêt à mettre ces techniques en pratique ? Commencez par les appliquer à vot
 
 ## Section FAQ
 
-1. **Comment modifier la taille de la police de tout le texte dans une cellule de tableau ?**
-   - Utiliser `PortionFormat.setFontHeight()` pour définir la hauteur de police souhaitée sur toutes les cellules.
+**Comment modifier la taille de la police de tout le texte dans une cellule de tableau ?**  
+Utiliser `PortionFormat.setFontHeight()` pour définir la hauteur de police souhaitée sur toutes les cellules.

@@ -155,16 +155,20 @@ Pourquoi ne pas essayer d'appliquer cette solution lors de votre prochaine prés
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Slides pour Python par rapport aux fonctionnalités natives de PowerPoint ?**
-   - Aspose.Slides permet le contrôle et l'automatisation programmatiques, idéal pour le traitement par lots et la personnalisation complexe.
-2. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, Aspose fournit des bibliothèques pour .NET, Java et plus encore, ce qui le rend polyvalent sur différentes plates-formes.
-3. **Comment puis-je m’assurer que mes graphiques sont réactifs dans les présentations PowerPoint ?**
-   - Utilisez des unités relatives pour le positionnement et le dimensionnement, comme démontré dans ce didacticiel.
-4. **Existe-t-il une limite au nombre de diapositives ou de graphiques que je peux créer avec Aspose.Slides ?**
-   - Il n'y a pas de limite inhérente imposée par Aspose.Slides ; cependant, les ressources système peuvent devenir une contrainte avec des présentations très volumineuses.
-5. **Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que vous disposez des autorisations d'écriture pour le répertoire de sortie et qu'il n'y a pas de descripteurs de fichiers ouverts pour l'objet de présentation.
+**Quel est le principal avantage de l’utilisation d’Aspose.Slides pour Python par rapport aux fonctionnalités natives de PowerPoint ?**  
+Aspose.Slides permet le contrôle et l'automatisation programmatiques, idéal pour le traitement par lots et la personnalisation complexe.
+
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose fournit des bibliothèques pour .NET, Java et plus encore, ce qui le rend polyvalent sur différentes plates-formes.
+
+**Comment puis-je m’assurer que mes graphiques sont réactifs dans les présentations PowerPoint ?**  
+Utilisez des unités relatives pour le positionnement et le dimensionnement, comme démontré dans ce didacticiel.
+
+**Existe-t-il une limite au nombre de diapositives ou de graphiques que je peux créer avec Aspose.Slides ?**  
+Il n'y a pas de limite inhérente imposée par Aspose.Slides ; cependant, les ressources système peuvent devenir une contrainte avec des présentations très volumineuses.
+
+**Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que vous disposez des autorisations d'écriture pour le répertoire de sortie et qu'il n'y a pas de descripteurs de fichiers ouverts pour l'objet de présentation.
 
 ## Ressources
 

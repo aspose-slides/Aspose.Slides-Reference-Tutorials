@@ -149,16 +149,21 @@ En suivant ce guide, vous avez appris à exploiter la puissance d'Aspose.Slides 
 Expérimentez différentes formes et effets ou explorez des fonctionnalités supplémentaires d'Aspose.Slides pour personnaliser davantage vos présentations.
 
 ## Section FAQ
-1. **Comment appliquer des effets d’ombre à d’autres formes ?**
-   - Utilisez le `EffectFormat` propriété disponible sur n'importe quelle forme pour appliquer des effets similaires à ceux indiqués pour les rectangles.
-2. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, avec une gestion appropriée des ressources et en utilisant les méthodes optimisées d'Aspose.
-3. **Est-il possible d'automatiser les transitions de diapositives ?**
-   - Absolument ! Vous pouvez définir des animations et des transitions personnalisées par programmation.
-4. **Quels autres formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Au-delà des fichiers PowerPoint, il prend en charge les fichiers PDF, les images et bien plus encore.
-5. **Comment résoudre les problèmes d’installation ?**
-   - Assurez-vous que votre environnement répond à toutes les conditions préalables et reportez-vous à la documentation officielle d'Aspose pour obtenir des conseils de dépannage.
+
+**Comment appliquer des effets d’ombre à d’autres formes ?**  
+Utilisez le `EffectFormat` propriété disponible sur n'importe quelle forme pour appliquer des effets similaires à ceux indiqués pour les rectangles.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, avec une gestion appropriée des ressources et en utilisant les méthodes optimisées d'Aspose.
+
+**Est-il possible d'automatiser les transitions de diapositives ?**  
+Absolument ! Vous pouvez définir des animations et des transitions personnalisées par programmation.
+
+**Quels autres formats de fichiers Aspose.Slides prend-il en charge ?**  
+Au-delà des fichiers PowerPoint, il prend en charge les fichiers PDF, les images et bien plus encore.
+
+**Comment résoudre les problèmes d’installation ?**  
+Assurez-vous que votre environnement répond à toutes les conditions préalables et reportez-vous à la documentation officielle d'Aspose pour obtenir des conseils de dépannage.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

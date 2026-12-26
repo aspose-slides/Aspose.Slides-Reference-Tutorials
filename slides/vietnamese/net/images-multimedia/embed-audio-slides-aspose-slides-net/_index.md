@@ -139,16 +139,20 @@ Sẵn sàng để tiến xa hơn? Khám phá thêm các tính năng trong Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhúng video cùng với âm thanh bằng Aspose.Slides không?**
-   - Có, bạn có thể thêm khung video tương tự bằng cách sử dụng `AddVideoFrameEmbedded` phương pháp.
-2. **Những định dạng nào được hỗ trợ cho âm thanh nhúng?**
-   - Các định dạng phổ biến như MP3 và WAV thường được hỗ trợ.
-3. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ liên quan đến quyền truy cập tệp hoặc các vấn đề I/O.
-4. **Có thể tự động hóa quy trình này cho nhiều bài thuyết trình không?**
-   - Có, bạn có thể lặp qua một tập hợp các tệp trình bày và áp dụng cùng một logic.
-5. **Aspose.Slides có thể chạy trên bất kỳ môi trường .NET nào không?**
-   - Nó hỗ trợ nhiều phiên bản khác nhau của .NET Framework và .NET Core, khiến nó trở nên linh hoạt cho nhiều môi trường khác nhau.
+**Tôi có thể nhúng video cùng với âm thanh bằng Aspose.Slides không?**  
+Có, bạn có thể thêm khung video tương tự bằng cách sử dụng `AddVideoFrameEmbedded` phương pháp.
+
+**Những định dạng nào được hỗ trợ cho âm thanh nhúng?**  
+Các định dạng phổ biến như MP3 và WAV thường được hỗ trợ.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ liên quan đến quyền truy cập tệp hoặc các vấn đề I/O.
+
+**Có thể tự động hóa quy trình này cho nhiều bài thuyết trình không?**  
+Có, bạn có thể lặp qua một tập hợp các tệp trình bày và áp dụng cùng một logic.
+
+**Aspose.Slides có thể chạy trên bất kỳ môi trường .NET nào không?**  
+Nó hỗ trợ nhiều phiên bản khác nhau của .NET Framework và .NET Core, khiến nó trở nên linh hoạt cho nhiều môi trường khác nhau.
 
 ## Tài nguyên
 

@@ -142,16 +142,21 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao củ
 **Kêu gọi hành động**:Hãy triển khai các biện pháp bảo mật này vào dự án hiện tại của bạn ngay hôm nay và quan sát sự khác biệt mà nó tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cập nhật bài thuyết trình hiện có bằng mật khẩu?**
-   - Tải bản trình bày bằng Aspose.Slides, áp dụng `Encrypt` phương pháp, sau đó lưu lại.
-2. **Tôi có thể xóa mật khẩu bảo vệ khỏi thuộc tính tài liệu không?**
-   - Vâng, sử dụng `DecryptDocumentProperties` phương pháp xóa bảo vệ bằng mật khẩu.
-3. **Những vấn đề thường gặp khi lưu bài thuyết trình là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và quyền được thiết lập để ghi tệp.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều nền tảng .NET, bao gồm .NET Core và .NET 5+.
-5. **Làm thế nào để khắc phục lỗi mã hóa trong bài thuyết trình của tôi?**
-   - Kiểm tra xem mật khẩu có đúng không và không có lỗi đánh máy hoặc lỗi cú pháp trong mã của bạn.
+
+**Làm thế nào để cập nhật bài thuyết trình hiện có bằng mật khẩu?**  
+Tải bản trình bày bằng Aspose.Slides, áp dụng `Encrypt` phương pháp, sau đó lưu lại.
+
+**Tôi có thể xóa mật khẩu bảo vệ khỏi thuộc tính tài liệu không?**  
+Vâng, sử dụng `DecryptDocumentProperties` phương pháp xóa bảo vệ bằng mật khẩu.
+
+**Những vấn đề thường gặp khi lưu bài thuyết trình là gì?**  
+Đảm bảo đường dẫn tệp chính xác và quyền được thiết lập để ghi tệp.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều nền tảng .NET, bao gồm .NET Core và .NET 5+.
+
+**Làm thế nào để khắc phục lỗi mã hóa trong bài thuyết trình của tôi?**  
+Kiểm tra xem mật khẩu có đúng không và không có lỗi đánh máy hoặc lỗi cú pháp trong mã của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/)

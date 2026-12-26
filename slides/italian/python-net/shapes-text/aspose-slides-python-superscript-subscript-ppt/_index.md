@@ -165,16 +165,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-1. **Come si impostano correttamente i valori di scappamento?**
-   - Apice: valori positivi (ad esempio, 30). Pedice: valori negativi (ad esempio, -25).
-2. **Posso aggiungere più di un apice o di un pedice in un singolo paragrafo?**
-   - Sì, crea più `Portion` oggetti all'interno dello stesso paragrafo.
-3. **Quali sono alcuni problemi comuni con l'integrazione di Aspose.Slides in Python?**
-   - Assicurati che il tuo ambiente sia configurato correttamente e che tu stia utilizzando versioni di librerie compatibili.
-4. **Come posso concedere in licenza l'utilizzo di Aspose.Slides per Python in un progetto commerciale?**
-   - Visita la pagina di acquisto per ottenere una licenza commerciale: [Acquista licenza](https://purchase.aspose.com/buy).
-5. **Cosa succede se riscontro degli errori durante il salvataggio delle presentazioni?**
-   - Verificare i percorsi dei file e assicurarsi di disporre dei permessi di scrittura per la directory di output.
+**Come si impostano correttamente i valori di scappamento?**  
+Apice: valori positivi (ad esempio, 30). Pedice: valori negativi (ad esempio, -25).
+
+**Posso aggiungere più di un apice o di un pedice in un singolo paragrafo?**  
+Sì, crea più `Portion` oggetti all'interno dello stesso paragrafo.
+
+**Quali sono alcuni problemi comuni con l'integrazione di Aspose.Slides in Python?**  
+Assicurati che il tuo ambiente sia configurato correttamente e che tu stia utilizzando versioni di librerie compatibili.
+
+**Come posso concedere in licenza l'utilizzo di Aspose.Slides per Python in un progetto commerciale?**  
+Visita la pagina di acquisto per ottenere una licenza commerciale: [Acquista licenza](https://purchase.aspose.com/buy).
+
+**Cosa succede se riscontro degli errori durante il salvataggio delle presentazioni?**  
+Verificare i percorsi dei file e assicurarsi di disporre dei permessi di scrittura per la directory di output.
 
 ## Risorse
 

@@ -154,16 +154,21 @@ Genom att följa den här guiden kan du effektivt klona bilder tillsammans med d
 Redo att prova att implementera den här lösningen? Börja med att konfigurera Aspose.Slides i ditt projekt idag!
 
 ## FAQ-sektion
-1. **Vilken är den lägsta Java-versionen som krävs för Aspose.Slides?**
-   - Aspose.Slides för Java kräver JDK 7 eller högre.
-2. **Kan jag klona flera bilder samtidigt?**
-   - Ja, du kan loopa igenom bildsamlingen och klona varje bild efter behov.
-3. **Hur hanterar jag undantag under kloning?**
-   - Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidigt sätt.
-4. **Finns det en gräns för hur många bilder jag kan klona?**
-   - Den enda begränsningen är systemets tillgängliga minne; större presentationer kräver mer resurser.
-5. **Kan Aspose.Slides användas kommersiellt?**
-   - Ja, efter att ha förvärvat en kommersiell licens från Aspose.
+
+**Vilken är den lägsta Java-versionen som krävs för Aspose.Slides?**  
+Aspose.Slides för Java kräver JDK 7 eller högre.
+
+**Kan jag klona flera bilder samtidigt?**  
+Ja, du kan loopa igenom bildsamlingen och klona varje bild efter behov.
+
+**Hur hanterar jag undantag under kloning?**  
+Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidigt sätt.
+
+**Finns det en gräns för hur många bilder jag kan klona?**  
+Den enda begränsningen är systemets tillgängliga minne; större presentationer kräver mer resurser.
+
+**Kan Aspose.Slides användas kommersiellt?**  
+Ja, efter att ha förvärvat en kommersiell licens från Aspose.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

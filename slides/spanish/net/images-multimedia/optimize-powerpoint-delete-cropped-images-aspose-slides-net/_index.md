@@ -135,16 +135,20 @@ Ya aprendió a eliminar eficazmente las áreas recortadas de las imágenes de la
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca completa para administrar archivos de PowerPoint mediante programación en aplicaciones .NET.
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, puedes descargar una versión de prueba gratuita para probar sus funciones, pero incluirá marcas de agua en los archivos de salida.
-3. **¿Cómo elimino una marca de agua de mi presentación?**
-   - Compre u obtenga una licencia temporal para uso comercial que elimine las marcas de agua.
-4. **¿Aspose.Slides es compatible con todas las versiones de .NET?**
-   - Sí, es compatible con varias versiones .NET; consulte la documentación oficial para obtener información específica.
-5. **¿Qué debo hacer si? `DeletePictureCroppedAreas` devuelve nulo?**
-   - Asegúrese de que la forma sea válida `IPictureFrame` y que hay zonas recortadas para eliminar.
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca completa para administrar archivos de PowerPoint mediante programación en aplicaciones .NET.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, puedes descargar una versión de prueba gratuita para probar sus funciones, pero incluirá marcas de agua en los archivos de salida.
+
+**¿Cómo elimino una marca de agua de mi presentación?**  
+Compre u obtenga una licencia temporal para uso comercial que elimine las marcas de agua.
+
+**¿Aspose.Slides es compatible con todas las versiones de .NET?**  
+Sí, es compatible con varias versiones .NET; consulte la documentación oficial para obtener información específica.
+
+**¿Qué debo hacer si? `DeletePictureCroppedAreas` devuelve nulo?**  
+Asegúrese de que la forma sea válida `IPictureFrame` y que hay zonas recortadas para eliminar.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

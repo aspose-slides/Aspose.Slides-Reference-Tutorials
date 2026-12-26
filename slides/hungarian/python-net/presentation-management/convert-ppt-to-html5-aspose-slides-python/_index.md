@@ -103,20 +103,21 @@ A PowerPoint prezentációk HTML5 formátumba konvertálásával az Aspose.Slide
 A következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy ennek a funkciónak a nagyobb alkalmazásokba való integrálását.
 
 ## GYIK szekció
-1. **Mi az a HTML5?**  
-   HTML5 egy jelölőnyelv, amelyet a webes tartalmak strukturálására és megjelenítésére használnak, és natívan támogatja a multimédiás elemeket.
 
-2. **Testreszabhatom az animációkat a konvertálás során?**  
-   Igen, az animációs beállítások konfigurálása a következővel: `html5_options` az Aspose.Slides-ban.
+**Mi az a HTML5?**  
+HTML5 egy jelölőnyelv, amelyet a webes tartalmak strukturálására és megjelenítésére használnak, és natívan támogatja a multimédiás elemeket.
 
-3. **Lehetséges prezentációkat animációk nélkül konvertálni?**  
-   Természetesen, állítsd be mindkettőt `animate_shapes` és `animate_transitions` hogy `False`.
+**Testreszabhatom az animációkat a konvertálás során?**  
+Igen, az animációs beállítások konfigurálása a következővel: `html5_options` az Aspose.Slides-ban.
 
-4. **Mi van, ha hibákba ütközöm a konvertálás során?**  
-   Ellenőrizd a könyvtár elérési útját, és győződj meg arról, hogy a bemeneti fájl elérhető és megfelelően formázott.
+**Lehetséges prezentációkat animációk nélkül konvertálni?**  
+Természetesen, állítsd be mindkettőt `animate_shapes` és `animate_transitions` hogy `False`.
 
-5. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
-   Optimalizálja a memóriahasználatot kisebb kötegekben történő konvertálással vagy az animációs beállítások teljesítménynövelő módosításával.
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
+Ellenőrizd a könyvtár elérési útját, és győződj meg arról, hogy a bemeneti fájl elérhető és megfelelően formázott.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a memóriahasználatot kisebb kötegekben történő konvertálással vagy az animációs beállítások teljesítménynövelő módosításával.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -118,16 +118,22 @@ SmartArt 도형에 액세스하고 조작하는 것은 다양한 시나리오에
 이제 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 SmartArt 도형에 접근하고 조작하는 방법을 확실히 이해하셨을 것입니다. 이 기능을 통해 프레젠테이션 콘텐츠를 프로그래밍 방식으로 자동화하고 향상시킬 수 있는 다양한 가능성이 열립니다.
 다음 단계로는 Aspose.Slides가 제공하는 더 많은 기능을 탐색하거나 이러한 기능을 대규모 프로젝트에 통합하는 것이 포함될 수 있습니다.
 ## FAQ 섹션
-1. **Java용 Aspose.Slides란 무엇인가요?**
-   - Java 애플리케이션에서 PowerPoint 프레젠테이션을 만들고, 수정하고, 변환할 수 있는 강력한 라이브러리입니다.
-2. **Aspose.Slides에서 라이선스를 어떻게 처리하나요?**
-   - 무료 체험판을 시작하거나 필요한 경우 임시 라이선스를 신청하세요.
-3. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, .NET, C++ 등 여러 언어를 지원합니다.
-4. **Aspose.Slides를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - Java Development Kit (JDK) 16 이상이 필요합니다.
-5. **Java용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 다양한 튜토리얼과 가이드를 살펴보세요.
+
+**Java용 Aspose.Slides란 무엇인가요?**  
+Java 애플리케이션에서 PowerPoint 프레젠테이션을 만들고, 수정하고, 변환할 수 있는 강력한 라이브러리입니다.
+
+**Aspose.Slides에서 라이선스를 어떻게 처리하나요?**  
+무료 체험판을 시작하거나 필요한 경우 임시 라이선스를 신청하세요.
+
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, .NET, C++ 등 여러 언어를 지원합니다.
+
+**Aspose.Slides를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+Java Development Kit (JDK) 16 이상이 필요합니다.
+
+**Java용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 다양한 튜토리얼과 가이드를 살펴보세요.
+
 ## 자원
 - **선적 서류 비치:** https://reference.aspose.com/slides/java/
 - **다운로드:** https://releases.aspose.com/slides/java/

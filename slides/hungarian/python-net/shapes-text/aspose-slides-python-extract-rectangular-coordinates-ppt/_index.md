@@ -154,20 +154,20 @@ Próbáld meg megvalósítani ezt a megoldást a következő prezentációfeldol
 
 ## GYIK szekció (H2)
 
-1. **Több bekezdésből is ki tudom nyerni a koordinátákat?**
-   - Igen, hurok `text_frame.paragraphs` hogy hozzáférjenek mindegyik koordinátáihoz.
+**Több bekezdésből is ki tudom nyerni a koordinátákat?**  
+Igen, hurok `text_frame.paragraphs` hogy hozzáférjenek mindegyik koordinátáihoz.
 
-2. **Mi van, ha az alakzat nem tartalmaz szöveget?**
-   - Az ilyen eseteket kivételkezeléssel vagy feltételes ellenőrzésekkel kezelje.
+**Mi van, ha az alakzat nem tartalmaz szöveget?**  
+Az ilyen eseteket kivételkezeléssel vagy feltételes ellenőrzésekkel kezelje.
 
-3. **Hogyan kezeljem hatékonyan a nagyobb prezentációkat?**
-   - Fontolja meg a prezentáció feldolgozásának kisebb feladatokra bontását, vagy ahol lehetséges, a műveletek párhuzamosítását.
+**Hogyan kezeljem hatékonyan a nagyobb prezentációkat?**  
+Fontolja meg a prezentáció feldolgozásának kisebb feladatokra bontását, vagy ahol lehetséges, a műveletek párhuzamosítását.
 
-4. **Lehetséges-e a kinyert koordinátákat manipulálni?**
-   - Igen, ezeket a koordinátákat programozottan is felhasználhatja további manipulációkhoz és elrendezési beállításokhoz.
+**Lehetséges-e a kinyert koordinátákat manipulálni?**  
+Igen, ezeket a koordinátákat programozottan is felhasználhatja további manipulációkhoz és elrendezési beállításokhoz.
 
-5. **Milyen gyakori hibák fordulhatnak elő az Aspose.Slides használata során?**
-   - Gyakori problémák lehetnek a fájlelérési útvonal hibák, a hiányzó szövegkeretek vagy a helytelen licencbeállítások.
+**Milyen gyakori hibák fordulhatnak elő az Aspose.Slides használata során?**  
+Gyakori problémák lehetnek a fájlelérési útvonal hibák, a hiányzó szövegkeretek vagy a helytelen licencbeállítások.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

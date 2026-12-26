@@ -139,16 +139,20 @@ Mettez en œuvre cette solution dans votre prochain projet. En cas de problème,
 
 ## Section FAQ
 
-1. **Comment inclure uniquement des diapositives masquées spécifiques ?**
-   - Aspose.Slides permet d'activer toutes les diapositives masquées globalement. Pour une inclusion sélective, pensez à la gestion manuelle des diapositives.
-2. **Ce processus peut-il être automatisé en mode batch ?**
-   - Oui, automatisez la conversion de plusieurs fichiers PPTX en parcourant un répertoire et en appliquant la même logique à chaque fichier.
-3. **Que faire si je rencontre des problèmes de licence pendant l’évaluation ?**
-   - Assurez-vous que votre licence est correctement configurée en utilisant `License` classe ou envisagez d'obtenir une licence temporaire pour un accès complet.
-4. **Comment puis-je personnaliser la qualité de sortie PDF ?**
-   - Explorez d'autres `PdfOptions` paramètres tels que la qualité JPEG et le niveau de conformité pour personnaliser la sortie selon les besoins.
-5. **Existe-t-il des limitations de taille de fichier lors de la conversion de diapositives ?**
-   - Aspose.Slides gère efficacement les fichiers volumineux, mais assurez-vous toujours que votre système dispose de ressources suffisantes pour des performances optimales.
+**Comment inclure uniquement des diapositives masquées spécifiques ?**  
+Aspose.Slides permet d'activer toutes les diapositives masquées globalement. Pour une inclusion sélective, pensez à la gestion manuelle des diapositives.
+
+**Ce processus peut-il être automatisé en mode batch ?**  
+Oui, automatisez la conversion de plusieurs fichiers PPTX en parcourant un répertoire et en appliquant la même logique à chaque fichier.
+
+**Que faire si je rencontre des problèmes de licence pendant l’évaluation ?**  
+Assurez-vous que votre licence est correctement configurée en utilisant `License` classe ou envisagez d'obtenir une licence temporaire pour un accès complet.
+
+**Comment puis-je personnaliser la qualité de sortie PDF ?**  
+Explorez d'autres `PdfOptions` paramètres tels que la qualité JPEG et le niveau de conformité pour personnaliser la sortie selon les besoins.
+
+**Existe-t-il des limitations de taille de fichier lors de la conversion de diapositives ?**  
+Aspose.Slides gère efficacement les fichiers volumineux, mais assurez-vous toujours que votre système dispose de ressources suffisantes pour des performances optimales.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

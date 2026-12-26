@@ -171,20 +171,20 @@ Xin chúc mừng vì đã thành thạo nghệ thuật thêm và định dạng 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để thay đổi màu viền của khung ảnh?**
-   - Điều chỉnh `cf.line_format.fill_format.solid_fill_color.color` đến bất kỳ mong muốn `drawing.Color`.
+**Làm thế nào để thay đổi màu viền của khung ảnh?**  
+Điều chỉnh `cf.line_format.fill_format.solid_fill_color.color` đến bất kỳ mong muốn `drawing.Color`.
 
-2. **Tôi có thể xoay hình ảnh trong khung không?**
-   - Vâng, sử dụng `cf.rotation` thuộc tính để thiết lập góc bạn muốn.
+**Tôi có thể xoay hình ảnh trong khung không?**  
+Vâng, sử dụng `cf.rotation` thuộc tính để thiết lập góc bạn muốn.
 
-3. **Có thể thêm nhiều khung hình ảnh vào một slide không?**
-   - Chắc chắn rồi! Lặp lại Bước 4 và 5 cho mỗi hình ảnh bạn muốn đóng khung.
+**Có thể thêm nhiều khung hình ảnh vào một slide không?**  
+Chắc chắn rồi! Lặp lại Bước 4 và 5 cho mỗi hình ảnh bạn muốn đóng khung.
 
-4. **Nếu hình ảnh của tôi không vừa với kích thước mặc định thì sao?**
-   - Sửa đổi các tham số chiều rộng và chiều cao khi gọi `add_picture_frame`.
+**Nếu hình ảnh của tôi không vừa với kích thước mặc định thì sao?**  
+Sửa đổi các tham số chiều rộng và chiều cao khi gọi `add_picture_frame`.
 
-5. **Làm thế nào để khắc phục lỗi cài đặt Aspose.Slides?**
-   - Kiểm tra khả năng tương thích của phiên bản Python, đảm bảo tất cả các phụ thuộc đã được cài đặt và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ thêm.
+**Làm thế nào để khắc phục lỗi cài đặt Aspose.Slides?**  
+Kiểm tra khả năng tương thích của phiên bản Python, đảm bảo tất cả các phụ thuộc đã được cài đặt và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ thêm.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá sâu hơn các tính năng của Aspose.Slides tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

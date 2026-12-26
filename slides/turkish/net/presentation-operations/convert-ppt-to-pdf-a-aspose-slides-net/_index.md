@@ -146,16 +146,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarını PDF/A-1
 **Sonraki Adımlar:** Etkilerini daha iyi anlamak için bu çözümleri küçük bir projede uygulamaya çalışın.
 
 ## SSS Bölümü
-1. **PDF/A-1a ile PDF/A-1b arasındaki fark nedir?**
-   - PDF/A-1a arşivlemeye odaklanarak belgelerin zaman içinde değişmeden kalmasını sağlarken, PDF/A-1b etiketleme yoluyla erişilebilirliği garanti altına alır.
-2. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Ücretsiz deneme için başvuruda bulunabilir veya geçici/tam lisans satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
-3. **Bu çözümü toplu işlemlerde kullanabilir miyim?**
-   - Evet, dosyalar arasında gezinerek ve bu yöntemleri uygulayarak birden fazla sunumun kaydedilmesini otomatikleştirebilirsiniz.
-4. **Aspose.Slides .NET'in tüm sürümleriyle uyumlu mudur?**
-   - En son .NET framework'leriyle uyumludur; uyumluluk ayrıntıları için daima resmi belgeleri kontrol edin.
-5. **PDF/A formatlarına dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Desteklenmeyen yazı tiplerinden veya eksik meta verilerden kaynaklanan sorunlar olabilir; belgelerinizin düzgün şekilde etiketlendiğinden ve yapılandırıldığından emin olun.
+
+**PDF/A-1a ile PDF/A-1b arasındaki fark nedir?**  
+PDF/A-1a arşivlemeye odaklanarak belgelerin zaman içinde değişmeden kalmasını sağlarken, PDF/A-1b etiketleme yoluyla erişilebilirliği garanti altına alır.
+
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Ücretsiz deneme için başvuruda bulunabilir veya geçici/tam lisans satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
+
+**Bu çözümü toplu işlemlerde kullanabilir miyim?**  
+Evet, dosyalar arasında gezinerek ve bu yöntemleri uygulayarak birden fazla sunumun kaydedilmesini otomatikleştirebilirsiniz.
+
+**Aspose.Slides .NET'in tüm sürümleriyle uyumlu mudur?**  
+En son .NET framework'leriyle uyumludur; uyumluluk ayrıntıları için daima resmi belgeleri kontrol edin.
+
+**PDF/A formatlarına dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Desteklenmeyen yazı tiplerinden veya eksik meta verilerden kaynaklanan sorunlar olabilir; belgelerinizin düzgün şekilde etiketlendiğinden ve yapılandırıldığından emin olun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

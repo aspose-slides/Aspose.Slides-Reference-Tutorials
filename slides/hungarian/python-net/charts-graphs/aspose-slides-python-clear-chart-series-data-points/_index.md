@@ -147,16 +147,21 @@ Ebben az oktatóanyagban megtanultad, hogyan törölhetsz hatékonyan adatpontok
 Készen áll a következő lépésre? Vezesse be ezt a megoldást, és kezdje el optimalizálni prezentációit még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több diagramsorozatot?**
-   - Ismételje át mindegyiket `chart.chart_data.series` elem szükség szerint.
-2. **Törölhetem szelektíven az adatpontokat kritériumok alapján?**
-   - Igen, feltételes logikát kell implementálni az iterációs cikluson belül.
-3. **Mi van, ha fájlútvonal-hibát kapok?**
-   - Ellenőrizd a könyvtárak elérési útját és az olvasási/írási jogosultságokat.
-4. **Lehetséges a változtatások visszaállítása az adatpontok törlése után?**
-   - A módosítások elvégzése előtt készítsen biztonsági másolatot az eredeti prezentációkról.
-5. **Hogyan integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**
-   - Használja ki az interoperabilitási funkciókat a funkciók kombinálásához, például a következők használatával: `pandas` adatkezeléshez az Aspose.Slides mellett.
+
+**Hogyan kezelhetek több diagramsorozatot?**  
+Ismételje át mindegyiket `chart.chart_data.series` elem szükség szerint.
+
+**Törölhetem szelektíven az adatpontokat kritériumok alapján?**  
+Igen, feltételes logikát kell implementálni az iterációs cikluson belül.
+
+**Mi van, ha fájlútvonal-hibát kapok?**  
+Ellenőrizd a könyvtárak elérési útját és az olvasási/írási jogosultságokat.
+
+**Lehetséges a változtatások visszaállítása az adatpontok törlése után?**  
+A módosítások elvégzése előtt készítsen biztonsági másolatot az eredeti prezentációkról.
+
+**Hogyan integrálhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Használja ki az interoperabilitási funkciókat a funkciók kombinálásához, például a következők használatával: `pandas` adatkezeléshez az Aspose.Slides mellett.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -113,16 +113,22 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Az útmutató követésével megtanultad, hogyan automatizálhatod a SmartArt-grafikák létrehozását és módosítását PowerPointban az Aspose.Slides for Python segítségével. Ez a készség jelentősen leegyszerűsítheti a munkafolyamatodat, lehetővé téve, hogy a manuális formázás helyett a tartalomra koncentrálj. 
 **Következő lépések:** Fedezze fel az Aspose.Slides további funkcióit, például a diaátmeneteket vagy az animációs effekteket, hogy még jobban feldobja prezentációit.
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`
-2. **Módosíthatom a meglévő SmartArt-ábrázolást egy bemutatóban?**
-   - Igen, hozzáférhet és szerkesztheti a meglévő SmartArt-ábrák csomópontjait.
-3. **Melyek az Aspose.Slides Pythonnal való használatának legjobb gyakorlatai?**
-   - Mindig hatékonyan kezelje az erőforrásokat, és kövesse a megfelelő tárgyak megsemmisítésének technikáit.
-4. **Vannak támogatások más PowerPoint formátumokhoz is?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például PPTX, PDF stb.
-5. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`
+
+**Módosíthatom a meglévő SmartArt-ábrázolást egy bemutatóban?**  
+Igen, hozzáférhet és szerkesztheti a meglévő SmartArt-ábrák csomópontjait.
+
+**Melyek az Aspose.Slides Pythonnal való használatának legjobb gyakorlatai?**  
+Mindig hatékonyan kezelje az erőforrásokat, és kövesse a megfelelő tárgyak megsemmisítésének technikáit.
+
+**Vannak támogatások más PowerPoint formátumokhoz is?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például PPTX, PDF stb.
+
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose diák Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés:** [Aspose diák Pythonhoz letöltések](https://releases.aspose.com/slides/python-net/)

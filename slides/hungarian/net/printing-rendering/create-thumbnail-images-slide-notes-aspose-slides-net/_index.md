@@ -96,16 +96,22 @@ Ezen ajánlott gyakorlatok betartása biztosítja az alkalmazások zökkenőment
 Az útmutató követésével megtanultad, hogyan generálhatsz miniatűr képeket diajegyzetekből az Aspose.Slides for .NET segítségével. Ez a funkció jelentősen javíthatja a prezentációkezelési képességeidet. Fedezd fel az Aspose.Slides további funkcióit, hogy még jobban gazdagítsd alkalmazásaidat.
 A készségeid folyamatos fejlesztéséhez mélyedj el a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és kísérletezzen a könyvtár által kínált egyéb funkciókkal.
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Átfogó könyvtár PowerPoint-bemutatók kezeléséhez .NET-alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használja a NuGetet, a .NET CLI-t vagy a Package Managert a fent részletezettek szerint.
-3. **Létrehozhatok miniatűröket az összes diáról egyszerre?**
-   - Igen, ismételje meg `pres.Slides` és ugyanazt a logikát alkalmazza minden diára.
-4. **Milyen képformátumok támogatottak a miniatűrök mentéséhez?**
-   - Az Aspose.Slides számos formátumot támogat, például JPEG, PNG, BMP stb.
-5. **Van-e teljesítménybeli hatás, ha nagyméretű prezentációkból bélyegképeket generálunk?**
-   - Optimalizálja a kódját a Teljesítményszempontok részben leírtak szerint, hogy enyhítse az esetleges lassulásokat.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Átfogó könyvtár PowerPoint-bemutatók kezeléséhez .NET-alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használja a NuGetet, a .NET CLI-t vagy a Package Managert a fent részletezettek szerint.
+
+**Létrehozhatok miniatűröket az összes diáról egyszerre?**  
+Igen, ismételje meg `pres.Slides` és ugyanazt a logikát alkalmazza minden diára.
+
+**Milyen képformátumok támogatottak a miniatűrök mentéséhez?**  
+Az Aspose.Slides számos formátumot támogat, például JPEG, PNG, BMP stb.
+
+**Van-e teljesítménybeli hatás, ha nagyméretű prezentációkból bélyegképeket generálunk?**  
+Optimalizálja a kódját a Teljesítményszempontok részben leírtak szerint, hogy enyhítse az esetleges lassulásokat.
+
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/net/)

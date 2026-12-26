@@ -159,16 +159,21 @@ Al trabajar con Aspose.Slides:
 Ya dominas la creación y personalización de gráficos circulares con Aspose.Slides para Java. Desde la inicialización de tu entorno hasta el guardado de presentaciones impecables, estas habilidades mejorarán tus capacidades de visualización de datos. ¡Sigue explorando las amplias funciones de Aspose.Slides para optimizar aún más tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para manipular archivos de PowerPoint en Java.
-2. **¿Cómo solicito una licencia para Aspose.Slides?**
-   - Utilice el `setLicense` método con la ruta del archivo de licencia.
-3. **¿Puedo personalizar otros tipos de gráficos además de los gráficos circulares?**
-   - Sí, Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de barras, de líneas y de dispersión.
-4. **¿Qué debo hacer si mi presentación no se guarda correctamente?**
-   - Asegúrese de que el directorio de salida se pueda escribir y verifique si hay excepciones durante las operaciones de guardado.
-5. **¿Hay soporte disponible para solucionar problemas con Aspose.Slides?**
-   - Sí, visita [Foros de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para manipular archivos de PowerPoint en Java.
+
+**¿Cómo solicito una licencia para Aspose.Slides?**  
+Utilice el `setLicense` método con la ruta del archivo de licencia.
+
+**¿Puedo personalizar otros tipos de gráficos además de los gráficos circulares?**  
+Sí, Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de barras, de líneas y de dispersión.
+
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Asegúrese de que el directorio de salida se pueda escribir y verifique si hay excepciones durante las operaciones de guardado.
+
+**¿Hay soporte disponible para solucionar problemas con Aspose.Slides?**  
+Sí, visita [Foros de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 
 ## Recursos
 - **Documentación**:Explora guías completas en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).

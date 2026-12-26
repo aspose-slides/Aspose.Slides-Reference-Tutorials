@@ -156,20 +156,20 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti. Esplor
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di .NET richiesta per Aspose.Slides?**
-   - La libreria supporta .NET Framework 4.5 o versioni successive.
+**Qual è la versione minima di .NET richiesta per Aspose.Slides?**  
+La libreria supporta .NET Framework 4.5 o versioni successive.
 
-2. **Posso impostare la visibilità del piè di pagina in una presentazione con più diapositive master?**
-   - Sì, è possibile scorrere ogni diapositiva master per applicare le impostazioni singolarmente.
+**Posso impostare la visibilità del piè di pagina in una presentazione con più diapositive master?**  
+Sì, è possibile scorrere ogni diapositiva master per applicare le impostazioni singolarmente.
 
-3. **Come posso gestire le presentazioni senza una diapositiva master?**
-   - Puoi crearne uno usando `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Come posso gestire le presentazioni senza una diapositiva master?**  
+Puoi crearne uno usando `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Cosa succede se il testo del piè di pagina non è visibile dopo aver impostato la visibilità?**
-   - Assicurarsi che il contenuto del piè di pagina sia impostato correttamente su ogni diapositiva master e di layout.
+**Cosa succede se il testo del piè di pagina non è visibile dopo aver impostato la visibilità?**  
+Assicurarsi che il contenuto del piè di pagina sia impostato correttamente su ogni diapositiva master e di layout.
 
-5. **Esiste un modo per provare Aspose.Slides senza acquistarlo immediatamente?**
-   - Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per scopi di valutazione.
+**Esiste un modo per provare Aspose.Slides senza acquistarlo immediatamente?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per scopi di valutazione.
 
 ## Risorse
 

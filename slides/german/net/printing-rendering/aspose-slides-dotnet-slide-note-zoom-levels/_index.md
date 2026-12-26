@@ -151,20 +151,20 @@ Sie haben nun gelernt, wie Sie die Zoomstufen in PowerPoint-Präsentationen mit 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen mit Funktionen wie dem Festlegen von Zoomstufen, dem Hinzufügen von Animationen und mehr.
+**Was ist Aspose.Slides .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen mit Funktionen wie dem Festlegen von Zoomstufen, dem Hinzufügen von Animationen und mehr.
 
-2. **Wie gehe ich beim Einstellen der Zoomstufen mit unterschiedlichen Bildschirmauflösungen um?**
-   - Testen Sie Ihre Präsentation auf mehreren Geräten, um die Sichtbarkeit in verschiedenen Auflösungen sicherzustellen. Passen Sie die Skalierungswerte entsprechend an, um eine optimale Anzeige zu gewährleisten.
+**Wie gehe ich beim Einstellen der Zoomstufen mit unterschiedlichen Bildschirmauflösungen um?**  
+Testen Sie Ihre Präsentation auf mehreren Geräten, um die Sichtbarkeit in verschiedenen Auflösungen sicherzustellen. Passen Sie die Skalierungswerte entsprechend an, um eine optimale Anzeige zu gewährleisten.
 
-3. **Kann ich die Zoomeinstellungen nach dem Speichern einer Präsentation anpassen?**
-   - Ja, öffnen Sie die gespeicherte Präsentation mit Aspose.Slides und ändern Sie die `Scale` Eigenschaften nach Bedarf, bevor Sie es erneut speichern.
+**Kann ich die Zoomeinstellungen nach dem Speichern einer Präsentation anpassen?**  
+Ja, öffnen Sie die gespeicherte Präsentation mit Aspose.Slides und ändern Sie die `Scale` Eigenschaften nach Bedarf, bevor Sie es erneut speichern.
 
-4. **Was passiert, wenn meine Änderungen während einer Präsentation nicht auf dem Bildschirm angezeigt werden?**
-   - Stellen Sie sicher, dass Sie die richtige PowerPoint-Version verwenden, die Ihre Zoomeinstellungen unterstützt, und überprüfen Sie die Skalierungswerte erneut auf Genauigkeit.
+**Was passiert, wenn meine Änderungen während einer Präsentation nicht auf dem Bildschirm angezeigt werden?**  
+Stellen Sie sicher, dass Sie die richtige PowerPoint-Version verwenden, die Ihre Zoomeinstellungen unterstützt, und überprüfen Sie die Skalierungswerte erneut auf Genauigkeit.
 
-5. **Wie kann ich mehr über die Funktionen von Aspose.Slides erfahren?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) um umfassende Anleitungen und API-Referenzen zu erkunden.
+**Wie kann ich mehr über die Funktionen von Aspose.Slides erfahren?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) um umfassende Anleitungen und API-Referenzen zu erkunden.
 
 ## Ressourcen
 - **Dokumentation**Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/).

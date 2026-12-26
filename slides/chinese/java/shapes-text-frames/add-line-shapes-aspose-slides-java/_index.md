@@ -156,16 +156,21 @@ public class DirectoryManagement {
 **后续步骤**：尝试将你的新技能融入更大的项目，例如生成自动报告或自定义演示模板。如有任何疑问，请参阅下方的常见问题解答部分。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 它是一个综合性的库，允许开发人员使用 Java 以编程方式操作 PowerPoint 演示文稿。
-2. **如何处理 Aspose.Slides 的许可问题？**
-   - 从免费试用开始或申请临时许可证 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
-3. **除了线条以外我还可以添加其他形状吗？**
-   - 是的，你可以使用各种 `ShapeType` 常量来添加不同的形状，如矩形、椭圆形等。
-4. **如果我的演示文稿无法正确保存怎么办？**
-   - 确保您的目录存在或使用处理与文件操作相关的异常 `DirectoryManagement` 方法。
-5. **如何更新 Java 版 Aspose.Slides？**
-   - 从下载最新版本 [发布页面](https://releases.aspose.com/slides/java/) 并相应地更新您的项目依赖项。
+
+**什么是 Aspose.Slides for Java？**  
+它是一个综合性的库，允许开发人员使用 Java 以编程方式操作 PowerPoint 演示文稿。
+
+**如何处理 Aspose.Slides 的许可问题？**  
+从免费试用开始或申请临时许可证 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
+
+**除了线条以外我还可以添加其他形状吗？**  
+是的，你可以使用各种 `ShapeType` 常量来添加不同的形状，如矩形、椭圆形等。
+
+**如果我的演示文稿无法正确保存怎么办？**  
+确保您的目录存在或使用处理与文件操作相关的异常 `DirectoryManagement` 方法。
+
+**如何更新 Java 版 Aspose.Slides？**  
+从下载最新版本 [发布页面](https://releases.aspose.com/slides/java/) 并相应地更新您的项目依赖项。
 
 ## 资源
 - **文档**： [Aspose Slides Java 参考](https://reference.aspose.com/slides/java/)

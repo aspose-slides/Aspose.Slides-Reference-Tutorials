@@ -109,16 +109,21 @@ Has aprendido a convertir diapositivas específicas de un archivo de PowerPoint 
 Para continuar mejorando sus habilidades, explore otras características de Aspose.Slides e intégrelas en sus proyectos para obtener soluciones de gestión de documentos más sólidas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro una licencia para Aspose.Slides?**
-   - Siga los pasos que se proporcionan en "Adquisición de licencia" para aplicar su archivo de licencia en su proyecto.
-2. **¿Puedo convertir diapositivas distintas a la 1 y la 3?**
-   - Sí, especifique cualquier índice de diapositivas que necesite dentro de `slidesToConvert` formación.
-3. **¿Qué pasa si mi presentación es muy grande?**
-   - Considere optimizar el uso de la memoria como se describe en la sección "Consideraciones de rendimiento".
-4. **¿Es posible convertir diapositivas de múltiples presentaciones en un solo PDF?**
-   - Si bien este tutorial se centra en un solo archivo, puedes concatenar resultados utilizando código Java adicional.
-5. **¿Dónde puedo encontrar más recursos o soporte para Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y participar en foros comunitarios para obtener más ayuda.
+
+**¿Cómo configuro una licencia para Aspose.Slides?**  
+Siga los pasos que se proporcionan en "Adquisición de licencia" para aplicar su archivo de licencia en su proyecto.
+
+**¿Puedo convertir diapositivas distintas a la 1 y la 3?**  
+Sí, especifique cualquier índice de diapositivas que necesite dentro de `slidesToConvert` formación.
+
+**¿Qué pasa si mi presentación es muy grande?**  
+Considere optimizar el uso de la memoria como se describe en la sección "Consideraciones de rendimiento".
+
+**¿Es posible convertir diapositivas de múltiples presentaciones en un solo PDF?**  
+Si bien este tutorial se centra en un solo archivo, puedes concatenar resultados utilizando código Java adicional.
+
+**¿Dónde puedo encontrar más recursos o soporte para Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y participar en foros comunitarios para obtener más ayuda.
 
 ## Recursos
 - **Documentación**: Guías completas en [Documentación de Aspose](https://reference.aspose.com/slides/java/).

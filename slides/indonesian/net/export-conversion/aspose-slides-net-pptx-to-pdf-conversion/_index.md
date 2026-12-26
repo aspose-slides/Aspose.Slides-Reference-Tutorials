@@ -130,16 +130,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Slides for .
 - Jelajahi opsi ekspor tambahan seperti HTML atau rangkaian gambar.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani perizinan di Aspose.Slides?**
-   - Anda dapat memulai dengan lisensi uji coba gratis dan kemudian meningkatkan ke lisensi penuh jika diperlukan dengan mengikuti petunjuk di situs web mereka.
-2. **Bisakah saya mengonversi presentasi PowerPoint ke format selain PDF?**
-   - Ya, Aspose.Slides mendukung berbagai format seperti gambar (PNG, JPEG), HTML, dan banyak lagi.
-3. **Apa yang harus saya lakukan jika PDF hasil konversi terlihat berbeda dari PPTX asli?**
-   - Pastikan opsi konversi Anda diatur dengan benar untuk kualitas keluaran yang diinginkan dan periksa fitur yang tidak didukung dalam file PPTX.
-4. **Apakah mungkin untuk mengonversi slide tertentu dan bukan keseluruhan presentasi?**
-   - Tentu saja, Anda dapat memilih slide individual dengan menggunakan indeksnya selama proses penyimpanan.
-5. **Bagaimana cara mengelola presentasi besar secara efisien?**
-   - Membagi presentasi menjadi beberapa bagian yang lebih kecil atau mengoptimalkan penggunaan sumber daya dalam aplikasi Anda untuk kinerja yang lebih baik.
+
+**Bagaimana cara menangani perizinan di Aspose.Slides?**  
+Anda dapat memulai dengan lisensi uji coba gratis dan kemudian meningkatkan ke lisensi penuh jika diperlukan dengan mengikuti petunjuk di situs web mereka.
+
+**Bisakah saya mengonversi presentasi PowerPoint ke format selain PDF?**  
+Ya, Aspose.Slides mendukung berbagai format seperti gambar (PNG, JPEG), HTML, dan banyak lagi.
+
+**Apa yang harus saya lakukan jika PDF hasil konversi terlihat berbeda dari PPTX asli?**  
+Pastikan opsi konversi Anda diatur dengan benar untuk kualitas keluaran yang diinginkan dan periksa fitur yang tidak didukung dalam file PPTX.
+
+**Apakah mungkin untuk mengonversi slide tertentu dan bukan keseluruhan presentasi?**  
+Tentu saja, Anda dapat memilih slide individual dengan menggunakan indeksnya selama proses penyimpanan.
+
+**Bagaimana cara mengelola presentasi besar secara efisien?**  
+Membagi presentasi menjadi beberapa bagian yang lebih kecil atau mengoptimalkan penggunaan sumber daya dalam aplikasi Anda untuk kinerja yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

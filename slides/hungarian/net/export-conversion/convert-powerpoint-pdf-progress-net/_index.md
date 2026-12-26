@@ -120,16 +120,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz PowerPoint prez
 Fedezze fel az Aspose.Slides további funkcióit, vagy fontolja meg további könyvtárak integrálását a funkciók bővítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Windows rendszerre?**
-   - Használja a NuGet Package Manager felhasználói felületét vagy a .NET CLI-t a beállítási részben látható módon.
-2. **Ez a funkció hatékonyan képes kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő erőforrás-gazdálkodási és optimalizálási beállításokkal.
-3. **Milyen gyakori problémák merülhetnek fel az átalakítás során?**
-   - A kivételek elkerülése érdekében győződjön meg arról, hogy a fájlelérési utak helyesek, és az erőforrások megfelelően vannak-e eltávolítva.
-4. **Hogyan integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**
-   - Használja a .NET Core keretrendszert az Aspose funkciók ASP.NET projektjeibe való beépítéséhez.
-5. **Milyen más formátumokba tud konvertálni az Aspose.Slides a PDF-en kívül?**
-   - Különböző formátumokat támogat, beleértve a képeket, HTML-t és egyebeket.
+
+**Hogyan telepíthetem az Aspose.Slides-t Windows rendszerre?**  
+Használja a NuGet Package Manager felhasználói felületét vagy a .NET CLI-t a beállítási részben látható módon.
+
+**Ez a funkció hatékonyan képes kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő erőforrás-gazdálkodási és optimalizálási beállításokkal.
+
+**Milyen gyakori problémák merülhetnek fel az átalakítás során?**  
+A kivételek elkerülése érdekében győződjön meg arról, hogy a fájlelérési utak helyesek, és az erőforrások megfelelően vannak-e eltávolítva.
+
+**Hogyan integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**  
+Használja a .NET Core keretrendszert az Aspose funkciók ASP.NET projektjeibe való beépítéséhez.
+
+**Milyen más formátumokba tud konvertálni az Aspose.Slides a PDF-en kívül?**  
+Különböző formátumokat támogat, beleértve a képeket, HTML-t és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

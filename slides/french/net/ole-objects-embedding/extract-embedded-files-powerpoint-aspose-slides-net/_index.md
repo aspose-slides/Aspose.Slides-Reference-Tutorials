@@ -164,16 +164,20 @@ Vous savez maintenant comment extraire des fichiers intégrés de présentations
 
 ## Section FAQ
 
-1. **Puis-je extraire plusieurs types de fichiers d’une présentation PowerPoint ?**
-   - Oui, Aspose.Slides prend en charge l'extraction de divers types de fichiers stockés sous forme d'objets OLE.
-2. **Que dois-je faire si je rencontre des erreurs lors de l’extraction des fichiers ?**
-   - Vérifiez les messages d’erreur pour obtenir des indices et assurez-vous que vos chemins et autorisations sont correctement définis.
-3. **Comment puis-je gérer efficacement de grandes présentations ?**
-   - Envisagez de traiter les diapositives par lots pour gérer efficacement l’utilisation de la mémoire.
-4. **Existe-t-il une limite au nombre d’objets OLE que je peux extraire ?**
-   - Il n’y a pas de limite inhérente, mais les performances peuvent varier en fonction de la complexité de la présentation et des ressources système.
-5. **Cette méthode peut-elle être intégrée à d’autres systèmes ?**
-   - Oui, vous pouvez automatiser l’extraction de fichiers dans le cadre de flux de travail plus vastes impliquant des bases de données ou des solutions de stockage cloud.
+**Puis-je extraire plusieurs types de fichiers d’une présentation PowerPoint ?**  
+Oui, Aspose.Slides prend en charge l'extraction de divers types de fichiers stockés sous forme d'objets OLE.
+
+**Que dois-je faire si je rencontre des erreurs lors de l’extraction des fichiers ?**  
+Vérifiez les messages d’erreur pour obtenir des indices et assurez-vous que vos chemins et autorisations sont correctement définis.
+
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Envisagez de traiter les diapositives par lots pour gérer efficacement l’utilisation de la mémoire.
+
+**Existe-t-il une limite au nombre d’objets OLE que je peux extraire ?**  
+Il n’y a pas de limite inhérente, mais les performances peuvent varier en fonction de la complexité de la présentation et des ressources système.
+
+**Cette méthode peut-elle être intégrée à d’autres systèmes ?**  
+Oui, vous pouvez automatiser l’extraction de fichiers dans le cadre de flux de travail plus vastes impliquant des bases de données ou des solutions de stockage cloud.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

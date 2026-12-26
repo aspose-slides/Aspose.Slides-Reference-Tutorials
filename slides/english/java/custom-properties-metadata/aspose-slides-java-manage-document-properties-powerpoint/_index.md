@@ -127,16 +127,22 @@ To ensure optimal performance:
 You've now mastered how to add, access, and remove custom document properties in PowerPoint using Aspose.Slides for Java. These skills will help you manage presentation metadata effectively, enhancing your ability to deliver tailored content.
 Next steps? Experiment with integrating these techniques into your projects or explore more features of Aspose.Slides for Java. Happy coding!
 ## FAQ Section
-1. **Can I add non-string properties?**
-   - Yes, Aspose.Slides supports various data types including integers and strings.
-2. **What happens if a custom property already exists?**
-   - The existing property will be overwritten with the new value you set.
-3. **How do I handle large presentations?**
-   - Optimize by reducing unnecessary properties and managing memory effectively.
-4. **Is Aspose.Slides free to use?**
-   - You can start with a free trial or request a temporary license for full feature access.
-5. **Can I integrate this with other systems?**
-   - Yes, custom properties can be used as integration points with other software solutions.
+
+**Can I add non-string properties?**  
+Yes, Aspose.Slides supports various data types including integers and strings.
+
+**What happens if a custom property already exists?**  
+The existing property will be overwritten with the new value you set.
+
+**How do I handle large presentations?**  
+Optimize by reducing unnecessary properties and managing memory effectively.
+
+**Is Aspose.Slides free to use?**  
+You can start with a free trial or request a temporary license for full feature access.
+
+**Can I integrate this with other systems?**  
+Yes, custom properties can be used as integration points with other software solutions.
+
 ## Resources
 - **Documentation:** [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)
 - **Download:** [Latest Aspose.Slides Release](https://releases.aspose.com/slides/java/)

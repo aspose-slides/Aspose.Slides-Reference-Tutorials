@@ -125,16 +125,21 @@ Python için Aspose.Slides'ı kullanarak etkili duotone renklerini nasıl alaca�
 - Düzenli raporlar veya güncellemeler için sunum oluşturmayı otomatikleştirmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı kullanmaya nasıl başlarım?**
-   - Pip aracılığıyla yükleyin ve keşfedin [belgeleme](https://reference.aspose.com/slides/python-net/) Kapsamlı bir rehber için.
-2. **Tüm slayt tiplerinde duotone efektlerini kullanabilir miyim?**
-   - Duotone efektleri, arka plan görselleri resim dolgusu formatında ayarlanmış slaytlara uygulanabilir.
-3. **Sunumum renkleri doğru şekilde görüntüleyemezse ne olur?**
-   - Sunum dosyanızın doğru biçimde biçimlendirildiğinden ve gerekli özellikleri desteklediğinden emin olun.
-4. **Ücretsiz deneme lisansını nasıl uzatabilirim?**
-   - Uzun süreli kullanım için geçici veya tam lisans satın almayı düşünün.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Toplum desteği ve uzman tavsiyesi için.
+
+**Aspose.Slides'ı kullanmaya nasıl başlarım?**  
+Pip aracılığıyla yükleyin ve keşfedin [belgeleme](https://reference.aspose.com/slides/python-net/) Kapsamlı bir rehber için.
+
+**Tüm slayt tiplerinde duotone efektlerini kullanabilir miyim?**  
+Duotone efektleri, arka plan görselleri resim dolgusu formatında ayarlanmış slaytlara uygulanabilir.
+
+**Sunumum renkleri doğru şekilde görüntüleyemezse ne olur?**  
+Sunum dosyanızın doğru biçimde biçimlendirildiğinden ve gerekli özellikleri desteklediğinden emin olun.
+
+**Ücretsiz deneme lisansını nasıl uzatabilirim?**  
+Uzun süreli kullanım için geçici veya tam lisans satın almayı düşünün.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Toplum desteği ve uzman tavsiyesi için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

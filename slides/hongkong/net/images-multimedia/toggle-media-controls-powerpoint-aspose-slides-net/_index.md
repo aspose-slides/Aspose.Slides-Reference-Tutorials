@@ -135,20 +135,21 @@ PowerPoint 簡報中的切換媒體控制可用於多種用途：
 準備好將您的簡報提升到一個新的水平嗎？今天就嘗試實施這些解決方案吧！
 
 ## 常見問題部分
-1. **Aspose.Slides for .NET 用於什麼？**
-   - Aspose.Slides for .NET 是一個用於以程式設計方式管理 PowerPoint 檔案的綜合函式庫，可讓開發人員建立和操作投影片。
 
-2. **如何使用 Aspose.Slides 在簡報中啟用媒體控制項？**
-   - 設定 `ShowMediaControls` 的財產 `SlideShowSettings` 到 `true`。
+**Aspose.Slides for .NET 用於什麼？**  
+Aspose.Slides for .NET 是一個用於以程式設計方式管理 PowerPoint 檔案的綜合函式庫，可讓開發人員建立和操作投影片。
 
-3. **我可以在啟用媒體控制後將其停用嗎？**
-   - 是的，只需設定 `ShowMediaControls` 到 `false` 當你想隱藏它們時。
+**如何使用 Aspose.Slides 在簡報中啟用媒體控制項？**  
+設定 `ShowMediaControls` 的財產 `SlideShowSettings` 到 `true`。
 
-4. **使用 Aspose.Slides 時需要考慮哪些效能問題？**
-   - 優化您的簡報大小並在 .NET 應用程式中有效管理資源。
+**我可以在啟用媒體控制後將其停用嗎？**  
+是的，只需設定 `ShowMediaControls` 到 `false` 當你想隱藏它們時。
 
-5. **在哪裡可以找到有關 Aspose.Slides for .NET 的更多資訊？**
-   - 訪問官方 [Aspose.Slides文檔](https://reference。aspose.com/slides/net/).
+**使用 Aspose.Slides 時需要考慮哪些效能問題？**  
+優化您的簡報大小並在 .NET 應用程式中有效管理資源。
+
+**在哪裡可以找到有關 Aspose.Slides for .NET 的更多資訊？**  
+訪問官方 [Aspose.Slides文檔](https://reference。aspose.com/slides/net/).
 
 ## 資源
 - **文件:** [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

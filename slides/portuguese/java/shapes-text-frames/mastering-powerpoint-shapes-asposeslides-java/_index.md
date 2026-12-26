@@ -165,12 +165,14 @@ Agora você domina os conceitos básicos de criação e conexão de formas no Po
 
 ## Seção de perguntas frequentes
 
-1. **E se minhas formas não estiverem se conectando?**
-   - Certifique-se de que os índices do site de conexão estejam dentro dos limites válidos.
-2. **Posso usar outros tipos de formas?**
-   - Sim, explore vários `ShapeType` opções disponíveis no Aspose.Slides.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Implemente estratégias de otimização de desempenho discutidas anteriormente.
+**E se minhas formas não estiverem se conectando?**  
+Certifique-se de que os índices do site de conexão estejam dentro dos limites válidos.
+
+**Posso usar outros tipos de formas?**  
+Sim, explore vários `ShapeType` opções disponíveis no Aspose.Slides.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Implemente estratégias de otimização de desempenho discutidas anteriormente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

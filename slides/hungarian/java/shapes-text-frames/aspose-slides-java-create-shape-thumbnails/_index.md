@@ -137,20 +137,21 @@ Most már megtanultad, hogyan hozhatsz létre alakzatbélyegképeket PowerPoint-
 Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Próbáld ki még ma!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz Gradle használatával?**
-   - Add hozzá a függőséget a beállítási részben látható módon, és szinkronizáld a projektedet a Gradle fájlokkal.
 
-2. **Létrehozhatok bélyegképeket több alakzathoz egy dián?**
-   - Igen, ismételje meg a `getShapes()` gyűjtemény képek létrehozásához minden alakzathoz.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz Gradle használatával?**  
+Add hozzá a függőséget a beállítási részben látható módon, és szinkronizáld a projektedet a Gradle fájlokkal.
 
-3. **Milyen fájlformátumokban menthetem el a miniatűrt?**
-   - Az Aspose.Slides támogatja a képek mentését különféle formátumokban, például PNG, JPEG és BMP.
+**Létrehozhatok bélyegképeket több alakzathoz egy dián?**  
+Igen, ismételje meg a `getShapes()` gyűjtemény képek létrehozásához minden alakzathoz.
 
-4. **Hogyan kezelhetem az alakzatok nélküli diákat?**
-   - A bélyegképek létrehozása előtt ellenőrizze, hogy a dián vannak-e alakzatok.
+**Milyen fájlformátumokban menthetem el a miniatűrt?**  
+Az Aspose.Slides támogatja a képek mentését különféle formátumokban, például PNG, JPEG és BMP.
 
-5. **Lehetséges a létrehozott bélyegkép minőségének beállítása?**
-   - Igen, megadhatja a méreteket és a tömörítési beállításokat a `save()` metódus paraméterei.
+**Hogyan kezelhetem az alakzatok nélküli diákat?**  
+A bélyegképek létrehozása előtt ellenőrizze, hogy a dián vannak-e alakzatok.
+
+**Lehetséges a létrehozott bélyegkép minőségének beállítása?**  
+Igen, megadhatja a méreteket és a tömörítési beállításokat a `save()` metódus paraméterei.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

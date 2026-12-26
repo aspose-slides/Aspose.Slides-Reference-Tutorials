@@ -142,16 +142,21 @@ Als volgende stap kunt u de geavanceerde functies van Aspose.Slides verkennen, z
 **Oproep tot actie**: Implementeer deze beveiligingsmaatregelen vandaag nog in uw huidige projecten en zie het verschil!
 
 ## FAQ-sectie
-1. **Hoe kan ik een bestaande presentatie bijwerken met een wachtwoord?**
-   - Laad de presentatie met Aspose.Slides, pas de `Encrypt` methode en sla deze vervolgens op.
-2. **Kan ik de wachtwoordbeveiliging van documenteigenschappen verwijderen?**
-   - Ja, gebruik de `DecryptDocumentProperties` Methode om wachtwoordbeveiliging te verwijderen.
-3. **Wat zijn veelvoorkomende problemen bij het opslaan van presentaties?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat de machtigingen voor het schrijven van bestanden zijn ingesteld.
-4. **Is Aspose.Slides compatibel met alle .NET-versies?**
-   - Het ondersteunt meerdere .NET-frameworks, waaronder .NET Core en .NET 5+.
-5. **Hoe los ik encryptiefouten in mijn presentaties op?**
-   - Controleer of het wachtwoord correct is en of er geen typefouten of syntaxisproblemen in uw code zitten.
+
+**Hoe kan ik een bestaande presentatie bijwerken met een wachtwoord?**  
+Laad de presentatie met Aspose.Slides, pas de `Encrypt` methode en sla deze vervolgens op.
+
+**Kan ik de wachtwoordbeveiliging van documenteigenschappen verwijderen?**  
+Ja, gebruik de `DecryptDocumentProperties` Methode om wachtwoordbeveiliging te verwijderen.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van presentaties?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat de machtigingen voor het schrijven van bestanden zijn ingesteld.
+
+**Is Aspose.Slides compatibel met alle .NET-versies?**  
+Het ondersteunt meerdere .NET-frameworks, waaronder .NET Core en .NET 5+.
+
+**Hoe los ik encryptiefouten in mijn presentaties op?**  
+Controleer of het wachtwoord correct is en of er geen typefouten of syntaxisproblemen in uw code zitten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/)

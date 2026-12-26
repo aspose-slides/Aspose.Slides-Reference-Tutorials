@@ -164,20 +164,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie eingebettete Schriftarten verwalte
 
 ## FAQ-Bereich
 
-1. **Wie entferne ich mehrere Schriftarten gleichzeitig?**
-   - Schleife durch die `embeddedFonts` Array und Aufruf `removeEmbeddedFont()` für jede Schriftart, die Sie entfernen möchten.
+**Wie entferne ich mehrere Schriftarten gleichzeitig?**  
+Schleife durch die `embeddedFonts` Array und Aufruf `removeEmbeddedFont()` für jede Schriftart, die Sie entfernen möchten.
 
-2. **Kann ich Folien in anderen Formaten als PNG rendern?**
-   - Ja, Aspose.Slides unterstützt verschiedene Bildformate wie JPEG, BMP, GIF usw. Verwenden Sie `ImageIO.write(image, "FORMAT", file)` mit der gewünschten Formatzeichenfolge.
+**Kann ich Folien in anderen Formaten als PNG rendern?**  
+Ja, Aspose.Slides unterstützt verschiedene Bildformate wie JPEG, BMP, GIF usw. Verwenden Sie `ImageIO.write(image, "FORMAT", file)` mit der gewünschten Formatzeichenfolge.
 
-3. **Was ist, wenn „Calibri“ in meiner Präsentation nicht gefunden wird?**
-   - Der Code überspringt einfach den Entfernungsschritt und fährt ohne Fehler fort.
+**Was ist, wenn „Calibri“ in meiner Präsentation nicht gefunden wird?**  
+Der Code überspringt einfach den Entfernungsschritt und fährt ohne Fehler fort.
 
-4. **Wie kann ich beim Rendern von Folien eine hohe Bildqualität sicherstellen?**
-   - Passen Sie die `Dimension` Werte übergeben an `getThumbnail()` für Ausgaben mit höherer Auflösung.
+**Wie kann ich beim Rendern von Folien eine hohe Bildqualität sicherstellen?**  
+Passen Sie die `Dimension` Werte übergeben an `getThumbnail()` für Ausgaben mit höherer Auflösung.
 
-5. **Welche häufigen Probleme treten bei der Einrichtung von Aspose.Slides auf?**
-   - Stellen Sie sicher, dass Ihre JDK-Version mit dem Klassifizierer in Ihrer Abhängigkeit übereinstimmt, und überprüfen Sie, ob alle Pfade in den Codeausschnitten richtig festgelegt sind.
+**Welche häufigen Probleme treten bei der Einrichtung von Aspose.Slides auf?**  
+Stellen Sie sicher, dass Ihre JDK-Version mit dem Klassifizierer in Ihrer Abhängigkeit übereinstimmt, und überprüfen Sie, ob alle Pfade in den Codeausschnitten richtig festgelegt sind.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

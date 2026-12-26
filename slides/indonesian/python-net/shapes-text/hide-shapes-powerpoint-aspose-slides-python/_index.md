@@ -151,20 +151,20 @@ Sebagai langkah berikutnya, jelajahi fitur-fitur lain yang disediakan oleh Aspos
 
 ## Bagian FAQ
 
-1. **Apa itu teks alternatif di Aspose.Slides?**
-   - Teks alternatif berfungsi sebagai pengenal untuk bentuk dalam slide, sehingga Anda dapat merujuk dan memanipulasinya secara terprogram.
+**Apa itu teks alternatif di Aspose.Slides?**  
+Teks alternatif berfungsi sebagai pengenal untuk bentuk dalam slide, sehingga Anda dapat merujuk dan memanipulasinya secara terprogram.
 
-2. **Bisakah saya menyembunyikan beberapa bentuk sekaligus berdasarkan kriteria yang berbeda?**
-   - Ya, ulangi koleksi bentuk dengan kondisi tertentu untuk menyembunyikan beberapa bentuk secara bersamaan.
+**Bisakah saya menyembunyikan beberapa bentuk sekaligus berdasarkan kriteria yang berbeda?**  
+Ya, ulangi koleksi bentuk dengan kondisi tertentu untuk menyembunyikan beberapa bentuk secara bersamaan.
 
-3. **Apakah mungkin untuk memperlihatkan bentuk menggunakan Aspose.Slides untuk Python?**
-   - Tentu saja! Atur `hidden` properti bentuk kembali ke `False` untuk membuatnya terlihat lagi.
+**Apakah mungkin untuk memperlihatkan bentuk menggunakan Aspose.Slides untuk Python?**  
+Tentu saja! Atur `hidden` properti bentuk kembali ke `False` untuk membuatnya terlihat lagi.
 
-4. **Bagaimana cara menangani pengecualian saat menyimpan presentasi?**
-   - Gunakan blok try-except di sekitar operasi penyimpanan Anda untuk menangkap dan mengelola potensi kesalahan secara efektif.
+**Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Gunakan blok try-except di sekitar operasi penyimpanan Anda untuk menangkap dan mengelola potensi kesalahan secara efektif.
 
-5. **Bisakah Aspose.Slides bekerja dengan format file lain selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format presentasi, termasuk PPT, PDF, dan banyak lagi.
+**Bisakah Aspose.Slides bekerja dengan format file lain selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format presentasi, termasuk PPT, PDF, dan banyak lagi.
 
 ## Sumber daya
 

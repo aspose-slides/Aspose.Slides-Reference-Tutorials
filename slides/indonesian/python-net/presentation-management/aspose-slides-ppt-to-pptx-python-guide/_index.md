@@ -93,16 +93,21 @@ Anda telah mempelajari cara mengonversi file .ppt ke .pptx menggunakan Aspose.Sl
 Jelajahi fitur tambahan Aspose.Slides atau coba integrasikan fungsi konversi ini ke dalam proyek yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram.
-2. **Bisakah saya mengonversi beberapa file PPT sekaligus?**
-   - Ya, dengan menggunakan teknik pemrosesan batch.
-3. **Apakah diperlukan lisensi untuk fungsionalitas penuh?**
-   - Untuk semua fitur, ya; meskipun uji coba gratis tersedia.
-4. **Bagaimana cara memecahkan masalah jalur berkas?**
-   - Periksa kembali jalur direktori Anda dan pastikan formatnya benar.
-5. **Di mana saya dapat menemukan fitur Aspose.Slides yang lebih canggih?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram.
+
+**Bisakah saya mengonversi beberapa file PPT sekaligus?**  
+Ya, dengan menggunakan teknik pemrosesan batch.
+
+**Apakah diperlukan lisensi untuk fungsionalitas penuh?**  
+Untuk semua fitur, ya; meskipun uji coba gratis tersedia.
+
+**Bagaimana cara memecahkan masalah jalur berkas?**  
+Periksa kembali jalur direktori Anda dan pastikan formatnya benar.
+
+**Di mana saya dapat menemukan fitur Aspose.Slides yang lebih canggih?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/python-net/).

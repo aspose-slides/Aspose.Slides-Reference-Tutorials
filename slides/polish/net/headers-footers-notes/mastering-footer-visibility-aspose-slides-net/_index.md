@@ -156,20 +156,20 @@ Zachęcamy do wypróbowania tych rozwiązań we własnych projektach. Odkryj wi�
 
 ## Sekcja FAQ
 
-1. **Jaka jest minimalna wersja .NET wymagana dla Aspose.Slides?**
-   - Biblioteka obsługuje środowisko .NET Framework 4.5 i nowsze.
+**Jaka jest minimalna wersja .NET wymagana dla Aspose.Slides?**  
+Biblioteka obsługuje środowisko .NET Framework 4.5 i nowsze.
 
-2. **Czy mogę ustawić widoczność stopki w prezentacji zawierającej wiele slajdów głównych?**
-   - Tak, przejrzyj każdy slajd główny, aby zastosować ustawienia indywidualnie.
+**Czy mogę ustawić widoczność stopki w prezentacji zawierającej wiele slajdów głównych?**  
+Tak, przejrzyj każdy slajd główny, aby zastosować ustawienia indywidualnie.
 
-3. **Jak radzić sobie z prezentacjami bez slajdu głównego?**
-   - Możesz utworzyć jeden za pomocą `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Jak radzić sobie z prezentacjami bez slajdu głównego?**  
+Możesz utworzyć jeden za pomocą `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Co zrobić, jeśli tekst stopki nie jest widoczny po ustawieniu widoczności?**
-   - Upewnij się, że zawartość stopki jest prawidłowo ustawiona na każdym slajdzie wzorcowym i slajdzie układu.
+**Co zrobić, jeśli tekst stopki nie jest widoczny po ustawieniu widoczności?**  
+Upewnij się, że zawartość stopki jest prawidłowo ustawiona na każdym slajdzie wzorcowym i slajdzie układu.
 
-5. **Czy istnieje możliwość przetestowania Aspose.Slides bez konieczności natychmiastowego zakupu?**
-   - Tak, zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję w celach ewaluacyjnych.
+**Czy istnieje możliwość przetestowania Aspose.Slides bez konieczności natychmiastowego zakupu?**  
+Tak, zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję w celach ewaluacyjnych.
 
 ## Zasoby
 

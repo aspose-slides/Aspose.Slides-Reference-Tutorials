@@ -174,15 +174,20 @@ Dieses Tutorial hat Sie durch das Hinzufügen und Entfernen von übergeordneten 
 - Erwägen Sie die Integration von Aspose.Slides Java mit anderen Tools, um Präsentationsaufgaben zu automatisieren.
 
 ## FAQ-Bereich
-1. **Was sind Elternkommentare?**
-   - Übergeordnete Kommentare dienen als primäre Anmerkungen auf einer Folie, an die Antworten angehängt werden können, um strukturiertes Feedback zu fördern.
-2. **Wie gehe ich mit mehreren Autoren für Kommentare um?**
-   - Fügen Sie verschiedene `ICommentAuthor` Instanzen, die jeden Autor vertreten, und fügen Sie ihre jeweiligen Kommentare bei.
-3. **Kann ich nur bestimmte Antworten entfernen, ohne den Hauptkommentar zu beeinträchtigen?**
-   - Derzeit werden beim Entfernen eines übergeordneten Kommentars auch die dazugehörigen Antworten gelöscht. Erwägen Sie die manuelle Verwaltung von Kommentaren, wenn eine selektive Entfernung erforderlich ist.
-4. **Welche häufigen Probleme treten bei der Java-Leistung von Aspose.Slides auf?**
-   - Bei sehr großen Präsentationen kann die Leistung nachlassen. Optimieren Sie sie durch effizientes Verwalten von Speicher und Verarbeitung.
-5. **Wo erhalte ich Unterstützung für die erweiterte Nutzung von Aspose.Slides?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) für Community-Support oder wenden Sie sich für weitere Hilfe an den Kundendienst.
+
+**Was sind Elternkommentare?**  
+Übergeordnete Kommentare dienen als primäre Anmerkungen auf einer Folie, an die Antworten angehängt werden können, um strukturiertes Feedback zu fördern.
+
+**Wie gehe ich mit mehreren Autoren für Kommentare um?**  
+Fügen Sie verschiedene `ICommentAuthor` Instanzen, die jeden Autor vertreten, und fügen Sie ihre jeweiligen Kommentare bei.
+
+**Kann ich nur bestimmte Antworten entfernen, ohne den Hauptkommentar zu beeinträchtigen?**  
+Derzeit werden beim Entfernen eines übergeordneten Kommentars auch die dazugehörigen Antworten gelöscht. Erwägen Sie die manuelle Verwaltung von Kommentaren, wenn eine selektive Entfernung erforderlich ist.
+
+**Welche häufigen Probleme treten bei der Java-Leistung von Aspose.Slides auf?**  
+Bei sehr großen Präsentationen kann die Leistung nachlassen. Optimieren Sie sie durch effizientes Verwalten von Speicher und Verarbeitung.
+
+**Wo erhalte ich Unterstützung für die erweiterte Nutzung von Aspose.Slides?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) für Community-Support oder wenden Sie sich für weitere Hilfe an den Kundendienst.
 
 ## Ressourcen

@@ -176,20 +176,20 @@ Du har lärt dig hur du lägger till hyperlänkar till former i PowerPoint med h
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Det är ett bibliotek som låter dig arbeta med PowerPoint-presentationer programmatiskt med hjälp av Java.
+**Vad är Aspose.Slides för Java?**  
+Det är ett bibliotek som låter dig arbeta med PowerPoint-presentationer programmatiskt med hjälp av Java.
 
-2. **Hur lägger jag till hyperlänkar i text i former?**
-   - Använd `setHyperlinkClick` metod på en textdel i en autofigur.
+**Hur lägger jag till hyperlänkar i text i former?**  
+Använd `setHyperlinkClick` metod på en textdel i en autofigur.
 
-3. **Kan jag länka till externa webbadresser?**
-   - Ja, du kan ange vilken giltig URL som helst som hyperlänkmål för din formes text.
+**Kan jag länka till externa webbadresser?**  
+Ja, du kan ange vilken giltig URL som helst som hyperlänkmål för din formes text.
 
-4. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att utdatakatalogen är tillgänglig och skrivbar. Kontrollera om det finns undantag under sparprocessen.
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att utdatakatalogen är tillgänglig och skrivbar. Kontrollera om det finns undantag under sparprocessen.
 
-5. **Hur hanterar jag Aspose.Slides-licenser?**
-   - Skaffa en tillfällig eller fullständig licens via Asposes webbplats för att låsa upp alla funktioner utan begränsningar i provperioden.
+**Hur hanterar jag Aspose.Slides-licenser?**  
+Skaffa en tillfällig eller fullständig licens via Asposes webbplats för att låsa upp alla funktioner utan begränsningar i provperioden.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

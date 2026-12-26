@@ -137,16 +137,21 @@ Thay đổi kiểu màu của hình dạng SmartArt trong PowerPoint bằng Aspo
 **Kêu gọi hành động:** Hãy bắt đầu triển khai giải pháp này vào dự án của bạn ngay hôm nay để có những bài thuyết trình ấn tượng!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác các tệp PowerPoint theo chương trình, hỗ trợ nhiều thao tác khác nhau như chỉnh sửa nội dung, định dạng slide, v.v.
-2. **Làm thế nào để thay đổi kiểu màu của tất cả các hình SmartArt trong bài thuyết trình?**
-   - Lặp lại qua từng trang chiếu và hình dạng, áp dụng các thay đổi màu sắc như minh họa ở trên cho từng hình dạng.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có đầy đủ chức năng trong quá trình phát triển.
-4. **Nếu bài thuyết trình của tôi có nhiều slide thì sao?**
-   - Điều chỉnh mã để lặp qua tất cả các slide bằng cách thay thế `get_Item(0)` với `presentation.getSlides()` và lặp lại bộ sưu tập này.
-5. **Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**
-   - Sử dụng các khối try-catch xung quanh hoạt động Aspose.Slides của bạn để xử lý nhẹ nhàng mọi lỗi có thể xảy ra trong quá trình thực thi.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác các tệp PowerPoint theo chương trình, hỗ trợ nhiều thao tác khác nhau như chỉnh sửa nội dung, định dạng slide, v.v.
+
+**Làm thế nào để thay đổi kiểu màu của tất cả các hình SmartArt trong bài thuyết trình?**  
+Lặp lại qua từng trang chiếu và hình dạng, áp dụng các thay đổi màu sắc như minh họa ở trên cho từng hình dạng.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có đầy đủ chức năng trong quá trình phát triển.
+
+**Nếu bài thuyết trình của tôi có nhiều slide thì sao?**  
+Điều chỉnh mã để lặp qua tất cả các slide bằng cách thay thế `get_Item(0)` với `presentation.getSlides()` và lặp lại bộ sưu tập này.
+
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**  
+Sử dụng các khối try-catch xung quanh hoạt động Aspose.Slides của bạn để xử lý nhẹ nhàng mọi lỗi có thể xảy ra trong quá trình thực thi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

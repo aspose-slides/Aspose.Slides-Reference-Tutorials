@@ -136,16 +136,21 @@ Untuk meningkatkan keterampilan Anda lebih jauh:
 **Ajakan Bertindak:** Terapkan teknik ini dalam proyek Anda untuk merasakan manfaatnya secara langsung!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram menggunakan C#.
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan manajer paket seperti .NET CLI, Manajer Paket, atau NuGet UI seperti yang dijelaskan sebelumnya.
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, mulailah dengan lisensi uji coba untuk mengevaluasi fitur-fiturnya.
-4. **Bagaimana cara membuang objek Presentasi dengan benar?**
-   - Menggunakan `using` pernyataan atau secara eksplisit menyebut `Dispose()` metode pada Anda `Presentation` obyek.
-5. **Apa saja kesalahan umum saat memuat presentasi?**
-   - Masalah umum mencakup jalur file yang salah dan versi .pptx yang tidak kompatibel.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram menggunakan C#.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan manajer paket seperti .NET CLI, Manajer Paket, atau NuGet UI seperti yang dijelaskan sebelumnya.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, mulailah dengan lisensi uji coba untuk mengevaluasi fitur-fiturnya.
+
+**Bagaimana cara membuang objek Presentasi dengan benar?**  
+Menggunakan `using` pernyataan atau secara eksplisit menyebut `Dispose()` metode pada Anda `Presentation` obyek.
+
+**Apa saja kesalahan umum saat memuat presentasi?**  
+Masalah umum mencakup jalur file yang salah dan versi .pptx yang tidak kompatibel.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

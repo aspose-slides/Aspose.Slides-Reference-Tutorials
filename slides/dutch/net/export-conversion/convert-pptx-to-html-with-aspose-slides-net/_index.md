@@ -130,16 +130,21 @@ Ontdek de meer geavanceerde functies van Aspose.Slides, zoals animaties en overg
 Klaar om je presentatievaardigheden online te gebruiken? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote presentaties met veel dia's?**
-   - Optimaliseer door niet-essentiële lettertypen uit te sluiten en te zorgen voor voldoende geheugenbeschikbaarheid.
-2. **Kan ik aanpassen welke lettertypen in de HTML worden ingesloten?**
-   - Ja, door gebruik te maken van de `fontNameExcludeList` om uitgesloten lettertypen op te geven.
-3. **Is deze methode compatibel met oudere PowerPoint-bestanden?**
-   - Aspose.Slides ondersteunt een breed scala aan PPTX-formaten en -versies.
-4. **Wat als ik fouten tegenkom tijdens de conversie?**
-   - Controleer de bestandspaden en zorg dat alle afhankelijkheden correct zijn geïnstalleerd.
-5. **Kan Aspose.Slides presentaties ook naar andere formaten converteren?**
-   - Ja, het ondersteunt meerdere exportopties, waaronder PDF, afbeeldingen en meer.
+
+**Hoe ga ik om met grote presentaties met veel dia's?**  
+Optimaliseer door niet-essentiële lettertypen uit te sluiten en te zorgen voor voldoende geheugenbeschikbaarheid.
+
+**Kan ik aanpassen welke lettertypen in de HTML worden ingesloten?**  
+Ja, door gebruik te maken van de `fontNameExcludeList` om uitgesloten lettertypen op te geven.
+
+**Is deze methode compatibel met oudere PowerPoint-bestanden?**  
+Aspose.Slides ondersteunt een breed scala aan PPTX-formaten en -versies.
+
+**Wat als ik fouten tegenkom tijdens de conversie?**  
+Controleer de bestandspaden en zorg dat alle afhankelijkheden correct zijn geïnstalleerd.
+
+**Kan Aspose.Slides presentaties ook naar andere formaten converteren?**  
+Ja, het ondersteunt meerdere exportopties, waaronder PDF, afbeeldingen en meer.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

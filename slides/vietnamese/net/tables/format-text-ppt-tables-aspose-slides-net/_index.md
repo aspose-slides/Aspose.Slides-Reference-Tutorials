@@ -131,16 +131,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách định d�
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn như hiệu ứng hoạt hình hoặc thao tác biểu đồ. Hãy bắt đầu triển khai các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng Trình quản lý gói NuGet hoặc CLI để thêm nó vào dự án của bạn.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, với những hạn chế. Nhận giấy phép tạm thời cho toàn bộ chức năng trong quá trình phát triển.
-3. **Một số vấn đề thường gặp khi định dạng văn bản trong bảng là gì?**
-   - Đảm bảo bảng tồn tại và được lập chỉ mục đúng; kiểm tra giá trị tham số để tìm lỗi cú pháp.
-4. **Có hỗ trợ trình bày đa ngôn ngữ không?**
-   - Hoàn toàn đúng. Aspose.Slides hỗ trợ nhiều ngôn ngữ, bao gồm cả định dạng văn bản dọc.
-5. **Làm thế nào để lưu những thay đổi vào tệp thuyết trình?**
-   - Sử dụng `SaveFormat.Pptx` với `Save()` phương pháp trên của bạn `Presentation` sự vật.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng Trình quản lý gói NuGet hoặc CLI để thêm nó vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, với những hạn chế. Nhận giấy phép tạm thời cho toàn bộ chức năng trong quá trình phát triển.
+
+**Một số vấn đề thường gặp khi định dạng văn bản trong bảng là gì?**  
+Đảm bảo bảng tồn tại và được lập chỉ mục đúng; kiểm tra giá trị tham số để tìm lỗi cú pháp.
+
+**Có hỗ trợ trình bày đa ngôn ngữ không?**  
+Hoàn toàn đúng. Aspose.Slides hỗ trợ nhiều ngôn ngữ, bao gồm cả định dạng văn bản dọc.
+
+**Làm thế nào để lưu những thay đổi vào tệp thuyết trình?**  
+Sử dụng `SaveFormat.Pptx` với `Save()` phương pháp trên của bạn `Presentation` sự vật.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

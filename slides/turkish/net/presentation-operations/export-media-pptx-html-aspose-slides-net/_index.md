@@ -153,16 +153,20 @@ Sonraki adımlarda Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya bu i
 
 ## SSS Bölümü
 
-1. **Büyük sunumları nasıl yönetirim?**
-   - .NET'te görevleri segmentlere ayırarak ve verimli bellek yönetimi tekniklerini kullanarak optimizasyon yapın.
-2. **HTML çıktısını daha fazla özelleştirebilir miyim?**
-   - Evet, ek bilgileri keşfedin `HtmlOptions` Daha fazla özelleştirme seçeneği için ayarlar.
-3. **Aspose.Slides için sistem gereksinimleri nelerdir?**
-   - Çoğu modern .NET ortamıyla uyumludur; belirli sürüm uyumluluğunu kontrol edin [resmi site](https://reference.aspose.com/slides/net/).
-4. **Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut olup, ihtiyaçlarınıza göre çeşitli lisanslama seçenekleri sunulmaktadır.
-5. **İhracat sorunlarını nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin, lisans ayarlarının doğru olduğundan emin olun ve ipuçları için hata mesajlarını inceleyin.
+**Büyük sunumları nasıl yönetirim?**  
+.NET'te görevleri segmentlere ayırarak ve verimli bellek yönetimi tekniklerini kullanarak optimizasyon yapın.
+
+**HTML çıktısını daha fazla özelleştirebilir miyim?**  
+Evet, ek bilgileri keşfedin `HtmlOptions` Daha fazla özelleştirme seçeneği için ayarlar.
+
+**Aspose.Slides için sistem gereksinimleri nelerdir?**  
+Çoğu modern .NET ortamıyla uyumludur; belirli sürüm uyumluluğunu kontrol edin [resmi site](https://reference.aspose.com/slides/net/).
+
+**Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut olup, ihtiyaçlarınıza göre çeşitli lisanslama seçenekleri sunulmaktadır.
+
+**İhracat sorunlarını nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, lisans ayarlarının doğru olduğundan emin olun ve ipuçları için hata mesajlarını inceleyin.
 
 ## Kaynaklar
 

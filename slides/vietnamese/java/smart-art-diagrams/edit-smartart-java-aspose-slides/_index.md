@@ -190,20 +190,20 @@ Bây giờ bạn đã thành thạo cách tải, duyệt, sửa đổi và lưu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý ngoại lệ như thế nào khi tải bài thuyết trình?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ liên quan đến IO và đảm bảo thông báo lỗi phù hợp để khắc phục sự cố.
+**Tôi phải xử lý ngoại lệ như thế nào khi tải bài thuyết trình?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ liên quan đến IO và đảm bảo thông báo lỗi phù hợp để khắc phục sự cố.
 
-2. **Aspose.Slides có thể chỉnh sửa các định dạng tệp khác ngoài PowerPoint không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau như PDF, TIFF và HTML.
+**Aspose.Slides có thể chỉnh sửa các định dạng tệp khác ngoài PowerPoint không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như PDF, TIFF và HTML.
 
-3. **Có những tùy chọn cấp phép nào cho Aspose.Slides?**
-   - Bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá.
+**Có những tùy chọn cấp phép nào cho Aspose.Slides?**  
+Bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá.
 
-4. **Làm thế nào để đảm bảo ứng dụng của tôi chạy hiệu quả với các bài thuyết trình lớn?**
-   - Sử dụng các cấu trúc lặp hiệu quả và loại bỏ các đối tượng kịp thời để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để đảm bảo ứng dụng của tôi chạy hiệu quả với các bài thuyết trình lớn?**  
+Sử dụng các cấu trúc lặp hiệu quả và loại bỏ các đối tượng kịp thời để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **Có thể tích hợp Aspose.Slides vào ứng dụng Java trên nền tảng đám mây không?**
-   - Có, bằng cách thiết lập thư viện trong mã phía máy chủ, bạn có thể tận dụng các tính năng của thư viện trong môi trường đám mây.
+**Có thể tích hợp Aspose.Slides vào ứng dụng Java trên nền tảng đám mây không?**  
+Có, bằng cách thiết lập thư viện trong mã phía máy chủ, bạn có thể tận dụng các tính năng của thư viện trong môi trường đám mây.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

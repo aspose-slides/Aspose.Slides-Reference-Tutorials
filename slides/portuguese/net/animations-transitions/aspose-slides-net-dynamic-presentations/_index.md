@@ -143,16 +143,21 @@ Agora você já domina como adicionar slides, gerenciar seções e implementar q
 Explore mais funcionalidades do Aspose.Slides mergulhando em suas [documentação](https://reference.aspose.com/slides/net/). Experimente diferentes layouts, tipos de mídia e transições para aprimorar seus designs de apresentação.
 
 ## Seção de perguntas frequentes
-1. **Posso adicionar várias seções em um único slide?**
-   Sim, você pode associar vários slides a uma seção usando `AddSection`.
-2. **Quais formatos o Aspose.Slides suporta além do PPTX?**
-   Ele suporta vários formatos, incluindo PPT, ODP e PDF.
-3. **Como faço para alterar o layout de um slide existente?**
-   Você pode modificar layouts de slides usando a coleção LayoutSlide no seu objeto de apresentação.
-4. **Posso usar o Aspose.Slides para processamento em lote de apresentações?**
-   Com certeza, ele foi projetado para lidar com operações em massa de forma eficiente.
-5. **E se minha licença expirar durante o desenvolvimento?**
-   Considere solicitar uma licença temporária ou renovar a sua existente através de [Portal de compras da Aspose](https://purchase.aspose.com/buy).
+
+**Posso adicionar várias seções em um único slide?**  
+Sim, você pode associar vários slides a uma seção usando `AddSection`.
+
+**Quais formatos o Aspose.Slides suporta além do PPTX?**  
+Ele suporta vários formatos, incluindo PPT, ODP e PDF.
+
+**Como faço para alterar o layout de um slide existente?**  
+Você pode modificar layouts de slides usando a coleção LayoutSlide no seu objeto de apresentação.
+
+**Posso usar o Aspose.Slides para processamento em lote de apresentações?**  
+Com certeza, ele foi projetado para lidar com operações em massa de forma eficiente.
+
+**E se minha licença expirar durante o desenvolvimento?**  
+Considere solicitar uma licença temporária ou renovar a sua existente através de [Portal de compras da Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentação**: Explore mais em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

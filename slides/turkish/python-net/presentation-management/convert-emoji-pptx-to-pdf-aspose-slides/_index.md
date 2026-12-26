@@ -122,16 +122,21 @@ Bu eğitimde, Aspose.Slides for Python kullanarak emojilerle dolu PowerPoint sun
 Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` terminalinizde veya komut isteminizde.
-2. **Aspose.Slides kullanarak hangi dosya formatlarını dönüştürebilirim?**
-   - Öncelikle PowerPoint dosyaları (PPTX), PDF, resim formatları vb. olarak dışa aktarma seçenekleri mevcuttur.
-3. **Sunularımı PDF'e dönüştürürken emoji kullanabilir miyim?**
-   - Evet, Aspose.Slides dönüştürme sırasında emoji oluşturmayı sorunsuz bir şekilde gerçekleştirir.
-4. **Temel özellikler için ücretli lisansa ihtiyacım var mı?**
-   - Sınırlı erişimle ücretsiz deneme sürümünü deneyebilirsiniz; tüm işlevler için satın alma gereklidir.
-5. **Çıktı PDF'inde emojiler düzgün görüntülenmezse ne olur?**
-   - Aspose.Slides kitaplığınızın güncel olduğundan emin olun ve doğru kaydetme biçimini ayarladığınızdan emin olun.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` terminalinizde veya komut isteminizde.
+
+**Aspose.Slides kullanarak hangi dosya formatlarını dönüştürebilirim?**  
+Öncelikle PowerPoint dosyaları (PPTX), PDF, resim formatları vb. olarak dışa aktarma seçenekleri mevcuttur.
+
+**Sunularımı PDF'e dönüştürürken emoji kullanabilir miyim?**  
+Evet, Aspose.Slides dönüştürme sırasında emoji oluşturmayı sorunsuz bir şekilde gerçekleştirir.
+
+**Temel özellikler için ücretli lisansa ihtiyacım var mı?**  
+Sınırlı erişimle ücretsiz deneme sürümünü deneyebilirsiniz; tüm işlevler için satın alma gereklidir.
+
+**Çıktı PDF'inde emojiler düzgün görüntülenmezse ne olur?**  
+Aspose.Slides kitaplığınızın güncel olduğundan emin olun ve doğru kaydetme biçimini ayarladığınızdan emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -150,16 +150,20 @@ Opanowałeś już konwersję plików PowerPoint do PDF z niestandardowymi ustawi
 
 ## Sekcja FAQ
 
-1. **Czy mogę dostosować poziom zgodności plików PDF?**
-   - Tak, użyj `pdf_options.compliance` aby ustawić różne standardy PDF, takie jak PDF/A-1b lub PDF 1.7.
-2. **Czy można konwertować wiele plików PPTX jednocześnie?**
-   - Chociaż Aspose.Slides przetwarza jeden plik na raz, możesz przejść przez katalogi i zastosować ten kod do przetwarzania wsadowego.
-3. **Jak radzić sobie z dużymi prezentacjami bez problemów z pamięcią?**
-   - Przetwarzaj slajdy w mniejszych partiach lub optymalizuj rozdzielczość obrazów przed konwersją.
-4. **Co zrobić, jeśli tekst w moim pliku PDF nie jest dobrej jakości?**
-   - Zapewnij `text_compression` jest ustawiony na FLATE i sprawdź ustawienia osadzania czcionek.
-5. **Czy Aspose.Slides obsługuje zaszyfrowane pliki PPTX?**
-   - Tak, wczytaj zaszyfrowane prezentacje, podając hasło podczas inicjalizacji.
+**Czy mogę dostosować poziom zgodności plików PDF?**  
+Tak, użyj `pdf_options.compliance` aby ustawić różne standardy PDF, takie jak PDF/A-1b lub PDF 1.7.
+
+**Czy można konwertować wiele plików PPTX jednocześnie?**  
+Chociaż Aspose.Slides przetwarza jeden plik na raz, możesz przejść przez katalogi i zastosować ten kod do przetwarzania wsadowego.
+
+**Jak radzić sobie z dużymi prezentacjami bez problemów z pamięcią?**  
+Przetwarzaj slajdy w mniejszych partiach lub optymalizuj rozdzielczość obrazów przed konwersją.
+
+**Co zrobić, jeśli tekst w moim pliku PDF nie jest dobrej jakości?**  
+Zapewnij `text_compression` jest ustawiony na FLATE i sprawdź ustawienia osadzania czcionek.
+
+**Czy Aspose.Slides obsługuje zaszyfrowane pliki PPTX?**  
+Tak, wczytaj zaszyfrowane prezentacje, podając hasło podczas inicjalizacji.
 
 ## Zasoby
 

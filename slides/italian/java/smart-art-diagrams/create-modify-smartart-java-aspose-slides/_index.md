@@ -143,16 +143,21 @@ Ora hai acquisito le basi per creare, modificare e salvare elementi SmartArt nel
 **Prossimi passi:** Esplora le funzionalità aggiuntive di Aspose.Slides per migliorare ancora di più le tue presentazioni!
 
 ## Sezione FAQ
-1. **Posso aggiungere SmartArt a una nuova diapositiva?**
-   - Sì, puoi creare una nuova diapositiva e poi aggiungere SmartArt come mostrato sopra.
-2. **Quali sono i diversi tipi di layout disponibili per SmartArt?**
-   - Aspose.Slides offre vari layout come BasicBlockList, BasicProcess, ecc.
-3. **Come posso assicurarmi che il file della mia presentazione venga salvato correttamente?**
-   - Usa sempre `presentation.save(outputPath, SaveFormat.Pptx);` con un percorso e un formato validi.
-4. **Cosa devo fare se SmartArt non viene visualizzato nella mia diapositiva?**
-   - Ricontrolla le dimensioni e le posizioni; assicurati che rientrino nei limiti della diapositiva.
-5. **Come posso saperne di più sulle funzionalità di Aspose.Slides?**
-   - Visita il loro [documentazione ufficiale](https://reference.aspose.com/slides/java/) per guide ed esempi completi.
+
+**Posso aggiungere SmartArt a una nuova diapositiva?**  
+Sì, puoi creare una nuova diapositiva e poi aggiungere SmartArt come mostrato sopra.
+
+**Quali sono i diversi tipi di layout disponibili per SmartArt?**  
+Aspose.Slides offre vari layout come BasicBlockList, BasicProcess, ecc.
+
+**Come posso assicurarmi che il file della mia presentazione venga salvato correttamente?**  
+Usa sempre `presentation.save(outputPath, SaveFormat.Pptx);` con un percorso e un formato validi.
+
+**Cosa devo fare se SmartArt non viene visualizzato nella mia diapositiva?**  
+Ricontrolla le dimensioni e le posizioni; assicurati che rientrino nei limiti della diapositiva.
+
+**Come posso saperne di più sulle funzionalità di Aspose.Slides?**  
+Visita il loro [documentazione ufficiale](https://reference.aspose.com/slides/java/) per guide ed esempi completi.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

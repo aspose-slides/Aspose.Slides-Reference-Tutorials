@@ -164,17 +164,18 @@ Um die Leistung bei der Verwendung von Aspose.Slides zu optimieren, beachten Sie
 In dieser Anleitung haben Sie gelernt, wie Sie eine PowerPoint-Präsentation mit Aspose.Slides für .NET auf das A4-Format anpassen. Diese Automatisierung spart nicht nur Zeit, sondern sorgt auch für präzise Dokumentformatierung. Wenn Sie die Funktionen von Aspose.Slides genauer erkunden oder in andere Systeme integrieren möchten, lesen Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/net/).
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit unterschiedlichen Folienausrichtungen um?**
-   - Passen Sie die Logik zur Erfassung der Anfangsabmessungen an, um Ausrichtungsunterschiede zu berücksichtigen.
 
-2. **Kann ich die Größe von Präsentationen im Stapelmodus ändern?**
-   - Ja, iterieren Sie über mehrere Dateien innerhalb eines Verzeichnisses und wenden Sie die Größenänderungslogik an.
+**Wie gehe ich mit unterschiedlichen Folienausrichtungen um?**  
+Passen Sie die Logik zur Erfassung der Anfangsabmessungen an, um Ausrichtungsunterschiede zu berücksichtigen.
 
-3. **Was passiert, wenn sich Formen nach der Größenänderung überlappen?**
-   - Implementieren Sie zusätzliche Prüfungen, um die Positionen basierend auf Ihren Layoutanforderungen anzupassen.
+**Kann ich die Größe von Präsentationen im Stapelmodus ändern?**  
+Ja, iterieren Sie über mehrere Dateien innerhalb eines Verzeichnisses und wenden Sie die Größenänderungslogik an.
 
-4. **Ist Aspose.Slides für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für kommerzielle Anwendungen ist jedoch eine Lizenz erforderlich.
+**Was passiert, wenn sich Formen nach der Größenänderung überlappen?**  
+Implementieren Sie zusätzliche Prüfungen, um die Positionen basierend auf Ihren Layoutanforderungen anzupassen.
 
-5. **Wie integriere ich dies in andere Systeme?**
-   - Verwenden Sie die Interoperabilitätsfunktionen oder REST-APIs von .NET, um eine Verbindung mit externen Diensten herzustellen.
+**Ist Aspose.Slides für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für kommerzielle Anwendungen ist jedoch eine Lizenz erforderlich.
+
+**Wie integriere ich dies in andere Systeme?**  
+Verwenden Sie die Interoperabilitätsfunktionen oder REST-APIs von .NET, um eine Verbindung mit externen Diensten herzustellen.

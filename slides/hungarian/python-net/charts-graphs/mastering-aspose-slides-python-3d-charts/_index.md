@@ -199,5 +199,6 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és szabhat t
 Próbáld ki ezeket a megoldásokat a következő prezentációs projektedben, és tapasztald meg a dinamikus adatvizualizáció erejét!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.

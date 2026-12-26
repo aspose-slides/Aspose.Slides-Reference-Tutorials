@@ -135,16 +135,21 @@ srcPres.save("YOUR_OUTPUT_DIRECTORY" + "CloneShape_out.pptx", SaveFormat.Pptx);
 准备好付诸行动了吗？尝试在下一个项目中实施该解决方案，看看能节省多少时间！
 
 ## 常见问题解答部分
-1. **Aspose.Slides Java 用于什么？**
-   - 它是一个支持在 Java 应用程序中以编程方式操作 PowerPoint 文件的库。
-2. **我可以一次从多张幻灯片克隆形状吗？**
-   - 是的，循环播放幻灯片并将克隆逻辑应用于每个所需的形状。
-3. **我需要任何特定的软件来运行 Aspose.Slides 代码吗？**
-   - 您只需要一个使用 Maven 或 Gradle 设置的 Java 开发环境来管理依赖项。
-4. **如何确保克隆的形状定位正确？**
-   - 使用 x 和 y 参数 `addClone` 和 `insertClone` 方法仔细地根据需要定位它们。
-5. **Aspose.Slides Java 可以免费使用吗？**
-   - 它可以免费试用，但长期商业使用需要许可证。
+
+**Aspose.Slides Java 用于什么？**  
+它是一个支持在 Java 应用程序中以编程方式操作 PowerPoint 文件的库。
+
+**我可以一次从多张幻灯片克隆形状吗？**  
+是的，循环播放幻灯片并将克隆逻辑应用于每个所需的形状。
+
+**我需要任何特定的软件来运行 Aspose.Slides 代码吗？**  
+您只需要一个使用 Maven 或 Gradle 设置的 Java 开发环境来管理依赖项。
+
+**如何确保克隆的形状定位正确？**  
+使用 x 和 y 参数 `addClone` 和 `insertClone` 方法仔细地根据需要定位它们。
+
+**Aspose.Slides Java 可以免费使用吗？**  
+它可以免费试用，但长期商业使用需要许可证。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

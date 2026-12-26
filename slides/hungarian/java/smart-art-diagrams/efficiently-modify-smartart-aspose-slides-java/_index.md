@@ -173,20 +173,20 @@ Készen állsz arra, hogy ezeket a megoldásokat saját projektjeidben is megval
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Az Aspose.Slides for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és mentsenek PowerPoint-bemutatókat.
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Az Aspose.Slides for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és mentsenek PowerPoint-bemutatókat.
 
-2. **Hogyan azonosíthatom a SmartArt alakzatokat a diáin?**
-   - Iteráld végig a dia alakzatait a következővel: `slide.getShapes()` és ellenőrizd, hogy minden alakzat a következő egy példánya-e: `ISmartArt`.
+**Hogyan azonosíthatom a SmartArt alakzatokat a diáin?**  
+Iteráld végig a dia alakzatait a következővel: `slide.getShapes()` és ellenőrizd, hogy minden alakzat a következő egy példánya-e: `ISmartArt`.
 
-3. **Módosíthatom a SmartArt-csomópontok tulajdonságait, például a színt vagy a szöveget?**
-   - Igen, az Aspose.Slides metódusokat biztosít a SmartArt csomópontok különböző aspektusainak módosítására, beleértve a megjelenésüket és a tartalmukat is.
+**Módosíthatom a SmartArt-csomópontok tulajdonságait, például a színt vagy a szöveget?**  
+Igen, az Aspose.Slides metódusokat biztosít a SmartArt csomópontok különböző aspektusainak módosítására, beleértve a megjelenésüket és a tartalmukat is.
 
-4. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár helyes elérési útját adta meg, és hogy az alkalmazás rendelkezik írási jogosultsággal ehhez a helyhez.
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár helyes elérési útját adta meg, és hogy az alkalmazás rendelkezik írási jogosultsággal ehhez a helyhez.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk feldolgozásakor?**
-   - Ártalmatlanítsa `Presentation` objektumokat, amint már nincs rájuk szükség, és profilt készíthet a kódjából az esetleges hiányosságok megtalálása és kezelése érdekében.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk feldolgozásakor?**  
+Ártalmatlanítsa `Presentation` objektumokat, amint már nincs rájuk szükség, és profilt készíthet a kódjából az esetleges hiányosságok megtalálása és kezelése érdekében.
 
 ## Erőforrás
 

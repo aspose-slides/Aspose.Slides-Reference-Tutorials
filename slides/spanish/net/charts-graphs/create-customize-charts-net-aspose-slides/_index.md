@@ -165,16 +165,21 @@ Ya ha aprendido a crear y personalizar gráficos en presentaciones .NET con Aspo
 - Integre Aspose.Slides en aplicaciones .NET existentes para la generación automatizada de informes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de Aspose.Slides?**
-   - Se utiliza para crear, modificar y administrar presentaciones mediante programación en entornos .NET.
-2. **¿Puedo personalizar los tipos de gráficos usando Aspose.Slides?**
-   - Sí, puede agregar varios tipos de gráficos, incluidos gráficos de barras, de líneas, circulares, etc., con opciones de personalización disponibles.
-3. **¿Cómo manejo conjuntos de datos grandes en gráficos?**
-   - Optimice sus puntos de datos y considere resumirlos para obtener un mejor rendimiento.
-4. **¿Hay soporte para otros formatos de Microsoft Office?**
-   - Sí, Aspose.Slides admite la conversión entre diferentes formatos de Office, como PowerPoint a PDF.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - El [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Es un gran recurso para obtener apoyo y debates.
+
+**¿Cuál es el uso principal de Aspose.Slides?**  
+Se utiliza para crear, modificar y administrar presentaciones mediante programación en entornos .NET.
+
+**¿Puedo personalizar los tipos de gráficos usando Aspose.Slides?**  
+Sí, puede agregar varios tipos de gráficos, incluidos gráficos de barras, de líneas, circulares, etc., con opciones de personalización disponibles.
+
+**¿Cómo manejo conjuntos de datos grandes en gráficos?**  
+Optimice sus puntos de datos y considere resumirlos para obtener un mejor rendimiento.
+
+**¿Hay soporte para otros formatos de Microsoft Office?**  
+Sí, Aspose.Slides admite la conversión entre diferentes formatos de Office, como PowerPoint a PDF.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+El [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Es un gran recurso para obtener apoyo y debates.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

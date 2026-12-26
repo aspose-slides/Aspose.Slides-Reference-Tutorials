@@ -125,16 +125,20 @@ Cobalah menggabungkan slide tambahan atau integrasikan kode ini ke dalam skrip o
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menambahkan lebih banyak slide?**
-   - Menggunakan `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` untuk menambahkan slide baru.
-2. **Bisakah saya mengubah jenis bentuknya?**
-   - Ya, ganti `ShapeType.ELLIPSE` dengan tipe lain seperti `RECTANGLE`.
-3. **Bagaimana jika file presentasi saya tidak dapat disimpan?**
-   - Pastikan jalur direktori keluaran Anda benar dan memiliki izin menulis.
-4. **Bagaimana cara menyesuaikan warna isi lebih lanjut?**
-   - Mengeksplorasi `drawing.Color.FromArgb()` untuk membuat warna khusus.
-5. **Apakah Aspose.Slides gratis untuk semua fiturnya?**
-   - Versi uji coba menawarkan fungsionalitas terbatas; pembelian lisensi membuka kemampuan penuh.
+**Bagaimana cara menambahkan lebih banyak slide?**  
+Menggunakan `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` untuk menambahkan slide baru.
+
+**Bisakah saya mengubah jenis bentuknya?**  
+Ya, ganti `ShapeType.ELLIPSE` dengan tipe lain seperti `RECTANGLE`.
+
+**Bagaimana jika file presentasi saya tidak dapat disimpan?**  
+Pastikan jalur direktori keluaran Anda benar dan memiliki izin menulis.
+
+**Bagaimana cara menyesuaikan warna isi lebih lanjut?**  
+Mengeksplorasi `drawing.Color.FromArgb()` untuk membuat warna khusus.
+
+**Apakah Aspose.Slides gratis untuk semua fiturnya?**  
+Versi uji coba menawarkan fungsionalitas terbatas; pembelian lisensi membuka kemampuan penuh.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

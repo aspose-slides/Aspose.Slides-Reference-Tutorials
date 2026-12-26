@@ -128,16 +128,21 @@ Consider exploring additional features of Aspose.Slides such as adding watermark
 **Call-to-Action**: Experiment by converting your presentations today!
 
 ## FAQ Section
-1. **Can I convert PPT files without notes?**
-   - Yes, simply skip the `NotesCommentsLayoutingOptions` configuration.
-2. **What are the limitations of a free trial license?**
-   - The trial typically includes watermarks and restricts file size or number.
-3. **How can I improve conversion speed?**
-   - Process fewer slides at once and optimize your machine’s resources during execution.
-4. **Is Aspose.Slides compatible with other Python libraries for presentation processing?**
-   - Yes, it works well alongside libraries like Pillow for image manipulation.
-5. **What should I do if the TIFF file size is too large?**
-   - Consider compressing images or reducing slide resolution before conversion.
+
+**Can I convert PPT files without notes?**  
+Yes, simply skip the `NotesCommentsLayoutingOptions` configuration.
+
+**What are the limitations of a free trial license?**  
+The trial typically includes watermarks and restricts file size or number.
+
+**How can I improve conversion speed?**  
+Process fewer slides at once and optimize your machine’s resources during execution.
+
+**Is Aspose.Slides compatible with other Python libraries for presentation processing?**  
+Yes, it works well alongside libraries like Pillow for image manipulation.
+
+**What should I do if the TIFF file size is too large?**  
+Consider compressing images or reducing slide resolution before conversion.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

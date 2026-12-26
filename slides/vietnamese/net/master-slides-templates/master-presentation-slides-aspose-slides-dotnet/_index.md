@@ -160,16 +160,21 @@ Bây giờ bạn đã có kiến thức để tạo slide thuyết trình chuyê
 Tiếp theo là gì? Hãy thử mở rộng chức năng này bằng cách thêm các bố cục slide phức tạp hơn hoặc tích hợp thông tin đầu vào của người dùng để tạo nội dung động.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập tin trình bày lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ đối tượng để tối ưu hóa hiệu suất.
-2. **Tôi có thể tùy chỉnh thêm giao diện cho slide của mình không?**
-   - Có, hãy khám phá các tùy chọn định dạng bổ sung trong tài liệu của Aspose.Slides.
-3. **Có thể xuất bản bài thuyết trình sang các định dạng khác không?**
-   - Chắc chắn rồi! Hãy xem [Tùy chọn xuất Aspose.Slides](https://reference.aspose.com/slides/net/).
-4. **Tôi có thể tìm thêm ví dụ và hướng dẫn ở đâu?**
-   - Truy cập tài liệu Aspose tại [Tài liệu](https://reference.aspose.com/slides/net/).
-5. **Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo thư mục tài liệu của bạn được thiết lập đúng cách và có thể ghi được.
+
+**Làm thế nào để xử lý các tập tin trình bày lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ đối tượng để tối ưu hóa hiệu suất.
+
+**Tôi có thể tùy chỉnh thêm giao diện cho slide của mình không?**  
+Có, hãy khám phá các tùy chọn định dạng bổ sung trong tài liệu của Aspose.Slides.
+
+**Có thể xuất bản bài thuyết trình sang các định dạng khác không?**  
+Chắc chắn rồi! Hãy xem [Tùy chọn xuất Aspose.Slides](https://reference.aspose.com/slides/net/).
+
+**Tôi có thể tìm thêm ví dụ và hướng dẫn ở đâu?**  
+Truy cập tài liệu Aspose tại [Tài liệu](https://reference.aspose.com/slides/net/).
+
+**Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**  
+Đảm bảo thư mục tài liệu của bạn được thiết lập đúng cách và có thể ghi được.
 
 ## Tài nguyên
 - **[Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)**

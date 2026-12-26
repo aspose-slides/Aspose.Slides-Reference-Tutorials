@@ -152,16 +152,21 @@ We've explored how to remove a slide using its reference with Aspose.Slides for 
 Next steps include exploring more advanced features of Aspose.Slides or integrating this solution into larger projects. Try implementing this in your own applications, and discover how it can improve efficiency!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A comprehensive library for managing presentations programmatically.
-2. **How do I handle exceptions when removing slides?**
-   - Use try-catch-finally blocks to manage resources effectively.
-3. **Can I remove multiple slides at once?**
-   - Yes, iterate through the slide collection and remove as needed.
-4. **Is Aspose.Slides free to use?**
-   - It offers a free trial for evaluation purposes; licenses are available for purchase.
-5. **What formats does Aspose.Slides support?**
-   - Supports PPT, PPTX, PDF, and more, making it versatile for various applications.
+
+**What is Aspose.Slides for Java?**  
+A comprehensive library for managing presentations programmatically.
+
+**How do I handle exceptions when removing slides?**  
+Use try-catch-finally blocks to manage resources effectively.
+
+**Can I remove multiple slides at once?**  
+Yes, iterate through the slide collection and remove as needed.
+
+**Is Aspose.Slides free to use?**  
+It offers a free trial for evaluation purposes; licenses are available for purchase.
+
+**What formats does Aspose.Slides support?**  
+Supports PPT, PPTX, PDF, and more, making it versatile for various applications.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

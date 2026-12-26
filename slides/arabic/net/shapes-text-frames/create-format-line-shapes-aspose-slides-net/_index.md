@@ -160,9 +160,12 @@ using (Presentation pres = new Presentation())
 قد تشمل الخطوات التالية استكشاف أنواع أخرى من الأشكال أو دمج إنشاء العروض التقديمية في تطبيقاتك الحالية. جرّب تطبيق هذه التقنيات في مشروعك القادم!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Slides لـ .NET؟**
-   Aspose.Slides for .NET هي مكتبة تسمح للمطورين بالتعامل مع عروض PowerPoint التقديمية برمجيًا.
-2. **كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**
-   قم بتثبيته عبر NuGet أو Package Manager Console أو .NET CLI كما هو موضح في قسم الإعداد.
-3. **هل يمكنني استخدام Aspose.Slides مع لغات برمجة أخرى؟**
-   نعم، تقدم Aspose مكتبات مماثلة للغات Java وC++ والمزيد.
+
+**ما هو Aspose.Slides لـ .NET؟**  
+Aspose.Slides for .NET هي مكتبة تسمح للمطورين بالتعامل مع عروض PowerPoint التقديمية برمجيًا.
+
+**كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**  
+قم بتثبيته عبر NuGet أو Package Manager Console أو .NET CLI كما هو موضح في قسم الإعداد.
+
+**هل يمكنني استخدام Aspose.Slides مع لغات برمجة أخرى؟**  
+نعم، تقدم Aspose مكتبات مماثلة للغات Java وC++ والمزيد.

@@ -279,22 +279,20 @@ Aspose.Slides Java は、Microsoft Office を使用せずにプログラムか�
 **4. How do I customize chart styles using Aspose.Slides?**  
 `IChart` オブジェクトの `ChartData` と `ChartFormat` プロパティを直接操作して、色、フォント、線スタイル、マーカー形状などを変更できます。
 
-## よくある質問
+**Can I create other chart types besides Area charts?**  
+Absolutely. Aspose.Slides supports **50+ chart types**, including Column, Bar, Line, Pie, Radar, and Waterfall.
 
-**Q: Can I create other chart types besides Area charts?**  
-A: Absolutely. Aspose.Slides supports **50+ chart types**, including Column, Bar, Line, Pie, Radar, and Waterfall.
+**Is it possible to bind chart data directly from a database?**  
+Yes. Retrieve data via JDBC or JPA, then populate the chart series programmatically using the `ChartData` API.
 
-**Q: Is it possible to bind chart data directly from a database?**  
-A: Yes. Retrieve data via JDBC or JPA, then populate the chart series programmatically using the `ChartData` API.
+**What Java versions are supported?**  
+Aspose.Slides for Java works with **JDK 8** and newer; the examples target **JDK 16** for optimal performance.
 
-**Q: What Java versions are supported?**  
-A: Aspose.Slides for Java works with **JDK 8** and newer; the examples target **JDK 16** for optimal performance.
+**How can I ensure the generated PPTX works on older PowerPoint versions?**  
+Save using `SaveFormat.Ppt` for legacy compatibility, or stick with `SaveFormat.Pptx` for modern Office suites.
 
-**Q: How can I ensure the generated PPTX works on older PowerPoint versions?**  
-A: Save using `SaveFormat.Ppt` for legacy compatibility, or stick with `SaveFormat.Pptx` for modern Office suites.
-
-**Q: Does Aspose.Slides handle localization of chart labels?**  
-A: Yes. You can set the chart’s locale or manually provide translated strings for titles, axis labels, and data point legends.
+**Does Aspose.Slides handle localization of chart labels?**  
+Yes. You can set the chart’s locale or manually provide translated strings for titles, axis labels, and data point legends.
 
 ## 結論
 

@@ -148,16 +148,20 @@ System.out.println("Title : " + documentProperties.getTitle());
 
 ## 常見問題部分
 
-1. **我也可以存取自訂屬性嗎？**
-   - 是的， `IDocumentProperties` 也支援檢索和設定自訂屬性。
-2. **如果我的簡報文件被加密了怎麼辦？**
-   - 使用以下方式載入簡報時，您需要提供密碼 `Presentation.load(...)` 帶有接受密碼的過載。
-3. **是否支援其他 Microsoft Office 格式？**
-   - Aspose.Slides 支援多種格式，包括 PPT、PPTX 和 ODP。
-4. **如何處理 Aspose.Slides 操作中的異常？**
-   - 使用 try-catch 區塊來管理潛在的 `IOException` 或自訂 Aspose 異常。
-5. **我可以在雲端平台上使用 Aspose.Slides 嗎？**
-   - 是的，考慮使用 [Aspose Cloud API](https://products.aspose.cloud/slides/family/) 用於基於雲端的應用程式。
+**我也可以存取自訂屬性嗎？**  
+是的， `IDocumentProperties` 也支援檢索和設定自訂屬性。
+
+**如果我的簡報文件被加密了怎麼辦？**  
+使用以下方式載入簡報時，您需要提供密碼 `Presentation.load(...)` 帶有接受密碼的過載。
+
+**是否支援其他 Microsoft Office 格式？**  
+Aspose.Slides 支援多種格式，包括 PPT、PPTX 和 ODP。
+
+**如何處理 Aspose.Slides 操作中的異常？**  
+使用 try-catch 區塊來管理潛在的 `IOException` 或自訂 Aspose 異常。
+
+**我可以在雲端平台上使用 Aspose.Slides 嗎？**  
+是的，考慮使用 [Aspose Cloud API](https://products.aspose.cloud/slides/family/) 用於基於雲端的應用程式。
 
 ## 資源
 

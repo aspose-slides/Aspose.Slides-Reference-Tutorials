@@ -135,16 +135,21 @@ Abordamos os fundamentos da criação e manipulação de gráficos SmartArt usan
 Experimente diferentes layouts e manipulações de nós para descobrir usos mais criativos para o SmartArt em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca abrangente para gerenciar arquivos do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, através de uma licença de teste, mas há limitações em comparação à versão completa.
-3. **Como adiciono nós ao SmartArt?**
-   - Use o `AddNode` método em um objeto SmartArt existente.
-4. **É possível verificar se um nó está oculto no SmartArt?**
-   - Sim, acessando o `IsHidden` propriedade de um nó SmartArt.
-5. **Quais são alguns casos de uso do Aspose.Slides?**
-   - Automatizando a criação de apresentações, aprimorando recursos visuais de relatórios e muito mais.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca abrangente para gerenciar arquivos do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, através de uma licença de teste, mas há limitações em comparação à versão completa.
+
+**Como adiciono nós ao SmartArt?**  
+Use o `AddNode` método em um objeto SmartArt existente.
+
+**É possível verificar se um nó está oculto no SmartArt?**  
+Sim, acessando o `IsHidden` propriedade de um nó SmartArt.
+
+**Quais são alguns casos de uso do Aspose.Slides?**  
+Automatizando a criação de apresentações, aprimorando recursos visuais de relatórios e muito mais.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

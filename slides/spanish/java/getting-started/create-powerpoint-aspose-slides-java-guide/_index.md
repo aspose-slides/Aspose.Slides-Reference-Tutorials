@@ -163,16 +163,20 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere sumergirs
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo empiezo a utilizar Aspose.Slides para Java?**
-   - Instale la biblioteca a través de Maven/Gradle o descárguela directamente desde [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/java/).
-2. **¿Puedo agregar otras formas además de rectángulos?**
-   - Sí, Aspose.Slides admite varios tipos de formas, como círculos y líneas.
-3. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de que la ruta de salida sea correcta y accesible. Compruebe si hay excepciones durante el proceso. `save` llamada al método.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice el uso de la memoria eliminando objetos que no utilice y administrando los recursos con cuidado.
-5. **¿Existen costos de licencia para Aspose.Slides?**
-   - Hay una prueba gratuita disponible, pero se debe comprar o adquirir temporalmente una licencia para continuar con el uso de producción.
+**¿Cómo empiezo a utilizar Aspose.Slides para Java?**  
+Instale la biblioteca a través de Maven/Gradle o descárguela directamente desde [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/java/).
+
+**¿Puedo agregar otras formas además de rectángulos?**  
+Sí, Aspose.Slides admite varios tipos de formas, como círculos y líneas.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de que la ruta de salida sea correcta y accesible. Compruebe si hay excepciones durante el proceso. `save` llamada al método.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice el uso de la memoria eliminando objetos que no utilice y administrando los recursos con cuidado.
+
+**¿Existen costos de licencia para Aspose.Slides?**  
+Hay una prueba gratuita disponible, pero se debe comprar o adquirir temporalmente una licencia para continuar con el uso de producción.
 
 ## Recursos
 

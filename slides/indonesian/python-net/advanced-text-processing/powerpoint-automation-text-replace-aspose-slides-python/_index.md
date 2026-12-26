@@ -142,20 +142,20 @@ Jelajahi lebih jauh fungsi Aspose.Slides, seperti menambahkan elemen multimedia 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
 
-2. **Dapatkah saya menggunakan lisensi uji coba gratis untuk tujuan komersial?**
-   - Uji coba gratis ini untuk pengujian; Anda perlu membeli lisensi untuk penggunaan komersial.
+**Dapatkah saya menggunakan lisensi uji coba gratis untuk tujuan komersial?**  
+Uji coba gratis ini untuk pengujian; Anda perlu membeli lisensi untuk penggunaan komersial.
 
-3. **Bagaimana jika teksnya tidak diganti dengan benar?**
-   - Pastikan string pencarian sama persis, termasuk pengaturan huruf besar/kecil dan spasi.
+**Bagaimana jika teksnya tidak diganti dengan benar?**  
+Pastikan string pencarian sama persis, termasuk pengaturan huruf besar/kecil dan spasi.
 
-4. **Bagaimana cara mengubah gaya font lebih lanjut?**
-   - Jelajahi atribut lainnya dari `PortionFormat` menyukai `font_bold`Bahasa Indonesia: `underline_style`.
+**Bagaimana cara mengubah gaya font lebih lanjut?**  
+Jelajahi atribut lainnya dari `PortionFormat` menyukai `font_bold`Bahasa Indonesia: `underline_style`.
 
-5. **Di mana saya dapat menemukan dokumentasi lengkap untuk Aspose.Slides?**
-   - Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan dokumentasi lengkap untuk Aspose.Slides?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

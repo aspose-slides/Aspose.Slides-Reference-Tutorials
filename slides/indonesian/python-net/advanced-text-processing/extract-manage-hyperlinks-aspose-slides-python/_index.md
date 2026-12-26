@@ -145,16 +145,20 @@ Kami mendorong Anda untuk bereksperimen dengan teknik ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk memanipulasi berkas PowerPoint secara terprogram.
-2. **Bagaimana cara menangani tautan rusak menggunakan Aspose.Slides?**
-   - Ekstrak URL saat ini dan asli untuk mengidentifikasi perbedaan.
-3. **Bisakah saya mengekstrak hyperlink dari semua slide sekaligus?**
-   - Ya, ulangi setiap slide dan bentuk sesuai kebutuhan.
-4. **Apakah mungkin untuk memperbarui tautan secara terprogram?**
-   - Tentu saja, gunakan metode API Aspose.Slides untuk memperbarui properti hyperlink.
-5. **Apa yang harus saya lakukan jika berkas lisensi saya hilang?**
-   - Anda masih dapat mencoba fitur-fitur dalam mode uji coba, tetapi beberapa batasan mungkin berlaku.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk memanipulasi berkas PowerPoint secara terprogram.
+
+**Bagaimana cara menangani tautan rusak menggunakan Aspose.Slides?**  
+Ekstrak URL saat ini dan asli untuk mengidentifikasi perbedaan.
+
+**Bisakah saya mengekstrak hyperlink dari semua slide sekaligus?**  
+Ya, ulangi setiap slide dan bentuk sesuai kebutuhan.
+
+**Apakah mungkin untuk memperbarui tautan secara terprogram?**  
+Tentu saja, gunakan metode API Aspose.Slides untuk memperbarui properti hyperlink.
+
+**Apa yang harus saya lakukan jika berkas lisensi saya hilang?**  
+Anda masih dapat mencoba fitur-fitur dalam mode uji coba, tetapi beberapa batasan mungkin berlaku.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

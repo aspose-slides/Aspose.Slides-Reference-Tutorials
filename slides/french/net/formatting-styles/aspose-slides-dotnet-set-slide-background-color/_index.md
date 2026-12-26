@@ -132,16 +132,21 @@ Dans ce tutoriel, nous avons expliqué comment définir l'arrière-plan des diap
 Découvrez d'autres fonctionnalités d'Aspose.Slides, comme l'ajout d'animations ou l'intégration d'éléments multimédias à vos diapositives. Testez différentes couleurs d'arrière-plan pour trouver celle qui convient le mieux à votre public.
 
 ## Section FAQ
-1. **Quel est le but de définir la couleur d'arrière-plan d'une diapositive ?**
-   - Il améliore l’attrait visuel et peut transmettre des thèmes ou des émotions spécifiques.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour tester ses fonctionnalités.
-3. **Comment puis-je changer la couleur d'arrière-plan en autre chose que le bleu ?**
-   - Remplacez simplement `System.Drawing.Color.Blue` avec la couleur souhaitée.
-4. **Est-il possible de définir des arrière-plans dégradés au lieu de couleurs unies ?**
-   - Oui, Aspose.Slides prend en charge différents types de remplissage, y compris les dégradés.
-5. **Que faire si mes chemins de répertoire sont incorrects ?**
-   - Assurez-vous que les répertoires spécifiés existent ou créez-les avant d'enregistrer les fichiers.
+
+**Quel est le but de définir la couleur d'arrière-plan d'une diapositive ?**  
+Il améliore l’attrait visuel et peut transmettre des thèmes ou des émotions spécifiques.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit pour tester ses fonctionnalités.
+
+**Comment puis-je changer la couleur d'arrière-plan en autre chose que le bleu ?**  
+Remplacez simplement `System.Drawing.Color.Blue` avec la couleur souhaitée.
+
+**Est-il possible de définir des arrière-plans dégradés au lieu de couleurs unies ?**  
+Oui, Aspose.Slides prend en charge différents types de remplissage, y compris les dégradés.
+
+**Que faire si mes chemins de répertoire sont incorrects ?**  
+Assurez-vous que les répertoires spécifiés existent ou créez-les avant d'enregistrer les fichiers.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

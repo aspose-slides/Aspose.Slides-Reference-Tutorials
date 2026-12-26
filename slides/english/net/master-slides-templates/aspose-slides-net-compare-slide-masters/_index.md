@@ -142,20 +142,20 @@ Experiment with additional features provided by Aspose.Slides like merging prese
 
 ## FAQ Section
 
-1. **Can I compare slide layouts as well?**
-   - Yes, you can extend this approach to compare slide layouts by iterating over `presentation.Slides` instead of `Masters`.
+**Can I compare slide layouts as well?**  
+Yes, you can extend this approach to compare slide layouts by iterating over `presentation.Slides` instead of `Masters`.
 
-2. **What if my presentations are password-protected?**
-   - Use the `LoadOptions` parameter in the `Presentation` constructor to provide a password.
+**What if my presentations are password-protected?**  
+Use the `LoadOptions` parameter in the `Presentation` constructor to provide a password.
 
-3. **How do I handle differences in slide masters?**
-   - Consider generating a detailed report highlighting the differences for manual review.
+**How do I handle differences in slide masters?**  
+Consider generating a detailed report highlighting the differences for manual review.
 
-4. **Is Aspose.Slides free to use?**
-   - A trial version is available, but you’ll need a license for full functionality.
+**Is Aspose.Slides free to use?**  
+A trial version is available, but you’ll need a license for full functionality.
 
-5. **Can this code be adapted for web applications?**
-   - Absolutely! This logic can be integrated into ASP.NET or other .NET-based web frameworks.
+**Can this code be adapted for web applications?**  
+Absolutely! This logic can be integrated into ASP.NET or other .NET-based web frameworks.
 
 ## Resources
 

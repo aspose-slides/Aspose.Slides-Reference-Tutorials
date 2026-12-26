@@ -173,5 +173,6 @@ In deze tutorial hebben we onderzocht hoe Aspose.Slides voor Python het beheer v
 Experimenteer met andere functies van Aspose.Slides om je presentaties verder te personaliseren. Overweeg om Aspose.Slides te integreren in je bestaande workflows of projecten voor een meer geautomatiseerd en efficiënt presentatiebeheer.
 
 ## FAQ-sectie (H2)
-1. **Hoe stel ik een aangepaste voettekst in?**
-   - Gebruik de `set_footer_and_child_footers_text` met de gewenste tekst als parameter.
+
+**Hoe stel ik een aangepaste voettekst in?**  
+Gebruik de `set_footer_and_child_footers_text` met de gewenste tekst als parameter.

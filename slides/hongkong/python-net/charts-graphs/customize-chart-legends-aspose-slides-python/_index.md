@@ -115,16 +115,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 下一步包括探索其他 Aspose.Slides 功能或深入了解 Python 的資料視覺化功能。嘗試在您的下一個專案中實施這些技術！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 它是一個允許使用 Python 以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以在多種圖表類型上使用它嗎？**
-   - 是的，客製化技術適用於 Aspose.Slides 中可用的各種圖表類型。
-4. **如果我的圖例自訂顯示不正確怎麼辦？**
-   - 仔細檢查您的分數計算並確保沒有參數超出圖表尺寸。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以取得詳細指南和 API 參考。
+
+**什麼是 Aspose.Slides for Python？**  
+它是一個允許使用 Python 以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以在多種圖表類型上使用它嗎？**  
+是的，客製化技術適用於 Aspose.Slides 中可用的各種圖表類型。
+
+**如果我的圖例自訂顯示不正確怎麼辦？**  
+仔細檢查您的分數計算並確保沒有參數超出圖表尺寸。
+
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - **文件**： [Aspose.Slides Python參考](https://reference.aspose.com/slides/python-net/)

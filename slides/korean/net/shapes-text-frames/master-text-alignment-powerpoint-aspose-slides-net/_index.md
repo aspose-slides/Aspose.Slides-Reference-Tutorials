@@ -149,20 +149,21 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 프로젝트에 이 기능을 구현할 준비가 되셨나요? 아래 자료를 살펴보고 오늘부터 텍스트 정렬을 실험해 보세요!
 
 ## FAQ 섹션
-1. **텍스트를 수평 및 수직으로 가운데 정렬하려면 어떻게 해야 하나요?**
-   사용 `TextAnchorType.Center` 수평 중심 및 `TextVerticalType.Vertical270` 수직 위치 지정용.
 
-2. **Aspose.Slides로 기존 프레젠테이션을 조작할 수 있나요?**
-   네, 기존 프레젠테이션을 로드하여 필요에 따라 수정할 수 있습니다.
+**텍스트를 수평 및 수직으로 가운데 정렬하려면 어떻게 해야 하나요?**  
+사용 `TextAnchorType.Center` 수평 중심 및 `TextVerticalType.Vertical270` 수직 위치 지정용.
 
-3. **PowerPoint 기본 조작에 비해 Aspose.Slides를 사용하는 주요 이점은 무엇입니까?**
-   Aspose.Slides는 프로그래밍 방식의 제어를 제공하여 반복적인 작업을 자동화하고 다른 시스템과 통합하는 것을 더 쉽게 해줍니다.
+**Aspose.Slides로 기존 프레젠테이션을 조작할 수 있나요?**  
+네, 기존 프레젠테이션을 로드하여 필요에 따라 수정할 수 있습니다.
 
-4. **Aspose.Slides의 텍스트 정렬 방법 사이에 성능 차이가 있나요?**
-   라이브러리 내에서 텍스트 정렬이 최적화되어 있지만, 효율성을 보장하기 위해 항상 특정 사용 사례를 테스트하세요.
+**PowerPoint 기본 조작에 비해 Aspose.Slides를 사용하는 주요 이점은 무엇입니까?**  
+Aspose.Slides는 프로그래밍 방식의 제어를 제공하여 반복적인 작업을 자동화하고 다른 시스템과 통합하는 것을 더 쉽게 해줍니다.
 
-5. **Aspose.Slides를 사용하여 텍스트를 원하는 각도로 회전할 수 있나요?**
-   예, `TextVerticalType` 수직 정렬을 위한 Vertical270을 포함하여 다양한 회전 각도를 지원합니다.
+**Aspose.Slides의 텍스트 정렬 방법 사이에 성능 차이가 있나요?**  
+라이브러리 내에서 텍스트 정렬이 최적화되어 있지만, 효율성을 보장하기 위해 항상 특정 사용 사례를 테스트하세요.
+
+**Aspose.Slides를 사용하여 텍스트를 원하는 각도로 회전할 수 있나요?**  
+예, `TextVerticalType` 수직 정렬을 위한 Vertical270을 포함하여 다양한 회전 각도를 지원합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/)

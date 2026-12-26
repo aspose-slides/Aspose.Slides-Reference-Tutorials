@@ -94,16 +94,22 @@ Mengikuti praktik terbaik akan membantu mempertahankan kinerja optimal saat beke
 Dalam tutorial ini, kami telah membahas cara memutar judul sumbu grafik menggunakan Aspose.Slides untuk Java. Fitur ini dapat meningkatkan dampak visual presentasi PowerPoint Anda secara signifikan. Untuk terus menjelajahi lebih banyak fitur, lihat [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai jenis dan konfigurasi bagan untuk menemukan cara baru dalam menyempurnakan presentasi Anda.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka untuk membuat, memodifikasi, dan mengonversi file PowerPoint dalam aplikasi Java.
-2. **Bagaimana cara memutar elemen lain selain judul sumbu?**
-   - Gunakan metode format blok teks yang serupa pada objek slide yang berbeda.
-3. **Bisakah fungsi ini digunakan dengan versi Aspose.Slides yang lebih lama?**
-   - Jika memungkinkan, periksa dokumentasi untuk fitur dan kompatibilitas khusus versi.
-4. **Bagaimana jika bagan saya tidak ditampilkan setelah disimpan?**
-   - Pastikan semua sumber daya dikelola dengan baik dan disimpan dalam blok coba-akhirnya.
-5. **Bagaimana cara memutar judul sumbu horizontal?**
-   - Terapkan metode serupa pada `HorizontalAxis` objek bagan Anda.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka untuk membuat, memodifikasi, dan mengonversi file PowerPoint dalam aplikasi Java.
+
+**Bagaimana cara memutar elemen lain selain judul sumbu?**  
+Gunakan metode format blok teks yang serupa pada objek slide yang berbeda.
+
+**Bisakah fungsi ini digunakan dengan versi Aspose.Slides yang lebih lama?**  
+Jika memungkinkan, periksa dokumentasi untuk fitur dan kompatibilitas khusus versi.
+
+**Bagaimana jika bagan saya tidak ditampilkan setelah disimpan?**  
+Pastikan semua sumber daya dikelola dengan baik dan disimpan dalam blok coba-akhirnya.
+
+**Bagaimana cara memutar judul sumbu horizontal?**  
+Terapkan metode serupa pada `HorizontalAxis` objek bagan Anda.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)

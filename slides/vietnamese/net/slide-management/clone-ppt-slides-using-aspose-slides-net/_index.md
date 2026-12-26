@@ -134,16 +134,21 @@ Sau đây là một số tình huống thực tế mà việc sao chép slide c�
 Sao chép slide bằng Aspose.Slides cho .NET là một kỹ thuật mạnh mẽ giúp nâng cao năng suất của bạn. Bằng cách làm theo hướng dẫn này, bạn có thể tích hợp liền mạch chức năng này vào các dự án của mình và khám phá thêm các tính năng khác do Aspose.Slides cung cấp. Sẵn sàng bắt đầu sao chép? Triển khai các bước này trong dự án thuyết trình tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**
-   - Cần có môi trường phát triển .NET tương thích.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng và xem xét xử lý các slide theo từng đợt.
-3. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   - Có, lặp lại qua bộ sưu tập slide để sao chép nhiều slide.
-4. **Tôi phải làm sao nếu slide đã sao chép của tôi cần được tùy chỉnh?**
-   - Chỉnh sửa slide sau khi sao chép bằng các tính năng API phong phú của Aspose.Slides.
-5. **Có hỗ trợ nhiều định dạng trình bày khác nhau không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng, bao gồm PPTX và PDF.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Cần có môi trường phát triển .NET tương thích.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng và xem xét xử lý các slide theo từng đợt.
+
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, lặp lại qua bộ sưu tập slide để sao chép nhiều slide.
+
+**Tôi phải làm sao nếu slide đã sao chép của tôi cần được tùy chỉnh?**  
+Chỉnh sửa slide sau khi sao chép bằng các tính năng API phong phú của Aspose.Slides.
+
+**Có hỗ trợ nhiều định dạng trình bày khác nhau không?**  
+Aspose.Slides hỗ trợ nhiều định dạng, bao gồm PPTX và PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

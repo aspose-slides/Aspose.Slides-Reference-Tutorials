@@ -155,16 +155,20 @@ Próbáld meg alkalmazni ezeket a technikákat a projektjeidben!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez Python használatával.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Alkalmazhatok színátmeneteket más alakzatokra?**
-   - Igen, a színátmenetes kitöltések alkalmazhatók az Aspose.Slides által támogatott különféle alakzatokra.
-4. **Milyen alternatívái vannak a prezentációk készítésének Pythonban?**
-   - Más könyvtárak közé tartozik `python-pptx` és `pptx`.
-5. **Hogyan kezeljem a színátmenetes kitöltések hibáit?**
-   - Ellenőrizd a hibaüzeneteket, győződj meg a paraméterek helyességéről, és ellenőrizd az Aspose.Slides telepítését.
+**Mi az Aspose.Slides?**  
+Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez Python használatával.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Alkalmazhatok színátmeneteket más alakzatokra?**  
+Igen, a színátmenetes kitöltések alkalmazhatók az Aspose.Slides által támogatott különféle alakzatokra.
+
+**Milyen alternatívái vannak a prezentációk készítésének Pythonban?**  
+Más könyvtárak közé tartozik `python-pptx` és `pptx`.
+
+**Hogyan kezeljem a színátmenetes kitöltések hibáit?**  
+Ellenőrizd a hibaüzeneteket, győződj meg a paraméterek helyességéről, és ellenőrizd az Aspose.Slides telepítését.
 
 ## Erőforrás
 

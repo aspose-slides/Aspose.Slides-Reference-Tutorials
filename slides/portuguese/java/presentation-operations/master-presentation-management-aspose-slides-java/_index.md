@@ -150,16 +150,21 @@ Ao dominar esses recursos, você pode aprimorar seus aplicativos Java com podero
 - Explore outros produtos Aspose que complementam as necessidades do seu negócio.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize o uso da memória descartando `Presentation` objetos prontamente e processamento de slides em lotes.
-2. **Posso usar o Aspose.Slides com aplicativos web Java?**
-   - Sim, é totalmente compatível com ambientes web. Certifique-se de que seu servidor tenha recursos suficientes para processar arquivos de apresentação.
-3. **Quais são as limitações da versão de teste gratuita?**
-   - O teste gratuito normalmente inclui marca d'água e um número limitado de operações por documento.
-4. **Como atualizar miniaturas de forma eficiente?**
-   - Usar `setRefreshThumbnail(true)` somente quando necessário, pois atualizar miniaturas pode exigir muitos recursos.
-5. **Existem métodos alternativos para limpar slides além de remover formas?**
-   - Embora limpar formas seja simples, você também pode substituir ou modificar elementos individuais programaticamente para obter um controle mais granular.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize o uso da memória descartando `Presentation` objetos prontamente e processamento de slides em lotes.
+
+**Posso usar o Aspose.Slides com aplicativos web Java?**  
+Sim, é totalmente compatível com ambientes web. Certifique-se de que seu servidor tenha recursos suficientes para processar arquivos de apresentação.
+
+**Quais são as limitações da versão de teste gratuita?**  
+O teste gratuito normalmente inclui marca d'água e um número limitado de operações por documento.
+
+**Como atualizar miniaturas de forma eficiente?**  
+Usar `setRefreshThumbnail(true)` somente quando necessário, pois atualizar miniaturas pode exigir muitos recursos.
+
+**Existem métodos alternativos para limpar slides além de remover formas?**  
+Embora limpar formas seja simples, você também pode substituir ou modificar elementos individuais programaticamente para obter um controle mais granular.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

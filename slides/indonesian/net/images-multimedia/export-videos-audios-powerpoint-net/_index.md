@@ -181,9 +181,11 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekstrak video dan 
 Siap untuk mulai mengekstrak media dari presentasi PowerPoint? Cobalah menerapkan solusinya hari ini dan lihat bagaimana solusi tersebut mengubah alur kerja Anda!
 
 ## Bagian FAQ
-1. **Apa keuntungan menggunakan Aspose.Slides .NET untuk ekstraksi media?**
-   - Penggunaan memori yang efisien.
-   - Penanganan file presentasi besar secara lancar.
-   - API yang kuat dengan dokumentasi yang luas.
-2. **Bisakah saya mengekstrak jenis media lain dari presentasi?**
-   - Saat ini, tutorial ini berfokus pada video dan audio. Namun, Aspose.Slides mendukung ekstraksi berbagai jenis media.
+
+**Apa keuntungan menggunakan Aspose.Slides .NET untuk ekstraksi media?**  
+Penggunaan memori yang efisien.
+- Penanganan file presentasi besar secara lancar.
+- API yang kuat dengan dokumentasi yang luas.
+
+**Bisakah saya mengekstrak jenis media lain dari presentasi?**  
+Saat ini, tutorial ini berfokus pada video dan audio. Namun, Aspose.Slides mendukung ekstraksi berbagai jenis media.

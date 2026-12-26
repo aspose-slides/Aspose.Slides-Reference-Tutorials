@@ -140,16 +140,21 @@ presentation.Save(dataDir, SaveFormat.Pptx);
 下一步是什麼？探索 Aspose.Slides 的其他功能或考慮將此功能整合到您現有的應用程式中。
 
 ## 常見問題部分
-1. **我可以一次更改多個 SmartArt 節點中的文字嗎？**
-   - 是的，迭代 `smart.Nodes` 根據需要修改每個節點。
-2. **支援哪些 SmartArt 佈局？**
-   - Aspose.Slides 支援各種 SmartArt 佈局，如 BasicCycle、List 等。
-3. **修改節點時如何處理錯誤？**
-   - 在程式碼周圍實作 try-catch 區塊以優雅地處理異常。
-4. **我可以將此功能與最新版本以外的 PowerPoint 版本一起使用嗎？**
-   - 是的，Aspose.Slides 相容於各種 PowerPoint 文件格式。
-5. **如果我的簡報有多張投影片怎麼辦？**
-   - 使用存取每張投影片 `presentation.Slides[index]` 相應地修改 SmartArt 節點。
+
+**我可以一次更改多個 SmartArt 節點中的文字嗎？**  
+是的，迭代 `smart.Nodes` 根據需要修改每個節點。
+
+**支援哪些 SmartArt 佈局？**  
+Aspose.Slides 支援各種 SmartArt 佈局，如 BasicCycle、List 等。
+
+**修改節點時如何處理錯誤？**  
+在程式碼周圍實作 try-catch 區塊以優雅地處理異常。
+
+**我可以將此功能與最新版本以外的 PowerPoint 版本一起使用嗎？**  
+是的，Aspose.Slides 相容於各種 PowerPoint 文件格式。
+
+**如果我的簡報有多張投影片怎麼辦？**  
+使用存取每張投影片 `presentation.Slides[index]` 相應地修改 SmartArt 節點。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

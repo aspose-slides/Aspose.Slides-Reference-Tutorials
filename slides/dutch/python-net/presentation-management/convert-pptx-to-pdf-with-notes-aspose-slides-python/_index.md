@@ -147,20 +147,20 @@ In deze tutorial heb je geleerd hoe je een presentatie naar PDF met notities con
 
 ## FAQ-sectie
 
-1. **Hoe kan ik de PDF-conversie voor meerdere presentaties automatiseren?**
-   - U kunt door een map met PPTX-bestanden heen loopen en daarbij dezelfde functie op elk bestand toepassen.
+**Hoe kan ik de PDF-conversie voor meerdere presentaties automatiseren?**  
+U kunt door een map met PPTX-bestanden heen loopen en daarbij dezelfde functie op elk bestand toepassen.
 
-2. **Wat moet ik doen als mijn notities niet correct in de PDF worden weergegeven?**
-   - Controleer uw `NotesCommentsLayoutingOptions` en zorg ervoor dat deze overeenkomen met het door u gewenste uitvoerformaat.
+**Wat moet ik doen als mijn notities niet correct in de PDF worden weergegeven?**  
+Controleer uw `NotesCommentsLayoutingOptions` en zorg ervoor dat deze overeenkomen met het door u gewenste uitvoerformaat.
 
-3. **Kan ik naast aantekeningen ook opmerkingen toevoegen?**
-   - Ja, configureer de `comments_position` eigenschap vergelijkbaar met hoe u instelt `notes_position`.
+**Kan ik naast aantekeningen ook opmerkingen toevoegen?**  
+Ja, configureer de `comments_position` eigenschap vergelijkbaar met hoe u instelt `notes_position`.
 
-4. **Is er een manier om de PDF-indeling verder aan te passen?**
-   - Ontdek meer `PdfOptions` instellingen voor meer aanpassingsopties, zoals marges en oriëntatie.
+**Is er een manier om de PDF-indeling verder aan te passen?**  
+Ontdek meer `PdfOptions` instellingen voor meer aanpassingsopties, zoals marges en oriëntatie.
 
-5. **Wat gebeurt er als mijn presentatiebestand erg groot is?**
-   - Overweeg om het in kleinere secties op te splitsen of gebruik te maken van de geheugenoptimalisatiefuncties van Aspose.Slides.
+**Wat gebeurt er als mijn presentatiebestand erg groot is?**  
+Overweeg om het in kleinere secties op te splitsen of gebruik te maken van de geheugenoptimalisatiefuncties van Aspose.Slides.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

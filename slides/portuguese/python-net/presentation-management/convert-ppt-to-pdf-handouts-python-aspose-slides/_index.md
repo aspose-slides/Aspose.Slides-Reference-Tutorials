@@ -151,20 +151,20 @@ Considere explorar mais recursos do Aspose.Slides ou integrar essa funcionalidad
 
 ## Seção de perguntas frequentes
 
-1. **Como posso converter várias apresentações de uma só vez?**
-   - Percorra um diretório que contém suas apresentações, aplicando a função de conversão a cada arquivo.
+**Como posso converter várias apresentações de uma só vez?**  
+Percorra um diretório que contém suas apresentações, aplicando a função de conversão a cada arquivo.
 
-2. **Posso personalizar mais do que apenas o layout dos slides?**
-   - Sim, o Aspose.Slides permite várias opções de personalização, incluindo fontes, cores e marcas d'água.
+**Posso personalizar mais do que apenas o layout dos slides?**  
+Sim, o Aspose.Slides permite várias opções de personalização, incluindo fontes, cores e marcas d'água.
 
-3. **E se minha apresentação contiver elementos multimídia?**
-   - multimídia normalmente é convertida em representações de imagem dentro do PDF.
+**E se minha apresentação contiver elementos multimídia?**  
+multimídia normalmente é convertida em representações de imagem dentro do PDF.
 
-4. **Existe uma maneira de visualizar o folheto antes de salvá-lo?**
-   - Embora o Aspose.Slides não suporte diretamente visualizações, você pode salvar saídas intermediárias para revisão.
+**Existe uma maneira de visualizar o folheto antes de salvá-lo?**  
+Embora o Aspose.Slides não suporte diretamente visualizações, você pode salvar saídas intermediárias para revisão.
 
-5. **Como lidar com apresentações com formatação complexa?**
-   - Teste seu processo de conversão primeiro em pequenas amostras e ajuste as configurações conforme necessário.
+**Como lidar com apresentações com formatação complexa?**  
+Teste seu processo de conversão primeiro em pequenas amostras e ajuste as configurações conforme necessário.
 
 ## Recursos
 

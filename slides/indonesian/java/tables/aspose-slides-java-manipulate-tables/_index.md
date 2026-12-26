@@ -184,16 +184,21 @@ Dalam tutorial ini, Anda mempelajari cara memanfaatkan **Aspose.Slides untuk Jav
 Siap untuk memulai? Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan meminta lisensi sementara untuk evaluasi lanjutan.
-2. **Bagaimana cara menambahkan lebih banyak slide ke presentasi saya?**
-   - Menggunakan `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` untuk menambahkan slide baru.
-3. **Bagaimana jika dimensi tabel salah setelah ditambahkan?**
-   - Periksa kembali lebar kolom dan tinggi baris Anda; sesuaikan bila diperlukan.
-4. **Apakah ada batasan jumlah tabel yang dapat saya tambahkan?**
-   - Tidak ada batasan khusus, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-5. **Bagaimana cara menangani pengecualian di Aspose.Slides?**
-   - Gunakan blok try-catch untuk mengelola pengecualian potensial selama manipulasi presentasi.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan meminta lisensi sementara untuk evaluasi lanjutan.
+
+**Bagaimana cara menambahkan lebih banyak slide ke presentasi saya?**  
+Menggunakan `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` untuk menambahkan slide baru.
+
+**Bagaimana jika dimensi tabel salah setelah ditambahkan?**  
+Periksa kembali lebar kolom dan tinggi baris Anda; sesuaikan bila diperlukan.
+
+**Apakah ada batasan jumlah tabel yang dapat saya tambahkan?**  
+Tidak ada batasan khusus, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bagaimana cara menangani pengecualian di Aspose.Slides?**  
+Gunakan blok try-catch untuk mengelola pengecualian potensial selama manipulasi presentasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

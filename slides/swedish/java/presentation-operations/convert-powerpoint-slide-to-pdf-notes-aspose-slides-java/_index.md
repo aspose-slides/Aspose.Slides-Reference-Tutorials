@@ -155,20 +155,20 @@ Redo att dyka djupare? Försök att implementera den här lösningen i dina proj
 
 ## FAQ-sektion
 
-1. **Hur extraherar jag flera bilder med Aspose.Slides för Java?**
-   - Iterera över bildsamlingen och klona varje önskad bild till en ny presentation innan du sparar.
-   
-2. **Kan jag anpassa notpositionerna ytterligare?**
-   - Ja, utforska `NotesCommentsLayoutingOptions` för mer anpassning.
+**Hur extraherar jag flera bilder med Aspose.Slides för Java?**  
+Iterera över bildsamlingen och klona varje önskad bild till en ny presentation innan du sparar.
 
-3. **Vad händer om min PDF-utdata är för stor?**
-   - Justera bildstorlekar eller komprimera bilder inuti bilderna.
+**Kan jag anpassa notpositionerna ytterligare?**  
+Ja, utforska `NotesCommentsLayoutingOptions` för mer anpassning.
 
-4. **Finns det stöd för andra filformat?**
-   - Aspose.Slides stöder en mängd olika format; kontrollera [dokumentation](https://reference.aspose.com/slides/java/).
+**Vad händer om min PDF-utdata är för stor?**  
+Justera bildstorlekar eller komprimera bilder inuti bilderna.
 
-5. **Hur integrerar jag den här funktionen i ett befintligt Java-program?**
-   - Lägg till Aspose.Slides som ett beroende och använd liknande kodstrukturer i projektets logik.
+**Finns det stöd för andra filformat?**  
+Aspose.Slides stöder en mängd olika format; kontrollera [dokumentation](https://reference.aspose.com/slides/java/).
+
+**Hur integrerar jag den här funktionen i ett befintligt Java-program?**  
+Lägg till Aspose.Slides som ett beroende och använd liknande kodstrukturer i projektets logik.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

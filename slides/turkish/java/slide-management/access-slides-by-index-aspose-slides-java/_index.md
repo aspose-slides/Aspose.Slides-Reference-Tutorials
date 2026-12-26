@@ -128,16 +128,21 @@ Bu öğreticiyi takip ederek, artık bir sunumdaki slaytlara dizinlerini kullana
 Slayt klonlama veya program aracılığıyla multimedya öğeleri ekleme gibi diğer Aspose.Slides özelliklerini deneyerek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for Java'nın en son sürümü nedir?**
-   - Her zaman kontrol edin [Aspose'un resmi sürüm sayfası](https://releases.aspose.com/slides/java/) En son güncellemeler için.
-2. **Bunu JDK'nın eski sürümleriyle kullanabilir miyim?**
-   - Bu kılavuzda JDK 16 kullanılıyor, ancak Aspose belgelerini kontrol ederek uyumlu sürümleri bulabilirsiniz.
-3. **Slaytlara erişirken oluşan hataları nasıl düzeltebilirim?**
-   - Dosya yolunuzun doğru olduğundan ve kodunuzda istisnaları uygun şekilde işlediğinizden emin olun.
-4. **Slaytlara programlı olarak erişmenin faydaları nelerdir?**
-   - Otomasyona, hassas veri manipülasyonuna ve daha büyük sistemlere entegrasyona olanak sağlar.
-5. **Daha fazla örnek veya desteği nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/slides/java/) ve ek kaynaklar ve yardım için topluluk forumlarına katılın.
+
+**Aspose.Slides for Java'nın en son sürümü nedir?**  
+Her zaman kontrol edin [Aspose'un resmi sürüm sayfası](https://releases.aspose.com/slides/java/) En son güncellemeler için.
+
+**Bunu JDK'nın eski sürümleriyle kullanabilir miyim?**  
+Bu kılavuzda JDK 16 kullanılıyor, ancak Aspose belgelerini kontrol ederek uyumlu sürümleri bulabilirsiniz.
+
+**Slaytlara erişirken oluşan hataları nasıl düzeltebilirim?**  
+Dosya yolunuzun doğru olduğundan ve kodunuzda istisnaları uygun şekilde işlediğinizden emin olun.
+
+**Slaytlara programlı olarak erişmenin faydaları nelerdir?**  
+Otomasyona, hassas veri manipülasyonuna ve daha büyük sistemlere entegrasyona olanak sağlar.
+
+**Daha fazla örnek veya desteği nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/slides/java/) ve ek kaynaklar ve yardım için topluluk forumlarına katılın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/)

@@ -146,20 +146,21 @@ pres.save(f"{directory}/shapes_apply_bevel_effects_out.pptx")
 準備好將您的演講技巧提升到一個新的水平嗎？今天就嘗試在您的專案中實施這些技術吧！
 
 ## 常見問題部分
-1. **Aspose.Slides Python 用於什麼？**
-   - 它是一個用於以程式設計方式建立和操作 PowerPoint 簡報的程式庫，可讓您自動建立投影片並增強視覺效果。
 
-2. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip 套件管理器： `pip install aspose。slides`.
+**Aspose.Slides Python 用於什麼？**  
+它是一個用於以程式設計方式建立和操作 PowerPoint 簡報的程式庫，可讓您自動建立投影片並增強視覺效果。
 
-3. **我可以使用 Aspose.Slides 應用其他 3D 效果嗎？**
-   - 是的，除了斜面效果外，您還可以探索各種 3D 格式和預設來自訂您的投影片。
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip 套件管理器： `pip install aspose。slides`.
 
-4. **Aspose.Slides 的全部功能是否需要授權？**
-   - 雖然您可以在試用模式下有限制地使用該庫，但獲得許可證可以讓您充分發揮其潛力。
+**我可以使用 Aspose.Slides 應用其他 3D 效果嗎？**  
+是的，除了斜面效果外，您還可以探索各種 3D 格式和預設來自訂您的投影片。
 
-5. **如何解決形狀渲染問題？**
-   - 確保所有程式庫都已正確安裝並且 Python 環境已正確設定。檢查程式碼中是否有拼字錯誤或語法錯誤。
+**Aspose.Slides 的全部功能是否需要授權？**  
+雖然您可以在試用模式下有限制地使用該庫，但獲得許可證可以讓您充分發揮其潛力。
+
+**如何解決形狀渲染問題？**  
+確保所有程式庫都已正確安裝並且 Python 環境已正確設定。檢查程式碼中是否有拼字錯誤或語法錯誤。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Anda kini telah menguasai cara mengekstrak data fon biner dari presentasi PowerPoint menggunakan Aspose.Slides for .NET. Kemampuan ini membuka banyak kemungkinan untuk mengelola dan memanipulasi fon pada tingkat yang lebih rinci.
 Langkah selanjutnya dapat mencakup penjelajahan lebih banyak fitur Aspose.Slides, seperti manipulasi slide atau konversi ke format lain. Bereksperimenlah dengan berbagai presentasi dan lihat bagaimana Anda dapat mengintegrasikan fitur ini ke dalam proyek Anda.
 ## Bagian FAQ
-1. **Bagaimana jika berkas presentasi saya rusak?**
-   - Pastikan integritas file PPTX Anda sebelum diproses. Gunakan alat seperti fungsi perbaikan PowerPoint sendiri.
-2. **Bisakah saya mengekstrak font dari presentasi yang dilindungi kata sandi?**
-   - Ya, tetapi Anda harus membukanya terlebih dahulu menggunakan metode dekripsi Aspose.Slides.
-3. **Bagaimana cara menangani beberapa gaya font dalam satu presentasi?**
-   - Ulangi lagi `fonts` array dan penggunaan `GetFontBytes()` untuk setiap gaya sesuai kebutuhan.
-4. **Apa saja kesalahan potensial selama ekstraksi?**
-   - Masalah umum meliputi file tidak ditemukan, akses ditolak, atau format font tidak didukung.
-5. **Apakah proses ini membutuhkan banyak sumber daya?**
-   - Itu bisa bergantung pada jumlah font dan ukuran presentasi; optimalkan jika memungkinkan.
+
+**Bagaimana jika berkas presentasi saya rusak?**  
+Pastikan integritas file PPTX Anda sebelum diproses. Gunakan alat seperti fungsi perbaikan PowerPoint sendiri.
+
+**Bisakah saya mengekstrak font dari presentasi yang dilindungi kata sandi?**  
+Ya, tetapi Anda harus membukanya terlebih dahulu menggunakan metode dekripsi Aspose.Slides.
+
+**Bagaimana cara menangani beberapa gaya font dalam satu presentasi?**  
+Ulangi lagi `fonts` array dan penggunaan `GetFontBytes()` untuk setiap gaya sesuai kebutuhan.
+
+**Apa saja kesalahan potensial selama ekstraksi?**  
+Masalah umum meliputi file tidak ditemukan, akses ditolak, atau format font tidak didukung.
+
+**Apakah proses ini membutuhkan banyak sumber daya?**  
+Itu bisa bergantung pada jumlah font dan ukuran presentasi; optimalkan jika memungkinkan.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilis Aspose.Slides Terbaru](https://releases.aspose.com/slides/net/)

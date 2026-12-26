@@ -151,20 +151,20 @@ def exporting_html_text():
 
 ## 常見問題部分（H2）
 
-1. **Aspose.Slides Python 用於什麼？** 
-   它是一個用 Python 以程式設計方式處理 PowerPoint 簡報的函式庫，非常適合自動化任務。
+**Aspose.Slides Python 用於什麼？**  
+它是一個用 Python 以程式設計方式處理 PowerPoint 簡報的函式庫，非常適合自動化任務。
 
-2. **我可以一次匯出多張投影片嗎？**
-   是的，您可以遍歷幻燈片並對每張幻燈片應用相同的文字到 HTML 轉換過程。
+**我可以一次匯出多張投影片嗎？**  
+是的，您可以遍歷幻燈片並對每張幻燈片應用相同的文字到 HTML 轉換過程。
 
-3. **Aspose.Slides 可以免費使用嗎？**
-   可以免費試用，但擴展或商業使用需要許可。
+**Aspose.Slides 可以免費使用嗎？**  
+可以免費試用，但擴展或商業使用需要許可。
 
-4. **我可以使用 Aspose 將 PowerPoint 內容轉換為哪些格式？**
-   除了 HTML，您還可以匯出為 PDF、圖像等。
+**我可以使用 Aspose 將 PowerPoint 內容轉換為哪些格式？**  
+除了 HTML，您還可以匯出為 PDF、圖像等。
 
-5. **如何處理轉換過程中的錯誤？**
-   在程式碼周圍實作 try-except 區塊以優雅地管理異常。
+**如何處理轉換過程中的錯誤？**  
+在程式碼周圍實作 try-except 區塊以優雅地管理異常。
 
 ## 資源
 - **文件:** [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

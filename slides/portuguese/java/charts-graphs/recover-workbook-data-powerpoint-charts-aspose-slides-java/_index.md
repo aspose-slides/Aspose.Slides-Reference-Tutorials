@@ -136,16 +136,21 @@ Neste tutorial, você aprendeu a recuperar dados de pastas de trabalho de caches
 **Chamada para ação**Experimente implementar esta solução no seu próximo projeto do PowerPoint e veja a diferença que faz!
 
 ## Seção de perguntas frequentes
-1. **Posso recuperar dados de pastas de trabalho de gráficos em todas as versões do PowerPoint?**
-   - Sim, desde que contenham dados de cache do gráfico.
-2. **E se minhas apresentações não tiverem nenhuma pasta de trabalho incorporada?**
-   - O recurso simplesmente pulará o processo de recuperação.
-3. **Como lidar com apresentações grandes com vários gráficos?**
-   - Otimize seu ambiente Java e gerencie recursos com eficiência.
-4. **É possível automatizar esse processo de recuperação para arquivos em lote?**
-   - Com certeza, integre essas etapas em um script ou aplicativo para processamento em lote.
-5. **O que devo fazer se encontrar erros durante o processo de carregamento?**
-   - Verifique a configuração do LoadOptions e certifique-se de que todas as dependências estejam configuradas corretamente.
+
+**Posso recuperar dados de pastas de trabalho de gráficos em todas as versões do PowerPoint?**  
+Sim, desde que contenham dados de cache do gráfico.
+
+**E se minhas apresentações não tiverem nenhuma pasta de trabalho incorporada?**  
+O recurso simplesmente pulará o processo de recuperação.
+
+**Como lidar com apresentações grandes com vários gráficos?**  
+Otimize seu ambiente Java e gerencie recursos com eficiência.
+
+**É possível automatizar esse processo de recuperação para arquivos em lote?**  
+Com certeza, integre essas etapas em um script ou aplicativo para processamento em lote.
+
+**O que devo fazer se encontrar erros durante o processo de carregamento?**  
+Verifique a configuração do LoadOptions e certifique-se de que todas as dependências estejam configuradas corretamente.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -126,16 +126,20 @@ Khám phá các tính năng bổ sung của Aspose.Slides như thao tác slide h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides`.
-2. **Tôi có thể sửa đổi thuộc tính mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc giấy phép đầy đủ.
-3. **Tôi có thể sửa đổi những thuộc tính nào bằng Aspose.Slides?**
-   - Bạn có thể sửa đổi tác giả, tiêu đề, chủ đề, bình luận và người quản lý.
-4. **Có giới hạn số lượng bài thuyết trình mà tôi có thể xử lý không?**
-   - Không có giới hạn cố định, nhưng hãy lưu ý đến tài nguyên hệ thống đối với các lô lớn.
-5. **Làm thế nào để khắc phục sự cố với Aspose.Slides?**
-   - Kiểm tra đường dẫn, đảm bảo giấy phép hợp lệ và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides`.
+
+**Tôi có thể sửa đổi thuộc tính mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc giấy phép đầy đủ.
+
+**Tôi có thể sửa đổi những thuộc tính nào bằng Aspose.Slides?**  
+Bạn có thể sửa đổi tác giả, tiêu đề, chủ đề, bình luận và người quản lý.
+
+**Có giới hạn số lượng bài thuyết trình mà tôi có thể xử lý không?**  
+Không có giới hạn cố định, nhưng hãy lưu ý đến tài nguyên hệ thống đối với các lô lớn.
+
+**Làm thế nào để khắc phục sự cố với Aspose.Slides?**  
+Kiểm tra đường dẫn, đảm bảo giấy phép hợp lệ và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

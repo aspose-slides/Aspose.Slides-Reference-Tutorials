@@ -134,17 +134,20 @@ Redo att testa det? Börja konvertera dina presentationer idag!
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för Python till?**
-   - Det är ett bibliotek för att hantera och manipulera PowerPoint-presentationer programmatiskt i Python, inklusive att exportera dem som bilder som TIFF.
-   
-2. **Kan jag konvertera flera bilder samtidigt?**
-   - Ja, hela presentationen kan sparas som en enda TIFF-fil som innehåller alla bilder.
-3. **Vilka vanliga pixelformat finns i TiffOptions?**
-   - Vanliga alternativ inkluderar `FORMAT_8BPP_INDEXED` för indexerade färger och högre bitdjup som 24 eller 32 bitar per pixel för bilder med verklighetstrogna färger.
-4. **Hur hanterar jag fel under konvertering?**
-   - Använd try-except-block för att fånga undantag, så att du kan logga fel eller vidta korrigerande åtgärder utan att krascha ditt program.
-5. **Är Aspose.Slides gratis att använda?**
-   - En testversion finns tillgänglig med begränsad funktionalitet. För fullständig åtkomst, överväg att köpa en licens eller skaffa en tillfällig för utvärderingsändamål.
+**Vad används Aspose.Slides för Python till?**  
+Det är ett bibliotek för att hantera och manipulera PowerPoint-presentationer programmatiskt i Python, inklusive att exportera dem som bilder som TIFF.
+
+**Kan jag konvertera flera bilder samtidigt?**  
+Ja, hela presentationen kan sparas som en enda TIFF-fil som innehåller alla bilder.
+
+**Vilka vanliga pixelformat finns i TiffOptions?**  
+Vanliga alternativ inkluderar `FORMAT_8BPP_INDEXED` för indexerade färger och högre bitdjup som 24 eller 32 bitar per pixel för bilder med verklighetstrogna färger.
+
+**Hur hanterar jag fel under konvertering?**  
+Använd try-except-block för att fånga undantag, så att du kan logga fel eller vidta korrigerande åtgärder utan att krascha ditt program.
+
+**Är Aspose.Slides gratis att använda?**  
+En testversion finns tillgänglig med begränsad funktionalitet. För fullständig åtkomst, överväg att köpa en licens eller skaffa en tillfällig för utvärderingsändamål.
 
 ## Resurser
 

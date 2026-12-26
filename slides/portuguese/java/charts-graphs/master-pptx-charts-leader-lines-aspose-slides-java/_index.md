@@ -177,20 +177,21 @@ Exploramos a configuração de apresentações, o acesso a gráficos, a personal
 Para ir mais longe, explore a extensa [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) ou experimente novos desafios com a biblioteca.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Java?**
-   - Use as dependências do Maven ou Gradle conforme mostrado acima ou baixe diretamente do [Site Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Posso modificar vários gráficos em uma única apresentação?**
-   - Sim, percorra slides e formas para acessar vários gráficos.
+**Como instalo o Aspose.Slides para Java?**  
+Use as dependências do Maven ou Gradle conforme mostrado acima ou baixe diretamente do [Site Aspose](https://releases.aspose.com/slides/java/).
 
-3. **E se as linhas de liderança não estiverem visíveis?**
-   - Garantir que os rótulos dos dados tenham `showLeaderLines` definido como verdadeiro.
+**Posso modificar vários gráficos em uma única apresentação?**  
+Sim, percorra slides e formas para acessar vários gráficos.
 
-4. **Como soluciono problemas de instalação?**
-   - Verifique se as versões de dependência correspondem à configuração do seu projeto; consulte [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para suporte.
+**E se as linhas de liderança não estiverem visíveis?**  
+Garantir que os rótulos dos dados tenham `showLeaderLines` definido como verdadeiro.
 
-5. **O Aspose.Slides Java é compatível com todos os formatos do PowerPoint?**
-   - Suporta vários formatos, incluindo PPT e PPTX. Consulte a documentação para obter detalhes.
+**Como soluciono problemas de instalação?**  
+Verifique se as versões de dependência correspondem à configuração do seu projeto; consulte [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para suporte.
+
+**O Aspose.Slides Java é compatível com todos os formatos do PowerPoint?**  
+Suporta vários formatos, incluindo PPT e PPTX. Consulte a documentação para obter detalhes.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

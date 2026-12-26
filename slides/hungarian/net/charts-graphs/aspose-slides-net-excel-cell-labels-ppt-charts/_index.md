@@ -127,16 +127,21 @@ Az Aspose.Slides for .NET integrálásával dinamikus PowerPoint-bemutatókat ho
 Következő lépésként érdemes lehet más diagramtípusokat és funkciókat is felfedezni az Aspose.Slides-on belül, hogy tovább javítsa prezentációit.
 
 ## GYIK szekció
-1. **Hogyan tudok egyszerre több munkafüzetcellát összekapcsolni?**
-   - A fent láthatóhoz hasonló logikával ciklikusan lépkedhet a cellák között, és szekvenciálisan rendelhet hozzá értékeket.
-2. **Használhatom ezt a funkciót különböző diagramtípusokkal?**
-   - Igen, a folyamat hasonló más Aspose.Slides által támogatott diagramtípusok esetében.
-3. **Milyen rendszerkövetelmények szükségesek ennek a kódnak a futtatásához?**
-   - Győződjön meg róla, hogy a gépén telepítve van a .NET és egy kompatibilis IDE.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány adatpontot címkézhetek fel a munkafüzet celláiból?**
-   - Nincs explicit korlát, de a teljesítmény romolhat nagyon nagy adathalmazok esetén.
-5. **Hogyan oldhatom meg a diagram megjelenítésével kapcsolatos problémákat?**
-   - Ellenőrizze a bemeneti fájlok integritását, és győződjön meg arról, hogy minden elérési út helyesen van megadva.
+
+**Hogyan tudok egyszerre több munkafüzetcellát összekapcsolni?**  
+A fent láthatóhoz hasonló logikával ciklikusan lépkedhet a cellák között, és szekvenciálisan rendelhet hozzá értékeket.
+
+**Használhatom ezt a funkciót különböző diagramtípusokkal?**  
+Igen, a folyamat hasonló más Aspose.Slides által támogatott diagramtípusok esetében.
+
+**Milyen rendszerkövetelmények szükségesek ennek a kódnak a futtatásához?**  
+Győződjön meg róla, hogy a gépén telepítve van a .NET és egy kompatibilis IDE.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány adatpontot címkézhetek fel a munkafüzet celláiból?**  
+Nincs explicit korlát, de a teljesítmény romolhat nagyon nagy adathalmazok esetén.
+
+**Hogyan oldhatom meg a diagram megjelenítésével kapcsolatos problémákat?**  
+Ellenőrizze a bemeneti fájlok integritását, és győződjön meg arról, hogy minden elérési út helyesen van megadva.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

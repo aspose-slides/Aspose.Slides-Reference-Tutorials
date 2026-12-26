@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Ya domina la extracción de datos binarios de fuentes de presentaciones de PowerPoint con Aspose.Slides para .NET. Esta función abre numerosas posibilidades para la gestión y manipulación de fuentes a nivel granular.
 Los próximos pasos podrían incluir explorar más funciones de Aspose.Slides, como la manipulación de diapositivas o la conversión a otros formatos. Experimenta con diferentes presentaciones y descubre cómo puedes integrar esta función en tus proyectos.
 ## Sección de preguntas frecuentes
-1. **¿Qué pasa si mi archivo de presentación está dañado?**
-   - Asegúrese de la integridad de sus archivos PPTX antes de procesarlos. Utilice herramientas como la función de reparación de PowerPoint.
-2. **¿Puedo extraer fuentes de presentaciones protegidas con contraseña?**
-   - Sí, pero primero deberás desbloquearlos utilizando los métodos de descifrado de Aspose.Slides.
-3. **¿Cómo puedo manejar múltiples estilos de fuente en una sola presentación?**
-   - Iterar sobre el `fonts` matriz y uso `GetFontBytes()` para cada estilo según sea necesario.
-4. **¿Cuáles son algunos errores potenciales durante la extracción?**
-   - Los problemas comunes incluyen archivo no encontrado, acceso denegado o formatos de fuente no compatibles.
-5. **¿Este proceso consume muchos recursos?**
-   - Puede depender de la cantidad de fuentes y del tamaño de la presentación; optimice donde sea posible.
+
+**¿Qué pasa si mi archivo de presentación está dañado?**  
+Asegúrese de la integridad de sus archivos PPTX antes de procesarlos. Utilice herramientas como la función de reparación de PowerPoint.
+
+**¿Puedo extraer fuentes de presentaciones protegidas con contraseña?**  
+Sí, pero primero deberás desbloquearlos utilizando los métodos de descifrado de Aspose.Slides.
+
+**¿Cómo puedo manejar múltiples estilos de fuente en una sola presentación?**  
+Iterar sobre el `fonts` matriz y uso `GetFontBytes()` para cada estilo según sea necesario.
+
+**¿Cuáles son algunos errores potenciales durante la extracción?**  
+Los problemas comunes incluyen archivo no encontrado, acceso denegado o formatos de fuente no compatibles.
+
+**¿Este proceso consume muchos recursos?**  
+Puede depender de la cantidad de fuentes y del tamaño de la presentación; optimice donde sea posible.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Descargar**: [Últimos lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/net/)

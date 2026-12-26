@@ -147,16 +147,20 @@ Siap untuk mulai mengotomatiskan pengeditan presentasi Anda? Terapkan solusi ini
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengubah teks dalam node di beberapa slide sekaligus?**
-   - Ya, ulangi setiap bentuk slide untuk menerapkan perubahan sesuai kebutuhan.
-2. **Bagaimana cara menangani tata letak SmartArt yang berbeda?**
-   - Gunakan yang sesuai `SmartArtLayoutType` saat menambahkan grafik SmartArt Anda.
-3. **Bagaimana jika presentasi saya dilindungi kata sandi?**
-   - Pastikan Anda memiliki kata sandi atau izin yang benar untuk mengubah presentasi.
-4. **Apakah mungkin untuk mengubah teks di elemen lain menggunakan Aspose.Slides?**
-   - Tentu saja! Anda dapat memanipulasi kotak teks, diagram, dan lainnya dengan Aspose.Slides.
-5. **Apa yang terjadi jika saya lupa membuang objek Presentasi saya?**
-   - Gagal membuangnya dapat mengakibatkan kebocoran memori, jadi selalu pastikan sumber daya dibebaskan.
+**Bisakah saya mengubah teks dalam node di beberapa slide sekaligus?**  
+Ya, ulangi setiap bentuk slide untuk menerapkan perubahan sesuai kebutuhan.
+
+**Bagaimana cara menangani tata letak SmartArt yang berbeda?**  
+Gunakan yang sesuai `SmartArtLayoutType` saat menambahkan grafik SmartArt Anda.
+
+**Bagaimana jika presentasi saya dilindungi kata sandi?**  
+Pastikan Anda memiliki kata sandi atau izin yang benar untuk mengubah presentasi.
+
+**Apakah mungkin untuk mengubah teks di elemen lain menggunakan Aspose.Slides?**  
+Tentu saja! Anda dapat memanipulasi kotak teks, diagram, dan lainnya dengan Aspose.Slides.
+
+**Apa yang terjadi jika saya lupa membuang objek Presentasi saya?**  
+Gagal membuangnya dapat mengakibatkan kebocoran memori, jadi selalu pastikan sumber daya dibebaskan.
 
 ## Sumber daya
 

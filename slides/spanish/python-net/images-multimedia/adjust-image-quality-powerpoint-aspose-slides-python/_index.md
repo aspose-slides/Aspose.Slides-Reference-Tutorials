@@ -144,16 +144,20 @@ Ahora comprende completamente cómo ajustar y guardar la calidad de imagen de la
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el mejor formato de imagen para guardar imágenes de alta calidad?**
-   - Se recomienda JPEG para fotografías e imágenes complejas debido a su equilibrio entre calidad y tamaño de archivo.
-2. **¿Puedo ajustar varias imágenes a la vez usando este método?**
-   - Sí, puedes iterar sobre todas las imágenes de una presentación y aplicar ajustes similares.
-3. **¿Qué pasa si mi imagen no se guarda correctamente?**
-   - Asegúrese de que las rutas de sus archivos sean correctas y que el formato de imagen sea compatible con Aspose.Slides.
-4. **¿Existe un límite en la cantidad de imágenes que puedo procesar a la vez?**
-   - Si bien no existe un límite estricto, procesar grandes cantidades de una sola vez puede requerir más estrategias de gestión de memoria.
-5. **¿Cómo obtengo una licencia temporal para todas las funciones?**
-   - Visite el sitio web de Aspose y siga las instrucciones para solicitar una licencia temporal.
+**¿Cuál es el mejor formato de imagen para guardar imágenes de alta calidad?**  
+Se recomienda JPEG para fotografías e imágenes complejas debido a su equilibrio entre calidad y tamaño de archivo.
+
+**¿Puedo ajustar varias imágenes a la vez usando este método?**  
+Sí, puedes iterar sobre todas las imágenes de una presentación y aplicar ajustes similares.
+
+**¿Qué pasa si mi imagen no se guarda correctamente?**  
+Asegúrese de que las rutas de sus archivos sean correctas y que el formato de imagen sea compatible con Aspose.Slides.
+
+**¿Existe un límite en la cantidad de imágenes que puedo procesar a la vez?**  
+Si bien no existe un límite estricto, procesar grandes cantidades de una sola vez puede requerir más estrategias de gestión de memoria.
+
+**¿Cómo obtengo una licencia temporal para todas las funciones?**  
+Visite el sitio web de Aspose y siga las instrucciones para solicitar una licencia temporal.
 
 ## Recursos
 

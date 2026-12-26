@@ -144,16 +144,20 @@ Ready to take it further? Explore more features in Aspose.Slides or try integrat
 
 ## FAQ Section
 
-1. **Can I embed video along with audio using Aspose.Slides?**
-   - Yes, you can add video frames similarly by using the `AddVideoFrameEmbedded` method.
-2. **What formats are supported for embedded audio?**
-   - Common formats like MP3 and WAV are typically supported.
-3. **How do I handle exceptions during file operations?**
-   - Use try-catch blocks to manage exceptions related to file access or I/O issues.
-4. **Is it possible to automate this process for multiple presentations?**
-   - Yes, you can loop through a collection of presentation files and apply the same logic.
-5. **Can Aspose.Slides run on any .NET environment?**
-   - It supports various versions of .NET Framework and .NET Core, making it versatile for different environments.
+**Can I embed video along with audio using Aspose.Slides?**  
+Yes, you can add video frames similarly by using the `AddVideoFrameEmbedded` method.
+
+**What formats are supported for embedded audio?**  
+Common formats like MP3 and WAV are typically supported.
+
+**How do I handle exceptions during file operations?**  
+Use try-catch blocks to manage exceptions related to file access or I/O issues.
+
+**Is it possible to automate this process for multiple presentations?**  
+Yes, you can loop through a collection of presentation files and apply the same logic.
+
+**Can Aspose.Slides run on any .NET environment?**  
+It supports various versions of .NET Framework and .NET Core, making it versatile for different environments.
 
 ## Resources
 

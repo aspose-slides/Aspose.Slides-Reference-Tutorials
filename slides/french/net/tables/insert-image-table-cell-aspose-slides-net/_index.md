@@ -164,16 +164,21 @@ Vous savez maintenant comment automatiser l'insertion d'images dans les cellules
 Prêt à mettre en œuvre ces techniques ? Commencez par télécharger la dernière version d'Aspose.Slides pour .NET depuis leur site officiel. Bon codage !
 
 ## Section FAQ
-1. **Comment ajouter un format d’image différent dans une cellule de tableau ?**
-   - Convertissez votre image dans un format compatible comme JPEG ou PNG avant de la charger.
-2. **Puis-je redimensionner les images de manière dynamique lors de leur insertion dans des cellules ?**
-   - Oui, ajustez le `dblCols` et `dblRows` tableaux pour modifier les dimensions des cellules en conséquence.
-3. **Que faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que tous les chemins de fichiers sont corrects et que vous disposez des autorisations d'écriture pour le répertoire de sortie.
-4. **Comment puis-je appliquer différents modes de remplissage aux images dans les cellules ?**
-   - Explorez d'autres `PictureFillMode` des options telles que Tuile ou Centre pour obtenir les effets souhaités.
-5. **Y a-t-il une limite au nombre de diapositives ou de tableaux que je peux créer ?**
-   - Aspose.Slides gère les présentations efficacement, mais gardez un œil sur l'utilisation de la mémoire pour les fichiers extrêmement volumineux.
+
+**Comment ajouter un format d’image différent dans une cellule de tableau ?**  
+Convertissez votre image dans un format compatible comme JPEG ou PNG avant de la charger.
+
+**Puis-je redimensionner les images de manière dynamique lors de leur insertion dans des cellules ?**  
+Oui, ajustez le `dblCols` et `dblRows` tableaux pour modifier les dimensions des cellules en conséquence.
+
+**Que faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que tous les chemins de fichiers sont corrects et que vous disposez des autorisations d'écriture pour le répertoire de sortie.
+
+**Comment puis-je appliquer différents modes de remplissage aux images dans les cellules ?**  
+Explorez d'autres `PictureFillMode` des options telles que Tuile ou Centre pour obtenir les effets souhaités.
+
+**Y a-t-il une limite au nombre de diapositives ou de tableaux que je peux créer ?**  
+Aspose.Slides gère les présentations efficacement, mais gardez un œil sur l'utilisation de la mémoire pour les fichiers extrêmement volumineux.
 
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

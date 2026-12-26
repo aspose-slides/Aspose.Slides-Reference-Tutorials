@@ -173,16 +173,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie PowerPoint-Folien mit Aspose.Slid
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für Python verwendet?**
-   - Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Präsentationen.
-2. **Wie erhalte ich eine Aspose.Slides-Lizenz?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie über die Kaufseiten eine temporäre/vollständige Lizenz.
-3. **Kann ich die Größe von Folien auf andere Formate als A4 ändern?**
-   - Ja, passen Sie die `SlideSizeType` Parameter für verschiedene Papiergrößen.
-4. **Was passiert, wenn die Größe meiner Präsentation nicht richtig angepasst wird?**
-   - Stellen Sie sicher, dass die Abmessungen genau berechnet und die Skalierung auf „Inhalt nicht skalieren“ eingestellt ist.
-5. **Wo finde ich zusätzliche Ressourcen für Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) oder deren Support-Foren für weitere Informationen und Hilfe.
+**Wofür wird Aspose.Slides für Python verwendet?**  
+Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Präsentationen.
+
+**Wie erhalte ich eine Aspose.Slides-Lizenz?**  
+Beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie über die Kaufseiten eine temporäre/vollständige Lizenz.
+
+**Kann ich die Größe von Folien auf andere Formate als A4 ändern?**  
+Ja, passen Sie die `SlideSizeType` Parameter für verschiedene Papiergrößen.
+
+**Was passiert, wenn die Größe meiner Präsentation nicht richtig angepasst wird?**  
+Stellen Sie sicher, dass die Abmessungen genau berechnet und die Skalierung auf „Inhalt nicht skalieren“ eingestellt ist.
+
+**Wo finde ich zusätzliche Ressourcen für Aspose.Slides?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) oder deren Support-Foren für weitere Informationen und Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

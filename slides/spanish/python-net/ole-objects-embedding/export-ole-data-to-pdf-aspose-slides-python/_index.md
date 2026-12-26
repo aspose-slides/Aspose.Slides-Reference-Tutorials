@@ -139,16 +139,20 @@ Para continuar su aprendizaje, considere explorar más funciones de Aspose.Slide
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo exportar presentaciones sin datos OLE usando Aspose.Slides Python?**
-   - Sí, puedes configurarlo `include_ole_data` en Falso si no se necesitan objetos OLE en el PDF.
-2. **¿Existe un límite en el tamaño de los archivos de PowerPoint que puedo procesar?**
-   - No hay un límite específico, pero los archivos más grandes pueden requerir más memoria y tiempo de procesamiento.
-3. **¿Cómo manejo presentaciones con múltiples objetos incrustados?**
-   - Se aplica el mismo procedimiento; asegúrese de que todos los datos OLE estén incluidos en sus opciones de exportación.
-4. **¿Se puede utilizar este método para convertir presentaciones a formatos distintos de PDF?**
-   - Aspose.Slides admite varios formatos, aunque los métodos específicos pueden variar.
-5. **¿Dónde puedo encontrar más información sobre el manejo de elementos de presentación complejos?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y referencias API.
+**¿Puedo exportar presentaciones sin datos OLE usando Aspose.Slides Python?**  
+Sí, puedes configurarlo `include_ole_data` en Falso si no se necesitan objetos OLE en el PDF.
+
+**¿Existe un límite en el tamaño de los archivos de PowerPoint que puedo procesar?**  
+No hay un límite específico, pero los archivos más grandes pueden requerir más memoria y tiempo de procesamiento.
+
+**¿Cómo manejo presentaciones con múltiples objetos incrustados?**  
+Se aplica el mismo procedimiento; asegúrese de que todos los datos OLE estén incluidos en sus opciones de exportación.
+
+**¿Se puede utilizar este método para convertir presentaciones a formatos distintos de PDF?**  
+Aspose.Slides admite varios formatos, aunque los métodos específicos pueden variar.
+
+**¿Dónde puedo encontrar más información sobre el manejo de elementos de presentación complejos?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y referencias API.
 
 ## Recursos
 

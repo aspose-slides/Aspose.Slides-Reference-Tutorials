@@ -138,16 +138,20 @@ Bu değişiklikleri bir sonraki PowerPoint projenizde deneyin ve farkı görün!
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-2. **Grafiklerimde başka eksen türlerini değiştirebilir miyim?**
-   - Evet, benzer yöntemleri kullanarak dikey eksenleri veya ikincil eksenleri keşfedin.
-3. **Peki ya grafik ilk slaytta değilse?**
-   - Doğru slayt dizinine erişmek için kodunuzu ayarlayın.
-4. **Birden fazla grafik içeren sunumları nasıl yaparım?**
-   - Şekiller arasında dolaşın ve grafikleri değiştirmeden önce türlerine göre tanımlayın.
-5. **Ücretsiz deneme lisansını kullanmada herhangi bir sınırlama var mı?**
-   - Ücretsiz denemelerde kullanım sınırlamaları olabilir, ancak tüm özellikleri test etme olanağı sunarlar.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Grafiklerimde başka eksen türlerini değiştirebilir miyim?**  
+Evet, benzer yöntemleri kullanarak dikey eksenleri veya ikincil eksenleri keşfedin.
+
+**Peki ya grafik ilk slaytta değilse?**  
+Doğru slayt dizinine erişmek için kodunuzu ayarlayın.
+
+**Birden fazla grafik içeren sunumları nasıl yaparım?**  
+Şekiller arasında dolaşın ve grafikleri değiştirmeden önce türlerine göre tanımlayın.
+
+**Ücretsiz deneme lisansını kullanmada herhangi bir sınırlama var mı?**  
+Ücretsiz denemelerde kullanım sınırlamaları olabilir, ancak tüm özellikleri test etme olanağı sunarlar.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides for Python Belgeleri](https://reference.aspose.com/slides/python-net/)

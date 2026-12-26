@@ -156,20 +156,20 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // 啟用可見性
 
 ## 常見問題部分
 
-1. **Aspose.Slides 所需的最低 .NET 版本是多少？**
-   - 該程式庫支援.NET Framework 4.5 或更高版本。
+**Aspose.Slides 所需的最低 .NET 版本是多少？**  
+該程式庫支援.NET Framework 4.5 或更高版本。
 
-2. **我可以在具有多個主幻燈片的簡報中設定頁腳可見性嗎？**
-   - 是的，遍歷每個主幻燈片以單獨應用設定。
+**我可以在具有多個主幻燈片的簡報中設定頁腳可見性嗎？**  
+是的，遍歷每個主幻燈片以單獨應用設定。
 
-3. **如何處理沒有母版投影片的簡報？**
-   - 您可以使用以下方式建立一個 `presentation。Masters.AddClone(presentation.LayoutSlides[0])`.
+**如何處理沒有母版投影片的簡報？**  
+您可以使用以下方式建立一個 `presentation。Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **如果設定可見性後頁尾文字不可見怎麼辦？**
-   - 確保每個主幻燈片和佈局幻燈片上的頁腳內容設定正確。
+**如果設定可見性後頁尾文字不可見怎麼辦？**  
+確保每個主幻燈片和佈局幻燈片上的頁腳內容設定正確。
 
-5. **有沒有辦法無需立即購買即可測試 Aspose.Slides？**
-   - 是的，從免費試用開始或申請臨時許可證以用於評估目的。
+**有沒有辦法無需立即購買即可測試 Aspose.Slides？**  
+是的，從免費試用開始或申請臨時許可證以用於評估目的。
 
 ## 資源
 

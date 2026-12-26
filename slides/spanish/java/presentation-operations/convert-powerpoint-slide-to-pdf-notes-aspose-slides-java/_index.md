@@ -155,20 +155,20 @@ auxPresentation.save(dataDir + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo extraigo varias diapositivas usando Aspose.Slides para Java?**
-   - Itere sobre la colección de diapositivas y clone cada diapositiva deseada en una nueva presentación antes de guardar.
-   
-2. **¿Puedo personalizar aún más las posiciones de las notas?**
-   - Sí, explorar `NotesCommentsLayoutingOptions` Para una mayor personalización.
+**¿Cómo extraigo varias diapositivas usando Aspose.Slides para Java?**  
+Itere sobre la colección de diapositivas y clone cada diapositiva deseada en una nueva presentación antes de guardar.
 
-3. **¿Qué pasa si mi salida PDF es demasiado grande?**
-   - Ajuste las dimensiones de la diapositiva o comprima las imágenes dentro de las diapositivas.
+**¿Puedo personalizar aún más las posiciones de las notas?**  
+Sí, explorar `NotesCommentsLayoutingOptions` Para una mayor personalización.
 
-4. **¿Hay soporte para otros formatos de archivos?**
-   - Aspose.Slides admite una variedad de formatos; consulte la [documentación](https://reference.aspose.com/slides/java/).
+**¿Qué pasa si mi salida PDF es demasiado grande?**  
+Ajuste las dimensiones de la diapositiva o comprima las imágenes dentro de las diapositivas.
 
-5. **¿Cómo integro esta función en una aplicación Java existente?**
-   - Agregue Aspose.Slides como una dependencia y use estructuras de código similares dentro de la lógica de su proyecto.
+**¿Hay soporte para otros formatos de archivos?**  
+Aspose.Slides admite una variedad de formatos; consulte la [documentación](https://reference.aspose.com/slides/java/).
+
+**¿Cómo integro esta función en una aplicación Java existente?**  
+Agregue Aspose.Slides como una dependencia y use estructuras de código similares dentro de la lógica de su proyecto.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

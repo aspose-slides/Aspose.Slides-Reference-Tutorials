@@ -126,16 +126,21 @@ Du har nu lärt dig hur du konverterar PowerPoint-presentationer till lösenords
 - Utforska [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för mer avancerade funktioner.
 
 ## FAQ-sektion
-1. **Kan jag använda en tillfällig licens för att testa den här funktionen?**
-   - Ja, skaffa en tillfällig licens från Asposes webbplats för att utforska funktioner utan begränsningar.
-2. **Är det möjligt att ange olika lösenord för olika delar av PDF-filen?**
-   - För närvarande tillåter Aspose.Slides att man anger ett lösenord för hela dokumentet.
-3. **Vilka filformat stöds av Aspose.Slides?**
-   - Stöder olika format inklusive PPTX och ODP.
-4. **Hur hanterar jag stora presentationer effektivt med det här biblioteket?**
-   - Använd minneshanteringsmetoder och kassera objekt snabbt för att hantera resurser effektivt.
-5. **Kan den här funktionen integreras i webbapplikationer?**
-   - Ja, Aspose.Slides kan användas i ASP.NET-applikationer för serversidesbehandling av presentationsfiler.
+
+**Kan jag använda en tillfällig licens för att testa den här funktionen?**  
+Ja, skaffa en tillfällig licens från Asposes webbplats för att utforska funktioner utan begränsningar.
+
+**Är det möjligt att ange olika lösenord för olika delar av PDF-filen?**  
+För närvarande tillåter Aspose.Slides att man anger ett lösenord för hela dokumentet.
+
+**Vilka filformat stöds av Aspose.Slides?**  
+Stöder olika format inklusive PPTX och ODP.
+
+**Hur hanterar jag stora presentationer effektivt med det här biblioteket?**  
+Använd minneshanteringsmetoder och kassera objekt snabbt för att hantera resurser effektivt.
+
+**Kan den här funktionen integreras i webbapplikationer?**  
+Ja, Aspose.Slides kan användas i ASP.NET-applikationer för serversidesbehandling av presentationsfiler.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

@@ -151,16 +151,21 @@ Vous avez appris à enrichir vos présentations PowerPoint avec Aspose.Slides po
 **Prochaines étapes**:Essayez d’intégrer ces techniques dans un projet réel ou explorez des personnalisations supplémentaires telles que des animations et des transitions de diapositives.
 
 ## Section FAQ
-1. **Comment puis-je modifier la taille de l'image de la puce ?**
-   - Ajuster le `paragraph.ParagraphFormat.Bullet.Height` propriété.
-2. **Puis-je ajouter plusieurs images pour les puces dans une présentation ?**
-   - Oui, chargez différentes images et attribuez-les à des paragraphes selon vos besoins.
-3. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Outre PPTX et PPT, il prend en charge les fichiers PDF, SVG et bien plus encore.
-4. **Existe-t-il des limites de taille d'image pour les puces ?**
-   - Aucune limite spécifique, mais des images plus grandes peuvent affecter les performances.
-5. **Puis-je automatiser la création de diapositives avec Aspose.Slides ?**
-   - Absolument ! Vous pouvez créer des scripts de présentations entières par programmation.
+
+**Comment puis-je modifier la taille de l'image de la puce ?**  
+Ajuster le `paragraph.ParagraphFormat.Bullet.Height` propriété.
+
+**Puis-je ajouter plusieurs images pour les puces dans une présentation ?**  
+Oui, chargez différentes images et attribuez-les à des paragraphes selon vos besoins.
+
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Outre PPTX et PPT, il prend en charge les fichiers PDF, SVG et bien plus encore.
+
+**Existe-t-il des limites de taille d'image pour les puces ?**  
+Aucune limite spécifique, mais des images plus grandes peuvent affecter les performances.
+
+**Puis-je automatiser la création de diapositives avec Aspose.Slides ?**  
+Absolument ! Vous pouvez créer des scripts de présentations entières par programmation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

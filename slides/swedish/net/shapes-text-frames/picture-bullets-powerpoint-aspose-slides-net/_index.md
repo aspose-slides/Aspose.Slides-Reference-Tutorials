@@ -151,16 +151,21 @@ Du har lärt dig hur du förbättrar PowerPoint-presentationer med Aspose.Slides
 **Nästa steg**Försök att integrera dessa tekniker i ett verkligt projekt, eller utforska ytterligare anpassningar som animationer och bildövergångar.
 
 ## FAQ-sektion
-1. **Hur ändrar jag storleken på punktbilden?**
-   - Justera `paragraph.ParagraphFormat.Bullet.Height` egendom.
-2. **Kan jag lägga till flera bilder för punkter i en presentation?**
-   - Ja, ladda upp olika bilder och tilldela dem till stycken efter behov.
-3. **Vilka filformat stöder Aspose.Slides?**
-   - Förutom PPTX och PPT stöder den PDF-filer, SVG-filer och mer.
-4. **Finns det begränsningar för bildstorlekar för punkter?**
-   - Ingen specifik gräns, men större bilder kan påverka prestandan.
-5. **Kan jag automatisera skapandet av bilder med Aspose.Slides?**
-   - Absolut! Du kan skapa hela presentationer programmatiskt.
+
+**Hur ändrar jag storleken på punktbilden?**  
+Justera `paragraph.ParagraphFormat.Bullet.Height` egendom.
+
+**Kan jag lägga till flera bilder för punkter i en presentation?**  
+Ja, ladda upp olika bilder och tilldela dem till stycken efter behov.
+
+**Vilka filformat stöder Aspose.Slides?**  
+Förutom PPTX och PPT stöder den PDF-filer, SVG-filer och mer.
+
+**Finns det begränsningar för bildstorlekar för punkter?**  
+Ingen specifik gräns, men större bilder kan påverka prestandan.
+
+**Kan jag automatisera skapandet av bilder med Aspose.Slides?**  
+Absolut! Du kan skapa hela presentationer programmatiskt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

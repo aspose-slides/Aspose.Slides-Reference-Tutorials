@@ -145,16 +145,21 @@ By integrating Aspose.Slides for Python into your workflow, you can create dynam
 Ready to take it a step further? Try implementing these techniques in your next project!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use the pip command: `pip install aspose.slides`.
-2. **Can I use Aspose.Slides with other data sources besides Excel?**
-   - Yes, Aspose.Slides supports various data formats, though this tutorial focuses on Excel workbooks.
-3. **What if my chart doesn't display correctly in the presentation?**
-   - Double-check your cell references and ensure the external workbook is accessible at runtime.
-4. **How can I get a temporary license for Aspose.Slides?**
-   - Visit [Aspose's licensing page](https://purchase.aspose.com/temporary-license/) to request a temporary license.
-5. **Are there limitations on using free trial features of Aspose.Slides?**
-   - The free trial may have some usage restrictions, such as watermarking in exported files.
+
+**How do I install Aspose.Slides for Python?**  
+Use the pip command: `pip install aspose.slides`.
+
+**Can I use Aspose.Slides with other data sources besides Excel?**  
+Yes, Aspose.Slides supports various data formats, though this tutorial focuses on Excel workbooks.
+
+**What if my chart doesn't display correctly in the presentation?**  
+Double-check your cell references and ensure the external workbook is accessible at runtime.
+
+**How can I get a temporary license for Aspose.Slides?**  
+Visit [Aspose's licensing page](https://purchase.aspose.com/temporary-license/) to request a temporary license.
+
+**Are there limitations on using free trial features of Aspose.Slides?**  
+The free trial may have some usage restrictions, such as watermarking in exported files.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

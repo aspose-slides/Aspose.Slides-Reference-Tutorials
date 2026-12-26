@@ -135,20 +135,20 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn? Triển khai giải ph
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tự động hóa các tác vụ PowerPoint trong Python, bao gồm tạo, chỉnh sửa và chuyển đổi bài thuyết trình.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện dùng để tự động hóa các tác vụ PowerPoint trong Python, bao gồm tạo, chỉnh sửa và chuyển đổi bài thuyết trình.
 
-2. **Làm thế nào để xử lý nhiều slide có hình dạng?**
-   - Lặp lại trên mỗi slide bằng cách sử dụng `pres.slides` và áp dụng quy trình lấy hình dạng cho từng hình dạng.
+**Làm thế nào để xử lý nhiều slide có hình dạng?**  
+Lặp lại trên mỗi slide bằng cách sử dụng `pres.slides` và áp dụng quy trình lấy hình dạng cho từng hình dạng.
 
-3. **Tôi có thể lấy văn bản thay thế từ hình ảnh trong nhóm hình dạng không?**
-   - Có, bằng cách lặp qua các hình dạng lồng nhau như minh họa trong hướng dẫn.
+**Tôi có thể lấy văn bản thay thế từ hình ảnh trong nhóm hình dạng không?**  
+Có, bằng cách lặp qua các hình dạng lồng nhau như minh họa trong hướng dẫn.
 
-4. **Tôi phải làm gì nếu thiếu văn bản thay thế cho một số hình dạng?**
-   - Thực hiện kiểm tra và cung cấp văn bản mặc định hoặc văn bản giữ chỗ khi cần thiết.
+**Tôi phải làm gì nếu thiếu văn bản thay thế cho một số hình dạng?**  
+Thực hiện kiểm tra và cung cấp văn bản mặc định hoặc văn bản giữ chỗ khi cần thiết.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Slides với các thư viện Python khác?**
-   - Tận dụng khả năng tương thích với các thư viện xử lý dữ liệu chuẩn như pandas để nâng cao chức năng.
+**Làm thế nào tôi có thể tích hợp Aspose.Slides với các thư viện Python khác?**  
+Tận dụng khả năng tương thích với các thư viện xử lý dữ liệu chuẩn như pandas để nâng cao chức năng.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

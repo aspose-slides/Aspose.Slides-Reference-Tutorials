@@ -134,16 +134,21 @@ Opanowałeś już ładowanie prezentacji PowerPoint i wyodrębnianie efektów an
 W celu dalszej eksploracji rozważ integrację tej funkcjonalności z innymi narzędziami lub API, których używasz codziennie. Eksperymentuj z różnymi funkcjami oferowanymi przez Aspose.Slides, aby odkryć jeszcze więcej sposobów, w jakie może ulepszyć Twoje projekty.
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja języka Python wymagana dla Aspose.Slides?**
-   - Aby zapewnić optymalną kompatybilność, zaleca się używanie języka Python 3.x.
-2. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Przetwarzaj slajdy w mniejszych partiach i upewnij się, że zasoby są zwalniane szybko.
-3. **Czy mogę wyodrębnić szczegóły animacji ze wszystkich typów slajdów?**
-   - Tak, pod warunkiem, że animacje zostaną zastosowane do kształtów w obrębie tych slajdów.
-4. **Co zrobić, jeśli instalacja się nie powiedzie?**
-   - Sprawdź swoją wersję Pythona i spróbuj zainstalować ją ponownie, używając `pip install --force-reinstall aspose.slides`.
-5. **Jak mogę uzyskać pomoc dotyczącą zaawansowanych funkcji?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od ekspertów społeczności.
+
+**Jaka jest minimalna wersja języka Python wymagana dla Aspose.Slides?**  
+Aby zapewnić optymalną kompatybilność, zaleca się używanie języka Python 3.x.
+
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Przetwarzaj slajdy w mniejszych partiach i upewnij się, że zasoby są zwalniane szybko.
+
+**Czy mogę wyodrębnić szczegóły animacji ze wszystkich typów slajdów?**  
+Tak, pod warunkiem, że animacje zostaną zastosowane do kształtów w obrębie tych slajdów.
+
+**Co zrobić, jeśli instalacja się nie powiedzie?**  
+Sprawdź swoją wersję Pythona i spróbuj zainstalować ją ponownie, używając `pip install --force-reinstall aspose.slides`.
+
+**Jak mogę uzyskać pomoc dotyczącą zaawansowanych funkcji?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od ekspertów społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Aby uzyskać szczegółowe informacje na temat interfejsu API, odwiedź stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

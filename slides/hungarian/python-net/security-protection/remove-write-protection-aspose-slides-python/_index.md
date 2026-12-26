@@ -119,20 +119,20 @@ Most már rendelkezel a PowerPoint fájlok írásvédelmének kezeléséhez szü
 
 ## GYIK szekció
 
-1. **Mi van, ha a PowerPoint fájlom az eltávolítás után is írásvédettként jelenik meg?**
-   - Győződjön meg arról, hogy érvényes licenccel rendelkezik, és hogy nincsenek további védelmi rétegek alkalmazva.
-   
-2. **Használhatom az Aspose.Slides for Pythont több platformon?**
-   - Igen, több platformon is kompatibilis Windows, macOS és Linux rendszerekkel.
+**Mi van, ha a PowerPoint fájlom az eltávolítás után is írásvédettként jelenik meg?**  
+Győződjön meg arról, hogy érvényes licenccel rendelkezik, és hogy nincsenek további védelmi rétegek alkalmazva.
 
-3. **Hogyan kezelhetek nagyméretű prezentációkat teljesítményproblémák nélkül?**
-   - Optimalizáld a kódodat, és fontold meg a feladatok kisebb műveletekre bontását.
+**Használhatom az Aspose.Slides for Pythont több platformon?**  
+Igen, több platformon is kompatibilis Windows, macOS és Linux rendszerekkel.
 
-4. **Hol találok további példákat az Aspose.Slides Python használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és mintákért.
+**Hogyan kezelhetek nagyméretű prezentációkat teljesítményproblémák nélkül?**  
+Optimalizáld a kódodat, és fontold meg a feladatok kisebb műveletekre bontását.
 
-5. **Mit tegyek, ha hibát tapasztalok a telepítés során?**
-   - Ellenőrizd a Python verzió kompatibilitását, és győződj meg arról, hogy az összes függőség megfelelően telepítve van.
+**Hol találok további példákat az Aspose.Slides Python használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és mintákért.
+
+**Mit tegyek, ha hibát tapasztalok a telepítés során?**  
+Ellenőrizd a Python verzió kompatibilitását, és győződj meg arról, hogy az összes függőség megfelelően telepítve van.
 
 ## Erőforrás
 

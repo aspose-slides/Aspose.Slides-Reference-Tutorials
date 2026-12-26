@@ -103,20 +103,21 @@ Al convertir presentaciones de PowerPoint a formato HTML5 con Aspose.Slides para
 Los próximos pasos podrían incluir explorar características más avanzadas de Aspose.Slides o integrar esta funcionalidad en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es HTML5?**  
-   HTML5 es un lenguaje de marcado utilizado para estructurar y presentar contenido en la web, admitiendo elementos multimedia de forma nativa.
 
-2. **¿Puedo personalizar las animaciones durante la conversión?**  
-   Sí, configure los ajustes de animación usando `html5_options` en Aspose.Slides.
+**¿Qué es HTML5?**  
+HTML5 es un lenguaje de marcado utilizado para estructurar y presentar contenido en la web, admitiendo elementos multimedia de forma nativa.
 
-3. **¿Es posible convertir presentaciones sin animaciones?**  
-   Por supuesto, configure ambos `animate_shapes` y `animate_transitions` a `False`.
+**¿Puedo personalizar las animaciones durante la conversión?**  
+Sí, configure los ajustes de animación usando `html5_options` en Aspose.Slides.
 
-4. **¿Qué pasa si encuentro errores durante la conversión?**  
-   Verifique las rutas de su directorio y asegúrese de que el archivo de entrada sea accesible y tenga el formato correcto.
+**¿Es posible convertir presentaciones sin animaciones?**  
+Por supuesto, configure ambos `animate_shapes` y `animate_transitions` a `False`.
 
-5. **¿Cómo puedo gestionar presentaciones grandes de forma eficiente?**  
-   Optimice el uso de la memoria convirtiendo en lotes más pequeños o ajustando la configuración de animación para mejorar el rendimiento.
+**¿Qué pasa si encuentro errores durante la conversión?**  
+Verifique las rutas de su directorio y asegúrese de que el archivo de entrada sea accesible y tenga el formato correcto.
+
+**¿Cómo puedo gestionar presentaciones grandes de forma eficiente?**  
+Optimice el uso de la memoria convirtiendo en lotes más pequeños o ajustando la configuración de animación para mejorar el rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

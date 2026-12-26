@@ -137,20 +137,20 @@ Genom att följa den här guiden har du framgångsrikt anpassat en SmartArt-nod 
 
 ## FAQ-sektion
 
-1. **Hur kan jag ändra storleken på punktbilden?**
-   - Justera `Stretch` läget för att passa olika storlekar eller ändra storlek på bilder manuellt innan du lägger till dem.
+**Hur kan jag ändra storleken på punktbilden?**  
+Justera `Stretch` läget för att passa olika storlekar eller ändra storlek på bilder manuellt innan du lägger till dem.
 
-2. **Vilka filformat stöds för anpassade punkter?**
-   - Vanliga format som JPEG, PNG och BMP stöds; säkerställ kompatibilitet genom att konvertera filer efter behov.
+**Vilka filformat stöds för anpassade punkter?**  
+Vanliga format som JPEG, PNG och BMP stöds; säkerställ kompatibilitet genom att konvertera filer efter behov.
 
-3. **Kan jag tillämpa den här anpassningen på alla noder i en SmartArt-grafik?**
-   - Ja, iterera igenom `smart.AllNodes` och tillämpa liknande inställningar på varje nod.
+**Kan jag tillämpa den här anpassningen på alla noder i en SmartArt-grafik?**  
+Ja, iterera igenom `smart.AllNodes` och tillämpa liknande inställningar på varje nod.
 
-4. **Vad ska jag göra om min bild inte laddas?**
-   - Kontrollera att filsökvägen är korrekt och se till att bilden finns på den platsen.
+**Vad ska jag göra om min bild inte laddas?**  
+Kontrollera att filsökvägen är korrekt och se till att bilden finns på den platsen.
 
-5. **Hur kan jag ytterligare anpassa min SmartArt-grafik?**
-   - Utforska andra fastigheter hos `ISmartArt` och `ISmartArtNode` för att justera färger, stilar med mera.
+**Hur kan jag ytterligare anpassa min SmartArt-grafik?**  
+Utforska andra fastigheter hos `ISmartArt` och `ISmartArtNode` för att justera färger, stilar med mera.
 
 ## Resurser
 

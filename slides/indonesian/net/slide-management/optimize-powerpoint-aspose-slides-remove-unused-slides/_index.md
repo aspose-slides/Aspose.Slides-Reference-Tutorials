@@ -148,20 +148,20 @@ Pertimbangkan untuk menjelajahi fitur lebih lanjut dalam pustaka Aspose.Slides u
 
 ## Bagian FAQ
 
-1. **Apa itu master slide?**
-   - Slide master berfungsi sebagai templat yang menentukan desain dan tata letak yang digunakan di seluruh presentasi PowerPoint.
+**Apa itu master slide?**  
+Slide master berfungsi sebagai templat yang menentukan desain dan tata letak yang digunakan di seluruh presentasi PowerPoint.
 
-2. **Bagaimana cara mengajukan lisensi untuk Aspose.Slides?**
-   - Ikuti langkah-langkah yang diuraikan dalam bagian "Menyiapkan Aspose.Slides untuk .NET" untuk menerapkan file lisensi yang Anda beli atau uji coba.
+**Bagaimana cara mengajukan lisensi untuk Aspose.Slides?**  
+Ikuti langkah-langkah yang diuraikan dalam bagian "Menyiapkan Aspose.Slides untuk .NET" untuk menerapkan file lisensi yang Anda beli atau uji coba.
 
-3. **Bisakah pengoptimalan ini meningkatkan waktu pemuatan?**
-   - Ya, menghapus konten yang tidak digunakan akan mengurangi ukuran file dan dapat mempercepat waktu muat selama presentasi.
+**Bisakah pengoptimalan ini meningkatkan waktu pemuatan?**  
+Ya, menghapus konten yang tidak digunakan akan mengurangi ukuran file dan dapat mempercepat waktu muat selama presentasi.
 
-4. **Apakah aman untuk menghapus slide master secara otomatis?**
-   - Aspose.Slides memastikan bahwa hanya slide master yang benar-benar tidak digunakan yang dihapus, menjaga integritas presentasi Anda.
+**Apakah aman untuk menghapus slide master secara otomatis?**  
+Aspose.Slides memastikan bahwa hanya slide master yang benar-benar tidak digunakan yang dihapus, menjaga integritas presentasi Anda.
 
-5. **Bagaimana cara menangani presentasi besar dengan banyak slide?**
-   - Pertimbangkan untuk memecah presentasi besar menjadi segmen yang lebih kecil atau mengoptimalkannya secara bertahap untuk mengelola penggunaan sumber daya secara efektif.
+**Bagaimana cara menangani presentasi besar dengan banyak slide?**  
+Pertimbangkan untuk memecah presentasi besar menjadi segmen yang lebih kecil atau mengoptimalkannya secara bertahap untuk mengelola penggunaan sumber daya secara efektif.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

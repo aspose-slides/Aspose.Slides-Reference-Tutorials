@@ -142,16 +142,20 @@ Aspose.Slides for .NET을 사용하여 글꼴 일관성을 유지하면서 프�
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있도록 해주는 라이브러리입니다.
-2. **라이선스 없이 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 모든 기능을 사용하려면 무료 체험판이나 임시 라이선스를 구매하는 것을 고려해 보세요.
-3. **.NET 프로젝트에 Aspose.Slides를 어떻게 설치합니까?**
-   - 위에 설명된 설치 방법 중 하나를 사용하여 NuGet을 통해 프로젝트에 추가하세요.
-4. **내장 글꼴이란 무엇이고, 왜 사용해야 합니까?**
-   - 내장된 글꼴은 파일 자체에 글꼴 데이터를 포함시켜 다양한 장치에서 프레젠테이션이 올바르게 표시되도록 보장합니다.
-5. **.NET용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 또는 [다운로드 페이지](https://releases.aspose.com/slides/net/) 자세한 정보와 지원을 원하시면.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있도록 해주는 라이브러리입니다.
+
+**라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 모든 기능을 사용하려면 무료 체험판이나 임시 라이선스를 구매하는 것을 고려해 보세요.
+
+**.NET 프로젝트에 Aspose.Slides를 어떻게 설치합니까?**  
+위에 설명된 설치 방법 중 하나를 사용하여 NuGet을 통해 프로젝트에 추가하세요.
+
+**내장 글꼴이란 무엇이고, 왜 사용해야 합니까?**  
+내장된 글꼴은 파일 자체에 글꼴 데이터를 포함시켜 다양한 장치에서 프레젠테이션이 올바르게 표시되도록 보장합니다.
+
+**.NET용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 또는 [다운로드 페이지](https://releases.aspose.com/slides/net/) 자세한 정보와 지원을 원하시면.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides .NET 참조](https://reference.aspose.com/slides/net/)

@@ -124,16 +124,21 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für .NET Verzeichnisse einrichten 
 Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides ohne Lizenz verwenden?** 
-   Ja, aber Sie werden auf Einschränkungen bei der Auswertung stoßen.
-2. **Wie aktualisiere ich Aspose.Slides nach der Installation?**
-   Verwenden Sie den Paketmanager, um Updates zu suchen und zu installieren.
-3. **In welchen Formaten kann Aspose.Slides Präsentationen speichern?**
-   Verschiedene Formate, darunter .pptx, .pdf und mehr.
-4. **Ist die Verzeichniserstellung mit dieser Methode sicher?**
-   Ja, es prüft die Existenz vor der Erstellung und vermeidet so Fehler.
-5. **Kann ich Präsentationsaktualisierungen mit Aspose.Slides automatisieren?**
-   Absolut! Automatisieren Sie Folienänderungen und -speicherungen nach Bedarf.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, aber Sie werden auf Einschränkungen bei der Auswertung stoßen.
+
+**Wie aktualisiere ich Aspose.Slides nach der Installation?**  
+Verwenden Sie den Paketmanager, um Updates zu suchen und zu installieren.
+
+**In welchen Formaten kann Aspose.Slides Präsentationen speichern?**  
+Verschiedene Formate, darunter .pptx, .pdf und mehr.
+
+**Ist die Verzeichniserstellung mit dieser Methode sicher?**  
+Ja, es prüft die Existenz vor der Erstellung und vermeidet so Fehler.
+
+**Kann ich Präsentationsaktualisierungen mit Aspose.Slides automatisieren?**  
+Absolut! Automatisieren Sie Folienänderungen und -speicherungen nach Bedarf.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

@@ -150,16 +150,21 @@ Nauczyłeś się, jak dostosowywać legendy wykresów i wartości osi za pomocą
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for .NET?**  
-   To potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
-2. **Jak mogę uzyskać licencję na Aspose.Slides?**  
-   Możesz uzyskać bezpłatną wersję próbną lub zakupić licencje za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-3. **Czy można zautomatyzować tworzenie wykresów w programie PowerPoint za pomocą Aspose.Slides?**  
-   Tak, możesz zautomatyzować dodawanie i modyfikowanie wykresów przy użyciu Aspose.Slides dla .NET.
-4. **Czy mogę dostosować wiele wykresów jednocześnie?**  
-   Choć ten samouczek koncentruje się na pojedynczych wykresach, przetwarzanie wsadowe jest możliwe poprzez iteracyjne przeglądanie slajdów i kształtów.
-5. **Na jakie typowe błędy należy uważać w Aspose.Slides?**  
-   Upewnij się, że ustawienia ścieżki dla dokumentów i licencji są prawidłowe, i ostrożnie zarządzaj zasobami, aby uniknąć wycieków pamięci.
+
+**Do czego służy Aspose.Slides for .NET?**  
+To potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
+
+**Jak mogę uzyskać licencję na Aspose.Slides?**  
+Możesz uzyskać bezpłatną wersję próbną lub zakupić licencje za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+
+**Czy można zautomatyzować tworzenie wykresów w programie PowerPoint za pomocą Aspose.Slides?**  
+Tak, możesz zautomatyzować dodawanie i modyfikowanie wykresów przy użyciu Aspose.Slides dla .NET.
+
+**Czy mogę dostosować wiele wykresów jednocześnie?**  
+Choć ten samouczek koncentruje się na pojedynczych wykresach, przetwarzanie wsadowe jest możliwe poprzez iteracyjne przeglądanie slajdów i kształtów.
+
+**Na jakie typowe błędy należy uważać w Aspose.Slides?**  
+Upewnij się, że ustawienia ścieżki dla dokumentów i licencji są prawidłowe, i ostrożnie zarządzaj zasobami, aby uniknąć wycieków pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

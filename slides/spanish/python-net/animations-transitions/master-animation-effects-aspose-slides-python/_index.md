@@ -130,16 +130,21 @@ Explore funciones más avanzadas como animaciones personalizadas o integre Aspos
 **Llamada a la acción:** ¡Comienza a implementar estas técnicas hoy y mejora tus presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **Qué es `EffectType` en Aspose.Slides?**
-   - Es una enumeración que define diferentes efectos de animación que puedes aplicar a las presentaciones.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, hay una prueba gratuita disponible. Para pruebas prolongadas o uso en producción, obtenga una licencia temporal o completa.
-3. **¿Es Python el único lenguaje compatible con Aspose.Slides?**
-   - No, admite varios idiomas, incluidos .NET y Java.
-4. **¿Cómo integro animaciones en presentaciones existentes?**
-   - Cargue su presentación utilizando la API de Aspose.Slides y aplique animaciones a diapositivas o elementos específicos.
-5. **¿Cuáles son algunos problemas comunes al comenzar a utilizar Aspose.Slides en Python?**
-   - Los problemas comunes incluyen errores de instalación, importaciones incorrectas y problemas de activación de la licencia.
+
+**Qué es `EffectType` en Aspose.Slides?**  
+Es una enumeración que define diferentes efectos de animación que puedes aplicar a las presentaciones.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, hay una prueba gratuita disponible. Para pruebas prolongadas o uso en producción, obtenga una licencia temporal o completa.
+
+**¿Es Python el único lenguaje compatible con Aspose.Slides?**  
+No, admite varios idiomas, incluidos .NET y Java.
+
+**¿Cómo integro animaciones en presentaciones existentes?**  
+Cargue su presentación utilizando la API de Aspose.Slides y aplique animaciones a diapositivas o elementos específicos.
+
+**¿Cuáles son algunos problemas comunes al comenzar a utilizar Aspose.Slides en Python?**  
+Los problemas comunes incluyen errores de instalación, importaciones incorrectas y problemas de activación de la licencia.
 
 ## Recursos
 - [Documentación de diapositivas de Aspose](https://reference.aspose.com/slides/python-net/)

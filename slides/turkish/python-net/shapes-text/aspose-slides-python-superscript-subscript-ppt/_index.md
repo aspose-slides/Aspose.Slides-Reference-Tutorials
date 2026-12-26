@@ -165,16 +165,20 @@ Sonraki adımlarda Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya otom
 
 ## SSS Bölümü
 
-1. **Çıkış değerlerini doğru şekilde nasıl ayarlarım?**
-   - Üst simge: Pozitif değerler (örneğin, 30). Alt simge: Negatif değerler (örneğin, -25).
-2. **Tek bir paragrafa birden fazla üst simge veya alt simge ekleyebilir miyim?**
-   - Evet, birden fazla oluştur `Portion` aynı paragraf içindeki nesneler.
-3. **Aspose.Slides Python entegrasyonunda karşılaşılan yaygın sorunlar nelerdir?**
-   - Ortamınızın doğru şekilde yapılandırıldığından ve uyumlu kitaplık sürümlerini kullandığınızdan emin olun.
-4. **Aspose.Slides for Python'ı ticari bir projede nasıl lisanslayabilirim?**
-   - Ticari lisans almak için satın alma sayfasını ziyaret edin: [Lisans Satın Al](https://purchase.aspose.com/buy).
-5. **Sunumları kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarını doğrulayın ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
+**Çıkış değerlerini doğru şekilde nasıl ayarlarım?**  
+Üst simge: Pozitif değerler (örneğin, 30). Alt simge: Negatif değerler (örneğin, -25).
+
+**Tek bir paragrafa birden fazla üst simge veya alt simge ekleyebilir miyim?**  
+Evet, birden fazla oluştur `Portion` aynı paragraf içindeki nesneler.
+
+**Aspose.Slides Python entegrasyonunda karşılaşılan yaygın sorunlar nelerdir?**  
+Ortamınızın doğru şekilde yapılandırıldığından ve uyumlu kitaplık sürümlerini kullandığınızdan emin olun.
+
+**Aspose.Slides for Python'ı ticari bir projede nasıl lisanslayabilirim?**  
+Ticari lisans almak için satın alma sayfasını ziyaret edin: [Lisans Satın Al](https://purchase.aspose.com/buy).
+
+**Sunumları kaydederken hatalarla karşılaşırsam ne olur?**  
+Dosya yollarını doğrulayın ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 

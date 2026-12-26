@@ -156,16 +156,20 @@ Aprendió a configurar una imagen como fondo de diapositiva con Aspose.Slides pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar imágenes de cualquier formato como fondo?**
-   - Sí, se admiten formatos comunes como JPG y PNG.
-2. **¿Existe un límite en el tamaño de las imágenes de fondo?**
-   - Si bien no existe un límite estricto, las imágenes más grandes pueden ralentizar la presentación.
-3. **¿Cómo puedo manejar varias diapositivas con el mismo fondo?**
-   - Recorra cada diapositiva de su presentación y aplique la misma configuración.
-4. **¿Puedo cambiar el modo de relleno de la imagen de fondo?**
-   - Sí, las opciones incluyen `Stretch`, `Tile`, y `Center`.
-5. **¿Qué pasa si mi licencia expira durante el desarrollo?**
-   - Su capacidad para guardar presentaciones puede estar limitada; renueve o solicite una licencia temporal.
+**¿Puedo utilizar imágenes de cualquier formato como fondo?**  
+Sí, se admiten formatos comunes como JPG y PNG.
+
+**¿Existe un límite en el tamaño de las imágenes de fondo?**  
+Si bien no existe un límite estricto, las imágenes más grandes pueden ralentizar la presentación.
+
+**¿Cómo puedo manejar varias diapositivas con el mismo fondo?**  
+Recorra cada diapositiva de su presentación y aplique la misma configuración.
+
+**¿Puedo cambiar el modo de relleno de la imagen de fondo?**  
+Sí, las opciones incluyen `Stretch`, `Tile`, y `Center`.
+
+**¿Qué pasa si mi licencia expira durante el desarrollo?**  
+Su capacidad para guardar presentaciones puede estar limitada; renueve o solicite una licencia temporal.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

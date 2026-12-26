@@ -143,16 +143,21 @@ Du har nu bemästrat hur man lägger till bilder, hanterar sektioner och impleme
 Utforska ytterligare funktioner i Aspose.Slides genom att dyka in i dess [dokumentation](https://reference.aspose.com/slides/net/)Experimentera med olika layouter, medietyper och övergångar för att förbättra dina presentationsdesigner.
 
 ## FAQ-sektion
-1. **Kan jag lägga till flera avsnitt i en enda bild?**
-   Ja, du kan koppla flera bilder till ett avsnitt med hjälp av `AddSection`.
-2. **Vilka format stöder Aspose.Slides förutom PPTX?**
-   Den stöder olika format inklusive PPT, ODP och PDF.
-3. **Hur ändrar jag layouten på en befintlig bild?**
-   Du kan ändra bildlayouter med hjälp av LayoutSlide-samlingen i ditt presentationsobjekt.
-4. **Kan jag använda Aspose.Slides för batchbearbetning av presentationer?**
-   Absolut, den är utformad för att hantera bulkoperationer effektivt.
-5. **Vad händer om min licens löper ut under utvecklingen?**
-   Överväg att ansöka om ett tillfälligt körkort eller förnya ditt befintliga körkort. [Asposes köpportal](https://purchase.aspose.com/buy).
+
+**Kan jag lägga till flera avsnitt i en enda bild?**  
+Ja, du kan koppla flera bilder till ett avsnitt med hjälp av `AddSection`.
+
+**Vilka format stöder Aspose.Slides förutom PPTX?**  
+Den stöder olika format inklusive PPT, ODP och PDF.
+
+**Hur ändrar jag layouten på en befintlig bild?**  
+Du kan ändra bildlayouter med hjälp av LayoutSlide-samlingen i ditt presentationsobjekt.
+
+**Kan jag använda Aspose.Slides för batchbearbetning av presentationer?**  
+Absolut, den är utformad för att hantera bulkoperationer effektivt.
+
+**Vad händer om min licens löper ut under utvecklingen?**  
+Överväg att ansöka om ett tillfälligt körkort eller förnya ditt befintliga körkort. [Asposes köpportal](https://purchase.aspose.com/buy).
 
 ## Resurser
 - **Dokumentation**Utforska mer på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

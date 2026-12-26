@@ -125,16 +125,21 @@ Sunum iş akışlarınızı daha da geliştirmek için Aspose.Slides'ın sunduğ
 **Harekete Geçirici Mesaj**:Hassas bilgilerinizi etkili bir şekilde korumak için bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı kullanmak için gereken minimum Python sürümü nedir?**
-   - Python 3.6 veya üzeri önerilir.
-2. **Hiçbir slayt eklemeden bir PowerPoint dosyasını şifreleyebilir miyim?**
-   - Evet, ancak kaydedilmesine izin verecek en az bir slayt olduğundan emin olun.
-3. **Şifreleme parolasını ayarladıktan sonra nasıl değiştirebilirim?**
-   - Mevcut şifrenizi kullanarak şifreyi çözün ve yeni bir şifreyle yeniden şifreleyin.
-4. **Aspose.Slides tüm PowerPoint dosya formatlarıyla uyumlu mudur?**
-   - Çoğu PPT, PPTX ve ODP formatını destekler.
-5. **Büyük sunumları optimize etmek için ipuçları nelerdir?**
-   - Şifrelemeden önce resim boyutlarını küçültün ve gereksiz öğeleri kaldırın.
+
+**Aspose.Slides'ı kullanmak için gereken minimum Python sürümü nedir?**  
+Python 3.6 veya üzeri önerilir.
+
+**Hiçbir slayt eklemeden bir PowerPoint dosyasını şifreleyebilir miyim?**  
+Evet, ancak kaydedilmesine izin verecek en az bir slayt olduğundan emin olun.
+
+**Şifreleme parolasını ayarladıktan sonra nasıl değiştirebilirim?**  
+Mevcut şifrenizi kullanarak şifreyi çözün ve yeni bir şifreyle yeniden şifreleyin.
+
+**Aspose.Slides tüm PowerPoint dosya formatlarıyla uyumlu mudur?**  
+Çoğu PPT, PPTX ve ODP formatını destekler.
+
+**Büyük sunumları optimize etmek için ipuçları nelerdir?**  
+Şifrelemeden önce resim boyutlarını küçültün ve gereksiz öğeleri kaldırın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

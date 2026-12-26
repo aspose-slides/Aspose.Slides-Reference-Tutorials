@@ -158,16 +158,21 @@ In deze tutorial heb je geleerd hoe je een nieuwe presentatie maakt, SmartArt-af
 **Volgende stappen:** Experimenteer met verschillende SmartArt-indelingen en ontdek de extra functies van de Aspose.Slides-bibliotheek om uw presentaties verder te verbeteren.
 
 ## FAQ-sectie (H2)
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, er is een proefversie beschikbaar. Voor volledige functionaliteit kunt u overwegen een tijdelijke licentie aan te schaffen of te verkrijgen.
-2. **Hoe pas ik SmartArt-kleuren aan in Aspose.Slides?**
-   - Gebruik de `ISmartArtNode` Eigenschappen om knooppuntspecifieke kleuren en stijlen programmatisch in te stellen.
-3. **Is Aspose.Slides compatibel met alle PowerPoint-versies?**
-   - De nieuwste formaten worden ondersteund en zijn dus compatibel met verschillende PowerPoint-versies.
-4. **Kan ik Aspose.Slides integreren met andere .NET-bibliotheken?**
-   - Ja, het integreert naadloos met diverse .NET-technologieën voor verbeterde functionaliteit.
-5. **Hoe los ik veelvoorkomende problemen met SmartArt in Aspose.Slides op?**
-   - Raadpleeg de documentatie en forums voor oplossingen voor veelvoorkomende problemen of fouten die u tijdens de implementatie tegenkomt.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, er is een proefversie beschikbaar. Voor volledige functionaliteit kunt u overwegen een tijdelijke licentie aan te schaffen of te verkrijgen.
+
+**Hoe pas ik SmartArt-kleuren aan in Aspose.Slides?**  
+Gebruik de `ISmartArtNode` Eigenschappen om knooppuntspecifieke kleuren en stijlen programmatisch in te stellen.
+
+**Is Aspose.Slides compatibel met alle PowerPoint-versies?**  
+De nieuwste formaten worden ondersteund en zijn dus compatibel met verschillende PowerPoint-versies.
+
+**Kan ik Aspose.Slides integreren met andere .NET-bibliotheken?**  
+Ja, het integreert naadloos met diverse .NET-technologieën voor verbeterde functionaliteit.
+
+**Hoe los ik veelvoorkomende problemen met SmartArt in Aspose.Slides op?**  
+Raadpleeg de documentatie en forums voor oplossingen voor veelvoorkomende problemen of fouten die u tijdens de implementatie tegenkomt.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://docs.aspose.com/slides/net/)

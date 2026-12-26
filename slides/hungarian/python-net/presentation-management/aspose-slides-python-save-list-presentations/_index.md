@@ -123,16 +123,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan menthetünk prezentációka
 **Következő lépések:** Próbálj meg egy teljes funkcionalitású alkalmazást megvalósítani, amely automatizálja a teljes prezentációs munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár különféle formátumú prezentációk kezeléséhez Python használatával.
-2. **Hogyan tudom beállítani az Aspose.Slides-t a gépemen?**
-   - Telepítsd pip-en keresztül, és kövesd a fent részletezett licencelési lépéseket.
-3. **Elmenthetek egy prezentációt különböző formátumokban?**
-   - Igen, fedezd fel `slides.export.SaveFormat` a támogatott opciókhoz.
-4. **Mi van, ha a könyvtáram nem létezik a fájlok listázásakor?**
-   - A kivételek kezelése try-except blokkokkal történik a hibák szabályos kezelése érdekében.
-5. **Vannak-e teljesítménybeli következményei annak, ha gyakran mentünk nagyméretű prezentációkat?**
-   - Fontolja meg a fájlműveletek optimalizálását és az erőforrások hatékony kezelését a hatás minimalizálása érdekében.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár különféle formátumú prezentációk kezeléséhez Python használatával.
+
+**Hogyan tudom beállítani az Aspose.Slides-t a gépemen?**  
+Telepítsd pip-en keresztül, és kövesd a fent részletezett licencelési lépéseket.
+
+**Elmenthetek egy prezentációt különböző formátumokban?**  
+Igen, fedezd fel `slides.export.SaveFormat` a támogatott opciókhoz.
+
+**Mi van, ha a könyvtáram nem létezik a fájlok listázásakor?**  
+A kivételek kezelése try-except blokkokkal történik a hibák szabályos kezelése érdekében.
+
+**Vannak-e teljesítménybeli következményei annak, ha gyakran mentünk nagyméretű prezentációkat?**  
+Fontolja meg a fájlműveletek optimalizálását és az erőforrások hatékony kezelését a hatás minimalizálása érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -200,12 +200,14 @@ By following this guide, you've learned how to create a pie chart in PowerPoint 
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A powerful library that allows creation and manipulation of PowerPoint presentations programmatically.
-2. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a trial license or evaluate its capabilities before purchasing.
-3. **What are some other chart types I can create?**
-   - Apart from pie charts, you can create bar charts, line graphs, scatter plots, and more using Aspose.Slides.
+**What is Aspose.Slides?**  
+A powerful library that allows creation and manipulation of PowerPoint presentations programmatically.
+
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a trial license or evaluate its capabilities before purchasing.
+
+**What are some other chart types I can create?**  
+Apart from pie charts, you can create bar charts, line graphs, scatter plots, and more using Aspose.Slides.
 
 ## Keyword Recommendations
 - "Aspose.Slides for Python"

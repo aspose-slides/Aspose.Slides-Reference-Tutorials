@@ -146,16 +146,21 @@ Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak PowerPoint slaytların�
 Farkı görmek için bu teknikleri bir sonraki projenizde uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Slaytlarım yeniden boyutlandırıldıktan sonra bile dağınık görünüyorsa ne yapmalıyım?**
-   - Slayt içeriğini basitleştirmeyi veya açıklık için ek slaytlar kullanmayı düşünün.
-2. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Aspose Java ve Python da dahil olmak üzere çeşitli platformlar için kütüphaneler sunuyor.
-3. **Slayt boyutlarını ayarlarken farklı en boy oranlarını nasıl idare edebilirim?**
-   - Kullanın `SlideSizeScaleType` İçerik ölçeklemesini buna göre ayarlama seçenekleri.
-4. **Aspose.Slides ile işleyebileceğim slayt sayısında bir sınırlama var mı?**
-   - Teknik olarak sistem kaynaklarıyla sınırlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.
-5. **Birden fazla sunumu aynı anda toplu olarak işleyebilir miyim?**
-   - Evet, birden fazla dosyayı yönetmek için döngüleri veya paralel işleme tekniklerini uygulayın.
+
+**Slaytlarım yeniden boyutlandırıldıktan sonra bile dağınık görünüyorsa ne yapmalıyım?**  
+Slayt içeriğini basitleştirmeyi veya açıklık için ek slaytlar kullanmayı düşünün.
+
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose Java ve Python da dahil olmak üzere çeşitli platformlar için kütüphaneler sunuyor.
+
+**Slayt boyutlarını ayarlarken farklı en boy oranlarını nasıl idare edebilirim?**  
+Kullanın `SlideSizeScaleType` İçerik ölçeklemesini buna göre ayarlama seçenekleri.
+
+**Aspose.Slides ile işleyebileceğim slayt sayısında bir sınırlama var mı?**  
+Teknik olarak sistem kaynaklarıyla sınırlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.
+
+**Birden fazla sunumu aynı anda toplu olarak işleyebilir miyim?**  
+Evet, birden fazla dosyayı yönetmek için döngüleri veya paralel işleme tekniklerini uygulayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

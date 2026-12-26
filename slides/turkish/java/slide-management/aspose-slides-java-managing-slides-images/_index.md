@@ -176,9 +176,12 @@ Aspose.Slides ile çalışırken en iyi performansı elde etmek için aşağıda
 Artık Aspose.Slides Java kullanarak slaytları ve görselleri yönetmek için sağlam bir temele sahipsiniz. Bu güçlü araç, sunum oluşturma iş akışınızı kolaylaştırabilir, kaliteyi artırırken zamandan tasarruf etmenizi sağlar. Daha gelişmiş özellikleri keşfedin veya bir sonraki adımlarda Aspose.Slides'ı daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-1. **Minimum JDK sürümü nedir?**
-   - Aspose.Slides for Java'nın en son sürümlerini kullanmak için en azından JDK 16'ya ihtiyacınız var.
-2. **Mevcut sunumları Aspose.Slides ile düzenleyebilir miyim?**
-   - Evet, Aspose.Slides'ı kullanarak mevcut PPTX dosyalarını açabilir, düzenleyebilir ve kaydedebilirsiniz.
-3. **Büyük resim dosyalarını nasıl işlerim?**
-   - Performansı artırmak için görsellerinizi yeniden boyutlandırarak optimize edin.
+
+**Minimum JDK sürümü nedir?**  
+Aspose.Slides for Java'nın en son sürümlerini kullanmak için en azından JDK 16'ya ihtiyacınız var.
+
+**Mevcut sunumları Aspose.Slides ile düzenleyebilir miyim?**  
+Evet, Aspose.Slides'ı kullanarak mevcut PPTX dosyalarını açabilir, düzenleyebilir ve kaydedebilirsiniz.
+
+**Büyük resim dosyalarını nasıl işlerim?**  
+Performansı artırmak için görsellerinizi yeniden boyutlandırarak optimize edin.

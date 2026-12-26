@@ -146,16 +146,21 @@ Aspose.Slides for .NET 提供了许多实际应用程序：
 到目前为止，您应该已经对如何使用 Aspose.Slides .NET 创建和配置演示文稿幻灯片有了深入的了解。您已经学习了如何添加自定义背景、组织各个部分以及实现 SummaryZoomFrames 等高级功能。为了继续探索 Aspose.Slides 的功能，您可以考虑深入研究更复杂的功能，例如动画或将您的演示文稿与其他系统集成。
 
 ## 常见问题解答部分
-1. **如何动态改变背景颜色？**
-   - 您可以使用预定义的颜色来设置颜色 `Color` C# 中的对象或使用 RGB 值来自定义颜色。
-2. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，它针对性能进行了优化，但要注意超大型演示文稿的资源使用情况。
-3. **SummaryZoomFrames 有哪些替代品？**
-   - 您可以使用缩略图或概览幻灯片作为提供摘要视图的替代方法。
-4. **是否支持导出除 PPTX 之外的格式的演示文稿？**
-   - 是的，Aspose.Slides 支持多种导出格式，包括 PDF 和图像文件。
-5. **如何解决 Aspose.Slides 的问题？**
-   - 检查 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻找解决方案或在那里发布您的问题。
+
+**如何动态改变背景颜色？**  
+您可以使用预定义的颜色来设置颜色 `Color` C# 中的对象或使用 RGB 值来自定义颜色。
+
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，它针对性能进行了优化，但要注意超大型演示文稿的资源使用情况。
+
+**SummaryZoomFrames 有哪些替代品？**  
+您可以使用缩略图或概览幻灯片作为提供摘要视图的替代方法。
+
+**是否支持导出除 PPTX 之外的格式的演示文稿？**  
+是的，Aspose.Slides 支持多种导出格式，包括 PDF 和图像文件。
+
+**如何解决 Aspose.Slides 的问题？**  
+检查 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻找解决方案或在那里发布您的问题。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

@@ -128,20 +128,21 @@ Ya dominas el relleno de formas con colores sólidos con Aspose.Slides para .NET
 - Explore funciones más avanzadas en Aspose.Slides para personalizar aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo cambiar el color de la forma dinámicamente según los datos?**
-   - Utilice la lógica condicional dentro de su código C# para asignar colores mediante programación según criterios específicos o valores de conjuntos de datos.
 
-2. **¿Puede Aspose.Slides integrarse con otras aplicaciones .NET?**
-   - ¡Por supuesto! Aspose.Slides se integra a la perfección en diversos proyectos .NET, optimizando funcionalidades como sistemas de informes automatizados y herramientas educativas.
+**¿Cómo puedo cambiar el color de la forma dinámicamente según los datos?**  
+Utilice la lógica condicional dentro de su código C# para asignar colores mediante programación según criterios específicos o valores de conjuntos de datos.
 
-3. **¿Qué pasa si encuentro un error al guardar la presentación?**
-   - Asegúrese de que la ruta de su archivo sea válida y accesible. Compruebe que tenga permisos suficientes para escribir archivos en el directorio especificado.
+**¿Puede Aspose.Slides integrarse con otras aplicaciones .NET?**  
+¡Por supuesto! Aspose.Slides se integra a la perfección en diversos proyectos .NET, optimizando funcionalidades como sistemas de informes automatizados y herramientas educativas.
 
-4. **¿Cómo aplico diferentes colores a múltiples formas en una diapositiva?**
-   - Itere sobre cada forma dentro de una diapositiva, aplicando rellenos de color únicos según sus requisitos usando bucles y condicionales.
+**¿Qué pasa si encuentro un error al guardar la presentación?**  
+Asegúrese de que la ruta de su archivo sea válida y accesible. Compruebe que tenga permisos suficientes para escribir archivos en el directorio especificado.
 
-5. **¿Existe soporte para rellenos degradados o de patrones con Aspose.Slides?**
-   - ¡Sí! Explora `FillType.Gradient` o `FillType.Pattern` para aplicar estilos de relleno más complejos más allá de los colores sólidos.
+**¿Cómo aplico diferentes colores a múltiples formas en una diapositiva?**  
+Itere sobre cada forma dentro de una diapositiva, aplicando rellenos de color únicos según sus requisitos usando bucles y condicionales.
+
+**¿Existe soporte para rellenos degradados o de patrones con Aspose.Slides?**  
+¡Sí! Explora `FillType.Gradient` o `FillType.Pattern` para aplicar estilos de relleno más complejos más allá de los colores sólidos.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

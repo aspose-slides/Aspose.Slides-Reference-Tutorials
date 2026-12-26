@@ -180,16 +180,20 @@ Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tập tin PowerPoint lớn như thế nào?**
-   - Hãy cân nhắc việc tối ưu hóa nội dung slide trước khi chuyển đổi hoặc sử dụng các kỹ thuật xử lý hàng loạt.
-2. **Tôi có thể chuyển đổi các slide có thành phần đa phương tiện không?**
-   - Có, Aspose.Slides hỗ trợ đa phương tiện; hãy đảm bảo đầu ra HTML của bạn có thể hiển thị chính xác những nội dung này.
-3. **Cách tốt nhất để quản lý giấy phép cho Aspose.Slides là gì?**
-   - Sử dụng giấy phép tạm thời trong quá trình phát triển và mua giấy phép đầy đủ cho môi trường sản xuất.
-4. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Kiểm tra nhật ký lỗi, đảm bảo đường dẫn tệp chính xác và xác minh rằng môi trường của bạn đáp ứng mọi yêu cầu.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Tôi phải xử lý các tập tin PowerPoint lớn như thế nào?**  
+Hãy cân nhắc việc tối ưu hóa nội dung slide trước khi chuyển đổi hoặc sử dụng các kỹ thuật xử lý hàng loạt.
+
+**Tôi có thể chuyển đổi các slide có thành phần đa phương tiện không?**  
+Có, Aspose.Slides hỗ trợ đa phương tiện; hãy đảm bảo đầu ra HTML của bạn có thể hiển thị chính xác những nội dung này.
+
+**Cách tốt nhất để quản lý giấy phép cho Aspose.Slides là gì?**  
+Sử dụng giấy phép tạm thời trong quá trình phát triển và mua giấy phép đầy đủ cho môi trường sản xuất.
+
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Kiểm tra nhật ký lỗi, đảm bảo đường dẫn tệp chính xác và xác minh rằng môi trường của bạn đáp ứng mọi yêu cầu.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose Slides .NET](https://reference.aspose.com/slides/net/)

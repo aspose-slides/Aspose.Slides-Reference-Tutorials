@@ -146,20 +146,20 @@ Tutorial ini membahas cara menyiapkan templat PowerPoint, mengkloning slide deng
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan .NET CLI, Manajer Paket, atau UI NuGet seperti yang dijelaskan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan .NET CLI, Manajer Paket, atau UI NuGet seperti yang dijelaskan di bagian pengaturan.
 
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Uji coba gratis tersedia, tetapi pertimbangkan untuk membeli lisensi untuk fitur yang diperluas.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Uji coba gratis tersedia, tetapi pertimbangkan untuk membeli lisensi untuk fitur yang diperluas.
 
-3. **Jenis media apa yang dapat dihubungkan menggunakan Kontrol ActiveX?**
-   - Video dalam format yang didukung seperti MP4 dapat ditautkan langsung dalam presentasi.
+**Jenis media apa yang dapat dihubungkan menggunakan Kontrol ActiveX?**  
+Video dalam format yang didukung seperti MP4 dapat ditautkan langsung dalam presentasi.
 
-4. **Bagaimana cara mengatasi masalah video yang hilang pada presentasi saya?**
-   - Verifikasi jalur file dan pastikan PowerPoint Anda mendukung format video yang digunakan.
+**Bagaimana cara mengatasi masalah video yang hilang pada presentasi saya?**  
+Verifikasi jalur file dan pastikan PowerPoint Anda mendukung format video yang digunakan.
 
-5. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Kompatibel dengan berbagai lingkungan .NET, termasuk .NET Framework dan .NET Core/5+.
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Kompatibel dengan berbagai lingkungan .NET, termasuk .NET Framework dan .NET Core/5+.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

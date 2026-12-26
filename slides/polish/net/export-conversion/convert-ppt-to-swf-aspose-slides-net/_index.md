@@ -160,20 +160,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Odkryj więcej funkcji w [Dokumenta
 
 ## Sekcja FAQ
 
-1. **Czy mogę konwertować pliki PPTX bezpośrednio do formatu SWF?**
-   - Tak, Aspose.Slides bezproblemowo obsługuje konwersję PPTX i innych formatów do SWF.
+**Czy mogę konwertować pliki PPTX bezpośrednio do formatu SWF?**  
+Tak, Aspose.Slides bezproblemowo obsługuje konwersję PPTX i innych formatów do SWF.
 
-2. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**
-   - Upewnij się, że na Twoim komputerze jest zainstalowany .NET, aby móc efektywnie korzystać z Aspose.Slides.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**  
+Upewnij się, że na Twoim komputerze jest zainstalowany .NET, aby móc efektywnie korzystać z Aspose.Slides.
 
-3. **Jak rozwiązywać problemy związane z błędami konwersji?**
-   - Sprawdź ścieżkę pliku, upewnij się, że wszystkie niezbędne pakiety są zainstalowane i zapoznaj się z dokumentacją Aspose, aby poznać rozwiązania konkretnych błędów.
+**Jak rozwiązywać problemy związane z błędami konwersji?**  
+Sprawdź ścieżkę pliku, upewnij się, że wszystkie niezbędne pakiety są zainstalowane i zapoznaj się z dokumentacją Aspose, aby poznać rozwiązania konkretnych błędów.
 
-4. **Czy mogę dostosować funkcje przeglądarki SWF?**
-   - Chociaż możliwa jest ograniczona personalizacja poprzez `SwfOptions`, obszerne modyfikacje wymagają narzędzi do edycji po konwersji.
+**Czy mogę dostosować funkcje przeglądarki SWF?**  
+Chociaż możliwa jest ograniczona personalizacja poprzez `SwfOptions`, obszerne modyfikacje wymagają narzędzi do edycji po konwersji.
 
-5. **Czy jest dostępna bezpłatna wersja Aspose.Slides?**
-   - Bezpłatna wersja próbna i tymczasowa licencja są dostępne do celów testowych pod adresem [Postawić](https://releases.aspose.com/slides/net/).
+**Czy jest dostępna bezpłatna wersja Aspose.Slides?**  
+Bezpłatna wersja próbna i tymczasowa licencja są dostępne do celów testowych pod adresem [Postawić](https://releases.aspose.com/slides/net/).
 
 ## Zasoby
 

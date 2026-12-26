@@ -138,20 +138,20 @@ Próbáld meg megvalósítani ezeket a lépéseket még ma, hogy átalakítsd a 
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
 
-2. **Használhatom ezt a funkciót licenc vásárlása nélkül?**
-   - Igen, kezdje az ingyenes próbaverzióval, hogy kipróbálja a képességeit.
+**Használhatom ezt a funkciót licenc vásárlása nélkül?**  
+Igen, kezdje az ingyenes próbaverzióval, hogy kipróbálja a képességeit.
 
-3. **Milyen hangformátumok támogatottak?**
-   - Az Aspose.Slides támogatja az olyan elterjedt hangformátumokat, mint a WAV és az MP3.
+**Milyen hangformátumok támogatottak?**  
+Az Aspose.Slides támogatja az olyan elterjedt hangformátumokat, mint a WAV és az MP3.
 
-4. **Hogyan oldhatom meg a lejátszási problémákat a prezentációkban?**
-   - Ellenőrizze a fájlelérési utakat és az engedélyeket, gondoskodjon a megfelelő hangformátum használatáról, és győződjön meg arról, hogy a prezentációs beállítások összhangban vannak a kívánt kimenettel.
+**Hogyan oldhatom meg a lejátszási problémákat a prezentációkban?**  
+Ellenőrizze a fájlelérési utakat és az engedélyeket, gondoskodjon a megfelelő hangformátum használatáról, és győződjön meg arról, hogy a prezentációs beállítások összhangban vannak a kívánt kimenettel.
 
-5. **Lehetséges videót hangkockákkal együtt beágyazni?**
-   - Igen, az Aspose.Slides lehetővé teszi mindkét médiatípus beágyazását, növelve a multimédiás integráció lehetőségeit.
+**Lehetséges videót hangkockákkal együtt beágyazni?**  
+Igen, az Aspose.Slides lehetővé teszi mindkét médiatípus beágyazását, növelve a multimédiás integráció lehetőségeit.
 
 ## Erőforrás
 

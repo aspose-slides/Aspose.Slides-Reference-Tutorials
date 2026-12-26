@@ -148,16 +148,21 @@ Der Zugriff auf Kommentare aus PowerPoint-Folien mit Aspose.Slides für Java ist
 Um Aspose.Slides weiter zu erkunden, sollten Sie mit anderen Funktionen wie der Folienbearbeitung oder der Konvertierung von Präsentationen in andere Formate experimentieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Java?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien in Java.
-2. **Kann ich auf Kommentare mehrerer Folien gleichzeitig zugreifen?**
-   - Ja, gehen Sie alle Autoren und ihre zugehörigen Kommentare in der gesamten Präsentation durch.
-3. **Wie bewältige ich große Präsentationen effizient?**
-   - Entsorgen `Presentation` Objekte umgehend und ziehen Sie in Erwägung, die Folien bei Bedarf in Abschnitten abzuarbeiten.
-4. **Ist es möglich, Folienkommentare mit Aspose.Slides zu ändern?**
-   - Derzeit können Sie auf Kommentare zugreifen, diese jedoch nicht direkt ändern. Sie können jedoch Folien mit aktualisiertem Inhalt neu erstellen.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Codebeispiele.
+
+**Was ist Aspose.Slides für Java?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien in Java.
+
+**Kann ich auf Kommentare mehrerer Folien gleichzeitig zugreifen?**  
+Ja, gehen Sie alle Autoren und ihre zugehörigen Kommentare in der gesamten Präsentation durch.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Entsorgen `Presentation` Objekte umgehend und ziehen Sie in Erwägung, die Folien bei Bedarf in Abschnitten abzuarbeiten.
+
+**Ist es möglich, Folienkommentare mit Aspose.Slides zu ändern?**  
+Derzeit können Sie auf Kommentare zugreifen, diese jedoch nicht direkt ändern. Sie können jedoch Folien mit aktualisiertem Inhalt neu erstellen.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

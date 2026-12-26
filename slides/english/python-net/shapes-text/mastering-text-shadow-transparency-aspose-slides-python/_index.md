@@ -131,16 +131,21 @@ Explore further by experimenting with other effects in Aspose.Slides or integrat
 **Call to Action**: Dive deeper into the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) and start creating more dynamic presentations today!
 
 ## FAQ Section
-1. **Can I apply different transparency levels?**
-   - Yes, adjust the alpha value in `Color.from_argb` to set any desired transparency level.
-2. **How do I manage multiple slides with this feature?**
-   - Loop through each slide using `for slide in pres.slides`.
-3. **What if my text doesn't have shadows?**
-   - Ensure your text has shadow effects enabled via the PowerPoint interface before applying changes programmatically.
-4. **Is there a way to automate batch processing of presentations?**
-   - Yes, script batch operations using loops and file handling in Python.
-5. **Where can I get support if I encounter issues?**
-   - Visit [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for community help or contact Aspose directly.
+
+**Can I apply different transparency levels?**  
+Yes, adjust the alpha value in `Color.from_argb` to set any desired transparency level.
+
+**How do I manage multiple slides with this feature?**  
+Loop through each slide using `for slide in pres.slides`.
+
+**What if my text doesn't have shadows?**  
+Ensure your text has shadow effects enabled via the PowerPoint interface before applying changes programmatically.
+
+**Is there a way to automate batch processing of presentations?**  
+Yes, script batch operations using loops and file handling in Python.
+
+**Where can I get support if I encounter issues?**  
+Visit [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for community help or contact Aspose directly.
 
 ## Resources
 - **Documentation**: Learn more at [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

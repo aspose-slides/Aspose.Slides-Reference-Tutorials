@@ -114,16 +114,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chuyển đổi ghi
 Các bước tiếp theo bao gồm thử nghiệm các tính năng khác của Aspose.Slides hoặc tích hợp nó vào quy trình làm việc hiện tại của bạn. Hãy thử nó trong dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides?**
-   - Tải thư viện qua pip và thiết lập môi trường như mô tả.
-2. **Tôi có thể chuyển đổi nhiều bản trình bày cùng lúc không?**
-   - Có, hãy lặp lại các tệp và áp dụng logic chuyển đổi cho từng tệp.
-3. **Nếu ghi chú của tôi không xuất hiện trong tệp PDF thì sao?**
-   - Hãy đảm bảo rằng bài thuyết trình của bạn thực sự có ghi chú; nếu không, chúng sẽ không được chuyển đổi.
-4. **Có hạn chế nào đối với giấy phép miễn phí không?**
-   - Bản dùng thử miễn phí có thể có giới hạn sử dụng hoặc hình mờ; hãy cân nhắc sử dụng giấy phép tạm thời để có đầy đủ chức năng trong quá trình thử nghiệm.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**
-   - Quản lý tài nguyên hệ thống cẩn thận và làm theo các mẹo được cung cấp trong phần Cân nhắc về hiệu suất.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides?**  
+Tải thư viện qua pip và thiết lập môi trường như mô tả.
+
+**Tôi có thể chuyển đổi nhiều bản trình bày cùng lúc không?**  
+Có, hãy lặp lại các tệp và áp dụng logic chuyển đổi cho từng tệp.
+
+**Nếu ghi chú của tôi không xuất hiện trong tệp PDF thì sao?**  
+Hãy đảm bảo rằng bài thuyết trình của bạn thực sự có ghi chú; nếu không, chúng sẽ không được chuyển đổi.
+
+**Có hạn chế nào đối với giấy phép miễn phí không?**  
+Bản dùng thử miễn phí có thể có giới hạn sử dụng hoặc hình mờ; hãy cân nhắc sử dụng giấy phép tạm thời để có đầy đủ chức năng trong quá trình thử nghiệm.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**  
+Quản lý tài nguyên hệ thống cẩn thận và làm theo các mẹo được cung cấp trong phần Cân nhắc về hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

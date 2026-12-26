@@ -139,16 +139,20 @@ Sebagai langkah selanjutnya, jelajahi lebih banyak fitur Aspose.Slides dengan me
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram dalam Python.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi semua fitur sepenuhnya.
-3. **Bagaimana saya memastikan skrip saya menangani berkas besar secara efisien?**
-   - Gunakan pengelola konteks dan perbarui pustaka Anda secara berkala untuk mengoptimalkan kinerja.
-4. **Bagaimana jika SmartArt tidak dikenali dalam presentasi saya?**
-   - Periksa ulang jenis bentuk menggunakan `isinstance` untuk mengonfirmasi bahwa itu adalah objek SmartArt.
-5. **Bisakah Aspose.Slides diintegrasikan dengan pustaka Python lainnya?**
-   - Tentu saja, Anda dapat memanfaatkan API-nya bersama pustaka seperti pandas atau matplotlib untuk tugas pemrosesan data dan visualisasi yang lebih baik.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram dalam Python.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi semua fitur sepenuhnya.
+
+**Bagaimana saya memastikan skrip saya menangani berkas besar secara efisien?**  
+Gunakan pengelola konteks dan perbarui pustaka Anda secara berkala untuk mengoptimalkan kinerja.
+
+**Bagaimana jika SmartArt tidak dikenali dalam presentasi saya?**  
+Periksa ulang jenis bentuk menggunakan `isinstance` untuk mengonfirmasi bahwa itu adalah objek SmartArt.
+
+**Bisakah Aspose.Slides diintegrasikan dengan pustaka Python lainnya?**  
+Tentu saja, Anda dapat memanfaatkan API-nya bersama pustaka seperti pandas atau matplotlib untuk tugas pemrosesan data dan visualisasi yang lebih baik.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)

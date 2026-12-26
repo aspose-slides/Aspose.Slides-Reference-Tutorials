@@ -125,20 +125,20 @@ Sie können nun SmartArt in PowerPoint mit Aspose.Slides für Python bearbeiten.
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
 
-2. **Kann ich SmartArt-Knoten bearbeiten, ohne andere Elemente zu beeinflussen?**
-   - Ja, indem Sie gezielt SmartArt-Objekte und deren untergeordnete Knoten ansprechen.
+**Kann ich SmartArt-Knoten bearbeiten, ohne andere Elemente zu beeinflussen?**  
+Ja, indem Sie gezielt SmartArt-Objekte und deren untergeordnete Knoten ansprechen.
 
-3. **Was passiert, wenn beim Knotenzugriff ein Fehler auftritt?**
-   - Stellen Sie sicher, dass die Form ein SmartArt-Objekt ist.
+**Was passiert, wenn beim Knotenzugriff ein Fehler auftritt?**  
+Stellen Sie sicher, dass die Form ein SmartArt-Objekt ist.
 
-4. **Ist es möglich, Präsentationsaktualisierungen mit dieser Methode zu automatisieren?**
-   - Absolut! Automatisieren Sie datengesteuerte Aktualisierungen innerhalb von SmartArt-Strukturen für mehr Effizienz.
+**Ist es möglich, Präsentationsaktualisierungen mit dieser Methode zu automatisieren?**  
+Absolut! Automatisieren Sie datengesteuerte Aktualisierungen innerhalb von SmartArt-Strukturen für mehr Effizienz.
 
-5. **Wo finde ich zusätzliche Ressourcen oder Unterstützung?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) und die [Support-Forum](https://forum.aspose.com/c/slides/11) für weitere Informationen.
+**Wo finde ich zusätzliche Ressourcen oder Unterstützung?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) und die [Support-Forum](https://forum.aspose.com/c/slides/11) für weitere Informationen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides-Referenz](https://reference.aspose.com/slides/python-net/)

@@ -129,16 +129,21 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet más f
 Nyugodtan kísérletezz a mellékelt kóddal, és integráld a projektjeidbe!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését Python környezetekben.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Igényeljen egyet a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval.
-4. **Milyen gyakori problémák merülhetnek fel a prezentáció tulajdonságainak elérésekor?**
-   - Fájlútvonal-hibák és könyvtártelepítési problémák.
-5. **Hogyan integrálhatom az Aspose.Slides-t a meglévő Python projektembe?**
-   - Telepítsd pip-en keresztül, és kövesd az ebben az útmutatóban leírt beállítási lépéseket.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését Python környezetekben.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Igényeljen egyet a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval.
+
+**Milyen gyakori problémák merülhetnek fel a prezentáció tulajdonságainak elérésekor?**  
+Fájlútvonal-hibák és könyvtártelepítési problémák.
+
+**Hogyan integrálhatom az Aspose.Slides-t a meglévő Python projektembe?**  
+Telepítsd pip-en keresztül, és kövesd az ebben az útmutatóban leírt beállítási lépéseket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

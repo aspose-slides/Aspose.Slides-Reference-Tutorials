@@ -163,16 +163,20 @@ Klaar om SVG's te maken van je presentaties? Duik erin en ontdek de krachtige mo
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik NuGet Package Manager of CLI zoals hierboven beschreven.
-2. **Kan ik ook andere dia's dan de eerste converteren?**
-   - Ja, u hebt toegang tot elke dia met behulp van `pres.Slides[index]` waar `index` is de positie van de gewenste dia.
-3. **Welke bestandsformaten kan Aspose.Slides verwerken voor invoer en uitvoer?**
-   - Het ondersteunt verschillende presentatieformaten, zoals PPT, PPTX en meer.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor .NET?**
-   - Er is een gratis proefversie beschikbaar, met opties voor tijdelijke of volledige licenties, afhankelijk van uw behoeften.
-5. **Met welke prestatieoverwegingen moet ik rekening houden bij het werken met grote presentaties?**
-   - Optimaliseer het geheugengebruik en overweeg batchverwerking voor efficiëntie.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik NuGet Package Manager of CLI zoals hierboven beschreven.
+
+**Kan ik ook andere dia's dan de eerste converteren?**  
+Ja, u hebt toegang tot elke dia met behulp van `pres.Slides[index]` waar `index` is de positie van de gewenste dia.
+
+**Welke bestandsformaten kan Aspose.Slides verwerken voor invoer en uitvoer?**  
+Het ondersteunt verschillende presentatieformaten, zoals PPT, PPTX en meer.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor .NET?**  
+Er is een gratis proefversie beschikbaar, met opties voor tijdelijke of volledige licenties, afhankelijk van uw behoeften.
+
+**Met welke prestatieoverwegingen moet ik rekening houden bij het werken met grote presentaties?**  
+Optimaliseer het geheugengebruik en overweeg batchverwerking voor efficiëntie.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

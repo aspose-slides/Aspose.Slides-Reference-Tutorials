@@ -143,16 +143,21 @@ Most már elsajátítottad a SmartArt-ábrák létrehozásának, módosításán
 **Következő lépések:** Fedezze fel az Aspose.Slides további funkcióit, hogy még jobban kiaknázhassa prezentációit!
 
 ## GYIK szekció
-1. **Hozzáadhatok SmartArt-ot egy új diához?**
-   - Igen, létrehozhat egy új diát, majd hozzáadhat SmartArt-ot a fent bemutatott módon.
-2. **Milyen különböző elrendezéstípusok érhetők el a SmartArt-hoz?**
-   - Az Aspose.Slides különféle elrendezéseket kínál, mint például a BasicBlockList, a BasicProcess stb.
-3. **Hogyan biztosíthatom, hogy a prezentációs fájlom helyesen legyen mentve?**
-   - Mindig használja `presentation.save(outputPath, SaveFormat.Pptx);` érvényes elérési úttal és formátummal.
-4. **Mit tegyek, ha a SmartArt nem jelenik meg a dián?**
-   - Ellenőrizd kétszer a méreteket és a pozíciókat; győződj meg róla, hogy a dia határain belül vannak.
-5. **Hogyan tudhatok meg többet az Aspose.Slides funkcióiról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
+
+**Hozzáadhatok SmartArt-ot egy új diához?**  
+Igen, létrehozhat egy új diát, majd hozzáadhat SmartArt-ot a fent bemutatott módon.
+
+**Milyen különböző elrendezéstípusok érhetők el a SmartArt-hoz?**  
+Az Aspose.Slides különféle elrendezéseket kínál, mint például a BasicBlockList, a BasicProcess stb.
+
+**Hogyan biztosíthatom, hogy a prezentációs fájlom helyesen legyen mentve?**  
+Mindig használja `presentation.save(outputPath, SaveFormat.Pptx);` érvényes elérési úttal és formátummal.
+
+**Mit tegyek, ha a SmartArt nem jelenik meg a dián?**  
+Ellenőrizd kétszer a méreteket és a pozíciókat; győződj meg róla, hogy a dia határain belül vannak.
+
+**Hogyan tudhatok meg többet az Aspose.Slides funkcióiról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

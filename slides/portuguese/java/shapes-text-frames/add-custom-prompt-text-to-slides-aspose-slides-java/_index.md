@@ -128,20 +128,20 @@ Pronto para otimizar seu fluxo de trabalho do PowerPoint? Experimente implementa
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca poderosa para gerenciar apresentações do PowerPoint em aplicativos Java.
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa para gerenciar apresentações do PowerPoint em aplicativos Java.
 
-2. **Como lidar com diferentes tipos de espaços reservados?**
-   - Verifique o `getPlaceholder().getType()` método e personalizar o texto adequadamente.
+**Como lidar com diferentes tipos de espaços reservados?**  
+Verifique o `getPlaceholder().getType()` método e personalizar o texto adequadamente.
 
-3. **Posso aplicar isso a todos os slides?**
-   - Sim, faça um loop em cada slide usando `pres.getSlides()` e aplicar as alterações iterativamente.
+**Posso aplicar isso a todos os slides?**  
+Sim, faça um loop em cada slide usando `pres.getSlides()` e aplicar as alterações iterativamente.
 
-4. **O Aspose.Slides é gratuito?**
-   - Ele oferece um teste gratuito com funcionalidade limitada; considere comprar para ter acesso total.
+**O Aspose.Slides é gratuito?**  
+Ele oferece um teste gratuito com funcionalidade limitada; considere comprar para ter acesso total.
 
-5. **se minha apresentação não tiver espaços reservados?**
-   - Pode ser necessário criar ou ajustar manualmente os espaços reservados antes de aplicar o texto personalizado.
+**se minha apresentação não tiver espaços reservados?**  
+Pode ser necessário criar ou ajustar manualmente os espaços reservados antes de aplicar o texto personalizado.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

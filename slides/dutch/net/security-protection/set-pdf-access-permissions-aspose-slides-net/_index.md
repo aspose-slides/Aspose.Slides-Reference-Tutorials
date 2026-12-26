@@ -134,16 +134,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u toegangsrechten instelt vo
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere wachtwoorden voor een PDF instellen?**
-   - Nee, Aspose.Slides ondersteunt één gebruikerswachtwoord voor het openen van het document.
-2. **Hoe wijzig ik de machtigingen nadat ze zijn ingesteld?**
-   - Sla de presentatie opnieuw op met de bijgewerkte versie `PdfOptions`.
-3. **Is het mogelijk om alle toegangsbeperkingen volledig te verwijderen?**
-   - Ja, door in te stellen `pdfOptions.AccessPermissions` naar 0.
-4. **Wat als mijn PDF-bestand ondanks de beperkingen toch wordt afgedrukt?**
-   - Zorg ervoor dat uw PDF-viewer deze machtigingsinstellingen ondersteunt en afdwingt.
-5. **Kan ik deze functie toepassen op bestaande PDF's?**
-   - In deze tutorial ligt de nadruk op het genereren van nieuwe PDF's van presentaties. Voor het bewerken van bestaande PDF's hebt u Aspose.PDF voor .NET nodig.
+**Kan ik meerdere wachtwoorden voor een PDF instellen?**  
+Nee, Aspose.Slides ondersteunt één gebruikerswachtwoord voor het openen van het document.
+
+**Hoe wijzig ik de machtigingen nadat ze zijn ingesteld?**  
+Sla de presentatie opnieuw op met de bijgewerkte versie `PdfOptions`.
+
+**Is het mogelijk om alle toegangsbeperkingen volledig te verwijderen?**  
+Ja, door in te stellen `pdfOptions.AccessPermissions` naar 0.
+
+**Wat als mijn PDF-bestand ondanks de beperkingen toch wordt afgedrukt?**  
+Zorg ervoor dat uw PDF-viewer deze machtigingsinstellingen ondersteunt en afdwingt.
+
+**Kan ik deze functie toepassen op bestaande PDF's?**  
+In deze tutorial ligt de nadruk op het genereren van nieuwe PDF's van presentaties. Voor het bewerken van bestaande PDF's hebt u Aspose.PDF voor .NET nodig.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

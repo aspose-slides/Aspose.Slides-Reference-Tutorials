@@ -144,20 +144,20 @@ Ready to give it a try? Implement this solution in your next project and watch y
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library for managing PowerPoint presentations programmatically.
+**What is Aspose.Slides for .NET?**  
+A powerful library for managing PowerPoint presentations programmatically.
 
-2. **How do I install Aspose.Slides for .NET?**
-   - Follow the installation instructions provided above using either .NET CLI, Package Manager Console, or NuGet UI.
+**How do I install Aspose.Slides for .NET?**  
+Follow the installation instructions provided above using either .NET CLI, Package Manager Console, or NuGet UI.
 
-3. **Can I use this code with any version of .NET?**
-   - Yes, but ensure compatibility with your project’s target framework.
+**Can I use this code with any version of .NET?**  
+Yes, but ensure compatibility with your project’s target framework.
 
-4. **What if my table isn’t in the first shape on the slide?**
-   - Adjust the index in `pres.Slides[0].Shapes` to point to the correct shape.
+**What if my table isn’t in the first shape on the slide?**  
+Adjust the index in `pres.Slides[0].Shapes` to point to the correct shape.
 
-5. **How do I handle tables spread across multiple slides?**
-   - Loop through each slide and apply the same logic to identify merged cells.
+**How do I handle tables spread across multiple slides?**  
+Loop through each slide and apply the same logic to identify merged cells.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

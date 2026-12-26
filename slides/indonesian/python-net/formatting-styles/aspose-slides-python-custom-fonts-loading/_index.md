@@ -146,16 +146,21 @@ Dengan menguasai teknik-teknik ini, Anda akan meningkatkan kualitas visual prese
 - Jelajahi kemungkinan integrasi seperti mengotomatisasi pembuatan presentasi dalam aplikasi web.
 
 ## Bagian FAQ
-1. **Apa saja jenis berkas font kustom yang didukung?**
-   - Aspose.Slides mendukung font TrueType (.ttf) dan OpenType (.otf), antara lain.
-2. **Bagaimana cara mengatasi masalah font yang tidak ditampilkan dengan benar dalam presentasi saya?**
-   - Pastikan file font dapat diakses dan kompatibel; periksa spesifikasi jalur yang benar.
-3. **Dapatkah saya menggunakan metode ini untuk menerapkan font khusus pada beberapa presentasi sekaligus?**
-   - Ya, ulangi melalui kumpulan file presentasi dalam direktori yang Anda tentukan.
-4. **Apa cara terbaik untuk mengelola lisensi font di Aspose.Slides?**
-   - Tinjau dan perbarui lisensi Anda secara berkala sesuai kebutuhan; konsultasikan dokumentasi lisensi Aspose untuk hal spesifik.
-5. **Bagaimana cara mengoptimalkan kinerja saat bekerja dengan sejumlah besar font khusus?**
-   - Batasi jumlah font yang dimuat secara bersamaan dan bersihkan cache setelah digunakan untuk meningkatkan efisiensi.
+
+**Apa saja jenis berkas font kustom yang didukung?**  
+Aspose.Slides mendukung font TrueType (.ttf) dan OpenType (.otf), antara lain.
+
+**Bagaimana cara mengatasi masalah font yang tidak ditampilkan dengan benar dalam presentasi saya?**  
+Pastikan file font dapat diakses dan kompatibel; periksa spesifikasi jalur yang benar.
+
+**Dapatkah saya menggunakan metode ini untuk menerapkan font khusus pada beberapa presentasi sekaligus?**  
+Ya, ulangi melalui kumpulan file presentasi dalam direktori yang Anda tentukan.
+
+**Apa cara terbaik untuk mengelola lisensi font di Aspose.Slides?**  
+Tinjau dan perbarui lisensi Anda secara berkala sesuai kebutuhan; konsultasikan dokumentasi lisensi Aspose untuk hal spesifik.
+
+**Bagaimana cara mengoptimalkan kinerja saat bekerja dengan sejumlah besar font khusus?**  
+Batasi jumlah font yang dimuat secara bersamaan dan bersihkan cache setelah digunakan untuk meningkatkan efisiensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -189,16 +189,20 @@ Ne habozz alkalmazni ezeket a technikákat a projektjeidben, és nézd meg, hogy
 
 ## GYIK szekció
 
-1. **Hogyan frissíthetem egy hiperhivatkozás URL-címét a beállítás után?**
-   - Nyissa meg újra a részt, és módosítsa a `HyperlinkClick` ingatlan.
-2. **Hozzáadhatok hiperhivatkozásokat nem szöveges elemekhez az Aspose.Slides-ban?**
-   - Jelenleg a hiperhivatkozások elsősorban szövegkeretekhez támogatottak.
-3. **Mi történik, ha megpróbálok eltávolítani egy nem létező diát?**
-   - A művelet hiba nélkül figyelmen kívül marad; győződjön meg arról, hogy az indexellenőrzések pontosak.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használd az Aspose.Slides memóriakezelési funkcióit, például a streamelést.
-5. **Van-e korlátozás a diák vagy hiperhivatkozások számára egy prezentációban?**
-   - Általában nincsenek szigorú korlátok, de a teljesítmény romolhat a túlzottan nagy prezentációk esetén.
+**Hogyan frissíthetem egy hiperhivatkozás URL-címét a beállítás után?**  
+Nyissa meg újra a részt, és módosítsa a `HyperlinkClick` ingatlan.
+
+**Hozzáadhatok hiperhivatkozásokat nem szöveges elemekhez az Aspose.Slides-ban?**  
+Jelenleg a hiperhivatkozások elsősorban szövegkeretekhez támogatottak.
+
+**Mi történik, ha megpróbálok eltávolítani egy nem létező diát?**  
+A művelet hiba nélkül figyelmen kívül marad; győződjön meg arról, hogy az indexellenőrzések pontosak.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használd az Aspose.Slides memóriakezelési funkcióit, például a streamelést.
+
+**Van-e korlátozás a diák vagy hiperhivatkozások számára egy prezentációban?**  
+Általában nincsenek szigorú korlátok, de a teljesítmény romolhat a túlzottan nagy prezentációk esetén.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

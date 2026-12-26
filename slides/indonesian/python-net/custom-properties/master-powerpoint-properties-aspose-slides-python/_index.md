@@ -175,9 +175,12 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengakses, mengubah, d
 **Langkah Berikutnya**Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Slides, seperti manipulasi slide atau penanganan multimedia, untuk lebih meningkatkan presentasi Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Ini adalah pustaka yang hebat untuk membuat, mengedit, dan mengonversi file PowerPoint secara terprogram dalam Python.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke proyek Anda.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk akses penuh.
+
+**Apa itu Aspose.Slides?**  
+Ini adalah pustaka yang hebat untuk membuat, mengedit, dan mengonversi file PowerPoint secara terprogram dalam Python.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke proyek Anda.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk akses penuh.

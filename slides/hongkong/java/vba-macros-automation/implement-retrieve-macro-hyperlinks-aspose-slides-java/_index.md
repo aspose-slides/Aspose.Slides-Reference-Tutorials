@@ -148,16 +148,21 @@ System.out.println("Shape action type is " + actionType);
 在本教學中，我們探討如何使用 Aspose.Slides for Java 新增和擷取巨集超連結。透過遵循這些步驟，您可以建立增強用戶參與度的互動式動態簡報。為了進一步探索，請考慮深入了解 Aspose.Slides 的其他功能或將其與其他系統整合。
 
 ## 常見問題部分
-1. **什麼是宏超連結？**
-   - 在簡報中按一下巨集超連結時會觸發特定程式碼。
-2. **如何更改投影片中形狀的大小和位置？**
-   - 使用 `addAutoShape` 方法的參數來調整尺寸和定位。
-3. **Aspose.Slides 能否有效處理大型簡報？**
-   - 是的，但請確保遵循記憶體管理的最佳實踐。
-4. **如果我在設定超連結時遇到錯誤怎麼辦？**
-   - 檢查您的形狀是否正確新增且巨集名稱是否存在。
-5. **如何了解有關 Aspose.Slides 的更多資訊？**
-   - 探索 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 以取得詳細指南和 API 參考。
+
+**什麼是宏超連結？**  
+在簡報中按一下巨集超連結時會觸發特定程式碼。
+
+**如何更改投影片中形狀的大小和位置？**  
+使用 `addAutoShape` 方法的參數來調整尺寸和定位。
+
+**Aspose.Slides 能否有效處理大型簡報？**  
+是的，但請確保遵循記憶體管理的最佳實踐。
+
+**如果我在設定超連結時遇到錯誤怎麼辦？**  
+檢查您的形狀是否正確新增且巨集名稱是否存在。
+
+**如何了解有關 Aspose.Slides 的更多資訊？**  
+探索 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - **文件**：使用 Aspose.Slides for Java 的綜合指南： [官方文檔](https://reference.aspose.com/slides/java/)

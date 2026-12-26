@@ -152,16 +152,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur lain yang dis
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan menjelajahi kemampuan perpustakaan.
-2. **Jenis bagan apa yang didukung oleh Aspose.Slides?**
-   - Aspose.Slides mendukung berbagai jenis bagan termasuk bagan kolom berkelompok, bagan pai, bagan garis, bagan batang, dan banyak lagi.
-3. **Bagaimana cara menangani pengecualian selama validasi grafik?**
-   - Terapkan blok try-except di sekitar metode validasi untuk menangkap dan mengelola kesalahan dengan baik.
-4. **Apakah mungkin untuk menyesuaikan tampilan grafik lebih lanjut?**
-   - Tentu saja! Aspose.Slides memungkinkan kustomisasi elemen bagan secara luas seperti warna, font, dan gaya.
-5. **Bisakah saya mengekspor grafik dalam format selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format file termasuk PDF, SVG, dan file gambar seperti PNG atau JPEG.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan menjelajahi kemampuan perpustakaan.
+
+**Jenis bagan apa yang didukung oleh Aspose.Slides?**  
+Aspose.Slides mendukung berbagai jenis bagan termasuk bagan kolom berkelompok, bagan pai, bagan garis, bagan batang, dan banyak lagi.
+
+**Bagaimana cara menangani pengecualian selama validasi grafik?**  
+Terapkan blok try-except di sekitar metode validasi untuk menangkap dan mengelola kesalahan dengan baik.
+
+**Apakah mungkin untuk menyesuaikan tampilan grafik lebih lanjut?**  
+Tentu saja! Aspose.Slides memungkinkan kustomisasi elemen bagan secara luas seperti warna, font, dan gaya.
+
+**Bisakah saya mengekspor grafik dalam format selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format file termasuk PDF, SVG, dan file gambar seperti PNG atau JPEG.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

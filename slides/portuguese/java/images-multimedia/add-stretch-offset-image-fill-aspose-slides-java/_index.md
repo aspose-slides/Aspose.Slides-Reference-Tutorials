@@ -148,16 +148,21 @@ Para explorar mais, considere experimentar outros recursos do Aspose.Slides, com
 - Explorar o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para funcionalidades mais avançadas.
 
 ## Seção de perguntas frequentes
-1. **Como aplico um deslocamento de alongamento a vários slides?**
-   - Percorra a coleção de slides e repita o processo para cada slide.
-2. **Posso usar esse recurso com outros formatos de imagem?**
-   - Sim, o Aspose.Slides suporta vários formatos de imagem, como PNG, JPEG e BMP.
-3. **E se minha apresentação travar durante o processamento?**
-   - Garanta alocação de memória suficiente e verifique se há erros nos caminhos dos arquivos.
-4. **Como atualizo um slide existente com um novo preenchimento de imagem?**
-   - Acesse o slide desejado e substitua seu quadro de imagem atual usando `addPictureFrame`.
-5. **Existe um limite para o número de imagens que posso adicionar?**
-   - O desempenho pode variar dependendo dos recursos do sistema, mas o Aspose.Slides lida com eficiência com apresentações grandes.
+
+**Como aplico um deslocamento de alongamento a vários slides?**  
+Percorra a coleção de slides e repita o processo para cada slide.
+
+**Posso usar esse recurso com outros formatos de imagem?**  
+Sim, o Aspose.Slides suporta vários formatos de imagem, como PNG, JPEG e BMP.
+
+**E se minha apresentação travar durante o processamento?**  
+Garanta alocação de memória suficiente e verifique se há erros nos caminhos dos arquivos.
+
+**Como atualizo um slide existente com um novo preenchimento de imagem?**  
+Acesse o slide desejado e substitua seu quadro de imagem atual usando `addPictureFrame`.
+
+**Existe um limite para o número de imagens que posso adicionar?**  
+O desempenho pode variar dependendo dos recursos do sistema, mas o Aspose.Slides lida com eficiência com apresentações grandes.
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

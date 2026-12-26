@@ -134,16 +134,20 @@ Siguiendo esta guía, ha aprendido a automatizar la actualización de encabezado
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides?**
-   - Usar `pip install aspose.slides` Para una instalación rápida.
-2. **¿Puedo utilizar esta herramienta sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar las funciones.
-3. **¿Qué formatos admite Aspose.Slides?**
-   - Admite varios formatos de archivos de presentación, incluidos PPT y PPTX.
-4. **¿Cómo actualizo el texto del pie de página solo para diapositivas específicas?**
-   - Modificar el `set_all_footers_text` Lógica del método para apuntar a diapositivas específicas.
-5. **¿Dónde puedo encontrar documentación más detallada sobre Aspose.Slides?**
-   - Visita [Página de documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
+**¿Cómo instalo Aspose.Slides?**  
+Usar `pip install aspose.slides` Para una instalación rápida.
+
+**¿Puedo utilizar esta herramienta sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar las funciones.
+
+**¿Qué formatos admite Aspose.Slides?**  
+Admite varios formatos de archivos de presentación, incluidos PPT y PPTX.
+
+**¿Cómo actualizo el texto del pie de página solo para diapositivas específicas?**  
+Modificar el `set_all_footers_text` Lógica del método para apuntar a diapositivas específicas.
+
+**¿Dónde puedo encontrar documentación más detallada sobre Aspose.Slides?**  
+Visita [Página de documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** [Documentación de Python de Aspose Slides](https://reference.aspose.com/slides/python-net/)

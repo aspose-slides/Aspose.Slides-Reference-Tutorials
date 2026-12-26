@@ -160,9 +160,12 @@ if (presentationInfo.isPasswordProtected()) {
 現在您已經了解如何使用 Aspose.Slides for Java 檢查簡報的寫入保護。透過利用 `IPresentationInfo` 和 `IProtectionManager` 介面，您可以有效地保護您的 PowerPoint 簡報。為了進一步提高您的技能，請探索 Aspose.Slides 的其他功能或嘗試不同的配置。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**  
-   Aspose.Slides for Java 是一個函式庫，它提供了以程式設計方式操作 PowerPoint 簡報的廣泛功能。
-2. **如何在我的專案中設定 Aspose.Slides？**  
-   您可以將其新增為 Maven 或 Gradle 依賴項，或直接從其發布頁面下載 JAR 檔案。
-3. **我可以分別檢查開啟和儲存操作的密碼保護嗎？**  
-   是的，使用 `IPresentationInfo` 打開密碼和 `IProtectionManager` 管理與保存相關的寫入保護。
+
+**什麼是 Aspose.Slides？**  
+Aspose.Slides for Java 是一個函式庫，它提供了以程式設計方式操作 PowerPoint 簡報的廣泛功能。
+
+**如何在我的專案中設定 Aspose.Slides？**  
+您可以將其新增為 Maven 或 Gradle 依賴項，或直接從其發布頁面下載 JAR 檔案。
+
+**我可以分別檢查開啟和儲存操作的密碼保護嗎？**  
+是的，使用 `IPresentationInfo` 打開密碼和 `IProtectionManager` 管理與保存相關的寫入保護。

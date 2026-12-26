@@ -123,16 +123,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python Aud
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien.
-2. **Kann ich Audio aus jedem Hyperlink in einer Folie extrahieren?**
-   - Nur wenn der Hyperlink Tondaten enthält.
-3. **Fallen für die Nutzung von Aspose.Slides Kosten an?**
-   - Ja, aber Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen.
-4. **Welche Dateiformate werden zum Speichern von extrahiertem Audio unterstützt?**
-   - Hauptsächlich MP3; je nach Bedarf kann eine Konvertierung erforderlich sein.
-5. **Kann ich mit dieser Methode andere Medientypen extrahieren?**
-   - Diese Methode ist spezifisch für Audiodateien, die über Hyperlinks verknüpft sind.
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Dateien.
+
+**Kann ich Audio aus jedem Hyperlink in einer Folie extrahieren?**  
+Nur wenn der Hyperlink Tondaten enthält.
+
+**Fallen für die Nutzung von Aspose.Slides Kosten an?**  
+Ja, aber Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen.
+
+**Welche Dateiformate werden zum Speichern von extrahiertem Audio unterstützt?**  
+Hauptsächlich MP3; je nach Bedarf kann eine Konvertierung erforderlich sein.
+
+**Kann ich mit dieser Methode andere Medientypen extrahieren?**  
+Diese Methode ist spezifisch für Audiodateien, die über Hyperlinks verknüpft sind.
 
 ## Ressourcen
 

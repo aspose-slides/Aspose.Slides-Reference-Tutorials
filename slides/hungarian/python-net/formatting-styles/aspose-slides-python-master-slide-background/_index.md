@@ -138,20 +138,21 @@ Fedezze fel az Aspose.Slides további funkcióit a következő linkeken: [dokume
 Készen áll a továbblépésre? Alkalmazza ezt a megoldást még ma a projektjeiben!
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok különböző színeket az egyes diákra a fő dia helyett?**
-   - Használat `slide.background` hasonló tulajdonságok, mint amelyeket a fő diánál használtak, de csak bizonyos diákon egy cikluson belül, amely az összes dián végighalad.
 
-2. **Integrálható az Aspose.Slides más Python könyvtárakkal?**
-   - Igen, olyan könyvtárakkal együtt tud működni, mint a pandas vagy a matplotlib, az adatkezelés és a vizualizáció integrációjához.
+**Hogyan alkalmazhatok különböző színeket az egyes diákra a fő dia helyett?**  
+Használat `slide.background` hasonló tulajdonságok, mint amelyeket a fő diánál használtak, de csak bizonyos diákon egy cikluson belül, amely az összes dián végighalad.
 
-3. **Mit tegyek, ha az Aspose.Slides telepítése sikertelen?**
-   - Ellenőrizd az internetkapcsolatodat, és győződj meg róla, hogy a pip naprakész (`pip install --upgrade pip`), és próbálja újra. Ha a problémák továbbra is fennállnak, forduljon a [hibaelhárítási útmutató](https://docs.aspose.com/slides/python-net/installation/).
+**Integrálható az Aspose.Slides más Python könyvtárakkal?**  
+Igen, olyan könyvtárakkal együtt tud működni, mint a pandas vagy a matplotlib, az adatkezelés és a vizualizáció integrációjához.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány diát módosíthatok ezzel a könyvtárral?**
-   - Az Aspose.Slides for Python nem szab meg konkrét korlátozásokat a diák módosítására; a teljesítmény a rendszer erőforrásaitól függ.
+**Mit tegyek, ha az Aspose.Slides telepítése sikertelen?**  
+Ellenőrizd az internetkapcsolatodat, és győződj meg róla, hogy a pip naprakész (`pip install --upgrade pip`), és próbálja újra. Ha a problémák továbbra is fennállnak, forduljon a [hibaelhárítási útmutató](https://docs.aspose.com/slides/python-net/installation/).
 
-5. **Hogyan tudom visszavonni a változtatásokat, ha valami rosszul sül el?**
-   - Mindig készítsen biztonsági másolatot az eredeti prezentációiról, mielőtt tömeges módosításokat végző szkripteket futtatna.
+**Van-e korlátozás arra vonatkozóan, hogy hány diát módosíthatok ezzel a könyvtárral?**  
+Az Aspose.Slides for Python nem szab meg konkrét korlátozásokat a diák módosítására; a teljesítmény a rendszer erőforrásaitól függ.
+
+**Hogyan tudom visszavonni a változtatásokat, ha valami rosszul sül el?**  
+Mindig készítsen biztonsági másolatot az eredeti prezentációiról, mielőtt tömeges módosításokat végző szkripteket futtatna.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

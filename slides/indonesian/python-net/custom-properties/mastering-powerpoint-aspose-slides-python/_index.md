@@ -100,16 +100,22 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan, mengambil, dan meng
 - Bereksperimenlah dengan menambahkan berbagai jenis properti khusus untuk memenuhi kebutuhan proyek Anda.
 Kami menganjurkan Anda untuk mencoba menerapkan solusi ini pada proyek Anda berikutnya. Jika Anda memiliki pertanyaan lebih lanjut, lihat [Bagian FAQ](#faq-section).
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menyiapkan perpustakaan dengan mudah.
-2. **Apakah properti kustom bisa bertipe data apa pun?**
-   - Ya, PowerPoint mendukung berbagai jenis termasuk string, integer, dan tanggal.
-3. **Apa yang terjadi jika saya mencoba menghapus properti yang tidak ada?**
-   - Metode ini akan menimbulkan kesalahan; pastikan properti tersebut ada sebelum mencoba penghapusan.
-4. **Apakah ada batasan berapa banyak properti khusus yang dapat ditambahkan?**
-   - Meskipun Aspose.Slides tidak memberlakukan batasan yang ketat, kendala praktis mungkin timbul berdasarkan memori sistem Anda.
-5. **Bagaimana cara memperbarui pustaka saya yang ada ke versi yang lebih baru?**
-   - Menggunakan `pip install --upgrade aspose.slides` untuk memperbarui ke rilis terbaru.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menyiapkan perpustakaan dengan mudah.
+
+**Apakah properti kustom bisa bertipe data apa pun?**  
+Ya, PowerPoint mendukung berbagai jenis termasuk string, integer, dan tanggal.
+
+**Apa yang terjadi jika saya mencoba menghapus properti yang tidak ada?**  
+Metode ini akan menimbulkan kesalahan; pastikan properti tersebut ada sebelum mencoba penghapusan.
+
+**Apakah ada batasan berapa banyak properti khusus yang dapat ditambahkan?**  
+Meskipun Aspose.Slides tidak memberlakukan batasan yang ketat, kendala praktis mungkin timbul berdasarkan memori sistem Anda.
+
+**Bagaimana cara memperbarui pustaka saya yang ada ke versi yang lebih baru?**  
+Menggunakan `pip install --upgrade aspose.slides` untuk memperbarui ke rilis terbaru.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)

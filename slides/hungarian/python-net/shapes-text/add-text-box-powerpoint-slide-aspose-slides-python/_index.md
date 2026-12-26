@@ -148,20 +148,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projek
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?** 
-   Egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott kezelését Python használatával.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott kezelését Python használatával.
 
-2. **Használhatom ezt a kódot csak meglévő diákhoz?**
-   Igen, módosítsa a `pres.slides[0]` sort egy másik diaindex vagy név megcélzásához.
+**Használhatom ezt a kódot csak meglévő diákhoz?**  
+Igen, módosítsa a `pres.slides[0]` sort egy másik diaindex vagy név megcélzásához.
 
-3. **Hogyan szabhatom testre a szövegdoboz stílusait?**
-   Használj további Aspose.Slides tulajdonságokat és metódusokat a betűméret, a szín és egyéb formázási beállítások módosításához.
+**Hogyan szabhatom testre a szövegdoboz stílusait?**  
+Használj további Aspose.Slides tulajdonságokat és metódusokat a betűméret, a szín és egyéb formázási beállítások módosításához.
 
-4. **Mi van, ha a licencem lejár fejlesztés közben?**
-   Meg kell újítania az Aspose vásárlási portálján keresztül, vagy továbbra is használnia kell a próbaverziót korlátozásokkal.
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Meg kell újítania az Aspose vásárlási portálján keresztül, vagy továbbra is használnia kell a próbaverziót korlátozásokkal.
 
-5. **Vannak alternatívái az Aspose.Slides-nek Pythonban?**
-   Más könyvtárak, mint például `python-pptx` hasonló funkciókat kínálnak, de előfordulhat, hogy nem támogatják az Aspose.Slides által biztosított összes funkciót.
+**Vannak alternatívái az Aspose.Slides-nek Pythonban?**  
+Más könyvtárak, mint például `python-pptx` hasonló funkciókat kínálnak, de előfordulhat, hogy nem támogatják az Aspose.Slides által biztosított összes funkciót.
 
 ## Erőforrás
 

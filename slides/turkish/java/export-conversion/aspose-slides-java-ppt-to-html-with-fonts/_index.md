@@ -161,16 +161,21 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarını orijinal yazı tipler
 Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides kullanmanın faydaları nelerdir?**
-   - Yüksek doğrulukta dönüşümler ve kapsamlı özelleştirme seçenekleri sunar.
-2. **Gömülü multimedya içeren sunumları HTML'e dönüştürebilir miyim?**
-   - Evet, ancak çıktı ortamınızın medya türlerini desteklediğinden emin olun.
-3. **Dönüştürme sırasında belirli slaytları hariç tutmak mümkün müdür?**
-   - Aspose.Slides slayt düzeyinde kontrol sağlar; hangi slaytların dahil edileceğini veya hariç tutulacağını programlı olarak seçebilirsiniz.
-4. **Ticari bir proje için lisanslama işlemini nasıl yaparım?**
-   - Lisans satın al [Aspose'un satın alma portalı](https://purchase.aspose.com/buy).
-5. **Peki ya yazı tipleri HTML çıktısında düzgün görüntülenmiyorsa?**
-   - Font dışlama listenizi kontrol edin ve gerekli fontların sisteminizde yüklü olduğundan emin olun.
+
+**Java için Aspose.Slides kullanmanın faydaları nelerdir?**  
+Yüksek doğrulukta dönüşümler ve kapsamlı özelleştirme seçenekleri sunar.
+
+**Gömülü multimedya içeren sunumları HTML'e dönüştürebilir miyim?**  
+Evet, ancak çıktı ortamınızın medya türlerini desteklediğinden emin olun.
+
+**Dönüştürme sırasında belirli slaytları hariç tutmak mümkün müdür?**  
+Aspose.Slides slayt düzeyinde kontrol sağlar; hangi slaytların dahil edileceğini veya hariç tutulacağını programlı olarak seçebilirsiniz.
+
+**Ticari bir proje için lisanslama işlemini nasıl yaparım?**  
+Lisans satın al [Aspose'un satın alma portalı](https://purchase.aspose.com/buy).
+
+**Peki ya yazı tipleri HTML çıktısında düzgün görüntülenmiyorsa?**  
+Font dışlama listenizi kontrol edin ve gerekli fontların sisteminizde yüklü olduğundan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/).

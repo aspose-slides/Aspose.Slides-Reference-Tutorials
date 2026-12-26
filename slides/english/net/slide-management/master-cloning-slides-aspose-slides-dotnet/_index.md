@@ -156,16 +156,20 @@ Explore additional features of Aspose.Slides such as slide transitions or animat
 
 ## FAQ Section
 
-1. **What is the difference between `AddClone` and `InsertClone`?**
-   - `AddClone` appends a cloned slide at the end, while `InsertClone` places it at a specified index.
-2. **Can I clone slides from one presentation to another?**
-   - Yes, with additional steps not covered in this tutorial, you can move slides between presentations.
-3. **How do I ensure Aspose.Slides is correctly installed?**
-   - Verify installation via NuGet Package Manager or check project references for the package.
-4. **What should I do if my cloned slide looks different than expected?**
-   - Ensure all content and styles are properly referenced in your clone operations.
-5. **Are there limitations to cloning slides?**
-   - Performance may vary with very large presentations; consider splitting tasks into manageable chunks.
+**What is the difference between `AddClone` and `InsertClone`?**  
+`AddClone` appends a cloned slide at the end, while `InsertClone` places it at a specified index.
+
+**Can I clone slides from one presentation to another?**  
+Yes, with additional steps not covered in this tutorial, you can move slides between presentations.
+
+**How do I ensure Aspose.Slides is correctly installed?**  
+Verify installation via NuGet Package Manager or check project references for the package.
+
+**What should I do if my cloned slide looks different than expected?**  
+Ensure all content and styles are properly referenced in your clone operations.
+
+**Are there limitations to cloning slides?**  
+Performance may vary with very large presentations; consider splitting tasks into manageable chunks.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for .NET Documentation](https://reference.aspose.com/slides/net/)

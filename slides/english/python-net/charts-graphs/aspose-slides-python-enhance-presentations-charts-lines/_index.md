@@ -166,16 +166,21 @@ In this tutorial, we’ve covered how to add charts and custom lines to PowerPoi
 **Call-to-Action:** Try implementing these solutions in your next project presentation!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - A library that enables programmatic manipulation of PowerPoint presentations.
-2. **How do I get started with a temporary license?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a free trial license.
-3. **Can Aspose.Slides handle large datasets in charts?**
-   - Yes, but ensure you optimize data handling for performance efficiency.
-4. **What types of shapes can I add to my charts?**
-   - Besides lines, you can add rectangles, ellipses, and other predefined shape types.
-5. **How do I troubleshoot issues with chart rendering?**
-   - Ensure all dependencies are correctly installed, and check the [Aspose forums](https://forum.aspose.com/c/slides/11) for similar issues.
+
+**What is Aspose.Slides for Python?**  
+A library that enables programmatic manipulation of PowerPoint presentations.
+
+**How do I get started with a temporary license?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a free trial license.
+
+**Can Aspose.Slides handle large datasets in charts?**  
+Yes, but ensure you optimize data handling for performance efficiency.
+
+**What types of shapes can I add to my charts?**  
+Besides lines, you can add rectangles, ellipses, and other predefined shape types.
+
+**How do I troubleshoot issues with chart rendering?**  
+Ensure all dependencies are correctly installed, and check the [Aspose forums](https://forum.aspose.com/c/slides/11) for similar issues.
 
 ## Resources
 - **Documentation:** For detailed API references, visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/).

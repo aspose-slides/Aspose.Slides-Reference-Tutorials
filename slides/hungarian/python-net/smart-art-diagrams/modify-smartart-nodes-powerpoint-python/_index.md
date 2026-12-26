@@ -133,16 +133,20 @@ Próbáld ki ezt a megoldást a következő projektedben, és tapasztald meg els
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
-2. **Módosíthatok egyszerre több diát?**
-   - Igen, ciklus segítségével végigmegy a prezentáció összes diáján.
-3. **Milyen gyakori problémák merülhetnek fel a SmartArt-csomópontok szerkesztésekor?**
-   - A zökkenőmentes működés érdekében biztosítsa a helyes csomópont-azonosítást és érvényesítse a fájlelérési utakat.
-4. **Alkalmas az Aspose.Slides nagyméretű prezentációkhoz?**
-   - Teljesen, de vegye figyelembe a fent vázolt teljesítményoptimalizálást.
-5. **Hol kaphatok további segítséget, ha szükséges?**
-   - További útmutatásért látogassa meg az Aspose fórumot, vagy tekintse meg a részletes dokumentációjukat.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+
+**Módosíthatok egyszerre több diát?**  
+Igen, ciklus segítségével végigmegy a prezentáció összes diáján.
+
+**Milyen gyakori problémák merülhetnek fel a SmartArt-csomópontok szerkesztésekor?**  
+A zökkenőmentes működés érdekében biztosítsa a helyes csomópont-azonosítást és érvényesítse a fájlelérési utakat.
+
+**Alkalmas az Aspose.Slides nagyméretű prezentációkhoz?**  
+Teljesen, de vegye figyelembe a fent vázolt teljesítményoptimalizálást.
+
+**Hol kaphatok további segítséget, ha szükséges?**  
+További útmutatásért látogassa meg az Aspose fórumot, vagy tekintse meg a részletes dokumentációjukat.
 
 ## Erőforrás
 

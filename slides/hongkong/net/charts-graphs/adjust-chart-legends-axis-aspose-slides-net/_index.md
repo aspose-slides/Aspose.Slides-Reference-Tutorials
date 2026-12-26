@@ -150,16 +150,21 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 準備好將您的演講技巧提升到一個新的水平嗎？今天就嘗試在您的專案中實施這些解決方案吧！
 
 ## 常見問題部分
-1. **Aspose.Slides for .NET 用於什麼？**  
-   它是一個功能強大的庫，用於以程式設計方式建立和操作 PowerPoint 簡報。
-2. **如何取得 Aspose.Slides 的授權？**  
-   您可以透過以下方式獲得免費試用或購買許可證 [Aspose 網站](https://purchase。aspose.com/buy).
-3. **是否可以使用 Aspose.Slides 在 PowerPoint 中自動建立圖表？**  
-   是的，您可以使用 Aspose.Slides for .NET 自動新增和修改圖表。
-4. **我可以一次調整多個圖表嗎？**  
-   雖然本教學重點介紹單一圖表，但透過迭代投影片和形狀可以實現批次處理。
-5. **使用 Aspose.Slides 時要注意哪些常見錯誤？**  
-   確保文件和許可證的路徑設定正確，並謹慎管理資源以避免記憶體洩漏。
+
+**Aspose.Slides for .NET 用於什麼？**  
+它是一個功能強大的庫，用於以程式設計方式建立和操作 PowerPoint 簡報。
+
+**如何取得 Aspose.Slides 的授權？**  
+您可以透過以下方式獲得免費試用或購買許可證 [Aspose 網站](https://purchase。aspose.com/buy).
+
+**是否可以使用 Aspose.Slides 在 PowerPoint 中自動建立圖表？**  
+是的，您可以使用 Aspose.Slides for .NET 自動新增和修改圖表。
+
+**我可以一次調整多個圖表嗎？**  
+雖然本教學重點介紹單一圖表，但透過迭代投影片和形狀可以實現批次處理。
+
+**使用 Aspose.Slides 時要注意哪些常見錯誤？**  
+確保文件和許可證的路徑設定正確，並謹慎管理資源以避免記憶體洩漏。
 
 ## 資源
 - [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)

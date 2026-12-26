@@ -123,16 +123,21 @@ So stellen Sie eine effiziente Implementierung sicher:
 Sie beherrschen das Setzen benutzerdefinierter Aufzählungszeichen in PowerPoint mit Aspose.Slides .NET. Diese Funktion ist unverzichtbar für die Erstellung strukturierter und maßgeschneiderter Präsentationen. Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie es in verschiedene Systeme zur automatisierten Berichterstellung. Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder .NET-CLI-Befehle, wie in diesem Lernprogramm beschrieben.
-2. **Kann ich die Aufzählungsnummerierung für alle Folien gleichzeitig festlegen?**
-   - Ja, durchlaufen Sie jede Folie und wenden Sie dieselbe Formatierungslogik an.
-3. **Welche häufigen Probleme treten bei benutzerdefinierten Aufzählungszeichen auf?**
-   - Häufige Probleme sind falsche Nummerierungssequenzen oder nicht übereinstimmende Textformate. Stellen Sie sicher, dass die Parameter richtig eingestellt sind.
-4. **Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**
-   - Implementieren Sie Try-Catch-Blöcke, um alle dateisystembezogenen Fehler ordnungsgemäß zu beheben.
-5. **Gibt es eine Begrenzung für die Anzahl der Aufzählungszeichen, die ich anpassen kann?**
-   - Nein, Sie können so viele Aufzählungspunkte wie nötig anpassen. Es gelten Leistungsüberlegungen basierend auf den Fähigkeiten Ihres Computers.
+
+**Wie installiere ich Aspose.Slides .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder .NET-CLI-Befehle, wie in diesem Lernprogramm beschrieben.
+
+**Kann ich die Aufzählungsnummerierung für alle Folien gleichzeitig festlegen?**  
+Ja, durchlaufen Sie jede Folie und wenden Sie dieselbe Formatierungslogik an.
+
+**Welche häufigen Probleme treten bei benutzerdefinierten Aufzählungszeichen auf?**  
+Häufige Probleme sind falsche Nummerierungssequenzen oder nicht übereinstimmende Textformate. Stellen Sie sicher, dass die Parameter richtig eingestellt sind.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**  
+Implementieren Sie Try-Catch-Blöcke, um alle dateisystembezogenen Fehler ordnungsgemäß zu beheben.
+
+**Gibt es eine Begrenzung für die Anzahl der Aufzählungszeichen, die ich anpassen kann?**  
+Nein, Sie können so viele Aufzählungspunkte wie nötig anpassen. Es gelten Leistungsüberlegungen basierend auf den Fähigkeiten Ihres Computers.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

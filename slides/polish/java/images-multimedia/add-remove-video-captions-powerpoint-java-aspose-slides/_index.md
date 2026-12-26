@@ -173,16 +173,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak dodawać i usuwać napisy z kla
 Gotowy, aby rozwinąć swoje umiejętności? Wdrażaj te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jaka jest najnowsza wersja Aspose.Slides dla Java?**
-   - Najnowsza wersja tego przewodnika to 25.4, ale sprawdź [Aspose wydaje](https://releases.aspose.com/slides/java/) aby uzyskać aktualizacje.
-2. **Jak radzić sobie z dużymi plikami wideo z napisami w programie PowerPoint?**
-   - Korzystaj z buforowanych strumieni i optymalizuj ścieżki plików, aby efektywnie zarządzać pamięcią.
-3. **Czy mogę dodać wiele ścieżek napisów do jednej klatki wideo?**
-   - Tak, Aspose.Slides obsługuje dodawanie wielu ścieżek napisów w celu zwiększenia dostępności treści.
-4. **Jakie formaty są obsługiwane dla plików napisów?**
-   - Głównie używany jest format VTT, ale należy zapewnić zgodność ze swoimi potrzebami prezentacyjnymi.
-5. **Czy Aspose.Slides obsługuje różne języki napisów?**
-   - Tak, możesz osadzać wielojęzyczne napisy bezpośrednio w klatkach wideo.
+
+**Jaka jest najnowsza wersja Aspose.Slides dla Java?**  
+Najnowsza wersja tego przewodnika to 25.4, ale sprawdź [Aspose wydaje](https://releases.aspose.com/slides/java/) aby uzyskać aktualizacje.
+
+**Jak radzić sobie z dużymi plikami wideo z napisami w programie PowerPoint?**  
+Korzystaj z buforowanych strumieni i optymalizuj ścieżki plików, aby efektywnie zarządzać pamięcią.
+
+**Czy mogę dodać wiele ścieżek napisów do jednej klatki wideo?**  
+Tak, Aspose.Slides obsługuje dodawanie wielu ścieżek napisów w celu zwiększenia dostępności treści.
+
+**Jakie formaty są obsługiwane dla plików napisów?**  
+Głównie używany jest format VTT, ale należy zapewnić zgodność ze swoimi potrzebami prezentacyjnymi.
+
+**Czy Aspose.Slides obsługuje różne języki napisów?**  
+Tak, możesz osadzać wielojęzyczne napisy bezpośrednio w klatkach wideo.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/java/)

@@ -118,16 +118,21 @@ output_path = '您的输出目录/layout_slide_size_scale_out.pptx'
 **后续步骤**：在您的项目中尝试不同的幻灯片尺寸，并将此功能集成到更大的自动化工作流程中。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose。slides`.
-2. **Aspose.Slides 有哪些许可选项？**
-   - 您可以购买完整许可证或获取临时许可证以用于评估目的。
-3. **我可以使用 Aspose.Slides 设置 A4 以外的幻灯片尺寸吗？**
-   - 是的，您可以使用指定自定义尺寸 `set_size(width, height)` 方法。
-4. **如果调整幻灯片大小后内容不适合怎么办？**
-   - 使用 `slides.SlideSizeScaleType.ENSURE_FIT` 调整内容而不失真。
-5. **Aspose.Slides 是否与所有 PowerPoint 版本兼容？**
-   - 是的，它支持多种 PowerPoint 格式，包括 PPT 和 PPTX。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose。slides`.
+
+**Aspose.Slides 有哪些许可选项？**  
+您可以购买完整许可证或获取临时许可证以用于评估目的。
+
+**我可以使用 Aspose.Slides 设置 A4 以外的幻灯片尺寸吗？**  
+是的，您可以使用指定自定义尺寸 `set_size(width, height)` 方法。
+
+**如果调整幻灯片大小后内容不适合怎么办？**  
+使用 `slides.SlideSizeScaleType.ENSURE_FIT` 调整内容而不失真。
+
+**Aspose.Slides 是否与所有 PowerPoint 版本兼容？**  
+是的，它支持多种 PowerPoint 格式，包括 PPT 和 PPTX。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

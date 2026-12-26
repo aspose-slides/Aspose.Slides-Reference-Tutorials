@@ -133,20 +133,20 @@ Volgende stappen kunnen zijn het verkennen van andere functies van Aspose.Slides
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het beheren van PowerPoint-bestanden in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het beheren van PowerPoint-bestanden in .NET-toepassingen.
 
-2. **Kan ik dia's zonder notities naar PDF converteren met Aspose.Slides?**
-   - Ja, u kunt elke diaweergave opslaan als PDF met vergelijkbare configuratieopties.
+**Kan ik dia's zonder notities naar PDF converteren met Aspose.Slides?**  
+Ja, u kunt elke diaweergave opslaan als PDF met vergelijkbare configuratieopties.
 
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om dia's in batches te verwerken en het gebruik van bronnen te optimaliseren.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om dia's in batches te verwerken en het gebruik van bronnen te optimaliseren.
 
-4. **Is er een manier om notities anders te positioneren in de PDF-uitvoer?**
-   - Gebruik `NotesCommentsLayoutingOptions` om de posities van noten aan te passen, zoals `Top`, `BottomTrimmed`.
+**Is er een manier om notities anders te positioneren in de PDF-uitvoer?**  
+Gebruik `NotesCommentsLayoutingOptions` om de posities van noten aan te passen, zoals `Top`, `BottomTrimmed`.
 
-5. **Wat moet ik doen als er een fout optreedt tijdens de conversie?**
-   - Zorg ervoor dat alle paden correct zijn en dat uw licentie correct is ingesteld.
+**Wat moet ik doen als er een fout optreedt tijdens de conversie?**  
+Zorg ervoor dat alle paden correct zijn en dat uw licentie correct is ingesteld.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

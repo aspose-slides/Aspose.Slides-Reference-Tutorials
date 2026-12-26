@@ -117,16 +117,21 @@ Aspose.Slides 将文本拆分成列的功能在各种情况下都非常有价值
 准备好实施这个解决方案了吗？快来尝试一下，看看它能给你的工作流程带来哪些改变！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 一个支持以编程方式操作 PowerPoint 演示文稿的库。
-2. **如何高效地处理大文件？**
-   - 逐步处理幻灯片并尽可能利用批处理操作。
-3. **拆分文本时我可以自定义列宽吗？**
-   - 目前的重点是内容分发；拆分后可能需要进行手动调整。
-4. **Aspose.Slides 是否与所有版本的 PowerPoint 兼容？**
-   - 是的，它支持多种格式和版本。
-5. **在哪里可以找到更多有关 Aspose.Slides 的资源？**
-   - 检查 [官方文档](https://reference.aspose.com/slides/python-net/) 和支持论坛。
+
+**什么是 Aspose.Slides for Python？**  
+一个支持以编程方式操作 PowerPoint 演示文稿的库。
+
+**如何高效地处理大文件？**  
+逐步处理幻灯片并尽可能利用批处理操作。
+
+**拆分文本时我可以自定义列宽吗？**  
+目前的重点是内容分发；拆分后可能需要进行手动调整。
+
+**Aspose.Slides 是否与所有版本的 PowerPoint 兼容？**  
+是的，它支持多种格式和版本。
+
+**在哪里可以找到更多有关 Aspose.Slides 的资源？**  
+检查 [官方文档](https://reference.aspose.com/slides/python-net/) 和支持论坛。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose 文档](https://reference.aspose.com/slides/python-net/)

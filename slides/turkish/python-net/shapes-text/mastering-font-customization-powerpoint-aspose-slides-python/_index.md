@@ -152,16 +152,21 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için kapsamlı belgelerin
 Öğrendiklerinizi gerçek dünyadaki bir proje için özel bir sunum hazırlayarak uygulamaya çalışın. Deneyimlerinizi topluluk forumlarında veya sosyal medyada paylaşarak başkalarının yolculuklarına yardımcı olun!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - pip kullanarak kurulum `pip install aspose.slides`.
-2. **Birden fazla metin bölümü için farklı yazı tipi özellikleri ayarlayabilir miyim?**
-   - Evet, TextFrame içindeki her bölümü ayrı ayrı özelleştirebilirsiniz.
-3. **İstediğim yazı tipi mevcut değilse ne yapmalıyım?**
-   - Sistemle uyumlu yazı tiplerini kullanın veya yazı tipi dosyasının makinenizde yüklü olduğundan emin olun.
-4. **PPTX dışındaki formatlarda sunumları nasıl kaydedebilirim?**
-   - Aspose.Slides çeşitli biçimleri destekler; biçimi kullanarak belirtin `SaveFormat`.
-5. **Bir slayda ekleyebileceğim şekil sayısında bir sınır var mı?**
-   - Açıkça bir sınır konmamış olsa da, aşırı şekiller performansı düşürebilir.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+pip kullanarak kurulum `pip install aspose.slides`.
+
+**Birden fazla metin bölümü için farklı yazı tipi özellikleri ayarlayabilir miyim?**  
+Evet, TextFrame içindeki her bölümü ayrı ayrı özelleştirebilirsiniz.
+
+**İstediğim yazı tipi mevcut değilse ne yapmalıyım?**  
+Sistemle uyumlu yazı tiplerini kullanın veya yazı tipi dosyasının makinenizde yüklü olduğundan emin olun.
+
+**PPTX dışındaki formatlarda sunumları nasıl kaydedebilirim?**  
+Aspose.Slides çeşitli biçimleri destekler; biçimi kullanarak belirtin `SaveFormat`.
+
+**Bir slayda ekleyebileceğim şekil sayısında bir sınır var mı?**  
+Açıkça bir sınır konmamış olsa da, aşırı şekiller performansı düşürebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

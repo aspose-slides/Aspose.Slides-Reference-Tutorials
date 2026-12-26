@@ -184,20 +184,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen.
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen.
 
-2. **Wie erhalte ich eine Lizenz für Aspose.Slides?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um eine temporäre Testlizenz zu kaufen oder zu erhalten.
+**Wie erhalte ich eine Lizenz für Aspose.Slides?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um eine temporäre Testlizenz zu kaufen oder zu erhalten.
 
-3. **Kann ich Aufzählungszeichenstile während einer Präsentation in Echtzeit ändern?**
-   - Während dynamische Änderungen eine spezielle Einrichtung erfordern, können Sie mit dieser Funktion im Voraus Folien mit unterschiedlichen Stilen vorbereiten.
+**Kann ich Aufzählungszeichenstile während einer Präsentation in Echtzeit ändern?**  
+Während dynamische Änderungen eine spezielle Einrichtung erfordern, können Sie mit dieser Funktion im Voraus Folien mit unterschiedlichen Stilen vorbereiten.
 
-4. **Welche Dateiformate unterstützt Aspose.Slides?**
-   - Es unterstützt verschiedene Formate wie PPTX, PDF und mehr; siehe [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für Details.
+**Welche Dateiformate unterstützt Aspose.Slides?**  
+Es unterstützt verschiedene Formate wie PPTX, PDF und mehr; siehe [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für Details.
 
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Community-Forum](https://forum.aspose.com/c/slides/11) für Unterstützung von anderen Entwicklern und Aspose-Mitarbeitern.
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Community-Forum](https://forum.aspose.com/c/slides/11) für Unterstützung von anderen Entwicklern und Aspose-Mitarbeitern.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

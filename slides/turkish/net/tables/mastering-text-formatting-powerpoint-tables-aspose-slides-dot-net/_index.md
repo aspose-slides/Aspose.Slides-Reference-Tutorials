@@ -139,20 +139,20 @@ Aspose.Slides'ın daha fazla özelliğini keşfetmek için kapsamlı dokümanlar
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET ortamlarında PowerPoint sunumlarını programlı olarak yönetmek için sağlam bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET ortamlarında PowerPoint sunumlarını programlı olarak yönetmek için sağlam bir kütüphane.
 
-2. **Aynı tablo satırına birden fazla format uygulayabilir miyim?**
-   - Evet, çeşitli biçim ayarlarını şu şekilde yığınlayabilirsiniz: `PortionFormat`, `ParagraphFormat`, Ve `TextFrameFormat`.
+**Aynı tablo satırına birden fazla format uygulayabilir miyim?**  
+Evet, çeşitli biçim ayarlarını şu şekilde yığınlayabilirsiniz: `PortionFormat`, `ParagraphFormat`, Ve `TextFrameFormat`.
 
-3. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici lisans talebinde bulunabilirsiniz.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici lisans talebinde bulunabilirsiniz.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Nesneleri derhal elden çıkararak ve toplu işlemler uygulayarak bellek kullanımını optimize etmeyi düşünün.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Nesneleri derhal elden çıkararak ve toplu işlemler uygulayarak bellek kullanımını optimize etmeyi düşünün.
 
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/net/) veya onlarınkine göz atın [destek forumu](https://forum.aspose.com/c/slides/11).
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/net/) veya onlarınkine göz atın [destek forumu](https://forum.aspose.com/c/slides/11).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides for .NET Referansı](https://reference.aspose.com/slides/net/)

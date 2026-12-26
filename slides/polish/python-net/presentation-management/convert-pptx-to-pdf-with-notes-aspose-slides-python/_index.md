@@ -147,20 +147,20 @@ W tym samouczku dowiedziałeś się, jak przekonwertować prezentację do format
 
 ## Sekcja FAQ
 
-1. **Jak mogę zautomatyzować konwersję PDF dla wielu prezentacji?**
-   - Można przeglądać katalog zawierający pliki PPTX, stosując tę samą funkcję do każdego pliku.
+**Jak mogę zautomatyzować konwersję PDF dla wielu prezentacji?**  
+Można przeglądać katalog zawierający pliki PPTX, stosując tę samą funkcję do każdego pliku.
 
-2. **Co zrobić, jeśli moje notatki nie wyświetlają się poprawnie w pliku PDF?**
-   - Sprawdź swoje `NotesCommentsLayoutingOptions` ustawienia i upewnij się, że odpowiadają one pożądanemu formatowi wyjściowemu.
+**Co zrobić, jeśli moje notatki nie wyświetlają się poprawnie w pliku PDF?**  
+Sprawdź swoje `NotesCommentsLayoutingOptions` ustawienia i upewnij się, że odpowiadają one pożądanemu formatowi wyjściowemu.
 
-3. **Czy mogę dodać komentarze wraz z notatkami?**
-   - Tak, skonfiguruj `comments_position` właściwość podobnie do tego, jak ją ustawiasz `notes_position`.
+**Czy mogę dodać komentarze wraz z notatkami?**  
+Tak, skonfiguruj `comments_position` właściwość podobnie do tego, jak ją ustawiasz `notes_position`.
 
-4. **Czy istnieje możliwość dalszego dostosowania układu pliku PDF?**
-   - Odkryj więcej `PdfOptions` ustawienia umożliwiające większą personalizację, np. marginesów i orientacji.
+**Czy istnieje możliwość dalszego dostosowania układu pliku PDF?**  
+Odkryj więcej `PdfOptions` ustawienia umożliwiające większą personalizację, np. marginesów i orientacji.
 
-5. **Co się stanie, jeśli plik mojej prezentacji będzie bardzo duży?**
-   - Warto podzielić go na mniejsze sekcje lub skorzystać z funkcji optymalizacji pamięci programu Aspose.Slides.
+**Co się stanie, jeśli plik mojej prezentacji będzie bardzo duży?**  
+Warto podzielić go na mniejsze sekcje lub skorzystać z funkcji optymalizacji pamięci programu Aspose.Slides.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

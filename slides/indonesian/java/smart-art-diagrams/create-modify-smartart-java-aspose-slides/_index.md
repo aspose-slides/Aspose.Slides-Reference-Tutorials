@@ -143,16 +143,21 @@ Anda kini telah menguasai dasar-dasar membuat, memodifikasi, dan menyimpan Smart
 **Langkah Berikutnya:** Jelajahi fitur tambahan Aspose.Slides untuk menyempurnakan presentasi Anda lebih jauh!
 
 ## Bagian FAQ
-1. **Bisakah saya menambahkan SmartArt ke slide baru?**
-   - Ya, Anda dapat membuat slide baru lalu menambahkan SmartArt seperti ditunjukkan di atas.
-2. **Apa saja jenis tata letak yang tersedia untuk SmartArt?**
-   - Aspose.Slides menawarkan berbagai tata letak seperti BasicBlockList, BasicProcess, dll.
-3. **Bagaimana cara memastikan berkas presentasi saya disimpan dengan benar?**
-   - Selalu gunakan `presentation.save(outputPath, SaveFormat.Pptx);` dengan jalur dan format yang valid.
-4. **Apa yang harus saya lakukan jika SmartArt tidak muncul di slide saya?**
-   - Periksa kembali dimensi dan posisi; pastikan semuanya berada dalam batas slide Anda.
-5. **Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Slides?**
-   - Kunjungi mereka [dokumentasi resmi](https://reference.aspose.com/slides/java/) untuk panduan dan contoh yang lengkap.
+
+**Bisakah saya menambahkan SmartArt ke slide baru?**  
+Ya, Anda dapat membuat slide baru lalu menambahkan SmartArt seperti ditunjukkan di atas.
+
+**Apa saja jenis tata letak yang tersedia untuk SmartArt?**  
+Aspose.Slides menawarkan berbagai tata letak seperti BasicBlockList, BasicProcess, dll.
+
+**Bagaimana cara memastikan berkas presentasi saya disimpan dengan benar?**  
+Selalu gunakan `presentation.save(outputPath, SaveFormat.Pptx);` dengan jalur dan format yang valid.
+
+**Apa yang harus saya lakukan jika SmartArt tidak muncul di slide saya?**  
+Periksa kembali dimensi dan posisi; pastikan semuanya berada dalam batas slide Anda.
+
+**Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Slides?**  
+Kunjungi mereka [dokumentasi resmi](https://reference.aspose.com/slides/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

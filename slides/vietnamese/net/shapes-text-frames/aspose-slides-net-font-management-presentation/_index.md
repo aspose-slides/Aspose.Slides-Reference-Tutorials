@@ -142,16 +142,20 @@ Sẵn sàng để bắt đầu thực hiện các kỹ thuật này? Hãy nhảy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời để có đầy đủ chức năng.
-3. **Làm thế nào để cài đặt Aspose.Slides vào dự án .NET của tôi?**
-   - Sử dụng một trong những phương pháp cài đặt được nêu ở trên để thêm nó vào dự án của bạn thông qua NuGet.
-4. **Phông chữ nhúng là gì và tại sao nên sử dụng?**
-   - Phông chữ nhúng đảm bảo các bài thuyết trình hiển thị chính xác trên nhiều thiết bị khác nhau bằng cách đưa dữ liệu phông chữ vào trong chính tệp.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho .NET ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/net/) hoặc [Tải xuống trang](https://releases.aspose.com/slides/net/) để biết thêm thông tin và hỗ trợ.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời để có đầy đủ chức năng.
+
+**Làm thế nào để cài đặt Aspose.Slides vào dự án .NET của tôi?**  
+Sử dụng một trong những phương pháp cài đặt được nêu ở trên để thêm nó vào dự án của bạn thông qua NuGet.
+
+**Phông chữ nhúng là gì và tại sao nên sử dụng?**  
+Phông chữ nhúng đảm bảo các bài thuyết trình hiển thị chính xác trên nhiều thiết bị khác nhau bằng cách đưa dữ liệu phông chữ vào trong chính tệp.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho .NET ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/net/) hoặc [Tải xuống trang](https://releases.aspose.com/slides/net/) để biết thêm thông tin và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)

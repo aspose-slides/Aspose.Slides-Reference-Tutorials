@@ -140,20 +140,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các giải pháp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**
-   - Cài đặt thông qua NuGet và làm theo hướng dẫn thiết lập được cung cấp ở trên.
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**  
+Cài đặt thông qua NuGet và làm theo hướng dẫn thiết lập được cung cấp ở trên.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để truy cập hoàn toàn.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để truy cập hoàn toàn.
 
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ PPT, PPTX và các định dạng trình bày phổ biến khác.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ PPT, PPTX và các định dạng trình bày phổ biến khác.
 
-4. **Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các hoạt động không đồng bộ và quản lý tài nguyên cẩn thận để đảm bảo hiệu suất luôn ở mức tối ưu.
+**Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các hoạt động không đồng bộ và quản lý tài nguyên cẩn thận để đảm bảo hiệu suất luôn ở mức tối ưu.
 
-5. **Có hỗ trợ tính năng chỉnh sửa cộng tác không?**
-   - Aspose.Slides chủ yếu tập trung vào việc thao tác slide; tuy nhiên, nó tích hợp tốt với các hệ thống hỗ trợ quy trình làm việc cộng tác.
+**Có hỗ trợ tính năng chỉnh sửa cộng tác không?**  
+Aspose.Slides chủ yếu tập trung vào việc thao tác slide; tuy nhiên, nó tích hợp tốt với các hệ thống hỗ trợ quy trình làm việc cộng tác.
 
 ## Tài nguyên
 

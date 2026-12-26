@@ -129,16 +129,20 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Slides để nâ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager Console.
-3. **Tôi có thể truy cập vào các slide mà không cần biết ID của chúng trước không?**
-   - Mặc dù có thể thực hiện được, nhưng việc truy cập bằng ID vẫn hiệu quả hơn đối với các hoạt động có mục tiêu.
-4. **Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Slides là gì?**
-   - Các vấn đề thường phát sinh do quản lý tài nguyên không đúng cách và xử lý tệp lớn.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager Console.
+
+**Tôi có thể truy cập vào các slide mà không cần biết ID của chúng trước không?**  
+Mặc dù có thể thực hiện được, nhưng việc truy cập bằng ID vẫn hiệu quả hơn đối với các hoạt động có mục tiêu.
+
+**Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề thường phát sinh do quản lý tài nguyên không đúng cách và xử lý tệp lớn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

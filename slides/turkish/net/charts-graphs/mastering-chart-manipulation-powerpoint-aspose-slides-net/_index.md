@@ -138,16 +138,21 @@ Artık Aspose.Slides .NET kullanarak grafik görüntüleri çıkarma ve çeşitl
 Sunumlarınızı daha da geliştirmek için slayt geçişleri veya animasyonlar gibi diğer özellikleri keşfedin. Bu işlevleri otomatik rapor oluşturma için daha büyük bir uygulamaya entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Herhangi bir slayttaki grafiklerden resim çıkarabilir miyim?**
-   - Evet, uygun endeksleri kullanarak grafiğe koddan erişilebildiği sürece.
-2. **Farklı grafik türleri arasında nasıl seçim yapabilirim?**
-   - Veri temsili ihtiyaçlarınıza göre seçim yapın; karşılaştırmalar için çubuk grafikler, oranlar için pasta grafikler.
-3. **Eklenecek grafik sayısında bir sınır var mı?**
-   - Pratikte, sunumunuzun dosya boyutu ve performans değerlendirmeleriyle sınırlıdır.
-4. **Grafik çıkarma işleminde karşılaşılan yaygın sorunları nasıl giderebilirim?**
-   - Çıkarma işlemini denemeden önce grafiğin PowerPoint ayarlarında kilitli veya korumalı olmadığından emin olun.
-5. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Çoğu senaryoyu iyi bir şekilde ele alır, ancak çok büyük dosyalar için slaytları tek tek işleyerek iyileştirmeyi düşünün.
+
+**Herhangi bir slayttaki grafiklerden resim çıkarabilir miyim?**  
+Evet, uygun endeksleri kullanarak grafiğe koddan erişilebildiği sürece.
+
+**Farklı grafik türleri arasında nasıl seçim yapabilirim?**  
+Veri temsili ihtiyaçlarınıza göre seçim yapın; karşılaştırmalar için çubuk grafikler, oranlar için pasta grafikler.
+
+**Eklenecek grafik sayısında bir sınır var mı?**  
+Pratikte, sunumunuzun dosya boyutu ve performans değerlendirmeleriyle sınırlıdır.
+
+**Grafik çıkarma işleminde karşılaşılan yaygın sorunları nasıl giderebilirim?**  
+Çıkarma işlemini denemeden önce grafiğin PowerPoint ayarlarında kilitli veya korumalı olmadığından emin olun.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Çoğu senaryoyu iyi bir şekilde ele alır, ancak çok büyük dosyalar için slaytları tek tek işleyerek iyileştirmeyi düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları .NET Referansı](https://reference.aspose.com/slides/net/)

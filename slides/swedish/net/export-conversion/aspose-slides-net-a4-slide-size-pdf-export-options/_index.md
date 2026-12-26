@@ -140,16 +140,20 @@ Du har nu bemästrat hur du ställer in storlekar på presentationsbilder och ko
 
 ## FAQ-sektion
 
-1. **Hur ser jag till att mina diabilder får plats perfekt på A4-papper?**
-   - Använda `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` för att justera bildstorleken automatiskt.
-2. **Kan jag exportera presentationer som högupplösta PDF-filer?**
-   - Ja, genom att ställa in `SufficientResolution` fastighet i `PdfOptions`.
-3. **Vad är en gratis provversion av Aspose.Slides för .NET?**
-   - Det låter dig utvärdera funktioner innan du köper.
-4. **Hur hanterar jag stora filer effektivt med Aspose.Slides?**
-   - Kassera föremål på rätt sätt och undvik att ladda flera stora presentationer samtidigt.
-5. **Var kan jag hitta fler resurser om Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och handledningar.
+**Hur ser jag till att mina diabilder får plats perfekt på A4-papper?**  
+Använda `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` för att justera bildstorleken automatiskt.
+
+**Kan jag exportera presentationer som högupplösta PDF-filer?**  
+Ja, genom att ställa in `SufficientResolution` fastighet i `PdfOptions`.
+
+**Vad är en gratis provversion av Aspose.Slides för .NET?**  
+Det låter dig utvärdera funktioner innan du köper.
+
+**Hur hanterar jag stora filer effektivt med Aspose.Slides?**  
+Kassera föremål på rätt sätt och undvik att ladda flera stora presentationer samtidigt.
+
+**Var kan jag hitta fler resurser om Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och handledningar.
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides .NET-dokument](https://reference.aspose.com/slides/net/)

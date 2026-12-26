@@ -147,16 +147,20 @@ pres.save(dataDir + "/SetSlideBackgroundMaster_out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 用于在 Java 应用程序中以编程方式管理 PowerPoint 文件的强大库。
-2. **我可以设置背景图像而不是颜色吗？**
-   - 是的，Aspose.Slides 支持通过附加方法将图像设置为幻灯片背景。
-3. **如何自动将更改应用于所有幻灯片？**
-   - 通过修改主幻灯片，更改将自动应用于所有相关幻灯片。
-4. **是否支持不同的 JDK 版本？**
-   - 检查兼容性 [Aspose.Slides发布页面](https://releases。aspose.com/slides/java/).
-5. **如果我在设置过程中遇到错误怎么办？**
-   - 确保所有依赖项都已正确安装并且路径已正确设置。
+**什么是 Aspose.Slides for Java？**  
+用于在 Java 应用程序中以编程方式管理 PowerPoint 文件的强大库。
+
+**我可以设置背景图像而不是颜色吗？**  
+是的，Aspose.Slides 支持通过附加方法将图像设置为幻灯片背景。
+
+**如何自动将更改应用于所有幻灯片？**  
+通过修改主幻灯片，更改将自动应用于所有相关幻灯片。
+
+**是否支持不同的 JDK 版本？**  
+检查兼容性 [Aspose.Slides发布页面](https://releases。aspose.com/slides/java/).
+
+**如果我在设置过程中遇到错误怎么办？**  
+确保所有依赖项都已正确安装并且路径已正确设置。
 
 ## 资源
 - **文档：** 探索 Aspose.Slides 功能的更多信息 [Aspose 文档](https://reference。aspose.com/slides/java/).

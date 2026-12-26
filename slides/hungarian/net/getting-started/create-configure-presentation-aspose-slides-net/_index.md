@@ -146,16 +146,21 @@ Az Aspose.Slides for .NET számos valós alkalmazást kínál:
 Mostanra már alaposan ismerned kell a prezentációs diák létrehozásának és konfigurálásának módját az Aspose.Slides .NET segítségével. Megtanultad, hogyan adhatsz hozzá egyéni háttereket, hogyan rendezhetsz szakaszokat, és hogyan valósíthatsz meg olyan fejlett funkciókat, mint a SummaryZoomFrames. Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet összetettebb funkciókkal is foglalkozni, mint például az animációk, vagy a prezentációk más rendszerekkel való integrálása.
 
 ## GYIK szekció
-1. **Hogyan tudom dinamikusan megváltoztatni a háttérszínt?**
-   - A színeket előre definiáltak segítségével állíthatja be `Color` objektumok C#-ban, vagy RGB értékek használata egyéni színekhez.
-2. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, teljesítményre van optimalizálva, de rendkívül nagy prezentációk esetén ügyeljen az erőforrás-felhasználásra.
-3. **Milyen alternatívái vannak a SummaryZoomFrames-nek?**
-   - Összefoglaló nézet megjelenítéséhez alternatív módszerként használhat miniatűr képeket vagy áttekintő diákat.
-4. **Van támogatás a prezentációk PPTX formátumtól eltérő formátumban történő exportálásához?**
-   - Igen, az Aspose.Slides több exportálási formátumot is támogat, beleértve a PDF-et és a képfájlokat.
-5. **Hogyan tudom elhárítani az Aspose.Slides problémáit?**
-   - Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/slides/11) megoldásokért, vagy tedd fel ott a kérdéseidet.
+
+**Hogyan tudom dinamikusan megváltoztatni a háttérszínt?**  
+A színeket előre definiáltak segítségével állíthatja be `Color` objektumok C#-ban, vagy RGB értékek használata egyéni színekhez.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, teljesítményre van optimalizálva, de rendkívül nagy prezentációk esetén ügyeljen az erőforrás-felhasználásra.
+
+**Milyen alternatívái vannak a SummaryZoomFrames-nek?**  
+Összefoglaló nézet megjelenítéséhez alternatív módszerként használhat miniatűr képeket vagy áttekintő diákat.
+
+**Van támogatás a prezentációk PPTX formátumtól eltérő formátumban történő exportálásához?**  
+Igen, az Aspose.Slides több exportálási formátumot is támogat, beleértve a PDF-et és a képfájlokat.
+
+**Hogyan tudom elhárítani az Aspose.Slides problémáit?**  
+Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/slides/11) megoldásokért, vagy tedd fel ott a kérdéseidet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

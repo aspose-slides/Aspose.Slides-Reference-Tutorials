@@ -100,16 +100,22 @@ PowerPoint 中的自定义属性可用于各种实际场景，例如：
 - 通过添加不同类型的自定义属性来进行实验，以满足您的项目需求。
 我们鼓励您在下一个项目中尝试实施这些解决方案。如果您还有其他问题，请参阅 [常见问题解答部分](#faq-section)。
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 轻松设置库。
-2. **自定义属性可以是任何数据类型吗？**
-   - 是的，PowerPoint 支持多种类型，包括字符串、整数和日期。
-3. **如果我尝试删除不存在的属性会发生什么？**
-   - 该方法将引发错误；在尝试删除之前请确保该属性存在。
-4. **可添加的自定义属性数量是否有限制？**
-   - 虽然 Aspose.Slides 没有施加严格的限制，但根据系统内存可能会出现实际限制。
-5. **如何将现有库更新至较新版本？**
-   - 使用 `pip install --upgrade aspose.slides` 更新至最新版本。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 轻松设置库。
+
+**自定义属性可以是任何数据类型吗？**  
+是的，PowerPoint 支持多种类型，包括字符串、整数和日期。
+
+**如果我尝试删除不存在的属性会发生什么？**  
+该方法将引发错误；在尝试删除之前请确保该属性存在。
+
+**可添加的自定义属性数量是否有限制？**  
+虽然 Aspose.Slides 没有施加严格的限制，但根据系统内存可能会出现实际限制。
+
+**如何将现有库更新至较新版本？**  
+使用 `pip install --upgrade aspose.slides` 更新至最新版本。
+
 ## 资源
 - [文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

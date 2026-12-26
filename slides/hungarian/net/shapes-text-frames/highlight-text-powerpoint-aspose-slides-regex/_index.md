@@ -132,20 +132,20 @@ Készen állsz a mélyebb elmélyülésre? Fedezd fel az Aspose.Slides további 
 
 ## GYIK szekció
 
-1. **Mi a reguláris kifejezés (regex)?**
-   - A regex egy karaktersorozat, amely egy keresési mintát határoz meg, és széles körben használják karakterlánc-egyeztetésre és -manipulációra.
+**Mi a reguláris kifejezés (regex)?**  
+A regex egy karaktersorozat, amely egy keresési mintát határoz meg, és széles körben használják karakterlánc-egyeztetésre és -manipulációra.
 
-2. **Kiemelhetem a szöveget különböző kritériumok alapján?**
-   - Igen, módosítsa a reguláris kifejezés mintáját az Ön konkrét kiemelési igényeinek megfelelően.
+**Kiemelhetem a szöveget különböző kritériumok alapján?**  
+Igen, módosítsa a reguláris kifejezés mintáját az Ön konkrét kiemelési igényeinek megfelelően.
 
-3. **Hogyan kezeljem a hibákat a megvalósítás során?**
-   - Figyelmesen ellenőrizd a hibaüzeneteket; ezek gyakran jelzik, hogy mi ment rosszul (pl. érvénytelen alakzattípus vagy helytelen reguláris kifejezés).
+**Hogyan kezeljem a hibákat a megvalósítás során?**  
+Figyelmesen ellenőrizd a hibaüzeneteket; ezek gyakran jelzik, hogy mi ment rosszul (pl. érvénytelen alakzattípus vagy helytelen reguláris kifejezés).
 
-4. **Az Aspose.Slides .NET kompatibilis a PowerPoint összes verziójával?**
-   - Számos PowerPoint formátumot támogat, de mindig ellenőrizze a legfrissebb kompatibilitási információkat.
+**Az Aspose.Slides .NET kompatibilis a PowerPoint összes verziójával?**  
+Számos PowerPoint formátumot támogat, de mindig ellenőrizze a legfrissebb kompatibilitási információkat.
 
-5. **Alkalmazhatok egyszerre több kiemelési mintát?**
-   - Igen, haladj végig a különböző mintákon, és alkalmazd őket egymás után a cél eléréséhez.
+**Alkalmazhatok egyszerre több kiemelési mintát?**  
+Igen, haladj végig a különböző mintákon, és alkalmazd őket egymás után a cél eléréséhez.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

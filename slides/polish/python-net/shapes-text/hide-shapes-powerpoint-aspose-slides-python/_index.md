@@ -151,20 +151,20 @@ W kolejnym kroku zapoznaj się z innymi funkcjami oferowanymi przez Aspose.Slide
 
 ## Sekcja FAQ
 
-1. **Czym jest tekst alternatywny w Aspose.Slides?**
-   - Tekst alternatywny pełni funkcję identyfikatora kształtów w obrębie slajdu, umożliwiając odwoływanie się do nich i manipulowanie nimi programowo.
+**Czym jest tekst alternatywny w Aspose.Slides?**  
+Tekst alternatywny pełni funkcję identyfikatora kształtów w obrębie slajdu, umożliwiając odwoływanie się do nich i manipulowanie nimi programowo.
 
-2. **Czy mogę ukryć wiele kształtów jednocześnie na podstawie różnych kryteriów?**
-   - Tak, przejrzyj kolekcję kształtów, stosując określone warunki, aby ukryć wiele kształtów jednocześnie.
+**Czy mogę ukryć wiele kształtów jednocześnie na podstawie różnych kryteriów?**  
+Tak, przejrzyj kolekcję kształtów, stosując określone warunki, aby ukryć wiele kształtów jednocześnie.
 
-3. **Czy można pokazać ukryte kształty za pomocą Aspose.Slides dla Pythona?**
-   - Oczywiście! Ustaw `hidden` właściwość kształtu z powrotem `False` aby znów było widoczne.
+**Czy można pokazać ukryte kształty za pomocą Aspose.Slides dla Pythona?**  
+Oczywiście! Ustaw `hidden` właściwość kształtu z powrotem `False` aby znów było widoczne.
 
-4. **Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**
-   - Stosuj bloki try-except wokół operacji zapisu, aby skutecznie wychwytywać i zarządzać potencjalnymi błędami.
+**Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Stosuj bloki try-except wokół operacji zapisu, aby skutecznie wychwytywać i zarządzać potencjalnymi błędami.
 
-5. **Czy Aspose.Slides obsługuje inne formaty plików niż PPTX?**
-   - Tak, Aspose.Slides obsługuje wiele formatów prezentacji, w tym PPT, PDF i inne.
+**Czy Aspose.Slides obsługuje inne formaty plików niż PPTX?**  
+Tak, Aspose.Slides obsługuje wiele formatów prezentacji, w tym PPT, PDF i inne.
 
 ## Zasoby
 

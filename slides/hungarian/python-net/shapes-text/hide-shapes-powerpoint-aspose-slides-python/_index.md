@@ -151,20 +151,20 @@ Következő lépésként fedezd fel az Aspose.Slides által kínált egyéb funk
 
 ## GYIK szekció
 
-1. **Mi az alternatív szöveg az Aspose.Slides-ben?**
-   - Az alternatív szöveg azonosítóként szolgál a dián belüli alakzatokhoz, lehetővé téve azok programozott hivatkozását és kezelését.
+**Mi az alternatív szöveg az Aspose.Slides-ben?**  
+Az alternatív szöveg azonosítóként szolgál a dián belüli alakzatokhoz, lehetővé téve azok programozott hivatkozását és kezelését.
 
-2. **Elrejthetek több alakzatot egyszerre különböző kritériumok alapján?**
-   - Igen, az alakzatok gyűjteményén belül, meghatározott feltételekkel ismételhet, hogy több alakzatot egyszerre rejthessen el.
+**Elrejthetek több alakzatot egyszerre különböző kritériumok alapján?**  
+Igen, az alakzatok gyűjteményén belül, meghatározott feltételekkel ismételhet, hogy több alakzatot egyszerre rejthessen el.
 
-3. **Lehetséges alakzatok elrejtését megjeleníteni az Aspose.Slides for Python használatával?**
-   - Feltétlenül! Állítsa be a `hidden` egy alakzat tulajdonsága vissza `False` hogy újra láthatóvá váljon.
+**Lehetséges alakzatok elrejtését megjeleníteni az Aspose.Slides for Python használatával?**  
+Feltétlenül! Állítsa be a `hidden` egy alakzat tulajdonsága vissza `False` hogy újra láthatóvá váljon.
 
-4. **Hogyan kezeljem a kivételeket prezentációk mentésekor?**
-   - Használj try-except blokkokat a mentési művelet körül, hogy hatékonyan észlelhesd és kezelhesd a lehetséges hibákat.
+**Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+Használj try-except blokkokat a mentési művelet körül, hogy hatékonyan észlelhesd és kezelhesd a lehetséges hibákat.
 
-5. **Az Aspose.Slides más fájlformátumokkal is működik a PPTX-en kívül?**
-   - Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértve a PPT-t, PDF-et és egyebeket.
+**Az Aspose.Slides más fájlformátumokkal is működik a PPTX-en kívül?**  
+Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértve a PPT-t, PDF-et és egyebeket.
 
 ## Erőforrás
 

@@ -173,20 +173,20 @@ def create_presentation_with_custom_shape():
 
 ## 常見問題部分
 
-1. **如何獲得 Aspose.Slides 完整功能的臨時授權？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 申請免費臨時駕照。
+**如何獲得 Aspose.Slides 完整功能的臨時授權？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 申請免費臨時駕照。
 
-2. **我可以將其他幾何形狀與 Aspose.Slides 一起使用嗎？**
-   - 是的，您可以計算任何自訂形狀的路徑並以類似的方式將它們整合。
+**我可以將其他幾何形狀與 Aspose.Slides 一起使用嗎？**  
+是的，您可以計算任何自訂形狀的路徑並以類似的方式將它們整合。
 
-3. **如果我的簡報無法正確保存，我該怎麼辦？**
-   - 檢查檔案權限並確保輸出目錄路徑正確。
+**如果我的簡報無法正確保存，我該怎麼辦？**  
+檢查檔案權限並確保輸出目錄路徑正確。
 
-4. **Python 是 Aspose.Slides 唯一支援的語言嗎？**
-   - 不，它支援多種語言，包括 C#、Java 和其他語言。
+**Python 是 Aspose.Slides 唯一支援的語言嗎？**  
+不，它支援多種語言，包括 C#、Java 和其他語言。
 
-5. **在哪裡可以找到更多資源或詢問有關 Aspose.Slides 的問題？**
-   - 訪問 [Aspose 的文檔](https://reference.aspose.com/slides/python-net/) 詳細指南和 [支援論壇](https://forum.aspose.com/c/slides/11) 尋求社區幫助。
+**在哪裡可以找到更多資源或詢問有關 Aspose.Slides 的問題？**  
+訪問 [Aspose 的文檔](https://reference.aspose.com/slides/python-net/) 詳細指南和 [支援論壇](https://forum.aspose.com/c/slides/11) 尋求社區幫助。
 
 ## 資源
 

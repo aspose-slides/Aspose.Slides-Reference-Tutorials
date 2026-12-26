@@ -173,20 +173,20 @@ Para explorar ainda mais os recursos do Aspose.Slides, considere explorar recurs
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para a funcionalidade completa do Aspose.Slides?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita.
+**Como obtenho uma licença temporária para a funcionalidade completa do Aspose.Slides?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita.
 
-2. **Posso usar outras formas geométricas com o Aspose.Slides?**
-   - Sim, você pode calcular caminhos para qualquer forma personalizada e integrá-los de forma semelhante.
+**Posso usar outras formas geométricas com o Aspose.Slides?**  
+Sim, você pode calcular caminhos para qualquer forma personalizada e integrá-los de forma semelhante.
 
-3. **O que devo fazer se minha apresentação não estiver salvando corretamente?**
-   - Verifique as permissões do arquivo e certifique-se de que o caminho do diretório de saída esteja correto.
+**O que devo fazer se minha apresentação não estiver salvando corretamente?**  
+Verifique as permissões do arquivo e certifique-se de que o caminho do diretório de saída esteja correto.
 
-4. **Python é a única linguagem suportada pelo Aspose.Slides?**
-   - Não, ele suporta várias linguagens, incluindo C#, Java e outras.
+**Python é a única linguagem suportada pelo Aspose.Slides?**  
+Não, ele suporta várias linguagens, incluindo C#, Java e outras.
 
-5. **Onde posso encontrar mais recursos ou tirar dúvidas sobre o Aspose.Slides?**
-   - Visita [Documentação do Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados e o [fórum de suporte](https://forum.aspose.com/c/slides/11) para ajuda da comunidade.
+**Onde posso encontrar mais recursos ou tirar dúvidas sobre o Aspose.Slides?**  
+Visita [Documentação do Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados e o [fórum de suporte](https://forum.aspose.com/c/slides/11) para ajuda da comunidade.
 
 ## Recursos
 

@@ -199,16 +199,20 @@ Experimente más personalizando la contraseña de cifrado o integrando estas fun
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar la contraseña de cifrado más tarde?**
-   - Cargar la presentación y llamar `encrypt()` con una nueva contraseña y luego guárdela nuevamente.
-2. **¿Qué pasa si la ruta de mi directorio contiene espacios?**
-   - Utilice comillas dobles alrededor de las rutas en las cadenas de Java para manejar los espacios correctamente.
-3. **¿Puedo integrar este código en aplicaciones Java existentes?**
-   - Sí, asegúrese de haber configurado Aspose.Slides e incluir estas funciones según sea necesario.
-4. **¿Cómo administro múltiples presentaciones con diferentes contraseñas?**
-   - Implementar un archivo de configuración o base de datos que asigne presentaciones a sus respectivas contraseñas.
-5. **¿Cuáles son los requisitos de licencia para uso comercial?**
-   - Se requiere una licencia adquirida para uso comercial más allá de las limitaciones de prueba.
+**¿Cómo puedo cambiar la contraseña de cifrado más tarde?**  
+Cargar la presentación y llamar `encrypt()` con una nueva contraseña y luego guárdela nuevamente.
+
+**¿Qué pasa si la ruta de mi directorio contiene espacios?**  
+Utilice comillas dobles alrededor de las rutas en las cadenas de Java para manejar los espacios correctamente.
+
+**¿Puedo integrar este código en aplicaciones Java existentes?**  
+Sí, asegúrese de haber configurado Aspose.Slides e incluir estas funciones según sea necesario.
+
+**¿Cómo administro múltiples presentaciones con diferentes contraseñas?**  
+Implementar un archivo de configuración o base de datos que asigne presentaciones a sus respectivas contraseñas.
+
+**¿Cuáles son los requisitos de licencia para uso comercial?**  
+Se requiere una licencia adquirida para uso comercial más allá de las limitaciones de prueba.
 
 ## Recursos
 

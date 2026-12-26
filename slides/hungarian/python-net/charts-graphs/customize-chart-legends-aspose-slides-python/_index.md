@@ -115,16 +115,21 @@ Ebben az oktatóanyagban megtanultad, hogyan szabhatod testre a diagramjelmagyar
 A következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak felfedezése, vagy a Python adatvizualizációs képességeinek mélyebb megismerése. Próbáld ki ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint prezentációk programozott kezelését Python használatával.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Használhatom ezt több diagramtípuson is?**
-   - Igen, a testreszabási technikák az Aspose.Slides-ban elérhető különféle diagramtípusokra vonatkoznak.
-4. **Mi van, ha a jelmagyarázat testreszabása nem jelenik meg megfelelően?**
-   - Ellenőrizd a törtszámításokat, és győződj meg arról, hogy egyetlen paraméter sem lépi túl a diagram méreteit.
-5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint prezentációk programozott kezelését Python használatával.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Használhatom ezt több diagramtípuson is?**  
+Igen, a testreszabási technikák az Aspose.Slides-ban elérhető különféle diagramtípusokra vonatkoznak.
+
+**Mi van, ha a jelmagyarázat testreszabása nem jelenik meg megfelelően?**  
+Ellenőrizd a törtszámításokat, és győződj meg arról, hogy egyetlen paraméter sem lépi túl a diagram méreteit.
+
+**Hol találok további forrásokat az Aspose.Slides for Python témában?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python referencia](https://reference.aspose.com/slides/python-net/)

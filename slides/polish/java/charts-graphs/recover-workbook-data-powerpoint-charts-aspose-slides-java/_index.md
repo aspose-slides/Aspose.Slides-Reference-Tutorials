@@ -136,16 +136,21 @@ W tym samouczku dowiedziałeś się, jak odzyskać dane skoroszytu z pamięci po
 **Wezwanie do działania**:Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie PowerPoint i zobacz, jaką różnicę to zrobi!
 
 ## Sekcja FAQ
-1. **Czy mogę odzyskać dane ze skoroszytu z wykresów we wszystkich wersjach programu PowerPoint?**
-   - Tak, pod warunkiem, że zawierają dane pamięci podręcznej wykresów.
-2. **Co zrobić, jeśli moje prezentacje nie mają osadzonych skoroszytów?**
-   - Funkcja ta po prostu pominie proces odzyskiwania.
-3. **Jak radzić sobie z dużymi prezentacjami zawierającymi wiele wykresów?**
-   - Zoptymalizuj środowisko Java i efektywnie zarządzaj zasobami.
-4. **Czy można zautomatyzować proces odzyskiwania plików wsadowych?**
-   - Zdecydowanie należy zintegrować te kroki ze skryptem lub aplikacją do przetwarzania wsadowego.
-5. **Co powinienem zrobić, jeśli podczas procesu ładowania wystąpią błędy?**
-   - Sprawdź konfigurację LoadOptions i upewnij się, że wszystkie zależności są poprawnie ustawione.
+
+**Czy mogę odzyskać dane ze skoroszytu z wykresów we wszystkich wersjach programu PowerPoint?**  
+Tak, pod warunkiem, że zawierają dane pamięci podręcznej wykresów.
+
+**Co zrobić, jeśli moje prezentacje nie mają osadzonych skoroszytów?**  
+Funkcja ta po prostu pominie proces odzyskiwania.
+
+**Jak radzić sobie z dużymi prezentacjami zawierającymi wiele wykresów?**  
+Zoptymalizuj środowisko Java i efektywnie zarządzaj zasobami.
+
+**Czy można zautomatyzować proces odzyskiwania plików wsadowych?**  
+Zdecydowanie należy zintegrować te kroki ze skryptem lub aplikacją do przetwarzania wsadowego.
+
+**Co powinienem zrobić, jeśli podczas procesu ładowania wystąpią błędy?**  
+Sprawdź konfigurację LoadOptions i upewnij się, że wszystkie zależności są poprawnie ustawione.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

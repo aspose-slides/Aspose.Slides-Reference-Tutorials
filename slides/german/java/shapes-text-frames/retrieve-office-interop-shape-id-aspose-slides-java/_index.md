@@ -136,20 +136,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 
 ## FAQ-Bereich
 
-1. **Was ist der Zweck des Abrufens von Office Interop Shape-IDs?**
-   - Zum eindeutigen Identifizieren und programmgesteuerten Bearbeiten von Formen innerhalb einer PowerPoint-Präsentation.
+**Was ist der Zweck des Abrufens von Office Interop Shape-IDs?**  
+Zum eindeutigen Identifizieren und programmgesteuerten Bearbeiten von Formen innerhalb einer PowerPoint-Präsentation.
 
-2. **Wie kann ich große Präsentationen mit Aspose.Slides für Java effizient verwalten?**
-   - Nutzen Sie effiziente Speicherverwaltungstechniken und entsorgen Sie Ressourcen umgehend.
+**Wie kann ich große Präsentationen mit Aspose.Slides für Java effizient verwalten?**  
+Nutzen Sie effiziente Speicherverwaltungstechniken und entsorgen Sie Ressourcen umgehend.
 
-3. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz für eine erweiterte Evaluierung anfordern.
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz für eine erweiterte Evaluierung anfordern.
 
-4. **Welche häufigen Probleme treten beim Einrichten von Aspose.Slides auf?**
-   - Falsche Abhängigkeiten in Ihrer Build-Konfiguration und Versionskonflikte zwischen JDK und Aspose.Slides.
+**Welche häufigen Probleme treten beim Einrichten von Aspose.Slides auf?**  
+Falsche Abhängigkeiten in Ihrer Build-Konfiguration und Versionskonflikte zwischen JDK und Aspose.Slides.
 
-5. **Wie integriere ich Aspose.Slides in eine bestehende Java-Anwendung?**
-   - Fügen Sie die Bibliothek als Abhängigkeit über Maven, Gradle oder direkten Download hinzu und initialisieren Sie dann die `Presentation` Klasse mit Ihren Dateien.
+**Wie integriere ich Aspose.Slides in eine bestehende Java-Anwendung?**  
+Fügen Sie die Bibliothek als Abhängigkeit über Maven, Gradle oder direkten Download hinzu und initialisieren Sie dann die `Presentation` Klasse mit Ihren Dateien.
 
 ## Ressourcen
 

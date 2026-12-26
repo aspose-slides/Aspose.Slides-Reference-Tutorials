@@ -204,17 +204,17 @@ using (Presentation pres = new Presentation())
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 관리할 수 있는 강력한 라이브러리입니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 관리할 수 있는 강력한 라이브러리입니다.
 
-2. **.NET용 Aspose.Slides를 어떻게 설치하나요?**
-   - 다음 명령을 사용하여 NuGet 패키지 관리자를 사용하세요. `Install-Package Aspose.Slides`.
+**.NET용 Aspose.Slides를 어떻게 설치하나요?**  
+다음 명령을 사용하여 NuGet 패키지 관리자를 사용하세요. `Install-Package Aspose.Slides`.
 
-3. **Aspose.Slides를 사용하여 사용자 정의 애니메이션을 추가할 수 있나요?**
-   - 네, 모양에 사용자 정의 애니메이션 경로를 정의하고 적용할 수 있습니다.
+**Aspose.Slides를 사용하여 사용자 정의 애니메이션을 추가할 수 있나요?**  
+네, 모양에 사용자 정의 애니메이션 경로를 정의하고 적용할 수 있습니다.
 
-4. **애니메이션을 추가하면 성능에 영향이 있나요?**
-   - 어느 정도 영향은 있지만, 메모리 사용량을 최적화하고 슬라이드의 애니메이션을 최소화하면 재생이 원활해집니다.
+**애니메이션을 추가하면 성능에 영향이 있나요?**  
+어느 정도 영향은 있지만, 메모리 사용량을 최적화하고 슬라이드의 애니메이션을 최소화하면 재생이 원활해집니다.
 
-5. **Aspose.Slides에 대한 추가 리소스나 지원은 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 다른 사용자와 질문을 하고 경험을 공유하세요.
+**Aspose.Slides에 대한 추가 리소스나 지원은 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 다른 사용자와 질문을 하고 경험을 공유하세요.

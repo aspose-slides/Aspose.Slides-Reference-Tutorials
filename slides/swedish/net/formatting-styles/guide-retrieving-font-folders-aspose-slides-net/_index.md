@@ -126,20 +126,20 @@ Varför inte prova att implementera dessa lösningar i ditt nästa presentations
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt .NET-bibliotek för att arbeta med PowerPoint-presentationer programmatiskt.
-   
-2. **Hur säkerställer jag att teckensnitt är tillgängliga i olika system?**
-   - Genom att hämta och hantera teckensnittskataloger som visas.
-   
-3. **Kan jag använda anpassade teckensnitt som inte är installerade på systemet som standard?**
-   - Ja, du kan ange externa teckensnittsmappar med hjälp av `FontsLoader.GetFontFolders()`.
+**Vad är Aspose.Slides?**  
+Ett kraftfullt .NET-bibliotek för att arbeta med PowerPoint-presentationer programmatiskt.
 
-4. **Vad händer om Aspose.Slides inte hittar ett angivet teckensnitt?**
-   - Kontrollera att sökvägen för teckensnittet är korrekt tillagd och tillgänglig.
-   
-5. **Hur hanterar jag prestanda när jag hanterar många teckensnitt?**
-   - Förladda nödvändiga teckensnitt, håll dina bibliotek uppdaterade och hantera minne effektivt.
+**Hur säkerställer jag att teckensnitt är tillgängliga i olika system?**  
+Genom att hämta och hantera teckensnittskataloger som visas.
+
+**Kan jag använda anpassade teckensnitt som inte är installerade på systemet som standard?**  
+Ja, du kan ange externa teckensnittsmappar med hjälp av `FontsLoader.GetFontFolders()`.
+
+**Vad händer om Aspose.Slides inte hittar ett angivet teckensnitt?**  
+Kontrollera att sökvägen för teckensnittet är korrekt tillagd och tillgänglig.
+
+**Hur hanterar jag prestanda när jag hanterar många teckensnitt?**  
+Förladda nödvändiga teckensnitt, håll dina bibliotek uppdaterade och hantera minne effektivt.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

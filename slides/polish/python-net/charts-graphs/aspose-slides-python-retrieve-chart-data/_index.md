@@ -154,16 +154,20 @@ data += "Wniosek osiągnięty."
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Solidna biblioteka do programowej obsługi plików PowerPoint w języku Python.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby zainstalować go z terminala lub wiersza poleceń.
-3. **Czy mogę używać Aspose.Slides bez pełnej licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, a następnie rozważ zakup tymczasowej lub pełnej licencji na dłuższy okres użytkowania.
-4. **Jakie typy wykresów mogę tworzyć za pomocą Aspose.Slides?**
-   - Obsługiwane są różne typy, w tym kolumny klastrowane, linie, koła itp.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Przetwarzaj slajdy w mniejszych partiach i stosuj najlepsze praktyki zarządzania pamięcią.
+**Czym jest Aspose.Slides?**  
+Solidna biblioteka do programowej obsługi plików PowerPoint w języku Python.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby zainstalować go z terminala lub wiersza poleceń.
+
+**Czy mogę używać Aspose.Slides bez pełnej licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, a następnie rozważ zakup tymczasowej lub pełnej licencji na dłuższy okres użytkowania.
+
+**Jakie typy wykresów mogę tworzyć za pomocą Aspose.Slides?**  
+Obsługiwane są różne typy, w tym kolumny klastrowane, linie, koła itp.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Przetwarzaj slajdy w mniejszych partiach i stosuj najlepsze praktyki zarządzania pamięcią.
 
 data += "FAQ zaktualizowane."
 

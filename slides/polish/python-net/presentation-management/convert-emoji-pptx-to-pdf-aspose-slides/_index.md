@@ -122,16 +122,21 @@ W tym samouczku dowiedziałeś się, jak konwertować prezentacje PowerPoint bog
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` w terminalu lub wierszu poleceń.
-2. **Jakie formaty plików mogę konwertować za pomocą Aspose.Slides?**
-   - Głównie pliki PowerPoint (PPTX) z możliwością eksportu do formatu PDF, formatów graficznych itp.
-3. **Czy mogę używać emotikonów w prezentacjach podczas konwersji do formatu PDF?**
-   - Tak, Aspose.Slides bezproblemowo obsługuje renderowanie emoji podczas konwersji.
-4. **Czy potrzebuję płatnej licencji na podstawowe funkcje?**
-   - Możesz wypróbować bezpłatną wersję próbną z ograniczonym dostępem; w celu uzyskania pełnej funkcjonalności wymagany jest zakup.
-5. **Co zrobić, jeśli wyjściowy plik PDF nie wyświetla poprawnie emotikonów?**
-   - Upewnij się, że biblioteka Aspose.Slides jest aktualna i sprawdź, czy ustawiony został prawidłowy format zapisu.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` w terminalu lub wierszu poleceń.
+
+**Jakie formaty plików mogę konwertować za pomocą Aspose.Slides?**  
+Głównie pliki PowerPoint (PPTX) z możliwością eksportu do formatu PDF, formatów graficznych itp.
+
+**Czy mogę używać emotikonów w prezentacjach podczas konwersji do formatu PDF?**  
+Tak, Aspose.Slides bezproblemowo obsługuje renderowanie emoji podczas konwersji.
+
+**Czy potrzebuję płatnej licencji na podstawowe funkcje?**  
+Możesz wypróbować bezpłatną wersję próbną z ograniczonym dostępem; w celu uzyskania pełnej funkcjonalności wymagany jest zakup.
+
+**Co zrobić, jeśli wyjściowy plik PDF nie wyświetla poprawnie emotikonów?**  
+Upewnij się, że biblioteka Aspose.Slides jest aktualna i sprawdź, czy ustawiony został prawidłowy format zapisu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -109,16 +109,22 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk menyempurnakan present
 **Langkah Berikutnya:**
 Cobalah menerapkan langkah-langkah ini dan bereksperimen dengan konfigurasi yang berbeda. Jangan lupa untuk menjelajahi dokumentasi lengkap yang tersedia di situs web Aspose untuk mengetahui fungsionalitas yang lebih canggih!
 ## Bagian FAQ
-1. **Apa saja masalah umum saat menambahkan kolom?**
-   - Pastikan format bingkai teks Anda diakses dengan benar sebelum mengatur properti kolom.
-2. **Bisakah saya mengubah lebar kolom secara manual?**
-   - Saat ini, Aspose.Slides mengelola lebar kolom secara otomatis berdasarkan konten.
-3. **Apakah mungkin untuk menerapkan gaya font yang berbeda per kolom?**
-   - Gaya teks dapat diterapkan secara seragam dalam suatu bentuk; gaya kolom individual tidak didukung.
-4. **Bagaimana cara menangani volume teks besar dalam kolom?**
-   - Pastikan wadah berukuran tepat atau bagi teks menjadi beberapa bagian yang lebih kecil.
-5. **Dapatkah saya mengonversi file PowerPoint yang ada agar menyertakan fitur-fitur ini?**
-   - Ya, muat berkas Anda dan terapkan pengaturan kolom seperti yang ditunjukkan.
+
+**Apa saja masalah umum saat menambahkan kolom?**  
+Pastikan format bingkai teks Anda diakses dengan benar sebelum mengatur properti kolom.
+
+**Bisakah saya mengubah lebar kolom secara manual?**  
+Saat ini, Aspose.Slides mengelola lebar kolom secara otomatis berdasarkan konten.
+
+**Apakah mungkin untuk menerapkan gaya font yang berbeda per kolom?**  
+Gaya teks dapat diterapkan secara seragam dalam suatu bentuk; gaya kolom individual tidak didukung.
+
+**Bagaimana cara menangani volume teks besar dalam kolom?**  
+Pastikan wadah berukuran tepat atau bagi teks menjadi beberapa bagian yang lebih kecil.
+
+**Dapatkah saya mengonversi file PowerPoint yang ada agar menyertakan fitur-fitur ini?**  
+Ya, muat berkas Anda dan terapkan pengaturan kolom seperti yang ditunjukkan.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides untuk .NET](https://releases.aspose.com/slides/net/)

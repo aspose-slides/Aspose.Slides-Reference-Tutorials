@@ -138,16 +138,20 @@ Bây giờ bạn đã biết cách truy cập vào các bình luận slide trong
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu bài thuyết trình của tôi không có bình luận thì sao?**
-   - Các `commentAuthors` bộ sưu tập sẽ trống, vì vậy hãy đảm bảo kiểm tra số lượng trước khi xử lý.
-2. **Tôi có thể xử lý các trường hợp ngoại lệ khi truy cập tệp như thế nào?**
-   - Sử dụng các khối try-catch xung quanh mã truy cập tệp để quản lý các lỗi IO tiềm ẩn một cách hợp lý.
-3. **Aspose.Slides có thể xử lý bài thuyết trình ở chế độ hàng loạt không?**
-   - Có, bạn có thể lặp lại một thư mục các tệp trình bày và áp dụng cùng một logic.
-4. **Có giới hạn số lượng bình luận có thể xử lý không?**
-   - Trong khi Aspose.Slides xử lý hiệu quả các tài liệu lớn thì việc xử lý khối lượng cực lớn có thể đòi hỏi các chiến lược tối ưu hóa.
-5. **Tôi có thể tìm thêm ví dụ về Aspose.Slides ở đâu?**
-   - Kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/slides/net/) và diễn đàn hướng dẫn toàn diện và hỗ trợ cộng đồng.
+**Nếu bài thuyết trình của tôi không có bình luận thì sao?**  
+Các `commentAuthors` bộ sưu tập sẽ trống, vì vậy hãy đảm bảo kiểm tra số lượng trước khi xử lý.
+
+**Tôi có thể xử lý các trường hợp ngoại lệ khi truy cập tệp như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã truy cập tệp để quản lý các lỗi IO tiềm ẩn một cách hợp lý.
+
+**Aspose.Slides có thể xử lý bài thuyết trình ở chế độ hàng loạt không?**  
+Có, bạn có thể lặp lại một thư mục các tệp trình bày và áp dụng cùng một logic.
+
+**Có giới hạn số lượng bình luận có thể xử lý không?**  
+Trong khi Aspose.Slides xử lý hiệu quả các tài liệu lớn thì việc xử lý khối lượng cực lớn có thể đòi hỏi các chiến lược tối ưu hóa.
+
+**Tôi có thể tìm thêm ví dụ về Aspose.Slides ở đâu?**  
+Kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/slides/net/) và diễn đàn hướng dẫn toàn diện và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

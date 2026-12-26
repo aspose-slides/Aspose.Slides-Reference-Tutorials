@@ -134,17 +134,20 @@ Pronto para experimentar? Comece a converter suas apresentações hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca para gerenciar e manipular apresentações do PowerPoint programaticamente em Python, incluindo exportá-las como imagens como TIFF.
-   
-2. **Posso converter vários slides de uma só vez?**
-   - Sim, a apresentação inteira pode ser salva como um único arquivo TIFF contendo todos os slides.
-3. **Quais são alguns formatos de pixel comuns disponíveis no TiffOptions?**
-   - As opções comuns incluem `FORMAT_8BPP_INDEXED` para cores indexadas e profundidades de bits maiores, como 24 ou 32 bits por pixel para imagens em cores reais.
-4. **Como lidar com erros durante a conversão?**
-   - Use blocos try-except para capturar exceções, permitindo que você registre erros ou tome ações corretivas sem travar seu aplicativo.
-5. **O Aspose.Slides é gratuito?**
-   - Uma versão de teste está disponível com funcionalidade limitada. Para acesso completo, considere comprar uma licença ou obter uma temporária para fins de avaliação.
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca para gerenciar e manipular apresentações do PowerPoint programaticamente em Python, incluindo exportá-las como imagens como TIFF.
+
+**Posso converter vários slides de uma só vez?**  
+Sim, a apresentação inteira pode ser salva como um único arquivo TIFF contendo todos os slides.
+
+**Quais são alguns formatos de pixel comuns disponíveis no TiffOptions?**  
+As opções comuns incluem `FORMAT_8BPP_INDEXED` para cores indexadas e profundidades de bits maiores, como 24 ou 32 bits por pixel para imagens em cores reais.
+
+**Como lidar com erros durante a conversão?**  
+Use blocos try-except para capturar exceções, permitindo que você registre erros ou tome ações corretivas sem travar seu aplicativo.
+
+**O Aspose.Slides é gratuito?**  
+Uma versão de teste está disponível com funcionalidade limitada. Para acesso completo, considere comprar uma licença ou obter uma temporária para fins de avaliação.
 
 ## Recursos
 

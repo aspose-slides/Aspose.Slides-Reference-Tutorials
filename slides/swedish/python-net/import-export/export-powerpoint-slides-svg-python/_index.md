@@ -108,16 +108,22 @@ För att säkerställa optimal prestanda när du använder Aspose.Slides:
 Du har nu lärt dig hur du exporterar PowerPoint-bilder som SVG-filer med Aspose.Slides för Python. Den här funktionen kan förbättra hur du delar och presenterar information i skalbara format över olika plattformar. Försök att implementera den här lösningen i ett av dina projekt eller utforska andra funktioner i Aspose.Slides för att ytterligare utnyttja dess möjligheter.
 Redo att utveckla dina kunskaper ytterligare? Fördjupa dig i ytterligare dokumentation, experimentera med mer avancerade funktioner eller kontakta support på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett funktionsrikt bibliotek som låter utvecklare manipulera PowerPoint-filer programmatiskt.
-2. **Kan jag exportera flera bilder samtidigt?**
-   - Ja, upprepa `pres.slides` och ring `save_slide_as_svg()` för varje bild.
-3. **Vilka filformat stöder Aspose.Slides?**
-   - Den stöder en mängd olika presentationsformat, inklusive PPTX, PDF, PNG, JPEG, etc.
-4. **Behöver jag köpa en licens för produktionsanvändning?**
-   - Ja, det är nödvändigt att köpa en licens efter utvärdering för att få tillgång till alla funktioner utan begränsningar.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Bearbeta bilder i omgångar och säkerställ korrekt resurshantering genom att stänga filer omedelbart.
+
+**Vad är Aspose.Slides?**  
+Ett funktionsrikt bibliotek som låter utvecklare manipulera PowerPoint-filer programmatiskt.
+
+**Kan jag exportera flera bilder samtidigt?**  
+Ja, upprepa `pres.slides` och ring `save_slide_as_svg()` för varje bild.
+
+**Vilka filformat stöder Aspose.Slides?**  
+Den stöder en mängd olika presentationsformat, inklusive PPTX, PDF, PNG, JPEG, etc.
+
+**Behöver jag köpa en licens för produktionsanvändning?**  
+Ja, det är nödvändigt att köpa en licens efter utvärdering för att få tillgång till alla funktioner utan begränsningar.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Bearbeta bilder i omgångar och säkerställ korrekt resurshantering genom att stänga filer omedelbart.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner Aspose.Slides för Python](https://releases.aspose.com/slides/python-net/)

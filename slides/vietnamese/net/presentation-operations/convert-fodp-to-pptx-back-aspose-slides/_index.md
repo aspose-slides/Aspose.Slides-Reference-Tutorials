@@ -116,16 +116,21 @@ Tối ưu hóa hiệu suất là điều tối quan trọng khi làm việc vớ
 Bây giờ bạn đã có kỹ năng chuyển đổi giữa các định dạng tệp FODP và PPTX bằng Aspose.Slides cho .NET, nâng cao cách bạn quản lý và phân phối các tệp trình bày trong các dự án hoặc tổ chức của mình. Khám phá các tính năng nâng cao của Aspose.Slides bằng cách tìm hiểu sâu hơn về nó [tài liệu toàn diện](https://reference.aspose.com/slides/net/). Đối với các câu hỏi, hãy tham gia [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ và thảo luận với các nhà phát triển khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống cho Aspose.Slides dành cho .NET là gì?**
-   - Phiên bản tương thích của .NET Framework hoặc .NET Core, cùng với Visual Studio 2019 trở lên.
-2. **Tôi có thể chuyển đổi bài thuyết trình ở chế độ hàng loạt bằng Aspose.Slides không?**
-   - Có, tự động hóa quá trình chuyển đổi bằng cách lặp lại nhiều tệp trong ứng dụng của bạn.
-3. **Tôi phải làm gì nếu không mở được tệp FODP?**
-   - Đảm bảo đường dẫn tệp chính xác và giấy phép của bạn cho phép sử dụng đầy đủ chức năng.
-4. **Có thể chỉnh sửa bài thuyết trình trước khi lưu không?**
-   - Có, Aspose.Slides cung cấp nhiều tính năng mở rộng để chỉnh sửa slide, thêm hình ảnh động, v.v.
-5. **Tôi có thể bắt đầu tùy chỉnh chuyển đổi như thế nào?**
-   - Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để tìm hiểu về các tùy chọn chuyển đổi nâng cao và tùy chỉnh.
+
+**Yêu cầu hệ thống cho Aspose.Slides dành cho .NET là gì?**  
+Phiên bản tương thích của .NET Framework hoặc .NET Core, cùng với Visual Studio 2019 trở lên.
+
+**Tôi có thể chuyển đổi bài thuyết trình ở chế độ hàng loạt bằng Aspose.Slides không?**  
+Có, tự động hóa quá trình chuyển đổi bằng cách lặp lại nhiều tệp trong ứng dụng của bạn.
+
+**Tôi phải làm gì nếu không mở được tệp FODP?**  
+Đảm bảo đường dẫn tệp chính xác và giấy phép của bạn cho phép sử dụng đầy đủ chức năng.
+
+**Có thể chỉnh sửa bài thuyết trình trước khi lưu không?**  
+Có, Aspose.Slides cung cấp nhiều tính năng mở rộng để chỉnh sửa slide, thêm hình ảnh động, v.v.
+
+**Tôi có thể bắt đầu tùy chỉnh chuyển đổi như thế nào?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để tìm hiểu về các tùy chọn chuyển đổi nâng cao và tùy chỉnh.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

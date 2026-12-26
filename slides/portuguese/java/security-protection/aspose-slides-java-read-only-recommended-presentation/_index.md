@@ -130,16 +130,21 @@ Seguindo este guia, você aprendeu a definir uma apresentação como somente lei
 Pronto para experimentar? Implemente esta solução na sua próxima apresentação e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que é "Somente leitura recomendada"?**
-   - Ele marca uma apresentação como somente leitura, desencorajando edições, mas permitindo acesso para visualização.
-2. **Ainda posso editar uma apresentação recomendada somente leitura?**
-   - Sim, mas serve como uma indicação visual para desencorajar modificações não intencionais.
-3. **Como integro o Aspose.Slides com outros sistemas?**
-   - Explore a documentação da Aspose para APIs e guias de integração adaptados às suas necessidades.
-4. **se eu tiver problemas de dependência?**
-   - Verifique novamente os arquivos de configuração de compilação (Maven/Gradle) para ver se há entradas corretas.
-5. **Há considerações de desempenho ao usar esse recurso?**
-   - Sim, gerencie os recursos de forma eficiente descartando as apresentações imediatamente após o uso.
+
+**O que é "Somente leitura recomendada"?**  
+Ele marca uma apresentação como somente leitura, desencorajando edições, mas permitindo acesso para visualização.
+
+**Ainda posso editar uma apresentação recomendada somente leitura?**  
+Sim, mas serve como uma indicação visual para desencorajar modificações não intencionais.
+
+**Como integro o Aspose.Slides com outros sistemas?**  
+Explore a documentação da Aspose para APIs e guias de integração adaptados às suas necessidades.
+
+**se eu tiver problemas de dependência?**  
+Verifique novamente os arquivos de configuração de compilação (Maven/Gradle) para ver se há entradas corretas.
+
+**Há considerações de desempenho ao usar esse recurso?**  
+Sim, gerencie os recursos de forma eficiente descartando as apresentações imediatamente após o uso.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

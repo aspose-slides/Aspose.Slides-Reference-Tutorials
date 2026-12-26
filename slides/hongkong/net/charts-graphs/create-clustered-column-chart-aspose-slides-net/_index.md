@@ -123,16 +123,20 @@ Aspose.Slides .NET 提供多種圖表功能，適用於各種場景：
 
 ## 常見問題部分
 
-1. **如何更改 Aspose.Slides for .NET 中的圖表類型？**
-   - 使用不同的 `ChartType` 枚舉例如 `Bar`， `Pie`， 或者 `Line`。
-2. **如果我的簡報保存失敗怎麼辦？**
-   - 確保您在指定目錄中具有寫入權限。
-3. **我可以自訂圖表的外觀嗎？**
-   - 是的，Aspose.Slides 允許自訂顏色、標籤等。
-4. **在哪裡可以找到有關 Aspose.Slides for .NET 的更多文件？**
-   - 訪問 [Aspose的官方文檔](https://reference。aspose.com/slides/net/).
-5. **如何處理圖表中的大型資料集？**
-   - 將資料分解為更小的系列或使用資料過濾。
+**如何更改 Aspose.Slides for .NET 中的圖表類型？**  
+使用不同的 `ChartType` 枚舉例如 `Bar`， `Pie`， 或者 `Line`。
+
+**如果我的簡報保存失敗怎麼辦？**  
+確保您在指定目錄中具有寫入權限。
+
+**我可以自訂圖表的外觀嗎？**  
+是的，Aspose.Slides 允許自訂顏色、標籤等。
+
+**在哪裡可以找到有關 Aspose.Slides for .NET 的更多文件？**  
+訪問 [Aspose的官方文檔](https://reference。aspose.com/slides/net/).
+
+**如何處理圖表中的大型資料集？**  
+將資料分解為更小的系列或使用資料過濾。
 
 ## 資源
 - **文件:** [Aspose Slides for .NET 參考](https://reference.aspose.com/slides/net/)

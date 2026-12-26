@@ -131,20 +131,20 @@ Prêt à l'essayer ? Plongez dans le code, adaptez-le à vos besoins et découv
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il s'agit d'une bibliothèque complète pour la gestion des fichiers PowerPoint en Python, vous permettant de créer, modifier et convertir des présentations.
+**À quoi sert Aspose.Slides pour Python ?**  
+Il s'agit d'une bibliothèque complète pour la gestion des fichiers PowerPoint en Python, vous permettant de créer, modifier et convertir des présentations.
 
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Chargez uniquement les diapositives nécessaires, utilisez des techniques de gestion de la mémoire efficaces et optimisez la structure de votre code.
+**Comment gérer efficacement de grandes présentations ?**  
+Chargez uniquement les diapositives nécessaires, utilisez des techniques de gestion de la mémoire efficaces et optimisez la structure de votre code.
 
-3. **Aspose.Slides peut-il fonctionner avec d’autres formats de fichiers ?**
-   - Oui, il prend en charge la conversion entre différents formats de présentation, notamment PPTX, PDF, etc.
+**Aspose.Slides peut-il fonctionner avec d’autres formats de fichiers ?**  
+Oui, il prend en charge la conversion entre différents formats de présentation, notamment PPTX, PDF, etc.
 
-4. **Existe-t-il une limite au nombre de diapositives que je peux manipuler ?**
-   - Bien que les limites pratiques dépendent des ressources du système, Aspose.Slides est conçu pour gérer efficacement les grandes présentations.
+**Existe-t-il une limite au nombre de diapositives que je peux manipuler ?**  
+Bien que les limites pratiques dépendent des ressources du système, Aspose.Slides est conçu pour gérer efficacement les grandes présentations.
 
-5. **Comment résoudre les erreurs de chemin de fichier ?**
-   - Assurez-vous que vos chemins sont corrects, vérifiez les autorisations des répertoires et vérifiez que les fichiers existent aux emplacements spécifiés.
+**Comment résoudre les erreurs de chemin de fichier ?**  
+Assurez-vous que vos chemins sont corrects, vérifiez les autorisations des répertoires et vérifiez que les fichiers existent aux emplacements spécifiés.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

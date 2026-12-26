@@ -101,16 +101,22 @@ Para mejorar aún más sus habilidades, explore otras características de Aspose
 **Próximos pasos:**
 Experimente con diferentes exclusiones de fuentes y observe cómo afectan el resultado HTML final. Considere integrar estas técnicas en flujos de trabajo automatizados para optimizar los procesos de conversión de documentos.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca para manipular presentaciones en aplicaciones Java.
-2. **¿Cómo obtengo una licencia para uso a largo plazo?**
-   - Visita el [página de compra](https://purchase.aspose.com/buy) Para comprar o consultar sobre opciones de licencia.
-3. **¿Puedo excluir varias fuentes simultáneamente?**
-   - Sí, agregue todos los nombres de fuentes que desee excluir en el `fontNameExcludeList` formación.
-4. **¿Qué debo hacer si en mi salida HTML faltan fuentes?**
-   - Asegúrese de que su controlador HTML personalizado esté configurado correctamente y que las rutas estén establecidas con precisión.
-5. **¿Existen impactos en el rendimiento al excluir fuentes?**
-   - El rendimiento puede verse afectado por bibliotecas de fuentes de gran tamaño; optimice según sea necesario utilizando las funciones de administración de memoria de Aspose.
+
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca para manipular presentaciones en aplicaciones Java.
+
+**¿Cómo obtengo una licencia para uso a largo plazo?**  
+Visita el [página de compra](https://purchase.aspose.com/buy) Para comprar o consultar sobre opciones de licencia.
+
+**¿Puedo excluir varias fuentes simultáneamente?**  
+Sí, agregue todos los nombres de fuentes que desee excluir en el `fontNameExcludeList` formación.
+
+**¿Qué debo hacer si en mi salida HTML faltan fuentes?**  
+Asegúrese de que su controlador HTML personalizado esté configurado correctamente y que las rutas estén establecidas con precisión.
+
+**¿Existen impactos en el rendimiento al excluir fuentes?**  
+El rendimiento puede verse afectado por bibliotecas de fuentes de gran tamaño; optimice según sea necesario utilizando las funciones de administración de memoria de Aspose.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)
 - [Descargar biblioteca](https://releases.aspose.com/slides/java/)

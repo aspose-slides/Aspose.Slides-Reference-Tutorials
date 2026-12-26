@@ -173,16 +173,20 @@ Genom att följa den här guiden har du lärt dig hur du ändrar storlek på Pow
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för Python till?**
-   - Det är ett bibliotek för att skapa, redigera och konvertera PowerPoint-presentationer programmatiskt.
-2. **Hur får jag en Aspose.Slides-licens?**
-   - Börja med en gratis provperiod eller skaffa en tillfällig/fullständig licens via deras köpsidor.
-3. **Kan jag ändra storlek på bilder till andra format än A4?**
-   - Ja, justera `SlideSizeType` parameter för olika pappersstorlekar.
-4. **Vad händer om min presentation inte ändrar storlek korrekt?**
-   - Se till att måtten är korrekt beräknade och att skalningen är inställd på "skalifiera inte" för innehållet.
-5. **Var kan jag hitta ytterligare resurser för Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) eller deras supportforum för mer information och hjälp.
+**Vad används Aspose.Slides för Python till?**  
+Det är ett bibliotek för att skapa, redigera och konvertera PowerPoint-presentationer programmatiskt.
+
+**Hur får jag en Aspose.Slides-licens?**  
+Börja med en gratis provperiod eller skaffa en tillfällig/fullständig licens via deras köpsidor.
+
+**Kan jag ändra storlek på bilder till andra format än A4?**  
+Ja, justera `SlideSizeType` parameter för olika pappersstorlekar.
+
+**Vad händer om min presentation inte ändrar storlek korrekt?**  
+Se till att måtten är korrekt beräknade och att skalningen är inställd på "skalifiera inte" för innehållet.
+
+**Var kan jag hitta ytterligare resurser för Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) eller deras supportforum för mer information och hjälp.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

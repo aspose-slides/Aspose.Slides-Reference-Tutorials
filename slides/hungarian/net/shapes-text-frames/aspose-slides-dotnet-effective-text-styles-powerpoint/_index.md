@@ -157,20 +157,20 @@ Készen állsz arra, hogy prezentációkezelési készségeidet a következő sz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók kezelését .NET környezetekben.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók kezelését .NET környezetekben.
 
-2. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával és ahol lehetséges, gyorsítótárazási mechanizmusok használatával.
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával és ahol lehetséges, gyorsítótárazási mechanizmusok használatával.
 
-3. **Ki tudom nyerni a szövegstílusokat egyszerre az összes diáról?**
-   - Igen, az egyes diák alakzatain végighaladva egyenként érheti el a hatékony stílusokat.
+**Ki tudom nyerni a szövegstílusokat egyszerre az összes diáról?**  
+Igen, az egyes diák alakzatain végighaladva egyenként érheti el a hatékony stílusokat.
 
-4. **Vannak-e költségei az Aspose.Slides .NET-hez való használatának?**
-   - Bár elérhető ingyenes próbaverzió, a további használathoz licenc vásárlása vagy ideiglenes licenc igénylése szükséges.
+**Vannak-e költségei az Aspose.Slides .NET-hez való használatának?**  
+Bár elérhető ingyenes próbaverzió, a további használathoz licenc vásárlása vagy ideiglenes licenc igénylése szükséges.
 
-5. **Módosíthatom a szövegstílusokat a visszaállításuk után?**
-   - Igen, a lekérés után programozottan beállíthat új stílustulajdonságokat, így menet közben testreszabhatja a prezentációkat.
+**Módosíthatom a szövegstílusokat a visszaállításuk után?**  
+Igen, a lekérés után programozottan beállíthat új stílustulajdonságokat, így menet közben testreszabhatja a prezentációkat.
 
 ## Erőforrás
 

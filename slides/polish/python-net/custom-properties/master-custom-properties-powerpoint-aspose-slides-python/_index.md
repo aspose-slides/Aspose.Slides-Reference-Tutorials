@@ -151,16 +151,20 @@ Gotowy, aby spróbować samemu? Postępuj zgodnie z naszym przewodnikiem krok po
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka do programistycznego tworzenia, edytowania i konwertowania prezentacji PowerPoint.
-2. **Jak rozpocząć modyfikowanie właściwości w prezentacji?**
-   - Zainstaluj bibliotekę za pomocą pip i postępuj zgodnie z przewodnikiem implementacji, aby uzyskać dostęp do właściwości niestandardowych i je zmodyfikować.
-3. **Czy mogę aktualizować wiele nieruchomości jednocześnie?**
-   - Tak, powtórz każdą właściwość za pomocą pętli, jak pokazano w naszych fragmentach kodu.
-4. **Jakie są najczęstsze problemy występujące podczas uzyskiwania dostępu do właściwości niestandardowych?**
-   - Upewnij się, że plik prezentacji nie jest uszkodzony i że uzyskujesz dostęp do prawidłowych indeksów w kolekcji właściwości.
-5. **Czy używanie Aspose.Slides w Pythonie wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak dalsze korzystanie z usługi może wymagać zakupu licencji.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka do programistycznego tworzenia, edytowania i konwertowania prezentacji PowerPoint.
+
+**Jak rozpocząć modyfikowanie właściwości w prezentacji?**  
+Zainstaluj bibliotekę za pomocą pip i postępuj zgodnie z przewodnikiem implementacji, aby uzyskać dostęp do właściwości niestandardowych i je zmodyfikować.
+
+**Czy mogę aktualizować wiele nieruchomości jednocześnie?**  
+Tak, powtórz każdą właściwość za pomocą pętli, jak pokazano w naszych fragmentach kodu.
+
+**Jakie są najczęstsze problemy występujące podczas uzyskiwania dostępu do właściwości niestandardowych?**  
+Upewnij się, że plik prezentacji nie jest uszkodzony i że uzyskujesz dostęp do prawidłowych indeksów w kolekcji właściwości.
+
+**Czy używanie Aspose.Slides w Pythonie wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak dalsze korzystanie z usługi może wymagać zakupu licencji.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

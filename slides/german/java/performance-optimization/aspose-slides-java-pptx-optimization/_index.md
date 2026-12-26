@@ -152,20 +152,20 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Java PPTX-Dateien optimieren, 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine Bibliothek zum Verwalten von PowerPoint-Präsentationen in Java-Anwendungen, die Funktionen zum Erstellen, Bearbeiten und Speichern von PPTX-Dateien bietet.
+**Was ist Aspose.Slides?**  
+Eine Bibliothek zum Verwalten von PowerPoint-Präsentationen in Java-Anwendungen, die Funktionen zum Erstellen, Bearbeiten und Speichern von PPTX-Dateien bietet.
 
-2. **Wie bewältige ich große Präsentationen effizient?**
-   - Verwenden Sie die `dispose` Methode, um Ressourcen unmittelbar nach der Verarbeitung jeder Präsentation freizugeben.
+**Wie bewältige ich große Präsentationen effizient?**  
+Verwenden Sie die `dispose` Methode, um Ressourcen unmittelbar nach der Verarbeitung jeder Präsentation freizugeben.
 
-3. **Kann Aspose.Slides andere Elemente als JavaScript-Links überspringen?**
-   - Ja, erkunden Sie zusätzliche Optionen im `PptxOptions` Klasse zur weiteren Anpassung.
+**Kann Aspose.Slides andere Elemente als JavaScript-Links überspringen?**  
+Ja, erkunden Sie zusätzliche Optionen im `PptxOptions` Klasse zur weiteren Anpassung.
 
-4. **Was passiert, wenn beim Speichern einer Datei ein Fehler auftritt?**
-   - Überprüfen Sie Ihre Dateipfade und stellen Sie sicher, dass Sie über ausreichende Berechtigungen zum Schreiben von Dateien in das angegebene Verzeichnis verfügen.
+**Was passiert, wenn beim Speichern einer Datei ein Fehler auftritt?**  
+Überprüfen Sie Ihre Dateipfade und stellen Sie sicher, dass Sie über ausreichende Berechtigungen zum Schreiben von Dateien in das angegebene Verzeichnis verfügen.
 
-5. **Wie teste ich Aspose.Slides, ohne es sofort zu kaufen?**
-   - Starten Sie mit der kostenlosen Testversion, die alle Funktionen zu Evaluierungszwecken enthält.
+**Wie teste ich Aspose.Slides, ohne es sofort zu kaufen?**  
+Starten Sie mit der kostenlosen Testversion, die alle Funktionen zu Evaluierungszwecken enthält.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose-Dokumentation](https://reference.aspose.com/slides/java/)

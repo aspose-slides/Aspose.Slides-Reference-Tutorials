@@ -159,16 +159,21 @@ Xin chúc mừng vì đã thành thạo việc sao chép slide và quản lý b�
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý các vật dụng đúng cách và thực hiện các thao tác theo từng đợt.
-3. **Tôi có thể sao chép các slide giữa các định dạng khác nhau không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày khác nhau.
-4. **Một số vấn đề thường gặp khi sao chép slide là gì?**
-   - Đảm bảo đường dẫn chính xác và bài thuyết trình có thể truy cập được.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý các vật dụng đúng cách và thực hiện các thao tác theo từng đợt.
+
+**Tôi có thể sao chép các slide giữa các định dạng khác nhau không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày khác nhau.
+
+**Một số vấn đề thường gặp khi sao chép slide là gì?**  
+Đảm bảo đường dẫn chính xác và bài thuyết trình có thể truy cập được.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

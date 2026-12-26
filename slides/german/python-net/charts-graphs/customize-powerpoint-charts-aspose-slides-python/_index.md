@@ -185,20 +185,21 @@ Mit Aspose.Slides für Python wird das Anpassen von Diagrammlegenden und Achsen 
 Um Ihre Präsentationsfähigkeiten zu erweitern, können Sie sich mit den erweiterten Funktionen von Aspose.Slides befassen oder mit anderen Diagrammtypen experimentieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides auf mehreren Betriebssystemen verwenden?**
-   - Ja! Es ist mit Windows, macOS und Linux kompatibel.
-   
-2. **Was ist, wenn sich die Schriftgröße nicht wie erwartet ändert?**
-   - Stellen Sie sicher, dass Sie das richtige Legendenobjekt ändern und dass Ihre Präsentation gespeichert ist.
 
-3. **Wie kann ich Diagrammaktualisierungen aus einer Datenquelle automatisieren?**
-   - Erwägen Sie die Integration von Aspose.Slides mit Python-Bibliotheken wie Pandas zur Datenmanipulation.
+**Kann ich Aspose.Slides auf mehreren Betriebssystemen verwenden?**  
+Ja! Es ist mit Windows, macOS und Linux kompatibel.
 
-4. **Gibt es Unterstützung für andere Diagrammtypen außer gruppierten Spalten?**
-   - Absolut! Entdecken Sie verschiedene `ChartType` Optionen in der Aspose-Dokumentation.
+**Was ist, wenn sich die Schriftgröße nicht wie erwartet ändert?**  
+Stellen Sie sicher, dass Sie das richtige Legendenobjekt ändern und dass Ihre Präsentation gespeichert ist.
 
-5. **Was soll ich tun, wenn meine Lizenz nicht richtig angewendet wird?**
-   - Überprüfen Sie, ob in Ihrem Skript richtig auf Ihre Lizenzdatei verwiesen wird, und suchen Sie in allen Fehlermeldungen nach Hinweisen.
+**Wie kann ich Diagrammaktualisierungen aus einer Datenquelle automatisieren?**  
+Erwägen Sie die Integration von Aspose.Slides mit Python-Bibliotheken wie Pandas zur Datenmanipulation.
+
+**Gibt es Unterstützung für andere Diagrammtypen außer gruppierten Spalten?**  
+Absolut! Entdecken Sie verschiedene `ChartType` Optionen in der Aspose-Dokumentation.
+
+**Was soll ich tun, wenn meine Lizenz nicht richtig angewendet wird?**  
+Überprüfen Sie, ob in Ihrem Skript richtig auf Ihre Lizenzdatei verwiesen wird, und suchen Sie in allen Fehlermeldungen nach Hinweisen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python-Referenz](https://reference.aspose.com/slides/python-net/)

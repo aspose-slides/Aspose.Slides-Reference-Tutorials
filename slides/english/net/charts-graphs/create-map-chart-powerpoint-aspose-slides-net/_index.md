@@ -138,16 +138,21 @@ By following this guide, you've learned how to create an interactive map chart i
 Ready to take your presentations to the next level? Start implementing map charts today!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET used for?**
-   - It's a powerful library for creating and manipulating PowerPoint presentations programmatically.
-2. **Can I use Aspose.Slides for free?**
-   - You can start with a free trial to evaluate its features.
-3. **How do I add data points to a map chart?**
-   - Utilize the `ChartDataWorkbook` object to associate data points with geographical entities in your series.
-4. **What are some common issues when creating charts?**
-   - Ensure you have accurate data and check for any missing references or incorrect configurations in your code.
-5. **Where can I find more resources on Aspose.Slides?**
-   - Visit the [official documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and API references.
+
+**What is Aspose.Slides for .NET used for?**  
+It's a powerful library for creating and manipulating PowerPoint presentations programmatically.
+
+**Can I use Aspose.Slides for free?**  
+You can start with a free trial to evaluate its features.
+
+**How do I add data points to a map chart?**  
+Utilize the `ChartDataWorkbook` object to associate data points with geographical entities in your series.
+
+**What are some common issues when creating charts?**  
+Ensure you have accurate data and check for any missing references or incorrect configurations in your code.
+
+**Where can I find more resources on Aspose.Slides?**  
+Visit the [official documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: https://reference.aspose.com/slides/net/

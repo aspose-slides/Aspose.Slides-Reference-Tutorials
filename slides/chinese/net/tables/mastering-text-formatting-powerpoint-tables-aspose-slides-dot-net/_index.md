@@ -139,20 +139,20 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY\result.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个用于在 .NET 环境中以编程方式管理 PowerPoint 演示文稿的强大库。
+**什么是 Aspose.Slides for .NET？**  
+一个用于在 .NET 环境中以编程方式管理 PowerPoint 演示文稿的强大库。
 
-2. **我可以将多种格式应用于同一个表格行吗？**
-   - 是的，您可以堆叠各种格式设置，例如 `PortionFormat`， `ParagraphFormat`， 和 `TextFrameFormat`。
+**我可以将多种格式应用于同一个表格行吗？**  
+是的，您可以堆叠各种格式设置，例如 `PortionFormat`， `ParagraphFormat`， 和 `TextFrameFormat`。
 
-3. **Aspose.Slides 可以免费使用吗？**
-   - 您可以开始免费试用或申请临时许可证以进行评估。
+**Aspose.Slides 可以免费使用吗？**  
+您可以开始免费试用或申请临时许可证以进行评估。
 
-4. **如何高效地处理大型演示文稿？**
-   - 考虑通过及时处理对象和应用批处理操作来优化内存使用。
+**如何高效地处理大型演示文稿？**  
+考虑通过及时处理对象和应用批处理操作来优化内存使用。
 
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问 [官方文档](https://reference.aspose.com/slides/net/) 或者查看他们的 [支持论坛](https://forum。aspose.com/c/slides/11).
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问 [官方文档](https://reference.aspose.com/slides/net/) 或者查看他们的 [支持论坛](https://forum。aspose.com/c/slides/11).
 
 ## 资源
 - **文档**： [Aspose.Slides for .NET 参考](https://reference.aspose.com/slides/net/)

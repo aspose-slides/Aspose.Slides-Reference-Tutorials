@@ -162,16 +162,21 @@ Most már elsajátítottad a PowerPoint prezentációk HTML fájlokká konvertá
 Készen állsz arra, hogy fokozd prezentációid akadálymentesítését? Csapj bele, és kezdj el konvertálni!
 
 ## GYIK szekció
-1. **Hogyan tudom tovább testreszabni a HTML kimeneti formátumot?**
-   - Fedezzen fel további módszereket a következőn belül: `HtmlOptions` speciális testreszabáshoz, például diaméretek beállításához vagy erőforrások beágyazásához.
-2. **Képes az Aspose.Slides kezelni az összetett animációkat tartalmazó prezentációkat?**
-   - Igen, bár egyes interaktív elemek nem feltétlenül fordíthatók le tökéletesen, az alapvető animációk és átmenetek támogatottak a HTML-kimenetben.
-3. **Mi van, ha találkozom egy `FileNotFoundException` átalakítás során?**
-   - A kód futtatása előtt győződjön meg arról, hogy a fájlelérési utak helyesen vannak megadva, és hogy a fájlok léteznek ezeken a helyeken.
-4. **Alkalmas az Aspose.Slides több prezentáció kötegelt feldolgozására?**
-   - Természetesen végigmehetsz a PowerPoint fájlok könyvtárain, és programozottan konvertálhatod őket hasonló logikával, mint itt.
-5. **Hogyan kezelhetem az ideiglenes licenceket az Aspose.Slides Java-ban?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes licencfájl beszerzéséhez, majd alkalmazza azt az alkalmazásában, mielőtt bármilyen konverziót végrehajtana.
+
+**Hogyan tudom tovább testreszabni a HTML kimeneti formátumot?**  
+Fedezzen fel további módszereket a következőn belül: `HtmlOptions` speciális testreszabáshoz, például diaméretek beállításához vagy erőforrások beágyazásához.
+
+**Képes az Aspose.Slides kezelni az összetett animációkat tartalmazó prezentációkat?**  
+Igen, bár egyes interaktív elemek nem feltétlenül fordíthatók le tökéletesen, az alapvető animációk és átmenetek támogatottak a HTML-kimenetben.
+
+**Mi van, ha találkozom egy `FileNotFoundException` átalakítás során?**  
+A kód futtatása előtt győződjön meg arról, hogy a fájlelérési utak helyesen vannak megadva, és hogy a fájlok léteznek ezeken a helyeken.
+
+**Alkalmas az Aspose.Slides több prezentáció kötegelt feldolgozására?**  
+Természetesen végigmehetsz a PowerPoint fájlok könyvtárain, és programozottan konvertálhatod őket hasonló logikával, mint itt.
+
+**Hogyan kezelhetem az ideiglenes licenceket az Aspose.Slides Java-ban?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes licencfájl beszerzéséhez, majd alkalmazza azt az alkalmazásában, mielőtt bármilyen konverziót végrehajtana.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat itt talál: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/java/).

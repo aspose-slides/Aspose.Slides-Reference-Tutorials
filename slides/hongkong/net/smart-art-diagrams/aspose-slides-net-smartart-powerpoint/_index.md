@@ -155,20 +155,20 @@ presentation.Save(outputDir + "/FillFormat_SmartArt_ShapeNode_out.pptx", 儲存�
 
 ## 常見問題部分
 
-1. **如何更改 SmartArt 節點的文字顏色？**
-   - 使用 `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` 調整文字顏色。
+**如何更改 SmartArt 節點的文字顏色？**  
+使用 `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` 調整文字顏色。
 
-2. **Aspose.Slides for .NET 中有哪些常見的 SmartArt 佈局？**
-   - 流行的佈局包括層次結構、流程、循環、矩陣和金字塔。
+**Aspose.Slides for .NET 中有哪些常見的 SmartArt 佈局？**  
+流行的佈局包括層次結構、流程、循環、矩陣和金字塔。
 
-3. **我可以為 SmartArt 節點新增映像嗎？**
-   - 是的，使用 `Shapes.AddPictureFrame()` 在節點內插入影像。
+**我可以為 SmartArt 節點新增映像嗎？**  
+是的，使用 `Shapes.AddPictureFrame()` 在節點內插入影像。
 
-4. **如何解決儲存簡報時出現的錯誤？**
-   - 確保在保存之前所有物件都已正確初始化並處理。
+**如何解決儲存簡報時出現的錯誤？**  
+確保在保存之前所有物件都已正確初始化並處理。
 
-5. **Aspose.Slides for .NET 適合大型示範嗎？**
-   - 當然，它旨在透過強大的功能有效地處理複雜的簡報。
+**Aspose.Slides for .NET 適合大型示範嗎？**  
+當然，它旨在透過強大的功能有效地處理複雜的簡報。
 
 ## 資源
 - **文件**： [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)

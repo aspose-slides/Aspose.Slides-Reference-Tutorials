@@ -140,16 +140,21 @@ Seguendo questa guida, hai imparato come nascondere forme specifiche in PowerPoi
 Vi invitiamo a implementare questa soluzione nei vostri progetti. Per qualsiasi problema, consultate le risorse qui sotto o cercate supporto sul forum.
 
 ## Sezione FAQ
-1. **Che cosa è il testo alternativo?**
-   Il testo alternativo consente di assegnare un'etichetta descrittiva alle forme per facilitarne l'identificazione e la manipolazione all'interno del codice.
-2. **Posso nascondere le forme con diversi tipi di testo?**
-   Sì, qualsiasi stringa assegnata come testo alternativo può essere utilizzata per nascondere qualcosa.
-3. **C'è un limite al numero di forme che posso nascondere?**
-   Non esiste alcun limite intrinseco, ma le prestazioni possono variare con presentazioni più grandi.
-4. **Come posso assicurarmi che la mia applicazione gestisca in modo efficiente le presentazioni di grandi dimensioni?**
-   Ottimizza l'utilizzo delle risorse gestendo efficacemente la memoria e aggiornando regolarmente Aspose.Slides.
-5. **Dove posso trovare ulteriore supporto se necessario?**
-   Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) oppure consulta la loro documentazione completa per ulteriore assistenza.
+
+**Che cosa è il testo alternativo?**  
+Il testo alternativo consente di assegnare un'etichetta descrittiva alle forme per facilitarne l'identificazione e la manipolazione all'interno del codice.
+
+**Posso nascondere le forme con diversi tipi di testo?**  
+Sì, qualsiasi stringa assegnata come testo alternativo può essere utilizzata per nascondere qualcosa.
+
+**C'è un limite al numero di forme che posso nascondere?**  
+Non esiste alcun limite intrinseco, ma le prestazioni possono variare con presentazioni più grandi.
+
+**Come posso assicurarmi che la mia applicazione gestisca in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizza l'utilizzo delle risorse gestendo efficacemente la memoria e aggiornando regolarmente Aspose.Slides.
+
+**Dove posso trovare ulteriore supporto se necessario?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) oppure consulta la loro documentazione completa per ulteriore assistenza.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

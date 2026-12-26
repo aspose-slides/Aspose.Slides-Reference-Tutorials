@@ -108,16 +108,21 @@ Neste tutorial, você aprendeu a recuperar coordenadas retangulares para parágr
 Os próximos passos podem incluir explorar outros recursos do Aspose.Slides, como manipulação de formas ou integração com soluções de armazenamento em nuvem para melhor automação do fluxo de trabalho.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso para recuperar coordenadas de parágrafo?**
-   - Para obter posicionamento preciso de texto na geração e personalização automatizadas do PowerPoint.
-2. **Este recurso pode ser usado com versões mais antigas do Aspose.Slides?**
-   - Este tutorial usa a versão 21.10 ou posterior; verifique a compatibilidade se estiver usando uma versão anterior.
-3. **Como lidar com vários parágrafos dentro de uma única forma?**
-   - Iterar sobre o `textFrame.Paragraphs` coleta e aplicação do `GetRect()` método para cada parágrafo.
-4. **O que devo fazer se minhas coordenadas de texto não estiverem precisas?**
-   - Verifique se o índice do slide, os índices de forma e os métodos de acesso ao parágrafo estão implementados corretamente.
-5. **Há alguma limitação ao recuperar coordenadas de parágrafo?**
-   - Certifique-se de que sua apresentação não esteja corrompida e que todos os slides contenham as formas esperadas com molduras de texto.
+
+**Qual é o principal caso de uso para recuperar coordenadas de parágrafo?**  
+Para obter posicionamento preciso de texto na geração e personalização automatizadas do PowerPoint.
+
+**Este recurso pode ser usado com versões mais antigas do Aspose.Slides?**  
+Este tutorial usa a versão 21.10 ou posterior; verifique a compatibilidade se estiver usando uma versão anterior.
+
+**Como lidar com vários parágrafos dentro de uma única forma?**  
+Iterar sobre o `textFrame.Paragraphs` coleta e aplicação do `GetRect()` método para cada parágrafo.
+
+**O que devo fazer se minhas coordenadas de texto não estiverem precisas?**  
+Verifique se o índice do slide, os índices de forma e os métodos de acesso ao parágrafo estão implementados corretamente.
+
+**Há alguma limitação ao recuperar coordenadas de parágrafo?**  
+Certifique-se de que sua apresentação não esteja corrompida e que todos os slides contenham as formas esperadas com molduras de texto.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

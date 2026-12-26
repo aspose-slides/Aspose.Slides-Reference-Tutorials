@@ -140,16 +140,20 @@ Para continuar explorando, considere experimentar con diferentes configuraciones
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro múltiples permisos en un PDF?**
-   - Combine permisos utilizando el operador OR bit a bit, como se muestra en el tutorial.
-2. **¿Puedo cambiar la contraseña después de configurarla?**
-   - Sí, puedes reconfigurarlo `PdfOptions` y guárdelo nuevamente con una nueva contraseña.
-3. **¿Qué pasa si no desecho el objeto Presentación?**
-   - Puede provocar pérdidas de memoria; utilice siempre un bloque try-finally para limpiar recursos.
-4. **¿Aspose.Slides es compatible con todas las versiones de Java?**
-   - Se recomienda utilizar Java 8 o más reciente, pero asegúrese de la compatibilidad consultando la documentación oficial.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) para guías completas y ejemplos de código.
+**¿Cómo configuro múltiples permisos en un PDF?**  
+Combine permisos utilizando el operador OR bit a bit, como se muestra en el tutorial.
+
+**¿Puedo cambiar la contraseña después de configurarla?**  
+Sí, puedes reconfigurarlo `PdfOptions` y guárdelo nuevamente con una nueva contraseña.
+
+**¿Qué pasa si no desecho el objeto Presentación?**  
+Puede provocar pérdidas de memoria; utilice siempre un bloque try-finally para limpiar recursos.
+
+**¿Aspose.Slides es compatible con todas las versiones de Java?**  
+Se recomienda utilizar Java 8 o más reciente, pero asegúrese de la compatibilidad consultando la documentación oficial.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) para guías completas y ejemplos de código.
 
 ## Recursos
 

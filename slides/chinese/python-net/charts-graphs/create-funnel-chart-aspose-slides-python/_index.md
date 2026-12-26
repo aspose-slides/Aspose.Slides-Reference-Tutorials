@@ -157,16 +157,21 @@ self.presentation.save("YOUR_OUTPUT_DIRECTORY/charts_funnel_chart_out.pptx", sli
 **行动呼吁**：尝试在您的下一个演示项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **我可以为多张幻灯片创建漏斗图吗？**
-   - 是的，根据需要在不同的幻灯片上重复图表创建过程。
-2. **如何动态更新数据？**
-   - 在将工作簿单元格添加到系列之前，访问并修改它们。
-3. **类别数量有限制吗？**
-   - 虽然实际限制取决于演示的可读性，但 Aspose.Slides 支持广泛的类别列表。
-4. **Aspose.Slides 中有哪些图表类型？**
-   - Aspose.Slides 提供各种图表，例如条形图、折线图、饼图等。 [Aspose 的图表类型](https://reference。aspose.com/slides/python-net/).
-5. **如何处理图表创建过程中的错误？**
-   - 使用 try-except 块来有效地捕获和调试异常。
+
+**我可以为多张幻灯片创建漏斗图吗？**  
+是的，根据需要在不同的幻灯片上重复图表创建过程。
+
+**如何动态更新数据？**  
+在将工作簿单元格添加到系列之前，访问并修改它们。
+
+**类别数量有限制吗？**  
+虽然实际限制取决于演示的可读性，但 Aspose.Slides 支持广泛的类别列表。
+
+**Aspose.Slides 中有哪些图表类型？**  
+Aspose.Slides 提供各种图表，例如条形图、折线图、饼图等。 [Aspose 的图表类型](https://reference。aspose.com/slides/python-net/).
+
+**如何处理图表创建过程中的错误？**  
+使用 try-except 块来有效地捕获和调试异常。
 
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)

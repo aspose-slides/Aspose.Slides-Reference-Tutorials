@@ -141,16 +141,21 @@ Az Aspose.Slides használatakor az optimális teljesítmény érdekében a köve
 Javasoljuk, hogy próbálja ki ezeket a lehetőségeket, és fedezze fel, hogyan tudják a legjobban kielégíteni az Ön igényeit!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Telepítheted Mavenen, Gradle-en vagy közvetlen letöltéssel a beállítási részben leírtak szerint.
-2. **Testreszabhatom a SmartArt alakzatok elrendezését?**
-   - Igen, az Aspose.Slides különféle elrendezéseket támogat, például a BasicCycle-t, amelyekről bővebben a dokumentációjában olvashat.
-3. **Milyen gyakori problémák merülnek fel a miniatűrök kinyerésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy az engedélyezési hibák; győződjön meg arról, hogy a kimeneti könyvtár megfelelően van beállítva.
-4. **Lehetséges ez a funkció más Java keretrendszerekkel is használni?**
-   - Abszolút! Az Aspose.Slides bármilyen Java projektbe integrálható, függetlenül a használt keretrendszertől.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes a feladatok lebontásával és az objektumok megfelelő megsemmisítésével a feldolgozás után megfontolni.
+
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Telepítheted Mavenen, Gradle-en vagy közvetlen letöltéssel a beállítási részben leírtak szerint.
+
+**Testreszabhatom a SmartArt alakzatok elrendezését?**  
+Igen, az Aspose.Slides különféle elrendezéseket támogat, például a BasicCycle-t, amelyekről bővebben a dokumentációjában olvashat.
+
+**Milyen gyakori problémák merülnek fel a miniatűrök kinyerésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy az engedélyezési hibák; győződjön meg arról, hogy a kimeneti könyvtár megfelelően van beállítva.
+
+**Lehetséges ez a funkció más Java keretrendszerekkel is használni?**  
+Abszolút! Az Aspose.Slides bármilyen Java projektbe integrálható, függetlenül a használt keretrendszertől.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes a feladatok lebontásával és az objektumok megfelelő megsemmisítésével a feldolgozás után megfontolni.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

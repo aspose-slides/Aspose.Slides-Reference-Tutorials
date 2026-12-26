@@ -177,20 +177,20 @@ In questa guida, abbiamo esplorato la creazione di layout di diapositive persona
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
 
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, con limitazioni. Valuta la possibilità di ottenere una licenza temporanea o completa per le funzionalità estese.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, con limitazioni. Valuta la possibilità di ottenere una licenza temporanea o completa per le funzionalità estese.
 
-3. **Che tipo di segnaposto posso aggiungere?**
-   - Sono disponibili segnaposto per contenuto, testo (verticale), grafici e tabelle.
+**Che tipo di segnaposto posso aggiungere?**  
+Sono disponibili segnaposto per contenuto, testo (verticale), grafici e tabelle.
 
-4. **Come posso salvare la mia presentazione in formati diversi?**
-   - Utilizzo `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` per specificare il formato.
+**Come posso salvare la mia presentazione in formati diversi?**  
+Utilizzo `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` per specificare il formato.
 
-5. **Dove posso trovare una documentazione più dettagliata su Aspose.Slides per Python?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
+**Dove posso trovare una documentazione più dettagliata su Aspose.Slides per Python?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

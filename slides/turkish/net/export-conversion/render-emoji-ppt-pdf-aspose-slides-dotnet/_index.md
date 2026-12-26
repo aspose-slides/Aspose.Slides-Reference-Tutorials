@@ -131,16 +131,20 @@ Denemeye hazır mısınız? Uygulamaya dalın ve sunumlarınızı bugün nasıl 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET kullanarak hangi formatları dönüştürebilirim?**
-   - Aspose.Slides, PDF'nin yanı sıra PPTX, XPS, resimler ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-2. **Aspose.Slides'ı birden fazla platformda kullanabilir miyim?**
-   - Evet, .NET Core aracılığıyla Windows, Linux ve macOS ile uyumludur.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Nesne imhası ve toplu işleme gibi bellek yönetim tekniklerini kullanın.
-4. **Emojileri PDF'e dönüştürmede herhangi bir sınırlama var mı?**
-   - Genel olarak hayır; Aspose.Slides modern emojileri farklı yazı tiplerinde ve platformlarda doğru bir şekilde işler.
-5. **Dosyaları dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolu hataları, eksik bağımlılıklar veya yanlış dosya biçimleri tipik zorluklardır.
+**Aspose.Slides for .NET kullanarak hangi formatları dönüştürebilirim?**  
+Aspose.Slides, PDF'nin yanı sıra PPTX, XPS, resimler ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Slides'ı birden fazla platformda kullanabilir miyim?**  
+Evet, .NET Core aracılığıyla Windows, Linux ve macOS ile uyumludur.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Nesne imhası ve toplu işleme gibi bellek yönetim tekniklerini kullanın.
+
+**Emojileri PDF'e dönüştürmede herhangi bir sınırlama var mı?**  
+Genel olarak hayır; Aspose.Slides modern emojileri farklı yazı tiplerinde ve platformlarda doğru bir şekilde işler.
+
+**Dosyaları dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolu hataları, eksik bağımlılıklar veya yanlış dosya biçimleri tipik zorluklardır.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

@@ -119,16 +119,21 @@ def display_chart_labels():
 **後續步驟：** 嘗試在下一個演示專案中實施這些技術！
 
 ## 常見問題部分
-1. **我可以在沒有授權的情況下使用 Aspose.Slides for Python 嗎？**
-   - 是的，您可以先免費試用，探索基本功能。
-2. **如何自訂餅圖以外的圖表類型？**
-   - 探索其他 `ChartType` Aspose.Slides 庫中可用的選項。
-3. **如果我的標籤重疊或使圖表混亂怎麼辦？**
-   - 調整標籤位置和大小，或修改圖表類型以獲得更好的清晰度。
-4. **我可以對多張投影片自動執行此程序嗎？**
-   - 是的，透過編程迭代幻燈片來應用這些設定。
-5. **在哪裡可以找到更多進階功能？**
-   - 訪問 [Aspose 的文檔](https://reference.aspose.com/slides/python-net/) 以獲得深入的教程和指南。
+
+**我可以在沒有授權的情況下使用 Aspose.Slides for Python 嗎？**  
+是的，您可以先免費試用，探索基本功能。
+
+**如何自訂餅圖以外的圖表類型？**  
+探索其他 `ChartType` Aspose.Slides 庫中可用的選項。
+
+**如果我的標籤重疊或使圖表混亂怎麼辦？**  
+調整標籤位置和大小，或修改圖表類型以獲得更好的清晰度。
+
+**我可以對多張投影片自動執行此程序嗎？**  
+是的，透過編程迭代幻燈片來應用這些設定。
+
+**在哪裡可以找到更多進階功能？**  
+訪問 [Aspose 的文檔](https://reference.aspose.com/slides/python-net/) 以獲得深入的教程和指南。
 
 ## 資源
 - 文件: [Aspose.Slides Python參考](https://reference.aspose.com/slides/python-net/)

@@ -121,16 +121,21 @@ Hướng dẫn này hướng dẫn bạn cách tùy chỉnh trục biểu đồ 
 - Hãy cân nhắc tích hợp chức năng Aspose.Slides vào ứng dụng web hoặc máy tính để bàn để tạo bản trình bày tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thiết lập đơn vị tùy chỉnh khác ngoài hàng triệu không?**
-   - Có, bạn có thể sử dụng nhiều loại `DisplayUnitType` các giá trị như Hàng nghìn, Hàng tỷ, v.v., tùy thuộc vào quy mô dữ liệu của bạn.
-2. **Có thể định dạng nhãn trục thêm nữa không?**
-   - Hoàn toàn đúng. Aspose.Slides cho phép tùy chỉnh rộng rãi các thành phần biểu đồ, bao gồm cả nhãn trục.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ mà không gặp vấn đề về hiệu suất?**
-   - Hãy cân nhắc việc tóm tắt hoặc phân đoạn dữ liệu của bạn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả của Aspose.Slides.
-4. **Tính năng này có thể hoạt động với biểu đồ trong slide được tạo bằng phương pháp khác không?**
-   - Có, sau khi thêm biểu đồ vào slide, bạn có thể sửa đổi các thuộc tính của biểu đồ đó bằng Aspose.Slides bất kể phương pháp tạo nào.
-5. **Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?**
-   - Diễn đàn và tài liệu của Aspose cung cấp nhiều tài nguyên để khắc phục sự cố. Đối với các truy vấn cụ thể, bạn nên liên hệ qua kênh hỗ trợ của họ.
+
+**Tôi có thể thiết lập đơn vị tùy chỉnh khác ngoài hàng triệu không?**  
+Có, bạn có thể sử dụng nhiều loại `DisplayUnitType` các giá trị như Hàng nghìn, Hàng tỷ, v.v., tùy thuộc vào quy mô dữ liệu của bạn.
+
+**Có thể định dạng nhãn trục thêm nữa không?**  
+Hoàn toàn đúng. Aspose.Slides cho phép tùy chỉnh rộng rãi các thành phần biểu đồ, bao gồm cả nhãn trục.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ mà không gặp vấn đề về hiệu suất?**  
+Hãy cân nhắc việc tóm tắt hoặc phân đoạn dữ liệu của bạn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả của Aspose.Slides.
+
+**Tính năng này có thể hoạt động với biểu đồ trong slide được tạo bằng phương pháp khác không?**  
+Có, sau khi thêm biểu đồ vào slide, bạn có thể sửa đổi các thuộc tính của biểu đồ đó bằng Aspose.Slides bất kể phương pháp tạo nào.
+
+**Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?**  
+Diễn đàn và tài liệu của Aspose cung cấp nhiều tài nguyên để khắc phục sự cố. Đối với các truy vấn cụ thể, bạn nên liên hệ qua kênh hỗ trợ của họ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

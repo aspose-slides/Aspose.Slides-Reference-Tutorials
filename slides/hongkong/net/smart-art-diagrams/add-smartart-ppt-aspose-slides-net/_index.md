@@ -158,16 +158,21 @@ Aspose.Slides for .NET 可以在各種場景中使用：
 **後續步驟：** 嘗試不同的 SmartArt 佈局並探索 Aspose.Slides 庫的其他功能以進一步增強您的簡報。
 
 ## 常見問題部分（H2）
-1. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，有試用版。為了獲得完整的功能，請考慮購買或取得臨時許可證。
-2. **如何在 Aspose.Slides 中自訂 SmartArt 顏色？**
-   - 使用 `ISmartArtNode` 屬性以程式設計方式設定節點特定的顏色和樣式。
-3. **Aspose.Slides 是否與所有 PowerPoint 版本相容？**
-   - 它支援最新的格式，確保與不同 PowerPoint 版本的兼容性。
-4. **我可以將 Aspose.Slides 與其他 .NET 函式庫整合嗎？**
-   - 是的，它與各種 .NET 技術無縫整合以增強功能。
-5. **如何解決 Aspose.Slides 中 SmartArt 的常見問題？**
-   - 查看文件和論壇，以了解實施過程中遇到的常見問題或錯誤的解決方案。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，有試用版。為了獲得完整的功能，請考慮購買或取得臨時許可證。
+
+**如何在 Aspose.Slides 中自訂 SmartArt 顏色？**  
+使用 `ISmartArtNode` 屬性以程式設計方式設定節點特定的顏色和樣式。
+
+**Aspose.Slides 是否與所有 PowerPoint 版本相容？**  
+它支援最新的格式，確保與不同 PowerPoint 版本的兼容性。
+
+**我可以將 Aspose.Slides 與其他 .NET 函式庫整合嗎？**  
+是的，它與各種 .NET 技術無縫整合以增強功能。
+
+**如何解決 Aspose.Slides 中 SmartArt 的常見問題？**  
+查看文件和論壇，以了解實施過程中遇到的常見問題或錯誤的解決方案。
 
 ## 資源
 - [Aspose.Slides文檔](https://docs.aspose.com/slides/net/)

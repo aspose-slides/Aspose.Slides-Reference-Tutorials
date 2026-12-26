@@ -141,16 +141,22 @@ Animer des graphiques dans des présentations PowerPoint avec Aspose.Slides pour
 ### Appel à l'action
 Prêt à donner une nouvelle dimension à vos présentations PowerPoint ? Mettez en œuvre ces techniques dans votre prochain projet et découvrez comment les animations peuvent transformer vos graphiques !
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Slides pour .NET ?**
-   - Installez-le à l'aide de NuGet comme détaillé ci-dessus et obtenez une licence sur leur site Web.
-2. **Puis-je animer tous les types de graphiques dans PowerPoint à l’aide d’Aspose.Slides ?**
-   - Oui, Aspose.Slides prend en charge différents types de graphiques pour l'animation.
-3. **Que faire si ma présentation comporte plusieurs graphiques sur une diapositive ?**
-   - Accédez-y en parcourant le `shapes` collecte et vérification de leur type.
-4. **Comment puis-je personnaliser davantage les animations ?**
-   - Explorez la documentation Aspose.Slides pour découvrir des effets supplémentaires et des options de personnalisation.
-5. **Aspose.Slides pour .NET est-il compatible avec toutes les versions de PowerPoint ?**
-   - Il prend en charge les versions les plus récentes, mais vérifiez le [documentation officielle](https://reference.aspose.com/slides/net/) pour plus de détails.
+
+**Comment démarrer avec Aspose.Slides pour .NET ?**  
+Installez-le à l'aide de NuGet comme détaillé ci-dessus et obtenez une licence sur leur site Web.
+
+**Puis-je animer tous les types de graphiques dans PowerPoint à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge différents types de graphiques pour l'animation.
+
+**Que faire si ma présentation comporte plusieurs graphiques sur une diapositive ?**  
+Accédez-y en parcourant le `shapes` collecte et vérification de leur type.
+
+**Comment puis-je personnaliser davantage les animations ?**  
+Explorez la documentation Aspose.Slides pour découvrir des effets supplémentaires et des options de personnalisation.
+
+**Aspose.Slides pour .NET est-il compatible avec toutes les versions de PowerPoint ?**  
+Il prend en charge les versions les plus récentes, mais vérifiez le [documentation officielle](https://reference.aspose.com/slides/net/) pour plus de détails.
+
 ## Ressources
 - **Documentation**: Explorez toutes les fonctionnalités sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
 - **Télécharger Aspose.Slides**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/net/).

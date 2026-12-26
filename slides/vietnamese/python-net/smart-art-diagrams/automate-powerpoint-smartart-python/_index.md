@@ -113,16 +113,22 @@ Sau đây là một số trường hợp sử dụng thực tế để thêm cá
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động tạo và sửa đổi đồ họa SmartArt trong PowerPoint bằng Aspose.Slides for Python. Kỹ năng này có thể hợp lý hóa đáng kể quy trình làm việc của bạn, cho phép bạn tập trung vào nội dung thay vì định dạng thủ công. 
 **Các bước tiếp theo:** Khám phá các tính năng khác của Aspose.Slides, chẳng hạn như chuyển tiếp slide hoặc hiệu ứng hoạt hình, để nâng cao hơn nữa bài thuyết trình của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`
-2. **Tôi có thể sửa đổi SmartArt hiện có trong bài thuyết trình không?**
-   - Có, bạn có thể truy cập và chỉnh sửa các nút trong đồ họa SmartArt hiện có.
-3. **Thực hành tốt nhất khi sử dụng Aspose.Slides với Python là gì?**
-   - Luôn quản lý tài nguyên hiệu quả và tuân thủ đúng kỹ thuật xử lý vật thể.
-4. **Có hỗ trợ cho các định dạng PowerPoint khác không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau như PPTX, PDF, v.v.
-5. **Tôi có thể xin giấy phép tạm thời bằng cách nào?**
-   - Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`
+
+**Tôi có thể sửa đổi SmartArt hiện có trong bài thuyết trình không?**  
+Có, bạn có thể truy cập và chỉnh sửa các nút trong đồ họa SmartArt hiện có.
+
+**Thực hành tốt nhất khi sử dụng Aspose.Slides với Python là gì?**  
+Luôn quản lý tài nguyên hiệu quả và tuân thủ đúng kỹ thuật xử lý vật thể.
+
+**Có hỗ trợ cho các định dạng PowerPoint khác không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau như PPTX, PDF, v.v.
+
+**Tôi có thể xin giấy phép tạm thời bằng cách nào?**  
+Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
 ## Tài nguyên
 - **Tài liệu:** [Aspose Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)
 - **Tải xuống:** [Tải xuống Aspose Slides cho Python](https://releases.aspose.com/slides/python-net/)

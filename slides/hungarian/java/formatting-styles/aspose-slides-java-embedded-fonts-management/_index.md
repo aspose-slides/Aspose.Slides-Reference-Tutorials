@@ -164,20 +164,20 @@ Ebben az oktatóanyagban megtanultad, hogyan kezelheted a beágyazott betűtípu
 
 ## GYIK szekció
 
-1. **Hogyan távolíthatok el egyszerre több betűtípust?**
-   - Hurok végig a `embeddedFonts` tömb és hívás `removeEmbeddedFont()` minden eltávolítani kívánt betűtípushoz.
+**Hogyan távolíthatok el egyszerre több betűtípust?**  
+Hurok végig a `embeddedFonts` tömb és hívás `removeEmbeddedFont()` minden eltávolítani kívánt betűtípushoz.
 
-2. **Megjeleníthetek diákat PNG-től eltérő formátumban?**
-   - Igen, az Aspose.Slides különféle képformátumokat támogat, például JPEG, BMP, GIF stb. Használja `ImageIO.write(image, "FORMAT", file)` a kívánt formátumú karakterlánccal.
+**Megjeleníthetek diákat PNG-től eltérő formátumban?**  
+Igen, az Aspose.Slides különféle képformátumokat támogat, például JPEG, BMP, GIF stb. Használja `ImageIO.write(image, "FORMAT", file)` a kívánt formátumú karakterlánccal.
 
-3. **Mi van, ha a „Calibri” nem található a prezentációmban?**
-   - A kód egyszerűen kihagyja az eltávolítási lépést, és hibák nélkül folytatja a műveletet.
+**Mi van, ha a „Calibri” nem található a prezentációmban?**  
+A kód egyszerűen kihagyja az eltávolítási lépést, és hibák nélkül folytatja a műveletet.
 
-4. **Hogyan biztosíthatom a kiváló minőségű képeket diák renderelésekor?**
-   - Állítsa be a `Dimension` átadott értékek `getThumbnail()` nagyobb felbontású kimenetekhez.
+**Hogyan biztosíthatom a kiváló minőségű képeket diák renderelésekor?**  
+Állítsa be a `Dimension` átadott értékek `getThumbnail()` nagyobb felbontású kimenetekhez.
 
-5. **Milyen gyakori problémák merülhetnek fel az Aspose.Slides beállításával kapcsolatban?**
-   - Győződjön meg arról, hogy a JDK verziója megegyezik a függőségében lévő osztályozóval, és ellenőrizze, hogy a kódrészletekben található összes elérési út helyesen van-e beállítva.
+**Milyen gyakori problémák merülhetnek fel az Aspose.Slides beállításával kapcsolatban?**  
+Győződjön meg arról, hogy a JDK verziója megegyezik a függőségében lévő osztályozóval, és ellenőrizze, hogy a kódrészletekben található összes elérési út helyesen van-e beállítva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

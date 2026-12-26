@@ -145,20 +145,20 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és szabhatsz t
 
 ## GYIK szekció
 
-1. **Mi a legjobb elrendezés egy folyamatábrához?**
-   - A `BasicProcess` Az elrendezés ideális az egyszerű folyamatokhoz.
+**Mi a legjobb elrendezés egy folyamatábrához?**  
+A `BasicProcess` Az elrendezés ideális az egyszerű folyamatokhoz.
 
-2. **Hogyan fordíthatom meg a SmartArt irányát programozottan?**
-   - Használd a `setReversed(true)` módszer az orientáció megváltoztatására.
+**Hogyan fordíthatom meg a SmartArt irányát programozottan?**  
+Használd a `setReversed(true)` módszer az orientáció megváltoztatására.
 
-3. **Használhatom az Aspose.Slides-t anélkül, hogy azonnal licencet vásárolnék?**
-   - Igen, kezdje egy ingyenes próbaverzióval, vagy szerezzen be egy ideiglenes licencet tesztelési célokra.
+**Használhatom az Aspose.Slides-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, kezdje egy ingyenes próbaverzióval, vagy szerezzen be egy ideiglenes licencet tesztelési célokra.
 
-4. **Hol találok további példákat a SmartArt-manipulációra?**
-   - Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és mintákért.
+**Hol találok további példákat a SmartArt-manipulációra?**  
+Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és mintákért.
 
-5. **Milyen rendszerkövetelmények vannak az Aspose.Slides Java rendszeren történő futtatásához?**
-   - Győződjön meg arról, hogy a JDK 16-os vagy újabb verziója telepítve van, és a környezete támogatja a Maven/Gradle technológiát.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Java rendszeren történő futtatásához?**  
+Győződjön meg arról, hogy a JDK 16-os vagy újabb verziója telepítve van, és a környezete támogatja a Maven/Gradle technológiát.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

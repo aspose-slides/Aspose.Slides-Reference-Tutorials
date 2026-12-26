@@ -107,16 +107,22 @@ Dzięki temu samouczkowi nauczyłeś się programowo tworzyć prezentacje z wykr
 ### Następne kroki
 Możesz dowiedzieć się więcej, dostosowując style wykresów, dodając więcej typów wykresów lub integrując inne komponenty Aspose, takie jak Aspose.Cells, aby uzyskać rozszerzone możliwości manipulowania danymi.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**  
-   Solidna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint w środowisku .NET.
-2. **Czy mogę używać Aspose.Slides bez licencji?**  
-   Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub zakup licencji na pełne funkcje.
-3. **Jak dynamicznie aktualizować dane na wykresie?**  
-   Użyj zewnętrznych skoroszytów i ustaw ich adresy URL w `SetExternalWorkbook` metoda.
-4. **Czy Aspose.Slides można używać na wielu platformach?**  
-   Tak, obsługuje .NET Framework i .NET Core/.NET 5+ w systemach Windows, macOS i Linux.
-5. **Jakie inne typy wykresów są obsługiwane?**  
-   Oprócz wykresów kołowych za pomocą Aspose.Slides można tworzyć także wykresy słupkowe, wykresy liniowe i inne.
+
+**Czym jest Aspose.Slides?**  
+Solidna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint w środowisku .NET.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub zakup licencji na pełne funkcje.
+
+**Jak dynamicznie aktualizować dane na wykresie?**  
+Użyj zewnętrznych skoroszytów i ustaw ich adresy URL w `SetExternalWorkbook` metoda.
+
+**Czy Aspose.Slides można używać na wielu platformach?**  
+Tak, obsługuje .NET Framework i .NET Core/.NET 5+ w systemach Windows, macOS i Linux.
+
+**Jakie inne typy wykresów są obsługiwane?**  
+Oprócz wykresów kołowych za pomocą Aspose.Slides można tworzyć także wykresy słupkowe, wykresy liniowe i inne.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Pobierz najnowszą wersję](https://releases.aspose.com/slides/net/)

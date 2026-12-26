@@ -136,20 +136,20 @@ En este tutorial, aprendiste a configurar el fondo de una diapositiva en azul s�
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca para crear, modificar y convertir presentaciones de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca para crear, modificar y convertir presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregar la biblioteca a su proyecto.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregar la biblioteca a su proyecto.
 
-3. **¿Puedo configurar fondos que no sean de colores sólidos?**
-   - Sí, puedes usar degradados o imágenes ajustando el tipo de relleno y las propiedades.
+**¿Puedo configurar fondos que no sean de colores sólidos?**  
+Sí, puedes usar degradados o imágenes ajustando el tipo de relleno y las propiedades.
 
-4. **¿Cómo obtengo una licencia para Aspose.Slides?**
-   - Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) para fines de evaluación.
+**¿Cómo obtengo una licencia para Aspose.Slides?**  
+Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) para fines de evaluación.
 
-5. **¿Cuáles son algunos problemas comunes al utilizar Aspose.Slides?**
-   - Los problemas comunes incluyen configuraciones de ruta incorrectas o dependencias faltantes, que se resuelven verificando la configuración de su entorno y asegurándose de que todos los módulos necesarios estén instalados.
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.Slides?**  
+Los problemas comunes incluyen configuraciones de ruta incorrectas o dependencias faltantes, que se resuelven verificando la configuración de su entorno y asegurándose de que todos los módulos necesarios estén instalados.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

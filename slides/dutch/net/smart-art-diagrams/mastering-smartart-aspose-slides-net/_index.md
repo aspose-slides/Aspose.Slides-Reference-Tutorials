@@ -127,16 +127,21 @@ Experimenteer verder door andere lay-outtypen te verkennen en het uiterlijk van 
 Probeer deze technieken eens uit in uw volgende presentatie. Deel uw resultaten of eventuele uitdagingen die u tegenkomt – we horen graag van u!
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen de BasicBlockList- en BasicProcess-indelingen?**
-   - `BasicBlockList` is ideaal voor eenvoudige opsommingstekens, terwijl `BasicProcess` geschikt voor stapsgewijze processen.
-2. **Kan ik SmartArt-kleuren wijzigen met Aspose.Slides?**
-   - Ja, u kunt kleuren aanpassen via de eigenschappen van het SmartArt-object.
-3. **Hoe zorg ik voor optimale prestaties bij het werken met grote presentaties?**
-   - Gooi objecten op de juiste manier weg en houd het geheugengebruik in de gaten om de efficiëntie te behouden.
-4. **Is er een licentie vereist voor alle toepassingen van Aspose.Slides?**
-   - Voor niet-proefmatig, commercieel gebruik is een tijdelijke of volledige licentie nodig.
-5. **Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap en de overheid.
+
+**Wat is het verschil tussen de BasicBlockList- en BasicProcess-indelingen?**  
+`BasicBlockList` is ideaal voor eenvoudige opsommingstekens, terwijl `BasicProcess` geschikt voor stapsgewijze processen.
+
+**Kan ik SmartArt-kleuren wijzigen met Aspose.Slides?**  
+Ja, u kunt kleuren aanpassen via de eigenschappen van het SmartArt-object.
+
+**Hoe zorg ik voor optimale prestaties bij het werken met grote presentaties?**  
+Gooi objecten op de juiste manier weg en houd het geheugengebruik in de gaten om de efficiëntie te behouden.
+
+**Is er een licentie vereist voor alle toepassingen van Aspose.Slides?**  
+Voor niet-proefmatig, commercieel gebruik is een tijdelijke of volledige licentie nodig.
+
+**Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap en de overheid.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/slides/net/

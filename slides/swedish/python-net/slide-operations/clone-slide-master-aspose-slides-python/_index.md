@@ -139,16 +139,21 @@ I den här handledningen har vi gått igenom hur man använder **Aspose.Slides f
 Nästa steg inkluderar att utforska andra funktioner i Aspose.Slides, såsom bildövergångar eller animationer. Försök att implementera lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Kan jag klona flera bilder samtidigt?**
-   - Ja, iterera över en samling bilder för att klona dem i batchåtgärder.
-2. **Hur hanterar jag olika huvudlayouter?**
-   - Se till att du väljer rätt källmallbild för varje layouttyp du vill duplicera.
-3. **Vad händer om jag stöter på ett fel under kloningen?**
-   - Kontrollera dina filsökvägar och se till att alla index är giltiga i dina presentationsobjekt.
-4. **Finns det en gräns för hur många bilder som kan klonas?**
-   - Även om Aspose.Slides inte har strikta begränsningar, kan prestandan försämras med alltför stora presentationer.
-5. **Hur hanterar jag licenser för Aspose.Slides?**
-   - Använd `set_license` metod och hänvisa till [Asposes licensdokumentation](https://purchase.aspose.com/temporary-license/) för detaljerad vägledning.
+
+**Kan jag klona flera bilder samtidigt?**  
+Ja, iterera över en samling bilder för att klona dem i batchåtgärder.
+
+**Hur hanterar jag olika huvudlayouter?**  
+Se till att du väljer rätt källmallbild för varje layouttyp du vill duplicera.
+
+**Vad händer om jag stöter på ett fel under kloningen?**  
+Kontrollera dina filsökvägar och se till att alla index är giltiga i dina presentationsobjekt.
+
+**Finns det en gräns för hur många bilder som kan klonas?**  
+Även om Aspose.Slides inte har strikta begränsningar, kan prestandan försämras med alltför stora presentationer.
+
+**Hur hanterar jag licenser för Aspose.Slides?**  
+Använd `set_license` metod och hänvisa till [Asposes licensdokumentation](https://purchase.aspose.com/temporary-license/) för detaljerad vägledning.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).

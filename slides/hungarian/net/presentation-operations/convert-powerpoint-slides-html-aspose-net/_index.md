@@ -180,16 +180,20 @@ Próbáld ki ezt a megoldást a következő projektedben, és nézd meg a külö
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy PowerPoint fájlokat?**
-   - Fontolja meg a dia tartalmának optimalizálását a konvertálás előtt, vagy kötegelt feldolgozási technikák használatát.
-2. **Átalakíthatok diákat multimédiás elemekkel?**
-   - Igen, az Aspose.Slides támogatja a multimédiát; győződjön meg róla, hogy a HTML-kimenete ezeket helyesen jeleníti meg.
-3. **Mi a legjobb módja az Aspose.Slides licenceinek kezelésének?**
-   - Használjon ideiglenes licenceket a fejlesztés során, és vásároljon teljes licencet az éles környezetekhez.
-4. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Ellenőrizze a hibanaplókat, győződjön meg a fájlelérési utak helyességéről, és ellenőrizze, hogy a környezet megfelel-e az összes követelménynek.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+**Hogyan kezeljem a nagy PowerPoint fájlokat?**  
+Fontolja meg a dia tartalmának optimalizálását a konvertálás előtt, vagy kötegelt feldolgozási technikák használatát.
+
+**Átalakíthatok diákat multimédiás elemekkel?**  
+Igen, az Aspose.Slides támogatja a multimédiát; győződjön meg róla, hogy a HTML-kimenete ezeket helyesen jeleníti meg.
+
+**Mi a legjobb módja az Aspose.Slides licenceinek kezelésének?**  
+Használjon ideiglenes licenceket a fejlesztés során, és vásároljon teljes licencet az éles környezetekhez.
+
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizze a hibanaplókat, győződjön meg a fájlelérési utak helyességéről, és ellenőrizze, hogy a környezet megfelel-e az összes követelménynek.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

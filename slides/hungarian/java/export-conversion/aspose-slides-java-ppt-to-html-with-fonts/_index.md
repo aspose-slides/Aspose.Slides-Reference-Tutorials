@@ -161,16 +161,21 @@ Megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat HTML formátumba
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Milyen előnyei vannak az Aspose.Slides Java-ban való használatának?**
-   - Nagy pontosságú konverziókat és széleskörű testreszabási lehetőségeket kínál.
-2. **Átalakíthatok beágyazott multimédiás prezentációkat HTML-be?**
-   - Igen, de győződjön meg róla, hogy a kimeneti környezet támogatja a médiatípusokat.
-3. **Lehetséges bizonyos diákat kizárni a konvertálás során?**
-   - Az Aspose.Slides diaszintű vezérlést tesz lehetővé; programozottan kiválaszthatja, hogy mely diákat szeretné belefoglalni vagy kizárni.
-4. **Hogyan kezeljem egy kereskedelmi projekt licencelését?**
-   - Vásároljon licencet a következőn keresztül: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
-5. **Mi van, ha a betűtípusok nem jelennek meg megfelelően a HTML kimenetben?**
-   - Ellenőrizze a betűtípus-kizárási listát, és győződjön meg arról, hogy a szükséges betűtípusok telepítve vannak a rendszerén.
+
+**Milyen előnyei vannak az Aspose.Slides Java-ban való használatának?**  
+Nagy pontosságú konverziókat és széleskörű testreszabási lehetőségeket kínál.
+
+**Átalakíthatok beágyazott multimédiás prezentációkat HTML-be?**  
+Igen, de győződjön meg róla, hogy a kimeneti környezet támogatja a médiatípusokat.
+
+**Lehetséges bizonyos diákat kizárni a konvertálás során?**  
+Az Aspose.Slides diaszintű vezérlést tesz lehetővé; programozottan kiválaszthatja, hogy mely diákat szeretné belefoglalni vagy kizárni.
+
+**Hogyan kezeljem egy kereskedelmi projekt licencelését?**  
+Vásároljon licencet a következőn keresztül: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
+
+**Mi van, ha a betűtípusok nem jelennek meg megfelelően a HTML kimenetben?**  
+Ellenőrizze a betűtípus-kizárási listát, és győződjön meg arról, hogy a szükséges betűtípusok telepítve vannak a rendszerén.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/).

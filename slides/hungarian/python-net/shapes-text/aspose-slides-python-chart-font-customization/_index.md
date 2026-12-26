@@ -154,20 +154,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan szabhatod testre a diagram adattáb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez Python használatával.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez Python használatával.
 
-2. **Hogyan alkalmazhatok különböző betűstílusokat a diagram adattáblázatára?**
-   - Használd a `font_name` ingatlan belül `portion_format` adott betűtípusok, például Arial vagy Times New Roman beállításához.
+**Hogyan alkalmazhatok különböző betűstílusokat a diagram adattáblázatára?**  
+Használd a `font_name` ingatlan belül `portion_format` adott betűtípusok, például Arial vagy Times New Roman beállításához.
 
-3. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Letölthet és használhat egy próbaverziót korlátozásokkal. Ideiglenes licenc áll rendelkezésre a fejlesztés alatti hosszabb használathoz.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Letölthet és használhat egy próbaverziót korlátozásokkal. Ideiglenes licenc áll rendelkezésre a fejlesztés alatti hosszabb használathoz.
 
-4. **Lehetséges megváltoztatni a diagram adattáblázatainak betűszínét?**
-   - Igen, állítsa be `portion_format.fill_format.fill_type` és állítsa be a kívánt színeket az RGB-értékek segítségével.
+**Lehetséges megváltoztatni a diagram adattáblázatainak betűszínét?**  
+Igen, állítsa be `portion_format.fill_format.fill_type` és állítsa be a kívánt színeket az RGB-értékek segítségével.
 
-5. **Hogyan kezeljem a betűtípusok Aspose.Slides-ban történő testreszabásakor fellépő hibákat?**
-   - Győződjön meg róla, hogy minden tulajdonságra helyesen hivatkoznak és inicializálva vannak, mielőtt alkalmazná őket. Ha a problémák továbbra is fennállnak, ellenőrizze a könyvtár frissítéseit vagy javításait.
+**Hogyan kezeljem a betűtípusok Aspose.Slides-ban történő testreszabásakor fellépő hibákat?**  
+Győződjön meg róla, hogy minden tulajdonságra helyesen hivatkoznak és inicializálva vannak, mielőtt alkalmazná őket. Ha a problémák továbbra is fennállnak, ellenőrizze a könyvtár frissítéseit vagy javításait.
 
 ## Erőforrás
 

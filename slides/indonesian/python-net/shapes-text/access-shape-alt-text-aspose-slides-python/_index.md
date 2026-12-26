@@ -135,20 +135,20 @@ Siap untuk menerapkan keterampilan baru Anda? Terapkan solusi ini pada proyek An
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka untuk mengotomatiskan tugas PowerPoint dalam Python, termasuk membuat, mengedit, dan mengonversi presentasi.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka untuk mengotomatiskan tugas PowerPoint dalam Python, termasuk membuat, mengedit, dan mengonversi presentasi.
 
-2. **Bagaimana cara menangani beberapa slide dengan bentuk?**
-   - Ulangi setiap slide menggunakan `pres.slides` dan menerapkan proses pengambilan bentuk pada masing-masingnya.
+**Bagaimana cara menangani beberapa slide dengan bentuk?**  
+Ulangi setiap slide menggunakan `pres.slides` dan menerapkan proses pengambilan bentuk pada masing-masingnya.
 
-3. **Bisakah saya mengambil teks alternatif dari gambar dalam bentuk grup?**
-   - Ya, dengan mengulangi bentuk-bentuk bersarang seperti ditunjukkan dalam panduan.
+**Bisakah saya mengambil teks alternatif dari gambar dalam bentuk grup?**  
+Ya, dengan mengulangi bentuk-bentuk bersarang seperti ditunjukkan dalam panduan.
 
-4. **Apa yang harus saya lakukan jika teks alternatif hilang untuk beberapa bentuk?**
-   - Terapkan pemeriksaan dan berikan teks default atau pengganti jika diperlukan.
+**Apa yang harus saya lakukan jika teks alternatif hilang untuk beberapa bentuk?**  
+Terapkan pemeriksaan dan berikan teks default atau pengganti jika diperlukan.
 
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**
-   - Memanfaatkan kompatibilitasnya dengan pustaka penanganan data standar seperti pandas untuk fungsionalitas yang lebih baik.
+**Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**  
+Memanfaatkan kompatibilitasnya dengan pustaka penanganan data standar seperti pandas untuk fungsionalitas yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

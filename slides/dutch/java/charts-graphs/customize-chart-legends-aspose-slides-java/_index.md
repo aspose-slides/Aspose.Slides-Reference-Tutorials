@@ -211,20 +211,21 @@ Je weet nu hoe je **legendeletterkleur** kunt **wijzigen** en **diagramlegendete
 Klaar om je presentaties naar een hoger niveau te tillen? Implementeer de bovenstaande stappen en zie het verschil direct!
 
 ## Veelgestelde vragen
-1. **Hoe wijzig ik de kleur van de tekst van een legende-item?**  
-   Gebruik `getFillFormat().setFillType(FillType.Solid)` en vervolgens `setSolidFillColor(Color.YOUR_COLOR)` op het tekstformaat van het legende-item.
 
-2. **Kan ik deze wijzigingen toepassen op alle legenden in een presentatie?**  
-   Ja – loop door elke dia, zoek elk diagram, en werk de legende‑items bij binnen een lus.
+**Hoe wijzig ik de kleur van de tekst van een legende-item?**  
+Gebruik `getFillFormat().setFillType(FillType.Solid)` en vervolgens `setSolidFillColor(Color.YOUR_COLOR)` op het tekstformaat van het legende-item.
 
-3. **Is het mogelijk de lettergrootte dynamisch aan te passen op basis van de tekstlengte?**  
-   Je kunt de benodigde grootte berekenen met `TextFrame.getTextFrameFormat().getFontHeight()` en instellen via `setFontHeight(double)`.
+**Kan ik deze wijzigingen toepassen op alle legenden in een presentatie?**  
+Ja – loop door elke dia, zoek elk diagram, en werk de legende‑items bij binnen een lus.
 
-4. **Wat als ik problemen ondervind met de indexering van legende-items?**  
-   Controleer dubbel of de index die je gebruikt overeenkomt met de volgorde van de reeksen; onthoud dat indexen nul‑gebaseerd zijn.
+**Is het mogelijk de lettergrootte dynamisch aan te passen op basis van de tekstlengte?**  
+Je kunt de benodigde grootte berekenen met `TextFrame.getTextFrameFormat().getFontHeight()` en instellen via `setFontHeight(double)`.
 
-5. **Waar vind ik meer Aspose.Slides‑voorbeelden?**  
-   Bekijk de [Aspose Documentation](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en API‑referenties.
+**Wat als ik problemen ondervind met de indexering van legende-items?**  
+Controleer dubbel of de index die je gebruikt overeenkomt met de volgorde van de reeksen; onthoud dat indexen nul‑gebaseerd zijn.
+
+**Waar vind ik meer Aspose.Slides‑voorbeelden?**  
+Bekijk de [Aspose Documentation](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en API‑referenties.
 
 **Aanvullende V&A**
 

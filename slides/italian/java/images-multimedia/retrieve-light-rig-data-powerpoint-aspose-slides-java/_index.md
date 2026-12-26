@@ -130,16 +130,21 @@ Hai imparato come recuperare dati efficaci sull'illuminazione dalle diapositive 
 - Esplora funzionalità aggiuntive come animazioni o transizioni.
 
 ## Sezione FAQ
-1. **Qual è l'uso principale dei dati relativi all'impianto di illuminazione in PowerPoint?**
-   - Definisce gli effetti di luce sulle forme 3D, migliorandone l'attrattiva visiva.
-2. **Posso recuperare i dati del light rig da qualsiasi diapositiva?**
-   - Sì, se contiene una forma con formattazione 3D abilitata.
-3. **Cosa succede se `getEffective()` restituisce null?**
-   - Indica che non sono state applicate proprietà 3D efficaci oppure la forma è assente.
-4. **Come gestisco le eccezioni in Aspose.Slides?**
-   - Utilizzare blocchi try-catch per la gestione degli errori durante l'elaborazione.
-5. **Esiste un limite al numero di diapositive che posso elaborare con Aspose.Slides?**
-   - Nessun limite intrinseco, ma monitora l'utilizzo della memoria per presentazioni di grandi dimensioni o file multimediali.
+
+**Qual è l'uso principale dei dati relativi all'impianto di illuminazione in PowerPoint?**  
+Definisce gli effetti di luce sulle forme 3D, migliorandone l'attrattiva visiva.
+
+**Posso recuperare i dati del light rig da qualsiasi diapositiva?**  
+Sì, se contiene una forma con formattazione 3D abilitata.
+
+**Cosa succede se `getEffective()` restituisce null?**  
+Indica che non sono state applicate proprietà 3D efficaci oppure la forma è assente.
+
+**Come gestisco le eccezioni in Aspose.Slides?**  
+Utilizzare blocchi try-catch per la gestione degli errori durante l'elaborazione.
+
+**Esiste un limite al numero di diapositive che posso elaborare con Aspose.Slides?**  
+Nessun limite intrinseco, ma monitora l'utilizzo della memoria per presentazioni di grandi dimensioni o file multimediali.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

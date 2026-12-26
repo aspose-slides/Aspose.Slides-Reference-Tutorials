@@ -206,5 +206,5 @@ Sẵn sàng áp dụng những kỹ thuật này vào thực tế chưa? Hãy b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi kích thước phông chữ cho toàn bộ văn bản trong một ô bảng?**
-   - Sử dụng `PortionFormat.setFontHeight()` để thiết lập chiều cao phông chữ mong muốn trên tất cả các ô.
+**Làm thế nào để thay đổi kích thước phông chữ cho toàn bộ văn bản trong một ô bảng?**  
+Sử dụng `PortionFormat.setFontHeight()` để thiết lập chiều cao phông chữ mong muốn trên tất cả các ô.

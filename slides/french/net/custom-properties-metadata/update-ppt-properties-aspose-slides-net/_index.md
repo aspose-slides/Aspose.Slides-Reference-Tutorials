@@ -117,16 +117,21 @@ Mettre à jour les propriétés de présentation avec Aspose.Slides pour .NET pe
 - Intégrez cette fonctionnalité dans des applications plus grandes.
 
 ## Section FAQ
-1. **Puis-je mettre à jour les propriétés d’un fichier PPTX sans l’enregistrer ?**
-   - Les propriétés sont mises à jour en mémoire, mais les modifications doivent être enregistrées pour être conservées.
-2. **Y a-t-il une limite au nombre de présentations que je peux traiter à la fois ?**
-   - La limite dépend des ressources de votre système et de la conception de votre application.
-3. **Que se passe-t-il si le fichier de présentation est ouvert pendant le traitement ?**
-   - L'accès échouera ; assurez-vous que les fichiers sont fermés avant de mettre à jour les propriétés.
-4. **Comment gérer les erreurs dans les opérations Aspose.Slides ?**
-   - Utilisez les blocs try-catch pour gérer efficacement les exceptions.
-5. **Puis-je utiliser cette fonctionnalité avec des présentations créées par d’autres logiciels ?**
-   - Oui, Aspose.Slides prend en charge les fichiers PPTX provenant de diverses sources.
+
+**Puis-je mettre à jour les propriétés d’un fichier PPTX sans l’enregistrer ?**  
+Les propriétés sont mises à jour en mémoire, mais les modifications doivent être enregistrées pour être conservées.
+
+**Y a-t-il une limite au nombre de présentations que je peux traiter à la fois ?**  
+La limite dépend des ressources de votre système et de la conception de votre application.
+
+**Que se passe-t-il si le fichier de présentation est ouvert pendant le traitement ?**  
+L'accès échouera ; assurez-vous que les fichiers sont fermés avant de mettre à jour les propriétés.
+
+**Comment gérer les erreurs dans les opérations Aspose.Slides ?**  
+Utilisez les blocs try-catch pour gérer efficacement les exceptions.
+
+**Puis-je utiliser cette fonctionnalité avec des présentations créées par d’autres logiciels ?**  
+Oui, Aspose.Slides prend en charge les fichiers PPTX provenant de diverses sources.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

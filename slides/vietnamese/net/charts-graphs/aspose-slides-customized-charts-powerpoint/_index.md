@@ -207,17 +207,17 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách cải thiện
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng đánh dấu hình ảnh trong biểu đồ là gì?**
-   - Đánh dấu hình ảnh làm cho biểu đồ hấp dẫn hơn bằng cách thể hiện trực quan các điểm dữ liệu bằng hình ảnh có liên quan.
+**Lợi ích của việc sử dụng đánh dấu hình ảnh trong biểu đồ là gì?**  
+Đánh dấu hình ảnh làm cho biểu đồ hấp dẫn hơn bằng cách thể hiện trực quan các điểm dữ liệu bằng hình ảnh có liên quan.
 
-2. **Làm thế nào tôi có thể xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Slides?**
-   - Tối ưu hóa xử lý dữ liệu và sử dụng hoạt động hàng loạt để quản lý tài nguyên tốt hơn.
+**Làm thế nào tôi có thể xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Slides?**  
+Tối ưu hóa xử lý dữ liệu và sử dụng hoạt động hàng loạt để quản lý tài nguyên tốt hơn.
 
-3. **Có thể cập nhật các bài thuyết trình PowerPoint hiện có bằng Aspose.Slides không?**
-   - Có, bạn có thể tải bản trình bày hiện có, chỉnh sửa và lưu các thay đổi.
+**Có thể cập nhật các bài thuyết trình PowerPoint hiện có bằng Aspose.Slides không?**  
+Có, bạn có thể tải bản trình bày hiện có, chỉnh sửa và lưu các thay đổi.
 
-4. **Tôi có thể thêm hoạt ảnh tùy chỉnh vào các thành phần biểu đồ bằng Aspose.Slides không?**
-   - Trong khi hỗ trợ hoạt hình trực tiếp bị hạn chế, các cải tiến về mặt hình ảnh như hình ảnh có thể gián tiếp cải thiện mức độ tương tác.
+**Tôi có thể thêm hoạt ảnh tùy chỉnh vào các thành phần biểu đồ bằng Aspose.Slides không?**  
+Trong khi hỗ trợ hoạt hình trực tiếp bị hạn chế, các cải tiến về mặt hình ảnh như hình ảnh có thể gián tiếp cải thiện mức độ tương tác.
 
-5. **Có những tùy chọn cấp phép nào để sử dụng Aspose.Slides trong dự án thương mại?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời và mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.
+**Có những tùy chọn cấp phép nào để sử dụng Aspose.Slides trong dự án thương mại?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời và mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.

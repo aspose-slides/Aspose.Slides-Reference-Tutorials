@@ -185,16 +185,20 @@ Készen állsz a megoldások megvalósítására? Próbálj ki egy prezentáció
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a terminálodban.
-2. **Létrehozhatok más típusú diagramokat jelölőkkel?**
-   - Igen, fedezd fel a `ChartType` különféle diagrambeállítások felsorolása.
-3. **Mi van, ha az adatpontjaim négy kategórián túlmutatnak?**
-   - További kategóriákat adj hozzá a őket feltöltő ciklus kiterjesztésével.
-4. **Hogyan tudom beállítani a jelölők stílusát?**
-   - A részletes testreszabási lehetőségekért lásd az Aspose.Slides dokumentációját.
-5. **Használhatom ezt a megközelítést egy webes alkalmazásban?**
-   - Igen, integrálj Python szkripteket a háttérlogikába a prezentációk dinamikus generálásához.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a terminálodban.
+
+**Létrehozhatok más típusú diagramokat jelölőkkel?**  
+Igen, fedezd fel a `ChartType` különféle diagrambeállítások felsorolása.
+
+**Mi van, ha az adatpontjaim négy kategórián túlmutatnak?**  
+További kategóriákat adj hozzá a őket feltöltő ciklus kiterjesztésével.
+
+**Hogyan tudom beállítani a jelölők stílusát?**  
+A részletes testreszabási lehetőségekért lásd az Aspose.Slides dokumentációját.
+
+**Használhatom ezt a megközelítést egy webes alkalmazásban?**  
+Igen, integrálj Python szkripteket a háttérlogikába a prezentációk dinamikus generálásához.
 
 ## Erőforrás
 

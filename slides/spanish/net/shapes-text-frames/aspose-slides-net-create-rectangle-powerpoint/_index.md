@@ -171,20 +171,20 @@ Siguiendo esta guía, ha aprendido a automatizar la adición de rectángulos en 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca que permite a los desarrolladores crear, modificar y manipular presentaciones de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, modificar y manipular presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Instálelo a través de la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se muestra en la sección de configuración.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Instálelo a través de la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se muestra en la sección de configuración.
 
-3. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con limitaciones. Considere obtener una prueba gratuita o una licencia temporal para acceder a todas las funciones.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una prueba gratuita o una licencia temporal para acceder a todas las funciones.
 
-4. **¿Cómo guardo una presentación mediante programación?**
-   - Utilice el `Save` método en tu `Presentation` objeto, especificando la ruta del archivo y el formato (por ejemplo, SaveFormat.Pptx).
+**¿Cómo guardo una presentación mediante programación?**  
+Utilice el `Save` método en tu `Presentation` objeto, especificando la ruta del archivo y el formato (por ejemplo, SaveFormat.Pptx).
 
-5. **¿Qué pasa si mi directorio no existe al guardar un archivo?**
-   - Implemente comprobaciones de directorio como se muestra en este tutorial para crear directorios según sea necesario.
+**¿Qué pasa si mi directorio no existe al guardar un archivo?**  
+Implemente comprobaciones de directorio como se muestra en este tutorial para crear directorios según sea necesario.
 
 ## Recursos
 

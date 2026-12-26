@@ -195,12 +195,14 @@ import aspose.pydrawing as drawing
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 一个强大的库，允许以编程方式创建和操作 PowerPoint 演示文稿。
-2. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，您可以从试用许可证开始，或在购买之前评估其功能。
-3. **我还可以创建哪些其他图表类型？**
-   - 除了饼图，您还可以使用 Aspose.Slides 创建条形图、折线图、散点图等。
+**什么是 Aspose.Slides？**  
+一个强大的库，允许以编程方式创建和操作 PowerPoint 演示文稿。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，您可以从试用许可证开始，或在购买之前评估其功能。
+
+**我还可以创建哪些其他图表类型？**  
+除了饼图，您还可以使用 Aspose.Slides 创建条形图、折线图、散点图等。
 
 ## 关键词推荐
 - “Aspose.Slides for Python”

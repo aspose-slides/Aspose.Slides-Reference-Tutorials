@@ -114,16 +114,21 @@ Most már megtanultad, hogyan távolíthatsz el egy diát az indexük alapján e
 Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan javítja a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Használj Mavent, Gradle-t, vagy töltsd le közvetlenül a [kiadási oldal](https://releases.aspose.com/slides/java/).
-2. **Mi az az Aspose.Slides ideiglenes licence?**
-   - Az ideiglenes licenc az ingyenes próbaidőszakon túli hosszabb kipróbálást tesz lehetővé.
-3. **Eltávolíthatok egyszerre több diát?**
-   - Igen, végigmegyek az indexeken és használom `removeAt()` minden törölni kívánt diához.
-4. **Mi történik, ha megpróbálok eltávolítani egy nem létező diaindexet?**
-   - Kivétel keletkezik; az eltávolítás előtt győződjön meg róla, hogy az index érvényes.
-5. **Hogyan javíthatja az Aspose.Slides a Java alkalmazásaimat?**
-   - Robusztus funkciókat kínál a prezentációk kezeléséhez, lehetővé téve a zökkenőmentes integrációt az üzleti munkafolyamatokba.
+
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Használj Mavent, Gradle-t, vagy töltsd le közvetlenül a [kiadási oldal](https://releases.aspose.com/slides/java/).
+
+**Mi az az Aspose.Slides ideiglenes licence?**  
+Az ideiglenes licenc az ingyenes próbaidőszakon túli hosszabb kipróbálást tesz lehetővé.
+
+**Eltávolíthatok egyszerre több diát?**  
+Igen, végigmegyek az indexeken és használom `removeAt()` minden törölni kívánt diához.
+
+**Mi történik, ha megpróbálok eltávolítani egy nem létező diaindexet?**  
+Kivétel keletkezik; az eltávolítás előtt győződjön meg róla, hogy az index érvényes.
+
+**Hogyan javíthatja az Aspose.Slides a Java alkalmazásaimat?**  
+Robusztus funkciókat kínál a prezentációk kezeléséhez, lehetővé téve a zökkenőmentes integrációt az üzleti munkafolyamatokba.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

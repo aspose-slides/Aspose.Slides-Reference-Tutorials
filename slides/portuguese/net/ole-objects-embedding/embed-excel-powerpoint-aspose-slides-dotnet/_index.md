@@ -195,13 +195,17 @@ Seguindo este tutorial, você aprendeu a adicionar e personalizar quadros de obj
 
 ## Seção de perguntas frequentes
 
-1. **Posso incorporar arquivos PDF usando o Aspose.Slides?**
-   - Sim, seguindo etapas semelhantes às utilizadas para incorporar documentos do Excel ou do Word.
-2. **Como lidar com apresentações grandes com muitos objetos OLE?**
-   - Otimize seu código para gerenciamento de memória e considere dividir a apresentação, se necessário.
-3. **Quais formatos de arquivo são suportados para incorporação de objetos OLE?**
-   - O Aspose.Slides suporta uma variedade de formatos de arquivo, incluindo Excel, Word, PDF e muito mais.
-4. **É possível editar documentos incorporados diretamente no PowerPoint?**
-   - Embora você possa interagir com o documento incorporado, a edição requer a abertura do formato de arquivo original.
-5. **Posso usar o Aspose.Slides para .NET sem uma licença?**
-   - Você pode experimentar com limitações; adquirir uma licença remove marcas d'água e desbloqueia a funcionalidade completa.
+**Posso incorporar arquivos PDF usando o Aspose.Slides?**  
+Sim, seguindo etapas semelhantes às utilizadas para incorporar documentos do Excel ou do Word.
+
+**Como lidar com apresentações grandes com muitos objetos OLE?**  
+Otimize seu código para gerenciamento de memória e considere dividir a apresentação, se necessário.
+
+**Quais formatos de arquivo são suportados para incorporação de objetos OLE?**  
+O Aspose.Slides suporta uma variedade de formatos de arquivo, incluindo Excel, Word, PDF e muito mais.
+
+**É possível editar documentos incorporados diretamente no PowerPoint?**  
+Embora você possa interagir com o documento incorporado, a edição requer a abertura do formato de arquivo original.
+
+**Posso usar o Aspose.Slides para .NET sem uma licença?**  
+Você pode experimentar com limitações; adquirir uma licença remove marcas d'água e desbloqueia a funcionalidade completa.

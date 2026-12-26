@@ -125,16 +125,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, wie Folienbearbeitung und er
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere PDFs in eine einzige PowerPoint-Präsentation importieren?**
-   - Ja, Sie können anrufen `add_from_pdf` mehrmals für verschiedene PDF-Dateien.
-2. **Welche Dateiformate werden von Aspose.Slides unterstützt?**
-   - Aspose.Slides unterstützt verschiedene Formate, darunter PPTX und PDF für Eingabe-/Ausgabevorgänge.
-3. **Ist für die Verwendung von Aspose.Slides Python eine kostenpflichtige Lizenz erforderlich?**
-   - Es ist eine kostenlose Testlizenz verfügbar, eine kostenpflichtige Version bietet jedoch mehr Funktionen und Support.
-4. **Wie kann ich Importfehler beheben?**
-   - Überprüfen Sie die Dateipfade, stellen Sie sicher, dass Ihre PDFs nicht passwortgeschützt sind, und überprüfen Sie, ob Aspose.Slides korrekt installiert ist.
-5. **Kann diese Funktion in andere Python-Bibliotheken oder -Anwendungen integriert werden?**
-   - Ja, Aspose.Slides kann mithilfe seiner umfassenden API problemlos in größere Arbeitsabläufe integriert werden.
+**Kann ich mehrere PDFs in eine einzige PowerPoint-Präsentation importieren?**  
+Ja, Sie können anrufen `add_from_pdf` mehrmals für verschiedene PDF-Dateien.
+
+**Welche Dateiformate werden von Aspose.Slides unterstützt?**  
+Aspose.Slides unterstützt verschiedene Formate, darunter PPTX und PDF für Eingabe-/Ausgabevorgänge.
+
+**Ist für die Verwendung von Aspose.Slides Python eine kostenpflichtige Lizenz erforderlich?**  
+Es ist eine kostenlose Testlizenz verfügbar, eine kostenpflichtige Version bietet jedoch mehr Funktionen und Support.
+
+**Wie kann ich Importfehler beheben?**  
+Überprüfen Sie die Dateipfade, stellen Sie sicher, dass Ihre PDFs nicht passwortgeschützt sind, und überprüfen Sie, ob Aspose.Slides korrekt installiert ist.
+
+**Kann diese Funktion in andere Python-Bibliotheken oder -Anwendungen integriert werden?**  
+Ja, Aspose.Slides kann mithilfe seiner umfassenden API problemlos in größere Arbeitsabläufe integriert werden.
 
 ## Ressourcen
 

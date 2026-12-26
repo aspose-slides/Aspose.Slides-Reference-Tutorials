@@ -137,20 +137,20 @@ Dengan mengikuti panduan ini, Anda telah berhasil menyesuaikan simpul SmartArt d
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah ukuran gambar peluru?**
-   - Sesuaikan `Stretch` mode untuk menyesuaikan ukuran yang berbeda atau mengubah ukuran gambar secara manual sebelum menambahkannya.
+**Bagaimana cara mengubah ukuran gambar peluru?**  
+Sesuaikan `Stretch` mode untuk menyesuaikan ukuran yang berbeda atau mengubah ukuran gambar secara manual sebelum menambahkannya.
 
-2. **Format file apa yang didukung untuk poin-poin khusus?**
-   - Format umum seperti JPEG, PNG, dan BMP didukung; pastikan kompatibilitas dengan mengonversi file sesuai kebutuhan.
+**Format file apa yang didukung untuk poin-poin khusus?**  
+Format umum seperti JPEG, PNG, dan BMP didukung; pastikan kompatibilitas dengan mengonversi file sesuai kebutuhan.
 
-3. **Dapatkah saya menerapkan kustomisasi ini ke semua node dalam grafik SmartArt?**
-   - Ya, ulangi terus `smart.AllNodes` dan menerapkan pengaturan serupa pada setiap node.
+**Dapatkah saya menerapkan kustomisasi ini ke semua node dalam grafik SmartArt?**  
+Ya, ulangi terus `smart.AllNodes` dan menerapkan pengaturan serupa pada setiap node.
 
-4. **Apa yang harus saya lakukan jika gambar saya tidak dapat dimuat?**
-   - Verifikasi apakah jalur berkas sudah benar dan pastikan gambar ada di lokasi tersebut.
+**Apa yang harus saya lakukan jika gambar saya tidak dapat dimuat?**  
+Verifikasi apakah jalur berkas sudah benar dan pastikan gambar ada di lokasi tersebut.
 
-5. **Bagaimana saya dapat menyesuaikan grafik SmartArt saya lebih lanjut?**
-   - Jelajahi properti lain dari `ISmartArt` Dan `ISmartArtNode` untuk menyesuaikan warna, gaya, dan banyak lagi.
+**Bagaimana saya dapat menyesuaikan grafik SmartArt saya lebih lanjut?**  
+Jelajahi properti lain dari `ISmartArt` Dan `ISmartArtNode` untuk menyesuaikan warna, gaya, dan banyak lagi.
 
 ## Sumber daya
 

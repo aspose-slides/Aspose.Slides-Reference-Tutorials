@@ -138,20 +138,20 @@ Artık, Aspose.Slides for .NET kullanarak PowerPoint sunumlarında grafik katego
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için bir .NET kütüphanesi.
+**Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için bir .NET kütüphanesi.
 
-2. **Birden fazla veri noktasının rengini aynı anda değiştirebilir miyim?**
-   - Evet, renk değişikliklerini bir döngü halinde uygulamak için veri noktaları arasında yineleme yapın.
+**Birden fazla veri noktasının rengini aynı anda değiştirebilir miyim?**  
+Evet, renk değişikliklerini bir döngü halinde uygulamak için veri noktaları arasında yineleme yapın.
 
-3. **Aspose.Slides'ı kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; ancak gelişmiş özellikler için lisans satın alınması gerekiyor.
+**Aspose.Slides'ı kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; ancak gelişmiş özellikler için lisans satın alınması gerekiyor.
 
-4. **Grafikleri değiştirirken istisnaları nasıl ele alırım?**
-   - Hataları zarif bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
+**Grafikleri değiştirirken istisnaları nasıl ele alırım?**  
+Hataları zarif bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
 
-5. **Bu özellik çevrimiçi sunumlarda kullanılabilir mi?**
-   - Evet, sunum dosyanız uygulama ortamınızda erişilebilir olduğu sürece.
+**Bu özellik çevrimiçi sunumlarda kullanılabilir mi?**  
+Evet, sunum dosyanız uygulama ortamınızda erişilebilir olduğu sürece.
 
 ## Kaynaklar
 

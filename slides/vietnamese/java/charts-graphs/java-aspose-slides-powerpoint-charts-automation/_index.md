@@ -141,16 +141,21 @@ Tối ưu hóa hiệu suất là điều tối quan trọng khi làm việc vớ
 Bạn đã học cách tạo và tùy chỉnh biểu đồ PowerPoint bằng Aspose.Slides for Java. Bằng cách thành thạo các kỹ thuật này, bạn có thể nâng cao đáng kể kỹ năng tự động hóa bản trình bày của mình. Các bước tiếp theo có thể bao gồm khám phá các loại biểu đồ khác hoặc tích hợp Aspose.Slides với các đường ống dữ liệu hiện có để cập nhật theo thời gian thực. Hãy thử xem!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Xin giấy phép tạm thời từ [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) và áp dụng nó vào mã của bạn.
-2. **Aspose.Slides có thể xử lý các loại biểu đồ khác không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ Đường, Biểu đồ Tròn, Biểu đồ Thanh, v.v.
-3. **Những vấn đề thường gặp khi thêm biểu đồ là gì?**
-   - Đảm bảo bạn đã thêm các phụ thuộc và đối tượng được khởi tạo chính xác trước khi thao tác.
-4. **Làm thế nào để cập nhật dữ liệu trong biểu đồ hiện có?**
-   - Truy cập chuỗi dữ liệu của biểu đồ và sửa đổi giá trị trực tiếp bằng API Aspose.Slides.
-5. **Có thể tích hợp Aspose.Slides với các thư viện Java khác không?**
-   - Có, có thể tích hợp liền mạch để tăng cường chức năng, chẳng hạn như thêm tính năng xử lý dữ liệu tùy chỉnh hoặc tính năng trực quan hóa.
+
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Xin giấy phép tạm thời từ [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) và áp dụng nó vào mã của bạn.
+
+**Aspose.Slides có thể xử lý các loại biểu đồ khác không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ Đường, Biểu đồ Tròn, Biểu đồ Thanh, v.v.
+
+**Những vấn đề thường gặp khi thêm biểu đồ là gì?**  
+Đảm bảo bạn đã thêm các phụ thuộc và đối tượng được khởi tạo chính xác trước khi thao tác.
+
+**Làm thế nào để cập nhật dữ liệu trong biểu đồ hiện có?**  
+Truy cập chuỗi dữ liệu của biểu đồ và sửa đổi giá trị trực tiếp bằng API Aspose.Slides.
+
+**Có thể tích hợp Aspose.Slides với các thư viện Java khác không?**  
+Có, có thể tích hợp liền mạch để tăng cường chức năng, chẳng hạn như thêm tính năng xử lý dữ liệu tùy chỉnh hoặc tính năng trực quan hóa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

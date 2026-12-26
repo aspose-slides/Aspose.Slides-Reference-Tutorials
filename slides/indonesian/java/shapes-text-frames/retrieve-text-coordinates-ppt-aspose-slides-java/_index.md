@@ -124,16 +124,20 @@ Mengambil koordinat bagian teks dengan Aspose.Slides untuk Java memungkinkan oto
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka untuk mengelola berkas PowerPoint secara terprogram, menawarkan berbagai fitur mulai dari membuat presentasi hingga mengekstrak data.
-2. **Bagaimana cara memulai dengan Aspose.Slides untuk Java?**
-   - Mulailah dengan mengintegrasikan perpustakaan ke dalam proyek Anda menggunakan Maven atau Gradle dan jelajahi [dokumentasi resmi](https://reference.aspose.com/slides/java/).
-3. **Bisakah fitur ini digunakan dalam proyek komersial?**
-   - Ya, dapat digunakan secara komersial dengan lisensi yang dibeli.
-4. **Apa saja masalah umum saat mengekstrak koordinat?**
-   - Kesalahan yang umum terjadi meliputi bentuk atau indeks paragraf yang salah dan penanganan bagian yang tidak memiliki koordinat yang ditentukan.
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas dan resmi terhadap tantangan apa pun yang Anda hadapi.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka untuk mengelola berkas PowerPoint secara terprogram, menawarkan berbagai fitur mulai dari membuat presentasi hingga mengekstrak data.
+
+**Bagaimana cara memulai dengan Aspose.Slides untuk Java?**  
+Mulailah dengan mengintegrasikan perpustakaan ke dalam proyek Anda menggunakan Maven atau Gradle dan jelajahi [dokumentasi resmi](https://reference.aspose.com/slides/java/).
+
+**Bisakah fitur ini digunakan dalam proyek komersial?**  
+Ya, dapat digunakan secara komersial dengan lisensi yang dibeli.
+
+**Apa saja masalah umum saat mengekstrak koordinat?**  
+Kesalahan yang umum terjadi meliputi bentuk atau indeks paragraf yang salah dan penanganan bagian yang tidak memiliki koordinat yang ditentukan.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas dan resmi terhadap tantangan apa pun yang Anda hadapi.
 
 ## Sumber daya
 

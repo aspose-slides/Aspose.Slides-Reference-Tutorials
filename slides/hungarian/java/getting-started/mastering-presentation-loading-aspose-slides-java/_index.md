@@ -141,20 +141,20 @@ Készen állsz, hogy kipróbáld magad? Kezdd el megvalósítani ezeket a lépé
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon kötegelt feldolgozást, és gondoskodjon az erőforrások haladéktalan megsemmisítéséről.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon kötegelt feldolgozást, és gondoskodjon az erőforrások haladéktalan megsemmisítéséről.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de próbaüzemben lesz elérhető korlátozásokkal.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de próbaüzemben lesz elérhető korlátozásokkal.
 
-3. **Milyen gyakori hibák fordulhatnak elő PPTX fájlok betöltésekor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy az Aspose.Slides támogatja a prezentációs formátumot.
+**Milyen gyakori hibák fordulhatnak elő PPTX fájlok betöltésekor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy az Aspose.Slides támogatja a prezentációs formátumot.
 
-4. **Hogyan frissíthetek az Aspose.Slides újabb verziójára?**
-   - Módosítsa a függőségi konfigurációt a Mavenben vagy a Gradle-ben a kívánt verziószámra.
+**Hogyan frissíthetek az Aspose.Slides újabb verziójára?**  
+Módosítsa a függőségi konfigurációt a Mavenben vagy a Gradle-ben a kívánt verziószámra.
 
-5. **Mi van, ha az alkalmazásom memóriaproblémák miatt összeomlik?**
-   - Megfelelő erőforrás-kezelési gyakorlatok alkalmazása, például objektumok eltávolítása és Java heap beállításainak optimalizálása.
+**Mi van, ha az alkalmazásom memóriaproblémák miatt összeomlik?**  
+Megfelelő erőforrás-kezelési gyakorlatok alkalmazása, például objektumok eltávolítása és Java heap beállításainak optimalizálása.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java-hoz](https://reference.aspose.com/slides/java/)

@@ -146,16 +146,21 @@ Bu tekniklerde ustalaşarak, Aspose.Slides Python kullanarak sunumlarınızın g
 - Web uygulamaları içerisinde sunum oluşturmayı otomatikleştirme gibi entegrasyon olanaklarını keşfedin.
 
 ## SSS Bölümü
-1. **Desteklenen özel yazı tipi dosya türleri nelerdir?**
-   - Aspose.Slides, TrueType (.ttf) ve OpenType (.otf) yazı tiplerini de destekler.
-2. **Sunumda yazı tiplerinin düzgün görüntülenmemesiyle ilgili sorunları nasıl çözebilirim?**
-   - Yazı tipi dosyalarının erişilebilir ve uyumlu olduğundan emin olun; doğru yol özelliklerini kontrol edin.
-3. **Bu yöntemi kullanarak birden fazla sunuma aynı anda özel yazı tipleri uygulayabilir miyim?**
-   - Evet, belirttiğiniz dizin içerisindeki sunum dosyaları koleksiyonunda yineleme yapın.
-4. **Aspose.Slides'ta font lisanslarını yönetmenin en iyi yolu nedir?**
-   - Lisansınızı düzenli olarak inceleyin ve gerektiğinde yenileyin; ayrıntılar için Aspose'un lisans belgelerine bakın.
-5. **Çok sayıda özel yazı tipiyle çalışırken performansı nasıl optimize edebilirim?**
-   - Verimliliği artırmak için eş zamanlı yüklenen yazı tiplerinin sayısını sınırlayın ve kullanımdan sonra önbellekleri temizleyin.
+
+**Desteklenen özel yazı tipi dosya türleri nelerdir?**  
+Aspose.Slides, TrueType (.ttf) ve OpenType (.otf) yazı tiplerini de destekler.
+
+**Sunumda yazı tiplerinin düzgün görüntülenmemesiyle ilgili sorunları nasıl çözebilirim?**  
+Yazı tipi dosyalarının erişilebilir ve uyumlu olduğundan emin olun; doğru yol özelliklerini kontrol edin.
+
+**Bu yöntemi kullanarak birden fazla sunuma aynı anda özel yazı tipleri uygulayabilir miyim?**  
+Evet, belirttiğiniz dizin içerisindeki sunum dosyaları koleksiyonunda yineleme yapın.
+
+**Aspose.Slides'ta font lisanslarını yönetmenin en iyi yolu nedir?**  
+Lisansınızı düzenli olarak inceleyin ve gerektiğinde yenileyin; ayrıntılar için Aspose'un lisans belgelerine bakın.
+
+**Çok sayıda özel yazı tipiyle çalışırken performansı nasıl optimize edebilirim?**  
+Verimliliği artırmak için eş zamanlı yüklenen yazı tiplerinin sayısını sınırlayın ve kullanımdan sonra önbellekleri temizleyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -175,20 +175,20 @@ Prêt à passer au niveau supérieur en matière de présentation ? Essayez d'i
 
 ## Section FAQ
 
-1. **Comment choisir le bon type de transition de diapositives ?**
-   - Tenez compte du contexte de votre présentation et sélectionnez une transition qui complète le style de votre contenu.
+**Comment choisir le bon type de transition de diapositives ?**  
+Tenez compte du contexte de votre présentation et sélectionnez une transition qui complète le style de votre contenu.
 
-2. **Puis-je appliquer plusieurs transitions à une diapositive ?**
-   - Oui, vous pouvez configurer plusieurs transitions pour différents effets au sein d’une même présentation.
+**Puis-je appliquer plusieurs transitions à une diapositive ?**  
+Oui, vous pouvez configurer plusieurs transitions pour différents effets au sein d’une même présentation.
 
-3. **Que faire si le chemin de mon fichier de présentation est incorrect ?**
-   - Assurez-vous que les chemins sont correctement spécifiés et que les fichiers sont accessibles depuis le répertoire de travail de votre script.
+**Que faire si le chemin de mon fichier de présentation est incorrect ?**  
+Assurez-vous que les chemins sont correctement spécifiés et que les fichiers sont accessibles depuis le répertoire de travail de votre script.
 
-4. **Comment gérer de grandes présentations avec de nombreuses diapositives ?**
-   - Utilisez des techniques de traitement par lots pour gérer efficacement les ressources lorsque vous traitez des fichiers plus volumineux.
+**Comment gérer de grandes présentations avec de nombreuses diapositives ?**  
+Utilisez des techniques de traitement par lots pour gérer efficacement les ressources lorsque vous traitez des fichiers plus volumineux.
 
-5. **Existe-t-il des limitations sur les types de transition dans Aspose.Slides ?**
-   - Aspose.Slides prend en charge une large gamme de transitions, mais la compatibilité peut varier en fonction des versions de PowerPoint.
+**Existe-t-il des limitations sur les types de transition dans Aspose.Slides ?**  
+Aspose.Slides prend en charge une large gamme de transitions, mais la compatibilité peut varier en fonction des versions de PowerPoint.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

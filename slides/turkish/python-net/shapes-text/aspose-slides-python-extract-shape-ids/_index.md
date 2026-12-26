@@ -139,16 +139,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri kendi projelerinizde uygu
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint dosyalarından programlı olarak bilgi oluşturmayı, düzenlemeyi ve çıkarmayı sağlayan bir kütüphane.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-3. **Tüm slaytlardan şekil kimliklerini aynı anda çıkarabilir miyim?**
-   - Evet, tekrarla `presentation.slides` Her slayta ve şekillerine erişmek için.
-4. **Şekillere erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolunun doğru olduğundan, izinlerin ayarlandığından ve bağımlılıkların yüklendiğinden emin olun.
-5. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Ziyaret etmek [bu sayfa](https://purchase.aspose.com/buy) Geçici lisans satın almak veya talep etmek.
+**Python için Aspose.Slides nedir?**  
+PowerPoint dosyalarından programlı olarak bilgi oluşturmayı, düzenlemeyi ve çıkarmayı sağlayan bir kütüphane.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Tüm slaytlardan şekil kimliklerini aynı anda çıkarabilir miyim?**  
+Evet, tekrarla `presentation.slides` Her slayta ve şekillerine erişmek için.
+
+**Şekillere erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolunun doğru olduğundan, izinlerin ayarlandığından ve bağımlılıkların yüklendiğinden emin olun.
+
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Ziyaret etmek [bu sayfa](https://purchase.aspose.com/buy) Geçici lisans satın almak veya talep etmek.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

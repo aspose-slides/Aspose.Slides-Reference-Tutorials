@@ -139,16 +139,20 @@ Siap untuk mencobanya sendiri? Terapkan langkah-langkah ini dan lihat bagaimana 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengekspor presentasi tanpa data OLE menggunakan Aspose.Slides Python?**
-   - Ya, Anda dapat mengaturnya `include_ole_data` ke Salah jika objek OLE tidak diperlukan dalam PDF.
-2. **Apakah ada batasan ukuran file PowerPoint yang dapat saya proses?**
-   - Tidak ada batasan khusus, tetapi file yang lebih besar mungkin memerlukan lebih banyak memori dan waktu pemrosesan.
-3. **Bagaimana cara menangani presentasi dengan beberapa objek yang tertanam?**
-   - Prosedur yang sama berlaku; pastikan semua data OLE disertakan dalam opsi ekspor Anda.
-4. **Bisakah metode ini digunakan untuk mengonversi presentasi ke format selain PDF?**
-   - Aspose.Slides mendukung berbagai format, meskipun metode spesifiknya mungkin berbeda-beda.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang penanganan elemen presentasi yang rumit?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
+**Bisakah saya mengekspor presentasi tanpa data OLE menggunakan Aspose.Slides Python?**  
+Ya, Anda dapat mengaturnya `include_ole_data` ke Salah jika objek OLE tidak diperlukan dalam PDF.
+
+**Apakah ada batasan ukuran file PowerPoint yang dapat saya proses?**  
+Tidak ada batasan khusus, tetapi file yang lebih besar mungkin memerlukan lebih banyak memori dan waktu pemrosesan.
+
+**Bagaimana cara menangani presentasi dengan beberapa objek yang tertanam?**  
+Prosedur yang sama berlaku; pastikan semua data OLE disertakan dalam opsi ekspor Anda.
+
+**Bisakah metode ini digunakan untuk mengonversi presentasi ke format selain PDF?**  
+Aspose.Slides mendukung berbagai format, meskipun metode spesifiknya mungkin berbeda-beda.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang penanganan elemen presentasi yang rumit?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

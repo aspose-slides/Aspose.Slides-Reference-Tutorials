@@ -132,16 +132,21 @@ Ya domina la eliminación de diapositivas mediante su referencia con Aspose.Slid
 ¿Listo para automatizar la edición de diapositivas? ¡Pruébalo y descubre la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar presentaciones con muchas diapositivas de manera eficiente?**
-   - Utilice técnicas de procesamiento por lotes y optimice el uso de la memoria eliminando objetos rápidamente.
-2. **¿Puede Aspose.Slides manejar diferentes formatos de PowerPoint?**
-   - Sí, admite formatos PPT, PPTX y ODP, entre otros.
-3. **¿Qué debo hacer si tengo problemas de licencia?**
-   - Asegúrese de que la ruta del archivo de licencia sea correcta y de que haya inicializado la licencia correctamente en su código.
-4. **¿Existe un límite en la cantidad de diapositivas que puedo eliminar a la vez?**
-   - No hay un límite explícito, pero considere las implicaciones de rendimiento para presentaciones muy grandes.
-5. **¿Cómo puedo solucionar errores de eliminación de diapositivas?**
-   - Verifique los índices de las diapositivas y asegúrese de que estén dentro de rangos válidos; confirme que la presentación esté cargada correctamente.
+
+**¿Cómo puedo manejar presentaciones con muchas diapositivas de manera eficiente?**  
+Utilice técnicas de procesamiento por lotes y optimice el uso de la memoria eliminando objetos rápidamente.
+
+**¿Puede Aspose.Slides manejar diferentes formatos de PowerPoint?**  
+Sí, admite formatos PPT, PPTX y ODP, entre otros.
+
+**¿Qué debo hacer si tengo problemas de licencia?**  
+Asegúrese de que la ruta del archivo de licencia sea correcta y de que haya inicializado la licencia correctamente en su código.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo eliminar a la vez?**  
+No hay un límite explícito, pero considere las implicaciones de rendimiento para presentaciones muy grandes.
+
+**¿Cómo puedo solucionar errores de eliminación de diapositivas?**  
+Verifique los índices de las diapositivas y asegúrese de que estén dentro de rangos válidos; confirme que la presentación esté cargada correctamente.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

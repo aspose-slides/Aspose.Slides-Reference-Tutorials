@@ -155,16 +155,20 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Wypróbuj je już dz
 
 ## Sekcja FAQ
 
-1. **Czy mogę użyć dowolnego formatu obrazu jako tła slajdów?**
-   - Tak, ale należy zadbać o zgodność z formatami obsługiwanymi przez program PowerPoint.
-2. **Jak zastosować tło do wielu slajdów?**
-   - Przeglądaj wybrane slajdy i indywidualnie ustawiaj tło.
-3. **Jakie są najczęstsze błędy przy ustawianiu obrazu jako tła?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieobsługiwane formaty obrazów.
-4. **Czy mogę używać Aspose.Slides do przetwarzania wsadowego?**
-   - Oczywiście! Obsługuje operacje wsadowe, aby usprawnić przepływy pracy.
-5. **Czy istnieje możliwość podglądu zmian przed zapisaniem prezentacji?**
-   - Choć bezpośredni podgląd nie jest dostępny, testowanie z wykorzystaniem przykładowych plików może pomóc w wizualizacji wyników.
+**Czy mogę użyć dowolnego formatu obrazu jako tła slajdów?**  
+Tak, ale należy zadbać o zgodność z formatami obsługiwanymi przez program PowerPoint.
+
+**Jak zastosować tło do wielu slajdów?**  
+Przeglądaj wybrane slajdy i indywidualnie ustawiaj tło.
+
+**Jakie są najczęstsze błędy przy ustawianiu obrazu jako tła?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieobsługiwane formaty obrazów.
+
+**Czy mogę używać Aspose.Slides do przetwarzania wsadowego?**  
+Oczywiście! Obsługuje operacje wsadowe, aby usprawnić przepływy pracy.
+
+**Czy istnieje możliwość podglądu zmian przed zapisaniem prezentacji?**  
+Choć bezpośredni podgląd nie jest dostępny, testowanie z wykorzystaniem przykładowych plików może pomóc w wizualizacji wyników.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

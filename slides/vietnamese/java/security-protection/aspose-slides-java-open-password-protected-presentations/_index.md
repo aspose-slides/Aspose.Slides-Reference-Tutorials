@@ -134,16 +134,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý mật khẩu không đúng như thế nào?**
-   - Đảm bảo mật khẩu đúng và thử lại. Cân nhắc thêm xử lý lỗi cho lỗi xác thực.
-2. **Aspose.Slides có thể xử lý các định dạng tệp khác không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF, v.v.
-3. **Có sự khác biệt về hiệu suất giữa các bài thuyết trình lớn không?**
-   - Hiệu suất có thể thay đổi; hãy cân nhắc việc tối ưu hóa mã của bạn như đã thảo luận trong phần hiệu suất.
-4. **Một số vấn đề phổ biến khi mở các tệp được bảo vệ là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn hoặc mật khẩu không đúng. Hãy xác minh những điều này trước khi khắc phục sự cố thêm.
-5. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
+**Tôi phải xử lý mật khẩu không đúng như thế nào?**  
+Đảm bảo mật khẩu đúng và thử lại. Cân nhắc thêm xử lý lỗi cho lỗi xác thực.
+
+**Aspose.Slides có thể xử lý các định dạng tệp khác không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF, v.v.
+
+**Có sự khác biệt về hiệu suất giữa các bài thuyết trình lớn không?**  
+Hiệu suất có thể thay đổi; hãy cân nhắc việc tối ưu hóa mã của bạn như đã thảo luận trong phần hiệu suất.
+
+**Một số vấn đề phổ biến khi mở các tệp được bảo vệ là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn hoặc mật khẩu không đúng. Hãy xác minh những điều này trước khi khắc phục sự cố thêm.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

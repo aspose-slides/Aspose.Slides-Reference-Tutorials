@@ -137,16 +137,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de kleurstijl van SmartArt
 De volgende stappen omvatten het verkennen van andere functies van Aspose.Slides, zoals het toevoegen van animaties of het manipuleren van dia-overgangen. Implementeer deze oplossing in uw volgende project om de voordelen zelf te ervaren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Python?** 
-   Het is een bibliotheek waarmee u PowerPoint-bestanden programmatisch kunt manipuleren.
-2. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   Ja, u kunt beginnen met een gratis proefperiode om de functies te ontdekken.
-3. **Hoe verander ik de kleurstijl van meerdere dia's?**
-   Blader door elke dia en pas de wijzigingen toe zoals gedemonstreerd in deze tutorial.
-4. **Wat als mijn SmartArt-vorm geen `COLORED_FILL_ACCENT1` set?**
-   Het script controleert de huidige kleurstijl voordat er wijzigingen worden doorgevoerd.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**
-   Bezoek de [officiële documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is Aspose.Slides voor Python?**  
+Het is een bibliotheek waarmee u PowerPoint-bestanden programmatisch kunt manipuleren.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te ontdekken.
+
+**Hoe verander ik de kleurstijl van meerdere dia's?**  
+Blader door elke dia en pas de wijzigingen toe zoals gedemonstreerd in deze tutorial.
+
+**Wat als mijn SmartArt-vorm geen `COLORED_FILL_ACCENT1` set?**  
+Het script controleert de huidige kleurstijl voordat er wijzigingen worden doorgevoerd.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** Ontdek diepgaande details op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).

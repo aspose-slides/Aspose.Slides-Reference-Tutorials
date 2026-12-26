@@ -125,16 +125,21 @@ Bạn đã học cách lấy và hiển thị màu sắc hai tông màu hiệu q
 - Hãy cân nhắc việc tự động tạo bản trình bày cho các báo cáo hoặc cập nhật thường xuyên.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides?**
-   - Cài đặt thông qua pip và khám phá [tài liệu](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện.
-2. **Tôi có thể sử dụng hiệu ứng hai tông màu trên tất cả các loại slide không?**
-   - Hiệu ứng hai tông màu có thể áp dụng cho các trang chiếu có hình ảnh nền được thiết lập theo định dạng tô hình ảnh.
-3. **Nếu bài thuyết trình của tôi không hiển thị màu sắc chính xác thì sao?**
-   - Đảm bảo tệp thuyết trình của bạn được định dạng đúng và hỗ trợ các tính năng cần thiết.
-4. **Làm thế nào để gia hạn giấy phép dùng thử miễn phí?**
-   - Hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để sử dụng lâu dài.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ và tư vấn chuyên môn.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides?**  
+Cài đặt thông qua pip và khám phá [tài liệu](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện.
+
+**Tôi có thể sử dụng hiệu ứng hai tông màu trên tất cả các loại slide không?**  
+Hiệu ứng hai tông màu có thể áp dụng cho các trang chiếu có hình ảnh nền được thiết lập theo định dạng tô hình ảnh.
+
+**Nếu bài thuyết trình của tôi không hiển thị màu sắc chính xác thì sao?**  
+Đảm bảo tệp thuyết trình của bạn được định dạng đúng và hỗ trợ các tính năng cần thiết.
+
+**Làm thế nào để gia hạn giấy phép dùng thử miễn phí?**  
+Hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để sử dụng lâu dài.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ và tư vấn chuyên môn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -116,16 +116,21 @@ Seguendo questa guida, hai imparato come impostare programmaticamente un interva
 Pronti a iniziare l'implementazione? Provate la soluzione oggi stesso e semplificate gli aggiornamenti delle vostre presentazioni!
 
 ## Sezione FAQ
-1. **Cosa succede se il mio grafico non è nella prima diapositiva?**
-   - Regola l'indice della diapositiva in `presentation.Slides[index]` di conseguenza.
-2. **Posso impostare intervalli per più grafici contemporaneamente?**
-   - Sì, itera su ogni oggetto del grafico e applica `SetRange`.
-3. **Come gestire grandi set di dati in Aspose.Slides?**
-   - Suddividi i dati in blocchi più piccoli oppure ottimizza la logica di elaborazione.
-4. **È possibile connettere Excel direttamente con Aspose.Slides?**
-   - Attualmente è necessario impostare manualmente l'intervallo come mostrato sopra.
-5. **Quali sono alcuni problemi comuni quando si impostano gli intervalli di dati di un grafico?**
-   - Tra i problemi più comuni rientrano la sintassi errata degli intervalli e l'identificazione errata degli indici delle diapositive.
+
+**Cosa succede se il mio grafico non è nella prima diapositiva?**  
+Regola l'indice della diapositiva in `presentation.Slides[index]` di conseguenza.
+
+**Posso impostare intervalli per più grafici contemporaneamente?**  
+Sì, itera su ogni oggetto del grafico e applica `SetRange`.
+
+**Come gestire grandi set di dati in Aspose.Slides?**  
+Suddividi i dati in blocchi più piccoli oppure ottimizza la logica di elaborazione.
+
+**È possibile connettere Excel direttamente con Aspose.Slides?**  
+Attualmente è necessario impostare manualmente l'intervallo come mostrato sopra.
+
+**Quali sono alcuni problemi comuni quando si impostano gli intervalli di dati di un grafico?**  
+Tra i problemi più comuni rientrano la sintassi errata degli intervalli e l'identificazione errata degli indici delle diapositive.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -119,20 +119,20 @@ Bây giờ bạn đã có kỹ năng xử lý bảo vệ ghi trong tệp PowerPo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu tệp PowerPoint của tôi vẫn hiển thị trạng thái được bảo vệ chống ghi sau khi xóa thì sao?**
-   - Đảm bảo bạn có giấy phép hợp lệ và không áp dụng thêm lớp bảo vệ nào.
-   
-2. **Tôi có thể sử dụng Aspose.Slides cho Python trên nhiều nền tảng không?**
-   - Có, nó tương thích đa nền tảng với Windows, macOS và Linux.
+**Nếu tệp PowerPoint của tôi vẫn hiển thị trạng thái được bảo vệ chống ghi sau khi xóa thì sao?**  
+Đảm bảo bạn có giấy phép hợp lệ và không áp dụng thêm lớp bảo vệ nào.
 
-3. **Làm thế nào để xử lý các bài thuyết trình lớn mà không gặp vấn đề về hiệu suất?**
-   - Tối ưu hóa mã của bạn và cân nhắc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn.
+**Tôi có thể sử dụng Aspose.Slides cho Python trên nhiều nền tảng không?**  
+Có, nó tương thích đa nền tảng với Windows, macOS và Linux.
 
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides Python ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và mẫu chi tiết.
+**Làm thế nào để xử lý các bài thuyết trình lớn mà không gặp vấn đề về hiệu suất?**  
+Tối ưu hóa mã của bạn và cân nhắc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn.
 
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình cài đặt?**
-   - Kiểm tra tính tương thích của phiên bản Python và đảm bảo mọi phụ thuộc đều được cài đặt đúng cách.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides Python ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và mẫu chi tiết.
+
+**Tôi phải làm gì nếu gặp lỗi trong quá trình cài đặt?**  
+Kiểm tra tính tương thích của phiên bản Python và đảm bảo mọi phụ thuộc đều được cài đặt đúng cách.
 
 ## Tài nguyên
 

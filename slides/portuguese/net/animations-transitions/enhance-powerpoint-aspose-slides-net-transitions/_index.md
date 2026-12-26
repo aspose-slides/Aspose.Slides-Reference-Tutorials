@@ -165,20 +165,20 @@ Pronto para aprimorar suas apresentações? Experimente implementar essas transi
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides .NET?**
-   - É uma biblioteca que permite aos desenvolvedores criar, editar e converter apresentações do PowerPoint em aplicativos .NET.
+**Para que é usado o Aspose.Slides .NET?**  
+É uma biblioteca que permite aos desenvolvedores criar, editar e converter apresentações do PowerPoint em aplicativos .NET.
 
-2. **Como posso instalar o Aspose.Slides .NET?**
-   - Você pode adicioná-lo por meio do .NET CLI ou do Gerenciador de Pacotes NuGet, conforme mostrado acima.
+**Como posso instalar o Aspose.Slides .NET?**  
+Você pode adicioná-lo por meio do .NET CLI ou do Gerenciador de Pacotes NuGet, conforme mostrado acima.
 
-3. **Posso aplicar transições a todos os slides de uma só vez?**
-   - Sim, você pode percorrer todos os slides e aplicar as transições desejadas programaticamente.
+**Posso aplicar transições a todos os slides de uma só vez?**  
+Sim, você pode percorrer todos os slides e aplicar as transições desejadas programaticamente.
 
-4. **Quais são alguns problemas comuns com transições de slides?**
-   - Problemas comuns incluem caminhos de arquivo incorretos, falta de permissões de gravação ou tipos de transição incompatíveis para determinados slides.
+**Quais são alguns problemas comuns com transições de slides?**  
+Problemas comuns incluem caminhos de arquivo incorretos, falta de permissões de gravação ou tipos de transição incompatíveis para determinados slides.
 
-5. **Como obtenho uma licença de teste gratuita do Aspose.Slides?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como obtenho uma licença de teste gratuita do Aspose.Slides?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

@@ -140,20 +140,20 @@ Következő lépések? Érdemes lehet más SmartArt-manipulációkat is kiprób�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy könyvtár, amellyel programozottan hozhat létre és kezelhet PowerPoint fájlokat .NET alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy könyvtár, amellyel programozottan hozhat létre és kezelhet PowerPoint fájlokat .NET alkalmazásokban.
 
-2. **Vissza tudom fordítani bármelyik SmartArt elrendezéstípus állapotát?**
-   - Igen, amennyiben a választott elrendezés támogatja az irányváltást.
+**Vissza tudom fordítani bármelyik SmartArt elrendezéstípus állapotát?**  
+Igen, amennyiben a választott elrendezés támogatja az irányváltást.
 
-3. **Hogyan oldhatom meg az Aspose.Slides problémáit?**
-   - Megoldásokért és támogatásért tekintse meg a hivatalos dokumentációt vagy fórumokat.
+**Hogyan oldhatom meg az Aspose.Slides problémáit?**  
+Megoldásokért és támogatásért tekintse meg a hivatalos dokumentációt vagy fórumokat.
 
-4. **Van-e korlátja a SmartArt-ábrák diánkénti számának?**
-   - Nem konkrétan, de a teljesítmény a tartalom összetettségétől függően változhat.
+**Van-e korlátja a SmartArt-ábrák diánkénti számának?**  
+Nem konkrétan, de a teljesítmény a tartalom összetettségétől függően változhat.
 
-5. **Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Slides funkcióiról?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) és kísérletezzenek mintaprojektekkel.
+**Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Slides funkcióiról?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) és kísérletezzenek mintaprojektekkel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

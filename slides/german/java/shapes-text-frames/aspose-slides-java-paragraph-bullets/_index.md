@@ -156,16 +156,21 @@ Die Implementierung von Absatzaufzählungen mit Aspose.Slides in Java ist ein un
 Bereit, Ihre Präsentationen auf das nächste Level zu heben? Probieren Sie diese Funktionen noch heute aus und überzeugen Sie sich selbst!
 
 ## FAQ-Bereich
-1. **Wie passe ich Aufzählungszeichen in Aspose.Slides weiter an?**
-   - Sie können Aufzählungszeichen, Farben und Größen mit den verfügbaren Methoden in der ParagraphFormat-Klasse ändern.
-2. **Kann ich nummerierte Aufzählungszeichen für Unterlisten verwenden?**
-   - Ja, Sie können verschachtelte nummerierte Listen erstellen, indem Sie zusätzliche Absätze mit unterschiedlichen Stilen oder Einzugsebenen hinzufügen.
-3. **Was passiert, wenn die Leistung meiner Präsentation mit der Zeit nachlässt?**
-   - Entsorgen Sie Präsentationsobjekte regelmäßig und halten Sie Ihre Aspose.Slides-Bibliothek für eine optimale Leistung auf dem neuesten Stand.
-4. **Gibt es Beschränkungen hinsichtlich der Anzahl der Folien, die ich erstellen kann?**
-   - Obwohl Aspose.Slides eine große Anzahl von Folien unterstützt, sollten Sie bei der Arbeit mit umfangreichen Präsentationen immer die Systemspeicherbeschränkungen berücksichtigen.
-5. **Wie gehe ich mit Lizenzierungsproblemen um?**
-   - Für einen temporären Zugriff während der Evaluierung fordern Sie bitte eine temporäre Lizenz auf der Aspose-Website an. Für die langfristige Nutzung stehen Kaufoptionen zur Verfügung.
+
+**Wie passe ich Aufzählungszeichen in Aspose.Slides weiter an?**  
+Sie können Aufzählungszeichen, Farben und Größen mit den verfügbaren Methoden in der ParagraphFormat-Klasse ändern.
+
+**Kann ich nummerierte Aufzählungszeichen für Unterlisten verwenden?**  
+Ja, Sie können verschachtelte nummerierte Listen erstellen, indem Sie zusätzliche Absätze mit unterschiedlichen Stilen oder Einzugsebenen hinzufügen.
+
+**Was passiert, wenn die Leistung meiner Präsentation mit der Zeit nachlässt?**  
+Entsorgen Sie Präsentationsobjekte regelmäßig und halten Sie Ihre Aspose.Slides-Bibliothek für eine optimale Leistung auf dem neuesten Stand.
+
+**Gibt es Beschränkungen hinsichtlich der Anzahl der Folien, die ich erstellen kann?**  
+Obwohl Aspose.Slides eine große Anzahl von Folien unterstützt, sollten Sie bei der Arbeit mit umfangreichen Präsentationen immer die Systemspeicherbeschränkungen berücksichtigen.
+
+**Wie gehe ich mit Lizenzierungsproblemen um?**  
+Für einen temporären Zugriff während der Evaluierung fordern Sie bitte eine temporäre Lizenz auf der Aspose-Website an. Für die langfristige Nutzung stehen Kaufoptionen zur Verfügung.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

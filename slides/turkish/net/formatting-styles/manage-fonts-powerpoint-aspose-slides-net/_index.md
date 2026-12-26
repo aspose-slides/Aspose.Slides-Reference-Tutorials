@@ -132,16 +132,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri projelerinizde uygul
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı Linux'a nasıl yüklerim?**
-   - .NET CLI'yi şu şekilde kullanın: `dotnet add package Aspose.Slides` veya tercih ettiğiniz paket yöneticisini kullanabilirsiniz.
-2. **Aspose.Slides kullanarak PDF'lerdeki yazı tiplerini yönetebilir miyim?**
-   - Evet, Aspose PDF font yönetimi için özel bir kütüphane de sunuyor.
-3. **Alınan font dizisinde bir font listelenmemişse ne olur?**
-   - Tüm slaytların yüklendiğinden emin olun ve farklı yazı tipleri kullanabilecek gömülü resim veya grafikler olup olmadığını kontrol edin.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Her seferinde bir slaydı işleyin ve artık ihtiyaç duyulmayan nesneleri hemen atın.
-5. **Birden fazla dosyada yazı tipi güncellemelerini otomatikleştirmenin bir yolu var mı?**
-   - Değişiklikleri sunum kitaplığınızda tutarlı bir şekilde uygulamak için toplu işlem betiklerini kullanın.
+**Aspose.Slides'ı Linux'a nasıl yüklerim?**  
+.NET CLI'yi şu şekilde kullanın: `dotnet add package Aspose.Slides` veya tercih ettiğiniz paket yöneticisini kullanabilirsiniz.
+
+**Aspose.Slides kullanarak PDF'lerdeki yazı tiplerini yönetebilir miyim?**  
+Evet, Aspose PDF font yönetimi için özel bir kütüphane de sunuyor.
+
+**Alınan font dizisinde bir font listelenmemişse ne olur?**  
+Tüm slaytların yüklendiğinden emin olun ve farklı yazı tipleri kullanabilecek gömülü resim veya grafikler olup olmadığını kontrol edin.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Her seferinde bir slaydı işleyin ve artık ihtiyaç duyulmayan nesneleri hemen atın.
+
+**Birden fazla dosyada yazı tipi güncellemelerini otomatikleştirmenin bir yolu var mı?**  
+Değişiklikleri sunum kitaplığınızda tutarlı bir şekilde uygulamak için toplu işlem betiklerini kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

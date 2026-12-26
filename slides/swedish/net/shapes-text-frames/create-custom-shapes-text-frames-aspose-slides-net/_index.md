@@ -130,8 +130,9 @@ Du har nu lärt dig hur man skapar former och lägger till textramar med Aspose.
 För att utforska Aspose.Slides möjligheter ytterligare, överväg att fördjupa dig i dess omfattande dokumentation eller experimentera med andra funktioner som bildövergångar och animationer.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides för .NET i kommersiella projekt?**
-   - Ja, men du behöver en giltig licens för kommersiellt bruk.
-   
-2. **Hur sparar jag presentationen efter att jag har gjort ändringar?**
-   - Använd `presentation.Save("filnamn.pptx\
+
+**Kan jag använda Aspose.Slides för .NET i kommersiella projekt?**  
+Ja, men du behöver en giltig licens för kommersiellt bruk.
+
+**Hur sparar jag presentationen efter att jag har gjort ändringar?**  
+Använd `presentation.Save("filnamn.pptx\

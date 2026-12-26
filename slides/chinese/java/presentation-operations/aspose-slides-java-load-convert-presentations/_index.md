@@ -127,20 +127,20 @@ opts.setSaveMetafilesAsPng(true);
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Slides 处理大型演示文稿？**
-   - 使用节省内存的技术，例如批处理文件和及时处理对象。
+**如何使用 Aspose.Slides 处理大型演示文稿？**  
+使用节省内存的技术，例如批处理文件和及时处理对象。
 
-2. **我可以使用 Aspose.Slides Java 将演示文稿保存为 XPS 以外的格式吗？**
-   - 是的，Aspose.Slides 支持多种输出格式，包括 PDF、图像等。
+**我可以使用 Aspose.Slides Java 将演示文稿保存为 XPS 以外的格式吗？**  
+是的，Aspose.Slides 支持多种输出格式，包括 PDF、图像等。
 
-3. **如果在演示文稿加载过程中遇到错误怎么办？**
-   - 确保文件路径正确并检查是否有足够的权限来访问该文件。
+**如果在演示文稿加载过程中遇到错误怎么办？**  
+确保文件路径正确并检查是否有足够的权限来访问该文件。
 
-4. **有没有办法在转换幻灯片之前对其进行修改？**
-   - 当然！您可以使用各种 Aspose.Slides 方法编辑演示文稿。
+**有没有办法在转换幻灯片之前对其进行修改？**  
+当然！您可以使用各种 Aspose.Slides 方法编辑演示文稿。
 
-5. **如何获得完整功能访问的临时许可证？**
-   - 通过以下方式请求 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
+**如何获得完整功能访问的临时许可证？**  
+通过以下方式请求 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
 
 ## 资源
 - **文档**： [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)

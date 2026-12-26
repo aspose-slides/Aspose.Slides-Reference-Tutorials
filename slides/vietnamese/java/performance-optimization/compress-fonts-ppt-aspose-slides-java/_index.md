@@ -138,20 +138,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nén phông c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc nén phông chữ nhúng là gì?**
-   Giảm kích thước tệp nhưng vẫn duy trì chất lượng trình bày.
+**Mục đích của việc nén phông chữ nhúng là gì?**  
+Giảm kích thước tệp nhưng vẫn duy trì chất lượng trình bày.
 
-2. **Tôi có thể sử dụng phương pháp này với các tệp không phải PPTX không?**
-   Hướng dẫn này tập trung vào các tệp PPTX, nhưng Aspose.Slides cũng hỗ trợ các định dạng khác.
+**Tôi có thể sử dụng phương pháp này với các tệp không phải PPTX không?**  
+Hướng dẫn này tập trung vào các tệp PPTX, nhưng Aspose.Slides cũng hỗ trợ các định dạng khác.
 
-3. **Nén phông chữ ảnh hưởng đến khả năng đọc văn bản như thế nào?**
-   Nó vẫn giữ nguyên giao diện trực quan; chỉ có kích thước tệp là giảm đi.
+**Nén phông chữ ảnh hưởng đến khả năng đọc văn bản như thế nào?**  
+Nó vẫn giữ nguyên giao diện trực quan; chỉ có kích thước tệp là giảm đi.
 
-4. **Điều gì xảy ra nếu tôi gặp lỗi trong quá trình nén?**
-   Kiểm tra đường dẫn và quyền, đồng thời xử lý các ngoại lệ trong mã của bạn.
+**Điều gì xảy ra nếu tôi gặp lỗi trong quá trình nén?**  
+Kiểm tra đường dẫn và quyền, đồng thời xử lý các ngoại lệ trong mã của bạn.
 
-5. **Aspose.Slides có miễn phí sử dụng cho mục đích thương mại không?**
-   Có phiên bản dùng thử nhưng cần phải mua giấy phép để sử dụng cho mục đích thương mại.
+**Aspose.Slides có miễn phí sử dụng cho mục đích thương mại không?**  
+Có phiên bản dùng thử nhưng cần phải mua giấy phép để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

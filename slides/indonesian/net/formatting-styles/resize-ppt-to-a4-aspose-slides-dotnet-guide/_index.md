@@ -164,17 +164,18 @@ Untuk mengoptimalkan kinerja saat menggunakan Aspose.Slides, pertimbangkan kiat-
 Dalam panduan ini, Anda telah mempelajari cara mengubah ukuran presentasi PowerPoint ke format A4 menggunakan Aspose.Slides untuk .NET. Otomatisasi ini tidak hanya menghemat waktu tetapi juga memastikan ketepatan dalam pemformatan dokumen. Jika Anda ingin lebih jauh mengeksplorasi kemampuan Aspose.Slides atau mengintegrasikannya dengan sistem lain, pertimbangkan untuk memeriksa [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani orientasi slide yang berbeda?**
-   - Sesuaikan dimensi awal dengan menangkap logika untuk memperhitungkan perbedaan orientasi.
 
-2. **Bisakah saya mengubah ukuran presentasi dalam mode batch?**
-   - Ya, ulangi beberapa file dalam satu direktori dan terapkan logika pengubahan ukuran.
+**Bagaimana cara menangani orientasi slide yang berbeda?**  
+Sesuaikan dimensi awal dengan menangkap logika untuk memperhitungkan perbedaan orientasi.
 
-3. **Bagaimana jika bentuknya saling tumpang tindih setelah diubah ukurannya?**
-   - Terapkan pemeriksaan tambahan untuk menyesuaikan posisi berdasarkan persyaratan tata letak Anda.
+**Bisakah saya mengubah ukuran presentasi dalam mode batch?**  
+Ya, ulangi beberapa file dalam satu direktori dan terapkan logika pengubahan ukuran.
 
-4. **Apakah Aspose.Slides gratis untuk penggunaan komersial?**
-   - Uji coba tersedia, tetapi lisensi diperlukan untuk aplikasi komersial.
+**Bagaimana jika bentuknya saling tumpang tindih setelah diubah ukurannya?**  
+Terapkan pemeriksaan tambahan untuk menyesuaikan posisi berdasarkan persyaratan tata letak Anda.
 
-5. **Bagaimana cara mengintegrasikan ini dengan sistem lain?**
-   - Gunakan fitur interoperabilitas .NET atau REST API untuk terhubung dengan layanan eksternal.
+**Apakah Aspose.Slides gratis untuk penggunaan komersial?**  
+Uji coba tersedia, tetapi lisensi diperlukan untuk aplikasi komersial.
+
+**Bagaimana cara mengintegrasikan ini dengan sistem lain?**  
+Gunakan fitur interoperabilitas .NET atau REST API untuk terhubung dengan layanan eksternal.

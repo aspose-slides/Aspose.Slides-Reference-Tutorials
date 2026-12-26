@@ -176,20 +176,20 @@ Hai imparato come aggiungere collegamenti ipertestuali alle forme in PowerPoint 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Java?**
-   - È una libreria che consente di lavorare con le presentazioni di PowerPoint a livello di programmazione utilizzando Java.
+**Che cos'è Aspose.Slides per Java?**  
+È una libreria che consente di lavorare con le presentazioni di PowerPoint a livello di programmazione utilizzando Java.
 
-2. **Come faccio ad aggiungere collegamenti ipertestuali al testo nelle forme?**
-   - Utilizzare il `setHyperlinkClick` metodo su una porzione di testo all'interno di una forma.
+**Come faccio ad aggiungere collegamenti ipertestuali al testo nelle forme?**  
+Utilizzare il `setHyperlinkClick` metodo su una porzione di testo all'interno di una forma.
 
-3. **Posso creare collegamenti a URL esterni?**
-   - Sì, puoi impostare qualsiasi URL valido come destinazione del collegamento ipertestuale per il testo della tua forma.
+**Posso creare collegamenti a URL esterni?**  
+Sì, puoi impostare qualsiasi URL valido come destinazione del collegamento ipertestuale per il testo della tua forma.
 
-4. **Cosa succede se la mia presentazione non viene salvata correttamente?**
-   - Assicurarsi che la directory di output sia accessibile e scrivibile. Verificare la presenza di eccezioni durante il processo di salvataggio.
+**Cosa succede se la mia presentazione non viene salvata correttamente?**  
+Assicurarsi che la directory di output sia accessibile e scrivibile. Verificare la presenza di eccezioni durante il processo di salvataggio.
 
-5. **Come posso gestire le licenze di Aspose.Slides?**
-   - Acquista una licenza temporanea o completa tramite il sito web di Aspose per sbloccare tutte le funzionalità senza limitazioni di prova.
+**Come posso gestire le licenze di Aspose.Slides?**  
+Acquista una licenza temporanea o completa tramite il sito web di Aspose per sbloccare tutte le funzionalità senza limitazioni di prova.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

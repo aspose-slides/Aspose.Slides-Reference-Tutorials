@@ -162,16 +162,20 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Il s'agit d'une bibliothèque .NET permettant de gérer les présentations PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, un essai gratuit est disponible pour tester les fonctionnalités avant d'acheter une licence.
-3. **Est-il possible de mettre à jour les pieds de page sur des diapositives individuelles uniquement ?**
-   - Oui, en accédant à chaque diapositive individuellement via le `Slide` objet et définition du texte de pied de page à l'aide `HeaderFooterManager`.
-4. **Comment appliquer différents en-têtes pour différentes sections de ma présentation ?**
-   - Créez des diapositives principales distinctes pour chaque section et personnalisez leurs paramètres d'en-tête.
-5. **Aspose.Slides peut-il gérer d’autres éléments PowerPoint comme des animations ?**
-   - Oui, Aspose.Slides fournit un support complet pour la gestion des présentations, y compris les animations et le contenu multimédia.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Il s'agit d'une bibliothèque .NET permettant de gérer les présentations PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit est disponible pour tester les fonctionnalités avant d'acheter une licence.
+
+**Est-il possible de mettre à jour les pieds de page sur des diapositives individuelles uniquement ?**  
+Oui, en accédant à chaque diapositive individuellement via le `Slide` objet et définition du texte de pied de page à l'aide `HeaderFooterManager`.
+
+**Comment appliquer différents en-têtes pour différentes sections de ma présentation ?**  
+Créez des diapositives principales distinctes pour chaque section et personnalisez leurs paramètres d'en-tête.
+
+**Aspose.Slides peut-il gérer d’autres éléments PowerPoint comme des animations ?**  
+Oui, Aspose.Slides fournit un support complet pour la gestion des présentations, y compris les animations et le contenu multimédia.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

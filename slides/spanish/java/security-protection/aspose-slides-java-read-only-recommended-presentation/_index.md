@@ -130,16 +130,21 @@ Siguiendo esta guía, ha aprendido a configurar una presentación como de solo l
 ¿Listo para probarlo? ¡Implementa esta solución en tu próxima presentación y nota la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es "Recomendado sólo lectura"?**
-   - Marca una presentación como de sólo lectura, desalentando las ediciones pero permitiendo el acceso para su visualización.
-2. **¿Aún puedo editar una presentación recomendada de solo lectura?**
-   - Sí, pero sirve como señal visual para desalentar modificaciones no deseadas.
-3. **¿Cómo integro Aspose.Slides con otros sistemas?**
-   - Explore la documentación de Aspose para API y guías de integración adaptadas a sus necesidades.
-4. **¿Qué pasa si encuentro problemas de dependencia?**
-   - Verifique nuevamente sus archivos de configuración de compilación (Maven/Gradle) para verificar que las entradas sean correctas.
-5. **¿Existen consideraciones de rendimiento al utilizar esta función?**
-   - Sí, administre los recursos de manera eficiente desechando las presentaciones rápidamente después de su uso.
+
+**¿Qué es "Recomendado sólo lectura"?**  
+Marca una presentación como de sólo lectura, desalentando las ediciones pero permitiendo el acceso para su visualización.
+
+**¿Aún puedo editar una presentación recomendada de solo lectura?**  
+Sí, pero sirve como señal visual para desalentar modificaciones no deseadas.
+
+**¿Cómo integro Aspose.Slides con otros sistemas?**  
+Explore la documentación de Aspose para API y guías de integración adaptadas a sus necesidades.
+
+**¿Qué pasa si encuentro problemas de dependencia?**  
+Verifique nuevamente sus archivos de configuración de compilación (Maven/Gradle) para verificar que las entradas sean correctas.
+
+**¿Existen consideraciones de rendimiento al utilizar esta función?**  
+Sí, administre los recursos de manera eficiente desechando las presentaciones rápidamente después de su uso.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

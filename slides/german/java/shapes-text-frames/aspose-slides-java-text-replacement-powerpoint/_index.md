@@ -125,16 +125,21 @@ Mit dieser Anleitung können Sie nun Textersetzungen in PowerPoint-Folien mit As
 **Nächste Schritte**: Entdecken Sie weitere Funktionen von Aspose.Slides, wie z. B. das Klonen von Folien oder das Hinzufügen von Animationen, um Ihre Präsentationen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Wie fange ich mit Aspose.Slides an?**
-   - Beginnen Sie mit der Einrichtung der Bibliothek in Ihrem Java-Projekt über Maven, Gradle oder einen direkten Download.
-2. **Kann ich Text über mehrere Folien hinweg ersetzen?**
-   - Ja, durchlaufen Sie alle Folien und wenden Sie auf jede die gleiche Logik an.
-3. **Was passiert, wenn eine Folie keine Platzhalter hat?**
-   - Prüfen Sie auf `null` Werte in `getPlaceholder()` bevor Sie versuchen, den Text zu ersetzen.
-4. **Wie gehe ich mit unterschiedlichen Dateiformaten um?**
-   - Aspose.Slides unterstützt verschiedene PowerPoint-Formate; stellen Sie sicher, dass Sie im richtigen Format speichern, indem Sie `SaveFormat`.
-5. **Gibt es eine Begrenzung für die Anzahl der Objektträger, die ich verarbeiten kann?**
-   - Keine spezifische Begrenzung, aber die Leistung kann je nach den Ressourcen Ihres Systems variieren.
+
+**Wie fange ich mit Aspose.Slides an?**  
+Beginnen Sie mit der Einrichtung der Bibliothek in Ihrem Java-Projekt über Maven, Gradle oder einen direkten Download.
+
+**Kann ich Text über mehrere Folien hinweg ersetzen?**  
+Ja, durchlaufen Sie alle Folien und wenden Sie auf jede die gleiche Logik an.
+
+**Was passiert, wenn eine Folie keine Platzhalter hat?**  
+Prüfen Sie auf `null` Werte in `getPlaceholder()` bevor Sie versuchen, den Text zu ersetzen.
+
+**Wie gehe ich mit unterschiedlichen Dateiformaten um?**  
+Aspose.Slides unterstützt verschiedene PowerPoint-Formate; stellen Sie sicher, dass Sie im richtigen Format speichern, indem Sie `SaveFormat`.
+
+**Gibt es eine Begrenzung für die Anzahl der Objektträger, die ich verarbeiten kann?**  
+Keine spezifische Begrenzung, aber die Leistung kann je nach den Ressourcen Ihres Systems variieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

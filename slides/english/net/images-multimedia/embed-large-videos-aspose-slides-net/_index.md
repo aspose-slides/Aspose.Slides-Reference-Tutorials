@@ -132,20 +132,20 @@ As next steps, explore other features like slide transitions or integrating clou
 
 ## FAQ Section
 
-1. **What is a blob in this context?**
-   - A blob refers to a binary large object, such as a video file, embedded into your presentation.
+**What is a blob in this context?**  
+A blob refers to a binary large object, such as a video file, embedded into your presentation.
 
-2. **Can I use Aspose.Slides for .NET on all operating systems?**
-   - Yes, it can be used across Windows, macOS, and Linux with the necessary runtime environments.
+**Can I use Aspose.Slides for .NET on all operating systems?**  
+Yes, it can be used across Windows, macOS, and Linux with the necessary runtime environments.
 
-3. **How do I handle errors when adding videos?**
-   - Ensure your video file path is correct and accessible. Check if you have enough memory for processing large files.
+**How do I handle errors when adding videos?**  
+Ensure your video file path is correct and accessible. Check if you have enough memory for processing large files.
 
-4. **What formats does Aspose.Slides support for video embedding?**
-   - It supports various formats like MP4, AVI, WMV, etc., but verify compatibility with your specific use case.
+**What formats does Aspose.Slides support for video embedding?**  
+It supports various formats like MP4, AVI, WMV, etc., but verify compatibility with your specific use case.
 
-5. **Is there a limit on the size of the video I can add?**
-   - While no explicit size limit exists, larger files require more memory and processing power; ensure your system can handle them efficiently.
+**Is there a limit on the size of the video I can add?**  
+While no explicit size limit exists, larger files require more memory and processing power; ensure your system can handle them efficiently.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

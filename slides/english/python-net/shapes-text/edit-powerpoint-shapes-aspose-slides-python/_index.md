@@ -183,20 +183,20 @@ Try applying what you've learned to a real project or create your own presentati
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides`.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides`.
 
-2. **Can I edit shapes without modifying their original paths?**
-   - Yes, you can overlay new paths while retaining the original ones.
+**Can I edit shapes without modifying their original paths?**  
+Yes, you can overlay new paths while retaining the original ones.
 
-3. **What are some common issues when editing shape geometry?**
-   - Ensure paths are correctly formatted and compatible with slide dimensions.
+**What are some common issues when editing shape geometry?**  
+Ensure paths are correctly formatted and compatible with slide dimensions.
 
-4. **How do I handle multiple slides?**
-   - Loop through `pres.slides` to apply changes across all slides.
+**How do I handle multiple slides?**  
+Loop through `pres.slides` to apply changes across all slides.
 
-5. **Can I use ShapeUtil for non-text graphics?**
-   - Absolutely! Create custom shapes or diagrams using similar techniques.
+**Can I use ShapeUtil for non-text graphics?**  
+Absolutely! Create custom shapes or diagrams using similar techniques.
 
 ## Resources
 

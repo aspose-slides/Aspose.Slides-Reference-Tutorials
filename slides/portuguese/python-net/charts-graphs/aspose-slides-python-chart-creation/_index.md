@@ -98,16 +98,22 @@ Você aprendeu a adicionar um gráfico de pizza aos slides da sua apresentação
 Para explorar mais o que o Aspose.Slides pode fazer por você, considere analisar sua documentação abrangente ou experimentar diferentes tipos e configurações de gráficos.
 **Próximos passos**: Experimente implementar essas técnicas no seu próximo projeto de apresentação. As possibilidades são infinitas quando se trata de visualização de dados!
 ## Seção de perguntas frequentes
-1. **Como posso personalizar as cores do gráfico de pizza?**
-   - Usar `chart.chart_data.categories` para definir intervalos de cores específicos para cada segmento.
-2. **Posso exportar apresentações para diferentes formatos usando o Aspose.Slides?**
-   - Sim, você pode salvar apresentações em vários formatos, incluindo PDF, PNG e mais.
-3. **O que devo fazer se a fonte de dados do meu gráfico muda com frequência?**
-   - Vincule o gráfico diretamente a uma fonte de dados dinâmica, como um arquivo Excel ou banco de dados, para atualizações em tempo real.
-4. **Como o Aspose.Slides lida com grandes conjuntos de dados?**
-   - Otimize processando dados em lotes e usando técnicas eficientes de gerenciamento de memória.
-5. **É possível adicionar vários gráficos em um único slide?**
-   - Sim, você pode criar e posicionar quantos gráficos precisar em um slide.
+
+**Como posso personalizar as cores do gráfico de pizza?**  
+Usar `chart.chart_data.categories` para definir intervalos de cores específicos para cada segmento.
+
+**Posso exportar apresentações para diferentes formatos usando o Aspose.Slides?**  
+Sim, você pode salvar apresentações em vários formatos, incluindo PDF, PNG e mais.
+
+**O que devo fazer se a fonte de dados do meu gráfico muda com frequência?**  
+Vincule o gráfico diretamente a uma fonte de dados dinâmica, como um arquivo Excel ou banco de dados, para atualizações em tempo real.
+
+**Como o Aspose.Slides lida com grandes conjuntos de dados?**  
+Otimize processando dados em lotes e usando técnicas eficientes de gerenciamento de memória.
+
+**É possível adicionar vários gráficos em um único slide?**  
+Sim, você pode criar e posicionar quantos gráficos precisar em um slide.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Downloads do Aspose.Slides](https://releases.aspose.com/slides/python-net/)

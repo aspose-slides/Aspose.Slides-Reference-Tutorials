@@ -134,16 +134,21 @@ In questo tutorial abbiamo spiegato come aggiungere barre di errore ai grafici n
 - Integrare questa funzionalità in progetti più ampi per migliorare dinamicamente le presentazioni dei dati.
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Slides per .NET?**
-   - Si tratta di una potente libreria per creare e manipolare le presentazioni PowerPoint a livello di programmazione.
-2. **Come si applicano diversi tipi di barre di errore?**
-   - Puoi impostare `ValueType` su Fisso o Percentuale in base ai requisiti dei dati.
-3. **Posso aggiungere barre di errore a tutti i tipi di grafici in Aspose.Slides?**
-   - Le barre di errore sono in genere supportate per grafici a linee, a dispersione e a bolle.
-4. **Cosa devo fare se le barre di errore non vengono visualizzate?**
-   - Assicurare che `IsVisible` è impostato su true e controlla il percorso dei dati della serie.
-5. **Come posso ottenere assistenza per i problemi relativi ad Aspose.Slides?**
-   - Visita il [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
+
+**A cosa serve Aspose.Slides per .NET?**  
+Si tratta di una potente libreria per creare e manipolare le presentazioni PowerPoint a livello di programmazione.
+
+**Come si applicano diversi tipi di barre di errore?**  
+Puoi impostare `ValueType` su Fisso o Percentuale in base ai requisiti dei dati.
+
+**Posso aggiungere barre di errore a tutti i tipi di grafici in Aspose.Slides?**  
+Le barre di errore sono in genere supportate per grafici a linee, a dispersione e a bolle.
+
+**Cosa devo fare se le barre di errore non vengono visualizzate?**  
+Assicurare che `IsVisible` è impostato su true e controlla il percorso dei dati della serie.
+
+**Come posso ottenere assistenza per i problemi relativi ad Aspose.Slides?**  
+Visita il [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
 
 ## Risorse
 - **Documentazione:** Scopri di più su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

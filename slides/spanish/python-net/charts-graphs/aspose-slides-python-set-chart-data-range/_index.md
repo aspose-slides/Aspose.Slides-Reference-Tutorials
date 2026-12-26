@@ -167,16 +167,20 @@ Configurar rangos de datos de gráficos en PowerPoint con Aspose.Slides para Pyt
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para Python?**
-   - Es una biblioteca robusta para crear, manipular y exportar presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Usar `pip install aspose.slides` en el símbolo del sistema o terminal.
-3. **¿Puedo vincular gráficos a varios libros de trabajo?**
-   - Sí, puede establecer diferentes rangos de datos para cada gráfico vinculado a varios archivos externos de Excel.
-4. **¿Existe un límite en la cantidad de diapositivas que puedo modificar?**
-   - No hay un límite inherente; depende de los recursos de su sistema y de consideraciones de rendimiento.
-5. **¿Cómo puedo solucionar errores comunes con Aspose.Slides?**
-   - Verifique los tipos de formas, asegúrese de que las rutas de archivo sean precisas y consulte la documentación oficial para ver los mensajes de error.
+**¿Para qué se utiliza Aspose.Slides para Python?**  
+Es una biblioteca robusta para crear, manipular y exportar presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides?**  
+Usar `pip install aspose.slides` en el símbolo del sistema o terminal.
+
+**¿Puedo vincular gráficos a varios libros de trabajo?**  
+Sí, puede establecer diferentes rangos de datos para cada gráfico vinculado a varios archivos externos de Excel.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo modificar?**  
+No hay un límite inherente; depende de los recursos de su sistema y de consideraciones de rendimiento.
+
+**¿Cómo puedo solucionar errores comunes con Aspose.Slides?**  
+Verifique los tipos de formas, asegúrese de que las rutas de archivo sean precisas y consulte la documentación oficial para ver los mensajes de error.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose Slides](https://reference.aspose.com/slides/python-net/)

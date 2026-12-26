@@ -117,20 +117,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak używać Aspose.
 
 ## Sekcja FAQ
 
-1. **A co jeśli podana ścieżka nie istnieje?**
-   - Przed uruchomieniem kodu upewnij się, że katalogi źródłowy i wyjściowy są poprawnie skonfigurowane.
+**A co jeśli podana ścieżka nie istnieje?**  
+Przed uruchomieniem kodu upewnij się, że katalogi źródłowy i wyjściowy są poprawnie skonfigurowane.
 
-2. **Czy mogę korzystać z tej funkcji w przypadku dużych plików programu PowerPoint?**
-   - Tak, ale w celu optymalizacji wydajności warto rozważyć załadowanie tylko niezbędnych slajdów.
+**Czy mogę korzystać z tej funkcji w przypadku dużych plików programu PowerPoint?**  
+Tak, ale w celu optymalizacji wydajności warto rozważyć załadowanie tylko niezbędnych slajdów.
 
-3. **Jak radzić sobie z wyjątkami podczas zapisywania?**
-   - Zaimplementuj bloki try-catch wokół operacji zapisu, aby skutecznie zarządzać potencjalnymi błędami.
+**Jak radzić sobie z wyjątkami podczas zapisywania?**  
+Zaimplementuj bloki try-catch wokół operacji zapisu, aby skutecznie zarządzać potencjalnymi błędami.
 
-4. **Czy istnieje sposób na rejestrowanie pominiętych linków?**
-   - Obecnie Aspose.Slides nie umożliwia rejestrowania pominiętych linków, można jednak zaimplementować niestandardowe rejestrowanie przed przetworzeniem każdego linku.
+**Czy istnieje sposób na rejestrowanie pominiętych linków?**  
+Obecnie Aspose.Slides nie umożliwia rejestrowania pominiętych linków, można jednak zaimplementować niestandardowe rejestrowanie przed przetworzeniem każdego linku.
 
-5. **Czy tę funkcję można zintegrować z innymi systemami?**
-   - Oczywiście! Rozważ integrację z systemami zarządzania dokumentami lub automatyzację procesu w ramach większych aplikacji.
+**Czy tę funkcję można zintegrować z innymi systemami?**  
+Oczywiście! Rozważ integrację z systemami zarządzania dokumentami lub automatyzację procesu w ramach większych aplikacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

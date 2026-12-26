@@ -184,20 +184,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
 
-2. **Jak uzyskać licencję na Aspose.Slides?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) kupić lub otrzymać tymczasową licencję próbną.
+**Jak uzyskać licencję na Aspose.Slides?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) kupić lub otrzymać tymczasową licencję próbną.
 
-3. **Czy mogę zmieniać style punktów na bieżąco podczas prezentacji?**
-   - Choć dynamiczne zmiany wymagają specyficznej konfiguracji, dzięki tej funkcji możesz wcześniej przygotować slajdy o zróżnicowanych stylach.
+**Czy mogę zmieniać style punktów na bieżąco podczas prezentacji?**  
+Choć dynamiczne zmiany wymagają specyficznej konfiguracji, dzięki tej funkcji możesz wcześniej przygotować slajdy o zróżnicowanych stylach.
 
-4. **Jakie formaty plików obsługuje Aspose.Slides?**
-   - Obsługuje różne formaty, takie jak PPTX, PDF i inne; zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) Więcej szczegółów.
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Obsługuje różne formaty, takie jak PPTX, PDF i inne; zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) Więcej szczegółów.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od innych programistów i pracowników Aspose.
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od innych programistów i pracowników Aspose.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

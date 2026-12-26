@@ -139,16 +139,20 @@ Jangan ragu untuk bereksperimen dengan solusi ini dan menyesuaikannya dengan keb
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides Java?**
-   - Pustaka untuk mengelola presentasi PowerPoint dalam aplikasi Java.
-2. **Bisakah saya mengekstrak audio dari hyperlink mana pun dalam slide?**
-   - Hanya hyperlink berisi suara tertanam yang dapat diproses.
-3. **Bagaimana cara menangani berkas besar secara efisien?**
-   - Gunakan aliran yang di-buffer dan pastikan manajemen sumber daya yang tepat.
-4. **Apa yang harus saya lakukan jika berkas yang diekstrak rusak?**
-   - Verifikasi integritas presentasi input dan pastikan semua sumber daya dikelola dengan benar selama ekstraksi.
-5. **Bisakah metode ini digunakan untuk berkas video juga?**
-   - Aspose.Slides mendukung berbagai elemen multimedia, tetapi metode khusus diperlukan untuk jenis yang berbeda seperti video.
+**Apa itu Aspose.Slides Java?**  
+Pustaka untuk mengelola presentasi PowerPoint dalam aplikasi Java.
+
+**Bisakah saya mengekstrak audio dari hyperlink mana pun dalam slide?**  
+Hanya hyperlink berisi suara tertanam yang dapat diproses.
+
+**Bagaimana cara menangani berkas besar secara efisien?**  
+Gunakan aliran yang di-buffer dan pastikan manajemen sumber daya yang tepat.
+
+**Apa yang harus saya lakukan jika berkas yang diekstrak rusak?**  
+Verifikasi integritas presentasi input dan pastikan semua sumber daya dikelola dengan benar selama ekstraksi.
+
+**Bisakah metode ini digunakan untuk berkas video juga?**  
+Aspose.Slides mendukung berbagai elemen multimedia, tetapi metode khusus diperlukan untuk jenis yang berbeda seperti video.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

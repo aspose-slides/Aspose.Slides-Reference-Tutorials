@@ -109,16 +109,22 @@ Hướng dẫn này cung cấp cho bạn kiến thức để cải thiện bài 
 **Các bước tiếp theo:**
 Hãy thử thực hiện các bước này và thử nghiệm với các cấu hình khác nhau. Đừng quên khám phá tài liệu mở rộng có sẵn trên trang web của Aspose để biết thêm các chức năng nâng cao!
 ## Phần Câu hỏi thường gặp
-1. **Một số vấn đề thường gặp khi thêm cột là gì?**
-   - Đảm bảo định dạng khung văn bản của bạn được truy cập đúng trước khi thiết lập thuộc tính cột.
-2. **Tôi có thể thay đổi chiều rộng cột theo cách thủ công không?**
-   - Hiện tại, Aspose.Slides tự động quản lý độ rộng cột dựa trên nội dung.
-3. **Có thể áp dụng nhiều kiểu phông chữ khác nhau cho mỗi cột không?**
-   - Có thể áp dụng kiểu văn bản thống nhất trong một hình dạng; không hỗ trợ kiểu cột riêng lẻ.
-4. **Làm thế nào để xử lý khối lượng văn bản lớn trong các cột?**
-   - Đảm bảo hộp chứa có kích thước phù hợp hoặc chia văn bản thành các phần nhỏ hơn.
-5. **Tôi có thể chuyển đổi các tệp PowerPoint hiện có để bao gồm các tính năng này không?**
-   - Có, hãy tải tệp của bạn và áp dụng các thiết lập cột như minh họa.
+
+**Một số vấn đề thường gặp khi thêm cột là gì?**  
+Đảm bảo định dạng khung văn bản của bạn được truy cập đúng trước khi thiết lập thuộc tính cột.
+
+**Tôi có thể thay đổi chiều rộng cột theo cách thủ công không?**  
+Hiện tại, Aspose.Slides tự động quản lý độ rộng cột dựa trên nội dung.
+
+**Có thể áp dụng nhiều kiểu phông chữ khác nhau cho mỗi cột không?**  
+Có thể áp dụng kiểu văn bản thống nhất trong một hình dạng; không hỗ trợ kiểu cột riêng lẻ.
+
+**Làm thế nào để xử lý khối lượng văn bản lớn trong các cột?**  
+Đảm bảo hộp chứa có kích thước phù hợp hoặc chia văn bản thành các phần nhỏ hơn.
+
+**Tôi có thể chuyển đổi các tệp PowerPoint hiện có để bao gồm các tính năng này không?**  
+Có, hãy tải tệp của bạn và áp dụng các thiết lập cột như minh họa.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides cho .NET](https://releases.aspose.com/slides/net/)

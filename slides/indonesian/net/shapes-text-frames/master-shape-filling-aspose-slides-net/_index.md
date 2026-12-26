@@ -128,20 +128,21 @@ Anda kini telah menguasai pengisian bentuk dengan warna solid menggunakan Aspose
 - Jelajahi fitur-fitur yang lebih canggih di Aspose.Slides untuk menyesuaikan presentasi Anda lebih lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah warna bentuk secara dinamis berdasarkan data?**
-   - Manfaatkan logika kondisional dalam kode C# Anda untuk menetapkan warna secara terprogram berdasarkan kriteria tertentu atau nilai kumpulan data.
 
-2. **Bisakah Aspose.Slides terintegrasi dengan aplikasi .NET lainnya?**
-   - Tentu saja! Aspose.Slides dapat diintegrasikan dengan lancar ke dalam berbagai proyek .NET, meningkatkan fungsionalitas seperti sistem pelaporan otomatis dan alat pendidikan.
+**Bagaimana cara mengubah warna bentuk secara dinamis berdasarkan data?**  
+Manfaatkan logika kondisional dalam kode C# Anda untuk menetapkan warna secara terprogram berdasarkan kriteria tertentu atau nilai kumpulan data.
 
-3. **Bagaimana jika saya mengalami kesalahan saat menyimpan presentasi?**
-   - Pastikan jalur berkas Anda valid dan dapat diakses. Periksa apakah ada izin yang cukup untuk menulis berkas di direktori yang ditentukan.
+**Bisakah Aspose.Slides terintegrasi dengan aplikasi .NET lainnya?**  
+Tentu saja! Aspose.Slides dapat diintegrasikan dengan lancar ke dalam berbagai proyek .NET, meningkatkan fungsionalitas seperti sistem pelaporan otomatis dan alat pendidikan.
 
-4. **Bagaimana cara menerapkan warna yang berbeda ke beberapa bentuk pada slide?**
-   - Ulangi setiap bentuk di dalam slide, terapkan isian warna unik sesuai kebutuhan Anda menggunakan loop dan kondisional.
+**Bagaimana jika saya mengalami kesalahan saat menyimpan presentasi?**  
+Pastikan jalur berkas Anda valid dan dapat diakses. Periksa apakah ada izin yang cukup untuk menulis berkas di direktori yang ditentukan.
 
-5. **Apakah ada dukungan untuk isian gradien atau pola dengan Aspose.Slides?**
-   - Ya! Jelajahi `FillType.Gradient` atau `FillType.Pattern` untuk menerapkan gaya isian yang lebih kompleks daripada warna solid.
+**Bagaimana cara menerapkan warna yang berbeda ke beberapa bentuk pada slide?**  
+Ulangi setiap bentuk di dalam slide, terapkan isian warna unik sesuai kebutuhan Anda menggunakan loop dan kondisional.
+
+**Apakah ada dukungan untuk isian gradien atau pola dengan Aspose.Slides?**  
+Ya! Jelajahi `FillType.Gradient` atau `FillType.Pattern` untuk menerapkan gaya isian yang lebih kompleks daripada warna solid.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

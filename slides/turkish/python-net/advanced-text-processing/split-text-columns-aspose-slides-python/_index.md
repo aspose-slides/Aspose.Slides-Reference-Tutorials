@@ -117,16 +117,21 @@ Artık Python'da Aspose.Slides kullanarak metni sütunlara nasıl böleceğiniz 
 Bu çözümü uygulamaya hazır mısınız? Deneyin ve iş akışınızda yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları kademeli olarak işleyin ve mümkün olduğunda toplu işlemleri kullanın.
-3. **Metni böldüğümde sütun genişliklerini özelleştirebilir miyim?**
-   - Şu anda içerik dağıtımına odaklanılmış durumda; bölme işleminden sonra manuel ayarlamalar gerekebilir.
-4. **Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, geniş bir format ve sürüm yelpazesini destekliyor.
-5. **Aspose.Slides için daha fazla kaynağı nerede bulabilirim?**
-   - Kontrol et [resmi belgeler](https://reference.aspose.com/slides/python-net/) ve destek forumları.
+
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları kademeli olarak işleyin ve mümkün olduğunda toplu işlemleri kullanın.
+
+**Metni böldüğümde sütun genişliklerini özelleştirebilir miyim?**  
+Şu anda içerik dağıtımına odaklanılmış durumda; bölme işleminden sonra manuel ayarlamalar gerekebilir.
+
+**Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+Evet, geniş bir format ve sürüm yelpazesini destekliyor.
+
+**Aspose.Slides için daha fazla kaynağı nerede bulabilirim?**  
+Kontrol et [resmi belgeler](https://reference.aspose.com/slides/python-net/) ve destek forumları.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

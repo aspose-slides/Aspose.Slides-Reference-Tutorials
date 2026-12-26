@@ -124,16 +124,20 @@ Recuperar las coordenadas de fragmentos de texto con Aspose.Slides para Java per
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una biblioteca para administrar archivos de PowerPoint mediante programación, que ofrece una amplia gama de funciones, desde la creación de presentaciones hasta la extracción de datos.
-2. **¿Cómo puedo empezar a utilizar Aspose.Slides para Java?**
-   - Comience por integrar la biblioteca en su proyecto usando Maven o Gradle y explore las [documentación oficial](https://reference.aspose.com/slides/java/).
-3. **¿Puede utilizarse esta función en proyectos comerciales?**
-   - Sí, se puede utilizar comercialmente con una licencia adquirida.
-4. **¿Cuáles son algunos problemas comunes al extraer coordenadas?**
-   - Los errores más comunes incluyen formas o índices de párrafo incorrectos y el manejo de partes que no tienen coordenadas definidas.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foros de Aspose.Slides](https://forum.aspose.com/c/slides/11) para recibir apoyo comunitario y oficial ante cualquier desafío que enfrentes.
+**¿Qué es Aspose.Slides para Java?**  
+Una biblioteca para administrar archivos de PowerPoint mediante programación, que ofrece una amplia gama de funciones, desde la creación de presentaciones hasta la extracción de datos.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides para Java?**  
+Comience por integrar la biblioteca en su proyecto usando Maven o Gradle y explore las [documentación oficial](https://reference.aspose.com/slides/java/).
+
+**¿Puede utilizarse esta función en proyectos comerciales?**  
+Sí, se puede utilizar comercialmente con una licencia adquirida.
+
+**¿Cuáles son algunos problemas comunes al extraer coordenadas?**  
+Los errores más comunes incluyen formas o índices de párrafo incorrectos y el manejo de partes que no tienen coordenadas definidas.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foros de Aspose.Slides](https://forum.aspose.com/c/slides/11) para recibir apoyo comunitario y oficial ante cualquier desafío que enfrentes.
 
 ## Recursos
 

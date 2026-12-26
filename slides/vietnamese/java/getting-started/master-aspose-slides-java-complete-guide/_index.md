@@ -158,16 +158,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về cách sử d�
 Bạn đã sẵn sàng đưa việc quản lý bài thuyết trình của mình lên một tầm cao mới chưa? Hãy thử nghiệm nhiều tính năng hơn hoặc tích hợp Aspose.Slides vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả trong Aspose.Slides?**
-   - Hãy cân nhắc việc thay đổi kích thước hình ảnh trước khi thêm chúng vào slide để cải thiện hiệu suất và giảm dung lượng bộ nhớ.
-2. **Có thể sử dụng Aspose.Slides để xử lý hàng loạt bài thuyết trình không?**
-   - Có, bạn có thể tự động tạo hoặc sửa đổi nhiều bản trình bày bằng cách sử dụng vòng lặp và thao tác I/O tệp trong Java.
-3. **Phải làm sao nếu bài thuyết trình của tôi bị sập khi tải quá nhiều slide?**
-   - Đảm bảo hệ thống của bạn có đủ bộ nhớ để xử lý các tệp lớn và tối ưu hóa nội dung trang chiếu khi cần.
-4. **Có thể tích hợp Aspose.Slides với các thư viện hoặc API khác không?**
-   - Có, bạn có thể sử dụng Aspose.Slides cùng các thư viện Java khác để tăng cường chức năng.
-5. **Làm thế nào để khắc phục lỗi khi lưu bài thuyết trình?**
-   - Kiểm tra quyền đối với tệp và đảm bảo thư mục đầu ra được chỉ định chính xác trong mã của bạn.
+
+**Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả trong Aspose.Slides?**  
+Hãy cân nhắc việc thay đổi kích thước hình ảnh trước khi thêm chúng vào slide để cải thiện hiệu suất và giảm dung lượng bộ nhớ.
+
+**Có thể sử dụng Aspose.Slides để xử lý hàng loạt bài thuyết trình không?**  
+Có, bạn có thể tự động tạo hoặc sửa đổi nhiều bản trình bày bằng cách sử dụng vòng lặp và thao tác I/O tệp trong Java.
+
+**Phải làm sao nếu bài thuyết trình của tôi bị sập khi tải quá nhiều slide?**  
+Đảm bảo hệ thống của bạn có đủ bộ nhớ để xử lý các tệp lớn và tối ưu hóa nội dung trang chiếu khi cần.
+
+**Có thể tích hợp Aspose.Slides với các thư viện hoặc API khác không?**  
+Có, bạn có thể sử dụng Aspose.Slides cùng các thư viện Java khác để tăng cường chức năng.
+
+**Làm thế nào để khắc phục lỗi khi lưu bài thuyết trình?**  
+Kiểm tra quyền đối với tệp và đảm bảo thư mục đầu ra được chỉ định chính xác trong mã của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

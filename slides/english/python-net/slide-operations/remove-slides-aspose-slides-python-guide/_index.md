@@ -132,16 +132,20 @@ In this tutorial, you've learned how to remove a slide from a PowerPoint present
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A library that allows manipulation of PowerPoint presentations in Python.
-2. **Can I remove multiple slides at once?**
-   - Yes, iterate through the `pres.slides` collection and apply the `remove()` method to each desired slide.
-3. **Is there a limit on the number of slides I can process?**
-   - Performance may vary with very large presentations; monitor resource usage accordingly.
-4. **How do I handle exceptions when removing slides?**
-   - Use try-except blocks to catch and handle any errors during slide manipulation.
-5. **Can I use Aspose.Slides for free?**
-   - A trial version is available, but full features require a license.
+**What is Aspose.Slides for Python?**  
+A library that allows manipulation of PowerPoint presentations in Python.
+
+**Can I remove multiple slides at once?**  
+Yes, iterate through the `pres.slides` collection and apply the `remove()` method to each desired slide.
+
+**Is there a limit on the number of slides I can process?**  
+Performance may vary with very large presentations; monitor resource usage accordingly.
+
+**How do I handle exceptions when removing slides?**  
+Use try-except blocks to catch and handle any errors during slide manipulation.
+
+**Can I use Aspose.Slides for free?**  
+A trial version is available, but full features require a license.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

@@ -103,16 +103,21 @@ Siguiendo esta guía, ahora podrá convertir presentaciones de PowerPoint a PDF 
 Para explorar más, considere experimentar con otras funciones de Aspose.Slides o integrarlo con otros sistemas de procesamiento de datos en sus proyectos. ¡No dude en implementar esta solución en su próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una poderosa biblioteca que le permite manipular presentaciones de PowerPoint dentro de aplicaciones Python.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice el comando `pip install aspose.slides`.
-3. **¿Puedo convertir diapositivas sin las ocultas?**
-   - Sí, simplemente configúrelo `pdf_options.show_hidden_slides = False`.
-4. **¿Esta función está disponible de forma gratuita?**
-   - Está disponible una versión de prueba con capacidades limitadas.
-5. **¿Qué debo hacer si mi conversión falla?**
-   - Verifique las rutas de sus archivos y asegúrese de tener una licencia válida si es necesario.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una poderosa biblioteca que le permite manipular presentaciones de PowerPoint dentro de aplicaciones Python.
+
+**¿Cómo instalo Aspose.Slides?**  
+Utilice el comando `pip install aspose.slides`.
+
+**¿Puedo convertir diapositivas sin las ocultas?**  
+Sí, simplemente configúrelo `pdf_options.show_hidden_slides = False`.
+
+**¿Esta función está disponible de forma gratuita?**  
+Está disponible una versión de prueba con capacidades limitadas.
+
+**¿Qué debo hacer si mi conversión falla?**  
+Verifique las rutas de sus archivos y asegúrese de tener una licencia válida si es necesario.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

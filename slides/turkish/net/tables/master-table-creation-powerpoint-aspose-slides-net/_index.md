@@ -185,16 +185,20 @@ Daha ileri götürmeye hazır mısınız? Bu özellikleri bir sonraki projenizde
 
 ## SSS Bölümü
 
-1. **Büyük tabloları nasıl verimli bir şekilde yönetebilirim?**
-   - İhtiyaç duyulmadığında nesneleri elden çıkararak bellek kullanımını optimize edin.
-2. **Aspose.Slides, PowerPoint dosyalarını toplu olarak işlemek için kullanılabilir mi?**
-   - Evet, birden fazla dosyanın programlı olarak işlenmesini destekler.
-3. **Sunumumun standart seçeneklerin dışında özel bir biçimlendirmeye ihtiyacı olursa ne olur?**
-   - Aspose.Slides, API'si aracılığıyla kapsamlı özelleştirme olanağı sunuyor.
-4. **Aspose.Slides ile PPTX dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Slides PDF ve TIFF gibi çeşitli formatları destekler.
-5. **Tablo düzenleme sırasında oluşan sorunları nasıl çözebilirim?**
-   - Kontrol et [Aspose forumları](https://forum.aspose.com/) Çözümler için bize ulaşabilir veya sorularınızı gönderebilirsiniz.
+**Büyük tabloları nasıl verimli bir şekilde yönetebilirim?**  
+İhtiyaç duyulmadığında nesneleri elden çıkararak bellek kullanımını optimize edin.
+
+**Aspose.Slides, PowerPoint dosyalarını toplu olarak işlemek için kullanılabilir mi?**  
+Evet, birden fazla dosyanın programlı olarak işlenmesini destekler.
+
+**Sunumumun standart seçeneklerin dışında özel bir biçimlendirmeye ihtiyacı olursa ne olur?**  
+Aspose.Slides, API'si aracılığıyla kapsamlı özelleştirme olanağı sunuyor.
+
+**Aspose.Slides ile PPTX dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Slides PDF ve TIFF gibi çeşitli formatları destekler.
+
+**Tablo düzenleme sırasında oluşan sorunları nasıl çözebilirim?**  
+Kontrol et [Aspose forumları](https://forum.aspose.com/) Çözümler için bize ulaşabilir veya sorularınızı gönderebilirsiniz.
 
 ## Kaynaklar
 - [Resmi Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

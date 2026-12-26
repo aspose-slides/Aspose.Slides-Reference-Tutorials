@@ -195,12 +195,14 @@ Az útmutató követésével megtanultad, hogyan készíthetsz kördiagramot Pow
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását és kezelését.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elkezdheti próbalicenccel, vagy kiértékelheti a képességeit a vásárlás előtt.
-3. **Milyen más diagramtípusokat hozhatok létre?**
-   - A kördiagramokon kívül oszlopdiagramokat, vonaldiagramokat, szóródási diagramokat és egyebeket is létrehozhatsz az Aspose.Slides segítségével.
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását és kezelését.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elkezdheti próbalicenccel, vagy kiértékelheti a képességeit a vásárlás előtt.
+
+**Milyen más diagramtípusokat hozhatok létre?**  
+A kördiagramokon kívül oszlopdiagramokat, vonaldiagramokat, szóródási diagramokat és egyebeket is létrehozhatsz az Aspose.Slides segítségével.
 
 ## Kulcsszóajánlások
 - "Aspose.Slides Pythonhoz"

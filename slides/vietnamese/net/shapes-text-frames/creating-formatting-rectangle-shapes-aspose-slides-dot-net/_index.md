@@ -107,16 +107,22 @@ Các ứng dụng này chứng minh tính linh hoạt của Aspose.Slides cho .N
 Bạn đã học cách tạo và định dạng hình chữ nhật trong PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm thiết lập môi trường của bạn, triển khai mã và khám phá các ứng dụng thực tế. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các hình dạng phức tạp hơn hoặc tự động hóa toàn bộ bộ slide bằng thư viện mạnh mẽ này.
 Hãy thử nghiệm với nhiều màu sắc và kiểu đường viền khác nhau để xem chúng có thể cải thiện bài thuyết trình của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng .NET CLI hoặc Package Manager như đã nêu trong phần thiết lập ở trên.
-3. **Tôi có thể áp dụng các hình dạng khác bằng phương pháp này không?**
-   - Có, bạn có thể sử dụng mã tương tự để tạo ra nhiều hình dạng khác nhau như hình tròn và hình elip bằng cách thay đổi `ShapeType`.
-4. **Những vấn đề thường gặp khi định dạng hình dạng là gì?**
-   - Các vấn đề thường gặp bao gồm định vị hoặc kích thước không chính xác do cấu hình tham số sai.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng tài nguyên, quản lý bộ nhớ hiệu quả và sử dụng các phương pháp mã hóa hiệu quả như đã thảo luận trong phần hiệu suất.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng .NET CLI hoặc Package Manager như đã nêu trong phần thiết lập ở trên.
+
+**Tôi có thể áp dụng các hình dạng khác bằng phương pháp này không?**  
+Có, bạn có thể sử dụng mã tương tự để tạo ra nhiều hình dạng khác nhau như hình tròn và hình elip bằng cách thay đổi `ShapeType`.
+
+**Những vấn đề thường gặp khi định dạng hình dạng là gì?**  
+Các vấn đề thường gặp bao gồm định vị hoặc kích thước không chính xác do cấu hình tham số sai.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng tài nguyên, quản lý bộ nhớ hiệu quả và sử dụng các phương pháp mã hóa hiệu quả như đã thảo luận trong phần hiệu suất.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides cho .NET](https://releases.aspose.com/slides/net/)

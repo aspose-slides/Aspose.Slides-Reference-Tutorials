@@ -148,20 +148,21 @@ using (Presentation presentation = new Presentation())
 透過本教學課程，您學習如何使用 Aspose.Slides for .NET 建立帶有圖表和公式的 PowerPoint 簡報。透過自動執行這些任務，您可以節省時間並顯著提高簡報的品質。考慮探索 Aspose.Slides 的更多功能，以釋放演示自動化工作的更多潛力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個強大的庫，允許開發人員以程式設計方式建立、編輯和操作 PowerPoint 文件。
 
-2. **我可以將 Aspose.Slides 與任何版本的 .NET Framework 一起使用嗎？**
-   - 是的，它支援包括.NET Core在內的多個版本。
+**什麼是 Aspose.Slides for .NET？**  
+一個強大的庫，允許開發人員以程式設計方式建立、編輯和操作 PowerPoint 文件。
 
-3. **如何處理圖表中的複雜公式？**
-   - 使用 `CalculateFormulas` 設定公式後的方法以確保計算準確。
+**我可以將 Aspose.Slides 與任何版本的 .NET Framework 一起使用嗎？**  
+是的，它支援包括.NET Core在內的多個版本。
 
-4. **使用 Aspose.Slides 時管理記憶體的最佳方法是什麼？**
-   - 利用 `using` 用於自動處置物件的語句並盡量減少大物件的分配。
+**如何處理圖表中的複雜公式？**  
+使用 `CalculateFormulas` 設定公式後的方法以確保計算準確。
 
-5. **是否可以將 Aspose.Slides 與其他系統整合？**
-   - 是的，您可以自動從資料庫或 API 檢索資料並將其合併到簡報中。
+**使用 Aspose.Slides 時管理記憶體的最佳方法是什麼？**  
+利用 `using` 用於自動處置物件的語句並盡量減少大物件的分配。
+
+**是否可以將 Aspose.Slides 與其他系統整合？**  
+是的，您可以自動從資料庫或 API 檢索資料並將其合併到簡報中。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

@@ -146,20 +146,20 @@ Uygulamanızı daha da geliştirmek için Aspose.Slides kitaplığında bulunan 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamaları içerisinde PowerPoint dosyalarını düzenlemenize ve dönüştürmenize olanak tanıyan güçlü bir kütüphane.
+**Java için Aspose.Slides nedir?**  
+Java uygulamaları içerisinde PowerPoint dosyalarını düzenlemenize ve dönüştürmenize olanak tanıyan güçlü bir kütüphane.
 
-2. **Dışa aktardığım HTML'i nasıl duyarlı hale getirebilirim?**
-   - Ayarlayarak `setSvgResponsiveLayout(true)` senin içinde `HtmlOptions` nesne, SVG öğelerinin çeşitli cihazlara uyum sağlamasını sağlar.
+**Dışa aktardığım HTML'i nasıl duyarlı hale getirebilirim?**  
+Ayarlayarak `setSvgResponsiveLayout(true)` senin içinde `HtmlOptions` nesne, SVG öğelerinin çeşitli cihazlara uyum sağlamasını sağlar.
 
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya tüm özelliklere erişim için geçici bir lisans talep edebilirsiniz.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya tüm özelliklere erişim için geçici bir lisans talep edebilirsiniz.
 
-4. **Aspose.Slides kullanırken Java'da kaynakları yönetmenin en iyi yolu nedir?**
-   - Her zaman elden çıkarın `Presentation` Kullanımdan sonra sistem kaynaklarını serbest bırakmak için nesneler.
+**Aspose.Slides kullanırken Java'da kaynakları yönetmenin en iyi yolu nedir?**  
+Her zaman elden çıkarın `Presentation` Kullanımdan sonra sistem kaynaklarını serbest bırakmak için nesneler.
 
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Medya dosyalarını optimize edin, birden fazla HTML dışa aktarımına bölmeyi düşünün ve verimli bellek yönetimi uygulamalarından yararlanın.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Medya dosyalarını optimize edin, birden fazla HTML dışa aktarımına bölmeyi düşünün ve verimli bellek yönetimi uygulamalarından yararlanın.
 
 ## Kaynaklar
 

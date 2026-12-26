@@ -138,20 +138,20 @@ Ya ha aprendido a recuperar y manipular las propiedades del fondo de diapositiva
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de recuperar las propiedades del fondo de una diapositiva?**
-   - Permite la personalización y el análisis automatizado de estilos de presentación.
+**¿Cuál es el uso principal de recuperar las propiedades del fondo de una diapositiva?**  
+Permite la personalización y el análisis automatizado de estilos de presentación.
 
-2. **¿Puedo modificar los fondos de las diapositivas mediante programación?**
-   - Sí, Aspose.Slides proporciona API para cambiar la configuración de fondo de forma dinámica.
+**¿Puedo modificar los fondos de las diapositivas mediante programación?**  
+Sí, Aspose.Slides proporciona API para cambiar la configuración de fondo de forma dinámica.
 
-3. **¿Aspose.Slides es solo para aplicaciones .NET?**
-   - No, admite varios lenguajes, incluidos Java, C++ y más.
+**¿Aspose.Slides es solo para aplicaciones .NET?**  
+No, admite varios lenguajes, incluidos Java, C++ y más.
 
-4. **¿Cómo puedo manejar errores al acceder a las propiedades de la diapositiva?**
-   - Implemente bloques try-catch alrededor de su código para administrar las excepciones con elegancia.
+**¿Cómo puedo manejar errores al acceder a las propiedades de la diapositiva?**  
+Implemente bloques try-catch alrededor de su código para administrar las excepciones con elegancia.
 
-5. **¿Cuáles son las opciones de licencia para Aspose.Slides?**
-   - Las opciones incluyen una prueba gratuita, una licencia temporal o la compra de una licencia permanente.
+**¿Cuáles son las opciones de licencia para Aspose.Slides?**  
+Las opciones incluyen una prueba gratuita, una licencia temporal o la compra de una licencia permanente.
 
 ## Recursos
 

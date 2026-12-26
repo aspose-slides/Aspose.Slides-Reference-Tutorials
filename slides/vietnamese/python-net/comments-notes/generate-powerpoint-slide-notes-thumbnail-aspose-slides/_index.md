@@ -125,16 +125,21 @@ Các bước tiếp theo có thể bao gồm khám phá thêm nhiều tính năn
 **Kêu gọi hành động:** Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn và xem nó cải thiện khả năng xử lý bài thuyết trình của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để tùy chỉnh kích thước hình thu nhỏ?**
-   - Điều chỉnh `desired_x` Và `desired_y` trong các phép tính tỷ lệ.
-3. **Tập lệnh này có thể xử lý nhiều slide cùng lúc không?**
-   - Có, hãy sửa đổi vòng lặp để lặp lại tất cả các slide nếu cần.
-4. **Những lỗi thường gặp khi tạo hình thu nhỏ là gì?**
-   - Kiểm tra đường dẫn tệp, phiên bản thư viện và phương pháp quản lý bộ nhớ.
-5. **Làm thế nào để khắc phục sự cố về tỷ lệ trong hình thu nhỏ của tôi?**
-   - Xem lại các tính toán về tỷ lệ để đảm bảo chúng phù hợp với kích thước đầu ra mong muốn.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để tùy chỉnh kích thước hình thu nhỏ?**  
+Điều chỉnh `desired_x` Và `desired_y` trong các phép tính tỷ lệ.
+
+**Tập lệnh này có thể xử lý nhiều slide cùng lúc không?**  
+Có, hãy sửa đổi vòng lặp để lặp lại tất cả các slide nếu cần.
+
+**Những lỗi thường gặp khi tạo hình thu nhỏ là gì?**  
+Kiểm tra đường dẫn tệp, phiên bản thư viện và phương pháp quản lý bộ nhớ.
+
+**Làm thế nào để khắc phục sự cố về tỷ lệ trong hình thu nhỏ của tôi?**  
+Xem lại các tính toán về tỷ lệ để đảm bảo chúng phù hợp với kích thước đầu ra mong muốn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

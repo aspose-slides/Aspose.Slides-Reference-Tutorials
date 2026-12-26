@@ -155,20 +155,20 @@ Sonraki adımlar olarak, gelişmiş sunum yönetimi için Aspose.Slides'ın daha
 
 ## SSS Bölümü
 
-1. **PowerPoint'te OLE nesnesi nedir?**
-   - OLE (Nesne Bağlama ve Gömme) nesnesi, Excel sayfaları veya PDF'ler gibi farklı dosya türlerini bir PowerPoint slaydına yerleştirmenize olanak tanır.
+**PowerPoint'te OLE nesnesi nedir?**  
+OLE (Nesne Bağlama ve Gömme) nesnesi, Excel sayfaları veya PDF'ler gibi farklı dosya türlerini bir PowerPoint slaydına yerleştirmenize olanak tanır.
 
-2. **Eski PowerPoint sürümleriyle uyumluluğu nasıl sağlayabilirim?**
-   - Çıkardığınız dosyaları farklı PowerPoint sürümlerinde uyumluluk kontrolleri için test edin.
+**Eski PowerPoint sürümleriyle uyumluluğu nasıl sağlayabilirim?**  
+Çıkardığınız dosyaları farklı PowerPoint sürümlerinde uyumluluk kontrolleri için test edin.
 
-3. **Aspose.Slides OLE nesnelerinin dışında başka dosya türlerini de çıkarabilir mi?**
-   - Evet, sunumların içine yerleştirilmiş çeşitli multimedya ve belge formatlarını işleyebilir.
+**Aspose.Slides OLE nesnelerinin dışında başka dosya türlerini de çıkarabilir mi?**  
+Evet, sunumların içine yerleştirilmiş çeşitli multimedya ve belge formatlarını işleyebilir.
 
-4. **OLE verilerini çıkarırken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında dosya yolu hataları, izin reddi veya OLE olmayan şekillerin dönüştürülmeye çalışılması yer alır `OleObjectFrame`.
+**OLE verilerini çıkarırken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları, izin reddi veya OLE olmayan şekillerin dönüştürülmeye çalışılması yer alır `OleObjectFrame`.
 
-5. **Büyük PowerPoint dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Slaytları artımlı olarak işlemeyi ve bellek kullanımını dikkatli bir şekilde yönetmeyi düşünün.
+**Büyük PowerPoint dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Slaytları artımlı olarak işlemeyi ve bellek kullanımını dikkatli bir şekilde yönetmeyi düşünün.
 
 ## Kaynaklar
 

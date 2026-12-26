@@ -160,16 +160,20 @@ Cambiar filas y columnas en gráficos con Aspose.Slides para .NET es una forma e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar filas y columnas en todos los gráficos de una presentación?**
-   - Recorra cada diapositiva, identifique los gráficos y aplíquelos. `SwitchRowColumn()` método.
-2. **¿Puede esta función gestionar grandes conjuntos de datos?**
-   - Sí, pero optimice el rendimiento administrando la memoria de manera efectiva como se discutió.
-3. **¿Qué sucede si los datos del gráfico están vacíos?**
-   - El método se ejecutará sin errores; sin embargo, no afectará la visualización hasta que se completen los datos.
-4. **¿Es esto compatible con otros marcos .NET?**
-   - Aspose.Slides para .NET admite varias versiones de .NET; consulte las notas de compatibilidad en la documentación.
-5. **¿Cómo puedo volver a la orientación original de filas y columnas?**
-   - Vuelva a aplicar el `SwitchRowColumn()` método nuevamente en los mismos datos del gráfico.
+**¿Cómo puedo cambiar filas y columnas en todos los gráficos de una presentación?**  
+Recorra cada diapositiva, identifique los gráficos y aplíquelos. `SwitchRowColumn()` método.
+
+**¿Puede esta función gestionar grandes conjuntos de datos?**  
+Sí, pero optimice el rendimiento administrando la memoria de manera efectiva como se discutió.
+
+**¿Qué sucede si los datos del gráfico están vacíos?**  
+El método se ejecutará sin errores; sin embargo, no afectará la visualización hasta que se completen los datos.
+
+**¿Es esto compatible con otros marcos .NET?**  
+Aspose.Slides para .NET admite varias versiones de .NET; consulte las notas de compatibilidad en la documentación.
+
+**¿Cómo puedo volver a la orientación original de filas y columnas?**  
+Vuelva a aplicar el `SwitchRowColumn()` método nuevamente en los mismos datos del gráfico.
 
 ## Recursos
 

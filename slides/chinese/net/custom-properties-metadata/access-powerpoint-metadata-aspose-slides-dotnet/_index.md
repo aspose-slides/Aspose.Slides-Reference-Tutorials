@@ -134,16 +134,21 @@ Console.WriteLine("Title : " + documentProperties.Title);
 - 探索 Aspose.Slides 的其他功能，以编程方式进一步增强您的演示文稿。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个允许开发人员在 .NET 应用程序中管理 PowerPoint 文件的库，包括创建、编辑和转换演示文稿。
-2. **如何开始使用 Aspose.Slides for .NET？**
-   - 通过 NuGet 包管理器或使用上面提供的 .NET CLI 命令安装库。
-3. **我可以访问 PPTX 文件中的自定义属性吗？**
-   - 是的，Aspose.Slides 支持访问内置和自定义文档属性。
-4. **访问演示属性的一些常见用例有哪些？**
-   - 使用它来跟踪文档版本、分析元数据或与其他企业系统集成。
-5. **Aspose.Slides 免费试用有什么限制吗？**
-   - 免费试用允许您测试功能，但可能会有使用限制，例如输出文件上的水印。
+
+**什么是 Aspose.Slides for .NET？**  
+一个允许开发人员在 .NET 应用程序中管理 PowerPoint 文件的库，包括创建、编辑和转换演示文稿。
+
+**如何开始使用 Aspose.Slides for .NET？**  
+通过 NuGet 包管理器或使用上面提供的 .NET CLI 命令安装库。
+
+**我可以访问 PPTX 文件中的自定义属性吗？**  
+是的，Aspose.Slides 支持访问内置和自定义文档属性。
+
+**访问演示属性的一些常见用例有哪些？**  
+使用它来跟踪文档版本、分析元数据或与其他企业系统集成。
+
+**Aspose.Slides 免费试用有什么限制吗？**  
+免费试用允许您测试功能，但可能会有使用限制，例如输出文件上的水印。
 
 ## 资源
 - **文档：** [Aspose.Slides for .NET 文档](https://reference.aspose.com/slides/net/)

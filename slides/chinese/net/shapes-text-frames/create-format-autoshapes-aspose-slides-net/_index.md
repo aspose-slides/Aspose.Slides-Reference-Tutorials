@@ -157,20 +157,20 @@ Aspose.Slides for .NET 可用于各种场景，例如：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个允许开发人员在 .NET 应用程序中以编程方式创建、编辑和转换 PowerPoint 演示文稿的库。
+**什么是 Aspose.Slides for .NET？**  
+一个允许开发人员在 .NET 应用程序中以编程方式创建、编辑和转换 PowerPoint 演示文稿的库。
 
-2. **如何安装 Aspose.Slides for .NET？**
-   - 您可以使用 NuGet 包管理器或 CLI 命令来安装它，如上所述。
+**如何安装 Aspose.Slides for .NET？**  
+您可以使用 NuGet 包管理器或 CLI 命令来安装它，如上所述。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。建议购买临时或永久许可证才能使用完整功能。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。建议购买临时或永久许可证才能使用完整功能。
 
-4. **在哪里可以找到更多 Aspose.Slides 使用示例？**
-   - 检查 [官方文档](https://reference.aspose.com/slides/net/) 以及各种用例和代码示例的论坛。
+**在哪里可以找到更多 Aspose.Slides 使用示例？**  
+检查 [官方文档](https://reference.aspose.com/slides/net/) 以及各种用例和代码示例的论坛。
 
-5. **如果我遇到问题，可以获得什么样的支持？**
-   - 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
+**如果我遇到问题，可以获得什么样的支持？**  
+您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
 
 ## 资源
 

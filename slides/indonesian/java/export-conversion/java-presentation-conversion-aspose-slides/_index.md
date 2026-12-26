@@ -99,16 +99,22 @@ Struktur ini menjamin bahwa sumber daya dilepaskan secara otomatis, bahkan jika 
 ## Kesimpulan
 Anda kini telah menguasai dasar-dasar mengonversi presentasi menggunakan Aspose.Slides untuk Java sekaligus memastikan manajemen sumber daya yang efisien. Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitur-fitur tambahan yang disediakan oleh Aspose.Slides atau mengintegrasikannya dengan sistem lain yang Anda gunakan. Siap menerapkan solusi ini dalam proyek Anda sendiri? Cobalah dan lihat bagaimana solusi ini menyederhanakan tugas konversi presentasi Anda!
 ## Bagian FAQ
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Slides untuk Java?**
-   - Anda memerlukan JDK 16 atau lebih baru dan IDE yang kompatibel seperti IntelliJ IDEA atau Eclipse.
-2. **Bagaimana cara memulai uji coba gratis Aspose.Slides?**
-   - Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/slides/java/) untuk mengunduh pustaka dan mulai bereksperimen.
-3. **Bisakah saya mengonversi presentasi ke format selain XPS?**
-   - Ya, Aspose.Slides mendukung berbagai format keluaran termasuk PDF, PNG, dan banyak lagi.
-4. **Apa yang harus saya lakukan jika konversi presentasi saya gagal?**
-   - Pastikan jalur berkas Anda benar dan periksa pengecualian di blok coba yang mungkin memberikan petunjuk.
-5. **Apakah ada batasan berapa banyak presentasi yang dapat saya konversi sekaligus?**
-   - Walaupun Aspose.Slides sendiri tidak memberlakukan batasan, sumber daya sistem dapat memengaruhi efisiensi pemrosesan batch.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides untuk Java?**  
+Anda memerlukan JDK 16 atau lebih baru dan IDE yang kompatibel seperti IntelliJ IDEA atau Eclipse.
+
+**Bagaimana cara memulai uji coba gratis Aspose.Slides?**  
+Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/slides/java/) untuk mengunduh pustaka dan mulai bereksperimen.
+
+**Bisakah saya mengonversi presentasi ke format selain XPS?**  
+Ya, Aspose.Slides mendukung berbagai format keluaran termasuk PDF, PNG, dan banyak lagi.
+
+**Apa yang harus saya lakukan jika konversi presentasi saya gagal?**  
+Pastikan jalur berkas Anda benar dan periksa pengecualian di blok coba yang mungkin memberikan petunjuk.
+
+**Apakah ada batasan berapa banyak presentasi yang dapat saya konversi sekaligus?**  
+Walaupun Aspose.Slides sendiri tidak memberlakukan batasan, sumber daya sistem dapat memengaruhi efisiensi pemrosesan batch.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)
 - [Unduh](https://releases.aspose.com/slides/java/)

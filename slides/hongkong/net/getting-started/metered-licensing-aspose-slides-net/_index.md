@@ -144,16 +144,20 @@ Console.WriteLine($"Is metered license accepted: {Metered.IsMeteredLicensed()}")
 
 ## 常見問題部分
 
-1. **什麼是計量許可？**
-   - 它允許您根據實際使用情況付費，透過防止過度使用來優化成本。
-2. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照說明進行操作。
-3. **計量許可可以與其他 Aspose 產品一起使用嗎？**
-   - 是的，不同平台的各種 Aspose API 都提供類似的功能。
-4. **如果超出了我的 API 限制會發生什麼？**
-   - 使用將暫停，直到您的下一個計費週期或分配額外的資源。
-5. **如何解決計量許可問題？**
-   - 檢查金鑰的有效性並監控 API 使用情況以識別潛在問題。
+**什麼是計量許可？**  
+它允許您根據實際使用情況付費，透過防止過度使用來優化成本。
+
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照說明進行操作。
+
+**計量許可可以與其他 Aspose 產品一起使用嗎？**  
+是的，不同平台的各種 Aspose API 都提供類似的功能。
+
+**如果超出了我的 API 限制會發生什麼？**  
+使用將暫停，直到您的下一個計費週期或分配額外的資源。
+
+**如何解決計量許可問題？**  
+檢查金鑰的有效性並監控 API 使用情況以識別潛在問題。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

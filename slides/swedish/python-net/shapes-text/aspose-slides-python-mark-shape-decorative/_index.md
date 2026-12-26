@@ -112,16 +112,20 @@ Du har lärt dig hur du använder Aspose.Slides för Python för att lägga till
 
 ## FAQ-sektion
 
-1. **Vad händer när man markerar en form som dekorativ?**
-   - Det säkerställer att formens position och storlek förblir oförändrad under layoutjusteringar.
-2. **Hur kan jag testa den här funktionen utan begränsningar?**
-   - Skaffa en tillfällig licens från Aspose för att låsa upp full funktionalitet för teständamål.
-3. **Kan jag använda Aspose.Slides med andra Python-bibliotek?**
-   - Ja, det integreras bra med olika databehandlings- och visualiseringsverktyg.
-4. **Vad händer om formen inte är korrekt markerad som dekorativ?**
-   - Se till att du har ställt in `is_decorative = True` omedelbart efter att formen skapats.
-5. **Finns det några begränsningar för att markera former som dekorativa?**
-   - Dekorativa egenskaper gäller främst vid layoutändringar och påverkar eventuellt inte manuella justeringar efter att de skapats.
+**Vad händer när man markerar en form som dekorativ?**  
+Det säkerställer att formens position och storlek förblir oförändrad under layoutjusteringar.
+
+**Hur kan jag testa den här funktionen utan begränsningar?**  
+Skaffa en tillfällig licens från Aspose för att låsa upp full funktionalitet för teständamål.
+
+**Kan jag använda Aspose.Slides med andra Python-bibliotek?**  
+Ja, det integreras bra med olika databehandlings- och visualiseringsverktyg.
+
+**Vad händer om formen inte är korrekt markerad som dekorativ?**  
+Se till att du har ställt in `is_decorative = True` omedelbart efter att formen skapats.
+
+**Finns det några begränsningar för att markera former som dekorativa?**  
+Dekorativa egenskaper gäller främst vid layoutändringar och påverkar eventuellt inte manuella justeringar efter att de skapats.
 
 ## Resurser
 

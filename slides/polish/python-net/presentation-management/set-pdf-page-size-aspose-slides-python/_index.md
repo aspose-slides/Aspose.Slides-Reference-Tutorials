@@ -141,20 +141,20 @@ Gotowy, aby zacząć eksportować swoje prezentacje jak profesjonalista? Spróbu
 
 ## Sekcja FAQ
 
-1. **Jak mogę się upewnić, że moja treść zmieści się na stronie pliku PDF?**
-   - Używać `slides.SlideSizeScaleType.ENSURE_FIT` podczas ustawiania rozmiaru slajdu.
+**Jak mogę się upewnić, że moja treść zmieści się na stronie pliku PDF?**  
+Używać `slides.SlideSizeScaleType.ENSURE_FIT` podczas ustawiania rozmiaru slajdu.
 
-2. **Czy mogę ustawić niestandardowe rozmiary stron inne niż A4 lub Letter?**
-   - Tak, Aspose.Slides pozwala na niestandardowe wymiary za pośrednictwem `set_size()` z określonymi parametrami szerokości i wysokości.
+**Czy mogę ustawić niestandardowe rozmiary stron inne niż A4 lub Letter?**  
+Tak, Aspose.Slides pozwala na niestandardowe wymiary za pośrednictwem `set_size()` z określonymi parametrami szerokości i wysokości.
 
-3. **Jaka rozdzielczość jest wystarczająca do eksportu do pliku PDF?**
-   - Aby uzyskać wydruk wysokiej jakości, zaleca się rozdzielczość 600 DPI (punktów na cal).
+**Jaka rozdzielczość jest wystarczająca do eksportu do pliku PDF?**  
+Aby uzyskać wydruk wysokiej jakości, zaleca się rozdzielczość 600 DPI (punktów na cal).
 
-4. **Jak mogę sprawnie prowadzić duże prezentacje?**
-   - Przed eksportem rozważ podzielenie dużych plików na mniejsze lub zoptymalizowanie rozdzielczości obrazu.
+**Jak mogę sprawnie prowadzić duże prezentacje?**  
+Przed eksportem rozważ podzielenie dużych plików na mniejsze lub zoptymalizowanie rozdzielczości obrazu.
 
-5. **Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) I [Forum wsparcia](https://forum.aspose.com/c/slides/11).
+**Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) I [Forum wsparcia](https://forum.aspose.com/c/slides/11).
 
 ## Zasoby
 

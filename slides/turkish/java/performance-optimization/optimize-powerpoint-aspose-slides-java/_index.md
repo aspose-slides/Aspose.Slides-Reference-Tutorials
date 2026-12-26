@@ -148,16 +148,21 @@ Artık Java'da Aspose.Slides kullanarak PowerPoint sunumlarını optimize etmek 
 Bir sonraki adım olarak, slayt dönüştürme veya gelişmiş düzenleme özellikleri gibi Aspose.Slides'ın ek işlevlerini keşfedin. Denemeye hazır mısınız? Bu çözümleri bugün uygulayın ve farkı kendiniz görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides Java ne için kullanılır?**
-   - PowerPoint sunumlarını programlı olarak yönetmek, kullanılmayan slaytları kaldırmak gibi görevlerin yapılmasına olanak sağlamak için kullanılır.
-2. **Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**
-   - Öncelikle kütüphaneyi projenize bağımlılık olarak ekleyin ve yukarıda belirtilen kurulum adımlarını izleyin.
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeye başlayabilir veya özelliklerini değerlendirmek için geçici bir lisans alabilirsiniz.
-4. **Kullanılmayan slaytları kaldırırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru dosya yollarını ve uyumlu JDK sürümlerini sağlayın. `Presentation` Bellek sızıntılarını önlemek için nesneler.
-5. **Kullanılmayan slaytları kaldırmak performansı nasıl artırır?**
-   - Dosya boyutunu küçültür, yükleme sürelerini hızlandırır ve genel sunum verimliliğini artırır.
+
+**Aspose.Slides Java ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak yönetmek, kullanılmayan slaytları kaldırmak gibi görevlerin yapılmasına olanak sağlamak için kullanılır.
+
+**Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**  
+Öncelikle kütüphaneyi projenize bağımlılık olarak ekleyin ve yukarıda belirtilen kurulum adımlarını izleyin.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeye başlayabilir veya özelliklerini değerlendirmek için geçici bir lisans alabilirsiniz.
+
+**Kullanılmayan slaytları kaldırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru dosya yollarını ve uyumlu JDK sürümlerini sağlayın. `Presentation` Bellek sızıntılarını önlemek için nesneler.
+
+**Kullanılmayan slaytları kaldırmak performansı nasıl artırır?**  
+Dosya boyutunu küçültür, yükleme sürelerini hızlandırır ve genel sunum verimliliğini artırır.
 
 ## Kaynaklar
 - [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

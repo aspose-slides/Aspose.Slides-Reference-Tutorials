@@ -138,16 +138,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Slides által kín
 
 ## GYIK szekció
 
-1. **Hogyan alkalmazhatok különböző stílusokat egyetlen bekezdésen belül?**
-   - Használd a `end_paragraph_portion_format` tulajdonság a bekezdés végén található részek formázásának beállításához.
-2. **Módosíthatom a betűtípusokat és méreteket az Aspose.Slides-ben?**
-   - Igen, testreszabhatja mind a betűtípusokat, mind a méreteket olyan tulajdonságok használatával, mint például `font_height` és `latin_font`.
-3. **Lehetséges az Aspose.Slides integrálása más programozási nyelvekkel?**
-   - Bár ez az oktatóanyag a Pythonra összpontosít, az Aspose.Slides .NET-hez, Java-hoz és más platformokhoz is elérhető.
-4. **Mi van, ha telepítési hibákat tapasztalok a pip használatával?**
-   - Győződjön meg arról, hogy a Python környezete megfelelően van konfigurálva, és hogy rendelkezik hálózati hozzáféréssel a csomagok letöltéséhez.
-5. **Hol találok támogatást, ha problémáim vannak?**
-   - Látogass el az Aspose fórumokra, vagy tekintsd meg az átfogó dokumentációjukat hibaelhárítási tippekért és közösségi támogatásért.
+**Hogyan alkalmazhatok különböző stílusokat egyetlen bekezdésen belül?**  
+Használd a `end_paragraph_portion_format` tulajdonság a bekezdés végén található részek formázásának beállításához.
+
+**Módosíthatom a betűtípusokat és méreteket az Aspose.Slides-ben?**  
+Igen, testreszabhatja mind a betűtípusokat, mind a méreteket olyan tulajdonságok használatával, mint például `font_height` és `latin_font`.
+
+**Lehetséges az Aspose.Slides integrálása más programozási nyelvekkel?**  
+Bár ez az oktatóanyag a Pythonra összpontosít, az Aspose.Slides .NET-hez, Java-hoz és más platformokhoz is elérhető.
+
+**Mi van, ha telepítési hibákat tapasztalok a pip használatával?**  
+Győződjön meg arról, hogy a Python környezete megfelelően van konfigurálva, és hogy rendelkezik hálózati hozzáféréssel a csomagok letöltéséhez.
+
+**Hol találok támogatást, ha problémáim vannak?**  
+Látogass el az Aspose fórumokra, vagy tekintsd meg az átfogó dokumentációjukat hibaelhárítási tippekért és közösségi támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -145,20 +145,20 @@ En suivant ce guide, vous avez appris à créer et personnaliser des SmartArt da
 
 ## Section FAQ
 
-1. **Quelle est la meilleure mise en page pour un organigramme de processus ?**
-   - Le `BasicProcess` la mise en page est idéale pour les processus simples.
+**Quelle est la meilleure mise en page pour un organigramme de processus ?**  
+Le `BasicProcess` la mise en page est idéale pour les processus simples.
 
-2. **Comment inverser la direction SmartArt par programmation ?**
-   - Utilisez le `setReversed(true)` méthode pour changer l'orientation.
+**Comment inverser la direction SmartArt par programmation ?**  
+Utilisez le `setReversed(true)` méthode pour changer l'orientation.
 
-3. **Puis-je utiliser Aspose.Slides sans acheter immédiatement une licence ?**
-   - Oui, commencez par un essai gratuit ou obtenez une licence temporaire à des fins de test.
+**Puis-je utiliser Aspose.Slides sans acheter immédiatement une licence ?**  
+Oui, commencez par un essai gratuit ou obtenez une licence temporaire à des fins de test.
 
-4. **Où puis-je trouver plus d’exemples de manipulation SmartArt ?**
-   - Visite [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des échantillons.
+**Où puis-je trouver plus d’exemples de manipulation SmartArt ?**  
+Visite [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des échantillons.
 
-5. **Quelle est la configuration système requise pour exécuter Aspose.Slides sur Java ?**
-   - Assurez-vous que JDK 16 ou une version ultérieure est installé et que votre environnement prend en charge Maven/Gradle.
+**Quelle est la configuration système requise pour exécuter Aspose.Slides sur Java ?**  
+Assurez-vous que JDK 16 ou une version ultérieure est installé et que votre environnement prend en charge Maven/Gradle.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

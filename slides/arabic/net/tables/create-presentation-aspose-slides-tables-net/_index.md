@@ -135,20 +135,20 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**
-   - استخدم .NET CLI أو Package Manager Console أو NuGet Package Manager UI.
+**كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**  
+استخدم .NET CLI أو Package Manager Console أو NuGet Package Manager UI.
 
-2. **هل يمكنني إضافة جداول متعددة إلى شريحة واحدة؟**
-   - نعم يمكنك الاتصال `AddTable` عدة مرات بمعلمات مختلفة.
+**هل يمكنني إضافة جداول متعددة إلى شريحة واحدة؟**  
+نعم يمكنك الاتصال `AddTable` عدة مرات بمعلمات مختلفة.
 
-3. **ما هي تنسيقات الملفات التي يدعمها Aspose.Slides لـ .NET؟**
-   - يدعم PPTX، PDF، SVG، والمزيد.
+**ما هي تنسيقات الملفات التي يدعمها Aspose.Slides لـ .NET؟**  
+يدعم PPTX، PDF، SVG، والمزيد.
 
-4. **كيف أتعامل مع الترخيص في طلبي؟**
-   - قم بتعيين الترخيص باستخدام `License` الفئة المقدمة من قبل Aspose.
+**كيف أتعامل مع الترخيص في طلبي؟**  
+قم بتعيين الترخيص باستخدام `License` الفئة المقدمة من قبل Aspose.
 
-5. **أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Slides؟**
-   - يزور [وثائق Aspose](https://reference.aspose.com/slides/net/) للحصول على إرشادات وأمثلة مفصلة.
+**أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Slides؟**  
+يزور [وثائق Aspose](https://reference.aspose.com/slides/net/) للحصول على إرشادات وأمثلة مفصلة.
 
 ## موارد
 

@@ -125,16 +125,21 @@ Langkah selanjutnya dapat mencakup penjelajahan lebih banyak fitur Aspose.Slides
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi ini meningkatkan penanganan presentasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang tangguh untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menyesuaikan dimensi gambar mini?**
-   - Menyesuaikan `desired_x` Dan `desired_y` dalam perhitungan skala.
-3. **Bisakah skrip ini menangani beberapa slide sekaligus?**
-   - Ya, modifikasi loop untuk mengulang semua slide jika diperlukan.
-4. **Apa saja kesalahan umum saat membuat gambar mini?**
-   - Periksa jalur berkas, versi pustaka, dan praktik manajemen memori.
-5. **Bagaimana cara memecahkan masalah penskalaan pada gambar mini saya?**
-   - Tinjau kembali perhitungan skala Anda untuk memastikan kesesuaiannya dengan dimensi keluaran yang diinginkan.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang tangguh untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menyesuaikan dimensi gambar mini?**  
+Menyesuaikan `desired_x` Dan `desired_y` dalam perhitungan skala.
+
+**Bisakah skrip ini menangani beberapa slide sekaligus?**  
+Ya, modifikasi loop untuk mengulang semua slide jika diperlukan.
+
+**Apa saja kesalahan umum saat membuat gambar mini?**  
+Periksa jalur berkas, versi pustaka, dan praktik manajemen memori.
+
+**Bagaimana cara memecahkan masalah penskalaan pada gambar mini saya?**  
+Tinjau kembali perhitungan skala Anda untuk memastikan kesesuaiannya dengan dimensi keluaran yang diinginkan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

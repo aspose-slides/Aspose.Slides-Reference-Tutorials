@@ -134,20 +134,20 @@ Ya aprendió a manipular las propiedades de fuente en PowerPoint con Aspose.Slid
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca .NET que permite la manipulación de presentaciones de PowerPoint.
+**¿Qué es Aspose.Slides?**  
+Una biblioteca .NET que permite la manipulación de presentaciones de PowerPoint.
 
-2. **¿Cómo cambio el color del texto en una diapositiva?**
-   - Utilice el `SolidFillColor` propiedad dentro de la `FillFormat` de una porción.
+**¿Cómo cambio el color del texto en una diapositiva?**  
+Utilice el `SolidFillColor` propiedad dentro de la `FillFormat` de una porción.
 
-3. **¿Puedo aplicar varios estilos de fuente a la vez?**
-   - Sí, puedes establecer propiedades de negrita y cursiva simultáneamente en partes.
+**¿Puedo aplicar varios estilos de fuente a la vez?**  
+Sí, puedes establecer propiedades de negrita y cursiva simultáneamente en partes.
 
-4. **¿Qué pasa si encuentro un error al guardar mi presentación?**
-   - Asegúrese de que las rutas de los archivos sean correctas y verifique si hay problemas de permisos.
+**¿Qué pasa si encuentro un error al guardar mi presentación?**  
+Asegúrese de que las rutas de los archivos sean correctas y verifique si hay problemas de permisos.
 
-5. **¿Cómo actualizo Aspose.Slides en mi proyecto?**
-   - Utilice el Administrador de paquetes NuGet para buscar e instalar actualizaciones.
+**¿Cómo actualizo Aspose.Slides en mi proyecto?**  
+Utilice el Administrador de paquetes NuGet para buscar e instalar actualizaciones.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

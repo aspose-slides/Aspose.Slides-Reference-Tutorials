@@ -159,16 +159,21 @@ def save_presentation(presentation, output_directory):
 透過嘗試更複雜的實現或與其他系統集成，您可以更深入地探索！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 允許開發人員以程式方式操作 PowerPoint 文件的庫。
-2. **如何更改文字方塊中的字體大小？**
-   - 使用 `portion_format.font_height` 以磅為單位設定所需的大小。
-3. **我可以使用系統上未安裝的自訂字體嗎？**
-   - 是的，但它們需要在運行時能夠被 Aspose.Slides 存取。
-4. **是否可以對多個段落套用不同的樣式？**
-   - 當然，你可以使用 `paragraphs` 收藏。
-5. **如何有效率地處理大型簡報？**
-   - 實現批次處理並使用上下文管理器管理資源。
+
+**什麼是 Aspose.Slides for Python？**  
+允許開發人員以程式方式操作 PowerPoint 文件的庫。
+
+**如何更改文字方塊中的字體大小？**  
+使用 `portion_format.font_height` 以磅為單位設定所需的大小。
+
+**我可以使用系統上未安裝的自訂字體嗎？**  
+是的，但它們需要在運行時能夠被 Aspose.Slides 存取。
+
+**是否可以對多個段落套用不同的樣式？**  
+當然，你可以使用 `paragraphs` 收藏。
+
+**如何有效率地處理大型簡報？**  
+實現批次處理並使用上下文管理器管理資源。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

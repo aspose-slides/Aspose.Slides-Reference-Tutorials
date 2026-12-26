@@ -154,20 +154,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz PPTX fájlokat 
 Készen állsz kipróbálni? Kezdd a könyvtár letöltésével és a fent leírtak szerint a projekted beállításával!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Az Aspose.Slides for Java lehetővé teszi a fejlesztők számára PowerPoint prezentációk létrehozását, módosítását, konvertálását és kezelését Java alkalmazásokban Microsoft Office nélkül.
 
-2. **Hogyan szabhatom testre a JPEG minőségét konvertálás közben?**
-   - Használat `pdfOptions.setJpegQuality((byte) desiredQuality);` ahol `desiredQuality` egy bájtérték, amely a kívánt minőségi szintet jelöli (0-100).
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Az Aspose.Slides for Java lehetővé teszi a fejlesztők számára PowerPoint prezentációk létrehozását, módosítását, konvertálását és kezelését Java alkalmazásokban Microsoft Office nélkül.
 
-3. **Konvertálhatok más formátumokat PDF-be az Aspose.Slides for Java segítségével?**
-   - Bár elsősorban PowerPoint fájlokra összpontosít, az Aspose.Slides más prezentációs formátumok, például az ODP és a PPSX PDF-be konvertálását is támogatja.
+**Hogyan szabhatom testre a JPEG minőségét konvertálás közben?**  
+Használat `pdfOptions.setJpegQuality((byte) desiredQuality);` ahol `desiredQuality` egy bájtérték, amely a kívánt minőségi szintet jelöli (0-100).
 
-4. **Van mód arra, hogy konkrét megfelelőségi szinteket állítsak be a kimeneti PDF-hez?**
-   - Igen, használom `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` ahol `PDF_VERSION` az egyik elérhető PdfCompliance állandó.
+**Konvertálhatok más formátumokat PDF-be az Aspose.Slides for Java segítségével?**  
+Bár elsősorban PowerPoint fájlokra összpontosít, az Aspose.Slides más prezentációs formátumok, például az ODP és a PPSX PDF-be konvertálását is támogatja.
 
-5. **Mi van, ha a konvertált PDF-emben értékelési vízjel van?**
-   - Győződjön meg arról, hogy érvényes licencet alkalmazott az alkalmazására az Aspose licencelési dokumentációjának megfelelően.
+**Van mód arra, hogy konkrét megfelelőségi szinteket állítsak be a kimeneti PDF-hez?**  
+Igen, használom `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` ahol `PDF_VERSION` az egyik elérhető PdfCompliance állandó.
+
+**Mi van, ha a konvertált PDF-emben értékelési vízjel van?**  
+Győződjön meg arról, hogy érvényes licencet alkalmazott az alkalmazására az Aspose licencelési dokumentációjának megfelelően.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

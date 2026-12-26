@@ -145,16 +145,21 @@ Aspose.Slides ile normal görünüm durumu yapılandırmasında ustalaşmak, sun
 **Sonraki Adımlar:** Aspose.Slides'ta daha fazla özelleştirme seçeneğini keşfedin veya daha iyi kullanıcı etkileşimi ve netlik için bu teknikleri mevcut projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet kullanıcı arayüzünü kullanın.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için geçici veya satın alınmış bir lisans başvurusunda bulunmayı düşünün.
-3. **Görünüm özelliklerini yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sunum yolunuzun doğru olduğundan emin olun ve her zaman elden çıkarın `Presentation` Bellek sızıntılarını önlemek için nesneleri düzgün bir şekilde düzenleyin.
-4. **Sunumlardaki görüntü sorunlarını nasıl giderebilirim?**
-   - Görünüm özelliklerine uygulanan ayarları iki kez kontrol edin ve tutarlılık açısından farklı cihazlarda test edin.
-5. **Aspose.Slides diğer sistemlerle entegre edilebilir mi?**
-   - Evet, veritabanları, web servisleri veya özel uygulamalarla birlikte kullanılabilen kapsamlı API'ler sunar.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet kullanıcı arayüzünü kullanın.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için geçici veya satın alınmış bir lisans başvurusunda bulunmayı düşünün.
+
+**Görünüm özelliklerini yapılandırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Sunum yolunuzun doğru olduğundan emin olun ve her zaman elden çıkarın `Presentation` Bellek sızıntılarını önlemek için nesneleri düzgün bir şekilde düzenleyin.
+
+**Sunumlardaki görüntü sorunlarını nasıl giderebilirim?**  
+Görünüm özelliklerine uygulanan ayarları iki kez kontrol edin ve tutarlılık açısından farklı cihazlarda test edin.
+
+**Aspose.Slides diğer sistemlerle entegre edilebilir mi?**  
+Evet, veritabanları, web servisleri veya özel uygulamalarla birlikte kullanılabilen kapsamlı API'ler sunar.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

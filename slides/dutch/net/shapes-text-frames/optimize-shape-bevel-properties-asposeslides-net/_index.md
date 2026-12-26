@@ -125,16 +125,20 @@ Ontdek de extra functies van Aspose.Slides om je presentaties verder te personal
 
 ## FAQ-sectie
 
-1. **Wat is een afschuiningseffect in PowerPoint?**
-   - Een afschuining voegt diepte toe, waardoor vormen driedimensionaal lijken.
-2. **Kan ik deze technieken op alle soorten dia's toepassen?**
-   - Ja, als de vorm 3D-opmaakfuncties ondersteunt.
-3. **Is Aspose.Slides gratis te gebruiken?**
-   - U kunt beginnen met een gratis proefversie of een tijdelijke licentie ter evaluatie.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Verwerk alleen de noodzakelijke elementen en beheer het geheugengebruik effectief.
-5. **Waar kan ik meer informatie over Aspose.Slides vinden?**
-   - Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/slides/net/).
+**Wat is een afschuiningseffect in PowerPoint?**  
+Een afschuining voegt diepte toe, waardoor vormen driedimensionaal lijken.
+
+**Kan ik deze technieken op alle soorten dia's toepassen?**  
+Ja, als de vorm 3D-opmaakfuncties ondersteunt.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+U kunt beginnen met een gratis proefversie of een tijdelijke licentie ter evaluatie.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Verwerk alleen de noodzakelijke elementen en beheer het geheugengebruik effectief.
+
+**Waar kan ik meer informatie over Aspose.Slides vinden?**  
+Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

@@ -180,22 +180,17 @@ Redo att komma igång? Besök [Aspose.Slides för Java-dokumentation](https://re
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides med hjälp av Maven eller Gradle?**
-   
-   Följ stegen som beskrivs i avsnittet "Konfigurera Aspose.Slides för Java" för att lägga till beroenden via Maven eller Gradle.
+**Hur installerar jag Aspose.Slides med hjälp av Maven eller Gradle?**  
+Följ stegen som beskrivs i avsnittet "Konfigurera Aspose.Slides för Java" för att lägga till beroenden via Maven eller Gradle.
 
-2. **Vad ska jag göra om mina matematiska ekvationer inte återges korrekt?**
-   
-   Kontrollera din `MathematicalText` formatering och se till att alla kopplingar och upphöjda skript är korrekt inställda.
+**Vad ska jag göra om mina matematiska ekvationer inte återges korrekt?**  
+Kontrollera din `MathematicalText` formatering och se till att alla kopplingar och upphöjda skript är korrekt inställda.
 
-3. **Kan jag använda Aspose.Slides för Java i kommersiella applikationer?**
-   
-   Ja, men du måste skaffa en licens från [Aspose](https://purchase.aspose.com/buy).
+**Kan jag använda Aspose.Slides för Java i kommersiella applikationer?**  
+Ja, men du måste skaffa en licens från [Aspose](https://purchase.aspose.com/buy).
 
-4. **Finns det stöd för andra programmeringsspråk?**
-   
-   Ja, Aspose erbjuder bibliotek för .NET, C++ och mer.
+**Finns det stöd för andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för .NET, C++ och mer.
 
-5. **Hur kan jag optimera prestandan när jag arbetar med stora presentationer?**
-   
-   Hantera resurser effektivt och kassera oanvända föremål omedelbart.
+**Hur kan jag optimera prestandan när jag arbetar med stora presentationer?**  
+Hantera resurser effektivt och kassera oanvända föremål omedelbart.

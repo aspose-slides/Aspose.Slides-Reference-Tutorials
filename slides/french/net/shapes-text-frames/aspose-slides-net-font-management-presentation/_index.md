@@ -142,16 +142,20 @@ Prêt à mettre en œuvre ces techniques ? Lancez-vous [documentation](https://
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de manipuler des présentations PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Envisagez d'obtenir un essai gratuit ou une licence temporaire pour bénéficier de toutes les fonctionnalités.
-3. **Comment installer Aspose.Slides dans mon projet .NET ?**
-   - Utilisez l’une des méthodes d’installation décrites ci-dessus pour l’ajouter à votre projet via NuGet.
-4. **Que sont les polices intégrées et pourquoi doivent-elles être utilisées ?**
-   - Les polices intégrées garantissent que les présentations s'affichent correctement sur différents appareils en incluant les données de police dans le fichier lui-même.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides pour .NET ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/net/) ou [Page de téléchargement](https://releases.aspose.com/slides/net/) pour plus d'informations et d'assistance.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de manipuler des présentations PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez d'obtenir un essai gratuit ou une licence temporaire pour bénéficier de toutes les fonctionnalités.
+
+**Comment installer Aspose.Slides dans mon projet .NET ?**  
+Utilisez l’une des méthodes d’installation décrites ci-dessus pour l’ajouter à votre projet via NuGet.
+
+**Que sont les polices intégrées et pourquoi doivent-elles être utilisées ?**  
+Les polices intégrées garantissent que les présentations s'affichent correctement sur différents appareils en incluant les données de police dans le fichier lui-même.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides pour .NET ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/net/) ou [Page de téléchargement](https://releases.aspose.com/slides/net/) pour plus d'informations et d'assistance.
 
 ## Ressources
 - **Documentation:** [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

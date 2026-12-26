@@ -160,16 +160,20 @@ En iyi performansı korumak için:
 
 ## SSS Bölümü
 
-1. **Bir sunumun tüm grafiklerindeki satırlar ve sütunlar arasında nasıl geçiş yapabilirim?**
-   - Her slaytta ilerleyin, grafikleri belirleyin ve uygulayın `SwitchRowColumn()` yöntem.
-2. **Bu özellik büyük veri kümelerini işleyebilir mi?**
-   - Evet, ancak daha önce tartışıldığı gibi belleği etkili bir şekilde yöneterek performansı optimize edin.
-3. **Grafik verileri boşsa ne olur?**
-   - Yöntem hata vermeden yürütülecektir; ancak veriler doldurulana kadar görselleştirmeyi etkilemeyecektir.
-4. **Bu diğer .NET framework'leriyle uyumlu mu?**
-   - Aspose.Slides for .NET birden fazla .NET sürümünü destekler; belgelerdeki uyumluluk notlarını kontrol edin.
-5. **Orijinal satır-sütun yönlendirmesine nasıl geri dönebilirim?**
-   - Tekrar uygulayın `SwitchRowColumn()` Aynı grafik verileri üzerinde tekrar yöntem.
+**Bir sunumun tüm grafiklerindeki satırlar ve sütunlar arasında nasıl geçiş yapabilirim?**  
+Her slaytta ilerleyin, grafikleri belirleyin ve uygulayın `SwitchRowColumn()` yöntem.
+
+**Bu özellik büyük veri kümelerini işleyebilir mi?**  
+Evet, ancak daha önce tartışıldığı gibi belleği etkili bir şekilde yöneterek performansı optimize edin.
+
+**Grafik verileri boşsa ne olur?**  
+Yöntem hata vermeden yürütülecektir; ancak veriler doldurulana kadar görselleştirmeyi etkilemeyecektir.
+
+**Bu diğer .NET framework'leriyle uyumlu mu?**  
+Aspose.Slides for .NET birden fazla .NET sürümünü destekler; belgelerdeki uyumluluk notlarını kontrol edin.
+
+**Orijinal satır-sütun yönlendirmesine nasıl geri dönebilirim?**  
+Tekrar uygulayın `SwitchRowColumn()` Aynı grafik verileri üzerinde tekrar yöntem.
 
 ## Kaynaklar
 

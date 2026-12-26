@@ -133,16 +133,21 @@ Animowanie tekstu litera po literze za pomocą Aspose.Slides dla .NET może znac
 **Wezwanie do działania**:Spróbuj zastosować te animacje już dziś i zobacz, jaką różnicę mogą zrobić!
 
 ## Sekcja FAQ
-1. **Czy mogę animować tekst za pomocą słów, a nie liter?**
-   - Tak, możesz użyć `AnimateTextType.ByWord` do animacji słowo po słowie.
-2. **Jakie są wymagania systemowe Aspose.Slides?**
-   - Wymagany jest .NET Framework 4.6.1 lub nowszy i zgodne środowisko IDE.
-3. **Jak rozwiązywać problemy z animacją?**
-   - Sprawdź dokumentację interfejsu API, upewnij się, że parametry są prawidłowe i przejrzyj dzienniki błędów.
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
-5. **Czy Aspose.Slides współpracuje z innymi bibliotekami .NET?**
-   - Tak, dobrze integruje się z różnymi komponentami i bibliotekami .NET.
+
+**Czy mogę animować tekst za pomocą słów, a nie liter?**  
+Tak, możesz użyć `AnimateTextType.ByWord` do animacji słowo po słowie.
+
+**Jakie są wymagania systemowe Aspose.Slides?**  
+Wymagany jest .NET Framework 4.6.1 lub nowszy i zgodne środowisko IDE.
+
+**Jak rozwiązywać problemy z animacją?**  
+Sprawdź dokumentację interfejsu API, upewnij się, że parametry są prawidłowe i przejrzyj dzienniki błędów.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+
+**Czy Aspose.Slides współpracuje z innymi bibliotekami .NET?**  
+Tak, dobrze integruje się z różnymi komponentami i bibliotekami .NET.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).

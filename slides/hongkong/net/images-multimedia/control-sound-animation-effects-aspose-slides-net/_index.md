@@ -140,11 +140,21 @@ pres.Save(outPath, SaveFormat.Pptx);
 請隨意在您的專案中實施這些解決方案，並分享您可能有的任何反饋或問題！
 
 ## 常見問題部分
-1. **什麼是 `StopPreviousSound` 財產？** 當幻燈片上觸發新的動畫效果時，它會停止任何先前的聲音。
-2. **如何安裝 Aspose.Slides for .NET？** 使用 `.NET CLI`、套件管理器控制台或 NuGet UI，如本指南前面所示。
-3. **能 `StopPreviousSound` 可以與所有類型的聲音一起使用嗎？** 是的，它適用於幻燈片上與動畫效果相關的任何聲音。
-4. **在哪裡可以找到更多有關 Aspose.Slides 的資源？** 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以及提供的其他資源連結。
-5. **如果我的簡報無法正確保存，我該怎麼辦？** 確保所有檔案路徑正確，並檢查您在指定目錄中寫入檔案的權限。
+
+**什麼是 `StopPreviousSound` 財產？**  
+當幻燈片上觸發新的動畫效果時，它會停止任何先前的聲音。
+
+**如何安裝 Aspose.Slides for .NET？**  
+使用 `.NET CLI`、套件管理器控制台或 NuGet UI，如本指南前面所示。
+
+**能 `StopPreviousSound` 可以與所有類型的聲音一起使用嗎？**  
+是的，它適用於幻燈片上與動畫效果相關的任何聲音。
+
+**在哪裡可以找到更多有關 Aspose.Slides 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以及提供的其他資源連結。
+
+**如果我的簡報無法正確保存，我該怎麼辦？**  
+確保所有檔案路徑正確，並檢查您在指定目錄中寫入檔案的權限。
 
 ## 資源
 - **文件**： [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)

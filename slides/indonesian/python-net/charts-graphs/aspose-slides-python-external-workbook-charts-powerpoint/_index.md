@@ -167,17 +167,17 @@ Siap mencoba solusi ini sendiri? Pelajari kodenya dan mulailah membuat presentas
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah kesalahan jalur file saat menyalin buku kerja?**
-   - Pastikan jalur ditentukan dengan benar, gunakan jalur absolut untuk kejelasan jika diperlukan, dan periksa izin direktori.
+**Bagaimana cara memecahkan masalah kesalahan jalur file saat menyalin buku kerja?**  
+Pastikan jalur ditentukan dengan benar, gunakan jalur absolut untuk kejelasan jika diperlukan, dan periksa izin direktori.
 
-2. **Bisakah Aspose.Slides menangani kumpulan data besar dalam bagan?**
-   - Ya, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem. Pertimbangkan untuk mengoptimalkan kumpulan data sebelum integrasi.
+**Bisakah Aspose.Slides menangani kumpulan data besar dalam bagan?**  
+Ya, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem. Pertimbangkan untuk mengoptimalkan kumpulan data sebelum integrasi.
 
-3. **Apakah mungkin untuk memperbarui bagan secara dinamis selama presentasi?**
-   - Bagan yang ditautkan ke buku kerja eksternal dapat diperbarui dengan menyegarkan file Excel sumber dan membuka kembali PowerPoint.
+**Apakah mungkin untuk memperbarui bagan secara dinamis selama presentasi?**  
+Bagan yang ditautkan ke buku kerja eksternal dapat diperbarui dengan menyegarkan file Excel sumber dan membuka kembali PowerPoint.
 
-4. **Apa saja masalah umum saat menyiapkan Aspose.Slides untuk Python?**
-   - Masalah umum meliputi kesalahan instalasi, kebingungan pengaturan lisensi, dan masalah kompatibilitas versi dengan Python.
+**Apa saja masalah umum saat menyiapkan Aspose.Slides untuk Python?**  
+Masalah umum meliputi kesalahan instalasi, kebingungan pengaturan lisensi, dan masalah kompatibilitas versi dengan Python.
 
-5. **Bagaimana cara mendapatkan lisensi sementara untuk akses fitur lengkap?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu, memberikan waktu tambahan untuk mengevaluasi kemampuan produk.
+**Bagaimana cara mendapatkan lisensi sementara untuk akses fitur lengkap?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu, memberikan waktu tambahan untuk mengevaluasi kemampuan produk.

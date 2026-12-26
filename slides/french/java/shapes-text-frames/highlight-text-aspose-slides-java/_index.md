@@ -155,16 +155,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides pour Java pour auto
 - Intégrez Aspose.Slides dans les applications Java existantes pour la génération automatisée de rapports.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint par programmation dans différents langages, dont Java.
-2. **Puis-je utiliser Aspose.Slides avec d’autres formats de fichiers ?**
-   - Oui, il prend en charge les fichiers PPTX, PPT, PDF, ODP et plus encore.
-3. **Existe-t-il une version gratuite d'Aspose.Slides ?**
-   - Vous pouvez commencer avec une licence temporaire pour une évaluation sans limitations de fonctionnalités.
-4. **Comment résoudre les erreurs courantes avec Aspose.Slides ?**
-   - Vérifiez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour des solutions et des conseils tirés des expériences d'autres développeurs.
-5. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, il est optimisé pour les performances ; pensez aux meilleures pratiques comme l'utilisation de try-with-resources pour la gestion de la mémoire.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint par programmation dans différents langages, dont Java.
+
+**Puis-je utiliser Aspose.Slides avec d’autres formats de fichiers ?**  
+Oui, il prend en charge les fichiers PPTX, PPT, PDF, ODP et plus encore.
+
+**Existe-t-il une version gratuite d'Aspose.Slides ?**  
+Vous pouvez commencer avec une licence temporaire pour une évaluation sans limitations de fonctionnalités.
+
+**Comment résoudre les erreurs courantes avec Aspose.Slides ?**  
+Vérifiez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour des solutions et des conseils tirés des expériences d'autres développeurs.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, il est optimisé pour les performances ; pensez aux meilleures pratiques comme l'utilisation de try-with-resources pour la gestion de la mémoire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

@@ -118,16 +118,21 @@ tym samouczku omówiono ustawianie rozmiarów slajdów w programie PowerPoint pr
 **Następne kroki**:Eksperymentuj z różnymi rozmiarami slajdów w swoich projektach i zintegruj tę funkcjonalność z większymi procesami automatyzacji.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides`.
-2. **Jakie są opcje licencjonowania Aspose.Slides?**
-   - Możesz zakupić pełną licencję lub uzyskać tymczasową licencję w celach ewaluacyjnych.
-3. **Czy w Aspose.Slides mogę ustawić inne rozmiary slajdów niż A4?**
-   - Tak, możesz określić wymiary niestandardowe za pomocą `set_size(width, height)` metoda.
-4. **Co zrobić, jeśli po zmianie rozmiaru slajdu moja treść nie zmieści się na ekranie?**
-   - Używać `slides.SlideSizeScaleType.ENSURE_FIT` aby dostosować zawartość bez zniekształceń.
-5. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Tak, obsługuje szeroką gamę formatów PowerPoint, w tym PPT i PPTX.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides`.
+
+**Jakie są opcje licencjonowania Aspose.Slides?**  
+Możesz zakupić pełną licencję lub uzyskać tymczasową licencję w celach ewaluacyjnych.
+
+**Czy w Aspose.Slides mogę ustawić inne rozmiary slajdów niż A4?**  
+Tak, możesz określić wymiary niestandardowe za pomocą `set_size(width, height)` metoda.
+
+**Co zrobić, jeśli po zmianie rozmiaru slajdu moja treść nie zmieści się na ekranie?**  
+Używać `slides.SlideSizeScaleType.ENSURE_FIT` aby dostosować zawartość bez zniekształceń.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Tak, obsługuje szeroką gamę formatów PowerPoint, w tym PPT i PPTX.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

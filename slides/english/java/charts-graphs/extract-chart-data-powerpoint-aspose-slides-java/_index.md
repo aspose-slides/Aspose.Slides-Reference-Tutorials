@@ -184,16 +184,21 @@ By now, you should have a solid understanding of how to extract chart data from 
 Ready to take your skills further? Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Slides Java used for?**
-   - It’s a powerful library for managing PowerPoint presentations programmatically.
-2. **Can I extract chart data from multiple slides at once?**
-   - Yes, loop through the `presentation.getSlides()` collection to access charts on different slides.
-3. **How do I handle large PowerPoint files with Aspose.Slides Java?**
-   - Ensure adequate memory allocation and consider breaking down tasks into smaller parts if needed.
-4. **What are the limitations of using a free trial for Aspose.Slides?**
-   - The free trial may impose restrictions on file size or number of slides processed.
-5. **How can I get support if I encounter issues with Aspose.Slides Java?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance and community advice.
+
+**What is Aspose.Slides Java used for?**  
+It’s a powerful library for managing PowerPoint presentations programmatically.
+
+**Can I extract chart data from multiple slides at once?**  
+Yes, loop through the `presentation.getSlides()` collection to access charts on different slides.
+
+**How do I handle large PowerPoint files with Aspose.Slides Java?**  
+Ensure adequate memory allocation and consider breaking down tasks into smaller parts if needed.
+
+**What are the limitations of using a free trial for Aspose.Slides?**  
+The free trial may impose restrictions on file size or number of slides processed.
+
+**How can I get support if I encounter issues with Aspose.Slides Java?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance and community advice.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

@@ -134,16 +134,20 @@ Experimentera med olika övergångstyper och utforska ytterligare funktioner i A
 
 ## FAQ-sektion
 
-1. **Vilka andra övergångar finns det?**
-   - Du kan också använda `TransitionType.Wipe`, `TransitionType.Fade`och mer för varierande effekter.
-2. **Hur kan jag hantera prestanda med stora filer?**
-   - Överväg att optimera bildinnehållet och bearbeta bilder i mindre omgångar.
-3. **Kan Aspose.Slides fungera med andra filformat?**
-   - Ja, den stöder olika format som PDF och bilder, vilket ger mångsidiga alternativ för presentationer.
-4. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att sökvägen till utdatakatalogen är korrekt och kontrollera projektets behörigheter.
-5. **Hur får jag en fullständig licens för Aspose.Slides?**
-   - Besök [Köp Aspose](https://purchase.aspose.com/buy) för att utforska licensalternativ skräddarsydda efter dina behov.
+**Vilka andra övergångar finns det?**  
+Du kan också använda `TransitionType.Wipe`, `TransitionType.Fade`och mer för varierande effekter.
+
+**Hur kan jag hantera prestanda med stora filer?**  
+Överväg att optimera bildinnehållet och bearbeta bilder i mindre omgångar.
+
+**Kan Aspose.Slides fungera med andra filformat?**  
+Ja, den stöder olika format som PDF och bilder, vilket ger mångsidiga alternativ för presentationer.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att sökvägen till utdatakatalogen är korrekt och kontrollera projektets behörigheter.
+
+**Hur får jag en fullständig licens för Aspose.Slides?**  
+Besök [Köp Aspose](https://purchase.aspose.com/buy) för att utforska licensalternativ skräddarsydda efter dina behov.
 
 ## Resurser
 

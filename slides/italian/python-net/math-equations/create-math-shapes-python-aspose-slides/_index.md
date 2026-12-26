@@ -150,20 +150,20 @@ Ora hai solide basi per creare e manipolare forme matematiche utilizzando Aspose
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Un'API completa per creare e gestire le presentazioni di PowerPoint a livello di programmazione.
+**Che cos'è Aspose.Slides?**  
+Un'API completa per creare e gestire le presentazioni di PowerPoint a livello di programmazione.
 
-2. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, è disponibile una prova gratuita con utilizzo limitato.
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, è disponibile una prova gratuita con utilizzo limitato.
 
-3. **Come gestire le espressioni matematiche complesse?**
-   - Utilizzare il `MathBlock` e classi correlate per costruire complesse strutture matematiche.
+**Come gestire le espressioni matematiche complesse?**  
+Utilizzare il `MathBlock` e classi correlate per costruire complesse strutture matematiche.
 
-4. **È possibile integrarlo con altre librerie?**
-   - Certamente, Aspose.Slides può essere combinato con altre librerie Python per funzionalità migliorate.
+**È possibile integrarlo con altre librerie?**  
+Certamente, Aspose.Slides può essere combinato con altre librerie Python per funzionalità migliorate.
 
-5. **Dove posso trovare maggiori informazioni sulle opzioni di formattazione del testo matematico?**
-   - Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/) per dettagli più approfonditi.
+**Dove posso trovare maggiori informazioni sulle opzioni di formattazione del testo matematico?**  
+Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/) per dettagli più approfonditi.
 
 ## Risorse
 

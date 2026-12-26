@@ -123,16 +123,20 @@ def get_effective_values():
 
 ## 常見問題部分
 
-1. **什麼是「Aspose.Slides Python」？**
-   - 一個強大的函式庫，使用 Python 以程式設計方式建立、修改和管理 PowerPoint 簡報。
-2. **如何處理多張投影片？**
-   - 循環 `pres.slides` 單獨存取每張投影片。
-3. **我可以從簡報中的所有文字方塊中提取值嗎？**
-   - 是的，迭代 `pres.slides[].shapes[]` 到達每個形狀並檢查文字框架屬性。
-4. **有效值有什麼用處？**
-   - 它們有助於確定最終應用的樣式，這對於確保格式一致至關重要。
-5. **Aspose.Slides 可以免費使用嗎？**
-   - 有試用版可用；完整功能需要購買許可證或臨時許可證。
+**什麼是「Aspose.Slides Python」？**  
+一個強大的函式庫，使用 Python 以程式設計方式建立、修改和管理 PowerPoint 簡報。
+
+**如何處理多張投影片？**  
+循環 `pres.slides` 單獨存取每張投影片。
+
+**我可以從簡報中的所有文字方塊中提取值嗎？**  
+是的，迭代 `pres.slides[].shapes[]` 到達每個形狀並檢查文字框架屬性。
+
+**有效值有什麼用處？**  
+它們有助於確定最終應用的樣式，這對於確保格式一致至關重要。
+
+**Aspose.Slides 可以免費使用嗎？**  
+有試用版可用；完整功能需要購買許可證或臨時許可證。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

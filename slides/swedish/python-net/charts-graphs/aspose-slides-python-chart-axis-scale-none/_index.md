@@ -94,16 +94,21 @@ Du har lärt dig hur du anpassar diagramaxelskalor med Aspose.Slides för Python
 Implementera denna lösning i ett projekt för att förbättra datapresentationen!
 
 ## FAQ-sektion
-1. **Hur uppdaterar jag Aspose.Slides?**
-   - Använda `pip install --upgrade aspose.slides`.
-2. **Kan jag ställa in både horisontell och vertikal axelskalning till INGEN?**
-   - Ja, använd `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Vad händer om mitt diagram inte sparas korrekt?**
-   - Kontrollera filsökvägarna och se till att din utdatakatalog är skrivbar.
-4. **Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**
-   - Aspose.Slides erbjuder inte direkt förhandsgranskning, utan itererar med mindre skript tills man är nöjd.
-5. **Hur hanterar jag olika diagramtyper?**
-   - Ersätta `ChartType.AREA` med andra typer som `Bar`, `Line`, etc., efter behov.
+
+**Hur uppdaterar jag Aspose.Slides?**  
+Använda `pip install --upgrade aspose.slides`.
+
+**Kan jag ställa in både horisontell och vertikal axelskalning till INGEN?**  
+Ja, använd `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Vad händer om mitt diagram inte sparas korrekt?**  
+Kontrollera filsökvägarna och se till att din utdatakatalog är skrivbar.
+
+**Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**  
+Aspose.Slides erbjuder inte direkt förhandsgranskning, utan itererar med mindre skript tills man är nöjd.
+
+**Hur hanterar jag olika diagramtyper?**  
+Ersätta `ChartType.AREA` med andra typer som `Bar`, `Line`, etc., efter behov.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

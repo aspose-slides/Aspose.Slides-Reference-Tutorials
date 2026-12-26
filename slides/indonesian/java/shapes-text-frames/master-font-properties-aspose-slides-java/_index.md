@@ -119,16 +119,21 @@ Jelajahi lebih jauh dengan bereksperimen dengan fitur lain yang ditawarkan oleh 
 Siap menerapkan apa yang telah Anda pelajari? Mulailah menerapkan teknik-teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan gaya font baru?**
-   - Menggunakan `FontData` untuk menentukan jenis font baru dan menerapkannya ke bagian seperti yang ditunjukkan di atas.
-2. **Bisakah saya mengubah warna teks untuk beberapa bagian sekaligus?**
-   - Ya, ulangi bagian-bagian dalam paragraf atau slide untuk menerapkan perubahan secara kolektif.
-3. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis.
-4. **Bagaimana cara menangani masalah ketersediaan font?**
-   - Verifikasi apakah font telah terinstal pada sistem Anda; jika tidak, gunakan opsi cadangan dalam Aspose.Slides.
-5. **Apakah ada cara untuk melihat dulu perubahan sebelum menyimpan?**
-   - Meskipun pratinjau langsung tidak tersedia, Anda dapat membuka presentasi secara manual di PowerPoint setelah membuat perubahan program untuk memverifikasinya.
+
+**Bagaimana cara menambahkan gaya font baru?**  
+Menggunakan `FontData` untuk menentukan jenis font baru dan menerapkannya ke bagian seperti yang ditunjukkan di atas.
+
+**Bisakah saya mengubah warna teks untuk beberapa bagian sekaligus?**  
+Ya, ulangi bagian-bagian dalam paragraf atau slide untuk menerapkan perubahan secara kolektif.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis.
+
+**Bagaimana cara menangani masalah ketersediaan font?**  
+Verifikasi apakah font telah terinstal pada sistem Anda; jika tidak, gunakan opsi cadangan dalam Aspose.Slides.
+
+**Apakah ada cara untuk melihat dulu perubahan sebelum menyimpan?**  
+Meskipun pratinjau langsung tidak tersedia, Anda dapat membuka presentasi secara manual di PowerPoint setelah membuat perubahan program untuk memverifikasinya.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

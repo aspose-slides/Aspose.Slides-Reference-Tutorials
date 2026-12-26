@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Az útmutató követésével megtanultad, hogyan ágyazhatsz be hatékonyan Excel-fájlokat OLE-objektumokként az Aspose.Slides for Java használatával. Kísérletezz különböző konfigurációkkal, és fedezd fel a könyvtár által kínált további funkciókat. A következő lépések közé tartozik ezen technikák integrálása nagyobb projektekbe, vagy további Aspose.Slides-képességek felfedezése. Javasoljuk, hogy alkalmazd ezeket a megoldásokat a prezentációidban!
 
 ## GYIK szekció
-1. **Mi az az OLE objektumkeret?**
-   - Az OLE objektumkeret lehetővé teszi külső dokumentumok, például Excel fájlok beágyazását egy bemutató diájába.
-2. **Testreszabhatom a beágyazott objektum méretét?**
-   - Igen, add meg a méreteket az OLE objektum keretének kódban való hozzáadásakor.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és haladéktalanul szabaduljon meg az erőforrásoktól.
-4. **Milyen fájltípusok ágyazhatók be OLE objektumként az Aspose.Slides segítségével?**
-   - A gyakran támogatott formátumok közé tartozik az Excel, a Word, a PDF stb.
-5. **Hol találok további példákat és dokumentációt?**
-   - Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
+
+**Mi az az OLE objektumkeret?**  
+Az OLE objektumkeret lehetővé teszi külső dokumentumok, például Excel fájlok beágyazását egy bemutató diájába.
+
+**Testreszabhatom a beágyazott objektum méretét?**  
+Igen, add meg a méreteket az OLE objektum keretének kódban való hozzáadásakor.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és haladéktalanul szabaduljon meg az erőforrásoktól.
+
+**Milyen fájltípusok ágyazhatók be OLE objektumként az Aspose.Slides segítségével?**  
+A gyakran támogatott formátumok közé tartozik az Excel, a Word, a PDF stb.
+
+**Hol találok további példákat és dokumentációt?**  
+Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/java/)

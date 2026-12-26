@@ -139,16 +139,20 @@ Prêt à essayer ? Suivez ces étapes et découvrez comment elles optimisent vo
 
 ## Section FAQ
 
-1. **Puis-je exporter des présentations sans données OLE à l'aide d'Aspose.Slides Python ?**
-   - Oui, vous pouvez définir `include_ole_data` à False si les objets OLE ne sont pas nécessaires dans le PDF.
-2. **Existe-t-il une limite à la taille des fichiers PowerPoint que je peux traiter ?**
-   - Il n'y a pas de limite spécifique, mais les fichiers plus volumineux peuvent nécessiter plus de mémoire et de temps de traitement.
-3. **Comment gérer les présentations avec plusieurs objets intégrés ?**
-   - La même procédure s’applique : assurez-vous que toutes les données OLE sont incluses dans vos options d’exportation.
-4. **Cette méthode peut-elle être utilisée pour convertir des présentations dans des formats autres que PDF ?**
-   - Aspose.Slides prend en charge différents formats, bien que les méthodes spécifiques puissent varier.
-5. **Où puis-je trouver plus d’informations sur la gestion des éléments de présentation complexes ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des références API.
+**Puis-je exporter des présentations sans données OLE à l'aide d'Aspose.Slides Python ?**  
+Oui, vous pouvez définir `include_ole_data` à False si les objets OLE ne sont pas nécessaires dans le PDF.
+
+**Existe-t-il une limite à la taille des fichiers PowerPoint que je peux traiter ?**  
+Il n'y a pas de limite spécifique, mais les fichiers plus volumineux peuvent nécessiter plus de mémoire et de temps de traitement.
+
+**Comment gérer les présentations avec plusieurs objets intégrés ?**  
+La même procédure s’applique : assurez-vous que toutes les données OLE sont incluses dans vos options d’exportation.
+
+**Cette méthode peut-elle être utilisée pour convertir des présentations dans des formats autres que PDF ?**  
+Aspose.Slides prend en charge différents formats, bien que les méthodes spécifiques puissent varier.
+
+**Où puis-je trouver plus d’informations sur la gestion des éléments de présentation complexes ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des références API.
 
 ## Ressources
 

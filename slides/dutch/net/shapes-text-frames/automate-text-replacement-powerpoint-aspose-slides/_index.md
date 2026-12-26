@@ -165,16 +165,20 @@ Klaar om te implementeren? Probeer het uit in uw volgende project!
 
 ## FAQ-sectie
 
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Slides?**
-   - U hebt een .NET-ontwikkelomgeving en een basiskennis van C# nodig.
-2. **Hoe ga ik om met fouten tijdens het vervangen van tekst?**
-   - Controleer op null-verwijzingen en zorg dat de bestandspaden correct zijn.
-3. **Werkt deze methode met alle PowerPoint-versies?**
-   - Ja, Aspose.Slides ondersteunt verschillende PowerPoint-formaten.
-4. **Wat als mijn presentatie meerdere dia's heeft die bijgewerkt moeten worden?**
-   - Doorloop elke dia op dezelfde manier als getoond.
-5. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor .NET?**
-   - Er is een gratis proefperiode, maar voor volledige toegang moet u een licentie aanschaffen.
+**Wat zijn de vereisten voor het gebruik van Aspose.Slides?**  
+U hebt een .NET-ontwikkelomgeving en een basiskennis van C# nodig.
+
+**Hoe ga ik om met fouten tijdens het vervangen van tekst?**  
+Controleer op null-verwijzingen en zorg dat de bestandspaden correct zijn.
+
+**Werkt deze methode met alle PowerPoint-versies?**  
+Ja, Aspose.Slides ondersteunt verschillende PowerPoint-formaten.
+
+**Wat als mijn presentatie meerdere dia's heeft die bijgewerkt moeten worden?**  
+Doorloop elke dia op dezelfde manier als getoond.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor .NET?**  
+Er is een gratis proefperiode, maar voor volledige toegang moet u een licentie aanschaffen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

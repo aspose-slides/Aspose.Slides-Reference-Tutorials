@@ -121,16 +121,21 @@ Deze tutorial heeft je geholpen bij het aanpassen van diagramassen in PowerPoint
 - Overweeg de integratie van Aspose.Slides-functionaliteit in web- of desktoptoepassingen voor het automatisch genereren van presentaties.
 
 ## FAQ-sectie
-1. **Kan ik een andere eenheid dan miljoenen instellen?**
-   - Ja, u kunt verschillende `DisplayUnitType` waarden zoals duizenden, miljarden, enz., afhankelijk van de omvang van uw gegevens.
-2. **Is het mogelijk om de aslabels verder te formatteren?**
-   - Absoluut. Aspose.Slides biedt uitgebreide aanpassingsmogelijkheden voor grafiekelementen, inclusief aslabels.
-3. **Hoe kan ik grote datasets in grafieken verwerken zonder prestatieproblemen?**
-   - Overweeg om uw gegevens samen te vatten of te segmenteren en maak gebruik van de efficiënte geheugenbeheermethoden van Aspose.Slides.
-4. **Kan deze functie worden gebruikt met diagrammen in dia's die met andere methoden zijn gemaakt?**
-   - Ja, nadat u een grafiek aan een dia hebt toegevoegd, kunt u de eigenschappen ervan wijzigen met Aspose.Slides, ongeacht de methode waarop u de grafiek hebt gemaakt.
-5. **Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**
-   - Het Aspose-forum en de documentatie bieden uitgebreide informatiebronnen voor probleemoplossing. Voor specifieke vragen raden we aan contact op te nemen via hun ondersteuningskanalen.
+
+**Kan ik een andere eenheid dan miljoenen instellen?**  
+Ja, u kunt verschillende `DisplayUnitType` waarden zoals duizenden, miljarden, enz., afhankelijk van de omvang van uw gegevens.
+
+**Is het mogelijk om de aslabels verder te formatteren?**  
+Absoluut. Aspose.Slides biedt uitgebreide aanpassingsmogelijkheden voor grafiekelementen, inclusief aslabels.
+
+**Hoe kan ik grote datasets in grafieken verwerken zonder prestatieproblemen?**  
+Overweeg om uw gegevens samen te vatten of te segmenteren en maak gebruik van de efficiënte geheugenbeheermethoden van Aspose.Slides.
+
+**Kan deze functie worden gebruikt met diagrammen in dia's die met andere methoden zijn gemaakt?**  
+Ja, nadat u een grafiek aan een dia hebt toegevoegd, kunt u de eigenschappen ervan wijzigen met Aspose.Slides, ongeacht de methode waarop u de grafiek hebt gemaakt.
+
+**Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**  
+Het Aspose-forum en de documentatie bieden uitgebreide informatiebronnen voor probleemoplossing. Voor specifieke vragen raden we aan contact op te nemen via hun ondersteuningskanalen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

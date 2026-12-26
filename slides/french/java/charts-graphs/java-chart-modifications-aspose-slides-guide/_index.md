@@ -134,16 +134,21 @@ En suivant ce guide, vous avez appris à modifier des graphiques dans PowerPoint
 **Prochaines étapes**:Essayez d’appliquer ces modifications à différents types de graphiques et explorez les nombreuses options de personnalisation disponibles avec Aspose.Slides.
 
 ## Section FAQ
-1. **Comment gérer les licences pour une utilisation à long terme ?**
-   - Demandez une licence temporaire ou achetez un abonnement via [Site Web d'Aspose](https://purchase.aspose.com/buy).
-2. **Puis-je modifier plusieurs graphiques dans une présentation ?**
-   - Oui, parcourez les diapositives et les formes pour accéder à tous les graphiques.
-3. **Que se passe-t-il si les données de mon graphique dépassent les lignes disponibles dans la feuille de calcul ?**
-   - Assurez-vous que votre classeur est suffisamment grand ou augmentez dynamiquement sa taille avant de mettre à jour les valeurs.
-4. **Comment puis-je résoudre les problèmes liés aux installations d'Aspose.Slides ?**
-   - Vérifier [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour des solutions et des conseils courants.
-5. **Existe-t-il un moyen d’automatiser les modifications de graphiques dans les présentations par lots ?**
-   - Oui, utilisez des scripts pour parcourir les fichiers de présentation en appliquant les mêmes modifications.
+
+**Comment gérer les licences pour une utilisation à long terme ?**  
+Demandez une licence temporaire ou achetez un abonnement via [Site Web d'Aspose](https://purchase.aspose.com/buy).
+
+**Puis-je modifier plusieurs graphiques dans une présentation ?**  
+Oui, parcourez les diapositives et les formes pour accéder à tous les graphiques.
+
+**Que se passe-t-il si les données de mon graphique dépassent les lignes disponibles dans la feuille de calcul ?**  
+Assurez-vous que votre classeur est suffisamment grand ou augmentez dynamiquement sa taille avant de mettre à jour les valeurs.
+
+**Comment puis-je résoudre les problèmes liés aux installations d'Aspose.Slides ?**  
+Vérifier [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour des solutions et des conseils courants.
+
+**Existe-t-il un moyen d’automatiser les modifications de graphiques dans les présentations par lots ?**  
+Oui, utilisez des scripts pour parcourir les fichiers de présentation en appliquant les mêmes modifications.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

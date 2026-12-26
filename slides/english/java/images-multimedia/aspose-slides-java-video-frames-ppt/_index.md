@@ -176,16 +176,20 @@ You've now mastered the essentials of adding video frames in PowerPoint presenta
 
 ## FAQ Section
 
-1. **How do I set up Aspose.Slides for my first project?**
-   - Use Maven or Gradle to include the library in your project dependencies.
-2. **Can I add videos from different formats?**
-   - Yes, Aspose.Slides supports various video formats.
-3. **What should I consider when adding large videos?**
-   - Optimize your video files for size and performance.
-4. **How do I troubleshoot video playback issues in slides?**
-   - Ensure the video format is supported and check file paths.
-5. **Are there limitations on video frame sizes?**
-   - Frame sizes should fit within your slide dimensions; test different configurations for best results.
+**How do I set up Aspose.Slides for my first project?**  
+Use Maven or Gradle to include the library in your project dependencies.
+
+**Can I add videos from different formats?**  
+Yes, Aspose.Slides supports various video formats.
+
+**What should I consider when adding large videos?**  
+Optimize your video files for size and performance.
+
+**How do I troubleshoot video playback issues in slides?**  
+Ensure the video format is supported and check file paths.
+
+**Are there limitations on video frame sizes?**  
+Frame sizes should fit within your slide dimensions; test different configurations for best results.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

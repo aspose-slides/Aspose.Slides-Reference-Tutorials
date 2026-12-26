@@ -117,20 +117,20 @@ presentation = slides.Presentation()
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.
 
-2. **병합된 셀이란 무엇인가요?**
-   - 병합된 셀은 표 내에서 여러 셀을 하나의 큰 셀로 결합합니다.
+**병합된 셀이란 무엇인가요?**  
+병합된 셀은 표 내에서 여러 셀을 하나의 큰 셀로 결합합니다.
 
-3. **이 기능을 다른 프로그래밍 언어에서도 사용할 수 있나요?**
-   - Aspose.Slides는 .NET, Java 등도 지원합니다. 자세한 내용은 설명서를 확인하세요.
+**이 기능을 다른 프로그래밍 언어에서도 사용할 수 있나요?**  
+Aspose.Slides는 .NET, Java 등도 지원합니다. 자세한 내용은 설명서를 확인하세요.
 
-4. **설치 문제는 어떻게 해결하나요?**
-   - pip를 설치하는 동안 Python이 올바르게 설치되었고 인터넷에 연결되어 있는지 확인하세요.
+**설치 문제는 어떻게 해결하나요?**  
+pip를 설치하는 동안 Python이 올바르게 설치되었고 인터넷에 연결되어 있는지 확인하세요.
 
-5. **추가적으로 도움이 필요할 경우 어디에서 도움을 받을 수 있나요?**
-   - 방문하다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 공식적인 지원을 위해.
+**추가적으로 도움이 필요할 경우 어디에서 도움을 받을 수 있나요?**  
+방문하다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 공식적인 지원을 위해.
 
 ## 자원
 - **선적 서류 비치:** https://reference.aspose.com/slides/python-net/

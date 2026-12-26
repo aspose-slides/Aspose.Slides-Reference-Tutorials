@@ -139,16 +139,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam presentasi PowerPoint Anda beri
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for .NET digunakan?** 
-   Ini adalah pustaka untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bisakah saya mengubah warna elemen bagan lainnya dengan Aspose.Slides?**
-   Ya, Anda dapat menyesuaikan berbagai elemen bagan seperti titik data, sumbu, dan lainnya.
-3. **Apakah ada dukungan untuk .NET Core?**
-   Ya, Aspose.Slides mendukung .NET Standard, kompatibel dengan proyek .NET Core.
-4. **Bagaimana cara meminta lisensi sementara?**
-   Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukannya.
-5. **Apa persyaratan sistem untuk menjalankan Aspose.Slides?**
-   Pastikan lingkungan pengembangan Anda mendukung .NET Framework atau .NET Core, jika berlaku.
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bisakah saya mengubah warna elemen bagan lainnya dengan Aspose.Slides?**  
+Ya, Anda dapat menyesuaikan berbagai elemen bagan seperti titik data, sumbu, dan lainnya.
+
+**Apakah ada dukungan untuk .NET Core?**  
+Ya, Aspose.Slides mendukung .NET Standard, kompatibel dengan proyek .NET Core.
+
+**Bagaimana cara meminta lisensi sementara?**  
+Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukannya.
+
+**Apa persyaratan sistem untuk menjalankan Aspose.Slides?**  
+Pastikan lingkungan pengembangan Anda mendukung .NET Framework atau .NET Core, jika berlaku.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

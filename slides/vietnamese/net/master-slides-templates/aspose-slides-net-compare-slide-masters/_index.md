@@ -137,20 +137,20 @@ Thử nghiệm các tính năng bổ sung do Aspose.Slides cung cấp như hợp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể so sánh bố cục slide không?**
-   - Có, bạn có thể mở rộng cách tiếp cận này để so sánh các bố cục slide bằng cách lặp lại `presentation.Slides` thay vì `Masters`.
+**Tôi có thể so sánh bố cục slide không?**  
+Có, bạn có thể mở rộng cách tiếp cận này để so sánh các bố cục slide bằng cách lặp lại `presentation.Slides` thay vì `Masters`.
 
-2. **Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Sử dụng `LoadOptions` tham số trong `Presentation` hàm tạo để cung cấp mật khẩu.
+**Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng `LoadOptions` tham số trong `Presentation` hàm tạo để cung cấp mật khẩu.
 
-3. **Tôi phải xử lý sự khác biệt trong bản mẫu slide như thế nào?**
-   - Hãy cân nhắc việc tạo một báo cáo chi tiết nêu bật những điểm khác biệt để xem xét thủ công.
+**Tôi phải xử lý sự khác biệt trong bản mẫu slide như thế nào?**  
+Hãy cân nhắc việc tạo một báo cáo chi tiết nêu bật những điểm khác biệt để xem xét thủ công.
 
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng bạn cần có giấy phép để sử dụng đầy đủ chức năng.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng bạn cần có giấy phép để sử dụng đầy đủ chức năng.
 
-5. **Mã này có thể được điều chỉnh cho ứng dụng web không?**
-   - Chắc chắn rồi! Logic này có thể được tích hợp vào ASP.NET hoặc các nền tảng web dựa trên .NET khác.
+**Mã này có thể được điều chỉnh cho ứng dụng web không?**  
+Chắc chắn rồi! Logic này có thể được tích hợp vào ASP.NET hoặc các nền tảng web dựa trên .NET khác.
 
 ## Tài nguyên
 

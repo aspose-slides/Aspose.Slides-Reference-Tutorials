@@ -134,16 +134,20 @@ Farklı geçiş türlerini deneyin ve sunum becerilerinizi daha da geliştirmek 
 
 ## SSS Bölümü
 
-1. **Başka hangi geçişler mevcut?**
-   - Ayrıca şunu da kullanabilirsiniz: `TransitionType.Wipe`, `TransitionType.Fade`ve daha fazlası için çeşitli efektler.
-2. **Büyük dosyalarda performansı nasıl yönetebilirim?**
-   - Slayt içeriğini optimize etmeyi ve slaytları daha küçük gruplar halinde işlemeyi düşünün.
-3. **Aspose.Slides diğer dosya formatlarıyla çalışabilir mi?**
-   - Evet, PDF ve resim gibi çeşitli formatları destekleyerek sunumlar için çok yönlü seçenekler sunuyor.
-4. **Sunumum düzgün bir şekilde kaydedilmezse ne olur?**
-   - Çıktı dizin yolunun doğru olduğundan emin olun ve projenizin izinlerini kontrol edin.
-5. **Aspose.Slides için tam lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'u satın al](https://purchase.aspose.com/buy) İhtiyaçlarınıza uygun lisanslama seçeneklerini keşfetmek için.
+**Başka hangi geçişler mevcut?**  
+Ayrıca şunu da kullanabilirsiniz: `TransitionType.Wipe`, `TransitionType.Fade`ve daha fazlası için çeşitli efektler.
+
+**Büyük dosyalarda performansı nasıl yönetebilirim?**  
+Slayt içeriğini optimize etmeyi ve slaytları daha küçük gruplar halinde işlemeyi düşünün.
+
+**Aspose.Slides diğer dosya formatlarıyla çalışabilir mi?**  
+Evet, PDF ve resim gibi çeşitli formatları destekleyerek sunumlar için çok yönlü seçenekler sunuyor.
+
+**Sunumum düzgün bir şekilde kaydedilmezse ne olur?**  
+Çıktı dizin yolunun doğru olduğundan emin olun ve projenizin izinlerini kontrol edin.
+
+**Aspose.Slides için tam lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'u satın al](https://purchase.aspose.com/buy) İhtiyaçlarınıza uygun lisanslama seçeneklerini keşfetmek için.
 
 ## Kaynaklar
 

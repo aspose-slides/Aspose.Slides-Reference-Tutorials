@@ -97,16 +97,22 @@ Az Aspose.Slides használatakor vegye figyelembe a következő tippeket:
 Most már szilárd ismeretekkel kell rendelkezned a normál nézet állapotának optimalizálásáról prezentációkban az Aspose.Slides for Python használatával. Ezek a készségek javítják a prezentációk esztétikáját és használhatóságát különböző forgatókönyvekben.
 Következő lépésként fontold meg más Aspose.Slides funkciókkal való kísérletezést, vagy integráld ezeket a konfigurációkat a meglévő munkafolyamatodba. Próbáld ki ennek a megoldásnak a megvalósítását, hogy lásd a hatását!
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár PowerPoint fájlok kezeléséhez Pythonban.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Használhatok egy ingyenes próbaverziót?**
-   - Igen, kezdje egy ingyenes próbaverzióval az összes funkció megismeréséhez.
-4. **Mit jelent a RESTORED állapot vízszintes sávok esetén?**
-   - Az alapértelmezett nézetben több diát jelenít meg egymás mellett.
-5. **Hogyan segítenek a körvonal ikonok a prezentációkban?**
-   - Áttekintést nyújtanak a dia szerkezetéről, megkönnyítve a navigációt.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint fájlok kezeléséhez Pythonban.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Használhatok egy ingyenes próbaverziót?**  
+Igen, kezdje egy ingyenes próbaverzióval az összes funkció megismeréséhez.
+
+**Mit jelent a RESTORED állapot vízszintes sávok esetén?**  
+Az alapértelmezett nézetben több diát jelenít meg egymás mellett.
+
+**Hogyan segítenek a körvonal ikonok a prezentációkban?**  
+Áttekintést nyújtanak a dia szerkezetéről, megkönnyítve a navigációt.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose.Slides kiadások](https://releases.aspose.com/slides/python-net/)

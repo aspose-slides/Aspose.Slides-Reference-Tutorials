@@ -119,20 +119,20 @@ Agora você tem as habilidades necessárias para lidar com a proteção contra g
 
 ## Seção de perguntas frequentes
 
-1. **E se meu arquivo do PowerPoint ainda for exibido como protegido contra gravação após a remoção?**
-   - Certifique-se de ter uma licença válida e que nenhuma camada de proteção adicional esteja aplicada.
-   
-2. **Posso usar o Aspose.Slides para Python em várias plataformas?**
-   - Sim, é compatível com várias plataformas: Windows, macOS e Linux.
+**E se meu arquivo do PowerPoint ainda for exibido como protegido contra gravação após a remoção?**  
+Certifique-se de ter uma licença válida e que nenhuma camada de proteção adicional esteja aplicada.
 
-3. **Como lidar com apresentações grandes sem problemas de desempenho?**
-   - Otimize seu código e considere dividir as tarefas em operações menores.
+**Posso usar o Aspose.Slides para Python em várias plataformas?**  
+Sim, é compatível com várias plataformas: Windows, macOS e Linux.
 
-4. **Onde posso encontrar mais exemplos de uso do Aspose.Slides Python?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias e amostras detalhados.
+**Como lidar com apresentações grandes sem problemas de desempenho?**  
+Otimize seu código e considere dividir as tarefas em operações menores.
 
-5. **O que devo fazer se encontrar um erro durante a instalação?**
-   - Verifique a compatibilidade da sua versão do Python e certifique-se de que todas as dependências estejam instaladas corretamente.
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides Python?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias e amostras detalhados.
+
+**O que devo fazer se encontrar um erro durante a instalação?**  
+Verifique a compatibilidade da sua versão do Python e certifique-se de que todas as dependências estejam instaladas corretamente.
 
 ## Recursos
 

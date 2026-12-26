@@ -137,16 +137,20 @@ Gotowy, aby pójść dalej? Spróbuj wdrożyć to rozwiązanie w swoim następny
 
 ## Sekcja FAQ
 
-1. **Czy mogę dodać wiele filmów do jednego slajdu?**
-   - Tak, możesz wstawić wiele klatek wideo do tego samego slajdu, powtarzając `add_video_frame` metoda.
-2. **Jakie są ograniczenia formatu plików wideo?**
-   - Aspose.Slides obsługuje popularne formaty, takie jak MP4 i AVI. Sprawdź konkretną dokumentację pod kątem aktualizacji dotyczących obsługiwanych typów.
-3. **Jak rozwiązywać problemy z odtwarzaniem w programie PowerPoint?**
-   - Upewnij się, że Twój kodek wideo jest zgodny z programem PowerPoint lub przekonwertuj go na powszechnie obsługiwany format.
-4. **Czy istnieje ograniczenie rozmiaru osadzonego filmu?**
-   - Chociaż Aspose.Slides dobrze radzi sobie z dużymi plikami, należy wziąć pod uwagę rozmiar pliku ze względu na wydajność i przenośność.
-5. **Czy mogę używać tej funkcji w innych aplikacjach Python?**
-   - Oczywiście! Ta funkcjonalność jest wszechstronna i może być zintegrowana z dowolnym projektem opartym na Pythonie, który wymaga manipulacji PowerPoint.
+**Czy mogę dodać wiele filmów do jednego slajdu?**  
+Tak, możesz wstawić wiele klatek wideo do tego samego slajdu, powtarzając `add_video_frame` metoda.
+
+**Jakie są ograniczenia formatu plików wideo?**  
+Aspose.Slides obsługuje popularne formaty, takie jak MP4 i AVI. Sprawdź konkretną dokumentację pod kątem aktualizacji dotyczących obsługiwanych typów.
+
+**Jak rozwiązywać problemy z odtwarzaniem w programie PowerPoint?**  
+Upewnij się, że Twój kodek wideo jest zgodny z programem PowerPoint lub przekonwertuj go na powszechnie obsługiwany format.
+
+**Czy istnieje ograniczenie rozmiaru osadzonego filmu?**  
+Chociaż Aspose.Slides dobrze radzi sobie z dużymi plikami, należy wziąć pod uwagę rozmiar pliku ze względu na wydajność i przenośność.
+
+**Czy mogę używać tej funkcji w innych aplikacjach Python?**  
+Oczywiście! Ta funkcjonalność jest wszechstronna i może być zintegrowana z dowolnym projektem opartym na Pythonie, który wymaga manipulacji PowerPoint.
 
 ## Zasoby
 

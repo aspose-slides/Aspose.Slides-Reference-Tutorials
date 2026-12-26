@@ -134,16 +134,21 @@ In deze tutorial hebben we onderzocht hoe je toegang krijgt tot ingebouwde prese
 - Ontdek andere functies van Aspose.Slides om uw presentaties programmatisch verder te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars PowerPoint-bestanden in .NET-toepassingen kunnen beheren. Ze kunnen bijvoorbeeld presentaties maken, bewerken en converteren.
-2. **Hoe ga ik aan de slag met Aspose.Slides voor .NET?**
-   - Installeer de bibliotheek via NuGet Package Manager of met behulp van de hierboven genoemde .NET CLI-opdrachten.
-3. **Heb ik toegang tot aangepaste eigenschappen in PPTX-bestanden?**
-   - Ja, Aspose.Slides ondersteunt toegang tot zowel ingebouwde als aangepaste documenteigenschappen.
-4. **Wat zijn enkele veelvoorkomende gebruiksgevallen voor toegang tot presentatie-eigenschappen?**
-   - U kunt het gebruiken voor het bijhouden van documentversies, metagegevensanalyse of integratie met andere bedrijfssystemen.
-5. **Zijn er beperkingen aan de gratis proefperiode van Aspose.Slides?**
-   - Met de gratis proefversie kunt u functies testen, maar er kunnen gebruiksbeperkingen gelden, zoals watermerken in de uitvoerbestanden.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars PowerPoint-bestanden in .NET-toepassingen kunnen beheren. Ze kunnen bijvoorbeeld presentaties maken, bewerken en converteren.
+
+**Hoe ga ik aan de slag met Aspose.Slides voor .NET?**  
+Installeer de bibliotheek via NuGet Package Manager of met behulp van de hierboven genoemde .NET CLI-opdrachten.
+
+**Heb ik toegang tot aangepaste eigenschappen in PPTX-bestanden?**  
+Ja, Aspose.Slides ondersteunt toegang tot zowel ingebouwde als aangepaste documenteigenschappen.
+
+**Wat zijn enkele veelvoorkomende gebruiksgevallen voor toegang tot presentatie-eigenschappen?**  
+U kunt het gebruiken voor het bijhouden van documentversies, metagegevensanalyse of integratie met andere bedrijfssystemen.
+
+**Zijn er beperkingen aan de gratis proefperiode van Aspose.Slides?**  
+Met de gratis proefversie kunt u functies testen, maar er kunnen gebruiksbeperkingen gelden, zoals watermerken in de uitvoerbestanden.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/)

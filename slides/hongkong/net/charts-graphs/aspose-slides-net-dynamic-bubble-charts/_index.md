@@ -125,16 +125,21 @@ using (Presentation pres = new Presentation())
 準備好將您的演講技巧提升到一個新的水平嗎？在您的專案中實施這些技術並看看它們如何改變您的數據敘述！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個全面的 .NET 程式庫，允許以程式設計方式操作 PowerPoint 簡報。
-2. **如何根據不同的資料屬性變更氣泡大小？**
-   - 使用 `BubbleSizeRepresentationType` 切換 `Width`， `Height`， 或者 `Volume`。
-3. **Aspose.Slides 可以處理圖表中的大型資料集嗎？**
-   - 是的，但要確保高效的記憶體管理並考慮效能優化技術。
-4. **使用 Aspose.Slides 是否需要付費？**
-   - 可免費試用；購買許可證以供延長使用。
-5. **在哪裡可以找到有關圖表定制的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 並探索社區論壇以獲取提示和支援。
+
+**什麼是 Aspose.Slides？**  
+一個全面的 .NET 程式庫，允許以程式設計方式操作 PowerPoint 簡報。
+
+**如何根據不同的資料屬性變更氣泡大小？**  
+使用 `BubbleSizeRepresentationType` 切換 `Width`， `Height`， 或者 `Volume`。
+
+**Aspose.Slides 可以處理圖表中的大型資料集嗎？**  
+是的，但要確保高效的記憶體管理並考慮效能優化技術。
+
+**使用 Aspose.Slides 是否需要付費？**  
+可免費試用；購買許可證以供延長使用。
+
+**在哪裡可以找到有關圖表定制的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 並探索社區論壇以獲取提示和支援。
 
 ## 資源
 - **文件**： [在這裡了解更多](https://reference.aspose.com/slides/net/)

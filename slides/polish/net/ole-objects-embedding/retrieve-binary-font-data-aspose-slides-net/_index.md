@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Opanowałeś już wyodrębnianie danych binarnych czcionek z prezentacji PowerPoint przy użyciu Aspose.Slides dla .NET. Ta możliwość otwiera liczne możliwości zarządzania i manipulowania czcionkami na poziomie granularnym.
 Następne kroki mogą obejmować eksplorację większej liczby funkcji Aspose.Slides, takich jak manipulacja slajdami lub konwersja do innych formatów. Eksperymentuj z różnymi prezentacjami i zobacz, jak możesz zintegrować tę funkcję ze swoimi projektami.
 ## Sekcja FAQ
-1. **Co zrobić, jeśli plik mojej prezentacji jest uszkodzony?**
-   - Przed przetworzeniem upewnij się, że pliki PPTX są integralne. Użyj narzędzi, takich jak funkcja naprawy programu PowerPoint.
-2. **Czy mogę wyodrębnić czcionki z prezentacji chronionych hasłem?**
-   - Tak, ale najpierw musisz je odblokować, korzystając z metod deszyfrowania Aspose.Slides.
-3. **Jak radzić sobie z wieloma stylami czcionek w jednej prezentacji?**
-   - Iteruj po `fonts` tablica i użycie `GetFontBytes()` dla każdego stylu, w razie potrzeby.
-4. **Jakie potencjalne błędy mogą wystąpić podczas ekstrakcji?**
-   - Do typowych problemów należą: nieodnalezienie pliku, odmowa dostępu lub nieobsługiwane formaty czcionek.
-5. **Czy proces ten wymaga dużych zasobów?**
-   - Może to zależeć od liczby czcionek i rozmiaru prezentacji; należy je optymalizować tam, gdzie to możliwe.
+
+**Co zrobić, jeśli plik mojej prezentacji jest uszkodzony?**  
+Przed przetworzeniem upewnij się, że pliki PPTX są integralne. Użyj narzędzi, takich jak funkcja naprawy programu PowerPoint.
+
+**Czy mogę wyodrębnić czcionki z prezentacji chronionych hasłem?**  
+Tak, ale najpierw musisz je odblokować, korzystając z metod deszyfrowania Aspose.Slides.
+
+**Jak radzić sobie z wieloma stylami czcionek w jednej prezentacji?**  
+Iteruj po `fonts` tablica i użycie `GetFontBytes()` dla każdego stylu, w razie potrzeby.
+
+**Jakie potencjalne błędy mogą wystąpić podczas ekstrakcji?**  
+Do typowych problemów należą: nieodnalezienie pliku, odmowa dostępu lub nieobsługiwane formaty czcionek.
+
+**Czy proces ten wymaga dużych zasobów?**  
+Może to zależeć od liczby czcionek i rozmiaru prezentacji; należy je optymalizować tam, gdzie to możliwe.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Najnowsze wydania Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -162,20 +162,20 @@ Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és nézd meg, hogyan jav
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
-   Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
 
-2. **Klónozhatok diákat a fő dia másolása nélkül?**  
-   Igen, használom `slds.AddClone(SourceSlide)` csak a dia tartalmának klónozásához.
+**Klónozhatok diákat a fő dia másolása nélkül?**  
+Igen, használom `slds.AddClone(SourceSlide)` csak a dia tartalmának klónozásához.
 
-3. **Milyen korlátai vannak a diák klónozásának a mesterdiákkal?**  
-   Győződjön meg arról, hogy az egyéni elrendezések vagy az egyedi fő diaelemek mind a forrás-, mind a célbemutatókban támogatottak.
+**Milyen korlátai vannak a diák klónozásának a mesterdiákkal?**  
+Győződjön meg arról, hogy az egyéni elrendezések vagy az egyedi fő diaelemek mind a forrás-, mind a célbemutatókban támogatottak.
 
-4. **Hogyan kezeljem a klónozás során fellépő hibákat?**  
-   Implementáljon try-catch blokkokat a kivételek kezelésére, különösen az IO-műveletek és a licencelési problémák esetén.
+**Hogyan kezeljem a klónozás során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek kezelésére, különösen az IO-műveletek és a licencelési problémák esetén.
 
-5. **Több diát is klónozhatok egyszerre?**  
-   Iterálja át a kívánt diákat egy ciklus segítségével, és alkalmazza `AddClone()` minden iteráción belül.
+**Több diát is klónozhatok egyszerre?**  
+Iterálja át a kívánt diákat egy ciklus segítségével, és alkalmazza `AddClone()` minden iteráción belül.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

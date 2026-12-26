@@ -122,16 +122,20 @@ Sunum yönetiminde daha fazla potansiyelin kilidini açmak için Aspose.Slides k
 
 ## SSS Bölümü
 
-1. **Büyük sunumları nasıl yönetirim?**
-   - GIF seçeneklerini optimize edin ve dönüşüm sürecinizi segmentlere ayırmayı düşünün.
-2. **Sadece belirli slaytları dönüştürebilir miyim?**
-   - Evet, dönüştürme için belirli slaytları seçmek amacıyla slayt dizinlerini kullanın.
-3. **Bir GIF'teki slayt sayısında bir sınırlama var mı?**
-   - Aspose.Slides açık sınırlamalar getirmese de, çok sayıda slayt olması durumunda performans düşebilir.
-4. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX'in ötesinde PDF ve resim gibi çeşitli formatları destekler.
-5. **Dönüştürmedeki hataları nasıl giderebilirim?**
-   - Kütüphane kurulumunuzu kontrol edin ve dosya yollarının doğru şekilde belirtildiğinden emin olun.
+**Büyük sunumları nasıl yönetirim?**  
+GIF seçeneklerini optimize edin ve dönüşüm sürecinizi segmentlere ayırmayı düşünün.
+
+**Sadece belirli slaytları dönüştürebilir miyim?**  
+Evet, dönüştürme için belirli slaytları seçmek amacıyla slayt dizinlerini kullanın.
+
+**Bir GIF'teki slayt sayısında bir sınırlama var mı?**  
+Aspose.Slides açık sınırlamalar getirmese de, çok sayıda slayt olması durumunda performans düşebilir.
+
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX'in ötesinde PDF ve resim gibi çeşitli formatları destekler.
+
+**Dönüştürmedeki hataları nasıl giderebilirim?**  
+Kütüphane kurulumunuzu kontrol edin ve dosya yollarının doğru şekilde belirtildiğinden emin olun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/)

@@ -166,20 +166,20 @@ Gotowy, aby zacząć tworzyć unikalne szkicowane kształty? Spróbuj wdrożyć 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
 
-2. **Czy mogę zastosować efekty szkicu do innych kształtów?**
-   - Tak, tę samą metodę można zastosować do różnych typów kształtów obsługiwanych przez Aspose.Slides.
+**Czy mogę zastosować efekty szkicu do innych kształtów?**  
+Tak, tę samą metodę można zastosować do różnych typów kształtów obsługiwanych przez Aspose.Slides.
 
-3. **Jakie formaty plików obsługuje Aspose.Slides?**
-   - Obsługuje wiele formatów, w tym PPTX, PDF i obrazy typu PNG.
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Obsługuje wiele formatów, w tym PPTX, PDF i obrazy typu PNG.
 
-4. **Czy licencja na Aspose.Slides wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna. Aby uzyskać rozszerzony dostęp do funkcji i możliwości, należy zakupić licencję.
+**Czy licencja na Aspose.Slides wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna. Aby uzyskać rozszerzony dostęp do funkcji i możliwości, należy zakupić licencję.
 
-5. **Czy mogę zintegrować Aspose.Slides z innymi aplikacjami?**
-   - Tak, dobrze integruje się z różnymi systemami i platformami opartymi na technologii .NET.
+**Czy mogę zintegrować Aspose.Slides z innymi aplikacjami?**  
+Tak, dobrze integruje się z różnymi systemami i platformami opartymi na technologii .NET.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

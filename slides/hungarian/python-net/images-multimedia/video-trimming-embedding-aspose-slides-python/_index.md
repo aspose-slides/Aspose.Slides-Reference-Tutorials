@@ -132,16 +132,20 @@ Most már rendelkezik azzal a tudással, hogy videókat vágjon és ágyazzon be
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott kezelését Python használatával.
-2. **Hogyan kezdhetek hozzá a videók vágásához az Aspose.Slides-ban?**
-   - Telepítsd az Aspose.Slides-t, állítsd be a környezetedet a fent leírtak szerint, és kövesd a megadott megvalósítási lépéseket.
-3. **Kivághatom a videó bármely részét a prezentációmhoz?**
-   - Igen, beállítással `trim_from_start` és `trim_from_end`, megadhatja, hogy mely szakaszok kerüljenek be a prezentációba.
-4. **Vannak korlátozások a videofájlok méretére vagy formátumára vonatkozóan?**
-   - Bár az Aspose.Slides számos videoformátumot támogat, a nagy fájlok kezelésekor ügyeljen a rendszer erőforrásaira.
-5. **Hol találok további információt az Aspose.Slides funkcióiról?**
-   - Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott kezelését Python használatával.
+
+**Hogyan kezdhetek hozzá a videók vágásához az Aspose.Slides-ban?**  
+Telepítsd az Aspose.Slides-t, állítsd be a környezetedet a fent leírtak szerint, és kövesd a megadott megvalósítási lépéseket.
+
+**Kivághatom a videó bármely részét a prezentációmhoz?**  
+Igen, beállítással `trim_from_start` és `trim_from_end`, megadhatja, hogy mely szakaszok kerüljenek be a prezentációba.
+
+**Vannak korlátozások a videofájlok méretére vagy formátumára vonatkozóan?**  
+Bár az Aspose.Slides számos videoformátumot támogat, a nagy fájlok kezelésekor ügyeljen a rendszer erőforrásaira.
+
+**Hol találok további információt az Aspose.Slides funkcióiról?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

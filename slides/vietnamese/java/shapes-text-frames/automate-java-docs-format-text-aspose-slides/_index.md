@@ -192,16 +192,20 @@ Khám phá các tính năng khác của Aspose.Slides hoặc tích hợp vào c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo đường dẫn thư mục của tôi là chính xác?** 
-   - Luôn xác minh đường dẫn bằng cách kiểm tra xem nó có tồn tại hay không bằng cách sử dụng `File.exists()` trước khi cố gắng sáng tạo.
-2. **Tôi có thể áp dụng nhiều định dạng văn bản khác nhau trong Aspose.Slides không?**
-   - Có, nhiều tùy chọn định dạng như kiểu phông chữ, kích thước và màu sắc có thể tùy chỉnh.
-3. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu được?**
-   - Đảm bảo thư mục tồn tại hoặc có thể ghi được và kiểm tra xem có lỗi nào trong quá trình lưu không.
-4. **Tôi có thể mở rộng hướng dẫn này cho các bài thuyết trình phức tạp hơn như thế nào?**
-   - Thử nghiệm thêm nhiều slide và hình dạng hoặc tích hợp các thành phần đa phương tiện bằng API mở rộng của Aspose.Slides.
-5. **Tôi có thể tìm thêm tài nguyên để học Aspose.Slides ở đâu?**
-   - Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).
+**Làm sao để đảm bảo đường dẫn thư mục của tôi là chính xác?**  
+Luôn xác minh đường dẫn bằng cách kiểm tra xem nó có tồn tại hay không bằng cách sử dụng `File.exists()` trước khi cố gắng sáng tạo.
+
+**Tôi có thể áp dụng nhiều định dạng văn bản khác nhau trong Aspose.Slides không?**  
+Có, nhiều tùy chọn định dạng như kiểu phông chữ, kích thước và màu sắc có thể tùy chỉnh.
+
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu được?**  
+Đảm bảo thư mục tồn tại hoặc có thể ghi được và kiểm tra xem có lỗi nào trong quá trình lưu không.
+
+**Tôi có thể mở rộng hướng dẫn này cho các bài thuyết trình phức tạp hơn như thế nào?**  
+Thử nghiệm thêm nhiều slide và hình dạng hoặc tích hợp các thành phần đa phương tiện bằng API mở rộng của Aspose.Slides.
+
+**Tôi có thể tìm thêm tài nguyên để học Aspose.Slides ở đâu?**  
+Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chuyên sâu

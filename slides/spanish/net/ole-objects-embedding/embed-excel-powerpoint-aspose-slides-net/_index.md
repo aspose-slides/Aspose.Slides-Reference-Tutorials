@@ -147,20 +147,20 @@ Siguiendo este tutorial, aprendió a incrustar marcos de objetos OLE en presenta
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué formatos de archivos son compatibles con la incrustación como objetos OLE?**
-   - Los formatos comúnmente admitidos incluyen Excel, documentos de Word, PDF, etc.
+**¿Qué formatos de archivos son compatibles con la incrustación como objetos OLE?**  
+Los formatos comúnmente admitidos incluyen Excel, documentos de Word, PDF, etc.
 
-2. **¿Cómo puedo actualizar dinámicamente el objeto incrustado?**
-   - Puede volver a insertar una versión actualizada del archivo reemplazando el marco del objeto OLE existente.
+**¿Cómo puedo actualizar dinámicamente el objeto incrustado?**  
+Puede volver a insertar una versión actualizada del archivo reemplazando el marco del objeto OLE existente.
 
-3. **¿Puedo incrustar varios objetos OLE en una sola diapositiva?**
-   - Sí, puedes agregar varios marcos llamando `AddOleObjectFrame` para cada objeto.
+**¿Puedo incrustar varios objetos OLE en una sola diapositiva?**  
+Sí, puedes agregar varios marcos llamando `AddOleObjectFrame` para cada objeto.
 
-4. **¿Qué sucede si se modifica el archivo de origen de Excel después de incrustarlo?**
-   - Los cambios en el archivo de origen no se reflejarán a menos que PowerPoint se actualice con la nueva versión del archivo.
+**¿Qué sucede si se modifica el archivo de origen de Excel después de incrustarlo?**  
+Los cambios en el archivo de origen no se reflejarán a menos que PowerPoint se actualice con la nueva versión del archivo.
 
-5. **¿Existe un límite en el tamaño de los archivos que puedo incrustar usando Aspose.Slides?**
-   - Si bien no existe un límite estricto, los archivos muy grandes pueden afectar el rendimiento y deben optimizarse si es posible.
+**¿Existe un límite en el tamaño de los archivos que puedo incrustar usando Aspose.Slides?**  
+Si bien no existe un límite estricto, los archivos muy grandes pueden afectar el rendimiento y deben optimizarse si es posible.
 
 ## Recursos
 

@@ -199,17 +199,17 @@ A estas alturas, ya debería sentirse seguro añadiendo texto en superíndice y 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Java usando Maven?**
-   - Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml` archivo.
+**¿Cómo instalo Aspose.Slides para Java usando Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml` archivo.
 
-2. **¿Qué representa un valor de escape positivo?**
-   - Un escape positivo desplaza el texto hacia arriba, creando un efecto de superíndice.
+**¿Qué representa un valor de escape positivo?**  
+Un escape positivo desplaza el texto hacia arriba, creando un efecto de superíndice.
 
-3. **¿Puedo usar Aspose.Slides tanto para .NET como para Java?**
-   - Sí, Aspose proporciona bibliotecas para múltiples plataformas, incluidas .NET y Java.
+**¿Puedo usar Aspose.Slides tanto para .NET como para Java?**  
+Sí, Aspose proporciona bibliotecas para múltiples plataformas, incluidas .NET y Java.
 
-4. **¿Existe alguna limitación para utilizar superíndices y subíndices en las diapositivas?**
-   - Asegúrese de que el tamaño del texto sea apropiado ya que los valores de escape extremos pueden afectar la legibilidad.
+**¿Existe alguna limitación para utilizar superíndices y subíndices en las diapositivas?**  
+Asegúrese de que el tamaño del texto sea apropiado ya que los valores de escape extremos pueden afectar la legibilidad.
 
 ## Recursos adicionales
 - [Documentación de Aspose.Slides](https://docs.aspose.com/slides/java/)

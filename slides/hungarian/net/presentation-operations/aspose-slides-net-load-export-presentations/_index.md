@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Az Aspose.Slides for .NET integrálásával a projektjeibe hatékonyan kezelheti a prezentációkat egyéni betűtípusokkal, és zökkenőmentesen exportálhatja azokat különböző formátumokba. Ez az oktatóanyag felvértezte Önt azzal a tudással, amellyel megadott alapértelmezett betűtípusokkal töltheti be a prezentációkat, bélyegképeket hozhat létre, vagy fájlokat konvertálhat PDF/XPS formátumba.
 **Következő lépések**Fedezze fel az Aspose.Slides további funkcióit, például a diaanimációkat és a multimédiás integrációt. Kísérletezzen különböző konfigurációkkal a prezentációkezelési folyamat további testreszabásához.
 ## GYIK szekció (H2)
-1. **Hogyan kezeljem a hiányzó betűtípusokat prezentációk betöltésekor?**
-   - Használat `LoadOptions` alapértelmezett tartalék betűtípusok megadásához, biztosítva az egységességet akkor is, ha bizonyos betűtípusok nem érhetők el.
-2. **Exportálhatom a diákat egyenként képekként?**
-   - Igen, használd a `GetThumbnail` metódust minden exportálni kívánt diához.
-3. **Milyen formátumokba tud az Aspose.Slides prezentációkat exportálni?**
-   - A PDF és XPS mellett támogatja a PNG, JPEG és BMP képformátumokba történő exportálást is.
-4. **Hogyan biztosíthatom a kiváló minőségű indexképeket?**
-   - Módosítsa a méreteket a `GetThumbnail` nagyobb felbontású képekhez.
-5. **Van-e korlátozás a fájlméretre vagy a diák számára az Aspose.Slides használatakor?**
-   - Nincsenek inherens korlátok, de a teljesítmény nagyobb fájlok esetén változhat; ennek megfelelően optimalizáljon.
+
+**Hogyan kezeljem a hiányzó betűtípusokat prezentációk betöltésekor?**  
+Használat `LoadOptions` alapértelmezett tartalék betűtípusok megadásához, biztosítva az egységességet akkor is, ha bizonyos betűtípusok nem érhetők el.
+
+**Exportálhatom a diákat egyenként képekként?**  
+Igen, használd a `GetThumbnail` metódust minden exportálni kívánt diához.
+
+**Milyen formátumokba tud az Aspose.Slides prezentációkat exportálni?**  
+A PDF és XPS mellett támogatja a PNG, JPEG és BMP képformátumokba történő exportálást is.
+
+**Hogyan biztosíthatom a kiváló minőségű indexképeket?**  
+Módosítsa a méreteket a `GetThumbnail` nagyobb felbontású képekhez.
+
+**Van-e korlátozás a fájlméretre vagy a diák számára az Aspose.Slides használatakor?**  
+Nincsenek inherens korlátok, de a teljesítmény nagyobb fájlok esetén változhat; ennek megfelelően optimalizáljon.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/slides/net/)

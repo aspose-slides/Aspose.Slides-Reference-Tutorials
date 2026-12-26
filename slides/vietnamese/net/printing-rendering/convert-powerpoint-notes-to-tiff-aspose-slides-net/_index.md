@@ -130,20 +130,20 @@ Bạn đã học cách chuyển đổi ghi chú PowerPoint sang TIFF bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi nhiều bản trình bày cùng lúc không?**
-   - Có, lặp lại các tệp trong một thư mục để xử lý chúng theo đợt.
+**Tôi có thể chuyển đổi nhiều bản trình bày cùng lúc không?**  
+Có, lặp lại các tệp trong một thư mục để xử lý chúng theo đợt.
 
-2. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ PPTX, PDF, XPS và nhiều hơn nữa. Kiểm tra [tài liệu](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ PPTX, PDF, XPS và nhiều hơn nữa. Kiểm tra [tài liệu](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
 
-3. **Làm thế nào để khắc phục sự cố kết xuất?**
-   - Đảm bảo bạn đang sử dụng phiên bản thư viện mới nhất và kiểm tra đường dẫn tệp.
+**Làm thế nào để khắc phục sự cố kết xuất?**  
+Đảm bảo bạn đang sử dụng phiên bản thư viện mới nhất và kiểm tra đường dẫn tệp.
 
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có bản dùng thử, nhưng đầy đủ tính năng cần có giấy phép. Nhận qua [Mua Aspose](https://purchase.aspose.com/buy).
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có bản dùng thử, nhưng đầy đủ tính năng cần có giấy phép. Nhận qua [Mua Aspose](https://purchase.aspose.com/buy).
 
-5. **Tôi có thể tích hợp tính năng này vào ứng dụng .NET hiện có không?**
-   - Hoàn toàn có thể! Aspose.Slides tích hợp liền mạch với các ứng dụng .NET.
+**Tôi có thể tích hợp tính năng này vào ứng dụng .NET hiện có không?**  
+Hoàn toàn có thể! Aspose.Slides tích hợp liền mạch với các ứng dụng .NET.
 
 ## Tài nguyên
 

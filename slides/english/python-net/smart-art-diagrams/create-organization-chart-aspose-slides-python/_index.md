@@ -120,20 +120,20 @@ You've successfully learned how to create an organization chart using Aspose.Sli
 
 ## FAQ Section
 
-1. **How do I customize my organization chart?**
-   - Modify the layout and add nodes by accessing specific properties of the SmartArt object.
+**How do I customize my organization chart?**  
+Modify the layout and add nodes by accessing specific properties of the SmartArt object.
 
-2. **Can Aspose.Slides handle large presentations?**
-   - Yes, but manage memory efficiently for optimal performance.
+**Can Aspose.Slides handle large presentations?**  
+Yes, but manage memory efficiently for optimal performance.
 
-3. **Is there support for exporting in formats other than PPTX?**
-   - While this tutorial focuses on PPTX, Aspose.Slides supports multiple export formats.
+**Is there support for exporting in formats other than PPTX?**  
+While this tutorial focuses on PPTX, Aspose.Slides supports multiple export formats.
 
-4. **What if I encounter licensing issues during the trial?**
-   - Ensure your license file is correctly placed and referenced within your code.
+**What if I encounter licensing issues during the trial?**  
+Ensure your license file is correctly placed and referenced within your code.
 
-5. **How can I integrate this feature with other systems?**
-   - Consider using APIs or exporting data to formats compatible with other software tools.
+**How can I integrate this feature with other systems?**  
+Consider using APIs or exporting data to formats compatible with other software tools.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

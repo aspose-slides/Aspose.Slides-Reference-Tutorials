@@ -150,16 +150,21 @@ Ezen funkciók elsajátításával hatékony prezentációkezelési képességek
 - Fedezzen fel további Aspose termékeket, amelyek kiegészítik üzleti igényeit.
 
 ## GYIK szekció
-1. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja a memóriahasználatot a következők eltávolításával: `Presentation` objektumok gyors feldolgozása és diák kötegekben történő feldolgozása.
-2. **Használhatom az Aspose.Slides-t Java webes alkalmazásokkal?**
-   - Igen, teljes mértékben kompatibilis a webes környezetekkel. Győződjön meg róla, hogy a szervere elegendő erőforrással rendelkezik a prezentációs fájlok kezeléséhez.
-3. **Milyen korlátai vannak az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzió jellemzően vízjelezést és dokumentumonként korlátozott számú műveletet tartalmaz.
-4. **Hogyan frissíthetem hatékonyan a miniatűröket?**
-   - Használat `setRefreshThumbnail(true)` csak szükség esetén, mivel a miniatűrök frissítése erőforrás-igényes lehet.
-5. **Vannak-e alternatív módszerek a diák törlésére az alakzatok eltávolításán kívül?**
-   - Bár az alakzatok törlése egyszerű, az egyes elemeket programozottan is lecserélheti vagy módosíthatja a részletesebb szabályozás érdekében.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a memóriahasználatot a következők eltávolításával: `Presentation` objektumok gyors feldolgozása és diák kötegekben történő feldolgozása.
+
+**Használhatom az Aspose.Slides-t Java webes alkalmazásokkal?**  
+Igen, teljes mértékben kompatibilis a webes környezetekkel. Győződjön meg róla, hogy a szervere elegendő erőforrással rendelkezik a prezentációs fájlok kezeléséhez.
+
+**Milyen korlátai vannak az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzió jellemzően vízjelezést és dokumentumonként korlátozott számú műveletet tartalmaz.
+
+**Hogyan frissíthetem hatékonyan a miniatűröket?**  
+Használat `setRefreshThumbnail(true)` csak szükség esetén, mivel a miniatűrök frissítése erőforrás-igényes lehet.
+
+**Vannak-e alternatív módszerek a diák törlésére az alakzatok eltávolításán kívül?**  
+Bár az alakzatok törlése egyszerű, az egyes elemeket programozottan is lecserélheti vagy módosíthatja a részletesebb szabályozás érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

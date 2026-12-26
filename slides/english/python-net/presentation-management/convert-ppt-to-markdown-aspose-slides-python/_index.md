@@ -162,16 +162,20 @@ As a next step, try experimenting with different presentations or integrate this
 
 ## FAQ Section
 
-1. **What if my output path doesn't exist?**
-   - Ensure the directory exists before running the script, or modify the code to create directories dynamically.
-2. **Can I convert PPT files instead of PPTX?**
-   - Yes, Aspose.Slides supports various PowerPoint formats; just ensure you provide a compatible file.
-3. **How do I handle slides with complex animations?**
-   - Markdown has limitations on animations; focus on exporting static content for accuracy.
-4. **What are the best practices for managing large presentations?**
-   - Consider breaking down into smaller segments or optimizing slide images to reduce size and processing time.
-5. **Are there any compatibility issues across different platforms?**
-   - Aspose.Slides is cross-platform; however, always test your output on target environments to ensure consistency.
+**What if my output path doesn't exist?**  
+Ensure the directory exists before running the script, or modify the code to create directories dynamically.
+
+**Can I convert PPT files instead of PPTX?**  
+Yes, Aspose.Slides supports various PowerPoint formats; just ensure you provide a compatible file.
+
+**How do I handle slides with complex animations?**  
+Markdown has limitations on animations; focus on exporting static content for accuracy.
+
+**What are the best practices for managing large presentations?**  
+Consider breaking down into smaller segments or optimizing slide images to reduce size and processing time.
+
+**Are there any compatibility issues across different platforms?**  
+Aspose.Slides is cross-platform; however, always test your output on target environments to ensure consistency.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

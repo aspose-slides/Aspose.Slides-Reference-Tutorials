@@ -148,20 +148,21 @@ Switching rows and columns in charts with **Aspose.Slides for Java** is a powerf
 Explore more features of Aspose.Slides, such as adding animations or customizing chart styles, to further enhance your presentations.
 
 ## FAQ Section
-1. **How do I obtain a temporary license for Aspose.Slides?**
-   - Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) and follow the instructions to request one.
-   
-2. **Can this method be used with other chart types?**
-   - Yes, you can apply similar logic to other chart types supported by Aspose.Slides.
 
-3. **What if my data source is not a PowerPoint file?**
-   - You can first create or import your data into a presentation format before applying these methods.
+**How do I obtain a temporary license for Aspose.Slides?**  
+Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) and follow the instructions to request one.
 
-4. **Is there support for Java versions older than JDK 16?**
-   - Check the [Aspose documentation](https://reference.aspose.com/slides/java/) for compatibility details.
+**Can this method be used with other chart types?**  
+Yes, you can apply similar logic to other chart types supported by Aspose.Slides.
 
-5. **How do I troubleshoot issues with Aspose.Slides?**
-   - Consult the [support forum](https://forum.aspose.com/c/slides/11) or refer to the official documentation for guidance.
+**What if my data source is not a PowerPoint file?**  
+You can first create or import your data into a presentation format before applying these methods.
+
+**Is there support for Java versions older than JDK 16?**  
+Check the [Aspose documentation](https://reference.aspose.com/slides/java/) for compatibility details.
+
+**How do I troubleshoot issues with Aspose.Slides?**  
+Consult the [support forum](https://forum.aspose.com/c/slides/11) or refer to the official documentation for guidance.
 
 ## Resources
 - Documentation: [Aspose.Slides Java API Reference](https://reference.aspose.com/slides/java/)

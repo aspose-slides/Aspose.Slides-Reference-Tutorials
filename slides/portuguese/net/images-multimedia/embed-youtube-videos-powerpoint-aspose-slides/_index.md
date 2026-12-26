@@ -146,16 +146,21 @@ Ao lidar com multimídia em apresentações:
 Seguindo este tutorial, você aprendeu a incorporar vídeos do YouTube em apresentações do PowerPoint com eficiência usando o Aspose.Slides para .NET. Esse recurso pode transformar suas apresentações adicionando um elemento dinâmico e interativo. Para continuar aprimorando suas habilidades, explore outros recursos da biblioteca Aspose.Slides, como manipulação de gráficos ou transições de slides.
 
 ## Seção de perguntas frequentes
-1. **Posso incorporar vídeos de outras fontes além do YouTube?**
-   - Sim, você pode incorporar qualquer vídeo acessível por meio de uma URL em um formato compatível com iframe.
-2. **Como lidar com arquivos de vídeo grandes em apresentações?**
-   - Considere links de streaming e otimize sua apresentação para visualização na web para reduzir o tempo de carregamento.
-3. **É possível adicionar vários vídeos em um slide?**
-   - Com certeza, você pode repetir o `AddVideoFrame` método para vídeos adicionais.
-4. **E se o URL do vídeo não for acessível publicamente?**
-   - Certifique-se de que o URL não exija autenticação ou permissões especiais.
-5. **Como posso personalizar ainda mais as opções de reprodução?**
-   - Explore a documentação do Aspose.Slides para controles avançados, como loop e configurações de volume.
+
+**Posso incorporar vídeos de outras fontes além do YouTube?**  
+Sim, você pode incorporar qualquer vídeo acessível por meio de uma URL em um formato compatível com iframe.
+
+**Como lidar com arquivos de vídeo grandes em apresentações?**  
+Considere links de streaming e otimize sua apresentação para visualização na web para reduzir o tempo de carregamento.
+
+**É possível adicionar vários vídeos em um slide?**  
+Com certeza, você pode repetir o `AddVideoFrame` método para vídeos adicionais.
+
+**E se o URL do vídeo não for acessível publicamente?**  
+Certifique-se de que o URL não exija autenticação ou permissões especiais.
+
+**Como posso personalizar ainda mais as opções de reprodução?**  
+Explore a documentação do Aspose.Slides para controles avançados, como loop e configurações de volume.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

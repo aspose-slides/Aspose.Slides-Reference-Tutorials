@@ -154,16 +154,21 @@ Door deze handleiding te volgen, kunt u dia's en hun hoofdindeling efficiënt kl
 Klaar om deze oplossing te implementeren? Begin vandaag nog met het installeren van Aspose.Slides in uw project!
 
 ## FAQ-sectie
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Slides?**
-   - Aspose.Slides voor Java vereist JDK 7 of hoger.
-2. **Kan ik meerdere dia's tegelijk klonen?**
-   - Ja, u kunt de diaverzameling doorlopen en elke dia indien nodig klonen.
-3. **Hoe ga ik om met uitzonderingen tijdens het klonen?**
-   - Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier te beheren.
-4. **Zit er een limiet aan het aantal dia's dat ik kan klonen?**
-   - De enige beperking is het beschikbare geheugen van uw systeem; grotere presentaties vereisen meer bronnen.
-5. **Kunnen Aspose.Slides commercieel gebruikt worden?**
-   - Ja, na het verkrijgen van een commerciële licentie van Aspose.
+
+**Wat is de minimale Java-versie die vereist is voor Aspose.Slides?**  
+Aspose.Slides voor Java vereist JDK 7 of hoger.
+
+**Kan ik meerdere dia's tegelijk klonen?**  
+Ja, u kunt de diaverzameling doorlopen en elke dia indien nodig klonen.
+
+**Hoe ga ik om met uitzonderingen tijdens het klonen?**  
+Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier te beheren.
+
+**Zit er een limiet aan het aantal dia's dat ik kan klonen?**  
+De enige beperking is het beschikbare geheugen van uw systeem; grotere presentaties vereisen meer bronnen.
+
+**Kunnen Aspose.Slides commercieel gebruikt worden?**  
+Ja, na het verkrijgen van een commerciële licentie van Aspose.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

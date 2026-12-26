@@ -120,11 +120,15 @@ Xin chúc mừng! Bạn đã thành thạo định dạng văn bản bên trong 
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu tài liệu hướng dẫn mở rộng của công cụ này và thử nghiệm các tính năng khác như hoạt ảnh và chuyển tiếp.
 Sẵn sàng áp dụng các kỹ thuật này chưa? Hãy thử áp dụng giải pháp này vào dự án PowerPoint tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python nếu pip bị lỗi?**
-   - Đảm bảo bạn có kết nối internet ổn định hoặc cân nhắc sử dụng trình cài đặt gói thay thế như `conda`.
-2. **Một số lỗi thường gặp khi định dạng bảng bằng Aspose.Slides là gì?**
-   - Kiểm tra xem tệp PowerPoint của bạn có chứa cấu trúc bảng mong muốn và các chỉ mục có khớp với giả định của tập lệnh không.
-3. **Tôi có thể sử dụng phương pháp này cho các tệp Excel không?**
-   - Aspose.Slides được thiết kế cho các bài thuyết trình trên PowerPoint; hãy cân nhắc sử dụng Aspose.Cells cho các tác vụ liên quan đến Excel.
-4. **Làm thế nào để xử lý các bảng lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Xử lý dữ liệu theo từng phần và tối ưu hóa việc sử dụng tài nguyên bằng cách đóng các đối tượng kịp thời.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python nếu pip bị lỗi?**  
+Đảm bảo bạn có kết nối internet ổn định hoặc cân nhắc sử dụng trình cài đặt gói thay thế như `conda`.
+
+**Một số lỗi thường gặp khi định dạng bảng bằng Aspose.Slides là gì?**  
+Kiểm tra xem tệp PowerPoint của bạn có chứa cấu trúc bảng mong muốn và các chỉ mục có khớp với giả định của tập lệnh không.
+
+**Tôi có thể sử dụng phương pháp này cho các tệp Excel không?**  
+Aspose.Slides được thiết kế cho các bài thuyết trình trên PowerPoint; hãy cân nhắc sử dụng Aspose.Cells cho các tác vụ liên quan đến Excel.
+
+**Làm thế nào để xử lý các bảng lớn một cách hiệu quả bằng Aspose.Slides?**  
+Xử lý dữ liệu theo từng phần và tối ưu hóa việc sử dụng tài nguyên bằng cách đóng các đối tượng kịp thời.

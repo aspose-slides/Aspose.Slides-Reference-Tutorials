@@ -177,16 +177,20 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 它是一個允許使用 Python 以程式設計方式操作和建立 PowerPoint 簡報的程式庫。
-2. **我可以在沒有許可證的情況下新增 VBA 巨集嗎？**
-   - 是的，但是免費試用版的功能有限制。
-3. **如果我的巨集不起作用，我該如何排除故障？**
-   - 檢查 VBA 程式碼中的語法錯誤並確保所有庫路徑正確。
-4. **哪些其他程式語言可以使用 Aspose.Slides？**
-   - Aspose.Slides 也適用於 .NET、Java 和 C++。
-5. **在哪裡可以找到更多使用 Aspose.Slides 的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和程式碼範例。
+**什麼是 Aspose.Slides for Python？**  
+它是一個允許使用 Python 以程式設計方式操作和建立 PowerPoint 簡報的程式庫。
+
+**我可以在沒有許可證的情況下新增 VBA 巨集嗎？**  
+是的，但是免費試用版的功能有限制。
+
+**如果我的巨集不起作用，我該如何排除故障？**  
+檢查 VBA 程式碼中的語法錯誤並確保所有庫路徑正確。
+
+**哪些其他程式語言可以使用 Aspose.Slides？**  
+Aspose.Slides 也適用於 .NET、Java 和 C++。
+
+**在哪裡可以找到更多使用 Aspose.Slides 的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 

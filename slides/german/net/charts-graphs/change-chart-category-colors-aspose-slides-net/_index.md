@@ -138,20 +138,20 @@ Mit Aspose.Slides für .NET können Sie jetzt problemlos die Farben von Diagramm
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine .NET-Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Dateien.
+**Was ist Aspose.Slides?**  
+Eine .NET-Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Dateien.
 
-2. **Kann ich die Farben mehrerer Datenpunkte gleichzeitig ändern?**
-   - Ja, durchlaufen Sie Datenpunkte, um Farbänderungen in einer Schleife anzuwenden.
+**Kann ich die Farben mehrerer Datenpunkte gleichzeitig ändern?**  
+Ja, durchlaufen Sie Datenpunkte, um Farbänderungen in einer Schleife anzuwenden.
 
-3. **Fallen für die Nutzung von Aspose.Slides Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Für erweiterte Funktionen ist jedoch der Kauf einer Lizenz erforderlich.
+**Fallen für die Nutzung von Aspose.Slides Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Für erweiterte Funktionen ist jedoch der Kauf einer Lizenz erforderlich.
 
-4. **Wie gehe ich mit Ausnahmen beim Ändern von Diagrammen um?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Fehler elegant zu verwalten.
+**Wie gehe ich mit Ausnahmen beim Ändern von Diagrammen um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Fehler elegant zu verwalten.
 
-5. **Kann diese Funktion für Online-Präsentationen verwendet werden?**
-   - Ja, solange die Präsentationsdatei in Ihrer Anwendungsumgebung zugänglich ist.
+**Kann diese Funktion für Online-Präsentationen verwendet werden?**  
+Ja, solange die Präsentationsdatei in Ihrer Anwendungsumgebung zugänglich ist.
 
 ## Ressourcen
 

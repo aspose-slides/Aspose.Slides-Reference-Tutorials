@@ -142,20 +142,20 @@ Esplora ulteriori funzionalità di Aspose.Slides, come l'aggiunta di elementi mu
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
 
-2. **Posso utilizzare una licenza di prova gratuita per scopi commerciali?**
-   - La prova gratuita è a scopo di test; per uso commerciale è necessaria una licenza a pagamento.
+**Posso utilizzare una licenza di prova gratuita per scopi commerciali?**  
+La prova gratuita è a scopo di test; per uso commerciale è necessaria una licenza a pagamento.
 
-3. **Cosa succede se il testo non viene sostituito correttamente?**
-   - Assicurarsi che la stringa di ricerca corrisponda esattamente, inclusa la distinzione tra maiuscole e minuscole e la spaziatura.
+**Cosa succede se il testo non viene sostituito correttamente?**  
+Assicurarsi che la stringa di ricerca corrisponda esattamente, inclusa la distinzione tra maiuscole e minuscole e la spaziatura.
 
-4. **Come posso modificare ulteriormente gli stili dei caratteri?**
-   - Esplora altri attributi di `PortionFormat` Piace `font_bold`, `underline_style`.
+**Come posso modificare ulteriormente gli stili dei caratteri?**  
+Esplora altri attributi di `PortionFormat` Piace `font_bold`, `underline_style`.
 
-5. **Dove posso trovare una documentazione completa per Aspose.Slides?**
-   - Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e riferimenti API.
+**Dove posso trovare una documentazione completa per Aspose.Slides?**  
+Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/slides/python-net/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 

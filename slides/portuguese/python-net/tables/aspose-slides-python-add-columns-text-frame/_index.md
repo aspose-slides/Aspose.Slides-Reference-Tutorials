@@ -133,16 +133,21 @@ Agora, você já deve ter uma sólida compreensão de como adicionar colunas em 
 **Próximos passos**: Tente implementar esta solução em um dos seus projetos e explore opções de personalização mais avançadas disponíveis no Aspose.Slides.
 
 ## Seção de perguntas frequentes
-1. **Posso adicionar mais de duas colunas?**
-   - Sim, ajuste `column_count` para qualquer número desejado.
-2. **E se meu texto não se encaixar bem?**
-   - Modifique o tamanho da forma ou reduza o tamanho da fonte para melhor ajuste.
-3. **Preciso de uma licença para todos os recursos?**
-   - Embora alguns recursos estejam disponíveis em modo de teste, uma licença completa é recomendada para uso em produção.
-4. **Posso integrar isso com outras bibliotecas Python?**
-   - Com certeza! O Aspose.Slides funciona bem com outras bibliotecas de processamento de dados e apresentações.
-5. **Há suporte caso eu encontre problemas?**
-   - Visite o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) ou consulte a documentação abrangente para obter assistência.
+
+**Posso adicionar mais de duas colunas?**  
+Sim, ajuste `column_count` para qualquer número desejado.
+
+**E se meu texto não se encaixar bem?**  
+Modifique o tamanho da forma ou reduza o tamanho da fonte para melhor ajuste.
+
+**Preciso de uma licença para todos os recursos?**  
+Embora alguns recursos estejam disponíveis em modo de teste, uma licença completa é recomendada para uso em produção.
+
+**Posso integrar isso com outras bibliotecas Python?**  
+Com certeza! O Aspose.Slides funciona bem com outras bibliotecas de processamento de dados e apresentações.
+
+**Há suporte caso eu encontre problemas?**  
+Visite o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) ou consulte a documentação abrangente para obter assistência.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Slides](https://reference.aspose.com/slides/python-net/)

@@ -140,11 +140,21 @@ Anda kini telah menguasai cara mengendalikan suara dalam efek animasi menggunaka
 Jangan ragu untuk menerapkan solusi ini dalam proyek Anda, dan bagikan masukan atau pertanyaan yang mungkin Anda miliki!
 
 ## Bagian FAQ
-1. **Apakah yang `StopPreviousSound` milik?** Menghentikan suara sebelumnya saat efek animasi baru dipicu pada slide.
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?** Menggunakan `.NET CLI`, Konsol Manajer Paket, atau UI NuGet seperti yang ditunjukkan sebelumnya dalam panduan ini.
-3. **Bisa `StopPreviousSound` digunakan dengan semua jenis suara?** Ya, ini berfungsi dengan suara apa pun yang terkait dengan efek animasi pada slide.
-4. **Di mana saya dapat menemukan lebih banyak sumber daya untuk Aspose.Slides?** Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan tautan sumber daya lainnya yang disediakan.
-5. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?** Pastikan semua jalur file sudah benar, dan periksa izin Anda untuk menulis file di direktori yang ditentukan.
+
+**Apakah yang `StopPreviousSound` milik?**  
+Menghentikan suara sebelumnya saat efek animasi baru dipicu pada slide.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Menggunakan `.NET CLI`, Konsol Manajer Paket, atau UI NuGet seperti yang ditunjukkan sebelumnya dalam panduan ini.
+
+**Bisa `StopPreviousSound` digunakan dengan semua jenis suara?**  
+Ya, ini berfungsi dengan suara apa pun yang terkait dengan efek animasi pada slide.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya untuk Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan tautan sumber daya lainnya yang disediakan.
+
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan semua jalur file sudah benar, dan periksa izin Anda untuk menulis file di direktori yang ditentukan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

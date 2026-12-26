@@ -125,16 +125,21 @@ Les prochaines étapes pourraient inclure l’exploration de davantage de foncti
 **Appel à l'action :** Essayez d’implémenter cette solution dans votre prochain projet et voyez comment elle améliore la gestion de vos présentations !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque robuste pour gérer les présentations PowerPoint par programmation.
-2. **Comment personnaliser les dimensions des vignettes ?**
-   - Ajuster `desired_x` et `desired_y` dans les calculs d'échelle.
-3. **Ce script peut-il gérer plusieurs diapositives à la fois ?**
-   - Oui, modifiez la boucle pour parcourir toutes les diapositives si nécessaire.
-4. **Quelles sont les erreurs courantes lors de la génération de vignettes ?**
-   - Vérifiez les chemins d’accès aux fichiers, les versions de bibliothèque et les pratiques de gestion de la mémoire.
-5. **Comment résoudre les problèmes de mise à l’échelle dans ma vignette ?**
-   - Revoyez vos calculs d’échelle en vous assurant qu’ils correspondent aux dimensions de sortie souhaitées.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque robuste pour gérer les présentations PowerPoint par programmation.
+
+**Comment personnaliser les dimensions des vignettes ?**  
+Ajuster `desired_x` et `desired_y` dans les calculs d'échelle.
+
+**Ce script peut-il gérer plusieurs diapositives à la fois ?**  
+Oui, modifiez la boucle pour parcourir toutes les diapositives si nécessaire.
+
+**Quelles sont les erreurs courantes lors de la génération de vignettes ?**  
+Vérifiez les chemins d’accès aux fichiers, les versions de bibliothèque et les pratiques de gestion de la mémoire.
+
+**Comment résoudre les problèmes de mise à l’échelle dans ma vignette ?**  
+Revoyez vos calculs d’échelle en vous assurant qu’ils correspondent aux dimensions de sortie souhaitées.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

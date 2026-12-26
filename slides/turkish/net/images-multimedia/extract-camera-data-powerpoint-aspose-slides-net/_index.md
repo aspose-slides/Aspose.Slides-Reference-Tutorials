@@ -130,20 +130,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET ile PowerPoint şekillerinden 
 Daha derine dalmaya hazır mısınız? Bu teknikleri bir sonraki PowerPoint projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides için geçici lisans nedir?**
-   - Geçici lisans, Aspose.Slides'ı belirli bir süre boyunca değerlendirme sınırlaması olmadan kullanmanıza olanak tanır.
-  
-2. **Hiçbir kamera verisi alınamadıysa sorunu nasıl giderebilirim?**
-   - Şeklin 3B efektlerinin uygulandığından ve dizinlerinizin mevcut slaytlara ve şekillere doğru şekilde başvurduğundan emin olun.
 
-3. **Tüm slaytlardan kamera verilerini aynı anda alabilir miyim?**
-   - Evet, her uygulanabilir şekil için kamera özelliklerini çıkarmak üzere her slaytta yineleme yapabilirsiniz.
+**Aspose.Slides için geçici lisans nedir?**  
+Geçici lisans, Aspose.Slides'ı belirli bir süre boyunca değerlendirme sınırlaması olmadan kullanmanıza olanak tanır.
 
-4. **Aspose.Slides kullanırken en iyi uygulamalar nelerdir?**
-   - Sunum nesnelerini elden çıkararak belleği her zaman etkili bir şekilde yönetin ve istisnaları zarif bir şekilde işleyin.
+**Hiçbir kamera verisi alınamadıysa sorunu nasıl giderebilirim?**  
+Şeklin 3B efektlerinin uygulandığından ve dizinlerinizin mevcut slaytlara ve şekillere doğru şekilde başvurduğundan emin olun.
 
-5. **Etkili 3D verilerin anlaşılması sunumları nasıl iyileştirir?**
-   - Animasyonlarınızı görsel hikaye anlatımı hedeflerinizle uyumlu hale getirerek onları geliştirmenize olanak tanır.
+**Tüm slaytlardan kamera verilerini aynı anda alabilir miyim?**  
+Evet, her uygulanabilir şekil için kamera özelliklerini çıkarmak üzere her slaytta yineleme yapabilirsiniz.
+
+**Aspose.Slides kullanırken en iyi uygulamalar nelerdir?**  
+Sunum nesnelerini elden çıkararak belleği her zaman etkili bir şekilde yönetin ve istisnaları zarif bir şekilde işleyin.
+
+**Etkili 3D verilerin anlaşılması sunumları nasıl iyileştirir?**  
+Animasyonlarınızı görsel hikaye anlatımı hedeflerinizle uyumlu hale getirerek onları geliştirmenize olanak tanır.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

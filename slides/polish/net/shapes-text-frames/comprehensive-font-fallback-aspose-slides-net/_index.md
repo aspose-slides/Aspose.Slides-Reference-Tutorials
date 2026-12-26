@@ -139,25 +139,20 @@ Aby jeszcze lepiej poznać możliwości pakietu Aspose.Slides, rozważ zapoznani
 
 ## Sekcja FAQ
 
-1. **Czym jest reguła zapasowa czcionki?**
-   
-   Reguła zapasowa czcionki określa alternatywne czcionki używane w przypadku, gdy czcionka podstawowa nie jest dostępna dla pewnych znaków.
+**Czym jest reguła zapasowa czcionki?**  
+Reguła zapasowa czcionki określa alternatywne czcionki używane w przypadku, gdy czcionka podstawowa nie jest dostępna dla pewnych znaków.
 
-2. **Jak mogę przetestować reguły zapasowe czcionek?**
-   
-   Utwórz przykładowe dokumenty zawierające określone zakresy Unicode i sprawdź ich renderowanie na różnych platformach.
+**Jak mogę przetestować reguły zapasowe czcionek?**  
+Utwórz przykładowe dokumenty zawierające określone zakresy Unicode i sprawdź ich renderowanie na różnych platformach.
 
-3. **Czy Aspose.Slides obsługuje wszystkie zakresy Unicode?**
-   
-   Tak, ale upewnij się, że każdy wymagany zakres jest przypisany do odpowiednich czcionek.
+**Czy Aspose.Slides obsługuje wszystkie zakresy Unicode?**  
+Tak, ale upewnij się, że każdy wymagany zakres jest przypisany do odpowiednich czcionek.
 
-4. **Co zrobić, jeśli dana czcionka jest niedostępna?**
-   
-   Sprawdź, czy reguły zapasowe są poprawnie skonfigurowane lub dołącz niezbędne czcionki do pakietu dystrybucyjnego.
+**Co zrobić, jeśli dana czcionka jest niedostępna?**  
+Sprawdź, czy reguły zapasowe są poprawnie skonfigurowane lub dołącz niezbędne czcionki do pakietu dystrybucyjnego.
 
-5. **Czy liczba reguł zapasowych jest ograniczona?**
-   
-   Nie ma ścisłych ograniczeń, ale nadmiar reguł może mieć wpływ na wydajność i wykorzystanie pamięci.
+**Czy liczba reguł zapasowych jest ograniczona?**  
+Nie ma ścisłych ograniczeń, ale nadmiar reguł może mieć wpływ na wydajność i wykorzystanie pamięci.
 
 ## Zasoby
 

@@ -144,20 +144,20 @@ Nästa steg inkluderar att experimentera med olika tabellstilar eller integrera 
 
 ## FAQ-sektion
 
-1. **Hur använder jag villkorsstyrd formatering på celler i tabellen?**
-   - Använd cellegenskaper och villkor i din looplogik för att formatera dynamiskt baserat på innehåll.
+**Hur använder jag villkorsstyrd formatering på celler i tabellen?**  
+Använd cellegenskaper och villkor i din looplogik för att formatera dynamiskt baserat på innehåll.
 
-2. **Kan jag exportera tabeller till andra format som PDF eller Excel?**
-   - Ja, Aspose.Slides stöder export av presentationer och deras element till olika format med hjälp av specifika metoder som tillhandahålls av biblioteket.
+**Kan jag exportera tabeller till andra format som PDF eller Excel?**  
+Ja, Aspose.Slides stöder export av presentationer och deras element till olika format med hjälp av specifika metoder som tillhandahålls av biblioteket.
 
-3. **Vad händer om mitt bord inte är korrekt justerat?**
-   - Dubbelkolla definitionerna för kolumnbredder och radhöjder; se till att inga överlappande former finns på din bild.
+**Vad händer om mitt bord inte är korrekt justerat?**  
+Dubbelkolla definitionerna för kolumnbredder och radhöjder; se till att inga överlappande former finns på din bild.
 
-4. **Är det möjligt att sammanfoga celler i en tabell programmatiskt?**
-   - Ja, du kan använda `Merge` metod tillgänglig för cellobjekt i Aspose.Slides.
+**Är det möjligt att sammanfoga celler i en tabell programmatiskt?**  
+Ja, du kan använda `Merge` metod tillgänglig för cellobjekt i Aspose.Slides.
 
-5. **Hur hanterar jag stora datamängder effektivt när jag fyller i tabeller?**
-   - Optimera datahämtning och bearbetning genom batch-operationer eller genom att använda asynkrona metoder om det stöds.
+**Hur hanterar jag stora datamängder effektivt när jag fyller i tabeller?**  
+Optimera datahämtning och bearbetning genom batch-operationer eller genom att använda asynkrona metoder om det stöds.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

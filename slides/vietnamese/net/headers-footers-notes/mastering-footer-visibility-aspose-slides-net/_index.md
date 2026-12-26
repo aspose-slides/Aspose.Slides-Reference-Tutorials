@@ -156,20 +156,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản .NET tối thiểu cần có cho Aspose.Slides là bao nhiêu?**
-   - Thư viện hỗ trợ .NET Framework 4.5 trở lên.
+**Phiên bản .NET tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Thư viện hỗ trợ .NET Framework 4.5 trở lên.
 
-2. **Tôi có thể thiết lập chế độ hiển thị chân trang trong bài thuyết trình có nhiều slide chính không?**
-   - Có, lặp lại qua từng slide chính để áp dụng các cài đặt riêng lẻ.
+**Tôi có thể thiết lập chế độ hiển thị chân trang trong bài thuyết trình có nhiều slide chính không?**  
+Có, lặp lại qua từng slide chính để áp dụng các cài đặt riêng lẻ.
 
-3. **Tôi phải xử lý bài thuyết trình như thế nào khi không có slide chính?**
-   - Bạn có thể tạo một cái bằng cách sử dụng `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Tôi phải xử lý bài thuyết trình như thế nào khi không có slide chính?**  
+Bạn có thể tạo một cái bằng cách sử dụng `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Phải làm sao nếu văn bản chân trang của tôi không hiển thị sau khi thiết lập chế độ hiển thị?**
-   - Đảm bảo rằng nội dung chân trang được thiết lập chính xác trên mỗi trang chiếu chính và trang chiếu bố cục.
+**Phải làm sao nếu văn bản chân trang của tôi không hiển thị sau khi thiết lập chế độ hiển thị?**  
+Đảm bảo rằng nội dung chân trang được thiết lập chính xác trên mỗi trang chiếu chính và trang chiếu bố cục.
 
-5. **Có cách nào để dùng thử Aspose.Slides mà không cần mua ngay không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá.
+**Có cách nào để dùng thử Aspose.Slides mà không cần mua ngay không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá.
 
 ## Tài nguyên
 

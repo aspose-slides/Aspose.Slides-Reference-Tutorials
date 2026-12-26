@@ -148,16 +148,21 @@ Az Aspose.Slides képességeinek további felfedezéséhez vagy összetettebb ha
 - Fedezze fel az Aspose API-k teljes csomagját, hogy továbbfejlessze dokumentumkezelési megoldásait.
 
 ## GYIK szekció
-1. **Mi az az SVG kép?**
-   - SVG (Scalable Vector Graphics) fájlformátum képekhez, amely támogatja a minőségromlás nélküli méretezést, tökéletes diagramokhoz és illusztrációkhoz.
-2. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, az Aspose több nyelvhez, köztük Java és C++ nyelvhez is biztosít könyvtárakat.
-3. **Hogyan kezelhetem a külső erőforrásokat SVG-kben?**
-   - Egyéni megvalósítása `IExternalResourceResolver` a külső erőforrásokhoz, például képekhez vagy stíluslapokhoz vezető elérési utak dinamikus feloldásához.
-4. **Milyen korlátai vannak az SVG-k PowerPointban való használatának?**
-   - Bár az Aspose.Slides a legtöbb SVG-funkciót támogatja, előfordulhat, hogy egyes összetett animációk nem a várt módon jelennek meg.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért, vagy tekintse meg átfogó dokumentációjukat.
+
+**Mi az az SVG kép?**  
+SVG (Scalable Vector Graphics) fájlformátum képekhez, amely támogatja a minőségromlás nélküli méretezést, tökéletes diagramokhoz és illusztrációkhoz.
+
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose több nyelvhez, köztük Java és C++ nyelvhez is biztosít könyvtárakat.
+
+**Hogyan kezelhetem a külső erőforrásokat SVG-kben?**  
+Egyéni megvalósítása `IExternalResourceResolver` a külső erőforrásokhoz, például képekhez vagy stíluslapokhoz vezető elérési utak dinamikus feloldásához.
+
+**Milyen korlátai vannak az SVG-k PowerPointban való használatának?**  
+Bár az Aspose.Slides a legtöbb SVG-funkciót támogatja, előfordulhat, hogy egyes összetett animációk nem a várt módon jelennek meg.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért, vagy tekintse meg átfogó dokumentációjukat.
 
 ## Erőforrás
 - **Dokumentáció:** További információkért látogasson el az Aspose.Slides oldalra [.NET dokumentáció](https://reference.aspose.com/slides/net/)

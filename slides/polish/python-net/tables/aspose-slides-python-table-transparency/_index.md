@@ -126,16 +126,20 @@ Gotowy, aby to wypróbować? Zanurz się w kodzie i zacznij dostosowywać swoje 
 
 ## Sekcja FAQ
 
-1. **Czy mogę dostosować przezroczystość w wielu tabelach jednocześnie?**
-   - Tak, przejrzyj wszystkie kształty tabeli na slajdzie i zastosuj ustawienia przezroczystości indywidualnie.
-2. **Co zrobić, jeśli moja tabela nie jest drugim kształtem na slajdzie?**
-   - Dostosuj indeks tak, aby odpowiadał pozycji tabeli lub pętli `pres.slides[0].shapes` aby zlokalizować go dynamicznie.
-3. **Jak zmiana przezroczystości wpływa na drukowanie?**
-   - Przezroczystość może nie być widoczna na wydruku; aby zapewnić przejrzystość drukowanej treści, należy ją wcześniej przetestować.
-4. **Czy mogę później przywrócić tabeli pełną nieprzezroczystość?**
-   - Tak, ustaw wartość przezroczystości z powrotem na 0, aby uzyskać pełne krycie.
-5. **Jakie inne opcje dostosowywania są dostępne w Aspose.Slides?**
-   - Odkryj takie funkcje, jak zmiana rozmiaru kształtów, formatowanie tekstu i przejścia między slajdami, aby jeszcze bardziej wzbogacić swoje prezentacje.
+**Czy mogę dostosować przezroczystość w wielu tabelach jednocześnie?**  
+Tak, przejrzyj wszystkie kształty tabeli na slajdzie i zastosuj ustawienia przezroczystości indywidualnie.
+
+**Co zrobić, jeśli moja tabela nie jest drugim kształtem na slajdzie?**  
+Dostosuj indeks tak, aby odpowiadał pozycji tabeli lub pętli `pres.slides[0].shapes` aby zlokalizować go dynamicznie.
+
+**Jak zmiana przezroczystości wpływa na drukowanie?**  
+Przezroczystość może nie być widoczna na wydruku; aby zapewnić przejrzystość drukowanej treści, należy ją wcześniej przetestować.
+
+**Czy mogę później przywrócić tabeli pełną nieprzezroczystość?**  
+Tak, ustaw wartość przezroczystości z powrotem na 0, aby uzyskać pełne krycie.
+
+**Jakie inne opcje dostosowywania są dostępne w Aspose.Slides?**  
+Odkryj takie funkcje, jak zmiana rozmiaru kształtów, formatowanie tekstu i przejścia między slajdami, aby jeszcze bardziej wzbogacić swoje prezentacje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

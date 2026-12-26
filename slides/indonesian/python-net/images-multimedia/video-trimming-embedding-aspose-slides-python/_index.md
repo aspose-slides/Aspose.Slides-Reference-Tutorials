@@ -132,16 +132,20 @@ Kini Anda memiliki pengetahuan untuk memangkas dan menyematkan video ke dalam sl
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara memulai pemangkasan video di Aspose.Slides?**
-   - Instal Aspose.Slides, atur lingkungan Anda seperti yang diuraikan di atas, dan ikuti langkah-langkah implementasi yang disediakan.
-3. **Bisakah saya memotong bagian mana pun dari video untuk presentasi saya?**
-   - Ya, dengan menyesuaikan `trim_from_start` Dan `trim_from_end`, Anda dapat menentukan bagian mana yang akan disertakan dalam presentasi Anda.
-4. **Apakah ada batasan pada ukuran atau format berkas video?**
-   - Meskipun Aspose.Slides mendukung berbagai format video, perhatikan sumber daya sistem saat menangani file besar.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara memulai pemangkasan video di Aspose.Slides?**  
+Instal Aspose.Slides, atur lingkungan Anda seperti yang diuraikan di atas, dan ikuti langkah-langkah implementasi yang disediakan.
+
+**Bisakah saya memotong bagian mana pun dari video untuk presentasi saya?**  
+Ya, dengan menyesuaikan `trim_from_start` Dan `trim_from_end`, Anda dapat menentukan bagian mana yang akan disertakan dalam presentasi Anda.
+
+**Apakah ada batasan pada ukuran atau format berkas video?**  
+Meskipun Aspose.Slides mendukung berbagai format video, perhatikan sumber daya sistem saat menangani file besar.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

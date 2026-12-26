@@ -121,16 +121,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu 
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc thử nghiệm các loại biểu đồ và tính năng trình bày khác. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Kích thước lỗ tối đa tôi có thể đặt cho biểu đồ hình tròn là bao nhiêu?**
-   - Bạn có thể thiết lập tới 100% cho biểu đồ hình tròn đầy đủ.
-2. **Tôi có thể sửa đổi biểu đồ hiện có trong tệp PowerPoint bằng Aspose.Slides không?**
-   - Có, bạn có thể tải và chỉnh sửa các bài thuyết trình hiện có.
-3. **Tôi phải xử lý lỗi như thế nào khi lưu bài thuyết trình?**
-   - Đảm bảo đường dẫn đầu ra có thể ghi được và kiểm tra các vấn đề về quyền.
-4. **Có hỗ trợ cho các loại biểu đồ khác ngoài biểu đồ hình tròn không?**
-   - Hoàn toàn có thể, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau.
-5. **Aspose.Slides có thể sử dụng với các ứng dụng web không?**
-   - Có, API của nó có thể được tích hợp vào các hệ thống phụ trợ và cung cấp thông qua các dịch vụ web.
+
+**Kích thước lỗ tối đa tôi có thể đặt cho biểu đồ hình tròn là bao nhiêu?**  
+Bạn có thể thiết lập tới 100% cho biểu đồ hình tròn đầy đủ.
+
+**Tôi có thể sửa đổi biểu đồ hiện có trong tệp PowerPoint bằng Aspose.Slides không?**  
+Có, bạn có thể tải và chỉnh sửa các bài thuyết trình hiện có.
+
+**Tôi phải xử lý lỗi như thế nào khi lưu bài thuyết trình?**  
+Đảm bảo đường dẫn đầu ra có thể ghi được và kiểm tra các vấn đề về quyền.
+
+**Có hỗ trợ cho các loại biểu đồ khác ngoài biểu đồ hình tròn không?**  
+Hoàn toàn có thể, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau.
+
+**Aspose.Slides có thể sử dụng với các ứng dụng web không?**  
+Có, API của nó có thể được tích hợp vào các hệ thống phụ trợ và cung cấp thông qua các dịch vụ web.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

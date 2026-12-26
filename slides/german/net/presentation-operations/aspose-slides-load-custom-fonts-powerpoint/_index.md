@@ -148,16 +148,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie PowerPoint-Präsentationen mit be
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn meine Schriftarten nicht geladen werden?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass die Byte-Arrays korrekt geladen werden.
-2. **Kann ich dies mit Webanwendungen verwenden?**
-   - Ja, aber stellen Sie sicher, dass Ihre Schriftdateien in der Umgebung Ihres Servers zugänglich sind.
-3. **Wie gehe ich mit Lizenzierungsproblemen um?**
-   - Siehe Aspose's [Lizenzdokumentation](https://purchase.aspose.com/buy) um Hilfe.
-4. **Gibt es eine Begrenzung für die Anzahl der Schriftarten, die ich laden kann?**
-   - Es gibt keine explizite Begrenzung, aber bei zu vielen Schriftarten kann die Leistung nachlassen.
-5. **Kann diese Methode in anderen .NET-Anwendungen verwendet werden?**
-   - Absolut, es ist auf verschiedene .NET-Projekte anwendbar.
+**Was ist, wenn meine Schriftarten nicht geladen werden?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass die Byte-Arrays korrekt geladen werden.
+
+**Kann ich dies mit Webanwendungen verwenden?**  
+Ja, aber stellen Sie sicher, dass Ihre Schriftdateien in der Umgebung Ihres Servers zugänglich sind.
+
+**Wie gehe ich mit Lizenzierungsproblemen um?**  
+Siehe Aspose's [Lizenzdokumentation](https://purchase.aspose.com/buy) um Hilfe.
+
+**Gibt es eine Begrenzung für die Anzahl der Schriftarten, die ich laden kann?**  
+Es gibt keine explizite Begrenzung, aber bei zu vielen Schriftarten kann die Leistung nachlassen.
+
+**Kann diese Methode in anderen .NET-Anwendungen verwendet werden?**  
+Absolut, es ist auf verschiedene .NET-Projekte anwendbar.
 
 ## Ressourcen
 

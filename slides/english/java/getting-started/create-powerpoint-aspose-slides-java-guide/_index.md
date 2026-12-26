@@ -168,16 +168,20 @@ To further explore the capabilities of Aspose.Slides, consider diving into their
 
 ## FAQ Section
 
-1. **How do I start using Aspose.Slides for Java?**
-   - Install the library via Maven/Gradle or download it directly from [Aspose's releases page](https://releases.aspose.com/slides/java/).
-2. **Can I add other shapes besides rectangles?**
-   - Yes, Aspose.Slides supports various shape types like circles and lines.
-3. **What if my presentation doesn’t save correctly?**
-   - Ensure the output path is correct and accessible. Check for exceptions during the `save` method call.
-4. **How do I handle large presentations efficiently?**
-   - Optimize memory usage by disposing of objects not in use and managing resources carefully.
-5. **Are there any licensing costs for Aspose.Slides?**
-   - A free trial is available, but a license must be purchased or temporarily acquired for continued production use.
+**How do I start using Aspose.Slides for Java?**  
+Install the library via Maven/Gradle or download it directly from [Aspose's releases page](https://releases.aspose.com/slides/java/).
+
+**Can I add other shapes besides rectangles?**  
+Yes, Aspose.Slides supports various shape types like circles and lines.
+
+**What if my presentation doesn’t save correctly?**  
+Ensure the output path is correct and accessible. Check for exceptions during the `save` method call.
+
+**How do I handle large presentations efficiently?**  
+Optimize memory usage by disposing of objects not in use and managing resources carefully.
+
+**Are there any licensing costs for Aspose.Slides?**  
+A free trial is available, but a license must be purchased or temporarily acquired for continued production use.
 
 ## Resources
 

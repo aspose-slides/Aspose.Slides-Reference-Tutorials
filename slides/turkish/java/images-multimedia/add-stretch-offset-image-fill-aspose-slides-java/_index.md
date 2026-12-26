@@ -148,16 +148,21 @@ Daha fazla keşfetmek için animasyonlar veya slayt geçişleri gibi diğer Aspo
 - Keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) daha gelişmiş işlevler için.
 
 ## SSS Bölümü
-1. **Birden fazla slayta germe ofseti nasıl uygularım?**
-   - Slayt koleksiyonunu inceleyin ve her slayt için işlemi tekrarlayın.
-2. **Bu özelliği diğer resim formatlarıyla da kullanabilir miyim?**
-   - Evet, Aspose.Slides PNG, JPEG ve BMP gibi çeşitli resim formatlarını destekler.
-3. **Sunumum işlenirken çökerse ne olur?**
-   - Yeterli bellek ayırma işlemini gerçekleştirin ve dosya yollarında hata olup olmadığını kontrol edin.
-4. **Mevcut bir slaydı yeni bir resim dolgusuyla nasıl güncellerim?**
-   - İstediğiniz slayda erişin ve geçerli resim çerçevesini kullanarak değiştirin `addPictureFrame`.
-5. **Ekleyebileceğim resim sayısında bir sınırlama var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişebilir, ancak Aspose.Slides büyük sunumları verimli bir şekilde yönetir.
+
+**Birden fazla slayta germe ofseti nasıl uygularım?**  
+Slayt koleksiyonunu inceleyin ve her slayt için işlemi tekrarlayın.
+
+**Bu özelliği diğer resim formatlarıyla da kullanabilir miyim?**  
+Evet, Aspose.Slides PNG, JPEG ve BMP gibi çeşitli resim formatlarını destekler.
+
+**Sunumum işlenirken çökerse ne olur?**  
+Yeterli bellek ayırma işlemini gerçekleştirin ve dosya yollarında hata olup olmadığını kontrol edin.
+
+**Mevcut bir slaydı yeni bir resim dolgusuyla nasıl güncellerim?**  
+İstediğiniz slayda erişin ve geçerli resim çerçevesini kullanarak değiştirin `addPictureFrame`.
+
+**Ekleyebileceğim resim sayısında bir sınırlama var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişebilir, ancak Aspose.Slides büyük sunumları verimli bir şekilde yönetir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

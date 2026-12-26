@@ -155,20 +155,20 @@ presentation.Save(outputDir + "/FillFormat_SmartArt_ShapeNode_out.pptx", SaveFor
 
 ## FAQ 섹션
 
-1. **SmartArt 노드의 텍스트 색상을 어떻게 변경할 수 있나요?**
-   - 사용 `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` 텍스트 색상을 조정합니다.
+**SmartArt 노드의 텍스트 색상을 어떻게 변경할 수 있나요?**  
+사용 `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` 텍스트 색상을 조정합니다.
 
-2. **Aspose.Slides for .NET에서 사용할 수 있는 일반적인 SmartArt 레이아웃은 무엇입니까?**
-   - 인기 있는 레이아웃으로는 계층형, 프로세스형, 사이클형, 매트릭스형, 피라미드형이 있습니다.
+**Aspose.Slides for .NET에서 사용할 수 있는 일반적인 SmartArt 레이아웃은 무엇입니까?**  
+인기 있는 레이아웃으로는 계층형, 프로세스형, 사이클형, 매트릭스형, 피라미드형이 있습니다.
 
-3. **SmartArt 노드에 이미지를 추가할 수 있나요?**
-   - 네, 사용하세요 `Shapes.AddPictureFrame()` 노드 내에 이미지를 삽입합니다.
+**SmartArt 노드에 이미지를 추가할 수 있나요?**  
+네, 사용하세요 `Shapes.AddPictureFrame()` 노드 내에 이미지를 삽입합니다.
 
-4. **프레젠테이션을 저장할 때 발생하는 오류를 해결하려면 어떻게 해야 하나요?**
-   - 저장하기 전에 모든 객체가 제대로 초기화되고 폐기되었는지 확인하세요.
+**프레젠테이션을 저장할 때 발생하는 오류를 해결하려면 어떻게 해야 하나요?**  
+저장하기 전에 모든 객체가 제대로 초기화되고 폐기되었는지 확인하세요.
 
-5. **Aspose.Slides for .NET은 대규모 프레젠테이션에 적합합니까?**
-   - 물론입니다. 견고한 기능을 통해 복잡한 프레젠테이션을 효율적으로 처리하도록 설계되었습니다.
+**Aspose.Slides for .NET은 대규모 프레젠테이션에 적합합니까?**  
+물론입니다. 견고한 기능을 통해 복잡한 프레젠테이션을 효율적으로 처리하도록 설계되었습니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/)

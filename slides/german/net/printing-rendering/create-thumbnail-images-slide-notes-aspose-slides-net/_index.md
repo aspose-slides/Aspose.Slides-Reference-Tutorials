@@ -96,16 +96,22 @@ Die Einhaltung dieser Best Practices gewährleistet ein reibungsloses und effizi
 In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Slides für .NET Miniaturbilder aus Foliennotizen erstellen. Diese Funktion erweitert Ihr Präsentationsmanagement erheblich. Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Anwendungen weiter zu bereichern.
 Um Ihre Fähigkeiten weiter zu verbessern, vertiefen Sie sich in die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) und experimentieren Sie mit anderen von der Bibliothek angebotenen Funktionen.
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine umfassende Bibliothek zum Verwalten von PowerPoint-Präsentationen in .NET-Anwendungen.
-2. **Wie installiere ich Aspose.Slides?**
-   - Verwenden Sie NuGet, .NET CLI oder Package Manager wie oben beschrieben.
-3. **Kann ich von allen Folien gleichzeitig Miniaturansichten erstellen?**
-   - Ja, iterieren Sie durch `pres.Slides` und wenden Sie für jede Folie dieselbe Logik an.
-4. **Welche Bildformate werden zum Speichern von Miniaturansichten unterstützt?**
-   - Aspose.Slides unterstützt verschiedene Formate wie JPEG, PNG, BMP usw.
-5. **Gibt es Leistungseinbußen beim Generieren von Miniaturansichten aus großen Präsentationen?**
-   - Optimieren Sie Ihren Code wie im Abschnitt „Leistungsüberlegungen“ beschrieben, um mögliche Verlangsamungen zu vermeiden.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine umfassende Bibliothek zum Verwalten von PowerPoint-Präsentationen in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.Slides?**  
+Verwenden Sie NuGet, .NET CLI oder Package Manager wie oben beschrieben.
+
+**Kann ich von allen Folien gleichzeitig Miniaturansichten erstellen?**  
+Ja, iterieren Sie durch `pres.Slides` und wenden Sie für jede Folie dieselbe Logik an.
+
+**Welche Bildformate werden zum Speichern von Miniaturansichten unterstützt?**  
+Aspose.Slides unterstützt verschiedene Formate wie JPEG, PNG, BMP usw.
+
+**Gibt es Leistungseinbußen beim Generieren von Miniaturansichten aus großen Präsentationen?**  
+Optimieren Sie Ihren Code wie im Abschnitt „Leistungsüberlegungen“ beschrieben, um mögliche Verlangsamungen zu vermeiden.
+
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/net/)
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/net/)

@@ -126,16 +126,21 @@ Artık Aspose.Slides for .NET kullanarak slayt geçişlerini uygulama becerisine
 - Aspose.Slides'ı daha büyük projelere veya sistemlere entegre edin.
 
 ## SSS Bölümü
-1. **Tek bir slaytta birden fazla geçiş türü uygulayabilir miyim?**
-   - Evet, anlaşılırlık için birden fazla efekti ölçülü bir şekilde yapılandırın.
-2. **Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**
-   - Birçok framework'ü destekler; uyumluluk yönergelerini web sitelerinden kontrol edin.
-3. **Sunumları kaydederken istisnaları nasıl ele alabilirim?**
-   - Çalışma zamanı sırasında dosyayla ilgili hataları yönetmek için try-catch bloklarını kullanın.
-4. **Aspose.Slides'ın gelişmiş özellikleri nelerdir?**
-   - Grafik entegrasyonunu, multimedya öğelerini ve özel animasyonları keşfedin.
-5. **Ek kaynakları veya desteği nereden bulabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk yardımı için veya belgelerini kontrol etmek için [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
+
+**Tek bir slaytta birden fazla geçiş türü uygulayabilir miyim?**  
+Evet, anlaşılırlık için birden fazla efekti ölçülü bir şekilde yapılandırın.
+
+**Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**  
+Birçok framework'ü destekler; uyumluluk yönergelerini web sitelerinden kontrol edin.
+
+**Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+Çalışma zamanı sırasında dosyayla ilgili hataları yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Slides'ın gelişmiş özellikleri nelerdir?**  
+Grafik entegrasyonunu, multimedya öğelerini ve özel animasyonları keşfedin.
+
+**Ek kaynakları veya desteği nereden bulabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Topluluk yardımı için veya belgelerini kontrol etmek için [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 
 ## Kaynaklar
 - **Belgeler:** Erişim kılavuzlarına ve API referanslarına şu adresten ulaşabilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/slides/net/).

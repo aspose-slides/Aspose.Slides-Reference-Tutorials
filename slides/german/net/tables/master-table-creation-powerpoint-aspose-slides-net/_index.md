@@ -185,16 +185,20 @@ Bereit für den nächsten Schritt? Testen Sie diese Funktionen in Ihrem nächste
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen Tabellen um?**
-   - Optimieren Sie die Speichernutzung, indem Sie Objekte entsorgen, wenn sie nicht benötigt werden.
-2. **Kann Aspose.Slides zur Stapelverarbeitung von PowerPoint-Dateien verwendet werden?**
-   - Ja, es unterstützt die programmgesteuerte Verarbeitung mehrerer Dateien.
-3. **Was ist, wenn meine Präsentation eine spezielle Formatierung außerhalb der Standardoptionen benötigt?**
-   - Aspose.Slides bietet über seine API umfassende Anpassungsmöglichkeiten.
-4. **Gibt es mit Aspose.Slides Unterstützung für andere Dateiformate außer PPTX?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formate wie PDF und TIFF.
-5. **Wie löse ich Probleme während der Tabellenmanipulation?**
-   - Überprüfen Sie die [Aspose-Foren](https://forum.aspose.com/) für Lösungen oder posten Sie Ihre Fragen.
+**Wie gehe ich effizient mit großen Tabellen um?**  
+Optimieren Sie die Speichernutzung, indem Sie Objekte entsorgen, wenn sie nicht benötigt werden.
+
+**Kann Aspose.Slides zur Stapelverarbeitung von PowerPoint-Dateien verwendet werden?**  
+Ja, es unterstützt die programmgesteuerte Verarbeitung mehrerer Dateien.
+
+**Was ist, wenn meine Präsentation eine spezielle Formatierung außerhalb der Standardoptionen benötigt?**  
+Aspose.Slides bietet über seine API umfassende Anpassungsmöglichkeiten.
+
+**Gibt es mit Aspose.Slides Unterstützung für andere Dateiformate außer PPTX?**  
+Ja, Aspose.Slides unterstützt verschiedene Formate wie PDF und TIFF.
+
+**Wie löse ich Probleme während der Tabellenmanipulation?**  
+Überprüfen Sie die [Aspose-Foren](https://forum.aspose.com/) für Lösungen oder posten Sie Ihre Fragen.
 
 ## Ressourcen
 - [Offizielle Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/net/)

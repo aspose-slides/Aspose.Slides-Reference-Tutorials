@@ -132,16 +132,21 @@ Neste tutorial, exploramos como extrair texto de nós SmartArt usando o Aspose.S
 Para aprimorar ainda mais seu aplicativo, considere explorar recursos adicionais do Aspose.Slides, como modificar layouts de slides ou converter apresentações para formatos diferentes.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca poderosa para gerenciar arquivos do PowerPoint em aplicativos .NET.
-2. **Como faço para obter uma avaliação gratuita do Aspose.Slides?**
-   - Acesse o site da Aspose e baixe o pacote de teste para começar a usá-lo imediatamente.
-3. **Posso extrair texto de formas que não sejam SmartArt?**
-   - Sim, mas você precisará usar métodos diferentes para essas formas.
-4. **Quais são alguns erros comuns ao extrair texto de nós SmartArt?**
-   - Problemas comuns incluem exceções de referência nula e caminhos de arquivo incorretos.
-5. **Como posso otimizar o desempenho ao usar o Aspose.Slides?**
-   - Utilize técnicas eficientes de tratamento de dados e gerencie a memória de forma eficaz no .NET.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca poderosa para gerenciar arquivos do PowerPoint em aplicativos .NET.
+
+**Como faço para obter uma avaliação gratuita do Aspose.Slides?**  
+Acesse o site da Aspose e baixe o pacote de teste para começar a usá-lo imediatamente.
+
+**Posso extrair texto de formas que não sejam SmartArt?**  
+Sim, mas você precisará usar métodos diferentes para essas formas.
+
+**Quais são alguns erros comuns ao extrair texto de nós SmartArt?**  
+Problemas comuns incluem exceções de referência nula e caminhos de arquivo incorretos.
+
+**Como posso otimizar o desempenho ao usar o Aspose.Slides?**  
+Utilize técnicas eficientes de tratamento de dados e gerencie a memória de forma eficaz no .NET.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

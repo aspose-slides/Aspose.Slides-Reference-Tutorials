@@ -123,16 +123,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatod be az Aspose.Slides Py
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg, hogyan egyszerűsítheti a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi van, ha a prezentációs fájl nem található?**
-   - Győződjön meg arról, hogy a megadott elérési út helyes, és ellenőrizze, hogy nincsenek-e elgépelések vagy jogosultsági problémák, amelyek megakadályozhatják a fájl elérését.
-2. **Használhatom az Aspose.Slides-t más Python könyvtárakkal?**
-   - Igen! Az Aspose.Slides integrálható különféle Python könyvtárakkal, például a Pandákkal az adatkezeléshez vagy a Flask-kel webes alkalmazásokhoz.
-3. **Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**
-   - Optimalizálja a memóriahasználatot az erőforrások gyors felszabadításával, és ha lehetséges, fontolja meg a fájlok kisebb darabokban történő feldolgozását.
-4. **Lehetséges automatizálni a jelszóváltoztatást az Aspose.Slides segítségével?**
-   - Igen, a könyvtár által biztosított további módszereket is használhatja a jelszavak programozott módosítására az ellenőrzés után.
-5. **Milyen gyakori hibák fordulhatnak elő az Aspose.Slides Python telepítése során?**
-   - Gyakori problémák lehetnek a hiányzó függőségek vagy a helytelen telepítési útvonalak. Győződjön meg arról, hogy a telepítési útmutató összes lépését pontosan követte.
+
+**Mi van, ha a prezentációs fájl nem található?**  
+Győződjön meg arról, hogy a megadott elérési út helyes, és ellenőrizze, hogy nincsenek-e elgépelések vagy jogosultsági problémák, amelyek megakadályozhatják a fájl elérését.
+
+**Használhatom az Aspose.Slides-t más Python könyvtárakkal?**  
+Igen! Az Aspose.Slides integrálható különféle Python könyvtárakkal, például a Pandákkal az adatkezeléshez vagy a Flask-kel webes alkalmazásokhoz.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**  
+Optimalizálja a memóriahasználatot az erőforrások gyors felszabadításával, és ha lehetséges, fontolja meg a fájlok kisebb darabokban történő feldolgozását.
+
+**Lehetséges automatizálni a jelszóváltoztatást az Aspose.Slides segítségével?**  
+Igen, a könyvtár által biztosított további módszereket is használhatja a jelszavak programozott módosítására az ellenőrzés után.
+
+**Milyen gyakori hibák fordulhatnak elő az Aspose.Slides Python telepítése során?**  
+Gyakori problémák lehetnek a hiányzó függőségek vagy a helytelen telepítési útvonalak. Győződjön meg arról, hogy a telepítési útmutató összes lépését pontosan követte.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

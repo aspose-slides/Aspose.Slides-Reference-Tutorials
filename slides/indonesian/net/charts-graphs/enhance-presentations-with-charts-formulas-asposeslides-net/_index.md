@@ -148,20 +148,21 @@ Untuk memastikan kinerja yang optimal:
 Sepanjang tutorial ini, Anda telah mempelajari cara membuat presentasi PowerPoint dengan bagan dan rumus menggunakan Aspose.Slides untuk .NET. Dengan mengotomatiskan tugas-tugas ini, Anda dapat menghemat waktu dan meningkatkan kualitas presentasi Anda secara signifikan. Pertimbangkan untuk mengeksplorasi fitur-fitur Aspose.Slides lebih lanjut untuk membuka lebih banyak potensi dalam upaya otomatisasi presentasi Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk membuat, mengedit, dan memanipulasi file PowerPoint secara terprogram.
 
-2. **Dapatkah saya menggunakan Aspose.Slides dengan versi .NET Framework mana pun?**
-   - Ya, mendukung beberapa versi termasuk .NET Core.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk membuat, mengedit, dan memanipulasi file PowerPoint secara terprogram.
 
-3. **Bagaimana cara menangani rumus rumit dalam bagan?**
-   - Gunakan `CalculateFormulas` metode setelah menetapkan rumus Anda untuk memastikan perhitungan yang akurat.
+**Dapatkah saya menggunakan Aspose.Slides dengan versi .NET Framework mana pun?**  
+Ya, mendukung beberapa versi termasuk .NET Core.
 
-4. **Apa cara terbaik untuk mengelola memori saat menggunakan Aspose.Slides?**
-   - Memanfaatkan `using` pernyataan untuk pembuangan objek secara otomatis dan meminimalkan alokasi objek dalam jumlah besar.
+**Bagaimana cara menangani rumus rumit dalam bagan?**  
+Gunakan `CalculateFormulas` metode setelah menetapkan rumus Anda untuk memastikan perhitungan yang akurat.
 
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Ya, Anda dapat mengotomatiskan pengambilan data dari database atau API dan memasukkannya ke dalam presentasi.
+**Apa cara terbaik untuk mengelola memori saat menggunakan Aspose.Slides?**  
+Memanfaatkan `using` pernyataan untuk pembuangan objek secara otomatis dan meminimalkan alokasi objek dalam jumlah besar.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Ya, Anda dapat mengotomatiskan pengambilan data dari database atau API dan memasukkannya ke dalam presentasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

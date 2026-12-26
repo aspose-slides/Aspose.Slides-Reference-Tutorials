@@ -146,20 +146,20 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit dem Experimentieren mit Ihr
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn ein Dateipfadfehler auftritt?**
-   - Überprüfen Sie noch einmal, ob Ihre Verzeichnispfade korrekt sind und von Ihrer Anwendung aus darauf zugegriffen werden kann.
+**Was passiert, wenn ein Dateipfadfehler auftritt?**  
+Überprüfen Sie noch einmal, ob Ihre Verzeichnispfade korrekt sind und von Ihrer Anwendung aus darauf zugegriffen werden kann.
 
-2. **Kann ich mehrere Folien gleichzeitig ändern?**
-   - Ja, durchlaufen Sie die Foliensammlung, um mehrere Folien nacheinander anzupassen.
+**Kann ich mehrere Folien gleichzeitig ändern?**  
+Ja, durchlaufen Sie die Foliensammlung, um mehrere Folien nacheinander anzupassen.
 
-3. **Wie mache ich an Folienpositionen vorgenommene Änderungen rückgängig?**
-   - Speichern Sie eine Sicherungskopie Ihrer Originalpräsentation, bevor Sie Änderungen vornehmen.
+**Wie mache ich an Folienpositionen vorgenommene Änderungen rückgängig?**  
+Speichern Sie eine Sicherungskopie Ihrer Originalpräsentation, bevor Sie Änderungen vornehmen.
 
-4. **Welche Alternativen gibt es zu Aspose.Slides für Java?**
-   - Erwägen Sie Apache POI oder JSlideShow, beachten Sie jedoch, dass diesen möglicherweise umfassende Funktionen fehlen.
+**Welche Alternativen gibt es zu Aspose.Slides für Java?**  
+Erwägen Sie Apache POI oder JSlideShow, beachten Sie jedoch, dass diesen möglicherweise umfassende Funktionen fehlen.
 
-5. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Die Bibliothek bietet eine Testversion mit Einschränkungen an. Für die volle Funktionalität ist ein Kauf erforderlich.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Die Bibliothek bietet eine Testversion mit Einschränkungen an. Für die volle Funktionalität ist ein Kauf erforderlich.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

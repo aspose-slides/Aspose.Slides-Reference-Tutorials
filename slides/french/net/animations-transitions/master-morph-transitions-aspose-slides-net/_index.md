@@ -149,16 +149,21 @@ Vous maîtrisez désormais la configuration des transitions de type morphing dan
 Prêt à essayer ? Mettez en œuvre ces changements dans votre prochain projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une transition Morph dans PowerPoint ?**
-   - Une transition qui anime en douceur les éléments d'une diapositive à une autre en fonction de critères spécifiques tels que des mots ou des formes.
-2. **Comment appliquer des transitions à plusieurs diapositives ?**
-   - Parcourez chaque diapositive et définissez le type de transition individuellement à l'aide d'extraits de code similaires fournis ci-dessus.
-3. **Aspose.Slides peut-il gérer d’autres types de fichiers PowerPoint ?**
-   - Oui, il prend en charge divers formats, notamment PPTX, PDF et les exportations d'images.
-4. **L'utilisation d'Aspose.Slides pour .NET est-elle payante ?**
-   - Un essai gratuit est disponible, mais l'achat d'une licence est nécessaire pour une utilisation à long terme.
-5. **Comment résoudre les erreurs avec Aspose.Slides ?**
-   - Vérifiez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour les problèmes courants et les solutions ou consultez la documentation.
+
+**Qu'est-ce qu'une transition Morph dans PowerPoint ?**  
+Une transition qui anime en douceur les éléments d'une diapositive à une autre en fonction de critères spécifiques tels que des mots ou des formes.
+
+**Comment appliquer des transitions à plusieurs diapositives ?**  
+Parcourez chaque diapositive et définissez le type de transition individuellement à l'aide d'extraits de code similaires fournis ci-dessus.
+
+**Aspose.Slides peut-il gérer d’autres types de fichiers PowerPoint ?**  
+Oui, il prend en charge divers formats, notamment PPTX, PDF et les exportations d'images.
+
+**L'utilisation d'Aspose.Slides pour .NET est-elle payante ?**  
+Un essai gratuit est disponible, mais l'achat d'une licence est nécessaire pour une utilisation à long terme.
+
+**Comment résoudre les erreurs avec Aspose.Slides ?**  
+Vérifiez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour les problèmes courants et les solutions ou consultez la documentation.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/slides/net/

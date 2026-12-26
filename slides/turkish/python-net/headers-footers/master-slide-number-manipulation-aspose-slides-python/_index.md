@@ -131,20 +131,20 @@ Denemeye hazır mısınız? Koda dalın, ihtiyaçlarınıza göre ayarlayın ve 
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - Python'da PowerPoint dosyalarını yönetmek için kapsamlı bir kütüphanedir; sunumlar oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanır.
+**Python için Aspose.Slides ne için kullanılır?**  
+Python'da PowerPoint dosyalarını yönetmek için kapsamlı bir kütüphanedir; sunumlar oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanır.
 
-2. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli slaytları yükleyin, etkili bellek yönetimi tekniklerini kullanın ve kod yapınızı optimize edin.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli slaytları yükleyin, etkili bellek yönetimi tekniklerini kullanın ve kod yapınızı optimize edin.
 
-3. **Aspose.Slides diğer dosya formatlarıyla çalışabilir mi?**
-   - Evet, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli sunum formatları arasında dönüştürmeyi destekler.
+**Aspose.Slides diğer dosya formatlarıyla çalışabilir mi?**  
+Evet, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli sunum formatları arasında dönüştürmeyi destekler.
 
-4. **Manipüle edebileceğim slayt sayısında bir sınırlama var mı?**
-   - Pratik sınırlamalar sistem kaynaklarına bağlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.
+**Manipüle edebileceğim slayt sayısında bir sınırlama var mı?**  
+Pratik sınırlamalar sistem kaynaklarına bağlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.
 
-5. **Dosya yolu hatalarını nasıl giderebilirim?**
-   - Yollarınızın doğru olduğundan emin olun, dizin izinlerini kontrol edin ve dosyaların belirtilen konumlarda bulunduğunu doğrulayın.
+**Dosya yolu hatalarını nasıl giderebilirim?**  
+Yollarınızın doğru olduğundan emin olun, dizin izinlerini kontrol edin ve dosyaların belirtilen konumlarda bulunduğunu doğrulayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

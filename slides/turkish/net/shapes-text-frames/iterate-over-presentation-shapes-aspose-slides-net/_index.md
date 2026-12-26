@@ -142,20 +142,20 @@ Bu çözümü bugün uygulamayı deneyip iş akışınızı ne kadar kolaylaşt�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında sunum dosyalarını program aracılığıyla oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında sunum dosyalarını program aracılığıyla oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan güçlü bir kütüphane.
 
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi NuGet veya .NET CLI gibi paket yöneticilerini kullanın.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi NuGet veya .NET CLI gibi paket yöneticilerini kullanın.
 
-3. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun bellek yönetimi ve performans optimizasyonları ile büyük dosyaları etkili bir şekilde işleyebilir.
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, uygun bellek yönetimi ve performans optimizasyonları ile büyük dosyaları etkili bir şekilde işleyebilir.
 
-4. **Bu yöntemi kullanarak hangi tür şekilleri tanımlayabilirim?**
-   - Kod tanımlar `AutoShape` nesneler; bunu ihtiyaç duyduğunuzda diğer şekil tiplerine de genişletebilirsiniz.
+**Bu yöntemi kullanarak hangi tür şekilleri tanımlayabilirim?**  
+Kod tanımlar `AutoShape` nesneler; bunu ihtiyaç duyduğunuzda diğer şekil tiplerine de genişletebilirsiniz.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım ve toplum desteği için.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım ve toplum desteği için.
 
 ## Kaynaklar
 

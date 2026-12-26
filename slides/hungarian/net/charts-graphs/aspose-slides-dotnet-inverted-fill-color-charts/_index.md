@@ -120,16 +120,22 @@ Ezek a használati esetek bemutatják, hogyan biztosíthat ez a funkció betekin
 Most már megtanultad, hogyan állíthatsz be diagramot és hogyan valósíthatsz meg egy invertált kitöltési szín funkciót az Aspose.Slides for .NET segítségével. Ez a funkció jelentősen javíthatja a prezentációd adatvizualizációs képességeit. 
 További kutatás céljából érdemes lehet diagramokat integrálni dinamikus prezentációkba, vagy az Aspose.Slides által kínált egyéb diagramtípusokat is megvizsgálni.
 ## GYIK szekció
-1. **Hogyan kezelhetek több sorozatot egy diagramon belül?**
-   - Adja hozzá az egyes sorozatokat a következővel: `chart.ChartData.Series.Add` és töltse fel az egyes adatpontokkal a fent látható módon.
-2. **A pozitív értékek színét is testreszabhatom?**
-   - Igen, módosítás `series.Format.Fill.SolidFillColor.Color` hogy minden nemnegatív értékhez egy adott színt állítson be.
-3. **Mi van, ha a diagramom nem jeleníti meg helyesen a negatív értékeket?**
-   - Biztosítsa `InvertIfNegative` értékre van állítva, és ellenőrizze, hogy az adatpontokhoz helyesen vannak-e hozzárendelve negatív értékek.
-4. **Hogyan menthetek prezentációkat különböző formátumokban?**
-   - Használja a megfelelő értéket a `SaveFormat` felsorolás híváskor `Save`.
-5. **Van mód a diagramfrissítések automatizálására élő adatokkal?**
-   - Bár az Aspose.Slides nem támogatja az élő adatkötést, a diagramokat programozottan frissítheti az adatpontok módosításával és a változtatások mentésével.
+
+**Hogyan kezelhetek több sorozatot egy diagramon belül?**  
+Adja hozzá az egyes sorozatokat a következővel: `chart.ChartData.Series.Add` és töltse fel az egyes adatpontokkal a fent látható módon.
+
+**A pozitív értékek színét is testreszabhatom?**  
+Igen, módosítás `series.Format.Fill.SolidFillColor.Color` hogy minden nemnegatív értékhez egy adott színt állítson be.
+
+**Mi van, ha a diagramom nem jeleníti meg helyesen a negatív értékeket?**  
+Biztosítsa `InvertIfNegative` értékre van állítva, és ellenőrizze, hogy az adatpontokhoz helyesen vannak-e hozzárendelve negatív értékek.
+
+**Hogyan menthetek prezentációkat különböző formátumokban?**  
+Használja a megfelelő értéket a `SaveFormat` felsorolás híváskor `Save`.
+
+**Van mód a diagramfrissítések automatizálására élő adatokkal?**  
+Bár az Aspose.Slides nem támogatja az élő adatkötést, a diagramokat programozottan frissítheti az adatpontok módosításával és a változtatások mentésével.
+
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 - **Letöltés**: Szerezd meg a legújabb kiadásokat innen: [Aspose kiadások](https://releases.aspose.com/slides/net/).

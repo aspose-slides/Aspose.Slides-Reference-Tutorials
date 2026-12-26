@@ -142,16 +142,21 @@ Ontdek in uw volgende stap nog meer functies die Aspose.Slides biedt, zoals het 
 ## FAQ-sectie
 
 Hieronder vindt u enkele veelgestelde vragen die u verder kunnen helpen:
-1. **Hoe kan ik meerdere PPT-bestanden tegelijk converteren?**
-   - Gebruik een lusstructuur om door een map met bestanden te itereren en pas het conversieproces op elk bestand toe.
-2. **Kan ik de kwaliteit van de TIFF-uitvoer aanpassen?**
-   - Ja, verken aanvullende instellingen binnen `Export` Methoden om de beeldkwaliteit en resolutie nauwkeurig af te stemmen.
-3. **Is Aspose.Slides compatibel met oudere versies van .NET Framework?**
-   - Raadpleeg de compatibiliteitsmatrix op de website van Aspose voor specifieke frameworkondersteuningsdetails.
-4. **Wat als ik tijdens de ontwikkeling licentieproblemen tegenkom?**
-   - Zorg ervoor dat uw proef- of tijdelijke licentie correct wordt toegepast in uw project en raadpleeg [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) voor hulp.
-5. **Hoe kan ik PPTX-bestanden met ingesloten multimedia naar TIFF converteren?**
-   - Tijdens het conversieproces worden basismedia-elementen verwerkt. Controleer of alle media in het TIFF-formaat worden ondersteund.
+
+**Hoe kan ik meerdere PPT-bestanden tegelijk converteren?**  
+Gebruik een lusstructuur om door een map met bestanden te itereren en pas het conversieproces op elk bestand toe.
+
+**Kan ik de kwaliteit van de TIFF-uitvoer aanpassen?**  
+Ja, verken aanvullende instellingen binnen `Export` Methoden om de beeldkwaliteit en resolutie nauwkeurig af te stemmen.
+
+**Is Aspose.Slides compatibel met oudere versies van .NET Framework?**  
+Raadpleeg de compatibiliteitsmatrix op de website van Aspose voor specifieke frameworkondersteuningsdetails.
+
+**Wat als ik tijdens de ontwikkeling licentieproblemen tegenkom?**  
+Zorg ervoor dat uw proef- of tijdelijke licentie correct wordt toegepast in uw project en raadpleeg [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) voor hulp.
+
+**Hoe kan ik PPTX-bestanden met ingesloten multimedia naar TIFF converteren?**  
+Tijdens het conversieproces worden basismedia-elementen verwerkt. Controleer of alle media in het TIFF-formaat worden ondersteund.
 
 ## Bronnen
 

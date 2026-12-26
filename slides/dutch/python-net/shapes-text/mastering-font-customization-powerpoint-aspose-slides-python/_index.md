@@ -152,16 +152,21 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de uitgeb
 Probeer wat je hebt geleerd in de praktijk te brengen door een presentatie aan te passen aan een project in de praktijk. Deel je ervaringen op communityforums of sociale media om anderen te helpen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Installeren via pip met behulp van `pip install aspose.slides`.
-2. **Kan ik verschillende lettertype-eigenschappen instellen voor verschillende tekstgedeelten?**
-   - Ja, u kunt elk onderdeel binnen een TextFrame individueel aanpassen.
-3. **Wat als mijn gewenste lettertype niet beschikbaar is?**
-   - Gebruik systeemcompatibele lettertypen of zorg ervoor dat het lettertypebestand op uw computer is geïnstalleerd.
-4. **Hoe sla ik presentaties op in andere formaten dan PPTX?**
-   - Aspose.Slides ondersteunt verschillende formaten; geef het formaat op met `SaveFormat`.
-5. **Zit er een limiet aan het aantal vormen dat ik aan een dia kan toevoegen?**
-   - Hoewel er geen expliciete limiet is vastgesteld, kunnen de prestaties bij overmatige vormen afnemen.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Installeren via pip met behulp van `pip install aspose.slides`.
+
+**Kan ik verschillende lettertype-eigenschappen instellen voor verschillende tekstgedeelten?**  
+Ja, u kunt elk onderdeel binnen een TextFrame individueel aanpassen.
+
+**Wat als mijn gewenste lettertype niet beschikbaar is?**  
+Gebruik systeemcompatibele lettertypen of zorg ervoor dat het lettertypebestand op uw computer is geïnstalleerd.
+
+**Hoe sla ik presentaties op in andere formaten dan PPTX?**  
+Aspose.Slides ondersteunt verschillende formaten; geef het formaat op met `SaveFormat`.
+
+**Zit er een limiet aan het aantal vormen dat ik aan een dia kan toevoegen?**  
+Hoewel er geen expliciete limiet is vastgesteld, kunnen de prestaties bij overmatige vormen afnemen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

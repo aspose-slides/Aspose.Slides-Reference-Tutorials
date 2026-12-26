@@ -113,16 +113,21 @@ Artık, Python ile Aspose.Slides'da dizinlerini kullanarak slaytları nasıl kal
 **Harekete Geçme Çağrısı:** PowerPoint düzenlemeyi kolaylaştırmak için bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides Python'u nasıl kurarım?**
-   - Kullanmak `pip install aspose.slides` Kütüphaneyi ortamınıza eklemek için.
-2. **Birden fazla slaydı aynı anda kaldırabilir miyim?**
-   - Şu anda aramanız gerekiyor `remove_at()` her slayt için ayrı ayrı indekse göre.
-3. **Varolmayan bir slayt dizinini kaldırmaya çalışırsam ne olur?**
-   - Bir hatayla karşılaşacaksınız; endekslerin mevcut aralıkta olduğundan emin olun.
-4. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) Ayrıntılar için.
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/slides/python-net/).
+
+**Aspose.Slides Python'u nasıl kurarım?**  
+Kullanmak `pip install aspose.slides` Kütüphaneyi ortamınıza eklemek için.
+
+**Birden fazla slaydı aynı anda kaldırabilir miyim?**  
+Şu anda aramanız gerekiyor `remove_at()` her slayt için ayrı ayrı indekse göre.
+
+**Varolmayan bir slayt dizinini kaldırmaya çalışırsam ne olur?**  
+Bir hatayla karşılaşacaksınız; endekslerin mevcut aralıkta olduğundan emin olun.
+
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) Ayrıntılar için.
+
+**Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - Belgeler: [Resmi Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

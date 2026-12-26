@@ -110,16 +110,20 @@ Bây giờ bạn đã biết cách khôi phục dữ liệu sổ làm việc t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phục hồi bộ nhớ đệm biểu đồ là gì?** 
-   Đây là quá trình truy xuất dữ liệu được nhúng trong biểu đồ PowerPoint khi không thể truy cập được sổ làm việc bên ngoài gốc.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   Sử dụng `pip install aspose.slides` để cài đặt thông qua pip.
-3. **Tôi có thể khôi phục tất cả các loại bảng tính bằng phương pháp này không?**
-   Phương pháp này chủ yếu áp dụng với các biểu đồ lưu trữ dữ liệu cục bộ thông qua cơ chế bộ nhớ đệm trong PowerPoint.
-4. **Một số vấn đề thường gặp trong quá trình khôi phục sổ làm việc là gì?**
-   Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc bộ đệm biểu đồ bị hỏng, có thể ngăn chặn việc truy xuất dữ liệu thành công.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Slides cho Python ở đâu?**
-   Các [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) là nơi tuyệt vời để bắt đầu tìm hiểu thông tin chi tiết và ví dụ toàn diện.
+**Phục hồi bộ nhớ đệm biểu đồ là gì?**  
+Đây là quá trình truy xuất dữ liệu được nhúng trong biểu đồ PowerPoint khi không thể truy cập được sổ làm việc bên ngoài gốc.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để cài đặt thông qua pip.
+
+**Tôi có thể khôi phục tất cả các loại bảng tính bằng phương pháp này không?**  
+Phương pháp này chủ yếu áp dụng với các biểu đồ lưu trữ dữ liệu cục bộ thông qua cơ chế bộ nhớ đệm trong PowerPoint.
+
+**Một số vấn đề thường gặp trong quá trình khôi phục sổ làm việc là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc bộ đệm biểu đồ bị hỏng, có thể ngăn chặn việc truy xuất dữ liệu thành công.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Slides cho Python ở đâu?**  
+Các [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) là nơi tuyệt vời để bắt đầu tìm hiểu thông tin chi tiết và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

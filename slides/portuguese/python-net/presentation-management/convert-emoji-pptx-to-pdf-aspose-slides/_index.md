@@ -122,16 +122,21 @@ Neste tutorial, você aprendeu a converter apresentações do PowerPoint repleta
 Pronto para experimentar? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` no seu terminal ou prompt de comando.
-2. **Quais formatos de arquivo posso converter usando o Aspose.Slides?**
-   - Principalmente arquivos PowerPoint (PPTX), com opções para exportar para PDF, formatos de imagem, etc.
-3. **Posso usar emojis nas minhas apresentações ao convertê-las para PDF?**
-   - Sim, o Aspose.Slides manipula a renderização de emojis perfeitamente durante a conversão.
-4. **Preciso de uma licença paga para recursos básicos?**
-   - Você pode experimentar a versão de avaliação gratuita com acesso limitado; é necessário efetuar uma compra para obter a funcionalidade completa.
-5. **E se o PDF de saída não exibir os emojis corretamente?**
-   - Certifique-se de que sua biblioteca Aspose.Slides esteja atualizada e verifique se você definiu o formato de salvamento correto.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` no seu terminal ou prompt de comando.
+
+**Quais formatos de arquivo posso converter usando o Aspose.Slides?**  
+Principalmente arquivos PowerPoint (PPTX), com opções para exportar para PDF, formatos de imagem, etc.
+
+**Posso usar emojis nas minhas apresentações ao convertê-las para PDF?**  
+Sim, o Aspose.Slides manipula a renderização de emojis perfeitamente durante a conversão.
+
+**Preciso de uma licença paga para recursos básicos?**  
+Você pode experimentar a versão de avaliação gratuita com acesso limitado; é necessário efetuar uma compra para obter a funcionalidade completa.
+
+**E se o PDF de saída não exibir os emojis corretamente?**  
+Certifique-se de que sua biblioteca Aspose.Slides esteja atualizada e verifique se você definiu o formato de salvamento correto.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

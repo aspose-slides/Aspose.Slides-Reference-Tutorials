@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden effectief kunt insluiten als OLE-objecten met Aspose.Slides voor Java. Experimenteer met verschillende configuraties en ontdek de verdere functionaliteiten van de bibliotheek. De volgende stappen omvatten het integreren van deze technieken in grotere projecten of het verkennen van aanvullende Aspose.Slides-mogelijkheden. We raden u aan deze oplossingen in uw presentaties te implementeren!
 
 ## FAQ-sectie
-1. **Wat is een OLE-objectframe?**
-   - Met een OLE-objectframe kunt u externe documenten, zoals Excel-bestanden, in een presentatieslide insluiten.
-2. **Kan ik de grootte van het ingesloten object aanpassen?**
-   - Ja, geef afmetingen op wanneer u het OLE-objectframe aan uw code toevoegt.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden en verwijder bronnen zo snel mogelijk.
-4. **Welke bestandstypen kunnen als OLE-objecten worden ingesloten met Aspose.Slides?**
-   - Veelgebruikte formaten zijn Excel, Word, PDF, etc.
-5. **Waar kan ik meer voorbeelden en documentatie vinden?**
-   - Bezoek de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
+
+**Wat is een OLE-objectframe?**  
+Met een OLE-objectframe kunt u externe documenten, zoals Excel-bestanden, in een presentatieslide insluiten.
+
+**Kan ik de grootte van het ingesloten object aanpassen?**  
+Ja, geef afmetingen op wanneer u het OLE-objectframe aan uw code toevoegt.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Maak gebruik van efficiënte geheugenbeheermethoden en verwijder bronnen zo snel mogelijk.
+
+**Welke bestandstypen kunnen als OLE-objecten worden ingesloten met Aspose.Slides?**  
+Veelgebruikte formaten zijn Excel, Word, PDF, etc.
+
+**Waar kan ik meer voorbeelden en documentatie vinden?**  
+Bezoek de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
 
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/java/)

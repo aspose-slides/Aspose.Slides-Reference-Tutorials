@@ -154,20 +154,20 @@ Projelerinizde bu çözümü denemekten çekinmeyin ve Aspose.Slides ile daha fa
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**  
-   Geliştiricilerin .NET kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan bir kütüphanedir.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin .NET kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan bir kütüphanedir.
 
-2. **Aspose.Slides'ı kullanmaya nasıl başlarım?**  
-   Paketi NuGet aracılığıyla yükleyin, ortamınızı bu eğitimde açıklandığı şekilde ayarlayın ve keşfedin. [Aspose belgeleri](https://reference.aspose.com/slides/net/).
+**Aspose.Slides'ı kullanmaya nasıl başlarım?**  
+Paketi NuGet aracılığıyla yükleyin, ortamınızı bu eğitimde açıklandığı şekilde ayarlayın ve keşfedin. [Aspose belgeleri](https://reference.aspose.com/slides/net/).
 
-3. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
-   Evet, sınırlı özellikler sunan bir deneme lisansıyla. Tam işlevsellik için bir abonelik satın almayı veya geçici bir lisans edinmeyi düşünün.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, sınırlı özellikler sunan bir deneme lisansıyla. Tam işlevsellik için bir abonelik satın almayı veya geçici bir lisans edinmeyi düşünün.
 
-4. **Aspose.Slides kullanırken yapılan yaygın hatalar nelerdir?**  
-   Dosya yolu sorunları ve yanlış paket sürümleri tipik sorunlardır. Yolların doğru olduğundan ve paketlerin güncel olduğundan emin olun.
+**Aspose.Slides kullanırken yapılan yaygın hatalar nelerdir?**  
+Dosya yolu sorunları ve yanlış paket sürümleri tipik sorunlardır. Yolların doğru olduğundan ve paketlerin güncel olduğundan emin olun.
 
-5. **Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**  
-   Kaynaklarınızı akıllıca yönetin, birden fazla dosyayı işlemek için eşzamansız işlemleri kullanın ve en son kitaplık sürümüyle çalıştığınızdan emin olun.
+**Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**  
+Kaynaklarınızı akıllıca yönetin, birden fazla dosyayı işlemek için eşzamansız işlemleri kullanın ve en son kitaplık sürümüyle çalıştığınızdan emin olun.
 
 ## Kaynaklar
 

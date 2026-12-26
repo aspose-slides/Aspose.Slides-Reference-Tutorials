@@ -200,20 +200,20 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji Aspose.Slides lub int
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides Python?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+**Czym jest Aspose.Slides Python?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
 
-2. **Jak zainstalować Aspose.Slides w moim systemie?**
-   - Używać `pip install aspose.slides` aby łatwo dodać go do środowiska Python.
+**Jak zainstalować Aspose.Slides w moim systemie?**  
+Używać `pip install aspose.slides` aby łatwo dodać go do środowiska Python.
 
-3. **Czy mogę używać tego z dowolną wersją plików PowerPoint?**
-   - Tak, Aspose.Slides obsługuje szeroką gamę formatów PowerPoint.
+**Czy mogę używać tego z dowolną wersją plików PowerPoint?**  
+Tak, Aspose.Slides obsługuje szeroką gamę formatów PowerPoint.
 
-4. **Jakie są korzyści z automatycznego wyrównania tekstu w prezentacjach?**
-   - Oszczędza czas i gwarantuje spójność slajdów.
+**Jakie są korzyści z automatycznego wyrównania tekstu w prezentacjach?**  
+Oszczędza czas i gwarantuje spójność slajdów.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**
-   - Aby uzyskać szczegółowe wskazówki, zapoznaj się z oficjalną dokumentacją i forami wsparcia.
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**  
+Aby uzyskać szczegółowe wskazówki, zapoznaj się z oficjalną dokumentacją i forami wsparcia.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

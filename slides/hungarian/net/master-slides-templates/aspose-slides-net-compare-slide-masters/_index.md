@@ -137,20 +137,20 @@ Kísérletezz az Aspose.Slides által kínált további funkciókkal, mint péld
 
 ## GYIK szekció
 
-1. **Összehasonlíthatom a diaelrendezéseket is?**
-   - Igen, ezt a megközelítést kiterjesztheti a diaelrendezések összehasonlítására is, ha végigmegy rajta. `presentation.Slides` helyett `Masters`.
+**Összehasonlíthatom a diaelrendezéseket is?**  
+Igen, ezt a megközelítést kiterjesztheti a diaelrendezések összehasonlítására is, ha végigmegy rajta. `presentation.Slides` helyett `Masters`.
 
-2. **Mi van, ha a prezentációim jelszóval védettek?**
-   - Használd a `LoadOptions` paraméter a `Presentation` konstruktor jelszó megadásához.
+**Mi van, ha a prezentációim jelszóval védettek?**  
+Használd a `LoadOptions` paraméter a `Presentation` konstruktor jelszó megadásához.
 
-3. **Hogyan kezeljem a diaminta eltéréseit?**
-   - Fontolja meg egy részletes jelentés elkészítését, amely kiemeli a különbségeket a manuális ellenőrzéshez.
+**Hogyan kezeljem a diaminta eltéréseit?**  
+Fontolja meg egy részletes jelentés elkészítését, amely kiemeli a különbségeket a manuális ellenőrzéshez.
 
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Létezik próbaverzió, de a teljes funkcionalitás eléréséhez licenc szükséges.
+**Ingyenesen használható az Aspose.Slides?**  
+Létezik próbaverzió, de a teljes funkcionalitás eléréséhez licenc szükséges.
 
-5. **Adaptálható ez a kód webes alkalmazásokhoz?**
-   - Abszolút! Ez a logika integrálható ASP.NET-be vagy más .NET-alapú webes keretrendszerekbe.
+**Adaptálható ez a kód webes alkalmazásokhoz?**  
+Abszolút! Ez a logika integrálható ASP.NET-be vagy más .NET-alapú webes keretrendszerekbe.
 
 ## Erőforrás
 

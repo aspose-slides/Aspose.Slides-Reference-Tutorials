@@ -157,16 +157,20 @@ As next steps, consider exploring other features provided by Aspose.Slides or in
 
 ## FAQ Section
 
-1. **Can I use Aspose.Slides without a license?**
-   - Yes, you can start with a free trial and explore the library's capabilities.
-2. **What chart types are supported by Aspose.Slides?**
-   - Aspose.Slides supports various chart types including clustered column, pie, line, bar charts, and more.
-3. **How do I handle exceptions during chart validation?**
-   - Implement try-except blocks around the validation method to catch and manage any errors gracefully.
-4. **Is it possible to customize chart appearance further?**
-   - Absolutely! Aspose.Slides allows for extensive customization of chart elements such as colors, fonts, and styles.
-5. **Can I export charts in formats other than PPTX?**
-   - Yes, Aspose.Slides supports multiple file formats including PDF, SVG, and image files like PNG or JPEG.
+**Can I use Aspose.Slides without a license?**  
+Yes, you can start with a free trial and explore the library's capabilities.
+
+**What chart types are supported by Aspose.Slides?**  
+Aspose.Slides supports various chart types including clustered column, pie, line, bar charts, and more.
+
+**How do I handle exceptions during chart validation?**  
+Implement try-except blocks around the validation method to catch and manage any errors gracefully.
+
+**Is it possible to customize chart appearance further?**  
+Absolutely! Aspose.Slides allows for extensive customization of chart elements such as colors, fonts, and styles.
+
+**Can I export charts in formats other than PPTX?**  
+Yes, Aspose.Slides supports multiple file formats including PDF, SVG, and image files like PNG or JPEG.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

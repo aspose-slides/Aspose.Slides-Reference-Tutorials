@@ -138,20 +138,20 @@ Anda telah mempelajari cara menambahkan dan mengonfigurasi kolom secara dinamis 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan NuGet atau Manajer Paket seperti yang dijelaskan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan NuGet atau Manajer Paket seperti yang dijelaskan di bagian pengaturan.
 
-2. **Bisakah saya menambahkan lebih dari tiga kolom teks?**
-   - Ya, sesuaikan `format.ColumnCount` sesuai jumlah kolom yang Anda inginkan.
+**Bisakah saya menambahkan lebih dari tiga kolom teks?**  
+Ya, sesuaikan `format.ColumnCount` sesuai jumlah kolom yang Anda inginkan.
 
-3. **Bagaimana jika teks saya meluap dalam satu kolom?**
-   - Pertimbangkan untuk menyesuaikan ukuran teks atau dimensi wadah.
+**Bagaimana jika teks saya meluap dalam satu kolom?**  
+Pertimbangkan untuk menyesuaikan ukuran teks atau dimensi wadah.
 
-4. **Apakah mungkin untuk mengubah spasi kolom secara dinamis?**
-   - Tentu saja, modifikasi `format.ColumnSpacing` sesuai kebutuhan untuk tata letak yang berbeda.
+**Apakah mungkin untuk mengubah spasi kolom secara dinamis?**  
+Tentu saja, modifikasi `format.ColumnSpacing` sesuai kebutuhan untuk tata letak yang berbeda.
 
-5. **Bisakah Aspose.Slides digunakan dalam proyek komersial?**
-   - Ya, setelah memperoleh lisensi yang valid dari Aspose.
+**Bisakah Aspose.Slides digunakan dalam proyek komersial?**  
+Ya, setelah memperoleh lisensi yang valid dari Aspose.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

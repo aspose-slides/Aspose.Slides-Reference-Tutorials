@@ -162,20 +162,20 @@ Wenden Sie diese Lösung gerne in Ihren Projekten an und sehen Sie, wie sie Ihre
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
-   Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) auf der Aspose-Website.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) auf der Aspose-Website.
 
-2. **Kann ich Folien klonen, ohne die Masterfolie zu kopieren?**  
-   Ja, verwenden `slds.AddClone(SourceSlide)` um nur den Folieninhalt zu klonen.
+**Kann ich Folien klonen, ohne die Masterfolie zu kopieren?**  
+Ja, verwenden `slds.AddClone(SourceSlide)` um nur den Folieninhalt zu klonen.
 
-3. **Welche Einschränkungen gibt es beim Klonen von Folien mit Mastern?**  
-   Stellen Sie sicher, dass benutzerdefinierte Layouts oder eindeutige Masterfolienelemente sowohl in Quell- als auch in Zielpräsentationen unterstützt werden.
+**Welche Einschränkungen gibt es beim Klonen von Folien mit Mastern?**  
+Stellen Sie sicher, dass benutzerdefinierte Layouts oder eindeutige Masterfolienelemente sowohl in Quell- als auch in Zielpräsentationen unterstützt werden.
 
-4. **Wie gehe ich mit Fehlern beim Klonen um?**  
-   Implementieren Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, insbesondere bei E/A-Vorgängen und Lizenzierungsproblemen.
+**Wie gehe ich mit Fehlern beim Klonen um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, insbesondere bei E/A-Vorgängen und Lizenzierungsproblemen.
 
-5. **Kann ich mehrere Folien gleichzeitig klonen?**  
-   Iterieren Sie über die gewünschten Folien mit einer Schleife und wenden Sie `AddClone()` innerhalb jeder Iteration.
+**Kann ich mehrere Folien gleichzeitig klonen?**  
+Iterieren Sie über die gewünschten Folien mit einer Schleife und wenden Sie `AddClone()` innerhalb jeder Iteration.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

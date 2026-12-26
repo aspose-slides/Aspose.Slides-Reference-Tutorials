@@ -163,11 +163,15 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách Aspose.Slide
 Bước tiếp theo, hãy cân nhắc thử nghiệm với các loại đối tượng nhúng khác nhau hoặc tích hợp các kỹ thuật này vào các ứng dụng rộng hơn. Nếu bạn có bất kỳ câu hỏi nào, đừng ngần ngại tham khảo diễn đàn cộng đồng Aspose hoặc xem thêm các tài nguyên được liệt kê bên dưới.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý nhiều đối tượng OLE trong một slide?**
-   - Lặp lại tất cả các hình dạng và xử lý từng hình dạng `OleObjectFrame` riêng.
-2. **Tôi có thể chỉnh sửa các tệp không phải Excel trong PowerPoint không?**
-   - Có, Aspose hỗ trợ nhiều loại tệp khác nhau; hãy đảm bảo bạn sử dụng đúng phương pháp xử lý cho định dạng cụ thể của mình.
-3. **Phải làm sao nếu bài thuyết trình của tôi không mở sau khi sửa đổi?**
-   - Xác minh rằng tất cả các luồng đều được đóng đúng cách và dữ liệu được ghi chính xác vào đối tượng OLE.
-4. **Có giới hạn nào về kích thước tệp mà tôi có thể sửa đổi bằng phương pháp này không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, hãy đảm bảo hệ thống của bạn có đủ bộ nhớ cho các hoạt động tệp lớn.
+
+**Làm thế nào để xử lý nhiều đối tượng OLE trong một slide?**  
+Lặp lại tất cả các hình dạng và xử lý từng hình dạng `OleObjectFrame` riêng.
+
+**Tôi có thể chỉnh sửa các tệp không phải Excel trong PowerPoint không?**  
+Có, Aspose hỗ trợ nhiều loại tệp khác nhau; hãy đảm bảo bạn sử dụng đúng phương pháp xử lý cho định dạng cụ thể của mình.
+
+**Phải làm sao nếu bài thuyết trình của tôi không mở sau khi sửa đổi?**  
+Xác minh rằng tất cả các luồng đều được đóng đúng cách và dữ liệu được ghi chính xác vào đối tượng OLE.
+
+**Có giới hạn nào về kích thước tệp mà tôi có thể sửa đổi bằng phương pháp này không?**  
+Mặc dù không có giới hạn nghiêm ngặt, hãy đảm bảo hệ thống của bạn có đủ bộ nhớ cho các hoạt động tệp lớn.

@@ -160,16 +160,20 @@ A diagramok sorainak és oszlopainak váltása az Aspose.Slides for .NET haszná
 
 ## GYIK szekció
 
-1. **Hogyan válthatok sorokat és oszlopokat egy bemutató összes diagramjában?**
-   - Végigmegyünk az egyes diákon, azonosítjuk a diagramokat, és alkalmazzuk őket `SwitchRowColumn()` módszer.
-2. **Ez a funkció képes nagy adathalmazokat kezelni?**
-   - Igen, de a teljesítmény optimalizálása a memória hatékony kezelésével történik, a megbeszéltek szerint.
-3. **Mi történik, ha a diagram adatai üresek?**
-   - A metódus hiba nélkül végrehajtódik; azonban a vizualizációt nem befolyásolja, amíg az adatok fel nem töltődnek.
-4. **Ez kompatibilis más .NET keretrendszerekkel?**
-   - Az Aspose.Slides for .NET több .NET verziót támogat; a kompatibilitási megjegyzéseket a dokumentációban találja.
-5. **Hogyan tudom visszaállítani az eredeti sor-oszlop elrendezést?**
-   - Alkalmazd újra a `SwitchRowColumn()` metódust újra ugyanazokon a diagramadatokon.
+**Hogyan válthatok sorokat és oszlopokat egy bemutató összes diagramjában?**  
+Végigmegyünk az egyes diákon, azonosítjuk a diagramokat, és alkalmazzuk őket `SwitchRowColumn()` módszer.
+
+**Ez a funkció képes nagy adathalmazokat kezelni?**  
+Igen, de a teljesítmény optimalizálása a memória hatékony kezelésével történik, a megbeszéltek szerint.
+
+**Mi történik, ha a diagram adatai üresek?**  
+A metódus hiba nélkül végrehajtódik; azonban a vizualizációt nem befolyásolja, amíg az adatok fel nem töltődnek.
+
+**Ez kompatibilis más .NET keretrendszerekkel?**  
+Az Aspose.Slides for .NET több .NET verziót támogat; a kompatibilitási megjegyzéseket a dokumentációban találja.
+
+**Hogyan tudom visszaállítani az eredeti sor-oszlop elrendezést?**  
+Alkalmazd újra a `SwitchRowColumn()` metódust újra ugyanazokon a diagramadatokon.
 
 ## Erőforrás
 

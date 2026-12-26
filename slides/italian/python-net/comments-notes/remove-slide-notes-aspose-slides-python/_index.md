@@ -114,16 +114,20 @@ Come passaggi successivi, esplora altre funzionalità di Aspose.Slides o integra
 
 ## Sezione FAQ
 
-1. **Posso rimuovere note da più diapositive contemporaneamente?**
-   - Sì, scorrere tutte le diapositive e applicare `remove_notes_slide` a ciascuno.
-2. **Come posso gestire in modo efficiente file PowerPoint di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria e suddividi le attività in parti più piccole.
-3. **Esiste un modo per automatizzare la rimozione delle note in più presentazioni?**
-   - Automatizza con script Python che elaborano directory di file in modalità batch.
-4. **Quali sono le best practice per la gestione delle licenze Aspose.Slides?**
-   - Rinnova o aggiorna regolarmente la tua licenza se utilizzi la versione a pagamento.
-5. **Posso annullare le modifiche dopo aver rimosso le note?**
-   - Salvare le copie originali prima di apportare modifiche, poiché le modifiche sono permanenti una volta salvate.
+**Posso rimuovere note da più diapositive contemporaneamente?**  
+Sì, scorrere tutte le diapositive e applicare `remove_notes_slide` a ciascuno.
+
+**Come posso gestire in modo efficiente file PowerPoint di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria e suddividi le attività in parti più piccole.
+
+**Esiste un modo per automatizzare la rimozione delle note in più presentazioni?**  
+Automatizza con script Python che elaborano directory di file in modalità batch.
+
+**Quali sono le best practice per la gestione delle licenze Aspose.Slides?**  
+Rinnova o aggiorna regolarmente la tua licenza se utilizzi la versione a pagamento.
+
+**Posso annullare le modifiche dopo aver rimosso le note?**  
+Salvare le copie originali prima di apportare modifiche, poiché le modifiche sono permanenti una volta salvate.
 
 ## Risorse
 

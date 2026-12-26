@@ -148,16 +148,21 @@ Untuk eksplorasi lebih jauh, pertimbangkan bereksperimen dengan fitur Aspose.Sli
 - Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk fungsionalitas yang lebih canggih.
 
 ## Bagian FAQ
-1. **Bagaimana cara menerapkan stretch offset ke beberapa slide?**
-   - Ulangi pengumpulan slide dan proses untuk setiap slide.
-2. **Bisakah saya menggunakan fitur ini dengan format gambar lain?**
-   - Ya, Aspose.Slides mendukung berbagai format gambar seperti PNG, JPEG, dan BMP.
-3. **Bagaimana jika presentasi saya terhenti saat diproses?**
-   - Pastikan alokasi memori cukup dan periksa jalur file untuk menemukan kesalahan.
-4. **Bagaimana cara memperbarui slide yang ada dengan isi gambar baru?**
-   - Akses slide yang diinginkan dan ganti bingkai gambar saat ini menggunakan `addPictureFrame`.
-5. **Apakah ada batasan jumlah gambar yang dapat saya tambahkan?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem, tetapi Aspose.Slides secara efisien menangani presentasi besar.
+
+**Bagaimana cara menerapkan stretch offset ke beberapa slide?**  
+Ulangi pengumpulan slide dan proses untuk setiap slide.
+
+**Bisakah saya menggunakan fitur ini dengan format gambar lain?**  
+Ya, Aspose.Slides mendukung berbagai format gambar seperti PNG, JPEG, dan BMP.
+
+**Bagaimana jika presentasi saya terhenti saat diproses?**  
+Pastikan alokasi memori cukup dan periksa jalur file untuk menemukan kesalahan.
+
+**Bagaimana cara memperbarui slide yang ada dengan isi gambar baru?**  
+Akses slide yang diinginkan dan ganti bingkai gambar saat ini menggunakan `addPictureFrame`.
+
+**Apakah ada batasan jumlah gambar yang dapat saya tambahkan?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem, tetapi Aspose.Slides secara efisien menangani presentasi besar.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

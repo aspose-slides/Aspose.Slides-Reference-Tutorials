@@ -159,16 +159,21 @@ public class ManagePresentationFiles {
 准备好迈出下一步了吗？立即尝试在您的项目中实施这些解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for Java 用于什么？**
-   - 它是一个以编程方式管理 PowerPoint 演示文稿的库。
-2. **如何有效地管理大型演示文稿？**
-   - 妥善处置物品，分批进行操作。
-3. **我可以克隆不同格式的幻灯片吗？**
-   - 是的，Aspose.Slides 支持各种演示格式。
-4. **克隆幻灯片时常见的问题有哪些？**
-   - 确保路径正确且演示文稿可访问。
-5. **在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例。
+
+**Aspose.Slides for Java 用于什么？**  
+它是一个以编程方式管理 PowerPoint 演示文稿的库。
+
+**如何有效地管理大型演示文稿？**  
+妥善处置物品，分批进行操作。
+
+**我可以克隆不同格式的幻灯片吗？**  
+是的，Aspose.Slides 支持各种演示格式。
+
+**克隆幻灯片时常见的问题有哪些？**  
+确保路径正确且演示文稿可访问。
+
+**在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/java/)

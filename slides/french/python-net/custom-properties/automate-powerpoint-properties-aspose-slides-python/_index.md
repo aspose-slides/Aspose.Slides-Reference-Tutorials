@@ -119,16 +119,21 @@ En suivant ce tutoriel, vous avez appris à gérer efficacement les propriétés
 Prêt à prendre le contrôle de l'édition de vos présentations ? Découvrez cet outil puissant et automatisez votre flux de travail dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utilisez la commande `pip install aspose.slides`.
-2. **Puis-je modifier d’autres propriétés en plus de l’auteur et du titre ?**
-   - Oui, Aspose.Slides vous permet de modifier une large gamme de propriétés de documents.
-3. **Que faire si ma présentation n’est pas enregistrée après des modifications ?**
-   - Assurez-vous d'appeler `write_binded_presentation` avec le chemin de fichier correct.
-4. **Existe-t-il des limites à l’utilisation de l’essai gratuit ?**
-   - L'essai gratuit peut comporter des limitations telles que des filigranes ou un nombre limité d'opérations.
-5. **Comment puis-je contribuer à la documentation ou au développement d'Aspose.Slides ?**
-   - Visitez leur [forum d'assistance](https://forum.aspose.com/c/slides/11) pour plus d'informations sur la façon dont vous pouvez vous impliquer.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utilisez la commande `pip install aspose.slides`.
+
+**Puis-je modifier d’autres propriétés en plus de l’auteur et du titre ?**  
+Oui, Aspose.Slides vous permet de modifier une large gamme de propriétés de documents.
+
+**Que faire si ma présentation n’est pas enregistrée après des modifications ?**  
+Assurez-vous d'appeler `write_binded_presentation` avec le chemin de fichier correct.
+
+**Existe-t-il des limites à l’utilisation de l’essai gratuit ?**  
+L'essai gratuit peut comporter des limitations telles que des filigranes ou un nombre limité d'opérations.
+
+**Comment puis-je contribuer à la documentation ou au développement d'Aspose.Slides ?**  
+Visitez leur [forum d'assistance](https://forum.aspose.com/c/slides/11) pour plus d'informations sur la façon dont vous pouvez vous impliquer.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets et des références API sur le [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

@@ -176,20 +176,20 @@ Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý và chuyển đổi các bài thuyết trình trong các ứng dụng Java.
+**Aspose.Slides Java là gì?**  
+Một thư viện mạnh mẽ để quản lý và chuyển đổi các bài thuyết trình trong các ứng dụng Java.
 
-2. **Làm thế nào để thiết lập bản dùng thử miễn phí Aspose.Slides?**
-   - Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/slides/java/) để tải xuống và dùng thử trước khi mua.
+**Làm thế nào để thiết lập bản dùng thử miễn phí Aspose.Slides?**  
+Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/slides/java/) để tải xuống và dùng thử trước khi mua.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép cho mục đích thử nghiệm không?**
-   - Có, bạn có thể bắt đầu với giấy phép tạm thời miễn phí có sẵn trên trang web của họ.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép cho mục đích thử nghiệm không?**  
+Có, bạn có thể bắt đầu với giấy phép tạm thời miễn phí có sẵn trên trang web của họ.
 
-4. **Lợi ích của việc sử dụng tính năng CAD Metered là gì?**
-   - Chúng cho phép bạn theo dõi và quản lý việc sử dụng API một cách hiệu quả, ngăn ngừa chi phí tiêu thụ dữ liệu ngoài dự kiến.
+**Lợi ích của việc sử dụng tính năng CAD Metered là gì?**  
+Chúng cho phép bạn theo dõi và quản lý việc sử dụng API một cách hiệu quả, ngăn ngừa chi phí tiêu thụ dữ liệu ngoài dự kiến.
 
-5. **Tôi có thể tìm thêm thông tin về tài liệu Java của Aspose.Slides ở đâu?**
-   - Tài liệu toàn diện có sẵn tại [Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
+**Tôi có thể tìm thêm thông tin về tài liệu Java của Aspose.Slides ở đâu?**  
+Tài liệu toàn diện có sẵn tại [Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
 
 ## Tài nguyên
 

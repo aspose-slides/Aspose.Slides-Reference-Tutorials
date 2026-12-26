@@ -154,16 +154,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u afbeeldingen uit presentat
 Volgende stappen kunnen zijn het verkennen van meer geavanceerde functies van Aspose.Slides of het integreren van deze beeldverwerkingsmogelijkheden in grotere projecten. Experimenteer met verschillende scenario's om je begrip en toepassingsvaardigheden te verdiepen.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - Volg de Maven/Gradle-installatie-instructies in deze handleiding.
-2. **Kan ik de beeldkwaliteit aanpassen bij het opslaan van afbeeldingen?**
-   - Ja, gebruik de `qualityLevel` parameter om de gewenste JPEG-kwaliteit in te stellen van 0 tot 100.
-3. **Wat moet ik doen als mijn presentatiebestand niet goed wordt geladen?**
-   - Controleer het bestandspad en zorg dat uw applicatie leesrechten heeft voor de directory.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg het geheugengebruik te optimaliseren door objecten snel weg te gooien en de instellingen voor de beeldkwaliteit aan te passen.
-5. **Waar kan ik meer documentatie over Aspose.Slides-functies vinden?**
-   - Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide gidsen.
+
+**Hoe installeer ik Aspose.Slides voor Java?**  
+Volg de Maven/Gradle-installatie-instructies in deze handleiding.
+
+**Kan ik de beeldkwaliteit aanpassen bij het opslaan van afbeeldingen?**  
+Ja, gebruik de `qualityLevel` parameter om de gewenste JPEG-kwaliteit in te stellen van 0 tot 100.
+
+**Wat moet ik doen als mijn presentatiebestand niet goed wordt geladen?**  
+Controleer het bestandspad en zorg dat uw applicatie leesrechten heeft voor de directory.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg het geheugengebruik te optimaliseren door objecten snel weg te gooien en de instellingen voor de beeldkwaliteit aan te passen.
+
+**Waar kan ik meer documentatie over Aspose.Slides-functies vinden?**  
+Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide gidsen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

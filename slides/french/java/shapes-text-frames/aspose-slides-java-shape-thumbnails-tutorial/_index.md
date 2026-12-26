@@ -144,20 +144,20 @@ Prêt à améliorer votre traitement PowerPoint ? Essayez d'appliquer ces techn
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Java ?**
-   - C'est une bibliothèque puissante pour créer, modifier et convertir des présentations par programmation en Java.
+**À quoi sert Aspose.Slides pour Java ?**  
+C'est une bibliothèque puissante pour créer, modifier et convertir des présentations par programmation en Java.
 
-2. **Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**
-   - Traitez les diapositives de manière séquentielle et libérez rapidement les ressources pour gérer efficacement l'utilisation de la mémoire.
+**Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**  
+Traitez les diapositives de manière séquentielle et libérez rapidement les ressources pour gérer efficacement l'utilisation de la mémoire.
 
-3. **Puis-je extraire des images de toutes les formes d’une diapositive ?**
-   - Oui, mais assurez-vous de vérifier le type de forme à l'aide de `getShapeType()` avant d'extraire une image.
+**Puis-je extraire des images de toutes les formes d’une diapositive ?**  
+Oui, mais assurez-vous de vérifier le type de forme à l'aide de `getShapeType()` avant d'extraire une image.
 
-4. **Existe-t-il un support pour différents formats d’image ?**
-   - Aspose.Slides prend en charge divers formats d'image tels que PNG, JPEG, BMP, etc., via le `ImageFormat` classe.
+**Existe-t-il un support pour différents formats d’image ?**  
+Aspose.Slides prend en charge divers formats d'image tels que PNG, JPEG, BMP, etc., via le `ImageFormat` classe.
 
-5. **Que faire si je rencontre des erreurs lors de la mise en œuvre ?**
-   - Vérifiez les problèmes courants tels que les chemins de fichiers et assurez-vous que les formes contiennent des images avant l'extraction.
+**Que faire si je rencontre des erreurs lors de la mise en œuvre ?**  
+Vérifiez les problèmes courants tels que les chemins de fichiers et assurez-vous que les formes contiennent des images avant l'extraction.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -137,16 +137,20 @@ Készen állsz a továbblépésre? Próbáld ki ezt a megoldást a következő p
 
 ## GYIK szekció
 
-1. **Hozzáadhatok több videót egyetlen diához?**
-   - Igen, több videoképkockát is beszúrhat ugyanabba a diába a művelet ismétlésével. `add_video_frame` módszer.
-2. **Milyen fájlformátum-korlátozások vonatkoznak a videókra?**
-   - Az Aspose.Slides támogatja az olyan elterjedt formátumokat, mint az MP4 és az AVI. A támogatott típusokkal kapcsolatos frissítésekért tekintse meg az adott dokumentációt.
-3. **Hogyan oldhatom meg a lejátszási problémákat a PowerPointban?**
-   - Győződjön meg arról, hogy a videokodek kompatibilis a PowerPointtal, vagy konvertálja át egy széles körben támogatott formátumba.
-4. **Van-e méretkorlátozás a beágyazható videókra vonatkozóan?**
-   - Bár az Aspose.Slides jól kezeli a nagy fájlokat, a teljesítmény és a hordozhatóság szempontjából vegye figyelembe a fájlméretet.
-5. **Használhatom ezt a funkciót más Python alkalmazásokban?**
-   - Abszolút! Ez a funkció sokoldalú, és bármilyen Python-alapú projektbe integrálható, amely PowerPoint-kezelést igényel.
+**Hozzáadhatok több videót egyetlen diához?**  
+Igen, több videoképkockát is beszúrhat ugyanabba a diába a művelet ismétlésével. `add_video_frame` módszer.
+
+**Milyen fájlformátum-korlátozások vonatkoznak a videókra?**  
+Az Aspose.Slides támogatja az olyan elterjedt formátumokat, mint az MP4 és az AVI. A támogatott típusokkal kapcsolatos frissítésekért tekintse meg az adott dokumentációt.
+
+**Hogyan oldhatom meg a lejátszási problémákat a PowerPointban?**  
+Győződjön meg arról, hogy a videokodek kompatibilis a PowerPointtal, vagy konvertálja át egy széles körben támogatott formátumba.
+
+**Van-e méretkorlátozás a beágyazható videókra vonatkozóan?**  
+Bár az Aspose.Slides jól kezeli a nagy fájlokat, a teljesítmény és a hordozhatóság szempontjából vegye figyelembe a fájlméretet.
+
+**Használhatom ezt a funkciót más Python alkalmazásokban?**  
+Abszolút! Ez a funkció sokoldalú, és bármilyen Python-alapú projektbe integrálható, amely PowerPoint-kezelést igényel.
 
 ## Erőforrás
 

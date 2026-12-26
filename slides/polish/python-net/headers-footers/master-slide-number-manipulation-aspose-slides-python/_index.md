@@ -131,20 +131,20 @@ Gotowy, aby to wypróbować? Zanurz się w kodzie, dostosuj go do swoich potrzeb
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - To kompleksowa biblioteka do zarządzania plikami PowerPoint w Pythonie, umożliwiająca tworzenie, modyfikowanie i konwertowanie prezentacji.
+**Do czego służy Aspose.Slides for Python?**  
+To kompleksowa biblioteka do zarządzania plikami PowerPoint w Pythonie, umożliwiająca tworzenie, modyfikowanie i konwertowanie prezentacji.
 
-2. **Jak skutecznie prowadzić duże prezentacje?**
-   - Wczytuj tylko niezbędne slajdy, korzystaj z efektywnych technik zarządzania pamięcią i optymalizuj strukturę kodu.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Wczytuj tylko niezbędne slajdy, korzystaj z efektywnych technik zarządzania pamięcią i optymalizuj strukturę kodu.
 
-3. **Czy Aspose.Slides współpracuje z innymi formatami plików?**
-   - Tak, obsługuje konwersję pomiędzy różnymi formatami prezentacji, w tym PPTX, PDF i innymi.
+**Czy Aspose.Slides współpracuje z innymi formatami plików?**  
+Tak, obsługuje konwersję pomiędzy różnymi formatami prezentacji, w tym PPTX, PDF i innymi.
 
-4. **Czy liczba slajdów, którymi mogę manipulować, jest ograniczona?**
-   - Choć praktyczne ograniczenia zależą od zasobów systemowych, Aspose.Slides został zaprojektowany tak, aby wydajnie obsługiwać duże prezentacje.
+**Czy liczba slajdów, którymi mogę manipulować, jest ograniczona?**  
+Choć praktyczne ograniczenia zależą od zasobów systemowych, Aspose.Slides został zaprojektowany tak, aby wydajnie obsługiwać duże prezentacje.
 
-5. **Jak rozwiązywać problemy ze ścieżką pliku?**
-   - Upewnij się, że ścieżki są poprawne, sprawdź uprawnienia do katalogów i zweryfikuj, czy pliki znajdują się w określonych lokalizacjach.
+**Jak rozwiązywać problemy ze ścieżką pliku?**  
+Upewnij się, że ścieżki są poprawne, sprawdź uprawnienia do katalogów i zweryfikuj, czy pliki znajdują się w określonych lokalizacjach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

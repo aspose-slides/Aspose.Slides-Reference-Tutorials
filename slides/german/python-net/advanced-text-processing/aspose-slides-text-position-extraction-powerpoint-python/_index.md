@@ -132,20 +132,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösung mit einer PowerPoint-B
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um loszulegen.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um loszulegen.
 
-2. **Was ist eine vorläufige Lizenz und wie kann ich eine erhalten?**
-   - Eine temporäre Lizenz ermöglicht den uneingeschränkten Zugriff auf alle Funktionen. Bewerben Sie sich über das [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/).
+**Was ist eine vorläufige Lizenz und wie kann ich eine erhalten?**  
+Eine temporäre Lizenz ermöglicht den uneingeschränkten Zugriff auf alle Funktionen. Bewerben Sie sich über das [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/).
 
-3. **Kann ich Koordinaten aus mehreren Folien extrahieren?**
-   - Ja, iterieren über `presentation.slides` um jede Folie einzeln zu verarbeiten.
+**Kann ich Koordinaten aus mehreren Folien extrahieren?**  
+Ja, iterieren über `presentation.slides` um jede Folie einzeln zu verarbeiten.
 
-4. **Was ist, wenn mein Textformindex falsch ist?**
-   - Überprüfen Sie Ihre Präsentationsstruktur noch einmal und passen Sie die Indizes entsprechend an.
+**Was ist, wenn mein Textformindex falsch ist?**  
+Überprüfen Sie Ihre Präsentationsstruktur noch einmal und passen Sie die Indizes entsprechend an.
 
-5. **Gibt es Einschränkungen beim Extrahieren von Koordinaten mit Aspose.Slides?**
-   - Obwohl es leistungsstark ist, stellen Sie sicher, dass Sie über eine gültige Lizenz verfügen, um die volle Funktionalität auch nach dem Testzeitraum nutzen zu können.
+**Gibt es Einschränkungen beim Extrahieren von Koordinaten mit Aspose.Slides?**  
+Obwohl es leistungsstark ist, stellen Sie sicher, dass Sie über eine gültige Lizenz verfügen, um die volle Funktionalität auch nach dem Testzeitraum nutzen zu können.
 
 ## Ressourcen
 

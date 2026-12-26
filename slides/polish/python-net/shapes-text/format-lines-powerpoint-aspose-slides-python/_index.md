@@ -183,20 +183,20 @@ Zastosuj te spostrzeżenia w swoim kolejnym projekcie prezentacji i zwiększ jej
 
 ## Sekcja FAQ
 
-1. **Jak zmienić kolor linii kształtu?**
-   - Używać `shape.line_format.fill_format.solid_fill_color.color` aby ustawić wybrany kolor.
+**Jak zmienić kolor linii kształtu?**  
+Używać `shape.line_format.fill_format.solid_fill_color.color` aby ustawić wybrany kolor.
 
-2. **Czy mogę zastosować różne style linii do wielu kształtów na slajdzie?**
-   - Tak, możesz indywidualnie dostosować format linii każdego kształtu w obrębie pętli lub funkcji.
+**Czy mogę zastosować różne style linii do wielu kształtów na slajdzie?**  
+Tak, możesz indywidualnie dostosować format linii każdego kształtu w obrębie pętli lub funkcji.
 
-3. **Co zrobić, jeśli moje linie nie wyglądają tak, jak powinny?**
-   - Upewnij się, że kształt ma widoczny kontur, ustawiając `fill_format.fill_type` i sprawdzanie ustawień kolorów.
+**Co zrobić, jeśli moje linie nie wyglądają tak, jak powinny?**  
+Upewnij się, że kształt ma widoczny kontur, ustawiając `fill_format.fill_type` i sprawdzanie ustawień kolorów.
 
-4. **Czy istnieje limit liczby kształtów, które mogę dodać do slajdu?**
-   - Chociaż nie ma ścisłego limitu, wydajność może się pogorszyć przy zbyt dużej liczbie złożonych kształtów.
+**Czy istnieje limit liczby kształtów, które mogę dodać do slajdu?**  
+Chociaż nie ma ścisłego limitu, wydajność może się pogorszyć przy zbyt dużej liczbie złożonych kształtów.
 
-5. **Jak zagwarantować zgodność różnych wersji programu PowerPoint?**
-   - Aspose.Slides obsługuje różne formaty; sprawdź [dokumentacja](https://reference.aspose.com/slides/python-net/) dla funkcji specyficznych dla wersji.
+**Jak zagwarantować zgodność różnych wersji programu PowerPoint?**  
+Aspose.Slides obsługuje różne formaty; sprawdź [dokumentacja](https://reference.aspose.com/slides/python-net/) dla funkcji specyficznych dla wersji.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

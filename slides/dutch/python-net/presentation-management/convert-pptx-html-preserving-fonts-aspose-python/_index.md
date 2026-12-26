@@ -155,20 +155,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw projecten en zie
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides Python?**
-   - Een compatibele versie van Python 3.x is vereist, samen met pip voor de installatie van de bibliotheek.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides Python?**  
+Een compatibele versie van Python 3.x is vereist, samen met pip voor de installatie van de bibliotheek.
 
-2. **Kan ik meer dan twee lettertypen uitsluiten van insluiting?**
-   - Ja, u kunt wijzigen `font_name_exclude_list` om een willekeurig aantal lettertypen op te nemen die u wilt uitsluiten.
+**Kan ik meer dan twee lettertypen uitsluiten van insluiting?**  
+Ja, u kunt wijzigen `font_name_exclude_list` om een willekeurig aantal lettertypen op te nemen die u wilt uitsluiten.
 
-3. **Hoe ga ik om met grote PPTX-bestanden tijdens de conversie?**
-   - Overweeg om ze in segmenten te verwerken of het gebruik van bronnen te optimaliseren, zoals besproken onder prestatieoverwegingen.
+**Hoe ga ik om met grote PPTX-bestanden tijdens de conversie?**  
+Overweeg om ze in segmenten te verwerken of het gebruik van bronnen te optimaliseren, zoals besproken onder prestatieoverwegingen.
 
-4. **Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**
-   - De [officiële documentatie](https://reference.aspose.com/slides/python-net/) biedt uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**  
+De [officiële documentatie](https://reference.aspose.com/slides/python-net/) biedt uitgebreide handleidingen en voorbeelden.
 
-5. **Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**
-   - Doe mee met de [Aspose-forums](https://forum.aspose.com/c/slides/11) voor door de community aangestuurde oplossingen of zoek officiële ondersteuning via hun kanalen.
+**Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**  
+Doe mee met de [Aspose-forums](https://forum.aspose.com/c/slides/11) voor door de community aangestuurde oplossingen of zoek officiële ondersteuning via hun kanalen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

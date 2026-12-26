@@ -148,16 +148,21 @@ class ExternalResourceResolver : IExternalResourceResolver
 - 探索全套 Aspose API 來增強您的文件管理解決方案。
 
 ## 常見問題部分
-1. **什麼是 SVG 圖像？**
-   - 一種 SVG（可縮放向量圖形）圖像檔案格式，支援縮放而不會損失質量，非常適合圖表和插圖。
-2. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供多種語言的函式庫，包括 Java 和 C++。
-3. **如何處理 SVG 中的外部資源？**
-   - 實現自訂 `IExternalResourceResolver` 動態解析影像或樣式表等外部資源的路徑。
-4. **在 PowerPoint 中使用 SVG 有哪些限制？**
-   - 雖然 Aspose.Slides 支援大多數 SVG 功能，但某些複雜的動畫可能無法如預期般呈現。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 檢查 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求協助或查閱其綜合文件。
+
+**什麼是 SVG 圖像？**  
+一種 SVG（可縮放向量圖形）圖像檔案格式，支援縮放而不會損失質量，非常適合圖表和插圖。
+
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供多種語言的函式庫，包括 Java 和 C++。
+
+**如何處理 SVG 中的外部資源？**  
+實現自訂 `IExternalResourceResolver` 動態解析影像或樣式表等外部資源的路徑。
+
+**在 PowerPoint 中使用 SVG 有哪些限制？**  
+雖然 Aspose.Slides 支援大多數 SVG 功能，但某些複雜的動畫可能無法如預期般呈現。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+檢查 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求協助或查閱其綜合文件。
 
 ## 資源
 - **文件:** 探索 Aspose.Slides 的更多內容 [.NET 文檔](https://reference.aspose.com/slides/net/)

@@ -127,20 +127,21 @@ Nauczyłeś się, jak ustawić skalę osi wykresu za pomocą TimeUnitType w Aspo
 Eksperymentuj z różnymi `TimeUnitType` wartości i poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej wzbogacić swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Czym jest TimeUnitType w Aspose.Slides?**
-   - Jest to wyliczenie pozwalające określić skalę jednostek czasu na osi wykresu, np. dni lub miesięcy.
-  
-2. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj dowolnego menedżera pakietów, np. NuGet, CLI lub konsoli menedżera pakietów, jak opisano powyżej.
 
-3. **Czy mogę używać TimeUnitType ze wszystkimi typami wykresów?**
-   - Tak, ma to zastosowanie do różnych typów wykresów obsługujących reprezentację danych opartą na czasie.
-  
-4. **Co zrobić, jeśli moja prezentacja nie wyświetla się prawidłowo po ustawieniu skali osi?**
-   - Upewnij się, że biblioteka Aspose.Slides jest aktualna i zweryfikuj kroki inicjalizacji wykresu.
+**Czym jest TimeUnitType w Aspose.Slides?**  
+Jest to wyliczenie pozwalające określić skalę jednostek czasu na osi wykresu, np. dni lub miesięcy.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj dowolnego menedżera pakietów, np. NuGet, CLI lub konsoli menedżera pakietów, jak opisano powyżej.
+
+**Czy mogę używać TimeUnitType ze wszystkimi typami wykresów?**  
+Tak, ma to zastosowanie do różnych typów wykresów obsługujących reprezentację danych opartą na czasie.
+
+**Co zrobić, jeśli moja prezentacja nie wyświetla się prawidłowo po ustawieniu skali osi?**  
+Upewnij się, że biblioteka Aspose.Slides jest aktualna i zweryfikuj kroki inicjalizacji wykresu.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)

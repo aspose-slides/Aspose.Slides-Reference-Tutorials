@@ -137,16 +137,20 @@ Sẵn sàng để tiến xa hơn? Hãy thử áp dụng giải pháp này vào d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thêm nhiều video vào một slide không?**
-   - Có, bạn có thể chèn nhiều khung hình video trong cùng một slide bằng cách lặp lại `add_video_frame` phương pháp.
-2. **Định dạng tệp video có những hạn chế nào?**
-   - Aspose.Slides hỗ trợ các định dạng phổ biến như MP4 và AVI. Kiểm tra tài liệu cụ thể để biết bất kỳ bản cập nhật nào về các loại được hỗ trợ.
-3. **Làm thế nào để khắc phục sự cố phát lại trong PowerPoint?**
-   - Đảm bảo codec video của bạn tương thích với PowerPoint hoặc chuyển đổi nó sang định dạng được hỗ trợ rộng rãi.
-4. **Có giới hạn về kích thước video có thể nhúng không?**
-   - Mặc dù Aspose.Slides xử lý tốt các tệp lớn nhưng hãy cân nhắc đến kích thước tệp vì lý do hiệu suất và tính di động.
-5. **Tôi có thể sử dụng tính năng này trong các ứng dụng Python khác không?**
-   - Chắc chắn rồi! Chức năng này rất linh hoạt và có thể tích hợp vào bất kỳ dự án nào dựa trên Python yêu cầu thao tác trên PowerPoint.
+**Tôi có thể thêm nhiều video vào một slide không?**  
+Có, bạn có thể chèn nhiều khung hình video trong cùng một slide bằng cách lặp lại `add_video_frame` phương pháp.
+
+**Định dạng tệp video có những hạn chế nào?**  
+Aspose.Slides hỗ trợ các định dạng phổ biến như MP4 và AVI. Kiểm tra tài liệu cụ thể để biết bất kỳ bản cập nhật nào về các loại được hỗ trợ.
+
+**Làm thế nào để khắc phục sự cố phát lại trong PowerPoint?**  
+Đảm bảo codec video của bạn tương thích với PowerPoint hoặc chuyển đổi nó sang định dạng được hỗ trợ rộng rãi.
+
+**Có giới hạn về kích thước video có thể nhúng không?**  
+Mặc dù Aspose.Slides xử lý tốt các tệp lớn nhưng hãy cân nhắc đến kích thước tệp vì lý do hiệu suất và tính di động.
+
+**Tôi có thể sử dụng tính năng này trong các ứng dụng Python khác không?**  
+Chắc chắn rồi! Chức năng này rất linh hoạt và có thể tích hợp vào bất kỳ dự án nào dựa trên Python yêu cầu thao tác trên PowerPoint.
 
 ## Tài nguyên
 

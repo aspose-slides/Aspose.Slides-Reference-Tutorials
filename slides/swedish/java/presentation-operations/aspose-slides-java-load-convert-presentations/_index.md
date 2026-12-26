@@ -127,20 +127,20 @@ För att ytterligare utöka dina kunskaper, utforska den officiella [Aspose.Slid
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora presentationer med Aspose.Slides?**
-   - Använd minneseffektiva tekniker, som att batcha filer och kassera objekt omedelbart.
+**Hur hanterar jag stora presentationer med Aspose.Slides?**  
+Använd minneseffektiva tekniker, som att batcha filer och kassera objekt omedelbart.
 
-2. **Kan jag spara presentationer i andra format än XPS med hjälp av Aspose.Slides Java?**
-   - Ja, Aspose.Slides stöder flera utdataformat, inklusive PDF, bilder och mer.
+**Kan jag spara presentationer i andra format än XPS med hjälp av Aspose.Slides Java?**  
+Ja, Aspose.Slides stöder flera utdataformat, inklusive PDF, bilder och mer.
 
-3. **Vad händer om jag stöter på ett fel när jag laddar presentationen?**
-   - Se till att filsökvägen är korrekt och kontrollera att du har tillräckliga behörigheter för att komma åt filen.
+**Vad händer om jag stöter på ett fel när jag laddar presentationen?**  
+Se till att filsökvägen är korrekt och kontrollera att du har tillräckliga behörigheter för att komma åt filen.
 
-4. **Finns det något sätt att modifiera bilder innan man konverterar dem?**
-   - Absolut! Du kan redigera presentationer med olika Aspose.Slides-metoder.
+**Finns det något sätt att modifiera bilder innan man konverterar dem?**  
+Absolut! Du kan redigera presentationer med olika Aspose.Slides-metoder.
 
-5. **Hur får jag en tillfällig licens för åtkomst till alla funktioner?**
-   - Begär det via [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/).
+**Hur får jag en tillfällig licens för åtkomst till alla funktioner?**  
+Begär det via [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/).
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

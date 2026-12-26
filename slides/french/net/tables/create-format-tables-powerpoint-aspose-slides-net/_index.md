@@ -154,16 +154,21 @@ Vous maîtrisez désormais la création et la mise en forme de tableaux dans Pow
 Les prochaines étapes incluent l'exploration des options avancées de personnalisation des diapositives ou l'intégration d'Aspose.Slides dans des applications plus volumineuses. Testez-le dès aujourd'hui dans vos projets !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - C'est une bibliothèque qui permet aux développeurs de manipuler des présentations PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides à des fins commerciales ?**
-   - Oui, avec une licence appropriée achetée auprès d'Aspose.
-3. **Comment gérer de grands ensembles de données dans des tableaux ?**
-   - Envisagez de diviser les données en plusieurs diapositives ou d’utiliser des techniques efficaces de gestion de la mémoire.
-4. **Existe-t-il un support pour d’autres formats de fichiers en plus de PPTX ?**
-   - Oui, Aspose.Slides prend en charge divers formats PowerPoint et de présentation tels que PDF et images.
-5. **Que faire si les bordures de mon tableau ne s’affichent pas comme prévu ?**
-   - Assurez-vous que vos paramètres de bordure sont correctement spécifiés ; vérifiez les mises à jour ou consultez la documentation pour les problèmes connus.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+C'est une bibliothèque qui permet aux développeurs de manipuler des présentations PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides à des fins commerciales ?**  
+Oui, avec une licence appropriée achetée auprès d'Aspose.
+
+**Comment gérer de grands ensembles de données dans des tableaux ?**  
+Envisagez de diviser les données en plusieurs diapositives ou d’utiliser des techniques efficaces de gestion de la mémoire.
+
+**Existe-t-il un support pour d’autres formats de fichiers en plus de PPTX ?**  
+Oui, Aspose.Slides prend en charge divers formats PowerPoint et de présentation tels que PDF et images.
+
+**Que faire si les bordures de mon tableau ne s’affichent pas comme prévu ?**  
+Assurez-vous que vos paramètres de bordure sont correctement spécifiés ; vérifiez les mises à jour ou consultez la documentation pour les problèmes connus.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

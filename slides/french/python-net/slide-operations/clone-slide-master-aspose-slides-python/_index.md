@@ -139,16 +139,21 @@ Dans ce tutoriel, nous avons expliqué comment utiliser **Aspose.Slides pour Pyt
 Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose.Slides, telles que les transitions entre diapositives et les animations. Essayez d'intégrer cette solution à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je cloner plusieurs diapositives à la fois ?**
-   - Oui, parcourez une collection de diapositives pour les cloner dans des opérations par lots.
-2. **Comment gérer différentes mises en page principales ?**
-   - Assurez-vous de sélectionner la diapositive source principale appropriée pour chaque type de mise en page que vous souhaitez dupliquer.
-3. **Que faire si je rencontre une erreur lors du clonage ?**
-   - Vérifiez vos chemins de fichiers et assurez-vous que tous les index sont valides dans vos objets de présentation.
-4. **Existe-t-il une limite au nombre de diapositives pouvant être clonées ?**
-   - Bien qu'Aspose.Slides n'impose pas de limites strictes, les performances peuvent se dégrader avec des présentations excessivement volumineuses.
-5. **Comment gérer les licences pour Aspose.Slides ?**
-   - Utilisez le `set_license` méthode et se référer à [Documentation de licence d'Aspose](https://purchase.aspose.com/temporary-license/) pour des conseils détaillés.
+
+**Puis-je cloner plusieurs diapositives à la fois ?**  
+Oui, parcourez une collection de diapositives pour les cloner dans des opérations par lots.
+
+**Comment gérer différentes mises en page principales ?**  
+Assurez-vous de sélectionner la diapositive source principale appropriée pour chaque type de mise en page que vous souhaitez dupliquer.
+
+**Que faire si je rencontre une erreur lors du clonage ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que tous les index sont valides dans vos objets de présentation.
+
+**Existe-t-il une limite au nombre de diapositives pouvant être clonées ?**  
+Bien qu'Aspose.Slides n'impose pas de limites strictes, les performances peuvent se dégrader avec des présentations excessivement volumineuses.
+
+**Comment gérer les licences pour Aspose.Slides ?**  
+Utilisez le `set_license` méthode et se référer à [Documentation de licence d'Aspose](https://purchase.aspose.com/temporary-license/) pour des conseils détaillés.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

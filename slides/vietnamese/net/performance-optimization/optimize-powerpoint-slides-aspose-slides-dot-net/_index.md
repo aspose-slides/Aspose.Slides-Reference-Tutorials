@@ -146,16 +146,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tối ưu hó
 Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn để thấy sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm sao nếu slide của tôi vẫn trông lộn xộn sau khi thay đổi kích thước?**
-   - Hãy cân nhắc việc đơn giản hóa nội dung trang chiếu hoặc sử dụng thêm trang chiếu để rõ ràng hơn.
-2. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho nhiều nền tảng khác nhau bao gồm Java và Python.
-3. **Tôi phải xử lý các tỷ lệ khung hình khác nhau như thế nào khi thiết lập kích thước slide?**
-   - Sử dụng `SlideSizeScaleType` tùy chọn để điều chỉnh tỷ lệ nội dung cho phù hợp.
-4. **Có giới hạn số lượng slide tôi có thể xử lý bằng Aspose.Slides không?**
-   - Mặc dù bị hạn chế về mặt kỹ thuật do tài nguyên hệ thống, Aspose.Slides vẫn được thiết kế để xử lý hiệu quả các bài thuyết trình lớn.
-5. **Tôi có thể xử lý hàng loạt nhiều bài thuyết trình cùng lúc không?**
-   - Có, triển khai các vòng lặp hoặc kỹ thuật xử lý song song để quản lý nhiều tệp.
+
+**Tôi phải làm sao nếu slide của tôi vẫn trông lộn xộn sau khi thay đổi kích thước?**  
+Hãy cân nhắc việc đơn giản hóa nội dung trang chiếu hoặc sử dụng thêm trang chiếu để rõ ràng hơn.
+
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều nền tảng khác nhau bao gồm Java và Python.
+
+**Tôi phải xử lý các tỷ lệ khung hình khác nhau như thế nào khi thiết lập kích thước slide?**  
+Sử dụng `SlideSizeScaleType` tùy chọn để điều chỉnh tỷ lệ nội dung cho phù hợp.
+
+**Có giới hạn số lượng slide tôi có thể xử lý bằng Aspose.Slides không?**  
+Mặc dù bị hạn chế về mặt kỹ thuật do tài nguyên hệ thống, Aspose.Slides vẫn được thiết kế để xử lý hiệu quả các bài thuyết trình lớn.
+
+**Tôi có thể xử lý hàng loạt nhiều bài thuyết trình cùng lúc không?**  
+Có, triển khai các vòng lặp hoặc kỹ thuật xử lý song song để quản lý nhiều tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

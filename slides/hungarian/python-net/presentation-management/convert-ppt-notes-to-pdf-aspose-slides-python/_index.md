@@ -114,16 +114,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan konvertálhatunk PowerPoint
 A következő lépések közé tartozik az Aspose.Slides más funkcióival való kísérletezés, vagy a meglévő munkafolyamatokba való integrálása. Próbáld ki a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan kezdjem el használni az Aspose.Slides-t?**
-   - Töltsd le a könyvtárat pip-en keresztül, és állítsd be a környezetedet a leírtak szerint.
-2. **Konvertálhatok egyszerre több prezentációt?**
-   - Igen, menj végig a fájlokon, és alkalmazd mindegyikre a konverziós logikát.
-3. **Mi van, ha a jegyzeteim nem jelennek meg a PDF-ben?**
-   - Győződjön meg róla, hogy a prezentációja valóban tartalmaz jegyzeteket; különben nem lesznek konvertálva.
-4. **Vannak-e korlátozások az ingyenes licenceknek?**
-   - Az ingyenes próbaverziókhoz tartozhatnak felhasználási korlátok vagy vízjelek; a tesztelés idejére érdemes lehet ideiglenes licencet vásárolni a teljes funkcionalitás érdekében.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használatakor?**
-   - Gondosan kezelje a rendszer erőforrásait, és kövesse a Teljesítményre vonatkozó szempontok részben található tippeket.
+
+**Hogyan kezdjem el használni az Aspose.Slides-t?**  
+Töltsd le a könyvtárat pip-en keresztül, és állítsd be a környezetedet a leírtak szerint.
+
+**Konvertálhatok egyszerre több prezentációt?**  
+Igen, menj végig a fájlokon, és alkalmazd mindegyikre a konverziós logikát.
+
+**Mi van, ha a jegyzeteim nem jelennek meg a PDF-ben?**  
+Győződjön meg róla, hogy a prezentációja valóban tartalmaz jegyzeteket; különben nem lesznek konvertálva.
+
+**Vannak-e korlátozások az ingyenes licenceknek?**  
+Az ingyenes próbaverziókhoz tartozhatnak felhasználási korlátok vagy vízjelek; a tesztelés idejére érdemes lehet ideiglenes licencet vásárolni a teljes funkcionalitás érdekében.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használatakor?**  
+Gondosan kezelje a rendszer erőforrásait, és kövesse a Teljesítményre vonatkozó szempontok részben található tippeket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

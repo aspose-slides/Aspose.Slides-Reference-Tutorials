@@ -151,20 +151,20 @@ Agora você aprendeu a personalizar os níveis de zoom em apresentações do Pow
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides .NET?**
-   - Uma biblioteca poderosa para manipular apresentações do PowerPoint programaticamente, oferecendo recursos como definir níveis de zoom, adicionar animações e muito mais.
+**O que é Aspose.Slides .NET?**  
+Uma biblioteca poderosa para manipular apresentações do PowerPoint programaticamente, oferecendo recursos como definir níveis de zoom, adicionar animações e muito mais.
 
-2. **Como lidar com diferentes resoluções de tela ao definir níveis de zoom?**
-   - Teste sua apresentação em vários dispositivos para garantir a visibilidade em diferentes resoluções. Ajuste os valores de escala de acordo para uma visualização ideal.
+**Como lidar com diferentes resoluções de tela ao definir níveis de zoom?**  
+Teste sua apresentação em vários dispositivos para garantir a visibilidade em diferentes resoluções. Ajuste os valores de escala de acordo para uma visualização ideal.
 
-3. **Posso ajustar as configurações de zoom depois de salvar uma apresentação?**
-   - Sim, abra a apresentação salva com Aspose.Slides e modifique o `Scale` propriedades conforme necessário antes de salvá-lo novamente.
+**Posso ajustar as configurações de zoom depois de salvar uma apresentação?**  
+Sim, abra a apresentação salva com Aspose.Slides e modifique o `Scale` propriedades conforme necessário antes de salvá-lo novamente.
 
-4. **E se minhas alterações não forem refletidas na tela durante uma apresentação?**
-   - Certifique-se de estar usando a versão correta do PowerPoint compatível com suas configurações de zoom e verifique novamente os valores de escala para garantir a precisão.
+**E se minhas alterações não forem refletidas na tela durante uma apresentação?**  
+Certifique-se de estar usando a versão correta do PowerPoint compatível com suas configurações de zoom e verifique novamente os valores de escala para garantir a precisão.
 
-5. **Como posso aprender mais sobre os recursos do Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) para explorar guias abrangentes e referências de API.
+**Como posso aprender mais sobre os recursos do Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) para explorar guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**Explore guias detalhados e referências de API em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/).

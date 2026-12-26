@@ -135,16 +135,20 @@ Következő lépések:
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár prezentációk programozott létrehozásához, módosításához és konvertálásához Python használatával.
-2. **Hogyan frissíthetek több SmartArt-csomópontot egyszerre?**
-   - Ismételje át `all_nodes` és a változtatásokat egy ciklusstruktúrán belül alkalmazza.
-3. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Ingyenes próbaverzióval kezdheted, majd szükség szerint ideiglenes vagy teljes licencet szerezhetsz be.
-4. **Milyen rendszerkövetelmények vannak az Aspose.Slides Pythonban való használatához?**
-   - Python 3.6+ és kompatibilis operációs rendszerek (Windows, macOS, Linux) szükségesek.
-5. **Hogyan kezeljem a nem létező SmartArt-csomópontok elérésekor fellépő hibákat?**
-   - Kivételkezelés megvalósítása a kezeléshez `IndexError` vagy hasonló kivételek.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár prezentációk programozott létrehozásához, módosításához és konvertálásához Python használatával.
+
+**Hogyan frissíthetek több SmartArt-csomópontot egyszerre?**  
+Ismételje át `all_nodes` és a változtatásokat egy ciklusstruktúrán belül alkalmazza.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Ingyenes próbaverzióval kezdheted, majd szükség szerint ideiglenes vagy teljes licencet szerezhetsz be.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Pythonban való használatához?**  
+Python 3.6+ és kompatibilis operációs rendszerek (Windows, macOS, Linux) szükségesek.
+
+**Hogyan kezeljem a nem létező SmartArt-csomópontok elérésekor fellépő hibákat?**  
+Kivételkezelés megvalósítása a kezeléshez `IndexError` vagy hasonló kivételek.
 
 ## Erőforrás
 

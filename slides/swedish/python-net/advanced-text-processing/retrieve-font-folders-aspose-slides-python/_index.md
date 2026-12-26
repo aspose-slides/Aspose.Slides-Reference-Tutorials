@@ -117,17 +117,20 @@ den här handledningen har vi gått igenom hur man hämtar teckensnittsmappar me
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-filer i olika programmeringsmiljöer, inklusive Python.
-   
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` för att ladda ner och konfigurera biblioteket.
-3. **Kan jag bara hämta mappar för anpassade teckensnitt?**
-   - Ja, genom att använda specifika API-anrop som är skräddarsydda för externa teckensnitt.
-4. **Behöver jag en licens för full funktionalitet?**
-   - En gratis provperiod eller tillfällig licens ger begränsad åtkomst; köp krävs för att få alla funktioner.
-5. **Vad ska jag göra om ett teckensnitt inte laddas korrekt?**
-   - Kontrollera dina katalogsökvägar och se till att alla beroenden är korrekt konfigurerade.
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-filer i olika programmeringsmiljöer, inklusive Python.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` för att ladda ner och konfigurera biblioteket.
+
+**Kan jag bara hämta mappar för anpassade teckensnitt?**  
+Ja, genom att använda specifika API-anrop som är skräddarsydda för externa teckensnitt.
+
+**Behöver jag en licens för full funktionalitet?**  
+En gratis provperiod eller tillfällig licens ger begränsad åtkomst; köp krävs för att få alla funktioner.
+
+**Vad ska jag göra om ett teckensnitt inte laddas korrekt?**  
+Kontrollera dina katalogsökvägar och se till att alla beroenden är korrekt konfigurerade.
 
 ## Resurser
 

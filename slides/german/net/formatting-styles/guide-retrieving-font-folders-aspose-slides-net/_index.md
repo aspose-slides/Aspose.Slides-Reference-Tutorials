@@ -126,20 +126,20 @@ Warum versuchen Sie nicht, diese Lösungen in Ihrem nächsten Präsentationsproj
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke .NET-Bibliothek für die programmgesteuerte Arbeit mit PowerPoint-Präsentationen.
-   
-2. **Wie stelle ich sicher, dass Schriftarten systemübergreifend verfügbar sind?**
-   - Durch Abrufen und Verwalten von Schriftartverzeichnissen wie gezeigt.
-   
-3. **Kann ich benutzerdefinierte Schriftarten verwenden, die nicht standardmäßig auf dem System installiert sind?**
-   - Ja, Sie können externe Schriftartenordner angeben mit `FontsLoader.GetFontFolders()`.
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke .NET-Bibliothek für die programmgesteuerte Arbeit mit PowerPoint-Präsentationen.
 
-4. **Was passiert, wenn Aspose.Slides eine angegebene Schriftart nicht findet?**
-   - Überprüfen Sie, ob der Schriftartpfad korrekt hinzugefügt wurde und zugänglich ist.
-   
-5. **Wie verwalte ich die Leistung beim Umgang mit vielen Schriftarten?**
-   - Laden Sie die erforderlichen Schriftarten vorab, halten Sie Ihre Bibliotheken auf dem neuesten Stand und verwalten Sie den Speicher effizient.
+**Wie stelle ich sicher, dass Schriftarten systemübergreifend verfügbar sind?**  
+Durch Abrufen und Verwalten von Schriftartverzeichnissen wie gezeigt.
+
+**Kann ich benutzerdefinierte Schriftarten verwenden, die nicht standardmäßig auf dem System installiert sind?**  
+Ja, Sie können externe Schriftartenordner angeben mit `FontsLoader.GetFontFolders()`.
+
+**Was passiert, wenn Aspose.Slides eine angegebene Schriftart nicht findet?**  
+Überprüfen Sie, ob der Schriftartpfad korrekt hinzugefügt wurde und zugänglich ist.
+
+**Wie verwalte ich die Leistung beim Umgang mit vielen Schriftarten?**  
+Laden Sie die erforderlichen Schriftarten vorab, halten Sie Ihre Bibliotheken auf dem neuesten Stand und verwalten Sie den Speicher effizient.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

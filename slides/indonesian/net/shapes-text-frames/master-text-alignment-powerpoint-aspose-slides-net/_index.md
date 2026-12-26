@@ -149,20 +149,21 @@ Dalam tutorial ini, kami telah membahas proses penyelarasan teks dalam sel tabel
 Siap menerapkan ini dalam proyek Anda? Pelajari sumber daya di bawah ini dan mulailah bereksperimen dengan penyelarasan teks hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menyelaraskan teks secara horizontal dan vertikal?**
-   Menggunakan `TextAnchorType.Center` untuk pemusatan horizontal dan `TextVerticalType.Vertical270` untuk posisi vertikal.
 
-2. **Bisakah Aspose.Slides memanipulasi presentasi yang ada?**
-   Ya, Anda dapat memuat presentasi yang ada dan memodifikasinya sesuai kebutuhan.
+**Bagaimana cara menyelaraskan teks secara horizontal dan vertikal?**  
+Menggunakan `TextAnchorType.Center` untuk pemusatan horizontal dan `TextVerticalType.Vertical270` untuk posisi vertikal.
 
-3. **Apa manfaat utama menggunakan Aspose.Slides dibandingkan manipulasi PowerPoint asli?**
-   Aspose.Slides menawarkan kontrol terprogram, membuatnya lebih mudah untuk mengotomatisasi tugas-tugas berulang dan berintegrasi dengan sistem lain.
+**Bisakah Aspose.Slides memanipulasi presentasi yang ada?**  
+Ya, Anda dapat memuat presentasi yang ada dan memodifikasinya sesuai kebutuhan.
 
-4. **Apakah ada perbedaan kinerja antara metode perataan teks di Aspose.Slides?**
-   Penyelarasan teks dioptimalkan dalam pustaka; namun, selalu uji untuk kasus penggunaan spesifik Anda guna memastikan efisiensi.
+**Apa manfaat utama menggunakan Aspose.Slides dibandingkan manipulasi PowerPoint asli?**  
+Aspose.Slides menawarkan kontrol terprogram, membuatnya lebih mudah untuk mengotomatisasi tugas-tugas berulang dan berintegrasi dengan sistem lain.
 
-5. **Bisakah saya memutar teks ke sudut mana pun menggunakan Aspose.Slides?**
-   Ya, `TextVerticalType` mendukung berbagai sudut rotasi, termasuk Vertical270 untuk penyelarasan vertikal.
+**Apakah ada perbedaan kinerja antara metode perataan teks di Aspose.Slides?**  
+Penyelarasan teks dioptimalkan dalam pustaka; namun, selalu uji untuk kasus penggunaan spesifik Anda guna memastikan efisiensi.
+
+**Bisakah saya memutar teks ke sudut mana pun menggunakan Aspose.Slides?**  
+Ya, `TextVerticalType` mendukung berbagai sudut rotasi, termasuk Vertical270 untuk penyelarasan vertikal.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

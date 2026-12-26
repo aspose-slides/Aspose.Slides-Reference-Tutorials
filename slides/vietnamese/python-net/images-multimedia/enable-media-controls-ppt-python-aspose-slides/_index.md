@@ -126,20 +126,20 @@ Các bước tiếp theo? Hãy thử tích hợp tính năng này với các h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ cho phép bạn tạo, chỉnh sửa và quản lý các tệp PowerPoint theo chương trình.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ cho phép bạn tạo, chỉnh sửa và quản lý các tệp PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng lệnh `pip install aspose.slides` để cài đặt thông qua pip.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng lệnh `pip install aspose.slides` để cài đặt thông qua pip.
 
-3. **Tôi có thể bật chức năng điều khiển phương tiện mà không cần giấy phép không?**
-   - Có, nhưng chức năng hạn chế. Hãy cân nhắc việc đăng ký tạm thời hoặc mua giấy phép đầy đủ cho các tính năng mở rộng.
+**Tôi có thể bật chức năng điều khiển phương tiện mà không cần giấy phép không?**  
+Có, nhưng chức năng hạn chế. Hãy cân nhắc việc đăng ký tạm thời hoặc mua giấy phép đầy đủ cho các tính năng mở rộng.
 
-4. **Có thể điều khiển những loại phương tiện nào bằng tính năng này?**
-   - Bạn có thể kiểm soát các tệp video và âm thanh được nhúng trong slide của mình.
+**Có thể điều khiển những loại phương tiện nào bằng tính năng này?**  
+Bạn có thể kiểm soát các tệp video và âm thanh được nhúng trong slide của mình.
 
-5. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX, v.v.
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX, v.v.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

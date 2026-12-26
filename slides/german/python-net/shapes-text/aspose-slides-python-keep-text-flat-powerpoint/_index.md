@@ -154,16 +154,21 @@ Bereit zum Start? Implementieren Sie diese Änderungen in Ihrem nächsten Präse
 ## FAQ-Bereich
 
 ### Häufige Fragen:
-1. **Was ist die Eigenschaft „keep_text_flat“?**
-   - Es bestimmt, ob die Textformatierung beibehalten oder zur einfacheren Anzeige reduziert werden soll.
-2. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
-3. **Kann ich diese Funktion bei der Stapelverarbeitung von Folien verwenden?**
-   - Ja, Sie können Änderungen über mehrere Präsentationen hinweg mit einer Schleifenstruktur automatisieren.
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**
-   - Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen und vollständige kommerzielle Lizenzen.
-5. **Wie behebe ich Probleme beim Ändern von Textrahmen?**
-   - Überprüfen Sie Ihre Dateipfade, stellen Sie die ordnungsgemäße Initialisierung der Objekte sicher und überprüfen Sie, ob in den Folien Formen vorhanden sind.
+
+**Was ist die Eigenschaft „keep_text_flat“?**  
+Es bestimmt, ob die Textformatierung beibehalten oder zur einfacheren Anzeige reduziert werden soll.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
+
+**Kann ich diese Funktion bei der Stapelverarbeitung von Folien verwenden?**  
+Ja, Sie können Änderungen über mehrere Präsentationen hinweg mit einer Schleifenstruktur automatisieren.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**  
+Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen und vollständige kommerzielle Lizenzen.
+
+**Wie behebe ich Probleme beim Ändern von Textrahmen?**  
+Überprüfen Sie Ihre Dateipfade, stellen Sie die ordnungsgemäße Initialisierung der Objekte sicher und überprüfen Sie, ob in den Folien Formen vorhanden sind.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides für Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

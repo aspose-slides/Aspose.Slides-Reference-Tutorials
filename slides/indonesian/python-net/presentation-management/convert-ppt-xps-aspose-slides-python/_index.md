@@ -119,16 +119,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi file PowerPoint ke f
 Siap memulai perjalanan konversi Anda? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah jika jalur berkas saya salah?**
-   - Pastikan direktori ada dan gunakan jalur absolut untuk kejelasan.
-2. **Bisakah saya mengonversi beberapa file PPT sekaligus menggunakan Aspose.Slides?**
-   - Ya, dengan mengulangi daftar nama file dan menerapkan proses konversi ke masing-masing nama.
-3. **Apakah ada batasan ukuran presentasi yang dapat dikonversi?**
-   - Aspose.Slides menangani file besar dengan baik; namun, kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-4. **Format apa selain XPS yang dapat saya ubah ke PPT menggunakan Aspose.Slides?**
-   - Anda juga dapat mengekspor ke PDF, format gambar (JPEG, PNG), dan banyak lagi.
-5. **Di mana saya dapat menemukan fitur lanjutan Aspose.Slides?**
-   - Jelajahi [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap tentang fungsi tambahan.
+
+**Bagaimana cara memecahkan masalah jika jalur berkas saya salah?**  
+Pastikan direktori ada dan gunakan jalur absolut untuk kejelasan.
+
+**Bisakah saya mengonversi beberapa file PPT sekaligus menggunakan Aspose.Slides?**  
+Ya, dengan mengulangi daftar nama file dan menerapkan proses konversi ke masing-masing nama.
+
+**Apakah ada batasan ukuran presentasi yang dapat dikonversi?**  
+Aspose.Slides menangani file besar dengan baik; namun, kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Format apa selain XPS yang dapat saya ubah ke PPT menggunakan Aspose.Slides?**  
+Anda juga dapat mengekspor ke PDF, format gambar (JPEG, PNG), dan banyak lagi.
+
+**Di mana saya dapat menemukan fitur lanjutan Aspose.Slides?**  
+Jelajahi [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap tentang fungsi tambahan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

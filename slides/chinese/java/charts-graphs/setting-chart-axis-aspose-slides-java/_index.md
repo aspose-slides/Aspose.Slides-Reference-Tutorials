@@ -116,16 +116,21 @@ chart.getAxes().getHorizontalAxis().setAxisBetweenCategories(true);
 尝试不同的图表类型和配置，找到最适合您特定需求的方案。考虑探索 Aspose.Slides 的其他功能，进一步增强您的演示文稿。
 
 ## 常见问题解答部分
-1. **我可以在任何图表类型上设置轴位置吗？**
-   - 是的，此功能适用于 Aspose.Slides 支持的各种图表类型。
-2. **如果我的更改没有出现在保存的演示文稿中该怎么办？**
-   - 确保使用 `pres.save()` 进行修改后。
-3. **如何高效地处理大型演示文稿？**
-   - 使用高效的数据管理实践，并在不再需要对象时将其处理掉。
-4. **我可以将 Aspose.Slides 与其他 Java 库集成吗？**
-   - 当然，Aspose.Slides 可以与其他 Java 工具和框架无缝集成。
-5. **在哪里可以找到更多图表定制的示例？**
-   - 探索 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获得详细指南和附加代码示例。
+
+**我可以在任何图表类型上设置轴位置吗？**  
+是的，此功能适用于 Aspose.Slides 支持的各种图表类型。
+
+**如果我的更改没有出现在保存的演示文稿中该怎么办？**  
+确保使用 `pres.save()` 进行修改后。
+
+**如何高效地处理大型演示文稿？**  
+使用高效的数据管理实践，并在不再需要对象时将其处理掉。
+
+**我可以将 Aspose.Slides 与其他 Java 库集成吗？**  
+当然，Aspose.Slides 可以与其他 Java 工具和框架无缝集成。
+
+**在哪里可以找到更多图表定制的示例？**  
+探索 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获得详细指南和附加代码示例。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

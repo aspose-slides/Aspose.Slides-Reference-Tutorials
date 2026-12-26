@@ -180,16 +180,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách trích xuất
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp các chức năng này vào quy trình làm việc tự động hóa lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Đối tượng OLE là gì?**
-   - Đối tượng OLE cho phép nhúng các đối tượng như bảng tính Excel vào trong các slide PowerPoint, tạo điều kiện cho các bài thuyết trình tương tác và năng động.
-2. **Tôi có thể chỉnh sửa nhiều đối tượng OLE trong một bản trình bày không?**
-   - Có, lặp lại tất cả các slide và hình dạng để xác định vị trí và sửa đổi từng đối tượng OLE nhúng khi cần.
-3. **Nếu dữ liệu nhúng không phải là tệp Excel thì sao?**
-   - Aspose.Slides hỗ trợ nhiều loại tệp khác nhau; hãy đảm bảo bạn sử dụng thư viện phù hợp (ví dụ: Aspose.Words cho tài liệu Word).
-4. **Làm thế nào để xử lý các bài thuyết trình lớn có nhiều đối tượng OLE?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý theo từng đợt để duy trì hiệu suất ứng dụng.
-5. **Có hỗ trợ cho các định dạng PowerPoint khác không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PPTM và nhiều định dạng khác; hãy tham khảo tài liệu để biết thông tin chi tiết.
+
+**Đối tượng OLE là gì?**  
+Đối tượng OLE cho phép nhúng các đối tượng như bảng tính Excel vào trong các slide PowerPoint, tạo điều kiện cho các bài thuyết trình tương tác và năng động.
+
+**Tôi có thể chỉnh sửa nhiều đối tượng OLE trong một bản trình bày không?**  
+Có, lặp lại tất cả các slide và hình dạng để xác định vị trí và sửa đổi từng đối tượng OLE nhúng khi cần.
+
+**Nếu dữ liệu nhúng không phải là tệp Excel thì sao?**  
+Aspose.Slides hỗ trợ nhiều loại tệp khác nhau; hãy đảm bảo bạn sử dụng thư viện phù hợp (ví dụ: Aspose.Words cho tài liệu Word).
+
+**Làm thế nào để xử lý các bài thuyết trình lớn có nhiều đối tượng OLE?**  
+Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý theo từng đợt để duy trì hiệu suất ứng dụng.
+
+**Có hỗ trợ cho các định dạng PowerPoint khác không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PPTM và nhiều định dạng khác; hãy tham khảo tài liệu để biết thông tin chi tiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

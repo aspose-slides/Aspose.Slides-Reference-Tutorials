@@ -154,16 +154,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie ładować, uzyskiwa�
 Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspose.Slides lub integrację tych możliwości obsługi obrazów z większymi projektami. Eksperymentuj z różnymi scenariuszami, aby pogłębić swoje zrozumienie i umiejętności aplikacji.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Postępuj zgodnie z instrukcjami konfiguracji Maven/Gradle zawartymi w tym przewodniku.
-2. **Czy mogę dostosować jakość obrazu podczas jego zapisywania?**
-   - Tak, użyj `qualityLevel` parametr umożliwiający ustawienie pożądanej jakości JPEG od 0 do 100.
-3. **Co zrobić, jeśli plik mojej prezentacji nie ładuje się prawidłowo?**
-   - Sprawdź ścieżkę pliku i upewnij się, że Twoja aplikacja ma uprawnienia do odczytu katalogu.
-4. **Jak mogę sprawnie prowadzić duże prezentacje?**
-   - Należy rozważyć optymalizację wykorzystania pamięci poprzez szybsze usuwanie obiektów i dostosowanie ustawień jakości obrazu.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat funkcji Aspose.Slides?**
-   - Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki.
+
+**Jak zainstalować Aspose.Slides dla Java?**  
+Postępuj zgodnie z instrukcjami konfiguracji Maven/Gradle zawartymi w tym przewodniku.
+
+**Czy mogę dostosować jakość obrazu podczas jego zapisywania?**  
+Tak, użyj `qualityLevel` parametr umożliwiający ustawienie pożądanej jakości JPEG od 0 do 100.
+
+**Co zrobić, jeśli plik mojej prezentacji nie ładuje się prawidłowo?**  
+Sprawdź ścieżkę pliku i upewnij się, że Twoja aplikacja ma uprawnienia do odczytu katalogu.
+
+**Jak mogę sprawnie prowadzić duże prezentacje?**  
+Należy rozważyć optymalizację wykorzystania pamięci poprzez szybsze usuwanie obiektów i dostosowanie ustawień jakości obrazu.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat funkcji Aspose.Slides?**  
+Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

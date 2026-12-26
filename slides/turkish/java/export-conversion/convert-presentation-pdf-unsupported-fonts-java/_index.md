@@ -142,16 +142,21 @@ Animasyon dışa aktarma veya slayt klonlama gibi daha fazla özelliği keşfetm
 Denemeye hazır mısınız? Aşağıdaki kaynakları ziyaret edin ve bugün uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **PDF dönüştürmede rasterleştirme nedir?** 
-   Rasterleştirme, metni görüntüye dönüştürerek desteklenmeyen yazı tiplerinin doğru şekilde görünmesini sağlar.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   Evet, ücretsiz deneme sürümü özelliklerini keşfetmenizi sağlar.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   Mümkün olduğunda bellek yönetimi uygulamalarını ve toplu işlemleri kullanın.
-4. **Yaygın dönüşüm sorunları nelerdir?**
-   Yazı tipi oluşturma sorunları ve dosya yolu hataları sıklıkla meydana gelir.
-5. **Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?**
-   Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Detaylı rehberler için.
+
+**PDF dönüştürmede rasterleştirme nedir?**  
+Rasterleştirme, metni görüntüye dönüştürerek desteklenmeyen yazı tiplerinin doğru şekilde görünmesini sağlar.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü özelliklerini keşfetmenizi sağlar.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Mümkün olduğunda bellek yönetimi uygulamalarını ve toplu işlemleri kullanın.
+
+**Yaygın dönüşüm sorunları nelerdir?**  
+Yazı tipi oluşturma sorunları ve dosya yolu hataları sıklıkla meydana gelir.
+
+**Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Detaylı rehberler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

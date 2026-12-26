@@ -150,16 +150,20 @@ Du har nu bemästrat hur man konverterar PowerPoint-filer till PDF-filer med anp
 
 ## FAQ-sektion
 
-1. **Kan jag justera PDF-efterlevnadsnivåer?**
-   - Ja, använd `pdf_options.compliance` att ställa in olika PDF-standarder som PDF/A-1b eller PDF 1.7.
-2. **Är det möjligt att konvertera flera PPTX-filer samtidigt?**
-   - Medan Aspose.Slides bearbetar en fil i taget kan du loopa igenom kataloger och använda den här koden för batchbearbetning.
-3. **Hur hanterar jag stora presentationer utan minnesproblem?**
-   - Bearbeta bilder i mindre omgångar eller optimera bildupplösningar före konvertering.
-4. **Vad händer om min PDF-utdata saknar kvalitet i textrenderingen?**
-   - Säkerställ att `text_compression` är inställd på FLATE och granska inställningarna för inbäddning av teckensnitt.
-5. **Kan Aspose.Slides hantera krypterade PPTX-filer?**
-   - Ja, ladda krypterade presentationer genom att ange ett lösenord under initialiseringen.
+**Kan jag justera PDF-efterlevnadsnivåer?**  
+Ja, använd `pdf_options.compliance` att ställa in olika PDF-standarder som PDF/A-1b eller PDF 1.7.
+
+**Är det möjligt att konvertera flera PPTX-filer samtidigt?**  
+Medan Aspose.Slides bearbetar en fil i taget kan du loopa igenom kataloger och använda den här koden för batchbearbetning.
+
+**Hur hanterar jag stora presentationer utan minnesproblem?**  
+Bearbeta bilder i mindre omgångar eller optimera bildupplösningar före konvertering.
+
+**Vad händer om min PDF-utdata saknar kvalitet i textrenderingen?**  
+Säkerställ att `text_compression` är inställd på FLATE och granska inställningarna för inbäddning av teckensnitt.
+
+**Kan Aspose.Slides hantera krypterade PPTX-filer?**  
+Ja, ladda krypterade presentationer genom att ange ett lösenord under initialiseringen.
 
 ## Resurser
 

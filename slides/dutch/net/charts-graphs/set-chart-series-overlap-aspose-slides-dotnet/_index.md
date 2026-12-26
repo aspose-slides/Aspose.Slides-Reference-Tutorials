@@ -149,16 +149,20 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren!
 
 ## FAQ-sectie
 
-1. **Wat is de standaardoverlapwaarde voor reeksen?**
-   - De standaardwaarde is 0, wat betekent dat er geen overlapping is.
-2. **Kan ik overlappingen voor meerdere series tegelijk aanpassen?**
-   - Ja, u kunt elke serie doorlopen en de gewenste overlappingswaarde instellen.
-3. **Bestaat er een maximale negatieve waarde voor overlapping?**
-   - Overlapwaarden vallen doorgaans binnen een bereik van -100 tot 100. Extreme waarden kunnen echter het uiterlijk van de grafiek verstoren.
-4. **Kan ik Aspose.Slides gebruiken in niet-.NET-omgevingen?**
-   - Aspose.Slides is primair ontworpen voor .NET- en Java-platformen.
-5. **Hoe los ik problemen met overlappende grafieken op?**
-   - Zorg ervoor dat alle series correct zijn geconfigureerd en controleer of er compatibiliteitsproblemen zijn met de instellingen van uw grafiektype.
+**Wat is de standaardoverlapwaarde voor reeksen?**  
+De standaardwaarde is 0, wat betekent dat er geen overlapping is.
+
+**Kan ik overlappingen voor meerdere series tegelijk aanpassen?**  
+Ja, u kunt elke serie doorlopen en de gewenste overlappingswaarde instellen.
+
+**Bestaat er een maximale negatieve waarde voor overlapping?**  
+Overlapwaarden vallen doorgaans binnen een bereik van -100 tot 100. Extreme waarden kunnen echter het uiterlijk van de grafiek verstoren.
+
+**Kan ik Aspose.Slides gebruiken in niet-.NET-omgevingen?**  
+Aspose.Slides is primair ontworpen voor .NET- en Java-platformen.
+
+**Hoe los ik problemen met overlappende grafieken op?**  
+Zorg ervoor dat alle series correct zijn geconfigureerd en controleer of er compatibiliteitsproblemen zijn met de instellingen van uw grafiektype.
 
 ## Bronnen
 

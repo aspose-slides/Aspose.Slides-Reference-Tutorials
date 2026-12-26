@@ -158,16 +158,21 @@ To optimize performance when working with Aspose.Slides:
 Customizing chart legends using Aspose.Slides for .NET can significantly improve your presentation's visual appeal and informational value. By following this guide, you’ve learned how to effectively set custom legend options and integrate shapes into PowerPoint presentations. Continue exploring the capabilities of Aspose.Slides to further enhance your presentations.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for .NET?**  
-   Use NuGet or the Package Manager Console as described in the setup section.
-2. **Can I customize other chart properties using Aspose.Slides?**  
-   Yes, you can modify various aspects such as colors, fonts, and data points.
-3. **What are some common issues when setting legends?**  
-   Ensure that legend dimensions do not exceed chart boundaries to prevent overlap.
-4. **Is there a way to add other shapes besides rectangles?**  
-   Absolutely! Aspose.Slides supports numerous shape types like ellipses, lines, and more.
-5. **How can I manage large presentations efficiently?**  
-   Utilize Aspose’s memory management features and keep slides concise where possible.
+
+**How do I install Aspose.Slides for .NET?**  
+Use NuGet or the Package Manager Console as described in the setup section.
+
+**Can I customize other chart properties using Aspose.Slides?**  
+Yes, you can modify various aspects such as colors, fonts, and data points.
+
+**What are some common issues when setting legends?**  
+Ensure that legend dimensions do not exceed chart boundaries to prevent overlap.
+
+**Is there a way to add other shapes besides rectangles?**  
+Absolutely! Aspose.Slides supports numerous shape types like ellipses, lines, and more.
+
+**How can I manage large presentations efficiently?**  
+Utilize Aspose’s memory management features and keep slides concise where possible.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

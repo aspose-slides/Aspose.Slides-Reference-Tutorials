@@ -145,20 +145,20 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Slides yang lebih canggih atau meng
 
 ## Bagian FAQ
 
-1. **Apa itu properti dokumen kustom?**
-   Properti kustom memungkinkan Anda menyimpan data tambahan dalam berkas presentasi.
-   
-2. **Bagaimana saya bisa mencantumkan semua properti khusus dalam presentasi saya?**
-   Menggunakan `IDocumentProperties` dan mengulang koleksinya dengan metode seperti `GetCustomPropertyName`.
+**Apa itu properti dokumen kustom?**  
+Properti kustom memungkinkan Anda menyimpan data tambahan dalam berkas presentasi.
 
-3. **Dapatkah saya menggunakan Aspose.Slides untuk .NET di beberapa platform?**
-   Ya, ini mendukung Windows, Linux, dan macOS.
+**Bagaimana saya bisa mencantumkan semua properti khusus dalam presentasi saya?**  
+Menggunakan `IDocumentProperties` dan mengulang koleksinya dengan metode seperti `GetCustomPropertyName`.
 
-4. **Apakah ada biaya kinerja untuk menggunakan banyak properti khusus?**
-   Meskipun dapat dikelola, penggunaan yang berlebihan dapat memengaruhi kinerja; buatlah agar relevan dan ringkas.
+**Dapatkah saya menggunakan Aspose.Slides untuk .NET di beberapa platform?**  
+Ya, ini mendukung Windows, Linux, dan macOS.
 
-5. **Jenis data apa yang dapat saya simpan di properti dokumen kustom?**
-   Anda dapat menyimpan berbagai jenis termasuk bilangan bulat, string, tanggal, dan boolean.
+**Apakah ada biaya kinerja untuk menggunakan banyak properti khusus?**  
+Meskipun dapat dikelola, penggunaan yang berlebihan dapat memengaruhi kinerja; buatlah agar relevan dan ringkas.
+
+**Jenis data apa yang dapat saya simpan di properti dokumen kustom?**  
+Anda dapat menyimpan berbagai jenis termasuk bilangan bulat, string, tanggal, dan boolean.
 
 ## Sumber daya
 

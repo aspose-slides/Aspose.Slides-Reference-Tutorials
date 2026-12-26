@@ -135,16 +135,21 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo incrustar 
 **Próximos pasos**Experimente con diferentes fuentes de video o explore funciones adicionales en Aspose.Slides para enriquecer aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar este método con otros servicios de alojamiento de vídeos?**
-   - Sí, ajuste el formato de la URL según corresponda para plataformas como Vimeo o Dailymotion.
-2. **¿Cómo puedo gestionar eficazmente los tiempos de espera de la red?**
-   - Establezca tiempos de espera de conexión y lectura razonables como se muestra en el código para administrar la estabilidad de la red.
-3. **¿Qué pasa si mi presentación se bloquea al insertar vídeos grandes?**
-   - Optimice el tamaño de los archivos de video o considere transmitir clips más pequeños.
-4. **¿Puede este método integrarse con otras bibliotecas?**
-   - Sí, Aspose.Slides funciona bien junto con marcos GUI de Java como Swing o JavaFX para aplicaciones más completas.
-5. **¿Existe un límite en la cantidad de vídeos que puedo insertar?**
-   - Si bien es técnicamente factible, tenga en cuenta las implicaciones de rendimiento y realice pruebas exhaustivas con múltiples videos integrados.
+
+**¿Puedo utilizar este método con otros servicios de alojamiento de vídeos?**  
+Sí, ajuste el formato de la URL según corresponda para plataformas como Vimeo o Dailymotion.
+
+**¿Cómo puedo gestionar eficazmente los tiempos de espera de la red?**  
+Establezca tiempos de espera de conexión y lectura razonables como se muestra en el código para administrar la estabilidad de la red.
+
+**¿Qué pasa si mi presentación se bloquea al insertar vídeos grandes?**  
+Optimice el tamaño de los archivos de video o considere transmitir clips más pequeños.
+
+**¿Puede este método integrarse con otras bibliotecas?**  
+Sí, Aspose.Slides funciona bien junto con marcos GUI de Java como Swing o JavaFX para aplicaciones más completas.
+
+**¿Existe un límite en la cantidad de vídeos que puedo insertar?**  
+Si bien es técnicamente factible, tenga en cuenta las implicaciones de rendimiento y realice pruebas exhaustivas con múltiples videos integrados.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

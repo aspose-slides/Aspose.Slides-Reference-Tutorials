@@ -119,16 +119,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Diagrammbeschriftungen in PowerPoi
 **Nächste Schritte:** Versuchen Sie, diese Techniken in Ihrem nächsten Präsentationsprojekt umzusetzen!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides für Python ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
-2. **Wie passe ich Diagrammtypen über Kreisdiagramme hinaus an?**
-   - Entdecken Sie andere `ChartType` Optionen, die in der Aspose.Slides-Bibliothek verfügbar sind.
-3. **Was passiert, wenn sich meine Beschriftungen überlappen oder das Diagramm überladen?**
-   - Passen Sie die Positionen und Größen der Beschriftungen an oder ändern Sie den Diagrammtyp für eine bessere Übersichtlichkeit.
-4. **Kann ich diesen Vorgang für mehrere Folien automatisieren?**
-   - Ja, durchlaufen Sie die Folien programmgesteuert, um diese Einstellungen anzuwenden.
-5. **Wo finde ich erweiterte Funktionen?**
-   - Besuchen [Asposes Dokumentation](https://reference.aspose.com/slides/python-net/) für ausführliche Tutorials und Anleitungen.
+
+**Kann ich Aspose.Slides für Python ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
+
+**Wie passe ich Diagrammtypen über Kreisdiagramme hinaus an?**  
+Entdecken Sie andere `ChartType` Optionen, die in der Aspose.Slides-Bibliothek verfügbar sind.
+
+**Was passiert, wenn sich meine Beschriftungen überlappen oder das Diagramm überladen?**  
+Passen Sie die Positionen und Größen der Beschriftungen an oder ändern Sie den Diagrammtyp für eine bessere Übersichtlichkeit.
+
+**Kann ich diesen Vorgang für mehrere Folien automatisieren?**  
+Ja, durchlaufen Sie die Folien programmgesteuert, um diese Einstellungen anzuwenden.
+
+**Wo finde ich erweiterte Funktionen?**  
+Besuchen [Asposes Dokumentation](https://reference.aspose.com/slides/python-net/) für ausführliche Tutorials und Anleitungen.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Slides Python-Referenz](https://reference.aspose.com/slides/python-net/)

@@ -164,16 +164,21 @@ Agora você aprendeu a adicionar e ocultar formas programaticamente usando o Asp
 Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca que permite que desenvolvedores Java criem, modifiquem e convertam apresentações do PowerPoint.
-2. **Como adiciono formas personalizadas aos meus slides?**
-   - Use o `addAutoShape` método com diferentes `ShapeType` enumerações para adicionar várias formas.
-3. **Posso ocultar formas dinamicamente com base em condições?**
-   - Sim, usando texto alternativo e verificando-o em relação a condições específicas no seu código.
-4. **Quais são alguns problemas comuns ao salvar apresentações?**
-   - Certifique-se de que o diretório de saída esteja especificado corretamente e seja gravável.
-5. **Como posso gerenciar o desempenho com apresentações grandes?**
-   - Otimize a renderização de formas e gerencie a memória com eficiência para manter um desempenho suave.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca que permite que desenvolvedores Java criem, modifiquem e convertam apresentações do PowerPoint.
+
+**Como adiciono formas personalizadas aos meus slides?**  
+Use o `addAutoShape` método com diferentes `ShapeType` enumerações para adicionar várias formas.
+
+**Posso ocultar formas dinamicamente com base em condições?**  
+Sim, usando texto alternativo e verificando-o em relação a condições específicas no seu código.
+
+**Quais são alguns problemas comuns ao salvar apresentações?**  
+Certifique-se de que o diretório de saída esteja especificado corretamente e seja gravável.
+
+**Como posso gerenciar o desempenho com apresentações grandes?**  
+Otimize a renderização de formas e gerencie a memória com eficiência para manter um desempenho suave.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

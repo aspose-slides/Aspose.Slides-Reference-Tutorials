@@ -135,16 +135,21 @@ Az alkalmazás teljesítményének optimalizálása kulcsfontosságú. Íme néh
 Kísérletezz különböző elrendezésekkel és csomópont-manipulációkkal, hogy felfedezd a SmartArt kreatívabb felhasználási módjait a projektjeidben.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Átfogó könyvtár PowerPoint-fájlok programozott kezeléséhez.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, próbalicenccel, de vannak korlátozások a teljes verzióhoz képest.
-3. **Hogyan adhatok hozzá csomópontokat a SmartArt-hoz?**
-   - Használd a `AddNode` metódus egy meglévő SmartArt objektumon.
-4. **Lehetséges ellenőrizni, hogy egy csomópont rejtett-e a SmartArt-ban?**
-   - Igen, a hozzáféréssel `IsHidden` egy SmartArt-csomópont tulajdonsága.
-5. **Milyen felhasználási esetei vannak az Aspose.Slides-nak?**
-   - Prezentációk létrehozásának automatizálása, jelentések vizuális megjelenítésének javítása és egyebek.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Átfogó könyvtár PowerPoint-fájlok programozott kezeléséhez.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, próbalicenccel, de vannak korlátozások a teljes verzióhoz képest.
+
+**Hogyan adhatok hozzá csomópontokat a SmartArt-hoz?**  
+Használd a `AddNode` metódus egy meglévő SmartArt objektumon.
+
+**Lehetséges ellenőrizni, hogy egy csomópont rejtett-e a SmartArt-ban?**  
+Igen, a hozzáféréssel `IsHidden` egy SmartArt-csomópont tulajdonsága.
+
+**Milyen felhasználási esetei vannak az Aspose.Slides-nak?**  
+Prezentációk létrehozásának automatizálása, jelentések vizuális megjelenítésének javítása és egyebek.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

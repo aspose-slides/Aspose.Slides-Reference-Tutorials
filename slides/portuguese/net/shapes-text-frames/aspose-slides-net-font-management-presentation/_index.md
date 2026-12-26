@@ -142,16 +142,20 @@ Pronto para começar a implementar essas técnicas? Entre no [documentação](ht
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com limitações. Considere obter uma avaliação gratuita ou uma licença temporária para funcionalidade completa.
-3. **Como instalo o Aspose.Slides no meu projeto .NET?**
-   - Use um dos métodos de instalação descritos acima para adicioná-lo ao seu projeto via NuGet.
-4. **O que são fontes incorporadas e por que elas devem ser usadas?**
-   - Fontes incorporadas garantem que as apresentações sejam exibidas corretamente em diferentes dispositivos, incluindo dados de fonte no próprio arquivo.
-5. **Onde posso encontrar mais recursos no Aspose.Slides para .NET?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/slides/net/) ou [Página de download](https://releases.aspose.com/slides/net/) para mais informações e suporte.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere obter uma avaliação gratuita ou uma licença temporária para funcionalidade completa.
+
+**Como instalo o Aspose.Slides no meu projeto .NET?**  
+Use um dos métodos de instalação descritos acima para adicioná-lo ao seu projeto via NuGet.
+
+**O que são fontes incorporadas e por que elas devem ser usadas?**  
+Fontes incorporadas garantem que as apresentações sejam exibidas corretamente em diferentes dispositivos, incluindo dados de fonte no próprio arquivo.
+
+**Onde posso encontrar mais recursos no Aspose.Slides para .NET?**  
+Visita [Documentação Aspose](https://reference.aspose.com/slides/net/) ou [Página de download](https://releases.aspose.com/slides/net/) para mais informações e suporte.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

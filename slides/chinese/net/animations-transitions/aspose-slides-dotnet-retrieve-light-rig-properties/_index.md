@@ -111,16 +111,21 @@ IThreeDFormatEffectiveData threeDEffectiveData = pres.Slides[0].Shapes[0].ThreeD
 准备好提升你的演示文稿了吗？立即尝试实现这些功能！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for .NET 用于什么？**
-   它是一个强大的库，用于在 .NET 环境中以编程方式创建、修改和转换 PowerPoint 演示文稿。
-2. **检索灯具属性时如何处理异常？**
-   始终检查形状是否具有 `ThreeDFormat` 在调用其方法之前，以避免出现空引用异常。
-3. **我可以将这些技术应用于演示文稿中的所有形状吗？**
-   是的，遍历每个幻灯片和形状集合以在整个演示文稿中普遍应用或检索设置。
-4. **在 .NET 中操作 PowerPoint 演示文稿有哪些替代方法？**
-   可以使用 Microsoft Office Interop，但需要在计算机上安装 PowerPoint。Aspose.Slides 是一个更灵活的服务器端选项。
-5. **处理大型演示文稿时如何优化性能？**
-   使用资源管理最佳实践，例如及时处理对象并通过高效的编码技术最大限度地减少内存使用。
+
+**Aspose.Slides for .NET 用于什么？**  
+它是一个强大的库，用于在 .NET 环境中以编程方式创建、修改和转换 PowerPoint 演示文稿。
+
+**检索灯具属性时如何处理异常？**  
+始终检查形状是否具有 `ThreeDFormat` 在调用其方法之前，以避免出现空引用异常。
+
+**我可以将这些技术应用于演示文稿中的所有形状吗？**  
+是的，遍历每个幻灯片和形状集合以在整个演示文稿中普遍应用或检索设置。
+
+**在 .NET 中操作 PowerPoint 演示文稿有哪些替代方法？**  
+可以使用 Microsoft Office Interop，但需要在计算机上安装 PowerPoint。Aspose.Slides 是一个更灵活的服务器端选项。
+
+**处理大型演示文稿时如何优化性能？**  
+使用资源管理最佳实践，例如及时处理对象并通过高效的编码技术最大限度地减少内存使用。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

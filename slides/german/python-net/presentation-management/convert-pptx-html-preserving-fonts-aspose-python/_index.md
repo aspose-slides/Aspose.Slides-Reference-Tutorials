@@ -155,20 +155,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihren Projekten und
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides Python?**
-   - Für die Installation der Bibliothek ist eine kompatible Version von Python 3.x sowie pip erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides Python?**  
+Für die Installation der Bibliothek ist eine kompatible Version von Python 3.x sowie pip erforderlich.
 
-2. **Kann ich mehr als zwei Schriftarten von der Einbettung ausschließen?**
-   - Ja, Sie können ändern `font_name_exclude_list` um eine beliebige Anzahl von Schriftarten einzuschließen, die Sie ausschließen möchten.
+**Kann ich mehr als zwei Schriftarten von der Einbettung ausschließen?**  
+Ja, Sie können ändern `font_name_exclude_list` um eine beliebige Anzahl von Schriftarten einzuschließen, die Sie ausschließen möchten.
 
-3. **Wie gehe ich bei der Konvertierung mit großen PPTX-Dateien um?**
-   - Erwägen Sie die Verarbeitung in Segmenten oder die Optimierung der Ressourcennutzung, wie unter Leistungsaspekten beschrieben.
+**Wie gehe ich bei der Konvertierung mit großen PPTX-Dateien um?**  
+Erwägen Sie die Verarbeitung in Segmenten oder die Optimierung der Ressourcennutzung, wie unter Leistungsaspekten beschrieben.
 
-4. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Slides?**
-   - Der [offizielle Dokumentation](https://reference.aspose.com/slides/python-net/) bietet umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Slides?**  
+Der [offizielle Dokumentation](https://reference.aspose.com/slides/python-net/) bietet umfassende Anleitungen und Beispiele.
 
-5. **Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?**
-   - Treten Sie der [Aspose-Foren](https://forum.aspose.com/c/slides/11) für Community-basierte Lösungen oder suchen Sie über ihre Kanäle nach offiziellem Support.
+**Welche Supportoptionen stehen mir zur Verfügung, wenn Probleme auftreten?**  
+Treten Sie der [Aspose-Foren](https://forum.aspose.com/c/slides/11) für Community-basierte Lösungen oder suchen Sie über ihre Kanäle nach offiziellem Support.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

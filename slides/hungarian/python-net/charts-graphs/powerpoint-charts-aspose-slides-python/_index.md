@@ -164,16 +164,21 @@ Megtanultad, hogyan inicializálhatsz egy PowerPoint prezentációt, hogyan adha
 **Cselekvésre ösztönzés**Próbáld ki ezt a megoldást a következő projektedben, hogy első kézből tapasztald meg, hogyan emelheti a prezentációid színvonalát az automatizálás!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, használhatod ideiglenes licenc alapján kiértékelési célokra, vagy vásárolhatsz teljes licencet.
-2. **Hogyan formázhatok különböző diagramtípusokat az Aspose.Slides segítségével?**
-   - Az egyes diagramtípusokhoz kapcsolódó konkrét módszereket és formázási beállításaikat lásd a dokumentációban.
-3. **Lehetséges más elemeket automatizálni a PowerPointban az Aspose.Slides használatával?**
-   - Természetesen! Szövegdobozokat, képeket, alakzatokat és egyebeket is módosíthatsz.
-4. **Mi van, ha hibákba ütközöm a prezentációk mentése közben?**
-   - Győződjön meg arról, hogy a kimeneti útvonal helyes és írható. Ellenőrizze, hogy nem történt-e kivétel a folyamat során. `save()` metódus végrehajtása.
-5. **Integrálható az Aspose.Slides webes alkalmazásokba?**
-   - Igen, szerveroldali Python szkriptekben használható prezentációk azonnali létrehozásához vagy módosításához.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, használhatod ideiglenes licenc alapján kiértékelési célokra, vagy vásárolhatsz teljes licencet.
+
+**Hogyan formázhatok különböző diagramtípusokat az Aspose.Slides segítségével?**  
+Az egyes diagramtípusokhoz kapcsolódó konkrét módszereket és formázási beállításaikat lásd a dokumentációban.
+
+**Lehetséges más elemeket automatizálni a PowerPointban az Aspose.Slides használatával?**  
+Természetesen! Szövegdobozokat, képeket, alakzatokat és egyebeket is módosíthatsz.
+
+**Mi van, ha hibákba ütközöm a prezentációk mentése közben?**  
+Győződjön meg arról, hogy a kimeneti útvonal helyes és írható. Ellenőrizze, hogy nem történt-e kivétel a folyamat során. `save()` metódus végrehajtása.
+
+**Integrálható az Aspose.Slides webes alkalmazásokba?**  
+Igen, szerveroldali Python szkriptekben használható prezentációk azonnali létrehozásához vagy módosításához.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -120,16 +120,21 @@ Du har framgångsrikt lärt dig hur man tar bort VBA-makron från PowerPoint-pre
 **Nästa steg**Försök att tillämpa dessa tekniker på olika typer av presentationer eller integrera den här funktionen i ett större automatiseringsarbetsflöde.
 
 ## FAQ-sektion
-1. **Kan jag ta bort alla VBA-moduler på en gång?**
-   - Ja, upprepa `document.vba_project.modules` och ta bort var och en inom loopen.
-2. **Vad händer om min presentation inte har några makron?**
-   - Skriptet kommer inte att göra några ändringar; se till att din indatafil innehåller VBA-kod.
-3. **Hur kan jag hantera presentationer med flera makromoduler?**
-   - Använd en loop för att iterera igenom alla `document.vba_project.modules` och ta bort var och en efter behov.
-4. **Är Aspose.Slides för Python lämpligt för stora filer?**
-   - Ja, den är utformad för att hantera omfattande PowerPoint-filer effektivt.
-5. **Var kan jag få mer information om avancerade funktioner?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
+
+**Kan jag ta bort alla VBA-moduler på en gång?**  
+Ja, upprepa `document.vba_project.modules` och ta bort var och en inom loopen.
+
+**Vad händer om min presentation inte har några makron?**  
+Skriptet kommer inte att göra några ändringar; se till att din indatafil innehåller VBA-kod.
+
+**Hur kan jag hantera presentationer med flera makromoduler?**  
+Använd en loop för att iterera igenom alla `document.vba_project.modules` och ta bort var och en efter behov.
+
+**Är Aspose.Slides för Python lämpligt för stora filer?**  
+Ja, den är utformad för att hantera omfattande PowerPoint-filer effektivt.
+
+**Var kan jag få mer information om avancerade funktioner?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python .NET-referens](https://reference.aspose.com/slides/python-net/)

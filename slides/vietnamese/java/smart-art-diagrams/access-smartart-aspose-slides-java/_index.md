@@ -118,16 +118,22 @@ Khi xử lý các tệp PowerPoint lớn, hãy lưu ý những điều sau:
 Bây giờ, bạn đã hiểu rõ cách truy cập và thao tác các hình dạng SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Khả năng này mở ra nhiều khả năng để tự động hóa và nâng cao nội dung bản trình bày của bạn theo chương trình.
 Các bước tiếp theo có thể bao gồm khám phá thêm nhiều tính năng do Aspose.Slides cung cấp hoặc tích hợp các chức năng này vào các dự án lớn hơn.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng Java.
-2. **Tôi xử lý giấy phép với Aspose.Slides như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời nếu cần.
-3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ bao gồm .NET và C++.
-4. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**
-   - Yêu cầu phải có Java Development Kit (JDK) 16 trở lên.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và khám phá nhiều hướng dẫn và bài hướng dẫn khác nhau.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng Java.
+
+**Tôi xử lý giấy phép với Aspose.Slides như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời nếu cần.
+
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ bao gồm .NET và C++.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Yêu cầu phải có Java Development Kit (JDK) 16 trở lên.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và khám phá nhiều hướng dẫn và bài hướng dẫn khác nhau.
+
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/slides/java/
 - **Tải xuống:** https://releases.aspose.com/slides/java/

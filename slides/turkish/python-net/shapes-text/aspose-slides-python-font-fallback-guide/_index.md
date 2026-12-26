@@ -128,16 +128,20 @@ Ardından, sunumlarınızı daha da geliştirmek için Aspose.Slides'ın diğer 
 
 ## SSS Bölümü
 
-1. **Yazı tipi geri dönüş kuralı nedir?**
-   - Belirli karakterlerin birincil yazı tipinde bulunmaması durumunda alternatif yazı tiplerinin kullanılmasını sağlar.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides`.
-3. **Tek bir yedek kuralda birden fazla yazı tipi kullanabilir miyim?**
-   - Evet, virgülle ayırarak birden fazla yazı tipi belirtebilirsiniz.
-4. **Bu kuralları uyguladıktan sonra sunumum düzgün görüntülenmezse ne olur?**
-   - Unicode aralıklarını iki kez kontrol edin ve belirttiğiniz yazı tiplerinin sistemde yüklü olduğundan emin olun.
-5. **Büyük sunumlarda performansı nasıl yönetebilirim?**
-   - Yazı tipi kullanımını optimize edin ve bellek kaynaklarını verimli bir şekilde yönetin.
+**Yazı tipi geri dönüş kuralı nedir?**  
+Belirli karakterlerin birincil yazı tipinde bulunmaması durumunda alternatif yazı tiplerinin kullanılmasını sağlar.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides`.
+
+**Tek bir yedek kuralda birden fazla yazı tipi kullanabilir miyim?**  
+Evet, virgülle ayırarak birden fazla yazı tipi belirtebilirsiniz.
+
+**Bu kuralları uyguladıktan sonra sunumum düzgün görüntülenmezse ne olur?**  
+Unicode aralıklarını iki kez kontrol edin ve belirttiğiniz yazı tiplerinin sistemde yüklü olduğundan emin olun.
+
+**Büyük sunumlarda performansı nasıl yönetebilirim?**  
+Yazı tipi kullanımını optimize edin ve bellek kaynaklarını verimli bir şekilde yönetin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

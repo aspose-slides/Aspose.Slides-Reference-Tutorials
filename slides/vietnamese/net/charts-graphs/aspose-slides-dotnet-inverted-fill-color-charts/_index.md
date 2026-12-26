@@ -120,16 +120,22 @@ Các trường hợp sử dụng này chứng minh cách tích hợp tính năng
 Bây giờ bạn đã biết cách thiết lập biểu đồ và triển khai tính năng tô màu đảo ngược với Aspose.Slides cho .NET. Chức năng này có thể cải thiện đáng kể khả năng trực quan hóa dữ liệu của bản trình bày của bạn. 
 Để khám phá sâu hơn, hãy cân nhắc tích hợp biểu đồ vào bài thuyết trình động hoặc khám phá các loại biểu đồ khác do Aspose.Slides cung cấp.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý nhiều chuỗi trong một biểu đồ?**
-   - Thêm mỗi chuỗi bằng cách sử dụng `chart.ChartData.Series.Add` và điền các điểm dữ liệu riêng lẻ như được hiển thị ở trên.
-2. **Tôi có thể tùy chỉnh màu cho các giá trị dương không?**
-   - Có, sửa đổi `series.Format.Fill.SolidFillColor.Color` để thiết lập màu cụ thể cho tất cả các giá trị không âm.
-3. **Nếu biểu đồ của tôi không hiển thị đúng giá trị âm thì sao?**
-   - Đảm bảo `InvertIfNegative` được đặt thành đúng và kiểm tra xem các điểm dữ liệu của bạn có được gán đúng giá trị âm hay không.
-4. **Làm thế nào để lưu bài thuyết trình ở nhiều định dạng khác nhau?**
-   - Sử dụng giá trị thích hợp từ `SaveFormat` liệt kê khi gọi `Save`.
-5. **Có cách nào để tự động cập nhật biểu đồ bằng dữ liệu trực tiếp không?**
-   - Mặc dù Aspose.Slides không hỗ trợ liên kết dữ liệu trực tiếp, bạn vẫn có thể cập nhật biểu đồ theo chương trình bằng cách sửa đổi các điểm dữ liệu và lưu các thay đổi.
+
+**Làm thế nào để xử lý nhiều chuỗi trong một biểu đồ?**  
+Thêm mỗi chuỗi bằng cách sử dụng `chart.ChartData.Series.Add` và điền các điểm dữ liệu riêng lẻ như được hiển thị ở trên.
+
+**Tôi có thể tùy chỉnh màu cho các giá trị dương không?**  
+Có, sửa đổi `series.Format.Fill.SolidFillColor.Color` để thiết lập màu cụ thể cho tất cả các giá trị không âm.
+
+**Nếu biểu đồ của tôi không hiển thị đúng giá trị âm thì sao?**  
+Đảm bảo `InvertIfNegative` được đặt thành đúng và kiểm tra xem các điểm dữ liệu của bạn có được gán đúng giá trị âm hay không.
+
+**Làm thế nào để lưu bài thuyết trình ở nhiều định dạng khác nhau?**  
+Sử dụng giá trị thích hợp từ `SaveFormat` liệt kê khi gọi `Save`.
+
+**Có cách nào để tự động cập nhật biểu đồ bằng dữ liệu trực tiếp không?**  
+Mặc dù Aspose.Slides không hỗ trợ liên kết dữ liệu trực tiếp, bạn vẫn có thể cập nhật biểu đồ theo chương trình bằng cách sửa đổi các điểm dữ liệu và lưu các thay đổi.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 - **Tải về**: Nhận bản phát hành mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/net/).

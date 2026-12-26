@@ -157,16 +157,21 @@ Para garantir o desempenho ideal ao usar o Aspose.Slides:
 Seguindo este guia, você aprendeu a criar gráficos de rosca dinâmicos usando o Aspose.Slides para Python. Essas visualizações podem aprimorar suas apresentações, tornando os dados mais fáceis de entender e envolventes. Continue explorando os recursos da biblioteca para personalizar e otimizar ainda mais seus gráficos.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com uma licença de teste gratuita para fins de avaliação.
-2. **Como altero as cores do gráfico no Aspose.Slides?**
-   - Use o `fill_format` propriedade para definir a cor desejada para os elementos do seu gráfico.
-3. **É possível exportar gráficos como imagens?**
-   - Sim, você pode renderizar slides contendo gráficos em formatos de imagem usando os recursos de renderização da biblioteca.
-4. **Quais são alguns problemas comuns ao adicionar gráficos?**
-   - Certifique-se de que todos os pontos de dados e categorias sejam adicionados corretamente antes de tentar salvar ou exibir seu gráfico.
-5. **Posso integrar o Aspose.Slides com outras bibliotecas Python?**
-   - Com certeza! Você pode usá-lo em conjunto com bibliotecas como o Pandas para aprimorar seus recursos de manipulação de dados.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com uma licença de teste gratuita para fins de avaliação.
+
+**Como altero as cores do gráfico no Aspose.Slides?**  
+Use o `fill_format` propriedade para definir a cor desejada para os elementos do seu gráfico.
+
+**É possível exportar gráficos como imagens?**  
+Sim, você pode renderizar slides contendo gráficos em formatos de imagem usando os recursos de renderização da biblioteca.
+
+**Quais são alguns problemas comuns ao adicionar gráficos?**  
+Certifique-se de que todos os pontos de dados e categorias sejam adicionados corretamente antes de tentar salvar ou exibir seu gráfico.
+
+**Posso integrar o Aspose.Slides com outras bibliotecas Python?**  
+Com certeza! Você pode usá-lo em conjunto com bibliotecas como o Pandas para aprimorar seus recursos de manipulação de dados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -156,20 +156,20 @@ Készen állsz a prezentációs készségeid fejlesztésére? Próbáld ki ezeke
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a fent leírtak szerint.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a korlátlan hozzáférés érdekében.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a korlátlan hozzáférés érdekében.
 
-3. **Milyen szövegigazítási beállítások vannak az Aspose.Slides-ban?**
-   - A középre igazítás mellett a szöveget balra, jobbra vagy sorkizárt módon is igazításra állíthatja a `TextAlignment`.
+**Milyen szövegigazítási beállítások vannak az Aspose.Slides-ban?**  
+A középre igazítás mellett a szöveget balra, jobbra vagy sorkizárt módon is igazításra állíthatja a `TextAlignment`.
 
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A memóriafelhasználás hatékony kezelése érdekében fokozatosan dolgozza fel a diákat, és azonnal szabaduljon meg az objektumoktól.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A memóriafelhasználás hatékony kezelése érdekében fokozatosan dolgozza fel a diákat, és azonnal szabaduljon meg az objektumoktól.
 
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és támogatásért.
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és támogatásért.
 
 ## Erőforrás
 

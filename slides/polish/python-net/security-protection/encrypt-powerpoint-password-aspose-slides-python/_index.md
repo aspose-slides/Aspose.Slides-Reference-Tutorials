@@ -125,16 +125,21 @@ Poznaj więcej funkcji oferowanych przez Aspose.Slides, takich jak narzędzia do
 **Wezwanie do działania**:Wdróż to rozwiązanie w swoim kolejnym projekcie, aby skutecznie zabezpieczyć poufne informacje!
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja języka Python wymagana do korzystania z Aspose.Slides?**
-   - Zalecany jest Python 3.6 lub nowszy.
-2. **Czy mogę zaszyfrować plik PowerPoint bez dodawania slajdów?**
-   - Tak, ale upewnij się, że jest co najmniej jeden slajd umożliwiający zapisanie.
-3. **Jak zmienić hasło szyfrowania po jego ustawieniu?**
-   - Odszyfruj używając bieżącego hasła i zaszyfruj ponownie używając nowego.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi formatami plików PowerPoint?**
-   - Obsługuje większość formatów PPT, PPTX i ODP.
-5. **Jakie są wskazówki dotyczące optymalizacji dużych prezentacji?**
-   - Przed zaszyfrowaniem zmniejsz rozmiar obrazu i usuń niepotrzebne elementy.
+
+**Jaka jest minimalna wersja języka Python wymagana do korzystania z Aspose.Slides?**  
+Zalecany jest Python 3.6 lub nowszy.
+
+**Czy mogę zaszyfrować plik PowerPoint bez dodawania slajdów?**  
+Tak, ale upewnij się, że jest co najmniej jeden slajd umożliwiający zapisanie.
+
+**Jak zmienić hasło szyfrowania po jego ustawieniu?**  
+Odszyfruj używając bieżącego hasła i zaszyfruj ponownie używając nowego.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi formatami plików PowerPoint?**  
+Obsługuje większość formatów PPT, PPTX i ODP.
+
+**Jakie są wskazówki dotyczące optymalizacji dużych prezentacji?**  
+Przed zaszyfrowaniem zmniejsz rozmiar obrazu i usuń niepotrzebne elementy.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

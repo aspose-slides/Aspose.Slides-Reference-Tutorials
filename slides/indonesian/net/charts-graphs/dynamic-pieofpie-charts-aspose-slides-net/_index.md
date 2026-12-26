@@ -164,16 +164,20 @@ Siap untuk meningkatkan keterampilan presentasi Anda? Terapkan solusi ini hari i
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?** 
-   Ya, mulailah dengan uji coba gratis dan kemudian ajukan lisensi sementara atau penuh sesuai kebutuhan.
-2. **Bagaimana cara menyesuaikan skema warna bagan PieOfPie saya?**
-   Sesuaikan warna melalui `FillFormat` properti pada titik data seri.
-3. **Apakah mungkin untuk menambahkan beberapa bagan dalam satu presentasi?**
-   Tentu saja! Tambahkan beberapa grafik dengan mengulangi slide menggunakan metode serupa seperti yang ditunjukkan di atas.
-4. **Bisakah saya mengekspor presentasi ke format selain PPTX?**
-   Ya, Aspose.Slides mendukung berbagai format termasuk PDF, PNG, JPEG, dll.
-5. **Apa persyaratan sistem untuk menjalankan Aspose.Slides?**
-   Memerlukan lingkungan .NET Framework atau .NET Core dan IDE yang kompatibel seperti Visual Studio.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, mulailah dengan uji coba gratis dan kemudian ajukan lisensi sementara atau penuh sesuai kebutuhan.
+
+**Bagaimana cara menyesuaikan skema warna bagan PieOfPie saya?**  
+Sesuaikan warna melalui `FillFormat` properti pada titik data seri.
+
+**Apakah mungkin untuk menambahkan beberapa bagan dalam satu presentasi?**  
+Tentu saja! Tambahkan beberapa grafik dengan mengulangi slide menggunakan metode serupa seperti yang ditunjukkan di atas.
+
+**Bisakah saya mengekspor presentasi ke format selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format termasuk PDF, PNG, JPEG, dll.
+
+**Apa persyaratan sistem untuk menjalankan Aspose.Slides?**  
+Memerlukan lingkungan .NET Framework atau .NET Core dan IDE yang kompatibel seperti Visual Studio.
 
 ## Sumber daya
 

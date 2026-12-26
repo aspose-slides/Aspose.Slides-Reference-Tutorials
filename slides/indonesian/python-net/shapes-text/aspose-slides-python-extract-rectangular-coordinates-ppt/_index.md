@@ -154,20 +154,20 @@ Cobalah menerapkan solusi ini dalam tugas pemrosesan presentasi Anda berikutnya!
 
 ## Bagian FAQ (H2)
 
-1. **Bisakah saya mengekstrak koordinat dari beberapa paragraf?**
-   - Ya, lewati saja `text_frame.paragraphs` untuk mengakses koordinat masing-masing.
+**Bisakah saya mengekstrak koordinat dari beberapa paragraf?**  
+Ya, lewati saja `text_frame.paragraphs` untuk mengakses koordinat masing-masing.
 
-2. **Bagaimana jika bentuknya tidak berisi teks?**
-   - Tangani kasus seperti itu dengan manajemen pengecualian atau pemeriksaan bersyarat.
+**Bagaimana jika bentuknya tidak berisi teks?**  
+Tangani kasus seperti itu dengan manajemen pengecualian atau pemeriksaan bersyarat.
 
-3. **Bagaimana cara menangani presentasi yang lebih besar secara efisien?**
-   - Pertimbangkan untuk memecah pemrosesan presentasi menjadi tugas-tugas yang lebih kecil atau melakukan operasi paralel jika memungkinkan.
+**Bagaimana cara menangani presentasi yang lebih besar secara efisien?**  
+Pertimbangkan untuk memecah pemrosesan presentasi menjadi tugas-tugas yang lebih kecil atau melakukan operasi paralel jika memungkinkan.
 
-4. **Apakah mungkin untuk memanipulasi koordinat yang telah diekstraksi?**
-   - Ya, Anda dapat menggunakan koordinat ini untuk manipulasi lebih lanjut dan penyesuaian tata letak secara terprogram.
+**Apakah mungkin untuk memanipulasi koordinat yang telah diekstraksi?**  
+Ya, Anda dapat menggunakan koordinat ini untuk manipulasi lebih lanjut dan penyesuaian tata letak secara terprogram.
 
-5. **Apa saja kesalahan umum saat menggunakan Aspose.Slides?**
-   - Masalah umum meliputi kesalahan jalur berkas, bingkai teks hilang, atau pengaturan lisensi yang salah.
+**Apa saja kesalahan umum saat menggunakan Aspose.Slides?**  
+Masalah umum meliputi kesalahan jalur berkas, bingkai teks hilang, atau pengaturan lisensi yang salah.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi referensi API terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

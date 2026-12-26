@@ -123,16 +123,21 @@ Etkin bir uygulama sağlamak için:
 Aspose.Slides .NET kullanarak PowerPoint'te özel numaralı madde işaretleri ayarlama konusunda ustalaştınız. Bu özellik, yapılandırılmış ve özel sunumlar oluşturmak için paha biçilmezdir. Aspose.Slides'ın diğer özelliklerini keşfedin veya otomatik rapor oluşturma için farklı sistemlerle entegre edin. Sorularınız için şurayı ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
 
 ## SSS Bölümü
-1. **Aspose.Slides .NET'i nasıl kurarım?**
-   - Bu eğitimde özetlendiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanın.
-2. **Tüm slaytlar için aynı anda madde işareti numaralandırması ayarlayabilir miyim?**
-   - Evet, her slaytta aynı biçimlendirme mantığını uygulayın.
-3. **Özel madde işaretlerinde karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış numaralandırma dizileri veya metin biçimi uyumsuzlukları bulunur; parametrelerin doğru ayarlandığından emin olun.
-4. **Sunumları kaydederken istisnaları nasıl ele alabilirim?**
-   - Herhangi bir dosya sistemiyle ilgili hatayı zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
-5. **Özelleştirebileceğim madde işaretlerinin sayısında bir sınırlama var mı?**
-   - Hayır, ihtiyacınız olduğu kadar çok madde işaretini özelleştirebilirsiniz; performans hususları makinenizin yeteneklerine göre belirlenir.
+
+**Aspose.Slides .NET'i nasıl kurarım?**  
+Bu eğitimde özetlendiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanın.
+
+**Tüm slaytlar için aynı anda madde işareti numaralandırması ayarlayabilir miyim?**  
+Evet, her slaytta aynı biçimlendirme mantığını uygulayın.
+
+**Özel madde işaretlerinde karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış numaralandırma dizileri veya metin biçimi uyumsuzlukları bulunur; parametrelerin doğru ayarlandığından emin olun.
+
+**Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+Herhangi bir dosya sistemiyle ilgili hatayı zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Özelleştirebileceğim madde işaretlerinin sayısında bir sınırlama var mı?**  
+Hayır, ihtiyacınız olduğu kadar çok madde işaretini özelleştirebilirsiniz; performans hususları makinenizin yeteneklerine göre belirlenir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

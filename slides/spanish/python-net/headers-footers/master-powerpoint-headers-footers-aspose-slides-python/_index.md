@@ -155,20 +155,20 @@ Intenta implementar estas técnicas de gestión de encabezados y pies de página
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca que permite la manipulación de archivos de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca que permite la manipulación de archivos de PowerPoint mediante programación.
 
-2. **¿Puedo administrar encabezados y pies de página en múltiples diapositivas fácilmente?**
-   - Sí, al utilizar la configuración de diapositivas de notas maestras, puede aplicar cambios a todas las diapositivas simultáneamente.
+**¿Puedo administrar encabezados y pies de página en múltiples diapositivas fácilmente?**  
+Sí, al utilizar la configuración de diapositivas de notas maestras, puede aplicar cambios a todas las diapositivas simultáneamente.
 
-3. **¿Es posible configurar texto personalizado para diapositivas individuales?**
-   - Por supuesto, el administrador de encabezado y pie de página de cada diapositiva permite una personalización única.
+**¿Es posible configurar texto personalizado para diapositivas individuales?**  
+Por supuesto, el administrador de encabezado y pie de página de cada diapositiva permite una personalización única.
 
-4. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice el comando pip: `pip install aspose.slides`.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice el comando pip: `pip install aspose.slides`.
 
-5. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Puede comenzar con una prueba gratuita, pero para obtener todas las funciones, se recomienda obtener una licencia.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Puede comenzar con una prueba gratuita, pero para obtener todas las funciones, se recomienda obtener una licencia.
 
 ## Recursos
 

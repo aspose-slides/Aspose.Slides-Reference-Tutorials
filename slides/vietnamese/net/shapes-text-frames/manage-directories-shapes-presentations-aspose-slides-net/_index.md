@@ -145,20 +145,20 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy thử triển khai các gi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-2. **Tôi có thể sử dụng Aspose.Slides trong dự án thương mại không?**
-   - Có, sau khi mua giấy phép hợp lệ từ [Trang mua hàng](https://purchase.aspose.com/buy).
+**Tôi có thể sử dụng Aspose.Slides trong dự án thương mại không?**  
+Có, sau khi mua giấy phép hợp lệ từ [Trang mua hàng](https://purchase.aspose.com/buy).
 
-3. **Nếu việc tạo thư mục của tôi không thành công do thiếu quyền thì sao?**
-   - Đảm bảo ứng dụng của bạn có đủ quyền hệ thống tệp cần thiết cho đường dẫn đích.
+**Nếu việc tạo thư mục của tôi không thành công do thiếu quyền thì sao?**  
+Đảm bảo ứng dụng của bạn có đủ quyền hệ thống tệp cần thiết cho đường dẫn đích.
 
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các phương pháp tích hợp của Aspose.Slides để quản lý tài nguyên và tối ưu hóa việc sử dụng bộ nhớ.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các phương pháp tích hợp của Aspose.Slides để quản lý tài nguyên và tối ưu hóa việc sử dụng bộ nhớ.
 
-5. **Có thể thêm nhiều hình ảnh dưới dạng hình dạng trong một bài thuyết trình không?**
-   - Hoàn toàn đúng! Lặp lại bộ sưu tập hình ảnh của bạn và áp dụng cùng một logic cho từng hình ảnh.
+**Có thể thêm nhiều hình ảnh dưới dạng hình dạng trong một bài thuyết trình không?**  
+Hoàn toàn đúng! Lặp lại bộ sưu tập hình ảnh của bạn và áp dụng cùng một logic cho từng hình ảnh.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo API Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

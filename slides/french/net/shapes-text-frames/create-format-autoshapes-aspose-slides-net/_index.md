@@ -157,20 +157,20 @@ Dans ce tutoriel, nous avons découvert comment créer et mettre en forme des fo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint par programmation dans des applications .NET.
 
-2. **Comment installer Aspose.Slides pour .NET ?**
-   - Vous pouvez l’installer à l’aide du gestionnaire de packages NuGet ou des commandes CLI comme décrit ci-dessus.
+**Comment installer Aspose.Slides pour .NET ?**  
+Vous pouvez l’installer à l’aide du gestionnaire de packages NuGet ou des commandes CLI comme décrit ci-dessus.
 
-3. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Une licence temporaire ou permanente est recommandée pour bénéficier de toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Une licence temporaire ou permanente est recommandée pour bénéficier de toutes les fonctionnalités.
 
-4. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**
-   - Vérifiez le [documentation officielle](https://reference.aspose.com/slides/net/) et des forums pour divers cas d'utilisation et exemples de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**  
+Vérifiez le [documentation officielle](https://reference.aspose.com/slides/net/) et des forums pour divers cas d'utilisation et exemples de code.
 
-5. **Quel type d’assistance est disponible si je rencontre des problèmes ?**
-   - Vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
+**Quel type d’assistance est disponible si je rencontre des problèmes ?**  
+Vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Ressources
 

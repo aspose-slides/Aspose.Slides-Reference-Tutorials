@@ -147,20 +147,21 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 準備好嘗試了嗎？在您的下一個專案中實施該解決方案以提高效率！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 它是一個允許您以程式設計方式操作 PowerPoint 簡報的庫，提供諸如刪除註釋之類的功能。
 
-2. **我可以在大型簡報中使用此功能嗎？**
-   - 是的，但要注意記憶體使用情況，並在必要時考慮批次處理投影片。
+**什麼是 Aspose.Slides for .NET？**  
+它是一個允許您以程式設計方式操作 PowerPoint 簡報的庫，提供諸如刪除註釋之類的功能。
 
-3. **當某些投影片上沒有註解時，我該如何處理錯誤？**
-   - 程式碼在嘗試刪除之前會檢查註解是否存在，以防止出現異常。
+**我可以在大型簡報中使用此功能嗎？**  
+是的，但要注意記憶體使用情況，並在必要時考慮批次處理投影片。
 
-4. **在哪裡可以找到有關 Aspose.Slides .NET 的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
+**當某些投影片上沒有註解時，我該如何處理錯誤？**  
+程式碼在嘗試刪除之前會檢查註解是否存在，以防止出現異常。
 
-5. **如果遇到問題，如何獲得支援？**
-   - 如需協助，請查看 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 或查閱文件。
+**在哪裡可以找到有關 Aspose.Slides .NET 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
+
+**如果遇到問題，如何獲得支援？**  
+如需協助，請查看 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 或查閱文件。
 
 ## 資源
 - **文件**：探索詳細功能 [Aspose 文檔](https://reference。aspose.com/slides/net/).

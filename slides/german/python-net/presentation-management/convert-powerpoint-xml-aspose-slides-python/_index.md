@@ -151,16 +151,21 @@ Sie haben gelernt, wie Sie PowerPoint-Dateien in XML konvertieren, vorhandene Pr
 Bereit, es auszuprobieren? Beginnen Sie mit der Implementierung und sehen Sie, wie Aspose.Slides Ihren Workflow optimieren kann!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides für Python verwendet?**
-   - Es wird zum programmgesteuerten Verwalten von PowerPoint-Dateien verwendet, einschließlich der Konvertierung von Formaten und der Bearbeitung von Folien.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, Sie können die kostenlose Testversion ausprobieren, um die Funktionen kennenzulernen.
-3. **Wie konvertiere ich Präsentationen in andere Dateiformate?**
-   - Verwenden Sie die `save` Methode mit unterschiedlichen Parametern in der `SaveFormat` Klasse.
-4. **Welche häufigen Fehler treten bei der Verwendung von Aspose.Slides auf?**
-   - Zu den häufigsten Problemen zählen falsche Pfadangaben und nicht behandelte Ausnahmen während Dateivorgängen.
-5. **Kann ich einer neuen Folie benutzerdefinierten Inhalt hinzufügen?**
-   - Ja, Sie können Folien anpassen, indem Sie programmgesteuert Formen, Text oder andere Elemente hinzufügen.
+
+**Wofür wird Aspose.Slides für Python verwendet?**  
+Es wird zum programmgesteuerten Verwalten von PowerPoint-Dateien verwendet, einschließlich der Konvertierung von Formaten und der Bearbeitung von Folien.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, Sie können die kostenlose Testversion ausprobieren, um die Funktionen kennenzulernen.
+
+**Wie konvertiere ich Präsentationen in andere Dateiformate?**  
+Verwenden Sie die `save` Methode mit unterschiedlichen Parametern in der `SaveFormat` Klasse.
+
+**Welche häufigen Fehler treten bei der Verwendung von Aspose.Slides auf?**  
+Zu den häufigsten Problemen zählen falsche Pfadangaben und nicht behandelte Ausnahmen während Dateivorgängen.
+
+**Kann ich einer neuen Folie benutzerdefinierten Inhalt hinzufügen?**  
+Ja, Sie können Folien anpassen, indem Sie programmgesteuert Formen, Text oder andere Elemente hinzufügen.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

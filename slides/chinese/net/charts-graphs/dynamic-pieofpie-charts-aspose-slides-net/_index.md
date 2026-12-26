@@ -164,16 +164,20 @@ chart.ChartData.Series[0].ParentSeriesGroup.PieSplitPosition = 53;
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Slides 吗？** 
-   是的，先免费试用，然后根据需要申请临时或完整许可证。
-2. **如何自定义 PieOfPie 图表的配色方案？**
-   通过自定义颜色 `FillFormat` 系列数据点的属性。
-3. **是否可以在一个演示文稿中添加多个图表？**
-   当然！使用与上述类似的方法，通过迭代幻灯片来添加多个图表。
-4. **我可以将演示文稿导出为 PPTX 以外的格式吗？**
-   是的，Aspose.Slides 支持各种格式，包括 PDF、PNG、JPEG 等。
-5. **运行 Aspose.Slides 的系统要求是什么？**
-   它需要 .NET Framework 或 .NET Core 环境以及兼容的 IDE（如 Visual Studio）。
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，先免费试用，然后根据需要申请临时或完整许可证。
+
+**如何自定义 PieOfPie 图表的配色方案？**  
+通过自定义颜色 `FillFormat` 系列数据点的属性。
+
+**是否可以在一个演示文稿中添加多个图表？**  
+当然！使用与上述类似的方法，通过迭代幻灯片来添加多个图表。
+
+**我可以将演示文稿导出为 PPTX 以外的格式吗？**  
+是的，Aspose.Slides 支持各种格式，包括 PDF、PNG、JPEG 等。
+
+**运行 Aspose.Slides 的系统要求是什么？**  
+它需要 .NET Framework 或 .NET Core 环境以及兼容的 IDE（如 Visual Studio）。
 
 ## 资源
 

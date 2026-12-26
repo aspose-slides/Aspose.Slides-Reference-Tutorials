@@ -144,16 +144,21 @@ Fedezze fel az Aspose.Slides további funkcióit az átfogó dokumentáció elol
 Próbáld ki ezeket a technikákat a következő projektedben, és nézd meg, hogyan egyszerűsítik a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi az az egyéni tulajdonság a PowerPointban?**
-   - Az egyéni tulajdonságok kulcs-érték párok, amelyek további metaadatokat tárolnak a prezentációról.
-2. **Használható az Aspose.Slides nagyméretű prezentációkhoz?**
-   - Igen, de vegye figyelembe a teljesítménynövelő tippeket az erőforrás-felhasználás optimalizálása érdekében.
-3. **Lehetséges új egyéni tulajdonságokat hozzáadni?**
-   - Természetesen! Új egyéni tulajdonságokat hozhat létre és állíthat be a következő használatával: `documentProperties.AddCustomPropertyValue`.
-4. **Hogyan kezeljem a tulajdonságok módosítása során fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek, például a fájlhozzáférési problémák vagy az érvénytelen műveletek kezelésére.
-5. **Integrálható az Aspose.Slides más .NET könyvtárakkal?**
-   - Igen, úgy tervezték, hogy zökkenőmentesen integrálható legyen a .NET ökoszisztémába.
+
+**Mi az az egyéni tulajdonság a PowerPointban?**  
+Az egyéni tulajdonságok kulcs-érték párok, amelyek további metaadatokat tárolnak a prezentációról.
+
+**Használható az Aspose.Slides nagyméretű prezentációkhoz?**  
+Igen, de vegye figyelembe a teljesítménynövelő tippeket az erőforrás-felhasználás optimalizálása érdekében.
+
+**Lehetséges új egyéni tulajdonságokat hozzáadni?**  
+Természetesen! Új egyéni tulajdonságokat hozhat létre és állíthat be a következő használatával: `documentProperties.AddCustomPropertyValue`.
+
+**Hogyan kezeljem a tulajdonságok módosítása során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek, például a fájlhozzáférési problémák vagy az érvénytelen műveletek kezelésére.
+
+**Integrálható az Aspose.Slides más .NET könyvtárakkal?**  
+Igen, úgy tervezték, hogy zökkenőmentesen integrálható legyen a .NET ökoszisztémába.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

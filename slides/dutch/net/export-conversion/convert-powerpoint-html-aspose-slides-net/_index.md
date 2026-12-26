@@ -129,16 +129,21 @@ Door deze handleiding te volgen, kunt u nu PowerPoint-presentaties converteren n
 - Integreer geconverteerde presentaties in bestaande systemen.
 
 ## FAQ-sectie
-1. **Hoe los ik fouten met het bestandspad op?**
-   - Zorg ervoor dat de paden correct en toegankelijk zijn vanuit de runtime-omgeving van uw toepassing.
-2. **Wat als mijn HTML-uitvoer geen notities bevat?**
-   - Verifiëren `htmlOpt.HtmlFormatter` is ingesteld om documentstructuur met notities op te nemen.
-3. **Kan ik presentaties in bulk converteren?**
-   - Ja, gebruik een lus of batchverwerking voor efficiëntie.
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar. Voor langdurig gebruik dient u een licentie aan te schaffen of een tijdelijke licentie aan te schaffen.
-5. **Wat zijn veelvoorkomende prestatieproblemen bij grote presentaties?**
-   - Geheugenbeheer en verwerkingstijd kunnen een uitdaging zijn; optimaliseer de bronnen en overweeg asynchrone methoden.
+
+**Hoe los ik fouten met het bestandspad op?**  
+Zorg ervoor dat de paden correct en toegankelijk zijn vanuit de runtime-omgeving van uw toepassing.
+
+**Wat als mijn HTML-uitvoer geen notities bevat?**  
+Verifiëren `htmlOpt.HtmlFormatter` is ingesteld om documentstructuur met notities op te nemen.
+
+**Kan ik presentaties in bulk converteren?**  
+Ja, gebruik een lus of batchverwerking voor efficiëntie.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar. Voor langdurig gebruik dient u een licentie aan te schaffen of een tijdelijke licentie aan te schaffen.
+
+**Wat zijn veelvoorkomende prestatieproblemen bij grote presentaties?**  
+Geheugenbeheer en verwerkingstijd kunnen een uitdaging zijn; optimaliseer de bronnen en overweeg asynchrone methoden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

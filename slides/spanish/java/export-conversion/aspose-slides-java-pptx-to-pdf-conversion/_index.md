@@ -127,16 +127,21 @@ Explora más funciones de Aspose.Slides, como la manipulación de diapositivas o
 **Llamada a la acción**¡Prueba implementar esta solución en tu próximo proyecto y comparte tus experiencias!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Slides Java?**
-   - Comience configurando la biblioteca como una dependencia en su proyecto Java.
-2. **¿Puedo convertir presentaciones a formatos distintos a PDF?**
-   - Sí, Aspose.Slides admite varios formatos, como imágenes y diferentes tipos de documentos.
-3. **¿Cuáles son algunos problemas comunes al convertir a PDF?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas o permisos insuficientes en los directorios.
-4. **¿Es posible convertir varias presentaciones a la vez?**
-   - ¡Claro! Puedes recorrer un directorio de presentaciones y aplicar el proceso de conversión a cada una.
-5. **¿Cómo puedo garantizar que mis PDF convertidos mantengan la calidad?**
-   - Asegúrese de que sus presentaciones de origen estén bien formateadas y utilice las opciones de guardado adecuadas proporcionadas por Aspose.Slides.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides Java?**  
+Comience configurando la biblioteca como una dependencia en su proyecto Java.
+
+**¿Puedo convertir presentaciones a formatos distintos a PDF?**  
+Sí, Aspose.Slides admite varios formatos, como imágenes y diferentes tipos de documentos.
+
+**¿Cuáles son algunos problemas comunes al convertir a PDF?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o permisos insuficientes en los directorios.
+
+**¿Es posible convertir varias presentaciones a la vez?**  
+¡Claro! Puedes recorrer un directorio de presentaciones y aplicar el proceso de conversión a cada una.
+
+**¿Cómo puedo garantizar que mis PDF convertidos mantengan la calidad?**  
+Asegúrese de que sus presentaciones de origen estén bien formateadas y utilice las opciones de guardado adecuadas proporcionadas por Aspose.Slides.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

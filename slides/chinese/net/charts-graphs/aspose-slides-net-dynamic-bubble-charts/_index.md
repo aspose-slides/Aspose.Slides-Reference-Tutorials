@@ -125,16 +125,21 @@ using (Presentation pres = new Presentation())
 准备好提升你的演讲技巧了吗？不妨将这些技巧运用到你的项目中，看看它们如何改变你的数据叙事！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 一个全面的 .NET 库，允许以编程方式操作 PowerPoint 演示文稿。
-2. **如何根据不同的数据属性更改气泡大小？**
-   - 使用 `BubbleSizeRepresentationType` 切换 `Width`， `Height`， 或者 `Volume`。
-3. **Aspose.Slides 可以处理图表中的大型数据集吗？**
-   - 是的，但要确保高效的内存管理并考虑性能优化技术。
-4. **使用 Aspose.Slides 是否需要付费？**
-   - 可免费试用；购买许可证以延长使用期限。
-5. **在哪里可以找到有关图表定制的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 并探索社区论坛以获取提示和支持。
+
+**什么是 Aspose.Slides？**  
+一个全面的 .NET 库，允许以编程方式操作 PowerPoint 演示文稿。
+
+**如何根据不同的数据属性更改气泡大小？**  
+使用 `BubbleSizeRepresentationType` 切换 `Width`， `Height`， 或者 `Volume`。
+
+**Aspose.Slides 可以处理图表中的大型数据集吗？**  
+是的，但要确保高效的内存管理并考虑性能优化技术。
+
+**使用 Aspose.Slides 是否需要付费？**  
+可免费试用；购买许可证以延长使用期限。
+
+**在哪里可以找到有关图表定制的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 并探索社区论坛以获取提示和支持。
 
 ## 资源
 - **文档**： [在这里了解更多](https://reference.aspose.com/slides/net/)

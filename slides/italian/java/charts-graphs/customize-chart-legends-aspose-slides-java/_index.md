@@ -211,20 +211,21 @@ Ora sai come **cambiare il colore del carattere della legenda** e **modificare i
 Pronto a elevare le tue presentazioni? Implementa i passaggi sopra e vedrai la differenza immediatamente!
 
 ## Sezione FAQ
-1. **Come cambio il colore del testo di una voce della legenda?**  
-   Usa `getFillFormat().setFillType(FillType.Solid)` e poi `setSolidFillColor(Color.YOUR_COLOR)` sul formato del testo della voce della legenda.
 
-2. **Posso applicare queste modifiche a tutte le legende in una presentazione?**  
-   Sì – itera attraverso ogni diapositiva, individua ogni grafico e aggiorna le voci della legenda all'interno di un ciclo.
+**Come cambio il colore del testo di una voce della legenda?**  
+Usa `getFillFormat().setFillType(FillType.Solid)` e poi `setSolidFillColor(Color.YOUR_COLOR)` sul formato del testo della voce della legenda.
 
-3. **È possibile regolare dinamicamente la dimensione del carattere in base alla lunghezza del testo?**  
-   Puoi calcolare la dimensione necessaria con `TextFrame.getTextFrameFormat().getFontHeight()` e impostarla tramite `setFontHeight(double)`.
+**Posso applicare queste modifiche a tutte le legende in una presentazione?**  
+Sì – itera attraverso ogni diapositiva, individua ogni grafico e aggiorna le voci della legenda all'interno di un ciclo.
 
-4. **Cosa fare se riscontro problemi con l'indicizzazione delle voci della legenda?**  
-   Verifica che l'indice utilizzato corrisponda all'ordine delle serie; ricorda che gli indici partono da zero.
+**È possibile regolare dinamicamente la dimensione del carattere in base alla lunghezza del testo?**  
+Puoi calcolare la dimensione necessaria con `TextFrame.getTextFrameFormat().getFontHeight()` e impostarla tramite `setFontHeight(double)`.
 
-5. **Dove posso trovare più esempi di Aspose.Slides?**  
-   Esplora la [Aspose Documentation](https://reference.aspose.com/slides/java/) per guide complete e riferimenti API.
+**Cosa fare se riscontro problemi con l'indicizzazione delle voci della legenda?**  
+Verifica che l'indice utilizzato corrisponda all'ordine delle serie; ricorda che gli indici partono da zero.
+
+**Dove posso trovare più esempi di Aspose.Slides?**  
+Esplora la [Aspose Documentation](https://reference.aspose.com/slides/java/) per guide complete e riferimenti API.
 
 **Domande aggiuntive**
 

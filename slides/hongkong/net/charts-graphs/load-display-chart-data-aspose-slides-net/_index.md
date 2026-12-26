@@ -124,16 +124,21 @@ foreach (IChartDataPoint dataPoint in chart.ChartData.Series[0].DataPoints)
 在本教程中，您學習如何使用 **Aspose.Slides for .NET**。透過遵循這些步驟，您可以有效地操作應用程式中的簡報圖表。考慮探索 Aspose.Slides 的其他功能，例如從頭開始建立簡報或修改現有簡報。
 
 ## 常見問題部分
-1. **如何處理圖表中的多個系列？**
-   - 迭代 `chart.ChartData.Series` 單獨訪問每個系列。
-2. **我可以從不同投影片上的圖表中提取數據點嗎？**
-   - 是的，循環 `presentation.Slides` 並對每張投影片重複圖表擷取過程。
-3. **如果我的簡報中沒有圖表怎麼辦？**
-   - 實施檢查以確保形狀被鑄造到 `Chart` 僅在適當的時候才使用物件。
-4. **如何更新圖表中的資料點值？**
-   - 訪問所需的 `IChartDataPoint` 並修改其 `Value` 相應的財產。
-5. **有沒有辦法將變更儲存回簡報？**
-   - 是的，使用 `presentation.Save()` 方法進行修改後即可取得所需格式。
+
+**如何處理圖表中的多個系列？**  
+迭代 `chart.ChartData.Series` 單獨訪問每個系列。
+
+**我可以從不同投影片上的圖表中提取數據點嗎？**  
+是的，循環 `presentation.Slides` 並對每張投影片重複圖表擷取過程。
+
+**如果我的簡報中沒有圖表怎麼辦？**  
+實施檢查以確保形狀被鑄造到 `Chart` 僅在適當的時候才使用物件。
+
+**如何更新圖表中的資料點值？**  
+訪問所需的 `IChartDataPoint` 並修改其 `Value` 相應的財產。
+
+**有沒有辦法將變更儲存回簡報？**  
+是的，使用 `presentation.Save()` 方法進行修改後即可取得所需格式。
 
 ## 資源
 - **文件**： [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)

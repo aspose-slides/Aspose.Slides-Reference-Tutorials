@@ -196,7 +196,8 @@ Bir sonraki adım olarak, bu teknikleri projelerinize entegre etmeyi deneyin ve 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Java'da sunum dosyalarını yönetmek için güçlü bir kütüphanedir.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Yukarıda anlatıldığı gibi Maven, Gradle veya doğrudan indirmeyi kullanarak kurulum adımlarını izleyin.
+**Aspose.Slides nedir?**  
+Java'da sunum dosyalarını yönetmek için güçlü bir kütüphanedir.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Yukarıda anlatıldığı gibi Maven, Gradle veya doğrudan indirmeyi kullanarak kurulum adımlarını izleyin.

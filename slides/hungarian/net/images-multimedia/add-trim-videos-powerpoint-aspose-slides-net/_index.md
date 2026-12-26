@@ -166,16 +166,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan adhatsz zökkenőmentesen videókat
 Következő lépések: Fedezze fel az Aspose.Slides további funkcióit, például a diaátmeneteket vagy az animációkat, hogy még gazdagabbak legyenek prezentációi!
 
 ## GYIK szekció
-1. **Használhatok különböző videoformátumokat az Aspose.Slides-szal?**
-   Igen, az Aspose.Slides számos videoformátumot támogat, beleértve az MP4-et és az AVI-t.
-2. **Hogyan kezeljem a licencelést nagy csapatok számára?**
-   Vásároljon mennyiségi licencet az Aspose-tól, hogy szervezetén belül több felhasználót is lefedjen.
-3. **Mit tegyek, ha túl nagy a prezentációs fájlom?**
-   Optimalizáld a médiafájlokat beágyazás előtt, és fontold meg a prezentáció kisebb részekre bontását.
-4. **Automatizálhatom ezt a folyamatot több diára vonatkozóan?**
-   Igen, programozottan is végigmehetsz a diagyűjteményeken, hogy videoképkockákat alkalmazz.
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/net/) és közösségi fórumokon további támogatásért.
+
+**Használhatok különböző videoformátumokat az Aspose.Slides-szal?**  
+Igen, az Aspose.Slides számos videoformátumot támogat, beleértve az MP4-et és az AVI-t.
+
+**Hogyan kezeljem a licencelést nagy csapatok számára?**  
+Vásároljon mennyiségi licencet az Aspose-tól, hogy szervezetén belül több felhasználót is lefedjen.
+
+**Mit tegyek, ha túl nagy a prezentációs fájlom?**  
+Optimalizáld a médiafájlokat beágyazás előtt, és fontold meg a prezentáció kisebb részekre bontását.
+
+**Automatizálhatom ezt a folyamatot több diára vonatkozóan?**  
+Igen, programozottan is végigmehetsz a diagyűjteményeken, hogy videoképkockákat alkalmazz.
+
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/net/) és közösségi fórumokon további támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

@@ -109,16 +109,21 @@ Bạn đã học thành công cách chuyển đổi các slide cụ thể từ t
 Để tiếp tục nâng cao kỹ năng của bạn, hãy khám phá các tính năng khác của Aspose.Slides và tích hợp chúng vào các dự án của bạn để có giải pháp quản lý tài liệu mạnh mẽ hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập giấy phép cho Aspose.Slides?**
-   - Thực hiện theo các bước được cung cấp trong phần "Mua giấy phép" để áp dụng tệp giấy phép vào dự án của bạn.
-2. **Tôi có thể chuyển đổi các slide khác ngoài slide 1 và 3 không?**
-   - Có, hãy chỉ định bất kỳ chỉ mục slide nào bạn cần trong `slidesToConvert` mảng.
-3. **Nếu bài thuyết trình của tôi quá dài thì sao?**
-   - Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ như đã nêu trong phần "Cân nhắc về hiệu suất".
-4. **Có thể chuyển đổi các slide từ nhiều bài thuyết trình thành một file PDF không?**
-   - Mặc dù hướng dẫn này tập trung vào một tệp duy nhất, bạn vẫn có thể nối các kết quả bằng cách sử dụng mã Java bổ sung.
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và tham gia các diễn đàn cộng đồng để được hỗ trợ thêm.
+
+**Làm thế nào để thiết lập giấy phép cho Aspose.Slides?**  
+Thực hiện theo các bước được cung cấp trong phần "Mua giấy phép" để áp dụng tệp giấy phép vào dự án của bạn.
+
+**Tôi có thể chuyển đổi các slide khác ngoài slide 1 và 3 không?**  
+Có, hãy chỉ định bất kỳ chỉ mục slide nào bạn cần trong `slidesToConvert` mảng.
+
+**Nếu bài thuyết trình của tôi quá dài thì sao?**  
+Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ như đã nêu trong phần "Cân nhắc về hiệu suất".
+
+**Có thể chuyển đổi các slide từ nhiều bài thuyết trình thành một file PDF không?**  
+Mặc dù hướng dẫn này tập trung vào một tệp duy nhất, bạn vẫn có thể nối các kết quả bằng cách sử dụng mã Java bổ sung.
+
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và tham gia các diễn đàn cộng đồng để được hỗ trợ thêm.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).

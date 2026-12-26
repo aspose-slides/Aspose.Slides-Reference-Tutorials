@@ -169,13 +169,18 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides Python Formen in
 Um die Funktionen von Aspose.Slides für Python weiter zu erkunden, können Sie mit den verschiedenen in der Bibliothek verfügbaren Formtypen und Animationseffekten experimentieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**  
-   Eine leistungsstarke Bibliothek zum Verwalten und Bearbeiten von Präsentationen in Python.
-2. **Wie installiere ich Aspose.Slides für Python?**  
-   Verwenden `pip install aspose.slides`.
-3. **Kann ich mit Aspose.Slides andere Animationen als Faded Zoom verwenden?**  
-   Ja, Aspose.Slides unterstützt eine Vielzahl von Animationseffekten, die auf Formen angewendet werden können.
-4. **Welche Vorteile bietet die Verwendung von Aspose.Slides Python für Präsentationen?**  
-   Es bietet umfangreiche Funktionen zum programmgesteuerten Erstellen und Animieren von Folien.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**  
-   Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und Beispiele.
+
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zum Verwalten und Bearbeiten von Präsentationen in Python.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides`.
+
+**Kann ich mit Aspose.Slides andere Animationen als Faded Zoom verwenden?**  
+Ja, Aspose.Slides unterstützt eine Vielzahl von Animationseffekten, die auf Formen angewendet werden können.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Slides Python für Präsentationen?**  
+Es bietet umfangreiche Funktionen zum programmgesteuerten Erstellen und Animieren von Folien.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und Beispiele.

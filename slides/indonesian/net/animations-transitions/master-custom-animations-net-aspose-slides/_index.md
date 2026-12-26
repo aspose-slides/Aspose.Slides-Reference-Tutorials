@@ -151,16 +151,21 @@ Mematuhi pedoman ini memastikan aplikasi Anda berjalan lancar, bahkan dengan efe
 Dalam tutorial ini, Anda telah mempelajari cara menerapkan berbagai efek animasi kustom dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Dengan menguasai teknik-teknik ini, Anda dapat membuat presentasi yang lebih menarik dan profesional yang memikat audiens di berbagai konteks. Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelajari dokumentasinya yang komprehensif dan bereksperimen dengan fitur-fitur tambahan di luar animasi.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan manajer paket pilihan Anda untuk menambahkan Aspose.Slides ke proyek Anda (misalnyaBahasa Indonesia: `.NET CLI`, `Package Manager Console`).
-2. **Dapatkah saya menggunakan efek animasi ini dalam presentasi langsung?**
-   - Ya, animasi yang dibuat dengan Aspose.Slides akan berfungsi seperti yang diharapkan selama presentasi langsung.
-3. **Apa praktik terbaik untuk manajemen memori saat menggunakan Aspose.Slides?**
-   - Buang objek presentasi segera dan hindari penyimpanan objek yang tidak perlu untuk mengelola sumber daya secara efisien.
-4. **Bagaimana cara mengubah efek animasi secara dinamis berdasarkan interaksi pengguna?**
-   - Manfaatkan pengendali peristiwa dalam aplikasi .NET Anda untuk memodifikasi animasi berdasarkan pemicu atau masukan tertentu.
-5. **Apakah ada batasan jumlah animasi yang dapat saya terapkan pada sebuah slide?**
-   - Meskipun Aspose.Slides mendukung banyak animasi, kinerja dapat terpengaruh jika digunakan secara berlebihan; keseimbangan adalah kunci untuk hasil yang optimal.
+
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan manajer paket pilihan Anda untuk menambahkan Aspose.Slides ke proyek Anda (misalnyaBahasa Indonesia: `.NET CLI`, `Package Manager Console`).
+
+**Dapatkah saya menggunakan efek animasi ini dalam presentasi langsung?**  
+Ya, animasi yang dibuat dengan Aspose.Slides akan berfungsi seperti yang diharapkan selama presentasi langsung.
+
+**Apa praktik terbaik untuk manajemen memori saat menggunakan Aspose.Slides?**  
+Buang objek presentasi segera dan hindari penyimpanan objek yang tidak perlu untuk mengelola sumber daya secara efisien.
+
+**Bagaimana cara mengubah efek animasi secara dinamis berdasarkan interaksi pengguna?**  
+Manfaatkan pengendali peristiwa dalam aplikasi .NET Anda untuk memodifikasi animasi berdasarkan pemicu atau masukan tertentu.
+
+**Apakah ada batasan jumlah animasi yang dapat saya terapkan pada sebuah slide?**  
+Meskipun Aspose.Slides mendukung banyak animasi, kinerja dapat terpengaruh jika digunakan secara berlebihan; keseimbangan adalah kunci untuk hasil yang optimal.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

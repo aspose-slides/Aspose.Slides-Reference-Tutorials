@@ -181,9 +181,11 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Slides لـ .NET؟**
-   - مكتبة قوية لإنشاء العروض التقديمية ومعالجتها برمجيًا ضمن إطار عمل .NET.
-2. **كيف أقوم بتثبيت Aspose.Slides لمشروعي؟**
-   - استخدم NuGet Package Manager أو .NET CLI لإضافة الحزمة إلى مشروعك، كما هو مفصل في قسم التثبيت.
-3. **هل يمكنني استخدام Aspose.Slides للتطبيقات التجارية؟**
-   - نعم، يمكنك شراء ترخيص للاستخدام التجاري من [صفحة شراء Aspose](https://purchase.aspose.com/slide).
+**ما هو Aspose.Slides لـ .NET؟**  
+مكتبة قوية لإنشاء العروض التقديمية ومعالجتها برمجيًا ضمن إطار عمل .NET.
+
+**كيف أقوم بتثبيت Aspose.Slides لمشروعي؟**  
+استخدم NuGet Package Manager أو .NET CLI لإضافة الحزمة إلى مشروعك، كما هو مفصل في قسم التثبيت.
+
+**هل يمكنني استخدام Aspose.Slides للتطبيقات التجارية؟**  
+نعم، يمكنك شراء ترخيص للاستخدام التجاري من [صفحة شراء Aspose](https://purchase.aspose.com/slide).

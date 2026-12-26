@@ -100,20 +100,20 @@ Sonraki adımlar arasında farklı şekiller ve ölçekleme faktörleriyle denem
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Python Nedir?**
-   - Python'da PowerPoint sunumlarını düzenlemeye, slayt oluşturmayı, düzenlemeyi ve dönüştürmeyi sağlayan bir kütüphanedir.
+**Aspose.Slides Python Nedir?**  
+Python'da PowerPoint sunumlarını düzenlemeye, slayt oluşturmayı, düzenlemeyi ve dönüştürmeyi sağlayan bir kütüphanedir.
 
-2. **Aspose.Slides Python'u nasıl kurarım?**
-   - Pip'i kullanın: `pip install aspose.slides`.
+**Aspose.Slides Python'u nasıl kurarım?**  
+Pip'i kullanın: `pip install aspose.slides`.
 
-3. **Bu yöntemi diğer dosya formatlarıyla da kullanabilir miyim?**
-   - PPTX dosyaları için tasarlanmış olsa da Aspose.Slides çeşitli formatları destekler; ayrıntılar için belgelere bakın.
+**Bu yöntemi diğer dosya formatlarıyla da kullanabilir miyim?**  
+PPTX dosyaları için tasarlanmış olsa da Aspose.Slides çeşitli formatları destekler; ayrıntılar için belgelere bakın.
 
-4. **Küçük resim oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve izin hataları yer alır.
+**Küçük resim oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve izin hataları yer alır.
 
-5. **Aspose.Slides Python hakkında daha fazla öğreticiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Slides Python hakkında daha fazla öğreticiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

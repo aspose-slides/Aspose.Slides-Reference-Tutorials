@@ -152,16 +152,21 @@ Vid det här laget borde du vara bekväm med att implementera mönsterfyllningar
 För att utforska Aspose.Slides möjligheter ytterligare, överväg att experimentera med andra funktioner som animationer eller övergångar.
 
 ## FAQ-sektion
-1. **Vad är den främsta fördelen med att använda Aspose.Slides?**
-   - Det tillhandahåller ett omfattande API för att skapa och manipulera PowerPoint-filer programmatiskt.
-2. **Kan jag tillämpa mönster på andra former än rektanglar?**
-   - Ja, mönsterfyllningar kan tillämpas på alla former som stöds av Aspose.Slides.
-3. **Vad händer om min presentation inte sparas korrekt?**
-   - Kontrollera att dina filsökvägar är korrekta och se till att du har nödvändiga skrivbehörigheter.
-4. **Hur ändrar jag mönsterstilen dynamiskt?**
-   - Använd egenskaper som `PatternFormat.PatternStyle` att ställa in olika stilar programmatiskt.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och kodexempel.
+
+**Vad är den främsta fördelen med att använda Aspose.Slides?**  
+Det tillhandahåller ett omfattande API för att skapa och manipulera PowerPoint-filer programmatiskt.
+
+**Kan jag tillämpa mönster på andra former än rektanglar?**  
+Ja, mönsterfyllningar kan tillämpas på alla former som stöds av Aspose.Slides.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Kontrollera att dina filsökvägar är korrekta och se till att du har nödvändiga skrivbehörigheter.
+
+**Hur ändrar jag mönsterstilen dynamiskt?**  
+Använd egenskaper som `PatternFormat.PatternStyle` att ställa in olika stilar programmatiskt.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides .NET-referens](https://reference.aspose.com/slides/net/)

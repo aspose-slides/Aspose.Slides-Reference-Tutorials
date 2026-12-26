@@ -164,20 +164,20 @@ Fontold meg az Aspose.Slides további funkcióinak felfedezését, vagy a megold
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Használj Mavent, Gradle-t, vagy töltsd le a JAR fájlt közvetlenül innen: [Aspose](https://releases.aspose.com/slides/java/).
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Használj Mavent, Gradle-t, vagy töltsd le a JAR fájlt közvetlenül innen: [Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Használhatom ezt a könyvtárat más programozási nyelvekkel?**
-   - Igen, az Aspose kínál verziókat .NET, C++ és más nyelvekhez.
+**Használhatom ezt a könyvtárat más programozási nyelvekkel?**  
+Igen, az Aspose kínál verziókat .NET, C++ és más nyelvekhez.
 
-3. **Mi van, ha a szövegem nem megfelelően hasábokra oszlik?**
-   - Biztosítsa a `TextFrame` a tartalom megfelelően formázott a felosztás előtt.
+**Mi van, ha a szövegem nem megfelelően hasábokra oszlik?**  
+Biztosítsa a `TextFrame` a tartalom megfelelően formázott a felosztás előtt.
 
-4. **Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) utasításokért.
+**Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) utasításokért.
 
-5. **Hol találok további példákat és dokumentációt?**
-   - Fedezze fel a [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/).
+**Hol találok további példákat és dokumentációt?**  
+Fedezze fel a [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 

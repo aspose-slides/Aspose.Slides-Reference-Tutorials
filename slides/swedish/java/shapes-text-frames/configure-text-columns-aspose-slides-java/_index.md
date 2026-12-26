@@ -190,20 +190,20 @@ Nu när du har lärt dig hur du konfigurerar textkolumner med Aspose.Slides för
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides för Java med andra programmeringsspråk?**
-   Ja, Aspose tillhandahåller bibliotek för flera språk, inklusive .NET och C++.
+**Kan jag använda Aspose.Slides för Java med andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för flera språk, inklusive .NET och C++.
 
-2. **Vilka är de primära användningsområdena för textkolumner i presentationer?**
-   Textkolumner hjälper till att organisera innehållet snyggt på en enda bild, vilket gör det enklare att läsa och presentera data tydligt.
+**Vilka är de primära användningsområdena för textkolumner i presentationer?**  
+Textkolumner hjälper till att organisera innehållet snyggt på en enda bild, vilket gör det enklare att läsa och presentera data tydligt.
 
-3. **Hur kan jag få support om jag stöter på problem?**
-   Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd från samhället eller kontakta Aspose direkt via deras [supportsida](https://purchase.aspose.com/support).
+**Hur kan jag få support om jag stöter på problem?**  
+Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd från samhället eller kontakta Aspose direkt via deras [supportsida](https://purchase.aspose.com/support).
 
-4. **Finns det en gräns för hur många kolumner jag kan ange i en textram?**
-   Medan praktiska begränsningar beror på ditt specifika användningsfall, hanterar biblioteket flera kolumner effektivt.
+**Finns det en gräns för hur många kolumner jag kan ange i en textram?**  
+Medan praktiska begränsningar beror på ditt specifika användningsfall, hanterar biblioteket flera kolumner effektivt.
 
-5. **Hur uppdaterar jag min Aspose.Slides-biblioteksversion?**
-   Följ installationsstegen ovan för Maven eller Gradle för att säkerställa att du har den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/java/).
+**Hur uppdaterar jag min Aspose.Slides-biblioteksversion?**  
+Följ installationsstegen ovan för Maven eller Gradle för att säkerställa att du har den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/java/).
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider och API-referenser på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).

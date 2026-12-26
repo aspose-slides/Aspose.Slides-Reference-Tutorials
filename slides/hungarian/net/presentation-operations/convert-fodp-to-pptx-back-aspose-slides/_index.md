@@ -116,16 +116,21 @@ teljesítmény optimalizálása kulcsfontosságú nagyméretű prezentációk va
 Most már rendelkezik a FODP és PPTX fájlformátumok közötti konvertáláshoz szükséges készségekkel az Aspose.Slides for .NET segítségével, ami javítja a prezentációs fájlok kezelését és terjesztését a projekteken vagy a szervezeten belül. Fedezze fel az Aspose.Slides speciális funkcióit a részletes elemzéssel. [átfogó dokumentáció](https://reference.aspose.com/slides/net/)Kérdések esetén csatlakozzon a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) támogatásért és beszélgetésekért fejlesztőtársakkal.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények vonatkoznak az Aspose.Slides .NET-hez való használatra?**
-   - .NET Framework vagy a .NET Core kompatibilis verziója, valamint a Visual Studio 2019-es vagy újabb verziója.
-2. **Konvertálhatok prezentációkat kötegelt módban az Aspose.Slides segítségével?**
-   - Igen, automatizáld az átalakítási folyamatot több fájlon keresztüli iterációval az alkalmazásodban.
-3. **Mit tegyek, ha a FODP fájlomat nem lehet megnyitni?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a licence lehetővé teszi a teljes funkcionalitást.
-4. **Lehetséges a prezentációk módosítása mentés előtt?**
-   - Igen, az Aspose.Slides kiterjedt funkciókat kínál diák szerkesztéséhez, animációk hozzáadásához stb.
-5. **Hogyan kezdhetem el a konverziók testreszabását?**
-   - Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) hogy megismerje a speciális konverziós lehetőségeket és a testreszabást.
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Slides .NET-hez való használatra?**  
+.NET Framework vagy a .NET Core kompatibilis verziója, valamint a Visual Studio 2019-es vagy újabb verziója.
+
+**Konvertálhatok prezentációkat kötegelt módban az Aspose.Slides segítségével?**  
+Igen, automatizáld az átalakítási folyamatot több fájlon keresztüli iterációval az alkalmazásodban.
+
+**Mit tegyek, ha a FODP fájlomat nem lehet megnyitni?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a licence lehetővé teszi a teljes funkcionalitást.
+
+**Lehetséges a prezentációk módosítása mentés előtt?**  
+Igen, az Aspose.Slides kiterjedt funkciókat kínál diák szerkesztéséhez, animációk hozzáadásához stb.
+
+**Hogyan kezdhetem el a konverziók testreszabását?**  
+Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) hogy megismerje a speciális konverziós lehetőségeket és a testreszabást.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

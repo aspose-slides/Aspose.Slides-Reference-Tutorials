@@ -181,9 +181,11 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個強大的庫，用於在 .NET 框架內以程式設計方式建立和操作簡報。
-2. **如何為我的專案安裝 Aspose.Slides？**
-   - 使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的項目，如安裝部分所述。
-3. **我可以將 Aspose.Slides 用於商業應用嗎？**
-   - 是的，你可以從購買商業使用許可證 [Aspose 的購買頁面](https://purchase。aspose.com/slide).
+**什麼是 Aspose.Slides for .NET？**  
+一個強大的庫，用於在 .NET 框架內以程式設計方式建立和操作簡報。
+
+**如何為我的專案安裝 Aspose.Slides？**  
+使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的項目，如安裝部分所述。
+
+**我可以將 Aspose.Slides 用於商業應用嗎？**  
+是的，你可以從購買商業使用許可證 [Aspose 的購買頁面](https://purchase。aspose.com/slide).

@@ -108,16 +108,22 @@ Sie haben nun gelernt, wie Sie die Verwaltung von Kopf- und Fußzeilen, Foliennu
 - Experimentieren Sie mit verschiedenen Konfigurationen, um sie Ihren spezifischen Anforderungen anzupassen.
 Setzen Sie diese Techniken gerne in Ihrem nächsten Projekt ein!
 ## FAQ-Bereich
-1. **Wie passe ich den Fußzeilentext pro Folie an?**
-   - Sie können auf die `HeaderFooterManager` für jede Folie einzeln und legen Sie entsprechend benutzerdefinierten Text fest.
-2. **Können Überschriften dynamisch hinzugefügt werden?**
-   - Ja, verwenden Sie Aspose.Slides, um den Header-Inhalt programmgesteuert basierend auf Ihrer Logik zu bearbeiten.
-3. **Was ist eine vorläufige Lizenz?**
-   - Eine temporäre Lizenz ermöglicht den vollständigen Zugriff auf die Funktionen von Aspose.Slides zu Testzwecken ohne Evaluierungsbeschränkungen.
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Nutzen Sie die Speicherverwaltungstechniken von Aspose und optimieren Sie die Ressourcennutzung, indem Sie Objekte ordnungsgemäß entsorgen.
-5. **Ist es möglich, Foliennummern nur auf bestimmten Folien anzuwenden?**
-   - Ja, die Sichtbarkeit der Foliennummern pro Folie kann selektiv eingestellt werden mit `HeaderFooterManager`.
+
+**Wie passe ich den Fußzeilentext pro Folie an?**  
+Sie können auf die `HeaderFooterManager` für jede Folie einzeln und legen Sie entsprechend benutzerdefinierten Text fest.
+
+**Können Überschriften dynamisch hinzugefügt werden?**  
+Ja, verwenden Sie Aspose.Slides, um den Header-Inhalt programmgesteuert basierend auf Ihrer Logik zu bearbeiten.
+
+**Was ist eine vorläufige Lizenz?**  
+Eine temporäre Lizenz ermöglicht den vollständigen Zugriff auf die Funktionen von Aspose.Slides zu Testzwecken ohne Evaluierungsbeschränkungen.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Nutzen Sie die Speicherverwaltungstechniken von Aspose und optimieren Sie die Ressourcennutzung, indem Sie Objekte ordnungsgemäß entsorgen.
+
+**Ist es möglich, Foliennummern nur auf bestimmten Folien anzuwenden?**  
+Ja, die Sichtbarkeit der Foliennummern pro Folie kann selektiv eingestellt werden mit `HeaderFooterManager`.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/net/)

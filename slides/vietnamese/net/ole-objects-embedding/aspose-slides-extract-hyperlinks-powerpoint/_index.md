@@ -143,16 +143,20 @@ Bạn đã học cách thiết lập Aspose.Slides, trích xuất siêu liên k�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể trích xuất siêu liên kết từ tất cả các slide cùng một lúc không?**
-   - Có, lặp lại từng slide và áp dụng cùng một logic trích xuất.
-2. **Có thể sửa đổi các liên kết đã trích xuất không?**
-   - Chắc chắn rồi! Bạn có thể thay thế hoặc cập nhật siêu liên kết khi cần bằng phương pháp Aspose.Slides.
-3. **Tôi phải xử lý các liên kết bị hỏng như thế nào?**
-   - Sử dụng kiểm tra xác thực sau khi trích xuất để xác định và sửa các URL bị hỏng.
-4. **Phương pháp này có thể sử dụng trong xử lý hàng loạt không?**
-   - Có, tích hợp logic vào các tập lệnh để xử lý hàng loạt tự động.
-5. **Những vấn đề thường gặp khi trích xuất siêu liên kết là gì?**
-   - Những thách thức phổ biến bao gồm chỉ mục hình dạng không chính xác và các tệp không thể truy cập—đảm bảo đường dẫn và chỉ mục được xác thực.
+**Tôi có thể trích xuất siêu liên kết từ tất cả các slide cùng một lúc không?**  
+Có, lặp lại từng slide và áp dụng cùng một logic trích xuất.
+
+**Có thể sửa đổi các liên kết đã trích xuất không?**  
+Chắc chắn rồi! Bạn có thể thay thế hoặc cập nhật siêu liên kết khi cần bằng phương pháp Aspose.Slides.
+
+**Tôi phải xử lý các liên kết bị hỏng như thế nào?**  
+Sử dụng kiểm tra xác thực sau khi trích xuất để xác định và sửa các URL bị hỏng.
+
+**Phương pháp này có thể sử dụng trong xử lý hàng loạt không?**  
+Có, tích hợp logic vào các tập lệnh để xử lý hàng loạt tự động.
+
+**Những vấn đề thường gặp khi trích xuất siêu liên kết là gì?**  
+Những thách thức phổ biến bao gồm chỉ mục hình dạng không chính xác và các tệp không thể truy cập—đảm bảo đường dẫn và chỉ mục được xác thực.
 
 ## Tài nguyên
 

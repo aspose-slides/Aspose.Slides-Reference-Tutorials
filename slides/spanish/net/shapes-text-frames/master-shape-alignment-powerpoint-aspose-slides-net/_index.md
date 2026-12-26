@@ -163,20 +163,21 @@ Al dominar la alineación de formas con Aspose.Slides para .NET, podrá mejorar 
 ¿Listo para llevar tus habilidades de presentación al siguiente nivel? ¡Implementa estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Instálelo a través de NuGet usando `Install-Package Aspose.Slides`.
 
-2. **¿Puedo alinear formas dentro de un grupo de formas de forma selectiva?**
-   - Sí, usa el `AlignShapes` método con índices específicos.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Instálelo a través de NuGet usando `Install-Package Aspose.Slides`.
 
-3. **¿Cuáles son algunos problemas comunes al utilizar Aspose.Slides?**
-   - Asegúrese de que la compatibilidad de versiones sea la correcta y administre la eliminación de objetos para evitar pérdidas de memoria.
+**¿Puedo alinear formas dentro de un grupo de formas de forma selectiva?**  
+Sí, usa el `AlignShapes` método con índices específicos.
 
-4. **¿Cómo obtengo una licencia temporal para acceder a todas las funciones?**
-   - Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose.
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.Slides?**  
+Asegúrese de que la compatibilidad de versiones sea la correcta y administre la eliminación de objetos para evitar pérdidas de memoria.
 
-5. **¿Dónde puedo encontrar más recursos o documentación?**
-   - Verificar [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/).
+**¿Cómo obtengo una licencia temporal para acceder a todas las funciones?**  
+Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose.
+
+**¿Dónde puedo encontrar más recursos o documentación?**  
+Verificar [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias en [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net)

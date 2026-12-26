@@ -121,16 +121,21 @@ Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách tìm hiể
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và mở ra một thế giới khả năng với các bài thuyết trình được bảo vệ bằng mật khẩu!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides Python được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo, chỉnh sửa và mở các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides vào môi trường Python của tôi?**
-   - Sử dụng lệnh pip: `pip install aspose.slides`.
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, có bản dùng thử miễn phí cho phép truy cập đầy đủ vào các tính năng tạm thời.
-4. **Tôi phải làm gì nếu mật khẩu không hoạt động?**
-   - Kiểm tra lại mật khẩu và đảm bảo nó khớp chính xác với mật khẩu đã đặt trong quá trình bảo vệ.
-5. **Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ của Python, chẳng hạn như xử lý từng slide riêng lẻ thay vì tải mọi thứ cùng một lúc.
+
+**Aspose.Slides Python được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo, chỉnh sửa và mở các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides vào môi trường Python của tôi?**  
+Sử dụng lệnh pip: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, có bản dùng thử miễn phí cho phép truy cập đầy đủ vào các tính năng tạm thời.
+
+**Tôi phải làm gì nếu mật khẩu không hoạt động?**  
+Kiểm tra lại mật khẩu và đảm bảo nó khớp chính xác với mật khẩu đã đặt trong quá trình bảo vệ.
+
+**Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ của Python, chẳng hạn như xử lý từng slide riêng lẻ thay vì tải mọi thứ cùng một lúc.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

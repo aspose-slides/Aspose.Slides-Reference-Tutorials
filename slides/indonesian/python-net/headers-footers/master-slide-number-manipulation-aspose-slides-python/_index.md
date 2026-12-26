@@ -131,20 +131,20 @@ Siap untuk mencobanya? Pelajari kodenya, sesuaikan dengan kebutuhan Anda, dan je
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka komprehensif untuk mengelola file PowerPoint dalam Python, yang memungkinkan Anda membuat, memodifikasi, dan mengonversi presentasi.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka komprehensif untuk mengelola file PowerPoint dalam Python, yang memungkinkan Anda membuat, memodifikasi, dan mengonversi presentasi.
 
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Muat hanya slide yang diperlukan, gunakan teknik manajemen memori yang efisien, dan optimalkan struktur kode Anda.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Muat hanya slide yang diperlukan, gunakan teknik manajemen memori yang efisien, dan optimalkan struktur kode Anda.
 
-3. **Bisakah Aspose.Slides bekerja dengan format file lain?**
-   - Ya, aplikasi ini mendukung konversi antara berbagai format presentasi termasuk PPTX, PDF, dan banyak lagi.
+**Bisakah Aspose.Slides bekerja dengan format file lain?**  
+Ya, aplikasi ini mendukung konversi antara berbagai format presentasi termasuk PPTX, PDF, dan banyak lagi.
 
-4. **Apakah ada batasan jumlah slide yang dapat saya manipulasi?**
-   - Meskipun batasan praktis bergantung pada sumber daya sistem, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.
+**Apakah ada batasan jumlah slide yang dapat saya manipulasi?**  
+Meskipun batasan praktis bergantung pada sumber daya sistem, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.
 
-5. **Bagaimana cara memecahkan masalah kesalahan jalur berkas?**
-   - Pastikan jalur Anda benar, periksa izin direktori, dan verifikasi bahwa file ada di lokasi yang ditentukan.
+**Bagaimana cara memecahkan masalah kesalahan jalur berkas?**  
+Pastikan jalur Anda benar, periksa izin direktori, dan verifikasi bahwa file ada di lokasi yang ditentukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

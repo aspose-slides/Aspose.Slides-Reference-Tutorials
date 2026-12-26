@@ -124,20 +124,20 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện để quản lý các bài thuyết trình PowerPoint theo chương trình sử dụng .NET.
+**Aspose.Slides là gì?**  
+Một thư viện để quản lý các bài thuyết trình PowerPoint theo chương trình sử dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng các lệnh cài đặt được cung cấp trong trình quản lý gói của môi trường phát triển của bạn.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng các lệnh cài đặt được cung cấp trong trình quản lý gói của môi trường phát triển của bạn.
 
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, có phiên bản dùng thử để kiểm tra các chức năng cốt lõi.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, có phiên bản dùng thử để kiểm tra các chức năng cốt lõi.
 
-4. **Phương pháp này có ảnh hưởng đến các tính năng trình bày khác không?**
-   - Không, nó chỉ ảnh hưởng đến việc tạo hình thu nhỏ trong quá trình lưu.
+**Phương pháp này có ảnh hưởng đến các tính năng trình bày khác không?**  
+Không, nó chỉ ảnh hưởng đến việc tạo hình thu nhỏ trong quá trình lưu.
 
-5. **Nếu bài thuyết trình của tôi có hình thu nhỏ tùy chỉnh thì sao?**
-   - Thiết lập này giữ nguyên hình thu nhỏ hiện có bằng cách không ghi đè lên chúng.
+**Nếu bài thuyết trình của tôi có hình thu nhỏ tùy chỉnh thì sao?**  
+Thiết lập này giữ nguyên hình thu nhỏ hiện có bằng cách không ghi đè lên chúng.
 
 ## Tài nguyên
 

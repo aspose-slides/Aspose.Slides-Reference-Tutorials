@@ -120,11 +120,15 @@ Félicitations ! Vous maîtrisez la mise en forme du texte dans les colonnes d'
 Pour explorer davantage les capacités d'Aspose.Slides, pensez à vous plonger dans sa documentation complète et à expérimenter d'autres fonctionnalités telles que les animations et les transitions.
 Prêt à appliquer ces techniques ? Essayez d'intégrer la solution dans votre prochain projet PowerPoint !
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python si pip échoue ?**
-   - Assurez-vous d'avoir une connexion Internet stable ou envisagez d'utiliser un autre programme d'installation de package comme `conda`.
-2. **Quelles sont les erreurs courantes lors du formatage de tableaux avec Aspose.Slides ?**
-   - Vérifiez que votre fichier PowerPoint contient la structure de tableau attendue et que les indices correspondent aux hypothèses de votre script.
-3. **Puis-je également utiliser cette méthode pour les fichiers Excel ?**
-   - Aspose.Slides est conçu pour les présentations PowerPoint ; pensez à utiliser Aspose.Cells pour les tâches liées à Excel.
-4. **Comment gérer efficacement les grands tableaux avec Aspose.Slides ?**
-   - Traitez les données par blocs et optimisez l'utilisation des ressources en fermant rapidement les objets.
+
+**Comment installer Aspose.Slides pour Python si pip échoue ?**  
+Assurez-vous d'avoir une connexion Internet stable ou envisagez d'utiliser un autre programme d'installation de package comme `conda`.
+
+**Quelles sont les erreurs courantes lors du formatage de tableaux avec Aspose.Slides ?**  
+Vérifiez que votre fichier PowerPoint contient la structure de tableau attendue et que les indices correspondent aux hypothèses de votre script.
+
+**Puis-je également utiliser cette méthode pour les fichiers Excel ?**  
+Aspose.Slides est conçu pour les présentations PowerPoint ; pensez à utiliser Aspose.Cells pour les tâches liées à Excel.
+
+**Comment gérer efficacement les grands tableaux avec Aspose.Slides ?**  
+Traitez les données par blocs et optimisez l'utilisation des ressources en fermant rapidement les objets.

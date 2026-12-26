@@ -159,16 +159,21 @@ A szövegbetűtípusok tulajdonságainak beállítása az Aspose.Slides for Pyth
 Nyugodtan merülj el mélyebben is, próbálj ki összetettebb megvalósításokat, vagy integrálj más rendszerekkel!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-fájlok programozott kezelését.
-2. **Hogyan tudom megváltoztatni a betűméretet egy szövegdobozban?**
-   - Használat `portion_format.font_height` a kívánt méret pontokban való beállításához.
-3. **Használhatok egyéni betűtípusokat, amelyek nincsenek telepítve a rendszeremre?**
-   - Igen, de az Aspose.Slides által futásidőben elérhetőnek kell lenniük.
-4. **Lehetséges különböző stílusokat alkalmazni több bekezdésre?**
-   - Természetesen minden bekezdést egyenként is elérhetsz és módosíthatsz a `paragraphs` gyűjtemény.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Kötegelt feldolgozás implementálása és erőforrások kezelése kontextuskezelőkkel.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-fájlok programozott kezelését.
+
+**Hogyan tudom megváltoztatni a betűméretet egy szövegdobozban?**  
+Használat `portion_format.font_height` a kívánt méret pontokban való beállításához.
+
+**Használhatok egyéni betűtípusokat, amelyek nincsenek telepítve a rendszeremre?**  
+Igen, de az Aspose.Slides által futásidőben elérhetőnek kell lenniük.
+
+**Lehetséges különböző stílusokat alkalmazni több bekezdésre?**  
+Természetesen minden bekezdést egyenként is elérhetsz és módosíthatsz a `paragraphs` gyűjtemény.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Kötegelt feldolgozás implementálása és erőforrások kezelése kontextuskezelőkkel.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

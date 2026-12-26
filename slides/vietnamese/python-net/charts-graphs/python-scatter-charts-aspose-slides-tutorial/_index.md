@@ -177,16 +177,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và tùy chỉnh biểu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng `pip install aspose.slides` để cài đặt gói.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc yêu cầu cấp giấy phép tạm thời hoặc mua giấy phép đầy đủ để có đầy đủ chức năng.
-3. **Aspose.Slides hỗ trợ những loại biểu đồ nào?**
-   - Nhiều loại biểu đồ bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn và biểu đồ phân tán.
-4. **Làm thế nào để tùy chỉnh các điểm đánh dấu biểu đồ?**
-   - Sử dụng `marker` thuộc tính để thiết lập kích thước và loại ký hiệu.
-5. **Có hạn chế nào khi sử dụng Aspose.Slides với Python không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của bản trình bày. Tối ưu hóa bằng cách làm theo các biện pháp thực hành tốt nhất được nêu trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng `pip install aspose.slides` để cài đặt gói.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc yêu cầu cấp giấy phép tạm thời hoặc mua giấy phép đầy đủ để có đầy đủ chức năng.
+
+**Aspose.Slides hỗ trợ những loại biểu đồ nào?**  
+Nhiều loại biểu đồ bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn và biểu đồ phân tán.
+
+**Làm thế nào để tùy chỉnh các điểm đánh dấu biểu đồ?**  
+Sử dụng `marker` thuộc tính để thiết lập kích thước và loại ký hiệu.
+
+**Có hạn chế nào khi sử dụng Aspose.Slides với Python không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của bản trình bày. Tối ưu hóa bằng cách làm theo các biện pháp thực hành tốt nhất được nêu trong hướng dẫn này.
 
 ## Tài nguyên
 

@@ -143,16 +143,20 @@ Bước tiếp theo, hãy cân nhắc thử nghiệm các kết hợp phông ch�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides Java là gì?**
-   - Bạn cần JDK16 trở lên và một IDE tương thích như IntelliJ IDEA hoặc Eclipse.
-2. **Tôi có thể sử dụng phông chữ tùy chỉnh chưa được cài đặt trên máy của mình không?**
-   - Có, bạn có thể tải chúng từ bộ nhớ hoặc chỉ định thư mục như trong hướng dẫn này.
-3. **Nếu không tìm thấy tệp phông chữ trong khi tải thì sao?**
-   - Đảm bảo đường dẫn tệp chính xác và kiểm tra lỗi đánh máy hoặc quyền truy cập.
-4. **Việc sử dụng phông chữ tùy chỉnh ảnh hưởng thế nào đến hiệu suất trình bày?**
-   - Tải phông chữ từ bộ nhớ thường nhanh hơn, nhưng sử dụng quá nhiều có thể làm tăng mức sử dụng bộ nhớ.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và diễn đàn hỗ trợ của họ để được trợ giúp thêm.
+**Yêu cầu hệ thống để sử dụng Aspose.Slides Java là gì?**  
+Bạn cần JDK16 trở lên và một IDE tương thích như IntelliJ IDEA hoặc Eclipse.
+
+**Tôi có thể sử dụng phông chữ tùy chỉnh chưa được cài đặt trên máy của mình không?**  
+Có, bạn có thể tải chúng từ bộ nhớ hoặc chỉ định thư mục như trong hướng dẫn này.
+
+**Nếu không tìm thấy tệp phông chữ trong khi tải thì sao?**  
+Đảm bảo đường dẫn tệp chính xác và kiểm tra lỗi đánh máy hoặc quyền truy cập.
+
+**Việc sử dụng phông chữ tùy chỉnh ảnh hưởng thế nào đến hiệu suất trình bày?**  
+Tải phông chữ từ bộ nhớ thường nhanh hơn, nhưng sử dụng quá nhiều có thể làm tăng mức sử dụng bộ nhớ.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) và diễn đàn hỗ trợ của họ để được trợ giúp thêm.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Slides Aspose](https://reference.aspose.com/slides/java/)

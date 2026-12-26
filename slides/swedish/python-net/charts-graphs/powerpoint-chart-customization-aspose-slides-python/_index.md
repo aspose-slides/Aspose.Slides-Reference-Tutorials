@@ -169,7 +169,9 @@ Du har nu en solid grund för att skapa, anpassa och spara PowerPoint-diagram me
 **Nästa steg**Experimentera med olika diagramkonfigurationer eller utforska ytterligare funktioner i Aspose.Slides för att ytterligare anpassa dina presentationer.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` att lägga till den i din miljö.
-2. **Kan jag använda det här biblioteket med andra diagramtyper?**
-   - Ja, Aspose.Slides stöder olika diagramtyper; se dokumentationen för mer information.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` att lägga till den i din miljö.
+
+**Kan jag använda det här biblioteket med andra diagramtyper?**  
+Ja, Aspose.Slides stöder olika diagramtyper; se dokumentationen för mer information.

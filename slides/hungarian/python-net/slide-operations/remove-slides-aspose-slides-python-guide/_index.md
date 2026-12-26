@@ -127,16 +127,20 @@ Ebben az oktatóanyagban megtanultad, hogyan távolíthatsz el egy diát egy Pow
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár, amely lehetővé teszi PowerPoint prezentációk kezelését Pythonban.
-2. **Eltávolíthatok egyszerre több diát?**
-   - Igen, ismételje meg a `pres.slides` gyűjtés és alkalmazása `remove()` metódust minden kívánt diához.
-3. **Van-e korlátozás a feldolgozható diák számára?**
-   - A teljesítmény nagyon nagyméretű prezentációk esetén változhat; ennek megfelelően figyelje az erőforrás-felhasználást.
-4. **Hogyan kezeljem a kivételeket diák eltávolításakor?**
-   - A diakezelés során előforduló hibák észleléséhez és kezeléséhez használjon try-except blokkokat.
-5. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Létezik próbaverzió, de a teljes funkciók használatához licenc szükséges.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár, amely lehetővé teszi PowerPoint prezentációk kezelését Pythonban.
+
+**Eltávolíthatok egyszerre több diát?**  
+Igen, ismételje meg a `pres.slides` gyűjtés és alkalmazása `remove()` metódust minden kívánt diához.
+
+**Van-e korlátozás a feldolgozható diák számára?**  
+A teljesítmény nagyon nagyméretű prezentációk esetén változhat; ennek megfelelően figyelje az erőforrás-felhasználást.
+
+**Hogyan kezeljem a kivételeket diák eltávolításakor?**  
+A diakezelés során előforduló hibák észleléséhez és kezeléséhez használjon try-except blokkokat.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Létezik próbaverzió, de a teljes funkciók használatához licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

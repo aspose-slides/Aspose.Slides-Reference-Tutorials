@@ -149,16 +149,21 @@ Sie beherrschen nun das Einrichten von Morph-Übergängen in PowerPoint-Präsent
 Bereit zum Ausprobieren? Implementieren Sie diese Änderungen in Ihrem nächsten Projekt!
 
 ## FAQ-Bereich
-1. **Was ist ein Morph-Übergang in PowerPoint?**
-   - Ein Übergang, der Elemente von einer Folie zur nächsten anhand bestimmter Kriterien wie Wörtern oder Formen reibungslos animiert.
-2. **Wie wende ich Übergänge auf mehrere Folien an?**
-   - Gehen Sie jede Folie durch und legen Sie den Übergangstyp mithilfe ähnlicher Codeausschnitte wie oben einzeln fest.
-3. **Kann Aspose.Slides andere Arten von PowerPoint-Dateien verarbeiten?**
-   - Ja, es unterstützt verschiedene Formate, darunter PPTX, PDF und Bildexporte.
-4. **Fallen für die Nutzung von Aspose.Slides für .NET Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
-5. **Wie behebe ich Fehler mit Aspose.Slides?**
-   - Überprüfen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) Informationen zu häufigen Problemen und deren Lösungen finden Sie in der Dokumentation.
+
+**Was ist ein Morph-Übergang in PowerPoint?**  
+Ein Übergang, der Elemente von einer Folie zur nächsten anhand bestimmter Kriterien wie Wörtern oder Formen reibungslos animiert.
+
+**Wie wende ich Übergänge auf mehrere Folien an?**  
+Gehen Sie jede Folie durch und legen Sie den Übergangstyp mithilfe ähnlicher Codeausschnitte wie oben einzeln fest.
+
+**Kann Aspose.Slides andere Arten von PowerPoint-Dateien verarbeiten?**  
+Ja, es unterstützt verschiedene Formate, darunter PPTX, PDF und Bildexporte.
+
+**Fallen für die Nutzung von Aspose.Slides für .NET Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wie behebe ich Fehler mit Aspose.Slides?**  
+Überprüfen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11) Informationen zu häufigen Problemen und deren Lösungen finden Sie in der Dokumentation.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/slides/net/

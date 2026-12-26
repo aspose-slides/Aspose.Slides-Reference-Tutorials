@@ -172,16 +172,20 @@ Denemeye hazır mısınız? Belgelere göz atın [Aspose Belgeleri](https://refe
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Geliştiricilerin Java'da sunumlar oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphanedir.
-2. **Dizin oluştururken oluşan hataları nasıl çözerim?**
-   - Dönüş değerini kontrol edin `mkdirs()` ve gerektiğinde hata işleme mantığını uygulayın.
-3. **Dikdörtgen dışında başka şekiller de ekleyebilir miyim?**
-   - Evet, Aspose.Slides daireler, çizgiler ve daha fazlası gibi çeşitli şekil tiplerini destekler.
-4. **Aspose.Slides for Java'yı kullanmak için lisans gerekiyor mu?**
-   - Ücretsiz denemeyle başlayabilirsiniz ancak üretimde sınırsız kullanım için lisansa ihtiyacınız var.
-5. **Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve ek yardım için destek forumlarını keşfedin.
+**Java için Aspose.Slides nedir?**  
+Geliştiricilerin Java'da sunumlar oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphanedir.
+
+**Dizin oluştururken oluşan hataları nasıl çözerim?**  
+Dönüş değerini kontrol edin `mkdirs()` ve gerektiğinde hata işleme mantığını uygulayın.
+
+**Dikdörtgen dışında başka şekiller de ekleyebilir miyim?**  
+Evet, Aspose.Slides daireler, çizgiler ve daha fazlası gibi çeşitli şekil tiplerini destekler.
+
+**Aspose.Slides for Java'yı kullanmak için lisans gerekiyor mu?**  
+Ücretsiz denemeyle başlayabilirsiniz ancak üretimde sınırsız kullanım için lisansa ihtiyacınız var.
+
+**Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve ek yardım için destek forumlarını keşfedin.
 
 ## Kaynaklar
 

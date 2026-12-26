@@ -142,20 +142,21 @@ Java için Aspose.Slides ile kesinti belirteci işlemeyi uygulamak, uzun süreli
 Farklı kesinti senaryolarını deneyerek veya bu özelliği daha büyük projelere entegre ederek daha fazlasını keşfedin. Verimliliği en üst düzeye çıkarmak için Java'da çoklu iş parçacığı konusundaki bilginizi genişletmeyi düşünün.
 
 ## SSS Bölümü
-1. **Kesinti Tokenı Nedir?**
-   Kesinti belirteci, görevlerin iptalini yönetmeye yardımcı olur ve uygulamaların devam eden işlemleri zarif bir şekilde duraklatmasını sağlar.
 
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   Lisans satın almadan önce özelliklerini keşfetmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
+**Kesinti Tokenı Nedir?**  
+Kesinti belirteci, görevlerin iptalini yönetmeye yardımcı olur ve uygulamaların devam eden işlemleri zarif bir şekilde duraklatmasını sağlar.
 
-3. **Kesinti yönetimi kaynak yoğun bir işlem midir?**
-   Doğru şekilde uygulandığında verimlidir ve uygulamanıza önemli bir yük getirmez.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Lisans satın almadan önce özelliklerini keşfetmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
 
-4. **Aspose.Slides hakkında daha fazla bilgiyi nerede bulabilirim?**
-   Şuna bir göz atın: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**Kesinti yönetimi kaynak yoğun bir işlem midir?**  
+Doğru şekilde uygulandığında verimlidir ve uygulamanıza önemli bir yük getirmez.
 
-5. **Görevimin kesintiden sonra devam etmesi gerekirse ne olur?**
-   Gerektiğinde kesintiden önceki durumu depolayarak, uygulama mantığınızı devam ettirmeyi ele alacak şekilde tasarlamanız gerekecektir.
+**Aspose.Slides hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Şuna bir göz atın: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**Görevimin kesintiden sonra devam etmesi gerekirse ne olur?**  
+Gerektiğinde kesintiden önceki durumu depolayarak, uygulama mantığınızı devam ettirmeyi ele alacak şekilde tasarlamanız gerekecektir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

@@ -139,16 +139,20 @@ Experiment with different transition types and explore additional features of As
 
 ## FAQ Section
 
-1. **What are some other transitions available?**
-   - You can also use `TransitionType.Wipe`, `TransitionType.Fade`, and more for varied effects.
-2. **How can I manage performance with large files?**
-   - Consider optimizing slide content and processing slides in smaller batches.
-3. **Can Aspose.Slides work with other file formats?**
-   - Yes, it supports various formats like PDF and images, providing versatile options for presentations.
-4. **What if my presentation doesn't save properly?**
-   - Ensure the output directory path is correct and check your project’s permissions.
-5. **How do I obtain a full license for Aspose.Slides?**
-   - Visit [Purchase Aspose](https://purchase.aspose.com/buy) to explore licensing options tailored to your needs.
+**What are some other transitions available?**  
+You can also use `TransitionType.Wipe`, `TransitionType.Fade`, and more for varied effects.
+
+**How can I manage performance with large files?**  
+Consider optimizing slide content and processing slides in smaller batches.
+
+**Can Aspose.Slides work with other file formats?**  
+Yes, it supports various formats like PDF and images, providing versatile options for presentations.
+
+**What if my presentation doesn't save properly?**  
+Ensure the output directory path is correct and check your project’s permissions.
+
+**How do I obtain a full license for Aspose.Slides?**  
+Visit [Purchase Aspose](https://purchase.aspose.com/buy) to explore licensing options tailored to your needs.
 
 ## Resources
 

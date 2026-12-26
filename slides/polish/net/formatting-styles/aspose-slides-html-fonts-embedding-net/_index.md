@@ -137,16 +137,21 @@ Nauczyłeś się, jak dostosowywać nagłówki HTML i osadzać czcionki za pomoc
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czy mogę zastosować to podejście w aplikacji internetowej?** 
-   Tak, możesz zintegrować te techniki z aplikacjami ASP.NET w celu dynamicznej konwersji HTML.
-2. **Co zrobić, jeśli ścieżka do mojego pliku CSS jest nieprawidłowa?**
-   Upewnij się, że ścieżka jest względna w stosunku do katalogu projektu lub podaj ścieżkę bezwzględną.
-3. **Jak postępować z różnymi licencjami czcionek?**
-   Przed osadzeniem czcionki w dokumentach rozpowszechnianych poza Twoją organizacją zapoznaj się z umową licencyjną dotyczącą danej czcionki.
-4. **Czy jest to kompatybilne ze wszystkimi wersjami .NET?**
-   Aspose.Slides dla platformy .NET obsługuje szeroką gamę wersji .NET Framework i Core, należy jednak zawsze sprawdzić macierz zgodności.
-5. **Jakie są alternatywy dla Aspose.Slides w zakresie osadzania czcionek?**
-   Inne biblioteki, np. OpenXML, mogą oferować podobne funkcjonalności, choć wymagają innych podejść do implementacji.
+
+**Czy mogę zastosować to podejście w aplikacji internetowej?**  
+Tak, możesz zintegrować te techniki z aplikacjami ASP.NET w celu dynamicznej konwersji HTML.
+
+**Co zrobić, jeśli ścieżka do mojego pliku CSS jest nieprawidłowa?**  
+Upewnij się, że ścieżka jest względna w stosunku do katalogu projektu lub podaj ścieżkę bezwzględną.
+
+**Jak postępować z różnymi licencjami czcionek?**  
+Przed osadzeniem czcionki w dokumentach rozpowszechnianych poza Twoją organizacją zapoznaj się z umową licencyjną dotyczącą danej czcionki.
+
+**Czy jest to kompatybilne ze wszystkimi wersjami .NET?**  
+Aspose.Slides dla platformy .NET obsługuje szeroką gamę wersji .NET Framework i Core, należy jednak zawsze sprawdzić macierz zgodności.
+
+**Jakie są alternatywy dla Aspose.Slides w zakresie osadzania czcionek?**  
+Inne biblioteki, np. OpenXML, mogą oferować podobne funkcjonalności, choć wymagają innych podejść do implementacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

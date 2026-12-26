@@ -135,16 +135,20 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 用于在 .NET 应用程序中以编程方式管理 PowerPoint 文件的综合库。
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以下载免费试用版来测试其功能，但输出文件上会包含水印。
-3. **如何从演示文稿中删除水印？**
-   - 购买或获取可去除水印的商业用途临时许可证。
-4. **Aspose.Slides 是否与所有版本的 .NET 兼容？**
-   - 是的，它支持各种 .NET 版本；请查看官方文档了解详细信息。
-5. **如果 `DeletePictureCroppedAreas` 返回 null？**
-   - 确保形状有效 `IPictureFrame` 并且有裁剪区域需要删除。
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中以编程方式管理 PowerPoint 文件的综合库。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以下载免费试用版来测试其功能，但输出文件上会包含水印。
+
+**如何从演示文稿中删除水印？**  
+购买或获取可去除水印的商业用途临时许可证。
+
+**Aspose.Slides 是否与所有版本的 .NET 兼容？**  
+是的，它支持各种 .NET 版本；请查看官方文档了解详细信息。
+
+**如果 `DeletePictureCroppedAreas` 返回 null？**  
+确保形状有效 `IPictureFrame` 并且有裁剪区域需要删除。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

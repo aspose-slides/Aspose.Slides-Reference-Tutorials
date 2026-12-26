@@ -144,16 +144,20 @@ As next steps, consider exploring more features of Aspose.Slides or integrating 
 
 ## FAQ Section
 
-1. **Can I access document properties from password-protected files?**
-   - Yes, but you'll need to set the `password` parameter in `LoadOptions`.
-2. **What if Aspose.Slides is not loading my presentation?**
-   - Ensure the file path is correct and check that your Python environment is properly configured.
-3. **How do I install Aspose.Slides if pip fails?**
-   - Verify your internet connection, ensure you have sufficient permissions, or try using a virtual environment.
-4. **Are there limitations with the free trial version of Aspose.Slides?**
-   - The free trial might restrict usage to specific features; consider purchasing a license for full access.
-5. **How can I contribute to the community if I develop new use cases?**
-   - Share your experiences and code snippets on forums like [Aspose's support forum](https://forum.aspose.com/c/slides/11).
+**Can I access document properties from password-protected files?**  
+Yes, but you'll need to set the `password` parameter in `LoadOptions`.
+
+**What if Aspose.Slides is not loading my presentation?**  
+Ensure the file path is correct and check that your Python environment is properly configured.
+
+**How do I install Aspose.Slides if pip fails?**  
+Verify your internet connection, ensure you have sufficient permissions, or try using a virtual environment.
+
+**Are there limitations with the free trial version of Aspose.Slides?**  
+The free trial might restrict usage to specific features; consider purchasing a license for full access.
+
+**How can I contribute to the community if I develop new use cases?**  
+Share your experiences and code snippets on forums like [Aspose's support forum](https://forum.aspose.com/c/slides/11).
 
 ## Resources
 

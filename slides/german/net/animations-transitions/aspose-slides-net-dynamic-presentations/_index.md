@@ -143,16 +143,21 @@ Sie beherrschen nun das Hinzufügen von Folien, das Verwalten von Abschnitten un
 Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in seine [Dokumentation](https://reference.aspose.com/slides/net/). Experimentieren Sie mit verschiedenen Layouts, Medientypen und Übergängen, um Ihre Präsentationsdesigns zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich einer einzelnen Folie mehrere Abschnitte hinzufügen?**
-   Ja, Sie können mehrere Folien mit einem Abschnitt verknüpfen, indem Sie `AddSection`.
-2. **Welche Formate unterstützt Aspose.Slides außer PPTX?**
-   Es unterstützt verschiedene Formate, darunter PPT, ODP und PDF.
-3. **Wie ändere ich das Layout einer vorhandenen Folie?**
-   Sie können Folienlayouts mithilfe der LayoutSlide-Sammlung in Ihrem Präsentationsobjekt ändern.
-4. **Kann ich Aspose.Slides zur Stapelverarbeitung von Präsentationen verwenden?**
-   Absolut, es ist für die effiziente Abwicklung von Massenvorgängen konzipiert.
-5. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   Erwägen Sie die Beantragung einer vorläufigen Lizenz oder die Verlängerung Ihrer bestehenden Lizenz durch [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
+
+**Kann ich einer einzelnen Folie mehrere Abschnitte hinzufügen?**  
+Ja, Sie können mehrere Folien mit einem Abschnitt verknüpfen, indem Sie `AddSection`.
+
+**Welche Formate unterstützt Aspose.Slides außer PPTX?**  
+Es unterstützt verschiedene Formate, darunter PPT, ODP und PDF.
+
+**Wie ändere ich das Layout einer vorhandenen Folie?**  
+Sie können Folienlayouts mithilfe der LayoutSlide-Sammlung in Ihrem Präsentationsobjekt ändern.
+
+**Kann ich Aspose.Slides zur Stapelverarbeitung von Präsentationen verwenden?**  
+Absolut, es ist für die effiziente Abwicklung von Massenvorgängen konzipiert.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Erwägen Sie die Beantragung einer vorläufigen Lizenz oder die Verlängerung Ihrer bestehenden Lizenz durch [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

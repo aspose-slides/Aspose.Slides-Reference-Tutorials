@@ -127,20 +127,21 @@ Az Aspose.Slides további funkcióinak megismeréséhez érdemes lehet további 
 Készen áll dokumentumai biztonságának megkezdésére? Vezessen be digitális aláírásokat még ma, és őrizze meg prezentációi integritását!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   *Aspose.Slides .NET-hez* egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek PowerPoint-bemutatókat.
 
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   Igen, elkezdheti egy ingyenes próbaverzióval, de bizonyos funkciók korlátozottak vagy vízjelezettek lehetnek.
+**Mi az Aspose.Slides .NET-hez?**  
+*Aspose.Slides .NET-hez* egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek PowerPoint-bemutatókat.
 
-3. **Hogyan oldhatom meg a digitális aláírásokkal kapcsolatos problémákat az Aspose.Slides-ben?**
-   Ellenőrizd a PFX fájl elérési útját és jelszavad pontosságát, és győződj meg arról, hogy rendelkezel a fájlok olvasásához és írásához szükséges engedélyekkel.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, de bizonyos funkciók korlátozottak vagy vízjelezettek lehetnek.
 
-4. **Milyen gyakori felhasználási esetek vannak a prezentációk digitális aláírására?**
-   A felhasználási esetek közé tartozik az üzleti dokumentumok, jogi megállapodások, oktatási anyagok és egyebek védelme.
+**Hogyan oldhatom meg a digitális aláírásokkal kapcsolatos problémákat az Aspose.Slides-ben?**  
+Ellenőrizd a PFX fájl elérési útját és jelszavad pontosságát, és győződj meg arról, hogy rendelkezel a fájlok olvasásához és írásához szükséges engedélyekkel.
 
-5. **Integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   Igen, az Aspose.Slides integrálható különféle dokumentumkezelési munkafolyamatokba, így automatizálhatók olyan feladatok, mint az aláírás vagy a fájlok konvertálása.
+**Milyen gyakori felhasználási esetek vannak a prezentációk digitális aláírására?**  
+A felhasználási esetek közé tartozik az üzleti dokumentumok, jogi megállapodások, oktatási anyagok és egyebek védelme.
+
+**Integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Igen, az Aspose.Slides integrálható különféle dokumentumkezelési munkafolyamatokba, így automatizálhatók olyan feladatok, mint az aláírás vagy a fájlok konvertálása.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

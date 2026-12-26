@@ -107,11 +107,21 @@ Deze tutorial laat zien hoe je externe lettertypen laadt met Aspose.Slides voor 
 Ontdek meer functies van Aspose.Slides of integreer andere aangepaste elementen in uw presentaties.
 
 ## FAQ-sectie
-1. **Welke lettertypen worden ondersteund door Aspose.Slides?** TrueType (TTF) en OpenType (OTF).
-2. **Hoe zorg ik ervoor dat een lettertype correct wordt geladen?** Controleer het bestandspad, de compatibiliteit van de indeling en verwerk uitzonderingen.
-3. **Kan ik meerdere lettertypen in één presentatie laden?** Ja, herhaal het laadproces indien nodig.
-4. **Zit er een limiet aan het aantal lettertypen dat Aspose.Slides kan verwerken?** Er is geen vaste limiet, maar houd rekening met de gevolgen voor de prestaties.
-5. **Wat moet ik doen als mijn lettertype niet correct wordt weergegeven?** Controleer op fouten tijdens het laden, controleer het formaat en raadpleeg de documentatie of ondersteuningsforums.
+
+**Welke lettertypen worden ondersteund door Aspose.Slides?**  
+TrueType (TTF) en OpenType (OTF).
+
+**Hoe zorg ik ervoor dat een lettertype correct wordt geladen?**  
+Controleer het bestandspad, de compatibiliteit van de indeling en verwerk uitzonderingen.
+
+**Kan ik meerdere lettertypen in één presentatie laden?**  
+Ja, herhaal het laadproces indien nodig.
+
+**Zit er een limiet aan het aantal lettertypen dat Aspose.Slides kan verwerken?**  
+Er is geen vaste limiet, maar houd rekening met de gevolgen voor de prestaties.
+
+**Wat moet ik doen als mijn lettertype niet correct wordt weergegeven?**  
+Controleer op fouten tijdens het laden, controleer het formaat en raadpleeg de documentatie of ondersteuningsforums.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

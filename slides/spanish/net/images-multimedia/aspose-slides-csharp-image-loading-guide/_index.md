@@ -137,16 +137,20 @@ Esta guía exploró cómo cargar y mostrar imágenes en una presentación usando
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**
-   - Compatible con .NET Framework 4.0 y superior.
-2. **¿Cómo manejo archivos de imágenes grandes en mi presentación?**
-   - Considere cambiar el tamaño de las imágenes antes de cargarlas para optimizar el rendimiento.
-3. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para probar sus funciones.
-4. **¿Qué formatos de archivos admite Aspose.Slides para la carga de imágenes?**
-   - Admite varios formatos como JPEG, PNG, BMP y más.
-5. **¿Cómo puedo solucionar errores al guardar presentaciones?**
-   - Asegúrese de que todas las rutas sean válidas y que los permisos estén configurados correctamente en los directorios.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**  
+Compatible con .NET Framework 4.0 y superior.
+
+**¿Cómo manejo archivos de imágenes grandes en mi presentación?**  
+Considere cambiar el tamaño de las imágenes antes de cargarlas para optimizar el rendimiento.
+
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para probar sus funciones.
+
+**¿Qué formatos de archivos admite Aspose.Slides para la carga de imágenes?**  
+Admite varios formatos como JPEG, PNG, BMP y más.
+
+**¿Cómo puedo solucionar errores al guardar presentaciones?**  
+Asegúrese de que todas las rutas sean válidas y que los permisos estén configurados correctamente en los directorios.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

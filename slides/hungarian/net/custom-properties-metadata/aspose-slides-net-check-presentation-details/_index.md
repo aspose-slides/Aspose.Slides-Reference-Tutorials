@@ -154,20 +154,20 @@ Nyugodtan kísérletezz ezzel a megoldással a projektjeidben, és fedezd fel a 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**  
-   Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre, módosítsanak és kezeljenek programozottan a .NET használatával.
+**Mi az Aspose.Slides .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre, módosítsanak és kezeljenek programozottan a .NET használatával.
 
-2. **Hogyan kezdjem el használni az Aspose.Slides-t?**  
-   Telepítse a csomagot NuGet segítségével, állítsa be a környezetet az ebben az oktatóanyagban leírtak szerint, és fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
+**Hogyan kezdjem el használni az Aspose.Slides-t?**  
+Telepítse a csomagot NuGet segítségével, állítsa be a környezetet az ebben az oktatóanyagban leírtak szerint, és fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 
-3. **Ingyenesen használhatom az Aspose.Slides-t?**  
-   Igen, egy korlátozott funkciókat kínáló próbalicenccel. A teljes funkcionalitás eléréséhez érdemes előfizetést vásárolni vagy ideiglenes licencet beszerezni.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, egy korlátozott funkciókat kínáló próbalicenccel. A teljes funkcionalitás eléréséhez érdemes előfizetést vásárolni vagy ideiglenes licencet beszerezni.
 
-4. **Milyen gyakori hibák fordulnak elő az Aspose.Slides használatakor?**  
-   A fájlelérési útvonalakkal kapcsolatos problémák és a helytelen csomagverziók tipikus problémák. Győződjön meg arról, hogy az elérési utak helyesek, és a csomagok naprakészek.
+**Milyen gyakori hibák fordulnak elő az Aspose.Slides használatakor?**  
+A fájlelérési útvonalakkal kapcsolatos problémák és a helytelen csomagverziók tipikus problémák. Győződjön meg arról, hogy az elérési utak helyesek, és a csomagok naprakészek.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használata közben?**  
-   Bölcsen kezelje az erőforrásokat, használjon aszinkron műveleteket több fájl kezeléséhez, és gondoskodjon arról, hogy a legújabb könyvtárverzióval dolgozzon.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használata közben?**  
+Bölcsen kezelje az erőforrásokat, használjon aszinkron műveleteket több fájl kezeléséhez, és gondoskodjon arról, hogy a legújabb könyvtárverzióval dolgozzon.
 
 ## Erőforrás
 

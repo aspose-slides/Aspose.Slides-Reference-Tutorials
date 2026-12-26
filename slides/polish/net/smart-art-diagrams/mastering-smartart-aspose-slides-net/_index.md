@@ -127,16 +127,21 @@ Eksperymentuj dalej, badając inne typy układów i dostosowując wygląd grafik
 Dlaczego nie spróbować wdrożyć tych technik w swojej następnej prezentacji? Podziel się swoimi wynikami lub wszelkimi napotkanymi wyzwaniami — chętnie Cię wysłuchamy!
 
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy układami BasicBlockList i BasicProcess?**
-   - `BasicBlockList` jest idealny do prostych punktów wypunktowanych, podczas gdy `BasicProcess` nadaje się do procesów krok po kroku.
-2. **Czy mogę zmienić kolory SmartArt za pomocą Aspose.Slides?**
-   - Tak, możesz dostosować kolory za pomocą właściwości obiektu SmartArt.
-3. **Jak zapewnić optymalną wydajność pracy z dużymi prezentacjami?**
-   - Prawidłowo pozbuj się przedmiotów i monitoruj wykorzystanie pamięci, aby zachować wydajność.
-4. **Czy licencja jest wymagana do każdego wykorzystania Aspose.Slides?**
-   - Do użytku komercyjnego, niepróbnego wymagana jest licencja tymczasowa lub pełna.
-5. **Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
+
+**Jaka jest różnica pomiędzy układami BasicBlockList i BasicProcess?**  
+`BasicBlockList` jest idealny do prostych punktów wypunktowanych, podczas gdy `BasicProcess` nadaje się do procesów krok po kroku.
+
+**Czy mogę zmienić kolory SmartArt za pomocą Aspose.Slides?**  
+Tak, możesz dostosować kolory za pomocą właściwości obiektu SmartArt.
+
+**Jak zapewnić optymalną wydajność pracy z dużymi prezentacjami?**  
+Prawidłowo pozbuj się przedmiotów i monitoruj wykorzystanie pamięci, aby zachować wydajność.
+
+**Czy licencja jest wymagana do każdego wykorzystania Aspose.Slides?**  
+Do użytku komercyjnego, niepróbnego wymagana jest licencja tymczasowa lub pełna.
+
+**Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/slides/net/

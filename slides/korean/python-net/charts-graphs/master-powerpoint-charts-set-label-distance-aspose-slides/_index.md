@@ -156,20 +156,20 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python에서 PowerPoint 파일을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
-   
-2. **라이선스 없이 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 무료 체험판이나 임시 라이선스를 구매하는 것을 고려해 보세요.
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python에서 PowerPoint 파일을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
 
-3. **대규모 프레젠테이션을 어떻게 처리하나요?**
-   - 위에 설명한 대로 차트 사용을 최적화하고 메모리 관리 관행을 적용합니다.
-   
-4. **Aspose.Slides로 어떤 유형의 차트를 만들 수 있나요?**
-   - 클러스터형 막대형, 선형형, 원형형 등 다양한 차트를 만들 수 있습니다. `ChartType` 열거.
+**라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 무료 체험판이나 임시 라이선스를 구매하는 것을 고려해 보세요.
 
-5. **Aspose.Slides를 다른 Python 라이브러리와 통합할 수 있나요?**
-   - 네, Pandas와 같은 데이터 처리 라이브러리와 잘 호환되어 동적 차트를 생성할 수 있습니다.
+**대규모 프레젠테이션을 어떻게 처리하나요?**  
+위에 설명한 대로 차트 사용을 최적화하고 메모리 관리 관행을 적용합니다.
+
+**Aspose.Slides로 어떤 유형의 차트를 만들 수 있나요?**  
+클러스터형 막대형, 선형형, 원형형 등 다양한 차트를 만들 수 있습니다. `ChartType` 열거.
+
+**Aspose.Slides를 다른 Python 라이브러리와 통합할 수 있나요?**  
+네, Pandas와 같은 데이터 처리 라이브러리와 잘 호환되어 동적 차트를 생성할 수 있습니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

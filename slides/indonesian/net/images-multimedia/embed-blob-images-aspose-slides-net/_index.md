@@ -155,20 +155,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk merasakan manfa
 
 ## Bagian FAQ
 
-1. **Apa itu gambar gumpalan?**
-   - Blob (objek besar biner) menyimpan data sebagai aliran biner, ideal untuk menangani gambar atau berkas besar dalam aplikasi.
-   
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fungsionalitas dasar.
+**Apa itu gambar gumpalan?**  
+Blob (objek besar biner) menyimpan data sebagai aliran biner, ideal untuk menangani gambar atau berkas besar dalam aplikasi.
 
-3. **Apa keuntungan menggunakan stream di .NET?**
-   - Aliran menyediakan penanganan data yang efisien dan mengurangi penggunaan memori dengan memproses data secara berurutan daripada memuatnya sekaligus.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fungsionalitas dasar.
 
-4. **Bagaimana cara mengatasi masalah jika gambar saya tidak muncul dalam presentasi?**
-   - Verifikasi jalur gambar Anda, pastikan penanganan aliran yang tepat, dan periksa kesalahan apa pun selama `AddImage` proses.
+**Apa keuntungan menggunakan stream di .NET?**  
+Aliran menyediakan penanganan data yang efisien dan mengurangi penggunaan memori dengan memproses data secara berurutan daripada memuatnya sekaligus.
 
-5. **Apakah ada batasan ukuran gambar yang dapat saya gunakan?**
-   - Meskipun Aspose.Slides menangani file besar secara efisien, perhatikan batasan memori sistem dan optimalkan resolusi gambar bila perlu.
+**Bagaimana cara mengatasi masalah jika gambar saya tidak muncul dalam presentasi?**  
+Verifikasi jalur gambar Anda, pastikan penanganan aliran yang tepat, dan periksa kesalahan apa pun selama `AddImage` proses.
+
+**Apakah ada batasan ukuran gambar yang dapat saya gunakan?**  
+Meskipun Aspose.Slides menangani file besar secara efisien, perhatikan batasan memori sistem dan optimalkan resolusi gambar bila perlu.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

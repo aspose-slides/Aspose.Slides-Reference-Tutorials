@@ -156,16 +156,20 @@ Uygulamaya hazır mısınız? Koda dalın ve eylem halinde görün!
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
-2. **Projemde Aspose.Slides'ı nasıl kurarım?**
-   - Yukarıda verilen Maven veya Gradle bağımlılık talimatlarını izleyin.
-3. **Aspose.Slides'ı satın alma yapmadan kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
-4. **Şifre doğrulaması başarısız olursa ne yapmalıyım?**
-   - Yol ve parolanın doğru olduğundan emin olun. Yazım hataları veya yanlış dosya yolları gibi yaygın hataları kontrol edin.
-5. **Aspose.Slides büyük sunumları nasıl yönetir?**
-   - Performans için optimize edilmiştir, ancak işlem sırasında kaynak kullanımını her zaman izler.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
+
+**Projemde Aspose.Slides'ı nasıl kurarım?**  
+Yukarıda verilen Maven veya Gradle bağımlılık talimatlarını izleyin.
+
+**Aspose.Slides'ı satın alma yapmadan kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
+
+**Şifre doğrulaması başarısız olursa ne yapmalıyım?**  
+Yol ve parolanın doğru olduğundan emin olun. Yazım hataları veya yanlış dosya yolları gibi yaygın hataları kontrol edin.
+
+**Aspose.Slides büyük sunumları nasıl yönetir?**  
+Performans için optimize edilmiştir, ancak işlem sırasında kaynak kullanımını her zaman izler.
 
 ## Kaynaklar
 

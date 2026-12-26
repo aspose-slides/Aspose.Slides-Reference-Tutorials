@@ -134,16 +134,20 @@ Versuchen Sie, diesen Ansatz in Ihrem nächsten Projekt umzusetzen und teilen Si
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern beim Laden von Eigenschaften um?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und die Ladeoptionen richtig eingestellt sind.
-2. **Kann ich Aspose.Slides mit anderen .NET-Frameworks verwenden?**
-   - Ja, es unterstützt mehrere .NET Framework-Versionen.
-3. **Ist der Zugriff auf Metadaten ohne Kennwort sicher?**
-   - Bei dieser Methode liegt der Schwerpunkt ausschließlich auf dem Lesen von Eigenschaften, ohne die Dateisicherheit zu beeinträchtigen.
-4. **Welche Leistungsvorteile bietet diese Funktion?**
-   - Es reduziert die Speichernutzung, indem es nur die für Ihre Aufgabe erforderlichen Daten lädt.
-5. **Wie entsorge ich Objekte in Aspose.Slides richtig?**
-   - Verwenden Sie die `Dispose` Methode oder `using` Anweisungen, um Ressourcen effizient freizugeben.
+**Wie gehe ich mit Fehlern beim Laden von Eigenschaften um?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und die Ladeoptionen richtig eingestellt sind.
+
+**Kann ich Aspose.Slides mit anderen .NET-Frameworks verwenden?**  
+Ja, es unterstützt mehrere .NET Framework-Versionen.
+
+**Ist der Zugriff auf Metadaten ohne Kennwort sicher?**  
+Bei dieser Methode liegt der Schwerpunkt ausschließlich auf dem Lesen von Eigenschaften, ohne die Dateisicherheit zu beeinträchtigen.
+
+**Welche Leistungsvorteile bietet diese Funktion?**  
+Es reduziert die Speichernutzung, indem es nur die für Ihre Aufgabe erforderlichen Daten lädt.
+
+**Wie entsorge ich Objekte in Aspose.Slides richtig?**  
+Verwenden Sie die `Dispose` Methode oder `using` Anweisungen, um Ressourcen effizient freizugeben.
 
 ## Ressourcen
 

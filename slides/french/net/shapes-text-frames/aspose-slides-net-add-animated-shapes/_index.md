@@ -204,17 +204,17 @@ Vous devriez maintenant maîtriser les connaissances nécessaires pour créer de
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante pour créer, modifier et gérer des présentations PowerPoint par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante pour créer, modifier et gérer des présentations PowerPoint par programmation dans des applications .NET.
 
-2. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet avec la commande `Install-Package Aspose.Slides`.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet avec la commande `Install-Package Aspose.Slides`.
 
-3. **Puis-je ajouter des animations personnalisées à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez définir et appliquer des chemins d’animation personnalisés aux formes.
+**Puis-je ajouter des animations personnalisées à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez définir et appliquer des chemins d’animation personnalisés aux formes.
 
-4. **Y a-t-il un impact sur les performances lors de l’ajout d’animations ?**
-   - Bien qu'il existe un certain impact, l'optimisation de l'utilisation de la mémoire et la minimisation des animations sur les diapositives contribuent à maintenir une lecture fluide.
+**Y a-t-il un impact sur les performances lors de l’ajout d’animations ?**  
+Bien qu'il existe un certain impact, l'optimisation de l'utilisation de la mémoire et la minimisation des animations sur les diapositives contribuent à maintenir une lecture fluide.
 
-5. **Où puis-je trouver plus de ressources ou d'assistance pour Aspose.Slides ?**
-   - Visitez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour poser des questions et partager des expériences avec d'autres utilisateurs.
+**Où puis-je trouver plus de ressources ou d'assistance pour Aspose.Slides ?**  
+Visitez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour poser des questions et partager des expériences avec d'autres utilisateurs.

@@ -95,16 +95,22 @@ Aspose.Slides ile çalışırken aşağıdaki ipuçlarını göz önünde bulund
 Aspose.Slides for .NET kullanarak bir grafik ekseni başlığının dönüş açısını ayarlayarak sunumlarınızın netliğini ve estetik çekiciliğini önemli ölçüde artırabilirsiniz. Bu özellik, Aspose.Slides ile kullanılabilen güçlü özelleştirme seçeneklerinin yalnızca bir parçasıdır. Daha gelişmiş özellikleri keşfetmek için daha fazlasını keşfedin!
 **Sonraki Adımlar**:Bu çözümü bir sonraki sunum projenizde uygulamayı deneyin ve veri anlatımınızı nasıl geliştirdiğini görün.
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
-2. **Her iki eksen başlığını aynı anda döndürebilir miyim?**
-   - Evet, yatay eksen başlığına da benzer yöntemleri uygulayın.
-3. **Ayarları değiştirdikten sonra grafiğim güncellenmiyorsa ne yapmalıyım?**
-   - Sunumunuzu kaydettiğinizden ve kodunuzda herhangi bir sözdizimi hatası olup olmadığını kontrol ettiğinizden emin olun.
-4. **Bir eksen başlığını ne kadar döndürebileceğim konusunda bir sınır var mı?**
-   - Dönme açısı -180 ile 180 derece arasında değişmektedir.
-5. **Aspose.Slides özelleştirmesi hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve örnekler için.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+
+**Her iki eksen başlığını aynı anda döndürebilir miyim?**  
+Evet, yatay eksen başlığına da benzer yöntemleri uygulayın.
+
+**Ayarları değiştirdikten sonra grafiğim güncellenmiyorsa ne yapmalıyım?**  
+Sunumunuzu kaydettiğinizden ve kodunuzda herhangi bir sözdizimi hatası olup olmadığını kontrol ettiğinizden emin olun.
+
+**Bir eksen başlığını ne kadar döndürebileceğim konusunda bir sınır var mı?**  
+Dönme açısı -180 ile 180 derece arasında değişmektedir.
+
+**Aspose.Slides özelleştirmesi hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve örnekler için.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları .NET Referansı](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [Aspose Sürümleri](https://releases.aspose.com/slides/net/)

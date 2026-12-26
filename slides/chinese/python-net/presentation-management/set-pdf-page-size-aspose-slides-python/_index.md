@@ -141,20 +141,20 @@ presentation.save(output_path, slides.export.SaveFormat.PDF, pdf_options)
 
 ## 常见问题解答部分
 
-1. **如何确保我的内容适合 PDF 页面大小？**
-   - 使用 `slides.SlideSizeScaleType.ENSURE_FIT` 设置幻灯片大小时。
+**如何确保我的内容适合 PDF 页面大小？**  
+使用 `slides.SlideSizeScaleType.ENSURE_FIT` 设置幻灯片大小时。
 
-2. **我可以设置除 A4 或 Letter 之外的自定义页面尺寸吗？**
-   - 是的，Aspose.Slides 允许通过以下方式自定义尺寸 `set_size()` 具有特定的宽度和高度参数。
+**我可以设置除 A4 或 Letter 之外的自定义页面尺寸吗？**  
+是的，Aspose.Slides 允许通过以下方式自定义尺寸 `set_size()` 具有特定的宽度和高度参数。
 
-3. **PDF 导出的足够分辨率是多少？**
-   - 为获得高质量输出，建议使用 600 DPI（每英寸点数）的分辨率。
+**PDF 导出的足够分辨率是多少？**  
+为获得高质量输出，建议使用 600 DPI（每英寸点数）的分辨率。
 
-4. **如何高效地处理大型演示文稿？**
-   - 考虑在导出之前分解大文件或优化图像分辨率。
+**如何高效地处理大型演示文稿？**  
+考虑在导出之前分解大文件或优化图像分辨率。
 
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源和支持？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 和 [支持论坛](https://forum。aspose.com/c/slides/11).
+**在哪里可以找到有关 Aspose.Slides 的更多资源和支持？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 和 [支持论坛](https://forum。aspose.com/c/slides/11).
 
 ## 资源
 

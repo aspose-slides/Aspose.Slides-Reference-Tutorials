@@ -145,16 +145,21 @@ You've now mastered how to change text on a SmartArt node using Aspose.Slides fo
 Next steps? Explore other features of Aspose.Slides or consider integrating this functionality into your existing applications.
 
 ## FAQ Section
-1. **Can I change text in multiple SmartArt nodes at once?**
-   - Yes, iterate over `smart.Nodes` to modify each node as needed.
-2. **What are the supported SmartArt layouts?**
-   - Aspose.Slides supports a variety of SmartArt layouts like BasicCycle, List, and more.
-3. **How do I handle errors when modifying nodes?**
-   - Implement try-catch blocks around your code to gracefully handle exceptions.
-4. **Can I use this feature with PowerPoint versions other than the latest one?**
-   - Yes, Aspose.Slides is compatible with various PowerPoint file formats.
-5. **What if my presentation has multiple slides?**
-   - Access each slide using `presentation.Slides[index]` to modify SmartArt nodes accordingly.
+
+**Can I change text in multiple SmartArt nodes at once?**  
+Yes, iterate over `smart.Nodes` to modify each node as needed.
+
+**What are the supported SmartArt layouts?**  
+Aspose.Slides supports a variety of SmartArt layouts like BasicCycle, List, and more.
+
+**How do I handle errors when modifying nodes?**  
+Implement try-catch blocks around your code to gracefully handle exceptions.
+
+**Can I use this feature with PowerPoint versions other than the latest one?**  
+Yes, Aspose.Slides is compatible with various PowerPoint file formats.
+
+**What if my presentation has multiple slides?**  
+Access each slide using `presentation.Slides[index]` to modify SmartArt nodes accordingly.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

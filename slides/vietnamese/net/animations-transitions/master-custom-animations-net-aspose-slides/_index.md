@@ -151,16 +151,21 @@ Việc tuân thủ các hướng dẫn này sẽ đảm bảo ứng dụng của
 Trong hướng dẫn này, bạn đã học cách triển khai nhiều hiệu ứng hoạt hình tùy chỉnh khác nhau trong các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Bằng cách thành thạo các kỹ thuật này, bạn có thể tạo ra các bài thuyết trình hấp dẫn và chuyên nghiệp hơn, thu hút khán giả trong nhiều bối cảnh khác nhau. Để khám phá thêm về các khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu sâu hơn về tài liệu toàn diện của nó và thử nghiệm các tính năng bổ sung ngoài hoạt hình.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng trình quản lý gói bạn chọn để thêm Aspose.Slides vào dự án của bạn (ví dụ: `.NET CLI`, `Package Manager Console`).
-2. **Tôi có thể sử dụng những hiệu ứng hoạt hình này trong bài thuyết trình trực tiếp không?**
-   - Có, các hình ảnh động được tạo bằng Aspose.Slides sẽ hoạt động như mong đợi trong các bài thuyết trình trực tiếp.
-3. **Thực hành tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Slides là gì?**
-   - Loại bỏ các đối tượng trình bày ngay lập tức và tránh giữ lại các đối tượng không cần thiết để quản lý tài nguyên hiệu quả.
-4. **Làm thế nào để thay đổi hiệu ứng hoạt hình một cách linh hoạt dựa trên tương tác của người dùng?**
-   - Sử dụng trình xử lý sự kiện trong ứng dụng .NET của bạn để sửa đổi hoạt ảnh dựa trên các kích hoạt hoặc đầu vào cụ thể.
-5. **Có giới hạn số lượng hình ảnh động mà tôi có thể áp dụng cho một slide không?**
-   - Mặc dù Aspose.Slides hỗ trợ nhiều hình ảnh động, hiệu suất có thể bị ảnh hưởng nếu sử dụng quá mức; sự cân bằng là chìa khóa để có kết quả tối ưu.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng trình quản lý gói bạn chọn để thêm Aspose.Slides vào dự án của bạn (ví dụ: `.NET CLI`, `Package Manager Console`).
+
+**Tôi có thể sử dụng những hiệu ứng hoạt hình này trong bài thuyết trình trực tiếp không?**  
+Có, các hình ảnh động được tạo bằng Aspose.Slides sẽ hoạt động như mong đợi trong các bài thuyết trình trực tiếp.
+
+**Thực hành tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Slides là gì?**  
+Loại bỏ các đối tượng trình bày ngay lập tức và tránh giữ lại các đối tượng không cần thiết để quản lý tài nguyên hiệu quả.
+
+**Làm thế nào để thay đổi hiệu ứng hoạt hình một cách linh hoạt dựa trên tương tác của người dùng?**  
+Sử dụng trình xử lý sự kiện trong ứng dụng .NET của bạn để sửa đổi hoạt ảnh dựa trên các kích hoạt hoặc đầu vào cụ thể.
+
+**Có giới hạn số lượng hình ảnh động mà tôi có thể áp dụng cho một slide không?**  
+Mặc dù Aspose.Slides hỗ trợ nhiều hình ảnh động, hiệu suất có thể bị ảnh hưởng nếu sử dụng quá mức; sự cân bằng là chìa khóa để có kết quả tối ưu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

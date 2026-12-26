@@ -127,20 +127,21 @@ pres.Save(Path.Combine(outPath, "SomePresentationSigned.pptx"), SaveFormat.Pptx)
 Bạn đã sẵn sàng bắt đầu bảo mật tài liệu của mình chưa? Hãy triển khai chữ ký số ngay hôm nay và duy trì tính toàn vẹn của bài thuyết trình!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   *Aspose.Slides cho .NET* là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng một số tính năng có thể bị hạn chế hoặc có hình mờ.
+**Aspose.Slides dành cho .NET là gì?**  
+*Aspose.Slides cho .NET* là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-3. **Làm thế nào để khắc phục sự cố liên quan đến chữ ký số trong Aspose.Slides?**
-   Kiểm tra đường dẫn tệp PFX và độ chính xác của mật khẩu và đảm bảo rằng bạn đã cấp đủ quyền cần thiết để đọc và ghi tệp.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng một số tính năng có thể bị hạn chế hoặc có hình mờ.
 
-4. **Một số trường hợp sử dụng phổ biến cho việc ký số vào bài thuyết trình là gì?**
-   Các trường hợp sử dụng bao gồm bảo mật tài liệu kinh doanh, thỏa thuận pháp lý, tài liệu giáo dục, v.v.
+**Làm thế nào để khắc phục sự cố liên quan đến chữ ký số trong Aspose.Slides?**  
+Kiểm tra đường dẫn tệp PFX và độ chính xác của mật khẩu và đảm bảo rằng bạn đã cấp đủ quyền cần thiết để đọc và ghi tệp.
 
-5. **Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**
-   Có, Aspose.Slides có thể được tích hợp vào nhiều quy trình quản lý tài liệu khác nhau để tự động hóa các tác vụ như ký hoặc chuyển đổi tệp.
+**Một số trường hợp sử dụng phổ biến cho việc ký số vào bài thuyết trình là gì?**  
+Các trường hợp sử dụng bao gồm bảo mật tài liệu kinh doanh, thỏa thuận pháp lý, tài liệu giáo dục, v.v.
+
+**Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**  
+Có, Aspose.Slides có thể được tích hợp vào nhiều quy trình quản lý tài liệu khác nhau để tự động hóa các tác vụ như ký hoặc chuyển đổi tệp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

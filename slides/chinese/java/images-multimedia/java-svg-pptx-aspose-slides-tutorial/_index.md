@@ -152,16 +152,21 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 **后续步骤：** 尝试不同的 SVG 设计，探索幻灯片过渡，或深入了解 Aspose 的 API 文档以了解高级技术。
 
 ## 常见问题解答部分
-1. **如何处理大型 SVG 文件？**
-   - 通过在嵌入之前删除不必要的元数据来优化 SVG 内容。
-2. **我可以在一张幻灯片中添加多个 SVG 图像吗？**
-   - 是的，创建单独的 `ISvgImage` 对象和用途 `addPictureFrame` 每一个。
-3. **如果我的演示文稿无法正确保存怎么办？**
-   - 确保您具有正确的文件路径和权限，并检查保存过程中是否存在异常。
-4. **PPTX 文件中的 SVG 有什么限制吗？**
-   - 虽然 Aspose.Slides 支持许多 SVG 功能，但一些复杂的动画可能无法按预期呈现。
-5. **我如何获得完整功能的许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或申请临时许可证来测试全部功能。
+
+**如何处理大型 SVG 文件？**  
+通过在嵌入之前删除不必要的元数据来优化 SVG 内容。
+
+**我可以在一张幻灯片中添加多个 SVG 图像吗？**  
+是的，创建单独的 `ISvgImage` 对象和用途 `addPictureFrame` 每一个。
+
+**如果我的演示文稿无法正确保存怎么办？**  
+确保您具有正确的文件路径和权限，并检查保存过程中是否存在异常。
+
+**PPTX 文件中的 SVG 有什么限制吗？**  
+虽然 Aspose.Slides 支持许多 SVG 功能，但一些复杂的动画可能无法按预期呈现。
+
+**我如何获得完整功能的许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或申请临时许可证来测试全部功能。
 
 ## 资源
 - 文档： [Aspose.Slides Java API参考](https://reference.aspose.com/slides/java/)

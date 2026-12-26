@@ -154,16 +154,21 @@ Készen állsz a kezdésre? Alkalmazd ezeket a változtatásokat a következő p
 ## GYIK szekció
 
 ### Gyakori kérdések:
-1. **Mi a 'keep_text_flat' tulajdonság?**
-   - Azt határozza meg, hogy a szöveg formázását meg kell-e őrizni, vagy az egyszerűbb megjelenítés érdekében össze kell-e lapítani.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
-3. **Használhatom ezt a funkciót diák kötegelt feldolgozása közben?**
-   - Igen, ciklusos struktúrával automatizálhatja a módosításokat több prezentációban is.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**
-   - A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek és a teljes körű kereskedelmi licencek.
-5. **Hogyan oldhatom meg a szövegkeretek módosításakor felmerülő problémákat?**
-   - Ellenőrizd a fájlelérési utakat, gondoskodj az objektumok megfelelő inicializálásáról, és ellenőrizd az alakzatok meglétét a diákon.
+
+**Mi a 'keep_text_flat' tulajdonság?**  
+Azt határozza meg, hogy a szöveg formázását meg kell-e őrizni, vagy az egyszerűbb megjelenítés érdekében össze kell-e lapítani.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+
+**Használhatom ezt a funkciót diák kötegelt feldolgozása közben?**  
+Igen, ciklusos struktúrával automatizálhatja a módosításokat több prezentációban is.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**  
+A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek és a teljes körű kereskedelmi licencek.
+
+**Hogyan oldhatom meg a szövegkeretek módosításakor felmerülő problémákat?**  
+Ellenőrizd a fájlelérési utakat, gondoskodj az objektumok megfelelő inicializálásáról, és ellenőrizd az alakzatok meglétét a diákon.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

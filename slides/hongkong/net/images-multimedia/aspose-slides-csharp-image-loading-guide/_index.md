@@ -137,16 +137,20 @@ pres.Save(Path.Combine(outputDir, "AddStretchOffsetForImageFill_out.pptx"), Save
 
 ## 常見問題部分
 
-1. **使用 Aspose.Slides 的系統需求是什麼？**
-   - 相容.NET Framework 4.0以上版本。
-2. **如何處理簡報中的大型影像檔案？**
-   - 考慮在加載圖像之前調整其大小以優化性能。
-3. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用一下，測試其功能。
-4. **Aspose.Slides 支援哪些檔案格式的圖片載入？**
-   - 支援各種格式，如 JPEG、PNG、BMP 等。
-5. **如何解決儲存簡報時出現的錯誤？**
-   - 確保所有路徑有效且目錄的權限設定正確。
+**使用 Aspose.Slides 的系統需求是什麼？**  
+相容.NET Framework 4.0以上版本。
+
+**如何處理簡報中的大型影像檔案？**  
+考慮在加載圖像之前調整其大小以優化性能。
+
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用一下，測試其功能。
+
+**Aspose.Slides 支援哪些檔案格式的圖片載入？**  
+支援各種格式，如 JPEG、PNG、BMP 等。
+
+**如何解決儲存簡報時出現的錯誤？**  
+確保所有路徑有效且目錄的權限設定正確。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

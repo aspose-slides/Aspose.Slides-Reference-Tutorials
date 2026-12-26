@@ -146,20 +146,21 @@ Selamat! Anda telah mempelajari cara menerapkan efek bevel pada bentuk di PowerP
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Cobalah menerapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides Python digunakan?**
-   - Ini adalah pustaka yang dirancang untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram, yang memungkinkan Anda mengotomatiskan pembuatan slide dan meningkatkan efek visual.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan manajer paket pip: `pip install aspose.slides`.
+**Untuk apa Aspose.Slides Python digunakan?**  
+Ini adalah pustaka yang dirancang untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram, yang memungkinkan Anda mengotomatiskan pembuatan slide dan meningkatkan efek visual.
 
-3. **Bisakah saya menerapkan efek 3D lainnya menggunakan Aspose.Slides?**
-   - Ya, selain efek bevel, Anda dapat menjelajahi berbagai format 3D dan preset untuk menyesuaikan slide Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan manajer paket pip: `pip install aspose.slides`.
 
-4. **Apakah diperlukan lisensi agar Aspose.Slides berfungsi secara penuh?**
-   - Meskipun Anda dapat menggunakan perpustakaan dalam mode uji coba dengan batasan, memperoleh lisensi memungkinkan Anda untuk membuka potensi penuhnya.
+**Bisakah saya menerapkan efek 3D lainnya menggunakan Aspose.Slides?**  
+Ya, selain efek bevel, Anda dapat menjelajahi berbagai format 3D dan preset untuk menyesuaikan slide Anda.
 
-5. **Bagaimana cara memecahkan masalah dengan rendering bentuk?**
-   - Pastikan semua pustaka terpasang dengan benar dan lingkungan Python Anda telah diatur dengan benar. Periksa kesalahan ketik atau kesalahan sintaksis dalam kode Anda.
+**Apakah diperlukan lisensi agar Aspose.Slides berfungsi secara penuh?**  
+Meskipun Anda dapat menggunakan perpustakaan dalam mode uji coba dengan batasan, memperoleh lisensi memungkinkan Anda untuk membuka potensi penuhnya.
+
+**Bagaimana cara memecahkan masalah dengan rendering bentuk?**  
+Pastikan semua pustaka terpasang dengan benar dan lingkungan Python Anda telah diatur dengan benar. Periksa kesalahan ketik atau kesalahan sintaksis dalam kode Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

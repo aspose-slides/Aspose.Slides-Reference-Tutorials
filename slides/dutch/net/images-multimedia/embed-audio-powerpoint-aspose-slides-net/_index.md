@@ -147,20 +147,21 @@ Je hebt nu geleerd hoe je een ingesloten audioframe aan een PowerPoint-dia kunt 
 Om je vaardigheden verder te ontwikkelen, kun je experimenteren met andere multimedia-elementen of de presentatiegeneratie in je projecten automatiseren. Duik dieper in de documentatie van Aspose voor meer geavanceerde functionaliteiten.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik een van de eerder beschreven pakketbeheeropdrachten om het aan uw project toe te voegen.
 
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Voor volledige functionaliteit wordt een gratis proefversie of tijdelijke licentie aanbevolen.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik een van de eerder beschreven pakketbeheeropdrachten om het aan uw project toe te voegen.
 
-3. **Welke audioformaten worden ondersteund door Aspose.Slides?**
-   - Veelvoorkomende formaten zoals MP3 en WAV worden doorgaans ondersteund. Raadpleeg de documentatie voor meer informatie.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Voor volledige functionaliteit wordt een gratis proefversie of tijdelijke licentie aanbevolen.
 
-4. **Hoe los ik problemen op met het afspelen van audio in dia's?**
-   - Zorg ervoor dat de bestandspaden correct zijn, controleer de volume-instellingen en controleer de compatibiliteit van de media met PowerPoint-versies.
+**Welke audioformaten worden ondersteund door Aspose.Slides?**  
+Veelvoorkomende formaten zoals MP3 en WAV worden doorgaans ondersteund. Raadpleeg de documentatie voor meer informatie.
 
-5. **Is het mogelijk om het maken van presentaties te automatiseren met Aspose.Slides?**
-   - Absoluut! Aspose.Slides ondersteunt uitgebreide automatisering via de API, ideaal voor batchverwerking of dynamische contentgeneratie.
+**Hoe los ik problemen op met het afspelen van audio in dia's?**  
+Zorg ervoor dat de bestandspaden correct zijn, controleer de volume-instellingen en controleer de compatibiliteit van de media met PowerPoint-versies.
+
+**Is het mogelijk om het maken van presentaties te automatiseren met Aspose.Slides?**  
+Absoluut! Aspose.Slides ondersteunt uitgebreide automatisering via de API, ideaal voor batchverwerking of dynamische contentgeneratie.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

@@ -143,20 +143,20 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat PDF f�
 
 ## GYIK szekció
 
-1. **Milyen előnyei vannak a PDF/A-2a megfelelőség használatának?**
-   - Biztosítja a hosszú távú archiválást és hozzáférhetőséget.
+**Milyen előnyei vannak a PDF/A-2a megfelelőség használatának?**  
+Biztosítja a hosszú távú archiválást és hozzáférhetőséget.
 
-2. **Átalakíthatok multimédiás elemeket tartalmazó prezentációkat PDF-be?**
-   - Igen, de győződjön meg arról, hogy a kiválasztott PDF-megfelelőségi szint minden elemet támogat.
+**Átalakíthatok multimédiás elemeket tartalmazó prezentációkat PDF-be?**  
+Igen, de győződjön meg arról, hogy a kiválasztott PDF-megfelelőségi szint minden elemet támogat.
 
-3. **Hogyan kezelhetek hatékonyan nagy fájlokat Java-ban az Aspose.Slides segítségével?**
-   - Optimalizálja a memóriahasználatot, és fontolja meg a streamek használatát az adatok kezeléséhez.
+**Hogyan kezelhetek hatékonyan nagy fájlokat Java-ban az Aspose.Slides segítségével?**  
+Optimalizálja a memóriahasználatot, és fontolja meg a streamek használatát az adatok kezeléséhez.
 
-4. **Mi van, ha az alkalmazásom összeomlik a konvertálás során?**
-   - Ellenőrizd a környezeted beállításait, győződj meg róla, hogy kompatibilis függvénytár-verziókat használsz, és kezeld megfelelően az erőforrásokat.
+**Mi van, ha az alkalmazásom összeomlik a konvertálás során?**  
+Ellenőrizd a környezeted beállításait, győződj meg róla, hogy kompatibilis függvénytár-verziókat használsz, és kezeld megfelelően az erőforrásokat.
 
-5. **Hol találok további példákat az Aspose.Slides Java használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Slides Java használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 

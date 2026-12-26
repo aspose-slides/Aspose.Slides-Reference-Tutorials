@@ -152,16 +152,21 @@ Genom att följa den här guiden har du lärt dig hur du sömlöst integrerar SV
 **Nästa steg:** Experimentera med olika SVG-designer, utforska bildövergångar eller fördjupa dig i Asposes API-dokumentation för avancerade tekniker.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora SVG-filer?**
-   - Optimera SVG-innehållet genom att ta bort onödiga metadata innan inbäddning.
-2. **Kan jag lägga till flera SVG-bilder på en enda bild?**
-   - Ja, skapa separat `ISvgImage` föremål och användning `addPictureFrame` för var och en.
-3. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att du har rätt sökväg och behörigheter för filen och kontrollera om det finns undantag under sparprocessen.
-4. **Finns det några begränsningar för SVG i PPTX-filer?**
-   - Även om Aspose.Slides stöder många SVG-funktioner, kan det hända att vissa komplexa animationer inte renderas som förväntat.
-5. **Hur kan jag få en licens för full funktionalitet?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begära en tillfällig licens för att testa alla funktioner.
+
+**Hur hanterar jag stora SVG-filer?**  
+Optimera SVG-innehållet genom att ta bort onödiga metadata innan inbäddning.
+
+**Kan jag lägga till flera SVG-bilder på en enda bild?**  
+Ja, skapa separat `ISvgImage` föremål och användning `addPictureFrame` för var och en.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att du har rätt sökväg och behörigheter för filen och kontrollera om det finns undantag under sparprocessen.
+
+**Finns det några begränsningar för SVG i PPTX-filer?**  
+Även om Aspose.Slides stöder många SVG-funktioner, kan det hända att vissa komplexa animationer inte renderas som förväntat.
+
+**Hur kan jag få en licens för full funktionalitet?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begära en tillfällig licens för att testa alla funktioner.
 
 ## Resurser
 - Dokumentation: [Aspose.Slides Java API-referens](https://reference.aspose.com/slides/java/)

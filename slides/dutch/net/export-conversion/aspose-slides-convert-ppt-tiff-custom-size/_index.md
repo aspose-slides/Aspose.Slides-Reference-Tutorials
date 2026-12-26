@@ -149,20 +149,20 @@ Klaar om er dieper in te duiken? Implementeer deze technieken in je volgende pro
 
 ## FAQ-sectie
 
-1. **Wat is het standaardcompressietype voor TIFF-conversie?**
-   - De standaardinstelling is LZW (Lempel-Ziv-Welch), waarbij kwaliteit en bestandsgrootte in balans zijn.
+**Wat is het standaardcompressietype voor TIFF-conversie?**  
+De standaardinstelling is LZW (Lempel-Ziv-Welch), waarbij kwaliteit en bestandsgrootte in balans zijn.
 
-2. **Kan ik de DPI-instellingen zelfstandig aanpassen?**
-   - Ja, `DpiX` En `DpiY` Hiermee kunt u de horizontale en verticale DPI afzonderlijk instellen.
+**Kan ik de DPI-instellingen zelfstandig aanpassen?**  
+Ja, `DpiX` En `DpiY` Hiermee kunt u de horizontale en verticale DPI afzonderlijk instellen.
 
-3. **Hoe kan ik dia-notities in de TIFF-uitvoer opnemen?**
-   - Gebruik `NotesCommentsLayoutingOptions` om notities onderaan elke dia te plaatsen.
+**Hoe kan ik dia-notities in de TIFF-uitvoer opnemen?**  
+Gebruik `NotesCommentsLayoutingOptions` om notities onderaan elke dia te plaatsen.
 
-4. **Wat moet ik doen als mijn TIFF-uitvoerbestanden te groot zijn?**
-   - Overweeg de resolutie (DPI) te verlagen of de compressie-instellingen aan te passen.
+**Wat moet ik doen als mijn TIFF-uitvoerbestanden te groot zijn?**  
+Overweeg de resolutie (DPI) te verlagen of de compressie-instellingen aan te passen.
 
-5. **Is Aspose.Slides voor .NET gratis te gebruiken?**
-   - Voor proefdoeleinden is een tijdelijke licentie beschikbaar. Voor uitgebreid gebruik kunt u een volledige licentie kopen.
+**Is Aspose.Slides voor .NET gratis te gebruiken?**  
+Voor proefdoeleinden is een tijdelijke licentie beschikbaar. Voor uitgebreid gebruik kunt u een volledige licentie kopen.
 
 ## Bronnen
 

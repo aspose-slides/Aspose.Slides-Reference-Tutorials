@@ -136,25 +136,20 @@ Artık Aspose.Slides .NET kullanarak PowerPoint sunumlarını Markdown'a nasıl 
 
 ## SSS Bölümü
 
-1. **Resimsiz sunumları dönüştürebilir miyim?**
-   
-   Evet, ayarlayın `ExportType` ve dönüştürme sırasında görüntüleri farklı şekilde hariç tutmak veya işlemek için görüntüyle ilgili seçenekler.
+**Resimsiz sunumları dönüştürebilir miyim?**  
+Evet, ayarlayın `ExportType` ve dönüştürme sırasında görüntüleri farklı şekilde hariç tutmak veya işlemek için görüntüyle ilgili seçenekler.
 
-2. **Aspose.Slides for .NET hangi formatları destekliyor?**
-   
-   PowerPoint dosyalarının yanı sıra PDF, SVG ve daha birçok farklı formatı destekler.
+**Aspose.Slides for .NET hangi formatları destekliyor?**  
+PowerPoint dosyalarının yanı sıra PDF, SVG ve daha birçok farklı formatı destekler.
 
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   
-   Slaytları parçalar halinde işlemeyi veya daha önce tartışıldığı gibi bellek kullanımını optimize etmeyi düşünün.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları parçalar halinde işlemeyi veya daha önce tartışıldığı gibi bellek kullanımını optimize etmeyi düşünün.
 
-4. **Dönüştürülebilecek slayt sayısında bir sınırlama var mı?**
-   
-   Aspose.Slides kapsamlı dosyaları iyi yönetir, ancak performans sisteminizin kaynaklarına bağlıdır.
+**Dönüştürülebilecek slayt sayısında bir sınırlama var mı?**  
+Aspose.Slides kapsamlı dosyaları iyi yönetir, ancak performans sisteminizin kaynaklarına bağlıdır.
 
-5. **Bu dönüşüm animasyonları ve geçişleri koruyabilir mi?**
-   
-   Markdown formatı animasyonları desteklemez, bu yüzden bunlar genellikle atlanır veya açıklayıcı metne dönüştürülür.
+**Bu dönüşüm animasyonları ve geçişleri koruyabilir mi?**  
+Markdown formatı animasyonları desteklemez, bu yüzden bunlar genellikle atlanır veya açıklayıcı metne dönüştürülür.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

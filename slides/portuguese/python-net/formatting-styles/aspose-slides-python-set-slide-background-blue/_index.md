@@ -136,20 +136,20 @@ Nós encorajamos você a tentar implementar essas soluções em seus projetos!
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint programaticamente.
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint programaticamente.
 
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicionar a biblioteca ao seu projeto.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicionar a biblioteca ao seu projeto.
 
-3. **Posso definir fundos que não sejam de cores sólidas?**
-   - Sim, você pode usar gradientes ou imagens ajustando o tipo de preenchimento e as propriedades.
+**Posso definir fundos que não sejam de cores sólidas?**  
+Sim, você pode usar gradientes ou imagens ajustando o tipo de preenchimento e as propriedades.
 
-4. **Como obtenho uma licença para o Aspose.Slides?**
-   - Solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para fins de avaliação.
+**Como obtenho uma licença para o Aspose.Slides?**  
+Solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para fins de avaliação.
 
-5. **Quais são alguns problemas comuns ao usar o Aspose.Slides?**
-   - Problemas comuns incluem configurações de caminho incorretas ou dependências ausentes, que podem ser resolvidos verificando a configuração do seu ambiente e garantindo que todos os módulos necessários estejam instalados.
+**Quais são alguns problemas comuns ao usar o Aspose.Slides?**  
+Problemas comuns incluem configurações de caminho incorretas ou dependências ausentes, que podem ser resolvidos verificando a configuração do seu ambiente e garantindo que todos os módulos necessários estejam instalados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

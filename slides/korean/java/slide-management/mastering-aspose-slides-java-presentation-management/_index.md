@@ -206,5 +206,5 @@ Aspose.Slides Java의 실제 사용 사례는 다음과 같습니다.
 
 ## FAQ 섹션
 
-1. **질문: Aspose.Slides를 사용할 때 예외를 어떻게 처리하나요?**
-   - 답변: try-catch-finally 블록을 사용하여 예외를 관리하고 리소스가 올바르게 처리되도록 합니다.
+**Aspose.Slides를 사용할 때 예외를 어떻게 처리하나요?**  
+try-catch-finally 블록을 사용하여 예외를 관리하고 리소스가 올바르게 처리되도록 합니다.

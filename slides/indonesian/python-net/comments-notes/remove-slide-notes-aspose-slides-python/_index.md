@@ -114,16 +114,20 @@ Sebagai langkah selanjutnya, jelajahi lebih banyak fitur Aspose.Slides atau inte
 
 ## Bagian FAQ
 
-1. **Bisakah saya menghapus catatan dari beberapa slide sekaligus?**
-   - Ya, ulangi semua slide dan terapkan `remove_notes_slide` untuk masing-masing.
-2. **Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**
-   - Optimalkan penggunaan memori dan bagi tugas menjadi bagian-bagian yang lebih kecil.
-3. **Apakah ada cara untuk mengotomatiskan penghapusan catatan di beberapa presentasi?**
-   - Otomatisasi dengan skrip Python yang memproses direktori file dalam mode batch.
-4. **Apa saja praktik terbaik untuk mengelola lisensi Aspose.Slides?**
-   - Perbarui atau perbarui lisensi Anda secara berkala jika menggunakan versi berbayar.
-5. **Bisakah saya mengembalikan perubahan setelah menghapus catatan?**
-   - Simpan salinan asli sebelum modifikasi, karena perubahan bersifat permanen setelah disimpan.
+**Bisakah saya menghapus catatan dari beberapa slide sekaligus?**  
+Ya, ulangi semua slide dan terapkan `remove_notes_slide` untuk masing-masing.
+
+**Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**  
+Optimalkan penggunaan memori dan bagi tugas menjadi bagian-bagian yang lebih kecil.
+
+**Apakah ada cara untuk mengotomatiskan penghapusan catatan di beberapa presentasi?**  
+Otomatisasi dengan skrip Python yang memproses direktori file dalam mode batch.
+
+**Apa saja praktik terbaik untuk mengelola lisensi Aspose.Slides?**  
+Perbarui atau perbarui lisensi Anda secara berkala jika menggunakan versi berbayar.
+
+**Bisakah saya mengembalikan perubahan setelah menghapus catatan?**  
+Simpan salinan asli sebelum modifikasi, karena perubahan bersifat permanen setelah disimpan.
 
 ## Sumber daya
 

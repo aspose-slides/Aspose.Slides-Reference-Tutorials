@@ -178,20 +178,20 @@ Versuchen Sie, das Gelernte in einem realen Projekt anzuwenden oder erstellen Si
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides`.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides`.
 
-2. **Kann ich Formen bearbeiten, ohne ihre ursprünglichen Pfade zu ändern?**
-   - Ja, Sie können neue Pfade überlagern und gleichzeitig die ursprünglichen Pfade beibehalten.
+**Kann ich Formen bearbeiten, ohne ihre ursprünglichen Pfade zu ändern?**  
+Ja, Sie können neue Pfade überlagern und gleichzeitig die ursprünglichen Pfade beibehalten.
 
-3. **Welche Probleme treten häufig beim Bearbeiten der Formgeometrie auf?**
-   - Stellen Sie sicher, dass die Pfade richtig formatiert und mit den Folienabmessungen kompatibel sind.
+**Welche Probleme treten häufig beim Bearbeiten der Formgeometrie auf?**  
+Stellen Sie sicher, dass die Pfade richtig formatiert und mit den Folienabmessungen kompatibel sind.
 
-4. **Wie gehe ich mit mehreren Folien um?**
-   - Durchschleifen `pres.slides` um Änderungen auf alle Folien anzuwenden.
+**Wie gehe ich mit mehreren Folien um?**  
+Durchschleifen `pres.slides` um Änderungen auf alle Folien anzuwenden.
 
-5. **Kann ich ShapeUtil für Grafiken verwenden, die keinen Text enthalten?**
-   - Auf jeden Fall! Erstellen Sie mit ähnlichen Techniken benutzerdefinierte Formen oder Diagramme.
+**Kann ich ShapeUtil für Grafiken verwenden, die keinen Text enthalten?**  
+Auf jeden Fall! Erstellen Sie mit ähnlichen Techniken benutzerdefinierte Formen oder Diagramme.
 
 ## Ressourcen
 

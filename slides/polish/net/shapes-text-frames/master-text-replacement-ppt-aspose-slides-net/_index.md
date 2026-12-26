@@ -148,16 +148,20 @@ Następnym krokiem może być eksperymentowanie z bardziej zaawansowanymi funkcj
 
 ## Sekcja FAQ
 
-1. **Czy mogę tego używać do plików PDF?**
-   - Tak, Aspose.Slides obsługuje różne formaty, w tym PDF-y. Zapoznaj się z dokumentacją, aby poznać konkretne metody.
-2. **Jak sprawnie obsługiwać wielokrotne zastępowania tekstu?**
-   - Wykorzystaj przetwarzanie wsadowe i zoptymalizuj kryteria wyszukiwania.
-3. **Co zrobić, jeśli moje prezentacje są bardzo duże?**
-   - Warto rozważyć podzielenie ich na mniejsze części lub zoptymalizowanie wykorzystania pamięci, tak jak omówiono w rozważaniach dotyczących wydajności.
-4. **Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Slides?**
-   - Zawsze sprawdzaj najnowszą dokumentację, aby mieć pewność, że jest zgodna z Twoją wersją.
-5. **Jak rozwiązywać problemy z oddzwanianiem?**
-   - Zapewnienie właściwej realizacji `IFindResultCallback` i sprawdź, czy kryteria wyszukiwania odpowiadają poszukiwanemu tekstowi.
+**Czy mogę tego używać do plików PDF?**  
+Tak, Aspose.Slides obsługuje różne formaty, w tym PDF-y. Zapoznaj się z dokumentacją, aby poznać konkretne metody.
+
+**Jak sprawnie obsługiwać wielokrotne zastępowania tekstu?**  
+Wykorzystaj przetwarzanie wsadowe i zoptymalizuj kryteria wyszukiwania.
+
+**Co zrobić, jeśli moje prezentacje są bardzo duże?**  
+Warto rozważyć podzielenie ich na mniejsze części lub zoptymalizowanie wykorzystania pamięci, tak jak omówiono w rozważaniach dotyczących wydajności.
+
+**Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Slides?**  
+Zawsze sprawdzaj najnowszą dokumentację, aby mieć pewność, że jest zgodna z Twoją wersją.
+
+**Jak rozwiązywać problemy z oddzwanianiem?**  
+Zapewnienie właściwej realizacji `IFindResultCallback` i sprawdź, czy kryteria wyszukiwania odpowiadają poszukiwanemu tekstowi.
 
 ## Zasoby
 

@@ -120,16 +120,20 @@ Następne kroki mogą obejmować eksplorację innych funkcji Aspose.Slides lub i
 
 ## Sekcja FAQ
 
-1. **Czym jest obiekt OLE?**
-   - Obiekt OLE (Object Linking and Embedding) umożliwia osadzanie zawartości z innych aplikacji w slajdach programu PowerPoint.
-2. **Czy mogę wyodrębnić wiele obiektów OLE jednocześnie?**
-   - Tak, można iterować po kształtach na slajdzie w celu uzyskania dostępu do danych i wyodrębnienia ich z każdej ramki obiektu OLE.
-3. **Jakie typy plików można wyodrębnić?**
-   - Każdy plik osadzony jako obiekt OLE, np. arkusze kalkulacyjne programu Excel lub pliki PDF.
-4. **Jak rozwiązywać problemy z ekstrakcją?**
-   - Sprawdź, czy kształt jest rzeczywiście obiektem OleObjectFrame i upewnij się, że ścieżki plików są poprawne.
-5. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do dalszego lub komercyjnego użytkowania potrzebna jest licencja.
+**Czym jest obiekt OLE?**  
+Obiekt OLE (Object Linking and Embedding) umożliwia osadzanie zawartości z innych aplikacji w slajdach programu PowerPoint.
+
+**Czy mogę wyodrębnić wiele obiektów OLE jednocześnie?**  
+Tak, można iterować po kształtach na slajdzie w celu uzyskania dostępu do danych i wyodrębnienia ich z każdej ramki obiektu OLE.
+
+**Jakie typy plików można wyodrębnić?**  
+Każdy plik osadzony jako obiekt OLE, np. arkusze kalkulacyjne programu Excel lub pliki PDF.
+
+**Jak rozwiązywać problemy z ekstrakcją?**  
+Sprawdź, czy kształt jest rzeczywiście obiektem OleObjectFrame i upewnij się, że ścieżki plików są poprawne.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do dalszego lub komercyjnego użytkowania potrzebna jest licencja.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -169,20 +169,20 @@ Install-Package Aspose.Slides
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**  
-   一个强大的库，使开发人员能够在 .NET 应用程序中以编程方式操作 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for .NET？**  
+一个强大的库，使开发人员能够在 .NET 应用程序中以编程方式操作 PowerPoint 演示文稿。
 
-2. **我可以使用此方法添加其他图表类型吗？**  
-   是的！更换 `ChartType.ClusteredColumn` 与任何其他受支持的图表类型 `Pie`， `Bar`， ETC。
+**我可以使用此方法添加其他图表类型吗？**  
+是的！更换 `ChartType.ClusteredColumn` 与任何其他受支持的图表类型 `Pie`， `Bar`， ETC。
 
-3. **是否可以仅验证图表布局的特定部分？**  
-   这 `ValidateChartLayout()` 方法检查整个图表布局的一致性，但可以通过访问单个属性来实现自定义验证。
+**是否可以仅验证图表布局的特定部分？**  
+这 `ValidateChartLayout()` 方法检查整个图表布局的一致性，但可以通过访问单个属性来实现自定义验证。
 
-4. **保存演示文稿时如何处理异常？**  
-   在保存操作中使用 try-catch 块来优雅地处理任何潜在的文件访问或格式问题。
+**保存演示文稿时如何处理异常？**  
+在保存操作中使用 try-catch 块来优雅地处理任何潜在的文件访问或格式问题。
 
-5. **在哪里可以找到更多示例和文档？**  
-   访问 [Aspose.Slides文档](https://reference.aspose.com/slides/net/) 提供全面的指南、API 参考和代码示例。
+**在哪里可以找到更多示例和文档？**  
+访问 [Aspose.Slides文档](https://reference.aspose.com/slides/net/) 提供全面的指南、API 参考和代码示例。
 
 ## 资源
 

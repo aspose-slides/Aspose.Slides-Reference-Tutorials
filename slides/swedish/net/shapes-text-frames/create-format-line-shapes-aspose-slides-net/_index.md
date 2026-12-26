@@ -160,9 +160,12 @@ Genom att följa den här guiden har du lärt dig hur du skapar och formaterar l
 Nästa steg kan vara att utforska andra formtyper eller integrera presentationsgenerering i dina befintliga applikationer. Försök att implementera dessa tekniker i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   Aspose.Slides för .NET är ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
-2. **Hur installerar jag Aspose.Slides för .NET?**
-   Installera det via NuGet, pakethanterarkonsolen eller .NET CLI enligt beskrivningen i installationsavsnittet.
-3. **Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-   Ja, Aspose erbjuder liknande bibliotek för Java, C++ och mer.
+
+**Vad är Aspose.Slides för .NET?**  
+Aspose.Slides för .NET är ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Installera det via NuGet, pakethanterarkonsolen eller .NET CLI enligt beskrivningen i installationsavsnittet.
+
+**Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+Ja, Aspose erbjuder liknande bibliotek för Java, C++ och mer.

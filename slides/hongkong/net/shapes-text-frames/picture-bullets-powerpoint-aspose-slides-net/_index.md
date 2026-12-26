@@ -151,16 +151,21 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 **後續步驟**：嘗試將這些技術整合到實際專案中，或探索動畫和幻燈片過渡等其他自訂功能。
 
 ## 常見問題部分
-1. **如何更改項目符號圖像的大小？**
-   - 調整 `paragraph.ParagraphFormat.Bullet.Height` 財產。
-2. **我可以在一個簡報中添加多張圖片作為項目符號嗎？**
-   - 是的，根據需要加載不同的圖像並將它們分配到段落。
-3. **Aspose.Slides 支援哪些檔案格式？**
-   - 除了 PPTX 和 PPT，它還支援 PDF、SVG 等。
-4. **項目符號的圖像尺寸有限制嗎？**
-   - 沒有具體限制，但較大的影像可能會影響效能。
-5. **我可以使用 Aspose.Slides 自動建立投影片嗎？**
-   - 絕對地！您可以以程式設計方式編寫整個簡報的腳本。
+
+**如何更改項目符號圖像的大小？**  
+調整 `paragraph.ParagraphFormat.Bullet.Height` 財產。
+
+**我可以在一個簡報中添加多張圖片作為項目符號嗎？**  
+是的，根據需要加載不同的圖像並將它們分配到段落。
+
+**Aspose.Slides 支援哪些檔案格式？**  
+除了 PPTX 和 PPT，它還支援 PDF、SVG 等。
+
+**項目符號的圖像尺寸有限制嗎？**  
+沒有具體限制，但較大的影像可能會影響效能。
+
+**我可以使用 Aspose.Slides 自動建立投影片嗎？**  
+絕對地！您可以以程式設計方式編寫整個簡報的腳本。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

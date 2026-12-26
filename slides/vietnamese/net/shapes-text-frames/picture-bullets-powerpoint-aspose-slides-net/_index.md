@@ -151,16 +151,21 @@ Bạn đã học cách cải thiện bài thuyết trình PowerPoint bằng Aspo
 **Các bước tiếp theo**:Hãy thử tích hợp các kỹ thuật này vào một dự án thực tế hoặc khám phá các tùy chỉnh bổ sung như hoạt ảnh và chuyển tiếp trang chiếu.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi kích thước hình ảnh dấu đầu dòng?**
-   - Điều chỉnh `paragraph.ParagraphFormat.Bullet.Height` tài sản.
-2. **Tôi có thể thêm nhiều hình ảnh cho mục đầu dòng trong một bài thuyết trình không?**
-   - Có, hãy tải nhiều hình ảnh khác nhau và gán chúng vào các đoạn văn khi cần.
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Bên cạnh PPTX và PPT, nó còn hỗ trợ PDF, SVG và nhiều định dạng khác.
-4. **Có giới hạn về kích thước hình ảnh cho dấu đầu dòng không?**
-   - Không có giới hạn cụ thể, nhưng hình ảnh lớn hơn có thể ảnh hưởng đến hiệu suất.
-5. **Tôi có thể tự động tạo slide bằng Aspose.Slides không?**
-   - Hoàn toàn có thể! Bạn có thể lập trình toàn bộ bài thuyết trình theo kịch bản.
+
+**Làm thế nào để thay đổi kích thước hình ảnh dấu đầu dòng?**  
+Điều chỉnh `paragraph.ParagraphFormat.Bullet.Height` tài sản.
+
+**Tôi có thể thêm nhiều hình ảnh cho mục đầu dòng trong một bài thuyết trình không?**  
+Có, hãy tải nhiều hình ảnh khác nhau và gán chúng vào các đoạn văn khi cần.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Bên cạnh PPTX và PPT, nó còn hỗ trợ PDF, SVG và nhiều định dạng khác.
+
+**Có giới hạn về kích thước hình ảnh cho dấu đầu dòng không?**  
+Không có giới hạn cụ thể, nhưng hình ảnh lớn hơn có thể ảnh hưởng đến hiệu suất.
+
+**Tôi có thể tự động tạo slide bằng Aspose.Slides không?**  
+Hoàn toàn có thể! Bạn có thể lập trình toàn bộ bài thuyết trình theo kịch bản.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

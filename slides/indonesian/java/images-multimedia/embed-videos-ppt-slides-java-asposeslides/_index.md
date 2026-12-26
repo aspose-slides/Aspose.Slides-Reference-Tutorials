@@ -139,16 +139,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat direktori jika
 Jelajahi lebih banyak fitur Aspose.Slides dengan mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/)Bereksperimenlah dengan berbagai elemen multimedia untuk lebih menyempurnakan presentasi Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?** 
-   Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam aplikasi Java.
-2. **Bagaimana cara menangani berkas video besar saat menyematkannya ke dalam slide?**
-   Optimalkan ukuran berkas video dan gunakan format yang efisien untuk memastikan kinerja yang lancar.
-3. **Dapatkah saya menyesuaikan pengaturan pemutaran video yang tertanam?**
-   Ya, Aspose.Slides memungkinkan Anda mengatur berbagai opsi pemutaran seperti putar otomatis dan kontrol volume.
-4. **Bagaimana jika pembuatan direktori saya gagal karena masalah izin?**
-   Pastikan aplikasi Anda memiliki izin yang diperlukan atau tangani pengecualian dengan tepat dalam kode Anda.
-5. **Apakah ada cara untuk melihat perubahan sebelum menyimpan presentasi?**
-   Gunakan kemampuan rendering Aspose.Slides untuk melihat pratinjau slide dalam lingkungan Java Anda.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam aplikasi Java.
+
+**Bagaimana cara menangani berkas video besar saat menyematkannya ke dalam slide?**  
+Optimalkan ukuran berkas video dan gunakan format yang efisien untuk memastikan kinerja yang lancar.
+
+**Dapatkah saya menyesuaikan pengaturan pemutaran video yang tertanam?**  
+Ya, Aspose.Slides memungkinkan Anda mengatur berbagai opsi pemutaran seperti putar otomatis dan kontrol volume.
+
+**Bagaimana jika pembuatan direktori saya gagal karena masalah izin?**  
+Pastikan aplikasi Anda memiliki izin yang diperlukan atau tangani pengecualian dengan tepat dalam kode Anda.
+
+**Apakah ada cara untuk melihat perubahan sebelum menyimpan presentasi?**  
+Gunakan kemampuan rendering Aspose.Slides untuk melihat pratinjau slide dalam lingkungan Java Anda.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

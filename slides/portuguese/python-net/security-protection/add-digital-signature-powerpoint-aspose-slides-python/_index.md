@@ -150,16 +150,20 @@ Pronto para experimentar? Mergulhe de cabeça e comece a proteger suas apresenta
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma assinatura digital no PowerPoint?**
-   - Uma assinatura digital autentica a identidade do remetente e garante que o documento não foi alterado.
-2. **Como obtenho um certificado digital para assinatura?**
-   - Compre de uma autoridade certificadora confiável ou solicite uma à sua organização, se disponível.
-3. **Posso usar esse método com apresentações existentes?**
-   - Sim, você pode carregar uma apresentação existente e adicionar uma assinatura a ela, conforme demonstrado.
-4. **É possível remover uma assinatura digital depois de adicionada?**
-   - Assinaturas digitais normalmente não são removidas, mas podem ser verificadas ou atualizadas com novas.
-5. **Como o Aspose.Slides lida com apresentações grandes?**
-   - Ele gerencia recursos de forma eficiente; no entanto, para arquivos muito grandes, considere otimizar seu fluxo de trabalho, conforme mencionado na seção de desempenho.
+**O que é uma assinatura digital no PowerPoint?**  
+Uma assinatura digital autentica a identidade do remetente e garante que o documento não foi alterado.
+
+**Como obtenho um certificado digital para assinatura?**  
+Compre de uma autoridade certificadora confiável ou solicite uma à sua organização, se disponível.
+
+**Posso usar esse método com apresentações existentes?**  
+Sim, você pode carregar uma apresentação existente e adicionar uma assinatura a ela, conforme demonstrado.
+
+**É possível remover uma assinatura digital depois de adicionada?**  
+Assinaturas digitais normalmente não são removidas, mas podem ser verificadas ou atualizadas com novas.
+
+**Como o Aspose.Slides lida com apresentações grandes?**  
+Ele gerencia recursos de forma eficiente; no entanto, para arquivos muito grandes, considere otimizar seu fluxo de trabalho, conforme mencionado na seção de desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

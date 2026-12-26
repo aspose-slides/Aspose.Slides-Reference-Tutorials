@@ -151,25 +151,20 @@ En este tutorial, aprendiste a usar Aspose.Slides para Java para configurar un i
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar el idioma del texto predeterminado para una parte específica?**
+**¿Cómo puedo cambiar el idioma del texto predeterminado para una parte específica?**  
+Puede anular la configuración de idioma predeterminada para partes individuales usando `setLanguageId()` en un `PortionFormat`.
 
-   Puede anular la configuración de idioma predeterminada para partes individuales usando `setLanguageId()` en un `PortionFormat`.
+**¿Puedo configurar varios idiomas en una presentación?**  
+Sí, puede especificar diferentes ID de idioma para distintas partes del texto según sea necesario.
 
-2. **¿Puedo configurar varios idiomas en una presentación?**
+**¿Qué sucede si no se establece ningún idioma de texto predeterminado?**  
+Si no se especifica, la biblioteca puede asumir la configuración regional del sistema predeterminada o dejar el idioma sin especificar.
 
-   Sí, puede especificar diferentes ID de idioma para distintas partes del texto según sea necesario.
+**¿Existe un límite en la cantidad de diapositivas que puedo crear con Aspose.Slides Java?**  
+La restricción principal es la memoria y la potencia de procesamiento de su sistema; Aspose.Slides en sí no impone límites estrictos.
 
-3. **¿Qué sucede si no se establece ningún idioma de texto predeterminado?**
-
-   Si no se especifica, la biblioteca puede asumir la configuración regional del sistema predeterminada o dejar el idioma sin especificar.
-
-4. **¿Existe un límite en la cantidad de diapositivas que puedo crear con Aspose.Slides Java?**
-
-   La restricción principal es la memoria y la potencia de procesamiento de su sistema; Aspose.Slides en sí no impone límites estrictos.
-
-5. **¿Cómo manejo los problemas de licencia durante el desarrollo?**
-
-   Utilice una licencia temporal para pruebas extendidas sin limitaciones de evaluación o explore la prueba gratuita para familiarizarse con las características de la API.
+**¿Cómo manejo los problemas de licencia durante el desarrollo?**  
+Utilice una licencia temporal para pruebas extendidas sin limitaciones de evaluación o explore la prueba gratuita para familiarizarse con las características de la API.
 
 ## Recursos
 

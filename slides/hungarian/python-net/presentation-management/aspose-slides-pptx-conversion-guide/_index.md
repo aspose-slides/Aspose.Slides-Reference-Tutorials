@@ -176,20 +176,20 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet kipró
 
 ## GYIK szekció
 
-1. **Mit jelent a PDF/A megfelelőség?**
-   - PDF/A a hordozható dokumentumformátum (PDF) ISO szabványú változata, amely kifejezetten a digitális megőrzésre specializálódott.
+**Mit jelent a PDF/A megfelelőség?**  
+PDF/A a hordozható dokumentumformátum (PDF) ISO szabványú változata, amely kifejezetten a digitális megőrzésre specializálódott.
 
-2. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, az Aspose kínál könyvtárakat .NET-hez, Java-hoz és egyebekhez. Nézd meg a [dokumentáció](https://reference.aspose.com/slides/python-net/) a részletekért.
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose kínál könyvtárakat .NET-hez, Java-hoz és egyebekhez. Nézd meg a [dokumentáció](https://reference.aspose.com/slides/python-net/) a részletekért.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használja a kötegelt feldolgozást és optimalizálja az exportálási beállításokat a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használja a kötegelt feldolgozást és optimalizálja az exportálási beállításokat a memóriahasználat hatékony kezelése érdekében.
 
-4. **Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides?**
-   - Python környezetet igényel (3.6-os vagy újabb verzió), és pip-en keresztül telepíthető.
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides?**  
+Python környezetet igényel (3.6-os vagy újabb verzió), és pip-en keresztül telepíthető.
 
-5. **Integrálhatom az Aspose.Slides-t felhőszolgáltatásokkal?**
-   - Igen, az Aspose API-kat biztosít, amelyek megkönnyítik a különböző felhőplatformokkal való integrációt.
+**Integrálhatom az Aspose.Slides-t felhőszolgáltatásokkal?**  
+Igen, az Aspose API-kat biztosít, amelyek megkönnyítik a különböző felhőplatformokkal való integrációt.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

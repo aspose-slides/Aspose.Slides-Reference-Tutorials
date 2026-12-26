@@ -119,20 +119,20 @@ Posiadasz teraz umiejętności obsługi ochrony przed zapisem w plikach PowerPoi
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli po usunięciu plik programu PowerPoint nadal będzie widoczny jako chroniony przed zapisem?**
-   - Upewnij się, że masz ważną licencję i że nie zastosowano żadnych dodatkowych poziomów ochrony.
-   
-2. **Czy mogę używać Aspose.Slides dla Pythona na wielu platformach?**
-   - Tak, jest kompatybilny z systemami Windows, macOS i Linux.
+**Co zrobić, jeśli po usunięciu plik programu PowerPoint nadal będzie widoczny jako chroniony przed zapisem?**  
+Upewnij się, że masz ważną licencję i że nie zastosowano żadnych dodatkowych poziomów ochrony.
 
-3. **Jak radzić sobie z dużymi prezentacjami bez problemów z wydajnością?**
-   - Zoptymalizuj swój kod i rozważ podzielenie zadań na mniejsze operacje.
+**Czy mogę używać Aspose.Slides dla Pythona na wielu platformach?**  
+Tak, jest kompatybilny z systemami Windows, macOS i Linux.
 
-4. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Slides w języku Python?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe przewodniki i przykłady.
+**Jak radzić sobie z dużymi prezentacjami bez problemów z wydajnością?**  
+Zoptymalizuj swój kod i rozważ podzielenie zadań na mniejsze operacje.
 
-5. **Co zrobić, jeśli podczas instalacji wystąpi błąd?**
-   - Sprawdź zgodność wersji języka Python i upewnij się, że wszystkie zależności są poprawnie zainstalowane.
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Slides w języku Python?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe przewodniki i przykłady.
+
+**Co zrobić, jeśli podczas instalacji wystąpi błąd?**  
+Sprawdź zgodność wersji języka Python i upewnij się, że wszystkie zależności są poprawnie zainstalowane.
 
 ## Zasoby
 

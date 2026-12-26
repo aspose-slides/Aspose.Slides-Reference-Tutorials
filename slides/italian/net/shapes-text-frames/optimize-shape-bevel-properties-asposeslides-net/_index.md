@@ -125,16 +125,20 @@ Esplora le funzionalità aggiuntive di Aspose.Slides per personalizzare ulterior
 
 ## Sezione FAQ
 
-1. **Cos'è l'effetto smussatura in PowerPoint?**
-   - Una smussatura aggiunge profondità, facendo apparire le forme tridimensionali.
-2. **Posso applicare queste tecniche a tutti i tipi di diapositiva?**
-   - Sì, se la forma supporta le funzionalità di formattazione 3D.
-3. **Aspose.Slides è gratuito?**
-   - Puoi iniziare con una prova gratuita o una licenza temporanea di valutazione.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Elaborare solo gli elementi necessari e gestire in modo efficace l'utilizzo della memoria.
-5. **Dove posso trovare altre risorse su Aspose.Slides?**
-   - Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/slides/net/).
+**Cos'è l'effetto smussatura in PowerPoint?**  
+Una smussatura aggiunge profondità, facendo apparire le forme tridimensionali.
+
+**Posso applicare queste tecniche a tutti i tipi di diapositiva?**  
+Sì, se la forma supporta le funzionalità di formattazione 3D.
+
+**Aspose.Slides è gratuito?**  
+Puoi iniziare con una prova gratuita o una licenza temporanea di valutazione.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Elaborare solo gli elementi necessari e gestire in modo efficace l'utilizzo della memoria.
+
+**Dove posso trovare altre risorse su Aspose.Slides?**  
+Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com/slides/net/).
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose Slides .NET](https://reference.aspose.com/slides/net/)

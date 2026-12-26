@@ -184,20 +184,20 @@ Spróbuj zastosować te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip, aby zainstalować go za pomocą `pip install aspose.slides`.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip, aby zainstalować go za pomocą `pip install aspose.slides`.
 
-2. **Czy mogę używać słupków błędów na innych typach wykresów niż wykresy bąbelkowe?**
-   - Tak, możesz stosować słupki błędów do różnych typów wykresów obsługiwanych przez Aspose.Slides.
+**Czy mogę używać słupków błędów na innych typach wykresów niż wykresy bąbelkowe?**  
+Tak, możesz stosować słupki błędów do różnych typów wykresów obsługiwanych przez Aspose.Slides.
 
-3. **Jaka jest różnica między błędami stałymi i procentowymi?**
-   - Stałe wartości zapewniają stały margines błędu, natomiast procenty skalują się w zależności od punktów danych.
+**Jaka jest różnica między błędami stałymi i procentowymi?**  
+Stałe wartości zapewniają stały margines błędu, natomiast procenty skalują się w zależności od punktów danych.
 
-4. **Czy istnieje limit liczby słupków błędów, które mogę dodać na serię?**
-   - Zasadniczo dla każdej serii można skonfigurować paski błędów zarówno na osi X, jak i na osi Y.
+**Czy istnieje limit liczby słupków błędów, które mogę dodać na serię?**  
+Zasadniczo dla każdej serii można skonfigurować paski błędów zarówno na osi X, jak i na osi Y.
 
-5. **Jak poradzić sobie z błędami podczas zapisywania prezentacji?**
-   - Upewnij się, że katalog wyjściowy istnieje i sprawdź uprawnienia do pliku, aby uniknąć typowych problemów z zapisywaniem.
+**Jak poradzić sobie z błędami podczas zapisywania prezentacji?**  
+Upewnij się, że katalog wyjściowy istnieje i sprawdź uprawnienia do pliku, aby uniknąć typowych problemów z zapisywaniem.
 
 ## Zasoby
 

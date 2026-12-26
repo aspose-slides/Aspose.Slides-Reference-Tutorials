@@ -127,20 +127,20 @@
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 在你的终端中。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 在你的终端中。
 
-2. **我可以将免费试用版用于商业用途吗？**
-   - 免费试用适合评估，但需要生产环境的许可证。
+**我可以将免费试用版用于商业用途吗？**  
+免费试用适合评估，但需要生产环境的许可证。
 
-3. **支持哪些图表类型？**
-   - Aspose.Slides 支持各种图表类型，包括簇柱形图、条形图、折线图和饼图。
+**支持哪些图表类型？**  
+Aspose.Slides 支持各种图表类型，包括簇柱形图、条形图、折线图和饼图。
 
-4. **如何自定义图表的外观？**
-   - 使用类似以下的属性 `chart.chart_title.text_frame.text` 修改标题或 `chart.series[i].format.fill.fore_color` 颜色。
+**如何自定义图表的外观？**  
+使用类似以下的属性 `chart.chart_title.text_frame.text` 修改标题或 `chart.series[i].format.fill.fore_color` 颜色。
 
-5. **在哪里可以找到更多文档？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和 API 参考。
+**在哪里可以找到更多文档？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 

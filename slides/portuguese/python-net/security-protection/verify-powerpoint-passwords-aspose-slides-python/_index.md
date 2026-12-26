@@ -123,16 +123,21 @@ Considere explorar mais recursos oferecidos pelo Aspose.Slides, como edição de
 Pronto para experimentar? Implemente esta solução no seu próximo projeto e veja como ela pode otimizar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **E se o arquivo de apresentação não for encontrado?**
-   - Certifique-se de que o caminho esteja correto e verifique se há erros de digitação ou problemas de permissão que possam impedir o acesso ao arquivo.
-2. **Posso usar o Aspose.Slides com outras bibliotecas Python?**
-   - Sim! Você pode integrar o Aspose.Slides com diversas bibliotecas Python, como Pandas para manipulação de dados ou Flask para aplicativos web.
-3. **Como lidar com arquivos grandes do PowerPoint de forma eficiente?**
-   - Otimize o uso da memória liberando recursos prontamente e considere processar arquivos em pedaços menores, se aplicável.
-4. **É possível automatizar alterações de senha usando o Aspose.Slides?**
-   - Sim, você pode usar métodos adicionais fornecidos pela biblioteca para alterar senhas programadamente após verificá-las.
-5. **Quais são alguns erros comuns na configuração do Aspose.Slides Python?**
-   - Problemas comuns incluem dependências ausentes ou caminhos de instalação incorretos. Certifique-se de seguir todas as etapas do guia de configuração corretamente.
+
+**E se o arquivo de apresentação não for encontrado?**  
+Certifique-se de que o caminho esteja correto e verifique se há erros de digitação ou problemas de permissão que possam impedir o acesso ao arquivo.
+
+**Posso usar o Aspose.Slides com outras bibliotecas Python?**  
+Sim! Você pode integrar o Aspose.Slides com diversas bibliotecas Python, como Pandas para manipulação de dados ou Flask para aplicativos web.
+
+**Como lidar com arquivos grandes do PowerPoint de forma eficiente?**  
+Otimize o uso da memória liberando recursos prontamente e considere processar arquivos em pedaços menores, se aplicável.
+
+**É possível automatizar alterações de senha usando o Aspose.Slides?**  
+Sim, você pode usar métodos adicionais fornecidos pela biblioteca para alterar senhas programadamente após verificá-las.
+
+**Quais são alguns erros comuns na configuração do Aspose.Slides Python?**  
+Problemas comuns incluem dependências ausentes ou caminhos de instalação incorretos. Certifique-se de seguir todas as etapas do guia de configuração corretamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

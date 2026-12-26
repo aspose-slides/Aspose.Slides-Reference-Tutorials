@@ -126,20 +126,20 @@ Envisagez d’explorer d’autres fonctionnalités offertes par Aspose.Slides po
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` depuis la ligne de commande.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` depuis la ligne de commande.
 
-2. **Qu'est-ce qu'un modèle regex ?**
-   - Un modèle regex est utilisé pour faire correspondre des combinaisons de caractères dans des chaînes, permettant la manipulation et la recherche de texte.
+**Qu'est-ce qu'un modèle regex ?**  
+Un modèle regex est utilisé pour faire correspondre des combinaisons de caractères dans des chaînes, permettant la manipulation et la recherche de texte.
 
-3. **Puis-je mettre en évidence plusieurs formes ou diapositives à la fois ?**
-   - Oui, parcourez toutes les formes ou diapositives et appliquez la mise en évidence selon vos besoins.
+**Puis-je mettre en évidence plusieurs formes ou diapositives à la fois ?**  
+Oui, parcourez toutes les formes ou diapositives et appliquez la mise en évidence selon vos besoins.
 
-4. **Comment gérer les erreurs lors de l’enregistrement d’une présentation ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et que les répertoires existent avant d'enregistrer pour éviter les problèmes d'autorisation.
+**Comment gérer les erreurs lors de l’enregistrement d’une présentation ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et que les répertoires existent avant d'enregistrer pour éviter les problèmes d'autorisation.
 
-5. **Que faire si mon modèle regex ne met rien en évidence ?**
-   - Vérifiez l'exactitude de la syntaxe de votre expression régulière et assurez-vous qu'elle correspond aux mots de votre contenu textuel.
+**Que faire si mon modèle regex ne met rien en évidence ?**  
+Vérifiez l'exactitude de la syntaxe de votre expression régulière et assurez-vous qu'elle correspond aux mots de votre contenu textuel.
 
 ## Ressources
 

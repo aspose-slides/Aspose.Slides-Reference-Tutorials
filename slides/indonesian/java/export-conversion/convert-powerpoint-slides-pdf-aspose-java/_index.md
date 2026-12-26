@@ -109,16 +109,21 @@ Anda telah berhasil mempelajari cara mengonversi slide tertentu dari file PowerP
 Untuk terus meningkatkan keterampilan Anda, jelajahi fitur Aspose.Slides lainnya dan integrasikan ke dalam proyek Anda untuk solusi manajemen dokumen yang lebih tangguh.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur lisensi untuk Aspose.Slides?**
-   - Ikuti langkah-langkah yang disediakan pada "Akuisisi Lisensi" untuk menerapkan berkas lisensi di proyek Anda.
-2. **Bisakah saya mengonversi slide selain 1 dan 3?**
-   - Ya, tentukan indeks slide apa pun yang Anda perlukan dalam `slidesToConvert` susunan.
-3. **Bagaimana jika presentasi saya sangat besar?**
-   - Pertimbangkan untuk mengoptimalkan penggunaan memori seperti yang diuraikan dalam bagian "Pertimbangan Kinerja".
-4. **Apakah mungkin untuk mengubah slide dari beberapa presentasi menjadi satu PDF?**
-   - Meskipun tutorial ini berfokus pada satu file, Anda dapat menggabungkan hasil menggunakan kode Java tambahan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan untuk Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan berpartisipasi dalam forum komunitas untuk bantuan lebih lanjut.
+
+**Bagaimana cara mengatur lisensi untuk Aspose.Slides?**  
+Ikuti langkah-langkah yang disediakan pada "Akuisisi Lisensi" untuk menerapkan berkas lisensi di proyek Anda.
+
+**Bisakah saya mengonversi slide selain 1 dan 3?**  
+Ya, tentukan indeks slide apa pun yang Anda perlukan dalam `slidesToConvert` susunan.
+
+**Bagaimana jika presentasi saya sangat besar?**  
+Pertimbangkan untuk mengoptimalkan penggunaan memori seperti yang diuraikan dalam bagian "Pertimbangan Kinerja".
+
+**Apakah mungkin untuk mengubah slide dari beberapa presentasi menjadi satu PDF?**  
+Meskipun tutorial ini berfokus pada satu file, Anda dapat menggabungkan hasil menggunakan kode Java tambahan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan untuk Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan berpartisipasi dalam forum komunitas untuk bantuan lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).

@@ -182,7 +182,9 @@ De volgende stappen zijn het experimenteren met verschillende sjablonen en datas
 **Oproep tot actie**: Probeer deze oplossing in uw project te implementeren en zie hoe de productiviteit en nauwkeurigheid hiermee worden verbeterd!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars programmatisch met PowerPoint-presentaties kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
-2. **Hoe verkrijg ik een licentie voor Aspose.Slides?**
-   - Bezoek [aankoop aspose.com](https://purchase.aspose.com/buy) voor meer informatie over het aanschaffen of aanvragen van een proeflicentie.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch met PowerPoint-presentaties kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+
+**Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+Bezoek [aankoop aspose.com](https://purchase.aspose.com/buy) voor meer informatie over het aanschaffen of aanvragen van een proeflicentie.

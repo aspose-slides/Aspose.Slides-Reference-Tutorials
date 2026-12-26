@@ -150,16 +150,21 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 準備好進行下一步了嗎？深入了解我們的文件並嘗試其他功能，探索 Aspose.Slides 的更多功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 用於管理 PowerPoint 簡報的強大的 .NET 程式庫。
-2. **我如何處理廣泛使用的授權？**
-   - 考慮購買許可證或取得臨時許可證以獲得完整功能存取權。
-3. **我可以一次轉換多張投影片嗎？**
-   - 是的，修改循環以包含簡報中的其他投影片。
-4. **如果我的 PDF 輸出缺少註解怎麼辦？**
-   - 確保 `NotesPositions.BottomFull` 設定在 `PdfOptions`。
-5. **如何將 Aspose.Slides 與其他應用程式整合？**
-   - 使用 Aspose 提供的 API 和 SDK 實現無縫整合。
+
+**什麼是 Aspose.Slides？**  
+用於管理 PowerPoint 簡報的強大的 .NET 程式庫。
+
+**我如何處理廣泛使用的授權？**  
+考慮購買許可證或取得臨時許可證以獲得完整功能存取權。
+
+**我可以一次轉換多張投影片嗎？**  
+是的，修改循環以包含簡報中的其他投影片。
+
+**如果我的 PDF 輸出缺少註解怎麼辦？**  
+確保 `NotesPositions.BottomFull` 設定在 `PdfOptions`。
+
+**如何將 Aspose.Slides 與其他應用程式整合？**  
+使用 Aspose 提供的 API 和 SDK 實現無縫整合。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

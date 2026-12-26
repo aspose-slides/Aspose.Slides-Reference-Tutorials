@@ -117,16 +117,21 @@ Ustawianie jednostek wyświetlania osi wykresu za pomocą Aspose.Slides zwiększ
 Eksperymentuj z różnymi typami wykresów i konfiguracjami, aby jeszcze bardziej udoskonalić swoje umiejętności prezentacyjne. Rozważ zintegrowanie tych funkcji z automatycznymi przepływami pracy generowania raportów, aby zwiększyć wydajność.
 
 ## Sekcja FAQ
-1. **Czy mogę używać innych jednostek oprócz milionów?**
-   - Tak, Aspose.Slides obsługuje różne jednostki wyświetlania, takie jak tysiące i miliardy.
-2. **Jak zintegrować tę funkcję z istniejącymi projektami?**
-   - Importuj `aspose.slides` i wykonaj podobne kroki, aby programowo dodać wykresy do slajdów.
-3. **Co się stanie, jeśli instalacja się nie powiedzie?**
-   - Sprawdź, czy Python i pip są poprawnie zainstalowane, a następnie spróbuj ponownie zainstalować Aspose.Slides.
-4. **Czy mogę zastosować tę funkcję do istniejących wykresów w prezentacji?**
-   - Tak, możesz otworzyć istniejącą prezentację i modyfikować jej wykresy według potrzeb.
-5. **Czy istnieją ograniczenia co do liczby slajdów i wykresów?**
-   - Nie ma konkretnych ograniczeń, ale wydajność może się różnić w przypadku bardzo dużych prezentacji.
+
+**Czy mogę używać innych jednostek oprócz milionów?**  
+Tak, Aspose.Slides obsługuje różne jednostki wyświetlania, takie jak tysiące i miliardy.
+
+**Jak zintegrować tę funkcję z istniejącymi projektami?**  
+Importuj `aspose.slides` i wykonaj podobne kroki, aby programowo dodać wykresy do slajdów.
+
+**Co się stanie, jeśli instalacja się nie powiedzie?**  
+Sprawdź, czy Python i pip są poprawnie zainstalowane, a następnie spróbuj ponownie zainstalować Aspose.Slides.
+
+**Czy mogę zastosować tę funkcję do istniejących wykresów w prezentacji?**  
+Tak, możesz otworzyć istniejącą prezentację i modyfikować jej wykresy według potrzeb.
+
+**Czy istnieją ograniczenia co do liczby slajdów i wykresów?**  
+Nie ma konkretnych ograniczeń, ale wydajność może się różnić w przypadku bardzo dużych prezentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

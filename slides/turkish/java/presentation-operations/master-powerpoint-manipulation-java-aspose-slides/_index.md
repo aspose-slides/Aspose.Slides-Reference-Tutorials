@@ -195,17 +195,17 @@ Yeni edindiğiniz bilgileri uygulamaya koymaya hazır mısınız? Çözümü bir
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**  
-   Geliştiricilerin Microsoft Office'e ihtiyaç duymadan Java'da PowerPoint sunumları oluşturmalarına, düzenlemelerine ve kaydetmelerine olanak tanıyan bir kütüphane.
-   
-2. **Aspose.Slides'ı herhangi bir JDK sürümüyle kullanabilir miyim?**  
-   Bu kılavuz JDK16 kullanır; ancak, kontrol edebilirsiniz [Aspose belgeleri](https://docs.aspose.com/slides/java/) Diğer sürümlerle uyumluluk için.
+**Java için Aspose.Slides nedir?**  
+Geliştiricilerin Microsoft Office'e ihtiyaç duymadan Java'da PowerPoint sunumları oluşturmalarına, düzenlemelerine ve kaydetmelerine olanak tanıyan bir kütüphane.
 
-3. **Aspose.Slides'ı kullanmak için lisans gerekiyor mu?**  
-   Evet, tam işlevsellik için bir lisansa ihtiyaç vardır. Ücretsiz denemeyle başlayabilir veya test amaçlı geçici bir lisans talep edebilirsiniz.
+**Aspose.Slides'ı herhangi bir JDK sürümüyle kullanabilir miyim?**  
+Bu kılavuz JDK16 kullanır; ancak, kontrol edebilirsiniz [Aspose belgeleri](https://docs.aspose.com/slides/java/) Diğer sürümlerle uyumluluk için.
 
-4. **Sunumları düzenlerken istisnaları nasıl ele alabilirim?**  
-   Dosya işlemleri ve sunum düzenlemeleri sırasında oluşabilecek hataları yönetmek için Java'nın try-catch bloklarını kullanın.
+**Aspose.Slides'ı kullanmak için lisans gerekiyor mu?**  
+Evet, tam işlevsellik için bir lisansa ihtiyaç vardır. Ücretsiz denemeyle başlayabilir veya test amaçlı geçici bir lisans talep edebilirsiniz.
 
-5. **Aspose.Slides mevcut uygulamalara entegre edilebilir mi?**  
-   Evet, çeşitli Java uygulamalarıyla kolayca entegre olabilir ve PowerPoint otomasyon yeteneklerini geliştirebilir.
+**Sunumları düzenlerken istisnaları nasıl ele alabilirim?**  
+Dosya işlemleri ve sunum düzenlemeleri sırasında oluşabilecek hataları yönetmek için Java'nın try-catch bloklarını kullanın.
+
+**Aspose.Slides mevcut uygulamalara entegre edilebilir mi?**  
+Evet, çeşitli Java uygulamalarıyla kolayca entegre olabilir ve PowerPoint otomasyon yeteneklerini geliştirebilir.

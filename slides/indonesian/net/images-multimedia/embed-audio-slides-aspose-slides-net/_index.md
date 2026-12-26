@@ -139,16 +139,20 @@ Siap untuk melangkah lebih jauh? Jelajahi lebih banyak fitur di Aspose.Slides at
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyematkan video beserta audio menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menambahkan bingkai video dengan menggunakan `AddVideoFrameEmbedded` metode.
-2. **Format apa yang didukung untuk audio tertanam?**
-   - Format umum seperti MP3 dan WAV biasanya didukung.
-3. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Gunakan blok try-catch untuk mengelola pengecualian yang terkait dengan akses berkas atau masalah I/O.
-4. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa presentasi?**
-   - Ya, Anda dapat mengulang kumpulan file presentasi dan menerapkan logika yang sama.
-5. **Bisakah Aspose.Slides berjalan di lingkungan .NET mana pun?**
-   - Mendukung berbagai versi .NET Framework dan .NET Core, membuatnya serbaguna untuk lingkungan yang berbeda.
+**Bisakah saya menyematkan video beserta audio menggunakan Aspose.Slides?**  
+Ya, Anda dapat menambahkan bingkai video dengan menggunakan `AddVideoFrameEmbedded` metode.
+
+**Format apa yang didukung untuk audio tertanam?**  
+Format umum seperti MP3 dan WAV biasanya didukung.
+
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Gunakan blok try-catch untuk mengelola pengecualian yang terkait dengan akses berkas atau masalah I/O.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa presentasi?**  
+Ya, Anda dapat mengulang kumpulan file presentasi dan menerapkan logika yang sama.
+
+**Bisakah Aspose.Slides berjalan di lingkungan .NET mana pun?**  
+Mendukung berbagai versi .NET Framework dan .NET Core, membuatnya serbaguna untuk lingkungan yang berbeda.
 
 ## Sumber daya
 

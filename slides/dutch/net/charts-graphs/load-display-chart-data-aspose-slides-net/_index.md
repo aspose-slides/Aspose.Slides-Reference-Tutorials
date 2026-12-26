@@ -124,16 +124,21 @@ Pas de aanbevolen procedures voor .NET-geheugenbeheer toe om de applicatie-effic
 In deze tutorial heb je geleerd hoe je grafiekgegevenspunten kunt laden en weergeven met behulp van **Aspose.Slides voor .NET**Door deze stappen te volgen, kunt u efficiënt presentatiegrafieken in uw applicaties bewerken. Overweeg de extra functies van Aspose.Slides te verkennen, zoals het helemaal opnieuw maken van presentaties of het aanpassen van bestaande presentaties.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met meerdere reeksen in een grafiek?**
-   - Herhaal door `chart.ChartData.Series` om elke serie afzonderlijk te openen.
-2. **Kan ik datapunten uit grafieken op verschillende dia's halen?**
-   - Ja, doorlussen `presentation.Slides` en herhaal het grafiekextractieproces voor elke dia.
-3. **Wat als mijn presentatie geen grafieken bevat?**
-   - Voer controles uit om ervoor te zorgen dat de vormen naar wens worden gegoten `Chart` objecten alleen als dat gepast is.
-4. **Hoe kan ik een gegevenspuntwaarde in de grafiek bijwerken?**
-   - Toegang tot de gewenste `IChartDataPoint` en zijn `Value` eigendom dienovereenkomstig.
-5. **Is er een manier om wijzigingen in de presentatie op te slaan?**
-   - Ja, gebruik de `presentation.Save()` methode met het gewenste formaat na het aanbrengen van wijzigingen.
+
+**Hoe ga ik om met meerdere reeksen in een grafiek?**  
+Herhaal door `chart.ChartData.Series` om elke serie afzonderlijk te openen.
+
+**Kan ik datapunten uit grafieken op verschillende dia's halen?**  
+Ja, doorlussen `presentation.Slides` en herhaal het grafiekextractieproces voor elke dia.
+
+**Wat als mijn presentatie geen grafieken bevat?**  
+Voer controles uit om ervoor te zorgen dat de vormen naar wens worden gegoten `Chart` objecten alleen als dat gepast is.
+
+**Hoe kan ik een gegevenspuntwaarde in de grafiek bijwerken?**  
+Toegang tot de gewenste `IChartDataPoint` en zijn `Value` eigendom dienovereenkomstig.
+
+**Is er een manier om wijzigingen in de presentatie op te slaan?**  
+Ja, gebruik de `presentation.Save()` methode met het gewenste formaat na het aanbrengen van wijzigingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

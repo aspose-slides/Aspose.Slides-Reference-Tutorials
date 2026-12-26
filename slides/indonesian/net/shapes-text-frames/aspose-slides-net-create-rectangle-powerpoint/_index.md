@@ -171,20 +171,20 @@ Cobalah teknik ini pada proyek Anda berikutnya dan lihat bagaimana otomatisasi d
 
 ## Bagian FAQ (H2)
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Instal melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang ditunjukkan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Instal melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang ditunjukkan di bagian pengaturan.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara untuk akses fitur lengkap.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara untuk akses fitur lengkap.
 
-4. **Bagaimana cara menyimpan presentasi secara terprogram?**
-   - Gunakan `Save` metode pada Anda `Presentation` objek, yang menentukan jalur dan format file (misalnya, SaveFormat.Pptx).
+**Bagaimana cara menyimpan presentasi secara terprogram?**  
+Gunakan `Save` metode pada Anda `Presentation` objek, yang menentukan jalur dan format file (misalnya, SaveFormat.Pptx).
 
-5. **Bagaimana jika direktori saya tidak ada saat menyimpan berkas?**
-   - Terapkan pemeriksaan direktori seperti yang ditunjukkan dalam tutorial ini untuk membuat direktori sesuai kebutuhan.
+**Bagaimana jika direktori saya tidak ada saat menyimpan berkas?**  
+Terapkan pemeriksaan direktori seperti yang ditunjukkan dalam tutorial ini untuk membuat direktori sesuai kebutuhan.
 
 ## Sumber daya
 

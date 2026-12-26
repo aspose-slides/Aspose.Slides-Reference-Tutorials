@@ -144,16 +144,20 @@ Explore funciones más avanzadas de Aspose.Slides o integre esta solución en si
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la licencia medida?**
-   - Permite pagar en función del uso real, optimizando costes al evitar el uso excesivo.
-2. **¿Cómo obtengo una licencia temporal para Aspose.Slides?**
-   - Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones.
-3. **¿Se pueden utilizar las licencias medidas con otros productos Aspose?**
-   - Sí, hay funciones similares disponibles en varias API de Aspose para diferentes plataformas.
-4. **¿Qué sucede si se exceden los límites de mi API?**
-   - El uso se detendrá hasta el próximo ciclo de facturación o una vez que se asignen recursos adicionales.
-5. **¿Cómo puedo solucionar problemas con las licencias medidas?**
-   - Verifique la validez de sus claves y monitoree el uso de la API para identificar posibles problemas.
+**¿Qué es la licencia medida?**  
+Permite pagar en función del uso real, optimizando costes al evitar el uso excesivo.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
+Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones.
+
+**¿Se pueden utilizar las licencias medidas con otros productos Aspose?**  
+Sí, hay funciones similares disponibles en varias API de Aspose para diferentes plataformas.
+
+**¿Qué sucede si se exceden los límites de mi API?**  
+El uso se detendrá hasta el próximo ciclo de facturación o una vez que se asignen recursos adicionales.
+
+**¿Cómo puedo solucionar problemas con las licencias medidas?**  
+Verifique la validez de sus claves y monitoree el uso de la API para identificar posibles problemas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

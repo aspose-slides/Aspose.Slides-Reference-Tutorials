@@ -169,16 +169,21 @@ Mengoptimalkan kinerja sangatlah penting, terutama untuk kumpulan data yang besa
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat dan menyesuaikan bagan TreeMap di PowerPoint menggunakan Aspose.Slides untuk Java. Fitur canggih ini dapat menyempurnakan presentasi Anda dengan memberikan wawasan yang jelas tentang struktur data hierarkis. Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelajari jenis bagan lain dan opsi penyesuaian lanjutan.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, Anda dapat mencobanya dengan fungsionalitas terbatas menggunakan versi uji coba gratis.
-2. **Bagaimana cara memperbarui Aspose.Slides ke versi terbaru?**
-   - Ganti ketergantungan Anda saat ini di `pom.xml` atau `build.gradle` dengan nomor versi baru dan kompilasi ulang proyek Anda.
-3. **Bagaimana jika data grafik saya melebihi batas memori?**
-   - Optimalkan penanganan data dengan memproses potongan yang lebih kecil atau menggunakan algoritma yang lebih efisien.
-4. **Apakah Aspose.Slides kompatibel dengan semua lingkungan Java?**
-   - Memerlukan JDK 16 atau yang lebih baru; pastikan kompatibilitas sebelum pengaturan.
-5. **Bisakah saya menyesuaikan tampilan bagan TreeMap lebih lanjut?**
-   - Ya, jelajahi opsi gaya tambahan dalam dokumentasi API untuk kustomisasi lebih dalam.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, Anda dapat mencobanya dengan fungsionalitas terbatas menggunakan versi uji coba gratis.
+
+**Bagaimana cara memperbarui Aspose.Slides ke versi terbaru?**  
+Ganti ketergantungan Anda saat ini di `pom.xml` atau `build.gradle` dengan nomor versi baru dan kompilasi ulang proyek Anda.
+
+**Bagaimana jika data grafik saya melebihi batas memori?**  
+Optimalkan penanganan data dengan memproses potongan yang lebih kecil atau menggunakan algoritma yang lebih efisien.
+
+**Apakah Aspose.Slides kompatibel dengan semua lingkungan Java?**  
+Memerlukan JDK 16 atau yang lebih baru; pastikan kompatibilitas sebelum pengaturan.
+
+**Bisakah saya menyesuaikan tampilan bagan TreeMap lebih lanjut?**  
+Ya, jelajahi opsi gaya tambahan dalam dokumentasi API untuk kustomisasi lebih dalam.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

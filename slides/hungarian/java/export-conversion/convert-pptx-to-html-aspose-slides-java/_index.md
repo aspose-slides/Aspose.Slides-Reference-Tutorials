@@ -149,16 +149,20 @@ Most már megtanultad, hogyan konvertálhatsz PPTX fájlokat HTML-be az Aspose.S
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyméretű prezentációkat?**
-   - Fontolja meg a kisebb részekre bontásukat a betöltési idők optimalizálása érdekében.
-2. **Konvertálhatok PPTX fájlokat más formátumokba az Aspose.Slides segítségével?**
-   - Igen, az Aspose.Slides több kimeneti formátumot támogat, beleértve a PDF-et és a képformátumokat.
-3. **Mi van, ha a kimeneti könyvtáram nem írható?**
-   - Győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel, vagy megfelelően kezeli a kivételeket.
-4. **Hogyan tudom elhárítani a konverziós problémákat?**
-   - Keressen gyakori hibákat, például a fájlelérési út helytelen konfigurációját vagy az erőforrás-korlátozásokat.
-5. **Az Aspose.Slides Java kompatibilis az összes Java verzióval?**
-   - Több JDK verziót is támogat, de ellenőrizze a kompatibilitást az adott környezettel.
+**Hogyan kezelhetek nagyméretű prezentációkat?**  
+Fontolja meg a kisebb részekre bontásukat a betöltési idők optimalizálása érdekében.
+
+**Konvertálhatok PPTX fájlokat más formátumokba az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides több kimeneti formátumot támogat, beleértve a PDF-et és a képformátumokat.
+
+**Mi van, ha a kimeneti könyvtáram nem írható?**  
+Győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel, vagy megfelelően kezeli a kivételeket.
+
+**Hogyan tudom elhárítani a konverziós problémákat?**  
+Keressen gyakori hibákat, például a fájlelérési út helytelen konfigurációját vagy az erőforrás-korlátozásokat.
+
+**Az Aspose.Slides Java kompatibilis az összes Java verzióval?**  
+Több JDK verziót is támogat, de ellenőrizze a kompatibilitást az adott környezettel.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

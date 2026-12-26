@@ -130,8 +130,9 @@ Artık Aspose.Slides for .NET kullanarak şekiller oluşturmayı ve metin çerç
 Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini incelemeyi veya slayt geçişleri ve animasyonlar gibi diğer özellikleri denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için uygun bir lisansa ihtiyacınız olacak.
-   
-2. **Değişiklik yaptıktan sonra sunumu nasıl kaydedebilirim?**
-   - `sunum.Kaydet("dosyaadı.pptx\" kullanın
+
+**Aspose.Slides for .NET'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak ticari kullanım için uygun bir lisansa ihtiyacınız olacak.
+
+**Değişiklik yaptıktan sonra sunumu nasıl kaydedebilirim?**  
+`sunum.Kaydet("dosyaadı.pptx\" kullanın

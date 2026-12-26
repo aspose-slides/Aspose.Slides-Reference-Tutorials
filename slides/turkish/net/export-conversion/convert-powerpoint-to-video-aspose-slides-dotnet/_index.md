@@ -143,20 +143,20 @@ Daha ileri gitmeye hazır mısınız? Bu dönüşümü bir sonraki projenizde uy
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET ne için kullanılır?**
-   - Slaytları video formatına dönüştürme de dahil olmak üzere PowerPoint sunumlarını programlı olarak düzenlemeye yarayan bir kütüphanedir.
+**Aspose.Slides for .NET ne için kullanılır?**  
+Slaytları video formatına dönüştürme de dahil olmak üzere PowerPoint sunumlarını programlı olarak düzenlemeye yarayan bir kütüphanedir.
 
-2. **Çıkış videomun kare hızını nasıl ayarlarım?**
-   - Değiştir `FPS` Kodunuzda farklı kare hızları ayarlamak için sabit kullanın.
+**Çıkış videomun kare hızını nasıl ayarlarım?**  
+Değiştir `FPS` Kodunuzda farklı kare hızları ayarlamak için sabit kullanın.
 
-3. **Aspose.Slides performans sorunları yaşamadan büyük sunumları yönetebilir mi?**
-   - Evet, uygun bellek yönetimi ve toplu işlem teknikleriyle.
+**Aspose.Slides performans sorunları yaşamadan büyük sunumları yönetebilir mi?**  
+Evet, uygun bellek yönetimi ve toplu işlem teknikleriyle.
 
-4. **Aspose.Slides'ın tüm özelliklerini kullanmak için lisans gerekiyor mu?**
-   - Ücretsiz deneme sürümü sınırlı işlevselliğe izin verir; tam erişim için satın alınmış veya geçici bir lisansa ihtiyaç vardır.
+**Aspose.Slides'ın tüm özelliklerini kullanmak için lisans gerekiyor mu?**  
+Ücretsiz deneme sürümü sınırlı işlevselliğe izin verir; tam erişim için satın alınmış veya geçici bir lisansa ihtiyaç vardır.
 
-5. **Bu video dönüşümünü diğer sistemlere nasıl entegre edebilirim?**
-   - Oluşturulan kareleri dışa aktarın ve mevcut iş akışlarınız dahilinde video düzenleme araçlarını veya API'lerini kullanarak bunları videolara derleyin.
+**Bu video dönüşümünü diğer sistemlere nasıl entegre edebilirim?**  
+Oluşturulan kareleri dışa aktarın ve mevcut iş akışlarınız dahilinde video düzenleme araçlarını veya API'lerini kullanarak bunları videolara derleyin.
 
 ## Kaynaklar
 

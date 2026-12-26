@@ -126,16 +126,21 @@ Je beschikt nu over de vaardigheden om dia-overgangen te implementeren met Aspos
 - Integreer Aspose.Slides in grotere projecten of systemen.
 
 ## FAQ-sectie
-1. **Kan ik meerdere overgangstypen op één dia toepassen?**
-   - Ja, configureer meerdere effecten spaarzaam voor de duidelijkheid.
-2. **Is Aspose.Slides compatibel met alle .NET-versies?**
-   - Het ondersteunt veel frameworks; controleer de compatibiliteitsrichtlijnen op hun website.
-3. **Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**
-   - Gebruik try-catch-blokken om bestandsgerelateerde fouten tijdens runtime te beheren.
-4. **Wat zijn de geavanceerde functies van Aspose.Slides?**
-   - Ontdek grafiekintegratie, multimedia-elementen en aangepaste animaties.
-5. **Waar kan ik aanvullende informatie of ondersteuning vinden?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp van de community of bekijk hun documentatie op [Aspose-documentatie](https://reference.aspose.com/slides/net/).
+
+**Kan ik meerdere overgangstypen op één dia toepassen?**  
+Ja, configureer meerdere effecten spaarzaam voor de duidelijkheid.
+
+**Is Aspose.Slides compatibel met alle .NET-versies?**  
+Het ondersteunt veel frameworks; controleer de compatibiliteitsrichtlijnen op hun website.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Gebruik try-catch-blokken om bestandsgerelateerde fouten tijdens runtime te beheren.
+
+**Wat zijn de geavanceerde functies van Aspose.Slides?**  
+Ontdek grafiekintegratie, multimedia-elementen en aangepaste animaties.
+
+**Waar kan ik aanvullende informatie of ondersteuning vinden?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp van de community of bekijk hun documentatie op [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 
 ## Bronnen
 - **Documentatie:** Toegang tot handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/net/).

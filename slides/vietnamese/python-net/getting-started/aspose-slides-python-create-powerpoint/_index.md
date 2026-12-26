@@ -125,16 +125,20 @@ Hãy thử kết hợp thêm các slide hoặc tích hợp mã này vào các t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thêm nhiều slide hơn?**
-   - Sử dụng `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` để thêm một slide mới.
-2. **Tôi có thể thay đổi loại hình dạng không?**
-   - Vâng, thay thế `ShapeType.ELLIPSE` với các loại khác như `RECTANGLE`.
-3. **Tôi phải làm sao nếu tệp thuyết trình của tôi không lưu được?**
-   - Đảm bảo đường dẫn thư mục đầu ra của bạn là chính xác và có quyền ghi.
-4. **Làm thế nào để tùy chỉnh thêm màu tô?**
-   - Khám phá `drawing.Color.FromArgb()` để tạo màu tùy chỉnh.
-5. **Aspose.Slides có miễn phí tất cả các tính năng không?**
-   - Phiên bản dùng thử cung cấp chức năng hạn chế; mua giấy phép sẽ mở khóa đầy đủ chức năng.
+**Làm thế nào để thêm nhiều slide hơn?**  
+Sử dụng `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` để thêm một slide mới.
+
+**Tôi có thể thay đổi loại hình dạng không?**  
+Vâng, thay thế `ShapeType.ELLIPSE` với các loại khác như `RECTANGLE`.
+
+**Tôi phải làm sao nếu tệp thuyết trình của tôi không lưu được?**  
+Đảm bảo đường dẫn thư mục đầu ra của bạn là chính xác và có quyền ghi.
+
+**Làm thế nào để tùy chỉnh thêm màu tô?**  
+Khám phá `drawing.Color.FromArgb()` để tạo màu tùy chỉnh.
+
+**Aspose.Slides có miễn phí tất cả các tính năng không?**  
+Phiên bản dùng thử cung cấp chức năng hạn chế; mua giấy phép sẽ mở khóa đầy đủ chức năng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

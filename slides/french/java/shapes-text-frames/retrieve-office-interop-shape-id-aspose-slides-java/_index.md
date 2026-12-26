@@ -136,20 +136,20 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet !
 
 ## Section FAQ
 
-1. **Quel est le but de la récupération des identifiants de forme Office Interop ?**
-   - Identifier et manipuler de manière unique les formes dans une présentation PowerPoint par programmation.
+**Quel est le but de la récupération des identifiants de forme Office Interop ?**  
+Identifier et manipuler de manière unique les formes dans une présentation PowerPoint par programmation.
 
-2. **Comment puis-je gérer efficacement de grandes présentations avec Aspose.Slides pour Java ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et éliminez les ressources rapidement.
+**Comment puis-je gérer efficacement de grandes présentations avec Aspose.Slides pour Java ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et éliminez les ressources rapidement.
 
-3. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour une évaluation prolongée.
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour une évaluation prolongée.
 
-4. **Quels sont les problèmes courants lors de la configuration d’Aspose.Slides ?**
-   - Dépendances incorrectes dans votre configuration de build et incompatibilités de version entre JDK et Aspose.Slides.
+**Quels sont les problèmes courants lors de la configuration d’Aspose.Slides ?**  
+Dépendances incorrectes dans votre configuration de build et incompatibilités de version entre JDK et Aspose.Slides.
 
-5. **Comment intégrer Aspose.Slides dans une application Java existante ?**
-   - Ajoutez la bibliothèque en tant que dépendance via Maven, Gradle ou téléchargement direct, puis initialisez le `Presentation` classe avec vos fichiers.
+**Comment intégrer Aspose.Slides dans une application Java existante ?**  
+Ajoutez la bibliothèque en tant que dépendance via Maven, Gradle ou téléchargement direct, puis initialisez le `Presentation` classe avec vos fichiers.
 
 ## Ressources
 

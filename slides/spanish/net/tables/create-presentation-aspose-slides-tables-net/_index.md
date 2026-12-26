@@ -135,20 +135,20 @@ Para explorar más a fondo, considere explorar otras funciones de Aspose.Slides,
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet.
 
-2. **¿Puedo agregar varias tablas a una diapositiva?**
-   - Sí, puedes llamar. `AddTable` varias veces con diferentes parámetros.
+**¿Puedo agregar varias tablas a una diapositiva?**  
+Sí, puedes llamar. `AddTable` varias veces con diferentes parámetros.
 
-3. **¿Qué formatos de archivos admite Aspose.Slides para .NET?**
-   - Admite PPTX, PDF, SVG y más.
+**¿Qué formatos de archivos admite Aspose.Slides para .NET?**  
+Admite PPTX, PDF, SVG y más.
 
-4. **¿Cómo manejo las licencias en mi solicitud?**
-   - Establezca la licencia utilizando el `License` Clase proporcionada por Aspose.
+**¿Cómo manejo las licencias en mi solicitud?**  
+Establezca la licencia utilizando el `License` Clase proporcionada por Aspose.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos.
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y ejemplos.
 
 ## Recursos
 

@@ -178,20 +178,20 @@ Probeer wat je hebt geleerd toe te passen op een echt project of maak je eigen p
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides`.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides`.
 
-2. **Kan ik vormen bewerken zonder de originele paden te wijzigen?**
-   - Ja, u kunt nieuwe paden over elkaar heen leggen en daarbij de originele paden behouden.
+**Kan ik vormen bewerken zonder de originele paden te wijzigen?**  
+Ja, u kunt nieuwe paden over elkaar heen leggen en daarbij de originele paden behouden.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het bewerken van vormgeometrie?**
-   - Zorg ervoor dat paden correct zijn opgemaakt en compatibel zijn met de dia-afmetingen.
+**Wat zijn enkele veelvoorkomende problemen bij het bewerken van vormgeometrie?**  
+Zorg ervoor dat paden correct zijn opgemaakt en compatibel zijn met de dia-afmetingen.
 
-4. **Hoe ga ik om met meerdere dia's?**
-   - Doorlussen `pres.slides` om wijzigingen op alle dia's toe te passen.
+**Hoe ga ik om met meerdere dia's?**  
+Doorlussen `pres.slides` om wijzigingen op alle dia's toe te passen.
 
-5. **Kan ik ShapeUtil gebruiken voor niet-tekstuele afbeeldingen?**
-   - Absoluut! Maak aangepaste vormen of diagrammen met vergelijkbare technieken.
+**Kan ik ShapeUtil gebruiken voor niet-tekstuele afbeeldingen?**  
+Absoluut! Maak aangepaste vormen of diagrammen met vergelijkbare technieken.
 
 ## Bronnen
 

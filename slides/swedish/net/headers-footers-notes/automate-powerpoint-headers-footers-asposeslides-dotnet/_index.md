@@ -108,16 +108,22 @@ Du har nu lärt dig hur du automatiserar hanteringen av sidhuvuden, sidfot, bild
 - Experimentera med olika konfigurationer för att passa dina specifika behov.
 Känn dig fri att implementera dessa tekniker i ditt nästa projekt!
 ## FAQ-sektion
-1. **Hur anpassar jag sidfotstext per bild?**
-   - Du kan komma åt `HeaderFooterManager` för varje bild individuellt och ange anpassad text därefter.
-2. **Kan rubriker läggas till dynamiskt?**
-   - Ja, använd Aspose.Slides för att manipulera rubrikinnehåll programmatiskt baserat på din logik.
-3. **Vad är en tillfällig licens?**
-   - En tillfällig licens ger fullständig åtkomst till Aspose.Slides-funktioner för teständamål utan utvärderingsbegränsningar.
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Använd Asposes minneshanteringstekniker och optimera resursanvändningen genom att kassera objekt på rätt sätt.
-5. **Är det möjligt att endast använda bildnummer på specifika bilder?**
-   - Ja, ställ in synligheten för bildnummer per bild med hjälp av `HeaderFooterManager`.
+
+**Hur anpassar jag sidfotstext per bild?**  
+Du kan komma åt `HeaderFooterManager` för varje bild individuellt och ange anpassad text därefter.
+
+**Kan rubriker läggas till dynamiskt?**  
+Ja, använd Aspose.Slides för att manipulera rubrikinnehåll programmatiskt baserat på din logik.
+
+**Vad är en tillfällig licens?**  
+En tillfällig licens ger fullständig åtkomst till Aspose.Slides-funktioner för teständamål utan utvärderingsbegränsningar.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Använd Asposes minneshanteringstekniker och optimera resursanvändningen genom att kassera objekt på rätt sätt.
+
+**Är det möjligt att endast använda bildnummer på specifika bilder?**  
+Ja, ställ in synligheten för bildnummer per bild med hjälp av `HeaderFooterManager`.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -156,16 +156,21 @@ Vous savez maintenant comment améliorer vos présentations PowerPoint en ajouta
 **Prochaines étapes**Essayez d'intégrer vos nouvelles compétences à un projet plus vaste, comme la génération de rapports automatisés ou de modèles de présentation personnalisés. Pour toute question, consultez la FAQ ci-dessous.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Il s'agit d'une bibliothèque complète qui permet aux développeurs de manipuler des présentations PowerPoint par programmation en Java.
-2. **Comment gérer les problèmes de licence avec Aspose.Slides ?**
-   - Commencez par un essai gratuit ou demandez une licence temporaire auprès du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Puis-je ajouter d’autres formes en plus des lignes ?**
-   - Oui, vous pouvez utiliser divers `ShapeType` constantes pour ajouter différentes formes comme des rectangles, des ellipses, etc.
-4. **Que faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que votre répertoire existe ou gérez les exceptions liées aux opérations sur les fichiers à l'aide de l' `DirectoryManagement` approche.
-5. **Comment mettre à jour Aspose.Slides pour Java ?**
-   - Téléchargez la dernière version à partir du [page des communiqués](https://releases.aspose.com/slides/java/) et mettez à jour les dépendances de votre projet en conséquence.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Il s'agit d'une bibliothèque complète qui permet aux développeurs de manipuler des présentations PowerPoint par programmation en Java.
+
+**Comment gérer les problèmes de licence avec Aspose.Slides ?**  
+Commencez par un essai gratuit ou demandez une licence temporaire auprès du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Puis-je ajouter d’autres formes en plus des lignes ?**  
+Oui, vous pouvez utiliser divers `ShapeType` constantes pour ajouter différentes formes comme des rectangles, des ellipses, etc.
+
+**Que faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que votre répertoire existe ou gérez les exceptions liées aux opérations sur les fichiers à l'aide de l' `DirectoryManagement` approche.
+
+**Comment mettre à jour Aspose.Slides pour Java ?**  
+Téléchargez la dernière version à partir du [page des communiqués](https://releases.aspose.com/slides/java/) et mettez à jour les dépendances de votre projet en conséquence.
 
 ## Ressources
 - **Documentation**: [Référence Java pour Aspose Slides](https://reference.aspose.com/slides/java/)

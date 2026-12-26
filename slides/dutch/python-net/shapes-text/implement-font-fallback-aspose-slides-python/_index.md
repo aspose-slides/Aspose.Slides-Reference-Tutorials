@@ -89,11 +89,22 @@ Door deze handleiding te volgen, hebt u geleerd hoe u fallback-regels voor lette
 - Ontdek meer functies van Aspose.Slides om uw presentatiemogelijkheden te verbeteren.
 Klaar om het uit te proberen? Implementeer deze stappen in je volgende project en zie het verschil!
 ## FAQ-sectie
-1. **Wat is een lettertype-fallbackregel?** Een regel die alternatieve lettertypen specificeert voor niet-ondersteunde Unicode-bereiken.
-2. **Hoe installeer ik Aspose.Slides voor Python?** Gebruik `pip install aspose.slides` om het via pip te installeren.
-3. **Kan ik meerdere fallback-lettertypen in één regel gebruiken?** Ja, u kunt een lijst met terugvallettertypen opgeven, gescheiden door komma's.
-4. **Wat als het fallback-lettertype ook niet beschikbaar is?** Het systeem probeert andere geïnstalleerde lettertypen of kiest standaard een basislettertype.
-5. **Hoe verkrijg ik een Aspose-licentie voor volledige functionaliteit?** Bezoek de aankooppagina van Aspose om een permanente licentie aan te schaffen.
+
+**Wat is een lettertype-fallbackregel?**  
+Een regel die alternatieve lettertypen specificeert voor niet-ondersteunde Unicode-bereiken.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het via pip te installeren.
+
+**Kan ik meerdere fallback-lettertypen in één regel gebruiken?**  
+Ja, u kunt een lijst met terugvallettertypen opgeven, gescheiden door komma's.
+
+**Wat als het fallback-lettertype ook niet beschikbaar is?**  
+Het systeem probeert andere geïnstalleerde lettertypen of kiest standaard een basislettertype.
+
+**Hoe verkrijg ik een Aspose-licentie voor volledige functionaliteit?**  
+Bezoek de aankooppagina van Aspose om een permanente licentie aan te schaffen.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download](https://releases.aspose.com/slides/python-net/)

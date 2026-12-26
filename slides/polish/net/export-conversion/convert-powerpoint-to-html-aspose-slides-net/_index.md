@@ -143,16 +143,20 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć te rozwiązania
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?** 
-   Kompleksowa biblioteka do zarządzania prezentacjami PowerPoint i konwertowania ich w aplikacjach .NET.
-2. **Czy mogę wykluczyć konkretne czcionki z osadzania?**
-   Tak, poprzez określenie nazw czcionek w `fontNameExcludeList`.
-3. **Czy istnieje limit liczby slajdów, które mogę konwertować jednocześnie?**
-   Brak ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności slajdu.
-4. **Jak radzić sobie z prezentacjami zawierającymi treści multimedialne?**
-   Aspose.Slides obsługuje osadzanie multimediów; należy upewnić się, że ścieżki do plików zasobów są ustawione poprawnie.
-5. **Czy tę metodę można zintegrować z aplikacjami internetowymi?**
-   Oczywiście! Wyjście HTML może być bezpośrednio obsługiwane przez serwery internetowe lub zintegrowane z aplikacjami internetowymi.
+**Czym jest Aspose.Slides dla .NET?**  
+Kompleksowa biblioteka do zarządzania prezentacjami PowerPoint i konwertowania ich w aplikacjach .NET.
+
+**Czy mogę wykluczyć konkretne czcionki z osadzania?**  
+Tak, poprzez określenie nazw czcionek w `fontNameExcludeList`.
+
+**Czy istnieje limit liczby slajdów, które mogę konwertować jednocześnie?**  
+Brak ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności slajdu.
+
+**Jak radzić sobie z prezentacjami zawierającymi treści multimedialne?**  
+Aspose.Slides obsługuje osadzanie multimediów; należy upewnić się, że ścieżki do plików zasobów są ustawione poprawnie.
+
+**Czy tę metodę można zintegrować z aplikacjami internetowymi?**  
+Oczywiście! Wyjście HTML może być bezpośrednio obsługiwane przez serwery internetowe lub zintegrowane z aplikacjami internetowymi.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

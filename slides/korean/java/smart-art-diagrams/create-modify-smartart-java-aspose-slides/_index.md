@@ -143,16 +143,21 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음이 필요합�
 **다음 단계:** Aspose.Slides의 추가 기능을 살펴보고 프레젠테이션을 더욱 향상시켜 보세요!
 
 ## FAQ 섹션
-1. **새로운 슬라이드에 SmartArt를 추가할 수 있나요?**
-   - 네, 위에서 보여준 것처럼 새 슬라이드를 만든 다음 SmartArt를 추가할 수 있습니다.
-2. **SmartArt에서 사용할 수 있는 다양한 레이아웃 유형은 무엇입니까?**
-   - Aspose.Slides는 BasicBlockList, BasicProcess 등 다양한 레이아웃을 제공합니다.
-3. **프레젠테이션 파일이 올바르게 저장되었는지 어떻게 확인할 수 있나요?**
-   - 항상 사용하세요 `presentation.save(outputPath, SaveFormat.Pptx);` 유효한 경로와 형식을 사용합니다.
-4. **슬라이드에 SmartArt가 나타나지 않으면 어떻게 해야 하나요?**
-   - 크기와 위치를 다시 한번 확인하세요. 슬라이드의 경계 내에 있는지 확인하세요.
-5. **Aspose.Slides 기능에 대해 자세히 알아보려면 어떻게 해야 하나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 예시를 확인하세요.
+
+**새로운 슬라이드에 SmartArt를 추가할 수 있나요?**  
+네, 위에서 보여준 것처럼 새 슬라이드를 만든 다음 SmartArt를 추가할 수 있습니다.
+
+**SmartArt에서 사용할 수 있는 다양한 레이아웃 유형은 무엇입니까?**  
+Aspose.Slides는 BasicBlockList, BasicProcess 등 다양한 레이아웃을 제공합니다.
+
+**프레젠테이션 파일이 올바르게 저장되었는지 어떻게 확인할 수 있나요?**  
+항상 사용하세요 `presentation.save(outputPath, SaveFormat.Pptx);` 유효한 경로와 형식을 사용합니다.
+
+**슬라이드에 SmartArt가 나타나지 않으면 어떻게 해야 하나요?**  
+크기와 위치를 다시 한번 확인하세요. 슬라이드의 경계 내에 있는지 확인하세요.
+
+**Aspose.Slides 기능에 대해 자세히 알아보려면 어떻게 해야 하나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/java/)

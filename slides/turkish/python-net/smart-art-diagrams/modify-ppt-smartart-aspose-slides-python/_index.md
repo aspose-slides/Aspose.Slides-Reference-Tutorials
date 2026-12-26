@@ -135,16 +135,20 @@ Sonraki Adımlar:
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak programlı bir şekilde sunumlar oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
-2. **Birden fazla SmartArt düğümünü aynı anda nasıl güncellerim?**
-   - Tekrarla `all_nodes` ve değişiklikleri bir döngü yapısı içerisinde uygulayın.
-3. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Ücretsiz denemeyle başlayabilir ve daha sonra ihtiyacınıza göre geçici veya tam lisans alabilirsiniz.
-4. **Python için Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**
-   - Python 3.6+ ve uyumlu işletim sistemleri (Windows, macOS, Linux) gerektirir.
-5. **Varolmayan SmartArt düğümlerine erişirken oluşan hataları nasıl ele alırım?**
-   - Yönetmek için istisna işlemeyi uygulayın `IndexError` veya benzeri istisnalar.
+**Python için Aspose.Slides nedir?**  
+Python kullanarak programlı bir şekilde sunumlar oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+
+**Birden fazla SmartArt düğümünü aynı anda nasıl güncellerim?**  
+Tekrarla `all_nodes` ve değişiklikleri bir döngü yapısı içerisinde uygulayın.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Ücretsiz denemeyle başlayabilir ve daha sonra ihtiyacınıza göre geçici veya tam lisans alabilirsiniz.
+
+**Python için Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+Python 3.6+ ve uyumlu işletim sistemleri (Windows, macOS, Linux) gerektirir.
+
+**Varolmayan SmartArt düğümlerine erişirken oluşan hataları nasıl ele alırım?**  
+Yönetmek için istisna işlemeyi uygulayın `IndexError` veya benzeri istisnalar.
 
 ## Kaynaklar
 

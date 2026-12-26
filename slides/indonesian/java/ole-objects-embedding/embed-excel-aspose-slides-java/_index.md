@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menanamkan file Excel secara efektif sebagai objek OLE menggunakan Aspose.Slides untuk Java. Bereksperimenlah dengan konfigurasi yang berbeda dan jelajahi lebih jauh fungsionalitas yang ditawarkan oleh pustaka tersebut. Langkah selanjutnya termasuk mengintegrasikan teknik-teknik ini ke dalam proyek yang lebih besar atau menjelajahi kapabilitas Aspose.Slides tambahan. Kami menganjurkan penerapan solusi ini dalam presentasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu OLE Object Frame?**
-   - Bingkai Objek OLE memungkinkan penyematan dokumen eksternal seperti berkas Excel dalam slide presentasi.
-2. **Bisakah saya menyesuaikan ukuran objek yang tertanam?**
-   - Ya, tentukan dimensi saat menambahkan bingkai objek OLE dalam kode Anda.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan praktik manajemen memori yang efisien dan buang sumber daya dengan segera.
-4. **Jenis berkas apa yang dapat disematkan sebagai objek OLE dengan Aspose.Slides?**
-   - Format yang umum didukung meliputi Excel, Word, PDF, dll.
-5. **Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**
-   - Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
+
+**Apa itu OLE Object Frame?**  
+Bingkai Objek OLE memungkinkan penyematan dokumen eksternal seperti berkas Excel dalam slide presentasi.
+
+**Bisakah saya menyesuaikan ukuran objek yang tertanam?**  
+Ya, tentukan dimensi saat menambahkan bingkai objek OLE dalam kode Anda.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan praktik manajemen memori yang efisien dan buang sumber daya dengan segera.
+
+**Jenis berkas apa yang dapat disematkan sebagai objek OLE dengan Aspose.Slides?**  
+Format yang umum didukung meliputi Excel, Word, PDF, dll.
+
+**Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**  
+Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/)

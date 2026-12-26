@@ -140,16 +140,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u specifieke vormen in Power
 We moedigen u aan deze oplossing in uw projecten te implementeren. Raadpleeg voor uitdagingen de onderstaande bronnen of zoek ondersteuning op het forum.
 
 ## FAQ-sectie
-1. **Wat is alternatieve tekst?**
-   Met alternatieve tekst kunt u een beschrijvend label aan vormen toewijzen, zodat u ze gemakkelijker kunt identificeren en manipuleren binnen de code.
-2. **Kan ik vormen met verschillende soorten tekst verbergen?**
-   Ja, elke tekenreeks die als alternatieve tekst is toegewezen, kan worden gebruikt om iets te verbergen.
-3. **Zit er een limiet aan het aantal vormen dat ik kan verbergen?**
-   Er is geen inherente limiet, maar de prestaties kunnen variëren bij grotere presentaties.
-4. **Hoe zorg ik ervoor dat mijn applicatie grote presentaties efficiënt verwerkt?**
-   Optimaliseer het gebruik van bronnen door het geheugen effectief te beheren en Aspose.Slides regelmatig bij te werken.
-5. **Waar kan ik indien nodig extra ondersteuning vinden?**
-   Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) of raadpleeg hun uitgebreide documentatie voor verdere assistentie.
+
+**Wat is alternatieve tekst?**  
+Met alternatieve tekst kunt u een beschrijvend label aan vormen toewijzen, zodat u ze gemakkelijker kunt identificeren en manipuleren binnen de code.
+
+**Kan ik vormen met verschillende soorten tekst verbergen?**  
+Ja, elke tekenreeks die als alternatieve tekst is toegewezen, kan worden gebruikt om iets te verbergen.
+
+**Zit er een limiet aan het aantal vormen dat ik kan verbergen?**  
+Er is geen inherente limiet, maar de prestaties kunnen variëren bij grotere presentaties.
+
+**Hoe zorg ik ervoor dat mijn applicatie grote presentaties efficiënt verwerkt?**  
+Optimaliseer het gebruik van bronnen door het geheugen effectief te beheren en Aspose.Slides regelmatig bij te werken.
+
+**Waar kan ik indien nodig extra ondersteuning vinden?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) of raadpleeg hun uitgebreide documentatie voor verdere assistentie.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

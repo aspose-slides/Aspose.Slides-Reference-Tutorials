@@ -148,16 +148,20 @@ Gotowy, aby pójść dalej? Spróbuj wdrożyć rozwiązanie w swoim następnym p
 
 ## Sekcja FAQ
 
-1. **Czy mogę uzyskać dostęp również do właściwości niestandardowych?**
-   - Tak, `IDocumentProperties` wspiera również pobieranie i ustawianie niestandardowych właściwości.
-2. **Co zrobić, jeśli plik mojej prezentacji jest zaszyfrowany?**
-   - Podczas ładowania prezentacji za pomocą programu konieczne będzie podanie hasła. `Presentation.load(...)` z przeciążeniem akceptującym hasła.
-3. **Czy są obsługiwane inne formaty pakietu Microsoft Office?**
-   - Aspose.Slides obsługuje różne formaty, w tym PPT, PPTX i ODP.
-4. **Jak obsługiwać wyjątki w operacjach Aspose.Slides?**
-   - Użyj bloków try-catch do zarządzania potencjalnymi `IOException` lub niestandardowych wyjątków Aspose.
-5. **Czy mogę używać Aspose.Slides na platformie chmurowej?**
-   - Tak, rozważ użycie [Interfejsy API chmury Aspose](https://products.aspose.cloud/slides/family/) dla aplikacji opartych na chmurze.
+**Czy mogę uzyskać dostęp również do właściwości niestandardowych?**  
+Tak, `IDocumentProperties` wspiera również pobieranie i ustawianie niestandardowych właściwości.
+
+**Co zrobić, jeśli plik mojej prezentacji jest zaszyfrowany?**  
+Podczas ładowania prezentacji za pomocą programu konieczne będzie podanie hasła. `Presentation.load(...)` z przeciążeniem akceptującym hasła.
+
+**Czy są obsługiwane inne formaty pakietu Microsoft Office?**  
+Aspose.Slides obsługuje różne formaty, w tym PPT, PPTX i ODP.
+
+**Jak obsługiwać wyjątki w operacjach Aspose.Slides?**  
+Użyj bloków try-catch do zarządzania potencjalnymi `IOException` lub niestandardowych wyjątków Aspose.
+
+**Czy mogę używać Aspose.Slides na platformie chmurowej?**  
+Tak, rozważ użycie [Interfejsy API chmury Aspose](https://products.aspose.cloud/slides/family/) dla aplikacji opartych na chmurze.
 
 ## Zasoby
 

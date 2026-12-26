@@ -134,16 +134,22 @@ I den här handledningen har du lärt dig hur du laddar, renderar och hanterar a
 - Experimentera med olika typsnitt för att hitta det som bäst passar dina behov.
 **Uppmaning till handling**Implementera dessa lösningar i ditt nästa presentationsprojekt och bevittna en förvandling av dess utseende!
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java.
-2. **Hur laddar jag anpassade teckensnitt med Aspose.Slides?**
-   - Använda `FontsLoader.loadExternalFonts` med sökvägen till dina typsnittsfiler.
-3. **Kan jag använda flera anpassade teckensnitt i en enda presentation?**
-   - Ja, ange alla obligatoriska teckensnittssökvägar när du laddar dem.
-4. **Vad ska jag göra om mina anpassade teckensnitt inte visas korrekt?**
-   - Se till att teckensnittsfilerna är tillgängliga och rensa teckensnittscachen om det behövs.
-5. **Hur kan jag optimera prestandan när jag använder Aspose.Slides?**
-   - Hantera resurser regelbundet, rensa cacheminnen och följ bästa praxis för Java-minneshantering.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java.
+
+**Hur laddar jag anpassade teckensnitt med Aspose.Slides?**  
+Använda `FontsLoader.loadExternalFonts` med sökvägen till dina typsnittsfiler.
+
+**Kan jag använda flera anpassade teckensnitt i en enda presentation?**  
+Ja, ange alla obligatoriska teckensnittssökvägar när du laddar dem.
+
+**Vad ska jag göra om mina anpassade teckensnitt inte visas korrekt?**  
+Se till att teckensnittsfilerna är tillgängliga och rensa teckensnittscachen om det behövs.
+
+**Hur kan jag optimera prestandan när jag använder Aspose.Slides?**  
+Hantera resurser regelbundet, rensa cacheminnen och följ bästa praxis för Java-minneshantering.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)

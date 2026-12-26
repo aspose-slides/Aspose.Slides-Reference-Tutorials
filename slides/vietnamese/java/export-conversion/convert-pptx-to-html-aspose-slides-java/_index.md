@@ -149,16 +149,20 @@ Bây giờ bạn đã biết cách chuyển đổi tệp PPTX thành HTML bằng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải quản lý những bài thuyết trình lớn như thế nào?**
-   - Hãy cân nhắc việc chia chúng thành các phần nhỏ hơn để tối ưu hóa thời gian tải.
-2. **Tôi có thể chuyển đổi tệp PPTX sang các định dạng khác bằng Aspose.Slides không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra bao gồm định dạng PDF và hình ảnh.
-3. **Nếu thư mục đầu ra của tôi không thể ghi thì sao?**
-   - Đảm bảo ứng dụng của bạn có đủ quyền cần thiết hoặc xử lý ngoại lệ một cách phù hợp.
-4. **Tôi có thể khắc phục sự cố chuyển đổi như thế nào?**
-   - Kiểm tra các lỗi phổ biến như cấu hình đường dẫn tệp không đúng hoặc giới hạn tài nguyên.
-5. **Aspose.Slides Java có tương thích với tất cả các phiên bản Java không?**
-   - Nó hỗ trợ nhiều phiên bản JDK, nhưng hãy xác minh khả năng tương thích với môi trường cụ thể của bạn.
+**Tôi phải quản lý những bài thuyết trình lớn như thế nào?**  
+Hãy cân nhắc việc chia chúng thành các phần nhỏ hơn để tối ưu hóa thời gian tải.
+
+**Tôi có thể chuyển đổi tệp PPTX sang các định dạng khác bằng Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra bao gồm định dạng PDF và hình ảnh.
+
+**Nếu thư mục đầu ra của tôi không thể ghi thì sao?**  
+Đảm bảo ứng dụng của bạn có đủ quyền cần thiết hoặc xử lý ngoại lệ một cách phù hợp.
+
+**Tôi có thể khắc phục sự cố chuyển đổi như thế nào?**  
+Kiểm tra các lỗi phổ biến như cấu hình đường dẫn tệp không đúng hoặc giới hạn tài nguyên.
+
+**Aspose.Slides Java có tương thích với tất cả các phiên bản Java không?**  
+Nó hỗ trợ nhiều phiên bản JDK, nhưng hãy xác minh khả năng tương thích với môi trường cụ thể của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

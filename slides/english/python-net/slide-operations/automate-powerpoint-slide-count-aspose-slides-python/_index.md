@@ -128,16 +128,20 @@ Ready to take your skills further? Implement this solution and see the power of 
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - It's a powerful library enabling manipulation and management of PowerPoint presentations programmatically.
-2. **How do I obtain a free trial license?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
-3. **Can I open .ppt files as well?**
-   - Yes, Aspose.Slides supports various PowerPoint formats including .ppt and .pptx.
-4. **What should I do if the slide count is incorrect?**
-   - Ensure your presentation file isn't corrupted and that you're using the latest version of Aspose.Slides.
-5. **Are there limitations with the free trial?**
-   - The free trial may have feature restrictions, which are lifted upon purchasing a license or obtaining a temporary license.
+**What is Aspose.Slides for Python?**  
+It's a powerful library enabling manipulation and management of PowerPoint presentations programmatically.
+
+**How do I obtain a free trial license?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+
+**Can I open .ppt files as well?**  
+Yes, Aspose.Slides supports various PowerPoint formats including .ppt and .pptx.
+
+**What should I do if the slide count is incorrect?**  
+Ensure your presentation file isn't corrupted and that you're using the latest version of Aspose.Slides.
+
+**Are there limitations with the free trial?**  
+The free trial may have feature restrictions, which are lifted upon purchasing a license or obtaining a temporary license.
 
 ## Resources
 - **Documentation:** [Aspose Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

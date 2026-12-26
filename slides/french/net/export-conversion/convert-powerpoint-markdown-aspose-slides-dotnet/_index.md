@@ -136,25 +136,20 @@ Vous savez maintenant comment convertir des présentations PowerPoint en Markdow
 
 ## Section FAQ
 
-1. **Puis-je convertir des présentations sans images ?**
-   
-   Oui, ajustez le `ExportType` et des options liées à l'image pour exclure ou gérer les images différemment lors de la conversion.
+**Puis-je convertir des présentations sans images ?**  
+Oui, ajustez le `ExportType` et des options liées à l'image pour exclure ou gérer les images différemment lors de la conversion.
 
-2. **Quels formats sont pris en charge par Aspose.Slides pour .NET ?**
-   
-   En plus des fichiers PowerPoint, il prend en charge divers formats tels que PDF, SVG, etc.
+**Quels formats sont pris en charge par Aspose.Slides pour .NET ?**  
+En plus des fichiers PowerPoint, il prend en charge divers formats tels que PDF, SVG, etc.
 
-3. **Comment gérer efficacement de grandes présentations ?**
-   
-   Envisagez de traiter les diapositives par morceaux ou d’optimiser l’utilisation de la mémoire comme indiqué précédemment.
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez de traiter les diapositives par morceaux ou d’optimiser l’utilisation de la mémoire comme indiqué précédemment.
 
-4. **Existe-t-il une limite au nombre de diapositives pouvant être converties ?**
-   
-   Aspose.Slides gère bien les fichiers volumineux, mais les performances dépendent des ressources de votre système.
+**Existe-t-il une limite au nombre de diapositives pouvant être converties ?**  
+Aspose.Slides gère bien les fichiers volumineux, mais les performances dépendent des ressources de votre système.
 
-5. **Cette conversion peut-elle conserver les animations et les transitions ?**
-   
-   Le format Markdown ne prend pas en charge les animations, elles sont donc généralement omises ou converties en texte descriptif.
+**Cette conversion peut-elle conserver les animations et les transitions ?**  
+Le format Markdown ne prend pas en charge les animations, elles sont donc généralement omises ou converties en texte descriptif.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

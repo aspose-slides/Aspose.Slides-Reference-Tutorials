@@ -149,16 +149,21 @@ Siguiendo esta guía, ha aprendido a aprovechar el potencial de Aspose.Slides .N
 Experimente con diferentes formas y efectos o explore funciones adicionales de Aspose.Slides para personalizar aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo aplico efectos de sombra a otras formas?**
-   - Utilice el `EffectFormat` Propiedad disponible en cualquier forma para aplicar efectos similares a los que se muestran para los rectángulos.
-2. **¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**
-   - Sí, con una gestión adecuada de los recursos y utilizando los métodos optimizados de Aspose.
-3. **¿Es posible automatizar las transiciones de diapositivas?**
-   - ¡Claro! Puedes configurar animaciones y transiciones personalizadas mediante programación.
-4. **¿Qué otros formatos de archivos admite Aspose.Slides?**
-   - Además de archivos de PowerPoint, admite PDF, imágenes y más.
-5. **¿Cómo puedo solucionar problemas de instalación?**
-   - Asegúrese de que su entorno cumpla con todos los requisitos previos y consulte la documentación oficial de Aspose para obtener sugerencias para la solución de problemas.
+
+**¿Cómo aplico efectos de sombra a otras formas?**  
+Utilice el `EffectFormat` Propiedad disponible en cualquier forma para aplicar efectos similares a los que se muestran para los rectángulos.
+
+**¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**  
+Sí, con una gestión adecuada de los recursos y utilizando los métodos optimizados de Aspose.
+
+**¿Es posible automatizar las transiciones de diapositivas?**  
+¡Claro! Puedes configurar animaciones y transiciones personalizadas mediante programación.
+
+**¿Qué otros formatos de archivos admite Aspose.Slides?**  
+Además de archivos de PowerPoint, admite PDF, imágenes y más.
+
+**¿Cómo puedo solucionar problemas de instalación?**  
+Asegúrese de que su entorno cumpla con todos los requisitos previos y consulte la documentación oficial de Aspose para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

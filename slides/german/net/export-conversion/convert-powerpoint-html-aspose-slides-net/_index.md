@@ -129,16 +129,21 @@ Mit dieser Anleitung können Sie PowerPoint-Präsentationen jetzt mit Aspose.Sli
 - Integrieren Sie konvertierte Präsentationen in bestehende Systeme.
 
 ## FAQ-Bereich
-1. **Wie behebe ich Dateipfadfehler?**
-   - Stellen Sie sicher, dass die Pfade korrekt sind und von der Laufzeitumgebung Ihrer Anwendung aus darauf zugegriffen werden kann.
-2. **Was passiert, wenn meine HTML-Ausgabe keine Notizen enthält?**
-   - Verifizieren `htmlOpt.HtmlFormatter` ist so eingestellt, dass die Dokumentstruktur mit Notizen enthalten ist.
-3. **Kann ich Präsentationen in großen Mengen konvertieren?**
-   - Ja, verwenden Sie aus Effizienzgründen eine Schleife oder Stapelverarbeitung.
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar. Für die langfristige Nutzung ist ein Lizenzkauf oder der Erwerb einer vorübergehenden Lizenz erforderlich.
-5. **Welche Leistungsprobleme treten bei großen Präsentationen häufig auf?**
-   - Speicherverwaltung und Verarbeitungszeit können eine Herausforderung darstellen. Optimieren Sie die Ressourcen und ziehen Sie asynchrone Methoden in Betracht.
+
+**Wie behebe ich Dateipfadfehler?**  
+Stellen Sie sicher, dass die Pfade korrekt sind und von der Laufzeitumgebung Ihrer Anwendung aus darauf zugegriffen werden kann.
+
+**Was passiert, wenn meine HTML-Ausgabe keine Notizen enthält?**  
+Verifizieren `htmlOpt.HtmlFormatter` ist so eingestellt, dass die Dokumentstruktur mit Notizen enthalten ist.
+
+**Kann ich Präsentationen in großen Mengen konvertieren?**  
+Ja, verwenden Sie aus Effizienzgründen eine Schleife oder Stapelverarbeitung.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Eine kostenlose Testversion ist verfügbar. Für die langfristige Nutzung ist ein Lizenzkauf oder der Erwerb einer vorübergehenden Lizenz erforderlich.
+
+**Welche Leistungsprobleme treten bei großen Präsentationen häufig auf?**  
+Speicherverwaltung und Verarbeitungszeit können eine Herausforderung darstellen. Optimieren Sie die Ressourcen und ziehen Sie asynchrone Methoden in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -138,20 +138,21 @@ Udało Ci się już nauczyć, jak konwertować prezentacje PowerPoint na pliki G
 Gotowy do rozpoczęcia konwersji? Wdróż te kroki i zobacz, jak przekształcą one udostępnianie prezentacji!
 
 ## Sekcja FAQ
-1. **Jakie formaty oprócz GIF obsługuje Aspose.Slides?**
-   - Aspose.Slides obsługuje eksportowanie do formatu PDF, obrazów (JPEG/PNG), HTML itp.
 
-2. **Czy mogę dostosować jakość eksportowanego pliku GIF?**
-   - Tak, modyfikuj `TransitionFps` Aby uzyskać płynniejsze animacje lub zmienić rozmiar klatki w celu kontroli jakości.
+**Jakie formaty oprócz GIF obsługuje Aspose.Slides?**  
+Aspose.Slides obsługuje eksportowanie do formatu PDF, obrazów (JPEG/PNG), HTML itp.
 
-3. **Czy istnieje limit slajdów, które można przekonwertować?**
-   - Podstawowym ograniczeniem są zasoby systemowe; większe prezentacje mogą wymagać większej ilości pamięci i mocy obliczeniowej.
+**Czy mogę dostosować jakość eksportowanego pliku GIF?**  
+Tak, modyfikuj `TransitionFps` Aby uzyskać płynniejsze animacje lub zmienić rozmiar klatki w celu kontroli jakości.
 
-4. **Jak radzić sobie z licencjami w przypadku długoterminowych projektów?**
-   - Warto rozważyć zakup licencji komercyjnej od Aspose, aby zapewnić sobie nieprzerwane korzystanie bez ograniczeń okresowych.
+**Czy istnieje limit slajdów, które można przekonwertować?**  
+Podstawowym ograniczeniem są zasoby systemowe; większe prezentacje mogą wymagać większej ilości pamięci i mocy obliczeniowej.
 
-5. **Czy tę funkcję można wykorzystać w aplikacjach internetowych?**
-   - Tak, zintegruj go z ASP.NET lub innymi usługami sieciowymi opartymi na technologii .NET.
+**Jak radzić sobie z licencjami w przypadku długoterminowych projektów?**  
+Warto rozważyć zakup licencji komercyjnej od Aspose, aby zapewnić sobie nieprzerwane korzystanie bez ograniczeń okresowych.
+
+**Czy tę funkcję można wykorzystać w aplikacjach internetowych?**  
+Tak, zintegruj go z ASP.NET lub innymi usługami sieciowymi opartymi na technologii .NET.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -180,22 +180,17 @@ Başlamaya hazır mısınız? Ziyaret edin [Java belgeleri için Aspose.Slides](
 
 ## SSS Bölümü
 
-1. **Maven veya Gradle kullanarak Aspose.Slides'ı nasıl kurarım?**
-   
-   Maven veya Gradle aracılığıyla bağımlılıklar eklemek için "Java için Aspose.Slides Kurulumu" bölümünde özetlenen adımları izleyin.
+**Maven veya Gradle kullanarak Aspose.Slides'ı nasıl kurarım?**  
+Maven veya Gradle aracılığıyla bağımlılıklar eklemek için "Java için Aspose.Slides Kurulumu" bölümünde özetlenen adımları izleyin.
 
-2. **Matematik denklemlerim düzgün görüntülenmiyorsa ne yapmalıyım?**
-   
-   Kontrol et `MathematicalText` biçimlendirmeyi kontrol edin ve tüm birleşimlerin ve üst simgelerin düzgün ayarlandığından emin olun.
+**Matematik denklemlerim düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Kontrol et `MathematicalText` biçimlendirmeyi kontrol edin ve tüm birleşimlerin ve üst simgelerin düzgün ayarlandığından emin olun.
 
-3. **Aspose.Slides for Java'yı ticari uygulamalarda kullanabilir miyim?**
-   
-   Evet, ancak bir lisans almanız gerekecek [Aspose](https://purchase.aspose.com/buy).
+**Aspose.Slides for Java'yı ticari uygulamalarda kullanabilir miyim?**  
+Evet, ancak bir lisans almanız gerekecek [Aspose](https://purchase.aspose.com/buy).
 
-4. **Diğer programlama dilleri için destek var mı?**
-   
-   Evet, Aspose .NET, C++ ve daha fazlası için kütüphaneler sunuyor.
+**Diğer programlama dilleri için destek var mı?**  
+Evet, Aspose .NET, C++ ve daha fazlası için kütüphaneler sunuyor.
 
-5. **Büyük sunumlarla çalışırken performansı nasıl optimize edebilirim?**
-   
-   Kaynakları etkin bir şekilde yönetin ve kullanılmayan nesneleri derhal elden çıkarın.
+**Büyük sunumlarla çalışırken performansı nasıl optimize edebilirim?**  
+Kaynakları etkin bir şekilde yönetin ve kullanılmayan nesneleri derhal elden çıkarın.

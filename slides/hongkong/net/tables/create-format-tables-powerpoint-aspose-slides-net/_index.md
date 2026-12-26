@@ -154,16 +154,21 @@ pres.Save(outputFilePath, Aspose.Slides.Export.SaveFormat.Pptx);
 下一步包括探索高級幻燈片自訂選項或將 Aspose.Slides 整合到更大的應用程式中。今天就在您的專案中嘗試一下吧！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 它是一個允許開發人員以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **我可以將 Aspose.Slides 用於商業用途嗎？**
-   - 是的，從 Aspose 購買適當的許可證。
-3. **如何處理表中的大型資料集？**
-   - 考慮將資料分成多個投影片或使用高效率的記憶體管理技術。
-4. **除了 PPTX 之外，還支援其他檔案格式嗎？**
-   - 是的，Aspose.Slides 支援各種 PowerPoint 和簡報格式，如 PDF 和圖像。
-5. **如果我的表格邊框沒有如預期顯示怎麼辦？**
-   - 確保您的邊框設定正確指定；檢查更新或查閱文件以了解已知問題。
+
+**什麼是 Aspose.Slides for .NET？**  
+它是一個允許開發人員以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**我可以將 Aspose.Slides 用於商業用途嗎？**  
+是的，從 Aspose 購買適當的許可證。
+
+**如何處理表中的大型資料集？**  
+考慮將資料分成多個投影片或使用高效率的記憶體管理技術。
+
+**除了 PPTX 之外，還支援其他檔案格式嗎？**  
+是的，Aspose.Slides 支援各種 PowerPoint 和簡報格式，如 PDF 和圖像。
+
+**如果我的表格邊框沒有如預期顯示怎麼辦？**  
+確保您的邊框設定正確指定；檢查更新或查閱文件以了解已知問題。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

@@ -172,20 +172,20 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 속성을 효율적으로 업�
 
 ## FAQ 섹션
 
-1. **Aspose.Slides를 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작한 후 장기 테스트를 위해 임시 라이선스를 요청할 수 있습니다.
+**Aspose.Slides를 무료로 사용할 수 있나요?**  
+네, 무료 체험판으로 시작한 후 장기 테스트를 위해 임시 라이선스를 요청할 수 있습니다.
 
-2. **Aspose.Slides는 어떤 파일 형식을 지원하나요?**
-   - PPTX, ODP 등 다양한 프레젠테이션 형식을 지원합니다.
+**Aspose.Slides는 어떤 파일 형식을 지원하나요?**  
+PPTX, ODP 등 다양한 프레젠테이션 형식을 지원합니다.
 
-3. **코드에서 라이선스 오류를 어떻게 처리하나요?**
-   - 라이브러리의 기능을 사용하기 전에 라이선스 파일이 올바르게 참조되고 초기화되었는지 확인하세요.
+**코드에서 라이선스 오류를 어떻게 처리하나요?**  
+라이브러리의 기능을 사용하기 전에 라이선스 파일이 올바르게 참조되고 초기화되었는지 확인하세요.
 
-4. **Aspose.Slides를 다른 .NET 애플리케이션과 함께 사용할 수 있나요?**
-   - 네, .NET Core, .NET 5/6 등 다양한 .NET 환경과 호환됩니다.
+**Aspose.Slides를 다른 .NET 애플리케이션과 함께 사용할 수 있나요?**  
+네, .NET Core, .NET 5/6 등 다양한 .NET 환경과 호환됩니다.
 
-5. **Aspose.Slides에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 공식을 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
+**Aspose.Slides에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+공식을 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 더 자세히 알아보세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

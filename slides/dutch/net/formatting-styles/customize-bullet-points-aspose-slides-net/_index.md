@@ -184,20 +184,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch bewerken van PowerPoint-presentaties.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch bewerken van PowerPoint-presentaties.
 
-2. **Hoe verkrijg ik een licentie voor Aspose.Slides?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een tijdelijke proeflicentie te kopen of te verkrijgen.
+**Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een tijdelijke proeflicentie te kopen of te verkrijgen.
 
-3. **Kan ik de opsommingstekenstijl in realtime wijzigen tijdens een presentatie?**
-   - Dynamische wijzigingen vergen een specifieke instelling, maar met deze functie kunt u vooraf dia's met verschillende stijlen voorbereiden.
+**Kan ik de opsommingstekenstijl in realtime wijzigen tijdens een presentatie?**  
+Dynamische wijzigingen vergen een specifieke instelling, maar met deze functie kunt u vooraf dia's met verschillende stijlen voorbereiden.
 
-4. **Welke bestandsformaten ondersteunt Aspose.Slides?**
-   - Het ondersteunt verschillende formaten zoals PPTX, PDF en meer; zie [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor meer informatie.
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Het ondersteunt verschillende formaten zoals PPTX, PDF en meer; zie [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor meer informatie.
 
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose communityforum](https://forum.aspose.com/c/slides/11) voor hulp van andere ontwikkelaars en Aspose-personeel.
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose communityforum](https://forum.aspose.com/c/slides/11) voor hulp van andere ontwikkelaars en Aspose-personeel.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

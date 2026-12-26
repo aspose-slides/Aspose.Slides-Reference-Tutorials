@@ -166,20 +166,20 @@ Prêt à améliorer vos compétences en automatisation PowerPoint ? Mettez en p
 
 ## Section FAQ
 
-1. **Comment gérer efficacement de grandes présentations ?**
-   - Décomposez les opérations, chargez uniquement les diapositives nécessaires et utilisez-les `using` déclarations visant à gérer efficacement les ressources.
+**Comment gérer efficacement de grandes présentations ?**  
+Décomposez les opérations, chargez uniquement les diapositives nécessaires et utilisez-les `using` déclarations visant à gérer efficacement les ressources.
 
-2. **Aspose.Slides peut-il modifier d’autres éléments comme des graphiques ou des tableaux ?**
-   - Oui ! Explorez la documentation complète de la bibliothèque pour découvrir des fonctionnalités allant au-delà des modifications SmartArt.
+**Aspose.Slides peut-il modifier d’autres éléments comme des graphiques ou des tableaux ?**  
+Oui ! Explorez la documentation complète de la bibliothèque pour découvrir des fonctionnalités allant au-delà des modifications SmartArt.
 
-3. **Quels sont les conseils de dépannage courants lorsqu’une présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects, vérifiez les autorisations d'écriture et vérifiez que tous les objets sont correctement supprimés avant l'enregistrement.
+**Quels sont les conseils de dépannage courants lorsqu’une présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects, vérifiez les autorisations d'écriture et vérifiez que tous les objets sont correctement supprimés avant l'enregistrement.
 
-4. **Comment mettre à jour plusieurs présentations simultanément ?**
-   - Implémentez le traitement par lots en parcourant une collection de fichiers et en appliquant vos modifications au sein de la même session.
+**Comment mettre à jour plusieurs présentations simultanément ?**  
+Implémentez le traitement par lots en parcourant une collection de fichiers et en appliquant vos modifications au sein de la même session.
 
-5. **Où puis-je trouver une assistance supplémentaire pour Aspose.Slides ?**
-   - Visite [Forum d'Aspose](https://forum.aspose.com/c/slides/11) ou consultez leur documentation complète pour obtenir des conseils.
+**Où puis-je trouver une assistance supplémentaire pour Aspose.Slides ?**  
+Visite [Forum d'Aspose](https://forum.aspose.com/c/slides/11) ou consultez leur documentation complète pour obtenir des conseils.
 
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

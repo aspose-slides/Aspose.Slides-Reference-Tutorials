@@ -108,16 +108,22 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 现在您已经学习了如何使用 Aspose.Slides for Python 将 PowerPoint 幻灯片导出为 SVG 文件。此功能可以增强您在不同平台之间以可扩展格式共享和呈现信息的方式。您可以尝试在您的项目中实施此解决方案，或探索 Aspose.Slides 的其他功能，以进一步利用其功能。
 准备好进一步提升你的技能了吗？深入了解其他文档，体验更高级的功能，或联系 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 一个功能丰富的库，允许开发人员以编程方式操作 PowerPoint 文件。
-2. **我可以一次导出多张幻灯片吗？**
-   - 是的，迭代 `pres.slides` 并致电 `save_slide_as_svg()` 每张幻灯片。
-3. **Aspose.Slides 支持哪些文件格式？**
-   - 它支持多种演示格式，包括PPTX、PDF、PNG、JPEG等。
-4. **我需要购买生产使用许可证吗？**
-   - 是的，评估后需要购买许可证才能获得不受限制的完整功能。
-5. **如何高效地处理大型演示文稿？**
-   - 分批处理幻灯片并通过及时关闭文件来确保适当的资源管理。
+
+**什么是 Aspose.Slides？**  
+一个功能丰富的库，允许开发人员以编程方式操作 PowerPoint 文件。
+
+**我可以一次导出多张幻灯片吗？**  
+是的，迭代 `pres.slides` 并致电 `save_slide_as_svg()` 每张幻灯片。
+
+**Aspose.Slides 支持哪些文件格式？**  
+它支持多种演示格式，包括PPTX、PDF、PNG、JPEG等。
+
+**我需要购买生产使用许可证吗？**  
+是的，评估后需要购买许可证才能获得不受限制的完整功能。
+
+**如何高效地处理大型演示文稿？**  
+分批处理幻灯片并通过及时关闭文件来确保适当的资源管理。
+
 ## 资源
 - [文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

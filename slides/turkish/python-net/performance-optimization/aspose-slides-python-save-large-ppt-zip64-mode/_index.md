@@ -134,16 +134,20 @@ Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın ve kusu
 
 ## SSS Bölümü
 
-1. **ZIP64 modu nedir ve neden önemlidir?**
-   - ZIP64 modu, kapsamlı veri sunumları için gerekli olan boyut sınırlarına ulaşılmadan büyük dosyaların kaydedilmesine olanak tanır.
-2. **Sunumumun ZIP64 sıkıştırmasına ihtiyacı olup olmadığını nasıl anlarım?**
-   - Dosya boyutunuz 4 GB'ı geçiyorsa veya çok sayıda gömülü medyayla uğraşıyorsanız, ZIP64 kullanmayı düşünün.
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü test amaçlı tüm işlevleri kullanmanızı sağlar.
-4. **Python'da sunumları kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya boyutu sınırlamaları ve kütüphane sürüm çakışmaları sıklıkla karşılaşılan sorunlardır.
-5. **Aspose.Slides'ı Python ile kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Kontrol et [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
+**ZIP64 modu nedir ve neden önemlidir?**  
+ZIP64 modu, kapsamlı veri sunumları için gerekli olan boyut sınırlarına ulaşılmadan büyük dosyaların kaydedilmesine olanak tanır.
+
+**Sunumumun ZIP64 sıkıştırmasına ihtiyacı olup olmadığını nasıl anlarım?**  
+Dosya boyutunuz 4 GB'ı geçiyorsa veya çok sayıda gömülü medyayla uğraşıyorsanız, ZIP64 kullanmayı düşünün.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü test amaçlı tüm işlevleri kullanmanızı sağlar.
+
+**Python'da sunumları kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya boyutu sınırlamaları ve kütüphane sürüm çakışmaları sıklıkla karşılaşılan sorunlardır.
+
+**Aspose.Slides'ı Python ile kullanma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kontrol et [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

@@ -156,16 +156,20 @@ Uzmanlığınızı derinleştirmek için Aspose.Slides'ın ek özelliklerini ke�
 
 ## SSS Bölümü
 
-1. **PPTX dışındaki formatlardaki sunumları dönüştürebilir miyim?**
-   - Evet, Aspose.Slides dönüştürmeler için PPT ve PDF gibi çeşitli formatları destekler.
-2. **Dönüştürdüğüm Markdown düzgün görünmüyorsa ne yapmalıyım?**
-   - Dışa aktarma ayarlarınızı kontrol edin ve doğru olanı seçtiğinizden emin olun `MarkdownExportType`.
-3. **Dönüştürme sırasında büyük sunumları nasıl yönetirim?**
-   - Sunumları bölmeyi veya JVM bellek tahsisini artırmayı düşünün.
-4. **Bu yöntem bir CI/CD boru hattında otomatikleştirilebilir mi?**
-   - Kesinlikle! Aspose.Slides otomasyon için derleme betiklerine entegre edilebilir.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**PPTX dışındaki formatlardaki sunumları dönüştürebilir miyim?**  
+Evet, Aspose.Slides dönüştürmeler için PPT ve PDF gibi çeşitli formatları destekler.
+
+**Dönüştürdüğüm Markdown düzgün görünmüyorsa ne yapmalıyım?**  
+Dışa aktarma ayarlarınızı kontrol edin ve doğru olanı seçtiğinizden emin olun `MarkdownExportType`.
+
+**Dönüştürme sırasında büyük sunumları nasıl yönetirim?**  
+Sunumları bölmeyi veya JVM bellek tahsisini artırmayı düşünün.
+
+**Bu yöntem bir CI/CD boru hattında otomatikleştirilebilir mi?**  
+Kesinlikle! Aspose.Slides otomasyon için derleme betiklerine entegre edilebilir.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı API referanslarını şu adreste keşfedin: [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/).

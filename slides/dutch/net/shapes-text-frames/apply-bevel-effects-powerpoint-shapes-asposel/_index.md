@@ -162,16 +162,21 @@ In deze tutorial hebben we laten zien hoe je afschuiningseffecten kunt toepassen
 - Ontdek de extra functies in Aspose.Slides voor nog meer aanpassingsopties.
 
 ## FAQ-sectie
-1. **Kan ik afschuiningseffecten op elke vorm toepassen?**
-   Ja, u kunt afschuiningseffecten toepassen op de meeste vormen die door Aspose.Slides worden ondersteund.
-2. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**
-   U hebt .NET Framework of Core nodig en een compatibele IDE zoals Visual Studio.
-3. **Hoe beheer ik licenties voor Aspose.Slides?**
-   Beheer uw licentie via de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) of koop de volledige versie op hun site.
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   Ja, bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
-5. **Kan Aspose.Slides worden geïntegreerd met andere systemen?**
-   Ja, het kan samen met diverse .NET-toepassingen en -services worden gebruikt om de functionaliteit te verbeteren.
+
+**Kan ik afschuiningseffecten op elke vorm toepassen?**  
+Ja, u kunt afschuiningseffecten toepassen op de meeste vormen die door Aspose.Slides worden ondersteund.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**  
+U hebt .NET Framework of Core nodig en een compatibele IDE zoals Visual Studio.
+
+**Hoe beheer ik licenties voor Aspose.Slides?**  
+Beheer uw licentie via de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) of koop de volledige versie op hun site.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
+
+**Kan Aspose.Slides worden geïntegreerd met andere systemen?**  
+Ja, het kan samen met diverse .NET-toepassingen en -services worden gebruikt om de functionaliteit te verbeteren.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose Slides-documentatie](https://reference.aspose.com/slides/net/).

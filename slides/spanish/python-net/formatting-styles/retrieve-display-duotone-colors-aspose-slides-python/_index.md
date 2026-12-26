@@ -125,16 +125,21 @@ Has aprendido a recuperar y mostrar colores duotono efectivos con Aspose.Slides 
 - Considere automatizar la creación de presentaciones para informes o actualizaciones periódicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Slides?**
-   - Instalar a través de pip y explorar el [documentación](https://reference.aspose.com/slides/python-net/) para una guía completa.
-2. **¿Puedo usar efectos duotono en todos los tipos de diapositivas?**
-   - Los efectos duotono se pueden aplicar a diapositivas con imágenes de fondo configuradas en formato de relleno de imagen.
-3. **¿Qué pasa si mi presentación no muestra los colores correctamente?**
-   - Asegúrese de que su archivo de presentación tenga el formato correcto y admita las funciones requeridas.
-4. **¿Cómo puedo ampliar la licencia de prueba gratuita?**
-   - Considere comprar una licencia temporal o completa para uso prolongado.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para asistencia comunitaria y asesoramiento de expertos.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides?**  
+Instalar a través de pip y explorar el [documentación](https://reference.aspose.com/slides/python-net/) para una guía completa.
+
+**¿Puedo usar efectos duotono en todos los tipos de diapositivas?**  
+Los efectos duotono se pueden aplicar a diapositivas con imágenes de fondo configuradas en formato de relleno de imagen.
+
+**¿Qué pasa si mi presentación no muestra los colores correctamente?**  
+Asegúrese de que su archivo de presentación tenga el formato correcto y admita las funciones requeridas.
+
+**¿Cómo puedo ampliar la licencia de prueba gratuita?**  
+Considere comprar una licencia temporal o completa para uso prolongado.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para asistencia comunitaria y asesoramiento de expertos.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

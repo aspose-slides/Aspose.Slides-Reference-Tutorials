@@ -171,16 +171,21 @@ Para mejorar aún más sus habilidades:
 ¿Listo para dar el siguiente paso? ¡Intenta implementar esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo clonar varias diapositivas a la vez?**
-   - Utilice un bucle para iterar sobre los índices de diapositivas deseados y aplicar `addClone` para cada uno.
-2. **¿Puedo modificar una diapositiva clonada antes de agregarla a otra presentación?**
-   - Sí, manipule la diapositiva utilizando los métodos API de Aspose.Slides antes de clonar.
-3. **¿Qué pasa si mis presentaciones están en diferentes formatos?**
-   - Asegúrese de que los formatos sean consistentes o conviértalos según sea necesario utilizando las funciones de conversión de Aspose.Slides.
-4. **¿Existe un límite en la cantidad de diapositivas que puedo clonar?**
-   - El límite práctico lo dictan las capacidades de memoria y rendimiento de su sistema.
-5. **¿Cómo manejo las excepciones durante la clonación?**
-   - Utilice bloques try-catch alrededor de operaciones críticas para gestionar errores potenciales con elegancia.
+
+**¿Cómo puedo clonar varias diapositivas a la vez?**  
+Utilice un bucle para iterar sobre los índices de diapositivas deseados y aplicar `addClone` para cada uno.
+
+**¿Puedo modificar una diapositiva clonada antes de agregarla a otra presentación?**  
+Sí, manipule la diapositiva utilizando los métodos API de Aspose.Slides antes de clonar.
+
+**¿Qué pasa si mis presentaciones están en diferentes formatos?**  
+Asegúrese de que los formatos sean consistentes o conviértalos según sea necesario utilizando las funciones de conversión de Aspose.Slides.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo clonar?**  
+El límite práctico lo dictan las capacidades de memoria y rendimiento de su sistema.
+
+**¿Cómo manejo las excepciones durante la clonación?**  
+Utilice bloques try-catch alrededor de operaciones críticas para gestionar errores potenciales con elegancia.
 
 ## Recursos
 - [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

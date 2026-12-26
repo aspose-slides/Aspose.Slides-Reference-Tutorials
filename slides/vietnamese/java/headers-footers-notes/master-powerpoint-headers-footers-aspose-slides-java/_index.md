@@ -168,16 +168,20 @@ Thử nghiệm với nhiều văn bản giữ chỗ khác nhau và khám phá c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu cần quản lý tiêu đề trên nhiều slide?**
-   - Sử dụng một vòng lặp thông qua `presentation.getSlides()` và áp dụng các thay đổi cho từng slide `HeaderFooterManager`.
-2. **Tôi có thể thay đổi văn bản chân trang một cách linh hoạt dựa trên nội dung không?**
-   - Có, bạn có thể thiết lập các văn bản khác nhau bằng cách truy cập thông tin trang chiếu cụ thể trong mã của mình.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Xử lý các slide theo từng đợt và sử dụng chức năng thu gom rác của Java một cách hiệu quả để quản lý việc sử dụng bộ nhớ.
-4. **Phiên bản dùng thử miễn phí của Aspose.Slides có những hạn chế gì?**
-   - Bản dùng thử miễn phí cho phép truy cập vào tất cả các tính năng nhưng có thể có hạn chế về kích thước tệp hoặc thời lượng.
-5. **Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**
-   - Chắc chắn rồi! Bạn có thể sử dụng nó cùng với các khung Java cho ứng dụng web, ứng dụng máy tính để bàn, v.v.
+**Tôi phải làm sao nếu cần quản lý tiêu đề trên nhiều slide?**  
+Sử dụng một vòng lặp thông qua `presentation.getSlides()` và áp dụng các thay đổi cho từng slide `HeaderFooterManager`.
+
+**Tôi có thể thay đổi văn bản chân trang một cách linh hoạt dựa trên nội dung không?**  
+Có, bạn có thể thiết lập các văn bản khác nhau bằng cách truy cập thông tin trang chiếu cụ thể trong mã của mình.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Xử lý các slide theo từng đợt và sử dụng chức năng thu gom rác của Java một cách hiệu quả để quản lý việc sử dụng bộ nhớ.
+
+**Phiên bản dùng thử miễn phí của Aspose.Slides có những hạn chế gì?**  
+Bản dùng thử miễn phí cho phép truy cập vào tất cả các tính năng nhưng có thể có hạn chế về kích thước tệp hoặc thời lượng.
+
+**Tôi có thể tích hợp Aspose.Slides với các hệ thống khác không?**  
+Chắc chắn rồi! Bạn có thể sử dụng nó cùng với các khung Java cho ứng dụng web, ứng dụng máy tính để bàn, v.v.
 
 ## Tài nguyên
 

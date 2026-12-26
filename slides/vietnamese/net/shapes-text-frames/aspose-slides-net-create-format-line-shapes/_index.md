@@ -176,11 +176,11 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản .NET tối thiểu cần có cho Aspose.Slides là bao nhiêu?**
-   - Aspose.Slides hỗ trợ .NET Framework 4.0 trở lên cũng như .NET Core 2.0+.
+**Phiên bản .NET tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Aspose.Slides hỗ trợ .NET Framework 4.0 trở lên cũng như .NET Core 2.0+.
 
-2. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện tương tự cho Java, C++, PHP, Python, v.v.
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho Java, C++, PHP, Python, v.v.
 
-3. **Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng cấu trúc dữ liệu hiệu quả, xử lý hàng loạt và loại bỏ các đối tượng sau khi sử dụng để tối ưu hóa hiệu suất.
+**Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng cấu trúc dữ liệu hiệu quả, xử lý hàng loạt và loại bỏ các đối tượng sau khi sử dụng để tối ưu hóa hiệu suất.

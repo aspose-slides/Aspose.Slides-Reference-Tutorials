@@ -140,11 +140,21 @@ Ora hai imparato a controllare l'audio negli effetti di animazione utilizzando A
 Sentiti libero di implementare queste soluzioni nei tuoi progetti e di condividere qualsiasi feedback o domanda tu possa avere!
 
 ## Sezione FAQ
-1. **Che cosa è il `StopPreviousSound` proprietà?** Interrompe qualsiasi suono precedente quando viene attivato un nuovo effetto di animazione su una diapositiva.
-2. **Come faccio a installare Aspose.Slides per .NET?** Utilizzo `.NET CLI`, Package Manager Console o NuGet UI come illustrato in precedenza in questa guida.
-3. **Potere `StopPreviousSound` può essere utilizzato con tutti i tipi di suoni?** Sì, funziona con qualsiasi suono associato agli effetti di animazione di una diapositiva.
-4. **Dove posso trovare altre risorse per Aspose.Slides?** Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) e altri link alle risorse forniti.
-5. **Cosa devo fare se la mia presentazione non viene salvata correttamente?** Assicurati che tutti i percorsi dei file siano corretti e controlla i permessi di scrittura dei file nella directory specificata.
+
+**Che cosa è il `StopPreviousSound` proprietà?**  
+Interrompe qualsiasi suono precedente quando viene attivato un nuovo effetto di animazione su una diapositiva.
+
+**Come faccio a installare Aspose.Slides per .NET?**  
+Utilizzo `.NET CLI`, Package Manager Console o NuGet UI come illustrato in precedenza in questa guida.
+
+**Potere `StopPreviousSound` può essere utilizzato con tutti i tipi di suoni?**  
+Sì, funziona con qualsiasi suono associato agli effetti di animazione di una diapositiva.
+
+**Dove posso trovare altre risorse per Aspose.Slides?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net/) e altri link alle risorse forniti.
+
+**Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
+Assicurati che tutti i percorsi dei file siano corretti e controlla i permessi di scrittura dei file nella directory specificata.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

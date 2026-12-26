@@ -199,20 +199,20 @@ W tym samouczku nauczyłeś się, jak tworzyć i formatować tabele w programie 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Dodaj zależność za pomocą Maven lub Gradle, albo pobierz ją bezpośrednio ze strony z wydaniami Aspose.
+**Jak zainstalować Aspose.Slides dla Java?**  
+Dodaj zależność za pomocą Maven lub Gradle, albo pobierz ją bezpośrednio ze strony z wydaniami Aspose.
 
-2. **Czy mogę połączyć więcej niż dwie sąsiadujące komórki?**
-   - Tak, możesz określić zakres wierszy i kolumn do scalenia za pomocą `mergeCells()` metoda.
+**Czy mogę połączyć więcej niż dwie sąsiadujące komórki?**  
+Tak, możesz określić zakres wierszy i kolumn do scalenia za pomocą `mergeCells()` metoda.
 
-3. **Co zrobić, jeśli plik prezentacji nie zapisuje się prawidłowo?**
-   - Sprawdź, czy ścieżka wyjściowa jest prawidłowa i czy Twoja aplikacja ma uprawnienia zapisu do tego katalogu.
+**Co zrobić, jeśli plik prezentacji nie zapisuje się prawidłowo?**  
+Sprawdź, czy ścieżka wyjściowa jest prawidłowa i czy Twoja aplikacja ma uprawnienia zapisu do tego katalogu.
 
-4. **Jak podział komórek wpływa na komórki scalone?**
-   - Podzielenie scalonej komórki powoduje jej podział na mniejsze jednostki, które można dostosować według potrzeb.
+**Jak podział komórek wpływa na komórki scalone?**  
+Podzielenie scalonej komórki powoduje jej podział na mniejsze jednostki, które można dostosować według potrzeb.
 
-5. **Czy Aspose.Slides Java jest darmowy?**
-   - Możesz zacząć od wersji próbnej. Jednak w celu kontynuowania użytkowania po zakończeniu okresu testowego musisz zakupić licencję lub ubiegać się o licencję tymczasową.
+**Czy Aspose.Slides Java jest darmowy?**  
+Możesz zacząć od wersji próbnej. Jednak w celu kontynuowania użytkowania po zakończeniu okresu testowego musisz zakupić licencję lub ubiegać się o licencję tymczasową.
 
 ## Zasoby
 - [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

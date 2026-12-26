@@ -144,16 +144,20 @@ Tại sao không thử triển khai cấp phép theo mét trong dự án tiếp 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cấp phép theo lưu lượng là gì?**
-   - Cho phép bạn thanh toán dựa trên mức sử dụng thực tế, tối ưu hóa chi phí bằng cách ngăn ngừa tình trạng sử dụng quá mức.
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn.
-3. **Có thể sử dụng giấy phép theo định mức với các sản phẩm Aspose khác không?**
-   - Có, các tính năng tương tự có sẵn trên nhiều API Aspose cho nhiều nền tảng khác nhau.
-4. **Điều gì xảy ra nếu giới hạn API của tôi bị vượt quá?**
-   - Việc sử dụng sẽ dừng lại cho đến chu kỳ thanh toán tiếp theo của bạn hoặc khi các nguồn lực bổ sung được phân bổ.
-5. **Tôi có thể khắc phục sự cố liên quan đến cấp phép theo định mức như thế nào?**
-   - Kiểm tra tính hợp lệ của khóa và theo dõi việc sử dụng API để xác định các vấn đề tiềm ẩn.
+**Cấp phép theo lưu lượng là gì?**  
+Cho phép bạn thanh toán dựa trên mức sử dụng thực tế, tối ưu hóa chi phí bằng cách ngăn ngừa tình trạng sử dụng quá mức.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn.
+
+**Có thể sử dụng giấy phép theo định mức với các sản phẩm Aspose khác không?**  
+Có, các tính năng tương tự có sẵn trên nhiều API Aspose cho nhiều nền tảng khác nhau.
+
+**Điều gì xảy ra nếu giới hạn API của tôi bị vượt quá?**  
+Việc sử dụng sẽ dừng lại cho đến chu kỳ thanh toán tiếp theo của bạn hoặc khi các nguồn lực bổ sung được phân bổ.
+
+**Tôi có thể khắc phục sự cố liên quan đến cấp phép theo định mức như thế nào?**  
+Kiểm tra tính hợp lệ của khóa và theo dõi việc sử dụng API để xác định các vấn đề tiềm ẩn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

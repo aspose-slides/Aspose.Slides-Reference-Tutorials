@@ -148,20 +148,20 @@ Considere explorar mais recursos na biblioteca Aspose.Slides para melhorar ainda
 
 ## Seção de perguntas frequentes
 
-1. **O que são slides mestres?**
-   - Os slides mestres funcionam como modelos que definem o design e o layout usados em uma apresentação do PowerPoint.
+**O que são slides mestres?**  
+Os slides mestres funcionam como modelos que definem o design e o layout usados em uma apresentação do PowerPoint.
 
-2. **Como posso solicitar uma licença para o Aspose.Slides?**
-   - Siga as etapas descritas na seção "Configurando o Aspose.Slides para .NET" para aplicar o arquivo de licença adquirido ou de avaliação.
+**Como posso solicitar uma licença para o Aspose.Slides?**  
+Siga as etapas descritas na seção "Configurando o Aspose.Slides para .NET" para aplicar o arquivo de licença adquirido ou de avaliação.
 
-3. **Essa otimização pode melhorar os tempos de carregamento?**
-   - Sim, remover conteúdo não utilizado reduz o tamanho do arquivo e pode levar a tempos de carregamento mais rápidos durante as apresentações.
+**Essa otimização pode melhorar os tempos de carregamento?**  
+Sim, remover conteúdo não utilizado reduz o tamanho do arquivo e pode levar a tempos de carregamento mais rápidos durante as apresentações.
 
-4. **É seguro remover slides mestres automaticamente?**
-   - O Aspose.Slides garante que apenas slides mestres realmente não utilizados sejam removidos, protegendo a integridade da sua apresentação.
+**É seguro remover slides mestres automaticamente?**  
+O Aspose.Slides garante que apenas slides mestres realmente não utilizados sejam removidos, protegendo a integridade da sua apresentação.
 
-5. **Como lidar com apresentações grandes com muitos slides?**
-   - Considere dividir apresentações grandes em segmentos menores ou otimizá-las incrementalmente para gerenciar o uso de recursos de forma eficaz.
+**Como lidar com apresentações grandes com muitos slides?**  
+Considere dividir apresentações grandes em segmentos menores ou otimizá-las incrementalmente para gerenciar o uso de recursos de forma eficaz.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

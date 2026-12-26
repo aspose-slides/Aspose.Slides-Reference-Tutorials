@@ -127,16 +127,21 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 不妨在下次演讲中尝试运用这些技巧！分享你的成果或遇到的挑战——我们期待你的反馈！
 
 ## 常见问题解答部分
-1. **BasicBlockList 和 BasicProcess 布局之间有什么区别？**
-   - `BasicBlockList` 非常适合简单的要点，而 `BasicProcess` 适合逐步的过程。
-2. **我可以使用 Aspose.Slides 更改 SmartArt 颜色吗？**
-   - 是的，您可以通过 SmartArt 对象的属性自定义颜色。
-3. **处理大型演示文稿时如何确保最佳性能？**
-   - 正确处理对象并监控内存使用情况以保持效率。
-4. **所有使用 Aspose.Slides 的情况都需要许可证吗？**
-   - 非试用、商业用途需要临时或完整许可证。
-5. **如果我遇到问题，有哪些支持选项？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
+
+**BasicBlockList 和 BasicProcess 布局之间有什么区别？**  
+`BasicBlockList` 非常适合简单的要点，而 `BasicProcess` 适合逐步的过程。
+
+**我可以使用 Aspose.Slides 更改 SmartArt 颜色吗？**  
+是的，您可以通过 SmartArt 对象的属性自定义颜色。
+
+**处理大型演示文稿时如何确保最佳性能？**  
+正确处理对象并监控内存使用情况以保持效率。
+
+**所有使用 Aspose.Slides 的情况都需要许可证吗？**  
+非试用、商业用途需要临时或完整许可证。
+
+**如果我遇到问题，有哪些支持选项？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
 
 ## 资源
 - **文档**：https://reference.aspose.com/slides/net/

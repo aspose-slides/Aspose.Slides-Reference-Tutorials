@@ -132,16 +132,20 @@ Klaar voor de volgende stap? Implementeer deze technieken in uw projecten en ont
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides op Linux?**
-   - Gebruik de .NET CLI met `dotnet add package Aspose.Slides` of uw favoriete pakketbeheerder.
-2. **Kan ik lettertypen in PDF's beheren met Aspose.Slides?**
-   - Ja, Aspose biedt ook een speciale bibliotheek voor PDF-lettertypebeheer.
-3. **Wat als een lettertype niet in de opgehaalde lettertypereeks staat?**
-   - Controleer of alle dia's zijn geladen en controleer of er afbeeldingen of grafieken zijn ingesloten die verschillende lettertypen gebruiken.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Verwerk één dia tegelijk en gooi objecten weg zodra ze niet meer nodig zijn.
-5. **Is er een manier om lettertype-updates voor meerdere bestanden te automatiseren?**
-   - Gebruik batchverwerkingsscripts om wijzigingen consistent toe te passen in uw presentatiebibliotheek.
+**Hoe installeer ik Aspose.Slides op Linux?**  
+Gebruik de .NET CLI met `dotnet add package Aspose.Slides` of uw favoriete pakketbeheerder.
+
+**Kan ik lettertypen in PDF's beheren met Aspose.Slides?**  
+Ja, Aspose biedt ook een speciale bibliotheek voor PDF-lettertypebeheer.
+
+**Wat als een lettertype niet in de opgehaalde lettertypereeks staat?**  
+Controleer of alle dia's zijn geladen en controleer of er afbeeldingen of grafieken zijn ingesloten die verschillende lettertypen gebruiken.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Verwerk één dia tegelijk en gooi objecten weg zodra ze niet meer nodig zijn.
+
+**Is er een manier om lettertype-updates voor meerdere bestanden te automatiseren?**  
+Gebruik batchverwerkingsscripts om wijzigingen consistent toe te passen in uw presentatiebibliotheek.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie andere Funktionen von As
 **Nächste Schritte**Versuchen Sie, diese Technik in einem Ihrer nächsten Projekte umzusetzen. Experimentieren Sie mit verschiedenen Pfadkonfigurationen, um kreative Möglichkeiten zu entdecken!
 
 ## FAQ-Bereich
-1. **Was ist eine zusammengesetzte benutzerdefinierte Form?**
-   - Eine zusammengesetzte Form kombiniert mehrere geometrische Pfade zu einer einheitlichen Form und ermöglicht so komplizierte Designs.
-2. **Kann ich Aspose.Slides für Python ohne Lizenz verwenden?**
-   - Ja, testen Sie die Grundfunktionen kostenlos. Für den vollen Funktionsumfang empfiehlt sich der Erwerb einer temporären oder permanenten Lizenz.
-3. **Wie füge ich meinen Formen Animationen hinzu?**
-   - Aspose.Slides unterstützt Animationen über seine Animations-APIs. Weitere Informationen finden Sie in der Dokumentation.
-4. **Ist es möglich, mit Aspose.Slides erstellte Präsentationen in andere Formate zu exportieren?**
-   - Ja, Aspose.Slides unterstützt den Export in verschiedene Formate wie PDF und PNG.
-5. **Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Ihr Verzeichnispfad korrekt ist und dass Sie über Schreibberechtigungen für den angegebenen Ordner verfügen.
+
+**Was ist eine zusammengesetzte benutzerdefinierte Form?**  
+Eine zusammengesetzte Form kombiniert mehrere geometrische Pfade zu einer einheitlichen Form und ermöglicht so komplizierte Designs.
+
+**Kann ich Aspose.Slides für Python ohne Lizenz verwenden?**  
+Ja, testen Sie die Grundfunktionen kostenlos. Für den vollen Funktionsumfang empfiehlt sich der Erwerb einer temporären oder permanenten Lizenz.
+
+**Wie füge ich meinen Formen Animationen hinzu?**  
+Aspose.Slides unterstützt Animationen über seine Animations-APIs. Weitere Informationen finden Sie in der Dokumentation.
+
+**Ist es möglich, mit Aspose.Slides erstellte Präsentationen in andere Formate zu exportieren?**  
+Ja, Aspose.Slides unterstützt den Export in verschiedene Formate wie PDF und PNG.
+
+**Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihr Verzeichnispfad korrekt ist und dass Sie über Schreibberechtigungen für den angegebenen Ordner verfügen.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

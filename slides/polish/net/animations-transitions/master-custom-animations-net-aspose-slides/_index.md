@@ -151,16 +151,21 @@ Przestrzeganie tych wytycznych gwarantuje płynne działanie aplikacji, nawet pr
 tym samouczku nauczysz się, jak implementować różne niestandardowe efekty animacji w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Opanowując te techniki, możesz tworzyć bardziej angażujące i profesjonalne prezentacje, które urzekają odbiorców w różnych kontekstach. Aby lepiej poznać możliwości Aspose.Slides, rozważ zanurzenie się w jego kompleksowej dokumentacji i eksperymentowanie z dodatkowymi funkcjami wykraczającymi poza animacje.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj wybranego menedżera pakietów, aby dodać Aspose.Slides do swojego projektu (np. `.NET CLI`, `Package Manager Console`).
-2. **Czy mogę używać tych efektów animacji w prezentacjach na żywo?**
-   - Tak, animacje utworzone za pomocą Aspose.Slides będą działać prawidłowo podczas prezentacji na żywo.
-3. **Jakie są najlepsze praktyki zarządzania pamięcią podczas korzystania z Aspose.Slides?**
-   - Szybko pozbywaj się obiektów prezentacji i unikaj niepotrzebnego przechowywania obiektów, aby efektywnie zarządzać zasobami.
-4. **Jak dynamicznie zmieniać efekty animacji zależnie od interakcji użytkownika?**
-   - Wykorzystaj procedury obsługi zdarzeń w swojej aplikacji .NET, aby modyfikować animacje na podstawie określonych wyzwalaczy lub danych wejściowych.
-5. **Czy liczba animacji, które mogę dodać do slajdu, jest ograniczona?**
-   - Chociaż Aspose.Slides obsługuje wiele animacji, ich nadużywanie może negatywnie wpłynąć na wydajność; dla uzyskania optymalnych rezultatów kluczowe jest zachowanie równowagi.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj wybranego menedżera pakietów, aby dodać Aspose.Slides do swojego projektu (np. `.NET CLI`, `Package Manager Console`).
+
+**Czy mogę używać tych efektów animacji w prezentacjach na żywo?**  
+Tak, animacje utworzone za pomocą Aspose.Slides będą działać prawidłowo podczas prezentacji na żywo.
+
+**Jakie są najlepsze praktyki zarządzania pamięcią podczas korzystania z Aspose.Slides?**  
+Szybko pozbywaj się obiektów prezentacji i unikaj niepotrzebnego przechowywania obiektów, aby efektywnie zarządzać zasobami.
+
+**Jak dynamicznie zmieniać efekty animacji zależnie od interakcji użytkownika?**  
+Wykorzystaj procedury obsługi zdarzeń w swojej aplikacji .NET, aby modyfikować animacje na podstawie określonych wyzwalaczy lub danych wejściowych.
+
+**Czy liczba animacji, które mogę dodać do slajdu, jest ograniczona?**  
+Chociaż Aspose.Slides obsługuje wiele animacji, ich nadużywanie może negatywnie wpłynąć na wydajność; dla uzyskania optymalnych rezultatów kluczowe jest zachowanie równowagi.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

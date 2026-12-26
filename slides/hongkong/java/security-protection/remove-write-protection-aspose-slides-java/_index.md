@@ -165,20 +165,21 @@ public class RemoveWriteProtection {
 **號召性用語**：嘗試在您的下一個專案中實施此解決方案並看看它帶來的不同！
 
 ## 常見問題部分（H2）
-1. **簡報中的寫入保護是什麼？**
-   - 寫入保護可防止未經授權編輯簡報文件，確保其內容在未經適當授權的情況下保持不變。
 
-2. **我如何知道我的簡報是否受到保護？**
-   - 使用 `isWriteProtected()` 來自 Aspose.Slides 的方法來檢查狀態。
+**簡報中的寫入保護是什麼？**  
+寫入保護可防止未經授權編輯簡報文件，確保其內容在未經適當授權的情況下保持不變。
 
-3. **我可以使用 Aspose.Slides 刪除任何 PowerPoint 版本的寫入保護嗎？**
-   - 是的，只要與 Aspose.Slides 相容，它就支援各種版本的 PowerPoint 檔案。
+**我如何知道我的簡報是否受到保護？**  
+使用 `isWriteProtected()` 來自 Aspose.Slides 的方法來檢查狀態。
 
-4. **如果按照這些步驟操作後我的簡報仍未解鎖，我該怎麼辦？**
-   - 驗證檔案路徑和權限。確保您使用的 Aspose.Slides 有效版本支援您的 PowerPoint 格式。
+**我可以使用 Aspose.Slides 刪除任何 PowerPoint 版本的寫入保護嗎？**  
+是的，只要與 Aspose.Slides 相容，它就支援各種版本的 PowerPoint 檔案。
 
-5. **有沒有其他方法可以刪除 Java 中的寫入保護？**
-   - 雖然其他程式庫可能提供類似的功能，但 Aspose.Slides 為處理簡報提供了強大的支援和全面的功能。
+**如果按照這些步驟操作後我的簡報仍未解鎖，我該怎麼辦？**  
+驗證檔案路徑和權限。確保您使用的 Aspose.Slides 有效版本支援您的 PowerPoint 格式。
+
+**有沒有其他方法可以刪除 Java 中的寫入保護？**  
+雖然其他程式庫可能提供類似的功能，但 Aspose.Slides 為處理簡報提供了強大的支援和全面的功能。
 
 ## 資源
 - **文件**： [Aspose.Slides for Java 參考](https://reference.aspose.com/slides/java/)

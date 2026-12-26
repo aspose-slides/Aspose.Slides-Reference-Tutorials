@@ -148,20 +148,20 @@ Hãy thử triển khai mã trong hướng dẫn này để nâng cao bài thuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?** 
-   Sử dụng `pip install aspose.slides` trong terminal hoặc dấu nhắc lệnh của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` trong terminal hoặc dấu nhắc lệnh của bạn.
 
-2. **Nếu bài thuyết trình của tôi không có bình luận nào thì sao?**
-   Tập lệnh sẽ không tạo ra đầu ra, vì vậy hãy đảm bảo rằng tệp PowerPoint có chứa bình luận trước khi chạy.
+**Nếu bài thuyết trình của tôi không có bình luận nào thì sao?**  
+Tập lệnh sẽ không tạo ra đầu ra, vì vậy hãy đảm bảo rằng tệp PowerPoint có chứa bình luận trước khi chạy.
 
-3. **Tôi có thể sử dụng tính năng này với các bài thuyết trình được tạo trên các phiên bản Microsoft PowerPoint khác nhau không?**
-   Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint bao gồm `.ppt`, `.pptx`và nhiều hơn nữa.
+**Tôi có thể sử dụng tính năng này với các bài thuyết trình được tạo trên các phiên bản Microsoft PowerPoint khác nhau không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint bao gồm `.ppt`, `.pptx`và nhiều hơn nữa.
 
-4. **Có giới hạn số lượng slide hoặc bình luận có thể xử lý không?**
-   Mặc dù Aspose.Slides rất mạnh mẽ, hiệu suất có thể thay đổi đối với các tệp cực lớn; hãy cân nhắc tối ưu hóa việc xử lý tệp trong những trường hợp như vậy.
+**Có giới hạn số lượng slide hoặc bình luận có thể xử lý không?**  
+Mặc dù Aspose.Slides rất mạnh mẽ, hiệu suất có thể thay đổi đối với các tệp cực lớn; hãy cân nhắc tối ưu hóa việc xử lý tệp trong những trường hợp như vậy.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và các nguồn tài nguyên khác được liệt kê bên dưới.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và các nguồn tài nguyên khác được liệt kê bên dưới.
 
 ## Tài nguyên
 

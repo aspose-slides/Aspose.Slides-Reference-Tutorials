@@ -146,16 +146,21 @@ Door deze technieken onder de knie te krijgen, verbetert u de visuele kwaliteit 
 - Ontdek integratiemogelijkheden, zoals het automatiseren van het genereren van presentaties in webapplicaties.
 
 ## FAQ-sectie
-1. **Welke aangepaste lettertypebestandstypen worden ondersteund?**
-   - Aspose.Slides ondersteunt onder andere TrueType (.ttf) en OpenType (.otf) lettertypen.
-2. **Hoe los ik problemen op met lettertypen die niet correct worden weergegeven in mijn presentatie?**
-   - Zorg ervoor dat de lettertypebestanden toegankelijk en compatibel zijn en controleer of de padspecificaties correct zijn.
-3. **Kan ik deze methode gebruiken om aangepaste lettertypen in één keer op meerdere presentaties toe te passen?**
-   - Ja, u kunt door een verzameling presentatiebestanden in de door u opgegeven directory itereren.
-4. **Wat is de beste manier om lettertypelicenties in Aspose.Slides te beheren?**
-   - Controleer en verleng uw licentie regelmatig indien nodig; raadpleeg de licentiedocumentatie van Aspose voor meer informatie.
-5. **Hoe optimaliseer ik de prestaties bij het werken met een groot aantal aangepaste lettertypen?**
-   - Beperk het aantal lettertypen dat tegelijkertijd wordt geladen en wis de cache na gebruik om de efficiëntie te verbeteren.
+
+**Welke aangepaste lettertypebestandstypen worden ondersteund?**  
+Aspose.Slides ondersteunt onder andere TrueType (.ttf) en OpenType (.otf) lettertypen.
+
+**Hoe los ik problemen op met lettertypen die niet correct worden weergegeven in mijn presentatie?**  
+Zorg ervoor dat de lettertypebestanden toegankelijk en compatibel zijn en controleer of de padspecificaties correct zijn.
+
+**Kan ik deze methode gebruiken om aangepaste lettertypen in één keer op meerdere presentaties toe te passen?**  
+Ja, u kunt door een verzameling presentatiebestanden in de door u opgegeven directory itereren.
+
+**Wat is de beste manier om lettertypelicenties in Aspose.Slides te beheren?**  
+Controleer en verleng uw licentie regelmatig indien nodig; raadpleeg de licentiedocumentatie van Aspose voor meer informatie.
+
+**Hoe optimaliseer ik de prestaties bij het werken met een groot aantal aangepaste lettertypen?**  
+Beperk het aantal lettertypen dat tegelijkertijd wordt geladen en wis de cache na gebruik om de efficiëntie te verbeteren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

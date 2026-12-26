@@ -134,16 +134,22 @@ public class ClearFontCache {
 - 尝试不同的字体样式来找到最适合您需求的字体样式。
 **号召性用语**：在您的下一个演示项目中实施这些解决方案并见证其外观的转变！
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 一个用于用 Java 管理 PowerPoint 演示文稿的强大的库。
-2. **如何使用 Aspose.Slides 加载自定义字体？**
-   - 使用 `FontsLoader.loadExternalFonts` 以及字体文件的路径。
-3. **我可以在单个演示文稿中使用多种自定义字体吗？**
-   - 是的，加载时指定所有需要的字体路径。
-4. **如果我的自定义字体无法正确显示，我该怎么办？**
-   - 确保字体文件可访问，并在需要时清除字体缓存。
-5. **使用 Aspose.Slides 时如何优化性能？**
-   - 定期管理资源，清除缓存，并遵循 Java 内存管理最佳实践。
+
+**什么是 Aspose.Slides for Java？**  
+一个用于用 Java 管理 PowerPoint 演示文稿的强大的库。
+
+**如何使用 Aspose.Slides 加载自定义字体？**  
+使用 `FontsLoader.loadExternalFonts` 以及字体文件的路径。
+
+**我可以在单个演示文稿中使用多种自定义字体吗？**  
+是的，加载时指定所有需要的字体路径。
+
+**如果我的自定义字体无法正确显示，我该怎么办？**  
+确保字体文件可访问，并在需要时清除字体缓存。
+
+**使用 Aspose.Slides 时如何优化性能？**  
+定期管理资源，清除缓存，并遵循 Java 内存管理最佳实践。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

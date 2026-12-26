@@ -199,14 +199,14 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto e ve
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal do Aspose.Slides para Java?**
-   - O Aspose.Slides para Java automatiza tarefas de criação, manipulação e formatação de apresentações programaticamente.
+**Qual é o uso principal do Aspose.Slides para Java?**  
+O Aspose.Slides para Java automatiza tarefas de criação, manipulação e formatação de apresentações programaticamente.
 
-2. **Posso criar diretórios dinamicamente com este código?**
-   - Sim, o código verifica a existência do diretório e o cria se necessário, garantindo que seus arquivos estejam organizados.
+**Posso criar diretórios dinamicamente com este código?**  
+Sim, o código verifica a existência do diretório e o cria se necessário, garantindo que seus arquivos estejam organizados.
 
-3. **Como posso personalizar formas além dos retângulos?**
-   - Aspose.Slides suporta vários tipos de formas, como círculos, linhas e muito mais; consulte a documentação para métodos específicos.
+**Como posso personalizar formas além dos retângulos?**  
+Aspose.Slides suporta vários tipos de formas, como círculos, linhas e muito mais; consulte a documentação para métodos específicos.
 
-4. **Existe um limite de quantos slides posso criar com esta biblioteca?**
-   - Embora os limites práticos dependam dos recursos do seu sistema, o Aspose.Slides foi projetado para lidar com apresentações grandes de forma eficiente.
+**Existe um limite de quantos slides posso criar com esta biblioteca?**  
+Embora os limites práticos dependam dos recursos do seu sistema, o Aspose.Slides foi projetado para lidar com apresentações grandes de forma eficiente.

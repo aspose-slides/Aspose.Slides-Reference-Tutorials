@@ -165,12 +165,14 @@ Artık Aspose.Slides for Java kullanarak PowerPoint'te şekiller oluşturma ve b
 
 ## SSS Bölümü
 
-1. **Ya şekillerim birbirine bağlanmıyorsa?**
-   - Bağlantı sitesi endekslerinin geçerli sınırlar içinde olduğundan emin olun.
-2. **Başka şekil tipleri kullanabilir miyim?**
-   - Evet, çeşitli şeyleri keşfedin `ShapeType` Aspose.Slides'da bulunan seçenekler.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Daha önce tartışılan performans optimizasyon stratejilerini uygulayın.
+**Ya şekillerim birbirine bağlanmıyorsa?**  
+Bağlantı sitesi endekslerinin geçerli sınırlar içinde olduğundan emin olun.
+
+**Başka şekil tipleri kullanabilir miyim?**  
+Evet, çeşitli şeyleri keşfedin `ShapeType` Aspose.Slides'da bulunan seçenekler.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Daha önce tartışılan performans optimizasyon stratejilerini uygulayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

@@ -125,20 +125,20 @@ Most már rendelkezel a SmartArt-elemek PowerPointban történő kezelésének k
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
 
-2. **Szerkeszthetem a SmartArt-csomópontokat anélkül, hogy más elemeket érintenék?**
-   - Igen, a SmartArt-objektumok és azok gyermekcsomópontjainak célzásával.
+**Szerkeszthetem a SmartArt-csomópontokat anélkül, hogy más elemeket érintenék?**  
+Igen, a SmartArt-objektumok és azok gyermekcsomópontjainak célzásával.
 
-3. **Mi van, ha hibát tapasztalok a csomópont elérése során?**
-   - Győződjön meg arról, hogy az alakzat egy SmartArt objektum.
+**Mi van, ha hibát tapasztalok a csomópont elérése során?**  
+Győződjön meg arról, hogy az alakzat egy SmartArt objektum.
 
-4. **Lehetséges automatizálni a prezentációk frissítéseit ezzel a módszerrel?**
-   - Abszolút! Automatizálja az adatvezérelt frissítéseket a SmartArt struktúrákon belül a hatékonyság érdekében.
+**Lehetséges automatizálni a prezentációk frissítéseit ezzel a módszerrel?**  
+Abszolút! Automatizálja az adatvezérelt frissítéseket a SmartArt struktúrákon belül a hatékonyság érdekében.
 
-5. **Hol találok további forrásokat vagy támogatást?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és a [Támogatási fórum](https://forum.aspose.com/c/slides/11) további információkért.
+**Hol találok további forrásokat vagy támogatást?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és a [Támogatási fórum](https://forum.aspose.com/c/slides/11) további információkért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides referencia](https://reference.aspose.com/slides/python-net/)

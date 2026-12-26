@@ -157,20 +157,20 @@ In deze tutorial hebben we uitgelegd hoe je AutoVormen in PowerPoint-presentatie
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen maken, bewerken en converteren in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen maken, bewerken en converteren in .NET-toepassingen.
 
-2. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - U kunt het installeren via de NuGet-pakketbeheerder of CLI-opdrachten zoals hierboven beschreven.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+U kunt het installeren via de NuGet-pakketbeheerder of CLI-opdrachten zoals hierboven beschreven.
 
-3. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Voor volledige functionaliteit wordt een tijdelijke of permanente licentie aanbevolen.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Voor volledige functionaliteit wordt een tijdelijke of permanente licentie aanbevolen.
 
-4. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Controleer de [officiële documentatie](https://reference.aspose.com/slides/net/) en forums voor verschillende use cases en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Controleer de [officiële documentatie](https://reference.aspose.com/slides/net/) en forums voor verschillende use cases en codevoorbeelden.
 
-5. **Welke ondersteuning is beschikbaar als ik problemen ondervind?**
-   - U kunt hulp zoeken op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
+**Welke ondersteuning is beschikbaar als ik problemen ondervind?**  
+U kunt hulp zoeken op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 ## Bronnen
 

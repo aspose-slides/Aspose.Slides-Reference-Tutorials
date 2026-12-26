@@ -181,14 +181,17 @@ Experimenteer met verschillende tabelstijlen en -indelingen, integreer grafieken
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Een bibliotheek om presentaties programmatisch in Java te maken, wijzigen en converteren.
-2. **Hoe installeer ik Aspose.Slides met Maven?**
-   - Voeg het gegeven afhankelijkheidsfragment toe aan uw `pom.xml`.
-3. **Kan ik de randkleur wijzigen, anders dan rood?**
-   - Ja, gebruik `setColor()` met elke gewenste kleurwaarde.
-4. **Wat zijn enkele veelvoorkomende toepassingen voor het samenvoegen van cellen in een tabel?**
-   - Het samenvoegen van cellen is handig als u kopteksten wilt maken of informatie uit meerdere kolommen/rijen wilt combineren.
+**Wat is Aspose.Slides voor Java?**  
+Een bibliotheek om presentaties programmatisch in Java te maken, wijzigen en converteren.
+
+**Hoe installeer ik Aspose.Slides met Maven?**  
+Voeg het gegeven afhankelijkheidsfragment toe aan uw `pom.xml`.
+
+**Kan ik de randkleur wijzigen, anders dan rood?**  
+Ja, gebruik `setColor()` met elke gewenste kleurwaarde.
+
+**Wat zijn enkele veelvoorkomende toepassingen voor het samenvoegen van cellen in een tabel?**  
+Het samenvoegen van cellen is handig als u kopteksten wilt maken of informatie uit meerdere kolommen/rijen wilt combineren.
 
 ## Aanbevelingen voor trefwoorden
 - "Aspose.Slides voor Java"

@@ -152,16 +152,21 @@ Most már elsajátítottad a felesleges diagramelemek elrejtésének művészet�
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-1. **Hogyan rejthetek el egy adott tengelyt a diagramomban?**
-   - Készlet `IsVisible` a kívánt tengely tulajdonsága `false`.
-2. **Megváltoztathatom az adatcímkék színét?**
-   - Igen, használom `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` a testreszabáshoz.
-3. **Mi van, ha később újra meg kell jelenítenem a rácsvonalakat?**
-   - Egyszerűen beállítható `FillType` vissza egy látható opcióhoz, például `Solid`.
-4. **Hogyan alkalmazhatom ezeket a testreszabásokat több diagramra egyetlen prezentációban?**
-   - Ismételd át az egyes diákat, és alkalmazd a módosításokat hasonlóképpen.
-5. **Vannak más diagramtípusok támogatásai hasonló testreszabási lehetőségekkel?**
-   - Igen, az Aspose.Slides különféle diagramtípusokat támogat; a részletekért lásd a dokumentációt.
+
+**Hogyan rejthetek el egy adott tengelyt a diagramomban?**  
+Készlet `IsVisible` a kívánt tengely tulajdonsága `false`.
+
+**Megváltoztathatom az adatcímkék színét?**  
+Igen, használom `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` a testreszabáshoz.
+
+**Mi van, ha később újra meg kell jelenítenem a rácsvonalakat?**  
+Egyszerűen beállítható `FillType` vissza egy látható opcióhoz, például `Solid`.
+
+**Hogyan alkalmazhatom ezeket a testreszabásokat több diagramra egyetlen prezentációban?**  
+Ismételd át az egyes diákat, és alkalmazd a módosításokat hasonlóképpen.
+
+**Vannak más diagramtípusok támogatásai hasonló testreszabási lehetőségekkel?**  
+Igen, az Aspose.Slides különféle diagramtípusokat támogat; a részletekért lásd a dokumentációt.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

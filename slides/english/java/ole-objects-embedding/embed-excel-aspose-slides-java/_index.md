@@ -174,16 +174,21 @@ oof.setSubstitutePictureTitle("Caption example");
 By following this guide, you've learned how to effectively embed Excel files as OLE objects using Aspose.Slides for Java. Experiment with different configurations and explore further functionalities offered by the library. Next steps include integrating these techniques into larger projects or exploring additional Aspose.Slides capabilities. We encourage implementing these solutions in your presentations!
 
 ## FAQ Section
-1. **What is an OLE Object Frame?**
-   - An OLE Object Frame allows embedding external documents like Excel files within a presentation slide.
-2. **Can I customize the size of the embedded object?**
-   - Yes, specify dimensions when adding the OLE object frame in your code.
-3. **How do I handle large presentations efficiently?**
-   - Use efficient memory management practices and dispose of resources promptly.
-4. **What file types can be embedded as OLE objects with Aspose.Slides?**
-   - Commonly supported formats include Excel, Word, PDF, etc.
-5. **Where can I find more examples and documentation?**
-   - Visit the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/).
+
+**What is an OLE Object Frame?**  
+An OLE Object Frame allows embedding external documents like Excel files within a presentation slide.
+
+**Can I customize the size of the embedded object?**  
+Yes, specify dimensions when adding the OLE object frame in your code.
+
+**How do I handle large presentations efficiently?**  
+Use efficient memory management practices and dispose of resources promptly.
+
+**What file types can be embedded as OLE objects with Aspose.Slides?**  
+Commonly supported formats include Excel, Word, PDF, etc.
+
+**Where can I find more examples and documentation?**  
+Visit the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/).
 
 ## Resources
 - **Documentation**: Comprehensive guides at [Aspose Documentation](https://reference.aspose.com/slides/java/)

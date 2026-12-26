@@ -141,16 +141,21 @@ Teraz wiesz, jak tworzyć prezentacje PowerPoint zawierające wykresy z zaokrąg
 Spróbuj zastosować te techniki w swoim kolejnym projekcie prezentacji!
 
 ## Sekcja FAQ
-1. **Czy mogę zastosować zaokrąglone obramowania do wszystkich typów wykresów?**
-   - Tak, `has_rounded_corners` Właściwość ta dotyczy różnych typów wykresów obsługiwanych przez Aspose.Slides.
-2. **Co zrobić, jeśli wykres nie wyświetla się z zaokrąglonymi rogami, jak należy?**
-   - Sprawdź, czy format wiersza jest ustawiony prawidłowo i czy Twoja wersja Aspose.Slides obsługuje tę funkcję.
-3. **Jak zintegrować Aspose.Slides z istniejącymi projektami Python?**
-   - Zainstaluj za pomocą pip i zaimportuj do plików projektu, aby zacząć korzystać z jego funkcji.
-4. **Czy do korzystania z Aspose.Slides w środowisku produkcyjnym wymagana jest licencja?**
-   - Chociaż możesz korzystać z biblioteki w trybie próbnym, zaleca się zakupienie licencji tymczasowej w celu zapewnienia pełnej funkcjonalności bez ograniczeń.
-5. **Jakie są zaawansowane opcje dostosowywania wykresów w Aspose.Slides?**
-   - Przeglądaj nieruchomości takie jak `fill_format` I `line_format` dla głębszych dostosowań wykraczających poza zaokrąglone granice.
+
+**Czy mogę zastosować zaokrąglone obramowania do wszystkich typów wykresów?**  
+Tak, `has_rounded_corners` Właściwość ta dotyczy różnych typów wykresów obsługiwanych przez Aspose.Slides.
+
+**Co zrobić, jeśli wykres nie wyświetla się z zaokrąglonymi rogami, jak należy?**  
+Sprawdź, czy format wiersza jest ustawiony prawidłowo i czy Twoja wersja Aspose.Slides obsługuje tę funkcję.
+
+**Jak zintegrować Aspose.Slides z istniejącymi projektami Python?**  
+Zainstaluj za pomocą pip i zaimportuj do plików projektu, aby zacząć korzystać z jego funkcji.
+
+**Czy do korzystania z Aspose.Slides w środowisku produkcyjnym wymagana jest licencja?**  
+Chociaż możesz korzystać z biblioteki w trybie próbnym, zaleca się zakupienie licencji tymczasowej w celu zapewnienia pełnej funkcjonalności bez ograniczeń.
+
+**Jakie są zaawansowane opcje dostosowywania wykresów w Aspose.Slides?**  
+Przeglądaj nieruchomości takie jak `fill_format` I `line_format` dla głębszych dostosowań wykraczających poza zaokrąglone granice.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

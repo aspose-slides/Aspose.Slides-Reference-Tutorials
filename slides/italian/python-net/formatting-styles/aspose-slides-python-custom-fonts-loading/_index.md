@@ -146,16 +146,21 @@ Padroneggiando queste tecniche, migliorerai significativamente la qualità visiv
 - Esplora le possibilità di integrazione, come l'automazione della generazione di presentazioni all'interno di applicazioni web.
 
 ## Sezione FAQ
-1. **Quali sono i tipi di file di font personalizzati supportati?**
-   - Aspose.Slides supporta, tra gli altri, i font TrueType (.ttf) e OpenType (.otf).
-2. **Come posso risolvere i problemi relativi ai font che non vengono visualizzati correttamente nella mia presentazione?**
-   - Assicurarsi che i file dei font siano accessibili e compatibili; controllare che il percorso specificato sia corretto.
-3. **Posso usare questo metodo per applicare font personalizzati a più presentazioni contemporaneamente?**
-   - Sì, esegui l'iterazione attraverso una raccolta di file di presentazione all'interno della directory specificata.
-4. **Qual è il modo migliore per gestire le licenze dei font in Aspose.Slides?**
-   - Rivedi e rinnova regolarmente la tua licenza secondo necessità; per informazioni specifiche, consulta la documentazione relativa alle licenze di Aspose.
-5. **Come posso ottimizzare le prestazioni quando lavoro con un gran numero di font personalizzati?**
-   - Per migliorare l'efficienza, limitare il numero di font caricati contemporaneamente e cancellare le cache dopo l'uso.
+
+**Quali sono i tipi di file di font personalizzati supportati?**  
+Aspose.Slides supporta, tra gli altri, i font TrueType (.ttf) e OpenType (.otf).
+
+**Come posso risolvere i problemi relativi ai font che non vengono visualizzati correttamente nella mia presentazione?**  
+Assicurarsi che i file dei font siano accessibili e compatibili; controllare che il percorso specificato sia corretto.
+
+**Posso usare questo metodo per applicare font personalizzati a più presentazioni contemporaneamente?**  
+Sì, esegui l'iterazione attraverso una raccolta di file di presentazione all'interno della directory specificata.
+
+**Qual è il modo migliore per gestire le licenze dei font in Aspose.Slides?**  
+Rivedi e rinnova regolarmente la tua licenza secondo necessità; per informazioni specifiche, consulta la documentazione relativa alle licenze di Aspose.
+
+**Come posso ottimizzare le prestazioni quando lavoro con un gran numero di font personalizzati?**  
+Per migliorare l'efficienza, limitare il numero di font caricati contemporaneamente e cancellare le cache dopo l'uso.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

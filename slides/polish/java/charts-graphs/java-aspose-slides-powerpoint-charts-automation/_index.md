@@ -141,16 +141,21 @@ Optymalizacja wydajności jest kluczowa podczas pracy z dużymi prezentacjami:
 Nauczyłeś się, jak tworzyć i dostosowywać wykresy PowerPoint za pomocą Aspose.Slides for Java. Opanowując te techniki, możesz znacznie zwiększyć swoje umiejętności automatyzacji prezentacji. Kolejne kroki mogą obejmować eksplorację innych typów wykresów lub integrację Aspose.Slides z istniejącymi potokami danych w celu aktualizacji w czasie rzeczywistym. Wypróbuj!
 
 ## Sekcja FAQ
-1. **Jak ubiegać się o tymczasową licencję?**
-   - Uzyskaj tymczasową licencję od [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) i zastosuj w swoim kodzie.
-2. **Czy Aspose.Slides obsługuje inne typy wykresów?**
-   - Tak, Aspose.Slides obsługuje różne typy wykresów, w tym liniowe, kołowe, słupkowe itp.
-3. **Jakie są najczęstsze problemy przy dodawaniu wykresów?**
-   - Upewnij się, że dodałeś właściwe zależności i zainicjowałeś obiekty przed manipulacją.
-4. **Jak aktualizować dane na istniejących wykresach?**
-   - Uzyskaj dostęp do serii danych wykresu i modyfikuj wartości bezpośrednio za pomocą interfejsów API Aspose.Slides.
-5. **Czy można zintegrować Aspose.Slides z innymi bibliotekami Java?**
-   - Tak, można je bezproblemowo zintegrować w celu uzyskania rozszerzonej funkcjonalności, np. poprzez dodanie niestandardowych funkcji przetwarzania danych lub wizualizacji.
+
+**Jak ubiegać się o tymczasową licencję?**  
+Uzyskaj tymczasową licencję od [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) i zastosuj w swoim kodzie.
+
+**Czy Aspose.Slides obsługuje inne typy wykresów?**  
+Tak, Aspose.Slides obsługuje różne typy wykresów, w tym liniowe, kołowe, słupkowe itp.
+
+**Jakie są najczęstsze problemy przy dodawaniu wykresów?**  
+Upewnij się, że dodałeś właściwe zależności i zainicjowałeś obiekty przed manipulacją.
+
+**Jak aktualizować dane na istniejących wykresach?**  
+Uzyskaj dostęp do serii danych wykresu i modyfikuj wartości bezpośrednio za pomocą interfejsów API Aspose.Slides.
+
+**Czy można zintegrować Aspose.Slides z innymi bibliotekami Java?**  
+Tak, można je bezproblemowo zintegrować w celu uzyskania rozszerzonej funkcjonalności, np. poprzez dodanie niestandardowych funkcji przetwarzania danych lub wizualizacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

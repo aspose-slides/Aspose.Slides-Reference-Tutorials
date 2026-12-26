@@ -134,20 +134,20 @@ Sunum yönetimi becerilerinizi geliştirmek için Aspose.Slides'ın diğer işle
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint sunumlarını programlı olarak düzenlemek için bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint sunumlarını programlı olarak düzenlemek için bir kütüphane.
 
-2. **C# kullanarak slaytları nasıl kopyalarım?**
-   - Kullanın `AddClone` yöntemden `ISlideCollection` sınıf.
+**C# kullanarak slaytları nasıl kopyalarım?**  
+Kullanın `AddClone` yöntemden `ISlideCollection` sınıf.
 
-3. **Birden fazla slaydı aynı anda klonlayabilir miyim?**
-   - Evet, çeşitli slaytlar üzerinde yineleme yapabilir ve gerektiğinde bunları kopyalayabilirsiniz.
+**Birden fazla slaydı aynı anda klonlayabilir miyim?**  
+Evet, çeşitli slaytlar üzerinde yineleme yapabilir ve gerektiğinde bunları kopyalayabilirsiniz.
 
-4. **Slaytları klonlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya eksik bağımlılıklar hatalara yol açabilir.
+**Slaytları klonlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya eksik bağımlılıklar hatalara yol açabilir.
 
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Çıkış yapmak [Aspose'un belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı rehberler ve eğitimler için.
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Çıkış yapmak [Aspose'un belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı rehberler ve eğitimler için.
 
 ## Kaynaklar
 

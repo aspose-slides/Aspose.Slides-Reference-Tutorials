@@ -156,16 +156,20 @@ Pronti a portare le vostre presentazioni a un livello superiore? Provate a imple
 
 ## Sezione FAQ
 
-1. **Posso usare immagini di qualsiasi formato come sfondo?**
-   - Sì, sono supportati i formati più comuni, come JPG e PNG.
-2. **Esiste un limite per la dimensione delle immagini per gli sfondi?**
-   - Sebbene non ci siano limiti precisi, le immagini di grandi dimensioni potrebbero rallentare la presentazione.
-3. **Come faccio a gestire più diapositive con lo stesso sfondo?**
-   - Esegui un ciclo su ogni diapositiva della presentazione e applica le stesse impostazioni.
-4. **Posso cambiare la modalità di riempimento dell'immagine di sfondo?**
-   - Sì, le opzioni includono `Stretch`, `Tile`, E `Center`.
-5. **Cosa succede se la mia licenza scade durante lo sviluppo?**
-   - La possibilità di salvare le presentazioni potrebbe essere limitata; rinnova la licenza o richiedi una licenza temporanea.
+**Posso usare immagini di qualsiasi formato come sfondo?**  
+Sì, sono supportati i formati più comuni, come JPG e PNG.
+
+**Esiste un limite per la dimensione delle immagini per gli sfondi?**  
+Sebbene non ci siano limiti precisi, le immagini di grandi dimensioni potrebbero rallentare la presentazione.
+
+**Come faccio a gestire più diapositive con lo stesso sfondo?**  
+Esegui un ciclo su ogni diapositiva della presentazione e applica le stesse impostazioni.
+
+**Posso cambiare la modalità di riempimento dell'immagine di sfondo?**  
+Sì, le opzioni includono `Stretch`, `Tile`, E `Center`.
+
+**Cosa succede se la mia licenza scade durante lo sviluppo?**  
+La possibilità di salvare le presentazioni potrebbe essere limitata; rinnova la licenza o richiedi una licenza temporanea.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

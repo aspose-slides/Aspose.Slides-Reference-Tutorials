@@ -164,16 +164,20 @@ Agora você aprendeu a extrair arquivos incorporados de apresentações do Power
 
 ## Seção de perguntas frequentes
 
-1. **Posso extrair vários tipos de arquivo de uma apresentação do PowerPoint?**
-   - Sim, o Aspose.Slides suporta a extração de vários tipos de arquivos armazenados como objetos OLE.
-2. **O que devo fazer se encontrar erros ao extrair arquivos?**
-   - Verifique as mensagens de erro em busca de pistas e certifique-se de que seus caminhos e permissões estejam definidos corretamente.
-3. **Como posso lidar com apresentações grandes de forma eficiente?**
-   - Considere processar slides em lotes para gerenciar o uso de memória de forma eficaz.
-4. **Existe um limite para o número de objetos OLE que posso extrair?**
-   - Não há limite inerente, mas o desempenho pode variar com base na complexidade da apresentação e nos recursos do sistema.
-5. **Este método pode ser integrado com outros sistemas?**
-   - Sim, você pode automatizar a extração de arquivos como parte de fluxos de trabalho maiores envolvendo bancos de dados ou soluções de armazenamento em nuvem.
+**Posso extrair vários tipos de arquivo de uma apresentação do PowerPoint?**  
+Sim, o Aspose.Slides suporta a extração de vários tipos de arquivos armazenados como objetos OLE.
+
+**O que devo fazer se encontrar erros ao extrair arquivos?**  
+Verifique as mensagens de erro em busca de pistas e certifique-se de que seus caminhos e permissões estejam definidos corretamente.
+
+**Como posso lidar com apresentações grandes de forma eficiente?**  
+Considere processar slides em lotes para gerenciar o uso de memória de forma eficaz.
+
+**Existe um limite para o número de objetos OLE que posso extrair?**  
+Não há limite inerente, mas o desempenho pode variar com base na complexidade da apresentação e nos recursos do sistema.
+
+**Este método pode ser integrado com outros sistemas?**  
+Sim, você pode automatizar a extração de arquivos como parte de fluxos de trabalho maiores envolvendo bancos de dados ou soluções de armazenamento em nuvem.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

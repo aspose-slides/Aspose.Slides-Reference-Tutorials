@@ -137,20 +137,20 @@ Sikeresen megtanultad, hogyan exportálhatsz PowerPoint alakzatokat SVG-be az As
 
 ## GYIK szekció
 
-1. **Mi az SVG?**
-   - Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése, egy webbarát formátum, amely lehetővé teszi a képek méretezését a minőség romlása nélkül.
+**Mi az SVG?**  
+Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése, egy webbarát formátum, amely lehetővé teszi a képek méretezését a minőség romlása nélkül.
 
-2. **Exportálhatok egyszerre több alakzatot?**
-   - Bár ez az oktatóanyag egyetlen alakzat exportálására összpontosít, végigmehetsz az összes alakzaton, és megismételheted a folyamatot.
+**Exportálhatok egyszerre több alakzatot?**  
+Bár ez az oktatóanyag egyetlen alakzat exportálására összpontosít, végigmehetsz az összes alakzaton, és megismételheted a folyamatot.
 
-3. **Ingyenesen használható az Aspose.Slides?**
-   - Próbaverzió érhető el kiértékelésre, lehetőség van licenc vásárlására a kibővített funkciókhoz.
+**Ingyenesen használható az Aspose.Slides?**  
+Próbaverzió érhető el kiértékelésre, lehetőség van licenc vásárlására a kibővített funkciókhoz.
 
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Fontolja meg a diák kötegelt feldolgozását, vagy hatékony memóriakezelési gyakorlatok alkalmazását a kódjában.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a diák kötegelt feldolgozását, vagy hatékony memóriakezelési gyakorlatok alkalmazását a kódjában.
 
-5. **Használhatom az Aspose.Slides-t Linuxon?**
-   - Igen, az Aspose.Slides kompatibilis a Linuxon futó Python környezetekkel.
+**Használhatom az Aspose.Slides-t Linuxon?**  
+Igen, az Aspose.Slides kompatibilis a Linuxon futó Python környezetekkel.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

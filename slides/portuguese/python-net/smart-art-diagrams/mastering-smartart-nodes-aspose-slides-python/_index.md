@@ -125,20 +125,20 @@ Agora você tem as habilidades necessárias para manipular o SmartArt no PowerPo
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
 
-2. **Posso editar nós SmartArt sem afetar outros elementos?**
-   - Sim, direcionando especificamente objetos SmartArt e seus nós filhos.
+**Posso editar nós SmartArt sem afetar outros elementos?**  
+Sim, direcionando especificamente objetos SmartArt e seus nós filhos.
 
-3. **E se eu encontrar um erro durante o acesso ao nó?**
-   - Certifique-se de que a forma seja um objeto SmartArt.
+**E se eu encontrar um erro durante o acesso ao nó?**  
+Certifique-se de que a forma seja um objeto SmartArt.
 
-4. **É possível automatizar atualizações de apresentação usando esse método?**
-   - Com certeza! Automatize atualizações baseadas em dados nas estruturas do SmartArt para maior eficiência.
+**É possível automatizar atualizações de apresentação usando esse método?**  
+Com certeza! Automatize atualizações baseadas em dados nas estruturas do SmartArt para maior eficiência.
 
-5. **Onde posso encontrar recursos ou suporte adicionais?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/slides/python-net/) e o [Fórum de Suporte](https://forum.aspose.com/c/slides/11) para maiores informações.
+**Onde posso encontrar recursos ou suporte adicionais?**  
+Visita [Documentação Aspose](https://reference.aspose.com/slides/python-net/) e o [Fórum de Suporte](https://forum.aspose.com/c/slides/11) para maiores informações.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Slides](https://reference.aspose.com/slides/python-net/)

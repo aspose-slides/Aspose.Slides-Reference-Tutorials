@@ -123,20 +123,21 @@ Most már elsajátítottad, hogyan érheted el és manipulálhatod a diák hátt
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani a megoldást a következő projektedben, és nézd meg, hogyan alakítja át a prezentációs folyamatodat!
 
 ## GYIK szekció (H2)
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy hatékony könyvtár, amelyet PowerPoint-bemutatók programozott létrehozására, módosítására és kezelésére terveztek.
 
-2. **Hozzáférhetek egy prezentáció összes diájának háttértulajdonságaihoz?**
-   - Igen, végigmehetsz az egyes diákon egy ciklus segítségével, és ugyanazt a módszert alkalmazhatod a hátterek eléréséhez.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy hatékony könyvtár, amelyet PowerPoint-bemutatók programozott létrehozására, módosítására és kezelésére terveztek.
 
-3. **Hogyan kezeljem a kivételeket a dia háttereinek elérésekor?**
-   - Használj try-except blokkokat a kódod körül, hogy szabályosan kezelhesd az olyan lehetséges hibákat, mint a hiányzó fájlok vagy a helytelen elérési utak.
+**Hozzáférhetek egy prezentáció összes diájának háttértulajdonságaihoz?**  
+Igen, végigmehetsz az egyes diákon egy ciklus segítségével, és ugyanazt a módszert alkalmazhatod a hátterek eléréséhez.
 
-4. **Lehetséges programozottan megváltoztatni a háttérszíneket?**
-   - Természetesen! Az Aspose.Slides kiterjedt API-függvényeivel új kitöltési tulajdonságokat állíthatsz be.
+**Hogyan kezeljem a kivételeket a dia háttereinek elérésekor?**  
+Használj try-except blokkokat a kódod körül, hogy szabályosan kezelhesd az olyan lehetséges hibákat, mint a hiányzó fájlok vagy a helytelen elérési utak.
 
-5. **Milyen gyakori buktatók vannak az Aspose.Slides Pythonhoz való használatakor?**
-   - Győződjön meg arról, hogy a megfelelő fájlelérési utakat és verziókat adta meg, mivel az eltérések gyakran futásidejű hibákhoz vezetnek.
+**Lehetséges programozottan megváltoztatni a háttérszíneket?**  
+Természetesen! Az Aspose.Slides kiterjedt API-függvényeivel új kitöltési tulajdonságokat állíthatsz be.
+
+**Milyen gyakori buktatók vannak az Aspose.Slides Pythonhoz való használatakor?**  
+Győződjön meg arról, hogy a megfelelő fájlelérési utakat és verziókat adta meg, mivel az eltérések gyakran futásidejű hibákhoz vezetnek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -150,16 +150,21 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 准备好提升你的演讲技巧了吗？今天就尝试在你的项目中运用这些解决方案吧！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for .NET 用于什么？**  
-   它是一个功能强大的库，用于以编程方式创建和操作 PowerPoint 演示文稿。
-2. **如何获得 Aspose.Slides 的许可证？**  
-   您可以通过以下方式获得免费试用或购买许可证 [Aspose 网站](https://purchase。aspose.com/buy).
-3. **是否可以使用 Aspose.Slides 在 PowerPoint 中自动创建图表？**  
-   是的，您可以使用 Aspose.Slides for .NET 自动添加和修改图表。
-4. **我可以一次调整多个图表吗？**  
-   虽然本教程重点介绍单个图表，但通过迭代幻灯片和形状可以实现批处理。
-5. **使用 Aspose.Slides 时要注意哪些常见错误？**  
-   确保文档和许可证的路径设置正确，并谨慎管理资源以避免内存泄漏。
+
+**Aspose.Slides for .NET 用于什么？**  
+它是一个功能强大的库，用于以编程方式创建和操作 PowerPoint 演示文稿。
+
+**如何获得 Aspose.Slides 的许可证？**  
+您可以通过以下方式获得免费试用或购买许可证 [Aspose 网站](https://purchase。aspose.com/buy).
+
+**是否可以使用 Aspose.Slides 在 PowerPoint 中自动创建图表？**  
+是的，您可以使用 Aspose.Slides for .NET 自动添加和修改图表。
+
+**我可以一次调整多个图表吗？**  
+虽然本教程重点介绍单个图表，但通过迭代幻灯片和形状可以实现批处理。
+
+**使用 Aspose.Slides 时要注意哪些常见错误？**  
+确保文档和许可证的路径设置正确，并谨慎管理资源以避免内存泄漏。
 
 ## 资源
 - [Aspose.Slides .NET文档](https://reference.aspose.com/slides/net/)

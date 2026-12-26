@@ -134,16 +134,21 @@ Bu eğitimde, Aspose.Slides kullanarak .NET uygulamalarında grafiklere hata çu
 - Veri sunumlarını dinamik olarak geliştirmek için bu işlevselliği daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET ne için kullanılır?**
-   - PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
-2. **Farklı türdeki hata çubuklarını nasıl uygularım?**
-   - Ayarlayabilirsiniz `ValueType` Veri ihtiyaçlarınıza göre Sabit veya Yüzde olarak.
-3. **Aspose.Slides'daki tüm grafik türlerine hata çubukları ekleyebilir miyim?**
-   - Hata çubukları genellikle çizgi, dağılım ve balon grafikleri için desteklenir.
-4. **Hata çubuklarım görünmüyorsa ne yapmalıyım?**
-   - Emin olun ki `IsVisible` true olarak ayarlayın ve seri veri yolunuzu kontrol edin.
-5. **Aspose.Slides sorunlarıyla ilgili nasıl yardım alabilirim?**
-   - Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
+
+**Aspose.Slides for .NET ne için kullanılır?**  
+PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
+
+**Farklı türdeki hata çubuklarını nasıl uygularım?**  
+Ayarlayabilirsiniz `ValueType` Veri ihtiyaçlarınıza göre Sabit veya Yüzde olarak.
+
+**Aspose.Slides'daki tüm grafik türlerine hata çubukları ekleyebilir miyim?**  
+Hata çubukları genellikle çizgi, dağılım ve balon grafikleri için desteklenir.
+
+**Hata çubuklarım görünmüyorsa ne yapmalıyım?**  
+Emin olun ki `IsVisible` true olarak ayarlayın ve seri veri yolunuzu kontrol edin.
+
+**Aspose.Slides sorunlarıyla ilgili nasıl yardım alabilirim?**  
+Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 - **Belgeler:** Daha fazlasını keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

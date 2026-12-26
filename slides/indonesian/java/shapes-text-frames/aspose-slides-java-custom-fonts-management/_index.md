@@ -134,16 +134,22 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat, merender, dan mengelola 
 - Bereksperimenlah dengan berbagai gaya font untuk menemukan yang paling sesuai dengan kebutuhan Anda.
 **Ajakan Bertindak**Terapkan solusi ini dalam proyek presentasi Anda berikutnya dan saksikan transformasi dalam tampilannya!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam Java.
-2. **Bagaimana cara memuat font khusus menggunakan Aspose.Slides?**
-   - Menggunakan `FontsLoader.loadExternalFonts` dengan jalur ke berkas font Anda.
-3. **Bisakah saya menggunakan beberapa font khusus dalam satu presentasi?**
-   - Ya, tentukan semua jalur font yang diperlukan saat memuatnya.
-4. **Apa yang harus saya lakukan jika font khusus saya tidak ditampilkan dengan benar?**
-   - Pastikan berkas font dapat diakses dan bersihkan cache font jika diperlukan.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**
-   - Kelola sumber daya secara teratur, bersihkan cache, dan ikuti praktik terbaik manajemen memori Java.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint dalam Java.
+
+**Bagaimana cara memuat font khusus menggunakan Aspose.Slides?**  
+Menggunakan `FontsLoader.loadExternalFonts` dengan jalur ke berkas font Anda.
+
+**Bisakah saya menggunakan beberapa font khusus dalam satu presentasi?**  
+Ya, tentukan semua jalur font yang diperlukan saat memuatnya.
+
+**Apa yang harus saya lakukan jika font khusus saya tidak ditampilkan dengan benar?**  
+Pastikan berkas font dapat diakses dan bersihkan cache font jika diperlukan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**  
+Kelola sumber daya secara teratur, bersihkan cache, dan ikuti praktik terbaik manajemen memori Java.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)

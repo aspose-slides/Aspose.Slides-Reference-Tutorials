@@ -139,16 +139,20 @@ By following this guide, you've learned how to set access permissions on a PDF f
 
 ## FAQ Section
 
-1. **Can I set multiple passwords for a PDF?**
-   - No, Aspose.Slides supports one user password for opening the document.
-2. **How do I change permissions after they’re set?**
-   - Re-save the presentation with updated `PdfOptions`.
-3. **Is it possible to remove all access restrictions entirely?**
-   - Yes, by setting `pdfOptions.AccessPermissions` to 0.
-4. **What if my PDF still prints despite restrictions?**
-   - Ensure that your PDF viewer supports and enforces these permission settings.
-5. **Can I apply this feature to existing PDFs?**
-   - This tutorial focuses on generating new PDFs from presentations; editing existing PDFs would require Aspose.PDF for .NET.
+**Can I set multiple passwords for a PDF?**  
+No, Aspose.Slides supports one user password for opening the document.
+
+**How do I change permissions after they’re set?**  
+Re-save the presentation with updated `PdfOptions`.
+
+**Is it possible to remove all access restrictions entirely?**  
+Yes, by setting `pdfOptions.AccessPermissions` to 0.
+
+**What if my PDF still prints despite restrictions?**  
+Ensure that your PDF viewer supports and enforces these permission settings.
+
+**Can I apply this feature to existing PDFs?**  
+This tutorial focuses on generating new PDFs from presentations; editing existing PDFs would require Aspose.PDF for .NET.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

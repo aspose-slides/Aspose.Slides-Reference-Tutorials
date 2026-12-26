@@ -166,20 +166,20 @@ Ready to try it out? Give embedding videos in PowerPoint a go!
 
 ## FAQ Section
 
-1. **Can I embed multiple videos on one slide?**
-   - Yes, you can add several video frames by repeating the process for each video file.
+**Can I embed multiple videos on one slide?**  
+Yes, you can add several video frames by repeating the process for each video file.
 
-2. **What formats are supported for video files?**
-   - Aspose.Slides supports various common formats like MP4 and WMV.
+**What formats are supported for video files?**  
+Aspose.Slides supports various common formats like MP4 and WMV.
 
-3. **How do I troubleshoot playback issues in PowerPoint?**
-   - Check that the video format is supported, ensure correct frame settings, and verify file paths.
+**How do I troubleshoot playback issues in PowerPoint?**  
+Check that the video format is supported, ensure correct frame settings, and verify file paths.
 
-4. **Is it possible to embed videos from an online source?**
-   - Currently, Aspose.Slides supports embedding videos stored locally on your device.
+**Is it possible to embed videos from an online source?**  
+Currently, Aspose.Slides supports embedding videos stored locally on your device.
 
-5. **Can I modify existing presentations to add videos?**
-   - Yes, you can open any existing presentation and use the same method to embed new video frames.
+**Can I modify existing presentations to add videos?**  
+Yes, you can open any existing presentation and use the same method to embed new video frames.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

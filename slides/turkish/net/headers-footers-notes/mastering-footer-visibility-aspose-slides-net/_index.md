@@ -156,20 +156,20 @@ Bu çözümleri kendi projelerinizde uygulamaya çalışmanızı öneririz. Aspo
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için gereken minimum .NET sürümü nedir?**
-   - Kütüphane .NET Framework 4.5 ve üzerini destekler.
+**Aspose.Slides için gereken minimum .NET sürümü nedir?**  
+Kütüphane .NET Framework 4.5 ve üzerini destekler.
 
-2. **Birden fazla ana slayt içeren bir sunumda alt bilgi görünürlüğünü ayarlayabilir miyim?**
-   - Evet, ayarları tek tek uygulamak için her ana slaytta yineleme yapın.
+**Birden fazla ana slayt içeren bir sunumda alt bilgi görünürlüğünü ayarlayabilir miyim?**  
+Evet, ayarları tek tek uygulamak için her ana slaytta yineleme yapın.
 
-3. **Ana slayt olmadan sunumları nasıl yaparım?**
-   - Bunu kullanarak bir tane oluşturabilirsiniz `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Ana slayt olmadan sunumları nasıl yaparım?**  
+Bunu kullanarak bir tane oluşturabilirsiniz `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Görünürlüğü ayarladıktan sonra altbilgi metnim görünmüyorsa ne yapmalıyım?**
-   - Her ana slaytta ve düzen slaytında alt bilgi içeriğinin doğru şekilde ayarlandığından emin olun.
+**Görünürlüğü ayarladıktan sonra altbilgi metnim görünmüyorsa ne yapmalıyım?**  
+Her ana slaytta ve düzen slaytında alt bilgi içeriğinin doğru şekilde ayarlandığından emin olun.
 
-5. **Aspose.Slides'ı hemen satın almadan test etmenin bir yolu var mı?**
-   - Evet, ücretsiz denemeyle başlayın veya değerlendirme amaçlı geçici bir lisans talep edin.
+**Aspose.Slides'ı hemen satın almadan test etmenin bir yolu var mı?**  
+Evet, ücretsiz denemeyle başlayın veya değerlendirme amaçlı geçici bir lisans talep edin.
 
 ## Kaynaklar
 

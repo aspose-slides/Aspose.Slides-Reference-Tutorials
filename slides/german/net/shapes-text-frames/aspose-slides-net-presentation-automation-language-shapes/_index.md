@@ -161,17 +161,20 @@ Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren und 
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich die Textsprache für eine vorhandene Folie?**
-   - Verwenden `PortionFormat.LanguageId` um Textsprachen innerhalb von Formen zu ändern.
-   
-2. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Ja, mit den richtigen Techniken zur Ressourcenverwaltung und -optimierung.
-3. **Welche Dateiformate werden von Aspose.Slides für .NET unterstützt?**
-   - Es unterstützt eine Vielzahl von Formaten, darunter PPTX, PDF und SVG.
-4. **Wie behebe ich Probleme mit nicht richtig angezeigtem Text?**
-   - Stellen Sie sicher, dass die Form `TextFrame` ist richtig eingerichtet und auf Schriftarten kann zugegriffen werden.
-5. **Ist es möglich, Aspose.Slides in andere Systeme zu integrieren?**
-   - Ja, über APIs und Bibliotheken, die mit .NET-Ökosystemen kompatibel sind.
+**Wie ändere ich die Textsprache für eine vorhandene Folie?**  
+Verwenden `PortionFormat.LanguageId` um Textsprachen innerhalb von Formen zu ändern.
+
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, mit den richtigen Techniken zur Ressourcenverwaltung und -optimierung.
+
+**Welche Dateiformate werden von Aspose.Slides für .NET unterstützt?**  
+Es unterstützt eine Vielzahl von Formaten, darunter PPTX, PDF und SVG.
+
+**Wie behebe ich Probleme mit nicht richtig angezeigtem Text?**  
+Stellen Sie sicher, dass die Form `TextFrame` ist richtig eingerichtet und auf Schriftarten kann zugegriffen werden.
+
+**Ist es möglich, Aspose.Slides in andere Systeme zu integrieren?**  
+Ja, über APIs und Bibliotheken, die mit .NET-Ökosystemen kompatibel sind.
 
 ## Ressourcen
 

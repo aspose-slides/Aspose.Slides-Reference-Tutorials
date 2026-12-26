@@ -108,16 +108,22 @@ Agora você aprendeu a automatizar o gerenciamento de cabeçalhos, rodapés, num
 - Experimente diferentes configurações para atender às suas necessidades específicas.
 Sinta-se à vontade para implementar essas técnicas em seu próximo projeto!
 ## Seção de perguntas frequentes
-1. **Como posso personalizar o texto do rodapé por slide?**
-   - Você pode acessar o `HeaderFooterManager` para cada slide individualmente e defina o texto personalizado de acordo.
-2. **Os cabeçalhos podem ser adicionados dinamicamente?**
-   - Sim, use o Aspose.Slides para manipular o conteúdo do cabeçalho programaticamente com base na sua lógica.
-3. **que é uma licença temporária?**
-   - Uma licença temporária permite acesso total aos recursos do Aspose.Slides para fins de teste, sem limitações de avaliação.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Utilize as técnicas de gerenciamento de memória do Aspose e otimize o uso de recursos descartando objetos corretamente.
-5. **É possível aplicar números de slides apenas em slides específicos?**
-   - Sim, defina seletivamente a visibilidade dos números de slides por slide usando `HeaderFooterManager`.
+
+**Como posso personalizar o texto do rodapé por slide?**  
+Você pode acessar o `HeaderFooterManager` para cada slide individualmente e defina o texto personalizado de acordo.
+
+**Os cabeçalhos podem ser adicionados dinamicamente?**  
+Sim, use o Aspose.Slides para manipular o conteúdo do cabeçalho programaticamente com base na sua lógica.
+
+**que é uma licença temporária?**  
+Uma licença temporária permite acesso total aos recursos do Aspose.Slides para fins de teste, sem limitações de avaliação.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Utilize as técnicas de gerenciamento de memória do Aspose e otimize o uso de recursos descartando objetos corretamente.
+
+**É possível aplicar números de slides apenas em slides específicos?**  
+Sim, defina seletivamente a visibilidade dos números de slides por slide usando `HeaderFooterManager`.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Baixe o Aspose.Slides](https://releases.aspose.com/slides/net/)

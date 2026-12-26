@@ -131,16 +131,20 @@ Gotowy, aby to wypróbować? Zanurz się w implementacji i zobacz, jak możesz u
 
 ## Sekcja FAQ
 
-1. **Jakie formaty mogę konwertować za pomocą Aspose.Slides dla .NET?**
-   - Oprócz plików PDF Aspose.Slides obsługuje różne formaty, w tym PPTX, XPS, obrazy i inne.
-2. **Czy mogę używać Aspose.Slides na wielu platformach?**
-   - Tak, jest kompatybilny z systemami Windows, Linux i macOS poprzez platformę .NET Core.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Stosuj techniki zarządzania pamięcią, takie jak usuwanie obiektów i przetwarzanie wsadowe.
-4. **Czy istnieją jakieś ograniczenia w renderowaniu emotikonów do plików PDF?**
-   - Generalnie nie. Aspose.Slides dokładnie renderuje nowoczesne emotikony w różnych czcionkach i na różnych platformach.
-5. **Jakie są najczęstsze problemy występujące podczas konwersji plików?**
-   - Typowymi wyzwaniami są błędy ścieżki pliku, brakujące zależności i niepoprawne formaty plików.
+**Jakie formaty mogę konwertować za pomocą Aspose.Slides dla .NET?**  
+Oprócz plików PDF Aspose.Slides obsługuje różne formaty, w tym PPTX, XPS, obrazy i inne.
+
+**Czy mogę używać Aspose.Slides na wielu platformach?**  
+Tak, jest kompatybilny z systemami Windows, Linux i macOS poprzez platformę .NET Core.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Stosuj techniki zarządzania pamięcią, takie jak usuwanie obiektów i przetwarzanie wsadowe.
+
+**Czy istnieją jakieś ograniczenia w renderowaniu emotikonów do plików PDF?**  
+Generalnie nie. Aspose.Slides dokładnie renderuje nowoczesne emotikony w różnych czcionkach i na różnych platformach.
+
+**Jakie są najczęstsze problemy występujące podczas konwersji plików?**  
+Typowymi wyzwaniami są błędy ścieżki pliku, brakujące zależności i niepoprawne formaty plików.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

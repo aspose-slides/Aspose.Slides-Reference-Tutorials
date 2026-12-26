@@ -138,20 +138,20 @@ A questo punto, dovresti essere in grado di modificare i colori delle categorie 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una libreria .NET per creare, modificare e convertire file PowerPoint a livello di programmazione.
+**Che cos'è Aspose.Slides?**  
+Una libreria .NET per creare, modificare e convertire file PowerPoint a livello di programmazione.
 
-2. **Posso cambiare i colori di più punti dati contemporaneamente?**
-   - Sì, è possibile scorrere i punti dati per applicare modifiche di colore in un ciclo.
+**Posso cambiare i colori di più punti dati contemporaneamente?**  
+Sì, è possibile scorrere i punti dati per applicare modifiche di colore in un ciclo.
 
-3. **Ci sono dei costi associati all'utilizzo di Aspose.Slides?**
-   - È disponibile una prova gratuita; tuttavia, per usufruire delle funzionalità avanzate è necessario acquistare una licenza.
+**Ci sono dei costi associati all'utilizzo di Aspose.Slides?**  
+È disponibile una prova gratuita; tuttavia, per usufruire delle funzionalità avanzate è necessario acquistare una licenza.
 
-4. **Come gestisco le eccezioni durante la modifica dei grafici?**
-   - Utilizza blocchi try-catch nel tuo codice per gestire in modo efficiente gli errori.
+**Come gestisco le eccezioni durante la modifica dei grafici?**  
+Utilizza blocchi try-catch nel tuo codice per gestire in modo efficiente gli errori.
 
-5. **Questa funzionalità può essere utilizzata per le presentazioni online?**
-   - Sì, a patto che il file della presentazione sia accessibile nell'ambiente applicativo.
+**Questa funzionalità può essere utilizzata per le presentazioni online?**  
+Sì, a patto che il file della presentazione sia accessibile nell'ambiente applicativo.
 
 ## Risorse
 

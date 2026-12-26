@@ -134,16 +134,20 @@ Prêt à aller plus loin ? Implémentez cette solution dans vos projets dès au
 
 ## Section FAQ
 
-1. **Comment gérer les mots de passe incorrects ?**
-   - Assurez-vous que le mot de passe est correct et réessayez. Pensez à ajouter une gestion des erreurs en cas d'échec d'authentification.
-2. **Aspose.Slides peut-il gérer d’autres formats de fichiers ?**
-   - Oui, il prend en charge divers formats, notamment PPTX, PDF, etc.
-3. **Existe-t-il une différence de performances avec les grandes présentations ?**
-   - Les performances peuvent varier ; pensez à optimiser votre code comme indiqué dans la section sur les performances.
-4. **Quels sont les problèmes courants lors de l’ouverture de fichiers protégés ?**
-   - Les problèmes courants incluent des chemins d'accès ou des mots de passe incorrects. Vérifiez-les avant de poursuivre le dépannage.
-5. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
+**Comment gérer les mots de passe incorrects ?**  
+Assurez-vous que le mot de passe est correct et réessayez. Pensez à ajouter une gestion des erreurs en cas d'échec d'authentification.
+
+**Aspose.Slides peut-il gérer d’autres formats de fichiers ?**  
+Oui, il prend en charge divers formats, notamment PPTX, PDF, etc.
+
+**Existe-t-il une différence de performances avec les grandes présentations ?**  
+Les performances peuvent varier ; pensez à optimiser votre code comme indiqué dans la section sur les performances.
+
+**Quels sont les problèmes courants lors de l’ouverture de fichiers protégés ?**  
+Les problèmes courants incluent des chemins d'accès ou des mots de passe incorrects. Vérifiez-les avant de poursuivre le dépannage.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

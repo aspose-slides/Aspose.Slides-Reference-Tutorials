@@ -175,20 +175,20 @@ Prêt à mettre en pratique vos connaissances ? Approfondissez vos connaissance
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une règle de secours de police dans Aspose.Slides ?**
-   - Il spécifie des polices alternatives pour les caractères non pris en charge par la police principale, garantissant ainsi un affichage cohérent sur tous les systèmes.
+**Qu'est-ce qu'une règle de secours de police dans Aspose.Slides ?**  
+Il spécifie des polices alternatives pour les caractères non pris en charge par la police principale, garantissant ainsi un affichage cohérent sur tous les systèmes.
 
-2. **Comment tester le rendu des polices de ma présentation ?**
-   - Affichez les diapositives sous forme d'images et examinez-les sur différents appareils pour vérifier les incohérences.
+**Comment tester le rendu des polices de ma présentation ?**  
+Affichez les diapositives sous forme d'images et examinez-les sur différents appareils pour vérifier les incohérences.
 
-3. **Puis-je automatiser ce processus dans un lot de présentations ?**
-   - Oui, créez un script pour l’application de règles de secours à plusieurs fichiers à l’aide des fonctionnalités .NET.
+**Puis-je automatiser ce processus dans un lot de présentations ?**  
+Oui, créez un script pour l’application de règles de secours à plusieurs fichiers à l’aide des fonctionnalités .NET.
 
-4. **Que dois-je faire si ma présentation affiche toujours des polices incorrectes ?**
-   - Vérifiez vos plages de règles de secours et assurez-vous que les polices correctes sont installées sur tous les systèmes cibles.
+**Que dois-je faire si ma présentation affiche toujours des polices incorrectes ?**  
+Vérifiez vos plages de règles de secours et assurez-vous que les polices correctes sont installées sur tous les systèmes cibles.
 
-5. **Aspose.Slides est-il adapté aux applications à grande échelle ?**
-   - Absolument, il est conçu pour gérer un traitement de documents étendu avec une grande efficacité.
+**Aspose.Slides est-il adapté aux applications à grande échelle ?**  
+Absolument, il est conçu pour gérer un traitement de documents étendu avec une grande efficacité.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

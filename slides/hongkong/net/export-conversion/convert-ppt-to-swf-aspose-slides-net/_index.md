@@ -160,20 +160,20 @@ presentation.Save(dataDir + "/SaveWithNotes_out.swf", SaveFormat.Swf, swfOptions
 
 ## 常見問題部分
 
-1. **我可以將 PPTX 檔案直接轉換為 SWF 嗎？**
-   - 是的，Aspose.Slides 支援將 PPTX 和其他格式無縫轉換為 SWF。
+**我可以將 PPTX 檔案直接轉換為 SWF 嗎？**  
+是的，Aspose.Slides 支援將 PPTX 和其他格式無縫轉換為 SWF。
 
-2. **使用 Aspose.Slides 的系統需求是什麼？**
-   - 確保您的機器上安裝了 .NET，以便有效地使用 Aspose.Slides。
+**使用 Aspose.Slides 的系統需求是什麼？**  
+確保您的機器上安裝了 .NET，以便有效地使用 Aspose.Slides。
 
-3. **如何解決轉換錯誤？**
-   - 檢查您的檔案路徑，確保安裝了所有必要的軟體包，並參閱 Aspose 文件以取得錯誤的解決方案。
+**如何解決轉換錯誤？**  
+檢查您的檔案路徑，確保安裝了所有必要的軟體包，並參閱 Aspose 文件以取得錯誤的解決方案。
 
-4. **我可以自訂 SWF 檢視器功能嗎？**
-   - 雖然可以透過以下方式進行有限的定制 `SwfOptions`，大量的修改需要轉換後編輯工具。
+**我可以自訂 SWF 檢視器功能嗎？**  
+雖然可以透過以下方式進行有限的定制 `SwfOptions`，大量的修改需要轉換後編輯工具。
 
-5. **有免費版本的 Aspose.Slides 嗎？**
-   - 可免費試用並取得臨時許可證，以供測試 [Aspose](https://releases。aspose.com/slides/net/).
+**有免費版本的 Aspose.Slides 嗎？**  
+可免費試用並取得臨時許可證，以供測試 [Aspose](https://releases。aspose.com/slides/net/).
 
 ## 資源
 

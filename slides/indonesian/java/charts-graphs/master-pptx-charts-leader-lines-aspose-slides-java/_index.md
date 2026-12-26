@@ -177,20 +177,21 @@ Kami telah menjajaki cara menyiapkan presentasi, mengakses bagan, menyesuaikan g
 Untuk melangkah lebih jauh, jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) atau mencoba beberapa tantangan baru dengan perpustakaan.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?**
-   - Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas, atau unduh langsung dari [Situs web Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Bisakah saya mengubah beberapa bagan dalam satu presentasi?**
-   - Ya, ulangi melalui slide dan bentuk untuk mengakses beberapa bagan.
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas, atau unduh langsung dari [Situs web Aspose](https://releases.aspose.com/slides/java/).
 
-3. **Bagaimana jika garis pemimpin tidak terlihat?**
-   - Pastikan label data memiliki `showLeaderLines` diatur ke benar.
+**Bisakah saya mengubah beberapa bagan dalam satu presentasi?**  
+Ya, ulangi melalui slide dan bentuk untuk mengakses beberapa bagan.
 
-4. **Bagaimana cara memecahkan masalah instalasi?**
-   - Verifikasi versi dependensi sesuai dengan pengaturan proyek Anda; konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan.
+**Bagaimana jika garis pemimpin tidak terlihat?**  
+Pastikan label data memiliki `showLeaderLines` diatur ke benar.
 
-5. **Apakah Aspose.Slides Java kompatibel dengan semua format PowerPoint?**
-   - Mendukung berbagai format, termasuk PPT dan PPTX. Periksa dokumentasi untuk informasi lebih lanjut.
+**Bagaimana cara memecahkan masalah instalasi?**  
+Verifikasi versi dependensi sesuai dengan pengaturan proyek Anda; konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan.
+
+**Apakah Aspose.Slides Java kompatibel dengan semua format PowerPoint?**  
+Mendukung berbagai format, termasuk PPT dan PPTX. Periksa dokumentasi untuk informasi lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

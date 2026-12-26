@@ -151,16 +151,21 @@ Aspose.Slides for .NET'i kullanarak resim madde işaretleri ekleyerek PowerPoint
 **Sonraki Adımlar**:Bu teknikleri gerçek dünyadaki bir projeye entegre etmeyi deneyin veya animasyonlar ve slayt geçişleri gibi ek özelleştirmeleri keşfedin.
 
 ## SSS Bölümü
-1. **Madde işareti resminin boyutunu nasıl değiştirebilirim?**
-   - Ayarla `paragraph.ParagraphFormat.Bullet.Height` mülk.
-2. **Bir sunumda madde işaretlerine birden fazla resim ekleyebilir miyim?**
-   - Evet, farklı görseller yükleyin ve gerektiğinde bunları paragraflara atayın.
-3. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX ve PPT'nin yanı sıra PDF, SVG ve daha fazlasını destekler.
-4. **Madde işaretleri için resim boyutlarında sınırlama var mı?**
-   - Belirli bir sınır yok, ancak daha büyük resimler performansı etkileyebilir.
-5. **Aspose.Slides ile slayt oluşturmayı otomatikleştirebilir miyim?**
-   - Kesinlikle! Tüm sunumları programatik olarak yazabilirsiniz.
+
+**Madde işareti resminin boyutunu nasıl değiştirebilirim?**  
+Ayarla `paragraph.ParagraphFormat.Bullet.Height` mülk.
+
+**Bir sunumda madde işaretlerine birden fazla resim ekleyebilir miyim?**  
+Evet, farklı görseller yükleyin ve gerektiğinde bunları paragraflara atayın.
+
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX ve PPT'nin yanı sıra PDF, SVG ve daha fazlasını destekler.
+
+**Madde işaretleri için resim boyutlarında sınırlama var mı?**  
+Belirli bir sınır yok, ancak daha büyük resimler performansı etkileyebilir.
+
+**Aspose.Slides ile slayt oluşturmayı otomatikleştirebilir miyim?**  
+Kesinlikle! Tüm sunumları programatik olarak yazabilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

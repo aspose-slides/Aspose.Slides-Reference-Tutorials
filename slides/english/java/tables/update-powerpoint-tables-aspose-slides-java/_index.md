@@ -160,20 +160,20 @@ Ready to start? Implement these solutions in your projects and see the differenc
 
 ## FAQ Section
 
-1. **How do I handle multiple tables on a slide?**
-   - Iterate through all shapes as shown, handling each table as needed.
+**How do I handle multiple tables on a slide?**  
+Iterate through all shapes as shown, handling each table as needed.
 
-2. **Can Aspose.Slides update charts within presentations?**
-   - Yes, Aspose.Slides supports updating chart data programmatically.
+**Can Aspose.Slides update charts within presentations?**  
+Yes, Aspose.Slides supports updating chart data programmatically.
 
-3. **Is it possible to merge two PowerPoint files using Aspose.Slides?**
-   - Absolutely! You can append slides from one presentation to another.
+**Is it possible to merge two PowerPoint files using Aspose.Slides?**  
+Absolutely! You can append slides from one presentation to another.
 
-4. **What if I encounter a resource leak when using Aspose.Slides?**
-   - Ensure you close all `Presentation` objects after use by calling the `dispose()` method.
+**What if I encounter a resource leak when using Aspose.Slides?**  
+Ensure you close all `Presentation` objects after use by calling the `dispose()` method.
 
-5. **Where can I find more examples of working with PowerPoint tables in Java?**
-   - Check out the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/).
+**Where can I find more examples of working with PowerPoint tables in Java?**  
+Check out the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/).
 
 ## Resources
 

@@ -160,20 +160,20 @@ As next steps, consider exploring more features of Aspose.Slides for enhanced pr
 
 ## FAQ Section
 
-1. **What is an OLE object in PowerPoint?**
-   - An OLE (Object Linking and Embedding) object allows you to embed different types of files, like Excel sheets or PDFs, within a PowerPoint slide.
+**What is an OLE object in PowerPoint?**  
+An OLE (Object Linking and Embedding) object allows you to embed different types of files, like Excel sheets or PDFs, within a PowerPoint slide.
 
-2. **How do I ensure compatibility with older PowerPoint versions?**
-   - Test your extracted files across different versions of PowerPoint for compatibility checks.
+**How do I ensure compatibility with older PowerPoint versions?**  
+Test your extracted files across different versions of PowerPoint for compatibility checks.
 
-3. **Can Aspose.Slides extract other file types besides OLE objects?**
-   - Yes, it can handle various multimedia and document formats embedded within presentations.
+**Can Aspose.Slides extract other file types besides OLE objects?**  
+Yes, it can handle various multimedia and document formats embedded within presentations.
 
-4. **What are some common errors when extracting OLE data?**
-   - Common issues include file path errors, permission denials, or attempting to cast non-OLE shapes as `OleObjectFrame`.
+**What are some common errors when extracting OLE data?**  
+Common issues include file path errors, permission denials, or attempting to cast non-OLE shapes as `OleObjectFrame`.
 
-5. **How do I handle large PowerPoint files efficiently?**
-   - Consider processing slides incrementally and managing memory usage carefully.
+**How do I handle large PowerPoint files efficiently?**  
+Consider processing slides incrementally and managing memory usage carefully.
 
 ## Resources
 

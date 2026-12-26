@@ -111,16 +111,22 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarından gömü
 - Aspose.Slides'ın ek özelliklerini keşfedin.
 **Harekete geçirici mesaj**:Video yönetim süreçlerinizi kolaylaştırmak için bugün bu çözümü uygulamaya başlayın!
 ## SSS Bölümü
-1. **Farklı video formatlarını nasıl idare edebilirim?**
-   - Çıkarılan videolar, orijinal formatlarını temel alarak kullanılacaktır. `ContentType`.
-2. **PowerPoint'ten ses de çıkarabilir miyim?**
-   - Evet, gömülü ses dosyalarını çıkarmak için de benzer yöntemler kullanılabilir.
-3. **Sunumum şifreyle korunuyorsa ne olur?**
-   - Öncelikle sunuyu açmak için Aspose.Slides'ın şifre çözme özelliklerini kullanın.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları gruplar halinde işleyin ve mümkün olduğunda asenkron işlemleri kullanın.
-5. **Çıkarılabilecek videonun boyutunda bir sınır var mı?**
-   - Belirli bir sınır yok ancak yeterli bellek kaynağınızın olduğundan emin olun.
+
+**Farklı video formatlarını nasıl idare edebilirim?**  
+Çıkarılan videolar, orijinal formatlarını temel alarak kullanılacaktır. `ContentType`.
+
+**PowerPoint'ten ses de çıkarabilir miyim?**  
+Evet, gömülü ses dosyalarını çıkarmak için de benzer yöntemler kullanılabilir.
+
+**Sunumum şifreyle korunuyorsa ne olur?**  
+Öncelikle sunuyu açmak için Aspose.Slides'ın şifre çözme özelliklerini kullanın.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları gruplar halinde işleyin ve mümkün olduğunda asenkron işlemleri kullanın.
+
+**Çıkarılabilecek videonun boyutunda bir sınır var mı?**  
+Belirli bir sınır yok ancak yeterli bellek kaynağınızın olduğundan emin olun.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

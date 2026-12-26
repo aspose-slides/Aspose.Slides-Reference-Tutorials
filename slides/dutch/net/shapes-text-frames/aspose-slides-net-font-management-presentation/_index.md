@@ -142,16 +142,20 @@ Klaar om deze technieken te implementeren? Duik in de [documentatie](https://ref
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen bewerken.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een gratis proefversie of tijdelijke licentie aan te schaffen voor volledige functionaliteit.
-3. **Hoe installeer ik Aspose.Slides in mijn .NET-project?**
-   - Gebruik een van de hierboven beschreven installatiemethoden om het via NuGet aan uw project toe te voegen.
-4. **Wat zijn ingebedde lettertypen en waarom moeten ze worden gebruikt?**
-   - Ingesloten lettertypen zorgen ervoor dat presentaties correct worden weergegeven op verschillende apparaten door lettertypegegevens in het bestand zelf op te nemen.
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/net/) of [Downloadpagina](https://releases.aspose.com/slides/net/) voor meer informatie en ondersteuning.
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen bewerken.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een gratis proefversie of tijdelijke licentie aan te schaffen voor volledige functionaliteit.
+
+**Hoe installeer ik Aspose.Slides in mijn .NET-project?**  
+Gebruik een van de hierboven beschreven installatiemethoden om het via NuGet aan uw project toe te voegen.
+
+**Wat zijn ingebedde lettertypen en waarom moeten ze worden gebruikt?**  
+Ingesloten lettertypen zorgen ervoor dat presentaties correct worden weergegeven op verschillende apparaten door lettertypegegevens in het bestand zelf op te nemen.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/net/) of [Downloadpagina](https://releases.aspose.com/slides/net/) voor meer informatie en ondersteuning.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides .NET-referentie](https://reference.aspose.com/slides/net/)

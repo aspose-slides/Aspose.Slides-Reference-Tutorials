@@ -139,16 +139,20 @@ Bu çözümü bir sonraki projenizde uygulayın. Herhangi bir sorunla karşıla�
 
 ## SSS Bölümü
 
-1. **Yalnızca belirli gizli slaytları nasıl ekleyebilirim?**
-   - Aspose.Slides, tüm gizli slaytların global olarak etkinleştirilmesine olanak tanır. Seçici dahil etme için, manuel slayt yönetimini göz önünde bulundurun.
-2. **Bu süreç toplu modda otomatikleştirilebilir mi?**
-   - Evet, bir dizinde gezinerek ve aynı mantığı her dosyaya uygulayarak birden fazla PPTX dosyasının dönüşümünü otomatikleştirin.
-3. **Değerlendirme sırasında lisanslama sorunlarıyla karşılaşırsam ne olur?**
-   - Lisansınızın doğru şekilde ayarlandığından emin olun `License` sınıf veya tam erişim için geçici bir lisans almayı düşünün.
-4. **PDF çıktı kalitesini nasıl özelleştirebilirim?**
-   - Diğerlerini keşfedin `PdfOptions` JPEG kalitesi ve uyumluluk düzeyi gibi ayarları kullanarak çıktıyı ihtiyaca göre uyarlayabilirsiniz.
-5. **Slaytları dönüştürürken dosya boyutunda sınırlama var mı?**
-   - Aspose.Slides büyük dosyaları verimli bir şekilde işler, ancak sisteminizin her zaman optimum performans için yeterli kaynaklara sahip olduğundan emin olun.
+**Yalnızca belirli gizli slaytları nasıl ekleyebilirim?**  
+Aspose.Slides, tüm gizli slaytların global olarak etkinleştirilmesine olanak tanır. Seçici dahil etme için, manuel slayt yönetimini göz önünde bulundurun.
+
+**Bu süreç toplu modda otomatikleştirilebilir mi?**  
+Evet, bir dizinde gezinerek ve aynı mantığı her dosyaya uygulayarak birden fazla PPTX dosyasının dönüşümünü otomatikleştirin.
+
+**Değerlendirme sırasında lisanslama sorunlarıyla karşılaşırsam ne olur?**  
+Lisansınızın doğru şekilde ayarlandığından emin olun `License` sınıf veya tam erişim için geçici bir lisans almayı düşünün.
+
+**PDF çıktı kalitesini nasıl özelleştirebilirim?**  
+Diğerlerini keşfedin `PdfOptions` JPEG kalitesi ve uyumluluk düzeyi gibi ayarları kullanarak çıktıyı ihtiyaca göre uyarlayabilirsiniz.
+
+**Slaytları dönüştürürken dosya boyutunda sınırlama var mı?**  
+Aspose.Slides büyük dosyaları verimli bir şekilde işler, ancak sisteminizin her zaman optimum performans için yeterli kaynaklara sahip olduğundan emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

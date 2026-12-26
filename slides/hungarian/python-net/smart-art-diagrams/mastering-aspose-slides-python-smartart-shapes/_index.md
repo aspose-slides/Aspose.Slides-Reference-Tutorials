@@ -146,16 +146,20 @@ További kutatás céljából próbáljon meg további funkciókat megvalósíta
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-2. **Mi a kontextuskezelők szerepe ebben az oktatóanyagban?**
-   - A kontextuskezelők biztosítják a prezentációs fájlok megfelelő lezárását, megakadályozva az erőforrás-szivárgást.
-3. **Módosíthatok SmartArt alakzatokat az Aspose.Slides segítségével?**
-   - Igen, az Aspose.Slides lehetővé teszi a SmartArt elemek programozott szerkesztését és frissítését.
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A diákat kötegekben dolgozza fel, és használjon kontextuskezelőket az optimális erőforrás-kezelés érdekében.
-5. **Milyen gyakori hibaelhárítási tippeket használhatok az Aspose.Slides használatakor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, kezelje megfelelően a kivételeket, és ellenőrizze a függvénytár verziói közötti kompatibilitási problémákat.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Mi a kontextuskezelők szerepe ebben az oktatóanyagban?**  
+A kontextuskezelők biztosítják a prezentációs fájlok megfelelő lezárását, megakadályozva az erőforrás-szivárgást.
+
+**Módosíthatok SmartArt alakzatokat az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides lehetővé teszi a SmartArt elemek programozott szerkesztését és frissítését.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A diákat kötegekben dolgozza fel, és használjon kontextuskezelőket az optimális erőforrás-kezelés érdekében.
+
+**Milyen gyakori hibaelhárítási tippeket használhatok az Aspose.Slides használatakor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, kezelje megfelelően a kivételeket, és ellenőrizze a függvénytár verziói közötti kompatibilitási problémákat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

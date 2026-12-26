@@ -151,16 +151,20 @@ Siap untuk mencobanya sendiri? Ikuti panduan langkah demi langkah kami untuk mul
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang canggih untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara memulai memodifikasi properti dalam presentasi?**
-   - Instal pustaka melalui pip dan ikuti panduan implementasi untuk mengakses dan mengubah properti kustom.
-3. **Bisakah saya memperbarui beberapa properti sekaligus?**
-   - Ya, ulangi setiap properti menggunakan loop seperti yang ditunjukkan dalam cuplikan kode kami.
-4. **Apa saja masalah umum saat mengakses properti khusus?**
-   - Pastikan berkas presentasi Anda tidak rusak dan Anda mengakses indeks yang valid dalam koleksi properti.
-5. **Apakah ada biaya untuk menggunakan Aspose.Slides untuk Python?**
-   - Meskipun uji coba gratis tersedia, penggunaan lanjutan mungkin memerlukan pembelian lisensi.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang canggih untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara memulai memodifikasi properti dalam presentasi?**  
+Instal pustaka melalui pip dan ikuti panduan implementasi untuk mengakses dan mengubah properti kustom.
+
+**Bisakah saya memperbarui beberapa properti sekaligus?**  
+Ya, ulangi setiap properti menggunakan loop seperti yang ditunjukkan dalam cuplikan kode kami.
+
+**Apa saja masalah umum saat mengakses properti khusus?**  
+Pastikan berkas presentasi Anda tidak rusak dan Anda mengakses indeks yang valid dalam koleksi properti.
+
+**Apakah ada biaya untuk menggunakan Aspose.Slides untuk Python?**  
+Meskipun uji coba gratis tersedia, penggunaan lanjutan mungkin memerlukan pembelian lisensi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

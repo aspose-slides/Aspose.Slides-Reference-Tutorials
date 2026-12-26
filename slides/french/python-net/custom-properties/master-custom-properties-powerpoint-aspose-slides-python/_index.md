@@ -151,16 +151,20 @@ Prêt à essayer ? Suivez notre guide étape par étape pour commencer à gére
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour créer, éditer et convertir des présentations PowerPoint par programmation.
-2. **Comment puis-je commencer à modifier les propriétés d’une présentation ?**
-   - Installez la bibliothèque via pip et suivez le guide d'implémentation pour accéder et modifier les propriétés personnalisées.
-3. **Puis-je mettre à jour plusieurs propriétés à la fois ?**
-   - Oui, parcourez chaque propriété à l’aide d’une boucle comme démontré dans nos extraits de code.
-4. **Quels sont les problèmes courants lors de l’accès aux propriétés personnalisées ?**
-   - Assurez-vous que votre fichier de présentation n'est pas corrompu et que vous accédez à des index valides dans la collection de propriétés.
-5. **L’utilisation d’Aspose.Slides pour Python est-elle payante ?**
-   - Bien qu'un essai gratuit soit disponible, une utilisation continue peut nécessiter l'achat d'une licence.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour créer, éditer et convertir des présentations PowerPoint par programmation.
+
+**Comment puis-je commencer à modifier les propriétés d’une présentation ?**  
+Installez la bibliothèque via pip et suivez le guide d'implémentation pour accéder et modifier les propriétés personnalisées.
+
+**Puis-je mettre à jour plusieurs propriétés à la fois ?**  
+Oui, parcourez chaque propriété à l’aide d’une boucle comme démontré dans nos extraits de code.
+
+**Quels sont les problèmes courants lors de l’accès aux propriétés personnalisées ?**  
+Assurez-vous que votre fichier de présentation n'est pas corrompu et que vous accédez à des index valides dans la collection de propriétés.
+
+**L’utilisation d’Aspose.Slides pour Python est-elle payante ?**  
+Bien qu'un essai gratuit soit disponible, une utilisation continue peut nécessiter l'achat d'une licence.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

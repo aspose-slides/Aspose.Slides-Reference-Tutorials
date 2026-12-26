@@ -166,16 +166,21 @@ Seguindo este tutorial, você aprendeu a adicionar vídeos aos seus slides do Po
 Próximos passos: Explore mais recursos do Aspose.Slides, como transições de slides ou animações, para enriquecer ainda mais suas apresentações!
 
 ## Seção de perguntas frequentes
-1. **Posso usar diferentes formatos de vídeo com o Aspose.Slides?**
-   Sim, o Aspose.Slides suporta uma variedade de formatos de vídeo, incluindo MP4 e AVI.
-2. **Como lidar com o licenciamento para equipes grandes?**
-   Adquira uma licença de volume da Aspose para cobrir vários usuários em sua organização.
-3. **O que devo fazer se meu arquivo de apresentação for muito grande?**
-   Otimize os arquivos de mídia antes de incorporá-los e considere dividir a apresentação em seções menores.
-4. **Posso automatizar esse processo para vários slides?**
-   Sim, você pode percorrer coleções de slides para aplicar quadros de vídeo programaticamente.
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   Visita [Documentação oficial da Aspose](https://reference.aspose.com/slides/net/) e fóruns da comunidade para suporte adicional.
+
+**Posso usar diferentes formatos de vídeo com o Aspose.Slides?**  
+Sim, o Aspose.Slides suporta uma variedade de formatos de vídeo, incluindo MP4 e AVI.
+
+**Como lidar com o licenciamento para equipes grandes?**  
+Adquira uma licença de volume da Aspose para cobrir vários usuários em sua organização.
+
+**O que devo fazer se meu arquivo de apresentação for muito grande?**  
+Otimize os arquivos de mídia antes de incorporá-los e considere dividir a apresentação em seções menores.
+
+**Posso automatizar esse processo para vários slides?**  
+Sim, você pode percorrer coleções de slides para aplicar quadros de vídeo programaticamente.
+
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/slides/net/) e fóruns da comunidade para suporte adicional.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

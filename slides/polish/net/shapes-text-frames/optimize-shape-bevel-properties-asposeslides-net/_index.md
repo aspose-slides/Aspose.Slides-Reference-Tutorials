@@ -125,16 +125,20 @@ Poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje p
 
 ## Sekcja FAQ
 
-1. **Czym jest efekt fazowania w programie PowerPoint?**
-   - Ścięcie dodaje głębi, sprawiając, że kształty wydają się trójwymiarowe.
-2. **Czy mogę zastosować te techniki do wszystkich typów slajdów?**
-   - Tak, jeśli kształt obsługuje funkcje formatowania 3D.
-3. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Możesz zacząć od bezpłatnego okresu próbnego lub tymczasowej licencji w celu ewaluacji.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Przetwarzaj tylko niezbędne elementy i efektywnie zarządzaj wykorzystaniem pamięci.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
+**Czym jest efekt fazowania w programie PowerPoint?**  
+Ścięcie dodaje głębi, sprawiając, że kształty wydają się trójwymiarowe.
+
+**Czy mogę zastosować te techniki do wszystkich typów slajdów?**  
+Tak, jeśli kształt obsługuje funkcje formatowania 3D.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub tymczasowej licencji w celu ewaluacji.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Przetwarzaj tylko niezbędne elementy i efektywnie zarządzaj wykorzystaniem pamięci.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Slides .NET](https://reference.aspose.com/slides/net/)

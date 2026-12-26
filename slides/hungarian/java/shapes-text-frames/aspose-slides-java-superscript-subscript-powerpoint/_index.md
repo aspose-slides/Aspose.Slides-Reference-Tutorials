@@ -199,17 +199,17 @@ Készen állsz arra, hogy a prezentációidat a következő szintre emeld? Kezdd
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**
-   - Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml` fájl.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml` fájl.
 
-2. **Mit jelent a pozitív escapement érték?**
-   - A pozitív escape-karakter felfelé tolja a szöveget, felső index hatást hozva létre.
+**Mit jelent a pozitív escapement érték?**  
+A pozitív escape-karakter felfelé tolja a szöveget, felső index hatást hozva létre.
 
-3. **Használhatom az Aspose.Slides-t .NET-ben és Java-ban is?**
-   - Igen, az Aspose több platformhoz, beleértve a .NET-et és a Java-t is, biztosít könyvtárakat.
+**Használhatom az Aspose.Slides-t .NET-ben és Java-ban is?**  
+Igen, az Aspose több platformhoz, beleértve a .NET-et és a Java-t is, biztosít könyvtárakat.
 
-4. **Vannak-e korlátozások a felső/alsó index használatára a diákon?**
-   - Győződjön meg arról, hogy a szöveg mérete megfelelő, mivel a szélsőségesen nagy escape-értékek befolyásolhatják az olvashatóságot.
+**Vannak-e korlátozások a felső/alsó index használatára a diákon?**  
+Győződjön meg arról, hogy a szöveg mérete megfelelő, mivel a szélsőségesen nagy escape-értékek befolyásolhatják az olvashatóságot.
 
 ## További források
 - [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/java/)

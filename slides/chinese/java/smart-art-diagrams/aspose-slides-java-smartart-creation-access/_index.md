@@ -196,7 +196,8 @@ public class CreateAndAccessSmartArt {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 它是一个用于管理 Java 中演示文件的强大的库。
-2. **如何安装 Aspose.Slides？**
-   - 按照上面描述的使用 Maven、Gradle 或直接下载的设置步骤进行操作。
+**什么是 Aspose.Slides？**  
+它是一个用于管理 Java 中演示文件的强大的库。
+
+**如何安装 Aspose.Slides？**  
+按照上面描述的使用 Maven、Gradle 或直接下载的设置步骤进行操作。

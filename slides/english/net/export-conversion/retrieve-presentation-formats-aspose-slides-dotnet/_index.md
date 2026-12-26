@@ -158,20 +158,20 @@ You've now learned how to use Aspose.Slides for .NET to retrieve the file format
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET used for?**
-   - It's a library for managing PowerPoint presentations programmatically, offering capabilities like reading, writing, and converting files.
+**What is Aspose.Slides for .NET used for?**  
+It's a library for managing PowerPoint presentations programmatically, offering capabilities like reading, writing, and converting files.
 
-2. **How do I handle unsupported formats in Aspose.Slides?**
-   - Use the `LoadFormat.Unknown` case to manage or log files that don't match recognized formats.
+**How do I handle unsupported formats in Aspose.Slides?**  
+Use the `LoadFormat.Unknown` case to manage or log files that don't match recognized formats.
 
-3. **Can Aspose.Slides convert presentation formats?**
-   - Yes, it supports converting between various formats like PPTX to PDF and vice versa.
+**Can Aspose.Slides convert presentation formats?**  
+Yes, it supports converting between various formats like PPTX to PDF and vice versa.
 
-4. **What should I do if I encounter performance issues?**
-   - Optimize your code by managing resources effectively and using efficient data handling techniques provided by the library.
+**What should I do if I encounter performance issues?**  
+Optimize your code by managing resources effectively and using efficient data handling techniques provided by the library.
 
-5. **How can I extend this feature for different file types?**
-   - Explore Aspose.Slides documentation to handle additional formats and integrate more advanced features into your application.
+**How can I extend this feature for different file types?**  
+Explore Aspose.Slides documentation to handle additional formats and integrate more advanced features into your application.
 
 ## Resources
 

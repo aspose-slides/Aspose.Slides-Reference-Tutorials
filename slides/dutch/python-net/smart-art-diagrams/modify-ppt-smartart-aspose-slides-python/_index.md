@@ -135,16 +135,20 @@ Volgende stappen:
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek om presentaties programmatisch te maken, wijzigen en converteren met behulp van Python.
-2. **Hoe kan ik meerdere SmartArt-knooppunten tegelijkertijd bijwerken?**
-   - Herhaal over `all_nodes` en wijzigingen toepassen binnen een lusstructuur.
-3. **Kan ik Aspose.Slides gratis gebruiken?**
-   - U kunt beginnen met een gratis proefperiode en later, indien nodig, een tijdelijke of volledige licentie aanschaffen.
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides voor Python?**
-   - Vereist Python 3.6+ en compatibele besturingssystemen (Windows, macOS, Linux).
-5. **Hoe ga ik om met fouten bij het benaderen van niet-bestaande SmartArt-knooppunten?**
-   - Implementeer uitzonderingsafhandeling om `IndexError` of soortgelijke uitzonderingen.
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek om presentaties programmatisch te maken, wijzigen en converteren met behulp van Python.
+
+**Hoe kan ik meerdere SmartArt-knooppunten tegelijkertijd bijwerken?**  
+Herhaal over `all_nodes` en wijzigingen toepassen binnen een lusstructuur.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+U kunt beginnen met een gratis proefperiode en later, indien nodig, een tijdelijke of volledige licentie aanschaffen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides voor Python?**  
+Vereist Python 3.6+ en compatibele besturingssystemen (Windows, macOS, Linux).
+
+**Hoe ga ik om met fouten bij het benaderen van niet-bestaande SmartArt-knooppunten?**  
+Implementeer uitzonderingsafhandeling om `IndexError` of soortgelijke uitzonderingen.
 
 ## Bronnen
 

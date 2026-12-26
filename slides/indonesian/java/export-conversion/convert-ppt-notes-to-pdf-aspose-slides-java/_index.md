@@ -151,16 +151,20 @@ Anda kini telah mempelajari cara mengonversi catatan slide PowerPoint ke PDF men
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file PowerPoint berukuran besar?**
-   - Gunakan pemrosesan batch dan optimalkan penggunaan memori seperti yang dijelaskan di bagian pertimbangan kinerja.
-2. **Bisakah Aspose.Slides mengonversi slide tanpa catatan ke PDF?**
-   - Ya, Anda dapat menyimpan presentasi tanpa menentukan tata letak catatan jika tidak diperlukan.
-3. **Apa perbedaan antara `BottomFull` dan posisi nada lainnya?**
-   - `BottomFull` menempatkan seluruh bagian catatan di bawah setiap slide dalam PDF.
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Versi uji coba tersedia, tetapi untuk penggunaan jangka panjang, Anda memerlukan lisensi.
-5. **Bagaimana saya dapat memecahkan masalah umum dengan Aspose.Slides?**
-   - Mengacu kepada [Forum Aspose](https://forum.aspose.com/c/slides/11) dan dokumentasi untuk dukungan.
+**Bagaimana cara menangani file PowerPoint berukuran besar?**  
+Gunakan pemrosesan batch dan optimalkan penggunaan memori seperti yang dijelaskan di bagian pertimbangan kinerja.
+
+**Bisakah Aspose.Slides mengonversi slide tanpa catatan ke PDF?**  
+Ya, Anda dapat menyimpan presentasi tanpa menentukan tata letak catatan jika tidak diperlukan.
+
+**Apa perbedaan antara `BottomFull` dan posisi nada lainnya?**  
+`BottomFull` menempatkan seluruh bagian catatan di bawah setiap slide dalam PDF.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Versi uji coba tersedia, tetapi untuk penggunaan jangka panjang, Anda memerlukan lisensi.
+
+**Bagaimana saya dapat memecahkan masalah umum dengan Aspose.Slides?**  
+Mengacu kepada [Forum Aspose](https://forum.aspose.com/c/slides/11) dan dokumentasi untuk dukungan.
 
 ## Sumber daya
 

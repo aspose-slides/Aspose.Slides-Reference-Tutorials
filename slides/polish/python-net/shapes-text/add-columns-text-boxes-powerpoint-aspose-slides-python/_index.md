@@ -140,16 +140,20 @@ W celu dalszego zgłębiania tematu, rozważ eksperymentowanie z innymi funkcjam
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do zarządzania prezentacjami PowerPoint programowo w języku Python.
-2. **Czy mogę używać kolumn na wielu slajdach jednocześnie?**
-   - Każde pole tekstowe można konfigurować niezależnie dla każdego slajdu.
-3. **Jak radzić sobie z obszernymi tekstami, mając ograniczoną ilość miejsca?**
-   - Dostosuj liczbę kolumn i odstępy, aby zoptymalizować przepływ tekstu w kontenerze.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**
-   - Mogą wystąpić błędy instalacji, błędne konfiguracje ścieżek lub niezgodności wersji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**
-   - Wymeldować się [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i fora wsparcia.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do zarządzania prezentacjami PowerPoint programowo w języku Python.
+
+**Czy mogę używać kolumn na wielu slajdach jednocześnie?**  
+Każde pole tekstowe można konfigurować niezależnie dla każdego slajdu.
+
+**Jak radzić sobie z obszernymi tekstami, mając ograniczoną ilość miejsca?**  
+Dostosuj liczbę kolumn i odstępy, aby zoptymalizować przepływ tekstu w kontenerze.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**  
+Mogą wystąpić błędy instalacji, błędne konfiguracje ścieżek lub niezgodności wersji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
+Wymeldować się [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) i fora wsparcia.
 
 ## Zasoby
 

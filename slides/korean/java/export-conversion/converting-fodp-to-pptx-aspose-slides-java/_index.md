@@ -153,11 +153,20 @@ finally {
 
 ## FAQ 섹션
 
-1. **FODP란 무엇인가요?** FODP(Frame OpenDocument Presentation)는 ODF 제품군의 일부로 개발된 프레젠테이션을 위한 개방형 표준 형식입니다.
-2. **Aspose.Slides를 사용하여 다른 형식을 변환할 수 있나요?** 네, Aspose.Slides는 PDF, TIFF, 이미지 등 다양한 형식을 지원합니다.
-3. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?** 성과를 개선하려면 대규모 프레젠테이션을 더 작은 섹션으로 나누어 전환하는 것을 고려하세요.
-4. **프레젠테이션을 변환할 때 파일 크기에 제한이 있나요?** Aspose.Slides는 강력하지만, 파일이 너무 크면 성능에 영향을 미칠 수 있습니다. 변환하기 전에 콘텐츠를 최적화하는 것이 좋습니다.
-5. **Aspose.Slides 기능에 대한 추가 리소스는 어디에서 찾을 수 있나요?** 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+**FODP란 무엇인가요?**  
+FODP(Frame OpenDocument Presentation)는 ODF 제품군의 일부로 개발된 프레젠테이션을 위한 개방형 표준 형식입니다.
+
+**Aspose.Slides를 사용하여 다른 형식을 변환할 수 있나요?**  
+네, Aspose.Slides는 PDF, TIFF, 이미지 등 다양한 형식을 지원합니다.
+
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+성과를 개선하려면 대규모 프레젠테이션을 더 작은 섹션으로 나누어 전환하는 것을 고려하세요.
+
+**프레젠테이션을 변환할 때 파일 크기에 제한이 있나요?**  
+Aspose.Slides는 강력하지만, 파일이 너무 크면 성능에 영향을 미칠 수 있습니다. 변환하기 전에 콘텐츠를 최적화하는 것이 좋습니다.
+
+**Aspose.Slides 기능에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)

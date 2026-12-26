@@ -163,16 +163,20 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de docume
 
 ## FAQ-sectie
 
-1. **Hoe ga ik aan de slag met Aspose.Slides voor Java?**
-   - Installeer de bibliotheek via Maven/Gradle of download deze rechtstreeks van [Aspose's releasepagina](https://releases.aspose.com/slides/java/).
-2. **Kan ik naast rechthoeken ook andere vormen toevoegen?**
-   - Ja, Aspose.Slides ondersteunt verschillende vormtypen, zoals cirkels en lijnen.
-3. **Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**
-   - Zorg ervoor dat het uitvoerpad correct en toegankelijk is. Controleer op uitzonderingen tijdens de `save` methodeaanroep.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer het geheugengebruik door objecten die u niet gebruikt te verwijderen en door bronnen zorgvuldig te beheren.
-5. **Zijn er licentiekosten voor Aspose.Slides?**
-   - Er is een gratis proefversie beschikbaar, maar voor voortgezet gebruik in productie moet u een licentie aanschaffen of tijdelijk verkrijgen.
+**Hoe ga ik aan de slag met Aspose.Slides voor Java?**  
+Installeer de bibliotheek via Maven/Gradle of download deze rechtstreeks van [Aspose's releasepagina](https://releases.aspose.com/slides/java/).
+
+**Kan ik naast rechthoeken ook andere vormen toevoegen?**  
+Ja, Aspose.Slides ondersteunt verschillende vormtypen, zoals cirkels en lijnen.
+
+**Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**  
+Zorg ervoor dat het uitvoerpad correct en toegankelijk is. Controleer op uitzonderingen tijdens de `save` methodeaanroep.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer het geheugengebruik door objecten die u niet gebruikt te verwijderen en door bronnen zorgvuldig te beheren.
+
+**Zijn er licentiekosten voor Aspose.Slides?**  
+Er is een gratis proefversie beschikbaar, maar voor voortgezet gebruik in productie moet u een licentie aanschaffen of tijdelijk verkrijgen.
 
 ## Bronnen
 

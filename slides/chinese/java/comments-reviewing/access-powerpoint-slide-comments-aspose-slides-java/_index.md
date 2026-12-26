@@ -148,16 +148,21 @@ public class Main {
 要继续探索 Aspose.Slides，请考虑尝试其他功能，如幻灯片操作或将演示文稿转换为不同的格式。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 一个使用 Java 以编程方式管理 PowerPoint 文件的强大库。
-2. **我可以同时访问多张幻灯片的评论吗？**
-   - 是的，在整个演示文稿中遍历所有作者及其相关评论。
-3. **如何高效地处理大型演示文稿？**
-   - 处置 `Presentation` 对象，并考虑在必要时分块处理幻灯片。
-4. **是否可以使用 Aspose.Slides 修改幻灯片注释？**
-   - 目前，您可以访问评论，但无法直接修改。不过，您可以重新创建包含更新内容的幻灯片。
-5. **在哪里可以找到更多 Aspose.Slides 使用示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和代码示例。
+
+**什么是 Aspose.Slides for Java？**  
+一个使用 Java 以编程方式管理 PowerPoint 文件的强大库。
+
+**我可以同时访问多张幻灯片的评论吗？**  
+是的，在整个演示文稿中遍历所有作者及其相关评论。
+
+**如何高效地处理大型演示文稿？**  
+处置 `Presentation` 对象，并考虑在必要时分块处理幻灯片。
+
+**是否可以使用 Aspose.Slides 修改幻灯片注释？**  
+目前，您可以访问评论，但无法直接修改。不过，您可以重新创建包含更新内容的幻灯片。
+
+**在哪里可以找到更多 Aspose.Slides 使用示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和代码示例。
 
 ## 资源
 - **文档**： [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)

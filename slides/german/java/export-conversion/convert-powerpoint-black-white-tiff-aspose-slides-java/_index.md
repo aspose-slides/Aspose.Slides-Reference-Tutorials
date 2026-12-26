@@ -155,16 +155,21 @@ Sie haben gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Jav
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Folien gleichzeitig konvertieren?**
-   Ja, geben Sie beim Speichern der Präsentation ein Array mit Foliennummern an.
-2. **Was ist CCITT4-Komprimierung?**
-   Es handelt sich um eine verlustfreie Komprimierungsmethode, die sich ideal für monochrome Bilder eignet.
-3. **Wie bewältige ich große Präsentationen effizient?**
-   Erwägen Sie die Verarbeitung in Batches und geben Sie Ressourcen umgehend frei mit `dispose()`.
-4. **Gibt es andere Bildformate, die von Aspose.Slides unterstützt werden?**
-   Ja, es unterstützt verschiedene Formate wie JPEG, PNG, BMP usw.
-5. **Was passiert, wenn die Ausgabedatei zu groß ist?**
-   Passen Sie die Komprimierungseinstellungen an oder konvertieren Sie einzelne Folien separat, um die Größe zu verwalten.
+
+**Kann ich mehrere Folien gleichzeitig konvertieren?**  
+Ja, geben Sie beim Speichern der Präsentation ein Array mit Foliennummern an.
+
+**Was ist CCITT4-Komprimierung?**  
+Es handelt sich um eine verlustfreie Komprimierungsmethode, die sich ideal für monochrome Bilder eignet.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie die Verarbeitung in Batches und geben Sie Ressourcen umgehend frei mit `dispose()`.
+
+**Gibt es andere Bildformate, die von Aspose.Slides unterstützt werden?**  
+Ja, es unterstützt verschiedene Formate wie JPEG, PNG, BMP usw.
+
+**Was passiert, wenn die Ausgabedatei zu groß ist?**  
+Passen Sie die Komprimierungseinstellungen an oder konvertieren Sie einzelne Folien separat, um die Größe zu verwalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

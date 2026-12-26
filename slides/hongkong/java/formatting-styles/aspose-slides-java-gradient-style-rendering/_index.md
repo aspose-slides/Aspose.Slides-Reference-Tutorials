@@ -134,16 +134,20 @@ img.save("YOUR_OUTPUT_DIRECTORY/GradientStyleExample-out.png", ImageFormat.Png);
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Java？**
-   - 您可以透過 Maven 或 Gradle 安裝它，或直接從 Aspose 網站下載 JAR。
-2. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用，探索其功能。
-3. **在簡報中使用漸層樣式有什麼好處？**
-   - 漸層樣式為您的投影片增添了視覺趣味和專業性。
-4. **如何解決渲染問題？**
-   - 確保所有依賴項都配置正確且路徑準確。
-5. **Aspose.Slides 與其他程式語言相容嗎？**
-   - 是的，它適用於.NET、C++、PHP、Python 等。
+**如何安裝 Aspose.Slides for Java？**  
+您可以透過 Maven 或 Gradle 安裝它，或直接從 Aspose 網站下載 JAR。
+
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，探索其功能。
+
+**在簡報中使用漸層樣式有什麼好處？**  
+漸層樣式為您的投影片增添了視覺趣味和專業性。
+
+**如何解決渲染問題？**  
+確保所有依賴項都配置正確且路徑準確。
+
+**Aspose.Slides 與其他程式語言相容嗎？**  
+是的，它適用於.NET、C++、PHP、Python 等。
 
 ## 資源
 

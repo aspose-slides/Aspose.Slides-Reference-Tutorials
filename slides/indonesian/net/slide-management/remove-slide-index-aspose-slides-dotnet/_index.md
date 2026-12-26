@@ -132,16 +132,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus slide secara
 Kami mendorong Anda untuk mempraktikkan keterampilan ini dan mengeksplorasi lebih lanjut tentang apa yang ditawarkan Aspose.Slides!
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus beberapa slide sekaligus?**
-   - Ya, dengan menelepon `RemoveAt()` dalam satu lingkaran dengan indeks yang sesuai.
-2. **Bagaimana cara menangani pengecualian saat menghapus slide?**
-   - Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
-3. **Bisakah saya membatalkan pelepasan slide?**
-   - Meskipun Aspose.Slides tidak mendukung fitur 'undo', Anda dapat membuat salinan cadangan sebelum membuat perubahan.
-4. **Bagaimana jika indeksnya berada di luar kisaran?**
-   - Pastikan indeks Anda berada dalam rentang yang valid dengan memeriksa jumlah total slide terlebih dahulu.
-5. **Bisakah metode ini digunakan untuk presentasi besar?**
-   - Ya, tetapi pertimbangkan pengoptimalan kinerja seperti memuat hanya bagian presentasi yang penting saat bekerja dengan file yang sangat besar.
+
+**Bisakah saya menghapus beberapa slide sekaligus?**  
+Ya, dengan menelepon `RemoveAt()` dalam satu lingkaran dengan indeks yang sesuai.
+
+**Bagaimana cara menangani pengecualian saat menghapus slide?**  
+Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
+
+**Bisakah saya membatalkan pelepasan slide?**  
+Meskipun Aspose.Slides tidak mendukung fitur 'undo', Anda dapat membuat salinan cadangan sebelum membuat perubahan.
+
+**Bagaimana jika indeksnya berada di luar kisaran?**  
+Pastikan indeks Anda berada dalam rentang yang valid dengan memeriksa jumlah total slide terlebih dahulu.
+
+**Bisakah metode ini digunakan untuk presentasi besar?**  
+Ya, tetapi pertimbangkan pengoptimalan kinerja seperti memuat hanya bagian presentasi yang penting saat bekerja dengan file yang sangat besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

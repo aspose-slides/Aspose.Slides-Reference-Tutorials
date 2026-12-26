@@ -100,16 +100,21 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/smart_art_change_quick_style_out.pptx',
 接下來的步驟是考慮探索 Aspose.Slides 庫的更多功能或將其整合到更大的專案中。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個用於以程式設計方式管理 PowerPoint 文件的強大庫。
-2. **如何開始免費試用 Aspose.Slides？**
-   - 下載試用版 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
-3. **我可以更改哪些類型的 SmartArt 樣式？**
-   - 各種風格，包括 SIMPLE_FILL、CARTOON 等。
-4. **我可以使用 Aspose.Slides 修改其他 PowerPoint 元素嗎？**
-   - 是的，您可以操作文字、圖像、形狀、動畫等。
-5. **如何有效率地處理大型簡報？**
-   - 選擇性地處理幻燈片並仔細管理記憶體使用情況。
+
+**什麼是 Aspose.Slides？**  
+一個用於以程式設計方式管理 PowerPoint 文件的強大庫。
+
+**如何開始免費試用 Aspose.Slides？**  
+下載試用版 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
+
+**我可以更改哪些類型的 SmartArt 樣式？**  
+各種風格，包括 SIMPLE_FILL、CARTOON 等。
+
+**我可以使用 Aspose.Slides 修改其他 PowerPoint 元素嗎？**  
+是的，您可以操作文字、圖像、形狀、動畫等。
+
+**如何有效率地處理大型簡報？**  
+選擇性地處理幻燈片並仔細管理記憶體使用情況。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

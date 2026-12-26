@@ -143,16 +143,21 @@ Artık, Python için Aspose.Slides kullanarak göreceli ölçeklemeyle resim çe
 **Sonraki Adımlar**:Bu teknikleri projelerinizde uygulamaya çalışın ve Aspose.Slides'ın sunduğu animasyonlar veya geçişler gibi ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Kuruluma başlamak için.
-2. **Yerel dosyalar yerine URL'lerden resim ekleyebilir miyim?**
-   - Aspose.Slides şu anda görselleri dosya sisteminden yüklüyor; görseller çevrimiçi olarak barındırılıyorsa öncelikle bunları indirmeniz gerekiyor.
-3. **Slayt içeriğine göre hem ölçeği hem de konumu dinamik olarak ayarlamanın bir yolu var mı?**
-   - Evet, pozisyonları ve ölçekleri koda eklemeden önce, özel ihtiyaçlarınıza göre programatik olarak hesaplayabilirsiniz.
-4. **Resim dosya yolu yanlışsa ne olur?**
-   - Aspose.Slides bir istisna oluşturacaktır. Dosya yollarının her zaman doğru ve erişilebilir olduğundan emin olun.
-5. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Deneme sürümünü indirebilirsiniz ancak tüm işlevleri kullanabilmek için lisans satın almanız veya geçici bir lisans edinmeniz gerekir.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Kuruluma başlamak için.
+
+**Yerel dosyalar yerine URL'lerden resim ekleyebilir miyim?**  
+Aspose.Slides şu anda görselleri dosya sisteminden yüklüyor; görseller çevrimiçi olarak barındırılıyorsa öncelikle bunları indirmeniz gerekiyor.
+
+**Slayt içeriğine göre hem ölçeği hem de konumu dinamik olarak ayarlamanın bir yolu var mı?**  
+Evet, pozisyonları ve ölçekleri koda eklemeden önce, özel ihtiyaçlarınıza göre programatik olarak hesaplayabilirsiniz.
+
+**Resim dosya yolu yanlışsa ne olur?**  
+Aspose.Slides bir istisna oluşturacaktır. Dosya yollarının her zaman doğru ve erişilebilir olduğundan emin olun.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Deneme sürümünü indirebilirsiniz ancak tüm işlevleri kullanabilmek için lisans satın almanız veya geçici bir lisans edinmeniz gerekir.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı içeriği keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/python-net/).

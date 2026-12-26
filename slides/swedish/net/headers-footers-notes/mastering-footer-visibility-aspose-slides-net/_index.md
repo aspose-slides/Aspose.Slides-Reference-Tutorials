@@ -156,20 +156,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina egna projek
 
 ## FAQ-sektion
 
-1. **Vilken är den lägsta versionen av .NET som krävs för Aspose.Slides?**
-   - Biblioteket stöder .NET Framework 4.5 eller senare.
+**Vilken är den lägsta versionen av .NET som krävs för Aspose.Slides?**  
+Biblioteket stöder .NET Framework 4.5 eller senare.
 
-2. **Kan jag ställa in sidfots synlighet i en presentation med flera sidmallar?**
-   - Ja, gå igenom varje mallbild för att tillämpa inställningarna individuellt.
+**Kan jag ställa in sidfots synlighet i en presentation med flera sidmallar?**  
+Ja, gå igenom varje mallbild för att tillämpa inställningarna individuellt.
 
-3. **Hur hanterar jag presentationer utan en mallbild?**
-   - Du kan skapa en med hjälp av `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Hur hanterar jag presentationer utan en mallbild?**  
+Du kan skapa en med hjälp av `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Vad händer om min sidfotstext inte syns efter att synligheten har ställts in?**
-   - Se till att sidfotsinnehållet är korrekt inställt på varje mall- och layoutbild.
+**Vad händer om min sidfotstext inte syns efter att synligheten har ställts in?**  
+Se till att sidfotsinnehållet är korrekt inställt på varje mall- och layoutbild.
 
-5. **Finns det ett sätt att testa Aspose.Slides utan att köpa direkt?**
-   - Ja, börja med en gratis provperiod eller begär en tillfällig licens för utvärderingsändamål.
+**Finns det ett sätt att testa Aspose.Slides utan att köpa direkt?**  
+Ja, börja med en gratis provperiod eller begär en tillfällig licens för utvärderingsändamål.
 
 ## Resurser
 

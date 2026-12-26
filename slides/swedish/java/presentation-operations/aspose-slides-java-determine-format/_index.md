@@ -137,16 +137,21 @@ Du har nu kunskapen för att bestämma presentationsfilformat med hjälp av Aspo
 - Överväg att integrera med dokumenthanteringssystem.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   Ett kraftfullt bibliotek för att arbeta med presentationsfiler, med stöd för format som PPTX och ODP.
-2. **Hur hanterar jag olika presentationsformat?**
-   Använd `LoadFormat` uppräkning för att dynamiskt bearbeta olika filtyper.
-3. **Kan Aspose.Slides bearbeta skadade filer?**
-   Den försöker bearbeta så mycket som möjligt, men allvarligt skadade filer kanske inte kan återställas helt.
-4. **Kostar det något att använda Aspose.Slides?**
-   Börja med en gratis provperiod eller köp licenser för fullständig åtkomst till funktioner och support.
-5. **Hur optimerar jag Aspose.Slides prestanda i Java-applikationer?**
-   Hantera minne effektivt, frigör resurser snabbt och konfigurera JVM-alternativ för bättre prestanda.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att arbeta med presentationsfiler, med stöd för format som PPTX och ODP.
+
+**Hur hanterar jag olika presentationsformat?**  
+Använd `LoadFormat` uppräkning för att dynamiskt bearbeta olika filtyper.
+
+**Kan Aspose.Slides bearbeta skadade filer?**  
+Den försöker bearbeta så mycket som möjligt, men allvarligt skadade filer kanske inte kan återställas helt.
+
+**Kostar det något att använda Aspose.Slides?**  
+Börja med en gratis provperiod eller köp licenser för fullständig åtkomst till funktioner och support.
+
+**Hur optimerar jag Aspose.Slides prestanda i Java-applikationer?**  
+Hantera minne effektivt, frigör resurser snabbt och konfigurera JVM-alternativ för bättre prestanda.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

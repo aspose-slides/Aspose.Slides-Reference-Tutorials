@@ -91,16 +91,22 @@ Nu vet du hur du lägger till vertikala och horisontella ritstödlinjer i PowerP
 **Nästa steg:**
 - Implementera dessa steg och observera förbättringar i dina presentationsdesigner!
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för Python till?**
-   - Det möjliggör programmatisk manipulation av PowerPoint-presentationer, inklusive att lägga till ritstödlinjer och modifiera textrutor.
-2. **Hur kan jag komma igång med Aspose.Slides?**
-   - Installera det med pip och följ installationsguiden i den här handledningen.
-3. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, börja med en gratis provperiod eller tillfällig licens för full åtkomst till funktioner.
-4. **Finns det några begränsningar med ritguider?**
-   - Noggrann beräkning av offset och positioner är nödvändig.
-5. **Vad händer om jag stöter på fel när jag sparar presentationer?**
-   - Se till att filsökvägarna är korrekta, tillgängliga och att inga andra program använder dessa filer.
+
+**Vad används Aspose.Slides för Python till?**  
+Det möjliggör programmatisk manipulation av PowerPoint-presentationer, inklusive att lägga till ritstödlinjer och modifiera textrutor.
+
+**Hur kan jag komma igång med Aspose.Slides?**  
+Installera det med pip och följ installationsguiden i den här handledningen.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, börja med en gratis provperiod eller tillfällig licens för full åtkomst till funktioner.
+
+**Finns det några begränsningar med ritguider?**  
+Noggrann beräkning av offset och positioner är nödvändig.
+
+**Vad händer om jag stöter på fel när jag sparar presentationer?**  
+Se till att filsökvägarna är korrekta, tillgängliga och att inga andra program använder dessa filer.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner Aspose.Slides för Python](https://releases.aspose.com/slides/python-net/)

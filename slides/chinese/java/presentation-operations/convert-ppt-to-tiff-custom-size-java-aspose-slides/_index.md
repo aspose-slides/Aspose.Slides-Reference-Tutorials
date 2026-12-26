@@ -118,16 +118,22 @@ try {
 - 探索更大的系统或应用程序中进一步集成的可能性。
 准备好提升你的演示文稿转换技能了吗？立即开始实践这些技巧吧！
 ## 常见问题解答部分
-1. **Aspose.Slides for Java 用于什么？**
-   - 它是一个强大的演示文稿管理库，包括创建、编辑、转换等。
-2. **如何获得 Aspose.Slides 的免费试用版？**
-   - 访问 [Aspose 网站](https://releases.aspose.com/slides/java/) 下载免费试用包。
-3. **我可以使用 Aspose.Slides 自定义 TIFF 输出尺寸吗？**
-   - 是的，您可以使用以下方式指定自定义图像尺寸 `TiffOptions`。
-4. **使用 Java 将 PPT 转换为 TIFF 时常见的问题有哪些？**
-   - 问题通常涉及不正确的路径配置或不正确的资源处置。
-5. **转换大型演示文稿时如何优化性能？**
-   - 利用适当的 DPI 设置并通过正确处置对象确保高效的资源管理。
+
+**Aspose.Slides for Java 用于什么？**  
+它是一个强大的演示文稿管理库，包括创建、编辑、转换等。
+
+**如何获得 Aspose.Slides 的免费试用版？**  
+访问 [Aspose 网站](https://releases.aspose.com/slides/java/) 下载免费试用包。
+
+**我可以使用 Aspose.Slides 自定义 TIFF 输出尺寸吗？**  
+是的，您可以使用以下方式指定自定义图像尺寸 `TiffOptions`。
+
+**使用 Java 将 PPT 转换为 TIFF 时常见的问题有哪些？**  
+问题通常涉及不正确的路径配置或不正确的资源处置。
+
+**转换大型演示文稿时如何优化性能？**  
+利用适当的 DPI 设置并通过正确处置对象确保高效的资源管理。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

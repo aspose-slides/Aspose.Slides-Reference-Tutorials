@@ -173,16 +173,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menamb
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa versi terbaru Aspose.Slides untuk Java?**
-   - Versi terbaru dari panduan ini adalah 25.4, tetapi periksa [Aspose merilis](https://releases.aspose.com/slides/java/) untuk pembaruan.
-2. **Bagaimana cara menangani berkas video besar dengan teks di PowerPoint?**
-   - Gunakan aliran buffer dan optimalkan jalur file untuk mengelola memori secara efektif.
-3. **Bisakah saya menambahkan beberapa trek teks ke satu VideoFrame?**
-   - Ya, Aspose.Slides mendukung penambahan beberapa trek teks untuk meningkatkan aksesibilitas konten.
-4. **Format apa yang didukung untuk berkas teks?**
-   - Format VTT terutama digunakan, tetapi pastikan kompatibilitasnya dengan kebutuhan presentasi Anda.
-5. **Apakah ada dukungan untuk bahasa yang berbeda dalam teks menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menanamkan teks multibahasa langsung ke dalam bingkai video Anda.
+
+**Apa versi terbaru Aspose.Slides untuk Java?**  
+Versi terbaru dari panduan ini adalah 25.4, tetapi periksa [Aspose merilis](https://releases.aspose.com/slides/java/) untuk pembaruan.
+
+**Bagaimana cara menangani berkas video besar dengan teks di PowerPoint?**  
+Gunakan aliran buffer dan optimalkan jalur file untuk mengelola memori secara efektif.
+
+**Bisakah saya menambahkan beberapa trek teks ke satu VideoFrame?**  
+Ya, Aspose.Slides mendukung penambahan beberapa trek teks untuk meningkatkan aksesibilitas konten.
+
+**Format apa yang didukung untuk berkas teks?**  
+Format VTT terutama digunakan, tetapi pastikan kompatibilitasnya dengan kebutuhan presentasi Anda.
+
+**Apakah ada dukungan untuk bahasa yang berbeda dalam teks menggunakan Aspose.Slides?**  
+Ya, Anda dapat menanamkan teks multibahasa langsung ke dalam bingkai video Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/java/)

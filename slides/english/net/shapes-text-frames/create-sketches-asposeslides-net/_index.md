@@ -171,20 +171,20 @@ Ready to start creating unique sketched shapes? Try implementing this solution i
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for .NET?**
-   - Use the provided installation commands via .NET CLI, Package Manager, or NuGet Package Manager UI.
+**How do I install Aspose.Slides for .NET?**  
+Use the provided installation commands via .NET CLI, Package Manager, or NuGet Package Manager UI.
 
-2. **Can I apply sketch effects to other shapes?**
-   - Yes, the same method can be applied to various shape types supported by Aspose.Slides.
+**Can I apply sketch effects to other shapes?**  
+Yes, the same method can be applied to various shape types supported by Aspose.Slides.
 
-3. **What file formats does Aspose.Slides support?**
-   - It supports multiple formats including PPTX, PDF, and images like PNG.
+**What file formats does Aspose.Slides support?**  
+It supports multiple formats including PPTX, PDF, and images like PNG.
 
-4. **Are there any licensing costs for Aspose.Slides?**
-   - A free trial is available; purchase a license for extended features and usage.
+**Are there any licensing costs for Aspose.Slides?**  
+A free trial is available; purchase a license for extended features and usage.
 
-5. **Can I integrate Aspose.Slides with other applications?**
-   - Yes, it integrates well with various .NET-based systems and platforms.
+**Can I integrate Aspose.Slides with other applications?**  
+Yes, it integrates well with various .NET-based systems and platforms.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

@@ -124,16 +124,20 @@ A szövegrészek koordinátáinak lekérése az Aspose.Slides for Java segítsé
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy PowerPoint-fájlok programozott kezeléséhez használható könyvtár, amely a prezentációk létrehozásától az adatok kinyeréséig számos funkciót kínál.
-2. **Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**
-   - Kezd azzal, hogy Maven vagy Gradle segítségével integrálod a könyvtárat a projektedbe, és felfedezed a [hivatalos dokumentáció](https://reference.aspose.com/slides/java/).
-3. **Használható ez a funkció kereskedelmi projektekben?**
-   - Igen, megvásárolt licenccel kereskedelmi célra is használható.
-4. **Milyen gyakori problémák merülhetnek fel a koordináták kinyerésekor?**
-   - A gyakori buktatók közé tartozik a helytelen alakzat- vagy bekezdésindex, valamint a definiált koordinátákkal nem rendelkező részek kezelése.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose.Slides fórumok](https://forum.aspose.com/c/slides/11) közösségi és hivatalos támogatásért bármilyen kihívással kapcsolatban.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy PowerPoint-fájlok programozott kezeléséhez használható könyvtár, amely a prezentációk létrehozásától az adatok kinyeréséig számos funkciót kínál.
+
+**Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
+Kezd azzal, hogy Maven vagy Gradle segítségével integrálod a könyvtárat a projektedbe, és felfedezed a [hivatalos dokumentáció](https://reference.aspose.com/slides/java/).
+
+**Használható ez a funkció kereskedelmi projektekben?**  
+Igen, megvásárolt licenccel kereskedelmi célra is használható.
+
+**Milyen gyakori problémák merülhetnek fel a koordináták kinyerésekor?**  
+A gyakori buktatók közé tartozik a helytelen alakzat- vagy bekezdésindex, valamint a definiált koordinátákkal nem rendelkező részek kezelése.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose.Slides fórumok](https://forum.aspose.com/c/slides/11) közösségi és hivatalos támogatásért bármilyen kihívással kapcsolatban.
 
 ## Erőforrás
 

@@ -146,20 +146,21 @@ Agora você aprendeu a utilizar o Aspose.Slides para Java para gerenciar tabelas
 - Integre essas técnicas em projetos maiores ou automatize fluxos de trabalho de apresentação.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como instalo o Aspose.Slides para Java?** 
-   Use Maven, Gradle ou baixe o JAR diretamente do site oficial.
 
-2. **Posso usar o Aspose.Slides em um sistema Linux?**
-   Sim, o Aspose.Slides é multiplataforma e funciona com qualquer ambiente compatível com JDK 16 ou posterior.
+**Como instalo o Aspose.Slides para Java?**  
+Use Maven, Gradle ou baixe o JAR diretamente do site oficial.
 
-3. **O que devo fazer se minha mesa não for identificada corretamente?**
-   Certifique-se de que todas as formas sejam iteradas corretamente e verifique o caminho do arquivo para o seu documento PPTX.
+**Posso usar o Aspose.Slides em um sistema Linux?**  
+Sim, o Aspose.Slides é multiplataforma e funciona com qualquer ambiente compatível com JDK 16 ou posterior.
 
-4. **Existe uma maneira de lidar com apresentações muito grandes de forma eficiente?**
-   Sim, gerencie os recursos cuidadosamente descartando objetos quando terminar e otimizando os loops de processamento de dados.
+**O que devo fazer se minha mesa não for identificada corretamente?**  
+Certifique-se de que todas as formas sejam iteradas corretamente e verifique o caminho do arquivo para o seu documento PPTX.
 
-5. **Como posso obter suporte para problemas no Aspose.Slides?**
-   Visite o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para fazer perguntas ou encontrar soluções existentes.
+**Existe uma maneira de lidar com apresentações muito grandes de forma eficiente?**  
+Sim, gerencie os recursos cuidadosamente descartando objetos quando terminar e otimizando os loops de processamento de dados.
+
+**Como posso obter suporte para problemas no Aspose.Slides?**  
+Visite o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para fazer perguntas ou encontrar soluções existentes.
 
 ## Recursos
 - **Documentação:** https://reference.aspose.com/slides/java/

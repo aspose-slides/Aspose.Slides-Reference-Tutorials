@@ -155,20 +155,20 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w dodatkowych funkcjach,
 
 ## Sekcja FAQ
 
-1. **Jak dodać tekst do kształtu?**
-   - Użyj `addTextFrame` metodę na obiekcie kształtu po jego utworzeniu.
+**Jak dodać tekst do kształtu?**  
+Użyj `addTextFrame` metodę na obiekcie kształtu po jego utworzeniu.
 
-2. **Czy mogę zmienić kolor autokształtu?**
-   - Tak, użyj `FillFormat` Klasa umożliwiająca dostosowanie kolorów i wzorów wypełnień.
+**Czy mogę zmienić kolor autokształtu?**  
+Tak, użyj `FillFormat` Klasa umożliwiająca dostosowanie kolorów i wzorów wypełnień.
 
-3. **Jaka jest maksymalna liczba slajdów obsługiwanych w prezentacji?**
-   - Aspose.Slides obsługuje prezentacje składające się z tysięcy slajdów, w zależności od zasobów systemowych.
+**Jaka jest maksymalna liczba slajdów obsługiwanych w prezentacji?**  
+Aspose.Slides obsługuje prezentacje składające się z tysięcy slajdów, w zależności od zasobów systemowych.
 
-4. **Jak radzić sobie z licencjonowaniem projektów komercyjnych?**
-   - Uzyskaj licencję komercyjną od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+**Jak radzić sobie z licencjonowaniem projektów komercyjnych?**  
+Uzyskaj licencję komercyjną od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 
-5. **Czy mogę eksportować prezentacje do formatu PDF?**
-   - Zdecydowanie, użyj `SaveFormat.Pdf` w wywołaniu metody save.
+**Czy mogę eksportować prezentacje do formatu PDF?**  
+Zdecydowanie, użyj `SaveFormat.Pdf` w wywołaniu metody save.
 
 ## Zasoby
 - **Dokumentacja:** Zapoznaj się ze szczegółowymi przewodnikami i odniesieniami do API na stronie [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/).

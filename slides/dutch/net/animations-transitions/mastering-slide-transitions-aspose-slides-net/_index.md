@@ -134,16 +134,20 @@ Experimenteer met verschillende overgangstypen en ontdek de extra functies van A
 
 ## FAQ-sectie
 
-1. **Welke andere overgangen zijn beschikbaar?**
-   - Je kunt ook gebruik maken van `TransitionType.Wipe`, `TransitionType.Fade`, en meer voor gevarieerde effecten.
-2. **Hoe kan ik de prestaties van grote bestanden beheren?**
-   - Overweeg om de inhoud van dia's te optimaliseren en dia's in kleinere batches te verwerken.
-3. **Kan Aspose.Slides met andere bestandsformaten werken?**
-   - Ja, diverse formaten worden ondersteund, zoals PDF en afbeeldingen. Hierdoor zijn er veelzijdige presentatiemogelijkheden.
-4. **Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**
-   - Zorg ervoor dat het pad naar de uitvoermap correct is en controleer de projectmachtigingen.
-5. **Hoe krijg ik een volledige licentie voor Aspose.Slides?**
-   - Bezoek [Aankoop Aspose](https://purchase.aspose.com/buy) om licentieopties te verkennen die aansluiten op uw behoeften.
+**Welke andere overgangen zijn beschikbaar?**  
+Je kunt ook gebruik maken van `TransitionType.Wipe`, `TransitionType.Fade`, en meer voor gevarieerde effecten.
+
+**Hoe kan ik de prestaties van grote bestanden beheren?**  
+Overweeg om de inhoud van dia's te optimaliseren en dia's in kleinere batches te verwerken.
+
+**Kan Aspose.Slides met andere bestandsformaten werken?**  
+Ja, diverse formaten worden ondersteund, zoals PDF en afbeeldingen. Hierdoor zijn er veelzijdige presentatiemogelijkheden.
+
+**Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**  
+Zorg ervoor dat het pad naar de uitvoermap correct is en controleer de projectmachtigingen.
+
+**Hoe krijg ik een volledige licentie voor Aspose.Slides?**  
+Bezoek [Aankoop Aspose](https://purchase.aspose.com/buy) om licentieopties te verkennen die aansluiten op uw behoeften.
 
 ## Bronnen
 

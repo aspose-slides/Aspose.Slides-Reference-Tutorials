@@ -126,16 +126,21 @@ Vous savez maintenant comment convertir des présentations PowerPoint en PDF pro
 - Explorez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des fonctionnalités plus avancées.
 
 ## Section FAQ
-1. **Puis-je utiliser une licence temporaire pour tester cette fonctionnalité ?**
-   - Oui, obtenez une licence temporaire sur le site Web d'Aspose pour explorer les fonctionnalités sans limitations.
-2. **Est-il possible de définir des mots de passe différents pour différentes parties du PDF ?**
-   - Actuellement, Aspose.Slides permet de définir un mot de passe pour l'ensemble du document.
-3. **Quels formats de fichiers sont pris en charge par Aspose.Slides ?**
-   - Prend en charge divers formats, notamment PPTX et ODP.
-4. **Comment gérer efficacement de grandes présentations avec cette bibliothèque ?**
-   - Utilisez les pratiques de gestion de la mémoire et supprimez les objets rapidement pour gérer efficacement les ressources.
-5. **Cette fonctionnalité peut-elle être intégrée dans des applications Web ?**
-   - Oui, Aspose.Slides peut être utilisé dans les applications ASP.NET pour le traitement côté serveur des fichiers de présentation.
+
+**Puis-je utiliser une licence temporaire pour tester cette fonctionnalité ?**  
+Oui, obtenez une licence temporaire sur le site Web d'Aspose pour explorer les fonctionnalités sans limitations.
+
+**Est-il possible de définir des mots de passe différents pour différentes parties du PDF ?**  
+Actuellement, Aspose.Slides permet de définir un mot de passe pour l'ensemble du document.
+
+**Quels formats de fichiers sont pris en charge par Aspose.Slides ?**  
+Prend en charge divers formats, notamment PPTX et ODP.
+
+**Comment gérer efficacement de grandes présentations avec cette bibliothèque ?**  
+Utilisez les pratiques de gestion de la mémoire et supprimez les objets rapidement pour gérer efficacement les ressources.
+
+**Cette fonctionnalité peut-elle être intégrée dans des applications Web ?**  
+Oui, Aspose.Slides peut être utilisé dans les applications ASP.NET pour le traitement côté serveur des fichiers de présentation.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/net/)

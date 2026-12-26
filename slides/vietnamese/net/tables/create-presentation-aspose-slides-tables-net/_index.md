@@ -135,20 +135,20 @@ Bây giờ bạn đã học cách tạo bản trình bày có bảng bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI.
 
-2. **Tôi có thể thêm nhiều bảng vào một slide không?**
-   - Vâng, bạn có thể gọi `AddTable` nhiều lần với các thông số khác nhau.
+**Tôi có thể thêm nhiều bảng vào một slide không?**  
+Vâng, bạn có thể gọi `AddTable` nhiều lần với các thông số khác nhau.
 
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào cho .NET?**
-   - Hỗ trợ PPTX, PDF, SVG và nhiều định dạng khác.
+**Aspose.Slides hỗ trợ những định dạng tệp nào cho .NET?**  
+Hỗ trợ PPTX, PDF, SVG và nhiều định dạng khác.
 
-4. **Tôi phải xử lý việc cấp phép trong đơn đăng ký của mình như thế nào?**
-   - Thiết lập giấy phép bằng cách sử dụng `License` lớp học do Aspose cung cấp.
+**Tôi phải xử lý việc cấp phép trong đơn đăng ký của mình như thế nào?**  
+Thiết lập giấy phép bằng cách sử dụng `License` lớp học do Aspose cung cấp.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và ví dụ.
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

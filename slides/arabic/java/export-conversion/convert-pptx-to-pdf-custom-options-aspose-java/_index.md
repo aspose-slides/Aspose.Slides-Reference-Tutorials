@@ -154,20 +154,21 @@ pres.save(outputPath + "/Custom_Option_Pdf_Conversion_out.pdf", SaveFormat.Pdf, 
 هل أنت مستعد لتجربته بنفسك؟ ابدأ بتنزيل المكتبة وإعداد مشروعك كما هو موضح أعلاه!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو استخدام Aspose.Slides لـ Java؟**
-   - يتيح Aspose.Slides for Java للمطورين إنشاء عروض PowerPoint وتعديلها وتحويلها ومعالجتها في تطبيقات Java دون الحاجة إلى Microsoft Office.
 
-2. **كيف أقوم بتخصيص جودة JPEG أثناء التحويل؟**
-   - يستخدم `pdfOptions.setJpegQuality((byte) desiredQuality);` أين `desiredQuality` هي قيمة بايت تمثل مستوى الجودة المفضل لديك (0-100).
+**ما هو استخدام Aspose.Slides لـ Java؟**  
+يتيح Aspose.Slides for Java للمطورين إنشاء عروض PowerPoint وتعديلها وتحويلها ومعالجتها في تطبيقات Java دون الحاجة إلى Microsoft Office.
 
-3. **هل يمكنني تحويل صيغ أخرى إلى PDF باستخدام Aspose.Slides لـ Java؟**
-   - على الرغم من التركيز الأساسي على ملفات PowerPoint، يدعم Aspose.Slides أيضًا التحويل من تنسيقات العرض التقديمي الأخرى مثل ODP و PPSX إلى PDF.
+**كيف أقوم بتخصيص جودة JPEG أثناء التحويل؟**  
+يستخدم `pdfOptions.setJpegQuality((byte) desiredQuality);` أين `desiredQuality` هي قيمة بايت تمثل مستوى الجودة المفضل لديك (0-100).
 
-4. **هل هناك طريقة لتعيين مستويات امتثال محددة لملف PDF الناتج؟**
-   - نعم استخدم `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` أين `PDF_VERSION` هو أحد ثوابت PdfCompliance المتوفرة.
+**هل يمكنني تحويل صيغ أخرى إلى PDF باستخدام Aspose.Slides لـ Java؟**  
+على الرغم من التركيز الأساسي على ملفات PowerPoint، يدعم Aspose.Slides أيضًا التحويل من تنسيقات العرض التقديمي الأخرى مثل ODP و PPSX إلى PDF.
 
-5. **ماذا لو كان ملف PDF المحول يحتوي على علامة مائية للتقييم؟**
-   - تأكد من أنك قمت بتطبيق ترخيص صالح على تطبيقك وفقًا لوثائق الترخيص الخاصة بـ Aspose.
+**هل هناك طريقة لتعيين مستويات امتثال محددة لملف PDF الناتج؟**  
+نعم استخدم `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` أين `PDF_VERSION` هو أحد ثوابت PdfCompliance المتوفرة.
+
+**ماذا لو كان ملف PDF المحول يحتوي على علامة مائية للتقييم؟**  
+تأكد من أنك قمت بتطبيق ترخيص صالح على تطبيقك وفقًا لوثائق الترخيص الخاصة بـ Aspose.
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)

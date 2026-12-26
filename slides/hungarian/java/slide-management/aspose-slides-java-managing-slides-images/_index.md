@@ -176,9 +176,12 @@ Az Aspose.Slides használatakor az optimális teljesítmény érdekében vegye f
 Most már szilárd alapokkal rendelkezik a diák és képek Aspose.Slides Java használatával történő kezeléséhez. Ez a hatékony eszköz leegyszerűsítheti a prezentációk létrehozásának munkafolyamatát, időt takarít meg, miközben javítja a minőséget. Fedezzen fel további fejlett funkciókat, vagy integrálja az Aspose.Slides-t nagyobb projektekbe a következő lépésként.
 
 ## GYIK szekció
-1. **Mi a minimálisan szükséges JDK verzió?**
-   - Az Aspose.Slides legújabb Java verzióinak használatához legalább JDK 16 szükséges.
-2. **Módosíthatom a meglévő prezentációkat az Aspose.Slides segítségével?**
-   - Igen, megnyithatja, szerkesztheti és mentheti a meglévő PPTX fájlokat az Aspose.Slides segítségével.
-3. **Hogyan kezeljem a nagy képfájlokat?**
-   - Optimalizálja képeit átméretezéssel a teljesítmény javítása érdekében.
+
+**Mi a minimálisan szükséges JDK verzió?**  
+Az Aspose.Slides legújabb Java verzióinak használatához legalább JDK 16 szükséges.
+
+**Módosíthatom a meglévő prezentációkat az Aspose.Slides segítségével?**  
+Igen, megnyithatja, szerkesztheti és mentheti a meglévő PPTX fájlokat az Aspose.Slides segítségével.
+
+**Hogyan kezeljem a nagy képfájlokat?**  
+Optimalizálja képeit átméretezéssel a teljesítmény javítása érdekében.

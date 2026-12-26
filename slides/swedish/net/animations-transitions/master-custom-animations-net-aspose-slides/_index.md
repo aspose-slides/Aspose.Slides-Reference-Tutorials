@@ -151,16 +151,21 @@ Genom att följa dessa riktlinjer säkerställer du att dina applikationer funge
 den här handledningen har du lärt dig hur du implementerar olika anpassade animationseffekter i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Genom att bemästra dessa tekniker kan du skapa mer engagerande och professionella presentationer som fängslar publiken i olika sammanhang. För att utforska Aspose.Slides funktioner ytterligare kan du överväga att dyka ner i dess omfattande dokumentation och experimentera med ytterligare funktioner utöver animationer.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd valfri pakethanterare för att lägga till Aspose.Slides i ditt projekt (t.ex. `.NET CLI`, `Package Manager Console`).
-2. **Kan jag använda dessa animationseffekter i livepresentationer?**
-   - Ja, animationer skapade med Aspose.Slides fungerar som förväntat under livepresentationer.
-3. **Vilka är de bästa metoderna för minneshantering när man använder Aspose.Slides?**
-   - Kassera presentationsföremål omedelbart och undvik onödig föremålslagring för att hantera resurser effektivt.
-4. **Hur ändrar jag animationseffekter dynamiskt baserat på användarinteraktion?**
-   - Använd händelsehanterare i din .NET-applikation för att modifiera animationer baserat på specifika triggers eller indata.
-5. **Finns det en gräns för hur många animationer jag kan använda på en bild?**
-   - Även om Aspose.Slides stöder ett flertal animationer kan prestandan påverkas om den används för mycket; balans är nyckeln till optimala resultat.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd valfri pakethanterare för att lägga till Aspose.Slides i ditt projekt (t.ex. `.NET CLI`, `Package Manager Console`).
+
+**Kan jag använda dessa animationseffekter i livepresentationer?**  
+Ja, animationer skapade med Aspose.Slides fungerar som förväntat under livepresentationer.
+
+**Vilka är de bästa metoderna för minneshantering när man använder Aspose.Slides?**  
+Kassera presentationsföremål omedelbart och undvik onödig föremålslagring för att hantera resurser effektivt.
+
+**Hur ändrar jag animationseffekter dynamiskt baserat på användarinteraktion?**  
+Använd händelsehanterare i din .NET-applikation för att modifiera animationer baserat på specifika triggers eller indata.
+
+**Finns det en gräns för hur många animationer jag kan använda på en bild?**  
+Även om Aspose.Slides stöder ett flertal animationer kan prestandan påverkas om den används för mycket; balans är nyckeln till optimala resultat.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

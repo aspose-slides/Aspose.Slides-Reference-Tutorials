@@ -165,12 +165,14 @@ Je beheerst nu de basisprincipes van het maken en verbinden van vormen in PowerP
 
 ## FAQ-sectie
 
-1. **Wat als mijn vormen niet op elkaar aansluiten?**
-   - Zorg ervoor dat de verbindingssite-indices zich binnen de geldige grenzen bevinden.
-2. **Kan ik andere vormen gebruiken?**
-   - Ja, verken verschillende `ShapeType` opties beschikbaar in Aspose.Slides.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Implementeer de eerder besproken prestatie-optimalisatiestrategieën.
+**Wat als mijn vormen niet op elkaar aansluiten?**  
+Zorg ervoor dat de verbindingssite-indices zich binnen de geldige grenzen bevinden.
+
+**Kan ik andere vormen gebruiken?**  
+Ja, verken verschillende `ShapeType` opties beschikbaar in Aspose.Slides.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Implementeer de eerder besproken prestatie-optimalisatiestrategieën.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

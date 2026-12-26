@@ -131,20 +131,20 @@ Python용 Aspose.Slides를 사용하여 3D 모양의 윗면에서 베벨 속성�
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python을 사용하여 PowerPoint 파일을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python을 사용하여 PowerPoint 파일을 프로그래밍 방식으로 조작할 수 있는 라이브러리입니다.
 
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 통해 설치: `pip install aspose.slides`.
+**Aspose.Slides를 어떻게 설치하나요?**  
+pip를 통해 설치: `pip install aspose.slides`.
 
-3. **Aspose.Slides를 구매하지 않고도 이 기능을 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 테스트해 보세요.
+**Aspose.Slides를 구매하지 않고도 이 기능을 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 테스트해 보세요.
 
-4. **PowerPoint의 베벨 속성은 무엇인가요?**
-   - 모양과 모서리를 수정하여 깊이와 질감을 추가합니다.
+**PowerPoint의 베벨 속성은 무엇인가요?**  
+모양과 모서리를 수정하여 깊이와 질감을 추가합니다.
 
-5. **여러 개의 슬라이드나 모양을 어떻게 처리하나요?**
-   - 루프를 사용하여 프레젠테이션 파일 내에서 슬라이드와 모양을 반복합니다.
+**여러 개의 슬라이드나 모양을 어떻게 처리하나요?**  
+루프를 사용하여 프레젠테이션 파일 내에서 슬라이드와 모양을 반복합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Python 문서](https://reference.aspose.com/slides/python-net/)

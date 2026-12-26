@@ -127,16 +127,21 @@ Al integrar Aspose.Slides para .NET, puede crear presentaciones dinámicas de Po
 Como siguiente paso, considere explorar otros tipos de gráficos y funcionalidades dentro de Aspose.Slides para mejorar aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo vincular varias celdas del libro de trabajo a la vez?**
-   - Puede recorrer las celdas y asignar valores secuencialmente utilizando una lógica similar a la que se muestra arriba.
-2. **¿Puedo utilizar esta función con diferentes tipos de gráficos?**
-   - Sí, el proceso es similar para otros tipos de gráficos compatibles con Aspose.Slides.
-3. **¿Cuáles son los requisitos del sistema para ejecutar este código?**
-   - Asegúrese de tener .NET y un IDE compatible instalado en su máquina.
-4. **¿Existe un límite en la cantidad de puntos de datos que puedo etiquetar desde las celdas del libro?**
-   - No hay un límite explícito, pero el rendimiento puede degradarse con conjuntos de datos muy grandes.
-5. **¿Cómo puedo solucionar problemas con la representación de gráficos?**
-   - Verifique la integridad de sus archivos de entrada y asegúrese de que todas las rutas estén especificadas correctamente.
+
+**¿Cómo puedo vincular varias celdas del libro de trabajo a la vez?**  
+Puede recorrer las celdas y asignar valores secuencialmente utilizando una lógica similar a la que se muestra arriba.
+
+**¿Puedo utilizar esta función con diferentes tipos de gráficos?**  
+Sí, el proceso es similar para otros tipos de gráficos compatibles con Aspose.Slides.
+
+**¿Cuáles son los requisitos del sistema para ejecutar este código?**  
+Asegúrese de tener .NET y un IDE compatible instalado en su máquina.
+
+**¿Existe un límite en la cantidad de puntos de datos que puedo etiquetar desde las celdas del libro?**  
+No hay un límite explícito, pero el rendimiento puede degradarse con conjuntos de datos muy grandes.
+
+**¿Cómo puedo solucionar problemas con la representación de gráficos?**  
+Verifique la integridad de sus archivos de entrada y asegúrese de que todas las rutas estén especificadas correctamente.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

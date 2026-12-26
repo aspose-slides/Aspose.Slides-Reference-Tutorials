@@ -143,16 +143,20 @@ Ya domina la conversión de presentaciones de PowerPoint a HTML con fuentes incr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?** 
-   Una biblioteca completa para administrar y convertir presentaciones de PowerPoint en aplicaciones .NET.
-2. **¿Puedo excluir fuentes específicas para que no se incrusten?**
-   Sí, especificando los nombres de las fuentes en el `fontNameExcludeList`.
-3. **¿Existe un límite en la cantidad de diapositivas que puedo convertir a la vez?**
-   No hay un límite inherente, pero el rendimiento puede variar según los recursos del sistema y la complejidad de la diapositiva.
-4. **¿Cómo manejo presentaciones con contenido multimedia?**
-   Aspose.Slides admite la incrustación de multimedia; asegúrese de que las rutas estén configuradas correctamente para los archivos de recursos.
-5. **¿Puede este método integrarse con aplicaciones web?**
-   ¡Por supuesto! La salida HTML puede ser servida directamente por servidores web o integrada en aplicaciones web.
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca completa para administrar y convertir presentaciones de PowerPoint en aplicaciones .NET.
+
+**¿Puedo excluir fuentes específicas para que no se incrusten?**  
+Sí, especificando los nombres de las fuentes en el `fontNameExcludeList`.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo convertir a la vez?**  
+No hay un límite inherente, pero el rendimiento puede variar según los recursos del sistema y la complejidad de la diapositiva.
+
+**¿Cómo manejo presentaciones con contenido multimedia?**  
+Aspose.Slides admite la incrustación de multimedia; asegúrese de que las rutas estén configuradas correctamente para los archivos de recursos.
+
+**¿Puede este método integrarse con aplicaciones web?**  
+¡Por supuesto! La salida HTML puede ser servida directamente por servidores web o integrada en aplicaciones web.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

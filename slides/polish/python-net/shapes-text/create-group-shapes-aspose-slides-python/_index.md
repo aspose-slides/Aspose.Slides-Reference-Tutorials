@@ -169,20 +169,20 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Jest to biblioteka umożliwiająca programowe manipulowanie plikami prezentacji w języku Python.
+**Czym jest Aspose.Slides dla języka Python?**  
+Jest to biblioteka umożliwiająca programowe manipulowanie plikami prezentacji w języku Python.
 
-2. **Czy mogę grupować różne typy kształtów?**
-   - Tak, w jednym kontenerze można grupować różne typy kształtów.
+**Czy mogę grupować różne typy kształtów?**  
+Tak, w jednym kontenerze można grupować różne typy kształtów.
 
-3. **Jak radzić sobie z wieloma slajdami z grupami kształtów?**
-   - Można przeglądać kolekcje slajdów i stosować grupowanie według potrzeb dla każdej z nich.
+**Jak radzić sobie z wieloma slajdami z grupami kształtów?**  
+Można przeglądać kolekcje slajdów i stosować grupowanie według potrzeb dla każdej z nich.
 
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**
-   - Do typowych problemów zaliczają się nieprawidłowa kolejność kształtów lub błędy licencyjne, które można rozwiązać, postępując zgodnie z wytycznymi konfiguracji.
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**  
+Do typowych problemów zaliczają się nieprawidłowa kolejność kształtów lub błędy licencyjne, które można rozwiązać, postępując zgodnie z wytycznymi konfiguracji.
 
-5. **Jak zintegrować Aspose.Slides z innymi systemami?**
-   - Wykorzystaj interfejsy API i metody wymiany danych obsługiwane przez system docelowy, aby zapewnić bezproblemową integrację.
+**Jak zintegrować Aspose.Slides z innymi systemami?**  
+Wykorzystaj interfejsy API i metody wymiany danych obsługiwane przez system docelowy, aby zapewnić bezproblemową integrację.
 
 ## Zasoby
 

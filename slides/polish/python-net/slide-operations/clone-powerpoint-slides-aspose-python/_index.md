@@ -128,20 +128,21 @@ tym samouczku przyjrzeliśmy się, jak klonować slajdy między prezentacjami Po
 Gotowy na kolejny krok? Eksperymentuj z różnymi konfiguracjami lub odkryj dodatkowe funkcje w [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sekcja FAQ
-1. **Czy mogę klonować wiele slajdów jednocześnie?**
-   Tak, możesz przeglądać slajdy i korzystać z nich `add_clone()` dla każdego.
 
-2. **Co się stanie, jeśli slajd już istnieje w prezentacji docelowej?**
-   Duplikaty trzeba będzie obsłużyć programowo lub ręcznie dostosować logikę kodu.
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Tak, możesz przeglądać slajdy i korzystać z nich `add_clone()` dla każdego.
 
-3. **Jak uzyskać dostęp do poszczególnych elementów sklonowanego slajdu?**
-   Dostęp do elementów po klonowaniu odbywa się za pomocą standardowego indeksowania języka Python.
+**Co się stanie, jeśli slajd już istnieje w prezentacji docelowej?**  
+Duplikaty trzeba będzie obsłużyć programowo lub ręcznie dostosować logikę kodu.
 
-4. **Czy istnieje ograniczenie liczby slajdów, które można klonować?**
-   Nie ma konkretnych ograniczeń, ale przy prowadzeniu dłuższych prezentacji należy wziąć pod uwagę wydajność.
+**Jak uzyskać dostęp do poszczególnych elementów sklonowanego slajdu?**  
+Dostęp do elementów po klonowaniu odbywa się za pomocą standardowego indeksowania języka Python.
 
-5. **Gdzie znajdę bardziej zaawansowane funkcje?**
-   Dowiedz się więcej w [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
+**Czy istnieje ograniczenie liczby slajdów, które można klonować?**  
+Nie ma konkretnych ograniczeń, ale przy prowadzeniu dłuższych prezentacji należy wziąć pod uwagę wydajność.
+
+**Gdzie znajdę bardziej zaawansowane funkcje?**  
+Dowiedz się więcej w [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

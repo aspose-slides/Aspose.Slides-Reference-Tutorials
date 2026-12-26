@@ -125,16 +125,20 @@ Utforska ytterligare funktioner i Aspose.Slides för att ytterligare anpassa din
 
 ## FAQ-sektion
 
-1. **Vad är en avfasningseffekt i PowerPoint?**
-   - En avfasning ger djup och gör att formerna ser tredimensionella ut.
-2. **Kan jag tillämpa dessa tekniker på alla typer av bilder?**
-   - Ja, om formen stöder 3D-formateringsfunktioner.
-3. **Är Aspose.Slides gratis att använda?**
-   - Du kan börja med en gratis provperiod eller en tillfällig licens för utvärdering.
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Bearbeta endast nödvändiga element och hantera minnesanvändningen effektivt.
-5. **Var kan jag hitta fler resurser om Aspose.Slides?**
-   - Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
+**Vad är en avfasningseffekt i PowerPoint?**  
+En avfasning ger djup och gör att formerna ser tredimensionella ut.
+
+**Kan jag tillämpa dessa tekniker på alla typer av bilder?**  
+Ja, om formen stöder 3D-formateringsfunktioner.
+
+**Är Aspose.Slides gratis att använda?**  
+Du kan börja med en gratis provperiod eller en tillfällig licens för utvärdering.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Bearbeta endast nödvändiga element och hantera minnesanvändningen effektivt.
+
+**Var kan jag hitta fler resurser om Aspose.Slides?**  
+Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

@@ -185,16 +185,20 @@ Siap untuk melangkah lebih jauh? Cobalah fitur-fitur ini di proyek Anda berikutn
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani meja besar secara efisien?**
-   - Optimalkan penggunaan memori dengan membuang objek saat tidak diperlukan.
-2. **Bisakah Aspose.Slides digunakan untuk memproses file PowerPoint secara batch?**
-   - Ya, ini mendukung pemrosesan banyak berkas secara terprogram.
-3. **Bagaimana jika presentasi saya memerlukan format khusus di luar opsi standar?**
-   - Aspose.Slides menawarkan kustomisasi yang luas melalui API-nya.
-4. **Apakah ada dukungan untuk format file lain selain PPTX dengan Aspose.Slides?**
-   - Ya, Aspose.Slides mendukung berbagai format seperti PDF dan TIFF.
-5. **Bagaimana cara mengatasi masalah selama manipulasi tabel?**
-   - Periksa [Forum Aspose](https://forum.aspose.com/) untuk solusi atau posting pertanyaan Anda.
+**Bagaimana cara menangani meja besar secara efisien?**  
+Optimalkan penggunaan memori dengan membuang objek saat tidak diperlukan.
+
+**Bisakah Aspose.Slides digunakan untuk memproses file PowerPoint secara batch?**  
+Ya, ini mendukung pemrosesan banyak berkas secara terprogram.
+
+**Bagaimana jika presentasi saya memerlukan format khusus di luar opsi standar?**  
+Aspose.Slides menawarkan kustomisasi yang luas melalui API-nya.
+
+**Apakah ada dukungan untuk format file lain selain PPTX dengan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung berbagai format seperti PDF dan TIFF.
+
+**Bagaimana cara mengatasi masalah selama manipulasi tabel?**  
+Periksa [Forum Aspose](https://forum.aspose.com/) untuk solusi atau posting pertanyaan Anda.
 
 ## Sumber daya
 - [Dokumentasi Resmi Aspose.Slides](https://reference.aspose.com/slides/net/)

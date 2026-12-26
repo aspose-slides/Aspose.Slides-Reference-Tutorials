@@ -96,16 +96,22 @@ Mematuhi praktik terbaik ini memastikan perilaku aplikasi lancar dan efisien.
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat gambar mini dari catatan slide menggunakan Aspose.Slides for .NET. Fungsionalitas ini dapat meningkatkan kemampuan manajemen presentasi Anda secara signifikan. Jelajahi lebih banyak fitur Aspose.Slides untuk memperkaya aplikasi Anda lebih jauh.
 Untuk terus meningkatkan keterampilan Anda, pelajari [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan bereksperimen dengan fungsi lain yang ditawarkan oleh perpustakaan.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka lengkap untuk mengelola presentasi PowerPoint dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan NuGet, .NET CLI, atau Package Manager seperti yang dijelaskan di atas.
-3. **Bisakah saya membuat gambar mini dari semua slide sekaligus?**
-   - Ya, ulangi terus `pres.Slides` dan terapkan logika yang sama untuk setiap slide.
-4. **Format gambar apa yang didukung untuk menyimpan gambar mini?**
-   - Aspose.Slides mendukung berbagai format seperti JPEG, PNG, BMP, dll.
-5. **Apakah ada dampak terhadap kinerja saat membuat gambar mini dari presentasi besar?**
-   - Optimalkan kode Anda seperti yang dibahas di bagian Pertimbangan Kinerja untuk mengurangi potensi pelambatan.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka lengkap untuk mengelola presentasi PowerPoint dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan NuGet, .NET CLI, atau Package Manager seperti yang dijelaskan di atas.
+
+**Bisakah saya membuat gambar mini dari semua slide sekaligus?**  
+Ya, ulangi terus `pres.Slides` dan terapkan logika yang sama untuk setiap slide.
+
+**Format gambar apa yang didukung untuk menyimpan gambar mini?**  
+Aspose.Slides mendukung berbagai format seperti JPEG, PNG, BMP, dll.
+
+**Apakah ada dampak terhadap kinerja saat membuat gambar mini dari presentasi besar?**  
+Optimalkan kode Anda seperti yang dibahas di bagian Pertimbangan Kinerja untuk mengurangi potensi pelambatan.
+
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/net/)

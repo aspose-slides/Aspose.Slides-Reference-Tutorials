@@ -189,16 +189,20 @@ Az Aspose.Slides funkcióinak további felfedezéséhez tekintse át az átfogó
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár PowerPoint prezentációk kezeléséhez Java nyelven.
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) jelentkezni.
-3. **Exportálhatok egyszerre több alakzatot?**
-   - Igen, ismételje meg az alakzatok gyűjteményét, és exportálja mindegyiket szükség szerint.
-4. **Milyen gyakori hibák fordulnak elő SVG exportálás során?**
-   - Ellenőrizze a fájlelérési utakat, biztosítsa a megfelelő könyvtárverzió-kompatibilitást, és kezelje megfelelően a kivételeket.
-5. **Alkalmas az Aspose.Slides Java nyelven nagyméretű alkalmazásokhoz?**
-   - Megfelelő erőforrás-gazdálkodással természetesen jól skálázható vállalati környezetben.
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint prezentációk kezeléséhez Java nyelven.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) jelentkezni.
+
+**Exportálhatok egyszerre több alakzatot?**  
+Igen, ismételje meg az alakzatok gyűjteményét, és exportálja mindegyiket szükség szerint.
+
+**Milyen gyakori hibák fordulnak elő SVG exportálás során?**  
+Ellenőrizze a fájlelérési utakat, biztosítsa a megfelelő könyvtárverzió-kompatibilitást, és kezelje megfelelően a kivételeket.
+
+**Alkalmas az Aspose.Slides Java nyelven nagyméretű alkalmazásokhoz?**  
+Megfelelő erőforrás-gazdálkodással természetesen jól skálázható vállalati környezetben.
 
 ## Erőforrás
 

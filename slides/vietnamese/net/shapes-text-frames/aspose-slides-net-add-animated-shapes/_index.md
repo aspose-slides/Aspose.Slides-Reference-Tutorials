@@ -204,17 +204,17 @@ Bây giờ, bạn đã được trang bị kiến thức để tạo thư mục,
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng NuGet Package Manager với lệnh `Install-Package Aspose.Slides`.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng NuGet Package Manager với lệnh `Install-Package Aspose.Slides`.
 
-3. **Tôi có thể thêm hoạt ảnh tùy chỉnh bằng Aspose.Slides không?**
-   - Có, bạn có thể xác định và áp dụng đường dẫn hoạt ảnh tùy chỉnh cho hình dạng.
+**Tôi có thể thêm hoạt ảnh tùy chỉnh bằng Aspose.Slides không?**  
+Có, bạn có thể xác định và áp dụng đường dẫn hoạt ảnh tùy chỉnh cho hình dạng.
 
-4. **Có ảnh hưởng gì đến hiệu suất khi thêm hình ảnh động không?**
-   - Mặc dù có một số tác động, việc tối ưu hóa việc sử dụng bộ nhớ và giảm thiểu hoạt ảnh trên slide giúp duy trì khả năng phát lại mượt mà.
+**Có ảnh hưởng gì đến hiệu suất khi thêm hình ảnh động không?**  
+Mặc dù có một số tác động, việc tối ưu hóa việc sử dụng bộ nhớ và giảm thiểu hoạt ảnh trên slide giúp duy trì khả năng phát lại mượt mà.
 
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Slides ở đâu?**
-   - Ghé thăm [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để đặt câu hỏi và chia sẻ kinh nghiệm với người dùng khác.
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Slides ở đâu?**  
+Ghé thăm [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để đặt câu hỏi và chia sẻ kinh nghiệm với người dùng khác.

@@ -123,16 +123,21 @@ Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Slides seperti menambahkan
 **Ajakan Bertindak**: Bereksperimenlah dengan mengonversi presentasi Anda hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi file PPT tanpa catatan?**
-   - Ya, lewati saja `NotesCommentsLayoutingOptions` konfigurasi.
-2. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba biasanya menyertakan tanda air dan membatasi ukuran atau jumlah berkas.
-3. **Bagaimana cara meningkatkan kecepatan konversi?**
-   - Memproses lebih sedikit slide sekaligus dan mengoptimalkan sumber daya mesin Anda selama eksekusi.
-4. **Apakah Aspose.Slides kompatibel dengan pustaka Python lain untuk pemrosesan presentasi?**
-   - Ya, ini bekerja dengan baik bersama pustaka seperti Pillow untuk manipulasi gambar.
-5. **Apa yang harus saya lakukan jika ukuran file TIFF terlalu besar?**
-   - Pertimbangkan untuk mengompres gambar atau mengurangi resolusi slide sebelum konversi.
+
+**Bisakah saya mengonversi file PPT tanpa catatan?**  
+Ya, lewati saja `NotesCommentsLayoutingOptions` konfigurasi.
+
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba biasanya menyertakan tanda air dan membatasi ukuran atau jumlah berkas.
+
+**Bagaimana cara meningkatkan kecepatan konversi?**  
+Memproses lebih sedikit slide sekaligus dan mengoptimalkan sumber daya mesin Anda selama eksekusi.
+
+**Apakah Aspose.Slides kompatibel dengan pustaka Python lain untuk pemrosesan presentasi?**  
+Ya, ini bekerja dengan baik bersama pustaka seperti Pillow untuk manipulasi gambar.
+
+**Apa yang harus saya lakukan jika ukuran file TIFF terlalu besar?**  
+Pertimbangkan untuk mengompres gambar atau mengurangi resolusi slide sebelum konversi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

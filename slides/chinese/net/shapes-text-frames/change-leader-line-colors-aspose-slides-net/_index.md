@@ -139,16 +139,20 @@ pres.Save(outPath, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for .NET 用于什么？** 
-   它是一个用于以编程方式创建和操作 PowerPoint 演示文稿的库。
-2. **我可以使用 Aspose.Slides 更改其他图表元素的颜色吗？**
-   是的，您可以自定义各种图表元素，如数据点、轴等。
-3. **是否支持 .NET Core？**
-   是的，Aspose.Slides 支持 .NET Standard，与 .NET Core 项目兼容。
-4. **如何申请临时执照？**
-   访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 申请一个。
-5. **运行 Aspose.Slides 的系统要求是什么？**
-   确保您的开发环境支持 .NET Framework 或 .NET Core（如适用）。
+**Aspose.Slides for .NET 用于什么？**  
+它是一个用于以编程方式创建和操作 PowerPoint 演示文稿的库。
+
+**我可以使用 Aspose.Slides 更改其他图表元素的颜色吗？**  
+是的，您可以自定义各种图表元素，如数据点、轴等。
+
+**是否支持 .NET Core？**  
+是的，Aspose.Slides 支持 .NET Standard，与 .NET Core 项目兼容。
+
+**如何申请临时执照？**  
+访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 申请一个。
+
+**运行 Aspose.Slides 的系统要求是什么？**  
+确保您的开发环境支持 .NET Framework 或 .NET Core（如适用）。
 
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

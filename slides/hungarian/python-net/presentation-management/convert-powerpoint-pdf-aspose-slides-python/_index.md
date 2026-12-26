@@ -133,16 +133,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Alkalm
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides`.
-2. **Konvertálhatok egyszerre több prezentációt?**
-   - Igen, menj végig a fájlokon és alkalmazd a konverziós függvényt.
-3. **Milyen gyakori problémák merülhetnek fel az átalakítás során?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek és hozzáférhetők; PDF-ek mentésekor ellenőrizze az engedélyeket.
-4. **Hogyan optimalizálhatom a teljesítményt az Aspose.Slides segítségével?**
-   - Hatékonyan kezelje az erőforrásokat, használat után zárja be a prezentációkat, és vegye figyelembe a párhuzamos feldolgozást a tömeges konverziókhoz.
-5. **Hol találok további információt az Aspose.Slides funkcióiról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
+
+**Konvertálhatok egyszerre több prezentációt?**  
+Igen, menj végig a fájlokon és alkalmazd a konverziós függvényt.
+
+**Milyen gyakori problémák merülhetnek fel az átalakítás során?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek és hozzáférhetők; PDF-ek mentésekor ellenőrizze az engedélyeket.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides segítségével?**  
+Hatékonyan kezelje az erőforrásokat, használat után zárja be a prezentációkat, és vegye figyelembe a párhuzamos feldolgozást a tömeges konverziókhoz.
+
+**Hol találok további információt az Aspose.Slides funkcióiról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

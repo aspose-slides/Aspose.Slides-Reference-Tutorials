@@ -134,16 +134,20 @@ Python용 Aspose.Slides를 사용하는 경우:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 빠른 설치를 위해.
-2. **라이선스를 구매하지 않고도 이 도구를 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 체험해 보실 수 있습니다.
-3. **Aspose.Slides는 어떤 형식을 지원하나요?**
-   - PPT, PPTX를 포함한 다양한 프레젠테이션 파일 형식을 지원합니다.
-4. **특정 슬라이드의 바닥글 텍스트만 업데이트하려면 어떻게 해야 하나요?**
-   - 수정하다 `set_all_footers_text` 특정 슬라이드를 타겟으로 하는 메서드 로직.
-5. **Aspose.Slides에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose의 문서 페이지](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
+**Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 빠른 설치를 위해.
+
+**라이선스를 구매하지 않고도 이 도구를 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 체험해 보실 수 있습니다.
+
+**Aspose.Slides는 어떤 형식을 지원하나요?**  
+PPT, PPTX를 포함한 다양한 프레젠테이션 파일 형식을 지원합니다.
+
+**특정 슬라이드의 바닥글 텍스트만 업데이트하려면 어떻게 해야 하나요?**  
+수정하다 `set_all_footers_text` 특정 슬라이드를 타겟으로 하는 메서드 로직.
+
+**Aspose.Slides에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose의 문서 페이지](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides Python 문서](https://reference.aspose.com/slides/python-net/)

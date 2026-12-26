@@ -139,25 +139,20 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için daha gelişmiş öze
 
 ## SSS Bölümü
 
-1. **Yazı tipi geri dönüş kuralı nedir?**
-   
-   Bir yazı tipi yedek kuralı, belirli karakterler için birincil yazı tipi mevcut olmadığında kullanılacak alternatif yazı tiplerini belirtir.
+**Yazı tipi geri dönüş kuralı nedir?**  
+Bir yazı tipi yedek kuralı, belirli karakterler için birincil yazı tipi mevcut olmadığında kullanılacak alternatif yazı tiplerini belirtir.
 
-2. **Yazı tipi yedek kurallarımı nasıl test edebilirim?**
-   
-   Belirli Unicode aralıklarını içeren örnek belgeler oluşturun ve bunların farklı platformlardaki işlenmesini kontrol edin.
+**Yazı tipi yedek kurallarımı nasıl test edebilirim?**  
+Belirli Unicode aralıklarını içeren örnek belgeler oluşturun ve bunların farklı platformlardaki işlenmesini kontrol edin.
 
-3. **Aspose.Slides tüm Unicode aralıklarını işleyebilir mi?**
-   
-   Evet, ancak her gerekli aralığı uygun yazı tiplerine eşlediğinizden emin olun.
+**Aspose.Slides tüm Unicode aralıklarını işleyebilir mi?**  
+Evet, ancak her gerekli aralığı uygun yazı tiplerine eşlediğinizden emin olun.
 
-4. **Bir yazı tipi mevcut değilse ne yapmalıyım?**
-   
-   Yedek kuralların doğru şekilde ayarlandığından emin olun veya dağıtım paketinize gerekli yazı tiplerini ekleyin.
+**Bir yazı tipi mevcut değilse ne yapmalıyım?**  
+Yedek kuralların doğru şekilde ayarlandığından emin olun veya dağıtım paketinize gerekli yazı tiplerini ekleyin.
 
-5. **Yedek kuralların sayısında bir sınırlama var mı?**
-   
-   Kesin bir sınır yok, ancak aşırı kurallar performansı ve bellek kullanımını etkileyebilir.
+**Yedek kuralların sayısında bir sınırlama var mı?**  
+Kesin bir sınır yok, ancak aşırı kurallar performansı ve bellek kullanımını etkileyebilir.
 
 ## Kaynaklar
 

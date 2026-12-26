@@ -125,16 +125,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Slides, um Ihre Präsentationen
 
 ## FAQ-Bereich
 
-1. **Was ist ein Abschrägungseffekt in PowerPoint?**
-   - Eine Abschrägung verleiht Tiefe und lässt Formen dreidimensional erscheinen.
-2. **Kann ich diese Techniken auf alle Folientypen anwenden?**
-   - Ja, wenn die Form 3D-Formatierungsfunktionen unterstützt.
-3. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz zur Evaluierung beginnen.
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Verarbeiten Sie nur notwendige Elemente und verwalten Sie die Speichernutzung effektiv.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
+**Was ist ein Abschrägungseffekt in PowerPoint?**  
+Eine Abschrägung verleiht Tiefe und lässt Formen dreidimensional erscheinen.
+
+**Kann ich diese Techniken auf alle Folientypen anwenden?**  
+Ja, wenn die Form 3D-Formatierungsfunktionen unterstützt.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz zur Evaluierung beginnen.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Verarbeiten Sie nur notwendige Elemente und verwalten Sie die Speichernutzung effektiv.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

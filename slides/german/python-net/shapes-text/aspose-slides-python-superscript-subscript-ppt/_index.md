@@ -165,16 +165,20 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Slides zu erkun
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich Escapement-Werte richtig ein?**
-   - Hochgestellt: Positive Werte (z. B. 30). Tiefgestellt: Negative Werte (z. B. -25).
-2. **Kann ich in einem einzelnen Absatz mehr als einen hochgestellten oder tiefgestellten Index hinzufügen?**
-   - Ja, mehrere erstellen `Portion` Objekte innerhalb desselben Absatzes.
-3. **Welche häufigen Probleme treten bei der Python-Integration von Aspose.Slides auf?**
-   - Stellen Sie sicher, dass Ihre Umgebung richtig konfiguriert ist und dass Sie kompatible Bibliotheksversionen verwenden.
-4. **Wie kann ich meine Nutzung von Aspose.Slides für Python in einem kommerziellen Projekt lizenzieren?**
-   - Besuchen Sie die Kaufseite, um eine kommerzielle Lizenz zu erhalten: [Lizenz erwerben](https://purchase.aspose.com/buy).
-5. **Was passiert, wenn beim Speichern von Präsentationen Fehler auftreten?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
+**Wie stelle ich Escapement-Werte richtig ein?**  
+Hochgestellt: Positive Werte (z. B. 30). Tiefgestellt: Negative Werte (z. B. -25).
+
+**Kann ich in einem einzelnen Absatz mehr als einen hochgestellten oder tiefgestellten Index hinzufügen?**  
+Ja, mehrere erstellen `Portion` Objekte innerhalb desselben Absatzes.
+
+**Welche häufigen Probleme treten bei der Python-Integration von Aspose.Slides auf?**  
+Stellen Sie sicher, dass Ihre Umgebung richtig konfiguriert ist und dass Sie kompatible Bibliotheksversionen verwenden.
+
+**Wie kann ich meine Nutzung von Aspose.Slides für Python in einem kommerziellen Projekt lizenzieren?**  
+Besuchen Sie die Kaufseite, um eine kommerzielle Lizenz zu erhalten: [Lizenz erwerben](https://purchase.aspose.com/buy).
+
+**Was passiert, wenn beim Speichern von Präsentationen Fehler auftreten?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
 
 ## Ressourcen
 

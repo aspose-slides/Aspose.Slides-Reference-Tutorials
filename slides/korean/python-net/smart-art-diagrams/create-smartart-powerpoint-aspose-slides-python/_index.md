@@ -88,16 +88,22 @@ Python용 Aspose.Slides를 사용하여 SmartArt 도형을 만드는 방법을 �
 슬라이드를 더욱 돋보이게 만들 준비가 되셨나요? 지금 바로 매력적인 프레젠테이션을 만들어 보세요!
 ## FAQ 섹션
 ### Python용 Aspose.Slides 사용에 대한 일반적인 질문
-1. **내 시스템에 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**
-   - pip 명령을 사용하세요: `pip install aspose.slides`.
-2. **Aspose.Slides에서 사용할 수 있는 일반적인 SmartArt 레이아웃은 무엇입니까?**
-   - 인기 있는 방법으로는 기본 차단 목록, 프로세스 흐름, 계층 구조 등이 있습니다.
-3. **이 라이브러리를 사용하여 기존 PowerPoint 파일을 수정할 수 있나요?**
-   - 네, Aspose.Slides를 사용하여 프레젠테이션을 열고, 편집하고, 저장할 수 있습니다.
-4. **설치에 실패하면 어떻게 해야 하나요?**
-   - Python 환경 호환성을 확인하고 pip가 업데이트되었는지 확인하세요.
-5. **확장 기능에 대한 임시 라이선스는 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 신청합니다.
+
+**내 시스템에 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**  
+pip 명령을 사용하세요: `pip install aspose.slides`.
+
+**Aspose.Slides에서 사용할 수 있는 일반적인 SmartArt 레이아웃은 무엇입니까?**  
+인기 있는 방법으로는 기본 차단 목록, 프로세스 흐름, 계층 구조 등이 있습니다.
+
+**이 라이브러리를 사용하여 기존 PowerPoint 파일을 수정할 수 있나요?**  
+네, Aspose.Slides를 사용하여 프레젠테이션을 열고, 편집하고, 저장할 수 있습니다.
+
+**설치에 실패하면 어떻게 해야 하나요?**  
+Python 환경 호환성을 확인하고 pip가 업데이트되었는지 확인하세요.
+
+**확장 기능에 대한 임시 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 신청합니다.
+
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 - **Aspose.Slides 다운로드**: 최신 릴리스에 액세스하세요 [Aspose 릴리스](https://releases.aspose.com/slides/python-net/).

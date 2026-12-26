@@ -128,20 +128,20 @@ Sind Sie bereit, Ihren PowerPoint-Workflow zu optimieren? Probieren Sie diese L�
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Präsentationen in Java-Anwendungen.
+**Was ist Aspose.Slides für Java?**  
+Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Präsentationen in Java-Anwendungen.
 
-2. **Wie gehe ich mit unterschiedlichen Platzhaltertypen um?**
-   - Überprüfen Sie die `getPlaceholder().getType()` Methode und passen Sie den Text entsprechend an.
+**Wie gehe ich mit unterschiedlichen Platzhaltertypen um?**  
+Überprüfen Sie die `getPlaceholder().getType()` Methode und passen Sie den Text entsprechend an.
 
-3. **Kann ich dies auf alle Folien anwenden?**
-   - Ja, durchlaufen Sie jede Folie mit `pres.getSlides()` und Änderungen iterativ anwenden.
+**Kann ich dies auf alle Folien anwenden?**  
+Ja, durchlaufen Sie jede Folie mit `pres.getSlides()` und Änderungen iterativ anwenden.
 
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Es wird eine kostenlose Testversion mit eingeschränkter Funktionalität angeboten. Für den vollständigen Zugriff sollten Sie den Kauf in Erwägung ziehen.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Es wird eine kostenlose Testversion mit eingeschränkter Funktionalität angeboten. Für den vollständigen Zugriff sollten Sie den Kauf in Erwägung ziehen.
 
-5. **Was ist, wenn meine Präsentation keine Platzhalter hat?**
-   - Möglicherweise müssen Sie Platzhalter manuell erstellen oder anpassen, bevor Sie benutzerdefinierten Text anwenden.
+**Was ist, wenn meine Präsentation keine Platzhalter hat?**  
+Möglicherweise müssen Sie Platzhalter manuell erstellen oder anpassen, bevor Sie benutzerdefinierten Text anwenden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

@@ -119,16 +119,21 @@ Fedezze fel tovább az Aspose.Slides által kínált egyéb funkciókkal, péld�
 Készen állsz alkalmazni a tanultakat? Kezdd el alkalmazni ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá új betűtípust?**
-   - Használat `FontData` az új betűtípuscsalád megadásához és a fent látható részekre való alkalmazásához.
-2. **Meg tudom változtatni a szöveg színét több résznél egyszerre?**
-   - Igen, a módosítások együttes alkalmazásához ismételje meg az egyes bekezdések vagy dia egyes részeit.
-3. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultsággal.
-4. **Hogyan kezeljem a betűtípusok elérhetőségével kapcsolatos problémákat?**
-   - Ellenőrizd, hogy a betűtípusok telepítve vannak-e a rendszereden; ellenkező esetben használd a tartalék opciókat az Aspose.Slides fájlban.
-5. **Van mód a változtatások előnézetére mentés előtt?**
-   - Bár a közvetlen előnézetek nem érhetők el, manuálisan is megnyithatja a prezentációkat a PowerPointban, miután programozott módosításokat végzett az ellenőrzésükhöz.
+
+**Hogyan adhatok hozzá új betűtípust?**  
+Használat `FontData` az új betűtípuscsalád megadásához és a fent látható részekre való alkalmazásához.
+
+**Meg tudom változtatni a szöveg színét több résznél egyszerre?**  
+Igen, a módosítások együttes alkalmazásához ismételje meg az egyes bekezdések vagy dia egyes részeit.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultsággal.
+
+**Hogyan kezeljem a betűtípusok elérhetőségével kapcsolatos problémákat?**  
+Ellenőrizd, hogy a betűtípusok telepítve vannak-e a rendszereden; ellenkező esetben használd a tartalék opciókat az Aspose.Slides fájlban.
+
+**Van mód a változtatások előnézetére mentés előtt?**  
+Bár a közvetlen előnézetek nem érhetők el, manuálisan is megnyithatja a prezentációkat a PowerPointban, miután programozott módosításokat végzett az ellenőrzésükhöz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

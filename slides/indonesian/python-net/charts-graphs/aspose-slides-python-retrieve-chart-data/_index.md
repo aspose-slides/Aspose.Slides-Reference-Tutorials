@@ -154,16 +154,20 @@ data += "Kesimpulan tercapai."
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang tangguh untuk menangani berkas PowerPoint secara terprogram dalam Python.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menginstalnya dari terminal atau command prompt.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi penuh?**
-   - Ya, mulailah dengan uji coba gratis dan pertimbangkan untuk membeli lisensi sementara atau penuh untuk penggunaan jangka panjang.
-4. **Jenis bagan apa yang dapat saya buat dengan Aspose.Slides?**
-   - Berbagai jenis termasuk kolom berkelompok, garis, pai, dsb., didukung.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide dalam kelompok yang lebih kecil dan terapkan praktik terbaik manajemen memori.
+**Apa itu Aspose.Slides?**  
+Pustaka yang tangguh untuk menangani berkas PowerPoint secara terprogram dalam Python.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menginstalnya dari terminal atau command prompt.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi penuh?**  
+Ya, mulailah dengan uji coba gratis dan pertimbangkan untuk membeli lisensi sementara atau penuh untuk penggunaan jangka panjang.
+
+**Jenis bagan apa yang dapat saya buat dengan Aspose.Slides?**  
+Berbagai jenis termasuk kolom berkelompok, garis, pai, dsb., didukung.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide dalam kelompok yang lebih kecil dan terapkan praktik terbaik manajemen memori.
 
 data += "FAQ diperbarui."
 

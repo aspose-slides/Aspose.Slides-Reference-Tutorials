@@ -181,20 +181,20 @@ Etkileyici slayt gösterileri oluşturmaya hazır mısınız? Bu teknikleri bug�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ta büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Gereksiz nesneleri ortadan kaldırarak ve mümkün olduğunda klon sayısını azaltarak bellek kullanımını optimize edin.
+**Aspose.Slides'ta büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Gereksiz nesneleri ortadan kaldırarak ve mümkün olduğunda klon sayısını azaltarak bellek kullanımını optimize edin.
 
-2. **Slayt geçişleri için özel zamanlamalar kullanabilir miyim?**
-   - Evet, ayarlayarak `UseTimings` false olarak ayarladığınızda geçiş sürelerini manuel olarak kontrol edebilirsiniz.
+**Slayt geçişleri için özel zamanlamalar kullanabilir miyim?**  
+Evet, ayarlayarak `UseTimings` false olarak ayarladığınızda geçiş sürelerini manuel olarak kontrol edebilirsiniz.
 
-3. **Sunum sırasında kalem renklerini dinamik olarak değiştirmek mümkün müdür?**
-   - Değiştir `PenColor` Gerektiğinde slaytları kaydetmeden veya görüntülemeden önce özelliği.
+**Sunum sırasında kalem renklerini dinamik olarak değiştirmek mümkün müdür?**  
+Değiştir `PenColor` Gerektiğinde slaytları kaydetmeden veya görüntülemeden önce özelliği.
 
-4. **Sunumları PPTX dışındaki formatlarda kaydetmem gerekirse ne yapmalıyım?**
-   - Aspose.Slides birden fazla formatı destekler; uygun olanı kullanın `SaveFormat` sayım değeri.
+**Sunumları PPTX dışındaki formatlarda kaydetmem gerekirse ne yapmalıyım?**  
+Aspose.Slides birden fazla formatı destekler; uygun olanı kullanın `SaveFormat` sayım değeri.
 
-5. **Genişletilmiş değerlendirme için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
+**Genişletilmiş değerlendirme için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
 
 ## Kaynaklar
 

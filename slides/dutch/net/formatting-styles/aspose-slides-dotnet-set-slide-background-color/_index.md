@@ -132,16 +132,21 @@ In deze tutorial hebben we uitgelegd hoe je dia-achtergronden instelt met Aspose
 Ontdek meer functies van Aspose.Slides, zoals het toevoegen van animaties of het integreren van multimedia-elementen in je dia's. Experimenteer met verschillende achtergrondkleuren om te zien wat het beste werkt voor je publiek.
 
 ## FAQ-sectie
-1. **Wat is het doel van het instellen van de achtergrondkleur van een dia?**
-   - Het vergroot de visuele aantrekkingskracht en kan specifieke thema's of emoties overbrengen.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te testen.
-3. **Hoe verander ik de achtergrondkleur naar iets anders dan blauw?**
-   - Eenvoudig vervangen `System.Drawing.Color.Blue` met de door u gewenste kleur.
-4. **Is het mogelijk om een verlopende achtergrond in te stellen in plaats van effen kleuren?**
-   - Ja, Aspose.Slides ondersteunt verschillende opvultypen, waaronder verlopen.
-5. **Wat moet ik doen als mijn directorypaden onjuist zijn?**
-   - Zorg ervoor dat de opgegeven mappen bestaan of maak ze aan voordat u bestanden opslaat.
+
+**Wat is het doel van het instellen van de achtergrondkleur van een dia?**  
+Het vergroot de visuele aantrekkingskracht en kan specifieke thema's of emoties overbrengen.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te testen.
+
+**Hoe verander ik de achtergrondkleur naar iets anders dan blauw?**  
+Eenvoudig vervangen `System.Drawing.Color.Blue` met de door u gewenste kleur.
+
+**Is het mogelijk om een verlopende achtergrond in te stellen in plaats van effen kleuren?**  
+Ja, Aspose.Slides ondersteunt verschillende opvultypen, waaronder verlopen.
+
+**Wat moet ik doen als mijn directorypaden onjuist zijn?**  
+Zorg ervoor dat de opgegeven mappen bestaan of maak ze aan voordat u bestanden opslaat.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

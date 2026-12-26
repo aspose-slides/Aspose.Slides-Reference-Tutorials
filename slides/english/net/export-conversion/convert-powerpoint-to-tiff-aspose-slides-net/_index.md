@@ -147,16 +147,21 @@ As your next steps, explore more features provided by Aspose.Slides, such as cus
 ## FAQ Section
 
 Here are some common questions to guide you further:
-1. **How can I convert multiple PPT files at once?**
-   - Use a loop structure to iterate through a directory of files, applying the conversion process to each one.
-2. **Can I adjust the TIFF output quality?**
-   - Yes, explore additional settings within `Export` methods to fine-tune image quality and resolution.
-3. **Is Aspose.Slides compatible with older versions of .NET Framework?**
-   - Check the compatibility matrix on Aspose’s website for specific framework support details.
-4. **What if I encounter licensing issues during development?**
-   - Ensure your trial or temporary license is correctly applied in your project, and consult [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
-5. **How can I convert PPTX files with embedded multimedia to TIFF?**
-   - The conversion process will handle basic media elements; ensure all media is supported within the TIFF format.
+
+**How can I convert multiple PPT files at once?**  
+Use a loop structure to iterate through a directory of files, applying the conversion process to each one.
+
+**Can I adjust the TIFF output quality?**  
+Yes, explore additional settings within `Export` methods to fine-tune image quality and resolution.
+
+**Is Aspose.Slides compatible with older versions of .NET Framework?**  
+Check the compatibility matrix on Aspose’s website for specific framework support details.
+
+**What if I encounter licensing issues during development?**  
+Ensure your trial or temporary license is correctly applied in your project, and consult [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
+
+**How can I convert PPTX files with embedded multimedia to TIFF?**  
+The conversion process will handle basic media elements; ensure all media is supported within the TIFF format.
 
 ## Resources
 

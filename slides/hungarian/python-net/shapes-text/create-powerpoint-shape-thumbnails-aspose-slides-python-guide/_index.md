@@ -107,16 +107,21 @@ Megtanultad, hogyan hozhatsz létre alakzatbélyegképeket PowerPointban az Aspo
 Készen állsz a kezdésre? Próbáld ki, és nézd meg, hogyan teheted még jobbá PowerPoint prezentációidat még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár PowerPoint-fájlok programozott létrehozásához, módosításához és konvertálásához.
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval vagy ideiglenes licenccel is elkezdheti a funkcióinak felfedezését.
-3. **Hogyan kezelhetek több diát a prezentációmban?**
-   - Iteráció `presentation.slides` és ennek megfelelően alkalmazza a bélyegkép-generálási logikát.
-4. **Milyen formátumok támogatottak a miniatűrök mentéséhez?**
-   - Az Aspose.Slides számos képformátumot támogat, például PNG-t, JPEG-et stb.
-5. **Testreszabhatom a miniatűrök méretarányát?**
-   - Igen, állítsa be a szélesség és magasság paramétereit a `get_image(...)` a miniatűr méretének módosításához.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár PowerPoint-fájlok programozott létrehozásához, módosításához és konvertálásához.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval vagy ideiglenes licenccel is elkezdheti a funkcióinak felfedezését.
+
+**Hogyan kezelhetek több diát a prezentációmban?**  
+Iteráció `presentation.slides` és ennek megfelelően alkalmazza a bélyegkép-generálási logikát.
+
+**Milyen formátumok támogatottak a miniatűrök mentéséhez?**  
+Az Aspose.Slides számos képformátumot támogat, például PNG-t, JPEG-et stb.
+
+**Testreszabhatom a miniatűrök méretarányát?**  
+Igen, állítsa be a szélesség és magasság paramétereit a `get_image(...)` a miniatűr méretének módosításához.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

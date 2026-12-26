@@ -147,16 +147,20 @@ Genom att följa den här guiden har du lärt dig hur du implementerar regelbase
 
 ## FAQ-sektion
 
-1. **Vad är regelbaserad typsnittsersättning?**
-   - Det låter dig ange reservteckensnitt för när originalteckensnitten inte är tillgängliga, vilket säkerställer konsekvent formatering.
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd pip: `pip install aspose.slides`.
-3. **Kan jag ersätta flera teckensnitt samtidigt?**
-   - Ja, skapa och lägg till flera `FontSubstRule` objekt till din regelsamling.
-4. **Vad händer om målteckensnittet inte heller är tillgängligt?**
-   - Om varken käll- eller destinationsfonter är tillgängliga kommer Aspose.Slides att använda ett standardsystemfont.
-5. **Finns det en gräns för hur många substitutionsregler jag kan skapa?**
-   - Det finns ingen explicit gräns, men prestandan kan påverkas av ett alltför stort antal komplexa regler.
+**Vad är regelbaserad typsnittsersättning?**  
+Det låter dig ange reservteckensnitt för när originalteckensnitten inte är tillgängliga, vilket säkerställer konsekvent formatering.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd pip: `pip install aspose.slides`.
+
+**Kan jag ersätta flera teckensnitt samtidigt?**  
+Ja, skapa och lägg till flera `FontSubstRule` objekt till din regelsamling.
+
+**Vad händer om målteckensnittet inte heller är tillgängligt?**  
+Om varken käll- eller destinationsfonter är tillgängliga kommer Aspose.Slides att använda ett standardsystemfont.
+
+**Finns det en gräns för hur många substitutionsregler jag kan skapa?**  
+Det finns ingen explicit gräns, men prestandan kan påverkas av ett alltför stort antal komplexa regler.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

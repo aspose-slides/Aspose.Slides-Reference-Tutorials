@@ -108,16 +108,22 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Slides:
 Teraz wiesz, jak eksportować slajdy programu PowerPoint jako pliki SVG przy użyciu Aspose.Slides dla języka Python. Ta funkcjonalność może usprawnić sposób udostępniania i prezentowania informacji w skalowalnych formatach na różnych platformach. Spróbuj wdrożyć to rozwiązanie w swoim projekcie lub poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej wykorzystać jego możliwości.
 Gotowy, aby rozwinąć swoje umiejętności? Zanurz się w dodatkowej dokumentacji, poeksperymentuj z bardziej zaawansowanymi funkcjami lub skontaktuj się z pomocą techniczną [Forum Aspose](https://forum.aspose.com/c/slides/11).
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Bogata w funkcje biblioteka umożliwiająca programistom programowe przetwarzanie plików PowerPoint.
-2. **Czy mogę eksportować wiele slajdów jednocześnie?**
-   - Tak, powtórz `pres.slides` zadzwoń `save_slide_as_svg()` dla każdego slajdu.
-3. **Jakie formaty plików obsługuje Aspose.Slides?**
-   - Obsługuje różnorodne formaty prezentacji, w tym PPTX, PDF, PNG, JPEG itp.
-4. **Czy muszę kupić licencję do użytku produkcyjnego?**
-   - Tak, po zakończeniu oceny konieczny jest zakup licencji, aby móc korzystać ze wszystkich funkcji bez ograniczeń.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Przetwarzaj slajdy w partiach i zapewnij właściwe zarządzanie zasobami, szybko zamykając pliki.
+
+**Czym jest Aspose.Slides?**  
+Bogata w funkcje biblioteka umożliwiająca programistom programowe przetwarzanie plików PowerPoint.
+
+**Czy mogę eksportować wiele slajdów jednocześnie?**  
+Tak, powtórz `pres.slides` zadzwoń `save_slide_as_svg()` dla każdego slajdu.
+
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Obsługuje różnorodne formaty prezentacji, w tym PPTX, PDF, PNG, JPEG itp.
+
+**Czy muszę kupić licencję do użytku produkcyjnego?**  
+Tak, po zakończeniu oceny konieczny jest zakup licencji, aby móc korzystać ze wszystkich funkcji bez ograniczeń.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Przetwarzaj slajdy w partiach i zapewnij właściwe zarządzanie zasobami, szybko zamykając pliki.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides dla Pythona](https://releases.aspose.com/slides/python-net/)

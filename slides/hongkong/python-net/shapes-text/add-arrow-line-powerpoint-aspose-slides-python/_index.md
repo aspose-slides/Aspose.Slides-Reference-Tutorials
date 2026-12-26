@@ -147,16 +147,21 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_arrow_shaped_line_out.pptx", slides.
 準備好嘗試了嗎？在您的下一個專案中實施此解決方案並親眼見證其影響！
 
 ## 常見問題部分
-1. **如何更改線條顏色？**
-   - 調整 `shape.line_format.fill_format.solid_fill_color.color` 任何想要的 `drawing。Color`.
-2. **我可以在一張投影片上新增多條箭頭線嗎？**
-   - 是的，對需要添加的每一行重複該過程。
-3. **是否可以同時使用不同的箭頭樣式？**
-   - 絕對地！您可以在線上的兩端設定不同的樣式和長度。
-4. **如果我的簡報文件很大怎麼辦？**
-   - 考慮將複雜的簡報分成更小的文件或部分以獲得更好的效能。
-5. **如何解決 Aspose.Slides 安裝問題？**
-   - 確保您安裝了最新版本，檢查與您的 Python 版本的兼容性，並查閱官方文件以取得故障排除提示。
+
+**如何更改線條顏色？**  
+調整 `shape.line_format.fill_format.solid_fill_color.color` 任何想要的 `drawing。Color`.
+
+**我可以在一張投影片上新增多條箭頭線嗎？**  
+是的，對需要添加的每一行重複該過程。
+
+**是否可以同時使用不同的箭頭樣式？**  
+絕對地！您可以在線上的兩端設定不同的樣式和長度。
+
+**如果我的簡報文件很大怎麼辦？**  
+考慮將複雜的簡報分成更小的文件或部分以獲得更好的效能。
+
+**如何解決 Aspose.Slides 安裝問題？**  
+確保您安裝了最新版本，檢查與您的 Python 版本的兼容性，並查閱官方文件以取得故障排除提示。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

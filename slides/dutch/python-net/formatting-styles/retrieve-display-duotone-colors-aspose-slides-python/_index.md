@@ -125,16 +125,21 @@ Je hebt geleerd hoe je effectieve duotone kleuren kunt ophalen en weergeven met 
 - Overweeg het automatiseren van het maken van presentaties voor regelmatige rapporten of updates.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Slides?**
-   - Installeer via pip en verken de [documentatie](https://reference.aspose.com/slides/python-net/) voor een uitgebreide gids.
-2. **Kan ik duotone-effecten op alle soorten slides gebruiken?**
-   - Duotooneffecten zijn toepasbaar op dia's met achtergrondafbeeldingen die zijn ingesteld in het beeldopvulformaat.
-3. **Wat moet ik doen als mijn presentatie de kleuren niet correct weergeeft?**
-   - Zorg ervoor dat uw presentatiebestand correct is opgemaakt en de vereiste functies ondersteunt.
-4. **Hoe verleng ik de gratis proeflicentie?**
-   - Overweeg de aanschaf van een tijdelijke of volledige licentie voor uitgebreid gebruik.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor hulp en deskundig advies van de gemeenschap.
+
+**Hoe ga ik aan de slag met Aspose.Slides?**  
+Installeer via pip en verken de [documentatie](https://reference.aspose.com/slides/python-net/) voor een uitgebreide gids.
+
+**Kan ik duotone-effecten op alle soorten slides gebruiken?**  
+Duotooneffecten zijn toepasbaar op dia's met achtergrondafbeeldingen die zijn ingesteld in het beeldopvulformaat.
+
+**Wat moet ik doen als mijn presentatie de kleuren niet correct weergeeft?**  
+Zorg ervoor dat uw presentatiebestand correct is opgemaakt en de vereiste functies ondersteunt.
+
+**Hoe verleng ik de gratis proeflicentie?**  
+Overweeg de aanschaf van een tijdelijke of volledige licentie voor uitgebreid gebruik.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor hulp en deskundig advies van de gemeenschap.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

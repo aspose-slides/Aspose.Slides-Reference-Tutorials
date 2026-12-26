@@ -143,16 +143,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?** 
-   Átfogó könyvtár PowerPoint-bemutatók kezeléséhez és konvertálásához .NET-alkalmazásokban.
-2. **Kizárhatok bizonyos betűtípusokat a beágyazásból?**
-   Igen, a betűtípusok nevének megadásával a `fontNameExcludeList`.
-3. **Van-e korlátja annak, hogy egyszerre hány diákat konvertálhatok?**
-   Nincsenek inherens korlátok, de a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
-4. **Hogyan kezeljem a multimédiás tartalmú prezentációkat?**
-   Az Aspose.Slides támogatja a multimédia beágyazását; győződjön meg arról, hogy az erőforrásfájlok elérési útjai helyesen vannak beállítva.
-5. **Integrálható ez a módszer webes alkalmazásokkal?**
-   Természetesen! A HTML kimenetet közvetlenül webszerverek is kiszolgálhatják, vagy webalkalmazásokba integrálhatják.
+**Mi az Aspose.Slides .NET-hez?**  
+Átfogó könyvtár PowerPoint-bemutatók kezeléséhez és konvertálásához .NET-alkalmazásokban.
+
+**Kizárhatok bizonyos betűtípusokat a beágyazásból?**  
+Igen, a betűtípusok nevének megadásával a `fontNameExcludeList`.
+
+**Van-e korlátja annak, hogy egyszerre hány diákat konvertálhatok?**  
+Nincsenek inherens korlátok, de a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
+
+**Hogyan kezeljem a multimédiás tartalmú prezentációkat?**  
+Az Aspose.Slides támogatja a multimédia beágyazását; győződjön meg arról, hogy az erőforrásfájlok elérési útjai helyesen vannak beállítva.
+
+**Integrálható ez a módszer webes alkalmazásokkal?**  
+Természetesen! A HTML kimenetet közvetlenül webszerverek is kiszolgálhatják, vagy webalkalmazásokba integrálhatják.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

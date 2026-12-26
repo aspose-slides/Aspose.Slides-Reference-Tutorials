@@ -161,16 +161,20 @@ To deepen your expertise, consider exploring additional features of Aspose.Slide
 
 ## FAQ Section
 
-1. **Can I convert presentations from formats other than PPTX?**
-   - Yes, Aspose.Slides supports various formats like PPT and PDF for conversions.
-2. **What if my converted Markdown doesn't look right?**
-   - Check your export settings and ensure you’ve selected the correct `MarkdownExportType`.
-3. **How do I handle large presentations during conversion?**
-   - Consider splitting presentations or increasing JVM memory allocation.
-4. **Can this method be automated in a CI/CD pipeline?**
-   - Absolutely! Aspose.Slides can be integrated into build scripts for automation.
-5. **Is there support if I encounter issues?**
-   - Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
+**Can I convert presentations from formats other than PPTX?**  
+Yes, Aspose.Slides supports various formats like PPT and PDF for conversions.
+
+**What if my converted Markdown doesn't look right?**  
+Check your export settings and ensure you’ve selected the correct `MarkdownExportType`.
+
+**How do I handle large presentations during conversion?**  
+Consider splitting presentations or increasing JVM memory allocation.
+
+**Can this method be automated in a CI/CD pipeline?**  
+Absolutely! Aspose.Slides can be integrated into build scripts for automation.
+
+**Is there support if I encounter issues?**  
+Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for assistance.
 
 ## Resources
 - **Documentation:** Explore detailed API references at [Aspose.Slides Java Documentation](https://reference.aspose.com/slides/java/).

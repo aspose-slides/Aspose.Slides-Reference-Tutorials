@@ -155,16 +155,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Slides untuk 
 - Integrasikan Aspose.Slides ke dalam aplikasi Java yang ada untuk pembuatan laporan otomatis.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram dalam berbagai bahasa, termasuk Java.
-2. **Bisakah saya menggunakan Aspose.Slides dengan format file lain?**
-   - Ya, mendukung file PPTX, PPT, PDF, ODP, dan banyak lagi.
-3. **Apakah ada versi gratis Aspose.Slides?**
-   - Anda dapat memulai dengan lisensi sementara untuk evaluasi tanpa batasan fitur.
-4. **Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.Slides?**
-   - Periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk solusi dan tips dari pengalaman pengembang lainnya.
-5. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, ini dioptimalkan untuk kinerja; pertimbangkan praktik terbaik seperti menggunakan coba-dengan-sumber-daya untuk manajemen memori.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram dalam berbagai bahasa, termasuk Java.
+
+**Bisakah saya menggunakan Aspose.Slides dengan format file lain?**  
+Ya, mendukung file PPTX, PPT, PDF, ODP, dan banyak lagi.
+
+**Apakah ada versi gratis Aspose.Slides?**  
+Anda dapat memulai dengan lisensi sementara untuk evaluasi tanpa batasan fitur.
+
+**Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.Slides?**  
+Periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk solusi dan tips dari pengalaman pengembang lainnya.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, ini dioptimalkan untuk kinerja; pertimbangkan praktik terbaik seperti menggunakan coba-dengan-sumber-daya untuk manajemen memori.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

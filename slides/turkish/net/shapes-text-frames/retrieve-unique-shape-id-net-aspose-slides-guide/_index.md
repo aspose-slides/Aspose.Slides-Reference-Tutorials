@@ -144,16 +144,20 @@ Daha fazla keşif için Aspose.Slides'ın slayt klonlama, şekil biçimlendirme 
 
 ## SSS Bölümü
 
-1. **Ne anlama geliyor? `OfficeInteropShapeId` mülk temsil ediyor mu?**
-   - PowerPoint'in farklı sürümlerinde ve platformlarında kullanılabilen şekiller için benzersiz bir tanımlayıcı sağlar.
-2. **Bir slayttaki tüm şekillerin şekil kimliklerini alabilir miyim?**
-   - Evet, slayt koleksiyonundaki her şeklin ilgili kimliklerini almak için şekillerin üzerinde gezinin.
-3. **Aspose.Slides kullanarak şekil özelliklerini değiştirmek mümkün müdür?**
-   - Kesinlikle! Boyut, renk ve metin içeriği gibi çeşitli nitelikleri programatik olarak değiştirebilirsiniz.
-4. **Sunumlarla çalışırken istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek ve sorunsuz bir kullanıcı deneyimi sağlamak için try-catch bloklarını kullanın.
-5. **Bu yöntem PowerPoint'ten dönüştürülen PDF dosyalarında işe yarar mı?**
-   - Aspose.Slides öncelikli olarak PowerPoint formatlarını hedeflese de, PDF'lerle ilgili görevler için Aspose.PDF'yi inceleyebilirsiniz.
+**Ne anlama geliyor? `OfficeInteropShapeId` mülk temsil ediyor mu?**  
+PowerPoint'in farklı sürümlerinde ve platformlarında kullanılabilen şekiller için benzersiz bir tanımlayıcı sağlar.
+
+**Bir slayttaki tüm şekillerin şekil kimliklerini alabilir miyim?**  
+Evet, slayt koleksiyonundaki her şeklin ilgili kimliklerini almak için şekillerin üzerinde gezinin.
+
+**Aspose.Slides kullanarak şekil özelliklerini değiştirmek mümkün müdür?**  
+Kesinlikle! Boyut, renk ve metin içeriği gibi çeşitli nitelikleri programatik olarak değiştirebilirsiniz.
+
+**Sunumlarla çalışırken istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek ve sorunsuz bir kullanıcı deneyimi sağlamak için try-catch bloklarını kullanın.
+
+**Bu yöntem PowerPoint'ten dönüştürülen PDF dosyalarında işe yarar mı?**  
+Aspose.Slides öncelikli olarak PowerPoint formatlarını hedeflese de, PDF'lerle ilgili görevler için Aspose.PDF'yi inceleyebilirsiniz.
 
 ## Kaynaklar
 

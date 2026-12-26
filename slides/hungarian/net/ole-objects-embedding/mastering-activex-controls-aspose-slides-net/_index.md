@@ -192,5 +192,5 @@ Készen állsz, hogy a következő szintre emeld a képességeidet? Próbálj ki
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   Az Aspose.Slides for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és manipuláljanak PowerPoint-bemutatókat.
+**Mi az Aspose.Slides .NET-hez?**  
+Az Aspose.Slides for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és manipuláljanak PowerPoint-bemutatókat.

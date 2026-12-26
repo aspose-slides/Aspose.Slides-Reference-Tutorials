@@ -161,17 +161,20 @@ Próbáld ki ezeket a megoldásokat a következő projektedben, és tapasztald m
 
 ## GYIK szekció
 
-1. **Hogyan módosíthatom egy meglévő dia szövegnyelvét?**
-   - Használat `PortionFormat.LanguageId` a szövegnyelvek módosításához az alakzatokon belül.
-   
-2. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő erőforrás-gazdálkodási és optimalizálási technikákkal.
-3. **Milyen fájlformátumokat támogat az Aspose.Slides for .NET?**
-   - Számos formátumot támogat, beleértve a PPTX, PDF és SVG fájlokat.
-4. **Hogyan oldhatom meg a nem megfelelően megjelenő szöveggel kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy az alakzat `TextFrame` megfelelően van beállítva, és a betűtípusok elérhetők.
-5. **Lehetséges az Aspose.Slides integrálása más rendszerekkel?**
-   - Igen, a .NET ökoszisztémákkal kompatibilis API-kon és könyvtárakon keresztül.
+**Hogyan módosíthatom egy meglévő dia szövegnyelvét?**  
+Használat `PortionFormat.LanguageId` a szövegnyelvek módosításához az alakzatokon belül.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő erőforrás-gazdálkodási és optimalizálási technikákkal.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides for .NET?**  
+Számos formátumot támogat, beleértve a PPTX, PDF és SVG fájlokat.
+
+**Hogyan oldhatom meg a nem megfelelően megjelenő szöveggel kapcsolatos problémákat?**  
+Győződjön meg arról, hogy az alakzat `TextFrame` megfelelően van beállítva, és a betűtípusok elérhetők.
+
+**Lehetséges az Aspose.Slides integrálása más rendszerekkel?**  
+Igen, a .NET ökoszisztémákkal kompatibilis API-kon és könyvtárakon keresztül.
 
 ## Erőforrás
 

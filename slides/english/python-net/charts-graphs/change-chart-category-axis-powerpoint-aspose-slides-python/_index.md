@@ -143,16 +143,20 @@ Try implementing these changes on your next PowerPoint project and see the diffe
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use pip: `pip install aspose.slides`.
-2. **Can I change other types of axes in my charts?**
-   - Yes, explore vertical axes or secondary axes using similar methods.
-3. **What if the chart isn’t on the first slide?**
-   - Adjust your code to access the correct slide index.
-4. **How do I handle presentations with multiple charts?**
-   - Loop through shapes and identify charts by type before modifying them.
-5. **Are there limitations in using a free trial license?**
-   - Free trials may have usage limits, but they offer full feature testing.
+**How do I install Aspose.Slides for Python?**  
+Use pip: `pip install aspose.slides`.
+
+**Can I change other types of axes in my charts?**  
+Yes, explore vertical axes or secondary axes using similar methods.
+
+**What if the chart isn’t on the first slide?**  
+Adjust your code to access the correct slide index.
+
+**How do I handle presentations with multiple charts?**  
+Loop through shapes and identify charts by type before modifying them.
+
+**Are there limitations in using a free trial license?**  
+Free trials may have usage limits, but they offer full feature testing.
 
 ## Resources
 - **Documentation:** [Aspose.Slides for Python Documentation](https://reference.aspose.com/slides/python-net/)

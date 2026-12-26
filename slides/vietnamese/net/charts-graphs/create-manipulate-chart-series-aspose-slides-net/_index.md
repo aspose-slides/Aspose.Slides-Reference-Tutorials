@@ -129,16 +129,21 @@ Chúng tôi đã khám phá cách thêm và thao tác chuỗi biểu đồ bằn
 Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm cao mới chưa? Hãy thử triển khai giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí để khám phá các tính năng của nó.
-2. **Aspose.Slides hỗ trợ những loại biểu đồ nào?**
-   - Nó hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ cột, biểu đồ đường, biểu đồ tròn và nhiều loại khác.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**
-   - Tối ưu hóa bằng cách xử lý dữ liệu theo từng đợt và đảm bảo quản lý bộ nhớ hiệu quả.
-4. **Có hỗ trợ giá trị âm trong biểu đồ không?**
-   - Có, bạn có thể bao gồm các giá trị âm khi thêm điểm dữ liệu vào chuỗi.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và khám phá thêm các hướng dẫn và ví dụ.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Aspose.Slides hỗ trợ những loại biểu đồ nào?**  
+Nó hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ cột, biểu đồ đường, biểu đồ tròn và nhiều loại khác.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong biểu đồ?**  
+Tối ưu hóa bằng cách xử lý dữ liệu theo từng đợt và đảm bảo quản lý bộ nhớ hiệu quả.
+
+**Có hỗ trợ giá trị âm trong biểu đồ không?**  
+Có, bạn có thể bao gồm các giá trị âm khi thêm điểm dữ liệu vào chuỗi.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và khám phá thêm các hướng dẫn và ví dụ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Slides Aspose](https://reference.aspose.com/slides/net/)

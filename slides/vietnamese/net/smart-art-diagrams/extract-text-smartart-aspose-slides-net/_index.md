@@ -132,16 +132,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách trích xuất văn 
 Để nâng cao hơn nữa ứng dụng của bạn, hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Slides, chẳng hạn như sửa đổi bố cục trang chiếu hoặc chuyển đổi bản trình bày sang các định dạng khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong các ứng dụng .NET.
-2. **Làm thế nào để tôi có thể dùng thử Aspose.Slides miễn phí?**
-   - Truy cập trang web Aspose và tải xuống gói dùng thử để bắt đầu sử dụng ngay lập tức.
-3. **Tôi có thể trích xuất văn bản từ các hình dạng không phải SmartArt không?**
-   - Có, nhưng bạn sẽ cần sử dụng các phương pháp khác nhau cho những hình dạng đó.
-4. **Một số lỗi thường gặp khi trích xuất văn bản từ các nút SmartArt là gì?**
-   - Các vấn đề thường gặp bao gồm ngoại lệ tham chiếu null và đường dẫn tệp không chính xác.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**
-   - Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và quản lý bộ nhớ hiệu quả trong .NET.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong các ứng dụng .NET.
+
+**Làm thế nào để tôi có thể dùng thử Aspose.Slides miễn phí?**  
+Truy cập trang web Aspose và tải xuống gói dùng thử để bắt đầu sử dụng ngay lập tức.
+
+**Tôi có thể trích xuất văn bản từ các hình dạng không phải SmartArt không?**  
+Có, nhưng bạn sẽ cần sử dụng các phương pháp khác nhau cho những hình dạng đó.
+
+**Một số lỗi thường gặp khi trích xuất văn bản từ các nút SmartArt là gì?**  
+Các vấn đề thường gặp bao gồm ngoại lệ tham chiếu null và đường dẫn tệp không chính xác.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**  
+Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và quản lý bộ nhớ hiệu quả trong .NET.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/)

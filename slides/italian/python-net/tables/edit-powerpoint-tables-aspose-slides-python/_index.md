@@ -140,16 +140,20 @@ Ora hai imparato come rimuovere righe e colonne specifiche dalle tabelle in Powe
 
 ## Sezione FAQ
 
-1. **Qual è la durata predefinita della licenza per Aspose.Slides?**
-   - Una licenza temporanea può essere utilizzata senza limitazioni per 30 giorni.
-2. **Posso usare Aspose.Slides su più macchine?**
-   - Sì, a patto di disporre di una chiave di licenza valida che supporti il tuo caso d'uso.
-3. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Elabora le diapositive in batch e gestisci la memoria chiudendo gli oggetti al termine dell'operazione.
-4. **Aspose.Slides è compatibile con tutte le versioni di PowerPoint?**
-   - Supporta la maggior parte delle versioni più recenti, ma per i dettagli sulla compatibilità consultare la documentazione.
-5. **Cosa devo fare se una riga o una colonna non viene rimossa come previsto?**
-   - Prima di tentare di apportare modifiche, verificare gli indici e assicurarsi che la tabella sia presente nella diapositiva.
+**Qual è la durata predefinita della licenza per Aspose.Slides?**  
+Una licenza temporanea può essere utilizzata senza limitazioni per 30 giorni.
+
+**Posso usare Aspose.Slides su più macchine?**  
+Sì, a patto di disporre di una chiave di licenza valida che supporti il tuo caso d'uso.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Elabora le diapositive in batch e gestisci la memoria chiudendo gli oggetti al termine dell'operazione.
+
+**Aspose.Slides è compatibile con tutte le versioni di PowerPoint?**  
+Supporta la maggior parte delle versioni più recenti, ma per i dettagli sulla compatibilità consultare la documentazione.
+
+**Cosa devo fare se una riga o una colonna non viene rimossa come previsto?**  
+Prima di tentare di apportare modifiche, verificare gli indici e assicurarsi che la tabella sia presente nella diapositiva.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -137,16 +137,20 @@ Testa att implementera den här lösningen och se hur den förändrar din proces
 
 ## FAQ-sektion
 
-1. **Vilka systemkrav finns det för att använda Aspose.Slides?**
-   - Kompatibel med .NET Framework 4.0 och senare.
-2. **Hur hanterar jag stora bildfiler i min presentation?**
-   - Överväg att ändra storlek på bilder innan du laddar dem för att optimera prestandan.
-3. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att testa dess funktioner.
-4. **Vilka filformat stöder Aspose.Slides för bildinläsning?**
-   - Stöder olika format som JPEG, PNG, BMP och mer.
-5. **Hur felsöker jag fel när jag sparar presentationer?**
-   - Se till att alla sökvägar är giltiga och att behörigheterna är korrekt inställda på katalogerna.
+**Vilka systemkrav finns det för att använda Aspose.Slides?**  
+Kompatibel med .NET Framework 4.0 och senare.
+
+**Hur hanterar jag stora bildfiler i min presentation?**  
+Överväg att ändra storlek på bilder innan du laddar dem för att optimera prestandan.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att testa dess funktioner.
+
+**Vilka filformat stöder Aspose.Slides för bildinläsning?**  
+Stöder olika format som JPEG, PNG, BMP och mer.
+
+**Hur felsöker jag fel när jag sparar presentationer?**  
+Se till att alla sökvägar är giltiga och att behörigheterna är korrekt inställda på katalogerna.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -172,20 +172,20 @@ Bạn đã học cách cập nhật hiệu quả các thuộc tính PowerPoint b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời để thử nghiệm mở rộng.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời để thử nghiệm mở rộng.
 
-2. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng trình bày khác nhau bao gồm PPTX, ODP, v.v.
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng trình bày khác nhau bao gồm PPTX, ODP, v.v.
 
-3. **Tôi phải xử lý lỗi cấp phép trong mã của mình như thế nào?**
-   - Đảm bảo tệp giấy phép của bạn được tham chiếu và khởi tạo đúng cách trước khi sử dụng bất kỳ tính năng nào của thư viện.
+**Tôi phải xử lý lỗi cấp phép trong mã của mình như thế nào?**  
+Đảm bảo tệp giấy phép của bạn được tham chiếu và khởi tạo đúng cách trước khi sử dụng bất kỳ tính năng nào của thư viện.
 
-4. **Tôi có thể sử dụng Aspose.Slides với các ứng dụng .NET khác không?**
-   - Có, nó tương thích với nhiều môi trường .NET khác nhau như .NET Core và .NET 5/6.
+**Tôi có thể sử dụng Aspose.Slides với các ứng dụng .NET khác không?**  
+Có, nó tương thích với nhiều môi trường .NET khác nhau như .NET Core và .NET 5/6.
 
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Slides ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Slides ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

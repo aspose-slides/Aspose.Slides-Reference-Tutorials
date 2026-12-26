@@ -125,20 +125,20 @@ Készen állsz kipróbálni? Merülj el az alábbi forrásokban, és kezdd el me
 
 ## GYIK szekció
 
-1. **Bármilyen betűtípust használhatok konvertáláshoz?**
-   Igen, feltéve, hogy a betűtípus telepítve van a rendszeren, vagy elérhető az alkalmazáskörnyezetben.
+**Bármilyen betűtípust használhatok konvertáláshoz?**  
+Igen, feltéve, hogy a betűtípus telepítve van a rendszeren, vagy elérhető az alkalmazáskörnyezetben.
 
-2. **Mi van, ha a konvertált HTML-kódom nem jelenik meg helyesen?**
-   Győződjön meg arról, hogy minden betűtípus megfelelően be van ágyazva, és az erőforrásokhoz vezető elérési utak helyesek.
+**Mi van, ha a konvertált HTML-kódom nem jelenik meg helyesen?**  
+Győződjön meg arról, hogy minden betűtípus megfelelően be van ágyazva, és az erőforrásokhoz vezető elérési utak helyesek.
 
-3. **Hogyan kezeljem a nagyméretű prezentációkat a konvertálás során?**
-   Fontold meg a nagy fájlok kisebb részekre bontását a könnyebb konverzió érdekében.
+**Hogyan kezeljem a nagyméretű prezentációkat a konvertálás során?**  
+Fontold meg a nagy fájlok kisebb részekre bontását a könnyebb konverzió érdekében.
 
-4. **Lehetséges automatizálni ezt a folyamatot?**
-   Természetesen! A konverziós folyamatot szkriptelheted a .NET automatizálási képességeivel.
+**Lehetséges automatizálni ezt a folyamatot?**  
+Természetesen! A konverziós folyamatot szkriptelheted a .NET automatizálási képességeivel.
 
-5. **Dinamikusan módosíthatom a betűtípusokat a tartalom alapján?**
-   Igen, de további logikát kell implementálni a betűtípus-módosítások programozott kezeléséhez.
+**Dinamikusan módosíthatom a betűtípusokat a tartalom alapján?**  
+Igen, de további logikát kell implementálni a betűtípus-módosítások programozott kezeléséhez.
 
 ## Erőforrás
 

@@ -144,16 +144,20 @@ Cselekedjen még ma, és alkalmazza ezeket a megoldásokat projektjeiben!
 
 ## GYIK szekció
 
-1. **Mi a legjobb képformátum a kiváló minőségű képek mentéséhez?**
-   - A JPEG formátumot fényképekhez és összetett képekhez ajánljuk a minőség és a fájlméret egyensúlya miatt.
-2. **Több képet is lehet egyszerre módosítani ezzel a módszerrel?**
-   - Igen, végigmehetsz a prezentáció összes képén, és hasonló módosításokat alkalmazhatsz.
-3. **Mi van, ha a képem nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy az Aspose.Slides támogatja a képformátumot.
-4. **Van-e korlátja annak, hogy hány képet tudok egyszerre feldolgozni?**
-   - Bár nincsenek szigorú korlátok, nagy számok egy menetben történő feldolgozása több memóriakezelési stratégiát igényelhet.
-5. **Hogyan szerezhetek ideiglenes licencet a teljes funkciókhoz?**
-   - Látogasson el az Aspose weboldalára, és kövesse az utasításokat egy ideiglenes licenc igényléséhez.
+**Mi a legjobb képformátum a kiváló minőségű képek mentéséhez?**  
+A JPEG formátumot fényképekhez és összetett képekhez ajánljuk a minőség és a fájlméret egyensúlya miatt.
+
+**Több képet is lehet egyszerre módosítani ezzel a módszerrel?**  
+Igen, végigmehetsz a prezentáció összes képén, és hasonló módosításokat alkalmazhatsz.
+
+**Mi van, ha a képem nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy az Aspose.Slides támogatja a képformátumot.
+
+**Van-e korlátja annak, hogy hány képet tudok egyszerre feldolgozni?**  
+Bár nincsenek szigorú korlátok, nagy számok egy menetben történő feldolgozása több memóriakezelési stratégiát igényelhet.
+
+**Hogyan szerezhetek ideiglenes licencet a teljes funkciókhoz?**  
+Látogasson el az Aspose weboldalára, és kövesse az utasításokat egy ideiglenes licenc igényléséhez.
 
 ## Erőforrás
 

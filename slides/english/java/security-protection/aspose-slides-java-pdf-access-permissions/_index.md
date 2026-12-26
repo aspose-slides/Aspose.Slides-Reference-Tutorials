@@ -145,16 +145,20 @@ To continue exploring, consider experimenting with different settings or integra
 
 ## FAQ Section
 
-1. **How do I set multiple permissions on a PDF?**
-   - Combine permissions using the bitwise OR operator, as shown in the tutorial.
-2. **Can I change the password after setting it?**
-   - Yes, you can reconfigure `PdfOptions` and save again with a new password.
-3. **What happens if I don't dispose of the Presentation object?**
-   - It may lead to memory leaks; always use a try-finally block for resource cleanup.
-4. **Is Aspose.Slides compatible with all Java versions?**
-   - It's recommended to use Java 8 or newer, but ensure compatibility by checking official documentation.
-5. **Where can I find more examples of using Aspose.Slides?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and code samples.
+**How do I set multiple permissions on a PDF?**  
+Combine permissions using the bitwise OR operator, as shown in the tutorial.
+
+**Can I change the password after setting it?**  
+Yes, you can reconfigure `PdfOptions` and save again with a new password.
+
+**What happens if I don't dispose of the Presentation object?**  
+It may lead to memory leaks; always use a try-finally block for resource cleanup.
+
+**Is Aspose.Slides compatible with all Java versions?**  
+It's recommended to use Java 8 or newer, but ensure compatibility by checking official documentation.
+
+**Where can I find more examples of using Aspose.Slides?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and code samples.
 
 ## Resources
 

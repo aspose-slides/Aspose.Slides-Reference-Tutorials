@@ -150,16 +150,20 @@ Vous maîtrisez désormais la conversion de fichiers PowerPoint en PDF avec des 
 
 ## Section FAQ
 
-1. **Puis-je ajuster les niveaux de conformité PDF ?**
-   - Oui, utilisez `pdf_options.compliance` pour définir différentes normes PDF comme PDF/A-1b ou PDF 1.7.
-2. **Est-il possible de convertir plusieurs fichiers PPTX à la fois ?**
-   - Alors qu'Aspose.Slides traite un fichier à la fois, vous pouvez parcourir les répertoires et appliquer ce code pour le traitement par lots.
-3. **Comment gérer de grandes présentations sans problèmes de mémoire ?**
-   - Traitez les diapositives en lots plus petits ou optimisez les résolutions d'image avant la conversion.
-4. **Que faire si ma sortie PDF manque de qualité dans le rendu du texte ?**
-   - Assurer la `text_compression` est défini sur FLATE et vérifiez les paramètres d'intégration des polices.
-5. **Aspose.Slides peut-il gérer les fichiers PPTX cryptés ?**
-   - Oui, chargez les présentations cryptées en fournissant un mot de passe lors de l'initialisation.
+**Puis-je ajuster les niveaux de conformité PDF ?**  
+Oui, utilisez `pdf_options.compliance` pour définir différentes normes PDF comme PDF/A-1b ou PDF 1.7.
+
+**Est-il possible de convertir plusieurs fichiers PPTX à la fois ?**  
+Alors qu'Aspose.Slides traite un fichier à la fois, vous pouvez parcourir les répertoires et appliquer ce code pour le traitement par lots.
+
+**Comment gérer de grandes présentations sans problèmes de mémoire ?**  
+Traitez les diapositives en lots plus petits ou optimisez les résolutions d'image avant la conversion.
+
+**Que faire si ma sortie PDF manque de qualité dans le rendu du texte ?**  
+Assurer la `text_compression` est défini sur FLATE et vérifiez les paramètres d'intégration des polices.
+
+**Aspose.Slides peut-il gérer les fichiers PPTX cryptés ?**  
+Oui, chargez les présentations cryptées en fournissant un mot de passe lors de l'initialisation.
 
 ## Ressources
 

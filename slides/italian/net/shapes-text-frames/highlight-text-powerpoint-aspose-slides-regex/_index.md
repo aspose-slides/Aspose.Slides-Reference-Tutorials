@@ -132,20 +132,20 @@ Pronti ad approfondire? Esplorate le funzionalità aggiuntive di Aspose.Slides o
 
 ## Sezione FAQ
 
-1. **Che cosa è un'espressione regolare (regex)?**
-   - Un'espressione regolare è una sequenza di caratteri che definisce un modello di ricerca, ampiamente utilizzato per la ricerca e la manipolazione di stringhe.
+**Che cosa è un'espressione regolare (regex)?**  
+Un'espressione regolare è una sequenza di caratteri che definisce un modello di ricerca, ampiamente utilizzato per la ricerca e la manipolazione di stringhe.
 
-2. **Posso evidenziare il testo in base a criteri diversi?**
-   - Sì, modifica il modello regex in base alle tue specifiche esigenze di evidenziazione.
+**Posso evidenziare il testo in base a criteri diversi?**  
+Sì, modifica il modello regex in base alle tue specifiche esigenze di evidenziazione.
 
-3. **Come gestisco gli errori durante l'implementazione?**
-   - Controllare attentamente i messaggi di errore: spesso indicano cosa è andato storto (ad esempio, un tipo di forma non valido o un'espressione regolare errata).
+**Come gestisco gli errori durante l'implementazione?**  
+Controllare attentamente i messaggi di errore: spesso indicano cosa è andato storto (ad esempio, un tipo di forma non valido o un'espressione regolare errata).
 
-4. **Aspose.Slides .NET è compatibile con tutte le versioni di PowerPoint?**
-   - Supporta un'ampia gamma di formati PowerPoint, ma è sempre consigliabile controllare i dettagli di compatibilità più recenti.
+**Aspose.Slides .NET è compatibile con tutte le versioni di PowerPoint?**  
+Supporta un'ampia gamma di formati PowerPoint, ma è sempre consigliabile controllare i dettagli di compatibilità più recenti.
 
-5. **Posso applicare più motivi di evidenziazione in una sola volta?**
-   - Sì, ripeti diversi schemi e applicali in sequenza per raggiungere questo obiettivo.
+**Posso applicare più motivi di evidenziazione in una sola volta?**  
+Sì, ripeti diversi schemi e applicali in sequenza per raggiungere questo obiettivo.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

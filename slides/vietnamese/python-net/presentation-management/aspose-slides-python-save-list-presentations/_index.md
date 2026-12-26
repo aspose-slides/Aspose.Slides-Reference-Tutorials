@@ -123,16 +123,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách lưu bản trình b
 **Các bước tiếp theo:** Hãy thử triển khai một ứng dụng đầy đủ tính năng tự động hóa toàn bộ quy trình thuyết trình của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình ở nhiều định dạng khác nhau bằng Python.
-2. **Làm thế nào để thiết lập Aspose.Slides trên máy của tôi?**
-   - Cài đặt qua pip và làm theo các bước cấp phép được nêu chi tiết ở trên.
-3. **Tôi có thể lưu bài thuyết trình sang các định dạng khác nhau không?**
-   - Vâng, khám phá `slides.export.SaveFormat` để biết các tùy chọn được hỗ trợ.
-4. **Nếu thư mục của tôi không tồn tại khi liệt kê các tập tin thì sao?**
-   - Xử lý ngoại lệ bằng cách sử dụng khối try-except để quản lý lỗi một cách hợp lý.
-5. **Việc thường xuyên lưu các bài thuyết trình lớn có ảnh hưởng gì đến hiệu suất không?**
-   - Hãy cân nhắc việc tối ưu hóa hoạt động của tệp và quản lý tài nguyên hiệu quả để giảm thiểu tác động.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình ở nhiều định dạng khác nhau bằng Python.
+
+**Làm thế nào để thiết lập Aspose.Slides trên máy của tôi?**  
+Cài đặt qua pip và làm theo các bước cấp phép được nêu chi tiết ở trên.
+
+**Tôi có thể lưu bài thuyết trình sang các định dạng khác nhau không?**  
+Vâng, khám phá `slides.export.SaveFormat` để biết các tùy chọn được hỗ trợ.
+
+**Nếu thư mục của tôi không tồn tại khi liệt kê các tập tin thì sao?**  
+Xử lý ngoại lệ bằng cách sử dụng khối try-except để quản lý lỗi một cách hợp lý.
+
+**Việc thường xuyên lưu các bài thuyết trình lớn có ảnh hưởng gì đến hiệu suất không?**  
+Hãy cân nhắc việc tối ưu hóa hoạt động của tệp và quản lý tài nguyên hiệu quả để giảm thiểu tác động.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

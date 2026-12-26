@@ -119,16 +119,21 @@ Utforska vidare genom att experimentera med andra funktioner som erbjuds av Aspo
 Redo att tillämpa det du lärt dig? Börja implementera dessa tekniker i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur lägger jag till ett nytt typsnitt?**
-   - Använda `FontData` för att ange den nya teckensnittsfamiljen och tillämpa den på delar som visas ovan.
-2. **Kan jag ändra textfärg för flera delar samtidigt?**
-   - Ja, loopa igenom delar av ett stycke eller en bild för att tillämpa ändringarna gemensamt.
-3. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att din filsökväg är korrekt och att du har skrivbehörighet.
-4. **Hur hanterar jag problem med tillgänglighet av teckensnitt?**
-   - Kontrollera att teckensnitten är installerade på ditt system; använd annars reservalternativ i Aspose.Slides.
-5. **Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**
-   - Även om direkta förhandsvisningar inte är tillgängliga kan du öppna presentationer manuellt i PowerPoint efter att du har gjort programmatiska ändringar för att verifiera dem.
+
+**Hur lägger jag till ett nytt typsnitt?**  
+Använda `FontData` för att ange den nya teckensnittsfamiljen och tillämpa den på delar som visas ovan.
+
+**Kan jag ändra textfärg för flera delar samtidigt?**  
+Ja, loopa igenom delar av ett stycke eller en bild för att tillämpa ändringarna gemensamt.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att din filsökväg är korrekt och att du har skrivbehörighet.
+
+**Hur hanterar jag problem med tillgänglighet av teckensnitt?**  
+Kontrollera att teckensnitten är installerade på ditt system; använd annars reservalternativ i Aspose.Slides.
+
+**Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**  
+Även om direkta förhandsvisningar inte är tillgängliga kan du öppna presentationer manuellt i PowerPoint efter att du har gjort programmatiska ändringar för att verifiera dem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

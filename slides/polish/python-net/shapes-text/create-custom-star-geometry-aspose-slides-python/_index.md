@@ -173,20 +173,20 @@ Aby lepiej poznać możliwości Aspose.Slides, rozważ zagłębienie się w bard
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na pełną funkcjonalność Aspose.Slides?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o bezpłatną licencję tymczasową.
+**Jak uzyskać tymczasową licencję na pełną funkcjonalność Aspose.Slides?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o bezpłatną licencję tymczasową.
 
-2. **Czy mogę używać innych kształtów geometrycznych w Aspose.Slides?**
-   - Tak, można obliczyć ścieżki dla dowolnego niestandardowego kształtu i zintegrować je w podobny sposób.
+**Czy mogę używać innych kształtów geometrycznych w Aspose.Slides?**  
+Tak, można obliczyć ścieżki dla dowolnego niestandardowego kształtu i zintegrować je w podobny sposób.
 
-3. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**
-   - Sprawdź uprawnienia pliku i upewnij się, że ścieżka do katalogu wyjściowego jest prawidłowa.
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Sprawdź uprawnienia pliku i upewnij się, że ścieżka do katalogu wyjściowego jest prawidłowa.
 
-4. **Czy Python to jedyny język obsługiwany przez Aspose.Slides?**
-   - Nie, obsługuje różne języki, w tym C#, Java i inne.
+**Czy Python to jedyny język obsługiwany przez Aspose.Slides?**  
+Nie, obsługuje różne języki, w tym C#, Java i inne.
 
-5. **Gdzie mogę znaleźć więcej materiałów lub zadać pytania na temat Aspose.Slides?**
-   - Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe przewodniki i [forum wsparcia](https://forum.aspose.com/c/slides/11) celu uzyskania pomocy społecznej.
+**Gdzie mogę znaleźć więcej materiałów lub zadać pytania na temat Aspose.Slides?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe przewodniki i [forum wsparcia](https://forum.aspose.com/c/slides/11) celu uzyskania pomocy społecznej.
 
 ## Zasoby
 

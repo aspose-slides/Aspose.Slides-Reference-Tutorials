@@ -154,16 +154,21 @@ Gotowy do startu? Wdróż te zmiany w swoim kolejnym projekcie prezentacji!
 ## Sekcja FAQ
 
 ### Często zadawane pytania:
-1. **Czym jest właściwość „keep_text_flat”?**
-   - Określa, czy formatowanie tekstu ma być zachowane czy spłaszczone w celu łatwiejszego wyświetlania.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
-3. **Czy mogę używać tej funkcji podczas przetwarzania wsadowego slajdów?**
-   - Tak, możesz automatyzować modyfikacje w wielu prezentacjach, wykorzystując strukturę pętli.
-4. **Jakie są opcje licencjonowania Aspose.Slides?**
-   - Dostępne opcje to bezpłatne wersje próbne, licencje tymczasowe i pełne licencje komercyjne.
-5. **Jak rozwiązywać problemy występujące podczas modyfikowania ramek tekstowych?**
-   - Sprawdź ścieżki plików, upewnij się, że obiekty zostały poprawnie zainicjowane i zweryfikuj obecność kształtów na slajdach.
+
+**Czym jest właściwość „keep_text_flat”?**  
+Określa, czy formatowanie tekstu ma być zachowane czy spłaszczone w celu łatwiejszego wyświetlania.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+
+**Czy mogę używać tej funkcji podczas przetwarzania wsadowego slajdów?**  
+Tak, możesz automatyzować modyfikacje w wielu prezentacjach, wykorzystując strukturę pętli.
+
+**Jakie są opcje licencjonowania Aspose.Slides?**  
+Dostępne opcje to bezpłatne wersje próbne, licencje tymczasowe i pełne licencje komercyjne.
+
+**Jak rozwiązywać problemy występujące podczas modyfikowania ramek tekstowych?**  
+Sprawdź ścieżki plików, upewnij się, że obiekty zostały poprawnie zainicjowane i zweryfikuj obecność kształtów na slajdach.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

@@ -177,20 +177,20 @@ W tym przewodniku przyjrzeliśmy się tworzeniu niestandardowych układów slajd
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
 
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na rozszerzone funkcje.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, z ograniczeniami. Rozważ uzyskanie tymczasowej lub pełnej licencji na rozszerzone funkcje.
 
-3. **Jakie typy symboli zastępczych mogę dodać?**
-   - Dostępne są symbole zastępcze treści, tekstu (pionowego), wykresów i tabel.
+**Jakie typy symboli zastępczych mogę dodać?**  
+Dostępne są symbole zastępcze treści, tekstu (pionowego), wykresów i tabel.
 
-4. **Jak zapisać prezentację w różnych formatach?**
-   - Używać `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` aby określić format.
+**Jak zapisać prezentację w różnych formatach?**  
+Używać `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` aby określić format.
 
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Slides dla języka Python?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Slides dla języka Python?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -137,16 +137,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint sunuml
 Sonraki adımlar arasında Aspose.Slides tarafından sunulan animasyonlar ekleme veya slayt geçişlerini düzenleme gibi diğer özellikleri keşfetmek yer alır. Avantajlarını ilk elden deneyimlemek için bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?** 
-   PowerPoint dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
-3. **Birden fazla slaydın renk stilini nasıl değiştiririm?**
-   Her slaytta dolaşın ve değişiklikleri bu eğitimde gösterildiği gibi uygulayın.
-4. **Ya SmartArt şeklim yoksa? `COLORED_FILL_ACCENT1` ayarlamak?**
-   Komut dosyası herhangi bir değişiklik yapmadan önce geçerli renk stilini kontrol eder.
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Python için Aspose.Slides nedir?**  
+PowerPoint dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphanedir.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
+
+**Birden fazla slaydın renk stilini nasıl değiştiririm?**  
+Her slaytta dolaşın ve değişiklikleri bu eğitimde gösterildiği gibi uygulayın.
+
+**Ya SmartArt şeklim yoksa? `COLORED_FILL_ACCENT1` ayarlamak?**  
+Komut dosyası herhangi bir değişiklik yapmadan önce geçerli renk stilini kontrol eder.
+
+**Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı bilgileri şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

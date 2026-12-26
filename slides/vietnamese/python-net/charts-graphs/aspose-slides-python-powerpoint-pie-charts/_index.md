@@ -195,12 +195,14 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ cho phép tạo và xử lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép dùng thử hoặc đánh giá khả năng của nó trước khi mua.
-3. **Tôi có thể tạo những loại biểu đồ nào khác?**
-   - Ngoài biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, biểu đồ đường, biểu đồ phân tán và nhiều biểu đồ khác bằng Aspose.Slides.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ cho phép tạo và xử lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng giấy phép dùng thử hoặc đánh giá khả năng của nó trước khi mua.
+
+**Tôi có thể tạo những loại biểu đồ nào khác?**  
+Ngoài biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, biểu đồ đường, biểu đồ phân tán và nhiều biểu đồ khác bằng Aspose.Slides.
 
 ## Khuyến nghị từ khóa
 - "Aspose.Slides cho Python"

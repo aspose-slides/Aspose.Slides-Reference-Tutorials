@@ -151,16 +151,20 @@ Pronti a provarlo? Seguite la nostra guida passo passo per iniziare a gestire le
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
-2. **Come posso iniziare a modificare le proprietà in una presentazione?**
-   - Installa la libreria tramite pip e segui la guida all'implementazione per accedere e modificare le proprietà personalizzate.
-3. **Posso aggiornare più proprietà contemporaneamente?**
-   - Sì, esegui un'iterazione su ogni proprietà utilizzando un ciclo, come dimostrato nei nostri frammenti di codice.
-4. **Quali sono alcuni problemi comuni quando si accede alle proprietà personalizzate?**
-   - Assicurati che il file di presentazione non sia danneggiato e che stai accedendo a indici validi all'interno della raccolta delle proprietà.
-5. **L'utilizzo di Aspose.Slides per Python ha dei costi?**
-   - Sebbene sia disponibile una prova gratuita, per continuare a utilizzare il servizio potrebbe essere necessario acquistare una licenza.
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
+
+**Come posso iniziare a modificare le proprietà in una presentazione?**  
+Installa la libreria tramite pip e segui la guida all'implementazione per accedere e modificare le proprietà personalizzate.
+
+**Posso aggiornare più proprietà contemporaneamente?**  
+Sì, esegui un'iterazione su ogni proprietà utilizzando un ciclo, come dimostrato nei nostri frammenti di codice.
+
+**Quali sono alcuni problemi comuni quando si accede alle proprietà personalizzate?**  
+Assicurati che il file di presentazione non sia danneggiato e che stai accedendo a indici validi all'interno della raccolta delle proprietà.
+
+**L'utilizzo di Aspose.Slides per Python ha dei costi?**  
+Sebbene sia disponibile una prova gratuita, per continuare a utilizzare il servizio potrebbe essere necessario acquistare una licenza.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

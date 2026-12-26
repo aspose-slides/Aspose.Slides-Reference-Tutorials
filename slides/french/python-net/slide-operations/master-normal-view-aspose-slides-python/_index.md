@@ -97,16 +97,22 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte de ces conseils :
 Vous devriez maintenant maîtriser l'optimisation de l'état d'affichage normal des présentations avec Aspose.Slides pour Python. Ces compétences améliorent l'esthétique et la convivialité des présentations dans divers scénarios.
 Pour les prochaines étapes, envisagez d'expérimenter d'autres fonctionnalités d'Aspose.Slides ou d'intégrer ces configurations à votre flux de travail existant. Essayez cette solution pour constater son impact !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer les fichiers PowerPoint en Python.
-2. **Comment installer Aspose.Slides ?**
-   - Utiliser pip : `pip install aspose.slides`.
-3. **Puis-je utiliser un essai gratuit ?**
-   - Oui, commencez par un essai gratuit pour explorer toutes les fonctionnalités.
-4. **Que signifie l'état RESTAURÉ pour les barres horizontales ?**
-   - Il affiche plusieurs diapositives côte à côte dans la vue par défaut.
-5. **Comment les icônes de contour aident-elles dans les présentations ?**
-   - Ils fournissent un aperçu de la structure des diapositives, facilitant ainsi la navigation.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer les fichiers PowerPoint en Python.
+
+**Comment installer Aspose.Slides ?**  
+Utiliser pip : `pip install aspose.slides`.
+
+**Puis-je utiliser un essai gratuit ?**  
+Oui, commencez par un essai gratuit pour explorer toutes les fonctionnalités.
+
+**Que signifie l'état RESTAURÉ pour les barres horizontales ?**  
+Il affiche plusieurs diapositives côte à côte dans la vue par défaut.
+
+**Comment les icônes de contour aident-elles dans les présentations ?**  
+Ils fournissent un aperçu de la structure des diapositives, facilitant ainsi la navigation.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -163,16 +163,20 @@ Pour explorer davantage les capacités d'Aspose.Slides, pensez à vous plonger d
 
 ## Section FAQ
 
-1. **Comment commencer à utiliser Aspose.Slides pour Java ?**
-   - Installez la bibliothèque via Maven/Gradle ou téléchargez-la directement depuis [Page des sorties d'Aspose](https://releases.aspose.com/slides/java/).
-2. **Puis-je ajouter d’autres formes en plus des rectangles ?**
-   - Oui, Aspose.Slides prend en charge différents types de formes comme les cercles et les lignes.
-3. **Que faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que le chemin de sortie est correct et accessible. Vérifiez les exceptions pendant l'exécution. `save` appel de méthode.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez l'utilisation de la mémoire en supprimant les objets non utilisés et en gérant soigneusement les ressources.
-5. **Y a-t-il des frais de licence pour Aspose.Slides ?**
-   - Un essai gratuit est disponible, mais une licence doit être achetée ou acquise temporairement pour une utilisation continue en production.
+**Comment commencer à utiliser Aspose.Slides pour Java ?**  
+Installez la bibliothèque via Maven/Gradle ou téléchargez-la directement depuis [Page des sorties d'Aspose](https://releases.aspose.com/slides/java/).
+
+**Puis-je ajouter d’autres formes en plus des rectangles ?**  
+Oui, Aspose.Slides prend en charge différents types de formes comme les cercles et les lignes.
+
+**Que faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que le chemin de sortie est correct et accessible. Vérifiez les exceptions pendant l'exécution. `save` appel de méthode.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez l'utilisation de la mémoire en supprimant les objets non utilisés et en gérant soigneusement les ressources.
+
+**Y a-t-il des frais de licence pour Aspose.Slides ?**  
+Un essai gratuit est disponible, mais une licence doit être achetée ou acquise temporairement pour une utilisation continue en production.
 
 ## Ressources
 

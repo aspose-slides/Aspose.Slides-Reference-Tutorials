@@ -153,16 +153,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các tệp PowerPoint theo chương trình, cho phép phát hiện định dạng, tạo và chỉnh sửa các slide.
-2. **Làm thế nào để kiểm tra xem tệp PowerPoint của tôi có tương thích với các phiên bản cũ hơn bằng Java không?**
-   - Sử dụng `PresentationFactory` để lấy định dạng tải của tệp và so sánh với các định dạng cũ đã biết như PPT95.
-3. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, bằng cách quản lý việc sử dụng bộ nhớ và xử lý tệp theo từng đợt, bạn có thể xử lý hiệu quả các bài thuyết trình lớn.
-4. **Có cách nào miễn phí để dùng thử Aspose.Slides cho Java không?**
-   - Bạn có thể tải xuống bản dùng thử miễn phí hoặc mua giấy phép tạm thời để khám phá các tính năng mà không cần mua.
-5. **Làm thế nào để tích hợp Aspose.Slides vào một dự án Java hiện có?**
-   - Thêm thư viện dưới dạng phụ thuộc bằng Maven, Gradle hoặc tải xuống trực tiếp và cấu hình môi trường của bạn cho phù hợp.
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các tệp PowerPoint theo chương trình, cho phép phát hiện định dạng, tạo và chỉnh sửa các slide.
+
+**Làm thế nào để kiểm tra xem tệp PowerPoint của tôi có tương thích với các phiên bản cũ hơn bằng Java không?**  
+Sử dụng `PresentationFactory` để lấy định dạng tải của tệp và so sánh với các định dạng cũ đã biết như PPT95.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, bằng cách quản lý việc sử dụng bộ nhớ và xử lý tệp theo từng đợt, bạn có thể xử lý hiệu quả các bài thuyết trình lớn.
+
+**Có cách nào miễn phí để dùng thử Aspose.Slides cho Java không?**  
+Bạn có thể tải xuống bản dùng thử miễn phí hoặc mua giấy phép tạm thời để khám phá các tính năng mà không cần mua.
+
+**Làm thế nào để tích hợp Aspose.Slides vào một dự án Java hiện có?**  
+Thêm thư viện dưới dạng phụ thuộc bằng Maven, Gradle hoặc tải xuống trực tiếp và cấu hình môi trường của bạn cho phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -96,16 +96,22 @@ You now know how to add vertical and horizontal drawing guides in PowerPoint usi
 **Next Steps:**
 - Implement these steps and observe improvements in your presentation designs!
 ## FAQ Section
-1. **What is Aspose.Slides for Python used for?**
-   - It allows programmatic manipulation of PowerPoint presentations, including adding drawing guides and modifying text boxes.
-2. **How can I get started with Aspose.Slides?**
-   - Install it using pip and follow the setup guide in this tutorial.
-3. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, start with a free trial or temporary license for full access to features.
-4. **Are there any limitations with drawing guides?**
-   - Precise calculation of offsets and positions is necessary.
-5. **What if I encounter errors while saving presentations?**
-   - Ensure file paths are correct, accessible, and that no other applications use those files.
+
+**What is Aspose.Slides for Python used for?**  
+It allows programmatic manipulation of PowerPoint presentations, including adding drawing guides and modifying text boxes.
+
+**How can I get started with Aspose.Slides?**  
+Install it using pip and follow the setup guide in this tutorial.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, start with a free trial or temporary license for full access to features.
+
+**Are there any limitations with drawing guides?**  
+Precise calculation of offsets and positions is necessary.
+
+**What if I encounter errors while saving presentations?**  
+Ensure file paths are correct, accessible, and that no other applications use those files.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

@@ -154,20 +154,20 @@ Prova a implementare questa soluzione nella tua prossima attività di elaborazio
 
 ## Sezione FAQ (H2)
 
-1. **Posso estrarre le coordinate da più paragrafi?**
-   - Sì, fai un giro `text_frame.paragraphs` per accedere alle coordinate di ciascuno.
+**Posso estrarre le coordinate da più paragrafi?**  
+Sì, fai un giro `text_frame.paragraphs` per accedere alle coordinate di ciascuno.
 
-2. **Cosa succede se la forma non contiene testo?**
-   - Gestire tali casi con la gestione delle eccezioni o controlli condizionali.
+**Cosa succede se la forma non contiene testo?**  
+Gestire tali casi con la gestione delle eccezioni o controlli condizionali.
 
-3. **Come posso gestire in modo efficiente le presentazioni più grandi?**
-   - Ove possibile, valutare di suddividere l'elaborazione della presentazione in attività più piccole o di parallelizzare le operazioni.
+**Come posso gestire in modo efficiente le presentazioni più grandi?**  
+Ove possibile, valutare di suddividere l'elaborazione della presentazione in attività più piccole o di parallelizzare le operazioni.
 
-4. **È possibile manipolare le coordinate una volta estratte?**
-   - Sì, è possibile utilizzare queste coordinate per ulteriori manipolazioni e regolazioni del layout a livello di programmazione.
+**È possibile manipolare le coordinate una volta estratte?**  
+Sì, è possibile utilizzare queste coordinate per ulteriori manipolazioni e regolazioni del layout a livello di programmazione.
 
-5. **Quali sono alcuni errori comuni durante l'utilizzo di Aspose.Slides?**
-   - Tra i problemi più comuni rientrano errori nel percorso dei file, cornici di testo mancanti o impostazioni di licenza errate.
+**Quali sono alcuni errori comuni durante l'utilizzo di Aspose.Slides?**  
+Tra i problemi più comuni rientrano errori nel percorso dei file, cornici di testo mancanti o impostazioni di licenza errate.
 
 ## Risorse
 - **Documentazione**: Esplora i riferimenti API dettagliati su [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).

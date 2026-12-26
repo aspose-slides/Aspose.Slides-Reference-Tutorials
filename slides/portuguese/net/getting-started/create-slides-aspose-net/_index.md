@@ -180,20 +180,20 @@ Neste tutorial, exploramos como criar e configurar slides usando o Aspose.Slides
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com algumas limitações durante o modo de avaliação.
-   
-2. **Como lidar com apresentações grandes de forma eficiente?**
-   - Considere otimizar o uso de memória e utilizar técnicas de processamento em lote.
-   
-3. **É possível exportar slides para outros formatos?**
-   - Com certeza! O Aspose.Slides suporta vários formatos de exportação, incluindo PDF e imagens.
-   
-4. **Posso personalizar os caracteres dos marcadores no meu texto?**
-   - Sim, você pode definir símbolos de marcadores personalizados usando o `Bullet.Char` propriedade.
-   
-5. **Quais são os problemas comuns ao começar a usar o Aspose.Slides?**
-   - Certifique-se de que todas as dependências estejam instaladas corretamente e as licenças configuradas corretamente.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com algumas limitações durante o modo de avaliação.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Considere otimizar o uso de memória e utilizar técnicas de processamento em lote.
+
+**É possível exportar slides para outros formatos?**  
+Com certeza! O Aspose.Slides suporta vários formatos de exportação, incluindo PDF e imagens.
+
+**Posso personalizar os caracteres dos marcadores no meu texto?**  
+Sim, você pode definir símbolos de marcadores personalizados usando o `Bullet.Char` propriedade.
+
+**Quais são os problemas comuns ao começar a usar o Aspose.Slides?**  
+Certifique-se de que todas as dependências estejam instaladas corretamente e as licenças configuradas corretamente.
 
 ## Recursos
 

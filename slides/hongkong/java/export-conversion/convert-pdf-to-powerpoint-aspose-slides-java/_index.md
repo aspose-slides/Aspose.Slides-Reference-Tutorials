@@ -134,16 +134,21 @@ pres.save(resultPath, SaveFormat.Pptx);
 準備好開始了嗎？深入研究以下資源來加深您的知識！
 
 ## 常見問題部分
-1. **我可以一次轉換多個 PDF 嗎？**
-   - 目前，您需要對每個 PDF 文件單獨運行該過程。
-2. **Aspose.Slides 有免費版本嗎？**
-   - 是的，有一個試用版可供測試。
-3. **除了 PPTX 還可以轉換哪些格式？**
-   - Aspose.Slides支援多種示範格式，例如PPT和ODP。
-4. **如何有效率地處理大型 PDF 檔案？**
-   - 確保您的系統有足夠的內存，並考慮將文件分解為更小的部分（如果可能）。
-5. **在哪裡可以找到更多使用 Aspose.Slides for Java 的範例？**
-   - 這 [Aspose 文檔](https://reference.aspose.com/slides/java/) 提供全面的指南和程式碼範例。
+
+**我可以一次轉換多個 PDF 嗎？**  
+目前，您需要對每個 PDF 文件單獨運行該過程。
+
+**Aspose.Slides 有免費版本嗎？**  
+是的，有一個試用版可供測試。
+
+**除了 PPTX 還可以轉換哪些格式？**  
+Aspose.Slides支援多種示範格式，例如PPT和ODP。
+
+**如何有效率地處理大型 PDF 檔案？**  
+確保您的系統有足夠的內存，並考慮將文件分解為更小的部分（如果可能）。
+
+**在哪裡可以找到更多使用 Aspose.Slides for Java 的範例？**  
+這 [Aspose 文檔](https://reference.aspose.com/slides/java/) 提供全面的指南和程式碼範例。
 
 ## 資源
 - **文件:** 進一步探索 [Aspose 文檔](https://reference。aspose.com/slides/java/).

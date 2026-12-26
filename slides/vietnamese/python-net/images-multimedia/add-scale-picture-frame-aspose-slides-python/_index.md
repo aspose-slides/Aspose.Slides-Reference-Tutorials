@@ -143,16 +143,21 @@ Bây giờ, bạn đã hiểu rõ cách thêm khung hình ảnh với tỷ lệ 
 **Các bước tiếp theo**:Hãy thử áp dụng các kỹ thuật này vào dự án của bạn và khám phá các chức năng bổ sung như hoạt ảnh hoặc chuyển tiếp mà Aspose.Slides cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để bắt đầu cài đặt.
-2. **Tôi có thể thêm hình ảnh từ URL thay vì từ tệp cục bộ không?**
-   - Hiện tại, Aspose.Slides tải hình ảnh từ hệ thống tập tin; trước tiên bạn cần tải chúng xuống nếu chúng được lưu trữ trực tuyến.
-3. **Có cách nào để điều chỉnh cả tỷ lệ và vị trí một cách linh hoạt dựa trên nội dung trang chiếu không?**
-   - Có, bạn có thể tính toán vị trí và tỷ lệ theo chương trình dựa trên nhu cầu cụ thể của mình trước khi đưa chúng vào mã.
-4. **Điều gì xảy ra nếu đường dẫn tệp hình ảnh không đúng?**
-   - Aspose.Slides sẽ đưa ra ngoại lệ. Luôn đảm bảo đường dẫn tệp là chính xác và có thể truy cập được.
-5. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Bạn có thể tải xuống phiên bản dùng thử, nhưng để có đầy đủ chức năng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để bắt đầu cài đặt.
+
+**Tôi có thể thêm hình ảnh từ URL thay vì từ tệp cục bộ không?**  
+Hiện tại, Aspose.Slides tải hình ảnh từ hệ thống tập tin; trước tiên bạn cần tải chúng xuống nếu chúng được lưu trữ trực tuyến.
+
+**Có cách nào để điều chỉnh cả tỷ lệ và vị trí một cách linh hoạt dựa trên nội dung trang chiếu không?**  
+Có, bạn có thể tính toán vị trí và tỷ lệ theo chương trình dựa trên nhu cầu cụ thể của mình trước khi đưa chúng vào mã.
+
+**Điều gì xảy ra nếu đường dẫn tệp hình ảnh không đúng?**  
+Aspose.Slides sẽ đưa ra ngoại lệ. Luôn đảm bảo đường dẫn tệp là chính xác và có thể truy cập được.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể tải xuống phiên bản dùng thử, nhưng để có đầy đủ chức năng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá toàn diện [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/).

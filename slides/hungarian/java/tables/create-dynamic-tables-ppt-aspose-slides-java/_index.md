@@ -199,20 +199,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és formázhatsz t�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Add hozzá a függőséget Maven vagy Gradle segítségével, vagy töltsd le közvetlenül az Aspose kiadási oldaláról.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Add hozzá a függőséget Maven vagy Gradle segítségével, vagy töltsd le közvetlenül az Aspose kiadási oldaláról.
 
-2. **Egyesíthetek kettőnél több szomszédos cellát?**
-   - Igen, megadhatja a sorok és oszlopok tartományát az egyesítéshez `mergeCells()` módszer.
+**Egyesíthetek kettőnél több szomszédos cellát?**  
+Igen, megadhatja a sorok és oszlopok tartományát az egyesítéshez `mergeCells()` módszer.
 
-3. **Mit tegyek, ha a prezentációs fájlom nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti elérési út helyes, és hogy az alkalmazás rendelkezik írási jogosultságokkal az adott könyvtárhoz.
+**Mit tegyek, ha a prezentációs fájlom nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti elérési út helyes, és hogy az alkalmazás rendelkezik írási jogosultságokkal az adott könyvtárhoz.
 
-4. **Hogyan befolyásolja a cellafelosztás az egyesített cellákat?**
-   - Egy egyesített cella felosztása kisebb egységekre osztja azt, amelyek szükség szerint testreszabhatók.
+**Hogyan befolyásolja a cellafelosztás az egyesített cellákat?**  
+Egy egyesített cella felosztása kisebb egységekre osztja azt, amelyek szükség szerint testreszabhatók.
 
-5. **Ingyenesen használható az Aspose.Slides Java-ban?**
-   - Kezdheti egy próbaverzióval; azonban a próbaidőszakon túli folyamatos használathoz licencet kell vásárolnia, vagy ideiglenes licencet kell igényelnie.
+**Ingyenesen használható az Aspose.Slides Java-ban?**  
+Kezdheti egy próbaverzióval; azonban a próbaidőszakon túli folyamatos használathoz licencet kell vásárolnia, vagy ideiglenes licencet kell igényelnie.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

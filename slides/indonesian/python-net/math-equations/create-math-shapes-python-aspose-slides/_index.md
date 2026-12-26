@@ -150,20 +150,20 @@ Kini Anda memiliki dasar yang kuat untuk membuat dan memanipulasi bentuk matemat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - API komprehensif untuk membuat dan mengelola presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides?**  
+API komprehensif untuk membuat dan mengelola presentasi PowerPoint secara terprogram.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, tersedia uji coba gratis dengan penggunaan terbatas.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, tersedia uji coba gratis dengan penggunaan terbatas.
 
-3. **Bagaimana cara menangani ekspresi matematika yang rumit?**
-   - Memanfaatkan `MathBlock` dan kelas terkait untuk membangun struktur matematika yang rumit.
+**Bagaimana cara menangani ekspresi matematika yang rumit?**  
+Memanfaatkan `MathBlock` dan kelas terkait untuk membangun struktur matematika yang rumit.
 
-4. **Apakah mungkin untuk mengintegrasikan ini dengan pustaka lain?**
-   - Tentu saja, Aspose.Slides dapat dikombinasikan dengan pustaka Python lain untuk meningkatkan fungsionalitas.
+**Apakah mungkin untuk mengintegrasikan ini dengan pustaka lain?**  
+Tentu saja, Aspose.Slides dapat dikombinasikan dengan pustaka Python lain untuk meningkatkan fungsionalitas.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang opsi pemformatan teks matematika?**
-   - Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk rincian lengkap.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang opsi pemformatan teks matematika?**  
+Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk rincian lengkap.
 
 ## Sumber daya
 

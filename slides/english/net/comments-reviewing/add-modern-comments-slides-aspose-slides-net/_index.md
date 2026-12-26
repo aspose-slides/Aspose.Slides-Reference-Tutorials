@@ -144,16 +144,21 @@ You've now learned how to integrate modern commenting features into PowerPoint s
 Feel encouraged to try implementing this solution in your projects!
 
 ## FAQ Section
-1. **Can I add comments to all slides at once?**
-   - Yes, iterate through the `Slides` collection to apply comments to multiple slides.
-2. **How do I change a comment's position dynamically?**
-   - Use dynamic calculations with the slide dimensions to adjust `PointF`.
-3. **Is it possible to remove or edit comments later?**
-   - Absolutely. Access and modify comments using their index in the `Comments` collection.
-4. **What if my license expires during development?**
-   - Consider renewing your license or exploring trial options for continued access.
-5. **Can Aspose.Slides integrate with other .NET libraries?**
-   - Yes, it seamlessly integrates with many popular .NET frameworks and tools.
+
+**Can I add comments to all slides at once?**  
+Yes, iterate through the `Slides` collection to apply comments to multiple slides.
+
+**How do I change a comment's position dynamically?**  
+Use dynamic calculations with the slide dimensions to adjust `PointF`.
+
+**Is it possible to remove or edit comments later?**  
+Absolutely. Access and modify comments using their index in the `Comments` collection.
+
+**What if my license expires during development?**  
+Consider renewing your license or exploring trial options for continued access.
+
+**Can Aspose.Slides integrate with other .NET libraries?**  
+Yes, it seamlessly integrates with many popular .NET frameworks and tools.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

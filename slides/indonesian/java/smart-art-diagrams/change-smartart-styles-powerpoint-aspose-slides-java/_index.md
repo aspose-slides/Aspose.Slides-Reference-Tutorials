@@ -139,16 +139,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.S
 - Bergabunglah dengan [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk mendiskusikan ide dan mendapatkan dukungan.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka canggih yang memungkinkan Anda membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram dalam Java.
-2. **Bisakah saya mengubah elemen lain selain gaya SmartArt?**
-   - Ya, Aspose.Slides mendukung berbagai pilihan penyesuaian untuk berbagai elemen presentasi.
-3. **Bagaimana cara memecahkan masalah saat memuat presentasi?**
-   - Pastikan jalur berkas sudah benar dan Anda mempunyai izin yang diperlukan untuk mengakses berkas.
-4. **Apa sajakah praktik terbaik untuk menggunakan Aspose.Slides dalam proyek besar?**
-   - Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan membuang objek segera.
-5. **Di mana saya dapat menemukan lebih banyak contoh dan tutorial?**
-   - Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka canggih yang memungkinkan Anda membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram dalam Java.
+
+**Bisakah saya mengubah elemen lain selain gaya SmartArt?**  
+Ya, Aspose.Slides mendukung berbagai pilihan penyesuaian untuk berbagai elemen presentasi.
+
+**Bagaimana cara memecahkan masalah saat memuat presentasi?**  
+Pastikan jalur berkas sudah benar dan Anda mempunyai izin yang diperlukan untuk mengakses berkas.
+
+**Apa sajakah praktik terbaik untuk menggunakan Aspose.Slides dalam proyek besar?**  
+Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan membuang objek segera.
+
+**Di mana saya dapat menemukan lebih banyak contoh dan tutorial?**  
+Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

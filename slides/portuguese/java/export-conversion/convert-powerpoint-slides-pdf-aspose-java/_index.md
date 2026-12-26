@@ -109,16 +109,21 @@ Você aprendeu com sucesso a converter slides específicos de um arquivo do Powe
 Para continuar aprimorando suas habilidades, explore outros recursos do Aspose.Slides e integre-os aos seus projetos para obter soluções de gerenciamento de documentos mais robustas.
 
 ## Seção de perguntas frequentes
-1. **Como configuro uma licença para o Aspose.Slides?**
-   - Siga as etapas fornecidas em "Aquisição de licença" para aplicar seu arquivo de licença ao seu projeto.
-2. **Posso converter slides diferentes dos 1 e 3?**
-   - Sim, especifique quaisquer índices de slides que você precisa dentro do `slidesToConvert` variedade.
-3. **se minha apresentação for muito grande?**
-   - Considere otimizar o uso de memória conforme descrito na seção "Considerações sobre desempenho".
-4. **É possível converter slides de várias apresentações em um PDF?**
-   - Embora este tutorial se concentre em um único arquivo, você pode concatenar resultados usando código Java adicional.
-5. **Onde posso encontrar mais recursos ou suporte para o Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) e participar de fóruns da comunidade para obter mais assistência.
+
+**Como configuro uma licença para o Aspose.Slides?**  
+Siga as etapas fornecidas em "Aquisição de licença" para aplicar seu arquivo de licença ao seu projeto.
+
+**Posso converter slides diferentes dos 1 e 3?**  
+Sim, especifique quaisquer índices de slides que você precisa dentro do `slidesToConvert` variedade.
+
+**se minha apresentação for muito grande?**  
+Considere otimizar o uso de memória conforme descrito na seção "Considerações sobre desempenho".
+
+**É possível converter slides de várias apresentações em um PDF?**  
+Embora este tutorial se concentre em um único arquivo, você pode concatenar resultados usando código Java adicional.
+
+**Onde posso encontrar mais recursos ou suporte para o Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/java/) e participar de fóruns da comunidade para obter mais assistência.
 
 ## Recursos
 - **Documentação**: Guias completos em [Documentação Aspose](https://reference.aspose.com/slides/java/).

@@ -139,16 +139,20 @@ Sentitevi liberi di sperimentare questa soluzione e di adattarla alle vostre esi
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides Java?**
-   - Una libreria per la gestione delle presentazioni PowerPoint nelle applicazioni Java.
-2. **Posso estrarre l'audio da qualsiasi collegamento ipertestuale in una diapositiva?**
-   - Possono essere elaborati solo i collegamenti ipertestuali che contengono audio incorporato.
-3. **Come posso gestire in modo efficiente i file di grandi dimensioni?**
-   - Utilizzare flussi bufferizzati e garantire una corretta gestione delle risorse.
-4. **Cosa devo fare se il file estratto è corrotto?**
-   - Verificare l'integrità della presentazione dell'input e garantire che tutte le risorse siano gestite correttamente durante l'estrazione.
-5. **Questo metodo può essere utilizzato anche per i file video?**
-   - Aspose.Slides supporta vari elementi multimediali, ma per tipologie diverse, come i video, sono necessari metodi specifici.
+**Che cos'è Aspose.Slides Java?**  
+Una libreria per la gestione delle presentazioni PowerPoint nelle applicazioni Java.
+
+**Posso estrarre l'audio da qualsiasi collegamento ipertestuale in una diapositiva?**  
+Possono essere elaborati solo i collegamenti ipertestuali che contengono audio incorporato.
+
+**Come posso gestire in modo efficiente i file di grandi dimensioni?**  
+Utilizzare flussi bufferizzati e garantire una corretta gestione delle risorse.
+
+**Cosa devo fare se il file estratto è corrotto?**  
+Verificare l'integrità della presentazione dell'input e garantire che tutte le risorse siano gestite correttamente durante l'estrazione.
+
+**Questo metodo può essere utilizzato anche per i file video?**  
+Aspose.Slides supporta vari elementi multimediali, ma per tipologie diverse, come i video, sono necessari metodi specifici.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)

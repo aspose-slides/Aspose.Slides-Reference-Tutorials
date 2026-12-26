@@ -123,16 +123,21 @@ In diesem Tutorial haben wir gezeigt, wie man Präsentationen speichert und Date
 **Nächste Schritte:** Versuchen Sie die Implementierung einer voll funktionsfähigen Anwendung, die Ihren gesamten Präsentations-Workflow automatisiert!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von Präsentationen in verschiedenen Formaten mit Python.
-2. **Wie richte ich Aspose.Slides auf meinem Computer ein?**
-   - Installieren Sie es über Pip und befolgen Sie die oben beschriebenen Lizenzierungsschritte.
-3. **Kann ich eine Präsentation in verschiedenen Formaten speichern?**
-   - Ja, erkunden `slides.export.SaveFormat` für unterstützte Optionen.
-4. **Was passiert, wenn mein Verzeichnis beim Auflisten von Dateien nicht vorhanden ist?**
-   - Behandeln Sie Ausnahmen mithilfe von Try-Except-Blöcken, um Fehler ordnungsgemäß zu verwalten.
-5. **Hat das häufige Speichern großer Präsentationen Auswirkungen auf die Leistung?**
-   - Erwägen Sie die Optimierung von Dateivorgängen und eine effektive Verwaltung von Ressourcen, um die Auswirkungen zu minimieren.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek zum Verwalten von Präsentationen in verschiedenen Formaten mit Python.
+
+**Wie richte ich Aspose.Slides auf meinem Computer ein?**  
+Installieren Sie es über Pip und befolgen Sie die oben beschriebenen Lizenzierungsschritte.
+
+**Kann ich eine Präsentation in verschiedenen Formaten speichern?**  
+Ja, erkunden `slides.export.SaveFormat` für unterstützte Optionen.
+
+**Was passiert, wenn mein Verzeichnis beim Auflisten von Dateien nicht vorhanden ist?**  
+Behandeln Sie Ausnahmen mithilfe von Try-Except-Blöcken, um Fehler ordnungsgemäß zu verwalten.
+
+**Hat das häufige Speichern großer Präsentationen Auswirkungen auf die Leistung?**  
+Erwägen Sie die Optimierung von Dateivorgängen und eine effektive Verwaltung von Ressourcen, um die Auswirkungen zu minimieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

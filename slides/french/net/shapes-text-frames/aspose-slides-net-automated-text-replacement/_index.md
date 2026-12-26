@@ -158,16 +158,21 @@ Prêt à mettre cela en pratique ? Expérimentez avec différents textes et sc�
 ## Section FAQ
 
 ### Questions courantes :
-1. **Comment gérer la sensibilité à la casse lors du remplacement de texte ?**
-   - Aspose.Slides effectue une recherche sensible à la casse par défaut, mais vous pouvez modifier la logique pour ignorer la casse.
-2. **Puis-je remplacer du texte dans plusieurs présentations à la fois ?**
-   - Oui, parcourez vos fichiers de présentation en boucle et appliquez la même logique.
-3. **Que se passe-t-il si mon espace réservé apparaît comme faisant partie d’un autre mot ?**
-   - Ajustez vos critères de recherche ou utilisez des expressions régulières pour une correspondance plus précise.
-4. **Existe-t-il un support pour remplacer les images au lieu du texte ?**
-   - Bien que ce didacticiel se concentre sur le texte, Aspose.Slides propose également des API pour gérer et remplacer les images dans les présentations.
-5. **Comment gérer les diapositives sans espaces réservés ?**
-   - Assurez-vous que votre logique inclut des vérifications de l’existence d’espaces réservés avant de tenter des remplacements.
+
+**Comment gérer la sensibilité à la casse lors du remplacement de texte ?**  
+Aspose.Slides effectue une recherche sensible à la casse par défaut, mais vous pouvez modifier la logique pour ignorer la casse.
+
+**Puis-je remplacer du texte dans plusieurs présentations à la fois ?**  
+Oui, parcourez vos fichiers de présentation en boucle et appliquez la même logique.
+
+**Que se passe-t-il si mon espace réservé apparaît comme faisant partie d’un autre mot ?**  
+Ajustez vos critères de recherche ou utilisez des expressions régulières pour une correspondance plus précise.
+
+**Existe-t-il un support pour remplacer les images au lieu du texte ?**  
+Bien que ce didacticiel se concentre sur le texte, Aspose.Slides propose également des API pour gérer et remplacer les images dans les présentations.
+
+**Comment gérer les diapositives sans espaces réservés ?**  
+Assurez-vous que votre logique inclut des vérifications de l’existence d’espaces réservés avant de tenter des remplacements.
 
 ## Ressources
 

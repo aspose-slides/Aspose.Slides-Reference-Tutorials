@@ -166,16 +166,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm video v
 Các bước tiếp theo: Khám phá thêm nhiều tính năng khác của Aspose.Slides như chuyển tiếp slide hoặc hoạt ảnh để làm phong phú thêm bài thuyết trình của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng các định dạng video khác nhau với Aspose.Slides không?**
-   Có, Aspose.Slides hỗ trợ nhiều định dạng video bao gồm MP4 và AVI.
-2. **Tôi phải xử lý việc cấp phép cho các nhóm lớn như thế nào?**
-   Mua giấy phép số lượng lớn từ Aspose để sử dụng cho nhiều người dùng trong tổ chức của bạn.
-3. **Tôi phải làm gì nếu tệp thuyết trình của tôi quá lớn?**
-   Tối ưu hóa các tệp phương tiện trước khi nhúng chúng và cân nhắc chia bài thuyết trình thành các phần nhỏ hơn.
-4. **Tôi có thể tự động hóa quy trình này cho nhiều slide không?**
-   Có, bạn có thể lặp qua các bộ sưu tập slide để áp dụng khung hình video theo chương trình.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/net/) và diễn đàn cộng đồng để được hỗ trợ thêm.
+
+**Tôi có thể sử dụng các định dạng video khác nhau với Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng video bao gồm MP4 và AVI.
+
+**Tôi phải xử lý việc cấp phép cho các nhóm lớn như thế nào?**  
+Mua giấy phép số lượng lớn từ Aspose để sử dụng cho nhiều người dùng trong tổ chức của bạn.
+
+**Tôi phải làm gì nếu tệp thuyết trình của tôi quá lớn?**  
+Tối ưu hóa các tệp phương tiện trước khi nhúng chúng và cân nhắc chia bài thuyết trình thành các phần nhỏ hơn.
+
+**Tôi có thể tự động hóa quy trình này cho nhiều slide không?**  
+Có, bạn có thể lặp qua các bộ sưu tập slide để áp dụng khung hình video theo chương trình.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/slides/net/) và diễn đàn cộng đồng để được hỗ trợ thêm.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Slides .NET](https://reference.aspose.com/slides/net/)

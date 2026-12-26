@@ -185,20 +185,21 @@ Dzięki Aspose.Slides dla Pythona dostosowywanie legend i osi wykresów w progra
 Jeśli chcesz dowiedzieć się więcej, zapoznaj się z bardziej zaawansowanymi funkcjami Aspose.Slides lub poeksperymentuj z innymi typami wykresów, aby rozwinąć swoje umiejętności prezentacyjne.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides na wielu systemach operacyjnych?**
-   - Tak! Jest kompatybilny z systemami Windows, macOS i Linux.
-   
-2. **A co jeśli rozmiar czcionki nie zmienia się zgodnie z oczekiwaniami?**
-   - Upewnij się, że modyfikujesz właściwy obiekt legendy i że prezentacja jest zapisana.
 
-3. **Jak mogę zautomatyzować aktualizację wykresów na podstawie źródła danych?**
-   - Rozważ zintegrowanie Aspose.Slides z bibliotekami Pythona, takimi jak pandas, w celu manipulowania danymi.
+**Czy mogę używać Aspose.Slides na wielu systemach operacyjnych?**  
+Tak! Jest kompatybilny z systemami Windows, macOS i Linux.
 
-4. **Czy są obsługiwane inne typy wykresów oprócz wykresów kolumnowych?**
-   - Oczywiście! Poznaj różne `ChartType` opcje w dokumentacji Aspose.
+**A co jeśli rozmiar czcionki nie zmienia się zgodnie z oczekiwaniami?**  
+Upewnij się, że modyfikujesz właściwy obiekt legendy i że prezentacja jest zapisana.
 
-5. **Co powinienem zrobić, jeśli moje prawo jazdy nie działa prawidłowo?**
-   - Sprawdź, czy plik licencji jest prawidłowo odwoływany w skrypcie i sprawdź, czy w komunikatach o błędach nie ma wskazówek.
+**Jak mogę zautomatyzować aktualizację wykresów na podstawie źródła danych?**  
+Rozważ zintegrowanie Aspose.Slides z bibliotekami Pythona, takimi jak pandas, w celu manipulowania danymi.
+
+**Czy są obsługiwane inne typy wykresów oprócz wykresów kolumnowych?**  
+Oczywiście! Poznaj różne `ChartType` opcje w dokumentacji Aspose.
+
+**Co powinienem zrobić, jeśli moje prawo jazdy nie działa prawidłowo?**  
+Sprawdź, czy plik licencji jest prawidłowo odwoływany w skrypcie i sprawdź, czy w komunikatach o błędach nie ma wskazówek.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Odniesienie do języka Python](https://reference.aspose.com/slides/python-net/)

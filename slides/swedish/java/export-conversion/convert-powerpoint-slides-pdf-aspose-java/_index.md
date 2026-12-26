@@ -109,16 +109,21 @@ Du har framgångsrikt lärt dig hur man konverterar specifika bilder från en Po
 För att fortsätta förbättra dina färdigheter, utforska andra funktioner i Aspose.Slides och integrera dem i dina projekt för mer robusta dokumenthanteringslösningar.
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag en licens för Aspose.Slides?**
-   - Följ stegen under "Licensförvärv" för att tillämpa din licensfil i ditt projekt.
-2. **Kan jag konvertera andra bilder än 1 och 3?**
-   - Ja, ange eventuella bildindex du behöver inom `slidesToConvert` matris.
-3. **Vad händer om min presentation är väldigt stor?**
-   - Överväg att optimera minnesanvändningen enligt beskrivningen i avsnittet "Prestandaöverväganden".
-4. **Är det möjligt att konvertera bilder från flera presentationer till en PDF?**
-   - Även om den här handledningen fokuserar på en enda fil kan du sammanfoga resultat med hjälp av ytterligare Java-kod.
-5. **Var kan jag hitta fler resurser eller support för Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och delta i communityforum för ytterligare hjälp.
+
+**Hur konfigurerar jag en licens för Aspose.Slides?**  
+Följ stegen under "Licensförvärv" för att tillämpa din licensfil i ditt projekt.
+
+**Kan jag konvertera andra bilder än 1 och 3?**  
+Ja, ange eventuella bildindex du behöver inom `slidesToConvert` matris.
+
+**Vad händer om min presentation är väldigt stor?**  
+Överväg att optimera minnesanvändningen enligt beskrivningen i avsnittet "Prestandaöverväganden".
+
+**Är det möjligt att konvertera bilder från flera presentationer till en PDF?**  
+Även om den här handledningen fokuserar på en enda fil kan du sammanfoga resultat med hjälp av ytterligare Java-kod.
+
+**Var kan jag hitta fler resurser eller support för Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och delta i communityforum för ytterligare hjälp.
 
 ## Resurser
 - **Dokumentation**Omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/slides/java/).

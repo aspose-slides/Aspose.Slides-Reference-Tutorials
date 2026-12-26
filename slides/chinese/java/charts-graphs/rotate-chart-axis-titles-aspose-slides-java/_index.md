@@ -94,16 +94,22 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 在本教程中，我们介绍了如何使用 Aspose.Slides for Java 旋转图表轴标题。此功能可以显著提升 PowerPoint 演示文稿的视觉效果。如需继续探索更多功能，请查看 [Aspose.Slides 文档](https://reference。aspose.com/slides/java/).
 **后续步骤**：尝试不同的图表类型和配置，以发现增强演示文稿的新方法。
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 用于在 Java 应用程序中创建、修改和转换 PowerPoint 文件的库。
-2. **如何旋转轴标题以外的其他元素？**
-   - 在不同的幻灯片对象上使用类似的文本块格式方法。
-3. **此功能可以与旧版本的 Aspose.Slides 一起使用吗？**
-   - 如果可能，请检查文档以了解特定版本的功能和兼容性。
-4. **如果我的图表保存后没有显示怎么办？**
-   - 确保所有资源在 try-finally 块内得到妥善管理和保存。
-5. **如何旋转水平轴标题？**
-   - 应用类似的方法 `HorizontalAxis` 图表的对象。
+
+**什么是 Aspose.Slides for Java？**  
+用于在 Java 应用程序中创建、修改和转换 PowerPoint 文件的库。
+
+**如何旋转轴标题以外的其他元素？**  
+在不同的幻灯片对象上使用类似的文本块格式方法。
+
+**此功能可以与旧版本的 Aspose.Slides 一起使用吗？**  
+如果可能，请检查文档以了解特定版本的功能和兼容性。
+
+**如果我的图表保存后没有显示怎么办？**  
+确保所有资源在 try-finally 块内得到妥善管理和保存。
+
+**如何旋转水平轴标题？**  
+应用类似的方法 `HorizontalAxis` 图表的对象。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

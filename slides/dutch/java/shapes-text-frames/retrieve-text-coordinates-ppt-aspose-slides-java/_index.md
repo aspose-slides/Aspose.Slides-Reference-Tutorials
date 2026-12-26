@@ -124,16 +124,20 @@ Het ophalen van tekstgedeeltecoördinaten met Aspose.Slides voor Java maakt auto
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Een bibliotheek voor het programmatisch beheren van PowerPoint-bestanden, met een breed scala aan functies, variërend van het maken van presentaties tot het extraheren van gegevens.
-2. **Hoe ga ik aan de slag met Aspose.Slides voor Java?**
-   - Begin met het integreren van de bibliotheek in uw project met behulp van Maven of Gradle en verken de [officiële documentatie](https://reference.aspose.com/slides/java/).
-3. **Kan deze functie worden gebruikt in commerciële projecten?**
-   - Ja, het kan commercieel gebruikt worden met een gekochte licentie.
-4. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van coördinaten?**
-   - Veelvoorkomende valkuilen zijn onder meer onjuiste vorm- of alinea-indexen en het verwerken van delen zonder gedefinieerde coördinaten.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose.Slides-forums](https://forum.aspose.com/c/slides/11) voor ondersteuning van de gemeenschap en de overheid bij alle uitdagingen waarmee u te maken krijgt.
+**Wat is Aspose.Slides voor Java?**  
+Een bibliotheek voor het programmatisch beheren van PowerPoint-bestanden, met een breed scala aan functies, variërend van het maken van presentaties tot het extraheren van gegevens.
+
+**Hoe ga ik aan de slag met Aspose.Slides voor Java?**  
+Begin met het integreren van de bibliotheek in uw project met behulp van Maven of Gradle en verken de [officiële documentatie](https://reference.aspose.com/slides/java/).
+
+**Kan deze functie worden gebruikt in commerciële projecten?**  
+Ja, het kan commercieel gebruikt worden met een gekochte licentie.
+
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van coördinaten?**  
+Veelvoorkomende valkuilen zijn onder meer onjuiste vorm- of alinea-indexen en het verwerken van delen zonder gedefinieerde coördinaten.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose.Slides-forums](https://forum.aspose.com/c/slides/11) voor ondersteuning van de gemeenschap en de overheid bij alle uitdagingen waarmee u te maken krijgt.
 
 ## Bronnen
 

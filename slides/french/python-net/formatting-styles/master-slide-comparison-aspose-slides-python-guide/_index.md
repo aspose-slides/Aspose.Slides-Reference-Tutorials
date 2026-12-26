@@ -127,20 +127,20 @@ Prêt à implémenter cette solution dans vos projets ? Essayez-la dès aujourd
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une diapositive principale ?**
-   - Une diapositive principale sert de modèle pour toutes les diapositives d'une présentation, définissant des éléments communs tels que les polices et les arrière-plans.
+**Qu'est-ce qu'une diapositive principale ?**  
+Une diapositive principale sert de modèle pour toutes les diapositives d'une présentation, définissant des éléments communs tels que les polices et les arrière-plans.
 
-2. **Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**
-   - Utilisez le traitement par lots et assurez-vous d’avoir une mémoire système adéquate pour gérer efficacement les fichiers volumineux.
+**Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**  
+Utilisez le traitement par lots et assurez-vous d’avoir une mémoire système adéquate pour gérer efficacement les fichiers volumineux.
 
-3. **Puis-je comparer d’autres diapositives que la diapositive principale ?**
-   - Oui, vous pouvez modifier le script pour comparer des diapositives régulières en accédant à `presentation1.slides` au lieu de `masters`.
+**Puis-je comparer d’autres diapositives que la diapositive principale ?**  
+Oui, vous pouvez modifier le script pour comparer des diapositives régulières en accédant à `presentation1.slides` au lieu de `masters`.
 
-4. **Que dois-je faire si mon fichier de licence n'est pas reconnu ?**
-   - Assurez-vous que le chemin d'accès à votre fichier de licence dans le code est correct et qu'il est placé dans un répertoire sécurisé.
+**Que dois-je faire si mon fichier de licence n'est pas reconnu ?**  
+Assurez-vous que le chemin d'accès à votre fichier de licence dans le code est correct et qu'il est placé dans un répertoire sécurisé.
 
-5. **Aspose.Slides est-il compatible avec toutes les versions de Python ?**
-   - Cela fonctionne mieux avec Python 3.6 ou une version plus récente, mais la compatibilité peut varier ; consultez toujours la dernière documentation pour plus de détails.
+**Aspose.Slides est-il compatible avec toutes les versions de Python ?**  
+Cela fonctionne mieux avec Python 3.6 ou une version plus récente, mais la compatibilité peut varier ; consultez toujours la dernière documentation pour plus de détails.
 
 ## Ressources
 

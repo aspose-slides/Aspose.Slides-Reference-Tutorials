@@ -128,20 +128,20 @@ Pronti a semplificare il vostro flusso di lavoro in PowerPoint? Provate a implem
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una potente libreria per la gestione delle presentazioni PowerPoint nelle applicazioni Java.
+**Che cos'è Aspose.Slides per Java?**  
+Una potente libreria per la gestione delle presentazioni PowerPoint nelle applicazioni Java.
 
-2. **Come gestire i diversi tipi di segnaposto?**
-   - Controllare il `getPlaceholder().getType()` metodo e personalizzare il testo di conseguenza.
+**Come gestire i diversi tipi di segnaposto?**  
+Controllare il `getPlaceholder().getType()` metodo e personalizzare il testo di conseguenza.
 
-3. **Posso applicarlo a tutte le diapositive?**
-   - Sì, esegui un ciclo su ogni diapositiva utilizzando `pres.getSlides()` e applicare le modifiche in modo iterativo.
+**Posso applicarlo a tutte le diapositive?**  
+Sì, esegui un ciclo su ogni diapositiva utilizzando `pres.getSlides()` e applicare le modifiche in modo iterativo.
 
-4. **Aspose.Slides è gratuito?**
-   - Offre una prova gratuita con funzionalità limitate; per ottenere l'accesso completo, si consiglia l'acquisto.
+**Aspose.Slides è gratuito?**  
+Offre una prova gratuita con funzionalità limitate; per ottenere l'accesso completo, si consiglia l'acquisto.
 
-5. **Cosa succede se la mia presentazione non ha segnaposto?**
-   - Potrebbe essere necessario creare o modificare manualmente i segnaposto prima di applicare il testo personalizzato.
+**Cosa succede se la mia presentazione non ha segnaposto?**  
+Potrebbe essere necessario creare o modificare manualmente i segnaposto prima di applicare il testo personalizzato.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

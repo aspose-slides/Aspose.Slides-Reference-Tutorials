@@ -149,16 +149,21 @@ Diese Anleitung hat Sie durch die Initialisierung eines Präsentationsobjekts, d
 Bereit, es auszuprobieren? Tauchen Sie ein und beginnen Sie noch heute mit der Transformation Ihrer Präsentationen!
 
 ## FAQ-Bereich
-1. **Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**
-   - Verwenden Sie Streaming oder Chunk-Verarbeitung, um die Speichernutzung effektiv zu verwalten.
-2. **Kann ich Animationen für bestimmte Formen weiter anpassen?**
-   - Ja, erkunden Sie die `Shape` Klassenmethoden zum Feinabstimmen der Animationseinstellungen.
-3. **Gibt es eine Möglichkeit, die HTML5-Ausgabe vor dem Speichern in der Vorschau anzuzeigen?**
-   - Obwohl Aspose.Slides keine direkte Vorschau bietet, können Sie Teile Ihrer Präsentation rendern, um die Ausgaben zu testen.
-4. **Was sind die Systemanforderungen zum Ausführen von Aspose.Slides Java-Anwendungen?**
-   - Stellen Sie sicher, dass JDK16 oder höher installiert und mit Ihrer Build-Umgebung richtig konfiguriert ist.
-5. **Kann ich diese Lösung in eine CI/CD-Pipeline integrieren?**
-   - Verwenden Sie unbedingt Maven- oder Gradle-Skripte, um Konvertierungsaufgaben in Ihrem Entwicklungsworkflow zu automatisieren.
+
+**Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**  
+Verwenden Sie Streaming oder Chunk-Verarbeitung, um die Speichernutzung effektiv zu verwalten.
+
+**Kann ich Animationen für bestimmte Formen weiter anpassen?**  
+Ja, erkunden Sie die `Shape` Klassenmethoden zum Feinabstimmen der Animationseinstellungen.
+
+**Gibt es eine Möglichkeit, die HTML5-Ausgabe vor dem Speichern in der Vorschau anzuzeigen?**  
+Obwohl Aspose.Slides keine direkte Vorschau bietet, können Sie Teile Ihrer Präsentation rendern, um die Ausgaben zu testen.
+
+**Was sind die Systemanforderungen zum Ausführen von Aspose.Slides Java-Anwendungen?**  
+Stellen Sie sicher, dass JDK16 oder höher installiert und mit Ihrer Build-Umgebung richtig konfiguriert ist.
+
+**Kann ich diese Lösung in eine CI/CD-Pipeline integrieren?**  
+Verwenden Sie unbedingt Maven- oder Gradle-Skripte, um Konvertierungsaufgaben in Ihrem Entwicklungsworkflow zu automatisieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

@@ -129,20 +129,20 @@ Siap mencoba menerapkan solusi ini dalam proyek Anda? Pelajari sumber daya di ba
 
 ## Bagian FAQ
 
-1. **Apa saja jenis bagan yang tersedia dengan Aspose.Slides Python?**
-   - Anda dapat menggunakan berbagai jenis bagan seperti bagan batang, bagan pai, bagan garis, dan bagan area.
+**Apa saja jenis bagan yang tersedia dengan Aspose.Slides Python?**  
+Anda dapat menggunakan berbagai jenis bagan seperti bagan batang, bagan pai, bagan garis, dan bagan area.
 
-2. **Bisakah saya menyesuaikan tampilan grafik saya di Aspose.Slides?**
-   - Ya, opsi penyesuaian yang luas memungkinkan Anda mengubah warna, font, dan label data.
+**Bisakah saya menyesuaikan tampilan grafik saya di Aspose.Slides?**  
+Ya, opsi penyesuaian yang luas memungkinkan Anda mengubah warna, font, dan label data.
 
-3. **Apakah ada batasan jumlah slide atau bagan yang dapat saya tambahkan menggunakan Aspose.Slides Python?**
-   - Tidak ada batasan khusus yang diberlakukan; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem.
+**Apakah ada batasan jumlah slide atau bagan yang dapat saya tambahkan menggunakan Aspose.Slides Python?**  
+Tidak ada batasan khusus yang diberlakukan; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem.
 
-4. **Bagaimana cara memecahkan masalah dengan rendering grafik di Aspose.Slides?**
-   - Periksa pembaruan API apa pun dan pastikan data masukan Anda diformat dengan benar.
+**Bagaimana cara memecahkan masalah dengan rendering grafik di Aspose.Slides?**  
+Periksa pembaruan API apa pun dan pastikan data masukan Anda diformat dengan benar.
 
-5. **Bagaimana jika presentasi saya perlu menyertakan elemen interaktif di samping bagan?**
-   - Aspose.Slides mendukung berbagai integrasi multimedia, termasuk hyperlink dan animasi.
+**Bagaimana jika presentasi saya perlu menyertakan elemen interaktif di samping bagan?**  
+Aspose.Slides mendukung berbagai integrasi multimedia, termasuk hyperlink dan animasi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

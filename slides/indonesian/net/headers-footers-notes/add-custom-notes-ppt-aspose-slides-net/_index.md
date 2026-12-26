@@ -102,16 +102,22 @@ Saat menggunakan Aspose.Slides untuk .NET, pertimbangkan kiat pengoptimalan beri
 Anda telah mempelajari cara menambahkan catatan khusus ke slide PowerPoint menggunakan Aspose.Slides for .NET. Fitur ini meningkatkan kedalaman dan interaktivitas presentasi Anda. Jelajahi fungsi lain atau integrasikan ke dalam proyek yang lebih besar.
 **Langkah Berikutnya**: Terapkan fitur-fitur ini dalam proyek yang ada atau buat presentasi baru untuk berlatih menambahkan catatan khusus.
 ## Bagian FAQ (H2)
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**
-   - Optimalkan dengan memuat hanya slide atau bagian yang diperlukan dan mengelola sumber daya secara efisien.
-3. **Bisakah saya menyesuaikan gaya catatan yang ditambahkan menggunakan Aspose.Slides?**
-   - Ya, Anda dapat mengubah format dan tata letak teks di dalam `NotesTextFrame`.
-4. **Apakah mungkin untuk menambahkan catatan secara terprogram tanpa membuka PowerPoint?**
-   - Tentu saja! Aspose.Slides memungkinkan manipulasi penuh presentasi melalui kode.
-5. **Bagaimana cara mengatasi masalah lisensi saat menggunakan Aspose.Slides?**
-   - Periksa pengaturan berkas lisensi Anda dan pastikan referensinya benar dalam aplikasi Anda.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menangani presentasi besar dengan Aspose.Slides?**  
+Optimalkan dengan memuat hanya slide atau bagian yang diperlukan dan mengelola sumber daya secara efisien.
+
+**Bisakah saya menyesuaikan gaya catatan yang ditambahkan menggunakan Aspose.Slides?**  
+Ya, Anda dapat mengubah format dan tata letak teks di dalam `NotesTextFrame`.
+
+**Apakah mungkin untuk menambahkan catatan secara terprogram tanpa membuka PowerPoint?**  
+Tentu saja! Aspose.Slides memungkinkan manipulasi penuh presentasi melalui kode.
+
+**Bagaimana cara mengatasi masalah lisensi saat menggunakan Aspose.Slides?**  
+Periksa pengaturan berkas lisensi Anda dan pastikan referensinya benar dalam aplikasi Anda.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/net/)

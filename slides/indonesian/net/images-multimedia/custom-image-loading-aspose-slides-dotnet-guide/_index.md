@@ -161,20 +161,20 @@ Mengapa tidak mencoba menerapkan solusi ini pada proyek Anda berikutnya? Kemungk
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   Pustaka canggih untuk mengelola presentasi PowerPoint secara terprogram, menawarkan berbagai fitur untuk otomatisasi dan penyesuaian.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih untuk mengelola presentasi PowerPoint secara terprogram, menawarkan berbagai fitur untuk otomatisasi dan penyesuaian.
 
-2. **Bagaimana cara mengganti gambar selama presentasi dimuat?**
-   Gunakan `IResourceLoadingCallback` antarmuka untuk mencegat dan menyesuaikan proses pemuatan gambar.
+**Bagaimana cara mengganti gambar selama presentasi dimuat?**  
+Gunakan `IResourceLoadingCallback` antarmuka untuk mencegat dan menyesuaikan proses pemuatan gambar.
 
-3. **Dapatkah saya menggunakan Aspose.Slides untuk presentasi besar?**
-   Ya, tetapi perhatikan penggunaan memori dan optimalkan penanganan sumber daya sebagaimana mestinya.
+**Dapatkah saya menggunakan Aspose.Slides untuk presentasi besar?**  
+Ya, tetapi perhatikan penggunaan memori dan optimalkan penanganan sumber daya sebagaimana mestinya.
 
-4. **Format apa yang didukung Aspose.Slides untuk gambar?**
-   Mendukung berbagai format gambar termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
+**Format apa yang didukung Aspose.Slides untuk gambar?**  
+Mendukung berbagai format gambar termasuk JPEG, PNG, BMP, GIF, dan banyak lagi.
 
-5. **Bagaimana saya dapat menangani sumber daya yang hilang dengan baik?**
-   Terapkan panggilan balik khusus untuk menyediakan opsi cadangan atau lewati pemuatan sumber daya yang bermasalah sama sekali.
+**Bagaimana saya dapat menangani sumber daya yang hilang dengan baik?**  
+Terapkan panggilan balik khusus untuk menyediakan opsi cadangan atau lewati pemuatan sumber daya yang bermasalah sama sekali.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -143,16 +143,20 @@ Seguindo este tutorial, você aprendeu a definir uma pasta de trabalho externa p
 
 ## Seção de perguntas frequentes
 
-1. **Como atualizo o caminho da pasta de trabalho externa?**
-   - Modifique a sequência do caminho do arquivo dentro `set_external_workbook()` para apontar para o novo local do arquivo do Excel.
-2. **O que acontece se o arquivo do Excel estiver faltando?**
-   - Certifique-se de que o arquivo especificado exista; caso contrário, o Aspose.Slides poderá gerar um erro ao tentar acessar os dados.
-3. **Posso vincular vários gráficos a diferentes pastas de trabalho?**
-   - Sim, cada gráfico pode ser vinculado a uma pasta de trabalho separada usando seu `set_external_workbook()` método.
-4. **A atualização automática de dados está disponível?**
-   - Atualmente, o recurso oferece suporte à desativação de atualizações automáticas; verifique se há atualizações na documentação do Aspose.Slides para novos recursos.
-5. **Como soluciono problemas de conexão com arquivos do Excel?**
-   - Verifique os caminhos e permissões dos arquivos; certifique-se de que seu ambiente Python possa acessar o diretório onde a pasta de trabalho está armazenada.
+**Como atualizo o caminho da pasta de trabalho externa?**  
+Modifique a sequência do caminho do arquivo dentro `set_external_workbook()` para apontar para o novo local do arquivo do Excel.
+
+**O que acontece se o arquivo do Excel estiver faltando?**  
+Certifique-se de que o arquivo especificado exista; caso contrário, o Aspose.Slides poderá gerar um erro ao tentar acessar os dados.
+
+**Posso vincular vários gráficos a diferentes pastas de trabalho?**  
+Sim, cada gráfico pode ser vinculado a uma pasta de trabalho separada usando seu `set_external_workbook()` método.
+
+**A atualização automática de dados está disponível?**  
+Atualmente, o recurso oferece suporte à desativação de atualizações automáticas; verifique se há atualizações na documentação do Aspose.Slides para novos recursos.
+
+**Como soluciono problemas de conexão com arquivos do Excel?**  
+Verifique os caminhos e permissões dos arquivos; certifique-se de que seu ambiente Python possa acessar o diretório onde a pasta de trabalho está armazenada.
 
 ## Recursos
 

@@ -96,16 +96,22 @@ Att följa dessa bästa praxis säkerställer ett smidigt och effektivt programb
 Genom att följa den här guiden har du lärt dig hur du genererar miniatyrbilder från bildanteckningar med hjälp av Aspose.Slides för .NET. Den här funktionen kan avsevärt förbättra dina presentationshanteringsmöjligheter. Utforska fler funktioner i Aspose.Slides för att ytterligare berika dina applikationer.
 För att fortsätta förbättra dina färdigheter, fördjupa dig i [Aspose-dokumentation](https://reference.aspose.com/slides/net/) och experimentera med andra funktioner som biblioteket erbjuder.
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett omfattande bibliotek för att hantera PowerPoint-presentationer i .NET-applikationer.
-2. **Hur installerar jag Aspose.Slides?**
-   - Använd NuGet, .NET CLI eller pakethanteraren enligt beskrivningen ovan.
-3. **Kan jag generera miniatyrbilder från alla bilder samtidigt?**
-   - Ja, iterera igenom `pres.Slides` och tillämpa samma logik för varje bild.
-4. **Vilka bildformat stöds för att spara miniatyrbilder?**
-   - Aspose.Slides stöder olika format som JPEG, PNG, BMP, etc.
-5. **Finns det någon prestandapåverkan när man genererar miniatyrbilder från stora presentationer?**
-   - Optimera din kod enligt beskrivningen i avsnittet Prestandaöverväganden för att mildra eventuella nedgångar.
+
+**Vad är Aspose.Slides för .NET?**  
+Ett omfattande bibliotek för att hantera PowerPoint-presentationer i .NET-applikationer.
+
+**Hur installerar jag Aspose.Slides?**  
+Använd NuGet, .NET CLI eller pakethanteraren enligt beskrivningen ovan.
+
+**Kan jag generera miniatyrbilder från alla bilder samtidigt?**  
+Ja, iterera igenom `pres.Slides` och tillämpa samma logik för varje bild.
+
+**Vilka bildformat stöds för att spara miniatyrbilder?**  
+Aspose.Slides stöder olika format som JPEG, PNG, BMP, etc.
+
+**Finns det någon prestandapåverkan när man genererar miniatyrbilder från stora presentationer?**  
+Optimera din kod enligt beskrivningen i avsnittet Prestandaöverväganden för att mildra eventuella nedgångar.
+
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/net/)

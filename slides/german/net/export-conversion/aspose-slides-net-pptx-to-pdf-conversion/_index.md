@@ -130,16 +130,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET PowerP
 - Entdecken Sie zusätzliche Exportoptionen wie HTML oder Bildsequenzen.
 
 ## FAQ-Bereich
-1. **Wie handhabe ich die Lizenzierung in Aspose.Slides?**
-   - Sie können mit einer kostenlosen Testlizenz beginnen und später bei Bedarf auf eine Volllizenz upgraden, indem Sie den Anweisungen auf der Website folgen.
-2. **Kann ich PowerPoint-Präsentationen in andere Formate als PDF konvertieren?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formate wie Bilder (PNG, JPEG), HTML und mehr.
-3. **Was soll ich tun, wenn mein konvertiertes PDF anders aussieht als das ursprüngliche PPTX?**
-   - Stellen Sie sicher, dass Ihre Konvertierungsoptionen für die gewünschte Ausgabequalität richtig eingestellt sind, und prüfen Sie, ob in der PPTX-Datei nicht unterstützte Funktionen vorhanden sind.
-4. **Ist es möglich, statt der gesamten Präsentation nur eine bestimmte Folie zu konvertieren?**
-   - Natürlich können Sie beim Speichern einzelne Folien über den Index auswählen.
-5. **Wie verwalte ich große Präsentationen effizient?**
-   - Teilen Sie die Präsentation in kleinere Abschnitte auf oder optimieren Sie die Ressourcennutzung innerhalb Ihrer Anwendung für eine bessere Leistung.
+
+**Wie handhabe ich die Lizenzierung in Aspose.Slides?**  
+Sie können mit einer kostenlosen Testlizenz beginnen und später bei Bedarf auf eine Volllizenz upgraden, indem Sie den Anweisungen auf der Website folgen.
+
+**Kann ich PowerPoint-Präsentationen in andere Formate als PDF konvertieren?**  
+Ja, Aspose.Slides unterstützt verschiedene Formate wie Bilder (PNG, JPEG), HTML und mehr.
+
+**Was soll ich tun, wenn mein konvertiertes PDF anders aussieht als das ursprüngliche PPTX?**  
+Stellen Sie sicher, dass Ihre Konvertierungsoptionen für die gewünschte Ausgabequalität richtig eingestellt sind, und prüfen Sie, ob in der PPTX-Datei nicht unterstützte Funktionen vorhanden sind.
+
+**Ist es möglich, statt der gesamten Präsentation nur eine bestimmte Folie zu konvertieren?**  
+Natürlich können Sie beim Speichern einzelne Folien über den Index auswählen.
+
+**Wie verwalte ich große Präsentationen effizient?**  
+Teilen Sie die Präsentation in kleinere Abschnitte auf oder optimieren Sie die Ressourcennutzung innerhalb Ihrer Anwendung für eine bessere Leistung.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

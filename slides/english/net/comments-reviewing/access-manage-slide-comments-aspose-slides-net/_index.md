@@ -143,16 +143,20 @@ To continue exploring, consider integrating this functionality into larger syste
 
 ## FAQ Section
 
-1. **What if my presentation has no comments?**
-   - The `commentAuthors` collection will be empty, so ensure to check for its count before processing.
-2. **How can I handle exceptions when accessing files?**
-   - Use try-catch blocks around file access code to manage potential IO errors gracefully.
-3. **Can Aspose.Slides process presentations in batch mode?**
-   - Yes, you can iterate over a directory of presentation files and apply the same logic.
-4. **Is there a limit to the number of comments that can be processed?**
-   - While Aspose.Slides efficiently handles large documents, processing extremely high volumes may require optimization strategies.
-5. **Where can I find more examples for Aspose.Slides?**
-   - Check out [Aspose’s documentation](https://reference.aspose.com/slides/net/) and forums for comprehensive guides and community support.
+**What if my presentation has no comments?**  
+The `commentAuthors` collection will be empty, so ensure to check for its count before processing.
+
+**How can I handle exceptions when accessing files?**  
+Use try-catch blocks around file access code to manage potential IO errors gracefully.
+
+**Can Aspose.Slides process presentations in batch mode?**  
+Yes, you can iterate over a directory of presentation files and apply the same logic.
+
+**Is there a limit to the number of comments that can be processed?**  
+While Aspose.Slides efficiently handles large documents, processing extremely high volumes may require optimization strategies.
+
+**Where can I find more examples for Aspose.Slides?**  
+Check out [Aspose’s documentation](https://reference.aspose.com/slides/net/) and forums for comprehensive guides and community support.
 
 ## Resources
 - **Documentation**: Explore detailed API references at [Aspose Documentation](https://reference.aspose.com/slides/net/)

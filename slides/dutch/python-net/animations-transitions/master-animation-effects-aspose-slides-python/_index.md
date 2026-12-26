@@ -130,16 +130,21 @@ Ontdek geavanceerdere functies zoals aangepaste animaties of integreer Aspose.Sl
 **Oproep tot actie:** Begin vandaag nog met het toepassen van deze technieken en verbeter uw presentaties!
 
 ## FAQ-sectie
-1. **Wat is `EffectType` in Aspose.Slides?**
-   - Dit is een opsomming van de verschillende animatie-effecten die u op presentaties kunt toepassen.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar. Voor uitgebreid testen of productiegebruik kunt u een tijdelijke of volledige licentie aanschaffen.
-3. **Is Python de enige taal die Aspose.Slides ondersteunt?**
-   - Nee, het ondersteunt meerdere talen, waaronder .NET en Java.
-4. **Hoe integreer ik animaties in bestaande presentaties?**
-   - Laad uw presentatie met de API van Aspose.Slides en pas animaties toe op specifieke dia's of elementen.
-5. **Wat zijn enkele veelvoorkomende problemen bij het starten met Aspose.Slides in Python?**
-   - Veelvoorkomende problemen zijn onder meer installatiefouten, onjuiste imports en problemen met de activering van licenties.
+
+**Wat is `EffectType` in Aspose.Slides?**  
+Dit is een opsomming van de verschillende animatie-effecten die u op presentaties kunt toepassen.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar. Voor uitgebreid testen of productiegebruik kunt u een tijdelijke of volledige licentie aanschaffen.
+
+**Is Python de enige taal die Aspose.Slides ondersteunt?**  
+Nee, het ondersteunt meerdere talen, waaronder .NET en Java.
+
+**Hoe integreer ik animaties in bestaande presentaties?**  
+Laad uw presentatie met de API van Aspose.Slides en pas animaties toe op specifieke dia's of elementen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het starten met Aspose.Slides in Python?**  
+Veelvoorkomende problemen zijn onder meer installatiefouten, onjuiste imports en problemen met de activering van licenties.
 
 ## Bronnen
 - [Aspose Slides-documentatie](https://reference.aspose.com/slides/python-net/)

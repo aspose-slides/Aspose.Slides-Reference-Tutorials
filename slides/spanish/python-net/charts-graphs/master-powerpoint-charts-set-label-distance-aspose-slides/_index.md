@@ -156,20 +156,20 @@ Los próximos pasos podrían incluir explorar otras opciones de personalización
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite la manipulación programática de archivos de PowerPoint en Python.
-   
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con limitaciones. Considere obtener una prueba gratuita o una licencia temporal.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite la manipulación programática de archivos de PowerPoint en Python.
 
-3. **¿Cómo manejo presentaciones grandes?**
-   - Optimice el uso de gráficos y aplique prácticas de gestión de memoria como se describe anteriormente.
-   
-4. **¿Qué tipos de gráficos puedo crear con Aspose.Slides?**
-   - Puede crear varios gráficos, como gráficos de columnas agrupadas, de líneas, circulares, etc., utilizando el `ChartType` enumeración.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una prueba gratuita o una licencia temporal.
 
-5. **¿Puede Aspose.Slides integrarse con otras bibliotecas de Python?**
-   - Sí, funciona bien con bibliotecas de procesamiento de datos como Pandas para la creación de gráficos dinámicos.
+**¿Cómo manejo presentaciones grandes?**  
+Optimice el uso de gráficos y aplique prácticas de gestión de memoria como se describe anteriormente.
+
+**¿Qué tipos de gráficos puedo crear con Aspose.Slides?**  
+Puede crear varios gráficos, como gráficos de columnas agrupadas, de líneas, circulares, etc., utilizando el `ChartType` enumeración.
+
+**¿Puede Aspose.Slides integrarse con otras bibliotecas de Python?**  
+Sí, funciona bien con bibliotecas de procesamiento de datos como Pandas para la creación de gráficos dinámicos.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

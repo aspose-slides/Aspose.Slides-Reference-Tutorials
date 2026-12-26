@@ -106,16 +106,22 @@ To further enhance your skills, explore other features of Aspose.Slides or integ
 **Next Steps:**
 Experiment with different font exclusions and see how they impact the final HTML output. Consider integrating these techniques into automated workflows to streamline document conversion processes.
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A powerful library to manipulate presentations in Java applications.
-2. **How do I obtain a license for long-term use?**
-   - Visit the [purchase page](https://purchase.aspose.com/buy) to buy or inquire about licensing options.
-3. **Can I exclude multiple fonts simultaneously?**
-   - Yes, add all font names you wish to exclude in the `fontNameExcludeList` array.
-4. **What should I do if my HTML output has missing fonts?**
-   - Ensure that your custom HTML controller is correctly configured and paths are accurately set.
-5. **Are there performance impacts when excluding fonts?**
-   - Performance can be affected by large font libraries; optimize as necessary using Aspose's memory management features.
+
+**What is Aspose.Slides for Java?**  
+A powerful library to manipulate presentations in Java applications.
+
+**How do I obtain a license for long-term use?**  
+Visit the [purchase page](https://purchase.aspose.com/buy) to buy or inquire about licensing options.
+
+**Can I exclude multiple fonts simultaneously?**  
+Yes, add all font names you wish to exclude in the `fontNameExcludeList` array.
+
+**What should I do if my HTML output has missing fonts?**  
+Ensure that your custom HTML controller is correctly configured and paths are accurately set.
+
+**Are there performance impacts when excluding fonts?**  
+Performance can be affected by large font libraries; optimize as necessary using Aspose's memory management features.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)
 - [Download Library](https://releases.aspose.com/slides/java/)

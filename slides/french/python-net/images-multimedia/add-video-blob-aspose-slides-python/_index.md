@@ -137,16 +137,20 @@ Prêt à aller plus loin ? Essayez d'implémenter cette solution dans votre pro
 
 ## Section FAQ
 
-1. **Puis-je ajouter plusieurs vidéos à une seule diapositive ?**
-   - Oui, vous pouvez insérer plusieurs images vidéo dans la même diapositive en répétant l'opération. `add_video_frame` méthode.
-2. **Quelles sont les restrictions de format de fichier pour les vidéos ?**
-   - Aspose.Slides prend en charge les formats courants tels que MP4 et AVI. Consultez la documentation spécifique pour connaître les mises à jour concernant les formats pris en charge.
-3. **Comment résoudre les problèmes de lecture dans PowerPoint ?**
-   - Assurez-vous que votre codec vidéo est compatible avec PowerPoint ou convertissez-le dans un format largement pris en charge.
-4. **Existe-t-il une limite à la taille de la vidéo pouvant être intégrée ?**
-   - Bien qu'Aspose.Slides gère bien les fichiers volumineux, tenez compte de la taille du fichier pour des raisons de performances et de portabilité.
-5. **Puis-je utiliser cette fonctionnalité dans d’autres applications Python ?**
-   - Absolument ! Cette fonctionnalité est polyvalente et peut être intégrée à tout projet Python nécessitant une manipulation de PowerPoint.
+**Puis-je ajouter plusieurs vidéos à une seule diapositive ?**  
+Oui, vous pouvez insérer plusieurs images vidéo dans la même diapositive en répétant l'opération. `add_video_frame` méthode.
+
+**Quelles sont les restrictions de format de fichier pour les vidéos ?**  
+Aspose.Slides prend en charge les formats courants tels que MP4 et AVI. Consultez la documentation spécifique pour connaître les mises à jour concernant les formats pris en charge.
+
+**Comment résoudre les problèmes de lecture dans PowerPoint ?**  
+Assurez-vous que votre codec vidéo est compatible avec PowerPoint ou convertissez-le dans un format largement pris en charge.
+
+**Existe-t-il une limite à la taille de la vidéo pouvant être intégrée ?**  
+Bien qu'Aspose.Slides gère bien les fichiers volumineux, tenez compte de la taille du fichier pour des raisons de performances et de portabilité.
+
+**Puis-je utiliser cette fonctionnalité dans d’autres applications Python ?**  
+Absolument ! Cette fonctionnalité est polyvalente et peut être intégrée à tout projet Python nécessitant une manipulation de PowerPoint.
 
 ## Ressources
 

@@ -130,20 +130,21 @@ Siguiendo esta guía, ha aprendido a recuperar y utilizar eficazmente los datos 
 ¿Listo para profundizar más? ¡Intenta implementar estas técnicas en tu próximo proyecto de PowerPoint!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una licencia temporal para Aspose.Slides?**
-   - Una licencia temporal le permite utilizar Aspose.Slides sin limitaciones de evaluación durante un período determinado.
-  
-2. **¿Cómo puedo solucionar el problema si no se recuperan los datos de la cámara?**
-   - Asegúrese de que la forma tenga efectos 3D aplicados y que sus índices hagan referencia correctamente a diapositivas y formas existentes.
 
-3. **¿Puedo recuperar datos de la cámara de todas las diapositivas a la vez?**
-   - Sí, puedes iterar a través de cada diapositiva para extraer las propiedades de la cámara para cada forma aplicable.
+**¿Qué es una licencia temporal para Aspose.Slides?**  
+Una licencia temporal le permite utilizar Aspose.Slides sin limitaciones de evaluación durante un período determinado.
 
-4. **¿Cuáles son algunas de las mejores prácticas al utilizar Aspose.Slides?**
-   - Administre siempre la memoria de forma eficaz eliminando los objetos de presentación y manejando las excepciones con elegancia.
+**¿Cómo puedo solucionar el problema si no se recuperan los datos de la cámara?**  
+Asegúrese de que la forma tenga efectos 3D aplicados y que sus índices hagan referencia correctamente a diapositivas y formas existentes.
 
-5. **¿Cómo la comprensión de datos 3D efectivos mejora las presentaciones?**
-   - Le permite refinar las animaciones, asegurándose de que se alineen con sus objetivos de narración visual.
+**¿Puedo recuperar datos de la cámara de todas las diapositivas a la vez?**  
+Sí, puedes iterar a través de cada diapositiva para extraer las propiedades de la cámara para cada forma aplicable.
+
+**¿Cuáles son algunas de las mejores prácticas al utilizar Aspose.Slides?**  
+Administre siempre la memoria de forma eficaz eliminando los objetos de presentación y manejando las excepciones con elegancia.
+
+**¿Cómo la comprensión de datos 3D efectivos mejora las presentaciones?**  
+Le permite refinar las animaciones, asegurándose de que se alineen con sus objetivos de narración visual.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

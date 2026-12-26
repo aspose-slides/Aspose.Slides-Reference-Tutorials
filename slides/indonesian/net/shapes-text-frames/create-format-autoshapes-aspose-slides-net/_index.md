@@ -157,20 +157,20 @@ Dalam tutorial ini, kami mengeksplorasi cara membuat dan memformat AutoShape dal
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan pengembang untuk membuat, mengedit, dan mengonversi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Anda dapat menginstalnya menggunakan manajer paket NuGet atau perintah CLI seperti dijelaskan di atas.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Anda dapat menginstalnya menggunakan manajer paket NuGet atau perintah CLI seperti dijelaskan di atas.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Lisensi sementara atau permanen direkomendasikan untuk fungsionalitas penuh.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Lisensi sementara atau permanen direkomendasikan untuk fungsionalitas penuh.
 
-4. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Periksa [dokumentasi resmi](https://reference.aspose.com/slides/net/) dan forum untuk berbagai kasus penggunaan dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Periksa [dokumentasi resmi](https://reference.aspose.com/slides/net/) dan forum untuk berbagai kasus penggunaan dan contoh kode.
 
-5. **Dukungan apa yang tersedia jika saya menemui masalah?**
-   - Anda dapat mencari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
+**Dukungan apa yang tersedia jika saya menemui masalah?**  
+Anda dapat mencari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Sumber daya
 

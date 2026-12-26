@@ -192,16 +192,20 @@ Ontdek andere functies van Aspose.Slides of integreer het in grotere projecten o
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn directorypad correct is?** 
-   - Controleer altijd het pad door te controleren of het bestaat met behulp van `File.exists()` voordat je aan de schepping begint.
-2. **Kan ik verschillende tekstopmaken toepassen in Aspose.Slides?**
-   - Ja, u kunt verschillende opmaakopties, zoals lettertype, grootte en kleur, aanpassen.
-3. **Wat moet ik doen als mijn presentatie niet kan worden opgeslagen?**
-   - Controleer of de directory bestaat of schrijfbaar is, en controleer of er fouten zijn opgetreden tijdens het opslaan.
-4. **Hoe kan ik deze tutorial uitbreiden voor complexere presentaties?**
-   - Experimenteer met het toevoegen van meerdere dia's en vormen of integreer multimedia-elementen met de uitgebreide API van Aspose.Slides.
-5. **Waar kan ik aanvullende bronnen vinden om Aspose.Slides te leren?**
-   - Bezoek de officiële documentatie op [Aspose-documentatie](https://reference.aspose.com/slides/java/).
+**Hoe zorg ik ervoor dat mijn directorypad correct is?**  
+Controleer altijd het pad door te controleren of het bestaat met behulp van `File.exists()` voordat je aan de schepping begint.
+
+**Kan ik verschillende tekstopmaken toepassen in Aspose.Slides?**  
+Ja, u kunt verschillende opmaakopties, zoals lettertype, grootte en kleur, aanpassen.
+
+**Wat moet ik doen als mijn presentatie niet kan worden opgeslagen?**  
+Controleer of de directory bestaat of schrijfbaar is, en controleer of er fouten zijn opgetreden tijdens het opslaan.
+
+**Hoe kan ik deze tutorial uitbreiden voor complexere presentaties?**  
+Experimenteer met het toevoegen van meerdere dia's en vormen of integreer multimedia-elementen met de uitgebreide API van Aspose.Slides.
+
+**Waar kan ik aanvullende bronnen vinden om Aspose.Slides te leren?**  
+Bezoek de officiële documentatie op [Aspose-documentatie](https://reference.aspose.com/slides/java/).
 
 ## Bronnen
 - **Documentatie:** Ontdek de uitgebreide gids

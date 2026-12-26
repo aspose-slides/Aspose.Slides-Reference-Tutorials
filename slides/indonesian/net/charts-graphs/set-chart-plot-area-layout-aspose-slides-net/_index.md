@@ -125,16 +125,21 @@ Anda telah mempelajari cara mengatur tata letak area plot bagan di PowerPoint me
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk bereksperimen dengan jenis bagan tambahan atau mengintegrasikan solusi Anda ke dalam proyek yang lebih besar. Kemungkinannya tidak terbatas!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides tanpa lisensi komersial?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fungsionalitasnya.
-2. **Format apa yang didukung Aspose.Slides?**
-   - Selain file PowerPoint, ia mendukung format lain seperti PDF dan SVG.
-3. **Apakah .NET Core didukung oleh Aspose.Slides?**
-   - Tentu saja, Aspose.Slides kompatibel dengan .NET Framework dan .NET Core.
-4. **Bagaimana saya dapat menyesuaikan jenis bagan dalam presentasi saya?**
-   - Menggunakan `ChartType` enumerasi untuk menentukan gaya bagan yang berbeda saat menambahkan bagan baru.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/slides/net/) dan menjelajahi forum komunitas untuk contoh kode.
+
+**Dapatkah saya menggunakan Aspose.Slides tanpa lisensi komersial?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fungsionalitasnya.
+
+**Format apa yang didukung Aspose.Slides?**  
+Selain file PowerPoint, ia mendukung format lain seperti PDF dan SVG.
+
+**Apakah .NET Core didukung oleh Aspose.Slides?**  
+Tentu saja, Aspose.Slides kompatibel dengan .NET Framework dan .NET Core.
+
+**Bagaimana saya dapat menyesuaikan jenis bagan dalam presentasi saya?**  
+Menggunakan `ChartType` enumerasi untuk menentukan gaya bagan yang berbeda saat menambahkan bagan baru.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/slides/net/) dan menjelajahi forum komunitas untuk contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

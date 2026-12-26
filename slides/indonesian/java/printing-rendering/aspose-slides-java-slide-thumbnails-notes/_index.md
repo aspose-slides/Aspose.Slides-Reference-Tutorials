@@ -135,16 +135,22 @@ Untuk mengoptimalkan kinerja saat menggunakan Aspose.Slides:
 ## Kesimpulan
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menggunakan Aspose.Slides untuk Java untuk membuat gambar mini slide dengan catatan dan mengubah font default. Fitur-fitur ini dapat sangat meningkatkan proses manajemen presentasi dalam berbagai aplikasi. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan opsi rendering lain yang tersedia dalam Aspose.Slides.
 ## Bagian FAQ
-1. **Bisakah saya mengubah ukuran font saat menetapkan font standar default?**
-   - Ya, Anda dapat menyesuaikan ukuran dan gaya font dengan mengakses elemen teks tertentu dalam slide.
-2. **Dapatkah saya menampilkan gambar mini pada semua slide presentasi?**
-   - Tentu saja! Ulangi setiap slide menggunakan `pres.getSlides().size()` dan menerapkan logika rendering sebagaimana mestinya.
-3. **Bagaimana cara menangani pengecualian saat menyimpan gambar?**
-   - Gunakan blok try-catch di sekitar kode penyimpan gambar Anda untuk mengelola potensi IOExceptions dengan baik.
-4. **Bisakah Aspose.Slides digunakan dengan bahasa pemrograman lain?**
-   - Ya, ini mendukung banyak bahasa termasuk .NET, C++, dan banyak lagi.
-5. **Apa saja pilihan lisensi untuk menggunakan Aspose.Slides di luar masa uji coba?**
-   - Anda dapat membeli lisensi atau memilih model berbasis langganan untuk membuka fitur lengkap.
+
+**Bisakah saya mengubah ukuran font saat menetapkan font standar default?**  
+Ya, Anda dapat menyesuaikan ukuran dan gaya font dengan mengakses elemen teks tertentu dalam slide.
+
+**Dapatkah saya menampilkan gambar mini pada semua slide presentasi?**  
+Tentu saja! Ulangi setiap slide menggunakan `pres.getSlides().size()` dan menerapkan logika rendering sebagaimana mestinya.
+
+**Bagaimana cara menangani pengecualian saat menyimpan gambar?**  
+Gunakan blok try-catch di sekitar kode penyimpan gambar Anda untuk mengelola potensi IOExceptions dengan baik.
+
+**Bisakah Aspose.Slides digunakan dengan bahasa pemrograman lain?**  
+Ya, ini mendukung banyak bahasa termasuk .NET, C++, dan banyak lagi.
+
+**Apa saja pilihan lisensi untuk menggunakan Aspose.Slides di luar masa uji coba?**  
+Anda dapat membeli lisensi atau memilih model berbasis langganan untuk membuka fitur lengkap.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Unduh Versi Terbaru](https://releases.aspose.com/slides/java/)

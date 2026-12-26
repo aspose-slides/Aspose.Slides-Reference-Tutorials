@@ -146,20 +146,20 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes áttanulmányoz
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzióval kezdheti a könyvtár képességeinek felmérését.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzióval kezdheti a könyvtár képességeinek felmérését.
 
-2. **Hogyan kezelhetem a különböző SmartArt-elrendezéseket?**
-   - Használjon feltételes ellenőrzéseket a következőn: `smartArt.Layout` hogy ennek megfelelően feldolgozza a különböző elrendezési típusokat.
+**Hogyan kezelhetem a különböző SmartArt-elrendezéseket?**  
+Használjon feltételes ellenőrzéseket a következőn: `smartArt.Layout` hogy ennek megfelelően feldolgozza a különböző elrendezési típusokat.
 
-3. **Mit tegyek, ha a prezentációm nem töltődik be?**
-   - Ellenőrizze a fájl elérési útját, és keressen hozzáférési jogosultságokkal kapcsolatos problémákat.
+**Mit tegyek, ha a prezentációm nem töltődik be?**  
+Ellenőrizze a fájl elérési útját, és keressen hozzáférési jogosultságokkal kapcsolatos problémákat.
 
-4. **Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-   - Számos PowerPoint formátumot támogat, de mindig ellenőrizze a kompatibilitást a legújabb verzióval.
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+Számos PowerPoint formátumot támogat, de mindig ellenőrizze a kompatibilitást a legújabb verzióval.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy fájlok feldolgozásakor?**
-   - Koncentrálj a szükséges diákra és alakzatokra, kezeld körültekintően az erőforrásokat, és vedd figyelembe az aszinkron műveleteket.
+**Hogyan optimalizálhatom a teljesítményt nagy fájlok feldolgozásakor?**  
+Koncentrálj a szükséges diákra és alakzatokra, kezeld körültekintően az erőforrásokat, és vedd figyelembe az aszinkron műveleteket.
 
 ## Erőforrás
 

@@ -144,20 +144,20 @@ PowerPoint işlemenizi bir üst seviyeye taşımaya hazır mısınız? Bu teknik
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides ne için kullanılır?**
-   - Java'da programlı olarak sunumlar oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphanedir.
+**Java için Aspose.Slides ne için kullanılır?**  
+Java'da programlı olarak sunumlar oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphanedir.
 
-2. **Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için slaytları sırayla işleyin ve kaynakları derhal serbest bırakın.
+**Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için slaytları sırayla işleyin ve kaynakları derhal serbest bırakın.
 
-3. **Bir slayttaki tüm şekillerden resim çıkarabilir miyim?**
-   - Evet, ancak şekil türünü kullanarak kontrol ettiğinizden emin olun `getShapeType()` Bir görüntüyü çıkarmadan önce.
+**Bir slayttaki tüm şekillerden resim çıkarabilir miyim?**  
+Evet, ancak şekil türünü kullanarak kontrol ettiğinizden emin olun `getShapeType()` Bir görüntüyü çıkarmadan önce.
 
-4. **Farklı resim formatları için destek var mı?**
-   - Aspose.Slides, PNG, JPEG, BMP vb. gibi çeşitli resim formatlarını destekler. `ImageFormat` sınıf.
+**Farklı resim formatları için destek var mı?**  
+Aspose.Slides, PNG, JPEG, BMP vb. gibi çeşitli resim formatlarını destekler. `ImageFormat` sınıf.
 
-5. **Uygulama sırasında hatalarla karşılaşırsam ne olur?**
-   - Dosya yolları gibi yaygın sorunları kontrol edin ve şekillerin çıkarmadan önce resim içerdiğinden emin olun.
+**Uygulama sırasında hatalarla karşılaşırsam ne olur?**  
+Dosya yolları gibi yaygın sorunları kontrol edin ve şekillerin çıkarmadan önce resim içerdiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

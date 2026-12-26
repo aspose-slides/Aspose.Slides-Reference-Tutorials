@@ -108,16 +108,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kérhetsz le téglalap alakú koord
 következő lépések közé tartozhat az Aspose.Slides egyéb funkcióinak felfedezése, például az alakzatok manipulálása vagy a felhőalapú tárolási megoldásokkal való integráció a munkafolyamatok jobb automatizálása érdekében.
 
 ## GYIK szekció
-1. **Mi a bekezdéskoordináták lekérésének elsődleges felhasználási esete?**
-   - A szöveg pontos elhelyezésének elérése az automatizált PowerPoint generálásban és testreszabásban.
-2. **Használható ez a funkció az Aspose.Slides régebbi verzióival?**
-   - Ez az oktatóanyag a 21.10-es vagy újabb verziót használja; ellenőrizze a kompatibilitást, ha korábbi verziót használ.
-3. **Hogyan kezelhetek több bekezdést egyetlen alakzaton belül?**
-   - Ismételje át a `textFrame.Paragraphs` gyűjtés és alkalmazása `GetRect()` módszert minden bekezdéshez.
-4. **Mit tegyek, ha a szövegkoordinátáim nem pontosak?**
-   - Ellenőrizze, hogy a diaindex, az alakzatindexek és a bekezdés-hozzáférési metódusok helyesen vannak-e implementálva.
-5. **Vannak-e korlátozások a bekezdéskoordináták lekérésekor?**
-   - Győződjön meg arról, hogy a bemutatója nem sérült, és hogy minden dia tartalmazza a várt alakzatokat szövegkeretekkel.
+
+**Mi a bekezdéskoordináták lekérésének elsődleges felhasználási esete?**  
+A szöveg pontos elhelyezésének elérése az automatizált PowerPoint generálásban és testreszabásban.
+
+**Használható ez a funkció az Aspose.Slides régebbi verzióival?**  
+Ez az oktatóanyag a 21.10-es vagy újabb verziót használja; ellenőrizze a kompatibilitást, ha korábbi verziót használ.
+
+**Hogyan kezelhetek több bekezdést egyetlen alakzaton belül?**  
+Ismételje át a `textFrame.Paragraphs` gyűjtés és alkalmazása `GetRect()` módszert minden bekezdéshez.
+
+**Mit tegyek, ha a szövegkoordinátáim nem pontosak?**  
+Ellenőrizze, hogy a diaindex, az alakzatindexek és a bekezdés-hozzáférési metódusok helyesen vannak-e implementálva.
+
+**Vannak-e korlátozások a bekezdéskoordináták lekérésekor?**  
+Győződjön meg arról, hogy a bemutatója nem sérült, és hogy minden dia tartalmazza a várt alakzatokat szövegkeretekkel.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -158,20 +158,20 @@ You’ve now explored how to automate the creation of directories and PowerPoint
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Slides for .NET?**
-   - It’s used for creating, modifying, and converting PowerPoint presentations programmatically.
+**What is the primary use of Aspose.Slides for .NET?**  
+It’s used for creating, modifying, and converting PowerPoint presentations programmatically.
 
-2. **How do I check if a directory exists in C#?**
-   - Use `Directory.Exists(path)` to verify the existence of a directory.
+**How do I check if a directory exists in C#?**  
+Use `Directory.Exists(path)` to verify the existence of a directory.
 
-3. **Can I add different shapes other than rectangles?**
-   - Yes, Aspose.Slides supports various shape types such as ellipses and lines.
+**Can I add different shapes other than rectangles?**  
+Yes, Aspose.Slides supports various shape types such as ellipses and lines.
 
-4. **What is the difference between saving presentations in PPTX vs. PDF format?**
-   - PPTX retains slide animations and transitions while PDFs are static but universally viewable.
+**What is the difference between saving presentations in PPTX vs. PDF format?**  
+PPTX retains slide animations and transitions while PDFs are static but universally viewable.
 
-5. **How do I handle memory management with Aspose.Slides?**
-   - Use `using` statements to automatically dispose of objects when they’re no longer needed.
+**How do I handle memory management with Aspose.Slides?**  
+Use `using` statements to automatically dispose of objects when they’re no longer needed.
 
 ## Resources
 

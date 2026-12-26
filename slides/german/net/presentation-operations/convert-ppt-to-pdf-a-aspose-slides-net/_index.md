@@ -146,16 +146,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie PowerPoint-Präsentationen mit Asp
 **Nächste Schritte:** Versuchen Sie, diese Lösungen in einem kleinen Projekt zu implementieren, um ihre Auswirkungen besser zu verstehen.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen PDF/A-1a und PDF/A-1b?**
-   - PDF/A-1a konzentriert sich auf die Archivierung und stellt sicher, dass Dokumente im Laufe der Zeit unverändert bleiben, während PDF/A-1b die Zugänglichkeit durch Tagging gewährleistet.
-2. **Wie erhalte ich eine Lizenz für Aspose.Slides?**
-   - Sie können eine kostenlose Testversion beantragen oder eine temporäre/vollständige Lizenz erwerben von der [Aspose-Website](https://purchase.aspose.com/buy).
-3. **Kann ich diese Lösung in der Stapelverarbeitung verwenden?**
-   - Ja, Sie können das Speichern mehrerer Präsentationen automatisieren, indem Sie die Dateien durchlaufen und diese Methoden anwenden.
-4. **Ist Aspose.Slides mit allen Versionen von .NET kompatibel?**
-   - Es ist mit den meisten aktuellen .NET-Frameworks kompatibel. Überprüfen Sie immer die offizielle Dokumentation auf spezifische Kompatibilitätsdetails.
-5. **Welche Probleme treten häufig bei der Konvertierung in das PDF/A-Format auf?**
-   - Probleme können durch nicht unterstützte Schriftarten oder fehlende Metadaten entstehen. Stellen Sie sicher, dass Ihre Dokumente richtig gekennzeichnet und konfiguriert sind.
+
+**Was ist der Unterschied zwischen PDF/A-1a und PDF/A-1b?**  
+PDF/A-1a konzentriert sich auf die Archivierung und stellt sicher, dass Dokumente im Laufe der Zeit unverändert bleiben, während PDF/A-1b die Zugänglichkeit durch Tagging gewährleistet.
+
+**Wie erhalte ich eine Lizenz für Aspose.Slides?**  
+Sie können eine kostenlose Testversion beantragen oder eine temporäre/vollständige Lizenz erwerben von der [Aspose-Website](https://purchase.aspose.com/buy).
+
+**Kann ich diese Lösung in der Stapelverarbeitung verwenden?**  
+Ja, Sie können das Speichern mehrerer Präsentationen automatisieren, indem Sie die Dateien durchlaufen und diese Methoden anwenden.
+
+**Ist Aspose.Slides mit allen Versionen von .NET kompatibel?**  
+Es ist mit den meisten aktuellen .NET-Frameworks kompatibel. Überprüfen Sie immer die offizielle Dokumentation auf spezifische Kompatibilitätsdetails.
+
+**Welche Probleme treten häufig bei der Konvertierung in das PDF/A-Format auf?**  
+Probleme können durch nicht unterstützte Schriftarten oder fehlende Metadaten entstehen. Stellen Sie sicher, dass Ihre Dokumente richtig gekennzeichnet und konfiguriert sind.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

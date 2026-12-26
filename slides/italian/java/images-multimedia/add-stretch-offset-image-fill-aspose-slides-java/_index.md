@@ -148,16 +148,21 @@ Per approfondire ulteriormente, potresti provare a sperimentare altre funzionali
 - Esplora il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per funzionalità più avanzate.
 
 ## Sezione FAQ
-1. **Come faccio ad applicare uno scostamento di estensione a più diapositive?**
-   - Scorrere la raccolta di diapositive e ripetere il processo per ogni diapositiva.
-2. **Posso usare questa funzionalità con altri formati di immagine?**
-   - Sì, Aspose.Slides supporta vari formati di immagine come PNG, JPEG e BMP.
-3. **Cosa succede se la mia presentazione si blocca durante l'elaborazione?**
-   - Assicurare un'allocazione di memoria sufficiente e controllare i percorsi dei file per individuare eventuali errori.
-4. **Come faccio ad aggiornare una diapositiva esistente con un nuovo riempimento immagine?**
-   - Accedi alla diapositiva desiderata e sostituisci la cornice dell'immagine corrente utilizzando `addPictureFrame`.
-5. **C'è un limite al numero di immagini che posso aggiungere?**
-   - Le prestazioni possono variare in base alle risorse del sistema, ma Aspose.Slides gestisce in modo efficiente le presentazioni di grandi dimensioni.
+
+**Come faccio ad applicare uno scostamento di estensione a più diapositive?**  
+Scorrere la raccolta di diapositive e ripetere il processo per ogni diapositiva.
+
+**Posso usare questa funzionalità con altri formati di immagine?**  
+Sì, Aspose.Slides supporta vari formati di immagine come PNG, JPEG e BMP.
+
+**Cosa succede se la mia presentazione si blocca durante l'elaborazione?**  
+Assicurare un'allocazione di memoria sufficiente e controllare i percorsi dei file per individuare eventuali errori.
+
+**Come faccio ad aggiornare una diapositiva esistente con un nuovo riempimento immagine?**  
+Accedi alla diapositiva desiderata e sostituisci la cornice dell'immagine corrente utilizzando `addPictureFrame`.
+
+**C'è un limite al numero di immagini che posso aggiungere?**  
+Le prestazioni possono variare in base alle risorse del sistema, ma Aspose.Slides gestisce in modo efficiente le presentazioni di grandi dimensioni.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)

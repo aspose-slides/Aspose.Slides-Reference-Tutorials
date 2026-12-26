@@ -123,16 +123,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Triển khai giải pháp này và
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép thao tác và quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-3. **Tôi có thể mở cả tệp .ppt không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint bao gồm .ppt và .pptx.
-4. **Tôi phải làm gì nếu số lượng slide không chính xác?**
-   - Đảm bảo tệp thuyết trình của bạn không bị hỏng và bạn đang sử dụng phiên bản mới nhất của Aspose.Slides.
-5. **Bản dùng thử miễn phí có hạn chế gì không?**
-   - Bản dùng thử miễn phí có thể có một số hạn chế về tính năng, những hạn chế này sẽ được gỡ bỏ khi bạn mua giấy phép hoặc có được giấy phép tạm thời.
+**Aspose.Slides cho Python là gì?**  
+Đây là một thư viện mạnh mẽ cho phép thao tác và quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Tôi có thể mở cả tệp .ppt không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint bao gồm .ppt và .pptx.
+
+**Tôi phải làm gì nếu số lượng slide không chính xác?**  
+Đảm bảo tệp thuyết trình của bạn không bị hỏng và bạn đang sử dụng phiên bản mới nhất của Aspose.Slides.
+
+**Bản dùng thử miễn phí có hạn chế gì không?**  
+Bản dùng thử miễn phí có thể có một số hạn chế về tính năng, những hạn chế này sẽ được gỡ bỏ khi bạn mua giấy phép hoặc có được giấy phép tạm thời.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

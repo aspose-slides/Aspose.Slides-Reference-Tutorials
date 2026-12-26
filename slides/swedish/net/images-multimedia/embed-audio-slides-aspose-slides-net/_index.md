@@ -139,16 +139,20 @@ Redo att ta det vidare? Utforska fler funktioner i Aspose.Slides eller prova att
 
 ## FAQ-sektion
 
-1. **Kan jag bädda in video tillsammans med ljud med Aspose.Slides?**
-   - Ja, du kan lägga till videobildrutor på liknande sätt genom att använda `AddVideoFrameEmbedded` metod.
-2. **Vilka format stöds för inbäddat ljud?**
-   - Vanliga format som MP3 och WAV stöds vanligtvis.
-3. **Hur hanterar jag undantag under filoperationer?**
-   - Använd try-catch-block för att hantera undantag relaterade till filåtkomst eller I/O-problem.
-4. **Är det möjligt att automatisera den här processen för flera presentationer?**
-   - Ja, du kan loopa igenom en samling presentationsfiler och tillämpa samma logik.
-5. **Kan Aspose.Slides köras i vilken .NET-miljö som helst?**
-   - Den stöder olika versioner av .NET Framework och .NET Core, vilket gör den mångsidig för olika miljöer.
+**Kan jag bädda in video tillsammans med ljud med Aspose.Slides?**  
+Ja, du kan lägga till videobildrutor på liknande sätt genom att använda `AddVideoFrameEmbedded` metod.
+
+**Vilka format stöds för inbäddat ljud?**  
+Vanliga format som MP3 och WAV stöds vanligtvis.
+
+**Hur hanterar jag undantag under filoperationer?**  
+Använd try-catch-block för att hantera undantag relaterade till filåtkomst eller I/O-problem.
+
+**Är det möjligt att automatisera den här processen för flera presentationer?**  
+Ja, du kan loopa igenom en samling presentationsfiler och tillämpa samma logik.
+
+**Kan Aspose.Slides köras i vilken .NET-miljö som helst?**  
+Den stöder olika versioner av .NET Framework och .NET Core, vilket gör den mångsidig för olika miljöer.
 
 ## Resurser
 

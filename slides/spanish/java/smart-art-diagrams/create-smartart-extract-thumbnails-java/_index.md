@@ -141,16 +141,21 @@ Hemos explicado cómo crear un gráfico SmartArt en una presentación con Aspose
 ¡Le invitamos a experimentar con estas capacidades y descubrir cómo pueden satisfacer mejor sus necesidades!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Java?**
-   - Puede instalarlo a través de Maven, Gradle o descarga directa como se muestra en la sección de configuración.
-2. **¿Puedo personalizar el diseño de las formas SmartArt?**
-   - Sí, Aspose.Slides admite varios diseños como BasicCycle, que puedes explorar más a fondo en su documentación.
-3. **¿Cuáles son algunos problemas comunes al extraer miniaturas?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas o errores de permisos; asegúrese de que el directorio de salida esté configurado correctamente.
-4. **¿Es posible utilizar esta función con otros marcos de Java?**
-   - ¡Por supuesto! Aspose.Slides se puede integrar en cualquier proyecto Java, independientemente del framework utilizado.
-5. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Considere dividir las tareas y desechar adecuadamente los objetos después del procesamiento para administrar el uso de la memoria de manera efectiva.
+
+**¿Cómo instalo Aspose.Slides para Java?**  
+Puede instalarlo a través de Maven, Gradle o descarga directa como se muestra en la sección de configuración.
+
+**¿Puedo personalizar el diseño de las formas SmartArt?**  
+Sí, Aspose.Slides admite varios diseños como BasicCycle, que puedes explorar más a fondo en su documentación.
+
+**¿Cuáles son algunos problemas comunes al extraer miniaturas?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o errores de permisos; asegúrese de que el directorio de salida esté configurado correctamente.
+
+**¿Es posible utilizar esta función con otros marcos de Java?**  
+¡Por supuesto! Aspose.Slides se puede integrar en cualquier proyecto Java, independientemente del framework utilizado.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere dividir las tareas y desechar adecuadamente los objetos después del procesamiento para administrar el uso de la memoria de manera efectiva.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

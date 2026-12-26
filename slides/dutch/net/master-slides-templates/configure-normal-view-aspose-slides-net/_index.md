@@ -145,16 +145,21 @@ Het beheersen van de normale weergavestatusconfiguratie met Aspose.Slides verbet
 **Volgende stappen:** Ontdek de verdere aanpassingsopties in Aspose.Slides of integreer deze technieken in uw bestaande projecten voor meer betrokkenheid van gebruikers en meer duidelijkheid.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet UI zoals hierboven beschreven.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of gekochte licentie aan te vragen om alle functies te ontgrendelen.
-3. **Wat zijn enkele veelvoorkomende problemen bij het configureren van weergave-eigenschappen?**
-   - Zorg ervoor dat uw presentatiepad correct is en gooi altijd weg `Presentation` objecten op de juiste manier om geheugenlekken te voorkomen.
-4. **Hoe los ik weergaveproblemen in presentaties op?**
-   - Controleer de instellingen die zijn toegepast op de weergave-eigenschappen nogmaals en test ze op verschillende apparaten om te zien of ze consistent zijn.
-5. **Kan Aspose.Slides worden geïntegreerd met andere systemen?**
-   - Ja, het biedt uitgebreide API's die kunnen worden gebruikt in combinatie met databases, webservices of aangepaste applicaties.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet UI zoals hierboven beschreven.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of gekochte licentie aan te vragen om alle functies te ontgrendelen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het configureren van weergave-eigenschappen?**  
+Zorg ervoor dat uw presentatiepad correct is en gooi altijd weg `Presentation` objecten op de juiste manier om geheugenlekken te voorkomen.
+
+**Hoe los ik weergaveproblemen in presentaties op?**  
+Controleer de instellingen die zijn toegepast op de weergave-eigenschappen nogmaals en test ze op verschillende apparaten om te zien of ze consistent zijn.
+
+**Kan Aspose.Slides worden geïntegreerd met andere systemen?**  
+Ja, het biedt uitgebreide API's die kunnen worden gebruikt in combinatie met databases, webservices of aangepaste applicaties.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

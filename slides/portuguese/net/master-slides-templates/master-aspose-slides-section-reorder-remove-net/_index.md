@@ -154,20 +154,20 @@ Pronto para experimentar? Implemente essas soluções hoje mesmo e assuma o cont
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a função principal do Aspose.Slides para .NET?**
-   - É uma biblioteca que permite a manipulação de apresentações do PowerPoint usando C#.
+**Qual é a função principal do Aspose.Slides para .NET?**  
+É uma biblioteca que permite a manipulação de apresentações do PowerPoint usando C#.
 
-2. **Posso reordenar seções em qualquer formato de arquivo de apresentação?**
-   - Sim, o Aspose.Slides suporta vários formatos como PPTX e PDF.
+**Posso reordenar seções em qualquer formato de arquivo de apresentação?**  
+Sim, o Aspose.Slides suporta vários formatos como PPTX e PDF.
 
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Utilize dicas de desempenho, como otimizar o uso de recursos e gerenciar a memória de forma eficaz.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Utilize dicas de desempenho, como otimizar o uso de recursos e gerenciar a memória de forma eficaz.
 
-4. **O que devo fazer se uma seção não se mover como esperado?**
-   - Verifique seus índices e certifique-se de que o caminho do arquivo de apresentação esteja correto.
+**O que devo fazer se uma seção não se mover como esperado?**  
+Verifique seus índices e certifique-se de que o caminho do arquivo de apresentação esteja correto.
 
-5. **É possível integrar o Aspose.Slides com outros aplicativos?**
-   - Com certeza, o Aspose.Slides pode ser integrado a soluções de software personalizadas para aprimorar os recursos de processamento de documentos.
+**É possível integrar o Aspose.Slides com outros aplicativos?**  
+Com certeza, o Aspose.Slides pode ser integrado a soluções de software personalizadas para aprimorar os recursos de processamento de documentos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

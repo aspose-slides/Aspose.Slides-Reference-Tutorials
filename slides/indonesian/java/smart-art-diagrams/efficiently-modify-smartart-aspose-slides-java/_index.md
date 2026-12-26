@@ -173,20 +173,20 @@ Siap menerapkan solusi ini dalam proyek Anda sendiri? Cobalah Aspose.Slides untu
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Java digunakan?**
-   - Aspose.Slides untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan menyimpan presentasi PowerPoint secara terprogram.
+**Untuk apa Aspose.Slides for Java digunakan?**  
+Aspose.Slides untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan menyimpan presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara mengidentifikasi bentuk SmartArt di slide saya?**
-   - Ulangi bentuk slide menggunakan `slide.getShapes()` dan periksa apakah setiap bentuk adalah contoh dari `ISmartArt`.
+**Bagaimana cara mengidentifikasi bentuk SmartArt di slide saya?**  
+Ulangi bentuk slide menggunakan `slide.getShapes()` dan periksa apakah setiap bentuk adalah contoh dari `ISmartArt`.
 
-3. **Bisakah saya mengubah properti simpul SmartArt seperti warna atau teks?**
-   - Ya, Aspose.Slides menyediakan metode untuk memodifikasi berbagai aspek node SmartArt, termasuk tampilan dan kontennya.
+**Bisakah saya mengubah properti simpul SmartArt seperti warna atau teks?**  
+Ya, Aspose.Slides menyediakan metode untuk memodifikasi berbagai aspek node SmartArt, termasuk tampilan dan kontennya.
 
-4. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan Anda telah menentukan jalur yang benar untuk direktori keluaran Anda dan aplikasi Anda memiliki izin menulis ke lokasi tersebut.
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan Anda telah menentukan jalur yang benar untuk direktori keluaran Anda dan aplikasi Anda memiliki izin menulis ke lokasi tersebut.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses presentasi besar?**
-   - Buang `Presentation` objek segera setelah tidak lagi diperlukan, dan buat profil kode Anda untuk menemukan dan mengatasi segala inefisiensi.
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses presentasi besar?**  
+Buang `Presentation` objek segera setelah tidak lagi diperlukan, dan buat profil kode Anda untuk menemukan dan mengatasi segala inefisiensi.
 
 ## Sumber daya
 

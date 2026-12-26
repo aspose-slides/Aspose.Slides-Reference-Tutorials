@@ -131,20 +131,20 @@ Ce tutoriel vous a permis de gérer les propriétés de biseau des formes 3D dan
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque permettant la manipulation de fichiers PowerPoint par programmation avec Python.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque permettant la manipulation de fichiers PowerPoint par programmation avec Python.
 
-2. **Comment installer Aspose.Slides ?**
-   - Installer via pip : `pip install aspose.slides`.
+**Comment installer Aspose.Slides ?**  
+Installer via pip : `pip install aspose.slides`.
 
-3. **Puis-je utiliser cette fonctionnalité sans acheter Aspose.Slides ?**
-   - Oui, commencez par un essai gratuit pour tester la fonctionnalité.
+**Puis-je utiliser cette fonctionnalité sans acheter Aspose.Slides ?**  
+Oui, commencez par un essai gratuit pour tester la fonctionnalité.
 
-4. **Quelles sont les propriétés de biseau dans PowerPoint ?**
-   - Ils ajoutent de la profondeur et de la texture en modifiant les bords de la forme.
+**Quelles sont les propriétés de biseau dans PowerPoint ?**  
+Ils ajoutent de la profondeur et de la texture en modifiant les bords de la forme.
 
-5. **Comment gérer plusieurs diapositives ou formes ?**
-   - Utilisez des boucles pour parcourir les diapositives et les formes dans vos fichiers de présentation.
+**Comment gérer plusieurs diapositives ou formes ?**  
+Utilisez des boucles pour parcourir les diapositives et les formes dans vos fichiers de présentation.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

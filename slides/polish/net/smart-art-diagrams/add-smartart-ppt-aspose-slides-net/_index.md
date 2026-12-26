@@ -158,16 +158,21 @@ W tym samouczku nauczysz się, jak utworzyć nową prezentację, dodać grafikę
 **Następne kroki:** Eksperymentuj z różnymi układami SmartArt i poznaj dodatkowe funkcje biblioteki Aspose.Slides, aby jeszcze bardziej udoskonalić swoje prezentacje.
 
 ## Sekcja FAQ (H2)
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, dostępna jest wersja próbna. Aby uzyskać pełną funkcjonalność, rozważ zakup lub uzyskanie tymczasowej licencji.
-2. **Jak dostosować kolory SmartArt w Aspose.Slides?**
-   - Użyj `ISmartArtNode` właściwości umożliwiające programowe ustawianie kolorów i stylów specyficznych dla węzłów.
-3. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Obsługuje najnowsze formaty, zapewniając kompatybilność z różnymi wersjami programu PowerPoint.
-4. **Czy mogę zintegrować Aspose.Slides z innymi bibliotekami .NET?**
-   - Tak, integruje się bezproblemowo z różnymi technologiami .NET, zapewniając rozszerzoną funkcjonalność.
-5. **Jak rozwiązywać typowe problemy ze SmartArtami w Aspose.Slides?**
-   - Przejrzyj dokumentację i fora, aby znaleźć rozwiązania typowych problemów lub błędów napotkanych w trakcie wdrażania.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, dostępna jest wersja próbna. Aby uzyskać pełną funkcjonalność, rozważ zakup lub uzyskanie tymczasowej licencji.
+
+**Jak dostosować kolory SmartArt w Aspose.Slides?**  
+Użyj `ISmartArtNode` właściwości umożliwiające programowe ustawianie kolorów i stylów specyficznych dla węzłów.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Obsługuje najnowsze formaty, zapewniając kompatybilność z różnymi wersjami programu PowerPoint.
+
+**Czy mogę zintegrować Aspose.Slides z innymi bibliotekami .NET?**  
+Tak, integruje się bezproblemowo z różnymi technologiami .NET, zapewniając rozszerzoną funkcjonalność.
+
+**Jak rozwiązywać typowe problemy ze SmartArtami w Aspose.Slides?**  
+Przejrzyj dokumentację i fora, aby znaleźć rozwiązania typowych problemów lub błędów napotkanych w trakcie wdrażania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/net/)

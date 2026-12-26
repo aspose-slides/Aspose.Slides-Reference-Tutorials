@@ -166,16 +166,21 @@ Anda kini telah menguasai cara mengendalikan anotasi tinta selama ekspor PDF den
 Siap menerapkan solusi ini dalam proyek Anda? Cobalah dan lihat bagaimana solusi ini mengubah proses manajemen dokumen Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menyembunyikan anotasi tinta saat mengekspor ke PDF menggunakan Aspose.Slides untuk .NET?**
-   - Mengatur `HideInk` untuk benar dalam `PdfOptions`.
-2. **Dapatkah saya mengonfigurasi pengaturan Operasi Raster untuk objek tinta di Aspose.Slides?**
-   - Ya, gunakan `InterpretMaskOpAsOpacity` properti dalam `InkOptions`.
-3. **Apa saja masalah umum saat mengekspor presentasi dengan Aspose.Slides?**
-   - Masalah umum meliputi jalur berkas yang salah dan penggunaan sumber daya yang tidak optimal.
-4. **Bagaimana cara mengelola memori secara efektif saat menggunakan Aspose.Slides untuk .NET?**
-   - Memanfaatkan `using` pernyataan untuk memastikan pembuangan benda yang tepat.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang lisensi Aspose.Slides?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk pilihan lisensi yang terperinci.
+
+**Bagaimana cara menyembunyikan anotasi tinta saat mengekspor ke PDF menggunakan Aspose.Slides untuk .NET?**  
+Mengatur `HideInk` untuk benar dalam `PdfOptions`.
+
+**Dapatkah saya mengonfigurasi pengaturan Operasi Raster untuk objek tinta di Aspose.Slides?**  
+Ya, gunakan `InterpretMaskOpAsOpacity` properti dalam `InkOptions`.
+
+**Apa saja masalah umum saat mengekspor presentasi dengan Aspose.Slides?**  
+Masalah umum meliputi jalur berkas yang salah dan penggunaan sumber daya yang tidak optimal.
+
+**Bagaimana cara mengelola memori secara efektif saat menggunakan Aspose.Slides untuk .NET?**  
+Memanfaatkan `using` pernyataan untuk memastikan pembuangan benda yang tepat.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang lisensi Aspose.Slides?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk pilihan lisensi yang terperinci.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/slides/net/

@@ -155,20 +155,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hình ảnh blob là gì?**
-   - Blob (đối tượng nhị phân lớn) lưu trữ dữ liệu dưới dạng luồng nhị phân, lý tưởng để xử lý hình ảnh hoặc tệp lớn trong các ứng dụng.
-   
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng cơ bản.
+**Hình ảnh blob là gì?**  
+Blob (đối tượng nhị phân lớn) lưu trữ dữ liệu dưới dạng luồng nhị phân, lý tưởng để xử lý hình ảnh hoặc tệp lớn trong các ứng dụng.
 
-3. **Lợi ích của việc sử dụng luồng trong .NET là gì?**
-   - Luồng cung cấp khả năng xử lý dữ liệu hiệu quả và giảm mức sử dụng bộ nhớ bằng cách xử lý dữ liệu theo trình tự thay vì tải tất cả cùng một lúc.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng cơ bản.
 
-4. **Tôi phải khắc phục sự cố như thế nào nếu hình ảnh của tôi không xuất hiện trong bản trình bày?**
-   - Xác minh đường dẫn hình ảnh của bạn, đảm bảo xử lý luồng phù hợp và kiểm tra bất kỳ lỗi nào trong quá trình `AddImage` quá trình.
+**Lợi ích của việc sử dụng luồng trong .NET là gì?**  
+Luồng cung cấp khả năng xử lý dữ liệu hiệu quả và giảm mức sử dụng bộ nhớ bằng cách xử lý dữ liệu theo trình tự thay vì tải tất cả cùng một lúc.
 
-5. **Có giới hạn nào về kích thước hình ảnh tôi có thể sử dụng không?**
-   - Mặc dù Aspose.Slides xử lý các tệp lớn một cách hiệu quả, nhưng hãy lưu ý đến hạn chế bộ nhớ hệ thống và tối ưu hóa độ phân giải hình ảnh khi cần thiết.
+**Tôi phải khắc phục sự cố như thế nào nếu hình ảnh của tôi không xuất hiện trong bản trình bày?**  
+Xác minh đường dẫn hình ảnh của bạn, đảm bảo xử lý luồng phù hợp và kiểm tra bất kỳ lỗi nào trong quá trình `AddImage` quá trình.
+
+**Có giới hạn nào về kích thước hình ảnh tôi có thể sử dụng không?**  
+Mặc dù Aspose.Slides xử lý các tệp lớn một cách hiệu quả, nhưng hãy lưu ý đến hạn chế bộ nhớ hệ thống và tối ưu hóa độ phân giải hình ảnh khi cần thiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

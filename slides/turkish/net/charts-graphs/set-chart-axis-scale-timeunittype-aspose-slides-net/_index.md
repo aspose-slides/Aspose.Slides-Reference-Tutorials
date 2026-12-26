@@ -127,20 +127,21 @@ Aspose.Slides for .NET'te TimeUnitType kullanarak bir grafik ekseni ölçeğinin
 Farklı şeyler deneyin `TimeUnitType` Aspose.Slides'ın değerlerini keşfedin ve sunumlarınızı daha da zenginleştirmek için ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'da TimeUnitType nedir?**
-   - Bir grafiğin eksenindeki zaman birimlerinin ölçeğini (örneğin Günler veya Aylar) tanımlamanıza olanak sağlayan bir sayımdır.
-  
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda belirtildiği gibi NuGet, CLI veya Paket Yöneticisi Konsolu gibi herhangi bir paket yöneticisini kullanın.
 
-3. **TimeUnitType'ı her türlü grafikle kullanabilir miyim?**
-   - Evet, zaman tabanlı veri gösterimini destekleyen çeşitli grafik türleri için geçerlidir.
-  
-4. **Eksen ölçeklerini ayarladıktan sonra sunumum düzgün şekilde işlenmezse ne olur?**
-   - Aspose.Slides kitaplığınızın güncel olduğundan emin olun ve grafik başlatma adımlarını doğrulayın.
+**Aspose.Slides'da TimeUnitType nedir?**  
+Bir grafiğin eksenindeki zaman birimlerinin ölçeğini (örneğin Günler veya Aylar) tanımlamanıza olanak sağlayan bir sayımdır.
 
-5. **Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nereden edinebilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda belirtildiği gibi NuGet, CLI veya Paket Yöneticisi Konsolu gibi herhangi bir paket yöneticisini kullanın.
+
+**TimeUnitType'ı her türlü grafikle kullanabilir miyim?**  
+Evet, zaman tabanlı veri gösterimini destekleyen çeşitli grafik türleri için geçerlidir.
+
+**Eksen ölçeklerini ayarladıktan sonra sunumum düzgün şekilde işlenmezse ne olur?**  
+Aspose.Slides kitaplığınızın güncel olduğundan emin olun ve grafik başlatma adımlarını doğrulayın.
+
+**Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nereden edinebilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları .NET Referansı](https://reference.aspose.com/slides/net/)

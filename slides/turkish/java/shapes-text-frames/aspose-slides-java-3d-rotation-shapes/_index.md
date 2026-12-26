@@ -132,20 +132,20 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bugün öğrendi
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for Java 25.4 ile hangi JDK sürümleri uyumludur?**
-   - JDK 16 veya üzeri önerilir.
+**Aspose.Slides for Java 25.4 ile hangi JDK sürümleri uyumludur?**  
+JDK 16 veya üzeri önerilir.
 
-2. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-3. **Dikdörtgen dışındaki şekillerde 3D döndürme desteği var mı?**
-   - Evet, Aspose.Slides'ta bulunan diğer AutoShape'ler için de benzer yöntemler geçerlidir.
+**Dikdörtgen dışındaki şekillerde 3D döndürme desteği var mı?**  
+Evet, Aspose.Slides'ta bulunan diğer AutoShape'ler için de benzer yöntemler geçerlidir.
 
-4. **Aydınlatma efektlerini daha fazla özelleştirebilir miyim?**
-   - Kütüphane çeşitli ışık teçhizatı ön ayarları ve özelleştirme seçenekleri sunuyor.
+**Aydınlatma efektlerini daha fazla özelleştirebilir miyim?**  
+Kütüphane çeşitli ışık teçhizatı ön ayarları ve özelleştirme seçenekleri sunuyor.
 
-5. **3D efektlerin uygulandığı sunumum kaydedilemezse ne yapmalıyım?**
-   - Tüm kaynakların düzgün bir şekilde başlatıldığından emin olun ve dosya yolu izinlerini kontrol edin.
+**3D efektlerin uygulandığı sunumum kaydedilemezse ne yapmalıyım?**  
+Tüm kaynakların düzgün bir şekilde başlatıldığından emin olun ve dosya yolu izinlerini kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

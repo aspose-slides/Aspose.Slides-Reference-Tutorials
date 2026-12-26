@@ -162,20 +162,20 @@ Anda sekarang telah mempelajari cara membuat dan memformat AutoShapes di Java me
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk mengevaluasi fitur lengkap.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk mengevaluasi fitur lengkap.
 
-2. **Bagaimana cara memformat teks dalam BentukOtomatis?**
-   - Menggunakan `IPortion` objek dan konfigurasikan properti seperti `FillFormat`Bahasa Indonesia: `Color`, dll.
+**Bagaimana cara memformat teks dalam BentukOtomatis?**  
+Menggunakan `IPortion` objek dan konfigurasikan properti seperti `FillFormat`Bahasa Indonesia: `Color`, dll.
 
-3. **Apakah mungkin untuk mengakses semua slide dalam presentasi?**
-   - Tentu saja, gunakanlah `getSlides()` metode untuk mengulang setiap slide.
+**Apakah mungkin untuk mengakses semua slide dalam presentasi?**  
+Tentu saja, gunakanlah `getSlides()` metode untuk mengulang setiap slide.
 
-4. **Apa saja jenis penyesuaian teks otomatis yang didukung?**
-   - Opsi termasuk `Shape`Bahasa Indonesia: `Text` (menyesuaikan ukuran font), dan `None`.
+**Apa saja jenis penyesuaian teks otomatis yang didukung?**  
+Opsi termasuk `Shape`Bahasa Indonesia: `Text` (menyesuaikan ukuran font), dan `None`.
 
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan aplikasi lain?**
-   - Gunakan kompatibilitas Java API Aspose untuk terhubung dengan basis data, layanan web, atau sistem berkas.
+**Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan aplikasi lain?**  
+Gunakan kompatibilitas Java API Aspose untuk terhubung dengan basis data, layanan web, atau sistem berkas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -156,16 +156,20 @@ Redo att ta dina presentationer till nästa nivå? Testa att implementera den h�
 
 ## FAQ-sektion
 
-1. **Kan jag använda bilder i vilket format som helst som bakgrund?**
-   - Ja, vanliga format som JPG och PNG stöds.
-2. **Finns det någon gräns för bildstorleken för bakgrunder?**
-   - Även om det inte finns någon hård gräns kan större bilder göra din presentation långsammare.
-3. **Hur hanterar jag flera bilder med samma bakgrund?**
-   - Gå igenom varje bild i din presentation och använd samma inställningar.
-4. **Kan jag ändra fyllnadsläget för bakgrundsbilden?**
-   - Ja, alternativen inkluderar `Stretch`, `Tile`och `Center`.
-5. **Vad händer om min licens löper ut under utvecklingen?**
-   - Din möjlighet att spara presentationer kan vara begränsad; förnya eller ansök om en tillfällig licens.
+**Kan jag använda bilder i vilket format som helst som bakgrund?**  
+Ja, vanliga format som JPG och PNG stöds.
+
+**Finns det någon gräns för bildstorleken för bakgrunder?**  
+Även om det inte finns någon hård gräns kan större bilder göra din presentation långsammare.
+
+**Hur hanterar jag flera bilder med samma bakgrund?**  
+Gå igenom varje bild i din presentation och använd samma inställningar.
+
+**Kan jag ändra fyllnadsläget för bakgrundsbilden?**  
+Ja, alternativen inkluderar `Stretch`, `Tile`och `Center`.
+
+**Vad händer om min licens löper ut under utvecklingen?**  
+Din möjlighet att spara presentationer kan vara begränsad; förnya eller ansök om en tillfällig licens.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

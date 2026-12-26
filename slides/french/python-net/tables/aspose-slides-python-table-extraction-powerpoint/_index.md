@@ -128,20 +128,21 @@ Vous devriez maintenant maîtriser l'utilisation d'Aspose.Slides Python pour acc
 Essayez d’implémenter ces techniques dans votre prochain projet et débloquez de nouvelles possibilités avec l’automatisation de PowerPoint !
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les grandes présentations ?**
-   - Chargez uniquement les diapositives nécessaires et utilisez des méthodes de traitement de données efficaces.
 
-2. **Puis-je récupérer des valeurs de plusieurs tables dans une présentation ?**
-   - Oui, parcourez chaque diapositive et ses formes pour accéder à plusieurs tableaux.
+**Quelle est la meilleure façon de gérer les grandes présentations ?**  
+Chargez uniquement les diapositives nécessaires et utilisez des méthodes de traitement de données efficaces.
 
-3. **Comment puis-je m'assurer que la forme de ma table est correctement identifiée ?**
-   - Utilisez le `shape.type` attribut pour vérifier s'il s'agit d'un tableau avant d'accéder au formatage.
+**Puis-je récupérer des valeurs de plusieurs tables dans une présentation ?**  
+Oui, parcourez chaque diapositive et ses formes pour accéder à plusieurs tableaux.
 
-4. **Que dois-je faire si je rencontre des erreurs lors de la récupération des valeurs de format ?**
-   - Vérifiez le chemin de présentation et vérifiez la présence de tableaux dans vos diapositives.
+**Comment puis-je m'assurer que la forme de ma table est correctement identifiée ?**  
+Utilisez le `shape.type` attribut pour vérifier s'il s'agit d'un tableau avant d'accéder au formatage.
 
-5. **Existe-t-il une limite au nombre de tables que je peux traiter à la fois ?**
-   - La limite est généralement déterminée par les ressources système disponibles, optimisez donc en conséquence.
+**Que dois-je faire si je rencontre des erreurs lors de la récupération des valeurs de format ?**  
+Vérifiez le chemin de présentation et vérifiez la présence de tableaux dans vos diapositives.
+
+**Existe-t-il une limite au nombre de tables que je peux traiter à la fois ?**  
+La limite est généralement déterminée par les ressources système disponibles, optimisez donc en conséquence.
 
 ## Ressources
 - [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -130,8 +130,9 @@ Anda kini telah mempelajari cara membuat bentuk dan menambahkan bingkai teks men
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelajari dokumentasinya yang komprehensif atau bereksperimen dengan fitur lain seperti transisi slide dan animasi.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides untuk .NET dalam proyek komersial?**
-   - Ya, tetapi Anda memerlukan lisensi yang sesuai untuk penggunaan komersial.
-   
-2. **Bagaimana cara menyimpan presentasi setelah membuat perubahan?**
-   - Gunakan `presentasi.Simpan("namafile.pptx\
+
+**Dapatkah saya menggunakan Aspose.Slides untuk .NET dalam proyek komersial?**  
+Ya, tetapi Anda memerlukan lisensi yang sesuai untuk penggunaan komersial.
+
+**Bagaimana cara menyimpan presentasi setelah membuat perubahan?**  
+Gunakan `presentasi.Simpan("namafile.pptx\

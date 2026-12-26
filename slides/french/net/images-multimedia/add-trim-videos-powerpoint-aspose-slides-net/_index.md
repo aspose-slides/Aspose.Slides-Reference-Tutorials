@@ -166,16 +166,21 @@ En suivant ce tutoriel, vous avez appris à ajouter facilement des vidéos à vo
 Prochaines étapes : Explorez davantage de fonctionnalités d'Aspose.Slides, telles que les transitions de diapositives ou les animations, pour enrichir davantage vos présentations !
 
 ## Section FAQ
-1. **Puis-je utiliser différents formats vidéo avec Aspose.Slides ?**
-   Oui, Aspose.Slides prend en charge une variété de formats vidéo, notamment MP4 et AVI.
-2. **Comment gérer les licences pour les grandes équipes ?**
-   Achetez une licence en volume auprès d’Aspose pour couvrir plusieurs utilisateurs de votre organisation.
-3. **Que dois-je faire si mon fichier de présentation est trop volumineux ?**
-   Optimisez les fichiers multimédias avant de les intégrer et envisagez de diviser la présentation en sections plus petites.
-4. **Puis-je automatiser ce processus pour plusieurs diapositives ?**
-   Oui, vous pouvez parcourir les collections de diapositives pour appliquer des images vidéo par programmation.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/net/) et des forums communautaires pour un soutien supplémentaire.
+
+**Puis-je utiliser différents formats vidéo avec Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge une variété de formats vidéo, notamment MP4 et AVI.
+
+**Comment gérer les licences pour les grandes équipes ?**  
+Achetez une licence en volume auprès d’Aspose pour couvrir plusieurs utilisateurs de votre organisation.
+
+**Que dois-je faire si mon fichier de présentation est trop volumineux ?**  
+Optimisez les fichiers multimédias avant de les intégrer et envisagez de diviser la présentation en sections plus petites.
+
+**Puis-je automatiser ce processus pour plusieurs diapositives ?**  
+Oui, vous pouvez parcourir les collections de diapositives pour appliquer des images vidéo par programmation.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/net/) et des forums communautaires pour un soutien supplémentaire.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose Slides .NET](https://reference.aspose.com/slides/net/)

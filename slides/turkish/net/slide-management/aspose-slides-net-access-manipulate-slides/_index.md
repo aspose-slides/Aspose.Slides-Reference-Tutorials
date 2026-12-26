@@ -140,20 +140,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bir sonraki projenizde uy
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**
-   - NuGet üzerinden kurulumunu yapın ve yukarıda verilen kurulum kılavuzunu takip edin.
+**Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**  
+NuGet üzerinden kurulumunu yapın ve yukarıda verilen kurulum kılavuzunu takip edin.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici veya tam lisans almayı düşünün.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici veya tam lisans almayı düşünün.
 
-3. **Aspose.Slides hangi dosya formatlarını destekliyor?**
-   - PPT, PPTX ve diğer popüler sunum formatlarını destekler.
+**Aspose.Slides hangi dosya formatlarını destekliyor?**  
+PPT, PPTX ve diğer popüler sunum formatlarını destekler.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Performansın optimum kalmasını sağlamak için asenkron işlemleri kullanın ve kaynakları dikkatli bir şekilde yönetin.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performansın optimum kalmasını sağlamak için asenkron işlemleri kullanın ve kaynakları dikkatli bir şekilde yönetin.
 
-5. **Ortak düzenleme özellikleri için destek var mı?**
-   - Aspose.Slides öncelikli olarak slayt düzenlemeye odaklanır; ancak işbirlikçi iş akışlarını destekleyen sistemlerle de iyi bir şekilde bütünleşir.
+**Ortak düzenleme özellikleri için destek var mı?**  
+Aspose.Slides öncelikli olarak slayt düzenlemeye odaklanır; ancak işbirlikçi iş akışlarını destekleyen sistemlerle de iyi bir şekilde bütünleşir.
 
 ## Kaynaklar
 

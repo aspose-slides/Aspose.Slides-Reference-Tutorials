@@ -138,16 +138,20 @@ Gotowy na stworzenie własnych miniatur kształtów? Spróbuj wdrożyć to rozwi
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od tymczasowej licencji lub wersji próbnej dostępnej na ich stronie [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) strona.
-2. **Jak radzić sobie z prezentacjami składającymi się z wielu slajdów?**
-   - Pętla przez `presentation.slides` i stosuj tę samą logikę do każdego slajdu, jeśli to konieczne.
-3. **Czy można wyodrębnić obrazy z innych formatów plików?**
-   - Aspose.Slides obsługuje różne formaty, w tym PPT, PPTX i ODP. Dostosuj odpowiednio swój plik wejściowy.
-4. **A co jeśli mój kształt nie zawiera obrazu?**
-   - Upewnij się, że kształt docelowy jest zgodny z ekstrakcją obrazu lub zmodyfikuj kod, aby prawidłowo obsługiwać takie przypadki.
-5. **Czy mogę zintegrować Aspose.Slides z aplikacją internetową?**
-   - Oczywiście! Aspose.Slides można zintegrować z aplikacjami internetowymi w celu dynamicznego przetwarzania i renderowania prezentacji.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od tymczasowej licencji lub wersji próbnej dostępnej na ich stronie [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) strona.
+
+**Jak radzić sobie z prezentacjami składającymi się z wielu slajdów?**  
+Pętla przez `presentation.slides` i stosuj tę samą logikę do każdego slajdu, jeśli to konieczne.
+
+**Czy można wyodrębnić obrazy z innych formatów plików?**  
+Aspose.Slides obsługuje różne formaty, w tym PPT, PPTX i ODP. Dostosuj odpowiednio swój plik wejściowy.
+
+**A co jeśli mój kształt nie zawiera obrazu?**  
+Upewnij się, że kształt docelowy jest zgodny z ekstrakcją obrazu lub zmodyfikuj kod, aby prawidłowo obsługiwać takie przypadki.
+
+**Czy mogę zintegrować Aspose.Slides z aplikacją internetową?**  
+Oczywiście! Aspose.Slides można zintegrować z aplikacjami internetowymi w celu dynamicznego przetwarzania i renderowania prezentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

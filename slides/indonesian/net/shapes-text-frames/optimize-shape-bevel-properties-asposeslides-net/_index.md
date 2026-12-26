@@ -125,16 +125,20 @@ Jelajahi fitur-fitur tambahan Aspose.Slides untuk menyesuaikan presentasi Anda l
 
 ## Bagian FAQ
 
-1. **Apa itu efek bevel di PowerPoint?**
-   - Bevel menambah kedalaman, membuat bentuk tampak tiga dimensi.
-2. **Bisakah saya menerapkan teknik ini ke semua jenis slide?**
-   - Ya, jika bentuknya mendukung fitur format 3D.
-3. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk evaluasi.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Memproses hanya elemen yang diperlukan dan mengelola penggunaan memori secara efektif.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
+**Apa itu efek bevel di PowerPoint?**  
+Bevel menambah kedalaman, membuat bentuk tampak tiga dimensi.
+
+**Bisakah saya menerapkan teknik ini ke semua jenis slide?**  
+Ya, jika bentuknya mendukung fitur format 3D.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk evaluasi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Memproses hanya elemen yang diperlukan dan mengelola penggunaan memori secara efektif.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

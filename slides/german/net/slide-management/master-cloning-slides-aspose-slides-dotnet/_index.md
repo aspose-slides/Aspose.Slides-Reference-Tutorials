@@ -151,16 +151,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Slides wie Folienübergänge od
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen `AddClone` Und `InsertClone`?**
-   - `AddClone` hängt am Ende eine geklonte Folie an, während `InsertClone` platziert es an einem angegebenen Index.
-2. **Kann ich Folien von einer Präsentation in eine andere klonen?**
-   - Ja, mit zusätzlichen Schritten, die in diesem Tutorial nicht behandelt werden, können Sie Folien zwischen Präsentationen verschieben.
-3. **Wie stelle ich sicher, dass Aspose.Slides korrekt installiert ist?**
-   - Überprüfen Sie die Installation über den NuGet-Paket-Manager oder prüfen Sie die Projektreferenzen für das Paket.
-4. **Was soll ich tun, wenn meine geklonte Folie anders aussieht als erwartet?**
-   - Stellen Sie sicher, dass bei Ihren Klonvorgängen auf alle Inhalte und Stile ordnungsgemäß verwiesen wird.
-5. **Gibt es Einschränkungen beim Klonen von Objektträgern?**
-   - Bei sehr großen Präsentationen kann die Leistung variieren. Erwägen Sie, die Aufgaben in überschaubare Abschnitte aufzuteilen.
+**Was ist der Unterschied zwischen `AddClone` Und `InsertClone`?**  
+`AddClone` hängt am Ende eine geklonte Folie an, während `InsertClone` platziert es an einem angegebenen Index.
+
+**Kann ich Folien von einer Präsentation in eine andere klonen?**  
+Ja, mit zusätzlichen Schritten, die in diesem Tutorial nicht behandelt werden, können Sie Folien zwischen Präsentationen verschieben.
+
+**Wie stelle ich sicher, dass Aspose.Slides korrekt installiert ist?**  
+Überprüfen Sie die Installation über den NuGet-Paket-Manager oder prüfen Sie die Projektreferenzen für das Paket.
+
+**Was soll ich tun, wenn meine geklonte Folie anders aussieht als erwartet?**  
+Stellen Sie sicher, dass bei Ihren Klonvorgängen auf alle Inhalte und Stile ordnungsgemäß verwiesen wird.
+
+**Gibt es Einschränkungen beim Klonen von Objektträgern?**  
+Bei sehr großen Präsentationen kann die Leistung variieren. Erwägen Sie, die Aufgaben in überschaubare Abschnitte aufzuteilen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/)

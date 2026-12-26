@@ -123,16 +123,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Slides, takimi ja
 **Wezwanie do działania**:Eksperymentuj i konwertuj swoje prezentacje już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować pliki PPT bez notatek?**
-   - Tak, po prostu pomiń `NotesCommentsLayoutingOptions` konfiguracja.
-2. **Jakie są ograniczenia bezpłatnej licencji próbnej?**
-   - Wersja próbna zazwyczaj obejmuje znaki wodne i ogranicza rozmiar lub liczbę plików.
-3. **Jak mogę zwiększyć szybkość konwersji?**
-   - Przetwarzaj mniej slajdów na raz i optymalizuj zasoby swojego komputera podczas wykonywania.
-4. **Czy Aspose.Slides jest kompatybilny z innymi bibliotekami Pythona do przetwarzania prezentacji?**
-   - Tak, działa dobrze z bibliotekami takimi jak Pillow, służącymi do manipulacji obrazami.
-5. **Co zrobić, jeśli rozmiar pliku TIFF jest za duży?**
-   - Przed konwersją rozważ kompresję obrazów lub zmniejszenie rozdzielczości slajdów.
+
+**Czy mogę konwertować pliki PPT bez notatek?**  
+Tak, po prostu pomiń `NotesCommentsLayoutingOptions` konfiguracja.
+
+**Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Wersja próbna zazwyczaj obejmuje znaki wodne i ogranicza rozmiar lub liczbę plików.
+
+**Jak mogę zwiększyć szybkość konwersji?**  
+Przetwarzaj mniej slajdów na raz i optymalizuj zasoby swojego komputera podczas wykonywania.
+
+**Czy Aspose.Slides jest kompatybilny z innymi bibliotekami Pythona do przetwarzania prezentacji?**  
+Tak, działa dobrze z bibliotekami takimi jak Pillow, służącymi do manipulacji obrazami.
+
+**Co zrobić, jeśli rozmiar pliku TIFF jest za duży?**  
+Przed konwersją rozważ kompresję obrazów lub zmniejszenie rozdzielczości slajdów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

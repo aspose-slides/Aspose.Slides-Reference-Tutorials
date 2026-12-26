@@ -120,16 +120,20 @@ Volgende stappen kunnen zijn het verkennen van andere functies van Aspose.Slides
 
 ## FAQ-sectie
 
-1. **Wat is een OLE-object?**
-   - Met een OLE-object (Object Linking and Embedding) kunt u inhoud uit andere toepassingen in PowerPoint-dia's insluiten.
-2. **Kan ik meerdere OLE-objecten tegelijk extraheren?**
-   - Ja, u kunt over de vormen in de dia itereren om toegang te krijgen tot gegevens en deze uit elk OLE-objectframe te halen.
-3. **Welke bestandstypen kunnen worden geëxtraheerd?**
-   - Elk bestand dat is ingesloten als OLE-object, zoals Excel-spreadsheets of PDF's.
-4. **Hoe los ik problemen met extractie op?**
-   - Controleer of de vorm daadwerkelijk een OleObjectFrame is en zorg dat de bestandspaden correct zijn.
-5. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor voortgezet of commercieel gebruik hebt u een licentie nodig.
+**Wat is een OLE-object?**  
+Met een OLE-object (Object Linking and Embedding) kunt u inhoud uit andere toepassingen in PowerPoint-dia's insluiten.
+
+**Kan ik meerdere OLE-objecten tegelijk extraheren?**  
+Ja, u kunt over de vormen in de dia itereren om toegang te krijgen tot gegevens en deze uit elk OLE-objectframe te halen.
+
+**Welke bestandstypen kunnen worden geëxtraheerd?**  
+Elk bestand dat is ingesloten als OLE-object, zoals Excel-spreadsheets of PDF's.
+
+**Hoe los ik problemen met extractie op?**  
+Controleer of de vorm daadwerkelijk een OleObjectFrame is en zorg dat de bestandspaden correct zijn.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor voortgezet of commercieel gebruik hebt u een licentie nodig.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

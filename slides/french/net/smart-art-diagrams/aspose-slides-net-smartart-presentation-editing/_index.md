@@ -148,16 +148,21 @@ Vous avez appris à manipuler les éléments SmartArt dans vos présentations Po
 **Prochaines étapes :** Découvrez d'autres fonctionnalités d'Aspose.Slides pour .NET en consultant leur documentation complète sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
 
 ## Section FAQ
-1. **Puis-je manipuler SmartArt dans des présentations sans licence ?**
-   - Vous pouvez utiliser la bibliothèque avec des limitations en utilisant une licence d'essai gratuite.
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez en travaillant sur des sections plus petites de votre présentation à la fois et en supprimant les objets lorsqu'ils ne sont pas nécessaires.
-3. **Aspose.Slides est-il compatible avec tous les formats PowerPoint ?**
-   - Oui, il prend en charge les formats les plus populaires tels que PPTX, PPTM, etc.
-4. **Puis-je manipuler d’autres formes en plus de SmartArt ?**
-   - Absolument ! Aspose.Slides permet de manipuler différents types de formes.
-5. **Que dois-je faire si je rencontre des erreurs lors de la suppression du nœud ?**
-   - Assurez-vous de vérifier l’existence et le nombre de nœuds enfants avant de tenter de les supprimer.
+
+**Puis-je manipuler SmartArt dans des présentations sans licence ?**  
+Vous pouvez utiliser la bibliothèque avec des limitations en utilisant une licence d'essai gratuite.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez en travaillant sur des sections plus petites de votre présentation à la fois et en supprimant les objets lorsqu'ils ne sont pas nécessaires.
+
+**Aspose.Slides est-il compatible avec tous les formats PowerPoint ?**  
+Oui, il prend en charge les formats les plus populaires tels que PPTX, PPTM, etc.
+
+**Puis-je manipuler d’autres formes en plus de SmartArt ?**  
+Absolument ! Aspose.Slides permet de manipuler différents types de formes.
+
+**Que dois-je faire si je rencontre des erreurs lors de la suppression du nœud ?**  
+Assurez-vous de vérifier l’existence et le nombre de nœuds enfants avant de tenter de les supprimer.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/net/)

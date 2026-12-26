@@ -127,20 +127,20 @@ Sebagai langkah selanjutnya, jelajahi fitur lain seperti transisi slide atau int
 
 ## Bagian FAQ
 
-1. **Apa yang dimaksud dengan blob dalam konteks ini?**
-   - Blob merujuk pada objek biner besar, seperti berkas video, yang tertanam dalam presentasi Anda.
+**Apa yang dimaksud dengan blob dalam konteks ini?**  
+Blob merujuk pada objek biner besar, seperti berkas video, yang tertanam dalam presentasi Anda.
 
-2. **Dapatkah saya menggunakan Aspose.Slides untuk .NET di semua sistem operasi?**
-   - Ya, dapat digunakan di Windows, macOS, dan Linux dengan lingkungan runtime yang diperlukan.
+**Dapatkah saya menggunakan Aspose.Slides untuk .NET di semua sistem operasi?**  
+Ya, dapat digunakan di Windows, macOS, dan Linux dengan lingkungan runtime yang diperlukan.
 
-3. **Bagaimana cara menangani kesalahan saat menambahkan video?**
-   - Pastikan jalur berkas video Anda benar dan dapat diakses. Periksa apakah Anda memiliki cukup memori untuk memproses berkas berukuran besar.
+**Bagaimana cara menangani kesalahan saat menambahkan video?**  
+Pastikan jalur berkas video Anda benar dan dapat diakses. Periksa apakah Anda memiliki cukup memori untuk memproses berkas berukuran besar.
 
-4. **Format apa yang didukung Aspose.Slides untuk penyematan video?**
-   - Mendukung berbagai format seperti MP4, AVI, WMV, dll., tetapi verifikasi kompatibilitas dengan kasus penggunaan spesifik Anda.
+**Format apa yang didukung Aspose.Slides untuk penyematan video?**  
+Mendukung berbagai format seperti MP4, AVI, WMV, dll., tetapi verifikasi kompatibilitas dengan kasus penggunaan spesifik Anda.
 
-5. **Apakah ada batasan ukuran video yang dapat saya tambahkan?**
-   - Meskipun tidak ada batasan ukuran yang jelas, file yang lebih besar memerlukan lebih banyak memori dan daya pemrosesan; pastikan sistem Anda dapat menanganinya secara efisien.
+**Apakah ada batasan ukuran video yang dapat saya tambahkan?**  
+Meskipun tidak ada batasan ukuran yang jelas, file yang lebih besar memerlukan lebih banyak memori dan daya pemrosesan; pastikan sistem Anda dapat menanganinya secara efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

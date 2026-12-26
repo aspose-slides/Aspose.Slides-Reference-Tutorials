@@ -154,16 +154,22 @@ Seguendo questa guida, hai imparato ad automatizzare la creazione e la personali
 Esplora altri tipi di grafici e funzionalità avanzate in [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
 Pronti a provarlo? Iniziate a implementare queste soluzioni nei vostri progetti oggi stesso!
 ## Sezione FAQ
-1. **Quali sono i prerequisiti per utilizzare Aspose.Slides con Java?**
-   - Un ambiente di sviluppo Java funzionante e una configurazione Maven o Gradle.
-2. **Come posso aggiungere forme personalizzate attorno ai punti dati?**
-   - Utilizzare la logica condizionale per determinare quando e dove posizionare le forme in base ai valori dei dati.
-3. **Posso personalizzare altri tipi di grafici utilizzando Aspose.Slides?**
-   - Sì, esplora vari `ChartType` opzioni per diverse esigenze di presentazione.
-4. **Cosa succede se i miei grafici non hanno l'aspetto previsto?**
-   - Convalida il layout con `chart.validateChartLayout()` per risolvere i problemi.
-5. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Smaltire gli oggetti in modo appropriato e valutare l'ottimizzazione dei dati prima di creare il grafico.
+
+**Quali sono i prerequisiti per utilizzare Aspose.Slides con Java?**  
+Un ambiente di sviluppo Java funzionante e una configurazione Maven o Gradle.
+
+**Come posso aggiungere forme personalizzate attorno ai punti dati?**  
+Utilizzare la logica condizionale per determinare quando e dove posizionare le forme in base ai valori dei dati.
+
+**Posso personalizzare altri tipi di grafici utilizzando Aspose.Slides?**  
+Sì, esplora vari `ChartType` opzioni per diverse esigenze di presentazione.
+
+**Cosa succede se i miei grafici non hanno l'aspetto previsto?**  
+Convalida il layout con `chart.validateChartLayout()` per risolvere i problemi.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Smaltire gli oggetti in modo appropriato e valutare l'ottimizzazione dei dati prima di creare il grafico.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Scarica Aspose.Slides per Java](https://releases.aspose.com/slides/java/)

@@ -154,20 +154,20 @@ with slides.Presentation() as pres:
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，用于使用 Python 以编程方式创建、修改和管理 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，用于使用 Python 以编程方式创建、修改和管理 PowerPoint 演示文稿。
 
-2. **如何将不同的字体样式应用到我的图表数据表？**
-   - 使用 `font_name` 财产范围之内 `portion_format` 设置特定字体，如 Arial 或 Times New Roman。
+**如何将不同的字体样式应用到我的图表数据表？**  
+使用 `font_name` 财产范围之内 `portion_format` 设置特定字体，如 Arial 或 Times New Roman。
 
-3. **我可以免费使用 Aspose.Slides 吗？**
-   - 您可以下载并使用有限制的试用版。开发期间，我们还提供临时许可证，以便用户延长使用期限。
+**我可以免费使用 Aspose.Slides 吗？**  
+您可以下载并使用有限制的试用版。开发期间，我们还提供临时许可证，以便用户延长使用期限。
 
-4. **是否可以更改图表数据表的字体颜色？**
-   - 是的，调整 `portion_format.fill_format.fill_type` 并使用 RGB 值设置所需的颜色。
+**是否可以更改图表数据表的字体颜色？**  
+是的，调整 `portion_format.fill_format.fill_type` 并使用 RGB 值设置所需的颜色。
 
-5. **如何处理在 Aspose.Slides 中自定义字体时出现的错误？**
-   - 在应用所有属性之前，请确保它们均已正确引用并初始化。如果问题仍然存在，请检查库的更新或补丁。
+**如何处理在 Aspose.Slides 中自定义字体时出现的错误？**  
+在应用所有属性之前，请确保它们均已正确引用并初始化。如果问题仍然存在，请检查库的更新或补丁。
 
 ## 资源
 

@@ -123,20 +123,20 @@ Utforska vidare genom att anpassa PdfOptions och experimentera med andra funktio
 
 ## FAQ-sektion
 
-1. **Kan jag konvertera PPTX-filer till PDF utan att inkludera dolda bilder?**
-   - Ja, ställ in `ShowHiddenSlides` till falskt eller utelämna konfigurationen om du inte behöver dolda bilder i din utdata.
+**Kan jag konvertera PPTX-filer till PDF utan att inkludera dolda bilder?**  
+Ja, ställ in `ShowHiddenSlides` till falskt eller utelämna konfigurationen om du inte behöver dolda bilder i din utdata.
 
-2. **Vad ska jag göra om mitt körkort inte fungerar?**
-   - Kontrollera sökvägen till din licensfil och se till att den är korrekt refererad i ditt projekt.
+**Vad ska jag göra om mitt körkort inte fungerar?**  
+Kontrollera sökvägen till din licensfil och se till att den är korrekt refererad i ditt projekt.
 
-3. **Hur kan jag integrera Aspose.Slides med andra applikationer?**
-   - Använd dess API:er för att automatisera dokumentbehandlingsuppgifter, vilket möjliggör sömlös integration med system som SharePoint eller anpassade webbapplikationer.
+**Hur kan jag integrera Aspose.Slides med andra applikationer?**  
+Använd dess API:er för att automatisera dokumentbehandlingsuppgifter, vilket möjliggör sömlös integration med system som SharePoint eller anpassade webbapplikationer.
 
-4. **Finns det en gräns för hur många bilder som kan konverteras samtidigt?**
-   - Generellt sett nej; prestandan kan dock variera beroende på systemresurser och bildkomplexitet.
+**Finns det en gräns för hur många bilder som kan konverteras samtidigt?**  
+Generellt sett nej; prestandan kan dock variera beroende på systemresurser och bildkomplexitet.
 
-5. **Kan jag använda Aspose.Slides för batchbearbetning av flera presentationer?**
-   - Absolut! Gå igenom dina filer och använd konverteringslogik efter behov för att hantera flera presentationer effektivt.
+**Kan jag använda Aspose.Slides för batchbearbetning av flera presentationer?**  
+Absolut! Gå igenom dina filer och använd konverteringslogik efter behov för att hantera flera presentationer effektivt.
 
 ## Resurser
 

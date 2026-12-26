@@ -145,20 +145,20 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Slides pour personnalise
 
 ## Section FAQ
 
-1. **Comment garantir la compatibilité vidéo dans PowerPoint ?** 
-   Assurez-vous que le lien YouTube intégré est correct et testez la lecture dans PowerPoint après l'intégration.
+**Comment garantir la compatibilité vidéo dans PowerPoint ?**  
+Assurez-vous que le lien YouTube intégré est correct et testez la lecture dans PowerPoint après l'intégration.
 
-2. **Puis-je ajouter des vidéos provenant de sources autres que YouTube ?**
-   Oui, vous pouvez intégrer des vidéos à partir de n’importe quelle source en ajustant le format de l’URL en conséquence.
+**Puis-je ajouter des vidéos provenant de sources autres que YouTube ?**  
+Oui, vous pouvez intégrer des vidéos à partir de n’importe quelle source en ajustant le format de l’URL en conséquence.
 
-3. **Quels sont les problèmes courants liés à l’intégration d’images vidéo ?**
-   Les problèmes courants incluent des URL incorrectes ou des restrictions réseau bloquant l'accès à la vidéo.
+**Quels sont les problèmes courants liés à l’intégration d’images vidéo ?**  
+Les problèmes courants incluent des URL incorrectes ou des restrictions réseau bloquant l'accès à la vidéo.
 
-4. **Comment résoudre les erreurs de chargement des vignettes ?**
-   Vérifiez que le lien YouTube et l’URI de la miniature sont corrects et vérifiez votre connexion Internet.
+**Comment résoudre les erreurs de chargement des vignettes ?**  
+Vérifiez que le lien YouTube et l’URI de la miniature sont corrects et vérifiez votre connexion Internet.
 
-5. **Aspose.Slides est-il gratuit pour toutes les fonctionnalités ?**
-   Bien qu'un essai gratuit soit disponible, certaines fonctionnalités avancées nécessitent l'achat d'une licence.
+**Aspose.Slides est-il gratuit pour toutes les fonctionnalités ?**  
+Bien qu'un essai gratuit soit disponible, certaines fonctionnalités avancées nécessitent l'achat d'une licence.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

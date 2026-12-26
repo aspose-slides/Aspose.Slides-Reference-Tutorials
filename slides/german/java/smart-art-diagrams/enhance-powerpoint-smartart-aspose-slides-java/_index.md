@@ -145,20 +145,20 @@ In dieser Anleitung haben Sie gelernt, SmartArt in PowerPoint mit Aspose.Slides 
 
 ## FAQ-Bereich
 
-1. **Was ist das beste Layout für ein Prozessflussdiagramm?**
-   - Der `BasicProcess` Layout ist ideal für einfache Prozesse.
+**Was ist das beste Layout für ein Prozessflussdiagramm?**  
+Der `BasicProcess` Layout ist ideal für einfache Prozesse.
 
-2. **Wie kann ich die SmartArt-Richtung programmgesteuert umkehren?**
-   - Verwenden Sie die `setReversed(true)` Methode zum Ändern der Ausrichtung.
+**Wie kann ich die SmartArt-Richtung programmgesteuert umkehren?**  
+Verwenden Sie die `setReversed(true)` Methode zum Ändern der Ausrichtung.
 
-3. **Kann ich Aspose.Slides verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz zu Testzwecken.
+**Kann ich Aspose.Slides verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz zu Testzwecken.
 
-4. **Wo finde ich weitere Beispiele zur SmartArt-Manipulation?**
-   - Besuchen [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte Anleitungen und Beispiele.
+**Wo finde ich weitere Beispiele zur SmartArt-Manipulation?**  
+Besuchen [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte Anleitungen und Beispiele.
 
-5. **Was sind die Systemanforderungen für die Ausführung von Aspose.Slides unter Java?**
-   - Stellen Sie sicher, dass JDK 16 oder höher installiert ist und Ihre Umgebung Maven/Gradle unterstützt.
+**Was sind die Systemanforderungen für die Ausführung von Aspose.Slides unter Java?**  
+Stellen Sie sicher, dass JDK 16 oder höher installiert ist und Ihre Umgebung Maven/Gradle unterstützt.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

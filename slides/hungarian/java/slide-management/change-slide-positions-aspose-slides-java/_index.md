@@ -146,20 +146,20 @@ Készen állsz kipróbálni? Kezdj kísérletezni a projektjeiddel még ma!
 
 ## GYIK szekció
 
-1. **Mi van, ha fájlútvonal-hibát tapasztalok?**
-   - Ellenőrizd még egyszer, hogy a könyvtár elérési utak helyesek-e és elérhetőek-e az alkalmazásod számára.
+**Mi van, ha fájlútvonal-hibát tapasztalok?**  
+Ellenőrizd még egyszer, hogy a könyvtár elérési utak helyesek-e és elérhetőek-e az alkalmazásod számára.
 
-2. **Több diát is lehet egyszerre módosítani?**
-   - Igen, ismételje meg a diagyűjteményt, hogy több diát egymás után módosíthasson.
+**Több diát is lehet egyszerre módosítani?**  
+Igen, ismételje meg a diagyűjteményt, hogy több diát egymás után módosíthasson.
 
-3. **Hogyan állíthatom vissza a diák pozícióján végrehajtott módosításokat?**
-   - A módosítások elvégzése előtt készítsen biztonsági másolatot az eredeti bemutatóról.
+**Hogyan állíthatom vissza a diák pozícióján végrehajtott módosításokat?**  
+A módosítások elvégzése előtt készítsen biztonsági másolatot az eredeti bemutatóról.
 
-4. **Milyen alternatívái vannak az Aspose.Slides-nek Java-ban?**
-   - Fontold meg az Apache POI-t vagy a JSlideShow-t, de vedd figyelembe, hogy ezekből hiányozhatnak az átfogó funkciók.
+**Milyen alternatívái vannak az Aspose.Slides-nek Java-ban?**  
+Fontold meg az Apache POI-t vagy a JSlideShow-t, de vedd figyelembe, hogy ezekből hiányozhatnak az átfogó funkciók.
 
-5. **Ingyenesen használható az Aspose.Slides?**
-   - A könyvtár korlátozott próbaverziót kínál; a teljes funkcionalitás eléréséhez vásárlás szükséges.
+**Ingyenesen használható az Aspose.Slides?**  
+A könyvtár korlátozott próbaverziót kínál; a teljes funkcionalitás eléréséhez vásárlás szükséges.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

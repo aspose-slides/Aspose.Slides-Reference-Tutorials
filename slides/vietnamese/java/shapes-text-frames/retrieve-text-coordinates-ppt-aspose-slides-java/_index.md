@@ -124,16 +124,20 @@ Truy xuất tọa độ phần văn bản bằng Aspose.Slides for Java cho phé
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện để quản lý các tệp PowerPoint theo chương trình, cung cấp nhiều tính năng từ tạo bản trình bày đến trích xuất dữ liệu.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Slides for Java?**
-   - Bắt đầu bằng cách tích hợp thư viện vào dự án của bạn bằng Maven hoặc Gradle và khám phá [tài liệu chính thức](https://reference.aspose.com/slides/java/).
-3. **Tính năng này có thể được sử dụng trong các dự án thương mại không?**
-   - Có, bạn có thể sử dụng phần mềm này cho mục đích thương mại khi đã mua giấy phép.
-4. **Một số vấn đề thường gặp khi trích xuất tọa độ là gì?**
-   - Những lỗi thường gặp bao gồm hình dạng hoặc chỉ mục đoạn văn không chính xác và xử lý các phần không có tọa độ xác định.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để nhận được sự hỗ trợ của cộng đồng và chính quyền về mọi thách thức bạn gặp phải.
+**Aspose.Slides for Java là gì?**  
+Một thư viện để quản lý các tệp PowerPoint theo chương trình, cung cấp nhiều tính năng từ tạo bản trình bày đến trích xuất dữ liệu.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides for Java?**  
+Bắt đầu bằng cách tích hợp thư viện vào dự án của bạn bằng Maven hoặc Gradle và khám phá [tài liệu chính thức](https://reference.aspose.com/slides/java/).
+
+**Tính năng này có thể được sử dụng trong các dự án thương mại không?**  
+Có, bạn có thể sử dụng phần mềm này cho mục đích thương mại khi đã mua giấy phép.
+
+**Một số vấn đề thường gặp khi trích xuất tọa độ là gì?**  
+Những lỗi thường gặp bao gồm hình dạng hoặc chỉ mục đoạn văn không chính xác và xử lý các phần không có tọa độ xác định.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để nhận được sự hỗ trợ của cộng đồng và chính quyền về mọi thách thức bạn gặp phải.
 
 ## Tài nguyên
 

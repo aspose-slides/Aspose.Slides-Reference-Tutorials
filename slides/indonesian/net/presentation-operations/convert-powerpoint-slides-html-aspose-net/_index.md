@@ -180,16 +180,20 @@ Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat perbedaannya
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file PowerPoint berukuran besar?**
-   - Pertimbangkan untuk mengoptimalkan konten slide sebelum konversi atau menggunakan teknik pemrosesan batch.
-2. **Bisakah saya mengonversi slide dengan elemen multimedia?**
-   - Ya, Aspose.Slides mendukung multimedia; pastikan keluaran HTML Anda dapat menampilkannya dengan benar.
-3. **Apa cara terbaik untuk mengelola lisensi untuk Aspose.Slides?**
-   - Gunakan lisensi sementara selama pengembangan dan beli lisensi penuh untuk lingkungan produksi.
-4. **Bagaimana cara memecahkan masalah kesalahan konversi?**
-   - Periksa log kesalahan, pastikan jalur berkas sudah benar, dan verifikasi bahwa lingkungan Anda memenuhi semua persyaratan.
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Ya, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**Bagaimana cara menangani file PowerPoint berukuran besar?**  
+Pertimbangkan untuk mengoptimalkan konten slide sebelum konversi atau menggunakan teknik pemrosesan batch.
+
+**Bisakah saya mengonversi slide dengan elemen multimedia?**  
+Ya, Aspose.Slides mendukung multimedia; pastikan keluaran HTML Anda dapat menampilkannya dengan benar.
+
+**Apa cara terbaik untuk mengelola lisensi untuk Aspose.Slides?**  
+Gunakan lisensi sementara selama pengembangan dan beli lisensi penuh untuk lingkungan produksi.
+
+**Bagaimana cara memecahkan masalah kesalahan konversi?**  
+Periksa log kesalahan, pastikan jalur berkas sudah benar, dan verifikasi bahwa lingkungan Anda memenuhi semua persyaratan.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 - Dokumentasi: [Dokumen Aspose Slides .NET](https://reference.aspose.com/slides/net/)

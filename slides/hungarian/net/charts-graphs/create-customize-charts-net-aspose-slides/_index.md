@@ -165,16 +165,21 @@ Most már megtanultad, hogyan hozhatsz létre és szabhatsz testre diagramokat .
 - Integrálja az Aspose.Slides-t meglévő .NET alkalmazásokba az automatikus jelentéskészítéshez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides fő felhasználási módja?**
-   - .NET környezetekben programozott módon készíthetők, módosíthatók és kezelhetők prezentációk.
-2. **Testreszabhatom a diagramtípusokat az Aspose.Slides segítségével?**
-   - Igen, különféle diagramtípusokat adhatsz hozzá, beleértve a sáv-, vonal-, kördiagramokat stb., a testreszabási lehetőségek pedig elérhetők.
-3. **Hogyan kezelhetek nagy adathalmazokat diagramokban?**
-   - Optimalizálja az adatpontjait, és fontolja meg az adatok összesítését a jobb teljesítmény érdekében.
-4. **Vannak támogatások más Microsoft Office formátumokhoz?**
-   - Igen, az Aspose.Slides támogatja a különböző Office formátumok, például a PowerPoint PDF-be konvertálását.
-5. **Hol kérhetek segítséget, ha problémákba ütközöm?**
-   - A [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) nagyszerű forrás a támogatáshoz és a beszélgetésekhez.
+
+**Mi az Aspose.Slides fő felhasználási módja?**  
+.NET környezetekben programozott módon készíthetők, módosíthatók és kezelhetők prezentációk.
+
+**Testreszabhatom a diagramtípusokat az Aspose.Slides segítségével?**  
+Igen, különféle diagramtípusokat adhatsz hozzá, beleértve a sáv-, vonal-, kördiagramokat stb., a testreszabási lehetőségek pedig elérhetők.
+
+**Hogyan kezelhetek nagy adathalmazokat diagramokban?**  
+Optimalizálja az adatpontjait, és fontolja meg az adatok összesítését a jobb teljesítmény érdekében.
+
+**Vannak támogatások más Microsoft Office formátumokhoz?**  
+Igen, az Aspose.Slides támogatja a különböző Office formátumok, például a PowerPoint PDF-be konvertálását.
+
+**Hol kérhetek segítséget, ha problémákba ütközöm?**  
+A [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) nagyszerű forrás a támogatáshoz és a beszélgetésekhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

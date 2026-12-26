@@ -129,16 +129,21 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'te tablo hücrelerine resi
 **Sonraki Adımlar**Farklı görüntü formatlarını deneyin ve sunum becerilerinizi daha da geliştirmek için Aspose.Slides'ın ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, geçici lisansla başlayın veya değerlendirme sürümünü kullanın.
-2. **Farklı resim formatlarını nasıl işlerim?**
-   - Aspose.Slides, JPEG, PNG ve GIF gibi çeşitli formatları destekler. Yüklemeden önce formatlarını kontrol ederek görsellerinizin uyumlu olduğundan emin olun.
-3. **İçeriğe göre tablo boyutunu dinamik olarak ayarlamak mümkün mü?**
-   - Evet, görüntü boyutlarına veya diğer içeriklere bağlı olarak hücre boyutlarını programlı olarak ayarlayın.
-4. **Lisanslamada bir hatayla karşılaşırsam ne olur?**
-   - Lisans dosya yolunu doğrulayın ve aboneliğinizin etkin olduğundan emin olun.
-5. **Görüntüleri belirli boyutlara nasıl kırpabilirim?**
-   - Kullanmak `crop_right`, `crop_left`, `crop_top`, Ve `crop_bottom` Noktalar halinde kesin kırpma parametrelerini belirtmek için özellikler.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, geçici lisansla başlayın veya değerlendirme sürümünü kullanın.
+
+**Farklı resim formatlarını nasıl işlerim?**  
+Aspose.Slides, JPEG, PNG ve GIF gibi çeşitli formatları destekler. Yüklemeden önce formatlarını kontrol ederek görsellerinizin uyumlu olduğundan emin olun.
+
+**İçeriğe göre tablo boyutunu dinamik olarak ayarlamak mümkün mü?**  
+Evet, görüntü boyutlarına veya diğer içeriklere bağlı olarak hücre boyutlarını programlı olarak ayarlayın.
+
+**Lisanslamada bir hatayla karşılaşırsam ne olur?**  
+Lisans dosya yolunu doğrulayın ve aboneliğinizin etkin olduğundan emin olun.
+
+**Görüntüleri belirli boyutlara nasıl kırpabilirim?**  
+Kullanmak `crop_right`, `crop_left`, `crop_top`, Ve `crop_bottom` Noktalar halinde kesin kırpma parametrelerini belirtmek için özellikler.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

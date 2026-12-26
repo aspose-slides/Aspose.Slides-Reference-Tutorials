@@ -173,16 +173,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint slaytl
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - PowerPoint sunumlarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için bir kütüphanedir.
-2. **Aspose.Slides lisansını nasıl alabilirim?**
-   - Ücretsiz denemeyle başlayın veya satın alma sayfalarından geçici/tam lisans edinin.
-3. **Slaytları A4 dışındaki formatlara yeniden boyutlandırabilir miyim?**
-   - Evet, ayarlayın `SlideSizeType` farklı kağıt boyutları için parametre.
-4. **Sunumum doğru şekilde yeniden boyutlandırılmazsa ne olur?**
-   - Boyutların doğru hesaplandığından ve ölçeklemenin "ölçekleme" içeriği olarak ayarlandığından emin olun.
-5. **Aspose.Slides için ek kaynakları nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) veya daha fazla bilgi ve yardım için destek forumlarını ziyaret edin.
+**Python için Aspose.Slides ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için bir kütüphanedir.
+
+**Aspose.Slides lisansını nasıl alabilirim?**  
+Ücretsiz denemeyle başlayın veya satın alma sayfalarından geçici/tam lisans edinin.
+
+**Slaytları A4 dışındaki formatlara yeniden boyutlandırabilir miyim?**  
+Evet, ayarlayın `SlideSizeType` farklı kağıt boyutları için parametre.
+
+**Sunumum doğru şekilde yeniden boyutlandırılmazsa ne olur?**  
+Boyutların doğru hesaplandığından ve ölçeklemenin "ölçekleme" içeriği olarak ayarlandığından emin olun.
+
+**Aspose.Slides için ek kaynakları nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) veya daha fazla bilgi ve yardım için destek forumlarını ziyaret edin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

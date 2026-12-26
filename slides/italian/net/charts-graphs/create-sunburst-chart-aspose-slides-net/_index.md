@@ -146,20 +146,20 @@ Creare un grafico a raggiera con Aspose.Slides .NET è semplice una volta compre
 
 ## Sezione FAQ
 
-1. **Che cosa è un grafico Sunburst?**
-   - Un grafico a raggiera rappresenta visivamente i dati gerarchici come anelli concentrici, ideale per mostrare le relazioni tra le categorie.
+**Che cosa è un grafico Sunburst?**  
+Un grafico a raggiera rappresenta visivamente i dati gerarchici come anelli concentrici, ideale per mostrare le relazioni tra le categorie.
 
-2. **Posso personalizzare i colori del grafico a raggiera?**
-   - Sì, Aspose.Slides consente ampie possibilità di personalizzazione, tra cui schemi di colori per diversi livelli.
+**Posso personalizzare i colori del grafico a raggiera?**  
+Sì, Aspose.Slides consente ampie possibilità di personalizzazione, tra cui schemi di colori per diversi livelli.
 
-3. **È possibile integrare un grafico sunburst con feed di dati in tempo reale?**
-   - Sebbene l'integrazione diretta non sia disponibile immediatamente, è possibile aggiornare i dati manualmente o tramite script.
+**È possibile integrare un grafico sunburst con feed di dati in tempo reale?**  
+Sebbene l'integrazione diretta non sia disponibile immediatamente, è possibile aggiornare i dati manualmente o tramite script.
 
-4. **Come gestire grandi set di dati in un grafico a raggiera?**
-   - Semplifica aggregando le categorie e concentrandoti sulle gerarchie chiave per mantenere la leggibilità.
+**Come gestire grandi set di dati in un grafico a raggiera?**  
+Semplifica aggregando le categorie e concentrandoti sulle gerarchie chiave per mantenere la leggibilità.
 
-5. **Quali sono alcune alternative ad Aspose.Slides per creare grafici in .NET?**
-   - Altre librerie includono Microsoft Office Interop, Open XML SDK e strumenti di terze parti come DevExpress o Telerik.
+**Quali sono alcune alternative ad Aspose.Slides per creare grafici in .NET?**  
+Altre librerie includono Microsoft Office Interop, Open XML SDK e strumenti di terze parti come DevExpress o Telerik.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

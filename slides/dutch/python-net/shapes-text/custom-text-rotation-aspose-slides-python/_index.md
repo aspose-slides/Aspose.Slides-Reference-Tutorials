@@ -179,16 +179,20 @@ Ontdek geavanceerdere grafiekmanipulaties of andere functionaliteiten zoals dia-
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om de bibliotheek aan uw omgeving toe te voegen.
-2. **Kan ik tekst in elk presentatieformaat roteren?**
-   - Ja, Aspose.Slides ondersteunt zowel PPT- als PPTX-formaten.
-3. **Wat als mijn gedraaide tekst overlapt met andere elementen?**
-   - Pas de positie of grootte van uw grafiek/tekstkaders aan om overlapping te voorkomen.
-4. **Zit er een limiet aan hoe ver ik tekst kan roteren?**
-   - De tekstrotatie is flexibel, maar zorg voor leesbaarheid om het beste resultaat te krijgen.
-5. **Hoe pas ik dit toe in echte projecten?**
-   - Integreer Aspose.Slides in toepassingen waarvoor geautomatiseerde presentatiecreatie of -bewerking vereist is.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om de bibliotheek aan uw omgeving toe te voegen.
+
+**Kan ik tekst in elk presentatieformaat roteren?**  
+Ja, Aspose.Slides ondersteunt zowel PPT- als PPTX-formaten.
+
+**Wat als mijn gedraaide tekst overlapt met andere elementen?**  
+Pas de positie of grootte van uw grafiek/tekstkaders aan om overlapping te voorkomen.
+
+**Zit er een limiet aan hoe ver ik tekst kan roteren?**  
+De tekstrotatie is flexibel, maar zorg voor leesbaarheid om het beste resultaat te krijgen.
+
+**Hoe pas ik dit toe in echte projecten?**  
+Integreer Aspose.Slides in toepassingen waarvoor geautomatiseerde presentatiecreatie of -bewerking vereist is.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

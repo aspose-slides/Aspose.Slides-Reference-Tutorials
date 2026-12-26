@@ -137,16 +137,21 @@ Att ändra färgstilen för en SmartArt-form i PowerPoint med Aspose.Slides för
 **Uppmaning till handling:** Börja implementera den här lösningen i dina projekt idag för visuellt fantastiska presentationer!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av PowerPoint-filer, med stöd för olika operationer som redigering av innehåll, formatering av bilder och mer.
-2. **Hur ändrar jag färgstilen för alla SmartArt-former i en presentation?**
-   - Iterera genom varje bild och form och tillämpa färgändringarna som visas ovan för enskilda former.
-3. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig licens för full funktionalitet under utvecklingsfasen.
-4. **Vad händer om min presentation innehåller flera bilder?**
-   - Anpassa koden så att den loopar igenom alla bilder genom att ersätta `get_Item(0)` med `presentation.getSlides()` och itererar över den här samlingen.
-5. **Hur hanterar jag undantag i Aspose.Slides?**
-   - Använd try-catch-block runt dina Aspose.Slides-operationer för att smidigt hantera eventuella fel som kan uppstå under körningen.
+
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av PowerPoint-filer, med stöd för olika operationer som redigering av innehåll, formatering av bilder och mer.
+
+**Hur ändrar jag färgstilen för alla SmartArt-former i en presentation?**  
+Iterera genom varje bild och form och tillämpa färgändringarna som visas ovan för enskilda former.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig licens för full funktionalitet under utvecklingsfasen.
+
+**Vad händer om min presentation innehåller flera bilder?**  
+Anpassa koden så att den loopar igenom alla bilder genom att ersätta `get_Item(0)` med `presentation.getSlides()` och itererar över den här samlingen.
+
+**Hur hanterar jag undantag i Aspose.Slides?**  
+Använd try-catch-block runt dina Aspose.Slides-operationer för att smidigt hantera eventuella fel som kan uppstå under körningen.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

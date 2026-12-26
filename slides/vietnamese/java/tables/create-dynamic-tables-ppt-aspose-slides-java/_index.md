@@ -199,20 +199,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và định dạng bản
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Thêm phần phụ thuộc thông qua Maven hoặc Gradle hoặc tải trực tiếp từ trang phát hành của Aspose.
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Thêm phần phụ thuộc thông qua Maven hoặc Gradle hoặc tải trực tiếp từ trang phát hành của Aspose.
 
-2. **Tôi có thể hợp nhất nhiều hơn hai ô liền kề không?**
-   - Có, bạn có thể chỉ định một phạm vi hàng và cột để hợp nhất bằng cách sử dụng `mergeCells()` phương pháp.
+**Tôi có thể hợp nhất nhiều hơn hai ô liền kề không?**  
+Có, bạn có thể chỉ định một phạm vi hàng và cột để hợp nhất bằng cách sử dụng `mergeCells()` phương pháp.
 
-3. **Tôi phải làm gì nếu tệp thuyết trình của tôi không lưu đúng cách?**
-   - Đảm bảo đường dẫn đầu ra là chính xác và ứng dụng của bạn có quyền ghi vào thư mục đó.
+**Tôi phải làm gì nếu tệp thuyết trình của tôi không lưu đúng cách?**  
+Đảm bảo đường dẫn đầu ra là chính xác và ứng dụng của bạn có quyền ghi vào thư mục đó.
 
-4. **Quá trình phân tách tế bào ảnh hưởng đến các tế bào đã hợp nhất như thế nào?**
-   - Việc tách một ô đã hợp nhất sẽ chia ô đó thành các đơn vị nhỏ hơn, có thể tùy chỉnh khi cần.
+**Quá trình phân tách tế bào ảnh hưởng đến các tế bào đã hợp nhất như thế nào?**  
+Việc tách một ô đã hợp nhất sẽ chia ô đó thành các đơn vị nhỏ hơn, có thể tùy chỉnh khi cần.
 
-5. **Aspose.Slides Java có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu bằng phiên bản dùng thử; tuy nhiên, để tiếp tục sử dụng sau thời gian dùng thử, bạn cần mua giấy phép hoặc đăng ký giấy phép tạm thời.
+**Aspose.Slides Java có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng phiên bản dùng thử; tuy nhiên, để tiếp tục sử dụng sau thời gian dùng thử, bạn cần mua giấy phép hoặc đăng ký giấy phép tạm thời.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

@@ -157,20 +157,20 @@ W tym samouczku przyjrzeliśmy się, jak tworzyć i formatować Autokształty w 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Biblioteka umożliwiająca programistom tworzenie, edycję i konwertowanie prezentacji PowerPoint programowo w aplikacjach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programistom tworzenie, edycję i konwertowanie prezentacji PowerPoint programowo w aplikacjach .NET.
 
-2. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Można go zainstalować za pomocą menedżera pakietów NuGet lub poleceń CLI, jak opisano powyżej.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Można go zainstalować za pomocą menedżera pakietów NuGet lub poleceń CLI, jak opisano powyżej.
 
-3. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Zalecana jest licencja tymczasowa lub stała, aby uzyskać pełną funkcjonalność.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Zalecana jest licencja tymczasowa lub stała, aby uzyskać pełną funkcjonalność.
 
-4. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/slides/net/) oraz fora poświęcone różnym przypadkom użycia i przykładom kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/slides/net/) oraz fora poświęcone różnym przypadkom użycia i przykładom kodu.
 
-5. **Jakiego rodzaju wsparcie mogę uzyskać, jeśli napotkam problemy?**
-   - Możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
+**Jakiego rodzaju wsparcie mogę uzyskać, jeśli napotkam problemy?**  
+Możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Zasoby
 

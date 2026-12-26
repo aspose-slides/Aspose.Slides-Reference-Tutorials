@@ -146,20 +146,21 @@ Gratulálunk! Megtanultad, hogyan alkalmazhatsz fazettaeffektusokat alakzatokra 
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Pythont?**
-   - Ez egy olyan könyvtár, amelyet PowerPoint-bemutatók programozott létrehozására és kezelésére terveztek, lehetővé téve a diák létrehozásának automatizálását és a vizuális effektek javítását.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használd a pip csomagkezelőt: `pip install aspose.slides`.
+**Mire használják az Aspose.Slides Pythont?**  
+Ez egy olyan könyvtár, amelyet PowerPoint-bemutatók programozott létrehozására és kezelésére terveztek, lehetővé téve a diák létrehozásának automatizálását és a vizuális effektek javítását.
 
-3. **Alkalmazhatok más 3D effekteket az Aspose.Slides segítségével?**
-   - Igen, a fazettaeffektusokon kívül különféle 3D formátumokat és előbeállításokat is felfedezhet a diák testreszabásához.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használd a pip csomagkezelőt: `pip install aspose.slides`.
 
-4. **Szükséges licenc az Aspose.Slides teljes funkcionalitásához?**
-   - Bár a könyvtárat korlátozásokkal próbaüzemben használhatja, a licenc megszerzésével kiaknázhatja a benne rejlő összes lehetőséget.
+**Alkalmazhatok más 3D effekteket az Aspose.Slides segítségével?**  
+Igen, a fazettaeffektusokon kívül különféle 3D formátumokat és előbeállításokat is felfedezhet a diák testreszabásához.
 
-5. **Hogyan oldhatom meg az alakzatrendereléssel kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy minden könyvtár megfelelően telepítve van, és a Python környezete megfelelően van beállítva. Ellenőrizze a kódját, hogy nincsenek-e elgépelések vagy szintaktikai hibák.
+**Szükséges licenc az Aspose.Slides teljes funkcionalitásához?**  
+Bár a könyvtárat korlátozásokkal próbaüzemben használhatja, a licenc megszerzésével kiaknázhatja a benne rejlő összes lehetőséget.
+
+**Hogyan oldhatom meg az alakzatrendereléssel kapcsolatos problémákat?**  
+Győződjön meg arról, hogy minden könyvtár megfelelően telepítve van, és a Python környezete megfelelően van beállítva. Ellenőrizze a kódját, hogy nincsenek-e elgépelések vagy szintaktikai hibák.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

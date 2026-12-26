@@ -153,16 +153,21 @@ Aspose.Slides ile çalışırken performansı optimize etmek için:
 Aspose.Slides for .NET kullanarak grafik açıklamalarını özelleştirmek, sunumunuzun görsel çekiciliğini ve bilgi değerini önemli ölçüde artırabilir. Bu kılavuzu izleyerek, özel açıklama seçeneklerini etkili bir şekilde nasıl ayarlayacağınızı ve şekilleri PowerPoint sunumlarına nasıl entegre edeceğinizi öğrendiniz. Sunumlarınızı daha da geliştirmek için Aspose.Slides'ın yeteneklerini keşfetmeye devam edin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**  
-   Kurulum bölümünde anlatıldığı gibi NuGet'i veya Paket Yöneticisi Konsolunu kullanın.
-2. **Aspose.Slides'ı kullanarak diğer grafik özelliklerini özelleştirebilir miyim?**  
-   Evet, renkler, yazı tipleri ve veri noktaları gibi çeşitli unsurları değiştirebilirsiniz.
-3. **Efsaneleri ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
-   Çakışmayı önlemek için, açıklama boyutlarının grafik sınırlarını aşmadığından emin olun.
-4. **Dikdörtgen dışında başka şekiller eklemenin bir yolu var mı?**  
-   Kesinlikle! Aspose.Slides elipsler, çizgiler ve daha fazlası gibi çok sayıda şekil türünü destekler.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
-   Aspose'un bellek yönetimi özelliklerini kullanın ve mümkün olduğunca slaytları kısa tutun.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde anlatıldığı gibi NuGet'i veya Paket Yöneticisi Konsolunu kullanın.
+
+**Aspose.Slides'ı kullanarak diğer grafik özelliklerini özelleştirebilir miyim?**  
+Evet, renkler, yazı tipleri ve veri noktaları gibi çeşitli unsurları değiştirebilirsiniz.
+
+**Efsaneleri ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Çakışmayı önlemek için, açıklama boyutlarının grafik sınırlarını aşmadığından emin olun.
+
+**Dikdörtgen dışında başka şekiller eklemenin bir yolu var mı?**  
+Kesinlikle! Aspose.Slides elipsler, çizgiler ve daha fazlası gibi çok sayıda şekil türünü destekler.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Aspose'un bellek yönetimi özelliklerini kullanın ve mümkün olduğunca slaytları kısa tutun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

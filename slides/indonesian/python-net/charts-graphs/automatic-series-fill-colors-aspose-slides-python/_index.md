@@ -139,16 +139,21 @@ Anda kini telah mempelajari cara mengotomatiskan warna isian seri dalam bagan me
 Cobalah menerapkan teknik ini untuk melihat berapa banyak waktu dan tenaga yang dapat Anda hemat!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang menyediakan alat untuk memanipulasi presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara memulai dengan Aspose.Slides?**
-   - Instal perpustakaan melalui pip, atur lingkungan Anda, dan jelajahi dokumentasi resmi di [Halaman referensi Aspose](https://reference.aspose.com/slides/python-net/).
-3. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, uji coba gratis tersedia untuk menguji fitur-fiturnya.
-4. **Jenis bagan apa yang didukung oleh Aspose.Slides?**
-   - Berbagai jenis bagan termasuk batang, garis, pai, dan banyak lagi.
-5. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Gunakan teknik manajemen memori yang efisien seperti manajer konteks untuk mengelola sumber daya secara efektif.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang menyediakan alat untuk memanipulasi presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara memulai dengan Aspose.Slides?**  
+Instal perpustakaan melalui pip, atur lingkungan Anda, dan jelajahi dokumentasi resmi di [Halaman referensi Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, uji coba gratis tersedia untuk menguji fitur-fiturnya.
+
+**Jenis bagan apa yang didukung oleh Aspose.Slides?**  
+Berbagai jenis bagan termasuk batang, garis, pai, dan banyak lagi.
+
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Gunakan teknik manajemen memori yang efisien seperti manajer konteks untuk mengelola sumber daya secara efektif.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

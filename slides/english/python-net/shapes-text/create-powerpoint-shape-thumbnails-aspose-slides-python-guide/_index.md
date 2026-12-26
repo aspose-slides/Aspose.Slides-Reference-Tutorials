@@ -112,16 +112,21 @@ You've learned how to create shape thumbnails in PowerPoint using Aspose.Slides 
 Ready to start? Give it a try and see how you can enhance your PowerPoint presentations today!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - A library for creating, modifying, and converting PowerPoint files programmatically.
-2. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial or temporary license to explore its features.
-3. **How do I handle multiple slides in my presentation?**
-   - Iterate through `presentation.slides` and apply the thumbnail generation logic accordingly.
-4. **What formats are supported for saving thumbnails?**
-   - Aspose.Slides supports various image formats like PNG, JPEG, etc.
-5. **Can I customize the scale of the thumbnails?**
-   - Yes, adjust the width and height parameters in `get_image(...)` to change the thumbnail size.
+
+**What is Aspose.Slides for Python?**  
+A library for creating, modifying, and converting PowerPoint files programmatically.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial or temporary license to explore its features.
+
+**How do I handle multiple slides in my presentation?**  
+Iterate through `presentation.slides` and apply the thumbnail generation logic accordingly.
+
+**What formats are supported for saving thumbnails?**  
+Aspose.Slides supports various image formats like PNG, JPEG, etc.
+
+**Can I customize the scale of the thumbnails?**  
+Yes, adjust the width and height parameters in `get_image(...)` to change the thumbnail size.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

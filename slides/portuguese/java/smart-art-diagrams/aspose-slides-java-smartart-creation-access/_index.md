@@ -196,7 +196,8 @@ Como próximo passo, tente integrar essas técnicas aos seus projetos e experime
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - É uma biblioteca poderosa para gerenciar arquivos de apresentação em Java.
-2. **Como instalo o Aspose.Slides?**
-   - Siga as etapas de configuração usando Maven, Gradle ou download direto, conforme descrito acima.
+**O que é Aspose.Slides?**  
+É uma biblioteca poderosa para gerenciar arquivos de apresentação em Java.
+
+**Como instalo o Aspose.Slides?**  
+Siga as etapas de configuração usando Maven, Gradle ou download direto, conforme descrito acima.

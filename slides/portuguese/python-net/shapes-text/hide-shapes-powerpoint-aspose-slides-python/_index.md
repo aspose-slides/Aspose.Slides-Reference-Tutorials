@@ -151,20 +151,20 @@ Como próximo passo, explore outros recursos oferecidos pelo Aspose.Slides para 
 
 ## Seção de perguntas frequentes
 
-1. **O que é texto alternativo no Aspose.Slides?**
-   - O texto alternativo atua como um identificador para formas dentro de um slide, permitindo que você as referencie e manipule programaticamente.
+**O que é texto alternativo no Aspose.Slides?**  
+O texto alternativo atua como um identificador para formas dentro de um slide, permitindo que você as referencie e manipule programaticamente.
 
-2. **Posso ocultar várias formas de uma só vez com base em critérios diferentes?**
-   - Sim, itere pela coleção de formas com condições específicas para ocultar várias formas simultaneamente.
+**Posso ocultar várias formas de uma só vez com base em critérios diferentes?**  
+Sim, itere pela coleção de formas com condições específicas para ocultar várias formas simultaneamente.
 
-3. **É possível exibir formas usando Aspose.Slides para Python?**
-   - Com certeza! Defina o `hidden` propriedade de uma forma de volta para `False` para torná-lo visível novamente.
+**É possível exibir formas usando Aspose.Slides para Python?**  
+Com certeza! Defina o `hidden` propriedade de uma forma de volta para `False` para torná-lo visível novamente.
 
-4. **Como lidar com exceções ao salvar apresentações?**
-   - Use blocos try-except em sua operação de salvamento para capturar e gerenciar quaisquer erros potenciais de forma eficaz.
+**Como lidar com exceções ao salvar apresentações?**  
+Use blocos try-except em sua operação de salvamento para capturar e gerenciar quaisquer erros potenciais de forma eficaz.
 
-5. **O Aspose.Slides funciona com outros formatos de arquivo além do PPTX?**
-   - Sim, o Aspose.Slides suporta uma variedade de formatos de apresentação, incluindo PPT, PDF e muito mais.
+**O Aspose.Slides funciona com outros formatos de arquivo além do PPTX?**  
+Sim, o Aspose.Slides suporta uma variedade de formatos de apresentação, incluindo PPT, PDF e muito mais.
 
 ## Recursos
 

@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 通过本指南，您已经学习了如何使用 Aspose.Slides for Java 将 Excel 文件有效地嵌入为 OLE 对象。您可以尝试不同的配置，并探索该库提供的更多功能。接下来的步骤包括将这些技术集成到更大的项目中，或探索 Aspose.Slides 的其他功能。我们鼓励您在演示文稿中运用这些解决方案！
 
 ## 常见问题解答部分
-1. **什么是 OLE 对象框架？**
-   - OLE 对象框架允许在演示幻灯片中嵌入外部文档（如 Excel 文件）。
-2. **我可以自定义嵌入对象的大小吗？**
-   - 是的，在代码中添加 OLE 对象框时指定尺寸。
-3. **如何高效地处理大型演示文稿？**
-   - 使用高效的内存管理方法并及时处理资源。
-4. **哪些文件类型可以作为 OLE 对象嵌入到 Aspose.Slides 中？**
-   - 常见的支持格式有Excel、Word、PDF等。
-5. **在哪里可以找到更多示例和文档？**
-   - 访问 [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
+
+**什么是 OLE 对象框架？**  
+OLE 对象框架允许在演示幻灯片中嵌入外部文档（如 Excel 文件）。
+
+**我可以自定义嵌入对象的大小吗？**  
+是的，在代码中添加 OLE 对象框时指定尺寸。
+
+**如何高效地处理大型演示文稿？**  
+使用高效的内存管理方法并及时处理资源。
+
+**哪些文件类型可以作为 OLE 对象嵌入到 Aspose.Slides 中？**  
+常见的支持格式有Excel、Word、PDF等。
+
+**在哪里可以找到更多示例和文档？**  
+访问 [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
 
 ## 资源
 - **文档**：综合指南 [Aspose 文档](https://reference.aspose.com/slides/java/)

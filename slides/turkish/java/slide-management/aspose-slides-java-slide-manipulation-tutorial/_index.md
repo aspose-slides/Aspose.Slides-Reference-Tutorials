@@ -167,20 +167,20 @@ Bu eğitim boyunca, Java için Aspose.Slides'ı kurmanın temellerini inceledik 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Daha önce anlatıldığı gibi Maven, Gradle veya doğrudan indirme seçeneklerini kullanarak kurulum kılavuzunu izleyin.
-   
-2. **Aspose.Slides mevcut sunumları değiştirebilir mi?**
-   - Kesinlikle! Mevcut PPT/PPTX dosyalarındaki içeriklerin okunmasını ve değiştirilmesini destekler.
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Daha önce anlatıldığı gibi Maven, Gradle veya doğrudan indirme seçeneklerini kullanarak kurulum kılavuzunu izleyin.
 
-3. **Aspose.Slides'ı kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Bağımlılıkların doğru şekilde yapılandırıldığından emin olun; sınırlamalarla karşılaşıyorsanız lisans gereksinimlerini kontrol edin.
+**Aspose.Slides mevcut sunumları değiştirebilir mi?**  
+Kesinlikle! Mevcut PPT/PPTX dosyalarındaki içeriklerin okunmasını ve değiştirilmesini destekler.
 
-4. **Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**
-   - Performans Hususları bölümünde belirtilen kaynak kullanım yönergelerini ve en iyi uygulamaları izleyin.
-   
-5. **Aspose.Slides kullanımımı hangi entegrasyonlar geliştirebilir?**
-   - Dinamik içerik üretimi için veritabanı sistemleriyle veya otomatik rapor dağıtımı için proje yönetim araçlarıyla entegre edin.
+**Aspose.Slides'ı kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Bağımlılıkların doğru şekilde yapılandırıldığından emin olun; sınırlamalarla karşılaşıyorsanız lisans gereksinimlerini kontrol edin.
+
+**Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**  
+Performans Hususları bölümünde belirtilen kaynak kullanım yönergelerini ve en iyi uygulamaları izleyin.
+
+**Aspose.Slides kullanımımı hangi entegrasyonlar geliştirebilir?**  
+Dinamik içerik üretimi için veritabanı sistemleriyle veya otomatik rapor dağıtımı için proje yönetim araçlarıyla entegre edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

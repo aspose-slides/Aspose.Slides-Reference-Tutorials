@@ -164,16 +164,21 @@ Ora hai imparato come aggiungere e nascondere forme a livello di codice utilizza
 Prova a implementare queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una libreria che consente agli sviluppatori Java di creare, modificare e convertire le presentazioni di PowerPoint.
-2. **Come posso aggiungere forme personalizzate alle mie diapositive?**
-   - Utilizzare il `addAutoShape` metodo con diverso `ShapeType` enum per aggiungere varie forme.
-3. **Posso nascondere dinamicamente le forme in base a determinate condizioni?**
-   - Sì, utilizzando un testo alternativo e confrontandolo con condizioni specifiche nel codice.
-4. **Quali sono alcuni problemi comuni durante il salvataggio delle presentazioni?**
-   - Assicurarsi che la directory di output sia specificata correttamente e scrivibile.
-5. **Come posso gestire le prestazioni con presentazioni di grandi dimensioni?**
-   - Ottimizza il rendering delle forme e gestisci la memoria in modo efficiente per mantenere prestazioni fluide.
+
+**Che cos'è Aspose.Slides per Java?**  
+Una libreria che consente agli sviluppatori Java di creare, modificare e convertire le presentazioni di PowerPoint.
+
+**Come posso aggiungere forme personalizzate alle mie diapositive?**  
+Utilizzare il `addAutoShape` metodo con diverso `ShapeType` enum per aggiungere varie forme.
+
+**Posso nascondere dinamicamente le forme in base a determinate condizioni?**  
+Sì, utilizzando un testo alternativo e confrontandolo con condizioni specifiche nel codice.
+
+**Quali sono alcuni problemi comuni durante il salvataggio delle presentazioni?**  
+Assicurarsi che la directory di output sia specificata correttamente e scrivibile.
+
+**Come posso gestire le prestazioni con presentazioni di grandi dimensioni?**  
+Ottimizza il rendering delle forme e gestisci la memoria in modo efficiente per mantenere prestazioni fluide.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)

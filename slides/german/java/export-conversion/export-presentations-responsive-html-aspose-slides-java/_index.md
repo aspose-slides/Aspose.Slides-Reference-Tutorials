@@ -146,20 +146,20 @@ Um Ihre Implementierung weiter zu verbessern, erkunden Sie die zusätzlichen Anp
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Eine leistungsstarke Bibliothek, mit der Sie PowerPoint-Dateien in Java-Anwendungen bearbeiten und konvertieren können.
+**Was ist Aspose.Slides für Java?**  
+Eine leistungsstarke Bibliothek, mit der Sie PowerPoint-Dateien in Java-Anwendungen bearbeiten und konvertieren können.
 
-2. **Wie mache ich mein exportiertes HTML responsiv?**
-   - Durch die Einstellung `setSvgResponsiveLayout(true)` in Ihrem `HtmlOptions` Objekt, wodurch sichergestellt wird, dass SVG-Elemente an verschiedene Geräte angepasst werden.
+**Wie mache ich mein exportiertes HTML responsiv?**  
+Durch die Einstellung `setSvgResponsiveLayout(true)` in Ihrem `HtmlOptions` Objekt, wodurch sichergestellt wird, dass SVG-Elemente an verschiedene Geräte angepasst werden.
 
-3. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz für den vollständigen Funktionszugriff anfordern.
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz für den vollständigen Funktionszugriff anfordern.
 
-4. **Was ist die beste Möglichkeit, Ressourcen in Java zu verwalten, wenn Aspose.Slides verwendet wird?**
-   - Entsorgen Sie immer `Presentation` Objekte nach der Verwendung, um Systemressourcen freizugeben.
+**Was ist die beste Möglichkeit, Ressourcen in Java zu verwalten, wenn Aspose.Slides verwendet wird?**  
+Entsorgen Sie immer `Presentation` Objekte nach der Verwendung, um Systemressourcen freizugeben.
 
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Optimieren Sie Mediendateien, erwägen Sie die Aufteilung in mehrere HTML-Exporte und nutzen Sie effiziente Speicherverwaltungspraktiken.
+**Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie Mediendateien, erwägen Sie die Aufteilung in mehrere HTML-Exporte und nutzen Sie effiziente Speicherverwaltungspraktiken.
 
 ## Ressourcen
 

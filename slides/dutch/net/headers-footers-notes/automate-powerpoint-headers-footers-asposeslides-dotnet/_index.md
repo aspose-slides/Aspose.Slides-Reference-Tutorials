@@ -108,16 +108,22 @@ Je hebt nu geleerd hoe je het beheer van kopteksten, voetteksten, dianummers en 
 - Experimenteer met verschillende configuraties om aan uw specifieke behoeften te voldoen.
 U kunt deze technieken gerust in uw volgende project implementeren!
 ## FAQ-sectie
-1. **Hoe pas ik de voettekst per dia aan?**
-   - U kunt toegang krijgen tot de `HeaderFooterManager` voor elke dia afzonderlijk en stel uw eigen tekst in.
-2. **Kunnen headers dynamisch worden toegevoegd?**
-   - Ja, u kunt Aspose.Slides gebruiken om de inhoud van de header programmatisch te manipuleren op basis van uw logica.
-3. **Wat is een tijdelijke licentie?**
-   - Met een tijdelijke licentie krijgt u volledige toegang tot de Aspose.Slides-functies voor testdoeleinden, zonder evaluatiebeperkingen.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Maak gebruik van de geheugenbeheertechnieken van Aspose en optimaliseer het resourcegebruik door objecten op de juiste manier te verwijderen.
-5. **Is het mogelijk om dianummers alleen op specifieke dia's toe te passen?**
-   - Ja, u kunt de zichtbaarheid van dianummers per dia selectief instellen met `HeaderFooterManager`.
+
+**Hoe pas ik de voettekst per dia aan?**  
+U kunt toegang krijgen tot de `HeaderFooterManager` voor elke dia afzonderlijk en stel uw eigen tekst in.
+
+**Kunnen headers dynamisch worden toegevoegd?**  
+Ja, u kunt Aspose.Slides gebruiken om de inhoud van de header programmatisch te manipuleren op basis van uw logica.
+
+**Wat is een tijdelijke licentie?**  
+Met een tijdelijke licentie krijgt u volledige toegang tot de Aspose.Slides-functies voor testdoeleinden, zonder evaluatiebeperkingen.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Maak gebruik van de geheugenbeheertechnieken van Aspose en optimaliseer het resourcegebruik door objecten op de juiste manier te verwijderen.
+
+**Is het mogelijk om dianummers alleen op specifieke dia's toe te passen?**  
+Ja, u kunt de zichtbaarheid van dianummers per dia selectief instellen met `HeaderFooterManager`.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

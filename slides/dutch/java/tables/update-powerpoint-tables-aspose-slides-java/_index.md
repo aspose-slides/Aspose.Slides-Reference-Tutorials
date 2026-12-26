@@ -155,20 +155,20 @@ Klaar om te beginnen? Implementeer deze oplossingen in uw projecten en zie het v
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met meerdere tabellen in een dia?**
-   - Doorloop alle vormen zoals weergegeven en behandel elke tabel indien nodig.
+**Hoe ga ik om met meerdere tabellen in een dia?**  
+Doorloop alle vormen zoals weergegeven en behandel elke tabel indien nodig.
 
-2. **Kan Aspose.Slides grafieken in presentaties bijwerken?**
-   - Ja, Aspose.Slides ondersteunt het programmatisch bijwerken van grafiekgegevens.
+**Kan Aspose.Slides grafieken in presentaties bijwerken?**  
+Ja, Aspose.Slides ondersteunt het programmatisch bijwerken van grafiekgegevens.
 
-3. **Is het mogelijk om twee PowerPoint-bestanden samen te voegen met Aspose.Slides?**
-   - Absoluut! Je kunt dia's uit de ene presentatie aan de andere toevoegen.
+**Is het mogelijk om twee PowerPoint-bestanden samen te voegen met Aspose.Slides?**  
+Absoluut! Je kunt dia's uit de ene presentatie aan de andere toevoegen.
 
-4. **Wat moet ik doen als ik een resourcelek tegenkom bij het gebruik van Aspose.Slides?**
-   - Zorg ervoor dat u alles sluit `Presentation` voorwerpen na gebruik door de `dispose()` methode.
+**Wat moet ik doen als ik een resourcelek tegenkom bij het gebruik van Aspose.Slides?**  
+Zorg ervoor dat u alles sluit `Presentation` voorwerpen na gebruik door de `dispose()` methode.
 
-5. **Waar kan ik meer voorbeelden vinden van het werken met PowerPoint-tabellen in Java?**
-   - Bekijk de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
+**Waar kan ik meer voorbeelden vinden van het werken met PowerPoint-tabellen in Java?**  
+Bekijk de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
 
 ## Bronnen
 

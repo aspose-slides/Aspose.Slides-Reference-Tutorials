@@ -164,16 +164,20 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarından gömülü dos
 
 ## SSS Bölümü
 
-1. **Bir PowerPoint sunumundan birden fazla dosya türünü çıkarabilir miyim?**
-   - Evet, Aspose.Slides OLE nesneleri olarak saklanan çeşitli dosya türlerinin çıkarılmasını destekler.
-2. **Dosyaları çıkarırken hatayla karşılaşırsam ne yapmalıyım?**
-   - İpuçları için hata mesajlarını kontrol edin ve yollarınızın ve izinlerinizin doğru şekilde ayarlandığından emin olun.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için slaytları gruplar halinde işlemeyi düşünün.
-4. **Çıkarabileceğim OLE nesnelerinin sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak performans sunumun karmaşıklığına ve sistem kaynaklarına bağlı olarak değişebilir.
-5. **Bu yöntem diğer sistemlerle entegre edilebilir mi?**
-   - Evet, veritabanlarını veya bulut depolama çözümlerini içeren daha büyük iş akışlarının bir parçası olarak dosya çıkarmayı otomatikleştirebilirsiniz.
+**Bir PowerPoint sunumundan birden fazla dosya türünü çıkarabilir miyim?**  
+Evet, Aspose.Slides OLE nesneleri olarak saklanan çeşitli dosya türlerinin çıkarılmasını destekler.
+
+**Dosyaları çıkarırken hatayla karşılaşırsam ne yapmalıyım?**  
+İpuçları için hata mesajlarını kontrol edin ve yollarınızın ve izinlerinizin doğru şekilde ayarlandığından emin olun.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için slaytları gruplar halinde işlemeyi düşünün.
+
+**Çıkarabileceğim OLE nesnelerinin sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak performans sunumun karmaşıklığına ve sistem kaynaklarına bağlı olarak değişebilir.
+
+**Bu yöntem diğer sistemlerle entegre edilebilir mi?**  
+Evet, veritabanlarını veya bulut depolama çözümlerini içeren daha büyük iş akışlarının bir parçası olarak dosya çıkarmayı otomatikleştirebilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

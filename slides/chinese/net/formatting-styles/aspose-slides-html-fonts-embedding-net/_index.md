@@ -137,16 +137,21 @@ public class CustomHeaderAndFontsController : EmbedAllFontsHtmlController
 准备好尝试了吗？赶紧在下一个项目中实施该解决方案吧！
 
 ## 常见问题解答部分
-1. **我可以在 Web 应用程序中使用这种方法吗？** 
-   是的，您可以将这些技术集成到 ASP.NET 应用程序中以实现动态 HTML 转换。
-2. **如果我的 CSS 文件路径不正确怎么办？**
-   确保路径相对于项目目录或提供绝对路径。
-3. **如何处理不同的字体许可证？**
-   在将字体嵌入到组织外部分发的文档之前，请检查字体的许可协议。
-4. **这与所有 .NET 版本兼容吗？**
-   Aspose.Slides for .NET 支持广泛的 .NET Framework 和 Core 版本，但请务必检查兼容性矩阵。
-5. **有哪些可以替代 Aspose.Slides 实现字体嵌入的方案？**
-   其他库（如 OpenXML）可能提供类似的功能，但实现方法不同。
+
+**我可以在 Web 应用程序中使用这种方法吗？**  
+是的，您可以将这些技术集成到 ASP.NET 应用程序中以实现动态 HTML 转换。
+
+**如果我的 CSS 文件路径不正确怎么办？**  
+确保路径相对于项目目录或提供绝对路径。
+
+**如何处理不同的字体许可证？**  
+在将字体嵌入到组织外部分发的文档之前，请检查字体的许可协议。
+
+**这与所有 .NET 版本兼容吗？**  
+Aspose.Slides for .NET 支持广泛的 .NET Framework 和 Core 版本，但请务必检查兼容性矩阵。
+
+**有哪些可以替代 Aspose.Slides 实现字体嵌入的方案？**  
+其他库（如 OpenXML）可能提供类似的功能，但实现方法不同。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

@@ -130,16 +130,21 @@ Aspose.Slides for Java'yı kullanarak PowerPoint slaytlarından ışık teçhiza
 - Animasyonlar veya geçişler gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **PowerPoint'te ışık teçhizatı verilerinin birincil kullanımı nedir?**
-   - 3 boyutlu şekiller üzerinde ışık efektleri tanımlayarak görsel çekiciliği arttırır.
-2. **Herhangi bir slayttan ışık teçhizatı verilerini alabilir miyim?**
-   - Evet, eğer 3D biçimlendirmesi etkinleştirilmiş bir şekil içeriyorsa.
-3. **Eğer olursa ne olur? `getEffective()` null döndürür mü?**
-   - Hiçbir etkili 3B özelliğinin uygulanmadığını veya şeklin bulunmadığını gösterir.
-4. **Aspose.Slides'ta istisnaları nasıl ele alırım?**
-   - İşlem sırasında hata yönetimi için try-catch bloklarını kullanın.
-5. **Aspose.Slides ile işleyebileceğim slayt sayısında bir sınır var mı?**
-   - Doğal bir sınır yok ancak büyük sunumlar veya medya dosyaları için bellek kullanımını izleyin.
+
+**PowerPoint'te ışık teçhizatı verilerinin birincil kullanımı nedir?**  
+3 boyutlu şekiller üzerinde ışık efektleri tanımlayarak görsel çekiciliği arttırır.
+
+**Herhangi bir slayttan ışık teçhizatı verilerini alabilir miyim?**  
+Evet, eğer 3D biçimlendirmesi etkinleştirilmiş bir şekil içeriyorsa.
+
+**Eğer olursa ne olur? `getEffective()` null döndürür mü?**  
+Hiçbir etkili 3B özelliğinin uygulanmadığını veya şeklin bulunmadığını gösterir.
+
+**Aspose.Slides'ta istisnaları nasıl ele alırım?**  
+İşlem sırasında hata yönetimi için try-catch bloklarını kullanın.
+
+**Aspose.Slides ile işleyebileceğim slayt sayısında bir sınır var mı?**  
+Doğal bir sınır yok ancak büyük sunumlar veya medya dosyaları için bellek kullanımını izleyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

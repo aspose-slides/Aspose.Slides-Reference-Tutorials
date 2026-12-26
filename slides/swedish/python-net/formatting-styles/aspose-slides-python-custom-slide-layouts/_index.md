@@ -177,20 +177,20 @@ I den här guiden utforskade vi hur man skapar anpassade bildlayouter med Aspose
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` att lägga till den i din miljö.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` att lägga till den i din miljö.
 
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för utökade funktioner.
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för utökade funktioner.
 
-3. **Vilka typer av platshållare kan jag lägga till?**
-   - Platshållare för innehåll, text (vertikal), diagram och tabell är tillgängliga.
+**Vilka typer av platshållare kan jag lägga till?**  
+Platshållare för innehåll, text (vertikal), diagram och tabell är tillgängliga.
 
-4. **Hur sparar jag min presentation i olika format?**
-   - Använda `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` för att ange formatet.
+**Hur sparar jag min presentation i olika format?**  
+Använda `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` för att ange formatet.
 
-5. **Var kan jag hitta mer detaljerad dokumentation om Aspose.Slides för Python?**
-   - Besök [Asposes dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och API-referenser.
+**Var kan jag hitta mer detaljerad dokumentation om Aspose.Slides för Python?**  
+Besök [Asposes dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

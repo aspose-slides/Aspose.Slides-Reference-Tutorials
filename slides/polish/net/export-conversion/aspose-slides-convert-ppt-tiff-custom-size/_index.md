@@ -149,20 +149,20 @@ Gotowy na głębsze zanurzenie? Wdróż te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
 
-1. **Jaki jest domyślny typ kompresji dla konwersji TIFF?**
-   - Domyślną metodą jest LZW (Lempel-Ziv-Welch), równoważąca jakość i rozmiar pliku.
+**Jaki jest domyślny typ kompresji dla konwersji TIFF?**  
+Domyślną metodą jest LZW (Lempel-Ziv-Welch), równoważąca jakość i rozmiar pliku.
 
-2. **Czy mogę niezależnie zmieniać ustawienia DPI?**
-   - Tak, `DpiX` I `DpiY` umożliwiają osobne ustawienie DPI w pionie i poziomie.
+**Czy mogę niezależnie zmieniać ustawienia DPI?**  
+Tak, `DpiX` I `DpiY` umożliwiają osobne ustawienie DPI w pionie i poziomie.
 
-3. **Jak mogę dodać notatki do slajdów do pliku wyjściowego TIFF?**
-   - Używać `NotesCommentsLayoutingOptions` aby umieścić notatki na dole każdego slajdu.
+**Jak mogę dodać notatki do slajdów do pliku wyjściowego TIFF?**  
+Używać `NotesCommentsLayoutingOptions` aby umieścić notatki na dole każdego slajdu.
 
-4. **Co zrobić, jeśli pliki wyjściowe TIFF są za duże?**
-   - Rozważ obniżenie rozdzielczości (DPI) lub dostosowanie ustawień kompresji.
+**Co zrobić, jeśli pliki wyjściowe TIFF są za duże?**  
+Rozważ obniżenie rozdzielczości (DPI) lub dostosowanie ustawień kompresji.
 
-5. **Czy korzystanie z Aspose.Slides dla .NET jest bezpłatne?**
-   - Dostępna jest tymczasowa licencja do celów próbnych; w celu dłuższego korzystania należy zakupić pełną licencję.
+**Czy korzystanie z Aspose.Slides dla .NET jest bezpłatne?**  
+Dostępna jest tymczasowa licencja do celów próbnych; w celu dłuższego korzystania należy zakupić pełną licencję.
 
 ## Zasoby
 

@@ -145,20 +145,20 @@ Hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.Slides
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thuộc tính tài liệu tùy chỉnh là gì?**
-   Thuộc tính tùy chỉnh cho phép bạn lưu trữ dữ liệu bổ sung trong tệp trình bày.
-   
-2. **Làm thế nào tôi có thể liệt kê tất cả các thuộc tính tùy chỉnh trong bài thuyết trình của mình?**
-   Sử dụng `IDocumentProperties` và lặp qua bộ sưu tập của nó với các phương pháp như `GetCustomPropertyName`.
+**Thuộc tính tài liệu tùy chỉnh là gì?**  
+Thuộc tính tùy chỉnh cho phép bạn lưu trữ dữ liệu bổ sung trong tệp trình bày.
 
-3. **Tôi có thể sử dụng Aspose.Slides cho .NET trên nhiều nền tảng không?**
-   Có, nó hỗ trợ Windows, Linux và macOS.
+**Làm thế nào tôi có thể liệt kê tất cả các thuộc tính tùy chỉnh trong bài thuyết trình của mình?**  
+Sử dụng `IDocumentProperties` và lặp qua bộ sưu tập của nó với các phương pháp như `GetCustomPropertyName`.
 
-4. **Có phải việc sử dụng nhiều thuộc tính tùy chỉnh sẽ làm giảm hiệu suất không?**
-   Mặc dù có thể kiểm soát được, việc sử dụng quá mức có thể ảnh hưởng đến hiệu suất; hãy giữ cho chúng có liên quan và ngắn gọn.
+**Tôi có thể sử dụng Aspose.Slides cho .NET trên nhiều nền tảng không?**  
+Có, nó hỗ trợ Windows, Linux và macOS.
 
-5. **Tôi có thể lưu trữ những loại dữ liệu nào trong thuộc tính tài liệu tùy chỉnh?**
-   Bạn có thể lưu trữ nhiều kiểu dữ liệu khác nhau bao gồm số nguyên, chuỗi, ngày tháng và giá trị boolean.
+**Có phải việc sử dụng nhiều thuộc tính tùy chỉnh sẽ làm giảm hiệu suất không?**  
+Mặc dù có thể kiểm soát được, việc sử dụng quá mức có thể ảnh hưởng đến hiệu suất; hãy giữ cho chúng có liên quan và ngắn gọn.
+
+**Tôi có thể lưu trữ những loại dữ liệu nào trong thuộc tính tài liệu tùy chỉnh?**  
+Bạn có thể lưu trữ nhiều kiểu dữ liệu khác nhau bao gồm số nguyên, chuỗi, ngày tháng và giá trị boolean.
 
 ## Tài nguyên
 

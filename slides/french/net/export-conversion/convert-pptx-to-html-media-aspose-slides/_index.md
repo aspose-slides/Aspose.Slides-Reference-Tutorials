@@ -140,20 +140,20 @@ Prêt à essayer ? Commencez par appliquer ces techniques à un projet et déco
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque qui vous permet de créer, modifier et convertir des fichiers PowerPoint par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque qui vous permet de créer, modifier et convertir des fichiers PowerPoint par programmation dans des applications .NET.
 
-2. **Comment gérer les fichiers PPTX volumineux lors de la conversion ?**
-   - Optimisez le contenu multimédia et utilisez des pratiques efficaces de gestion de la mémoire.
+**Comment gérer les fichiers PPTX volumineux lors de la conversion ?**  
+Optimisez le contenu multimédia et utilisez des pratiques efficaces de gestion de la mémoire.
 
-3. **Puis-je personnaliser davantage la sortie HTML ?**
-   - Oui, l’utilisation de contrôleurs personnalisés permet une personnalisation étendue de la sortie HTML.
+**Puis-je personnaliser davantage la sortie HTML ?**  
+Oui, l’utilisation de contrôleurs personnalisés permet une personnalisation étendue de la sortie HTML.
 
-4. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
 
-5. **Est-il possible d'automatiser ce processus de conversion en mode batch ?**
-   - Absolument, vous pouvez scripter la conversion de plusieurs fichiers à l'aide de boucles ou de planificateurs de tâches.
+**Est-il possible d'automatiser ce processus de conversion en mode batch ?**  
+Absolument, vous pouvez scripter la conversion de plusieurs fichiers à l'aide de boucles ou de planificateurs de tâches.
 
 ## Ressources
 

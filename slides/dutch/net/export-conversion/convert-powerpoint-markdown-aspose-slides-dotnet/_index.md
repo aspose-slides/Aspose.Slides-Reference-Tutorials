@@ -136,25 +136,20 @@ Je hebt nu geleerd hoe je PowerPoint-presentaties naar Markdown kunt converteren
 
 ## FAQ-sectie
 
-1. **Kan ik presentaties zonder afbeeldingen converteren?**
-   
-   Ja, pas de `ExportType` en opties met betrekking tot afbeeldingen, zodat u afbeeldingen tijdens de conversie kunt uitsluiten of anders kunt verwerken.
+**Kan ik presentaties zonder afbeeldingen converteren?**  
+Ja, pas de `ExportType` en opties met betrekking tot afbeeldingen, zodat u afbeeldingen tijdens de conversie kunt uitsluiten of anders kunt verwerken.
 
-2. **Welke formaten worden ondersteund door Aspose.Slides voor .NET?**
-   
-   Naast PowerPoint-bestanden ondersteunt het verschillende formaten, zoals PDF, SVG en meer.
+**Welke formaten worden ondersteund door Aspose.Slides voor .NET?**  
+Naast PowerPoint-bestanden ondersteunt het verschillende formaten, zoals PDF, SVG en meer.
 
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   
-   Overweeg om dia's in delen te verwerken of het geheugengebruik te optimaliseren, zoals eerder besproken.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om dia's in delen te verwerken of het geheugengebruik te optimaliseren, zoals eerder besproken.
 
-4. **Zit er een limiet aan het aantal dia's dat geconverteerd kan worden?**
-   
-   Aspose.Slides kan grote bestanden goed verwerken, maar de prestaties zijn afhankelijk van de bronnen van uw systeem.
+**Zit er een limiet aan het aantal dia's dat geconverteerd kan worden?**  
+Aspose.Slides kan grote bestanden goed verwerken, maar de prestaties zijn afhankelijk van de bronnen van uw systeem.
 
-5. **Kan deze conversie animaties en overgangen behouden?**
-   
-   Het Markdown-formaat ondersteunt geen animaties. Daarom worden deze meestal weggelaten of omgezet in beschrijvende tekst.
+**Kan deze conversie animaties en overgangen behouden?**  
+Het Markdown-formaat ondersteunt geen animaties. Daarom worden deze meestal weggelaten of omgezet in beschrijvende tekst.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

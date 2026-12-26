@@ -138,16 +138,21 @@ I den här handledningen utforskade vi hur man effektivt ställer in och hämtar
 Redo att ta dina färdigheter i presentationshantering till nästa nivå? Börja implementera dessa tekniker idag!
 
 ## FAQ-sektion
-1. **Hur ställer jag in ett annat startbildnummer för specifika presentationer?**
-   - Använda `setFirstSlideNumber(int)` med önskat värde innan du sparar presentationen.
-2. **Vad händer om jag glömmer att kassera presentationsobjektet?**
-   - Programmet kan förbruka mer minne, vilket kan leda till prestandaproblem.
-3. **Kan jag använda Aspose.Slides för Java i en webbapplikation?**
-   - Ja, det kan integreras i serverapplikationer med korrekt konfiguration.
-4. **Är det möjligt att automatisera bildnumrering över flera presentationer?**
-   - Absolut! Du kan iterera igenom flera filer och tillämpa samma logik programmatiskt.
-5. **Vilka är några bästa metoder för att hantera stora presentationsfiler?**
-   - Överväg att bearbeta objektglas i omgångar och kassera föremålen omedelbart.
+
+**Hur ställer jag in ett annat startbildnummer för specifika presentationer?**  
+Använda `setFirstSlideNumber(int)` med önskat värde innan du sparar presentationen.
+
+**Vad händer om jag glömmer att kassera presentationsobjektet?**  
+Programmet kan förbruka mer minne, vilket kan leda till prestandaproblem.
+
+**Kan jag använda Aspose.Slides för Java i en webbapplikation?**  
+Ja, det kan integreras i serverapplikationer med korrekt konfiguration.
+
+**Är det möjligt att automatisera bildnumrering över flera presentationer?**  
+Absolut! Du kan iterera igenom flera filer och tillämpa samma logik programmatiskt.
+
+**Vilka är några bästa metoder för att hantera stora presentationsfiler?**  
+Överväg att bearbeta objektglas i omgångar och kassera föremålen omedelbart.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

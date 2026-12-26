@@ -162,16 +162,20 @@ Vi uppmuntrar er att prova att implementera dessa lösningar i era projekt och d
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Det är ett .NET-bibliotek för att hantera PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, det finns en gratis provperiod tillgänglig för att testa funktionerna innan du köper en licens.
-3. **Är det möjligt att uppdatera sidfot endast på enskilda bilder?**
-   - Ja, genom att komma åt varje bild individuellt via `Slide` objekt och ställa in sidfotstext med hjälp av `HeaderFooterManager`.
-4. **Hur använder jag olika rubriker för olika avsnitt i min presentation?**
-   - Skapa distinkta mallsidor för varje avsnitt och anpassa deras rubrikinställningar.
-5. **Kan Aspose.Slides hantera andra PowerPoint-element som animationer?**
-   - Ja, Aspose.Slides erbjuder omfattande stöd för att hantera presentationer, inklusive animationer och multimediainnehåll.
+**Vad är Aspose.Slides?**  
+Det är ett .NET-bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, det finns en gratis provperiod tillgänglig för att testa funktionerna innan du köper en licens.
+
+**Är det möjligt att uppdatera sidfot endast på enskilda bilder?**  
+Ja, genom att komma åt varje bild individuellt via `Slide` objekt och ställa in sidfotstext med hjälp av `HeaderFooterManager`.
+
+**Hur använder jag olika rubriker för olika avsnitt i min presentation?**  
+Skapa distinkta mallsidor för varje avsnitt och anpassa deras rubrikinställningar.
+
+**Kan Aspose.Slides hantera andra PowerPoint-element som animationer?**  
+Ja, Aspose.Slides erbjuder omfattande stöd för att hantera presentationer, inklusive animationer och multimediainnehåll.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

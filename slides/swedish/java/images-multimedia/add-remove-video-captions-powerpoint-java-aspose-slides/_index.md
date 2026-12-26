@@ -173,16 +173,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man lägger till 
 Redo att ta dina kunskaper vidare? Implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vilken är den senaste versionen av Aspose.Slides för Java?**
-   - Den senaste versionen enligt den här guiden är 25.4, men kontrollera [Aspose-utgåvor](https://releases.aspose.com/slides/java/) för uppdateringar.
-2. **Hur hanterar jag stora videofiler med textning i PowerPoint?**
-   - Använd buffrade strömmar och optimera filsökvägar för att hantera minne effektivt.
-3. **Kan jag lägga till flera textningsspår till en enda VideoFrame?**
-   - Ja, Aspose.Slides stöder att lägga till flera textningsspår för att förbättra tillgängligheten till innehållet.
-4. **Vilka format stöds för textningsfiler?**
-   - Primärt används VTT-format, men säkerställ kompatibilitet med dina presentationsbehov.
-5. **Finns det stöd för olika språk i bildtexter med Aspose.Slides?**
-   - Ja, du kan bädda in flerspråkiga textningar direkt i dina videobildrutor.
+
+**Vilken är den senaste versionen av Aspose.Slides för Java?**  
+Den senaste versionen enligt den här guiden är 25.4, men kontrollera [Aspose-utgåvor](https://releases.aspose.com/slides/java/) för uppdateringar.
+
+**Hur hanterar jag stora videofiler med textning i PowerPoint?**  
+Använd buffrade strömmar och optimera filsökvägar för att hantera minne effektivt.
+
+**Kan jag lägga till flera textningsspår till en enda VideoFrame?**  
+Ja, Aspose.Slides stöder att lägga till flera textningsspår för att förbättra tillgängligheten till innehållet.
+
+**Vilka format stöds för textningsfiler?**  
+Primärt används VTT-format, men säkerställ kompatibilitet med dina presentationsbehov.
+
+**Finns det stöd för olika språk i bildtexter med Aspose.Slides?**  
+Ja, du kan bädda in flerspråkiga textningar direkt i dina videobildrutor.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://docs.aspose.com/slides/java/)

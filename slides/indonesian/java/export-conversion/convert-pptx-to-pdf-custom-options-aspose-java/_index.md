@@ -154,20 +154,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi file PPTX 
 Siap untuk mencobanya sendiri? Mulailah dengan mengunduh pustaka dan menyiapkan proyek Anda seperti yang dijelaskan di atas!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for Java digunakan?**
-   - Aspose.Slides untuk Java memungkinkan pengembang untuk membuat, memodifikasi, mengonversi, dan memanipulasi presentasi PowerPoint dalam aplikasi Java tanpa memerlukan Microsoft Office.
 
-2. **Bagaimana cara menyesuaikan kualitas JPEG selama konversi?**
-   - Menggunakan `pdfOptions.setJpegQuality((byte) desiredQuality);` Di mana `desiredQuality` adalah nilai byte yang mewakili tingkat kualitas pilihan Anda (0-100).
+**Untuk apa Aspose.Slides for Java digunakan?**  
+Aspose.Slides untuk Java memungkinkan pengembang untuk membuat, memodifikasi, mengonversi, dan memanipulasi presentasi PowerPoint dalam aplikasi Java tanpa memerlukan Microsoft Office.
 
-3. **Bisakah saya mengonversi format lain ke PDF menggunakan Aspose.Slides untuk Java?**
-   - Meskipun fokus utamanya adalah pada berkas PowerPoint, Aspose.Slides juga mendukung konversi dari format presentasi lain seperti ODP dan PPSX ke PDF.
+**Bagaimana cara menyesuaikan kualitas JPEG selama konversi?**  
+Menggunakan `pdfOptions.setJpegQuality((byte) desiredQuality);` Di mana `desiredQuality` adalah nilai byte yang mewakili tingkat kualitas pilihan Anda (0-100).
 
-4. **Apakah ada cara untuk menetapkan tingkat kepatuhan tertentu untuk keluaran PDF?**
-   - Ya, gunakan `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Di mana `PDF_VERSION` adalah salah satu konstanta PdfCompliance yang tersedia.
+**Bisakah saya mengonversi format lain ke PDF menggunakan Aspose.Slides untuk Java?**  
+Meskipun fokus utamanya adalah pada berkas PowerPoint, Aspose.Slides juga mendukung konversi dari format presentasi lain seperti ODP dan PPSX ke PDF.
 
-5. **Bagaimana jika PDF saya yang dikonversi memiliki tanda air evaluasi?**
-   - Pastikan Anda telah menerapkan lisensi yang valid untuk aplikasi Anda sesuai dengan dokumentasi lisensi Aspose.
+**Apakah ada cara untuk menetapkan tingkat kepatuhan tertentu untuk keluaran PDF?**  
+Ya, gunakan `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Di mana `PDF_VERSION` adalah salah satu konstanta PdfCompliance yang tersedia.
+
+**Bagaimana jika PDF saya yang dikonversi memiliki tanda air evaluasi?**  
+Pastikan Anda telah menerapkan lisensi yang valid untuk aplikasi Anda sesuai dengan dokumentasi lisensi Aspose.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

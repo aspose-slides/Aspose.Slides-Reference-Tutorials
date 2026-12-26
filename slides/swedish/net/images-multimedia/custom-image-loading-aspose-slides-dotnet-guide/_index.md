@@ -161,20 +161,20 @@ Varför inte prova att implementera den här lösningen i ditt nästa projekt? M
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt, med ett brett utbud av funktioner för automatisering och anpassning.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt, med ett brett utbud av funktioner för automatisering och anpassning.
 
-2. **Hur byter jag ut bilder när jag laddar en presentation?**
-   Använd `IResourceLoadingCallback` gränssnitt för att fånga upp och anpassa bildladdningsprocesser.
+**Hur byter jag ut bilder när jag laddar en presentation?**  
+Använd `IResourceLoadingCallback` gränssnitt för att fånga upp och anpassa bildladdningsprocesser.
 
-3. **Kan jag använda Aspose.Slides för stora presentationer?**
-   Ja, men var uppmärksam på minnesanvändningen och optimera resurshanteringen därefter.
+**Kan jag använda Aspose.Slides för stora presentationer?**  
+Ja, men var uppmärksam på minnesanvändningen och optimera resurshanteringen därefter.
 
-4. **Vilka format stöder Aspose.Slides för bilder?**
-   Den stöder en mängd olika bildformat, inklusive JPEG, PNG, BMP, GIF och mer.
+**Vilka format stöder Aspose.Slides för bilder?**  
+Den stöder en mängd olika bildformat, inklusive JPEG, PNG, BMP, GIF och mer.
 
-5. **Hur kan jag hantera saknade resurser på ett bra sätt?**
-   Implementera anpassade återanrop för att tillhandahålla alternativ för återställning eller hoppa över inläsning av problematiska resurser helt och hållet.
+**Hur kan jag hantera saknade resurser på ett bra sätt?**  
+Implementera anpassade återanrop för att tillhandahålla alternativ för återställning eller hoppa över inläsning av problematiska resurser helt och hållet.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

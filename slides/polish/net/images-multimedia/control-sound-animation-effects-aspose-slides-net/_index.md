@@ -140,11 +140,21 @@ Teraz opanowałeś sposób kontrolowania dźwięku w efektach animacji za pomoc�
 Zachęcamy do wdrażania tych rozwiązań w swoich projektach i dzielenia się z nami wszelkimi uwagami i pytaniami, jakie mogą się pojawić!
 
 ## Sekcja FAQ
-1. **Co to jest `StopPreviousSound` nieruchomość?** Zatrzymuje każdy poprzedni dźwięk, gdy na slajdzie zostanie uruchomiony nowy efekt animacji.
-2. **Jak zainstalować Aspose.Slides dla .NET?** Używać `.NET CLI`, Konsola Menedżera Pakietów lub interfejs użytkownika NuGet, jak pokazano wcześniej w tym przewodniku.
-3. **Móc `StopPreviousSound` można stosować ze wszystkimi typami dźwięków?** Tak, działa z każdym dźwiękiem powiązanym z efektami animacji na slajdzie.
-4. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?** Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i podano linki do innych źródeł.
-5. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?** Sprawdź, czy wszystkie ścieżki do plików są poprawne i czy masz uprawnienia do zapisywania plików w określonym katalogu.
+
+**Co to jest `StopPreviousSound` nieruchomość?**  
+Zatrzymuje każdy poprzedni dźwięk, gdy na slajdzie zostanie uruchomiony nowy efekt animacji.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Używać `.NET CLI`, Konsola Menedżera Pakietów lub interfejs użytkownika NuGet, jak pokazano wcześniej w tym przewodniku.
+
+**Móc `StopPreviousSound` można stosować ze wszystkimi typami dźwięków?**  
+Tak, działa z każdym dźwiękiem powiązanym z efektami animacji na slajdzie.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) i podano linki do innych źródeł.
+
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Sprawdź, czy wszystkie ścieżki do plików są poprawne i czy masz uprawnienia do zapisywania plików w określonym katalogu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

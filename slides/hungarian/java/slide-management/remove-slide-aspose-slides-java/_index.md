@@ -147,16 +147,21 @@ Megvizsgáltuk, hogyan távolíthatunk el egy diát a hivatkozásának használa
 A következő lépések közé tartozik az Aspose.Slides fejlettebb funkcióinak felfedezése, vagy a megoldás integrálása nagyobb projektekbe. Próbáld ki ezt a saját alkalmazásaidban megvalósítani, és fedezd fel, hogyan javíthatja a hatékonyságot!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Átfogó könyvtár prezentációk programozott kezeléséhez.
-2. **Hogyan kezeljem a kivételeket diák eltávolításakor?**
-   - Használj try-catch-finally blokkokat az erőforrások hatékony kezeléséhez.
-3. **Eltávolíthatok egyszerre több diát?**
-   - Igen, menj végig a diagyűjteményen, és szükség szerint távolíts el.
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverziót kínál értékelési célokra; licencek megvásárolhatók.
-5. **Milyen formátumokat támogat az Aspose.Slides?**
-   - Támogatja a PPT, PPTX, PDF és egyebeket, így sokoldalúan használható különféle alkalmazásokhoz.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Átfogó könyvtár prezentációk programozott kezeléséhez.
+
+**Hogyan kezeljem a kivételeket diák eltávolításakor?**  
+Használj try-catch-finally blokkokat az erőforrások hatékony kezeléséhez.
+
+**Eltávolíthatok egyszerre több diát?**  
+Igen, menj végig a diagyűjteményen, és szükség szerint távolíts el.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverziót kínál értékelési célokra; licencek megvásárolhatók.
+
+**Milyen formátumokat támogat az Aspose.Slides?**  
+Támogatja a PPT, PPTX, PDF és egyebeket, így sokoldalúan használható különféle alkalmazásokhoz.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

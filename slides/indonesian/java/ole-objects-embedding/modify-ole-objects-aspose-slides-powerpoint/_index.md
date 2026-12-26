@@ -163,11 +163,15 @@ Sepanjang tutorial ini, kami telah mengeksplorasi bagaimana Aspose.Slides untuk 
 Sebagai langkah berikutnya, pertimbangkan untuk bereksperimen dengan berbagai jenis objek tertanam atau mengintegrasikan teknik ini ke dalam aplikasi yang lebih luas. Jika Anda memiliki pertanyaan, jangan ragu untuk berkonsultasi dengan forum komunitas Aspose atau memeriksa sumber daya tambahan yang tercantum di bawah ini.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani beberapa objek OLE dalam satu slide?**
-   - Ulangi semua bentuk dan proses masing-masing `OleObjectFrame` terpisah.
-2. **Bisakah saya memodifikasi file non-Excel dalam PowerPoint?**
-   - Ya, Aspose mendukung berbagai jenis file; pastikan Anda menggunakan metode penanganan yang tepat untuk format spesifik Anda.
-3. **Bagaimana jika presentasi saya tidak terbuka setelah modifikasi?**
-   - Verifikasi bahwa semua aliran ditutup dengan benar dan data ditulis dengan benar ke objek OLE.
-4. **Apakah ada batasan ukuran file yang dapat saya modifikasi menggunakan metode ini?**
-   - Meskipun tidak ada batasan yang ketat, pastikan sistem Anda memiliki cukup memori untuk operasi file besar.
+
+**Bagaimana cara menangani beberapa objek OLE dalam satu slide?**  
+Ulangi semua bentuk dan proses masing-masing `OleObjectFrame` terpisah.
+
+**Bisakah saya memodifikasi file non-Excel dalam PowerPoint?**  
+Ya, Aspose mendukung berbagai jenis file; pastikan Anda menggunakan metode penanganan yang tepat untuk format spesifik Anda.
+
+**Bagaimana jika presentasi saya tidak terbuka setelah modifikasi?**  
+Verifikasi bahwa semua aliran ditutup dengan benar dan data ditulis dengan benar ke objek OLE.
+
+**Apakah ada batasan ukuran file yang dapat saya modifikasi menggunakan metode ini?**  
+Meskipun tidak ada batasan yang ketat, pastikan sistem Anda memiliki cukup memori untuk operasi file besar.

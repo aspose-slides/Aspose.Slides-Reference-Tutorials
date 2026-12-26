@@ -144,20 +144,20 @@ Bu becerileri denemeye hazır mısınız? Bugün kendi SmartArt destekli sunumla
 
 ## SSS Bölümü
 
-1. **Farklı türde SmartArt düzenlerini nasıl eklerim?**
-   - Çeşitli kullanın `layout_type` gibi değerler `ORG_CHART`, `PROCESS`, vb. içinde `add_smart_art` yöntem.
+**Farklı türde SmartArt düzenlerini nasıl eklerim?**  
+Çeşitli kullanın `layout_type` gibi değerler `ORG_CHART`, `PROCESS`, vb. içinde `add_smart_art` yöntem.
 
-2. **Birden fazla SmartArt'ı aynı anda geri alabilir miyim?**
-   - Evet, bir slayttaki tüm SmartArt şekillerini yineleyin ve uygulayın `is_reversed`.
+**Birden fazla SmartArt'ı aynı anda geri alabilir miyim?**  
+Evet, bir slayttaki tüm SmartArt şekillerini yineleyin ve uygulayın `is_reversed`.
 
-3. **Sunumum kaydedilemezse ne olur?**
-   - Dizin izinlerini kontrol edin veya yeterli disk alanınız olduğundan emin olun.
+**Sunumum kaydedilemezse ne olur?**  
+Dizin izinlerini kontrol edin veya yeterli disk alanınız olduğundan emin olun.
 
-4. **Pip olmadan Aspose.Slides'ı nasıl yüklerim?**
-   - Paketi şuradan indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/python-net/) ve manuel kurulum talimatlarını izleyin.
+**Pip olmadan Aspose.Slides'ı nasıl yüklerim?**  
+Paketi şuradan indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/python-net/) ve manuel kurulum talimatlarını izleyin.
 
-5. **Python için Aspose.Slides'a alternatifler var mı?**
-   - Kütüphaneler gibi `python-pptx` Aspose.Slides'ın benzer işlevlerini sunar ancak bazı gelişmiş özelliklerinden yoksun olabilir.
+**Python için Aspose.Slides'a alternatifler var mı?**  
+Kütüphaneler gibi `python-pptx` Aspose.Slides'ın benzer işlevlerini sunar ancak bazı gelişmiş özelliklerinden yoksun olabilir.
 
 ## Kaynaklar
 

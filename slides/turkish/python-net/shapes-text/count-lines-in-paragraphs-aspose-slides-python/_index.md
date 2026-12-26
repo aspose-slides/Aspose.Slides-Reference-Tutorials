@@ -144,16 +144,20 @@ Aspose.Slides'ın kapsamlı belgelerini inceleyerek veya animasyon entegrasyonu 
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-2. **Aspose.Slides'ı satın alma yapmadan kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü mevcut.
-3. **Satır sayısında şekil genişliğini değiştirmenin amacı nedir?**
-   - Şeklin boyutlarını değiştirmek, metin kaydırmayı değiştirebilir ve satır sayısını etkileyebilir.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kullanılmayan nesneleri elden çıkararak belleği yönetin ve kütüphanenizi güncel tutun.
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Aspose.Slides'ı satın alma yapmadan kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut.
+
+**Satır sayısında şekil genişliğini değiştirmenin amacı nedir?**  
+Şeklin boyutlarını değiştirmek, metin kaydırmayı değiştirebilir ve satır sayısını etkileyebilir.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kullanılmayan nesneleri elden çıkararak belleği yönetin ve kütüphanenizi güncel tutun.
+
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

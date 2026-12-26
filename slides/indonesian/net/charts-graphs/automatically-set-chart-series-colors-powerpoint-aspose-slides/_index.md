@@ -162,20 +162,21 @@ Dalam tutorial ini, Anda mempelajari cara mengotomatiskan pewarnaan rangkaian ba
 Berikutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides yang lebih canggih atau mengintegrasikannya dengan alat visualisasi data lainnya.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah jenis bagan di Aspose.Slides?**
-   - Gunakan nilai yang berbeda dari `ChartType` untuk membuat berbagai jenis bagan seperti pai, garis, dll.
 
-2. **Bisakah saya menerapkan metode ini ke presentasi yang sudah ada?**
-   - Ya, cukup muat presentasi yang ada dan ikuti langkah serupa untuk memodifikasi bagan.
+**Bagaimana cara mengubah jenis bagan di Aspose.Slides?**  
+Gunakan nilai yang berbeda dari `ChartType` untuk membuat berbagai jenis bagan seperti pai, garis, dll.
 
-3. **Bagaimana jika sumber data saya dinamis?**
-   - Sesuaikan kode untuk menarik data dari basis data atau sumber lain sebelum mengisi rangkaian bagan.
+**Bisakah saya menerapkan metode ini ke presentasi yang sudah ada?**  
+Ya, cukup muat presentasi yang ada dan ikuti langkah serupa untuk memodifikasi bagan.
 
-4. **Bagaimana saya dapat menangani kumpulan data besar di Aspose.Slides?**
-   - Optimalkan penanganan kumpulan data Anda dengan loop yang efisien dan pertimbangkan untuk memecah presentasi besar menjadi presentasi yang lebih kecil.
+**Bagaimana jika sumber data saya dinamis?**  
+Sesuaikan kode untuk menarik data dari basis data atau sumber lain sebelum mengisi rangkaian bagan.
 
-5. **Apa saja masalah umum saat bekerja dengan bagan di Aspose.Slides?**
-   - Pastikan tipe data yang benar untuk nilai bagan dan verifikasi bahwa indeks seri dan kategori sesuai dengan rentang yang diharapkan.
+**Bagaimana saya dapat menangani kumpulan data besar di Aspose.Slides?**  
+Optimalkan penanganan kumpulan data Anda dengan loop yang efisien dan pertimbangkan untuk memecah presentasi besar menjadi presentasi yang lebih kecil.
+
+**Apa saja masalah umum saat bekerja dengan bagan di Aspose.Slides?**  
+Pastikan tipe data yang benar untuk nilai bagan dan verifikasi bahwa indeks seri dan kategori sesuai dengan rentang yang diharapkan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

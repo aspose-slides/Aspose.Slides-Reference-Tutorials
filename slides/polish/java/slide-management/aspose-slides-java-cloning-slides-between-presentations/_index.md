@@ -171,16 +171,21 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności:
 Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak klonować wiele slajdów jednocześnie?**
-   - Użyj pętli, aby przejść przez żądane indeksy slajdów i zastosować `addClone` dla każdego.
-2. **Czy mogę zmodyfikować sklonowany slajd przed dodaniem go do innej prezentacji?**
-   - Tak, przed klonowaniem należy edytować slajd korzystając z metod API Aspose.Slides.
-3. **Co zrobić, jeśli moje prezentacje są w różnych formatach?**
-   - Zapewnij spójność formatów lub przekonwertuj je w razie potrzeby za pomocą funkcji konwersji Aspose.Slides.
-4. **Czy istnieje limit liczby slajdów, które mogę klonować?**
-   - Praktyczne ograniczenie jest określone przez pamięć i możliwości wydajnościowe Twojego systemu.
-5. **Jak radzić sobie z wyjątkami podczas klonowania?**
-   - Stosuj bloki try-catch wokół najważniejszych operacji, aby sprawnie zarządzać potencjalnymi błędami.
+
+**Jak klonować wiele slajdów jednocześnie?**  
+Użyj pętli, aby przejść przez żądane indeksy slajdów i zastosować `addClone` dla każdego.
+
+**Czy mogę zmodyfikować sklonowany slajd przed dodaniem go do innej prezentacji?**  
+Tak, przed klonowaniem należy edytować slajd korzystając z metod API Aspose.Slides.
+
+**Co zrobić, jeśli moje prezentacje są w różnych formatach?**  
+Zapewnij spójność formatów lub przekonwertuj je w razie potrzeby za pomocą funkcji konwersji Aspose.Slides.
+
+**Czy istnieje limit liczby slajdów, które mogę klonować?**  
+Praktyczne ograniczenie jest określone przez pamięć i możliwości wydajnościowe Twojego systemu.
+
+**Jak radzić sobie z wyjątkami podczas klonowania?**  
+Stosuj bloki try-catch wokół najważniejszych operacji, aby sprawnie zarządzać potencjalnymi błędami.
 
 ## Zasoby
 - [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

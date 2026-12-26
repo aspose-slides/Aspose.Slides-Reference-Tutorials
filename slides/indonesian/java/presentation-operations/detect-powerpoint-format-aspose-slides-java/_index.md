@@ -153,16 +153,20 @@ Siap untuk mempraktikkan pengetahuan ini? Cobalah menerapkan solusinya dalam pro
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Java digunakan?**
-   - Ini adalah pustaka untuk mengelola file PowerPoint secara terprogram, yang memungkinkan deteksi format, pembuatan, dan pengeditan slide.
-2. **Bagaimana cara memeriksa apakah berkas PowerPoint saya kompatibel dengan versi lama yang menggunakan Java?**
-   - Gunakan `PresentationFactory` untuk mengambil format muatan berkas dan membandingkannya dengan format lama yang dikenal seperti PPT95.
-3. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan mengelola penggunaan memori dan memproses file secara batch, Anda dapat menangani presentasi besar secara efisien.
-4. **Apakah ada cara gratis untuk mencoba Aspose.Slides untuk Java?**
-   - Anda dapat mengunduh uji coba gratis atau mendapatkan lisensi sementara untuk menjelajahi fitur-fiturnya tanpa pembelian.
-5. **Bagaimana cara mengintegrasikan Aspose.Slides ke dalam proyek Java yang ada?**
-   - Tambahkan pustaka sebagai dependensi menggunakan Maven, Gradle, atau unduhan langsung dan konfigurasikan lingkungan Anda sebagaimana mestinya.
+**Untuk apa Aspose.Slides for Java digunakan?**  
+Ini adalah pustaka untuk mengelola file PowerPoint secara terprogram, yang memungkinkan deteksi format, pembuatan, dan pengeditan slide.
+
+**Bagaimana cara memeriksa apakah berkas PowerPoint saya kompatibel dengan versi lama yang menggunakan Java?**  
+Gunakan `PresentationFactory` untuk mengambil format muatan berkas dan membandingkannya dengan format lama yang dikenal seperti PPT95.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan mengelola penggunaan memori dan memproses file secara batch, Anda dapat menangani presentasi besar secara efisien.
+
+**Apakah ada cara gratis untuk mencoba Aspose.Slides untuk Java?**  
+Anda dapat mengunduh uji coba gratis atau mendapatkan lisensi sementara untuk menjelajahi fitur-fiturnya tanpa pembelian.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides ke dalam proyek Java yang ada?**  
+Tambahkan pustaka sebagai dependensi menggunakan Maven, Gradle, atau unduhan langsung dan konfigurasikan lingkungan Anda sebagaimana mestinya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

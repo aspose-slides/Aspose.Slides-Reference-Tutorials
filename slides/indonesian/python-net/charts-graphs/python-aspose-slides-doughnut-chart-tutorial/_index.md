@@ -157,16 +157,21 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Slides:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat bagan donat dinamis menggunakan Aspose.Slides untuk Python. Visualisasi ini dapat menyempurnakan presentasi Anda dengan membuat data lebih mudah dicerna dan menarik. Terus jelajahi fitur-fitur pustaka untuk menyesuaikan dan mengoptimalkan bagan Anda lebih lanjut.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk tujuan evaluasi.
-2. **Bagaimana cara mengubah warna bagan di Aspose.Slides?**
-   - Gunakan `fill_format` properti untuk mengatur warna yang diinginkan untuk elemen bagan Anda.
-3. **Apakah mungkin untuk mengekspor grafik sebagai gambar?**
-   - Ya, Anda dapat menyajikan slide yang berisi grafik ke dalam format gambar dengan menggunakan kemampuan penyajian yang disediakan perpustakaan.
-4. **Apa saja masalah umum saat menambahkan grafik?**
-   - Pastikan semua titik data dan kategori ditambahkan dengan benar sebelum mencoba menyimpan atau menampilkan bagan Anda.
-5. **Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**
-   - Tentu saja! Anda dapat menggunakannya bersama pustaka seperti Pandas untuk meningkatkan kemampuan manipulasi data.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk tujuan evaluasi.
+
+**Bagaimana cara mengubah warna bagan di Aspose.Slides?**  
+Gunakan `fill_format` properti untuk mengatur warna yang diinginkan untuk elemen bagan Anda.
+
+**Apakah mungkin untuk mengekspor grafik sebagai gambar?**  
+Ya, Anda dapat menyajikan slide yang berisi grafik ke dalam format gambar dengan menggunakan kemampuan penyajian yang disediakan perpustakaan.
+
+**Apa saja masalah umum saat menambahkan grafik?**  
+Pastikan semua titik data dan kategori ditambahkan dengan benar sebelum mencoba menyimpan atau menampilkan bagan Anda.
+
+**Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**  
+Tentu saja! Anda dapat menggunakannya bersama pustaka seperti Pandas untuk meningkatkan kemampuan manipulasi data.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -167,17 +167,21 @@ Bằng cách tự động hóa các bài thuyết trình PowerPoint bằng Aspos
 Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Slides nếu tôi mới sử dụng Java?**
-   - Bắt đầu bằng cách cài đặt JDK và thiết lập Java IDE như IntelliJ IDEA hoặc Eclipse.
-   
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào cho đầu vào/đầu ra?**
-   - Nó hỗ trợ PPT, PPTX và các định dạng trình bày phổ biến khác.
-4. **Tôi phải xử lý lỗi như thế nào khi tải bài thuyết trình?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ và đảm bảo tài nguyên được giải phóng đúng cách.
-5. **Có thể tự động hóa hiệu ứng chuyển tiếp slide bằng Aspose.Slides không?**
-   - Có, bạn có thể thiết lập hiệu ứng chuyển tiếp slide theo chương trình để bài thuyết trình trôi chảy hơn.
+
+**Làm thế nào để thiết lập Aspose.Slides nếu tôi mới sử dụng Java?**  
+Bắt đầu bằng cách cài đặt JDK và thiết lập Java IDE như IntelliJ IDEA hoặc Eclipse.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào cho đầu vào/đầu ra?**  
+Nó hỗ trợ PPT, PPTX và các định dạng trình bày phổ biến khác.
+
+**Tôi phải xử lý lỗi như thế nào khi tải bài thuyết trình?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ và đảm bảo tài nguyên được giải phóng đúng cách.
+
+**Có thể tự động hóa hiệu ứng chuyển tiếp slide bằng Aspose.Slides không?**  
+Có, bạn có thể thiết lập hiệu ứng chuyển tiếp slide theo chương trình để bài thuyết trình trôi chảy hơn.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/)

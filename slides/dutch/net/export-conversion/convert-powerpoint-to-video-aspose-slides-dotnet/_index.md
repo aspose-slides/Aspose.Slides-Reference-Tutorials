@@ -143,20 +143,20 @@ Klaar om verder te gaan? Implementeer deze conversie in uw volgende project en d
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor .NET gebruikt?**
-   - Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken. U kunt er bijvoorbeeld dia's mee omzetten naar videoformaten.
+**Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
+Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken. U kunt er bijvoorbeeld dia's mee omzetten naar videoformaten.
 
-2. **Hoe pas ik de framesnelheid voor mijn uitvoervideo aan?**
-   - Verander de `FPS` constante in uw code om verschillende framesnelheden in te stellen.
+**Hoe pas ik de framesnelheid voor mijn uitvoervideo aan?**  
+Verander de `FPS` constante in uw code om verschillende framesnelheden in te stellen.
 
-3. **Kan Aspose.Slides grote presentaties verwerken zonder prestatieproblemen?**
-   - Ja, met de juiste geheugenbeheer- en batchverwerkingstechnieken.
+**Kan Aspose.Slides grote presentaties verwerken zonder prestatieproblemen?**  
+Ja, met de juiste geheugenbeheer- en batchverwerkingstechnieken.
 
-4. **Is er een licentie vereist om alle functies van Aspose.Slides te gebruiken?**
-   - Met een gratis proefversie is beperkte functionaliteit toegestaan. Voor volledige toegang is een aangeschafte of tijdelijke licentie nodig.
+**Is er een licentie vereist om alle functies van Aspose.Slides te gebruiken?**  
+Met een gratis proefversie is beperkte functionaliteit toegestaan. Voor volledige toegang is een aangeschafte of tijdelijke licentie nodig.
 
-5. **Hoe integreer ik deze videoconversie in andere systemen?**
-   - Exporteer de gegenereerde frames en gebruik videobewerkingstools of API's om ze te compileren tot video's binnen uw bestaande workflows.
+**Hoe integreer ik deze videoconversie in andere systemen?**  
+Exporteer de gegenereerde frames en gebruik videobewerkingstools of API's om ze te compileren tot video's binnen uw bestaande workflows.
 
 ## Bronnen
 

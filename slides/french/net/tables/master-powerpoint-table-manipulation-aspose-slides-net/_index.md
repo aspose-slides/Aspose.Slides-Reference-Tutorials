@@ -117,16 +117,22 @@ Tout au long de ce tutoriel, nous avons expliqué comment accéder aux tableaux 
 Prêt à commencer la mise en œuvre ? Essayez la solution et découvrez comment elle peut transformer votre flux de travail PowerPoint !
 ## Section FAQ (H2)
 Voici quelques questions courantes que vous pourriez vous poser :
-1. **Comment gérer les tableaux avec des cellules fusionnées à l'aide d'Aspose.Slides pour .NET ?**
-   - Les cellules fusionnées sont accessibles de la même manière ; assurez-vous d'identifier les bons indices.
-2. **Puis-je formater les cellules d’un tableau par programmation ?**
-   - Oui, Aspose.Slides permet la mise en forme des cellules, y compris la taille de la police, la couleur et les bordures.
-3. **Est-il possible d'ajouter de nouveaux tableaux à une diapositive avec Aspose.Slides pour .NET ?**
-   - Absolument ! Vous pouvez créer et insérer de nouveaux tableaux selon vos besoins.
-4. **Quelles sont les limites de l’utilisation d’Aspose.Slides pour .NET dans la modification de fichiers PowerPoint ?**
-   - Bien que puissant, assurez-vous de respecter les limites de taille de fichier et les contraintes de complexité pour maintenir les performances.
-5. **Comment mettre à jour uniquement des diapositives spécifiques avec des modifications de tableau ?**
-   - Utilisez l’indexation des diapositives pour cibler les mises à jour sur des diapositives spécifiques de votre présentation.
+
+**Comment gérer les tableaux avec des cellules fusionnées à l'aide d'Aspose.Slides pour .NET ?**  
+Les cellules fusionnées sont accessibles de la même manière ; assurez-vous d'identifier les bons indices.
+
+**Puis-je formater les cellules d’un tableau par programmation ?**  
+Oui, Aspose.Slides permet la mise en forme des cellules, y compris la taille de la police, la couleur et les bordures.
+
+**Est-il possible d'ajouter de nouveaux tableaux à une diapositive avec Aspose.Slides pour .NET ?**  
+Absolument ! Vous pouvez créer et insérer de nouveaux tableaux selon vos besoins.
+
+**Quelles sont les limites de l’utilisation d’Aspose.Slides pour .NET dans la modification de fichiers PowerPoint ?**  
+Bien que puissant, assurez-vous de respecter les limites de taille de fichier et les contraintes de complexité pour maintenir les performances.
+
+**Comment mettre à jour uniquement des diapositives spécifiques avec des modifications de tableau ?**  
+Utilisez l’indexation des diapositives pour cibler les mises à jour sur des diapositives spécifiques de votre présentation.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides pour .NET](https://releases.aspose.com/slides/net/)

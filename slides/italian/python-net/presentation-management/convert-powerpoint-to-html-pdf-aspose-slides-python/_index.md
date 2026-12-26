@@ -159,16 +159,20 @@ I prossimi passi prevedono l'esplorazione di altre funzionalità fornite da Aspo
 
 ## Sezione FAQ
 
-1. **Come posso gestire presentazioni di grandi dimensioni durante la conversione?**
-   - Se necessario, valutare la possibilità di regolare le impostazioni di qualità e di suddividere le diapositive in lotti più piccoli.
-2. **Posso personalizzare l'aspetto degli output HTML?**
-   - Sì, puoi personalizzare ulteriormente il tuo HTML utilizzando CSS dopo la conversione iniziale.
-3. **Cosa succede se la conversione del PDF è lenta?**
-   - Controllare le metriche delle prestazioni del sistema e valutare l'ottimizzazione delle dimensioni del file di presentazione prima della conversione.
-4. **Esiste un modo per elaborare in batch più presentazioni contemporaneamente?**
-   - Eseguire un ciclo tra i file in una directory, applicando per ciascuno di essi la stessa logica di conversione a livello di programmazione.
-5. **Come posso risolvere i problemi di licenza con Aspose.Slides?**
-   - Assicurati che il file di licenza sia specificato correttamente e caricato come mostrato sopra.
+**Come posso gestire presentazioni di grandi dimensioni durante la conversione?**  
+Se necessario, valutare la possibilità di regolare le impostazioni di qualità e di suddividere le diapositive in lotti più piccoli.
+
+**Posso personalizzare l'aspetto degli output HTML?**  
+Sì, puoi personalizzare ulteriormente il tuo HTML utilizzando CSS dopo la conversione iniziale.
+
+**Cosa succede se la conversione del PDF è lenta?**  
+Controllare le metriche delle prestazioni del sistema e valutare l'ottimizzazione delle dimensioni del file di presentazione prima della conversione.
+
+**Esiste un modo per elaborare in batch più presentazioni contemporaneamente?**  
+Eseguire un ciclo tra i file in una directory, applicando per ciascuno di essi la stessa logica di conversione a livello di programmazione.
+
+**Come posso risolvere i problemi di licenza con Aspose.Slides?**  
+Assicurati che il file di licenza sia specificato correttamente e caricato come mostrato sopra.
 
 ## Risorse
 - **Documentazione**: Scopri di più su [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

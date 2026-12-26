@@ -134,20 +134,20 @@ Khám phá thêm các chức năng trong Aspose.Slides để nâng cao kỹ năn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện để lập trình thao tác các bài thuyết trình PowerPoint trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện để lập trình thao tác các bài thuyết trình PowerPoint trong các ứng dụng .NET.
 
-2. **Làm thế nào để sao chép slide bằng C#?**
-   - Sử dụng `AddClone` phương pháp từ `ISlideCollection` lớp học.
+**Làm thế nào để sao chép slide bằng C#?**  
+Sử dụng `AddClone` phương pháp từ `ISlideCollection` lớp học.
 
-3. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   - Có, bạn có thể lặp lại nhiều slide và sao chép chúng khi cần.
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, bạn có thể lặp lại nhiều slide và sao chép chúng khi cần.
 
-4. **Những vấn đề thường gặp khi sao chép slide là gì?**
-   - Đường dẫn tệp không chính xác hoặc thiếu sự phụ thuộc có thể dẫn đến lỗi.
+**Những vấn đề thường gặp khi sao chép slide là gì?**  
+Đường dẫn tệp không chính xác hoặc thiếu sự phụ thuộc có thể dẫn đến lỗi.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
 
 ## Tài nguyên
 

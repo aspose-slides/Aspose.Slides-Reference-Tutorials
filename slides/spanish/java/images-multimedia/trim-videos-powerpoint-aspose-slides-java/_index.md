@@ -164,20 +164,20 @@ Siguiendo esta guía, has aprendido a añadir y recortar vídeos en presentacion
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
 
-2. **¿Cómo puedo integrar vídeos en mis presentaciones usando Aspose.Slides?**
-   - Siga los pasos descritos para agregar y recortar contenido de video sin problemas.
+**¿Cómo puedo integrar vídeos en mis presentaciones usando Aspose.Slides?**  
+Siga los pasos descritos para agregar y recortar contenido de video sin problemas.
 
-3. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-   - Sí, es compatible con múltiples plataformas, incluidas .NET, C++, Python y más.
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, es compatible con múltiples plataformas, incluidas .NET, C++, Python y más.
 
-4. **¿Cuáles son algunos problemas comunes al agregar vídeos?**
-   - Las rutas de archivos incorrectas o los formatos no compatibles pueden provocar errores; verifique siempre estos puntos primero.
+**¿Cuáles son algunos problemas comunes al agregar vídeos?**  
+Las rutas de archivos incorrectas o los formatos no compatibles pueden provocar errores; verifique siempre estos puntos primero.
 
-5. **¿Cómo optimizo el rendimiento de mi presentación con Aspose.Slides?**
-   - Utilice archivos de vídeo comprimidos y administre la memoria de manera eficiente desechando los objetos de forma adecuada.
+**¿Cómo optimizo el rendimiento de mi presentación con Aspose.Slides?**  
+Utilice archivos de vídeo comprimidos y administre la memoria de manera eficiente desechando los objetos de forma adecuada.
 
 ## Recursos
 - [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

@@ -162,16 +162,20 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach i dzielenia si�
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Jest to biblioteka .NET umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji przed zakupem licencji.
-3. **Czy można aktualizować stopki tylko na pojedynczych slajdach?**
-   - Tak, uzyskując dostęp do każdego slajdu indywidualnie za pomocą `Slide` obiekt i ustawienie tekstu stopki za pomocą `HeaderFooterManager`.
-4. **Jak zastosować różne nagłówki do różnych sekcji prezentacji?**
-   - Utwórz osobne slajdy wzorcowe dla każdej sekcji i dostosuj ustawienia ich nagłówków.
-5. **Czy Aspose.Slides obsługuje inne elementy programu PowerPoint, na przykład animacje?**
-   - Tak, Aspose.Slides zapewnia wszechstronne wsparcie w zakresie zarządzania prezentacjami, obejmujące animacje i treści multimedialne.
+**Czym jest Aspose.Slides?**  
+Jest to biblioteka .NET umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji przed zakupem licencji.
+
+**Czy można aktualizować stopki tylko na pojedynczych slajdach?**  
+Tak, uzyskując dostęp do każdego slajdu indywidualnie za pomocą `Slide` obiekt i ustawienie tekstu stopki za pomocą `HeaderFooterManager`.
+
+**Jak zastosować różne nagłówki do różnych sekcji prezentacji?**  
+Utwórz osobne slajdy wzorcowe dla każdej sekcji i dostosuj ustawienia ich nagłówków.
+
+**Czy Aspose.Slides obsługuje inne elementy programu PowerPoint, na przykład animacje?**  
+Tak, Aspose.Slides zapewnia wszechstronne wsparcie w zakresie zarządzania prezentacjami, obejmujące animacje i treści multimedialne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

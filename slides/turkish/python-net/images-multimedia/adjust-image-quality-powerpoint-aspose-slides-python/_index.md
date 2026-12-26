@@ -144,16 +144,20 @@ Bu çözümleri projelerinize uygulayarak bugün harekete geçin!
 
 ## SSS Bölümü
 
-1. **Yüksek kaliteli görüntüleri kaydetmek için en iyi görüntü formatı hangisidir?**
-   - JPEG, kalite ve dosya boyutu arasındaki denge nedeniyle fotoğraflar ve karmaşık görüntüler için önerilir.
-2. **Bu yöntemi kullanarak birden fazla görüntüyü aynı anda ayarlayabilir miyim?**
-   - Evet, bir sunumdaki tüm görseller üzerinde yinelemeler yapabilir ve benzer ayarlamalar uygulayabilirsiniz.
-3. **Ya resmim düzgün kaydedilmezse?**
-   - Dosya yollarınızın doğru olduğundan ve görüntü formatının Aspose.Slides tarafından desteklendiğinden emin olun.
-4. **Aynı anda işleyebileceğim görüntü sayısında bir sınırlama var mı?**
-   - Kesin bir sınır olmamakla birlikte, büyük sayıları tek seferde işlemek daha fazla bellek yönetim stratejisi gerektirebilir.
-5. **Tam özellikler için geçici lisansı nasıl alabilirim?**
-   - Aspose web sitesini ziyaret edin ve geçici lisans talebinde bulunmak için talimatları izleyin.
+**Yüksek kaliteli görüntüleri kaydetmek için en iyi görüntü formatı hangisidir?**  
+JPEG, kalite ve dosya boyutu arasındaki denge nedeniyle fotoğraflar ve karmaşık görüntüler için önerilir.
+
+**Bu yöntemi kullanarak birden fazla görüntüyü aynı anda ayarlayabilir miyim?**  
+Evet, bir sunumdaki tüm görseller üzerinde yinelemeler yapabilir ve benzer ayarlamalar uygulayabilirsiniz.
+
+**Ya resmim düzgün kaydedilmezse?**  
+Dosya yollarınızın doğru olduğundan ve görüntü formatının Aspose.Slides tarafından desteklendiğinden emin olun.
+
+**Aynı anda işleyebileceğim görüntü sayısında bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, büyük sayıları tek seferde işlemek daha fazla bellek yönetim stratejisi gerektirebilir.
+
+**Tam özellikler için geçici lisansı nasıl alabilirim?**  
+Aspose web sitesini ziyaret edin ve geçici lisans talebinde bulunmak için talimatları izleyin.
 
 ## Kaynaklar
 

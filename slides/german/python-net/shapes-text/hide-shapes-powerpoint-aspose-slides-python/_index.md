@@ -151,20 +151,20 @@ Entdecken Sie im nächsten Schritt weitere Funktionen von Aspose.Slides, um Ihre
 
 ## FAQ-Bereich
 
-1. **Was ist alternativer Text in Aspose.Slides?**
-   - Alternativtext dient als Kennung für Formen innerhalb einer Folie und ermöglicht Ihnen, diese programmgesteuert zu referenzieren und zu bearbeiten.
+**Was ist alternativer Text in Aspose.Slides?**  
+Alternativtext dient als Kennung für Formen innerhalb einer Folie und ermöglicht Ihnen, diese programmgesteuert zu referenzieren und zu bearbeiten.
 
-2. **Kann ich mehrere Formen gleichzeitig basierend auf unterschiedlichen Kriterien ausblenden?**
-   - Ja, durchlaufen Sie die Formensammlung mit bestimmten Bedingungen, um mehrere Formen gleichzeitig auszublenden.
+**Kann ich mehrere Formen gleichzeitig basierend auf unterschiedlichen Kriterien ausblenden?**  
+Ja, durchlaufen Sie die Formensammlung mit bestimmten Bedingungen, um mehrere Formen gleichzeitig auszublenden.
 
-3. **Ist es möglich, Formen mit Aspose.Slides für Python einzublenden?**
-   - Absolut! Stellen Sie die `hidden` Eigenschaft einer Form zurück zu `False` um es wieder sichtbar zu machen.
+**Ist es möglich, Formen mit Aspose.Slides für Python einzublenden?**  
+Absolut! Stellen Sie die `hidden` Eigenschaft einer Form zurück zu `False` um es wieder sichtbar zu machen.
 
-4. **Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**
-   - Verwenden Sie Try-Except-Blöcke rund um Ihren Speichervorgang, um mögliche Fehler effektiv abzufangen und zu verwalten.
+**Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**  
+Verwenden Sie Try-Except-Blöcke rund um Ihren Speichervorgang, um mögliche Fehler effektiv abzufangen und zu verwalten.
 
-5. **Kann Aspose.Slides mit anderen Dateiformaten außer PPTX arbeiten?**
-   - Ja, Aspose.Slides unterstützt eine Vielzahl von Präsentationsformaten, darunter PPT, PDF und mehr.
+**Kann Aspose.Slides mit anderen Dateiformaten außer PPTX arbeiten?**  
+Ja, Aspose.Slides unterstützt eine Vielzahl von Präsentationsformaten, darunter PPT, PDF und mehr.
 
 ## Ressourcen
 

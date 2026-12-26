@@ -150,16 +150,20 @@ svgImage.Save(outputPath, Aspose.Slides.Export.SaveFormat.Emf);
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，可以免费试用。如果需要扩展功能和商业用途，请考虑购买许可证。
-2. **如何有效地处理大型 SVG 文件？**
-   - 考虑分块处理或使用流来有效地管理内存使用。
-3. **除了 EMF 之外，Aspose.Slides 还可以将 SVG 转换为哪些格式？**
-   - Aspose.Slides 支持各种图像和文档格式，包括 PNG、JPEG、PDF 和 PowerPoint 幻灯片。
-4. **我需要一个 Aspose.Slides 的特殊开发环境吗？**
-   - 需要像 Visual Studio 这样的与 .NET 兼容的 IDE，但该库可以在许多 .NET 版本上运行。
-5. **在生产环境中管理许可证的最佳方法是什么？**
-   - 安全地存储您的许可证文件并根据 Aspose 的文档在应用程序启动时应用它们。
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，可以免费试用。如果需要扩展功能和商业用途，请考虑购买许可证。
+
+**如何有效地处理大型 SVG 文件？**  
+考虑分块处理或使用流来有效地管理内存使用。
+
+**除了 EMF 之外，Aspose.Slides 还可以将 SVG 转换为哪些格式？**  
+Aspose.Slides 支持各种图像和文档格式，包括 PNG、JPEG、PDF 和 PowerPoint 幻灯片。
+
+**我需要一个 Aspose.Slides 的特殊开发环境吗？**  
+需要像 Visual Studio 这样的与 .NET 兼容的 IDE，但该库可以在许多 .NET 版本上运行。
+
+**在生产环境中管理许可证的最佳方法是什么？**  
+安全地存储您的许可证文件并根据 Aspose 的文档在应用程序启动时应用它们。
 
 ## 资源
 

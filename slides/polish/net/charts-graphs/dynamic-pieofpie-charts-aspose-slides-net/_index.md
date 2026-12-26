@@ -164,16 +164,20 @@ Gotowy na podniesienie swoich umiejętności prezentacyjnych? Wdróż te rozwią
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?** 
-   Tak, zacznij od bezpłatnego okresu próbnego, a następnie, jeśli zajdzie taka potrzeba, złóż wniosek o tymczasową lub pełną licencję.
-2. **Jak mogę dostosować schemat kolorów mojego wykresu PieOfPie?**
-   Dostosuj kolory za pomocą `FillFormat` właściwości punktów danych szeregowych.
-3. **Czy można dodać wiele wykresów w jednej prezentacji?**
-   Oczywiście! Dodaj wiele wykresów, iterując po slajdach, używając podobnych metod, jak pokazano powyżej.
-4. **Czy mogę eksportować prezentacje do formatów innych niż PPTX?**
-   Tak, Aspose.Slides obsługuje różne formaty, w tym PDF, PNG, JPEG itp.
-5. **Jakie są wymagania systemowe do uruchomienia Aspose.Slides?**
-   Wymaga środowiska .NET Framework lub .NET Core i zgodnego środowiska IDE, takiego jak Visual Studio.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, zacznij od bezpłatnego okresu próbnego, a następnie, jeśli zajdzie taka potrzeba, złóż wniosek o tymczasową lub pełną licencję.
+
+**Jak mogę dostosować schemat kolorów mojego wykresu PieOfPie?**  
+Dostosuj kolory za pomocą `FillFormat` właściwości punktów danych szeregowych.
+
+**Czy można dodać wiele wykresów w jednej prezentacji?**  
+Oczywiście! Dodaj wiele wykresów, iterując po slajdach, używając podobnych metod, jak pokazano powyżej.
+
+**Czy mogę eksportować prezentacje do formatów innych niż PPTX?**  
+Tak, Aspose.Slides obsługuje różne formaty, w tym PDF, PNG, JPEG itp.
+
+**Jakie są wymagania systemowe do uruchomienia Aspose.Slides?**  
+Wymaga środowiska .NET Framework lub .NET Core i zgodnego środowiska IDE, takiego jak Visual Studio.
 
 ## Zasoby
 

@@ -91,16 +91,22 @@ Ya sabes cómo añadir guías de dibujo verticales y horizontales en PowerPoint 
 **Próximos pasos:**
 - ¡Implementa estos pasos y observa mejoras en tus diseños de presentaciones!
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides para Python?**
-   - Permite la manipulación programática de presentaciones de PowerPoint, incluida la adición de guías de dibujo y la modificación de cuadros de texto.
-2. **¿Cómo puedo empezar a utilizar Aspose.Slides?**
-   - Instálelo usando pip y siga la guía de configuración de este tutorial.
-3. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, comience con una prueba gratuita o una licencia temporal para obtener acceso completo a las funciones.
-4. **¿Existen alguna limitación con las guías de dibujo?**
-   - Es necesario un cálculo preciso de desplazamientos y posiciones.
-5. **¿Qué pasa si encuentro errores al guardar presentaciones?**
-   - Asegúrese de que las rutas de los archivos sean correctas, accesibles y que ninguna otra aplicación utilice esos archivos.
+
+**¿Para qué se utiliza Aspose.Slides para Python?**  
+Permite la manipulación programática de presentaciones de PowerPoint, incluida la adición de guías de dibujo y la modificación de cuadros de texto.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides?**  
+Instálelo usando pip y siga la guía de configuración de este tutorial.
+
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, comience con una prueba gratuita o una licencia temporal para obtener acceso completo a las funciones.
+
+**¿Existen alguna limitación con las guías de dibujo?**  
+Es necesario un cálculo preciso de desplazamientos y posiciones.
+
+**¿Qué pasa si encuentro errores al guardar presentaciones?**  
+Asegúrese de que las rutas de los archivos sean correctas, accesibles y que ninguna otra aplicación utilice esos archivos.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Descargar Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)

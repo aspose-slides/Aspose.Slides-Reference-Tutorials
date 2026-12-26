@@ -185,20 +185,21 @@ class PresentationExample(PresentationExample):
 为了进一步探索，请深入研究 Aspose.Slides 的更多高级功能或尝试其他图表类型以扩展您的演示技巧。
 
 ## 常见问题解答部分
-1. **我可以在多个操作系统上使用 Aspose.Slides 吗？**
-   - 是的！它兼容 Windows、macOS 和 Linux。
-   
-2. **如果字体大小没有按预期改变怎么办？**
-   - 确保您修改了正确的图例对象并且您的演示文稿已保存。
 
-3. **如何从数据源自动更新图表？**
-   - 考虑将 Aspose.Slides 与 Python 库（如 pandas）集成以进行数据操作。
+**我可以在多个操作系统上使用 Aspose.Slides 吗？**  
+是的！它兼容 Windows、macOS 和 Linux。
 
-4. **除了簇状柱形图之外，还支持其他图表类型吗？**
-   - 当然！探索不同的 `ChartType` Aspose 文档中的选项。
+**如果字体大小没有按预期改变怎么办？**  
+确保您修改了正确的图例对象并且您的演示文稿已保存。
 
-5. **如果我的许可证申请不正确，我该怎么办？**
-   - 验证您的许可证文件是否在脚本中正确引用，并检查任何错误消息以寻找线索。
+**如何从数据源自动更新图表？**  
+考虑将 Aspose.Slides 与 Python 库（如 pandas）集成以进行数据操作。
+
+**除了簇状柱形图之外，还支持其他图表类型吗？**  
+当然！探索不同的 `ChartType` Aspose 文档中的选项。
+
+**如果我的许可证申请不正确，我该怎么办？**  
+验证您的许可证文件是否在脚本中正确引用，并检查任何错误消息以寻找线索。
 
 ## 资源
 - **文档**： [Aspose.Slides Python参考](https://reference.aspose.com/slides/python-net/)

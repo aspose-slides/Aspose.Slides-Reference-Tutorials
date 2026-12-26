@@ -125,16 +125,21 @@ Megtanultad, hogyan állíthatod be egy diagram nyomtatási területének elrend
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet további diagramtípusokkal kísérletezni, vagy a megoldást nagyobb projektekbe integrálni. A lehetőségek végtelenek!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t kereskedelmi licenc nélkül?**
-   - Igen, ingyenes próbaverzióval kezdheti a funkciók tesztelését.
-2. **Milyen formátumokat támogat az Aspose.Slides?**
-   - PowerPoint fájlok mellett más formátumokat is támogat, például a PDF-et és az SVG-t.
-3. **Az Aspose.Slides támogatja a .NET Core-t?**
-   - Az Aspose.Slides abszolút kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
-4. **Hogyan tudom módosítani a diagram típusát a prezentációmban?**
-   - Használat `ChartType` felsorolás különböző diagramstílusok megadásához új diagram hozzáadásakor.
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) és böngésszen a közösségi fórumokon kódmintákat keresve.
+
+**Használhatom az Aspose.Slides-t kereskedelmi licenc nélkül?**  
+Igen, ingyenes próbaverzióval kezdheti a funkciók tesztelését.
+
+**Milyen formátumokat támogat az Aspose.Slides?**  
+PowerPoint fájlok mellett más formátumokat is támogat, például a PDF-et és az SVG-t.
+
+**Az Aspose.Slides támogatja a .NET Core-t?**  
+Az Aspose.Slides abszolút kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
+
+**Hogyan tudom módosítani a diagram típusát a prezentációmban?**  
+Használat `ChartType` felsorolás különböző diagramstílusok megadásához új diagram hozzáadásakor.
+
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) és böngésszen a közösségi fórumokon kódmintákat keresve.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

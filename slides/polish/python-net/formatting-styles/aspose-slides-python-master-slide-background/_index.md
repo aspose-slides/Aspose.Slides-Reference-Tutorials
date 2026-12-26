@@ -138,20 +138,21 @@ Odkryj więcej funkcji Aspose.Slides, sprawdzając ich [dokumentacja](https://re
 Gotowy pójść dalej? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak zastosować różne kolory do poszczególnych slajdów zamiast do slajdu głównego?**
-   - Używać `slide.background` właściwości podobne do tych używanych dla slajdu głównego, ale na konkretnych slajdach w pętli obejmującej wszystkie slajdy.
 
-2. **Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**
-   - Tak, może współpracować z bibliotekami takimi jak pandas czy matplotlib, umożliwiając manipulację danymi i integrację wizualizacji.
+**Jak zastosować różne kolory do poszczególnych slajdów zamiast do slajdu głównego?**  
+Używać `slide.background` właściwości podobne do tych używanych dla slajdu głównego, ale na konkretnych slajdach w pętli obejmującej wszystkie slajdy.
 
-3. **Co powinienem zrobić, jeśli instalacja Aspose.Slides się nie powiedzie?**
-   - Sprawdź swoje połączenie internetowe i upewnij się, że pip jest aktualny (`pip install --upgrade pip`), i spróbuj ponownie. Jeśli problemy będą się powtarzać, skonsultuj się z [przewodnik rozwiązywania problemów](https://docs.aspose.com/slides/python-net/installation/).
+**Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**  
+Tak, może współpracować z bibliotekami takimi jak pandas czy matplotlib, umożliwiając manipulację danymi i integrację wizualizacji.
 
-4. **Czy istnieje limit liczby slajdów, które mogę zmodyfikować za pomocą tej biblioteki?**
-   - Aspose.Slides for Python nie nakłada żadnych konkretnych ograniczeń na modyfikacje slajdów. Wydajność zależy od zasobów systemowych.
+**Co powinienem zrobić, jeśli instalacja Aspose.Slides się nie powiedzie?**  
+Sprawdź swoje połączenie internetowe i upewnij się, że pip jest aktualny (`pip install --upgrade pip`), i spróbuj ponownie. Jeśli problemy będą się powtarzać, skonsultuj się z [przewodnik rozwiązywania problemów](https://docs.aspose.com/slides/python-net/installation/).
 
-5. **Jak cofnąć zmiany, jeśli coś pójdzie nie tak?**
-   - Zawsze wykonuj kopie zapasowe oryginalnych prezentacji przed uruchomieniem skryptów, które wprowadzają zmiany masowe.
+**Czy istnieje limit liczby slajdów, które mogę zmodyfikować za pomocą tej biblioteki?**  
+Aspose.Slides for Python nie nakłada żadnych konkretnych ograniczeń na modyfikacje slajdów. Wydajność zależy od zasobów systemowych.
+
+**Jak cofnąć zmiany, jeśli coś pójdzie nie tak?**  
+Zawsze wykonuj kopie zapasowe oryginalnych prezentacji przed uruchomieniem skryptów, które wprowadzają zmiany masowe.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

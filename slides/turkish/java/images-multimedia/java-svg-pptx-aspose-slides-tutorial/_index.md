@@ -152,16 +152,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak SVG görsellerini P
 **Sonraki Adımlar:** Farklı SVG tasarımlarını deneyin, slayt geçişlerini keşfedin veya gelişmiş teknikler için Aspose'un API belgelerini derinlemesine inceleyin.
 
 ## SSS Bölümü
-1. **Büyük SVG dosyalarını nasıl işlerim?**
-   - Gömme işleminden önce gereksiz meta verileri kaldırarak SVG içeriğini optimize edin.
-2. **Tek bir slayda birden fazla SVG resmi ekleyebilir miyim?**
-   - Evet, ayrı oluştur `ISvgImage` nesneler ve kullanım `addPictureFrame` her biri için.
-3. **Sunumum doğru şekilde kaydedilmezse ne olur?**
-   - Doğru dosya yoluna ve izinlere sahip olduğunuzdan emin olun ve kaydetme işlemi sırasında istisnaları kontrol edin.
-4. **PPTX dosyalarında SVG'ye ilişkin herhangi bir sınırlama var mı?**
-   - Aspose.Slides birçok SVG özelliğini desteklese de bazı karmaşık animasyonlar beklendiği gibi işlenmeyebilir.
-5. **Tam işlevsellik için lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya tüm yetenekleri test etmek için geçici bir lisans talep edin.
+
+**Büyük SVG dosyalarını nasıl işlerim?**  
+Gömme işleminden önce gereksiz meta verileri kaldırarak SVG içeriğini optimize edin.
+
+**Tek bir slayda birden fazla SVG resmi ekleyebilir miyim?**  
+Evet, ayrı oluştur `ISvgImage` nesneler ve kullanım `addPictureFrame` her biri için.
+
+**Sunumum doğru şekilde kaydedilmezse ne olur?**  
+Doğru dosya yoluna ve izinlere sahip olduğunuzdan emin olun ve kaydetme işlemi sırasında istisnaları kontrol edin.
+
+**PPTX dosyalarında SVG'ye ilişkin herhangi bir sınırlama var mı?**  
+Aspose.Slides birçok SVG özelliğini desteklese de bazı karmaşık animasyonlar beklendiği gibi işlenmeyebilir.
+
+**Tam işlevsellik için lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya tüm yetenekleri test etmek için geçici bir lisans talep edin.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)

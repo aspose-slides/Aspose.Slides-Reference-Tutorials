@@ -155,20 +155,20 @@ Denemeye hazır mısınız? Bu çözümü projelerinize uygulayın ve farkı gö
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Python'u kullanmak için sistem gereksinimleri nelerdir?**
-   - Kütüphane kurulumu için pip'in yanı sıra Python 3.x'in uyumlu bir sürümü gereklidir.
+**Aspose.Slides Python'u kullanmak için sistem gereksinimleri nelerdir?**  
+Kütüphane kurulumu için pip'in yanı sıra Python 3.x'in uyumlu bir sürümü gereklidir.
 
-2. **İkiden fazla yazı tipini yerleştirme işleminden hariç tutabilir miyim?**
-   - Evet, değiştirebilirsiniz `font_name_exclude_list` hariç tutmak istediğiniz herhangi bir sayıda yazı tipini dahil etmek için.
+**İkiden fazla yazı tipini yerleştirme işleminden hariç tutabilir miyim?**  
+Evet, değiştirebilirsiniz `font_name_exclude_list` hariç tutmak istediğiniz herhangi bir sayıda yazı tipini dahil etmek için.
 
-3. **Dönüştürme sırasında büyük PPTX dosyalarını nasıl işlerim?**
-   - Performans değerlendirmeleri bölümünde tartışıldığı gibi bunları segmentler halinde işlemeyi veya kaynak kullanımını optimize etmeyi düşünün.
+**Dönüştürme sırasında büyük PPTX dosyalarını nasıl işlerim?**  
+Performans değerlendirmeleri bölümünde tartışıldığı gibi bunları segmentler halinde işlemeyi veya kaynak kullanımını optimize etmeyi düşünün.
 
-4. **Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - The [resmi belgeler](https://reference.aspose.com/slides/python-net/) kapsamlı rehberler ve örnekler sunar.
+**Aspose.Slides özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+The [resmi belgeler](https://reference.aspose.com/slides/python-net/) kapsamlı rehberler ve örnekler sunar.
 
-5. **Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**
-   - Katıl [Aspose forumları](https://forum.aspose.com/c/slides/11) Topluluk odaklı çözümler için iletişime geçin veya kanalları aracılığıyla resmi destek arayın.
+**Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**  
+Katıl [Aspose forumları](https://forum.aspose.com/c/slides/11) Topluluk odaklı çözümler için iletişime geçin veya kanalları aracılığıyla resmi destek arayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

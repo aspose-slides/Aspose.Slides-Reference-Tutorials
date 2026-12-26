@@ -114,16 +114,21 @@ Artık Aspose.Slides for Java kullanarak bir PowerPoint sunumunda bir slaydı di
 Bu çözümü bir sonraki projenizde uygulamayı deneyin ve iş akışınızı nasıl geliştirdiğini görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Maven, Gradle kullanın veya doğrudan şuradan indirin: [serbest bırakma sitesi](https://releases.aspose.com/slides/java/).
-2. **Aspose.Slides için geçici lisans nedir?**
-   - Geçici lisans, ücretsiz deneme süresinin ötesinde genişletilmiş değerlendirmeye olanak tanır.
-3. **Birden fazla slaydı aynı anda kaldırabilir miyim?**
-   - Evet, dizinler arasında dolaşın ve kullanın `removeAt()` silmek istediğiniz her slayt için.
-4. **Varolmayan bir slayt dizinini kaldırmaya çalışırsam ne olur?**
-   - Bir istisna atılacak; kaldırmadan önce dizininizin geçerli olduğundan emin olun.
-5. **Aspose.Slides Java uygulamalarımı nasıl geliştirebilir?**
-   - Sunum yönetimi için güçlü özellikler sunarak iş akışlarına kusursuz entegrasyon sağlar.
+
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Maven, Gradle kullanın veya doğrudan şuradan indirin: [serbest bırakma sitesi](https://releases.aspose.com/slides/java/).
+
+**Aspose.Slides için geçici lisans nedir?**  
+Geçici lisans, ücretsiz deneme süresinin ötesinde genişletilmiş değerlendirmeye olanak tanır.
+
+**Birden fazla slaydı aynı anda kaldırabilir miyim?**  
+Evet, dizinler arasında dolaşın ve kullanın `removeAt()` silmek istediğiniz her slayt için.
+
+**Varolmayan bir slayt dizinini kaldırmaya çalışırsam ne olur?**  
+Bir istisna atılacak; kaldırmadan önce dizininizin geçerli olduğundan emin olun.
+
+**Aspose.Slides Java uygulamalarımı nasıl geliştirebilir?**  
+Sunum yönetimi için güçlü özellikler sunarak iş akışlarına kusursuz entegrasyon sağlar.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

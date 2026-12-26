@@ -148,20 +148,20 @@ Prêt à améliorer vos compétences en présentation ? Essayez cette solution 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` depuis la ligne de commande.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` depuis la ligne de commande.
 
-2. **Puis-je personnaliser les bacs d'histogramme manuellement ?**
-   - Oui, en modifiant les points de données et les configurations de bacs dans votre script.
+**Puis-je personnaliser les bacs d'histogramme manuellement ?**  
+Oui, en modifiant les points de données et les configurations de bacs dans votre script.
 
-3. **Est-il possible d'enregistrer des présentations dans des formats autres que PPTX ?**
-   - Aspose.Slides prend en charge plusieurs formats d'exportation ; consultez le [documentation](https://reference.aspose.com/slides/python-net/) pour plus de détails.
+**Est-il possible d'enregistrer des présentations dans des formats autres que PPTX ?**  
+Aspose.Slides prend en charge plusieurs formats d'exportation ; consultez le [documentation](https://reference.aspose.com/slides/python-net/) pour plus de détails.
 
-4. **Que faire si je rencontre des erreurs lors de l'installation ?**
-   - Vérifiez que votre environnement Python et vos dépendances sont correctement configurés. Vérifiez les paramètres réseau pour les installations PIP.
+**Que faire si je rencontre des erreurs lors de l'installation ?**  
+Vérifiez que votre environnement Python et vos dépendances sont correctement configurés. Vérifiez les paramètres réseau pour les installations PIP.
 
-5. **Comment gérer de grands ensembles de données dans des histogrammes ?**
-   - Optimisez les données avant le traçage en filtrant les points inutiles ou en agrégeant les données lorsque cela est possible.
+**Comment gérer de grands ensembles de données dans des histogrammes ?**  
+Optimisez les données avant le traçage en filtrant les points inutiles ou en agrégeant les données lorsque cela est possible.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

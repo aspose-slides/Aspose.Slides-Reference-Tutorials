@@ -162,20 +162,20 @@ Vous savez maintenant comment créer et mettre en forme des formes automatiques 
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour évaluer toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour évaluer toutes les fonctionnalités.
 
-2. **Comment formater du texte dans une forme automatique ?**
-   - Utiliser `IPortion` objets et configurer des propriétés comme `FillFormat`, `Color`, etc.
+**Comment formater du texte dans une forme automatique ?**  
+Utiliser `IPortion` objets et configurer des propriétés comme `FillFormat`, `Color`, etc.
 
-3. **Est-il possible d’accéder à toutes les diapositives d’une présentation ?**
-   - Absolument, utilisez le `getSlides()` méthode pour parcourir chaque diapositive.
+**Est-il possible d’accéder à toutes les diapositives d’une présentation ?**  
+Absolument, utilisez le `getSlides()` méthode pour parcourir chaque diapositive.
 
-4. **Quels sont les types d’ajustement automatique de texte pris en charge ?**
-   - Les options incluent `Shape`, `Text` (ajuste la taille de la police), et `None`.
+**Quels sont les types d’ajustement automatique de texte pris en charge ?**  
+Les options incluent `Shape`, `Text` (ajuste la taille de la police), et `None`.
 
-5. **Comment puis-je intégrer Aspose.Slides avec d’autres applications ?**
-   - Utilisez la compatibilité de l'API Java d'Aspose pour vous connecter à des bases de données, des services Web ou des systèmes de fichiers.
+**Comment puis-je intégrer Aspose.Slides avec d’autres applications ?**  
+Utilisez la compatibilité de l'API Java d'Aspose pour vous connecter à des bases de données, des services Web ou des systèmes de fichiers.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -140,16 +140,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 
 ## FAQ 섹션
 
-1. **Aspose.Slides란 무엇인가요?**
-   - Python에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
-2. **여러 슬라이드에서 동시에 열을 사용할 수 있나요?**
-   - 각 텍스트 상자는 슬라이드마다 독립적으로 구성할 수 있습니다.
-3. **공간이 제한적인데 큰 텍스트를 어떻게 처리하나요?**
-   - 컨테이너 내에서 텍스트 흐름을 최적화하기 위해 열 개수와 간격을 조정합니다.
-4. **Aspose.Slides를 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 설치 오류, 경로 구성 오류 또는 버전 비호환성 문제가 발생할 수 있습니다.
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 체크 아웃 [Aspose 공식 문서](https://reference.aspose.com/slides/python-net/) 및 지원 포럼.
+**Aspose.Slides란 무엇인가요?**  
+Python에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+
+**여러 슬라이드에서 동시에 열을 사용할 수 있나요?**  
+각 텍스트 상자는 슬라이드마다 독립적으로 구성할 수 있습니다.
+
+**공간이 제한적인데 큰 텍스트를 어떻게 처리하나요?**  
+컨테이너 내에서 텍스트 흐름을 최적화하기 위해 열 개수와 간격을 조정합니다.
+
+**Aspose.Slides를 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+설치 오류, 경로 구성 오류 또는 버전 비호환성 문제가 발생할 수 있습니다.
+
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+체크 아웃 [Aspose 공식 문서](https://reference.aspose.com/slides/python-net/) 및 지원 포럼.
 
 ## 자원
 

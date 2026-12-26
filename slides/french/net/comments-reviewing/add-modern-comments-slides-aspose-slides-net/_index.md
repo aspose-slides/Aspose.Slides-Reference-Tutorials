@@ -139,16 +139,21 @@ Vous savez maintenant comment intégrer des fonctionnalités de commentaires mod
 N'hésitez pas à essayer d'implémenter cette solution dans vos projets !
 
 ## Section FAQ
-1. **Puis-je ajouter des commentaires à toutes les diapositives à la fois ?**
-   - Oui, parcourez le `Slides` collection pour appliquer des commentaires à plusieurs diapositives.
-2. **Comment modifier la position d'un commentaire de manière dynamique ?**
-   - Utilisez des calculs dynamiques avec les dimensions de la diapositive pour ajuster `PointF`.
-3. **Est-il possible de supprimer ou de modifier les commentaires ultérieurement ?**
-   - Absolument. Accédez aux commentaires et modifiez-les en utilisant leur index dans le `Comments` collection.
-4. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   - Envisagez de renouveler votre licence ou d’explorer les options d’essai pour un accès continu.
-5. **Aspose.Slides peut-il s'intégrer à d'autres bibliothèques .NET ?**
-   - Oui, il s’intègre parfaitement à de nombreux frameworks et outils .NET populaires.
+
+**Puis-je ajouter des commentaires à toutes les diapositives à la fois ?**  
+Oui, parcourez le `Slides` collection pour appliquer des commentaires à plusieurs diapositives.
+
+**Comment modifier la position d'un commentaire de manière dynamique ?**  
+Utilisez des calculs dynamiques avec les dimensions de la diapositive pour ajuster `PointF`.
+
+**Est-il possible de supprimer ou de modifier les commentaires ultérieurement ?**  
+Absolument. Accédez aux commentaires et modifiez-les en utilisant leur index dans le `Comments` collection.
+
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Envisagez de renouveler votre licence ou d’explorer les options d’essai pour un accès continu.
+
+**Aspose.Slides peut-il s'intégrer à d'autres bibliothèques .NET ?**  
+Oui, il s’intègre parfaitement à de nombreux frameworks et outils .NET populaires.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

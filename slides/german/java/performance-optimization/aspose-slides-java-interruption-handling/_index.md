@@ -142,20 +142,21 @@ Die Implementierung der Unterbrechungstoken-Behandlung mit Aspose.Slides für Ja
 Experimentieren Sie mit verschiedenen Unterbrechungsszenarien oder integrieren Sie diese Funktion in größere Projekte. Erweitern Sie Ihr Wissen über Multithreading in Java, um die Effizienz zu maximieren.
 
 ## FAQ-Bereich
-1. **Was ist ein Unterbrechungstoken?**
-   Ein Unterbrechungstoken hilft bei der Verwaltung der Aufgabenabbrüche und ermöglicht es Anwendungen, laufende Vorgänge ordnungsgemäß anzuhalten.
 
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen, bevor Sie eine Lizenz erwerben.
+**Was ist ein Unterbrechungstoken?**  
+Ein Unterbrechungstoken hilft bei der Verwaltung der Aufgabenabbrüche und ermöglicht es Anwendungen, laufende Vorgänge ordnungsgemäß anzuhalten.
 
-3. **Ist die Unterbrechungsbehandlung ressourcenintensiv?**
-   Bei ordnungsgemäßer Implementierung ist es effizient und verursacht keinen erheblichen zusätzlichen Aufwand für Ihre Anwendung.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen, bevor Sie eine Lizenz erwerben.
 
-4. **Wo finde ich weitere Informationen zu Aspose.Slides?**
-   Schauen Sie sich die [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/) für ausführliche Anleitungen und API-Referenzen.
+**Ist die Unterbrechungsbehandlung ressourcenintensiv?**  
+Bei ordnungsgemäßer Implementierung ist es effizient und verursacht keinen erheblichen zusätzlichen Aufwand für Ihre Anwendung.
 
-5. **Was ist, wenn meine Aufgabe nach einer Unterbrechung fortgesetzt werden muss?**
-   Sie müssen Ihre Anwendungslogik so gestalten, dass die Wiederaufnahme möglich ist und der Status vor der Unterbrechung bei Bedarf gespeichert wird.
+**Wo finde ich weitere Informationen zu Aspose.Slides?**  
+Schauen Sie sich die [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/) für ausführliche Anleitungen und API-Referenzen.
+
+**Was ist, wenn meine Aufgabe nach einer Unterbrechung fortgesetzt werden muss?**  
+Sie müssen Ihre Anwendungslogik so gestalten, dass die Wiederaufnahme möglich ist und der Status vor der Unterbrechung bei Bedarf gespeichert wird.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

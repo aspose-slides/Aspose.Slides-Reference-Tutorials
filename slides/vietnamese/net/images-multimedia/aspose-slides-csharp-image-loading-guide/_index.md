@@ -137,16 +137,20 @@ Hãy thử triển khai giải pháp này và xem nó thay đổi quy trình t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**
-   - Tương thích với .NET Framework 4.0 trở lên.
-2. **Tôi phải xử lý các tệp hình ảnh lớn trong bài thuyết trình của mình như thế nào?**
-   - Hãy cân nhắc thay đổi kích thước hình ảnh trước khi tải chúng để tối ưu hóa hiệu suất.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng.
-4. **Aspose.Slides hỗ trợ những định dạng tệp nào để tải hình ảnh?**
-   - Hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v.
-5. **Làm thế nào để khắc phục lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo tất cả đường dẫn đều hợp lệ và quyền được thiết lập đúng trên các thư mục.
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Tương thích với .NET Framework 4.0 trở lên.
+
+**Tôi phải xử lý các tệp hình ảnh lớn trong bài thuyết trình của mình như thế nào?**  
+Hãy cân nhắc thay đổi kích thước hình ảnh trước khi tải chúng để tối ưu hóa hiệu suất.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào để tải hình ảnh?**  
+Hỗ trợ nhiều định dạng như JPEG, PNG, BMP, v.v.
+
+**Làm thế nào để khắc phục lỗi khi lưu bài thuyết trình?**  
+Đảm bảo tất cả đường dẫn đều hợp lệ và quyền được thiết lập đúng trên các thư mục.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

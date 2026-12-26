@@ -133,16 +133,21 @@ Mostanra már alaposan el kell ismerned, hogyan adhatsz hozzá oszlopokat szöve
 **Következő lépések**Próbáld meg megvalósítani ezt a megoldást az egyik projektedben, és fedezd fel az Aspose.Slides-on belül elérhető fejlettebb testreszabási lehetőségeket.
 
 ## GYIK szekció
-1. **Hozzáadhatok kettőnél több oszlopot?**
-   - Igen, állítsa be `column_count` bármely kívánt számra.
-2. **Mi van, ha a szövegem nem illik jól?**
-   - Módosítsa az alakzat méretét vagy csökkentse a betűméretet a jobb illeszkedés érdekében.
-3. **Szükségem van licencre az összes funkcióhoz?**
-   - Bár egyes funkciók próbaverzióban elérhetők, éles használatra teljes licenc ajánlott.
-4. **Integrálhatom ezt más Python könyvtárakkal?**
-   - Abszolút! Az Aspose.Slides jól működik más adatfeldolgozó és prezentációs könyvtárakkal együtt.
-5. **Van támogatás, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/slides/11) vagy segítségért tekintse meg az átfogó dokumentációjukat.
+
+**Hozzáadhatok kettőnél több oszlopot?**  
+Igen, állítsa be `column_count` bármely kívánt számra.
+
+**Mi van, ha a szövegem nem illik jól?**  
+Módosítsa az alakzat méretét vagy csökkentse a betűméretet a jobb illeszkedés érdekében.
+
+**Szükségem van licencre az összes funkcióhoz?**  
+Bár egyes funkciók próbaverzióban elérhetők, éles használatra teljes licenc ajánlott.
+
+**Integrálhatom ezt más Python könyvtárakkal?**  
+Abszolút! Az Aspose.Slides jól működik más adatfeldolgozó és prezentációs könyvtárakkal együtt.
+
+**Van támogatás, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/slides/11) vagy segítségért tekintse meg az átfogó dokumentációjukat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/)

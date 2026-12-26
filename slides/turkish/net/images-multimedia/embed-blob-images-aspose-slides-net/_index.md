@@ -155,20 +155,20 @@ Bir sonraki projenizde bu çözümü uygulamaya koyarak faydalarını ilk elden 
 
 ## SSS Bölümü
 
-1. **Blob görüntü nedir?**
-   - Bir blob (ikili büyük nesne), verileri ikili bir akış olarak depolar ve uygulamalar içinde büyük görüntüleri veya dosyaları işlemek için idealdir.
-   
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, temel işlevleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
+**Blob görüntü nedir?**  
+Bir blob (ikili büyük nesne), verileri ikili bir akış olarak depolar ve uygulamalar içinde büyük görüntüleri veya dosyaları işlemek için idealdir.
 
-3. **.NET'te akış kullanmanın faydaları nelerdir?**
-   - Akışlar, verileri tek seferde yüklemek yerine sıralı olarak işleyerek verimli veri işleme sağlar ve bellek kullanımını azaltır.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, temel işlevleri keşfetmek için ücretsiz denemeyle başlayabilirsiniz.
 
-4. **Resmim sunumda görünmüyorsa sorunu nasıl giderebilirim?**
-   - Görüntü yolunuzu doğrulayın, uygun akış işlemeyi sağlayın ve işlem sırasında herhangi bir hata olup olmadığını kontrol edin. `AddImage` işlem.
+**.NET'te akış kullanmanın faydaları nelerdir?**  
+Akışlar, verileri tek seferde yüklemek yerine sıralı olarak işleyerek verimli veri işleme sağlar ve bellek kullanımını azaltır.
 
-5. **Kullanabileceğim görsellerin boyutunda herhangi bir sınırlama var mı?**
-   - Aspose.Slides büyük dosyaları etkili bir şekilde işlerken, sistem belleği kısıtlamalarını göz önünde bulundurun ve gerektiğinde görüntü çözünürlüğünü optimize edin.
+**Resmim sunumda görünmüyorsa sorunu nasıl giderebilirim?**  
+Görüntü yolunuzu doğrulayın, uygun akış işlemeyi sağlayın ve işlem sırasında herhangi bir hata olup olmadığını kontrol edin. `AddImage` işlem.
+
+**Kullanabileceğim görsellerin boyutunda herhangi bir sınırlama var mı?**  
+Aspose.Slides büyük dosyaları etkili bir şekilde işlerken, sistem belleği kısıtlamalarını göz önünde bulundurun ve gerektiğinde görüntü çözünürlüğünü optimize edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

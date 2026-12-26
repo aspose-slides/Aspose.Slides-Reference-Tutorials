@@ -161,16 +161,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách thêm biể
 **Kêu gọi hành động:** Hãy thử áp dụng những giải pháp này vào bài thuyết trình dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác theo chương trình các bài thuyết trình PowerPoint.
-2. **Tôi phải bắt đầu với giấy phép tạm thời như thế nào?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu giấy phép dùng thử miễn phí.
-3. **Aspose.Slides có thể xử lý các tập dữ liệu lớn trong biểu đồ không?**
-   - Có, nhưng hãy đảm bảo bạn tối ưu hóa việc xử lý dữ liệu để đạt hiệu quả hiệu suất.
-4. **Tôi có thể thêm những loại hình dạng nào vào biểu đồ của mình?**
-   - Bên cạnh các đường thẳng, bạn có thể thêm hình chữ nhật, hình elip và các loại hình dạng được xác định trước khác.
-5. **Làm thế nào để khắc phục sự cố khi hiển thị biểu đồ?**
-   - Đảm bảo tất cả các phụ thuộc được cài đặt đúng cách và kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) cho những vấn đề tương tự.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác theo chương trình các bài thuyết trình PowerPoint.
+
+**Tôi phải bắt đầu với giấy phép tạm thời như thế nào?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu giấy phép dùng thử miễn phí.
+
+**Aspose.Slides có thể xử lý các tập dữ liệu lớn trong biểu đồ không?**  
+Có, nhưng hãy đảm bảo bạn tối ưu hóa việc xử lý dữ liệu để đạt hiệu quả hiệu suất.
+
+**Tôi có thể thêm những loại hình dạng nào vào biểu đồ của mình?**  
+Bên cạnh các đường thẳng, bạn có thể thêm hình chữ nhật, hình elip và các loại hình dạng được xác định trước khác.
+
+**Làm thế nào để khắc phục sự cố khi hiển thị biểu đồ?**  
+Đảm bảo tất cả các phụ thuộc được cài đặt đúng cách và kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) cho những vấn đề tương tự.
 
 ## Tài nguyên
 - **Tài liệu:** Để biết thông tin tham khảo API chi tiết, hãy truy cập [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/).

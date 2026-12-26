@@ -113,16 +113,22 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 باتباع هذا الدليل، ستتعلم كيفية أتمتة إنشاء وتعديل رسومات SmartArt في PowerPoint باستخدام Aspose.Slides للغة Python. تُبسّط هذه المهارة سير عملك بشكل ملحوظ، مما يسمح لك بالتركيز على المحتوى بدلاً من التنسيق اليدوي. 
 **الخطوات التالية:** استكشف الميزات الأخرى لـ Aspose.Slides، مثل انتقالات الشرائح أو تأثيرات الرسوم المتحركة، لتحسين العروض التقديمية الخاصة بك بشكل أكبر.
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Slides لـ Python؟**
-   - استخدم pip: `pip install aspose.slides`
-2. **هل يمكنني تعديل SmartArt الموجود في العرض التقديمي؟**
-   - نعم، يمكنك الوصول إلى العقد وتحريرها في رسومات SmartArt الموجودة.
-3. **ما هي أفضل الممارسات لاستخدام Aspose.Slides مع Python؟**
-   - قم دائمًا بإدارة الموارد بكفاءة واتبع تقنيات التخلص من الكائنات بشكل صحيح.
-4. **هل هناك دعم لتنسيقات PowerPoint الأخرى؟**
-   - نعم، يدعم Aspose.Slides تنسيقات مختلفة مثل PPTX وPDF وما إلى ذلك.
-5. **كيف يمكنني الحصول على ترخيص مؤقت؟**
-   - قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد.
+
+**كيف أقوم بتثبيت Aspose.Slides لـ Python؟**  
+استخدم pip: `pip install aspose.slides`
+
+**هل يمكنني تعديل SmartArt الموجود في العرض التقديمي؟**  
+نعم، يمكنك الوصول إلى العقد وتحريرها في رسومات SmartArt الموجودة.
+
+**ما هي أفضل الممارسات لاستخدام Aspose.Slides مع Python؟**  
+قم دائمًا بإدارة الموارد بكفاءة واتبع تقنيات التخلص من الكائنات بشكل صحيح.
+
+**هل هناك دعم لتنسيقات PowerPoint الأخرى؟**  
+نعم، يدعم Aspose.Slides تنسيقات مختلفة مثل PPTX وPDF وما إلى ذلك.
+
+**كيف يمكنني الحصول على ترخيص مؤقت؟**  
+قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد.
+
 ## موارد
 - **التوثيق:** [توثيق Aspose Slides لـ Python](https://reference.aspose.com/slides/python-net/)
 - **تحميل:** [تنزيلات Aspose Slides لـ Python](https://releases.aspose.com/slides/python-net/)

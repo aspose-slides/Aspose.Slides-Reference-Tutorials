@@ -115,20 +115,20 @@ Bạn đã học thành công cách tạo biểu đồ tổ chức bằng Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tùy chỉnh sơ đồ tổ chức của tôi?**
-   - Sửa đổi bố cục và thêm các nút bằng cách truy cập vào các thuộc tính cụ thể của đối tượng SmartArt.
+**Làm thế nào để tùy chỉnh sơ đồ tổ chức của tôi?**  
+Sửa đổi bố cục và thêm các nút bằng cách truy cập vào các thuộc tính cụ thể của đối tượng SmartArt.
 
-2. **Aspose.Slides có thể xử lý các bài thuyết trình lớn không?**
-   - Có, nhưng hãy quản lý bộ nhớ hiệu quả để có hiệu suất tối ưu.
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn không?**  
+Có, nhưng hãy quản lý bộ nhớ hiệu quả để có hiệu suất tối ưu.
 
-3. **Có hỗ trợ xuất sang định dạng khác ngoài PPTX không?**
-   - Mặc dù hướng dẫn này tập trung vào PPTX, Aspose.Slides vẫn hỗ trợ nhiều định dạng xuất.
+**Có hỗ trợ xuất sang định dạng khác ngoài PPTX không?**  
+Mặc dù hướng dẫn này tập trung vào PPTX, Aspose.Slides vẫn hỗ trợ nhiều định dạng xuất.
 
-4. **Tôi phải làm sao nếu gặp vấn đề về cấp phép trong quá trình dùng thử?**
-   - Đảm bảo tệp giấy phép của bạn được đặt đúng vị trí và được tham chiếu trong mã của bạn.
+**Tôi phải làm sao nếu gặp vấn đề về cấp phép trong quá trình dùng thử?**  
+Đảm bảo tệp giấy phép của bạn được đặt đúng vị trí và được tham chiếu trong mã của bạn.
 
-5. **Làm thế nào tôi có thể tích hợp tính năng này với các hệ thống khác?**
-   - Hãy cân nhắc sử dụng API hoặc xuất dữ liệu sang định dạng tương thích với các công cụ phần mềm khác.
+**Làm thế nào tôi có thể tích hợp tính năng này với các hệ thống khác?**  
+Hãy cân nhắc sử dụng API hoặc xuất dữ liệu sang định dạng tương thích với các công cụ phần mềm khác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

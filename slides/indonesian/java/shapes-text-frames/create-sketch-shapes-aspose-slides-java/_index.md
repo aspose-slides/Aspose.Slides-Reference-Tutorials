@@ -176,20 +176,20 @@ Selamat! Anda telah mempelajari cara membuat bentuk bergaya sketsa di PowerPoint
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java di komputer saya?**
-   - Tambahkan sebagai dependensi Maven atau Gradle, atau unduh JAR dari halaman rilis mereka.
+**Bagaimana cara menginstal Aspose.Slides untuk Java di komputer saya?**  
+Tambahkan sebagai dependensi Maven atau Gradle, atau unduh JAR dari halaman rilis mereka.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis untuk menguji kemampuannya sebelum memutuskan untuk membeli lisensi.
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis untuk menguji kemampuannya sebelum memutuskan untuk membeli lisensi.
 
-3. **Efek sketsa apa yang tersedia di Aspose.Slides?**
-   - Efek sketsa mencakup gaya seperti coretan dan garis yang digambar tangan untuk memberikan sentuhan kreatif pada bentuk.
+**Efek sketsa apa yang tersedia di Aspose.Slides?**  
+Efek sketsa mencakup gaya seperti coretan dan garis yang digambar tangan untuk memberikan sentuhan kreatif pada bentuk.
 
-4. **Bagaimana cara mengekspor slide sebagai gambar?**
-   - Gunakan `getImage` metode pada suatu `ISlide` objek dengan dimensi tertentu, lalu simpan menggunakan format gambar yang Anda inginkan.
+**Bagaimana cara mengekspor slide sebagai gambar?**  
+Gunakan `getImage` metode pada suatu `ISlide` objek dengan dimensi tertentu, lalu simpan menggunakan format gambar yang Anda inginkan.
 
-5. **Apa saja masalah umum saat bekerja dengan Aspose.Slides untuk Java?**
-   - Masalah umum meliputi kesalahan validasi lisensi dan kebocoran memori; pastikan pembuangan objek yang benar untuk mengelola sumber daya secara efisien.
+**Apa saja masalah umum saat bekerja dengan Aspose.Slides untuk Java?**  
+Masalah umum meliputi kesalahan validasi lisensi dan kebocoran memori; pastikan pembuangan objek yang benar untuk mengelola sumber daya secara efisien.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

@@ -144,16 +144,20 @@ Nous vous encourageons à essayer d’implémenter cette solution dans vos proje
 
 ## Section FAQ (H2)
 
-1. **Puis-je remplacer plusieurs polices à la fois ?**
-   - Oui, répétez le `replaceFont` méthode pour chaque paire de polices source et de destination.
-2. **Est-ce que cela fonctionne avec toutes les versions de fichiers PowerPoint ?**
-   - Aspose.Slides prend en charge un large éventail de formats PowerPoint. Cependant, testez toujours vos présentations après chaque modification.
-3. **Que faire si la police que je souhaite remplacer n’est pas installée sur ma machine ?**
-   - Assurez-vous que les polices source et de destination sont disponibles dans le répertoire de polices de votre système.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Envisagez le traitement par lots et l’optimisation de l’allocation de mémoire comme indiqué dans les considérations relatives aux performances ci-dessus.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides et des exemples complets.
+**Puis-je remplacer plusieurs polices à la fois ?**  
+Oui, répétez le `replaceFont` méthode pour chaque paire de polices source et de destination.
+
+**Est-ce que cela fonctionne avec toutes les versions de fichiers PowerPoint ?**  
+Aspose.Slides prend en charge un large éventail de formats PowerPoint. Cependant, testez toujours vos présentations après chaque modification.
+
+**Que faire si la police que je souhaite remplacer n’est pas installée sur ma machine ?**  
+Assurez-vous que les polices source et de destination sont disponibles dans le répertoire de polices de votre système.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez le traitement par lots et l’optimisation de l’allocation de mémoire comme indiqué dans les considérations relatives aux performances ci-dessus.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/slides/java/

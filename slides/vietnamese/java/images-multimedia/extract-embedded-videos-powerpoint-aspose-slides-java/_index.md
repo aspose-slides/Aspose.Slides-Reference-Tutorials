@@ -144,20 +144,20 @@ Khám phá các tính năng khác của Aspose.Slides để tự động hóa c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Slides cho Java?**
-   - Làm theo hướng dẫn thiết lập trong phần "Thiết lập Aspose.Slides cho Java".
+**Làm thế nào để thiết lập Aspose.Slides cho Java?**  
+Làm theo hướng dẫn thiết lập trong phần "Thiết lập Aspose.Slides cho Java".
 
-2. **Tôi có thể trích xuất video từ các tệp PPTX không phải là PowerPoint 2010 trở lên không?**
-   - Có, miễn là chúng có chứa khung video nhúng.
+**Tôi có thể trích xuất video từ các tệp PPTX không phải là PowerPoint 2010 trở lên không?**  
+Có, miễn là chúng có chứa khung video nhúng.
 
-3. **Có thể giải nén những định dạng tập tin nào?**
-   - Bất kỳ định dạng nào được hỗ trợ bởi loại nội dung của khung hình video.
+**Có thể giải nén những định dạng tập tin nào?**  
+Bất kỳ định dạng nào được hỗ trợ bởi loại nội dung của khung hình video.
 
-4. **Có giới hạn số lượng video tôi có thể trích xuất từ một bài thuyết trình không?**
-   - Không, nhưng thời gian xử lý có thể tăng lên khi có nhiều video hơn.
+**Có giới hạn số lượng video tôi có thể trích xuất từ một bài thuyết trình không?**  
+Không, nhưng thời gian xử lý có thể tăng lên khi có nhiều video hơn.
 
-5. **Tôi phải xử lý lỗi như thế nào khi ghi tệp video?**
-   - Sử dụng các khối try-catch xung quanh các thao tác tệp và đảm bảo đường dẫn là chính xác.
+**Tôi phải xử lý lỗi như thế nào khi ghi tệp video?**  
+Sử dụng các khối try-catch xung quanh các thao tác tệp và đảm bảo đường dẫn là chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

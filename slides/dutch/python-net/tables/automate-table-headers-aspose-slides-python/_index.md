@@ -135,16 +135,20 @@ Ontdek de verdere functionaliteiten van Aspose.Slides om je vaardigheden op het 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken.
-2. **Kan ik dit script gebruiken met verschillende versies van PowerPoint-bestanden?**
-   - Ja, zolang het bestandsformaat compatibel is met Aspose.Slides.
-3. **Wat als mijn tabel geen kopteksten heeft?**
-   - Het script stelt de eerste rij in als koptekst op basis van de positie.
-4. **Hoe ga ik om met meerdere dia's met tabellen?**
-   - Pas het script aan zodat het door alle dia's in de presentatie itereert.
-5. **Zijn er beperkingen aan het gebruik van Aspose.Slides voor Python?**
-   - Raadpleeg de officiële documentatie voor specifieke use cases en beperkingen.
+**Wat is Aspose.Slides voor Python?**  
+Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch kunt bewerken.
+
+**Kan ik dit script gebruiken met verschillende versies van PowerPoint-bestanden?**  
+Ja, zolang het bestandsformaat compatibel is met Aspose.Slides.
+
+**Wat als mijn tabel geen kopteksten heeft?**  
+Het script stelt de eerste rij in als koptekst op basis van de positie.
+
+**Hoe ga ik om met meerdere dia's met tabellen?**  
+Pas het script aan zodat het door alle dia's in de presentatie itereert.
+
+**Zijn er beperkingen aan het gebruik van Aspose.Slides voor Python?**  
+Raadpleeg de officiële documentatie voor specifieke use cases en beperkingen.
 
 ## Bronnen
 

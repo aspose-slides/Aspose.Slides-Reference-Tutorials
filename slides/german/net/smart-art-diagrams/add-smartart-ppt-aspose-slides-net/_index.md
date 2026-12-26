@@ -158,16 +158,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine neue Präsentation erstellen,
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen SmartArt-Layouts und erkunden Sie zusätzliche Funktionen der Aspose.Slides-Bibliothek, um Ihre Präsentationen weiter zu verbessern.
 
 ## FAQ-Bereich (H2)
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, eine Testversion ist verfügbar. Für den vollen Funktionsumfang empfiehlt sich der Kauf einer temporären Lizenz.
-2. **Wie passe ich SmartArt-Farben in Aspose.Slides an?**
-   - Verwenden Sie die `ISmartArtNode` Eigenschaften zum programmgesteuerten Festlegen knotenspezifischer Farben und Stile.
-3. **Ist Aspose.Slides mit allen PowerPoint-Versionen kompatibel?**
-   - Es unterstützt die neuesten Formate und gewährleistet die Kompatibilität zwischen verschiedenen PowerPoint-Versionen.
-4. **Kann ich Aspose.Slides in andere .NET-Bibliotheken integrieren?**
-   - Ja, es lässt sich nahtlos in verschiedene .NET-Technologien integrieren und bietet so erweiterte Funktionen.
-5. **Wie behebe ich häufige Probleme mit SmartArt in Aspose.Slides?**
-   - Suchen Sie in der Dokumentation und in den Foren nach Lösungen für häufige Probleme oder Fehler, die während der Implementierung auftreten.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, eine Testversion ist verfügbar. Für den vollen Funktionsumfang empfiehlt sich der Kauf einer temporären Lizenz.
+
+**Wie passe ich SmartArt-Farben in Aspose.Slides an?**  
+Verwenden Sie die `ISmartArtNode` Eigenschaften zum programmgesteuerten Festlegen knotenspezifischer Farben und Stile.
+
+**Ist Aspose.Slides mit allen PowerPoint-Versionen kompatibel?**  
+Es unterstützt die neuesten Formate und gewährleistet die Kompatibilität zwischen verschiedenen PowerPoint-Versionen.
+
+**Kann ich Aspose.Slides in andere .NET-Bibliotheken integrieren?**  
+Ja, es lässt sich nahtlos in verschiedene .NET-Technologien integrieren und bietet so erweiterte Funktionen.
+
+**Wie behebe ich häufige Probleme mit SmartArt in Aspose.Slides?**  
+Suchen Sie in der Dokumentation und in den Foren nach Lösungen für häufige Probleme oder Fehler, die während der Implementierung auftreten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/net/)

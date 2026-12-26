@@ -135,16 +135,21 @@ Khám phá thêm nhiều tính năng của Aspose.Slides để tự động hóa
 Sẵn sàng áp dụng giải pháp này vào thực tế chưa? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn và xem bạn tiết kiệm được bao nhiêu thời gian nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides Java được sử dụng để làm gì?**
-   - Đây là thư viện cho phép thao tác theo chương trình các tệp PowerPoint trong các ứng dụng Java.
-2. **Tôi có thể sao chép hình dạng từ nhiều slide cùng một lúc không?**
-   - Có, hãy lặp qua các slide và áp dụng logic sao chép vào từng hình dạng mong muốn.
-3. **Tôi có cần phần mềm cụ thể nào để chạy mã Aspose.Slides không?**
-   - Bạn chỉ cần một môi trường phát triển Java được thiết lập với Maven hoặc Gradle để quản lý các phụ thuộc.
-4. **Làm thế nào để đảm bảo các hình dạng được sao chép của tôi được định vị chính xác?**
-   - Sử dụng các tham số x và y trong `addClone` Và `insertClone` phương pháp cẩn thận để định vị chúng khi cần thiết.
-5. **Aspose.Slides Java có miễn phí sử dụng không?**
-   - Bạn có thể dùng thử miễn phí nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại lâu dài.
+
+**Aspose.Slides Java được sử dụng để làm gì?**  
+Đây là thư viện cho phép thao tác theo chương trình các tệp PowerPoint trong các ứng dụng Java.
+
+**Tôi có thể sao chép hình dạng từ nhiều slide cùng một lúc không?**  
+Có, hãy lặp qua các slide và áp dụng logic sao chép vào từng hình dạng mong muốn.
+
+**Tôi có cần phần mềm cụ thể nào để chạy mã Aspose.Slides không?**  
+Bạn chỉ cần một môi trường phát triển Java được thiết lập với Maven hoặc Gradle để quản lý các phụ thuộc.
+
+**Làm thế nào để đảm bảo các hình dạng được sao chép của tôi được định vị chính xác?**  
+Sử dụng các tham số x và y trong `addClone` Và `insertClone` phương pháp cẩn thận để định vị chúng khi cần thiết.
+
+**Aspose.Slides Java có miễn phí sử dụng không?**  
+Bạn có thể dùng thử miễn phí nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại lâu dài.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

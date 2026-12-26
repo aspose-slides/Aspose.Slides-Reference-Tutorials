@@ -139,20 +139,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
 
-2. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Volg de bovenstaande installatie-instructies via .NET CLI, Package Manager Console of NuGet UI.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Volg de bovenstaande installatie-instructies via .NET CLI, Package Manager Console of NuGet UI.
 
-3. **Kan ik deze code met elke versie van .NET gebruiken?**
-   - Ja, maar zorg ervoor dat het compatibel is met het doelframework van uw project.
+**Kan ik deze code met elke versie van .NET gebruiken?**  
+Ja, maar zorg ervoor dat het compatibel is met het doelframework van uw project.
 
-4. **Wat als mijn tabel niet in de eerste vorm op de dia staat?**
-   - Pas de index aan in `pres.Slides[0].Shapes` om naar de juiste vorm te wijzen.
+**Wat als mijn tabel niet in de eerste vorm op de dia staat?**  
+Pas de index aan in `pres.Slides[0].Shapes` om naar de juiste vorm te wijzen.
 
-5. **Hoe ga ik om met tabellen die over meerdere dia's zijn verspreid?**
-   - Doorloop elke dia en pas dezelfde logica toe om samengevoegde cellen te identificeren.
+**Hoe ga ik om met tabellen die over meerdere dia's zijn verspreid?**  
+Doorloop elke dia en pas dezelfde logica toe om samengevoegde cellen te identificeren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

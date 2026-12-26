@@ -118,16 +118,21 @@ Ce tutoriel aborde la définition des tailles de diapositives dans PowerPoint av
 **Prochaines étapes**:Expérimentez différentes tailles de diapositives dans vos projets et intégrez cette fonctionnalité dans des flux de travail d'automatisation plus importants.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides`.
-2. **Quelles sont les options de licence pour Aspose.Slides ?**
-   - Vous pouvez acheter une licence complète ou obtenir une licence temporaire à des fins d'évaluation.
-3. **Puis-je définir des tailles de diapositives autres que A4 avec Aspose.Slides ?**
-   - Oui, vous pouvez spécifier des dimensions personnalisées en utilisant `set_size(width, height)` méthode.
-4. **Que faire si mon contenu ne correspond pas après avoir redimensionné la taille de la diapositive ?**
-   - Utiliser `slides.SlideSizeScaleType.ENSURE_FIT` pour ajuster le contenu sans distorsion.
-5. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Oui, il prend en charge une large gamme de formats PowerPoint, notamment PPT et PPTX.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides`.
+
+**Quelles sont les options de licence pour Aspose.Slides ?**  
+Vous pouvez acheter une licence complète ou obtenir une licence temporaire à des fins d'évaluation.
+
+**Puis-je définir des tailles de diapositives autres que A4 avec Aspose.Slides ?**  
+Oui, vous pouvez spécifier des dimensions personnalisées en utilisant `set_size(width, height)` méthode.
+
+**Que faire si mon contenu ne correspond pas après avoir redimensionné la taille de la diapositive ?**  
+Utiliser `slides.SlideSizeScaleType.ENSURE_FIT` pour ajuster le contenu sans distorsion.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Oui, il prend en charge une large gamme de formats PowerPoint, notamment PPT et PPTX.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

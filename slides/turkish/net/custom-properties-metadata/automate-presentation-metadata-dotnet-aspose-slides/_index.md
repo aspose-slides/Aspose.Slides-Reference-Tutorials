@@ -149,20 +149,20 @@ Deneyin ve bu özelliğin iş akışınızı nasıl optimize edebileceğini gör
 
 ## SSS Bölümü
 
-1. **Desteklenmeyen dosya biçimlerini nasıl idare edebilirim?**
-   - Sunum formatının desteklendiğinden emin olmak için kontrol edin [Aspose'un belgeleri](https://reference.aspose.com/slides/net/).
+**Desteklenmeyen dosya biçimlerini nasıl idare edebilirim?**  
+Sunum formatının desteklendiğinden emin olmak için kontrol edin [Aspose'un belgeleri](https://reference.aspose.com/slides/net/).
 
-2. **Slaytları tek tek güncelleyebilir miyim?**
-   - Bu eğitim belge düzeyindeki özelliklere odaklanır, ancak Aspose.Slides yöntemlerini kullanarak tek tek slaytları düzenleyebilirsiniz.
+**Slaytları tek tek güncelleyebilir miyim?**  
+Bu eğitim belge düzeyindeki özelliklere odaklanır, ancak Aspose.Slides yöntemlerini kullanarak tek tek slaytları düzenleyebilirsiniz.
 
-3. **Ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz deneme tam işlevsellik sunar ancak bir değerlendirme filigranı olabilir. Üretim kullanımı için geçici veya kalıcı bir lisans edinmeyi düşünün.
+**Ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz deneme tam işlevsellik sunar ancak bir değerlendirme filigranı olabilir. Üretim kullanımı için geçici veya kalıcı bir lisans edinmeyi düşünün.
 
-4. **NuGet paketleriyle ilgili kurulum sorunlarını nasıl çözebilirim?**
-   - Projenizin uyumlu bir .NET Framework sürümünü hedeflediğinden ve NuGet depolarına erişmek için internet erişiminizin olduğundan emin olun.
+**NuGet paketleriyle ilgili kurulum sorunlarını nasıl çözebilirim?**  
+Projenizin uyumlu bir .NET Framework sürümünü hedeflediğinden ve NuGet depolarına erişmek için internet erişiminizin olduğundan emin olun.
 
-5. **Aspose.Slides web uygulamalarına entegre edilebilir mi?**
-   - Evet, ASP.NET projelerinde hem masaüstü hem de web ortamlarında kullanılabilir.
+**Aspose.Slides web uygulamalarına entegre edilebilir mi?**  
+Evet, ASP.NET projelerinde hem masaüstü hem de web ortamlarında kullanılabilir.
 
 ## Kaynaklar
 

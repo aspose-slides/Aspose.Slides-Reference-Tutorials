@@ -137,16 +137,21 @@ Explore mais recursos do Aspose.Slides ou integre-o com outros sistemas para um 
 Incentivamos você a experimentar modificar seus próprios slides do PowerPoint agora mesmo! Se tiver alguma dúvida, fique à vontade para explorar nossos recursos ou entrar em contato pelos fóruns de suporte.
 
 ## Seção de perguntas frequentes
-1. **Posso modificar o texto em todos os tipos de espaços reservados?**
-   - Sim, desde que sejam reconhecidos pelo Aspose.Slides e possam ser convertidos para `AutoShape`.
-2. **É possível alterar o texto do prompt para vários slides?**
-   - Com certeza! Estenda o loop para iterar em todos os slides.
-3. **Como lidar com layouts personalizados?**
-   - Layouts personalizados podem exigir identificação manual de espaços reservados.
-4. **E se minha apresentação não carregar?**
-   - Verifique se os caminhos dos arquivos estão corretos e se você tem as permissões apropriadas.
-5. **O Aspose.Slides funciona com armazenamento em nuvem?**
-   - Sim, ele pode ser integrado a vários serviços de nuvem para uma operação perfeita.
+
+**Posso modificar o texto em todos os tipos de espaços reservados?**  
+Sim, desde que sejam reconhecidos pelo Aspose.Slides e possam ser convertidos para `AutoShape`.
+
+**É possível alterar o texto do prompt para vários slides?**  
+Com certeza! Estenda o loop para iterar em todos os slides.
+
+**Como lidar com layouts personalizados?**  
+Layouts personalizados podem exigir identificação manual de espaços reservados.
+
+**E se minha apresentação não carregar?**  
+Verifique se os caminhos dos arquivos estão corretos e se você tem as permissões apropriadas.
+
+**O Aspose.Slides funciona com armazenamento em nuvem?**  
+Sim, ele pode ser integrado a vários serviços de nuvem para uma operação perfeita.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

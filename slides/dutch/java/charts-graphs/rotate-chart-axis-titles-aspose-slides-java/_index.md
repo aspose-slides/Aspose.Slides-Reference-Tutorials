@@ -94,16 +94,22 @@ Door de aanbevolen procedures te volgen, behoudt u optimale prestaties bij het w
 In deze tutorial hebben we behandeld hoe je astitels van grafieken kunt roteren met Aspose.Slides voor Java. Deze functie kan de visuele impact van je PowerPoint-presentaties aanzienlijk verbeteren. Bekijk de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).
 **Volgende stappen**Experimenteer met verschillende grafiektypen en -configuraties om nieuwe manieren te ontdekken om uw presentaties te verbeteren.
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Java?**
-   - Een bibliotheek voor het maken, wijzigen en converteren van PowerPoint-bestanden in Java-toepassingen.
-2. **Hoe kan ik andere elementen dan astitels roteren?**
-   - Gebruik vergelijkbare tekstblokopmaakmethoden op verschillende dia-objecten.
-3. **Kan deze functionaliteit worden gebruikt met oudere versies van Aspose.Slides?**
-   - Controleer indien mogelijk de documentatie voor versie-specifieke functies en compatibiliteit.
-4. **Wat moet ik doen als mijn grafiek niet wordt weergegeven nadat ik deze heb opgeslagen?**
-   - Zorg ervoor dat alle bronnen op de juiste manier worden beheerd en opgeslagen binnen try-finally-blokken.
-5. **Hoe roteer ik horizontale astitels?**
-   - Pas vergelijkbare methoden toe op de `HorizontalAxis` object van uw grafiek.
+
+**Wat is Aspose.Slides voor Java?**  
+Een bibliotheek voor het maken, wijzigen en converteren van PowerPoint-bestanden in Java-toepassingen.
+
+**Hoe kan ik andere elementen dan astitels roteren?**  
+Gebruik vergelijkbare tekstblokopmaakmethoden op verschillende dia-objecten.
+
+**Kan deze functionaliteit worden gebruikt met oudere versies van Aspose.Slides?**  
+Controleer indien mogelijk de documentatie voor versie-specifieke functies en compatibiliteit.
+
+**Wat moet ik doen als mijn grafiek niet wordt weergegeven nadat ik deze heb opgeslagen?**  
+Zorg ervoor dat alle bronnen op de juiste manier worden beheerd en opgeslagen binnen try-finally-blokken.
+
+**Hoe roteer ik horizontale astitels?**  
+Pas vergelijkbare methoden toe op de `HorizontalAxis` object van uw grafiek.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)

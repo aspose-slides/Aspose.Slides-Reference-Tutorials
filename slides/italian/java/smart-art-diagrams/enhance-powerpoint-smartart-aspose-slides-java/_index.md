@@ -145,20 +145,20 @@ Seguendo questa guida, hai imparato a creare e personalizzare SmartArt in PowerP
 
 ## Sezione FAQ
 
-1. **Qual è il layout migliore per un diagramma di flusso di un processo?**
-   - IL `BasicProcess` Il layout è ideale per processi semplici.
+**Qual è il layout migliore per un diagramma di flusso di un processo?**  
+IL `BasicProcess` Il layout è ideale per processi semplici.
 
-2. **Come posso invertire la direzione SmartArt a livello di programmazione?**
-   - Utilizzare il `setReversed(true)` metodo per cambiare l'orientamento.
+**Come posso invertire la direzione SmartArt a livello di programmazione?**  
+Utilizzare il `setReversed(true)` metodo per cambiare l'orientamento.
 
-3. **Posso utilizzare Aspose.Slides senza acquistare subito una licenza?**
-   - Sì, puoi iniziare con una prova gratuita oppure ottenere una licenza temporanea per scopi di test.
+**Posso utilizzare Aspose.Slides senza acquistare subito una licenza?**  
+Sì, puoi iniziare con una prova gratuita oppure ottenere una licenza temporanea per scopi di test.
 
-4. **Dove posso trovare altri esempi di manipolazione SmartArt?**
-   - Visita [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per guide dettagliate ed esempi.
+**Dove posso trovare altri esempi di manipolazione SmartArt?**  
+Visita [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per guide dettagliate ed esempi.
 
-5. **Quali sono i requisiti di sistema per eseguire Aspose.Slides su Java?**
-   - Assicurati che sia installato JDK 16 o versione successiva e che l'ambiente supporti Maven/Gradle.
+**Quali sono i requisiti di sistema per eseguire Aspose.Slides su Java?**  
+Assicurati che sia installato JDK 16 o versione successiva e che l'ambiente supporti Maven/Gradle.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/java/)

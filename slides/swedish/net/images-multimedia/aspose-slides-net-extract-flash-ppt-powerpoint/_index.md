@@ -141,16 +141,20 @@ Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer, inklusive extrahering och modifiering.
-2. **Hur kan jag extrahera andra multimediatyper med Aspose.Slides?**
-   - Liknande metoder gäller; använd relevanta kontrollnamn och egenskaper.
-3. **Kan jag automatisera den här processen för flera bilder eller filer?**
-   - Ja, genom att iterera över alla bilder och presentationer programmatiskt.
-4. **Vad ska jag göra om ett Flash-objekt inte hittas i min bild?**
-   - Dubbelkolla namnet på Flash-objektet och se till att det finns på den avsedda bilden.
-5. **Är Aspose.Slides fri att använda för kommersiella ändamål?**
-   - En testversion finns tillgänglig, men en licens krävs för kommersiellt bruk.
+**Vad är Aspose.Slides?**  
+Ett bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer, inklusive extrahering och modifiering.
+
+**Hur kan jag extrahera andra multimediatyper med Aspose.Slides?**  
+Liknande metoder gäller; använd relevanta kontrollnamn och egenskaper.
+
+**Kan jag automatisera den här processen för flera bilder eller filer?**  
+Ja, genom att iterera över alla bilder och presentationer programmatiskt.
+
+**Vad ska jag göra om ett Flash-objekt inte hittas i min bild?**  
+Dubbelkolla namnet på Flash-objektet och se till att det finns på den avsedda bilden.
+
+**Är Aspose.Slides fri att använda för kommersiella ändamål?**  
+En testversion finns tillgänglig, men en licens krävs för kommersiellt bruk.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

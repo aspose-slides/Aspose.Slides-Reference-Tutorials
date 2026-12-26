@@ -134,20 +134,20 @@ Poznaj więcej funkcji Aspose.Slides, aby udoskonalić swoje umiejętności zarz
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Biblioteka umożliwiająca programowe manipulowanie prezentacjami PowerPoint w aplikacjach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programowe manipulowanie prezentacjami PowerPoint w aplikacjach .NET.
 
-2. **Jak klonować slajdy za pomocą języka C#?**
-   - Użyj `AddClone` metoda z `ISlideCollection` klasa.
+**Jak klonować slajdy za pomocą języka C#?**  
+Użyj `AddClone` metoda z `ISlideCollection` klasa.
 
-3. **Czy mogę klonować wiele slajdów jednocześnie?**
-   - Tak, można przeglądać wiele slajdów i klonować je w razie potrzeby.
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Tak, można przeglądać wiele slajdów i klonować je w razie potrzeby.
 
-4. **Jakie są najczęstsze problemy przy klonowaniu slajdów?**
-   - Nieprawidłowe ścieżki plików lub brakujące zależności mogą powodować błędy.
+**Jakie są najczęstsze problemy przy klonowaniu slajdów?**  
+Nieprawidłowe ścieżki plików lub brakujące zależności mogą powodować błędy.
 
-5. **Gdzie znajdę więcej materiałów na temat Aspose.Slides?**
-   - Wymeldować się [Dokumentacja Aspose'a](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i samouczki.
+**Gdzie znajdę więcej materiałów na temat Aspose.Slides?**  
+Wymeldować się [Dokumentacja Aspose'a](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i samouczki.
 
 ## Zasoby
 

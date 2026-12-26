@@ -143,16 +143,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk bereksperimen dengan berbagai k
 
 ## Bagian FAQ
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Slides Java?**
-   - Anda memerlukan JDK16 atau yang lebih baru dan IDE yang kompatibel seperti IntelliJ IDEA atau Eclipse.
-2. **Dapatkah saya menggunakan font khusus yang tidak terinstal di komputer saya?**
-   - Ya, Anda dapat memuatnya dari memori atau menentukan direktori seperti yang ditunjukkan dalam panduan ini.
-3. **Bagaimana jika file font tidak ditemukan saat pemuatan?**
-   - Pastikan jalur berkas yang benar dan periksa kesalahan ketik atau izin akses.
-4. **Bagaimana penggunaan font khusus memengaruhi kinerja presentasi?**
-   - Memuat font dari memori umumnya lebih cepat, tetapi penggunaan yang berlebihan dapat meningkatkan penggunaan memori.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan forum dukungan mereka untuk bantuan tambahan.
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides Java?**  
+Anda memerlukan JDK16 atau yang lebih baru dan IDE yang kompatibel seperti IntelliJ IDEA atau Eclipse.
+
+**Dapatkah saya menggunakan font khusus yang tidak terinstal di komputer saya?**  
+Ya, Anda dapat memuatnya dari memori atau menentukan direktori seperti yang ditunjukkan dalam panduan ini.
+
+**Bagaimana jika file font tidak ditemukan saat pemuatan?**  
+Pastikan jalur berkas yang benar dan periksa kesalahan ketik atau izin akses.
+
+**Bagaimana penggunaan font khusus memengaruhi kinerja presentasi?**  
+Memuat font dari memori umumnya lebih cepat, tetapi penggunaan yang berlebihan dapat meningkatkan penggunaan memori.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan forum dukungan mereka untuk bantuan tambahan.
 
 ## Sumber daya
 - Dokumentasi: [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/java/)

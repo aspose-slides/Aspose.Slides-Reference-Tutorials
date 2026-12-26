@@ -108,16 +108,22 @@ Ora hai imparato come automatizzare la gestione di intestazioni, piè di pagina,
 - Sperimenta diverse configurazioni per adattarle alle tue esigenze specifiche.
 Sentiti libero di implementare queste tecniche nel tuo prossimo progetto!
 ## Sezione FAQ
-1. **Come posso personalizzare il testo del piè di pagina per ogni diapositiva?**
-   - Puoi accedere al `HeaderFooterManager` per ogni diapositiva singolarmente e impostare di conseguenza il testo personalizzato.
-2. **È possibile aggiungere intestazioni in modo dinamico?**
-   - Sì, utilizza Aspose.Slides per manipolare il contenuto dell'intestazione a livello di programmazione in base alla tua logica.
-3. **Che cosa è una licenza temporanea?**
-   - Una licenza temporanea consente l'accesso completo alle funzionalità di Aspose.Slides per scopi di test, senza limitazioni di valutazione.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Utilizza le tecniche di gestione della memoria di Aspose e ottimizza l'uso delle risorse eliminando correttamente gli oggetti.
-5. **È possibile applicare la numerazione delle diapositive solo a diapositive specifiche?**
-   - Sì, imposta selettivamente la visibilità dei numeri di diapositiva per diapositiva utilizzando `HeaderFooterManager`.
+
+**Come posso personalizzare il testo del piè di pagina per ogni diapositiva?**  
+Puoi accedere al `HeaderFooterManager` per ogni diapositiva singolarmente e impostare di conseguenza il testo personalizzato.
+
+**È possibile aggiungere intestazioni in modo dinamico?**  
+Sì, utilizza Aspose.Slides per manipolare il contenuto dell'intestazione a livello di programmazione in base alla tua logica.
+
+**Che cosa è una licenza temporanea?**  
+Una licenza temporanea consente l'accesso completo alle funzionalità di Aspose.Slides per scopi di test, senza limitazioni di valutazione.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Utilizza le tecniche di gestione della memoria di Aspose e ottimizza l'uso delle risorse eliminando correttamente gli oggetti.
+
+**È possibile applicare la numerazione delle diapositive solo a diapositive specifiche?**  
+Sì, imposta selettivamente la visibilità dei numeri di diapositiva per diapositiva utilizzando `HeaderFooterManager`.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Scarica Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -130,16 +130,21 @@ Megtanultad, hogyan tölthetsz be prezentációt az Aspose.Slides for Java segí
 **Cselekvésre ösztönzés:** Alkalmazd ezeket a lépéseket még ma a projektedben, és forradalmasítsd alkalmazásad prezentációkezelési képességeit!
 
 ## GYIK szekció
-1. **Képes az Aspose.Slides nagy PowerPoint fájlokat kezelni?**
-   - Igen, de az optimális teljesítmény érdekében gondoskodjon hatékony erőforrás-gazdálkodásról.
-2. **Van mód arra, hogy egy prezentációból csak bizonyos diákat töltsek be?**
-   - Használd a `getSlides()` indexelést használó metódus bizonyos diák eléréséhez.
-3. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat az Aspose.Slides-ban?**
-   - Ellenőrizze a könyvtár elérési útjait, és abszolút elérési utakat használjon a környezetek közötti konzisztencia érdekében.
-4. **Használható az Aspose.Slides felhőalapú tárolási megoldásokkal?**
-   - Igen, integrálható felhőalapú API-kkal a távolról tárolt prezentációk kezeléséhez.
-5. **Melyek az Aspose.Slides használatának fő előnyei a natív Java könyvtárakkal szemben?**
-   - Átfogó prezentációkezelési csomagot biztosít, amely túlmutat a szabványos Java könyvtárakban elérhető alapvető fájlkezelési képességeken.
+
+**Képes az Aspose.Slides nagy PowerPoint fájlokat kezelni?**  
+Igen, de az optimális teljesítmény érdekében gondoskodjon hatékony erőforrás-gazdálkodásról.
+
+**Van mód arra, hogy egy prezentációból csak bizonyos diákat töltsek be?**  
+Használd a `getSlides()` indexelést használó metódus bizonyos diák eléréséhez.
+
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat az Aspose.Slides-ban?**  
+Ellenőrizze a könyvtár elérési útjait, és abszolút elérési utakat használjon a környezetek közötti konzisztencia érdekében.
+
+**Használható az Aspose.Slides felhőalapú tárolási megoldásokkal?**  
+Igen, integrálható felhőalapú API-kkal a távolról tárolt prezentációk kezeléséhez.
+
+**Melyek az Aspose.Slides használatának fő előnyei a natív Java könyvtárakkal szemben?**  
+Átfogó prezentációkezelési csomagot biztosít, amely túlmutat a szabványos Java könyvtárakban elérhető alapvető fájlkezelési képességeken.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók és API-referenciák a következő címen: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

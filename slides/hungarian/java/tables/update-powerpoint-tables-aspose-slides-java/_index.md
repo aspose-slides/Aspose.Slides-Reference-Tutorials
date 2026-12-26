@@ -155,20 +155,20 @@ Készen állsz a kezdésre? Alkalmazd ezeket a megoldásokat a projektjeidben, �
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek több táblázatot egy dián?**
-   - Iteráld végig az összes alakzatot az ábrán látható módon, szükség szerint kezelve az egyes táblázatokat.
+**Hogyan kezelhetek több táblázatot egy dián?**  
+Iteráld végig az összes alakzatot az ábrán látható módon, szükség szerint kezelve az egyes táblázatokat.
 
-2. **Az Aspose.Slides frissítheti a diagramokat a prezentációkban?**
-   - Igen, az Aspose.Slides támogatja a diagramadatok programozott frissítését.
+**Az Aspose.Slides frissítheti a diagramokat a prezentációkban?**  
+Igen, az Aspose.Slides támogatja a diagramadatok programozott frissítését.
 
-3. **Lehetséges két PowerPoint fájlt egyesíteni az Aspose.Slides segítségével?**
-   - Természetesen! Diákat fűzhetsz hozzá egyik prezentációból a másikba.
+**Lehetséges két PowerPoint fájlt egyesíteni az Aspose.Slides segítségével?**  
+Természetesen! Diákat fűzhetsz hozzá egyik prezentációból a másikba.
 
-4. **Mi van, ha erőforrás-szivárgást tapasztalok az Aspose.Slides használata közben?**
-   - Győződjön meg róla, hogy mindent bezárt `Presentation` tárgyak használat után a `dispose()` módszer.
+**Mi van, ha erőforrás-szivárgást tapasztalok az Aspose.Slides használata közben?**  
+Győződjön meg róla, hogy mindent bezárt `Presentation` tárgyak használat után a `dispose()` módszer.
 
-5. **Hol találok további példákat a PowerPoint-táblázatok használatára Java nyelven?**
-   - Nézd meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
+**Hol találok további példákat a PowerPoint-táblázatok használatára Java nyelven?**  
+Nézd meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 

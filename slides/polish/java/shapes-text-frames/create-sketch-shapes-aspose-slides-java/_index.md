@@ -176,20 +176,20 @@ Gratulacje! Nauczyłeś się, jak tworzyć kształty w stylu szkicu w programie 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides for Java na moim komputerze?**
-   - Dodaj go jako zależność Maven lub Gradle albo pobierz plik JAR ze strony z wersjami.
+**Jak zainstalować Aspose.Slides for Java na moim komputerze?**  
+Dodaj go jako zależność Maven lub Gradle albo pobierz plik JAR ze strony z wersjami.
 
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, aby przetestować możliwości programu, zanim zdecydujesz się na zakup licencji.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby przetestować możliwości programu, zanim zdecydujesz się na zakup licencji.
 
-3. **Jakie efekty szkicu są dostępne w Aspose.Slides?**
-   - Efekty szkicu obejmują style takie jak bazgroły i rysowane ręcznie linie, pozwalające na kreatywne podkreślanie kształtów.
+**Jakie efekty szkicu są dostępne w Aspose.Slides?**  
+Efekty szkicu obejmują style takie jak bazgroły i rysowane ręcznie linie, pozwalające na kreatywne podkreślanie kształtów.
 
-4. **Jak eksportować slajdy jako obrazy?**
-   - Użyj `getImage` metoda na `ISlide` obiekt o określonych wymiarach, a następnie zapisz go w wybranym formacie obrazu.
+**Jak eksportować slajdy jako obrazy?**  
+Użyj `getImage` metoda na `ISlide` obiekt o określonych wymiarach, a następnie zapisz go w wybranym formacie obrazu.
 
-5. **Jakie typowe problemy występują podczas pracy z Aspose.Slides dla Java?**
-   - Do typowych problemów zaliczają się błędy weryfikacji licencji oraz wycieki pamięci. Należy zapewnić prawidłową utylizację obiektów, aby efektywnie zarządzać zasobami.
+**Jakie typowe problemy występują podczas pracy z Aspose.Slides dla Java?**  
+Do typowych problemów zaliczają się błędy weryfikacji licencji oraz wycieki pamięci. Należy zapewnić prawidłową utylizację obiektów, aby efektywnie zarządzać zasobami.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).

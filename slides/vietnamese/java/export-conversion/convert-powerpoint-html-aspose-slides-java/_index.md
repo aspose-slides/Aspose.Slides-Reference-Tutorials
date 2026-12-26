@@ -162,16 +162,21 @@ Bây giờ bạn đã thành thạo nghệ thuật chuyển đổi các bài thu
 Sẵn sàng nâng cao khả năng truy cập bài thuyết trình của bạn? Hãy tham gia và bắt đầu chuyển đổi!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tùy chỉnh định dạng đầu ra HTML như thế nào?**
-   - Khám phá các phương pháp bổ sung trong `HtmlOptions` để tùy chỉnh nâng cao, chẳng hạn như cài đặt kích thước slide hoặc nhúng tài nguyên.
-2. **Aspose.Slides có thể xử lý các bài thuyết trình có hình ảnh động phức tạp không?**
-   - Có, mặc dù một số thành phần tương tác có thể không được dịch hoàn hảo, các hiệu ứng động và chuyển tiếp cơ bản vẫn được hỗ trợ trong đầu ra HTML.
-3. **Nếu tôi gặp phải một `FileNotFoundException` trong quá trình chuyển đổi?**
-   - Đảm bảo đường dẫn tệp của bạn được chỉ định chính xác và các tệp tồn tại ở những vị trí đó trước khi chạy mã.
-4. **Aspose.Slides có phù hợp để xử lý hàng loạt nhiều bài thuyết trình không?**
-   - Hoàn toàn có thể, bạn có thể lặp qua các thư mục tệp PowerPoint và chuyển đổi từng tệp theo chương trình bằng logic tương tự như được hiển thị ở đây.
-5. **Tôi xử lý giấy phép tạm thời với Aspose.Slides Java như thế nào?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để có được tệp giấy phép tạm thời, sau đó áp dụng vào đơn đăng ký của bạn trước khi thực hiện bất kỳ chuyển đổi nào.
+
+**Tôi có thể tùy chỉnh định dạng đầu ra HTML như thế nào?**  
+Khám phá các phương pháp bổ sung trong `HtmlOptions` để tùy chỉnh nâng cao, chẳng hạn như cài đặt kích thước slide hoặc nhúng tài nguyên.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình có hình ảnh động phức tạp không?**  
+Có, mặc dù một số thành phần tương tác có thể không được dịch hoàn hảo, các hiệu ứng động và chuyển tiếp cơ bản vẫn được hỗ trợ trong đầu ra HTML.
+
+**Nếu tôi gặp phải một `FileNotFoundException` trong quá trình chuyển đổi?**  
+Đảm bảo đường dẫn tệp của bạn được chỉ định chính xác và các tệp tồn tại ở những vị trí đó trước khi chạy mã.
+
+**Aspose.Slides có phù hợp để xử lý hàng loạt nhiều bài thuyết trình không?**  
+Hoàn toàn có thể, bạn có thể lặp qua các thư mục tệp PowerPoint và chuyển đổi từng tệp theo chương trình bằng logic tương tự như được hiển thị ở đây.
+
+**Tôi xử lý giấy phép tạm thời với Aspose.Slides Java như thế nào?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để có được tệp giấy phép tạm thời, sau đó áp dụng vào đơn đăng ký của bạn trước khi thực hiện bất kỳ chuyển đổi nào.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Slides Aspose](https://reference.aspose.com/slides/java/).

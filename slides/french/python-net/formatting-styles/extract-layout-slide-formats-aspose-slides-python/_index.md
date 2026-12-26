@@ -125,16 +125,20 @@ Explorez davantage en intégrant Aspose.Slides à d'autres systèmes ou en amél
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - C'est une bibliothèque robuste pour manipuler des présentations PowerPoint par programmation.
-2. **Comment gérer de grandes présentations avec Aspose.Slides ?**
-   - Envisagez de traiter les diapositives par lots et d’optimiser votre code pour la gestion de la mémoire.
-3. **Puis-je personnaliser automatiquement les formats des diapositives ?**
-   - Oui, vous pouvez ajuster par programmation les formats de remplissage et de ligne pour répondre aux spécifications de conception.
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour le soutien communautaire et officiel.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides avec Python ?**
-   - Explorez la documentation complète sur [Site de référence d'Aspose](https://reference.aspose.com/slides/python-net/).
+**À quoi sert Aspose.Slides pour Python ?**  
+C'est une bibliothèque robuste pour manipuler des présentations PowerPoint par programmation.
+
+**Comment gérer de grandes présentations avec Aspose.Slides ?**  
+Envisagez de traiter les diapositives par lots et d’optimiser votre code pour la gestion de la mémoire.
+
+**Puis-je personnaliser automatiquement les formats des diapositives ?**  
+Oui, vous pouvez ajuster par programmation les formats de remplissage et de ligne pour répondre aux spécifications de conception.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour le soutien communautaire et officiel.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides avec Python ?**  
+Explorez la documentation complète sur [Site de référence d'Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Ressources
 - **Documentation:** [Diapositives Aspose pour la documentation Python](https://reference.aspose.com/slides/python-net/)

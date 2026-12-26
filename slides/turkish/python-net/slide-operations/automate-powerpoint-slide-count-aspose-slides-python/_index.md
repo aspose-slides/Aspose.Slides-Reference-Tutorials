@@ -123,16 +123,20 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu çözümü uygul
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesini ve yönetilmesini sağlayan güçlü bir kütüphanedir.
-2. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-3. **.ppt dosyalarını da açabilir miyim?**
-   - Evet, Aspose.Slides .ppt ve .pptx dahil olmak üzere çeşitli PowerPoint formatlarını destekler.
-4. **Slayt sayısı yanlışsa ne yapmalıyım?**
-   - Sunum dosyanızın bozulmadığından ve Aspose.Slides'ın en son sürümünü kullandığınızdan emin olun.
-5. **Ücretsiz denemede herhangi bir sınırlama var mı?**
-   - Ücretsiz denemede, lisans satın alındığında veya geçici lisans alındığında kaldırılan özellik kısıtlamaları olabilir.
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesini ve yönetilmesini sağlayan güçlü bir kütüphanedir.
+
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**.ppt dosyalarını da açabilir miyim?**  
+Evet, Aspose.Slides .ppt ve .pptx dahil olmak üzere çeşitli PowerPoint formatlarını destekler.
+
+**Slayt sayısı yanlışsa ne yapmalıyım?**  
+Sunum dosyanızın bozulmadığından ve Aspose.Slides'ın en son sürümünü kullandığınızdan emin olun.
+
+**Ücretsiz denemede herhangi bir sınırlama var mı?**  
+Ücretsiz denemede, lisans satın alındığında veya geçici lisans alındığında kaldırılan özellik kısıtlamaları olabilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları Python Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -139,16 +139,20 @@ Bir sonraki adım olarak Aspose.Slides'ın daha fazla özelliğini keşfetmeyi v
 
 ## SSS Bölümü
 
-1. **Parola korumalı dosyalardan belge özelliklerine erişebilir miyim?**
-   - Evet, ancak şunu ayarlamanız gerekecek: `password` parametre içinde `LoadOptions`.
-2. **Aspose.Slides sunumumu yüklemiyorsa ne yapmalıyım?**
-   - Dosya yolunun doğru olduğundan emin olun ve Python ortamınızın düzgün şekilde yapılandırıldığını kontrol edin.
-3. **Pip başarısız olursa Aspose.Slides'ı nasıl kurarım?**
-   - İnternet bağlantınızı doğrulayın, yeterli izinlere sahip olduğunuzdan emin olun veya sanal bir ortam kullanmayı deneyin.
-4. **Aspose.Slides'ın ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**
-   - Ücretsiz deneme, kullanımı belirli özelliklerle sınırlayabilir; tam erişim için lisans satın almayı düşünün.
-5. **Yeni kullanım durumları geliştirirsem topluluğa nasıl katkıda bulunabilirim?**
-   - Deneyimlerinizi ve kod parçacıklarınızı şu forumlarda paylaşın: [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11).
+**Parola korumalı dosyalardan belge özelliklerine erişebilir miyim?**  
+Evet, ancak şunu ayarlamanız gerekecek: `password` parametre içinde `LoadOptions`.
+
+**Aspose.Slides sunumumu yüklemiyorsa ne yapmalıyım?**  
+Dosya yolunun doğru olduğundan emin olun ve Python ortamınızın düzgün şekilde yapılandırıldığını kontrol edin.
+
+**Pip başarısız olursa Aspose.Slides'ı nasıl kurarım?**  
+İnternet bağlantınızı doğrulayın, yeterli izinlere sahip olduğunuzdan emin olun veya sanal bir ortam kullanmayı deneyin.
+
+**Aspose.Slides'ın ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**  
+Ücretsiz deneme, kullanımı belirli özelliklerle sınırlayabilir; tam erişim için lisans satın almayı düşünün.
+
+**Yeni kullanım durumları geliştirirsem topluluğa nasıl katkıda bulunabilirim?**  
+Deneyimlerinizi ve kod parçacıklarınızı şu forumlarda paylaşın: [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11).
 
 ## Kaynaklar
 

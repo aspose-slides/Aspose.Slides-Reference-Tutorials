@@ -152,20 +152,20 @@ Nauczyłeś się, jak używać Aspose.Slides for Java do optymalizacji plików P
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Biblioteka umożliwiająca zarządzanie prezentacjami PowerPoint w aplikacjach Java, oferująca funkcje tworzenia, edytowania i zapisywania plików PPTX.
+**Czym jest Aspose.Slides?**  
+Biblioteka umożliwiająca zarządzanie prezentacjami PowerPoint w aplikacjach Java, oferująca funkcje tworzenia, edytowania i zapisywania plików PPTX.
 
-2. **Jak skutecznie prowadzić duże prezentacje?**
-   - Użyj `dispose` metoda szybkiego zwalniania zasobów po przetworzeniu każdej prezentacji.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Użyj `dispose` metoda szybkiego zwalniania zasobów po przetworzeniu każdej prezentacji.
 
-3. **Czy Aspose.Slides może pominąć elementy inne niż linki JavaScript?**
-   - Tak, sprawdź dodatkowe opcje w `PptxOptions` klasa do dalszej personalizacji.
+**Czy Aspose.Slides może pominąć elementy inne niż linki JavaScript?**  
+Tak, sprawdź dodatkowe opcje w `PptxOptions` klasa do dalszej personalizacji.
 
-4. **Co zrobić, jeśli podczas zapisywania pliku wystąpi błąd?**
-   - Sprawdź ścieżki plików i upewnij się, że masz odpowiednie uprawnienia do zapisywania plików w określonym katalogu.
+**Co zrobić, jeśli podczas zapisywania pliku wystąpi błąd?**  
+Sprawdź ścieżki plików i upewnij się, że masz odpowiednie uprawnienia do zapisywania plików w określonym katalogu.
 
-5. **Jak mogę przetestować Aspose.Slides bez konieczności natychmiastowego zakupu?**
-   - Zacznij od bezpłatnej wersji próbnej, która zawiera wszystkie funkcje w celach ewaluacyjnych.
+**Jak mogę przetestować Aspose.Slides bez konieczności natychmiastowego zakupu?**  
+Zacznij od bezpłatnej wersji próbnej, która zawiera wszystkie funkcje w celach ewaluacyjnych.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose](https://reference.aspose.com/slides/java/)

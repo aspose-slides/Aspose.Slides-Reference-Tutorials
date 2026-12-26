@@ -121,16 +121,22 @@ Seguendo questo tutorial, hai imparato come impostare una cartella di lavoro est
 - Sperimenta diversi tipi di grafici e configurazioni di dati.
 Ti invitiamo a provare a implementare queste tecniche nei tuoi progetti. Per ulteriori approfondimenti, approfondisci [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/) oppure esplora i loro forum per ottenere supporto dalla comunità.
 ## Sezione FAQ
-1. **Come faccio a collegare una cartella di lavoro esterna che si trova su un'unità di rete?**
-   - Assicurati che siano impostati i permessi e i percorsi corretti per l'accesso dall'ambiente dell'applicazione.
-2. **Posso aggiornare i dati del grafico in tempo reale?**
-   - Sebbene Aspose.Slides non supporti direttamente gli aggiornamenti in tempo reale, aggiornamenti frequenti possono simulare questo effetto.
-3. **Esiste un limite al numero di cartelle di lavoro esterne che posso collegare?**
-   - Non esiste alcun limite intrinseco, ma le prestazioni possono variare in base alle capacità del sistema e alla complessità della cartella di lavoro.
-4. **Come posso risolvere i problemi se il mio grafico non visualizza i dati correttamente?**
-   - Controlla i riferimenti alle celle nel tuo codice per verificarne la corrispondenza con il file Excel.
-5. **Quali formati sono supportati per le cartelle di lavoro esterne?**
-   - Aspose.Slides supporta principalmente `.xlsx` file, ma assicurati che siano compatibili in base alle impostazioni specifiche della tua cartella di lavoro.
+
+**Come faccio a collegare una cartella di lavoro esterna che si trova su un'unità di rete?**  
+Assicurati che siano impostati i permessi e i percorsi corretti per l'accesso dall'ambiente dell'applicazione.
+
+**Posso aggiornare i dati del grafico in tempo reale?**  
+Sebbene Aspose.Slides non supporti direttamente gli aggiornamenti in tempo reale, aggiornamenti frequenti possono simulare questo effetto.
+
+**Esiste un limite al numero di cartelle di lavoro esterne che posso collegare?**  
+Non esiste alcun limite intrinseco, ma le prestazioni possono variare in base alle capacità del sistema e alla complessità della cartella di lavoro.
+
+**Come posso risolvere i problemi se il mio grafico non visualizza i dati correttamente?**  
+Controlla i riferimenti alle celle nel tuo codice per verificarne la corrispondenza con il file Excel.
+
+**Quali formati sono supportati per le cartelle di lavoro esterne?**  
+Aspose.Slides supporta principalmente `.xlsx` file, ma assicurati che siano compatibili in base alle impostazioni specifiche della tua cartella di lavoro.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Scarica Aspose.Slides](https://releases.aspose.com/slides/net/)

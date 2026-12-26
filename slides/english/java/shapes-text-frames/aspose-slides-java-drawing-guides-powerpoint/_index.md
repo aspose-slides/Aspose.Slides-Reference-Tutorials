@@ -134,16 +134,21 @@ You now know how to add drawing guides in PowerPoint using Aspose.Slides for Jav
 Explore further functionalities of Aspose.Slides or integrate it with other systems for more dynamic presentations. Implement this solution and see the difference in your PowerPoint creations!
 
 ## FAQ Section
-1. **How do I align objects using drawing guides?**
-   - Use guides as reference points to position elements precisely on your slide.
-2. **Can Aspose.Slides add multiple guides per slide?**
-   - Yes, you can add multiple vertical and horizontal guides as needed.
-3. **What versions of Java are compatible with Aspose.Slides for Java 25.4?**
-   - JDK 16 is recommended; however, compatibility may vary based on your setup.
-4. **Are there performance issues when adding guides to large presentations?**
-   - Performance should remain stable unless dealing with exceptionally large files or complex operations.
-5. **Where can I find more resources for advanced features?**
-   - Explore the [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) for comprehensive guidance on additional functionalities.
+
+**How do I align objects using drawing guides?**  
+Use guides as reference points to position elements precisely on your slide.
+
+**Can Aspose.Slides add multiple guides per slide?**  
+Yes, you can add multiple vertical and horizontal guides as needed.
+
+**What versions of Java are compatible with Aspose.Slides for Java 25.4?**  
+JDK 16 is recommended; however, compatibility may vary based on your setup.
+
+**Are there performance issues when adding guides to large presentations?**  
+Performance should remain stable unless dealing with exceptionally large files or complex operations.
+
+**Where can I find more resources for advanced features?**  
+Explore the [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) for comprehensive guidance on additional functionalities.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

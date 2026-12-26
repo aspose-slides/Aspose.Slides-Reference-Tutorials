@@ -123,16 +123,20 @@ Spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest „Aspose.Slides Python”?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint przy użyciu języka Python.
-2. **Jak radzić sobie z wieloma slajdami?**
-   - Pętla przez `pres.slides` aby uzyskać dostęp do każdego slajdu indywidualnie.
-3. **Czy mogę wyodrębnić wartości ze wszystkich ramek tekstowych w prezentacji?**
-   - Tak, powtórz `pres.slides[].shapes[]` aby dotrzeć do każdego kształtu i sprawdzić właściwości ramki tekstowej.
-4. **Do czego służą wartości efektywne?**
-   - Pomagają ustalić ostatecznie zastosowane style, co ma kluczowe znaczenie dla zapewnienia spójności formatowania.
-5. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest wersja próbna. Pełna funkcjonalność wymaga zakupionej licencji lub tymczasowego zezwolenia.
+**Czym jest „Aspose.Slides Python”?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint przy użyciu języka Python.
+
+**Jak radzić sobie z wieloma slajdami?**  
+Pętla przez `pres.slides` aby uzyskać dostęp do każdego slajdu indywidualnie.
+
+**Czy mogę wyodrębnić wartości ze wszystkich ramek tekstowych w prezentacji?**  
+Tak, powtórz `pres.slides[].shapes[]` aby dotrzeć do każdego kształtu i sprawdzić właściwości ramki tekstowej.
+
+**Do czego służą wartości efektywne?**  
+Pomagają ustalić ostatecznie zastosowane style, co ma kluczowe znaczenie dla zapewnienia spójności formatowania.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest wersja próbna. Pełna funkcjonalność wymaga zakupionej licencji lub tymczasowego zezwolenia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

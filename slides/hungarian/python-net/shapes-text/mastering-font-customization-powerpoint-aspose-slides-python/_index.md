@@ -152,16 +152,21 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes áttanulmán
 Próbáld meg alkalmazni a tanultakat egy valós projekthez igazított prezentációval. Oszd meg tapasztalataidat közösségi fórumokon vagy a közösségi médiában, hogy segíts másoknak az útjukon!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Telepítés pip-en keresztül a következővel: `pip install aspose.slides`.
-2. **Beállíthatok különböző betűtípus-tulajdonságokat a szöveg több részéhez?**
-   - Igen, a TextFrame minden egyes részét külön-külön testreszabhatja.
-3. **Mi van, ha a kívánt betűtípus nem elérhető?**
-   - Használjon rendszerkompatibilis betűtípusokat, vagy győződjön meg arról, hogy a betűtípusfájl telepítve van a gépén.
-4. **Hogyan menthetek prezentációkat PPTX-től eltérő formátumban?**
-   - Az Aspose.Slides számos formátumot támogat; adja meg a formátumot a következővel: `SaveFormat`.
-5. **Van-e korlátja annak, hogy hány alakzatot adhatok hozzá egy diához?**
-   - Bár nincs explicit korlát, a teljesítmény túlzott alakzatok esetén romolhat.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Telepítés pip-en keresztül a következővel: `pip install aspose.slides`.
+
+**Beállíthatok különböző betűtípus-tulajdonságokat a szöveg több részéhez?**  
+Igen, a TextFrame minden egyes részét külön-külön testreszabhatja.
+
+**Mi van, ha a kívánt betűtípus nem elérhető?**  
+Használjon rendszerkompatibilis betűtípusokat, vagy győződjön meg arról, hogy a betűtípusfájl telepítve van a gépén.
+
+**Hogyan menthetek prezentációkat PPTX-től eltérő formátumban?**  
+Az Aspose.Slides számos formátumot támogat; adja meg a formátumot a következővel: `SaveFormat`.
+
+**Van-e korlátja annak, hogy hány alakzatot adhatok hozzá egy diához?**  
+Bár nincs explicit korlát, a teljesítmény túlzott alakzatok esetén romolhat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

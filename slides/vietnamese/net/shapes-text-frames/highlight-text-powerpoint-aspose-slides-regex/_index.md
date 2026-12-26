@@ -132,20 +132,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Khám phá các tính năng bổ sung c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Biểu thức chính quy (regex) là gì?**
-   - Biểu thức chính quy là một chuỗi ký tự xác định mẫu tìm kiếm, được sử dụng rộng rãi để so khớp và thao tác chuỗi.
+**Biểu thức chính quy (regex) là gì?**  
+Biểu thức chính quy là một chuỗi ký tự xác định mẫu tìm kiếm, được sử dụng rộng rãi để so khớp và thao tác chuỗi.
 
-2. **Tôi có thể đánh dấu văn bản dựa trên các tiêu chí khác nhau không?**
-   - Có, hãy sửa đổi mẫu biểu thức chính quy để phù hợp với nhu cầu tô sáng cụ thể của bạn.
+**Tôi có thể đánh dấu văn bản dựa trên các tiêu chí khác nhau không?**  
+Có, hãy sửa đổi mẫu biểu thức chính quy để phù hợp với nhu cầu tô sáng cụ thể của bạn.
 
-3. **Tôi xử lý lỗi trong quá trình triển khai như thế nào?**
-   - Kiểm tra thông báo lỗi cẩn thận; chúng thường chỉ ra lỗi ở đâu (ví dụ: kiểu hình dạng không hợp lệ hoặc biểu thức chính quy không đúng).
+**Tôi xử lý lỗi trong quá trình triển khai như thế nào?**  
+Kiểm tra thông báo lỗi cẩn thận; chúng thường chỉ ra lỗi ở đâu (ví dụ: kiểu hình dạng không hợp lệ hoặc biểu thức chính quy không đúng).
 
-4. **Aspose.Slides .NET có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Phần mềm này hỗ trợ nhiều định dạng PowerPoint, nhưng hãy luôn kiểm tra thông tin chi tiết về khả năng tương thích mới nhất.
+**Aspose.Slides .NET có tương thích với tất cả các phiên bản PowerPoint không?**  
+Phần mềm này hỗ trợ nhiều định dạng PowerPoint, nhưng hãy luôn kiểm tra thông tin chi tiết về khả năng tương thích mới nhất.
 
-5. **Tôi có thể áp dụng nhiều mẫu tô sáng cùng một lúc không?**
-   - Có, hãy lặp lại các mẫu khác nhau và áp dụng chúng theo trình tự để đạt được mục tiêu này.
+**Tôi có thể áp dụng nhiều mẫu tô sáng cùng một lúc không?**  
+Có, hãy lặp lại các mẫu khác nhau và áp dụng chúng theo trình tự để đạt được mục tiêu này.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

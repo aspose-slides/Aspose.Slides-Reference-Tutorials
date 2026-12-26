@@ -130,16 +130,21 @@ Anda telah mempelajari cara menghapus titik data seri grafik tertentu di PowerPo
 Siap menerapkan pengetahuan ini? Cobalah terapkan solusinya di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus semua titik data sekaligus?**
-   - Ya, gunakan `chart.ChartData.Series[0].DataPoints.Clear()` untuk menghapus semua titik data dari suatu seri.
-2. **Apakah mungkin untuk mengubah beberapa bagan dalam satu presentasi?**
-   - Tentu saja! Ulangi koleksi slide dan bentuk untuk mengakses dan memodifikasi setiap bagan.
-3. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Gunakan blok try-catch untuk mengelola kesalahan yang terkait dengan akses file atau format yang tidak valid.
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Slides?**
-   - Pastikan lingkungan pengembangan Anda mendukung .NET Framework 4.5+ dan memiliki memori yang cukup untuk presentasi besar.
-5. **Dapatkah saya menggunakan Aspose.Slides dalam aplikasi web?**
-   - Ya, sepenuhnya kompatibel dengan aplikasi ASP.NET, yang memungkinkan manipulasi presentasi sisi server.
+
+**Bisakah saya menghapus semua titik data sekaligus?**  
+Ya, gunakan `chart.ChartData.Series[0].DataPoints.Clear()` untuk menghapus semua titik data dari suatu seri.
+
+**Apakah mungkin untuk mengubah beberapa bagan dalam satu presentasi?**  
+Tentu saja! Ulangi koleksi slide dan bentuk untuk mengakses dan memodifikasi setiap bagan.
+
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Gunakan blok try-catch untuk mengelola kesalahan yang terkait dengan akses file atau format yang tidak valid.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides?**  
+Pastikan lingkungan pengembangan Anda mendukung .NET Framework 4.5+ dan memiliki memori yang cukup untuk presentasi besar.
+
+**Dapatkah saya menggunakan Aspose.Slides dalam aplikasi web?**  
+Ya, sepenuhnya kompatibel dengan aplikasi ASP.NET, yang memungkinkan manipulasi presentasi sisi server.
 
 ## Sumber daya
 - **Dokumentasi**:Panduan lengkap tersedia di [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

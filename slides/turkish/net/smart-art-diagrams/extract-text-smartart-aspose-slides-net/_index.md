@@ -132,16 +132,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak SmartArt düğümlerinden metin 
 Uygulamanızı daha da geliştirmek için, slayt düzenlerini değiştirme veya sunumları farklı biçimlere dönüştürme gibi Aspose.Slides'ın ek özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint dosyalarını yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides'ın ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Aspose web sitesini ziyaret edin ve deneme paketini indirerek hemen kullanmaya başlayın.
-3. **SmartArt olmayan şekillerden metin çıkarabilir miyim?**
-   - Evet, ancak bu şekiller için farklı yöntemler kullanmanız gerekecek.
-4. **SmartArt düğümlerinden metin çıkarırken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında boş referans istisnaları ve yanlış dosya yolları bulunur.
-5. **Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**
-   - .NET'te verimli veri işleme tekniklerini kullanın ve belleği etkili bir şekilde yönetin.
+
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint dosyalarını yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides'ın ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Aspose web sitesini ziyaret edin ve deneme paketini indirerek hemen kullanmaya başlayın.
+
+**SmartArt olmayan şekillerden metin çıkarabilir miyim?**  
+Evet, ancak bu şekiller için farklı yöntemler kullanmanız gerekecek.
+
+**SmartArt düğümlerinden metin çıkarırken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında boş referans istisnaları ve yanlış dosya yolları bulunur.
+
+**Aspose.Slides kullanırken performansı nasıl optimize edebilirim?**  
+.NET'te verimli veri işleme tekniklerini kullanın ve belleği etkili bir şekilde yönetin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/)

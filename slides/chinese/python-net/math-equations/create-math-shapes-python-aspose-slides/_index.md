@@ -150,20 +150,20 @@ create_and_manipulate_math_shape()
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 用于以编程方式创建和管理 PowerPoint 演示文稿的综合 API。
+**什么是 Aspose.Slides？**  
+用于以编程方式创建和管理 PowerPoint 演示文稿的综合 API。
 
-2. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，有免费试用版，但使用范围有限。
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，有免费试用版，但使用范围有限。
 
-3. **如何处理复杂的数学表达式？**
-   - 利用 `MathBlock` 和相关课程来构建复杂的数学结构。
+**如何处理复杂的数学表达式？**  
+利用 `MathBlock` 和相关课程来构建复杂的数学结构。
 
-4. **是否可以将其与其他库集成？**
-   - 当然，Aspose.Slides 可以与其他 Python 库结合以增强功能。
+**是否可以将其与其他库集成？**  
+当然，Aspose.Slides 可以与其他 Python 库结合以增强功能。
 
-5. **在哪里可以找到有关数学文本格式选项的更多信息？**
-   - 访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/python-net/) 了解详细信息。
+**在哪里可以找到有关数学文本格式选项的更多信息？**  
+访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/python-net/) 了解详细信息。
 
 ## 资源
 

@@ -166,16 +166,21 @@ Artık Aspose.Slides for .NET ile PDF dışa aktarmaları sırasında mürekkep 
 Bu çözümleri projelerinize uygulamaya hazır mısınız? Deneyin ve belge yönetimi sürecinizi nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET kullanarak PDF'e aktarırken mürekkep açıklamalarını nasıl gizlerim?**
-   - Ayarlamak `HideInk` doğruya doğru `PdfOptions`.
-2. **Aspose.Slides'ta mürekkep nesneleri için Raster İşlemi ayarlarını yapılandırabilir miyim?**
-   - Evet, kullanın `InterpretMaskOpAsOpacity` mülk içinde `InkOptions`.
-3. **Aspose.Slides ile sunumları dışa aktarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve optimize edilmemiş kaynak kullanımı yer alır.
-4. **Aspose.Slides for .NET kullanırken belleği etkili bir şekilde nasıl yönetebilirim?**
-   - Kullanın `using` nesnelerin uygun şekilde bertaraf edilmesini sağlamaya yönelik ifade.
-5. **Aspose.Slides lisanslama hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılı lisanslama seçenekleri için.
+
+**Aspose.Slides for .NET kullanarak PDF'e aktarırken mürekkep açıklamalarını nasıl gizlerim?**  
+Ayarlamak `HideInk` doğruya doğru `PdfOptions`.
+
+**Aspose.Slides'ta mürekkep nesneleri için Raster İşlemi ayarlarını yapılandırabilir miyim?**  
+Evet, kullanın `InterpretMaskOpAsOpacity` mülk içinde `InkOptions`.
+
+**Aspose.Slides ile sunumları dışa aktarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve optimize edilmemiş kaynak kullanımı yer alır.
+
+**Aspose.Slides for .NET kullanırken belleği etkili bir şekilde nasıl yönetebilirim?**  
+Kullanın `using` nesnelerin uygun şekilde bertaraf edilmesini sağlamaya yönelik ifade.
+
+**Aspose.Slides lisanslama hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılı lisanslama seçenekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/slides/net/

@@ -140,20 +140,20 @@ if (shape is ISmartArt smart)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**  
-   它是一個庫，允許開發人員使用 C# 和其他 .NET 語言以程式設計方式建立、編輯、轉換和操作 PowerPoint 簡報。
+**什麼是 Aspose.Slides for .NET？**  
+它是一個庫，允許開發人員使用 C# 和其他 .NET 語言以程式設計方式建立、編輯、轉換和操作 PowerPoint 簡報。
 
-2. **我可以不購買就使用 Aspose.Slides 嗎？**  
-   是的，您可以先免費試用，或取得臨時許可證以進行評估。
+**我可以不購買就使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，或取得臨時許可證以進行評估。
 
-3. **如何以程式設計方式更新 SmartArt 內容？**  
-   按照演示訪問 SmartArt 形狀後，您可以使用 `ISmartArt` 修改其內容。
+**如何以程式設計方式更新 SmartArt 內容？**  
+按照演示訪問 SmartArt 形狀後，您可以使用 `ISmartArt` 修改其內容。
 
-4. **Aspose.Slides 支援哪些檔案格式？**  
-   它支援多種演示格式，包括 PPT、PPTX 和 ODP。
+**Aspose.Slides 支援哪些檔案格式？**  
+它支援多種演示格式，包括 PPT、PPTX 和 ODP。
 
-5. **試用版有什麼限制嗎？**  
-   試用版可能具有某些限制，例如浮水印或功能限制，以評估該庫的全部功能。
+**試用版有什麼限制嗎？**  
+試用版可能具有某些限制，例如浮水印或功能限制，以評估該庫的全部功能。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

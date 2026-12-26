@@ -140,20 +140,20 @@ if (shape is ISmartArt smart)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**  
-   它是一个库，允许开发人员使用 C# 和其他 .NET 语言以编程方式创建、编辑、转换和操作 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for .NET？**  
+它是一个库，允许开发人员使用 C# 和其他 .NET 语言以编程方式创建、编辑、转换和操作 PowerPoint 演示文稿。
 
-2. **我可以不购买就使用 Aspose.Slides 吗？**  
-   是的，您可以先免费试用，或者获取临时许可证以进行评估。
+**我可以不购买就使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，或者获取临时许可证以进行评估。
 
-3. **如何以编程方式更新 SmartArt 内容？**  
-   按照演示访问 SmartArt 形状后，您可以使用 `ISmartArt` 修改其内容。
+**如何以编程方式更新 SmartArt 内容？**  
+按照演示访问 SmartArt 形状后，您可以使用 `ISmartArt` 修改其内容。
 
-4. **Aspose.Slides 支持哪些文件格式？**  
-   它支持多种演示格式，包括 PPT、PPTX 和 ODP。
+**Aspose.Slides 支持哪些文件格式？**  
+它支持多种演示格式，包括 PPT、PPTX 和 ODP。
 
-5. **试用版有什么限制吗？**  
-   试用版可能具有某些限制，例如水印或功能限制，以评估该库的全部功能。
+**试用版有什么限制吗？**  
+试用版可能具有某些限制，例如水印或功能限制，以评估该库的全部功能。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

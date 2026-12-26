@@ -150,16 +150,20 @@ Készen állsz a cselekvésre? Próbáld meg megvalósítani ezt a megoldást a 
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését Python használatával.
-2. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon memóriakezelési technikákat, és dolgozza fel a diákat kötegekben az erőforrások megtakarítása érdekében.
-3. **Módosíthatok egyszerre több 3D alakzatot?**
-   - Igen, az alakzatgyűjteményen végighaladva alkalmazza a módosításokat minden 3D formázott alakzatra.
-4. **Mi van, ha a prezentációm nem töltődik be megfelelően?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Slides megfelelően telepítve van.
-5. **Hogyan módosíthatom programozottan a világítási szerkezet tulajdonságait?**
-   - Használd a `three_d_format` objektummetódusok az új világítási konfigurációk szükség szerinti beállításához.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését Python használatával.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriakezelési technikákat, és dolgozza fel a diákat kötegekben az erőforrások megtakarítása érdekében.
+
+**Módosíthatok egyszerre több 3D alakzatot?**  
+Igen, az alakzatgyűjteményen végighaladva alkalmazza a módosításokat minden 3D formázott alakzatra.
+
+**Mi van, ha a prezentációm nem töltődik be megfelelően?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Slides megfelelően telepítve van.
+
+**Hogyan módosíthatom programozottan a világítási szerkezet tulajdonságait?**  
+Használd a `three_d_format` objektummetódusok az új világítási konfigurációk szükség szerinti beállításához.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

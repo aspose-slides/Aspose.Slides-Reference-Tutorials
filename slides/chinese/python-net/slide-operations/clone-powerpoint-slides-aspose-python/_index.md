@@ -128,20 +128,21 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 准备好迈出下一步了吗？尝试不同的配置，或探索更多功能 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 
 ## 常见问题解答部分
-1. **我可以一次克隆多张幻灯片吗？**
-   是的，你可以循环播放幻灯片并使用 `add_clone()` 对于每一个。
 
-2. **如果目标演示文稿中已经存在幻灯片，会发生什么情况？**
-   您需要以编程方式处理重复项或手动调整代码逻辑。
+**我可以一次克隆多张幻灯片吗？**  
+是的，你可以循环播放幻灯片并使用 `add_clone()` 对于每一个。
 
-3. **如何访问克隆幻灯片的各个元素？**
-   克隆后使用标准 Python 索引访问元素。
+**如果目标演示文稿中已经存在幻灯片，会发生什么情况？**  
+您需要以编程方式处理重复项或手动调整代码逻辑。
 
-4. **可克隆的幻灯片数量有限制吗？**
-   没有具体限制，但在处理大型演示文稿时要考虑性能。
+**如何访问克隆幻灯片的各个元素？**  
+克隆后使用标准 Python 索引访问元素。
 
-5. **在哪里可以找到更多高级功能？**
-   进一步探索 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
+**可克隆的幻灯片数量有限制吗？**  
+没有具体限制，但在处理大型演示文稿时要考虑性能。
+
+**在哪里可以找到更多高级功能？**  
+进一步探索 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 
 ## 资源
 - **文档**： [Aspose Slides for Python 文档](https://reference.aspose.com/slides/python-net/)

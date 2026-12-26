@@ -159,16 +159,21 @@ Het instellen van lettertype-eigenschappen met Aspose.Slides voor Python verbete
 Duik gerust nog dieper in de materie door complexere implementaties uit te proberen of te integreren met andere systemen!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-bestanden kunnen bewerken.
-2. **Hoe verander ik de lettergrootte in een tekstvak?**
-   - Gebruik `portion_format.font_height` om de gewenste grootte in punten in te stellen.
-3. **Kan ik aangepaste lettertypen gebruiken die niet op mijn systeem zijn geïnstalleerd?**
-   - Ja, maar ze moeten toegankelijk zijn voor Aspose.Slides tijdens runtime.
-4. **Is het mogelijk om verschillende stijlen op meerdere alinea's toe te passen?**
-   - Absoluut, u kunt elke paragraaf individueel openen en wijzigen met behulp van de `paragraphs` verzameling.
-5. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Implementeer batchverwerking en beheer resources met contextmanagers.
+
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-bestanden kunnen bewerken.
+
+**Hoe verander ik de lettergrootte in een tekstvak?**  
+Gebruik `portion_format.font_height` om de gewenste grootte in punten in te stellen.
+
+**Kan ik aangepaste lettertypen gebruiken die niet op mijn systeem zijn geïnstalleerd?**  
+Ja, maar ze moeten toegankelijk zijn voor Aspose.Slides tijdens runtime.
+
+**Is het mogelijk om verschillende stijlen op meerdere alinea's toe te passen?**  
+Absoluut, u kunt elke paragraaf individueel openen en wijzigen met behulp van de `paragraphs` verzameling.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Implementeer batchverwerking en beheer resources met contextmanagers.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

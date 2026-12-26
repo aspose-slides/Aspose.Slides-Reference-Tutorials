@@ -137,16 +137,21 @@ Esplora altre funzionalità di Aspose.Slides o integralo con altri sistemi per u
 Ti invitiamo a provare subito a modificare le tue diapositive di PowerPoint! Per qualsiasi domanda, non esitare a consultare le nostre risorse o a contattarci tramite i forum di supporto.
 
 ## Sezione FAQ
-1. **Posso modificare il testo in tutti i tipi di segnaposto?**
-   - Sì, purché siano riconosciuti da Aspose.Slides e possano essere convertiti in `AutoShape`.
-2. **È possibile modificare il testo dei prompt per più diapositive?**
-   - Assolutamente! Estendi il ciclo per iterare su tutte le diapositive.
-3. **Come posso gestire i layout personalizzati?**
-   - layout personalizzati potrebbero richiedere l'identificazione manuale dei segnaposto.
-4. **Cosa succede se la mia presentazione non si carica?**
-   - Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni appropriate.
-5. **Aspose.Slides può funzionare con l'archiviazione cloud?**
-   - Sì, può integrarsi con vari servizi cloud per un funzionamento senza interruzioni.
+
+**Posso modificare il testo in tutti i tipi di segnaposto?**  
+Sì, purché siano riconosciuti da Aspose.Slides e possano essere convertiti in `AutoShape`.
+
+**È possibile modificare il testo dei prompt per più diapositive?**  
+Assolutamente! Estendi il ciclo per iterare su tutte le diapositive.
+
+**Come posso gestire i layout personalizzati?**  
+layout personalizzati potrebbero richiedere l'identificazione manuale dei segnaposto.
+
+**Cosa succede se la mia presentazione non si carica?**  
+Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni appropriate.
+
+**Aspose.Slides può funzionare con l'archiviazione cloud?**  
+Sì, può integrarsi con vari servizi cloud per un funzionamento senza interruzioni.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

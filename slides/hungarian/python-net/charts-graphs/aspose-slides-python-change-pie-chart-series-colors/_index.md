@@ -157,20 +157,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?** 
-   Használat `pip install aspose.slides` hogy könnyen hozzáadhasd a projektedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy könnyen hozzáadhasd a projektedhez.
 
-2. **Megváltoztathatom több adatpont színét?**
-   Igen, ismételje meg az adatpontokat, és alkalmazzon hasonló testreszabási módszereket.
+**Megváltoztathatom több adatpont színét?**  
+Igen, ismételje meg az adatpontokat, és alkalmazzon hasonló testreszabási módszereket.
 
-3. **Milyen diagramtípusok testreszabhatók az Aspose.Slides segítségével?**
-   A kördiagramok mellett az oszlopdiagramok, vonaldiagramok és egyebek testreszabhatók.
+**Milyen diagramtípusok testreszabhatók az Aspose.Slides segítségével?**  
+A kördiagramok mellett az oszlopdiagramok, vonaldiagramok és egyebek testreszabhatók.
 
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   Kérje meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Kérje meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 

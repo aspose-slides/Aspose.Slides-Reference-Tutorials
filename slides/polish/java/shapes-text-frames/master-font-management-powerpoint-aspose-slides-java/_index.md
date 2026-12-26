@@ -165,13 +165,18 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wykorzystać Asp
 **Następne kroki:** Poznaj dodatkowe funkcje Aspose.Slides, takie jak edycja slajdów czy dodawanie elementów multimedialnych, które jeszcze bardziej uatrakcyjnią Twoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jakie są korzyści ze stosowania osadzonych czcionek w prezentacjach?**
-   - Zapewnia spójność wizualną i zapobiega problemom z zamianą czcionek.
-2. **Czy mogę stosować tę metodę w starszych wersjach programu PowerPoint?**
-   - Tak, pod warunkiem, że obsługują osadzone czcionki.
-3. **Jak poradzić sobie z czcionkami niedostępnymi w moim systemie?**
-   - Osadź czcionki za pomocą Aspose.Slides, aby uwzględnić je w pliku prezentacji.
-4. **Jaki wpływ na rozmiar pliku ma osadzanie czcionek?**
-   - Rozmiary plików mogą się zwiększyć, dlatego osadzaj tylko niezbędne znaki i czcionki.
-5. **Czy można zautomatyzować zarządzanie czcionkami w wielu prezentacjach?**
-   - Tak, poprzez zintegrowanie tego kodu ze skryptami przetwarzania wsadowego lub aplikacjami.
+
+**Jakie są korzyści ze stosowania osadzonych czcionek w prezentacjach?**  
+Zapewnia spójność wizualną i zapobiega problemom z zamianą czcionek.
+
+**Czy mogę stosować tę metodę w starszych wersjach programu PowerPoint?**  
+Tak, pod warunkiem, że obsługują osadzone czcionki.
+
+**Jak poradzić sobie z czcionkami niedostępnymi w moim systemie?**  
+Osadź czcionki za pomocą Aspose.Slides, aby uwzględnić je w pliku prezentacji.
+
+**Jaki wpływ na rozmiar pliku ma osadzanie czcionek?**  
+Rozmiary plików mogą się zwiększyć, dlatego osadzaj tylko niezbędne znaki i czcionki.
+
+**Czy można zautomatyzować zarządzanie czcionkami w wielu prezentacjach?**  
+Tak, poprzez zintegrowanie tego kodu ze skryptami przetwarzania wsadowego lub aplikacjami.

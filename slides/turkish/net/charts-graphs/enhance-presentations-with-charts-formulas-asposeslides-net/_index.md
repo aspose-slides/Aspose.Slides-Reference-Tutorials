@@ -148,20 +148,21 @@ En iyi performansı sağlamak için:
 Bu eğitim boyunca, .NET için Aspose.Slides kullanarak grafikler ve formüllerle PowerPoint sunumları oluşturmayı öğrendiniz. Bu görevleri otomatikleştirerek zamandan tasarruf edebilir ve sunumlarınızın kalitesini önemli ölçüde artırabilirsiniz. Sunum otomasyon çabalarınızda daha fazla potansiyelin kilidini açmak için Aspose.Slides'ın diğer özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve değiştirmelerine olanak tanıyan güçlü bir kütüphane.
 
-2. **Aspose.Slides'ı .NET Framework'ün herhangi bir sürümüyle kullanabilir miyim?**
-   - Evet, .NET Core dahil olmak üzere birden fazla sürümü destekliyor.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve değiştirmelerine olanak tanıyan güçlü bir kütüphane.
 
-3. **Grafiklerdeki karmaşık formülleri nasıl kullanırım?**
-   - Kullanın `CalculateFormulas` Formülünüzü ayarladıktan sonra hesaplamaların doğruluğunu sağlamak için yöntemi kullanın.
+**Aspose.Slides'ı .NET Framework'ün herhangi bir sürümüyle kullanabilir miyim?**  
+Evet, .NET Core dahil olmak üzere birden fazla sürümü destekliyor.
 
-4. **Aspose.Slides kullanırken belleği yönetmenin en iyi yolu nedir?**
-   - Faydalanmak `using` nesnelerin otomatik olarak elden çıkarılması ve büyük nesne tahsislerinin en aza indirilmesine yönelik ifadeler.
+**Grafiklerdeki karmaşık formülleri nasıl kullanırım?**  
+Kullanın `CalculateFormulas` Formülünüzü ayarladıktan sonra hesaplamaların doğruluğunu sağlamak için yöntemi kullanın.
 
-5. **Aspose.Slides'ı diğer sistemlerle entegre etmek mümkün müdür?**
-   - Evet, veritabanlarından veya API'lerden veri alma işlemini otomatikleştirebilir ve bunları sunumlarınıza dahil edebilirsiniz.
+**Aspose.Slides kullanırken belleği yönetmenin en iyi yolu nedir?**  
+Faydalanmak `using` nesnelerin otomatik olarak elden çıkarılması ve büyük nesne tahsislerinin en aza indirilmesine yönelik ifadeler.
+
+**Aspose.Slides'ı diğer sistemlerle entegre etmek mümkün müdür?**  
+Evet, veritabanlarından veya API'lerden veri alma işlemini otomatikleştirebilir ve bunları sunumlarınıza dahil edebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

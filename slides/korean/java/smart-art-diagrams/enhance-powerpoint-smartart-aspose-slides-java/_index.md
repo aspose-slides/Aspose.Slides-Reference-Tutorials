@@ -145,20 +145,20 @@ Aspose.Slides를 최적화하려면:
 
 ## FAQ 섹션
 
-1. **프로세스 흐름도의 가장 좋은 레이아웃은 무엇입니까?**
-   - 그만큼 `BasicProcess` 레이아웃은 간단한 프로세스에 적합합니다.
+**프로세스 흐름도의 가장 좋은 레이아웃은 무엇입니까?**  
+그만큼 `BasicProcess` 레이아웃은 간단한 프로세스에 적합합니다.
 
-2. **SmartArt 방향을 프로그래밍 방식으로 어떻게 반대로 바꿀 수 있나요?**
-   - 사용하세요 `setReversed(true)` 방향을 바꾸는 방법.
+**SmartArt 방향을 프로그래밍 방식으로 어떻게 반대로 바꿀 수 있나요?**  
+사용하세요 `setReversed(true)` 방향을 바꾸는 방법.
 
-3. **라이선스를 바로 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작하거나 테스트 목적으로 임시 라이선스를 받으세요.
+**라이선스를 바로 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작하거나 테스트 목적으로 임시 라이선스를 받으세요.
 
-4. **SmartArt 조작에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하다 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 자세한 가이드와 샘플을 확인하세요.
+**SmartArt 조작에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하다 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 자세한 가이드와 샘플을 확인하세요.
 
-5. **Java에서 Aspose.Slides를 실행하기 위한 시스템 요구 사항은 무엇입니까?**
-   - JDK 16 이상이 설치되어 있고, 사용자 환경이 Maven/Gradle을 지원하는지 확인하세요.
+**Java에서 Aspose.Slides를 실행하기 위한 시스템 요구 사항은 무엇입니까?**  
+JDK 16 이상이 설치되어 있고, 사용자 환경이 Maven/Gradle을 지원하는지 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)

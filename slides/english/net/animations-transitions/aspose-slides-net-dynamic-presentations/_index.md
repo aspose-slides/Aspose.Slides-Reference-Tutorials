@@ -148,16 +148,21 @@ You've now mastered how to add slides, manage sections, and implement zoom frame
 Explore further functionalities of Aspose.Slides by diving into its [documentation](https://reference.aspose.com/slides/net/). Experiment with different layouts, media types, and transitions to enhance your presentation designs.
 
 ## FAQ Section
-1. **Can I add multiple sections in a single slide?**
-   Yes, you can associate multiple slides with a section using `AddSection`.
-2. **What formats does Aspose.Slides support besides PPTX?**
-   It supports various formats including PPT, ODP, and PDF.
-3. **How do I change the layout of an existing slide?**
-   You can modify slide layouts using the LayoutSlide collection in your presentation object.
-4. **Can I use Aspose.Slides for batch processing presentations?**
-   Absolutely, it’s designed to handle bulk operations efficiently.
-5. **What if my license expires during development?**
-   Consider applying for a temporary license or renewing your existing one through [Aspose's purchase portal](https://purchase.aspose.com/buy).
+
+**Can I add multiple sections in a single slide?**  
+Yes, you can associate multiple slides with a section using `AddSection`.
+
+**What formats does Aspose.Slides support besides PPTX?**  
+It supports various formats including PPT, ODP, and PDF.
+
+**How do I change the layout of an existing slide?**  
+You can modify slide layouts using the LayoutSlide collection in your presentation object.
+
+**Can I use Aspose.Slides for batch processing presentations?**  
+Absolutely, it’s designed to handle bulk operations efficiently.
+
+**What if my license expires during development?**  
+Consider applying for a temporary license or renewing your existing one through [Aspose's purchase portal](https://purchase.aspose.com/buy).
 
 ## Resources
 - **Documentation**: Explore more at [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

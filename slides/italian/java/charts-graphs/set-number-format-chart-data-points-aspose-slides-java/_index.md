@@ -185,20 +185,20 @@ Pronti ad approfondire? Scoprite altre risorse:
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Java?**
-   - È una potente libreria per creare, modificare e convertire presentazioni a livello di programmazione.
+**A cosa serve Aspose.Slides per Java?**  
+È una potente libreria per creare, modificare e convertire presentazioni a livello di programmazione.
 
-2. **Come posso gestire grandi set di dati nei grafici?**
-   - Per migliorare le prestazioni, si consiglia di ottimizzare le strutture dei dati e di limitare il numero di serie o punti.
+**Come posso gestire grandi set di dati nei grafici?**  
+Per migliorare le prestazioni, si consiglia di ottimizzare le strutture dei dati e di limitare il numero di serie o punti.
 
-3. **Posso usare Aspose.Slides con altre librerie Java?**
-   - Sì, si integra bene con librerie come Apache POI per la gestione dei documenti di Office.
+**Posso usare Aspose.Slides con altre librerie Java?**  
+Sì, si integra bene con librerie come Apache POI per la gestione dei documenti di Office.
 
-4. **Quali sono alcuni problemi comuni durante la formattazione dei numeri nei grafici?**
-   - Assicurati di utilizzare il codice di formato corretto; per i dettagli, consulta la documentazione di Aspose.
+**Quali sono alcuni problemi comuni durante la formattazione dei numeri nei grafici?**  
+Assicurati di utilizzare il codice di formato corretto; per i dettagli, consulta la documentazione di Aspose.
 
-5. **Come posso risolvere gli errori di salvataggio dei file in Aspose.Slides?**
-   - Verificare le autorizzazioni della directory e assicurarsi che i percorsi siano specificati correttamente.
+**Come posso risolvere gli errori di salvataggio dei file in Aspose.Slides?**  
+Verificare le autorizzazioni della directory e assicurarsi che i percorsi siano specificati correttamente.
 
 ## Risorse
 

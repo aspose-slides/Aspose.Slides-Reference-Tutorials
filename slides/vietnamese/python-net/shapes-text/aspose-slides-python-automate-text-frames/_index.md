@@ -150,16 +150,21 @@ Chúng tôi đã khám phá cách Aspose.Slides for Python có thể tự độn
 **Các bước tiếp theo**:Hãy thử tích hợp các kỹ thuật này vào dự án của riêng bạn hoặc khám phá các chức năng bổ sung trong thư viện Aspose.Slides.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` trong dòng lệnh để thêm nó vào môi trường của bạn.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để truy cập hoàn toàn.
-3. **Lợi ích chính của việc sử dụng khung văn bản tự động điều chỉnh là gì?**
-   - Đảm bảo các bài thuyết trình nhất quán và chuyên nghiệp bằng cách tự động điều chỉnh văn bản cho phù hợp với hình dạng.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Nó hỗ trợ đọc và ghi ở nhiều định dạng khác nhau, nhưng luôn xác minh khả năng tương thích với các phiên bản tệp cụ thể mà bạn làm việc.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng các tệp lớn?**
-   - Quản lý tài nguyên một cách khôn ngoan bằng cách loại bỏ các đối tượng không sử dụng và lập hồ sơ mã của bạn để nâng cao hiệu quả.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` trong dòng lệnh để thêm nó vào môi trường của bạn.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để truy cập hoàn toàn.
+
+**Lợi ích chính của việc sử dụng khung văn bản tự động điều chỉnh là gì?**  
+Đảm bảo các bài thuyết trình nhất quán và chuyên nghiệp bằng cách tự động điều chỉnh văn bản cho phù hợp với hình dạng.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Nó hỗ trợ đọc và ghi ở nhiều định dạng khác nhau, nhưng luôn xác minh khả năng tương thích với các phiên bản tệp cụ thể mà bạn làm việc.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng các tệp lớn?**  
+Quản lý tài nguyên một cách khôn ngoan bằng cách loại bỏ các đối tượng không sử dụng và lập hồ sơ mã của bạn để nâng cao hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

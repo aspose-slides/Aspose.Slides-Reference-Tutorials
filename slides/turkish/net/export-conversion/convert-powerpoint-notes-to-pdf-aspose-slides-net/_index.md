@@ -133,20 +133,20 @@ Sonraki adımlar Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya yetene
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET uygulamalarında PowerPoint dosyalarını yönetmek için güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET uygulamalarında PowerPoint dosyalarını yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Slides kullanarak not içermeyen slaytları PDF'e dönüştürebilir miyim?**
-   - Evet, benzer yapılandırma seçenekleriyle herhangi bir slayt görünümünü PDF'e kaydedebilirsiniz.
+**Aspose.Slides kullanarak not içermeyen slaytları PDF'e dönüştürebilir miyim?**  
+Evet, benzer yapılandırma seçenekleriyle herhangi bir slayt görünümünü PDF'e kaydedebilirsiniz.
 
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları gruplar halinde işlemeyi ve kaynak kullanımını optimize etmeyi düşünün.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları gruplar halinde işlemeyi ve kaynak kullanımını optimize etmeyi düşünün.
 
-4. **PDF çıktısında notları farklı şekilde konumlandırmanın bir yolu var mı?**
-   - Kullanmak `NotesCommentsLayoutingOptions` not pozisyonlarını özelleştirmek için, örneğin `Top`, `BottomTrimmed`.
+**PDF çıktısında notları farklı şekilde konumlandırmanın bir yolu var mı?**  
+Kullanmak `NotesCommentsLayoutingOptions` not pozisyonlarını özelleştirmek için, örneğin `Top`, `BottomTrimmed`.
 
-5. **Dönüştürme sırasında bir hatayla karşılaşırsam ne olur?**
-   - Tüm yolların doğru olduğundan ve lisansınızın düzgün şekilde ayarlandığından emin olun.
+**Dönüştürme sırasında bir hatayla karşılaşırsam ne olur?**  
+Tüm yolların doğru olduğundan ve lisansınızın düzgün şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

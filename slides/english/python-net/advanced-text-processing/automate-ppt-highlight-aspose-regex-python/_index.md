@@ -131,20 +131,20 @@ Consider exploring further features offered by Aspose.Slides to enhance your pre
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` from the command line.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` from the command line.
 
-2. **What is a regex pattern?**
-   - A regex pattern is used to match character combinations in strings, allowing for text manipulation and searching.
+**What is a regex pattern?**  
+A regex pattern is used to match character combinations in strings, allowing for text manipulation and searching.
 
-3. **Can I highlight multiple shapes or slides at once?**
-   - Yes, iterate over all shapes or slides and apply the highlighting as needed.
+**Can I highlight multiple shapes or slides at once?**  
+Yes, iterate over all shapes or slides and apply the highlighting as needed.
 
-4. **How do I handle errors when saving a presentation?**
-   - Ensure file paths are correct and directories exist before saving to avoid permission issues.
+**How do I handle errors when saving a presentation?**  
+Ensure file paths are correct and directories exist before saving to avoid permission issues.
 
-5. **What if my regex pattern doesn’t highlight anything?**
-   - Double-check your regex syntax for accuracy and ensure it matches words in your text content.
+**What if my regex pattern doesn’t highlight anything?**  
+Double-check your regex syntax for accuracy and ensure it matches words in your text content.
 
 ## Resources
 

@@ -143,16 +143,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Slides Java 的系统要求是什么？**
-   - 您需要 JDK16 或更高版本以及兼容的 IDE，如 IntelliJ IDEA 或 Eclipse。
-2. **我可以使用机器上未安装的自定义字体吗？**
-   - 是的，您可以从内存中加载它们或指定目录，如本指南所示。
-3. **如果在加载过程中找不到字体文件怎么办？**
-   - 确保文件路径正确并检查是否有拼写错误或访问权限。
-4. **使用自定义字体如何影响演示性能？**
-   - 从内存加载字体通常速度更快，但过度使用会增加内存使用量。
-5. **在哪里可以找到有关 Aspose.Slides Java 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 及其支持论坛以获取更多帮助。
+**使用 Aspose.Slides Java 的系统要求是什么？**  
+您需要 JDK16 或更高版本以及兼容的 IDE，如 IntelliJ IDEA 或 Eclipse。
+
+**我可以使用机器上未安装的自定义字体吗？**  
+是的，您可以从内存中加载它们或指定目录，如本指南所示。
+
+**如果在加载过程中找不到字体文件怎么办？**  
+确保文件路径正确并检查是否有拼写错误或访问权限。
+
+**使用自定义字体如何影响演示性能？**  
+从内存加载字体通常速度更快，但过度使用会增加内存使用量。
+
+**在哪里可以找到有关 Aspose.Slides Java 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 及其支持论坛以获取更多帮助。
 
 ## 资源
 - 文档： [Aspose Slides 文档](https://reference.aspose.com/slides/java/)

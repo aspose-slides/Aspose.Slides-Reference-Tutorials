@@ -100,16 +100,22 @@ den här handledningen har du lärt dig hur du konfigurerar Aspose.Slides för P
 - Integrera Aspose.Slides med andra bibliotek för heltäckande applikationslösningar.
 Redo att ta din presentationshantering till nästa nivå? Börja experimentera med Aspose.Slides idag!
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Installera via pip: `pip install aspose.slides`.
-2. **Kan jag komma åt andra bilder än den första?**
-   - Ja, använd bildindex för att komma åt en specifik bild (t.ex. `pres.slides[1]` för den andra bilden).
-3. **Vad händer om min presentationsfils sökväg är felaktig?**
-   - Se till att din filsökväg är korrekt och tillgänglig; kontrollera om det finns stavfel eller behörighetsproblem.
-4. **Hur kan jag optimera prestandan vid hantering av stora presentationer?**
-   - Bearbeta bilder i omgångar, hantera resurser effektivt med hjälp av kontexthanterare och övervaka applikationens prestanda.
-5. **Var kan jag hitta ytterligare dokumentation för Aspose.Slides?**
-   - Besök den officiella [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/) för mer detaljerad vägledning.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Installera via pip: `pip install aspose.slides`.
+
+**Kan jag komma åt andra bilder än den första?**  
+Ja, använd bildindex för att komma åt en specifik bild (t.ex. `pres.slides[1]` för den andra bilden).
+
+**Vad händer om min presentationsfils sökväg är felaktig?**  
+Se till att din filsökväg är korrekt och tillgänglig; kontrollera om det finns stavfel eller behörighetsproblem.
+
+**Hur kan jag optimera prestandan vid hantering av stora presentationer?**  
+Bearbeta bilder i omgångar, hantera resurser effektivt med hjälp av kontexthanterare och övervaka applikationens prestanda.
+
+**Var kan jag hitta ytterligare dokumentation för Aspose.Slides?**  
+Besök den officiella [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/) för mer detaljerad vägledning.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner**: [Senaste utgåvorna](https://releases.aspose.com/slides/python-net/)

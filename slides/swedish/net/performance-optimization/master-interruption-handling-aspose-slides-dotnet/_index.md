@@ -151,20 +151,20 @@ Redo att implementera den här lösningen? Testa den idag!
 
 ## FAQ-sektion
 
-1. **Vad är en InterruptionToken i Aspose.Slides?**
-   - En `InterruptionToken` låter dig styra körningsflödet för långvariga uppgifter, vilket ger ett sätt att pausa eller stoppa dem smidigt.
+**Vad är en InterruptionToken i Aspose.Slides?**  
+En `InterruptionToken` låter dig styra körningsflödet för långvariga uppgifter, vilket ger ett sätt att pausa eller stoppa dem smidigt.
 
-2. **Hur hanterar jag undantag under avbrott?**
-   - Implementera try-catch-block i din uppgiftslogik för att hantera potentiella avbrott smidigt och frigöra resurser efter behov.
+**Hur hanterar jag undantag under avbrott?**  
+Implementera try-catch-block i din uppgiftslogik för att hantera potentiella avbrott smidigt och frigöra resurser efter behov.
 
-3. **Kan InterruptionTokens återanvändas över olika uppgifter?**
-   - Ja, tokens kan återanvändas, men se till att de återställs korrekt för varje ny uppgiftsinstans.
+**Kan InterruptionTokens återanvändas över olika uppgifter?**  
+Ja, tokens kan återanvändas, men se till att de återställs korrekt för varje ny uppgiftsinstans.
 
-4. **Vilka är begränsningarna med att använda InterruptionTokens med Aspose.Slides?**
-   - Även om de är mycket effektiva, fungerar avbrottstokens främst inom .NET-miljöer och kan kräva ytterligare hantering i flertrådade applikationer.
+**Vilka är begränsningarna med att använda InterruptionTokens med Aspose.Slides?**  
+Även om de är mycket effektiva, fungerar avbrottstokens främst inom .NET-miljöer och kan kräva ytterligare hantering i flertrådade applikationer.
 
-5. **Hur förbättrar avbrott applikationens prestanda?**
-   - Genom att tillåta att uppgifter pausas eller stoppas efter behov kan avbrott frigöra resurser för andra operationer, vilket förbättrar den övergripande applikationens respons.
+**Hur förbättrar avbrott applikationens prestanda?**  
+Genom att tillåta att uppgifter pausas eller stoppas efter behov kan avbrott frigöra resurser för andra operationer, vilket förbättrar den övergripande applikationens respons.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

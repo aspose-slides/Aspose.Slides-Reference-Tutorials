@@ -125,16 +125,21 @@ Das Sichern Ihrer Präsentationen mit Passwortschutz mit Aspose.Slides für .NET
 Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Projekt!
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck des Kennwortschutzes bei Präsentationen?**
-   - Um vertrauliche Informationen vor unbefugtem Zugriff zu schützen.
-2. **Wie kann ich den Verschlüsselungsprozess mit Aspose.Slides für .NET anpassen?**
-   - Sie können verschiedene Schutzstufen festlegen und Berechtigungen mithilfe zusätzlicher Methoden verwalten, die von `ProtectionManager`.
-3. **Was soll ich tun, wenn meine Präsentation nach dem Festlegen eines Passworts nicht richtig gespeichert wird?**
-   - Überprüfen Sie Ihren Dateipfad noch einmal, stellen Sie sicher, dass alle Objekte richtig initialisiert sind, und überprüfen Sie die Syntax der Verschlüsselungsmethode.
-4. **Kann ich Aspose.Slides für .NET verwenden, um eine geschützte Präsentation zu entschlüsseln?**
-   - Ja, durch Eingabe des richtigen Passworts können Sie die verschlüsselten Dateien nach Bedarf öffnen und ändern.
-5. **Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für .NET hinsichtlich Dateigröße oder -format?**
-   - Obwohl Aspose.Slides verschiedene Formate unterstützt, benötigen extrem große Dateien möglicherweise mehr Rechenleistung. Stellen Sie stets sicher, dass Ihre Umgebung über ausreichend Ressourcen verfügt.
+
+**Was ist der Hauptzweck des Kennwortschutzes bei Präsentationen?**  
+Um vertrauliche Informationen vor unbefugtem Zugriff zu schützen.
+
+**Wie kann ich den Verschlüsselungsprozess mit Aspose.Slides für .NET anpassen?**  
+Sie können verschiedene Schutzstufen festlegen und Berechtigungen mithilfe zusätzlicher Methoden verwalten, die von `ProtectionManager`.
+
+**Was soll ich tun, wenn meine Präsentation nach dem Festlegen eines Passworts nicht richtig gespeichert wird?**  
+Überprüfen Sie Ihren Dateipfad noch einmal, stellen Sie sicher, dass alle Objekte richtig initialisiert sind, und überprüfen Sie die Syntax der Verschlüsselungsmethode.
+
+**Kann ich Aspose.Slides für .NET verwenden, um eine geschützte Präsentation zu entschlüsseln?**  
+Ja, durch Eingabe des richtigen Passworts können Sie die verschlüsselten Dateien nach Bedarf öffnen und ändern.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für .NET hinsichtlich Dateigröße oder -format?**  
+Obwohl Aspose.Slides verschiedene Formate unterstützt, benötigen extrem große Dateien möglicherweise mehr Rechenleistung. Stellen Sie stets sicher, dass Ihre Umgebung über ausreichend Ressourcen verfügt.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/)

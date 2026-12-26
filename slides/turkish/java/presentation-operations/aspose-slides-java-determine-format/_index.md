@@ -137,16 +137,21 @@ Artık Java için Aspose.Slides kullanarak sunum dosyası biçimlerini belirleme
 - Belge yönetim sistemleriyle entegrasyonu değerlendirin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   PPTX ve ODP gibi formatları destekleyen, sunum dosyalarıyla çalışmak için güçlü bir kütüphane.
-2. **Farklı sunum formatlarını nasıl idare edebilirim?**
-   Kullanın `LoadFormat` Çeşitli dosya tiplerini dinamik olarak işlemek için numaralandırma.
-3. **Aspose.Slides bozuk dosyaları işleyebilir mi?**
-   Mümkün olduğunca çok şeyi işlemeye çalışır, ancak ciddi şekilde bozulmuş dosyaların tamamen kurtarılması mümkün olmayabilir.
-4. **Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-   Ücretsiz deneme sürümüyle başlayın veya tüm özelliklere erişim ve destek için lisans satın alın.
-5. **Java uygulamalarında Aspose.Slides performansını nasıl optimize edebilirim?**
-   Belleği verimli bir şekilde yönetin, kaynakları derhal serbest bırakın ve daha iyi performans için JVM seçeneklerini yapılandırın.
+
+**Java için Aspose.Slides nedir?**  
+PPTX ve ODP gibi formatları destekleyen, sunum dosyalarıyla çalışmak için güçlü bir kütüphane.
+
+**Farklı sunum formatlarını nasıl idare edebilirim?**  
+Kullanın `LoadFormat` Çeşitli dosya tiplerini dinamik olarak işlemek için numaralandırma.
+
+**Aspose.Slides bozuk dosyaları işleyebilir mi?**  
+Mümkün olduğunca çok şeyi işlemeye çalışır, ancak ciddi şekilde bozulmuş dosyaların tamamen kurtarılması mümkün olmayabilir.
+
+**Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümüyle başlayın veya tüm özelliklere erişim ve destek için lisans satın alın.
+
+**Java uygulamalarında Aspose.Slides performansını nasıl optimize edebilirim?**  
+Belleği verimli bir şekilde yönetin, kaynakları derhal serbest bırakın ve daha iyi performans için JVM seçeneklerini yapılandırın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

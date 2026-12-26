@@ -126,20 +126,20 @@ Miért ne próbálnád meg ezeket a megoldásokat megvalósítani a következő 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony .NET könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-   
-2. **Hogyan biztosíthatom, hogy a betűtípusok különböző rendszereken is elérhetők legyenek?**
-   - A betűtípus-könyvtárak lekérésével és kezelésével, a bemutatott módon.
-   
-3. **Használhatok olyan egyéni betűtípusokat, amelyek alapértelmezés szerint nincsenek telepítve a rendszerre?**
-   - Igen, megadhat külső betűtípus-mappákat a következő használatával: `FontsLoader.GetFontFolders()`.
+**Mi az Aspose.Slides?**  
+Egy hatékony .NET könyvtár PowerPoint-bemutatók programozott kezeléséhez.
 
-4. **Mi van, ha az Aspose.Slides nem találja a megadott betűtípust?**
-   - Ellenőrizze, hogy a betűtípus elérési útja megfelelően van-e hozzáadva és elérhető-e.
-   
-5. **Hogyan tudom kezelni a teljesítményt sok betűtípus kezelésekor?**
-   - Töltse be előre a szükséges betűtípusokat, tartsa naprakészen a könyvtárait, és hatékonyan kezelje a memóriát.
+**Hogyan biztosíthatom, hogy a betűtípusok különböző rendszereken is elérhetők legyenek?**  
+A betűtípus-könyvtárak lekérésével és kezelésével, a bemutatott módon.
+
+**Használhatok olyan egyéni betűtípusokat, amelyek alapértelmezés szerint nincsenek telepítve a rendszerre?**  
+Igen, megadhat külső betűtípus-mappákat a következő használatával: `FontsLoader.GetFontFolders()`.
+
+**Mi van, ha az Aspose.Slides nem találja a megadott betűtípust?**  
+Ellenőrizze, hogy a betűtípus elérési útja megfelelően van-e hozzáadva és elérhető-e.
+
+**Hogyan tudom kezelni a teljesítményt sok betűtípus kezelésekor?**  
+Töltse be előre a szükséges betűtípusokat, tartsa naprakészen a könyvtárait, és hatékonyan kezelje a memóriát.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

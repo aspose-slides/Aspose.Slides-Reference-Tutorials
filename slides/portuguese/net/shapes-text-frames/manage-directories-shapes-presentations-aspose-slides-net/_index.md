@@ -145,20 +145,20 @@ Pronto para aprimorar seus aplicativos? Experimente implementar essas soluções
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Slides?**
-   - Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+**Como obtenho uma licença temporária para o Aspose.Slides?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-2. **Posso usar o Aspose.Slides em um projeto comercial?**
-   - Sim, após adquirir uma licença válida da [Página de compra](https://purchase.aspose.com/buy).
+**Posso usar o Aspose.Slides em um projeto comercial?**  
+Sim, após adquirir uma licença válida da [Página de compra](https://purchase.aspose.com/buy).
 
-3. **E se a criação do meu diretório falhar devido a permissões?**
-   - Certifique-se de que seu aplicativo tenha as permissões de sistema de arquivos necessárias para o caminho de destino.
+**E se a criação do meu diretório falhar devido a permissões?**  
+Certifique-se de que seu aplicativo tenha as permissões de sistema de arquivos necessárias para o caminho de destino.
 
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Use os métodos integrados do Aspose.Slides para gerenciar recursos e otimizar o uso de memória.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Use os métodos integrados do Aspose.Slides para gerenciar recursos e otimizar o uso de memória.
 
-5. **É possível adicionar várias imagens como formas em uma única apresentação?**
-   - Com certeza! Repita a iteração na sua coleção de imagens e aplique a mesma lógica para cada imagem.
+**É possível adicionar várias imagens como formas em uma única apresentação?**  
+Com certeza! Repita a iteração na sua coleção de imagens e aplique a mesma lógica para cada imagem.
 
 ## Recursos
 - **Documentação:** [Referência da API .NET do Aspose.Slides](https://reference.aspose.com/slides/net/)

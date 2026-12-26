@@ -175,20 +175,20 @@ Bạn đã sẵn sàng đưa trò chơi thuyết trình của mình lên một t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để chọn đúng kiểu chuyển tiếp slide?**
-   - Hãy cân nhắc bối cảnh bài thuyết trình và chọn cách chuyển tiếp phù hợp với phong cách nội dung của bạn.
+**Làm thế nào để chọn đúng kiểu chuyển tiếp slide?**  
+Hãy cân nhắc bối cảnh bài thuyết trình và chọn cách chuyển tiếp phù hợp với phong cách nội dung của bạn.
 
-2. **Tôi có thể áp dụng nhiều hiệu ứng chuyển tiếp cho một slide không?**
-   - Có, bạn có thể cấu hình nhiều hiệu ứng chuyển tiếp khác nhau trong một bài thuyết trình.
+**Tôi có thể áp dụng nhiều hiệu ứng chuyển tiếp cho một slide không?**  
+Có, bạn có thể cấu hình nhiều hiệu ứng chuyển tiếp khác nhau trong một bài thuyết trình.
 
-3. **Nếu đường dẫn tệp trình bày của tôi không đúng thì sao?**
-   - Đảm bảo đường dẫn được chỉ định chính xác và các tệp có thể truy cập được từ thư mục làm việc của tập lệnh.
+**Nếu đường dẫn tệp trình bày của tôi không đúng thì sao?**  
+Đảm bảo đường dẫn được chỉ định chính xác và các tệp có thể truy cập được từ thư mục làm việc của tập lệnh.
 
-4. **Tôi phải xử lý các bài thuyết trình lớn có nhiều slide như thế nào?**
-   - Sử dụng kỹ thuật xử lý hàng loạt để quản lý tài nguyên hiệu quả khi xử lý các tệp lớn hơn.
+**Tôi phải xử lý các bài thuyết trình lớn có nhiều slide như thế nào?**  
+Sử dụng kỹ thuật xử lý hàng loạt để quản lý tài nguyên hiệu quả khi xử lý các tệp lớn hơn.
 
-5. **Có bất kỳ hạn chế nào về kiểu chuyển tiếp trong Aspose.Slides không?**
-   - Aspose.Slides hỗ trợ nhiều hiệu ứng chuyển tiếp khác nhau, nhưng khả năng tương thích có thể khác nhau tùy theo phiên bản PowerPoint.
+**Có bất kỳ hạn chế nào về kiểu chuyển tiếp trong Aspose.Slides không?**  
+Aspose.Slides hỗ trợ nhiều hiệu ứng chuyển tiếp khác nhau, nhưng khả năng tương thích có thể khác nhau tùy theo phiên bản PowerPoint.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

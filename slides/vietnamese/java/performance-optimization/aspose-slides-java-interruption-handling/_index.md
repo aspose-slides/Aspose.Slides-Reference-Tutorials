@@ -142,20 +142,21 @@ Việc triển khai xử lý mã thông báo gián đoạn với Aspose.Slides f
 Khám phá thêm bằng cách thử nghiệm các tình huống gián đoạn khác nhau hoặc tích hợp tính năng này vào các dự án lớn hơn. Hãy cân nhắc mở rộng kiến thức của bạn về đa luồng trong Java để tối đa hóa hiệu quả.
 
 ## Phần Câu hỏi thường gặp
-1. **Mã thông báo gián đoạn là gì?**
-   Mã thông báo gián đoạn giúp quản lý việc hủy tác vụ, cho phép các ứng dụng tạm dừng các hoạt động đang diễn ra một cách bình thường.
 
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   Bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng trước khi mua giấy phép.
+**Mã thông báo gián đoạn là gì?**  
+Mã thông báo gián đoạn giúp quản lý việc hủy tác vụ, cho phép các ứng dụng tạm dừng các hoạt động đang diễn ra một cách bình thường.
 
-3. **Việc xử lý gián đoạn có tốn nhiều nguồn lực không?**
-   Nếu triển khai đúng cách, nó sẽ hiệu quả và không làm tăng thêm chi phí đáng kể cho ứng dụng của bạn.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng trước khi mua giấy phép.
 
-4. **Tôi có thể tìm thêm thông tin về Aspose.Slides ở đâu?**
-   Kiểm tra các [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Việc xử lý gián đoạn có tốn nhiều nguồn lực không?**  
+Nếu triển khai đúng cách, nó sẽ hiệu quả và không làm tăng thêm chi phí đáng kể cho ứng dụng của bạn.
 
-5. **Tôi phải làm sao nếu nhiệm vụ của tôi cần tiếp tục sau khi bị gián đoạn?**
-   Bạn sẽ cần thiết kế logic ứng dụng của mình để xử lý việc tiếp tục, lưu trữ trạng thái trước khi gián đoạn nếu cần.
+**Tôi có thể tìm thêm thông tin về Aspose.Slides ở đâu?**  
+Kiểm tra các [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Tôi phải làm sao nếu nhiệm vụ của tôi cần tiếp tục sau khi bị gián đoạn?**  
+Bạn sẽ cần thiết kế logic ứng dụng của mình để xử lý việc tiếp tục, lưu trữ trạng thái trước khi gián đoạn nếu cần.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

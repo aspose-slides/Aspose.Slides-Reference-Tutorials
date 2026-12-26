@@ -168,16 +168,20 @@ Expérimentez avec différents textes d'espace réservé et explorez des fonctio
 
 ## Section FAQ
 
-1. **Que faire si je dois gérer les en-têtes sur plusieurs diapositives ?**
-   - Utiliser une boucle à travers `presentation.getSlides()` et appliquer les modifications à chaque diapositive `HeaderFooterManager`.
-2. **Puis-je modifier le texte du pied de page de manière dynamique en fonction du contenu ?**
-   - Oui, vous pouvez définir différents textes en accédant à des informations de diapositive spécifiques dans votre code.
-3. **Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**
-   - Traitez les diapositives par lots et utilisez efficacement le ramasse-miettes de Java pour gérer l'utilisation de la mémoire.
-4. **Quelles sont les limites d’une version d’essai gratuite d’Aspose.Slides ?**
-   - L'essai gratuit permet d'accéder à toutes les fonctionnalités mais peut avoir des restrictions sur la taille ou la durée du fichier.
-5. **Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**
-   - Absolument ! Vous pouvez l'utiliser avec des frameworks Java pour des applications web, des applications de bureau, etc.
+**Que faire si je dois gérer les en-têtes sur plusieurs diapositives ?**  
+Utiliser une boucle à travers `presentation.getSlides()` et appliquer les modifications à chaque diapositive `HeaderFooterManager`.
+
+**Puis-je modifier le texte du pied de page de manière dynamique en fonction du contenu ?**  
+Oui, vous pouvez définir différents textes en accédant à des informations de diapositive spécifiques dans votre code.
+
+**Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**  
+Traitez les diapositives par lots et utilisez efficacement le ramasse-miettes de Java pour gérer l'utilisation de la mémoire.
+
+**Quelles sont les limites d’une version d’essai gratuite d’Aspose.Slides ?**  
+L'essai gratuit permet d'accéder à toutes les fonctionnalités mais peut avoir des restrictions sur la taille ou la durée du fichier.
+
+**Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**  
+Absolument ! Vous pouvez l'utiliser avec des frameworks Java pour des applications web, des applications de bureau, etc.
 
 ## Ressources
 

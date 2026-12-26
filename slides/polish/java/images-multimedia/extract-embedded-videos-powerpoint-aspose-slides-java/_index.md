@@ -144,20 +144,20 @@ Poznaj inne funkcje dodatku Aspose.Slides, które umożliwiają automatyzację z
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Slides dla Java?**
-   - Postępuj zgodnie z instrukcjami konfiguracji w części „Konfigurowanie Aspose.Slides dla Java”.
+**Jak skonfigurować Aspose.Slides dla Java?**  
+Postępuj zgodnie z instrukcjami konfiguracji w części „Konfigurowanie Aspose.Slides dla Java”.
 
-2. **Czy mogę wyodrębnić filmy z plików PPTX innych niż pliki programu PowerPoint 2010 i nowszych?**
-   - Tak, pod warunkiem, że zawierają osadzone klatki wideo.
+**Czy mogę wyodrębnić filmy z plików PPTX innych niż pliki programu PowerPoint 2010 i nowszych?**  
+Tak, pod warunkiem, że zawierają osadzone klatki wideo.
 
-3. **Jakie formaty plików można wyodrębnić?**
-   - Dowolny format obsługiwany przez typ zawartości klatki wideo.
+**Jakie formaty plików można wyodrębnić?**  
+Dowolny format obsługiwany przez typ zawartości klatki wideo.
 
-4. **Czy istnieje ograniczenie liczby filmów, które mogę wyodrębnić z jednej prezentacji?**
-   - Nie, ale czas przetwarzania może się wydłużyć w przypadku większej liczby filmów.
+**Czy istnieje ograniczenie liczby filmów, które mogę wyodrębnić z jednej prezentacji?**  
+Nie, ale czas przetwarzania może się wydłużyć w przypadku większej liczby filmów.
 
-5. **Jak radzić sobie z błędami podczas zapisywania plików wideo?**
-   - Stosuj bloki try-catch przy operacjach na plikach i upewnij się, że ścieżki są poprawne.
+**Jak radzić sobie z błędami podczas zapisywania plików wideo?**  
+Stosuj bloki try-catch przy operacjach na plikach i upewnij się, że ścieżki są poprawne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

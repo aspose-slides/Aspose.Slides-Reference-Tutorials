@@ -126,20 +126,20 @@ Hãy khám phá thêm các tính năng khác do Aspose.Slides cung cấp để n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` từ dòng lệnh.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` từ dòng lệnh.
 
-2. **Mẫu biểu thức chính quy là gì?**
-   - Mẫu biểu thức chính quy được sử dụng để so khớp các tổ hợp ký tự trong chuỗi, cho phép thao tác văn bản và tìm kiếm.
+**Mẫu biểu thức chính quy là gì?**  
+Mẫu biểu thức chính quy được sử dụng để so khớp các tổ hợp ký tự trong chuỗi, cho phép thao tác văn bản và tìm kiếm.
 
-3. **Tôi có thể làm nổi bật nhiều hình dạng hoặc slide cùng lúc không?**
-   - Có, lặp lại tất cả các hình dạng hoặc trang chiếu và áp dụng tính năng tô sáng khi cần.
+**Tôi có thể làm nổi bật nhiều hình dạng hoặc slide cùng lúc không?**  
+Có, lặp lại tất cả các hình dạng hoặc trang chiếu và áp dụng tính năng tô sáng khi cần.
 
-4. **Tôi phải xử lý lỗi như thế nào khi lưu bài thuyết trình?**
-   - Đảm bảo đường dẫn tệp chính xác và thư mục tồn tại trước khi lưu để tránh các vấn đề về quyền.
+**Tôi phải xử lý lỗi như thế nào khi lưu bài thuyết trình?**  
+Đảm bảo đường dẫn tệp chính xác và thư mục tồn tại trước khi lưu để tránh các vấn đề về quyền.
 
-5. **Nếu mẫu biểu thức chính quy của tôi không làm nổi bật bất cứ điều gì thì sao?**
-   - Kiểm tra lại cú pháp regex của bạn để đảm bảo độ chính xác và đảm bảo nó khớp với các từ trong nội dung văn bản.
+**Nếu mẫu biểu thức chính quy của tôi không làm nổi bật bất cứ điều gì thì sao?**  
+Kiểm tra lại cú pháp regex của bạn để đảm bảo độ chính xác và đảm bảo nó khớp với các từ trong nội dung văn bản.
 
 ## Tài nguyên
 

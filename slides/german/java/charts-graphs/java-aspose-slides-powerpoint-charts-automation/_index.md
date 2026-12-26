@@ -141,16 +141,21 @@ Bei der Arbeit mit großen Präsentationen ist die Leistungsoptimierung von ents
 Sie haben gelernt, wie Sie PowerPoint-Diagramme mit Aspose.Slides für Java erstellen und anpassen. Durch die Beherrschung dieser Techniken können Sie Ihre Fähigkeiten zur Präsentationsautomatisierung deutlich verbessern. Nächste Schritte könnten die Erkundung anderer Diagrammtypen oder die Integration von Aspose.Slides in bestehende Datenpipelines für Echtzeit-Updates sein. Probieren Sie es aus!
 
 ## FAQ-Bereich
-1. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Erhalten Sie eine temporäre Lizenz von [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) und wenden Sie es in Ihrem Code an.
-2. **Kann Aspose.Slides andere Diagrammtypen verarbeiten?**
-   - Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter Linien-, Kreis-, Balkendiagramme usw.
-3. **Welche Probleme treten häufig beim Hinzufügen von Diagrammen auf?**
-   - Stellen Sie sicher, dass Sie vor der Manipulation die richtigen Abhängigkeiten hinzugefügt und Objekte initialisiert haben.
-4. **Wie aktualisiere ich Daten in vorhandenen Diagrammen?**
-   - Greifen Sie auf die Datenreihen des Diagramms zu und ändern Sie Werte direkt mithilfe der Aspose.Slides-APIs.
-5. **Ist es möglich, Aspose.Slides in andere Java-Bibliotheken zu integrieren?**
-   - Ja, es kann nahtlos integriert werden, um die Funktionalität zu erweitern, beispielsweise durch Hinzufügen benutzerdefinierter Datenverarbeitungs- oder Visualisierungsfunktionen.
+
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Erhalten Sie eine temporäre Lizenz von [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) und wenden Sie es in Ihrem Code an.
+
+**Kann Aspose.Slides andere Diagrammtypen verarbeiten?**  
+Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter Linien-, Kreis-, Balkendiagramme usw.
+
+**Welche Probleme treten häufig beim Hinzufügen von Diagrammen auf?**  
+Stellen Sie sicher, dass Sie vor der Manipulation die richtigen Abhängigkeiten hinzugefügt und Objekte initialisiert haben.
+
+**Wie aktualisiere ich Daten in vorhandenen Diagrammen?**  
+Greifen Sie auf die Datenreihen des Diagramms zu und ändern Sie Werte direkt mithilfe der Aspose.Slides-APIs.
+
+**Ist es möglich, Aspose.Slides in andere Java-Bibliotheken zu integrieren?**  
+Ja, es kann nahtlos integriert werden, um die Funktionalität zu erweitern, beispielsweise durch Hinzufügen benutzerdefinierter Datenverarbeitungs- oder Visualisierungsfunktionen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

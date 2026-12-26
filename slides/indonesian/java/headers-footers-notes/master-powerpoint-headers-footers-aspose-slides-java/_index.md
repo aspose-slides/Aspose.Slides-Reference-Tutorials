@@ -168,16 +168,20 @@ Bereksperimenlah dengan teks placeholder yang berbeda dan jelajahi fitur tambaha
 
 ## Bagian FAQ
 
-1. **Bagaimana jika saya perlu mengelola header pada beberapa slide?**
-   - Gunakan loop melalui `presentation.getSlides()` dan menerapkan perubahan pada setiap slide `HeaderFooterManager`.
-2. **Bisakah saya mengubah teks footer secara dinamis berdasarkan konten?**
-   - Ya, Anda dapat mengatur teks yang berbeda dengan mengakses informasi slide tertentu dalam kode Anda.
-3. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Proses slide secara batch dan gunakan pengumpulan sampah Java secara efektif untuk mengelola penggunaan memori.
-4. **Apa saja batasan versi uji coba gratis Aspose.Slides?**
-   - Uji coba gratis memungkinkan akses ke semua fitur tetapi mungkin memiliki batasan pada ukuran atau durasi file.
-5. **Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Tentu saja! Anda dapat menggunakannya bersama framework Java untuk aplikasi web, aplikasi desktop, dll.
+**Bagaimana jika saya perlu mengelola header pada beberapa slide?**  
+Gunakan loop melalui `presentation.getSlides()` dan menerapkan perubahan pada setiap slide `HeaderFooterManager`.
+
+**Bisakah saya mengubah teks footer secara dinamis berdasarkan konten?**  
+Ya, Anda dapat mengatur teks yang berbeda dengan mengakses informasi slide tertentu dalam kode Anda.
+
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Proses slide secara batch dan gunakan pengumpulan sampah Java secara efektif untuk mengelola penggunaan memori.
+
+**Apa saja batasan versi uji coba gratis Aspose.Slides?**  
+Uji coba gratis memungkinkan akses ke semua fitur tetapi mungkin memiliki batasan pada ukuran atau durasi file.
+
+**Bisakah saya mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Tentu saja! Anda dapat menggunakannya bersama framework Java untuk aplikasi web, aplikasi desktop, dll.
 
 ## Sumber daya
 

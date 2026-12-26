@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 透過遵循本指南，您已經學會如何使用 Aspose.Slides for Java 有效地將 Excel 檔案嵌入為 OLE 物件。嘗試不同的配置並探索庫提供的更多功能。下一步包括將這些技術整合到更大的專案中或探索其他 Aspose.Slides 功能。我們鼓勵您在演示中實施這些解決方案！
 
 ## 常見問題部分
-1. **什麼是 OLE 物件框架？**
-   - OLE 物件框架允許在簡報投影片中嵌入外部文件（如 Excel 文件）。
-2. **我可以自訂嵌入物件的大小嗎？**
-   - 是的，在程式碼中新增 OLE 物件框時指定尺寸。
-3. **如何有效率地處理大型簡報？**
-   - 使用高效的記憶體管理方法並及時處理資源。
-4. **哪些文件類型可以作為 OLE 物件嵌入 Aspose.Slides 中？**
-   - 常見的支援格式有Excel、Word、PDF等。
-5. **在哪裡可以找到更多範例和文件？**
-   - 訪問 [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
+
+**什麼是 OLE 物件框架？**  
+OLE 物件框架允許在簡報投影片中嵌入外部文件（如 Excel 文件）。
+
+**我可以自訂嵌入物件的大小嗎？**  
+是的，在程式碼中新增 OLE 物件框時指定尺寸。
+
+**如何有效率地處理大型簡報？**  
+使用高效的記憶體管理方法並及時處理資源。
+
+**哪些文件類型可以作為 OLE 物件嵌入 Aspose.Slides 中？**  
+常見的支援格式有Excel、Word、PDF等。
+
+**在哪裡可以找到更多範例和文件？**  
+訪問 [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
 
 ## 資源
 - **文件**：綜合指南 [Aspose 文檔](https://reference.aspose.com/slides/java/)

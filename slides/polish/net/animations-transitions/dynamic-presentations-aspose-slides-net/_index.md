@@ -143,16 +143,21 @@ W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Asp
 **Wezwanie do działania**:Wdróż te techniki w swoim kolejnym projekcie i przekonaj się o mocy automatyzacji!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Slides dla platformy .NET?**
-   - Zainstaluj aplikację, korzystając z jednej z metod opisanych powyżej, i pobierz bezpłatną licencję próbną, aby zapoznać się z funkcjami.
-2. **Czy mogę stosować to podejście w przypadku dużych prezentacji?**
-   - Tak, ale weź pod uwagę optymalizację wydajności, np. efektywne zarządzanie zasobami i przetwarzanie wsadowe.
-3. **Co zrobić, jeśli ścieżka katalogu jest nieprawidłowa?**
-   - Upewnij się, że `dataDir` zmienna wskazuje na istniejącą lub dostępną lokalizację w systemie.
-4. **W jaki sposób mogę jeszcze bardziej dostosować slajdy za pomocą Aspose.Slides?**
-   - Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać dostęp do bardziej zaawansowanych funkcji i opcji personalizacji.
-5. **Jakie są najczęstsze problemy występujące przy zapisywaniu prezentacji?**
-   - Sprawdź uprawnienia plików, upewnij się, że ścieżki są poprawnie sformatowane i obsługuj wszystkie wyjątki, które mogą wystąpić podczas operacji na plikach.
+
+**Jak rozpocząć korzystanie z Aspose.Slides dla platformy .NET?**  
+Zainstaluj aplikację, korzystając z jednej z metod opisanych powyżej, i pobierz bezpłatną licencję próbną, aby zapoznać się z funkcjami.
+
+**Czy mogę stosować to podejście w przypadku dużych prezentacji?**  
+Tak, ale weź pod uwagę optymalizację wydajności, np. efektywne zarządzanie zasobami i przetwarzanie wsadowe.
+
+**Co zrobić, jeśli ścieżka katalogu jest nieprawidłowa?**  
+Upewnij się, że `dataDir` zmienna wskazuje na istniejącą lub dostępną lokalizację w systemie.
+
+**W jaki sposób mogę jeszcze bardziej dostosować slajdy za pomocą Aspose.Slides?**  
+Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać dostęp do bardziej zaawansowanych funkcji i opcji personalizacji.
+
+**Jakie są najczęstsze problemy występujące przy zapisywaniu prezentacji?**  
+Sprawdź uprawnienia plików, upewnij się, że ścieżki są poprawnie sformatowane i obsługuj wszystkie wyjątki, które mogą wystąpić podczas operacji na plikach.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -127,20 +127,21 @@ Aspose.Slides for .NET에서 TimeUnitType을 사용하여 차트 축 눈금을 �
 다양한 방법으로 실험해보세요 `TimeUnitType` Aspose.Slides의 가치를 알아보고 추가 기능을 탐색하여 프레젠테이션을 더욱 풍부하게 만들어 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides의 TimeUnitType은 무엇인가요?**
-   - 이는 차트 축의 시간 단위(예: 일 또는 월)의 크기를 정의할 수 있는 열거형입니다.
-  
-2. **.NET용 Aspose.Slides를 어떻게 설치하나요?**
-   - 위에 설명한 대로 NuGet, CLI 또는 패키지 관리자 콘솔과 같은 패키지 관리자를 사용하세요.
 
-3. **모든 유형의 차트에 TimeUnitType을 사용할 수 있나요?**
-   - 네, 시간 기반 데이터 표현을 지원하는 다양한 차트 유형에 적용할 수 있습니다.
-  
-4. **축 크기를 설정한 후 프레젠테이션이 제대로 렌더링되지 않으면 어떻게 되나요?**
-   - Aspose.Slides 라이브러리가 최신 상태인지 확인하고 차트 초기화 단계를 확인하세요.
+**Aspose.Slides의 TimeUnitType은 무엇인가요?**  
+이는 차트 축의 시간 단위(예: 일 또는 월)의 크기를 정의할 수 있는 열거형입니다.
 
-5. **Aspose.Slides 사용에 대한 추가 자료는 어디에서 얻을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
+**.NET용 Aspose.Slides를 어떻게 설치하나요?**  
+위에 설명한 대로 NuGet, CLI 또는 패키지 관리자 콘솔과 같은 패키지 관리자를 사용하세요.
+
+**모든 유형의 차트에 TimeUnitType을 사용할 수 있나요?**  
+네, 시간 기반 데이터 표현을 지원하는 다양한 차트 유형에 적용할 수 있습니다.
+
+**축 크기를 설정한 후 프레젠테이션이 제대로 렌더링되지 않으면 어떻게 되나요?**  
+Aspose.Slides 라이브러리가 최신 상태인지 확인하고 차트 초기화 단계를 확인하세요.
+
+**Aspose.Slides 사용에 대한 추가 자료는 어디에서 얻을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides .NET 참조](https://reference.aspose.com/slides/net/)

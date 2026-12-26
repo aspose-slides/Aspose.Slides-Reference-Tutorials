@@ -183,20 +183,20 @@ Vigye ezeket a meglátásokat a következő prezentációs projektjébe, és nö
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni egy alakzat vonalának színét?**
-   - Használat `shape.line_format.fill_format.solid_fill_color.color` a kívánt szín beállításához.
+**Hogyan tudom megváltoztatni egy alakzat vonalának színét?**  
+Használat `shape.line_format.fill_format.solid_fill_color.color` a kívánt szín beállításához.
 
-2. **Alkalmazhatok különböző vonalstílusokat több alakzatra egy dián?**
-   - Igen, az egyes alakzatok vonalformátumát egy cikluson vagy függvényen belül külön-külön testreszabhatja.
+**Alkalmazhatok különböző vonalstílusokat több alakzatra egy dián?**  
+Igen, az egyes alakzatok vonalformátumát egy cikluson vagy függvényen belül külön-külön testreszabhatja.
 
-3. **Mi van, ha a vonalak nem a várt módon jelennek meg?**
-   - A beállítással biztosítsa, hogy az alakzatnak látható körvonala legyen. `fill_format.fill_type` és a színbeállítások ellenőrzése.
+**Mi van, ha a vonalak nem a várt módon jelennek meg?**  
+A beállítással biztosítsa, hogy az alakzatnak látható körvonala legyen. `fill_format.fill_type` és a színbeállítások ellenőrzése.
 
-4. **Van-e korlátja annak, hogy hány alakzatot adhatok hozzá egy diához?**
-   - Bár nincsenek szigorú korlátok, a teljesítmény romolhat a túlzott számú összetett alakzat esetén.
+**Van-e korlátja annak, hogy hány alakzatot adhatok hozzá egy diához?**  
+Bár nincsenek szigorú korlátok, a teljesítmény romolhat a túlzott számú összetett alakzat esetén.
 
-5. **Hogyan biztosíthatom a kompatibilitást a különböző PowerPoint verziók között?**
-   - Az Aspose.Slides számos formátumot támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/python-net/) verzióspecifikus funkciókhoz.
+**Hogyan biztosíthatom a kompatibilitást a különböző PowerPoint verziók között?**  
+Az Aspose.Slides számos formátumot támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/python-net/) verzióspecifikus funkciókhoz.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

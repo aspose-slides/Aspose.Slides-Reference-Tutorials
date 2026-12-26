@@ -134,16 +134,21 @@ Agora você tem o conhecimento necessário para converter entre os formatos Powe
 Pronto para colocar isso em prática? Experimente implementar a solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - É uma biblioteca que permite manipulação e conversão de arquivos do PowerPoint usando Python.
-2. **Posso converter apresentações programaticamente em massa?**
-   - Sim, iterando sobre vários arquivos dentro de um diretório.
-3. **Existe algum custo envolvido no uso do Aspose.Slides?**
-   - O teste gratuito oferece recursos limitados, mas você pode comprar licenças para uso estendido.
-4. **Como lidar com arquivos de apresentação grandes de forma eficiente?**
-   - Certifique-se de que seu sistema tenha recursos adequados e considere dividir as tarefas em partes menores.
-5. **Quais formatos são suportados pelo Aspose.Slides além de PPTX e ODP?**
-   - Ele suporta uma variedade de formatos, incluindo PDF, TIFF e muito mais.
+
+**O que é Aspose.Slides para Python?**  
+É uma biblioteca que permite manipulação e conversão de arquivos do PowerPoint usando Python.
+
+**Posso converter apresentações programaticamente em massa?**  
+Sim, iterando sobre vários arquivos dentro de um diretório.
+
+**Existe algum custo envolvido no uso do Aspose.Slides?**  
+O teste gratuito oferece recursos limitados, mas você pode comprar licenças para uso estendido.
+
+**Como lidar com arquivos de apresentação grandes de forma eficiente?**  
+Certifique-se de que seu sistema tenha recursos adequados e considere dividir as tarefas em partes menores.
+
+**Quais formatos são suportados pelo Aspose.Slides além de PPTX e ODP?**  
+Ele suporta uma variedade de formatos, incluindo PDF, TIFF e muito mais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

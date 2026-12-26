@@ -130,16 +130,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be egy prezentáci
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő prezentációdban, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Mit jelent a „Csak olvasható, ajánlott”?**
-   - Csak olvashatóként jelöli meg a prezentációt, ezzel megakadályozva a szerkesztést, miközben hozzáférést biztosít a megtekintéshez.
-2. **Szerkeszthetek továbbra is egy írásvédett ajánlott prezentációt?**
-   - Igen, de vizuális jelzésként szolgál a nem kívánt módosítások megakadályozására.
-3. **Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Fedezze fel az Aspose dokumentációját az Ön igényeire szabott API-kért és integrációs útmutatókért.
-4. **Mi van, ha függőségi problémákba ütközöm?**
-   - Ellenőrizd a build konfigurációs fájljaidat (Maven/Gradle) a helyes bejegyzésekért.
-5. **Vannak-e teljesítménybeli szempontok a funkció használatakor?**
-   - Igen, az erőforrásokat hatékonyan kell kezelni a prezentációk használat utáni haladéktalan megsemmisítésével.
+
+**Mit jelent a „Csak olvasható, ajánlott”?**  
+Csak olvashatóként jelöli meg a prezentációt, ezzel megakadályozva a szerkesztést, miközben hozzáférést biztosít a megtekintéshez.
+
+**Szerkeszthetek továbbra is egy írásvédett ajánlott prezentációt?**  
+Igen, de vizuális jelzésként szolgál a nem kívánt módosítások megakadályozására.
+
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Fedezze fel az Aspose dokumentációját az Ön igényeire szabott API-kért és integrációs útmutatókért.
+
+**Mi van, ha függőségi problémákba ütközöm?**  
+Ellenőrizd a build konfigurációs fájljaidat (Maven/Gradle) a helyes bejegyzésekért.
+
+**Vannak-e teljesítménybeli szempontok a funkció használatakor?**  
+Igen, az erőforrásokat hatékonyan kell kezelni a prezentációk használat utáni haladéktalan megsemmisítésével.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

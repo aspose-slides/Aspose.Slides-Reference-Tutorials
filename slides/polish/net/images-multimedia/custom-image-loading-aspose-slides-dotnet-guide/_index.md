@@ -161,20 +161,20 @@ Dlaczego nie spróbować wdrożyć tego rozwiązania w swoim kolejnym projekcie?
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   Potężna biblioteka do programowego zarządzania prezentacjami PowerPoint, oferująca szeroką gamę funkcji do automatyzacji i dostosowywania.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka do programowego zarządzania prezentacjami PowerPoint, oferująca szeroką gamę funkcji do automatyzacji i dostosowywania.
 
-2. **Jak zastąpić obrazy podczas ładowania prezentacji?**
-   Użyj `IResourceLoadingCallback` interfejs umożliwiający przechwytywanie i dostosowywanie procesów ładowania obrazów.
+**Jak zastąpić obrazy podczas ładowania prezentacji?**  
+Użyj `IResourceLoadingCallback` interfejs umożliwiający przechwytywanie i dostosowywanie procesów ładowania obrazów.
 
-3. **Czy mogę używać Aspose.Slides do dużych prezentacji?**
-   Tak, ale należy pamiętać o wykorzystaniu pamięci i odpowiednio optymalizować obsługę zasobów.
+**Czy mogę używać Aspose.Slides do dużych prezentacji?**  
+Tak, ale należy pamiętać o wykorzystaniu pamięci i odpowiednio optymalizować obsługę zasobów.
 
-4. **Jakie formaty obrazów obsługuje Aspose.Slides?**
-   Obsługuje wiele formatów obrazów, w tym JPEG, PNG, BMP, GIF i inne.
+**Jakie formaty obrazów obsługuje Aspose.Slides?**  
+Obsługuje wiele formatów obrazów, w tym JPEG, PNG, BMP, GIF i inne.
 
-5. **Jak mogę sobie poradzić z brakiem zasobów?**
-   Wdrażaj niestandardowe wywołania zwrotne, aby zapewnić opcje zapasowe lub całkowicie pominąć ładowanie problematycznych zasobów.
+**Jak mogę sobie poradzić z brakiem zasobów?**  
+Wdrażaj niestandardowe wywołania zwrotne, aby zapewnić opcje zapasowe lub całkowicie pominąć ładowanie problematycznych zasobów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

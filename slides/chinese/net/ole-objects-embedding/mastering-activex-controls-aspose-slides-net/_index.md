@@ -192,5 +192,5 @@ presentation.Save(outputDirectory + "/withActiveX.cleared_out.pptm", Aspose.Slid
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   Aspose.Slides for .NET 是一个库，使开发人员能够以编程方式创建、编辑和操作 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for .NET？**  
+Aspose.Slides for .NET 是一个库，使开发人员能够以编程方式创建、编辑和操作 PowerPoint 演示文稿。

@@ -150,16 +150,21 @@ Mit Aspose.Slides für .NET können Sie PowerPoint-Folien mühelos in PDFs mit N
 Bereit für den nächsten Schritt? Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in unsere Dokumentation eintauchen und mit anderen Funktionen experimentieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke .NET-Bibliothek zum Verwalten von PowerPoint-Präsentationen.
-2. **Wie handhabe ich die Lizenzierung bei umfangreicher Nutzung?**
-   - Erwägen Sie den Kauf einer Lizenz oder den Erwerb einer temporären Lizenz für den vollständigen Funktionszugriff.
-3. **Kann ich mehrere Folien gleichzeitig konvertieren?**
-   - Ja, ändern Sie die Schleife, um zusätzliche Folien aus Ihrer Präsentation einzuschließen.
-4. **Was ist, wenn in meiner PDF-Ausgabe Notizen fehlen?**
-   - Sicherstellen `NotesPositions.BottomFull` ist eingestellt in `PdfOptions`.
-5. **Wie integriere ich Aspose.Slides in andere Anwendungen?**
-   - Verwenden Sie die von Aspose bereitgestellten APIs und SDKs für eine nahtlose Integration.
+
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke .NET-Bibliothek zum Verwalten von PowerPoint-Präsentationen.
+
+**Wie handhabe ich die Lizenzierung bei umfangreicher Nutzung?**  
+Erwägen Sie den Kauf einer Lizenz oder den Erwerb einer temporären Lizenz für den vollständigen Funktionszugriff.
+
+**Kann ich mehrere Folien gleichzeitig konvertieren?**  
+Ja, ändern Sie die Schleife, um zusätzliche Folien aus Ihrer Präsentation einzuschließen.
+
+**Was ist, wenn in meiner PDF-Ausgabe Notizen fehlen?**  
+Sicherstellen `NotesPositions.BottomFull` ist eingestellt in `PdfOptions`.
+
+**Wie integriere ich Aspose.Slides in andere Anwendungen?**  
+Verwenden Sie die von Aspose bereitgestellten APIs und SDKs für eine nahtlose Integration.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

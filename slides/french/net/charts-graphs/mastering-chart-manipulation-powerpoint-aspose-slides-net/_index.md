@@ -138,16 +138,21 @@ Vous devriez maintenant être à l'aise avec l'extraction d'images de graphiques
 Explorez d'autres fonctionnalités, comme les transitions de diapositives ou les animations, pour améliorer vos présentations. Envisagez d'intégrer ces fonctionnalités dans une application plus complète pour automatiser la génération de rapports.
 
 ## Section FAQ
-1. **Puis-je extraire des images de graphiques sur n’importe quelle diapositive ?**
-   - Oui, à condition que le graphique soit accessible dans le code à l’aide des indices appropriés.
-2. **Comment choisir entre différents types de graphiques ?**
-   - Sélectionnez en fonction des besoins de représentation des données : graphiques à barres pour les comparaisons, graphiques à secteurs pour les proportions.
-3. **Existe-t-il une limite au nombre de graphiques pouvant être ajoutés ?**
-   - En pratique, cela est limité par la taille du fichier de votre présentation et par des considérations de performances.
-4. **Comment résoudre les problèmes courants liés à l’extraction de graphiques ?**
-   - Assurez-vous que le graphique n’est pas verrouillé ou protégé dans les paramètres PowerPoint avant de tenter l’extraction.
-5. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Il gère bien la plupart des scénarios, mais pour les fichiers très volumineux, pensez à optimiser en traitant les diapositives individuellement.
+
+**Puis-je extraire des images de graphiques sur n’importe quelle diapositive ?**  
+Oui, à condition que le graphique soit accessible dans le code à l’aide des indices appropriés.
+
+**Comment choisir entre différents types de graphiques ?**  
+Sélectionnez en fonction des besoins de représentation des données : graphiques à barres pour les comparaisons, graphiques à secteurs pour les proportions.
+
+**Existe-t-il une limite au nombre de graphiques pouvant être ajoutés ?**  
+En pratique, cela est limité par la taille du fichier de votre présentation et par des considérations de performances.
+
+**Comment résoudre les problèmes courants liés à l’extraction de graphiques ?**  
+Assurez-vous que le graphique n’est pas verrouillé ou protégé dans les paramètres PowerPoint avant de tenter l’extraction.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Il gère bien la plupart des scénarios, mais pour les fichiers très volumineux, pensez à optimiser en traitant les diapositives individuellement.
 
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

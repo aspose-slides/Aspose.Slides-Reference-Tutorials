@@ -149,20 +149,20 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a következ�
 
 ## GYIK szekció
 
-1. **Mi az alapértelmezett tömörítési típus a TIFF konverzióhoz?**
-   - Az alapértelmezett beállítás az LZW (Lempel-Ziv-Welch), amely egyensúlyban tartja a minőséget és a fájlméretet.
+**Mi az alapértelmezett tömörítési típus a TIFF konverzióhoz?**  
+Az alapértelmezett beállítás az LZW (Lempel-Ziv-Welch), amely egyensúlyban tartja a minőséget és a fájlméretet.
 
-2. **Beállíthatom a DPI-beállításokat függetlenül?**
-   - Igen, `DpiX` és `DpiY` Lehetővé teszi a vízszintes és függőleges DPI külön beállítását.
+**Beállíthatom a DPI-beállításokat függetlenül?**  
+Igen, `DpiX` és `DpiY` Lehetővé teszi a vízszintes és függőleges DPI külön beállítását.
 
-3. **Hogyan illeszthetek be diajegyzeteket a TIFF kimenetbe?**
-   - Használat `NotesCommentsLayoutingOptions` a jegyzetek minden diák aljára helyezéséhez.
+**Hogyan illeszthetek be diajegyzeteket a TIFF kimenetbe?**  
+Használat `NotesCommentsLayoutingOptions` a jegyzetek minden diák aljára helyezéséhez.
 
-4. **Mi van, ha a kimeneti TIFF fájljaim túl nagyok?**
-   - Fontolja meg a felbontás (DPI) csökkentését vagy a tömörítési beállítások módosítását.
+**Mi van, ha a kimeneti TIFF fájljaim túl nagyok?**  
+Fontolja meg a felbontás (DPI) csökkentését vagy a tömörítési beállítások módosítását.
 
-5. **Ingyenesen használható az Aspose.Slides for .NET?**
-   - Próbaidőszakra ideiglenes licenc áll rendelkezésre; hosszabb használathoz teljes licencet kell vásárolni.
+**Ingyenesen használható az Aspose.Slides for .NET?**  
+Próbaidőszakra ideiglenes licenc áll rendelkezésre; hosszabb használathoz teljes licencet kell vásárolni.
 
 ## Erőforrás
 

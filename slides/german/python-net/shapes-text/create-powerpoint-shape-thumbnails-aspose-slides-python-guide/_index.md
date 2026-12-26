@@ -107,16 +107,21 @@ Sie haben gelernt, wie Sie mit Aspose.Slides Python Formvorschaubilder in PowerP
 Bereit zum Start? Probieren Sie es aus und sehen Sie, wie Sie Ihre PowerPoint-Präsentationen noch heute verbessern können!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Dateien.
-2. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, um die Funktionen zu erkunden.
-3. **Wie gehe ich mit mehreren Folien in meiner Präsentation um?**
-   - Iterieren Sie durch `presentation.slides` und wenden Sie die Logik zur Miniaturbildgenerierung entsprechend an.
-4. **Welche Formate werden zum Speichern von Miniaturansichten unterstützt?**
-   - Aspose.Slides unterstützt verschiedene Bildformate wie PNG, JPEG usw.
-5. **Kann ich den Maßstab der Miniaturansichten anpassen?**
-   - Ja, passen Sie die Breiten- und Höhenparameter in `get_image(...)` , um die Größe der Miniaturansichten zu ändern.
+
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Dateien.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, um die Funktionen zu erkunden.
+
+**Wie gehe ich mit mehreren Folien in meiner Präsentation um?**  
+Iterieren Sie durch `presentation.slides` und wenden Sie die Logik zur Miniaturbildgenerierung entsprechend an.
+
+**Welche Formate werden zum Speichern von Miniaturansichten unterstützt?**  
+Aspose.Slides unterstützt verschiedene Bildformate wie PNG, JPEG usw.
+
+**Kann ich den Maßstab der Miniaturansichten anpassen?**  
+Ja, passen Sie die Breiten- und Höhenparameter in `get_image(...)` , um die Größe der Miniaturansichten zu ändern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -160,16 +160,20 @@ Ready to implement this solution in your projects? Try it out today!
 
 ## FAQ Section
 
-1. **Can I use any image format for slide backgrounds?**
-   - Yes, but ensure compatibility with PowerPoint's supported formats.
-2. **How do I apply a background to multiple slides?**
-   - Loop through the desired slides and set the background individually.
-3. **What are common errors when setting an image as a background?**
-   - Common issues include incorrect file paths or unsupported image formats.
-4. **Can I use Aspose.Slides for batch processing?**
-   - Absolutely! It supports batch operations to streamline workflows.
-5. **Is there a way to preview changes before saving the presentation?**
-   - While direct previews aren't available, testing with sample files can help visualize outcomes.
+**Can I use any image format for slide backgrounds?**  
+Yes, but ensure compatibility with PowerPoint's supported formats.
+
+**How do I apply a background to multiple slides?**  
+Loop through the desired slides and set the background individually.
+
+**What are common errors when setting an image as a background?**  
+Common issues include incorrect file paths or unsupported image formats.
+
+**Can I use Aspose.Slides for batch processing?**  
+Absolutely! It supports batch operations to streamline workflows.
+
+**Is there a way to preview changes before saving the presentation?**  
+While direct previews aren't available, testing with sample files can help visualize outcomes.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

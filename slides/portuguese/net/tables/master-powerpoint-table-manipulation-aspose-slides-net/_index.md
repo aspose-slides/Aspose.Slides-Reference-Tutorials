@@ -117,16 +117,22 @@ Ao longo deste tutorial, abordamos como acessar e modificar tabelas em apresenta
 Pronto para começar a implementar? Experimente a solução e veja como ela pode transformar seu fluxo de trabalho do PowerPoint!
 ## Seção de perguntas frequentes (H2)
 Aqui estão algumas perguntas comuns que você pode ter:
-1. **Como lidar com tabelas com células mescladas usando o Aspose.Slides para .NET?**
-   - As células mescladas podem ser acessadas de forma semelhante; certifique-se de identificar os índices corretos.
-2. **Posso formatar células de tabela programaticamente?**
-   - Sim, o Aspose.Slides permite formatação de células, incluindo tamanho da fonte, cor e bordas.
-3. **É possível adicionar novas tabelas a um slide com o Aspose.Slides para .NET?**
-   - Com certeza! Você pode criar e inserir novas tabelas conforme necessário.
-4. **Quais são as limitações do uso do Aspose.Slides para .NET na modificação de arquivos do PowerPoint?**
-   - Embora seja poderoso, certifique-se de respeitar os limites de tamanho de arquivo e as restrições de complexidade para manter o desempenho.
-5. **Como atualizo apenas slides específicos com alterações de tabela?**
-   - Use a indexação de slides para direcionar atualizações para slides específicos em sua apresentação.
+
+**Como lidar com tabelas com células mescladas usando o Aspose.Slides para .NET?**  
+As células mescladas podem ser acessadas de forma semelhante; certifique-se de identificar os índices corretos.
+
+**Posso formatar células de tabela programaticamente?**  
+Sim, o Aspose.Slides permite formatação de células, incluindo tamanho da fonte, cor e bordas.
+
+**É possível adicionar novas tabelas a um slide com o Aspose.Slides para .NET?**  
+Com certeza! Você pode criar e inserir novas tabelas conforme necessário.
+
+**Quais são as limitações do uso do Aspose.Slides para .NET na modificação de arquivos do PowerPoint?**  
+Embora seja poderoso, certifique-se de respeitar os limites de tamanho de arquivo e as restrições de complexidade para manter o desempenho.
+
+**Como atualizo apenas slides específicos com alterações de tabela?**  
+Use a indexação de slides para direcionar atualizações para slides específicos em sua apresentação.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Baixe Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)

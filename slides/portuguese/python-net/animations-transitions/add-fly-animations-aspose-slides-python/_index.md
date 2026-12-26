@@ -171,13 +171,17 @@ Pronto para começar a animar? Experimente implementar essas técnicas no seu pr
 
 ## Seção de perguntas frequentes
 
-1. **Posso aplicar várias animações a um único parágrafo?**
-   - Sim, você pode adicionar vários efeitos sequencialmente em um único elemento de texto para melhorar o fluxo de animação.
-2. **Como lidar com apresentações com estruturas de slides complexas?**
-   - Use a API robusta do Aspose.Slides para navegar programaticamente por formas e slides aninhados.
-3. **É possível visualizar animações antes de salvar?**
-   - Embora as visualizações diretas não estejam disponíveis, salve versões intermediárias para testar no PowerPoint.
-4. **E se minha apresentação for grande demais para a memória?**
-   - Otimize processando seções menores individualmente ou ajuste o conteúdo dos slides conforme necessário.
-5. **Como posso automatizar tarefas repetitivas com o Aspose.Slides?**
-   - Use scripts Python para automatizar tarefas comuns e otimizar seu fluxo de trabalho.
+**Posso aplicar várias animações a um único parágrafo?**  
+Sim, você pode adicionar vários efeitos sequencialmente em um único elemento de texto para melhorar o fluxo de animação.
+
+**Como lidar com apresentações com estruturas de slides complexas?**  
+Use a API robusta do Aspose.Slides para navegar programaticamente por formas e slides aninhados.
+
+**É possível visualizar animações antes de salvar?**  
+Embora as visualizações diretas não estejam disponíveis, salve versões intermediárias para testar no PowerPoint.
+
+**E se minha apresentação for grande demais para a memória?**  
+Otimize processando seções menores individualmente ou ajuste o conteúdo dos slides conforme necessário.
+
+**Como posso automatizar tarefas repetitivas com o Aspose.Slides?**  
+Use scripts Python para automatizar tarefas comuns e otimizar seu fluxo de trabalho.

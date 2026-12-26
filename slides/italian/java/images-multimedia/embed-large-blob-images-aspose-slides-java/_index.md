@@ -136,16 +136,20 @@ In questo tutorial, hai imparato come aggiungere un'immagine blob di grandi dime
 
 ## Sezione FAQ
 
-1. **Cos'è un'immagine blob?**
-   - Il termine "blob" si riferisce a un oggetto binario di grandi dimensioni, spesso utilizzato per memorizzare file di grandi dimensioni come le immagini.
-2. **Posso aggiungere più immagini contemporaneamente?**
-   - Sì, ripeti il processo di aggiunta su più percorsi di file per ogni immagine.
-3. **Come gestisco le eccezioni quando aggiungo immagini?**
-   - Utilizzare blocchi try-catch per gestire le eccezioni durante le operazioni sui file.
-4. **Esiste un modo per ottimizzare ulteriormente l'utilizzo della memoria?**
-   - Oltre l'utilizzo `KeepLocked`, valuta la possibilità di comprimere le immagini prima di incorporarle.
-5. **Cosa devo fare se l'immagine non viene visualizzata correttamente nella presentazione?**
-   - Verificare il percorso e assicurarsi che l'immagine sia accessibile; controllare eventuali errori durante la lettura del file.
+**Cos'è un'immagine blob?**  
+Il termine "blob" si riferisce a un oggetto binario di grandi dimensioni, spesso utilizzato per memorizzare file di grandi dimensioni come le immagini.
+
+**Posso aggiungere più immagini contemporaneamente?**  
+Sì, ripeti il processo di aggiunta su più percorsi di file per ogni immagine.
+
+**Come gestisco le eccezioni quando aggiungo immagini?**  
+Utilizzare blocchi try-catch per gestire le eccezioni durante le operazioni sui file.
+
+**Esiste un modo per ottimizzare ulteriormente l'utilizzo della memoria?**  
+Oltre l'utilizzo `KeepLocked`, valuta la possibilità di comprimere le immagini prima di incorporarle.
+
+**Cosa devo fare se l'immagine non viene visualizzata correttamente nella presentazione?**  
+Verificare il percorso e assicurarsi che l'immagine sia accessibile; controllare eventuali errori durante la lettura del file.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

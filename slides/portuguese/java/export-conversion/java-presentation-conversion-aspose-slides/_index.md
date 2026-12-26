@@ -99,16 +99,22 @@ Essa estrutura garante que os recursos sejam liberados automaticamente, mesmo qu
 ## Conclusão
 Agora você domina os fundamentos da conversão de apresentações usando o Aspose.Slides para Java, garantindo um gerenciamento eficiente de recursos. Para aprimorar ainda mais suas habilidades, considere explorar os recursos adicionais oferecidos pelo Aspose.Slides ou integrá-lo a outros sistemas que você utiliza. Pronto para implementar esta solução em seus próprios projetos? Experimente e veja como ela agiliza suas tarefas de conversão de apresentações!
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.Slides para Java?**
-   - Você precisa do JDK 16 ou posterior e um IDE compatível, como IntelliJ IDEA ou Eclipse.
-2. **Como posso começar a usar uma avaliação gratuita do Aspose.Slides?**
-   - Visita [Página de teste gratuito do Aspose](https://releases.aspose.com/slides/java/) para baixar a biblioteca e começar a experimentar.
-3. **Posso converter apresentações para outros formatos além do XPS?**
-   - Sim, o Aspose.Slides suporta vários formatos de saída, incluindo PDF, PNG e mais.
-4. **que devo fazer se a conversão da minha apresentação falhar?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e verifique se há exceções no bloco try que possam fornecer pistas.
-5. **Existe um limite para quantas apresentações posso converter de uma só vez?**
-   - Embora o Aspose.Slides em si não imponha limites, os recursos do sistema podem afetar a eficiência do processamento em lote.
+
+**Quais são os requisitos de sistema para usar o Aspose.Slides para Java?**  
+Você precisa do JDK 16 ou posterior e um IDE compatível, como IntelliJ IDEA ou Eclipse.
+
+**Como posso começar a usar uma avaliação gratuita do Aspose.Slides?**  
+Visita [Página de teste gratuito do Aspose](https://releases.aspose.com/slides/java/) para baixar a biblioteca e começar a experimentar.
+
+**Posso converter apresentações para outros formatos além do XPS?**  
+Sim, o Aspose.Slides suporta vários formatos de saída, incluindo PDF, PNG e mais.
+
+**que devo fazer se a conversão da minha apresentação falhar?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e verifique se há exceções no bloco try que possam fornecer pistas.
+
+**Existe um limite para quantas apresentações posso converter de uma só vez?**  
+Embora o Aspose.Slides em si não imponha limites, os recursos do sistema podem afetar a eficiência do processamento em lote.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)
 - [Download](https://releases.aspose.com/slides/java/)

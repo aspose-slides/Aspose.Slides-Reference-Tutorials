@@ -172,16 +172,20 @@ Siap untuk mencobanya? Baca dokumentasinya di [Dokumentasi Aspose](https://refer
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi presentasi dalam Java.
-2. **Bagaimana cara menangani kesalahan saat membuat direktori?**
-   - Periksa nilai pengembalian `mkdirs()` dan menerapkan logika penanganan kesalahan sebagaimana diperlukan.
-3. **Bisakah saya menambahkan bentuk lain selain persegi panjang?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bentuk seperti lingkaran, garis, dan banyak lagi.
-4. **Apakah diperlukan lisensi untuk menggunakan Aspose.Slides untuk Java?**
-   - Meskipun Anda dapat memulai dengan uji coba gratis, lisensi diperlukan untuk penggunaan produksi tanpa batasan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan menjelajahi forum dukungan mereka untuk bantuan tambahan.
+**Apa itu Aspose.Slides untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi presentasi dalam Java.
+
+**Bagaimana cara menangani kesalahan saat membuat direktori?**  
+Periksa nilai pengembalian `mkdirs()` dan menerapkan logika penanganan kesalahan sebagaimana diperlukan.
+
+**Bisakah saya menambahkan bentuk lain selain persegi panjang?**  
+Ya, Aspose.Slides mendukung berbagai jenis bentuk seperti lingkaran, garis, dan banyak lagi.
+
+**Apakah diperlukan lisensi untuk menggunakan Aspose.Slides untuk Java?**  
+Meskipun Anda dapat memulai dengan uji coba gratis, lisensi diperlukan untuk penggunaan produksi tanpa batasan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan menjelajahi forum dukungan mereka untuk bantuan tambahan.
 
 ## Sumber daya
 

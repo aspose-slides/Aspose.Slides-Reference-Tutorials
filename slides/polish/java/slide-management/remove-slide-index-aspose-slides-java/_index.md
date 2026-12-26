@@ -114,16 +114,21 @@ Teraz wiesz, jak usunąć slajd według jego indeksu w prezentacji PowerPoint pr
 Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie i zobacz, jak usprawni ono Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Użyj Maven, Gradle lub pobierz bezpośrednio z [miejsce wydania](https://releases.aspose.com/slides/java/).
-2. **Czym jest tymczasowa licencja na Aspose.Slides?**
-   - Tymczasowa licencja umożliwia dłuższą ocenę oprogramowania poza okresem bezpłatnego okresu próbnego.
-3. **Czy mogę usunąć kilka slajdów jednocześnie?**
-   - Tak, przejdź przez indeksy i użyj `removeAt()` dla każdego slajdu, który chcesz usunąć.
-4. **Co się stanie, jeśli spróbuję usunąć nieistniejący indeks slajdu?**
-   - Zostanie zgłoszony wyjątek. Przed usunięciem upewnij się, że indeks jest prawidłowy.
-5. **W jaki sposób Aspose.Slides może ulepszyć moje aplikacje Java?**
-   - Oferuje rozbudowane funkcje do zarządzania prezentacjami, umożliwiając bezproblemową integrację z procesami biznesowymi.
+
+**Jak zainstalować Aspose.Slides dla Java?**  
+Użyj Maven, Gradle lub pobierz bezpośrednio z [miejsce wydania](https://releases.aspose.com/slides/java/).
+
+**Czym jest tymczasowa licencja na Aspose.Slides?**  
+Tymczasowa licencja umożliwia dłuższą ocenę oprogramowania poza okresem bezpłatnego okresu próbnego.
+
+**Czy mogę usunąć kilka slajdów jednocześnie?**  
+Tak, przejdź przez indeksy i użyj `removeAt()` dla każdego slajdu, który chcesz usunąć.
+
+**Co się stanie, jeśli spróbuję usunąć nieistniejący indeks slajdu?**  
+Zostanie zgłoszony wyjątek. Przed usunięciem upewnij się, że indeks jest prawidłowy.
+
+**W jaki sposób Aspose.Slides może ulepszyć moje aplikacje Java?**  
+Oferuje rozbudowane funkcje do zarządzania prezentacjami, umożliwiając bezproblemową integrację z procesami biznesowymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

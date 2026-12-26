@@ -131,16 +131,20 @@ Az Aspose.Slides Pythonhoz készült változatának tintakezelésének elsaját�
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a tintaobjektumok mindig rejtve legyenek az exportálásokban?**
-   - Készlet `pdf_options.ink_options.hide_ink` hogy `True`.
-2. **Használhatok ROP műveleteket tinta objektumok megjelenítése nélkül?**
-   - Nem, a ROP műveletek csak tintaobjektumok megjelenítésekor alkalmazhatók.
-3. **Mi van, ha a PDF exportálása lassú vagy túl sok memóriát használ?**
-   - Optimalizáld a kódodat a nagy fájlok szegmensekben történő kezelésével és az exportálási beállítások finomhangolásával.
-4. **Vannak licencköltségek az Aspose.Slides funkcióinak használatáért?**
-   - Igen, a próbaidőszak lejárta után licencet kell vásárolnia a teljes funkcióhozzáféréshez.
-5. **Hol találok további forrásokat az Aspose.Slides Python integrációjáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és támogató fórumok.
+**Hogyan biztosíthatom, hogy a tintaobjektumok mindig rejtve legyenek az exportálásokban?**  
+Készlet `pdf_options.ink_options.hide_ink` hogy `True`.
+
+**Használhatok ROP műveleteket tinta objektumok megjelenítése nélkül?**  
+Nem, a ROP műveletek csak tintaobjektumok megjelenítésekor alkalmazhatók.
+
+**Mi van, ha a PDF exportálása lassú vagy túl sok memóriát használ?**  
+Optimalizáld a kódodat a nagy fájlok szegmensekben történő kezelésével és az exportálási beállítások finomhangolásával.
+
+**Vannak licencköltségek az Aspose.Slides funkcióinak használatáért?**  
+Igen, a próbaidőszak lejárta után licencet kell vásárolnia a teljes funkcióhozzáféréshez.
+
+**Hol találok további forrásokat az Aspose.Slides Python integrációjáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és támogató fórumok.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/)

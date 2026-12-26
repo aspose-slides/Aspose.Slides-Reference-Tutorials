@@ -159,16 +159,20 @@ Gotowy, aby spróbować? Wdróż te techniki w swoim kolejnym projekcie prezenta
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć korzystanie z Aspose.Slides?**
-   - Zainstaluj bibliotekę za pomocą pip i przejrzyj [dokumentacja](https://reference.aspose.com/slides/python-net/).
-2. **Czy mogę używać różnych formatów obrazów do wypunktowania?**
-   - Tak, pod warunkiem, że są obsługiwane przez program PowerPoint.
-3. **Co zrobić, jeśli moje obrazy nie wyświetlają się prawidłowo?**
-   - Sprawdź ścieżki plików i upewnij się, że obrazy są ładowane prawidłowo.
-4. **Czy liczba slajdów, które mogę modyfikować, jest ograniczona?**
-   - Nie ma ograniczeń, ale należy wziąć pod uwagę wpływ na wydajność bardzo dużych prezentacji.
-5. **Jak rozwiązywać problemy z Aspose.Slides?**
-   - Odnieś się do [forum wsparcia](https://forum.aspose.com/c/slides/11) lub sprawdź dokumentację w celu poznania typowych rozwiązań.
+**Jak rozpocząć korzystanie z Aspose.Slides?**  
+Zainstaluj bibliotekę za pomocą pip i przejrzyj [dokumentacja](https://reference.aspose.com/slides/python-net/).
+
+**Czy mogę używać różnych formatów obrazów do wypunktowania?**  
+Tak, pod warunkiem, że są obsługiwane przez program PowerPoint.
+
+**Co zrobić, jeśli moje obrazy nie wyświetlają się prawidłowo?**  
+Sprawdź ścieżki plików i upewnij się, że obrazy są ładowane prawidłowo.
+
+**Czy liczba slajdów, które mogę modyfikować, jest ograniczona?**  
+Nie ma ograniczeń, ale należy wziąć pod uwagę wpływ na wydajność bardzo dużych prezentacji.
+
+**Jak rozwiązywać problemy z Aspose.Slides?**  
+Odnieś się do [forum wsparcia](https://forum.aspose.com/c/slides/11) lub sprawdź dokumentację w celu poznania typowych rozwiązań.
 
 ## Zasoby
 

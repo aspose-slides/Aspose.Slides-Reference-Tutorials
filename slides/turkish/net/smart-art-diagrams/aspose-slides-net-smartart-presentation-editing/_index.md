@@ -148,16 +148,21 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarında SmartArt'ı nasıl d�
 **Sonraki Adımlar:** Aspose.Slides for .NET'in diğer özelliklerini keşfetmek için kapsamlı belgelerine göz atın [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 
 ## SSS Bölümü
-1. **Lisans olmadan sunumlarda SmartArt'ı düzenleyebilir miyim?**
-   - Ücretsiz deneme lisansı kullanarak kütüphaneyi kısıtlamalarla kullanabilirsiniz.
-2. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Sunumunuzun daha küçük bölümleri üzerinde çalışarak ve ihtiyaç duyulmadığında nesneleri elden çıkararak optimizasyon sağlayın.
-3. **Aspose.Slides tüm PowerPoint formatlarıyla uyumlu mudur?**
-   - Evet, PPTX, PPTM gibi en popüler formatların çoğunu destekler.
-4. **SmartArt dışında başka şekilleri de değiştirebilir miyim?**
-   - Kesinlikle! Aspose.Slides çeşitli şekil tiplerinin düzenlenmesine olanak tanır.
-5. **Düğüm kaldırma sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - Kaldırmaya çalışmadan önce, alt düğümlerin varlığını ve sayısını kontrol ettiğinizden emin olun.
+
+**Lisans olmadan sunumlarda SmartArt'ı düzenleyebilir miyim?**  
+Ücretsiz deneme lisansı kullanarak kütüphaneyi kısıtlamalarla kullanabilirsiniz.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Sunumunuzun daha küçük bölümleri üzerinde çalışarak ve ihtiyaç duyulmadığında nesneleri elden çıkararak optimizasyon sağlayın.
+
+**Aspose.Slides tüm PowerPoint formatlarıyla uyumlu mudur?**  
+Evet, PPTX, PPTM gibi en popüler formatların çoğunu destekler.
+
+**SmartArt dışında başka şekilleri de değiştirebilir miyim?**  
+Kesinlikle! Aspose.Slides çeşitli şekil tiplerinin düzenlenmesine olanak tanır.
+
+**Düğüm kaldırma sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Kaldırmaya çalışmadan önce, alt düğümlerin varlığını ve sayısını kontrol ettiğinizden emin olun.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

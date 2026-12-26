@@ -152,16 +152,21 @@ Mostanra már magabiztosan kell tudnod mintázatkitöltéseket megvalósítani a
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet más funkciókkal, például animációkkal vagy átmenetekkel kísérletezni.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides használatának fő előnye?**
-   - Átfogó API-t biztosít PowerPoint fájlok programozott létrehozásához és kezeléséhez.
-2. **Alkalmazhatok mintákat téglalapokon kívül más alakzatokra is?**
-   - Igen, a mintázatkitöltések az Aspose.Slides által támogatott bármely alakzattípusra alkalmazhatók.
-3. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Ellenőrizd a fájlelérési utak helyességét, és győződj meg arról, hogy rendelkezel a szükséges írási jogosultságokkal.
-4. **Hogyan tudom dinamikusan megváltoztatni a minta stílusát?**
-   - Használjon olyan tulajdonságokat, mint `PatternFormat.PatternStyle` különböző stílusok programozott beállításához.
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és kódmintákért.
+
+**Mi az Aspose.Slides használatának fő előnye?**  
+Átfogó API-t biztosít PowerPoint fájlok programozott létrehozásához és kezeléséhez.
+
+**Alkalmazhatok mintákat téglalapokon kívül más alakzatokra is?**  
+Igen, a mintázatkitöltések az Aspose.Slides által támogatott bármely alakzattípusra alkalmazhatók.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Ellenőrizd a fájlelérési utak helyességét, és győződj meg arról, hogy rendelkezel a szükséges írási jogosultságokkal.
+
+**Hogyan tudom dinamikusan megváltoztatni a minta stílusát?**  
+Használjon olyan tulajdonságokat, mint `PatternFormat.PatternStyle` különböző stílusok programozott beállításához.
+
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

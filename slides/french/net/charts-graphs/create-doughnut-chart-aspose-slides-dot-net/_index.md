@@ -141,20 +141,20 @@ Prêt à l'essayer ? Consultez la section Ressources ci-dessous et commencez à
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour .NET ?**  
-   Il s'agit d'une bibliothèque permettant de créer, de modifier et de convertir des présentations PowerPoint par programmation.
+**À quoi sert Aspose.Slides pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de créer, de modifier et de convertir des présentations PowerPoint par programmation.
 
-2. **Comment puis-je changer la couleur des segments de beignet ?**  
-   Utiliser `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` pour ajuster les propriétés de remplissage.
+**Comment puis-je changer la couleur des segments de beignet ?**  
+Utiliser `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` pour ajuster les propriétés de remplissage.
 
-3. **Puis-je créer plusieurs graphiques dans une seule présentation ?**  
-   Oui, ajoutez autant de graphiques que nécessaire en répétant les étapes de création de graphiques sur différentes diapositives ou positions.
+**Puis-je créer plusieurs graphiques dans une seule présentation ?**  
+Oui, ajoutez autant de graphiques que nécessaire en répétant les étapes de création de graphiques sur différentes diapositives ou positions.
 
-4. **Comment puis-je obtenir une licence Aspose.Slides pour .NET pour une utilisation commerciale ?**  
-   Achetez une licence via le site officiel d'Aspose pour l'utiliser à des fins commerciales.
+**Comment puis-je obtenir une licence Aspose.Slides pour .NET pour une utilisation commerciale ?**  
+Achetez une licence via le site officiel d'Aspose pour l'utiliser à des fins commerciales.
 
-5. **Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**  
-   Vérifiez les autorisations du chemin d’accès au fichier et assurez-vous que les références de votre projet sont à jour.
+**Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**  
+Vérifiez les autorisations du chemin d’accès au fichier et assurez-vous que les références de votre projet sont à jour.
 
 ## Ressources
 

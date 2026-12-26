@@ -157,11 +157,15 @@ def create_and_save_presentation():
 下一步可以探索 Aspose.Slides 的更多高级功能，或将这些功能集成到更大型的应用程序中。尝试在您的项目中实施此解决方案，看看它如何增强文档管理！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 用于创建、修改和转换演示文稿的综合库。
-2. **如何处理 PDF 转换中不受支持的字体？**
-   - 使用以下方式启用不支持的字体样式的栅格化 `PdfOptions`。
-3. **我可以将 PowerPoint 演示文稿保存为 PDF 以外的格式吗？**
-   - 是的，Aspose.Slides 支持各种导出格式，如 PPTX、XLSX 等。
-4. **如果我的演示文稿包含图像或多媒体文件怎么办？**
-   - Aspose.Slides 在转换过程中有效地处理演示文稿中嵌入的媒体。
+
+**什么是 Aspose.Slides for Python？**  
+用于创建、修改和转换演示文稿的综合库。
+
+**如何处理 PDF 转换中不受支持的字体？**  
+使用以下方式启用不支持的字体样式的栅格化 `PdfOptions`。
+
+**我可以将 PowerPoint 演示文稿保存为 PDF 以外的格式吗？**  
+是的，Aspose.Slides 支持各种导出格式，如 PPTX、XLSX 等。
+
+**如果我的演示文稿包含图像或多媒体文件怎么办？**  
+Aspose.Slides 在转换过程中有效地处理演示文稿中嵌入的媒体。

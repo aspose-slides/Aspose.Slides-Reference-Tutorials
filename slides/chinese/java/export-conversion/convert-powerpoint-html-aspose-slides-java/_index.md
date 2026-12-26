@@ -162,16 +162,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/ConvertWholePresentationToHTML_out.html
 准备好提升演示文稿的可访问性了吗？立即行动，开始转换！
 
 ## 常见问题解答部分
-1. **我如何进一步自定义 HTML 输出格式？**
-   - 探索其他方法 `HtmlOptions` 用于高级定制，例如设置幻灯片尺寸或嵌入资源。
-2. **Aspose.Slides 可以处理具有复杂动画的演示文稿吗？**
-   - 是的，虽然某些交互元素可能无法完美翻译，但 HTML 输出支持基本的动画和过渡。
-3. **如果我遇到 `FileNotFoundException` 在转换过程中？**
-   - 在运行代码之前，请确保正确指定了文件路径并且文件存在于这些位置。
-4. **Aspose.Slides 适合批量处理多个演示文稿吗？**
-   - 当然，您可以循环遍历 PowerPoint 文件的目录，并使用类似的逻辑以编程方式转换每个文件，如下所示。
-5. **如何使用 Aspose.Slides Java 处理临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 获取临时许可证文件，然后在执行任何转换之前将其应用到您的应用程序中。
+
+**我如何进一步自定义 HTML 输出格式？**  
+探索其他方法 `HtmlOptions` 用于高级定制，例如设置幻灯片尺寸或嵌入资源。
+
+**Aspose.Slides 可以处理具有复杂动画的演示文稿吗？**  
+是的，虽然某些交互元素可能无法完美翻译，但 HTML 输出支持基本的动画和过渡。
+
+**如果我遇到 `FileNotFoundException` 在转换过程中？**  
+在运行代码之前，请确保正确指定了文件路径并且文件存在于这些位置。
+
+**Aspose.Slides 适合批量处理多个演示文稿吗？**  
+当然，您可以循环遍历 PowerPoint 文件的目录，并使用类似的逻辑以编程方式转换每个文件，如下所示。
+
+**如何使用 Aspose.Slides Java 处理临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 获取临时许可证文件，然后在执行任何转换之前将其应用到您的应用程序中。
 
 ## 资源
 - **文档：** 探索详细指南和 API 参考 [Aspose Slides 文档](https://reference。aspose.com/slides/java/).

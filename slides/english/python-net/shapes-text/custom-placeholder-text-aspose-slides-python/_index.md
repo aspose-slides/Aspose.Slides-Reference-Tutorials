@@ -139,16 +139,21 @@ This guide covered how to add custom placeholder text in PowerPoint presentation
 Try implementing these solutions in your next presentation project!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - A powerful library to create, modify, and convert PowerPoint presentations using Python.
-2. **How can I get started with Aspose.Slides?**
-   - Begin by installing it via pip: `pip install aspose.slides`.
-3. **Can I add custom text to any placeholder type?**
-   - Yes, you can target different types of placeholders like titles and subtitles.
-4. **What are the license options for Aspose.Slides?**
-   - Options include a free trial, temporary licenses for evaluation, or purchasing a subscription for extended use.
-5. **How do I handle large presentations efficiently in Python?**
-   - Optimize your script by managing resources carefully and using efficient coding practices.
+
+**What is Aspose.Slides for Python?**  
+A powerful library to create, modify, and convert PowerPoint presentations using Python.
+
+**How can I get started with Aspose.Slides?**  
+Begin by installing it via pip: `pip install aspose.slides`.
+
+**Can I add custom text to any placeholder type?**  
+Yes, you can target different types of placeholders like titles and subtitles.
+
+**What are the license options for Aspose.Slides?**  
+Options include a free trial, temporary licenses for evaluation, or purchasing a subscription for extended use.
+
+**How do I handle large presentations efficiently in Python?**  
+Optimize your script by managing resources carefully and using efficient coding practices.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

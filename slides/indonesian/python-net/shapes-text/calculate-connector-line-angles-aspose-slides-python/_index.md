@@ -142,11 +142,15 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menghitung sudut gari
 - Bereksperimenlah dengan berbagai presentasi untuk menjelajahi lebih banyak kemampuan Aspose.Slides.
 - Pertimbangkan untuk mengintegrasikan perhitungan ini ke dalam alur kerja atau aplikasi otomatisasi yang lebih besar.
 ## Bagian FAQ
-1. **Bisakah saya menggunakan Aspose.Slides untuk Python tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan versi uji coba gratis, tetapi beberapa fitur mungkin terbatas.
-2. **Bagaimana jika sudut yang dihitung kelihatannya salah?**
-   - Periksa ulang parameter input dan pastikan parameter tersebut mencerminkan dimensi dan flip yang diinginkan.
-3. **Bisakah metode ini menangani bentuk non-persegi panjang?**
-   - Tutorial ini berfokus pada garis dan konektor; bentuk lain mungkin memerlukan pendekatan yang berbeda.
-4. **Bagaimana cara mengintegrasikan ini dengan sistem lain?**
-   - Gunakan pustaka Python seperti `requests` atau `smtplib` untuk berbagi data terhitung dengan aplikasi eksternal.
+
+**Bisakah saya menggunakan Aspose.Slides untuk Python tanpa lisensi?**  
+Ya, Anda dapat memulai dengan versi uji coba gratis, tetapi beberapa fitur mungkin terbatas.
+
+**Bagaimana jika sudut yang dihitung kelihatannya salah?**  
+Periksa ulang parameter input dan pastikan parameter tersebut mencerminkan dimensi dan flip yang diinginkan.
+
+**Bisakah metode ini menangani bentuk non-persegi panjang?**  
+Tutorial ini berfokus pada garis dan konektor; bentuk lain mungkin memerlukan pendekatan yang berbeda.
+
+**Bagaimana cara mengintegrasikan ini dengan sistem lain?**  
+Gunakan pustaka Python seperti `requests` atau `smtplib` untuk berbagi data terhitung dengan aplikasi eksternal.

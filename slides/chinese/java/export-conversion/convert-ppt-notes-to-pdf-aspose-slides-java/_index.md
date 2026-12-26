@@ -151,16 +151,20 @@ import com.aspose.slides.NotesPositions;
 
 ## 常见问题解答部分
 
-1. **如何处理大型 PowerPoint 文件？**
-   - 按照性能注意事项部分所述使用批处理并优化内存使用情况。
-2. **Aspose.Slides 可以将没有注释的幻灯片转换为 PDF 吗？**
-   - 是的，如果不需要，您可以保存演示文稿而不指定注释布局。
-3. **有什么区别 `BottomFull` 以及其他音符位置？**
-   - `BottomFull` 将整个注释部分放在 PDF 中每张幻灯片的下方。
-4. **Aspose.Slides 可以免费使用吗？**
-   - 有试用版可用，但要延长使用时间，您需要许可证。
-5. **如何解决 Aspose.Slides 的常见问题？**
-   - 请参阅 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以及支持文档。
+**如何处理大型 PowerPoint 文件？**  
+按照性能注意事项部分所述使用批处理并优化内存使用情况。
+
+**Aspose.Slides 可以将没有注释的幻灯片转换为 PDF 吗？**  
+是的，如果不需要，您可以保存演示文稿而不指定注释布局。
+
+**有什么区别 `BottomFull` 以及其他音符位置？**  
+`BottomFull` 将整个注释部分放在 PDF 中每张幻灯片的下方。
+
+**Aspose.Slides 可以免费使用吗？**  
+有试用版可用，但要延长使用时间，您需要许可证。
+
+**如何解决 Aspose.Slides 的常见问题？**  
+请参阅 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以及支持文档。
 
 ## 资源
 

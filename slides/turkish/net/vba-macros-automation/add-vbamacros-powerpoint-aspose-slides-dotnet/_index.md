@@ -145,16 +145,21 @@ Bu makrolar işlevselliği daha da artırmak için veritabanları veya web servi
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak bir PowerPoint sunumuna VBAMacros eklemeyi öğrendiniz. Bu özellik sunumlarınızı büyük ölçüde iyileştirebilir ve görevleri verimli bir şekilde otomatikleştirebilir. Karmaşık makrolar ekleyerek veya diğer API'lerle bütünleştirerek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, değerlendirme modunda kullanabilirsiniz ancak bazı özellikleri sınırlıdır.
-2. **Ya eğer `stdole` Kütüphane sistemimde mevcut değil?**
-   - Office kurulumunuzun tamamlandığından ve kitaplık yollarının doğru ayarlandığından emin olun.
-3. **Makro yürütme sırasında oluşan hataları nasıl çözerim?**
-   - VBA kodunuzda hata yönetimi için try-catch bloklarını kullanın.
-4. **Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-   - Evet, ancak tartışıldığı gibi kaynakları yönetmek ve performansı optimize etmek önemlidir.
-5. **Ekleyebileceğim makro sayısında bir sınır var mı?**
-   - Belirli bir sınır yoktur ancak sürdürülebilirlik için en iyi uygulamaları izleyin.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, değerlendirme modunda kullanabilirsiniz ancak bazı özellikleri sınırlıdır.
+
+**Ya eğer `stdole` Kütüphane sistemimde mevcut değil?**  
+Office kurulumunuzun tamamlandığından ve kitaplık yollarının doğru ayarlandığından emin olun.
+
+**Makro yürütme sırasında oluşan hataları nasıl çözerim?**  
+VBA kodunuzda hata yönetimi için try-catch bloklarını kullanın.
+
+**Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, ancak tartışıldığı gibi kaynakları yönetmek ve performansı optimize etmek önemlidir.
+
+**Ekleyebileceğim makro sayısında bir sınır var mı?**  
+Belirli bir sınır yoktur ancak sürdürülebilirlik için en iyi uygulamaları izleyin.
 
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

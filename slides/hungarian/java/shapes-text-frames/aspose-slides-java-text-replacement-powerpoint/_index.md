@@ -125,16 +125,21 @@ Az útmutató követésével most már elsajátíthatod a PowerPoint diákon a s
 **Következő lépések**Fedezze fel az Aspose.Slides további funkcióit, például a diák klónozását vagy animációk hozzáadását a prezentációk további fejlesztéséhez.
 
 ## GYIK szekció
-1. **Hogyan kezdjem el használni az Aspose.Slides-t?**
-   - Kezdd a könyvtár beállításával a Java projektedben Maven, Gradle vagy közvetlen letöltés segítségével.
-2. **Lecserélhetek szöveget több dián keresztül?**
-   - Igen, ismételd végig az összes diát, és alkalmazd mindegyikre ugyanazt a logikát.
-3. **Mi van, ha egy dián nincsenek helyőrzők?**
-   - Ellenőrizze `null` értékek `getPlaceholder()` mielőtt megpróbálná a szövegcserét.
-4. **Hogyan kezeljem a különböző fájlformátumokat?**
-   - Az Aspose.Slides számos PowerPoint formátumot támogat; ügyeljen arra, hogy a megfelelő formátumban mentse el a [Slides/ ... `SaveFormat`.
-5. **Van-e korlátozás a feldolgozható diák számára?**
-   - Nincs konkrét korlátozás, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Hogyan kezdjem el használni az Aspose.Slides-t?**  
+Kezdd a könyvtár beállításával a Java projektedben Maven, Gradle vagy közvetlen letöltés segítségével.
+
+**Lecserélhetek szöveget több dián keresztül?**  
+Igen, ismételd végig az összes diát, és alkalmazd mindegyikre ugyanazt a logikát.
+
+**Mi van, ha egy dián nincsenek helyőrzők?**  
+Ellenőrizze `null` értékek `getPlaceholder()` mielőtt megpróbálná a szövegcserét.
+
+**Hogyan kezeljem a különböző fájlformátumokat?**  
+Az Aspose.Slides számos PowerPoint formátumot támogat; ügyeljen arra, hogy a megfelelő formátumban mentse el a [Slides/ ... `SaveFormat`.
+
+**Van-e korlátozás a feldolgozható diák számára?**  
+Nincs konkrét korlátozás, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

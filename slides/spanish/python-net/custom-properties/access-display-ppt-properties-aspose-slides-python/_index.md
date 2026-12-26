@@ -139,16 +139,20 @@ Como próximos pasos, considere explorar más características de Aspose.Slides 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo acceder a las propiedades de documentos desde archivos protegidos con contraseña?**
-   - Sí, pero tendrás que configurarlo `password` parámetro en `LoadOptions`.
-2. **¿Qué pasa si Aspose.Slides no carga mi presentación?**
-   - Asegúrese de que la ruta del archivo sea correcta y verifique que su entorno Python esté configurado correctamente.
-3. **¿Cómo instalo Aspose.Slides si pip falla?**
-   - Verifique su conexión a Internet, asegúrese de tener permisos suficientes o intente utilizar un entorno virtual.
-4. **¿Existen limitaciones con la versión de prueba gratuita de Aspose.Slides?**
-   - La prueba gratuita puede restringir el uso a funciones específicas; considere comprar una licencia para obtener acceso completo.
-5. **¿Cómo puedo contribuir a la comunidad si desarrollo nuevos casos de uso?**
-   - Comparte tus experiencias y fragmentos de código en foros como [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
+**¿Puedo acceder a las propiedades de documentos desde archivos protegidos con contraseña?**  
+Sí, pero tendrás que configurarlo `password` parámetro en `LoadOptions`.
+
+**¿Qué pasa si Aspose.Slides no carga mi presentación?**  
+Asegúrese de que la ruta del archivo sea correcta y verifique que su entorno Python esté configurado correctamente.
+
+**¿Cómo instalo Aspose.Slides si pip falla?**  
+Verifique su conexión a Internet, asegúrese de tener permisos suficientes o intente utilizar un entorno virtual.
+
+**¿Existen limitaciones con la versión de prueba gratuita de Aspose.Slides?**  
+La prueba gratuita puede restringir el uso a funciones específicas; considere comprar una licencia para obtener acceso completo.
+
+**¿Cómo puedo contribuir a la comunidad si desarrollo nuevos casos de uso?**  
+Comparte tus experiencias y fragmentos de código en foros como [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Recursos
 

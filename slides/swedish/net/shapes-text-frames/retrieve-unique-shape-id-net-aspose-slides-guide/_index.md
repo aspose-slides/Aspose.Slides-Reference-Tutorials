@@ -144,16 +144,20 @@ För ytterligare utforskning kan du överväga att dyka in i andra funktioner i 
 
 ## FAQ-sektion
 
-1. **Vad gör `OfficeInteropShapeId` egendom representerar?**
-   - Den tillhandahåller en unik identifierare för former som kan användas i olika versioner och plattformar av PowerPoint.
-2. **Kan jag hämta form-ID:n för alla former i en bild?**
-   - Ja, iterera igenom varje form i bildens samling för att hämta deras respektive ID:n.
-3. **Är det möjligt att ändra formens egenskaper med hjälp av Aspose.Slides?**
-   - Absolut! Du kan ändra olika attribut som storlek, färg och textinnehåll programmatiskt.
-4. **Hur hanterar jag undantag när jag arbetar med presentationer?**
-   - Använd try-catch-block för att hantera potentiella fel på ett smidigt sätt och säkerställa en smidig användarupplevelse.
-5. **Kan den här metoden fungera med PDF-filer konverterade från PowerPoint?**
-   - Även om Aspose.Slides främst riktar sig till PowerPoint-format, kan du utforska Aspose.PDF för relaterade uppgifter som involverar PDF-filer.
+**Vad gör `OfficeInteropShapeId` egendom representerar?**  
+Den tillhandahåller en unik identifierare för former som kan användas i olika versioner och plattformar av PowerPoint.
+
+**Kan jag hämta form-ID:n för alla former i en bild?**  
+Ja, iterera igenom varje form i bildens samling för att hämta deras respektive ID:n.
+
+**Är det möjligt att ändra formens egenskaper med hjälp av Aspose.Slides?**  
+Absolut! Du kan ändra olika attribut som storlek, färg och textinnehåll programmatiskt.
+
+**Hur hanterar jag undantag när jag arbetar med presentationer?**  
+Använd try-catch-block för att hantera potentiella fel på ett smidigt sätt och säkerställa en smidig användarupplevelse.
+
+**Kan den här metoden fungera med PDF-filer konverterade från PowerPoint?**  
+Även om Aspose.Slides främst riktar sig till PowerPoint-format, kan du utforska Aspose.PDF för relaterade uppgifter som involverar PDF-filer.
 
 ## Resurser
 

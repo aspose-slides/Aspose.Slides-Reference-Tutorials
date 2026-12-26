@@ -113,16 +113,21 @@ Aspose.Slides를 사용하는 동안 성능을 최적화하려면:
 **행동 촉구:** 다음 프로젝트에 이 솔루션을 구현하여 PowerPoint 편집을 간소화하세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides Python을 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 라이브러리를 환경에 추가합니다.
-2. **여러 슬라이드를 한 번에 제거할 수 있나요?**
-   - 현재 전화가 필요합니다 `remove_at()` 각 슬라이드에 대해 색인별로 따로 정리했습니다.
-3. **존재하지 않는 슬라이드 인덱스를 제거하려고 하면 어떻게 되나요?**
-   - 오류가 발생하면 인덱스가 기존 범위 내에 있는지 확인하세요.
-4. **임시면허는 어떻게 받을 수 있나요?**
-   - 방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 자세한 내용은.
-5. **Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 확인해 보세요 [공식 문서](https://reference.aspose.com/slides/python-net/).
+
+**Aspose.Slides Python을 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 라이브러리를 환경에 추가합니다.
+
+**여러 슬라이드를 한 번에 제거할 수 있나요?**  
+현재 전화가 필요합니다 `remove_at()` 각 슬라이드에 대해 색인별로 따로 정리했습니다.
+
+**존재하지 않는 슬라이드 인덱스를 제거하려고 하면 어떻게 되나요?**  
+오류가 발생하면 인덱스가 기존 범위 내에 있는지 확인하세요.
+
+**임시면허는 어떻게 받을 수 있나요?**  
+방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 자세한 내용은.
+
+**Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+확인해 보세요 [공식 문서](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - 선적 서류 비치: [공식 Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

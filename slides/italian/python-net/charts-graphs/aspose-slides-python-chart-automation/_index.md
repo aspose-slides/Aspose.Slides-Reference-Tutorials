@@ -127,20 +127,20 @@ In questo tutorial, hai imparato a creare e convalidare il layout di un grafico 
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` nel tuo terminale.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` nel tuo terminale.
 
-2. **Posso utilizzare una versione di prova gratuita per scopi commerciali?**
-   - La versione di prova gratuita è adatta per la valutazione, ma richiede una licenza per gli ambienti di produzione.
+**Posso utilizzare una versione di prova gratuita per scopi commerciali?**  
+La versione di prova gratuita è adatta per la valutazione, ma richiede una licenza per gli ambienti di produzione.
 
-3. **Quali tipi di grafici sono supportati?**
-   - Aspose.Slides supporta vari tipi di grafici, tra cui grafici a colonne raggruppate, a barre, a linee e a torta.
+**Quali tipi di grafici sono supportati?**  
+Aspose.Slides supporta vari tipi di grafici, tra cui grafici a colonne raggruppate, a barre, a linee e a torta.
 
-4. **Come posso personalizzare l'aspetto dei miei grafici?**
-   - Utilizzare proprietà come `chart.chart_title.text_frame.text` per modificare i titoli o `chart.series[i].format.fill.fore_color` per i colori.
+**Come posso personalizzare l'aspetto dei miei grafici?**  
+Utilizzare proprietà come `chart.chart_title.text_frame.text` per modificare i titoli o `chart.series[i].format.fill.fore_color` per i colori.
 
-5. **Dove posso trovare ulteriore documentazione?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
+**Dove posso trovare ulteriore documentazione?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide complete e riferimenti API.
 
 ## Risorse
 

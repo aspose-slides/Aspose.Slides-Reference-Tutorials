@@ -144,16 +144,21 @@ PowerPoint演示文稿中的数字签名可应用于各种场景：
 **尝试在您的下一个项目中实施此解决方案并亲身体验其好处！**
 
 ## 常见问题解答部分
-1. **什么是数字签名？**
-   - 数字签名可确保文档的完整性，证明文档自签名以来未被更改。
-2. **除了 PPTX 之外，我还可以将 Aspose.Slides 用于其他格式吗？**
-   - 是的，Aspose.Slides 支持各种演示格式，包括 PPT 和 PDF。
-3. **如何免费试用 Aspose.Slides？**
-   - 访问 [Aspose 的免费试用页面](https://releases.aspose.com/slides/java/) 开始测试该库。
-4. **证书密码错误怎么办？**
-   - 仔细检查您的密码并确保它与您访问数字证书的密码相匹配。
-5. **如何将 Aspose.Slides 与其他系统集成？**
-   - 探索使用 REST API 或与 Java 应用程序兼容的中间件解决方案的集成可能性。
+
+**什么是数字签名？**  
+数字签名可确保文档的完整性，证明文档自签名以来未被更改。
+
+**除了 PPTX 之外，我还可以将 Aspose.Slides 用于其他格式吗？**  
+是的，Aspose.Slides 支持各种演示格式，包括 PPT 和 PDF。
+
+**如何免费试用 Aspose.Slides？**  
+访问 [Aspose 的免费试用页面](https://releases.aspose.com/slides/java/) 开始测试该库。
+
+**证书密码错误怎么办？**  
+仔细检查您的密码并确保它与您访问数字证书的密码相匹配。
+
+**如何将 Aspose.Slides 与其他系统集成？**  
+探索使用 REST API 或与 Java 应用程序兼容的中间件解决方案的集成可能性。
 
 ## 资源
 - **文档**：有关详细信息，请参阅 [Aspose.Slides文档](https://reference。aspose.com/slides/java/).

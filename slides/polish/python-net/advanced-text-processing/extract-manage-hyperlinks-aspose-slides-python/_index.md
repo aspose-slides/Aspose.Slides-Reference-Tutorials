@@ -145,16 +145,20 @@ Zachęcamy do eksperymentowania z tymi technikami w swoich projektach!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe manipulowanie plikami PowerPoint.
-2. **Jak radzić sobie z uszkodzonymi linkami w Aspose.Slides?**
-   - Wyodrębnij aktualne i oryginalne adresy URL, aby zidentyfikować rozbieżności.
-3. **Czy mogę wyodrębnić hiperłącza ze wszystkich slajdów jednocześnie?**
-   - Tak, powtórz każdy slajd i kształt, jeśli zajdzie taka potrzeba.
-4. **Czy można aktualizować linki programowo?**
-   - Oczywiście, użyj metod API Aspose.Slides do aktualizowania właściwości hiperłączy.
-5. **Co mam zrobić, jeśli brakuje mi pliku licencyjnego?**
-   - Nadal możesz wypróbować funkcje w trybie próbnym, ale mogą obowiązywać pewne ograniczenia.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe manipulowanie plikami PowerPoint.
+
+**Jak radzić sobie z uszkodzonymi linkami w Aspose.Slides?**  
+Wyodrębnij aktualne i oryginalne adresy URL, aby zidentyfikować rozbieżności.
+
+**Czy mogę wyodrębnić hiperłącza ze wszystkich slajdów jednocześnie?**  
+Tak, powtórz każdy slajd i kształt, jeśli zajdzie taka potrzeba.
+
+**Czy można aktualizować linki programowo?**  
+Oczywiście, użyj metod API Aspose.Slides do aktualizowania właściwości hiperłączy.
+
+**Co mam zrobić, jeśli brakuje mi pliku licencyjnego?**  
+Nadal możesz wypróbować funkcje w trybie próbnym, ale mogą obowiązywać pewne ograniczenia.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

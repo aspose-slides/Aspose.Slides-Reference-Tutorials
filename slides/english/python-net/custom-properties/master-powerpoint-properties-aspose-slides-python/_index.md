@@ -180,9 +180,12 @@ By following this guide, you've learned how to access, modify, and save PowerPoi
 **Next Steps**: Consider exploring additional features of Aspose.Slides, such as slide manipulation or multimedia handling, to further elevate your presentations.
 
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - It's a powerful library for creating, editing, and converting PowerPoint files programmatically in Python.
-2. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your project.
-3. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial or obtain a temporary license for full access.
+
+**What is Aspose.Slides?**  
+It's a powerful library for creating, editing, and converting PowerPoint files programmatically in Python.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your project.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial or obtain a temporary license for full access.

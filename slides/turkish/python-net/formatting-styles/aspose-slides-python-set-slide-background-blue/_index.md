@@ -136,20 +136,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz!
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
 
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Kütüphaneyi projenize eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Kütüphaneyi projenize eklemek için.
 
-3. **Düz renk dışında arka planlar ayarlayabilir miyim?**
-   - Evet, dolgu türünü ve özelliklerini ayarlayarak degradeler veya resimler kullanabilirsiniz.
+**Düz renk dışında arka planlar ayarlayabilir miyim?**  
+Evet, dolgu türünü ve özelliklerini ayarlayarak degradeler veya resimler kullanabilirsiniz.
 
-4. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Geçici lisans talebinde bulunun [Burada](https://purchase.aspose.com/temporary-license/) değerlendirme amaçlı.
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Geçici lisans talebinde bulunun [Burada](https://purchase.aspose.com/temporary-license/) değerlendirme amaçlı.
 
-5. **Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış yol ayarları veya eksik bağımlılıklar yer alır. Bunlar, ortam kurulumunuzu kontrol ederek ve tüm gerekli modüllerin kurulu olduğundan emin olarak çözülebilir.
+**Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış yol ayarları veya eksik bağımlılıklar yer alır. Bunlar, ortam kurulumunuzu kontrol ederek ve tüm gerekli modüllerin kurulu olduğundan emin olarak çözülebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

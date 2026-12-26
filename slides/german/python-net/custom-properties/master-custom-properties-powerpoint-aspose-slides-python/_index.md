@@ -151,16 +151,20 @@ Möchten Sie es selbst ausprobieren? Folgen Sie unserer Schritt-für-Schritt-Anl
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Präsentationen.
-2. **Wie beginne ich mit dem Ändern von Eigenschaften in einer Präsentation?**
-   - Installieren Sie die Bibliothek über Pip und folgen Sie dem Implementierungshandbuch, um auf benutzerdefinierte Eigenschaften zuzugreifen und diese zu ändern.
-3. **Kann ich mehrere Eigenschaften gleichzeitig aktualisieren?**
-   - Ja, iterieren Sie über jede Eigenschaft mithilfe einer Schleife, wie in unseren Codeausschnitten gezeigt.
-4. **Welche häufigen Probleme treten beim Zugriff auf benutzerdefinierte Eigenschaften auf?**
-   - Stellen Sie sicher, dass Ihre Präsentationsdatei nicht beschädigt ist und dass Sie auf gültige Indizes innerhalb der Eigenschaftensammlung zugreifen.
-5. **Fallen für die Nutzung von Aspose.Slides für Python Kosten an?**
-   - Obwohl eine kostenlose Testversion verfügbar ist, muss für die weitere Nutzung möglicherweise eine Lizenz erworben werden.
+**Was ist Aspose.Slides für Python?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von PowerPoint-Präsentationen.
+
+**Wie beginne ich mit dem Ändern von Eigenschaften in einer Präsentation?**  
+Installieren Sie die Bibliothek über Pip und folgen Sie dem Implementierungshandbuch, um auf benutzerdefinierte Eigenschaften zuzugreifen und diese zu ändern.
+
+**Kann ich mehrere Eigenschaften gleichzeitig aktualisieren?**  
+Ja, iterieren Sie über jede Eigenschaft mithilfe einer Schleife, wie in unseren Codeausschnitten gezeigt.
+
+**Welche häufigen Probleme treten beim Zugriff auf benutzerdefinierte Eigenschaften auf?**  
+Stellen Sie sicher, dass Ihre Präsentationsdatei nicht beschädigt ist und dass Sie auf gültige Indizes innerhalb der Eigenschaftensammlung zugreifen.
+
+**Fallen für die Nutzung von Aspose.Slides für Python Kosten an?**  
+Obwohl eine kostenlose Testversion verfügbar ist, muss für die weitere Nutzung möglicherweise eine Lizenz erworben werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -116,20 +116,20 @@ Tauchen Sie ein in die umfangreiche Dokumentation von Aspose.Slides und experime
 
 ## FAQ-Bereich
 
-1. **Kann ich SVG-Dateien aus dem Internet verwenden?**
-   - Ja, solange Sie Zugriff auf die Datei-URL und die entsprechenden Berechtigungen haben.
+**Kann ich SVG-Dateien aus dem Internet verwenden?**  
+Ja, solange Sie Zugriff auf die Datei-URL und die entsprechenden Berechtigungen haben.
 
-2. **Was ist, wenn mein SVG nicht richtig angezeigt wird?**
-   - Suchen Sie nach nicht unterstützten SVG-Elementen oder Attributen, die mit PowerPoint-Formaten nicht kompatibel sind.
+**Was ist, wenn mein SVG nicht richtig angezeigt wird?**  
+Suchen Sie nach nicht unterstützten SVG-Elementen oder Attributen, die mit PowerPoint-Formaten nicht kompatibel sind.
 
-3. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Es ist als kostenlose Testversion verfügbar, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Es ist als kostenlose Testversion verfügbar, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
 
-4. **Kann ich mehrere SVGs stapelweise zu Folien verarbeiten?**
-   - Ja, ändern Sie den Code, um mehrere SVG-Dateien zu durchlaufen und sie verschiedenen Folien hinzuzufügen.
+**Kann ich mehrere SVGs stapelweise zu Folien verarbeiten?**  
+Ja, ändern Sie den Code, um mehrere SVG-Dateien zu durchlaufen und sie verschiedenen Folien hinzuzufügen.
 
-5. **Wie gehe ich mit großen Präsentationen mit vielen Bildern um?**
-   - Optimieren Sie Ihre SVG-Dateien und verwalten Sie die Speichernutzung effektiv, indem Sie Ressourcen umgehend freigeben.
+**Wie gehe ich mit großen Präsentationen mit vielen Bildern um?**  
+Optimieren Sie Ihre SVG-Dateien und verwalten Sie die Speichernutzung effektiv, indem Sie Ressourcen umgehend freigeben.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

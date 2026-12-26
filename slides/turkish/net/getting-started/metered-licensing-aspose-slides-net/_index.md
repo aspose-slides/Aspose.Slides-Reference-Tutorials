@@ -144,16 +144,20 @@ Bir sonraki projenizde ölçülü lisanslamayı uygulamaya neden çalışmıyors
 
 ## SSS Bölümü
 
-1. **Ölçülü lisanslama nedir?**
-   - Gerçek kullanımınıza göre ödeme yapmanızı sağlar, aşırı kullanımı önleyerek maliyetleri optimize eder.
-2. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve talimatları izleyin.
-3. **Ölçülü lisanslama diğer Aspose ürünleriyle birlikte kullanılabilir mi?**
-   - Evet, farklı platformlar için çeşitli Aspose API'lerinde benzer özellikler mevcuttur.
-4. **API limitlerim aşılırsa ne olur?**
-   - Kullanım, bir sonraki fatura döneminize veya ek kaynaklar tahsis edilene kadar durdurulacaktır.
-5. **Ölçülü lisanslamayla ilgili sorunları nasıl giderebilirim?**
-   - Anahtarlarınızın geçerliliğini kontrol edin ve olası sorunları belirlemek için API kullanımını izleyin.
+**Ölçülü lisanslama nedir?**  
+Gerçek kullanımınıza göre ödeme yapmanızı sağlar, aşırı kullanımı önleyerek maliyetleri optimize eder.
+
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve talimatları izleyin.
+
+**Ölçülü lisanslama diğer Aspose ürünleriyle birlikte kullanılabilir mi?**  
+Evet, farklı platformlar için çeşitli Aspose API'lerinde benzer özellikler mevcuttur.
+
+**API limitlerim aşılırsa ne olur?**  
+Kullanım, bir sonraki fatura döneminize veya ek kaynaklar tahsis edilene kadar durdurulacaktır.
+
+**Ölçülü lisanslamayla ilgili sorunları nasıl giderebilirim?**  
+Anahtarlarınızın geçerliliğini kontrol edin ve olası sorunları belirlemek için API kullanımını izleyin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

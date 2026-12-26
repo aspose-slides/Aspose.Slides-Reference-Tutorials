@@ -143,16 +143,21 @@ Most már elsajátítottad, hogyan adhatsz hozzá diákat, kezelhetsz szakaszoka
 Fedezze fel az Aspose.Slides további funkcióit a részletes elemzéssel. [dokumentáció](https://reference.aspose.com/slides/net/)Kísérletezzen különböző elrendezésekkel, médiatípusokkal és átmenetekkel a prezentációtervek fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Hozzáadhatok több szakaszt egyetlen dián?**
-   Igen, több diát is társíthat egy szakaszhoz a következő használatával: `AddSection`.
-2. **Milyen formátumokat támogat az Aspose.Slides a PPTX-en kívül?**
-   Különböző formátumokat támogat, beleértve a PPT-t, az ODP-t és a PDF-et.
-3. **Hogyan módosíthatom egy meglévő dia elrendezését?**
-   A diaelrendezéseket a prezentációs objektum LayoutSlide gyűjteményével módosíthatja.
-4. **Használhatom az Aspose.Slides-t kötegelt prezentációk feldolgozásához?**
-   Abszolút, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
-5. **Mi van, ha a licencem lejár fejlesztés közben?**
-   Fontolja meg ideiglenes engedély igénylését vagy a meglévő megújítását a következőn keresztül: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
+
+**Hozzáadhatok több szakaszt egyetlen dián?**  
+Igen, több diát is társíthat egy szakaszhoz a következő használatával: `AddSection`.
+
+**Milyen formátumokat támogat az Aspose.Slides a PPTX-en kívül?**  
+Különböző formátumokat támogat, beleértve a PPT-t, az ODP-t és a PDF-et.
+
+**Hogyan módosíthatom egy meglévő dia elrendezését?**  
+A diaelrendezéseket a prezentációs objektum LayoutSlide gyűjteményével módosíthatja.
+
+**Használhatom az Aspose.Slides-t kötegelt prezentációk feldolgozásához?**  
+Abszolút, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
+
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Fontolja meg ideiglenes engedély igénylését vagy a meglévő megújítását a következőn keresztül: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

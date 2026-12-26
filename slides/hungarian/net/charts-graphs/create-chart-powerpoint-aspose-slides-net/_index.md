@@ -119,16 +119,21 @@ A következő lépések közé tartozik az Aspose.Slides által kínált egyéb 
 **Cselekvésre ösztönzés:** Próbáld ki ezeket a technikákat a következő projektedben, hogy egyszerűsítsd a prezentációkészítési folyamatot!
 
 ## GYIK szekció
-1. **Több diagramot is hozzáadhatok egyetlen diára?**
-   - Igen, több diagrampéldányt is hozzáadhat hasonló módszerekkel, hogy szükség szerint elhelyezhesse őket.
-2. **Az Aspose.Slides kompatibilis az összes .NET verzióval?**
-   - Mind a .NET Framework, mind a .NET Core verziókat támogatja. Mindig ellenőrizze a kompatibilitási megjegyzéseket a dokumentációban.
-3. **Hogyan válthatok diagramtípusokat?**
-   - Használjon különböző `ChartType` felsorolások, mint például `Bar`, `Line`, vagy `Pie`.
-4. **Mi van, ha a prezentációs fájlom túl nagy?**
-   - Optimalizáljon a diák számának csökkentésével, kevesebb grafika használatával és a hatékony memóriahasználat biztosításával.
-5. **Képes az Aspose.Slides összetett PowerPoint fájlokat kezelni?**
-   - Igen, támogatja a fejlett funkciókat, mint például az animációkat, átmeneteket és multimédiás elemeket.
+
+**Több diagramot is hozzáadhatok egyetlen diára?**  
+Igen, több diagrampéldányt is hozzáadhat hasonló módszerekkel, hogy szükség szerint elhelyezhesse őket.
+
+**Az Aspose.Slides kompatibilis az összes .NET verzióval?**  
+Mind a .NET Framework, mind a .NET Core verziókat támogatja. Mindig ellenőrizze a kompatibilitási megjegyzéseket a dokumentációban.
+
+**Hogyan válthatok diagramtípusokat?**  
+Használjon különböző `ChartType` felsorolások, mint például `Bar`, `Line`, vagy `Pie`.
+
+**Mi van, ha a prezentációs fájlom túl nagy?**  
+Optimalizáljon a diák számának csökkentésével, kevesebb grafika használatával és a hatékony memóriahasználat biztosításával.
+
+**Képes az Aspose.Slides összetett PowerPoint fájlokat kezelni?**  
+Igen, támogatja a fejlett funkciókat, mint például az animációkat, átmeneteket és multimédiás elemeket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

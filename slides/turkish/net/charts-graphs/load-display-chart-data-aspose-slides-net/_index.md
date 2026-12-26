@@ -124,16 +124,21 @@ Uygulama verimliliğini artırmak için .NET bellek yönetimine ilişkin en iyi 
 Bu eğitim boyunca, grafik veri noktalarını nasıl yükleyeceğinizi ve görüntüleyeceğinizi öğrendiniz. **.NET için Aspose.Slides**. Bu adımları izleyerek uygulamalarınızdaki sunum grafiklerini etkili bir şekilde düzenleyebilirsiniz. Aspose.Slides'ın sıfırdan sunumlar oluşturma veya mevcut sunumları düzenleme gibi ek özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Bir grafikte birden fazla seriyi nasıl idare edebilirim?**
-   - Tekrarla `chart.ChartData.Series` Her seriye ayrı ayrı erişmek için.
-2. **Farklı slaytlardaki grafiklerden veri noktalarını çıkarabilir miyim?**
-   - Evet, döngü `presentation.Slides` ve her slayt için grafik çıkarma işlemini tekrarlayın.
-3. **Sunumumda grafik yoksa ne olur?**
-   - Şekillerin doğru şekilde döküldüğünden emin olmak için kontroller uygulayın `Chart` nesneleri yalnızca uygun olduğunda kullanın.
-4. **Grafikteki bir veri noktası değerini nasıl güncellerim?**
-   - İstenilen erişim `IChartDataPoint` ve onu değiştir `Value` mülkiyet buna göre.
-5. **Değişiklikleri sunuma geri kaydetmenin bir yolu var mı?**
-   - Evet, kullanın `presentation.Save()` Değişiklikler yapıldıktan sonra istenilen formata getirilebilir.
+
+**Bir grafikte birden fazla seriyi nasıl idare edebilirim?**  
+Tekrarla `chart.ChartData.Series` Her seriye ayrı ayrı erişmek için.
+
+**Farklı slaytlardaki grafiklerden veri noktalarını çıkarabilir miyim?**  
+Evet, döngü `presentation.Slides` ve her slayt için grafik çıkarma işlemini tekrarlayın.
+
+**Sunumumda grafik yoksa ne olur?**  
+Şekillerin doğru şekilde döküldüğünden emin olmak için kontroller uygulayın `Chart` nesneleri yalnızca uygun olduğunda kullanın.
+
+**Grafikteki bir veri noktası değerini nasıl güncellerim?**  
+İstenilen erişim `IChartDataPoint` ve onu değiştir `Value` mülkiyet buna göre.
+
+**Değişiklikleri sunuma geri kaydetmenin bir yolu var mı?**  
+Evet, kullanın `presentation.Save()` Değişiklikler yapıldıktan sonra istenilen formata getirilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

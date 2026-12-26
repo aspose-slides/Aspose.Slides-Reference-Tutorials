@@ -127,16 +127,21 @@ Omówiliśmy, jak programowo tworzyć i formatować tabele w prezentacjach Power
 **Następne kroki**: Spróbuj wdrożyć dodatkowe opcje formatowania tabeli lub rozważ integrację Aspose.Slides z innymi systemami, np. bazami danych.
 
 ## Sekcja FAQ
-1. **Jak mogę dynamicznie dostosowywać kolory obramowania?**
-   - Używać `Color.FromArgb()` aby ustawić granice w oparciu o dane wprowadzone przez użytkownika lub warunki danych.
-2. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, poprzez zarządzanie zasobami i stosowanie najlepszych praktyk zarządzania pamięcią.
-3. **Jakie są alternatywy dla Aspose.Slides for .NET do automatyzacji prezentacji PowerPoint?**
-   - Biblioteki takie jak OpenXML SDK oferują podobne funkcjonalności, ale wymagają więcej ręcznej obsługi.
-4. **Jak stosować różne style do określonych komórek?**
-   - Zastosuj logikę warunkową w pętli, aby ustawić właściwości na podstawie zawartości lub położenia komórki.
-5. **Czy można wyeksportować te prezentacje do pliku PDF?**
-   - Tak, Aspose.Slides udostępnia metody konwersji plików PowerPoint do formatu PDF.
+
+**Jak mogę dynamicznie dostosowywać kolory obramowania?**  
+Używać `Color.FromArgb()` aby ustawić granice w oparciu o dane wprowadzone przez użytkownika lub warunki danych.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, poprzez zarządzanie zasobami i stosowanie najlepszych praktyk zarządzania pamięcią.
+
+**Jakie są alternatywy dla Aspose.Slides for .NET do automatyzacji prezentacji PowerPoint?**  
+Biblioteki takie jak OpenXML SDK oferują podobne funkcjonalności, ale wymagają więcej ręcznej obsługi.
+
+**Jak stosować różne style do określonych komórek?**  
+Zastosuj logikę warunkową w pętli, aby ustawić właściwości na podstawie zawartości lub położenia komórki.
+
+**Czy można wyeksportować te prezentacje do pliku PDF?**  
+Tak, Aspose.Slides udostępnia metody konwersji plików PowerPoint do formatu PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

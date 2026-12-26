@@ -161,20 +161,20 @@ Ready to enhance your presentation game? Try implementing these techniques in yo
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for .NET?**
-   - Use the .NET CLI, Package Manager, or NuGet UI as described above.
+**How do I install Aspose.Slides for .NET?**  
+Use the .NET CLI, Package Manager, or NuGet UI as described above.
 
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, but with limitations. Consider acquiring a temporary or full license for unrestricted access.
+**Can I use Aspose.Slides without a license?**  
+Yes, but with limitations. Consider acquiring a temporary or full license for unrestricted access.
 
-3. **What are the text alignment options in Aspose.Slides?**
-   - Besides center alignment, you can set text to left, right, or justified alignments using `TextAlignment`.
+**What are the text alignment options in Aspose.Slides?**  
+Besides center alignment, you can set text to left, right, or justified alignments using `TextAlignment`.
 
-4. **How do I handle large presentations efficiently?**
-   - Process slides incrementally and dispose of objects promptly to manage memory usage effectively.
+**How do I handle large presentations efficiently?**  
+Process slides incrementally and dispose of objects promptly to manage memory usage effectively.
 
-5. **Where can I find more resources on Aspose.Slides?**
-   - Visit the official [Aspose documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and support.
+**Where can I find more resources on Aspose.Slides?**  
+Visit the official [Aspose documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and support.
 
 ## Resources
 

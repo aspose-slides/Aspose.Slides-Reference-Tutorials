@@ -152,16 +152,20 @@ By following this guide, you've learned how to implement rule-based font replace
 
 ## FAQ Section
 
-1. **What is rule-based font replacement?**
-   - It allows you to specify fallback fonts for when the original fonts are not accessible, ensuring consistent formatting.
-2. **How do I install Aspose.Slides for Python?**
-   - Use pip: `pip install aspose.slides`.
-3. **Can I replace multiple fonts in one go?**
-   - Yes, create and add multiple `FontSubstRule` objects to your rule collection.
-4. **What happens if the destination font is also unavailable?**
-   - If neither source nor destination fonts are accessible, Aspose.Slides will use a default system font.
-5. **Is there a limit on the number of substitution rules I can create?**
-   - There is no explicit limit, but performance may be affected by an excessive number of complex rules.
+**What is rule-based font replacement?**  
+It allows you to specify fallback fonts for when the original fonts are not accessible, ensuring consistent formatting.
+
+**How do I install Aspose.Slides for Python?**  
+Use pip: `pip install aspose.slides`.
+
+**Can I replace multiple fonts in one go?**  
+Yes, create and add multiple `FontSubstRule` objects to your rule collection.
+
+**What happens if the destination font is also unavailable?**  
+If neither source nor destination fonts are accessible, Aspose.Slides will use a default system font.
+
+**Is there a limit on the number of substitution rules I can create?**  
+There is no explicit limit, but performance may be affected by an excessive number of complex rules.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

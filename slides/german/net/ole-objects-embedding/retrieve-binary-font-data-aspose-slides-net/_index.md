@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Sie beherrschen nun das Extrahieren binärer Schriftdaten aus PowerPoint-Präsentationen mit Aspose.Slides für .NET. Diese Funktion eröffnet zahlreiche Möglichkeiten zur Verwaltung und Bearbeitung von Schriftarten auf granularer Ebene.
 Im nächsten Schritt könnten Sie weitere Funktionen von Aspose.Slides erkunden, beispielsweise die Folienbearbeitung oder die Konvertierung in andere Formate. Experimentieren Sie mit verschiedenen Präsentationen und prüfen Sie, wie Sie diese Funktion in Ihre Projekte integrieren können.
 ## FAQ-Bereich
-1. **Was passiert, wenn meine Präsentationsdatei beschädigt ist?**
-   - Stellen Sie vor der Verarbeitung die Integrität Ihrer PPTX-Dateien sicher. Nutzen Sie Tools wie die Reparaturfunktion von PowerPoint.
-2. **Kann ich Schriftarten aus passwortgeschützten Präsentationen extrahieren?**
-   - Ja, aber Sie müssen sie zuerst mit den Entschlüsselungsmethoden von Aspose.Slides entsperren.
-3. **Wie gehe ich mit mehreren Schriftarten in einer einzigen Präsentation um?**
-   - Iterieren Sie über die `fonts` Array und Verwendung `GetFontBytes()` für jeden Stil nach Bedarf.
-4. **Welche Fehler können bei der Extraktion auftreten?**
-   - Zu den häufigsten Problemen zählen „Datei nicht gefunden“, „Zugriff verweigert“ oder „Schriftformate nicht unterstützt“.
-5. **Ist dieser Prozess ressourcenintensiv?**
-   - Dies kann von der Anzahl der Schriftarten und der Präsentationsgröße abhängen; optimieren Sie, wo möglich.
+
+**Was passiert, wenn meine Präsentationsdatei beschädigt ist?**  
+Stellen Sie vor der Verarbeitung die Integrität Ihrer PPTX-Dateien sicher. Nutzen Sie Tools wie die Reparaturfunktion von PowerPoint.
+
+**Kann ich Schriftarten aus passwortgeschützten Präsentationen extrahieren?**  
+Ja, aber Sie müssen sie zuerst mit den Entschlüsselungsmethoden von Aspose.Slides entsperren.
+
+**Wie gehe ich mit mehreren Schriftarten in einer einzigen Präsentation um?**  
+Iterieren Sie über die `fonts` Array und Verwendung `GetFontBytes()` für jeden Stil nach Bedarf.
+
+**Welche Fehler können bei der Extraktion auftreten?**  
+Zu den häufigsten Problemen zählen „Datei nicht gefunden“, „Zugriff verweigert“ oder „Schriftformate nicht unterstützt“.
+
+**Ist dieser Prozess ressourcenintensiv?**  
+Dies kann von der Anzahl der Schriftarten und der Präsentationsgröße abhängen; optimieren Sie, wo möglich.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)
 - **Herunterladen**: [Neueste Aspose.Slides-Versionen](https://releases.aspose.com/slides/net/)

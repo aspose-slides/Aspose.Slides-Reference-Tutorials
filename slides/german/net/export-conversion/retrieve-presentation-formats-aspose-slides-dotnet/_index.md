@@ -153,20 +153,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET das Dateiformat von P
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen, die Funktionen wie das Lesen, Schreiben und Konvertieren von Dateien bietet.
+**Wofür wird Aspose.Slides für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen, die Funktionen wie das Lesen, Schreiben und Konvertieren von Dateien bietet.
 
-2. **Wie gehe ich mit nicht unterstützten Formaten in Aspose.Slides um?**
-   - Verwenden Sie die `LoadFormat.Unknown` Fall zum Verwalten oder Protokollieren von Dateien, die nicht den erkannten Formaten entsprechen.
+**Wie gehe ich mit nicht unterstützten Formaten in Aspose.Slides um?**  
+Verwenden Sie die `LoadFormat.Unknown` Fall zum Verwalten oder Protokollieren von Dateien, die nicht den erkannten Formaten entsprechen.
 
-3. **Kann Aspose.Slides Präsentationsformate konvertieren?**
-   - Ja, es unterstützt die Konvertierung zwischen verschiedenen Formaten wie PPTX in PDF und umgekehrt.
+**Kann Aspose.Slides Präsentationsformate konvertieren?**  
+Ja, es unterstützt die Konvertierung zwischen verschiedenen Formaten wie PPTX in PDF und umgekehrt.
 
-4. **Was sollte ich tun, wenn Leistungsprobleme auftreten?**
-   - Optimieren Sie Ihren Code, indem Sie Ressourcen effektiv verwalten und effiziente Datenverarbeitungstechniken der Bibliothek verwenden.
+**Was sollte ich tun, wenn Leistungsprobleme auftreten?**  
+Optimieren Sie Ihren Code, indem Sie Ressourcen effektiv verwalten und effiziente Datenverarbeitungstechniken der Bibliothek verwenden.
 
-5. **Wie kann ich diese Funktion für verschiedene Dateitypen erweitern?**
-   - Sehen Sie sich die Aspose.Slides-Dokumentation an, um zusätzliche Formate zu verarbeiten und erweiterte Funktionen in Ihre Anwendung zu integrieren.
+**Wie kann ich diese Funktion für verschiedene Dateitypen erweitern?**  
+Sehen Sie sich die Aspose.Slides-Dokumentation an, um zusätzliche Formate zu verarbeiten und erweiterte Funktionen in Ihre Anwendung zu integrieren.
 
 ## Ressourcen
 

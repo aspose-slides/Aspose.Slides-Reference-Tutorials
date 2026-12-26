@@ -192,5 +192,5 @@ Ya domina el acceso y la modificación de controles ActiveX en PowerPoint con As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   Aspose.Slides para .NET es una biblioteca que permite a los desarrolladores crear, editar y manipular presentaciones de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides para .NET?**  
+Aspose.Slides para .NET es una biblioteca que permite a los desarrolladores crear, editar y manipular presentaciones de PowerPoint mediante programación.

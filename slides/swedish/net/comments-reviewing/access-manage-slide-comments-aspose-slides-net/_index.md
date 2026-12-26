@@ -138,16 +138,20 @@ För att fortsätta utforska, överväg att integrera den här funktionen i stö
 
 ## FAQ-sektion
 
-1. **Vad händer om min presentation inte har några kommentarer?**
-   - De `commentAuthors` Samlingen kommer att vara tom, så se till att kontrollera antalet innan du bearbetar.
-2. **Hur kan jag hantera undantag när jag öppnar filer?**
-   - Använd try-catch-block runt filåtkomstkod för att hantera potentiella IO-fel på ett smidigt sätt.
-3. **Kan Aspose.Slides bearbeta presentationer i batchläge?**
-   - Ja, du kan iterera över en katalog med presentationsfiler och tillämpa samma logik.
-4. **Finns det en gräns för antalet kommentarer som kan behandlas?**
-   - Medan Aspose.Slides hanterar stora dokument effektivt, kan bearbetning av extremt höga volymer kräva optimeringsstrategier.
-5. **Var kan jag hitta fler exempel för Aspose.Slides?**
-   - Checka ut [Asposes dokumentation](https://reference.aspose.com/slides/net/) och forum för omfattande guider och stöd från communityt.
+**Vad händer om min presentation inte har några kommentarer?**  
+De `commentAuthors` Samlingen kommer att vara tom, så se till att kontrollera antalet innan du bearbetar.
+
+**Hur kan jag hantera undantag när jag öppnar filer?**  
+Använd try-catch-block runt filåtkomstkod för att hantera potentiella IO-fel på ett smidigt sätt.
+
+**Kan Aspose.Slides bearbeta presentationer i batchläge?**  
+Ja, du kan iterera över en katalog med presentationsfiler och tillämpa samma logik.
+
+**Finns det en gräns för antalet kommentarer som kan behandlas?**  
+Medan Aspose.Slides hanterar stora dokument effektivt, kan bearbetning av extremt höga volymer kräva optimeringsstrategier.
+
+**Var kan jag hitta fler exempel för Aspose.Slides?**  
+Checka ut [Asposes dokumentation](https://reference.aspose.com/slides/net/) och forum för omfattande guider och stöd från communityt.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

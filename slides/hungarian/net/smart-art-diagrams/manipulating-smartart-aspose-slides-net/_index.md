@@ -138,20 +138,21 @@ Az Aspose.Slides használatakor a teljesítmény optimalizálása érdekében ve
 Ebben az oktatóanyagban megtanultad, hogyan kezelheted a SmartArt elemeket .NET prezentációkban az Aspose.Slides segítségével. A fájlok betöltésétől a javított munkád mentéséig ezek a készségek hatékonyabb és vizuálisan vonzóbb prezentációk készítéséhez segítenek. Folytasd a könyvtár egyéb funkcióinak felfedezését a következő weboldalak meglátogatásával: [dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?** 
-   .NET-keretrendszer 4.6.1-es vagy újabb verzióját igényli.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   Igen, de a funkciók és a méret tekintetében vannak korlátozások.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+.NET-keretrendszer 4.6.1-es vagy újabb verzióját igényli.
 
-3. **Hogyan forgathatom el a SmartArt alakzatokat?**
-   Használd a `Rotation` egy alakzat tulajdonsága a SmartArt objektumon belül.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de a funkciók és a méret tekintetében vannak korlátozások.
 
-4. **Lehetséges több alakzatot egyszerre mozgatni az Aspose.Slides-ban?**
-   Nem közvetlenül; minden egyes alakzaton egyenként kell végigmenni.
+**Hogyan forgathatom el a SmartArt alakzatokat?**  
+Használd a `Rotation` egy alakzat tulajdonsága a SmartArt objektumon belül.
 
-5. **Integrálhatom az Aspose.Slides-t más könyvtárakkal a kibővített funkcionalitás érdekében?**
-   Igen, az integráció számos .NET-kompatibilis könyvtárral megvalósítható.
+**Lehetséges több alakzatot egyszerre mozgatni az Aspose.Slides-ban?**  
+Nem közvetlenül; minden egyes alakzaton egyenként kell végigmenni.
+
+**Integrálhatom az Aspose.Slides-t más könyvtárakkal a kibővített funkcionalitás érdekében?**  
+Igen, az integráció számos .NET-kompatibilis könyvtárral megvalósítható.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

@@ -146,16 +146,20 @@ Wir empfehlen Ihnen, diese Techniken in Ihren Projekten zu implementieren und di
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass Schriftarten korrekt entfernt werden?**
-   Überprüfen Sie die Entfernung, indem Sie nach der Ausführung die Liste der eingebetteten Schriftarten überprüfen `remove_embedded_font()`.
-2. **Kann diese Methode auch für PDFs verwendet werden?**
-   Ja, Aspose.Slides unterstützt ähnliche Vorgänge für PDF-Dokumente, obwohl möglicherweise zusätzliche Schritte erforderlich sind.
-3. **Was passiert, wenn beim Entfernen der Schriftart Fehler auftreten?**
-   Stellen Sie sicher, dass die Präsentationsdatei nicht beschädigt ist und dass Sie über die erforderlichen Berechtigungen zum Ändern verfügen.
-4. **Gibt es eine Begrenzung für die Anzahl der Schriftarten, die ich einbetten kann?**
-   Obwohl Aspose.Slides keine strengen Beschränkungen vorgibt, kann das Einbetten zu vieler Schriftarten die Leistung beeinträchtigen und die Dateigröße erhöhen.
-5. **Wie behebe ich Probleme bei der Schriftartdarstellung?**
-   Suchen Sie in der Aspose.Slides-Bibliothek nach Updates und konsultieren Sie die Supportforen für spezifische Anleitungen.
+**Wie stelle ich sicher, dass Schriftarten korrekt entfernt werden?**  
+Überprüfen Sie die Entfernung, indem Sie nach der Ausführung die Liste der eingebetteten Schriftarten überprüfen `remove_embedded_font()`.
+
+**Kann diese Methode auch für PDFs verwendet werden?**  
+Ja, Aspose.Slides unterstützt ähnliche Vorgänge für PDF-Dokumente, obwohl möglicherweise zusätzliche Schritte erforderlich sind.
+
+**Was passiert, wenn beim Entfernen der Schriftart Fehler auftreten?**  
+Stellen Sie sicher, dass die Präsentationsdatei nicht beschädigt ist und dass Sie über die erforderlichen Berechtigungen zum Ändern verfügen.
+
+**Gibt es eine Begrenzung für die Anzahl der Schriftarten, die ich einbetten kann?**  
+Obwohl Aspose.Slides keine strengen Beschränkungen vorgibt, kann das Einbetten zu vieler Schriftarten die Leistung beeinträchtigen und die Dateigröße erhöhen.
+
+**Wie behebe ich Probleme bei der Schriftartdarstellung?**  
+Suchen Sie in der Aspose.Slides-Bibliothek nach Updates und konsultieren Sie die Supportforen für spezifische Anleitungen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Python .NET Dokumentation](https://reference.aspose.com/slides/python-net/)

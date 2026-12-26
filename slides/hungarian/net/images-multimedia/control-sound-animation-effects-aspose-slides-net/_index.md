@@ -140,11 +140,21 @@ Most már elsajátítottad, hogyan vezérelheted a hangot animációs effektusok
 Nyugodtan alkalmazd ezeket a megoldásokat a projektjeidben, és oszd meg velünk a visszajelzéseidet vagy kérdéseidet!
 
 ## GYIK szekció
-1. **Mi a `StopPreviousSound` ingatlan?** Leállítja az előző hangokat, amikor egy új animációs effektus aktiválódik egy dián.
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?** Használat `.NET CLI`, a Package Manager Console-t vagy a NuGet felhasználói felületét, ahogy az útmutató korábbi részében is látható.
-3. **Tud `StopPreviousSound` mindenféle hanggal használható?** Igen, a dián lévő animációs effektusokhoz társított hangokkal működik.
-4. **Hol találok további forrásokat az Aspose.Slides-hez?** Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és egyéb megadott forráslinkek.
-5. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?** Győződjön meg arról, hogy minden fájlútvonal helyes, és ellenőrizze az engedélyeit a megadott könyvtárba való fájlok írásához.
+
+**Mi a `StopPreviousSound` ingatlan?**  
+Leállítja az előző hangokat, amikor egy új animációs effektus aktiválódik egy dián.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használat `.NET CLI`, a Package Manager Console-t vagy a NuGet felhasználói felületét, ahogy az útmutató korábbi részében is látható.
+
+**Tud `StopPreviousSound` mindenféle hanggal használható?**  
+Igen, a dián lévő animációs effektusokhoz társított hangokkal működik.
+
+**Hol találok további forrásokat az Aspose.Slides-hez?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és egyéb megadott forráslinkek.
+
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy minden fájlútvonal helyes, és ellenőrizze az engedélyeit a megadott könyvtárba való fájlok írásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

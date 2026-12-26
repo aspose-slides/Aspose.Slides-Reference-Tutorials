@@ -129,16 +129,20 @@ Dlaczego nie spróbować wdrożyć tego rozwiązania w swoim kolejnym projekcie 
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel oznaczania kształtu jako dekoracyjnego?**
-   - Gwarantuje, że elementy wizualne nie będą kolidować z czytnikami ekranu, zwiększając dostępność.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję, aby poznać jego możliwości.
-3. **Jak mogę zapewnić dostępność mojej prezentacji?**
-   - Oznacz zbędne kształty jako dekoracyjne i przetestuj swoje prezentacje za pomocą narzędzi ułatwiających dostęp.
-4. **A co jeśli ścieżka wyjściowa nie istnieje?**
-   - Upewnij się, że katalog określony w `outFilePath` istnieje lub utwórz go przed zapisaniem.
-5. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, stosując odpowiednie techniki zarządzania pamięcią, można efektywnie pracować na dużych plikach.
+**Jaki jest cel oznaczania kształtu jako dekoracyjnego?**  
+Gwarantuje, że elementy wizualne nie będą kolidować z czytnikami ekranu, zwiększając dostępność.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję, aby poznać jego możliwości.
+
+**Jak mogę zapewnić dostępność mojej prezentacji?**  
+Oznacz zbędne kształty jako dekoracyjne i przetestuj swoje prezentacje za pomocą narzędzi ułatwiających dostęp.
+
+**A co jeśli ścieżka wyjściowa nie istnieje?**  
+Upewnij się, że katalog określony w `outFilePath` istnieje lub utwórz go przed zapisaniem.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, stosując odpowiednie techniki zarządzania pamięcią, można efektywnie pracować na dużych plikach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

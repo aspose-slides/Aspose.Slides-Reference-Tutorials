@@ -146,16 +146,20 @@ Explore outros recursos do Aspose.Slides para personalizar ainda mais suas apres
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor versão do Python para usar o Aspose.Slides?**
-   - Python 3.6 ou posterior é recomendado para compatibilidade.
-2. **Posso animar gráficos em arquivos do PowerPoint existentes?**
-   - Sim, você pode carregar e modificar apresentações existentes, conforme mostrado neste tutorial.
-3. **Como obtenho uma licença para o Aspose.Slides?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) ou compre uma licença completa no site deles.
-4. **E se meu gráfico não for a primeira forma no slide?**
-   - Ajuste o `shapes` índice para direcionar seu gráfico específico.
-5. **Como lidar com erros durante a animação?**
-   - Certifique-se de que seus caminhos e índices estejam corretos e consulte a documentação do Aspose para obter dicas de solução de problemas.
+**Qual é a melhor versão do Python para usar o Aspose.Slides?**  
+Python 3.6 ou posterior é recomendado para compatibilidade.
+
+**Posso animar gráficos em arquivos do PowerPoint existentes?**  
+Sim, você pode carregar e modificar apresentações existentes, conforme mostrado neste tutorial.
+
+**Como obtenho uma licença para o Aspose.Slides?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) ou compre uma licença completa no site deles.
+
+**E se meu gráfico não for a primeira forma no slide?**  
+Ajuste o `shapes` índice para direcionar seu gráfico específico.
+
+**Como lidar com erros durante a animação?**  
+Certifique-se de que seus caminhos e índices estejam corretos e consulte a documentação do Aspose para obter dicas de solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

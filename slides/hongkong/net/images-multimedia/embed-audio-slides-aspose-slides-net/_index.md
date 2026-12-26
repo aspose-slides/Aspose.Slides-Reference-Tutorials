@@ -139,16 +139,20 @@ using (FileStream fs = new FileStream(mediaFile, FileMode.Open))
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.Slides 嵌入視訊和音訊嗎？**
-   - 是的，你可以使用類似方法添加視訊幀 `AddVideoFrameEmbedded` 方法。
-2. **嵌入音訊支援哪些格式？**
-   - 通常支援 MP3 和 WAV 等常見格式。
-3. **文件操作過程中出現異常如何處理？**
-   - 使用 try-catch 區塊來管理與檔案存取或 I/O 問題相關的異常。
-4. **是否可以針對多個簡報自動執行此程序？**
-   - 是的，您可以循環遍歷演示文件集合併應用相同的邏輯。
-5. **Aspose.Slides 可以在任何 .NET 環境中運作嗎？**
-   - 它支援各種版本的 .NET Framework 和 .NET Core，使其能夠適用於不同的環境。
+**我可以使用 Aspose.Slides 嵌入視訊和音訊嗎？**  
+是的，你可以使用類似方法添加視訊幀 `AddVideoFrameEmbedded` 方法。
+
+**嵌入音訊支援哪些格式？**  
+通常支援 MP3 和 WAV 等常見格式。
+
+**文件操作過程中出現異常如何處理？**  
+使用 try-catch 區塊來管理與檔案存取或 I/O 問題相關的異常。
+
+**是否可以針對多個簡報自動執行此程序？**  
+是的，您可以循環遍歷演示文件集合併應用相同的邏輯。
+
+**Aspose.Slides 可以在任何 .NET 環境中運作嗎？**  
+它支援各種版本的 .NET Framework 和 .NET Core，使其能夠適用於不同的環境。
 
 ## 資源
 

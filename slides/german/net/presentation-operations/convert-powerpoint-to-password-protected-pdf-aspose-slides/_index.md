@@ -126,16 +126,21 @@ Sie haben nun gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für
 - Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für erweiterte Funktionen.
 
 ## FAQ-Bereich
-1. **Kann ich diese Funktion mit einer temporären Lizenz testen?**
-   - Ja, erwerben Sie eine temporäre Lizenz von der Aspose-Website, um die Funktionen ohne Einschränkungen zu erkunden.
-2. **Ist es möglich, für verschiedene Teile des PDFs unterschiedliche Passwörter festzulegen?**
-   - Derzeit ermöglicht Aspose.Slides die Festlegung eines Kennworts für das gesamte Dokument.
-3. **Welche Dateiformate werden von Aspose.Slides unterstützt?**
-   - Unterstützt verschiedene Formate, einschließlich PPTX und ODP.
-4. **Wie kann ich mit dieser Bibliothek große Präsentationen effizient bewältigen?**
-   - Nutzen Sie Speicherverwaltungspraktiken und entsorgen Sie Objekte umgehend, um Ressourcen effektiv zu verwalten.
-5. **Kann diese Funktion in Webanwendungen integriert werden?**
-   - Ja, Aspose.Slides kann in ASP.NET-Anwendungen zur serverseitigen Verarbeitung von Präsentationsdateien verwendet werden.
+
+**Kann ich diese Funktion mit einer temporären Lizenz testen?**  
+Ja, erwerben Sie eine temporäre Lizenz von der Aspose-Website, um die Funktionen ohne Einschränkungen zu erkunden.
+
+**Ist es möglich, für verschiedene Teile des PDFs unterschiedliche Passwörter festzulegen?**  
+Derzeit ermöglicht Aspose.Slides die Festlegung eines Kennworts für das gesamte Dokument.
+
+**Welche Dateiformate werden von Aspose.Slides unterstützt?**  
+Unterstützt verschiedene Formate, einschließlich PPTX und ODP.
+
+**Wie kann ich mit dieser Bibliothek große Präsentationen effizient bewältigen?**  
+Nutzen Sie Speicherverwaltungspraktiken und entsorgen Sie Objekte umgehend, um Ressourcen effektiv zu verwalten.
+
+**Kann diese Funktion in Webanwendungen integriert werden?**  
+Ja, Aspose.Slides kann in ASP.NET-Anwendungen zur serverseitigen Verarbeitung von Präsentationsdateien verwendet werden.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/net/)

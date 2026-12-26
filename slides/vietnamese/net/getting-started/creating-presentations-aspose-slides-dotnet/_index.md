@@ -124,16 +124,21 @@ Bạn đã học cách thiết lập thư mục và tạo bản trình bày bằ
 Sẵn sàng để tiến xa hơn? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?** 
-   Có, nhưng bạn sẽ gặp phải những hạn chế khi đánh giá.
-2. **Làm thế nào để cập nhật Aspose.Slides sau khi cài đặt?**
-   Sử dụng trình quản lý gói để tìm và cài đặt bản cập nhật.
-3. **Aspose.Slides có thể lưu bài thuyết trình ở những định dạng nào?**
-   Nhiều định dạng khác nhau bao gồm .pptx, .pdf, v.v.
-4. **Việc tạo thư mục bằng phương pháp này có an toàn không?**
-   Có, nó kiểm tra sự tồn tại trước khi tạo, tránh lỗi.
-5. **Tôi có thể tự động cập nhật bản trình bày bằng Aspose.Slides không?**
-   Hoàn toàn có thể! Tự động sửa đổi slide và lưu khi cần.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng bạn sẽ gặp phải những hạn chế khi đánh giá.
+
+**Làm thế nào để cập nhật Aspose.Slides sau khi cài đặt?**  
+Sử dụng trình quản lý gói để tìm và cài đặt bản cập nhật.
+
+**Aspose.Slides có thể lưu bài thuyết trình ở những định dạng nào?**  
+Nhiều định dạng khác nhau bao gồm .pptx, .pdf, v.v.
+
+**Việc tạo thư mục bằng phương pháp này có an toàn không?**  
+Có, nó kiểm tra sự tồn tại trước khi tạo, tránh lỗi.
+
+**Tôi có thể tự động cập nhật bản trình bày bằng Aspose.Slides không?**  
+Hoàn toàn có thể! Tự động sửa đổi slide và lưu khi cần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

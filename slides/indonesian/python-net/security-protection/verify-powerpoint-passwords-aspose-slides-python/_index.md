@@ -123,16 +123,21 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur yang ditawarkan oleh Aspose.S
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi ini dapat memperlancar alur kerja Anda!
 
 ## Bagian FAQ
-1. **Bagaimana jika file presentasi tidak ditemukan?**
-   - Pastikan jalurnya benar, dan periksa kesalahan ketik atau masalah izin yang dapat mencegah akses ke berkas.
-2. **Bisakah saya menggunakan Aspose.Slides dengan pustaka Python lainnya?**
-   - Ya! Anda dapat mengintegrasikan Aspose.Slides dengan berbagai pustaka Python seperti Pandas untuk manipulasi data atau Flask untuk aplikasi web.
-3. **Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**
-   - Optimalkan penggunaan memori dengan segera melepaskan sumber daya dan pertimbangkan untuk memproses file dalam potongan yang lebih kecil jika berlaku.
-4. **Apakah mungkin untuk mengotomatiskan perubahan kata sandi menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menggunakan metode tambahan yang disediakan oleh perpustakaan untuk mengubah kata sandi secara terprogram setelah memverifikasinya.
-5. **Apa saja kesalahan umum saat pengaturan Aspose.Slides Python?**
-   - Masalah umum meliputi dependensi yang hilang atau jalur instalasi yang salah. Pastikan semua langkah dalam panduan pengaturan diikuti dengan benar.
+
+**Bagaimana jika file presentasi tidak ditemukan?**  
+Pastikan jalurnya benar, dan periksa kesalahan ketik atau masalah izin yang dapat mencegah akses ke berkas.
+
+**Bisakah saya menggunakan Aspose.Slides dengan pustaka Python lainnya?**  
+Ya! Anda dapat mengintegrasikan Aspose.Slides dengan berbagai pustaka Python seperti Pandas untuk manipulasi data atau Flask untuk aplikasi web.
+
+**Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**  
+Optimalkan penggunaan memori dengan segera melepaskan sumber daya dan pertimbangkan untuk memproses file dalam potongan yang lebih kecil jika berlaku.
+
+**Apakah mungkin untuk mengotomatiskan perubahan kata sandi menggunakan Aspose.Slides?**  
+Ya, Anda dapat menggunakan metode tambahan yang disediakan oleh perpustakaan untuk mengubah kata sandi secara terprogram setelah memverifikasinya.
+
+**Apa saja kesalahan umum saat pengaturan Aspose.Slides Python?**  
+Masalah umum meliputi dependensi yang hilang atau jalur instalasi yang salah. Pastikan semua langkah dalam panduan pengaturan diikuti dengan benar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

@@ -146,20 +146,21 @@ Tebrikler! Aspose.Slides for Python kullanarak PowerPoint'te şekillere eğim ef
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides Python ne için kullanılır?**
-   - PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için tasarlanmış, slayt oluşturmayı otomatikleştirmenize ve görsel efektleri geliştirmenize olanak tanıyan bir kütüphanedir.
 
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip paket yöneticisini kullanın: `pip install aspose.slides`.
+**Aspose.Slides Python ne için kullanılır?**  
+PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için tasarlanmış, slayt oluşturmayı otomatikleştirmenize ve görsel efektleri geliştirmenize olanak tanıyan bir kütüphanedir.
 
-3. **Aspose.Slides'ı kullanarak başka 3D efektler uygulayabilir miyim?**
-   - Evet, eğim efektlerinin yanı sıra slaytlarınızı özelleştirmek için çeşitli 3B formatlarını ve ön ayarları keşfedebilirsiniz.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip paket yöneticisini kullanın: `pip install aspose.slides`.
 
-4. **Aspose.Slides'ın tüm işlevlerini kullanabilmek için lisansa ihtiyaç var mı?**
-   - Kütüphaneyi deneme modunda kısıtlamalarla kullanabilirsiniz ancak lisans satın alarak tüm potansiyelini ortaya çıkarabilirsiniz.
+**Aspose.Slides'ı kullanarak başka 3D efektler uygulayabilir miyim?**  
+Evet, eğim efektlerinin yanı sıra slaytlarınızı özelleştirmek için çeşitli 3B formatlarını ve ön ayarları keşfedebilirsiniz.
 
-5. **Şekil oluşturmayla ilgili sorunları nasıl giderebilirim?**
-   - Tüm kütüphanelerin doğru şekilde yüklendiğinden ve Python ortamınızın düzgün şekilde ayarlandığından emin olun. Kodunuzda herhangi bir yazım veya sözdizimi hatası olup olmadığını kontrol edin.
+**Aspose.Slides'ın tüm işlevlerini kullanabilmek için lisansa ihtiyaç var mı?**  
+Kütüphaneyi deneme modunda kısıtlamalarla kullanabilirsiniz ancak lisans satın alarak tüm potansiyelini ortaya çıkarabilirsiniz.
+
+**Şekil oluşturmayla ilgili sorunları nasıl giderebilirim?**  
+Tüm kütüphanelerin doğru şekilde yüklendiğinden ve Python ortamınızın düzgün şekilde ayarlandığından emin olun. Kodunuzda herhangi bir yazım veya sözdizimi hatası olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

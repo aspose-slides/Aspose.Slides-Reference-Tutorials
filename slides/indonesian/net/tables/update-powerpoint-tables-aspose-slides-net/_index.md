@@ -142,20 +142,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memperbarui tabel PowerPoint sec
 **Ajakan Bertindak**:Coba terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
 
-2. **Bisakah saya memperbarui beberapa tabel sekaligus?**
-   - Ya, ulangi semua slide dan bentuk untuk menemukan dan memperbarui setiap tabel satu per satu.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
 
-3. **Bagaimana jika presentasi saya tidak memiliki tabel?**
-   - Pastikan kode Anda memeriksa null sebelum mencoba pembaruan.
+**Bisakah saya memperbarui beberapa tabel sekaligus?**  
+Ya, ulangi semua slide dan bentuk untuk menemukan dan memperbarui setiap tabel satu per satu.
 
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Aplikasi ini menawarkan uji coba gratis; namun, fitur lengkapnya memerlukan pembelian atau perolehan lisensi sementara.
+**Bagaimana jika presentasi saya tidak memiliki tabel?**  
+Pastikan kode Anda memeriksa null sebelum mencoba pembaruan.
 
-5. **Bisakah saya memformat sel tabel dengan Aspose.Slides?**
-   - Ya, Anda dapat menerapkan berbagai opsi pemformatan seperti ukuran font dan warna menggunakan API perpustakaan.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Aplikasi ini menawarkan uji coba gratis; namun, fitur lengkapnya memerlukan pembelian atau perolehan lisensi sementara.
+
+**Bisakah saya memformat sel tabel dengan Aspose.Slides?**  
+Ya, Anda dapat menerapkan berbagai opsi pemformatan seperti ukuran font dan warna menggunakan API perpustakaan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

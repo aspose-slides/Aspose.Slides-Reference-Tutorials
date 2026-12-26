@@ -115,16 +115,21 @@ Wir haben erläutert, wie Sie JavaScript-Links in PowerPoint-Exporten mit Aspose
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Projekt!
 
 ## FAQ-Bereich
-1. **Kann ich andere Linktypen in meiner Präsentation überspringen?**
-   - Derzeit ist diese Option auf JavaScript-Links beschränkt. Sie können jedoch auch andere Aspose.Slides-Einstellungen ausprobieren, um eine umfassendere Kontrolle über den Inhalt zu erhalten.
-2. **Was passiert, wenn beim Export Fehler auftreten?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihre Bibliotheksversion die Funktion unterstützt. Detaillierte Informationen finden Sie in den Fehlerprotokollen.
-3. **Ist diese Funktion in allen Versionen von Aspose.Slides verfügbar?**
-   - Die Verfügbarkeit der Funktionen kann variieren. Weitere Informationen zu den unterstützten Funktionen finden Sie in den neuesten Versionshinweisen.
-4. **Wie verbessert das Überspringen von Links die Leistung?**
-   - Reduziert Dateigröße und Komplexität, was zu schnelleren Ladezeiten und einem reibungsloseren Benutzererlebnis führt.
-5. **Kann ich mehrere Exportoptionen gleichzeitig anwenden?**
-   - Ja, Sie können verschiedene konfigurieren `PptxOptions` Einstellungen, um Ihren Exportvorgang genau anzupassen.
+
+**Kann ich andere Linktypen in meiner Präsentation überspringen?**  
+Derzeit ist diese Option auf JavaScript-Links beschränkt. Sie können jedoch auch andere Aspose.Slides-Einstellungen ausprobieren, um eine umfassendere Kontrolle über den Inhalt zu erhalten.
+
+**Was passiert, wenn beim Export Fehler auftreten?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Ihre Bibliotheksversion die Funktion unterstützt. Detaillierte Informationen finden Sie in den Fehlerprotokollen.
+
+**Ist diese Funktion in allen Versionen von Aspose.Slides verfügbar?**  
+Die Verfügbarkeit der Funktionen kann variieren. Weitere Informationen zu den unterstützten Funktionen finden Sie in den neuesten Versionshinweisen.
+
+**Wie verbessert das Überspringen von Links die Leistung?**  
+Reduziert Dateigröße und Komplexität, was zu schnelleren Ladezeiten und einem reibungsloseren Benutzererlebnis führt.
+
+**Kann ich mehrere Exportoptionen gleichzeitig anwenden?**  
+Ja, Sie können verschiedene konfigurieren `PptxOptions` Einstellungen, um Ihren Exportvorgang genau anzupassen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

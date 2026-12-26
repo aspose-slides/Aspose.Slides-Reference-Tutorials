@@ -160,16 +160,21 @@ Sekarang Anda memiliki pengetahuan untuk membuat slide presentasi profesional me
 Apa selanjutnya? Coba perluas fungsi ini dengan menambahkan tata letak slide yang lebih kompleks atau mengintegrasikan masukan pengguna untuk pembuatan konten yang dinamis.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani berkas presentasi besar secara efisien?**
-   - Gunakan teknik manajemen memori seperti pembuangan objek untuk mengoptimalkan kinerja.
-2. **Bisakah saya menyesuaikan tampilan slide saya lebih lanjut?**
-   - Ya, jelajahi opsi pemformatan tambahan dalam dokumentasi Aspose.Slides.
-3. **Apakah mungkin untuk mengekspor presentasi ke format lain?**
-   - Tentu saja! Lihat saja [Opsi Ekspor Aspose.Slides](https://reference.aspose.com/slides/net/).
-4. **Di mana saya dapat menemukan lebih banyak contoh dan tutorial?**
-   - Kunjungi dokumentasi Aspose di [Dokumentasi](https://reference.aspose.com/slides/net/).
-5. **Bagaimana jika saya mengalami kesalahan saat menyimpan presentasi?**
-   - Pastikan direktori dokumen Anda diatur dengan benar dan dapat ditulis.
+
+**Bagaimana cara menangani berkas presentasi besar secara efisien?**  
+Gunakan teknik manajemen memori seperti pembuangan objek untuk mengoptimalkan kinerja.
+
+**Bisakah saya menyesuaikan tampilan slide saya lebih lanjut?**  
+Ya, jelajahi opsi pemformatan tambahan dalam dokumentasi Aspose.Slides.
+
+**Apakah mungkin untuk mengekspor presentasi ke format lain?**  
+Tentu saja! Lihat saja [Opsi Ekspor Aspose.Slides](https://reference.aspose.com/slides/net/).
+
+**Di mana saya dapat menemukan lebih banyak contoh dan tutorial?**  
+Kunjungi dokumentasi Aspose di [Dokumentasi](https://reference.aspose.com/slides/net/).
+
+**Bagaimana jika saya mengalami kesalahan saat menyimpan presentasi?**  
+Pastikan direktori dokumen Anda diatur dengan benar dan dapat ditulis.
 
 ## Sumber daya
 - **[Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)**

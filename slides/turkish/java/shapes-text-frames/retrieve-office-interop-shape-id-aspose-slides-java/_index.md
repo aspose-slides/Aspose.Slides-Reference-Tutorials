@@ -136,20 +136,20 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
 
-1. **Office Interop Şekil Kimliklerini almanın amacı nedir?**
-   - Bir PowerPoint sunumundaki şekilleri programlı olarak benzersiz şekilde tanımlamak ve düzenlemek.
+**Office Interop Şekil Kimliklerini almanın amacı nedir?**  
+Bir PowerPoint sunumundaki şekilleri programlı olarak benzersiz şekilde tanımlamak ve düzenlemek.
 
-2. **Aspose.Slides for Java ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve kaynakları derhal elden çıkarın.
+**Aspose.Slides for Java ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Verimli bellek yönetim tekniklerini kullanın ve kaynakları derhal elden çıkarın.
 
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya daha uzun süreli değerlendirme için geçici lisans talebinde bulunabilirsiniz.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya daha uzun süreli değerlendirme için geçici lisans talebinde bulunabilirsiniz.
 
-4. **Aspose.Slides kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Yapı yapılandırmanızda yanlış bağımlılıklar ve JDK ile Aspose.Slides arasında sürüm uyuşmazlıkları var.
+**Aspose.Slides kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Yapı yapılandırmanızda yanlış bağımlılıklar ve JDK ile Aspose.Slides arasında sürüm uyuşmazlıkları var.
 
-5. **Aspose.Slides'ı mevcut bir Java uygulamasına nasıl entegre edebilirim?**
-   - Kütüphaneyi Maven, Gradle veya doğrudan indirme yoluyla bir bağımlılık olarak ekleyin, ardından başlatın `Presentation` Dosyalarınızla sınıfa gelin.
+**Aspose.Slides'ı mevcut bir Java uygulamasına nasıl entegre edebilirim?**  
+Kütüphaneyi Maven, Gradle veya doğrudan indirme yoluyla bir bağımlılık olarak ekleyin, ardından başlatın `Presentation` Dosyalarınızla sınıfa gelin.
 
 ## Kaynaklar
 

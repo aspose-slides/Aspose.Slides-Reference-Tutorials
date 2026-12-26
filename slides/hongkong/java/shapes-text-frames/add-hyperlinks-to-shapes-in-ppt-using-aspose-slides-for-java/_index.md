@@ -176,20 +176,20 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Java？**
-   - 它是一個庫，可讓您使用 Java 以程式設計方式處理 PowerPoint 簡報。
+**什麼是 Aspose.Slides for Java？**  
+它是一個庫，可讓您使用 Java 以程式設計方式處理 PowerPoint 簡報。
 
-2. **如何在形狀中的文字中新增超連結？**
-   - 使用 `setHyperlinkClick` 方法應用於自選圖形中的部分文字。
+**如何在形狀中的文字中新增超連結？**  
+使用 `setHyperlinkClick` 方法應用於自選圖形中的部分文字。
 
-3. **我可以連結到外部 URL 嗎？**
-   - 是的，您可以將任何有效的 URL 設定為形狀文字的超連結目標。
+**我可以連結到外部 URL 嗎？**  
+是的，您可以將任何有效的 URL 設定為形狀文字的超連結目標。
 
-4. **如果我的簡報無法正確保存怎麼辦？**
-   - 確保輸出目錄可存取且可寫入。檢查保存過程中是否有異常。
+**如果我的簡報無法正確保存怎麼辦？**  
+確保輸出目錄可存取且可寫入。檢查保存過程中是否有異常。
 
-5. **如何管理 Aspose.Slides 許可證？**
-   - 透過 Aspose 網站取得臨時或完整許可證，以解鎖完整功能，而不受試用限制。
+**如何管理 Aspose.Slides 許可證？**  
+透過 Aspose 網站取得臨時或完整許可證，以解鎖完整功能，而不受試用限制。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

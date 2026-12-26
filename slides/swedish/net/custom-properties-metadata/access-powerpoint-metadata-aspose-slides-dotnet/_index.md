@@ -134,16 +134,21 @@ I den här handledningen utforskade vi hur man får åtkomst till inbyggda prese
 - Utforska andra funktioner i Aspose.Slides för att ytterligare förbättra dina presentationer programmatiskt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett bibliotek som låter utvecklare hantera PowerPoint-filer i .NET-applikationer, inklusive att skapa, redigera och konvertera presentationer.
-2. **Hur kommer jag igång med Aspose.Slides för .NET?**
-   - Installera biblioteket via NuGet Package Manager eller med hjälp av .NET CLI-kommandona som anges ovan.
-3. **Kan jag komma åt anpassade egenskaper i PPTX-filer?**
-   - Ja, Aspose.Slides stöder åtkomst till både inbyggda och anpassade dokumentegenskaper.
-4. **Vilka är några vanliga användningsområden för att komma åt presentationsegenskaper?**
-   - Använd den för spårning av dokumentversioner, metadataanalys eller integrering med andra företagssystem.
-5. **Finns det några begränsningar för den kostnadsfria provversionen av Aspose.Slides?**
-   - Den kostnadsfria provperioden låter dig testa funktioner men kan ha användningsbegränsningar som vattenstämplar på utdatafiler.
+
+**Vad är Aspose.Slides för .NET?**  
+Ett bibliotek som låter utvecklare hantera PowerPoint-filer i .NET-applikationer, inklusive att skapa, redigera och konvertera presentationer.
+
+**Hur kommer jag igång med Aspose.Slides för .NET?**  
+Installera biblioteket via NuGet Package Manager eller med hjälp av .NET CLI-kommandona som anges ovan.
+
+**Kan jag komma åt anpassade egenskaper i PPTX-filer?**  
+Ja, Aspose.Slides stöder åtkomst till både inbyggda och anpassade dokumentegenskaper.
+
+**Vilka är några vanliga användningsområden för att komma åt presentationsegenskaper?**  
+Använd den för spårning av dokumentversioner, metadataanalys eller integrering med andra företagssystem.
+
+**Finns det några begränsningar för den kostnadsfria provversionen av Aspose.Slides?**  
+Den kostnadsfria provperioden låter dig testa funktioner men kan ha användningsbegränsningar som vattenstämplar på utdatafiler.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/)

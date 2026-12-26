@@ -126,20 +126,20 @@ Waarom probeert u deze oplossingen niet eens toe te passen in uw volgende presen
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige .NET-bibliotheek voor het programmatisch werken met PowerPoint-presentaties.
-   
-2. **Hoe zorg ik ervoor dat lettertypen beschikbaar zijn op verschillende systemen?**
-   - Door lettertypemappen op te halen en te beheren zoals gedemonstreerd.
-   
-3. **Kan ik aangepaste lettertypen gebruiken die niet standaard op het systeem zijn geïnstalleerd?**
-   - Ja, u kunt externe lettertypemappen opgeven met behulp van `FontsLoader.GetFontFolders()`.
+**Wat is Aspose.Slides?**  
+Een krachtige .NET-bibliotheek voor het programmatisch werken met PowerPoint-presentaties.
 
-4. **Wat als Aspose.Slides een bepaald lettertype niet kan vinden?**
-   - Controleer of het lettertypepad correct is toegevoegd en toegankelijk is.
-   
-5. **Hoe beheer ik de prestaties bij het verwerken van veel lettertypen?**
-   - Laad de benodigde lettertypen vooraf, houd uw bibliotheken up-to-date en beheer het geheugen efficiënt.
+**Hoe zorg ik ervoor dat lettertypen beschikbaar zijn op verschillende systemen?**  
+Door lettertypemappen op te halen en te beheren zoals gedemonstreerd.
+
+**Kan ik aangepaste lettertypen gebruiken die niet standaard op het systeem zijn geïnstalleerd?**  
+Ja, u kunt externe lettertypemappen opgeven met behulp van `FontsLoader.GetFontFolders()`.
+
+**Wat als Aspose.Slides een bepaald lettertype niet kan vinden?**  
+Controleer of het lettertypepad correct is toegevoegd en toegankelijk is.
+
+**Hoe beheer ik de prestaties bij het verwerken van veel lettertypen?**  
+Laad de benodigde lettertypen vooraf, houd uw bibliotheken up-to-date en beheer het geheugen efficiënt.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

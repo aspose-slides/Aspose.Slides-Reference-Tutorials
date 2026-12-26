@@ -125,16 +125,21 @@ Du har lärt dig hur man hämtar och visar effektiva duotonfärger med hjälp av
 - Överväg att automatisera skapandet av presentationer för regelbundna rapporter eller uppdateringar.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Slides?**
-   - Installera via pip och utforska [dokumentation](https://reference.aspose.com/slides/python-net/) för en omfattande guide.
-2. **Kan jag använda duotoneffekter på alla bildtyper?**
-   - Duotonseffekter kan användas för diabilder med bakgrundsbilder i bildfyllningsformat.
-3. **Vad händer om min presentation inte visar färgerna korrekt?**
-   - Se till att din presentationsfil är korrekt formaterad och stöder de funktioner som krävs.
-4. **Hur förlänger jag den kostnadsfria provlicensen?**
-   - Överväg att köpa en tillfällig eller fullständig licens för längre användning.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för samhällshjälp och expertråd.
+
+**Hur kommer jag igång med Aspose.Slides?**  
+Installera via pip och utforska [dokumentation](https://reference.aspose.com/slides/python-net/) för en omfattande guide.
+
+**Kan jag använda duotoneffekter på alla bildtyper?**  
+Duotonseffekter kan användas för diabilder med bakgrundsbilder i bildfyllningsformat.
+
+**Vad händer om min presentation inte visar färgerna korrekt?**  
+Se till att din presentationsfil är korrekt formaterad och stöder de funktioner som krävs.
+
+**Hur förlänger jag den kostnadsfria provlicensen?**  
+Överväg att köpa en tillfällig eller fullständig licens för längre användning.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för samhällshjälp och expertråd.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -148,20 +148,20 @@ Prêt à l'essayer ? Mettez en œuvre ces étapes dans votre prochain projet po
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?** 
-   Une bibliothèque qui vous permet de manipuler des présentations PowerPoint par programmation à l'aide de Python.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque qui vous permet de manipuler des présentations PowerPoint par programmation à l'aide de Python.
 
-2. **Puis-je utiliser ce code uniquement pour les diapositives existantes ?**
-   Oui, modifiez le `pres.slides[0]` ligne pour cibler un index ou un nom de diapositive différent.
+**Puis-je utiliser ce code uniquement pour les diapositives existantes ?**  
+Oui, modifiez le `pres.slides[0]` ligne pour cibler un index ou un nom de diapositive différent.
 
-3. **Comment personnaliser les styles de zone de texte ?**
-   Utilisez des propriétés et des méthodes Aspose.Slides supplémentaires pour ajuster la taille de la police, la couleur et d’autres options de formatage.
+**Comment personnaliser les styles de zone de texte ?**  
+Utilisez des propriétés et des méthodes Aspose.Slides supplémentaires pour ajuster la taille de la police, la couleur et d’autres options de formatage.
 
-4. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   Vous devrez le renouveler via le portail d'achat d'Aspose ou continuer à utiliser la version d'essai avec des limitations.
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Vous devrez le renouveler via le portail d'achat d'Aspose ou continuer à utiliser la version d'essai avec des limitations.
 
-5. **Existe-t-il des alternatives à Aspose.Slides pour Python ?**
-   D'autres bibliothèques comme `python-pptx` offrent des fonctionnalités similaires mais peuvent ne pas prendre en charge toutes les fonctionnalités fournies par Aspose.Slides.
+**Existe-t-il des alternatives à Aspose.Slides pour Python ?**  
+D'autres bibliothèques comme `python-pptx` offrent des fonctionnalités similaires mais peuvent ne pas prendre en charge toutes les fonctionnalités fournies par Aspose.Slides.
 
 ## Ressources
 

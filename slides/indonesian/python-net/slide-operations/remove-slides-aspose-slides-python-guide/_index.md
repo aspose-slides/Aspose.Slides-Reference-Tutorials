@@ -127,16 +127,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menghapus slide dari presentasi 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi presentasi PowerPoint dalam Python.
-2. **Bisakah saya menghapus beberapa slide sekaligus?**
-   - Ya, ulangi melalui `pres.slides` koleksi dan menerapkan `remove()` metode untuk setiap slide yang diinginkan.
-3. **Apakah ada batasan jumlah slide yang dapat saya proses?**
-   - Kinerja dapat bervariasi pada presentasi yang sangat besar; pantau penggunaan sumber daya sebagaimana mestinya.
-4. **Bagaimana cara menangani pengecualian saat menghapus slide?**
-   - Gunakan blok try-except untuk menangkap dan menangani kesalahan apa pun selama manipulasi slide.
-5. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Versi uji coba tersedia, tetapi fitur lengkap memerlukan lisensi.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi presentasi PowerPoint dalam Python.
+
+**Bisakah saya menghapus beberapa slide sekaligus?**  
+Ya, ulangi melalui `pres.slides` koleksi dan menerapkan `remove()` metode untuk setiap slide yang diinginkan.
+
+**Apakah ada batasan jumlah slide yang dapat saya proses?**  
+Kinerja dapat bervariasi pada presentasi yang sangat besar; pantau penggunaan sumber daya sebagaimana mestinya.
+
+**Bagaimana cara menangani pengecualian saat menghapus slide?**  
+Gunakan blok try-except untuk menangkap dan menangani kesalahan apa pun selama manipulasi slide.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Versi uji coba tersedia, tetapi fitur lengkap memerlukan lisensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

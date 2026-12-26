@@ -199,16 +199,20 @@ Klaar om het uit te proberen? Reserveer vandaag nog uw presentaties!
 
 ## FAQ-sectie
 
-1. **Hoe kan ik het encryptiewachtwoord later wijzigen?**
-   - Laad de presentatie en bel `encrypt()` met een nieuw wachtwoord en sla het vervolgens opnieuw op.
-2. **Wat moet ik doen als het pad naar mijn map spaties bevat?**
-   - Gebruik dubbele aanhalingstekens rond paden in Java-strings om spaties correct te verwerken.
-3. **Kan ik deze code integreren in bestaande Java-applicaties?**
-   - Ja, zorg ervoor dat u Aspose.Slides hebt ingesteld en deze functies indien nodig toevoegt.
-4. **Hoe beheer ik meerdere presentaties met verschillende wachtwoorden?**
-   - Implementeer een configuratiebestand of database die de presentaties toewijst aan de bijbehorende wachtwoorden.
-5. **Wat zijn de licentievereisten voor commercieel gebruik?**
-   - Voor commercieel gebruik buiten de proefperiode is een aangeschafte licentie vereist.
+**Hoe kan ik het encryptiewachtwoord later wijzigen?**  
+Laad de presentatie en bel `encrypt()` met een nieuw wachtwoord en sla het vervolgens opnieuw op.
+
+**Wat moet ik doen als het pad naar mijn map spaties bevat?**  
+Gebruik dubbele aanhalingstekens rond paden in Java-strings om spaties correct te verwerken.
+
+**Kan ik deze code integreren in bestaande Java-applicaties?**  
+Ja, zorg ervoor dat u Aspose.Slides hebt ingesteld en deze functies indien nodig toevoegt.
+
+**Hoe beheer ik meerdere presentaties met verschillende wachtwoorden?**  
+Implementeer een configuratiebestand of database die de presentaties toewijst aan de bijbehorende wachtwoorden.
+
+**Wat zijn de licentievereisten voor commercieel gebruik?**  
+Voor commercieel gebruik buiten de proefperiode is een aangeschafte licentie vereist.
 
 ## Bronnen
 

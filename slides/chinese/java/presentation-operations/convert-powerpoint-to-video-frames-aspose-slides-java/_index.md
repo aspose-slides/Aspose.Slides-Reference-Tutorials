@@ -124,16 +124,21 @@ try {
 - 探索其他 Aspose.Slides 功能，如 PDF 转换或幻灯片克隆。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 一个强大的库，专为在 Java 应用程序中管理和转换 PowerPoint 演示文稿而设计。
-2. **如何设置视频创作的每秒帧数 (FPS)？**
-   - 设置 `FPS` 初始化时将变量设置为所需的帧速率 `PresentationPlayer`。
-3. **我可以将此功能与旧版本的 JDK 一起使用吗？**
-   - 使用支持 JDK 16 或更高版本来确保兼容性。
-4. **将幻灯片转换为视频帧有什么好处？**
-   - 增强参与度并允许除静态演示之外的多种媒体格式。
-5. **在哪里可以找到有关 Aspose.Slides 功能的更多信息？**
-   - 访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和 API 参考。
+
+**什么是 Aspose.Slides for Java？**  
+一个强大的库，专为在 Java 应用程序中管理和转换 PowerPoint 演示文稿而设计。
+
+**如何设置视频创作的每秒帧数 (FPS)？**  
+设置 `FPS` 初始化时将变量设置为所需的帧速率 `PresentationPlayer`。
+
+**我可以将此功能与旧版本的 JDK 一起使用吗？**  
+使用支持 JDK 16 或更高版本来确保兼容性。
+
+**将幻灯片转换为视频帧有什么好处？**  
+增强参与度并允许除静态演示之外的多种媒体格式。
+
+**在哪里可以找到有关 Aspose.Slides 功能的更多信息？**  
+访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档**： [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)

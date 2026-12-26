@@ -135,8 +135,9 @@ You've now learned how to create shapes and add text frames using Aspose.Slides 
 To further explore the capabilities of Aspose.Slides, consider delving into its comprehensive documentation or experimenting with other features like slide transitions and animations.
 
 ## FAQ Section
-1. **Can I use Aspose.Slides for .NET in commercial projects?**
-   - Yes, but you'll need a proper license for commercial usage.
-   
-2. **How do I save the presentation after making changes?**
-   - Use `presentation.Save("filename.pptx\
+
+**Can I use Aspose.Slides for .NET in commercial projects?**  
+Yes, but you'll need a proper license for commercial usage.
+
+**How do I save the presentation after making changes?**  
+Use `presentation.Save("filename.pptx\

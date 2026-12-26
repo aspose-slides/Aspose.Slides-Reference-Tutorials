@@ -137,16 +137,20 @@ Experimente implementar esta solução e veja como ela transforma seu processo d
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os requisitos de sistema para usar o Aspose.Slides?**
-   - Compatível com .NET Framework 4.0 e superior.
-2. **Como lidar com arquivos de imagem grandes na minha apresentação?**
-   - Considere redimensionar as imagens antes de carregá-las para otimizar o desempenho.
-3. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para testar seus recursos.
-4. **Quais formatos de arquivo o Aspose.Slides suporta para carregamento de imagens?**
-   - Suporta vários formatos como JPEG, PNG, BMP e mais.
-5. **Como soluciono erros ao salvar apresentações?**
-   - Certifique-se de que todos os caminhos sejam válidos e que as permissões estejam definidas corretamente nos diretórios.
+**Quais são os requisitos de sistema para usar o Aspose.Slides?**  
+Compatível com .NET Framework 4.0 e superior.
+
+**Como lidar com arquivos de imagem grandes na minha apresentação?**  
+Considere redimensionar as imagens antes de carregá-las para otimizar o desempenho.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para testar seus recursos.
+
+**Quais formatos de arquivo o Aspose.Slides suporta para carregamento de imagens?**  
+Suporta vários formatos como JPEG, PNG, BMP e mais.
+
+**Como soluciono erros ao salvar apresentações?**  
+Certifique-se de que todos os caminhos sejam válidos e que as permissões estejam definidas corretamente nos diretórios.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -97,16 +97,22 @@ Podczas pracy z Aspose.Slides należy wziąć pod uwagę następujące wskazówk
 Powinieneś teraz mieć solidne pojęcie o optymalizacji normalnego stanu widoku w prezentacjach przy użyciu Aspose.Slides dla Pythona. Te umiejętności poprawiają estetykę prezentacji i użyteczność w różnych scenariuszach.
 W kolejnych krokach rozważ eksperymentowanie z innymi funkcjami Aspose.Slides lub zintegrowanie tych konfiguracji z istniejącym przepływem pracy. Spróbuj wdrożyć to rozwiązanie, aby zobaczyć jego wpływ!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do zarządzania plikami PowerPoint w Pythonie.
-2. **Jak zainstalować Aspose.Slides?**
-   - Użyj pip: `pip install aspose.slides`.
-3. **Czy mogę skorzystać z bezpłatnego okresu próbnego?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, aby poznać wszystkie funkcje.
-4. **Co oznacza stan PRZYWRÓCONY dla pasków poziomych?**
-   - W widoku domyślnym wyświetla wiele slajdów obok siebie.
-5. **jaki sposób ikony konturowe pomagają w prezentacjach?**
-   - Dają przegląd struktury slajdów, ułatwiając nawigację.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do zarządzania plikami PowerPoint w Pythonie.
+
+**Jak zainstalować Aspose.Slides?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę skorzystać z bezpłatnego okresu próbnego?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby poznać wszystkie funkcje.
+
+**Co oznacza stan PRZYWRÓCONY dla pasków poziomych?**  
+W widoku domyślnym wyświetla wiele slajdów obok siebie.
+
+**jaki sposób ikony konturowe pomagają w prezentacjach?**  
+Dają przegląd struktury slajdów, ułatwiając nawigację.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Wydania Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -140,20 +140,20 @@ Hai imparato a creare e configurare forme di gruppo in PowerPoint utilizzando As
 
 ## Sezione FAQ
 
-1. **Che cosa è una forma di gruppo?**
-   - Un contenitore per più forme che consente di spostarle, ridimensionarle e formattarle insieme.
+**Che cosa è una forma di gruppo?**  
+Un contenitore per più forme che consente di spostarle, ridimensionarle e formattarle insieme.
 
-2. **Posso aggiungere altri tipi di forme all'interno del gruppo?**
-   - Sì, puoi includere varie forme come cerchi, linee o caselle di testo nella forma del gruppo.
+**Posso aggiungere altri tipi di forme all'interno del gruppo?**  
+Sì, puoi includere varie forme come cerchi, linee o caselle di testo nella forma del gruppo.
 
-3. **Come faccio a cambiare il colore della cornice del gruppo?**
-   - Utilizzo `ShapeFrame` proprietà per specificare il colore di riempimento e la visibilità.
+**Come faccio a cambiare il colore della cornice del gruppo?**  
+Utilizzo `ShapeFrame` proprietà per specificare il colore di riempimento e la visibilità.
 
-4. **Quali sono i problemi più comuni quando si creano forme di gruppo?**
-   - Assicurarsi che tutte le dipendenze siano incluse correttamente; se le risorse non vengono smaltite correttamente, potrebbero verificarsi perdite di memoria.
+**Quali sono i problemi più comuni quando si creano forme di gruppo?**  
+Assicurarsi che tutte le dipendenze siano incluse correttamente; se le risorse non vengono smaltite correttamente, potrebbero verificarsi perdite di memoria.
 
-5. **Posso creare forme di gruppo nidificate?**
-   - Sì, è possibile annidare le forme di gruppo l'una dentro l'altra per ottenere strutture di layout complesse.
+**Posso creare forme di gruppo nidificate?**  
+Sì, è possibile annidare le forme di gruppo l'una dentro l'altra per ottenere strutture di layout complesse.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

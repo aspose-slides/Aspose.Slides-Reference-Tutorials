@@ -140,16 +140,21 @@ Bây giờ bạn đã thành thạo cách thay đổi văn bản trên nút Smar
 Bước tiếp theo? Khám phá các tính năng khác của Aspose.Slides hoặc cân nhắc tích hợp chức năng này vào các ứng dụng hiện có của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thay đổi văn bản trong nhiều nút SmartArt cùng một lúc không?**
-   - Vâng, lặp lại `smart.Nodes` để sửa đổi từng nút khi cần thiết.
-2. **Những bố cục SmartArt nào được hỗ trợ?**
-   - Aspose.Slides hỗ trợ nhiều bố cục SmartArt như BasicCycle, List, v.v.
-3. **Tôi phải xử lý lỗi như thế nào khi sửa đổi các nút?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để xử lý các ngoại lệ một cách khéo léo.
-4. **Tôi có thể sử dụng tính năng này với các phiên bản PowerPoint khác ngoài phiên bản mới nhất không?**
-   - Có, Aspose.Slides tương thích với nhiều định dạng tệp PowerPoint.
-5. **Nếu bài thuyết trình của tôi có nhiều slide thì sao?**
-   - Truy cập từng slide bằng cách sử dụng `presentation.Slides[index]` để sửa đổi các nút SmartArt cho phù hợp.
+
+**Tôi có thể thay đổi văn bản trong nhiều nút SmartArt cùng một lúc không?**  
+Vâng, lặp lại `smart.Nodes` để sửa đổi từng nút khi cần thiết.
+
+**Những bố cục SmartArt nào được hỗ trợ?**  
+Aspose.Slides hỗ trợ nhiều bố cục SmartArt như BasicCycle, List, v.v.
+
+**Tôi phải xử lý lỗi như thế nào khi sửa đổi các nút?**  
+Triển khai các khối try-catch xung quanh mã của bạn để xử lý các ngoại lệ một cách khéo léo.
+
+**Tôi có thể sử dụng tính năng này với các phiên bản PowerPoint khác ngoài phiên bản mới nhất không?**  
+Có, Aspose.Slides tương thích với nhiều định dạng tệp PowerPoint.
+
+**Nếu bài thuyết trình của tôi có nhiều slide thì sao?**  
+Truy cập từng slide bằng cách sử dụng `presentation.Slides[index]` để sửa đổi các nút SmartArt cho phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

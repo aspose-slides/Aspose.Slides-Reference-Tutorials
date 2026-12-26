@@ -146,16 +146,20 @@ Chúng tôi khuyến khích bạn triển khai các kỹ thuật này vào dự 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo phông chữ được xóa đúng cách?**
-   Xác minh việc xóa bằng cách kiểm tra danh sách phông chữ được nhúng sau khi thực hiện `remove_embedded_font()`.
-2. **Phương pháp này có thể áp dụng cho PDF được không?**
-   Có, Aspose.Slides hỗ trợ các thao tác tương tự cho tài liệu PDF, mặc dù có thể cần thêm các bước bổ sung.
-3. **Tôi phải làm sao nếu gặp lỗi trong quá trình xóa phông chữ?**
-   Đảm bảo tệp trình bày không bị hỏng và bạn có đủ quyền cần thiết để chỉnh sửa tệp đó.
-4. **Có giới hạn số lượng phông chữ tôi có thể nhúng không?**
-   Mặc dù Aspose.Slides không áp đặt giới hạn nghiêm ngặt nhưng việc nhúng quá nhiều phông chữ có thể ảnh hưởng đến hiệu suất và làm tăng kích thước tệp.
-5. **Làm thế nào để khắc phục sự cố hiển thị phông chữ?**
-   Kiểm tra các bản cập nhật trong thư viện Aspose.Slides và tham khảo diễn đàn hỗ trợ của họ để biết hướng dẫn cụ thể.
+**Làm sao để đảm bảo phông chữ được xóa đúng cách?**  
+Xác minh việc xóa bằng cách kiểm tra danh sách phông chữ được nhúng sau khi thực hiện `remove_embedded_font()`.
+
+**Phương pháp này có thể áp dụng cho PDF được không?**  
+Có, Aspose.Slides hỗ trợ các thao tác tương tự cho tài liệu PDF, mặc dù có thể cần thêm các bước bổ sung.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình xóa phông chữ?**  
+Đảm bảo tệp trình bày không bị hỏng và bạn có đủ quyền cần thiết để chỉnh sửa tệp đó.
+
+**Có giới hạn số lượng phông chữ tôi có thể nhúng không?**  
+Mặc dù Aspose.Slides không áp đặt giới hạn nghiêm ngặt nhưng việc nhúng quá nhiều phông chữ có thể ảnh hưởng đến hiệu suất và làm tăng kích thước tệp.
+
+**Làm thế nào để khắc phục sự cố hiển thị phông chữ?**  
+Kiểm tra các bản cập nhật trong thư viện Aspose.Slides và tham khảo diễn đàn hỗ trợ của họ để biết hướng dẫn cụ thể.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides Python .NET](https://reference.aspose.com/slides/python-net/)

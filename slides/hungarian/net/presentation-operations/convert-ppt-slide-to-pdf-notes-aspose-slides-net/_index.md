@@ -150,16 +150,21 @@ Az Aspose.Slides for .NET használatával könnyedén konvertálhatsz PowerPoint
 Készen állsz a következő lépésre? Fedezd fel az Aspose.Slides további funkcióit a dokumentációnk elolvasásával és más funkciók kipróbálásával!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony .NET könyvtár PowerPoint-bemutatók kezeléséhez.
-2. **Hogyan kezeljem a széleskörű felhasználáshoz szükséges licencelést?**
-   - Fontolja meg egy licenc megvásárlását, vagy egy ideiglenes licenc beszerzését a teljes funkcionalitás eléréséhez.
-3. **Több diát is konvertálhatok egyszerre?**
-   - Igen, módosítsa a ciklust, hogy további diákat tartalmazzon a prezentációból.
-4. **Mi van, ha a PDF-kimenetemből hiányoznak a jegyzetek?**
-   - Biztosítsa `NotesPositions.BottomFull` be van állítva `PdfOptions`.
-5. **Hogyan integrálhatom az Aspose.Slides-t más alkalmazásokkal?**
-   - Használja az Aspose által biztosított API-kat és SDK-kat a zökkenőmentes integrációhoz.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony .NET könyvtár PowerPoint-bemutatók kezeléséhez.
+
+**Hogyan kezeljem a széleskörű felhasználáshoz szükséges licencelést?**  
+Fontolja meg egy licenc megvásárlását, vagy egy ideiglenes licenc beszerzését a teljes funkcionalitás eléréséhez.
+
+**Több diát is konvertálhatok egyszerre?**  
+Igen, módosítsa a ciklust, hogy további diákat tartalmazzon a prezentációból.
+
+**Mi van, ha a PDF-kimenetemből hiányoznak a jegyzetek?**  
+Biztosítsa `NotesPositions.BottomFull` be van állítva `PdfOptions`.
+
+**Hogyan integrálhatom az Aspose.Slides-t más alkalmazásokkal?**  
+Használja az Aspose által biztosított API-kat és SDK-kat a zökkenőmentes integrációhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

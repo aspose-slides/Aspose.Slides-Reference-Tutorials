@@ -169,16 +169,20 @@ Ready to elevate your presentation skills? Implement these solutions today!
 
 ## FAQ Section
 
-1. **Can I use Aspose.Slides for free?** 
-   Yes, start with a free trial and later apply for a temporary or full license as needed.
-2. **How do I customize the color scheme of my PieOfPie chart?**
-   Customize colors through `FillFormat` properties on series data points.
-3. **Is it possible to add multiple charts in one presentation?**
-   Absolutely! Add multiple charts by iterating over slides using similar methods as shown above.
-4. **Can I export presentations to formats other than PPTX?**
-   Yes, Aspose.Slides supports various formats including PDF, PNG, JPEG, etc.
-5. **What are the system requirements for running Aspose.Slides?**
-   It requires .NET Framework or .NET Core environments and a compatible IDE like Visual Studio.
+**Can I use Aspose.Slides for free?**  
+Yes, start with a free trial and later apply for a temporary or full license as needed.
+
+**How do I customize the color scheme of my PieOfPie chart?**  
+Customize colors through `FillFormat` properties on series data points.
+
+**Is it possible to add multiple charts in one presentation?**  
+Absolutely! Add multiple charts by iterating over slides using similar methods as shown above.
+
+**Can I export presentations to formats other than PPTX?**  
+Yes, Aspose.Slides supports various formats including PDF, PNG, JPEG, etc.
+
+**What are the system requirements for running Aspose.Slides?**  
+It requires .NET Framework or .NET Core environments and a compatible IDE like Visual Studio.
 
 ## Resources
 

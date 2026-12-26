@@ -144,16 +144,21 @@ Valuta la possibilità di esplorare altre funzionalità di Aspose.Slides, come l
 **invito all'azione**: Prova queste tecniche nei tuoi progetti oggi stesso! Condividi le tue esperienze e le sfide che incontri.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo progetto.
-2. **Posso modificare le impostazioni del carattere solo per diapositive specifiche?**
-   - Sì, applica le opzioni di rendering per ogni diapositiva all'interno del ciclo che gestisce ogni diapositiva.
-3. **Quali sono i problemi più comuni quando si salvano le immagini delle diapositive?**
-   - Assicurati che i percorsi esistano e controlla di avere i permessi di scrittura nella directory di output.
-4. **Come posso ottenere una licenza temporanea per Aspose.Slides?**
-   - Visita il sito ufficiale per richiedere una licenza di prova gratuita valida per 30 giorni.
-5. **Posso convertire le diapositive in formati diversi dalle immagini?**
-   - Assolutamente, esplora opzioni come l'esportazione in PDF utilizzando `pres.save()` con formati diversi.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo progetto.
+
+**Posso modificare le impostazioni del carattere solo per diapositive specifiche?**  
+Sì, applica le opzioni di rendering per ogni diapositiva all'interno del ciclo che gestisce ogni diapositiva.
+
+**Quali sono i problemi più comuni quando si salvano le immagini delle diapositive?**  
+Assicurati che i percorsi esistano e controlla di avere i permessi di scrittura nella directory di output.
+
+**Come posso ottenere una licenza temporanea per Aspose.Slides?**  
+Visita il sito ufficiale per richiedere una licenza di prova gratuita valida per 30 giorni.
+
+**Posso convertire le diapositive in formati diversi dalle immagini?**  
+Assolutamente, esplora opzioni come l'esportazione in PDF utilizzando `pres.save()` con formati diversi.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

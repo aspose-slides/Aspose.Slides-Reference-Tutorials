@@ -131,16 +131,20 @@ Bằng cách làm chủ kiểm soát mực với Aspose.Slides for Python, bạn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo các đối tượng mực luôn được ẩn khi xuất?**
-   - Bộ `pdf_options.ink_options.hide_ink` ĐẾN `True`.
-2. **Tôi có thể sử dụng thao tác ROP mà không hiển thị đối tượng mực không?**
-   - Không, thao tác ROP chỉ áp dụng khi hiển thị các đối tượng mực.
-3. **Phải làm sao nếu quá trình xuất PDF của tôi chậm hoặc sử dụng quá nhiều bộ nhớ?**
-   - Tối ưu hóa mã của bạn bằng cách xử lý các tệp lớn theo phân đoạn và tinh chỉnh cài đặt xuất.
-4. **Có mất phí cấp phép khi sử dụng các tính năng của Aspose.Slides không?**
-   - Có, sau thời gian dùng thử, bạn sẽ cần mua giấy phép để có quyền truy cập đầy đủ tính năng.
-5. **Tôi có thể tìm thêm tài nguyên về tích hợp Aspose.Slides Python ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và diễn đàn hỗ trợ.
+**Làm thế nào để đảm bảo các đối tượng mực luôn được ẩn khi xuất?**  
+Bộ `pdf_options.ink_options.hide_ink` ĐẾN `True`.
+
+**Tôi có thể sử dụng thao tác ROP mà không hiển thị đối tượng mực không?**  
+Không, thao tác ROP chỉ áp dụng khi hiển thị các đối tượng mực.
+
+**Phải làm sao nếu quá trình xuất PDF của tôi chậm hoặc sử dụng quá nhiều bộ nhớ?**  
+Tối ưu hóa mã của bạn bằng cách xử lý các tệp lớn theo phân đoạn và tinh chỉnh cài đặt xuất.
+
+**Có mất phí cấp phép khi sử dụng các tính năng của Aspose.Slides không?**  
+Có, sau thời gian dùng thử, bạn sẽ cần mua giấy phép để có quyền truy cập đầy đủ tính năng.
+
+**Tôi có thể tìm thêm tài nguyên về tích hợp Aspose.Slides Python ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) và diễn đàn hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Slides Aspose](https://reference.aspose.com/slides/python-net/)

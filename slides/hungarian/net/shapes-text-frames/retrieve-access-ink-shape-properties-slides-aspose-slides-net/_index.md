@@ -133,20 +133,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan kérhetők le és érhetők
 Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld ki a megoldást a saját projektjeidben, és nézd meg, hogyan alakíthatja át a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi az a szabadkézi alakzat a PowerPointban?**
-   - A tinta alakzat lehetővé teszi a felhasználók számára, hogy szabadkézi vonalakat rajzoljanak közvetlenül a diákra, ami hasznos jegyzetekhez vagy kreatív tervekhez.
 
-2. **Hogyan biztosíthatom, hogy az Aspose.Slides megfelelően működjön a .NET projektemmel?**
-   - Ellenőrizze a projekt .NET verziókompatibilitását, és győződjön meg arról, hogy az összes függőség telepítve van.
+**Mi az a szabadkézi alakzat a PowerPointban?**  
+A tinta alakzat lehetővé teszi a felhasználók számára, hogy szabadkézi vonalakat rajzoljanak közvetlenül a diákra, ami hasznos jegyzetekhez vagy kreatív tervekhez.
 
-3. **Módosíthatok egyszerre több tinta alakzatot?**
-   - Igen, a dia alakzatgyűjteményének iterálásával programozottan alkalmazhat módosításokat minden egyes Ink objektumra.
+**Hogyan biztosíthatom, hogy az Aspose.Slides megfelelően működjön a .NET projektemmel?**  
+Ellenőrizze a projekt .NET verziókompatibilitását, és győződjön meg arról, hogy az összes függőség telepítve van.
 
-4. **Mi van, ha a bemutatóm nem tartalmaz szabadkézi alakzatokat?**
-   - Győződjön meg arról, hogy a bemutatója tartalmaz legalább egy tinta alakú alakzatot, vagy módosítsa a kódot az ilyen forgatókönyvek gördülékeny kezeléséhez.
+**Módosíthatok egyszerre több tinta alakzatot?**  
+Igen, a dia alakzatgyűjteményének iterálásával programozottan alkalmazhat módosításokat minden egyes Ink objektumra.
 
-5. **Hogyan kezeljem az Aspose.Slides licencelését éles környezetben?**
-   - Vásároljon előfizetéses licencet, és alkalmazza azt a következővel: `License.SetLicense()` módszer, ahogyan azt korábban bemutattuk.
+**Mi van, ha a bemutatóm nem tartalmaz szabadkézi alakzatokat?**  
+Győződjön meg arról, hogy a bemutatója tartalmaz legalább egy tinta alakú alakzatot, vagy módosítsa a kódot az ilyen forgatókönyvek gördülékeny kezeléséhez.
+
+**Hogyan kezeljem az Aspose.Slides licencelését éles környezetben?**  
+Vásároljon előfizetéses licencet, és alkalmazza azt a következővel: `License.SetLicense()` módszer, ahogyan azt korábban bemutattuk.
 
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

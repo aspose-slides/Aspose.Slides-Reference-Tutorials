@@ -130,20 +130,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách lấy và s�
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các kỹ thuật này vào dự án PowerPoint tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Giấy phép tạm thời cho Aspose.Slides là gì?**
-   - Giấy phép tạm thời cho phép bạn sử dụng Aspose.Slides mà không có giới hạn đánh giá trong một khoảng thời gian nhất định.
-  
-2. **Tôi phải khắc phục sự cố như thế nào nếu không thu thập được dữ liệu camera?**
-   - Đảm bảo hình dạng có hiệu ứng 3D được áp dụng và các chỉ mục của bạn tham chiếu chính xác đến các slide và hình dạng hiện có.
 
-3. **Tôi có thể lấy dữ liệu camera từ tất cả các slide cùng một lúc không?**
-   - Có, bạn có thể lặp lại từng slide để trích xuất các thuộc tính camera cho mọi hình dạng áp dụng.
+**Giấy phép tạm thời cho Aspose.Slides là gì?**  
+Giấy phép tạm thời cho phép bạn sử dụng Aspose.Slides mà không có giới hạn đánh giá trong một khoảng thời gian nhất định.
 
-4. **Một số biện pháp tốt nhất khi sử dụng Aspose.Slides là gì?**
-   - Luôn quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng Presentation và xử lý các ngoại lệ một cách khéo léo.
+**Tôi phải khắc phục sự cố như thế nào nếu không thu thập được dữ liệu camera?**  
+Đảm bảo hình dạng có hiệu ứng 3D được áp dụng và các chỉ mục của bạn tham chiếu chính xác đến các slide và hình dạng hiện có.
 
-5. **Hiểu dữ liệu 3D hiệu quả giúp cải thiện bài thuyết trình như thế nào?**
-   - Nó cho phép bạn tinh chỉnh hoạt ảnh, đảm bảo chúng phù hợp với mục tiêu kể chuyện trực quan của bạn.
+**Tôi có thể lấy dữ liệu camera từ tất cả các slide cùng một lúc không?**  
+Có, bạn có thể lặp lại từng slide để trích xuất các thuộc tính camera cho mọi hình dạng áp dụng.
+
+**Một số biện pháp tốt nhất khi sử dụng Aspose.Slides là gì?**  
+Luôn quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng Presentation và xử lý các ngoại lệ một cách khéo léo.
+
+**Hiểu dữ liệu 3D hiệu quả giúp cải thiện bài thuyết trình như thế nào?**  
+Nó cho phép bạn tinh chỉnh hoạt ảnh, đảm bảo chúng phù hợp với mục tiêu kể chuyện trực quan của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

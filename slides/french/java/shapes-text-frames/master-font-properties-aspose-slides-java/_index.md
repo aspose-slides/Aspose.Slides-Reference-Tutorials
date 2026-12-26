@@ -119,16 +119,21 @@ Explorez davantage en expérimentant d'autres fonctionnalités offertes par Aspo
 Prêt à appliquer vos connaissances ? Commencez à mettre en pratique ces techniques dans votre prochain projet !
 
 ## Section FAQ
-1. **Comment ajouter un nouveau style de police ?**
-   - Utiliser `FontData` pour spécifier la nouvelle famille de polices et l'appliquer aux parties comme indiqué ci-dessus.
-2. **Puis-je modifier la couleur du texte de plusieurs parties à la fois ?**
-   - Oui, parcourez des parties d'un paragraphe ou d'une diapositive pour appliquer les modifications collectivement.
-3. **Que faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que le chemin de votre fichier est correct et que vous disposez des autorisations d'écriture.
-4. **Comment gérer les problèmes de disponibilité des polices ?**
-   - Vérifiez que les polices sont installées sur votre système ; sinon, utilisez les options de secours dans Aspose.Slides.
-5. **Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**
-   - Bien que les aperçus directs ne soient pas disponibles, vous pouvez ouvrir manuellement les présentations dans PowerPoint après avoir effectué des modifications par programmation pour les vérifier.
+
+**Comment ajouter un nouveau style de police ?**  
+Utiliser `FontData` pour spécifier la nouvelle famille de polices et l'appliquer aux parties comme indiqué ci-dessus.
+
+**Puis-je modifier la couleur du texte de plusieurs parties à la fois ?**  
+Oui, parcourez des parties d'un paragraphe ou d'une diapositive pour appliquer les modifications collectivement.
+
+**Que faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que le chemin de votre fichier est correct et que vous disposez des autorisations d'écriture.
+
+**Comment gérer les problèmes de disponibilité des polices ?**  
+Vérifiez que les polices sont installées sur votre système ; sinon, utilisez les options de secours dans Aspose.Slides.
+
+**Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**  
+Bien que les aperçus directs ne soient pas disponibles, vous pouvez ouvrir manuellement les présentations dans PowerPoint après avoir effectué des modifications par programmation pour les vérifier.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

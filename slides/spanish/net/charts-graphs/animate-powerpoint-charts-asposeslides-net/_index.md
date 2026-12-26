@@ -141,16 +141,22 @@ Animar gráficos en presentaciones de PowerPoint con Aspose.Slides para .NET pue
 ### Llamada a la acción
 ¿Listo para llevar tus presentaciones de PowerPoint al siguiente nivel? ¡Implementa estas técnicas en tu próximo proyecto y descubre cómo las animaciones pueden transformar tus gráficos!
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Slides para .NET?**
-   - Instálelo usando NuGet como se detalla anteriormente y obtenga una licencia desde su sitio web.
-2. **¿Puedo animar todo tipo de gráficos en PowerPoint usando Aspose.Slides?**
-   - Sí, Aspose.Slides admite varios tipos de gráficos para animación.
-3. **¿Qué pasa si mi presentación tiene varios gráficos en una diapositiva?**
-   - Acceda a ellos iterando sobre el `shapes` Recopilación y comprobación de su tipo.
-4. **¿Cómo puedo personalizar aún más las animaciones?**
-   - Explore la documentación de Aspose.Slides para descubrir efectos adicionales y opciones de personalización.
-5. **¿Aspose.Slides para .NET es compatible con todas las versiones de PowerPoint?**
-   - Es compatible con las versiones más recientes, pero verifique la [documentación oficial](https://reference.aspose.com/slides/net/) para detalles específicos.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides para .NET?**  
+Instálelo usando NuGet como se detalla anteriormente y obtenga una licencia desde su sitio web.
+
+**¿Puedo animar todo tipo de gráficos en PowerPoint usando Aspose.Slides?**  
+Sí, Aspose.Slides admite varios tipos de gráficos para animación.
+
+**¿Qué pasa si mi presentación tiene varios gráficos en una diapositiva?**  
+Acceda a ellos iterando sobre el `shapes` Recopilación y comprobación de su tipo.
+
+**¿Cómo puedo personalizar aún más las animaciones?**  
+Explore la documentación de Aspose.Slides para descubrir efectos adicionales y opciones de personalización.
+
+**¿Aspose.Slides para .NET es compatible con todas las versiones de PowerPoint?**  
+Es compatible con las versiones más recientes, pero verifique la [documentación oficial](https://reference.aspose.com/slides/net/) para detalles específicos.
+
 ## Recursos
 - **Documentación**:Explore todas las capacidades en [Documentación de Aspose](https://reference.aspose.com/slides/net/).
 - **Descargar Aspose.Slides**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/).

@@ -107,16 +107,22 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat presentasi de
 ### Langkah Berikutnya
 Jelajahi lebih jauh dengan menyesuaikan gaya bagan, menambahkan lebih banyak jenis bagan, atau mengintegrasikan komponen Aspose lainnya seperti Aspose.Cells untuk kemampuan manipulasi data yang lebih baik.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**  
-   Pustaka yang tangguh untuk memanipulasi presentasi PowerPoint secara terprogram dalam .NET.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
-   Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau membeli lisensi untuk fitur lengkap.
-3. **Bagaimana cara memperbarui data grafik secara dinamis?**  
-   Memanfaatkan buku kerja eksternal dan mengatur URL mereka di `SetExternalWorkbook` metode.
-4. **Bisakah Aspose.Slides digunakan di banyak platform?**  
-   Ya, ini mendukung .NET Framework dan .NET Core/.NET 5+ di Windows, macOS, dan Linux.
-5. **Jenis grafik apa lagi yang didukung?**  
-   Selain diagram lingkaran, Anda dapat membuat diagram batang, diagram garis, dan lainnya dengan Aspose.Slides.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang tangguh untuk memanipulasi presentasi PowerPoint secara terprogram dalam .NET.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau membeli lisensi untuk fitur lengkap.
+
+**Bagaimana cara memperbarui data grafik secara dinamis?**  
+Memanfaatkan buku kerja eksternal dan mengatur URL mereka di `SetExternalWorkbook` metode.
+
+**Bisakah Aspose.Slides digunakan di banyak platform?**  
+Ya, ini mendukung .NET Framework dan .NET Core/.NET 5+ di Windows, macOS, dan Linux.
+
+**Jenis grafik apa lagi yang didukung?**  
+Selain diagram lingkaran, Anda dapat membuat diagram batang, diagram garis, dan lainnya dengan Aspose.Slides.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Unduh Versi Terbaru](https://releases.aspose.com/slides/net/)

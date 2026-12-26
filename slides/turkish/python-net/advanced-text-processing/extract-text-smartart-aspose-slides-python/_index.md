@@ -125,19 +125,19 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'teki SmartArt düğümleri
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` paketi indirip kurmak için.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` paketi indirip kurmak için.
 
-3. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz deneme veya tam erişim için geçici lisans kullanmanın bazı sınırlamaları var.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz deneme veya tam erişim için geçici lisans kullanmanın bazı sınırlamaları var.
 
-4. **Büyük PowerPoint dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Belleği etkili bir şekilde yöneterek ve nesneleri hemen kapatarak kaynak kullanımını optimize edin.
+**Büyük PowerPoint dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Belleği etkili bir şekilde yöneterek ve nesneleri hemen kapatarak kaynak kullanımını optimize edin.
 
-5. **Aspose.Slides hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Slides hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 Aspose.Slides for Python ile yolculuğunuza bugün başlayın ve PowerPoint sunumlarınızı programatik olarak yönetme şeklinizi değiştirin!

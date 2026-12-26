@@ -172,16 +172,20 @@ Klaar om het uit te proberen? Duik in de documentatie op [Aspose-documentatie](h
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Het is een krachtige bibliotheek waarmee ontwikkelaars presentaties in Java kunnen maken, wijzigen en converteren.
-2. **Hoe ga ik om met fouten bij het aanmaken van mappen?**
-   - Controleer de retourwaarde van `mkdirs()` en implementeer indien nodig logica voor foutverwerking.
-3. **Kan ik naast rechthoeken ook andere vormen toevoegen?**
-   - Ja, Aspose.Slides ondersteunt verschillende vormtypen, zoals cirkels, lijnen en meer.
-4. **Is er een licentie vereist om Aspose.Slides voor Java te gebruiken?**
-   - U kunt beginnen met een gratis proefversie, maar voor productiegebruik zonder beperkingen is een licentie vereist.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en verken hun ondersteuningsforums voor extra hulp.
+**Wat is Aspose.Slides voor Java?**  
+Het is een krachtige bibliotheek waarmee ontwikkelaars presentaties in Java kunnen maken, wijzigen en converteren.
+
+**Hoe ga ik om met fouten bij het aanmaken van mappen?**  
+Controleer de retourwaarde van `mkdirs()` en implementeer indien nodig logica voor foutverwerking.
+
+**Kan ik naast rechthoeken ook andere vormen toevoegen?**  
+Ja, Aspose.Slides ondersteunt verschillende vormtypen, zoals cirkels, lijnen en meer.
+
+**Is er een licentie vereist om Aspose.Slides voor Java te gebruiken?**  
+U kunt beginnen met een gratis proefversie, maar voor productiegebruik zonder beperkingen is een licentie vereist.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en verken hun ondersteuningsforums voor extra hulp.
 
 ## Bronnen
 

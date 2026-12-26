@@ -134,16 +134,21 @@ Bây giờ bạn đã có kiến thức để chuyển đổi giữa các địn
 Sẵn sàng áp dụng giải pháp này vào thực tế chưa? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Đây là thư viện cho phép thao tác và chuyển đổi tệp PowerPoint bằng Python.
-2. **Tôi có thể chuyển đổi hàng loạt bài thuyết trình theo chương trình không?**
-   - Có, bằng cách lặp lại nhiều tệp trong một thư mục.
-3. **Có mất phí gì khi sử dụng Aspose.Slides không?**
-   - Bản dùng thử miễn phí cung cấp một số tính năng hạn chế, nhưng bạn có thể mua giấy phép để sử dụng lâu dài.
-4. **Làm thế nào để xử lý các tập tin trình bày lớn một cách hiệu quả?**
-   - Đảm bảo hệ thống của bạn có đủ tài nguyên và cân nhắc chia nhỏ các tác vụ thành nhiều phần nhỏ hơn.
-5. **Aspose.Slides hỗ trợ những định dạng nào ngoài PPTX và ODP?**
-   - Nó hỗ trợ nhiều định dạng khác nhau, bao gồm PDF, TIFF, v.v.
+
+**Aspose.Slides cho Python là gì?**  
+Đây là thư viện cho phép thao tác và chuyển đổi tệp PowerPoint bằng Python.
+
+**Tôi có thể chuyển đổi hàng loạt bài thuyết trình theo chương trình không?**  
+Có, bằng cách lặp lại nhiều tệp trong một thư mục.
+
+**Có mất phí gì khi sử dụng Aspose.Slides không?**  
+Bản dùng thử miễn phí cung cấp một số tính năng hạn chế, nhưng bạn có thể mua giấy phép để sử dụng lâu dài.
+
+**Làm thế nào để xử lý các tập tin trình bày lớn một cách hiệu quả?**  
+Đảm bảo hệ thống của bạn có đủ tài nguyên và cân nhắc chia nhỏ các tác vụ thành nhiều phần nhỏ hơn.
+
+**Aspose.Slides hỗ trợ những định dạng nào ngoài PPTX và ODP?**  
+Nó hỗ trợ nhiều định dạng khác nhau, bao gồm PDF, TIFF, v.v.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

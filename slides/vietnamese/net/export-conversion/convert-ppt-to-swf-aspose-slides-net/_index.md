@@ -160,20 +160,20 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Khám phá thêm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi trực tiếp file PPTX sang SWF không?**
-   - Có, Aspose.Slides hỗ trợ chuyển đổi PPTX và các định dạng khác sang SWF một cách liền mạch.
+**Tôi có thể chuyển đổi trực tiếp file PPTX sang SWF không?**  
+Có, Aspose.Slides hỗ trợ chuyển đổi PPTX và các định dạng khác sang SWF một cách liền mạch.
 
-2. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**
-   - Đảm bảo bạn đã cài đặt .NET trên máy của mình để sử dụng Aspose.Slides hiệu quả.
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Đảm bảo bạn đã cài đặt .NET trên máy của mình để sử dụng Aspose.Slides hiệu quả.
 
-3. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Kiểm tra đường dẫn tệp, đảm bảo tất cả các gói cần thiết đã được cài đặt và tham khảo tài liệu của Aspose để biết giải pháp khắc phục lỗi cụ thể.
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Kiểm tra đường dẫn tệp, đảm bảo tất cả các gói cần thiết đã được cài đặt và tham khảo tài liệu của Aspose để biết giải pháp khắc phục lỗi cụ thể.
 
-4. **Tôi có thể tùy chỉnh các tính năng của trình xem SWF không?**
-   - Trong khi tùy chỉnh hạn chế có thể thực hiện thông qua `SwfOptions`, những sửa đổi sâu rộng đòi hỏi phải có công cụ chỉnh sửa sau khi chuyển đổi.
+**Tôi có thể tùy chỉnh các tính năng của trình xem SWF không?**  
+Trong khi tùy chỉnh hạn chế có thể thực hiện thông qua `SwfOptions`, những sửa đổi sâu rộng đòi hỏi phải có công cụ chỉnh sửa sau khi chuyển đổi.
 
-5. **Có phiên bản miễn phí của Aspose.Slides không?**
-   - Bản dùng thử miễn phí và giấy phép tạm thời có sẵn cho mục đích thử nghiệm tại [Đặt ra](https://releases.aspose.com/slides/net/).
+**Có phiên bản miễn phí của Aspose.Slides không?**  
+Bản dùng thử miễn phí và giấy phép tạm thời có sẵn cho mục đích thử nghiệm tại [Đặt ra](https://releases.aspose.com/slides/net/).
 
 ## Tài nguyên
 

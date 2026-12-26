@@ -121,16 +121,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat bagan donat de
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk bereksperimen dengan jenis bagan dan fitur presentasi lainnya. Selamat membuat kode!
 
 ## Bagian FAQ
-1. **Berapa ukuran lubang maksimum yang dapat saya atur untuk diagram donat?**
-   - Anda dapat mengaturnya hingga 100% untuk diagram lingkaran penuh.
-2. **Bisakah saya memodifikasi bagan yang ada dalam berkas PowerPoint menggunakan Aspose.Slides?**
-   - Ya, Anda dapat memuat dan mengedit presentasi yang ada.
-3. **Bagaimana cara menangani kesalahan saat menyimpan presentasi?**
-   - Pastikan jalur keluaran dapat ditulis dan periksa masalah izin.
-4. **Apakah ada dukungan untuk jenis bagan lain selain bagan donat?**
-   - Tentu saja, Aspose.Slides mendukung berbagai jenis bagan.
-5. **Bisakah Aspose.Slides digunakan dengan aplikasi web?**
-   - Ya, API-nya dapat diintegrasikan ke dalam sistem backend dan diekspos melalui layanan web.
+
+**Berapa ukuran lubang maksimum yang dapat saya atur untuk diagram donat?**  
+Anda dapat mengaturnya hingga 100% untuk diagram lingkaran penuh.
+
+**Bisakah saya memodifikasi bagan yang ada dalam berkas PowerPoint menggunakan Aspose.Slides?**  
+Ya, Anda dapat memuat dan mengedit presentasi yang ada.
+
+**Bagaimana cara menangani kesalahan saat menyimpan presentasi?**  
+Pastikan jalur keluaran dapat ditulis dan periksa masalah izin.
+
+**Apakah ada dukungan untuk jenis bagan lain selain bagan donat?**  
+Tentu saja, Aspose.Slides mendukung berbagai jenis bagan.
+
+**Bisakah Aspose.Slides digunakan dengan aplikasi web?**  
+Ya, API-nya dapat diintegrasikan ke dalam sistem backend dan diekspos melalui layanan web.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

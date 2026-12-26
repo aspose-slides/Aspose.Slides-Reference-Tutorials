@@ -162,20 +162,20 @@ Most már megtanultad, hogyan hozhatsz létre és formázhatsz automatikus alakz
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzióval kezdheti, vagy kérhet ideiglenes licencet a teljes funkciók kipróbálásához.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzióval kezdheti, vagy kérhet ideiglenes licencet a teljes funkciók kipróbálásához.
 
-2. **Hogyan formázhatok szöveget egy alakzaton belül?**
-   - Használat `IPortion` objektumok és tulajdonságok konfigurálása, mint például `FillFormat`, `Color`, stb.
+**Hogyan formázhatok szöveget egy alakzaton belül?**  
+Használat `IPortion` objektumok és tulajdonságok konfigurálása, mint például `FillFormat`, `Color`, stb.
 
-3. **Lehetséges egy prezentáció összes diájához hozzáférni?**
-   - Feltétlenül használd a `getSlides()` metódus az egyes diákon való végighaladáshoz.
+**Lehetséges egy prezentáció összes diájához hozzáférni?**  
+Feltétlenül használd a `getSlides()` metódus az egyes diákon való végighaladáshoz.
 
-4. **Milyen automatikus szövegillesztési típusok támogatottak?**
-   - A lehetőségek közé tartozik `Shape`, `Text` (beállítja a betűméretet), és `None`.
+**Milyen automatikus szövegillesztési típusok támogatottak?**  
+A lehetőségek közé tartozik `Shape`, `Text` (beállítja a betűméretet), és `None`.
 
-5. **Hogyan integrálhatom az Aspose.Slides-t más alkalmazásokkal?**
-   - Az Aspose Java API kompatibilitásának köszönhetően adatbázisokhoz, webszolgáltatásokhoz vagy fájlrendszerekhez is csatlakozhat.
+**Hogyan integrálhatom az Aspose.Slides-t más alkalmazásokkal?**  
+Az Aspose Java API kompatibilitásának köszönhetően adatbázisokhoz, webszolgáltatásokhoz vagy fájlrendszerekhez is csatlakozhat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

@@ -131,16 +131,21 @@ Esplora ulteriori opzioni di personalizzazione all'interno di Aspose.Slides, com
 Prova ad applicare questi passaggi al tuo prossimo progetto e scopri con quanta facilità puoi creare presentazioni visive di livello professionale!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Slides per .NET?**
-   - Utilizzare i comandi di installazione forniti per .NET CLI o Package Manager.
-2. **Posso applicare stili di sfumatura diversi da quelli a due colori?**
-   - Sì, esplora `GradientStyle` impostazioni per personalizzare ulteriormente.
-3. **Cosa devo fare se le immagini renderizzate appaiono distorte?**
-   - Controlla le dimensioni del rendering e assicurati che vengano mantenute le proporzioni corrette.
-4. **Aspose.Slides è compatibile con .NET Core?**
-   - Assolutamente! È progettato sia per .NET Framework che per .NET Core.
-5. **Dove posso trovare altre risorse sulle funzionalità avanzate?**
-   - Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/) per guide ed esempi completi.
+
+**Come faccio a installare Aspose.Slides per .NET?**  
+Utilizzare i comandi di installazione forniti per .NET CLI o Package Manager.
+
+**Posso applicare stili di sfumatura diversi da quelli a due colori?**  
+Sì, esplora `GradientStyle` impostazioni per personalizzare ulteriormente.
+
+**Cosa devo fare se le immagini renderizzate appaiono distorte?**  
+Controlla le dimensioni del rendering e assicurati che vengano mantenute le proporzioni corrette.
+
+**Aspose.Slides è compatibile con .NET Core?**  
+Assolutamente! È progettato sia per .NET Framework che per .NET Core.
+
+**Dove posso trovare altre risorse sulle funzionalità avanzate?**  
+Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -161,17 +161,20 @@ Hãy thử triển khai các giải pháp này vào dự án tiếp theo của b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi ngôn ngữ văn bản cho một slide hiện có?**
-   - Sử dụng `PortionFormat.LanguageId` để sửa đổi ngôn ngữ văn bản trong hình dạng.
-   
-2. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý và tối ưu hóa tài nguyên phù hợp.
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào cho .NET?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF và SVG.
-4. **Làm thế nào để khắc phục sự cố văn bản không hiển thị đúng?**
-   - Đảm bảo rằng hình dạng của `TextFrame` được thiết lập đúng cách và phông chữ có thể truy cập được.
-5. **Có thể tích hợp Aspose.Slides với các hệ thống khác không?**
-   - Có, thông qua các API và thư viện tương thích với hệ sinh thái .NET.
+**Làm thế nào để thay đổi ngôn ngữ văn bản cho một slide hiện có?**  
+Sử dụng `PortionFormat.LanguageId` để sửa đổi ngôn ngữ văn bản trong hình dạng.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý và tối ưu hóa tài nguyên phù hợp.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào cho .NET?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF và SVG.
+
+**Làm thế nào để khắc phục sự cố văn bản không hiển thị đúng?**  
+Đảm bảo rằng hình dạng của `TextFrame` được thiết lập đúng cách và phông chữ có thể truy cập được.
+
+**Có thể tích hợp Aspose.Slides với các hệ thống khác không?**  
+Có, thông qua các API và thư viện tương thích với hệ sinh thái .NET.
 
 ## Tài nguyên
 

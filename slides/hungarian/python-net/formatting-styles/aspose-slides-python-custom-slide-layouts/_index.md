@@ -177,20 +177,20 @@ Ebben az útmutatóban az Aspose.Slides segítségével Pythonban készült egy�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a kibővített funkciókhoz.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a kibővített funkciókhoz.
 
-3. **Milyen típusú helyőrzőket adhatok hozzá?**
-   - Tartalom-, szöveg- (függőleges), diagram- és táblázat-helyőrzők érhetők el.
+**Milyen típusú helyőrzőket adhatok hozzá?**  
+Tartalom-, szöveg- (függőleges), diagram- és táblázat-helyőrzők érhetők el.
 
-4. **Hogyan menthetem el a prezentációmat különböző formátumokban?**
-   - Használat `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` a formátum megadásához.
+**Hogyan menthetem el a prezentációmat különböző formátumokban?**  
+Használat `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` a formátum megadásához.
 
-5. **Hol találok részletesebb dokumentációt az Aspose.Slides Pythonhoz való használatáról?**
-   - Látogatás [Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok részletesebb dokumentációt az Aspose.Slides Pythonhoz való használatáról?**  
+Látogatás [Aspose dokumentációja](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

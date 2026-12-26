@@ -116,16 +116,20 @@ Bir sonraki adım olarak Aspose.Slides'ın diğer gelişmiş özelliklerini keş
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Sunumlarınızı programatik olarak yönetmek için güçlü bir kütüphane.
-2. **Birden fazla yazı tipini aynı anda yükleyebilir miyim?**
-   - Evet, çağırarak birkaç yazı tipini yükleyebilirsiniz `load_external_font` her biri için.
-3. **Yazı tipi dosyasının boyutunda bir sınır var mı?**
-   - Aspose.Slides çeşitli boyutları etkili bir şekilde işlerken, büyük dosyalar performansı etkileyebilir.
-4. **Yükleme sorunlarını nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin ve yazı tiplerinizin bozuk veya desteklenmeyen biçimlerde olmadığından emin olun.
-5. **Harici yazı tiplerinin yaygın kullanım durumları nelerdir?**
-   - Markalaşma, tematik sunumlar ve profesyonel etkinlikler genellikle özel yazı tipi kullanımını gerektirir.
+**Aspose.Slides nedir?**  
+Sunumlarınızı programatik olarak yönetmek için güçlü bir kütüphane.
+
+**Birden fazla yazı tipini aynı anda yükleyebilir miyim?**  
+Evet, çağırarak birkaç yazı tipini yükleyebilirsiniz `load_external_font` her biri için.
+
+**Yazı tipi dosyasının boyutunda bir sınır var mı?**  
+Aspose.Slides çeşitli boyutları etkili bir şekilde işlerken, büyük dosyalar performansı etkileyebilir.
+
+**Yükleme sorunlarını nasıl giderebilirim?**  
+Dosya yollarını kontrol edin ve yazı tiplerinizin bozuk veya desteklenmeyen biçimlerde olmadığından emin olun.
+
+**Harici yazı tiplerinin yaygın kullanım durumları nelerdir?**  
+Markalaşma, tematik sunumlar ve profesyonel etkinlikler genellikle özel yazı tipi kullanımını gerektirir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

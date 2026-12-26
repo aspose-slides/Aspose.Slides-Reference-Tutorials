@@ -135,16 +135,22 @@ Aby zoptymalizować wydajność podczas korzystania z Aspose.Slides:
 ## Wniosek
 Teraz powinieneś mieć solidne zrozumienie, jak używać Aspose.Slides for Java do tworzenia miniatur slajdów z notatkami i zmieniania domyślnych czcionek. Te funkcje mogą znacznie usprawnić proces zarządzania prezentacją w różnych aplikacjach. Aby uzyskać dalsze informacje, rozważ eksperymentowanie z innymi opcjami renderowania dostępnymi w Aspose.Slides.
 ## Sekcja FAQ
-1. **Czy mogę zmienić rozmiar czcionki ustawiając domyślną czcionkę zwykłą?**
-   - Tak, możesz dostosować rozmiary i style czcionek, uzyskując dostęp do określonych elementów tekstowych na slajdach.
-2. **Czy można wygenerować miniatury dla wszystkich slajdów prezentacji?**
-   - Oczywiście! Przejdź przez każdy slajd używając `pres.getSlides().size()` i zastosować odpowiednią logikę renderowania.
-3. **Jak radzić sobie z wyjątkami podczas zapisywania obrazów?**
-   - Stosuj bloki try-catch w kodzie zapisywania obrazu, aby sprawnie zarządzać potencjalnymi wyjątkami IOException.
-4. **Czy Aspose.Slides można używać z innymi językami programowania?**
-   - Tak, obsługuje wiele języków, w tym .NET, C++ i inne.
-5. **Jakie są opcje licencjonowania umożliwiające korzystanie z Aspose.Slides po zakończeniu okresu próbnego?**
-   - Możesz zakupić licencję lub zdecydować się na model subskrypcyjny, aby odblokować pełen dostęp do funkcji.
+
+**Czy mogę zmienić rozmiar czcionki ustawiając domyślną czcionkę zwykłą?**  
+Tak, możesz dostosować rozmiary i style czcionek, uzyskując dostęp do określonych elementów tekstowych na slajdach.
+
+**Czy można wygenerować miniatury dla wszystkich slajdów prezentacji?**  
+Oczywiście! Przejdź przez każdy slajd używając `pres.getSlides().size()` i zastosować odpowiednią logikę renderowania.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania obrazów?**  
+Stosuj bloki try-catch w kodzie zapisywania obrazu, aby sprawnie zarządzać potencjalnymi wyjątkami IOException.
+
+**Czy Aspose.Slides można używać z innymi językami programowania?**  
+Tak, obsługuje wiele języków, w tym .NET, C++ i inne.
+
+**Jakie są opcje licencjonowania umożliwiające korzystanie z Aspose.Slides po zakończeniu okresu próbnego?**  
+Możesz zakupić licencję lub zdecydować się na model subskrypcyjny, aby odblokować pełen dostęp do funkcji.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Pobierz najnowszą wersję](https://releases.aspose.com/slides/java/)

@@ -145,11 +145,21 @@ You’ve now mastered how to control sound within animation effects using Aspose
 Feel free to implement these solutions in your projects, and share any feedback or questions you might have!
 
 ## FAQ Section
-1. **What is the `StopPreviousSound` property?** It stops any previous sound when a new animation effect is triggered on a slide.
-2. **How do I install Aspose.Slides for .NET?** Use `.NET CLI`, Package Manager Console, or NuGet UI as demonstrated earlier in this guide.
-3. **Can `StopPreviousSound` be used with all types of sounds?** Yes, it works with any sound associated with animation effects on a slide.
-4. **Where can I find more resources for Aspose.Slides?** Visit the [Aspose Documentation](https://reference.aspose.com/slides/net/) and other resource links provided.
-5. **What should I do if my presentation doesn’t save correctly?** Ensure all file paths are correct, and check your permissions to write files in the specified directory.
+
+**What is the `StopPreviousSound` property?**  
+It stops any previous sound when a new animation effect is triggered on a slide.
+
+**How do I install Aspose.Slides for .NET?**  
+Use `.NET CLI`, Package Manager Console, or NuGet UI as demonstrated earlier in this guide.
+
+**Can `StopPreviousSound` be used with all types of sounds?**  
+Yes, it works with any sound associated with animation effects on a slide.
+
+**Where can I find more resources for Aspose.Slides?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/net/) and other resource links provided.
+
+**What should I do if my presentation doesn’t save correctly?**  
+Ensure all file paths are correct, and check your permissions to write files in the specified directory.
 
 ## Resources
 - **Documentation**: [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

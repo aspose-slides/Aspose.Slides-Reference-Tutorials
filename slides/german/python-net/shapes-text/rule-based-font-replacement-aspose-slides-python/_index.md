@@ -147,16 +147,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python reg
 
 ## FAQ-Bereich
 
-1. **Was ist regelbasierter Schriftartenersatz?**
-   - Sie können Ersatzschriftarten angeben, wenn auf die Originalschriftarten nicht zugegriffen werden kann, und so eine konsistente Formatierung sicherstellen.
-2. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden Sie pip: `pip install aspose.slides`.
-3. **Kann ich mehrere Schriftarten auf einmal ersetzen?**
-   - Ja, mehrere erstellen und hinzufügen `FontSubstRule` Objekte zu Ihrer Regelsammlung hinzufügen.
-4. **Was passiert, wenn die Zielschriftart ebenfalls nicht verfügbar ist?**
-   - Wenn weder Quell- noch Zielschriftarten zugänglich sind, verwendet Aspose.Slides eine Standardsystemschriftart.
-5. **Gibt es eine Begrenzung für die Anzahl der Substitutionsregeln, die ich erstellen kann?**
-   - Es gibt keine explizite Begrenzung, aber die Leistung kann durch eine übermäßige Anzahl komplexer Regeln beeinträchtigt werden.
+**Was ist regelbasierter Schriftartenersatz?**  
+Sie können Ersatzschriftarten angeben, wenn auf die Originalschriftarten nicht zugegriffen werden kann, und so eine konsistente Formatierung sicherstellen.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden Sie pip: `pip install aspose.slides`.
+
+**Kann ich mehrere Schriftarten auf einmal ersetzen?**  
+Ja, mehrere erstellen und hinzufügen `FontSubstRule` Objekte zu Ihrer Regelsammlung hinzufügen.
+
+**Was passiert, wenn die Zielschriftart ebenfalls nicht verfügbar ist?**  
+Wenn weder Quell- noch Zielschriftarten zugänglich sind, verwendet Aspose.Slides eine Standardsystemschriftart.
+
+**Gibt es eine Begrenzung für die Anzahl der Substitutionsregeln, die ich erstellen kann?**  
+Es gibt keine explizite Begrenzung, aber die Leistung kann durch eine übermäßige Anzahl komplexer Regeln beeinträchtigt werden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

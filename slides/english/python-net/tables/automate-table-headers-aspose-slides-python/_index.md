@@ -140,16 +140,20 @@ Explore further functionalities of Aspose.Slides to enhance your presentation au
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - It's a library that allows you to manipulate PowerPoint presentations programmatically.
-2. **Can I use this script with different versions of PowerPoint files?**
-   - Yes, as long as the file format is compatible with Aspose.Slides.
-3. **What if my table does not have headers?**
-   - The script will set the first row as a header based on its position.
-4. **How do I handle multiple slides with tables?**
-   - Modify the script to iterate through all slides in the presentation.
-5. **Are there any limitations to using Aspose.Slides for Python?**
-   - Check the official documentation for specific use cases and limitations.
+**What is Aspose.Slides for Python?**  
+It's a library that allows you to manipulate PowerPoint presentations programmatically.
+
+**Can I use this script with different versions of PowerPoint files?**  
+Yes, as long as the file format is compatible with Aspose.Slides.
+
+**What if my table does not have headers?**  
+The script will set the first row as a header based on its position.
+
+**How do I handle multiple slides with tables?**  
+Modify the script to iterate through all slides in the presentation.
+
+**Are there any limitations to using Aspose.Slides for Python?**  
+Check the official documentation for specific use cases and limitations.
 
 ## Resources
 

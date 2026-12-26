@@ -127,20 +127,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Pró
 
 ## GYIK szekció
 
-1. **Mi az a mesterdia?**
-   - A fő dia sablonként szolgál a prezentáció összes diájához, meghatározva a közös elemeket, például a betűtípusokat és a háttereket.
+**Mi az a mesterdia?**  
+A fő dia sablonként szolgál a prezentáció összes diájához, meghatározva a közös elemeket, például a betűtípusokat és a háttereket.
 
-2. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Használjon kötegelt feldolgozást, és biztosítson elegendő rendszermemóriát a nagy fájlok hatékony kezeléséhez.
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Használjon kötegelt feldolgozást, és biztosítson elegendő rendszermemóriát a nagy fájlok hatékony kezeléséhez.
 
-3. **Összehasonlíthatok más diákat is a fő dián kívül?**
-   - Igen, módosíthatja a szkriptet úgy, hogy összehasonlítsa a normál diákat a következő hozzáféréssel: `presentation1.slides` helyett `masters`.
+**Összehasonlíthatok más diákat is a fő dián kívül?**  
+Igen, módosíthatja a szkriptet úgy, hogy összehasonlítsa a normál diákat a következő hozzáféréssel: `presentation1.slides` helyett `masters`.
 
-4. **Mit tegyek, ha a licencfájlomat nem ismeri fel a rendszer?**
-   - Győződjön meg arról, hogy a licencfájl elérési útja helyes a kódban, és hogy egy biztonságos könyvtárban van.
+**Mit tegyek, ha a licencfájlomat nem ismeri fel a rendszer?**  
+Győződjön meg arról, hogy a licencfájl elérési útja helyes a kódban, és hogy egy biztonságos könyvtárban van.
 
-5. **Az Aspose.Slides kompatibilis a Python összes verziójával?**
-   - Legjobban a Python 3.6-os vagy újabb verziójával működik, de a kompatibilitás változhat; a részletekért mindig ellenőrizd a legfrissebb dokumentációt.
+**Az Aspose.Slides kompatibilis a Python összes verziójával?**  
+Legjobban a Python 3.6-os vagy újabb verziójával működik, de a kompatibilitás változhat; a részletekért mindig ellenőrizd a legfrissebb dokumentációt.
 
 ## Erőforrás
 

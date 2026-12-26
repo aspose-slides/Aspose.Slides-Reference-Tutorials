@@ -131,16 +131,20 @@ pres.save(output_directory / 'ROPInkDemo.pdf', slides.export.SaveFormat.PDF, pdf
 
 ## 常见问题解答部分
 
-1. **如何确保墨水对象在导出时始终隐藏？**
-   - 放 `pdf_options.ink_options.hide_ink` 到 `True`。
-2. **我可以使用 ROP 操作而不显示墨水对象吗？**
-   - 不可以，ROP操作仅适用于显示墨迹对象。
-3. **如果我的 PDF 导出速度很慢或占用太多内存怎么办？**
-   - 通过分段处理大文件和微调导出设置来优化您的代码。
-4. **使用 Aspose.Slides 功能是否需要许可费用？**
-   - 是的，试用期结束后，您需要购买许可证才能访问全部功能。
-5. **在哪里可以找到有关 Aspose.Slides Python 集成的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 和支持论坛。
+**如何确保墨水对象在导出时始终隐藏？**  
+放 `pdf_options.ink_options.hide_ink` 到 `True`。
+
+**我可以使用 ROP 操作而不显示墨水对象吗？**  
+不可以，ROP操作仅适用于显示墨迹对象。
+
+**如果我的 PDF 导出速度很慢或占用太多内存怎么办？**  
+通过分段处理大文件和微调导出设置来优化您的代码。
+
+**使用 Aspose.Slides 功能是否需要许可费用？**  
+是的，试用期结束后，您需要购买许可证才能访问全部功能。
+
+**在哪里可以找到有关 Aspose.Slides Python 集成的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 和支持论坛。
 
 ## 资源
 - **文档**： [Aspose Slides 文档](https://reference.aspose.com/slides/python-net/)

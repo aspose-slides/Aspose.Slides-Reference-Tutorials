@@ -136,16 +136,21 @@ Dans ce tutoriel, vous avez appris à récupérer les données d'un classeur à 
 **Appel à l'action**:Essayez d’implémenter cette solution dans votre prochain projet PowerPoint et voyez la différence que cela fait !
 
 ## Section FAQ
-1. **Puis-je récupérer les données du classeur à partir de graphiques dans toutes les versions de PowerPoint ?**
-   - Oui, à condition qu'ils contiennent des données de cache de graphique.
-2. **Que faire si mes présentations ne contiennent aucun classeur intégré ?**
-   - La fonctionnalité ignorera simplement le processus de récupération.
-3. **Comment gérer de grandes présentations avec plusieurs graphiques ?**
-   - Optimisez votre environnement Java et gérez efficacement les ressources.
-4. **Est-il possible d'automatiser ce processus de récupération pour les fichiers batch ?**
-   - Absolument, intégrez ces étapes dans un script ou une application pour le traitement par lots.
-5. **Que dois-je faire si je rencontre des erreurs pendant le processus de chargement ?**
-   - Vérifiez votre configuration LoadOptions et assurez-vous que toutes les dépendances sont correctement configurées.
+
+**Puis-je récupérer les données du classeur à partir de graphiques dans toutes les versions de PowerPoint ?**  
+Oui, à condition qu'ils contiennent des données de cache de graphique.
+
+**Que faire si mes présentations ne contiennent aucun classeur intégré ?**  
+La fonctionnalité ignorera simplement le processus de récupération.
+
+**Comment gérer de grandes présentations avec plusieurs graphiques ?**  
+Optimisez votre environnement Java et gérez efficacement les ressources.
+
+**Est-il possible d'automatiser ce processus de récupération pour les fichiers batch ?**  
+Absolument, intégrez ces étapes dans un script ou une application pour le traitement par lots.
+
+**Que dois-je faire si je rencontre des erreurs pendant le processus de chargement ?**  
+Vérifiez votre configuration LoadOptions et assurez-vous que toutes les dépendances sont correctement configurées.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

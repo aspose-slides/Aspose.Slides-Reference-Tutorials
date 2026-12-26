@@ -166,20 +166,20 @@ Siap untuk mulai membuat bentuk sketsa yang unik? Coba terapkan solusi ini di pr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan perintah instalasi yang disediakan melalui .NET CLI, Package Manager, atau UI NuGet Package Manager.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan perintah instalasi yang disediakan melalui .NET CLI, Package Manager, atau UI NuGet Package Manager.
 
-2. **Bisakah saya menerapkan efek sketsa ke bentuk lain?**
-   - Ya, metode yang sama dapat diterapkan ke berbagai jenis bentuk yang didukung oleh Aspose.Slides.
+**Bisakah saya menerapkan efek sketsa ke bentuk lain?**  
+Ya, metode yang sama dapat diterapkan ke berbagai jenis bentuk yang didukung oleh Aspose.Slides.
 
-3. **Format file apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai format termasuk PPTX, PDF, dan gambar seperti PNG.
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format termasuk PPTX, PDF, dan gambar seperti PNG.
 
-4. **Apakah ada biaya lisensi untuk Aspose.Slides?**
-   - Uji coba gratis tersedia; beli lisensi untuk fitur dan penggunaan yang diperluas.
+**Apakah ada biaya lisensi untuk Aspose.Slides?**  
+Uji coba gratis tersedia; beli lisensi untuk fitur dan penggunaan yang diperluas.
 
-5. **Dapatkah saya mengintegrasikan Aspose.Slides dengan aplikasi lain?**
-   - Ya, terintegrasi dengan baik dengan berbagai sistem dan platform berbasis .NET.
+**Dapatkah saya mengintegrasikan Aspose.Slides dengan aplikasi lain?**  
+Ya, terintegrasi dengan baik dengan berbagai sistem dan platform berbasis .NET.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

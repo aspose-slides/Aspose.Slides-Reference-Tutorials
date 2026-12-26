@@ -125,16 +125,21 @@ Applying an inner shadow effect using Aspose.Slides for Python can significantly
 To further explore what Aspose.Slides offers, consider experimenting with other effects and features available in the library.
 
 ## FAQ Section
-1. **Can I apply multiple effects to a single text frame?**
-   - Yes, Aspose.Slides supports applying various effects concurrently to enhance your presentation's visuals.
-2. **How do I adjust shadow color components individually?**
-   - Modify the `shadow_color` attributes (e.g., `.r`, `.g`, `.b`) directly for precise color control.
-3. **Is it possible to apply these effects in bulk across slides?**
-   - Yes, iterate over slide collections and apply effects as needed programmatically.
-4. **What if my installation of Aspose.Slides fails?**
-   - Verify your Python environment settings and ensure compatibility with the library version you're installing.
-5. **How can I contribute to or suggest improvements for Aspose.Slides?**
-   - Visit [Aspose Support Forum](https://forum.aspose.com/c/slides/11) to share feedback or suggestions.
+
+**Can I apply multiple effects to a single text frame?**  
+Yes, Aspose.Slides supports applying various effects concurrently to enhance your presentation's visuals.
+
+**How do I adjust shadow color components individually?**  
+Modify the `shadow_color` attributes (e.g., `.r`, `.g`, `.b`) directly for precise color control.
+
+**Is it possible to apply these effects in bulk across slides?**  
+Yes, iterate over slide collections and apply effects as needed programmatically.
+
+**What if my installation of Aspose.Slides fails?**  
+Verify your Python environment settings and ensure compatibility with the library version you're installing.
+
+**How can I contribute to or suggest improvements for Aspose.Slides?**  
+Visit [Aspose Support Forum](https://forum.aspose.com/c/slides/11) to share feedback or suggestions.
 
 ## Resources
 - **Documentation**: Explore detailed API references at [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

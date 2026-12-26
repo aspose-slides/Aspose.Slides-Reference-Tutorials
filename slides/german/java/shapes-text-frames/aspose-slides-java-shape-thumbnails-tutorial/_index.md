@@ -144,20 +144,20 @@ Bereit, Ihre PowerPoint-Verarbeitung auf das nächste Level zu heben? Versuchen 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Präsentationen in Java.
+**Wofür wird Aspose.Slides für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Präsentationen in Java.
 
-2. **Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**
-   - Verarbeiten Sie Folien sequenziell und geben Sie Ressourcen umgehend frei, um die Speichernutzung effektiv zu verwalten.
+**Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**  
+Verarbeiten Sie Folien sequenziell und geben Sie Ressourcen umgehend frei, um die Speichernutzung effektiv zu verwalten.
 
-3. **Kann ich Bilder aus allen Formen einer Folie extrahieren?**
-   - Ja, aber stellen Sie sicher, dass Sie den Formtyp überprüfen mit `getShapeType()` bevor Sie ein Bild extrahieren.
+**Kann ich Bilder aus allen Formen einer Folie extrahieren?**  
+Ja, aber stellen Sie sicher, dass Sie den Formtyp überprüfen mit `getShapeType()` bevor Sie ein Bild extrahieren.
 
-4. **Gibt es Unterstützung für verschiedene Bildformate?**
-   - Aspose.Slides unterstützt verschiedene Bildformate wie PNG, JPEG, BMP usw. durch die `ImageFormat` Klasse.
+**Gibt es Unterstützung für verschiedene Bildformate?**  
+Aspose.Slides unterstützt verschiedene Bildformate wie PNG, JPEG, BMP usw. durch die `ImageFormat` Klasse.
 
-5. **Was passiert, wenn bei der Implementierung Fehler auftreten?**
-   - Überprüfen Sie häufige Probleme wie Dateipfade und stellen Sie vor dem Extrahieren sicher, dass die Formen Bilder enthalten.
+**Was passiert, wenn bei der Implementierung Fehler auftreten?**  
+Überprüfen Sie häufige Probleme wie Dateipfade und stellen Sie vor dem Extrahieren sicher, dass die Formen Bilder enthalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

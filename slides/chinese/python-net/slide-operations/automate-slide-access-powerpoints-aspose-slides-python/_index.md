@@ -100,16 +100,22 @@ Aspose.Slides 还与其他 Python 库无缝集成，增强了其更广泛的应�
 - 将 Aspose.Slides 与其他库集成以获得全面的应用解决方案。
 准备好将您的演示文稿处理提升到新的水平了吗？立即开始尝试 Aspose.Slides！
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Python？**
-   - 通过 pip 安装： `pip install aspose。slides`.
-2. **我是否可以访问第一张幻灯片以外的幻灯片？**
-   - 是的，使用幻灯片索引来访问任何特定的幻灯片（例如， `pres.slides[1]` （见第二张幻灯片）。
-3. **如果我的演示文稿文件路径不正确怎么办？**
-   - 确保您的文件路径正确且可访问；检查是否存在拼写错误或权限问题。
-4. **处理大型演示文稿时如何优化性能？**
-   - 批量处理幻灯片，使用上下文管理器有效管理资源，并监控应用程序性能。
-5. **在哪里可以找到其他 Aspose.Slides 文档？**
-   - 访问官方 [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/) 以获得更详细的指导。
+
+**如何安装 Aspose.Slides for Python？**  
+通过 pip 安装： `pip install aspose。slides`.
+
+**我是否可以访问第一张幻灯片以外的幻灯片？**  
+是的，使用幻灯片索引来访问任何特定的幻灯片（例如， `pres.slides[1]` （见第二张幻灯片）。
+
+**如果我的演示文稿文件路径不正确怎么办？**  
+确保您的文件路径正确且可访问；检查是否存在拼写错误或权限问题。
+
+**处理大型演示文稿时如何优化性能？**  
+批量处理幻灯片，使用上下文管理器有效管理资源，并监控应用程序性能。
+
+**在哪里可以找到其他 Aspose.Slides 文档？**  
+访问官方 [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/) 以获得更详细的指导。
+
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - **下载**： [最新发布](https://releases.aspose.com/slides/python-net/)

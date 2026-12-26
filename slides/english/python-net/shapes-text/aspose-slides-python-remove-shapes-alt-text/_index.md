@@ -133,16 +133,20 @@ By now, you should have a solid understanding of how to remove shapes from Power
 
 ## FAQ Section
 
-1. **What is alternative text in PowerPoint?**
-   - Alternative text serves as a descriptor for shapes, allowing identification and manipulation through scripts.
-2. **Can I remove multiple shapes with the same alternative text at once?**
-   - Yes, iterating over the shapes list allows you to target all matches for removal.
-3. **How do I handle large presentations efficiently?**
-   - Optimize memory usage by disposing of objects properly and processing slides in batches if necessary.
-4. **Is it possible to modify other shape properties using Aspose.Slides?**
-   - Absolutely, the library offers extensive functionality for modifying various attributes of shapes.
-5. **What are some common errors when removing shapes?**
-   - Common issues include incorrect alternative text matching and attempting operations on disposed presentations.
+**What is alternative text in PowerPoint?**  
+Alternative text serves as a descriptor for shapes, allowing identification and manipulation through scripts.
+
+**Can I remove multiple shapes with the same alternative text at once?**  
+Yes, iterating over the shapes list allows you to target all matches for removal.
+
+**How do I handle large presentations efficiently?**  
+Optimize memory usage by disposing of objects properly and processing slides in batches if necessary.
+
+**Is it possible to modify other shape properties using Aspose.Slides?**  
+Absolutely, the library offers extensive functionality for modifying various attributes of shapes.
+
+**What are some common errors when removing shapes?**  
+Common issues include incorrect alternative text matching and attempting operations on disposed presentations.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

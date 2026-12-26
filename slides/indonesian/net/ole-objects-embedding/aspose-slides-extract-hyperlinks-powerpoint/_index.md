@@ -143,16 +143,20 @@ Anda telah mempelajari cara menyiapkan Aspose.Slides, mengekstrak hyperlink pals
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengekstrak hyperlink dari semua slide sekaligus?**
-   - Ya, ulangi setiap slide dan terapkan logika ekstraksi yang sama.
-2. **Apakah mungkin untuk mengubah tautan yang diekstrak?**
-   - Tentu saja! Anda dapat mengganti atau memperbarui hyperlink sesuai kebutuhan menggunakan metode Aspose.Slides.
-3. **Bagaimana cara menangani tautan yang rusak?**
-   - Gunakan pemeriksaan validasi setelah ekstraksi untuk mengidentifikasi dan memperbaiki URL yang rusak.
-4. **Bisakah metode ini digunakan dalam pemrosesan batch?**
-   - Ya, integrasikan logika ke dalam skrip untuk pemrosesan batch otomatis.
-5. **Apa saja masalah umum saat mengekstrak hyperlink?**
-   - Tantangan umum meliputi indeks bentuk yang salah dan file yang tidak dapat diakses—pastikan jalur dan indeks divalidasi.
+**Bisakah saya mengekstrak hyperlink dari semua slide sekaligus?**  
+Ya, ulangi setiap slide dan terapkan logika ekstraksi yang sama.
+
+**Apakah mungkin untuk mengubah tautan yang diekstrak?**  
+Tentu saja! Anda dapat mengganti atau memperbarui hyperlink sesuai kebutuhan menggunakan metode Aspose.Slides.
+
+**Bagaimana cara menangani tautan yang rusak?**  
+Gunakan pemeriksaan validasi setelah ekstraksi untuk mengidentifikasi dan memperbaiki URL yang rusak.
+
+**Bisakah metode ini digunakan dalam pemrosesan batch?**  
+Ya, integrasikan logika ke dalam skrip untuk pemrosesan batch otomatis.
+
+**Apa saja masalah umum saat mengekstrak hyperlink?**  
+Tantangan umum meliputi indeks bentuk yang salah dan file yang tidak dapat diakses—pastikan jalur dan indeks divalidasi.
 
 ## Sumber daya
 

@@ -131,16 +131,21 @@ Animasyon ekleme veya CRM yazılımı gibi diğer sistemlerle entegrasyon gibi A
 Bir sonraki projenizde bu adımları uygulayarak profesyonel düzeyde sunum görselleri oluşturmanın ne kadar kolay olduğunu görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - .NET CLI veya Paket Yöneticisi için sağlanan kurulum komutlarını kullanın.
-2. **İki renkli degradelerin dışında farklı degrade stilleri uygulayabilir miyim?**
-   - Evet, keşfet `GradientStyle` daha fazla özelleştirmek için ayarlar.
-3. **Oluşturduğum görseller bozuk görünüyorsa ne yapmalıyım?**
-   - Oluşturduğunuz görüntünün boyutlarını kontrol edin ve doğru en boy oranlarının korunduğundan emin olun.
-4. **Aspose.Slides .NET Core ile uyumlu mu?**
-   - Kesinlikle! Hem .NET Framework hem de .NET Core için tasarlanmıştır.
-5. **Gelişmiş özellikler hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+.NET CLI veya Paket Yöneticisi için sağlanan kurulum komutlarını kullanın.
+
+**İki renkli degradelerin dışında farklı degrade stilleri uygulayabilir miyim?**  
+Evet, keşfet `GradientStyle` daha fazla özelleştirmek için ayarlar.
+
+**Oluşturduğum görseller bozuk görünüyorsa ne yapmalıyım?**  
+Oluşturduğunuz görüntünün boyutlarını kontrol edin ve doğru en boy oranlarının korunduğundan emin olun.
+
+**Aspose.Slides .NET Core ile uyumlu mu?**  
+Kesinlikle! Hem .NET Framework hem de .NET Core için tasarlanmıştır.
+
+**Gelişmiş özellikler hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Referansı](https://reference.aspose.com/slides/net/)

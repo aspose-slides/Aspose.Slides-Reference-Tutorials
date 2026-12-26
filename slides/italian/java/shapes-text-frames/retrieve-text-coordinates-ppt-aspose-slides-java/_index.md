@@ -124,16 +124,20 @@ Il recupero delle coordinate delle porzioni di testo con Aspose.Slides per Java 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una libreria per la gestione programmatica dei file PowerPoint, che offre un'ampia gamma di funzionalità, dalla creazione di presentazioni all'estrazione di dati.
-2. **Come posso iniziare a usare Aspose.Slides per Java?**
-   - Inizia integrando la libreria nel tuo progetto utilizzando Maven o Gradle ed esplora il [documentazione ufficiale](https://reference.aspose.com/slides/java/).
-3. **Questa funzionalità può essere utilizzata in progetti commerciali?**
-   - Sì, può essere utilizzato a fini commerciali acquistando una licenza.
-4. **Quali sono alcuni problemi comuni durante l'estrazione delle coordinate?**
-   - Tra le insidie più comuni rientrano indici di forma o di paragrafo errati e la gestione di parti che non hanno coordinate definite.
-5. **Dove posso ottenere supporto se riscontro problemi?**
-   - Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per ricevere supporto ufficiale e dalla comunità per qualsiasi sfida tu debba affrontare.
+**Che cos'è Aspose.Slides per Java?**  
+Una libreria per la gestione programmatica dei file PowerPoint, che offre un'ampia gamma di funzionalità, dalla creazione di presentazioni all'estrazione di dati.
+
+**Come posso iniziare a usare Aspose.Slides per Java?**  
+Inizia integrando la libreria nel tuo progetto utilizzando Maven o Gradle ed esplora il [documentazione ufficiale](https://reference.aspose.com/slides/java/).
+
+**Questa funzionalità può essere utilizzata in progetti commerciali?**  
+Sì, può essere utilizzato a fini commerciali acquistando una licenza.
+
+**Quali sono alcuni problemi comuni durante l'estrazione delle coordinate?**  
+Tra le insidie più comuni rientrano indici di forma o di paragrafo errati e la gestione di parti che non hanno coordinate definite.
+
+**Dove posso ottenere supporto se riscontro problemi?**  
+Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per ricevere supporto ufficiale e dalla comunità per qualsiasi sfida tu debba affrontare.
 
 ## Risorse
 

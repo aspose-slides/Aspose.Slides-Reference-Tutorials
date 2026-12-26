@@ -132,20 +132,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bir örnek PowerPoint dosya
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` Başlamak için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Başlamak için.
 
-2. **Geçici ehliyet nedir ve nasıl alabilirim?**
-   - Geçici bir lisans, kısıtlama olmaksızın özelliklere tam erişim sağlar. Başvuruda bulunun [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/).
+**Geçici ehliyet nedir ve nasıl alabilirim?**  
+Geçici bir lisans, kısıtlama olmaksızın özelliklere tam erişim sağlar. Başvuruda bulunun [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/).
 
-3. **Birden fazla slayttan koordinatları çıkarabilir miyim?**
-   - Evet, tekrarla `presentation.slides` her slaydı ayrı ayrı işlemek için.
+**Birden fazla slayttan koordinatları çıkarabilir miyim?**  
+Evet, tekrarla `presentation.slides` her slaydı ayrı ayrı işlemek için.
 
-4. **Metninizin şekil indeksi yanlışsa ne olur?**
-   - Sunum yapınızı tekrar kontrol edin ve endeksleri buna göre ayarlayın.
+**Metninizin şekil indeksi yanlışsa ne olur?**  
+Sunum yapınızı tekrar kontrol edin ve endeksleri buna göre ayarlayın.
 
-5. **Aspose.Slides ile koordinat çıkarmada herhangi bir sınırlama var mı?**
-   - Güçlü olmasına rağmen, deneme süresinin ötesinde tam işlevsellik için geçerli bir lisansa sahip olduğunuzdan emin olun.
+**Aspose.Slides ile koordinat çıkarmada herhangi bir sınırlama var mı?**  
+Güçlü olmasına rağmen, deneme süresinin ötesinde tam işlevsellik için geçerli bir lisansa sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 

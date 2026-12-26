@@ -143,20 +143,20 @@ En este tutorial, aprendiste a convertir presentaciones de PowerPoint en videos 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para .NET?**
-   - Es una biblioteca para manipular presentaciones de PowerPoint mediante programación, incluida la conversión de diapositivas a formatos de vídeo.
+**¿Para qué se utiliza Aspose.Slides para .NET?**  
+Es una biblioteca para manipular presentaciones de PowerPoint mediante programación, incluida la conversión de diapositivas a formatos de vídeo.
 
-2. **¿Cómo ajusto la velocidad de cuadros para mi video de salida?**
-   - Cambiar el `FPS` constante en su código para establecer diferentes velocidades de cuadro.
+**¿Cómo ajusto la velocidad de cuadros para mi video de salida?**  
+Cambiar el `FPS` constante en su código para establecer diferentes velocidades de cuadro.
 
-3. **¿Puede Aspose.Slides manejar presentaciones grandes sin problemas de rendimiento?**
-   - Sí, con una gestión de memoria adecuada y técnicas de procesamiento por lotes.
+**¿Puede Aspose.Slides manejar presentaciones grandes sin problemas de rendimiento?**  
+Sí, con una gestión de memoria adecuada y técnicas de procesamiento por lotes.
 
-4. **¿Se requiere una licencia para utilizar todas las funciones de Aspose.Slides?**
-   - Una prueba gratuita permite una funcionalidad limitada; para tener acceso completo, se necesita una licencia comprada o temporal.
+**¿Se requiere una licencia para utilizar todas las funciones de Aspose.Slides?**  
+Una prueba gratuita permite una funcionalidad limitada; para tener acceso completo, se necesita una licencia comprada o temporal.
 
-5. **¿Cómo integro esta conversión de vídeo en otros sistemas?**
-   - Exporte los cuadros generados y utilice herramientas de edición de video o API para compilarlos en videos dentro de sus flujos de trabajo existentes.
+**¿Cómo integro esta conversión de vídeo en otros sistemas?**  
+Exporte los cuadros generados y utilice herramientas de edición de video o API para compilarlos en videos dentro de sus flujos de trabajo existentes.
 
 ## Recursos
 

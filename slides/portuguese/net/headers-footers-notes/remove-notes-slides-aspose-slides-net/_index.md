@@ -147,20 +147,21 @@ Este tutorial abordou a remoção de notas de todos os slides usando o Aspose.Sl
 Pronto para experimentar? Implemente a solução no seu próximo projeto para maior eficiência!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - É uma biblioteca que permite manipular apresentações do PowerPoint programaticamente, oferecendo funcionalidades como remoção de notas.
 
-2. **Posso usar esse recurso com apresentações grandes?**
-   - Sim, mas esteja atento ao uso de memória e considere processar os slides em lotes, se necessário.
+**O que é Aspose.Slides para .NET?**  
+É uma biblioteca que permite manipular apresentações do PowerPoint programaticamente, oferecendo funcionalidades como remoção de notas.
 
-3. **Como lidar com erros quando não há notas em alguns slides?**
-   - O código verifica a existência de notas antes de tentar removê-las para evitar exceções.
+**Posso usar esse recurso com apresentações grandes?**  
+Sim, mas esteja atento ao uso de memória e considere processar os slides em lotes, se necessário.
 
-4. **Onde posso encontrar mais informações sobre o Aspose.Slides .NET?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/slides/net/) para guias abrangentes e referências de API.
+**Como lidar com erros quando não há notas em alguns slides?**  
+O código verifica a existência de notas antes de tentar removê-las para evitar exceções.
 
-5. **Como obtenho suporte se tiver problemas?**
-   - Para obter ajuda, consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) ou consulte a documentação.
+**Onde posso encontrar mais informações sobre o Aspose.Slides .NET?**  
+Visita [Documentação Aspose](https://reference.aspose.com/slides/net/) para guias abrangentes e referências de API.
+
+**Como obtenho suporte se tiver problemas?**  
+Para obter ajuda, consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) ou consulte a documentação.
 
 ## Recursos
 - **Documentação**: Explore recursos detalhados em [Documentação Aspose](https://reference.aspose.com/slides/net/).

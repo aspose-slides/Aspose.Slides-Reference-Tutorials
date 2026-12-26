@@ -124,16 +124,21 @@ Stosuj najlepsze praktyki zarządzania pamięcią .NET, aby zwiększyć wydajno�
 W tym samouczku nauczysz się, jak ładować i wyświetlać punkty danych wykresu za pomocą **Aspose.Slides dla .NET**. Wykonując te kroki, możesz sprawnie manipulować wykresami prezentacji w swoich aplikacjach. Rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Slides, takimi jak tworzenie prezentacji od podstaw lub modyfikowanie istniejących.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele serii na wykresie?**
-   - Iteruj `chart.ChartData.Series` aby uzyskać dostęp do każdej serii indywidualnie.
-2. **Czy mogę wyodrębnić punkty danych z wykresów na różnych slajdach?**
-   - Tak, przejdź przez pętlę `presentation.Slides` i powtórz proces wyodrębniania wykresu dla każdego slajdu.
-3. **Co zrobić, jeśli moja prezentacja nie zawiera żadnych wykresów?**
-   - Wprowadź kontrole, aby mieć pewność, że kształty są odlewane `Chart` obiektów tylko wtedy, gdy jest to właściwe.
-4. **Jak zaktualizować wartość punktu danych na wykresie?**
-   - Uzyskaj dostęp do żądanego `IChartDataPoint` i zmodyfikować go `Value` odpowiednio nieruchomość.
-5. **Czy istnieje możliwość zapisania zmian w prezentacji?**
-   - Tak, użyj `presentation.Save()` metodę o pożądanym formacie po dokonaniu modyfikacji.
+
+**Jak obsługiwać wiele serii na wykresie?**  
+Iteruj `chart.ChartData.Series` aby uzyskać dostęp do każdej serii indywidualnie.
+
+**Czy mogę wyodrębnić punkty danych z wykresów na różnych slajdach?**  
+Tak, przejdź przez pętlę `presentation.Slides` i powtórz proces wyodrębniania wykresu dla każdego slajdu.
+
+**Co zrobić, jeśli moja prezentacja nie zawiera żadnych wykresów?**  
+Wprowadź kontrole, aby mieć pewność, że kształty są odlewane `Chart` obiektów tylko wtedy, gdy jest to właściwe.
+
+**Jak zaktualizować wartość punktu danych na wykresie?**  
+Uzyskaj dostęp do żądanego `IChartDataPoint` i zmodyfikować go `Value` odpowiednio nieruchomość.
+
+**Czy istnieje możliwość zapisania zmian w prezentacji?**  
+Tak, użyj `presentation.Save()` metodę o pożądanym formacie po dokonaniu modyfikacji.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Die nächsten Schritte könnten das Erkunden weiterer Funktionen von Aspose.Slid
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren und sehen Sie, wie sie Ihre Präsentationsabwicklung verbessert!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine robuste Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
-2. **Wie passe ich die Abmessungen der Miniaturansichten an?**
-   - Anpassen `desired_x` Und `desired_y` in den Skalierungsberechnungen.
-3. **Kann dieses Skript mehrere Folien gleichzeitig verarbeiten?**
-   - Ja, ändern Sie die Schleife, um bei Bedarf alle Folien zu durchlaufen.
-4. **Welche Fehler treten häufig beim Generieren von Miniaturansichten auf?**
-   - Überprüfen Sie Dateipfade, Bibliotheksversionen und Speicherverwaltungspraktiken.
-5. **Wie behebe ich Skalierungsprobleme bei meiner Miniaturansicht?**
-   - Überprüfen Sie Ihre Maßstabberechnungen erneut und stellen Sie sicher, dass sie den gewünschten Ausgabeabmessungen entsprechen.
+
+**Was ist Aspose.Slides?**  
+Eine robuste Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
+
+**Wie passe ich die Abmessungen der Miniaturansichten an?**  
+Anpassen `desired_x` Und `desired_y` in den Skalierungsberechnungen.
+
+**Kann dieses Skript mehrere Folien gleichzeitig verarbeiten?**  
+Ja, ändern Sie die Schleife, um bei Bedarf alle Folien zu durchlaufen.
+
+**Welche Fehler treten häufig beim Generieren von Miniaturansichten auf?**  
+Überprüfen Sie Dateipfade, Bibliotheksversionen und Speicherverwaltungspraktiken.
+
+**Wie behebe ich Skalierungsprobleme bei meiner Miniaturansicht?**  
+Überprüfen Sie Ihre Maßstabberechnungen erneut und stellen Sie sicher, dass sie den gewünschten Ausgabeabmessungen entsprechen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

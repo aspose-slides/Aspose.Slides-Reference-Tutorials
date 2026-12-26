@@ -119,16 +119,21 @@ Seguindo este tutorial, você aprendeu a exibir rótulos de gráficos no PowerPo
 **Próximos passos:** Tente implementar essas técnicas em seu próximo projeto de apresentação!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides para Python sem uma licença?**
-   - Sim, você pode começar com um teste gratuito para explorar funcionalidades básicas.
-2. **Como posso personalizar tipos de gráficos além dos gráficos de pizza?**
-   - Explorar outros `ChartType` opções disponíveis na biblioteca Aspose.Slides.
-3. **E se meus rótulos se sobrepuserem ou desorganizarem o gráfico?**
-   - Ajuste as posições e os tamanhos dos rótulos ou modifique o tipo de gráfico para maior clareza.
-4. **Posso automatizar esse processo para vários slides?**
-   - Sim, itere pelos slides programaticamente para aplicar essas configurações.
-5. **Onde posso encontrar recursos mais avançados?**
-   - Visita [Documentação do Aspose](https://reference.aspose.com/slides/python-net/) para tutoriais e guias detalhados.
+
+**Posso usar o Aspose.Slides para Python sem uma licença?**  
+Sim, você pode começar com um teste gratuito para explorar funcionalidades básicas.
+
+**Como posso personalizar tipos de gráficos além dos gráficos de pizza?**  
+Explorar outros `ChartType` opções disponíveis na biblioteca Aspose.Slides.
+
+**E se meus rótulos se sobrepuserem ou desorganizarem o gráfico?**  
+Ajuste as posições e os tamanhos dos rótulos ou modifique o tipo de gráfico para maior clareza.
+
+**Posso automatizar esse processo para vários slides?**  
+Sim, itere pelos slides programaticamente para aplicar essas configurações.
+
+**Onde posso encontrar recursos mais avançados?**  
+Visita [Documentação do Aspose](https://reference.aspose.com/slides/python-net/) para tutoriais e guias detalhados.
 
 ## Recursos
 - Documentação: [Referência Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

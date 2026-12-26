@@ -139,16 +139,20 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nei vostri proge
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una libreria che consente di creare, manipolare ed estrarre informazioni dai file PowerPoint a livello di programmazione.
-2. **Come faccio a installare Aspose.Slides per Python?**
-   - Usa pip: `pip install aspose.slides`.
-3. **Posso estrarre gli ID delle forme da tutte le diapositive contemporaneamente?**
-   - Sì, ripeti `presentation.slides` per accedere a ciascuna diapositiva e alle sue forme.
-4. **Quali sono alcuni problemi comuni quando si accede alle forme?**
-   - Assicurarsi che il percorso del file sia corretto, che le autorizzazioni siano impostate e che le dipendenze siano installate.
-5. **Come posso ottenere una licenza per Aspose.Slides?**
-   - Visita [questa pagina](https://purchase.aspose.com/buy) per acquistare o richiedere una licenza temporanea.
+**Che cos'è Aspose.Slides per Python?**  
+Una libreria che consente di creare, manipolare ed estrarre informazioni dai file PowerPoint a livello di programmazione.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Usa pip: `pip install aspose.slides`.
+
+**Posso estrarre gli ID delle forme da tutte le diapositive contemporaneamente?**  
+Sì, ripeti `presentation.slides` per accedere a ciascuna diapositiva e alle sue forme.
+
+**Quali sono alcuni problemi comuni quando si accede alle forme?**  
+Assicurarsi che il percorso del file sia corretto, che le autorizzazioni siano impostate e che le dipendenze siano installate.
+
+**Come posso ottenere una licenza per Aspose.Slides?**  
+Visita [questa pagina](https://purchase.aspose.com/buy) per acquistare o richiedere una licenza temporanea.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

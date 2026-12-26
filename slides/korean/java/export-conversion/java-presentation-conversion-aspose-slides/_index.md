@@ -99,16 +99,22 @@ try (Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/Convert_XPS.p
 ## 결론
 이제 Aspose.Slides for Java를 사용하여 프레젠테이션을 변환하는 데 필요한 핵심 기술을 익히고 효율적인 리소스 관리도 확보했습니다. 더욱 발전시키고 싶다면 Aspose.Slides가 제공하는 추가 기능을 살펴보거나 다른 시스템과 연동해 보세요. 이 솔루션을 직접 프로젝트에 구현할 준비가 되셨나요? 직접 사용해 보시고 프레젠테이션 변환 작업이 얼마나 간소화되는지 직접 확인해 보세요!
 ## FAQ 섹션
-1. **Java용 Aspose.Slides를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - JDK 16 이상과 IntelliJ IDEA 또는 Eclipse와 같은 호환 IDE가 필요합니다.
-2. **Aspose.Slides 무료 체험판을 시작하려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 무료 체험 페이지](https://releases.aspose.com/slides/java/) 라이브러리를 다운로드하고 실험을 시작하세요.
-3. **프레젠테이션을 XPS 이외의 다른 형식으로 변환할 수 있나요?**
-   - 네, Aspose.Slides는 PDF, PNG 등 다양한 출력 형식을 지원합니다.
-4. **프레젠테이션 변환에 실패하면 어떻게 해야 하나요?**
-   - 파일 경로가 올바른지 확인하고 try 블록에서 단서를 제공할 수 있는 예외를 확인하세요.
-5. **한 번에 변환할 수 있는 프레젠테이션의 수에 제한이 있나요?**
-   - Aspose.Slides 자체는 제한을 두지 않지만 시스템 리소스가 일괄 처리 효율성에 영향을 미칠 수 있습니다.
+
+**Java용 Aspose.Slides를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+JDK 16 이상과 IntelliJ IDEA 또는 Eclipse와 같은 호환 IDE가 필요합니다.
+
+**Aspose.Slides 무료 체험판을 시작하려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 무료 체험 페이지](https://releases.aspose.com/slides/java/) 라이브러리를 다운로드하고 실험을 시작하세요.
+
+**프레젠테이션을 XPS 이외의 다른 형식으로 변환할 수 있나요?**  
+네, Aspose.Slides는 PDF, PNG 등 다양한 출력 형식을 지원합니다.
+
+**프레젠테이션 변환에 실패하면 어떻게 해야 하나요?**  
+파일 경로가 올바른지 확인하고 try 블록에서 단서를 제공할 수 있는 예외를 확인하세요.
+
+**한 번에 변환할 수 있는 프레젠테이션의 수에 제한이 있나요?**  
+Aspose.Slides 자체는 제한을 두지 않지만 시스템 리소스가 일괄 처리 효율성에 영향을 미칠 수 있습니다.
+
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)
 - [다운로드](https://releases.aspose.com/slides/java/)

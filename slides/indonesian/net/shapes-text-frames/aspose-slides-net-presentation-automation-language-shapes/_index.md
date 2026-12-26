@@ -161,17 +161,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan rasakan kekuatan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah bahasa teks untuk slide yang ada?**
-   - Menggunakan `PortionFormat.LanguageId` untuk memodifikasi bahasa teks dalam bentuk.
-   
-2. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan pengelolaan sumber daya dan teknik pengoptimalan yang tepat.
-3. **Format file apa yang didukung oleh Aspose.Slides untuk .NET?**
-   - Mendukung berbagai format termasuk PPTX, PDF, dan SVG.
-4. **Bagaimana cara memecahkan masalah teks yang tidak muncul dengan benar?**
-   - Pastikan bentuknya `TextFrame` telah diatur dengan benar dan font dapat diakses.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Ya, melalui API dan pustaka yang kompatibel dengan ekosistem .NET.
+**Bagaimana cara mengubah bahasa teks untuk slide yang ada?**  
+Menggunakan `PortionFormat.LanguageId` untuk memodifikasi bahasa teks dalam bentuk.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan pengelolaan sumber daya dan teknik pengoptimalan yang tepat.
+
+**Format file apa yang didukung oleh Aspose.Slides untuk .NET?**  
+Mendukung berbagai format termasuk PPTX, PDF, dan SVG.
+
+**Bagaimana cara memecahkan masalah teks yang tidak muncul dengan benar?**  
+Pastikan bentuknya `TextFrame` telah diatur dengan benar dan font dapat diakses.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Ya, melalui API dan pustaka yang kompatibel dengan ekosistem .NET.
 
 ## Sumber daya
 

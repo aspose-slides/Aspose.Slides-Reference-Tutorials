@@ -173,16 +173,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thay đổi k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để tôi có được giấy phép Aspose.Slides?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời/đầy đủ thông qua trang mua hàng của họ.
-3. **Tôi có thể thay đổi kích thước slide sang định dạng khác ngoài A4 không?**
-   - Vâng, điều chỉnh `SlideSizeType` tham số cho các kích thước giấy khác nhau.
-4. **Nếu bản trình bày của tôi không thay đổi kích thước đúng thì sao?**
-   - Đảm bảo kích thước được tính toán chính xác và tỷ lệ được đặt thành nội dung “không chia tỷ lệ”.
-5. **Tôi có thể tìm thêm tài nguyên cho Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) hoặc diễn đàn hỗ trợ của họ để biết thêm thông tin và trợ giúp.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để tôi có được giấy phép Aspose.Slides?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời/đầy đủ thông qua trang mua hàng của họ.
+
+**Tôi có thể thay đổi kích thước slide sang định dạng khác ngoài A4 không?**  
+Vâng, điều chỉnh `SlideSizeType` tham số cho các kích thước giấy khác nhau.
+
+**Nếu bản trình bày của tôi không thay đổi kích thước đúng thì sao?**  
+Đảm bảo kích thước được tính toán chính xác và tỷ lệ được đặt thành nội dung “không chia tỷ lệ”.
+
+**Tôi có thể tìm thêm tài nguyên cho Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) hoặc diễn đàn hỗ trợ của họ để biết thêm thông tin và trợ giúp.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

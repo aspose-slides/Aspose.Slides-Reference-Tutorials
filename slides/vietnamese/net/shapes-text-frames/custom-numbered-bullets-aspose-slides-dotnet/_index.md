@@ -123,16 +123,21 @@ Việc thiết lập số đầu dòng tùy chỉnh có thể có lợi trong nh
 Bạn đã thành thạo việc thiết lập các bullet được đánh số tùy chỉnh trong PowerPoint bằng Aspose.Slides .NET. Tính năng này vô cùng hữu ích để tạo các bài thuyết trình có cấu trúc và được thiết kế riêng. Khám phá các tính năng khác của Aspose.Slides hoặc tích hợp nó với các hệ thống khác nhau để tạo báo cáo tự động. Nếu có thắc mắc, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides .NET?**
-   - Sử dụng lệnh NuGet Package Manager hoặc .NET CLI như được nêu trong hướng dẫn này.
-2. **Tôi có thể đánh số đầu dòng cho tất cả các slide cùng một lúc không?**
-   - Có, hãy lặp lại từng slide và áp dụng cùng một logic định dạng.
-3. **Một số vấn đề thường gặp với đạn tùy chỉnh là gì?**
-   - Các vấn đề thường gặp bao gồm trình tự đánh số không chính xác hoặc định dạng văn bản không khớp; đảm bảo các tham số được thiết lập chính xác.
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**
-   - Triển khai các khối try-catch để quản lý mọi lỗi liên quan đến hệ thống tệp một cách hiệu quả.
-5. **Có giới hạn số lượng đạn tôi có thể tùy chỉnh không?**
-   - Không, bạn có thể tùy chỉnh nhiều điểm chính tùy theo nhu cầu; hiệu suất sẽ được cân nhắc dựa trên khả năng của máy bạn.
+
+**Làm thế nào để cài đặt Aspose.Slides .NET?**  
+Sử dụng lệnh NuGet Package Manager hoặc .NET CLI như được nêu trong hướng dẫn này.
+
+**Tôi có thể đánh số đầu dòng cho tất cả các slide cùng một lúc không?**  
+Có, hãy lặp lại từng slide và áp dụng cùng một logic định dạng.
+
+**Một số vấn đề thường gặp với đạn tùy chỉnh là gì?**  
+Các vấn đề thường gặp bao gồm trình tự đánh số không chính xác hoặc định dạng văn bản không khớp; đảm bảo các tham số được thiết lập chính xác.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
+Triển khai các khối try-catch để quản lý mọi lỗi liên quan đến hệ thống tệp một cách hiệu quả.
+
+**Có giới hạn số lượng đạn tôi có thể tùy chỉnh không?**  
+Không, bạn có thể tùy chỉnh nhiều điểm chính tùy theo nhu cầu; hiệu suất sẽ được cân nhắc dựa trên khả năng của máy bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

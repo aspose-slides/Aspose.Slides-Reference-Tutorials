@@ -201,16 +201,20 @@ Aspose.Slides for Java 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**
-   - 用于在 Java 应用程序中创建和操作 PowerPoint 演示文稿的库。
-2. **如何使用 Maven 安装 Aspose.Slides？**
-   - 将依赖项添加到您的 `pom.xml` 文件如上所示。
-3. **我可以自定义图表颜色吗？**
-   - 是的，您可以为系列数据点设置填充颜色。
-4. **是否可以将演示文稿保存为 PPTX 以外的格式？**
-   - 是的，Aspose.Slides 支持各种格式，如 PDF 和 PNG。
-5. **如何处理图表中的大型数据集？**
-   - 通过使用高效的数据处理技术来优化性能。
+**什么是 Aspose.Slides for Java？**  
+用于在 Java 应用程序中创建和操作 PowerPoint 演示文稿的库。
+
+**如何使用 Maven 安装 Aspose.Slides？**  
+将依赖项添加到您的 `pom.xml` 文件如上所示。
+
+**我可以自定义图表颜色吗？**  
+是的，您可以为系列数据点设置填充颜色。
+
+**是否可以将演示文稿保存为 PPTX 以外的格式？**  
+是的，Aspose.Slides 支持各种格式，如 PDF 和 PNG。
+
+**如何处理图表中的大型数据集？**  
+通过使用高效的数据处理技术来优化性能。
 
 ## 资源
 - [Aspose.Slides文档](https://docs.aspose.com/slides/java/)

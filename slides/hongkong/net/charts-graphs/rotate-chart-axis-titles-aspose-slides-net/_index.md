@@ -95,16 +95,22 @@ using (Presentation pres = new Presentation())
 透過使用 Aspose.Slides for .NET 設定圖表軸標題的旋轉角度，您可以顯著提高簡報的清晰度和美感。此功能只是 Aspose.Slides 提供的強大自訂選項的一部分。進一步探索以發現更多高級功能！
 **後續步驟**：嘗試在您的下一個演示專案中實施此解決方案，看看它如何增強您的數據敘述。
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for .NET？**
-   - 使用 .NET CLI、套件管理器或 NuGet UI，如上圖所示。
-2. **我可以同時旋轉兩個軸標題嗎？**
-   - 是的，對橫軸標題套用類似的方法。
-3. **如果更改設定後我的圖表沒有更新怎麼辦？**
-   - 確保保存您的簡報並檢查程式碼中是否存在任何語法錯誤。
-4. **軸標題的旋轉角度有限制嗎？**
-   - 旋轉角度範圍為-180度至180度。
-5. **在哪裡可以找到有關 Aspose.Slides 定制的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得詳細的指南和範例。
+
+**如何安裝 Aspose.Slides for .NET？**  
+使用 .NET CLI、套件管理器或 NuGet UI，如上圖所示。
+
+**我可以同時旋轉兩個軸標題嗎？**  
+是的，對橫軸標題套用類似的方法。
+
+**如果更改設定後我的圖表沒有更新怎麼辦？**  
+確保保存您的簡報並檢查程式碼中是否存在任何語法錯誤。
+
+**軸標題的旋轉角度有限制嗎？**  
+旋轉角度範圍為-180度至180度。
+
+**在哪裡可以找到有關 Aspose.Slides 定制的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得詳細的指南和範例。
+
 ## 資源
 - **文件**： [Aspose Slides .NET 參考](https://reference.aspose.com/slides/net/)
 - **下載**： [Aspose 版本](https://releases.aspose.com/slides/net/)

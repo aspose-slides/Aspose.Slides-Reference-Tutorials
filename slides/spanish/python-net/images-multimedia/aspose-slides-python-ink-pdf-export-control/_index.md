@@ -131,16 +131,20 @@ Al dominar el control de tinta con Aspose.Slides para Python, podrá mejorar sig
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que los objetos de tinta estén siempre ocultos en las exportaciones?**
-   - Colocar `pdf_options.ink_options.hide_ink` a `True`.
-2. **¿Puedo utilizar operaciones ROP sin mostrar objetos de tinta?**
-   - No, las operaciones ROP solo se aplican cuando se muestran objetos de tinta.
-3. **¿Qué pasa si mi exportación de PDF es lenta o utiliza demasiada memoria?**
-   - Optimice su código manejando archivos grandes en segmentos y ajustando la configuración de exportación.
-4. **¿Existen costos de licencia para utilizar las funciones de Aspose.Slides?**
-   - Sí, después de un período de prueba, necesitarás comprar una licencia para tener acceso a todas las funciones.
-5. **¿Dónde puedo encontrar más recursos sobre la integración de Python con Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) y foros de soporte.
+**¿Cómo puedo asegurarme de que los objetos de tinta estén siempre ocultos en las exportaciones?**  
+Colocar `pdf_options.ink_options.hide_ink` a `True`.
+
+**¿Puedo utilizar operaciones ROP sin mostrar objetos de tinta?**  
+No, las operaciones ROP solo se aplican cuando se muestran objetos de tinta.
+
+**¿Qué pasa si mi exportación de PDF es lenta o utiliza demasiada memoria?**  
+Optimice su código manejando archivos grandes en segmentos y ajustando la configuración de exportación.
+
+**¿Existen costos de licencia para utilizar las funciones de Aspose.Slides?**  
+Sí, después de un período de prueba, necesitarás comprar una licencia para tener acceso a todas las funciones.
+
+**¿Dónde puedo encontrar más recursos sobre la integración de Python con Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) y foros de soporte.
 
 ## Recursos
 - **Documentación**: [Documentación de diapositivas de Aspose](https://reference.aspose.com/slides/python-net/)

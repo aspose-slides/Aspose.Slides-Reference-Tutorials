@@ -94,16 +94,21 @@ Bạn đã học cách tùy chỉnh thang trục biểu đồ bằng Aspose.Slid
 Triển khai giải pháp này vào một dự án để cải thiện khả năng trình bày dữ liệu!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cập nhật Aspose.Slides?**
-   - Sử dụng `pip install --upgrade aspose.slides`.
-2. **Tôi có thể đặt cả tỷ lệ trục ngang và trục dọc thành NONE không?**
-   - Có, sử dụng `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Nếu biểu đồ của tôi không lưu đúng cách thì sao?**
-   - Kiểm tra đường dẫn tệp và đảm bảo thư mục đầu ra của bạn có thể ghi được.
-4. **Có cách nào để xem trước những thay đổi trước khi lưu không?**
-   - Aspose.Slides không cung cấp tính năng xem trước trực tiếp, nhưng sẽ lặp lại với các tập lệnh nhỏ hơn cho đến khi hài lòng.
-5. **Tôi phải xử lý các loại biểu đồ khác nhau như thế nào?**
-   - Thay thế `ChartType.AREA` với các loại khác như `Bar`, `Line`, v.v., khi cần thiết.
+
+**Làm thế nào để cập nhật Aspose.Slides?**  
+Sử dụng `pip install --upgrade aspose.slides`.
+
+**Tôi có thể đặt cả tỷ lệ trục ngang và trục dọc thành NONE không?**  
+Có, sử dụng `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Nếu biểu đồ của tôi không lưu đúng cách thì sao?**  
+Kiểm tra đường dẫn tệp và đảm bảo thư mục đầu ra của bạn có thể ghi được.
+
+**Có cách nào để xem trước những thay đổi trước khi lưu không?**  
+Aspose.Slides không cung cấp tính năng xem trước trực tiếp, nhưng sẽ lặp lại với các tập lệnh nhỏ hơn cho đến khi hài lòng.
+
+**Tôi phải xử lý các loại biểu đồ khác nhau như thế nào?**  
+Thay thế `ChartType.AREA` với các loại khác như `Bar`, `Line`, v.v., khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

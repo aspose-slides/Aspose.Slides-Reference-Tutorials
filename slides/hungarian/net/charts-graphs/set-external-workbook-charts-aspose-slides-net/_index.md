@@ -121,16 +121,22 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatsz be külső munkafüzet
 - Kísérletezz különböző diagramtípusokkal és adatkonfigurációkkal.
 Javasoljuk, hogy próbálja meg alkalmazni ezeket a technikákat a projektjeiben. További információkért merüljön el a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) vagy keress közösségi támogatást a fórumaikon.
 ## GYIK szekció
-1. **Hogyan csatolhatok egy hálózati meghajtón található külső munkafüzetet?**
-   - Győződjön meg arról, hogy a megfelelő engedélyek és elérési utak vannak beállítva az alkalmazáskörnyezetből való hozzáféréshez.
-2. **Frissíthetem a diagram adatait valós időben?**
-   - Bár az Aspose.Slides nem támogatja közvetlenül a valós idejű frissítéseket, a gyakori frissítések szimulálhatják ezt a hatást.
-3. **Van-e korlátozás a csatolható külső munkafüzetek számára?**
-   - Nincsenek inherens korlátok, de a teljesítmény a rendszer képességeitől és a munkafüzet összetettségétől függően változhat.
-4. **Hogyan oldhatom meg a hibát, ha a diagramom nem jeleníti meg helyesen az adatokat?**
-   - Ellenőrizd a kódodban található cellahivatkozások pontosságát az Excel-fájloddal szemben.
-5. **Milyen formátumok támogatottak a külső munkafüzetek esetében?**
-   - Az Aspose.Slides elsősorban a következőt támogatja: `.xlsx` fájlokat, de a kompatibilitást az adott munkafüzet beállításai alapján biztosítsa.
+
+**Hogyan csatolhatok egy hálózati meghajtón található külső munkafüzetet?**  
+Győződjön meg arról, hogy a megfelelő engedélyek és elérési utak vannak beállítva az alkalmazáskörnyezetből való hozzáféréshez.
+
+**Frissíthetem a diagram adatait valós időben?**  
+Bár az Aspose.Slides nem támogatja közvetlenül a valós idejű frissítéseket, a gyakori frissítések szimulálhatják ezt a hatást.
+
+**Van-e korlátozás a csatolható külső munkafüzetek számára?**  
+Nincsenek inherens korlátok, de a teljesítmény a rendszer képességeitől és a munkafüzet összetettségétől függően változhat.
+
+**Hogyan oldhatom meg a hibát, ha a diagramom nem jeleníti meg helyesen az adatokat?**  
+Ellenőrizd a kódodban található cellahivatkozások pontosságát az Excel-fájloddal szemben.
+
+**Milyen formátumok támogatottak a külső munkafüzetek esetében?**  
+Az Aspose.Slides elsősorban a következőt támogatja: `.xlsx` fájlokat, de a kompatibilitást az adott munkafüzet beállításai alapján biztosítsa.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/net/)

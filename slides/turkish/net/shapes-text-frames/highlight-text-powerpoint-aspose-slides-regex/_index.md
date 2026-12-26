@@ -132,20 +132,20 @@ Daha derine dalmaya hazır mısınız? Aspose.Slides'ın ek özelliklerini keşf
 
 ## SSS Bölümü
 
-1. **Düzenli ifade (regex) nedir?**
-   - Regex, bir arama modelini tanımlayan bir karakter dizisidir ve yaygın olarak dize eşleştirme ve düzenleme için kullanılır.
+**Düzenli ifade (regex) nedir?**  
+Regex, bir arama modelini tanımlayan bir karakter dizisidir ve yaygın olarak dize eşleştirme ve düzenleme için kullanılır.
 
-2. **Farklı kriterlere göre metni vurgulayabilir miyim?**
-   - Evet, regex desenini özel vurgulama ihtiyaçlarınıza uyacak şekilde değiştirin.
+**Farklı kriterlere göre metni vurgulayabilir miyim?**  
+Evet, regex desenini özel vurgulama ihtiyaçlarınıza uyacak şekilde değiştirin.
 
-3. **Uygulama sırasında oluşan hataları nasıl çözerim?**
-   - Hata mesajlarını dikkatlice kontrol edin; bunlar genellikle neyin yanlış gittiğini gösterir (örneğin, geçersiz şekil türü veya yanlış regex).
+**Uygulama sırasında oluşan hataları nasıl çözerim?**  
+Hata mesajlarını dikkatlice kontrol edin; bunlar genellikle neyin yanlış gittiğini gösterir (örneğin, geçersiz şekil türü veya yanlış regex).
 
-4. **Aspose.Slides .NET, PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - Çok çeşitli PowerPoint formatlarını destekler, ancak her zaman en son uyumluluk ayrıntılarını kontrol edin.
+**Aspose.Slides .NET, PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+Çok çeşitli PowerPoint formatlarını destekler, ancak her zaman en son uyumluluk ayrıntılarını kontrol edin.
 
-5. **Birden fazla vurgu desenini aynı anda uygulayabilir miyim?**
-   - Evet, bunu başarmak için farklı desenleri deneyin ve bunları sırayla uygulayın.
+**Birden fazla vurgu desenini aynı anda uygulayabilir miyim?**  
+Evet, bunu başarmak için farklı desenleri deneyin ve bunları sırayla uygulayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

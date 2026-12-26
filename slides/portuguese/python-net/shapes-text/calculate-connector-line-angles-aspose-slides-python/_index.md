@@ -142,11 +142,15 @@ Seguindo este tutorial, você aprendeu a calcular ângulos de linhas de conexão
 - Experimente apresentações diferentes para explorar mais os recursos do Aspose.Slides.
 - Considere integrar esses cálculos em fluxos de trabalho ou aplicativos de automação maiores.
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides para Python sem uma licença?**
-   - Sim, você pode começar com uma versão de teste gratuita, mas alguns recursos podem ser limitados.
-2. **E se o ângulo calculado parecer incorreto?**
-   - Verifique novamente os parâmetros de entrada e certifique-se de que eles refletem as dimensões e inversões pretendidas.
-3. **Este método pode lidar com formas não retangulares?**
-   - Este tutorial se concentra em linhas e conectores; outras formas podem exigir abordagens diferentes.
-4. **Como faço para integrar isso com outros sistemas?**
-   - Use bibliotecas Python como `requests` ou `smtplib` para compartilhar dados calculados com aplicativos externos.
+
+**Posso usar o Aspose.Slides para Python sem uma licença?**  
+Sim, você pode começar com uma versão de teste gratuita, mas alguns recursos podem ser limitados.
+
+**E se o ângulo calculado parecer incorreto?**  
+Verifique novamente os parâmetros de entrada e certifique-se de que eles refletem as dimensões e inversões pretendidas.
+
+**Este método pode lidar com formas não retangulares?**  
+Este tutorial se concentra em linhas e conectores; outras formas podem exigir abordagens diferentes.
+
+**Como faço para integrar isso com outros sistemas?**  
+Use bibliotecas Python como `requests` ou `smtplib` para compartilhar dados calculados com aplicativos externos.

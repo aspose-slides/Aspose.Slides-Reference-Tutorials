@@ -153,20 +153,20 @@ Try implementing the code from this tutorial to enhance your presentations with 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?** 
-   Use `pip install aspose.slides` in your terminal or command prompt.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` in your terminal or command prompt.
 
-2. **What if my presentation doesn’t have any comments?**
-   The script will not produce output, so ensure that the PowerPoint file contains comments before running it.
+**What if my presentation doesn’t have any comments?**  
+The script will not produce output, so ensure that the PowerPoint file contains comments before running it.
 
-3. **Can I use this feature with presentations created in different versions of Microsoft PowerPoint?**
-   Yes, Aspose.Slides supports various PowerPoint formats including `.ppt`, `.pptx`, and more.
+**Can I use this feature with presentations created in different versions of Microsoft PowerPoint?**  
+Yes, Aspose.Slides supports various PowerPoint formats including `.ppt`, `.pptx`, and more.
 
-4. **Is there a limit to the number of slides or comments that can be processed?**
-   While Aspose.Slides is robust, performance may vary with extremely large files; consider optimizing file handling in such cases.
+**Is there a limit to the number of slides or comments that can be processed?**  
+While Aspose.Slides is robust, performance may vary with extremely large files; consider optimizing file handling in such cases.
 
-5. **Where can I find more resources on Aspose.Slides for Python?**
-   Explore [Aspose Documentation](https://reference.aspose.com/slides/python-net/) and other resources listed below.
+**Where can I find more resources on Aspose.Slides for Python?**  
+Explore [Aspose Documentation](https://reference.aspose.com/slides/python-net/) and other resources listed below.
 
 ## Resources
 

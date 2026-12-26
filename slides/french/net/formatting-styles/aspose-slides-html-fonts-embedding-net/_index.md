@@ -137,16 +137,21 @@ Vous avez appris à personnaliser les en-têtes HTML et à intégrer des polices
 Prêt à l'essayer ? Implémentez la solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Puis-je utiliser cette approche dans une application Web ?** 
-   Oui, vous pouvez intégrer ces techniques dans les applications ASP.NET pour la conversion HTML dynamique.
-2. **Que faire si le chemin de mon fichier CSS est incorrect ?**
-   Assurez-vous que le chemin est relatif au répertoire du projet ou fournissez un chemin absolu.
-3. **Comment gérer différentes licences de polices ?**
-   Vérifiez le contrat de licence de votre police avant de l’intégrer dans des documents distribués en dehors de votre organisation.
-4. **Est-ce compatible avec toutes les versions de .NET ?**
-   Aspose.Slides pour .NET prend en charge une large gamme de versions de .NET Framework et Core, mais vérifiez toujours la matrice de compatibilité.
-5. **Quelles sont les alternatives à Aspose.Slides pour l'intégration de polices ?**
-   D'autres bibliothèques comme OpenXML peuvent offrir des fonctionnalités similaires, mais avec des approches d'implémentation différentes.
+
+**Puis-je utiliser cette approche dans une application Web ?**  
+Oui, vous pouvez intégrer ces techniques dans les applications ASP.NET pour la conversion HTML dynamique.
+
+**Que faire si le chemin de mon fichier CSS est incorrect ?**  
+Assurez-vous que le chemin est relatif au répertoire du projet ou fournissez un chemin absolu.
+
+**Comment gérer différentes licences de polices ?**  
+Vérifiez le contrat de licence de votre police avant de l’intégrer dans des documents distribués en dehors de votre organisation.
+
+**Est-ce compatible avec toutes les versions de .NET ?**  
+Aspose.Slides pour .NET prend en charge une large gamme de versions de .NET Framework et Core, mais vérifiez toujours la matrice de compatibilité.
+
+**Quelles sont les alternatives à Aspose.Slides pour l'intégration de polices ?**  
+D'autres bibliothèques comme OpenXML peuvent offrir des fonctionnalités similaires, mais avec des approches d'implémentation différentes.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

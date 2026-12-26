@@ -122,20 +122,20 @@ By following this guide, you have learned how to use Aspose.Slides for .NET to s
 
 ## FAQ Section
 
-1. **What if the path specified does not exist?**
-   - Ensure that both source and output directories are correctly set up before running the code.
+**What if the path specified does not exist?**  
+Ensure that both source and output directories are correctly set up before running the code.
 
-2. **Can I use this feature with large PowerPoint files?**
-   - Yes, but consider loading only necessary slides to optimize performance.
+**Can I use this feature with large PowerPoint files?**  
+Yes, but consider loading only necessary slides to optimize performance.
 
-3. **How do I handle exceptions during saving?**
-   - Implement try-catch blocks around the save operation to manage potential errors effectively.
+**How do I handle exceptions during saving?**  
+Implement try-catch blocks around the save operation to manage potential errors effectively.
 
-4. **Is there a way to log skipped links?**
-   - Currently, Aspose.Slides does not provide logging for skipped links, but you can implement custom logging before processing each link.
+**Is there a way to log skipped links?**  
+Currently, Aspose.Slides does not provide logging for skipped links, but you can implement custom logging before processing each link.
 
-5. **Can this feature be integrated with other systems?**
-   - Absolutely! Consider integrating with document management systems or automating the process within larger applications.
+**Can this feature be integrated with other systems?**  
+Absolutely! Consider integrating with document management systems or automating the process within larger applications.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

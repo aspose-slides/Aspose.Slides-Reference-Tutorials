@@ -159,20 +159,20 @@ By following this tutorial, you've learned how to customize font properties for 
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python?**
-   - A powerful library for creating, modifying, and managing PowerPoint presentations programmatically using Python.
+**What is Aspose.Slides for Python?**  
+A powerful library for creating, modifying, and managing PowerPoint presentations programmatically using Python.
 
-2. **How do I apply different font styles to my chart data table?**
-   - Use the `font_name` property within `portion_format` to set specific fonts like Arial or Times New Roman.
+**How do I apply different font styles to my chart data table?**  
+Use the `font_name` property within `portion_format` to set specific fonts like Arial or Times New Roman.
 
-3. **Can I use Aspose.Slides for free?**
-   - You can download and use a trial version with limitations. A temporary license is available for extended usage during development.
+**Can I use Aspose.Slides for free?**  
+You can download and use a trial version with limitations. A temporary license is available for extended usage during development.
 
-4. **Is it possible to change the font color of chart data tables?**
-   - Yes, adjust `portion_format.fill_format.fill_type` and set desired colors using RGB values.
+**Is it possible to change the font color of chart data tables?**  
+Yes, adjust `portion_format.fill_format.fill_type` and set desired colors using RGB values.
 
-5. **How do I handle errors when customizing fonts in Aspose.Slides?**
-   - Ensure all properties are correctly referenced and initialized before applying them. Check for updates or patches to the library if issues persist.
+**How do I handle errors when customizing fonts in Aspose.Slides?**  
+Ensure all properties are correctly referenced and initialized before applying them. Check for updates or patches to the library if issues persist.
 
 ## Resources
 

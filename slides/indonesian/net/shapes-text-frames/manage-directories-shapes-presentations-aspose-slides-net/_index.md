@@ -145,20 +145,20 @@ Siap untuk menyempurnakan aplikasi Anda? Cobalah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
 
-2. **Dapatkah saya menggunakan Aspose.Slides dalam proyek komersial?**
-   - Ya, setelah membeli lisensi yang valid dari [Halaman Pembelian](https://purchase.aspose.com/buy).
+**Dapatkah saya menggunakan Aspose.Slides dalam proyek komersial?**  
+Ya, setelah membeli lisensi yang valid dari [Halaman Pembelian](https://purchase.aspose.com/buy).
 
-3. **Bagaimana jika pembuatan direktori saya gagal karena izin?**
-   - Pastikan aplikasi Anda memiliki izin sistem berkas yang diperlukan untuk jalur target.
+**Bagaimana jika pembuatan direktori saya gagal karena izin?**  
+Pastikan aplikasi Anda memiliki izin sistem berkas yang diperlukan untuk jalur target.
 
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan metode bawaan Aspose.Slides untuk mengelola sumber daya dan mengoptimalkan penggunaan memori.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan metode bawaan Aspose.Slides untuk mengelola sumber daya dan mengoptimalkan penggunaan memori.
 
-5. **Apakah mungkin untuk menambahkan beberapa gambar sebagai bentuk dalam satu presentasi?**
-   - Tentu saja! Ulangi koleksi gambar Anda dan terapkan logika yang sama untuk setiap gambar.
+**Apakah mungkin untuk menambahkan beberapa gambar sebagai bentuk dalam satu presentasi?**  
+Tentu saja! Ulangi koleksi gambar Anda dan terapkan logika yang sama untuk setiap gambar.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi API Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

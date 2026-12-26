@@ -162,16 +162,21 @@ Dans ce tutoriel, nous avons découvert comment appliquer des effets de biseau a
 - Explorez des fonctionnalités supplémentaires dans Aspose.Slides pour encore plus d'options de personnalisation.
 
 ## Section FAQ
-1. **Puis-je appliquer des effets de biseau à n’importe quelle forme ?**
-   Oui, vous pouvez appliquer des effets de biseau à la plupart des formes prises en charge par Aspose.Slides.
-2. **Quelle est la configuration système requise pour utiliser Aspose.Slides ?**
-   Vous avez besoin de .NET Framework ou Core et d'un IDE compatible comme Visual Studio.
-3. **Comment gérer les licences pour Aspose.Slides ?**
-   Gérez votre licence via le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) ou achetez une version complète sur leur site.
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
-5. **Aspose.Slides peut-il être intégré à d’autres systèmes ?**
-   Oui, il peut être utilisé avec diverses applications et services .NET pour améliorer les fonctionnalités.
+
+**Puis-je appliquer des effets de biseau à n’importe quelle forme ?**  
+Oui, vous pouvez appliquer des effets de biseau à la plupart des formes prises en charge par Aspose.Slides.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Slides ?**  
+Vous avez besoin de .NET Framework ou Core et d'un IDE compatible comme Visual Studio.
+
+**Comment gérer les licences pour Aspose.Slides ?**  
+Gérez votre licence via le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) ou achetez une version complète sur leur site.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+
+**Aspose.Slides peut-il être intégré à d’autres systèmes ?**  
+Oui, il peut être utilisé avec diverses applications et services .NET pour améliorer les fonctionnalités.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation des diapositives Aspose](https://reference.aspose.com/slides/net/).

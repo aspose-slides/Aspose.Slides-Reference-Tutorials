@@ -173,16 +173,20 @@ with slides.Presentation(input_path) as presentation:
 
 ## 常見問題部分
 
-1. **Aspose.Slides for Python 用於什麼？**
-   - 它是一個用於以程式設計方式建立、編輯和轉換 PowerPoint 簡報的庫。
-2. **如何獲得 Aspose.Slides 許可證？**
-   - 從免費試用開始或透過其購買頁面取得臨時/完整許可證。
-3. **我可以將投影片大小調整為 A4 以外的格式嗎？**
-   - 是的，調整 `SlideSizeType` 不同紙張尺寸的參數。
-4. **如果我的簡報無法正確調整大小怎麼辦？**
-   - 確保尺寸計算準確，並且縮放比例設定為“不縮放”內容。
-5. **在哪裡可以找到 Aspose.Slides 的其他資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 或他們的支援論壇以獲取更多資訊和協助。
+**Aspose.Slides for Python 用於什麼？**  
+它是一個用於以程式設計方式建立、編輯和轉換 PowerPoint 簡報的庫。
+
+**如何獲得 Aspose.Slides 許可證？**  
+從免費試用開始或透過其購買頁面取得臨時/完整許可證。
+
+**我可以將投影片大小調整為 A4 以外的格式嗎？**  
+是的，調整 `SlideSizeType` 不同紙張尺寸的參數。
+
+**如果我的簡報無法正確調整大小怎麼辦？**  
+確保尺寸計算準確，並且縮放比例設定為“不縮放”內容。
+
+**在哪裡可以找到 Aspose.Slides 的其他資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 或他們的支援論壇以獲取更多資訊和協助。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference.aspose.com/slides/python-net/)

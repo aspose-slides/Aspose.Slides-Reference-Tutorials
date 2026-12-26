@@ -140,16 +140,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 一个强大的库，用于使用 Python 以编程方式管理 PowerPoint 演示文稿。
-2. **我可以同时在多张幻灯片中使用列吗？**
-   - 每个幻灯片都可以独立配置每个文本框。
-3. **如何在有限的空间内处理大量文本？**
-   - 调整列数和间距以优化容器内的文本流。
-4. **使用 Aspose.Slides 时常见问题有哪些？**
-   - 可能会出现安装错误、路径配置错误或版本不兼容。
-5. **在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**
-   - 查看 [Aspose的官方文档](https://reference.aspose.com/slides/python-net/) 和支持论坛。
+**什么是 Aspose.Slides？**  
+一个强大的库，用于使用 Python 以编程方式管理 PowerPoint 演示文稿。
+
+**我可以同时在多张幻灯片中使用列吗？**  
+每个幻灯片都可以独立配置每个文本框。
+
+**如何在有限的空间内处理大量文本？**  
+调整列数和间距以优化容器内的文本流。
+
+**使用 Aspose.Slides 时常见问题有哪些？**  
+可能会出现安装错误、路径配置错误或版本不兼容。
+
+**在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**  
+查看 [Aspose的官方文档](https://reference.aspose.com/slides/python-net/) 和支持论坛。
 
 ## 资源
 

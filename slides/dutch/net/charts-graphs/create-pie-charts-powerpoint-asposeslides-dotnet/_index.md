@@ -181,9 +181,12 @@ Je beheerst nu de basisprincipes van het maken en configureren van cirkeldiagram
 - Deel uw creaties om de kracht van geautomatiseerde datavisualisatie te demonstreren.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode. Voor langdurig gebruik kunt u overwegen een licentie aan te schaffen.
-2. **Hoe pas ik de kleuren van cirkeldiagrammen aan?**
-   - Gebruik `IsColorVaried` op de `ParentSeriesGroup` om verschillende kleuren voor de plakjes mogelijk te maken.
-3. **Wat moet ik doen als mijn presentatie traag is bij het verwerken van veel grafieken?**
-   - Optimaliseer door de complexiteit van de gegevens te verminderen en waar mogelijk grafiekobjecten opnieuw te gebruiken.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode. Voor langdurig gebruik kunt u overwegen een licentie aan te schaffen.
+
+**Hoe pas ik de kleuren van cirkeldiagrammen aan?**  
+Gebruik `IsColorVaried` op de `ParentSeriesGroup` om verschillende kleuren voor de plakjes mogelijk te maken.
+
+**Wat moet ik doen als mijn presentatie traag is bij het verwerken van veel grafieken?**  
+Optimaliseer door de complexiteit van de gegevens te verminderen en waar mogelijk grafiekobjecten opnieuw te gebruiken.

@@ -140,16 +140,20 @@ Als u de mogelijkheden verder wilt verkennen, kunt u experimenteren met andere f
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties in Python.
-2. **Kan ik kolommen tegelijkertijd in meerdere dia's gebruiken?**
-   - Elk tekstvak kan per dia afzonderlijk worden geconfigureerd.
-3. **Hoe ga ik om met grote teksten en beperkte ruimte?**
-   - Pas het aantal kolommen en de afstand aan om de tekststroom binnen de container te optimaliseren.
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Slides?**
-   - Er kunnen installatiefouten, verkeerde padconfiguraties of versie-incompatibiliteiten optreden.
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**
-   - Uitchecken [Officiële documentatie van Aspose](https://reference.aspose.com/slides/python-net/) en ondersteuningsforums.
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties in Python.
+
+**Kan ik kolommen tegelijkertijd in meerdere dia's gebruiken?**  
+Elk tekstvak kan per dia afzonderlijk worden geconfigureerd.
+
+**Hoe ga ik om met grote teksten en beperkte ruimte?**  
+Pas het aantal kolommen en de afstand aan om de tekststroom binnen de container te optimaliseren.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Slides?**  
+Er kunnen installatiefouten, verkeerde padconfiguraties of versie-incompatibiliteiten optreden.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**  
+Uitchecken [Officiële documentatie van Aspose](https://reference.aspose.com/slides/python-net/) en ondersteuningsforums.
 
 ## Bronnen
 

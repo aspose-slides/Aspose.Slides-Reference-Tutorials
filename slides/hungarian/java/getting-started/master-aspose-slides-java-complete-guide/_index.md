@@ -158,16 +158,21 @@ Most már elsajátítottad az Aspose.Slides Java-alapú használatának alapjait
 Készen állsz arra, hogy a prezentációkezelésedet a következő szintre emeld? Kísérletezz további funkciókkal, vagy integráld az Aspose.Slides-t a projektjeidbe még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy képeket az Aspose.Slides-ban?**
-   - A teljesítmény javítása és a memóriahasználat csökkentése érdekében érdemes átméretezni a képeket, mielőtt hozzáadnád őket a diákhoz.
-2. **Használható az Aspose.Slides prezentációk kötegelt feldolgozására?**
-   - Igen, automatizálhatja több prezentáció létrehozását vagy módosítását ciklusok és fájl I/O műveletek segítségével Java-ban.
-3. **Mi van, ha a prezentációm összeomlik nagyszámú dia betöltésekor?**
-   - Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik a nagy fájlok kezeléséhez, és szükség szerint optimalizálja a diák tartalmát.
-4. **Lehetséges az Aspose.Slides integrálása más könyvtárakkal vagy API-kkal?**
-   - Igen, az Aspose.Slides használható más Java könyvtárakkal együtt a funkciók bővítése érdekében.
-5. **Hogyan javíthatom ki a prezentáció mentésekor fellépő hibákat?**
-   - Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy a kimeneti könyvtár helyesen van megadva a kódban.
+
+**Hogyan kezelhetek hatékonyan nagy képeket az Aspose.Slides-ban?**  
+A teljesítmény javítása és a memóriahasználat csökkentése érdekében érdemes átméretezni a képeket, mielőtt hozzáadnád őket a diákhoz.
+
+**Használható az Aspose.Slides prezentációk kötegelt feldolgozására?**  
+Igen, automatizálhatja több prezentáció létrehozását vagy módosítását ciklusok és fájl I/O műveletek segítségével Java-ban.
+
+**Mi van, ha a prezentációm összeomlik nagyszámú dia betöltésekor?**  
+Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik a nagy fájlok kezeléséhez, és szükség szerint optimalizálja a diák tartalmát.
+
+**Lehetséges az Aspose.Slides integrálása más könyvtárakkal vagy API-kkal?**  
+Igen, az Aspose.Slides használható más Java könyvtárakkal együtt a funkciók bővítése érdekében.
+
+**Hogyan javíthatom ki a prezentáció mentésekor fellépő hibákat?**  
+Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy a kimeneti könyvtár helyesen van megadva a kódban.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

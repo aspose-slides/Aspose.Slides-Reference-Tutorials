@@ -140,20 +140,20 @@ Ahora domina la conversión de presentaciones de PowerPoint al formato HTML, con
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca que le permite crear, editar y convertir archivos de PowerPoint mediante programación en aplicaciones .NET.
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca que le permite crear, editar y convertir archivos de PowerPoint mediante programación en aplicaciones .NET.
 
-2. **¿Cómo manejo archivos PPTX grandes durante la conversión?**
-   - Optimice el contenido multimedia y utilice prácticas eficientes de gestión de memoria.
+**¿Cómo manejo archivos PPTX grandes durante la conversión?**  
+Optimice el contenido multimedia y utilice prácticas eficientes de gestión de memoria.
 
-3. **¿Puedo personalizar aún más la salida HTML?**
-   - Sí, el uso de controladores personalizados permite una amplia personalización de la salida HTML.
+**¿Puedo personalizar aún más la salida HTML?**  
+Sí, el uso de controladores personalizados permite una amplia personalización de la salida HTML.
 
-4. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
 
-5. **¿Es posible automatizar este proceso de conversión en modo por lotes?**
-   - Por supuesto, puedes programar la conversión de múltiples archivos usando bucles o programadores de tareas.
+**¿Es posible automatizar este proceso de conversión en modo por lotes?**  
+Por supuesto, puedes programar la conversión de múltiples archivos usando bucles o programadores de tareas.
 
 ## Recursos
 

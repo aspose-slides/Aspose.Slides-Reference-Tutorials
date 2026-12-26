@@ -123,16 +123,20 @@ Bu kılavuzu takip ederek, PowerPoint slaytlarındaki köprülerden ses çıkarm
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Slayttaki herhangi bir köprü metninden ses çıkarabilir miyim?**
-   - Yalnızca köprü metni ses verisi içeriyorsa.
-3. **Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-   - Evet, ancak ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
-4. **Çıkarılan sesi kaydetmek için hangi dosya biçimleri destekleniyor?**
-   - Öncelikle MP3; ihtiyaçlarınıza göre dönüştürme gerekebilir.
-5. **Bu yöntemi kullanarak diğer medya türlerini de çıkarabilir miyim?**
-   - Bu yöntem, köprü metinleri aracılığıyla bağlanan ses dosyalarına özeldir.
+**Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Slayttaki herhangi bir köprü metninden ses çıkarabilir miyim?**  
+Yalnızca köprü metni ses verisi içeriyorsa.
+
+**Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+Evet, ancak ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+
+**Çıkarılan sesi kaydetmek için hangi dosya biçimleri destekleniyor?**  
+Öncelikle MP3; ihtiyaçlarınıza göre dönüştürme gerekebilir.
+
+**Bu yöntemi kullanarak diğer medya türlerini de çıkarabilir miyim?**  
+Bu yöntem, köprü metinleri aracılığıyla bağlanan ses dosyalarına özeldir.
 
 ## Kaynaklar
 

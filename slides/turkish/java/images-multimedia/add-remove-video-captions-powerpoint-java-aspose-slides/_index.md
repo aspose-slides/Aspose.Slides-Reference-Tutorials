@@ -173,16 +173,21 @@ Artık, Aspose.Slides for Java kullanarak PowerPoint'te video karelerine altyaz�
 Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu teknikleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for Java'nın en son sürümü nedir?**
-   - Bu kılavuzun en son sürümü 25.4'tür, ancak kontrol edin [Aspose sürümleri](https://releases.aspose.com/slides/java/) güncellemeler için.
-2. **PowerPoint'te altyazılı büyük video dosyalarını nasıl işlerim?**
-   - Belleği etkili bir şekilde yönetmek için arabellekli akışları kullanın ve dosya yollarını optimize edin.
-3. **Tek bir VideoFrame'e birden fazla altyazı parçası ekleyebilir miyim?**
-   - Evet, Aspose.Slides içerik erişilebilirliğini artırmak için birden fazla altyazı parçasının eklenmesini destekler.
-4. **Altyazı dosyaları için hangi formatlar destekleniyor?**
-   - Öncelikle VTT formatı kullanılır, ancak sunum ihtiyaçlarınızla uyumlu olmasına dikkat edin.
-5. **Aspose.Slides'ta altyazılarda farklı dil desteği var mı?**
-   - Evet, çok dilli altyazıları doğrudan video karelerinize yerleştirebilirsiniz.
+
+**Aspose.Slides for Java'nın en son sürümü nedir?**  
+Bu kılavuzun en son sürümü 25.4'tür, ancak kontrol edin [Aspose sürümleri](https://releases.aspose.com/slides/java/) güncellemeler için.
+
+**PowerPoint'te altyazılı büyük video dosyalarını nasıl işlerim?**  
+Belleği etkili bir şekilde yönetmek için arabellekli akışları kullanın ve dosya yollarını optimize edin.
+
+**Tek bir VideoFrame'e birden fazla altyazı parçası ekleyebilir miyim?**  
+Evet, Aspose.Slides içerik erişilebilirliğini artırmak için birden fazla altyazı parçasının eklenmesini destekler.
+
+**Altyazı dosyaları için hangi formatlar destekleniyor?**  
+Öncelikle VTT formatı kullanılır, ancak sunum ihtiyaçlarınızla uyumlu olmasına dikkat edin.
+
+**Aspose.Slides'ta altyazılarda farklı dil desteği var mı?**  
+Evet, çok dilli altyazıları doğrudan video karelerinize yerleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/java/)

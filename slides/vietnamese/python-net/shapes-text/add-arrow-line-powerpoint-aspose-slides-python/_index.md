@@ -147,16 +147,21 @@ Thử nghiệm với nhiều kiểu dáng và cấu hình khác nhau để xem k
 Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án tiếp theo của bạn và tận mắt chứng kiến tác động!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi màu đường kẻ?**
-   - Biến đổi `shape.line_format.fill_format.solid_fill_color.color` với bất kỳ mong muốn `drawing.Color`.
-2. **Tôi có thể thêm nhiều dòng hình mũi tên trên một slide không?**
-   - Có, hãy lặp lại quy trình này cho mỗi dòng bạn cần thêm.
-3. **Có thể sử dụng nhiều kiểu đầu mũi tên khác nhau cùng lúc không?**
-   - Hoàn toàn được! Bạn có thể thiết lập các kiểu dáng và độ dài khác nhau ở cả hai đầu của dòng.
-4. **Nếu tệp thuyết trình của tôi có dung lượng lớn thì sao?**
-   - Hãy cân nhắc việc chia các bài thuyết trình phức tạp thành các tệp hoặc phần nhỏ hơn để có hiệu suất tốt hơn.
-5. **Làm thế nào để khắc phục sự cố khi cài đặt Aspose.Slides?**
-   - Đảm bảo bạn đã cài đặt phiên bản mới nhất, kiểm tra khả năng tương thích với phiên bản Python của bạn và tham khảo tài liệu chính thức để biết mẹo khắc phục sự cố.
+
+**Làm thế nào để thay đổi màu đường kẻ?**  
+Biến đổi `shape.line_format.fill_format.solid_fill_color.color` với bất kỳ mong muốn `drawing.Color`.
+
+**Tôi có thể thêm nhiều dòng hình mũi tên trên một slide không?**  
+Có, hãy lặp lại quy trình này cho mỗi dòng bạn cần thêm.
+
+**Có thể sử dụng nhiều kiểu đầu mũi tên khác nhau cùng lúc không?**  
+Hoàn toàn được! Bạn có thể thiết lập các kiểu dáng và độ dài khác nhau ở cả hai đầu của dòng.
+
+**Nếu tệp thuyết trình của tôi có dung lượng lớn thì sao?**  
+Hãy cân nhắc việc chia các bài thuyết trình phức tạp thành các tệp hoặc phần nhỏ hơn để có hiệu suất tốt hơn.
+
+**Làm thế nào để khắc phục sự cố khi cài đặt Aspose.Slides?**  
+Đảm bảo bạn đã cài đặt phiên bản mới nhất, kiểm tra khả năng tương thích với phiên bản Python của bạn và tham khảo tài liệu chính thức để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

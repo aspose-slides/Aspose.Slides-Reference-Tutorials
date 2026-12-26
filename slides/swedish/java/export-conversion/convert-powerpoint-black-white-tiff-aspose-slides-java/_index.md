@@ -155,16 +155,21 @@ Du har lärt dig hur man konverterar PowerPoint-presentationer till svartvita TI
 Redo att testa det? Implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Kan jag konvertera flera bilder samtidigt?**
-   Ja, ange en array med bildnummer när du sparar presentationen.
-2. **Vad är CCITT4-komprimering?**
-   Det är en förlustfri komprimeringsmetod som är idealisk för monokroma bilder.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   Överväg bearbetning i omgångar och frigör resurser snabbt med `dispose()`.
-4. **Finns det andra bildformat som stöds av Aspose.Slides?**
-   Ja, den stöder olika format som JPEG, PNG, BMP, etc.
-5. **Vad händer om utdatafilen är för stor?**
-   Justera komprimeringsinställningarna eller konvertera enskilda bilder separat för att hantera storleken.
+
+**Kan jag konvertera flera bilder samtidigt?**  
+Ja, ange en array med bildnummer när du sparar presentationen.
+
+**Vad är CCITT4-komprimering?**  
+Det är en förlustfri komprimeringsmetod som är idealisk för monokroma bilder.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Överväg bearbetning i omgångar och frigör resurser snabbt med `dispose()`.
+
+**Finns det andra bildformat som stöds av Aspose.Slides?**  
+Ja, den stöder olika format som JPEG, PNG, BMP, etc.
+
+**Vad händer om utdatafilen är för stor?**  
+Justera komprimeringsinställningarna eller konvertera enskilda bilder separat för att hantera storleken.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

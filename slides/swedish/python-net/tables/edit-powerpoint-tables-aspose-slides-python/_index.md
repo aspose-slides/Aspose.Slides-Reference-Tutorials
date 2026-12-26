@@ -140,16 +140,20 @@ Du har nu lärt dig hur du tar bort specifika rader och kolumner från tabeller 
 
 ## FAQ-sektion
 
-1. **Vad är standardlicensvaraktigheten för Aspose.Slides?**
-   - En tillfällig licens kan användas utan begränsningar i 30 dagar.
-2. **Kan jag använda Aspose.Slides på flera maskiner?**
-   - Ja, så länge du har en giltig licensnyckel som stöder ditt användningsfall.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Bearbeta bilder i omgångar och hantera minne genom att stänga objekt när du är klar.
-4. **Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**
-   - Den stöder de senaste versionerna, men kontrollera dokumentationen för kompatibilitetsinformation.
-5. **Vad ska jag göra om en rad eller kolumn inte tas bort som förväntat?**
-   - Verifiera index och se till att tabellen finns på din bild innan du försöker ändra den.
+**Vad är standardlicensvaraktigheten för Aspose.Slides?**  
+En tillfällig licens kan användas utan begränsningar i 30 dagar.
+
+**Kan jag använda Aspose.Slides på flera maskiner?**  
+Ja, så länge du har en giltig licensnyckel som stöder ditt användningsfall.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Bearbeta bilder i omgångar och hantera minne genom att stänga objekt när du är klar.
+
+**Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**  
+Den stöder de senaste versionerna, men kontrollera dokumentationen för kompatibilitetsinformation.
+
+**Vad ska jag göra om en rad eller kolumn inte tas bort som förväntat?**  
+Verifiera index och se till att tabellen finns på din bild innan du försöker ändra den.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

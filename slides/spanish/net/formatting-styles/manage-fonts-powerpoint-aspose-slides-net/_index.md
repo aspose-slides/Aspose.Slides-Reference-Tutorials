@@ -132,16 +132,20 @@ En este tutorial, exploramos cómo aprovechar Aspose.Slides para .NET para admin
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides en Linux?**
-   - Utilice la CLI de .NET con `dotnet add package Aspose.Slides` o su gestor de paquetes preferido.
-2. **¿Puedo administrar fuentes en archivos PDF usando Aspose.Slides?**
-   - Sí, Aspose también ofrece una biblioteca dedicada a la gestión de fuentes PDF.
-3. **¿Qué pasa si una fuente no aparece en la matriz de fuentes recuperada?**
-   - Asegúrese de que todas las diapositivas estén cargadas y verifique si hay imágenes o gráficos incrustados que puedan usar fuentes diferentes.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Procese una diapositiva a la vez y deseche los objetos tan pronto como ya no sean necesarios.
-5. **¿Hay alguna manera de automatizar las actualizaciones de fuentes en varios archivos?**
-   - Utilice scripts de procesamiento por lotes para aplicar cambios de manera consistente en toda su biblioteca de presentaciones.
+**¿Cómo instalo Aspose.Slides en Linux?**  
+Utilice la CLI de .NET con `dotnet add package Aspose.Slides` o su gestor de paquetes preferido.
+
+**¿Puedo administrar fuentes en archivos PDF usando Aspose.Slides?**  
+Sí, Aspose también ofrece una biblioteca dedicada a la gestión de fuentes PDF.
+
+**¿Qué pasa si una fuente no aparece en la matriz de fuentes recuperada?**  
+Asegúrese de que todas las diapositivas estén cargadas y verifique si hay imágenes o gráficos incrustados que puedan usar fuentes diferentes.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Procese una diapositiva a la vez y deseche los objetos tan pronto como ya no sean necesarios.
+
+**¿Hay alguna manera de automatizar las actualizaciones de fuentes en varios archivos?**  
+Utilice scripts de procesamiento por lotes para aplicar cambios de manera consistente en toda su biblioteca de presentaciones.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

@@ -132,20 +132,20 @@ Redo att dyka djupare? Testa att implementera den här lösningen med en exempel
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` att komma igång.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` att komma igång.
 
-2. **Vad är ett tillfälligt körkort, och hur kan jag få ett?**
-   - En tillfällig licens ger fullständig åtkomst till funktioner utan begränsningar. Ansök via [Aspose köpsida](https://purchase.aspose.com/temporary-license/).
+**Vad är ett tillfälligt körkort, och hur kan jag få ett?**  
+En tillfällig licens ger fullständig åtkomst till funktioner utan begränsningar. Ansök via [Aspose köpsida](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan jag extrahera koordinater från flera bilder?**
-   - Ja, upprepa `presentation.slides` att bearbeta varje bild individuellt.
+**Kan jag extrahera koordinater från flera bilder?**  
+Ja, upprepa `presentation.slides` att bearbeta varje bild individuellt.
 
-4. **Vad händer om mitt textformindex är felaktigt?**
-   - Dubbelkolla din presentationsstruktur och justera indexen därefter.
+**Vad händer om mitt textformindex är felaktigt?**  
+Dubbelkolla din presentationsstruktur och justera indexen därefter.
 
-5. **Finns det några begränsningar för att extrahera koordinater med Aspose.Slides?**
-   - Även om det är kraftfullt, se till att du har en giltig licens för full funktionalitet efter provperioden.
+**Finns det några begränsningar för att extrahera koordinater med Aspose.Slides?**  
+Även om det är kraftfullt, se till att du har en giltig licens för full funktionalitet efter provperioden.
 
 ## Resurser
 

@@ -140,11 +140,21 @@ Je hebt nu geleerd hoe je geluid kunt regelen binnen animatie-effecten met Aspos
 mag deze oplossingen gerust in uw eigen projecten implementeren en eventuele feedback of vragen met ons delen!
 
 ## FAQ-sectie
-1. **Wat is de `StopPreviousSound` eigendom?** Hiermee worden alle voorgaande geluiden gestopt wanneer een nieuw animatie-effect op een dia wordt geactiveerd.
-2. **Hoe installeer ik Aspose.Slides voor .NET?** Gebruik `.NET CLI`, Package Manager Console of NuGet UI zoals eerder in deze handleiding is gedemonstreerd.
-3. **Kan `StopPreviousSound` met alle soorten geluiden gebruikt worden?** Ja, het werkt met alle geluiden die bij animatie-effecten op een dia horen.
-4. **Waar kan ik meer bronnen voor Aspose.Slides vinden?** Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) en andere bronlinks worden verstrekt.
-5. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?** Zorg ervoor dat alle bestandspaden juist zijn en controleer uw machtigingen om bestanden in de opgegeven directory te schrijven.
+
+**Wat is de `StopPreviousSound` eigendom?**  
+Hiermee worden alle voorgaande geluiden gestopt wanneer een nieuw animatie-effect op een dia wordt geactiveerd.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik `.NET CLI`, Package Manager Console of NuGet UI zoals eerder in deze handleiding is gedemonstreerd.
+
+**Kan `StopPreviousSound` met alle soorten geluiden gebruikt worden?**  
+Ja, het werkt met alle geluiden die bij animatie-effecten op een dia horen.
+
+**Waar kan ik meer bronnen voor Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) en andere bronlinks worden verstrekt.
+
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Zorg ervoor dat alle bestandspaden juist zijn en controleer uw machtigingen om bestanden in de opgegeven directory te schrijven.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

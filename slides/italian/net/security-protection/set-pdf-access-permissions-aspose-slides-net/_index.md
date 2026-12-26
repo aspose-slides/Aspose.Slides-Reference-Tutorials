@@ -134,16 +134,20 @@ Seguendo questa guida, hai imparato come impostare le autorizzazioni di accesso 
 
 ## Sezione FAQ
 
-1. **Posso impostare più password per un PDF?**
-   - No, Aspose.Slides supporta una password utente per l'apertura del documento.
-2. **Come faccio a modificare le autorizzazioni dopo averle impostate?**
-   - Salva nuovamente la presentazione con l'aggiornamento `PdfOptions`.
-3. **È possibile rimuovere completamente tutte le restrizioni di accesso?**
-   - Sì, impostando `pdfOptions.AccessPermissions` a 0.
-4. **Cosa succede se il mio PDF viene comunque stampato nonostante le restrizioni?**
-   - Assicurati che il tuo visualizzatore PDF supporti e applichi queste impostazioni di autorizzazione.
-5. **Posso applicare questa funzionalità ai PDF esistenti?**
-   - Questo tutorial si concentra sulla generazione di nuovi PDF da presentazioni; per modificare PDF esistenti sarebbe necessario Aspose.PDF per .NET.
+**Posso impostare più password per un PDF?**  
+No, Aspose.Slides supporta una password utente per l'apertura del documento.
+
+**Come faccio a modificare le autorizzazioni dopo averle impostate?**  
+Salva nuovamente la presentazione con l'aggiornamento `PdfOptions`.
+
+**È possibile rimuovere completamente tutte le restrizioni di accesso?**  
+Sì, impostando `pdfOptions.AccessPermissions` a 0.
+
+**Cosa succede se il mio PDF viene comunque stampato nonostante le restrizioni?**  
+Assicurati che il tuo visualizzatore PDF supporti e applichi queste impostazioni di autorizzazione.
+
+**Posso applicare questa funzionalità ai PDF esistenti?**  
+Questo tutorial si concentra sulla generazione di nuovi PDF da presentazioni; per modificare PDF esistenti sarebbe necessario Aspose.PDF per .NET.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

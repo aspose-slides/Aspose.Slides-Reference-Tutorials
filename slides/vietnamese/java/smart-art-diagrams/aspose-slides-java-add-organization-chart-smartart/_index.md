@@ -117,16 +117,21 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Slides for
 Khám phá các tính năng khác của Aspose.Slides như hoạt ảnh hoặc hiệu ứng chuyển tiếp slide tùy chỉnh để nâng cao hơn nữa kỹ năng thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tùy chỉnh màu sắc của đồ họa SmartArt không?**
-   - Có, bạn có thể áp dụng các kiểu và phối màu theo chương trình bằng cách sử dụng `smart.setStyle()`.
-2. **Có thể thêm nhiều biểu đồ tổ chức vào một bài thuyết trình không?**
-   - Hoàn toàn có thể! Bạn có thể tạo nhiều slide hoặc thêm nhiều hình dạng SmartArt khác nhau trong cùng một slide nếu cần.
-3. **Tôi phải xử lý lỗi như thế nào trong quá trình lưu bài thuyết trình?**
-   - Triển khai các khối try-catch xung quanh hoạt động lưu của bạn để quản lý các ngoại lệ một cách hiệu quả.
-4. **Có thể sử dụng Aspose.Slides để xử lý hàng loạt bài thuyết trình không?**
-   - Có, bạn có thể tự động hóa các tác vụ lặp lại trên nhiều tệp bằng cách lặp qua thư mục tệp trình bày.
-5. **Yêu cầu hệ thống để chạy Aspose.Slides hiệu quả là gì?**
-   - Môi trường phát triển Java hiện đại với ít nhất 2GB RAM được khuyến nghị để xử lý các bài thuyết trình lớn hoặc phức tạp.
+
+**Tôi có thể tùy chỉnh màu sắc của đồ họa SmartArt không?**  
+Có, bạn có thể áp dụng các kiểu và phối màu theo chương trình bằng cách sử dụng `smart.setStyle()`.
+
+**Có thể thêm nhiều biểu đồ tổ chức vào một bài thuyết trình không?**  
+Hoàn toàn có thể! Bạn có thể tạo nhiều slide hoặc thêm nhiều hình dạng SmartArt khác nhau trong cùng một slide nếu cần.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình lưu bài thuyết trình?**  
+Triển khai các khối try-catch xung quanh hoạt động lưu của bạn để quản lý các ngoại lệ một cách hiệu quả.
+
+**Có thể sử dụng Aspose.Slides để xử lý hàng loạt bài thuyết trình không?**  
+Có, bạn có thể tự động hóa các tác vụ lặp lại trên nhiều tệp bằng cách lặp qua thư mục tệp trình bày.
+
+**Yêu cầu hệ thống để chạy Aspose.Slides hiệu quả là gì?**  
+Môi trường phát triển Java hiện đại với ít nhất 2GB RAM được khuyến nghị để xử lý các bài thuyết trình lớn hoặc phức tạp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

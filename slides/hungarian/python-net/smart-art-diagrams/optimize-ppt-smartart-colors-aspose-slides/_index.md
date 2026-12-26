@@ -137,16 +137,21 @@ Az útmutató követésével megtanultad, hogyan módosíthatod programozottan a
 A következő lépések közé tartozik az Aspose.Slides által kínált egyéb funkciók felfedezése, például animációk hozzáadása vagy a diaátmenetek kezelése. Alkalmazd ezt a megoldást a következő projektedben, hogy első kézből tapasztald meg az előnyeit!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?** 
-   Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését.
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
-3. **Hogyan módosíthatom több dia színstílusát?**
-   Végigmész az egyes diákon, és alkalmazod a módosításokat az ebben az oktatóanyagban bemutatott módon.
-4. **Mi van, ha a SmartArt alakzatom nem rendelkezik `COLORED_FILL_ACCENT1` készlet?**
-   A szkript ellenőrzi az aktuális színstílust, mielőtt bármilyen módosítást megkísérelne.
-5. **Hol találok további információt az Aspose.Slides funkcióiról?**
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint fájlok programozott kezelését.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
+
+**Hogyan módosíthatom több dia színstílusát?**  
+Végigmész az egyes diákon, és alkalmazod a módosításokat az ebben az oktatóanyagban bemutatott módon.
+
+**Mi van, ha a SmartArt alakzatom nem rendelkezik `COLORED_FILL_ACCENT1` készlet?**  
+A szkript ellenőrzi az aktuális színstílust, mielőtt bármilyen módosítást megkísérelne.
+
+**Hol találok további információt az Aspose.Slides funkcióiról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes részletek itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

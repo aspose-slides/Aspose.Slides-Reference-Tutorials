@@ -134,16 +134,20 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng khác trong Aspose.Sli
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể chuyển đổi tệp PPTX sang HTML đáp ứng mà không làm giảm chất lượng không?**
-   - Có, miễn là bạn cấu hình cài đặt của mình đúng cách và sử dụng các công cụ được cung cấp như `ResponsiveHtmlController`.
-3. **Aspose.Slides Python có miễn phí không?**
-   - Có phiên bản dùng thử với một số hạn chế; để có giấy phép đầy đủ, bạn phải mua.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa các tệp trước, theo dõi việc sử dụng tài nguyên và áp dụng các phương pháp mã hóa hiệu quả.
-5. **HTML phản hồi hoạt động trên nền tảng nào?**
-   - HTML đáp ứng tương thích với nhiều trình duyệt web hiện đại trên máy tính để bàn, máy tính bảng và điện thoại thông minh.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể chuyển đổi tệp PPTX sang HTML đáp ứng mà không làm giảm chất lượng không?**  
+Có, miễn là bạn cấu hình cài đặt của mình đúng cách và sử dụng các công cụ được cung cấp như `ResponsiveHtmlController`.
+
+**Aspose.Slides Python có miễn phí không?**  
+Có phiên bản dùng thử với một số hạn chế; để có giấy phép đầy đủ, bạn phải mua.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa các tệp trước, theo dõi việc sử dụng tài nguyên và áp dụng các phương pháp mã hóa hiệu quả.
+
+**HTML phản hồi hoạt động trên nền tảng nào?**  
+HTML đáp ứng tương thích với nhiều trình duyệt web hiện đại trên máy tính để bàn, máy tính bảng và điện thoại thông minh.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

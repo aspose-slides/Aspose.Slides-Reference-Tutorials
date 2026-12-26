@@ -142,20 +142,20 @@ if (shape is AutoShape autoShape)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个强大的库，允许开发人员在 .NET 应用程序中以编程方式创建、修改和转换演示文件。
+**什么是 Aspose.Slides for .NET？**  
+一个强大的库，允许开发人员在 .NET 应用程序中以编程方式创建、修改和转换演示文件。
 
-2. **如何安装 Aspose.Slides for .NET？**
-   - 使用如上所示的 NuGet 或 .NET CLI 等包管理器。
+**如何安装 Aspose.Slides for .NET？**  
+使用如上所示的 NuGet 或 .NET CLI 等包管理器。
 
-3. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，通过适当的内存管理和性能优化，它可以有效地处理大文件。
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，通过适当的内存管理和性能优化，它可以有效地处理大文件。
 
-4. **使用此方法我可以识别哪些类型的形状？**
-   - 代码标识 `AutoShape` 对象；您可以根据需要将其扩展到其他形状类型。
+**使用此方法我可以识别哪些类型的形状？**  
+代码标识 `AutoShape` 对象；您可以根据需要将其扩展到其他形状类型。
 
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求援助和社区帮助。
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求援助和社区帮助。
 
 ## 资源
 

@@ -237,11 +237,12 @@ Sie haben nun erfahren, wie Sie mit Aspose.Slides für .NET Präsentationen prog
 Sind Sie bereit, diese Techniken in Ihren Projekten anzuwenden? Lesen Sie weiter und implementieren Sie diese Lösung noch heute!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides für .NET unter Linux verwenden?**  
-   Ja, Aspose.Slides ist vollständig mit .NET Core kompatibel und kann daher plattformübergreifend, einschließlich Linux, verwendet werden.
 
-2. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides für .NET?**  
-   Stellen Sie sicher, dass auf Ihrem System eine unterstützte Version des .NET Frameworks oder .NET Core sowie Visual Studio oder eine andere C#-kompatible IDE installiert ist.
+**Kann ich Aspose.Slides für .NET unter Linux verwenden?**  
+Ja, Aspose.Slides ist vollständig mit .NET Core kompatibel und kann daher plattformübergreifend, einschließlich Linux, verwendet werden.
 
-3. **Gibt es Unterstützung für andere Programmiersprachen außer C#?**  
-   Obwohl Aspose.Slides in erster Linie für die Verwendung mit C# konzipiert ist, kann es in Projekte integriert werden, die andere unterstützte Sprachen wie VB.NET verwenden.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides für .NET?**  
+Stellen Sie sicher, dass auf Ihrem System eine unterstützte Version des .NET Frameworks oder .NET Core sowie Visual Studio oder eine andere C#-kompatible IDE installiert ist.
+
+**Gibt es Unterstützung für andere Programmiersprachen außer C#?**  
+Obwohl Aspose.Slides in erster Linie für die Verwendung mit C# konzipiert ist, kann es in Projekte integriert werden, die andere unterstützte Sprachen wie VB.NET verwenden.

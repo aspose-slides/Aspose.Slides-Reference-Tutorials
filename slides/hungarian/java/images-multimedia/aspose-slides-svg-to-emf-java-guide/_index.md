@@ -138,16 +138,21 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Ebben az útmutatóban megtanultad, hogyan konvertálhatsz SVG-ket EMF-ekké az Aspose.Slides for Java segítségével. Ezekkel a készségekkel gazdag vektorgrafikai képességekkel bővítheted alkalmazásaidat. Az Aspose.Slides kínálta lehetőségek további felfedezéséhez érdemes lehet más funkciókkal is kísérletezni, és integrálni őket a projektjeidbe.
 
 ## GYIK szekció
-1. **Mi a célja az SVG EMF-be konvertálásának?**
-   - Az SVG EMF formátumba konvertálása jobb kompatibilitást biztosít a Windows alapú rendszerekkel, amelyek kibővített metafájlokat igényelnek.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Vásárlás előtt érdemes lehet egy ideiglenes licenccel kezdeni a teljes funkcionalitás elérését.
-3. **Milyen rendszerkövetelmények vannak az Aspose.Slides Java használatához?**
-   - Kompatibilis JDK környezetre van szükség, valamint elegendő memória-erőforrásra a nagy fájlok kezeléséhez.
-4. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy az összes függőség megfelelően van konfigurálva. A konkrét hibakódokat az Aspose dokumentációjában találod.
-5. **Automatizálható ez a folyamat kötegelt munkafolyamatban?**
-   - Igen, szkriptelheted a konvertálási folyamatot úgy, hogy automatikusan több SVG fájlt kezeljen.
+
+**Mi a célja az SVG EMF-be konvertálásának?**  
+Az SVG EMF formátumba konvertálása jobb kompatibilitást biztosít a Windows alapú rendszerekkel, amelyek kibővített metafájlokat igényelnek.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Vásárlás előtt érdemes lehet egy ideiglenes licenccel kezdeni a teljes funkcionalitás elérését.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Java használatához?**  
+Kompatibilis JDK környezetre van szükség, valamint elegendő memória-erőforrásra a nagy fájlok kezeléséhez.
+
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy az összes függőség megfelelően van konfigurálva. A konkrét hibakódokat az Aspose dokumentációjában találod.
+
+**Automatizálható ez a folyamat kötegelt munkafolyamatban?**  
+Igen, szkriptelheted a konvertálási folyamatot úgy, hogy automatikusan több SVG fájlt kezeljen.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

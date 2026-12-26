@@ -150,16 +150,20 @@ Agora você aprendeu a converter arquivos SVG para o formato EMF usando o Aspose
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, um teste gratuito está disponível. Para recursos estendidos e uso comercial, considere adquirir uma licença.
-2. **Como posso lidar com arquivos SVG grandes de forma eficiente?**
-   - Considere processar em blocos ou usar streaming para gerenciar o uso de memória de forma eficaz.
-3. **Em quais outros formatos além do EMF o Aspose.Slides pode converter SVGs?**
-   - O Aspose.Slides suporta vários formatos de imagem e documento, incluindo PNG, JPEG, PDF e slides do PowerPoint.
-4. **Preciso de um ambiente de desenvolvimento especial para o Aspose.Slides?**
-   - É necessário um IDE compatível com .NET, como o Visual Studio, mas a biblioteca funciona em muitas versões do .NET.
-5. **Qual é a melhor maneira de gerenciar licenças em ambientes de produção?**
-   - Armazene seus arquivos de licença com segurança e aplique-os na inicialização do aplicativo, conforme a documentação do Aspose.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, um teste gratuito está disponível. Para recursos estendidos e uso comercial, considere adquirir uma licença.
+
+**Como posso lidar com arquivos SVG grandes de forma eficiente?**  
+Considere processar em blocos ou usar streaming para gerenciar o uso de memória de forma eficaz.
+
+**Em quais outros formatos além do EMF o Aspose.Slides pode converter SVGs?**  
+O Aspose.Slides suporta vários formatos de imagem e documento, incluindo PNG, JPEG, PDF e slides do PowerPoint.
+
+**Preciso de um ambiente de desenvolvimento especial para o Aspose.Slides?**  
+É necessário um IDE compatível com .NET, como o Visual Studio, mas a biblioteca funciona em muitas versões do .NET.
+
+**Qual é a melhor maneira de gerenciar licenças em ambientes de produção?**  
+Armazene seus arquivos de licença com segurança e aplique-os na inicialização do aplicativo, conforme a documentação do Aspose.
 
 ## Recursos
 

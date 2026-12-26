@@ -140,20 +140,20 @@ Anda telah mempelajari cara membuat dan mengonfigurasi bentuk grup di PowerPoint
 
 ## Bagian FAQ
 
-1. **Apa itu bentuk kelompok?**
-   - Wadah untuk berbagai bentuk yang memungkinkan bentuk tersebut dipindahkan, diubah ukurannya, dan diformat bersama.
+**Apa itu bentuk kelompok?**  
+Wadah untuk berbagai bentuk yang memungkinkan bentuk tersebut dipindahkan, diubah ukurannya, dan diformat bersama.
 
-2. **Bisakah saya menambahkan jenis bentuk lain dalam grup?**
-   - Ya, Anda dapat menyertakan berbagai bentuk seperti lingkaran, garis, atau kotak teks dalam bentuk grup Anda.
+**Bisakah saya menambahkan jenis bentuk lain dalam grup?**  
+Ya, Anda dapat menyertakan berbagai bentuk seperti lingkaran, garis, atau kotak teks dalam bentuk grup Anda.
 
-3. **Bagaimana cara mengubah warna bingkai grup?**
-   - Menggunakan `ShapeFrame` properti untuk menentukan warna isi dan visibilitas.
+**Bagaimana cara mengubah warna bingkai grup?**  
+Menggunakan `ShapeFrame` properti untuk menentukan warna isi dan visibilitas.
 
-4. **Apa saja masalah umum saat membuat bentuk grup?**
-   - Pastikan semua dependensi disertakan dengan benar; kebocoran memori dapat terjadi jika sumber daya tidak dibuang dengan benar.
+**Apa saja masalah umum saat membuat bentuk grup?**  
+Pastikan semua dependensi disertakan dengan benar; kebocoran memori dapat terjadi jika sumber daya tidak dibuang dengan benar.
 
-5. **Bisakah saya membuat bentuk grup bersarang?**
-   - Ya, Anda dapat mengelompokkan bentuk satu sama lain untuk menghasilkan struktur tata letak yang rumit.
+**Bisakah saya membuat bentuk grup bersarang?**  
+Ya, Anda dapat mengelompokkan bentuk satu sama lain untuk menghasilkan struktur tata letak yang rumit.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

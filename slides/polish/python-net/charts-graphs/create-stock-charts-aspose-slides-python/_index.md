@@ -140,16 +140,21 @@ Zastosowanie tych praktyk gwarantuje płynną pracę nawet w przypadku skompliko
 Tworzenie wykresów giełdowych za pomocą Aspose.Slides dla Pythona to prosty, ale skuteczny sposób na wizualizację danych finansowych. Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skonfigurować środowisko, dodać i skonfigurować wykres oraz dostosować jego wygląd. Aby lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie z różnymi typami wykresów lub integrowanie dodatkowych źródeł danych.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od licencji tymczasowej, aby móc przetestować wszystkie funkcje bez ograniczeń.
-2. **Jakie typy wykresów są obsługiwane w Aspose.Slides?**
-   - Oprócz wykresów giełdowych obsługuje również inne typy wykresów, takie jak słupkowe, liniowe, kołowe itp.
-3. **Jak zaktualizować dane istniejącego wykresu?**
-   - Uzyskaj dostęp do punktów danych serii i zmodyfikuj je, jak pokazano powyżej.
-4. **Czy można eksportować wykresy w formatach innych niż PowerPoint?**
-   - Aspose.Slides skupia się przede wszystkim na formatach prezentacyjnych. Można jednak przekształcać wykresy w obrazy do innych zastosowań.
-5. **Czy mogę zintegrować tworzenie wykresów giełdowych z aplikacją internetową?**
-   - Tak, korzystając z frameworków takich jak Flask czy Django, można dynamicznie generować i udostępniać prezentacje.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od licencji tymczasowej, aby móc przetestować wszystkie funkcje bez ograniczeń.
+
+**Jakie typy wykresów są obsługiwane w Aspose.Slides?**  
+Oprócz wykresów giełdowych obsługuje również inne typy wykresów, takie jak słupkowe, liniowe, kołowe itp.
+
+**Jak zaktualizować dane istniejącego wykresu?**  
+Uzyskaj dostęp do punktów danych serii i zmodyfikuj je, jak pokazano powyżej.
+
+**Czy można eksportować wykresy w formatach innych niż PowerPoint?**  
+Aspose.Slides skupia się przede wszystkim na formatach prezentacyjnych. Można jednak przekształcać wykresy w obrazy do innych zastosowań.
+
+**Czy mogę zintegrować tworzenie wykresów giełdowych z aplikacją internetową?**  
+Tak, korzystając z frameworków takich jak Flask czy Django, można dynamicznie generować i udostępniać prezentacje.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

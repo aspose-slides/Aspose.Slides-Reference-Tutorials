@@ -131,16 +131,21 @@ Dzięki temu samouczkowi nauczyłeś się automatyzować proces sprawdzania kszt
 Gotowy, aby wykorzystać te umiejętności w praktyce? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides na moim komputerze?**
-   Możesz dodać ją za pomocą Maven lub Gradle, albo pobrać bibliotekę bezpośrednio ze strony wydania.
-2. **Czym jest pole tekstowe w programie PowerPoint?**
-   Pole tekstowe to autokształt zawierający treść tekstową w obrębie slajdu.
-3. **Czy mogę używać tego z prezentacjami w formacie innym niż PPTX?**
-   Tak, Aspose.Slides obsługuje wiele formatów prezentacji, w tym PPT i ODP.
-4. **Jak radzić sobie z wyjątkami podczas ładowania prezentacji?**
-   Użyj bloków try-catch, aby skutecznie zarządzać błędami typu „nie znaleziono pliku” lub błędami związanymi z formatem.
-5. **Jakie są przypadki użycia tej funkcjonalności?**
-   Automatyzacja generowania raportów, ekstrakcji danych ze slajdów, walidacji prezentacji i integracji CRM to tylko kilka przykładów.
+
+**Jak zainstalować Aspose.Slides na moim komputerze?**  
+Możesz dodać ją za pomocą Maven lub Gradle, albo pobrać bibliotekę bezpośrednio ze strony wydania.
+
+**Czym jest pole tekstowe w programie PowerPoint?**  
+Pole tekstowe to autokształt zawierający treść tekstową w obrębie slajdu.
+
+**Czy mogę używać tego z prezentacjami w formacie innym niż PPTX?**  
+Tak, Aspose.Slides obsługuje wiele formatów prezentacji, w tym PPT i ODP.
+
+**Jak radzić sobie z wyjątkami podczas ładowania prezentacji?**  
+Użyj bloków try-catch, aby skutecznie zarządzać błędami typu „nie znaleziono pliku” lub błędami związanymi z formatem.
+
+**Jakie są przypadki użycia tej funkcjonalności?**  
+Automatyzacja generowania raportów, ekstrakcji danych ze slajdów, walidacji prezentacji i integracji CRM to tylko kilka przykładów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

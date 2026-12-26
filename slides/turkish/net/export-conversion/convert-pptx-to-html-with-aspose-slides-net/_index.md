@@ -130,16 +130,21 @@ HTML dışa aktarımlarında animasyonlar ve geçişler gibi Aspose.Slides'ın d
 Sunum becerilerinizi çevrimiçi ortama taşımaya hazır mısınız? Bu çözümü bugün deneyin!
 
 ## SSS Bölümü
-1. **Çok sayıda slayttan oluşan büyük sunumları nasıl yönetebilirim?**
-   - Gerekli olmayan yazı tiplerini hariç tutarak ve yeterli bellek kullanılabilirliğini sağlayarak optimize edin.
-2. **HTML'e hangi yazı tiplerinin yerleştirileceğini özelleştirebilir miyim?**
-   - Evet, kullanarak `fontNameExcludeList` hariç tutulan yazı tiplerini belirtmek için.
-3. **Bu yöntem eski PowerPoint dosyalarıyla uyumlu mu?**
-   - Aspose.Slides geniş yelpazede PPTX formatlarını ve sürümlerini destekler.
-4. **Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarını doğrulayın ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun.
-5. **Aspose.Slides sunumları diğer formatlara da dönüştürebilir mi?**
-   - Evet, PDF, resim ve daha fazlası dahil olmak üzere birden fazla dışa aktarma seçeneğini destekler.
+
+**Çok sayıda slayttan oluşan büyük sunumları nasıl yönetebilirim?**  
+Gerekli olmayan yazı tiplerini hariç tutarak ve yeterli bellek kullanılabilirliğini sağlayarak optimize edin.
+
+**HTML'e hangi yazı tiplerinin yerleştirileceğini özelleştirebilir miyim?**  
+Evet, kullanarak `fontNameExcludeList` hariç tutulan yazı tiplerini belirtmek için.
+
+**Bu yöntem eski PowerPoint dosyalarıyla uyumlu mu?**  
+Aspose.Slides geniş yelpazede PPTX formatlarını ve sürümlerini destekler.
+
+**Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**  
+Dosya yollarını doğrulayın ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun.
+
+**Aspose.Slides sunumları diğer formatlara da dönüştürebilir mi?**  
+Evet, PDF, resim ve daha fazlası dahil olmak üzere birden fazla dışa aktarma seçeneğini destekler.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -139,16 +139,21 @@ Ya aprendió a automatizar los colores de relleno de series en gráficos con Asp
 ¡Pruebe implementar estas técnicas para ver cuánto tiempo y esfuerzo puede ahorrar!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que proporciona herramientas para manipular presentaciones de PowerPoint mediante programación utilizando Python.
-2. **¿Cómo puedo empezar a utilizar Aspose.Slides?**
-   - Instale la biblioteca a través de pip, configure su entorno y explore la documentación oficial en [Página de referencia de Aspose](https://reference.aspose.com/slides/python-net/).
-3. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, hay una prueba gratuita disponible para probar sus funciones.
-4. **¿Qué tipos de gráficos admite Aspose.Slides?**
-   - Varios tipos de gráficos, incluidos gráficos de barras, de líneas, circulares y más.
-5. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Utilice técnicas de gestión de memoria eficientes, como administradores de contexto, para administrar los recursos de manera efectiva.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que proporciona herramientas para manipular presentaciones de PowerPoint mediante programación utilizando Python.
+
+**¿Cómo puedo empezar a utilizar Aspose.Slides?**  
+Instale la biblioteca a través de pip, configure su entorno y explore la documentación oficial en [Página de referencia de Aspose](https://reference.aspose.com/slides/python-net/).
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, hay una prueba gratuita disponible para probar sus funciones.
+
+**¿Qué tipos de gráficos admite Aspose.Slides?**  
+Varios tipos de gráficos, incluidos gráficos de barras, de líneas, circulares y más.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Utilice técnicas de gestión de memoria eficientes, como administradores de contexto, para administrar los recursos de manera efectiva.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -145,16 +145,20 @@ Chúng tôi khuyến khích bạn thử nghiệm những kỹ thuật này trong
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để thao tác các tệp PowerPoint theo chương trình.
-2. **Làm thế nào để xử lý các liên kết bị hỏng khi sử dụng Aspose.Slides?**
-   - Trích xuất cả URL hiện tại và URL gốc để xác định sự khác biệt.
-3. **Tôi có thể trích xuất siêu liên kết từ tất cả các slide cùng một lúc không?**
-   - Có, lặp lại trên từng slide và định dạng khi cần thiết.
-4. **Có thể cập nhật liên kết theo chương trình được không?**
-   - Chắc chắn rồi, hãy sử dụng phương pháp API của Aspose.Slides để cập nhật thuộc tính siêu liên kết.
-5. **Tôi phải làm gì nếu hồ sơ giấy phép của tôi bị mất?**
-   - Bạn vẫn có thể dùng thử các tính năng ở chế độ dùng thử, nhưng có thể sẽ có một số hạn chế.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để thao tác các tệp PowerPoint theo chương trình.
+
+**Làm thế nào để xử lý các liên kết bị hỏng khi sử dụng Aspose.Slides?**  
+Trích xuất cả URL hiện tại và URL gốc để xác định sự khác biệt.
+
+**Tôi có thể trích xuất siêu liên kết từ tất cả các slide cùng một lúc không?**  
+Có, lặp lại trên từng slide và định dạng khi cần thiết.
+
+**Có thể cập nhật liên kết theo chương trình được không?**  
+Chắc chắn rồi, hãy sử dụng phương pháp API của Aspose.Slides để cập nhật thuộc tính siêu liên kết.
+
+**Tôi phải làm gì nếu hồ sơ giấy phép của tôi bị mất?**  
+Bạn vẫn có thể dùng thử các tính năng ở chế độ dùng thử, nhưng có thể sẽ có một số hạn chế.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

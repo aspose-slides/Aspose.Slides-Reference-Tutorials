@@ -102,16 +102,22 @@ CRM platformları veya doküman yönetim sistemleriyle entegrasyon, sunum yönet
 Aspose.Slides for .NET kullanarak PowerPoint slaytlarına özel notlar eklemeyi öğrendiniz. Bu özellik sunumlarınızın derinliğini ve etkileşimini artırır. Diğer işlevleri keşfedin veya bunları daha büyük projelere entegre edin.
 **Sonraki Adımlar**: Bu özellikleri mevcut bir projeye uygulayın veya özel notlar ekleme pratiği yapmak için yeni bir sunum oluşturun.
 ## SSS Bölümü (H2)
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**
-   - Yalnızca gerekli slaytları veya bölümleri yükleyerek ve kaynakları verimli bir şekilde yöneterek optimize edin.
-3. **Aspose.Slides kullanarak eklenen notların stilini özelleştirebilir miyim?**
-   - Evet, metin biçimlendirmesini ve düzenini değiştirebilirsiniz. `NotesTextFrame`.
-4. **PowerPoint'i açmadan program aracılığıyla not eklemek mümkün müdür?**
-   - Kesinlikle! Aspose.Slides, kod aracılığıyla sunumların tam olarak düzenlenmesine olanak tanır.
-5. **Aspose.Slides kullanırken lisans sorunlarını nasıl çözebilirim?**
-   - Lisans dosyanızın kurulumunu kontrol edin ve uygulamanızda doğru şekilde referanslandığından emin olun.
+
+**Aspose.Slides for .NET nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**  
+Yalnızca gerekli slaytları veya bölümleri yükleyerek ve kaynakları verimli bir şekilde yöneterek optimize edin.
+
+**Aspose.Slides kullanarak eklenen notların stilini özelleştirebilir miyim?**  
+Evet, metin biçimlendirmesini ve düzenini değiştirebilirsiniz. `NotesTextFrame`.
+
+**PowerPoint'i açmadan program aracılığıyla not eklemek mümkün müdür?**  
+Kesinlikle! Aspose.Slides, kod aracılığıyla sunumların tam olarak düzenlenmesine olanak tanır.
+
+**Aspose.Slides kullanırken lisans sorunlarını nasıl çözebilirim?**  
+Lisans dosyanızın kurulumunu kontrol edin ve uygulamanızda doğru şekilde referanslandığından emin olun.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

@@ -133,16 +133,20 @@ convert_to_pdf("path/to/presentation.pptx", "output/path/output.pdf")
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose。slides`.
-2. **我可以一次转换多个演示文稿吗？**
-   - 是的，迭代文件并应用转换函数。
-3. **转换过程中常见问题有哪些？**
-   - 确保文件路径正确且可访问；保存 PDF 时检查权限。
-4. **如何使用 Aspose.Slides 优化性能？**
-   - 有效管理资源，使用后关闭演示文稿，考虑并行处理以进行批量转换。
-5. **在哪里可以找到有关 Aspose.Slides 功能的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获取详细指南和 API 参考。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose。slides`.
+
+**我可以一次转换多个演示文稿吗？**  
+是的，迭代文件并应用转换函数。
+
+**转换过程中常见问题有哪些？**  
+确保文件路径正确且可访问；保存 PDF 时检查权限。
+
+**如何使用 Aspose.Slides 优化性能？**  
+有效管理资源，使用后关闭演示文稿，考虑并行处理以进行批量转换。
+
+**在哪里可以找到有关 Aspose.Slides 功能的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - **文档**： [Aspose Slides Python 文档](https://reference.aspose.com/slides/python-net/)

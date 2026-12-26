@@ -137,16 +137,21 @@ W tym samouczku nauczyłeś się, jak blokować proporcje tabeli w prezentacjach
 ## Sekcja FAQ
 
 ### Często zadawane pytania dotyczące blokowania proporcji tabeli
-1. **Czy mogę zablokować proporcje obrazu dla wielu tabel jednocześnie?**
-   - Tak, przejrzyj wszystkie kształty na slajdzie i zastosuj `aspect_ratio_locked` do każdego stołu.
-2. **Skąd mam wiedzieć, czy moje prawo jazdy zostało prawidłowo zastosowane?**
-   - Sprawdź, korzystając z funkcji wymagających licencji bez ograniczeń.
-3. **Co się stanie, jeśli blokada proporcji kształtu nie jest obsługiwana?**
-   - Nie będzie to miało wpływu na nieobsługiwane kształty. Upewnij się, że jest to kształt tabeli lub grupy.
-4. **Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**
-   - Użyj bloków try-except, aby wychwytywać i zarządzać błędami związanymi z wejściem/wyjściem (IO) w sposób płynny.
-5. **Czy blokadę proporcji obrazu można zastosować podczas tworzenia prezentacji?**
-   - Tak, należy je zastosować natychmiast po utworzeniu lub zmodyfikowaniu tabel w ramach przepływu pracy.
+
+**Czy mogę zablokować proporcje obrazu dla wielu tabel jednocześnie?**  
+Tak, przejrzyj wszystkie kształty na slajdzie i zastosuj `aspect_ratio_locked` do każdego stołu.
+
+**Skąd mam wiedzieć, czy moje prawo jazdy zostało prawidłowo zastosowane?**  
+Sprawdź, korzystając z funkcji wymagających licencji bez ograniczeń.
+
+**Co się stanie, jeśli blokada proporcji kształtu nie jest obsługiwana?**  
+Nie będzie to miało wpływu na nieobsługiwane kształty. Upewnij się, że jest to kształt tabeli lub grupy.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Użyj bloków try-except, aby wychwytywać i zarządzać błędami związanymi z wejściem/wyjściem (IO) w sposób płynny.
+
+**Czy blokadę proporcji obrazu można zastosować podczas tworzenia prezentacji?**  
+Tak, należy je zastosować natychmiast po utworzeniu lub zmodyfikowaniu tabel w ramach przepływu pracy.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

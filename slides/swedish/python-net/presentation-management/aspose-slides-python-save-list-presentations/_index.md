@@ -123,16 +123,21 @@ I den här handledningen har vi utforskat hur man sparar presentationer och list
 **Nästa steg:** Försök att implementera en fullfjädrad applikation som automatiserar hela ditt presentationsarbetsflöde!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek för att hantera presentationer i olika format med hjälp av Python.
-2. **Hur konfigurerar jag Aspose.Slides på min dator?**
-   - Installera via pip och följ licensstegen som beskrivs ovan.
-3. **Kan jag spara en presentation i olika format?**
-   - Ja, utforska `slides.export.SaveFormat` för alternativ som stöds.
-4. **Vad händer om min katalog inte finns när filer listas?**
-   - Hantera undantag med hjälp av try-except-block för att hantera fel på ett smidigt sätt.
-5. **Finns det några prestandakonsekvenser av att spara stora presentationer ofta?**
-   - Överväg att optimera filhantering och hantera resurser effektivt för att minimera påverkan.
+
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att hantera presentationer i olika format med hjälp av Python.
+
+**Hur konfigurerar jag Aspose.Slides på min dator?**  
+Installera via pip och följ licensstegen som beskrivs ovan.
+
+**Kan jag spara en presentation i olika format?**  
+Ja, utforska `slides.export.SaveFormat` för alternativ som stöds.
+
+**Vad händer om min katalog inte finns när filer listas?**  
+Hantera undantag med hjälp av try-except-block för att hantera fel på ett smidigt sätt.
+
+**Finns det några prestandakonsekvenser av att spara stora presentationer ofta?**  
+Överväg att optimera filhantering och hantera resurser effektivt för att minimera påverkan.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

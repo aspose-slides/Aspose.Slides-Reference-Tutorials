@@ -170,20 +170,20 @@ pres.save(outPptxFile, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides 所需的最低 Java 版本是多少？**  
-   建议使用 JDK 16，但根据兼容性，它可以与早期版本一起使用。
+**Aspose.Slides 所需的最低 Java 版本是多少？**  
+建议使用 JDK 16，但根据兼容性，它可以与早期版本一起使用。
 
-2. **我如何处理商业用途的许可？**  
-   购买许可证或申请临时许可证 [Aspose](https://purchase。aspose.com/temporary-license/).
+**我如何处理商业用途的许可？**  
+购买许可证或申请临时许可证 [Aspose](https://purchase。aspose.com/temporary-license/).
 
-3. **Aspose.Slides 能否有效处理大型演示文稿？**  
-   是的，采用适当的内存管理和优化技术。
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，采用适当的内存管理和优化技术。
 
-4. **是否可以将图像添加到数学形状中？**  
-   虽然不是直接在数学形状内，但您可以将图像嵌入周围的幻灯片元素中。
+**是否可以将图像添加到数学形状中？**  
+虽然不是直接在数学形状内，但您可以将图像嵌入周围的幻灯片元素中。
 
-5. **在哪里可以找到更多使用 Aspose.Slides for Java 的示例？**  
-   访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和额外的代码示例。
+**在哪里可以找到更多使用 Aspose.Slides for Java 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和额外的代码示例。
 
 ## 资源
 

@@ -153,16 +153,21 @@ Accessing comments from PowerPoint slides using Aspose.Slides for Java is straig
 To continue exploring Aspose.Slides, consider experimenting with other functionalities like slide manipulation or converting presentations into different formats.
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A powerful library for managing PowerPoint files programmatically in Java.
-2. **Can I access comments from multiple slides at once?**
-   - Yes, iterate through all authors and their associated comments across the presentation.
-3. **How do I handle large presentations efficiently?**
-   - Dispose of `Presentation` objects promptly and consider processing slides in chunks if necessary.
-4. **Is it possible to modify slide comments using Aspose.Slides?**
-   - Currently, you can access but not directly modify comments. However, you can recreate slides with updated content.
-5. **Where can I find more examples of Aspose.Slides usage?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and code samples.
+
+**What is Aspose.Slides for Java?**  
+A powerful library for managing PowerPoint files programmatically in Java.
+
+**Can I access comments from multiple slides at once?**  
+Yes, iterate through all authors and their associated comments across the presentation.
+
+**How do I handle large presentations efficiently?**  
+Dispose of `Presentation` objects promptly and consider processing slides in chunks if necessary.
+
+**Is it possible to modify slide comments using Aspose.Slides?**  
+Currently, you can access but not directly modify comments. However, you can recreate slides with updated content.
+
+**Where can I find more examples of Aspose.Slides usage?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and code samples.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

@@ -120,16 +120,22 @@ Dessa användningsfall visar hur integrering av den här funktionen kan ge insik
 Du har nu lärt dig hur du skapar ett diagram och implementerar en inverterad fyllningsfärgsfunktion med Aspose.Slides för .NET. Den här funktionen kan avsevärt förbättra din presentations datavisualiseringsmöjligheter. 
 För vidare utforskning kan du överväga att integrera diagram i dynamiska presentationer eller utforska andra diagramtyper som erbjuds av Aspose.Slides.
 ## FAQ-sektion
-1. **Hur hanterar jag flera serier i ett diagram?**
-   - Lägg till varje serie med hjälp av `chart.ChartData.Series.Add` och fyll i med individuella datapunkter som visas ovan.
-2. **Kan jag anpassa färgen för positiva värden också?**
-   - Ja, ändra `series.Format.Fill.SolidFillColor.Color` för att ange en specifik färg för alla icke-negativa värden.
-3. **Vad händer om mitt diagram inte visar negativa värden korrekt?**
-   - Säkerställa `InvertIfNegative` är satt till sant och kontrollera att dina datapunkter har korrekt tilldelats negativa värden.
-4. **Hur kan jag spara presentationer i olika format?**
-   - Använd lämpligt värde från `SaveFormat` uppräkning vid anrop `Save`.
-5. **Finns det något sätt att automatisera diagramuppdateringar med livedata?**
-   - Även om Aspose.Slides inte stöder bindning av livedata, kan du uppdatera diagram programmatiskt genom att ändra datapunkter och spara ändringar.
+
+**Hur hanterar jag flera serier i ett diagram?**  
+Lägg till varje serie med hjälp av `chart.ChartData.Series.Add` och fyll i med individuella datapunkter som visas ovan.
+
+**Kan jag anpassa färgen för positiva värden också?**  
+Ja, ändra `series.Format.Fill.SolidFillColor.Color` för att ange en specifik färg för alla icke-negativa värden.
+
+**Vad händer om mitt diagram inte visar negativa värden korrekt?**  
+Säkerställa `InvertIfNegative` är satt till sant och kontrollera att dina datapunkter har korrekt tilldelats negativa värden.
+
+**Hur kan jag spara presentationer i olika format?**  
+Använd lämpligt värde från `SaveFormat` uppräkning vid anrop `Save`.
+
+**Finns det något sätt att automatisera diagramuppdateringar med livedata?**  
+Även om Aspose.Slides inte stöder bindning av livedata, kan du uppdatera diagram programmatiskt genom att ändra datapunkter och spara ändringar.
+
 ## Resurser
 - **Dokumentation**Utforska detaljerade API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 - **Ladda ner**Få de senaste utgåvorna från [Aspose-utgåvor](https://releases.aspose.com/slides/net/).

@@ -147,16 +147,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách triển khai
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thay thế phông chữ theo quy tắc là gì?**
-   - Tính năng này cho phép bạn chỉ định phông chữ dự phòng khi không thể truy cập phông chữ gốc, đảm bảo định dạng nhất quán.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**
-   - Có, tạo và thêm nhiều `FontSubstRule` đối tượng cho bộ sưu tập quy tắc của bạn.
-4. **Điều gì xảy ra nếu phông chữ đích cũng không khả dụng?**
-   - Nếu cả phông chữ nguồn và phông chữ đích đều không thể truy cập được, Aspose.Slides sẽ sử dụng phông chữ hệ thống mặc định.
-5. **Có giới hạn số lượng quy tắc thay thế mà tôi có thể tạo không?**
-   - Không có giới hạn rõ ràng, nhưng hiệu suất có thể bị ảnh hưởng bởi số lượng quy tắc phức tạp quá nhiều.
+**Thay thế phông chữ theo quy tắc là gì?**  
+Tính năng này cho phép bạn chỉ định phông chữ dự phòng khi không thể truy cập phông chữ gốc, đảm bảo định dạng nhất quán.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**  
+Có, tạo và thêm nhiều `FontSubstRule` đối tượng cho bộ sưu tập quy tắc của bạn.
+
+**Điều gì xảy ra nếu phông chữ đích cũng không khả dụng?**  
+Nếu cả phông chữ nguồn và phông chữ đích đều không thể truy cập được, Aspose.Slides sẽ sử dụng phông chữ hệ thống mặc định.
+
+**Có giới hạn số lượng quy tắc thay thế mà tôi có thể tạo không?**  
+Không có giới hạn rõ ràng, nhưng hiệu suất có thể bị ảnh hưởng bởi số lượng quy tắc phức tạp quá nhiều.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

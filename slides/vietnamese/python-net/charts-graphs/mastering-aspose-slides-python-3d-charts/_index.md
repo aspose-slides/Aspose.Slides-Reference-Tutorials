@@ -199,5 +199,6 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và tùy ch�
 Hãy thử triển khai các giải pháp này vào dự án thuyết trình tiếp theo của bạn và trải nghiệm sức mạnh của hình ảnh hóa dữ liệu động!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.

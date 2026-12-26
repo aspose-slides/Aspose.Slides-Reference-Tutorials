@@ -181,14 +181,17 @@ Bereksperimenlah dengan berbagai gaya dan tata letak tabel, integrasikan bagan k
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka untuk membuat, memodifikasi, dan mengonversi presentasi secara terprogram dalam Java.
-2. **Bagaimana cara menginstal Aspose.Slides menggunakan Maven?**
-   - Tambahkan potongan dependensi yang diberikan ke `pom.xml`.
-3. **Bisakah saya mengubah warna batas selain merah?**
-   - Ya, gunakan `setColor()` dengan nilai warna yang diinginkan.
-4. **Apa saja penggunaan umum untuk menggabungkan sel dalam tabel?**
-   - Penggabungan sel berguna untuk membuat tajuk atau menggabungkan informasi di beberapa kolom/baris.
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka untuk membuat, memodifikasi, dan mengonversi presentasi secara terprogram dalam Java.
+
+**Bagaimana cara menginstal Aspose.Slides menggunakan Maven?**  
+Tambahkan potongan dependensi yang diberikan ke `pom.xml`.
+
+**Bisakah saya mengubah warna batas selain merah?**  
+Ya, gunakan `setColor()` dengan nilai warna yang diinginkan.
+
+**Apa saja penggunaan umum untuk menggabungkan sel dalam tabel?**  
+Penggabungan sel berguna untuk membuat tajuk atau menggabungkan informasi di beberapa kolom/baris.
 
 ## Rekomendasi Kata Kunci
 - "Aspose.Slides untuk Java"

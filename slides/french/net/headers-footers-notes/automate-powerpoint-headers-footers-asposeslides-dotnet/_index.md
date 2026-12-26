@@ -108,16 +108,22 @@ Vous savez maintenant comment automatiser la gestion des en-têtes, des pieds de
 - Expérimentez différentes configurations pour répondre à vos besoins spécifiques.
 N'hésitez pas à mettre en œuvre ces techniques dans votre prochain projet !
 ## Section FAQ
-1. **Comment personnaliser le texte du pied de page par diapositive ?**
-   - Vous pouvez accéder au `HeaderFooterManager` pour chaque diapositive individuellement et définissez un texte personnalisé en conséquence.
-2. **Les en-têtes peuvent-ils être ajoutés dynamiquement ?**
-   - Oui, utilisez Aspose.Slides pour manipuler le contenu de l'en-tête par programmation en fonction de votre logique.
-3. **Qu'est-ce qu'un permis temporaire ?**
-   - Une licence temporaire permet un accès complet aux fonctionnalités d'Aspose.Slides à des fins de test sans limitations d'évaluation.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez les techniques de gestion de la mémoire d'Aspose et optimisez l'utilisation des ressources en supprimant correctement les objets.
-5. **Est-il possible d'appliquer des numéros de diapositives uniquement sur des diapositives spécifiques ?**
-   - Oui, définissez de manière sélective la visibilité des numéros de diapositive par diapositive à l'aide de `HeaderFooterManager`.
+
+**Comment personnaliser le texte du pied de page par diapositive ?**  
+Vous pouvez accéder au `HeaderFooterManager` pour chaque diapositive individuellement et définissez un texte personnalisé en conséquence.
+
+**Les en-têtes peuvent-ils être ajoutés dynamiquement ?**  
+Oui, utilisez Aspose.Slides pour manipuler le contenu de l'en-tête par programmation en fonction de votre logique.
+
+**Qu'est-ce qu'un permis temporaire ?**  
+Une licence temporaire permet un accès complet aux fonctionnalités d'Aspose.Slides à des fins de test sans limitations d'évaluation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez les techniques de gestion de la mémoire d'Aspose et optimisez l'utilisation des ressources en supprimant correctement les objets.
+
+**Est-il possible d'appliquer des numéros de diapositives uniquement sur des diapositives spécifiques ?**  
+Oui, définissez de manière sélective la visibilité des numéros de diapositive par diapositive à l'aide de `HeaderFooterManager`.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/net/)

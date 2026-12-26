@@ -126,20 +126,20 @@ Rozważ zapoznanie się z innymi funkcjami oferowanymi przez Aspose.Slides, aby 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` z wiersza poleceń.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` z wiersza poleceń.
 
-2. **Czym jest wzorzec regex?**
-   - Wzorzec wyrażenia regularnego służy do dopasowywania kombinacji znaków w ciągach znaków, co umożliwia manipulowanie tekstem i wyszukiwanie.
+**Czym jest wzorzec regex?**  
+Wzorzec wyrażenia regularnego służy do dopasowywania kombinacji znaków w ciągach znaków, co umożliwia manipulowanie tekstem i wyszukiwanie.
 
-3. **Czy mogę zaznaczyć wiele kształtów lub slajdów jednocześnie?**
-   - Tak, przejrzyj wszystkie kształty lub slajdy i zastosuj podświetlenie, jeśli zajdzie taka potrzeba.
+**Czy mogę zaznaczyć wiele kształtów lub slajdów jednocześnie?**  
+Tak, przejrzyj wszystkie kształty lub slajdy i zastosuj podświetlenie, jeśli zajdzie taka potrzeba.
 
-4. **Jak poradzić sobie z błędami podczas zapisywania prezentacji?**
-   - Przed zapisaniem pliku sprawdź, czy ścieżki do plików są poprawne i czy katalogi istnieją, aby uniknąć problemów z uprawnieniami.
+**Jak poradzić sobie z błędami podczas zapisywania prezentacji?**  
+Przed zapisaniem pliku sprawdź, czy ścieżki do plików są poprawne i czy katalogi istnieją, aby uniknąć problemów z uprawnieniami.
 
-5. **Co zrobić, jeśli mój wzorzec wyrażenia regularnego niczego nie podświetla?**
-   - Sprawdź dokładnie składnię wyrażeń regularnych i upewnij się, że pasuje do słów w tekście.
+**Co zrobić, jeśli mój wzorzec wyrażenia regularnego niczego nie podświetla?**  
+Sprawdź dokładnie składnię wyrażeń regularnych i upewnij się, że pasuje do słów w tekście.
 
 ## Zasoby
 

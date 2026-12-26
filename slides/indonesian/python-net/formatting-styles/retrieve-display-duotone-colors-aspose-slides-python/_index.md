@@ -125,16 +125,21 @@ Anda telah mempelajari cara mengambil dan menampilkan warna duotone yang efektif
 - Pertimbangkan untuk mengotomatiskan pembuatan presentasi untuk laporan atau pembaruan rutin.
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Slides?**
-   - Instal melalui pip dan jelajahi [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap.
-2. **Dapatkah saya menggunakan efek duotone pada semua jenis slide?**
-   - Efek Duotone berlaku untuk slide dengan gambar latar belakang yang diatur dalam format isi gambar.
-3. **Bagaimana jika presentasi saya tidak menampilkan warna dengan benar?**
-   - Pastikan berkas presentasi Anda diformat dengan benar dan mendukung fitur yang diperlukan.
-4. **Bagaimana cara memperpanjang lisensi uji coba gratis?**
-   - Pertimbangkan untuk membeli lisensi sementara atau penuh untuk penggunaan jangka panjang.
-5. **Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan masyarakat dan saran ahli.
+
+**Bagaimana cara memulai dengan Aspose.Slides?**  
+Instal melalui pip dan jelajahi [dokumentasi](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap.
+
+**Dapatkah saya menggunakan efek duotone pada semua jenis slide?**  
+Efek Duotone berlaku untuk slide dengan gambar latar belakang yang diatur dalam format isi gambar.
+
+**Bagaimana jika presentasi saya tidak menampilkan warna dengan benar?**  
+Pastikan berkas presentasi Anda diformat dengan benar dan mendukung fitur yang diperlukan.
+
+**Bagaimana cara memperpanjang lisensi uji coba gratis?**  
+Pertimbangkan untuk membeli lisensi sementara atau penuh untuk penggunaan jangka panjang.
+
+**Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan masyarakat dan saran ahli.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

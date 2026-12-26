@@ -134,16 +134,21 @@ Agora você domina a importação de PDFs com tabelas para o PowerPoint usando o
 **Próximos passos**: Experimente diferentes arquivos PDF e explore outros recursos do Aspose.Slides para descobrir mais maneiras de aumentar sua produtividade!
 
 ## Seção de perguntas frequentes
-1. **Posso importar dados não tabulares de um PDF?**
-   - Sim, `AddFromPdf` importa todo o conteúdo, mas a detecção de tabelas direciona tabelas especificamente para conversão.
-2. **Quais formatos de arquivo o Aspose.Slides suporta além de PPTX e PDF?**
-   - Suporta vários formatos, incluindo DOCX, XLSX e mais. Confira o [documentação](https://reference.aspose.com/slides/net/) para mais detalhes.
-3. **Como lidar com PDFs grandes de forma eficiente?**
-   - Divida em documentos menores, se possível, ou otimize o uso de recursos gerenciando a alocação de memória.
-4. **Esse recurso pode ser integrado a outros sistemas?**
-   - Sim, o Aspose.Slides suporta várias plataformas e pode ser integrado aos seus sistemas existentes por meio de APIs.
-5. **Existe um limite para o número de tabelas que posso importar?**
-   - Não há limite explícito; no entanto, o desempenho pode variar com base nos recursos do sistema e na complexidade dos arquivos.
+
+**Posso importar dados não tabulares de um PDF?**  
+Sim, `AddFromPdf` importa todo o conteúdo, mas a detecção de tabelas direciona tabelas especificamente para conversão.
+
+**Quais formatos de arquivo o Aspose.Slides suporta além de PPTX e PDF?**  
+Suporta vários formatos, incluindo DOCX, XLSX e mais. Confira o [documentação](https://reference.aspose.com/slides/net/) para mais detalhes.
+
+**Como lidar com PDFs grandes de forma eficiente?**  
+Divida em documentos menores, se possível, ou otimize o uso de recursos gerenciando a alocação de memória.
+
+**Esse recurso pode ser integrado a outros sistemas?**  
+Sim, o Aspose.Slides suporta várias plataformas e pode ser integrado aos seus sistemas existentes por meio de APIs.
+
+**Existe um limite para o número de tabelas que posso importar?**  
+Não há limite explícito; no entanto, o desempenho pode variar com base nos recursos do sistema e na complexidade dos arquivos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

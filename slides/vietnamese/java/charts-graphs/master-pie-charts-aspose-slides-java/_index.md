@@ -159,16 +159,21 @@ Khi làm việc với Aspose.Slides:
 Bây giờ bạn đã thành thạo việc tạo và tùy chỉnh biểu đồ hình tròn bằng Aspose.Slides for Java. Từ việc khởi tạo môi trường của bạn đến lưu các bài thuyết trình được trau chuốt, những kỹ năng này sẽ nâng cao khả năng trực quan hóa dữ liệu của bạn. Tiếp tục khám phá các tính năng mở rộng của Aspose.Slides để cải thiện hơn nữa các dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để thao tác các tệp PowerPoint bằng Java.
-2. **Làm thế nào để tôi áp dụng giấy phép cho Aspose.Slides?**
-   - Sử dụng `setLicense` phương pháp với đường dẫn tệp giấy phép của bạn.
-3. **Tôi có thể tùy chỉnh các loại biểu đồ khác ngoài biểu đồ hình tròn không?**
-   - Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ đường và biểu đồ phân tán.
-4. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**
-   - Đảm bảo thư mục đầu ra có thể ghi được và kiểm tra các ngoại lệ trong quá trình lưu.
-5. **Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Slides không?**
-   - Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để thao tác các tệp PowerPoint bằng Java.
+
+**Làm thế nào để tôi áp dụng giấy phép cho Aspose.Slides?**  
+Sử dụng `setLicense` phương pháp với đường dẫn tệp giấy phép của bạn.
+
+**Tôi có thể tùy chỉnh các loại biểu đồ khác ngoài biểu đồ hình tròn không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ đường và biểu đồ phân tán.
+
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
+Đảm bảo thư mục đầu ra có thể ghi được và kiểm tra các ngoại lệ trong quá trình lưu.
+
+**Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Slides không?**  
+Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

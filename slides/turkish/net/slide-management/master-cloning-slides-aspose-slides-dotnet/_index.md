@@ -151,16 +151,20 @@ Sunumlarınızı daha da zenginleştirmek için Aspose.Slides'ın slayt geçişl
 
 ## SSS Bölümü
 
-1. **Aradaki fark nedir? `AddClone` Ve `InsertClone`?**
-   - `AddClone` sonuna klonlanmış bir slayt eklerken, `InsertClone` onu belirtilen bir dizine yerleştirir.
-2. **Bir sunumdaki slaytları başka bir sunuma kopyalayabilir miyim?**
-   - Evet, bu eğitimde ele alınmayan ek adımlarla sunumlar arasında slayt taşıyabilirsiniz.
-3. **Aspose.Slides'ın doğru şekilde kurulduğundan nasıl emin olabilirim?**
-   - Kurulumu NuGet Paket Yöneticisi aracılığıyla doğrulayın veya paketin proje referanslarını kontrol edin.
-4. **Klonlanmış slaydımın beklediğimden farklı görünmesi durumunda ne yapmalıyım?**
-   - Klonlama işlemlerinizde tüm içerik ve stillerin doğru şekilde referanslandığından emin olun.
-5. **Slaytların klonlanmasında herhangi bir sınırlama var mıdır?**
-   - Çok büyük sunumlarda performans değişebilir; görevleri yönetilebilir parçalara bölmeyi düşünün.
+**Aradaki fark nedir? `AddClone` Ve `InsertClone`?**  
+`AddClone` sonuna klonlanmış bir slayt eklerken, `InsertClone` onu belirtilen bir dizine yerleştirir.
+
+**Bir sunumdaki slaytları başka bir sunuma kopyalayabilir miyim?**  
+Evet, bu eğitimde ele alınmayan ek adımlarla sunumlar arasında slayt taşıyabilirsiniz.
+
+**Aspose.Slides'ın doğru şekilde kurulduğundan nasıl emin olabilirim?**  
+Kurulumu NuGet Paket Yöneticisi aracılığıyla doğrulayın veya paketin proje referanslarını kontrol edin.
+
+**Klonlanmış slaydımın beklediğimden farklı görünmesi durumunda ne yapmalıyım?**  
+Klonlama işlemlerinizde tüm içerik ve stillerin doğru şekilde referanslandığından emin olun.
+
+**Slaytların klonlanmasında herhangi bir sınırlama var mıdır?**  
+Çok büyük sunumlarda performans değişebilir; görevleri yönetilebilir parçalara bölmeyi düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/)

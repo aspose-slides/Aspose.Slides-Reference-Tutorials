@@ -165,12 +165,14 @@ Ora hai acquisito le basi per creare e collegare forme in PowerPoint utilizzando
 
 ## Sezione FAQ
 
-1. **Cosa succede se le mie forme non si collegano?**
-   - Assicurarsi che gli indici dei siti di connessione rientrino nei limiti validi.
-2. **Posso usare altri tipi di forme?**
-   - Sì, esplora vari `ShapeType` opzioni disponibili in Aspose.Slides.
-3. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Implementare le strategie di ottimizzazione delle prestazioni discusse in precedenza.
+**Cosa succede se le mie forme non si collegano?**  
+Assicurarsi che gli indici dei siti di connessione rientrino nei limiti validi.
+
+**Posso usare altri tipi di forme?**  
+Sì, esplora vari `ShapeType` opzioni disponibili in Aspose.Slides.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Implementare le strategie di ottimizzazione delle prestazioni discusse in precedenza.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/java/)

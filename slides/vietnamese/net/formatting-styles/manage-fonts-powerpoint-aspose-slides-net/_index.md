@@ -132,16 +132,20 @@ Sẵn sàng thực hiện bước tiếp theo? Triển khai các kỹ thuật n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides trên Linux?**
-   - Sử dụng .NET CLI với `dotnet add package Aspose.Slides` hoặc trình quản lý gói mà bạn thích.
-2. **Tôi có thể quản lý phông chữ trong tệp PDF bằng Aspose.Slides không?**
-   - Có, Aspose cũng cung cấp một thư viện chuyên dụng để quản lý phông chữ PDF.
-3. **Nếu phông chữ không được liệt kê trong mảng phông chữ được lấy thì sao?**
-   - Đảm bảo tất cả các slide đều được tải và kiểm tra xem có hình ảnh hoặc đồ họa nhúng nào có thể sử dụng phông chữ khác không.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý từng slide một và loại bỏ các đối tượng ngay khi không còn cần thiết nữa.
-5. **Có cách nào để tự động cập nhật phông chữ trên nhiều tệp không?**
-   - Sử dụng tập lệnh xử lý hàng loạt để áp dụng các thay đổi một cách nhất quán trên toàn bộ thư viện bản trình bày của bạn.
+**Làm thế nào để cài đặt Aspose.Slides trên Linux?**  
+Sử dụng .NET CLI với `dotnet add package Aspose.Slides` hoặc trình quản lý gói mà bạn thích.
+
+**Tôi có thể quản lý phông chữ trong tệp PDF bằng Aspose.Slides không?**  
+Có, Aspose cũng cung cấp một thư viện chuyên dụng để quản lý phông chữ PDF.
+
+**Nếu phông chữ không được liệt kê trong mảng phông chữ được lấy thì sao?**  
+Đảm bảo tất cả các slide đều được tải và kiểm tra xem có hình ảnh hoặc đồ họa nhúng nào có thể sử dụng phông chữ khác không.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý từng slide một và loại bỏ các đối tượng ngay khi không còn cần thiết nữa.
+
+**Có cách nào để tự động cập nhật phông chữ trên nhiều tệp không?**  
+Sử dụng tập lệnh xử lý hàng loạt để áp dụng các thay đổi một cách nhất quán trên toàn bộ thư viện bản trình bày của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

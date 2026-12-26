@@ -164,20 +164,20 @@ Dans ce tutoriel, vous avez appris à gérer les polices intégrées et à affic
 
 ## Section FAQ
 
-1. **Comment supprimer plusieurs polices à la fois ?**
-   - Boucle à travers le `embeddedFonts` tableau et appel `removeEmbeddedFont()` pour chaque police que vous souhaitez supprimer.
+**Comment supprimer plusieurs polices à la fois ?**  
+Boucle à travers le `embeddedFonts` tableau et appel `removeEmbeddedFont()` pour chaque police que vous souhaitez supprimer.
 
-2. **Puis-je rendre des diapositives dans des formats autres que PNG ?**
-   - Oui, Aspose.Slides prend en charge divers formats d'image tels que JPEG, BMP, GIF, etc. Utiliser `ImageIO.write(image, "FORMAT", file)` avec la chaîne de format souhaitée.
+**Puis-je rendre des diapositives dans des formats autres que PNG ?**  
+Oui, Aspose.Slides prend en charge divers formats d'image tels que JPEG, BMP, GIF, etc. Utiliser `ImageIO.write(image, "FORMAT", file)` avec la chaîne de format souhaitée.
 
-3. **Que faire si « Calibri » n’est pas trouvé dans ma présentation ?**
-   - Le code ignorera simplement l’étape de suppression et continuera sans erreur.
+**Que faire si « Calibri » n’est pas trouvé dans ma présentation ?**  
+Le code ignorera simplement l’étape de suppression et continuera sans erreur.
 
-4. **Comment puis-je garantir des images de haute qualité lors du rendu des diapositives ?**
-   - Ajuster le `Dimension` valeurs transmises à `getThumbnail()` pour des sorties à plus haute résolution.
+**Comment puis-je garantir des images de haute qualité lors du rendu des diapositives ?**  
+Ajuster le `Dimension` valeurs transmises à `getThumbnail()` pour des sorties à plus haute résolution.
 
-5. **Quels sont les problèmes courants liés à la configuration d’Aspose.Slides ?**
-   - Assurez-vous que votre version JDK correspond au classificateur de votre dépendance et vérifiez que tous les chemins dans les extraits de code sont correctement définis.
+**Quels sont les problèmes courants liés à la configuration d’Aspose.Slides ?**  
+Assurez-vous que votre version JDK correspond au classificateur de votre dépendance et vérifiez que tous les chemins dans les extraits de code sont correctement définis.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

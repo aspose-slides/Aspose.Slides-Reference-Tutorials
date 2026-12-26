@@ -185,20 +185,21 @@ Az Aspose.Slides Pythonhoz készült verziójával a PowerPoint diagramjelmagyar
 További felfedezéshez merülj el az Aspose.Slides haladóbb funkcióiban, vagy kísérletezz más diagramtípusokkal a prezentációs készségeid fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t több operációs rendszeren?**
-   - Igen! Kompatibilis Windows, macOS és Linux rendszerekkel.
-   
-2. **Mi van, ha a betűméret nem a várt módon változik?**
-   - Győződjön meg arról, hogy a megfelelő jelmagyarázat-objektumot módosítja, és hogy a prezentáció mentésre került.
 
-3. **Hogyan automatizálhatom a diagramok frissítését egy adatforrásból?**
-   - Fontold meg az Aspose.Slides integrálását Python könyvtárakkal, például pandákkal az adatkezeléshez.
+**Használhatom az Aspose.Slides-t több operációs rendszeren?**  
+Igen! Kompatibilis Windows, macOS és Linux rendszerekkel.
 
-4. **A fürtözött oszlopokon kívül más diagramtípusok is támogatottak?**
-   - Feltétlenül! Fedezz fel különböző `ChartType` opciók az Aspose dokumentációjában.
+**Mi van, ha a betűméret nem a várt módon változik?**  
+Győződjön meg arról, hogy a megfelelő jelmagyarázat-objektumot módosítja, és hogy a prezentáció mentésre került.
 
-5. **Mit tegyek, ha a jogosítványom nem megfelelően érvényes?**
-   - Ellenőrizd, hogy a licencfájlod megfelelően hivatkozik-e a szkriptedben, és nézd meg az esetleges hibaüzeneteket.
+**Hogyan automatizálhatom a diagramok frissítését egy adatforrásból?**  
+Fontold meg az Aspose.Slides integrálását Python könyvtárakkal, például pandákkal az adatkezeléshez.
+
+**A fürtözött oszlopokon kívül más diagramtípusok is támogatottak?**  
+Feltétlenül! Fedezz fel különböző `ChartType` opciók az Aspose dokumentációjában.
+
+**Mit tegyek, ha a jogosítványom nem megfelelően érvényes?**  
+Ellenőrizd, hogy a licencfájlod megfelelően hivatkozik-e a szkriptedben, és nézd meg az esetleges hibaüzeneteket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python referencia](https://reference.aspose.com/slides/python-net/)

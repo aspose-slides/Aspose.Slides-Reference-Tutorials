@@ -146,16 +146,21 @@ Herzlichen Glückwunsch! Sie wissen nun, wie Sie mit Aspose.Slides für .NET Tab
 - Versuchen Sie, Aspose.Slides in ein größeres Projekt oder eine größere Anwendung zu integrieren.
 
 ## FAQ-Bereich
-1. **Kann ich Tabellenstile dynamisch ändern?**
-   - Ja, Sie können Tabelleneigenschaften im Code ändern, bevor Sie die Präsentation speichern.
-2. **Ist es möglich, mehr als zwei Zellen zusammenzuführen?**
-   - Absolut. Passen Sie die Indizes an in `MergeCells` für größere Bereiche.
-3. **Was passiert, wenn bei Aspose.Slides ein Laufzeitfehler auftritt?**
-   - Stellen Sie sicher, dass alle Abhängigkeiten korrekt installiert sind und überprüfen Sie [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) für Lösungen.
-4. **Wie kann ich Text in Tabellenzellen formatieren?**
-   - Verwenden Sie die `TextFrame` Eigenschaft einer Zelle, um Schriftarten, -größen und -farben anzuwenden.
-5. **Gibt es bei Aspose.Slides Einschränkungen hinsichtlich der Tabellengröße?**
-   - Obwohl Aspose.Slides große Präsentationen gut verarbeitet, testen Sie die Leistung immer mit Ihren spezifischen Datensätzen.
+
+**Kann ich Tabellenstile dynamisch ändern?**  
+Ja, Sie können Tabelleneigenschaften im Code ändern, bevor Sie die Präsentation speichern.
+
+**Ist es möglich, mehr als zwei Zellen zusammenzuführen?**  
+Absolut. Passen Sie die Indizes an in `MergeCells` für größere Bereiche.
+
+**Was passiert, wenn bei Aspose.Slides ein Laufzeitfehler auftritt?**  
+Stellen Sie sicher, dass alle Abhängigkeiten korrekt installiert sind und überprüfen Sie [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) für Lösungen.
+
+**Wie kann ich Text in Tabellenzellen formatieren?**  
+Verwenden Sie die `TextFrame` Eigenschaft einer Zelle, um Schriftarten, -größen und -farben anzuwenden.
+
+**Gibt es bei Aspose.Slides Einschränkungen hinsichtlich der Tabellengröße?**  
+Obwohl Aspose.Slides große Präsentationen gut verarbeitet, testen Sie die Leistung immer mit Ihren spezifischen Datensätzen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

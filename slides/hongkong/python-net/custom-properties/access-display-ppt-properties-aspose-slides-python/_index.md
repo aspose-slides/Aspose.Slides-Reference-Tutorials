@@ -139,16 +139,20 @@ print("Name of Application: " + document_properties.name_of_application)
 
 ## 常見問題部分
 
-1. **我可以從受密碼保護的文件存取文件屬性嗎？**
-   - 是的，但你需要設置 `password` 參數輸入 `LoadOptions`。
-2. **如果 Aspose.Slides 沒有載入我的簡報怎麼辦？**
-   - 確保檔案路徑正確並檢查您的 Python 環境是否配置正確。
-3. **如果 pip 失敗，我該如何安裝 Aspose.Slides？**
-   - 驗證您的網路連接，確保您有足夠的權限，或嘗試使用虛擬環境。
-4. **Aspose.Slides 免費試用版有什麼限制嗎？**
-   - 免費試用可能會限制特定功能的使用；考慮購買許可證以獲得完全存取權。
-5. **如果我開發了新的用例，我該如何為社群做出貢獻？**
-   - 在論壇上分享你的經驗和程式碼片段，例如 [Aspose 的支援論壇](https://forum。aspose.com/c/slides/11).
+**我可以從受密碼保護的文件存取文件屬性嗎？**  
+是的，但你需要設置 `password` 參數輸入 `LoadOptions`。
+
+**如果 Aspose.Slides 沒有載入我的簡報怎麼辦？**  
+確保檔案路徑正確並檢查您的 Python 環境是否配置正確。
+
+**如果 pip 失敗，我該如何安裝 Aspose.Slides？**  
+驗證您的網路連接，確保您有足夠的權限，或嘗試使用虛擬環境。
+
+**Aspose.Slides 免費試用版有什麼限制嗎？**  
+免費試用可能會限制特定功能的使用；考慮購買許可證以獲得完全存取權。
+
+**如果我開發了新的用例，我該如何為社群做出貢獻？**  
+在論壇上分享你的經驗和程式碼片段，例如 [Aspose 的支援論壇](https://forum。aspose.com/c/slides/11).
 
 ## 資源
 

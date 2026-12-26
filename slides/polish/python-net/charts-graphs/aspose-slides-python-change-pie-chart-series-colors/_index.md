@@ -157,20 +157,20 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?** 
-   Używać `pip install aspose.slides` aby łatwo dodać go do swojego projektu.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby łatwo dodać go do swojego projektu.
 
-2. **Czy mogę zmienić kolor wielu punktów danych?**
-   Tak, powtórz punkty danych i zastosuj podobne metody dostosowywania.
+**Czy mogę zmienić kolor wielu punktów danych?**  
+Tak, powtórz punkty danych i zastosuj podobne metody dostosowywania.
 
-3. **Jakie typy wykresów można dostosować za pomocą Aspose.Slides?**
-   Oprócz wykresów kołowych, można także dostosowywać wykresy słupkowe, liniowe i inne.
+**Jakie typy wykresów można dostosować za pomocą Aspose.Slides?**  
+Oprócz wykresów kołowych, można także dostosowywać wykresy słupkowe, liniowe i inne.
 
-4. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   Poproś o to [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Poproś o to [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
 ## Zasoby
 

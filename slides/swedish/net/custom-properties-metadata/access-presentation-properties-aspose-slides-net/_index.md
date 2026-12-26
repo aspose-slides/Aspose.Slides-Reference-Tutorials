@@ -134,16 +134,20 @@ Testa gärna att implementera den här metoden i ditt nästa projekt och dela me
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag fel när jag laddar egenskaper?**
-   - Se till att filsökvägen är korrekt och att laddningsalternativen är korrekt inställda.
-2. **Kan jag använda Aspose.Slides med andra .NET-ramverk?**
-   - Ja, den stöder flera versioner av .NET Framework.
-3. **Är det säkert att komma åt metadata utan lösenord?**
-   - Den här metoden fokuserar endast på att läsa egenskaper och kompromissa inte med filsäkerheten.
-4. **Vilka prestandafördelar erbjuder den här funktionen?**
-   - Det minskar minnesanvändningen genom att ladda minimalt med data som behövs för din uppgift.
-5. **Hur kasserar jag objekt korrekt i Aspose.Slides?**
-   - Använd `Dispose` metod eller `using` uttalanden för att frigöra resurser effektivt.
+**Hur hanterar jag fel när jag laddar egenskaper?**  
+Se till att filsökvägen är korrekt och att laddningsalternativen är korrekt inställda.
+
+**Kan jag använda Aspose.Slides med andra .NET-ramverk?**  
+Ja, den stöder flera versioner av .NET Framework.
+
+**Är det säkert att komma åt metadata utan lösenord?**  
+Den här metoden fokuserar endast på att läsa egenskaper och kompromissa inte med filsäkerheten.
+
+**Vilka prestandafördelar erbjuder den här funktionen?**  
+Det minskar minnesanvändningen genom att ladda minimalt med data som behövs för din uppgift.
+
+**Hur kasserar jag objekt korrekt i Aspose.Slides?**  
+Använd `Dispose` metod eller `using` uttalanden för att frigöra resurser effektivt.
 
 ## Resurser
 

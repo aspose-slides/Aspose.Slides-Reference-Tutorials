@@ -154,20 +154,20 @@ Seguendo questo tutorial, hai imparato a personalizzare le proprietà dei font p
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria per creare, modificare e gestire le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria per creare, modificare e gestire le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
 
-2. **Come posso applicare diversi stili di carattere alla tabella dei dati del mio grafico?**
-   - Utilizzare il `font_name` proprietà all'interno `portion_format` per impostare font specifici come Arial o Times New Roman.
+**Come posso applicare diversi stili di carattere alla tabella dei dati del mio grafico?**  
+Utilizzare il `font_name` proprietà all'interno `portion_format` per impostare font specifici come Arial o Times New Roman.
 
-3. **Posso usare Aspose.Slides gratuitamente?**
-   - È possibile scaricare e utilizzare una versione di prova con limitazioni. È disponibile una licenza temporanea per un utilizzo prolungato durante lo sviluppo.
+**Posso usare Aspose.Slides gratuitamente?**  
+È possibile scaricare e utilizzare una versione di prova con limitazioni. È disponibile una licenza temporanea per un utilizzo prolungato durante lo sviluppo.
 
-4. **È possibile cambiare il colore del carattere delle tabelle dei dati dei grafici?**
-   - Sì, regolare `portion_format.fill_format.fill_type` e impostare i colori desiderati utilizzando i valori RGB.
+**È possibile cambiare il colore del carattere delle tabelle dei dati dei grafici?**  
+Sì, regolare `portion_format.fill_format.fill_type` e impostare i colori desiderati utilizzando i valori RGB.
 
-5. **Come gestisco gli errori durante la personalizzazione dei font in Aspose.Slides?**
-   - Assicurarsi che tutte le proprietà siano correttamente referenziate e inizializzate prima di applicarle. Verificare la presenza di aggiornamenti o patch per la libreria se i problemi persistono.
+**Come gestisco gli errori durante la personalizzazione dei font in Aspose.Slides?**  
+Assicurarsi che tutte le proprietà siano correttamente referenziate e inizializzate prima di applicarle. Verificare la presenza di aggiornamenti o patch per la libreria se i problemi persistono.
 
 ## Risorse
 

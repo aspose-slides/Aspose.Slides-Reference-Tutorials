@@ -155,20 +155,20 @@ Untuk memperdalam pemahaman Anda, jelajahi lebih banyak fitur Aspose.Slides deng
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan node SmartArt saya diperbarui dengan benar?**
-   Pastikan untuk mengulangi setiap node, mengambil propertinya, dan memperbaruinya sesuai kebutuhan dalam struktur loop.
+**Bagaimana cara memastikan node SmartArt saya diperbarui dengan benar?**  
+Pastikan untuk mengulangi setiap node, mengambil propertinya, dan memperbaruinya sesuai kebutuhan dalam struktur loop.
 
-2. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   Ya, ia dirancang untuk mengelola berkas besar secara efektif; namun, mengoptimalkan kode Anda untuk kinerja sangatlah penting.
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, ia dirancang untuk mengelola berkas besar secara efektif; namun, mengoptimalkan kode Anda untuk kinerja sangatlah penting.
 
-3. **Bagaimana jika bentuk SmartArt saya tidak dikenali oleh Aspose.Slides?**
-   Pastikan Anda menggunakan versi Aspose.Slides yang benar yang mendukung fitur PowerPoint yang Anda butuhkan.
+**Bagaimana jika bentuk SmartArt saya tidak dikenali oleh Aspose.Slides?**  
+Pastikan Anda menggunakan versi Aspose.Slides yang benar yang mendukung fitur PowerPoint yang Anda butuhkan.
 
-4. **Bagaimana cara menyesuaikan tampilan bentuk SmartArt?**
-   Gunakan metode yang disediakan oleh `ISmartArt` untuk mengubah gaya, warna, dan tata letak secara terprogram.
+**Bagaimana cara menyesuaikan tampilan bentuk SmartArt?**  
+Gunakan metode yang disediakan oleh `ISmartArt` untuk mengubah gaya, warna, dan tata letak secara terprogram.
 
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   Mengunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas dan profesional.
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas dan profesional.
 
 ## Sumber daya
 

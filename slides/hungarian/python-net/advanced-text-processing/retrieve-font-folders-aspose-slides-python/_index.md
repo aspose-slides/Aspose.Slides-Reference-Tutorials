@@ -117,17 +117,20 @@ Ebben az oktatóanyagban bemutattuk, hogyan lehet betűtípus-mappákat lekérni
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony függvénykönyvtár PowerPoint fájlok kezeléséhez különféle programozási környezetekben, beleértve a Pythont is.
-   
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a könyvtár letöltéséhez és beállításához.
-3. **Csak az egyéni betűtípus-mappákat tudom letölteni?**
-   - Igen, külső betűtípusokhoz igazított specifikus API-hívások használatával.
-4. **Szükségem van licencre a teljes funkcionalitáshoz?**
-   - Az ingyenes próbaverzió vagy az ideiglenes licenc korlátozott hozzáférést biztosít; a funkciók teljes körű használatához vásárlás szükséges.
-5. **Mit tegyek, ha egy betűtípus nem töltődik be megfelelően?**
-   - Ellenőrizd a könyvtár elérési útjait, és győződj meg arról, hogy minden függőség megfelelően van konfigurálva.
+**Mi az Aspose.Slides?**  
+Egy hatékony függvénykönyvtár PowerPoint fájlok kezeléséhez különféle programozási környezetekben, beleértve a Pythont is.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a könyvtár letöltéséhez és beállításához.
+
+**Csak az egyéni betűtípus-mappákat tudom letölteni?**  
+Igen, külső betűtípusokhoz igazított specifikus API-hívások használatával.
+
+**Szükségem van licencre a teljes funkcionalitáshoz?**  
+Az ingyenes próbaverzió vagy az ideiglenes licenc korlátozott hozzáférést biztosít; a funkciók teljes körű használatához vásárlás szükséges.
+
+**Mit tegyek, ha egy betűtípus nem töltődik be megfelelően?**  
+Ellenőrizd a könyvtár elérési útjait, és győződj meg arról, hogy minden függőség megfelelően van konfigurálva.
 
 ## Erőforrás
 

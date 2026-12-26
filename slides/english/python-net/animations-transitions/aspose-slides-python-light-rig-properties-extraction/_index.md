@@ -155,16 +155,20 @@ Ready to take action? Try implementing this solution in your next project!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Python used for?**
-   - It's a library that allows manipulation of PowerPoint files programmatically using Python.
-2. **How do I handle large presentations efficiently?**
-   - Use memory management techniques and process slides in batches to conserve resources.
-3. **Can I modify multiple 3D shapes at once?**
-   - Yes, iterate over the shape collection to apply changes to each 3D formatted shape.
-4. **What if my presentation doesn't load correctly?**
-   - Ensure your file path is correct and that Aspose.Slides is properly installed.
-5. **How do I change light rig properties programmatically?**
-   - Use the `three_d_format` object methods to set new lighting configurations as needed.
+**What is Aspose.Slides for Python used for?**  
+It's a library that allows manipulation of PowerPoint files programmatically using Python.
+
+**How do I handle large presentations efficiently?**  
+Use memory management techniques and process slides in batches to conserve resources.
+
+**Can I modify multiple 3D shapes at once?**  
+Yes, iterate over the shape collection to apply changes to each 3D formatted shape.
+
+**What if my presentation doesn't load correctly?**  
+Ensure your file path is correct and that Aspose.Slides is properly installed.
+
+**How do I change light rig properties programmatically?**  
+Use the `three_d_format` object methods to set new lighting configurations as needed.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

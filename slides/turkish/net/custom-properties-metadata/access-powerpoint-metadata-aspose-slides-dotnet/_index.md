@@ -134,16 +134,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak yerleşik sunum özelliklerine n
 - Sunumlarınızı programatik olarak daha da geliştirmek için Aspose.Slides'ın diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında PowerPoint dosyalarını yönetmelerine, sunumlar oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
-2. **Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi NuGet Paket Yöneticisi aracılığıyla veya yukarıda verilen .NET CLI komutlarını kullanarak yükleyin.
-3. **PPTX dosyalarındaki özel özelliklere erişebilir miyim?**
-   - Evet, Aspose.Slides hem yerleşik hem de özel belge özelliklerine erişimi destekler.
-4. **Sunum özelliklerine erişim için bazı yaygın kullanım durumları nelerdir?**
-   - Belge sürüm takibi, meta veri analizi veya diğer kurumsal sistemlerle entegrasyon için kullanın.
-5. **Aspose.Slides'ın ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**
-   - Ücretsiz deneme sürümü özellikleri test etmenize olanak tanır ancak çıktı dosyalarında filigran gibi kullanım kısıtlamaları olabilir.
+
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PowerPoint dosyalarını yönetmelerine, sunumlar oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
+
+**Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi NuGet Paket Yöneticisi aracılığıyla veya yukarıda verilen .NET CLI komutlarını kullanarak yükleyin.
+
+**PPTX dosyalarındaki özel özelliklere erişebilir miyim?**  
+Evet, Aspose.Slides hem yerleşik hem de özel belge özelliklerine erişimi destekler.
+
+**Sunum özelliklerine erişim için bazı yaygın kullanım durumları nelerdir?**  
+Belge sürüm takibi, meta veri analizi veya diğer kurumsal sistemlerle entegrasyon için kullanın.
+
+**Aspose.Slides'ın ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**  
+Ücretsiz deneme sürümü özellikleri test etmenize olanak tanır ancak çıktı dosyalarında filigran gibi kullanım kısıtlamaları olabilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/)

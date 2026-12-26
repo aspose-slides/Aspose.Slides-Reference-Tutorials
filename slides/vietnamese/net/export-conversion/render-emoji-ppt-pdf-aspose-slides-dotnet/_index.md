@@ -131,16 +131,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thực hiện và xem các
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi những định dạng nào bằng Aspose.Slides cho .NET?**
-   - Bên cạnh PDF, Aspose.Slides còn hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, XPS, hình ảnh, v.v.
-2. **Tôi có thể sử dụng Aspose.Slides trên nhiều nền tảng không?**
-   - Có, nó tương thích với Windows, Linux và macOS thông qua .NET Core.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như xử lý đối tượng và xử lý hàng loạt.
-4. **Có bất kỳ hạn chế nào khi chuyển đổi biểu tượng cảm xúc sang PDF không?**
-   - Nói chung là không; Aspose.Slides hiển thị chính xác các biểu tượng cảm xúc hiện đại trên nhiều phông chữ và nền tảng khác nhau.
-5. **Một số vấn đề thường gặp khi chuyển đổi tập tin là gì?**
-   - Lỗi đường dẫn tệp, thiếu phụ thuộc hoặc định dạng tệp không đúng là những thách thức thường gặp.
+**Tôi có thể chuyển đổi những định dạng nào bằng Aspose.Slides cho .NET?**  
+Bên cạnh PDF, Aspose.Slides còn hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, XPS, hình ảnh, v.v.
+
+**Tôi có thể sử dụng Aspose.Slides trên nhiều nền tảng không?**  
+Có, nó tương thích với Windows, Linux và macOS thông qua .NET Core.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như xử lý đối tượng và xử lý hàng loạt.
+
+**Có bất kỳ hạn chế nào khi chuyển đổi biểu tượng cảm xúc sang PDF không?**  
+Nói chung là không; Aspose.Slides hiển thị chính xác các biểu tượng cảm xúc hiện đại trên nhiều phông chữ và nền tảng khác nhau.
+
+**Một số vấn đề thường gặp khi chuyển đổi tập tin là gì?**  
+Lỗi đường dẫn tệp, thiếu phụ thuộc hoặc định dạng tệp không đúng là những thách thức thường gặp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

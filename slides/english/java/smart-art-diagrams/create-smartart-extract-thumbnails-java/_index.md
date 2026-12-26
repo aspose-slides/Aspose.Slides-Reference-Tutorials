@@ -146,16 +146,21 @@ We've covered how to create a SmartArt graphic in a presentation using Aspose.Sl
 We encourage you to experiment with these capabilities and discover how they can best serve your needs!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Java?**
-   - You can install it via Maven, Gradle, or direct download as shown in the setup section.
-2. **Can I customize the layout of SmartArt shapes?**
-   - Yes, Aspose.Slides supports various layouts like BasicCycle, which you can explore further in its documentation.
-3. **What are some common issues when extracting thumbnails?**
-   - Common problems include incorrect file paths or permission errors; ensure your output directory is correctly set up.
-4. **Is it possible to use this feature with other Java frameworks?**
-   - Absolutely! Aspose.Slides can be integrated into any Java project, regardless of the framework used.
-5. **How do I handle large presentations efficiently?**
-   - Consider breaking down tasks and properly disposing of objects after processing to manage memory usage effectively.
+
+**How do I install Aspose.Slides for Java?**  
+You can install it via Maven, Gradle, or direct download as shown in the setup section.
+
+**Can I customize the layout of SmartArt shapes?**  
+Yes, Aspose.Slides supports various layouts like BasicCycle, which you can explore further in its documentation.
+
+**What are some common issues when extracting thumbnails?**  
+Common problems include incorrect file paths or permission errors; ensure your output directory is correctly set up.
+
+**Is it possible to use this feature with other Java frameworks?**  
+Absolutely! Aspose.Slides can be integrated into any Java project, regardless of the framework used.
+
+**How do I handle large presentations efficiently?**  
+Consider breaking down tasks and properly disposing of objects after processing to manage memory usage effectively.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

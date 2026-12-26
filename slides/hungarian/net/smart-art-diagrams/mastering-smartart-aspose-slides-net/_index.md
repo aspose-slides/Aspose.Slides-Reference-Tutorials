@@ -127,16 +127,21 @@ Kísérletezz tovább más elrendezéstípusok felfedezésével és a SmartArt-g
 Miért ne próbálnád ki ezeket a technikákat a következő prezentációdban is? Oszd meg az eredményeidet vagy a felmerült kihívásokat – örömmel hallunk felőled!
 
 ## GYIK szekció
-1. **Mi a különbség a BasicBlockList és a BasicProcess elrendezések között?**
-   - `BasicBlockList` ideális egyszerű felsorolásjelekhez, míg `BasicProcess` lépésről lépésre haladó folyamatoknak felel meg.
-2. **Módosíthatom a SmartArt színeit az Aspose.Slides segítségével?**
-   - Igen, a színeket testreszabhatja a SmartArt objektum tulajdonságain keresztül.
-3. **Hogyan biztosíthatom az optimális teljesítményt nagyméretű prezentációk szerkesztése közben?**
-   - A hatékonyság fenntartása érdekében megfelelően szabadulj meg az objektumoktól, és figyeld a memóriahasználatot.
-4. **Szükséges licenc az Aspose.Slides minden felhasználásához?**
-   - Nem próba, kereskedelmi célú felhasználáshoz ideiglenes vagy teljes licenc szükséges.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
+
+**Mi a különbség a BasicBlockList és a BasicProcess elrendezések között?**  
+`BasicBlockList` ideális egyszerű felsorolásjelekhez, míg `BasicProcess` lépésről lépésre haladó folyamatoknak felel meg.
+
+**Módosíthatom a SmartArt színeit az Aspose.Slides segítségével?**  
+Igen, a színeket testreszabhatja a SmartArt objektum tulajdonságain keresztül.
+
+**Hogyan biztosíthatom az optimális teljesítményt nagyméretű prezentációk szerkesztése közben?**  
+A hatékonyság fenntartása érdekében megfelelően szabadulj meg az objektumoktól, és figyeld a memóriahasználatot.
+
+**Szükséges licenc az Aspose.Slides minden felhasználásához?**  
+Nem próba, kereskedelmi célú felhasználáshoz ideiglenes vagy teljes licenc szükséges.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/slides/net/

@@ -169,16 +169,21 @@ Teraz wiesz, jak dodać klatkę wideo do slajdu programu PowerPoint za pomocą *
 Podejmij ryzyko i zacznij wdrażać te udoskonalenia w swojej następnej prezentacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie prezentacji PowerPoint przy użyciu języka Python.
-2. **Jak obsługiwać duże pliki wideo za pomocą Aspose.Slides?**
-   - Zoptymalizuj rozmiar pliku wideo i wykorzystaj efektywne techniki zarządzania pamięcią.
-3. **Czy mogę dodać wiele filmów do jednego slajdu?**
-   - Tak, możesz dodać wiele klatek wideo według potrzeb, dzwoniąc `add_video_frame` wielokrotnie.
-4. **Jak radzić sobie z licencjonowaniem wideo w prezentacjach?**
-   - Upewnij się, że wszelkie wykorzystywane treści multimedialne są zgodne z obowiązującymi zasadami dotyczącymi praw autorskich i użytkowania.
-5. **Czy Aspose.Slides można zintegrować z aplikacjami internetowymi?**
-   - Tak, można go włączyć do oprogramowania bazującego na Pythonie w celu generowania prezentacji „w locie”.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe tworzenie prezentacji PowerPoint przy użyciu języka Python.
+
+**Jak obsługiwać duże pliki wideo za pomocą Aspose.Slides?**  
+Zoptymalizuj rozmiar pliku wideo i wykorzystaj efektywne techniki zarządzania pamięcią.
+
+**Czy mogę dodać wiele filmów do jednego slajdu?**  
+Tak, możesz dodać wiele klatek wideo według potrzeb, dzwoniąc `add_video_frame` wielokrotnie.
+
+**Jak radzić sobie z licencjonowaniem wideo w prezentacjach?**  
+Upewnij się, że wszelkie wykorzystywane treści multimedialne są zgodne z obowiązującymi zasadami dotyczącymi praw autorskich i użytkowania.
+
+**Czy Aspose.Slides można zintegrować z aplikacjami internetowymi?**  
+Tak, można go włączyć do oprogramowania bazującego na Pythonie w celu generowania prezentacji „w locie”.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

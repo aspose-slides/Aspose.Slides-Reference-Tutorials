@@ -133,16 +133,20 @@ Siap untuk menerapkan keterampilan baru Anda? Terapkan solusi ini pada proyek An
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides`.
-2. **Bisakah saya mengonversi beberapa presentasi sekaligus?**
-   - Ya, ulangi file dan terapkan fungsi konversi.
-3. **Apa saja masalah umum selama konversi?**
-   - Pastikan jalur berkas benar dan dapat diakses; periksa izin saat menyimpan PDF.
-4. **Bagaimana cara mengoptimalkan kinerja dengan Aspose.Slides?**
-   - Kelola sumber daya secara efisien, tutup presentasi setelah digunakan, pertimbangkan pemrosesan paralel untuk konversi massal.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides`.
+
+**Bisakah saya mengonversi beberapa presentasi sekaligus?**  
+Ya, ulangi file dan terapkan fungsi konversi.
+
+**Apa saja masalah umum selama konversi?**  
+Pastikan jalur berkas benar dan dapat diakses; periksa izin saat menyimpan PDF.
+
+**Bagaimana cara mengoptimalkan kinerja dengan Aspose.Slides?**  
+Kelola sumber daya secara efisien, tutup presentasi setelah digunakan, pertimbangkan pemrosesan paralel untuk konversi massal.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

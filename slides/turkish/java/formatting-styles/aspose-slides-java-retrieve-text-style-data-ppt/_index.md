@@ -159,20 +159,20 @@ Bu teknikleri denemenizi ve Aspose.Slides'ın ek özelliklerini keşfetmenizi ö
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java kullanarak PowerPoint sunumlarının kapsamlı bir şekilde düzenlenmesini sağlayan güçlü bir kütüphane.
-   
-2. **Projem için Aspose.Slides'ı nasıl kurarım?**
-   - Maven veya Gradle bağımlılıklarını kullanın veya doğrudan Aspose web sitesinden indirin.
+**Java için Aspose.Slides nedir?**  
+Java kullanarak PowerPoint sunumlarının kapsamlı bir şekilde düzenlenmesini sağlayan güçlü bir kütüphane.
 
-3. **Etkili metin stili verileriyle neler yapabilirim?**
-   - Sunum slaytlarınızı özel ihtiyaçlarınıza uyacak şekilde programlı bir şekilde özelleştirin ve biçimlendirin.
+**Projem için Aspose.Slides'ı nasıl kurarım?**  
+Maven veya Gradle bağımlılıklarını kullanın veya doğrudan Aspose web sitesinden indirin.
 
-4. **Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcuttur; sürekli kullanım için satın almayı veya geçici lisans edinmeyi düşünebilirsiniz.
+**Etkili metin stili verileriyle neler yapabilirim?**  
+Sunum slaytlarınızı özel ihtiyaçlarınıza uyacak şekilde programlı bir şekilde özelleştirin ve biçimlendirin.
 
-5. **Sunumlarla çalışırken performansı nasıl optimize edebilirim?**
-   - Sunum nesnelerini derhal elden çıkarın ve bellek kullanımını etkili bir şekilde yönetin.
+**Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur; sürekli kullanım için satın almayı veya geçici lisans edinmeyi düşünebilirsiniz.
+
+**Sunumlarla çalışırken performansı nasıl optimize edebilirim?**  
+Sunum nesnelerini derhal elden çıkarın ve bellek kullanımını etkili bir şekilde yönetin.
 
 ## Kaynaklar
 

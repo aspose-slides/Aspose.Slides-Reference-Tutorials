@@ -125,16 +125,21 @@ print("Duotone effective color2: " + str(duotone_effective.color2))
 - 考慮自動建立定期報告或更新的簡報。
 
 ## 常見問題部分
-1. **如何開始使用 Aspose.Slides？**
-   - 透過 pip 安裝並探索 [文件](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南。
-2. **我可以在所有幻燈片類型上使用雙色調效果嗎？**
-   - 雙色調效果適用於以圖片填滿格式設定背景影像的幻燈片。
-3. **如果我的簡報無法正確顯示顏色怎麼辦？**
-   - 確保您的簡報文件格式正確並支援所需的功能。
-4. **如何延長免費試用許可證？**
-   - 考慮購買臨時或完整許可證以供延長使用。
-5. **如果我遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區援助和專家建議。
+
+**如何開始使用 Aspose.Slides？**  
+透過 pip 安裝並探索 [文件](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南。
+
+**我可以在所有幻燈片類型上使用雙色調效果嗎？**  
+雙色調效果適用於以圖片填滿格式設定背景影像的幻燈片。
+
+**如果我的簡報無法正確顯示顏色怎麼辦？**  
+確保您的簡報文件格式正確並支援所需的功能。
+
+**如何延長免費試用許可證？**  
+考慮購買臨時或完整許可證以供延長使用。
+
+**如果我遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區援助和專家建議。
 
 ## 資源
 - **文件**： [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

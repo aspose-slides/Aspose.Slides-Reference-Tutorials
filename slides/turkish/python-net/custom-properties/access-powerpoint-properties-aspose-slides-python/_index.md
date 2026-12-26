@@ -129,16 +129,21 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için sunumları programl�
 Sağlanan kodu denemekten ve projelerinize entegre etmekten çekinmeyin!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - Python ortamlarında PowerPoint dosyalarının düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Birini talep edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz.
-4. **Sunum özelliklerine erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolu hataları ve kütüphane kurulum sorunları.
-5. **Aspose.Slides'ı mevcut Python projeme nasıl entegre edebilirim?**
-   - Pip aracılığıyla kurulumu yapın ve bu kılavuzda belirtilen kurulum adımlarını izleyin.
+
+**Python için Aspose.Slides nedir?**  
+Python ortamlarında PowerPoint dosyalarının düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Birini talep edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz.
+
+**Sunum özelliklerine erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolu hataları ve kütüphane kurulum sorunları.
+
+**Aspose.Slides'ı mevcut Python projeme nasıl entegre edebilirim?**  
+Pip aracılığıyla kurulumu yapın ve bu kılavuzda belirtilen kurulum adımlarını izleyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

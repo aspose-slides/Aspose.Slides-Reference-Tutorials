@@ -230,8 +230,8 @@ A következő lépések közé tartozik a különböző táblázatelrendezések,
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides Pythont?**
-   - Használat `pip install aspose.slides` hogy gyorsan beállítsa a környezetét.
+**Hogyan telepíthetem az Aspose.Slides Pythont?**  
+Használat `pip install aspose.slides` hogy gyorsan beállítsa a környezetét.
 
-2. **Formázhatok szöveget az alakzatokon belül?**
-   - Igen, különféle formájú szöveget adhatsz hozzá és formázhatsz a fontos pontok kiemelése érdekében.
+**Formázhatok szöveget az alakzatokon belül?**  
+Igen, különféle formájú szöveget adhatsz hozzá és formázhatsz a fontos pontok kiemelése érdekében.

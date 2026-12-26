@@ -177,16 +177,20 @@ Dans ce tutoriel, vous avez appris à créer et personnaliser des graphiques en 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides ?**
-   - Utiliser `pip install aspose.slides` pour installer le package.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou d'acheter une licence complète pour bénéficier de toutes les fonctionnalités.
-3. **Quels types de graphiques sont pris en charge par Aspose.Slides ?**
-   - Une large gamme comprenant des graphiques à barres, à courbes, à secteurs et à nuages de points.
-4. **Comment personnaliser les marqueurs de graphique ?**
-   - Utilisez le `marker` propriété pour définir la taille et le type de symbole.
-5. **Existe-t-il des limitations lors de l’utilisation d’Aspose.Slides avec Python ?**
-   - Les performances peuvent varier en fonction des ressources système et de la complexité de la présentation. Optimisez vos performances en suivant les bonnes pratiques décrites dans ce guide.
+**Comment installer Aspose.Slides ?**  
+Utiliser `pip install aspose.slides` pour installer le package.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou d'acheter une licence complète pour bénéficier de toutes les fonctionnalités.
+
+**Quels types de graphiques sont pris en charge par Aspose.Slides ?**  
+Une large gamme comprenant des graphiques à barres, à courbes, à secteurs et à nuages de points.
+
+**Comment personnaliser les marqueurs de graphique ?**  
+Utilisez le `marker` propriété pour définir la taille et le type de symbole.
+
+**Existe-t-il des limitations lors de l’utilisation d’Aspose.Slides avec Python ?**  
+Les performances peuvent varier en fonction des ressources système et de la complexité de la présentation. Optimisez vos performances en suivant les bonnes pratiques décrites dans ce guide.
 
 ## Ressources
 

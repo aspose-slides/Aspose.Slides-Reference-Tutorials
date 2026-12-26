@@ -99,16 +99,22 @@ Postępując zgodnie z tym przewodnikiem, możesz skutecznie kompresować obrazy
 Poznaj więcej funkcji Aspose.Slides, aby jeszcze bardziej ulepszyć pliki prezentacji. Rozważ eksperymentowanie z różnymi formatami obrazów lub zautomatyzowanie procesu kompresji dla wielu slajdów.
 **Wypróbuj to**: Zacznij kompresować obrazy w swoich prezentacjach już dziś, wdrażając to rozwiązanie!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Biblioteka umożliwiająca programową pracę z prezentacjami PowerPoint.
-2. **Czy mogę skompresować wszystkie obrazy w prezentacji na raz?**
-   - Tak, przejrzyj wszystkie slajdy i klatki obrazów, aby zastosować kompresję.
-3. **Czy kompresja obrazu znacząco wpływa na jego jakość?**
-   - Jakość może ulec pewnemu pogorszeniu, dlatego należy wybrać rozdzielczość DPI, która równoważy rozmiar i przejrzystość.
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, ale dostęp do wszystkich funkcji wymaga zakupu licencji.
-5. **Jak obsługiwać wiele prezentacji jednocześnie?**
-   - Napisz skrypty, które będą przechodzić przez katalogi zawierające pliki programu PowerPoint w celu przetwarzania wsadowego.
+
+**Czym jest Aspose.Slides?**  
+Biblioteka umożliwiająca programową pracę z prezentacjami PowerPoint.
+
+**Czy mogę skompresować wszystkie obrazy w prezentacji na raz?**  
+Tak, przejrzyj wszystkie slajdy i klatki obrazów, aby zastosować kompresję.
+
+**Czy kompresja obrazu znacząco wpływa na jego jakość?**  
+Jakość może ulec pewnemu pogorszeniu, dlatego należy wybrać rozdzielczość DPI, która równoważy rozmiar i przejrzystość.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale dostęp do wszystkich funkcji wymaga zakupu licencji.
+
+**Jak obsługiwać wiele prezentacji jednocześnie?**  
+Napisz skrypty, które będą przechodzić przez katalogi zawierające pliki programu PowerPoint w celu przetwarzania wsadowego.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/python-net/)

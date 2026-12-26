@@ -130,16 +130,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menetapkan presentasi 
 Siap untuk mencobanya? Terapkan solusi ini dalam presentasi Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Apa itu "Read-Only Recommended"?**
-   - Ini menandai presentasi sebagai hanya-baca, mencegah penyuntingan namun tetap mengizinkan akses untuk melihat.
-2. **Apakah saya masih dapat mengedit presentasi yang direkomendasikan hanya-baca?**
-   - Ya, tetapi berfungsi sebagai isyarat visual untuk mencegah modifikasi yang tidak diinginkan.
-3. **Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**
-   - Jelajahi dokumentasi Aspose untuk API dan panduan integrasi yang disesuaikan dengan kebutuhan Anda.
-4. **Bagaimana jika saya mengalami masalah ketergantungan?**
-   - Periksa kembali file konfigurasi build Anda (Maven/Gradle) untuk entri yang benar.
-5. **Apakah ada pertimbangan kinerja saat menggunakan fitur ini?**
-   - Ya, kelola sumber daya secara efisien dengan membuang presentasi segera setelah digunakan.
+
+**Apa itu "Read-Only Recommended"?**  
+Ini menandai presentasi sebagai hanya-baca, mencegah penyuntingan namun tetap mengizinkan akses untuk melihat.
+
+**Apakah saya masih dapat mengedit presentasi yang direkomendasikan hanya-baca?**  
+Ya, tetapi berfungsi sebagai isyarat visual untuk mencegah modifikasi yang tidak diinginkan.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides dengan sistem lain?**  
+Jelajahi dokumentasi Aspose untuk API dan panduan integrasi yang disesuaikan dengan kebutuhan Anda.
+
+**Bagaimana jika saya mengalami masalah ketergantungan?**  
+Periksa kembali file konfigurasi build Anda (Maven/Gradle) untuk entri yang benar.
+
+**Apakah ada pertimbangan kinerja saat menggunakan fitur ini?**  
+Ya, kelola sumber daya secara efisien dengan membuang presentasi segera setelah digunakan.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

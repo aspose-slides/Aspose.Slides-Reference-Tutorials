@@ -146,16 +146,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationen weit
 
 ## FAQ-Bereich
 
-1. **Welche Python-Version eignet sich am besten für die Verwendung von Aspose.Slides?**
-   - Aus Kompatibilitätsgründen wird Python 3.6 oder höher empfohlen.
-2. **Kann ich Diagramme in vorhandenen PowerPoint-Dateien animieren?**
-   - Ja, Sie können vorhandene Präsentationen laden und ändern, wie in diesem Tutorial gezeigt.
-3. **Wie erhalte ich eine Lizenz für Aspose.Slides?**
-   - Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) oder erwerben Sie eine Volllizenz von ihrer Site.
-4. **Was passiert, wenn mein Diagramm nicht die erste Form auf der Folie ist?**
-   - Passen Sie die `shapes` Index, um Ihr spezifisches Diagramm anzusprechen.
-5. **Wie gehe ich mit Fehlern während der Animation um?**
-   - Stellen Sie sicher, dass Ihre Pfade und Indizes korrekt sind, und lesen Sie die Aspose-Dokumentation, um Tipps zur Fehlerbehebung zu erhalten.
+**Welche Python-Version eignet sich am besten für die Verwendung von Aspose.Slides?**  
+Aus Kompatibilitätsgründen wird Python 3.6 oder höher empfohlen.
+
+**Kann ich Diagramme in vorhandenen PowerPoint-Dateien animieren?**  
+Ja, Sie können vorhandene Präsentationen laden und ändern, wie in diesem Tutorial gezeigt.
+
+**Wie erhalte ich eine Lizenz für Aspose.Slides?**  
+Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) oder erwerben Sie eine Volllizenz von ihrer Site.
+
+**Was passiert, wenn mein Diagramm nicht die erste Form auf der Folie ist?**  
+Passen Sie die `shapes` Index, um Ihr spezifisches Diagramm anzusprechen.
+
+**Wie gehe ich mit Fehlern während der Animation um?**  
+Stellen Sie sicher, dass Ihre Pfade und Indizes korrekt sind, und lesen Sie die Aspose-Dokumentation, um Tipps zur Fehlerbehebung zu erhalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

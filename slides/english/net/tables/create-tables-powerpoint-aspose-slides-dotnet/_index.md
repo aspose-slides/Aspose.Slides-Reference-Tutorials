@@ -151,16 +151,21 @@ Congratulations! You now know how to create and customize tables in PowerPoint u
 - Try integrating Aspose.Slides into a larger project or application.
 
 ## FAQ Section
-1. **Can I change table styles dynamically?**
-   - Yes, you can modify table properties in code before saving the presentation.
-2. **Is it possible to merge more than two cells?**
-   - Absolutely. Adjust the indices in `MergeCells` for broader ranges.
-3. **What if I encounter a runtime error with Aspose.Slides?**
-   - Ensure all dependencies are correctly installed and check [Aspose's support forum](https://forum.aspose.com/c/slides/11) for solutions.
-4. **How can I format text within table cells?**
-   - Use the `TextFrame` property of a cell to apply font styles, sizes, and colors.
-5. **Are there limitations on table size with Aspose.Slides?**
-   - While Aspose.Slides handles large presentations well, always test performance with your specific data sets.
+
+**Can I change table styles dynamically?**  
+Yes, you can modify table properties in code before saving the presentation.
+
+**Is it possible to merge more than two cells?**  
+Absolutely. Adjust the indices in `MergeCells` for broader ranges.
+
+**What if I encounter a runtime error with Aspose.Slides?**  
+Ensure all dependencies are correctly installed and check [Aspose's support forum](https://forum.aspose.com/c/slides/11) for solutions.
+
+**How can I format text within table cells?**  
+Use the `TextFrame` property of a cell to apply font styles, sizes, and colors.
+
+**Are there limitations on table size with Aspose.Slides?**  
+While Aspose.Slides handles large presentations well, always test performance with your specific data sets.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

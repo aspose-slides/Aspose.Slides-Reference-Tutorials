@@ -126,16 +126,20 @@ Redo att testa det? Fördjupa dig i koden och börja anpassa dina presentationer
 
 ## FAQ-sektion
 
-1. **Kan jag justera transparensen i flera tabeller samtidigt?**
-   - Ja, iterera över alla tabellformer i en bild och tillämpa transparensinställningen individuellt.
-2. **Vad händer om min tabell inte är den andra formen på min bild?**
-   - Justera indexet så att det matchar tabellens position eller loopa igenom `pres.slides[0].shapes` för att lokalisera den dynamiskt.
-3. **Hur påverkar ändring av transparens utskriften?**
-   - Transparens kanske inte syns i tryck; kontrollera att det tryckta innehållet är tydligt genom att testa det i förväg.
-4. **Kan jag återställa en tabell till full opacitet senare?**
-   - Ja, sätt tillbaka transparensvärdet till 0 för full opacitet.
-5. **Vilka andra anpassningsalternativ finns tillgängliga med Aspose.Slides?**
-   - Utforska funktioner som storleksändring av former, textformatering och bildövergångar för att ytterligare berika dina presentationer.
+**Kan jag justera transparensen i flera tabeller samtidigt?**  
+Ja, iterera över alla tabellformer i en bild och tillämpa transparensinställningen individuellt.
+
+**Vad händer om min tabell inte är den andra formen på min bild?**  
+Justera indexet så att det matchar tabellens position eller loopa igenom `pres.slides[0].shapes` för att lokalisera den dynamiskt.
+
+**Hur påverkar ändring av transparens utskriften?**  
+Transparens kanske inte syns i tryck; kontrollera att det tryckta innehållet är tydligt genom att testa det i förväg.
+
+**Kan jag återställa en tabell till full opacitet senare?**  
+Ja, sätt tillbaka transparensvärdet till 0 för full opacitet.
+
+**Vilka andra anpassningsalternativ finns tillgängliga med Aspose.Slides?**  
+Utforska funktioner som storleksändring av former, textformatering och bildövergångar för att ytterligare berika dina presentationer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -131,16 +131,20 @@ Aprendiste a convertir presentaciones de PowerPoint con emojis a PDF con Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué formatos puedo convertir usando Aspose.Slides para .NET?**
-   - Además de PDF, Aspose.Slides admite varios formatos, incluidos PPTX, XPS, imágenes y más.
-2. **¿Puedo usar Aspose.Slides en múltiples plataformas?**
-   - Sí, es compatible con Windows, Linux y macOS a través de .NET Core.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice técnicas de gestión de memoria, como la eliminación de objetos y el procesamiento por lotes.
-4. **¿Existen limitaciones para representar emojis en PDF?**
-   - Generalmente no; Aspose.Slides reproduce con precisión emojis modernos en diferentes fuentes y plataformas.
-5. **¿Cuáles son algunos problemas comunes al convertir archivos?**
-   - Los errores de ruta de archivo, dependencias faltantes o formatos de archivo incorrectos son desafíos típicos.
+**¿Qué formatos puedo convertir usando Aspose.Slides para .NET?**  
+Además de PDF, Aspose.Slides admite varios formatos, incluidos PPTX, XPS, imágenes y más.
+
+**¿Puedo usar Aspose.Slides en múltiples plataformas?**  
+Sí, es compatible con Windows, Linux y macOS a través de .NET Core.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice técnicas de gestión de memoria, como la eliminación de objetos y el procesamiento por lotes.
+
+**¿Existen limitaciones para representar emojis en PDF?**  
+Generalmente no; Aspose.Slides reproduce con precisión emojis modernos en diferentes fuentes y plataformas.
+
+**¿Cuáles son algunos problemas comunes al convertir archivos?**  
+Los errores de ruta de archivo, dependencias faltantes o formatos de archivo incorrectos son desafíos típicos.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

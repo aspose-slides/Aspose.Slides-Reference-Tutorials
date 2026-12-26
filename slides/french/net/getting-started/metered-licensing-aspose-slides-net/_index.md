@@ -144,16 +144,20 @@ Pourquoi ne pas essayer d'implémenter des licences mesurées dans votre prochai
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une licence mesurée ?**
-   - Il vous permet de payer en fonction de votre consommation réelle, optimisant ainsi les coûts en évitant la surconsommation.
-2. **Comment obtenir une licence temporaire pour Aspose.Slides ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions.
-3. **Les licences mesurées peuvent-elles être utilisées avec d’autres produits Aspose ?**
-   - Oui, des fonctionnalités similaires sont disponibles sur différentes API Aspose pour différentes plates-formes.
-4. **Que se passe-t-il si mes limites d’API sont dépassées ?**
-   - L'utilisation sera interrompue jusqu'à votre prochain cycle de facturation ou une fois que des ressources supplémentaires seront allouées.
-5. **Comment puis-je résoudre les problèmes liés aux licences mesurées ?**
-   - Vérifiez la validité de vos clés et surveillez l’utilisation de l’API pour identifier les problèmes potentiels.
+**Qu'est-ce qu'une licence mesurée ?**  
+Il vous permet de payer en fonction de votre consommation réelle, optimisant ainsi les coûts en évitant la surconsommation.
+
+**Comment obtenir une licence temporaire pour Aspose.Slides ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions.
+
+**Les licences mesurées peuvent-elles être utilisées avec d’autres produits Aspose ?**  
+Oui, des fonctionnalités similaires sont disponibles sur différentes API Aspose pour différentes plates-formes.
+
+**Que se passe-t-il si mes limites d’API sont dépassées ?**  
+L'utilisation sera interrompue jusqu'à votre prochain cycle de facturation ou une fois que des ressources supplémentaires seront allouées.
+
+**Comment puis-je résoudre les problèmes liés aux licences mesurées ?**  
+Vérifiez la validité de vos clés et surveillez l’utilisation de l’API pour identifier les problèmes potentiels.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

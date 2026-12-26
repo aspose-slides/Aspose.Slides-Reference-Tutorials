@@ -195,17 +195,17 @@ Sẵn sàng áp dụng kiến thức mới học được vào thực tế? Hãy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**  
-   Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và lưu bản trình bày PowerPoint bằng Java mà không cần dùng đến Microsoft Office.
-   
-2. **Tôi có thể sử dụng Aspose.Slides với bất kỳ phiên bản JDK nào không?**  
-   Hướng dẫn này sử dụng JDK16; tuy nhiên, bạn có thể kiểm tra [Tài liệu Aspose](https://docs.aspose.com/slides/java/) để tương thích với các phiên bản khác.
+**Aspose.Slides for Java là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và lưu bản trình bày PowerPoint bằng Java mà không cần dùng đến Microsoft Office.
 
-3. **Tôi có cần giấy phép để sử dụng Aspose.Slides không?**  
-   Có, cần có giấy phép để có đầy đủ chức năng. Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời cho mục đích thử nghiệm.
+**Tôi có thể sử dụng Aspose.Slides với bất kỳ phiên bản JDK nào không?**  
+Hướng dẫn này sử dụng JDK16; tuy nhiên, bạn có thể kiểm tra [Tài liệu Aspose](https://docs.aspose.com/slides/java/) để tương thích với các phiên bản khác.
 
-4. **Tôi phải xử lý các trường hợp ngoại lệ khi thao tác với bài thuyết trình như thế nào?**  
-   Sử dụng các khối try-catch của Java để quản lý các lỗi tiềm ẩn trong quá trình xử lý tệp và thao tác trình bày.
+**Tôi có cần giấy phép để sử dụng Aspose.Slides không?**  
+Có, cần có giấy phép để có đầy đủ chức năng. Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời cho mục đích thử nghiệm.
 
-5. **Aspose.Slides có thể được tích hợp vào các ứng dụng hiện có không?**  
-   Có, nó có thể dễ dàng tích hợp với nhiều ứng dụng Java khác nhau, nâng cao khả năng tự động hóa của PowerPoint.
+**Tôi phải xử lý các trường hợp ngoại lệ khi thao tác với bài thuyết trình như thế nào?**  
+Sử dụng các khối try-catch của Java để quản lý các lỗi tiềm ẩn trong quá trình xử lý tệp và thao tác trình bày.
+
+**Aspose.Slides có thể được tích hợp vào các ứng dụng hiện có không?**  
+Có, nó có thể dễ dàng tích hợp với nhiều ứng dụng Java khác nhau, nâng cao khả năng tự động hóa của PowerPoint.

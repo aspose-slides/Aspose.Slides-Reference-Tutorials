@@ -152,16 +152,21 @@ Ora hai imparato a nascondere gli elementi grafici non necessari in Aspose.Slide
 Pronti a portare le vostre capacità di presentazione a un livello superiore? Provate a implementare queste soluzioni oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a nascondere un asse specifico nel mio grafico?**
-   - Impostato `IsVisible` proprietà dell'asse desiderato a `false`.
-2. **Posso cambiare il colore delle etichette dati?**
-   - Sì, usa `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` per la personalizzazione.
-3. **Cosa succede se in seguito ho bisogno di visualizzare nuovamente le linee della griglia?**
-   - Semplicemente imposta `FillType` tornare a un'opzione visibile come `Solid`.
-4. **Come posso applicare queste personalizzazioni a più grafici in un'unica presentazione?**
-   - Ripeti su ogni diapositiva e applica le modifiche in modo simile.
-5. **Sono supportati altri tipi di grafici con opzioni di personalizzazione simili?**
-   - Sì, Aspose.Slides supporta vari tipi di grafici; per i dettagli, fare riferimento alla documentazione.
+
+**Come faccio a nascondere un asse specifico nel mio grafico?**  
+Impostato `IsVisible` proprietà dell'asse desiderato a `false`.
+
+**Posso cambiare il colore delle etichette dati?**  
+Sì, usa `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` per la personalizzazione.
+
+**Cosa succede se in seguito ho bisogno di visualizzare nuovamente le linee della griglia?**  
+Semplicemente imposta `FillType` tornare a un'opzione visibile come `Solid`.
+
+**Come posso applicare queste personalizzazioni a più grafici in un'unica presentazione?**  
+Ripeti su ogni diapositiva e applica le modifiche in modo simile.
+
+**Sono supportati altri tipi di grafici con opzioni di personalizzazione simili?**  
+Sì, Aspose.Slides supporta vari tipi di grafici; per i dettagli, fare riferimento alla documentazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

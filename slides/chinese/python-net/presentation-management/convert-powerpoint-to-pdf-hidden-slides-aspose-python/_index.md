@@ -103,16 +103,21 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 如需进一步探索，请尝试 Aspose.Slides 提供的其他功能，或将其与您的项目中的其他数据处理系统集成。别犹豫，在您的下一个项目中尝试实施此解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，允许您在 Python 应用程序中操作 PowerPoint 演示文稿。
-2. **如何安装 Aspose.Slides？**
-   - 使用命令 `pip install aspose。slides`.
-3. **我可以转换没有隐藏幻灯片的幻灯片吗？**
-   - 是的，只需设置 `pdf_options。show_hidden_slides = False`.
-4. **此功能是免费的吗？**
-   - 试用版功能有限。
-5. **如果转换失败我该怎么办？**
-   - 检查您的文件路径并确保您拥有有效的许可证（如果需要）。
+
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，允许您在 Python 应用程序中操作 PowerPoint 演示文稿。
+
+**如何安装 Aspose.Slides？**  
+使用命令 `pip install aspose。slides`.
+
+**我可以转换没有隐藏幻灯片的幻灯片吗？**  
+是的，只需设置 `pdf_options。show_hidden_slides = False`.
+
+**此功能是免费的吗？**  
+试用版功能有限。
+
+**如果转换失败我该怎么办？**  
+检查您的文件路径并确保您拥有有效的许可证（如果需要）。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

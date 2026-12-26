@@ -133,16 +133,20 @@ Prêt à mettre vos nouvelles compétences en pratique ? Mettez cette solution 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides`.
-2. **Puis-je convertir plusieurs présentations à la fois ?**
-   - Oui, parcourez les fichiers et appliquez la fonction de conversion.
-3. **Quels sont les problèmes courants lors de la conversion ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et accessibles ; vérifiez les autorisations lors de l’enregistrement des fichiers PDF.
-4. **Comment optimiser les performances avec Aspose.Slides ?**
-   - Gérez efficacement les ressources, fermez les présentations après utilisation, envisagez un traitement parallèle pour les conversions en masse.
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des références API.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides`.
+
+**Puis-je convertir plusieurs présentations à la fois ?**  
+Oui, parcourez les fichiers et appliquez la fonction de conversion.
+
+**Quels sont les problèmes courants lors de la conversion ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et accessibles ; vérifiez les autorisations lors de l’enregistrement des fichiers PDF.
+
+**Comment optimiser les performances avec Aspose.Slides ?**  
+Gérez efficacement les ressources, fermez les présentations après utilisation, envisagez un traitement parallèle pour les conversions en masse.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - **Documentation**: [Documentation Python des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

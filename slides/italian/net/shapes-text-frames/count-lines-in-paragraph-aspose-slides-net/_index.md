@@ -134,20 +134,20 @@ Pronti ad approfondire? Provate a implementare questa soluzione nel vostro pross
 
 ## Sezione FAQ
 
-1. **Cosa fa? `GetLinesCount()` Fare?**
-   - Restituisce il numero di righe all'interno di un paragrafo, in base alla dimensione e alla formattazione correnti della cornice di testo.
+**Cosa fa? `GetLinesCount()` Fare?**  
+Restituisce il numero di righe all'interno di un paragrafo, in base alla dimensione e alla formattazione correnti della cornice di testo.
 
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per esplorare tutte le funzionalità.
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per esplorare tutte le funzionalità.
 
-3. **Come posso modificare le dimensioni delle diapositive?**
-   - Regola le proprietà di larghezza e altezza delle forme o degli oggetti diapositiva all'interno della presentazione.
+**Come posso modificare le dimensioni delle diapositive?**  
+Regola le proprietà di larghezza e altezza delle forme o degli oggetti diapositiva all'interno della presentazione.
 
-4. **Cosa devo fare se il conteggio delle righe non è corretto?**
-   - Controllare la formattazione del testo, ad esempio la dimensione del carattere e la spaziatura dei paragrafi, che possono influire sul calcolo delle righe.
+**Cosa devo fare se il conteggio delle righe non è corretto?**  
+Controllare la formattazione del testo, ad esempio la dimensione del carattere e la spaziatura dei paragrafi, che possono influire sul calcolo delle righe.
 
-5. **Aspose.Slides è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta un'ampia gamma di framework .NET, tra cui .NET Core e .NET 5+.
+**Aspose.Slides è compatibile con tutte le versioni di .NET?**  
+Sì, supporta un'ampia gamma di framework .NET, tra cui .NET Core e .NET 5+.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

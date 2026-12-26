@@ -107,16 +107,21 @@ Aspose.Slides Python kullanarak PowerPoint'te şekil küçük resimlerinin nası
 Başlamaya hazır mısınız? Deneyin ve bugün PowerPoint sunumlarınızı nasıl geliştirebileceğinizi görün!
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için bir kütüphane.
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
-3. **Sunumumda birden fazla slayt olması durumunda ne yapmalıyım?**
-   - Tekrarla `presentation.slides` ve küçük resim oluşturma mantığını buna göre uygulayın.
-4. **Küçük resimleri kaydetmek için hangi formatlar destekleniyor?**
-   - Aspose.Slides PNG, JPEG vb. gibi çeşitli resim formatlarını destekler.
-5. **Küçük resimlerin ölçeğini özelleştirebilir miyim?**
-   - Evet, genişlik ve yükseklik parametrelerini ayarlayın `get_image(...)` Küçük resim boyutunu değiştirmek için.
+
+**Python için Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için bir kütüphane.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+
+**Sunumumda birden fazla slayt olması durumunda ne yapmalıyım?**  
+Tekrarla `presentation.slides` ve küçük resim oluşturma mantığını buna göre uygulayın.
+
+**Küçük resimleri kaydetmek için hangi formatlar destekleniyor?**  
+Aspose.Slides PNG, JPEG vb. gibi çeşitli resim formatlarını destekler.
+
+**Küçük resimlerin ölçeğini özelleştirebilir miyim?**  
+Evet, genişlik ve yükseklik parametrelerini ayarlayın `get_image(...)` Küçük resim boyutunu değiştirmek için.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

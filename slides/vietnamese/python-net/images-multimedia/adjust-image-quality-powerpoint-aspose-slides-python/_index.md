@@ -144,16 +144,20 @@ Hãy hành động ngay hôm nay bằng cách triển khai các giải pháp nà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Định dạng hình ảnh nào là tốt nhất để lưu hình ảnh chất lượng cao?**
-   - JPEG được khuyến nghị cho ảnh chụp và hình ảnh phức tạp vì nó cân bằng giữa chất lượng và kích thước tệp.
-2. **Tôi có thể điều chỉnh nhiều hình ảnh cùng lúc bằng phương pháp này không?**
-   - Có, bạn có thể lặp lại tất cả hình ảnh trong một bài thuyết trình và áp dụng những điều chỉnh tương tự.
-3. **Nếu hình ảnh của tôi không được lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và định dạng hình ảnh được Aspose.Slides hỗ trợ.
-4. **Có giới hạn số lượng hình ảnh tôi có thể xử lý cùng một lúc không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, việc xử lý số lượng lớn cùng một lúc có thể đòi hỏi nhiều chiến lược quản lý bộ nhớ hơn.
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho đầy đủ tính năng?**
-   - Truy cập trang web Aspose và làm theo hướng dẫn để yêu cầu giấy phép tạm thời.
+**Định dạng hình ảnh nào là tốt nhất để lưu hình ảnh chất lượng cao?**  
+JPEG được khuyến nghị cho ảnh chụp và hình ảnh phức tạp vì nó cân bằng giữa chất lượng và kích thước tệp.
+
+**Tôi có thể điều chỉnh nhiều hình ảnh cùng lúc bằng phương pháp này không?**  
+Có, bạn có thể lặp lại tất cả hình ảnh trong một bài thuyết trình và áp dụng những điều chỉnh tương tự.
+
+**Nếu hình ảnh của tôi không được lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và định dạng hình ảnh được Aspose.Slides hỗ trợ.
+
+**Có giới hạn số lượng hình ảnh tôi có thể xử lý cùng một lúc không?**  
+Mặc dù không có giới hạn nghiêm ngặt, việc xử lý số lượng lớn cùng một lúc có thể đòi hỏi nhiều chiến lược quản lý bộ nhớ hơn.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho đầy đủ tính năng?**  
+Truy cập trang web Aspose và làm theo hướng dẫn để yêu cầu giấy phép tạm thời.
 
 ## Tài nguyên
 

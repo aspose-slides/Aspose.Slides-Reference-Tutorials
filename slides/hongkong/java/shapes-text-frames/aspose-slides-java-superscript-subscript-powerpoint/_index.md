@@ -199,17 +199,17 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ## 常見問題部分
 
-1. **如何使用 Maven 安裝 Aspose.Slides for Java？**
-   - 將上面提供的依賴片段添加到您的 `pom.xml` 文件。
+**如何使用 Maven 安裝 Aspose.Slides for Java？**  
+將上面提供的依賴片段添加到您的 `pom.xml` 文件。
 
-2. **正擒縱值代表什麼？**
-   - 正向擒縱機構將文字向上移動，產生上標效果。
+**正擒縱值代表什麼？**  
+正向擒縱機構將文字向上移動，產生上標效果。
 
-3. **我可以將 Aspose.Slides 同時用於 .NET 和 Java 嗎？**
-   - 是的，Aspose 為包括 .NET 和 Java 在內的多個平台提供程式庫。
+**我可以將 Aspose.Slides 同時用於 .NET 和 Java 嗎？**  
+是的，Aspose 為包括 .NET 和 Java 在內的多個平台提供程式庫。
 
-4. **在投影片中使用上標/下標有什麼限制嗎？**
-   - 確保您的文字大小合適，因為極端的擒縱值可能會影響可讀性。
+**在投影片中使用上標/下標有什麼限制嗎？**  
+確保您的文字大小合適，因為極端的擒縱值可能會影響可讀性。
 
 ## 其他資源
 - [Aspose.Slides文檔](https://docs.aspose.com/slides/java/)

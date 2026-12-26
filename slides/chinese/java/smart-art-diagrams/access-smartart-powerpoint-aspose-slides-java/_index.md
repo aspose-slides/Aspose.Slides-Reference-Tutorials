@@ -155,20 +155,20 @@ try (com.aspose.slides.Presentation pres = new com.aspose.slides.Presentation(da
 
 ## 常见问题解答部分
 
-1. **如何确保我的 SmartArt 节点正确更新？**
-   确保遍历每个节点，检索其属性，并根据需要在循环结构中更新它们。
+**如何确保我的 SmartArt 节点正确更新？**  
+确保遍历每个节点，检索其属性，并根据需要在循环结构中更新它们。
 
-2. **Aspose.Slides 能否有效处理大型演示文稿？**
-   是的，它旨在有效地管理大文件；但是，优化代码以提高性能至关重要。
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，它旨在有效地管理大文件；但是，优化代码以提高性能至关重要。
 
-3. **如果我的 SmartArt 形状无法被 Aspose.Slides 识别怎么办？**
-   确保您使用的 Aspose.Slides 版本正确，并且支持您所需的 PowerPoint 功能。
+**如果我的 SmartArt 形状无法被 Aspose.Slides 识别怎么办？**  
+确保您使用的 Aspose.Slides 版本正确，并且支持您所需的 PowerPoint 功能。
 
-4. **如何自定义 SmartArt 形状的外观？**
-   使用提供的方法 `ISmartArt` 以编程方式修改样式、颜色和布局。
+**如何自定义 SmartArt 形状的外观？**  
+使用提供的方法 `ISmartArt` 以编程方式修改样式、颜色和布局。
 
-5. **如果遇到问题，我可以在哪里找到支持？**
-   访问 [Aspose 的论坛](https://forum.aspose.com/c/slides/11) 寻求社区和专业支持。
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 的论坛](https://forum.aspose.com/c/slides/11) 寻求社区和专业支持。
 
 ## 资源
 

@@ -121,16 +121,21 @@ Bu eğitim, sunum düzenleme için güçlü bir araç olan Aspose.Slides for .NE
 - Otomatik sunum oluşturma için Aspose.Slides işlevselliğini web veya masaüstü uygulamalarına entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Milyonlar dışında özel bir birim ayarlayabilir miyim?**
-   - Evet, çeşitli kullanabilirsiniz `DisplayUnitType` Verilerinizin ölçeğine bağlı olarak Binlerce, Milyarlarca vb. değerler.
-2. **Eksen etiketlerini daha fazla biçimlendirmek mümkün mü?**
-   - Kesinlikle. Aspose.Slides, eksen etiketleri de dahil olmak üzere grafik öğelerinin kapsamlı bir şekilde özelleştirilmesine olanak tanır.
-3. **Grafiklerde büyük veri kümelerini performans sorunları yaşamadan nasıl işleyebilirim?**
-   - Verilerinizi özetlemeyi veya segmentlere ayırmayı düşünün ve Aspose.Slides'ın etkili bellek yönetimi uygulamalarından faydalanın.
-4. **Bu özellik diğer yöntemlerle oluşturulan slaytlardaki grafiklerle çalışabilir mi?**
-   - Evet, bir slayda bir grafik eklendiğinde, oluşturma yönteminden bağımsız olarak Aspose.Slides'ı kullanarak özelliklerini değiştirebilirsiniz.
-5. **Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**
-   - Aspose forumu ve belgeleri sorun giderme için kapsamlı kaynaklar sağlar. Belirli sorgular için destek kanalları aracılığıyla iletişime geçmeniz önerilir.
+
+**Milyonlar dışında özel bir birim ayarlayabilir miyim?**  
+Evet, çeşitli kullanabilirsiniz `DisplayUnitType` Verilerinizin ölçeğine bağlı olarak Binlerce, Milyarlarca vb. değerler.
+
+**Eksen etiketlerini daha fazla biçimlendirmek mümkün mü?**  
+Kesinlikle. Aspose.Slides, eksen etiketleri de dahil olmak üzere grafik öğelerinin kapsamlı bir şekilde özelleştirilmesine olanak tanır.
+
+**Grafiklerde büyük veri kümelerini performans sorunları yaşamadan nasıl işleyebilirim?**  
+Verilerinizi özetlemeyi veya segmentlere ayırmayı düşünün ve Aspose.Slides'ın etkili bellek yönetimi uygulamalarından faydalanın.
+
+**Bu özellik diğer yöntemlerle oluşturulan slaytlardaki grafiklerle çalışabilir mi?**  
+Evet, bir slayda bir grafik eklendiğinde, oluşturma yönteminden bağımsız olarak Aspose.Slides'ı kullanarak özelliklerini değiştirebilirsiniz.
+
+**Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**  
+Aspose forumu ve belgeleri sorun giderme için kapsamlı kaynaklar sağlar. Belirli sorgular için destek kanalları aracılığıyla iletişime geçmeniz önerilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

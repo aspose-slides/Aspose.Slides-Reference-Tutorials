@@ -149,20 +149,20 @@ Próbáld ki, és nézd meg, hogyan optimalizálhatja ez a funkció a munkafolya
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nem támogatott fájlformátumokat?**
-   - Győződjön meg arról, hogy a prezentációs formátum támogatott, az alábbiak ellenőrzésével: [Az Aspose dokumentációja](https://reference.aspose.com/slides/net/).
+**Hogyan kezeljem a nem támogatott fájlformátumokat?**  
+Győződjön meg arról, hogy a prezentációs formátum támogatott, az alábbiak ellenőrzésével: [Az Aspose dokumentációja](https://reference.aspose.com/slides/net/).
 
-2. **Frissíthetem a diákat egyenként?**
-   - Ez az oktatóanyag a dokumentumszintű tulajdonságokra összpontosít, de az egyes diákat az Aspose.Slides metódusok segítségével is manipulálhatod.
+**Frissíthetem a diákat egyenként?**  
+Ez az oktatóanyag a dokumentumszintű tulajdonságokra összpontosít, de az egyes diákat az Aspose.Slides metódusok segítségével is manipulálhatod.
 
-3. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbaverzió teljes funkcionalitást kínál, de tartalmazhat próbaverziós vízjelet. Érdemes lehet ideiglenes vagy állandó licencet vásárolni éles használatra.
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverzió teljes funkcionalitást kínál, de tartalmazhat próbaverziós vízjelet. Érdemes lehet ideiglenes vagy állandó licencet vásárolni éles használatra.
 
-4. **Hogyan oldhatom meg a NuGet csomagok telepítési problémáit?**
-   - Győződjön meg arról, hogy a projektje egy kompatibilis .NET-keretrendszer-verziót céloz meg, és hogy rendelkezik internet-hozzáféréssel a NuGet-tárházak eléréséhez.
+**Hogyan oldhatom meg a NuGet csomagok telepítési problémáit?**  
+Győződjön meg arról, hogy a projektje egy kompatibilis .NET-keretrendszer-verziót céloz meg, és hogy rendelkezik internet-hozzáféréssel a NuGet-tárházak eléréséhez.
 
-5. **Integrálható az Aspose.Slides webes alkalmazásokba?**
-   - Igen, asztali és webes környezetben is használható ASP.NET projekteken belül.
+**Integrálható az Aspose.Slides webes alkalmazásokba?**  
+Igen, asztali és webes környezetben is használható ASP.NET projekteken belül.
 
 ## Erőforrás
 

@@ -123,16 +123,20 @@ Denemeye hazır mısınız? Sağlanan kod parçacıklarıyla başlayın ve bunla
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'te grafik türünü nasıl değiştirebilirim?**
-   - Farklı kullan `ChartType` gibi numaralandırmalar `Bar`, `Pie`, veya `Line`.
-2. **Sunumum kaydedilemezse ne olur?**
-   - Belirtilen dizinde yazma izinlerinizin olduğundan emin olun.
-3. **Grafiğin görünümünü özelleştirebilir miyim?**
-   - Evet, Aspose.Slides renklerin, etiketlerin ve daha fazlasının özelleştirilmesine olanak tanır.
-4. **Aspose.Slides for .NET hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/net/).
-5. **Grafiklerde büyük veri kümelerini nasıl işlerim?**
-   - Verileri daha küçük serilere bölün veya veri filtrelemesi kullanın.
+**Aspose.Slides for .NET'te grafik türünü nasıl değiştirebilirim?**  
+Farklı kullan `ChartType` gibi numaralandırmalar `Bar`, `Pie`, veya `Line`.
+
+**Sunumum kaydedilemezse ne olur?**  
+Belirtilen dizinde yazma izinlerinizin olduğundan emin olun.
+
+**Grafiğin görünümünü özelleştirebilir miyim?**  
+Evet, Aspose.Slides renklerin, etiketlerin ve daha fazlasının özelleştirilmesine olanak tanır.
+
+**Aspose.Slides for .NET hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/slides/net/).
+
+**Grafiklerde büyük veri kümelerini nasıl işlerim?**  
+Verileri daha küçük serilere bölün veya veri filtrelemesi kullanın.
 
 ## Kaynaklar
 - **Belgeler:** [.NET için Aspose Slaytları Referansı](https://reference.aspose.com/slides/net/)

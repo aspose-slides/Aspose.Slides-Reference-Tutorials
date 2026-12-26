@@ -145,16 +145,21 @@ Lorsque vous travaillez avec Aspose.Slides et VBA dans .NET :
 En suivant ce guide, vous avez appris à ajouter des macros VBA à une présentation PowerPoint avec Aspose.Slides pour .NET. Cette fonctionnalité peut grandement améliorer vos présentations et automatiser efficacement les tâches. Explorez-en davantage en ajoutant des macros complexes ou en intégrant d'autres API.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez l'utiliser en mode évaluation, mais certaines fonctionnalités sont limitées.
-2. **Et si le `stdole` la bibliothèque n'est pas disponible sur mon système ?**
-   - Assurez-vous que votre installation d’Office est terminée et que les chemins d’accès aux bibliothèques sont correctement définis.
-3. **Comment gérer les erreurs lors de l’exécution d’une macro ?**
-   - Utilisez des blocs try-catch dans votre code VBA pour la gestion des erreurs.
-4. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, mais il est important de gérer les ressources et d’optimiser les performances comme indiqué.
-5. **Y a-t-il une limite au nombre de macros que je peux ajouter ?**
-   - Il n'existe pas de limite spécifique, mais suivez les meilleures pratiques en matière de maintenabilité.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez l'utiliser en mode évaluation, mais certaines fonctionnalités sont limitées.
+
+**Et si le `stdole` la bibliothèque n'est pas disponible sur mon système ?**  
+Assurez-vous que votre installation d’Office est terminée et que les chemins d’accès aux bibliothèques sont correctement définis.
+
+**Comment gérer les erreurs lors de l’exécution d’une macro ?**  
+Utilisez des blocs try-catch dans votre code VBA pour la gestion des erreurs.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, mais il est important de gérer les ressources et d’optimiser les performances comme indiqué.
+
+**Y a-t-il une limite au nombre de macros que je peux ajouter ?**  
+Il n'existe pas de limite spécifique, mais suivez les meilleures pratiques en matière de maintenabilité.
 
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

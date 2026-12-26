@@ -184,7 +184,9 @@ För att säkerställa optimal prestanda när du använder Aspose.Slides:
 Genom att behärska Aspose.Slides för Java kan du automatisera skapande av bilder, tillägg av former och modifiering av egenskaper effektivt. Detta sparar tid och säkerställer konsekvens i presentationer. Utforska vidare genom att integrera dessa tekniker i större projekt eller arbetsflöden för att fullt utnyttja bibliotekets funktioner.
 
 ## FAQ-sektion
-1. **Hur hanterar jag undantag i Aspose.Slides?**
-   - Använd try-catch-block runt din kod för att hantera undantag på ett smidigt sätt och tillhandahålla reservmekanismer.
-2. **Kan jag lägga till anpassade former med Aspose.Slides för Java?**
-   - Ja, du kan skapa anpassade former genom att definiera deras koordinater och egenskaper.
+
+**Hur hanterar jag undantag i Aspose.Slides?**  
+Använd try-catch-block runt din kod för att hantera undantag på ett smidigt sätt och tillhandahålla reservmekanismer.
+
+**Kan jag lägga till anpassade former med Aspose.Slides för Java?**  
+Ja, du kan skapa anpassade former genom att definiera deras koordinater och egenskaper.

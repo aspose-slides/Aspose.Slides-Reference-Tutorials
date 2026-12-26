@@ -155,20 +155,20 @@ auxPresentation.save(dataDir + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Slides를 사용하여 여러 슬라이드를 추출하려면 어떻게 해야 하나요?**
-   - 슬라이드 컬렉션을 반복하고 저장하기 전에 원하는 슬라이드를 각각 새 프레젠테이션으로 복제합니다.
-   
-2. **음표 위치를 더욱 세부적으로 사용자 지정할 수 있나요?**
-   - 네, 탐험합니다 `NotesCommentsLayoutingOptions` 더욱 다양한 사용자 정의를 위해.
+**Java용 Aspose.Slides를 사용하여 여러 슬라이드를 추출하려면 어떻게 해야 하나요?**  
+슬라이드 컬렉션을 반복하고 저장하기 전에 원하는 슬라이드를 각각 새 프레젠테이션으로 복제합니다.
 
-3. **PDF 출력물이 너무 크면 어떻게 해야 하나요?**
-   - 슬라이드 크기를 조정하거나 슬라이드 내 이미지를 압축합니다.
+**음표 위치를 더욱 세부적으로 사용자 지정할 수 있나요?**  
+네, 탐험합니다 `NotesCommentsLayoutingOptions` 더욱 다양한 사용자 정의를 위해.
 
-4. **다른 파일 형식도 지원되나요?**
-   - Aspose.Slides는 다양한 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/slides/java/).
+**PDF 출력물이 너무 크면 어떻게 해야 하나요?**  
+슬라이드 크기를 조정하거나 슬라이드 내 이미지를 압축합니다.
 
-5. **이 기능을 기존 Java 애플리케이션에 통합하려면 어떻게 해야 하나요?**
-   - Aspose.Slides를 종속성으로 추가하고 프로젝트 논리 내에서 비슷한 코드 구조를 사용합니다.
+**다른 파일 형식도 지원되나요?**  
+Aspose.Slides는 다양한 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/slides/java/).
+
+**이 기능을 기존 Java 애플리케이션에 통합하려면 어떻게 해야 하나요?**  
+Aspose.Slides를 종속성으로 추가하고 프로젝트 논리 내에서 비슷한 코드 구조를 사용합니다.
 
 ## 자원
 - **선적 서류 비치**: [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)

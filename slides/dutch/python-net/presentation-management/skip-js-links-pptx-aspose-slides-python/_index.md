@@ -115,16 +115,21 @@ We hebben besproken hoe je JavaScript-links in PowerPoint-exporten kunt overslaa
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project!
 
 ## FAQ-sectie
-1. **Kan ik andere typen links in mijn presentatie overslaan?**
-   - Momenteel is de optie specifiek voor JavaScript-links. U kunt echter andere Aspose.Slides-instellingen bekijken voor meer controle over de content.
-2. **Wat moet ik doen als er fouten optreden tijdens het exporteren?**
-   - Controleer de bestandspaden en zorg ervoor dat uw bibliotheekversie de functie ondersteunt. Raadpleeg de foutlogboeken voor gedetailleerde informatie.
-3. **Is deze functie beschikbaar in alle versies van Aspose.Slides?**
-   - De beschikbaarheid van functies kan variëren. Raadpleeg de meest recente release-opmerkingen voor meer informatie over de ondersteunde functies.
-4. **Hoe verbetert het overslaan van links de prestaties?**
-   - Vermindert de bestandsgrootte en complexiteit, wat leidt tot snellere laadtijden en een soepelere gebruikerservaring.
-5. **Kan ik meerdere exportopties tegelijk toepassen?**
-   - Ja, u kunt verschillende `PptxOptions` instellingen om uw exportproces nauwkeurig af te stemmen.
+
+**Kan ik andere typen links in mijn presentatie overslaan?**  
+Momenteel is de optie specifiek voor JavaScript-links. U kunt echter andere Aspose.Slides-instellingen bekijken voor meer controle over de content.
+
+**Wat moet ik doen als er fouten optreden tijdens het exporteren?**  
+Controleer de bestandspaden en zorg ervoor dat uw bibliotheekversie de functie ondersteunt. Raadpleeg de foutlogboeken voor gedetailleerde informatie.
+
+**Is deze functie beschikbaar in alle versies van Aspose.Slides?**  
+De beschikbaarheid van functies kan variëren. Raadpleeg de meest recente release-opmerkingen voor meer informatie over de ondersteunde functies.
+
+**Hoe verbetert het overslaan van links de prestaties?**  
+Vermindert de bestandsgrootte en complexiteit, wat leidt tot snellere laadtijden en een soepelere gebruikerservaring.
+
+**Kan ik meerdere exportopties tegelijk toepassen?**  
+Ja, u kunt verschillende `PptxOptions` instellingen om uw exportproces nauwkeurig af te stemmen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

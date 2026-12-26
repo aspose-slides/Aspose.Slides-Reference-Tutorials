@@ -157,16 +157,21 @@ Python için Aspose.Slides ile bir huni grafiği oluşturduğunuz için tebrikle
 **Eyleme Çağrı**: Bu çözümü bir sonraki sunum projenizde uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Birden fazla slayt için huni grafikleri oluşturabilir miyim?**
-   - Evet, ihtiyaç duyduğunuzda grafik oluşturma sürecini farklı slaytlarda tekrarlayın.
-2. **Verileri dinamik olarak nasıl güncellerim?**
-   - Seriye eklemeden önce çalışma kitabı hücrelerine erişin ve bunları değiştirin.
-3. **Kategori sayısında bir sınırlama var mı?**
-   - Pratik sınırlamalar sunumun okunabilirliğine bağlı olsa da Aspose.Slides kapsamlı kategori listelerini destekler.
-4. **Aspose.Slides'ta hangi grafik türleri mevcuttur?**
-   - Aspose.Slides, çubuk, çizgi, pasta ve daha fazlası gibi çeşitli grafikler sunar. Kontrol edin [Aspose'un Grafik Türleri](https://reference.aspose.com/slides/python-net/).
-5. **Grafik oluşturma sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları etkili bir şekilde yakalamak ve hata ayıklamak için try-except bloklarını kullanın.
+
+**Birden fazla slayt için huni grafikleri oluşturabilir miyim?**  
+Evet, ihtiyaç duyduğunuzda grafik oluşturma sürecini farklı slaytlarda tekrarlayın.
+
+**Verileri dinamik olarak nasıl güncellerim?**  
+Seriye eklemeden önce çalışma kitabı hücrelerine erişin ve bunları değiştirin.
+
+**Kategori sayısında bir sınırlama var mı?**  
+Pratik sınırlamalar sunumun okunabilirliğine bağlı olsa da Aspose.Slides kapsamlı kategori listelerini destekler.
+
+**Aspose.Slides'ta hangi grafik türleri mevcuttur?**  
+Aspose.Slides, çubuk, çizgi, pasta ve daha fazlası gibi çeşitli grafikler sunar. Kontrol edin [Aspose'un Grafik Türleri](https://reference.aspose.com/slides/python-net/).
+
+**Grafik oluşturma sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları etkili bir şekilde yakalamak ve hata ayıklamak için try-except bloklarını kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

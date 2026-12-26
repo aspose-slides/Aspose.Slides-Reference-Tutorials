@@ -138,20 +138,20 @@ Megtanultad, hogyan adhatsz hozzá dinamikusan és konfigurálhatsz oszlopokat P
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a NuGetet vagy a csomagkezelőt a beállítási szakaszban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a NuGetet vagy a csomagkezelőt a beállítási szakaszban leírtak szerint.
 
-2. **Hozzáadhatok háromnál több oszlopnyi szöveget?**
-   - Igen, állítsa be `format.ColumnCount` a kívánt oszlopszámhoz.
+**Hozzáadhatok háromnál több oszlopnyi szöveget?**  
+Igen, állítsa be `format.ColumnCount` a kívánt oszlopszámhoz.
 
-3. **Mi van, ha a szöveg túlcsordul egy hasábban?**
-   - Fontolja meg a szöveg méretének vagy a tároló méreteinek módosítását.
+**Mi van, ha a szöveg túlcsordul egy hasábban?**  
+Fontolja meg a szöveg méretének vagy a tároló méreteinek módosítását.
 
-4. **Lehetséges dinamikusan változtatni az oszlopközöket?**
-   - Feltétlenül, módosítsd `format.ColumnSpacing` szükség szerint a különböző elrendezésekhez.
+**Lehetséges dinamikusan változtatni az oszlopközöket?**  
+Feltétlenül, módosítsd `format.ColumnSpacing` szükség szerint a különböző elrendezésekhez.
 
-5. **Használható az Aspose.Slides kereskedelmi projektekben?**
-   - Igen, miután érvényes licencet szereztem az Aspose-tól.
+**Használható az Aspose.Slides kereskedelmi projektekben?**  
+Igen, miután érvényes licencet szereztem az Aspose-tól.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

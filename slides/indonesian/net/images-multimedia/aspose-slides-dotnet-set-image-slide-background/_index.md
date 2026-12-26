@@ -156,16 +156,20 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Coba terapkan solusi ini di 
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan gambar dengan format apa pun sebagai latar belakang?**
-   - Ya, format umum seperti JPG dan PNG didukung.
-2. **Apakah ada batasan ukuran gambar untuk latar belakang?**
-   - Meskipun tidak ada batasan yang tegas, gambar yang lebih besar dapat memperlambat presentasi Anda.
-3. **Bagaimana cara menangani beberapa slide dengan latar belakang yang sama?**
-   - Ulangi setiap slide dalam presentasi Anda dan terapkan pengaturan yang sama.
-4. **Bisakah saya mengubah mode pengisian gambar latar belakang?**
-   - Ya, pilihannya termasuk `Stretch`Bahasa Indonesia: `Tile`, Dan `Center`.
-5. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Kemampuan Anda untuk menyimpan presentasi mungkin terbatas; perbarui atau ajukan permohonan lisensi sementara.
+**Bisakah saya menggunakan gambar dengan format apa pun sebagai latar belakang?**  
+Ya, format umum seperti JPG dan PNG didukung.
+
+**Apakah ada batasan ukuran gambar untuk latar belakang?**  
+Meskipun tidak ada batasan yang tegas, gambar yang lebih besar dapat memperlambat presentasi Anda.
+
+**Bagaimana cara menangani beberapa slide dengan latar belakang yang sama?**  
+Ulangi setiap slide dalam presentasi Anda dan terapkan pengaturan yang sama.
+
+**Bisakah saya mengubah mode pengisian gambar latar belakang?**  
+Ya, pilihannya termasuk `Stretch`Bahasa Indonesia: `Tile`, Dan `Center`.
+
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Kemampuan Anda untuk menyimpan presentasi mungkin terbatas; perbarui atau ajukan permohonan lisensi sementara.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -156,16 +156,20 @@ Pronto para levar suas apresentações para o próximo nível? Experimente imple
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar imagens de qualquer formato como plano de fundo?**
-   - Sim, formatos comuns como JPG e PNG são suportados.
-2. **Existe um limite para o tamanho das imagens de fundo?**
-   - Embora não haja um limite rígido, imagens maiores podem deixar sua apresentação mais lenta.
-3. **Como lidar com vários slides com o mesmo fundo?**
-   - Percorra cada slide da sua apresentação e aplique as mesmas configurações.
-4. **Posso alterar o modo de preenchimento da imagem de fundo?**
-   - Sim, as opções incluem `Stretch`, `Tile`, e `Center`.
-5. **E se minha licença expirar durante o desenvolvimento?**
-   - Sua capacidade de salvar apresentações pode ser limitada; renove ou solicite uma licença temporária.
+**Posso usar imagens de qualquer formato como plano de fundo?**  
+Sim, formatos comuns como JPG e PNG são suportados.
+
+**Existe um limite para o tamanho das imagens de fundo?**  
+Embora não haja um limite rígido, imagens maiores podem deixar sua apresentação mais lenta.
+
+**Como lidar com vários slides com o mesmo fundo?**  
+Percorra cada slide da sua apresentação e aplique as mesmas configurações.
+
+**Posso alterar o modo de preenchimento da imagem de fundo?**  
+Sim, as opções incluem `Stretch`, `Tile`, e `Center`.
+
+**E se minha licença expirar durante o desenvolvimento?**  
+Sua capacidade de salvar apresentações pode ser limitada; renove ou solicite uma licença temporária.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

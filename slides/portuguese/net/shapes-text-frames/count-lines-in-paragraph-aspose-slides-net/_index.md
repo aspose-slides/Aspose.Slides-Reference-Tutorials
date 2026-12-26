@@ -134,20 +134,20 @@ Pronto para se aprofundar? Experimente implementar esta solução no seu próxim
 
 ## Seção de perguntas frequentes
 
-1. **que faz `GetLinesCount()` fazer?**
-   - Ele retorna o número de linhas dentro de um parágrafo, com base no tamanho do quadro de texto atual e na formatação.
+**que faz `GetLinesCount()` fazer?**  
+Ele retorna o número de linhas dentro de um parágrafo, com base no tamanho do quadro de texto atual e na formatação.
 
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar todos os recursos.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar todos os recursos.
 
-3. **Como altero as dimensões do slide?**
-   - Ajuste as propriedades de largura e altura dos seus objetos de forma ou slide na apresentação.
+**Como altero as dimensões do slide?**  
+Ajuste as propriedades de largura e altura dos seus objetos de forma ou slide na apresentação.
 
-4. **O que devo fazer se a contagem de linhas estiver incorreta?**
-   - Verifique a formatação do texto, como tamanho da fonte e espaçamento de parágrafos, que podem afetar o cálculo das linhas.
+**O que devo fazer se a contagem de linhas estiver incorreta?**  
+Verifique a formatação do texto, como tamanho da fonte e espaçamento de parágrafos, que podem afetar o cálculo das linhas.
 
-5. **O Aspose.Slides é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de frameworks .NET, incluindo .NET Core e .NET 5+.
+**O Aspose.Slides é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de frameworks .NET, incluindo .NET Core e .NET 5+.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

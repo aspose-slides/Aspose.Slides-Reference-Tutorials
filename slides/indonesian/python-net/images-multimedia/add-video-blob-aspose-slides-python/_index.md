@@ -137,16 +137,20 @@ Siap untuk melangkah lebih jauh? Coba terapkan solusi ini pada proyek Anda berik
 
 ## Bagian FAQ
 
-1. **Bisakah saya menambahkan beberapa video ke satu slide?**
-   - Ya, Anda dapat memasukkan beberapa bingkai video dalam slide yang sama dengan mengulangi `add_video_frame` metode.
-2. **Apa batasan format file untuk video?**
-   - Aspose.Slides mendukung format umum seperti MP4 dan AVI. Periksa dokumentasi khusus untuk mengetahui pembaruan apa pun tentang jenis yang didukung.
-3. **Bagaimana cara memecahkan masalah pemutaran di PowerPoint?**
-   - Pastikan codec video Anda kompatibel dengan PowerPoint, atau konversikan ke format yang didukung secara luas.
-4. **Apakah ada batasan ukuran video yang dapat disematkan?**
-   - Meskipun Aspose.Slides menangani file besar dengan baik, pertimbangkan ukuran file untuk alasan kinerja dan portabilitas.
-5. **Bisakah saya menggunakan fitur ini di aplikasi Python lainnya?**
-   - Tentu saja! Fungsionalitas ini serbaguna dan dapat diintegrasikan ke dalam proyek berbasis Python apa pun yang memerlukan manipulasi PowerPoint.
+**Bisakah saya menambahkan beberapa video ke satu slide?**  
+Ya, Anda dapat memasukkan beberapa bingkai video dalam slide yang sama dengan mengulangi `add_video_frame` metode.
+
+**Apa batasan format file untuk video?**  
+Aspose.Slides mendukung format umum seperti MP4 dan AVI. Periksa dokumentasi khusus untuk mengetahui pembaruan apa pun tentang jenis yang didukung.
+
+**Bagaimana cara memecahkan masalah pemutaran di PowerPoint?**  
+Pastikan codec video Anda kompatibel dengan PowerPoint, atau konversikan ke format yang didukung secara luas.
+
+**Apakah ada batasan ukuran video yang dapat disematkan?**  
+Meskipun Aspose.Slides menangani file besar dengan baik, pertimbangkan ukuran file untuk alasan kinerja dan portabilitas.
+
+**Bisakah saya menggunakan fitur ini di aplikasi Python lainnya?**  
+Tentu saja! Fungsionalitas ini serbaguna dan dapat diintegrasikan ke dalam proyek berbasis Python apa pun yang memerlukan manipulasi PowerPoint.
 
 ## Sumber daya
 

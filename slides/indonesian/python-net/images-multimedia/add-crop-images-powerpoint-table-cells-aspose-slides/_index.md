@@ -129,16 +129,21 @@ Anda kini telah menguasai cara menambahkan dan memotong gambar di dalam sel tabe
 **Langkah Berikutnya**Bereksperimenlah dengan berbagai format gambar dan jelajahi kemampuan Aspose.Slides tambahan untuk meningkatkan keterampilan presentasi Anda lebih jauh lagi.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, mulailah dengan lisensi sementara atau gunakan versi evaluasi.
-2. **Bagaimana cara menangani format gambar yang berbeda?**
-   - Aspose.Slides mendukung berbagai format seperti JPEG, PNG, dan GIF. Pastikan gambar Anda kompatibel dengan memeriksa formatnya sebelum dimuat.
-3. **Apakah mungkin untuk menyesuaikan ukuran tabel secara dinamis berdasarkan konten?**
-   - Ya, atur ukuran sel secara terprogram tergantung pada dimensi gambar atau konten lainnya.
-4. **Bagaimana jika saya menemukan kesalahan dengan perizinan?**
-   - Verifikasi jalur berkas lisensi dan pastikan langganan Anda aktif.
-5. **Bagaimana cara memotong gambar ke dimensi tertentu?**
-   - Menggunakan `crop_right`Bahasa Indonesia: `crop_left`Bahasa Indonesia: `crop_top`, Dan `crop_bottom` properti untuk menentukan parameter pemotongan yang tepat dalam poin.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, mulailah dengan lisensi sementara atau gunakan versi evaluasi.
+
+**Bagaimana cara menangani format gambar yang berbeda?**  
+Aspose.Slides mendukung berbagai format seperti JPEG, PNG, dan GIF. Pastikan gambar Anda kompatibel dengan memeriksa formatnya sebelum dimuat.
+
+**Apakah mungkin untuk menyesuaikan ukuran tabel secara dinamis berdasarkan konten?**  
+Ya, atur ukuran sel secara terprogram tergantung pada dimensi gambar atau konten lainnya.
+
+**Bagaimana jika saya menemukan kesalahan dengan perizinan?**  
+Verifikasi jalur berkas lisensi dan pastikan langganan Anda aktif.
+
+**Bagaimana cara memotong gambar ke dimensi tertentu?**  
+Menggunakan `crop_right`Bahasa Indonesia: `crop_left`Bahasa Indonesia: `crop_top`, Dan `crop_bottom` properti untuk menentukan parameter pemotongan yang tepat dalam poin.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

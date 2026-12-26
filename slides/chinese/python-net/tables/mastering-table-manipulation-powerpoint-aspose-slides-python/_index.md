@@ -111,16 +111,21 @@ import aspose.slides as slides
 准备好自动化 PowerPoint 更新了吗？立即执行这些步骤，助您提升生产力！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？**
-   - 用于以编程方式操作 PowerPoint 文件的库。
-2. **我可以使用 Aspose.Slides 操作图表吗？**
-   - 是的，这个库也可以管理图表。
-3. **可处理的幻灯片数量有限制吗？**
-   - 该限制通常由系统内存和处理能力定义。
-4. **如何处理一张幻灯片中的多个表格？**
-   - 使用嵌套循环遍历幻灯片中的每个表格。
-5. **如果我的演示文稿文件格式不是 PPTX 怎么办？**
-   - Aspose.Slides 支持各种格式，但非 PPTX 文件可能需要转换工具。
+
+**什么是 Aspose.Slides？**  
+用于以编程方式操作 PowerPoint 文件的库。
+
+**我可以使用 Aspose.Slides 操作图表吗？**  
+是的，这个库也可以管理图表。
+
+**可处理的幻灯片数量有限制吗？**  
+该限制通常由系统内存和处理能力定义。
+
+**如何处理一张幻灯片中的多个表格？**  
+使用嵌套循环遍历幻灯片中的每个表格。
+
+**如果我的演示文稿文件格式不是 PPTX 怎么办？**  
+Aspose.Slides 支持各种格式，但非 PPTX 文件可能需要转换工具。
 
 ## 资源
 - **文档**： [Aspose.Slides Python API参考](https://reference.aspose.com/slides/python-net/)

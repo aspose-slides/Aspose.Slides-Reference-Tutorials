@@ -125,16 +125,21 @@ You've successfully learned how to remove VBA macros from PowerPoint presentatio
 **Next Steps**: Try applying these techniques to different types of presentations or integrate this functionality into a larger automation workflow.
 
 ## FAQ Section
-1. **Can I remove all VBA modules at once?**
-   - Yes, iterate over `document.vba_project.modules` and remove each one within the loop.
-2. **What if my presentation doesn't have any macros?**
-   - The script will not make changes; ensure your input file contains VBA code.
-3. **How can I handle presentations with multiple macro modules?**
-   - Use a loop to iterate through all `document.vba_project.modules` and remove each as needed.
-4. **Is Aspose.Slides for Python suitable for large files?**
-   - Yes, it is designed to handle extensive PowerPoint files efficiently.
-5. **Where can I get more information about advanced features?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
+
+**Can I remove all VBA modules at once?**  
+Yes, iterate over `document.vba_project.modules` and remove each one within the loop.
+
+**What if my presentation doesn't have any macros?**  
+The script will not make changes; ensure your input file contains VBA code.
+
+**How can I handle presentations with multiple macro modules?**  
+Use a loop to iterate through all `document.vba_project.modules` and remove each as needed.
+
+**Is Aspose.Slides for Python suitable for large files?**  
+Yes, it is designed to handle extensive PowerPoint files efficiently.
+
+**Where can I get more information about advanced features?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Python .NET Reference](https://reference.aspose.com/slides/python-net/)

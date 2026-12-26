@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Je beheerst nu het extraheren van binaire lettertypegegevens uit PowerPoint-presentaties met Aspose.Slides voor .NET. Deze mogelijkheid opent talloze mogelijkheden voor het beheren en manipuleren van lettertypen op een gedetailleerd niveau.
 Volgende stappen kunnen zijn het verkennen van meer functies van Aspose.Slides, zoals diamanipulatie of conversie naar andere formaten. Experimenteer met verschillende presentaties en kijk hoe u deze functie in uw projecten kunt integreren.
 ## FAQ-sectie
-1. **Wat moet ik doen als mijn presentatiebestand beschadigd is?**
-   - Controleer de integriteit van uw PPTX-bestanden voordat u ze verwerkt. Gebruik tools zoals de herstelfunctie van PowerPoint.
-2. **Kan ik lettertypen uit wachtwoordbeveiligde presentaties halen?**
-   - Ja, maar u moet ze eerst ontgrendelen met de ontsleutelingsmethoden van Aspose.Slides.
-3. **Hoe kan ik meerdere lettertypen in één presentatie gebruiken?**
-   - Herhaal over de `fonts` array en gebruik `GetFontBytes()` voor elke stijl, indien nodig.
-4. **Wat zijn enkele mogelijke fouten tijdens het extraheren?**
-   - Veelvoorkomende problemen zijn onder meer dat het bestand niet gevonden kan worden, dat de toegang is geweigerd of dat het lettertype niet wordt ondersteund.
-5. **Is dit proces arbeidsintensief?**
-   - Dat hangt af van het aantal lettertypen en de presentatiegrootte. Optimaliseer waar mogelijk.
+
+**Wat moet ik doen als mijn presentatiebestand beschadigd is?**  
+Controleer de integriteit van uw PPTX-bestanden voordat u ze verwerkt. Gebruik tools zoals de herstelfunctie van PowerPoint.
+
+**Kan ik lettertypen uit wachtwoordbeveiligde presentaties halen?**  
+Ja, maar u moet ze eerst ontgrendelen met de ontsleutelingsmethoden van Aspose.Slides.
+
+**Hoe kan ik meerdere lettertypen in één presentatie gebruiken?**  
+Herhaal over de `fonts` array en gebruik `GetFontBytes()` voor elke stijl, indien nodig.
+
+**Wat zijn enkele mogelijke fouten tijdens het extraheren?**  
+Veelvoorkomende problemen zijn onder meer dat het bestand niet gevonden kan worden, dat de toegang is geweigerd of dat het lettertype niet wordt ondersteund.
+
+**Is dit proces arbeidsintensief?**  
+Dat hangt af van het aantal lettertypen en de presentatiegrootte. Optimaliseer waar mogelijk.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)
 - **Download**: [Laatste Aspose.Slides-releases](https://releases.aspose.com/slides/net/)

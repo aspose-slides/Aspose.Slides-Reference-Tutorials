@@ -130,8 +130,9 @@ Ora hai imparato a creare forme e aggiungere cornici di testo utilizzando Aspose
 Per esplorare ulteriormente le capacità di Aspose.Slides, ti consigliamo di consultare la sua documentazione completa o di sperimentare altre funzionalità, come le transizioni delle diapositive e le animazioni.
 
 ## Sezione FAQ
-1. **Posso utilizzare Aspose.Slides per .NET in progetti commerciali?**
-   - Sì, ma per l'uso commerciale è necessaria una licenza adeguata.
-   
-2. **Come posso salvare la presentazione dopo aver apportato modifiche?**
-   - Utilizzare `presentation.Save("filename.pptx\
+
+**Posso utilizzare Aspose.Slides per .NET in progetti commerciali?**  
+Sì, ma per l'uso commerciale è necessaria una licenza adeguata.
+
+**Come posso salvare la presentazione dopo aver apportato modifiche?**  
+Utilizzare `presentation.Save("filename.pptx\

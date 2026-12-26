@@ -155,20 +155,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mencoba fitur tambahan sepert
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menambahkan teks ke bentuk?**
-   - Gunakan `addTextFrame` metode pada objek bentuk Anda setelah membuatnya.
+**Bagaimana cara menambahkan teks ke bentuk?**  
+Gunakan `addTextFrame` metode pada objek bentuk Anda setelah membuatnya.
 
-2. **Bisakah saya mengubah warna bentuk otomatis?**
-   - Ya, gunakan `FillFormat` kelas untuk menyesuaikan warna dan pola isian.
+**Bisakah saya mengubah warna bentuk otomatis?**  
+Ya, gunakan `FillFormat` kelas untuk menyesuaikan warna dan pola isian.
 
-3. **Berapa jumlah maksimum slide yang didukung dalam sebuah presentasi?**
-   - Aspose.Slides mendukung presentasi dengan ribuan slide, tergantung pada sumber daya sistem.
+**Berapa jumlah maksimum slide yang didukung dalam sebuah presentasi?**  
+Aspose.Slides mendukung presentasi dengan ribuan slide, tergantung pada sumber daya sistem.
 
-4. **Bagaimana cara saya menangani perizinan untuk proyek komersial?**
-   - Dapatkan lisensi komersial dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+**Bagaimana cara saya menangani perizinan untuk proyek komersial?**  
+Dapatkan lisensi komersial dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
-5. **Bisakah saya mengekspor presentasi ke format PDF?**
-   - Tentu saja, gunakan `SaveFormat.Pdf` dalam panggilan metode penyimpanan Anda.
+**Bisakah saya mengekspor presentasi ke format PDF?**  
+Tentu saja, gunakan `SaveFormat.Pdf` dalam panggilan metode penyimpanan Anda.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci dan referensi API di [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/).

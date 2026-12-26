@@ -149,20 +149,20 @@ Wypróbuj i zobacz, jak ta funkcja może zoptymalizować Twój przepływ pracy!
 
 ## Sekcja FAQ
 
-1. **Jak postępować z nieobsługiwanymi formatami plików?**
-   - Sprawdź, czy format prezentacji jest obsługiwany [Dokumentacja Aspose'a](https://reference.aspose.com/slides/net/).
+**Jak postępować z nieobsługiwanymi formatami plików?**  
+Sprawdź, czy format prezentacji jest obsługiwany [Dokumentacja Aspose'a](https://reference.aspose.com/slides/net/).
 
-2. **Czy mogę aktualizować slajdy pojedynczo?**
-   - W tym samouczku skupiono się na właściwościach na poziomie dokumentu, ale można manipulować poszczególnymi slajdami, korzystając z metod Aspose.Slides.
+**Czy mogę aktualizować slajdy pojedynczo?**  
+W tym samouczku skupiono się na właściwościach na poziomie dokumentu, ale można manipulować poszczególnymi slajdami, korzystając z metod Aspose.Slides.
 
-3. **Jakie są ograniczenia bezpłatnej licencji próbnej?**
-   - Bezpłatna wersja próbna oferuje pełną funkcjonalność, ale może mieć znak wodny oceny. Rozważ nabycie tymczasowej lub stałej licencji do użytku produkcyjnego.
+**Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Bezpłatna wersja próbna oferuje pełną funkcjonalność, ale może mieć znak wodny oceny. Rozważ nabycie tymczasowej lub stałej licencji do użytku produkcyjnego.
 
-4. **Jak rozwiązać problemy z instalacją pakietów NuGet?**
-   - Upewnij się, że Twój projekt jest ukierunkowany na zgodną wersję platformy .NET i że masz dostęp do Internetu, aby dotrzeć do repozytoriów NuGet.
+**Jak rozwiązać problemy z instalacją pakietów NuGet?**  
+Upewnij się, że Twój projekt jest ukierunkowany na zgodną wersję platformy .NET i że masz dostęp do Internetu, aby dotrzeć do repozytoriów NuGet.
 
-5. **Czy Aspose.Slides można zintegrować z aplikacjami internetowymi?**
-   - Tak, można go wykorzystywać zarówno w środowiskach desktopowych, jak i sieciowych, w ramach projektów ASP.NET.
+**Czy Aspose.Slides można zintegrować z aplikacjami internetowymi?**  
+Tak, można go wykorzystywać zarówno w środowiskach desktopowych, jak i sieciowych, w ramach projektów ASP.NET.
 
 ## Zasoby
 

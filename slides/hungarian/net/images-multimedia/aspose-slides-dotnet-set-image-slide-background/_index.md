@@ -156,16 +156,20 @@ Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbá
 
 ## GYIK szekció
 
-1. **Bármilyen formátumú képet használhatok háttérként?**
-   - Igen, a gyakori formátumok, mint például a JPG és a PNG támogatottak.
-2. **Van méretkorlát a hátterek esetében?**
-   - Bár nincs szigorú korlátozás, a nagyobb képek lelassíthatják a prezentációt.
-3. **Hogyan kezelhetek több, azonos hátterű diát?**
-   - Végignézheted a prezentációd minden diáját, és alkalmazhatod ugyanazokat a beállításokat.
-4. **Meg tudom változtatni a háttérkép kitöltési módját?**
-   - Igen, a lehetőségek között szerepel `Stretch`, `Tile`, és `Center`.
-5. **Mi van, ha a licencem lejár fejlesztés közben?**
-   - Előfordulhat, hogy a prezentációk mentésének lehetősége korlátozott; újítsa meg vagy igényeljen ideiglenes licencet.
+**Bármilyen formátumú képet használhatok háttérként?**  
+Igen, a gyakori formátumok, mint például a JPG és a PNG támogatottak.
+
+**Van méretkorlát a hátterek esetében?**  
+Bár nincs szigorú korlátozás, a nagyobb képek lelassíthatják a prezentációt.
+
+**Hogyan kezelhetek több, azonos hátterű diát?**  
+Végignézheted a prezentációd minden diáját, és alkalmazhatod ugyanazokat a beállításokat.
+
+**Meg tudom változtatni a háttérkép kitöltési módját?**  
+Igen, a lehetőségek között szerepel `Stretch`, `Tile`, és `Center`.
+
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Előfordulhat, hogy a prezentációk mentésének lehetősége korlátozott; újítsa meg vagy igényeljen ideiglenes licencet.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

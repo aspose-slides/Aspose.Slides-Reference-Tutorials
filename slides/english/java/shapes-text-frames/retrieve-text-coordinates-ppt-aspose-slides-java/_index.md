@@ -129,16 +129,20 @@ Retrieving text portion coordinates with Aspose.Slides for Java enables automati
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - A library for managing PowerPoint files programmatically, offering a wide range of features from creating presentations to extracting data.
-2. **How do I get started with Aspose.Slides for Java?**
-   - Begin by integrating the library into your project using Maven or Gradle and explore the [official documentation](https://reference.aspose.com/slides/java/).
-3. **Can this feature be used in commercial projects?**
-   - Yes, it can be used commercially with a purchased license.
-4. **What are some common issues when extracting coordinates?**
-   - Common pitfalls include incorrect shape or paragraph indices and handling portions that don't have defined coordinates.
-5. **Where can I get support if I encounter issues?**
-   - Visit the [Aspose.Slides forums](https://forum.aspose.com/c/slides/11) for community and official support on any challenges you face.
+**What is Aspose.Slides for Java?**  
+A library for managing PowerPoint files programmatically, offering a wide range of features from creating presentations to extracting data.
+
+**How do I get started with Aspose.Slides for Java?**  
+Begin by integrating the library into your project using Maven or Gradle and explore the [official documentation](https://reference.aspose.com/slides/java/).
+
+**Can this feature be used in commercial projects?**  
+Yes, it can be used commercially with a purchased license.
+
+**What are some common issues when extracting coordinates?**  
+Common pitfalls include incorrect shape or paragraph indices and handling portions that don't have defined coordinates.
+
+**Where can I get support if I encounter issues?**  
+Visit the [Aspose.Slides forums](https://forum.aspose.com/c/slides/11) for community and official support on any challenges you face.
 
 ## Resources
 

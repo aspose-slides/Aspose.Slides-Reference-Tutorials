@@ -146,16 +146,20 @@ Siguiendo esta guía, aprendiste a proteger tus documentos PDF creados a partir 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo establecer diferentes niveles de acceso para mis archivos PDF?**
-   - Personalizar el `PdfAccessPermissions` máscara de bits para incluir o excluir permisos específicos, como copiar contenido o modificar anotaciones.
-2. **¿Aspose.Slides es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero para un uso prolongado necesitarás una licencia.
-3. **¿Puedo aplicar esta configuración también a documentos de Word?**
-   - Sí, Aspose también proporciona bibliotecas para otros tipos de documentos como .NET y Java.
-4. **¿Cuáles son las limitaciones de los permisos de acceso a PDF?**
-   - Los permisos pueden ser anulados por usuarios expertos con ciertas herramientas; no deberían reemplazar un cifrado fuerte para datos altamente sensibles.
-5. **¿Cómo puedo solucionar errores al guardar un PDF?**
-   - Verifique la configuración de su licencia, asegúrese de que todas las rutas y nombres de archivos sean correctos y verifique que esté usando la versión correcta de Aspose.Slides.
+**¿Cómo puedo establecer diferentes niveles de acceso para mis archivos PDF?**  
+Personalizar el `PdfAccessPermissions` máscara de bits para incluir o excluir permisos específicos, como copiar contenido o modificar anotaciones.
+
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero para un uso prolongado necesitarás una licencia.
+
+**¿Puedo aplicar esta configuración también a documentos de Word?**  
+Sí, Aspose también proporciona bibliotecas para otros tipos de documentos como .NET y Java.
+
+**¿Cuáles son las limitaciones de los permisos de acceso a PDF?**  
+Los permisos pueden ser anulados por usuarios expertos con ciertas herramientas; no deberían reemplazar un cifrado fuerte para datos altamente sensibles.
+
+**¿Cómo puedo solucionar errores al guardar un PDF?**  
+Verifique la configuración de su licencia, asegúrese de que todas las rutas y nombres de archivos sean correctos y verifique que esté usando la versión correcta de Aspose.Slides.
 
 ## Recursos
 - **Documentación**:Para obtener detalles más detallados, visite [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

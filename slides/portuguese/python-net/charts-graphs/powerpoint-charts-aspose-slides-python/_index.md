@@ -164,16 +164,21 @@ Você aprendeu a inicializar uma apresentação do PowerPoint e adicionar e form
 **Chamada para ação**: Experimente implementar esta solução em seu próximo projeto para experimentar em primeira mão como a automação pode melhorar sua apresentação!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode usá-lo com uma licença temporária para fins de avaliação ou comprar uma licença completa.
-2. **Como formato diferentes tipos de gráficos com o Aspose.Slides?**
-   - Consulte a documentação para métodos específicos relacionados a cada tipo de gráfico e suas opções de formatação.
-3. **É possível automatizar outros elementos no PowerPoint usando o Aspose.Slides?**
-   - Com certeza! Você pode manipular caixas de texto, imagens, formas e muito mais.
-4. **E se eu encontrar erros ao salvar apresentações?**
-   - Certifique-se de que o caminho de saída esteja correto e gravável. Verifique se há alguma exceção gerada durante a execução. `save()` execução do método.
-5. **O Aspose.Slides pode ser integrado em aplicativos web?**
-   - Sim, ele pode ser usado em scripts Python do lado do servidor para gerar ou modificar apresentações dinamicamente.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode usá-lo com uma licença temporária para fins de avaliação ou comprar uma licença completa.
+
+**Como formato diferentes tipos de gráficos com o Aspose.Slides?**  
+Consulte a documentação para métodos específicos relacionados a cada tipo de gráfico e suas opções de formatação.
+
+**É possível automatizar outros elementos no PowerPoint usando o Aspose.Slides?**  
+Com certeza! Você pode manipular caixas de texto, imagens, formas e muito mais.
+
+**E se eu encontrar erros ao salvar apresentações?**  
+Certifique-se de que o caminho de saída esteja correto e gravável. Verifique se há alguma exceção gerada durante a execução. `save()` execução do método.
+
+**O Aspose.Slides pode ser integrado em aplicativos web?**  
+Sim, ele pode ser usado em scripts Python do lado do servidor para gerar ou modificar apresentações dinamicamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

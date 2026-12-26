@@ -117,17 +117,20 @@ In questo tutorial, abbiamo spiegato come recuperare le cartelle dei font utiliz
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una potente libreria per la gestione dei file PowerPoint in vari ambienti di programmazione, tra cui Python.
-   
-2. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per scaricare e configurare la libreria.
-3. **Posso recuperare solo le cartelle dei font personalizzati?**
-   - Sì, utilizzando chiamate API specifiche pensate appositamente per i font esterni.
-4. **Ho bisogno di una licenza per usufruire di tutte le funzionalità?**
-   - Una prova gratuita o una licenza temporanea fornisce un accesso limitato; per usufruire di tutte le funzionalità è necessario acquistarla.
-5. **Cosa devo fare se un font non viene caricato correttamente?**
-   - Controlla i percorsi delle directory e assicurati che tutte le dipendenze siano configurate correttamente.
+**Che cos'è Aspose.Slides?**  
+Una potente libreria per la gestione dei file PowerPoint in vari ambienti di programmazione, tra cui Python.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per scaricare e configurare la libreria.
+
+**Posso recuperare solo le cartelle dei font personalizzati?**  
+Sì, utilizzando chiamate API specifiche pensate appositamente per i font esterni.
+
+**Ho bisogno di una licenza per usufruire di tutte le funzionalità?**  
+Una prova gratuita o una licenza temporanea fornisce un accesso limitato; per usufruire di tutte le funzionalità è necessario acquistarla.
+
+**Cosa devo fare se un font non viene caricato correttamente?**  
+Controlla i percorsi delle directory e assicurati che tutte le dipendenze siano configurate correttamente.
 
 ## Risorse
 

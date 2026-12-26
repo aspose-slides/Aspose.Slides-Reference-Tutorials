@@ -163,11 +163,15 @@ Tout au long de ce tutoriel, nous avons exploré comment Aspose.Slides pour Java
 Dans une prochaine étape, envisagez d'expérimenter différents types d'objets intégrés ou d'intégrer ces techniques à des applications plus larges. Pour toute question, n'hésitez pas à consulter les forums de la communauté Aspose ou les ressources supplémentaires listées ci-dessous.
 
 ## Section FAQ
-1. **Comment gérer plusieurs objets OLE dans une diapositive ?**
-   - Parcourez toutes les formes et traitez chacune d'elles `OleObjectFrame` séparément.
-2. **Puis-je modifier des fichiers non Excel dans PowerPoint ?**
-   - Oui, Aspose prend en charge différents types de fichiers ; assurez-vous d'utiliser les méthodes de gestion appropriées pour votre format spécifique.
-3. **Que faire si ma présentation ne s'ouvre pas après modification ?**
-   - Vérifiez que tous les flux sont correctement fermés et que les données sont correctement écrites dans l'objet OLE.
-4. **Existe-t-il des limites quant à la taille des fichiers que je peux modifier à l’aide de cette méthode ?**
-   - Bien qu'il n'y ait pas de limite stricte, assurez-vous que votre système dispose de suffisamment de mémoire pour les opérations sur les fichiers volumineux.
+
+**Comment gérer plusieurs objets OLE dans une diapositive ?**  
+Parcourez toutes les formes et traitez chacune d'elles `OleObjectFrame` séparément.
+
+**Puis-je modifier des fichiers non Excel dans PowerPoint ?**  
+Oui, Aspose prend en charge différents types de fichiers ; assurez-vous d'utiliser les méthodes de gestion appropriées pour votre format spécifique.
+
+**Que faire si ma présentation ne s'ouvre pas après modification ?**  
+Vérifiez que tous les flux sont correctement fermés et que les données sont correctement écrites dans l'objet OLE.
+
+**Existe-t-il des limites quant à la taille des fichiers que je peux modifier à l’aide de cette méthode ?**  
+Bien qu'il n'y ait pas de limite stricte, assurez-vous que votre système dispose de suffisamment de mémoire pour les opérations sur les fichiers volumineux.

@@ -155,16 +155,21 @@ Aprendió a convertir presentaciones de PowerPoint a imágenes TIFF en blanco y 
 ¿Listo para probarlo? ¡Implementa esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir varias diapositivas a la vez?**
-   Sí, especifique una matriz de números de diapositivas al guardar la presentación.
-2. **¿Qué es la compresión CCITT4?**
-   Es un método de compresión sin pérdida ideal para imágenes monocromáticas.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   Considere procesar en lotes y liberar recursos rápidamente con `dispose()`.
-4. **¿Existen otros formatos de imagen compatibles con Aspose.Slides?**
-   Sí, admite varios formatos como JPEG, PNG, BMP, etc.
-5. **¿Qué pasa si el archivo de salida es demasiado grande?**
-   Ajuste la configuración de compresión o convierta diapositivas individuales por separado para administrar el tamaño.
+
+**¿Puedo convertir varias diapositivas a la vez?**  
+Sí, especifique una matriz de números de diapositivas al guardar la presentación.
+
+**¿Qué es la compresión CCITT4?**  
+Es un método de compresión sin pérdida ideal para imágenes monocromáticas.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere procesar en lotes y liberar recursos rápidamente con `dispose()`.
+
+**¿Existen otros formatos de imagen compatibles con Aspose.Slides?**  
+Sí, admite varios formatos como JPEG, PNG, BMP, etc.
+
+**¿Qué pasa si el archivo de salida es demasiado grande?**  
+Ajuste la configuración de compresión o convierta diapositivas individuales por separado para administrar el tamaño.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

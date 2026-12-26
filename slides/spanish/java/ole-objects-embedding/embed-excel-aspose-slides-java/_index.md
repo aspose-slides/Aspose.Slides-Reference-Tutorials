@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Siguiendo esta guía, ha aprendido a incrustar eficazmente archivos de Excel como objetos OLE con Aspose.Slides para Java. Experimente con diferentes configuraciones y explore las funcionalidades adicionales que ofrece la biblioteca. Los próximos pasos incluyen integrar estas técnicas en proyectos más grandes o explorar funciones adicionales de Aspose.Slides. ¡Le animamos a implementar estas soluciones en sus presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un marco de objeto OLE?**
-   - Un marco de objeto OLE permite incrustar documentos externos como archivos Excel dentro de una diapositiva de presentación.
-2. **¿Puedo personalizar el tamaño del objeto incrustado?**
-   - Sí, especifique las dimensiones al agregar el marco del objeto OLE en su código.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice prácticas de gestión de memoria eficientes y deseche los recursos rápidamente.
-4. **¿Qué tipos de archivos se pueden incrustar como objetos OLE con Aspose.Slides?**
-   - Los formatos comúnmente admitidos incluyen Excel, Word, PDF, etc.
-5. **¿Dónde puedo encontrar más ejemplos y documentación?**
-   - Visita el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
+
+**¿Qué es un marco de objeto OLE?**  
+Un marco de objeto OLE permite incrustar documentos externos como archivos Excel dentro de una diapositiva de presentación.
+
+**¿Puedo personalizar el tamaño del objeto incrustado?**  
+Sí, especifique las dimensiones al agregar el marco del objeto OLE en su código.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice prácticas de gestión de memoria eficientes y deseche los recursos rápidamente.
+
+**¿Qué tipos de archivos se pueden incrustar como objetos OLE con Aspose.Slides?**  
+Los formatos comúnmente admitidos incluyen Excel, Word, PDF, etc.
+
+**¿Dónde puedo encontrar más ejemplos y documentación?**  
+Visita el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
 
 ## Recursos
 - **Documentación**: Guías completas en [Documentación de Aspose](https://reference.aspose.com/slides/java/)

@@ -166,16 +166,21 @@ Most már elsajátítottad a tintahasználattal történő megjegyzések kezelé
 Készen állsz arra, hogy ezeket a megoldásokat bevezesd a projektjeidbe? Próbáld ki, és nézd meg, hogyan alakítják át a dokumentumkezelési folyamatodat!
 
 ## GYIK szekció
-1. **Hogyan rejthetem el a tintahasználattal készült megjegyzéseket PDF exportáláskor az Aspose.Slides for .NET segítségével?**
-   - Készlet `HideInk` igaznak lenni a `PdfOptions`.
-2. **Konfigurálhatom a raszteres művelet beállításait a tinta objektumokhoz az Aspose.Slides-ban?**
-   - Igen, használd a `InterpretMaskOpAsOpacity` ingatlan belül `InkOptions`.
-3. **Milyen gyakori problémák merülnek fel prezentációk Aspose.Slides segítségével történő exportálásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az optimalizálatlan erőforrás-felhasználás.
-4. **Hogyan kezelhetem hatékonyan a memóriát az Aspose.Slides for .NET használatakor?**
-   - Használd ki a `using` nyilatkozat a tárgyak megfelelő megsemmisítésének biztosítása érdekében.
-5. **Hol találok további információt az Aspose.Slides licenceléséről?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletes licencelési lehetőségekért.
+
+**Hogyan rejthetem el a tintahasználattal készült megjegyzéseket PDF exportáláskor az Aspose.Slides for .NET segítségével?**  
+Készlet `HideInk` igaznak lenni a `PdfOptions`.
+
+**Konfigurálhatom a raszteres művelet beállításait a tinta objektumokhoz az Aspose.Slides-ban?**  
+Igen, használd a `InterpretMaskOpAsOpacity` ingatlan belül `InkOptions`.
+
+**Milyen gyakori problémák merülnek fel prezentációk Aspose.Slides segítségével történő exportálásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az optimalizálatlan erőforrás-felhasználás.
+
+**Hogyan kezelhetem hatékonyan a memóriát az Aspose.Slides for .NET használatakor?**  
+Használd ki a `using` nyilatkozat a tárgyak megfelelő megsemmisítésének biztosítása érdekében.
+
+**Hol találok további információt az Aspose.Slides licenceléséről?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletes licencelési lehetőségekért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/slides/net/

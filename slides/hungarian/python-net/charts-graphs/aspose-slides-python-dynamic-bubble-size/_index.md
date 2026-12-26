@@ -142,16 +142,20 @@ Ha többet szeretne felfedezni, merüljön el a [Aspose.Slides dokumentáció](h
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez Pythonban.
-2. **Hogyan tudom beállítani a buborék méretét, hogy a szélesség helyett a magasságot jelenítse meg?**
-   Változás `BubbleSizeRepresentationType.WIDTH` hogy `BubbleSizeRepresentationType.HEIGHT`.
-3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   Igen, több programozási környezetet is támogat, beleértve a .NET-et és a Javát.
-4. **Melyek az Aspose.Slides használatának fő előnyei?**
-   Lehetővé teszi a prezentációk zökkenőmentes létrehozásának, módosításának és exportálásának automatizálását.
-5. **Van-e költsége az Aspose.Slides Pythonhoz való használatának?**
-   Ingyenes próbaverzió érhető el; azonban a kereskedelmi felhasználáshoz licenc vásárlása szükséges.
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez Pythonban.
+
+**Hogyan tudom beállítani a buborék méretét, hogy a szélesség helyett a magasságot jelenítse meg?**  
+Változás `BubbleSizeRepresentationType.WIDTH` hogy `BubbleSizeRepresentationType.HEIGHT`.
+
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, több programozási környezetet is támogat, beleértve a .NET-et és a Javát.
+
+**Melyek az Aspose.Slides használatának fő előnyei?**  
+Lehetővé teszi a prezentációk zökkenőmentes létrehozásának, módosításának és exportálásának automatizálását.
+
+**Van-e költsége az Aspose.Slides Pythonhoz való használatának?**  
+Ingyenes próbaverzió érhető el; azonban a kereskedelmi felhasználáshoz licenc vásárlása szükséges.
 
 ## Erőforrás
 

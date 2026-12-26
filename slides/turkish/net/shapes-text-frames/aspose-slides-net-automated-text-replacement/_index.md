@@ -158,16 +158,21 @@ Bunu uygulamaya koymaya hazır mısınız? İş akışınızın ne kadar daha ve
 ## SSS Bölümü
 
 ### Sık Sorulan Sorular:
-1. **Metni değiştirirken büyük/küçük harf duyarlılığını nasıl yönetebilirim?**
-   - Aspose.Slides varsayılan olarak büyük/küçük harfe duyarlı arama yapar, ancak mantığı büyük/küçük harfe duyarlı olmayacak şekilde değiştirebilirsiniz.
-2. **Birden fazla sunumdaki metni aynı anda değiştirebilir miyim?**
-   - Evet, sunum dosyalarınız üzerinde bir döngü halinde yineleme yapın ve aynı mantığı uygulayın.
-3. **Yer tutucum başka bir kelimenin parçası olarak görünürse ne olur?**
-   - Daha hassas eşleşmeler için arama kriterlerinizi ayarlayın veya normal ifadeler kullanın.
-4. **Metin yerine görselleri değiştirme desteği var mı?**
-   - Bu eğitim metinlere odaklansa da, Aspose.Slides ayrıca sunumlardaki görselleri yönetmek ve değiştirmek için API'ler de sunuyor.
-5. **Yer tutucusu olmayan slaytları nasıl idare edebilirim?**
-   - Değiştirmeye çalışmadan önce mantığınızın yer tutucuların varlığını kontrol ettiğinden emin olun.
+
+**Metni değiştirirken büyük/küçük harf duyarlılığını nasıl yönetebilirim?**  
+Aspose.Slides varsayılan olarak büyük/küçük harfe duyarlı arama yapar, ancak mantığı büyük/küçük harfe duyarlı olmayacak şekilde değiştirebilirsiniz.
+
+**Birden fazla sunumdaki metni aynı anda değiştirebilir miyim?**  
+Evet, sunum dosyalarınız üzerinde bir döngü halinde yineleme yapın ve aynı mantığı uygulayın.
+
+**Yer tutucum başka bir kelimenin parçası olarak görünürse ne olur?**  
+Daha hassas eşleşmeler için arama kriterlerinizi ayarlayın veya normal ifadeler kullanın.
+
+**Metin yerine görselleri değiştirme desteği var mı?**  
+Bu eğitim metinlere odaklansa da, Aspose.Slides ayrıca sunumlardaki görselleri yönetmek ve değiştirmek için API'ler de sunuyor.
+
+**Yer tutucusu olmayan slaytları nasıl idare edebilirim?**  
+Değiştirmeye çalışmadan önce mantığınızın yer tutucuların varlığını kontrol ettiğinden emin olun.
 
 ## Kaynaklar
 

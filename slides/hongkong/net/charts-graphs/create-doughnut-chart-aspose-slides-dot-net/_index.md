@@ -141,20 +141,20 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 
 ## 常見問題部分
 
-1. **Aspose.Slides for .NET 用於什麼？**  
-   它是一個用於以程式設計方式建立、修改和轉換 PowerPoint 簡報的庫。
+**Aspose.Slides for .NET 用於什麼？**  
+它是一個用於以程式設計方式建立、修改和轉換 PowerPoint 簡報的庫。
 
-2. **我怎麼能改變甜甜圈部分的顏色？**  
-   使用 `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` 調整填充屬性。
+**我怎麼能改變甜甜圈部分的顏色？**  
+使用 `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` 調整填充屬性。
 
-3. **我可以在一次簡報中建立多個圖表嗎？**  
-   是的，透過在不同的投影片或位置上重複圖表建立步驟，可以根據需要添加任意數量的圖表。
+**我可以在一次簡報中建立多個圖表嗎？**  
+是的，透過在不同的投影片或位置上重複圖表建立步驟，可以根據需要添加任意數量的圖表。
 
-4. **如何取得 Aspose.Slides for .NET 的商業使用許可？**  
-   透過 Aspose 官方網站購買許可證以進行商業使用。
+**如何取得 Aspose.Slides for .NET 的商業使用許可？**  
+透過 Aspose 官方網站購買許可證以進行商業使用。
 
-5. **如果我的簡報無法正確保存，我該怎麼辦？**  
-   檢查檔案路徑權限並確保您的專案引用是最新的。
+**如果我的簡報無法正確保存，我該怎麼辦？**  
+檢查檔案路徑權限並確保您的專案引用是最新的。
 
 ## 資源
 

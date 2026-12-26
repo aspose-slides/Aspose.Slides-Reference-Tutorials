@@ -158,16 +158,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak yeni bir sunum oluşturmayı, Sm
 **Sonraki Adımlar:** Farklı SmartArt düzenlerini deneyin ve sunumlarınızı daha da geliştirmek için Aspose.Slides kitaplığının ek özelliklerini keşfedin.
 
 ## SSS Bölümü (H2)
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, bir deneme sürümü mevcuttur. Tam işlevsellik için, satın almayı veya geçici bir lisans edinmeyi düşünün.
-2. **Aspose.Slides'ta SmartArt renklerini nasıl özelleştirebilirim?**
-   - Kullanın `ISmartArtNode` Düğüm-özel renkleri ve stilleri programlı olarak ayarlamak için özellikler.
-3. **Aspose.Slides tüm PowerPoint sürümleriyle uyumlu mudur?**
-   - En son formatları destekler ve farklı PowerPoint sürümleri arasında uyumluluğu garanti eder.
-4. **Aspose.Slides'ı diğer .NET kütüphaneleriyle entegre edebilir miyim?**
-   - Evet, gelişmiş işlevsellik için çeşitli .NET teknolojileriyle sorunsuz bir şekilde bütünleşir.
-5. **Aspose.Slides'ta SmartArt ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Uygulama sırasında karşılaşılan yaygın sorunlara veya hatalara yönelik çözümler için dokümanları ve forumları inceleyin.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, bir deneme sürümü mevcuttur. Tam işlevsellik için, satın almayı veya geçici bir lisans edinmeyi düşünün.
+
+**Aspose.Slides'ta SmartArt renklerini nasıl özelleştirebilirim?**  
+Kullanın `ISmartArtNode` Düğüm-özel renkleri ve stilleri programlı olarak ayarlamak için özellikler.
+
+**Aspose.Slides tüm PowerPoint sürümleriyle uyumlu mudur?**  
+En son formatları destekler ve farklı PowerPoint sürümleri arasında uyumluluğu garanti eder.
+
+**Aspose.Slides'ı diğer .NET kütüphaneleriyle entegre edebilir miyim?**  
+Evet, gelişmiş işlevsellik için çeşitli .NET teknolojileriyle sorunsuz bir şekilde bütünleşir.
+
+**Aspose.Slides'ta SmartArt ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Uygulama sırasında karşılaşılan yaygın sorunlara veya hatalara yönelik çözümler için dokümanları ve forumları inceleyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/net/)

@@ -143,16 +143,20 @@ Aprendió a configurar Aspose.Slides, a extraer hipervínculos falsos y reales d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo extraer hipervínculos de todas las diapositivas a la vez?**
-   - Sí, recorra cada diapositiva y aplique la misma lógica de extracción.
-2. **¿Es posible modificar los enlaces extraídos?**
-   - ¡Por supuesto! Puedes reemplazar o actualizar los hipervínculos según sea necesario usando los métodos de Aspose.Slides.
-3. **¿Cómo manejo los enlaces rotos?**
-   - Utilice comprobaciones de validación después de la extracción para identificar y corregir URL dañadas.
-4. **¿Se puede utilizar este método en el procesamiento por lotes?**
-   - Sí, integre la lógica en los scripts para el procesamiento por lotes automatizado.
-5. **¿Cuáles son los problemas comunes al extraer hipervínculos?**
-   - Los desafíos comunes incluyen índices de forma incorrectos y archivos inaccesibles: asegúrese de que las rutas y los índices estén validados.
+**¿Puedo extraer hipervínculos de todas las diapositivas a la vez?**  
+Sí, recorra cada diapositiva y aplique la misma lógica de extracción.
+
+**¿Es posible modificar los enlaces extraídos?**  
+¡Por supuesto! Puedes reemplazar o actualizar los hipervínculos según sea necesario usando los métodos de Aspose.Slides.
+
+**¿Cómo manejo los enlaces rotos?**  
+Utilice comprobaciones de validación después de la extracción para identificar y corregir URL dañadas.
+
+**¿Se puede utilizar este método en el procesamiento por lotes?**  
+Sí, integre la lógica en los scripts para el procesamiento por lotes automatizado.
+
+**¿Cuáles son los problemas comunes al extraer hipervínculos?**  
+Los desafíos comunes incluyen índices de forma incorrectos y archivos inaccesibles: asegúrese de que las rutas y los índices estén validados.
 
 ## Recursos
 

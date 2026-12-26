@@ -142,16 +142,21 @@ További funkciók, például az animáció exportálása vagy a diák klónozá
 Készen állsz kipróbálni? Látogasd meg az alábbi forrásokat, és kezdd el a megvalósítást még ma!
 
 ## GYIK szekció
-1. **Mi a raszterezés a PDF konvertálásában?** 
-   A raszterezés képpé alakítja a szöveget, így biztosítva, hogy a nem támogatott betűtípusok helyesen jelenjenek meg.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   Igen, egy ingyenes próbaverzió lehetővé teszi a funkcióinak felfedezését.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   Használjon memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
-4. **Milyen gyakori konverziós problémák vannak?**
-   Gyakran előfordulnak betűtípus-megjelenítési problémák és fájlelérési útvonal hibák.
-5. **Hol találok további információt az Aspose.Slides Java-hoz készült verziójáról?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért.
+
+**Mi a raszterezés a PDF konvertálásában?**  
+A raszterezés képpé alakítja a szöveget, így biztosítva, hogy a nem támogatott betűtípusok helyesen jelenjenek meg.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, egy ingyenes próbaverzió lehetővé teszi a funkcióinak felfedezését.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
+
+**Milyen gyakori konverziós problémák vannak?**  
+Gyakran előfordulnak betűtípus-megjelenítési problémák és fájlelérési útvonal hibák.
+
+**Hol találok további információt az Aspose.Slides Java-hoz készült verziójáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) részletes útmutatókért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

@@ -155,20 +155,20 @@ Para aprofundar seu conhecimento, explore mais recursos do Aspose.Slides acessan
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que meus nós SmartArt sejam atualizados corretamente?**
-   Certifique-se de iterar sobre cada nó, recuperar suas propriedades e atualizá-las conforme necessário dentro da estrutura do loop.
+**Como posso garantir que meus nós SmartArt sejam atualizados corretamente?**  
+Certifique-se de iterar sobre cada nó, recuperar suas propriedades e atualizá-las conforme necessário dentro da estrutura do loop.
 
-2. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   Sim, ele foi projetado para gerenciar arquivos grandes de forma eficaz; no entanto, otimizar seu código para desempenho é essencial.
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, ele foi projetado para gerenciar arquivos grandes de forma eficaz; no entanto, otimizar seu código para desempenho é essencial.
 
-3. **E se minha forma SmartArt não for reconhecida pelo Aspose.Slides?**
-   Certifique-se de estar usando a versão correta do Aspose.Slides que suporta os recursos do PowerPoint necessários.
+**E se minha forma SmartArt não for reconhecida pelo Aspose.Slides?**  
+Certifique-se de estar usando a versão correta do Aspose.Slides que suporta os recursos do PowerPoint necessários.
 
-4. **Como posso personalizar a aparência das formas SmartArt?**
-   Use métodos fornecidos por `ISmartArt` para modificar estilos, cores e layouts programaticamente.
+**Como posso personalizar a aparência das formas SmartArt?**  
+Use métodos fornecidos por `ISmartArt` para modificar estilos, cores e layouts programaticamente.
 
-5. **Onde posso encontrar suporte se tiver problemas?**
-   Visita [Fórum do Aspose](https://forum.aspose.com/c/slides/11) para apoio comunitário e profissional.
+**Onde posso encontrar suporte se tiver problemas?**  
+Visita [Fórum do Aspose](https://forum.aspose.com/c/slides/11) para apoio comunitário e profissional.
 
 ## Recursos
 

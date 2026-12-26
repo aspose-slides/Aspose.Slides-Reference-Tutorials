@@ -134,20 +134,20 @@ Explore más funcionalidades en Aspose.Slides para mejorar sus habilidades de ge
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca para manipular programáticamente presentaciones de PowerPoint en aplicaciones .NET.
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca para manipular programáticamente presentaciones de PowerPoint en aplicaciones .NET.
 
-2. **¿Cómo clonar diapositivas usando C#?**
-   - Utilice el `AddClone` método de la `ISlideCollection` clase.
+**¿Cómo clonar diapositivas usando C#?**  
+Utilice el `AddClone` método de la `ISlideCollection` clase.
 
-3. **¿Puedo clonar varias diapositivas a la vez?**
-   - Sí, puedes iterar sobre una variedad de diapositivas y clonarlas según sea necesario.
+**¿Puedo clonar varias diapositivas a la vez?**  
+Sí, puedes iterar sobre una variedad de diapositivas y clonarlas según sea necesario.
 
-4. **¿Cuáles son los problemas comunes al clonar diapositivas?**
-   - Las rutas de archivos incorrectas o las dependencias faltantes podrían generar errores.
+**¿Cuáles son los problemas comunes al clonar diapositivas?**  
+Las rutas de archivos incorrectas o las dependencias faltantes podrían generar errores.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Slides?**
-   - Verificar [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías y tutoriales completos.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Slides?**  
+Verificar [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías y tutoriales completos.
 
 ## Recursos
 

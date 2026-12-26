@@ -147,16 +147,21 @@ Envisagez d'explorer des fonctionnalités supplémentaires d'Aspose.Slides telle
 Prêt à passer à l'étape suivante ? Adoptez cette solution et commencez à optimiser vos présentations dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer plusieurs séries de graphiques ?**
-   - Itérer sur chaque `chart.chart_data.series` élément selon les besoins.
-2. **Puis-je effacer sélectivement des points de données en fonction de critères ?**
-   - Oui, implémentez la logique conditionnelle dans la boucle d’itération.
-3. **Que faire si j'obtiens une erreur de chemin de fichier ?**
-   - Vérifiez vos chemins de répertoire et vos autorisations pour la lecture/écriture de fichiers.
-4. **Est-il possible d’annuler les modifications après avoir effacé les points de données ?**
-   - Conservez des sauvegardes des présentations originales avant d’apporter des modifications.
-5. **Comment puis-je intégrer Aspose.Slides avec d’autres bibliothèques Python ?**
-   - Exploitez les fonctionnalités d'interopérabilité pour combiner des fonctionnalités, telles que l'utilisation `pandas` pour la manipulation de données avec Aspose.Slides.
+
+**Comment gérer plusieurs séries de graphiques ?**  
+Itérer sur chaque `chart.chart_data.series` élément selon les besoins.
+
+**Puis-je effacer sélectivement des points de données en fonction de critères ?**  
+Oui, implémentez la logique conditionnelle dans la boucle d’itération.
+
+**Que faire si j'obtiens une erreur de chemin de fichier ?**  
+Vérifiez vos chemins de répertoire et vos autorisations pour la lecture/écriture de fichiers.
+
+**Est-il possible d’annuler les modifications après avoir effacé les points de données ?**  
+Conservez des sauvegardes des présentations originales avant d’apporter des modifications.
+
+**Comment puis-je intégrer Aspose.Slides avec d’autres bibliothèques Python ?**  
+Exploitez les fonctionnalités d'interopérabilité pour combiner des fonctionnalités, telles que l'utilisation `pandas` pour la manipulation de données avec Aspose.Slides.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

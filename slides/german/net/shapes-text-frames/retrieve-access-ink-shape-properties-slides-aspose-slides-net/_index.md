@@ -133,20 +133,21 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Slides für .NET Fre
 Sind Sie bereit, dieses Wissen in die Praxis umzusetzen? Versuchen Sie, die Lösung in Ihren eigenen Projekten zu implementieren und sehen Sie, wie sie Ihren Arbeitsablauf verändern kann!
 
 ## FAQ-Bereich
-1. **Was ist eine Tintenform in PowerPoint?**
-   - Mit einer Tintenform können Benutzer Freiformlinien direkt auf Folien zeichnen, was für Anmerkungen oder kreative Designs nützlich ist.
 
-2. **Wie stelle ich sicher, dass Aspose.Slides mit meinem .NET-Projekt ordnungsgemäß funktioniert?**
-   - Überprüfen Sie die .NET-Versionskompatibilität Ihres Projekts und stellen Sie sicher, dass alle Abhängigkeiten installiert sind.
+**Was ist eine Tintenform in PowerPoint?**  
+Mit einer Tintenform können Benutzer Freiformlinien direkt auf Folien zeichnen, was für Anmerkungen oder kreative Designs nützlich ist.
 
-3. **Kann ich mehrere Ink-Formen gleichzeitig ändern?**
-   - Ja, indem Sie die Formensammlung der Folie durchlaufen, können Sie programmgesteuert Änderungen an jedem Ink-Objekt vornehmen.
+**Wie stelle ich sicher, dass Aspose.Slides mit meinem .NET-Projekt ordnungsgemäß funktioniert?**  
+Überprüfen Sie die .NET-Versionskompatibilität Ihres Projekts und stellen Sie sicher, dass alle Abhängigkeiten installiert sind.
 
-4. **Was passiert, wenn meine Präsentation keine Ink-Formen enthält?**
-   - Stellen Sie sicher, dass Ihre Präsentation mindestens eine Tintenform enthält, oder passen Sie den Code an, um solche Szenarien reibungslos zu handhaben.
+**Kann ich mehrere Ink-Formen gleichzeitig ändern?**  
+Ja, indem Sie die Formensammlung der Folie durchlaufen, können Sie programmgesteuert Änderungen an jedem Ink-Objekt vornehmen.
 
-5. **Wie handhabe ich die Lizenzierung für Aspose.Slides in einer Produktionsumgebung?**
-   - Erwerben Sie eine Abonnementlizenz und wenden Sie diese an mit `License.SetLicense()` Methode, wie zuvor gezeigt.
+**Was passiert, wenn meine Präsentation keine Ink-Formen enthält?**  
+Stellen Sie sicher, dass Ihre Präsentation mindestens eine Tintenform enthält, oder passen Sie den Code an, um solche Szenarien reibungslos zu handhaben.
+
+**Wie handhabe ich die Lizenzierung für Aspose.Slides in einer Produktionsumgebung?**  
+Erwerben Sie eine Abonnementlizenz und wenden Sie diese an mit `License.SetLicense()` Methode, wie zuvor gezeigt.
 
 ## Ressourcen
 - [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

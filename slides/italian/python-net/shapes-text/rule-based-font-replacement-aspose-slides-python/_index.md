@@ -147,16 +147,20 @@ Seguendo questa guida, hai imparato a implementare la sostituzione dei font basa
 
 ## Sezione FAQ
 
-1. **Che cosa si intende per sostituzione dei font basata su regole?**
-   - Consente di specificare font di riserva da utilizzare quando i font originali non sono accessibili, garantendo una formattazione coerente.
-2. **Come faccio a installare Aspose.Slides per Python?**
-   - Usa pip: `pip install aspose.slides`.
-3. **Posso sostituire più font in una volta sola?**
-   - Sì, crea e aggiungi più `FontSubstRule` oggetti alla tua raccolta di regole.
-4. **Cosa succede se anche il font di destinazione non è disponibile?**
-   - Se né i font di origine né quelli di destinazione sono accessibili, Aspose.Slides utilizzerà un font di sistema predefinito.
-5. **Esiste un limite al numero di regole di sostituzione che posso creare?**
-   - Non esiste un limite esplicito, ma le prestazioni potrebbero essere compromesse da un numero eccessivo di regole complesse.
+**Che cosa si intende per sostituzione dei font basata su regole?**  
+Consente di specificare font di riserva da utilizzare quando i font originali non sono accessibili, garantendo una formattazione coerente.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Usa pip: `pip install aspose.slides`.
+
+**Posso sostituire più font in una volta sola?**  
+Sì, crea e aggiungi più `FontSubstRule` oggetti alla tua raccolta di regole.
+
+**Cosa succede se anche il font di destinazione non è disponibile?**  
+Se né i font di origine né quelli di destinazione sono accessibili, Aspose.Slides utilizzerà un font di sistema predefinito.
+
+**Esiste un limite al numero di regole di sostituzione che posso creare?**  
+Non esiste un limite esplicito, ma le prestazioni potrebbero essere compromesse da un numero eccessivo di regole complesse.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

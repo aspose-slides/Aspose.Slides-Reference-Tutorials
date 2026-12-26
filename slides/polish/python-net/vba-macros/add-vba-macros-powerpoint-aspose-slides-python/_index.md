@@ -177,16 +177,20 @@ Gotowy, aby pójść dalej? Spróbuj wdrożyć te techniki w swoim następnym pr
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Jest to biblioteka umożliwiająca programową manipulację i tworzenie prezentacji PowerPoint przy użyciu języka Python.
-2. **Czy mogę dodawać makra VBA bez licencji?**
-   - Tak, ale wersja próbna ma ograniczone funkcje.
-3. **Jak rozwiązać problem, jeśli makro nie działa?**
-   - Sprawdź, czy w kodzie VBA nie ma błędów składniowych i upewnij się, że wszystkie ścieżki do bibliotek są poprawne.
-4. **Jakie inne języki programowania mogą wykorzystywać Aspose.Slides?**
-   - Aspose.Slides jest dostępny również dla .NET, Java i C++.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Czym jest Aspose.Slides dla języka Python?**  
+Jest to biblioteka umożliwiająca programową manipulację i tworzenie prezentacji PowerPoint przy użyciu języka Python.
+
+**Czy mogę dodawać makra VBA bez licencji?**  
+Tak, ale wersja próbna ma ograniczone funkcje.
+
+**Jak rozwiązać problem, jeśli makro nie działa?**  
+Sprawdź, czy w kodzie VBA nie ma błędów składniowych i upewnij się, że wszystkie ścieżki do bibliotek są poprawne.
+
+**Jakie inne języki programowania mogą wykorzystywać Aspose.Slides?**  
+Aspose.Slides jest dostępny również dla .NET, Java i C++.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

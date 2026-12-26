@@ -113,16 +113,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengha
 **Ajakan Bertindak:** Terapkan solusi ini dalam proyek Anda berikutnya untuk menyederhanakan pengeditan PowerPoint!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkan perpustakaan ke lingkungan Anda.
-2. **Bisakah saya menghapus beberapa slide sekaligus?**
-   - Saat ini, Anda perlu menelepon `remove_at()` untuk setiap slide secara individual berdasarkan indeks.
-3. **Bagaimana jika saya mencoba menghapus indeks slide yang tidak ada?**
-   - Anda akan mengalami kesalahan; pastikan indeks berada dalam rentang yang ada.
-4. **Bagaimana cara memperoleh lisensi sementara?**
-   - Mengunjungi [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk rinciannya.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**
-   - Lihat di sini [dokumentasi resmi](https://reference.aspose.com/slides/python-net/).
+
+**Bagaimana cara menginstal Aspose.Slides Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkan perpustakaan ke lingkungan Anda.
+
+**Bisakah saya menghapus beberapa slide sekaligus?**  
+Saat ini, Anda perlu menelepon `remove_at()` untuk setiap slide secara individual berdasarkan indeks.
+
+**Bagaimana jika saya mencoba menghapus indeks slide yang tidak ada?**  
+Anda akan mengalami kesalahan; pastikan indeks berada dalam rentang yang ada.
+
+**Bagaimana cara memperoleh lisensi sementara?**  
+Mengunjungi [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk rinciannya.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**  
+Lihat di sini [dokumentasi resmi](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - Dokumentasi: [Dokumen Resmi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

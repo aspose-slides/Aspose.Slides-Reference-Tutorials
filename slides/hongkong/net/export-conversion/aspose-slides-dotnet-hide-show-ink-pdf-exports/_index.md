@@ -166,16 +166,21 @@ Presentation pres = new Presentation();
 準備好在您的專案中實施這些解決方案了嗎？嘗試一下，看看它如何改變您的文件管理流程！
 
 ## 常見問題部分
-1. **使用 Aspose.Slides for .NET 匯出為 PDF 時如何隱藏墨跡註解？**
-   - 放 `HideInk` 為真 `PdfOptions`。
-2. **我可以在 Aspose.Slides 中為墨水物件配置光柵操作設定嗎？**
-   - 是的，使用 `InterpretMaskOpAsOpacity` 財產範圍之內 `InkOptions`。
-3. **使用 Aspose.Slides 匯出簡報時有哪些常見問題？**
-   - 常見問題包括檔案路徑不正確和資源使用未最佳化。
-4. **使用 Aspose.Slides for .NET 時如何有效管理記憶體？**
-   - 利用 `using` 聲明以確保正確處置物品。
-5. **在哪裡可以找到有關 Aspose.Slides 許可的更多資訊？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解詳細的許可選項。
+
+**使用 Aspose.Slides for .NET 匯出為 PDF 時如何隱藏墨跡註解？**  
+放 `HideInk` 為真 `PdfOptions`。
+
+**我可以在 Aspose.Slides 中為墨水物件配置光柵操作設定嗎？**  
+是的，使用 `InterpretMaskOpAsOpacity` 財產範圍之內 `InkOptions`。
+
+**使用 Aspose.Slides 匯出簡報時有哪些常見問題？**  
+常見問題包括檔案路徑不正確和資源使用未最佳化。
+
+**使用 Aspose.Slides for .NET 時如何有效管理記憶體？**  
+利用 `using` 聲明以確保正確處置物品。
+
+**在哪裡可以找到有關 Aspose.Slides 許可的更多資訊？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解詳細的許可選項。
 
 ## 資源
 - **文件**：https://reference.aspose.com/slides/net/

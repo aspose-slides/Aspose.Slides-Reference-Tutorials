@@ -167,17 +167,21 @@ Dengan mengotomatiskan presentasi PowerPoint menggunakan Aspose.Slides untuk Jav
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur Aspose.Slides jika saya baru mengenal Java?**
-   - Mulailah dengan menginstal JDK dan menyiapkan IDE Java seperti IntelliJ IDEA atau Eclipse.
-   
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fitur dasar.
-3. **Format file apa yang didukung Aspose.Slides untuk input/output?**
-   - Mendukung PPT, PPTX, dan format presentasi populer lainnya.
-4. **Bagaimana cara menangani kesalahan saat memuat presentasi?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan memastikan sumber daya dirilis dengan benar.
-5. **Apakah mungkin untuk mengotomatiskan transisi slide dengan Aspose.Slides?**
-   - Ya, Anda dapat mengatur transisi slide secara terprogram untuk alur presentasi yang lebih lancar.
+
+**Bagaimana cara mengatur Aspose.Slides jika saya baru mengenal Java?**  
+Mulailah dengan menginstal JDK dan menyiapkan IDE Java seperti IntelliJ IDEA atau Eclipse.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fitur dasar.
+
+**Format file apa yang didukung Aspose.Slides untuk input/output?**  
+Mendukung PPT, PPTX, dan format presentasi populer lainnya.
+
+**Bagaimana cara menangani kesalahan saat memuat presentasi?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan memastikan sumber daya dirilis dengan benar.
+
+**Apakah mungkin untuk mengotomatiskan transisi slide dengan Aspose.Slides?**  
+Ya, Anda dapat mengatur transisi slide secara terprogram untuk alur presentasi yang lebih lancar.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

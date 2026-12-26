@@ -132,16 +132,21 @@ den här handledningen har vi gått igenom hur man ställer in bildbakgrunder me
 Utforska fler funktioner i Aspose.Slides, som att lägga till animationer eller integrera multimediaelement i dina bilder. Experimentera med olika bakgrundsfärger för att se vad som fungerar bäst för din publik.
 
 ## FAQ-sektion
-1. **Vad är syftet med att ställa in bakgrundsfärgen för en bild?**
-   - Det förstärker den visuella attraktionskraften och kan förmedla specifika teman eller känslor.
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod för att testa dess funktioner.
-3. **Hur ändrar jag bakgrundsfärgen till något annat än blått?**
-   - Byt bara ut `System.Drawing.Color.Blue` med din önskade färg.
-4. **Är det möjligt att ställa in tonad bakgrund istället för solida färger?**
-   - Ja, Aspose.Slides stöder olika fyllningstyper, inklusive övertoningar.
-5. **Vad händer om mina katalogsökvägar är felaktiga?**
-   - Se till att de angivna katalogerna finns eller skapa dem innan du sparar filer.
+
+**Vad är syftet med att ställa in bakgrundsfärgen för en bild?**  
+Det förstärker den visuella attraktionskraften och kan förmedla specifika teman eller känslor.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod för att testa dess funktioner.
+
+**Hur ändrar jag bakgrundsfärgen till något annat än blått?**  
+Byt bara ut `System.Drawing.Color.Blue` med din önskade färg.
+
+**Är det möjligt att ställa in tonad bakgrund istället för solida färger?**  
+Ja, Aspose.Slides stöder olika fyllningstyper, inklusive övertoningar.
+
+**Vad händer om mina katalogsökvägar är felaktiga?**  
+Se till att de angivna katalogerna finns eller skapa dem innan du sparar filer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

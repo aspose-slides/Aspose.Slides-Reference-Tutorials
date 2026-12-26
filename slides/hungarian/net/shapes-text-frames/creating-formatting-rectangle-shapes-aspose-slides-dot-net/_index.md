@@ -107,16 +107,22 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Megtanultad, hogyan hozhatsz létre és formázhatsz téglalap alakú alakzatot PowerPointban az Aspose.Slides for .NET használatával. Ez az oktatóanyag a környezet beállítását, a kód megvalósítását és a gyakorlati alkalmazások feltárását ismertette. További felfedezéshez érdemes lehet összetettebb alakzatokkal foglalkozni, vagy akár teljes diavetítéseket automatizálni ezzel a hatékony könyvtárral.
 Kísérletezz különböző színekkel és szegélystílusokkal, hogy lásd, hogyan tehetik még vonzóbbá a prezentációidat!
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PowerPoint-bemutatókat.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban leírtak szerint.
-3. **Alkalmazhatok más alakzatokat is ezzel a módszerrel?**
-   - Igen, hasonló kóddal hozhatsz létre különféle alakzatokat, például köröket és ellipsziseket a `ShapeType`.
-4. **Milyen gyakori problémák merülnek fel az alakzatok formázásakor?**
-   - Gyakori problémák közé tartozik a paraméterek helytelen konfigurációja miatti helytelen pozicionálás vagy méretezés.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja az erőforrás-felhasználást, kezelje hatékonyan a memóriát, és alkalmazzon hatékony kódolási gyakorlatokat a teljesítményről szóló részben tárgyaltak szerint.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PowerPoint-bemutatókat.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban leírtak szerint.
+
+**Alkalmazhatok más alakzatokat is ezzel a módszerrel?**  
+Igen, hasonló kóddal hozhatsz létre különféle alakzatokat, például köröket és ellipsziseket a `ShapeType`.
+
+**Milyen gyakori problémák merülnek fel az alakzatok formázásakor?**  
+Gyakori problémák közé tartozik a paraméterek helytelen konfigurációja miatti helytelen pozicionálás vagy méretezés.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja az erőforrás-felhasználást, kezelje hatékonyan a memóriát, és alkalmazzon hatékony kódolási gyakorlatokat a teljesítményről szóló részben tárgyaltak szerint.
+
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides letöltése .NET-hez](https://releases.aspose.com/slides/net/)

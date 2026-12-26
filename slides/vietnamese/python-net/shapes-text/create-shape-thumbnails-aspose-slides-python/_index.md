@@ -138,16 +138,20 @@ Sẵn sàng tạo hình thu nhỏ của riêng bạn? Hãy thử triển khai gi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu với giấy phép tạm thời hoặc phiên bản dùng thử có sẵn trên [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang.
-2. **Tôi phải xử lý bài thuyết trình có nhiều slide như thế nào?**
-   - Vòng lặp qua `presentation.slides` và áp dụng logic tương tự cho từng slide nếu cần.
-3. **Có thể trích xuất hình ảnh từ các định dạng tệp khác không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX và ODP. Điều chỉnh tệp đầu vào của bạn cho phù hợp.
-4. **Nếu hình dạng của tôi không chứa hình ảnh thì sao?**
-   - Đảm bảo hình dạng mục tiêu tương thích với việc trích xuất hình ảnh hoặc sửa đổi mã của bạn để xử lý những trường hợp như vậy một cách hợp lý.
-5. **Tôi có thể tích hợp Aspose.Slides vào ứng dụng web không?**
-   - Hoàn toàn đúng! Aspose.Slides có thể được tích hợp vào các ứng dụng web để xử lý và hiển thị bản trình bày động.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu với giấy phép tạm thời hoặc phiên bản dùng thử có sẵn trên [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang.
+
+**Tôi phải xử lý bài thuyết trình có nhiều slide như thế nào?**  
+Vòng lặp qua `presentation.slides` và áp dụng logic tương tự cho từng slide nếu cần.
+
+**Có thể trích xuất hình ảnh từ các định dạng tệp khác không?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX và ODP. Điều chỉnh tệp đầu vào của bạn cho phù hợp.
+
+**Nếu hình dạng của tôi không chứa hình ảnh thì sao?**  
+Đảm bảo hình dạng mục tiêu tương thích với việc trích xuất hình ảnh hoặc sửa đổi mã của bạn để xử lý những trường hợp như vậy một cách hợp lý.
+
+**Tôi có thể tích hợp Aspose.Slides vào ứng dụng web không?**  
+Hoàn toàn đúng! Aspose.Slides có thể được tích hợp vào các ứng dụng web để xử lý và hiển thị bản trình bày động.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

@@ -139,16 +139,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar kataloger om de 
 Utforska fler funktioner i Aspose.Slides genom att besöka [Aspose-dokumentation](https://reference.aspose.com/slides/java/)Experimentera med olika multimediaelement för att ytterligare förbättra dina presentationer.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?** 
-   Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java-program.
-2. **Hur hanterar jag stora videofiler när jag bäddar in dem i bilder?**
-   Optimera videofilstorlekar och använd effektiva format för att säkerställa smidig prestanda.
-3. **Kan jag anpassa uppspelningsinställningarna för inbäddade videor?**
-   Ja, Aspose.Slides låter dig ställa in olika uppspelningsalternativ som automatisk uppspelning och volymkontroll.
-4. **Vad händer om min katalogskapande misslyckas på grund av behörighetsproblem?**
-   Se till att din applikation har nödvändiga behörigheter eller hantera undantag på rätt sätt i din kod.
-5. **Finns det något sätt att förhandsgranska ändringarna innan presentationen sparas?**
-   Använd Aspose.Slides renderingsfunktioner för att förhandsgranska bilder i din Java-miljö.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java-program.
+
+**Hur hanterar jag stora videofiler när jag bäddar in dem i bilder?**  
+Optimera videofilstorlekar och använd effektiva format för att säkerställa smidig prestanda.
+
+**Kan jag anpassa uppspelningsinställningarna för inbäddade videor?**  
+Ja, Aspose.Slides låter dig ställa in olika uppspelningsalternativ som automatisk uppspelning och volymkontroll.
+
+**Vad händer om min katalogskapande misslyckas på grund av behörighetsproblem?**  
+Se till att din applikation har nödvändiga behörigheter eller hantera undantag på rätt sätt i din kod.
+
+**Finns det något sätt att förhandsgranska ändringarna innan presentationen sparas?**  
+Använd Aspose.Slides renderingsfunktioner för att förhandsgranska bilder i din Java-miljö.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

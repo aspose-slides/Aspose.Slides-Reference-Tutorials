@@ -139,16 +139,20 @@ Prêt à approfondir le sujet ? Essayez d'appliquer ces solutions à vos propre
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque qui permet de créer, de manipuler et d'extraire des informations à partir de fichiers PowerPoint par programmation.
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser pip : `pip install aspose.slides`.
-3. **Puis-je extraire les identifiants de forme de toutes les diapositives à la fois ?**
-   - Oui, itérer sur `presentation.slides` pour accéder à chaque diapositive et à ses formes.
-4. **Quels sont les problèmes courants lors de l’accès aux formes ?**
-   - Assurez-vous que le chemin du fichier est correct, que les autorisations sont définies et que les dépendances sont installées.
-5. **Comment obtenir une licence pour Aspose.Slides ?**
-   - Visite [cette page](https://purchase.aspose.com/buy) pour acheter ou demander une licence temporaire.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque qui permet de créer, de manipuler et d'extraire des informations à partir de fichiers PowerPoint par programmation.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser pip : `pip install aspose.slides`.
+
+**Puis-je extraire les identifiants de forme de toutes les diapositives à la fois ?**  
+Oui, itérer sur `presentation.slides` pour accéder à chaque diapositive et à ses formes.
+
+**Quels sont les problèmes courants lors de l’accès aux formes ?**  
+Assurez-vous que le chemin du fichier est correct, que les autorisations sont définies et que les dépendances sont installées.
+
+**Comment obtenir une licence pour Aspose.Slides ?**  
+Visite [cette page](https://purchase.aspose.com/buy) pour acheter ou demander une licence temporaire.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

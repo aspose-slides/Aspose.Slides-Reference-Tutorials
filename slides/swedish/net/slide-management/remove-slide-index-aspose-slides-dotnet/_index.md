@@ -132,16 +132,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt tar bort bild
 Vi uppmuntrar dig att omsätta dessa färdigheter i praktiken och utforska mer om vad Aspose.Slides kan erbjuda!
 
 ## FAQ-sektion
-1. **Kan jag ta bort flera bilder samtidigt?**
-   - Ja, genom att ringa `RemoveAt()` i en loop med lämpliga index.
-2. **Hur hanterar jag undantag när jag tar bort bilder?**
-   - Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidigt sätt.
-3. **Är det möjligt att ångra borttagning av bilder?**
-   - Även om Aspose.Slides inte stöder en "ångra"-funktion, kan du skapa säkerhetskopior innan du gör ändringar.
-4. **Vad händer om indexet är utanför intervallet?**
-   - Se till att dina index ligger inom det giltiga intervallet genom att först kontrollera det totala antalet bilder.
-5. **Kan den här metoden användas för stora presentationer?**
-   - Ja, men överväg prestandaoptimeringar som att bara ladda nödvändiga delar av presentationen när du arbetar med mycket stora filer.
+
+**Kan jag ta bort flera bilder samtidigt?**  
+Ja, genom att ringa `RemoveAt()` i en loop med lämpliga index.
+
+**Hur hanterar jag undantag när jag tar bort bilder?**  
+Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidigt sätt.
+
+**Är det möjligt att ångra borttagning av bilder?**  
+Även om Aspose.Slides inte stöder en "ångra"-funktion, kan du skapa säkerhetskopior innan du gör ändringar.
+
+**Vad händer om indexet är utanför intervallet?**  
+Se till att dina index ligger inom det giltiga intervallet genom att först kontrollera det totala antalet bilder.
+
+**Kan den här metoden användas för stora presentationer?**  
+Ja, men överväg prestandaoptimeringar som att bara ladda nödvändiga delar av presentationen när du arbetar med mycket stora filer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

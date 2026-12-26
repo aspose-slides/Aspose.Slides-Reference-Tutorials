@@ -146,16 +146,21 @@ Al trabajar con multimedia en presentaciones:
 Siguiendo este tutorial, aprendiste a incrustar eficazmente vídeos de YouTube en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta función puede transformar tus presentaciones añadiendo un elemento dinámico e interactivo. Para seguir mejorando tus habilidades, explora otras funciones de la biblioteca Aspose.Slides, como la manipulación de gráficos o las transiciones de diapositivas.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo incrustar vídeos de fuentes distintas a YouTube?**
-   - Sí, puedes incrustar cualquier vídeo accesible a través de una URL en un formato compatible con iframe.
-2. **¿Cómo manejo archivos de vídeo grandes en presentaciones?**
-   - Considere los enlaces de transmisión y optimice su presentación para visualización web para reducir los tiempos de carga.
-3. **¿Es posible agregar varios vídeos en una diapositiva?**
-   - Por supuesto, puedes repetirlo. `AddVideoFrame` Método para vídeos adicionales.
-4. **¿Qué pasa si la URL del vídeo no es de acceso público?**
-   - Asegúrese de que la URL no requiera autenticación ni permisos especiales.
-5. **¿Cómo puedo personalizar aún más las opciones de reproducción?**
-   - Explore la documentación de Aspose.Slides para conocer controles avanzados como configuraciones de volumen y bucle.
+
+**¿Puedo incrustar vídeos de fuentes distintas a YouTube?**  
+Sí, puedes incrustar cualquier vídeo accesible a través de una URL en un formato compatible con iframe.
+
+**¿Cómo manejo archivos de vídeo grandes en presentaciones?**  
+Considere los enlaces de transmisión y optimice su presentación para visualización web para reducir los tiempos de carga.
+
+**¿Es posible agregar varios vídeos en una diapositiva?**  
+Por supuesto, puedes repetirlo. `AddVideoFrame` Método para vídeos adicionales.
+
+**¿Qué pasa si la URL del vídeo no es de acceso público?**  
+Asegúrese de que la URL no requiera autenticación ni permisos especiales.
+
+**¿Cómo puedo personalizar aún más las opciones de reproducción?**  
+Explore la documentación de Aspose.Slides para conocer controles avanzados como configuraciones de volumen y bucle.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

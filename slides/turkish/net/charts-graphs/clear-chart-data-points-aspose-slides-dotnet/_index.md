@@ -130,16 +130,21 @@ Aspose.Slides for .NET kullanarak PowerPoint'te belirli grafik serisi veri nokta
 Bu bilgiyi eyleme geçirmeye hazır mısınız? Çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Tüm veri noktalarını aynı anda temizleyebilir miyim?**
-   - Evet, kullan `chart.ChartData.Series[0].DataPoints.Clear()` Bir seriden tüm veri noktalarını kaldırmak.
-2. **Bir sunum içerisinde birden fazla grafiği değiştirmek mümkün müdür?**
-   - Kesinlikle! Her bir grafiğe erişmek ve bunları değiştirmek için slaytlar ve şekil koleksiyonları üzerinde yineleme yapın.
-3. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Dosya erişimi veya geçersiz formatlarla ilgili hataları yönetmek için try-catch bloklarını kullanın.
-4. **Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**
-   - Geliştirme ortamınızın .NET Framework 4.5+ sürümünü desteklediğinden ve büyük sunumlar için yeterli belleğe sahip olduğundan emin olun.
-5. **Aspose.Slides'ı bir web uygulamasında kullanabilir miyim?**
-   - Evet, ASP.NET uygulamalarıyla tam uyumludur ve sunucu taraflı sunum manipülasyonlarına olanak tanır.
+
+**Tüm veri noktalarını aynı anda temizleyebilir miyim?**  
+Evet, kullan `chart.ChartData.Series[0].DataPoints.Clear()` Bir seriden tüm veri noktalarını kaldırmak.
+
+**Bir sunum içerisinde birden fazla grafiği değiştirmek mümkün müdür?**  
+Kesinlikle! Her bir grafiğe erişmek ve bunları değiştirmek için slaytlar ve şekil koleksiyonları üzerinde yineleme yapın.
+
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Dosya erişimi veya geçersiz formatlarla ilgili hataları yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+Geliştirme ortamınızın .NET Framework 4.5+ sürümünü desteklediğinden ve büyük sunumlar için yeterli belleğe sahip olduğundan emin olun.
+
+**Aspose.Slides'ı bir web uygulamasında kullanabilir miyim?**  
+Evet, ASP.NET uygulamalarıyla tam uyumludur ve sunucu taraflı sunum manipülasyonlarına olanak tanır.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar şu adreste mevcuttur: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/).

@@ -139,16 +139,21 @@ Seguindo este guia, você aprendeu a criar diretórios, caso eles não existam, 
 Explore mais recursos do Aspose.Slides visitando o [Documentação Aspose](https://reference.aspose.com/slides/java/)Experimente diferentes elementos multimídia para melhorar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?** 
-   Uma biblioteca poderosa para gerenciar apresentações do PowerPoint em aplicativos Java.
-2. **Como lidar com arquivos de vídeo grandes ao incorporá-los em slides?**
-   Otimize o tamanho dos arquivos de vídeo e use formatos eficientes para garantir um desempenho suave.
-3. **Posso personalizar as configurações de reprodução de vídeos incorporados?**
-   Sim, o Aspose.Slides permite que você defina várias opções de reprodução, como reprodução automática e controle de volume.
-4. **E se a criação do meu diretório falhar devido a problemas de permissão?**
-   Certifique-se de que seu aplicativo tenha as permissões necessárias ou trate as exceções adequadamente em seu código.
-5. **Existe uma maneira de visualizar as alterações antes de salvar a apresentação?**
-   Use os recursos de renderização do Aspose.Slides para visualizar slides no seu ambiente Java.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa para gerenciar apresentações do PowerPoint em aplicativos Java.
+
+**Como lidar com arquivos de vídeo grandes ao incorporá-los em slides?**  
+Otimize o tamanho dos arquivos de vídeo e use formatos eficientes para garantir um desempenho suave.
+
+**Posso personalizar as configurações de reprodução de vídeos incorporados?**  
+Sim, o Aspose.Slides permite que você defina várias opções de reprodução, como reprodução automática e controle de volume.
+
+**E se a criação do meu diretório falhar devido a problemas de permissão?**  
+Certifique-se de que seu aplicativo tenha as permissões necessárias ou trate as exceções adequadamente em seu código.
+
+**Existe uma maneira de visualizar as alterações antes de salvar a apresentação?**  
+Use os recursos de renderização do Aspose.Slides para visualizar slides no seu ambiente Java.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

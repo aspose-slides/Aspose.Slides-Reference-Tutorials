@@ -136,20 +136,20 @@ Chúng tôi khuyến khích bạn thử phương pháp triển khai được th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides`.
 
-2. **Tôi có thể lưu bài thuyết trình sang các định dạng khác ngoài PPTX bằng cách sử dụng luồng không?**
-   - Có, hãy chỉ định định dạng mong muốn trong `SaveFormat` khi gọi `save()`.
+**Tôi có thể lưu bài thuyết trình sang các định dạng khác ngoài PPTX bằng cách sử dụng luồng không?**  
+Có, hãy chỉ định định dạng mong muốn trong `SaveFormat` khi gọi `save()`.
 
-3. **Một số vấn đề thường gặp với Aspose.Slides cho Python là gì?**
-   - Thông thường, sẽ phát sinh vấn đề cài đặt hoặc cấp phép; hãy đảm bảo các bước thiết lập và xin cấp phép của bạn được thực hiện đúng.
+**Một số vấn đề thường gặp với Aspose.Slides cho Python là gì?**  
+Thông thường, sẽ phát sinh vấn đề cài đặt hoặc cấp phép; hãy đảm bảo các bước thiết lập và xin cấp phép của bạn được thực hiện đúng.
 
-4. **Có thể thêm các thành phần đa phương tiện bằng phương pháp này không?**
-   - Có, bạn có thể thêm hình ảnh, âm thanh và khung video theo chương trình.
+**Có thể thêm các thành phần đa phương tiện bằng phương pháp này không?**  
+Có, bạn có thể thêm hình ảnh, âm thanh và khung video theo chương trình.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và ví dụ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

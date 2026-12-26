@@ -138,20 +138,20 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für .NET Spalten in PowerPoint-Tex
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie NuGet oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie NuGet oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
 
-2. **Kann ich mehr als drei Textspalten hinzufügen?**
-   - Ja, anpassen `format.ColumnCount` auf die gewünschte Spaltenanzahl.
+**Kann ich mehr als drei Textspalten hinzufügen?**  
+Ja, anpassen `format.ColumnCount` auf die gewünschte Spaltenanzahl.
 
-3. **Was passiert, wenn mein Text innerhalb einer Spalte überläuft?**
-   - Erwägen Sie eine Anpassung der Textgröße oder der Containerabmessungen.
+**Was passiert, wenn mein Text innerhalb einer Spalte überläuft?**  
+Erwägen Sie eine Anpassung der Textgröße oder der Containerabmessungen.
 
-4. **Ist es möglich, den Spaltenabstand dynamisch zu ändern?**
-   - Absolut, ändern `format.ColumnSpacing` je nach Bedarf für unterschiedliche Layouts.
+**Ist es möglich, den Spaltenabstand dynamisch zu ändern?**  
+Absolut, ändern `format.ColumnSpacing` je nach Bedarf für unterschiedliche Layouts.
 
-5. **Kann Aspose.Slides in kommerziellen Projekten verwendet werden?**
-   - Ja, nach dem Erwerb einer gültigen Lizenz von Aspose.
+**Kann Aspose.Slides in kommerziellen Projekten verwendet werden?**  
+Ja, nach dem Erwerb einer gültigen Lizenz von Aspose.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

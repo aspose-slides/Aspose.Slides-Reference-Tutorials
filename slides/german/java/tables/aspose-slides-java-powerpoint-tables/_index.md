@@ -181,14 +181,17 @@ Experimentieren Sie mit verschiedenen Tabellenstilen und -layouts, integrieren S
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Java?**
-   - Eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Präsentationen in Java.
-2. **Wie installiere ich Aspose.Slides mit Maven?**
-   - Fügen Sie den angegebenen Abhängigkeitsausschnitt zu Ihrem `pom.xml`.
-3. **Kann ich andere Rahmenfarben als Rot ändern?**
-   - Ja, verwenden `setColor()` mit jedem gewünschten Farbwert.
-4. **Welche häufigen Verwendungszwecke gibt es für das Zusammenführen von Zellen in einer Tabelle?**
-   - Das Zusammenführen von Zellen ist nützlich, um Überschriften zu erstellen oder Informationen über mehrere Spalten/Zeilen hinweg zu kombinieren.
+**Was ist Aspose.Slides für Java?**  
+Eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Präsentationen in Java.
+
+**Wie installiere ich Aspose.Slides mit Maven?**  
+Fügen Sie den angegebenen Abhängigkeitsausschnitt zu Ihrem `pom.xml`.
+
+**Kann ich andere Rahmenfarben als Rot ändern?**  
+Ja, verwenden `setColor()` mit jedem gewünschten Farbwert.
+
+**Welche häufigen Verwendungszwecke gibt es für das Zusammenführen von Zellen in einer Tabelle?**  
+Das Zusammenführen von Zellen ist nützlich, um Überschriften zu erstellen oder Informationen über mehrere Spalten/Zeilen hinweg zu kombinieren.
 
 ## Keyword-Empfehlungen
 - „Aspose.Slides für Java“

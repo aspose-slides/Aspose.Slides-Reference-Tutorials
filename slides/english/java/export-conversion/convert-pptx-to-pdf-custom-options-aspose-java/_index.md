@@ -159,20 +159,21 @@ By following this guide, you've learned how to convert PPTX files into customize
 Ready to try it yourself? Start by downloading the library and setting up your project as outlined above!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java used for?**
-   - Aspose.Slides for Java allows developers to create, modify, convert, and manipulate PowerPoint presentations in Java applications without requiring Microsoft Office.
 
-2. **How do I customize the JPEG quality during conversion?**
-   - Use `pdfOptions.setJpegQuality((byte) desiredQuality);` where `desiredQuality` is a byte value representing your preferred quality level (0-100).
+**What is Aspose.Slides for Java used for?**  
+Aspose.Slides for Java allows developers to create, modify, convert, and manipulate PowerPoint presentations in Java applications without requiring Microsoft Office.
 
-3. **Can I convert other formats to PDF using Aspose.Slides for Java?**
-   - While primarily focused on PowerPoint files, Aspose.Slides also supports conversion from other presentation formats like ODP and PPSX to PDF.
+**How do I customize the JPEG quality during conversion?**  
+Use `pdfOptions.setJpegQuality((byte) desiredQuality);` where `desiredQuality` is a byte value representing your preferred quality level (0-100).
 
-4. **Is there a way to set specific compliance levels for the output PDF?**
-   - Yes, use `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` where `PDF_VERSION` is one of the available PdfCompliance constants.
+**Can I convert other formats to PDF using Aspose.Slides for Java?**  
+While primarily focused on PowerPoint files, Aspose.Slides also supports conversion from other presentation formats like ODP and PPSX to PDF.
 
-5. **What if my converted PDF has an evaluation watermark?**
-   - Ensure you have applied a valid license to your application as per Aspose's licensing documentation.
+**Is there a way to set specific compliance levels for the output PDF?**  
+Yes, use `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` where `PDF_VERSION` is one of the available PdfCompliance constants.
+
+**What if my converted PDF has an evaluation watermark?**  
+Ensure you have applied a valid license to your application as per Aspose's licensing documentation.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)

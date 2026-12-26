@@ -131,16 +131,22 @@ Việc tuân thủ các hướng dẫn này sẽ đảm bảo ứng dụng của
 Bây giờ bạn đã được trang bị để áp dụng hiệu ứng xoay 3D hấp dẫn bằng Aspose.Slides cho .NET. Thử nghiệm với các hình dạng, góc máy ảnh và cài đặt ánh sáng khác nhau để nâng cao bài thuyết trình của bạn một cách sáng tạo. Để khám phá thêm, hãy cân nhắc tích hợp các kỹ thuật này vào các dự án lớn hơn hoặc kết hợp chúng với các tính năng khác do Aspose.Slides cung cấp.
 **Các bước tiếp theo**:Hãy thử triển khai các hiệu ứng này trong một dự án mẫu hoặc khám phá các chức năng bổ sung của thư viện Aspose.Slides.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý và thao tác các bài thuyết trình PowerPoint trong các ứng dụng .NET.
-2. **Làm thế nào để bắt đầu sử dụng hiệu ứng 3D trong Aspose.Slides?**
-   - Cài đặt gói, thiết lập môi trường trình bày và làm theo hướng dẫn này để áp dụng chế độ xoay 3D.
-3. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, hãy bắt đầu với phiên bản dùng thử để kiểm tra khả năng của nó trước khi mua.
-4. **Một số cách sử dụng hiệu ứng 3D phổ biến trong bài thuyết trình là gì?**
-   - Tăng cường sức hấp dẫn về mặt thị giác, trình diễn sản phẩm và tạo nội dung giáo dục tương tác.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý và thao tác các bài thuyết trình PowerPoint trong các ứng dụng .NET.
+
+**Làm thế nào để bắt đầu sử dụng hiệu ứng 3D trong Aspose.Slides?**  
+Cài đặt gói, thiết lập môi trường trình bày và làm theo hướng dẫn này để áp dụng chế độ xoay 3D.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, hãy bắt đầu với phiên bản dùng thử để kiểm tra khả năng của nó trước khi mua.
+
+**Một số cách sử dụng hiệu ứng 3D phổ biến trong bài thuyết trình là gì?**  
+Tăng cường sức hấp dẫn về mặt thị giác, trình diễn sản phẩm và tạo nội dung giáo dục tương tác.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Trang web tham khảo của Aspose](https://reference.aspose.com/slides/net/).
 - **Tải về**: Truy cập phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/net/).

@@ -125,16 +125,21 @@ Siguiendo este tutorial, aprendiste a ajustar dinámicamente el tamaño de las b
 ¿Listo para llevar tus habilidades de presentación al siguiente nivel? ¡Implementa estas técnicas en tus proyectos y descubre cómo transforman tu narrativa de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca completa para .NET que permite la manipulación de presentaciones de PowerPoint mediante programación.
-2. **¿Cómo puedo cambiar el tamaño de las burbujas en función de una propiedad de datos diferente?**
-   - Utilice el `BubbleSizeRepresentationType` para cambiar entre `Width`, `Height`, o `Volume`.
-3. **¿Puede Aspose.Slides manejar grandes conjuntos de datos en gráficos?**
-   - Sí, pero asegúrese de gestionar la memoria de manera eficiente y considere técnicas de optimización del rendimiento.
-4. **¿Existe algún costo asociado con el uso de Aspose.Slides?**
-   - Hay una prueba gratuita disponible; compre licencias para uso extendido.
-5. **¿Dónde puedo encontrar más recursos sobre la personalización de gráficos?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) y explorar los foros de la comunidad para obtener sugerencias y ayuda.
+
+**¿Qué es Aspose.Slides?**  
+Una biblioteca completa para .NET que permite la manipulación de presentaciones de PowerPoint mediante programación.
+
+**¿Cómo puedo cambiar el tamaño de las burbujas en función de una propiedad de datos diferente?**  
+Utilice el `BubbleSizeRepresentationType` para cambiar entre `Width`, `Height`, o `Volume`.
+
+**¿Puede Aspose.Slides manejar grandes conjuntos de datos en gráficos?**  
+Sí, pero asegúrese de gestionar la memoria de manera eficiente y considere técnicas de optimización del rendimiento.
+
+**¿Existe algún costo asociado con el uso de Aspose.Slides?**  
+Hay una prueba gratuita disponible; compre licencias para uso extendido.
+
+**¿Dónde puedo encontrar más recursos sobre la personalización de gráficos?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) y explorar los foros de la comunidad para obtener sugerencias y ayuda.
 
 ## Recursos
 - **Documentación**: [Obtenga más información aquí](https://reference.aspose.com/slides/net/)

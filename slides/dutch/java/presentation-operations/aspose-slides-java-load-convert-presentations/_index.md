@@ -127,20 +127,20 @@ Om uw kennis verder te vergroten, kunt u de officiële [Aspose.Slides-documentat
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met grote presentaties met Aspose.Slides?**
-   - Gebruik geheugenefficiënte technieken, zoals het groeperen van bestanden en het snel verwijderen van objecten.
+**Hoe werk ik met grote presentaties met Aspose.Slides?**  
+Gebruik geheugenefficiënte technieken, zoals het groeperen van bestanden en het snel verwijderen van objecten.
 
-2. **Kan ik presentaties in andere formaten dan XPS opslaan met Aspose.Slides Java?**
-   - Ja, Aspose.Slides ondersteunt meerdere uitvoerformaten, waaronder PDF, afbeeldingen en meer.
+**Kan ik presentaties in andere formaten dan XPS opslaan met Aspose.Slides Java?**  
+Ja, Aspose.Slides ondersteunt meerdere uitvoerformaten, waaronder PDF, afbeeldingen en meer.
 
-3. **Wat moet ik doen als er een fout optreedt tijdens het laden van de presentatie?**
-   - Controleer of het bestandspad correct is en of u voldoende machtigingen hebt om toegang te krijgen tot het bestand.
+**Wat moet ik doen als er een fout optreedt tijdens het laden van de presentatie?**  
+Controleer of het bestandspad correct is en of u voldoende machtigingen hebt om toegang te krijgen tot het bestand.
 
-4. **Is er een manier om dia's te wijzigen voordat ik ze converteer?**
-   - Absoluut! Je kunt presentaties bewerken met verschillende Aspose.Slides-methoden.
+**Is er een manier om dia's te wijzigen voordat ik ze converteer?**  
+Absoluut! Je kunt presentaties bewerken met verschillende Aspose.Slides-methoden.
 
-5. **Hoe kan ik een tijdelijke licentie krijgen voor volledige toegang tot de functies?**
-   - Vraag het aan via [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
+**Hoe kan ik een tijdelijke licentie krijgen voor volledige toegang tot de functies?**  
+Vraag het aan via [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

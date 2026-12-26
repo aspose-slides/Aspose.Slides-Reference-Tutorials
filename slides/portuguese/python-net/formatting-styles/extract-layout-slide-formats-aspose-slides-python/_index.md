@@ -125,16 +125,20 @@ Explore mais integrando o Aspose.Slides com outros sistemas ou aprimorando seus 
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca robusta para manipular apresentações do PowerPoint programaticamente.
-2. **Como lidar com apresentações grandes com o Aspose.Slides?**
-   - Considere processar slides em lotes e otimizar seu código para gerenciamento de memória.
-3. **Posso personalizar formatos de slides automaticamente?**
-   - Sim, você pode ajustar programaticamente os formatos de preenchimento e linha para atender às especificações de design.
-4. **Há suporte disponível caso eu encontre problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para apoio comunitário e oficial.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides com Python?**
-   - Explore a documentação abrangente em [Site de referência da Aspose](https://reference.aspose.com/slides/python-net/).
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca robusta para manipular apresentações do PowerPoint programaticamente.
+
+**Como lidar com apresentações grandes com o Aspose.Slides?**  
+Considere processar slides em lotes e otimizar seu código para gerenciamento de memória.
+
+**Posso personalizar formatos de slides automaticamente?**  
+Sim, você pode ajustar programaticamente os formatos de preenchimento e linha para atender às especificações de design.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para apoio comunitário e oficial.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides com Python?**  
+Explore a documentação abrangente em [Site de referência da Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Slides para Python](https://reference.aspose.com/slides/python-net/)

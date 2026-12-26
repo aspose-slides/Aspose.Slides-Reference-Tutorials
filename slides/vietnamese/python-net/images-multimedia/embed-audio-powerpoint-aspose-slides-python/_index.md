@@ -138,20 +138,20 @@ Hãy thử thực hiện các bước này ngay hôm nay để cải thiện kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào dự án của bạn.
 
-2. **Tôi có thể sử dụng tính năng này mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu với bản dùng thử miễn phí để kiểm tra khả năng của nó.
+**Tôi có thể sử dụng tính năng này mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu với bản dùng thử miễn phí để kiểm tra khả năng của nó.
 
-3. **Những định dạng âm thanh nào được hỗ trợ?**
-   - Aspose.Slides hỗ trợ các định dạng âm thanh phổ biến như WAV và MP3.
+**Những định dạng âm thanh nào được hỗ trợ?**  
+Aspose.Slides hỗ trợ các định dạng âm thanh phổ biến như WAV và MP3.
 
-4. **Làm thế nào để khắc phục sự cố phát lại trong bài thuyết trình?**
-   - Kiểm tra đường dẫn tệp và quyền, đảm bảo sử dụng đúng định dạng âm thanh và xác minh rằng cài đặt trình bày phù hợp với đầu ra mong muốn của bạn.
+**Làm thế nào để khắc phục sự cố phát lại trong bài thuyết trình?**  
+Kiểm tra đường dẫn tệp và quyền, đảm bảo sử dụng đúng định dạng âm thanh và xác minh rằng cài đặt trình bày phù hợp với đầu ra mong muốn của bạn.
 
-5. **Có thể nhúng video cùng với khung âm thanh không?**
-   - Có, Aspose.Slides cho phép nhúng cả hai loại phương tiện, tăng cường khả năng tích hợp đa phương tiện.
+**Có thể nhúng video cùng với khung âm thanh không?**  
+Có, Aspose.Slides cho phép nhúng cả hai loại phương tiện, tăng cường khả năng tích hợp đa phương tiện.
 
 ## Tài nguyên
 

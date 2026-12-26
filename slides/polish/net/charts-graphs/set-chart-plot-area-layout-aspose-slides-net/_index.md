@@ -125,16 +125,21 @@ Nauczyłeś się, jak ustawić układ obszaru wykresu w programie PowerPoint prz
 Aby lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie z dodatkowymi typami wykresów lub integrowanie swojego rozwiązania z większymi projektami. Możliwości są nieograniczone!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides bez licencji komercyjnej?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby sprawdzić wszystkie funkcje.
-2. **Jakie formaty obsługuje Aspose.Slides?**
-   - Oprócz plików PowerPoint obsługuje również inne formaty, takie jak PDF i SVG.
-3. **Czy Aspose.Slides obsługuje platformę .NET Core?**
-   - Oczywiście, Aspose.Slides jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
-4. **Jak mogę zmienić typ wykresu w mojej prezentacji?**
-   - Używać `ChartType` wyliczenie umożliwiające określenie różnych stylów wykresu podczas dodawania nowego wykresu.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/slides/net/) i przejrzyj fora społeczności w poszukiwaniu przykładów kodu.
+
+**Czy mogę używać Aspose.Slides bez licencji komercyjnej?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby sprawdzić wszystkie funkcje.
+
+**Jakie formaty obsługuje Aspose.Slides?**  
+Oprócz plików PowerPoint obsługuje również inne formaty, takie jak PDF i SVG.
+
+**Czy Aspose.Slides obsługuje platformę .NET Core?**  
+Oczywiście, Aspose.Slides jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
+
+**Jak mogę zmienić typ wykresu w mojej prezentacji?**  
+Używać `ChartType` wyliczenie umożliwiające określenie różnych stylów wykresu podczas dodawania nowego wykresu.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/slides/net/) i przejrzyj fora społeczności w poszukiwaniu przykładów kodu.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)

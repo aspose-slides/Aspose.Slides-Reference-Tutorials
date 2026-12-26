@@ -173,5 +173,6 @@ Neste tutorial, exploramos como o Aspose.Slides para Python simplifica o gerenci
 Experimente outros recursos do Aspose.Slides para personalizar ainda mais suas apresentações. Considere integrá-lo aos seus fluxos de trabalho ou projetos existentes para um gerenciamento de apresentações mais automatizado e eficiente.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como defino um texto de rodapé personalizado?**
-   - Use o `set_footer_and_child_footers_text` método com o texto desejado como parâmetro.
+
+**Como defino um texto de rodapé personalizado?**  
+Use o `set_footer_and_child_footers_text` método com o texto desejado como parâmetro.

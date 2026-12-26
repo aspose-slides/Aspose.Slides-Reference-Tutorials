@@ -125,16 +125,20 @@ Explora las funciones adicionales de Aspose.Slides para personalizar aún más t
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un efecto bisel en PowerPoint?**
-   - Un bisel agrega profundidad, haciendo que las formas parezcan tridimensionales.
-2. **¿Puedo aplicar estas técnicas a todos los tipos de diapositivas?**
-   - Sí, si la forma admite funciones de formato 3D.
-3. **¿Aspose.Slides es de uso gratuito?**
-   - Puedes comenzar con una prueba gratuita o una licencia temporal para evaluación.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Procese únicamente los elementos necesarios y administre el uso de la memoria de manera eficaz.
-5. **¿Dónde puedo encontrar más recursos en Aspose.Slides?**
-   - Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/slides/net/).
+**¿Qué es un efecto bisel en PowerPoint?**  
+Un bisel agrega profundidad, haciendo que las formas parezcan tridimensionales.
+
+**¿Puedo aplicar estas técnicas a todos los tipos de diapositivas?**  
+Sí, si la forma admite funciones de formato 3D.
+
+**¿Aspose.Slides es de uso gratuito?**  
+Puedes comenzar con una prueba gratuita o una licencia temporal para evaluación.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Procese únicamente los elementos necesarios y administre el uso de la memoria de manera eficaz.
+
+**¿Dónde puedo encontrar más recursos en Aspose.Slides?**  
+Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/slides/net/).
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose Slides .NET](https://reference.aspose.com/slides/net/)

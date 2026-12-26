@@ -116,16 +116,21 @@ presentation.Save(dataDir + "/SetDataRange_out.pptx", SaveFormat.Pptx);
 准备好开始实施了吗？立即试用该解决方案，简化您的演示文稿更新！
 
 ## 常见问题解答部分
-1. **如果我的图表不在第一张幻灯片上怎么办？**
-   - 调整幻灯片索引 `presentation.Slides[index]` 因此。
-2. **我可以一次设置多个图表的范围吗？**
-   - 是的，遍历每个图表对象并应用 `SetRange`。
-3. **如何在 Aspose.Slides 中处理大型数据集？**
-   - 将数据分解成更小的块或优化处理逻辑。
-4. **可以将 Excel 直接与 Aspose.Slides 连接吗？**
-   - 目前，您必须手动设置范围，如上所示。
-5. **设置图表数据范围时有哪些常见问题？**
-   - 常见问题包括范围语法不正确和幻灯片索引识别错误。
+
+**如果我的图表不在第一张幻灯片上怎么办？**  
+调整幻灯片索引 `presentation.Slides[index]` 因此。
+
+**我可以一次设置多个图表的范围吗？**  
+是的，遍历每个图表对象并应用 `SetRange`。
+
+**如何在 Aspose.Slides 中处理大型数据集？**  
+将数据分解成更小的块或优化处理逻辑。
+
+**可以将 Excel 直接与 Aspose.Slides 连接吗？**  
+目前，您必须手动设置范围，如上所示。
+
+**设置图表数据范围时有哪些常见问题？**  
+常见问题包括范围语法不正确和幻灯片索引识别错误。
 
 ## 资源
 - **文档：** [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)

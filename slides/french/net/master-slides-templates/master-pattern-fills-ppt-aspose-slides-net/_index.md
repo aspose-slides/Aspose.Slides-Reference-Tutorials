@@ -152,16 +152,21 @@ Vous devriez maintenant maîtriser l'implémentation de motifs de remplissage su
 Pour explorer davantage les capacités d'Aspose.Slides, envisagez d'expérimenter d'autres fonctionnalités telles que les animations ou les transitions.
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Slides ?**
-   - Il fournit une API complète pour créer et manipuler des fichiers PowerPoint par programmation.
-2. **Puis-je appliquer des motifs à des formes autres que des rectangles ?**
-   - Oui, les motifs de remplissage peuvent être appliqués à n’importe quel type de forme pris en charge par Aspose.Slides.
-3. **Que faire si ma présentation ne s’enregistre pas correctement ?**
-   - Vérifiez que vos chemins de fichiers sont corrects et assurez-vous que vous disposez des autorisations d’écriture nécessaires.
-4. **Comment modifier le style du motif de manière dynamique ?**
-   - Utilisez des propriétés telles que `PatternFormat.PatternStyle` pour définir différents styles par programmation.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des exemples de code.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Slides ?**  
+Il fournit une API complète pour créer et manipuler des fichiers PowerPoint par programmation.
+
+**Puis-je appliquer des motifs à des formes autres que des rectangles ?**  
+Oui, les motifs de remplissage peuvent être appliqués à n’importe quel type de forme pris en charge par Aspose.Slides.
+
+**Que faire si ma présentation ne s’enregistre pas correctement ?**  
+Vérifiez que vos chemins de fichiers sont corrects et assurez-vous que vous disposez des autorisations d’écriture nécessaires.
+
+**Comment modifier le style du motif de manière dynamique ?**  
+Utilisez des propriétés telles que `PatternFormat.PatternStyle` pour définir différents styles par programmation.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des exemples de code.
 
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

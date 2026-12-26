@@ -130,16 +130,21 @@ Khám phá nhiều tính năng nâng cao hơn như hoạt ảnh tùy chỉnh ho�
 **Kêu gọi hành động:** Hãy bắt đầu áp dụng những kỹ thuật này ngay hôm nay và nâng cao khả năng thuyết trình của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Là gì `EffectType` trong Aspose.Slides?**
-   - Đây là phép liệt kê xác định các hiệu ứng hoạt hình khác nhau mà bạn có thể áp dụng cho bài thuyết trình.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, có bản dùng thử miễn phí. Để thử nghiệm mở rộng hoặc sử dụng sản xuất, hãy lấy giấy phép tạm thời hoặc đầy đủ.
-3. **Python có phải là ngôn ngữ duy nhất được Aspose.Slides hỗ trợ không?**
-   - Không, nó hỗ trợ nhiều ngôn ngữ, bao gồm .NET và Java.
-4. **Làm thế nào để tích hợp hoạt ảnh vào bài thuyết trình hiện có?**
-   - Tải bài thuyết trình của bạn bằng API của Aspose.Slides và áp dụng hình ảnh động cho các slide hoặc thành phần cụ thể.
-5. **Một số vấn đề thường gặp khi bắt đầu sử dụng Aspose.Slides trong Python là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi cài đặt, nhập không đúng và sự cố kích hoạt giấy phép.
+
+**Là gì `EffectType` trong Aspose.Slides?**  
+Đây là phép liệt kê xác định các hiệu ứng hoạt hình khác nhau mà bạn có thể áp dụng cho bài thuyết trình.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, có bản dùng thử miễn phí. Để thử nghiệm mở rộng hoặc sử dụng sản xuất, hãy lấy giấy phép tạm thời hoặc đầy đủ.
+
+**Python có phải là ngôn ngữ duy nhất được Aspose.Slides hỗ trợ không?**  
+Không, nó hỗ trợ nhiều ngôn ngữ, bao gồm .NET và Java.
+
+**Làm thế nào để tích hợp hoạt ảnh vào bài thuyết trình hiện có?**  
+Tải bài thuyết trình của bạn bằng API của Aspose.Slides và áp dụng hình ảnh động cho các slide hoặc thành phần cụ thể.
+
+**Một số vấn đề thường gặp khi bắt đầu sử dụng Aspose.Slides trong Python là gì?**  
+Các vấn đề thường gặp bao gồm lỗi cài đặt, nhập không đúng và sự cố kích hoạt giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Slides Aspose](https://reference.aspose.com/slides/python-net/)

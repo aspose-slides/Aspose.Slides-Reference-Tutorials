@@ -155,20 +155,20 @@ Siap untuk memulai? Terapkan solusi ini dalam proyek Anda dan lihat perbedaannya
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani beberapa tabel pada satu slide?**
-   - Ulangi semua bentuk seperti yang ditunjukkan, tangani setiap tabel sebagaimana diperlukan.
+**Bagaimana cara menangani beberapa tabel pada satu slide?**  
+Ulangi semua bentuk seperti yang ditunjukkan, tangani setiap tabel sebagaimana diperlukan.
 
-2. **Bisakah Aspose.Slides memperbarui bagan dalam presentasi?**
-   - Ya, Aspose.Slides mendukung pembaruan data bagan secara terprogram.
+**Bisakah Aspose.Slides memperbarui bagan dalam presentasi?**  
+Ya, Aspose.Slides mendukung pembaruan data bagan secara terprogram.
 
-3. **Apakah mungkin untuk menggabungkan dua file PowerPoint menggunakan Aspose.Slides?**
-   - Tentu saja! Anda dapat menambahkan slide dari satu presentasi ke presentasi lainnya.
+**Apakah mungkin untuk menggabungkan dua file PowerPoint menggunakan Aspose.Slides?**  
+Tentu saja! Anda dapat menambahkan slide dari satu presentasi ke presentasi lainnya.
 
-4. **Bagaimana jika saya mengalami kebocoran sumber daya saat menggunakan Aspose.Slides?**
-   - Pastikan Anda menutup semuanya `Presentation` objek setelah digunakan dengan memanggil `dispose()` metode.
+**Bagaimana jika saya mengalami kebocoran sumber daya saat menggunakan Aspose.Slides?**  
+Pastikan Anda menutup semuanya `Presentation` objek setelah digunakan dengan memanggil `dispose()` metode.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan tabel PowerPoint di Java?**
-   - Lihat di sini [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan tabel PowerPoint di Java?**  
+Lihat di sini [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
 
 ## Sumber daya
 

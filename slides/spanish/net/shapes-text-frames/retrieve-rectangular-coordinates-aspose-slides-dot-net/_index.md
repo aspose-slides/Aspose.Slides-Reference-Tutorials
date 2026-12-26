@@ -108,16 +108,21 @@ En este tutorial, aprendiste a recuperar coordenadas rectangulares para párrafo
 Los próximos pasos podrían incluir explorar otras características de Aspose.Slides, como manipular formas o integrarse con soluciones de almacenamiento en la nube para una mejor automatización del flujo de trabajo.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el caso de uso principal para recuperar coordenadas de párrafo?**
-   - Para lograr una colocación precisa del texto en la generación y personalización automatizada de PowerPoint.
-2. **¿Se puede utilizar esta función con versiones anteriores de Aspose.Slides?**
-   - Este tutorial utiliza la versión 21.10 o posterior; verifique la compatibilidad si utiliza una versión anterior.
-3. **¿Cómo puedo manejar varios párrafos dentro de una sola forma?**
-   - Iterar sobre el `textFrame.Paragraphs` Recopilación y aplicación de la `GetRect()` método para cada párrafo.
-4. **¿Qué debo hacer si las coordenadas de mi texto no son precisas?**
-   - Verifique que el índice de diapositivas, los índices de forma y los métodos de acceso a párrafos estén implementados correctamente.
-5. **¿Existen algunas limitaciones al recuperar las coordenadas de un párrafo?**
-   - Asegúrese de que su presentación no esté dañada y de que todas las diapositivas contengan las formas esperadas con marcos de texto.
+
+**¿Cuál es el caso de uso principal para recuperar coordenadas de párrafo?**  
+Para lograr una colocación precisa del texto en la generación y personalización automatizada de PowerPoint.
+
+**¿Se puede utilizar esta función con versiones anteriores de Aspose.Slides?**  
+Este tutorial utiliza la versión 21.10 o posterior; verifique la compatibilidad si utiliza una versión anterior.
+
+**¿Cómo puedo manejar varios párrafos dentro de una sola forma?**  
+Iterar sobre el `textFrame.Paragraphs` Recopilación y aplicación de la `GetRect()` método para cada párrafo.
+
+**¿Qué debo hacer si las coordenadas de mi texto no son precisas?**  
+Verifique que el índice de diapositivas, los índices de forma y los métodos de acceso a párrafos estén implementados correctamente.
+
+**¿Existen algunas limitaciones al recuperar las coordenadas de un párrafo?**  
+Asegúrese de que su presentación no esté dañada y de que todas las diapositivas contengan las formas esperadas con marcos de texto.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

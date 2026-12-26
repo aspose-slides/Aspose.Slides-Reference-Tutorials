@@ -127,20 +127,20 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
 
-1. **Ana slayt nedir?**
-   - Ana slayt, bir sunumdaki tüm slaytlar için şablon görevi görerek yazı tipleri ve arka planlar gibi ortak öğeleri tanımlar.
+**Ana slayt nedir?**  
+Ana slayt, bir sunumdaki tüm slaytlar için şablon görevi görerek yazı tipleri ve arka planlar gibi ortak öğeleri tanımlar.
 
-2. **Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük dosyaları etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve yeterli sistem belleğinin olduğundan emin olun.
+**Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Büyük dosyaları etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve yeterli sistem belleğinin olduğundan emin olun.
 
-3. **Ana slayt dışındaki slaytları karşılaştırabilir miyim?**
-   - Evet, normal slaytları karşılaştırmak için betiği şuraya erişerek değiştirebilirsiniz: `presentation1.slides` yerine `masters`.
+**Ana slayt dışındaki slaytları karşılaştırabilir miyim?**  
+Evet, normal slaytları karşılaştırmak için betiği şuraya erişerek değiştirebilirsiniz: `presentation1.slides` yerine `masters`.
 
-4. **Lisans dosyam tanınmazsa ne yapmalıyım?**
-   - Kodunuzdaki lisans dosyanızın yolunun doğru olduğundan ve güvenli bir dizine yerleştirildiğinden emin olun.
+**Lisans dosyam tanınmazsa ne yapmalıyım?**  
+Kodunuzdaki lisans dosyanızın yolunun doğru olduğundan ve güvenli bir dizine yerleştirildiğinden emin olun.
 
-5. **Aspose.Slides Python'un tüm sürümleriyle uyumlu mudur?**
-   - Python 3.6 veya daha yeni sürümlerle en iyi şekilde çalışır, ancak uyumluluk değişebilir; ayrıntılar için her zaman en son belgeleri kontrol edin.
+**Aspose.Slides Python'un tüm sürümleriyle uyumlu mudur?**  
+Python 3.6 veya daha yeni sürümlerle en iyi şekilde çalışır, ancak uyumluluk değişebilir; ayrıntılar için her zaman en son belgeleri kontrol edin.
 
 ## Kaynaklar
 

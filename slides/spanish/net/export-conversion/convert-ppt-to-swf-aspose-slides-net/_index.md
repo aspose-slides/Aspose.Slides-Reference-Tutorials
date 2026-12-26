@@ -160,20 +160,20 @@ Convertir presentaciones de PowerPoint a SWF con Aspose.Slides para .NET ofrece 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir archivos PPTX directamente a SWF?**
-   - Sí, Aspose.Slides admite la conversión de PPTX y otros formatos a SWF sin problemas.
+**¿Puedo convertir archivos PPTX directamente a SWF?**  
+Sí, Aspose.Slides admite la conversión de PPTX y otros formatos a SWF sin problemas.
 
-2. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**
-   - Asegúrese de tener .NET instalado en su máquina para utilizar Aspose.Slides de manera efectiva.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**  
+Asegúrese de tener .NET instalado en su máquina para utilizar Aspose.Slides de manera efectiva.
 
-3. **¿Cómo puedo solucionar errores de conversión?**
-   - Verifique la ruta de su archivo, asegúrese de que todos los paquetes necesarios estén instalados y consulte la documentación de Aspose para obtener soluciones específicas para cada error.
+**¿Cómo puedo solucionar errores de conversión?**  
+Verifique la ruta de su archivo, asegúrese de que todos los paquetes necesarios estén instalados y consulte la documentación de Aspose para obtener soluciones específicas para cada error.
 
-4. **¿Puedo personalizar las funciones del visor SWF?**
-   - Si bien es posible una personalización limitada a través de `SwfOptions`Las modificaciones extensas requieren herramientas de edición posteriores a la conversión.
+**¿Puedo personalizar las funciones del visor SWF?**  
+Si bien es posible una personalización limitada a través de `SwfOptions`Las modificaciones extensas requieren herramientas de edición posteriores a la conversión.
 
-5. **¿Existe una versión gratuita de Aspose.Slides disponible?**
-   - Hay una versión de prueba gratuita y una licencia temporal disponibles para fines de prueba en [Supongamos](https://releases.aspose.com/slides/net/).
+**¿Existe una versión gratuita de Aspose.Slides disponible?**  
+Hay una versión de prueba gratuita y una licencia temporal disponibles para fines de prueba en [Supongamos](https://releases.aspose.com/slides/net/).
 
 ## Recursos
 

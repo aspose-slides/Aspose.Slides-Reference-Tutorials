@@ -140,16 +140,21 @@ Megtanultad, hogyan hozhatsz létre és szabhatsz testre csoportosított oszlopd
 Készen állsz arra, hogy a gyakorlatban is alkalmazd a képességeidet? Próbáld ki ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a terminálodban.
-2. **Testreszabhatom a diagram színeit és alakzatait?**
-   - Igen, további ingatlanok megtekintése itt: [API dokumentáció](https://reference.aspose.com/slides/python-net/).
-3. **Milyen gyakori problémák merülnek fel az adatcímkék pozícióinak beállításakor?**
-   - Győződjön meg arról, hogy a címkék nem fedik egymást; igazítsa `position` beállítások az áttekinthetőség érdekében.
-4. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Adatszűrés és adattömb-feldolgozás segítségével hatékonyan kezelheti az erőforrásokat.
-5. **Hol találok további diagramtípusokat, amelyekkel kísérletezhetek?**
-   - Lásd a [Aspose diagramok útmutatója](https://reference.aspose.com/slides/python-net/).
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a terminálodban.
+
+**Testreszabhatom a diagram színeit és alakzatait?**  
+Igen, további ingatlanok megtekintése itt: [API dokumentáció](https://reference.aspose.com/slides/python-net/).
+
+**Milyen gyakori problémák merülnek fel az adatcímkék pozícióinak beállításakor?**  
+Győződjön meg arról, hogy a címkék nem fedik egymást; igazítsa `position` beállítások az áttekinthetőség érdekében.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Adatszűrés és adattömb-feldolgozás segítségével hatékonyan kezelheti az erőforrásokat.
+
+**Hol találok további diagramtípusokat, amelyekkel kísérletezhetek?**  
+Lásd a [Aspose diagramok útmutatója](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-referenciák érhetők el a következő címen: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/).

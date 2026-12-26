@@ -148,20 +148,20 @@ Considere explorar más funciones dentro de la biblioteca Aspose.Slides para mej
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son las diapositivas maestras?**
-   - Las diapositivas maestras actúan como plantillas que definen el diseño y la disposición utilizados en toda una presentación de PowerPoint.
+**¿Qué son las diapositivas maestras?**  
+Las diapositivas maestras actúan como plantillas que definen el diseño y la disposición utilizados en toda una presentación de PowerPoint.
 
-2. **¿Cómo solicito una licencia para Aspose.Slides?**
-   - Siga los pasos descritos en la sección "Configuración de Aspose.Slides para .NET" para aplicar su archivo de licencia comprado o de prueba.
+**¿Cómo solicito una licencia para Aspose.Slides?**  
+Siga los pasos descritos en la sección "Configuración de Aspose.Slides para .NET" para aplicar su archivo de licencia comprado o de prueba.
 
-3. **¿Puede esta optimización mejorar los tiempos de carga?**
-   - Sí, eliminar el contenido no utilizado reduce el tamaño del archivo y puede generar tiempos de carga más rápidos durante las presentaciones.
+**¿Puede esta optimización mejorar los tiempos de carga?**  
+Sí, eliminar el contenido no utilizado reduce el tamaño del archivo y puede generar tiempos de carga más rápidos durante las presentaciones.
 
-4. **¿Es seguro eliminar diapositivas maestras automáticamente?**
-   - Aspose.Slides garantiza que solo se eliminen las diapositivas maestras realmente no utilizadas, lo que salvaguarda la integridad de su presentación.
+**¿Es seguro eliminar diapositivas maestras automáticamente?**  
+Aspose.Slides garantiza que solo se eliminen las diapositivas maestras realmente no utilizadas, lo que salvaguarda la integridad de su presentación.
 
-5. **¿Cómo manejo presentaciones grandes con muchas diapositivas?**
-   - Considere dividir presentaciones grandes en segmentos más pequeños u optimizarlas de forma incremental para administrar el uso de recursos de manera efectiva.
+**¿Cómo manejo presentaciones grandes con muchas diapositivas?**  
+Considere dividir presentaciones grandes en segmentos más pequeños u optimizarlas de forma incremental para administrar el uso de recursos de manera efectiva.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

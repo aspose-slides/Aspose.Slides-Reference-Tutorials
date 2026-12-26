@@ -192,16 +192,20 @@ Esplora altre funzionalità di Aspose.Slides o integralo in progetti più ampi p
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che il percorso della mia directory sia corretto?** 
-   - Verificare sempre il percorso controllando se esiste utilizzando `File.exists()` prima di tentare la creazione.
-2. **Posso applicare diversi formati di testo in Aspose.Slides?**
-   - Sì, è possibile personalizzare diverse opzioni di formattazione, come stile, dimensione e colore del carattere.
-3. **Cosa devo fare se la mia presentazione non riesce a salvare?**
-   - Assicurarsi che la directory esista o sia scrivibile e controllare eventuali errori durante l'operazione di salvataggio.
-4. **Come posso estendere questo tutorial per presentazioni più complesse?**
-   - Prova ad aggiungere più diapositive e forme o ad integrare elementi multimediali utilizzando l'ampia API di Aspose.Slides.
-5. **Dove posso trovare risorse aggiuntive per imparare a usare Aspose.Slides?**
-   - Visita la documentazione ufficiale su [Documentazione di Aspose](https://reference.aspose.com/slides/java/).
+**Come posso assicurarmi che il percorso della mia directory sia corretto?**  
+Verificare sempre il percorso controllando se esiste utilizzando `File.exists()` prima di tentare la creazione.
+
+**Posso applicare diversi formati di testo in Aspose.Slides?**  
+Sì, è possibile personalizzare diverse opzioni di formattazione, come stile, dimensione e colore del carattere.
+
+**Cosa devo fare se la mia presentazione non riesce a salvare?**  
+Assicurarsi che la directory esista o sia scrivibile e controllare eventuali errori durante l'operazione di salvataggio.
+
+**Come posso estendere questo tutorial per presentazioni più complesse?**  
+Prova ad aggiungere più diapositive e forme o ad integrare elementi multimediali utilizzando l'ampia API di Aspose.Slides.
+
+**Dove posso trovare risorse aggiuntive per imparare a usare Aspose.Slides?**  
+Visita la documentazione ufficiale su [Documentazione di Aspose](https://reference.aspose.com/slides/java/).
 
 ## Risorse
 - **Documentazione:** Esplora la guida approfondita

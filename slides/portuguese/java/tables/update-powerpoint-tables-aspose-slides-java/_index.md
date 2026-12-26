@@ -155,20 +155,20 @@ Pronto para começar? Implemente essas soluções em seus projetos e veja a dife
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com várias tabelas em um slide?**
-   - Percorra todas as formas conforme mostrado, manipulando cada tabela conforme necessário.
+**Como lidar com várias tabelas em um slide?**  
+Percorra todas as formas conforme mostrado, manipulando cada tabela conforme necessário.
 
-2. **O Aspose.Slides pode atualizar gráficos dentro de apresentações?**
-   - Sim, o Aspose.Slides suporta atualização de dados de gráficos programaticamente.
+**O Aspose.Slides pode atualizar gráficos dentro de apresentações?**  
+Sim, o Aspose.Slides suporta atualização de dados de gráficos programaticamente.
 
-3. **É possível mesclar dois arquivos do PowerPoint usando o Aspose.Slides?**
-   - Com certeza! Você pode anexar slides de uma apresentação a outra.
+**É possível mesclar dois arquivos do PowerPoint usando o Aspose.Slides?**  
+Com certeza! Você pode anexar slides de uma apresentação a outra.
 
-4. **E se eu encontrar um vazamento de recursos ao usar o Aspose.Slides?**
-   - Certifique-se de fechar tudo `Presentation` objetos após o uso chamando o `dispose()` método.
+**E se eu encontrar um vazamento de recursos ao usar o Aspose.Slides?**  
+Certifique-se de fechar tudo `Presentation` objetos após o uso chamando o `dispose()` método.
 
-5. **Onde posso encontrar mais exemplos de como trabalhar com tabelas do PowerPoint em Java?**
-   - Confira o [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
+**Onde posso encontrar mais exemplos de como trabalhar com tabelas do PowerPoint em Java?**  
+Confira o [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
 
 ## Recursos
 

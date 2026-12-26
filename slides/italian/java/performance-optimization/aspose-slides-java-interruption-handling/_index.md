@@ -142,20 +142,21 @@ L'implementazione della gestione dei token di interruzione con Aspose.Slides per
 Esplora ulteriormente sperimentando diversi scenari di interruzione o integrando questa funzionalità in progetti più ampi. Valuta di ampliare le tue conoscenze sul multithreading in Java per massimizzare l'efficienza.
 
 ## Sezione FAQ
-1. **Che cosa è un token di interruzione?**
-   Un token di interruzione aiuta a gestire l'annullamento delle attività, consentendo alle applicazioni di sospendere gradualmente le operazioni in corso.
 
-2. **Posso usare Aspose.Slides gratuitamente?**
-   Puoi iniziare con una prova gratuita per esplorarne le funzionalità prima di acquistare una licenza.
+**Che cosa è un token di interruzione?**  
+Un token di interruzione aiuta a gestire l'annullamento delle attività, consentendo alle applicazioni di sospendere gradualmente le operazioni in corso.
 
-3. **La gestione delle interruzioni richiede molte risorse?**
-   Se implementato correttamente, è efficiente e non aggiunge sovraccarico significativo alla tua applicazione.
+**Posso usare Aspose.Slides gratuitamente?**  
+Puoi iniziare con una prova gratuita per esplorarne le funzionalità prima di acquistare una licenza.
 
-4. **Dove posso trovare maggiori informazioni su Aspose.Slides?**
-   Dai un'occhiata al [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/) per guide dettagliate e riferimenti API.
+**La gestione delle interruzioni richiede molte risorse?**  
+Se implementato correttamente, è efficiente e non aggiunge sovraccarico significativo alla tua applicazione.
 
-5. **Cosa succede se il mio compito deve essere ripreso dopo un'interruzione?**
-   Sarà necessario progettare la logica dell'applicazione per gestire la ripresa, memorizzando lo stato prima dell'interruzione, se necessario.
+**Dove posso trovare maggiori informazioni su Aspose.Slides?**  
+Dai un'occhiata al [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/) per guide dettagliate e riferimenti API.
+
+**Cosa succede se il mio compito deve essere ripreso dopo un'interruzione?**  
+Sarà necessario progettare la logica dell'applicazione per gestire la ripresa, memorizzando lo stato prima dell'interruzione, se necessario.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)

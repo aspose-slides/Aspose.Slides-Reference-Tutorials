@@ -146,16 +146,20 @@ Kami mendorong Anda untuk menerapkan teknik ini dalam proyek Anda dan mengeksplo
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan font dihapus dengan benar?**
-   Verifikasi penghapusan dengan memeriksa daftar font tertanam setelah menjalankan `remove_embedded_font()`.
-2. **Bisakah metode ini digunakan untuk PDF juga?**
-   Ya, Aspose.Slides mendukung operasi serupa untuk dokumen PDF, meskipun langkah tambahan mungkin diperlukan.
-3. **Bagaimana jika saya mengalami kesalahan saat menghapus font?**
-   Pastikan berkas presentasi tidak rusak dan Anda memiliki izin yang diperlukan untuk memodifikasinya.
-4. **Apakah ada batasan jumlah font yang dapat saya sematkan?**
-   Meskipun Aspose.Slides tidak memberlakukan batasan yang ketat, menyematkan terlalu banyak font dapat memengaruhi kinerja dan meningkatkan ukuran file.
-5. **Bagaimana cara memecahkan masalah rendering font?**
-   Periksa pembaruan di pustaka Aspose.Slides dan lihat forum dukungan mereka untuk panduan spesifik.
+**Bagaimana cara memastikan font dihapus dengan benar?**  
+Verifikasi penghapusan dengan memeriksa daftar font tertanam setelah menjalankan `remove_embedded_font()`.
+
+**Bisakah metode ini digunakan untuk PDF juga?**  
+Ya, Aspose.Slides mendukung operasi serupa untuk dokumen PDF, meskipun langkah tambahan mungkin diperlukan.
+
+**Bagaimana jika saya mengalami kesalahan saat menghapus font?**  
+Pastikan berkas presentasi tidak rusak dan Anda memiliki izin yang diperlukan untuk memodifikasinya.
+
+**Apakah ada batasan jumlah font yang dapat saya sematkan?**  
+Meskipun Aspose.Slides tidak memberlakukan batasan yang ketat, menyematkan terlalu banyak font dapat memengaruhi kinerja dan meningkatkan ukuran file.
+
+**Bagaimana cara memecahkan masalah rendering font?**  
+Periksa pembaruan di pustaka Aspose.Slides dan lihat forum dukungan mereka untuk panduan spesifik.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python .NET Aspose.Slides](https://reference.aspose.com/slides/python-net/)

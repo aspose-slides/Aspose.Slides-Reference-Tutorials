@@ -128,20 +128,21 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 準備好進行下一步了嗎？嘗試不同的配置或探索其他功能 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 常見問題部分
-1. **我可以一次克隆多張投影片嗎？**
-   是的，你可以循環播放幻燈片並使用 `add_clone()` 對於每一個。
 
-2. **如果目標簡報中已經存在投影片，會發生什麼事？**
-   您需要以程式設計方式處理重複項或手動調整程式碼邏輯。
+**我可以一次克隆多張投影片嗎？**  
+是的，你可以循環播放幻燈片並使用 `add_clone()` 對於每一個。
 
-3. **如何存取複製投影片的各個元素？**
-   克隆後使用標準 Python 索引存取元素。
+**如果目標簡報中已經存在投影片，會發生什麼事？**  
+您需要以程式設計方式處理重複項或手動調整程式碼邏輯。
 
-4. **可複製的投影片數量有限制嗎？**
-   沒有具體限制，但在處理大型簡報時要考慮效能。
+**如何存取複製投影片的各個元素？**  
+克隆後使用標準 Python 索引存取元素。
 
-5. **在哪裡可以找到更多進階功能？**
-   進一步探索 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
+**可複製的投影片數量有限制嗎？**  
+沒有具體限制，但在處理大型簡報時要考慮效能。
+
+**在哪裡可以找到更多進階功能？**  
+進一步探索 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - **文件**： [Aspose Slides for Python 文檔](https://reference.aspose.com/slides/python-net/)

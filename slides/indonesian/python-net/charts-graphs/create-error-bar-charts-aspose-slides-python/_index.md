@@ -184,20 +184,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip untuk menginstalnya melalui `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip untuk menginstalnya melalui `pip install aspose.slides`.
 
-2. **Dapatkah saya menggunakan batang kesalahan dengan jenis grafik selain grafik gelembung?**
-   - Ya, Anda dapat menerapkan batang kesalahan ke berbagai jenis bagan yang didukung oleh Aspose.Slides.
+**Dapatkah saya menggunakan batang kesalahan dengan jenis grafik selain grafik gelembung?**  
+Ya, Anda dapat menerapkan batang kesalahan ke berbagai jenis bagan yang didukung oleh Aspose.Slides.
 
-3. **Apa perbedaan antara batang kesalahan tetap dan persentase?**
-   - Nilai tetap memberikan margin kesalahan yang konstan, sementara persentase berskala relatif terhadap titik data.
+**Apa perbedaan antara batang kesalahan tetap dan persentase?**  
+Nilai tetap memberikan margin kesalahan yang konstan, sementara persentase berskala relatif terhadap titik data.
 
-4. **Apakah ada batasan berapa banyak batang kesalahan yang dapat saya tambahkan per seri?**
-   - Secara umum, Anda dapat mengonfigurasikan batang kesalahan sumbu X dan sumbu Y untuk setiap seri.
+**Apakah ada batasan berapa banyak batang kesalahan yang dapat saya tambahkan per seri?**  
+Secara umum, Anda dapat mengonfigurasikan batang kesalahan sumbu X dan sumbu Y untuk setiap seri.
 
-5. **Bagaimana cara menangani kesalahan saat menyimpan presentasi?**
-   - Pastikan direktori keluaran ada dan periksa izin berkas untuk menghindari masalah penyimpanan umum.
+**Bagaimana cara menangani kesalahan saat menyimpan presentasi?**  
+Pastikan direktori keluaran ada dan periksa izin berkas untuk menghindari masalah penyimpanan umum.
 
 ## Sumber daya
 

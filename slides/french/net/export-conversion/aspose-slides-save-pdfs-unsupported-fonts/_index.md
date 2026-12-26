@@ -98,16 +98,22 @@ Ce tutoriel explique comment enregistrer des présentations au format PDF tout e
 - Étudier les possibilités d’intégration pour automatiser les tâches liées à la présentation.
 Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui dans vos projets !
 ## Section FAQ
-1. **Qu'est-ce que la rastérisation dans la conversion PDF ?**
-   - La rastérisation convertit le texte en images, garantissant ainsi que les polices non prises en charge s'affichent correctement.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, un essai gratuit est disponible pour tester les fonctionnalités de base.
-3. **Comment gérer de grandes présentations avec Aspose.Slides ?**
-   - Optimisez le contenu et gérez efficacement la mémoire.
-4. **Où puis-je trouver plus de ressources sur Aspose.Slides pour .NET ?**
-   - Visitez le [documentation](https://reference.aspose.com/slides/net/) pour des conseils détaillés.
-5. **Que faire si ma conversion PDF échoue ?**
-   - Recherchez les problèmes courants tels que les polices manquantes ou les autorisations insuffisantes et reportez-vous aux conseils de dépannage fournis dans ce guide.
+
+**Qu'est-ce que la rastérisation dans la conversion PDF ?**  
+La rastérisation convertit le texte en images, garantissant ainsi que les polices non prises en charge s'affichent correctement.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit est disponible pour tester les fonctionnalités de base.
+
+**Comment gérer de grandes présentations avec Aspose.Slides ?**  
+Optimisez le contenu et gérez efficacement la mémoire.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides pour .NET ?**  
+Visitez le [documentation](https://reference.aspose.com/slides/net/) pour des conseils détaillés.
+
+**Que faire si ma conversion PDF échoue ?**  
+Recherchez les problèmes courants tels que les polices manquantes ou les autorisations insuffisantes et reportez-vous aux conseils de dépannage fournis dans ce guide.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/net/)

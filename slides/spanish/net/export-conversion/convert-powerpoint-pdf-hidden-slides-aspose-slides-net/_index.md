@@ -123,20 +123,20 @@ Explore más personalizando PdfOptions y experimentando con otras funciones que 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir archivos PPTX a PDF sin incluir diapositivas ocultas?**
-   - Sí, listo `ShowHiddenSlides` para falso u omitir la configuración si no necesita diapositivas ocultas en su salida.
+**¿Puedo convertir archivos PPTX a PDF sin incluir diapositivas ocultas?**  
+Sí, listo `ShowHiddenSlides` para falso u omitir la configuración si no necesita diapositivas ocultas en su salida.
 
-2. **¿Qué debo hacer si mi licencia no funciona?**
-   - Verifique la ruta del archivo de su licencia y asegúrese de que esté referenciado correctamente en su proyecto.
+**¿Qué debo hacer si mi licencia no funciona?**  
+Verifique la ruta del archivo de su licencia y asegúrese de que esté referenciado correctamente en su proyecto.
 
-3. **¿Cómo puedo integrar Aspose.Slides con otras aplicaciones?**
-   - Utilice sus API para automatizar las tareas de procesamiento de documentos, lo que permite una integración perfecta con sistemas como SharePoint o aplicaciones web personalizadas.
+**¿Cómo puedo integrar Aspose.Slides con otras aplicaciones?**  
+Utilice sus API para automatizar las tareas de procesamiento de documentos, lo que permite una integración perfecta con sistemas como SharePoint o aplicaciones web personalizadas.
 
-4. **¿Existe un límite en la cantidad de diapositivas que se pueden convertir a la vez?**
-   - Generalmente no; sin embargo, el rendimiento puede variar según los recursos del sistema y la complejidad de la diapositiva.
+**¿Existe un límite en la cantidad de diapositivas que se pueden convertir a la vez?**  
+Generalmente no; sin embargo, el rendimiento puede variar según los recursos del sistema y la complejidad de la diapositiva.
 
-5. **¿Puedo usar Aspose.Slides para procesar por lotes varias presentaciones?**
-   - ¡Por supuesto! Recorre tus archivos y aplica la lógica de conversión según sea necesario para gestionar varias presentaciones de forma eficiente.
+**¿Puedo usar Aspose.Slides para procesar por lotes varias presentaciones?**  
+¡Por supuesto! Recorre tus archivos y aplica la lógica de conversión según sea necesario para gestionar varias presentaciones de forma eficiente.
 
 ## Recursos
 

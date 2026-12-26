@@ -152,16 +152,21 @@ Para explorar mais os recursos do Aspose.Slides, considere consultar sua documen
 Tente implementar o que aprendeu personalizando uma apresentação para um projeto real. Compartilhe suas experiências em fóruns da comunidade ou nas redes sociais para ajudar outras pessoas em suas jornadas!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Instalar via pip usando `pip install aspose.slides`.
-2. **Posso definir propriedades de fonte diferentes para várias partes do texto?**
-   - Sim, você pode personalizar cada parte dentro de um TextFrame individualmente.
-3. **E se a fonte desejada não estiver disponível?**
-   - Use fontes compatíveis com o sistema ou certifique-se de que o arquivo de fonte esteja instalado na sua máquina.
-4. **Como faço para salvar apresentações em formatos diferentes de PPTX?**
-   - Aspose.Slides suporta vários formatos; especifique o formato usando `SaveFormat`.
-5. **Existe um limite para quantas formas posso adicionar a um slide?**
-   - Embora nenhum limite explícito seja definido, o desempenho pode diminuir com formatos excessivos.
+
+**Como instalo o Aspose.Slides para Python?**  
+Instalar via pip usando `pip install aspose.slides`.
+
+**Posso definir propriedades de fonte diferentes para várias partes do texto?**  
+Sim, você pode personalizar cada parte dentro de um TextFrame individualmente.
+
+**E se a fonte desejada não estiver disponível?**  
+Use fontes compatíveis com o sistema ou certifique-se de que o arquivo de fonte esteja instalado na sua máquina.
+
+**Como faço para salvar apresentações em formatos diferentes de PPTX?**  
+Aspose.Slides suporta vários formatos; especifique o formato usando `SaveFormat`.
+
+**Existe um limite para quantas formas posso adicionar a um slide?**  
+Embora nenhum limite explícito seja definido, o desempenho pode diminuir com formatos excessivos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

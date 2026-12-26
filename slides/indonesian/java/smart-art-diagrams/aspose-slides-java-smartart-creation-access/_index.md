@@ -196,7 +196,8 @@ Sebagai langkah berikutnya, cobalah mengintegrasikan teknik-teknik ini ke dalam 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas presentasi di Java.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Ikuti langkah-langkah pengaturan menggunakan Maven, Gradle, atau unduhan langsung seperti dijelaskan di atas.
+**Apa itu Aspose.Slides?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas presentasi di Java.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Ikuti langkah-langkah pengaturan menggunakan Maven, Gradle, atau unduhan langsung seperti dijelaskan di atas.

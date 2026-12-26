@@ -144,16 +144,20 @@ Aspose.Slides의 광범위한 문서를 살펴보거나 애니메이션 통합�
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
-2. **Aspose.Slides를 구매하지 않고도 사용할 수 있나요?**
-   - 네, 무료 체험판을 이용하실 수 있습니다.
-3. **줄 수에서 모양의 너비를 변경하는 목적은 무엇입니까?**
-   - 도형의 크기를 변경하면 텍스트 줄바꿈이 변경되고 줄 수에 영향을 미칠 수 있습니다.
-4. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 사용하지 않는 객체를 삭제하여 메모리를 관리하고 라이브러리를 최신 상태로 유지하세요.
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
+
+**Aspose.Slides를 구매하지 않고도 사용할 수 있나요?**  
+네, 무료 체험판을 이용하실 수 있습니다.
+
+**줄 수에서 모양의 너비를 변경하는 목적은 무엇입니까?**  
+도형의 크기를 변경하면 텍스트 줄바꿈이 변경되고 줄 수에 영향을 미칠 수 있습니다.
+
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+사용하지 않는 객체를 삭제하여 메모리를 관리하고 라이브러리를 최신 상태로 유지하세요.
+
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - **선적 서류 비치**: [Aspose 문서](https://reference.aspose.com/slides/python-net/)

@@ -120,16 +120,21 @@ Genom att följa den här guiden har du lärt dig hur du konverterar PowerPoint-
 Utforska ytterligare funktioner i Aspose.Slides eller överväg att integrera ytterligare bibliotek för att utöka funktionaliteten.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides på Windows?**
-   - Använd NuGet Package Manager-gränssnittet eller .NET CLI som visas i installationsavsnittet.
-2. **Kan den här funktionen hantera stora presentationer effektivt?**
-   - Ja, med korrekta inställningar för resurshantering och optimering.
-3. **Vilka är några vanliga problem vid konvertering?**
-   - Se till att filsökvägarna är korrekta och att resurserna kasseras på rätt sätt för att undvika undantag.
-4. **Hur kan jag integrera Aspose.Slides i en webbapplikation?**
-   - Använd .NET Core-ramverket för att integrera Aspose-funktioner i dina ASP.NET-projekt.
-5. **Vilka andra format kan Aspose.Slides konvertera till förutom PDF?**
-   - Den stöder olika format inklusive bilder, HTML och mer.
+
+**Hur installerar jag Aspose.Slides på Windows?**  
+Använd NuGet Package Manager-gränssnittet eller .NET CLI som visas i installationsavsnittet.
+
+**Kan den här funktionen hantera stora presentationer effektivt?**  
+Ja, med korrekta inställningar för resurshantering och optimering.
+
+**Vilka är några vanliga problem vid konvertering?**  
+Se till att filsökvägarna är korrekta och att resurserna kasseras på rätt sätt för att undvika undantag.
+
+**Hur kan jag integrera Aspose.Slides i en webbapplikation?**  
+Använd .NET Core-ramverket för att integrera Aspose-funktioner i dina ASP.NET-projekt.
+
+**Vilka andra format kan Aspose.Slides konvertera till förutom PDF?**  
+Den stöder olika format inklusive bilder, HTML och mer.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

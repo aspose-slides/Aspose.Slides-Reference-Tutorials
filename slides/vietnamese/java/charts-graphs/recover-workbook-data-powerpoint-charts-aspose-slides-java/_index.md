@@ -136,16 +136,21 @@ Trong hướng dẫn này, bạn đã học cách khôi phục dữ liệu sổ 
 **Kêu gọi hành động**:Hãy thử áp dụng giải pháp này vào dự án PowerPoint tiếp theo của bạn và xem sự khác biệt mà nó tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể khôi phục dữ liệu bảng tính từ biểu đồ trong tất cả các phiên bản PowerPoint không?**
-   - Có, miễn là chúng chứa dữ liệu bộ nhớ đệm biểu đồ.
-2. **Nếu bài thuyết trình của tôi không có bảng tính nhúng thì sao?**
-   - Tính năng này sẽ bỏ qua quá trình khôi phục.
-3. **Tôi phải xử lý các bài thuyết trình lớn có nhiều biểu đồ như thế nào?**
-   - Tối ưu hóa môi trường Java và quản lý tài nguyên hiệu quả.
-4. **Có thể tự động hóa quá trình khôi phục này cho các tệp hàng loạt không?**
-   - Chắc chắn rồi, hãy tích hợp các bước này vào một tập lệnh hoặc ứng dụng để xử lý hàng loạt.
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình tải?**
-   - Kiểm tra cấu hình LoadOptions của bạn và đảm bảo mọi phụ thuộc đều được thiết lập chính xác.
+
+**Tôi có thể khôi phục dữ liệu bảng tính từ biểu đồ trong tất cả các phiên bản PowerPoint không?**  
+Có, miễn là chúng chứa dữ liệu bộ nhớ đệm biểu đồ.
+
+**Nếu bài thuyết trình của tôi không có bảng tính nhúng thì sao?**  
+Tính năng này sẽ bỏ qua quá trình khôi phục.
+
+**Tôi phải xử lý các bài thuyết trình lớn có nhiều biểu đồ như thế nào?**  
+Tối ưu hóa môi trường Java và quản lý tài nguyên hiệu quả.
+
+**Có thể tự động hóa quá trình khôi phục này cho các tệp hàng loạt không?**  
+Chắc chắn rồi, hãy tích hợp các bước này vào một tập lệnh hoặc ứng dụng để xử lý hàng loạt.
+
+**Tôi phải làm gì nếu gặp lỗi trong quá trình tải?**  
+Kiểm tra cấu hình LoadOptions của bạn và đảm bảo mọi phụ thuộc đều được thiết lập chính xác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

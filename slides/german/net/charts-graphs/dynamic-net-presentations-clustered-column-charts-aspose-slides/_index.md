@@ -181,9 +181,11 @@ So verbessern Sie Ihre Fähigkeiten weiter:
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von Präsentationen im .NET-Framework.
-2. **Wie installiere ich Aspose.Slides für mein Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um das Paket zu Ihrem Projekt hinzuzufügen, wie im Installationsabschnitt beschrieben.
-3. **Kann ich Aspose.Slides für kommerzielle Anwendungen verwenden?**
-   - Ja, Sie können eine Lizenz für die kommerzielle Nutzung erwerben von [Asposes Kaufseite](https://purchase.aspose.com/slide).
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von Präsentationen im .NET-Framework.
+
+**Wie installiere ich Aspose.Slides für mein Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um das Paket zu Ihrem Projekt hinzuzufügen, wie im Installationsabschnitt beschrieben.
+
+**Kann ich Aspose.Slides für kommerzielle Anwendungen verwenden?**  
+Ja, Sie können eine Lizenz für die kommerzielle Nutzung erwerben von [Asposes Kaufseite](https://purchase.aspose.com/slide).

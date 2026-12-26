@@ -134,16 +134,21 @@ Agora você domina o carregamento de apresentações do PowerPoint e a extraçã
 Para explorar mais a fundo, considere integrar essa funcionalidade a outras ferramentas ou APIs que você usa diariamente. Experimente os diferentes recursos oferecidos pelo Aspose.Slides para descobrir ainda mais maneiras de aprimorar seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do Python necessária para o Aspose.Slides?**
-   - Python 3.x é recomendado para compatibilidade ideal.
-2. **Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Processe slides em lotes menores e garanta que os recursos sejam liberados prontamente.
-3. **Posso extrair detalhes de animação de todos os tipos de slides?**
-   - Sim, desde que as animações sejam aplicadas às formas dentro desses slides.
-4. **O que devo fazer se minha instalação falhar?**
-   - Verifique sua versão do Python e tente reinstalar usando `pip install --force-reinstall aspose.slides`.
-5. **Como posso obter suporte para recursos avançados?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para assistência de especialistas da comunidade.
+
+**Qual é a versão mínima do Python necessária para o Aspose.Slides?**  
+Python 3.x é recomendado para compatibilidade ideal.
+
+**Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Processe slides em lotes menores e garanta que os recursos sejam liberados prontamente.
+
+**Posso extrair detalhes de animação de todos os tipos de slides?**  
+Sim, desde que as animações sejam aplicadas às formas dentro desses slides.
+
+**O que devo fazer se minha instalação falhar?**  
+Verifique sua versão do Python e tente reinstalar usando `pip install --force-reinstall aspose.slides`.
+
+**Como posso obter suporte para recursos avançados?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para assistência de especialistas da comunidade.
 
 ## Recursos
 - **Documentação**: Para referências detalhadas de API, visite [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

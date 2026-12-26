@@ -149,16 +149,21 @@ Seguindo este guia, você aprendeu a aproveitar o poder do Aspose.Slides .NET pa
 Experimente diferentes formas e efeitos ou explore recursos adicionais do Aspose.Slides para personalizar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Como aplico efeitos de sombra a outras formas?**
-   - Use o `EffectFormat` propriedade disponível em qualquer forma para aplicar efeitos semelhantes aos mostrados para retângulos.
-2. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, com gerenciamento adequado de recursos e usando os métodos otimizados do Aspose.
-3. **É possível automatizar transições de slides?**
-   - Com certeza! Você pode definir animações e transições personalizadas programaticamente.
-4. **Quais outros formatos de arquivo o Aspose.Slides suporta?**
-   - Além de arquivos do PowerPoint, ele suporta PDF, imagens e muito mais.
-5. **Como soluciono problemas de instalação?**
-   - Certifique-se de que seu ambiente atenda a todos os pré-requisitos e consulte a documentação oficial da Aspose para obter dicas de solução de problemas.
+
+**Como aplico efeitos de sombra a outras formas?**  
+Use o `EffectFormat` propriedade disponível em qualquer forma para aplicar efeitos semelhantes aos mostrados para retângulos.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, com gerenciamento adequado de recursos e usando os métodos otimizados do Aspose.
+
+**É possível automatizar transições de slides?**  
+Com certeza! Você pode definir animações e transições personalizadas programaticamente.
+
+**Quais outros formatos de arquivo o Aspose.Slides suporta?**  
+Além de arquivos do PowerPoint, ele suporta PDF, imagens e muito mais.
+
+**Como soluciono problemas de instalação?**  
+Certifique-se de que seu ambiente atenda a todos os pré-requisitos e consulte a documentação oficial da Aspose para obter dicas de solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -134,16 +134,21 @@ Seguindo este guia, você aprendeu a modificar gráficos no PowerPoint usando o 
 **Próximos passos**: Experimente aplicar essas modificações a diferentes tipos de gráficos e explore as amplas opções de personalização disponíveis com o Aspose.Slides.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com o licenciamento para uso de longo prazo?**
-   - Solicite uma licença temporária ou adquira uma assinatura através de [Site da Aspose](https://purchase.aspose.com/buy).
-2. **Posso modificar vários gráficos em uma apresentação?**
-   - Sim, percorra os slides e formas para acessar todos os gráficos.
-3. **E se os dados do meu gráfico excederem as linhas disponíveis na planilha?**
-   - Certifique-se de que sua pasta de trabalho seja grande o suficiente ou aumente seu tamanho dinamicamente antes de atualizar os valores.
-4. **Como posso solucionar problemas com instalações do Aspose.Slides?**
-   - Verificar [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11) para soluções e dicas comuns.
-5. **Existe uma maneira de automatizar modificações de gráficos em apresentações em lote?**
-   - Sim, use scripts para iterar pelos arquivos de apresentação aplicando as mesmas modificações.
+
+**Como lidar com o licenciamento para uso de longo prazo?**  
+Solicite uma licença temporária ou adquira uma assinatura através de [Site da Aspose](https://purchase.aspose.com/buy).
+
+**Posso modificar vários gráficos em uma apresentação?**  
+Sim, percorra os slides e formas para acessar todos os gráficos.
+
+**E se os dados do meu gráfico excederem as linhas disponíveis na planilha?**  
+Certifique-se de que sua pasta de trabalho seja grande o suficiente ou aumente seu tamanho dinamicamente antes de atualizar os valores.
+
+**Como posso solucionar problemas com instalações do Aspose.Slides?**  
+Verificar [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11) para soluções e dicas comuns.
+
+**Existe uma maneira de automatizar modificações de gráficos em apresentações em lote?**  
+Sim, use scripts para iterar pelos arquivos de apresentação aplicando as mesmas modificações.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).

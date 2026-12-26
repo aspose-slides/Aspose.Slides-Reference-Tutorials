@@ -140,16 +140,21 @@ SmartArt 노드를 프로그래밍 방식으로 향상하는 것은 다양한 �
 다음 단계는 무엇일까요? Aspose.Slides의 다른 기능을 살펴보거나 이 기능을 기존 애플리케이션에 통합하는 것을 고려해 보세요.
 
 ## FAQ 섹션
-1. **여러 SmartArt 노드의 텍스트를 동시에 변경할 수 있나요?**
-   - 네, 반복합니다 `smart.Nodes` 필요에 따라 각 노드를 수정합니다.
-2. **지원되는 SmartArt 레이아웃은 무엇입니까?**
-   - Aspose.Slides는 BasicCycle, List 등 다양한 SmartArt 레이아웃을 지원합니다.
-3. **노드를 수정할 때 오류를 어떻게 처리하나요?**
-   - 예외를 우아하게 처리하려면 코드 주변에 try-catch 블록을 구현하세요.
-4. **최신 버전이 아닌 다른 PowerPoint 버전에서도 이 기능을 사용할 수 있나요?**
-   - 네, Aspose.Slides는 다양한 PowerPoint 파일 형식과 호환됩니다.
-5. **프레젠테이션에 슬라이드가 여러 개 있는 경우는 어떻게 되나요?**
-   - 각 슬라이드에 액세스하려면 다음을 사용하세요. `presentation.Slides[index]` SmartArt 노드를 그에 맞게 수정합니다.
+
+**여러 SmartArt 노드의 텍스트를 동시에 변경할 수 있나요?**  
+네, 반복합니다 `smart.Nodes` 필요에 따라 각 노드를 수정합니다.
+
+**지원되는 SmartArt 레이아웃은 무엇입니까?**  
+Aspose.Slides는 BasicCycle, List 등 다양한 SmartArt 레이아웃을 지원합니다.
+
+**노드를 수정할 때 오류를 어떻게 처리하나요?**  
+예외를 우아하게 처리하려면 코드 주변에 try-catch 블록을 구현하세요.
+
+**최신 버전이 아닌 다른 PowerPoint 버전에서도 이 기능을 사용할 수 있나요?**  
+네, Aspose.Slides는 다양한 PowerPoint 파일 형식과 호환됩니다.
+
+**프레젠테이션에 슬라이드가 여러 개 있는 경우는 어떻게 되나요?**  
+각 슬라이드에 액세스하려면 다음을 사용하세요. `presentation.Slides[index]` SmartArt 노드를 그에 맞게 수정합니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

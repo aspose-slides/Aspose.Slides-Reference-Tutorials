@@ -138,16 +138,21 @@ By now, you should have a solid understanding of how to add columns in text fram
 **Next Steps**: Try implementing this solution in one of your projects and explore more advanced customization options available within Aspose.Slides.
 
 ## FAQ Section
-1. **Can I add more than two columns?**
-   - Yes, adjust `column_count` to any desired number.
-2. **What if my text doesn't fit well?**
-   - Modify the shape size or reduce font size for better fitting.
-3. **Do I need a license for all features?**
-   - While some features are available in trial mode, a full license is recommended for production use.
-4. **Can I integrate this with other Python libraries?**
-   - Absolutely! Aspose.Slides works well alongside other data processing and presentation libraries.
-5. **Is there support if I encounter issues?**
-   - Visit the [Aspose forums](https://forum.aspose.com/c/slides/11) or refer to their comprehensive documentation for assistance.
+
+**Can I add more than two columns?**  
+Yes, adjust `column_count` to any desired number.
+
+**What if my text doesn't fit well?**  
+Modify the shape size or reduce font size for better fitting.
+
+**Do I need a license for all features?**  
+While some features are available in trial mode, a full license is recommended for production use.
+
+**Can I integrate this with other Python libraries?**  
+Absolutely! Aspose.Slides works well alongside other data processing and presentation libraries.
+
+**Is there support if I encounter issues?**  
+Visit the [Aspose forums](https://forum.aspose.com/c/slides/11) or refer to their comprehensive documentation for assistance.
 
 ## Resources
 - **Documentation**: [Aspose Slides Documentation](https://reference.aspose.com/slides/python-net/)

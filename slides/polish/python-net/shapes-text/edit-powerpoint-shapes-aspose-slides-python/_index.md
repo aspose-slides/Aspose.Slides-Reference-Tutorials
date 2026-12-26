@@ -178,20 +178,20 @@ Spróbuj zastosować to, czego się nauczyłeś, w prawdziwym projekcie lub stw�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides`.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides`.
 
-2. **Czy mogę edytować kształty bez modyfikowania ich oryginalnych ścieżek?**
-   - Tak, możesz nałożyć nowe ścieżki, zachowując oryginalne.
+**Czy mogę edytować kształty bez modyfikowania ich oryginalnych ścieżek?**  
+Tak, możesz nałożyć nowe ścieżki, zachowując oryginalne.
 
-3. **Jakie są najczęstsze problemy występujące podczas edycji geometrii kształtów?**
-   - Upewnij się, że ścieżki są poprawnie sformatowane i zgodne z wymiarami slajdów.
+**Jakie są najczęstsze problemy występujące podczas edycji geometrii kształtów?**  
+Upewnij się, że ścieżki są poprawnie sformatowane i zgodne z wymiarami slajdów.
 
-4. **Jak radzić sobie z wieloma slajdami?**
-   - Pętla przez `pres.slides` aby zastosować zmiany we wszystkich slajdach.
+**Jak radzić sobie z wieloma slajdami?**  
+Pętla przez `pres.slides` aby zastosować zmiany we wszystkich slajdach.
 
-5. **Czy mogę używać ShapeUtil do grafiki innej niż tekstowa?**
-   - Oczywiście! Twórz własne kształty lub diagramy, używając podobnych technik.
+**Czy mogę używać ShapeUtil do grafiki innej niż tekstowa?**  
+Oczywiście! Twórz własne kształty lub diagramy, używając podobnych technik.
 
 ## Zasoby
 

@@ -164,17 +164,18 @@ Pour optimiser les performances lors de l'utilisation d'Aspose.Slides, tenez com
 Dans ce guide, vous avez appris à redimensionner une présentation PowerPoint au format A4 avec Aspose.Slides pour .NET. Cette automatisation permet non seulement de gagner du temps, mais aussi de garantir la précision de la mise en forme des documents. Si vous souhaitez explorer davantage les fonctionnalités d'Aspose.Slides ou l'intégrer à d'autres systèmes, pensez à consulter le [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Section FAQ
-1. **Comment gérer les différentes orientations des diapositives ?**
-   - Ajustez la logique de capture des dimensions initiales pour tenir compte des différences d'orientation.
 
-2. **Puis-je redimensionner les présentations en mode batch ?**
-   - Oui, parcourez plusieurs fichiers dans un répertoire et appliquez la logique de redimensionnement.
+**Comment gérer les différentes orientations des diapositives ?**  
+Ajustez la logique de capture des dimensions initiales pour tenir compte des différences d'orientation.
 
-3. **Que se passe-t-il si les formes se chevauchent après le redimensionnement ?**
-   - Implémentez des contrôles supplémentaires pour ajuster les positions en fonction de vos exigences de mise en page.
+**Puis-je redimensionner les présentations en mode batch ?**  
+Oui, parcourez plusieurs fichiers dans un répertoire et appliquez la logique de redimensionnement.
 
-4. **Aspose.Slides est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible, mais une licence est nécessaire pour les applications commerciales.
+**Que se passe-t-il si les formes se chevauchent après le redimensionnement ?**  
+Implémentez des contrôles supplémentaires pour ajuster les positions en fonction de vos exigences de mise en page.
 
-5. **Comment puis-je intégrer cela avec d’autres systèmes ?**
-   - Utilisez les fonctionnalités d’interopérabilité de .NET ou les API REST pour vous connecter à des services externes.
+**Aspose.Slides est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible, mais une licence est nécessaire pour les applications commerciales.
+
+**Comment puis-je intégrer cela avec d’autres systèmes ?**  
+Utilisez les fonctionnalités d’interopérabilité de .NET ou les API REST pour vous connecter à des services externes.

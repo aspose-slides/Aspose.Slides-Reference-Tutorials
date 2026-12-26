@@ -169,7 +169,9 @@ Masz teraz solidne podstawy do tworzenia, dostosowywania i zapisywania wykresów
 **Następne kroki**:Eksperymentuj z różnymi konfiguracjami wykresów lub poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
-2. **Czy mogę używać tej biblioteki z innymi typami wykresów?**
-   - Tak, Aspose.Slides obsługuje różne typy wykresów. Więcej szczegółów znajdziesz w dokumentacji.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+
+**Czy mogę używać tej biblioteki z innymi typami wykresów?**  
+Tak, Aspose.Slides obsługuje różne typy wykresów. Więcej szczegółów znajdziesz w dokumentacji.

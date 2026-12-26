@@ -160,16 +160,20 @@ Siap untuk mempraktikkan pengetahuan ini? Terapkan teknik-teknik ini dalam prese
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang canggih untuk memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya menggunakan Aspose.Slides dengan gambar berukuran apa pun?**
-   - Ya, tetapi mengoptimalkan ukuran gambar dapat meningkatkan kinerja.
-4. **Untuk apa stretch offset digunakan?**
-   - Mereka menyesuaikan bagaimana gambar sesuai dengan batasan bentuk di slide Anda.
-5. **Apakah ada dukungan jika saya mengalami masalah?**
-   - Periksa forum komunitas Aspose atau dokumentasi resmi mereka untuk mendapatkan bantuan.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang canggih untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya menggunakan Aspose.Slides dengan gambar berukuran apa pun?**  
+Ya, tetapi mengoptimalkan ukuran gambar dapat meningkatkan kinerja.
+
+**Untuk apa stretch offset digunakan?**  
+Mereka menyesuaikan bagaimana gambar sesuai dengan batasan bentuk di slide Anda.
+
+**Apakah ada dukungan jika saya mengalami masalah?**  
+Periksa forum komunitas Aspose atau dokumentasi resmi mereka untuk mendapatkan bantuan.
 
 ## Sumber daya
 

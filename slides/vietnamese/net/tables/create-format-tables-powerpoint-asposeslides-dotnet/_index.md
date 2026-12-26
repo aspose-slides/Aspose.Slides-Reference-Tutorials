@@ -144,20 +144,20 @@ Các bước tiếp theo bao gồm thử nghiệm các kiểu bảng khác nhau 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để áp dụng định dạng có điều kiện vào các ô trong bảng?**
-   - Sử dụng các thuộc tính và điều kiện của ô trong logic vòng lặp để định dạng động dựa trên nội dung.
+**Làm thế nào để áp dụng định dạng có điều kiện vào các ô trong bảng?**  
+Sử dụng các thuộc tính và điều kiện của ô trong logic vòng lặp để định dạng động dựa trên nội dung.
 
-2. **Tôi có thể xuất bảng sang các định dạng khác như PDF hoặc Excel không?**
-   - Có, Aspose.Slides hỗ trợ xuất bản trình bày và các thành phần của chúng sang nhiều định dạng khác nhau bằng các phương pháp cụ thể do thư viện cung cấp.
+**Tôi có thể xuất bảng sang các định dạng khác như PDF hoặc Excel không?**  
+Có, Aspose.Slides hỗ trợ xuất bản trình bày và các thành phần của chúng sang nhiều định dạng khác nhau bằng các phương pháp cụ thể do thư viện cung cấp.
 
-3. **Nếu bảng của tôi không được căn chỉnh đúng cách thì sao?**
-   - Kiểm tra lại chiều rộng cột và chiều cao hàng; đảm bảo không có hình dạng chồng chéo trên trang chiếu của bạn.
+**Nếu bảng của tôi không được căn chỉnh đúng cách thì sao?**  
+Kiểm tra lại chiều rộng cột và chiều cao hàng; đảm bảo không có hình dạng chồng chéo trên trang chiếu của bạn.
 
-4. **Có thể hợp nhất các ô trong bảng theo chương trình được không?**
-   - Có, bạn có thể sử dụng `Merge` phương pháp có sẵn cho các đối tượng ô trong Aspose.Slides.
+**Có thể hợp nhất các ô trong bảng theo chương trình được không?**  
+Có, bạn có thể sử dụng `Merge` phương pháp có sẵn cho các đối tượng ô trong Aspose.Slides.
 
-5. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả khi điền thông tin vào bảng?**
-   - Tối ưu hóa việc truy xuất và xử lý dữ liệu bằng cách xử lý hàng loạt hoặc sử dụng phương pháp bất đồng bộ nếu được hỗ trợ.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả khi điền thông tin vào bảng?**  
+Tối ưu hóa việc truy xuất và xử lý dữ liệu bằng cách xử lý hàng loạt hoặc sử dụng phương pháp bất đồng bộ nếu được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

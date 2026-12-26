@@ -145,20 +145,20 @@ Seguindo este guia, você aprendeu a criar e personalizar SmartArt no PowerPoint
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o melhor layout para um fluxograma de processo?**
-   - O `BasicProcess` o layout é ideal para processos simples.
+**Qual é o melhor layout para um fluxograma de processo?**  
+O `BasicProcess` o layout é ideal para processos simples.
 
-2. **Como posso reverter a direção do SmartArt programaticamente?**
-   - Use o `setReversed(true)` método para alterar a orientação.
+**Como posso reverter a direção do SmartArt programaticamente?**  
+Use o `setReversed(true)` método para alterar a orientação.
 
-3. **Posso usar o Aspose.Slides sem comprar uma licença imediatamente?**
-   - Sim, comece com um teste gratuito ou obtenha uma licença temporária para fins de teste.
+**Posso usar o Aspose.Slides sem comprar uma licença imediatamente?**  
+Sim, comece com um teste gratuito ou obtenha uma licença temporária para fins de teste.
 
-4. **Onde posso encontrar mais exemplos de manipulação de SmartArt?**
-   - Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias e amostras detalhados.
+**Onde posso encontrar mais exemplos de manipulação de SmartArt?**  
+Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias e amostras detalhados.
 
-5. **Quais são os requisitos de sistema para executar o Aspose.Slides em Java?**
-   - Certifique-se de que o JDK 16 ou posterior esteja instalado e que seu ambiente seja compatível com Maven/Gradle.
+**Quais são os requisitos de sistema para executar o Aspose.Slides em Java?**  
+Certifique-se de que o JDK 16 ou posterior esteja instalado e que seu ambiente seja compatível com Maven/Gradle.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

@@ -130,8 +130,9 @@ Most már megtanultad, hogyan hozhatsz létre alakzatokat és adhatsz hozzá sz�
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes áttanulmányozni az átfogó dokumentációját, vagy kísérletezni más funkciókkal, például diaátmenetekkel és animációkkal.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides for .NET-et kereskedelmi projektekben?**
-   - Igen, de kereskedelmi célú felhasználáshoz megfelelő engedélyre lesz szükséged.
-   
-2. **Hogyan menthetem el a prezentációt a módosítások elvégzése után?**
-   - Használja a `presentation.Save("fájlnév.pptx\" függvényt
+
+**Használhatom az Aspose.Slides for .NET-et kereskedelmi projektekben?**  
+Igen, de kereskedelmi célú felhasználáshoz megfelelő engedélyre lesz szükséged.
+
+**Hogyan menthetem el a prezentációt a módosítások elvégzése után?**  
+Használja a `presentation.Save("fájlnév.pptx\" függvényt

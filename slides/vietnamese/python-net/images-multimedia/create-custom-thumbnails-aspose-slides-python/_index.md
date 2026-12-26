@@ -107,16 +107,21 @@ Bây giờ bạn đã biết cách tạo hình thu nhỏ có kích thước tùy
 Hãy thử triển khai giải pháp này trong một tình huống thực tế hoặc mở rộng nó để tạo hình thu nhỏ cho tất cả các trang chiếu trong bản trình bày.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
-3. **Tôi phải xử lý lỗi trong quá trình tạo hình thu nhỏ như thế nào?**
-   - Đảm bảo đường dẫn và kích thước của bạn được thiết lập chính xác và kiểm tra các sự cố phổ biến như quyền truy cập tệp.
-4. **Có thể tạo hình thu nhỏ ở các định dạng khác ngoài JPEG không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng hình ảnh; tham khảo tài liệu để biết thêm chi tiết.
-5. **Tôi có thể tự động tạo hình thu nhỏ cho tất cả các slide không?**
-   - Hoàn toàn, lặp lại `pres.slides` để xử lý từng slide.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
+
+**Tôi phải xử lý lỗi trong quá trình tạo hình thu nhỏ như thế nào?**  
+Đảm bảo đường dẫn và kích thước của bạn được thiết lập chính xác và kiểm tra các sự cố phổ biến như quyền truy cập tệp.
+
+**Có thể tạo hình thu nhỏ ở các định dạng khác ngoài JPEG không?**  
+Aspose.Slides hỗ trợ nhiều định dạng hình ảnh; tham khảo tài liệu để biết thêm chi tiết.
+
+**Tôi có thể tự động tạo hình thu nhỏ cho tất cả các slide không?**  
+Hoàn toàn, lặp lại `pres.slides` để xử lý từng slide.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

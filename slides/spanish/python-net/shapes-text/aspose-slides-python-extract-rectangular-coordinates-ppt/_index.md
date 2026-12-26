@@ -154,20 +154,20 @@ Ya domina la extracción de coordenadas rectangulares de párrafos de formas de 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Puedo extraer coordenadas de varios párrafos?**
-   - Sí, pasar por el bucle `text_frame.paragraphs` para acceder a las coordenadas de cada uno.
+**¿Puedo extraer coordenadas de varios párrafos?**  
+Sí, pasar por el bucle `text_frame.paragraphs` para acceder a las coordenadas de cada uno.
 
-2. **¿Qué pasa si la forma no contiene texto?**
-   - Manejar tales casos con gestión de excepciones o controles condicionales.
+**¿Qué pasa si la forma no contiene texto?**  
+Manejar tales casos con gestión de excepciones o controles condicionales.
 
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Considere dividir el procesamiento de la presentación en tareas más pequeñas o paralelizar operaciones cuando sea posible.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere dividir el procesamiento de la presentación en tareas más pequeñas o paralelizar operaciones cuando sea posible.
 
-4. **¿Es posible manipular las coordenadas una vez extraídas?**
-   - Sí, puedes usar estas coordenadas para realizar más manipulaciones y ajustes de diseño mediante programación.
+**¿Es posible manipular las coordenadas una vez extraídas?**  
+Sí, puedes usar estas coordenadas para realizar más manipulaciones y ajustes de diseño mediante programación.
 
-5. **¿Cuáles son algunos errores comunes al utilizar Aspose.Slides?**
-   - Los problemas comunes incluyen errores de ruta de archivo, marcos de texto faltantes o configuraciones de licencia incorrectas.
+**¿Cuáles son algunos errores comunes al utilizar Aspose.Slides?**  
+Los problemas comunes incluyen errores de ruta de archivo, marcos de texto faltantes o configuraciones de licencia incorrectas.
 
 ## Recursos
 - **Documentación**:Explore referencias API detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

@@ -146,20 +146,20 @@ Att skapa ett soldiagram med Aspose.Slides .NET är enkelt när du väl förstå
 
 ## FAQ-sektion
 
-1. **Vad är ett solutbrottsdiagram?**
-   - Ett sunburstdiagram representerar visuellt hierarkiska data som koncentriska ringar, perfekt för att visa relationer mellan kategorier.
+**Vad är ett solutbrottsdiagram?**  
+Ett sunburstdiagram representerar visuellt hierarkiska data som koncentriska ringar, perfekt för att visa relationer mellan kategorier.
 
-2. **Kan jag anpassa färgerna på solutbrottsdiagrammet?**
-   - Ja, Aspose.Slides tillåter omfattande anpassningsmöjligheter, inklusive färgscheman för olika nivåer.
+**Kan jag anpassa färgerna på solutbrottsdiagrammet?**  
+Ja, Aspose.Slides tillåter omfattande anpassningsmöjligheter, inklusive färgscheman för olika nivåer.
 
-3. **Är det möjligt att integrera ett sunburst-diagram med live-dataflöden?**
-   - Även om direkt integration inte är tillgänglig direkt, kan du uppdatera informationen manuellt eller via skript.
+**Är det möjligt att integrera ett sunburst-diagram med live-dataflöden?**  
+Även om direkt integration inte är tillgänglig direkt, kan du uppdatera informationen manuellt eller via skript.
 
-4. **Hur hanterar jag stora datamängder i ett sunburst-diagram?**
-   - Förenkla genom att aggregera kategorier och fokusera på viktiga hierarkier för att bibehålla läsbarheten.
+**Hur hanterar jag stora datamängder i ett sunburst-diagram?**  
+Förenkla genom att aggregera kategorier och fokusera på viktiga hierarkier för att bibehålla läsbarheten.
 
-5. **Vilka alternativ finns det till Aspose.Slides för att skapa diagram i .NET?**
-   - Andra bibliotek inkluderar Microsoft Office Interop, Open XML SDK och tredjepartsverktyg som DevExpress eller Telerik.
+**Vilka alternativ finns det till Aspose.Slides för att skapa diagram i .NET?**  
+Andra bibliotek inkluderar Microsoft Office Interop, Open XML SDK och tredjepartsverktyg som DevExpress eller Telerik.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

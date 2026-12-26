@@ -131,16 +131,21 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\result.pptx", SaveFormat.Pptx);
 要进一步探索 Aspose.Slides 的功能，请考虑深入研究动画效果或图表操作等更高级的功能。立即开始在您的项目中运用这些技术吧！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for .NET？**
-   - 使用 NuGet 包管理器或 CLI 将其添加到您的项目中。
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。开发期间，请获取临时许可证以获取完整功能。
-3. **设置表格中文本的格式时，有哪些常见问题？**
-   - 确保表存在并且索引正确；检查参数值是否存在语法错误。
-4. **是否支持多语言演示？**
-   - 当然。Aspose.Slides 支持多种语言，包括垂直文本格式。
-5. **如何保存对演示文稿文件的更改？**
-   - 使用 `SaveFormat.Pptx` 与 `Save()` 方法 `Presentation` 目的。
+
+**如何安装 Aspose.Slides for .NET？**  
+使用 NuGet 包管理器或 CLI 将其添加到您的项目中。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。开发期间，请获取临时许可证以获取完整功能。
+
+**设置表格中文本的格式时，有哪些常见问题？**  
+确保表存在并且索引正确；检查参数值是否存在语法错误。
+
+**是否支持多语言演示？**  
+当然。Aspose.Slides 支持多种语言，包括垂直文本格式。
+
+**如何保存对演示文稿文件的更改？**  
+使用 `SaveFormat.Pptx` 与 `Save()` 方法 `Presentation` 目的。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/slides/net/)

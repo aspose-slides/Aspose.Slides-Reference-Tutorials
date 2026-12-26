@@ -146,20 +146,20 @@ Untuk menjelajahi fitur-fitur Aspose.Slides lebih lanjut, pertimbangkan untuk me
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuan perpustakaan.
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuan perpustakaan.
 
-2. **Bagaimana cara menangani tata letak SmartArt yang berbeda?**
-   - Gunakan pemeriksaan bersyarat pada `smartArt.Layout` untuk memproses berbagai jenis tata letak yang sesuai.
+**Bagaimana cara menangani tata letak SmartArt yang berbeda?**  
+Gunakan pemeriksaan bersyarat pada `smartArt.Layout` untuk memproses berbagai jenis tata letak yang sesuai.
 
-3. **Apa yang harus saya lakukan jika presentasi saya gagal dimuat?**
-   - Verifikasi bahwa jalur berkas Anda benar dan periksa apakah ada masalah izin akses.
+**Apa yang harus saya lakukan jika presentasi saya gagal dimuat?**  
+Verifikasi bahwa jalur berkas Anda benar dan periksa apakah ada masalah izin akses.
 
-4. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Mendukung berbagai format PowerPoint, tetapi selalu verifikasi kompatibilitas dengan versi terbaru.
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Mendukung berbagai format PowerPoint, tetapi selalu verifikasi kompatibilitas dengan versi terbaru.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat memproses file besar?**
-   - Fokus pada slide dan bentuk yang diperlukan, kelola sumber daya dengan cermat, dan pertimbangkan operasi asinkron.
+**Bagaimana cara mengoptimalkan kinerja saat memproses file besar?**  
+Fokus pada slide dan bentuk yang diperlukan, kelola sumber daya dengan cermat, dan pertimbangkan operasi asinkron.
 
 ## Sumber daya
 

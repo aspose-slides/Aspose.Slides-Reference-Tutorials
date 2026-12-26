@@ -162,16 +162,21 @@ Dalam tutorial ini, kami mengeksplorasi cara menerapkan efek bevel pada bentuk d
 - Jelajahi fitur tambahan di Aspose.Slides untuk opsi penyesuaian yang lebih banyak lagi.
 
 ## Bagian FAQ
-1. **Bisakah saya menerapkan efek bevel pada bentuk apa pun?**
-   Ya, Anda dapat menerapkan efek bevel ke sebagian besar bentuk yang didukung oleh Aspose.Slides.
-2. **Apa persyaratan sistem untuk menggunakan Aspose.Slides?**
-   Anda memerlukan .NET Framework atau Core dan IDE yang kompatibel seperti Visual Studio.
-3. **Bagaimana cara mengelola lisensi untuk Aspose.Slides?**
-   Kelola lisensi Anda melalui [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) atau membeli versi lengkap dari situs mereka.
-4. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   Ya, kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-5. **Bisakah Aspose.Slides diintegrasikan dengan sistem lain?**
-   Ya, dapat digunakan bersama berbagai aplikasi dan layanan .NET untuk meningkatkan fungsionalitas.
+
+**Bisakah saya menerapkan efek bevel pada bentuk apa pun?**  
+Ya, Anda dapat menerapkan efek bevel ke sebagian besar bentuk yang didukung oleh Aspose.Slides.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides?**  
+Anda memerlukan .NET Framework atau Core dan IDE yang kompatibel seperti Visual Studio.
+
+**Bagaimana cara mengelola lisensi untuk Aspose.Slides?**  
+Kelola lisensi Anda melalui [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) atau membeli versi lengkap dari situs mereka.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+
+**Bisakah Aspose.Slides diintegrasikan dengan sistem lain?**  
+Ya, dapat digunakan bersama berbagai aplikasi dan layanan .NET untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/net/).

@@ -151,16 +151,21 @@ Nauczyłeś się, jak konwertować pliki PowerPoint do XML, ładować istniejąc
 Gotowy, aby spróbować? Zacznij wdrażać i zobacz, jak Aspose.Slides może usprawnić Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for Python?**
-   - Służy do programowego zarządzania plikami programu PowerPoint, w tym do konwersji formatów i edytowania slajdów.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, możesz wypróbować bezpłatną wersję próbną, aby poznać jej funkcje.
-3. **Jak konwertować prezentacje do innych formatów plików?**
-   - Użyj `save` metoda z różnymi parametrami w `SaveFormat` klasa.
-4. **Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides?**
-   - Do typowych problemów zaliczają się nieprawidłowe specyfikacje ścieżki i nieobsługiwane wyjątki podczas operacji na plikach.
-5. **Czy mogę dodać niestandardową treść do nowego slajdu?**
-   - Tak, możesz dostosowywać slajdy, dodając kształty, tekst i inne elementy programowo.
+
+**Do czego służy Aspose.Slides for Python?**  
+Służy do programowego zarządzania plikami programu PowerPoint, w tym do konwersji formatów i edytowania slajdów.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, możesz wypróbować bezpłatną wersję próbną, aby poznać jej funkcje.
+
+**Jak konwertować prezentacje do innych formatów plików?**  
+Użyj `save` metoda z różnymi parametrami w `SaveFormat` klasa.
+
+**Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides?**  
+Do typowych problemów zaliczają się nieprawidłowe specyfikacje ścieżki i nieobsługiwane wyjątki podczas operacji na plikach.
+
+**Czy mogę dodać niestandardową treść do nowego slajdu?**  
+Tak, możesz dostosowywać slajdy, dodając kształty, tekst i inne elementy programowo.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

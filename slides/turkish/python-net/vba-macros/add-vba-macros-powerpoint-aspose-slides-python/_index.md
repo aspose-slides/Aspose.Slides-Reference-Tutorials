@@ -177,16 +177,20 @@ Daha ileri gitmeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygul
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python kullanarak programlı bir şekilde PowerPoint sunumlarının düzenlenmesine ve oluşturulmasına olanak sağlayan bir kütüphanedir.
-2. **Lisans olmadan VBA makroları ekleyebilir miyim?**
-   - Evet, ancak ücretsiz deneme sürümünün özelliklerinde kısıtlamalar var.
-3. **Makrom çalışmıyorsa sorunu nasıl giderebilirim?**
-   - VBA kodunuzda sözdizimi hatalarını kontrol edin ve tüm kütüphane yollarının doğru olduğundan emin olun.
-4. **Aspose.Slides'ı başka hangi programlama dilleri kullanabilir?**
-   - Aspose.Slides .NET, Java ve C++ için de mevcuttur.
-5. **Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Python için Aspose.Slides nedir?**  
+Python kullanarak programlı bir şekilde PowerPoint sunumlarının düzenlenmesine ve oluşturulmasına olanak sağlayan bir kütüphanedir.
+
+**Lisans olmadan VBA makroları ekleyebilir miyim?**  
+Evet, ancak ücretsiz deneme sürümünün özelliklerinde kısıtlamalar var.
+
+**Makrom çalışmıyorsa sorunu nasıl giderebilirim?**  
+VBA kodunuzda sözdizimi hatalarını kontrol edin ve tüm kütüphane yollarının doğru olduğundan emin olun.
+
+**Aspose.Slides'ı başka hangi programlama dilleri kullanabilir?**  
+Aspose.Slides .NET, Java ve C++ için de mevcuttur.
+
+**Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

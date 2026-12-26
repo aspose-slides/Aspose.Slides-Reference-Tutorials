@@ -155,20 +155,20 @@ Gotowy do startu? Wdróż te rozwiązania w swoich projektach i zobacz, jaką r�
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać wiele tabel na jednym slajdzie?**
-   - Powtórz czynności dla wszystkich pokazanych kształtów, obsługując każdą tabelę w razie potrzeby.
+**Jak obsługiwać wiele tabel na jednym slajdzie?**  
+Powtórz czynności dla wszystkich pokazanych kształtów, obsługując każdą tabelę w razie potrzeby.
 
-2. **Czy Aspose.Slides może aktualizować wykresy w prezentacjach?**
-   - Tak, Aspose.Slides obsługuje programową aktualizację danych wykresów.
+**Czy Aspose.Slides może aktualizować wykresy w prezentacjach?**  
+Tak, Aspose.Slides obsługuje programową aktualizację danych wykresów.
 
-3. **Czy można połączyć dwa pliki PowerPoint za pomocą Aspose.Slides?**
-   - Oczywiście! Możesz dołączać slajdy z jednej prezentacji do drugiej.
+**Czy można połączyć dwa pliki PowerPoint za pomocą Aspose.Slides?**  
+Oczywiście! Możesz dołączać slajdy z jednej prezentacji do drugiej.
 
-4. **Co zrobić, jeśli podczas korzystania z Aspose.Slides wystąpi wyciek zasobów?**
-   - Upewnij się, że zamknąłeś wszystkie `Presentation` obiekty po użyciu poprzez wywołanie `dispose()` metoda.
+**Co zrobić, jeśli podczas korzystania z Aspose.Slides wystąpi wyciek zasobów?**  
+Upewnij się, że zamknąłeś wszystkie `Presentation` obiekty po użyciu poprzez wywołanie `dispose()` metoda.
 
-5. **Gdzie mogę znaleźć więcej przykładów pracy z tabelami programu PowerPoint w języku Java?**
-   - Sprawdź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
+**Gdzie mogę znaleźć więcej przykładów pracy z tabelami programu PowerPoint w języku Java?**  
+Sprawdź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
 
 ## Zasoby
 

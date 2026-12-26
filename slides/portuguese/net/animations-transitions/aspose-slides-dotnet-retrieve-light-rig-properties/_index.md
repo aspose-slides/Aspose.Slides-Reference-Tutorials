@@ -111,16 +111,21 @@ Neste tutorial, você aprendeu a utilizar o Aspose.Slides para .NET para recuper
 Pronto para aprimorar suas apresentações? Experimente implementar esses recursos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides para .NET?**
-   É uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint programaticamente em ambientes .NET.
-2. **Como lidar com exceções ao recuperar propriedades de equipamentos leves?**
-   Verifique sempre se a forma tem uma `ThreeDFormat` antes de chamar métodos para evitar exceções de referência nula.
-3. **Posso aplicar essas técnicas a todas as formas de uma apresentação?**
-   Sim, itere em cada slide e coleção de formas para aplicar ou recuperar configurações universalmente em toda a sua apresentação.
-4. **Quais são algumas alternativas para manipular apresentações do PowerPoint no .NET?**
-   Microsoft Office Interop pode ser usado, mas requer a instalação do PowerPoint na máquina. O Aspose.Slides é uma opção mais flexível, do lado do servidor.
-5. **Como otimizar o desempenho ao trabalhar com apresentações grandes?**
-   Use as melhores práticas de gerenciamento de recursos, como descartar objetos prontamente e minimizar o uso de memória por meio de técnicas de codificação eficientes.
+
+**Para que é usado o Aspose.Slides para .NET?**  
+É uma biblioteca poderosa para criar, modificar e converter apresentações do PowerPoint programaticamente em ambientes .NET.
+
+**Como lidar com exceções ao recuperar propriedades de equipamentos leves?**  
+Verifique sempre se a forma tem uma `ThreeDFormat` antes de chamar métodos para evitar exceções de referência nula.
+
+**Posso aplicar essas técnicas a todas as formas de uma apresentação?**  
+Sim, itere em cada slide e coleção de formas para aplicar ou recuperar configurações universalmente em toda a sua apresentação.
+
+**Quais são algumas alternativas para manipular apresentações do PowerPoint no .NET?**  
+Microsoft Office Interop pode ser usado, mas requer a instalação do PowerPoint na máquina. O Aspose.Slides é uma opção mais flexível, do lado do servidor.
+
+**Como otimizar o desempenho ao trabalhar com apresentações grandes?**  
+Use as melhores práticas de gerenciamento de recursos, como descartar objetos prontamente e minimizar o uso de memória por meio de técnicas de codificação eficientes.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

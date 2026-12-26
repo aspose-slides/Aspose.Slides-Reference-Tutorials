@@ -131,20 +131,20 @@ Tutorial ini memungkinkan Anda mengelola properti bevel dalam bentuk 3D di Power
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi berkas PowerPoint secara terprogram dengan Python.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi berkas PowerPoint secara terprogram dengan Python.
 
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Instal melalui pip: `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Instal melalui pip: `pip install aspose.slides`.
 
-3. **Bisakah saya menggunakan fitur ini tanpa membeli Aspose.Slides?**
-   - Ya, mulailah dengan uji coba gratis untuk menguji fungsionalitasnya.
+**Bisakah saya menggunakan fitur ini tanpa membeli Aspose.Slides?**  
+Ya, mulailah dengan uji coba gratis untuk menguji fungsionalitasnya.
 
-4. **Apa itu properti bevel di PowerPoint?**
-   - Mereka menambahkan kedalaman dan tekstur dengan memodifikasi tepi bentuk.
+**Apa itu properti bevel di PowerPoint?**  
+Mereka menambahkan kedalaman dan tekstur dengan memodifikasi tepi bentuk.
 
-5. **Bagaimana cara menangani beberapa slide atau bentuk?**
-   - Gunakan loop untuk mengulang slide dan bentuk dalam berkas presentasi Anda.
+**Bagaimana cara menangani beberapa slide atau bentuk?**  
+Gunakan loop untuk mengulang slide dan bentuk dalam berkas presentasi Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

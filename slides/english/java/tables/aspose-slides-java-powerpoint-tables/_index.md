@@ -186,14 +186,17 @@ Experiment with different table styles and layouts, integrate charts into your t
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - A library to create, modify, and convert presentations programmatically in Java.
-2. **How do I install Aspose.Slides using Maven?**
-   - Add the given dependency snippet to your `pom.xml`.
-3. **Can I change border colors other than red?**
-   - Yes, use `setColor()` with any desired color value.
-4. **What are some common uses for merging cells in a table?**
-   - Merging cells is useful for creating headers or combining information across multiple columns/rows.
+**What is Aspose.Slides for Java?**  
+A library to create, modify, and convert presentations programmatically in Java.
+
+**How do I install Aspose.Slides using Maven?**  
+Add the given dependency snippet to your `pom.xml`.
+
+**Can I change border colors other than red?**  
+Yes, use `setColor()` with any desired color value.
+
+**What are some common uses for merging cells in a table?**  
+Merging cells is useful for creating headers or combining information across multiple columns/rows.
 
 ## Keyword Recommendations
 - "Aspose.Slides for Java"

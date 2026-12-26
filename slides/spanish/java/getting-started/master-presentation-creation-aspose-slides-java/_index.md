@@ -156,16 +156,20 @@ Para explorar más a fondo sus capacidades, considere profundizar en funciones m
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Slides en otras plataformas?**
-   - Sí, Aspose.Slides está disponible para .NET y otros lenguajes también.
-2. **¿En qué formatos puedo guardar presentaciones con Aspose.Slides Java?**
-   - Puede guardarlo en varios formatos, incluidos PPTX, PDF, PNG, etc.
-3. **¿Existe un límite en la cantidad de diapositivas que puedo crear mediante programación?**
-   - No, puedes crear tantas diapositivas como lo permitan los recursos de tu sistema.
-4. **¿Cómo manejo la licencia para Aspose.Slides Java?**
-   - Comience con una licencia de prueba o compre una licencia completa a través de su sitio web.
-5. **¿Puede Aspose.Slides integrarse con servicios en la nube?**
-   - Sí, se puede integrar en varios entornos de nube y flujos de trabajo.
+**¿Puedo usar Aspose.Slides en otras plataformas?**  
+Sí, Aspose.Slides está disponible para .NET y otros lenguajes también.
+
+**¿En qué formatos puedo guardar presentaciones con Aspose.Slides Java?**  
+Puede guardarlo en varios formatos, incluidos PPTX, PDF, PNG, etc.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo crear mediante programación?**  
+No, puedes crear tantas diapositivas como lo permitan los recursos de tu sistema.
+
+**¿Cómo manejo la licencia para Aspose.Slides Java?**  
+Comience con una licencia de prueba o compre una licencia completa a través de su sitio web.
+
+**¿Puede Aspose.Slides integrarse con servicios en la nube?**  
+Sí, se puede integrar en varios entornos de nube y flujos de trabajo.
 
 ## Recursos
 - [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

@@ -139,20 +139,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+**Mi az Aspose.Slides .NET-hez?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
 
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Kövesse a fenti telepítési utasításokat a .NET CLI, a Package Manager Console vagy a NuGet felhasználói felület használatával.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Kövesse a fenti telepítési utasításokat a .NET CLI, a Package Manager Console vagy a NuGet felhasználói felület használatával.
 
-3. **Használhatom ezt a kódot a .NET bármely verziójával?**
-   - Igen, de ügyeljen a projekt célkeretrendszerével való kompatibilitásra.
+**Használhatom ezt a kódot a .NET bármely verziójával?**  
+Igen, de ügyeljen a projekt célkeretrendszerével való kompatibilitásra.
 
-4. **Mi van, ha a táblázatom nem az első alakzatban van a dián?**
-   - Igazítsa az indexet `pres.Slides[0].Shapes` hogy a megfelelő alakzatra mutasson.
+**Mi van, ha a táblázatom nem az első alakzatban van a dián?**  
+Igazítsa az indexet `pres.Slides[0].Shapes` hogy a megfelelő alakzatra mutasson.
 
-5. **Hogyan kezelhetem a több dián elosztott táblázatokat?**
-   - Végigmész az egyes diákon, és ugyanazt a logikát alkalmazod az egyesített cellák azonosítására.
+**Hogyan kezelhetem a több dián elosztott táblázatokat?**  
+Végigmész az egyes diákon, és ugyanazt a logikát alkalmazod az egyesített cellák azonosítására.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

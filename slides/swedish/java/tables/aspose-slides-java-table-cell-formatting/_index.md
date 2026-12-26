@@ -206,5 +206,5 @@ Redo att omsätta dessa tekniker i praktiken? Börja med att tillämpa dem på d
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag teckenstorleken för all text i en tabellcell?**
-   - Använda `PortionFormat.setFontHeight()` för att ställa in önskad teckenhöjd för alla celler.
+**Hur ändrar jag teckenstorleken för all text i en tabellcell?**  
+Använda `PortionFormat.setFontHeight()` för att ställa in önskad teckenhöjd för alla celler.

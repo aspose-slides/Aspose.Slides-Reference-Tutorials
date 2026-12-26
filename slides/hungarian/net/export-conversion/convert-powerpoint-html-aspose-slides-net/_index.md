@@ -129,16 +129,21 @@ Ezt az útmutatót követve mostantól PowerPoint prezentációkat konvertálhat
 - Integrálja a konvertált prezentációkat a meglévő rendszerekbe.
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy az elérési utak helyesek és elérhetők az alkalmazás futási környezetéből.
-2. **Mi van, ha a HTML-kimenetem nem tartalmaz jegyzeteket?**
-   - Ellenőrzés `htmlOpt.HtmlFormatter` úgy van beállítva, hogy jegyzetekkel ellátott dokumentumstruktúrát tartalmazzon.
-3. **Konvertálhatok prezentációkat tömegesen?**
-   - Igen, a hatékonyság érdekében használjon ciklust vagy kötegelt feldolgozást.
-4. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzió érhető el; hosszú távú használathoz licencvásárlás vagy ideiglenes licenc beszerzése szükséges.
-5. **Milyen gyakori teljesítményproblémák vannak a nagyméretű prezentációknál?**
-   - A memóriakezelés és a feldolgozási idő kihívást jelenthet; optimalizálja az erőforrásokat, és fontolja meg az aszinkron metódusokat.
+
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos hibákat?**  
+Győződjön meg arról, hogy az elérési utak helyesek és elérhetők az alkalmazás futási környezetéből.
+
+**Mi van, ha a HTML-kimenetem nem tartalmaz jegyzeteket?**  
+Ellenőrzés `htmlOpt.HtmlFormatter` úgy van beállítva, hogy jegyzetekkel ellátott dokumentumstruktúrát tartalmazzon.
+
+**Konvertálhatok prezentációkat tömegesen?**  
+Igen, a hatékonyság érdekében használjon ciklust vagy kötegelt feldolgozást.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzió érhető el; hosszú távú használathoz licencvásárlás vagy ideiglenes licenc beszerzése szükséges.
+
+**Milyen gyakori teljesítményproblémák vannak a nagyméretű prezentációknál?**  
+A memóriakezelés és a feldolgozási idő kihívást jelenthet; optimalizálja az erőforrásokat, és fontolja meg az aszinkron metódusokat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

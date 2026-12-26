@@ -177,20 +177,20 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.
 
-2. **라이선스 없이 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 제한 사항이 있습니다. 확장 기능을 사용하려면 임시 라이선스나 정식 라이선스를 구매하는 것을 고려해 보세요.
+**라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 제한 사항이 있습니다. 확장 기능을 사용하려면 임시 라이선스나 정식 라이선스를 구매하는 것을 고려해 보세요.
 
-3. **어떤 유형의 플레이스홀더를 추가할 수 있나요?**
-   - 콘텐츠, 텍스트(세로), 차트 및 표 자리 표시자를 사용할 수 있습니다.
+**어떤 유형의 플레이스홀더를 추가할 수 있나요?**  
+콘텐츠, 텍스트(세로), 차트 및 표 자리 표시자를 사용할 수 있습니다.
 
-4. **프레젠테이션을 다른 형식으로 저장하려면 어떻게 해야 하나요?**
-   - 사용 `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` 형식을 지정합니다.
+**프레젠테이션을 다른 형식으로 저장하려면 어떻게 해야 하나요?**  
+사용 `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` 형식을 지정합니다.
 
-5. **Python용 Aspose.Slides에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose의 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
+**Python용 Aspose.Slides에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose의 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

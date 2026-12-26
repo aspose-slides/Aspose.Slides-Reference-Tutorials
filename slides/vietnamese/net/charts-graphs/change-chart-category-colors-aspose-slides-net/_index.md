@@ -138,20 +138,20 @@ Bây giờ, bạn đã có thể thoải mái thay đổi màu danh mục biểu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Thư viện .NET để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình.
+**Aspose.Slides là gì?**  
+Thư viện .NET để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình.
 
-2. **Tôi có thể thay đổi màu của nhiều điểm dữ liệu cùng một lúc không?**
-   - Có, lặp qua các điểm dữ liệu để áp dụng thay đổi màu sắc trong một vòng lặp.
+**Tôi có thể thay đổi màu của nhiều điểm dữ liệu cùng một lúc không?**  
+Có, lặp qua các điểm dữ liệu để áp dụng thay đổi màu sắc trong một vòng lặp.
 
-3. **Có mất phí gì khi sử dụng Aspose.Slides không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, các tính năng nâng cao yêu cầu phải mua giấy phép.
+**Có mất phí gì khi sử dụng Aspose.Slides không?**  
+Có bản dùng thử miễn phí; tuy nhiên, các tính năng nâng cao yêu cầu phải mua giấy phép.
 
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi sửa đổi biểu đồ như thế nào?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để quản lý lỗi một cách hiệu quả.
+**Tôi phải xử lý những trường hợp ngoại lệ khi sửa đổi biểu đồ như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý lỗi một cách hiệu quả.
 
-5. **Tính năng này có thể sử dụng cho bài thuyết trình trực tuyến không?**
-   - Có, miễn là tệp trình bày có thể truy cập được trong môi trường ứng dụng của bạn.
+**Tính năng này có thể sử dụng cho bài thuyết trình trực tuyến không?**  
+Có, miễn là tệp trình bày có thể truy cập được trong môi trường ứng dụng của bạn.
 
 ## Tài nguyên
 

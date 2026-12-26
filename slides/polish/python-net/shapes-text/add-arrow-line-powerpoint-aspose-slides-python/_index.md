@@ -147,16 +147,21 @@ Eksperymentuj z różnymi stylami i konfiguracjami, aby zobaczyć, co najlepiej 
 Gotowy, aby spróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz efekt na własne oczy!
 
 ## Sekcja FAQ
-1. **Jak zmienić kolor linii?**
-   - Modyfikować `shape.line_format.fill_format.solid_fill_color.color` z dowolnym życzeniem `drawing.Color`.
-2. **Czy mogę dodać wiele linii w kształcie strzałek na jednym slajdzie?**
-   - Tak, powtórz ten proces dla każdego wiersza, który chcesz dodać.
-3. **Czy możliwe jest równoczesne stosowanie różnych rodzajów grotów strzałek?**
-   - Oczywiście! Możesz ustawić różne style i długości na obu końcach linii.
-4. **Co zrobić, jeśli plik mojej prezentacji jest duży?**
-   - Aby zwiększyć wydajność, warto podzielić złożone prezentacje na mniejsze pliki lub sekcje.
-5. **Jak rozwiązywać problemy z instalacją Aspose.Slides?**
-   - Upewnij się, że masz zainstalowaną najnowszą wersję, sprawdź zgodność z używaną wersją języka Python i zapoznaj się z oficjalną dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Jak zmienić kolor linii?**  
+Modyfikować `shape.line_format.fill_format.solid_fill_color.color` z dowolnym życzeniem `drawing.Color`.
+
+**Czy mogę dodać wiele linii w kształcie strzałek na jednym slajdzie?**  
+Tak, powtórz ten proces dla każdego wiersza, który chcesz dodać.
+
+**Czy możliwe jest równoczesne stosowanie różnych rodzajów grotów strzałek?**  
+Oczywiście! Możesz ustawić różne style i długości na obu końcach linii.
+
+**Co zrobić, jeśli plik mojej prezentacji jest duży?**  
+Aby zwiększyć wydajność, warto podzielić złożone prezentacje na mniejsze pliki lub sekcje.
+
+**Jak rozwiązywać problemy z instalacją Aspose.Slides?**  
+Upewnij się, że masz zainstalowaną najnowszą wersję, sprawdź zgodność z używaną wersją języka Python i zapoznaj się z oficjalną dokumentacją, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

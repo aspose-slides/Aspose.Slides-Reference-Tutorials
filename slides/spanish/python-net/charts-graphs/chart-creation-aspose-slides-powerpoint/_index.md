@@ -132,20 +132,20 @@ Experimente con los diferentes tipos de gráficos disponibles en Aspose.Slides o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite la manipulación de archivos de PowerPoint mediante Python.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite la manipulación de archivos de PowerPoint mediante Python.
 
-2. **¿Cómo instalo Aspose.Slides?**
-   - Usar `pip install aspose.slides` para agregarlo a su entorno.
+**¿Cómo instalo Aspose.Slides?**  
+Usar `pip install aspose.slides` para agregarlo a su entorno.
 
-3. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, con limitaciones en las opciones de prueba gratuita o licencia temporal.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, con limitaciones en las opciones de prueba gratuita o licencia temporal.
 
-4. **¿Qué tipos de gráficos puedo crear usando Aspose.Slides?**
-   - Varios tipos de gráficos, incluidos gráficos de columnas agrupadas, de barras, de líneas y circulares.
+**¿Qué tipos de gráficos puedo crear usando Aspose.Slides?**  
+Varios tipos de gráficos, incluidos gráficos de columnas agrupadas, de barras, de líneas y circulares.
 
-5. **¿Cómo guardo los cambios en mi presentación de PowerPoint?**
-   - Usar `pres.save()` Método con la ruta de archivo y formato deseados.
+**¿Cómo guardo los cambios en mi presentación de PowerPoint?**  
+Usar `pres.save()` Método con la ruta de archivo y formato deseados.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

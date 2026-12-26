@@ -149,16 +149,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kereshetsz alakzatokat a PowerPoint
 Az Aspose.Slides további funkcióinak megismeréséhez érdemes lehet elmélyülni a fejlettebb funkciókban, vagy integrálódni más rendszerekkel, például adatbázisokkal a dinamikus tartalomfrissítések érdekében. Próbáld ki ezt a megoldást a következő projektedben, hogy első kézből tapasztald meg az előnyeit!
 
 ## GYIK szekció
-1. **Használhatom ezt a funkciót a PowerPoint 2019-ben létrehozott prezentációkkal?**
-   - Igen, az Aspose.Slides a PowerPoint verziók széles skáláját támogatja.
-2. **Mi van, ha a bemutatóm több hasonló alakú diából áll?**
-   - Bővítsd a keresési funkciót, hogy végignézhesd az összes diát, és összegyűjthesd az egyező alakzatokat.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizáljon csak a szükséges diák feldolgozásával, és vegye figyelembe a kötegelt frissítéseket.
-4. **Lehetséges módosítani egy alakzat alternatív szövegét?**
-   - Igen, beállíthatja `shape.alternative_text = "NewText"` miután megtalálta a kívánt alakzatot.
-5. **Integrálható ez a funkció más Python könyvtárakkal?**
-   - Abszolút! Az Aspose.Slides jól működik olyan adatmanipulációs és fájlkezelő könyvtárakkal együtt, mint a Pandas vagy az OpenCV.
+
+**Használhatom ezt a funkciót a PowerPoint 2019-ben létrehozott prezentációkkal?**  
+Igen, az Aspose.Slides a PowerPoint verziók széles skáláját támogatja.
+
+**Mi van, ha a bemutatóm több hasonló alakú diából áll?**  
+Bővítsd a keresési funkciót, hogy végignézhesd az összes diát, és összegyűjthesd az egyező alakzatokat.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizáljon csak a szükséges diák feldolgozásával, és vegye figyelembe a kötegelt frissítéseket.
+
+**Lehetséges módosítani egy alakzat alternatív szövegét?**  
+Igen, beállíthatja `shape.alternative_text = "NewText"` miután megtalálta a kívánt alakzatot.
+
+**Integrálható ez a funkció más Python könyvtárakkal?**  
+Abszolút! Az Aspose.Slides jól működik olyan adatmanipulációs és fájlkezelő könyvtárakkal együtt, mint a Pandas vagy az OpenCV.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

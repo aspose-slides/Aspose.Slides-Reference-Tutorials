@@ -156,20 +156,20 @@ Sunum oyununuzu geliştirmeye hazır mısınız? Bu teknikleri bir sonraki proje
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Sınırsız erişim için geçici veya tam lisans edinmeyi düşünün.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Sınırsız erişim için geçici veya tam lisans edinmeyi düşünün.
 
-3. **Aspose.Slides'ta metin hizalama seçenekleri nelerdir?**
-   - Orta hizalamanın yanı sıra, metni sola, sağa veya iki yana hizalayarak ayarlayabilirsiniz. `TextAlignment`.
+**Aspose.Slides'ta metin hizalama seçenekleri nelerdir?**  
+Orta hizalamanın yanı sıra, metni sola, sağa veya iki yana hizalayarak ayarlayabilirsiniz. `TextAlignment`.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için slaytları artımlı olarak işleyin ve nesneleri derhal elden çıkarın.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için slaytları artımlı olarak işleyin ve nesneleri derhal elden çıkarın.
 
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı rehberler ve destek için.
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı rehberler ve destek için.
 
 ## Kaynaklar
 

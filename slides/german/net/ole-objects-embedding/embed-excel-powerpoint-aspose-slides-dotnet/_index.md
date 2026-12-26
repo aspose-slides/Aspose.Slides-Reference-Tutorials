@@ -195,13 +195,17 @@ In diesem Tutorial haben Sie gelernt, wie Sie OLE-Objektrahmen mit Aspose.Slides
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.Slides PDF-Dateien einbetten?**
-   - Ja, indem Sie ähnliche Schritte wie beim Einbetten von Excel- oder Word-Dokumenten ausführen.
-2. **Wie gehe ich mit großen Präsentationen mit vielen OLE-Objekten um?**
-   - Optimieren Sie Ihren Code für die Speicherverwaltung und ziehen Sie bei Bedarf eine Aufteilung der Präsentation in Betracht.
-3. **Welche Dateiformate werden für die Einbettung von OLE-Objekten unterstützt?**
-   - Aspose.Slides unterstützt eine Vielzahl von Dateiformaten, darunter Excel, Word, PDF und mehr.
-4. **Ist es möglich, eingebettete Dokumente direkt in PowerPoint zu bearbeiten?**
-   - Sie können zwar mit dem eingebetteten Dokument interagieren, für die Bearbeitung müssen Sie jedoch das ursprüngliche Dateiformat öffnen.
-5. **Kann ich Aspose.Slides für .NET ohne Lizenz verwenden?**
-   - Sie können es mit Einschränkungen ausprobieren. Durch den Erwerb einer Lizenz werden Wasserzeichen entfernt und die volle Funktionalität freigeschaltet.
+**Kann ich mit Aspose.Slides PDF-Dateien einbetten?**  
+Ja, indem Sie ähnliche Schritte wie beim Einbetten von Excel- oder Word-Dokumenten ausführen.
+
+**Wie gehe ich mit großen Präsentationen mit vielen OLE-Objekten um?**  
+Optimieren Sie Ihren Code für die Speicherverwaltung und ziehen Sie bei Bedarf eine Aufteilung der Präsentation in Betracht.
+
+**Welche Dateiformate werden für die Einbettung von OLE-Objekten unterstützt?**  
+Aspose.Slides unterstützt eine Vielzahl von Dateiformaten, darunter Excel, Word, PDF und mehr.
+
+**Ist es möglich, eingebettete Dokumente direkt in PowerPoint zu bearbeiten?**  
+Sie können zwar mit dem eingebetteten Dokument interagieren, für die Bearbeitung müssen Sie jedoch das ursprüngliche Dateiformat öffnen.
+
+**Kann ich Aspose.Slides für .NET ohne Lizenz verwenden?**  
+Sie können es mit Einschränkungen ausprobieren. Durch den Erwerb einer Lizenz werden Wasserzeichen entfernt und die volle Funktionalität freigeschaltet.

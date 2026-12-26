@@ -128,20 +128,21 @@ Dalam tutorial ini, kami mengeksplorasi cara mengkloning slide antar presentasi 
 Siap untuk melangkah ke tahap berikutnya? Bereksperimenlah dengan konfigurasi yang berbeda atau jelajahi fitur tambahan di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Bagian FAQ
-1. **Bisakah saya mengkloning beberapa slide sekaligus?**
-   Ya, Anda dapat mengulang slide dan menggunakan `add_clone()` untuk masing-masing.
 
-2. **Apa yang terjadi jika slide sudah ada dalam presentasi tujuan?**
-   Anda perlu menangani duplikat secara terprogram atau menyesuaikan logika kode secara manual.
+**Bisakah saya mengkloning beberapa slide sekaligus?**  
+Ya, Anda dapat mengulang slide dan menggunakan `add_clone()` untuk masing-masing.
 
-3. **Bagaimana cara mengakses elemen individual dari slide yang dikloning?**
-   Akses elemen menggunakan pengindeksan Python standar setelah kloning.
+**Apa yang terjadi jika slide sudah ada dalam presentasi tujuan?**  
+Anda perlu menangani duplikat secara terprogram atau menyesuaikan logika kode secara manual.
 
-4. **Apakah ada batasan jumlah slide yang dapat dikloning?**
-   Tidak ada batasan khusus, tetapi pertimbangkan kinerja saat menangani presentasi besar.
+**Bagaimana cara mengakses elemen individual dari slide yang dikloning?**  
+Akses elemen menggunakan pengindeksan Python standar setelah kloning.
 
-5. **Di mana saya dapat menemukan fitur yang lebih canggih?**
-   Jelajahi lebih jauh di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
+**Apakah ada batasan jumlah slide yang dapat dikloning?**  
+Tidak ada batasan khusus, tetapi pertimbangkan kinerja saat menangani presentasi besar.
+
+**Di mana saya dapat menemukan fitur yang lebih canggih?**  
+Jelajahi lebih jauh di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Slides untuk Python](https://reference.aspose.com/slides/python-net/)

@@ -97,16 +97,22 @@ Bây giờ, bạn đã có thể thoải mái điều chỉnh các thuộc tính
 - Khám phá các tính năng bổ sung trong Aspose.Slides có thể cải thiện hơn nữa tệp PowerPoint của bạn.
 Sẵn sàng thử chưa? Hãy áp dụng các kỹ thuật này và xem sự thay đổi trong slide của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?** 
-   Một thư viện mạnh mẽ để thao tác các tệp PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides trên nhiều nền tảng không?** 
-   Có, nó hỗ trợ Python trên nhiều hệ điều hành khác nhau.
-3. **Tôi phải xử lý vấn đề cấp phép như thế nào?** 
-   Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá sản phẩm trước khi mua.
-4. **Những lỗi thường gặp khi thiết lập thuộc tính lưới là gì?** 
-   Các vấn đề thường gặp bao gồm cài đặt đường dẫn lưu tệp không đúng và cấp quyền không đủ.
-5. **Aspose.Slides có thể tích hợp với các công cụ khác không?** 
-   Có, nó có thể được tích hợp với nhiều thư viện xử lý dữ liệu trong Python.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để thao tác các tệp PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides trên nhiều nền tảng không?**  
+Có, nó hỗ trợ Python trên nhiều hệ điều hành khác nhau.
+
+**Tôi phải xử lý vấn đề cấp phép như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá sản phẩm trước khi mua.
+
+**Những lỗi thường gặp khi thiết lập thuộc tính lưới là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt đường dẫn lưu tệp không đúng và cấp quyền không đủ.
+
+**Aspose.Slides có thể tích hợp với các công cụ khác không?**  
+Có, nó có thể được tích hợp với nhiều thư viện xử lý dữ liệu trong Python.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -89,11 +89,22 @@ Siguiendo esta guía, aprendiste a configurar reglas de reserva de fuentes en pr
 - Explore más funciones de Aspose.Slides para mejorar sus capacidades de presentación.
 ¿Listo para probarlo? ¡Implementa estos pasos en tu próximo proyecto y nota la diferencia!
 ## Sección de preguntas frecuentes
-1. **¿Qué es una regla de reserva de fuentes?** Una regla que especifica fuentes alternativas para rangos Unicode no admitidos.
-2. **¿Cómo instalo Aspose.Slides para Python?** Usar `pip install aspose.slides` para instalarlo vía pip.
-3. **¿Puedo utilizar varias fuentes de respaldo en una regla?** Sí, puede especificar una lista de fuentes de respaldo separadas por comas.
-4. **¿Qué pasa si la fuente alternativa tampoco está disponible?** El sistema intentará utilizar otras fuentes instaladas o utilizará una fuente básica de forma predeterminada.
-5. **¿Cómo obtengo una licencia de Aspose para tener la funcionalidad completa?** Visita la página de compra de Aspose para adquirir una licencia permanente.
+
+**¿Qué es una regla de reserva de fuentes?**  
+Una regla que especifica fuentes alternativas para rangos Unicode no admitidos.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para instalarlo vía pip.
+
+**¿Puedo utilizar varias fuentes de respaldo en una regla?**  
+Sí, puede especificar una lista de fuentes de respaldo separadas por comas.
+
+**¿Qué pasa si la fuente alternativa tampoco está disponible?**  
+El sistema intentará utilizar otras fuentes instaladas o utilizará una fuente básica de forma predeterminada.
+
+**¿Cómo obtengo una licencia de Aspose para tener la funcionalidad completa?**  
+Visita la página de compra de Aspose para adquirir una licencia permanente.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)
 - [Descargar](https://releases.aspose.com/slides/python-net/)

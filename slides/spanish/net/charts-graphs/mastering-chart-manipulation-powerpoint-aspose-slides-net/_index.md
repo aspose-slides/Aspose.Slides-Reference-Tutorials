@@ -138,16 +138,21 @@ Ahora debería sentirse cómodo extrayendo imágenes de gráficos y agregando va
 Explora otras funciones, como transiciones de diapositivas o animaciones, para mejorar aún más tus presentaciones. Considera integrar estas funcionalidades en una aplicación más grande para la generación automatizada de informes.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo extraer imágenes de los gráficos en cualquier diapositiva?**
-   - Sí, siempre que el gráfico sea accesible en el código utilizando los índices apropiados.
-2. **¿Cómo elijo entre diferentes tipos de gráficos?**
-   - Seleccione según las necesidades de representación de datos: gráficos de barras para comparaciones, gráficos circulares para proporciones.
-3. **¿Existe un límite en la cantidad de gráficos que se pueden agregar?**
-   - En la práctica, está limitado por el tamaño del archivo de su presentación y consideraciones de rendimiento.
-4. **¿Cómo puedo solucionar problemas comunes con la extracción de gráficos?**
-   - Asegúrese de que el gráfico no esté bloqueado o protegido en la configuración de PowerPoint antes de intentar extraerlo.
-5. **¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**
-   - Maneja bien la mayoría de los escenarios, pero para archivos muy grandes, considere optimizar procesando las diapositivas individualmente.
+
+**¿Puedo extraer imágenes de los gráficos en cualquier diapositiva?**  
+Sí, siempre que el gráfico sea accesible en el código utilizando los índices apropiados.
+
+**¿Cómo elijo entre diferentes tipos de gráficos?**  
+Seleccione según las necesidades de representación de datos: gráficos de barras para comparaciones, gráficos circulares para proporciones.
+
+**¿Existe un límite en la cantidad de gráficos que se pueden agregar?**  
+En la práctica, está limitado por el tamaño del archivo de su presentación y consideraciones de rendimiento.
+
+**¿Cómo puedo solucionar problemas comunes con la extracción de gráficos?**  
+Asegúrese de que el gráfico no esté bloqueado o protegido en la configuración de PowerPoint antes de intentar extraerlo.
+
+**¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**  
+Maneja bien la mayoría de los escenarios, pero para archivos muy grandes, considere optimizar procesando las diapositivas individualmente.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose Slides .NET](https://reference.aspose.com/slides/net/)

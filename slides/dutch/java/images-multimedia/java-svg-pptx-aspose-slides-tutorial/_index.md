@@ -152,16 +152,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u SVG-afbeeldingen naadloos 
 **Volgende stappen:** Experimenteer met verschillende SVG-ontwerpen, verken diaovergangen of duik dieper in de API-documentatie van Aspose voor geavanceerde technieken.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote SVG-bestanden?**
-   - Optimaliseer de SVG-inhoud door onnodige metagegevens te verwijderen voordat u deze insluit.
-2. **Kan ik meerdere SVG-afbeeldingen aan één dia toevoegen?**
-   - Ja, maak aparte `ISvgImage` objecten en gebruik `addPictureFrame` voor elk van hen.
-3. **Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**
-   - Zorg ervoor dat u het juiste bestandspad en de juiste machtigingen hebt en controleer op uitzonderingen tijdens het opslaan.
-4. **Zijn er beperkingen voor SVG in PPTX-bestanden?**
-   - Hoewel Aspose.Slides veel SVG-functies ondersteunt, worden sommige complexe animaties mogelijk niet weergegeven zoals verwacht.
-5. **Hoe kan ik een licentie voor volledige functionaliteit verkrijgen?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan om de volledige mogelijkheden te testen.
+
+**Hoe ga ik om met grote SVG-bestanden?**  
+Optimaliseer de SVG-inhoud door onnodige metagegevens te verwijderen voordat u deze insluit.
+
+**Kan ik meerdere SVG-afbeeldingen aan één dia toevoegen?**  
+Ja, maak aparte `ISvgImage` objecten en gebruik `addPictureFrame` voor elk van hen.
+
+**Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**  
+Zorg ervoor dat u het juiste bestandspad en de juiste machtigingen hebt en controleer op uitzonderingen tijdens het opslaan.
+
+**Zijn er beperkingen voor SVG in PPTX-bestanden?**  
+Hoewel Aspose.Slides veel SVG-functies ondersteunt, worden sommige complexe animaties mogelijk niet weergegeven zoals verwacht.
+
+**Hoe kan ik een licentie voor volledige functionaliteit verkrijgen?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan om de volledige mogelijkheden te testen.
 
 ## Bronnen
 - Documentatie: [Aspose.Slides Java API-referentie](https://reference.aspose.com/slides/java/)

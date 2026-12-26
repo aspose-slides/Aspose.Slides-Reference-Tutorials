@@ -151,25 +151,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi ngôn ngữ văn bản mặc định cho một phần cụ thể?**
+**Làm thế nào để thay đổi ngôn ngữ văn bản mặc định cho một phần cụ thể?**  
+Bạn có thể ghi đè cài đặt ngôn ngữ mặc định cho từng phần bằng cách sử dụng `setLanguageId()` trên một `PortionFormat`.
 
-   Bạn có thể ghi đè cài đặt ngôn ngữ mặc định cho từng phần bằng cách sử dụng `setLanguageId()` trên một `PortionFormat`.
+**Tôi có thể cài đặt nhiều ngôn ngữ trong một bài thuyết trình không?**  
+Có, bạn có thể chỉ định ID ngôn ngữ khác nhau cho nhiều phần văn bản khác nhau tùy theo nhu cầu.
 
-2. **Tôi có thể cài đặt nhiều ngôn ngữ trong một bài thuyết trình không?**
+**Điều gì xảy ra nếu không thiết lập ngôn ngữ văn bản mặc định?**  
+Nếu không được chỉ định, thư viện có thể sử dụng ngôn ngữ hệ thống mặc định hoặc không chỉ định ngôn ngữ.
 
-   Có, bạn có thể chỉ định ID ngôn ngữ khác nhau cho nhiều phần văn bản khác nhau tùy theo nhu cầu.
+**Có giới hạn số lượng slide tôi có thể tạo bằng Aspose.Slides Java không?**  
+Hạn chế chính là bộ nhớ và sức mạnh xử lý của hệ thống; bản thân Aspose.Slides không áp đặt giới hạn nghiêm ngặt.
 
-3. **Điều gì xảy ra nếu không thiết lập ngôn ngữ văn bản mặc định?**
-
-   Nếu không được chỉ định, thư viện có thể sử dụng ngôn ngữ hệ thống mặc định hoặc không chỉ định ngôn ngữ.
-
-4. **Có giới hạn số lượng slide tôi có thể tạo bằng Aspose.Slides Java không?**
-
-   Hạn chế chính là bộ nhớ và sức mạnh xử lý của hệ thống; bản thân Aspose.Slides không áp đặt giới hạn nghiêm ngặt.
-
-5. **Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**
-
-   Sử dụng giấy phép tạm thời để thử nghiệm mở rộng mà không có giới hạn đánh giá hoặc khám phá bản dùng thử miễn phí để làm quen với các tính năng của API.
+**Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**  
+Sử dụng giấy phép tạm thời để thử nghiệm mở rộng mà không có giới hạn đánh giá hoặc khám phá bản dùng thử miễn phí để làm quen với các tính năng của API.
 
 ## Tài nguyên
 

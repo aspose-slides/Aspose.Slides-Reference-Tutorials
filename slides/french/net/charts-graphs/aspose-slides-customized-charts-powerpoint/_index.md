@@ -207,17 +207,17 @@ En suivant ce guide, vous avez appris à améliorer vos présentations PowerPoin
 
 ## Section FAQ
 
-1. **Quels sont les avantages de l’utilisation de marqueurs d’image dans les graphiques ?**
-   - Les marqueurs d’image rendent les graphiques plus attrayants en représentant visuellement les points de données avec des images pertinentes.
+**Quels sont les avantages de l’utilisation de marqueurs d’image dans les graphiques ?**  
+Les marqueurs d’image rendent les graphiques plus attrayants en représentant visuellement les points de données avec des images pertinentes.
 
-2. **Comment puis-je gérer efficacement de grands ensembles de données dans Aspose.Slides ?**
-   - Optimisez le traitement des données et utilisez les opérations par lots pour mieux gérer les ressources.
+**Comment puis-je gérer efficacement de grands ensembles de données dans Aspose.Slides ?**  
+Optimisez le traitement des données et utilisez les opérations par lots pour mieux gérer les ressources.
 
-3. **Est-il possible de mettre à jour des présentations PowerPoint existantes à l’aide d’Aspose.Slides ?**
-   - Oui, vous pouvez charger une présentation existante, la modifier et enregistrer vos modifications.
+**Est-il possible de mettre à jour des présentations PowerPoint existantes à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez charger une présentation existante, la modifier et enregistrer vos modifications.
 
-4. **Puis-je ajouter des animations personnalisées aux éléments du graphique avec Aspose.Slides ?**
-   - Bien que la prise en charge directe de l’animation soit limitée, les améliorations visuelles telles que les images peuvent indirectement améliorer l’engagement.
+**Puis-je ajouter des animations personnalisées aux éléments du graphique avec Aspose.Slides ?**  
+Bien que la prise en charge directe de l’animation soit limitée, les améliorations visuelles telles que les images peuvent indirectement améliorer l’engagement.
 
-5. **Quelles sont les options de licence pour utiliser Aspose.Slides dans un projet commercial ?**
-   - Vous pouvez commencer avec un essai gratuit ou une licence temporaire et acheter une licence complète pour une utilisation commerciale.
+**Quelles sont les options de licence pour utiliser Aspose.Slides dans un projet commercial ?**  
+Vous pouvez commencer avec un essai gratuit ou une licence temporaire et acheter une licence complète pour une utilisation commerciale.

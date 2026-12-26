@@ -140,16 +140,20 @@ Keşfetmeye devam etmek için farklı ayarlarla denemeler yapmayı veya bu özel
 
 ## SSS Bölümü
 
-1. **Bir PDF'e birden fazla izin nasıl ayarlarım?**
-   - Eğitimde gösterildiği gibi, bitsel VEYA operatörünü kullanarak izinleri birleştirin.
-2. **Şifreyi ayarladıktan sonra değiştirebilir miyim?**
-   - Evet, yeniden yapılandırabilirsiniz `PdfOptions` ve yeni bir şifre ile tekrar kaydedin.
-3. **Sunum nesnesini elden çıkarmazsam ne olur?**
-   - Bellek sızıntılarına yol açabilir; kaynak temizliği için her zaman try-finally bloğunu kullanın.
-4. **Aspose.Slides tüm Java sürümleriyle uyumlu mudur?**
-   - Java 8 veya daha yenisini kullanmanız önerilir, ancak resmi belgeleri kontrol ederek uyumluluğu kontrol edin.
-5. **Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Bir PDF'e birden fazla izin nasıl ayarlarım?**  
+Eğitimde gösterildiği gibi, bitsel VEYA operatörünü kullanarak izinleri birleştirin.
+
+**Şifreyi ayarladıktan sonra değiştirebilir miyim?**  
+Evet, yeniden yapılandırabilirsiniz `PdfOptions` ve yeni bir şifre ile tekrar kaydedin.
+
+**Sunum nesnesini elden çıkarmazsam ne olur?**  
+Bellek sızıntılarına yol açabilir; kaynak temizliği için her zaman try-finally bloğunu kullanın.
+
+**Aspose.Slides tüm Java sürümleriyle uyumlu mudur?**  
+Java 8 veya daha yenisini kullanmanız önerilir, ancak resmi belgeleri kontrol ederek uyumluluğu kontrol edin.
+
+**Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

@@ -118,16 +118,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_gif_out.gif", slides.export.
 다음 단계는 Aspose.Slides의 더 많은 기능을 살펴보거나 이 기능을 사용 중인 다른 시스템과 통합하는 것입니다. 직접 솔루션을 구현하여 프레젠테이션 처리 방식을 어떻게 변화시킬 수 있는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 처리하기 위한 라이브러리입니다.
-2. **GIF의 프레임 속도를 사용자 지정할 수 있나요?**
-   - 네, 설정해서 `gif_options.transition_fps`.
-3. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 설정을 최적화하고 시스템에 적절한 리소스가 있는지 확인하세요.
-4. **이 변환 기능의 사용 사례는 무엇이 있나요?**
-   - 마케팅 콘텐츠 제작, 교육 자료, 제품 시연.
-5. **Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 처리하기 위한 라이브러리입니다.
+
+**GIF의 프레임 속도를 사용자 지정할 수 있나요?**  
+네, 설정해서 `gif_options.transition_fps`.
+
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+설정을 최적화하고 시스템에 적절한 리소스가 있는지 확인하세요.
+
+**이 변환 기능의 사용 사례는 무엇이 있나요?**  
+마케팅 콘텐츠 제작, 교육 자료, 제품 시연.
+
+**Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - **선적 서류 비치:** [Python용 Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

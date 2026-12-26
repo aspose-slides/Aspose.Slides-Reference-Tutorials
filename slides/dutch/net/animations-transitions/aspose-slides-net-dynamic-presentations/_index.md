@@ -143,16 +143,21 @@ Je beheerst nu hoe je dia's toevoegt, secties beheert en zoomkaders implementeer
 Ontdek de verdere functionaliteiten van Aspose.Slides door erin te duiken [documentatie](https://reference.aspose.com/slides/net/)Experimenteer met verschillende lay-outs, mediatypen en overgangen om uw presentatieontwerpen te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik meerdere secties aan één dia toevoegen?**
-   Ja, u kunt meerdere dia's aan een sectie koppelen met behulp van `AddSection`.
-2. **Welke formaten ondersteunt Aspose.Slides naast PPTX?**
-   Het ondersteunt verschillende formaten, waaronder PPT, ODP en PDF.
-3. **Hoe verander ik de lay-out van een bestaande dia?**
-   U kunt dia-indelingen wijzigen met de verzameling LayoutSlide in uw presentatieobject.
-4. **Kan ik Aspose.Slides gebruiken voor batchverwerking van presentaties?**
-   Absoluut, het is ontworpen om massabewerkingen efficiënt uit te voeren.
-5. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   Overweeg een aanvraag in te dienen voor een tijdelijke vergunning of uw bestaande vergunning te verlengen via [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy).
+
+**Kan ik meerdere secties aan één dia toevoegen?**  
+Ja, u kunt meerdere dia's aan een sectie koppelen met behulp van `AddSection`.
+
+**Welke formaten ondersteunt Aspose.Slides naast PPTX?**  
+Het ondersteunt verschillende formaten, waaronder PPT, ODP en PDF.
+
+**Hoe verander ik de lay-out van een bestaande dia?**  
+U kunt dia-indelingen wijzigen met de verzameling LayoutSlide in uw presentatieobject.
+
+**Kan ik Aspose.Slides gebruiken voor batchverwerking van presentaties?**  
+Absoluut, het is ontworpen om massabewerkingen efficiënt uit te voeren.
+
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Overweeg een aanvraag in te dienen voor een tijdelijke vergunning of uw bestaande vergunning te verlengen via [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy).
 
 ## Bronnen
 - **Documentatie**: Ontdek meer op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

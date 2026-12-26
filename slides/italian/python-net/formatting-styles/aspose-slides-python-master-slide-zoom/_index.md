@@ -124,19 +124,19 @@ Pronti a mettere in pratica queste competenze? Mettetele alla prova nel vostro p
 
 ## Sezione FAQ
 
-1. **Qual è il livello di zoom predefinito per le diapositive in Aspose.Slides?**
+**Qual è il livello di zoom predefinito per le diapositive in Aspose.Slides?**  
 Il livello di zoom predefinito è 100%, il che significa che non viene applicato alcuno zoom, a meno che non venga specificato diversamente.
 
-2. **Posso impostare diversi livelli di zoom per le singole diapositive?**
+**Posso impostare diversi livelli di zoom per le singole diapositive?**  
 Sì, puoi scorrere ogni diapositiva e applicare impostazioni di zoom specifiche in base alle tue esigenze.
 
-3. **Come posso gestire in modo efficiente le presentazioni con un gran numero di diapositive?**
+**Come posso gestire in modo efficiente le presentazioni con un gran numero di diapositive?**  
 Utilizza gli efficienti meccanismi di caricamento di Aspose.Slides per gestire in modo efficace l'utilizzo della memoria.
 
-4. **È possibile automatizzare la generazione di livelli di zoom in base alle dimensioni del contenuto?**
+**È possibile automatizzare la generazione di livelli di zoom in base alle dimensioni del contenuto?**  
 Sebbene sia consigliata la configurazione manuale, è possibile creare script che regolano lo zoom in base alle dimensioni delle diapositive.
 
-5. **Quali sono le best practice per integrare Aspose.Slides con altre applicazioni?**
+**Quali sono le best practice per integrare Aspose.Slides con altre applicazioni?**  
 Utilizza API e soluzioni middleware per collegare in modo fluido le presentazioni su più piattaforme.
 
 ## Risorse

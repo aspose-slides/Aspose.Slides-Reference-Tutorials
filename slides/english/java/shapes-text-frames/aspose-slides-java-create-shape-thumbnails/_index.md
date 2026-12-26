@@ -142,20 +142,21 @@ You've now learned how to create shape thumbnails from PowerPoint presentations 
 Ready to implement this solution in your projects? Give it a try today!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Java using Gradle?**
-   - Add the dependency as shown in the setup section and sync your project with Gradle files.
 
-2. **Can I generate thumbnails for multiple shapes on a slide?**
-   - Yes, iterate over the `getShapes()` collection to create images for each shape.
+**How do I install Aspose.Slides for Java using Gradle?**  
+Add the dependency as shown in the setup section and sync your project with Gradle files.
 
-3. **What file formats can I save the thumbnail in?**
-   - Aspose.Slides supports saving images in various formats like PNG, JPEG, and BMP.
+**Can I generate thumbnails for multiple shapes on a slide?**  
+Yes, iterate over the `getShapes()` collection to create images for each shape.
 
-4. **How do I handle slides with no shapes?**
-   - Check if a slide has any shapes before attempting to generate thumbnails.
+**What file formats can I save the thumbnail in?**  
+Aspose.Slides supports saving images in various formats like PNG, JPEG, and BMP.
 
-5. **Is it possible to adjust the quality of the generated thumbnail?**
-   - Yes, you can specify dimensions and compression settings in the `save()` method parameters.
+**How do I handle slides with no shapes?**  
+Check if a slide has any shapes before attempting to generate thumbnails.
+
+**Is it possible to adjust the quality of the generated thumbnail?**  
+Yes, you can specify dimensions and compression settings in the `save()` method parameters.
 
 ## Resources
 - [Aspose.Slides Java Documentation](https://reference.aspose.com/slides/java/)

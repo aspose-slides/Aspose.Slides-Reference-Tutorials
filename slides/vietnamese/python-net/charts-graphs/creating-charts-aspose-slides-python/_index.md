@@ -158,16 +158,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và cấu hì
 **Các bước tiếp theo:** Hãy thử áp dụng những khái niệm này vào một dự án thực tế để củng cố hiểu biết của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để tải xuống và cài đặt dễ dàng.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời.
-3. **Có thể tùy chỉnh thêm nhãn dữ liệu biểu đồ không?**
-   - Chắc chắn rồi! Bạn có thể khám phá thêm nhiều tùy chọn định dạng được cung cấp bởi API của thư viện.
-4. **Một số vấn đề thường gặp khi tạo biểu đồ là gì?**
-   - Đảm bảo tất cả các điểm dữ liệu được định dạng đúng và liên kết với chuỗi thích hợp.
-5. **Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**
-   - Sử dụng API toàn diện của nó để tích hợp liền mạch vào các dự án Python hiện tại của bạn.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để tải xuống và cài đặt dễ dàng.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời.
+
+**Có thể tùy chỉnh thêm nhãn dữ liệu biểu đồ không?**  
+Chắc chắn rồi! Bạn có thể khám phá thêm nhiều tùy chọn định dạng được cung cấp bởi API của thư viện.
+
+**Một số vấn đề thường gặp khi tạo biểu đồ là gì?**  
+Đảm bảo tất cả các điểm dữ liệu được định dạng đúng và liên kết với chuỗi thích hợp.
+
+**Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**  
+Sử dụng API toàn diện của nó để tích hợp liền mạch vào các dự án Python hiện tại của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

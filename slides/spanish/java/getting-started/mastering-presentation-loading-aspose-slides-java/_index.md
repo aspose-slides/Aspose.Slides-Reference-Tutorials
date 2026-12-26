@@ -141,20 +141,20 @@ Ya dominas los conceptos básicos para cargar presentaciones de PowerPoint con A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice el procesamiento por lotes y asegúrese de desechar los recursos rápidamente.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y asegúrese de desechar los recursos rápidamente.
 
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero será en modo de prueba con limitaciones.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero será en modo de prueba con limitaciones.
 
-3. **¿Cuáles son algunos errores comunes al cargar archivos PPTX?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que el formato de presentación sea compatible con Aspose.Slides.
+**¿Cuáles son algunos errores comunes al cargar archivos PPTX?**  
+Asegúrese de que las rutas de los archivos sean correctas y que el formato de presentación sea compatible con Aspose.Slides.
 
-4. **¿Cómo actualizo a una versión más nueva de Aspose.Slides?**
-   - Cambie la configuración de dependencia en Maven o Gradle al número de versión deseado.
+**¿Cómo actualizo a una versión más nueva de Aspose.Slides?**  
+Cambie la configuración de dependencia en Maven o Gradle al número de versión deseado.
 
-5. **¿Qué pasa si mi aplicación falla debido a problemas de memoria?**
-   - Implementar prácticas adecuadas de gestión de recursos, como la eliminación de objetos y la optimización de la configuración del montón de Java.
+**¿Qué pasa si mi aplicación falla debido a problemas de memoria?**  
+Implementar prácticas adecuadas de gestión de recursos, como la eliminación de objetos y la optimización de la configuración del montón de Java.
 
 ## Recursos
 - **Documentación**: [Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

@@ -177,20 +177,20 @@ Neste guia, exploramos a criação de layouts de slides personalizados com Aspos
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
 
-2. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, com limitações. Considere obter uma licença temporária ou completa para recursos estendidos.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, com limitações. Considere obter uma licença temporária ou completa para recursos estendidos.
 
-3. **Que tipos de espaços reservados posso adicionar?**
-   - Espaços reservados para conteúdo, texto (vertical), gráfico e tabela estão disponíveis.
+**Que tipos de espaços reservados posso adicionar?**  
+Espaços reservados para conteúdo, texto (vertical), gráfico e tabela estão disponíveis.
 
-4. **Como posso salvar minha apresentação em diferentes formatos?**
-   - Usar `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` para especificar o formato.
+**Como posso salvar minha apresentação em diferentes formatos?**  
+Usar `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` para especificar o formato.
 
-5. **Onde posso encontrar documentação mais detalhada sobre o Aspose.Slides para Python?**
-   - Visita [Documentação da Aspose](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
+**Onde posso encontrar documentação mais detalhada sobre o Aspose.Slides para Python?**  
+Visita [Documentação da Aspose](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

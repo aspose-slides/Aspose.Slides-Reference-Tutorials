@@ -154,16 +154,22 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Erstellung und Anpassung von 
 Entdecken Sie weitere Diagrammtypen und erweiterte Funktionen im [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/).
 Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser Lösungen in Ihren Projekten!
 ## FAQ-Bereich
-1. **Was sind die Voraussetzungen für die Verwendung von Aspose.Slides mit Java?**
-   - Eine funktionierende Java-Entwicklungsumgebung und ein Maven- oder Gradle-Setup.
-2. **Wie füge ich benutzerdefinierte Formen um Datenpunkte hinzu?**
-   - Verwenden Sie bedingte Logik, um basierend auf Datenwerten zu bestimmen, wann und wo Formen platziert werden sollen.
-3. **Kann ich mit Aspose.Slides andere Diagrammtypen anpassen?**
-   - Ja, erkunden Sie verschiedene `ChartType` Optionen für unterschiedliche Präsentationsanforderungen.
-4. **Was ist, wenn meine Diagramme nicht wie erwartet aussehen?**
-   - Validieren Sie das Layout mit `chart.validateChartLayout()` um Probleme zu beheben.
-5. **Wie verwalte ich große Präsentationen effizient?**
-   - Entsorgen Sie Objekte ordnungsgemäß und überlegen Sie, ob Sie die Daten optimieren möchten, bevor Sie das Diagramm erstellen.
+
+**Was sind die Voraussetzungen für die Verwendung von Aspose.Slides mit Java?**  
+Eine funktionierende Java-Entwicklungsumgebung und ein Maven- oder Gradle-Setup.
+
+**Wie füge ich benutzerdefinierte Formen um Datenpunkte hinzu?**  
+Verwenden Sie bedingte Logik, um basierend auf Datenwerten zu bestimmen, wann und wo Formen platziert werden sollen.
+
+**Kann ich mit Aspose.Slides andere Diagrammtypen anpassen?**  
+Ja, erkunden Sie verschiedene `ChartType` Optionen für unterschiedliche Präsentationsanforderungen.
+
+**Was ist, wenn meine Diagramme nicht wie erwartet aussehen?**  
+Validieren Sie das Layout mit `chart.validateChartLayout()` um Probleme zu beheben.
+
+**Wie verwalte ich große Präsentationen effizient?**  
+Entsorgen Sie Objekte ordnungsgemäß und überlegen Sie, ob Sie die Daten optimieren möchten, bevor Sie das Diagramm erstellen.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)

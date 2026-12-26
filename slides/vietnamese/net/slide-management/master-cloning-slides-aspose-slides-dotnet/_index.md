@@ -151,16 +151,20 @@ Khám phá các tính năng bổ sung của Aspose.Slides như chuyển tiếp s
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa là gì? `AddClone` Và `InsertClone`?**
-   - `AddClone` thêm một slide được sao chép vào cuối, trong khi `InsertClone` đặt nó ở một chỉ mục cụ thể.
-2. **Tôi có thể sao chép các slide từ bài thuyết trình này sang bài thuyết trình khác không?**
-   - Có, thông qua các bước bổ sung không được đề cập trong hướng dẫn này, bạn có thể di chuyển các slide giữa các bài thuyết trình.
-3. **Làm sao để đảm bảo Aspose.Slides được cài đặt đúng cách?**
-   - Xác minh cài đặt thông qua NuGet Package Manager hoặc kiểm tra tham chiếu dự án cho gói.
-4. **Tôi phải làm gì nếu bản sao của tôi trông khác so với mong đợi?**
-   - Đảm bảo tất cả nội dung và kiểu đều được tham chiếu đúng trong hoạt động sao chép của bạn.
-5. **Có hạn chế nào khi sao chép slide không?**
-   - Hiệu suất có thể thay đổi đối với các bài thuyết trình rất lớn; hãy cân nhắc chia nhỏ các nhiệm vụ thành các phần dễ quản lý hơn.
+**Sự khác biệt giữa là gì? `AddClone` Và `InsertClone`?**  
+`AddClone` thêm một slide được sao chép vào cuối, trong khi `InsertClone` đặt nó ở một chỉ mục cụ thể.
+
+**Tôi có thể sao chép các slide từ bài thuyết trình này sang bài thuyết trình khác không?**  
+Có, thông qua các bước bổ sung không được đề cập trong hướng dẫn này, bạn có thể di chuyển các slide giữa các bài thuyết trình.
+
+**Làm sao để đảm bảo Aspose.Slides được cài đặt đúng cách?**  
+Xác minh cài đặt thông qua NuGet Package Manager hoặc kiểm tra tham chiếu dự án cho gói.
+
+**Tôi phải làm gì nếu bản sao của tôi trông khác so với mong đợi?**  
+Đảm bảo tất cả nội dung và kiểu đều được tham chiếu đúng trong hoạt động sao chép của bạn.
+
+**Có hạn chế nào khi sao chép slide không?**  
+Hiệu suất có thể thay đổi đối với các bài thuyết trình rất lớn; hãy cân nhắc chia nhỏ các nhiệm vụ thành các phần dễ quản lý hơn.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/)

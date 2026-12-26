@@ -182,20 +182,20 @@ In this guide, we explored creating custom slide layouts with Aspose.Slides in P
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your environment.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your environment.
 
-2. **Can I use Aspose.Slides without a license?**
-   - Yes, with limitations. Consider obtaining a temporary or full license for extended features.
+**Can I use Aspose.Slides without a license?**  
+Yes, with limitations. Consider obtaining a temporary or full license for extended features.
 
-3. **What types of placeholders can I add?**
-   - Content, text (vertical), chart, and table placeholders are available.
+**What types of placeholders can I add?**  
+Content, text (vertical), chart, and table placeholders are available.
 
-4. **How do I save my presentation in different formats?**
-   - Use `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` to specify the format.
+**How do I save my presentation in different formats?**  
+Use `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` to specify the format.
 
-5. **Where can I find more detailed documentation on Aspose.Slides for Python?**
-   - Visit [Aspose's Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and API references.
+**Where can I find more detailed documentation on Aspose.Slides for Python?**  
+Visit [Aspose's Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

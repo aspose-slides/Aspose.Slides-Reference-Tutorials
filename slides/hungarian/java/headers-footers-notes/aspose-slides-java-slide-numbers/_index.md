@@ -138,16 +138,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet hatékonyan beállít
 Készen állsz arra, hogy prezentációkezelési készségeidet a következő szintre emeld? Kezdd el alkalmazni ezeket a technikákat még ma!
 
 ## GYIK szekció
-1. **Hogyan állíthatok be eltérő kezdő diaszámot bizonyos prezentációkhoz?**
-   - Használat `setFirstSlideNumber(int)` a kívánt értékkel a prezentáció mentése előtt.
-2. **Mi történik, ha elfelejtem eltávolítani a Presentation objektumot?**
-   - Az alkalmazás több memóriát fogyaszthat, ami teljesítményproblémákhoz vezethet.
-3. **Használhatom az Aspose.Slides-t Java-ban egy webes alkalmazásban?**
-   - Igen, megfelelő beállítással integrálható szerveroldali alkalmazásokba.
-4. **Lehetséges automatizálni a diák számozását több prezentációban?**
-   - Abszolút! Több fájlon keresztül is végigmehetsz, és programozottan alkalmazhatod ugyanazt a logikát.
-5. **Milyen bevált gyakorlatok vannak a nagyméretű prezentációs fájlok kezelésére?**
-   - Fontolja meg a tárgylemezek kötegekben történő feldolgozását és a tárgyak azonnali megsemmisítését.
+
+**Hogyan állíthatok be eltérő kezdő diaszámot bizonyos prezentációkhoz?**  
+Használat `setFirstSlideNumber(int)` a kívánt értékkel a prezentáció mentése előtt.
+
+**Mi történik, ha elfelejtem eltávolítani a Presentation objektumot?**  
+Az alkalmazás több memóriát fogyaszthat, ami teljesítményproblémákhoz vezethet.
+
+**Használhatom az Aspose.Slides-t Java-ban egy webes alkalmazásban?**  
+Igen, megfelelő beállítással integrálható szerveroldali alkalmazásokba.
+
+**Lehetséges automatizálni a diák számozását több prezentációban?**  
+Abszolút! Több fájlon keresztül is végigmehetsz, és programozottan alkalmazhatod ugyanazt a logikát.
+
+**Milyen bevált gyakorlatok vannak a nagyméretű prezentációs fájlok kezelésére?**  
+Fontolja meg a tárgylemezek kötegekben történő feldolgozását és a tárgyak azonnali megsemmisítését.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

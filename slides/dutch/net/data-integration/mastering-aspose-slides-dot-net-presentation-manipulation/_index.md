@@ -189,16 +189,20 @@ Aarzel niet om deze technieken in uw projecten toe te passen en zie hoe ze de ef
 
 ## FAQ-sectie
 
-1. **Hoe kan ik de URL van een hyperlink bijwerken nadat deze is ingesteld?**
-   - Ga opnieuw naar het gedeelte en wijzig de `HyperlinkClick` eigendom.
-2. **Kan ik hyperlinks toevoegen naar niet-tekstuele elementen in Aspose.Slides?**
-   - Momenteel worden hyperlinks voornamelijk ondersteund voor tekstkaders.
-3. **Wat gebeurt er als ik een dia probeer te verwijderen die niet bestaat?**
-   - De bewerking wordt zonder fouten genegeerd. Zorg ervoor dat uw indexcontroles nauwkeurig zijn.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Maak gebruik van de geheugenbeheerfuncties van Aspose.Slides, zoals streaming.
-5. **Is er een limiet aan het aantal dia's of hyperlinks in een presentatie?**
-   - Over het algemeen zijn er geen strikte limieten, maar de prestaties kunnen afnemen bij buitengewoon grote presentaties.
+**Hoe kan ik de URL van een hyperlink bijwerken nadat deze is ingesteld?**  
+Ga opnieuw naar het gedeelte en wijzig de `HyperlinkClick` eigendom.
+
+**Kan ik hyperlinks toevoegen naar niet-tekstuele elementen in Aspose.Slides?**  
+Momenteel worden hyperlinks voornamelijk ondersteund voor tekstkaders.
+
+**Wat gebeurt er als ik een dia probeer te verwijderen die niet bestaat?**  
+De bewerking wordt zonder fouten genegeerd. Zorg ervoor dat uw indexcontroles nauwkeurig zijn.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Maak gebruik van de geheugenbeheerfuncties van Aspose.Slides, zoals streaming.
+
+**Is er een limiet aan het aantal dia's of hyperlinks in een presentatie?**  
+Over het algemeen zijn er geen strikte limieten, maar de prestaties kunnen afnemen bij buitengewoon grote presentaties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)

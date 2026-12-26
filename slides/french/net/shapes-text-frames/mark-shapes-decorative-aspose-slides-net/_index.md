@@ -129,16 +129,20 @@ Pourquoi ne pas essayer d’implémenter cette solution dans votre prochain proj
 
 ## Section FAQ
 
-1. **Quel est le but de marquer une forme comme décorative ?**
-   - Il garantit que les éléments visuels n'interfèrent pas avec les lecteurs d'écran, améliorant ainsi l'accessibilité.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire pour explorer ses capacités.
-3. **Comment puis-je m’assurer que ma présentation est accessible ?**
-   - Marquez les formes non essentielles comme décoratives et testez vos présentations à l’aide d’outils d’accessibilité.
-4. **Que faire si le chemin de sortie n’existe pas ?**
-   - Assurez-vous que le répertoire spécifié dans `outFilePath` existe ou créez-le avant de sauvegarder.
-5. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, avec des techniques de gestion de la mémoire appropriées, vous pouvez travailler efficacement sur des fichiers volumineux.
+**Quel est le but de marquer une forme comme décorative ?**  
+Il garantit que les éléments visuels n'interfèrent pas avec les lecteurs d'écran, améliorant ainsi l'accessibilité.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire pour explorer ses capacités.
+
+**Comment puis-je m’assurer que ma présentation est accessible ?**  
+Marquez les formes non essentielles comme décoratives et testez vos présentations à l’aide d’outils d’accessibilité.
+
+**Que faire si le chemin de sortie n’existe pas ?**  
+Assurez-vous que le répertoire spécifié dans `outFilePath` existe ou créez-le avant de sauvegarder.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, avec des techniques de gestion de la mémoire appropriées, vous pouvez travailler efficacement sur des fichiers volumineux.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

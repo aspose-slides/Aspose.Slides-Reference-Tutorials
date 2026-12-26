@@ -140,16 +140,21 @@ Durch die Integration von Aspose.Slides für Python in Ihren Workflow erstellen 
 Bereit, einen Schritt weiterzugehen? Versuchen Sie, diese Techniken in Ihrem nächsten Projekt umzusetzen!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
-2. **Kann ich Aspose.Slides mit anderen Datenquellen außer Excel verwenden?**
-   - Ja, Aspose.Slides unterstützt verschiedene Datenformate, dieses Tutorial konzentriert sich jedoch auf Excel-Arbeitsmappen.
-3. **Was ist, wenn mein Diagramm in der Präsentation nicht richtig angezeigt wird?**
-   - Überprüfen Sie Ihre Zellreferenzen noch einmal und stellen Sie sicher, dass zur Laufzeit auf die externe Arbeitsmappe zugegriffen werden kann.
-4. **Wie kann ich eine temporäre Lizenz für Aspose.Slides erhalten?**
-   - Besuchen [Lizenzierungsseite von Aspose](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
-5. **Gibt es Einschränkungen bei der Nutzung der kostenlosen Testfunktionen von Aspose.Slides?**
-   - Die kostenlose Testversion unterliegt möglicherweise einigen Nutzungseinschränkungen, beispielsweise der Einfügen von Wasserzeichen in exportierte Dateien.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
+
+**Kann ich Aspose.Slides mit anderen Datenquellen außer Excel verwenden?**  
+Ja, Aspose.Slides unterstützt verschiedene Datenformate, dieses Tutorial konzentriert sich jedoch auf Excel-Arbeitsmappen.
+
+**Was ist, wenn mein Diagramm in der Präsentation nicht richtig angezeigt wird?**  
+Überprüfen Sie Ihre Zellreferenzen noch einmal und stellen Sie sicher, dass zur Laufzeit auf die externe Arbeitsmappe zugegriffen werden kann.
+
+**Wie kann ich eine temporäre Lizenz für Aspose.Slides erhalten?**  
+Besuchen [Lizenzierungsseite von Aspose](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+
+**Gibt es Einschränkungen bei der Nutzung der kostenlosen Testfunktionen von Aspose.Slides?**  
+Die kostenlose Testversion unterliegt möglicherweise einigen Nutzungseinschränkungen, beispielsweise der Einfügen von Wasserzeichen in exportierte Dateien.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

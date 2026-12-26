@@ -165,20 +165,20 @@ Siguiendo esta guía, ha aprendido a aplicar diversas transiciones de diapositiv
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides .NET?**
-   - Es una biblioteca que permite a los desarrolladores crear, editar y convertir presentaciones de PowerPoint en aplicaciones .NET.
+**¿Para qué se utiliza Aspose.Slides .NET?**  
+Es una biblioteca que permite a los desarrolladores crear, editar y convertir presentaciones de PowerPoint en aplicaciones .NET.
 
-2. **¿Cómo puedo instalar Aspose.Slides .NET?**
-   - Puede agregarlo a través de la CLI de .NET o el Administrador de paquetes NuGet como se muestra arriba.
+**¿Cómo puedo instalar Aspose.Slides .NET?**  
+Puede agregarlo a través de la CLI de .NET o el Administrador de paquetes NuGet como se muestra arriba.
 
-3. **¿Puedo aplicar transiciones a todas las diapositivas a la vez?**
-   - Sí, puedes recorrer todas las diapositivas y aplicar las transiciones deseadas mediante programación.
+**¿Puedo aplicar transiciones a todas las diapositivas a la vez?**  
+Sí, puedes recorrer todas las diapositivas y aplicar las transiciones deseadas mediante programación.
 
-4. **¿Cuáles son algunos problemas comunes con las transiciones de diapositivas?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas, falta de permisos de escritura o tipos de transición incompatibles para ciertas diapositivas.
+**¿Cuáles son algunos problemas comunes con las transiciones de diapositivas?**  
+Los problemas comunes incluyen rutas de archivos incorrectas, falta de permisos de escritura o tipos de transición incompatibles para ciertas diapositivas.
 
-5. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Slides?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Slides?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách điều chỉ
 Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới? Áp dụng các kỹ thuật này vào dự án của bạn và xem chúng biến đổi cách kể chuyện dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện toàn diện cho .NET cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để thay đổi kích thước bong bóng dựa trên thuộc tính dữ liệu khác nhau?**
-   - Sử dụng `BubbleSizeRepresentationType` để chuyển đổi giữa `Width`, `Height`, hoặc `Volume`.
-3. **Aspose.Slides có thể xử lý các tập dữ liệu lớn trong biểu đồ không?**
-   - Có, nhưng hãy đảm bảo quản lý bộ nhớ hiệu quả và cân nhắc các kỹ thuật tối ưu hóa hiệu suất.
-4. **Có mất phí khi sử dụng Aspose.Slides không?**
-   - Có bản dùng thử miễn phí; hãy mua giấy phép để sử dụng lâu dài.
-5. **Tôi có thể tìm thêm tài nguyên về tùy chỉnh biểu đồ ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và khám phá các diễn đàn cộng đồng để biết mẹo và sự hỗ trợ.
+
+**Aspose.Slides là gì?**  
+Một thư viện toàn diện cho .NET cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để thay đổi kích thước bong bóng dựa trên thuộc tính dữ liệu khác nhau?**  
+Sử dụng `BubbleSizeRepresentationType` để chuyển đổi giữa `Width`, `Height`, hoặc `Volume`.
+
+**Aspose.Slides có thể xử lý các tập dữ liệu lớn trong biểu đồ không?**  
+Có, nhưng hãy đảm bảo quản lý bộ nhớ hiệu quả và cân nhắc các kỹ thuật tối ưu hóa hiệu suất.
+
+**Có mất phí khi sử dụng Aspose.Slides không?**  
+Có bản dùng thử miễn phí; hãy mua giấy phép để sử dụng lâu dài.
+
+**Tôi có thể tìm thêm tài nguyên về tùy chỉnh biểu đồ ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và khám phá các diễn đàn cộng đồng để biết mẹo và sự hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tìm hiểu thêm tại đây](https://reference.aspose.com/slides/net/)

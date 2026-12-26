@@ -145,20 +145,20 @@ using (Presentation pres = new Presentation()) {
 
 ## 常見問題部分
 
-1. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
 
-2. **我可以在商業項目中使用 Aspose.Slides 嗎？**
-   - 是的，從 [購買頁面](https://purchase。aspose.com/buy).
+**我可以在商業項目中使用 Aspose.Slides 嗎？**  
+是的，從 [購買頁面](https://purchase。aspose.com/buy).
 
-3. **如果我的目錄建立因為權限問題失敗怎麼辦？**
-   - 確保您的應用程式具有目標路徑所需的檔案系統權限。
+**如果我的目錄建立因為權限問題失敗怎麼辦？**  
+確保您的應用程式具有目標路徑所需的檔案系統權限。
 
-4. **如何有效率地處理大型簡報？**
-   - 使用 Aspose.Slides 的內建方法來管理資源並最佳化記憶體使用。
+**如何有效率地處理大型簡報？**  
+使用 Aspose.Slides 的內建方法來管理資源並最佳化記憶體使用。
 
-5. **是否可以在單一簡報中新增多個影像作為形狀？**
-   - 絕對地！遍歷您的圖像集合併對每個圖像應用相同的邏輯。
+**是否可以在單一簡報中新增多個影像作為形狀？**  
+絕對地！遍歷您的圖像集合併對每個圖像應用相同的邏輯。
 
 ## 資源
 - **文件:** [Aspose.Slides .NET API 參考](https://reference.aspose.com/slides/net/)

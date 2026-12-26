@@ -159,16 +159,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 
 ## 常见问题解答部分
 
-1. **如何开始使用 Aspose.Slides？**
-   - 通过 pip 安装库并探索 [文档](https://reference。aspose.com/slides/python-net/).
-2. **我可以对项目符号使用不同的图像格式吗？**
-   - 是的，只要它们受 PowerPoint 支持。
-3. **如果我的图像显示不正确，我该怎么办？**
-   - 检查文件路径并确保图像正确加载。
-4. **我可以修改的幻灯片数量有限制吗？**
-   - 没有固有的限制，但要考虑非常大的演示文稿的性能影响。
-5. **如何解决 Aspose.Slides 的问题？**
-   - 请参阅 [支持论坛](https://forum.aspose.com/c/slides/11) 或查看文档以了解常见的解决方案。
+**如何开始使用 Aspose.Slides？**  
+通过 pip 安装库并探索 [文档](https://reference。aspose.com/slides/python-net/).
+
+**我可以对项目符号使用不同的图像格式吗？**  
+是的，只要它们受 PowerPoint 支持。
+
+**如果我的图像显示不正确，我该怎么办？**  
+检查文件路径并确保图像正确加载。
+
+**我可以修改的幻灯片数量有限制吗？**  
+没有固有的限制，但要考虑非常大的演示文稿的性能影响。
+
+**如何解决 Aspose.Slides 的问题？**  
+请参阅 [支持论坛](https://forum.aspose.com/c/slides/11) 或查看文档以了解常见的解决方案。
 
 ## 资源
 

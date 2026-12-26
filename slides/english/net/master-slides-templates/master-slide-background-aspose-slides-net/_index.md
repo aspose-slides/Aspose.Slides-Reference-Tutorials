@@ -115,17 +115,21 @@ To optimize your use of Aspose.Slides:
 You've now mastered setting the master slide background using Aspose.Slides for .NET. This skill enhances your ability to create consistent, professional presentations. For further exploration, consider diving into other features of Aspose.Slides or integrating it with other systems in your projects.
 
 ## FAQ Section
-1. **What is the primary use of setting a master slide background?**
-   - It ensures visual consistency across all slides in a presentation.
-   
-2. **Can I change the background color to something other than Forest Green?**
-   - Yes, you can set it to any `System.Drawing.Color` value.
-3. **Do I need Aspose.Slides for .NET for this feature?**
-   - While specific to Aspose.Slides, similar functionality may exist in other libraries with different syntax.
-4. **How do I handle multiple master slides?**
-   - Iterate over the `Masters` collection and apply changes as needed.
-5. **What if my presentation doesn’t save correctly?**
-   - Ensure file paths are correct and directories exist before saving.
+
+**What is the primary use of setting a master slide background?**  
+It ensures visual consistency across all slides in a presentation.
+
+**Can I change the background color to something other than Forest Green?**  
+Yes, you can set it to any `System.Drawing.Color` value.
+
+**Do I need Aspose.Slides for .NET for this feature?**  
+While specific to Aspose.Slides, similar functionality may exist in other libraries with different syntax.
+
+**How do I handle multiple master slides?**  
+Iterate over the `Masters` collection and apply changes as needed.
+
+**What if my presentation doesn’t save correctly?**  
+Ensure file paths are correct and directories exist before saving.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

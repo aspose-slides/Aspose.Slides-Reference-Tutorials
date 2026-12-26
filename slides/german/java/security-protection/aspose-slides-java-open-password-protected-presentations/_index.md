@@ -134,16 +134,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung noch heute in Ihre
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit falschen Passwörtern um?**
-   - Stellen Sie sicher, dass das Kennwort korrekt ist, und versuchen Sie es erneut. Erwägen Sie die Einrichtung einer Fehlerbehandlung für fehlgeschlagene Authentifizierungen.
-2. **Kann Aspose.Slides andere Dateiformate verarbeiten?**
-   - Ja, es unterstützt verschiedene Formate, darunter PPTX, PDF und mehr.
-3. **Gibt es einen Leistungsunterschied bei großen Präsentationen?**
-   - Die Leistung kann variieren. Erwägen Sie die Optimierung Ihres Codes, wie im Abschnitt „Leistung“ beschrieben.
-4. **Welche häufigen Probleme treten beim Öffnen geschützter Dateien auf?**
-   - Häufige Probleme sind falsche Pfade oder Passwörter. Überprüfen Sie diese, bevor Sie mit der Fehlerbehebung fortfahren.
-5. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
+**Wie gehe ich mit falschen Passwörtern um?**  
+Stellen Sie sicher, dass das Kennwort korrekt ist, und versuchen Sie es erneut. Erwägen Sie die Einrichtung einer Fehlerbehandlung für fehlgeschlagene Authentifizierungen.
+
+**Kann Aspose.Slides andere Dateiformate verarbeiten?**  
+Ja, es unterstützt verschiedene Formate, darunter PPTX, PDF und mehr.
+
+**Gibt es einen Leistungsunterschied bei großen Präsentationen?**  
+Die Leistung kann variieren. Erwägen Sie die Optimierung Ihres Codes, wie im Abschnitt „Leistung“ beschrieben.
+
+**Welche häufigen Probleme treten beim Öffnen geschützter Dateien auf?**  
+Häufige Probleme sind falsche Pfade oder Passwörter. Überprüfen Sie diese, bevor Sie mit der Fehlerbehebung fortfahren.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Sie können mit einer kostenlosen Testversion beginnen, um die grundlegenden Funktionen kennenzulernen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

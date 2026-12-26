@@ -116,17 +116,20 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/smart_art_access_shape.pptx") 
 
 ## FAQ 섹션
 
-1. **PowerPoint의 SmartArt란 무엇인가요?**
-   - SmartArt는 프레젠테이션에서 정보를 시각적으로 표현할 수 있는 그래픽 모음을 말합니다.
-   
-2. **Python용 Aspose.Slides를 시작하려면 어떻게 해야 하나요?**
-   - pip를 통해 설치하고 Aspose 웹사이트에서 라이센스를 받으세요.
-3. **이 방법을 모든 PowerPoint 파일에 사용할 수 있나요?**
-   - 네, 프로그래밍 방식으로 접근할 수 있는 SmartArt 요소가 포함되어 있다면 가능합니다.
-4. **내 레이아웃이 인식되지 않으면 어떻게 되나요?**
-   - 프레젠테이션 내용을 다시 한번 확인하고 Aspose.Slides에서 미리 정의된 레이아웃과 일치하는지 확인하세요.
-5. **처리할 수 있는 슬라이드 수에 제한이 있나요?**
-   - 명확한 제한은 없지만 리소스 제약으로 인해 슬라이드 수에 따라 성능이 달라질 수 있습니다.
+**PowerPoint의 SmartArt란 무엇인가요?**  
+SmartArt는 프레젠테이션에서 정보를 시각적으로 표현할 수 있는 그래픽 모음을 말합니다.
+
+**Python용 Aspose.Slides를 시작하려면 어떻게 해야 하나요?**  
+pip를 통해 설치하고 Aspose 웹사이트에서 라이센스를 받으세요.
+
+**이 방법을 모든 PowerPoint 파일에 사용할 수 있나요?**  
+네, 프로그래밍 방식으로 접근할 수 있는 SmartArt 요소가 포함되어 있다면 가능합니다.
+
+**내 레이아웃이 인식되지 않으면 어떻게 되나요?**  
+프레젠테이션 내용을 다시 한번 확인하고 Aspose.Slides에서 미리 정의된 레이아웃과 일치하는지 확인하세요.
+
+**처리할 수 있는 슬라이드 수에 제한이 있나요?**  
+명확한 제한은 없지만 리소스 제약으로 인해 슬라이드 수에 따라 성능이 달라질 수 있습니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Python 문서](https://reference.aspose.com/slides/python-net/)

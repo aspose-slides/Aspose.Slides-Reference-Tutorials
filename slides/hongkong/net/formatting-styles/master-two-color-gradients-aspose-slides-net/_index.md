@@ -131,16 +131,21 @@ img.Save(outPath, ImageFormat.Png);
 嘗試在下一個專案中實施這些步驟，看看您可以多麼輕鬆地創建專業級的演示視覺效果！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for .NET？**
-   - 使用 .NET CLI 或套件管理器提供的安裝指令。
-2. **除了雙色漸層之外，我還可以套用其他漸層樣式嗎？**
-   - 是的，探索 `GradientStyle` 設置以進一步定制。
-3. **如果渲染的影像看起來扭曲了，我該怎麼辦？**
-   - 檢查您的渲染尺寸並確保保持正確的縱橫比。
-4. **Aspose.Slides 與 .NET Core 相容嗎？**
-   - 絕對地！它是為 .NET Framework 和 .NET Core 而設計的。
-5. **在哪裡可以找到有關高級功能的更多資源？**
-   - 訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和範例。
+
+**如何安裝 Aspose.Slides for .NET？**  
+使用 .NET CLI 或套件管理器提供的安裝指令。
+
+**除了雙色漸層之外，我還可以套用其他漸層樣式嗎？**  
+是的，探索 `GradientStyle` 設置以進一步定制。
+
+**如果渲染的影像看起來扭曲了，我該怎麼辦？**  
+檢查您的渲染尺寸並確保保持正確的縱橫比。
+
+**Aspose.Slides 與 .NET Core 相容嗎？**  
+絕對地！它是為 .NET Framework 和 .NET Core 而設計的。
+
+**在哪裡可以找到有關高級功能的更多資源？**  
+訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** [Aspose.Slides 參考](https://reference.aspose.com/slides/net/)

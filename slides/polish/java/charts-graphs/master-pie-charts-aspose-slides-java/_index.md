@@ -159,16 +159,21 @@ Podczas pracy z Aspose.Slides:
 Opanowałeś już tworzenie i dostosowywanie wykresów kołowych za pomocą Aspose.Slides dla Java. Od inicjalizacji środowiska po zapisywanie dopracowanych prezentacji, te umiejętności podniosą Twoje możliwości wizualizacji danych. Kontynuuj eksplorację rozbudowanych funkcji Aspose.Slides, aby jeszcze bardziej udoskonalić swoje projekty!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do edycji plików PowerPoint w Javie.
-2. **Jak mogę ubiegać się o licencję na Aspose.Slides?**
-   - Użyj `setLicense` metodę ze ścieżką do pliku licencji.
-3. **Czy mogę dostosować inne typy wykresów oprócz wykresów kołowych?**
-   - Tak, Aspose.Slides obsługuje różne typy wykresów, w tym wykresy słupkowe, liniowe i punktowe.
-4. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**
-   - Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź, czy podczas operacji zapisywania nie występują wyjątki.
-5. **Czy jest dostępna pomoc techniczna dotycząca rozwiązywania problemów z Aspose.Slides?**
-   - Tak, odwiedź [Fora Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do edycji plików PowerPoint w Javie.
+
+**Jak mogę ubiegać się o licencję na Aspose.Slides?**  
+Użyj `setLicense` metodę ze ścieżką do pliku licencji.
+
+**Czy mogę dostosować inne typy wykresów oprócz wykresów kołowych?**  
+Tak, Aspose.Slides obsługuje różne typy wykresów, w tym wykresy słupkowe, liniowe i punktowe.
+
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź, czy podczas operacji zapisywania nie występują wyjątki.
+
+**Czy jest dostępna pomoc techniczna dotycząca rozwiązywania problemów z Aspose.Slides?**  
+Tak, odwiedź [Fora Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).

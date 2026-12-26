@@ -125,16 +125,21 @@ Genom att följa den här guiden har du nu kunskaperna för att automatisera tex
 **Nästa steg**Utforska andra funktioner i Aspose.Slides, som att klona bilder eller lägga till animationer, för att ytterligare förbättra dina presentationer.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Slides?**
-   - Börja med att konfigurera biblioteket i ditt Java-projekt via Maven, Gradle eller direkt nedladdning.
-2. **Kan jag ersätta text på flera bilder?**
-   - Ja, loopa igenom alla bilder och använd samma logik på var och en.
-3. **Vad händer om en bild inte har platshållare?**
-   - Kontrollera `null` värden i `getPlaceholder()` innan man försöker ersätta texten.
-4. **Hur hanterar jag olika filformat?**
-   - Aspose.Slides stöder olika PowerPoint-format; se till att du sparar med rätt format med hjälp av `SaveFormat`.
-5. **Finns det en gräns för hur många bilder jag kan bearbeta?**
-   - Ingen specifik gräns, men prestandan kan variera beroende på systemets resurser.
+
+**Hur kommer jag igång med Aspose.Slides?**  
+Börja med att konfigurera biblioteket i ditt Java-projekt via Maven, Gradle eller direkt nedladdning.
+
+**Kan jag ersätta text på flera bilder?**  
+Ja, loopa igenom alla bilder och använd samma logik på var och en.
+
+**Vad händer om en bild inte har platshållare?**  
+Kontrollera `null` värden i `getPlaceholder()` innan man försöker ersätta texten.
+
+**Hur hanterar jag olika filformat?**  
+Aspose.Slides stöder olika PowerPoint-format; se till att du sparar med rätt format med hjälp av `SaveFormat`.
+
+**Finns det en gräns för hur många bilder jag kan bearbeta?**  
+Ingen specifik gräns, men prestandan kan variera beroende på systemets resurser.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

@@ -110,16 +110,20 @@ Vous savez maintenant comment récupérer les données d'un classeur à partir d
 
 ## Section FAQ
 
-1. **Qu'est-ce que la récupération du cache graphique ?** 
-   Il s'agit du processus de récupération des données intégrées dans un graphique PowerPoint lorsque le classeur externe d'origine est inaccessible.
-2. **Comment installer Aspose.Slides pour Python ?**
-   Utiliser `pip install aspose.slides` pour l'installer via pip.
-3. **Puis-je récupérer tous les types de classeurs en utilisant cette méthode ?**
-   Cette méthode fonctionne principalement avec des graphiques qui stockent des données localement via le mécanisme de cache dans PowerPoint.
-4. **Quels sont les problèmes courants lors de la récupération d’un classeur ?**
-   Les problèmes courants incluent des chemins de fichiers incorrects ou des caches de graphiques corrompus, ce qui peut empêcher la récupération réussie des données.
-5. **Où puis-je trouver plus d'informations sur Aspose.Slides pour Python ?**
-   Le [documentation officielle](https://reference.aspose.com/slides/python-net/) est un excellent point de départ pour obtenir des détails et des exemples complets.
+**Qu'est-ce que la récupération du cache graphique ?**  
+Il s'agit du processus de récupération des données intégrées dans un graphique PowerPoint lorsque le classeur externe d'origine est inaccessible.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'installer via pip.
+
+**Puis-je récupérer tous les types de classeurs en utilisant cette méthode ?**  
+Cette méthode fonctionne principalement avec des graphiques qui stockent des données localement via le mécanisme de cache dans PowerPoint.
+
+**Quels sont les problèmes courants lors de la récupération d’un classeur ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des caches de graphiques corrompus, ce qui peut empêcher la récupération réussie des données.
+
+**Où puis-je trouver plus d'informations sur Aspose.Slides pour Python ?**  
+Le [documentation officielle](https://reference.aspose.com/slides/python-net/) est un excellent point de départ pour obtenir des détails et des exemples complets.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

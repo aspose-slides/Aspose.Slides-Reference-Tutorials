@@ -145,20 +145,20 @@ Per una produttività ancora maggiore, valuta la possibilità di esplorare funzi
 
 ## Sezione FAQ
 
-1. **Cosa sono le proprietà personalizzate dei documenti?**
-   Le proprietà personalizzate consentono di memorizzare dati aggiuntivi all'interno di un file di presentazione.
-   
-2. **Come posso elencare tutte le proprietà personalizzate nella mia presentazione?**
-   Utilizzo `IDocumentProperties` e scorrere la sua raccolta con metodi come `GetCustomPropertyName`.
+**Cosa sono le proprietà personalizzate dei documenti?**  
+Le proprietà personalizzate consentono di memorizzare dati aggiuntivi all'interno di un file di presentazione.
 
-3. **Posso utilizzare Aspose.Slides per .NET su più piattaforme?**
-   Sì, supporta Windows, Linux e macOS.
+**Come posso elencare tutte le proprietà personalizzate nella mia presentazione?**  
+Utilizzo `IDocumentProperties` e scorrere la sua raccolta con metodi come `GetCustomPropertyName`.
 
-4. **L'utilizzo di molte proprietà personalizzate comporta un costo in termini di prestazioni?**
-   Sebbene gestibile, un uso eccessivo può influire sulle prestazioni; è quindi opportuno mantenerli pertinenti e concisi.
+**Posso utilizzare Aspose.Slides per .NET su più piattaforme?**  
+Sì, supporta Windows, Linux e macOS.
 
-5. **Quali tipi di dati posso memorizzare nelle proprietà personalizzate dei documenti?**
-   È possibile memorizzare vari tipi, tra cui numeri interi, stringhe, date e valori booleani.
+**L'utilizzo di molte proprietà personalizzate comporta un costo in termini di prestazioni?**  
+Sebbene gestibile, un uso eccessivo può influire sulle prestazioni; è quindi opportuno mantenerli pertinenti e concisi.
+
+**Quali tipi di dati posso memorizzare nelle proprietà personalizzate dei documenti?**  
+È possibile memorizzare vari tipi, tra cui numeri interi, stringhe, date e valori booleani.
 
 ## Risorse
 

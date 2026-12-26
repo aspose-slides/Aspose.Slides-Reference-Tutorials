@@ -121,16 +121,22 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET eine e
 - Experimentieren Sie mit verschiedenen Diagrammtypen und Datenkonfigurationen.
 Wir empfehlen Ihnen, diese Techniken in Ihren Projekten zu implementieren. Für weitere Informationen lesen Sie bitte die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/net/) oder erkunden Sie ihre Foren für Community-Support.
 ## FAQ-Bereich
-1. **Wie verknüpfe ich eine externe Arbeitsmappe, die sich auf einem Netzlaufwerk befindet?**
-   - Stellen Sie sicher, dass für den Zugriff aus Ihrer Anwendungsumgebung die richtigen Berechtigungen und Pfade festgelegt sind.
-2. **Kann ich Diagrammdaten in Echtzeit aktualisieren?**
-   - Obwohl Aspose.Slides Echtzeitaktualisierungen nicht direkt unterstützt, können häufige Aktualisierungen diesen Effekt simulieren.
-3. **Gibt es eine Begrenzung für die Anzahl externer Arbeitsmappen, die ich verknüpfen kann?**
-   - Es gibt keine inhärente Begrenzung, aber die Leistung kann je nach Leistungsfähigkeit Ihres Systems und Komplexität der Arbeitsmappe variieren.
-4. **Wie behebe ich das Problem, wenn mein Diagramm die Daten nicht richtig anzeigt?**
-   - Überprüfen Sie die Zellreferenzen in Ihrem Code auf Richtigkeit im Vergleich zu Ihrer Excel-Datei.
-5. **Welche Formate werden für externe Arbeitsmappen unterstützt?**
-   - Aspose.Slides unterstützt in erster Linie `.xlsx` Dateien, stellen Sie jedoch die Kompatibilität basierend auf Ihren spezifischen Arbeitsmappeneinstellungen sicher.
+
+**Wie verknüpfe ich eine externe Arbeitsmappe, die sich auf einem Netzlaufwerk befindet?**  
+Stellen Sie sicher, dass für den Zugriff aus Ihrer Anwendungsumgebung die richtigen Berechtigungen und Pfade festgelegt sind.
+
+**Kann ich Diagrammdaten in Echtzeit aktualisieren?**  
+Obwohl Aspose.Slides Echtzeitaktualisierungen nicht direkt unterstützt, können häufige Aktualisierungen diesen Effekt simulieren.
+
+**Gibt es eine Begrenzung für die Anzahl externer Arbeitsmappen, die ich verknüpfen kann?**  
+Es gibt keine inhärente Begrenzung, aber die Leistung kann je nach Leistungsfähigkeit Ihres Systems und Komplexität der Arbeitsmappe variieren.
+
+**Wie behebe ich das Problem, wenn mein Diagramm die Daten nicht richtig anzeigt?**  
+Überprüfen Sie die Zellreferenzen in Ihrem Code auf Richtigkeit im Vergleich zu Ihrer Excel-Datei.
+
+**Welche Formate werden für externe Arbeitsmappen unterstützt?**  
+Aspose.Slides unterstützt in erster Linie `.xlsx` Dateien, stellen Sie jedoch die Kompatibilität basierend auf Ihren spezifischen Arbeitsmappeneinstellungen sicher.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/net/)

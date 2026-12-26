@@ -144,20 +144,20 @@ Gotowy, aby przenieść przetwarzanie PowerPoint na wyższy poziom? Spróbuj wdr
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Java?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji w języku Java.
+**Do czego służy Aspose.Slides for Java?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji w języku Java.
 
-2. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Przetwarzaj slajdy sekwencyjnie i szybko zwalniaj zasoby, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Przetwarzaj slajdy sekwencyjnie i szybko zwalniaj zasoby, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-3. **Czy mogę wyodrębnić obrazy ze wszystkich kształtów na slajdzie?**
-   - Tak, ale upewnij się, że sprawdziłeś typ kształtu za pomocą `getShapeType()` przed wyodrębnieniem obrazu.
+**Czy mogę wyodrębnić obrazy ze wszystkich kształtów na slajdzie?**  
+Tak, ale upewnij się, że sprawdziłeś typ kształtu za pomocą `getShapeType()` przed wyodrębnieniem obrazu.
 
-4. **Czy są obsługiwane różne formaty obrazów?**
-   - Aspose.Slides obsługuje różne formaty obrazów, takie jak PNG, JPEG, BMP itp. `ImageFormat` klasa.
+**Czy są obsługiwane różne formaty obrazów?**  
+Aspose.Slides obsługuje różne formaty obrazów, takie jak PNG, JPEG, BMP itp. `ImageFormat` klasa.
 
-5. **Co się stanie, jeśli podczas wdrażania wystąpią błędy?**
-   - Sprawdź typowe problemy, takie jak ścieżki plików, i upewnij się, że kształty zawierają obrazy przed wyodrębnieniem.
+**Co się stanie, jeśli podczas wdrażania wystąpią błędy?**  
+Sprawdź typowe problemy, takie jak ścieżki plików, i upewnij się, że kształty zawierają obrazy przed wyodrębnieniem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

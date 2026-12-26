@@ -152,20 +152,20 @@ Hai imparato a utilizzare Aspose.Slides per Java per ottimizzare i file PPTX car
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una libreria per gestire le presentazioni PowerPoint nelle applicazioni Java, che offre funzionalità per creare, modificare e salvare file PPTX.
+**Che cos'è Aspose.Slides?**  
+Una libreria per gestire le presentazioni PowerPoint nelle applicazioni Java, che offre funzionalità per creare, modificare e salvare file PPTX.
 
-2. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Utilizzare il `dispose` Metodo per liberare risorse tempestivamente dopo l'elaborazione di ogni presentazione.
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Utilizzare il `dispose` Metodo per liberare risorse tempestivamente dopo l'elaborazione di ogni presentazione.
 
-3. **Aspose.Slides può ignorare elementi diversi dai link JavaScript?**
-   - Sì, esplora ulteriori opzioni in `PptxOptions` classe per un'ulteriore personalizzazione.
+**Aspose.Slides può ignorare elementi diversi dai link JavaScript?**  
+Sì, esplora ulteriori opzioni in `PptxOptions` classe per un'ulteriore personalizzazione.
 
-4. **Cosa succede se riscontro un errore durante il salvataggio di un file?**
-   - Controlla i percorsi dei file e assicurati di avere le autorizzazioni adeguate per scrivere i file nella directory specificata.
+**Cosa succede se riscontro un errore durante il salvataggio di un file?**  
+Controlla i percorsi dei file e assicurati di avere le autorizzazioni adeguate per scrivere i file nella directory specificata.
 
-5. **Come posso provare Aspose.Slides senza acquistarlo immediatamente?**
-   - Inizia con la versione di prova gratuita, che include tutte le funzionalità a scopo di valutazione.
+**Come posso provare Aspose.Slides senza acquistarlo immediatamente?**  
+Inizia con la versione di prova gratuita, che include tutte le funzionalità a scopo di valutazione.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose](https://reference.aspose.com/slides/java/)

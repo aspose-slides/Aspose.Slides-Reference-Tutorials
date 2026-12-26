@@ -131,16 +131,22 @@ Seguir estas pautas garantiza un funcionamiento fluido y un uso eficiente de los
 Ya puede aplicar atractivos efectos de rotación 3D con Aspose.Slides para .NET. Experimente con diferentes formas, ángulos de cámara y ajustes de iluminación para mejorar la creatividad de sus presentaciones. Para explorar más, considere integrar estas técnicas en proyectos más grandes o combinarlas con otras funciones de Aspose.Slides.
 **Próximos pasos**:Intente implementar estos efectos en un proyecto de muestra o explore funcionalidades adicionales de la biblioteca Aspose.Slides.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca robusta para administrar y manipular presentaciones de PowerPoint dentro de aplicaciones .NET.
-2. **¿Cómo puedo empezar a utilizar efectos 3D en Aspose.Slides?**
-   - Instale el paquete, configure su entorno de presentación y siga esta guía para aplicar rotaciones 3D.
-3. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, comience con una versión de prueba para probar sus capacidades antes de comprarla.
-4. **¿Cuáles son algunos usos comunes de los efectos 3D en las presentaciones?**
-   - Mejore el atractivo visual, demuestre productos y cree contenido educativo interactivo.
-5. **¿Dónde puedo encontrar más recursos en Aspose.Slides?**
-   - Visita el [documentación oficial](https://reference.aspose.com/slides/net/) para guías completas y referencias API.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca robusta para administrar y manipular presentaciones de PowerPoint dentro de aplicaciones .NET.
+
+**¿Cómo puedo empezar a utilizar efectos 3D en Aspose.Slides?**  
+Instale el paquete, configure su entorno de presentación y siga esta guía para aplicar rotaciones 3D.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, comience con una versión de prueba para probar sus capacidades antes de comprarla.
+
+**¿Cuáles son algunos usos comunes de los efectos 3D en las presentaciones?**  
+Mejore el atractivo visual, demuestre productos y cree contenido educativo interactivo.
+
+**¿Dónde puedo encontrar más recursos en Aspose.Slides?**  
+Visita el [documentación oficial](https://reference.aspose.com/slides/net/) para guías completas y referencias API.
+
 ## Recursos
 - **Documentación**: Guías completas en [Sitio de referencia de Aspose](https://reference.aspose.com/slides/net/).
 - **Descargar**:Acceda a la última versión desde [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/).

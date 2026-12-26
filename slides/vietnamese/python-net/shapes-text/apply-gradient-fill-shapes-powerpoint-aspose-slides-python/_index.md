@@ -155,16 +155,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện để làm việc với các bài thuyết trình PowerPoint theo phương pháp lập trình bằng Python.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể áp dụng hiệu ứng chuyển màu cho các hình dạng khác không?**
-   - Có, hiệu ứng tô màu chuyển màu có thể được áp dụng cho nhiều hình dạng khác nhau được Aspose.Slides hỗ trợ.
-4. **Một số giải pháp thay thế để tạo bài thuyết trình bằng Python là gì?**
-   - Các thư viện khác bao gồm `python-pptx` Và `pptx`.
-5. **Tôi phải xử lý lỗi khi tô màu theo độ dốc như thế nào?**
-   - Kiểm tra thông báo lỗi, đảm bảo thông số chính xác và xác minh cài đặt Aspose.Slides của bạn.
+**Aspose.Slides là gì?**  
+Một thư viện để làm việc với các bài thuyết trình PowerPoint theo phương pháp lập trình bằng Python.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể áp dụng hiệu ứng chuyển màu cho các hình dạng khác không?**  
+Có, hiệu ứng tô màu chuyển màu có thể được áp dụng cho nhiều hình dạng khác nhau được Aspose.Slides hỗ trợ.
+
+**Một số giải pháp thay thế để tạo bài thuyết trình bằng Python là gì?**  
+Các thư viện khác bao gồm `python-pptx` Và `pptx`.
+
+**Tôi phải xử lý lỗi khi tô màu theo độ dốc như thế nào?**  
+Kiểm tra thông báo lỗi, đảm bảo thông số chính xác và xác minh cài đặt Aspose.Slides của bạn.
 
 ## Tài nguyên
 

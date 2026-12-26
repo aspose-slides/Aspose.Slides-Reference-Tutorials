@@ -129,16 +129,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für Java Foliennotizen von der
 Im nächsten Schritt erkunden Sie weitere Funktionen von Aspose.Slides, wie z. B. das Hinzufügen von Animationen oder die programmgesteuerte Anpassung von Folienlayouts. Implementieren Sie diese Lösung in Ihrem nächsten Projekt, um Ihren Workflow zu optimieren!
 
 ## FAQ-Bereich
-1. **Was passiert, wenn die Fehlermeldung „Datei nicht gefunden“ auftritt?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist.
-2. **Wie gehe ich mit Folien ohne Notizen um?**
-   - Überprüfen Sie, ob `getNotesSlideManager()` gibt vor dem Aufruf null zurück `removeNotesSlide()`.
-3. **Kann diese Methode für alle Folientypen verwendet werden?**
-   - Ja, solange der Folie eine Notizenfolie zugeordnet ist.
-4. **Welche Java-Versionen sind kompatibel?**
-   - JDK 16 wird von Aspose empfohlen, aber prüfen Sie die Dokumentation auf andere unterstützte Versionen.
-5. **Wie kann ich diese Funktion auf mehrere Folien erweitern?**
-   - Durchlaufen Sie alle Folien mit `presentation.getSlides()` und wenden Sie dieselbe Logik an.
+
+**Was passiert, wenn die Fehlermeldung „Datei nicht gefunden“ auftritt?**  
+Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist.
+
+**Wie gehe ich mit Folien ohne Notizen um?**  
+Überprüfen Sie, ob `getNotesSlideManager()` gibt vor dem Aufruf null zurück `removeNotesSlide()`.
+
+**Kann diese Methode für alle Folientypen verwendet werden?**  
+Ja, solange der Folie eine Notizenfolie zugeordnet ist.
+
+**Welche Java-Versionen sind kompatibel?**  
+JDK 16 wird von Aspose empfohlen, aber prüfen Sie die Dokumentation auf andere unterstützte Versionen.
+
+**Wie kann ich diese Funktion auf mehrere Folien erweitern?**  
+Durchlaufen Sie alle Folien mit `presentation.getSlides()` und wenden Sie dieselbe Logik an.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

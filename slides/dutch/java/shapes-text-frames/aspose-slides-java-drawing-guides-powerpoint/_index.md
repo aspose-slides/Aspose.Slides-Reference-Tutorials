@@ -129,16 +129,21 @@ Je weet nu hoe je tekenhulplijnen kunt toevoegen aan PowerPoint met Aspose.Slide
 Ontdek de verdere functionaliteiten van Aspose.Slides of integreer het met andere systemen voor dynamischere presentaties. Implementeer deze oplossing en zie het verschil in uw PowerPoint-creaties!
 
 ## FAQ-sectie
-1. **Hoe kan ik objecten uitlijnen met behulp van tekenhulplijnen?**
-   - Gebruik hulplijnen als referentiepunten om elementen nauwkeurig op uw dia te positioneren.
-2. **Kan Aspose.Slides meerdere hulplijnen per dia toevoegen?**
-   - Ja, u kunt indien nodig meerdere verticale en horizontale hulplijnen toevoegen.
-3. **Welke versies van Java zijn compatibel met Aspose.Slides voor Java 25.4?**
-   - JDK 16 wordt aanbevolen; de compatibiliteit kan echter variëren, afhankelijk van uw configuratie.
-4. **Zijn er prestatieproblemen bij het toevoegen van gidsen aan grote presentaties?**
-   - De prestaties moeten stabiel blijven, tenzij er sprake is van uitzonderlijk grote bestanden of complexe bewerkingen.
-5. **Waar kan ik meer bronnen voor geavanceerde functies vinden?**
-   - Ontdek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide begeleiding bij extra functionaliteiten.
+
+**Hoe kan ik objecten uitlijnen met behulp van tekenhulplijnen?**  
+Gebruik hulplijnen als referentiepunten om elementen nauwkeurig op uw dia te positioneren.
+
+**Kan Aspose.Slides meerdere hulplijnen per dia toevoegen?**  
+Ja, u kunt indien nodig meerdere verticale en horizontale hulplijnen toevoegen.
+
+**Welke versies van Java zijn compatibel met Aspose.Slides voor Java 25.4?**  
+JDK 16 wordt aanbevolen; de compatibiliteit kan echter variëren, afhankelijk van uw configuratie.
+
+**Zijn er prestatieproblemen bij het toevoegen van gidsen aan grote presentaties?**  
+De prestaties moeten stabiel blijven, tenzij er sprake is van uitzonderlijk grote bestanden of complexe bewerkingen.
+
+**Waar kan ik meer bronnen voor geavanceerde functies vinden?**  
+Ontdek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide begeleiding bij extra functionaliteiten.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

@@ -119,16 +119,21 @@ Nästa steg inkluderar att utforska andra diagramtyper och avancerade funktioner
 **Uppmaning till handling:** Försök att implementera dessa tekniker i ditt nästa projekt för att effektivisera din presentationsskapandeprocess!
 
 ## FAQ-sektion
-1. **Kan jag lägga till flera diagram på en enda bild?**
-   - Ja, du kan lägga till flera diagraminstanser med liknande metoder för att placera dem efter behov.
-2. **Är Aspose.Slides kompatibel med alla .NET-versioner?**
-   - Den stöder både .NET Framework och .NET Core. Kontrollera alltid kompatibilitetsinformationen i dokumentationen.
-3. **Hur ändrar jag diagramtyper?**
-   - Använd olika `ChartType` uppräkningar som `Bar`, `Line`, eller `Pie`.
-4. **Vad händer om min presentationsfil är för stor?**
-   - Optimera genom att minska antalet bilder, använda färre bilder och säkerställa effektiv minnesanvändning.
-5. **Kan Aspose.Slides hantera komplexa PowerPoint-filer?**
-   - Ja, den stöder avancerade funktioner som animationer, övergångar och multimediaelement.
+
+**Kan jag lägga till flera diagram på en enda bild?**  
+Ja, du kan lägga till flera diagraminstanser med liknande metoder för att placera dem efter behov.
+
+**Är Aspose.Slides kompatibel med alla .NET-versioner?**  
+Den stöder både .NET Framework och .NET Core. Kontrollera alltid kompatibilitetsinformationen i dokumentationen.
+
+**Hur ändrar jag diagramtyper?**  
+Använd olika `ChartType` uppräkningar som `Bar`, `Line`, eller `Pie`.
+
+**Vad händer om min presentationsfil är för stor?**  
+Optimera genom att minska antalet bilder, använda färre bilder och säkerställa effektiv minnesanvändning.
+
+**Kan Aspose.Slides hantera komplexa PowerPoint-filer?**  
+Ja, den stöder avancerade funktioner som animationer, övergångar och multimediaelement.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

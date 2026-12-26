@@ -141,16 +141,21 @@ Bây giờ bạn đã học cách tạo bản trình bày PowerPoint có biểu 
 Hãy thử áp dụng những kỹ thuật này vào dự án thuyết trình tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng đường viền bo tròn cho tất cả các loại biểu đồ không?**
-   - Vâng, `has_rounded_corners` Thuộc tính này áp dụng cho nhiều loại biểu đồ khác nhau được Aspose.Slides hỗ trợ.
-2. **Tôi phải làm sao nếu biểu đồ của tôi không hiển thị các góc tròn như mong đợi?**
-   - Đảm bảo bạn đã thiết lập định dạng dòng chính xác và phiên bản Aspose.Slides của bạn hỗ trợ tính năng này.
-3. **Làm thế nào để tích hợp Aspose.Slides vào các dự án Python hiện có?**
-   - Cài đặt thông qua pip và nhập vào tệp dự án của bạn để bắt đầu tận dụng các tính năng của nó.
-4. **Có cần giấy phép để sử dụng Aspose.Slides trong sản xuất không?**
-   - Mặc dù bạn có thể sử dụng thư viện ở chế độ dùng thử, nhưng nên mua giấy phép tạm thời hoặc giấy phép đã mua để có đầy đủ chức năng mà không bị giới hạn.
-5. **Một số tùy chọn tùy chỉnh nâng cao cho biểu đồ trong Aspose.Slides là gì?**
-   - Khám phá các thuộc tính như `fill_format` Và `line_format` để tùy chỉnh sâu hơn ngoài các đường viền tròn.
+
+**Tôi có thể áp dụng đường viền bo tròn cho tất cả các loại biểu đồ không?**  
+Vâng, `has_rounded_corners` Thuộc tính này áp dụng cho nhiều loại biểu đồ khác nhau được Aspose.Slides hỗ trợ.
+
+**Tôi phải làm sao nếu biểu đồ của tôi không hiển thị các góc tròn như mong đợi?**  
+Đảm bảo bạn đã thiết lập định dạng dòng chính xác và phiên bản Aspose.Slides của bạn hỗ trợ tính năng này.
+
+**Làm thế nào để tích hợp Aspose.Slides vào các dự án Python hiện có?**  
+Cài đặt thông qua pip và nhập vào tệp dự án của bạn để bắt đầu tận dụng các tính năng của nó.
+
+**Có cần giấy phép để sử dụng Aspose.Slides trong sản xuất không?**  
+Mặc dù bạn có thể sử dụng thư viện ở chế độ dùng thử, nhưng nên mua giấy phép tạm thời hoặc giấy phép đã mua để có đầy đủ chức năng mà không bị giới hạn.
+
+**Một số tùy chọn tùy chỉnh nâng cao cho biểu đồ trong Aspose.Slides là gì?**  
+Khám phá các thuộc tính như `fill_format` Và `line_format` để tùy chỉnh sâu hơn ngoài các đường viền tròn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

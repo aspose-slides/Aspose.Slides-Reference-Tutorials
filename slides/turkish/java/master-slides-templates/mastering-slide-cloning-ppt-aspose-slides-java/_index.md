@@ -106,16 +106,22 @@ Java için Aspose.Slides ile çalışırken performansı optimize etmek için ş
 ## Çözüm
 Bu eğitimde, Aspose.Slides for Java kullanarak bir PowerPoint sunumunda slaytları nasıl klonlayacağınızı öğrendiniz. Bu güçlü özellik zamandan tasarruf sağlayabilir ve sunumlar arasında tutarlılık sağlayabilir. Aspose.Slides'ın sunduklarını keşfetmeye devam etmek için slayt geçişleri veya veri odaklı içerik oluşturma gibi daha gelişmiş özelliklere dalmayı düşünün.
 ## SSS Bölümü
-1. **Aspose.Slides için gereken minimum JDK sürümü nedir?**
-   - JDK 16 veya üzeri önerilir.
-2. **Maven kullanırken "ClassNotFoundException" hatasını nasıl çözebilirim?**
-   - Sizin emin olun `pom.xml` dosyanın doğru bağımlılığı içerdiğinden ve proje bağımlılıklarınızı yeniden yüklediğinizden emin olun.
-3. **Farklı sunumlar arasında slaytları klonlayabilir miyim?**
-   - Evet, bunu başarmak için her iki sunumu ayrı nesnelere yükleyerek benzer yöntemleri kullanabilirsiniz.
-4. **Aspose.Slides'ta karşılaşılan yaygın performans sorunları nelerdir?**
-   - Atılmamasından kaynaklanan bellek sızıntıları `Presentation` Büyük dosyalar işlenirken örnekler ve aşırı kaynak kullanımı.
-5. **Aspose.Slides için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Aspose.Slides için gereken minimum JDK sürümü nedir?**  
+JDK 16 veya üzeri önerilir.
+
+**Maven kullanırken "ClassNotFoundException" hatasını nasıl çözebilirim?**  
+Sizin emin olun `pom.xml` dosyanın doğru bağımlılığı içerdiğinden ve proje bağımlılıklarınızı yeniden yüklediğinizden emin olun.
+
+**Farklı sunumlar arasında slaytları klonlayabilir miyim?**  
+Evet, bunu başarmak için her iki sunumu ayrı nesnelere yükleyerek benzer yöntemleri kullanabilirsiniz.
+
+**Aspose.Slides'ta karşılaşılan yaygın performans sorunları nelerdir?**  
+Atılmamasından kaynaklanan bellek sızıntıları `Presentation` Büyük dosyalar işlenirken örnekler ve aşırı kaynak kullanımı.
+
+**Aspose.Slides için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
 ## Kaynaklar
 - Belgeler: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)
 - İndirmek: [Java Sürümleri için Aspose.Slides](https://releases.aspose.com/slides/java/)

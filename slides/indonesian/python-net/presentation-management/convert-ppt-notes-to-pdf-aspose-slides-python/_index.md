@@ -114,16 +114,21 @@ Dalam tutorial ini, kami membahas cara mengonversi catatan PowerPoint ke dalam f
 Langkah selanjutnya termasuk bereksperimen dengan fitur-fitur Aspose.Slides lainnya atau mengintegrasikannya ke dalam alur kerja Anda yang sudah ada. Cobalah di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Slides?**
-   - Unduh pustaka melalui pip dan atur lingkungan Anda seperti yang dijelaskan.
-2. **Bisakah saya mengonversi beberapa presentasi sekaligus?**
-   - Ya, ulangi melalui file dan terapkan logika konversi ke masing-masing file.
-3. **Bagaimana jika catatan saya tidak muncul dalam PDF?**
-   - Pastikan presentasi Anda benar-benar berisi catatan; jika tidak, catatan tidak akan dikonversi.
-4. **Apakah ada batasan dengan lisensi gratis?**
-   - Uji coba gratis mungkin memiliki batasan penggunaan atau tanda air; pertimbangkan lisensi sementara untuk fungsionalitas penuh selama pengujian.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**
-   - Kelola sumber daya sistem dengan hati-hati dan ikuti tips yang diberikan di bagian Pertimbangan Kinerja.
+
+**Bagaimana cara memulai dengan Aspose.Slides?**  
+Unduh pustaka melalui pip dan atur lingkungan Anda seperti yang dijelaskan.
+
+**Bisakah saya mengonversi beberapa presentasi sekaligus?**  
+Ya, ulangi melalui file dan terapkan logika konversi ke masing-masing file.
+
+**Bagaimana jika catatan saya tidak muncul dalam PDF?**  
+Pastikan presentasi Anda benar-benar berisi catatan; jika tidak, catatan tidak akan dikonversi.
+
+**Apakah ada batasan dengan lisensi gratis?**  
+Uji coba gratis mungkin memiliki batasan penggunaan atau tanda air; pertimbangkan lisensi sementara untuk fungsionalitas penuh selama pengujian.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Slides?**  
+Kelola sumber daya sistem dengan hati-hati dan ikuti tips yang diberikan di bagian Pertimbangan Kinerja.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

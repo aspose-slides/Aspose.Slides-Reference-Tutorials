@@ -171,16 +171,21 @@ För att ytterligare förbättra dina färdigheter:
 Redo att ta nästa steg? Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur klonar jag flera bilder samtidigt?**
-   - Använd en loop för att iterera över önskade bildindex och tillämpa `addClone` för varje.
-2. **Kan jag ändra en klonad bild innan jag lägger till den i en annan presentation?**
-   - Ja, manipulera bilden med Aspose.Slides API-metoder innan kloning.
-3. **Vad händer om mina presentationer är i olika format?**
-   - Säkerställ konsekventa format eller konvertera dem efter behov med hjälp av Aspose.Slides konverteringsfunktioner.
-4. **Finns det en gräns för hur många bilder jag kan klona?**
-   - Den praktiska gränsen dikteras av ditt systems minne och prestandamöjligheter.
-5. **Hur hanterar jag undantag under kloning?**
-   - Använd try-catch-block runt kritiska operationer för att hantera potentiella fel på ett smidigt sätt.
+
+**Hur klonar jag flera bilder samtidigt?**  
+Använd en loop för att iterera över önskade bildindex och tillämpa `addClone` för varje.
+
+**Kan jag ändra en klonad bild innan jag lägger till den i en annan presentation?**  
+Ja, manipulera bilden med Aspose.Slides API-metoder innan kloning.
+
+**Vad händer om mina presentationer är i olika format?**  
+Säkerställ konsekventa format eller konvertera dem efter behov med hjälp av Aspose.Slides konverteringsfunktioner.
+
+**Finns det en gräns för hur många bilder jag kan klona?**  
+Den praktiska gränsen dikteras av ditt systems minne och prestandamöjligheter.
+
+**Hur hanterar jag undantag under kloning?**  
+Använd try-catch-block runt kritiska operationer för att hantera potentiella fel på ett smidigt sätt.
 
 ## Resurser
 - [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

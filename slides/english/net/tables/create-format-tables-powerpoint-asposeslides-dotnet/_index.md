@@ -149,20 +149,20 @@ Next steps include experimenting with different table styles or integrating Aspo
 
 ## FAQ Section
 
-1. **How do I apply conditional formatting to cells in the table?**
-   - Use cell properties and conditions within your loop logic to dynamically format based on content.
+**How do I apply conditional formatting to cells in the table?**  
+Use cell properties and conditions within your loop logic to dynamically format based on content.
 
-2. **Can I export tables to other formats like PDF or Excel?**
-   - Yes, Aspose.Slides supports exporting presentations and their elements into various formats using specific methods provided by the library.
+**Can I export tables to other formats like PDF or Excel?**  
+Yes, Aspose.Slides supports exporting presentations and their elements into various formats using specific methods provided by the library.
 
-3. **What if my table doesn't align properly?**
-   - Double-check column widths and row heights definitions; ensure no overlapping shapes on your slide.
+**What if my table doesn't align properly?**  
+Double-check column widths and row heights definitions; ensure no overlapping shapes on your slide.
 
-4. **Is it possible to merge cells in a table programmatically?**
-   - Yes, you can use the `Merge` method available for cell objects within Aspose.Slides.
+**Is it possible to merge cells in a table programmatically?**  
+Yes, you can use the `Merge` method available for cell objects within Aspose.Slides.
 
-5. **How do I handle large datasets efficiently when populating tables?**
-   - Optimize data retrieval and processing by batching operations or using async methods if supported.
+**How do I handle large datasets efficiently when populating tables?**  
+Optimize data retrieval and processing by batching operations or using async methods if supported.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

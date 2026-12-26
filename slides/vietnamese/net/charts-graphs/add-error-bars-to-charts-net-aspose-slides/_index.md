@@ -134,16 +134,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm thanh lỗi v
 - Tích hợp chức năng này vào các dự án lớn hơn để cải thiện khả năng trình bày dữ liệu một cách linh hoạt.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để áp dụng các loại thanh lỗi khác nhau?**
-   - Bạn có thể thiết lập `ValueType` thành Cố định hoặc Phần trăm dựa trên yêu cầu dữ liệu của bạn.
-3. **Tôi có thể thêm thanh lỗi vào tất cả các loại biểu đồ trong Aspose.Slides không?**
-   - Thanh lỗi thường được hỗ trợ cho biểu đồ đường, biểu đồ phân tán và biểu đồ bong bóng.
-4. **Tôi phải làm gì nếu thanh lỗi không xuất hiện?**
-   - Đảm bảo rằng `IsVisible` được đặt thành đúng và kiểm tra đường dẫn dữ liệu chuỗi của bạn.
-5. **Tôi có thể nhận trợ giúp về các vấn đề liên quan đến Aspose.Slides như thế nào?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để áp dụng các loại thanh lỗi khác nhau?**  
+Bạn có thể thiết lập `ValueType` thành Cố định hoặc Phần trăm dựa trên yêu cầu dữ liệu của bạn.
+
+**Tôi có thể thêm thanh lỗi vào tất cả các loại biểu đồ trong Aspose.Slides không?**  
+Thanh lỗi thường được hỗ trợ cho biểu đồ đường, biểu đồ phân tán và biểu đồ bong bóng.
+
+**Tôi phải làm gì nếu thanh lỗi không xuất hiện?**  
+Đảm bảo rằng `IsVisible` được đặt thành đúng và kiểm tra đường dẫn dữ liệu chuỗi của bạn.
+
+**Tôi có thể nhận trợ giúp về các vấn đề liên quan đến Aspose.Slides như thế nào?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

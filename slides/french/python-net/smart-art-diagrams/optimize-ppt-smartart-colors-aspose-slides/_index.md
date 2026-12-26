@@ -137,16 +137,21 @@ En suivant ce guide, vous avez appris à modifier par programmation le style de 
 Les prochaines étapes incluent l'exploration des autres fonctionnalités d'Aspose.Slides, comme l'ajout d'animations ou la manipulation des transitions entre diapositives. Implémentez cette solution dans votre prochain projet pour en découvrir les avantages par vous-même !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?** 
-   C'est une bibliothèque qui permet la manipulation programmatique des fichiers PowerPoint.
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   Oui, commencez par un essai gratuit pour explorer ses fonctionnalités.
-3. **Comment modifier le style de couleur de plusieurs diapositives ?**
-   Parcourez chaque diapositive et appliquez les modifications comme indiqué dans ce didacticiel.
-4. **Que faire si ma forme SmartArt n'a pas `COLORED_FILL_ACCENT1` ensemble?**
-   Le script vérifie le style de couleur actuel avant de tenter toute modification.
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Slides ?**
-   Visitez le [documentation officielle](https://reference.aspose.com/slides/python-net/) pour des guides complets et des références API.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+C'est une bibliothèque qui permet la manipulation programmatique des fichiers PowerPoint.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, commencez par un essai gratuit pour explorer ses fonctionnalités.
+
+**Comment modifier le style de couleur de plusieurs diapositives ?**  
+Parcourez chaque diapositive et appliquez les modifications comme indiqué dans ce didacticiel.
+
+**Que faire si ma forme SmartArt n'a pas `COLORED_FILL_ACCENT1` ensemble?**  
+Le script vérifie le style de couleur actuel avant de tenter toute modification.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Slides ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/slides/python-net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation:** Explorez les détails en profondeur sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

@@ -119,16 +119,21 @@ Los próximos pasos incluyen explorar otros tipos de gráficos y las funciones a
 **Llamada a la acción:** ¡Pruebe implementar estas técnicas en su próximo proyecto para agilizar el proceso de creación de sus presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo agregar varios gráficos en una sola diapositiva?**
-   - Sí, puede agregar varias instancias de gráficos utilizando métodos similares para posicionarlas según sea necesario.
-2. **¿Aspose.Slides es compatible con todas las versiones .NET?**
-   - Es compatible con .NET Framework y .NET Core. Consulte siempre las notas de compatibilidad en la documentación.
-3. **¿Cómo cambio los tipos de gráficos?**
-   - Utilice diferentes `ChartType` enumeraciones como `Bar`, `Line`, o `Pie`.
-4. **¿Qué pasa si mi archivo de presentación es demasiado grande?**
-   - Optimice reduciendo el número de diapositivas, utilizando menos gráficos y garantizando un uso eficiente de la memoria.
-5. **¿Puede Aspose.Slides manejar archivos complejos de PowerPoint?**
-   - Sí, admite funciones avanzadas como animaciones, transiciones y elementos multimedia.
+
+**¿Puedo agregar varios gráficos en una sola diapositiva?**  
+Sí, puede agregar varias instancias de gráficos utilizando métodos similares para posicionarlas según sea necesario.
+
+**¿Aspose.Slides es compatible con todas las versiones .NET?**  
+Es compatible con .NET Framework y .NET Core. Consulte siempre las notas de compatibilidad en la documentación.
+
+**¿Cómo cambio los tipos de gráficos?**  
+Utilice diferentes `ChartType` enumeraciones como `Bar`, `Line`, o `Pie`.
+
+**¿Qué pasa si mi archivo de presentación es demasiado grande?**  
+Optimice reduciendo el número de diapositivas, utilizando menos gráficos y garantizando un uso eficiente de la memoria.
+
+**¿Puede Aspose.Slides manejar archivos complejos de PowerPoint?**  
+Sí, admite funciones avanzadas como animaciones, transiciones y elementos multimedia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

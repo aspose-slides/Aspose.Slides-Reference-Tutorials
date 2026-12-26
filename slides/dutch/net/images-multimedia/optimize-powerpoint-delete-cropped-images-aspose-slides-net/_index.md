@@ -135,16 +135,20 @@ Je hebt nu geleerd hoe je efficiënt bijgesneden afbeeldingsgebieden uit PowerPo
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een uitgebreide bibliotheek voor het programmatisch beheren van PowerPoint-bestanden in .NET-toepassingen.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, u kunt een gratis proefversie downloaden om de functies te testen, maar er verschijnen dan wel watermerken in de uitvoerbestanden.
-3. **Hoe verwijder ik een watermerk uit mijn presentatie?**
-   - Koop of verkrijg een tijdelijke licentie voor commercieel gebruik waarmee watermerken kunnen worden verwijderd.
-4. **Is Aspose.Slides compatibel met alle versies van .NET?**
-   - Ja, het ondersteunt verschillende .NET-versies. Raadpleeg de officiële documentatie voor meer informatie.
-5. **Wat moet ik doen als `DeletePictureCroppedAreas` geeft null terug?**
-   - Zorg ervoor dat de vorm geldig is `IPictureFrame` en dat er stukken zijn die verwijderd moeten worden.
+**Wat is Aspose.Slides voor .NET?**  
+Een uitgebreide bibliotheek voor het programmatisch beheren van PowerPoint-bestanden in .NET-toepassingen.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, u kunt een gratis proefversie downloaden om de functies te testen, maar er verschijnen dan wel watermerken in de uitvoerbestanden.
+
+**Hoe verwijder ik een watermerk uit mijn presentatie?**  
+Koop of verkrijg een tijdelijke licentie voor commercieel gebruik waarmee watermerken kunnen worden verwijderd.
+
+**Is Aspose.Slides compatibel met alle versies van .NET?**  
+Ja, het ondersteunt verschillende .NET-versies. Raadpleeg de officiële documentatie voor meer informatie.
+
+**Wat moet ik doen als `DeletePictureCroppedAreas` geeft null terug?**  
+Zorg ervoor dat de vorm geldig is `IPictureFrame` en dat er stukken zijn die verwijderd moeten worden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

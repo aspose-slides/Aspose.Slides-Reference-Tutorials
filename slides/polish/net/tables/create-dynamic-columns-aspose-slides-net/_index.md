@@ -138,20 +138,20 @@ Nauczyłeś się, jak dynamicznie dodawać i konfigurować kolumny w tekście pr
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj NuGet lub Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj NuGet lub Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Czy mogę dodać więcej niż trzy kolumny tekstu?**
-   - Tak, dostosuj `format.ColumnCount` do żądanej liczby kolumn.
+**Czy mogę dodać więcej niż trzy kolumny tekstu?**  
+Tak, dostosuj `format.ColumnCount` do żądanej liczby kolumn.
 
-3. **Co zrobić, jeśli tekst nie mieści się w kolumnie?**
-   - Rozważ dostosowanie rozmiaru tekstu lub wymiarów kontenera.
+**Co zrobić, jeśli tekst nie mieści się w kolumnie?**  
+Rozważ dostosowanie rozmiaru tekstu lub wymiarów kontenera.
 
-4. **Czy można dynamicznie zmieniać odstępy między kolumnami?**
-   - Zdecydowanie, zmodyfikuj `format.ColumnSpacing` w zależności od potrzeb różnych układów.
+**Czy można dynamicznie zmieniać odstępy między kolumnami?**  
+Zdecydowanie, zmodyfikuj `format.ColumnSpacing` w zależności od potrzeb różnych układów.
 
-5. **Czy Aspose.Slides można używać w projektach komercyjnych?**
-   - Tak, po uzyskaniu ważnej licencji od Aspose.
+**Czy Aspose.Slides można używać w projektach komercyjnych?**  
+Tak, po uzyskaniu ważnej licencji od Aspose.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

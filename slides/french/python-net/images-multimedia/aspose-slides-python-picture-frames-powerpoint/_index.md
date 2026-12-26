@@ -160,16 +160,20 @@ Prêt à mettre ces connaissances en pratique ? Mettez ces techniques en pratiq
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour manipuler des présentations PowerPoint par programmation.
-2. **Comment installer Aspose.Slides ?**
-   - Utiliser pip : `pip install aspose.slides`.
-3. **Puis-je utiliser Aspose.Slides avec des images de n'importe quelle taille ?**
-   - Oui, mais l’optimisation de la taille des images peut améliorer les performances.
-4. **À quoi servent les décalages d'étirement ?**
-   - Ils ajustent la manière dont une image s'intègre dans les limites d'une forme dans vos diapositives.
-5. **Existe-t-il un support si je rencontre des problèmes ?**
-   - Consultez le forum de la communauté Aspose ou leur documentation officielle pour obtenir de l'aide.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour manipuler des présentations PowerPoint par programmation.
+
+**Comment installer Aspose.Slides ?**  
+Utiliser pip : `pip install aspose.slides`.
+
+**Puis-je utiliser Aspose.Slides avec des images de n'importe quelle taille ?**  
+Oui, mais l’optimisation de la taille des images peut améliorer les performances.
+
+**À quoi servent les décalages d'étirement ?**  
+Ils ajustent la manière dont une image s'intègre dans les limites d'une forme dans vos diapositives.
+
+**Existe-t-il un support si je rencontre des problèmes ?**  
+Consultez le forum de la communauté Aspose ou leur documentation officielle pour obtenir de l'aide.
 
 ## Ressources
 

@@ -138,20 +138,21 @@ Sie haben nun erfolgreich gelernt, wie Sie PowerPoint-Präsentationen mit Aspose
 Bereit für die Konvertierung? Führen Sie diese Schritte aus und erleben Sie, wie sich Ihre Präsentationsfreigabe verändert!
 
 ## FAQ-Bereich
-1. **Welche Formate unterstützt Aspose.Slides außer GIF?**
-   - Aspose.Slides unterstützt den Export in PDF, Bilder (JPEG/PNG), HTML usw.
 
-2. **Kann ich die Qualität des exportierten GIF anpassen?**
-   - Ja, ändern `TransitionFps` für flüssigere Animationen oder ändern Sie die Bildgröße zur Qualitätskontrolle.
+**Welche Formate unterstützt Aspose.Slides außer GIF?**  
+Aspose.Slides unterstützt den Export in PDF, Bilder (JPEG/PNG), HTML usw.
 
-3. **Gibt es eine Begrenzung für die Anzahl der Folien, die konvertiert werden können?**
-   - Die Haupteinschränkung sind die Systemressourcen; größere Präsentationen erfordern möglicherweise mehr Speicher und Verarbeitungsleistung.
+**Kann ich die Qualität des exportierten GIF anpassen?**  
+Ja, ändern `TransitionFps` für flüssigere Animationen oder ändern Sie die Bildgröße zur Qualitätskontrolle.
 
-4. **Wie handhabe ich die Lizenzierung bei Langzeitprojekten?**
-   - Erwägen Sie den Erwerb einer kommerziellen Lizenz von Aspose, um eine unterbrechungsfreie Nutzung ohne Testeinschränkungen sicherzustellen.
+**Gibt es eine Begrenzung für die Anzahl der Folien, die konvertiert werden können?**  
+Die Haupteinschränkung sind die Systemressourcen; größere Präsentationen erfordern möglicherweise mehr Speicher und Verarbeitungsleistung.
 
-5. **Kann diese Funktion in Webanwendungen verwendet werden?**
-   - Ja, integrieren Sie es in ASP.NET oder andere .NET-basierte Webdienste.
+**Wie handhabe ich die Lizenzierung bei Langzeitprojekten?**  
+Erwägen Sie den Erwerb einer kommerziellen Lizenz von Aspose, um eine unterbrechungsfreie Nutzung ohne Testeinschränkungen sicherzustellen.
+
+**Kann diese Funktion in Webanwendungen verwendet werden?**  
+Ja, integrieren Sie es in ASP.NET oder andere .NET-basierte Webdienste.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

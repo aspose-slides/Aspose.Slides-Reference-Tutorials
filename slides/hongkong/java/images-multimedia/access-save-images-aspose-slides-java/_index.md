@@ -154,16 +154,21 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 下一步可能包括探索 Aspose.Slides 的更多高級功能或將這些圖像處理功能整合到更大的項目中。嘗試不同的場景來加深您的理解和應用技能。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Java？**
-   - 請按照本指南中提供的 Maven/Gradle 設定說明進行操作。
-2. **儲存影像時可以調整影像品質嗎？**
-   - 是的，使用 `qualityLevel` 參數設定您想要的 JPEG 質量，範圍從 0 到 100。
-3. **如果我的簡報檔案無法正確載入怎麼辦？**
-   - 驗證檔案路徑並確保您的應用程式具有該目錄的讀取權限。
-4. **如何有效率地處理大型簡報？**
-   - 考慮透過及時處理物件和調整影像品質設定來優化記憶體使用。
-5. **在哪裡可以找到有關 Aspose.Slides 功能的更多文件？**
-   - 訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南。
+
+**如何安裝 Aspose.Slides for Java？**  
+請按照本指南中提供的 Maven/Gradle 設定說明進行操作。
+
+**儲存影像時可以調整影像品質嗎？**  
+是的，使用 `qualityLevel` 參數設定您想要的 JPEG 質量，範圍從 0 到 100。
+
+**如果我的簡報檔案無法正確載入怎麼辦？**  
+驗證檔案路徑並確保您的應用程式具有該目錄的讀取權限。
+
+**如何有效率地處理大型簡報？**  
+考慮透過及時處理物件和調整影像品質設定來優化記憶體使用。
+
+**在哪裡可以找到有關 Aspose.Slides 功能的更多文件？**  
+訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)

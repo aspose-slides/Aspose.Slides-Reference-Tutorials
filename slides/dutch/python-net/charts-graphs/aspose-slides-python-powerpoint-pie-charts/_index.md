@@ -195,12 +195,14 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een cirkeldiagram in Power
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een proeflicentie of de mogelijkheden ervan evalueren voordat u tot aankoop overgaat.
-3. **Welke andere diagramtypen kan ik maken?**
-   - Met Aspose.Slides kunt u naast cirkeldiagrammen ook staafdiagrammen, lijndiagrammen, spreidingsdiagrammen en meer maken.
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een proeflicentie of de mogelijkheden ervan evalueren voordat u tot aankoop overgaat.
+
+**Welke andere diagramtypen kan ik maken?**  
+Met Aspose.Slides kunt u naast cirkeldiagrammen ook staafdiagrammen, lijndiagrammen, spreidingsdiagrammen en meer maken.
 
 ## Aanbevelingen voor trefwoorden
 - "Aspose.Slides voor Python"

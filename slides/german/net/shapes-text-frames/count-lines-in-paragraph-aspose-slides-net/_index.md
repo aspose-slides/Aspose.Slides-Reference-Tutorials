@@ -134,20 +134,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösung in Ihrem nächsten Pro
 
 ## FAQ-Bereich
 
-1. **Was bedeutet `GetLinesCount()` Tun?**
-   - Es gibt die Anzahl der Zeilen innerhalb eines Absatzes zurück, basierend auf der aktuellen Textrahmengröße und Formatierung.
+**Was bedeutet `GetLinesCount()` Tun?**  
+Es gibt die Anzahl der Zeilen innerhalb eines Absatzes zurück, basierend auf der aktuellen Textrahmengröße und Formatierung.
 
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern, um alle Funktionen zu erkunden.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern, um alle Funktionen zu erkunden.
 
-3. **Wie ändere ich die Folienabmessungen?**
-   - Passen Sie die Breiten- und Höheneigenschaften Ihrer Form- oder Folienobjekte innerhalb der Präsentation an.
+**Wie ändere ich die Folienabmessungen?**  
+Passen Sie die Breiten- und Höheneigenschaften Ihrer Form- oder Folienobjekte innerhalb der Präsentation an.
 
-4. **Was soll ich tun, wenn die Zeilenanzahl falsch ist?**
-   - Überprüfen Sie die Textformatierung, beispielsweise Schriftgröße und Absatzabstand, da diese die Berechnung der Zeilen beeinflussen können.
+**Was soll ich tun, wenn die Zeilenanzahl falsch ist?**  
+Überprüfen Sie die Textformatierung, beispielsweise Schriftgröße und Absatzabstand, da diese die Berechnung der Zeilen beeinflussen können.
 
-5. **Ist Aspose.Slides mit allen .NET-Versionen kompatibel?**
-   - Ja, es unterstützt eine breite Palette von .NET-Frameworks, einschließlich .NET Core und .NET 5+.
+**Ist Aspose.Slides mit allen .NET-Versionen kompatibel?**  
+Ja, es unterstützt eine breite Palette von .NET-Frameworks, einschließlich .NET Core und .NET 5+.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

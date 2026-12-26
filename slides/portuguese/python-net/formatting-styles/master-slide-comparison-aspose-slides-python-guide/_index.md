@@ -127,20 +127,20 @@ Pronto para implementar esta solução em seus projetos? Experimente hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **O que é um slide mestre?**
-   - Um slide mestre serve como modelo para todos os slides de uma apresentação, definindo elementos comuns, como fontes e planos de fundo.
+**O que é um slide mestre?**  
+Um slide mestre serve como modelo para todos os slides de uma apresentação, definindo elementos comuns, como fontes e planos de fundo.
 
-2. **Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Use o processamento em lote e garanta memória de sistema adequada para gerenciar arquivos grandes de forma eficaz.
+**Como lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Use o processamento em lote e garanta memória de sistema adequada para gerenciar arquivos grandes de forma eficaz.
 
-3. **Posso comparar slides diferentes do slide mestre?**
-   - Sim, você pode modificar o script para comparar slides regulares acessando `presentation1.slides` em vez de `masters`.
+**Posso comparar slides diferentes do slide mestre?**  
+Sim, você pode modificar o script para comparar slides regulares acessando `presentation1.slides` em vez de `masters`.
 
-4. **O que devo fazer se meu arquivo de licença não for reconhecido?**
-   - Certifique-se de que o caminho para o arquivo de licença no código esteja correto e que ele esteja em um diretório seguro.
+**O que devo fazer se meu arquivo de licença não for reconhecido?**  
+Certifique-se de que o caminho para o arquivo de licença no código esteja correto e que ele esteja em um diretório seguro.
 
-5. **O Aspose.Slides é compatível com todas as versões do Python?**
-   - Funciona melhor com Python 3.6 ou mais recente, mas a compatibilidade pode variar; sempre verifique a documentação mais recente para obter detalhes.
+**O Aspose.Slides é compatível com todas as versões do Python?**  
+Funciona melhor com Python 3.6 ou mais recente, mas a compatibilidade pode variar; sempre verifique a documentação mais recente para obter detalhes.
 
 ## Recursos
 

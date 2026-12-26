@@ -146,16 +146,20 @@ Ontdek andere functies van Aspose.Slides om uw presentaties verder te personalis
 
 ## FAQ-sectie
 
-1. **Wat is de beste Python-versie voor het gebruik van Aspose.Slides?**
-   - Voor compatibiliteit wordt Python 3.6 of later aanbevolen.
-2. **Kan ik grafieken animeren in bestaande PowerPoint-bestanden?**
-   - Ja, u kunt bestaande presentaties laden en wijzigen zoals in deze tutorial wordt getoond.
-3. **Hoe verkrijg ik een licentie voor Aspose.Slides?**
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) of koop een volledige licentie via hun site.
-4. **Wat als mijn grafiek niet de eerste vorm op de dia is?**
-   - Pas de `shapes` index om uw specifieke grafiek te targeten.
-5. **Hoe ga ik om met fouten tijdens de animatie?**
-   - Zorg ervoor dat uw paden en indices correct zijn en raadpleeg de Aspose-documentatie voor tips voor probleemoplossing.
+**Wat is de beste Python-versie voor het gebruik van Aspose.Slides?**  
+Voor compatibiliteit wordt Python 3.6 of later aanbevolen.
+
+**Kan ik grafieken animeren in bestaande PowerPoint-bestanden?**  
+Ja, u kunt bestaande presentaties laden en wijzigen zoals in deze tutorial wordt getoond.
+
+**Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) of koop een volledige licentie via hun site.
+
+**Wat als mijn grafiek niet de eerste vorm op de dia is?**  
+Pas de `shapes` index om uw specifieke grafiek te targeten.
+
+**Hoe ga ik om met fouten tijdens de animatie?**  
+Zorg ervoor dat uw paden en indices correct zijn en raadpleeg de Aspose-documentatie voor tips voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

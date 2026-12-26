@@ -139,20 +139,20 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Ikuti petunjuk instalasi yang disediakan di atas menggunakan .NET CLI, Konsol Manajer Paket, atau NuGet UI.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Ikuti petunjuk instalasi yang disediakan di atas menggunakan .NET CLI, Konsol Manajer Paket, atau NuGet UI.
 
-3. **Dapatkah saya menggunakan kode ini dengan versi .NET mana pun?**
-   - Ya, tetapi pastikan kompatibilitas dengan kerangka kerja target proyek Anda.
+**Dapatkah saya menggunakan kode ini dengan versi .NET mana pun?**  
+Ya, tetapi pastikan kompatibilitas dengan kerangka kerja target proyek Anda.
 
-4. **Bagaimana jika tabel saya tidak berada dalam bentuk pertama pada slide?**
-   - Sesuaikan indeks di `pres.Slides[0].Shapes` untuk menunjuk ke bentuk yang benar.
+**Bagaimana jika tabel saya tidak berada dalam bentuk pertama pada slide?**  
+Sesuaikan indeks di `pres.Slides[0].Shapes` untuk menunjuk ke bentuk yang benar.
 
-5. **Bagaimana cara menangani tabel yang tersebar di beberapa slide?**
-   - Ulangi setiap slide dan terapkan logika yang sama untuk mengidentifikasi sel yang digabungkan.
+**Bagaimana cara menangani tabel yang tersebar di beberapa slide?**  
+Ulangi setiap slide dan terapkan logika yang sama untuk mengidentifikasi sel yang digabungkan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

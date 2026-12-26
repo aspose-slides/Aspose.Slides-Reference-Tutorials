@@ -141,16 +141,21 @@ Anda kini telah mempelajari cara membuat presentasi PowerPoint yang menampilkan 
 Cobalah menerapkan teknik ini dalam proyek presentasi Anda berikutnya!
 
 ## Bagian FAQ
-1. **Dapatkah saya menerapkan batas bulat ke semua jenis bagan?**
-   - Ya, itu `has_rounded_corners` properti berlaku untuk berbagai jenis bagan yang didukung oleh Aspose.Slides.
-2. **Bagaimana jika bagan saya tidak ditampilkan dengan sudut membulat seperti yang diharapkan?**
-   - Pastikan Anda telah mengatur format baris dengan benar dan versi Aspose.Slides Anda mendukung fitur ini.
-3. **Bagaimana cara mengintegrasikan Aspose.Slides ke dalam proyek Python yang ada?**
-   - Instal melalui pip dan impor dalam file proyek Anda untuk mulai memanfaatkan fitur-fiturnya.
-4. **Apakah diperlukan lisensi untuk menggunakan Aspose.Slides dalam produksi?**
-   - Meskipun Anda dapat menggunakan perpustakaan dalam mode uji coba, lisensi yang dibeli atau sementara direkomendasikan untuk fungsionalitas penuh tanpa batasan.
-5. **Apa sajakah opsi penyesuaian lanjutan untuk bagan di Aspose.Slides?**
-   - Jelajahi properti seperti `fill_format` Dan `line_format` untuk penyesuaian yang lebih mendalam melampaui batas bulat.
+
+**Dapatkah saya menerapkan batas bulat ke semua jenis bagan?**  
+Ya, itu `has_rounded_corners` properti berlaku untuk berbagai jenis bagan yang didukung oleh Aspose.Slides.
+
+**Bagaimana jika bagan saya tidak ditampilkan dengan sudut membulat seperti yang diharapkan?**  
+Pastikan Anda telah mengatur format baris dengan benar dan versi Aspose.Slides Anda mendukung fitur ini.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides ke dalam proyek Python yang ada?**  
+Instal melalui pip dan impor dalam file proyek Anda untuk mulai memanfaatkan fitur-fiturnya.
+
+**Apakah diperlukan lisensi untuk menggunakan Aspose.Slides dalam produksi?**  
+Meskipun Anda dapat menggunakan perpustakaan dalam mode uji coba, lisensi yang dibeli atau sementara direkomendasikan untuk fungsionalitas penuh tanpa batasan.
+
+**Apa sajakah opsi penyesuaian lanjutan untuk bagan di Aspose.Slides?**  
+Jelajahi properti seperti `fill_format` Dan `line_format` untuk penyesuaian yang lebih mendalam melampaui batas bulat.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

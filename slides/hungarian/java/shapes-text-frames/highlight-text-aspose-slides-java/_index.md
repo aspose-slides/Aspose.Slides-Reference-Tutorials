@@ -155,16 +155,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides for 
 - Integrálja az Aspose.Slides-t meglévő Java alkalmazásokba az automatikus jelentéskészítéshez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre, módosítsanak és konvertáljanak programozottan különböző nyelveken, beleértve a Javát is.
-2. **Használhatom az Aspose.Slides-t más fájlformátumokkal?**
-   - Igen, támogatja a PPTX fájlokat, PPT-t, PDF-et, ODP-t és egyebeket.
-3. **Van ingyenes verziója az Aspose.Slides-nak?**
-   - Kezdésként ideiglenes, funkciókorlátozások nélküli licenccel tesztelheti a szolgáltatást.
-4. **Hogyan javíthatom ki az Aspose.Slides gyakori hibáit?**
-   - Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/slides/11) más fejlesztők tapasztalataiból származó megoldásokért és tippekért.
-5. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, teljesítményre van optimalizálva; érdemes megfontolni a bevált gyakorlatokat, például a try-with-resources használatát a memóriakezeléshez.
+
+**Mi az Aspose.Slides?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre, módosítsanak és konvertáljanak programozottan különböző nyelveken, beleértve a Javát is.
+
+**Használhatom az Aspose.Slides-t más fájlformátumokkal?**  
+Igen, támogatja a PPTX fájlokat, PPT-t, PDF-et, ODP-t és egyebeket.
+
+**Van ingyenes verziója az Aspose.Slides-nak?**  
+Kezdésként ideiglenes, funkciókorlátozások nélküli licenccel tesztelheti a szolgáltatást.
+
+**Hogyan javíthatom ki az Aspose.Slides gyakori hibáit?**  
+Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/slides/11) más fejlesztők tapasztalataiból származó megoldásokért és tippekért.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, teljesítményre van optimalizálva; érdemes megfontolni a bevált gyakorlatokat, például a try-with-resources használatát a memóriakezeléshez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

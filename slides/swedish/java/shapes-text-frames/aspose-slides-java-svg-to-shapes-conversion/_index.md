@@ -124,16 +124,22 @@ När du arbetar med Aspose.Slides, tänk på dessa tips för att optimera presta
 ## Slutsats
 Genom att följa den här guiden har du lärt dig hur du konverterar SVG-bilder till grupper av former med hjälp av Aspose.Slides för Java. Denna funktion öppnar upp nya möjligheter för att skapa dynamiska och engagerande presentationer. För att fördjupa din förståelse kan du utforska ytterligare funktioner som erbjuds av Aspose.Slides och experimentera med att integrera dessa tekniker i mer komplexa projekt.
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Det är ett kraftfullt bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer i Java.
-2. **Hur börjar jag med att konvertera SVG-filer till former?**
-   - Följ installations- och implementeringsstegen som beskrivs i den här guiden.
-3. **Kan jag använda Aspose.Slides med andra Java-ramverk?**
-   - Ja, den är kompatibel med de flesta Java-baserade utvecklingsmiljöer.
-4. **Vilka är några begränsningar med att använda Aspose.Slides för Java?**
-   - Licens krävs för åtkomst till alla funktioner; prestandan kan variera beroende på systemresurser.
-5. **Hur kan jag felsöka vanliga problem i konverteringsprocessen?**
-   - Säkerställ att sökvägar och objekttyper är korrekta och använd felsökningsverktyg för att spåra fel.
+
+**Vad är Aspose.Slides för Java?**  
+Det är ett kraftfullt bibliotek som möjliggör programmatisk manipulation av PowerPoint-presentationer i Java.
+
+**Hur börjar jag med att konvertera SVG-filer till former?**  
+Följ installations- och implementeringsstegen som beskrivs i den här guiden.
+
+**Kan jag använda Aspose.Slides med andra Java-ramverk?**  
+Ja, den är kompatibel med de flesta Java-baserade utvecklingsmiljöer.
+
+**Vilka är några begränsningar med att använda Aspose.Slides för Java?**  
+Licens krävs för åtkomst till alla funktioner; prestandan kan variera beroende på systemresurser.
+
+**Hur kan jag felsöka vanliga problem i konverteringsprocessen?**  
+Säkerställ att sökvägar och objekttyper är korrekta och använd felsökningsverktyg för att spåra fel.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner:** [Senaste utgåvorna](https://releases.aspose.com/slides/java/)

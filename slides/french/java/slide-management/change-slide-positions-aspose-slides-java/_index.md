@@ -146,20 +146,20 @@ Prêt à essayer ? Commencez à expérimenter vos projets dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Que faire si je rencontre une erreur de chemin de fichier ?**
-   - Vérifiez que vos chemins de répertoire sont corrects et accessibles par votre application.
+**Que faire si je rencontre une erreur de chemin de fichier ?**  
+Vérifiez que vos chemins de répertoire sont corrects et accessibles par votre application.
 
-2. **Puis-je modifier plusieurs diapositives à la fois ?**
-   - Oui, parcourez la collection de diapositives pour ajuster plusieurs diapositives en séquence.
+**Puis-je modifier plusieurs diapositives à la fois ?**  
+Oui, parcourez la collection de diapositives pour ajuster plusieurs diapositives en séquence.
 
-3. **Comment puis-je annuler les modifications apportées aux positions des diapositives ?**
-   - Enregistrez une sauvegarde de votre présentation originale avant d’apporter des modifications.
+**Comment puis-je annuler les modifications apportées aux positions des diapositives ?**  
+Enregistrez une sauvegarde de votre présentation originale avant d’apporter des modifications.
 
-4. **Quelles sont les alternatives à Aspose.Slides pour Java ?**
-   - Pensez à Apache POI ou JSlideShow, mais notez qu’ils peuvent manquer de fonctionnalités complètes.
+**Quelles sont les alternatives à Aspose.Slides pour Java ?**  
+Pensez à Apache POI ou JSlideShow, mais notez qu’ils peuvent manquer de fonctionnalités complètes.
 
-5. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - La bibliothèque propose une version d'essai avec des limitations ; un achat est requis pour bénéficier de toutes les fonctionnalités.
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+La bibliothèque propose une version d'essai avec des limitations ; un achat est requis pour bénéficier de toutes les fonctionnalités.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

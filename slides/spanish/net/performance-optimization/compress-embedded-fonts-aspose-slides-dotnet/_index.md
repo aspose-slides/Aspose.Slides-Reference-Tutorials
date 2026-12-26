@@ -120,16 +120,21 @@ Esta guía muestra cómo comprimir fuentes incrustadas con Aspose.Slides para .N
 ¿Listo para optimizar aún más? Experimenta con diferentes presentaciones y optimiza tu flujo de trabajo.
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides .NET?**
-   - Es una potente biblioteca para administrar presentaciones de PowerPoint en aplicaciones .NET, que permite la manipulación de contenido, diapositivas y recursos integrados como fuentes.
-2. **¿Cómo la compresión de fuentes mejora el rendimiento de una presentación?**
-   - Al reducir el tamaño del archivo, mejora los tiempos de carga y garantiza la compatibilidad entre dispositivos con almacenamiento limitado.
-3. **¿Puedo comprimir fuentes en archivos PDF usando Aspose.Slides .NET?**
-   - Si bien Aspose.Slides es para archivos de PowerPoint, considere Aspose.PDF para tareas similares con documentos PDF.
-4. **¿La compresión de fuentes no tiene pérdidas?**
-   - Sí, la calidad de las fuentes permanece intacta; solo cambia su método de almacenamiento para reducir el tamaño.
-5. **¿Cuáles son algunos problemas comunes al comprimir fuentes?**
-   - Las rutas de archivo incorrectas o las versiones de biblioteca desactualizadas pueden causar errores. Revise siempre su configuración y asegúrese de tener las últimas actualizaciones.
+
+**¿Para qué se utiliza Aspose.Slides .NET?**  
+Es una potente biblioteca para administrar presentaciones de PowerPoint en aplicaciones .NET, que permite la manipulación de contenido, diapositivas y recursos integrados como fuentes.
+
+**¿Cómo la compresión de fuentes mejora el rendimiento de una presentación?**  
+Al reducir el tamaño del archivo, mejora los tiempos de carga y garantiza la compatibilidad entre dispositivos con almacenamiento limitado.
+
+**¿Puedo comprimir fuentes en archivos PDF usando Aspose.Slides .NET?**  
+Si bien Aspose.Slides es para archivos de PowerPoint, considere Aspose.PDF para tareas similares con documentos PDF.
+
+**¿La compresión de fuentes no tiene pérdidas?**  
+Sí, la calidad de las fuentes permanece intacta; solo cambia su método de almacenamiento para reducir el tamaño.
+
+**¿Cuáles son algunos problemas comunes al comprimir fuentes?**  
+Las rutas de archivo incorrectas o las versiones de biblioteca desactualizadas pueden causar errores. Revise siempre su configuración y asegúrese de tener las últimas actualizaciones.
 
 ## Recursos
 - [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -190,20 +190,20 @@ Artık Aspose.Slides for Java kullanarak metin sütunlarını nasıl yapılandı
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for Java'yı diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   Evet, Aspose .NET ve C++ da dahil olmak üzere birçok dil için kütüphaneler sağlar.
+**Aspose.Slides for Java'yı diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET ve C++ da dahil olmak üzere birçok dil için kütüphaneler sağlar.
 
-2. **Sunumlarda metin sütunlarının temel kullanımları nelerdir?**
-   Metin sütunları, içeriğin tek bir slaytta düzgün bir şekilde düzenlenmesine yardımcı olur, böylece verilerin okunmasını ve net bir şekilde sunulmasını kolaylaştırır.
+**Sunumlarda metin sütunlarının temel kullanımları nelerdir?**  
+Metin sütunları, içeriğin tek bir slaytta düzgün bir şekilde düzenlenmesine yardımcı olur, böylece verilerin okunmasını ve net bir şekilde sunulmasını kolaylaştırır.
 
-3. **Sorun yaşarsam nasıl destek alabilirim?**
-   Ziyaret etmek [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya doğrudan Aspose ile iletişime geçmek için [destek sayfası](https://purchase.aspose.com/support).
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret etmek [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya doğrudan Aspose ile iletişime geçmek için [destek sayfası](https://purchase.aspose.com/support).
 
-4. **Bir metin çerçevesine koyabileceğim sütun sayısının bir sınırı var mı?**
-   Pratik sınırlamalar özel kullanım durumunuza bağlı olsa da, kütüphane birden fazla sütunu verimli bir şekilde işler.
+**Bir metin çerçevesine koyabileceğim sütun sayısının bir sınırı var mı?**  
+Pratik sınırlamalar özel kullanım durumunuza bağlı olsa da, kütüphane birden fazla sütunu verimli bir şekilde işler.
 
-5. **Aspose.Slides kütüphane sürümümü nasıl güncellerim?**
-   En son sürüme sahip olduğunuzdan emin olmak için Maven veya Gradle için yukarıdaki kurulum adımlarını izleyin [Aspose sürümleri](https://releases.aspose.com/slides/java/).
+**Aspose.Slides kütüphane sürümümü nasıl güncellerim?**  
+En son sürüme sahip olduğunuzdan emin olmak için Maven veya Gradle için yukarıdaki kurulum adımlarını izleyin [Aspose sürümleri](https://releases.aspose.com/slides/java/).
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/).

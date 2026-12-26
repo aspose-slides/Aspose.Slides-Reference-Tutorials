@@ -195,13 +195,17 @@ Genom att följa den här handledningen har du lärt dig hur du lägger till och
 
 ## FAQ-sektion
 
-1. **Kan jag bädda in PDF-filer med Aspose.Slides?**
-   - Ja, genom att följa liknande steg som för att bädda in Excel- eller Word-dokument.
-2. **Hur hanterar jag stora presentationer med många OLE-objekt?**
-   - Optimera din kod för minneshantering och överväg att dela upp presentationen om det behövs.
-3. **Vilka filformat stöds för inbäddning av OLE-objekt?**
-   - Aspose.Slides stöder en mängd olika filformat, inklusive Excel, Word, PDF och mer.
-4. **Är det möjligt att redigera inbäddade dokument direkt i PowerPoint?**
-   - Även om du kan interagera med det inbäddade dokumentet kräver redigering att du öppnar det ursprungliga filformatet.
-5. **Kan jag använda Aspose.Slides för .NET utan licens?**
-   - Du kan prova det med begränsningar; att skaffa en licens tar bort vattenstämplar och låser upp full funktionalitet.
+**Kan jag bädda in PDF-filer med Aspose.Slides?**  
+Ja, genom att följa liknande steg som för att bädda in Excel- eller Word-dokument.
+
+**Hur hanterar jag stora presentationer med många OLE-objekt?**  
+Optimera din kod för minneshantering och överväg att dela upp presentationen om det behövs.
+
+**Vilka filformat stöds för inbäddning av OLE-objekt?**  
+Aspose.Slides stöder en mängd olika filformat, inklusive Excel, Word, PDF och mer.
+
+**Är det möjligt att redigera inbäddade dokument direkt i PowerPoint?**  
+Även om du kan interagera med det inbäddade dokumentet kräver redigering att du öppnar det ursprungliga filformatet.
+
+**Kan jag använda Aspose.Slides för .NET utan licens?**  
+Du kan prova det med begränsningar; att skaffa en licens tar bort vattenstämplar och låser upp full funktionalitet.

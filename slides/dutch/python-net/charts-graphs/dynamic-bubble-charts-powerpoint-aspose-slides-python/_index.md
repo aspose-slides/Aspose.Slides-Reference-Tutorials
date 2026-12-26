@@ -141,20 +141,20 @@ Klaar om verder te gaan? Ontdek extra grafiektypen of personaliseer je presentat
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor Python gebruikt?**
-   - Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken, wijzigen en converteren.
+**Waarvoor wordt Aspose.Slides voor Python gebruikt?**  
+Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken, wijzigen en converteren.
 
-2. **Hoe pas ik de bubbelgrootte aan tot meer dan 150%?**
-   - Pas de `bubble_size_scale` Wijzig de waarde van uw eigendom binnen redelijke grenzen om de leesbaarheid te behouden.
+**Hoe pas ik de bubbelgrootte aan tot meer dan 150%?**  
+Pas de `bubble_size_scale` Wijzig de waarde van uw eigendom binnen redelijke grenzen om de leesbaarheid te behouden.
 
-3. **Kan Aspose.Slides grote datasets efficiënt verwerken?**
-   - Ja, met de juiste optimalisatie en structuur kan het op effectieve wijze grote hoeveelheden data beheren.
+**Kan Aspose.Slides grote datasets efficiënt verwerken?**  
+Ja, met de juiste optimalisatie en structuur kan het op effectieve wijze grote hoeveelheden data beheren.
 
-4. **Waar kan ik meer grafiektypen vinden die door Aspose.Slides worden ondersteund?**
-   - Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor een uitgebreide lijst met grafiekopties.
+**Waar kan ik meer grafiektypen vinden die door Aspose.Slides worden ondersteund?**  
+Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor een uitgebreide lijst met grafiekopties.
 
-5. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**
-   - Controleer het bestandspad en de machtigingen en zorg dat u over de vereiste schrijftoegang voor uw directory beschikt.
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Controleer het bestandspad en de machtigingen en zorg dat u over de vereiste schrijftoegang voor uw directory beschikt.
 
 ## Bronnen
 

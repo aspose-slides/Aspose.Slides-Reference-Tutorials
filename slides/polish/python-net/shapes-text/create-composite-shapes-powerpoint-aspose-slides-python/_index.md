@@ -125,16 +125,21 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z innymi fun
 **Następne kroki**Spróbuj zastosować tę technikę w jednym ze swoich nadchodzących projektów. Eksperymentuj z różnymi konfiguracjami ścieżek, aby odkryć kreatywne możliwości!
 
 ## Sekcja FAQ
-1. **Czym jest kompozytowy kształt niestandardowy?**
-   - Kształt złożony łączy w sobie wiele ścieżek geometrycznych w jedną, ujednoliconą formę, umożliwiając tworzenie skomplikowanych projektów.
-2. **Czy mogę używać Aspose.Slides dla języka Python bez licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje. Aby uzyskać pełną funkcjonalność, rozważ nabycie licencji tymczasowej lub stałej.
-3. **Jak dodać animacje do moich kształtów?**
-   - Aspose.Slides obsługuje animacje poprzez swoje API animacji. Zapoznaj się z dokumentacją, aby uzyskać szczegółowe informacje.
-4. **Czy można eksportować prezentacje utworzone w Aspose.Slides do innych formatów?**
-   - Tak, Aspose.Slides obsługuje eksportowanie do różnych formatów, takich jak PDF i PNG.
-5. **Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**
-   - Sprawdź, czy ścieżka do katalogu jest prawidłowa i czy masz uprawnienia do zapisu w określonym folderze.
+
+**Czym jest kompozytowy kształt niestandardowy?**  
+Kształt złożony łączy w sobie wiele ścieżek geometrycznych w jedną, ujednoliconą formę, umożliwiając tworzenie skomplikowanych projektów.
+
+**Czy mogę używać Aspose.Slides dla języka Python bez licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje. Aby uzyskać pełną funkcjonalność, rozważ nabycie licencji tymczasowej lub stałej.
+
+**Jak dodać animacje do moich kształtów?**  
+Aspose.Slides obsługuje animacje poprzez swoje API animacji. Zapoznaj się z dokumentacją, aby uzyskać szczegółowe informacje.
+
+**Czy można eksportować prezentacje utworzone w Aspose.Slides do innych formatów?**  
+Tak, Aspose.Slides obsługuje eksportowanie do różnych formatów, takich jak PDF i PNG.
+
+**Co zrobić, jeśli moja prezentacja nie zapisuje się prawidłowo?**  
+Sprawdź, czy ścieżka do katalogu jest prawidłowa i czy masz uprawnienia do zapisu w określonym folderze.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

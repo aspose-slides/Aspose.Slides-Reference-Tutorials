@@ -122,16 +122,21 @@ def render_emoji_to_pdf():
 準備好嘗試了嗎？今天就在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 在您的終端機或命令提示字元中。
-2. **使用 Aspose.Slides 可以轉換哪些檔案格式？**
-   - 主要為 PowerPoint 檔案（PPTX），可選擇匯出為 PDF、影像格式等。
-3. **轉換為 PDF 時，我可以在簡報中使用表情符號嗎？**
-   - 是的，Aspose.Slides 在轉換過程中無縫處理表情符號渲染。
-4. **我需要付費許可證才能使用基本功能嗎？**
-   - 您可以嘗試存取權限有限的免費試用版；需要購買才能獲得完整功能。
-5. **如果輸出的 PDF 無法正確顯示表情符號怎麼辦？**
-   - 確保您的 Aspose.Slides 庫是最新的，並驗證您是否設定了正確的儲存格式。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 在您的終端機或命令提示字元中。
+
+**使用 Aspose.Slides 可以轉換哪些檔案格式？**  
+主要為 PowerPoint 檔案（PPTX），可選擇匯出為 PDF、影像格式等。
+
+**轉換為 PDF 時，我可以在簡報中使用表情符號嗎？**  
+是的，Aspose.Slides 在轉換過程中無縫處理表情符號渲染。
+
+**我需要付費許可證才能使用基本功能嗎？**  
+您可以嘗試存取權限有限的免費試用版；需要購買才能獲得完整功能。
+
+**如果輸出的 PDF 無法正確顯示表情符號怎麼辦？**  
+確保您的 Aspose.Slides 庫是最新的，並驗證您是否設定了正確的儲存格式。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

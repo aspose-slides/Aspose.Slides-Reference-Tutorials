@@ -118,16 +118,21 @@ Agora você domina a conversão de apresentações do PowerPoint em GIFs animado
 Os próximos passos incluem explorar mais recursos do Aspose.Slides ou integrar essa funcionalidade a outros sistemas que você usa. Experimente implementar sua própria solução e veja como ela pode transformar a maneira como você lida com apresentações!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?**
-   - Uma biblioteca para manipular apresentações do PowerPoint programaticamente.
-2. **Posso personalizar a taxa de quadros do meu GIF?**
-   - Sim, configurando `gif_options.transition_fps`.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize as configurações e garanta que seu sistema tenha recursos adequados.
-4. **Quais são alguns casos de uso para esse recurso de conversão?**
-   - Criação de conteúdo de marketing, materiais de treinamento, demonstrações de produtos.
-5. **Onde posso encontrar mais informações sobre o Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
+
+**O que é Aspose.Slides para Python?**  
+Uma biblioteca para manipular apresentações do PowerPoint programaticamente.
+
+**Posso personalizar a taxa de quadros do meu GIF?**  
+Sim, configurando `gif_options.transition_fps`.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize as configurações e garanta que seu sistema tenha recursos adequados.
+
+**Quais são alguns casos de uso para esse recurso de conversão?**  
+Criação de conteúdo de marketing, materiais de treinamento, demonstrações de produtos.
+
+**Onde posso encontrar mais informações sobre o Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

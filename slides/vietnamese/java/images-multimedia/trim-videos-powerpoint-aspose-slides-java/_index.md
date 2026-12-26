@@ -164,20 +164,20 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm ca
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
 
-2. **Làm thế nào tôi có thể tích hợp video vào bài thuyết trình của mình bằng Aspose.Slides?**
-   - Thực hiện theo các bước được nêu để thêm và cắt nội dung video một cách liền mạch.
+**Làm thế nào tôi có thể tích hợp video vào bài thuyết trình của mình bằng Aspose.Slides?**  
+Thực hiện theo các bước được nêu để thêm và cắt nội dung video một cách liền mạch.
 
-3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều nền tảng bao gồm .NET, C++, Python, v.v.
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều nền tảng bao gồm .NET, C++, Python, v.v.
 
-4. **Một số vấn đề thường gặp khi thêm video là gì?**
-   - Đường dẫn tệp không chính xác hoặc định dạng không được hỗ trợ có thể dẫn đến lỗi; hãy luôn kiểm tra những điều này trước.
+**Một số vấn đề thường gặp khi thêm video là gì?**  
+Đường dẫn tệp không chính xác hoặc định dạng không được hỗ trợ có thể dẫn đến lỗi; hãy luôn kiểm tra những điều này trước.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất thuyết trình với Aspose.Slides?**
-   - Sử dụng các tệp video nén và quản lý bộ nhớ hiệu quả bằng cách sắp xếp các đối tượng một cách hợp lý.
+**Làm thế nào để tối ưu hóa hiệu suất thuyết trình với Aspose.Slides?**  
+Sử dụng các tệp video nén và quản lý bộ nhớ hiệu quả bằng cách sắp xếp các đối tượng một cách hợp lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

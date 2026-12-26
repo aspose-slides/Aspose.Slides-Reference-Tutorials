@@ -159,16 +159,20 @@ Pronti a provarci? Implementate queste tecniche nel vostro prossimo progetto di 
 
 ## Sezione FAQ
 
-1. **Come posso iniziare a usare Aspose.Slides?**
-   - Installa la libreria tramite pip ed esplora la [documentazione](https://reference.aspose.com/slides/python-net/).
-2. **Posso usare formati immagine diversi per i punti elenco?**
-   - Sì, a patto che siano supportati da PowerPoint.
-3. **Cosa devo fare se le mie immagini non vengono visualizzate correttamente?**
-   - Controllare i percorsi dei file e assicurarsi che le immagini siano caricate correttamente.
-4. **C'è un limite al numero di diapositive che posso modificare?**
-   - Nessun limite intrinseco, ma occorre considerare le implicazioni sulle prestazioni per presentazioni molto grandi.
-5. **Come posso risolvere i problemi con Aspose.Slides?**
-   - Fare riferimento al [forum di supporto](https://forum.aspose.com/c/slides/11) oppure consultare la documentazione per soluzioni comuni.
+**Come posso iniziare a usare Aspose.Slides?**  
+Installa la libreria tramite pip ed esplora la [documentazione](https://reference.aspose.com/slides/python-net/).
+
+**Posso usare formati immagine diversi per i punti elenco?**  
+Sì, a patto che siano supportati da PowerPoint.
+
+**Cosa devo fare se le mie immagini non vengono visualizzate correttamente?**  
+Controllare i percorsi dei file e assicurarsi che le immagini siano caricate correttamente.
+
+**C'è un limite al numero di diapositive che posso modificare?**  
+Nessun limite intrinseco, ma occorre considerare le implicazioni sulle prestazioni per presentazioni molto grandi.
+
+**Come posso risolvere i problemi con Aspose.Slides?**  
+Fare riferimento al [forum di supporto](https://forum.aspose.com/c/slides/11) oppure consultare la documentazione per soluzioni comuni.
 
 ## Risorse
 

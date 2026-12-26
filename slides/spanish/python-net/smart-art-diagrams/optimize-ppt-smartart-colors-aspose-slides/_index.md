@@ -137,16 +137,21 @@ Siguiendo esta guía, aprendió a cambiar programáticamente el estilo de color 
 Los próximos pasos incluyen explorar otras funciones que ofrece Aspose.Slides, como añadir animaciones o manipular las transiciones de diapositivas. ¡Implementa esta solución en tu próximo proyecto para experimentar sus beneficios de primera mano!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?** 
-   Es una biblioteca que permite la manipulación programática de archivos de PowerPoint.
-2. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   Sí, comience con una prueba gratuita para explorar sus funciones.
-3. **¿Cómo cambio el estilo de color de varias diapositivas?**
-   Recorra cada diapositiva y aplique los cambios como se muestra en este tutorial.
-4. **¿Qué pasa si mi forma SmartArt no tiene? `COLORED_FILL_ACCENT1` ¿colocar?**
-   El script verifica el estilo de color actual antes de intentar cualquier modificación.
-5. **¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**
-   Visita el [documentación oficial](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
+
+**¿Qué es Aspose.Slides para Python?**  
+Es una biblioteca que permite la manipulación programática de archivos de PowerPoint.
+
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, comience con una prueba gratuita para explorar sus funciones.
+
+**¿Cómo cambio el estilo de color de varias diapositivas?**  
+Recorra cada diapositiva y aplique los cambios como se muestra en este tutorial.
+
+**¿Qué pasa si mi forma SmartArt no tiene? `COLORED_FILL_ACCENT1` ¿colocar?**  
+El script verifica el estilo de color actual antes de intentar cualquier modificación.
+
+**¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**  
+Visita el [documentación oficial](https://reference.aspose.com/slides/python-net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** Explora detalles en profundidad en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

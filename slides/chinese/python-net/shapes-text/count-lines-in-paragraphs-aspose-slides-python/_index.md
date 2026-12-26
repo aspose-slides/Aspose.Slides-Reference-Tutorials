@@ -144,16 +144,20 @@ print("Lines Count after changing shape width =", para.get_lines_count())
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
-2. **我可以不购买就使用 Aspose.Slides 吗？**
-   - 是的，可以免费试用。
-3. **改变行数中形状宽度的目的是什么？**
-   - 改变形状的尺寸可以改变文本换行并影响行数。
-4. **如何高效地处理大型演示文稿？**
-   - 通过处理未使用的对象来管理内存并保持库更新。
-5. **在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**
-   - 访问 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
+**如何安装 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以不购买就使用 Aspose.Slides 吗？**  
+是的，可以免费试用。
+
+**改变行数中形状宽度的目的是什么？**  
+改变形状的尺寸可以改变文本换行并影响行数。
+
+**如何高效地处理大型演示文稿？**  
+通过处理未使用的对象来管理内存并保持库更新。
+
+**在哪里可以找到有关 Aspose.Slides for Python 的更多资源？**  
+访问 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 
 ## 资源
 - **文档**： [Aspose 文档](https://reference.aspose.com/slides/python-net/)

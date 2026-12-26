@@ -140,16 +140,21 @@ Wenn Sie diese Techniken zum Ersetzen von Text und Ändern von Formen mit Aspose
 Entdecken Sie weitere Funktionen von Aspose.Slides, um mehr Möglichkeiten wie das Zusammenführen von Präsentationen oder das Konvertieren von Folien in andere Formate zu entdecken.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren Folien in einer Präsentation um?**
-   - Iterieren über `pres.slides` und wenden Sie innerhalb jeder Folienschleife eine ähnliche Logik an.
-2. **Kann ich dies für große PowerPoint-Projekte verwenden?**
-   - Ja, zur effizienten Verwaltung großer Dateien kann eine Stapelverarbeitung implementiert werden.
-3. **Was ist, wenn mein Textersatz nicht wie erwartet funktioniert?**
-   - Stellen Sie sicher, dass die Form einen Platzhalter enthält. Ändern Sie andernfalls Ihre Logik, um verschiedene Formtypen verarbeiten zu können.
-4. **Ist Aspose.Slides mit allen PowerPoint-Versionen kompatibel?**
-   - Ja, es unterstützt verschiedene Versionen ab PowerPoint 2007.
-5. **Kann ich dies in meine vorhandenen Python-Anwendungen integrieren?**
-   - Absolut! Die Bibliothek lässt sich nahtlos in Ihre aktuellen Projekte integrieren.
+
+**Wie gehe ich mit mehreren Folien in einer Präsentation um?**  
+Iterieren über `pres.slides` und wenden Sie innerhalb jeder Folienschleife eine ähnliche Logik an.
+
+**Kann ich dies für große PowerPoint-Projekte verwenden?**  
+Ja, zur effizienten Verwaltung großer Dateien kann eine Stapelverarbeitung implementiert werden.
+
+**Was ist, wenn mein Textersatz nicht wie erwartet funktioniert?**  
+Stellen Sie sicher, dass die Form einen Platzhalter enthält. Ändern Sie andernfalls Ihre Logik, um verschiedene Formtypen verarbeiten zu können.
+
+**Ist Aspose.Slides mit allen PowerPoint-Versionen kompatibel?**  
+Ja, es unterstützt verschiedene Versionen ab PowerPoint 2007.
+
+**Kann ich dies in meine vorhandenen Python-Anwendungen integrieren?**  
+Absolut! Die Bibliothek lässt sich nahtlos in Ihre aktuellen Projekte integrieren.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

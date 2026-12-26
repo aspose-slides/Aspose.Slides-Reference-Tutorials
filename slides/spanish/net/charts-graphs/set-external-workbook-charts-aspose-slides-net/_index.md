@@ -121,16 +121,22 @@ Siguiendo este tutorial, aprendió a configurar un libro externo como fuente de 
 - Experimente con diferentes tipos de gráficos y configuraciones de datos.
 Te animamos a que intentes implementar estas técnicas en tus proyectos. Para más información, profundiza en el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) o explorar sus foros para obtener apoyo de la comunidad.
 ## Sección de preguntas frecuentes
-1. **¿Cómo vinculo un libro de trabajo externo que está en una unidad de red?**
-   - Asegúrese de que se configuren los permisos y las rutas adecuados para acceder desde el entorno de su aplicación.
-2. **¿Puedo actualizar los datos del gráfico en tiempo real?**
-   - Si bien Aspose.Slides no admite directamente actualizaciones en tiempo real, las actualizaciones frecuentes pueden simular este efecto.
-3. **¿Existe un límite en la cantidad de libros de trabajo externos que puedo vincular?**
-   - No existe un límite inherente, pero el rendimiento puede variar según las capacidades de su sistema y la complejidad del libro de trabajo.
-4. **¿Cómo puedo solucionar el problema si mi gráfico no muestra los datos correctamente?**
-   - Verifique las referencias de celda en su código para comprobar su precisión en comparación con su archivo Excel.
-5. **¿Qué formatos son compatibles con los libros de trabajo externos?**
-   - Aspose.Slides admite principalmente `.xlsx` archivos, pero asegúrese de la compatibilidad según la configuración específica de su libro de trabajo.
+
+**¿Cómo vinculo un libro de trabajo externo que está en una unidad de red?**  
+Asegúrese de que se configuren los permisos y las rutas adecuados para acceder desde el entorno de su aplicación.
+
+**¿Puedo actualizar los datos del gráfico en tiempo real?**  
+Si bien Aspose.Slides no admite directamente actualizaciones en tiempo real, las actualizaciones frecuentes pueden simular este efecto.
+
+**¿Existe un límite en la cantidad de libros de trabajo externos que puedo vincular?**  
+No existe un límite inherente, pero el rendimiento puede variar según las capacidades de su sistema y la complejidad del libro de trabajo.
+
+**¿Cómo puedo solucionar el problema si mi gráfico no muestra los datos correctamente?**  
+Verifique las referencias de celda en su código para comprobar su precisión en comparación con su archivo Excel.
+
+**¿Qué formatos son compatibles con los libros de trabajo externos?**  
+Aspose.Slides admite principalmente `.xlsx` archivos, pero asegúrese de la compatibilidad según la configuración específica de su libro de trabajo.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -157,20 +157,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?** 
-   Menggunakan `pip install aspose.slides` untuk menambahkannya dengan mudah ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya dengan mudah ke proyek Anda.
 
-2. **Bisakah saya mengubah warna beberapa titik data?**
-   Ya, ulangi titik data dan terapkan metode penyesuaian yang serupa.
+**Bisakah saya mengubah warna beberapa titik data?**  
+Ya, ulangi titik data dan terapkan metode penyesuaian yang serupa.
 
-3. **Jenis bagan apa yang dapat disesuaikan dengan Aspose.Slides?**
-   Selain diagram lingkaran, diagram batang, diagram garis, dan lainnya dapat disesuaikan.
+**Jenis bagan apa yang dapat disesuaikan dengan Aspose.Slides?**  
+Selain diagram lingkaran, diagram batang, diagram garis, dan lainnya dapat disesuaikan.
 
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   Minta dari [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Minta dari [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 

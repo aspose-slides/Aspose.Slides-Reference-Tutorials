@@ -152,16 +152,21 @@ Teraz powinieneś czuć się komfortowo, wdrażając wypełnienia wzorami na ksz
 Aby jeszcze lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie z innymi funkcjami, takimi jak animacje i przejścia.
 
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść ze stosowania Aspose.Slides?**
-   - Zapewnia kompleksowy interfejs API umożliwiający programowe tworzenie i modyfikowanie plików PowerPoint.
-2. **Czy mogę stosować wzory do kształtów innych niż prostokąty?**
-   - Tak, wypełnienia wzorem można stosować do dowolnego typu kształtu obsługiwanego przez Aspose.Slides.
-3. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**
-   - Sprawdź, czy ścieżki do plików są prawidłowe i upewnij się, że masz niezbędne uprawnienia zapisu.
-4. **Jak dynamicznie zmienić styl wzoru?**
-   - Użyj właściwości takich jak `PatternFormat.PatternStyle` aby programowo ustawić różne style.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
+
+**Jaka jest główna korzyść ze stosowania Aspose.Slides?**  
+Zapewnia kompleksowy interfejs API umożliwiający programowe tworzenie i modyfikowanie plików PowerPoint.
+
+**Czy mogę stosować wzory do kształtów innych niż prostokąty?**  
+Tak, wypełnienia wzorem można stosować do dowolnego typu kształtu obsługiwanego przez Aspose.Slides.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**  
+Sprawdź, czy ścieżki do plików są prawidłowe i upewnij się, że masz niezbędne uprawnienia zapisu.
+
+**Jak dynamicznie zmienić styl wzoru?**  
+Użyj właściwości takich jak `PatternFormat.PatternStyle` aby programowo ustawić różne style.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)

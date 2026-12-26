@@ -147,20 +147,21 @@ Tutorial ini membahas cara menghapus catatan dari semua slide menggunakan Aspose
 Siap untuk mencobanya? Terapkan solusinya pada proyek Anda berikutnya untuk meningkatkan efisiensi!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Ini adalah pustaka yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram, menawarkan fungsionalitas seperti penghapusan catatan.
 
-2. **Dapatkah saya menggunakan fitur ini dengan presentasi besar?**
-   - Ya, tetapi perhatikan penggunaan memori dan pertimbangkan untuk memproses slide secara bertahap jika perlu.
+**Apa itu Aspose.Slides untuk .NET?**  
+Ini adalah pustaka yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram, menawarkan fungsionalitas seperti penghapusan catatan.
 
-3. **Bagaimana cara menangani kesalahan saat catatan tidak ada pada beberapa slide?**
-   - Kode memeriksa keberadaan catatan sebelum mencoba menghapus untuk mencegah pengecualian.
+**Dapatkah saya menggunakan fitur ini dengan presentasi besar?**  
+Ya, tetapi perhatikan penggunaan memori dan pertimbangkan untuk memproses slide secara bertahap jika perlu.
 
-4. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides .NET?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
+**Bagaimana cara menangani kesalahan saat catatan tidak ada pada beberapa slide?**  
+Kode memeriksa keberadaan catatan sebelum mencoba menghapus untuk mencegah pengecualian.
 
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Untuk bantuan, periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides .NET?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
+
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Untuk bantuan, periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi fitur-fitur terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).

@@ -148,16 +148,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PowerPoint-presentaties ku
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als mijn lettertypen niet laden?**
-   - Controleer de bestandspaden en zorg dat de byte-arrays correct zijn geladen.
-2. **Kan ik dit gebruiken met webapplicaties?**
-   - Ja, maar zorg ervoor dat uw lettertypebestanden toegankelijk zijn binnen de omgeving van uw server.
-3. **Hoe ga ik om met licentieproblemen?**
-   - Raadpleeg Aspose's [licentiedocumentatie](https://purchase.aspose.com/buy) voor hulp.
-4. **Zit er een limiet aan het aantal lettertypen dat ik kan laden?**
-   - Er is geen expliciete limiet, maar de prestaties kunnen afnemen als er te veel lettertypen worden gebruikt.
-5. **Kan deze methode worden gebruikt in andere .NET-toepassingen?**
-   - Absoluut, het is toepasbaar op verschillende .NET-projecten.
+**Wat moet ik doen als mijn lettertypen niet laden?**  
+Controleer de bestandspaden en zorg dat de byte-arrays correct zijn geladen.
+
+**Kan ik dit gebruiken met webapplicaties?**  
+Ja, maar zorg ervoor dat uw lettertypebestanden toegankelijk zijn binnen de omgeving van uw server.
+
+**Hoe ga ik om met licentieproblemen?**  
+Raadpleeg Aspose's [licentiedocumentatie](https://purchase.aspose.com/buy) voor hulp.
+
+**Zit er een limiet aan het aantal lettertypen dat ik kan laden?**  
+Er is geen expliciete limiet, maar de prestaties kunnen afnemen als er te veel lettertypen worden gebruikt.
+
+**Kan deze methode worden gebruikt in andere .NET-toepassingen?**  
+Absoluut, het is toepasbaar op verschillende .NET-projecten.
 
 ## Bronnen
 

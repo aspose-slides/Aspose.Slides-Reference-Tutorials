@@ -189,16 +189,20 @@ Zögern Sie nicht, diese Techniken in Ihren Projekten anzuwenden und sehen Sie, 
 
 ## FAQ-Bereich
 
-1. **Wie aktualisiere ich die URL eines Hyperlinks, nachdem sie festgelegt wurde?**
-   - Greifen Sie erneut auf den Abschnitt zu und ändern Sie die `HyperlinkClick` Eigentum.
-2. **Kann ich in Aspose.Slides Hyperlinks zu Nicht-Text-Elementen hinzufügen?**
-   - Derzeit werden Hyperlinks hauptsächlich für Textrahmen unterstützt.
-3. **Was passiert, wenn ich versuche, eine Folie zu entfernen, die nicht existiert?**
-   - Der Vorgang wird ohne Fehler ignoriert. Stellen Sie sicher, dass Ihre Indexprüfungen korrekt sind.
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Nutzen Sie die Speicherverwaltungsfunktionen von Aspose.Slides, wie z. B. Streaming.
-5. **Gibt es eine Begrenzung für die Anzahl der Folien oder Hyperlinks in einer Präsentation?**
-   - Im Allgemeinen gibt es keine strengen Beschränkungen, aber bei übermäßig großen Präsentationen kann die Leistung nachlassen.
+**Wie aktualisiere ich die URL eines Hyperlinks, nachdem sie festgelegt wurde?**  
+Greifen Sie erneut auf den Abschnitt zu und ändern Sie die `HyperlinkClick` Eigentum.
+
+**Kann ich in Aspose.Slides Hyperlinks zu Nicht-Text-Elementen hinzufügen?**  
+Derzeit werden Hyperlinks hauptsächlich für Textrahmen unterstützt.
+
+**Was passiert, wenn ich versuche, eine Folie zu entfernen, die nicht existiert?**  
+Der Vorgang wird ohne Fehler ignoriert. Stellen Sie sicher, dass Ihre Indexprüfungen korrekt sind.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Nutzen Sie die Speicherverwaltungsfunktionen von Aspose.Slides, wie z. B. Streaming.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien oder Hyperlinks in einer Präsentation?**  
+Im Allgemeinen gibt es keine strengen Beschränkungen, aber bei übermäßig großen Präsentationen kann die Leistung nachlassen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

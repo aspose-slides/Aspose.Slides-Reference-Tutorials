@@ -106,16 +106,22 @@ Saat bekerja dengan Aspose.Slides untuk Java, perhatikan tips berikut untuk meng
 ## Kesimpulan
 Dalam tutorial ini, Anda telah mempelajari cara mengkloning slide dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Fitur canggih ini dapat menghemat waktu dan memastikan konsistensi di seluruh presentasi. Untuk terus menjelajahi apa yang ditawarkan Aspose.Slides, pertimbangkan untuk mempelajari fitur yang lebih canggih seperti transisi slide atau pembuatan konten berbasis data.
 ## Bagian FAQ
-1. **Berapa versi JDK minimum yang diperlukan untuk Aspose.Slides?**
-   - JDK 16 atau lebih tinggi direkomendasikan.
-2. **Bagaimana cara mengatasi "ClassNotFoundException" saat menggunakan Maven?**
-   - Pastikan Anda `pom.xml` berkas menyertakan dependensi yang benar dan Anda telah memuat ulang dependensi proyek Anda.
-3. **Bisakah saya mengkloning slide antara presentasi yang berbeda?**
-   - Ya, Anda dapat menggunakan metode serupa untuk mencapai ini dengan memuat kedua presentasi ke dalam objek terpisah.
-4. **Apa saja masalah kinerja umum dengan Aspose.Slides?**
-   - Kebocoran memori karena tidak membuang `Presentation` contoh dan penggunaan sumber daya yang berlebihan saat menangani file besar.
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+
+**Berapa versi JDK minimum yang diperlukan untuk Aspose.Slides?**  
+JDK 16 atau lebih tinggi direkomendasikan.
+
+**Bagaimana cara mengatasi "ClassNotFoundException" saat menggunakan Maven?**  
+Pastikan Anda `pom.xml` berkas menyertakan dependensi yang benar dan Anda telah memuat ulang dependensi proyek Anda.
+
+**Bisakah saya mengkloning slide antara presentasi yang berbeda?**  
+Ya, Anda dapat menggunakan metode serupa untuk mencapai ini dengan memuat kedua presentasi ke dalam objek terpisah.
+
+**Apa saja masalah kinerja umum dengan Aspose.Slides?**  
+Kebocoran memori karena tidak membuang `Presentation` contoh dan penggunaan sumber daya yang berlebihan saat menangani file besar.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+
 ## Sumber daya
 - Dokumentasi: [Referensi API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - Unduh: [Aspose.Slides untuk Rilis Java](https://releases.aspose.com/slides/java/)

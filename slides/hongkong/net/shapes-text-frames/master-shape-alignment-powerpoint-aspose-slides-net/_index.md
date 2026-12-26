@@ -163,20 +163,21 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 準備好將您的演講技巧提升到一個新的水平嗎？今天就在您的專案中實施這些解決方案！
 
 ## 常見問題部分（H2）
-1. **如何安裝 Aspose.Slides for .NET？**
-   - 使用 NuGet 安裝 `Install-Package Aspose。Slides`.
 
-2. **我可以選擇性地對齊組形狀內的形狀嗎？**
-   - 是的，使用 `AlignShapes` 具有特定指標的方法。
+**如何安裝 Aspose.Slides for .NET？**  
+使用 NuGet 安裝 `Install-Package Aspose。Slides`.
 
-3. **使用 Aspose.Slides 時有哪些常見問題？**
-   - 確保正確的版本相容性並管理物件處置以防止記憶體洩漏。
+**我可以選擇性地對齊組形狀內的形狀嗎？**  
+是的，使用 `AlignShapes` 具有特定指標的方法。
 
-4. **如何獲得完整功能存取的臨時許可證？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 在 Aspose 的網站上。
+**使用 Aspose.Slides 時有哪些常見問題？**  
+確保正確的版本相容性並管理物件處置以防止記憶體洩漏。
 
-5. **我可以在哪裡找到更多資源或文件？**
-   - 查看 [Aspose.Slides文檔](https://reference。aspose.com/slides/net/).
+**如何獲得完整功能存取的臨時許可證？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 在 Aspose 的網站上。
+
+**我可以在哪裡找到更多資源或文件？**  
+查看 [Aspose.Slides文檔](https://reference。aspose.com/slides/net/).
 
 ## 資源
 - **文件**：查看詳細指南和參考資料 [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net)

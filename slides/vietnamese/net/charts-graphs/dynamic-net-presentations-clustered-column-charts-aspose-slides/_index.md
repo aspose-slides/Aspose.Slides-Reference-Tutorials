@@ -181,9 +181,11 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo bản t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình theo chương trình trong khuôn khổ .NET.
-2. **Làm thế nào để cài đặt Aspose.Slides cho dự án của tôi?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn, như được nêu chi tiết trong phần cài đặt.
-3. **Tôi có thể sử dụng Aspose.Slides cho các ứng dụng thương mại không?**
-   - Có, bạn có thể mua giấy phép sử dụng thương mại từ [Trang mua hàng của Aspose](https://purchase.aspose.com/slide).
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo và thao tác các bài thuyết trình theo chương trình trong khuôn khổ .NET.
+
+**Làm thế nào để cài đặt Aspose.Slides cho dự án của tôi?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn, như được nêu chi tiết trong phần cài đặt.
+
+**Tôi có thể sử dụng Aspose.Slides cho các ứng dụng thương mại không?**  
+Có, bạn có thể mua giấy phép sử dụng thương mại từ [Trang mua hàng của Aspose](https://purchase.aspose.com/slide).

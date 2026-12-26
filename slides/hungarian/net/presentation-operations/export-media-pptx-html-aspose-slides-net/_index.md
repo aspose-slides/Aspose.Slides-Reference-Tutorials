@@ -153,16 +153,20 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb funkcióit is me
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagyméretű prezentációkat?**
-   - Optimalizálás feladatok szegmentálásával és hatékony memóriakezelési technikák alkalmazásával .NET-ben.
-2. **Testreszabhatom tovább a HTML kimenetet?**
-   - Igen, további információkért `HtmlOptions` beállítások további testreszabási lehetőségekért.
-3. **Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides?**
-   - Kompatibilis a legtöbb modern .NET környezettel; ellenőrizze az adott verzió kompatibilitását a [hivatalos oldal](https://reference.aspose.com/slides/net/).
-4. **Van-e költsége az Aspose.Slides használatának?**
-   - Ingyenes próbaverzió érhető el, és az Ön igényei alapján különféle licencelési lehetőségeket kínálunk.
-5. **Hogyan oldhatom meg az exportálással kapcsolatos problémákat?**
-   - Ellenőrizze a fájlelérési utakat, gondoskodjon a licencek megfelelő beállításáról, és tekintse át az esetleges hibaüzeneteket a hiba okára utaló jelekért.
+**Hogyan kezeljem a nagyméretű prezentációkat?**  
+Optimalizálás feladatok szegmentálásával és hatékony memóriakezelési technikák alkalmazásával .NET-ben.
+
+**Testreszabhatom tovább a HTML kimenetet?**  
+Igen, további információkért `HtmlOptions` beállítások további testreszabási lehetőségekért.
+
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides?**  
+Kompatibilis a legtöbb modern .NET környezettel; ellenőrizze az adott verzió kompatibilitását a [hivatalos oldal](https://reference.aspose.com/slides/net/).
+
+**Van-e költsége az Aspose.Slides használatának?**  
+Ingyenes próbaverzió érhető el, és az Ön igényei alapján különféle licencelési lehetőségeket kínálunk.
+
+**Hogyan oldhatom meg az exportálással kapcsolatos problémákat?**  
+Ellenőrizze a fájlelérési utakat, gondoskodjon a licencek megfelelő beállításáról, és tekintse át az esetleges hibaüzeneteket a hiba okára utaló jelekért.
 
 ## Erőforrás
 

@@ -141,16 +141,20 @@ Siguiendo esta guía, ha aprendido a implementar la protección contra escritura
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes descargar una versión de prueba desde [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/net/).
-2. **¿Qué formatos de archivos admite Aspose.Slides?**
-   - Admite varios formatos de PowerPoint, incluidos PPT y PPTX.
-3. **¿Cómo elimino la protección contra escritura?**
-   - Utilice el `SetWriteProtection` método con una cadena vacía o una contraseña diferente para modificar el acceso.
-4. **¿Existe un límite en el número de diapositivas?**
-   - Aspose.Slides admite presentaciones con un gran número de diapositivas, aunque el rendimiento puede variar según los recursos.
-5. **¿Puedo integrar Aspose.Slides en aplicaciones .NET existentes?**
-   - ¡Por supuesto! Se integra perfectamente con cualquier aplicación .NET.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes descargar una versión de prueba desde [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/net/).
+
+**¿Qué formatos de archivos admite Aspose.Slides?**  
+Admite varios formatos de PowerPoint, incluidos PPT y PPTX.
+
+**¿Cómo elimino la protección contra escritura?**  
+Utilice el `SetWriteProtection` método con una cadena vacía o una contraseña diferente para modificar el acceso.
+
+**¿Existe un límite en el número de diapositivas?**  
+Aspose.Slides admite presentaciones con un gran número de diapositivas, aunque el rendimiento puede variar según los recursos.
+
+**¿Puedo integrar Aspose.Slides en aplicaciones .NET existentes?**  
+¡Por supuesto! Se integra perfectamente con cualquier aplicación .NET.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

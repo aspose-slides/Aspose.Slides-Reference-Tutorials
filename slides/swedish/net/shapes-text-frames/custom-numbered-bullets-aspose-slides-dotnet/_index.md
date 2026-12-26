@@ -123,16 +123,21 @@ För att säkerställa ett effektivt genomförande:
 Du har bemästrat hur du skapar anpassade numrerade punkter i PowerPoint med hjälp av Aspose.Slides .NET. Den här funktionen är ovärderlig för att skapa strukturerade och skräddarsydda presentationer. Utforska andra funktioner i Aspose.Slides eller integrera det med olika system för automatiserad rapportgenerering. För frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides .NET?**
-   - Använd NuGet Package Manager- eller .NET CLI-kommandon enligt beskrivningen i den här handledningen.
-2. **Kan jag ange punktnumrering för alla bilder samtidigt?**
-   - Ja, gå igenom varje bild och använd samma formateringslogik.
-3. **Vilka är några vanliga problem med anpassade punkter?**
-   - Vanliga problem inkluderar felaktiga numreringssekvenser eller textformatsavvikelser; se till att parametrarna är korrekt inställda.
-4. **Hur hanterar jag undantag när jag sparar presentationer?**
-   - Implementera try-catch-block för att hantera eventuella filsystemrelaterade fel på ett smidigt sätt.
-5. **Finns det en gräns för hur många punkter jag kan anpassa?**
-   - Nej, du kan anpassa så många punkter som behövs; prestandaöverväganden gäller baserat på din maskins kapacitet.
+
+**Hur installerar jag Aspose.Slides .NET?**  
+Använd NuGet Package Manager- eller .NET CLI-kommandon enligt beskrivningen i den här handledningen.
+
+**Kan jag ange punktnumrering för alla bilder samtidigt?**  
+Ja, gå igenom varje bild och använd samma formateringslogik.
+
+**Vilka är några vanliga problem med anpassade punkter?**  
+Vanliga problem inkluderar felaktiga numreringssekvenser eller textformatsavvikelser; se till att parametrarna är korrekt inställda.
+
+**Hur hanterar jag undantag när jag sparar presentationer?**  
+Implementera try-catch-block för att hantera eventuella filsystemrelaterade fel på ett smidigt sätt.
+
+**Finns det en gräns för hur många punkter jag kan anpassa?**  
+Nej, du kan anpassa så många punkter som behövs; prestandaöverväganden gäller baserat på din maskins kapacitet.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

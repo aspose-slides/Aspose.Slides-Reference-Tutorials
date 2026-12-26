@@ -150,16 +150,21 @@ We hebben onderzocht hoe Aspose.Slides voor Python tekstkaderaanpassingen kan au
 **Volgende stappen**: Probeer deze technieken te integreren in uw eigen projecten of verken de extra functionaliteiten in de Aspose.Slides-bibliotheek.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` in uw opdrachtregel om het aan uw omgeving toe te voegen.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige toegang.
-3. **Wat zijn de belangrijkste voordelen van het gebruik van automatisch passende tekstkaders?**
-   - Zorgt voor consistente en professioneel ogende presentaties door tekst automatisch aan te passen aan de vormen.
-4. **Is Aspose.Slides compatibel met alle versies van PowerPoint?**
-   - Het ondersteunt het lezen en schrijven in verschillende formaten, maar controleer altijd de compatibiliteit met de specifieke bestandsversies waarmee u werkt.
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van grote bestanden?**
-   - Beheer bronnen verstandig door ongebruikte objecten te verwijderen en uw code te profileren om de efficiëntie te verbeteren.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` in uw opdrachtregel om het aan uw omgeving toe te voegen.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige toegang.
+
+**Wat zijn de belangrijkste voordelen van het gebruik van automatisch passende tekstkaders?**  
+Zorgt voor consistente en professioneel ogende presentaties door tekst automatisch aan te passen aan de vormen.
+
+**Is Aspose.Slides compatibel met alle versies van PowerPoint?**  
+Het ondersteunt het lezen en schrijven in verschillende formaten, maar controleer altijd de compatibiliteit met de specifieke bestandsversies waarmee u werkt.
+
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van grote bestanden?**  
+Beheer bronnen verstandig door ongebruikte objecten te verwijderen en uw code te profileren om de efficiëntie te verbeteren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -140,16 +140,20 @@ Vous savez maintenant comment supprimer des lignes et des colonnes spécifiques 
 
 ## Section FAQ
 
-1. **Quelle est la durée de licence par défaut pour Aspose.Slides ?**
-   - Une licence temporaire peut être utilisée sans limitation pendant 30 jours.
-2. **Puis-je utiliser Aspose.Slides sur plusieurs machines ?**
-   - Oui, à condition que vous disposiez d’une clé de licence valide qui prend en charge votre cas d’utilisation.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez les diapositives par lots et gérez la mémoire en fermant les objets une fois terminé.
-4. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Il prend en charge les versions les plus récentes, mais consultez la documentation pour plus de détails sur la compatibilité.
-5. **Que dois-je faire si une ligne ou une colonne ne se supprime pas comme prévu ?**
-   - Vérifiez les index et assurez-vous que le tableau existe sur votre diapositive avant de tenter des modifications.
+**Quelle est la durée de licence par défaut pour Aspose.Slides ?**  
+Une licence temporaire peut être utilisée sans limitation pendant 30 jours.
+
+**Puis-je utiliser Aspose.Slides sur plusieurs machines ?**  
+Oui, à condition que vous disposiez d’une clé de licence valide qui prend en charge votre cas d’utilisation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez les diapositives par lots et gérez la mémoire en fermant les objets une fois terminé.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Il prend en charge les versions les plus récentes, mais consultez la documentation pour plus de détails sur la compatibilité.
+
+**Que dois-je faire si une ligne ou une colonne ne se supprime pas comme prévu ?**  
+Vérifiez les index et assurez-vous que le tableau existe sur votre diapositive avant de tenter des modifications.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

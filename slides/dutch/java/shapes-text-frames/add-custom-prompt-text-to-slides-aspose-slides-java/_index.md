@@ -128,20 +128,20 @@ Klaar om je PowerPoint-workflow te stroomlijnen? Probeer deze oplossing vandaag 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek voor het beheren van PowerPoint-presentaties in Java-toepassingen.
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek voor het beheren van PowerPoint-presentaties in Java-toepassingen.
 
-2. **Hoe ga ik om met verschillende typen tijdelijke aanduidingen?**
-   - Controleer de `getPlaceholder().getType()` methode en pas de tekst dienovereenkomstig aan.
+**Hoe ga ik om met verschillende typen tijdelijke aanduidingen?**  
+Controleer de `getPlaceholder().getType()` methode en pas de tekst dienovereenkomstig aan.
 
-3. **Kan ik dit op alle dia's toepassen?**
-   - Ja, loop door elke dia met behulp van `pres.getSlides()` en wijzigingen iteratief toepassen.
+**Kan ik dit op alle dia's toepassen?**  
+Ja, loop door elke dia met behulp van `pres.getSlides()` en wijzigingen iteratief toepassen.
 
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar met beperkte functionaliteit. Voor volledige toegang kunt u overwegen een aankoop te doen.
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar met beperkte functionaliteit. Voor volledige toegang kunt u overwegen een aankoop te doen.
 
-5. **Wat als mijn presentatie geen tijdelijke aanduidingen heeft?**
-   - Mogelijk moet u handmatig tijdelijke aanduidingen maken of aanpassen voordat u aangepaste tekst toepast.
+**Wat als mijn presentatie geen tijdelijke aanduidingen heeft?**  
+Mogelijk moet u handmatig tijdelijke aanduidingen maken of aanpassen voordat u aangepaste tekst toepast.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

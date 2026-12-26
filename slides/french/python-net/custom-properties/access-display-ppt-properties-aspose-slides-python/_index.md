@@ -139,16 +139,20 @@ Dans les prochaines étapes, envisagez d’explorer davantage de fonctionnalité
 
 ## Section FAQ
 
-1. **Puis-je accéder aux propriétés du document à partir de fichiers protégés par mot de passe ?**
-   - Oui, mais vous devrez définir le `password` paramètre dans `LoadOptions`.
-2. **Que faire si Aspose.Slides ne charge pas ma présentation ?**
-   - Assurez-vous que le chemin du fichier est correct et vérifiez que votre environnement Python est correctement configuré.
-3. **Comment installer Aspose.Slides si pip échoue ?**
-   - Vérifiez votre connexion Internet, assurez-vous que vous disposez des autorisations suffisantes ou essayez d’utiliser un environnement virtuel.
-4. **Existe-t-il des limitations avec la version d’essai gratuite d’Aspose.Slides ?**
-   - L'essai gratuit peut restreindre l'utilisation à des fonctionnalités spécifiques ; envisagez d'acheter une licence pour un accès complet.
-5. **Comment puis-je contribuer à la communauté si je développe de nouveaux cas d’utilisation ?**
-   - Partagez vos expériences et extraits de code sur des forums comme [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11).
+**Puis-je accéder aux propriétés du document à partir de fichiers protégés par mot de passe ?**  
+Oui, mais vous devrez définir le `password` paramètre dans `LoadOptions`.
+
+**Que faire si Aspose.Slides ne charge pas ma présentation ?**  
+Assurez-vous que le chemin du fichier est correct et vérifiez que votre environnement Python est correctement configuré.
+
+**Comment installer Aspose.Slides si pip échoue ?**  
+Vérifiez votre connexion Internet, assurez-vous que vous disposez des autorisations suffisantes ou essayez d’utiliser un environnement virtuel.
+
+**Existe-t-il des limitations avec la version d’essai gratuite d’Aspose.Slides ?**  
+L'essai gratuit peut restreindre l'utilisation à des fonctionnalités spécifiques ; envisagez d'acheter une licence pour un accès complet.
+
+**Comment puis-je contribuer à la communauté si je développe de nouveaux cas d’utilisation ?**  
+Partagez vos expériences et extraits de code sur des forums comme [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Ressources
 

@@ -91,16 +91,22 @@ File.WriteAllBytes(outFilePath, bytes);
 Du har nu bemästrat hur man extraherar binära teckensnittsdata från PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Denna funktion öppnar upp för många möjligheter att hantera och manipulera teckensnitt på en detaljerad nivå.
 Nästa steg kan innefatta att utforska fler funktioner i Aspose.Slides, såsom bildmanipulation eller konvertering till andra format. Experimentera med olika presentationer och se hur du kan integrera den här funktionen i dina projekt.
 ## FAQ-sektion
-1. **Vad händer om min presentationsfil är skadad?**
-   - Säkerställ integriteten hos dina PPTX-filer innan du bearbetar dem. Använd verktyg som PowerPoints egen reparationsfunktion.
-2. **Kan jag extrahera teckensnitt från lösenordsskyddade presentationer?**
-   - Ja, men du måste först låsa upp dem med Aspose.Slides dekrypteringsmetoder.
-3. **Hur hanterar jag flera teckensnittsstilar i en enda presentation?**
-   - Iterera över `fonts` array och användning `GetFontBytes()` för varje stil efter behov.
-4. **Vilka är några potentiella fel vid extraktion?**
-   - Vanliga problem inkluderar att filen inte hittades, åtkomst nekad eller teckensnittsformat som inte stöds.
-5. **Är den här processen resurskrävande?**
-   - Det kan bero på antalet teckensnitt och presentationsstorlek; optimera där det är möjligt.
+
+**Vad händer om min presentationsfil är skadad?**  
+Säkerställ integriteten hos dina PPTX-filer innan du bearbetar dem. Använd verktyg som PowerPoints egen reparationsfunktion.
+
+**Kan jag extrahera teckensnitt från lösenordsskyddade presentationer?**  
+Ja, men du måste först låsa upp dem med Aspose.Slides dekrypteringsmetoder.
+
+**Hur hanterar jag flera teckensnittsstilar i en enda presentation?**  
+Iterera över `fonts` array och användning `GetFontBytes()` för varje stil efter behov.
+
+**Vilka är några potentiella fel vid extraktion?**  
+Vanliga problem inkluderar att filen inte hittades, åtkomst nekad eller teckensnittsformat som inte stöds.
+
+**Är den här processen resurskrävande?**  
+Det kan bero på antalet teckensnitt och presentationsstorlek; optimera där det är möjligt.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)
 - **Ladda ner**: [Senaste Aspose.Slides-utgåvorna](https://releases.aspose.com/slides/net/)

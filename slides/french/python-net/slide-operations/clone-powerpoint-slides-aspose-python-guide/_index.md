@@ -145,16 +145,20 @@ Envisagez d’explorer davantage de fonctionnalités d’Aspose.Slides, comme la
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque pour gérer les fichiers PowerPoint par programmation en Python.
-2. **Comment gérer les licences pour Aspose.Slides ?**
-   - Commencez par un essai gratuit, demandez une licence temporaire ou achetez-en une en fonction de vos besoins.
-3. **Puis-je cloner plusieurs diapositives à la fois ?**
-   - Oui, parcourez la collection de diapositives et utilisez `insert_clone` pour chaque diapositive souhaitée.
-4. **Que faire si ma diapositive clonée n'apparaît pas à la position attendue ?**
-   - Vérifiez que vous utilisez l’indexation de base zéro lors de la spécification des positions.
-5. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Oui, il prend en charge une large gamme de formats PowerPoint.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque pour gérer les fichiers PowerPoint par programmation en Python.
+
+**Comment gérer les licences pour Aspose.Slides ?**  
+Commencez par un essai gratuit, demandez une licence temporaire ou achetez-en une en fonction de vos besoins.
+
+**Puis-je cloner plusieurs diapositives à la fois ?**  
+Oui, parcourez la collection de diapositives et utilisez `insert_clone` pour chaque diapositive souhaitée.
+
+**Que faire si ma diapositive clonée n'apparaît pas à la position attendue ?**  
+Vérifiez que vous utilisez l’indexation de base zéro lors de la spécification des positions.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Oui, il prend en charge une large gamme de formats PowerPoint.
 
 ## Ressources
 

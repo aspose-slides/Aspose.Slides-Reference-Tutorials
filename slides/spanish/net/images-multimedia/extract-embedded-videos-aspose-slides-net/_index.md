@@ -111,16 +111,22 @@ En este tutorial, aprendiste a extraer vídeos incrustados de presentaciones de 
 - Explora características adicionales de Aspose.Slides.
 **Llamada a la acción**¡Comience a implementar esta solución hoy mismo para optimizar sus procesos de gestión de video!
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo diferentes formatos de vídeo?**
-   - Los videos extraídos utilizarán su formato original según `ContentType`.
-2. **¿Puedo extraer audio también de PowerPoint?**
-   - Sí, se pueden utilizar métodos similares para extraer archivos de audio incrustados.
-3. **¿Qué pasa si mi presentación está protegida con contraseña?**
-   - Utilice las funciones de descifrado de Aspose.Slides para abrir la presentación primero.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Procese las diapositivas en lotes y utilice operaciones asincrónicas siempre que sea posible.
-5. **¿Existe un límite en el tamaño del vídeo que se puede extraer?**
-   - No hay límites específicos, pero asegúrese de tener recursos de memoria adecuados disponibles.
+
+**¿Cómo manejo diferentes formatos de vídeo?**  
+Los videos extraídos utilizarán su formato original según `ContentType`.
+
+**¿Puedo extraer audio también de PowerPoint?**  
+Sí, se pueden utilizar métodos similares para extraer archivos de audio incrustados.
+
+**¿Qué pasa si mi presentación está protegida con contraseña?**  
+Utilice las funciones de descifrado de Aspose.Slides para abrir la presentación primero.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Procese las diapositivas en lotes y utilice operaciones asincrónicas siempre que sea posible.
+
+**¿Existe un límite en el tamaño del vídeo que se puede extraer?**  
+No hay límites específicos, pero asegúrese de tener recursos de memoria adecuados disponibles.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -124,16 +124,21 @@ Vous avez appris à configurer des répertoires et à créer des présentations 
 Prêt à aller plus loin ? Essayez dès aujourd'hui d'intégrer ces solutions à vos projets !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides sans licence ?** 
-   Oui, mais vous rencontrerez des limitations d’évaluation.
-2. **Comment mettre à jour Aspose.Slides une fois installé ?**
-   Utilisez le gestionnaire de paquets pour rechercher et installer les mises à jour.
-3. **Dans quels formats Aspose.Slides peut-il enregistrer des présentations ?**
-   Différents formats, notamment .pptx, .pdf, etc.
-4. **La création de répertoire est-elle sécurisée avec cette méthode ?**
-   Oui, il vérifie l'existence avant de créer, évitant ainsi les erreurs.
-5. **Puis-je automatiser les mises à jour de présentation à l’aide d’Aspose.Slides ?**
-   Absolument ! Automatisez les modifications et les enregistrements de diapositives selon vos besoins.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais vous rencontrerez des limitations d’évaluation.
+
+**Comment mettre à jour Aspose.Slides une fois installé ?**  
+Utilisez le gestionnaire de paquets pour rechercher et installer les mises à jour.
+
+**Dans quels formats Aspose.Slides peut-il enregistrer des présentations ?**  
+Différents formats, notamment .pptx, .pdf, etc.
+
+**La création de répertoire est-elle sécurisée avec cette méthode ?**  
+Oui, il vérifie l'existence avant de créer, évitant ainsi les erreurs.
+
+**Puis-je automatiser les mises à jour de présentation à l’aide d’Aspose.Slides ?**  
+Absolument ! Automatisez les modifications et les enregistrements de diapositives selon vos besoins.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

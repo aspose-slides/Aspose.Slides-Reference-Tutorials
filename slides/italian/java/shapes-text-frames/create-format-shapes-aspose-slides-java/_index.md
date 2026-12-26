@@ -199,10 +199,11 @@ Seguendo questo tutorial, hai imparato a configurare Aspose.Slides per Java, cre
 
 ## Sezione FAQ
 
-1. **Qual è l'uso principale di Aspose.Slides in Java?**
-   - Automatizza la creazione, la modifica e la gestione delle presentazioni nelle applicazioni Java.
-2. **Posso creare layout di diapositive complessi utilizzando Aspose.Slides?**
-   - Sì, puoi creare intricati design di diapositive combinando varie forme,
+**Qual è l'uso principale di Aspose.Slides in Java?**  
+Automatizza la creazione, la modifica e la gestione delle presentazioni nelle applicazioni Java.
+
+**Posso creare layout di diapositive complessi utilizzando Aspose.Slides?**  
+Sì, puoi creare intricati design di diapositive combinando varie forme,
 
 ## Consigli per le parole chiave
 - "Aspose.Slides per Java"

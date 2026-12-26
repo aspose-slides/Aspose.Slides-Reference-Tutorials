@@ -166,20 +166,20 @@ Aspose.Slides .NET 為各種場景提供了多種解決方案：
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for .NET？**
-   - 透過 .NET CLI、套件管理器或 NuGet 套件管理器 UI 使用提供的安裝指令。
+**如何安裝 Aspose.Slides for .NET？**  
+透過 .NET CLI、套件管理器或 NuGet 套件管理器 UI 使用提供的安裝指令。
 
-2. **我可以將素描效果套用到其他形狀嗎？**
-   - 是的，同樣的方法可以應用在 Aspose.Slides 支援的各種形狀類型。
+**我可以將素描效果套用到其他形狀嗎？**  
+是的，同樣的方法可以應用在 Aspose.Slides 支援的各種形狀類型。
 
-3. **Aspose.Slides 支援哪些檔案格式？**
-   - 它支援多種格式，包括 PPTX、PDF 和 PNG 等圖像。
+**Aspose.Slides 支援哪些檔案格式？**  
+它支援多種格式，包括 PPTX、PDF 和 PNG 等圖像。
 
-4. **Aspose.Slides 有授權費用嗎？**
-   - 可免費試用；購買許可證以擴展功能和使用。
+**Aspose.Slides 有授權費用嗎？**  
+可免費試用；購買許可證以擴展功能和使用。
 
-5. **我可以將 Aspose.Slides 與其他應用程式整合嗎？**
-   - 是的，它與各種基於 .NET 的系統和平台很好地整合。
+**我可以將 Aspose.Slides 與其他應用程式整合嗎？**  
+是的，它與各種基於 .NET 的系統和平台很好地整合。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

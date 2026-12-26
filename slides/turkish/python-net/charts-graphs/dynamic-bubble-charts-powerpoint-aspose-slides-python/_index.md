@@ -141,20 +141,20 @@ Daha ileri gitmeye hazır mısınız? Ek grafik türlerini keşfedin veya Aspose
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için bir kütüphanedir.
+**Python için Aspose.Slides ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için bir kütüphanedir.
 
-2. **Kabarcık boyutlarını %150'nin ötesine nasıl ayarlayabilirim?**
-   - Ayarla `bubble_size_scale` Okunabilirliği korumak için makul sınırlar içerisinde mülkünüzü istediğiniz değere getirin.
+**Kabarcık boyutlarını %150'nin ötesine nasıl ayarlayabilirim?**  
+Ayarla `bubble_size_scale` Okunabilirliği korumak için makul sınırlar içerisinde mülkünüzü istediğiniz değere getirin.
 
-3. **Aspose.Slides büyük veri kümelerini verimli bir şekilde işleyebilir mi?**
-   - Evet, doğru optimizasyon ve yapılandırma ile büyük veri hacimlerini etkili bir şekilde yönetebilir.
+**Aspose.Slides büyük veri kümelerini verimli bir şekilde işleyebilir mi?**  
+Evet, doğru optimizasyon ve yapılandırma ile büyük veri hacimlerini etkili bir şekilde yönetebilir.
 
-4. **Aspose.Slides tarafından desteklenen diğer grafik türlerini nerede bulabilirim?**
-   - Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Grafik seçeneklerinin kapsamlı bir listesi için.
+**Aspose.Slides tarafından desteklenen diğer grafik türlerini nerede bulabilirim?**  
+Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Grafik seçeneklerinin kapsamlı bir listesi için.
 
-5. **Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**
-   - Dosya yolunuzu ve izinlerinizi doğrulayın ve dizininizde gerekli yazma erişiminiz olduğundan emin olun.
+**Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Dosya yolunuzu ve izinlerinizi doğrulayın ve dizininizde gerekli yazma erişiminiz olduğundan emin olun.
 
 ## Kaynaklar
 

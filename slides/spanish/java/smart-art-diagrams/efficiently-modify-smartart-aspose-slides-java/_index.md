@@ -173,20 +173,20 @@ Explore más a fondo experimentando con otras funciones de Aspose.Slides, como a
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para Java?**
-   - Aspose.Slides para Java es una biblioteca que permite a los desarrolladores crear, modificar y guardar presentaciones de PowerPoint mediante programación.
+**¿Para qué se utiliza Aspose.Slides para Java?**  
+Aspose.Slides para Java es una biblioteca que permite a los desarrolladores crear, modificar y guardar presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo identifico formas SmartArt en mis diapositivas?**
-   - Recorra las formas de la diapositiva usando `slide.getShapes()` y comprobar si cada forma es una instancia de `ISmartArt`.
+**¿Cómo identifico formas SmartArt en mis diapositivas?**  
+Recorra las formas de la diapositiva usando `slide.getShapes()` y comprobar si cada forma es una instancia de `ISmartArt`.
 
-3. **¿Puedo cambiar las propiedades del nodo SmartArt, como el color o el texto?**
-   - Sí, Aspose.Slides proporciona métodos para modificar varios aspectos de los nodos SmartArt, incluida su apariencia y contenido.
+**¿Puedo cambiar las propiedades del nodo SmartArt, como el color o el texto?**  
+Sí, Aspose.Slides proporciona métodos para modificar varios aspectos de los nodos SmartArt, incluida su apariencia y contenido.
 
-4. **¿Qué debo hacer si mi presentación no se guarda correctamente?**
-   - Asegúrese de haber especificado la ruta correcta para su directorio de salida y de que su aplicación tenga permisos de escritura en esa ubicación.
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Asegúrese de haber especificado la ruta correcta para su directorio de salida y de que su aplicación tenga permisos de escritura en esa ubicación.
 
-5. **¿Cómo puedo optimizar el rendimiento al procesar presentaciones grandes?**
-   - Disponer de `Presentation` objetos tan pronto como ya no sean necesarios y perfile su código para encontrar y abordar cualquier ineficiencia.
+**¿Cómo puedo optimizar el rendimiento al procesar presentaciones grandes?**  
+Disponer de `Presentation` objetos tan pronto como ya no sean necesarios y perfile su código para encontrar y abordar cualquier ineficiencia.
 
 ## Recursos
 

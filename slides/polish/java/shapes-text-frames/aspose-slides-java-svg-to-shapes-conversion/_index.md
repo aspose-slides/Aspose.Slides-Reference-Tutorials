@@ -124,16 +124,22 @@ Podczas pracy z Aspose.Slides należy wziąć pod uwagę poniższe wskazówki, a
 ## Wniosek
 Dzięki temu przewodnikowi nauczyłeś się, jak konwertować obrazy SVG na grupy kształtów za pomocą Aspose.Slides dla Java. Ta możliwość otwiera nowe możliwości tworzenia dynamicznych i angażujących prezentacji. Aby pogłębić swoją wiedzę, zapoznaj się z dodatkowymi funkcjami oferowanymi przez Aspose.Slides i poeksperymentuj z integracją tych technik w bardziej złożonych projektach.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - To potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint w języku Java.
-2. **Jak rozpocząć konwersję plików SVG na kształty?**
-   - Wykonaj kroki konfiguracji i wdrożenia opisane w tym przewodniku.
-3. **Czy mogę używać Aspose.Slides z innymi frameworkami Java?**
-   - Tak, jest kompatybilny z większością środowisk programistycznych opartych na Javie.
-4. **Jakie są ograniczenia korzystania z Aspose.Slides dla Java?**
-   - Aby uzyskać pełny dostęp do funkcji, wymagana jest licencja. Wydajność może się różnić w zależności od zasobów systemowych.
-5. **Jak rozwiązywać typowe problemy występujące w procesie konwersji?**
-   - Upewnij się, że ścieżki i typy obiektów są poprawne i użyj narzędzi debugowania do śledzenia błędów.
+
+**Czym jest Aspose.Slides dla Java?**  
+To potężna biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint w języku Java.
+
+**Jak rozpocząć konwersję plików SVG na kształty?**  
+Wykonaj kroki konfiguracji i wdrożenia opisane w tym przewodniku.
+
+**Czy mogę używać Aspose.Slides z innymi frameworkami Java?**  
+Tak, jest kompatybilny z większością środowisk programistycznych opartych na Javie.
+
+**Jakie są ograniczenia korzystania z Aspose.Slides dla Java?**  
+Aby uzyskać pełny dostęp do funkcji, wymagana jest licencja. Wydajność może się różnić w zależności od zasobów systemowych.
+
+**Jak rozwiązywać typowe problemy występujące w procesie konwersji?**  
+Upewnij się, że ścieżki i typy obiektów są poprawne i użyj narzędzi debugowania do śledzenia błędów.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/slides/java/)

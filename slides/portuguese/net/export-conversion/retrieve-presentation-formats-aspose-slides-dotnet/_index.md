@@ -153,20 +153,20 @@ Agora você aprendeu a usar o Aspose.Slides para .NET para recuperar o formato d
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para .NET?**
-   - É uma biblioteca para gerenciar apresentações do PowerPoint programaticamente, oferecendo recursos como leitura, gravação e conversão de arquivos.
+**Para que é usado o Aspose.Slides para .NET?**  
+É uma biblioteca para gerenciar apresentações do PowerPoint programaticamente, oferecendo recursos como leitura, gravação e conversão de arquivos.
 
-2. **Como lidar com formatos não suportados no Aspose.Slides?**
-   - Use o `LoadFormat.Unknown` caso para gerenciar ou registrar arquivos que não correspondem aos formatos reconhecidos.
+**Como lidar com formatos não suportados no Aspose.Slides?**  
+Use o `LoadFormat.Unknown` caso para gerenciar ou registrar arquivos que não correspondem aos formatos reconhecidos.
 
-3. **O Aspose.Slides pode converter formatos de apresentação?**
-   - Sim, ele suporta conversão entre vários formatos, como PPTX para PDF e vice-versa.
+**O Aspose.Slides pode converter formatos de apresentação?**  
+Sim, ele suporta conversão entre vários formatos, como PPTX para PDF e vice-versa.
 
-4. **O que devo fazer se tiver problemas de desempenho?**
-   - Otimize seu código gerenciando recursos de forma eficaz e usando técnicas eficientes de tratamento de dados fornecidas pela biblioteca.
+**O que devo fazer se tiver problemas de desempenho?**  
+Otimize seu código gerenciando recursos de forma eficaz e usando técnicas eficientes de tratamento de dados fornecidas pela biblioteca.
 
-5. **Como posso estender esse recurso para diferentes tipos de arquivo?**
-   - Explore a documentação do Aspose.Slides para lidar com formatos adicionais e integrar recursos mais avançados ao seu aplicativo.
+**Como posso estender esse recurso para diferentes tipos de arquivo?**  
+Explore a documentação do Aspose.Slides para lidar com formatos adicionais e integrar recursos mais avançados ao seu aplicativo.
 
 ## Recursos
 

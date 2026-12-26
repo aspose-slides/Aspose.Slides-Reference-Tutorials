@@ -126,16 +126,21 @@ Experimenteer verder met andere effecten in Aspose.Slides of integreer deze func
 **Oproep tot actie**: Duik dieper in de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) en begin vandaag nog met het maken van dynamischere presentaties!
 
 ## FAQ-sectie
-1. **Kan ik verschillende transparantieniveaus toepassen?**
-   - Ja, pas de alfawaarde aan in `Color.from_argb` om het gewenste transparantieniveau in te stellen.
-2. **Hoe beheer ik meerdere dia's met deze functie?**
-   - Loop door elke dia met behulp van `for slide in pres.slides`.
-3. **Wat als mijn tekst geen schaduw heeft?**
-   - Zorg ervoor dat schaduweffecten zijn ingeschakeld in de PowerPoint-interface van uw tekst voordat u de wijzigingen programmatisch toepast.
-4. **Is er een manier om batchverwerking van presentaties te automatiseren?**
-   - Ja, batchbewerkingen uitvoeren met behulp van lussen en bestandsverwerking in Python.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp vanuit de community of neem direct contact op met Aspose.
+
+**Kan ik verschillende transparantieniveaus toepassen?**  
+Ja, pas de alfawaarde aan in `Color.from_argb` om het gewenste transparantieniveau in te stellen.
+
+**Hoe beheer ik meerdere dia's met deze functie?**  
+Loop door elke dia met behulp van `for slide in pres.slides`.
+
+**Wat als mijn tekst geen schaduw heeft?**  
+Zorg ervoor dat schaduweffecten zijn ingeschakeld in de PowerPoint-interface van uw tekst voordat u de wijzigingen programmatisch toepast.
+
+**Is er een manier om batchverwerking van presentaties te automatiseren?**  
+Ja, batchbewerkingen uitvoeren met behulp van lussen en bestandsverwerking in Python.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp vanuit de community of neem direct contact op met Aspose.
 
 ## Bronnen
 - **Documentatie**: Meer informatie vindt u op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

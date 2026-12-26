@@ -142,11 +142,15 @@ Door deze tutorial te volgen, heb je geleerd hoe je effectief hoeken van verbind
 - Experimenteer met verschillende presentaties om meer te ontdekken over de mogelijkheden van Aspose.Slides.
 - Overweeg om deze berekeningen te integreren in grotere automatiseringsworkflows of -toepassingen.
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides voor Python gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met een gratis proefversie, maar sommige functies zijn dan mogelijk beperkt.
-2. **Wat als de berekende hoek onjuist lijkt?**
-   - Controleer de invoerparameters nogmaals en zorg ervoor dat ze de gewenste afmetingen en omkeringen weergeven.
-3. **Kan deze methode ook niet-rechthoekige vormen verwerken?**
-   - In deze tutorial ligt de nadruk op lijnen en verbindingsstukken. Andere vormen vereisen mogelijk een andere aanpak.
-4. **Hoe integreer ik dit met andere systemen?**
-   - Gebruik Python-bibliotheken zoals `requests` of `smtplib` om berekende gegevens te delen met externe toepassingen.
+
+**Kan ik Aspose.Slides voor Python gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefversie, maar sommige functies zijn dan mogelijk beperkt.
+
+**Wat als de berekende hoek onjuist lijkt?**  
+Controleer de invoerparameters nogmaals en zorg ervoor dat ze de gewenste afmetingen en omkeringen weergeven.
+
+**Kan deze methode ook niet-rechthoekige vormen verwerken?**  
+In deze tutorial ligt de nadruk op lijnen en verbindingsstukken. Andere vormen vereisen mogelijk een andere aanpak.
+
+**Hoe integreer ik dit met andere systemen?**  
+Gebruik Python-bibliotheken zoals `requests` of `smtplib` om berekende gegevens te delen met externe toepassingen.

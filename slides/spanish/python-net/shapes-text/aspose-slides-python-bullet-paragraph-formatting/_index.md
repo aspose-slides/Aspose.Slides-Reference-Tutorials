@@ -177,16 +177,20 @@ Ya dominas cómo mejorar tus presentaciones usando Aspose.Slides con sangría de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de formatear texto en PowerPoint usando Python?**
-   - Utilice Aspose.Slides para obtener un control preciso sobre el formato de párrafos y viñetas.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Correr `pip install aspose.slides` en su terminal o símbolo del sistema.
-3. **¿Puedo personalizar los símbolos de viñetas con Aspose.Slides?**
-   - Sí, usa el `bullet.char` atributo para definir símbolos personalizados.
-4. **¿Qué debo tener en cuenta para el rendimiento al utilizar Aspose.Slides?**
-   - Optimice el uso de recursos y siga las prácticas de administración de memoria de Python.
-5. **¿Dónde puedo encontrar más recursos en Aspose.Slides?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas.
+**¿Cuál es la mejor manera de formatear texto en PowerPoint usando Python?**  
+Utilice Aspose.Slides para obtener un control preciso sobre el formato de párrafos y viñetas.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Correr `pip install aspose.slides` en su terminal o símbolo del sistema.
+
+**¿Puedo personalizar los símbolos de viñetas con Aspose.Slides?**  
+Sí, usa el `bullet.char` atributo para definir símbolos personalizados.
+
+**¿Qué debo tener en cuenta para el rendimiento al utilizar Aspose.Slides?**  
+Optimice el uso de recursos y siga las prácticas de administración de memoria de Python.
+
+**¿Dónde puedo encontrar más recursos en Aspose.Slides?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas.
 
 ## Recursos
 

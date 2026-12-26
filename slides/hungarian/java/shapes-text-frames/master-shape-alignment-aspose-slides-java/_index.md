@@ -166,20 +166,21 @@ Néha csak bizonyos alakzatokat kell igazítani egy csoporton belül. Ez a funkc
 Az Aspose.Slides for Java segítségével elsajátítva az alakzatok igazítását, professzionális és vizuálisan vonzó PowerPoint prezentációkat hozhatsz létre. Kísérletezz különböző igazításokkal és csoportosításokkal, hogy megtaláld az igényeidnek leginkább megfelelőt. Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül az Aspose weboldaláról.
 
-2. **Igazíthatok alakzatokat több dián keresztül?**
-   - Igen, haladjon végig a diákon, és szükség szerint alkalmazzon igazítási módszereket.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Használj Maven vagy Gradle függőségeket, vagy töltsd le közvetlenül az Aspose weboldaláról.
 
-3. **Milyen gyakori problémák vannak az alakzatok igazításával?**
-   - Győződjön meg a koordináták helyességéről; az eltérések gyakran a helytelen pozicionálási értékekből adódnak.
+**Igazíthatok alakzatokat több dián keresztül?**  
+Igen, haladjon végig a diákon, és szükség szerint alkalmazzon igazítási módszereket.
 
-4. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - Az erőforrásokat megfelelően kezelje, és a teljesítmény optimalizálása érdekében használjon kötegelt feldolgozást.
+**Milyen gyakori problémák vannak az alakzatok igazításával?**  
+Győződjön meg a koordináták helyességéről; az eltérések gyakran a helytelen pozicionálási értékekből adódnak.
 
-5. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzió érhető el, de a teljes hozzáféréshez licenc szükséges.
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Az erőforrásokat megfelelően kezelje, és a teljesítmény optimalizálása érdekében használjon kötegelt feldolgozást.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzió érhető el, de a teljes hozzáféréshez licenc szükséges.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)

@@ -147,20 +147,20 @@ Bu eğitimde, Python için Aspose.Slides kullanarak bir sunumu notlarla PDF'ye n
 
 ## SSS Bölümü
 
-1. **Birden fazla sunum için PDF dönüştürmeyi nasıl otomatikleştirebilirim?**
-   - PPTX dosyalarını içeren bir dizinde döngü oluşturarak her dosyaya aynı işlevi uygulayabilirsiniz.
+**Birden fazla sunum için PDF dönüştürmeyi nasıl otomatikleştirebilirim?**  
+PPTX dosyalarını içeren bir dizinde döngü oluşturarak her dosyaya aynı işlevi uygulayabilirsiniz.
 
-2. **Notlarım PDF'de düzgün görünmüyorsa ne yapmalıyım?**
-   - Kontrol et `NotesCommentsLayoutingOptions` Ayarlarınızı yapın ve istediğiniz çıktı formatıyla eşleştiğinden emin olun.
+**Notlarım PDF'de düzgün görünmüyorsa ne yapmalıyım?**  
+Kontrol et `NotesCommentsLayoutingOptions` Ayarlarınızı yapın ve istediğiniz çıktı formatıyla eşleştiğinden emin olun.
 
-3. **Notların yanında yorum da ekleyebilir miyim?**
-   - Evet, yapılandırın `comments_position` mülk, sizin ayarladığınız gibi benzer şekilde `notes_position`.
+**Notların yanında yorum da ekleyebilir miyim?**  
+Evet, yapılandırın `comments_position` mülk, sizin ayarladığınız gibi benzer şekilde `notes_position`.
 
-4. **PDF düzenini daha fazla özelleştirmenin bir yolu var mı?**
-   - Ek keşfedin `PdfOptions` kenar boşlukları ve yönlendirme gibi daha fazla özelleştirme seçeneği için ayarlar.
+**PDF düzenini daha fazla özelleştirmenin bir yolu var mı?**  
+Ek keşfedin `PdfOptions` kenar boşlukları ve yönlendirme gibi daha fazla özelleştirme seçeneği için ayarlar.
 
-5. **Sunum dosyam çok büyük olursa ne olur?**
-   - Bunu daha küçük bölümlere ayırmayı veya Aspose.Slides'ın bellek optimizasyon özelliklerini kullanmayı düşünün.
+**Sunum dosyam çok büyük olursa ne olur?**  
+Bunu daha küçük bölümlere ayırmayı veya Aspose.Slides'ın bellek optimizasyon özelliklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

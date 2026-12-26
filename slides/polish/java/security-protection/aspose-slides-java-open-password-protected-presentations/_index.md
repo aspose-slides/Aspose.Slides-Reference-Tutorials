@@ -134,16 +134,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach już
 
 ## Sekcja FAQ
 
-1. **Jak postępować w przypadku nieprawidłowych haseł?**
-   - Upewnij się, że hasło jest poprawne i spróbuj ponownie. Rozważ dodanie obsługi błędów w przypadku niepowodzeń uwierzytelniania.
-2. **Czy Aspose.Slides obsługuje inne formaty plików?**
-   - Tak, obsługuje różne formaty, w tym PPTX, PDF i inne.
-3. **Czy wydajność różni się w przypadku dużych prezentacji?**
-   - Wydajność może się różnić, dlatego rozważ optymalizację kodu zgodnie z opisem w sekcji dotyczącej wydajności.
-4. **Jakie są najczęstsze problemy występujące przy otwieraniu chronionych plików?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki lub hasła. Sprawdź je przed dalszym rozwiązywaniem problemów.
-5. **Czy mogę używać Aspose.Slides za darmo?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
+**Jak postępować w przypadku nieprawidłowych haseł?**  
+Upewnij się, że hasło jest poprawne i spróbuj ponownie. Rozważ dodanie obsługi błędów w przypadku niepowodzeń uwierzytelniania.
+
+**Czy Aspose.Slides obsługuje inne formaty plików?**  
+Tak, obsługuje różne formaty, w tym PPTX, PDF i inne.
+
+**Czy wydajność różni się w przypadku dużych prezentacji?**  
+Wydajność może się różnić, dlatego rozważ optymalizację kodu zgodnie z opisem w sekcji dotyczącej wydajności.
+
+**Jakie są najczęstsze problemy występujące przy otwieraniu chronionych plików?**  
+Typowe problemy obejmują nieprawidłowe ścieżki lub hasła. Sprawdź je przed dalszym rozwiązywaniem problemów.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

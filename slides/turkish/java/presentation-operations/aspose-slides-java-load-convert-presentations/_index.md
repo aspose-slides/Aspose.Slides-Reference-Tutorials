@@ -127,20 +127,20 @@ Bilginizi daha da artırmak için resmi [Aspose.Slides belgeleri](https://refere
 
 ## SSS Bölümü
 
-1. **Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**
-   - Dosyaları toplu olarak işlemek ve nesneleri hemen elden çıkarmak gibi hafızayı verimli kullanan teknikler kullanın.
+**Aspose.Slides ile büyük sunumları nasıl yönetebilirim?**  
+Dosyaları toplu olarak işlemek ve nesneleri hemen elden çıkarmak gibi hafızayı verimli kullanan teknikler kullanın.
 
-2. **Aspose.Slides Java kullanarak sunumlarımı XPS dışındaki formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Slides PDF, resim ve daha fazlası dahil olmak üzere birden fazla çıktı biçimini destekler.
+**Aspose.Slides Java kullanarak sunumlarımı XPS dışındaki formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Slides PDF, resim ve daha fazlası dahil olmak üzere birden fazla çıktı biçimini destekler.
 
-3. **Sunum yüklenirken bir hatayla karşılaşırsam ne olur?**
-   - Dosya yolunun doğru olduğundan emin olun ve dosyaya erişim için yeterli izinlerin olup olmadığını kontrol edin.
+**Sunum yüklenirken bir hatayla karşılaşırsam ne olur?**  
+Dosya yolunun doğru olduğundan emin olun ve dosyaya erişim için yeterli izinlerin olup olmadığını kontrol edin.
 
-4. **Slaytları dönüştürmeden önce düzenlemenin bir yolu var mı?**
-   - Kesinlikle! Çeşitli Aspose.Slides yöntemlerini kullanarak sunumları düzenleyebilirsiniz.
+**Slaytları dönüştürmeden önce düzenlemenin bir yolu var mı?**  
+Kesinlikle! Çeşitli Aspose.Slides yöntemlerini kullanarak sunumları düzenleyebilirsiniz.
 
-5. **Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**
-   - Bunu talep edin [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
+**Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**  
+Bunu talep edin [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

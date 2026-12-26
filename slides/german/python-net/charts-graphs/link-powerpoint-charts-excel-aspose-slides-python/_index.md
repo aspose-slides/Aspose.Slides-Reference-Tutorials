@@ -143,16 +143,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python eine
 
 ## FAQ-Bereich
 
-1. **Wie aktualisiere ich den externen Arbeitsmappenpfad?**
-   - Ändern Sie den Dateipfad innerhalb `set_external_workbook()` um auf den neuen Speicherort Ihrer Excel-Datei zu verweisen.
-2. **Was passiert, wenn die Excel-Datei fehlt?**
-   - Stellen Sie sicher, dass die angegebene Datei vorhanden ist. Andernfalls kann es beim Versuch, auf Daten zuzugreifen, zu einem Fehler von Aspose.Slides kommen.
-3. **Kann ich mehrere Diagramme mit verschiedenen Arbeitsmappen verknüpfen?**
-   - Ja, jedes Diagramm kann mit einer separaten Arbeitsmappe verknüpft werden. `set_external_workbook()` Verfahren.
-4. **Ist eine automatische Datenaktualisierung verfügbar?**
-   - Derzeit unterstützt die Funktion das Deaktivieren automatischer Updates. Suchen Sie in der Aspose.Slides-Dokumentation nach Updates für neue Funktionen.
-5. **Wie behebe ich Verbindungsprobleme mit Excel-Dateien?**
-   - Überprüfen Sie Dateipfade und Berechtigungen. Stellen Sie sicher, dass Ihre Python-Umgebung auf das Verzeichnis zugreifen kann, in dem die Arbeitsmappe gespeichert ist.
+**Wie aktualisiere ich den externen Arbeitsmappenpfad?**  
+Ändern Sie den Dateipfad innerhalb `set_external_workbook()` um auf den neuen Speicherort Ihrer Excel-Datei zu verweisen.
+
+**Was passiert, wenn die Excel-Datei fehlt?**  
+Stellen Sie sicher, dass die angegebene Datei vorhanden ist. Andernfalls kann es beim Versuch, auf Daten zuzugreifen, zu einem Fehler von Aspose.Slides kommen.
+
+**Kann ich mehrere Diagramme mit verschiedenen Arbeitsmappen verknüpfen?**  
+Ja, jedes Diagramm kann mit einer separaten Arbeitsmappe verknüpft werden. `set_external_workbook()` Verfahren.
+
+**Ist eine automatische Datenaktualisierung verfügbar?**  
+Derzeit unterstützt die Funktion das Deaktivieren automatischer Updates. Suchen Sie in der Aspose.Slides-Dokumentation nach Updates für neue Funktionen.
+
+**Wie behebe ich Verbindungsprobleme mit Excel-Dateien?**  
+Überprüfen Sie Dateipfade und Berechtigungen. Stellen Sie sicher, dass Ihre Python-Umgebung auf das Verzeichnis zugreifen kann, in dem die Arbeitsmappe gespeichert ist.
 
 ## Ressourcen
 

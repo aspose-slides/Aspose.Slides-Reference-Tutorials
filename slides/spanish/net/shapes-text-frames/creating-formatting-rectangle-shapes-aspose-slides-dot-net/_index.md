@@ -107,16 +107,22 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 Aprendió a crear y formatear un rectángulo en PowerPoint con Aspose.Slides para .NET. Este tutorial abordó la configuración del entorno, la implementación del código y la exploración de aplicaciones prácticas. Para profundizar en el tema, considere explorar formas más complejas o automatizar presentaciones completas con esta potente biblioteca.
 ¡Pruebe experimentar con diferentes colores y estilos de borde para ver cómo pueden mejorar sus presentaciones!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca completa que permite a los desarrolladores crear, modificar y manipular presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se describe en la sección de configuración anterior.
-3. **¿Puedo aplicar otras formas usando este método?**
-   - Sí, puedes usar un código similar para crear varias formas como círculos y elipses cambiando el `ShapeType`.
-4. **¿Cuáles son los problemas comunes al formatear formas?**
-   - Los problemas comunes incluyen un posicionamiento o tamaño incorrecto debido a una configuración incorrecta de los parámetros.
-5. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice el uso de recursos, administre la memoria de manera eficaz y utilice prácticas de codificación eficientes como se analiza en la sección de rendimiento.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca completa que permite a los desarrolladores crear, modificar y manipular presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se describe en la sección de configuración anterior.
+
+**¿Puedo aplicar otras formas usando este método?**  
+Sí, puedes usar un código similar para crear varias formas como círculos y elipses cambiando el `ShapeType`.
+
+**¿Cuáles son los problemas comunes al formatear formas?**  
+Los problemas comunes incluyen un posicionamiento o tamaño incorrecto debido a una configuración incorrecta de los parámetros.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice el uso de recursos, administre la memoria de manera eficaz y utilice prácticas de codificación eficientes como se analiza en la sección de rendimiento.
+
 ## Recursos
 - [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Fedezze fel az Aspose.Slides által kínált további funkciókat, például a d
 **Cselekvésre ösztönzés**: Alkalmazza ezt a megoldást a következő projektjében az érzékeny információk hatékony védelme érdekében!
 
 ## GYIK szekció
-1. **Mi a minimális Python verzió, ami szükséges az Aspose.Slides használatához?**
-   - Python 3.6-os vagy újabb verzió ajánlott.
-2. **Titkosíthatok egy PowerPoint fájlt diák hozzáadása nélkül?**
-   - Igen, de győződjön meg arról, hogy legalább egy dia elérhető a mentéshez.
-3. **Hogyan tudom megváltoztatni a titkosítási jelszót a beállítás után?**
-   - Fejtse vissza a titkosítást a jelenlegi jelszóval, majd titkosítsa újra egy újra.
-4. **Az Aspose.Slides kompatibilis az összes PowerPoint fájlformátummal?**
-   - A legtöbb PPT, PPTX és ODP formátumot támogatja.
-5. **Milyen tippeket tudtok adni a nagyméretű prezentációk optimalizálásához?**
-   - Csökkentse a képméretet és távolítsa el a felesleges elemeket a titkosítás előtt.
+
+**Mi a minimális Python verzió, ami szükséges az Aspose.Slides használatához?**  
+Python 3.6-os vagy újabb verzió ajánlott.
+
+**Titkosíthatok egy PowerPoint fájlt diák hozzáadása nélkül?**  
+Igen, de győződjön meg arról, hogy legalább egy dia elérhető a mentéshez.
+
+**Hogyan tudom megváltoztatni a titkosítási jelszót a beállítás után?**  
+Fejtse vissza a titkosítást a jelenlegi jelszóval, majd titkosítsa újra egy újra.
+
+**Az Aspose.Slides kompatibilis az összes PowerPoint fájlformátummal?**  
+A legtöbb PPT, PPTX és ODP formátumot támogatja.
+
+**Milyen tippeket tudtok adni a nagyméretű prezentációk optimalizálásához?**  
+Csökkentse a képméretet és távolítsa el a felesleges elemeket a titkosítás előtt.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

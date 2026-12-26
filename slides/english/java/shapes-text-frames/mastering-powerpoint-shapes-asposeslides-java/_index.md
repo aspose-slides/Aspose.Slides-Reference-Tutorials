@@ -170,12 +170,14 @@ You've now mastered the basics of creating and connecting shapes in PowerPoint u
 
 ## FAQ Section
 
-1. **What if my shapes aren't connecting?**
-   - Ensure the connection site indices are within valid bounds.
-2. **Can I use other shape types?**
-   - Yes, explore various `ShapeType` options available in Aspose.Slides.
-3. **How do I handle large presentations efficiently?**
-   - Implement performance optimization strategies discussed earlier.
+**What if my shapes aren't connecting?**  
+Ensure the connection site indices are within valid bounds.
+
+**Can I use other shape types?**  
+Yes, explore various `ShapeType` options available in Aspose.Slides.
+
+**How do I handle large presentations efficiently?**  
+Implement performance optimization strategies discussed earlier.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)

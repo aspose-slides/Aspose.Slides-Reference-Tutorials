@@ -134,16 +134,20 @@ img.save("YOUR_OUTPUT_DIRECTORY/GradientStyleExample-out.png", ImageFormat.Png);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Java？**
-   - 您可以通过 Maven 或 Gradle 安装它，或者直接从 Aspose 网站下载 JAR。
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，探索其功能。
-3. **在演示文稿中使用渐变样式有什么好处？**
-   - 渐变样式为您的幻灯片增添了视觉趣味和专业性。
-4. **如何解决渲染问题？**
-   - 确保所有依赖项都配置正确并且路径准确。
-5. **Aspose.Slides 与其他编程语言兼容吗？**
-   - 是的，它适用于.NET、C++、PHP、Python 等。
+**如何安装 Aspose.Slides for Java？**  
+您可以通过 Maven 或 Gradle 安装它，或者直接从 Aspose 网站下载 JAR。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，探索其功能。
+
+**在演示文稿中使用渐变样式有什么好处？**  
+渐变样式为您的幻灯片增添了视觉趣味和专业性。
+
+**如何解决渲染问题？**  
+确保所有依赖项都配置正确并且路径准确。
+
+**Aspose.Slides 与其他编程语言兼容吗？**  
+是的，它适用于.NET、C++、PHP、Python 等。
 
 ## 资源
 

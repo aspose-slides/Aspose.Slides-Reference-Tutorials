@@ -128,20 +128,21 @@ In deze tutorial hebben we uitgelegd hoe je dia's kunt klonen tussen PowerPoint-
 Klaar voor de volgende stap? Experimenteer met verschillende configuraties of ontdek extra functies in de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
 
 ## FAQ-sectie
-1. **Kan ik meerdere dia's tegelijk klonen?**
-   Ja, u kunt door de dia's bladeren en gebruiken `add_clone()` voor elk.
 
-2. **Wat gebeurt er als er al een dia in de doelpresentatie bestaat?**
-   U moet duplicaten programmatisch verwerken of de logica van uw code handmatig aanpassen.
+**Kan ik meerdere dia's tegelijk klonen?**  
+Ja, u kunt door de dia's bladeren en gebruiken `add_clone()` voor elk.
 
-3. **Hoe krijg ik toegang tot afzonderlijke elementen van een gekloonde dia?**
-   Toegang tot elementen met behulp van standaard Python-indexering na klonen.
+**Wat gebeurt er als er al een dia in de doelpresentatie bestaat?**  
+U moet duplicaten programmatisch verwerken of de logica van uw code handmatig aanpassen.
 
-4. **Is er een limiet aan het aantal dia's dat gekloond kan worden?**
-   Er is geen specifieke limiet, maar houd bij grote presentaties rekening met de prestaties.
+**Hoe krijg ik toegang tot afzonderlijke elementen van een gekloonde dia?**  
+Toegang tot elementen met behulp van standaard Python-indexering na klonen.
 
-5. **Waar kan ik meer geavanceerde functies vinden?**
-   Ontdek verder in de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
+**Is er een limiet aan het aantal dia's dat gekloond kan worden?**  
+Er is geen specifieke limiet, maar houd bij grote presentaties rekening met de prestaties.
+
+**Waar kan ik meer geavanceerde functies vinden?**  
+Ontdek verder in de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
 
 ## Bronnen
 - **Documentatie**: [Aspose-dia's voor Python-documentatie](https://reference.aspose.com/slides/python-net/)

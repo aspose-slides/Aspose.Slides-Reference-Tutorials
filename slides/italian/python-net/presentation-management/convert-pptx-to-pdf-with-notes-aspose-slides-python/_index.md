@@ -147,20 +147,20 @@ In questo tutorial, hai imparato a convertire una presentazione in PDF con note 
 
 ## Sezione FAQ
 
-1. **Come posso automatizzare la conversione PDF per più presentazioni?**
-   - È possibile scorrere una directory contenente file PPTX, applicando la stessa funzione a ciascun file.
+**Come posso automatizzare la conversione PDF per più presentazioni?**  
+È possibile scorrere una directory contenente file PPTX, applicando la stessa funzione a ciascun file.
 
-2. **Cosa succede se le mie note non vengono visualizzate correttamente nel PDF?**
-   - Controlla il tuo `NotesCommentsLayoutingOptions` impostazioni e assicurati che corrispondano al formato di output desiderato.
+**Cosa succede se le mie note non vengono visualizzate correttamente nel PDF?**  
+Controlla il tuo `NotesCommentsLayoutingOptions` impostazioni e assicurati che corrispondano al formato di output desiderato.
 
-3. **Posso includere commenti insieme alle note?**
-   - Sì, configura il `comments_position` proprietà in modo simile a come hai impostato `notes_position`.
+**Posso includere commenti insieme alle note?**  
+Sì, configura il `comments_position` proprietà in modo simile a come hai impostato `notes_position`.
 
-4. **Esiste un modo per personalizzare ulteriormente il layout del PDF?**
-   - Esplora ulteriori `PdfOptions` impostazioni per ulteriori opzioni di personalizzazione come margini e orientamento.
+**Esiste un modo per personalizzare ulteriormente il layout del PDF?**  
+Esplora ulteriori `PdfOptions` impostazioni per ulteriori opzioni di personalizzazione come margini e orientamento.
 
-5. **Cosa succede se il file della mia presentazione è molto grande?**
-   - Si consiglia di suddividerlo in sezioni più piccole o di utilizzare le funzionalità di ottimizzazione della memoria di Aspose.Slides.
+**Cosa succede se il file della mia presentazione è molto grande?**  
+Si consiglia di suddividerlo in sezioni più piccole o di utilizzare le funzionalità di ottimizzazione della memoria di Aspose.Slides.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

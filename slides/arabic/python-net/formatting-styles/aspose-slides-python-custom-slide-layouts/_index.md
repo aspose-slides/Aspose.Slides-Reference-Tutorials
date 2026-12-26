@@ -177,20 +177,20 @@ def save_presentation(pres, output_path):
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Slides لـ Python؟**
-   - يستخدم `pip install aspose.slides` لإضافته إلى بيئتك.
+**كيف أقوم بتثبيت Aspose.Slides لـ Python؟**  
+يستخدم `pip install aspose.slides` لإضافته إلى بيئتك.
 
-2. **هل يمكنني استخدام Aspose.Slides بدون ترخيص؟**
-   - نعم، مع بعض القيود. فكّر في الحصول على ترخيص مؤقت أو كامل للميزات الإضافية.
+**هل يمكنني استخدام Aspose.Slides بدون ترخيص؟**  
+نعم، مع بعض القيود. فكّر في الحصول على ترخيص مؤقت أو كامل للميزات الإضافية.
 
-3. **ما هي أنواع العناصر النائبة التي يمكنني إضافتها؟**
-   - تتوفر عناصر نائبة للمحتوى والنص (العمودي) والمخطط والجدول.
+**ما هي أنواع العناصر النائبة التي يمكنني إضافتها؟**  
+تتوفر عناصر نائبة للمحتوى والنص (العمودي) والمخطط والجدول.
 
-4. **كيف أحفظ عرضي التقديمي بتنسيقات مختلفة؟**
-   - يستخدم `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` لتحديد التنسيق.
+**كيف أحفظ عرضي التقديمي بتنسيقات مختلفة؟**  
+يستخدم `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` لتحديد التنسيق.
 
-5. **أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Slides لـ Python؟**
-   - يزور [وثائق Aspose](https://reference.aspose.com/slides/python-net/) للحصول على أدلة شاملة ومراجع API.
+**أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Slides لـ Python؟**  
+يزور [وثائق Aspose](https://reference.aspose.com/slides/python-net/) للحصول على أدلة شاملة ومراجع API.
 
 ## موارد
 - **التوثيق:** [توثيق Aspose.Slides](https://reference.aspose.com/slides/python-net/)

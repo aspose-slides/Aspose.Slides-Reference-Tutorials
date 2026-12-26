@@ -141,20 +141,20 @@ Configurar el tamaño de página del PDF con Aspose.Slides para Python mejora la
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que mi contenido se ajuste al tamaño de la página PDF?**
-   - Usar `slides.SlideSizeScaleType.ENSURE_FIT` Al configurar el tamaño de la diapositiva.
+**¿Cómo puedo asegurarme de que mi contenido se ajuste al tamaño de la página PDF?**  
+Usar `slides.SlideSizeScaleType.ENSURE_FIT` Al configurar el tamaño de la diapositiva.
 
-2. **¿Puedo configurar tamaños de página personalizados distintos de A4 o Carta?**
-   - Sí, Aspose.Slides permite dimensiones personalizadas a través de `set_size()` con parámetros específicos de ancho y alto.
+**¿Puedo configurar tamaños de página personalizados distintos de A4 o Carta?**  
+Sí, Aspose.Slides permite dimensiones personalizadas a través de `set_size()` con parámetros específicos de ancho y alto.
 
-3. **¿Cuál es una resolución suficiente para las exportaciones PDF?**
-   - Se recomienda una resolución de 600 DPI (puntos por pulgada) para obtener una salida de alta calidad.
+**¿Cuál es una resolución suficiente para las exportaciones PDF?**  
+Se recomienda una resolución de 600 DPI (puntos por pulgada) para obtener una salida de alta calidad.
 
-4. **¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**
-   - Considere dividir archivos grandes u optimizar las resoluciones de imagen antes de exportar.
+**¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**  
+Considere dividir archivos grandes u optimizar las resoluciones de imagen antes de exportar.
 
-5. **¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) y [Foro de soporte](https://forum.aspose.com/c/slides/11).
+**¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) y [Foro de soporte](https://forum.aspose.com/c/slides/11).
 
 ## Recursos
 

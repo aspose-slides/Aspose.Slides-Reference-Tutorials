@@ -142,20 +142,21 @@ Implementering av hantering av avbrottstoken med Aspose.Slides för Java möjlig
 Utforska vidare genom att experimentera med olika avbrottsscenarier eller integrera den här funktionen i större projekt. Överväg att utöka dina kunskaper om multitrådning i Java för att maximera effektiviteten.
 
 ## FAQ-sektion
-1. **Vad är en avbrottstoken?**
-   En avbrottstoken hjälper till att hantera avbrytandet av uppgifter, vilket gör att applikationer kan pausa pågående operationer utan problem.
 
-2. **Kan jag använda Aspose.Slides gratis?**
-   Du kan börja med en gratis provperiod för att utforska dess funktioner innan du köper en licens.
+**Vad är en avbrottstoken?**  
+En avbrottstoken hjälper till att hantera avbrytandet av uppgifter, vilket gör att applikationer kan pausa pågående operationer utan problem.
 
-3. **Är hantering av avbrott resurskrävande?**
-   Korrekt implementerat är det effektivt och lägger inte till betydande omkostnader för din applikation.
+**Kan jag använda Aspose.Slides gratis?**  
+Du kan börja med en gratis provperiod för att utforska dess funktioner innan du köper en licens.
 
-4. **Var hittar jag mer information om Aspose.Slides?**
-   Kolla in [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/) för detaljerade guider och API-referenser.
+**Är hantering av avbrott resurskrävande?**  
+Korrekt implementerat är det effektivt och lägger inte till betydande omkostnader för din applikation.
 
-5. **Vad händer om min uppgift behöver återupptas efter avbrottet?**
-   Du måste utforma din applikationslogik för att hantera återupptagning och lagra tillstånd före avbrott om det behövs.
+**Var hittar jag mer information om Aspose.Slides?**  
+Kolla in [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/) för detaljerade guider och API-referenser.
+
+**Vad händer om min uppgift behöver återupptas efter avbrottet?**  
+Du måste utforma din applikationslogik för att hantera återupptagning och lagra tillstånd före avbrott om det behövs.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

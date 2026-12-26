@@ -167,17 +167,17 @@ Gotowy, aby samemu wypróbować to rozwiązanie? Zanurz się w kodzie i zacznij 
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy ze ścieżką dostępu plików podczas kopiowania skoroszytów?**
-   - Upewnij się, że ścieżki są poprawnie określone, w razie potrzeby użyj ścieżek bezwzględnych, aby zapewnić przejrzystość, i sprawdź uprawnienia do katalogów.
+**Jak rozwiązywać problemy ze ścieżką dostępu plików podczas kopiowania skoroszytów?**  
+Upewnij się, że ścieżki są poprawnie określone, w razie potrzeby użyj ścieżek bezwzględnych, aby zapewnić przejrzystość, i sprawdź uprawnienia do katalogów.
 
-2. **Czy Aspose.Slides obsługuje duże zbiory danych w wykresach?**
-   - Tak, ale wydajność może się różnić w zależności od zasobów systemowych. Rozważ optymalizację zestawów danych przed integracją.
+**Czy Aspose.Slides obsługuje duże zbiory danych w wykresach?**  
+Tak, ale wydajność może się różnić w zależności od zasobów systemowych. Rozważ optymalizację zestawów danych przed integracją.
 
-3. **Czy można dynamicznie aktualizować wykresy w trakcie prezentacji?**
-   - Wykresy połączone z zewnętrznymi skoroszytami można aktualizować poprzez odświeżenie pliku źródłowego programu Excel i ponowne otwarcie programu PowerPoint.
+**Czy można dynamicznie aktualizować wykresy w trakcie prezentacji?**  
+Wykresy połączone z zewnętrznymi skoroszytami można aktualizować poprzez odświeżenie pliku źródłowego programu Excel i ponowne otwarcie programu PowerPoint.
 
-4. **Jakie typowe problemy występują podczas konfiguracji Aspose.Slides dla języka Python?**
-   - Do typowych problemów zaliczają się błędy instalacji, niejasności dotyczące konfiguracji licencji oraz problemy ze zgodnością wersji z Pythonem.
+**Jakie typowe problemy występują podczas konfiguracji Aspose.Slides dla języka Python?**  
+Do typowych problemów zaliczają się błędy instalacji, niejasności dotyczące konfiguracji licencji oraz problemy ze zgodnością wersji z Pythonem.
 
-5. **Jak uzyskać tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) o jego wydanie, co zapewni dodatkowy czas na ocenę możliwości produktu.
+**Jak uzyskać tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) o jego wydanie, co zapewni dodatkowy czas na ocenę możliwości produktu.

@@ -162,20 +162,20 @@ Använd gärna den här lösningen i dina projekt och se hur den förbättrar di
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Slides?**  
-   Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes webbplats.
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes webbplats.
 
-2. **Kan jag klona bilder utan att kopiera huvudbilden?**  
-   Ja, använd `slds.AddClone(SourceSlide)` för att endast klona bildinnehållet.
+**Kan jag klona bilder utan att kopiera huvudbilden?**  
+Ja, använd `slds.AddClone(SourceSlide)` för att endast klona bildinnehållet.
 
-3. **Vilka är några begränsningar med att klona bilder med mallar?**  
-   Se till att anpassade layouter eller unika element i mallbilder stöds i både käll- och målpresentationer.
+**Vilka är några begränsningar med att klona bilder med mallar?**  
+Se till att anpassade layouter eller unika element i mallbilder stöds i både käll- och målpresentationer.
 
-4. **Hur hanterar jag fel vid kloning?**  
-   Implementera try-catch-block för att hantera undantag, särskilt för IO-operationer och licensproblem.
+**Hur hanterar jag fel vid kloning?**  
+Implementera try-catch-block för att hantera undantag, särskilt för IO-operationer och licensproblem.
 
-5. **Kan jag klona flera bilder samtidigt?**  
-   Iterera över önskade bilder med hjälp av en loop och applicera `AddClone()` inom varje iteration.
+**Kan jag klona flera bilder samtidigt?**  
+Iterera över önskade bilder med hjälp av en loop och applicera `AddClone()` inom varje iteration.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

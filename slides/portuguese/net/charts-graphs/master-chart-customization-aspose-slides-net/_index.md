@@ -152,16 +152,21 @@ Agora você domina a arte de ocultar elementos gráficos desnecessários em apre
 Pronto para levar suas habilidades de apresentação para o próximo nível? Experimente implementar estas soluções hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como faço para ocultar um eixo específico no meu gráfico?**
-   - Definir `IsVisible` propriedade do eixo desejado para `false`.
-2. **Posso alterar a cor dos rótulos de dados?**
-   - Sim, use `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` para personalização.
-3. **E se eu precisar mostrar as linhas de grade novamente mais tarde?**
-   - Basta definir `FillType` voltar para uma opção visível como `Solid`.
-4. **Como posso aplicar essas personalizações a vários gráficos em uma apresentação?**
-   - Repita cada slide e aplique as alterações de forma semelhante.
-5. **Há suporte para outros tipos de gráficos com opções de personalização semelhantes?**
-   - Sim, o Aspose.Slides suporta vários tipos de gráficos; consulte a documentação para obter detalhes.
+
+**Como faço para ocultar um eixo específico no meu gráfico?**  
+Definir `IsVisible` propriedade do eixo desejado para `false`.
+
+**Posso alterar a cor dos rótulos de dados?**  
+Sim, use `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` para personalização.
+
+**E se eu precisar mostrar as linhas de grade novamente mais tarde?**  
+Basta definir `FillType` voltar para uma opção visível como `Solid`.
+
+**Como posso aplicar essas personalizações a vários gráficos em uma apresentação?**  
+Repita cada slide e aplique as alterações de forma semelhante.
+
+**Há suporte para outros tipos de gráficos com opções de personalização semelhantes?**  
+Sim, o Aspose.Slides suporta vários tipos de gráficos; consulte a documentação para obter detalhes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

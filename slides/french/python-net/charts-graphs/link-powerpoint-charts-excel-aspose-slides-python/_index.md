@@ -143,16 +143,20 @@ En suivant ce tutoriel, vous avez appris à configurer un classeur externe pour 
 
 ## Section FAQ
 
-1. **Comment mettre à jour le chemin du classeur externe ?**
-   - Modifier la chaîne de chemin d'accès au fichier dans `set_external_workbook()` pour pointer vers l'emplacement de votre nouvel fichier Excel.
-2. **Que se passe-t-il si le fichier Excel est manquant ?**
-   - Assurez-vous que le fichier spécifié existe ; sinon, Aspose.Slides peut générer une erreur lors de la tentative d'accès aux données.
-3. **Puis-je lier plusieurs graphiques à différents classeurs ?**
-   - Oui, chaque graphique peut être lié à un classeur distinct à l'aide de son `set_external_workbook()` méthode.
-4. **La mise à jour automatique des données est-elle disponible ?**
-   - Actuellement, la fonctionnalité prend en charge la désactivation des mises à jour automatiques ; vérifiez les mises à jour dans la documentation Aspose.Slides pour les nouvelles fonctionnalités.
-5. **Comment résoudre les problèmes de connexion avec les fichiers Excel ?**
-   - Vérifiez les chemins d’accès et les autorisations des fichiers ; assurez-vous que votre environnement Python peut accéder au répertoire dans lequel le classeur est stocké.
+**Comment mettre à jour le chemin du classeur externe ?**  
+Modifier la chaîne de chemin d'accès au fichier dans `set_external_workbook()` pour pointer vers l'emplacement de votre nouvel fichier Excel.
+
+**Que se passe-t-il si le fichier Excel est manquant ?**  
+Assurez-vous que le fichier spécifié existe ; sinon, Aspose.Slides peut générer une erreur lors de la tentative d'accès aux données.
+
+**Puis-je lier plusieurs graphiques à différents classeurs ?**  
+Oui, chaque graphique peut être lié à un classeur distinct à l'aide de son `set_external_workbook()` méthode.
+
+**La mise à jour automatique des données est-elle disponible ?**  
+Actuellement, la fonctionnalité prend en charge la désactivation des mises à jour automatiques ; vérifiez les mises à jour dans la documentation Aspose.Slides pour les nouvelles fonctionnalités.
+
+**Comment résoudre les problèmes de connexion avec les fichiers Excel ?**  
+Vérifiez les chemins d’accès et les autorisations des fichiers ; assurez-vous que votre environnement Python peut accéder au répertoire dans lequel le classeur est stocké.
 
 ## Ressources
 

@@ -133,16 +133,21 @@ Vid det här laget bör du ha en god förståelse för hur man lägger till kolu
 **Nästa steg**Försök att implementera den här lösningen i ett av dina projekt och utforska mer avancerade anpassningsalternativ som finns tillgängliga i Aspose.Slides.
 
 ## FAQ-sektion
-1. **Kan jag lägga till fler än två kolumner?**
-   - Ja, justera `column_count` till valfritt önskat nummer.
-2. **Vad händer om min text inte passar bra?**
-   - Ändra formstorleken eller minska teckenstorleken för bättre passform.
-3. **Behöver jag en licens för alla funktioner?**
-   - Medan vissa funktioner är tillgängliga i testläge rekommenderas en fullständig licens för produktionsanvändning.
-4. **Kan jag integrera detta med andra Python-bibliotek?**
-   - Absolut! Aspose.Slides fungerar bra tillsammans med andra databehandlings- och presentationsbibliotek.
-5. **Finns det support om jag stöter på problem?**
-   - Besök [Aspose-forum](https://forum.aspose.com/c/slides/11) eller hänvisa till deras omfattande dokumentation för hjälp.
+
+**Kan jag lägga till fler än två kolumner?**  
+Ja, justera `column_count` till valfritt önskat nummer.
+
+**Vad händer om min text inte passar bra?**  
+Ändra formstorleken eller minska teckenstorleken för bättre passform.
+
+**Behöver jag en licens för alla funktioner?**  
+Medan vissa funktioner är tillgängliga i testläge rekommenderas en fullständig licens för produktionsanvändning.
+
+**Kan jag integrera detta med andra Python-bibliotek?**  
+Absolut! Aspose.Slides fungerar bra tillsammans med andra databehandlings- och presentationsbibliotek.
+
+**Finns det support om jag stöter på problem?**  
+Besök [Aspose-forum](https://forum.aspose.com/c/slides/11) eller hänvisa till deras omfattande dokumentation för hjälp.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

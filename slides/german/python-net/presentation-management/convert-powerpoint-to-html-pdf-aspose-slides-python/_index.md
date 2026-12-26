@@ -159,16 +159,20 @@ Zu den nächsten Schritten gehört das Erkunden anderer von Aspose.Slides bereit
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich bei der Konvertierung mit großen Präsentationen um?**
-   - Erwägen Sie, die Qualitätseinstellungen anzupassen und die Folien bei Bedarf in kleinere Stapel aufzuteilen.
-2. **Kann ich das Erscheinungsbild von HTML-Ausgaben anpassen?**
-   - Ja, formatieren Sie Ihr HTML nach der ersten Konvertierung weiter mit CSS.
-3. **Was ist, wenn meine PDF-Konvertierung langsam ist?**
-   - Überprüfen Sie die Leistungsmetriken des Systems und erwägen Sie vor der Konvertierung eine Optimierung der Präsentationsdateigröße.
-4. **Gibt es eine Möglichkeit, mehrere Präsentationen gleichzeitig im Stapel zu verarbeiten?**
-   - Durchlaufen Sie die Dateien in einem Verzeichnis und wenden Sie für jede Datei programmgesteuert dieselbe Konvertierungslogik an.
-5. **Wie behebe ich Lizenzprobleme mit Aspose.Slides?**
-   - Stellen Sie sicher, dass Ihre Lizenzdatei wie oben gezeigt korrekt angegeben und geladen ist.
+**Wie gehe ich bei der Konvertierung mit großen Präsentationen um?**  
+Erwägen Sie, die Qualitätseinstellungen anzupassen und die Folien bei Bedarf in kleinere Stapel aufzuteilen.
+
+**Kann ich das Erscheinungsbild von HTML-Ausgaben anpassen?**  
+Ja, formatieren Sie Ihr HTML nach der ersten Konvertierung weiter mit CSS.
+
+**Was ist, wenn meine PDF-Konvertierung langsam ist?**  
+Überprüfen Sie die Leistungsmetriken des Systems und erwägen Sie vor der Konvertierung eine Optimierung der Präsentationsdateigröße.
+
+**Gibt es eine Möglichkeit, mehrere Präsentationen gleichzeitig im Stapel zu verarbeiten?**  
+Durchlaufen Sie die Dateien in einem Verzeichnis und wenden Sie für jede Datei programmgesteuert dieselbe Konvertierungslogik an.
+
+**Wie behebe ich Lizenzprobleme mit Aspose.Slides?**  
+Stellen Sie sicher, dass Ihre Lizenzdatei wie oben gezeigt korrekt angegeben und geladen ist.
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

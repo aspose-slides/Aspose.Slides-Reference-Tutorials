@@ -146,20 +146,20 @@ Aspose.Slides .NET ile bir sunburst grafiği oluşturmak, adımları anladığı
 
 ## SSS Bölümü
 
-1. **Sunburst Grafiği Nedir?**
-   - Güneş patlaması grafiği, hiyerarşik verileri görsel olarak eşmerkezli halkalar şeklinde temsil eder ve kategoriler arasındaki ilişkileri göstermek için idealdir.
+**Sunburst Grafiği Nedir?**  
+Güneş patlaması grafiği, hiyerarşik verileri görsel olarak eşmerkezli halkalar şeklinde temsil eder ve kategoriler arasındaki ilişkileri göstermek için idealdir.
 
-2. **Güneş patlaması grafiğinin renklerini özelleştirebilir miyim?**
-   - Evet, Aspose.Slides farklı seviyeler için renk şemaları da dahil olmak üzere kapsamlı özelleştirmeye izin veriyor.
+**Güneş patlaması grafiğinin renklerini özelleştirebilir miyim?**  
+Evet, Aspose.Slides farklı seviyeler için renk şemaları da dahil olmak üzere kapsamlı özelleştirmeye izin veriyor.
 
-3. **Sunburst grafiğini canlı veri akışlarıyla entegre etmek mümkün müdür?**
-   - Doğrudan entegrasyon hazır olarak mevcut olmasa da, verileri manuel olarak veya komut dosyaları aracılığıyla güncelleyebilirsiniz.
+**Sunburst grafiğini canlı veri akışlarıyla entegre etmek mümkün müdür?**  
+Doğrudan entegrasyon hazır olarak mevcut olmasa da, verileri manuel olarak veya komut dosyaları aracılığıyla güncelleyebilirsiniz.
 
-4. **Sunburst grafiğinde büyük veri kümelerini nasıl işlerim?**
-   - Okunabilirliği korumak için kategorileri bir araya getirerek ve temel hiyerarşilere odaklanarak basitleştirin.
+**Sunburst grafiğinde büyük veri kümelerini nasıl işlerim?**  
+Okunabilirliği korumak için kategorileri bir araya getirerek ve temel hiyerarşilere odaklanarak basitleştirin.
 
-5. **.NET'te grafik oluşturmak için Aspose.Slides'a alternatifler nelerdir?**
-   - Diğer kütüphaneler arasında Microsoft Office Interop, Open XML SDK ve DevExpress veya Telerik gibi üçüncü taraf araçları yer alır.
+**.NET'te grafik oluşturmak için Aspose.Slides'a alternatifler nelerdir?**  
+Diğer kütüphaneler arasında Microsoft Office Interop, Open XML SDK ve DevExpress veya Telerik gibi üçüncü taraf araçları yer alır.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

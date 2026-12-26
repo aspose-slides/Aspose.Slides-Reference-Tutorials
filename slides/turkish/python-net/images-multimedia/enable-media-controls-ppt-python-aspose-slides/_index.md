@@ -126,20 +126,20 @@ Sonraki adımlar? Bu özelliği diğer sistemlerle entegre etmeyi deneyin veya s
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı bir şekilde oluşturmanıza, değiştirmenize ve yönetmenize olanak tanıyan güçlü bir kütüphane.
+**Python için Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı bir şekilde oluşturmanıza, değiştirmenize ve yönetmenize olanak tanıyan güçlü bir kütüphane.
 
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Komutu kullanın `pip install aspose.slides` pip aracılığıyla kurmak için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Komutu kullanın `pip install aspose.slides` pip aracılığıyla kurmak için.
 
-3. **Lisans olmadan medya kontrollerini etkinleştirebilir miyim?**
-   - Evet, ancak sınırlı işlevselliğe sahip. Geçici bir lisans başvurusunda bulunmayı veya genişletilmiş özellikler için tam lisans satın almayı düşünün.
+**Lisans olmadan medya kontrollerini etkinleştirebilir miyim?**  
+Evet, ancak sınırlı işlevselliğe sahip. Geçici bir lisans başvurusunda bulunmayı veya genişletilmiş özellikler için tam lisans satın almayı düşünün.
 
-4. **Bu özellik kullanılarak hangi medya türleri kontrol edilebilir?**
-   - Slaytlarınızdaki gömülü video ve ses dosyalarını kontrol edebilirsiniz.
+**Bu özellik kullanılarak hangi medya türleri kontrol edilebilir?**  
+Slaytlarınızdaki gömülü video ve ses dosyalarını kontrol edebilirsiniz.
 
-5. **Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, PPT, PPTX ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+Evet, PPT, PPTX ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides for Python Belgeleri](https://reference.aspose.com/slides/python-net/)

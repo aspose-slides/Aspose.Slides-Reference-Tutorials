@@ -133,16 +133,21 @@ using (Presentation presentation = new Presentation())
 準備好將您的簡報提升到一個新的水平嗎？立即開始實施地圖圖表！
 
 ## 常見問題部分
-1. **Aspose.Slides for .NET 用於什麼？**
-   - 它是一個功能強大的庫，用於以程式設計方式建立和操作 PowerPoint 簡報。
-2. **我可以免費使用 Aspose.Slides 嗎？**
-   - 您可以先免費試用來評估其功能。
-3. **如何為地圖新增資料點？**
-   - 利用 `ChartDataWorkbook` 物件將資料點與系列中的地理實體關聯起來。
-4. **建立圖表時有哪些常見問題？**
-   - 確保您擁有準確的數據並檢查程式碼中是否有任何缺失的引用或不正確的配置。
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資源？**
-   - 訪問 [官方文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
+
+**Aspose.Slides for .NET 用於什麼？**  
+它是一個功能強大的庫，用於以程式設計方式建立和操作 PowerPoint 簡報。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+您可以先免費試用來評估其功能。
+
+**如何為地圖新增資料點？**  
+利用 `ChartDataWorkbook` 物件將資料點與系列中的地理實體關聯起來。
+
+**建立圖表時有哪些常見問題？**  
+確保您擁有準確的數據並檢查程式碼中是否有任何缺失的引用或不正確的配置。
+
+**在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
+訪問 [官方文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**：https://reference.aspose.com/slides/net/

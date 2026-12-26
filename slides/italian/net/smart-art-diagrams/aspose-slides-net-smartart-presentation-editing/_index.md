@@ -148,16 +148,21 @@ Hai imparato a manipolare gli elementi SmartArt nelle presentazioni di PowerPoin
 **Prossimi passi:** Esplora altre funzionalità di Aspose.Slides per .NET consultando la documentazione completa su [Documentazione di Aspose](https://reference.aspose.com/slides/net/).
 
 ## Sezione FAQ
-1. **Posso manipolare SmartArt nelle presentazioni senza una licenza?**
-   - È possibile utilizzare la libreria con limitazioni utilizzando una licenza di prova gratuita.
-2. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Ottimizza il lavoro lavorando su sezioni più piccole della tua presentazione alla volta e eliminando gli oggetti quando non sono necessari.
-3. **Aspose.Slides è compatibile con tutti i formati PowerPoint?**
-   - Sì, supporta la maggior parte dei formati più diffusi come PPTX, PPTM, ecc.
-4. **Posso manipolare altre forme oltre a SmartArt?**
-   - Assolutamente sì! Aspose.Slides consente la manipolazione di vari tipi di forme.
-5. **Cosa devo fare se riscontro degli errori durante la rimozione del nodo?**
-   - Prima di tentare di rimuoverli, assicurati di controllare l'esistenza e il numero dei nodi figlio.
+
+**Posso manipolare SmartArt nelle presentazioni senza una licenza?**  
+È possibile utilizzare la libreria con limitazioni utilizzando una licenza di prova gratuita.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizza il lavoro lavorando su sezioni più piccole della tua presentazione alla volta e eliminando gli oggetti quando non sono necessari.
+
+**Aspose.Slides è compatibile con tutti i formati PowerPoint?**  
+Sì, supporta la maggior parte dei formati più diffusi come PPTX, PPTM, ecc.
+
+**Posso manipolare altre forme oltre a SmartArt?**  
+Assolutamente sì! Aspose.Slides consente la manipolazione di vari tipi di forme.
+
+**Cosa devo fare se riscontro degli errori durante la rimozione del nodo?**  
+Prima di tentare di rimuoverli, assicurati di controllare l'esistenza e il numero dei nodi figlio.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/net/)

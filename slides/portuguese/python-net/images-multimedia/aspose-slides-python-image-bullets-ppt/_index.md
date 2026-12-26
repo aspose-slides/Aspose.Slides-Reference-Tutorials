@@ -159,16 +159,20 @@ Pronto para experimentar? Implemente essas técnicas no seu próximo projeto de 
 
 ## Seção de perguntas frequentes
 
-1. **Como começar a usar o Aspose.Slides?**
-   - Instale a biblioteca via pip e explore o [documentação](https://reference.aspose.com/slides/python-net/).
-2. **Posso usar diferentes formatos de imagem para marcadores?**
-   - Sim, desde que sejam suportados pelo PowerPoint.
-3. **O que devo fazer se minhas imagens não aparecerem corretamente?**
-   - Verifique os caminhos dos arquivos e certifique-se de que as imagens foram carregadas corretamente.
-4. **Existe um limite para o número de slides que posso modificar?**
-   - Não há limite inerente, mas considere as implicações de desempenho para apresentações muito grandes.
-5. **Como posso solucionar problemas com o Aspose.Slides?**
-   - Consulte o [fórum de suporte](https://forum.aspose.com/c/slides/11) ou verifique a documentação para soluções comuns.
+**Como começar a usar o Aspose.Slides?**  
+Instale a biblioteca via pip e explore o [documentação](https://reference.aspose.com/slides/python-net/).
+
+**Posso usar diferentes formatos de imagem para marcadores?**  
+Sim, desde que sejam suportados pelo PowerPoint.
+
+**O que devo fazer se minhas imagens não aparecerem corretamente?**  
+Verifique os caminhos dos arquivos e certifique-se de que as imagens foram carregadas corretamente.
+
+**Existe um limite para o número de slides que posso modificar?**  
+Não há limite inerente, mas considere as implicações de desempenho para apresentações muito grandes.
+
+**Como posso solucionar problemas com o Aspose.Slides?**  
+Consulte o [fórum de suporte](https://forum.aspose.com/c/slides/11) ou verifique a documentação para soluções comuns.
 
 ## Recursos
 

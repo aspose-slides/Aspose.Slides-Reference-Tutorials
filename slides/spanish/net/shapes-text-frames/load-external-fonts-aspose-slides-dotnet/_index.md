@@ -107,11 +107,21 @@ Este tutorial muestra cómo cargar fuentes externas con Aspose.Slides para .NET,
 Explore más funciones de Aspose.Slides o integre otros elementos personalizados en sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué formatos de fuente admite Aspose.Slides?** TrueType (TTF) y OpenType (OTF).
-2. **¿Cómo puedo asegurarme de que una fuente se cargue correctamente?** Verificar la ruta del archivo, la compatibilidad de formato y manejar excepciones.
-3. **¿Puedo cargar varias fuentes en una presentación?** Sí, repita el proceso de carga según sea necesario.
-4. **¿Existe un límite en la cantidad de fuentes que Aspose.Slides puede manejar?** No hay un límite estricto, pero considere el impacto en el rendimiento.
-5. **¿Qué debo hacer si mi fuente no se muestra correctamente?** Verifique si hay errores durante la carga, verifique el formato y consulte la documentación o los foros de soporte.
+
+**¿Qué formatos de fuente admite Aspose.Slides?**  
+TrueType (TTF) y OpenType (OTF).
+
+**¿Cómo puedo asegurarme de que una fuente se cargue correctamente?**  
+Verificar la ruta del archivo, la compatibilidad de formato y manejar excepciones.
+
+**¿Puedo cargar varias fuentes en una presentación?**  
+Sí, repita el proceso de carga según sea necesario.
+
+**¿Existe un límite en la cantidad de fuentes que Aspose.Slides puede manejar?**  
+No hay un límite estricto, pero considere el impacto en el rendimiento.
+
+**¿Qué debo hacer si mi fuente no se muestra correctamente?**  
+Verifique si hay errores durante la carga, verifique el formato y consulte la documentación o los foros de soporte.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

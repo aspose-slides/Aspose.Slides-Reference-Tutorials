@@ -131,20 +131,20 @@ Megtanultad, hogyan konvertálhatsz PPTX és FODP formátumok között az Aspose
 
 ## GYIK szekció
 
-1. **Mi az a FODP?**
-   - A Fluent Open Document Presentation (FODP) egy nyílt dokumentumformátum prezentációkhoz, hasonló a .pptx-hez, de jobban kompatibilis a nyílt forráskódú platformokkal.
+**Mi az a FODP?**  
+A Fluent Open Document Presentation (FODP) egy nyílt dokumentumformátum prezentációkhoz, hasonló a .pptx-hez, de jobban kompatibilis a nyílt forráskódú platformokkal.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, elkezdheti az ingyenes próbaverzióval az alapvető funkciók felfedezését.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, elkezdheti az ingyenes próbaverzióval az alapvető funkciók felfedezését.
 
-3. **Lehetséges más prezentációs formátumokat konvertálni az Aspose.Slides segítségével?**
-   - Valóban, az Aspose.Slides számos formátumot támogat, beleértve a PDF-et és a képkonvertálást.
+**Lehetséges más prezentációs formátumokat konvertálni az Aspose.Slides segítségével?**  
+Valóban, az Aspose.Slides számos formátumot támogat, beleértve a PDF-et és a képkonvertálást.
 
-4. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és hogy rendelkezik a fájlműveletekhez szükséges jogosultságokkal. További részletekért tekintse meg a Python által biztosított hibanaplókat.
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és hogy rendelkezik a fájlműveletekhez szükséges jogosultságokkal. További részletekért tekintse meg a Python által biztosított hibanaplókat.
 
-5. **Mi van, ha tömegesen kell konvertálnom a prezentációkat?**
-   - Programozottan végigmehetsz több PPTX fájlt tartalmazó könyvtárakon, és ugyanazt a konverziós logikát alkalmazhatod.
+**Mi van, ha tömegesen kell konvertálnom a prezentációkat?**  
+Programozottan végigmehetsz több PPTX fájlt tartalmazó könyvtárakon, és ugyanazt a konverziós logikát alkalmazhatod.
 
 ## Erőforrás
 

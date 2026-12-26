@@ -150,20 +150,20 @@ Most már szilárd alapokkal rendelkezel ahhoz, hogy matematikai alakzatokat hoz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Átfogó API PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
+**Mi az Aspose.Slides?**  
+Átfogó API PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
 
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, van egy ingyenes próbaverzió korlátozott használattal.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, van egy ingyenes próbaverzió korlátozott használattal.
 
-3. **Hogyan kezeljem az összetett matematikai kifejezéseket?**
-   - Használd ki a `MathBlock` és a kapcsolódó osztályok bonyolult matematikai struktúrák felépítéséhez.
+**Hogyan kezeljem az összetett matematikai kifejezéseket?**  
+Használd ki a `MathBlock` és a kapcsolódó osztályok bonyolult matematikai struktúrák felépítéséhez.
 
-4. **Lehetséges ezt más könyvtárakkal integrálni?**
-   - Az Aspose.Slides természetesen kombinálható más Python könyvtárakkal a fokozott funkcionalitás érdekében.
+**Lehetséges ezt más könyvtárakkal integrálni?**  
+Az Aspose.Slides természetesen kombinálható más Python könyvtárakkal a fokozott funkcionalitás érdekében.
 
-5. **Hol találok további információt a matematikai szövegformázási lehetőségekről?**
-   - Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) az átfogó részletekért.
+**Hol találok további információt a matematikai szövegformázási lehetőségekről?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) az átfogó részletekért.
 
 ## Erőforrás
 

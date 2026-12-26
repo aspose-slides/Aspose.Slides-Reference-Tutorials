@@ -94,16 +94,22 @@ Seguir as práticas recomendadas ajudará a manter o desempenho ideal ao trabalh
 Neste tutorial, abordamos como girar os títulos dos eixos dos gráficos usando o Aspose.Slides para Java. Este recurso pode melhorar significativamente o impacto visual das suas apresentações do PowerPoint. Para continuar explorando mais recursos, confira o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Próximos passos**: Experimente diferentes tipos e configurações de gráficos para descobrir novas maneiras de aprimorar suas apresentações.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca para criar, modificar e converter arquivos do PowerPoint em aplicativos Java.
-2. **Como faço para girar outros elementos além dos títulos dos eixos?**
-   - Use métodos de formatação de bloco de texto semelhantes em diferentes objetos de slide.
-3. **Essa funcionalidade pode ser usada com versões mais antigas do Aspose.Slides?**
-   - Sempre que possível, verifique a documentação para recursos e compatibilidade específicos da versão.
-4. **E se meu gráfico não for exibido depois de salvar?**
-   - Garanta que todos os recursos sejam gerenciados adequadamente e salvos dentro dos blocos try-finally.
-5. **Como faço para girar os títulos do eixo horizontal?**
-   - Aplique métodos semelhantes no `HorizontalAxis` objeto do seu gráfico.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca para criar, modificar e converter arquivos do PowerPoint em aplicativos Java.
+
+**Como faço para girar outros elementos além dos títulos dos eixos?**  
+Use métodos de formatação de bloco de texto semelhantes em diferentes objetos de slide.
+
+**Essa funcionalidade pode ser usada com versões mais antigas do Aspose.Slides?**  
+Sempre que possível, verifique a documentação para recursos e compatibilidade específicos da versão.
+
+**E se meu gráfico não for exibido depois de salvar?**  
+Garanta que todos os recursos sejam gerenciados adequadamente e salvos dentro dos blocos try-finally.
+
+**Como faço para girar os títulos do eixo horizontal?**  
+Aplique métodos semelhantes no `HorizontalAxis` objeto do seu gráfico.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)

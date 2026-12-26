@@ -132,16 +132,21 @@ Sie sollten nun wissen, wie Sie PowerPoint-Präsentationen mit Aspose.Slides fü
 Warum versuchen Sie nicht noch heute, Ihre Präsentationen umzugestalten?
 
 ## FAQ-Bereich
-1. **Wie lässt sich die Leistung beim Exportieren großer Präsentationen am besten optimieren?**
-   - Optimieren Sie CSS, verwalten Sie die Speichernutzung effektiv und ziehen Sie aus Effizienzgründen die Stapelverarbeitung in Betracht.
-2. **Wie behebe ich Probleme mit benutzerdefiniertem CSS, das nicht richtig angewendet wird?**
-   - Suchen Sie in Ihrer CSS-Datei nach Syntaxfehlern und stellen Sie sicher, dass die Pfade korrekt referenziert werden.
-3. **Kann ich einzelnen Folien unterschiedliche Stile zuweisen?**
-   - Ja, verwalten Sie bestimmte Folienstile, indem Sie die `CustomHeaderAndFontsController` Einstellungen.
-4. **Ist es möglich, Präsentationen als PDF statt als HTML zu exportieren?**
-   - Absolut! Aspose.Slides unterstützt den Export in verschiedene Formate, einschließlich PDF.
-5. **Wie handhabe ich die Lizenzierung für ein kommerzielles Projekt mit Aspose.Slides?**
-   - Wenn Sie eine kommerzielle Bereitstellung planen, sollten Sie den Kauf einer Volllizenz in Erwägung ziehen oder eine temporäre Lizenz zur erweiterten Evaluierung anfordern.
+
+**Wie lässt sich die Leistung beim Exportieren großer Präsentationen am besten optimieren?**  
+Optimieren Sie CSS, verwalten Sie die Speichernutzung effektiv und ziehen Sie aus Effizienzgründen die Stapelverarbeitung in Betracht.
+
+**Wie behebe ich Probleme mit benutzerdefiniertem CSS, das nicht richtig angewendet wird?**  
+Suchen Sie in Ihrer CSS-Datei nach Syntaxfehlern und stellen Sie sicher, dass die Pfade korrekt referenziert werden.
+
+**Kann ich einzelnen Folien unterschiedliche Stile zuweisen?**  
+Ja, verwalten Sie bestimmte Folienstile, indem Sie die `CustomHeaderAndFontsController` Einstellungen.
+
+**Ist es möglich, Präsentationen als PDF statt als HTML zu exportieren?**  
+Absolut! Aspose.Slides unterstützt den Export in verschiedene Formate, einschließlich PDF.
+
+**Wie handhabe ich die Lizenzierung für ein kommerzielles Projekt mit Aspose.Slides?**  
+Wenn Sie eine kommerzielle Bereitstellung planen, sollten Sie den Kauf einer Volllizenz in Erwägung ziehen oder eine temporäre Lizenz zur erweiterten Evaluierung anfordern.
 
 ## Ressourcen
 - [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)

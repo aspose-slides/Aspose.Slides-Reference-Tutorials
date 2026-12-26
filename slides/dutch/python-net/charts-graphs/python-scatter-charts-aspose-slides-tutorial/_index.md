@@ -177,16 +177,20 @@ In deze tutorial heb je geleerd hoe je spreidingsdiagrammen in PowerPoint kunt m
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik `pip install aspose.slides` om het pakket te installeren.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke licentie aan te vragen of een volledige licentie aan te schaffen voor volledige functionaliteit.
-3. **Welke grafiektypen worden ondersteund door Aspose.Slides?**
-   - Een breed scala aan diagrammen, waaronder staaf-, lijn-, cirkel- en spreidingsdiagrammen.
-4. **Hoe pas ik grafiekmarkeringen aan?**
-   - Gebruik de `marker` Eigenschap om de grootte en het symbooltype in te stellen.
-5. **Zijn er beperkingen bij het gebruik van Aspose.Slides met Python?**
-   - Prestaties kunnen variëren afhankelijk van systeembronnen en de complexiteit van de presentatie. Optimaliseer door de best practices in deze handleiding te volgen.
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik `pip install aspose.slides` om het pakket te installeren.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke licentie aan te vragen of een volledige licentie aan te schaffen voor volledige functionaliteit.
+
+**Welke grafiektypen worden ondersteund door Aspose.Slides?**  
+Een breed scala aan diagrammen, waaronder staaf-, lijn-, cirkel- en spreidingsdiagrammen.
+
+**Hoe pas ik grafiekmarkeringen aan?**  
+Gebruik de `marker` Eigenschap om de grootte en het symbooltype in te stellen.
+
+**Zijn er beperkingen bij het gebruik van Aspose.Slides met Python?**  
+Prestaties kunnen variëren afhankelijk van systeembronnen en de complexiteit van de presentatie. Optimaliseer door de best practices in deze handleiding te volgen.
 
 ## Bronnen
 

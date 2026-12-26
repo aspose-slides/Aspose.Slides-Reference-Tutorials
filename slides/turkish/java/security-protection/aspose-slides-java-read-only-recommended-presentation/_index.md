@@ -130,16 +130,21 @@ Bu kılavuzu takip ederek, Java için Aspose.Slides'ı kullanarak bir sunumu sal
 Denemeye hazır mısınız? Bu çözümü bir sonraki sunumunuzda uygulayın ve farkı görün!
 
 ## SSS Bölümü
-1. **"Salt Okunur Önerilir" nedir?**
-   - Bir sunumu salt okunur olarak işaretler, düzenleme yapılmasını engeller ancak görüntülemeye izin verir.
-2. **Salt okunur olarak önerilen bir sunumu hâlâ düzenleyebilir miyim?**
-   - Evet, ancak bu, istenmeyen değişiklikleri engellemek için görsel bir ipucu görevi görür.
-3. **Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-   - İhtiyaçlarınıza göre uyarlanmış API'ler ve entegrasyon kılavuzları için Aspose'un belgelerini inceleyin.
-4. **Bağımlılık sorunlarıyla karşılaşırsam ne olur?**
-   - Doğru girdiler için yapı yapılandırma dosyalarınızı (Maven/Gradle) iki kez kontrol edin.
-5. **Bu özelliği kullanırken performans açısından dikkat edilmesi gereken hususlar var mı?**
-   - Evet, sunumları kullandıktan hemen sonra imha ederek kaynakları verimli bir şekilde yönetin.
+
+**"Salt Okunur Önerilir" nedir?**  
+Bir sunumu salt okunur olarak işaretler, düzenleme yapılmasını engeller ancak görüntülemeye izin verir.
+
+**Salt okunur olarak önerilen bir sunumu hâlâ düzenleyebilir miyim?**  
+Evet, ancak bu, istenmeyen değişiklikleri engellemek için görsel bir ipucu görevi görür.
+
+**Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+İhtiyaçlarınıza göre uyarlanmış API'ler ve entegrasyon kılavuzları için Aspose'un belgelerini inceleyin.
+
+**Bağımlılık sorunlarıyla karşılaşırsam ne olur?**  
+Doğru girdiler için yapı yapılandırma dosyalarınızı (Maven/Gradle) iki kez kontrol edin.
+
+**Bu özelliği kullanırken performans açısından dikkat edilmesi gereken hususlar var mı?**  
+Evet, sunumları kullandıktan hemen sonra imha ederek kaynakları verimli bir şekilde yönetin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

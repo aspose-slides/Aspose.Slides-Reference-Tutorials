@@ -135,16 +135,22 @@ Các khả năng tích hợp bao gồm kết hợp Aspose.Slides với các gi�
 ## Phần kết luận
 Đến bây giờ, bạn hẳn đã hiểu rõ cách sử dụng Aspose.Slides for Java để tạo hình thu nhỏ slide có ghi chú và thay đổi phông chữ mặc định. Các tính năng này có thể cải thiện đáng kể quy trình quản lý bản trình bày trong nhiều ứng dụng khác nhau. Để khám phá thêm, hãy cân nhắc thử nghiệm các tùy chọn kết xuất khác có sẵn trong Aspose.Slides.
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thay đổi kích thước phông chữ khi cài đặt phông chữ thông thường mặc định không?**
-   - Có, bạn có thể tùy chỉnh kích thước và kiểu phông chữ bằng cách truy cập vào các thành phần văn bản cụ thể trong slide.
-2. **Có thể hiển thị hình thu nhỏ cho tất cả các slide trong bài thuyết trình không?**
-   - Chắc chắn rồi! Lặp lại từng slide bằng cách sử dụng `pres.getSlides().size()` và áp dụng logic kết xuất cho phù hợp.
-3. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu hình ảnh như thế nào?**
-   - Sử dụng các khối try-catch xung quanh mã lưu ảnh của bạn để quản lý các lỗi IOException tiềm ẩn một cách hợp lý.
-4. **Aspose.Slides có thể sử dụng với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ bao gồm .NET, C++, v.v.
-5. **Có những tùy chọn cấp phép nào để sử dụng Aspose.Slides sau thời gian dùng thử?**
-   - Bạn có thể mua giấy phép hoặc lựa chọn mô hình đăng ký để mở khóa đầy đủ tính năng.
+
+**Tôi có thể thay đổi kích thước phông chữ khi cài đặt phông chữ thông thường mặc định không?**  
+Có, bạn có thể tùy chỉnh kích thước và kiểu phông chữ bằng cách truy cập vào các thành phần văn bản cụ thể trong slide.
+
+**Có thể hiển thị hình thu nhỏ cho tất cả các slide trong bài thuyết trình không?**  
+Chắc chắn rồi! Lặp lại từng slide bằng cách sử dụng `pres.getSlides().size()` và áp dụng logic kết xuất cho phù hợp.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu hình ảnh như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã lưu ảnh của bạn để quản lý các lỗi IOException tiềm ẩn một cách hợp lý.
+
+**Aspose.Slides có thể sử dụng với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ bao gồm .NET, C++, v.v.
+
+**Có những tùy chọn cấp phép nào để sử dụng Aspose.Slides sau thời gian dùng thử?**  
+Bạn có thể mua giấy phép hoặc lựa chọn mô hình đăng ký để mở khóa đầy đủ tính năng.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/slides/java/)

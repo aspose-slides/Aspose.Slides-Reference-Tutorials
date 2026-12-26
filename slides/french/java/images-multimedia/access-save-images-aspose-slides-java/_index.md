@@ -154,16 +154,21 @@ En suivant ce guide, vous avez appris à charger, accéder et enregistrer effica
 Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus avancées d'Aspose.Slides ou l'intégration de ces capacités de traitement d'images dans des projets plus vastes. Expérimentez différents scénarios pour approfondir votre compréhension et vos compétences d'application.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Suivez les instructions de configuration Maven/Gradle fournies dans ce guide.
-2. **Puis-je ajuster la qualité de l’image lors de l’enregistrement des images ?**
-   - Oui, utilisez le `qualityLevel` paramètre pour définir la qualité JPEG souhaitée de 0 à 100.
-3. **Que faire si mon fichier de présentation ne se charge pas correctement ?**
-   - Vérifiez le chemin du fichier et assurez-vous que votre application dispose des autorisations de lecture pour le répertoire.
-4. **Comment puis-je gérer efficacement de grandes présentations ?**
-   - Pensez à optimiser l’utilisation de la mémoire en supprimant rapidement les objets et en ajustant les paramètres de qualité d’image.
-5. **Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.Slides ?**
-   - Visite [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides complets.
+
+**Comment installer Aspose.Slides pour Java ?**  
+Suivez les instructions de configuration Maven/Gradle fournies dans ce guide.
+
+**Puis-je ajuster la qualité de l’image lors de l’enregistrement des images ?**  
+Oui, utilisez le `qualityLevel` paramètre pour définir la qualité JPEG souhaitée de 0 à 100.
+
+**Que faire si mon fichier de présentation ne se charge pas correctement ?**  
+Vérifiez le chemin du fichier et assurez-vous que votre application dispose des autorisations de lecture pour le répertoire.
+
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Pensez à optimiser l’utilisation de la mémoire en supprimant rapidement les objets et en ajustant les paramètres de qualité d’image.
+
+**Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.Slides ?**  
+Visite [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

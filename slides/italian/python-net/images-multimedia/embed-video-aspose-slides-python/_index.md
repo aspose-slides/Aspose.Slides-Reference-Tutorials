@@ -161,20 +161,20 @@ Pronti a provarlo? Provate a incorporare video in PowerPoint!
 
 ## Sezione FAQ
 
-1. **Posso incorporare più video in una diapositiva?**
-   - Sì, puoi aggiungere più fotogrammi video ripetendo il procedimento per ogni file video.
+**Posso incorporare più video in una diapositiva?**  
+Sì, puoi aggiungere più fotogrammi video ripetendo il procedimento per ogni file video.
 
-2. **Quali formati sono supportati per i file video?**
-   - Aspose.Slides supporta vari formati comuni come MP4 e WMV.
+**Quali formati sono supportati per i file video?**  
+Aspose.Slides supporta vari formati comuni come MP4 e WMV.
 
-3. **Come posso risolvere i problemi di riproduzione in PowerPoint?**
-   - Verificare che il formato video sia supportato, assicurarsi che le impostazioni dei fotogrammi siano corrette e verificare i percorsi dei file.
+**Come posso risolvere i problemi di riproduzione in PowerPoint?**  
+Verificare che il formato video sia supportato, assicurarsi che le impostazioni dei fotogrammi siano corrette e verificare i percorsi dei file.
 
-4. **È possibile incorporare video da una fonte online?**
-   - Attualmente, Aspose.Slides supporta l'incorporamento di video archiviati localmente sul dispositivo.
+**È possibile incorporare video da una fonte online?**  
+Attualmente, Aspose.Slides supporta l'incorporamento di video archiviati localmente sul dispositivo.
 
-5. **Posso modificare le presentazioni esistenti per aggiungere video?**
-   - Sì, puoi aprire qualsiasi presentazione esistente e utilizzare lo stesso metodo per incorporare nuovi fotogrammi video.
+**Posso modificare le presentazioni esistenti per aggiungere video?**  
+Sì, puoi aprire qualsiasi presentazione esistente e utilizzare lo stesso metodo per incorporare nuovi fotogrammi video.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

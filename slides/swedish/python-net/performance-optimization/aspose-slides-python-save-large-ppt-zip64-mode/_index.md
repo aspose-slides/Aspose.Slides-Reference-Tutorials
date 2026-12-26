@@ -134,16 +134,20 @@ Redo att testa det? Implementera lösningen i ditt nästa projekt och upplev sö
 
 ## FAQ-sektion
 
-1. **Vad är ZIP64-läge, och varför är det viktigt?**
-   - ZIP64-läget gör det möjligt att spara stora filer utan att nå storleksgränser, vilket är viktigt för omfattande datapresentationer.
-2. **Hur vet jag om min presentation behöver ZIP64-komprimering?**
-   - Om din filstorlek överstiger 4 GB eller om du har mycket inbäddad media att göra, överväg att använda ZIP64.
-3. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, en gratis provperiod ger full funktionalitet för teständamål.
-4. **Vilka är några vanliga problem när man sparar presentationer i Python?**
-   - Begränsningar i filstorlek och konflikter med biblioteksversioner är vanliga problem.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Slides med Python?**
-   - Kontrollera [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
+**Vad är ZIP64-läge, och varför är det viktigt?**  
+ZIP64-läget gör det möjligt att spara stora filer utan att nå storleksgränser, vilket är viktigt för omfattande datapresentationer.
+
+**Hur vet jag om min presentation behöver ZIP64-komprimering?**  
+Om din filstorlek överstiger 4 GB eller om du har mycket inbäddad media att göra, överväg att använda ZIP64.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, en gratis provperiod ger full funktionalitet för teständamål.
+
+**Vilka är några vanliga problem när man sparar presentationer i Python?**  
+Begränsningar i filstorlek och konflikter med biblioteksversioner är vanliga problem.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Slides med Python?**  
+Kontrollera [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
 
 ## Resurser
 

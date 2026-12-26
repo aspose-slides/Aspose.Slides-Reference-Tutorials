@@ -128,20 +128,21 @@ Bây giờ bạn đã thành thạo việc tô màu cho các hình dạng bằng
 - Khám phá nhiều tính năng nâng cao hơn trong Aspose.Slides để tùy chỉnh bài thuyết trình của bạn tốt hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi màu hình dạng một cách linh hoạt dựa trên dữ liệu?**
-   - Sử dụng logic có điều kiện trong mã C# của bạn để gán màu theo chương trình dựa trên các tiêu chí cụ thể hoặc giá trị tập dữ liệu.
 
-2. **Aspose.Slides có thể tích hợp với các ứng dụng .NET khác không?**
-   - Hoàn toàn có thể! Aspose.Slides có thể được tích hợp liền mạch vào nhiều dự án .NET khác nhau, nâng cao các chức năng như hệ thống báo cáo tự động và công cụ giáo dục.
+**Làm thế nào để thay đổi màu hình dạng một cách linh hoạt dựa trên dữ liệu?**  
+Sử dụng logic có điều kiện trong mã C# của bạn để gán màu theo chương trình dựa trên các tiêu chí cụ thể hoặc giá trị tập dữ liệu.
 
-3. **Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo đường dẫn tệp của bạn hợp lệ và có thể truy cập được. Kiểm tra xem có đủ quyền để ghi tệp vào thư mục đã chỉ định không.
+**Aspose.Slides có thể tích hợp với các ứng dụng .NET khác không?**  
+Hoàn toàn có thể! Aspose.Slides có thể được tích hợp liền mạch vào nhiều dự án .NET khác nhau, nâng cao các chức năng như hệ thống báo cáo tự động và công cụ giáo dục.
 
-4. **Làm thế nào để áp dụng nhiều màu khác nhau cho nhiều hình dạng trên một trang chiếu?**
-   - Lặp lại từng hình dạng trong một slide, áp dụng màu tô riêng theo yêu cầu của bạn bằng cách sử dụng vòng lặp và điều kiện.
+**Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**  
+Đảm bảo đường dẫn tệp của bạn hợp lệ và có thể truy cập được. Kiểm tra xem có đủ quyền để ghi tệp vào thư mục đã chỉ định không.
 
-5. **Aspose.Slides có hỗ trợ tô màu theo độ dốc hoặc hoa văn không?**
-   - Vâng! Khám phá `FillType.Gradient` hoặc `FillType.Pattern` để áp dụng các kiểu tô phức tạp hơn ngoài các màu đơn sắc.
+**Làm thế nào để áp dụng nhiều màu khác nhau cho nhiều hình dạng trên một trang chiếu?**  
+Lặp lại từng hình dạng trong một slide, áp dụng màu tô riêng theo yêu cầu của bạn bằng cách sử dụng vòng lặp và điều kiện.
+
+**Aspose.Slides có hỗ trợ tô màu theo độ dốc hoặc hoa văn không?**  
+Vâng! Khám phá `FillType.Gradient` hoặc `FillType.Pattern` để áp dụng các kiểu tô phức tạp hơn ngoài các màu đơn sắc.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

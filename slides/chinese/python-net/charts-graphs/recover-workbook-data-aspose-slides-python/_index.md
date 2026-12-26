@@ -110,16 +110,20 @@ def recover_workbook_data():
 
 ## 常见问题解答部分
 
-1. **什么是图表缓存恢复？** 
-   这是当原始外部工作簿无法访问时检索嵌入在 PowerPoint 图表中的数据的过程。
-2. **如何安装 Aspose.Slides for Python？**
-   使用 `pip install aspose.slides` 通过 pip 安装它。
-3. **我可以使用此方法恢复所有类型的工作簿吗？**
-   此方法主要适用于通过PowerPoint中的缓存机制在本地存储数据的图表。
-4. **工作簿恢复期间有哪些常见问题？**
-   常见问题包括文件路径不正确或图表缓存损坏，这可能会阻止成功检索数据。
-5. **在哪里可以找到有关 Aspose.Slides for Python 的更多信息？**
-   这 [官方文档](https://reference.aspose.com/slides/python-net/) 是了解全面详细信息和示例的绝佳起点。
+**什么是图表缓存恢复？**  
+这是当原始外部工作簿无法访问时检索嵌入在 PowerPoint 图表中的数据的过程。
+
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 通过 pip 安装它。
+
+**我可以使用此方法恢复所有类型的工作簿吗？**  
+此方法主要适用于通过PowerPoint中的缓存机制在本地存储数据的图表。
+
+**工作簿恢复期间有哪些常见问题？**  
+常见问题包括文件路径不正确或图表缓存损坏，这可能会阻止成功检索数据。
+
+**在哪里可以找到有关 Aspose.Slides for Python 的更多信息？**  
+这 [官方文档](https://reference.aspose.com/slides/python-net/) 是了解全面详细信息和示例的绝佳起点。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

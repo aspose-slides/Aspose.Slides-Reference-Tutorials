@@ -162,16 +162,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan alkalmazhatunk fazettaeffek
 - Fedezze fel az Aspose.Slides további funkcióit még több testreszabási lehetőségért.
 
 ## GYIK szekció
-1. **Alkalmazhatok fazettaeffektust bármilyen alakzatra?**
-   Igen, a legtöbb, az Aspose.Slides által támogatott alakzatra alkalmazhatsz fazettaeffektusokat.
-2. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**
-   Szükséged van .NET Frameworkre vagy Core-ra és egy kompatibilis IDE-re, például a Visual Studio-ra.
-3. **Hogyan kezelhetem az Aspose.Slides licenceit?**
-   Kezelje licencét a következőn keresztül: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) vagy vásárolj egy teljes verziót a weboldalukról.
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   Igen, látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11) segítségért.
-5. **Integrálható az Aspose.Slides más rendszerekkel?**
-   Igen, különféle .NET alkalmazásokkal és szolgáltatásokkal együtt használható a funkcionalitás bővítése érdekében.
+
+**Alkalmazhatok fazettaeffektust bármilyen alakzatra?**  
+Igen, a legtöbb, az Aspose.Slides által támogatott alakzatra alkalmazhatsz fazettaeffektusokat.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Szükséged van .NET Frameworkre vagy Core-ra és egy kompatibilis IDE-re, például a Visual Studio-ra.
+
+**Hogyan kezelhetem az Aspose.Slides licenceit?**  
+Kezelje licencét a következőn keresztül: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) vagy vásárolj egy teljes verziót a weboldalukról.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11) segítségért.
+
+**Integrálható az Aspose.Slides más rendszerekkel?**  
+Igen, különféle .NET alkalmazásokkal és szolgáltatásokkal együtt használható a funkcionalitás bővítése érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/net/).

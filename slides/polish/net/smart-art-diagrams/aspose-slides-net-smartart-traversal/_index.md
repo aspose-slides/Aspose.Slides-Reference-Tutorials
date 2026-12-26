@@ -136,16 +136,21 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności:
 **Wezwanie do działania:** Wdróż te techniki w swoich projektach i przekonaj się na własnej skórze o ich korzyściach!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint za pomocą języka C#.
-2. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj menedżerów pakietów, takich jak .NET CLI, Package Manager lub NuGet UI, jak opisano wcześniej.
-3. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, zacznij od licencji próbnej, aby ocenić jej funkcje.
-4. **Jak prawidłowo pozbyć się obiektów prezentacji?**
-   - Używać `using` oświadczenia lub wyraźnie nazwać `Dispose()` metoda na twoją `Presentation` obiekt.
-5. **Jakie są najczęstsze błędy występujące podczas ładowania prezentacji?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niezgodne wersje plików .pptx.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint za pomocą języka C#.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj menedżerów pakietów, takich jak .NET CLI, Package Manager lub NuGet UI, jak opisano wcześniej.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, zacznij od licencji próbnej, aby ocenić jej funkcje.
+
+**Jak prawidłowo pozbyć się obiektów prezentacji?**  
+Używać `using` oświadczenia lub wyraźnie nazwać `Dispose()` metoda na twoją `Presentation` obiekt.
+
+**Jakie są najczęstsze błędy występujące podczas ładowania prezentacji?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niezgodne wersje plików .pptx.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

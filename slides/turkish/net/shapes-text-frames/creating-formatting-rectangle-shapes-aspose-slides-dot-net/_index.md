@@ -107,16 +107,22 @@ Aspose.Slides kullanırken en iyi performansı sağlamak için:
 Aspose.Slides for .NET kullanarak PowerPoint'te dikdörtgen şekli oluşturmayı ve biçimlendirmeyi öğrendiniz. Bu eğitim, ortamınızı kurmayı, kodu uygulamayı ve pratik uygulamaları keşfetmeyi kapsıyordu. Daha fazla keşfetmek için, daha karmaşık şekillere dalmayı veya bu güçlü kütüphaneyle tüm slayt destelerini otomatikleştirmeyi düşünün.
 Sunumlarınızı nasıl zenginleştirebileceğinizi görmek için farklı renkler ve kenarlık stilleri deneyin!
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve düzenlemelerine olanak tanıyan kapsamlı bir kütüphane.
-2. **Aspose.Slides'ı nasıl yüklerim?**
-   - Yukarıdaki kurulum bölümünde açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
-3. **Bu yöntemi kullanarak başka şekiller de uygulayabilir miyim?**
-   - Evet, daireler ve elipsler gibi çeşitli şekiller oluşturmak için benzer kodu kullanarak `ShapeType`.
-4. **Şekilleri biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında, parametre yanlış yapılandırması nedeniyle yanlış konumlandırma veya boyutlandırma yer alır.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Performans bölümünde tartışıldığı gibi kaynak kullanımını optimize edin, belleği etkili bir şekilde yönetin ve verimli kodlama uygulamalarını kullanın.
+
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve düzenlemelerine olanak tanıyan kapsamlı bir kütüphane.
+
+**Aspose.Slides'ı nasıl yüklerim?**  
+Yukarıdaki kurulum bölümünde açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
+
+**Bu yöntemi kullanarak başka şekiller de uygulayabilir miyim?**  
+Evet, daireler ve elipsler gibi çeşitli şekiller oluşturmak için benzer kodu kullanarak `ShapeType`.
+
+**Şekilleri biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında, parametre yanlış yapılandırması nedeniyle yanlış konumlandırma veya boyutlandırma yer alır.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performans bölümünde tartışıldığı gibi kaynak kullanımını optimize edin, belleği etkili bir şekilde yönetin ve verimli kodlama uygulamalarını kullanın.
+
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)
 - [.NET için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

@@ -158,16 +158,21 @@ Dans ce tutoriel, vous avez appris à créer une présentation, à ajouter des g
 **Prochaines étapes :** Expérimentez différentes mises en page SmartArt et explorez des fonctionnalités supplémentaires de la bibliothèque Aspose.Slides pour améliorer davantage vos présentations.
 
 ## Section FAQ (H2)
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, une version d'essai est disponible. Pour bénéficier de toutes les fonctionnalités, pensez à acheter ou à obtenir une licence temporaire.
-2. **Comment personnaliser les couleurs SmartArt dans Aspose.Slides ?**
-   - Utilisez le `ISmartArtNode` propriétés pour définir par programmation des couleurs et des styles spécifiques aux nœuds.
-3. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Il prend en charge les formats les plus récents, garantissant la compatibilité entre les différentes versions de PowerPoint.
-4. **Puis-je intégrer Aspose.Slides avec d’autres bibliothèques .NET ?**
-   - Oui, il s’intègre parfaitement à diverses technologies .NET pour des fonctionnalités améliorées.
-5. **Comment résoudre les problèmes courants avec SmartArt dans Aspose.Slides ?**
-   - Consultez la documentation et les forums pour trouver des solutions aux problèmes ou erreurs courants rencontrés lors de la mise en œuvre.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, une version d'essai est disponible. Pour bénéficier de toutes les fonctionnalités, pensez à acheter ou à obtenir une licence temporaire.
+
+**Comment personnaliser les couleurs SmartArt dans Aspose.Slides ?**  
+Utilisez le `ISmartArtNode` propriétés pour définir par programmation des couleurs et des styles spécifiques aux nœuds.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Il prend en charge les formats les plus récents, garantissant la compatibilité entre les différentes versions de PowerPoint.
+
+**Puis-je intégrer Aspose.Slides avec d’autres bibliothèques .NET ?**  
+Oui, il s’intègre parfaitement à diverses technologies .NET pour des fonctionnalités améliorées.
+
+**Comment résoudre les problèmes courants avec SmartArt dans Aspose.Slides ?**  
+Consultez la documentation et les forums pour trouver des solutions aux problèmes ou erreurs courants rencontrés lors de la mise en œuvre.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/net/)

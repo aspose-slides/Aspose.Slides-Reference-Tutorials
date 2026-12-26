@@ -166,20 +166,20 @@ Redo att börja skapa unika skissade former? Försök att implementera den här 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd de medföljande installationskommandona via .NET CLI, Package Manager eller NuGet Package Manager UI.
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd de medföljande installationskommandona via .NET CLI, Package Manager eller NuGet Package Manager UI.
 
-2. **Kan jag tillämpa skisseffekter på andra former?**
-   - Ja, samma metod kan tillämpas på olika formtyper som stöds av Aspose.Slides.
+**Kan jag tillämpa skisseffekter på andra former?**  
+Ja, samma metod kan tillämpas på olika formtyper som stöds av Aspose.Slides.
 
-3. **Vilka filformat stöder Aspose.Slides?**
-   - Den stöder flera format inklusive PPTX, PDF och bilder som PNG.
+**Vilka filformat stöder Aspose.Slides?**  
+Den stöder flera format inklusive PPTX, PDF och bilder som PNG.
 
-4. **Kostar det några licenser för Aspose.Slides?**
-   - En gratis provperiod är tillgänglig; köp en licens för utökade funktioner och användning.
+**Kostar det några licenser för Aspose.Slides?**  
+En gratis provperiod är tillgänglig; köp en licens för utökade funktioner och användning.
 
-5. **Kan jag integrera Aspose.Slides med andra applikationer?**
-   - Ja, det integreras bra med olika .NET-baserade system och plattformar.
+**Kan jag integrera Aspose.Slides med andra applikationer?**  
+Ja, det integreras bra med olika .NET-baserade system och plattformar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

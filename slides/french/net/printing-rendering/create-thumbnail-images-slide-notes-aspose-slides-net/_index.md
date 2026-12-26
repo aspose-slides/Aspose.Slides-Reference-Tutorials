@@ -96,16 +96,22 @@ Le respect de ces bonnes pratiques garantit un comportement fluide et efficace d
 En suivant ce guide, vous avez appris à générer des vignettes à partir des notes de diapositives avec Aspose.Slides pour .NET. Cette fonctionnalité peut considérablement améliorer vos capacités de gestion de présentations. Explorez les autres fonctionnalités d'Aspose.Slides pour enrichir vos applications.
 Pour continuer à améliorer vos compétences, plongez dans le [Documentation Aspose](https://reference.aspose.com/slides/net/) et expérimenter d'autres fonctionnalités offertes par la bibliothèque.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque complète pour la gestion des présentations PowerPoint dans les applications .NET.
-2. **Comment installer Aspose.Slides ?**
-   - Utilisez NuGet, .NET CLI ou Package Manager comme détaillé ci-dessus.
-3. **Puis-je générer des miniatures à partir de toutes les diapositives à la fois ?**
-   - Oui, itérer à travers `pres.Slides` et appliquez la même logique pour chaque diapositive.
-4. **Quels formats d’image sont pris en charge pour l’enregistrement des miniatures ?**
-   - Aspose.Slides prend en charge divers formats tels que JPEG, PNG, BMP, etc.
-5. **Y a-t-il un impact sur les performances lors de la génération de vignettes à partir de grandes présentations ?**
-   - Optimisez votre code comme indiqué dans la section Considérations relatives aux performances pour atténuer tout ralentissement potentiel.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque complète pour la gestion des présentations PowerPoint dans les applications .NET.
+
+**Comment installer Aspose.Slides ?**  
+Utilisez NuGet, .NET CLI ou Package Manager comme détaillé ci-dessus.
+
+**Puis-je générer des miniatures à partir de toutes les diapositives à la fois ?**  
+Oui, itérer à travers `pres.Slides` et appliquez la même logique pour chaque diapositive.
+
+**Quels formats d’image sont pris en charge pour l’enregistrement des miniatures ?**  
+Aspose.Slides prend en charge divers formats tels que JPEG, PNG, BMP, etc.
+
+**Y a-t-il un impact sur les performances lors de la génération de vignettes à partir de grandes présentations ?**  
+Optimisez votre code comme indiqué dans la section Considérations relatives aux performances pour atténuer tout ralentissement potentiel.
+
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/net/)

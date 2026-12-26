@@ -159,16 +159,20 @@ Kolejne kroki obejmują eksplorację innych funkcjonalności udostępnianych prz
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi prezentacjami podczas konwersji?**
-   - W razie potrzeby rozważ dostosowanie ustawień jakości i podzielenie slajdów na mniejsze partie.
-2. **Czy mogę dostosować wygląd wyników HTML?**
-   - Tak, po początkowej konwersji możesz dodatkowo stylizować swój kod HTML za pomocą CSS.
-3. **Co zrobić, gdy konwersja pliku PDF przebiega wolno?**
-   - Przed konwersją sprawdź parametry wydajności systemu i rozważ zoptymalizowanie rozmiaru pliku prezentacji.
-4. **Czy istnieje możliwość przetwarzania wsadowego wielu prezentacji jednocześnie?**
-   - Przechodź w pętli przez pliki w katalogu, stosując dla każdego z nich programowo tę samą logikę konwersji.
-5. **Jak rozwiązywać problemy z licencją Aspose.Slides?**
-   - Upewnij się, że plik licencji jest poprawnie określony i załadowany, jak pokazano powyżej.
+**Jak radzić sobie z dużymi prezentacjami podczas konwersji?**  
+W razie potrzeby rozważ dostosowanie ustawień jakości i podzielenie slajdów na mniejsze partie.
+
+**Czy mogę dostosować wygląd wyników HTML?**  
+Tak, po początkowej konwersji możesz dodatkowo stylizować swój kod HTML za pomocą CSS.
+
+**Co zrobić, gdy konwersja pliku PDF przebiega wolno?**  
+Przed konwersją sprawdź parametry wydajności systemu i rozważ zoptymalizowanie rozmiaru pliku prezentacji.
+
+**Czy istnieje możliwość przetwarzania wsadowego wielu prezentacji jednocześnie?**  
+Przechodź w pętli przez pliki w katalogu, stosując dla każdego z nich programowo tę samą logikę konwersji.
+
+**Jak rozwiązywać problemy z licencją Aspose.Slides?**  
+Upewnij się, że plik licencji jest poprawnie określony i załadowany, jak pokazano powyżej.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

@@ -125,16 +125,20 @@ def access_layout_slide_formats():
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for Python 用于什么？**
-   - 它是一个用于以编程方式操作 PowerPoint 演示文稿的强大库。
-2. **如何使用 Aspose.Slides 处理大型演示文稿？**
-   - 考虑批量处理幻灯片并优化代码以进行内存管理。
-3. **我可以自动自定义幻灯片格式吗？**
-   - 是的，您可以通过编程调整填充和线条格式以满足设计规范。
-4. **如果我遇到问题，可以获得支持吗？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
-5. **在哪里可以找到更多使用 Aspose.Slides 和 Python 的示例？**
-   - 探索综合文档 [Aspose 的参考网站](https://reference。aspose.com/slides/python-net/).
+**Aspose.Slides for Python 用于什么？**  
+它是一个用于以编程方式操作 PowerPoint 演示文稿的强大库。
+
+**如何使用 Aspose.Slides 处理大型演示文稿？**  
+考虑批量处理幻灯片并优化代码以进行内存管理。
+
+**我可以自动自定义幻灯片格式吗？**  
+是的，您可以通过编程调整填充和线条格式以满足设计规范。
+
+**如果我遇到问题，可以获得支持吗？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
+
+**在哪里可以找到更多使用 Aspose.Slides 和 Python 的示例？**  
+探索综合文档 [Aspose 的参考网站](https://reference。aspose.com/slides/python-net/).
 
 ## 资源
 - **文档：** [Aspose Slides for Python 文档](https://reference.aspose.com/slides/python-net/)

@@ -98,16 +98,22 @@ Ten samouczek przeprowadził przez zapisywanie prezentacji jako PDF-y, jednocze�
 - Zbadaj możliwości integracji w celu automatyzacji zadań związanych z prezentacjami.
 Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoich projektach już dziś!
 ## Sekcja FAQ
-1. **Czym jest rasteryzacja w konwersji PDF?**
-   - Rasteryzacja zamienia tekst na obrazy, zapewniając prawidłowe wyświetlanie nieobsługiwanych czcionek.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie podstawowych funkcji.
-3. **Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Optymalizacja treści i efektywne zarządzanie pamięcią.
-4. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla .NET?**
-   - Odwiedź [dokumentacja](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe wskazówki.
-5. **Co się stanie, jeśli konwersja do formatu PDF się nie powiedzie?**
-   - Sprawdź, czy nie występują typowe problemy, takie jak brakujące czcionki lub niewystarczające uprawnienia, i zapoznaj się ze wskazówkami dotyczącymi rozwiązywania problemów zawartymi w tym przewodniku.
+
+**Czym jest rasteryzacja w konwersji PDF?**  
+Rasteryzacja zamienia tekst na obrazy, zapewniając prawidłowe wyświetlanie nieobsługiwanych czcionek.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie podstawowych funkcji.
+
+**Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Optymalizacja treści i efektywne zarządzanie pamięcią.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla .NET?**  
+Odwiedź [dokumentacja](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe wskazówki.
+
+**Co się stanie, jeśli konwersja do formatu PDF się nie powiedzie?**  
+Sprawdź, czy nie występują typowe problemy, takie jak brakujące czcionki lub niewystarczające uprawnienia, i zapoznaj się ze wskazówkami dotyczącymi rozwiązywania problemów zawartymi w tym przewodniku.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Wydania Aspose.Slides](https://releases.aspose.com/slides/net/)

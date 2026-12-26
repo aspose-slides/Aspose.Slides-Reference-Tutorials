@@ -160,20 +160,20 @@ Pronto para aprimorar suas habilidades? Explore mais recursos no [Documentação
 
 ## Seção de perguntas frequentes
 
-1. **Posso converter arquivos PPTX diretamente para SWF?**
-   - Sim, o Aspose.Slides suporta a conversão de PPTX e outros formatos para SWF sem problemas.
+**Posso converter arquivos PPTX diretamente para SWF?**  
+Sim, o Aspose.Slides suporta a conversão de PPTX e outros formatos para SWF sem problemas.
 
-2. **Quais são os requisitos de sistema para usar o Aspose.Slides?**
-   - Certifique-se de ter o .NET instalado em sua máquina para utilizar o Aspose.Slides de forma eficaz.
+**Quais são os requisitos de sistema para usar o Aspose.Slides?**  
+Certifique-se de ter o .NET instalado em sua máquina para utilizar o Aspose.Slides de forma eficaz.
 
-3. **Como soluciono erros de conversão?**
-   - Verifique o caminho do arquivo, certifique-se de que todos os pacotes necessários estejam instalados e consulte a documentação do Aspose para soluções específicas de erros.
+**Como soluciono erros de conversão?**  
+Verifique o caminho do arquivo, certifique-se de que todos os pacotes necessários estejam instalados e consulte a documentação do Aspose para soluções específicas de erros.
 
-4. **Posso personalizar os recursos do visualizador SWF?**
-   - Embora seja possível uma personalização limitada através de `SwfOptions`, modificações extensas exigem ferramentas de edição pós-conversão.
+**Posso personalizar os recursos do visualizador SWF?**  
+Embora seja possível uma personalização limitada através de `SwfOptions`, modificações extensas exigem ferramentas de edição pós-conversão.
 
-5. **Existe uma versão gratuita do Aspose.Slides disponível?**
-   - Uma avaliação gratuita e uma licença temporária estão disponíveis para fins de teste em [Aspose](https://releases.aspose.com/slides/net/).
+**Existe uma versão gratuita do Aspose.Slides disponível?**  
+Uma avaliação gratuita e uma licença temporária estão disponíveis para fins de teste em [Aspose](https://releases.aspose.com/slides/net/).
 
 ## Recursos
 

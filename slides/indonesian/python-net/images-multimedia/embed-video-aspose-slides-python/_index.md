@@ -161,20 +161,20 @@ Siap untuk mencobanya? Cobalah menyematkan video di PowerPoint!
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyematkan beberapa video pada satu slide?**
-   - Ya, Anda dapat menambahkan beberapa bingkai video dengan mengulangi proses untuk setiap berkas video.
+**Bisakah saya menyematkan beberapa video pada satu slide?**  
+Ya, Anda dapat menambahkan beberapa bingkai video dengan mengulangi proses untuk setiap berkas video.
 
-2. **Format apa yang didukung untuk berkas video?**
-   - Aspose.Slides mendukung berbagai format umum seperti MP4 dan WMV.
+**Format apa yang didukung untuk berkas video?**  
+Aspose.Slides mendukung berbagai format umum seperti MP4 dan WMV.
 
-3. **Bagaimana cara memecahkan masalah pemutaran di PowerPoint?**
-   - Periksa apakah format video didukung, pastikan pengaturan bingkai benar, dan verifikasi jalur file.
+**Bagaimana cara memecahkan masalah pemutaran di PowerPoint?**  
+Periksa apakah format video didukung, pastikan pengaturan bingkai benar, dan verifikasi jalur file.
 
-4. **Apakah mungkin untuk menyematkan video dari sumber daring?**
-   - Saat ini, Aspose.Slides mendukung penyematan video yang disimpan secara lokal di perangkat Anda.
+**Apakah mungkin untuk menyematkan video dari sumber daring?**  
+Saat ini, Aspose.Slides mendukung penyematan video yang disimpan secara lokal di perangkat Anda.
 
-5. **Dapatkah saya memodifikasi presentasi yang ada untuk menambahkan video?**
-   - Ya, Anda dapat membuka presentasi yang ada dan menggunakan metode yang sama untuk menyematkan bingkai video baru.
+**Dapatkah saya memodifikasi presentasi yang ada untuk menambahkan video?**  
+Ya, Anda dapat membuka presentasi yang ada dan menggunakan metode yang sama untuk menyematkan bingkai video baru.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

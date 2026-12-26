@@ -147,16 +147,20 @@ Redo att börja automatisera dina presentationsredigeringar? Implementera den h�
 
 ## FAQ-sektion
 
-1. **Kan jag ändra text i noder på flera bilder samtidigt?**
-   - Ja, gå igenom varje bilds former för att tillämpa ändringar efter behov.
-2. **Hur hanterar jag olika SmartArt-layouter?**
-   - Använd lämplig `SmartArtLayoutType` när du lägger till din SmartArt-grafik.
-3. **Vad händer om min presentation är lösenordsskyddad?**
-   - Se till att du har rätt lösenord eller behörigheter för att ändra presentationen.
-4. **Är det möjligt att ändra text i andra element med hjälp av Aspose.Slides?**
-   - Absolut! Du kan manipulera textrutor, diagram och mer med Aspose.Slides.
-5. **Vad händer om jag glömmer att slänga mitt presentationsobjekt?**
-   - Att misslyckas med att kassera kan leda till minnesläckor, så se alltid till att resurser frigörs.
+**Kan jag ändra text i noder på flera bilder samtidigt?**  
+Ja, gå igenom varje bilds former för att tillämpa ändringar efter behov.
+
+**Hur hanterar jag olika SmartArt-layouter?**  
+Använd lämplig `SmartArtLayoutType` när du lägger till din SmartArt-grafik.
+
+**Vad händer om min presentation är lösenordsskyddad?**  
+Se till att du har rätt lösenord eller behörigheter för att ändra presentationen.
+
+**Är det möjligt att ändra text i andra element med hjälp av Aspose.Slides?**  
+Absolut! Du kan manipulera textrutor, diagram och mer med Aspose.Slides.
+
+**Vad händer om jag glömmer att slänga mitt presentationsobjekt?**  
+Att misslyckas med att kassera kan leda till minnesläckor, så se alltid till att resurser frigörs.
 
 ## Resurser
 

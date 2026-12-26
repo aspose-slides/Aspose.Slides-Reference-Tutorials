@@ -150,20 +150,20 @@ Ce tutoriel vous explique étape par étape comment mettre en forme du texte dan
 
 ## Section FAQ (H2)
 
-1. **Puis-je formater du texte dans des cellules sur plusieurs lignes simultanément ?**
-   - Oui, parcourez les lignes que vous souhaitez modifier dans une boucle.
+**Puis-je formater du texte dans des cellules sur plusieurs lignes simultanément ?**  
+Oui, parcourez les lignes que vous souhaitez modifier dans une boucle.
 
-2. **Que faire si mon tableau n’est pas sur la première diapositive ?**
-   - Accédez-y par son index : `presentation.slides[index].shapes[0]`.
+**Que faire si mon tableau n’est pas sur la première diapositive ?**  
+Accédez-y par son index : `presentation.slides[index].shapes[0]`.
 
-3. **Comment changer la couleur du texte dans Aspose.Slides Python ?**
-   - Utiliser `PortionFormat().fill_format.fill_type` et définissez la couleur souhaitée.
+**Comment changer la couleur du texte dans Aspose.Slides Python ?**  
+Utiliser `PortionFormat().fill_format.fill_type` et définissez la couleur souhaitée.
 
-4. **Est-il possible d'appliquer une mise en forme en gras à l'aide d'Aspose.Slides ?**
-   - Oui, utilisez `portion_format.font_bold = slides.NullableBool.True`.
+**Est-il possible d'appliquer une mise en forme en gras à l'aide d'Aspose.Slides ?**  
+Oui, utilisez `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Quelles sont les limites du formatage de texte avec Aspose.Slides Python ?**
-   - Bien que polyvalents, certains effets de police très spécifiques peuvent nécessiter un ajustement manuel dans PowerPoint.
+**Quelles sont les limites du formatage de texte avec Aspose.Slides Python ?**  
+Bien que polyvalents, certains effets de police très spécifiques peuvent nécessiter un ajustement manuel dans PowerPoint.
 
 ## Ressources
 

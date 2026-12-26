@@ -156,16 +156,20 @@ Hemos explicado cómo usar Aspose.Slides para Java para verificar las contraseñ
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
-2. **¿Cómo configuro Aspose.Slides en mi proyecto?**
-   - Siga las instrucciones de dependencia de Maven o Gradle proporcionadas anteriormente.
-3. **¿Puedo utilizar Aspose.Slides sin realizar ninguna compra?**
-   - Sí, comience con una prueba gratuita para explorar sus funciones.
-4. **¿Qué debo hacer si falla la verificación de contraseña?**
-   - Asegúrese de que la ruta y la contraseña sean correctas. Compruebe si hay errores comunes, como errores tipográficos o rutas de archivo incorrectas.
-5. **¿Cómo gestiona Aspose.Slides presentaciones grandes?**
-   - Está optimizado para el rendimiento, pero siempre monitorea el uso de recursos durante el procesamiento.
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint en aplicaciones Java.
+
+**¿Cómo configuro Aspose.Slides en mi proyecto?**  
+Siga las instrucciones de dependencia de Maven o Gradle proporcionadas anteriormente.
+
+**¿Puedo utilizar Aspose.Slides sin realizar ninguna compra?**  
+Sí, comience con una prueba gratuita para explorar sus funciones.
+
+**¿Qué debo hacer si falla la verificación de contraseña?**  
+Asegúrese de que la ruta y la contraseña sean correctas. Compruebe si hay errores comunes, como errores tipográficos o rutas de archivo incorrectas.
+
+**¿Cómo gestiona Aspose.Slides presentaciones grandes?**  
+Está optimizado para el rendimiento, pero siempre monitorea el uso de recursos durante el procesamiento.
 
 ## Recursos
 

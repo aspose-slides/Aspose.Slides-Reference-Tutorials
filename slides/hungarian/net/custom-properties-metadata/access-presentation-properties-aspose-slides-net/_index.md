@@ -134,16 +134,20 @@ Nyugodtan próbáld ki ezt a megközelítést a következő projektedben, és os
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hibákat a tulajdonságok betöltésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és a betöltési beállítások megfelelően vannak beállítva.
-2. **Használhatom az Aspose.Slides-t más .NET keretrendszerekkel?**
-   - Igen, több .NET keretrendszer verziót is támogat.
-3. **Biztonságos a metaadatokhoz jelszó nélkül hozzáférni?**
-   - Ez a módszer csak a tulajdonságok olvasására összpontosít, a fájlok biztonságának veszélyeztetése nélkül.
-4. **Milyen teljesítménybeli előnyöket kínál ez a funkció?**
-   - Csökkenti a memóriahasználatot azáltal, hogy minimálisan betölti a feladathoz szükséges adatokat.
-5. **Hogyan tudok helyesen objektumokat eldobni az Aspose.Slides-ban?**
-   - Használd a `Dispose` módszer vagy `using` utasítások az erőforrások hatékony felszabadítása érdekében.
+**Hogyan kezeljem a hibákat a tulajdonságok betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és a betöltési beállítások megfelelően vannak beállítva.
+
+**Használhatom az Aspose.Slides-t más .NET keretrendszerekkel?**  
+Igen, több .NET keretrendszer verziót is támogat.
+
+**Biztonságos a metaadatokhoz jelszó nélkül hozzáférni?**  
+Ez a módszer csak a tulajdonságok olvasására összpontosít, a fájlok biztonságának veszélyeztetése nélkül.
+
+**Milyen teljesítménybeli előnyöket kínál ez a funkció?**  
+Csökkenti a memóriahasználatot azáltal, hogy minimálisan betölti a feladathoz szükséges adatokat.
+
+**Hogyan tudok helyesen objektumokat eldobni az Aspose.Slides-ban?**  
+Használd a `Dispose` módszer vagy `using` utasítások az erőforrások hatékony felszabadítása érdekében.
 
 ## Erőforrás
 

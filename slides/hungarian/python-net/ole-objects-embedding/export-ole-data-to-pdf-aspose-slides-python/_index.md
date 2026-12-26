@@ -139,16 +139,20 @@ Készen állsz kipróbálni? Hajtsd végre ezeket a lépéseket, és nézd meg, 
 
 ## GYIK szekció
 
-1. **Exportálhatok prezentációkat OLE adatok nélkül az Aspose.Slides Python használatával?**
-   - Igen, beállíthatja `include_ole_data` Hamis értékre állítja, ha az OLE objektumokra nincs szükség a PDF-ben.
-2. **Van-e korlátozás a feldolgozható PowerPoint-fájlok méretére vonatkozóan?**
-   - Nincs konkrét korlát, de a nagyobb fájlok több memóriát és feldolgozási időt igényelhetnek.
-3. **Hogyan kezelhetem a több beágyazott objektumot tartalmazó prezentációkat?**
-   - Ugyanez az eljárás érvényes; győződjön meg arról, hogy az összes OLE adat szerepel az exportálási beállításokban.
-4. **Használható ez a módszer prezentációk PDF-től eltérő formátumba konvertálására?**
-   - Az Aspose.Slides számos formátumot támogat, bár az egyes módszerek eltérőek lehetnek.
-5. **Hol találok további információt az összetett prezentációs elemek kezeléséről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
+**Exportálhatok prezentációkat OLE adatok nélkül az Aspose.Slides Python használatával?**  
+Igen, beállíthatja `include_ole_data` Hamis értékre állítja, ha az OLE objektumokra nincs szükség a PDF-ben.
+
+**Van-e korlátozás a feldolgozható PowerPoint-fájlok méretére vonatkozóan?**  
+Nincs konkrét korlát, de a nagyobb fájlok több memóriát és feldolgozási időt igényelhetnek.
+
+**Hogyan kezelhetem a több beágyazott objektumot tartalmazó prezentációkat?**  
+Ugyanez az eljárás érvényes; győződjön meg arról, hogy az összes OLE adat szerepel az exportálási beállításokban.
+
+**Használható ez a módszer prezentációk PDF-től eltérő formátumba konvertálására?**  
+Az Aspose.Slides számos formátumot támogat, bár az egyes módszerek eltérőek lehetnek.
+
+**Hol találok további információt az összetett prezentációs elemek kezeléséről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

@@ -130,16 +130,21 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Java Lichteffektdaten aus Powe
 - Entdecken Sie zusätzliche Funktionen wie Animationen oder Übergänge.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck von Light-Rig-Daten in PowerPoint?**
-   - Es definiert Lichteffekte auf 3D-Formen und verbessert so die visuelle Attraktivität.
-2. **Kann ich Licht-Rig-Daten von jeder Folie abrufen?**
-   - Ja, wenn es eine Form mit aktivierter 3D-Formatierung enthält.
-3. **Was passiert, wenn `getEffective()` gibt null zurück?**
-   - Zeigt an, dass keine wirksamen 3D-Eigenschaften angewendet werden oder die Form fehlt.
-4. **Wie behandle ich Ausnahmen in Aspose.Slides?**
-   - Verwenden Sie Try-Catch-Blöcke zur Fehlerverwaltung während der Verarbeitung.
-5. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit Aspose.Slides verarbeiten kann?**
-   - Keine inhärenten Beschränkungen, aber überwachen Sie die Speichernutzung für große Präsentationen oder Mediendateien.
+
+**Was ist der Hauptzweck von Light-Rig-Daten in PowerPoint?**  
+Es definiert Lichteffekte auf 3D-Formen und verbessert so die visuelle Attraktivität.
+
+**Kann ich Licht-Rig-Daten von jeder Folie abrufen?**  
+Ja, wenn es eine Form mit aktivierter 3D-Formatierung enthält.
+
+**Was passiert, wenn `getEffective()` gibt null zurück?**  
+Zeigt an, dass keine wirksamen 3D-Eigenschaften angewendet werden oder die Form fehlt.
+
+**Wie behandle ich Ausnahmen in Aspose.Slides?**  
+Verwenden Sie Try-Catch-Blöcke zur Fehlerverwaltung während der Verarbeitung.
+
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit Aspose.Slides verarbeiten kann?**  
+Keine inhärenten Beschränkungen, aber überwachen Sie die Speichernutzung für große Präsentationen oder Mediendateien.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

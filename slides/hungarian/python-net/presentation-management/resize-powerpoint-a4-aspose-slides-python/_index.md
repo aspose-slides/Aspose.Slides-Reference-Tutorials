@@ -173,16 +173,20 @@ Az útmutató követésével megtanultad, hogyan méretezhetsz át PowerPoint di
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához, szerkesztéséhez és konvertálásához.
-2. **Hogyan szerezhetek Aspose.Slides licencet?**
-   - Kezdj egy ingyenes próbaverzióval, vagy szerezz be egy ideiglenes/teljes licencet a vásárlási oldalaikon keresztül.
-3. **Átméretezhetem a diákat A4-estől eltérő formátumba?**
-   - Igen, állítsa be a `SlideSizeType` paraméter a különböző papírméretekhez.
-4. **Mi van, ha a prezentációm nem méreteződik át megfelelően?**
-   - Győződjön meg arról, hogy a méretek pontosan vannak kiszámítva, és a méretezés „ne méretezze” tartalomra van állítva.
-5. **Hol találok további forrásokat az Aspose.Slides-hez?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) vagy a támogatási fórumaikon további információkért és segítségért.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához, szerkesztéséhez és konvertálásához.
+
+**Hogyan szerezhetek Aspose.Slides licencet?**  
+Kezdj egy ingyenes próbaverzióval, vagy szerezz be egy ideiglenes/teljes licencet a vásárlási oldalaikon keresztül.
+
+**Átméretezhetem a diákat A4-estől eltérő formátumba?**  
+Igen, állítsa be a `SlideSizeType` paraméter a különböző papírméretekhez.
+
+**Mi van, ha a prezentációm nem méreteződik át megfelelően?**  
+Győződjön meg arról, hogy a méretek pontosan vannak kiszámítva, és a méretezés „ne méretezze” tartalomra van állítva.
+
+**Hol találok további forrásokat az Aspose.Slides-hez?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) vagy a támogatási fórumaikon további információkért és segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

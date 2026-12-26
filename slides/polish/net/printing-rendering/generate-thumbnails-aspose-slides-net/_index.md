@@ -123,16 +123,21 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak generować miniatu
 Poznaj więcej funkcji pakietu Aspose.Slides i rozważ jego integrację z większymi projektami wymagającymi kompleksowych rozwiązań do zarządzania prezentacją PowerPoint.
 
 ## Sekcja FAQ
-1. **Jaki jest główny przypadek użycia generowania miniatur w prezentacjach?**
-   - Miniatury służą do szybkiego podglądu treści, zwiększając użyteczność w aplikacjach internetowych lub systemach zarządzania dokumentami.
-2. **Czy mogę wygenerować miniatury dla wszystkich kształtów na slajdzie?**
-   - Tak, powtórz `slide.Shapes` aby uchwycić obrazy każdego kształtu.
-3. **Czy Aspose.Slides wymaga jakiejś licencji?**
-   - Do pełnej funkcjonalności wymagana jest licencja. Rozważ rozpoczęcie od bezpłatnej wersji próbnej lub licencji tymczasowej.
-4. **Jakie formaty plików można zapisać jako miniatury?**
-   - Do popularnych formatów należą PNG, JPEG i BMP. Zapoznaj się z `Save` Więcej szczegółów znajdziesz w dokumentacji metody.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj wykorzystanie pamięci, usuwając obrazy i kształty natychmiast po przetworzeniu.
+
+**Jaki jest główny przypadek użycia generowania miniatur w prezentacjach?**  
+Miniatury służą do szybkiego podglądu treści, zwiększając użyteczność w aplikacjach internetowych lub systemach zarządzania dokumentami.
+
+**Czy mogę wygenerować miniatury dla wszystkich kształtów na slajdzie?**  
+Tak, powtórz `slide.Shapes` aby uchwycić obrazy każdego kształtu.
+
+**Czy Aspose.Slides wymaga jakiejś licencji?**  
+Do pełnej funkcjonalności wymagana jest licencja. Rozważ rozpoczęcie od bezpłatnej wersji próbnej lub licencji tymczasowej.
+
+**Jakie formaty plików można zapisać jako miniatury?**  
+Do popularnych formatów należą PNG, JPEG i BMP. Zapoznaj się z `Save` Więcej szczegółów znajdziesz w dokumentacji metody.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj wykorzystanie pamięci, usuwając obrazy i kształty natychmiast po przetworzeniu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -117,17 +117,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách lấy thư 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong nhiều môi trường lập trình khác nhau, bao gồm cả Python.
-   
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để tải xuống và thiết lập thư viện.
-3. **Tôi chỉ có thể lấy được các thư mục phông chữ tùy chỉnh thôi phải không?**
-   - Có, bằng cách sử dụng các lệnh gọi API cụ thể dành riêng cho phông chữ bên ngoài.
-4. **Tôi có cần giấy phép để sử dụng đầy đủ chức năng không?**
-   - Bản dùng thử miễn phí hoặc giấy phép tạm thời cung cấp quyền truy cập hạn chế; cần phải mua để có đầy đủ tính năng.
-5. **Tôi phải làm gì nếu phông chữ không tải đúng cách?**
-   - Kiểm tra đường dẫn thư mục và đảm bảo mọi phụ thuộc đều được cấu hình đúng.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong nhiều môi trường lập trình khác nhau, bao gồm cả Python.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để tải xuống và thiết lập thư viện.
+
+**Tôi chỉ có thể lấy được các thư mục phông chữ tùy chỉnh thôi phải không?**  
+Có, bằng cách sử dụng các lệnh gọi API cụ thể dành riêng cho phông chữ bên ngoài.
+
+**Tôi có cần giấy phép để sử dụng đầy đủ chức năng không?**  
+Bản dùng thử miễn phí hoặc giấy phép tạm thời cung cấp quyền truy cập hạn chế; cần phải mua để có đầy đủ tính năng.
+
+**Tôi phải làm gì nếu phông chữ không tải đúng cách?**  
+Kiểm tra đường dẫn thư mục và đảm bảo mọi phụ thuộc đều được cấu hình đúng.
 
 ## Tài nguyên
 

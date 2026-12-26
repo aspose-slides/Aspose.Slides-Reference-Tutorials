@@ -184,7 +184,9 @@ Para garantir o desempenho ideal ao usar o Aspose.Slides:
 Dominar o Aspose.Slides para Java permite automatizar a criação de slides, a adição de formas e a modificação de propriedades com eficiência. Isso economiza tempo e garante consistência em todas as apresentações. Explore mais a fundo integrando essas técnicas em projetos ou fluxos de trabalho maiores para aproveitar ao máximo os recursos da biblioteca.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com exceções no Aspose.Slides?**
-   - Use blocos try-catch em seu código para gerenciar exceções com elegância e fornecer mecanismos de fallback.
-2. **Posso adicionar formas personalizadas usando o Aspose.Slides para Java?**
-   - Sim, você pode criar formas personalizadas definindo suas coordenadas e propriedades.
+
+**Como lidar com exceções no Aspose.Slides?**  
+Use blocos try-catch em seu código para gerenciar exceções com elegância e fornecer mecanismos de fallback.
+
+**Posso adicionar formas personalizadas usando o Aspose.Slides para Java?**  
+Sim, você pode criar formas personalizadas definindo suas coordenadas e propriedades.

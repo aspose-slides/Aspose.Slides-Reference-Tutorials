@@ -91,16 +91,22 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'e dikey ve yatay çizim k�
 **Sonraki Adımlar:**
 - Bu adımları uygulayın ve sunum tasarımlarınızda iyileşmeleri gözlemleyin!
 ## SSS Bölümü
-1. **Python için Aspose.Slides ne için kullanılır?**
-   - PowerPoint sunumlarının programlı olarak düzenlenmesine, çizim kılavuzları eklenmesine ve metin kutularının değiştirilmesine olanak tanır.
-2. **Aspose.Slides'ı kullanmaya nasıl başlayabilirim?**
-   - Pip kullanarak kurulumunu yapın ve bu eğitimdeki kurulum kılavuzunu takip edin.
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, tüm özelliklere erişim için ücretsiz deneme veya geçici lisansla başlayın.
-4. **Çizim kılavuzlarında herhangi bir sınırlama var mı?**
-   - Ofsetlerin ve pozisyonların hassas hesaplanması gerekir.
-5. **Sunumları kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarının doğru ve erişilebilir olduğundan ve başka hiçbir uygulamanın bu dosyaları kullanmadığından emin olun.
+
+**Python için Aspose.Slides ne için kullanılır?**  
+PowerPoint sunumlarının programlı olarak düzenlenmesine, çizim kılavuzları eklenmesine ve metin kutularının değiştirilmesine olanak tanır.
+
+**Aspose.Slides'ı kullanmaya nasıl başlayabilirim?**  
+Pip kullanarak kurulumunu yapın ve bu eğitimdeki kurulum kılavuzunu takip edin.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, tüm özelliklere erişim için ücretsiz deneme veya geçici lisansla başlayın.
+
+**Çizim kılavuzlarında herhangi bir sınırlama var mı?**  
+Ofsetlerin ve pozisyonların hassas hesaplanması gerekir.
+
+**Sunumları kaydederken hatalarla karşılaşırsam ne olur?**  
+Dosya yollarının doğru ve erişilebilir olduğundan ve başka hiçbir uygulamanın bu dosyaları kullanmadığından emin olun.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)
 - [Python için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)

@@ -134,16 +134,20 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, 
 
 ## GYIK szekció
 
-1. **Mi a ZIP64 mód, és miért fontos?**
-   - A ZIP64 mód lehetővé teszi nagy fájlok mentését méretkorlátok elérése nélkül, ami elengedhetetlen a kiterjedt adatprezentációkhoz.
-2. **Honnan tudom, hogy a prezentációmnak ZIP64 tömörítésre van szüksége?**
-   - Ha a fájl mérete meghaladja a 4 GB-ot, vagy sok beágyazott médiával van dolgod, érdemes lehet ZIP64-et használni.
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, az ingyenes próbaverzió lehetővé teszi a teljes funkcionalitás tesztelési célú elérését.
-4. **Milyen gyakori problémák merülnek fel prezentációk mentésekor Pythonban?**
-   - A fájlméret-korlátozások és a könyvtárverzió-ütközések gyakori aggodalomra adnak okot.
-5. **Hol találok további forrásokat az Aspose.Slides Pythonnal való használatáról?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
+**Mi a ZIP64 mód, és miért fontos?**  
+A ZIP64 mód lehetővé teszi nagy fájlok mentését méretkorlátok elérése nélkül, ami elengedhetetlen a kiterjedt adatprezentációkhoz.
+
+**Honnan tudom, hogy a prezentációmnak ZIP64 tömörítésre van szüksége?**  
+Ha a fájl mérete meghaladja a 4 GB-ot, vagy sok beágyazott médiával van dolgod, érdemes lehet ZIP64-et használni.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, az ingyenes próbaverzió lehetővé teszi a teljes funkcionalitás tesztelési célú elérését.
+
+**Milyen gyakori problémák merülnek fel prezentációk mentésekor Pythonban?**  
+A fájlméret-korlátozások és a könyvtárverzió-ütközések gyakori aggodalomra adnak okot.
+
+**Hol találok további forrásokat az Aspose.Slides Pythonnal való használatáról?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

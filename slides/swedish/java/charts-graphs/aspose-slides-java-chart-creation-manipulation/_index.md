@@ -282,22 +282,20 @@ Ja. Använd server‑side Java för att generera PPTX‑filer på begäran och s
 **4. Hur anpassar jag diagramstilar med Aspose.Slides?**  
 Du kan ändra färger, teckensnitt, linjestilar och markörformer direkt via `IChart`‑objektets `ChartData`‑ och `ChartFormat`‑egenskaper.
 
-## Vanliga frågor
+**Kan jag skapa andra diagramtyper än områdesdiagram?**  
+Absolut. Aspose.Slides stöder **50+ diagramtyper**, inklusive Column, Bar, Line, Pie, Radar och Waterfall.
 
-**Q: Kan jag skapa andra diagramtyper än områdesdiagram?**  
-A: Absolut. Aspose.Slides stöder **50+ diagramtyper**, inklusive Column, Bar, Line, Pie, Radar och Waterfall.
+**Är det möjligt att binda diagramdata direkt från en databas?**  
+Ja. Hämta data via JDBC eller JPA, och fyll sedan diagramserierna programmässigt med hjälp av `ChartData`‑API:et.
 
-**Q: Är det möjligt att binda diagramdata direkt från en databas?**  
-A: Ja. Hämta data via JDBC eller JPA, och fyll sedan diagramserierna programmässigt med hjälp av `ChartData`‑API:et.
+**Vilka Java‑versioner stöds?**  
+Aspose.Slides for Java fungerar med **JDK 8** och nyare; exemplen riktar sig mot **JDK 16** för optimal prestanda.
 
-**Q: Vilka Java‑versioner stöds?**  
-A: Aspose.Slides for Java fungerar med **JDK 8** och nyare; exemplen riktar sig mot **JDK 16** för optimal prestanda.
+**Hur kan jag säkerställa att den genererade PPTX‑filen fungerar i äldre PowerPoint‑versioner?**  
+Spara med `SaveFormat.Ppt` för äldre kompatibilitet, eller använd `SaveFormat.Pptx` för moderna Office‑paket.
 
-**Q: Hur kan jag säkerställa att den genererade PPTX‑filen fungerar i äldre PowerPoint‑versioner?**  
-A: Spara med `SaveFormat.Ppt` för äldre kompatibilitet, eller använd `SaveFormat.Pptx` för moderna Office‑paket.
-
-**Q: Hanterar Aspose.Slides lokalisering av diagrametiketter?**  
-A: Ja. Du kan ställa in diagrammets locale eller manuellt tillhandahålla översatta strängar för titlar, axelrubriker och datapunktslegender.
+**Hanterar Aspose.Slides lokalisering av diagrametiketter?**  
+Ja. Du kan ställa in diagrammets locale eller manuellt tillhandahålla översatta strängar för titlar, axelrubriker och datapunktslegender.
 
 ## Slutsats
 

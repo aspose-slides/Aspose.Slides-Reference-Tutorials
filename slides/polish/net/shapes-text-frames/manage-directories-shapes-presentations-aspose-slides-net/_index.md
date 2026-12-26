@@ -145,20 +145,20 @@ Gotowy na udoskonalenie swoich aplikacji? Spróbuj wdrożyć te rozwiązania ju�
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
 
-2. **Czy mogę używać Aspose.Slides w projekcie komercyjnym?**
-   - Tak, po zakupieniu ważnej licencji od [Strona zakupu](https://purchase.aspose.com/buy).
+**Czy mogę używać Aspose.Slides w projekcie komercyjnym?**  
+Tak, po zakupieniu ważnej licencji od [Strona zakupu](https://purchase.aspose.com/buy).
 
-3. **Co się stanie, jeśli utworzenie katalogu nie powiedzie się z powodu uprawnień?**
-   - Upewnij się, że Twoja aplikacja ma niezbędne uprawnienia systemu plików dla ścieżki docelowej.
+**Co się stanie, jeśli utworzenie katalogu nie powiedzie się z powodu uprawnień?**  
+Upewnij się, że Twoja aplikacja ma niezbędne uprawnienia systemu plików dla ścieżki docelowej.
 
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Użyj wbudowanych metod Aspose.Slides do zarządzania zasobami i optymalizacji wykorzystania pamięci.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Użyj wbudowanych metod Aspose.Slides do zarządzania zasobami i optymalizacji wykorzystania pamięci.
 
-5. **Czy można dodać wiele obrazów jako kształty w jednej prezentacji?**
-   - Oczywiście! Przeanalizuj swoją kolekcję obrazów i zastosuj tę samą logikę do każdego obrazu.
+**Czy można dodać wiele obrazów jako kształty w jednej prezentacji?**  
+Oczywiście! Przeanalizuj swoją kolekcję obrazów i zastosuj tę samą logikę do każdego obrazu.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET API Referencyjny](https://reference.aspose.com/slides/net/)

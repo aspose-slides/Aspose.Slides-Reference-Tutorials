@@ -154,20 +154,20 @@ string ver = props.AppVersion;
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**  
-   它是一個允許開發人員使用 .NET 以程式設計方式建立、修改和管理 PowerPoint 簡報的程式庫。
+**什麼是 Aspose.Slides for .NET？**  
+它是一個允許開發人員使用 .NET 以程式設計方式建立、修改和管理 PowerPoint 簡報的程式庫。
 
-2. **如何開始使用 Aspose.Slides？**  
-   透過 NuGet 安裝包，按照本教學中的描述設定環境，並探索 [Aspose 文檔](https://reference。aspose.com/slides/net/).
+**如何開始使用 Aspose.Slides？**  
+透過 NuGet 安裝包，按照本教學中的描述設定環境，並探索 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 
-3. **我可以免費使用 Aspose.Slides 嗎？**  
-   是的，試用許可證提供的功能有限。要獲得完整功能，請考慮購買訂閱或取得臨時授權。
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，試用許可證提供的功能有限。要獲得完整功能，請考慮購買訂閱或取得臨時授權。
 
-4. **使用 Aspose.Slides 時常見錯誤有哪些？**  
-   檔案路徑問題和不正確的套件版本是典型的問題。確保路徑正確且套件已更新。
+**使用 Aspose.Slides 時常見錯誤有哪些？**  
+檔案路徑問題和不正確的套件版本是典型的問題。確保路徑正確且套件已更新。
 
-5. **如何在使用 Aspose.Slides 時優化效能？**  
-   明智地管理資源，利用非同步操作處理多個文件，並確保您使用的是最新的庫版本。
+**如何在使用 Aspose.Slides 時優化效能？**  
+明智地管理資源，利用非同步操作處理多個文件，並確保您使用的是最新的庫版本。
 
 ## 資源
 

@@ -97,16 +97,22 @@ Agora, você já deve estar familiarizado com o ajuste das propriedades da grade
 - Explore recursos adicionais no Aspose.Slides que podem aprimorar ainda mais seus arquivos do PowerPoint.
 Pronto para experimentar? Implemente estas técnicas e veja a transformação nos seus slides!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?** 
-   Uma biblioteca poderosa para manipular arquivos do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides em várias plataformas?** 
-   Sim, ele suporta Python em vários sistemas operacionais.
-3. **Como lidar com problemas de licenciamento?** 
-   Comece com um teste gratuito ou solicite uma licença temporária para avaliar o produto antes da compra.
-4. **Quais são os erros comuns ao definir propriedades da grade?** 
-   Problemas comuns incluem configurações de caminho incorretas para salvar arquivos e permissões insuficientes.
-5. **O Aspose.Slides pode ser integrado a outras ferramentas?** 
-   Sim, ele pode ser integrado com muitas bibliotecas de processamento de dados em Python.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para manipular arquivos do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides em várias plataformas?**  
+Sim, ele suporta Python em vários sistemas operacionais.
+
+**Como lidar com problemas de licenciamento?**  
+Comece com um teste gratuito ou solicite uma licença temporária para avaliar o produto antes da compra.
+
+**Quais são os erros comuns ao definir propriedades da grade?**  
+Problemas comuns incluem configurações de caminho incorretas para salvar arquivos e permissões insuficientes.
+
+**O Aspose.Slides pode ser integrado a outras ferramentas?**  
+Sim, ele pode ser integrado com muitas bibliotecas de processamento de dados em Python.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Downloads do Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -110,17 +110,21 @@ Az Aspose.Slides használatának optimalizálásához:
 Most már elsajátítottad a fő dia hátterének beállítását az Aspose.Slides for .NET segítségével. Ez a készség fejleszti az egységes, professzionális prezentációk készítésének képességét. További ismeretekért érdemes lehet megfontolni az Aspose.Slides egyéb funkcióinak megismerését, vagy más rendszerekkel való integrálását a projektjeidben.
 
 ## GYIK szekció
-1. **Mi a fő dia hátterének beállításának elsődleges célja?**
-   - Vizuális egységességet biztosít a prezentáció összes diáján.
-   
-2. **Megváltoztathatom a háttérszínt az erdőzöldtől eltérő színre?**
-   - Igen, bármilyenre beállíthatod `System.Drawing.Color` érték.
-3. **Szükségem van az Aspose.Slides for .NET-re ehhez a funkcióhoz?**
-   - Bár az Aspose.Slides-ra jellemző, hasonló funkciók más, eltérő szintaxissal rendelkező könyvtárakban is előfordulhatnak.
-4. **Hogyan kezelhetek több fő diát?**
-   - Ismételje át a `Masters` gyűjteményt, és szükség szerint alkalmazza a módosításokat.
-5. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Mentés előtt győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy léteznek a könyvtárak.
+
+**Mi a fő dia hátterének beállításának elsődleges célja?**  
+Vizuális egységességet biztosít a prezentáció összes diáján.
+
+**Megváltoztathatom a háttérszínt az erdőzöldtől eltérő színre?**  
+Igen, bármilyenre beállíthatod `System.Drawing.Color` érték.
+
+**Szükségem van az Aspose.Slides for .NET-re ehhez a funkcióhoz?**  
+Bár az Aspose.Slides-ra jellemző, hasonló funkciók más, eltérő szintaxissal rendelkező könyvtárakban is előfordulhatnak.
+
+**Hogyan kezelhetek több fő diát?**  
+Ismételje át a `Masters` gyűjteményt, és szükség szerint alkalmazza a módosításokat.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Mentés előtt győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy léteznek a könyvtárak.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

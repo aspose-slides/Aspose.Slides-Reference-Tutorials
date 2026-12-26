@@ -117,16 +117,21 @@ Configurar las unidades de visualización de los ejes de los gráficos con Aspos
 Experimente con diferentes tipos de gráficos y configuraciones para mejorar sus presentaciones. Considere integrar estas funciones en flujos de trabajo automatizados de generación de informes para mayor eficiencia.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar otras unidades además de millones?**
-   - Sí, Aspose.Slides admite varias unidades de visualización, como miles o billones.
-2. **¿Cómo integro esta función con proyectos existentes?**
-   - Importar el `aspose.slides` módulo y siga pasos similares para agregar gráficos a sus diapositivas mediante programación.
-3. **¿Qué pasa si falla mi instalación?**
-   - Asegúrese de que Python y pip estén instalados correctamente, luego intente instalar Aspose.Slides nuevamente.
-4. **¿Puedo aplicar esta función a gráficos existentes en una presentación?**
-   - Sí, puede abrir una presentación existente y modificar sus gráficos según sea necesario.
-5. **¿Existen limitaciones en el número de diapositivas o gráficos?**
-   - No hay límites específicos, pero el rendimiento puede variar con presentaciones muy grandes.
+
+**¿Puedo utilizar otras unidades además de millones?**  
+Sí, Aspose.Slides admite varias unidades de visualización, como miles o billones.
+
+**¿Cómo integro esta función con proyectos existentes?**  
+Importar el `aspose.slides` módulo y siga pasos similares para agregar gráficos a sus diapositivas mediante programación.
+
+**¿Qué pasa si falla mi instalación?**  
+Asegúrese de que Python y pip estén instalados correctamente, luego intente instalar Aspose.Slides nuevamente.
+
+**¿Puedo aplicar esta función a gráficos existentes en una presentación?**  
+Sí, puede abrir una presentación existente y modificar sus gráficos según sea necesario.
+
+**¿Existen limitaciones en el número de diapositivas o gráficos?**  
+No hay límites específicos, pero el rendimiento puede variar con presentaciones muy grandes.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

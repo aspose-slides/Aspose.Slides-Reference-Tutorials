@@ -134,16 +134,21 @@ Seguendo questa guida, hai imparato a modificare i grafici in PowerPoint utilizz
 **Prossimi passi**: Prova ad applicare queste modifiche a diversi tipi di grafici ed esplora le ampie opzioni di personalizzazione disponibili con Aspose.Slides.
 
 ## Sezione FAQ
-1. **Come posso gestire la licenza per l'uso a lungo termine?**
-   - Richiedi una licenza temporanea o acquista un abbonamento tramite [Il sito web di Aspose](https://purchase.aspose.com/buy).
-2. **Posso modificare più grafici in una presentazione?**
-   - Sì, puoi scorrere le diapositive e le forme per accedere a tutti i grafici.
-3. **Cosa succede se i dati del mio grafico superano le righe disponibili nel foglio di lavoro?**
-   - Assicurati che la cartella di lavoro sia sufficientemente grande oppure aumentane dinamicamente le dimensioni prima di aggiornare i valori.
-4. **Come posso risolvere i problemi relativi alle installazioni di Aspose.Slides?**
-   - Controllo [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per soluzioni e suggerimenti comuni.
-5. **Esiste un modo per automatizzare le modifiche ai grafici nelle presentazioni in batch?**
-   - Sì, utilizza gli script per scorrere i file di presentazione applicando le stesse modifiche.
+
+**Come posso gestire la licenza per l'uso a lungo termine?**  
+Richiedi una licenza temporanea o acquista un abbonamento tramite [Il sito web di Aspose](https://purchase.aspose.com/buy).
+
+**Posso modificare più grafici in una presentazione?**  
+Sì, puoi scorrere le diapositive e le forme per accedere a tutti i grafici.
+
+**Cosa succede se i dati del mio grafico superano le righe disponibili nel foglio di lavoro?**  
+Assicurati che la cartella di lavoro sia sufficientemente grande oppure aumentane dinamicamente le dimensioni prima di aggiornare i valori.
+
+**Come posso risolvere i problemi relativi alle installazioni di Aspose.Slides?**  
+Controllo [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per soluzioni e suggerimenti comuni.
+
+**Esiste un modo per automatizzare le modifiche ai grafici nelle presentazioni in batch?**  
+Sì, utilizza gli script per scorrere i file di presentazione applicando le stesse modifiche.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).

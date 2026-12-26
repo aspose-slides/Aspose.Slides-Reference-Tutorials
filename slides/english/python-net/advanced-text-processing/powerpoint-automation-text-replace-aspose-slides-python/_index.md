@@ -147,20 +147,20 @@ Explore further functionalities of Aspose.Slides, such as adding multimedia elem
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your environment.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your environment.
 
-2. **Can I use a free trial license for commercial purposes?**
-   - The free trial is for testing; you'll need a purchased license for commercial use.
+**Can I use a free trial license for commercial purposes?**  
+The free trial is for testing; you'll need a purchased license for commercial use.
 
-3. **What if the text doesn't replace correctly?**
-   - Ensure that the search string matches exactly, including case sensitivity and spacing.
+**What if the text doesn't replace correctly?**  
+Ensure that the search string matches exactly, including case sensitivity and spacing.
 
-4. **How can I change font styles further?**
-   - Explore other attributes of `PortionFormat` like `font_bold`, `underline_style`.
+**How can I change font styles further?**  
+Explore other attributes of `PortionFormat` like `font_bold`, `underline_style`.
 
-5. **Where do I find comprehensive documentation for Aspose.Slides?**
-   - Visit [Aspose's official documentation](https://reference.aspose.com/slides/python-net/) for detailed guides and API references.
+**Where do I find comprehensive documentation for Aspose.Slides?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/slides/python-net/) for detailed guides and API references.
 
 ## Resources
 

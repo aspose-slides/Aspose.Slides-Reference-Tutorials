@@ -134,20 +134,20 @@ PowerPoint otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısın�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan güçlü bir kütüphane.
 
-2. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Java, C++ ve daha fazlası dahil olmak üzere birden fazla platformu destekler.
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Java, C++ ve daha fazlası dahil olmak üzere birden fazla platformu destekler.
 
-3. **Büyük sunum dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını yönetmek ve işlem sürelerini optimize etmek için önerilen performans ipuçlarını kullanın.
+**Büyük sunum dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını yönetmek ve işlem sürelerini optimize etmek için önerilen performans ipuçlarını kullanın.
 
-4. **Aspose.Slides'ta hangi SmartArt düzenleri mevcuttur?**
-   - BasicCycle, BlockList vb. gibi çeşitli düzenler, farklı tasarım ihtiyaçları için kullanılabilir.
+**Aspose.Slides'ta hangi SmartArt düzenleri mevcuttur?**  
+BasicCycle, BlockList vb. gibi çeşitli düzenler, farklı tasarım ihtiyaçları için kullanılabilir.
 
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/) ve daha fazla yardım için forumlar.
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/) ve daha fazla yardım için forumlar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -138,16 +138,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur lain yang dit
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menerapkan gaya yang berbeda dalam satu paragraf?**
-   - Gunakan `end_paragraph_portion_format` properti untuk mengatur format tertentu untuk bagian di akhir paragraf.
-2. **Bisakah saya mengubah font dan ukuran di Aspose.Slides?**
-   - Ya, Anda dapat menyesuaikan jenis dan ukuran font menggunakan properti seperti `font_height` Dan `latin_font`.
-3. **Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Meskipun tutorial ini berfokus pada Python, Aspose.Slides juga tersedia untuk .NET, Java, dan lainnya.
-4. **Bagaimana jika saya menemukan kesalahan instalasi dengan pip?**
-   - Pastikan lingkungan Python Anda dikonfigurasi dengan benar dan Anda memiliki akses jaringan untuk mengunduh paket.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum Aspose atau lihat dokumentasi lengkap mereka untuk kiat pemecahan masalah dan dukungan komunitas.
+**Bagaimana cara menerapkan gaya yang berbeda dalam satu paragraf?**  
+Gunakan `end_paragraph_portion_format` properti untuk mengatur format tertentu untuk bagian di akhir paragraf.
+
+**Bisakah saya mengubah font dan ukuran di Aspose.Slides?**  
+Ya, Anda dapat menyesuaikan jenis dan ukuran font menggunakan properti seperti `font_height` Dan `latin_font`.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan bahasa pemrograman lain?**  
+Meskipun tutorial ini berfokus pada Python, Aspose.Slides juga tersedia untuk .NET, Java, dan lainnya.
+
+**Bagaimana jika saya menemukan kesalahan instalasi dengan pip?**  
+Pastikan lingkungan Python Anda dikonfigurasi dengan benar dan Anda memiliki akses jaringan untuk mengunduh paket.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi forum Aspose atau lihat dokumentasi lengkap mereka untuk kiat pemecahan masalah dan dukungan komunitas.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

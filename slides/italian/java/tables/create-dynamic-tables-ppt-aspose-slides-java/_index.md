@@ -199,20 +199,20 @@ In questo tutorial, hai imparato a creare e formattare tabelle in PowerPoint uti
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Java?**
-   - Aggiungere la dipendenza tramite Maven o Gradle, oppure scaricarla direttamente dalla pagina delle release di Aspose.
+**Come faccio a installare Aspose.Slides per Java?**  
+Aggiungere la dipendenza tramite Maven o Gradle, oppure scaricarla direttamente dalla pagina delle release di Aspose.
 
-2. **Posso unire più di due celle adiacenti?**
-   - Sì, puoi specificare un intervallo di righe e colonne da unire utilizzando `mergeCells()` metodo.
+**Posso unire più di due celle adiacenti?**  
+Sì, puoi specificare un intervallo di righe e colonne da unire utilizzando `mergeCells()` metodo.
 
-3. **Cosa devo fare se il file della mia presentazione non viene salvato correttamente?**
-   - Assicurati che il percorso di output sia corretto e che l'applicazione disponga dei permessi di scrittura per quella directory.
+**Cosa devo fare se il file della mia presentazione non viene salvato correttamente?**  
+Assicurati che il percorso di output sia corretto e che l'applicazione disponga dei permessi di scrittura per quella directory.
 
-4. **In che modo la divisione cellulare influisce sulle cellule unite?**
-   - La divisione di una cella unita la divide in unità più piccole, che possono essere personalizzate in base alle esigenze.
+**In che modo la divisione cellulare influisce sulle cellule unite?**  
+La divisione di una cella unita la divide in unità più piccole, che possono essere personalizzate in base alle esigenze.
 
-5. **Aspose.Slides Java è gratuito?**
-   - È possibile iniziare con una versione di prova; tuttavia, per un utilizzo continuativo oltre il periodo di valutazione, è necessario acquistare una licenza o richiederne una temporanea.
+**Aspose.Slides Java è gratuito?**  
+È possibile iniziare con una versione di prova; tuttavia, per un utilizzo continuativo oltre il periodo di valutazione, è necessario acquistare una licenza o richiederne una temporanea.
 
 ## Risorse
 - [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)

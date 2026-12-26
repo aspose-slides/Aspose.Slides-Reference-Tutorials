@@ -132,20 +132,20 @@ Pronto para se aprofundar? Explore recursos adicionais do Aspose.Slides ou exper
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma expressão regular (regex)?**
-   - Uma regex é uma sequência de caracteres que define um padrão de pesquisa, amplamente utilizado para correspondência e manipulação de strings.
+**O que é uma expressão regular (regex)?**  
+Uma regex é uma sequência de caracteres que define um padrão de pesquisa, amplamente utilizado para correspondência e manipulação de strings.
 
-2. **Posso destacar texto com base em critérios diferentes?**
-   - Sim, modifique o padrão regex para corresponder às suas necessidades específicas de destaque.
+**Posso destacar texto com base em critérios diferentes?**  
+Sim, modifique o padrão regex para corresponder às suas necessidades específicas de destaque.
 
-3. **Como lidar com erros durante a implementação?**
-   - Verifique as mensagens de erro com cuidado; elas geralmente indicam o que deu errado (por exemplo, tipo de forma inválido ou regex incorreto).
+**Como lidar com erros durante a implementação?**  
+Verifique as mensagens de erro com cuidado; elas geralmente indicam o que deu errado (por exemplo, tipo de forma inválido ou regex incorreto).
 
-4. **O Aspose.Slides .NET é compatível com todas as versões do PowerPoint?**
-   - Ele suporta uma ampla variedade de formatos do PowerPoint, mas sempre verifique os detalhes de compatibilidade mais recentes.
+**O Aspose.Slides .NET é compatível com todas as versões do PowerPoint?**  
+Ele suporta uma ampla variedade de formatos do PowerPoint, mas sempre verifique os detalhes de compatibilidade mais recentes.
 
-5. **Posso aplicar vários padrões de destaque de uma só vez?**
-   - Sim, itere por diferentes padrões e aplique-os sequencialmente para conseguir isso.
+**Posso aplicar vários padrões de destaque de uma só vez?**  
+Sim, itere por diferentes padrões e aplique-os sequencialmente para conseguir isso.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

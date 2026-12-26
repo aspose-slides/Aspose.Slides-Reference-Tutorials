@@ -124,16 +124,21 @@ try {
 - 探索其他 Aspose.Slides 功能，如 PDF 轉換或幻燈片克隆。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Java？**
-   - 一個強大的庫，專為在 Java 應用程式中管理和轉換 PowerPoint 簡報而設計。
-2. **如何設定影片創作的每秒影格數 (FPS)？**
-   - 設定 `FPS` 初始化時將變數設定為所需的幀速率 `PresentationPlayer`。
-3. **我可以將此功能與舊版本的 JDK 一起使用嗎？**
-   - 使用支援 JDK 16 或更高版本來確保相容性。
-4. **將幻燈片轉換為視訊幀有什麼好處？**
-   - 增強參與度並允許靜態演示之外的多種媒體格式。
-5. **在哪裡可以找到有關 Aspose.Slides 功能的更多資訊？**
-   - 訪問 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和 API 參考。
+
+**什麼是 Aspose.Slides for Java？**  
+一個強大的庫，專為在 Java 應用程式中管理和轉換 PowerPoint 簡報而設計。
+
+**如何設定影片創作的每秒影格數 (FPS)？**  
+設定 `FPS` 初始化時將變數設定為所需的幀速率 `PresentationPlayer`。
+
+**我可以將此功能與舊版本的 JDK 一起使用嗎？**  
+使用支援 JDK 16 或更高版本來確保相容性。
+
+**將幻燈片轉換為視訊幀有什麼好處？**  
+增強參與度並允許靜態演示之外的多種媒體格式。
+
+**在哪裡可以找到有關 Aspose.Slides 功能的更多資訊？**  
+訪問 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**： [Aspose.Slides Java 參考](https://reference.aspose.com/slides/java/)

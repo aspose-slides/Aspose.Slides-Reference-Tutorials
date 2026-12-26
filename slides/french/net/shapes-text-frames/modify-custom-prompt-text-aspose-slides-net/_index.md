@@ -137,16 +137,21 @@ Découvrez davantage de fonctionnalités d'Aspose.Slides ou intégrez-le à d'au
 Nous vous encourageons à essayer de modifier vos propres diapositives PowerPoint dès maintenant ! Pour toute question, n'hésitez pas à consulter nos ressources ou à nous contacter sur les forums d'assistance.
 
 ## Section FAQ
-1. **Puis-je modifier le texte dans tous les types d’espaces réservés ?**
-   - Oui, à condition qu'ils soient reconnus par Aspose.Slides et qu'ils puissent être convertis en `AutoShape`.
-2. **Est-il possible de modifier le texte d'invite pour plusieurs diapositives ?**
-   - Absolument ! Étendez la boucle pour parcourir toutes les diapositives.
-3. **Comment gérer les mises en page personnalisées ?**
-   - Les mises en page personnalisées peuvent nécessiter une identification manuelle des espaces réservés.
-4. **Que faire si ma présentation ne se charge pas ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations appropriées.
-5. **Aspose.Slides peut-il fonctionner avec le stockage cloud ?**
-   - Oui, il peut s'intégrer à divers services cloud pour un fonctionnement transparent.
+
+**Puis-je modifier le texte dans tous les types d’espaces réservés ?**  
+Oui, à condition qu'ils soient reconnus par Aspose.Slides et qu'ils puissent être convertis en `AutoShape`.
+
+**Est-il possible de modifier le texte d'invite pour plusieurs diapositives ?**  
+Absolument ! Étendez la boucle pour parcourir toutes les diapositives.
+
+**Comment gérer les mises en page personnalisées ?**  
+Les mises en page personnalisées peuvent nécessiter une identification manuelle des espaces réservés.
+
+**Que faire si ma présentation ne se charge pas ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations appropriées.
+
+**Aspose.Slides peut-il fonctionner avec le stockage cloud ?**  
+Oui, il peut s'intégrer à divers services cloud pour un fonctionnement transparent.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

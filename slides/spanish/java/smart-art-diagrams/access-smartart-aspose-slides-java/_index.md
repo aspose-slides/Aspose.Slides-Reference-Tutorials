@@ -118,16 +118,22 @@ Al trabajar con archivos grandes de PowerPoint, tenga en cuenta lo siguiente:
 estas alturas, ya deberías tener una sólida comprensión de cómo acceder y manipular formas SmartArt en presentaciones de PowerPoint con Aspose.Slides para Java. Esta función abre numerosas posibilidades para automatizar y mejorar el contenido de tus presentaciones mediante programación.
 Los próximos pasos podrían incluir explorar más funciones ofrecidas por Aspose.Slides o integrar estas funcionalidades en proyectos más grandes.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca para crear, modificar y convertir presentaciones de PowerPoint en aplicaciones Java.
-2. **¿Cómo manejo las licencias con Aspose.Slides?**
-   - Comience con una prueba gratuita o solicite una licencia temporal si es necesario.
-3. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-   - Sí, admite varios idiomas, incluidos .NET y C++.
-4. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**
-   - Se requiere Java Development Kit (JDK) 16 o superior.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y explorar varios tutoriales y guías.
+
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca para crear, modificar y convertir presentaciones de PowerPoint en aplicaciones Java.
+
+**¿Cómo manejo las licencias con Aspose.Slides?**  
+Comience con una prueba gratuita o solicite una licencia temporal si es necesario.
+
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, admite varios idiomas, incluidos .NET y C++.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**  
+Se requiere Java Development Kit (JDK) 16 o superior.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y explorar varios tutoriales y guías.
+
 ## Recursos
 - **Documentación:** https://reference.aspose.com/slides/java/
 - **Descargar:** https://releases.aspose.com/slides/java/

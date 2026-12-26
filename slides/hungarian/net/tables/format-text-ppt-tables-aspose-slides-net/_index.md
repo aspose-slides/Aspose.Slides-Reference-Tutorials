@@ -131,16 +131,21 @@ Ebben az oktatóanyagban az Aspose.Slides for .NET használatával formázhatjuk
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet elmélyülni a fejlettebb funkciókban, mint például az animációs effektusok vagy a diagramok manipulálása. Kezdje el alkalmazni ezeket a technikákat a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - A NuGet csomagkezelő vagy a parancssori felület segítségével adhatod hozzá a projektedhez.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, korlátozásokkal. A fejlesztés idejére ideiglenes licencet kell beszerezni a teljes funkcionalitás eléréséhez.
-3. **Milyen gyakori problémák merülhetnek fel a táblázatokban lévő szöveg formázásakor?**
-   - Győződjön meg arról, hogy a tábla létezik és megfelelően indexelt; ellenőrizze a paraméterértékeket szintaktikai hibák szempontjából.
-4. **Van támogatás a többnyelvű prezentációkhoz?**
-   - Abszolút. Az Aspose.Slides számos nyelvet támogat, beleértve a függőleges szövegformátumokat is.
-5. **Hogyan menthetem a módosításokat egy prezentációs fájlban?**
-   - Használat `SaveFormat.Pptx` a `Save()` módszer a `Presentation` objektum.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+A NuGet csomagkezelő vagy a parancssori felület segítségével adhatod hozzá a projektedhez.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, korlátozásokkal. A fejlesztés idejére ideiglenes licencet kell beszerezni a teljes funkcionalitás eléréséhez.
+
+**Milyen gyakori problémák merülhetnek fel a táblázatokban lévő szöveg formázásakor?**  
+Győződjön meg arról, hogy a tábla létezik és megfelelően indexelt; ellenőrizze a paraméterértékeket szintaktikai hibák szempontjából.
+
+**Van támogatás a többnyelvű prezentációkhoz?**  
+Abszolút. Az Aspose.Slides számos nyelvet támogat, beleértve a függőleges szövegformátumokat is.
+
+**Hogyan menthetem a módosításokat egy prezentációs fájlban?**  
+Használat `SaveFormat.Pptx` a `Save()` módszer a `Presentation` objektum.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

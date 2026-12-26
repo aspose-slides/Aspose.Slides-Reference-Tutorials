@@ -176,20 +176,20 @@ Xin chúc mừng! Bạn đã học cách tạo hình dạng phác thảo trong P
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides for Java trên máy của tôi?**
-   - Thêm nó dưới dạng phụ thuộc vào Maven hoặc Gradle hoặc tải xuống JAR từ trang phát hành của chúng.
+**Làm thế nào để cài đặt Aspose.Slides for Java trên máy của tôi?**  
+Thêm nó dưới dạng phụ thuộc vào Maven hoặc Gradle hoặc tải xuống JAR từ trang phát hành của chúng.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để kiểm tra khả năng trước khi quyết định mua giấy phép.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để kiểm tra khả năng trước khi quyết định mua giấy phép.
 
-3. **Có những hiệu ứng phác thảo nào trong Aspose.Slides?**
-   - Hiệu ứng phác thảo bao gồm các kiểu như nét vẽ nguệch ngoạc và nét vẽ tay để tạo nét sáng tạo cho hình dạng.
+**Có những hiệu ứng phác thảo nào trong Aspose.Slides?**  
+Hiệu ứng phác thảo bao gồm các kiểu như nét vẽ nguệch ngoạc và nét vẽ tay để tạo nét sáng tạo cho hình dạng.
 
-4. **Làm thế nào để xuất slide dưới dạng hình ảnh?**
-   - Sử dụng `getImage` phương pháp trên một `ISlide` đối tượng có kích thước đã chỉ định, sau đó lưu nó bằng định dạng hình ảnh mong muốn.
+**Làm thế nào để xuất slide dưới dạng hình ảnh?**  
+Sử dụng `getImage` phương pháp trên một `ISlide` đối tượng có kích thước đã chỉ định, sau đó lưu nó bằng định dạng hình ảnh mong muốn.
 
-5. **Những vấn đề thường gặp khi làm việc với Aspose.Slides cho Java là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi xác thực giấy phép và rò rỉ bộ nhớ; đảm bảo xử lý đúng đối tượng để quản lý tài nguyên hiệu quả.
+**Những vấn đề thường gặp khi làm việc với Aspose.Slides cho Java là gì?**  
+Các vấn đề thường gặp bao gồm lỗi xác thực giấy phép và rò rỉ bộ nhớ; đảm bảo xử lý đúng đối tượng để quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

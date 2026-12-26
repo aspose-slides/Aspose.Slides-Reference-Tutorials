@@ -159,16 +159,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő preze
 
 ## GYIK szekció
 
-1. **Hogyan kezdjem el használni az Aspose.Slides-t?**
-   - Telepítsd a könyvtárat pip-en keresztül, és fedezd fel a [dokumentáció](https://reference.aspose.com/slides/python-net/).
-2. **Használhatok különböző képformátumokat a felsorolásjelekhez?**
-   - Igen, amennyiben a PowerPoint támogatja őket.
-3. **Mit tegyek, ha a képeim nem jelennek meg megfelelően?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a képek megfelelően betöltődnek.
-4. **Van-e korlátozás a módosítható diák számára?**
-   - Nincsenek inherens korlátok, de vegye figyelembe a teljesítményre gyakorolt hatásokat nagyon nagyméretű prezentációk esetén.
-5. **Hogyan oldhatom meg az Aspose.Slides problémáit?**
-   - Lásd a [támogató fórum](https://forum.aspose.com/c/slides/11) vagy tekintse meg a dokumentációt a gyakori megoldásokért.
+**Hogyan kezdjem el használni az Aspose.Slides-t?**  
+Telepítsd a könyvtárat pip-en keresztül, és fedezd fel a [dokumentáció](https://reference.aspose.com/slides/python-net/).
+
+**Használhatok különböző képformátumokat a felsorolásjelekhez?**  
+Igen, amennyiben a PowerPoint támogatja őket.
+
+**Mit tegyek, ha a képeim nem jelennek meg megfelelően?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy a képek megfelelően betöltődnek.
+
+**Van-e korlátozás a módosítható diák számára?**  
+Nincsenek inherens korlátok, de vegye figyelembe a teljesítményre gyakorolt hatásokat nagyon nagyméretű prezentációk esetén.
+
+**Hogyan oldhatom meg az Aspose.Slides problémáit?**  
+Lásd a [támogató fórum](https://forum.aspose.com/c/slides/11) vagy tekintse meg a dokumentációt a gyakori megoldásokért.
 
 ## Erőforrás
 

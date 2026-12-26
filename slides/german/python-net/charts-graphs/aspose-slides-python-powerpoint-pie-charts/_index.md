@@ -195,12 +195,14 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python ein
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine leistungsstarke Bibliothek, die die programmgesteuerte Erstellung und Bearbeitung von PowerPoint-Präsentationen ermöglicht.
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer Testlizenz beginnen oder die Funktionen vor dem Kauf testen.
-3. **Welche anderen Diagrammtypen kann ich erstellen?**
-   - Neben Kreisdiagrammen können Sie mit Aspose.Slides auch Balkendiagramme, Liniendiagramme, Streudiagramme und mehr erstellen.
+**Was ist Aspose.Slides?**  
+Eine leistungsstarke Bibliothek, die die programmgesteuerte Erstellung und Bearbeitung von PowerPoint-Präsentationen ermöglicht.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer Testlizenz beginnen oder die Funktionen vor dem Kauf testen.
+
+**Welche anderen Diagrammtypen kann ich erstellen?**  
+Neben Kreisdiagrammen können Sie mit Aspose.Slides auch Balkendiagramme, Liniendiagramme, Streudiagramme und mehr erstellen.
 
 ## Keyword-Empfehlungen
 - „Aspose.Slides für Python“

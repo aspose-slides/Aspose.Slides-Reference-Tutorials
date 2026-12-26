@@ -139,16 +139,20 @@ Implementieren Sie diese Lösung in Ihrem nächsten Projekt. Bei Problemen wende
 
 ## FAQ-Bereich
 
-1. **Wie füge ich nur bestimmte ausgeblendete Folien ein?**
-   - Mit Aspose.Slides können alle ausgeblendeten Folien global aktiviert werden. Für die selektive Einbindung empfiehlt sich die manuelle Folienverwaltung.
-2. **Kann dieser Prozess im Batchmodus automatisiert werden?**
-   - Ja, automatisieren Sie die Konvertierung mehrerer PPTX-Dateien, indem Sie ein Verzeichnis durchlaufen und auf jede Datei dieselbe Logik anwenden.
-3. **Was passiert, wenn ich während der Evaluierung auf Lizenzprobleme stoße?**
-   - Stellen Sie sicher, dass Ihre Lizenz korrekt eingerichtet ist, indem Sie `License` Klasse oder erwägen Sie den Erwerb einer temporären Lizenz für den vollständigen Zugriff.
-4. **Wie kann ich die PDF-Ausgabequalität anpassen?**
-   - Entdecken Sie andere `PdfOptions` Einstellungen wie JPEG-Qualität und Konformitätsstufe, um die Ausgabe nach Bedarf anzupassen.
-5. **Gibt es beim Konvertieren von Folien Beschränkungen hinsichtlich der Dateigröße?**
-   - Aspose.Slides verarbeitet große Dateien effizient, stellen Sie jedoch immer sicher, dass Ihr System über ausreichend Ressourcen für eine optimale Leistung verfügt.
+**Wie füge ich nur bestimmte ausgeblendete Folien ein?**  
+Mit Aspose.Slides können alle ausgeblendeten Folien global aktiviert werden. Für die selektive Einbindung empfiehlt sich die manuelle Folienverwaltung.
+
+**Kann dieser Prozess im Batchmodus automatisiert werden?**  
+Ja, automatisieren Sie die Konvertierung mehrerer PPTX-Dateien, indem Sie ein Verzeichnis durchlaufen und auf jede Datei dieselbe Logik anwenden.
+
+**Was passiert, wenn ich während der Evaluierung auf Lizenzprobleme stoße?**  
+Stellen Sie sicher, dass Ihre Lizenz korrekt eingerichtet ist, indem Sie `License` Klasse oder erwägen Sie den Erwerb einer temporären Lizenz für den vollständigen Zugriff.
+
+**Wie kann ich die PDF-Ausgabequalität anpassen?**  
+Entdecken Sie andere `PdfOptions` Einstellungen wie JPEG-Qualität und Konformitätsstufe, um die Ausgabe nach Bedarf anzupassen.
+
+**Gibt es beim Konvertieren von Folien Beschränkungen hinsichtlich der Dateigröße?**  
+Aspose.Slides verarbeitet große Dateien effizient, stellen Sie jedoch immer sicher, dass Ihr System über ausreichend Ressourcen für eine optimale Leistung verfügt.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

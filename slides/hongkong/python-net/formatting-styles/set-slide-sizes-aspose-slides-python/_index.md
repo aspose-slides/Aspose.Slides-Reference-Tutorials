@@ -118,16 +118,21 @@ output_path = '您的輸出目錄/layout_slide_size_scale_out.pptx'
 **後續步驟**：在您的專案中嘗試不同的投影片尺寸，並將此功能整合到更大的自動化工作流程中。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose。slides`.
-2. **Aspose.Slides 有哪些授權選項？**
-   - 您可以購買完整許可證或取得臨時許可證以用於評估目的。
-3. **我可以使用 Aspose.Slides 設定 A4 以外的投影片尺寸嗎？**
-   - 是的，您可以使用指定自訂尺寸 `set_size(width, height)` 方法。
-4. **如果調整投影片大小後內容不適合怎麼辦？**
-   - 使用 `slides.SlideSizeScaleType.ENSURE_FIT` 調整內容而不失真。
-5. **Aspose.Slides 是否與所有 PowerPoint 版本相容？**
-   - 是的，它支援多種 PowerPoint 格式，包括 PPT 和 PPTX。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose。slides`.
+
+**Aspose.Slides 有哪些授權選項？**  
+您可以購買完整許可證或取得臨時許可證以用於評估目的。
+
+**我可以使用 Aspose.Slides 設定 A4 以外的投影片尺寸嗎？**  
+是的，您可以使用指定自訂尺寸 `set_size(width, height)` 方法。
+
+**如果調整投影片大小後內容不適合怎麼辦？**  
+使用 `slides.SlideSizeScaleType.ENSURE_FIT` 調整內容而不失真。
+
+**Aspose.Slides 是否與所有 PowerPoint 版本相容？**  
+是的，它支援多種 PowerPoint 格式，包括 PPT 和 PPTX。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

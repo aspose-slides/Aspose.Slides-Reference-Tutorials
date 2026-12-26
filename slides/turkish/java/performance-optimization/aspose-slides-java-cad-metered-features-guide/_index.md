@@ -176,20 +176,20 @@ Sonraki adımlar arasında kütüphanenin daha gelişmiş işlevlerini keşfetme
 
 ## SSS Bölümü
 
-1. **Aspose.Slides Java Nedir?**
-   - Java uygulamalarında sunumları yönetmek ve dönüştürmek için güçlü bir kütüphane.
+**Aspose.Slides Java Nedir?**  
+Java uygulamalarında sunumları yönetmek ve dönüştürmek için güçlü bir kütüphane.
 
-2. **Aspose.Slides'ın ücretsiz deneme sürümünü nasıl kurarım?**
-   - Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/slides/java/) satın almadan önce indirip deneyin.
+**Aspose.Slides'ın ücretsiz deneme sürümünü nasıl kurarım?**  
+Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/slides/java/) satın almadan önce indirip deneyin.
 
-3. **Lisans olmadan Aspose.Slides'ı test amaçlı kullanabilir miyim?**
-   - Evet, sitelerinde bulunan ücretsiz geçici lisansla başlayabilirsiniz.
+**Lisans olmadan Aspose.Slides'ı test amaçlı kullanabilir miyim?**  
+Evet, sitelerinde bulunan ücretsiz geçici lisansla başlayabilirsiniz.
 
-4. **CAD Metered özelliklerini kullanmanın faydaları nelerdir?**
-   - API kullanımını etkin bir şekilde izlemenize ve yönetmenize olanak tanır, beklenmeyen veri tüketim maliyetlerinin önüne geçer.
+**CAD Metered özelliklerini kullanmanın faydaları nelerdir?**  
+API kullanımını etkin bir şekilde izlemenize ve yönetmenize olanak tanır, beklenmeyen veri tüketim maliyetlerinin önüne geçer.
 
-5. **Aspose.Slides Java belgeleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Kapsamlı dokümantasyon şu adreste mevcuttur: [Java için Aspose.Slides](https://reference.aspose.com/slides/java/).
+**Aspose.Slides Java belgeleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Kapsamlı dokümantasyon şu adreste mevcuttur: [Java için Aspose.Slides](https://reference.aspose.com/slides/java/).
 
 ## Kaynaklar
 

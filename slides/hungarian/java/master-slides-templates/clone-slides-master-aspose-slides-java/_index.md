@@ -154,16 +154,21 @@ Az útmutató követésével hatékonyan klónozhatja a diákat a hozzájuk tart
 Készen állsz kipróbálni ennek a megoldásnak a megvalósítását? Kezdd az Aspose.Slides beállításával a projektedben még ma!
 
 ## GYIK szekció
-1. **Mi a minimális Java verzió, amire szükségem van az Aspose.Slides-hez?**
-   - Az Aspose.Slides Java-hoz JDK 7 vagy újabb verziót igényel.
-2. **Több diát is klónozhatok egyszerre?**
-   - Igen, végigmehetsz a diagyűjteményen, és szükség szerint klónozhatod őket.
-3. **Hogyan kezeljem a kivételeket klónozás közben?**
-   - Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
-4. **Van-e korlátozás a klónozható diák számára?**
-   - Az egyetlen korlátozás a rendszer rendelkezésre álló memóriája; a nagyobb prezentációk több erőforrást igényelnek.
-5. **Kereskedelmi célú felhasználásra is alkalmas az Aspose.Slides?**
-   - Igen, miután megszereztem egy kereskedelmi licencet az Aspose-tól.
+
+**Mi a minimális Java verzió, amire szükségem van az Aspose.Slides-hez?**  
+Az Aspose.Slides Java-hoz JDK 7 vagy újabb verziót igényel.
+
+**Több diát is klónozhatok egyszerre?**  
+Igen, végigmehetsz a diagyűjteményen, és szükség szerint klónozhatod őket.
+
+**Hogyan kezeljem a kivételeket klónozás közben?**  
+Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
+
+**Van-e korlátozás a klónozható diák számára?**  
+Az egyetlen korlátozás a rendszer rendelkezésre álló memóriája; a nagyobb prezentációk több erőforrást igényelnek.
+
+**Kereskedelmi célú felhasználásra is alkalmas az Aspose.Slides?**  
+Igen, miután megszereztem egy kereskedelmi licencet az Aspose-tól.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

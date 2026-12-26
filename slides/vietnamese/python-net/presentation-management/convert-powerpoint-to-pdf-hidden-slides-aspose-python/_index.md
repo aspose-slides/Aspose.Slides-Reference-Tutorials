@@ -103,16 +103,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kiến th
 Để khám phá thêm, hãy cân nhắc thử nghiệm các tính năng khác do Aspose.Slides cung cấp hoặc tích hợp nó với các hệ thống xử lý dữ liệu khác trong các dự án của bạn. Đừng ngần ngại thử triển khai giải pháp này trong dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ cho phép bạn thao tác các bài thuyết trình PowerPoint trong các ứng dụng Python.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng lệnh `pip install aspose.slides`.
-3. **Tôi có thể chuyển đổi các slide không có slide ẩn không?**
-   - Vâng, chỉ cần thiết lập `pdf_options.show_hidden_slides = False`.
-4. **Tính năng này có miễn phí không?**
-   - Có phiên bản dùng thử với một số tính năng hạn chế.
-5. **Tôi phải làm gì nếu chuyển đổi của tôi không thành công?**
-   - Kiểm tra đường dẫn tệp của bạn và đảm bảo rằng bạn có giấy phép hợp lệ nếu cần.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ cho phép bạn thao tác các bài thuyết trình PowerPoint trong các ứng dụng Python.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng lệnh `pip install aspose.slides`.
+
+**Tôi có thể chuyển đổi các slide không có slide ẩn không?**  
+Vâng, chỉ cần thiết lập `pdf_options.show_hidden_slides = False`.
+
+**Tính năng này có miễn phí không?**  
+Có phiên bản dùng thử với một số tính năng hạn chế.
+
+**Tôi phải làm gì nếu chuyển đổi của tôi không thành công?**  
+Kiểm tra đường dẫn tệp của bạn và đảm bảo rằng bạn có giấy phép hợp lệ nếu cần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

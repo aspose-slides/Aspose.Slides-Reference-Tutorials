@@ -107,16 +107,21 @@ Agora você aprendeu a criar miniaturas de tamanho personalizado usando o Aspose
 Tente implementar esta solução em um cenário do mundo real ou expanda-a para gerar miniaturas para todos os slides de uma apresentação.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita ou uma licença temporária.
-3. **Como lidar com erros durante a geração de miniaturas?**
-   - Certifique-se de que seus caminhos e dimensões estejam definidos corretamente e verifique se há problemas comuns, como permissões de acesso a arquivos.
-4. **É possível gerar miniaturas em outros formatos além de JPEG?**
-   - Aspose.Slides suporta vários formatos de imagem; consulte a documentação para mais detalhes.
-5. **Posso automatizar a criação de miniaturas para todos os slides?**
-   - Com certeza, itere sobre `pres.slides` para processar cada slide.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita ou uma licença temporária.
+
+**Como lidar com erros durante a geração de miniaturas?**  
+Certifique-se de que seus caminhos e dimensões estejam definidos corretamente e verifique se há problemas comuns, como permissões de acesso a arquivos.
+
+**É possível gerar miniaturas em outros formatos além de JPEG?**  
+Aspose.Slides suporta vários formatos de imagem; consulte a documentação para mais detalhes.
+
+**Posso automatizar a criação de miniaturas para todos os slides?**  
+Com certeza, itere sobre `pres.slides` para processar cada slide.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

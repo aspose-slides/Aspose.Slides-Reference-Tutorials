@@ -166,16 +166,21 @@ Ora hai imparato a gestire le annotazioni a penna durante le esportazioni PDF co
 Pronti a implementare queste soluzioni nei vostri progetti? Provatele e scoprite come trasformano il vostro processo di gestione documentale!
 
 ## Sezione FAQ
-1. **Come posso nascondere le annotazioni a penna quando esporto in PDF utilizzando Aspose.Slides per .NET?**
-   - Impostato `HideInk` per vero nel `PdfOptions`.
-2. **Posso configurare le impostazioni di Raster Operation per gli oggetti inchiostro in Aspose.Slides?**
-   - Sì, usa il `InterpretMaskOpAsOpacity` proprietà all'interno `InkOptions`.
-3. **Quali sono alcuni problemi comuni durante l'esportazione di presentazioni con Aspose.Slides?**
-   - Tra i problemi più comuni rientrano percorsi di file errati e un utilizzo non ottimizzato delle risorse.
-4. **Come posso gestire efficacemente la memoria quando utilizzo Aspose.Slides per .NET?**
-   - Utilizzare il `using` dichiarazione volta a garantire il corretto smaltimento degli oggetti.
-5. **Dove posso trovare maggiori informazioni sulla licenza di Aspose.Slides?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per opzioni di licenza dettagliate.
+
+**Come posso nascondere le annotazioni a penna quando esporto in PDF utilizzando Aspose.Slides per .NET?**  
+Impostato `HideInk` per vero nel `PdfOptions`.
+
+**Posso configurare le impostazioni di Raster Operation per gli oggetti inchiostro in Aspose.Slides?**  
+Sì, usa il `InterpretMaskOpAsOpacity` proprietà all'interno `InkOptions`.
+
+**Quali sono alcuni problemi comuni durante l'esportazione di presentazioni con Aspose.Slides?**  
+Tra i problemi più comuni rientrano percorsi di file errati e un utilizzo non ottimizzato delle risorse.
+
+**Come posso gestire efficacemente la memoria quando utilizzo Aspose.Slides per .NET?**  
+Utilizzare il `using` dichiarazione volta a garantire il corretto smaltimento degli oggetti.
+
+**Dove posso trovare maggiori informazioni sulla licenza di Aspose.Slides?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per opzioni di licenza dettagliate.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/slides/net/

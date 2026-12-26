@@ -162,16 +162,21 @@ Overweeg de extra functies van Aspose.Slides te verkennen, zoals het toevoegen v
 Wij moedigen u aan om met deze mogelijkheden te experimenteren en ze in uw projecten te integreren!
 
 ## FAQ-sectie
-1. **Hoe stel ik voor elke cel een andere randkleur in?**
-   - Wijzig de `setCellBorder` Methode om unieke kleuren per cel toe te passen.
-2. **Kan ik niet-aangrenzende cellen samenvoegen?**
-   - Momenteel ondersteunt Aspose.Slides alleen het samenvoegen van aangrenzende cellen.
-3. **Is het mogelijk om meer dan één tabel aan een dia toe te voegen?**
-   - Ja, herhaal eenvoudig het proces van het toevoegen van tabellen met behulp van `addTable`.
-4. **Wat als mijn presentatie meerdere dia's heeft?**
-   - Toegang tot elke dia via de index met behulp van `get_Item(index)`.
-5. **Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**
-   - Implementeer try-catch-blokken rondom uw opslaglogica om potentiële fouten op een elegante manier te beheren.
+
+**Hoe stel ik voor elke cel een andere randkleur in?**  
+Wijzig de `setCellBorder` Methode om unieke kleuren per cel toe te passen.
+
+**Kan ik niet-aangrenzende cellen samenvoegen?**  
+Momenteel ondersteunt Aspose.Slides alleen het samenvoegen van aangrenzende cellen.
+
+**Is het mogelijk om meer dan één tabel aan een dia toe te voegen?**  
+Ja, herhaal eenvoudig het proces van het toevoegen van tabellen met behulp van `addTable`.
+
+**Wat als mijn presentatie meerdere dia's heeft?**  
+Toegang tot elke dia via de index met behulp van `get_Item(index)`.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Implementeer try-catch-blokken rondom uw opslaglogica om potentiële fouten op een elegante manier te beheren.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Java-referentie](https://reference.aspose.com/slides/java/)

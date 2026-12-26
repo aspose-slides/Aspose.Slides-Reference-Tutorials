@@ -185,16 +185,20 @@ Ya has explorado cómo crear, personalizar y combinar celdas de tabla en present
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar tablas grandes de manera eficiente?**
-   - Optimice el uso de la memoria eliminando objetos cuando no sean necesarios.
-2. **¿Se puede utilizar Aspose.Slides para procesar por lotes archivos de PowerPoint?**
-   - Sí, admite el procesamiento de múltiples archivos mediante programación.
-3. **¿Qué pasa si mi presentación necesita un formato especial fuera de las opciones estándar?**
-   - Aspose.Slides ofrece una amplia personalización a través de su API.
-4. **¿Hay soporte para otros formatos de archivos además de PPTX con Aspose.Slides?**
-   - Sí, Aspose.Slides admite varios formatos como PDF y TIFF.
-5. **¿Cómo resuelvo problemas durante la manipulación de tablas?**
-   - Comprueba el [Foros de Aspose](https://forum.aspose.com/) para soluciones o publique sus consultas.
+**¿Cómo puedo manejar tablas grandes de manera eficiente?**  
+Optimice el uso de la memoria eliminando objetos cuando no sean necesarios.
+
+**¿Se puede utilizar Aspose.Slides para procesar por lotes archivos de PowerPoint?**  
+Sí, admite el procesamiento de múltiples archivos mediante programación.
+
+**¿Qué pasa si mi presentación necesita un formato especial fuera de las opciones estándar?**  
+Aspose.Slides ofrece una amplia personalización a través de su API.
+
+**¿Hay soporte para otros formatos de archivos además de PPTX con Aspose.Slides?**  
+Sí, Aspose.Slides admite varios formatos como PDF y TIFF.
+
+**¿Cómo resuelvo problemas durante la manipulación de tablas?**  
+Comprueba el [Foros de Aspose](https://forum.aspose.com/) para soluciones o publique sus consultas.
 
 ## Recursos
 - [Documentación oficial de Aspose.Slides](https://reference.aspose.com/slides/net/)

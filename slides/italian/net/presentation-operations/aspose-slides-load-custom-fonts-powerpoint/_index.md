@@ -148,16 +148,20 @@ Seguendo questa guida, hai imparato come caricare presentazioni PowerPoint con i
 
 ## Sezione FAQ
 
-1. **Cosa succede se i miei font non si caricano?**
-   - Controllare i percorsi dei file e assicurarsi che gli array di byte siano caricati correttamente.
-2. **Posso utilizzarlo con le applicazioni web?**
-   - Sì, ma assicurati che i file dei font siano accessibili nell'ambiente del tuo server.
-3. **Come posso gestire i problemi di licenza?**
-   - Fare riferimento ad Aspose [documentazione della licenza](https://purchase.aspose.com/buy) per assistenza.
-4. **C'è un limite al numero di font che posso caricare?**
-   - Non esiste un limite esplicito, ma le prestazioni potrebbero diminuire se si utilizzano troppi font.
-5. **Questo metodo può essere utilizzato in altre applicazioni .NET?**
-   - Assolutamente sì, è applicabile a vari progetti .NET.
+**Cosa succede se i miei font non si caricano?**  
+Controllare i percorsi dei file e assicurarsi che gli array di byte siano caricati correttamente.
+
+**Posso utilizzarlo con le applicazioni web?**  
+Sì, ma assicurati che i file dei font siano accessibili nell'ambiente del tuo server.
+
+**Come posso gestire i problemi di licenza?**  
+Fare riferimento ad Aspose [documentazione della licenza](https://purchase.aspose.com/buy) per assistenza.
+
+**C'è un limite al numero di font che posso caricare?**  
+Non esiste un limite esplicito, ma le prestazioni potrebbero diminuire se si utilizzano troppi font.
+
+**Questo metodo può essere utilizzato in altre applicazioni .NET?**  
+Assolutamente sì, è applicabile a vari progetti .NET.
 
 ## Risorse
 

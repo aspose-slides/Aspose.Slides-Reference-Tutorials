@@ -111,16 +111,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides for 
 Készen állsz a prezentációid fejlesztésére? Próbáld ki ezeket a funkciókat még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides for .NET-et?**
-   Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához .NET környezetekben.
-2. **Hogyan kezeljem a kivételeket a könnyű rig tulajdonságainak lekérésekor?**
-   Mindig ellenőrizze, hogy a formának van-e `ThreeDFormat` mielőtt metódusokat hívnánk meg rajta, hogy elkerüljük a nullreferencia-kivételeket.
-3. **Alkalmazhatom ezeket a technikákat egy prezentáció összes alakzatára?**
-   Igen, minden dia- és alakzatgyűjteményen végighaladva alkalmazhatja vagy lekérheti a beállításokat a bemutató egészére.
-4. **Milyen alternatívái vannak a PowerPoint prezentációk manipulálására .NET-ben?**
-   Microsoft Office Interop használható, de a gépen telepíteni kell a PowerPointot. Az Aspose.Slides egy rugalmasabb, szerveroldali lehetőség.
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**
-   Használja az erőforrás-gazdálkodás legjobb gyakorlatait, például az objektumok azonnali megsemmisítését és a memóriahasználat minimalizálását hatékony kódolási technikákkal.
+
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához .NET környezetekben.
+
+**Hogyan kezeljem a kivételeket a könnyű rig tulajdonságainak lekérésekor?**  
+Mindig ellenőrizze, hogy a formának van-e `ThreeDFormat` mielőtt metódusokat hívnánk meg rajta, hogy elkerüljük a nullreferencia-kivételeket.
+
+**Alkalmazhatom ezeket a technikákat egy prezentáció összes alakzatára?**  
+Igen, minden dia- és alakzatgyűjteményen végighaladva alkalmazhatja vagy lekérheti a beállításokat a bemutató egészére.
+
+**Milyen alternatívái vannak a PowerPoint prezentációk manipulálására .NET-ben?**  
+Microsoft Office Interop használható, de a gépen telepíteni kell a PowerPointot. Az Aspose.Slides egy rugalmasabb, szerveroldali lehetőség.
+
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**  
+Használja az erőforrás-gazdálkodás legjobb gyakorlatait, például az objektumok azonnali megsemmisítését és a memóriahasználat minimalizálását hatékony kódolási technikákkal.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

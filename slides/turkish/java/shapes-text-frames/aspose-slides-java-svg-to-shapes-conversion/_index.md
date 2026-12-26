@@ -124,16 +124,22 @@ Aspose.Slides ile çalışırken performansı optimize etmek için şu ipuçlar�
 ## Çözüm
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak SVG resimlerini şekil gruplarına nasıl dönüştüreceğinizi öğrendiniz. Bu yetenek, dinamik ve ilgi çekici sunumlar oluşturmak için yeni olanaklar sunar. Anlayışınızı derinleştirmek için Aspose.Slides tarafından sunulan ek özellikleri keşfedin ve bu teknikleri daha karmaşık projelere entegre etmeyi deneyin.
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java'da PowerPoint sunumlarının programlı olarak düzenlenmesine olanak tanıyan güçlü bir kütüphanedir.
-2. **SVG'leri şekillere dönüştürmeye nasıl başlayabilirim?**
-   - Bu kılavuzda özetlenen kurulum ve uygulama adımlarını izleyin.
-3. **Aspose.Slides'ı diğer Java framework'leriyle birlikte kullanabilir miyim?**
-   - Evet, Java tabanlı geliştirme ortamlarının çoğuyla uyumludur.
-4. **Java için Aspose.Slides'ı kullanmanın bazı sınırlamaları nelerdir?**
-   - Tüm özelliklere erişim için lisanslama gereklidir; performans sistem kaynaklarına bağlı olarak değişebilir.
-5. **Dönüştürme sürecinde karşılaşılan yaygın sorunları nasıl giderebilirim?**
-   - Yolların ve nesne türlerinin doğru olduğundan emin olun ve hataları izlemek için hata ayıklama araçlarını kullanın.
+
+**Java için Aspose.Slides nedir?**  
+Java'da PowerPoint sunumlarının programlı olarak düzenlenmesine olanak tanıyan güçlü bir kütüphanedir.
+
+**SVG'leri şekillere dönüştürmeye nasıl başlayabilirim?**  
+Bu kılavuzda özetlenen kurulum ve uygulama adımlarını izleyin.
+
+**Aspose.Slides'ı diğer Java framework'leriyle birlikte kullanabilir miyim?**  
+Evet, Java tabanlı geliştirme ortamlarının çoğuyla uyumludur.
+
+**Java için Aspose.Slides'ı kullanmanın bazı sınırlamaları nelerdir?**  
+Tüm özelliklere erişim için lisanslama gereklidir; performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**Dönüştürme sürecinde karşılaşılan yaygın sorunları nasıl giderebilirim?**  
+Yolların ve nesne türlerinin doğru olduğundan emin olun ve hataları izlemek için hata ayıklama araçlarını kullanın.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/slides/java/)

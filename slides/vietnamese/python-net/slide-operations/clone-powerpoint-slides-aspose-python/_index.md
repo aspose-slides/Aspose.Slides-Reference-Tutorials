@@ -128,20 +128,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sao chép slide gi�
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử nghiệm với các cấu hình khác nhau hoặc khám phá các tính năng bổ sung trong [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   Có, bạn có thể lặp qua các slide và sử dụng `add_clone()` cho mỗi người.
 
-2. **Điều gì xảy ra nếu một slide đã tồn tại trong bản trình bày đích?**
-   Bạn sẽ cần xử lý các bản sao theo phương pháp lập trình hoặc điều chỉnh logic mã theo cách thủ công.
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, bạn có thể lặp qua các slide và sử dụng `add_clone()` cho mỗi người.
 
-3. **Làm thế nào để truy cập vào từng thành phần của một slide đã sao chép?**
-   Truy cập các phần tử bằng cách sử dụng chỉ mục Python chuẩn sau khi sao chép.
+**Điều gì xảy ra nếu một slide đã tồn tại trong bản trình bày đích?**  
+Bạn sẽ cần xử lý các bản sao theo phương pháp lập trình hoặc điều chỉnh logic mã theo cách thủ công.
 
-4. **Có giới hạn số lượng slide có thể sao chép không?**
-   Không có giới hạn cụ thể, nhưng hãy cân nhắc đến hiệu suất khi xử lý các bài thuyết trình lớn.
+**Làm thế nào để truy cập vào từng thành phần của một slide đã sao chép?**  
+Truy cập các phần tử bằng cách sử dụng chỉ mục Python chuẩn sau khi sao chép.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn ở đâu?**
-   Khám phá thêm trong [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
+**Có giới hạn số lượng slide có thể sao chép không?**  
+Không có giới hạn cụ thể, nhưng hãy cân nhắc đến hiệu suất khi xử lý các bài thuyết trình lớn.
+
+**Tôi có thể tìm thấy các tính năng nâng cao hơn ở đâu?**  
+Khám phá thêm trong [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

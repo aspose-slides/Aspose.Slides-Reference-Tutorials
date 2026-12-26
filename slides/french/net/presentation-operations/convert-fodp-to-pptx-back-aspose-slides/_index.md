@@ -116,16 +116,21 @@ L'optimisation des performances est cruciale lorsque vous travaillez avec des pr
 Vous maîtrisez désormais la conversion entre les formats de fichiers FODP et PPTX grâce à Aspose.Slides pour .NET, améliorant ainsi la gestion et la distribution de vos présentations au sein de vos projets ou de votre organisation. Explorez les fonctionnalités avancées d'Aspose.Slides en vous plongeant dans ses fonctionnalités. [documentation complète](https://reference.aspose.com/slides/net/)Pour toute question, rejoignez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour le soutien et les discussions avec d'autres développeurs.
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour Aspose.Slides pour .NET ?**
-   - Une version compatible de .NET Framework ou .NET Core, ainsi que Visual Studio 2019 ou version ultérieure.
-2. **Puis-je convertir des présentations en mode batch à l'aide d'Aspose.Slides ?**
-   - Oui, automatisez le processus de conversion en itérant sur plusieurs fichiers dans votre application.
-3. **Que dois-je faire si mon fichier FODP ne peut pas être ouvert ?**
-   - Assurez-vous que le chemin du fichier est correct et que votre licence autorise toutes les fonctionnalités.
-4. **Est-il possible de modifier les présentations avant de les enregistrer ?**
-   - Oui, Aspose.Slides offre des fonctionnalités étendues pour éditer des diapositives, ajouter des animations, etc.
-5. **Comment puis-je commencer à personnaliser les conversions ?**
-   - Explorez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour en savoir plus sur les options de conversion avancées et la personnalisation.
+
+**Quelle est la configuration système requise pour Aspose.Slides pour .NET ?**  
+Une version compatible de .NET Framework ou .NET Core, ainsi que Visual Studio 2019 ou version ultérieure.
+
+**Puis-je convertir des présentations en mode batch à l'aide d'Aspose.Slides ?**  
+Oui, automatisez le processus de conversion en itérant sur plusieurs fichiers dans votre application.
+
+**Que dois-je faire si mon fichier FODP ne peut pas être ouvert ?**  
+Assurez-vous que le chemin du fichier est correct et que votre licence autorise toutes les fonctionnalités.
+
+**Est-il possible de modifier les présentations avant de les enregistrer ?**  
+Oui, Aspose.Slides offre des fonctionnalités étendues pour éditer des diapositives, ajouter des animations, etc.
+
+**Comment puis-je commencer à personnaliser les conversions ?**  
+Explorez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour en savoir plus sur les options de conversion avancées et la personnalisation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

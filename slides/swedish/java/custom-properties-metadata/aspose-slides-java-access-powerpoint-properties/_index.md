@@ -148,16 +148,20 @@ Redo att ta det vidare? Försök att implementera lösningen i ditt nästa proje
 
 ## FAQ-sektion
 
-1. **Kan jag även komma åt anpassade egenskaper?**
-   - Ja, `IDocumentProperties` stöder även hämtning och inställning av anpassade egenskaper.
-2. **Vad händer om min presentationsfil är krypterad?**
-   - Du måste ange ett lösenord när du laddar presentationen med hjälp av `Presentation.load(...)` med en överbelastning som accepterar lösenord.
-3. **Finns det stöd för andra Microsoft Office-format?**
-   - Aspose.Slides stöder olika format inklusive PPT, PPTX och ODP.
-4. **Hur hanterar jag undantag i Aspose.Slides-operationer?**
-   - Använd try-catch-block för att hantera potentiella `IOException` eller anpassade Aspose-undantag.
-5. **Kan jag använda Aspose.Slides på en molnplattform?**
-   - Ja, överväg att använda [Aspose Cloud API:er](https://products.aspose.cloud/slides/family/) för molnbaserade applikationer.
+**Kan jag även komma åt anpassade egenskaper?**  
+Ja, `IDocumentProperties` stöder även hämtning och inställning av anpassade egenskaper.
+
+**Vad händer om min presentationsfil är krypterad?**  
+Du måste ange ett lösenord när du laddar presentationen med hjälp av `Presentation.load(...)` med en överbelastning som accepterar lösenord.
+
+**Finns det stöd för andra Microsoft Office-format?**  
+Aspose.Slides stöder olika format inklusive PPT, PPTX och ODP.
+
+**Hur hanterar jag undantag i Aspose.Slides-operationer?**  
+Använd try-catch-block för att hantera potentiella `IOException` eller anpassade Aspose-undantag.
+
+**Kan jag använda Aspose.Slides på en molnplattform?**  
+Ja, överväg att använda [Aspose Cloud API:er](https://products.aspose.cloud/slides/family/) för molnbaserade applikationer.
 
 ## Resurser
 

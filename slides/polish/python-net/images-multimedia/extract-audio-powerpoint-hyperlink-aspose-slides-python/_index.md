@@ -123,16 +123,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wykorzystać Asp
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint.
-2. **Czy mogę wyodrębnić dźwięk z dowolnego hiperłącza w slajdzie?**
-   - Tylko jeśli hiperłącze zawiera dane dźwiękowe.
-3. **Czy korzystanie z Aspose.Slides jest płatne?**
-   - Tak, ale możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
-4. **Jakie formaty plików są obsługiwane przy zapisywaniu wyodrębnionego dźwięku?**
-   - Głównie w formacie MP3; w zależności od potrzeb może być wymagana konwersja.
-5. **Czy mogę wyodrębnić inne typy multimediów za pomocą tej metody?**
-   - Ta metoda jest specyficzna dla plików audio udostępnianych za pomocą hiperłączy.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint.
+
+**Czy mogę wyodrębnić dźwięk z dowolnego hiperłącza w slajdzie?**  
+Tylko jeśli hiperłącze zawiera dane dźwiękowe.
+
+**Czy korzystanie z Aspose.Slides jest płatne?**  
+Tak, ale możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
+
+**Jakie formaty plików są obsługiwane przy zapisywaniu wyodrębnionego dźwięku?**  
+Głównie w formacie MP3; w zależności od potrzeb może być wymagana konwersja.
+
+**Czy mogę wyodrębnić inne typy multimediów za pomocą tej metody?**  
+Ta metoda jest specyficzna dla plików audio udostępnianych za pomocą hiperłączy.
 
 ## Zasoby
 

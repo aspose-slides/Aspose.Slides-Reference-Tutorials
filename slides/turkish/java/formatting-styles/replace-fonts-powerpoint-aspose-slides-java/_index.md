@@ -144,16 +144,20 @@ Bu çözümü projelerinize uygulamaya çalışmanızı öneririz!
 
 ## SSS Bölümü (H2)
 
-1. **Birden fazla yazı tipini aynı anda değiştirebilir miyim?**
-   - Evet, tekrarlayın `replaceFont` Her kaynak ve hedef yazı tipi çifti için yöntem.
-2. **PowerPoint dosyalarının tüm sürümleriyle çalışır mı?**
-   - Aspose.Slides geniş bir PowerPoint formatını destekler. Ancak, değişikliklerden sonra sunumlarınızı her zaman test edin.
-3. **Değiştirmek istediğim font bilgisayarımda yüklü değilse ne olur?**
-   - Hem kaynak hem de hedef yazı tiplerinin sisteminizin yazı tipi dizininde mevcut olduğundan emin olun.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Yukarıdaki Performans Hususları bölümünde tartışıldığı gibi toplu işlemeyi ve bellek ayırmayı optimize etmeyi göz önünde bulundurun.
-5. **Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Birden fazla yazı tipini aynı anda değiştirebilir miyim?**  
+Evet, tekrarlayın `replaceFont` Her kaynak ve hedef yazı tipi çifti için yöntem.
+
+**PowerPoint dosyalarının tüm sürümleriyle çalışır mı?**  
+Aspose.Slides geniş bir PowerPoint formatını destekler. Ancak, değişikliklerden sonra sunumlarınızı her zaman test edin.
+
+**Değiştirmek istediğim font bilgisayarımda yüklü değilse ne olur?**  
+Hem kaynak hem de hedef yazı tiplerinin sisteminizin yazı tipi dizininde mevcut olduğundan emin olun.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Yukarıdaki Performans Hususları bölümünde tartışıldığı gibi toplu işlemeyi ve bellek ayırmayı optimize etmeyi göz önünde bulundurun.
+
+**Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/slides/java/

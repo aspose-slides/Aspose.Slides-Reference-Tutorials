@@ -152,16 +152,21 @@ Sekarang, Anda seharusnya sudah merasa nyaman menerapkan isian pola pada bentuk 
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk bereksperimen dengan fitur lain seperti animasi atau transisi.
 
 ## Bagian FAQ
-1. **Apa manfaat utama menggunakan Aspose.Slides?**
-   - Menyediakan API komprehensif untuk membuat dan memanipulasi file PowerPoint secara terprogram.
-2. **Bisakah saya menerapkan pola pada bentuk selain persegi panjang?**
-   - Ya, isian pola dapat diterapkan ke jenis bentuk apa pun yang didukung oleh Aspose.Slides.
-3. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Periksa apakah jalur berkas Anda benar dan pastikan Anda memiliki izin menulis yang diperlukan.
-4. **Bagaimana cara mengubah gaya pola secara dinamis?**
-   - Gunakan properti seperti `PatternFormat.PatternStyle` untuk mengatur gaya yang berbeda secara terprogram.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan terperinci dan contoh kode.
+
+**Apa manfaat utama menggunakan Aspose.Slides?**  
+Menyediakan API komprehensif untuk membuat dan memanipulasi file PowerPoint secara terprogram.
+
+**Bisakah saya menerapkan pola pada bentuk selain persegi panjang?**  
+Ya, isian pola dapat diterapkan ke jenis bentuk apa pun yang didukung oleh Aspose.Slides.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Periksa apakah jalur berkas Anda benar dan pastikan Anda memiliki izin menulis yang diperlukan.
+
+**Bagaimana cara mengubah gaya pola secara dinamis?**  
+Gunakan properti seperti `PatternFormat.PatternStyle` untuk mengatur gaya yang berbeda secara terprogram.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan terperinci dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

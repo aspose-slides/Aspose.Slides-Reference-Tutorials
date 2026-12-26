@@ -143,20 +143,20 @@ presentation = slides.Presentation()
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個使用 Python 建立、修改和轉換 PowerPoint 簡報的強大函式庫。
-   
-2. **如何設定英語以外的其他文字語言？**
-   - 使用適當的 BCP-47 代碼（例如，「fr-FR」表示法語）。
+**什麼是 Aspose.Slides for Python？**  
+一個使用 Python 建立、修改和轉換 PowerPoint 簡報的強大函式庫。
 
-3. **Aspose.Slides 能否有效處理大型簡報？**
-   - 是的，採用適當的資源管理和最佳化技術。
+**如何設定英語以外的其他文字語言？**  
+使用適當的 BCP-47 代碼（例如，「fr-FR」表示法語）。
 
-4. **Aspose.Slides 中的 LoadOptions 是什麼？**
-   - 它是一個配置對象，允許您在載入簡報時指定預設文字語言等設定。
+**Aspose.Slides 能否有效處理大型簡報？**  
+是的，採用適當的資源管理和最佳化技術。
 
-5. **是否需要購買許可證以用於開發目的？**
-   - 可以獲得臨時許可證，用於短期測試和開發，不受限制。
+**Aspose.Slides 中的 LoadOptions 是什麼？**  
+它是一個配置對象，允許您在載入簡報時指定預設文字語言等設定。
+
+**是否需要購買許可證以用於開發目的？**  
+可以獲得臨時許可證，用於短期測試和開發，不受限制。
 
 ## 資源
 - **文件**： [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

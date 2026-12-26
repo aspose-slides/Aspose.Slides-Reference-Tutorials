@@ -91,16 +91,22 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 **后续步骤：**
 - 执行这些步骤并观察您的演示设计的改进！
 ## 常见问题解答部分
-1. **Aspose.Slides for Python 用于什么？**
-   - 它允许以编程方式操作 PowerPoint 演示文稿，包括添加绘图指南和修改文本框。
-2. **如何开始使用 Aspose.Slides？**
-   - 使用 pip 安装它并按照本教程中的设置指南进行操作。
-3. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，从免费试用或临时许可证开始即可完全访问功能。
-4. **绘图指南有什么限制吗？**
-   - 需要精确计算偏移和位置。
-5. **如果在保存演示文稿时遇到错误怎么办？**
-   - 确保文件路径正确、可访问，并且没有其他应用程序使用这些文件。
+
+**Aspose.Slides for Python 用于什么？**  
+它允许以编程方式操作 PowerPoint 演示文稿，包括添加绘图指南和修改文本框。
+
+**如何开始使用 Aspose.Slides？**  
+使用 pip 安装它并按照本教程中的设置指南进行操作。
+
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，从免费试用或临时许可证开始即可完全访问功能。
+
+**绘图指南有什么限制吗？**  
+需要精确计算偏移和位置。
+
+**如果在保存演示文稿时遇到错误怎么办？**  
+确保文件路径正确、可访问，并且没有其他应用程序使用这些文件。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

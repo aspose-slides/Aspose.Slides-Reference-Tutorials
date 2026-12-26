@@ -151,20 +151,20 @@ Siap menerapkan solusi ini? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu InterruptionToken di Aspose.Slides?**
-   - Sebuah `InterruptionToken` memungkinkan Anda mengendalikan aliran eksekusi tugas yang berjalan lama, menyediakan cara untuk menjeda atau menghentikannya dengan baik.
+**Apa itu InterruptionToken di Aspose.Slides?**  
+Sebuah `InterruptionToken` memungkinkan Anda mengendalikan aliran eksekusi tugas yang berjalan lama, menyediakan cara untuk menjeda atau menghentikannya dengan baik.
 
-2. **Bagaimana cara menangani pengecualian selama interupsi?**
-   - Terapkan blok try-catch dalam logika tugas Anda untuk mengelola potensi gangguan dengan lancar dan melepaskan sumber daya sesuai kebutuhan.
+**Bagaimana cara menangani pengecualian selama interupsi?**  
+Terapkan blok try-catch dalam logika tugas Anda untuk mengelola potensi gangguan dengan lancar dan melepaskan sumber daya sesuai kebutuhan.
 
-3. **Bisakah InterruptionTokens digunakan kembali untuk berbagai tugas?**
-   - Ya, token dapat digunakan kembali tetapi pastikan token tersebut disetel ulang dengan benar untuk setiap tugas baru.
+**Bisakah InterruptionTokens digunakan kembali untuk berbagai tugas?**  
+Ya, token dapat digunakan kembali tetapi pastikan token tersebut disetel ulang dengan benar untuk setiap tugas baru.
 
-4. **Apa batasan penggunaan InterruptionTokens dengan Aspose.Slides?**
-   - Meskipun sangat efektif, token interupsi terutama bekerja dalam lingkungan .NET dan mungkin memerlukan penanganan tambahan dalam aplikasi multi-utas.
+**Apa batasan penggunaan InterruptionTokens dengan Aspose.Slides?**  
+Meskipun sangat efektif, token interupsi terutama bekerja dalam lingkungan .NET dan mungkin memerlukan penanganan tambahan dalam aplikasi multi-utas.
 
-5. **Bagaimana interupsi meningkatkan kinerja aplikasi?**
-   - Dengan memperbolehkan tugas untuk dijeda atau dihentikan sesuai kebutuhan, interupsi dapat membebaskan sumber daya untuk operasi lain, sehingga meningkatkan respons aplikasi secara keseluruhan.
+**Bagaimana interupsi meningkatkan kinerja aplikasi?**  
+Dengan memperbolehkan tugas untuk dijeda atau dihentikan sesuai kebutuhan, interupsi dapat membebaskan sumber daya untuk operasi lain, sehingga meningkatkan respons aplikasi secara keseluruhan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

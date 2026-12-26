@@ -139,20 +139,20 @@ Ontdek meer functies van Aspose.Slides door de uitgebreide documentatie te raadp
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een robuuste bibliotheek voor het programmatisch beheren van PowerPoint-presentaties in .NET-omgevingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een robuuste bibliotheek voor het programmatisch beheren van PowerPoint-presentaties in .NET-omgevingen.
 
-2. **Kan ik meerdere opmaakvarianten op dezelfde tabelrij toepassen?**
-   - Ja, u kunt verschillende opmaakinstellingen stapelen, zoals `PortionFormat`, `ParagraphFormat`, En `TextFrameFormat`.
+**Kan ik meerdere opmaakvarianten op dezelfde tabelrij toepassen?**  
+Ja, u kunt verschillende opmaakinstellingen stapelen, zoals `PortionFormat`, `ParagraphFormat`, En `TextFrameFormat`.
 
-3. **Is Aspose.Slides gratis te gebruiken?**
-   - U kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
+**Is Aspose.Slides gratis te gebruiken?**  
+U kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
 
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg het geheugengebruik te optimaliseren door objecten snel te verwijderen en batchbewerkingen uit te voeren.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg het geheugengebruik te optimaliseren door objecten snel te verwijderen en batchbewerkingen uit te voeren.
 
-5. **Waar kan ik meer informatie over Aspose.Slides vinden?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/slides/net/) of bekijk hun [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
+**Waar kan ik meer informatie over Aspose.Slides vinden?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/slides/net/) of bekijk hun [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor .NET-referentie](https://reference.aspose.com/slides/net/)

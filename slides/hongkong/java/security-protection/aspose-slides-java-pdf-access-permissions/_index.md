@@ -140,16 +140,20 @@ try {
 
 ## 常見問題部分
 
-1. **如何對 PDF 設定多個權限？**
-   - 使用位元或運算子組合權限，如教學課程所示。
-2. **密碼設定後可以修改嗎？**
-   - 是的，你可以重新配置 `PdfOptions` 並使用新密碼再次儲存。
-3. **如果我不處理 Presentation 物件會發生什麼？**
-   - 可能導致記憶體洩漏；始終使用 try-finally 區塊來清理資源。
-4. **Aspose.Slides 是否與所有 Java 版本相容？**
-   - 建議使用 Java 8 或更新版本，但請透過檢查官方文件來確保相容性。
-5. **在哪裡可以找到更多使用 Aspose.Slides 的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
+**如何對 PDF 設定多個權限？**  
+使用位元或運算子組合權限，如教學課程所示。
+
+**密碼設定後可以修改嗎？**  
+是的，你可以重新配置 `PdfOptions` 並使用新密碼再次儲存。
+
+**如果我不處理 Presentation 物件會發生什麼？**  
+可能導致記憶體洩漏；始終使用 try-finally 區塊來清理資源。
+
+**Aspose.Slides 是否與所有 Java 版本相容？**  
+建議使用 Java 8 或更新版本，但請透過檢查官方文件來確保相容性。
+
+**在哪裡可以找到更多使用 Aspose.Slides 的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 

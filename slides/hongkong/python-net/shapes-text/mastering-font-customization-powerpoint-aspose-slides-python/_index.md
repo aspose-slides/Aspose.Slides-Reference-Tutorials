@@ -152,16 +152,21 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 嘗試透過為實際專案客製化簡報來實現您所學到的知識。在社群論壇或社群媒體上分享您的經驗，以幫助其他人的旅程！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip 安裝 `pip install aspose。slides`.
-2. **我可以為多個文字部分設定不同的字體屬性嗎？**
-   - 是的，您可以單獨自訂 TextFrame 中的每個部分。
-3. **如果我想要的字體不可用怎麼辦？**
-   - 使用系統相容的字型或確保您的機器上安裝了字型檔案。
-4. **如何將簡報儲存為 PPTX 以外的格式？**
-   - Aspose.Slides 支援多種格式；使用指定格式 `SaveFormat`。
-5. **我可以在投影片中添加的形狀數量有限制嗎？**
-   - 雖然沒有設定明確的限制，但形狀過多可能會降低效能。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip 安裝 `pip install aspose。slides`.
+
+**我可以為多個文字部分設定不同的字體屬性嗎？**  
+是的，您可以單獨自訂 TextFrame 中的每個部分。
+
+**如果我想要的字體不可用怎麼辦？**  
+使用系統相容的字型或確保您的機器上安裝了字型檔案。
+
+**如何將簡報儲存為 PPTX 以外的格式？**  
+Aspose.Slides 支援多種格式；使用指定格式 `SaveFormat`。
+
+**我可以在投影片中添加的形狀數量有限制嗎？**  
+雖然沒有設定明確的限制，但形狀過多可能會降低效能。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

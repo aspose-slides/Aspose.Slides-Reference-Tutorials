@@ -139,20 +139,20 @@ Bây giờ bạn đã biết cách trích xuất macro VBA từ bản trình bà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng pip: `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng pip: `pip install aspose.slides`.
 
-3. **Tôi có thể trích xuất macro từ các bài thuyết trình không hỗ trợ macro không?**
-   - Không, bạn cần một `.pptm` tệp có các dự án VBA nhúng.
+**Tôi có thể trích xuất macro từ các bài thuyết trình không hỗ trợ macro không?**  
+Không, bạn cần một `.pptm` tệp có các dự án VBA nhúng.
 
-4. **Các tính năng chính của Aspose.Slides là gì?**
-   - Ngoài việc trích xuất macro, nó còn cho phép tạo và chỉnh sửa slide, thêm nội dung đa phương tiện, v.v.
+**Các tính năng chính của Aspose.Slides là gì?**  
+Ngoài việc trích xuất macro, nó còn cho phép tạo và chỉnh sửa slide, thêm nội dung đa phương tiện, v.v.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

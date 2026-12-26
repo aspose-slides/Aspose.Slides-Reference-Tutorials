@@ -145,20 +145,20 @@ Utforska ytterligare funktioner i Aspose.Slides för att ytterligare anpassa och
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag videokompatibilitet i PowerPoint?** 
-   Se till att den inbäddade YouTube-länken är korrekt och testa uppspelningen i PowerPoint efter inbäddningen.
+**Hur säkerställer jag videokompatibilitet i PowerPoint?**  
+Se till att den inbäddade YouTube-länken är korrekt och testa uppspelningen i PowerPoint efter inbäddningen.
 
-2. **Kan jag lägga till videor från andra källor än YouTube?**
-   Ja, du kan bädda in videor från vilken källa som helst genom att justera URL-formatet därefter.
+**Kan jag lägga till videor från andra källor än YouTube?**  
+Ja, du kan bädda in videor från vilken källa som helst genom att justera URL-formatet därefter.
 
-3. **Vilka är vanliga problem med att bädda in videobildrutor?**
-   Vanliga problem inkluderar felaktiga webbadresser eller nätverksbegränsningar som blockerar videoåtkomst.
+**Vilka är vanliga problem med att bädda in videobildrutor?**  
+Vanliga problem inkluderar felaktiga webbadresser eller nätverksbegränsningar som blockerar videoåtkomst.
 
-4. **Hur felsöker jag fel vid inläsning av miniatyrbilder?**
-   Kontrollera att YouTube-länken och miniatyrens URI är korrekta och kontrollera din internetanslutning.
+**Hur felsöker jag fel vid inläsning av miniatyrbilder?**  
+Kontrollera att YouTube-länken och miniatyrens URI är korrekta och kontrollera din internetanslutning.
 
-5. **Är Aspose.Slides gratis att använda för alla funktioner?**
-   Även om en gratis provperiod är tillgänglig kräver vissa avancerade funktioner att man köper en licens.
+**Är Aspose.Slides gratis att använda för alla funktioner?**  
+Även om en gratis provperiod är tillgänglig kräver vissa avancerade funktioner att man köper en licens.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

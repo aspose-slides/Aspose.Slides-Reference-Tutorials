@@ -94,16 +94,22 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 在本教學中，我們介紹如何使用 Aspose.Slides for Java 旋轉圖表軸標題。此功能可顯著提高您的 PowerPoint 簡報的視覺衝擊力。若要繼續探索更多功能，請查看 [Aspose.Slides 文檔](https://reference。aspose.com/slides/java/).
 **後續步驟**：嘗試不同的圖表類型和配置，以發現增強簡報的新方法。
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Java？**
-   - 用於在 Java 應用程式中建立、修改和轉換 PowerPoint 檔案的庫。
-2. **如何旋轉軸標題以外的其他元素？**
-   - 在不同的投影片物件上使用類似的文字區塊格式方法。
-3. **此功能可以與舊版的 Aspose.Slides 一起使用嗎？**
-   - 如果可能，請檢查文件以了解特定版本的功能和相容性。
-4. **如果我的圖表儲存後沒有顯示怎麼辦？**
-   - 確保所有資源在 try-finally 區塊內得到妥善管理和保存。
-5. **如何旋轉水平軸標題？**
-   - 應用類似的方法 `HorizontalAxis` 圖表的物件。
+
+**什麼是 Aspose.Slides for Java？**  
+用於在 Java 應用程式中建立、修改和轉換 PowerPoint 檔案的庫。
+
+**如何旋轉軸標題以外的其他元素？**  
+在不同的投影片物件上使用類似的文字區塊格式方法。
+
+**此功能可以與舊版的 Aspose.Slides 一起使用嗎？**  
+如果可能，請檢查文件以了解特定版本的功能和相容性。
+
+**如果我的圖表儲存後沒有顯示怎麼辦？**  
+確保所有資源在 try-finally 區塊內得到妥善管理和保存。
+
+**如何旋轉水平軸標題？**  
+應用類似的方法 `HorizontalAxis` 圖表的物件。
+
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

@@ -110,16 +110,20 @@ Most már megtanultad, hogyan állíthatsz vissza munkafüzetadatokat egy diagra
 
 ## GYIK szekció
 
-1. **Mi a diagram gyorsítótár-helyreállítás?** 
-   Ez a PowerPoint-diagramba ágyazott adatok lekérésének folyamata, amikor az eredeti külső munkafüzet nem érhető el.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   Használat `pip install aspose.slides` pip-en keresztül telepíteni.
-3. **Mindenféle munkafüzetet helyre tudok állítani ezzel a módszerrel?**
-   Ez a módszer elsősorban olyan diagramokkal működik, amelyek helyben tárolják az adatokat a PowerPoint gyorsítótár-mechanizmusán keresztül.
-4. **Milyen gyakori problémák merülhetnek fel a munkafüzet-helyreállítás során?**
-   Gyakori problémák lehetnek a helytelen fájlelérési útvonalak vagy a sérült diagram-gyorsítótárak, amelyek megakadályozhatják az adatok sikeres lekérését.
-5. **Hol találok további információt az Aspose.Slides Pythonhoz való használatáról?**
-   A [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) nagyszerű kiindulópont az átfogó részletek és példák megismeréséhez.
+**Mi a diagram gyorsítótár-helyreállítás?**  
+Ez a PowerPoint-diagramba ágyazott adatok lekérésének folyamata, amikor az eredeti külső munkafüzet nem érhető el.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` pip-en keresztül telepíteni.
+
+**Mindenféle munkafüzetet helyre tudok állítani ezzel a módszerrel?**  
+Ez a módszer elsősorban olyan diagramokkal működik, amelyek helyben tárolják az adatokat a PowerPoint gyorsítótár-mechanizmusán keresztül.
+
+**Milyen gyakori problémák merülhetnek fel a munkafüzet-helyreállítás során?**  
+Gyakori problémák lehetnek a helytelen fájlelérési útvonalak vagy a sérült diagram-gyorsítótárak, amelyek megakadályozhatják az adatok sikeres lekérését.
+
+**Hol találok további információt az Aspose.Slides Pythonhoz való használatáról?**  
+A [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) nagyszerű kiindulópont az átfogó részletek és példák megismeréséhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -162,20 +162,20 @@ Hãy thoải mái áp dụng giải pháp này vào các dự án của bạn v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
-   Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web Aspose.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web Aspose.
 
-2. **Tôi có thể sao chép slide mà không cần sao chép slide gốc không?**  
-   Có, sử dụng `slds.AddClone(SourceSlide)` để chỉ sao chép nội dung trang chiếu.
+**Tôi có thể sao chép slide mà không cần sao chép slide gốc không?**  
+Có, sử dụng `slds.AddClone(SourceSlide)` để chỉ sao chép nội dung trang chiếu.
 
-3. **Một số hạn chế của việc sao chép slide bằng bản gốc là gì?**  
-   Đảm bảo rằng các bố cục tùy chỉnh hoặc các thành phần trang chiếu chính duy nhất được hỗ trợ trong cả bản trình bày nguồn và đích.
+**Một số hạn chế của việc sao chép slide bằng bản gốc là gì?**  
+Đảm bảo rằng các bố cục tùy chỉnh hoặc các thành phần trang chiếu chính duy nhất được hỗ trợ trong cả bản trình bày nguồn và đích.
 
-4. **Tôi phải xử lý lỗi trong quá trình sao chép như thế nào?**  
-   Triển khai các khối try-catch để quản lý các ngoại lệ, đặc biệt là đối với các hoạt động IO và các vấn đề cấp phép.
+**Tôi phải xử lý lỗi trong quá trình sao chép như thế nào?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ, đặc biệt là đối với các hoạt động IO và các vấn đề cấp phép.
 
-5. **Tôi có thể sao chép nhiều slide cùng lúc không?**  
-   Lặp lại các slide mong muốn bằng cách sử dụng vòng lặp và áp dụng `AddClone()` trong mỗi lần lặp lại.
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Lặp lại các slide mong muốn bằng cách sử dụng vòng lặp và áp dụng `AddClone()` trong mỗi lần lặp lại.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

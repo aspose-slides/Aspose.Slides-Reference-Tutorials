@@ -134,16 +134,20 @@ presentation.save(output_file, slides.export.SaveFormat.HTML, html_options)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，可以以编程方式操作 PowerPoint 演示文稿。
-2. **我可以将 PPTX 文件转换为响应式 HTML 而不损失质量吗？**
-   - 是的，只要您正确配置设置并使用提供的工具，例如 `ResponsiveHtmlController`。
-3. **Aspose.Slides Python 是免费的吗？**
-   - 试用版有一些限制；完整许可证需要购买。
-4. **如何高效地处理大型演示文稿？**
-   - 提前优化文件，监控资源使用情况，并利用高效的编码实践。
-5. **响应式 HTML 可以在哪些平台上运行？**
-   - 响应式 HTML 与台式机、平板电脑和智能手机上的现代网络浏览器兼容。
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，可以以编程方式操作 PowerPoint 演示文稿。
+
+**我可以将 PPTX 文件转换为响应式 HTML 而不损失质量吗？**  
+是的，只要您正确配置设置并使用提供的工具，例如 `ResponsiveHtmlController`。
+
+**Aspose.Slides Python 是免费的吗？**  
+试用版有一些限制；完整许可证需要购买。
+
+**如何高效地处理大型演示文稿？**  
+提前优化文件，监控资源使用情况，并利用高效的编码实践。
+
+**响应式 HTML 可以在哪些平台上运行？**  
+响应式 HTML 与台式机、平板电脑和智能手机上的现代网络浏览器兼容。
 
 ## 资源
 - **文档：** [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/)

@@ -164,16 +164,20 @@ Du har nu lärt dig hur du extraherar inbäddade filer från PowerPoint-presenta
 
 ## FAQ-sektion
 
-1. **Kan jag extrahera flera filtyper från en PowerPoint-presentation?**
-   - Ja, Aspose.Slides stöder extrahering av olika filtyper som lagras som OLE-objekt.
-2. **Vad ska jag göra om jag stöter på fel när jag extraherar filer?**
-   - Kontrollera felmeddelandena för ledtrådar och se till att dina sökvägar och behörigheter är korrekt inställda.
-3. **Hur kan jag hantera stora presentationer effektivt?**
-   - Överväg att bearbeta bilder i omgångar för att hantera minnesanvändningen effektivt.
-4. **Finns det en gräns för antalet OLE-objekt jag kan extrahera?**
-   - Det finns ingen inneboende gräns, men prestandan kan variera beroende på presentationens komplexitet och systemresurser.
-5. **Kan den här metoden integreras med andra system?**
-   - Ja, du kan automatisera fileverans som en del av större arbetsflöden som involverar databaser eller molnlagringslösningar.
+**Kan jag extrahera flera filtyper från en PowerPoint-presentation?**  
+Ja, Aspose.Slides stöder extrahering av olika filtyper som lagras som OLE-objekt.
+
+**Vad ska jag göra om jag stöter på fel när jag extraherar filer?**  
+Kontrollera felmeddelandena för ledtrådar och se till att dina sökvägar och behörigheter är korrekt inställda.
+
+**Hur kan jag hantera stora presentationer effektivt?**  
+Överväg att bearbeta bilder i omgångar för att hantera minnesanvändningen effektivt.
+
+**Finns det en gräns för antalet OLE-objekt jag kan extrahera?**  
+Det finns ingen inneboende gräns, men prestandan kan variera beroende på presentationens komplexitet och systemresurser.
+
+**Kan den här metoden integreras med andra system?**  
+Ja, du kan automatisera fileverans som en del av större arbetsflöden som involverar databaser eller molnlagringslösningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

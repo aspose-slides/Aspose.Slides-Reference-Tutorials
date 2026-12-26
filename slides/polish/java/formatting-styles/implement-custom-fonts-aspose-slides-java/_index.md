@@ -143,16 +143,20 @@ kolejnych krokach rozważ eksperymentowanie z różnymi kombinacjami czcionek, a
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides Java?**
-   - Potrzebny jest JDK16 lub nowszy i zgodne środowisko IDE, np. IntelliJ IDEA lub Eclipse.
-2. **Czy mogę używać niestandardowych czcionek, które nie są zainstalowane na moim komputerze?**
-   - Tak, możesz je załadować z pamięci lub wskazać katalogi, jak pokazano w tym przewodniku.
-3. **Co się stanie, jeśli pliki czcionek nie zostaną znalezione podczas ładowania?**
-   - Sprawdź, czy ścieżki do plików są prawidłowe, czy nie ma literówek i uprawnień dostępu.
-4. **Jak używanie niestandardowych czcionek wpływa na wydajność prezentacji?**
-   - Ładowanie czcionek z pamięci jest zazwyczaj szybsze, jednak nadmierne korzystanie z tej funkcji może zwiększyć wykorzystanie pamięci.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) oraz na ich forach wsparcia, aby uzyskać dodatkową pomoc.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides Java?**  
+Potrzebny jest JDK16 lub nowszy i zgodne środowisko IDE, np. IntelliJ IDEA lub Eclipse.
+
+**Czy mogę używać niestandardowych czcionek, które nie są zainstalowane na moim komputerze?**  
+Tak, możesz je załadować z pamięci lub wskazać katalogi, jak pokazano w tym przewodniku.
+
+**Co się stanie, jeśli pliki czcionek nie zostaną znalezione podczas ładowania?**  
+Sprawdź, czy ścieżki do plików są prawidłowe, czy nie ma literówek i uprawnień dostępu.
+
+**Jak używanie niestandardowych czcionek wpływa na wydajność prezentacji?**  
+Ładowanie czcionek z pamięci jest zazwyczaj szybsze, jednak nadmierne korzystanie z tej funkcji może zwiększyć wykorzystanie pamięci.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) oraz na ich forach wsparcia, aby uzyskać dodatkową pomoc.
 
 ## Zasoby
 - Dokumentacja: [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/java/)

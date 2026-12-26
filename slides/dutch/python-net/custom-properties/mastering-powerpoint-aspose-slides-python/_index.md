@@ -100,16 +100,22 @@ In deze tutorial heb je geleerd hoe je aangepaste documenteigenschappen in Power
 - Experimenteer door verschillende typen aangepaste eigenschappen toe te voegen om aan de behoeften van uw project te voldoen.
 We raden u aan deze oplossingen in uw volgende project te implementeren. Raadpleeg voor verdere vragen de [FAQ-sectie](#faq-section).
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om de bibliotheek eenvoudig in te stellen.
-2. **Kunnen aangepaste eigenschappen van elk gegevenstype zijn?**
-   - Ja, PowerPoint ondersteunt een reeks typen, waaronder tekenreeksen, gehele getallen en datums.
-3. **Wat gebeurt er als ik een niet-bestaande eigenschap probeer te verwijderen?**
-   - De methode genereert een foutmelding. Zorg ervoor dat de eigenschap bestaat voordat u deze probeert te verwijderen.
-4. **Zit er een limiet aan het aantal aangepaste eigenschappen dat kan worden toegevoegd?**
-   - Hoewel Aspose.Slides geen strikte limieten kent, kunnen er praktische beperkingen ontstaan, afhankelijk van het geheugen van uw systeem.
-5. **Hoe werk ik mijn bestaande bibliotheek bij naar een nieuwere versie?**
-   - Gebruik `pip install --upgrade aspose.slides` om te updaten naar de nieuwste versie.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om de bibliotheek eenvoudig in te stellen.
+
+**Kunnen aangepaste eigenschappen van elk gegevenstype zijn?**  
+Ja, PowerPoint ondersteunt een reeks typen, waaronder tekenreeksen, gehele getallen en datums.
+
+**Wat gebeurt er als ik een niet-bestaande eigenschap probeer te verwijderen?**  
+De methode genereert een foutmelding. Zorg ervoor dat de eigenschap bestaat voordat u deze probeert te verwijderen.
+
+**Zit er een limiet aan het aantal aangepaste eigenschappen dat kan worden toegevoegd?**  
+Hoewel Aspose.Slides geen strikte limieten kent, kunnen er praktische beperkingen ontstaan, afhankelijk van het geheugen van uw systeem.
+
+**Hoe werk ik mijn bestaande bibliotheek bij naar een nieuwere versie?**  
+Gebruik `pip install --upgrade aspose.slides` om te updaten naar de nieuwste versie.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides voor Python](https://releases.aspose.com/slides/python-net/)

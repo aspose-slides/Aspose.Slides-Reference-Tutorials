@@ -123,16 +123,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan generálhatsz miniatűröket diaala
 Fedezze fel az Aspose.Slides további funkcióit, és fontolja meg integrálását nagyobb projektekbe, amelyek átfogó PowerPoint-kezelési megoldásokat igényelnek.
 
 ## GYIK szekció
-1. **Mi a fő felhasználási esete a miniatűrök létrehozásának a prezentációkban?**
-   - A miniatűrök segítségével gyorsan megtekinthető a tartalom, ami javítja a webes alkalmazásokban vagy dokumentumkezelő rendszerekben való használhatóságot.
-2. **Létrehozhatok bélyegképeket egy dián lévő összes alakzathoz?**
-   - Igen, ismételje meg `slide.Shapes` hogy az egyes alakzatokról képeket készítsen.
-3. **Van bármilyen licencelési követelmény az Aspose.Slides használatához?**
-   - A teljes funkcionalitáshoz licenc szükséges. Érdemes lehet ingyenes próbaverziót vagy ideiglenes licencet vásárolni.
-4. **Milyen fájlformátumok menthetők el bélyegképként?**
-   - gyakori formátumok közé tartozik a PNG, JPEG és BMP. Lásd a `Save` További részletekért lásd a metódus dokumentációját.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja a memóriahasználatot a képek és alakzatok feldolgozás utáni azonnali eltávolításával.
+
+**Mi a fő felhasználási esete a miniatűrök létrehozásának a prezentációkban?**  
+A miniatűrök segítségével gyorsan megtekinthető a tartalom, ami javítja a webes alkalmazásokban vagy dokumentumkezelő rendszerekben való használhatóságot.
+
+**Létrehozhatok bélyegképeket egy dián lévő összes alakzathoz?**  
+Igen, ismételje meg `slide.Shapes` hogy az egyes alakzatokról képeket készítsen.
+
+**Van bármilyen licencelési követelmény az Aspose.Slides használatához?**  
+A teljes funkcionalitáshoz licenc szükséges. Érdemes lehet ingyenes próbaverziót vagy ideiglenes licencet vásárolni.
+
+**Milyen fájlformátumok menthetők el bélyegképként?**  
+gyakori formátumok közé tartozik a PNG, JPEG és BMP. Lásd a `Save` További részletekért lásd a metódus dokumentációját.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a memóriahasználatot a képek és alakzatok feldolgozás utáni azonnali eltávolításával.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

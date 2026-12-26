@@ -129,20 +129,20 @@ Next steps include exploring more features of Aspose.Slides and integrating it i
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A library for managing PowerPoint presentations programmatically using .NET.
+**What is Aspose.Slides?**  
+A library for managing PowerPoint presentations programmatically using .NET.
 
-2. **How do I install Aspose.Slides?**
-   - Use the provided installation commands in your development environment’s package manager.
+**How do I install Aspose.Slides?**  
+Use the provided installation commands in your development environment’s package manager.
 
-3. **Can I use Aspose.Slides for free?**
-   - Yes, a trial version is available to test core functionalities.
+**Can I use Aspose.Slides for free?**  
+Yes, a trial version is available to test core functionalities.
 
-4. **Does this method affect other presentation features?**
-   - No, it only impacts thumbnail generation during saves.
+**Does this method affect other presentation features?**  
+No, it only impacts thumbnail generation during saves.
 
-5. **What if my presentations have custom thumbnails?**
-   - This setting preserves existing thumbnails by not overwriting them.
+**What if my presentations have custom thumbnails?**  
+This setting preserves existing thumbnails by not overwriting them.
 
 ## Resources
 

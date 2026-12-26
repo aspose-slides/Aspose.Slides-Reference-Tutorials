@@ -128,16 +128,20 @@ Em seguida, explore outros recursos do Aspose.Slides para aprimorar ainda mais s
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma regra de fallback de fonte?**
-   - Ele garante que fontes alternativas sejam usadas caso caracteres específicos não estejam disponíveis na fonte primária.
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides`.
-3. **Posso usar várias fontes em uma única regra de fallback?**
-   - Sim, você pode especificar várias fontes separadas por vírgulas.
-4. **E se minha apresentação não for renderizada corretamente depois de aplicar essas regras?**
-   - Verifique novamente os intervalos Unicode e certifique-se de que as fontes especificadas estejam instaladas no sistema.
-5. **Como gerenciar o desempenho com apresentações grandes?**
-   - Otimize o uso de fontes e gerencie com eficiência os recursos de memória.
+**O que é uma regra de fallback de fonte?**  
+Ele garante que fontes alternativas sejam usadas caso caracteres específicos não estejam disponíveis na fonte primária.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides`.
+
+**Posso usar várias fontes em uma única regra de fallback?**  
+Sim, você pode especificar várias fontes separadas por vírgulas.
+
+**E se minha apresentação não for renderizada corretamente depois de aplicar essas regras?**  
+Verifique novamente os intervalos Unicode e certifique-se de que as fontes especificadas estejam instaladas no sistema.
+
+**Como gerenciar o desempenho com apresentações grandes?**  
+Otimize o uso de fontes e gerencie com eficiência os recursos de memória.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

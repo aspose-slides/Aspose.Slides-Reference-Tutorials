@@ -155,20 +155,20 @@ Essayez d'appliquer ces techniques de gestion des en-têtes et pieds de page à 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante qui permet la manipulation de fichiers PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante qui permet la manipulation de fichiers PowerPoint par programmation.
 
-2. **Puis-je gérer facilement les en-têtes et les pieds de page sur plusieurs diapositives ?**
-   - Oui, en utilisant les paramètres des diapositives de notes principales, vous pouvez appliquer des modifications à toutes les diapositives simultanément.
+**Puis-je gérer facilement les en-têtes et les pieds de page sur plusieurs diapositives ?**  
+Oui, en utilisant les paramètres des diapositives de notes principales, vous pouvez appliquer des modifications à toutes les diapositives simultanément.
 
-3. **Est-il possible de définir un texte personnalisé pour des diapositives individuelles ?**
-   - Absolument, le gestionnaire d'en-tête/pied de page de chaque diapositive permet une personnalisation unique.
+**Est-il possible de définir un texte personnalisé pour des diapositives individuelles ?**  
+Absolument, le gestionnaire d'en-tête/pied de page de chaque diapositive permet une personnalisation unique.
 
-4. **Comment installer Aspose.Slides pour Python ?**
-   - Utilisez la commande pip : `pip install aspose.slides`.
+**Comment installer Aspose.Slides pour Python ?**  
+Utilisez la commande pip : `pip install aspose.slides`.
 
-5. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Vous pouvez commencer avec un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, il est recommandé d'obtenir une licence.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Vous pouvez commencer avec un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, il est recommandé d'obtenir une licence.
 
 ## Ressources
 

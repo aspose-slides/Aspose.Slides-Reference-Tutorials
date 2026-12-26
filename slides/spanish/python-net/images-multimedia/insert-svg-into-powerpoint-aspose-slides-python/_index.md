@@ -142,16 +142,20 @@ Considere experimentar con diferentes diseños de diapositivas y funciones adici
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo SVG?**
-   Un archivo SVG (gráficos vectoriales escalables) contiene imágenes vectoriales que se pueden escalar sin pérdida de calidad, ideal para gráficos detallados en presentaciones.
-2. **¿Puedo insertar varios archivos SVG en una sola presentación?**
-   Sí, puedes recorrer múltiples rutas SVG y agregar cada una de ellas a diferentes diapositivas utilizando el método descrito.
-3. **¿Cómo manejo archivos SVG grandes?**
-   Optimice sus SVG simplificando su complejidad o comprimiéndolos antes de insertarlos.
-4. **¿Cuáles son los errores comunes al trabajar con Aspose.Slides para Python?**
-   Los problemas comunes incluyen rutas de archivos incorrectas, dependencias faltantes y desajustes de versiones de las bibliotecas.
-5. **¿Hay soporte disponible si tengo problemas?**
-   Sí, disponemos de documentación detallada y un foro comunitario de apoyo para ayudarle.
+**¿Qué es un archivo SVG?**  
+Un archivo SVG (gráficos vectoriales escalables) contiene imágenes vectoriales que se pueden escalar sin pérdida de calidad, ideal para gráficos detallados en presentaciones.
+
+**¿Puedo insertar varios archivos SVG en una sola presentación?**  
+Sí, puedes recorrer múltiples rutas SVG y agregar cada una de ellas a diferentes diapositivas utilizando el método descrito.
+
+**¿Cómo manejo archivos SVG grandes?**  
+Optimice sus SVG simplificando su complejidad o comprimiéndolos antes de insertarlos.
+
+**¿Cuáles son los errores comunes al trabajar con Aspose.Slides para Python?**  
+Los problemas comunes incluyen rutas de archivos incorrectas, dependencias faltantes y desajustes de versiones de las bibliotecas.
+
+**¿Hay soporte disponible si tengo problemas?**  
+Sí, disponemos de documentación detallada y un foro comunitario de apoyo para ayudarle.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

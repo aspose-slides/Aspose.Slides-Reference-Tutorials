@@ -142,20 +142,20 @@ Mengapa tidak mencoba menerapkan solusi ini hari ini dan lihat bagaimana solusi 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi berkas presentasi secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi berkas presentasi secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan pengelola paket seperti NuGet atau .NET CLI seperti yang ditunjukkan di atas.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan pengelola paket seperti NuGet atau .NET CLI seperti yang ditunjukkan di atas.
 
-3. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan manajemen memori dan optimalisasi kinerja yang tepat, ia dapat menangani file besar secara efektif.
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan manajemen memori dan optimalisasi kinerja yang tepat, ia dapat menangani file besar secara efektif.
 
-4. **Jenis bentuk apa yang dapat saya identifikasi menggunakan metode ini?**
-   - Kode mengidentifikasi `AutoShape` objek; Anda dapat memperluasnya ke tipe bentuk lain sesuai kebutuhan.
+**Jenis bentuk apa yang dapat saya identifikasi menggunakan metode ini?**  
+Kode mengidentifikasi `AutoShape` objek; Anda dapat memperluasnya ke tipe bentuk lain sesuai kebutuhan.
 
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dan dukungan masyarakat.
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dan dukungan masyarakat.
 
 ## Sumber daya
 

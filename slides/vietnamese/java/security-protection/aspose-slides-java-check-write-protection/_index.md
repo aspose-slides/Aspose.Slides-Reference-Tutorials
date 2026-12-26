@@ -160,9 +160,12 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những mẹo về hiệu 
 Bây giờ bạn đã biết cách kiểm tra bảo vệ ghi trình bày bằng Aspose.Slides cho Java. Bằng cách tận dụng `IPresentationInfo` Và `IProtectionManager` giao diện, bạn có thể bảo vệ bài thuyết trình PowerPoint của mình một cách hiệu quả. Để nâng cao hơn nữa kỹ năng của mình, hãy khám phá các tính năng bổ sung của Aspose.Slides hoặc thử nghiệm các cấu hình khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**  
-   Aspose.Slides for Java là một thư viện cung cấp chức năng mở rộng để thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để thiết lập Aspose.Slides trong dự án của tôi?**  
-   Bạn có thể thêm nó dưới dạng phụ thuộc Maven hoặc Gradle hoặc tải xuống tệp JAR trực tiếp từ trang phát hành của chúng.
-3. **Tôi có thể kiểm tra mật khẩu bảo vệ khi thực hiện các thao tác mở và lưu riêng biệt không?**  
-   Có, sử dụng `IPresentationInfo` để mở mật khẩu và `IProtectionManager` để quản lý bảo vệ ghi liên quan đến việc lưu.
+
+**Aspose.Slides là gì?**  
+Aspose.Slides for Java là một thư viện cung cấp chức năng mở rộng để thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để thiết lập Aspose.Slides trong dự án của tôi?**  
+Bạn có thể thêm nó dưới dạng phụ thuộc Maven hoặc Gradle hoặc tải xuống tệp JAR trực tiếp từ trang phát hành của chúng.
+
+**Tôi có thể kiểm tra mật khẩu bảo vệ khi thực hiện các thao tác mở và lưu riêng biệt không?**  
+Có, sử dụng `IPresentationInfo` để mở mật khẩu và `IProtectionManager` để quản lý bảo vệ ghi liên quan đến việc lưu.

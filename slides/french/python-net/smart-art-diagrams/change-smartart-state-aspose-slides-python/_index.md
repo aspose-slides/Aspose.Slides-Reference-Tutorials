@@ -144,20 +144,20 @@ Prêt à tester ces compétences ? Commencez dès aujourd'hui à mettre en œuv
 
 ## Section FAQ
 
-1. **Comment ajouter différents types de mises en page SmartArt ?**
-   - Utiliser divers `layout_type` des valeurs comme `ORG_CHART`, `PROCESS`, etc., dans le `add_smart_art` méthode.
+**Comment ajouter différents types de mises en page SmartArt ?**  
+Utiliser divers `layout_type` des valeurs comme `ORG_CHART`, `PROCESS`, etc., dans le `add_smart_art` méthode.
 
-2. **Puis-je inverser plusieurs SmartArts à la fois ?**
-   - Oui, parcourez toutes les formes SmartArt sur une diapositive et appliquez `is_reversed`.
+**Puis-je inverser plusieurs SmartArts à la fois ?**  
+Oui, parcourez toutes les formes SmartArt sur une diapositive et appliquez `is_reversed`.
 
-3. **Que faire si ma présentation ne parvient pas à être enregistrée ?**
-   - Vérifiez les autorisations du répertoire ou assurez-vous que vous disposez de suffisamment d’espace disque.
+**Que faire si ma présentation ne parvient pas à être enregistrée ?**  
+Vérifiez les autorisations du répertoire ou assurez-vous que vous disposez de suffisamment d’espace disque.
 
-4. **Comment installer Aspose.Slides sans pip ?**
-   - Téléchargez le package depuis [Page des sorties d'Aspose](https://releases.aspose.com/slides/python-net/) et suivez les instructions d'installation manuelle.
+**Comment installer Aspose.Slides sans pip ?**  
+Téléchargez le package depuis [Page des sorties d'Aspose](https://releases.aspose.com/slides/python-net/) et suivez les instructions d'installation manuelle.
 
-5. **Existe-t-il des alternatives à Aspose.Slides pour Python ?**
-   - Les bibliothèques aiment `python-pptx` offrent des fonctionnalités similaires mais peuvent manquer de certaines fonctionnalités avancées d'Aspose.Slides.
+**Existe-t-il des alternatives à Aspose.Slides pour Python ?**  
+Les bibliothèques aiment `python-pptx` offrent des fonctionnalités similaires mais peuvent manquer de certaines fonctionnalités avancées d'Aspose.Slides.
 
 ## Ressources
 

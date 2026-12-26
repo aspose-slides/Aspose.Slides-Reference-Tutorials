@@ -136,16 +136,20 @@ Neste tutorial, você aprendeu a adicionar uma imagem grande em formato de blob 
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma imagem blob?**
-   - Um "blob" refere-se a um objeto binário grande, geralmente usado para armazenar arquivos grandes, como imagens.
-2. **Posso adicionar várias imagens de uma vez?**
-   - Sim, itere em vários caminhos de arquivo e repita o processo de adição para cada imagem.
-3. **Como lidar com exceções ao adicionar imagens?**
-   - Use blocos try-catch para gerenciar exceções durante operações de arquivo.
-4. **Existe uma maneira de otimizar ainda mais o uso da memória?**
-   - Além de usar `KeepLocked`, considere compactar as imagens antes de incorporá-las.
-5. **O que devo fazer se a imagem não aparecer corretamente na apresentação?**
-   - Verifique o caminho e certifique-se de que a imagem esteja acessível; verifique se há erros durante a leitura do arquivo.
+**O que é uma imagem blob?**  
+Um "blob" refere-se a um objeto binário grande, geralmente usado para armazenar arquivos grandes, como imagens.
+
+**Posso adicionar várias imagens de uma vez?**  
+Sim, itere em vários caminhos de arquivo e repita o processo de adição para cada imagem.
+
+**Como lidar com exceções ao adicionar imagens?**  
+Use blocos try-catch para gerenciar exceções durante operações de arquivo.
+
+**Existe uma maneira de otimizar ainda mais o uso da memória?**  
+Além de usar `KeepLocked`, considere compactar as imagens antes de incorporá-las.
+
+**O que devo fazer se a imagem não aparecer corretamente na apresentação?**  
+Verifique o caminho e certifique-se de que a imagem esteja acessível; verifique se há erros durante a leitura do arquivo.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

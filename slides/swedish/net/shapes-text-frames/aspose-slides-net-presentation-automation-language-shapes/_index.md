@@ -161,17 +161,20 @@ Försök att implementera dessa lösningar i ditt nästa projekt och upplev kraf
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag textspråket för en befintlig bild?**
-   - Använda `PortionFormat.LanguageId` för att ändra textspråk i former.
-   
-2. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, med korrekt resurshantering och optimeringstekniker.
-3. **Vilka filformat stöds av Aspose.Slides för .NET?**
-   - Den stöder ett brett utbud av format, inklusive PPTX, PDF och SVG.
-4. **Hur felsöker jag problem med att text inte visas korrekt?**
-   - Se till att formen `TextFrame` är korrekt konfigurerad och teckensnitten är tillgängliga.
-5. **Är det möjligt att integrera Aspose.Slides med andra system?**
-   - Ja, via API:er och bibliotek som är kompatibla med .NET-ekosystem.
+**Hur ändrar jag textspråket för en befintlig bild?**  
+Använda `PortionFormat.LanguageId` för att ändra textspråk i former.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, med korrekt resurshantering och optimeringstekniker.
+
+**Vilka filformat stöds av Aspose.Slides för .NET?**  
+Den stöder ett brett utbud av format, inklusive PPTX, PDF och SVG.
+
+**Hur felsöker jag problem med att text inte visas korrekt?**  
+Se till att formen `TextFrame` är korrekt konfigurerad och teckensnitten är tillgängliga.
+
+**Är det möjligt att integrera Aspose.Slides med andra system?**  
+Ja, via API:er och bibliotek som är kompatibla med .NET-ekosystem.
 
 ## Resurser
 

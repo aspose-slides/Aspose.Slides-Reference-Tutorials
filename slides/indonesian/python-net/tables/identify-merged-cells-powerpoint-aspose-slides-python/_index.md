@@ -117,20 +117,20 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan solusinya di salah sat
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
 
-2. **Apa itu sel gabungan?**
-   - Sel gabungan menggabungkan beberapa sel menjadi satu sel yang lebih besar dalam suatu tabel.
+**Apa itu sel gabungan?**  
+Sel gabungan menggabungkan beberapa sel menjadi satu sel yang lebih besar dalam suatu tabel.
 
-3. **Bisakah saya menggunakan fitur ini dengan bahasa pemrograman lain?**
-   - Aspose.Slides juga mendukung .NET, Java, dan banyak lagi; periksa dokumentasi untuk spesifikasinya.
+**Bisakah saya menggunakan fitur ini dengan bahasa pemrograman lain?**  
+Aspose.Slides juga mendukung .NET, Java, dan banyak lagi; periksa dokumentasi untuk spesifikasinya.
 
-4. **Bagaimana cara memecahkan masalah instalasi?**
-   - Pastikan Python terinstal dengan benar dan Anda memiliki koneksi internet aktif selama instalasi pip.
+**Bagaimana cara memecahkan masalah instalasi?**  
+Pastikan Python terinstal dengan benar dan Anda memiliki koneksi internet aktif selama instalasi pip.
 
-5. **Di mana saya dapat menemukan bantuan lebih lanjut jika diperlukan?**
-   - Mengunjungi [Forum Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan masyarakat dan resmi.
+**Di mana saya dapat menemukan bantuan lebih lanjut jika diperlukan?**  
+Mengunjungi [Forum Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan masyarakat dan resmi.
 
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/slides/python-net/

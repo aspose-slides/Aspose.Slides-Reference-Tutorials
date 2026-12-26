@@ -139,16 +139,21 @@ dest_pres.save("YOUR_OUTPUT_DIRECTORY/crud_clone_with_master_out.pptx")
 下一步包括探索 Aspose.Slides 的其他功能，例如幻灯片切换或动画。立即尝试在您的项目中实施该解决方案！
 
 ## 常见问题解答部分
-1. **我可以一次克隆多张幻灯片吗？**
-   - 是的，遍历幻灯片集合以批量操作克隆它们。
-2. **我如何处理不同的主布局？**
-   - 确保为要复制的每种布局类型选择正确的源主幻灯片。
-3. **如果我在克隆过程中遇到错误怎么办？**
-   - 检查您的文件路径并确保演示对象内的所有索引都是有效的。
-4. **可克隆的幻灯片数量有限制吗？**
-   - 虽然 Aspose.Slides 没有施加严格的限制，但演示文稿过大可能会导致性能下降。
-5. **如何管理 Aspose.Slides 的许可证？**
-   - 使用 `set_license` 方法并参考 [Aspose 的许可文档](https://purchase.aspose.com/temporary-license/) 以获得详细指导。
+
+**我可以一次克隆多张幻灯片吗？**  
+是的，遍历幻灯片集合以批量操作克隆它们。
+
+**我如何处理不同的主布局？**  
+确保为要复制的每种布局类型选择正确的源主幻灯片。
+
+**如果我在克隆过程中遇到错误怎么办？**  
+检查您的文件路径并确保演示对象内的所有索引都是有效的。
+
+**可克隆的幻灯片数量有限制吗？**  
+虽然 Aspose.Slides 没有施加严格的限制，但演示文稿过大可能会导致性能下降。
+
+**如何管理 Aspose.Slides 的许可证？**  
+使用 `set_license` 方法并参考 [Aspose 的许可文档](https://purchase.aspose.com/temporary-license/) 以获得详细指导。
 
 ## 资源
 - **文档**：探索综合指南 [Aspose 文档](https://reference。aspose.com/slides/python-net/).

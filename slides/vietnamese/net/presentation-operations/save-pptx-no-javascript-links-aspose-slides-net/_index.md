@@ -117,20 +117,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu đường dẫn được chỉ định không tồn tại thì sao?**
-   - Đảm bảo rằng cả thư mục nguồn và thư mục đầu ra đều được thiết lập chính xác trước khi chạy mã.
+**Nếu đường dẫn được chỉ định không tồn tại thì sao?**  
+Đảm bảo rằng cả thư mục nguồn và thư mục đầu ra đều được thiết lập chính xác trước khi chạy mã.
 
-2. **Tôi có thể sử dụng tính năng này với các tệp PowerPoint lớn không?**
-   - Có, nhưng hãy cân nhắc chỉ tải những slide cần thiết để tối ưu hóa hiệu suất.
+**Tôi có thể sử dụng tính năng này với các tệp PowerPoint lớn không?**  
+Có, nhưng hãy cân nhắc chỉ tải những slide cần thiết để tối ưu hóa hiệu suất.
 
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình lưu như thế nào?**
-   - Triển khai các khối try-catch xung quanh thao tác lưu để quản lý các lỗi tiềm ẩn một cách hiệu quả.
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình lưu như thế nào?**  
+Triển khai các khối try-catch xung quanh thao tác lưu để quản lý các lỗi tiềm ẩn một cách hiệu quả.
 
-4. **Có cách nào để ghi lại các liên kết bị bỏ qua không?**
-   - Hiện tại, Aspose.Slides không cung cấp tính năng ghi nhật ký cho các liên kết bị bỏ qua, nhưng bạn có thể triển khai tính năng ghi nhật ký tùy chỉnh trước khi xử lý từng liên kết.
+**Có cách nào để ghi lại các liên kết bị bỏ qua không?**  
+Hiện tại, Aspose.Slides không cung cấp tính năng ghi nhật ký cho các liên kết bị bỏ qua, nhưng bạn có thể triển khai tính năng ghi nhật ký tùy chỉnh trước khi xử lý từng liên kết.
 
-5. **Tính năng này có thể tích hợp với các hệ thống khác không?**
-   - Chắc chắn rồi! Hãy cân nhắc tích hợp với các hệ thống quản lý tài liệu hoặc tự động hóa quy trình trong các ứng dụng lớn hơn.
+**Tính năng này có thể tích hợp với các hệ thống khác không?**  
+Chắc chắn rồi! Hãy cân nhắc tích hợp với các hệ thống quản lý tài liệu hoặc tự động hóa quy trình trong các ứng dụng lớn hơn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

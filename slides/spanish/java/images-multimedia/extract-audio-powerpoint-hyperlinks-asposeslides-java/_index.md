@@ -139,16 +139,20 @@ En este tutorial, aprendiste a extraer audio de hipervínculos en presentaciones
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides Java?**
-   - Una biblioteca para administrar presentaciones de PowerPoint en aplicaciones Java.
-2. **¿Puedo extraer audio de cualquier hipervínculo en una diapositiva?**
-   - Sólo se pueden procesar hipervínculos que contengan sonido incrustado.
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Utilice transmisiones con buffer y garantice una gestión adecuada de los recursos.
-4. **¿Qué debo hacer si el archivo extraído está dañado?**
-   - Verifique la integridad de la presentación de entrada y asegúrese de que todos los recursos se administren correctamente durante la extracción.
-5. **¿Se puede utilizar este método también para archivos de vídeo?**
-   - Aspose.Slides admite varios elementos multimedia, pero se necesitan métodos específicos para diferentes tipos, como los videos.
+**¿Qué es Aspose.Slides Java?**  
+Una biblioteca para administrar presentaciones de PowerPoint en aplicaciones Java.
+
+**¿Puedo extraer audio de cualquier hipervínculo en una diapositiva?**  
+Sólo se pueden procesar hipervínculos que contengan sonido incrustado.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Utilice transmisiones con buffer y garantice una gestión adecuada de los recursos.
+
+**¿Qué debo hacer si el archivo extraído está dañado?**  
+Verifique la integridad de la presentación de entrada y asegúrese de que todos los recursos se administren correctamente durante la extracción.
+
+**¿Se puede utilizar este método también para archivos de vídeo?**  
+Aspose.Slides admite varios elementos multimedia, pero se necesitan métodos específicos para diferentes tipos, como los videos.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

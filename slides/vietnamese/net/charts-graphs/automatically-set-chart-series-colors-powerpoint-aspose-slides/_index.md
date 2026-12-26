@@ -162,20 +162,21 @@ Trong hướng dẫn này, bạn đã học cách tự động tô màu cho chu�
 Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp nó với các công cụ trực quan hóa dữ liệu khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi loại biểu đồ trong Aspose.Slides?**
-   - Sử dụng các giá trị khác nhau từ `ChartType` để tạo nhiều loại biểu đồ khác nhau như biểu đồ tròn, biểu đồ đường, v.v.
 
-2. **Tôi có thể áp dụng phương pháp này cho các bài thuyết trình hiện có không?**
-   - Có, chỉ cần tải bản trình bày hiện có và làm theo các bước tương tự để sửa đổi biểu đồ.
+**Làm thế nào để thay đổi loại biểu đồ trong Aspose.Slides?**  
+Sử dụng các giá trị khác nhau từ `ChartType` để tạo nhiều loại biểu đồ khác nhau như biểu đồ tròn, biểu đồ đường, v.v.
 
-3. **Nếu nguồn dữ liệu của tôi là dữ liệu động thì sao?**
-   - Điều chỉnh mã để lấy dữ liệu từ cơ sở dữ liệu hoặc các nguồn khác trước khi điền vào chuỗi biểu đồ.
+**Tôi có thể áp dụng phương pháp này cho các bài thuyết trình hiện có không?**  
+Có, chỉ cần tải bản trình bày hiện có và làm theo các bước tương tự để sửa đổi biểu đồ.
 
-4. **Làm thế nào tôi có thể xử lý các tập dữ liệu lớn trong Aspose.Slides?**
-   - Tối ưu hóa việc xử lý tập dữ liệu của bạn bằng các vòng lặp hiệu quả và cân nhắc việc chia nhỏ các bài thuyết trình lớn thành các bài thuyết trình nhỏ hơn.
+**Nếu nguồn dữ liệu của tôi là dữ liệu động thì sao?**  
+Điều chỉnh mã để lấy dữ liệu từ cơ sở dữ liệu hoặc các nguồn khác trước khi điền vào chuỗi biểu đồ.
 
-5. **Một số vấn đề thường gặp khi làm việc với biểu đồ trong Aspose.Slides là gì?**
-   - Đảm bảo kiểu dữ liệu chính xác cho các giá trị biểu đồ và xác minh rằng chỉ số chuỗi và danh mục khớp với phạm vi mong đợi.
+**Làm thế nào tôi có thể xử lý các tập dữ liệu lớn trong Aspose.Slides?**  
+Tối ưu hóa việc xử lý tập dữ liệu của bạn bằng các vòng lặp hiệu quả và cân nhắc việc chia nhỏ các bài thuyết trình lớn thành các bài thuyết trình nhỏ hơn.
+
+**Một số vấn đề thường gặp khi làm việc với biểu đồ trong Aspose.Slides là gì?**  
+Đảm bảo kiểu dữ liệu chính xác cho các giá trị biểu đồ và xác minh rằng chỉ số chuỗi và danh mục khớp với phạm vi mong đợi.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

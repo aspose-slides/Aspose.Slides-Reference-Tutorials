@@ -158,16 +158,21 @@ Agora você domina os conceitos básicos do Aspose.Slides para Java para criar, 
 Pronto para levar o gerenciamento de suas apresentações para o próximo nível? Experimente mais recursos ou integre o Aspose.Slides aos seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com imagens grandes de forma eficiente no Aspose.Slides?**
-   - Considere redimensionar as imagens antes de adicioná-las aos slides para melhorar o desempenho e reduzir o uso de memória.
-2. **Aspose.Slides pode ser usado para processamento em lote de apresentações?**
-   - Sim, você pode automatizar a criação ou modificação de múltiplas apresentações usando loops e operações de E/S de arquivo em Java.
-3. **se minha apresentação travar ao carregar um grande número de slides?**
-   - Certifique-se de que seu sistema tenha memória suficiente alocada para lidar com arquivos grandes e otimize o conteúdo dos slides conforme necessário.
-4. **É possível integrar o Aspose.Slides com outras bibliotecas ou APIs?**
-   - Sim, você pode usar o Aspose.Slides junto com outras bibliotecas Java para melhorar a funcionalidade.
-5. **Como soluciono erros ao salvar uma apresentação?**
-   - Verifique as permissões do arquivo e certifique-se de que o diretório de saída esteja especificado corretamente no seu código.
+
+**Como lidar com imagens grandes de forma eficiente no Aspose.Slides?**  
+Considere redimensionar as imagens antes de adicioná-las aos slides para melhorar o desempenho e reduzir o uso de memória.
+
+**Aspose.Slides pode ser usado para processamento em lote de apresentações?**  
+Sim, você pode automatizar a criação ou modificação de múltiplas apresentações usando loops e operações de E/S de arquivo em Java.
+
+**se minha apresentação travar ao carregar um grande número de slides?**  
+Certifique-se de que seu sistema tenha memória suficiente alocada para lidar com arquivos grandes e otimize o conteúdo dos slides conforme necessário.
+
+**É possível integrar o Aspose.Slides com outras bibliotecas ou APIs?**  
+Sim, você pode usar o Aspose.Slides junto com outras bibliotecas Java para melhorar a funcionalidade.
+
+**Como soluciono erros ao salvar uma apresentação?**  
+Verifique as permissões do arquivo e certifique-se de que o diretório de saída esteja especificado corretamente no seu código.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

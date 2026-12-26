@@ -157,16 +157,21 @@ Félicitations pour avoir créé un graphique en entonnoir avec Aspose.Slides po
 **Appel à l'action**:Essayez d’implémenter cette solution dans votre prochain projet de présentation !
 
 ## Section FAQ
-1. **Puis-je créer des graphiques en entonnoir pour plusieurs diapositives ?**
-   - Oui, répétez le processus de création de graphique sur différentes diapositives si nécessaire.
-2. **Comment mettre à jour les données de manière dynamique ?**
-   - Accédez aux cellules du classeur et modifiez-les avant de les ajouter à la série.
-3. **Y a-t-il une limite au nombre de catégories ?**
-   - Bien que les limites pratiques dépendent de la lisibilité de la présentation, Aspose.Slides prend en charge de vastes listes de catégories.
-4. **Quels types de graphiques sont disponibles dans Aspose.Slides ?**
-   - Aspose.Slides propose divers graphiques, comme des barres, des courbes, des secteurs, etc. [Types de graphiques d'Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Comment gérer les erreurs lors de la création d'un graphique ?**
-   - Utilisez les blocs try-except pour intercepter et déboguer efficacement les exceptions.
+
+**Puis-je créer des graphiques en entonnoir pour plusieurs diapositives ?**  
+Oui, répétez le processus de création de graphique sur différentes diapositives si nécessaire.
+
+**Comment mettre à jour les données de manière dynamique ?**  
+Accédez aux cellules du classeur et modifiez-les avant de les ajouter à la série.
+
+**Y a-t-il une limite au nombre de catégories ?**  
+Bien que les limites pratiques dépendent de la lisibilité de la présentation, Aspose.Slides prend en charge de vastes listes de catégories.
+
+**Quels types de graphiques sont disponibles dans Aspose.Slides ?**  
+Aspose.Slides propose divers graphiques, comme des barres, des courbes, des secteurs, etc. [Types de graphiques d'Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Comment gérer les erreurs lors de la création d'un graphique ?**  
+Utilisez les blocs try-except pour intercepter et déboguer efficacement les exceptions.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

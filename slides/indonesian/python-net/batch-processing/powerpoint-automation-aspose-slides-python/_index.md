@@ -180,20 +180,21 @@ Optimizing performance when using Aspose.Slides involves:
 By following this guide, you've learned how to manipulate PowerPoint slides effectively with Aspose.Slides for Python. Next steps include exploring more complex features and integrating your scripts into larger automation workflows. Try implementing these solutions in your projects to see the benefits of automated slide management firsthand!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - A library for managing PowerPoint presentations programmatically using Python.
 
-2. **How do I access a specific slide by index?**
-   - Use `presentation.slides[index]` where `index` starts from 0.
+**What is Aspose.Slides for Python?**  
+A library for managing PowerPoint presentations programmatically using Python.
 
-3. **Can I add images to slides as well?**
-   - Yes, use the `add_picture_frame()` method for image insertion.
+**How do I access a specific slide by index?**  
+Use `presentation.slides[index]` where `index` starts from 0.
 
-4. **What are common errors when using Aspose.Slides?**
-   - Common issues include path errors and license validation messages.
+**Can I add images to slides as well?**  
+Yes, use the `add_picture_frame()` method for image insertion.
 
-5. **Is it possible to manipulate existing presentations without altering them?**
-   - Use a copy of your presentation for testing changes before applying them to the original file.
+**What are common errors when using Aspose.Slides?**  
+Common issues include path errors and license validation messages.
+
+**Is it possible to manipulate existing presentations without altering them?**  
+Use a copy of your presentation for testing changes before applying them to the original file.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

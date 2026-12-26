@@ -165,16 +165,20 @@ Como próximos passos, considere explorar outros recursos do Aspose.Slides ou in
 
 ## Seção de perguntas frequentes
 
-1. **Como defino valores de escape corretamente?**
-   - Sobrescrito: Valores positivos (ex.: 30). Subscrito: Valores negativos (ex.: -25).
-2. **Posso adicionar mais de um sobrescrito ou subscrito em um único parágrafo?**
-   - Sim, crie múltiplos `Portion` objetos dentro do mesmo parágrafo.
-3. **Quais são alguns problemas comuns com a integração do Aspose.Slides com Python?**
-   - Certifique-se de que seu ambiente esteja configurado corretamente e que você esteja usando versões de biblioteca compatíveis.
-4. **Como posso licenciar meu uso do Aspose.Slides para Python em um projeto comercial?**
-   - Visite a página de compra para obter uma licença comercial: [Licença de compra](https://purchase.aspose.com/buy).
-5. **E se eu encontrar erros ao salvar apresentações?**
-   - Verifique os caminhos dos arquivos e certifique-se de ter permissões de gravação para o seu diretório de saída.
+**Como defino valores de escape corretamente?**  
+Sobrescrito: Valores positivos (ex.: 30). Subscrito: Valores negativos (ex.: -25).
+
+**Posso adicionar mais de um sobrescrito ou subscrito em um único parágrafo?**  
+Sim, crie múltiplos `Portion` objetos dentro do mesmo parágrafo.
+
+**Quais são alguns problemas comuns com a integração do Aspose.Slides com Python?**  
+Certifique-se de que seu ambiente esteja configurado corretamente e que você esteja usando versões de biblioteca compatíveis.
+
+**Como posso licenciar meu uso do Aspose.Slides para Python em um projeto comercial?**  
+Visite a página de compra para obter uma licença comercial: [Licença de compra](https://purchase.aspose.com/buy).
+
+**E se eu encontrar erros ao salvar apresentações?**  
+Verifique os caminhos dos arquivos e certifique-se de ter permissões de gravação para o seu diretório de saída.
 
 ## Recursos
 

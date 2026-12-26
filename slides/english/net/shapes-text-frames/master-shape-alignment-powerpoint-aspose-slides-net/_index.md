@@ -168,20 +168,21 @@ By mastering shape alignment with Aspose.Slides for .NET, you can significantly 
 Ready to take your presentation skills to the next level? Implement these solutions in your projects today!
 
 ## FAQ Section (H2)
-1. **How do I install Aspose.Slides for .NET?**
-   - Install it via NuGet using `Install-Package Aspose.Slides`.
 
-2. **Can I align shapes within a group shape selectively?**
-   - Yes, use the `AlignShapes` method with specific indexes.
+**How do I install Aspose.Slides for .NET?**  
+Install it via NuGet using `Install-Package Aspose.Slides`.
 
-3. **What are some common issues when using Aspose.Slides?**
-   - Ensure correct version compatibility and manage object disposal to prevent memory leaks.
+**Can I align shapes within a group shape selectively?**  
+Yes, use the `AlignShapes` method with specific indexes.
 
-4. **How do I obtain a temporary license for full feature access?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) on Aspose's website.
+**What are some common issues when using Aspose.Slides?**  
+Ensure correct version compatibility and manage object disposal to prevent memory leaks.
 
-5. **Where can I find more resources or documentation?**
-   - Check out [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/).
+**How do I obtain a temporary license for full feature access?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) on Aspose's website.
+
+**Where can I find more resources or documentation?**  
+Check out [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/).
 
 ## Resources
 - **Documentation**: Explore detailed guides and references at [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net)

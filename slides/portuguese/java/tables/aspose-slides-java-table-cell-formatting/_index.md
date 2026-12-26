@@ -206,5 +206,5 @@ Pronto para colocar essas técnicas em prática? Comece aplicando-as no seu pró
 
 ## Seção de perguntas frequentes
 
-1. **Como altero o tamanho da fonte de todo o texto em uma célula de tabela?**
-   - Usar `PortionFormat.setFontHeight()` para definir a altura de fonte desejada em todas as células.
+**Como altero o tamanho da fonte de todo o texto em uma célula de tabela?**  
+Usar `PortionFormat.setFontHeight()` para definir a altura de fonte desejada em todas as células.

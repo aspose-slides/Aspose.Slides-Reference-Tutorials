@@ -128,20 +128,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie Folien zwischen PowerPoint-Präsen
 Bereit für den nächsten Schritt? Experimentieren Sie mit verschiedenen Konfigurationen oder entdecken Sie zusätzliche Funktionen im [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Folien gleichzeitig klonen?**
-   Ja, Sie können die Folien in einer Schleife durchlaufen und `add_clone()` für jeden.
 
-2. **Was passiert, wenn in der Zielpräsentation bereits eine Folie vorhanden ist?**
-   Sie müssen Duplikate programmgesteuert behandeln oder Ihre Codelogik manuell anpassen.
+**Kann ich mehrere Folien gleichzeitig klonen?**  
+Ja, Sie können die Folien in einer Schleife durchlaufen und `add_clone()` für jeden.
 
-3. **Wie greife ich auf einzelne Elemente einer geklonten Folie zu?**
-   Greifen Sie nach dem Klonen mithilfe der Standard-Python-Indizierung auf Elemente zu.
+**Was passiert, wenn in der Zielpräsentation bereits eine Folie vorhanden ist?**  
+Sie müssen Duplikate programmgesteuert behandeln oder Ihre Codelogik manuell anpassen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die geklont werden können?**
-   Keine bestimmte Begrenzung, aber berücksichtigen Sie die Leistung bei der Verarbeitung großer Präsentationen.
+**Wie greife ich auf einzelne Elemente einer geklonten Folie zu?**  
+Greifen Sie nach dem Klonen mithilfe der Standard-Python-Indizierung auf Elemente zu.
 
-5. **Wo finde ich erweiterte Funktionen?**
-   Entdecken Sie weiter in der [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).
+**Gibt es eine Begrenzung für die Anzahl der Folien, die geklont werden können?**  
+Keine bestimmte Begrenzung, aber berücksichtigen Sie die Leistung bei der Verarbeitung großer Präsentationen.
+
+**Wo finde ich erweiterte Funktionen?**  
+Entdecken Sie weiter in der [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose-Folien für die Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

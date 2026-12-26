@@ -133,20 +133,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong các ứng dụng .NET.
 
-2. **Tôi có thể chuyển đổi các slide không có ghi chú sang PDF bằng Aspose.Slides không?**
-   - Có, bạn có thể lưu bất kỳ chế độ xem slide nào thành PDF bằng các tùy chọn cấu hình tương tự.
+**Tôi có thể chuyển đổi các slide không có ghi chú sang PDF bằng Aspose.Slides không?**  
+Có, bạn có thể lưu bất kỳ chế độ xem slide nào thành PDF bằng các tùy chọn cấu hình tương tự.
 
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các slide theo từng đợt và tối ưu hóa việc sử dụng tài nguyên.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các slide theo từng đợt và tối ưu hóa việc sử dụng tài nguyên.
 
-4. **Có cách nào để định vị ghi chú khác nhau trong đầu ra PDF không?**
-   - Sử dụng `NotesCommentsLayoutingOptions` để tùy chỉnh vị trí ghi chú, chẳng hạn như `Top`, `BottomTrimmed`.
+**Có cách nào để định vị ghi chú khác nhau trong đầu ra PDF không?**  
+Sử dụng `NotesCommentsLayoutingOptions` để tùy chỉnh vị trí ghi chú, chẳng hạn như `Top`, `BottomTrimmed`.
 
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**
-   - Đảm bảo tất cả đường dẫn đều chính xác và giấy phép của bạn được thiết lập đúng cách.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
+Đảm bảo tất cả đường dẫn đều chính xác và giấy phép của bạn được thiết lập đúng cách.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

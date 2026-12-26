@@ -164,20 +164,20 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Slides hoặc t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Sử dụng Maven, Gradle hoặc tải xuống JAR trực tiếp từ [Đặt ra](https://releases.aspose.com/slides/java/).
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Sử dụng Maven, Gradle hoặc tải xuống JAR trực tiếp từ [Đặt ra](https://releases.aspose.com/slides/java/).
 
-2. **Tôi có thể sử dụng thư viện này với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp phiên bản cho .NET, C++ và nhiều ngôn ngữ khác.
+**Tôi có thể sử dụng thư viện này với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp phiên bản cho .NET, C++ và nhiều ngôn ngữ khác.
 
-3. **Nếu văn bản của tôi không chia thành các cột đúng cách thì sao?**
-   - Đảm bảo của bạn `TextFrame` nội dung được định dạng đúng trước khi chia tách.
+**Nếu văn bản của tôi không chia thành các cột đúng cách thì sao?**  
+Đảm bảo của bạn `TextFrame` nội dung được định dạng đúng trước khi chia tách.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để được hướng dẫn.
+**Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để được hướng dẫn.
 
-5. **Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**
-   - Khám phá [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/).
+**Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
+Khám phá [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/).
 
 ## Tài nguyên
 

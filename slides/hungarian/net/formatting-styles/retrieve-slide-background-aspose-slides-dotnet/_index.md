@@ -138,20 +138,20 @@ Most már megtanultad, hogyan kérheted le és manipulálhatod a diák hátteré
 
 ## GYIK szekció
 
-1. **Mi a dia hátterének tulajdonságainak lekérésének elsődleges felhasználási módja?**
-   - Lehetővé teszi a prezentációs stílusok automatizált testreszabását és elemzését.
+**Mi a dia hátterének tulajdonságainak lekérésének elsődleges felhasználási módja?**  
+Lehetővé teszi a prezentációs stílusok automatizált testreszabását és elemzését.
 
-2. **Módosíthatom a diák hátterét programozottan?**
-   - Igen, az Aspose.Slides API-kat biztosít a háttérbeállítások dinamikus módosításához.
+**Módosíthatom a diák hátterét programozottan?**  
+Igen, az Aspose.Slides API-kat biztosít a háttérbeállítások dinamikus módosításához.
 
-3. **Az Aspose.Slides csak .NET alkalmazásokhoz használható?**
-   - Nem, több nyelvet is támogat, beleértve a Java-t, a C++-t és egyebeket.
+**Az Aspose.Slides csak .NET alkalmazásokhoz használható?**  
+Nem, több nyelvet is támogat, beleértve a Java-t, a C++-t és egyebeket.
 
-4. **Hogyan kezelhetem a dia tulajdonságainak elérésekor fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
+**Hogyan kezelhetem a dia tulajdonságainak elérésekor fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
 
-5. **Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc, vagy egy állandó licenc megvásárlása.
+**Milyen licencelési lehetőségek vannak az Aspose.Slides-hoz?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc, vagy egy állandó licenc megvásárlása.
 
 ## Erőforrás
 

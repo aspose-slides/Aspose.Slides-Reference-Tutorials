@@ -147,16 +147,21 @@ Hemos explorado cómo eliminar una diapositiva usando su referencia con Aspose.S
 Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.Slides o integrar esta solución en proyectos más grandes. ¡Intenta implementarla en tus propias aplicaciones y descubre cómo puede mejorar la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una biblioteca completa para gestionar presentaciones mediante programación.
-2. **¿Cómo manejo las excepciones al eliminar diapositivas?**
-   - Utilice bloques try-catch-finally para administrar recursos de manera efectiva.
-3. **¿Puedo eliminar varias diapositivas a la vez?**
-   - Sí, itere a través de la colección de diapositivas y elimine según sea necesario.
-4. **¿Aspose.Slides es de uso gratuito?**
-   - Ofrece una prueba gratuita para fines de evaluación; las licencias están disponibles para su compra.
-5. **¿Qué formatos admite Aspose.Slides?**
-   - Admite PPT, PPTX, PDF y más, lo que lo hace versátil para diversas aplicaciones.
+
+**¿Qué es Aspose.Slides para Java?**  
+Una biblioteca completa para gestionar presentaciones mediante programación.
+
+**¿Cómo manejo las excepciones al eliminar diapositivas?**  
+Utilice bloques try-catch-finally para administrar recursos de manera efectiva.
+
+**¿Puedo eliminar varias diapositivas a la vez?**  
+Sí, itere a través de la colección de diapositivas y elimine según sea necesario.
+
+**¿Aspose.Slides es de uso gratuito?**  
+Ofrece una prueba gratuita para fines de evaluación; las licencias están disponibles para su compra.
+
+**¿Qué formatos admite Aspose.Slides?**  
+Admite PPT, PPTX, PDF y más, lo que lo hace versátil para diversas aplicaciones.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

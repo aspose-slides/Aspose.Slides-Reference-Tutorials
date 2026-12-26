@@ -162,20 +162,20 @@ using (Presentation srcPres = new Presentation(sourcePresentationPath))
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Slides 的临时许可证？**  
-   访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 网站上。
+**如何获得 Aspose.Slides 的临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 网站上。
 
-2. **我可以克隆幻灯片而不复制主幻灯片吗？**  
-   是的，使用 `slds.AddClone(SourceSlide)` 仅克隆幻灯片内容。
+**我可以克隆幻灯片而不复制主幻灯片吗？**  
+是的，使用 `slds.AddClone(SourceSlide)` 仅克隆幻灯片内容。
 
-3. **使用母版克隆幻灯片有哪些限制？**  
-   确保源演示文稿和目标演示文稿都支持自定义布局或独特的主幻灯片元素。
+**使用母版克隆幻灯片有哪些限制？**  
+确保源演示文稿和目标演示文稿都支持自定义布局或独特的主幻灯片元素。
 
-4. **如何处理克隆过程中的错误？**  
-   实现 try-catch 块来管理异常，特别是对于 IO 操作和许可问题。
+**如何处理克隆过程中的错误？**  
+实现 try-catch 块来管理异常，特别是对于 IO 操作和许可问题。
 
-5. **我可以一次克隆多张幻灯片吗？**  
-   使用循环遍历所需的幻灯片并应用 `AddClone()` 在每次迭代中。
+**我可以一次克隆多张幻灯片吗？**  
+使用循环遍历所需的幻灯片并应用 `AddClone()` 在每次迭代中。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

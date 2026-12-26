@@ -142,11 +142,15 @@ In diesem Tutorial haben Sie gelernt, wie Sie Verbindungslinienwinkel mit Aspose
 - Experimentieren Sie mit verschiedenen Präsentationen, um mehr über die Funktionen von Aspose.Slides zu erfahren.
 - Erwägen Sie die Integration dieser Berechnungen in größere Automatisierungs-Workflows oder Anwendungen.
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides für Python ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, einige Funktionen sind jedoch möglicherweise eingeschränkt.
-2. **Was ist, wenn der berechnete Winkel falsch zu sein scheint?**
-   - Überprüfen Sie die Eingabeparameter noch einmal und stellen Sie sicher, dass sie die beabsichtigten Abmessungen und Drehungen widerspiegeln.
-3. **Kann diese Methode nicht rechteckige Formen verarbeiten?**
-   - In diesem Tutorial liegt der Schwerpunkt auf Linien und Verbindungsstücken. Für andere Formen sind möglicherweise andere Ansätze erforderlich.
-4. **Wie integriere ich dies in andere Systeme?**
-   - Verwenden Sie Python-Bibliotheken wie `requests` oder `smtplib` um berechnete Daten mit externen Anwendungen zu teilen.
+
+**Kann ich Aspose.Slides für Python ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, einige Funktionen sind jedoch möglicherweise eingeschränkt.
+
+**Was ist, wenn der berechnete Winkel falsch zu sein scheint?**  
+Überprüfen Sie die Eingabeparameter noch einmal und stellen Sie sicher, dass sie die beabsichtigten Abmessungen und Drehungen widerspiegeln.
+
+**Kann diese Methode nicht rechteckige Formen verarbeiten?**  
+In diesem Tutorial liegt der Schwerpunkt auf Linien und Verbindungsstücken. Für andere Formen sind möglicherweise andere Ansätze erforderlich.
+
+**Wie integriere ich dies in andere Systeme?**  
+Verwenden Sie Python-Bibliotheken wie `requests` oder `smtplib` um berechnete Daten mit externen Anwendungen zu teilen.

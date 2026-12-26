@@ -141,16 +141,21 @@ Abordamos como criar um gráfico SmartArt em uma apresentação usando o Aspose.
 Incentivamos você a experimentar esses recursos e descobrir como eles podem atender melhor às suas necessidades!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Java?**
-   - Você pode instalá-lo via Maven, Gradle ou download direto, conforme mostrado na seção de configuração.
-2. **Posso personalizar o layout das formas SmartArt?**
-   - Sim, o Aspose.Slides suporta vários layouts como o BasicCycle, que você pode explorar mais em sua documentação.
-3. **Quais são alguns problemas comuns ao extrair miniaturas?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou erros de permissão; certifique-se de que seu diretório de saída esteja configurado corretamente.
-4. **É possível usar esse recurso com outros frameworks Java?**
-   - Com certeza! O Aspose.Slides pode ser integrado a qualquer projeto Java, independentemente do framework utilizado.
-5. **Como lidar com apresentações grandes de forma eficiente?**
-   - Considere dividir tarefas e descartar objetos adequadamente após o processamento para gerenciar o uso da memória de forma eficaz.
+
+**Como instalo o Aspose.Slides para Java?**  
+Você pode instalá-lo via Maven, Gradle ou download direto, conforme mostrado na seção de configuração.
+
+**Posso personalizar o layout das formas SmartArt?**  
+Sim, o Aspose.Slides suporta vários layouts como o BasicCycle, que você pode explorar mais em sua documentação.
+
+**Quais são alguns problemas comuns ao extrair miniaturas?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou erros de permissão; certifique-se de que seu diretório de saída esteja configurado corretamente.
+
+**É possível usar esse recurso com outros frameworks Java?**  
+Com certeza! O Aspose.Slides pode ser integrado a qualquer projeto Java, independentemente do framework utilizado.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Considere dividir tarefas e descartar objetos adequadamente após o processamento para gerenciar o uso da memória de forma eficaz.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

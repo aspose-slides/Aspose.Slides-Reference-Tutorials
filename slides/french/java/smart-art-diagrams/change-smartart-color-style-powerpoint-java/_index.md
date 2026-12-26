@@ -137,16 +137,21 @@ Grâce à ce guide, modifier le style de couleur d'une forme SmartArt dans Power
 **Appel à l'action :** Commencez dès aujourd’hui à mettre en œuvre cette solution dans vos projets pour des présentations visuellement époustouflantes !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante qui permet la manipulation de fichiers PowerPoint par programmation, prenant en charge diverses opérations telles que l'édition de contenu, la mise en forme de diapositives, etc.
-2. **Comment modifier le style de couleur de toutes les formes SmartArt dans une présentation ?**
-   - Parcourez chaque diapositive et chaque forme, en appliquant les changements de couleur comme démontré ci-dessus pour les formes individuelles.
-3. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, mais avec certaines limitations. Envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités pendant le développement.
-4. **Que faire si ma présentation contient plusieurs diapositives ?**
-   - Adaptez le code pour parcourir toutes les diapositives en remplaçant `get_Item(0)` avec `presentation.getSlides()` et en itérant sur cette collection.
-5. **Comment gérer les exceptions dans Aspose.Slides ?**
-   - Utilisez des blocs try-catch autour de vos opérations Aspose.Slides pour gérer avec élégance toutes les erreurs pouvant survenir pendant l'exécution.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante qui permet la manipulation de fichiers PowerPoint par programmation, prenant en charge diverses opérations telles que l'édition de contenu, la mise en forme de diapositives, etc.
+
+**Comment modifier le style de couleur de toutes les formes SmartArt dans une présentation ?**  
+Parcourez chaque diapositive et chaque forme, en appliquant les changements de couleur comme démontré ci-dessus pour les formes individuelles.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, mais avec certaines limitations. Envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités pendant le développement.
+
+**Que faire si ma présentation contient plusieurs diapositives ?**  
+Adaptez le code pour parcourir toutes les diapositives en remplaçant `get_Item(0)` avec `presentation.getSlides()` et en itérant sur cette collection.
+
+**Comment gérer les exceptions dans Aspose.Slides ?**  
+Utilisez des blocs try-catch autour de vos opérations Aspose.Slides pour gérer avec élégance toutes les erreurs pouvant survenir pendant l'exécution.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

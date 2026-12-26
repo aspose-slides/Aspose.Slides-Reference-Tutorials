@@ -108,16 +108,22 @@ Anda kini telah mempelajari cara mengotomatiskan pengelolaan header, footer, nom
 - Bereksperimenlah dengan konfigurasi berbeda untuk memenuhi kebutuhan spesifik Anda.
 Jangan ragu untuk menerapkan teknik ini dalam proyek Anda berikutnya!
 ## Bagian FAQ
-1. **Bagaimana cara menyesuaikan teks footer per slide?**
-   - Anda dapat mengakses `HeaderFooterManager` untuk setiap slide secara individual dan atur teks khusus sebagaimana mestinya.
-2. **Bisakah header ditambahkan secara dinamis?**
-   - Ya, gunakan Aspose.Slides untuk memanipulasi konten header secara terprogram berdasarkan logika Anda.
-3. **Apa itu lisensi sementara?**
-   - Lisensi sementara memungkinkan akses penuh ke fitur Aspose.Slides untuk tujuan pengujian tanpa batasan evaluasi.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Memanfaatkan teknik manajemen memori Aspose dan mengoptimalkan penggunaan sumber daya dengan membuang objek dengan benar.
-5. **Apakah mungkin untuk menerapkan nomor slide hanya pada slide tertentu?**
-   - Ya, atur visibilitas nomor slide per slide secara selektif menggunakan `HeaderFooterManager`.
+
+**Bagaimana cara menyesuaikan teks footer per slide?**  
+Anda dapat mengakses `HeaderFooterManager` untuk setiap slide secara individual dan atur teks khusus sebagaimana mestinya.
+
+**Bisakah header ditambahkan secara dinamis?**  
+Ya, gunakan Aspose.Slides untuk memanipulasi konten header secara terprogram berdasarkan logika Anda.
+
+**Apa itu lisensi sementara?**  
+Lisensi sementara memungkinkan akses penuh ke fitur Aspose.Slides untuk tujuan pengujian tanpa batasan evaluasi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Memanfaatkan teknik manajemen memori Aspose dan mengoptimalkan penggunaan sumber daya dengan membuang objek dengan benar.
+
+**Apakah mungkin untuk menerapkan nomor slide hanya pada slide tertentu?**  
+Ya, atur visibilitas nomor slide per slide secara selektif menggunakan `HeaderFooterManager`.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/net/)

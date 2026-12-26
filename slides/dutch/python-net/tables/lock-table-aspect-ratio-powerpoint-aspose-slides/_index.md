@@ -137,16 +137,21 @@ In deze tutorial heb je geleerd hoe je de beeldverhouding van tabellen in PowerP
 ## FAQ-sectie
 
 ### Veelgestelde vragen over het vergrendelen van tabelverhoudingen
-1. **Kan ik de beeldverhouding voor meerdere tabellen tegelijk vergrendelen?**
-   - Ja, herhaal over alle vormen op een dia en pas toe `aspect_ratio_locked` aan elke tafel.
-2. **Hoe weet ik of mijn licentie correct is toegepast?**
-   - Controleer dit door gebruik te maken van functies waarvoor licenties zonder beperkingen vereist zijn.
-3. **Wat gebeurt er als de vergrendeling van de beeldverhouding voor een vorm niet wordt ondersteund?**
-   - Dit heeft geen invloed op niet-ondersteunde vormen. Zorg ervoor dat het een tabel- of groepsvorm is.
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**
-   - Gebruik try-except-blokken om IO-gerelateerde fouten op een elegante manier op te sporen en te beheren.
-5. **Kunnen beeldverhoudingvergrendelingen worden toegepast tijdens het maken van een presentatie?**
-   - Ja, u kunt ze toepassen zodra er tabellen worden gemaakt of gewijzigd in de workflow.
+
+**Kan ik de beeldverhouding voor meerdere tabellen tegelijk vergrendelen?**  
+Ja, herhaal over alle vormen op een dia en pas toe `aspect_ratio_locked` aan elke tafel.
+
+**Hoe weet ik of mijn licentie correct is toegepast?**  
+Controleer dit door gebruik te maken van functies waarvoor licenties zonder beperkingen vereist zijn.
+
+**Wat gebeurt er als de vergrendeling van de beeldverhouding voor een vorm niet wordt ondersteund?**  
+Dit heeft geen invloed op niet-ondersteunde vormen. Zorg ervoor dat het een tabel- of groepsvorm is.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Gebruik try-except-blokken om IO-gerelateerde fouten op een elegante manier op te sporen en te beheren.
+
+**Kunnen beeldverhoudingvergrendelingen worden toegepast tijdens het maken van een presentatie?**  
+Ja, u kunt ze toepassen zodra er tabellen worden gemaakt of gewijzigd in de workflow.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

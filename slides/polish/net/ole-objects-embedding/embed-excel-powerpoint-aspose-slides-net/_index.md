@@ -147,20 +147,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak osadzać ramki obiektów OLE w pr
 
 ## Sekcja FAQ
 
-1. **Jakie formaty plików są obsługiwane w przypadku osadzania jako obiekty OLE?**
-   - Do powszechnie obsługiwanych formatów należą dokumenty Excel, Word, PDF itp.
+**Jakie formaty plików są obsługiwane w przypadku osadzania jako obiekty OLE?**  
+Do powszechnie obsługiwanych formatów należą dokumenty Excel, Word, PDF itp.
 
-2. **jaki sposób mogę dynamicznie aktualizować osadzony obiekt?**
-   - Możesz ponownie osadzić zaktualizowaną wersję pliku, zastępując istniejącą ramkę obiektu OLE.
+**jaki sposób mogę dynamicznie aktualizować osadzony obiekt?**  
+Możesz ponownie osadzić zaktualizowaną wersję pliku, zastępując istniejącą ramkę obiektu OLE.
 
-3. **Czy mogę osadzić wiele obiektów OLE na jednym slajdzie?**
-   - Tak, możesz dodać wiele ramek, wywołując `AddOleObjectFrame` dla każdego obiektu.
+**Czy mogę osadzić wiele obiektów OLE na jednym slajdzie?**  
+Tak, możesz dodać wiele ramek, wywołując `AddOleObjectFrame` dla każdego obiektu.
 
-4. **Co się stanie, jeśli plik źródłowy programu Excel zostanie zmodyfikowany po osadzeniu?**
-   - Zmiany w pliku źródłowym nie zostaną uwzględnione, dopóki program PowerPoint nie zostanie zaktualizowany o nową wersję pliku.
+**Co się stanie, jeśli plik źródłowy programu Excel zostanie zmodyfikowany po osadzeniu?**  
+Zmiany w pliku źródłowym nie zostaną uwzględnione, dopóki program PowerPoint nie zostanie zaktualizowany o nową wersję pliku.
 
-5. **Czy istnieje ograniczenie rozmiaru plików, które mogę osadzić za pomocą Aspose.Slides?**
-   - Chociaż nie ma ścisłych ograniczeń, bardzo duże pliki mogą mieć wpływ na wydajność i należy je, jeśli to możliwe, zoptymalizować.
+**Czy istnieje ograniczenie rozmiaru plików, które mogę osadzić za pomocą Aspose.Slides?**  
+Chociaż nie ma ścisłych ograniczeń, bardzo duże pliki mogą mieć wpływ na wydajność i należy je, jeśli to możliwe, zoptymalizować.
 
 ## Zasoby
 

@@ -161,16 +161,21 @@ You've learned how to convert PowerPoint presentations into black and white TIFF
 Ready to try it out? Implement this solution in your projects today!
 
 ## FAQ Section
-1. **Can I convert multiple slides at once?**
-   Yes, specify an array of slide numbers when saving the presentation.
-2. **What is CCITT4 compression?**
-   It's a lossless compression method ideal for monochrome images.
-3. **How do I handle large presentations efficiently?**
-   Consider processing in batches and freeing resources promptly with `dispose()`.
-4. **Are there other image formats supported by Aspose.Slides?**
-   Yes, it supports various formats like JPEG, PNG, BMP, etc.
-5. **What if the output file is too large?**
-   Adjust compression settings or convert individual slides separately to manage size.
+
+**Can I convert multiple slides at once?**  
+Yes, specify an array of slide numbers when saving the presentation.
+
+**What is CCITT4 compression?**  
+It's a lossless compression method ideal for monochrome images.
+
+**How do I handle large presentations efficiently?**  
+Consider processing in batches and freeing resources promptly with `dispose()`.
+
+**Are there other image formats supported by Aspose.Slides?**  
+Yes, it supports various formats like JPEG, PNG, BMP, etc.
+
+**What if the output file is too large?**  
+Adjust compression settings or convert individual slides separately to manage size.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

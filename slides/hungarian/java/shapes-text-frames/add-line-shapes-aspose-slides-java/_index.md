@@ -156,16 +156,21 @@ Most már megtanultad, hogyan teheted jobbá a PowerPoint prezentációidat vona
 **Következő lépések**Próbáld meg integrálni az új készségeidet egy nagyobb projektbe, például automatizált jelentések vagy egyéni prezentációs sablonok készítésével. Ha bármilyen kérdésed van, tekintsd meg az alábbi GYIK részt.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint prezentációkat Java nyelven.
-2. **Hogyan kezelhetem a licencelési problémákat az Aspose.Slides-szal?**
-   - Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a következő helyen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
-3. **Hozzáadhatok más alakzatokat is a vonalakon kívül?**
-   - Igen, különféle `ShapeType` konstansok különböző alakzatok, például téglalapok, ellipszisek és egyebek hozzáadásához.
-4. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a könyvtár létezik, vagy kezelje a fájlműveletekkel kapcsolatos kivételeket a következővel: `DirectoryManagement` megközelítés.
-5. **Hogyan frissíthetem az Aspose.Slides-t Java-ra?**
-   - Töltsd le a legújabb verziót a [kiadások oldala](https://releases.aspose.com/slides/java/) és ennek megfelelően frissítse a projekt függőségeit.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint prezentációkat Java nyelven.
+
+**Hogyan kezelhetem a licencelési problémákat az Aspose.Slides-szal?**  
+Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a következő helyen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
+
+**Hozzáadhatok más alakzatokat is a vonalakon kívül?**  
+Igen, különféle `ShapeType` konstansok különböző alakzatok, például téglalapok, ellipszisek és egyebek hozzáadásához.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a könyvtár létezik, vagy kezelje a fájlműveletekkel kapcsolatos kivételeket a következővel: `DirectoryManagement` megközelítés.
+
+**Hogyan frissíthetem az Aspose.Slides-t Java-ra?**  
+Töltsd le a legújabb verziót a [kiadások oldala](https://releases.aspose.com/slides/java/) és ennek megfelelően frissítse a projekt függőségeit.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides Java referencia](https://reference.aspose.com/slides/java/)

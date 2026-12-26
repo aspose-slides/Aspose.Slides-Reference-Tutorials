@@ -148,16 +148,21 @@ Al utilizar Aspose.Slides para Java, tenga en cuenta lo siguiente para optimizar
 En este tutorial, exploramos cómo agregar y recuperar hipervínculos de macros con Aspose.Slides para Java. Siguiendo estos pasos, podrá crear presentaciones interactivas y dinámicas que mejoren la interacción del usuario. Para más información, considere explorar las funciones adicionales de Aspose.Slides o integrarlo con otros sistemas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un hipervínculo macro?**
-   - Un hipervínculo macro activa un código específico cuando se hace clic en él en una presentación.
-2. **¿Cómo puedo cambiar el tamaño y la posición de las formas en mis diapositivas?**
-   - Utilice el `addAutoShape` Parámetros del método para ajustar dimensiones y posicionamiento.
-3. **¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**
-   - Sí, pero asegúrese de seguir las mejores prácticas para la gestión de la memoria.
-4. **¿Qué pasa si encuentro un error al configurar un hipervínculo?**
-   - Verifique que su forma se haya agregado correctamente y que el nombre de la macro exista.
-5. **¿Cómo puedo obtener más información sobre las funciones avanzadas de Aspose.Slides?**
-   - Explorar [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y referencias API.
+
+**¿Qué es un hipervínculo macro?**  
+Un hipervínculo macro activa un código específico cuando se hace clic en él en una presentación.
+
+**¿Cómo puedo cambiar el tamaño y la posición de las formas en mis diapositivas?**  
+Utilice el `addAutoShape` Parámetros del método para ajustar dimensiones y posicionamiento.
+
+**¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**  
+Sí, pero asegúrese de seguir las mejores prácticas para la gestión de la memoria.
+
+**¿Qué pasa si encuentro un error al configurar un hipervínculo?**  
+Verifique que su forma se haya agregado correctamente y que el nombre de la macro exista.
+
+**¿Cómo puedo obtener más información sobre las funciones avanzadas de Aspose.Slides?**  
+Explorar [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías detalladas y referencias API.
 
 ## Recursos
 - **Documentación**:Guía completa sobre el uso de Aspose.Slides para Java: [Documentación oficial](https://reference.aspose.com/slides/java/)

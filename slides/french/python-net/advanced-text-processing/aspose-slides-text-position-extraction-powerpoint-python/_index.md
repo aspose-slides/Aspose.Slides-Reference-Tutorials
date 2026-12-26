@@ -132,20 +132,20 @@ Prêt à aller plus loin ? Essayez cette solution avec un exemple de fichier Po
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour commencer.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour commencer.
 
-2. **Qu’est-ce qu’un permis temporaire et comment puis-je en obtenir un ?**
-   - Une licence temporaire permet un accès complet aux fonctionnalités sans restriction. Postulez via le [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/).
+**Qu’est-ce qu’un permis temporaire et comment puis-je en obtenir un ?**  
+Une licence temporaire permet un accès complet aux fonctionnalités sans restriction. Postulez via le [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Puis-je extraire les coordonnées de plusieurs diapositives ?**
-   - Oui, itérer sur `presentation.slides` pour traiter chaque diapositive individuellement.
+**Puis-je extraire les coordonnées de plusieurs diapositives ?**  
+Oui, itérer sur `presentation.slides` pour traiter chaque diapositive individuellement.
 
-4. **Que faire si mon index de forme de texte est incorrect ?**
-   - Vérifiez la structure de votre présentation et ajustez les index en conséquence.
+**Que faire si mon index de forme de texte est incorrect ?**  
+Vérifiez la structure de votre présentation et ajustez les index en conséquence.
 
-5. **Existe-t-il des limitations dans l’extraction de coordonnées avec Aspose.Slides ?**
-   - Bien que puissant, assurez-vous de disposer d'une licence valide pour bénéficier de toutes les fonctionnalités au-delà de la période d'essai.
+**Existe-t-il des limitations dans l’extraction de coordonnées avec Aspose.Slides ?**  
+Bien que puissant, assurez-vous de disposer d'une licence valide pour bénéficier de toutes les fonctionnalités au-delà de la période d'essai.
 
 ## Ressources
 

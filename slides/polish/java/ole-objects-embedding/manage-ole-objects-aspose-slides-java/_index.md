@@ -133,16 +133,22 @@ Nauczyłeś się, jak ładować prezentacje z opcjami zarządzania osadzonymi pl
 - Zintegruj Aspose.Slides z większą aplikacją lub przepływem pracy
 **Wezwanie do działania:** Spróbuj zastosować te rozwiązania w swoim kolejnym projekcie!
 ## Sekcja FAQ
-1. **Jaki jest główny cel usuwania osadzonych plików binarnych?**
-   - Aby zmniejszyć rozmiar pliku i zwiększyć bezpieczeństwo poprzez usunięcie niepotrzebnych danych.
-2. **Czy mogę liczyć ramki OLE w prezentacjach bez slajdów?**
-   - Metoda zwróci zero, ponieważ będzie iterować tylko po istniejących slajdach.
-3. **Jak poradzić sobie z wyjątkami podczas ładowania prezentacji?**
-   - Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami związanymi z wejściem/wyjściem lub formatem.
-4. **Jakie są ograniczenia Aspose.Slides dla Java?**
-   - Mimo że są one bardzo zaawansowane, niektóre zaawansowane funkcje edycji mogą wymagać nowszych wersji lub licencji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**
-   - Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Jaki jest główny cel usuwania osadzonych plików binarnych?**  
+Aby zmniejszyć rozmiar pliku i zwiększyć bezpieczeństwo poprzez usunięcie niepotrzebnych danych.
+
+**Czy mogę liczyć ramki OLE w prezentacjach bez slajdów?**  
+Metoda zwróci zero, ponieważ będzie iterować tylko po istniejących slajdach.
+
+**Jak poradzić sobie z wyjątkami podczas ładowania prezentacji?**  
+Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami związanymi z wejściem/wyjściem lub formatem.
+
+**Jakie są ograniczenia Aspose.Slides dla Java?**  
+Mimo że są one bardzo zaawansowane, niektóre zaawansowane funkcje edycji mogą wymagać nowszych wersji lub licencji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**  
+Odwiedzać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/slides/java/
 - **Pobierać**: https://releases.aspose.com/slides/java/

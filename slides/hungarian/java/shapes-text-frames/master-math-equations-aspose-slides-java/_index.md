@@ -180,22 +180,17 @@ Készen állsz, hogy elkezdjed? Látogass el a [Aspose.Slides Java dokumentáci�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Maven vagy Gradle használatával?**
-   
-   Kövesd az „Aspose.Slides beállítása Java-hoz” című részben leírt lépéseket a függőségek Maven vagy Gradle segítségével történő hozzáadásához.
+**Hogyan telepíthetem az Aspose.Slides-t Maven vagy Gradle használatával?**  
+Kövesd az „Aspose.Slides beállítása Java-hoz” című részben leírt lépéseket a függőségek Maven vagy Gradle segítségével történő hozzáadásához.
 
-2. **Mit tegyek, ha a matematikai egyenleteim nem jelennek meg helyesen?**
-   
-   Ellenőrizd a `MathematicalText` formázás, és győződjön meg arról, hogy az összes illesztés és felső index megfelelően van beállítva.
+**Mit tegyek, ha a matematikai egyenleteim nem jelennek meg helyesen?**  
+Ellenőrizd a `MathematicalText` formázás, és győződjön meg arról, hogy az összes illesztés és felső index megfelelően van beállítva.
 
-3. **Használhatom az Aspose.Slides-t Java-ban kereskedelmi alkalmazásokban?**
-   
-   Igen, de ehhez engedélyt kell szerezned [Aspose](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.Slides-t Java-ban kereskedelmi alkalmazásokban?**  
+Igen, de ehhez engedélyt kell szerezned [Aspose](https://purchase.aspose.com/buy).
 
-4. **Van támogatás más programozási nyelvekhez?**
-   
-   Igen, az Aspose kínál könyvtárakat .NET, C++ és más nyelvekhez.
+**Van támogatás más programozási nyelvekhez?**  
+Igen, az Aspose kínál könyvtárakat .NET, C++ és más nyelvekhez.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**
-   
-   Hatékonyan kezelje az erőforrásokat, és a fel nem használt tárgyakat haladéktalanul ártalmatlanítsa.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**  
+Hatékonyan kezelje az erőforrásokat, és a fel nem használt tárgyakat haladéktalanul ártalmatlanítsa.

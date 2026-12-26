@@ -170,16 +170,20 @@ Ready to implement? Try it out in your next project!
 
 ## FAQ Section
 
-1. **What are the prerequisites for using Aspose.Slides?**
-   - You need a .NET development environment and a basic understanding of C#.
-2. **How do I handle errors during text replacement?**
-   - Check for null references and ensure file paths are correct.
-3. **Can this method work with all PowerPoint versions?**
-   - Yes, Aspose.Slides supports various PowerPoint formats.
-4. **What if my presentation has multiple slides to update?**
-   - Loop through each slide using a similar approach as demonstrated.
-5. **Is there any cost associated with using Aspose.Slides for .NET?**
-   - While there is a free trial, full access requires purchasing a license.
+**What are the prerequisites for using Aspose.Slides?**  
+You need a .NET development environment and a basic understanding of C#.
+
+**How do I handle errors during text replacement?**  
+Check for null references and ensure file paths are correct.
+
+**Can this method work with all PowerPoint versions?**  
+Yes, Aspose.Slides supports various PowerPoint formats.
+
+**What if my presentation has multiple slides to update?**  
+Loop through each slide using a similar approach as demonstrated.
+
+**Is there any cost associated with using Aspose.Slides for .NET?**  
+While there is a free trial, full access requires purchasing a license.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

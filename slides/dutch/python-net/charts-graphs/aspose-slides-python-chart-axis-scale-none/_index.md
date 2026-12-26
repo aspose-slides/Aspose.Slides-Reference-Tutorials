@@ -94,16 +94,21 @@ Je hebt geleerd hoe je de schaal van diagramassen kunt aanpassen met Aspose.Slid
 Implementeer deze oplossing in een project om de datapresentatie te verbeteren!
 
 ## FAQ-sectie
-1. **Hoe kan ik Aspose.Slides updaten?**
-   - Gebruik `pip install --upgrade aspose.slides`.
-2. **Kan ik zowel de horizontale als verticale asschalen op GEEN instellen?**
-   - Ja, gebruik `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **Wat moet ik doen als mijn grafiek niet goed wordt opgeslagen?**
-   - Controleer de bestandspaden en zorg dat de uitvoermap schrijfbaar is.
-4. **Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**
-   - Aspose.Slides biedt geen directe voorvertoning, maar herhaalt dit met kleinere scripts totdat u tevreden bent.
-5. **Hoe ga ik om met verschillende grafiektypen?**
-   - Vervangen `ChartType.AREA` met andere typen zoals `Bar`, `Line`, enz., indien nodig.
+
+**Hoe kan ik Aspose.Slides updaten?**  
+Gebruik `pip install --upgrade aspose.slides`.
+
+**Kan ik zowel de horizontale als verticale asschalen op GEEN instellen?**  
+Ja, gebruik `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**Wat moet ik doen als mijn grafiek niet goed wordt opgeslagen?**  
+Controleer de bestandspaden en zorg dat de uitvoermap schrijfbaar is.
+
+**Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**  
+Aspose.Slides biedt geen directe voorvertoning, maar herhaalt dit met kleinere scripts totdat u tevreden bent.
+
+**Hoe ga ik om met verschillende grafiektypen?**  
+Vervangen `ChartType.AREA` met andere typen zoals `Bar`, `Line`, enz., indien nodig.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

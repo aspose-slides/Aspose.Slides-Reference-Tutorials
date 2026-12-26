@@ -140,20 +140,20 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Java Gruppenformen in PowerPoi
 
 ## FAQ-Bereich
 
-1. **Was ist eine Gruppenform?**
-   - Ein Container für mehrere Formen, der es ermöglicht, diese gemeinsam zu verschieben, in der Größe zu ändern und zu formatieren.
+**Was ist eine Gruppenform?**  
+Ein Container für mehrere Formen, der es ermöglicht, diese gemeinsam zu verschieben, in der Größe zu ändern und zu formatieren.
 
-2. **Kann ich andere Formentypen innerhalb der Gruppe hinzufügen?**
-   - Ja, Sie können verschiedene Formen wie Kreise, Linien oder Textfelder in Ihre Gruppenform aufnehmen.
+**Kann ich andere Formentypen innerhalb der Gruppe hinzufügen?**  
+Ja, Sie können verschiedene Formen wie Kreise, Linien oder Textfelder in Ihre Gruppenform aufnehmen.
 
-3. **Wie ändere ich die Farbe des Gruppenrahmens?**
-   - Verwenden `ShapeFrame` Eigenschaften zum Festlegen der Füllfarbe und Sichtbarkeit.
+**Wie ändere ich die Farbe des Gruppenrahmens?**  
+Verwenden `ShapeFrame` Eigenschaften zum Festlegen der Füllfarbe und Sichtbarkeit.
 
-4. **Welche Probleme treten häufig beim Erstellen von Gruppenformen auf?**
-   - Stellen Sie sicher, dass alle Abhängigkeiten korrekt einbezogen sind. Wenn Ressourcen nicht ordnungsgemäß entsorgt werden, kann es zu Speicherlecks kommen.
+**Welche Probleme treten häufig beim Erstellen von Gruppenformen auf?**  
+Stellen Sie sicher, dass alle Abhängigkeiten korrekt einbezogen sind. Wenn Ressourcen nicht ordnungsgemäß entsorgt werden, kann es zu Speicherlecks kommen.
 
-5. **Kann ich verschachtelte Gruppenformen erstellen?**
-   - Ja, Sie können Gruppenformen für komplexe Layoutstrukturen ineinander verschachteln.
+**Kann ich verschachtelte Gruppenformen erstellen?**  
+Ja, Sie können Gruppenformen für komplexe Layoutstrukturen ineinander verschachteln.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

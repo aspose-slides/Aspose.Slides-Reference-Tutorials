@@ -199,14 +199,14 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Slides for Java là gì?**
-   - Aspose.Slides for Java tự động hóa các tác vụ tạo, chỉnh sửa và định dạng bản trình bày theo chương trình.
+**Công dụng chính của Aspose.Slides for Java là gì?**  
+Aspose.Slides for Java tự động hóa các tác vụ tạo, chỉnh sửa và định dạng bản trình bày theo chương trình.
 
-2. **Tôi có thể tạo thư mục động bằng đoạn mã này không?**
-   - Có, mã này sẽ kiểm tra sự tồn tại của thư mục và tạo thư mục nếu cần, đảm bảo các tệp của bạn được sắp xếp hợp lý.
+**Tôi có thể tạo thư mục động bằng đoạn mã này không?**  
+Có, mã này sẽ kiểm tra sự tồn tại của thư mục và tạo thư mục nếu cần, đảm bảo các tệp của bạn được sắp xếp hợp lý.
 
-3. **Làm thế nào để tùy chỉnh các hình dạng ngoài hình chữ nhật?**
-   - Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình tròn, đường thẳng, v.v.; hãy tham khảo tài liệu để biết các phương pháp cụ thể.
+**Làm thế nào để tùy chỉnh các hình dạng ngoài hình chữ nhật?**  
+Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau như hình tròn, đường thẳng, v.v.; hãy tham khảo tài liệu để biết các phương pháp cụ thể.
 
-4. **Có giới hạn số lượng slide tôi có thể tạo bằng thư viện này không?**
-   - Mặc dù giới hạn thực tế phụ thuộc vào tài nguyên hệ thống của bạn, Aspose.Slides được thiết kế để xử lý các bài thuyết trình lớn một cách hiệu quả.
+**Có giới hạn số lượng slide tôi có thể tạo bằng thư viện này không?**  
+Mặc dù giới hạn thực tế phụ thuộc vào tài nguyên hệ thống của bạn, Aspose.Slides được thiết kế để xử lý các bài thuyết trình lớn một cách hiệu quả.

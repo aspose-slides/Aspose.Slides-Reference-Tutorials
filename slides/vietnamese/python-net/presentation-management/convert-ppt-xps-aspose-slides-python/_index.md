@@ -119,16 +119,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp PowerPoi
 Bạn đã sẵn sàng bắt đầu hành trình chuyển đổi chưa? Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm sao để khắc phục sự cố nếu đường dẫn tệp của tôi không chính xác?**
-   - Đảm bảo các thư mục tồn tại và sử dụng đường dẫn tuyệt đối để rõ ràng.
-2. **Tôi có thể chuyển đổi nhiều tệp PPT cùng lúc bằng Aspose.Slides không?**
-   - Có, bằng cách lặp qua danh sách tên tệp và áp dụng quy trình chuyển đổi cho từng tệp.
-3. **Có giới hạn về kích thước của bài thuyết trình có thể chuyển đổi không?**
-   - Aspose.Slides xử lý tốt các tệp lớn; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-4. **Tôi có thể chuyển đổi PPT sang định dạng nào khác ngoài XPS bằng Aspose.Slides?**
-   - Bạn cũng có thể xuất sang PDF, định dạng hình ảnh (JPEG, PNG) và nhiều định dạng khác.
-5. **Tôi có thể tìm thấy các tính năng nâng cao của Aspose.Slides ở đâu?**
-   - Khám phá [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện về các chức năng bổ sung.
+
+**Tôi phải làm sao để khắc phục sự cố nếu đường dẫn tệp của tôi không chính xác?**  
+Đảm bảo các thư mục tồn tại và sử dụng đường dẫn tuyệt đối để rõ ràng.
+
+**Tôi có thể chuyển đổi nhiều tệp PPT cùng lúc bằng Aspose.Slides không?**  
+Có, bằng cách lặp qua danh sách tên tệp và áp dụng quy trình chuyển đổi cho từng tệp.
+
+**Có giới hạn về kích thước của bài thuyết trình có thể chuyển đổi không?**  
+Aspose.Slides xử lý tốt các tệp lớn; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Tôi có thể chuyển đổi PPT sang định dạng nào khác ngoài XPS bằng Aspose.Slides?**  
+Bạn cũng có thể xuất sang PDF, định dạng hình ảnh (JPEG, PNG) và nhiều định dạng khác.
+
+**Tôi có thể tìm thấy các tính năng nâng cao của Aspose.Slides ở đâu?**  
+Khám phá [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện về các chức năng bổ sung.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

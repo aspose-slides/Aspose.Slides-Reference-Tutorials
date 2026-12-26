@@ -187,7 +187,9 @@ Next steps include experimenting with different templates and datasets or integr
 **Call-to-Action**: Try implementing this solution in your project to see how it enhances productivity and accuracy!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   - A library that enables developers to work with PowerPoint presentations programmatically without needing Microsoft Office installed.
-2. **How do I obtain a license for Aspose.Slides?**
-   - Visit [purchase aspose.com](https://purchase.aspose.com/buy) to get more information on purchasing or requesting a trial license.
+
+**What is Aspose.Slides for .NET?**  
+A library that enables developers to work with PowerPoint presentations programmatically without needing Microsoft Office installed.
+
+**How do I obtain a license for Aspose.Slides?**  
+Visit [purchase aspose.com](https://purchase.aspose.com/buy) to get more information on purchasing or requesting a trial license.

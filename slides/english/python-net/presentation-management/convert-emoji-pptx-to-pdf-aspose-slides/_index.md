@@ -127,16 +127,21 @@ In this tutorial, you've learned how to convert emoji-rich PowerPoint presentati
 Ready to try it out? Implement this solution in your projects today!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` in your terminal or command prompt.
-2. **What file formats can I convert using Aspose.Slides?**
-   - Primarily PowerPoint files (PPTX), with options to export to PDF, image formats, etc.
-3. **Can I use emojis in my presentations when converting to PDF?**
-   - Yes, Aspose.Slides handles emoji rendering seamlessly during conversion.
-4. **Do I need a paid license for basic features?**
-   - You can try the free trial version with limited access; purchase is required for full functionality.
-5. **What if the output PDF doesn't display emojis correctly?**
-   - Ensure your Aspose.Slides library is up-to-date and verify that you've set the correct save format.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` in your terminal or command prompt.
+
+**What file formats can I convert using Aspose.Slides?**  
+Primarily PowerPoint files (PPTX), with options to export to PDF, image formats, etc.
+
+**Can I use emojis in my presentations when converting to PDF?**  
+Yes, Aspose.Slides handles emoji rendering seamlessly during conversion.
+
+**Do I need a paid license for basic features?**  
+You can try the free trial version with limited access; purchase is required for full functionality.
+
+**What if the output PDF doesn't display emojis correctly?**  
+Ensure your Aspose.Slides library is up-to-date and verify that you've set the correct save format.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

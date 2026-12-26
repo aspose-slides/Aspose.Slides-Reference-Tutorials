@@ -130,16 +130,21 @@ Bạn đã học cách thu thập dữ liệu hiệu quả về ánh sáng từ 
 - Khám phá các tính năng bổ sung như hoạt ảnh hoặc chuyển tiếp.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của dữ liệu light rig trong PowerPoint là gì?**
-   - Nó xác định hiệu ứng ánh sáng trên các hình dạng 3D, tăng cường sức hấp dẫn về mặt thị giác.
-2. **Tôi có thể lấy dữ liệu về giàn đèn từ bất kỳ slide nào không?**
-   - Có, nếu nó chứa hình dạng có định dạng 3D được bật.
-3. **Điều gì xảy ra nếu `getEffective()` trả về giá trị null?**
-   - Chỉ ra không có thuộc tính 3D hiệu quả nào được áp dụng hoặc hình dạng không có.
-4. **Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**
-   - Sử dụng khối try-catch để quản lý lỗi trong quá trình xử lý.
-5. **Có giới hạn số lượng slide tôi có thể xử lý bằng Aspose.Slides không?**
-   - Không có giới hạn cố định, nhưng hãy theo dõi mức sử dụng bộ nhớ đối với các bài thuyết trình lớn hoặc tệp phương tiện.
+
+**Công dụng chính của dữ liệu light rig trong PowerPoint là gì?**  
+Nó xác định hiệu ứng ánh sáng trên các hình dạng 3D, tăng cường sức hấp dẫn về mặt thị giác.
+
+**Tôi có thể lấy dữ liệu về giàn đèn từ bất kỳ slide nào không?**  
+Có, nếu nó chứa hình dạng có định dạng 3D được bật.
+
+**Điều gì xảy ra nếu `getEffective()` trả về giá trị null?**  
+Chỉ ra không có thuộc tính 3D hiệu quả nào được áp dụng hoặc hình dạng không có.
+
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**  
+Sử dụng khối try-catch để quản lý lỗi trong quá trình xử lý.
+
+**Có giới hạn số lượng slide tôi có thể xử lý bằng Aspose.Slides không?**  
+Không có giới hạn cố định, nhưng hãy theo dõi mức sử dụng bộ nhớ đối với các bài thuyết trình lớn hoặc tệp phương tiện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

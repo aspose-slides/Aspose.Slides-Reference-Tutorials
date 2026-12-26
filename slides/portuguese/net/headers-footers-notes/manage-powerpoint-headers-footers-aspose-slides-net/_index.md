@@ -162,16 +162,20 @@ Nós encorajamos você a tentar implementar essas soluções em seus projetos e 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - É uma biblioteca .NET para gerenciar apresentações do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, há um teste gratuito disponível para testar os recursos antes de comprar uma licença.
-3. **É possível atualizar rodapés apenas em slides individuais?**
-   - Sim, acessando cada slide individualmente através do `Slide` objeto e configuração de texto de rodapé usando `HeaderFooterManager`.
-4. **Como aplico cabeçalhos diferentes para diferentes seções da minha apresentação?**
-   - Crie slides mestres distintos para cada seção e personalize suas configurações de cabeçalho.
-5. **O Aspose.Slides pode manipular outros elementos do PowerPoint, como animações?**
-   - Sim, o Aspose.Slides oferece suporte abrangente para gerenciar apresentações, incluindo animações e conteúdo multimídia.
+**O que é Aspose.Slides?**  
+É uma biblioteca .NET para gerenciar apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, há um teste gratuito disponível para testar os recursos antes de comprar uma licença.
+
+**É possível atualizar rodapés apenas em slides individuais?**  
+Sim, acessando cada slide individualmente através do `Slide` objeto e configuração de texto de rodapé usando `HeaderFooterManager`.
+
+**Como aplico cabeçalhos diferentes para diferentes seções da minha apresentação?**  
+Crie slides mestres distintos para cada seção e personalize suas configurações de cabeçalho.
+
+**O Aspose.Slides pode manipular outros elementos do PowerPoint, como animações?**  
+Sim, o Aspose.Slides oferece suporte abrangente para gerenciar apresentações, incluindo animações e conteúdo multimídia.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

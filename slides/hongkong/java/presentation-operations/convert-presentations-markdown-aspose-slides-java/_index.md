@@ -156,16 +156,20 @@ public class Main {
 
 ## 常見問題部分
 
-1. **我可以轉換 PPTX 以外格式的簡報嗎？**
-   - 是的，Aspose.Slides 支援 PPT 和 PDF 等多種格式的轉換。
-2. **如果我轉換的 Markdown 看起來不正確怎麼辦？**
-   - 檢查您的匯出設定並確保選擇了正確的 `MarkdownExportType`。
-3. **轉換期間如何處理大型簡報？**
-   - 考慮拆分簡報或增加 JVM 記憶體分配。
-4. **這種方法可以在 CI/CD 管道中自動化嗎？**
-   - 絕對地！ Aspose.Slides 可以整合到建置腳本中以實現自動化。
-5. **如果我遇到問題，可以得到支援嗎？**
-   - 是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+**我可以轉換 PPTX 以外格式的簡報嗎？**  
+是的，Aspose.Slides 支援 PPT 和 PDF 等多種格式的轉換。
+
+**如果我轉換的 Markdown 看起來不正確怎麼辦？**  
+檢查您的匯出設定並確保選擇了正確的 `MarkdownExportType`。
+
+**轉換期間如何處理大型簡報？**  
+考慮拆分簡報或增加 JVM 記憶體分配。
+
+**這種方法可以在 CI/CD 管道中自動化嗎？**  
+絕對地！ Aspose.Slides 可以整合到建置腳本中以實現自動化。
+
+**如果我遇到問題，可以得到支援嗎？**  
+是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
 
 ## 資源
 - **文件:** 探索詳細的 API 參考 [Aspose.Slides Java 文檔](https://reference。aspose.com/slides/java/).

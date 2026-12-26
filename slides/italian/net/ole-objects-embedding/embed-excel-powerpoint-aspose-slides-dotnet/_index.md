@@ -195,13 +195,17 @@ Seguendo questo tutorial, hai imparato come aggiungere e personalizzare cornici 
 
 ## Sezione FAQ
 
-1. **Posso incorporare file PDF utilizzando Aspose.Slides?**
-   - Sì, seguendo passaggi simili a quelli utilizzati per incorporare documenti Excel o Word.
-2. **Come posso gestire presentazioni di grandi dimensioni con molti oggetti OLE?**
-   - Ottimizza il codice per la gestione della memoria e, se necessario, valuta la possibilità di suddividere la presentazione.
-3. **Quali formati di file sono supportati per l'incorporamento di oggetti OLE?**
-   - Aspose.Slides supporta vari formati di file, tra cui Excel, Word, PDF e altri.
-4. **È possibile modificare i documenti incorporati direttamente in PowerPoint?**
-   - Sebbene sia possibile interagire con il documento incorporato, per modificarlo è necessario aprire il formato file originale.
-5. **Posso usare Aspose.Slides per .NET senza licenza?**
-   - È possibile provarlo con alcune limitazioni: acquistando una licenza si rimuovono le filigrane e si sbloccano tutte le funzionalità.
+**Posso incorporare file PDF utilizzando Aspose.Slides?**  
+Sì, seguendo passaggi simili a quelli utilizzati per incorporare documenti Excel o Word.
+
+**Come posso gestire presentazioni di grandi dimensioni con molti oggetti OLE?**  
+Ottimizza il codice per la gestione della memoria e, se necessario, valuta la possibilità di suddividere la presentazione.
+
+**Quali formati di file sono supportati per l'incorporamento di oggetti OLE?**  
+Aspose.Slides supporta vari formati di file, tra cui Excel, Word, PDF e altri.
+
+**È possibile modificare i documenti incorporati direttamente in PowerPoint?**  
+Sebbene sia possibile interagire con il documento incorporato, per modificarlo è necessario aprire il formato file originale.
+
+**Posso usare Aspose.Slides per .NET senza licenza?**  
+È possibile provarlo con alcune limitazioni: acquistando una licenza si rimuovono le filigrane e si sbloccano tutte le funzionalità.

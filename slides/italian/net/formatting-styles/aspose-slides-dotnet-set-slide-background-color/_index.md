@@ -132,16 +132,21 @@ In questo tutorial, abbiamo spiegato come impostare gli sfondi delle diapositive
 Esplora altre funzionalità di Aspose.Slides, come l'aggiunta di animazioni o l'integrazione di elementi multimediali nelle tue diapositive. Sperimenta diversi colori di sfondo per trovare quello più adatto al tuo pubblico.
 
 ## Sezione FAQ
-1. **Qual è lo scopo di impostare il colore di sfondo di una diapositiva?**
-   - Migliora l'attrattiva visiva e può trasmettere temi o emozioni specifici.
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita per testarne le funzionalità.
-3. **Come faccio a cambiare il colore di sfondo in un colore diverso dal blu?**
-   - Sostituisci semplicemente `System.Drawing.Color.Blue` con il colore desiderato.
-4. **È possibile impostare sfondi sfumati invece di colori uniformi?**
-   - Sì, Aspose.Slides supporta vari tipi di riempimento, compresi i gradienti.
-5. **Cosa succede se i percorsi delle mie directory non sono corretti?**
-   - Assicurarsi che le directory specificate esistano oppure crearle prima di salvare i file.
+
+**Qual è lo scopo di impostare il colore di sfondo di una diapositiva?**  
+Migliora l'attrattiva visiva e può trasmettere temi o emozioni specifici.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita per testarne le funzionalità.
+
+**Come faccio a cambiare il colore di sfondo in un colore diverso dal blu?**  
+Sostituisci semplicemente `System.Drawing.Color.Blue` con il colore desiderato.
+
+**È possibile impostare sfondi sfumati invece di colori uniformi?**  
+Sì, Aspose.Slides supporta vari tipi di riempimento, compresi i gradienti.
+
+**Cosa succede se i percorsi delle mie directory non sono corretti?**  
+Assicurarsi che le directory specificate esistano oppure crearle prima di salvare i file.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

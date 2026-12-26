@@ -125,16 +125,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak konwertować prezentacje PowerP
 Spróbuj wdrożyć te konwersje w swoich projektach lub zapoznaj się z bardziej zaawansowanymi funkcjami biblioteki Aspose.Slides.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do zarządzania prezentacjami PowerPoint i konwertowania ich programowo przy użyciu języka Java.
-2. **Czy mogę dynamicznie zmieniać czcionki podczas konwersji?**
-   - Tak, ustawiając różne domyślne czcionki standardowe, jak pokazano w samouczku.
-3. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami Java?**
-   - Obsługuje wiele wersji JDK, ale wersja 25.4 wymaga co najmniej JDK 16.
-4. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Rozważ zoptymalizowanie środowiska Java i wykorzystanie funkcji zarządzania pamięcią pakietu Aspose.Slides.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do zarządzania prezentacjami PowerPoint i konwertowania ich programowo przy użyciu języka Java.
+
+**Czy mogę dynamicznie zmieniać czcionki podczas konwersji?**  
+Tak, ustawiając różne domyślne czcionki standardowe, jak pokazano w samouczku.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami Java?**  
+Obsługuje wiele wersji JDK, ale wersja 25.4 wymaga co najmniej JDK 16.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Rozważ zoptymalizowanie środowiska Java i wykorzystanie funkcji zarządzania pamięcią pakietu Aspose.Slides.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj oficjalny przewodnik na stronie [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).

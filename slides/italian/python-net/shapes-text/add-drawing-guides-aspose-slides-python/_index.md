@@ -91,16 +91,22 @@ Ora sai come aggiungere guide di disegno verticali e orizzontali in PowerPoint u
 **Prossimi passi:**
 - Metti in pratica questi passaggi e osserva i miglioramenti nella progettazione delle tue presentazioni!
 ## Sezione FAQ
-1. **A cosa serve Aspose.Slides per Python?**
-   - Consente la manipolazione programmatica delle presentazioni PowerPoint, inclusa l'aggiunta di guide di disegno e la modifica delle caselle di testo.
-2. **Come posso iniziare a usare Aspose.Slides?**
-   - Installalo tramite pip e segui la guida all'installazione in questo tutorial.
-3. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita o una licenza temporanea per accedere a tutte le funzionalità.
-4. **Ci sono delle limitazioni con le guide di disegno?**
-   - È necessario un calcolo preciso degli offset e delle posizioni.
-5. **Cosa succede se riscontro degli errori durante il salvataggio delle presentazioni?**
-   - Assicurarsi che i percorsi dei file siano corretti, accessibili e che nessun'altra applicazione utilizzi tali file.
+
+**A cosa serve Aspose.Slides per Python?**  
+Consente la manipolazione programmatica delle presentazioni PowerPoint, inclusa l'aggiunta di guide di disegno e la modifica delle caselle di testo.
+
+**Come posso iniziare a usare Aspose.Slides?**  
+Installalo tramite pip e segui la guida all'installazione in questo tutorial.
+
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o una licenza temporanea per accedere a tutte le funzionalità.
+
+**Ci sono delle limitazioni con le guide di disegno?**  
+È necessario un calcolo preciso degli offset e delle posizioni.
+
+**Cosa succede se riscontro degli errori durante il salvataggio delle presentazioni?**  
+Assicurarsi che i percorsi dei file siano corretti, accessibili e che nessun'altra applicazione utilizzi tali file.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Scarica Aspose.Slides per Python](https://releases.aspose.com/slides/python-net/)

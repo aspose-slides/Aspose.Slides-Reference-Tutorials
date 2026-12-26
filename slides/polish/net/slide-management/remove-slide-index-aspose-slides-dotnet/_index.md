@@ -132,16 +132,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie usuwać slajdy z pre
 Zachęcamy Cię do wykorzystania tych umiejętności w praktyce i dowiedzenia się więcej o tym, co Aspose.Slides ma do zaoferowania!
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć kilka slajdów jednocześnie?**
-   - Tak, dzwoniąc `RemoveAt()` w pętli z odpowiednimi indeksami.
-2. **Jak radzić sobie z wyjątkami podczas usuwania slajdów?**
-   - Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
-3. **Czy można cofnąć usunięcie slajdu?**
-   - Chociaż Aspose.Slides nie obsługuje funkcji cofania, możesz utworzyć kopie zapasowe przed wprowadzeniem zmian.
-4. **Co się stanie, jeśli indeks będzie poza zakresem?**
-   - Upewnij się, że indeksy mieszczą się w prawidłowym zakresie, sprawdzając najpierw łączną liczbę slajdów.
-5. **Czy tę metodę można stosować w przypadku dużych prezentacji?**
-   - Tak, ale podczas pracy z bardzo dużymi plikami należy wziąć pod uwagę optymalizację wydajności, np. ładowanie tylko niezbędnych fragmentów prezentacji.
+
+**Czy mogę usunąć kilka slajdów jednocześnie?**  
+Tak, dzwoniąc `RemoveAt()` w pętli z odpowiednimi indeksami.
+
+**Jak radzić sobie z wyjątkami podczas usuwania slajdów?**  
+Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
+
+**Czy można cofnąć usunięcie slajdu?**  
+Chociaż Aspose.Slides nie obsługuje funkcji cofania, możesz utworzyć kopie zapasowe przed wprowadzeniem zmian.
+
+**Co się stanie, jeśli indeks będzie poza zakresem?**  
+Upewnij się, że indeksy mieszczą się w prawidłowym zakresie, sprawdzając najpierw łączną liczbę slajdów.
+
+**Czy tę metodę można stosować w przypadku dużych prezentacji?**  
+Tak, ale podczas pracy z bardzo dużymi plikami należy wziąć pod uwagę optymalizację wydajności, np. ładowanie tylko niezbędnych fragmentów prezentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

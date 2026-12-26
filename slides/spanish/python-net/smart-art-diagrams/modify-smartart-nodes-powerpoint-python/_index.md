@@ -133,16 +133,20 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Slides para Python para m
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregarlo a su entorno.
-2. **¿Puedo modificar varias diapositivas a la vez?**
-   - Sí, itere sobre todas las diapositivas de la presentación usando un bucle.
-3. **¿Cuáles son algunos problemas comunes al editar nodos SmartArt?**
-   - Asegúrese de que la identificación del nodo sea correcta y valide las rutas de archivos para que las operaciones sean fluidas.
-4. **¿Aspose.Slides es adecuado para presentaciones grandes?**
-   - Por supuesto, pero considere las optimizaciones de rendimiento descritas anteriormente.
-5. **¿Dónde puedo obtener más ayuda si la necesito?**
-   - Visite el foro de Aspose o consulte su extensa documentación para obtener orientación adicional.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo a su entorno.
+
+**¿Puedo modificar varias diapositivas a la vez?**  
+Sí, itere sobre todas las diapositivas de la presentación usando un bucle.
+
+**¿Cuáles son algunos problemas comunes al editar nodos SmartArt?**  
+Asegúrese de que la identificación del nodo sea correcta y valide las rutas de archivos para que las operaciones sean fluidas.
+
+**¿Aspose.Slides es adecuado para presentaciones grandes?**  
+Por supuesto, pero considere las optimizaciones de rendimiento descritas anteriormente.
+
+**¿Dónde puedo obtener más ayuda si la necesito?**  
+Visite el foro de Aspose o consulte su extensa documentación para obtener orientación adicional.
 
 ## Recursos
 

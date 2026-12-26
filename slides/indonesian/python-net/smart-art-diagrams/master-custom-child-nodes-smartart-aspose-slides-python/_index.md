@@ -149,16 +149,22 @@ Anda telah mempelajari cara memanipulasi simpul anak SmartArt secara efektif men
 
 Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek presentasi Anda berikutnya!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   Aspose.Slides adalah pustaka tangguh yang memungkinkan Anda membuat, memanipulasi, dan mengonversi presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bisakah saya memanipulasi bentuk SmartArt dengan bahasa pemrograman lain?**
-   Ya, Aspose.Slides mendukung banyak bahasa termasuk .NET, Java, C++, dan banyak lagi.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   Optimalkan dengan membatasi manipulasi node simultan dan mengelola memori secara efektif.
-4. **Apa saja pilihan lisensi untuk Aspose.Slides?**
-   Pilihannya mencakup uji coba gratis, lisensi sementara, atau pembelian lisensi penuh.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides untuk Python?**
-   Kunjungi dokumentasi dan forum resmi untuk mengakses panduan lengkap dan dukungan komunitas.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Aspose.Slides adalah pustaka tangguh yang memungkinkan Anda membuat, memanipulasi, dan mengonversi presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bisakah saya memanipulasi bentuk SmartArt dengan bahasa pemrograman lain?**  
+Ya, Aspose.Slides mendukung banyak bahasa termasuk .NET, Java, C++, dan banyak lagi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan dengan membatasi manipulasi node simultan dan mengelola memori secara efektif.
+
+**Apa saja pilihan lisensi untuk Aspose.Slides?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara, atau pembelian lisensi penuh.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides untuk Python?**  
+Kunjungi dokumentasi dan forum resmi untuk mengakses panduan lengkap dan dukungan komunitas.
+
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Rilis Aspose.Slides](https://releases.aspose.com/slides/python-net/)

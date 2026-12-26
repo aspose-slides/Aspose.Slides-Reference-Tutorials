@@ -137,20 +137,20 @@ Aspose.Slides'ı Python'da kullanarak PowerPoint şekillerini SVG'ye nasıl akta
 
 ## SSS Bölümü
 
-1. **SVG nedir?**
-   - SVG, Ölçeklenebilir Vektör Grafikleri anlamına gelir ve görsellerin kalite kaybı olmadan ölçeklenebilmesini sağlayan web dostu bir formattır.
+**SVG nedir?**  
+SVG, Ölçeklenebilir Vektör Grafikleri anlamına gelir ve görsellerin kalite kaybı olmadan ölçeklenebilmesini sağlayan web dostu bir formattır.
 
-2. **Birden fazla şekli aynı anda dışa aktarabilir miyim?**
-   - Bu eğitimde tek bir şeklin dışa aktarılmasına odaklanılsa da, tüm şekiller arasında dolaşıp işlemi tekrarlayabilirsiniz.
+**Birden fazla şekli aynı anda dışa aktarabilir miyim?**  
+Bu eğitimde tek bir şeklin dışa aktarılmasına odaklanılsa da, tüm şekiller arasında dolaşıp işlemi tekrarlayabilirsiniz.
 
-3. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Değerlendirme için deneme sürümü mevcut olup, genişletilmiş özellikler için lisans satın alma seçeneği de mevcuttur.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Değerlendirme için deneme sürümü mevcut olup, genişletilmiş özellikler için lisans satın alma seçeneği de mevcuttur.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları toplu olarak işlemeyi veya kodunuzda verimli bellek yönetimi uygulamalarını kullanmayı düşünün.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları toplu olarak işlemeyi veya kodunuzda verimli bellek yönetimi uygulamalarını kullanmayı düşünün.
 
-5. **Aspose.Slides'ı Linux'ta kullanabilir miyim?**
-   - Evet, Aspose.Slides Linux üzerinde çalışan Python ortamlarıyla uyumludur.
+**Aspose.Slides'ı Linux'ta kullanabilir miyim?**  
+Evet, Aspose.Slides Linux üzerinde çalışan Python ortamlarıyla uyumludur.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -195,13 +195,17 @@ Ezzel az oktatóanyaggal megtanultad, hogyan adhatsz hozzá és szabhatsz testre
 
 ## GYIK szekció
 
-1. **Beágyazhatok PDF fájlokat az Aspose.Slides segítségével?**
-   - Igen, az Excel vagy Word dokumentumok beágyazásához hasonló lépéseket követve.
-2. **Hogyan kezelhetek nagyméretű, sok OLE objektumot tartalmazó prezentációkat?**
-   - Optimalizáld a kódodat a memóriakezelés szempontjából, és ha szükséges, fontold meg a prezentáció felosztását.
-3. **Milyen fájlformátumok támogatottak az OLE objektumok beágyazásához?**
-   - Az Aspose.Slides számos fájlformátumot támogat, beleértve az Excelt, Wordöt, PDF-et és egyebeket.
-4. **Lehetséges közvetlenül szerkeszteni a beágyazott dokumentumokat a PowerPointban?**
-   - Bár a beágyazott dokumentummal interakcióba léphet, a szerkesztéshez meg kell nyitnia az eredeti fájlformátumot.
-5. **Használhatom az Aspose.Slides for .NET programot licenc nélkül?**
-   - Korlátozásokkal kipróbálható; a licenc megszerzése eltávolítja a vízjeleket és feloldja a teljes funkcionalitást.
+**Beágyazhatok PDF fájlokat az Aspose.Slides segítségével?**  
+Igen, az Excel vagy Word dokumentumok beágyazásához hasonló lépéseket követve.
+
+**Hogyan kezelhetek nagyméretű, sok OLE objektumot tartalmazó prezentációkat?**  
+Optimalizáld a kódodat a memóriakezelés szempontjából, és ha szükséges, fontold meg a prezentáció felosztását.
+
+**Milyen fájlformátumok támogatottak az OLE objektumok beágyazásához?**  
+Az Aspose.Slides számos fájlformátumot támogat, beleértve az Excelt, Wordöt, PDF-et és egyebeket.
+
+**Lehetséges közvetlenül szerkeszteni a beágyazott dokumentumokat a PowerPointban?**  
+Bár a beágyazott dokumentummal interakcióba léphet, a szerkesztéshez meg kell nyitnia az eredeti fájlformátumot.
+
+**Használhatom az Aspose.Slides for .NET programot licenc nélkül?**  
+Korlátozásokkal kipróbálható; a licenc megszerzése eltávolítja a vízjeleket és feloldja a teljes funkcionalitást.

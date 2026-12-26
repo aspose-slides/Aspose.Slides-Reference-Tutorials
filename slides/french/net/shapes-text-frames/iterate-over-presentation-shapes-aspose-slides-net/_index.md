@@ -142,20 +142,20 @@ Pourquoi ne pas essayer de mettre en œuvre cette solution dès aujourd’hui et
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des fichiers de présentation par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des fichiers de présentation par programmation dans des applications .NET.
 
-2. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez des gestionnaires de packages tels que NuGet ou .NET CLI comme indiqué ci-dessus.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez des gestionnaires de packages tels que NuGet ou .NET CLI comme indiqué ci-dessus.
 
-3. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, avec une gestion appropriée de la mémoire et des optimisations des performances, il peut gérer efficacement les fichiers volumineux.
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, avec une gestion appropriée de la mémoire et des optimisations des performances, il peut gérer efficacement les fichiers volumineux.
 
-4. **Quels types de formes puis-je identifier en utilisant cette méthode ?**
-   - Le code identifie `AutoShape` objets ; vous pouvez étendre cela à d'autres types de formes si nécessaire.
+**Quels types de formes puis-je identifier en utilisant cette méthode ?**  
+Le code identifie `AutoShape` objets ; vous pouvez étendre cela à d'autres types de formes si nécessaire.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour l'assistance et l'aide communautaire.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour l'assistance et l'aide communautaire.
 
 ## Ressources
 

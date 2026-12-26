@@ -185,16 +185,20 @@ Siguiendo esta guía, has aprendido a crear un gráfico de líneas con marcadore
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` en tu terminal.
-2. **¿Puedo crear otros tipos de gráficos con marcadores?**
-   - Sí, explora el `ChartType` enumeración para varias opciones de gráficos.
-3. **¿Qué pasa si mis puntos de datos superan cuatro categorías?**
-   - Agregue más categorías ampliando el bucle que las llena.
-4. **¿Cómo ajusto los estilos de marcadores?**
-   - Consulte la documentación de Aspose.Slides para obtener opciones de personalización detalladas.
-5. **¿Puedo utilizar este enfoque en una aplicación web?**
-   - Sí, integre scripts de Python en su lógica de backend para generar presentaciones dinámicamente.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` en tu terminal.
+
+**¿Puedo crear otros tipos de gráficos con marcadores?**  
+Sí, explora el `ChartType` enumeración para varias opciones de gráficos.
+
+**¿Qué pasa si mis puntos de datos superan cuatro categorías?**  
+Agregue más categorías ampliando el bucle que las llena.
+
+**¿Cómo ajusto los estilos de marcadores?**  
+Consulte la documentación de Aspose.Slides para obtener opciones de personalización detalladas.
+
+**¿Puedo utilizar este enfoque en una aplicación web?**  
+Sí, integre scripts de Python en su lógica de backend para generar presentaciones dinámicamente.
 
 ## Recursos
 

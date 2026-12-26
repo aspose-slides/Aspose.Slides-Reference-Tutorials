@@ -138,20 +138,21 @@ Je hebt nu succesvol geleerd hoe je PowerPoint-presentaties kunt converteren naa
 Klaar om te beginnen met converteren? Volg deze stappen en zie hoe het je presentatie-ervaring transformeert!
 
 ## FAQ-sectie
-1. **Welke formaten ondersteunt Aspose.Slides naast GIF?**
-   - Aspose.Slides ondersteunt export naar PDF, afbeeldingen (JPEG/PNG), HTML, enz.
 
-2. **Kan ik de kwaliteit van de geëxporteerde GIF aanpassen?**
-   - Ja, aanpassen `TransitionFps` voor vloeiendere animaties of wijzig de framegrootte voor kwaliteitscontrole.
+**Welke formaten ondersteunt Aspose.Slides naast GIF?**  
+Aspose.Slides ondersteunt export naar PDF, afbeeldingen (JPEG/PNG), HTML, enz.
 
-3. **Is er een limiet aan het aantal dia's dat geconverteerd kan worden?**
-   - De belangrijkste beperking zijn de systeembronnen: grotere presentaties vereisen mogelijk meer geheugen en verwerkingskracht.
+**Kan ik de kwaliteit van de geëxporteerde GIF aanpassen?**  
+Ja, aanpassen `TransitionFps` voor vloeiendere animaties of wijzig de framegrootte voor kwaliteitscontrole.
 
-4. **Hoe ga ik om met licenties voor langetermijnprojecten?**
-   - Overweeg de aanschaf van een commerciële licentie van Aspose om ononderbroken gebruik zonder beperkingen van de proefversie te garanderen.
+**Is er een limiet aan het aantal dia's dat geconverteerd kan worden?**  
+De belangrijkste beperking zijn de systeembronnen: grotere presentaties vereisen mogelijk meer geheugen en verwerkingskracht.
 
-5. **Kan deze functie gebruikt worden in webapplicaties?**
-   - Ja, integreer het in ASP.NET of andere op .NET gebaseerde webservices.
+**Hoe ga ik om met licenties voor langetermijnprojecten?**  
+Overweeg de aanschaf van een commerciële licentie van Aspose om ononderbroken gebruik zonder beperkingen van de proefversie te garanderen.
+
+**Kan deze functie gebruikt worden in webapplicaties?**  
+Ja, integreer het in ASP.NET of andere op .NET gebaseerde webservices.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

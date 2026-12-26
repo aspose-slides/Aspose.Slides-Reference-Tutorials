@@ -165,16 +165,20 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 
 ## Section FAQ
 
-1. **Comment définir correctement les valeurs d'échappement ?**
-   - Exposant : valeurs positives (par exemple, 30). Indice : valeurs négatives (par exemple, -25).
-2. **Puis-je ajouter plus d'un exposant ou d'un indice dans un seul paragraphe ?**
-   - Oui, créez-en plusieurs `Portion` objets dans le même paragraphe.
-3. **Quels sont les problèmes courants liés à l’intégration Python d’Aspose.Slides ?**
-   - Assurez-vous que votre environnement est correctement configuré et que vous utilisez des versions de bibliothèque compatibles.
-4. **Comment puis-je obtenir une licence pour l'utilisation d'Aspose.Slides pour Python dans un projet commercial ?**
-   - Visitez la page d'achat pour obtenir une licence commerciale : [Licence d'achat](https://purchase.aspose.com/buy).
-5. **Que faire si je rencontre des erreurs lors de l’enregistrement des présentations ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
+**Comment définir correctement les valeurs d'échappement ?**  
+Exposant : valeurs positives (par exemple, 30). Indice : valeurs négatives (par exemple, -25).
+
+**Puis-je ajouter plus d'un exposant ou d'un indice dans un seul paragraphe ?**  
+Oui, créez-en plusieurs `Portion` objets dans le même paragraphe.
+
+**Quels sont les problèmes courants liés à l’intégration Python d’Aspose.Slides ?**  
+Assurez-vous que votre environnement est correctement configuré et que vous utilisez des versions de bibliothèque compatibles.
+
+**Comment puis-je obtenir une licence pour l'utilisation d'Aspose.Slides pour Python dans un projet commercial ?**  
+Visitez la page d'achat pour obtenir une licence commerciale : [Licence d'achat](https://purchase.aspose.com/buy).
+
+**Que faire si je rencontre des erreurs lors de l’enregistrement des présentations ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
 
 ## Ressources
 

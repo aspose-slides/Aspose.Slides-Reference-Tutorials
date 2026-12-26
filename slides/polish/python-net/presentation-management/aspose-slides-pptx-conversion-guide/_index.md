@@ -176,20 +176,20 @@ Aby lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie z dodat
 
 ## Sekcja FAQ
 
-1. **Czym jest zgodność ze standardem PDF/A?**
-   - PDF/A to znormalizowana przez ISO wersja formatu Portable Document Format (PDF) przeznaczona specjalnie do cyfrowej archiwizacji.
+**Czym jest zgodność ze standardem PDF/A?**  
+PDF/A to znormalizowana przez ISO wersja formatu Portable Document Format (PDF) przeznaczona specjalnie do cyfrowej archiwizacji.
 
-2. **Czy mogę używać Aspose.Slides z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki dla .NET, Java i innych. Sprawdź ich [dokumentacja](https://reference.aspose.com/slides/python-net/) Więcej szczegółów.
+**Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla .NET, Java i innych. Sprawdź ich [dokumentacja](https://reference.aspose.com/slides/python-net/) Więcej szczegółów.
 
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Wykorzystaj przetwarzanie wsadowe i zoptymalizuj ustawienia eksportu, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Wykorzystaj przetwarzanie wsadowe i zoptymalizuj ustawienia eksportu, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-4. **Jakie są wymagania systemowe Aspose.Slides?**
-   - Wymaga środowiska Python (wersja 3.6 lub nowsza) i można go zainstalować za pomocą pip.
+**Jakie są wymagania systemowe Aspose.Slides?**  
+Wymaga środowiska Python (wersja 3.6 lub nowsza) i można go zainstalować za pomocą pip.
 
-5. **Czy mogę zintegrować Aspose.Slides z usługami w chmurze?**
-   - Tak, Aspose udostępnia interfejsy API ułatwiające integrację z różnymi platformami chmurowymi.
+**Czy mogę zintegrować Aspose.Slides z usługami w chmurze?**  
+Tak, Aspose udostępnia interfejsy API ułatwiające integrację z różnymi platformami chmurowymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

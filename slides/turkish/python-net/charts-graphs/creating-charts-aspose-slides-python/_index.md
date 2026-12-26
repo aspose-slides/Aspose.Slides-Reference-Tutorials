@@ -158,16 +158,21 @@ Bu eğitimde, Python için Aspose.Slides kullanarak sunumlarda grafiklerin nası
 **Sonraki Adımlar:** Anlayışınızı pekiştirmek için bu kavramları gerçek dünyadaki bir projede uygulamaya çalışın.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` kolayca indirip kurabilirsiniz.
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya geçici lisans başvurusunda bulunabilirsiniz.
-3. **Grafik veri etiketlerini daha da özelleştirmek mümkün mü?**
-   - Kesinlikle! Kütüphanenin API'si tarafından sağlanan daha fazla biçimlendirme seçeneğini keşfedebilirsiniz.
-4. **Grafik oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm veri noktalarının doğru biçimde biçimlendirildiğinden ve uygun serilere bağlandığından emin olun.
-5. **Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-   - Mevcut Python projelerinize kusursuz entegrasyon için kapsamlı API'sini kullanın.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` kolayca indirip kurabilirsiniz.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya geçici lisans başvurusunda bulunabilirsiniz.
+
+**Grafik veri etiketlerini daha da özelleştirmek mümkün mü?**  
+Kesinlikle! Kütüphanenin API'si tarafından sağlanan daha fazla biçimlendirme seçeneğini keşfedebilirsiniz.
+
+**Grafik oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm veri noktalarının doğru biçimde biçimlendirildiğinden ve uygun serilere bağlandığından emin olun.
+
+**Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+Mevcut Python projelerinize kusursuz entegrasyon için kapsamlı API'sini kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

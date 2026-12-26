@@ -138,16 +138,21 @@ En este tutorial, exploramos cómo configurar y obtener números de diapositivas
 ¿Listo para llevar tus habilidades de gestión de presentaciones al siguiente nivel? ¡Empieza a implementar estas técnicas hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo establecer un número de diapositiva inicial diferente para presentaciones específicas?**
-   - Usar `setFirstSlideNumber(int)` con el valor deseado antes de guardar la presentación.
-2. **¿Qué sucede si olvido desechar el objeto Presentación?**
-   - La aplicación puede consumir más memoria, lo que podría generar problemas de rendimiento.
-3. **¿Puedo usar Aspose.Slides para Java en una aplicación web?**
-   - Sí, se puede integrar en aplicaciones del lado del servidor con la configuración adecuada.
-4. **¿Es posible automatizar la numeración de diapositivas en múltiples presentaciones?**
-   - ¡Por supuesto! Puedes iterar por varios archivos y aplicar la misma lógica programáticamente.
-5. **¿Cuáles son algunas prácticas recomendadas para manejar archivos de presentación grandes?**
-   - Considere procesar las diapositivas en lotes y desechar los objetos rápidamente.
+
+**¿Cómo puedo establecer un número de diapositiva inicial diferente para presentaciones específicas?**  
+Usar `setFirstSlideNumber(int)` con el valor deseado antes de guardar la presentación.
+
+**¿Qué sucede si olvido desechar el objeto Presentación?**  
+La aplicación puede consumir más memoria, lo que podría generar problemas de rendimiento.
+
+**¿Puedo usar Aspose.Slides para Java en una aplicación web?**  
+Sí, se puede integrar en aplicaciones del lado del servidor con la configuración adecuada.
+
+**¿Es posible automatizar la numeración de diapositivas en múltiples presentaciones?**  
+¡Por supuesto! Puedes iterar por varios archivos y aplicar la misma lógica programáticamente.
+
+**¿Cuáles son algunas prácticas recomendadas para manejar archivos de presentación grandes?**  
+Considere procesar las diapositivas en lotes y desechar los objetos rápidamente.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

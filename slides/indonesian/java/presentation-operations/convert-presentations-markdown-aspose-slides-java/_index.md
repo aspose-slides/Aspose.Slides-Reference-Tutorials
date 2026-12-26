@@ -156,16 +156,20 @@ Untuk memperdalam keahlian Anda, pertimbangkan untuk menjelajahi fitur tambahan 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi presentasi dari format selain PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format seperti PPT dan PDF untuk konversi.
-2. **Bagaimana jika Markdown hasil konversi saya tidak terlihat benar?**
-   - Periksa pengaturan ekspor Anda dan pastikan Anda telah memilih yang benar `MarkdownExportType`.
-3. **Bagaimana cara menangani presentasi besar selama konversi?**
-   - Pertimbangkan untuk membagi presentasi atau menambah alokasi memori JVM.
-4. **Bisakah metode ini diotomatisasi dalam jalur CI/CD?**
-   - Tentu saja! Aspose.Slides dapat diintegrasikan ke dalam skrip build untuk otomatisasi.
-5. **Apakah ada dukungan jika saya mengalami masalah?**
-   - Ya, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**Bisakah saya mengonversi presentasi dari format selain PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format seperti PPT dan PDF untuk konversi.
+
+**Bagaimana jika Markdown hasil konversi saya tidak terlihat benar?**  
+Periksa pengaturan ekspor Anda dan pastikan Anda telah memilih yang benar `MarkdownExportType`.
+
+**Bagaimana cara menangani presentasi besar selama konversi?**  
+Pertimbangkan untuk membagi presentasi atau menambah alokasi memori JVM.
+
+**Bisakah metode ini diotomatisasi dalam jalur CI/CD?**  
+Tentu saja! Aspose.Slides dapat diintegrasikan ke dalam skrip build untuk otomatisasi.
+
+**Apakah ada dukungan jika saya mengalami masalah?**  
+Ya, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi referensi API terperinci di [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/).

@@ -138,16 +138,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập và l
 Bạn đã sẵn sàng nâng cao kỹ năng quản lý bài thuyết trình của mình chưa? Hãy bắt đầu áp dụng các kỹ thuật này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập số trang chiếu bắt đầu khác nhau cho các bài thuyết trình cụ thể?**
-   - Sử dụng `setFirstSlideNumber(int)` với giá trị mong muốn trước khi lưu bản trình bày.
-2. **Điều gì xảy ra nếu tôi quên xóa đối tượng Presentation?**
-   - Ứng dụng có thể chiếm nhiều bộ nhớ hơn, có khả năng dẫn đến các vấn đề về hiệu suất.
-3. **Tôi có thể sử dụng Aspose.Slides cho Java trong ứng dụng web không?**
-   - Có, nó có thể được tích hợp vào các ứng dụng phía máy chủ khi được thiết lập phù hợp.
-4. **Có thể tự động đánh số trang chiếu trên nhiều bài thuyết trình không?**
-   - Chắc chắn rồi! Bạn có thể lặp lại qua nhiều tệp và áp dụng cùng một logic theo chương trình.
-5. **Một số biện pháp tốt nhất để xử lý các tệp thuyết trình lớn là gì?**
-   - Hãy cân nhắc xử lý các slide theo từng đợt và loại bỏ các vật thể ngay lập tức.
+
+**Làm thế nào để thiết lập số trang chiếu bắt đầu khác nhau cho các bài thuyết trình cụ thể?**  
+Sử dụng `setFirstSlideNumber(int)` với giá trị mong muốn trước khi lưu bản trình bày.
+
+**Điều gì xảy ra nếu tôi quên xóa đối tượng Presentation?**  
+Ứng dụng có thể chiếm nhiều bộ nhớ hơn, có khả năng dẫn đến các vấn đề về hiệu suất.
+
+**Tôi có thể sử dụng Aspose.Slides cho Java trong ứng dụng web không?**  
+Có, nó có thể được tích hợp vào các ứng dụng phía máy chủ khi được thiết lập phù hợp.
+
+**Có thể tự động đánh số trang chiếu trên nhiều bài thuyết trình không?**  
+Chắc chắn rồi! Bạn có thể lặp lại qua nhiều tệp và áp dụng cùng một logic theo chương trình.
+
+**Một số biện pháp tốt nhất để xử lý các tệp thuyết trình lớn là gì?**  
+Hãy cân nhắc xử lý các slide theo từng đợt và loại bỏ các vật thể ngay lập tức.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -151,20 +151,20 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini hari ini dan lihat bagaima
 
 ## Bagian FAQ (H2)
 
-1. **Untuk apa Aspose.Slides Python digunakan?** 
-   Ini adalah pustaka untuk menangani presentasi PowerPoint secara terprogram dalam Python, sempurna untuk tugas-tugas otomatisasi.
+**Untuk apa Aspose.Slides Python digunakan?**  
+Ini adalah pustaka untuk menangani presentasi PowerPoint secara terprogram dalam Python, sempurna untuk tugas-tugas otomatisasi.
 
-2. **Bisakah saya mengekspor beberapa slide sekaligus?**
-   Ya, Anda dapat mengulangi slide dan menerapkan proses konversi teks ke HTML yang sama pada setiap slide.
+**Bisakah saya mengekspor beberapa slide sekaligus?**  
+Ya, Anda dapat mengulangi slide dan menerapkan proses konversi teks ke HTML yang sama pada setiap slide.
 
-3. **Apakah Aspose.Slides gratis untuk digunakan?**
-   Tersedia uji coba gratis, tetapi lisensi diperlukan untuk penggunaan komersial atau jangka panjang.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Tersedia uji coba gratis, tetapi lisensi diperlukan untuk penggunaan komersial atau jangka panjang.
 
-4. **Format apa yang dapat saya ubah dari konten PowerPoint menggunakan Aspose?**
-   Selain HTML, Anda dapat mengekspor ke PDF, gambar, dan banyak lagi.
+**Format apa yang dapat saya ubah dari konten PowerPoint menggunakan Aspose?**  
+Selain HTML, Anda dapat mengekspor ke PDF, gambar, dan banyak lagi.
 
-5. **Bagaimana cara menangani kesalahan selama konversi?**
-   Terapkan blok try-except di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Terapkan blok try-except di sekitar kode Anda untuk mengelola pengecualian dengan baik.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

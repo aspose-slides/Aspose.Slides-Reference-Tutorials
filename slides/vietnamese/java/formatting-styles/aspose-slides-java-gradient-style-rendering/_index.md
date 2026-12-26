@@ -134,16 +134,20 @@ Trong hướng dẫn này, bạn đã học cách tạo slide PowerPoint với c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Bạn có thể cài đặt thông qua Maven hoặc Gradle hoặc tải xuống JAR trực tiếp từ trang web Aspose.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-3. **Lợi ích của việc sử dụng kiểu chuyển màu trong bài thuyết trình là gì?**
-   - Kiểu chuyển màu tăng thêm sự thú vị và tính chuyên nghiệp cho slide của bạn.
-4. **Làm thế nào để khắc phục sự cố kết xuất?**
-   - Đảm bảo tất cả các phụ thuộc được cấu hình đúng và đường dẫn chính xác.
-5. **Aspose.Slides có tương thích với các ngôn ngữ lập trình khác không?**
-   - Có, nó có sẵn cho .NET, C++, PHP, Python và nhiều ngôn ngữ khác.
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Bạn có thể cài đặt thông qua Maven hoặc Gradle hoặc tải xuống JAR trực tiếp từ trang web Aspose.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Lợi ích của việc sử dụng kiểu chuyển màu trong bài thuyết trình là gì?**  
+Kiểu chuyển màu tăng thêm sự thú vị và tính chuyên nghiệp cho slide của bạn.
+
+**Làm thế nào để khắc phục sự cố kết xuất?**  
+Đảm bảo tất cả các phụ thuộc được cấu hình đúng và đường dẫn chính xác.
+
+**Aspose.Slides có tương thích với các ngôn ngữ lập trình khác không?**  
+Có, nó có sẵn cho .NET, C++, PHP, Python và nhiều ngôn ngữ khác.
 
 ## Tài nguyên
 

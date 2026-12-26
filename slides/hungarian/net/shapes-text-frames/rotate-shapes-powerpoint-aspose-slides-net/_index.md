@@ -134,20 +134,20 @@ A következő lépések közé tartozik az Aspose.Slides kiterjedt funkcióinak 
 
 ## GYIK szekció
 
-1. **Elforgathatok téglalapokon kívül más alakzatokat is?**
-   Igen, ugyanazt az elforgatási logikát alkalmazza az Aspose.Slides által támogatott összes automatikus alakzatra.
+**Elforgathatok téglalapokon kívül más alakzatokat is?**  
+Igen, ugyanazt az elforgatási logikát alkalmazza az Aspose.Slides által támogatott összes automatikus alakzatra.
 
-2. **Mi van, ha a prezentációs fájlom nem mentődik el megfelelően?**
-   Győződjön meg arról, hogy az Ön `dataDir` az útvonal helyes és járható.
+**Mi van, ha a prezentációs fájlom nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy az Ön `dataDir` az útvonal helyes és járható.
 
-3. **Hogyan tudok egy alakzatot tetszőleges szögben elforgatni?**
-   Állítsa be a `Rotation` tulajdonságot bármely kívánt fokban megadott értékre.
+**Hogyan tudok egy alakzatot tetszőleges szögben elforgatni?**  
+Állítsa be a `Rotation` tulajdonságot bármely kívánt fokban megadott értékre.
 
-4. **Alkalmas az Aspose.Slides for .NET nagyméretű prezentációkhoz?**
-   Igen, de vegye figyelembe a korábban említett teljesítményoptimalizálási technikákat.
+**Alkalmas az Aspose.Slides for .NET nagyméretű prezentációkhoz?**  
+Igen, de vegye figyelembe a korábban említett teljesítményoptimalizálási technikákat.
 
-5. **Milyen alternatívái vannak az Aspose.Slides-nek?**
-   Az olyan könyvtárak, mint az OpenXML SDK vagy a Microsoft Interop, különböző megközelítésekkel és beállításokkal is képesek PowerPoint-fájlokat manipulálni.
+**Milyen alternatívái vannak az Aspose.Slides-nek?**  
+Az olyan könyvtárak, mint az OpenXML SDK vagy a Microsoft Interop, különböző megközelítésekkel és beállításokkal is képesek PowerPoint-fájlokat manipulálni.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

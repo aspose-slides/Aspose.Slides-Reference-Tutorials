@@ -148,20 +148,20 @@ def create_histogram_chart():
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 从命令行。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 从命令行。
 
-2. **我可以手动自定义直方图箱吗？**
-   - 是的，通过修改脚本中的数据点和箱配置。
+**我可以手动自定义直方图箱吗？**  
+是的，通过修改脚本中的数据点和箱配置。
 
-3. **是否可以将演示文稿保存为 PPTX 以外的格式？**
-   - Aspose.Slides 支持多种导出格式；请参阅 [文档](https://reference.aspose.com/slides/python-net/) 了解详情。
+**是否可以将演示文稿保存为 PPTX 以外的格式？**  
+Aspose.Slides 支持多种导出格式；请参阅 [文档](https://reference.aspose.com/slides/python-net/) 了解详情。
 
-4. **如果我在安装过程中遇到错误怎么办？**
-   - 验证你的 Python 环境和依赖项是否已正确设置。检查 pip 安装的网络设置。
+**如果我在安装过程中遇到错误怎么办？**  
+验证你的 Python 环境和依赖项是否已正确设置。检查 pip 安装的网络设置。
 
-5. **如何处理直方图中的大型数据集？**
-   - 通过过滤不必要的点或尽可能聚合数据，在绘图之前优化数据。
+**如何处理直方图中的大型数据集？**  
+通过过滤不必要的点或尽可能聚合数据，在绘图之前优化数据。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

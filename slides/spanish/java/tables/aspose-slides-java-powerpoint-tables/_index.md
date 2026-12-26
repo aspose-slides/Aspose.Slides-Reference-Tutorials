@@ -181,14 +181,17 @@ Experimente con diferentes estilos y diseños de tablas, integre gráficos en su
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una biblioteca para crear, modificar y convertir presentaciones mediante programación en Java.
-2. **¿Cómo instalo Aspose.Slides usando Maven?**
-   - Agregue el fragmento de dependencia dado a su `pom.xml`.
-3. **¿Puedo cambiar los colores del borde que no sean rojo?**
-   - Sí, usar `setColor()` con cualquier valor de color deseado.
-4. **¿Cuáles son algunos usos comunes para fusionar celdas en una tabla?**
-   - La fusión de celdas es útil para crear encabezados o combinar información en múltiples columnas/filas.
+**¿Qué es Aspose.Slides para Java?**  
+Una biblioteca para crear, modificar y convertir presentaciones mediante programación en Java.
+
+**¿Cómo instalo Aspose.Slides usando Maven?**  
+Agregue el fragmento de dependencia dado a su `pom.xml`.
+
+**¿Puedo cambiar los colores del borde que no sean rojo?**  
+Sí, usar `setColor()` con cualquier valor de color deseado.
+
+**¿Cuáles son algunos usos comunes para fusionar celdas en una tabla?**  
+La fusión de celdas es útil para crear encabezados o combinar información en múltiples columnas/filas.
 
 ## Recomendaciones de palabras clave
 - "Aspose.Slides para Java"

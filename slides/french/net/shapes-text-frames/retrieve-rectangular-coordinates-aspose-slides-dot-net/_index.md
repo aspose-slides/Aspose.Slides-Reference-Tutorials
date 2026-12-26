@@ -108,16 +108,21 @@ Dans ce tutoriel, vous avez appris à récupérer les coordonnées rectangulaire
 Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnalités d’Aspose.Slides, telles que la manipulation de formes ou l’intégration avec des solutions de stockage cloud pour une meilleure automatisation du flux de travail.
 
 ## Section FAQ
-1. **Quel est le cas d’utilisation principal pour la récupération des coordonnées de paragraphe ?**
-   - Pour obtenir un placement précis du texte dans la génération et la personnalisation automatisées de PowerPoint.
-2. **Cette fonctionnalité peut-elle être utilisée avec des versions plus anciennes d'Aspose.Slides ?**
-   - Ce tutoriel utilise la version 21.10 ou ultérieure ; vérifiez la compatibilité si vous utilisez une version antérieure.
-3. **Comment gérer plusieurs paragraphes dans une seule forme ?**
-   - Itérer sur le `textFrame.Paragraphs` collecte et appliquer les `GetRect()` méthode pour chaque paragraphe.
-4. **Que dois-je faire si les coordonnées de mon texte ne sont pas exactes ?**
-   - Vérifiez que vos index de diapositives, vos index de formes et vos méthodes d’accès aux paragraphes sont correctement implémentés.
-5. **Existe-t-il des limitations lors de la récupération des coordonnées de paragraphe ?**
-   - Assurez-vous que votre présentation n’est pas corrompue et que toutes les diapositives contiennent les formes attendues avec des cadres de texte.
+
+**Quel est le cas d’utilisation principal pour la récupération des coordonnées de paragraphe ?**  
+Pour obtenir un placement précis du texte dans la génération et la personnalisation automatisées de PowerPoint.
+
+**Cette fonctionnalité peut-elle être utilisée avec des versions plus anciennes d'Aspose.Slides ?**  
+Ce tutoriel utilise la version 21.10 ou ultérieure ; vérifiez la compatibilité si vous utilisez une version antérieure.
+
+**Comment gérer plusieurs paragraphes dans une seule forme ?**  
+Itérer sur le `textFrame.Paragraphs` collecte et appliquer les `GetRect()` méthode pour chaque paragraphe.
+
+**Que dois-je faire si les coordonnées de mon texte ne sont pas exactes ?**  
+Vérifiez que vos index de diapositives, vos index de formes et vos méthodes d’accès aux paragraphes sont correctement implémentés.
+
+**Existe-t-il des limitations lors de la récupération des coordonnées de paragraphe ?**  
+Assurez-vous que votre présentation n’est pas corrompue et que toutes les diapositives contiennent les formes attendues avec des cadres de texte.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

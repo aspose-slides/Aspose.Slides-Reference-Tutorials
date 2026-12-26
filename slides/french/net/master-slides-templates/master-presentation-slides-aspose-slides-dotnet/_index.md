@@ -160,16 +160,21 @@ Vous disposez désormais des connaissances nécessaires pour créer des diaposit
 Et ensuite ? Essayez d'étendre cette fonctionnalité en ajoutant des mises en page de diapositives plus complexes ou en intégrant la saisie utilisateur pour la création de contenu dynamique.
 
 ## Section FAQ
-1. **Comment gérer efficacement les fichiers de présentation volumineux ?**
-   - Utilisez des techniques de gestion de la mémoire telles que la suppression d’objets pour optimiser les performances.
-2. **Puis-je personnaliser davantage l’apparence de mes diapositives ?**
-   - Oui, explorez les options de formatage supplémentaires dans la documentation d'Aspose.Slides.
-3. **Est-il possible d'exporter des présentations vers d'autres formats ?**
-   - Absolument ! Découvrez [Options d'exportation Aspose.Slides](https://reference.aspose.com/slides/net/).
-4. **Où puis-je trouver plus d’exemples et de tutoriels ?**
-   - Visitez la documentation Aspose à l'adresse [Documentation](https://reference.aspose.com/slides/net/).
-5. **Que faire si je rencontre une erreur lors de l’enregistrement d’une présentation ?**
-   - Assurez-vous que votre répertoire de documents est correctement configuré et accessible en écriture.
+
+**Comment gérer efficacement les fichiers de présentation volumineux ?**  
+Utilisez des techniques de gestion de la mémoire telles que la suppression d’objets pour optimiser les performances.
+
+**Puis-je personnaliser davantage l’apparence de mes diapositives ?**  
+Oui, explorez les options de formatage supplémentaires dans la documentation d'Aspose.Slides.
+
+**Est-il possible d'exporter des présentations vers d'autres formats ?**  
+Absolument ! Découvrez [Options d'exportation Aspose.Slides](https://reference.aspose.com/slides/net/).
+
+**Où puis-je trouver plus d’exemples et de tutoriels ?**  
+Visitez la documentation Aspose à l'adresse [Documentation](https://reference.aspose.com/slides/net/).
+
+**Que faire si je rencontre une erreur lors de l’enregistrement d’une présentation ?**  
+Assurez-vous que votre répertoire de documents est correctement configuré et accessible en écriture.
 
 ## Ressources
 - **[Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)**

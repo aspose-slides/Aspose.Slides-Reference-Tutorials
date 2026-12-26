@@ -162,16 +162,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı ve bu konudaki deneyi
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için kullanılan bir .NET kütüphanesidir.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, lisans satın almadan önce özellikleri test edebilmeniz için ücretsiz deneme sürümü mevcuttur.
-3. **Sadece tek tek slaytlardaki altbilgileri güncellemek mümkün mü?**
-   - Evet, her slayta ayrı ayrı erişerek `Slide` nesne ve altbilgi metnini kullanarak ayarlama `HeaderFooterManager`.
-4. **Sunumumdaki çeşitli bölümlere farklı başlıklar nasıl uygulayabilirim?**
-   - Her bölüm için ayrı ana slaytlar oluşturun ve başlık ayarlarını özelleştirin.
-5. **Aspose.Slides animasyonlar gibi diğer PowerPoint öğelerini de işleyebilir mi?**
-   - Evet, Aspose.Slides animasyonlar ve multimedya içerikleri de dahil olmak üzere sunumlarınızı yönetmek için kapsamlı destek sağlar.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için kullanılan bir .NET kütüphanesidir.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, lisans satın almadan önce özellikleri test edebilmeniz için ücretsiz deneme sürümü mevcuttur.
+
+**Sadece tek tek slaytlardaki altbilgileri güncellemek mümkün mü?**  
+Evet, her slayta ayrı ayrı erişerek `Slide` nesne ve altbilgi metnini kullanarak ayarlama `HeaderFooterManager`.
+
+**Sunumumdaki çeşitli bölümlere farklı başlıklar nasıl uygulayabilirim?**  
+Her bölüm için ayrı ana slaytlar oluşturun ve başlık ayarlarını özelleştirin.
+
+**Aspose.Slides animasyonlar gibi diğer PowerPoint öğelerini de işleyebilir mi?**  
+Evet, Aspose.Slides animasyonlar ve multimedya içerikleri de dahil olmak üzere sunumlarınızı yönetmek için kapsamlı destek sağlar.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

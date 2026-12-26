@@ -157,16 +157,20 @@ Sebagai langkah berikutnya, cobalah bereksperimen dengan presentasi yang berbeda
 
 ## Bagian FAQ
 
-1. **Bagaimana jika jalur keluaran saya tidak ada?**
-   - Pastikan direktori tersebut ada sebelum menjalankan skrip, atau ubah kode untuk membuat direktori secara dinamis.
-2. **Bisakah saya mengonversi file PPT menjadi PPTX?**
-   - Ya, Aspose.Slides mendukung berbagai format PowerPoint; pastikan Anda menyediakan file yang kompatibel.
-3. **Bagaimana cara menangani slide dengan animasi yang rumit?**
-   - Markdown memiliki keterbatasan pada animasi; fokus pada ekspor konten statis untuk akurasi.
-4. **Apa praktik terbaik untuk mengelola presentasi besar?**
-   - Pertimbangkan untuk memecahnya menjadi segmen yang lebih kecil atau mengoptimalkan gambar slide untuk mengurangi ukuran dan waktu pemrosesan.
-5. **Apakah ada masalah kompatibilitas di berbagai platform?**
-   - Aspose.Slides bersifat lintas platform; namun, selalu uji output Anda pada lingkungan target untuk memastikan konsistensi.
+**Bagaimana jika jalur keluaran saya tidak ada?**  
+Pastikan direktori tersebut ada sebelum menjalankan skrip, atau ubah kode untuk membuat direktori secara dinamis.
+
+**Bisakah saya mengonversi file PPT menjadi PPTX?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint; pastikan Anda menyediakan file yang kompatibel.
+
+**Bagaimana cara menangani slide dengan animasi yang rumit?**  
+Markdown memiliki keterbatasan pada animasi; fokus pada ekspor konten statis untuk akurasi.
+
+**Apa praktik terbaik untuk mengelola presentasi besar?**  
+Pertimbangkan untuk memecahnya menjadi segmen yang lebih kecil atau mengoptimalkan gambar slide untuk mengurangi ukuran dan waktu pemrosesan.
+
+**Apakah ada masalah kompatibilitas di berbagai platform?**  
+Aspose.Slides bersifat lintas platform; namun, selalu uji output Anda pada lingkungan target untuk memastikan konsistensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

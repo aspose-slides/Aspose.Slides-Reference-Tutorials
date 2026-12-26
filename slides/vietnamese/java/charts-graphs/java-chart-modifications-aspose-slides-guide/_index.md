@@ -134,16 +134,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sửa đổi 
 **Các bước tiếp theo**:Hãy thử áp dụng những sửa đổi này cho các loại biểu đồ khác nhau và khám phá các tùy chọn tùy chỉnh mở rộng có sẵn với Aspose.Slides.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý việc cấp phép sử dụng lâu dài như thế nào?**
-   - Nộp đơn xin giấy phép tạm thời hoặc mua đăng ký qua [Trang web của Aspose](https://purchase.aspose.com/buy).
-2. **Tôi có thể sửa đổi nhiều biểu đồ trong một bài thuyết trình không?**
-   - Có, di chuyển qua các slide và hình dạng để truy cập tất cả biểu đồ.
-3. **Nếu dữ liệu biểu đồ của tôi vượt quá số hàng có sẵn trong bảng tính thì sao?**
-   - Đảm bảo sổ làm việc của bạn đủ lớn hoặc tăng kích thước một cách linh hoạt trước khi cập nhật giá trị.
-4. **Làm thế nào để tôi có thể khắc phục sự cố khi cài đặt Aspose.Slides?**
-   - Kiểm tra [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để biết các giải pháp và mẹo thông dụng.
-5. **Có cách nào để tự động sửa đổi biểu đồ trong các bài thuyết trình hàng loạt không?**
-   - Có, hãy sử dụng tập lệnh để lặp lại các tệp trình bày bằng cách áp dụng những sửa đổi tương tự.
+
+**Tôi phải xử lý việc cấp phép sử dụng lâu dài như thế nào?**  
+Nộp đơn xin giấy phép tạm thời hoặc mua đăng ký qua [Trang web của Aspose](https://purchase.aspose.com/buy).
+
+**Tôi có thể sửa đổi nhiều biểu đồ trong một bài thuyết trình không?**  
+Có, di chuyển qua các slide và hình dạng để truy cập tất cả biểu đồ.
+
+**Nếu dữ liệu biểu đồ của tôi vượt quá số hàng có sẵn trong bảng tính thì sao?**  
+Đảm bảo sổ làm việc của bạn đủ lớn hoặc tăng kích thước một cách linh hoạt trước khi cập nhật giá trị.
+
+**Làm thế nào để tôi có thể khắc phục sự cố khi cài đặt Aspose.Slides?**  
+Kiểm tra [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để biết các giải pháp và mẹo thông dụng.
+
+**Có cách nào để tự động sửa đổi biểu đồ trong các bài thuyết trình hàng loạt không?**  
+Có, hãy sử dụng tập lệnh để lặp lại các tệp trình bày bằng cách áp dụng những sửa đổi tương tự.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

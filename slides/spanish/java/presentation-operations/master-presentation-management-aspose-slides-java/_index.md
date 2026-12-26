@@ -150,16 +150,21 @@ Al dominar estas funciones, podrá mejorar sus aplicaciones Java con potentes fu
 - Explore otros productos de Aspose que complementen las necesidades de su negocio.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice el uso de la memoria eliminando `Presentation` objetos con prontitud y procesando diapositivas en lotes.
-2. **¿Puedo usar Aspose.Slides con aplicaciones web Java?**
-   - Sí, es totalmente compatible con entornos web. Asegúrese de que su servidor tenga recursos suficientes para gestionar los archivos de presentación.
-3. **¿Cuáles son las limitaciones de la versión de prueba gratuita?**
-   - La prueba gratuita generalmente incluye marca de agua y un número limitado de operaciones por documento.
-4. **¿Cómo actualizo las miniaturas de manera eficiente?**
-   - Usar `setRefreshThumbnail(true)` sólo cuando sea necesario, ya que actualizar las miniaturas puede consumir muchos recursos.
-5. **¿Existen métodos alternativos para limpiar diapositivas además de eliminar formas?**
-   - Si bien borrar formas es sencillo, también puedes reemplazar o modificar elementos individuales mediante programación para obtener un control más granular.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice el uso de la memoria eliminando `Presentation` objetos con prontitud y procesando diapositivas en lotes.
+
+**¿Puedo usar Aspose.Slides con aplicaciones web Java?**  
+Sí, es totalmente compatible con entornos web. Asegúrese de que su servidor tenga recursos suficientes para gestionar los archivos de presentación.
+
+**¿Cuáles son las limitaciones de la versión de prueba gratuita?**  
+La prueba gratuita generalmente incluye marca de agua y un número limitado de operaciones por documento.
+
+**¿Cómo actualizo las miniaturas de manera eficiente?**  
+Usar `setRefreshThumbnail(true)` sólo cuando sea necesario, ya que actualizar las miniaturas puede consumir muchos recursos.
+
+**¿Existen métodos alternativos para limpiar diapositivas además de eliminar formas?**  
+Si bien borrar formas es sencillo, también puedes reemplazar o modificar elementos individuales mediante programación para obtener un control más granular.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -140,16 +140,20 @@ Anda kini telah menguasai pengaturan ukuran slide presentasi dan konfigurasi ops
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan slide saya pas secara sempurna di A4?**
-   - Menggunakan `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` untuk menyesuaikan ukuran slide secara otomatis.
-2. **Bisakah saya mengekspor presentasi sebagai PDF resolusi tinggi?**
-   - Ya, dengan mengatur `SufficientResolution` properti di `PdfOptions`.
-3. **Apa itu uji coba gratis Aspose.Slides untuk .NET?**
-   - Memungkinkan Anda mengevaluasi fitur sebelum membeli.
-4. **Bagaimana cara mengelola file besar secara efisien dengan Aspose.Slides?**
-   - Buang objek dengan benar dan hindari memuat beberapa presentasi besar secara bersamaan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan tutorial yang lengkap.
+**Bagaimana cara memastikan slide saya pas secara sempurna di A4?**  
+Menggunakan `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` untuk menyesuaikan ukuran slide secara otomatis.
+
+**Bisakah saya mengekspor presentasi sebagai PDF resolusi tinggi?**  
+Ya, dengan mengatur `SufficientResolution` properti di `PdfOptions`.
+
+**Apa itu uji coba gratis Aspose.Slides untuk .NET?**  
+Memungkinkan Anda mengevaluasi fitur sebelum membeli.
+
+**Bagaimana cara mengelola file besar secara efisien dengan Aspose.Slides?**  
+Buang objek dengan benar dan hindari memuat beberapa presentasi besar secara bersamaan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan tutorial yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumen Aspose Slides .NET](https://reference.aspose.com/slides/net/)

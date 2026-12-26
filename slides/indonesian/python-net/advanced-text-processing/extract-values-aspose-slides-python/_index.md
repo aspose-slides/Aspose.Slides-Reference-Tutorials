@@ -123,16 +123,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu "Aspose.Slides Python"?**
-   - Pustaka yang hebat untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara menangani banyak slide?**
-   - Ulangi terus `pres.slides` untuk mengakses setiap slide satu per satu.
-3. **Bisakah saya mengekstrak nilai dari semua bingkai teks dalam presentasi?**
-   - Ya, ulangi lagi `pres.slides[].shapes[]` untuk menjangkau setiap bentuk dan memeriksa properti bingkai teks.
-4. **Apa kegunaan nilai efektif?**
-   - Mereka membantu menentukan gaya akhir yang diterapkan, penting untuk memastikan pemformatan yang konsisten.
-5. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Versi uji coba tersedia; fungsionalitas penuh memerlukan lisensi yang dibeli atau izin sementara.
+**Apa itu "Aspose.Slides Python"?**  
+Pustaka yang hebat untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara menangani banyak slide?**  
+Ulangi terus `pres.slides` untuk mengakses setiap slide satu per satu.
+
+**Bisakah saya mengekstrak nilai dari semua bingkai teks dalam presentasi?**  
+Ya, ulangi lagi `pres.slides[].shapes[]` untuk menjangkau setiap bentuk dan memeriksa properti bingkai teks.
+
+**Apa kegunaan nilai efektif?**  
+Mereka membantu menentukan gaya akhir yang diterapkan, penting untuk memastikan pemformatan yang konsisten.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Versi uji coba tersedia; fungsionalitas penuh memerlukan lisensi yang dibeli atau izin sementara.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

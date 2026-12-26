@@ -138,20 +138,20 @@ Sekarang, Anda seharusnya sudah merasa nyaman mengubah warna kategori bagan dala
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka .NET untuk membuat, mengedit, dan mengonversi file PowerPoint secara terprogram.
+**Apa itu Aspose.Slides?**  
+Pustaka .NET untuk membuat, mengedit, dan mengonversi file PowerPoint secara terprogram.
 
-2. **Bisakah saya mengubah warna beberapa titik data sekaligus?**
-   - Ya, ulangi melalui titik data untuk menerapkan perubahan warna dalam satu lingkaran.
+**Bisakah saya mengubah warna beberapa titik data sekaligus?**  
+Ya, ulangi melalui titik data untuk menerapkan perubahan warna dalam satu lingkaran.
 
-3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**
-   - Uji coba gratis tersedia; namun, fitur lanjutan memerlukan pembelian lisensi.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides?**  
+Uji coba gratis tersedia; namun, fitur lanjutan memerlukan pembelian lisensi.
 
-4. **Bagaimana cara menangani pengecualian saat memodifikasi bagan?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk mengelola kesalahan dengan baik.
+**Bagaimana cara menangani pengecualian saat memodifikasi bagan?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola kesalahan dengan baik.
 
-5. **Bisakah fitur ini digunakan untuk presentasi daring?**
-   - Ya, selama file presentasi dapat diakses di lingkungan aplikasi Anda.
+**Bisakah fitur ini digunakan untuk presentasi daring?**  
+Ya, selama file presentasi dapat diakses di lingkungan aplikasi Anda.
 
 ## Sumber daya
 

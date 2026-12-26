@@ -173,20 +173,20 @@ Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u zich verdiepen
 
 ## FAQ-sectie
 
-1. **Hoe krijg ik een tijdelijke licentie voor alle Aspose.Slides-functionaliteit?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
+**Hoe krijg ik een tijdelijke licentie voor alle Aspose.Slides-functionaliteit?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
 
-2. **Kan ik andere geometrische vormen gebruiken met Aspose.Slides?**
-   - Ja, u kunt paden voor elke aangepaste vorm berekenen en deze op vergelijkbare wijze integreren.
+**Kan ik andere geometrische vormen gebruiken met Aspose.Slides?**  
+Ja, u kunt paden voor elke aangepaste vorm berekenen en deze op vergelijkbare wijze integreren.
 
-3. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**
-   - Controleer de bestandsrechten en zorg dat het pad naar de uitvoermap correct is.
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Controleer de bestandsrechten en zorg dat het pad naar de uitvoermap correct is.
 
-4. **Is Python de enige taal die Aspose.Slides ondersteunt?**
-   - Nee, het ondersteunt verschillende talen, waaronder C#, Java en andere.
+**Is Python de enige taal die Aspose.Slides ondersteunt?**  
+Nee, het ondersteunt verschillende talen, waaronder C#, Java en andere.
 
-5. **Waar kan ik meer informatie vinden of vragen stellen over Aspose.Slides?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/slides/python-net/) voor gedetailleerde gidsen en de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp van de gemeenschap.
+**Waar kan ik meer informatie vinden of vragen stellen over Aspose.Slides?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/slides/python-net/) voor gedetailleerde gidsen en de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp van de gemeenschap.
 
 ## Bronnen
 

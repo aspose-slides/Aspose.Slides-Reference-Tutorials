@@ -95,16 +95,22 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những mẹo sau:
 Bằng cách thiết lập góc xoay của tiêu đề trục biểu đồ bằng Aspose.Slides cho .NET, bạn có thể cải thiện đáng kể độ rõ nét và tính thẩm mỹ của bài thuyết trình. Tính năng này chỉ là một phần trong các tùy chọn tùy chỉnh mạnh mẽ có sẵn với Aspose.Slides. Khám phá thêm để khám phá thêm các tính năng nâng cao!
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này trong dự án thuyết trình tiếp theo của bạn và xem nó cải thiện khả năng kể chuyện dữ liệu của bạn như thế nào.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI như được hiển thị ở trên.
-2. **Tôi có thể xoay cả hai tiêu đề trục cùng lúc không?**
-   - Có, áp dụng phương pháp tương tự cho tiêu đề trục ngang.
-3. **Phải làm sao nếu biểu đồ của tôi không cập nhật sau khi thay đổi cài đặt?**
-   - Đảm bảo bạn lưu bản trình bày của mình và kiểm tra xem có lỗi cú pháp nào trong mã không.
-4. **Có giới hạn nào về mức độ xoay tiêu đề trục không?**
-   - Góc quay dao động từ -180 đến 180 độ.
-5. **Tôi có thể tìm thêm tài nguyên về tùy chỉnh Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và ví dụ.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI như được hiển thị ở trên.
+
+**Tôi có thể xoay cả hai tiêu đề trục cùng lúc không?**  
+Có, áp dụng phương pháp tương tự cho tiêu đề trục ngang.
+
+**Phải làm sao nếu biểu đồ của tôi không cập nhật sau khi thay đổi cài đặt?**  
+Đảm bảo bạn lưu bản trình bày của mình và kiểm tra xem có lỗi cú pháp nào trong mã không.
+
+**Có giới hạn nào về mức độ xoay tiêu đề trục không?**  
+Góc quay dao động từ -180 đến 180 độ.
+
+**Tôi có thể tìm thêm tài nguyên về tùy chỉnh Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để biết hướng dẫn chi tiết và ví dụ.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Aspose phát hành](https://releases.aspose.com/slides/net/)

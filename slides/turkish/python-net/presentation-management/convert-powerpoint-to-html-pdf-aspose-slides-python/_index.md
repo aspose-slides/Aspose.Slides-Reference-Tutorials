@@ -159,16 +159,20 @@ Sonraki adımlar arasında Aspose.Slides tarafından sağlanan diğer işlevleri
 
 ## SSS Bölümü
 
-1. **Dönüştürme sırasında büyük sunumları nasıl yönetirim?**
-   - Gerekiyorsa kalite ayarlarını düzenlemeyi ve slaytları daha küçük gruplara ayırmayı düşünün.
-2. **HTML çıktılarının görünümünü özelleştirebilir miyim?**
-   - Evet, ilk dönüştürmeden sonra CSS kullanarak HTML'nizi daha da biçimlendirin.
-3. **Ya PDF dönüştürmem yavaşsa?**
-   - Dönüştürmeden önce sistem performans ölçümlerini kontrol edin ve sunum dosya boyutunu optimize etmeyi düşünün.
-4. **Birden fazla sunumu aynı anda toplu olarak işlemenin bir yolu var mı?**
-   - Bir dizindeki dosyalar arasında döngü oluşturarak her biri için aynı dönüştürme mantığını programlı olarak uygulayın.
-5. **Aspose.Slides ile ilgili lisans sorunlarını nasıl giderebilirim?**
-   - Lisans dosyanızın yukarıda gösterildiği gibi doğru şekilde belirtildiğinden ve yüklendiğinden emin olun.
+**Dönüştürme sırasında büyük sunumları nasıl yönetirim?**  
+Gerekiyorsa kalite ayarlarını düzenlemeyi ve slaytları daha küçük gruplara ayırmayı düşünün.
+
+**HTML çıktılarının görünümünü özelleştirebilir miyim?**  
+Evet, ilk dönüştürmeden sonra CSS kullanarak HTML'nizi daha da biçimlendirin.
+
+**Ya PDF dönüştürmem yavaşsa?**  
+Dönüştürmeden önce sistem performans ölçümlerini kontrol edin ve sunum dosya boyutunu optimize etmeyi düşünün.
+
+**Birden fazla sunumu aynı anda toplu olarak işlemenin bir yolu var mı?**  
+Bir dizindeki dosyalar arasında döngü oluşturarak her biri için aynı dönüştürme mantığını programlı olarak uygulayın.
+
+**Aspose.Slides ile ilgili lisans sorunlarını nasıl giderebilirim?**  
+Lisans dosyanızın yukarıda gösterildiği gibi doğru şekilde belirtildiğinden ve yüklendiğinden emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazlasını keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -133,16 +133,21 @@ Hướng dẫn này cung cấp cho bạn kiến thức cần thiết để chuy�
 Sẵn sàng bắt đầu chuyển đổi các tệp của riêng bạn? Hãy dùng thử và khám phá tất cả những gì Aspose.Slides cung cấp!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
-2. **Có giới hạn số lượng slide tôi có thể chuyển đổi không?**
-   - Aspose.Slides không áp dụng bất kỳ giới hạn cụ thể nào khi chuyển đổi tệp thuyết trình.
-3. **Nếu môi trường Java của tôi không tương thích thì sao?**
-   - Đảm bảo phiên bản JDK của bạn khớp hoặc vượt quá yêu cầu của Aspose.Slides (JDK 16 trong ví dụ này).
-4. **Tôi phải xử lý lỗi chuyển đổi như thế nào?**
-   - Triển khai xử lý lỗi bằng cách sử dụng khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
-5. **Tính năng này có thể tích hợp vào ứng dụng web không?**
-   - Chắc chắn rồi! Aspose.Slides Java có thể được sử dụng trong logic phía máy chủ để tự động chuyển đổi bản trình bày trong các ứng dụng web.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
+
+**Có giới hạn số lượng slide tôi có thể chuyển đổi không?**  
+Aspose.Slides không áp dụng bất kỳ giới hạn cụ thể nào khi chuyển đổi tệp thuyết trình.
+
+**Nếu môi trường Java của tôi không tương thích thì sao?**  
+Đảm bảo phiên bản JDK của bạn khớp hoặc vượt quá yêu cầu của Aspose.Slides (JDK 16 trong ví dụ này).
+
+**Tôi phải xử lý lỗi chuyển đổi như thế nào?**  
+Triển khai xử lý lỗi bằng cách sử dụng khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
+
+**Tính năng này có thể tích hợp vào ứng dụng web không?**  
+Chắc chắn rồi! Aspose.Slides Java có thể được sử dụng trong logic phía máy chủ để tự động chuyển đổi bản trình bày trong các ứng dụng web.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

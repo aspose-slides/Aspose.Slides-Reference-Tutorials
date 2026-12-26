@@ -145,16 +145,21 @@ Die Beherrschung der normalen Ansichtszustandskonfiguration mit Aspose.Slides ve
 **Nächste Schritte:** Entdecken Sie weitere Anpassungsoptionen in Aspose.Slides oder integrieren Sie diese Techniken in Ihre vorhandenen Projekte, um die Benutzereinbindung und Übersichtlichkeit zu verbessern.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Benutzeroberfläche wie oben beschrieben.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Um alle Funktionen freizuschalten, können Sie eine temporäre oder kostenpflichtige Lizenz beantragen.
-3. **Welche Probleme treten häufig beim Konfigurieren von Ansichtseigenschaften auf?**
-   - Stellen Sie sicher, dass Ihr Präsentationspfad korrekt ist und entfernen Sie immer `Presentation` Objekte ordnungsgemäß, um Speicherlecks zu vermeiden.
-4. **Wie behebe ich Anzeigeprobleme in Präsentationen?**
-   - Überprüfen Sie die zum Anzeigen der Eigenschaften angewendeten Einstellungen noch einmal und testen Sie sie auf verschiedenen Geräten auf Konsistenz.
-5. **Kann Aspose.Slides in andere Systeme integriert werden?**
-   - Ja, es bietet umfangreiche APIs, die in Verbindung mit Datenbanken, Webdiensten oder benutzerdefinierten Anwendungen verwendet werden können.
+
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Benutzeroberfläche wie oben beschrieben.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Um alle Funktionen freizuschalten, können Sie eine temporäre oder kostenpflichtige Lizenz beantragen.
+
+**Welche Probleme treten häufig beim Konfigurieren von Ansichtseigenschaften auf?**  
+Stellen Sie sicher, dass Ihr Präsentationspfad korrekt ist und entfernen Sie immer `Presentation` Objekte ordnungsgemäß, um Speicherlecks zu vermeiden.
+
+**Wie behebe ich Anzeigeprobleme in Präsentationen?**  
+Überprüfen Sie die zum Anzeigen der Eigenschaften angewendeten Einstellungen noch einmal und testen Sie sie auf verschiedenen Geräten auf Konsistenz.
+
+**Kann Aspose.Slides in andere Systeme integriert werden?**  
+Ja, es bietet umfangreiche APIs, die in Verbindung mit Datenbanken, Webdiensten oder benutzerdefinierten Anwendungen verwendet werden können.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

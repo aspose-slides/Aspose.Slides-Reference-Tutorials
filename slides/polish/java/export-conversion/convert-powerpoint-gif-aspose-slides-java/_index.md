@@ -122,16 +122,20 @@ Poznaj inne funkcje biblioteki Aspose.Slides i odkryj jeszcze większy potencja�
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi prezentacjami?**
-   - Zoptymalizuj opcje GIF i rozważ segmentację procesu konwersji.
-2. **Czy mogę przekonwertować tylko wybrane slajdy?**
-   - Tak, użyj indeksów slajdów, aby wybrać konkretne slajdy do konwersji.
-3. **Czy istnieje ograniczenie liczby slajdów w pliku GIF?**
-   - Mimo że Aspose.Slides nie narzuca wyraźnych ograniczeń, wydajność może się pogorszyć przy bardzo dużej liczbie slajdów.
-4. **Jakie formaty plików obsługuje Aspose.Slides?**
-   - Oprócz PPTX obsługuje inne formaty, w tym PDF i obrazy.
-5. **Jak rozwiązywać problemy związane z konwersją?**
-   - Sprawdź konfigurację biblioteki i upewnij się, że ścieżki do plików są poprawnie określone.
+**Jak radzić sobie z dużymi prezentacjami?**  
+Zoptymalizuj opcje GIF i rozważ segmentację procesu konwersji.
+
+**Czy mogę przekonwertować tylko wybrane slajdy?**  
+Tak, użyj indeksów slajdów, aby wybrać konkretne slajdy do konwersji.
+
+**Czy istnieje ograniczenie liczby slajdów w pliku GIF?**  
+Mimo że Aspose.Slides nie narzuca wyraźnych ograniczeń, wydajność może się pogorszyć przy bardzo dużej liczbie slajdów.
+
+**Jakie formaty plików obsługuje Aspose.Slides?**  
+Oprócz PPTX obsługuje inne formaty, w tym PDF i obrazy.
+
+**Jak rozwiązywać problemy związane z konwersją?**  
+Sprawdź konfigurację biblioteki i upewnij się, że ścieżki do plików są poprawnie określone.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/)

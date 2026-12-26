@@ -139,16 +139,21 @@ Seguindo este tutorial, você aprendeu a utilizar o Aspose.Slides para Java para
 - Junte-se a [Fórum da comunidade Aspose](https://forum.aspose.com/c/slides/11) para discutir ideias e obter apoio.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca poderosa que permite criar, modificar e converter apresentações do PowerPoint programaticamente em Java.
-2. **Posso alterar outros elementos além dos estilos SmartArt?**
-   - Sim, o Aspose.Slides suporta uma ampla gama de opções de personalização para vários elementos de apresentação.
-3. **Como soluciono problemas com o carregamento de apresentações?**
-   - Certifique-se de que o caminho do arquivo esteja correto e que você tenha as permissões necessárias para acessar os arquivos.
-4. **Quais são algumas práticas recomendadas para usar o Aspose.Slides em projetos grandes?**
-   - Otimize o uso de recursos gerenciando a memória de forma eficaz e descartando objetos prontamente.
-5. **Onde posso encontrar mais exemplos e tutoriais?**
-   - Visite o [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para guias abrangentes e exemplos de código.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa que permite criar, modificar e converter apresentações do PowerPoint programaticamente em Java.
+
+**Posso alterar outros elementos além dos estilos SmartArt?**  
+Sim, o Aspose.Slides suporta uma ampla gama de opções de personalização para vários elementos de apresentação.
+
+**Como soluciono problemas com o carregamento de apresentações?**  
+Certifique-se de que o caminho do arquivo esteja correto e que você tenha as permissões necessárias para acessar os arquivos.
+
+**Quais são algumas práticas recomendadas para usar o Aspose.Slides em projetos grandes?**  
+Otimize o uso de recursos gerenciando a memória de forma eficaz e descartando objetos prontamente.
+
+**Onde posso encontrar mais exemplos e tutoriais?**  
+Visite o [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

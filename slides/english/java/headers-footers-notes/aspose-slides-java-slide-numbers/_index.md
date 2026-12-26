@@ -143,16 +143,21 @@ In this tutorial, we explored how to effectively set and get slide numbers in As
 Ready to take your presentation management skills to the next level? Start implementing these techniques today!
 
 ## FAQ Section
-1. **How do I set a different starting slide number for specific presentations?**
-   - Use `setFirstSlideNumber(int)` with your desired value before saving the presentation.
-2. **What happens if I forget to dispose of the Presentation object?**
-   - The application may consume more memory, potentially leading to performance issues.
-3. **Can I use Aspose.Slides for Java in a web application?**
-   - Yes, it can be integrated into server-side applications with proper setup.
-4. **Is it possible to automate slide numbering across multiple presentations?**
-   - Absolutely! You can iterate through several files and apply the same logic programmatically.
-5. **What are some best practices for handling large presentation files?**
-   - Consider processing slides in batches and disposing of objects promptly.
+
+**How do I set a different starting slide number for specific presentations?**  
+Use `setFirstSlideNumber(int)` with your desired value before saving the presentation.
+
+**What happens if I forget to dispose of the Presentation object?**  
+The application may consume more memory, potentially leading to performance issues.
+
+**Can I use Aspose.Slides for Java in a web application?**  
+Yes, it can be integrated into server-side applications with proper setup.
+
+**Is it possible to automate slide numbering across multiple presentations?**  
+Absolutely! You can iterate through several files and apply the same logic programmatically.
+
+**What are some best practices for handling large presentation files?**  
+Consider processing slides in batches and disposing of objects promptly.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

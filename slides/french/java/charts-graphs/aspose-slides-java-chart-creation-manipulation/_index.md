@@ -285,22 +285,20 @@ Oui. Utilisez Java côté serveur pour générer des fichiers PPTX à la demande
 **4. Comment personnaliser les styles de graphique avec Aspose.Slides ?**  
 Vous pouvez modifier les couleurs, les polices, les styles de ligne et les formes de marqueurs directement via les propriétés `ChartData` et `ChartFormat` de l’objet `IChart`.
 
-## Questions fréquemment posées
+**Puis‑je créer d’autres types de graphiques que les graphiques en aires ?**  
+Absolument. Aspose.Slides prend en charge **plus de 50 types de graphiques**, y compris Colonnes, Barres, Lignes, Secteurs, Radar et Cascades.
 
-**Q : Puis‑je créer d’autres types de graphiques que les graphiques en aires ?**  
-R : Absolument. Aspose.Slides prend en charge **plus de 50 types de graphiques**, y compris Colonnes, Barres, Lignes, Secteurs, Radar et Cascades.
+**Est‑il possible de lier les données du graphique directement à une base de données ?**  
+Oui. Récupérez les données via JDBC ou JPA, puis remplissez les séries du graphique programatiquement en utilisant l’API `ChartData`.
 
-**Q : Est‑il possible de lier les données du graphique directement à une base de données ?**  
-R : Oui. Récupérez les données via JDBC ou JPA, puis remplissez les séries du graphique programatiquement en utilisant l’API `ChartData`.
+**Quelles versions de Java sont prises en charge ?**  
+Aspose.Slides for Java fonctionne avec **JDK 8** et les versions ultérieures ; les exemples ciblent **JDK 16** pour des performances optimales.
 
-**Q : Quelles versions de Java sont prises en charge ?**  
-R : Aspose.Slides for Java fonctionne avec **JDK 8** et les versions ultérieures ; les exemples ciblent **JDK 16** pour des performances optimales.
+**Comment garantir que le PPTX généré fonctionne sur d’anciennes versions de PowerPoint ?**  
+Enregistrez avec `SaveFormat.Ppt` pour la compatibilité héritée, ou utilisez `SaveFormat.Pptx` pour les suites Office modernes.
 
-**Q : Comment garantir que le PPTX généré fonctionne sur d’anciennes versions de PowerPoint ?**  
-R : Enregistrez avec `SaveFormat.Ppt` pour la compatibilité héritée, ou utilisez `SaveFormat.Pptx` pour les suites Office modernes.
-
-**Q : Aspose.Slides gère‑t‑il la localisation des libellés de graphique ?**  
-R : Oui. Vous pouvez définir la locale du graphique ou fournir manuellement des chaînes traduites pour les titres, les libellés d’axe et les légendes des points de données.
+**Aspose.Slides gère‑t‑il la localisation des libellés de graphique ?**  
+Oui. Vous pouvez définir la locale du graphique ou fournir manuellement des chaînes traduites pour les titres, les libellés d’axe et les légendes des points de données.
 
 ## Conclusion
 

@@ -149,16 +149,20 @@ Artık PPTX dosyalarını Aspose.Slides for Java kullanarak HTML'ye nasıl dön�
 
 ## SSS Bölümü
 
-1. **Büyük sunumları nasıl yönetebilirim?**
-   - Yükleme sürelerini optimize etmek için bunları daha küçük bölümlere ayırmayı düşünün.
-2. **Aspose.Slides kullanarak PPTX dosyalarını diğer formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Slides PDF ve resim formatları da dahil olmak üzere birden fazla çıktı formatını destekler.
-3. **Çıktı dizinim yazılabilir değilse ne olur?**
-   - Uygulamanızın gerekli izinlere sahip olduğundan emin olun veya istisnaları uygun şekilde işleyin.
-4. **Dönüştürme sorunlarını nasıl giderebilirim?**
-   - Dosya yolu yanlış yapılandırmaları veya kaynak sınırlamaları gibi yaygın hataları kontrol edin.
-5. **Aspose.Slides Java tüm Java sürümleriyle uyumlu mudur?**
-   - Birden fazla JDK sürümünü destekler, ancak kendi ortamınızla uyumluluğunu doğrulayın.
+**Büyük sunumları nasıl yönetebilirim?**  
+Yükleme sürelerini optimize etmek için bunları daha küçük bölümlere ayırmayı düşünün.
+
+**Aspose.Slides kullanarak PPTX dosyalarını diğer formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Slides PDF ve resim formatları da dahil olmak üzere birden fazla çıktı formatını destekler.
+
+**Çıktı dizinim yazılabilir değilse ne olur?**  
+Uygulamanızın gerekli izinlere sahip olduğundan emin olun veya istisnaları uygun şekilde işleyin.
+
+**Dönüştürme sorunlarını nasıl giderebilirim?**  
+Dosya yolu yanlış yapılandırmaları veya kaynak sınırlamaları gibi yaygın hataları kontrol edin.
+
+**Aspose.Slides Java tüm Java sürümleriyle uyumlu mudur?**  
+Birden fazla JDK sürümünü destekler, ancak kendi ortamınızla uyumluluğunu doğrulayın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

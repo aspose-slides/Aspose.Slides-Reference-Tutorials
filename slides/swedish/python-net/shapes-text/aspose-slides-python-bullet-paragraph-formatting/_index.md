@@ -177,16 +177,20 @@ Nästa steg? Försök att integrera dessa färdigheter i dina projekt eller utfo
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att formatera text i PowerPoint med Python?**
-   - Använd Aspose.Slides för exakt kontroll över stycke- och punktformatering.
-2. **Hur installerar jag Aspose.Slides för Python?**
-   - Sikt `pip install aspose.slides` i din terminal eller kommandotolk.
-3. **Kan jag anpassa punktsymboler med Aspose.Slides?**
-   - Ja, använd `bullet.char` attribut för att definiera anpassade symboler.
-4. **Vad bör jag tänka på för prestanda när jag använder Aspose.Slides?**
-   - Optimera resursanvändningen och följ Pythons metoder för minneshantering.
-5. **Var kan jag hitta fler resurser om Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider.
+**Vilket är det bästa sättet att formatera text i PowerPoint med Python?**  
+Använd Aspose.Slides för exakt kontroll över stycke- och punktformatering.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Sikt `pip install aspose.slides` i din terminal eller kommandotolk.
+
+**Kan jag anpassa punktsymboler med Aspose.Slides?**  
+Ja, använd `bullet.char` attribut för att definiera anpassade symboler.
+
+**Vad bör jag tänka på för prestanda när jag använder Aspose.Slides?**  
+Optimera resursanvändningen och följ Pythons metoder för minneshantering.
+
+**Var kan jag hitta fler resurser om Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider.
 
 ## Resurser
 

@@ -131,20 +131,20 @@ Hai imparato a convertire i formati PPTX e FODP utilizzando Aspose.Slides per Py
 
 ## Sezione FAQ
 
-1. **Che cosa è il FODP?**
-   - Fluent Open Document Presentation (FODP) è un formato di documento aperto per presentazioni, simile al formato .pptx ma più compatibile con le piattaforme open source.
+**Che cosa è il FODP?**  
+Fluent Open Document Presentation (FODP) è un formato di documento aperto per presentazioni, simile al formato .pptx ma più compatibile con le piattaforme open source.
 
-2. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, puoi iniziare con la prova gratuita per esplorare le funzionalità di base.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, puoi iniziare con la prova gratuita per esplorare le funzionalità di base.
 
-3. **È possibile convertire altri formati di presentazione utilizzando Aspose.Slides?**
-   - Aspose.Slides supporta infatti vari formati, tra cui PDF e conversioni di immagini.
+**È possibile convertire altri formati di presentazione utilizzando Aspose.Slides?**  
+Aspose.Slides supporta infatti vari formati, tra cui PDF e conversioni di immagini.
 
-4. **Come posso risolvere gli errori di conversione?**
-   - Assicurati che i percorsi siano corretti e di disporre di autorizzazioni sufficienti per le operazioni sui file. Controlla i log degli errori forniti da Python per maggiori dettagli.
+**Come posso risolvere gli errori di conversione?**  
+Assicurati che i percorsi siano corretti e di disporre di autorizzazioni sufficienti per le operazioni sui file. Controlla i log degli errori forniti da Python per maggiori dettagli.
 
-5. **Cosa succede se ho bisogno di convertire più presentazioni in blocco?**
-   - È possibile scorrere le directory contenenti più file PPTX e applicare la stessa logica di conversione a livello di programmazione.
+**Cosa succede se ho bisogno di convertire più presentazioni in blocco?**  
+È possibile scorrere le directory contenenti più file PPTX e applicare la stessa logica di conversione a livello di programmazione.
 
 ## Risorse
 

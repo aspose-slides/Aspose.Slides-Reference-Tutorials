@@ -140,16 +140,21 @@ Anda kini telah menguasai cara mengubah teks pada simpul SmartArt menggunakan As
 Langkah selanjutnya? Jelajahi fitur Aspose.Slides lainnya atau pertimbangkan untuk mengintegrasikan fungsi ini ke dalam aplikasi Anda yang sudah ada.
 
 ## Bagian FAQ
-1. **Bisakah saya mengubah teks di beberapa node SmartArt sekaligus?**
-   - Ya, ulangi lagi `smart.Nodes` untuk memodifikasi setiap node sesuai kebutuhan.
-2. **Apa saja tata letak SmartArt yang didukung?**
-   - Aspose.Slides mendukung berbagai tata letak SmartArt seperti BasicCycle, List, dan banyak lagi.
-3. **Bagaimana cara menangani kesalahan saat memodifikasi node?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk menangani pengecualian dengan baik.
-4. **Dapatkah saya menggunakan fitur ini dengan versi PowerPoint selain yang terbaru?**
-   - Ya, Aspose.Slides kompatibel dengan berbagai format file PowerPoint.
-5. **Bagaimana jika presentasi saya memiliki beberapa slide?**
-   - Akses setiap slide menggunakan `presentation.Slides[index]` untuk memodifikasi node SmartArt sebagaimana mestinya.
+
+**Bisakah saya mengubah teks di beberapa node SmartArt sekaligus?**  
+Ya, ulangi lagi `smart.Nodes` untuk memodifikasi setiap node sesuai kebutuhan.
+
+**Apa saja tata letak SmartArt yang didukung?**  
+Aspose.Slides mendukung berbagai tata letak SmartArt seperti BasicCycle, List, dan banyak lagi.
+
+**Bagaimana cara menangani kesalahan saat memodifikasi node?**  
+Terapkan blok try-catch di sekitar kode Anda untuk menangani pengecualian dengan baik.
+
+**Dapatkah saya menggunakan fitur ini dengan versi PowerPoint selain yang terbaru?**  
+Ya, Aspose.Slides kompatibel dengan berbagai format file PowerPoint.
+
+**Bagaimana jika presentasi saya memiliki beberapa slide?**  
+Akses setiap slide menggunakan `presentation.Slides[index]` untuk memodifikasi node SmartArt sebagaimana mestinya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

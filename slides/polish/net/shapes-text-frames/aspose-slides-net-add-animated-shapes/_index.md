@@ -204,17 +204,17 @@ Teraz powinieneś być wyposażony w wiedzę, aby tworzyć katalogi, dodawać ks
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint w aplikacjach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint w aplikacjach .NET.
 
-2. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj Menedżera pakietów NuGet za pomocą polecenia `Install-Package Aspose.Slides`.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj Menedżera pakietów NuGet za pomocą polecenia `Install-Package Aspose.Slides`.
 
-3. **Czy mogę dodawać własne animacje za pomocą Aspose.Slides?**
-   - Tak, możesz definiować i stosować niestandardowe ścieżki animacji do kształtów.
+**Czy mogę dodawać własne animacje za pomocą Aspose.Slides?**  
+Tak, możesz definiować i stosować niestandardowe ścieżki animacji do kształtów.
 
-4. **Czy dodawanie animacji ma wpływ na wydajność?**
-   - Mimo pewnego wpływu, optymalizacja wykorzystania pamięci i minimalizacja animacji na slajdach pomagają zachować płynność odtwarzania.
+**Czy dodawanie animacji ma wpływ na wydajność?**  
+Mimo pewnego wpływu, optymalizacja wykorzystania pamięci i minimalizacja animacji na slajdach pomagają zachować płynność odtwarzania.
 
-5. **Gdzie mogę znaleźć więcej materiałów i pomocy dotyczących Aspose.Slides?**
-   - Odwiedź [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) aby zadawać pytania i dzielić się doświadczeniami z innymi użytkownikami.
+**Gdzie mogę znaleźć więcej materiałów i pomocy dotyczących Aspose.Slides?**  
+Odwiedź [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) aby zadawać pytania i dzielić się doświadczeniami z innymi użytkownikami.

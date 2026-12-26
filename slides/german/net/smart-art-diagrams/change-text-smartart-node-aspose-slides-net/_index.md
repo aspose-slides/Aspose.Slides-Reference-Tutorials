@@ -140,16 +140,21 @@ Sie beherrschen nun das Ändern von Text in einem SmartArt-Knoten mit Aspose.Sli
 Nächste Schritte? Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie diese Funktionalität in Ihre vorhandenen Anwendungen.
 
 ## FAQ-Bereich
-1. **Kann ich Text in mehreren SmartArt-Knoten gleichzeitig ändern?**
-   - Ja, iterieren über `smart.Nodes` um jeden Knoten nach Bedarf zu ändern.
-2. **Welche SmartArt-Layouts werden unterstützt?**
-   - Aspose.Slides unterstützt eine Vielzahl von SmartArt-Layouts wie BasicCycle, List und mehr.
-3. **Wie gehe ich mit Fehlern beim Ändern von Knoten um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu behandeln.
-4. **Kann ich diese Funktion mit anderen PowerPoint-Versionen als der neuesten verwenden?**
-   - Ja, Aspose.Slides ist mit verschiedenen PowerPoint-Dateiformaten kompatibel.
-5. **Was ist, wenn meine Präsentation mehrere Folien hat?**
-   - Greifen Sie auf jede Folie zu über `presentation.Slides[index]` um SmartArt-Knoten entsprechend zu ändern.
+
+**Kann ich Text in mehreren SmartArt-Knoten gleichzeitig ändern?**  
+Ja, iterieren über `smart.Nodes` um jeden Knoten nach Bedarf zu ändern.
+
+**Welche SmartArt-Layouts werden unterstützt?**  
+Aspose.Slides unterstützt eine Vielzahl von SmartArt-Layouts wie BasicCycle, List und mehr.
+
+**Wie gehe ich mit Fehlern beim Ändern von Knoten um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu behandeln.
+
+**Kann ich diese Funktion mit anderen PowerPoint-Versionen als der neuesten verwenden?**  
+Ja, Aspose.Slides ist mit verschiedenen PowerPoint-Dateiformaten kompatibel.
+
+**Was ist, wenn meine Präsentation mehrere Folien hat?**  
+Greifen Sie auf jede Folie zu über `presentation.Slides[index]` um SmartArt-Knoten entsprechend zu ändern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

@@ -140,16 +140,20 @@ PDF 내보내기 설정을 사용자 지정하여 고해상도 출력물을 얻�
 
 ## FAQ 섹션
 
-1. **슬라이드가 A4에 완벽하게 맞도록 하려면 어떻게 해야 하나요?**
-   - 사용 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` 슬라이드 크기를 자동으로 조절합니다.
-2. **프레젠테이션을 고해상도 PDF로 내보낼 수 있나요?**
-   - 네, 설정하여 `SufficientResolution` 에 있는 재산 `PdfOptions`.
-3. **Aspose.Slides for .NET의 무료 평가판은 무엇입니까?**
-   - 구매하기 전에 기능을 평가해 볼 수 있습니다.
-4. **Aspose.Slides를 사용하여 대용량 파일을 효율적으로 관리하려면 어떻게 해야 하나요?**
-   - 물건을 적절히 처리하고, 여러 개의 큰 프레젠테이션을 동시에 싣지 마세요.
-5. **Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 튜토리얼을 확인하세요.
+**슬라이드가 A4에 완벽하게 맞도록 하려면 어떻게 해야 하나요?**  
+사용 `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` 슬라이드 크기를 자동으로 조절합니다.
+
+**프레젠테이션을 고해상도 PDF로 내보낼 수 있나요?**  
+네, 설정하여 `SufficientResolution` 에 있는 재산 `PdfOptions`.
+
+**Aspose.Slides for .NET의 무료 평가판은 무엇입니까?**  
+구매하기 전에 기능을 평가해 볼 수 있습니다.
+
+**Aspose.Slides를 사용하여 대용량 파일을 효율적으로 관리하려면 어떻게 해야 하나요?**  
+물건을 적절히 처리하고, 여러 개의 큰 프레젠테이션을 동시에 싣지 마세요.
+
+**Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 튜토리얼을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides .NET 문서](https://reference.aspose.com/slides/net/)

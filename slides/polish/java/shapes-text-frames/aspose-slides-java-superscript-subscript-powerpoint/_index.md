@@ -199,17 +199,17 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Zacznij wdrażać t
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla Java za pomocą Maven?**
-   - Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml` plik.
+**Jak zainstalować Aspose.Slides dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml` plik.
 
-2. **Co oznacza dodatnia wartość wychwytu?**
-   - Wychwyt dodatni przesuwa tekst w górę, tworząc efekt indeksu górnego.
+**Co oznacza dodatnia wartość wychwytu?**  
+Wychwyt dodatni przesuwa tekst w górę, tworząc efekt indeksu górnego.
 
-3. **Czy mogę używać Aspose.Slides zarówno w środowisku .NET, jak i Java?**
-   - Tak, Aspose udostępnia biblioteki dla wielu platform, w tym .NET i Java.
+**Czy mogę używać Aspose.Slides zarówno w środowisku .NET, jak i Java?**  
+Tak, Aspose udostępnia biblioteki dla wielu platform, w tym .NET i Java.
 
-4. **Czy istnieją jakieś ograniczenia w stosowaniu indeksu górnego/dolnego na slajdach?**
-   - Upewnij się, że rozmiar tekstu jest odpowiedni, gdyż skrajne wartości wychwytu mogą mieć wpływ na czytelność.
+**Czy istnieją jakieś ograniczenia w stosowaniu indeksu górnego/dolnego na slajdach?**  
+Upewnij się, że rozmiar tekstu jest odpowiedni, gdyż skrajne wartości wychwytu mogą mieć wpływ na czytelność.
 
 ## Dodatkowe zasoby
 - [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/java/)

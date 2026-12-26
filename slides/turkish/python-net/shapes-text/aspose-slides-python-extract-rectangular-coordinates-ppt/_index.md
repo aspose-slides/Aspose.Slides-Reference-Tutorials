@@ -154,20 +154,20 @@ Bu çözümü bir sonraki sunum işleme görevinizde uygulamayı deneyin!
 
 ## SSS Bölümü (H2)
 
-1. **Birden fazla paragraftan koordinatları çıkarabilir miyim?**
-   - Evet, döngü `text_frame.paragraphs` Her birinin koordinatlarına erişmek için.
+**Birden fazla paragraftan koordinatları çıkarabilir miyim?**  
+Evet, döngü `text_frame.paragraphs` Her birinin koordinatlarına erişmek için.
 
-2. **Peki ya şekil metin içermiyorsa?**
-   - Bu gibi durumları istisna yönetimi veya koşullu kontrollerle ele alın.
+**Peki ya şekil metin içermiyorsa?**  
+Bu gibi durumları istisna yönetimi veya koşullu kontrollerle ele alın.
 
-3. **Daha büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Mümkün olduğunda sunum işlemlerini daha küçük görevlere bölmeyi veya işlemleri paralel hale getirmeyi düşünün.
+**Daha büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Mümkün olduğunda sunum işlemlerini daha küçük görevlere bölmeyi veya işlemleri paralel hale getirmeyi düşünün.
 
-4. **Koordinatlar çıkarıldıktan sonra üzerinde değişiklik yapmak mümkün müdür?**
-   - Evet, bu koordinatları programlı olarak daha fazla düzenleme ve düzen ayarlaması için kullanabilirsiniz.
+**Koordinatlar çıkarıldıktan sonra üzerinde değişiklik yapmak mümkün müdür?**  
+Evet, bu koordinatları programlı olarak daha fazla düzenleme ve düzen ayarlaması için kullanabilirsiniz.
 
-5. **Aspose.Slides kullanırken sık karşılaşılan hatalar nelerdir?**
-   - Yaygın sorunlar arasında dosya yolu hataları, eksik metin çerçeveleri veya yanlış lisans kurulumları yer alır.
+**Aspose.Slides kullanırken sık karşılaşılan hatalar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları, eksik metin çerçeveleri veya yanlış lisans kurulumları yer alır.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

@@ -152,16 +152,21 @@ Az útmutató követésével elsajátíthatod a PowerPoint fájlok PDF formátum
 Készen állsz a dokumentumkonvertálási folyamatod fejlesztésére? Próbáld ki ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-1. **Mi a legjobb JPEG minőségbeállítás PDF fájlokhoz?**
-   - A 80-90 közötti beállítás jó egyensúlyt kínál a minőség és a fájlméret között.
-2. **Módosíthatom a szövegtömörítést, ha kisebb PDF-re van szükségem?**
-   - Igen, a Flate tömörítés segít csökkenteni a fájlméretet az olvashatóság jelentős romlása nélkül.
-3. **Hogyan befolyásolják a megfelelőségi szabványok a PDF fájlokat?**
-   - A megfelelőség biztosítja a kompatibilitást a különböző PDF-olvasókkal és szoftververziókkal.
-4. **Lehetséges csak bizonyos diákat PDF formátumba konvertálni?**
-   - Míg ez a példa a teljes prezentációt konvertálja, az Aspose.Slides lehetővé teszi a szelektív diák konvertálását.
-5. **Mit tegyek, ha a konvertált PDF elmosódott?**
-   - Győződjön meg arról, hogy a metafájlok PNG formátumban vannak mentve, és ennek megfelelően állítsa be a JPEG minőségi beállításait.
+
+**Mi a legjobb JPEG minőségbeállítás PDF fájlokhoz?**  
+A 80-90 közötti beállítás jó egyensúlyt kínál a minőség és a fájlméret között.
+
+**Módosíthatom a szövegtömörítést, ha kisebb PDF-re van szükségem?**  
+Igen, a Flate tömörítés segít csökkenteni a fájlméretet az olvashatóság jelentős romlása nélkül.
+
+**Hogyan befolyásolják a megfelelőségi szabványok a PDF fájlokat?**  
+A megfelelőség biztosítja a kompatibilitást a különböző PDF-olvasókkal és szoftververziókkal.
+
+**Lehetséges csak bizonyos diákat PDF formátumba konvertálni?**  
+Míg ez a példa a teljes prezentációt konvertálja, az Aspose.Slides lehetővé teszi a szelektív diák konvertálását.
+
+**Mit tegyek, ha a konvertált PDF elmosódott?**  
+Győződjön meg arról, hogy a metafájlok PNG formátumban vannak mentve, és ennek megfelelően állítsa be a JPEG minőségi beállításait.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

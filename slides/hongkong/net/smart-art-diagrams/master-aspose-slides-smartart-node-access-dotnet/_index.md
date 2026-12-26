@@ -152,16 +152,21 @@ Aspose.Slides 可用於各種實際場景：
 您已經學習如何使用 Aspose.Slides for .NET 載入和遍歷簡報、存取 SmartArt 節點以及提取其詳細資訊。這些技能可以顯著增強您在 .NET 環境中自動執行演示操作任務的能力。探索該庫的更多高級功能以進一步擴展您的能力。
 
 ## 常見問題部分
-1. **我可以在不完全載入 PowerPoint 投影片的情況下對其進行操作嗎？**
-   - 是的，透過使用 Aspose.Slides 的部分載入功能選擇性地載入簡報的各個部分。
-2. **存取 SmartArt 中的節點時如何處理異常？**
-   - 在節點存取邏輯周圍實作 try-catch 區塊以優雅地處理錯誤。
-3. **是否可以使用 Aspose.Slides 從頭開始建立 SmartArt？**
-   - 當然，您可以透過程式設計方式建立和自訂新的 SmartArt 物件。
-4. **我可以使用 Aspose.Slides 將簡報轉換成不同的格式嗎？**
-   - 是的，Aspose.Slides 支援轉換為各種格式，如 PDF、圖像等。
-5. **如何更新儲存在雲端的簡報？**
-   - 與雲端儲存 API 整合並使用 Aspose.Slides 直接從雲端處理文件。
+
+**我可以在不完全載入 PowerPoint 投影片的情況下對其進行操作嗎？**  
+是的，透過使用 Aspose.Slides 的部分載入功能選擇性地載入簡報的各個部分。
+
+**存取 SmartArt 中的節點時如何處理異常？**  
+在節點存取邏輯周圍實作 try-catch 區塊以優雅地處理錯誤。
+
+**是否可以使用 Aspose.Slides 從頭開始建立 SmartArt？**  
+當然，您可以透過程式設計方式建立和自訂新的 SmartArt 物件。
+
+**我可以使用 Aspose.Slides 將簡報轉換成不同的格式嗎？**  
+是的，Aspose.Slides 支援轉換為各種格式，如 PDF、圖像等。
+
+**如何更新儲存在雲端的簡報？**  
+與雲端儲存 API 整合並使用 Aspose.Slides 直接從雲端處理文件。
 
 ## 資源
 - **文件**： [Aspose.Slides .NET API 參考](https://reference.aspose.com/slides/net/)

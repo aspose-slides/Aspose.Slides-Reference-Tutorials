@@ -153,16 +153,21 @@ Para otimizar o desempenho ao trabalhar com Aspose.Slides:
 Personalizar legendas de gráficos usando o Aspose.Slides para .NET pode melhorar significativamente o apelo visual e o valor informativo da sua apresentação. Seguindo este guia, você aprendeu a definir opções de legenda personalizadas e integrar formas em apresentações do PowerPoint com eficiência. Continue explorando os recursos do Aspose.Slides para aprimorar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para .NET?**  
-   Use o NuGet ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração.
-2. **Posso personalizar outras propriedades do gráfico usando o Aspose.Slides?**  
-   Sim, você pode modificar vários aspectos, como cores, fontes e pontos de dados.
-3. **Quais são alguns problemas comuns ao definir lendas?**  
-   Certifique-se de que as dimensões da legenda não excedam os limites do gráfico para evitar sobreposições.
-4. **Existe uma maneira de adicionar outras formas além de retângulos?**  
-   Com certeza! O Aspose.Slides suporta diversos tipos de formas, como elipses, linhas e muito mais.
-5. **Como posso gerenciar grandes apresentações com eficiência?**  
-   Utilize os recursos de gerenciamento de memória do Aspose e mantenha os slides concisos sempre que possível.
+
+**Como instalo o Aspose.Slides para .NET?**  
+Use o NuGet ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração.
+
+**Posso personalizar outras propriedades do gráfico usando o Aspose.Slides?**  
+Sim, você pode modificar vários aspectos, como cores, fontes e pontos de dados.
+
+**Quais são alguns problemas comuns ao definir lendas?**  
+Certifique-se de que as dimensões da legenda não excedam os limites do gráfico para evitar sobreposições.
+
+**Existe uma maneira de adicionar outras formas além de retângulos?**  
+Com certeza! O Aspose.Slides suporta diversos tipos de formas, como elipses, linhas e muito mais.
+
+**Como posso gerenciar grandes apresentações com eficiência?**  
+Utilize os recursos de gerenciamento de memória do Aspose e mantenha os slides concisos sempre que possível.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

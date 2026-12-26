@@ -140,16 +140,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ukrywać określ
 Zachęcamy do wdrożenia tego rozwiązania w swoich projektach. W przypadku wyzwań zapoznaj się z poniższymi zasobami lub poszukaj wsparcia na forum.
 
 ## Sekcja FAQ
-1. **Czym jest tekst alternatywny?**
-   Tekst alternatywny umożliwia przypisanie opisowej etykiety do kształtów, co ułatwia ich identyfikację i manipulowanie nimi w kodzie.
-2. **Czy mogę ukryć kształty przy użyciu różnych typów tekstu?**
-   Tak, dowolny ciąg znaków przypisany jako tekst alternatywny może być użyty w celu ukrycia.
-3. **Czy liczba kształtów, które mogę ukryć, jest ograniczona?**
-   Nie ma tu żadnych ograniczeń, ale wydajność może się różnić w przypadku większych prezentacji.
-4. **Jak mogę mieć pewność, że moja aplikacja sprawnie poradzi sobie z dużymi prezentacjami?**
-   Zoptymalizuj wykorzystanie zasobów poprzez efektywne zarządzanie pamięcią i regularną aktualizację Aspose.Slides.
-5. **Gdzie mogę znaleźć dodatkową pomoc, jeśli będzie mi potrzebna?**
-   Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z ich szczegółową dokumentacją, aby uzyskać dalszą pomoc.
+
+**Czym jest tekst alternatywny?**  
+Tekst alternatywny umożliwia przypisanie opisowej etykiety do kształtów, co ułatwia ich identyfikację i manipulowanie nimi w kodzie.
+
+**Czy mogę ukryć kształty przy użyciu różnych typów tekstu?**  
+Tak, dowolny ciąg znaków przypisany jako tekst alternatywny może być użyty w celu ukrycia.
+
+**Czy liczba kształtów, które mogę ukryć, jest ograniczona?**  
+Nie ma tu żadnych ograniczeń, ale wydajność może się różnić w przypadku większych prezentacji.
+
+**Jak mogę mieć pewność, że moja aplikacja sprawnie poradzi sobie z dużymi prezentacjami?**  
+Zoptymalizuj wykorzystanie zasobów poprzez efektywne zarządzanie pamięcią i regularną aktualizację Aspose.Slides.
+
+**Gdzie mogę znaleźć dodatkową pomoc, jeśli będzie mi potrzebna?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z ich szczegółową dokumentacją, aby uzyskać dalszą pomoc.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

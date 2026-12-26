@@ -139,16 +139,20 @@ Ready to try it out? Implement the solution in your next project and experience 
 
 ## FAQ Section
 
-1. **What is ZIP64 mode, and why is it important?**
-   - ZIP64 mode allows saving large files without hitting size limits, essential for extensive data presentations.
-2. **How do I know if my presentation needs ZIP64 compression?**
-   - If your file size exceeds 4GB or you're dealing with a lot of embedded media, consider using ZIP64.
-3. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, a free trial allows full functionality for testing purposes.
-4. **What are some common issues when saving presentations in Python?**
-   - File size limitations and library version conflicts are frequent concerns.
-5. **Where can I find more resources on using Aspose.Slides with Python?**
-   - Check the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
+**What is ZIP64 mode, and why is it important?**  
+ZIP64 mode allows saving large files without hitting size limits, essential for extensive data presentations.
+
+**How do I know if my presentation needs ZIP64 compression?**  
+If your file size exceeds 4GB or you're dealing with a lot of embedded media, consider using ZIP64.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, a free trial allows full functionality for testing purposes.
+
+**What are some common issues when saving presentations in Python?**  
+File size limitations and library version conflicts are frequent concerns.
+
+**Where can I find more resources on using Aspose.Slides with Python?**  
+Check the [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for comprehensive guides and examples.
 
 ## Resources
 

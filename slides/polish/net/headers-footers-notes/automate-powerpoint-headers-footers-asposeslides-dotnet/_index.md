@@ -108,16 +108,22 @@ Teraz wiesz, jak zautomatyzować zarządzanie nagłówkami, stopkami, numerami s
 - Eksperymentuj z różnymi konfiguracjami, aby dopasować je do swoich potrzeb.
 Zachęcamy do zastosowania tych technik w kolejnym projekcie!
 ## Sekcja FAQ
-1. **Jak dostosować tekst stopki do danego slajdu?**
-   - Możesz uzyskać dostęp do `HeaderFooterManager` dla każdego slajdu osobno i odpowiednio ustaw niestandardowy tekst.
-2. **Czy nagłówki można dodawać dynamicznie?**
-   - Tak, użyj Aspose.Slides do programowego manipulowania zawartością nagłówka w oparciu o własną logikę.
-3. **Czym jest licencja tymczasowa?**
-   - Tymczasowa licencja umożliwia pełny dostęp do funkcji Aspose.Slides w celach testowych, bez ograniczeń dotyczących oceny.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Wykorzystaj techniki zarządzania pamięcią Aspose i zoptymalizuj wykorzystanie zasobów, prawidłowo usuwając obiekty.
-5. **Czy można przypisać numery slajdów tylko do konkretnych slajdów?**
-   - Tak, selektywnie ustaw widoczność numerów slajdów na slajd za pomocą `HeaderFooterManager`.
+
+**Jak dostosować tekst stopki do danego slajdu?**  
+Możesz uzyskać dostęp do `HeaderFooterManager` dla każdego slajdu osobno i odpowiednio ustaw niestandardowy tekst.
+
+**Czy nagłówki można dodawać dynamicznie?**  
+Tak, użyj Aspose.Slides do programowego manipulowania zawartością nagłówka w oparciu o własną logikę.
+
+**Czym jest licencja tymczasowa?**  
+Tymczasowa licencja umożliwia pełny dostęp do funkcji Aspose.Slides w celach testowych, bez ograniczeń dotyczących oceny.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Wykorzystaj techniki zarządzania pamięcią Aspose i zoptymalizuj wykorzystanie zasobów, prawidłowo usuwając obiekty.
+
+**Czy można przypisać numery slajdów tylko do konkretnych slajdów?**  
+Tak, selektywnie ustaw widoczność numerów slajdów na slajd za pomocą `HeaderFooterManager`.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/net/)

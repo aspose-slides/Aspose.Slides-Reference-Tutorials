@@ -159,16 +159,21 @@ Lorsque vous travaillez avec Aspose.Slides :
 Vous maîtrisez désormais la création et la personnalisation de diagrammes à secteurs avec Aspose.Slides pour Java. De l'initialisation de votre environnement à l'enregistrement de présentations soignées, ces compétences amélioreront vos capacités de visualisation de données. Continuez à explorer les nombreuses fonctionnalités d'Aspose.Slides pour optimiser vos projets !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour manipuler des fichiers PowerPoint en Java.
-2. **Comment appliquer une licence pour Aspose.Slides ?**
-   - Utilisez le `setLicense` méthode avec le chemin de votre fichier de licence.
-3. **Puis-je personnaliser d’autres types de graphiques en plus des graphiques à secteurs ?**
-   - Oui, Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques à barres, les graphiques linéaires et les graphiques en nuage de points.
-4. **Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**
-   - Assurez-vous que le répertoire de sortie est accessible en écriture et vérifiez les exceptions pendant les opérations de sauvegarde.
-5. **Existe-t-il une assistance disponible pour résoudre les problèmes liés à Aspose.Slides ?**
-   - Oui, visitez [Forums Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour manipuler des fichiers PowerPoint en Java.
+
+**Comment appliquer une licence pour Aspose.Slides ?**  
+Utilisez le `setLicense` méthode avec le chemin de votre fichier de licence.
+
+**Puis-je personnaliser d’autres types de graphiques en plus des graphiques à secteurs ?**  
+Oui, Aspose.Slides prend en charge différents types de graphiques, notamment les graphiques à barres, les graphiques linéaires et les graphiques en nuage de points.
+
+**Que dois-je faire si ma présentation ne s’enregistre pas correctement ?**  
+Assurez-vous que le répertoire de sortie est accessible en écriture et vérifiez les exceptions pendant les opérations de sauvegarde.
+
+**Existe-t-il une assistance disponible pour résoudre les problèmes liés à Aspose.Slides ?**  
+Oui, visitez [Forums Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

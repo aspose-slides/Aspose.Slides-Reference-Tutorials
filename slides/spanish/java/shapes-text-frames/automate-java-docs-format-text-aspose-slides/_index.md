@@ -192,16 +192,20 @@ Explore otras características de Aspose.Slides o intégrelo en proyectos más g
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que la ruta de mi directorio sea correcta?** 
-   - Verifique siempre la ruta comprobando si existe utilizando `File.exists()` antes de intentar la creación.
-2. **¿Puedo aplicar diferentes formatos de texto en Aspose.Slides?**
-   - Sí, varias opciones de formato, como el estilo de fuente, el tamaño y el color, son personalizables.
-3. **¿Qué debo hacer si mi presentación no se puede guardar?**
-   - Asegúrese de que el directorio exista o se pueda escribir y verifique si hay errores durante la operación de guardado.
-4. **¿Cómo puedo ampliar este tutorial para presentaciones más complejas?**
-   - Experimente agregando múltiples diapositivas y formas o integre elementos multimedia utilizando la extensa API de Aspose.Slides.
-5. **¿Dónde puedo encontrar recursos adicionales para aprender Aspose.Slides?**
-   - Visita la documentación oficial en [Documentación de Aspose](https://reference.aspose.com/slides/java/).
+**¿Cómo puedo asegurarme de que la ruta de mi directorio sea correcta?**  
+Verifique siempre la ruta comprobando si existe utilizando `File.exists()` antes de intentar la creación.
+
+**¿Puedo aplicar diferentes formatos de texto en Aspose.Slides?**  
+Sí, varias opciones de formato, como el estilo de fuente, el tamaño y el color, son personalizables.
+
+**¿Qué debo hacer si mi presentación no se puede guardar?**  
+Asegúrese de que el directorio exista o se pueda escribir y verifique si hay errores durante la operación de guardado.
+
+**¿Cómo puedo ampliar este tutorial para presentaciones más complejas?**  
+Experimente agregando múltiples diapositivas y formas o integre elementos multimedia utilizando la extensa API de Aspose.Slides.
+
+**¿Dónde puedo encontrar recursos adicionales para aprender Aspose.Slides?**  
+Visita la documentación oficial en [Documentación de Aspose](https://reference.aspose.com/slides/java/).
 
 ## Recursos
 - **Documentación:** Explora la guía en profundidad

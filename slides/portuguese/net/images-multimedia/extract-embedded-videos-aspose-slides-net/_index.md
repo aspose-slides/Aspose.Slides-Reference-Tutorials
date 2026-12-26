@@ -111,16 +111,22 @@ Neste tutorial, você aprendeu a extrair vídeos incorporados de apresentações
 - Explore recursos adicionais do Aspose.Slides.
 **Chamada para ação**: Comece a implementar esta solução hoje mesmo para otimizar seus processos de gerenciamento de vídeo!
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes formatos de vídeo?**
-   - Os vídeos extraídos usarão seu formato original com base em `ContentType`.
-2. **Posso extrair áudio do PowerPoint também?**
-   - Sim, métodos semelhantes podem ser usados para extrair arquivos de áudio incorporados.
-3. **E se minha apresentação for protegida por senha?**
-   - Use os recursos de descriptografia do Aspose.Slides para abrir a apresentação primeiro.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe slides em lotes e use operações assíncronas sempre que possível.
-5. **Existe um limite para o tamanho do vídeo que pode ser extraído?**
-   - Não há limites específicos, mas certifique-se de ter recursos de memória adequados disponíveis.
+
+**Como lidar com diferentes formatos de vídeo?**  
+Os vídeos extraídos usarão seu formato original com base em `ContentType`.
+
+**Posso extrair áudio do PowerPoint também?**  
+Sim, métodos semelhantes podem ser usados para extrair arquivos de áudio incorporados.
+
+**E se minha apresentação for protegida por senha?**  
+Use os recursos de descriptografia do Aspose.Slides para abrir a apresentação primeiro.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe slides em lotes e use operações assíncronas sempre que possível.
+
+**Existe um limite para o tamanho do vídeo que pode ser extraído?**  
+Não há limites específicos, mas certifique-se de ter recursos de memória adequados disponíveis.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)
 - [Baixe o Aspose.Slides](https://releases.aspose.com/slides/net/)

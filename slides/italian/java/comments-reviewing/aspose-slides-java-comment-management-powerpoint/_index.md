@@ -174,15 +174,20 @@ Questo tutorial ti ha guidato nell'aggiunta e nella rimozione di commenti princi
 - Si consiglia di integrare Aspose.Slides Java con altri strumenti per automatizzare le attività di presentazione.
 
 ## Sezione FAQ
-1. **Cosa sono i commenti dei genitori?**
-   - I commenti dei genitori fungono da annotazioni principali su una diapositiva, a cui è possibile allegare le risposte, favorendo un feedback strutturato.
-2. **Come faccio a gestire i commenti di più autori?**
-   - Aggiungi diverso `ICommentAuthor` istanze che rappresentano ciascun autore e allegare i rispettivi commenti.
-3. **Posso rimuovere solo risposte specifiche senza incidere sul commento principale?**
-   - Attualmente, la rimozione di un commento principale elimina anche le relative risposte. Valuta la possibilità di gestire manualmente i commenti se è necessaria una rimozione selettiva.
-4. **Quali sono alcuni problemi comuni con le prestazioni di Aspose.Slides Java?**
-   - Le prestazioni potrebbero peggiorare con presentazioni molto grandi; ottimizzare la gestione efficiente della memoria e dell'elaborazione.
-5. **Dove posso ottenere supporto per l'utilizzo avanzato di Aspose.Slides?**
-   - Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per ricevere supporto dalla community o contattare il servizio clienti per ulteriore assistenza.
+
+**Cosa sono i commenti dei genitori?**  
+I commenti dei genitori fungono da annotazioni principali su una diapositiva, a cui è possibile allegare le risposte, favorendo un feedback strutturato.
+
+**Come faccio a gestire i commenti di più autori?**  
+Aggiungi diverso `ICommentAuthor` istanze che rappresentano ciascun autore e allegare i rispettivi commenti.
+
+**Posso rimuovere solo risposte specifiche senza incidere sul commento principale?**  
+Attualmente, la rimozione di un commento principale elimina anche le relative risposte. Valuta la possibilità di gestire manualmente i commenti se è necessaria una rimozione selettiva.
+
+**Quali sono alcuni problemi comuni con le prestazioni di Aspose.Slides Java?**  
+Le prestazioni potrebbero peggiorare con presentazioni molto grandi; ottimizzare la gestione efficiente della memoria e dell'elaborazione.
+
+**Dove posso ottenere supporto per l'utilizzo avanzato di Aspose.Slides?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per ricevere supporto dalla community o contattare il servizio clienti per ulteriore assistenza.
 
 ## Risorse

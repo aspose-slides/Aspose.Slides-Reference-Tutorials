@@ -125,16 +125,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz PowerPoint prez
 Próbáld meg megvalósítani ezeket a konverziókat a projektjeidben, vagy fedezd fel az Aspose.Slides könyvtár speciális funkcióit.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez és konvertálásához Java használatával.
-2. **Dinamikusan módosíthatom a betűtípusokat a konvertálás során?**
-   - Igen, a bemutatóban bemutatott módon, különböző alapértelmezett betűtípusok beállításával.
-3. **Az Aspose.Slides kompatibilis a Java összes verziójával?**
-   - Több JDK verziót is támogat, de a 25.4-es verzióhoz legalább JDK 16 szükséges.
-4. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Fontold meg a Java környezeted optimalizálását és az Aspose.Slides memóriakezelési funkcióinak kihasználását.
+
+**Mi az Aspose.Slides?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez és konvertálásához Java használatával.
+
+**Dinamikusan módosíthatom a betűtípusokat a konvertálás során?**  
+Igen, a bemutatóban bemutatott módon, különböző alapértelmezett betűtípusok beállításával.
+
+**Az Aspose.Slides kompatibilis a Java összes verziójával?**  
+Több JDK verziót is támogat, de a 25.4-es verzióhoz legalább JDK 16 szükséges.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontold meg a Java környezeted optimalizálását és az Aspose.Slides memóriakezelési funkcióinak kihasználását.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel a hivatalos útmutatót a következő címen: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

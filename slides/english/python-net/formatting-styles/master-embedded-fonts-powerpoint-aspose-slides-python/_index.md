@@ -151,16 +151,20 @@ We encourage you to implement these techniques in your projects and explore furt
 
 ## FAQ Section
 
-1. **How do I ensure fonts are removed correctly?**
-   Verify the removal by checking the embedded fonts list after executing `remove_embedded_font()`.
-2. **Can this method be used for PDFs as well?**
-   Yes, Aspose.Slides supports similar operations for PDF documents, although additional steps may be required.
-3. **What if I encounter errors during font removal?**
-   Ensure the presentation file is not corrupted and that you have necessary permissions to modify it.
-4. **Is there a limit to the number of fonts I can embed?**
-   While Aspose.Slides does not impose strict limits, embedding too many fonts may impact performance and increase file size.
-5. **How do I troubleshoot font rendering issues?**
-   Check for updates in the Aspose.Slides library and consult their support forums for specific guidance.
+**How do I ensure fonts are removed correctly?**  
+Verify the removal by checking the embedded fonts list after executing `remove_embedded_font()`.
+
+**Can this method be used for PDFs as well?**  
+Yes, Aspose.Slides supports similar operations for PDF documents, although additional steps may be required.
+
+**What if I encounter errors during font removal?**  
+Ensure the presentation file is not corrupted and that you have necessary permissions to modify it.
+
+**Is there a limit to the number of fonts I can embed?**  
+While Aspose.Slides does not impose strict limits, embedding too many fonts may impact performance and increase file size.
+
+**How do I troubleshoot font rendering issues?**  
+Check for updates in the Aspose.Slides library and consult their support forums for specific guidance.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Python .NET Documentation](https://reference.aspose.com/slides/python-net/)

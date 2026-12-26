@@ -113,16 +113,21 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie Folien mithilfe i
 **Handlungsaufforderung:** Implementieren Sie diese Lösung in Ihrem nächsten Projekt, um die PowerPoint-Bearbeitung zu optimieren!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides Python?**
-   - Verwenden `pip install aspose.slides` um die Bibliothek zu Ihrer Umgebung hinzuzufügen.
-2. **Kann ich mehrere Folien gleichzeitig entfernen?**
-   - Derzeit müssen Sie anrufen `remove_at()` für jede Folie einzeln nach Index.
-3. **Was passiert, wenn ich versuche, einen nicht vorhandenen Folienindex zu entfernen?**
-   - Es tritt ein Fehler auf. Stellen Sie sicher, dass die Indizes innerhalb des vorhandenen Bereichs liegen.
-4. **Wie erhalte ich eine vorläufige Lizenz?**
-   - Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) für Details.
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Slides?**
-   - Schauen Sie sich die [offizielle Dokumentation](https://reference.aspose.com/slides/python-net/).
+
+**Wie installiere ich Aspose.Slides Python?**  
+Verwenden `pip install aspose.slides` um die Bibliothek zu Ihrer Umgebung hinzuzufügen.
+
+**Kann ich mehrere Folien gleichzeitig entfernen?**  
+Derzeit müssen Sie anrufen `remove_at()` für jede Folie einzeln nach Index.
+
+**Was passiert, wenn ich versuche, einen nicht vorhandenen Folienindex zu entfernen?**  
+Es tritt ein Fehler auf. Stellen Sie sicher, dass die Indizes innerhalb des vorhandenen Bereichs liegen.
+
+**Wie erhalte ich eine vorläufige Lizenz?**  
+Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) für Details.
+
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Slides?**  
+Schauen Sie sich die [offizielle Dokumentation](https://reference.aspose.com/slides/python-net/).
 
 ## Ressourcen
 - Dokumentation: [Offizielle Aspose.Slides-Dokumente](https://reference.aspose.com/slides/python-net/)

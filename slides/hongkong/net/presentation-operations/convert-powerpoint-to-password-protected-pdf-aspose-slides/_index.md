@@ -126,16 +126,21 @@ presentation.Save(outputPath, SaveFormat.Pdf, pdfOptions);
 - 探索 [Aspose 文檔](https://reference.aspose.com/slides/net/) 以獲得更高級的功能。
 
 ## 常見問題部分
-1. **我可以使用臨時許可證來測試此功能嗎？**
-   - 是的，從 Aspose 網站取得臨時許可證，即可無限制地探索功能。
-2. **可以為 PDF 的不同部分設定不同的密碼嗎？**
-   - 目前，Aspose.Slides 允許為整個文件設定一個密碼。
-3. **Aspose.Slides 支援哪些檔案格式？**
-   - 支援包括PPTX和ODP在內的多種格式。
-4. **如何利用這個函式庫有效率地處理大型簡報？**
-   - 利用記憶體管理實踐並及時處理物件以有效地管理資源。
-5. **此功能可以整合到 Web 應用程式中嗎？**
-   - 是的，Aspose.Slides 可用於 ASP.NET 應用程式中的伺服器端處理示範檔。
+
+**我可以使用臨時許可證來測試此功能嗎？**  
+是的，從 Aspose 網站取得臨時許可證，即可無限制地探索功能。
+
+**可以為 PDF 的不同部分設定不同的密碼嗎？**  
+目前，Aspose.Slides 允許為整個文件設定一個密碼。
+
+**Aspose.Slides 支援哪些檔案格式？**  
+支援包括PPTX和ODP在內的多種格式。
+
+**如何利用這個函式庫有效率地處理大型簡報？**  
+利用記憶體管理實踐並及時處理物件以有效地管理資源。
+
+**此功能可以整合到 Web 應用程式中嗎？**  
+是的，Aspose.Slides 可用於 ASP.NET 應用程式中的伺服器端處理示範檔。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/slides/net/)

@@ -132,16 +132,21 @@ Most már elsajátítottad a diák eltávolítását a referenciájuk alapján a
 Készen állsz a diaszerkesztés automatizálására? Próbáld ki, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a sok diából álló prezentációkat?**
-   - Használjon kötegelt feldolgozási technikákat, és optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával.
-2. **Az Aspose.Slides képes kezelni a különböző PowerPoint formátumokat?**
-   - Igen, támogatja többek között a PPT, PPTX és ODP formátumokat.
-3. **Mit tegyek, ha licencelési problémákba ütközöm?**
-   - Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy megfelelően inicializálta a licencet a kódban.
-4. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány diát távolíthatok el?**
-   - Nincs explicit korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat nagyon nagyméretű prezentációk esetén.
-5. **Hogyan oldhatom meg a diaeltávolítási hibákat?**
-   - Ellenőrizze a diaindexeket, és győződjön meg arról, hogy azok érvényes tartományokon belül vannak; erősítse meg, hogy a prezentáció megfelelően van betöltve.
+
+**Hogyan kezelhetem hatékonyan a sok diából álló prezentációkat?**  
+Használjon kötegelt feldolgozási technikákat, és optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával.
+
+**Az Aspose.Slides képes kezelni a különböző PowerPoint formátumokat?**  
+Igen, támogatja többek között a PPT, PPTX és ODP formátumokat.
+
+**Mit tegyek, ha licencelési problémákba ütközöm?**  
+Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy megfelelően inicializálta a licencet a kódban.
+
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány diát távolíthatok el?**  
+Nincs explicit korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat nagyon nagyméretű prezentációk esetén.
+
+**Hogyan oldhatom meg a diaeltávolítási hibákat?**  
+Ellenőrizze a diaindexeket, és győződjön meg arról, hogy azok érvényes tartományokon belül vannak; erősítse meg, hogy a prezentáció megfelelően van betöltve.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

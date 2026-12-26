@@ -190,20 +190,20 @@ Sie beherrschen nun das Laden, Durchsuchen, Ändern und Speichern von Präsentat
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Ausnahmen beim Laden einer Präsentation um?**
-   - Verwenden Sie Try-Catch-Blöcke, um E/A-bezogene Ausnahmen zu verwalten und die richtigen Fehlermeldungen zur Fehlerbehebung sicherzustellen.
+**Wie gehe ich mit Ausnahmen beim Laden einer Präsentation um?**  
+Verwenden Sie Try-Catch-Blöcke, um E/A-bezogene Ausnahmen zu verwalten und die richtigen Fehlermeldungen zur Fehlerbehebung sicherzustellen.
 
-2. **Kann Aspose.Slides neben PowerPoint auch andere Dateiformate bearbeiten?**
-   - Ja, es unterstützt verschiedene Formate wie unter anderem PDF, TIFF und HTML.
+**Kann Aspose.Slides neben PowerPoint auch andere Dateiformate bearbeiten?**  
+Ja, es unterstützt verschiedene Formate wie unter anderem PDF, TIFF und HTML.
 
-3. **Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**
-   - Sie können mit einer kostenlosen Testlizenz beginnen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**  
+Sie können mit einer kostenlosen Testlizenz beginnen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
 
-4. **Wie stelle ich sicher, dass meine Anwendung bei großen Präsentationen effizient läuft?**
-   - Verwenden Sie effiziente Schleifenkonstrukte und entsorgen Sie Objekte umgehend, um die Speichernutzung effektiv zu verwalten.
+**Wie stelle ich sicher, dass meine Anwendung bei großen Präsentationen effizient läuft?**  
+Verwenden Sie effiziente Schleifenkonstrukte und entsorgen Sie Objekte umgehend, um die Speichernutzung effektiv zu verwalten.
 
-5. **Ist es möglich, Aspose.Slides in eine Cloud-basierte Java-Anwendung zu integrieren?**
-   - Ja, indem Sie die Bibliothek in Ihrem serverseitigen Code einrichten, können Sie ihre Funktionen in Cloud-Umgebungen nutzen.
+**Ist es möglich, Aspose.Slides in eine Cloud-basierte Java-Anwendung zu integrieren?**  
+Ja, indem Sie die Bibliothek in Ihrem serverseitigen Code einrichten, können Sie ihre Funktionen in Cloud-Umgebungen nutzen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)

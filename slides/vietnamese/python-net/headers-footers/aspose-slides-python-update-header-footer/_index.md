@@ -134,16 +134,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng `pip install aspose.slides` để cài đặt nhanh chóng.
-2. **Tôi có thể sử dụng công cụ này mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng.
-3. **Aspose.Slides hỗ trợ những định dạng nào?**
-   - Nó hỗ trợ nhiều định dạng tệp trình bày khác nhau bao gồm PPT và PPTX.
-4. **Làm thế nào để cập nhật văn bản chân trang chỉ cho một số trang chiếu cụ thể?**
-   - Sửa đổi `set_all_footers_text` phương pháp logic để nhắm vào các slide cụ thể.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Slides ở đâu?**
-   - Thăm nom [Trang tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng `pip install aspose.slides` để cài đặt nhanh chóng.
+
+**Tôi có thể sử dụng công cụ này mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng.
+
+**Aspose.Slides hỗ trợ những định dạng nào?**  
+Nó hỗ trợ nhiều định dạng tệp trình bày khác nhau bao gồm PPT và PPTX.
+
+**Làm thế nào để cập nhật văn bản chân trang chỉ cho một số trang chiếu cụ thể?**  
+Sửa đổi `set_all_footers_text` phương pháp logic để nhắm vào các slide cụ thể.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Slides ở đâu?**  
+Thăm nom [Trang tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Python của Aspose Slides](https://reference.aspose.com/slides/python-net/)

@@ -147,20 +147,20 @@ En este tutorial, aprendiste a convertir una presentación a PDF con notas usand
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo automatizar la conversión de PDF para múltiples presentaciones?**
-   - Puede recorrer un directorio que contenga archivos PPTX y aplicar la misma función a cada archivo.
+**¿Cómo puedo automatizar la conversión de PDF para múltiples presentaciones?**  
+Puede recorrer un directorio que contenga archivos PPTX y aplicar la misma función a cada archivo.
 
-2. **¿Qué pasa si mis notas no aparecen correctamente en el PDF?**
-   - Revisa tu `NotesCommentsLayoutingOptions` configuraciones y asegúrese de que coincidan con el formato de salida deseado.
+**¿Qué pasa si mis notas no aparecen correctamente en el PDF?**  
+Revisa tu `NotesCommentsLayoutingOptions` configuraciones y asegúrese de que coincidan con el formato de salida deseado.
 
-3. **¿Puedo incluir comentarios junto con las notas?**
-   - Sí, configure el `comments_position` propiedad de manera similar a como la configuraste `notes_position`.
+**¿Puedo incluir comentarios junto con las notas?**  
+Sí, configure el `comments_position` propiedad de manera similar a como la configuraste `notes_position`.
 
-4. **¿Hay alguna forma de personalizar aún más el diseño del PDF?**
-   - Explorar más `PdfOptions` configuraciones para más opciones de personalización como márgenes y orientación.
+**¿Hay alguna forma de personalizar aún más el diseño del PDF?**  
+Explorar más `PdfOptions` configuraciones para más opciones de personalización como márgenes y orientación.
 
-5. **¿Qué pasa si mi archivo de presentación es muy grande?**
-   - Considere dividirlo en secciones más pequeñas o utilizar las funciones de optimización de memoria de Aspose.Slides.
+**¿Qué pasa si mi archivo de presentación es muy grande?**  
+Considere dividirlo en secciones más pequeñas o utilizar las funciones de optimización de memoria de Aspose.Slides.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

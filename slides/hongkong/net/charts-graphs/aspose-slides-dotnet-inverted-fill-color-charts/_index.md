@@ -120,16 +120,22 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/SetInvertFillColorChart_out.pptx", SaveFormat
 現在您已經了解如何使用 Aspose.Slides for .NET 設定圖表並實現反轉填滿色彩功能。此功能可顯著增強簡報的資料視覺化能力。 
 為了進一步探索，請考慮將圖表整合到動態簡報中或探索 Aspose.Slides 提供的其他圖表類型。
 ## 常見問題部分
-1. **如何處理圖表中的多個系列？**
-   - 使用新增每個系列 `chart.ChartData.Series.Add` 並填入如上所示的各個數據點。
-2. **我也可以自訂正值的顏色嗎？**
-   - 是的，修改 `series.Format.Fill.SolidFillColor.Color` 為所有非負值設定特定顏色。
-3. **如果我的圖表無法正確顯示負值怎麼辦？**
-   - 確保 `InvertIfNegative` 設定為 true 並檢查資料點是否正確分配了負值。
-4. **如何以不同的格式儲存簡報？**
-   - 使用適當的值 `SaveFormat` 呼叫時枚舉 `Save`。
-5. **有沒有辦法利用即時數據自動更新圖表？**
-   - 雖然 Aspose.Slides 不支援即時資料綁定，但您可以透過修改資料點和儲存變更以程式方式更新圖表。
+
+**如何處理圖表中的多個系列？**  
+使用新增每個系列 `chart.ChartData.Series.Add` 並填入如上所示的各個數據點。
+
+**我也可以自訂正值的顏色嗎？**  
+是的，修改 `series.Format.Fill.SolidFillColor.Color` 為所有非負值設定特定顏色。
+
+**如果我的圖表無法正確顯示負值怎麼辦？**  
+確保 `InvertIfNegative` 設定為 true 並檢查資料點是否正確分配了負值。
+
+**如何以不同的格式儲存簡報？**  
+使用適當的值 `SaveFormat` 呼叫時枚舉 `Save`。
+
+**有沒有辦法利用即時數據自動更新圖表？**  
+雖然 Aspose.Slides 不支援即時資料綁定，但您可以透過修改資料點和儲存變更以程式方式更新圖表。
+
 ## 資源
 - **文件**：探索詳細的 API 參考 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 - **下載**：取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/net/).

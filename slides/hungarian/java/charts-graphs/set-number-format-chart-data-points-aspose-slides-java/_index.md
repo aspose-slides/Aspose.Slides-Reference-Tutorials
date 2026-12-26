@@ -185,20 +185,20 @@ Készen állsz mélyebbre merülni? Tekints meg további forrásokat:
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides-t Java-ban?**
-   - Ez egy hatékony könyvtár prezentációk programozott létrehozásához, szerkesztéséhez és konvertálásához.
+**Mire használják az Aspose.Slides-t Java-ban?**  
+Ez egy hatékony könyvtár prezentációk programozott létrehozásához, szerkesztéséhez és konvertálásához.
 
-2. **Hogyan kezelhetek nagy adathalmazokat diagramokban?**
-   - A teljesítmény javítása érdekében érdemes lehet optimalizálni az adatszerkezeteket és korlátozni a sorozatok vagy pontok számát.
+**Hogyan kezelhetek nagy adathalmazokat diagramokban?**  
+A teljesítmény javítása érdekében érdemes lehet optimalizálni az adatszerkezeteket és korlátozni a sorozatok vagy pontok számát.
 
-3. **Használhatom az Aspose.Slides-t más Java könyvtárakkal?**
-   - Igen, jól integrálható olyan könyvtárakkal, mint az Apache POI, az Office dokumentumok kezeléséhez.
+**Használhatom az Aspose.Slides-t más Java könyvtárakkal?**  
+Igen, jól integrálható olyan könyvtárakkal, mint az Apache POI, az Office dokumentumok kezeléséhez.
 
-4. **Milyen gyakori problémák merülhetnek fel a diagramszámok formázásakor?**
-   - Győződjön meg arról, hogy a megfelelő formátumkódot használja; a részletekért lásd az Aspose dokumentációját.
+**Milyen gyakori problémák merülhetnek fel a diagramszámok formázásakor?**  
+Győződjön meg arról, hogy a megfelelő formátumkódot használja; a részletekért lásd az Aspose dokumentációját.
 
-5. **Hogyan oldhatom meg a fájlmentési hibákat az Aspose.Slides-ben?**
-   - Ellenőrizze a könyvtárengedélyeket, és győződjön meg arról, hogy az elérési utak helyesen vannak megadva.
+**Hogyan oldhatom meg a fájlmentési hibákat az Aspose.Slides-ben?**  
+Ellenőrizze a könyvtárengedélyeket, és győződjön meg arról, hogy az elérési utak helyesen vannak megadva.
 
 ## Erőforrás
 

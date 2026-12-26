@@ -107,16 +107,22 @@ Para garantir o desempenho ideal ao usar o Aspose.Slides:
 Você aprendeu a criar e formatar um retângulo no PowerPoint usando o Aspose.Slides para .NET. Este tutorial abordou a configuração do seu ambiente, a implementação do código e a exploração de aplicações práticas. Para explorar mais a fundo, considere explorar formas mais complexas ou automatizar conjuntos de slides inteiros com esta poderosa biblioteca.
 Experimente usar cores e estilos de borda diferentes para ver como eles podem melhorar suas apresentações!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca abrangente que permite aos desenvolvedores criar, modificar e manipular apresentações do PowerPoint programaticamente.
-2. **Como instalo o Aspose.Slides?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes conforme descrito na seção de configuração acima.
-3. **Posso aplicar outras formas usando este método?**
-   - Sim, você pode usar um código semelhante para criar várias formas, como círculos e elipses, alterando o `ShapeType`.
-4. **Quais são os problemas comuns ao formatar formas?**
-   - Problemas comuns incluem posicionamento ou dimensionamento incorreto devido à configuração incorreta de parâmetros.
-5. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize o uso de recursos, gerencie a memória de forma eficaz e use práticas de codificação eficientes, conforme discutido na seção de desempenho.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca abrangente que permite aos desenvolvedores criar, modificar e manipular apresentações do PowerPoint programaticamente.
+
+**Como instalo o Aspose.Slides?**  
+Use o .NET CLI ou o Gerenciador de Pacotes conforme descrito na seção de configuração acima.
+
+**Posso aplicar outras formas usando este método?**  
+Sim, você pode usar um código semelhante para criar várias formas, como círculos e elipses, alterando o `ShapeType`.
+
+**Quais são os problemas comuns ao formatar formas?**  
+Problemas comuns incluem posicionamento ou dimensionamento incorreto devido à configuração incorreta de parâmetros.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize o uso de recursos, gerencie a memória de forma eficaz e use práticas de codificação eficientes, conforme discutido na seção de desempenho.
+
 ## Recursos
 - [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - [Baixe Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)

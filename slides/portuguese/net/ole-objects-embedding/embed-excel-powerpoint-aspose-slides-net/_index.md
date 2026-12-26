@@ -147,20 +147,20 @@ Seguindo este tutorial, você aprendeu a incorporar quadros de objetos OLE em ap
 
 ## Seção de perguntas frequentes
 
-1. **Quais formatos de arquivo são suportados para incorporação como objetos OLE?**
-   - Os formatos comumente suportados incluem Excel, documentos do Word, PDFs, etc.
+**Quais formatos de arquivo são suportados para incorporação como objetos OLE?**  
+Os formatos comumente suportados incluem Excel, documentos do Word, PDFs, etc.
 
-2. **Como posso atualizar o objeto incorporado dinamicamente?**
-   - Você pode reinserir uma versão atualizada do arquivo substituindo o quadro do objeto OLE existente.
+**Como posso atualizar o objeto incorporado dinamicamente?**  
+Você pode reinserir uma versão atualizada do arquivo substituindo o quadro do objeto OLE existente.
 
-3. **Posso incorporar vários objetos OLE em um único slide?**
-   - Sim, você pode adicionar vários quadros chamando `AddOleObjectFrame` para cada objeto.
+**Posso incorporar vários objetos OLE em um único slide?**  
+Sim, você pode adicionar vários quadros chamando `AddOleObjectFrame` para cada objeto.
 
-4. **O que acontece se o arquivo de origem do Excel for modificado após a incorporação?**
-   - As alterações no arquivo de origem não serão refletidas, a menos que o PowerPoint seja atualizado com a nova versão do arquivo.
+**O que acontece se o arquivo de origem do Excel for modificado após a incorporação?**  
+As alterações no arquivo de origem não serão refletidas, a menos que o PowerPoint seja atualizado com a nova versão do arquivo.
 
-5. **Existe um limite para o tamanho dos arquivos que posso incorporar usando o Aspose.Slides?**
-   - Embora não haja um limite rígido, arquivos muito grandes podem afetar o desempenho e devem ser otimizados, se possível.
+**Existe um limite para o tamanho dos arquivos que posso incorporar usando o Aspose.Slides?**  
+Embora não haja um limite rígido, arquivos muito grandes podem afetar o desempenho e devem ser otimizados, se possível.
 
 ## Recursos
 

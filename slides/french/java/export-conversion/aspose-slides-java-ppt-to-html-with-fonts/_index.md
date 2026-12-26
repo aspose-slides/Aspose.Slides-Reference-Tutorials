@@ -161,16 +161,21 @@ Vous avez appris à convertir des présentations PowerPoint au format HTML tout 
 Prêt à l'essayer ? Implémentez cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Quels sont les avantages de l’utilisation d’Aspose.Slides pour Java ?**
-   - Il offre des conversions haute fidélité et de nombreuses options de personnalisation.
-2. **Puis-je convertir des présentations avec du multimédia intégré en HTML ?**
-   - Oui, mais assurez-vous que votre environnement de sortie prend en charge les types de médias.
-3. **Est-il possible d'exclure des diapositives spécifiques lors de la conversion ?**
-   - Aspose.Slides permet un contrôle au niveau des diapositives ; vous pouvez sélectionner par programmation les diapositives à inclure ou à exclure.
-4. **Comment gérer les licences pour un projet commercial ?**
-   - Achetez une licence via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
-5. **Que faire si les polices ne s'affichent pas correctement dans la sortie HTML ?**
-   - Vérifiez votre liste d’exclusion de polices et vérifiez que les polices nécessaires sont installées sur votre système.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Slides pour Java ?**  
+Il offre des conversions haute fidélité et de nombreuses options de personnalisation.
+
+**Puis-je convertir des présentations avec du multimédia intégré en HTML ?**  
+Oui, mais assurez-vous que votre environnement de sortie prend en charge les types de médias.
+
+**Est-il possible d'exclure des diapositives spécifiques lors de la conversion ?**  
+Aspose.Slides permet un contrôle au niveau des diapositives ; vous pouvez sélectionner par programmation les diapositives à inclure ou à exclure.
+
+**Comment gérer les licences pour un projet commercial ?**  
+Achetez une licence via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
+
+**Que faire si les polices ne s'affichent pas correctement dans la sortie HTML ?**  
+Vérifiez votre liste d’exclusion de polices et vérifiez que les polices nécessaires sont installées sur votre système.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Java d'Aspose.Slides](https://reference.aspose.com/slides/java/).

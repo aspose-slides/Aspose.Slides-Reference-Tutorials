@@ -125,16 +125,21 @@ Aspose.Slides untuk .NET menawarkan kerangka kerja yang tangguh untuk mengotomat
 **Langkah Berikutnya**Jelajahi fitur Aspose.Slides yang lebih canggih atau integrasikan ke dalam proyek yang lebih besar untuk lebih menyederhanakan alur kerja Anda.
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani kumpulan data besar di PowerPoint menggunakan Aspose.Slides?**
-   - Gunakan teknik hemat memori dan optimalkan logika pemrosesan data Anda.
-2. **Bisakah saya menyesuaikan gaya bagan dengan Aspose.Slides?**
-   - Ya, opsi penyesuaian yang luas tersedia untuk warna, font, dan tata letak.
-3. **Bagaimana cara menangani kesalahan saat menyimpan presentasi?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dengan baik.
-4. **Apakah mungkin untuk mengintegrasikan Aspose.Slides ke dalam aplikasi web?**
-   - Tentu saja! Aplikasi ini berfungsi dengan baik di lingkungan desktop dan web menggunakan framework .NET.
-5. **Jenis bagan apa yang didukung oleh Aspose.Slides?**
-   - Beragam, dari diagram batang dasar hingga diagram sebar yang rumit, dan masih banyak lagi.
+
+**Apa cara terbaik untuk menangani kumpulan data besar di PowerPoint menggunakan Aspose.Slides?**  
+Gunakan teknik hemat memori dan optimalkan logika pemrosesan data Anda.
+
+**Bisakah saya menyesuaikan gaya bagan dengan Aspose.Slides?**  
+Ya, opsi penyesuaian yang luas tersedia untuk warna, font, dan tata letak.
+
+**Bagaimana cara menangani kesalahan saat menyimpan presentasi?**  
+Terapkan blok try-catch untuk mengelola pengecualian dengan baik.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Slides ke dalam aplikasi web?**  
+Tentu saja! Aplikasi ini berfungsi dengan baik di lingkungan desktop dan web menggunakan framework .NET.
+
+**Jenis bagan apa yang didukung oleh Aspose.Slides?**  
+Beragam, dari diagram batang dasar hingga diagram sebar yang rumit, dan masih banyak lagi.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides untuk .NET](https://reference.aspose.com/slides/net/)

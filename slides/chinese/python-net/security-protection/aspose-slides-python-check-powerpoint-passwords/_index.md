@@ -178,16 +178,20 @@ import aspose.slides as slides
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   - 用于以编程方式管理 PowerPoint 演示文稿的库。
-2. **如何安装 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
-3. **我可以使用这个库检查 OpenXML 格式的密码吗？**
-   - 是的，Aspose.Slides 支持各种 Microsoft Office 文件格式，包括 OpenXML。
-4. **如果我的演示文稿损坏了怎么办？**
-   - 妥善处理异常以确保您的应用程序保持稳定。
-5. **我可以处理的文件数量有限制吗？**
-   - 没有固有的限制；但是，性能可能会根据系统资源和文件复杂性而有所不同。
+**什么是 Aspose.Slides？**  
+用于以编程方式管理 PowerPoint 演示文稿的库。
+
+**如何安装 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
+
+**我可以使用这个库检查 OpenXML 格式的密码吗？**  
+是的，Aspose.Slides 支持各种 Microsoft Office 文件格式，包括 OpenXML。
+
+**如果我的演示文稿损坏了怎么办？**  
+妥善处理异常以确保您的应用程序保持稳定。
+
+**我可以处理的文件数量有限制吗？**  
+没有固有的限制；但是，性能可能会根据系统资源和文件复杂性而有所不同。
 
 ## 资源
 

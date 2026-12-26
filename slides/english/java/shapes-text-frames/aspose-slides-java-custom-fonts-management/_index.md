@@ -139,16 +139,22 @@ In this tutorial, you've learned how to load, render, and manage custom fonts in
 - Experiment with different font styles to find what best suits your needs.
 **Call-to-Action**: Implement these solutions in your next presentation project and witness a transformation in its appearance!
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - A powerful library for managing PowerPoint presentations in Java.
-2. **How do I load custom fonts using Aspose.Slides?**
-   - Use `FontsLoader.loadExternalFonts` with the path to your font files.
-3. **Can I use multiple custom fonts in a single presentation?**
-   - Yes, specify all required font paths when loading them.
-4. **What should I do if my custom fonts aren't displaying correctly?**
-   - Ensure the font files are accessible and clear the font cache if needed.
-5. **How can I optimize performance when using Aspose.Slides?**
-   - Regularly manage resources, clear caches, and follow Java memory management best practices.
+
+**What is Aspose.Slides for Java?**  
+A powerful library for managing PowerPoint presentations in Java.
+
+**How do I load custom fonts using Aspose.Slides?**  
+Use `FontsLoader.loadExternalFonts` with the path to your font files.
+
+**Can I use multiple custom fonts in a single presentation?**  
+Yes, specify all required font paths when loading them.
+
+**What should I do if my custom fonts aren't displaying correctly?**  
+Ensure the font files are accessible and clear the font cache if needed.
+
+**How can I optimize performance when using Aspose.Slides?**  
+Regularly manage resources, clear caches, and follow Java memory management best practices.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

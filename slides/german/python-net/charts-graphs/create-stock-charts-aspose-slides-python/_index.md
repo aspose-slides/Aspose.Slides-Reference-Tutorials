@@ -140,16 +140,21 @@ Die Anwendung dieser Vorgehensweisen gewährleistet eine reibungslose Leistung a
 Das Erstellen von Aktiendiagrammen mit Aspose.Slides für Python ist eine einfache und dennoch leistungsstarke Möglichkeit, Finanzdaten zu visualisieren. In dieser Anleitung haben Sie gelernt, wie Sie Ihre Umgebung einrichten, ein Diagramm hinzufügen und konfigurieren und dessen Erscheinungsbild anpassen. Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, können Sie mit verschiedenen Diagrammtypen experimentieren oder zusätzliche Datenquellen integrieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer temporären Lizenz beginnen, um alle Funktionen ohne Einschränkungen zu testen.
-2. **Welche Diagrammtypen werden in Aspose.Slides unterstützt?**
-   - Neben Aktiendiagrammen unterstützt es verschiedene andere Typen wie Balken-, Linien-, Kreisdiagramme usw.
-3. **Wie aktualisiere ich die Daten eines vorhandenen Diagramms?**
-   - Greifen Sie auf die Datenpunkte der Serie zu und ändern Sie sie wie oben gezeigt.
-4. **Ist es möglich, Diagramme in andere Formate als PowerPoint zu exportieren?**
-   - Aspose.Slides konzentriert sich in erster Linie auf Präsentationsformate. Sie können Diagramme jedoch auch für andere Zwecke in Bilder umwandeln.
-5. **Kann ich die Erstellung von Aktiencharts in eine Webanwendung integrieren?**
-   - Ja, durch die Verwendung von Frameworks wie Flask oder Django können Sie Präsentationen dynamisch generieren und bereitstellen.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer temporären Lizenz beginnen, um alle Funktionen ohne Einschränkungen zu testen.
+
+**Welche Diagrammtypen werden in Aspose.Slides unterstützt?**  
+Neben Aktiendiagrammen unterstützt es verschiedene andere Typen wie Balken-, Linien-, Kreisdiagramme usw.
+
+**Wie aktualisiere ich die Daten eines vorhandenen Diagramms?**  
+Greifen Sie auf die Datenpunkte der Serie zu und ändern Sie sie wie oben gezeigt.
+
+**Ist es möglich, Diagramme in andere Formate als PowerPoint zu exportieren?**  
+Aspose.Slides konzentriert sich in erster Linie auf Präsentationsformate. Sie können Diagramme jedoch auch für andere Zwecke in Bilder umwandeln.
+
+**Kann ich die Erstellung von Aktiencharts in eine Webanwendung integrieren?**  
+Ja, durch die Verwendung von Frameworks wie Flask oder Django können Sie Präsentationen dynamisch generieren und bereitstellen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

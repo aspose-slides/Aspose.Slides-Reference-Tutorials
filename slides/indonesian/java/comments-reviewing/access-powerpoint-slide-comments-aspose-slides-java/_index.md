@@ -148,16 +148,21 @@ Mengakses komentar dari slide PowerPoint menggunakan Aspose.Slides untuk Java mu
 Untuk terus menjelajahi Aspose.Slides, pertimbangkan untuk bereksperimen dengan fungsi lain seperti manipulasi slide atau mengonversi presentasi ke dalam format berbeda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram dalam Java.
-2. **Bisakah saya mengakses komentar dari beberapa slide sekaligus?**
-   - Ya, ulangi semua penulis dan komentar terkait di seluruh presentasi.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Buang `Presentation` objek dengan segera dan pertimbangkan untuk memproses slide dalam beberapa bagian jika perlu.
-4. **Apakah mungkin untuk mengubah komentar slide menggunakan Aspose.Slides?**
-   - Saat ini, Anda dapat mengakses tetapi tidak dapat langsung mengubah komentar. Namun, Anda dapat membuat ulang slide dengan konten yang diperbarui.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram dalam Java.
+
+**Bisakah saya mengakses komentar dari beberapa slide sekaligus?**  
+Ya, ulangi semua penulis dan komentar terkait di seluruh presentasi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Buang `Presentation` objek dengan segera dan pertimbangkan untuk memproses slide dalam beberapa bagian jika perlu.
+
+**Apakah mungkin untuk mengubah komentar slide menggunakan Aspose.Slides?**  
+Saat ini, Anda dapat mengakses tetapi tidak dapat langsung mengubah komentar. Namun, Anda dapat membuat ulang slide dengan konten yang diperbarui.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

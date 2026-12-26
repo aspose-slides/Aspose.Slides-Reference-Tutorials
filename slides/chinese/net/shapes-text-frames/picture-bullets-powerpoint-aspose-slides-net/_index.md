@@ -151,16 +151,21 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 **后续步骤**：尝试将这些技术集成到实际项目中，或探索动画和幻灯片过渡等其他自定义功能。
 
 ## 常见问题解答部分
-1. **如何更改项目符号图像的大小？**
-   - 调整 `paragraph.ParagraphFormat.Bullet.Height` 财产。
-2. **我可以在一个演示文稿中添加多张图片作为项目符号吗？**
-   - 是的，根据需要加载不同的图像并将它们分配到段落。
-3. **Aspose.Slides 支持哪些文件格式？**
-   - 除了 PPTX 和 PPT，它还支持 PDF、SVG 等。
-4. **项目符号的图像尺寸有限制吗？**
-   - 没有具体限制，但较大的图像可能会影响性能。
-5. **我可以使用 Aspose.Slides 自动创建幻灯片吗？**
-   - 当然！你可以用编程的方式编写整个演示文稿的脚本。
+
+**如何更改项目符号图像的大小？**  
+调整 `paragraph.ParagraphFormat.Bullet.Height` 财产。
+
+**我可以在一个演示文稿中添加多张图片作为项目符号吗？**  
+是的，根据需要加载不同的图像并将它们分配到段落。
+
+**Aspose.Slides 支持哪些文件格式？**  
+除了 PPTX 和 PPT，它还支持 PDF、SVG 等。
+
+**项目符号的图像尺寸有限制吗？**  
+没有具体限制，但较大的图像可能会影响性能。
+
+**我可以使用 Aspose.Slides 自动创建幻灯片吗？**  
+当然！你可以用编程的方式编写整个演示文稿的脚本。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/net/)

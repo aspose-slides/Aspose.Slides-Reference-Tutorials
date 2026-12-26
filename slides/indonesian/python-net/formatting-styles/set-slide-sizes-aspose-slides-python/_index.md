@@ -118,16 +118,21 @@ Tutorial ini membahas pengaturan ukuran slide di PowerPoint menggunakan Aspose.S
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai ukuran slide dalam proyek Anda dan integrasikan fungsi ini ke dalam alur kerja otomatisasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides`.
-2. **Apa saja pilihan lisensi untuk Aspose.Slides?**
-   - Anda dapat membeli lisensi penuh atau memperoleh lisensi sementara untuk tujuan evaluasi.
-3. **Bisakah saya mengatur ukuran slide selain A4 dengan Aspose.Slides?**
-   - Ya, Anda dapat menentukan dimensi khusus menggunakan `set_size(width, height)` metode.
-4. **Bagaimana jika konten saya tidak muat setelah mengubah ukuran slide?**
-   - Menggunakan `slides.SlideSizeScaleType.ENSURE_FIT` untuk menyesuaikan konten tanpa distorsi.
-5. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Ya, ini mendukung berbagai format PowerPoint termasuk PPT dan PPTX.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides`.
+
+**Apa saja pilihan lisensi untuk Aspose.Slides?**  
+Anda dapat membeli lisensi penuh atau memperoleh lisensi sementara untuk tujuan evaluasi.
+
+**Bisakah saya mengatur ukuran slide selain A4 dengan Aspose.Slides?**  
+Ya, Anda dapat menentukan dimensi khusus menggunakan `set_size(width, height)` metode.
+
+**Bagaimana jika konten saya tidak muat setelah mengubah ukuran slide?**  
+Menggunakan `slides.SlideSizeScaleType.ENSURE_FIT` untuk menyesuaikan konten tanpa distorsi.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Ya, ini mendukung berbagai format PowerPoint termasuk PPT dan PPTX.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

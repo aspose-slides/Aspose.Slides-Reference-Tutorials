@@ -129,16 +129,20 @@ Az Aspose.Slides for .NET segítségével az egyedi azonosítókkal elérhető d
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használja a megadott telepítési parancsokat a .NET CLI-n vagy a Package Manager Console-on keresztül.
-3. **Hozzáférhetek a diákhoz anélkül, hogy előre tudnám az azonosítójukat?**
-   - Bár lehetséges, az azonosítón alapuló hozzáférés hatékonyabb a célzott műveletekhez.
-4. **Milyen gyakori teljesítményproblémák merülnek fel az Aspose.Slides használatakor?**
-   - A problémák gyakran a nem megfelelő erőforrás-gazdálkodásból és a nagy fájlok kezeléséből erednek.
-5. **Hol találok további forrásokat az Aspose.Slides-on?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
+**Mi az Aspose.Slides .NET-hez?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használja a megadott telepítési parancsokat a .NET CLI-n vagy a Package Manager Console-on keresztül.
+
+**Hozzáférhetek a diákhoz anélkül, hogy előre tudnám az azonosítójukat?**  
+Bár lehetséges, az azonosítón alapuló hozzáférés hatékonyabb a célzott műveletekhez.
+
+**Milyen gyakori teljesítményproblémák merülnek fel az Aspose.Slides használatakor?**  
+A problémák gyakran a nem megfelelő erőforrás-gazdálkodásból és a nagy fájlok kezeléséből erednek.
+
+**Hol találok további forrásokat az Aspose.Slides-on?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

@@ -129,16 +129,21 @@ pres.save(outFilePath, SaveFormat.Pptx);
 探索 Aspose.Slides 的更多功能或將其與其他系統整合以實現更動態的演示。實施此解決方案並查看您的 PowerPoint 創作的不同！
 
 ## 常見問題部分
-1. **如何使用繪圖指南對齊物件？**
-   - 使用指南作為參考點，在投影片上精確定位元素。
-2. **Aspose.Slides 可以在每張投影片中新增多個指南嗎？**
-   - 是的，您可以根據需要添加多條垂直和水平參考線。
-3. **哪些版本的 Java 與 Aspose.Slides for Java 25.4 相容？**
-   - 建議使用JDK 16；但是，相容性可能會根據您的設定而有所不同。
-4. **在大型簡報中新增指南時是否有效能問題？**
-   - 除非處理異常大的檔案或複雜的操作，否則效能應保持穩定。
-5. **在哪裡可以找到更多進階功能的資源？**
-   - 探索 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以獲得有關附加功能的全面指導。
+
+**如何使用繪圖指南對齊物件？**  
+使用指南作為參考點，在投影片上精確定位元素。
+
+**Aspose.Slides 可以在每張投影片中新增多個指南嗎？**  
+是的，您可以根據需要添加多條垂直和水平參考線。
+
+**哪些版本的 Java 與 Aspose.Slides for Java 25.4 相容？**  
+建議使用JDK 16；但是，相容性可能會根據您的設定而有所不同。
+
+**在大型簡報中新增指南時是否有效能問題？**  
+除非處理異常大的檔案或複雜的操作，否則效能應保持穩定。
+
+**在哪裡可以找到更多進階功能的資源？**  
+探索 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以獲得有關附加功能的全面指導。
 
 ## 資源
 - **文件:** [Aspose.Slides Java 參考](https://reference.aspose.com/slides/java/)

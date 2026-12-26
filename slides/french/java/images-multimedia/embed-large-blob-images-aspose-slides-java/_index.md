@@ -136,16 +136,20 @@ Dans ce tutoriel, vous avez appris à ajouter une image blob volumineuse à une 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une image blob ?**
-   - Un « blob » fait référence à un objet binaire volumineux, souvent utilisé pour stocker des fichiers volumineux comme des images.
-2. **Puis-je ajouter plusieurs images à la fois ?**
-   - Oui, parcourez plusieurs chemins de fichiers et répétez le processus d'ajout pour chaque image.
-3. **Comment gérer les exceptions lors de l'ajout d'images ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions pendant les opérations sur les fichiers.
-4. **Existe-t-il un moyen d’optimiser davantage l’utilisation de la mémoire ?**
-   - Au-delà de l'utilisation `KeepLocked`, pensez à compresser les images avant de les intégrer.
-5. **Que dois-je faire si l’image n’apparaît pas correctement dans la présentation ?**
-   - Vérifiez le chemin et assurez-vous que l’image est accessible ; vérifiez les erreurs lors de la lecture du fichier.
+**Qu'est-ce qu'une image blob ?**  
+Un « blob » fait référence à un objet binaire volumineux, souvent utilisé pour stocker des fichiers volumineux comme des images.
+
+**Puis-je ajouter plusieurs images à la fois ?**  
+Oui, parcourez plusieurs chemins de fichiers et répétez le processus d'ajout pour chaque image.
+
+**Comment gérer les exceptions lors de l'ajout d'images ?**  
+Utilisez des blocs try-catch pour gérer les exceptions pendant les opérations sur les fichiers.
+
+**Existe-t-il un moyen d’optimiser davantage l’utilisation de la mémoire ?**  
+Au-delà de l'utilisation `KeepLocked`, pensez à compresser les images avant de les intégrer.
+
+**Que dois-je faire si l’image n’apparaît pas correctement dans la présentation ?**  
+Vérifiez le chemin et assurez-vous que l’image est accessible ; vérifiez les erreurs lors de la lecture du fichier.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

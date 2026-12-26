@@ -99,16 +99,22 @@ Door deze handleiding te volgen, kunt u afbeeldingen in PowerPoint-presentaties 
 Ontdek meer functies van Aspose.Slides om je presentatiebestanden verder te verbeteren. Experimenteer met verschillende afbeeldingsformaten of automatiseer het compressieproces voor meerdere dia's.
 **Probeer het eens**: Begin vandaag nog met het comprimeren van afbeeldingen in uw presentaties door deze oplossing te implementeren!
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een bibliotheek voor het programmatisch werken met PowerPoint-presentaties.
-2. **Kan ik alle afbeeldingen in een presentatie in één keer comprimeren?**
-   - Ja, herhaal alle dia's en afbeeldingsframes om compressie toe te passen.
-3. **Heeft het comprimeren van een afbeelding aanzienlijke invloed op de kwaliteit ervan?**
-   - Er kan sprake zijn van enige kwaliteitsvermindering. Kies een DPI die de juiste balans biedt tussen grootte en helderheid.
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - U kunt beginnen met een gratis proefversie, maar voor alle functies moet u een licentie aanschaffen.
-5. **Hoe kan ik meerdere presentaties tegelijk verwerken?**
-   - Schrijf scripts die door de mappen met uw PowerPoint-bestanden heen loopen voor batchverwerking.
+
+**Wat is Aspose.Slides?**  
+Een bibliotheek voor het programmatisch werken met PowerPoint-presentaties.
+
+**Kan ik alle afbeeldingen in een presentatie in één keer comprimeren?**  
+Ja, herhaal alle dia's en afbeeldingsframes om compressie toe te passen.
+
+**Heeft het comprimeren van een afbeelding aanzienlijke invloed op de kwaliteit ervan?**  
+Er kan sprake zijn van enige kwaliteitsvermindering. Kies een DPI die de juiste balans biedt tussen grootte en helderheid.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+U kunt beginnen met een gratis proefversie, maar voor alle functies moet u een licentie aanschaffen.
+
+**Hoe kan ik meerdere presentaties tegelijk verwerken?**  
+Schrijf scripts die door de mappen met uw PowerPoint-bestanden heen loopen voor batchverwerking.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/python-net/)

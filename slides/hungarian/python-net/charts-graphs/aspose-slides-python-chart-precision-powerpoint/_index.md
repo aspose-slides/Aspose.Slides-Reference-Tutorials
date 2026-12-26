@@ -91,16 +91,22 @@ Elsajátítottad, hogyan készíthetsz és formázhatsz precíz diagramokat az A
 - Fedezze fel az Aspose.Slides további formázási lehetőségeit.
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő prezentációdban, és nézd, ahogy az adataid életre kelnek!
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használja a következő parancsot: `pip install aspose.slides`.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a kibővített funkciók érdekében.
-3. **Milyen diagramtípusok támogatottak?**
-   - Különböző típusok, beleértve a vonalat, a sávot, a kört és egyebeket.
-4. **Hogyan formázhatok számokat a diagramjaimban?**
-   - Használd a `number_format_of_values` attribútum a pontosság beállításához.
-5. **Alkalmas az Aspose.Slides nagyméretű prezentációkhoz?**
-   - Igen, a hatékonyságot szem előtt tartva tervezték, még kiterjedt adatmennyiség esetén is.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használja a következő parancsot: `pip install aspose.slides`.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a kibővített funkciók érdekében.
+
+**Milyen diagramtípusok támogatottak?**  
+Különböző típusok, beleértve a vonalat, a sávot, a kört és egyebeket.
+
+**Hogyan formázhatok számokat a diagramjaimban?**  
+Használd a `number_format_of_values` attribútum a pontosság beállításához.
+
+**Alkalmas az Aspose.Slides nagyméretű prezentációkhoz?**  
+Igen, a hatékonyságot szem előtt tartva tervezték, még kiterjedt adatmennyiség esetén is.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Letöltés](https://releases.aspose.com/slides/python-net/)

@@ -132,20 +132,20 @@ Bạn đã sẵn sàng nâng cao khả năng thuyết trình của mình chưa? 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản JDK nào tương thích với Aspose.Slides cho Java 25.4?**
-   - Khuyến khích sử dụng JDK 16 trở lên.
+**Phiên bản JDK nào tương thích với Aspose.Slides cho Java 25.4?**  
+Khuyến khích sử dụng JDK 16 trở lên.
 
-2. **Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Slides?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Slides?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-3. **Có hỗ trợ xoay 3D trên các hình dạng khác ngoài hình chữ nhật không?**
-   - Có, các phương pháp tương tự cũng áp dụng cho các AutoShape khác có trong Aspose.Slides.
+**Có hỗ trợ xoay 3D trên các hình dạng khác ngoài hình chữ nhật không?**  
+Có, các phương pháp tương tự cũng áp dụng cho các AutoShape khác có trong Aspose.Slides.
 
-4. **Tôi có thể tùy chỉnh thêm hiệu ứng ánh sáng không?**
-   - Thư viện cung cấp nhiều cài đặt sẵn cho đèn và tùy chọn tùy chỉnh.
+**Tôi có thể tùy chỉnh thêm hiệu ứng ánh sáng không?**  
+Thư viện cung cấp nhiều cài đặt sẵn cho đèn và tùy chọn tùy chỉnh.
 
-5. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu được khi áp dụng hiệu ứng 3D?**
-   - Đảm bảo tất cả tài nguyên được khởi tạo đúng cách và kiểm tra quyền đường dẫn tệp.
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu được khi áp dụng hiệu ứng 3D?**  
+Đảm bảo tất cả tài nguyên được khởi tạo đúng cách và kiểm tra quyền đường dẫn tệp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

@@ -123,16 +123,21 @@ Siguiendo esta guía, aprendiste a configurar un fondo degradado en diapositivas
 ¿Listo para ir más allá? Explora las funciones adicionales y las opciones de personalización disponibles con Aspose.Slides.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?** 
-   Una biblioteca que permite a los desarrolladores crear, modificar y convertir presentaciones de PowerPoint en aplicaciones .NET.
-2. **¿Cómo instalo Aspose.Slides?**
-   Instálelo a través del Administrador de paquetes NuGet o usando la CLI de .NET como se muestra arriba.
-3. **¿Puedo configurar otros tipos de fondos además de degradados?**
-   Sí, puedes usar colores sólidos, imágenes y patrones.
-4. **¿Cuáles son los beneficios de utilizar un fondo degradado?**
-   Los degradados añaden profundidad e interés visual a las diapositivas, haciéndolas más atractivas.
-5. **¿Dónde puedo encontrar la documentación de Aspose.Slides?**
-   Visita [Documentación oficial de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y referencias API.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, modificar y convertir presentaciones de PowerPoint en aplicaciones .NET.
+
+**¿Cómo instalo Aspose.Slides?**  
+Instálelo a través del Administrador de paquetes NuGet o usando la CLI de .NET como se muestra arriba.
+
+**¿Puedo configurar otros tipos de fondos además de degradados?**  
+Sí, puedes usar colores sólidos, imágenes y patrones.
+
+**¿Cuáles son los beneficios de utilizar un fondo degradado?**  
+Los degradados añaden profundidad e interés visual a las diapositivas, haciéndolas más atractivas.
+
+**¿Dónde puedo encontrar la documentación de Aspose.Slides?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/slides/net/) para guías detalladas y referencias API.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose Slides .NET](https://reference.aspose.com/slides/net/)

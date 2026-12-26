@@ -149,20 +149,21 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 准备好在你的项目中实现它了吗？深入研究以下资源，立即开始尝试文本对齐！
 
 ## 常见问题解答部分
-1. **如何使文本水平和垂直居中对齐？**
-   使用 `TextAnchorType.Center` 用于水平居中和 `TextVerticalType.Vertical270` 用于垂直定位。
 
-2. **Aspose.Slides 可以操作现有的演示文稿吗？**
-   是的，您可以加载现有的演示文稿并根据需要进行修改。
+**如何使文本水平和垂直居中对齐？**  
+使用 `TextAnchorType.Center` 用于水平居中和 `TextVerticalType.Vertical270` 用于垂直定位。
 
-3. **与原生 PowerPoint 操作相比，使用 Aspose.Slides 的主要优势是什么？**
-   Aspose.Slides 提供编程控制，使自动执行重复任务和与其他系统集成变得更加容易。
+**Aspose.Slides 可以操作现有的演示文稿吗？**  
+是的，您可以加载现有的演示文稿并根据需要进行修改。
 
-4. **Aspose.Slides 中的文本对齐方法之间是否存在性能差异？**
-   文本对齐在库内进行了优化；但是，请始终针对您的具体用例进行测试以确保效率。
+**与原生 PowerPoint 操作相比，使用 Aspose.Slides 的主要优势是什么？**  
+Aspose.Slides 提供编程控制，使自动执行重复任务和与其他系统集成变得更加容易。
 
-5. **我可以使用 Aspose.Slides 将文本旋转到任意角度吗？**
-   是的， `TextVerticalType` 支持各种旋转角度，包括用于垂直对齐的 Vertical270。
+**Aspose.Slides 中的文本对齐方法之间是否存在性能差异？**  
+文本对齐在库内进行了优化；但是，请始终针对您的具体用例进行测试以确保效率。
+
+**我可以使用 Aspose.Slides 将文本旋转到任意角度吗？**  
+是的， `TextVerticalType` 支持各种旋转角度，包括用于垂直对齐的 Vertical270。
 
 ## 资源
 - **文档**： [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)

@@ -151,20 +151,20 @@ Bir sonraki adım olarak, sunum iş akışlarınızı otomatikleştirmek ve iyil
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ta alternatif metin nedir?**
-   - Alternatif metin, bir slayt içindeki şekiller için tanımlayıcı görevi görerek, bunlara programlı bir şekilde başvurmanıza ve bunları değiştirmenize olanak tanır.
+**Aspose.Slides'ta alternatif metin nedir?**  
+Alternatif metin, bir slayt içindeki şekiller için tanımlayıcı görevi görerek, bunlara programlı bir şekilde başvurmanıza ve bunları değiştirmenize olanak tanır.
 
-2. **Farklı kriterlere göre birden fazla şekli aynı anda gizleyebilir miyim?**
-   - Evet, birden fazla şekli aynı anda gizlemek için belirli koşullar altında şekil koleksiyonunda yineleme yapın.
+**Farklı kriterlere göre birden fazla şekli aynı anda gizleyebilir miyim?**  
+Evet, birden fazla şekli aynı anda gizlemek için belirli koşullar altında şekil koleksiyonunda yineleme yapın.
 
-3. **Python için Aspose.Slides'ı kullanarak şekillerin görünürlüğünü artırmak mümkün müdür?**
-   - Kesinlikle! Ayarla `hidden` bir şeklin özelliği geri `False` tekrar görünür kılmak için.
+**Python için Aspose.Slides'ı kullanarak şekillerin görünürlüğünü artırmak mümkün müdür?**  
+Kesinlikle! Ayarla `hidden` bir şeklin özelliği geri `False` tekrar görünür kılmak için.
 
-4. **Sunumları kaydederken istisnaları nasıl ele alabilirim?**
-   - Kaydetme işleminizde olası hataları etkili bir şekilde yakalamak ve yönetmek için try-except bloklarını kullanın.
+**Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+Kaydetme işleminizde olası hataları etkili bir şekilde yakalamak ve yönetmek için try-except bloklarını kullanın.
 
-5. **Aspose.Slides PPTX dışındaki diğer dosya formatlarıyla da çalışabilir mi?**
-   - Evet, Aspose.Slides PPT, PDF ve daha fazlası dahil olmak üzere çeşitli sunum formatlarını destekler.
+**Aspose.Slides PPTX dışındaki diğer dosya formatlarıyla da çalışabilir mi?**  
+Evet, Aspose.Slides PPT, PDF ve daha fazlası dahil olmak üzere çeşitli sunum formatlarını destekler.
 
 ## Kaynaklar
 

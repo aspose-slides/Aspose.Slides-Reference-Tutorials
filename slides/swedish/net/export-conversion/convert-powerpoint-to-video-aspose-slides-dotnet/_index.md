@@ -143,20 +143,20 @@ Redo att ta det vidare? Implementera den här konverteringen i ditt nästa proje
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för .NET till?**
-   - Det är ett bibliotek för att manipulera PowerPoint-presentationer programmatiskt, inklusive att konvertera bilder till videoformat.
+**Vad används Aspose.Slides för .NET till?**  
+Det är ett bibliotek för att manipulera PowerPoint-presentationer programmatiskt, inklusive att konvertera bilder till videoformat.
 
-2. **Hur justerar jag bildfrekvensen för min video?**
-   - Ändra `FPS` konstant i din kod för att ställa in olika bildfrekvenser.
+**Hur justerar jag bildfrekvensen för min video?**  
+Ändra `FPS` konstant i din kod för att ställa in olika bildfrekvenser.
 
-3. **Kan Aspose.Slides hantera stora presentationer utan prestandaproblem?**
-   - Ja, med korrekt minneshantering och batchbehandlingstekniker.
+**Kan Aspose.Slides hantera stora presentationer utan prestandaproblem?**  
+Ja, med korrekt minneshantering och batchbehandlingstekniker.
 
-4. **Krävs en licens för att använda alla funktioner i Aspose.Slides?**
-   - En gratis provperiod tillåter begränsad funktionalitet; för fullständig åtkomst krävs en köpt eller tillfällig licens.
+**Krävs en licens för att använda alla funktioner i Aspose.Slides?**  
+En gratis provperiod tillåter begränsad funktionalitet; för fullständig åtkomst krävs en köpt eller tillfällig licens.
 
-5. **Hur integrerar jag denna videokonvertering i andra system?**
-   - Exportera de genererade bildrutorna och använd videoredigeringsverktyg eller API:er för att sammanställa dem till videor i dina befintliga arbetsflöden.
+**Hur integrerar jag denna videokonvertering i andra system?**  
+Exportera de genererade bildrutorna och använd videoredigeringsverktyg eller API:er för att sammanställa dem till videor i dina befintliga arbetsflöden.
 
 ## Resurser
 

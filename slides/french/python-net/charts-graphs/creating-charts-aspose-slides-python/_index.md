@@ -158,16 +158,21 @@ Dans ce tutoriel, nous avons découvert comment créer et configurer des graphiq
 **Prochaines étapes :** Essayez de mettre en œuvre ces concepts dans un projet réel pour consolider votre compréhension.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour le télécharger et l'installer facilement.
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire.
-3. **Est-il possible de personnaliser davantage les étiquettes de données des graphiques ?**
-   - Absolument ! Vous pouvez explorer d'autres options de formatage offertes par l'API de la bibliothèque.
-4. **Quels sont les problèmes courants lors de la création de graphiques ?**
-   - Assurez-vous que tous les points de données sont correctement formatés et liés à la série appropriée.
-5. **Comment intégrer Aspose.Slides avec d'autres systèmes ?**
-   - Utilisez son API complète pour une intégration transparente dans vos projets Python existants.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour le télécharger et l'installer facilement.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire.
+
+**Est-il possible de personnaliser davantage les étiquettes de données des graphiques ?**  
+Absolument ! Vous pouvez explorer d'autres options de formatage offertes par l'API de la bibliothèque.
+
+**Quels sont les problèmes courants lors de la création de graphiques ?**  
+Assurez-vous que tous les points de données sont correctement formatés et liés à la série appropriée.
+
+**Comment intégrer Aspose.Slides avec d'autres systèmes ?**  
+Utilisez son API complète pour une intégration transparente dans vos projets Python existants.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

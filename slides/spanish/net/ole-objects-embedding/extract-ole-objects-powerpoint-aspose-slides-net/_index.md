@@ -155,20 +155,20 @@ Como próximos pasos, considere explorar más funciones de Aspose.Slides para un
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un objeto OLE en PowerPoint?**
-   - Un objeto OLE (vinculación e incrustación de objetos) le permite incrustar diferentes tipos de archivos, como hojas de Excel o archivos PDF, dentro de una diapositiva de PowerPoint.
+**¿Qué es un objeto OLE en PowerPoint?**  
+Un objeto OLE (vinculación e incrustación de objetos) le permite incrustar diferentes tipos de archivos, como hojas de Excel o archivos PDF, dentro de una diapositiva de PowerPoint.
 
-2. **¿Cómo puedo garantizar la compatibilidad con versiones anteriores de PowerPoint?**
-   - Pruebe los archivos extraídos en diferentes versiones de PowerPoint para comprobar la compatibilidad.
+**¿Cómo puedo garantizar la compatibilidad con versiones anteriores de PowerPoint?**  
+Pruebe los archivos extraídos en diferentes versiones de PowerPoint para comprobar la compatibilidad.
 
-3. **¿Puede Aspose.Slides extraer otros tipos de archivos además de objetos OLE?**
-   - Sí, puede manejar varios formatos de documentos y multimedia integrados en presentaciones.
+**¿Puede Aspose.Slides extraer otros tipos de archivos además de objetos OLE?**  
+Sí, puede manejar varios formatos de documentos y multimedia integrados en presentaciones.
 
-4. **¿Cuáles son algunos errores comunes al extraer datos OLE?**
-   - Los problemas comunes incluyen errores de ruta de archivo, denegaciones de permisos o intentos de convertir formas que no sean OLE como `OleObjectFrame`.
+**¿Cuáles son algunos errores comunes al extraer datos OLE?**  
+Los problemas comunes incluyen errores de ruta de archivo, denegaciones de permisos o intentos de convertir formas que no sean OLE como `OleObjectFrame`.
 
-5. **¿Cómo puedo manejar archivos grandes de PowerPoint de manera eficiente?**
-   - Considere procesar las diapositivas de forma incremental y administrar el uso de la memoria con cuidado.
+**¿Cómo puedo manejar archivos grandes de PowerPoint de manera eficiente?**  
+Considere procesar las diapositivas de forma incremental y administrar el uso de la memoria con cuidado.
 
 ## Recursos
 

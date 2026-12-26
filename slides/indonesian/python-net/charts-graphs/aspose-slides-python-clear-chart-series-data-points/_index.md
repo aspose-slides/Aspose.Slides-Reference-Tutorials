@@ -147,16 +147,21 @@ Pertimbangkan untuk menjelajahi fungsionalitas tambahan Aspose.Slides seperti me
 Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dan mulailah mengoptimalkan presentasi Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani beberapa rangkaian grafik?**
-   - Ulangi setiap `chart.chart_data.series` elemen sesuai kebutuhan.
-2. **Dapatkah saya menghapus titik data secara selektif berdasarkan kriteria?**
-   - Ya, terapkan logika kondisional dalam loop iterasi.
-3. **Bagaimana jika saya mendapatkan kesalahan jalur berkas?**
-   - Periksa kembali jalur direktori dan izin Anda untuk membaca/menulis file.
-4. **Apakah mungkin untuk mengembalikan perubahan setelah menghapus titik data?**
-   - Simpan cadangan presentasi asli sebelum membuat modifikasi.
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**
-   - Memanfaatkan fitur interoperabilitas untuk menggabungkan fungsionalitas, seperti menggunakan `pandas` untuk manipulasi data bersama Aspose.Slides.
+
+**Bagaimana cara menangani beberapa rangkaian grafik?**  
+Ulangi setiap `chart.chart_data.series` elemen sesuai kebutuhan.
+
+**Dapatkah saya menghapus titik data secara selektif berdasarkan kriteria?**  
+Ya, terapkan logika kondisional dalam loop iterasi.
+
+**Bagaimana jika saya mendapatkan kesalahan jalur berkas?**  
+Periksa kembali jalur direktori dan izin Anda untuk membaca/menulis file.
+
+**Apakah mungkin untuk mengembalikan perubahan setelah menghapus titik data?**  
+Simpan cadangan presentasi asli sebelum membuat modifikasi.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**  
+Memanfaatkan fitur interoperabilitas untuk menggabungkan fungsionalitas, seperti menggunakan `pandas` untuk manipulasi data bersama Aspose.Slides.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

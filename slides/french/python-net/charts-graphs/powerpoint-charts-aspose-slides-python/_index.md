@@ -164,16 +164,21 @@ Vous avez appris à initialiser une présentation PowerPoint, à ajouter et à m
 **Appel à l'action**:Essayez d'implémenter cette solution dans votre prochain projet pour découvrir par vous-même comment l'automatisation peut améliorer votre jeu de présentation !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez l'utiliser sous une licence temporaire à des fins d'évaluation ou acheter une licence complète.
-2. **Comment formater différents types de graphiques avec Aspose.Slides ?**
-   - Reportez-vous à la documentation pour connaître les méthodes spécifiques liées à chaque type de graphique et leurs options de formatage.
-3. **Est-il possible d'automatiser d'autres éléments dans PowerPoint à l'aide d'Aspose.Slides ?**
-   - Absolument ! Vous pouvez manipuler des zones de texte, des images, des formes et bien plus encore.
-4. **Que faire si je rencontre des erreurs lors de l’enregistrement des présentations ?**
-   - Assurez-vous que votre chemin de sortie est correct et accessible en écriture. Vérifiez les éventuelles exceptions générées lors de l'exécution. `save()` exécution de la méthode.
-5. **Aspose.Slides peut-il être intégré dans des applications Web ?**
-   - Oui, il peut être utilisé dans des scripts Python côté serveur pour générer ou modifier des présentations à la volée.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez l'utiliser sous une licence temporaire à des fins d'évaluation ou acheter une licence complète.
+
+**Comment formater différents types de graphiques avec Aspose.Slides ?**  
+Reportez-vous à la documentation pour connaître les méthodes spécifiques liées à chaque type de graphique et leurs options de formatage.
+
+**Est-il possible d'automatiser d'autres éléments dans PowerPoint à l'aide d'Aspose.Slides ?**  
+Absolument ! Vous pouvez manipuler des zones de texte, des images, des formes et bien plus encore.
+
+**Que faire si je rencontre des erreurs lors de l’enregistrement des présentations ?**  
+Assurez-vous que votre chemin de sortie est correct et accessible en écriture. Vérifiez les éventuelles exceptions générées lors de l'exécution. `save()` exécution de la méthode.
+
+**Aspose.Slides peut-il être intégré dans des applications Web ?**  
+Oui, il peut être utilisé dans des scripts Python côté serveur pour générer ou modifier des présentations à la volée.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

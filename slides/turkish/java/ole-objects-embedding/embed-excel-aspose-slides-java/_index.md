@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak Excel dosyalarını OLE nesneleri olarak etkili bir şekilde nasıl gömeceğinizi öğrendiniz. Farklı yapılandırmaları deneyin ve kütüphanenin sunduğu diğer işlevleri keşfedin. Sonraki adımlar, bu teknikleri daha büyük projelere entegre etmeyi veya ek Aspose.Slides yeteneklerini keşfetmeyi içerir. Bu çözümleri sunumlarınızda uygulamanızı öneririz!
 
 ## SSS Bölümü
-1. **OLE Nesne Çerçevesi Nedir?**
-   - OLE Nesne Çerçevesi, Excel dosyaları gibi harici belgelerin bir sunum slaydına gömülmesine olanak tanır.
-2. **Gömülü nesnenin boyutunu özelleştirebilir miyim?**
-   - Evet, kodunuza OLE nesne çerçevesini eklerken boyutları belirtin.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve kaynakları derhal elden çıkarın.
-4. **Aspose.Slides ile hangi dosya türleri OLE nesnesi olarak gömülebilir?**
-   - Genellikle desteklenen formatlar arasında Excel, Word, PDF vb. bulunur.
-5. **Daha fazla örnek ve dokümanı nerede bulabilirim?**
-   - Ziyaret edin [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
+
+**OLE Nesne Çerçevesi Nedir?**  
+OLE Nesne Çerçevesi, Excel dosyaları gibi harici belgelerin bir sunum slaydına gömülmesine olanak tanır.
+
+**Gömülü nesnenin boyutunu özelleştirebilir miyim?**  
+Evet, kodunuza OLE nesne çerçevesini eklerken boyutları belirtin.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve kaynakları derhal elden çıkarın.
+
+**Aspose.Slides ile hangi dosya türleri OLE nesnesi olarak gömülebilir?**  
+Genellikle desteklenen formatlar arasında Excel, Word, PDF vb. bulunur.
+
+**Daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Ziyaret edin [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose Belgeleri](https://reference.aspose.com/slides/java/)

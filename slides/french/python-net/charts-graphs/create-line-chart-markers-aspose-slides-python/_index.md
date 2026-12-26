@@ -185,16 +185,20 @@ Prêt à mettre en œuvre ces solutions ? Créez une présentation dès aujourd
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` dans votre terminal.
-2. **Puis-je créer d’autres types de graphiques avec des marqueurs ?**
-   - Oui, explorez le `ChartType` énumération pour diverses options de graphique.
-3. **Que se passe-t-il si mes points de données dépassent quatre catégories ?**
-   - Ajoutez plus de catégories en étendant la boucle qui les remplit.
-4. **Comment ajuster les styles de marqueurs ?**
-   - Consultez la documentation Aspose.Slides pour des options de personnalisation détaillées.
-5. **Puis-je utiliser cette approche dans une application Web ?**
-   - Oui, intégrez des scripts Python dans votre logique backend pour générer des présentations de manière dynamique.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` dans votre terminal.
+
+**Puis-je créer d’autres types de graphiques avec des marqueurs ?**  
+Oui, explorez le `ChartType` énumération pour diverses options de graphique.
+
+**Que se passe-t-il si mes points de données dépassent quatre catégories ?**  
+Ajoutez plus de catégories en étendant la boucle qui les remplit.
+
+**Comment ajuster les styles de marqueurs ?**  
+Consultez la documentation Aspose.Slides pour des options de personnalisation détaillées.
+
+**Puis-je utiliser cette approche dans une application Web ?**  
+Oui, intégrez des scripts Python dans votre logique backend pour générer des présentations de manière dynamique.
 
 ## Ressources
 

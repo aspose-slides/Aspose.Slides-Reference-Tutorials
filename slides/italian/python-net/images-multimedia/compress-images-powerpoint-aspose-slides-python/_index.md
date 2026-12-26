@@ -99,16 +99,22 @@ Seguendo questa guida, è possibile comprimere in modo efficiente le immagini ne
 Esplora altre funzionalità di Aspose.Slides per migliorare ulteriormente i file delle tue presentazioni. Valuta la possibilità di sperimentare diversi formati immagine o di automatizzare il processo di compressione per più diapositive.
 **Provalo**: Inizia subito a comprimere le immagini nelle tue presentazioni implementando questa soluzione!
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides?**
-   - Una libreria per lavorare con le presentazioni di PowerPoint a livello di programmazione.
-2. **Posso comprimere tutte le immagini di una presentazione in una sola volta?**
-   - Sì, è possibile scorrere tutte le diapositive e i fotogrammi delle immagini per applicare la compressione.
-3. **La compressione di un'immagine ne influisce in modo significativo sulla qualità?**
-   - Potrebbe verificarsi una riduzione della qualità; scegli un DPI che bilanci dimensioni e chiarezza.
-4. **Aspose.Slides è gratuito?**
-   - È possibile iniziare con una prova gratuita, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
-5. **Come posso gestire più presentazioni contemporaneamente?**
-   - Scrivi script che eseguano ciclicamente le directory contenenti i file di PowerPoint per l'elaborazione in batch.
+
+**Che cos'è Aspose.Slides?**  
+Una libreria per lavorare con le presentazioni di PowerPoint a livello di programmazione.
+
+**Posso comprimere tutte le immagini di una presentazione in una sola volta?**  
+Sì, è possibile scorrere tutte le diapositive e i fotogrammi delle immagini per applicare la compressione.
+
+**La compressione di un'immagine ne influisce in modo significativo sulla qualità?**  
+Potrebbe verificarsi una riduzione della qualità; scegli un DPI che bilanci dimensioni e chiarezza.
+
+**Aspose.Slides è gratuito?**  
+È possibile iniziare con una prova gratuita, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
+
+**Come posso gestire più presentazioni contemporaneamente?**  
+Scrivi script che eseguano ciclicamente le directory contenenti i file di PowerPoint per l'elaborazione in batch.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Scarica Aspose.Slides](https://releases.aspose.com/slides/python-net/)

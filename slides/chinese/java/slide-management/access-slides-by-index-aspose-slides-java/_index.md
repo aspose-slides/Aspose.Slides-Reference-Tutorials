@@ -128,16 +128,21 @@ try {
 通过试验其他 Aspose.Slides 功能（如幻灯片克隆或以编程方式添加多媒体元素）进行进一步探索。
 
 ## 常见问题解答部分
-1. **Aspose.Slides for Java 的最新版本是什么？**
-   - 始终检查 [Aspose 官方发布页面](https://releases.aspose.com/slides/java/) 了解最新更新。
-2. **我可以将它与旧版本的 JDK 一起使用吗？**
-   - 本指南使用 JDK 16，但您可以通过查看 Aspose 文档找到兼容版本。
-3. **访问幻灯片时如何处理错误？**
-   - 确保您的文件路径正确并且您在代码中适当地处理异常。
-4. **以编程方式访问幻灯片有哪些好处？**
-   - 它允许自动化、精确的数据操作以及集成到更大的系统中。
-5. **我可以在哪里找到更多示例或支持？**
-   - 访问 [Aspose 的文档](https://reference.aspose.com/slides/java/) 以及他们的社区论坛以获取更多资源和援助。
+
+**Aspose.Slides for Java 的最新版本是什么？**  
+始终检查 [Aspose 官方发布页面](https://releases.aspose.com/slides/java/) 了解最新更新。
+
+**我可以将它与旧版本的 JDK 一起使用吗？**  
+本指南使用 JDK 16，但您可以通过查看 Aspose 文档找到兼容版本。
+
+**访问幻灯片时如何处理错误？**  
+确保您的文件路径正确并且您在代码中适当地处理异常。
+
+**以编程方式访问幻灯片有哪些好处？**  
+它允许自动化、精确的数据操作以及集成到更大的系统中。
+
+**我可以在哪里找到更多示例或支持？**  
+访问 [Aspose 的文档](https://reference.aspose.com/slides/java/) 以及他们的社区论坛以获取更多资源和援助。
 
 ## 资源
 - **文档：** [Aspose.Slides Java 文档](https://reference.aspose.com/slides/java/)

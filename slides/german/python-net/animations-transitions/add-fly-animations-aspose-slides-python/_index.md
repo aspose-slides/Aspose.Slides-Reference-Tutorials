@@ -171,13 +171,17 @@ Bereit für die Animation? Setzen Sie diese Techniken in Ihrem nächsten Präsen
 
 ## FAQ-Bereich
 
-1. **Kann ich einem einzelnen Absatz mehrere Animationen hinzufügen?**
-   - Ja, Sie können einem einzelnen Textelement nacheinander verschiedene Effekte hinzufügen, um den Animationsfluss zu verbessern.
-2. **Wie gehe ich mit Präsentationen mit komplexen Folienstrukturen um?**
-   - Verwenden Sie die robuste API von Aspose.Slides, um programmgesteuert durch verschachtelte Formen und Folien zu navigieren.
-3. **Ist es möglich, Animationen vor dem Speichern in der Vorschau anzuzeigen?**
-   - Da keine direkte Vorschau verfügbar ist, speichern Sie Zwischenversionen zum Testen in PowerPoint.
-4. **Was passiert, wenn meine Präsentation zu groß für den Speicher ist?**
-   - Optimieren Sie, indem Sie kleinere Abschnitte einzeln bearbeiten oder den Folieninhalt nach Bedarf anpassen.
-5. **Wie kann ich mit Aspose.Slides sich wiederholende Aufgaben automatisieren?**
-   - Verwenden Sie Python-Skripte, um allgemeine Aufgaben zu automatisieren und Ihren Arbeitsablauf zu optimieren.
+**Kann ich einem einzelnen Absatz mehrere Animationen hinzufügen?**  
+Ja, Sie können einem einzelnen Textelement nacheinander verschiedene Effekte hinzufügen, um den Animationsfluss zu verbessern.
+
+**Wie gehe ich mit Präsentationen mit komplexen Folienstrukturen um?**  
+Verwenden Sie die robuste API von Aspose.Slides, um programmgesteuert durch verschachtelte Formen und Folien zu navigieren.
+
+**Ist es möglich, Animationen vor dem Speichern in der Vorschau anzuzeigen?**  
+Da keine direkte Vorschau verfügbar ist, speichern Sie Zwischenversionen zum Testen in PowerPoint.
+
+**Was passiert, wenn meine Präsentation zu groß für den Speicher ist?**  
+Optimieren Sie, indem Sie kleinere Abschnitte einzeln bearbeiten oder den Folieninhalt nach Bedarf anpassen.
+
+**Wie kann ich mit Aspose.Slides sich wiederholende Aufgaben automatisieren?**  
+Verwenden Sie Python-Skripte, um allgemeine Aufgaben zu automatisieren und Ihren Arbeitsablauf zu optimieren.

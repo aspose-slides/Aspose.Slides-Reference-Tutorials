@@ -143,16 +143,20 @@ Ensuite, essayez différentes combinaisons de polices pour trouver celle qui con
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Slides Java ?**
-   - Vous avez besoin de JDK16 ou d'une version ultérieure et d'un IDE compatible comme IntelliJ IDEA ou Eclipse.
-2. **Puis-je utiliser des polices personnalisées qui ne sont pas installées sur ma machine ?**
-   - Oui, vous pouvez les charger depuis la mémoire ou spécifier des répertoires comme indiqué dans ce guide.
-3. **Que faire si les fichiers de polices ne sont pas trouvés lors du chargement ?**
-   - Assurez-vous que les chemins de fichiers sont corrects et vérifiez les fautes de frappe ou les autorisations d'accès.
-4. **Comment l’utilisation de polices personnalisées affecte-t-elle les performances de la présentation ?**
-   - Le chargement des polices à partir de la mémoire est généralement plus rapide, mais une utilisation excessive peut augmenter l'utilisation de la mémoire.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) et leurs forums d'assistance pour une aide supplémentaire.
+**Quelle est la configuration système requise pour utiliser Aspose.Slides Java ?**  
+Vous avez besoin de JDK16 ou d'une version ultérieure et d'un IDE compatible comme IntelliJ IDEA ou Eclipse.
+
+**Puis-je utiliser des polices personnalisées qui ne sont pas installées sur ma machine ?**  
+Oui, vous pouvez les charger depuis la mémoire ou spécifier des répertoires comme indiqué dans ce guide.
+
+**Que faire si les fichiers de polices ne sont pas trouvés lors du chargement ?**  
+Assurez-vous que les chemins de fichiers sont corrects et vérifiez les fautes de frappe ou les autorisations d'accès.
+
+**Comment l’utilisation de polices personnalisées affecte-t-elle les performances de la présentation ?**  
+Le chargement des polices à partir de la mémoire est généralement plus rapide, mais une utilisation excessive peut augmenter l'utilisation de la mémoire.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) et leurs forums d'assistance pour une aide supplémentaire.
 
 ## Ressources
 - Documentation: [Documentation des diapositives Aspose](https://reference.aspose.com/slides/java/)

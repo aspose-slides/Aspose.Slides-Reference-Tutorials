@@ -140,16 +140,20 @@ De volgende stappen zijn het verkennen van andere grafiekaanpassingen, zoals het
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides in een .NET Core-project?**
-   - Gebruik de `dotnet add package` opdracht zoals eerder getoond om het naadloos te integreren.
-2. **Kan ik de kleuren van meerdere datapunten tegelijk wijzigen?**
-   - Ja, u kunt door uw datapunten heen lopen en de wijzigingen binnen die lus toepassen.
-3. **Zit er een limiet aan het aantal grafieken dat ik in een presentatie kan wijzigen?**
-   - Er bestaat geen inherente limiet, maar de prestaties kunnen variëren bij zeer grote presentaties.
-4. **Hoe kan ik wijzigingen terugdraaien als de kleur er niet goed uitziet?**
-   - Laad eenvoudigweg uw originele bestand opnieuw en breng de gewenste wijzigingen aan.
-5. **Welke andere functies biedt Aspose.Slides?**
-   - Het ondersteunt een breed scala aan functionaliteiten, waaronder diamanipulatie, tekstopmaak en mediabeheer.
+**Hoe installeer ik Aspose.Slides in een .NET Core-project?**  
+Gebruik de `dotnet add package` opdracht zoals eerder getoond om het naadloos te integreren.
+
+**Kan ik de kleuren van meerdere datapunten tegelijk wijzigen?**  
+Ja, u kunt door uw datapunten heen lopen en de wijzigingen binnen die lus toepassen.
+
+**Zit er een limiet aan het aantal grafieken dat ik in een presentatie kan wijzigen?**  
+Er bestaat geen inherente limiet, maar de prestaties kunnen variëren bij zeer grote presentaties.
+
+**Hoe kan ik wijzigingen terugdraaien als de kleur er niet goed uitziet?**  
+Laad eenvoudigweg uw originele bestand opnieuw en breng de gewenste wijzigingen aan.
+
+**Welke andere functies biedt Aspose.Slides?**  
+Het ondersteunt een breed scala aan functionaliteiten, waaronder diamanipulatie, tekstopmaak en mediabeheer.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

@@ -125,20 +125,20 @@ Klaar om het uit te proberen? Duik in de onderstaande bronnen en begin vandaag n
 
 ## FAQ-sectie
 
-1. **Kan ik elk lettertype gebruiken voor conversie?**
-   Ja, mits het lettertype op uw systeem is geïnstalleerd of beschikbaar is in de context van de toepassing.
+**Kan ik elk lettertype gebruiken voor conversie?**  
+Ja, mits het lettertype op uw systeem is geïnstalleerd of beschikbaar is in de context van de toepassing.
 
-2. **Wat moet ik doen als mijn geconverteerde HTML niet correct wordt weergegeven?**
-   Zorg ervoor dat alle lettertypen correct zijn ingesloten en dat de paden naar de bronnen correct zijn.
+**Wat moet ik doen als mijn geconverteerde HTML niet correct wordt weergegeven?**  
+Zorg ervoor dat alle lettertypen correct zijn ingesloten en dat de paden naar de bronnen correct zijn.
 
-3. **Hoe ga ik om met grote presentaties tijdens de conversie?**
-   Overweeg om grote bestanden op te delen in kleinere secties, zodat de conversies gemakkelijker te beheren zijn.
+**Hoe ga ik om met grote presentaties tijdens de conversie?**  
+Overweeg om grote bestanden op te delen in kleinere secties, zodat de conversies gemakkelijker te beheren zijn.
 
-4. **Is het mogelijk om dit proces te automatiseren?**
-   Absoluut! Je kunt het conversieproces scripten met behulp van de automatiseringsmogelijkheden van .NET.
+**Is het mogelijk om dit proces te automatiseren?**  
+Absoluut! Je kunt het conversieproces scripten met behulp van de automatiseringsmogelijkheden van .NET.
 
-5. **Kan ik lettertypen dynamisch wijzigen op basis van de inhoud?**
-   Ja, maar u moet extra logica implementeren om lettertypewijzigingen programmatisch te verwerken.
+**Kan ik lettertypen dynamisch wijzigen op basis van de inhoud?**  
+Ja, maar u moet extra logica implementeren om lettertypewijzigingen programmatisch te verwerken.
 
 ## Bronnen
 

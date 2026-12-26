@@ -147,16 +147,21 @@ Aspose.Slides for Java ile bir slaydın referansını kullanarak nasıl kaldır�
 Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmek veya bu çözümü daha büyük projelere entegre etmek yer alıyor. Bunu kendi uygulamalarınızda uygulamaya çalışın ve verimliliği nasıl artırabileceğini keşfedin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Sunumlarınızı programlı olarak yönetmek için kapsamlı bir kütüphane.
-2. **Slaytları kaldırırken istisnaları nasıl ele alırım?**
-   - Kaynakları etkili bir şekilde yönetmek için try-catch-finally bloklarını kullanın.
-3. **Birden fazla slaydı aynı anda kaldırabilir miyim?**
-   - Evet, slayt koleksiyonunda gezinin ve gerektiğinde kaldırın.
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Değerlendirme amaçlı ücretsiz deneme imkânı sunuluyor; lisanslar satın alınabiliyor.
-5. **Aspose.Slides hangi formatları destekliyor?**
-   - PPT, PPTX, PDF ve daha fazlasını destekler, bu da onu çeşitli uygulamalar için çok yönlü hale getirir.
+
+**Java için Aspose.Slides nedir?**  
+Sunumlarınızı programlı olarak yönetmek için kapsamlı bir kütüphane.
+
+**Slaytları kaldırırken istisnaları nasıl ele alırım?**  
+Kaynakları etkili bir şekilde yönetmek için try-catch-finally bloklarını kullanın.
+
+**Birden fazla slaydı aynı anda kaldırabilir miyim?**  
+Evet, slayt koleksiyonunda gezinin ve gerektiğinde kaldırın.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Değerlendirme amaçlı ücretsiz deneme imkânı sunuluyor; lisanslar satın alınabiliyor.
+
+**Aspose.Slides hangi formatları destekliyor?**  
+PPT, PPTX, PDF ve daha fazlasını destekler, bu da onu çeşitli uygulamalar için çok yönlü hale getirir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

@@ -144,16 +144,20 @@ Als u de mogelijkheden verder wilt verkennen, kunt u ook dieper ingaan op andere
 
 ## FAQ-sectie
 
-1. **Wat betekent de `OfficeInteropShapeId` eigendom vertegenwoordigen?**
-   - Het biedt een unieke identificatie voor vormen die in verschillende versies en platforms van PowerPoint gebruikt kunnen worden.
-2. **Kan ik de vorm-ID's van alle vormen in een dia ophalen?**
-   - Ja, u kunt door elke vorm in de diaverzameling lopen om de bijbehorende ID's op te halen.
-3. **Is het mogelijk om vormeigenschappen te wijzigen met Aspose.Slides?**
-   - Absoluut! Je kunt verschillende kenmerken, zoals grootte, kleur en tekstinhoud, programmatisch wijzigen.
-4. **Hoe ga ik om met uitzonderingen bij het werken met presentaties?**
-   - Gebruik try-catch-blokken om potentiële fouten op een elegante manier te beheren en een soepele gebruikerservaring te garanderen.
-5. **Kan deze methode werken met PDF-bestanden die zijn geconverteerd vanuit PowerPoint?**
-   - Hoewel Aspose.Slides voornamelijk gericht is op PowerPoint-indelingen, kunt u Aspose.PDF gebruiken voor gerelateerde taken met PDF's.
+**Wat betekent de `OfficeInteropShapeId` eigendom vertegenwoordigen?**  
+Het biedt een unieke identificatie voor vormen die in verschillende versies en platforms van PowerPoint gebruikt kunnen worden.
+
+**Kan ik de vorm-ID's van alle vormen in een dia ophalen?**  
+Ja, u kunt door elke vorm in de diaverzameling lopen om de bijbehorende ID's op te halen.
+
+**Is het mogelijk om vormeigenschappen te wijzigen met Aspose.Slides?**  
+Absoluut! Je kunt verschillende kenmerken, zoals grootte, kleur en tekstinhoud, programmatisch wijzigen.
+
+**Hoe ga ik om met uitzonderingen bij het werken met presentaties?**  
+Gebruik try-catch-blokken om potentiële fouten op een elegante manier te beheren en een soepele gebruikerservaring te garanderen.
+
+**Kan deze methode werken met PDF-bestanden die zijn geconverteerd vanuit PowerPoint?**  
+Hoewel Aspose.Slides voornamelijk gericht is op PowerPoint-indelingen, kunt u Aspose.PDF gebruiken voor gerelateerde taken met PDF's.
 
 ## Bronnen
 

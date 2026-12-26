@@ -155,20 +155,20 @@ def manage_individual_notes_slide_header_footer():
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的庫，可以以程式方式操作 PowerPoint 文件。
+**什麼是 Aspose.Slides for Python？**  
+一個強大的庫，可以以程式方式操作 PowerPoint 文件。
 
-2. **我可以輕鬆管理多張投影片的頁首和頁尾嗎？**
-   - 是的，透過使用主註釋投影片設置，您可以同時將變更套用至所有投影片。
+**我可以輕鬆管理多張投影片的頁首和頁尾嗎？**  
+是的，透過使用主註釋投影片設置，您可以同時將變更套用至所有投影片。
 
-3. **可以為單一投影片設定自訂文字嗎？**
-   - 當然，每張幻燈片的頁首/頁尾管理器都允許獨特的客製化。
+**可以為單一投影片設定自訂文字嗎？**  
+當然，每張幻燈片的頁首/頁尾管理器都允許獨特的客製化。
 
-4. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip 指令： `pip install aspose。slides`.
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip 指令： `pip install aspose。slides`.
 
-5. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 您可以從免費試用開始，但要獲得完整功能，建議取得許可證。
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+您可以從免費試用開始，但要獲得完整功能，建議取得許可證。
 
 ## 資源
 

@@ -189,7 +189,9 @@ To ensure optimal performance when using Aspose.Slides:
 Mastering Aspose.Slides for Java enables you to automate slide creation, shape addition, and property modification efficiently. This saves time and ensures consistency across presentations. Explore further by integrating these techniques into larger projects or workflows to fully leverage the library's capabilities.
 
 ## FAQ Section
-1. **How do I handle exceptions in Aspose.Slides?**
-   - Use try-catch blocks around your code to manage exceptions gracefully and provide fallback mechanisms.
-2. **Can I add custom shapes using Aspose.Slides for Java?**
-   - Yes, you can create custom shapes by defining their coordinates and properties.
+
+**How do I handle exceptions in Aspose.Slides?**  
+Use try-catch blocks around your code to manage exceptions gracefully and provide fallback mechanisms.
+
+**Can I add custom shapes using Aspose.Slides for Java?**  
+Yes, you can create custom shapes by defining their coordinates and properties.

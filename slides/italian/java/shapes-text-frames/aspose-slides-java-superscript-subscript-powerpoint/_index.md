@@ -199,17 +199,17 @@ Pronti a portare le vostre presentazioni a un livello superiore? Iniziate a impl
 
 ## Sezione FAQ
 
-1. **Come posso installare Aspose.Slides per Java utilizzando Maven?**
-   - Aggiungi il frammento di dipendenza fornito sopra al tuo `pom.xml` file.
+**Come posso installare Aspose.Slides per Java utilizzando Maven?**  
+Aggiungi il frammento di dipendenza fornito sopra al tuo `pom.xml` file.
 
-2. **Cosa rappresenta un valore di scappamento positivo?**
-   - Uno scappamento positivo sposta il testo verso l'alto, creando un effetto apice.
+**Cosa rappresenta un valore di scappamento positivo?**  
+Uno scappamento positivo sposta il testo verso l'alto, creando un effetto apice.
 
-3. **Posso usare Aspose.Slides sia per .NET che per Java?**
-   - Sì, Aspose fornisce librerie per più piattaforme, tra cui .NET e Java.
+**Posso usare Aspose.Slides sia per .NET che per Java?**  
+Sì, Aspose fornisce librerie per più piattaforme, tra cui .NET e Java.
 
-4. **Ci sono delle limitazioni all'uso di apici/pedici nelle diapositive?**
-   - Assicuratevi che la dimensione del testo sia adeguata, poiché valori di escapement estremi potrebbero comprometterne la leggibilità.
+**Ci sono delle limitazioni all'uso di apici/pedici nelle diapositive?**  
+Assicuratevi che la dimensione del testo sia adeguata, poiché valori di escapement estremi potrebbero comprometterne la leggibilità.
 
 ## Risorse aggiuntive
 - [Documentazione di Aspose.Slides](https://docs.aspose.com/slides/java/)

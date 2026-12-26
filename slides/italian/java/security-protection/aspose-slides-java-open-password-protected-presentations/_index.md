@@ -134,16 +134,20 @@ Pronti ad approfondire? Implementate questa soluzione nei vostri progetti oggi s
 
 ## Sezione FAQ
 
-1. **Come faccio a gestire le password errate?**
-   - Assicurati che la password sia corretta e riprova. Valuta la possibilità di aggiungere la gestione degli errori per i fallimenti di autenticazione.
-2. **Aspose.Slides può gestire altri formati di file?**
-   - Sì, supporta vari formati, tra cui PPTX, PDF e altri.
-3. **C'è una differenza di prestazioni con presentazioni di grandi dimensioni?**
-   - Le prestazioni possono variare; prendi in considerazione l'ottimizzazione del codice come illustrato nella sezione sulle prestazioni.
-4. **Quali sono i problemi più comuni che si verificano quando si aprono file protetti?**
-   - Problemi comuni includono percorsi o password errati. Verificateli prima di procedere con la risoluzione dei problemi.
-5. **Posso usare Aspose.Slides gratuitamente?**
-   - Puoi iniziare con una prova gratuita per esplorare le funzionalità di base.
+**Come faccio a gestire le password errate?**  
+Assicurati che la password sia corretta e riprova. Valuta la possibilità di aggiungere la gestione degli errori per i fallimenti di autenticazione.
+
+**Aspose.Slides può gestire altri formati di file?**  
+Sì, supporta vari formati, tra cui PPTX, PDF e altri.
+
+**C'è una differenza di prestazioni con presentazioni di grandi dimensioni?**  
+Le prestazioni possono variare; prendi in considerazione l'ottimizzazione del codice come illustrato nella sezione sulle prestazioni.
+
+**Quali sono i problemi più comuni che si verificano quando si aprono file protetti?**  
+Problemi comuni includono percorsi o password errati. Verificateli prima di procedere con la risoluzione dei problemi.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Puoi iniziare con una prova gratuita per esplorare le funzionalità di base.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -204,17 +204,17 @@ Mostanra már rendelkezned kell a szükséges tudással ahhoz, hogy könyvtárak
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez .NET-alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez .NET-alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a NuGet csomagkezelőt a következő paranccsal: `Install-Package Aspose.Slides`.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a NuGet csomagkezelőt a következő paranccsal: `Install-Package Aspose.Slides`.
 
-3. **Hozzáadhatok egyéni animációkat az Aspose.Slides segítségével?**
-   - Igen, egyéni animációs útvonalakat definiálhat és alkalmazhat alakzatokra.
+**Hozzáadhatok egyéni animációkat az Aspose.Slides segítségével?**  
+Igen, egyéni animációs útvonalakat definiálhat és alkalmazhat alakzatokra.
 
-4. **Van-e teljesítménybeli hatása az animációk hozzáadásának?**
-   - Bár van némi hatás, a memóriahasználat optimalizálása és a diák animációinak minimalizálása segít a zökkenőmentes lejátszás fenntartásában.
+**Van-e teljesítménybeli hatása az animációk hozzáadásának?**  
+Bár van némi hatás, a memóriahasználat optimalizálása és a diák animációinak minimalizálása segít a zökkenőmentes lejátszás fenntartásában.
 
-5. **Hol találok további forrásokat vagy támogatást az Aspose.Slides-hez?**
-   - Látogassa meg a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) kérdéseket feltenni és tapasztalatokat megosztani más felhasználókkal.
+**Hol találok további forrásokat vagy támogatást az Aspose.Slides-hez?**  
+Látogassa meg a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) kérdéseket feltenni és tapasztalatokat megosztani más felhasználókkal.

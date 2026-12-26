@@ -146,20 +146,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ cho phép bạn thao tác và chuyển đổi các tệp PowerPoint trong các ứng dụng Java.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ cho phép bạn thao tác và chuyển đổi các tệp PowerPoint trong các ứng dụng Java.
 
-2. **Làm thế nào để tạo HTML có khả năng phản hồi khi xuất?**
-   - Bằng cách thiết lập `setSvgResponsiveLayout(true)` trong bạn `HtmlOptions` đối tượng, đảm bảo các thành phần SVG thích ứng trên nhiều thiết bị khác nhau.
+**Làm thế nào để tạo HTML có khả năng phản hồi khi xuất?**  
+Bằng cách thiết lập `setSvgResponsiveLayout(true)` trong bạn `HtmlOptions` đối tượng, đảm bảo các thành phần SVG thích ứng trên nhiều thiết bị khác nhau.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để truy cập đầy đủ tính năng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để truy cập đầy đủ tính năng.
 
-4. **Cách tốt nhất để quản lý tài nguyên trong Java khi sử dụng Aspose.Slides là gì?**
-   - Luôn luôn vứt bỏ `Presentation` các đối tượng sau khi sử dụng để giải phóng tài nguyên hệ thống.
+**Cách tốt nhất để quản lý tài nguyên trong Java khi sử dụng Aspose.Slides là gì?**  
+Luôn luôn vứt bỏ `Presentation` các đối tượng sau khi sử dụng để giải phóng tài nguyên hệ thống.
 
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa các tệp phương tiện, cân nhắc chia thành nhiều tệp xuất HTML và tận dụng các biện pháp quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa các tệp phương tiện, cân nhắc chia thành nhiều tệp xuất HTML và tận dụng các biện pháp quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 

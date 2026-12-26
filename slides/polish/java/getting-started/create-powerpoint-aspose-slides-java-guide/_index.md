@@ -163,16 +163,20 @@ Aby lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z jego doku
 
 ## Sekcja FAQ
 
-1. **Jak zacząć używać Aspose.Slides dla Java?**
-   - Zainstaluj bibliotekę za pomocą Maven/Gradle lub pobierz ją bezpośrednio ze strony [Strona wydań Aspose](https://releases.aspose.com/slides/java/).
-2. **Czy mogę dodać inne kształty oprócz prostokątów?**
-   - Tak, Aspose.Slides obsługuje różne typy kształtów, takie jak okręgi i linie.
-3. **Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**
-   - Upewnij się, że ścieżka wyjściowa jest poprawna i dostępna. Sprawdź, czy występują wyjątki podczas `save` wywołanie metody.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj wykorzystanie pamięci, usuwając nieużywane obiekty i ostrożnie zarządzając zasobami.
-5. **Czy licencja na Aspose.Slides wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu dalszego użytkowania konieczne jest zakupienie lub tymczasowe nabycie licencji.
+**Jak zacząć używać Aspose.Slides dla Java?**  
+Zainstaluj bibliotekę za pomocą Maven/Gradle lub pobierz ją bezpośrednio ze strony [Strona wydań Aspose](https://releases.aspose.com/slides/java/).
+
+**Czy mogę dodać inne kształty oprócz prostokątów?**  
+Tak, Aspose.Slides obsługuje różne typy kształtów, takie jak okręgi i linie.
+
+**Co zrobić, jeśli moja prezentacja nie zostanie zapisana poprawnie?**  
+Upewnij się, że ścieżka wyjściowa jest poprawna i dostępna. Sprawdź, czy występują wyjątki podczas `save` wywołanie metody.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj wykorzystanie pamięci, usuwając nieużywane obiekty i ostrożnie zarządzając zasobami.
+
+**Czy licencja na Aspose.Slides wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu dalszego użytkowania konieczne jest zakupienie lub tymczasowe nabycie licencji.
 
 ## Zasoby
 

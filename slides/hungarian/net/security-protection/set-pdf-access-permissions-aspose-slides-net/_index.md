@@ -134,16 +134,20 @@ Az útmutató követésével megtanulta, hogyan állíthat be hozzáférési eng
 
 ## GYIK szekció
 
-1. **Beállíthatok több jelszót egy PDF-hez?**
-   - Nem, az Aspose.Slides egyetlen felhasználói jelszót támogat a dokumentum megnyitásához.
-2. **Hogyan módosíthatom az engedélyeket a beállítás után?**
-   - Mentse újra a prezentációt frissített változatban `PdfOptions`.
-3. **Lehetséges teljesen feloldani az összes hozzáférési korlátozást?**
-   - Igen, beállítással `pdfOptions.AccessPermissions` 0-ra.
-4. **Mi van, ha a PDF-em a korlátozások ellenére is kinyomtatható?**
-   - Győződjön meg arról, hogy a PDF-megjelenítő támogatja és betartatja ezeket az engedélyezési beállításokat.
-5. **Alkalmazhatom ezt a funkciót meglévő PDF fájlokra?**
-   - Ez az oktatóanyag új PDF-ek létrehozására összpontosít prezentációkból; a meglévő PDF-ek szerkesztéséhez Aspose.PDF for .NET szükséges.
+**Beállíthatok több jelszót egy PDF-hez?**  
+Nem, az Aspose.Slides egyetlen felhasználói jelszót támogat a dokumentum megnyitásához.
+
+**Hogyan módosíthatom az engedélyeket a beállítás után?**  
+Mentse újra a prezentációt frissített változatban `PdfOptions`.
+
+**Lehetséges teljesen feloldani az összes hozzáférési korlátozást?**  
+Igen, beállítással `pdfOptions.AccessPermissions` 0-ra.
+
+**Mi van, ha a PDF-em a korlátozások ellenére is kinyomtatható?**  
+Győződjön meg arról, hogy a PDF-megjelenítő támogatja és betartatja ezeket az engedélyezési beállításokat.
+
+**Alkalmazhatom ezt a funkciót meglévő PDF fájlokra?**  
+Ez az oktatóanyag új PDF-ek létrehozására összpontosít prezentációkból; a meglévő PDF-ek szerkesztéséhez Aspose.PDF for .NET szükséges.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

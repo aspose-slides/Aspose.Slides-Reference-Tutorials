@@ -129,16 +129,20 @@ Overweeg om andere functies van Aspose.Slides te verkennen om uw presentatiebehe
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
-2. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager Console.
-3. **Kan ik toegang krijgen tot slides zonder dat ik de ID's van de slides van tevoren weet?**
-   - Hoewel het mogelijk is, is toegang via ID efficiënter voor gerichte operaties.
-4. **Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van Aspose.Slides?**
-   - Problemen ontstaan vaak door onjuist beheer van bronnen en het verwerken van grote bestanden.
-5. **Waar kan ik aanvullende informatie over Aspose.Slides vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager Console.
+
+**Kan ik toegang krijgen tot slides zonder dat ik de ID's van de slides van tevoren weet?**  
+Hoewel het mogelijk is, is toegang via ID efficiënter voor gerichte operaties.
+
+**Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van Aspose.Slides?**  
+Problemen ontstaan vaak door onjuist beheer van bronnen en het verwerken van grote bestanden.
+
+**Waar kan ik aanvullende informatie over Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

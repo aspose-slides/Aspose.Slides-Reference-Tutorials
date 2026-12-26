@@ -129,20 +129,21 @@ Congratulations! You've mastered the art of cloning slides within presentations 
 Ready to take the next step? Try implementing these techniques in your projects today!
 
 ## FAQ Section (H2)
-1. **How do I install Aspose.Slides for Python?** 
-   Use `pip install aspose.slides` to get started.
 
-2. **Can I clone multiple slides at once?**
-   Yes, iterate over the slides you want to clone and use the `add_clone()` method in a loop.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to get started.
 
-3. **What if I encounter an error during cloning?**
-   Check your file paths and ensure all dependencies are correctly installed.
+**Can I clone multiple slides at once?**  
+Yes, iterate over the slides you want to clone and use the `add_clone()` method in a loop.
 
-4. **Is it possible to clone slides between different presentations?**
-   Absolutely! Load both source and destination presentations, then perform the cloning operation accordingly.
+**What if I encounter an error during cloning?**  
+Check your file paths and ensure all dependencies are correctly installed.
 
-5. **How do I optimize performance when dealing with large files?**
-   Use efficient memory management techniques and process slides in manageable batches.
+**Is it possible to clone slides between different presentations?**  
+Absolutely! Load both source and destination presentations, then perform the cloning operation accordingly.
+
+**How do I optimize performance when dealing with large files?**  
+Use efficient memory management techniques and process slides in manageable batches.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

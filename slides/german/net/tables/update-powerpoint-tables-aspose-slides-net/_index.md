@@ -142,20 +142,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie PowerPoint-Tabellen mit Aspose.Sli
 **Handlungsaufforderung**: Versuchen Sie, diese Lösungen noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich (H2)
-1. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Benutzeroberfläche wie oben beschrieben.
 
-2. **Kann ich mehrere Tabellen gleichzeitig aktualisieren?**
-   - Ja, durchlaufen Sie alle Folien und Formen, um jede Tabelle einzeln zu finden und zu aktualisieren.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder die NuGet-Benutzeroberfläche wie oben beschrieben.
 
-3. **Was ist, wenn meine Präsentation keine Tabellen enthält?**
-   - Stellen Sie sicher, dass Ihr Code vor dem Aktualisierungsversuch auf Null prüft.
+**Kann ich mehrere Tabellen gleichzeitig aktualisieren?**  
+Ja, durchlaufen Sie alle Folien und Formen, um jede Tabelle einzeln zu finden und zu aktualisieren.
 
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Es ist eine kostenlose Testversion verfügbar. Für den vollen Funktionsumfang ist jedoch der Kauf oder Erwerb einer temporären Lizenz erforderlich.
+**Was ist, wenn meine Präsentation keine Tabellen enthält?**  
+Stellen Sie sicher, dass Ihr Code vor dem Aktualisierungsversuch auf Null prüft.
 
-5. **Kann ich Tabellenzellen mit Aspose.Slides formatieren?**
-   - Ja, Sie können mithilfe der API der Bibliothek verschiedene Formatierungsoptionen wie Schriftgröße und -farbe anwenden.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Es ist eine kostenlose Testversion verfügbar. Für den vollen Funktionsumfang ist jedoch der Kauf oder Erwerb einer temporären Lizenz erforderlich.
+
+**Kann ich Tabellenzellen mit Aspose.Slides formatieren?**  
+Ja, Sie können mithilfe der API der Bibliothek verschiedene Formatierungsoptionen wie Schriftgröße und -farbe anwenden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

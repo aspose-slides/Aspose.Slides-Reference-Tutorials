@@ -139,16 +139,20 @@ By following this guide, you've learned how to automate the process of updating 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides?**
-   - Use `pip install aspose.slides` for a quick installation.
-2. **Can I use this tool without purchasing a license?**
-   - Yes, you can start with a free trial to explore features.
-3. **What formats does Aspose.Slides support?**
-   - It supports various presentation file formats including PPT and PPTX.
-4. **How do I update footer text for specific slides only?**
-   - Modify the `set_all_footers_text` method logic to target specific slides.
-5. **Where can I find more detailed documentation on Aspose.Slides?**
-   - Visit [Aspose's documentation page](https://reference.aspose.com/slides/python-net/) for comprehensive guides and API references.
+**How do I install Aspose.Slides?**  
+Use `pip install aspose.slides` for a quick installation.
+
+**Can I use this tool without purchasing a license?**  
+Yes, you can start with a free trial to explore features.
+
+**What formats does Aspose.Slides support?**  
+It supports various presentation file formats including PPT and PPTX.
+
+**How do I update footer text for specific slides only?**  
+Modify the `set_all_footers_text` method logic to target specific slides.
+
+**Where can I find more detailed documentation on Aspose.Slides?**  
+Visit [Aspose's documentation page](https://reference.aspose.com/slides/python-net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation:** [Aspose Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

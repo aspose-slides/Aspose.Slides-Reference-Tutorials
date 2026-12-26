@@ -126,16 +126,21 @@ Explore más experimentando con otros efectos en Aspose.Slides o integrando esta
 **Llamada a la acción**: Profundice en el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) ¡Y empieza a crear presentaciones más dinámicas hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo aplicar diferentes niveles de transparencia?**
-   - Sí, ajuste el valor alfa en `Color.from_argb` para establecer cualquier nivel de transparencia deseado.
-2. **¿Cómo administro múltiples diapositivas con esta función?**
-   - Recorra cada diapositiva usando `for slide in pres.slides`.
-3. **¿Qué pasa si mi texto no tiene sombras?**
-   - Asegúrese de que su texto tenga efectos de sombra habilitados a través de la interfaz de PowerPoint antes de aplicar cambios mediante programación.
-4. **¿Existe alguna forma de automatizar el procesamiento por lotes de presentaciones?**
-   - Sí, realice operaciones por lotes de scripts utilizando bucles y manejo de archivos en Python.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) Para obtener ayuda de la comunidad o contactar directamente a Aspose.
+
+**¿Puedo aplicar diferentes niveles de transparencia?**  
+Sí, ajuste el valor alfa en `Color.from_argb` para establecer cualquier nivel de transparencia deseado.
+
+**¿Cómo administro múltiples diapositivas con esta función?**  
+Recorra cada diapositiva usando `for slide in pres.slides`.
+
+**¿Qué pasa si mi texto no tiene sombras?**  
+Asegúrese de que su texto tenga efectos de sombra habilitados a través de la interfaz de PowerPoint antes de aplicar cambios mediante programación.
+
+**¿Existe alguna forma de automatizar el procesamiento por lotes de presentaciones?**  
+Sí, realice operaciones por lotes de scripts utilizando bucles y manejo de archivos en Python.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) Para obtener ayuda de la comunidad o contactar directamente a Aspose.
 
 ## Recursos
 - **Documentación**:Obtenga más información en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

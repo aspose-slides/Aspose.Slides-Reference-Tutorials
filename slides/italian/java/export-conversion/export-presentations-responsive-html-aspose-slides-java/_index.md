@@ -146,20 +146,20 @@ Per migliorare ulteriormente l'implementazione, esplora le opzioni di personaliz
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una potente libreria che consente di manipolare e convertire file PowerPoint all'interno di applicazioni Java.
+**Che cos'è Aspose.Slides per Java?**  
+Una potente libreria che consente di manipolare e convertire file PowerPoint all'interno di applicazioni Java.
 
-2. **Come posso rendere responsive il mio HTML esportato?**
-   - Impostando `setSvgResponsiveLayout(true)` nel tuo `HtmlOptions` oggetto, garantendo che gli elementi SVG si adattino a vari dispositivi.
+**Come posso rendere responsive il mio HTML esportato?**  
+Impostando `setSvgResponsiveLayout(true)` nel tuo `HtmlOptions` oggetto, garantendo che gli elementi SVG si adattino a vari dispositivi.
 
-3. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per accedere a tutte le funzionalità.
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per accedere a tutte le funzionalità.
 
-4. **Qual è il modo migliore per gestire le risorse in Java quando si utilizza Aspose.Slides?**
-   - Smaltire sempre `Presentation` oggetti dopo l'uso per liberare risorse di sistema.
+**Qual è il modo migliore per gestire le risorse in Java quando si utilizza Aspose.Slides?**  
+Smaltire sempre `Presentation` oggetti dopo l'uso per liberare risorse di sistema.
 
-5. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Ottimizza i file multimediali, prendi in considerazione la suddivisione in più esportazioni HTML e sfrutta pratiche efficienti di gestione della memoria.
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizza i file multimediali, prendi in considerazione la suddivisione in più esportazioni HTML e sfrutta pratiche efficienti di gestione della memoria.
 
 ## Risorse
 

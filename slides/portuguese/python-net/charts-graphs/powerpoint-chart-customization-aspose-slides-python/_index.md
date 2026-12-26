@@ -169,7 +169,9 @@ Agora você tem uma base sólida para criar, personalizar e salvar gráficos do 
 **Próximos passos**: Experimente diferentes configurações de gráficos ou explore recursos adicionais no Aspose.Slides para personalizar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
-2. **Posso usar esta biblioteca com outros tipos de gráficos?**
-   - Sim, o Aspose.Slides suporta vários tipos de gráficos; consulte a documentação para mais detalhes.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu ambiente.
+
+**Posso usar esta biblioteca com outros tipos de gráficos?**  
+Sim, o Aspose.Slides suporta vários tipos de gráficos; consulte a documentação para mais detalhes.

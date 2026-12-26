@@ -133,20 +133,20 @@ presentation.Save(outputDir, SaveFormat.Pdf, pdfOptions);
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 PowerPoint 파일을 관리하기 위한 강력한 라이브러리입니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 PowerPoint 파일을 관리하기 위한 강력한 라이브러리입니다.
 
-2. **Aspose.Slides를 사용하여 노트가 없는 슬라이드를 PDF로 변환할 수 있나요?**
-   - 네, 비슷한 구성 옵션을 사용하여 모든 슬라이드 보기를 PDF로 저장할 수 있습니다.
+**Aspose.Slides를 사용하여 노트가 없는 슬라이드를 PDF로 변환할 수 있나요?**  
+네, 비슷한 구성 옵션을 사용하여 모든 슬라이드 보기를 PDF로 저장할 수 있습니다.
 
-3. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 슬라이드를 일괄적으로 처리하고 리소스 사용을 최적화하는 것을 고려하세요.
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+슬라이드를 일괄적으로 처리하고 리소스 사용을 최적화하는 것을 고려하세요.
 
-4. **PDF 출력에서 노트를 다르게 배치할 수 있는 방법이 있나요?**
-   - 사용 `NotesCommentsLayoutingOptions` 음표 위치를 사용자 정의하려면 다음과 같습니다. `Top`, `BottomTrimmed`.
+**PDF 출력에서 노트를 다르게 배치할 수 있는 방법이 있나요?**  
+사용 `NotesCommentsLayoutingOptions` 음표 위치를 사용자 정의하려면 다음과 같습니다. `Top`, `BottomTrimmed`.
 
-5. **변환하는 동안 오류가 발생하면 어떻게 되나요?**
-   - 모든 경로가 올바른지, 라이센스가 제대로 설정되었는지 확인하세요.
+**변환하는 동안 오류가 발생하면 어떻게 되나요?**  
+모든 경로가 올바른지, 라이센스가 제대로 설정되었는지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

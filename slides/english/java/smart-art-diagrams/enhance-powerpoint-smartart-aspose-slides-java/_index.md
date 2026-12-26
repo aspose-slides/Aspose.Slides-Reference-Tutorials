@@ -150,20 +150,20 @@ By following this guide, you've learned to create and customize SmartArt in Powe
 
 ## FAQ Section
 
-1. **What is the best layout for a process flowchart?**
-   - The `BasicProcess` layout is ideal for simple processes.
+**What is the best layout for a process flowchart?**  
+The `BasicProcess` layout is ideal for simple processes.
 
-2. **How do I reverse SmartArt direction programmatically?**
-   - Use the `setReversed(true)` method to change the orientation.
+**How do I reverse SmartArt direction programmatically?**  
+Use the `setReversed(true)` method to change the orientation.
 
-3. **Can I use Aspose.Slides without purchasing a license immediately?**
-   - Yes, start with a free trial or obtain a temporary license for testing purposes.
+**Can I use Aspose.Slides without purchasing a license immediately?**  
+Yes, start with a free trial or obtain a temporary license for testing purposes.
 
-4. **Where can I find more examples of SmartArt manipulation?**
-   - Visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) for detailed guides and samples.
+**Where can I find more examples of SmartArt manipulation?**  
+Visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) for detailed guides and samples.
 
-5. **What are the system requirements for running Aspose.Slides on Java?**
-   - Ensure JDK 16 or later is installed, and your environment supports Maven/Gradle.
+**What are the system requirements for running Aspose.Slides on Java?**  
+Ensure JDK 16 or later is installed, and your environment supports Maven/Gradle.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/java/)

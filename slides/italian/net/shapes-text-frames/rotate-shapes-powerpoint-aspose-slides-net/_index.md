@@ -134,20 +134,20 @@ I passaggi successivi prevedono l'approfondimento delle ampie funzionalità di A
 
 ## Sezione FAQ
 
-1. **Posso ruotare forme diverse dai rettangoli?**
-   Sì, applica la stessa logica di rotazione a qualsiasi forma automatica supportata da Aspose.Slides.
+**Posso ruotare forme diverse dai rettangoli?**  
+Sì, applica la stessa logica di rotazione a qualsiasi forma automatica supportata da Aspose.Slides.
 
-2. **Cosa succede se il file della mia presentazione non viene salvato correttamente?**
-   Assicurati che il tuo `dataDir` il percorso è corretto e accessibile.
+**Cosa succede se il file della mia presentazione non viene salvato correttamente?**  
+Assicurati che il tuo `dataDir` il percorso è corretto e accessibile.
 
-3. **Come faccio a ruotare una forma secondo un angolo arbitrario?**
-   Imposta il `Rotation` proprietà a qualsiasi valore desiderato in gradi.
+**Come faccio a ruotare una forma secondo un angolo arbitrario?**  
+Imposta il `Rotation` proprietà a qualsiasi valore desiderato in gradi.
 
-4. **Aspose.Slides per .NET è adatto per presentazioni di grandi dimensioni?**
-   Sì, ma considera le tecniche di ottimizzazione delle prestazioni menzionate in precedenza.
+**Aspose.Slides per .NET è adatto per presentazioni di grandi dimensioni?**  
+Sì, ma considera le tecniche di ottimizzazione delle prestazioni menzionate in precedenza.
 
-5. **Quali sono le alternative ad Aspose.Slides?**
-   Anche librerie come OpenXML SDK o Microsoft Interop possono manipolare file PowerPoint con approcci e configurazioni diversi.
+**Quali sono le alternative ad Aspose.Slides?**  
+Anche librerie come OpenXML SDK o Microsoft Interop possono manipolare file PowerPoint con approcci e configurazioni diversi.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

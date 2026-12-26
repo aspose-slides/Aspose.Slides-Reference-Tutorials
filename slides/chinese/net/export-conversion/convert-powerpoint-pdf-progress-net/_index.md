@@ -120,16 +120,21 @@ namespace ConversionFeature
 探索 Aspose.Slides 的更多功能或考虑集成其他库来扩展功能。
 
 ## 常见问题解答部分
-1. **如何在 Windows 上安装 Aspose.Slides？**
-   - 使用 NuGet 包管理器 UI 或 .NET CLI，如设置部分所示。
-2. **此功能可以有效处理大型演示文稿吗？**
-   - 是的，通过适当的资源管理和优化设置。
-3. **转换过程中有哪些常见问题？**
-   - 确保文件路径正确且资源得到妥善处理以避免出现异常。
-4. **如何将 Aspose.Slides 集成到 Web 应用程序中？**
-   - 使用 .NET Core 框架将 Aspose 功能合并到您的 ASP.NET 项目中。
-5. **除了 PDF 之外，Aspose.Slides 还可以转换为哪些格式？**
-   - 它支持各种格式，包括图像、HTML 等。
+
+**如何在 Windows 上安装 Aspose.Slides？**  
+使用 NuGet 包管理器 UI 或 .NET CLI，如设置部分所示。
+
+**此功能可以有效处理大型演示文稿吗？**  
+是的，通过适当的资源管理和优化设置。
+
+**转换过程中有哪些常见问题？**  
+确保文件路径正确且资源得到妥善处理以避免出现异常。
+
+**如何将 Aspose.Slides 集成到 Web 应用程序中？**  
+使用 .NET Core 框架将 Aspose 功能合并到您的 ASP.NET 项目中。
+
+**除了 PDF 之外，Aspose.Slides 还可以转换为哪些格式？**  
+它支持各种格式，包括图像、HTML 等。
 
 ## 资源
 - **文档**： [Aspose Slides .NET 文档](https://reference.aspose.com/slides/net/)

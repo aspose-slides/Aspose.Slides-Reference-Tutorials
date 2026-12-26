@@ -164,16 +164,21 @@ Setting text font properties using Aspose.Slides for Python enhances PowerPoint 
 Feel free to dive deeper by trying out more complex implementations or integrating with other systems!
 
 ## FAQ Section
-1. **What is Aspose.Slides for Python?**
-   - A library that allows developers to programmatically manipulate PowerPoint files.
-2. **How do I change the font size in a text box?**
-   - Use `portion_format.font_height` to set your desired size in points.
-3. **Can I use custom fonts not installed on my system?**
-   - Yes, but they need to be accessible by Aspose.Slides during runtime.
-4. **Is it possible to apply different styles to multiple paragraphs?**
-   - Absolutely, you can access and modify each paragraph individually using the `paragraphs` collection.
-5. **How do I handle large presentations efficiently?**
-   - Implement batch processing and manage resources with context managers.
+
+**What is Aspose.Slides for Python?**  
+A library that allows developers to programmatically manipulate PowerPoint files.
+
+**How do I change the font size in a text box?**  
+Use `portion_format.font_height` to set your desired size in points.
+
+**Can I use custom fonts not installed on my system?**  
+Yes, but they need to be accessible by Aspose.Slides during runtime.
+
+**Is it possible to apply different styles to multiple paragraphs?**  
+Absolutely, you can access and modify each paragraph individually using the `paragraphs` collection.
+
+**How do I handle large presentations efficiently?**  
+Implement batch processing and manage resources with context managers.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

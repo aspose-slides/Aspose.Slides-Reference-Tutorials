@@ -171,20 +171,20 @@ Parabéns por dominar a arte de adicionar e formatar molduras de imagem no Power
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como faço para alterar a cor da borda de uma moldura?**
-   - Ajustar `cf.line_format.fill_format.solid_fill_color.color` para qualquer desejado `drawing.Color`.
+**Como faço para alterar a cor da borda de uma moldura?**  
+Ajustar `cf.line_format.fill_format.solid_fill_color.color` para qualquer desejado `drawing.Color`.
 
-2. **Posso girar imagens dentro dos quadros?**
-   - Sim, use o `cf.rotation` propriedade para definir seu ângulo preferido.
+**Posso girar imagens dentro dos quadros?**  
+Sim, use o `cf.rotation` propriedade para definir seu ângulo preferido.
 
-3. **É possível adicionar vários quadros de imagem em um slide?**
-   - Com certeza! Repita os passos 4 e 5 para cada imagem que deseja emoldurar.
+**É possível adicionar vários quadros de imagem em um slide?**  
+Com certeza! Repita os passos 4 e 5 para cada imagem que deseja emoldurar.
 
-4. **E se minha imagem não se ajustar às dimensões padrão?**
-   - Modifique os parâmetros de largura e altura ao chamar `add_picture_frame`.
+**E se minha imagem não se ajustar às dimensões padrão?**  
+Modifique os parâmetros de largura e altura ao chamar `add_picture_frame`.
 
-5. **Como soluciono erros na instalação do Aspose.Slides?**
-   - Verifique a compatibilidade da sua versão do Python, certifique-se de que todas as dependências estejam instaladas e consulte [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para suporte adicional.
+**Como soluciono erros na instalação do Aspose.Slides?**  
+Verifique a compatibilidade da sua versão do Python, certifique-se de que todas as dependências estejam instaladas e consulte [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para suporte adicional.
 
 ## Recursos
 - **Documentação**: Mergulhe mais fundo nos recursos do Aspose.Slides em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

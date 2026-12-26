@@ -152,16 +152,21 @@ Seguindo este guia, você agora possui as habilidades necessárias para converte
 Pronto para aprimorar seu processo de conversão de documentos? Experimente implementar essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor configuração de qualidade JPEG para PDFs?**
-   - Uma configuração entre 80-90 oferece um bom equilíbrio entre qualidade e tamanho de arquivo.
-2. **Posso ajustar a compactação de texto se meu PDF precisar ser menor?**
-   - Sim, a compactação Flate ajuda a reduzir o tamanho dos arquivos sem perda significativa de legibilidade.
-3. **Como os padrões de conformidade afetam os PDFs?**
-   - A conformidade garante compatibilidade com diferentes leitores de PDF e versões de software.
-4. **É possível converter apenas slides específicos para PDF?**
-   - Enquanto este exemplo converte a apresentação inteira, o Aspose.Slides permite a conversão seletiva de slides.
-5. **O que devo fazer se meu PDF convertido estiver desfocado?**
-   - Certifique-se de que os metarquivos sejam salvos como PNG e ajuste as configurações de qualidade JPEG adequadamente.
+
+**Qual é a melhor configuração de qualidade JPEG para PDFs?**  
+Uma configuração entre 80-90 oferece um bom equilíbrio entre qualidade e tamanho de arquivo.
+
+**Posso ajustar a compactação de texto se meu PDF precisar ser menor?**  
+Sim, a compactação Flate ajuda a reduzir o tamanho dos arquivos sem perda significativa de legibilidade.
+
+**Como os padrões de conformidade afetam os PDFs?**  
+A conformidade garante compatibilidade com diferentes leitores de PDF e versões de software.
+
+**É possível converter apenas slides específicos para PDF?**  
+Enquanto este exemplo converte a apresentação inteira, o Aspose.Slides permite a conversão seletiva de slides.
+
+**O que devo fazer se meu PDF convertido estiver desfocado?**  
+Certifique-se de que os metarquivos sejam salvos como PNG e ajuste as configurações de qualidade JPEG adequadamente.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

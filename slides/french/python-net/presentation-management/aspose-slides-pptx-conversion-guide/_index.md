@@ -176,20 +176,20 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, n'hésitez pas à 
 
 ## Section FAQ
 
-1. **Qu'est-ce que la conformité PDF/A ?**
-   - PDF/A est une version normalisée ISO du format de document portable (PDF) spécialisée dans la préservation numérique.
+**Qu'est-ce que la conformité PDF/A ?**  
+PDF/A est une version normalisée ISO du format de document portable (PDF) spécialisée dans la préservation numérique.
 
-2. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour .NET, Java et bien d'autres. Consultez leur [documentation](https://reference.aspose.com/slides/python-net/) pour plus de détails.
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, Java et bien d'autres. Consultez leur [documentation](https://reference.aspose.com/slides/python-net/) pour plus de détails.
 
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez le traitement par lots et optimisez les paramètres d’exportation pour gérer efficacement l’utilisation de la mémoire.
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez le traitement par lots et optimisez les paramètres d’exportation pour gérer efficacement l’utilisation de la mémoire.
 
-4. **Quelle est la configuration système requise pour Aspose.Slides ?**
-   - Il nécessite un environnement Python (version 3.6 ou supérieure) et peut être installé via pip.
+**Quelle est la configuration système requise pour Aspose.Slides ?**  
+Il nécessite un environnement Python (version 3.6 ou supérieure) et peut être installé via pip.
 
-5. **Puis-je intégrer Aspose.Slides aux services cloud ?**
-   - Oui, Aspose fournit des API qui facilitent l’intégration avec diverses plates-formes cloud.
+**Puis-je intégrer Aspose.Slides aux services cloud ?**  
+Oui, Aspose fournit des API qui facilitent l’intégration avec diverses plates-formes cloud.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

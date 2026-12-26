@@ -129,16 +129,21 @@ Teraz nauczyłeś się, jak usuwać notatki ze slajdów z pierwszego slajdu za p
 Następne kroki obejmują eksplorację innych funkcji Aspose.Slides, takich jak dodawanie animacji lub programowe dostosowywanie układów slajdów. Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie, aby usprawnić swój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli pojawi się błąd „plik nie został znaleziony”?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i dostępna.
-2. **Jak sobie radzić ze slajdami, w których nie ma notatek?**
-   - Sprawdź czy `getNotesSlideManager()` zwraca null przed wywołaniem `removeNotesSlide()`.
-3. **Czy tę metodę można stosować do wszystkich typów slajdów?**
-   - Tak, pod warunkiem, że slajd ma przypisany slajd z notatkami.
-4. **Które wersje Javy są kompatybilne?**
-   - Firma Aspose zaleca stosowanie pakietu JDK 16, ale sprawdź dokumentację tej firmy, aby sprawdzić, czy są obsługiwane inne wersje.
-5. **Jak mogę rozszerzyć tę funkcję na wiele slajdów?**
-   - Przejrzyj wszystkie slajdy za pomocą `presentation.getSlides()` i zastosować tę samą logikę.
+
+**Co zrobić, jeśli pojawi się błąd „plik nie został znaleziony”?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i dostępna.
+
+**Jak sobie radzić ze slajdami, w których nie ma notatek?**  
+Sprawdź czy `getNotesSlideManager()` zwraca null przed wywołaniem `removeNotesSlide()`.
+
+**Czy tę metodę można stosować do wszystkich typów slajdów?**  
+Tak, pod warunkiem, że slajd ma przypisany slajd z notatkami.
+
+**Które wersje Javy są kompatybilne?**  
+Firma Aspose zaleca stosowanie pakietu JDK 16, ale sprawdź dokumentację tej firmy, aby sprawdzić, czy są obsługiwane inne wersje.
+
+**Jak mogę rozszerzyć tę funkcję na wiele slajdów?**  
+Przejrzyj wszystkie slajdy za pomocą `presentation.getSlides()` i zastosować tę samą logikę.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

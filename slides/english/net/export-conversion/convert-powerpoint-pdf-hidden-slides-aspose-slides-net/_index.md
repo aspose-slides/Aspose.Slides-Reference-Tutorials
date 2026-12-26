@@ -128,20 +128,20 @@ Explore further by customizing PdfOptions and experimenting with other features 
 
 ## FAQ Section
 
-1. **Can I convert PPTX files to PDF without including hidden slides?**
-   - Yes, set `ShowHiddenSlides` to false or omit the configuration if you don't need hidden slides in your output.
+**Can I convert PPTX files to PDF without including hidden slides?**  
+Yes, set `ShowHiddenSlides` to false or omit the configuration if you don't need hidden slides in your output.
 
-2. **What should I do if my license isn’t working?**
-   - Check the file path of your license file and ensure it's correctly referenced in your project.
+**What should I do if my license isn’t working?**  
+Check the file path of your license file and ensure it's correctly referenced in your project.
 
-3. **How can I integrate Aspose.Slides with other applications?**
-   - Use its APIs to automate document processing tasks, enabling seamless integration with systems like SharePoint or custom web applications.
+**How can I integrate Aspose.Slides with other applications?**  
+Use its APIs to automate document processing tasks, enabling seamless integration with systems like SharePoint or custom web applications.
 
-4. **Is there a limit on the number of slides that can be converted at once?**
-   - Generally, no; however, performance might vary based on system resources and slide complexity.
+**Is there a limit on the number of slides that can be converted at once?**  
+Generally, no; however, performance might vary based on system resources and slide complexity.
 
-5. **Can I use Aspose.Slides for batch processing multiple presentations?**
-   - Absolutely! Loop through your files and apply conversion logic as needed to handle multiple presentations efficiently.
+**Can I use Aspose.Slides for batch processing multiple presentations?**  
+Absolutely! Loop through your files and apply conversion logic as needed to handle multiple presentations efficiently.
 
 ## Resources
 

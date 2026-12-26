@@ -168,16 +168,20 @@ Sperimenta diversi testi segnaposto ed esplora le funzionalità aggiuntive di As
 
 ## Sezione FAQ
 
-1. **Cosa succede se ho bisogno di gestire le intestazioni su più diapositive?**
-   - Utilizzare un ciclo continuo `presentation.getSlides()` e applicare modifiche a ciascuna diapositiva `HeaderFooterManager`.
-2. **Posso modificare dinamicamente il testo del piè di pagina in base al contenuto?**
-   - Sì, puoi impostare testi diversi accedendo a informazioni specifiche sulla diapositiva all'interno del tuo codice.
-3. **Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**
-   - Elabora le diapositive in batch e utilizza in modo efficace la garbage collection di Java per gestire l'utilizzo della memoria.
-4. **Quali sono le limitazioni della versione di prova gratuita di Aspose.Slides?**
-   - La prova gratuita consente l'accesso a tutte le funzionalità, ma potrebbe prevedere delle restrizioni relative alle dimensioni o alla durata dei file.
-5. **Posso integrare Aspose.Slides con altri sistemi?**
-   - Assolutamente! Puoi usarlo insieme ai framework Java per applicazioni web, app desktop, ecc.
+**Cosa succede se ho bisogno di gestire le intestazioni su più diapositive?**  
+Utilizzare un ciclo continuo `presentation.getSlides()` e applicare modifiche a ciascuna diapositiva `HeaderFooterManager`.
+
+**Posso modificare dinamicamente il testo del piè di pagina in base al contenuto?**  
+Sì, puoi impostare testi diversi accedendo a informazioni specifiche sulla diapositiva all'interno del tuo codice.
+
+**Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**  
+Elabora le diapositive in batch e utilizza in modo efficace la garbage collection di Java per gestire l'utilizzo della memoria.
+
+**Quali sono le limitazioni della versione di prova gratuita di Aspose.Slides?**  
+La prova gratuita consente l'accesso a tutte le funzionalità, ma potrebbe prevedere delle restrizioni relative alle dimensioni o alla durata dei file.
+
+**Posso integrare Aspose.Slides con altri sistemi?**  
+Assolutamente! Puoi usarlo insieme ai framework Java per applicazioni web, app desktop, ecc.
 
 ## Risorse
 

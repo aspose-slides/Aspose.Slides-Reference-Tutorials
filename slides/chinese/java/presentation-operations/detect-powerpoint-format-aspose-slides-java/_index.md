@@ -153,16 +153,20 @@ var info = factoryInstance.getPresentationInfo(dataDir + "presentation.ppt");
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for Java 用于什么？**
-   - 它是一个以编程方式管理 PowerPoint 文件的库，允许格式检测、创建和编辑幻灯片。
-2. **如何使用 Java 检查我的 PowerPoint 文件是否与旧版本兼容？**
-   - 使用 `PresentationFactory` 检索文件的加载格式并将其与已知的旧格式（如 PPT95）进行比较。
-3. **Aspose.Slides 能否有效处理大型演示文稿？**
-   - 是的，通过管理内存使用情况和批量处理文件，您可以有效地处理大型演示文稿。
-4. **有没有免费的方法可以试用 Aspose.Slides for Java？**
-   - 您可以下载免费试用版或获得临时许可证来探索其功能而无需购买。
-5. **如何将 Aspose.Slides 集成到现有的 Java 项目中？**
-   - 使用 Maven、Gradle 或直接下载将库添加为依赖项，并相应地配置您的环境。
+**Aspose.Slides for Java 用于什么？**  
+它是一个以编程方式管理 PowerPoint 文件的库，允许格式检测、创建和编辑幻灯片。
+
+**如何使用 Java 检查我的 PowerPoint 文件是否与旧版本兼容？**  
+使用 `PresentationFactory` 检索文件的加载格式并将其与已知的旧格式（如 PPT95）进行比较。
+
+**Aspose.Slides 能否有效处理大型演示文稿？**  
+是的，通过管理内存使用情况和批量处理文件，您可以有效地处理大型演示文稿。
+
+**有没有免费的方法可以试用 Aspose.Slides for Java？**  
+您可以下载免费试用版或获得临时许可证来探索其功能而无需购买。
+
+**如何将 Aspose.Slides 集成到现有的 Java 项目中？**  
+使用 Maven、Gradle 或直接下载将库添加为依赖项，并相应地配置您的环境。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

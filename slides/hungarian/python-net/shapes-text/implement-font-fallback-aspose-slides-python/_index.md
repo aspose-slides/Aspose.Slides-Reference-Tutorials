@@ -89,11 +89,22 @@ Ezzel az útmutatóval megtanultad, hogyan állíthatsz be betűtípus-tartalék
 - Fedezze fel az Aspose.Slides további funkcióit, hogy még jobbá tegye prezentációs képességeit.
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projektedben, és nézd meg a különbséget!
 ## GYIK szekció
-1. **Mi az a betűtípus-tartalékszabály?** Egy szabály, amely alternatív betűtípusokat határoz meg a nem támogatott Unicode tartományokhoz.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?** Használat `pip install aspose.slides` pip-en keresztül telepíteni.
-3. **Használhatok több tartalék betűtípust egy szabályban?** Igen, megadhat egy vesszővel elválasztott tartalék betűtípusok listáját.
-4. **Mi van, ha a tartalék betűtípus sem érhető el?** A rendszer megpróbálkozik más telepített betűtípusok használatával, vagy alapértelmezés szerint egy alapbetűtípust használ.
-5. **Hogyan szerezhetek Aspose licencet a teljes funkcionalitás eléréséhez?** Látogasson el az Aspose vásárlási oldalára egy állandó licenc beszerzéséhez.
+
+**Mi az a betűtípus-tartalékszabály?**  
+Egy szabály, amely alternatív betűtípusokat határoz meg a nem támogatott Unicode tartományokhoz.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` pip-en keresztül telepíteni.
+
+**Használhatok több tartalék betűtípust egy szabályban?**  
+Igen, megadhat egy vesszővel elválasztott tartalék betűtípusok listáját.
+
+**Mi van, ha a tartalék betűtípus sem érhető el?**  
+A rendszer megpróbálkozik más telepített betűtípusok használatával, vagy alapértelmezés szerint egy alapbetűtípust használ.
+
+**Hogyan szerezhetek Aspose licencet a teljes funkcionalitás eléréséhez?**  
+Látogasson el az Aspose vásárlási oldalára egy állandó licenc beszerzéséhez.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Letöltés](https://releases.aspose.com/slides/python-net/)

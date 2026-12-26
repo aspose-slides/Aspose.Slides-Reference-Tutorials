@@ -147,20 +147,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie OLE-Objektrahmen mit Aspose.Slides
 
 ## FAQ-Bereich
 
-1. **Welche Dateiformate werden zum Einbetten als OLE-Objekte unterstützt?**
-   - Zu den häufig unterstützten Formaten gehören Excel, Word-Dokumente, PDFs usw.
+**Welche Dateiformate werden zum Einbetten als OLE-Objekte unterstützt?**  
+Zu den häufig unterstützten Formaten gehören Excel, Word-Dokumente, PDFs usw.
 
-2. **Wie kann ich das eingebettete Objekt dynamisch aktualisieren?**
-   - Sie können eine aktualisierte Version der Datei erneut einbetten, indem Sie den vorhandenen OLE-Objektrahmen ersetzen.
+**Wie kann ich das eingebettete Objekt dynamisch aktualisieren?**  
+Sie können eine aktualisierte Version der Datei erneut einbetten, indem Sie den vorhandenen OLE-Objektrahmen ersetzen.
 
-3. **Kann ich mehrere OLE-Objekte in eine einzelne Folie einbetten?**
-   - Ja, Sie können mehrere Frames hinzufügen, indem Sie anrufen `AddOleObjectFrame` für jedes Objekt.
+**Kann ich mehrere OLE-Objekte in eine einzelne Folie einbetten?**  
+Ja, Sie können mehrere Frames hinzufügen, indem Sie anrufen `AddOleObjectFrame` für jedes Objekt.
 
-4. **Was passiert, wenn die Excel-Quelldatei nach dem Einbetten geändert wird?**
-   - Änderungen in der Quelldatei werden erst dann wirksam, wenn PowerPoint mit der neuen Dateiversion aktualisiert wird.
+**Was passiert, wenn die Excel-Quelldatei nach dem Einbetten geändert wird?**  
+Änderungen in der Quelldatei werden erst dann wirksam, wenn PowerPoint mit der neuen Dateiversion aktualisiert wird.
 
-5. **Gibt es eine Größenbeschränkung für Dateien, die ich mit Aspose.Slides einbetten kann?**
-   - Obwohl es keine strikte Begrenzung gibt, können sehr große Dateien die Leistung beeinträchtigen und sollten nach Möglichkeit optimiert werden.
+**Gibt es eine Größenbeschränkung für Dateien, die ich mit Aspose.Slides einbetten kann?**  
+Obwohl es keine strikte Begrenzung gibt, können sehr große Dateien die Leistung beeinträchtigen und sollten nach Möglichkeit optimiert werden.
 
 ## Ressourcen
 

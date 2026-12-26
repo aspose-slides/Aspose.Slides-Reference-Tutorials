@@ -128,20 +128,20 @@ Bạn đã sẵn sàng để sắp xếp hợp lý quy trình làm việc PowerP
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
 
-2. **Tôi phải xử lý các loại chỗ giữ chỗ khác nhau như thế nào?**
-   - Kiểm tra `getPlaceholder().getType()` phương pháp và tùy chỉnh văn bản cho phù hợp.
+**Tôi phải xử lý các loại chỗ giữ chỗ khác nhau như thế nào?**  
+Kiểm tra `getPlaceholder().getType()` phương pháp và tùy chỉnh văn bản cho phù hợp.
 
-3. **Tôi có thể áp dụng điều này cho tất cả các slide không?**
-   - Có, lặp qua từng trang chiếu bằng cách sử dụng `pres.getSlides()` và áp dụng các thay đổi theo từng bước.
+**Tôi có thể áp dụng điều này cho tất cả các slide không?**  
+Có, lặp qua từng trang chiếu bằng cách sử dụng `pres.getSlides()` và áp dụng các thay đổi theo từng bước.
 
-4. **Aspose.Slides có miễn phí sử dụng không?**
-   - Nó cung cấp bản dùng thử miễn phí với chức năng hạn chế; hãy cân nhắc mua để có quyền truy cập đầy đủ.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Nó cung cấp bản dùng thử miễn phí với chức năng hạn chế; hãy cân nhắc mua để có quyền truy cập đầy đủ.
 
-5. **Nếu bài thuyết trình của tôi không có chỗ giữ chỗ thì sao?**
-   - Bạn có thể cần phải tạo hoặc điều chỉnh chỗ giữ chỗ theo cách thủ công trước khi áp dụng văn bản tùy chỉnh.
+**Nếu bài thuyết trình của tôi không có chỗ giữ chỗ thì sao?**  
+Bạn có thể cần phải tạo hoặc điều chỉnh chỗ giữ chỗ theo cách thủ công trước khi áp dụng văn bản tùy chỉnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -159,16 +159,21 @@ You've now mastered creating and formatting tables in PowerPoint using Aspose.Sl
 Next steps include exploring advanced slide customization options or integrating Aspose.Slides into larger applications. Give it a try in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   - It's a library that allows developers to manipulate PowerPoint presentations programmatically.
-2. **Can I use Aspose.Slides for commercial purposes?**
-   - Yes, with an appropriate license purchased from Aspose.
-3. **How do I handle large datasets in tables?**
-   - Consider breaking data into multiple slides or using efficient memory management techniques.
-4. **Is there support for other file formats besides PPTX?**
-   - Yes, Aspose.Slides supports various PowerPoint and presentation formats like PDF and images.
-5. **What if my table borders aren't displaying as expected?**
-   - Ensure your border settings are correctly specified; check for updates or consult the documentation for known issues.
+
+**What is Aspose.Slides for .NET?**  
+It's a library that allows developers to manipulate PowerPoint presentations programmatically.
+
+**Can I use Aspose.Slides for commercial purposes?**  
+Yes, with an appropriate license purchased from Aspose.
+
+**How do I handle large datasets in tables?**  
+Consider breaking data into multiple slides or using efficient memory management techniques.
+
+**Is there support for other file formats besides PPTX?**  
+Yes, Aspose.Slides supports various PowerPoint and presentation formats like PDF and images.
+
+**What if my table borders aren't displaying as expected?**  
+Ensure your border settings are correctly specified; check for updates or consult the documentation for known issues.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

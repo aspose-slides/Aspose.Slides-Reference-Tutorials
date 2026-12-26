@@ -135,20 +135,21 @@ A PowerPoint-diákon a médiavezérlők ki- és bekapcsolásának elsajátítás
 Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbáld ki ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides for .NET-et?**
-   - Az Aspose.Slides for .NET egy átfogó könyvtár PowerPoint fájlok programozott kezeléséhez, amely lehetővé teszi a fejlesztők számára diák létrehozását és kezelését.
 
-2. **Hogyan engedélyezhetem a médiavezérlőket a prezentációmban az Aspose.Slides használatával?**
-   - Állítsa be a `ShowMediaControls` tulajdona `SlideShowSettings` hogy `true`.
+**Mire használják az Aspose.Slides for .NET-et?**  
+Az Aspose.Slides for .NET egy átfogó könyvtár PowerPoint fájlok programozott kezeléséhez, amely lehetővé teszi a fejlesztők számára diák létrehozását és kezelését.
 
-3. **Letilthatom a médiavezérlőket az engedélyezésük után?**
-   - Igen, egyszerűen beállítható `ShowMediaControls` hogy `false` amikor el akarod rejteni őket.
+**Hogyan engedélyezhetem a médiavezérlőket a prezentációmban az Aspose.Slides használatával?**  
+Állítsa be a `ShowMediaControls` tulajdona `SlideShowSettings` hogy `true`.
 
-4. **Milyen teljesítménybeli szempontokat kell figyelembe venni az Aspose.Slides használatakor?**
-   - Optimalizálja prezentációja méretét és kezelje hatékonyan az erőforrásokat .NET alkalmazásán belül.
+**Letilthatom a médiavezérlőket az engedélyezésük után?**  
+Igen, egyszerűen beállítható `ShowMediaControls` hogy `false` amikor el akarod rejteni őket.
 
-5. **Hol találok további információt az Aspose.Slides .NET-hez készült verziójáról?**
-   - Látogassa meg a hivatalos [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).
+**Milyen teljesítménybeli szempontokat kell figyelembe venni az Aspose.Slides használatakor?**  
+Optimalizálja prezentációja méretét és kezelje hatékonyan az erőforrásokat .NET alkalmazásán belül.
+
+**Hol találok további információt az Aspose.Slides .NET-hez készült verziójáról?**  
+Látogassa meg a hivatalos [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

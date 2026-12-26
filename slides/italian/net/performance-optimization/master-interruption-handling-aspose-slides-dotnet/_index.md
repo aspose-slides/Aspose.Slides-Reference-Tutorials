@@ -151,20 +151,20 @@ Pronti a implementare questa soluzione? Provatela oggi stesso!
 
 ## Sezione FAQ
 
-1. **Che cos'è un InterruptionToken in Aspose.Slides?**
-   - UN `InterruptionToken` consente di controllare il flusso di esecuzione di attività di lunga durata, offrendo un modo per metterle in pausa o interromperle in modo graduale.
+**Che cos'è un InterruptionToken in Aspose.Slides?**  
+UN `InterruptionToken` consente di controllare il flusso di esecuzione di attività di lunga durata, offrendo un modo per metterle in pausa o interromperle in modo graduale.
 
-2. **Come gestisco le eccezioni durante le interruzioni?**
-   - Implementa blocchi try-catch all'interno della logica delle tue attività per gestire senza problemi le potenziali interruzioni e rilasciare risorse quando necessario.
+**Come gestisco le eccezioni durante le interruzioni?**  
+Implementa blocchi try-catch all'interno della logica delle tue attività per gestire senza problemi le potenziali interruzioni e rilasciare risorse quando necessario.
 
-3. **Gli InterruptionToken possono essere riutilizzati in attività diverse?**
-   - Sì, i token possono essere riutilizzati, ma assicurati che vengano reimpostati correttamente per ogni nuova istanza di attività.
+**Gli InterruptionToken possono essere riutilizzati in attività diverse?**  
+Sì, i token possono essere riutilizzati, ma assicurati che vengano reimpostati correttamente per ogni nuova istanza di attività.
 
-4. **Quali sono i limiti dell'utilizzo di InterruptionTokens con Aspose.Slides?**
-   - Sebbene siano molto efficaci, i token di interruzione funzionano principalmente negli ambienti .NET e potrebbero richiedere una gestione aggiuntiva nelle applicazioni multi-thread.
+**Quali sono i limiti dell'utilizzo di InterruptionTokens con Aspose.Slides?**  
+Sebbene siano molto efficaci, i token di interruzione funzionano principalmente negli ambienti .NET e potrebbero richiedere una gestione aggiuntiva nelle applicazioni multi-thread.
 
-5. **In che modo l'interruzione migliora le prestazioni delle applicazioni?**
-   - Consentendo di mettere in pausa o interrompere le attività in base alle necessità, le interruzioni possono liberare risorse per altre operazioni, migliorando così la reattività complessiva dell'applicazione.
+**In che modo l'interruzione migliora le prestazioni delle applicazioni?**  
+Consentendo di mettere in pausa o interrompere le attività in base alle necessità, le interruzioni possono liberare risorse per altre operazioni, migliorando così la reattività complessiva dell'applicazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

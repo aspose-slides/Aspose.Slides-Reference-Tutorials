@@ -116,16 +116,21 @@ Anda sekarang telah menguasai cara membandingkan alias `EffectTypes` menggunakan
 Cobalah menerapkan solusi ini dalam presentasi Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana saya mengetahui jika EffectType adalah alias?**
-   - Periksa dokumentasi Aspose.Slides untuk daftar alias yang terkait dengan setiap `EffectType`.
-2. **Bisakah saya menggunakan versi .NET apa pun dengan Aspose.Slides?**
-   - Ya, tetapi pastikan kompatibilitas dengan memeriksa persyaratan khusus dalam dokumentasi.
-3. **Bagaimana jika perbandingan alias saya tidak berfungsi seperti yang diharapkan?**
-   - Verifikasi bahwa pustaka Aspose.Slides Anda mutakhir dan dikonfigurasi dengan benar.
-4. **Bagaimana saya bisa mendapatkan dukungan untuk fitur lanjutan?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk mendapatkan panduan dari para ahli.
-5. **Apakah ada dampak kinerja saat menggunakan beberapa alias?**
-   - Penggunaan alias sendiri tidak memengaruhi kinerja; namun, optimalkan kode dan manajemen sumber daya Anda untuk menjaga efisiensi.
+
+**Bagaimana saya mengetahui jika EffectType adalah alias?**  
+Periksa dokumentasi Aspose.Slides untuk daftar alias yang terkait dengan setiap `EffectType`.
+
+**Bisakah saya menggunakan versi .NET apa pun dengan Aspose.Slides?**  
+Ya, tetapi pastikan kompatibilitas dengan memeriksa persyaratan khusus dalam dokumentasi.
+
+**Bagaimana jika perbandingan alias saya tidak berfungsi seperti yang diharapkan?**  
+Verifikasi bahwa pustaka Aspose.Slides Anda mutakhir dan dikonfigurasi dengan benar.
+
+**Bagaimana saya bisa mendapatkan dukungan untuk fitur lanjutan?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk mendapatkan panduan dari para ahli.
+
+**Apakah ada dampak kinerja saat menggunakan beberapa alias?**  
+Penggunaan alias sendiri tidak memengaruhi kinerja; namun, optimalkan kode dan manajemen sumber daya Anda untuk menjaga efisiensi.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

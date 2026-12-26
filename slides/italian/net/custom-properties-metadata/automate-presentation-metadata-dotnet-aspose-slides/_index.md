@@ -149,20 +149,20 @@ Provatelo e scoprite come questa funzionalità può ottimizzare il vostro flusso
 
 ## Sezione FAQ
 
-1. **Come posso gestire i formati di file non supportati?**
-   - Assicurarsi che il formato di presentazione sia supportato controllando [Documentazione di Aspose](https://reference.aspose.com/slides/net/).
+**Come posso gestire i formati di file non supportati?**  
+Assicurarsi che il formato di presentazione sia supportato controllando [Documentazione di Aspose](https://reference.aspose.com/slides/net/).
 
-2. **Posso aggiornare le diapositive singolarmente?**
-   - Questo tutorial si concentra sulle proprietà a livello di documento, ma è possibile manipolare singole diapositive utilizzando i metodi Aspose.Slides.
+**Posso aggiornare le diapositive singolarmente?**  
+Questo tutorial si concentra sulle proprietà a livello di documento, ma è possibile manipolare singole diapositive utilizzando i metodi Aspose.Slides.
 
-3. **Quali sono i limiti di una licenza di prova gratuita?**
-   - La versione di prova gratuita offre tutte le funzionalità, ma potrebbe presentare una filigrana di valutazione. Si consiglia di acquistare una licenza temporanea o permanente per l'uso in produzione.
+**Quali sono i limiti di una licenza di prova gratuita?**  
+La versione di prova gratuita offre tutte le funzionalità, ma potrebbe presentare una filigrana di valutazione. Si consiglia di acquistare una licenza temporanea o permanente per l'uso in produzione.
 
-4. **Come posso risolvere i problemi di installazione con i pacchetti NuGet?**
-   - Assicurati che il tuo progetto sia destinato a una versione compatibile con .NET Framework e di avere accesso a Internet per raggiungere i repository NuGet.
+**Come posso risolvere i problemi di installazione con i pacchetti NuGet?**  
+Assicurati che il tuo progetto sia destinato a una versione compatibile con .NET Framework e di avere accesso a Internet per raggiungere i repository NuGet.
 
-5. **Aspose.Slides può essere integrato nelle applicazioni web?**
-   - Sì, può essere utilizzato sia in ambienti desktop che web all'interno di progetti ASP.NET.
+**Aspose.Slides può essere integrato nelle applicazioni web?**  
+Sì, può essere utilizzato sia in ambienti desktop che web all'interno di progetti ASP.NET.
 
 ## Risorse
 

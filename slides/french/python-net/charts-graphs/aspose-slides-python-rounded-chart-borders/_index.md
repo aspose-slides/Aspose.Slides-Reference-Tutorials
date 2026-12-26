@@ -141,16 +141,21 @@ Vous savez maintenant comment créer des présentations PowerPoint avec des grap
 Essayez de mettre en œuvre ces techniques dans votre prochain projet de présentation !
 
 ## Section FAQ
-1. **Puis-je appliquer des bordures arrondies à tous les types de graphiques ?**
-   - Oui, le `has_rounded_corners` la propriété s'applique à différents types de graphiques pris en charge par Aspose.Slides.
-2. **Que faire si mon graphique ne s'affiche pas avec les coins arrondis comme prévu ?**
-   - Assurez-vous d'avoir défini correctement le format de ligne et que votre version Aspose.Slides prend en charge cette fonctionnalité.
-3. **Comment intégrer Aspose.Slides dans des projets Python existants ?**
-   - Installez-le via pip et importez-le dans vos fichiers de projet pour commencer à exploiter ses fonctionnalités.
-4. **Une licence est-elle requise pour utiliser Aspose.Slides en production ?**
-   - Bien que vous puissiez utiliser la bibliothèque en mode d'essai, une licence achetée ou temporaire est recommandée pour bénéficier de toutes les fonctionnalités sans limitations.
-5. **Quelles sont les options de personnalisation avancées pour les graphiques dans Aspose.Slides ?**
-   - Explorez des propriétés comme `fill_format` et `line_format` pour des personnalisations plus profondes au-delà des bordures arrondies.
+
+**Puis-je appliquer des bordures arrondies à tous les types de graphiques ?**  
+Oui, le `has_rounded_corners` la propriété s'applique à différents types de graphiques pris en charge par Aspose.Slides.
+
+**Que faire si mon graphique ne s'affiche pas avec les coins arrondis comme prévu ?**  
+Assurez-vous d'avoir défini correctement le format de ligne et que votre version Aspose.Slides prend en charge cette fonctionnalité.
+
+**Comment intégrer Aspose.Slides dans des projets Python existants ?**  
+Installez-le via pip et importez-le dans vos fichiers de projet pour commencer à exploiter ses fonctionnalités.
+
+**Une licence est-elle requise pour utiliser Aspose.Slides en production ?**  
+Bien que vous puissiez utiliser la bibliothèque en mode d'essai, une licence achetée ou temporaire est recommandée pour bénéficier de toutes les fonctionnalités sans limitations.
+
+**Quelles sont les options de personnalisation avancées pour les graphiques dans Aspose.Slides ?**  
+Explorez des propriétés comme `fill_format` et `line_format` pour des personnalisations plus profondes au-delà des bordures arrondies.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

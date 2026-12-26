@@ -123,16 +123,20 @@ Készen állsz arra, hogy a tanultakat a gyakorlatba is átültesd? Kísérletez
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy PowerPoint-fájlok programozott kezeléséhez használható könyvtár, amely olyan funkciókat kínál, mint a formátumok közötti konvertálás.
-2. **Több diát is konvertálhatok egyszerre?**
-   - Igen, mentéskor tömbként kell megadni a diaindexeket.
-3. **Hogyan befolyásolja a CCITT4 tömörítés a képminőséget?**
-   - Fekete-fehér képekre van optimalizálva, csökkentve a fájlméretet, miközben megőrzi az élességet.
-4. **Mi az előnye a dithering használatának a konverzióban?**
-   - A dithering (árnyalás) a köztes tónusok szimulálásával javítja a szürkeárnyalatos ábrázolást.
-5. **Ingyenesen használható az Aspose.Slides .NET?**
-   - Próbaverzió érhető el; a kereskedelmi projektekhez licencvásárlás szükséges.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy PowerPoint-fájlok programozott kezeléséhez használható könyvtár, amely olyan funkciókat kínál, mint a formátumok közötti konvertálás.
+
+**Több diát is konvertálhatok egyszerre?**  
+Igen, mentéskor tömbként kell megadni a diaindexeket.
+
+**Hogyan befolyásolja a CCITT4 tömörítés a képminőséget?**  
+Fekete-fehér képekre van optimalizálva, csökkentve a fájlméretet, miközben megőrzi az élességet.
+
+**Mi az előnye a dithering használatának a konverzióban?**  
+A dithering (árnyalás) a köztes tónusok szimulálásával javítja a szürkeárnyalatos ábrázolást.
+
+**Ingyenesen használható az Aspose.Slides .NET?**  
+Próbaverzió érhető el; a kereskedelmi projektekhez licencvásárlás szükséges.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

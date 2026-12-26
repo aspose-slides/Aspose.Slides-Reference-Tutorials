@@ -140,16 +140,20 @@ Bây giờ bạn đã thành thạo việc thiết lập kích thước slide tr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo slide của tôi vừa vặn trên khổ A4?**
-   - Sử dụng `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` để tự động điều chỉnh kích thước slide.
-2. **Tôi có thể xuất bản bài thuyết trình dưới dạng PDF có độ phân giải cao không?**
-   - Có, bằng cách thiết lập `SufficientResolution` tài sản trong `PdfOptions`.
-3. **Bản dùng thử miễn phí của Aspose.Slides cho .NET là gì?**
-   - Cho phép bạn đánh giá các tính năng trước khi mua.
-4. **Làm thế nào để quản lý các tệp lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Xử lý các đối tượng một cách hợp lý và tránh tải nhiều bài thuyết trình lớn cùng lúc.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
+**Làm sao để đảm bảo slide của tôi vừa vặn trên khổ A4?**  
+Sử dụng `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` để tự động điều chỉnh kích thước slide.
+
+**Tôi có thể xuất bản bài thuyết trình dưới dạng PDF có độ phân giải cao không?**  
+Có, bằng cách thiết lập `SufficientResolution` tài sản trong `PdfOptions`.
+
+**Bản dùng thử miễn phí của Aspose.Slides cho .NET là gì?**  
+Cho phép bạn đánh giá các tính năng trước khi mua.
+
+**Làm thế nào để quản lý các tệp lớn một cách hiệu quả bằng Aspose.Slides?**  
+Xử lý các đối tượng một cách hợp lý và tránh tải nhiều bài thuyết trình lớn cùng lúc.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose Slides .NET](https://reference.aspose.com/slides/net/)

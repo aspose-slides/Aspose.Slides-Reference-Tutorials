@@ -99,16 +99,22 @@ Dengan mengikuti panduan ini, Anda dapat mengompres gambar dalam presentasi Powe
 Jelajahi lebih banyak fitur Aspose.Slides untuk lebih menyempurnakan file presentasi Anda. Pertimbangkan untuk bereksperimen dengan berbagai format gambar atau mengotomatiskan proses kompresi untuk beberapa slide.
 **Cobalah**:Mulai kompres gambar dalam presentasi Anda hari ini dengan menerapkan solusi ini!
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka untuk bekerja dengan presentasi PowerPoint secara terprogram.
-2. **Bisakah saya mengkompres semua gambar dalam presentasi sekaligus?**
-   - Ya, ulangi semua slide dan bingkai gambar untuk menerapkan kompresi.
-3. **Apakah mengompresi gambar mempengaruhi kualitasnya secara signifikan?**
-   - Mungkin ada beberapa penurunan kualitas; pilih DPI yang menyeimbangkan ukuran dan kejelasan.
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Anda dapat memulai dengan uji coba gratis, tetapi fitur lengkap memerlukan pembelian lisensi.
-5. **Bagaimana cara menangani beberapa presentasi sekaligus?**
-   - Tulis skrip yang mengulang direktori yang berisi file PowerPoint Anda untuk pemrosesan batch.
+
+**Apa itu Aspose.Slides?**  
+Pustaka untuk bekerja dengan presentasi PowerPoint secara terprogram.
+
+**Bisakah saya mengkompres semua gambar dalam presentasi sekaligus?**  
+Ya, ulangi semua slide dan bingkai gambar untuk menerapkan kompresi.
+
+**Apakah mengompresi gambar mempengaruhi kualitasnya secara signifikan?**  
+Mungkin ada beberapa penurunan kualitas; pilih DPI yang menyeimbangkan ukuran dan kejelasan.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Anda dapat memulai dengan uji coba gratis, tetapi fitur lengkap memerlukan pembelian lisensi.
+
+**Bagaimana cara menangani beberapa presentasi sekaligus?**  
+Tulis skrip yang mengulang direktori yang berisi file PowerPoint Anda untuk pemrosesan batch.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/python-net/)

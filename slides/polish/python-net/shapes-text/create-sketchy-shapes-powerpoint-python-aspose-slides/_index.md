@@ -131,16 +131,21 @@ Dzięki temu przewodnikowi nauczyłeś się tworzyć szkicowe kształty za pomoc
 Następnie rozważ wykorzystanie innych funkcji, takich jak animacje i elementy interaktywne, aby uczynić slajdy jeszcze bardziej interesującymi.
 
 ## Sekcja FAQ
-1. **Jaki jest główny cel używania szkicowych kształtów w prezentacjach?**
-   - Aby dodać wyjątkowy i kreatywny element wizualny, który przyciągnie uwagę.
-2. **Jak zmienić typ kształtu z prostokąta na inny?**
-   - Używać `ShapeType` wyliczenie w celu określenia różnych kształtów, takich jak `ELLIPSE`, `STAR`itd.
-3. **Czy mogę zastosować efekty szkicu również do pól tekstowych?**
-   - Tak, podobne metody można zastosować do dowolnego kształtu lub obiektu na slajdach.
-4. **Czy można dostosować intensywność efektu bazgrołów?**
-   - Mimo że urządzenie nie ma bezpośredniej kontroli nad intensywnością, eksperymentowanie z grubością linii i kolorem może pomóc w osiągnięciu pożądanych rezultatów.
-5. **Jak rozwiązać błędy importowania dla Aspose.Slides?**
-   - Upewnij się, że poprawnie zainstalowałeś bibliotekę za pomocą pip i że w kodzie nie ma literówek.
+
+**Jaki jest główny cel używania szkicowych kształtów w prezentacjach?**  
+Aby dodać wyjątkowy i kreatywny element wizualny, który przyciągnie uwagę.
+
+**Jak zmienić typ kształtu z prostokąta na inny?**  
+Używać `ShapeType` wyliczenie w celu określenia różnych kształtów, takich jak `ELLIPSE`, `STAR`itd.
+
+**Czy mogę zastosować efekty szkicu również do pól tekstowych?**  
+Tak, podobne metody można zastosować do dowolnego kształtu lub obiektu na slajdach.
+
+**Czy można dostosować intensywność efektu bazgrołów?**  
+Mimo że urządzenie nie ma bezpośredniej kontroli nad intensywnością, eksperymentowanie z grubością linii i kolorem może pomóc w osiągnięciu pożądanych rezultatów.
+
+**Jak rozwiązać błędy importowania dla Aspose.Slides?**  
+Upewnij się, że poprawnie zainstalowałeś bibliotekę za pomocą pip i że w kodzie nie ma literówek.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

@@ -155,16 +155,20 @@ Prêt à implémenter cette solution dans vos projets ? Essayez-la dès aujourd
 
 ## Section FAQ
 
-1. **Puis-je utiliser n’importe quel format d’image pour les arrière-plans des diapositives ?**
-   - Oui, mais assurez-vous de la compatibilité avec les formats pris en charge par PowerPoint.
-2. **Comment appliquer un arrière-plan à plusieurs diapositives ?**
-   - Parcourez les diapositives souhaitées et définissez l'arrière-plan individuellement.
-3. **Quelles sont les erreurs courantes lors de la définition d’une image comme arrière-plan ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des formats d’image non pris en charge.
-4. **Puis-je utiliser Aspose.Slides pour le traitement par lots ?**
-   - Absolument ! Il prend en charge les opérations par lots pour optimiser les flux de travail.
-5. **Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer la présentation ?**
-   - Bien que les aperçus directs ne soient pas disponibles, les tests avec des exemples de fichiers peuvent aider à visualiser les résultats.
+**Puis-je utiliser n’importe quel format d’image pour les arrière-plans des diapositives ?**  
+Oui, mais assurez-vous de la compatibilité avec les formats pris en charge par PowerPoint.
+
+**Comment appliquer un arrière-plan à plusieurs diapositives ?**  
+Parcourez les diapositives souhaitées et définissez l'arrière-plan individuellement.
+
+**Quelles sont les erreurs courantes lors de la définition d’une image comme arrière-plan ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des formats d’image non pris en charge.
+
+**Puis-je utiliser Aspose.Slides pour le traitement par lots ?**  
+Absolument ! Il prend en charge les opérations par lots pour optimiser les flux de travail.
+
+**Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer la présentation ?**  
+Bien que les aperçus directs ne soient pas disponibles, les tests avec des exemples de fichiers peuvent aider à visualiser les résultats.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

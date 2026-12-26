@@ -153,20 +153,20 @@ Du har nu utforskat hur du automatiserar skapandet av kataloger och PowerPoint-p
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Slides för .NET?**
-   - Den används för att skapa, modifiera och konvertera PowerPoint-presentationer programmatiskt.
+**Vad är den primära användningen av Aspose.Slides för .NET?**  
+Den används för att skapa, modifiera och konvertera PowerPoint-presentationer programmatiskt.
 
-2. **Hur kontrollerar jag om en katalog finns i C#?**
-   - Använda `Directory.Exists(path)` för att verifiera existensen av en katalog.
+**Hur kontrollerar jag om en katalog finns i C#?**  
+Använda `Directory.Exists(path)` för att verifiera existensen av en katalog.
 
-3. **Kan jag lägga till andra former än rektanglar?**
-   - Ja, Aspose.Slides stöder olika formtyper som ellipser och linjer.
+**Kan jag lägga till andra former än rektanglar?**  
+Ja, Aspose.Slides stöder olika formtyper som ellipser och linjer.
 
-4. **Vad är skillnaden mellan att spara presentationer i PPTX-format och PDF-format?**
-   - PPTX behåller bildanimationer och övergångar medan PDF-filer är statiska men universellt synliga.
+**Vad är skillnaden mellan att spara presentationer i PPTX-format och PDF-format?**  
+PPTX behåller bildanimationer och övergångar medan PDF-filer är statiska men universellt synliga.
 
-5. **Hur hanterar jag minneshantering med Aspose.Slides?**
-   - Använda `using` satser för att automatiskt kassera objekt när de inte längre behövs.
+**Hur hanterar jag minneshantering med Aspose.Slides?**  
+Använda `using` satser för att automatiskt kassera objekt när de inte längre behövs.
 
 ## Resurser
 

@@ -143,16 +143,21 @@ Dans ce tutoriel, vous avez appris à automatiser vos présentations PowerPoint 
 - Intégrez ces solutions dans des applications d’entreprise plus vastes pour une gestion complète des documents.
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Slides ?** 
-   Il est compatible avec .NET Framework 4.5 et supérieur, ainsi qu'avec .NET Core 2.0+.
-2. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   Oui, une version d'essai est disponible pour explorer les fonctionnalités de base sans limitations.
-3. **Comment gérer efficacement de grandes présentations ?**
-   Utilisez des pratiques de gestion de la mémoire et chargez uniquement les données essentielles lorsque cela est possible.
-4. **Est-il possible de personnaliser les mises en page des diapositives avec Aspose.Slides ?**
-   Absolument ! Vous pouvez définir des mises en page personnalisées par programmation pour des présentations sur mesure.
-5. **Aspose.Slides peut-il s'intégrer aux services cloud ?**
-   Oui, il prend en charge l’intégration avec diverses solutions de stockage cloud pour un accès et une manipulation faciles des présentations.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Slides ?**  
+Il est compatible avec .NET Framework 4.5 et supérieur, ainsi qu'avec .NET Core 2.0+.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, une version d'essai est disponible pour explorer les fonctionnalités de base sans limitations.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des pratiques de gestion de la mémoire et chargez uniquement les données essentielles lorsque cela est possible.
+
+**Est-il possible de personnaliser les mises en page des diapositives avec Aspose.Slides ?**  
+Absolument ! Vous pouvez définir des mises en page personnalisées par programmation pour des présentations sur mesure.
+
+**Aspose.Slides peut-il s'intégrer aux services cloud ?**  
+Oui, il prend en charge l’intégration avec diverses solutions de stockage cloud pour un accès et une manipulation faciles des présentations.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

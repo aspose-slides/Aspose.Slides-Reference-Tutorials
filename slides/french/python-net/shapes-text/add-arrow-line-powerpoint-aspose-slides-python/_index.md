@@ -147,16 +147,21 @@ Expérimentez différents styles et configurations pour trouver celui qui corres
 Prêt à l'essayer ? Mettez cette solution en œuvre dans votre prochain projet et constatez son impact par vous-même !
 
 ## Section FAQ
-1. **Comment changer la couleur de la ligne ?**
-   - Modifier `shape.line_format.fill_format.solid_fill_color.color` avec tout désiré `drawing.Color`.
-2. **Puis-je ajouter plusieurs lignes en forme de flèche sur une diapositive ?**
-   - Oui, répétez le processus pour chaque ligne que vous devez ajouter.
-3. **Est-il possible d'utiliser différents styles de pointes de flèches simultanément ?**
-   - Absolument ! Vous pouvez définir des styles et des longueurs distincts aux deux extrémités de la ligne.
-4. **Que faire si mon fichier de présentation est volumineux ?**
-   - Envisagez de diviser les présentations complexes en fichiers ou sections plus petits pour de meilleures performances.
-5. **Comment résoudre les problèmes liés à l’installation d’Aspose.Slides ?**
-   - Assurez-vous d'avoir la dernière version installée, vérifiez la compatibilité avec votre version Python et consultez la documentation officielle pour obtenir des conseils de dépannage.
+
+**Comment changer la couleur de la ligne ?**  
+Modifier `shape.line_format.fill_format.solid_fill_color.color` avec tout désiré `drawing.Color`.
+
+**Puis-je ajouter plusieurs lignes en forme de flèche sur une diapositive ?**  
+Oui, répétez le processus pour chaque ligne que vous devez ajouter.
+
+**Est-il possible d'utiliser différents styles de pointes de flèches simultanément ?**  
+Absolument ! Vous pouvez définir des styles et des longueurs distincts aux deux extrémités de la ligne.
+
+**Que faire si mon fichier de présentation est volumineux ?**  
+Envisagez de diviser les présentations complexes en fichiers ou sections plus petits pour de meilleures performances.
+
+**Comment résoudre les problèmes liés à l’installation d’Aspose.Slides ?**  
+Assurez-vous d'avoir la dernière version installée, vérifiez la compatibilité avec votre version Python et consultez la documentation officielle pour obtenir des conseils de dépannage.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

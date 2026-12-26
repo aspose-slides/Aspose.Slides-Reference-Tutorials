@@ -127,20 +127,20 @@ Per ampliare ulteriormente le tue conoscenze, esplora il sito ufficiale [Documen
 
 ## Sezione FAQ
 
-1. **Come posso gestire presentazioni di grandi dimensioni con Aspose.Slides?**
-   - Utilizzare tecniche che consentono di utilizzare molta memoria, come l'elaborazione in batch dei file e l'eliminazione tempestiva degli oggetti.
+**Come posso gestire presentazioni di grandi dimensioni con Aspose.Slides?**  
+Utilizzare tecniche che consentono di utilizzare molta memoria, come l'elaborazione in batch dei file e l'eliminazione tempestiva degli oggetti.
 
-2. **Posso salvare le presentazioni in formati diversi da XPS utilizzando Aspose.Slides Java?**
-   - Sì, Aspose.Slides supporta diversi formati di output, tra cui PDF, immagini e altro ancora.
+**Posso salvare le presentazioni in formati diversi da XPS utilizzando Aspose.Slides Java?**  
+Sì, Aspose.Slides supporta diversi formati di output, tra cui PDF, immagini e altro ancora.
 
-3. **Cosa succede se riscontro un errore durante il caricamento della presentazione?**
-   - Assicurarsi che il percorso del file sia corretto e controllare che le autorizzazioni siano sufficienti per accedervi.
+**Cosa succede se riscontro un errore durante il caricamento della presentazione?**  
+Assicurarsi che il percorso del file sia corretto e controllare che le autorizzazioni siano sufficienti per accedervi.
 
-4. **Esiste un modo per modificare le diapositive prima di convertirle?**
-   - Assolutamente! Puoi modificare le presentazioni utilizzando vari metodi di Aspose.Slides.
+**Esiste un modo per modificare le diapositive prima di convertirle?**  
+Assolutamente! Puoi modificare le presentazioni utilizzando vari metodi di Aspose.Slides.
 
-5. **Come posso ottenere una licenza temporanea per l'accesso completo alle funzionalità?**
-   - Richiedilo tramite [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
+**Come posso ottenere una licenza temporanea per l'accesso completo alle funzionalità?**  
+Richiedilo tramite [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)

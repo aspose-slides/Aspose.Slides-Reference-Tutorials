@@ -155,16 +155,21 @@ Je hebt geleerd hoe je PowerPoint-presentaties kunt omzetten naar zwart-wit TIFF
 Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Kan ik meerdere dia's tegelijk converteren?**
-   Ja, u kunt een matrix met dianummers opgeven wanneer u de presentatie opslaat.
-2. **Wat is CCITT4-compressie?**
-   Het is een verliesloze compressiemethode die ideaal is voor monochrome afbeeldingen.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   Overweeg om in batches te verwerken en snel bronnen vrij te maken met `dispose()`.
-4. **Worden er andere afbeeldingformaten ondersteund door Aspose.Slides?**
-   Ja, het ondersteunt verschillende formaten zoals JPEG, PNG, BMP, etc.
-5. **Wat als het uitvoerbestand te groot is?**
-   Pas de compressie-instellingen aan of converteer afzonderlijke dia's afzonderlijk om de bestandsgrootte te beheren.
+
+**Kan ik meerdere dia's tegelijk converteren?**  
+Ja, u kunt een matrix met dianummers opgeven wanneer u de presentatie opslaat.
+
+**Wat is CCITT4-compressie?**  
+Het is een verliesloze compressiemethode die ideaal is voor monochrome afbeeldingen.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om in batches te verwerken en snel bronnen vrij te maken met `dispose()`.
+
+**Worden er andere afbeeldingformaten ondersteund door Aspose.Slides?**  
+Ja, het ondersteunt verschillende formaten zoals JPEG, PNG, BMP, etc.
+
+**Wat als het uitvoerbestand te groot is?**  
+Pas de compressie-instellingen aan of converteer afzonderlijke dia's afzonderlijk om de bestandsgrootte te beheren.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

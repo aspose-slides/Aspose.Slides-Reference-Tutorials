@@ -144,16 +144,20 @@ Agera idag genom att implementera dessa lösningar i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa bildformatet för att spara högkvalitativa bilder?**
-   - JPEG rekommenderas för fotografier och komplexa bilder på grund av dess balans mellan kvalitet och filstorlek.
-2. **Kan jag justera flera bilder samtidigt med den här metoden?**
-   - Ja, du kan iterera över alla bilder i en presentation och tillämpa liknande justeringar.
-3. **Vad händer om min bild inte sparas korrekt?**
-   - Se till att dina sökvägar är korrekta och att bildformatet stöds av Aspose.Slides.
-4. **Finns det en gräns för hur många bilder jag kan bearbeta samtidigt?**
-   - Även om det inte finns någon strikt gräns kan bearbetning av stora tal på en gång kräva fler strategier för minneshantering.
-5. **Hur får jag en tillfällig licens för alla funktioner?**
-   - Besök Asposes webbplats och följ instruktionerna för att begära en tillfällig licens.
+**Vilket är det bästa bildformatet för att spara högkvalitativa bilder?**  
+JPEG rekommenderas för fotografier och komplexa bilder på grund av dess balans mellan kvalitet och filstorlek.
+
+**Kan jag justera flera bilder samtidigt med den här metoden?**  
+Ja, du kan iterera över alla bilder i en presentation och tillämpa liknande justeringar.
+
+**Vad händer om min bild inte sparas korrekt?**  
+Se till att dina sökvägar är korrekta och att bildformatet stöds av Aspose.Slides.
+
+**Finns det en gräns för hur många bilder jag kan bearbeta samtidigt?**  
+Även om det inte finns någon strikt gräns kan bearbetning av stora tal på en gång kräva fler strategier för minneshantering.
+
+**Hur får jag en tillfällig licens för alla funktioner?**  
+Besök Asposes webbplats och följ instruktionerna för att begära en tillfällig licens.
 
 ## Resurser
 

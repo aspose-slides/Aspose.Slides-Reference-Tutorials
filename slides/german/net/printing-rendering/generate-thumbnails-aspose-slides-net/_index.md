@@ -123,16 +123,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET Miniat
 Entdecken Sie weitere Funktionen von Aspose.Slides und ziehen Sie die Integration in größere Projekte in Betracht, die umfassende PowerPoint-Verwaltungslösungen erfordern.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptanwendungsfall für die Generierung von Miniaturansichten in Präsentationen?**
-   - Miniaturansichten dienen zur schnellen Vorschau von Inhalten und verbessern die Benutzerfreundlichkeit in Webanwendungen oder Dokumentenverwaltungssystemen.
-2. **Kann ich für alle Formen auf einer Folie Miniaturansichten erstellen?**
-   - Ja, iterieren Sie durch `slide.Shapes` um Bilder jeder Form aufzunehmen.
-3. **Gibt es eine Lizenzpflicht für Aspose.Slides?**
-   - Für den vollen Funktionsumfang ist eine Lizenz erforderlich. Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz.
-4. **Welche Dateiformate können als Miniaturansichten gespeichert werden?**
-   - Gängige Formate sind PNG, JPEG und BMP. Weitere Informationen finden Sie im `Save` Weitere Einzelheiten finden Sie in der Dokumentation der Methode.
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Optimieren Sie die Speichernutzung, indem Sie Bilder und Formen unmittelbar nach der Verarbeitung löschen.
+
+**Was ist der Hauptanwendungsfall für die Generierung von Miniaturansichten in Präsentationen?**  
+Miniaturansichten dienen zur schnellen Vorschau von Inhalten und verbessern die Benutzerfreundlichkeit in Webanwendungen oder Dokumentenverwaltungssystemen.
+
+**Kann ich für alle Formen auf einer Folie Miniaturansichten erstellen?**  
+Ja, iterieren Sie durch `slide.Shapes` um Bilder jeder Form aufzunehmen.
+
+**Gibt es eine Lizenzpflicht für Aspose.Slides?**  
+Für den vollen Funktionsumfang ist eine Lizenz erforderlich. Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz.
+
+**Welche Dateiformate können als Miniaturansichten gespeichert werden?**  
+Gängige Formate sind PNG, JPEG und BMP. Weitere Informationen finden Sie im `Save` Weitere Einzelheiten finden Sie in der Dokumentation der Methode.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie die Speichernutzung, indem Sie Bilder und Formen unmittelbar nach der Verarbeitung löschen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

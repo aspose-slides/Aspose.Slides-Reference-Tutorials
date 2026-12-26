@@ -145,20 +145,20 @@ Ontdek de extra functies van Aspose.Slides om je presentatieworkflows verder aan
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik voor videocompatibiliteit in PowerPoint?** 
-   Controleer of de ingesloten YouTube-link correct is en test de weergave in PowerPoint nadat u deze hebt ingesloten.
+**Hoe zorg ik voor videocompatibiliteit in PowerPoint?**  
+Controleer of de ingesloten YouTube-link correct is en test de weergave in PowerPoint nadat u deze hebt ingesloten.
 
-2. **Kan ik video's toevoegen van andere bronnen dan YouTube?**
-   Ja, u kunt video's van elke bron insluiten door de URL-indeling dienovereenkomstig aan te passen.
+**Kan ik video's toevoegen van andere bronnen dan YouTube?**  
+Ja, u kunt video's van elke bron insluiten door de URL-indeling dienovereenkomstig aan te passen.
 
-3. **Wat zijn veelvoorkomende problemen bij het insluiten van videoframes?**
-   Veelvoorkomende problemen zijn onder meer onjuiste URL's of netwerkbeperkingen die de toegang tot video blokkeren.
+**Wat zijn veelvoorkomende problemen bij het insluiten van videoframes?**  
+Veelvoorkomende problemen zijn onder meer onjuiste URL's of netwerkbeperkingen die de toegang tot video blokkeren.
 
-4. **Hoe los ik problemen op met het laden van miniaturen?**
-   Controleer of de YouTube-link en de URI van de miniatuur correct zijn en controleer uw internetverbinding.
+**Hoe los ik problemen op met het laden van miniaturen?**  
+Controleer of de YouTube-link en de URI van de miniatuur correct zijn en controleer uw internetverbinding.
 
-5. **Is Aspose.Slides gratis te gebruiken voor alle functies?**
-   Er is een gratis proefversie beschikbaar, maar voor sommige geavanceerde functies moet u een licentie aanschaffen.
+**Is Aspose.Slides gratis te gebruiken voor alle functies?**  
+Er is een gratis proefversie beschikbaar, maar voor sommige geavanceerde functies moet u een licentie aanschaffen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

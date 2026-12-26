@@ -138,20 +138,20 @@ Försök att implementera dessa steg idag för att förändra ditt presentations
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` för att lägga till det i ditt projekt.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` för att lägga till det i ditt projekt.
 
-2. **Kan jag använda den här funktionen utan att köpa en licens?**
-   - Ja, börja med den kostnadsfria provperioden för att testa dess funktioner.
+**Kan jag använda den här funktionen utan att köpa en licens?**  
+Ja, börja med den kostnadsfria provperioden för att testa dess funktioner.
 
-3. **Vilka ljudformat stöds?**
-   - Aspose.Slides stöder vanliga ljudformat som WAV och MP3.
+**Vilka ljudformat stöds?**  
+Aspose.Slides stöder vanliga ljudformat som WAV och MP3.
 
-4. **Hur felsöker jag uppspelningsproblem i presentationer?**
-   - Kontrollera filsökvägar och behörigheter, se till att ljudformatet används korrekt och verifiera att presentationsinställningarna överensstämmer med önskad utdata.
+**Hur felsöker jag uppspelningsproblem i presentationer?**  
+Kontrollera filsökvägar och behörigheter, se till att ljudformatet används korrekt och verifiera att presentationsinställningarna överensstämmer med önskad utdata.
 
-5. **Är det möjligt att bädda in video tillsammans med ljudbilder?**
-   - Ja, Aspose.Slides tillåter inbäddning av båda medietyperna, vilket förbättrar möjligheterna till multimediaintegration.
+**Är det möjligt att bädda in video tillsammans med ljudbilder?**  
+Ja, Aspose.Slides tillåter inbäddning av båda medietyperna, vilket förbättrar möjligheterna till multimediaintegration.
 
 ## Resurser
 

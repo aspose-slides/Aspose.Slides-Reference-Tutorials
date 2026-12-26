@@ -128,20 +128,21 @@ Du har nu bemästrat hur man fyller former med solida färger med Aspose.Slides 
 - Utforska fler avancerade funktioner i Aspose.Slides för att ytterligare anpassa dina presentationer.
 
 ## FAQ-sektion
-1. **Hur ändrar jag formens färg dynamiskt baserat på data?**
-   - Använd villkorlig logik i din C#-kod för att tilldela färger programmatiskt baserat på specifika kriterier eller datasetvärden.
 
-2. **Kan Aspose.Slides integreras med andra .NET-applikationer?**
-   - Absolut! Aspose.Slides kan integreras sömlöst i olika .NET-projekt, vilket förbättrar funktioner som automatiserade rapporteringssystem och utbildningsverktyg.
+**Hur ändrar jag formens färg dynamiskt baserat på data?**  
+Använd villkorlig logik i din C#-kod för att tilldela färger programmatiskt baserat på specifika kriterier eller datasetvärden.
 
-3. **Vad händer om jag stöter på ett fel när jag sparar presentationen?**
-   - Se till att din sökväg till filen är giltig och tillgänglig. Kontrollera att du har tillräckliga behörigheter för att skriva filer i den angivna katalogen.
+**Kan Aspose.Slides integreras med andra .NET-applikationer?**  
+Absolut! Aspose.Slides kan integreras sömlöst i olika .NET-projekt, vilket förbättrar funktioner som automatiserade rapporteringssystem och utbildningsverktyg.
 
-4. **Hur använder jag olika färger på flera former på en bild?**
-   - Iterera över varje form i en bild och applicera unika färgfyllningar enligt dina krav med hjälp av loopar och villkorsinställningar.
+**Vad händer om jag stöter på ett fel när jag sparar presentationen?**  
+Se till att din sökväg till filen är giltig och tillgänglig. Kontrollera att du har tillräckliga behörigheter för att skriva filer i den angivna katalogen.
 
-5. **Finns det stöd för gradient- eller mönsterfyllningar med Aspose.Slides?**
-   - Ja! Utforska `FillType.Gradient` eller `FillType.Pattern` för att tillämpa mer komplexa fyllningsstilar utöver helfärgade färger.
+**Hur använder jag olika färger på flera former på en bild?**  
+Iterera över varje form i en bild och applicera unika färgfyllningar enligt dina krav med hjälp av loopar och villkorsinställningar.
+
+**Finns det stöd för gradient- eller mönsterfyllningar med Aspose.Slides?**  
+Ja! Utforska `FillType.Gradient` eller `FillType.Pattern` för att tillämpa mer komplexa fyllningsstilar utöver helfärgade färger.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

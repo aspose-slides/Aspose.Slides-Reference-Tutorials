@@ -154,20 +154,21 @@ Aspose.Slides Java의 변환 기능은 다양한 시나리오에서 활용할 �
 직접 시도해 볼 준비가 되셨나요? 먼저 라이브러리를 다운로드하고 위에 설명된 대로 프로젝트를 설정해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides for Java는 무엇에 사용되나요?**
-   - Aspose.Slides for Java를 사용하면 개발자는 Microsoft Office가 없어도 Java 애플리케이션에서 PowerPoint 프레젠테이션을 만들고, 수정하고, 변환하고, 조작할 수 있습니다.
 
-2. **변환하는 동안 JPEG 품질을 사용자 지정하려면 어떻게 해야 합니까?**
-   - 사용 `pdfOptions.setJpegQuality((byte) desiredQuality);` 어디 `desiredQuality` 선호하는 품질 수준(0~100)을 나타내는 바이트 값입니다.
+**Aspose.Slides for Java는 무엇에 사용되나요?**  
+Aspose.Slides for Java를 사용하면 개발자는 Microsoft Office가 없어도 Java 애플리케이션에서 PowerPoint 프레젠테이션을 만들고, 수정하고, 변환하고, 조작할 수 있습니다.
 
-3. **Aspose.Slides for Java를 사용하여 다른 형식을 PDF로 변환할 수 있나요?**
-   - Aspose.Slides는 주로 PowerPoint 파일에 중점을 두고 있지만 ODP 및 PPSX와 같은 다른 프레젠테이션 형식에서 PDF로의 변환도 지원합니다.
+**변환하는 동안 JPEG 품질을 사용자 지정하려면 어떻게 해야 합니까?**  
+사용 `pdfOptions.setJpegQuality((byte) desiredQuality);` 어디 `desiredQuality` 선호하는 품질 수준(0~100)을 나타내는 바이트 값입니다.
 
-4. **출력 PDF에 대한 특정 준수 수준을 설정하는 방법이 있습니까?**
-   - 네, 사용하세요 `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` 어디 `PDF_VERSION` 사용 가능한 PdfCompliance 상수 중 하나입니다.
+**Aspose.Slides for Java를 사용하여 다른 형식을 PDF로 변환할 수 있나요?**  
+Aspose.Slides는 주로 PowerPoint 파일에 중점을 두고 있지만 ODP 및 PPSX와 같은 다른 프레젠테이션 형식에서 PDF로의 변환도 지원합니다.
 
-5. **변환된 PDF에 평가 워터마크가 있는 경우는 어떻게 되나요?**
-   - Aspose의 라이선스 문서에 따라 애플리케이션에 유효한 라이선스를 적용했는지 확인하세요.
+**출력 PDF에 대한 특정 준수 수준을 설정하는 방법이 있습니까?**  
+네, 사용하세요 `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` 어디 `PDF_VERSION` 사용 가능한 PdfCompliance 상수 중 하나입니다.
+
+**변환된 PDF에 평가 워터마크가 있는 경우는 어떻게 되나요?**  
+Aspose의 라이선스 문서에 따라 애플리케이션에 유효한 라이선스를 적용했는지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)

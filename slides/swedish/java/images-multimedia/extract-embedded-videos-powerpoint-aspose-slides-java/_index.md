@@ -144,20 +144,20 @@ Utforska andra funktioner i Aspose.Slides för att ytterligare automatisera pres
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag Aspose.Slides för Java?**
-   - Följ installationsanvisningarna under "Konfigurera Aspose.Slides för Java".
+**Hur konfigurerar jag Aspose.Slides för Java?**  
+Följ installationsanvisningarna under "Konfigurera Aspose.Slides för Java".
 
-2. **Kan jag extrahera videor från andra PPTX-filer än PowerPoint 2010 eller senare?**
-   - Ja, så länge de innehåller inbäddade videorutor.
+**Kan jag extrahera videor från andra PPTX-filer än PowerPoint 2010 eller senare?**  
+Ja, så länge de innehåller inbäddade videorutor.
 
-3. **Vilka filformat kan extraheras?**
-   - Alla format som stöds av videobildrutans innehållstyp.
+**Vilka filformat kan extraheras?**  
+Alla format som stöds av videobildrutans innehållstyp.
 
-4. **Finns det en gräns för hur många videor jag kan extrahera från en enda presentation?**
-   - Nej, men bearbetningstiden kan öka med fler videor.
+**Finns det en gräns för hur många videor jag kan extrahera från en enda presentation?**  
+Nej, men bearbetningstiden kan öka med fler videor.
 
-5. **Hur hanterar jag fel när jag skriver videofiler?**
-   - Använd try-catch-block runt filoperationer och se till att sökvägarna är korrekta.
+**Hur hanterar jag fel när jag skriver videofiler?**  
+Använd try-catch-block runt filoperationer och se till att sökvägarna är korrekta.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

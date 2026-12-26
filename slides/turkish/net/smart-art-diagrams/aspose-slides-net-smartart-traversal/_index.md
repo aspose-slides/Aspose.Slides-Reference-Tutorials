@@ -136,16 +136,21 @@ Becerilerinizi daha da geliştirmek için:
 **Harekete Geçme Çağrısı:** Bu teknikleri projelerinizde uygulayarak faydalarını ilk elden deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - C# kullanarak PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Daha önce ayrıntılı olarak açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet UI gibi paket yöneticilerini kullanın.
-3. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için deneme lisansıyla başlayın.
-4. **Sunum nesnelerini doğru şekilde nasıl elden çıkarabilirim?**
-   - Kullanmak `using` ifadeler veya açıkça çağırmak `Dispose()` yönteminiz `Presentation` nesne.
-5. **Sunumlar yüklenirken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve uyumsuz .pptx sürümleri yer almaktadır.
+
+**Aspose.Slides for .NET nedir?**  
+C# kullanarak PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Daha önce ayrıntılı olarak açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet UI gibi paket yöneticilerini kullanın.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için deneme lisansıyla başlayın.
+
+**Sunum nesnelerini doğru şekilde nasıl elden çıkarabilirim?**  
+Kullanmak `using` ifadeler veya açıkça çağırmak `Dispose()` yönteminiz `Presentation` nesne.
+
+**Sunumlar yüklenirken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve uyumsuz .pptx sürümleri yer almaktadır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

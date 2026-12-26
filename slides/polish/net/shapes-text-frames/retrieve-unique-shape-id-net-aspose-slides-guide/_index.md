@@ -144,16 +144,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi funkcja
 
 ## Sekcja FAQ
 
-1. **Co to jest `OfficeInteropShapeId` nieruchomość reprezentuje?**
-   - Zapewnia unikalny identyfikator kształtów, który można stosować w różnych wersjach i na różnych platformach programu PowerPoint.
-2. **Czy mogę pobrać identyfikatory kształtów dla wszystkich kształtów na slajdzie?**
-   - Tak, przejrzyj każdy kształt w kolekcji slajdów, aby pobrać jego odpowiednie identyfikatory.
-3. **Czy można modyfikować właściwości kształtu za pomocą Aspose.Slides?**
-   - Oczywiście! Możesz programowo zmieniać różne atrybuty, takie jak rozmiar, kolor i zawartość tekstową.
-4. **Jak radzić sobie z wyjątkami podczas pracy z prezentacjami?**
-   - Użyj bloków try-catch, aby sprawnie zarządzać potencjalnymi błędami i zapewnić użytkownikom płynne działanie.
-5. **Czy ta metoda działa w przypadku plików PDF przekonwertowanych z programu PowerPoint?**
-   - Choć Aspose.Slides obsługuje głównie formaty PowerPoint, możesz też zapoznać się z Aspose.PDF, aby wykonywać zadania powiązane z plikami PDF.
+**Co to jest `OfficeInteropShapeId` nieruchomość reprezentuje?**  
+Zapewnia unikalny identyfikator kształtów, który można stosować w różnych wersjach i na różnych platformach programu PowerPoint.
+
+**Czy mogę pobrać identyfikatory kształtów dla wszystkich kształtów na slajdzie?**  
+Tak, przejrzyj każdy kształt w kolekcji slajdów, aby pobrać jego odpowiednie identyfikatory.
+
+**Czy można modyfikować właściwości kształtu za pomocą Aspose.Slides?**  
+Oczywiście! Możesz programowo zmieniać różne atrybuty, takie jak rozmiar, kolor i zawartość tekstową.
+
+**Jak radzić sobie z wyjątkami podczas pracy z prezentacjami?**  
+Użyj bloków try-catch, aby sprawnie zarządzać potencjalnymi błędami i zapewnić użytkownikom płynne działanie.
+
+**Czy ta metoda działa w przypadku plików PDF przekonwertowanych z programu PowerPoint?**  
+Choć Aspose.Slides obsługuje głównie formaty PowerPoint, możesz też zapoznać się z Aspose.PDF, aby wykonywać zadania powiązane z plikami PDF.
 
 ## Zasoby
 

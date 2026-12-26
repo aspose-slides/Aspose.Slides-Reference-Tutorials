@@ -143,16 +143,21 @@ Je zou nu een goed begrip moeten hebben van hoe je fotokaders met relatieve scha
 **Volgende stappen**: Probeer deze technieken in uw projecten te implementeren en verken extra functionaliteiten zoals animaties of overgangen die Aspose.Slides biedt.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om met de installatie te beginnen.
-2. **Kan ik afbeeldingen toevoegen vanuit URL's in plaats van lokale bestanden?**
-   - Momenteel laadt Aspose.Slides afbeeldingen vanaf het bestandssysteem. Als ze online worden gehost, moet u ze eerst downloaden.
-3. **Is er een manier om zowel de schaal als de positie dynamisch aan te passen op basis van de inhoud van de dia's?**
-   - Ja, u kunt posities en schalen programmatisch berekenen op basis van uw specifieke behoeften voordat u ze in de code vastlegt.
-4. **Wat gebeurt er als het pad naar het afbeeldingsbestand onjuist is?**
-   - Aspose.Slides genereert een uitzondering. Zorg er altijd voor dat de bestandspaden correct en toegankelijk zijn.
-5. **Kan ik Aspose.Slides gratis gebruiken?**
-   - U kunt een proefversie downloaden, maar om de volledige functionaliteit te kunnen gebruiken, moet u een licentie aanschaffen of een tijdelijke licentie aanschaffen.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om met de installatie te beginnen.
+
+**Kan ik afbeeldingen toevoegen vanuit URL's in plaats van lokale bestanden?**  
+Momenteel laadt Aspose.Slides afbeeldingen vanaf het bestandssysteem. Als ze online worden gehost, moet u ze eerst downloaden.
+
+**Is er een manier om zowel de schaal als de positie dynamisch aan te passen op basis van de inhoud van de dia's?**  
+Ja, u kunt posities en schalen programmatisch berekenen op basis van uw specifieke behoeften voordat u ze in de code vastlegt.
+
+**Wat gebeurt er als het pad naar het afbeeldingsbestand onjuist is?**  
+Aspose.Slides genereert een uitzondering. Zorg er altijd voor dat de bestandspaden correct en toegankelijk zijn.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+U kunt een proefversie downloaden, maar om de volledige functionaliteit te kunnen gebruiken, moet u een licentie aanschaffen of een tijdelijke licentie aanschaffen.
 
 ## Bronnen
 - **Documentatie**: Ontdek de uitgebreide [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/).

@@ -162,20 +162,20 @@ Zachęcamy do zastosowania tego rozwiązania w swoich projektach i przekonania s
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Slides?**  
-   Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose.
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose.
 
-2. **Czy mogę klonować slajdy bez kopiowania slajdu głównego?**  
-   Tak, użyj `slds.AddClone(SourceSlide)` aby sklonować tylko zawartość slajdu.
+**Czy mogę klonować slajdy bez kopiowania slajdu głównego?**  
+Tak, użyj `slds.AddClone(SourceSlide)` aby sklonować tylko zawartość slajdu.
 
-3. **Jakie są ograniczenia klonowania slajdów z wzorcami?**  
-   Upewnij się, że niestandardowe układy lub unikalne elementy slajdu wzorcowego są obsługiwane zarówno w prezentacji źródłowej, jak i docelowej.
+**Jakie są ograniczenia klonowania slajdów z wzorcami?**  
+Upewnij się, że niestandardowe układy lub unikalne elementy slajdu wzorcowego są obsługiwane zarówno w prezentacji źródłowej, jak i docelowej.
 
-4. **Jak radzić sobie z błędami podczas klonowania?**  
-   Wdrożenie bloków try-catch w celu zarządzania wyjątkami, szczególnie w przypadku operacji wejścia/wyjścia i kwestii licencjonowania.
+**Jak radzić sobie z błędami podczas klonowania?**  
+Wdrożenie bloków try-catch w celu zarządzania wyjątkami, szczególnie w przypadku operacji wejścia/wyjścia i kwestii licencjonowania.
 
-5. **Czy mogę klonować wiele slajdów jednocześnie?**  
-   Przechodź przez żądane slajdy za pomocą pętli i zastosuj `AddClone()` w każdej iteracji.
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Przechodź przez żądane slajdy za pomocą pętli i zastosuj `AddClone()` w każdej iteracji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

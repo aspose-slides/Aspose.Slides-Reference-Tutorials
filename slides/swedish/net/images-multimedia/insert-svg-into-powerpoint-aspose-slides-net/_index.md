@@ -116,20 +116,20 @@ Utforska vidare genom att dyka ner i Aspose.Slides omfattande dokumentation och 
 
 ## FAQ-sektion
 
-1. **Kan jag använda SVG-filer från webben?**
-   - Ja, så länge du har åtkomst till filens URL och rätt behörigheter.
+**Kan jag använda SVG-filer från webben?**  
+Ja, så länge du har åtkomst till filens URL och rätt behörigheter.
 
-2. **Vad händer om min SVG inte visas korrekt?**
-   - Kontrollera om det finns SVG-element eller attribut som inte stöds och som är inkompatibla med PowerPoint-format.
+**Vad händer om min SVG inte visas korrekt?**  
+Kontrollera om det finns SVG-element eller attribut som inte stöds och som är inkompatibla med PowerPoint-format.
 
-3. **Är Aspose.Slides gratis att använda?**
-   - Den är tillgänglig som en gratis provperiod, men alla funktioner kräver köp av licens.
+**Är Aspose.Slides gratis att använda?**  
+Den är tillgänglig som en gratis provperiod, men alla funktioner kräver köp av licens.
 
-4. **Kan jag batchbearbeta flera SVG-filer till bilder?**
-   - Ja, modifiera koden så att den loopar igenom flera SVG-filer och lägger till dem på olika bilder.
+**Kan jag batchbearbeta flera SVG-filer till bilder?**  
+Ja, modifiera koden så att den loopar igenom flera SVG-filer och lägger till dem på olika bilder.
 
-5. **Hur hanterar jag stora presentationer med många bilder?**
-   - Optimera dina SVG-filer och hantera minnesanvändningen effektivt genom att snabbt kassera resurser.
+**Hur hanterar jag stora presentationer med många bilder?**  
+Optimera dina SVG-filer och hantera minnesanvändningen effektivt genom att snabbt kassera resurser.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

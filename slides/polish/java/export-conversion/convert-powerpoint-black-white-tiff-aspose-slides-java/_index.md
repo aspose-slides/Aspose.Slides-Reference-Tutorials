@@ -155,16 +155,21 @@ Nauczyłeś się, jak konwertować prezentacje PowerPoint na czarno-białe obraz
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę przekonwertować wiele slajdów jednocześnie?**
-   Tak, określ tablicę numerów slajdów podczas zapisywania prezentacji.
-2. **Czym jest kompresja CCITT4?**
-   Jest to metoda kompresji bezstratnej, idealna dla obrazów monochromatycznych.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   Rozważ przetwarzanie w partiach i szybkie zwalnianie zasobów `dispose()`.
-4. **Czy Aspose.Slides obsługuje inne formaty obrazów?**
-   Tak, obsługuje różne formaty, takie jak JPEG, PNG, BMP itp.
-5. **A co jeśli plik wyjściowy jest za duży?**
-   Dostosuj ustawienia kompresji lub konwertuj poszczególne slajdy osobno, aby zarządzać rozmiarem.
+
+**Czy mogę przekonwertować wiele slajdów jednocześnie?**  
+Tak, określ tablicę numerów slajdów podczas zapisywania prezentacji.
+
+**Czym jest kompresja CCITT4?**  
+Jest to metoda kompresji bezstratnej, idealna dla obrazów monochromatycznych.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Rozważ przetwarzanie w partiach i szybkie zwalnianie zasobów `dispose()`.
+
+**Czy Aspose.Slides obsługuje inne formaty obrazów?**  
+Tak, obsługuje różne formaty, takie jak JPEG, PNG, BMP itp.
+
+**A co jeśli plik wyjściowy jest za duży?**  
+Dostosuj ustawienia kompresji lub konwertuj poszczególne slajdy osobno, aby zarządzać rozmiarem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

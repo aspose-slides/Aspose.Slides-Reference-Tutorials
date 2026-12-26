@@ -161,17 +161,20 @@ Probeer deze oplossingen in uw volgende project uit en ervaar de kracht van prog
 
 ## FAQ-sectie
 
-1. **Hoe wijzig ik de teksttaal voor een bestaande dia?**
-   - Gebruik `PortionFormat.LanguageId` om teksttalen binnen vormen te wijzigen.
-   
-2. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, met de juiste technieken voor resourcebeheer en optimalisatie.
-3. **Welke bestandsindelingen worden ondersteund door Aspose.Slides voor .NET?**
-   - Het ondersteunt een breed scala aan formaten, waaronder PPTX, PDF en SVG.
-4. **Hoe los ik problemen op als tekst niet correct wordt weergegeven?**
-   - Zorg ervoor dat de vorm `TextFrame` is goed ingesteld en de lettertypen toegankelijk zijn.
-5. **Is het mogelijk om Aspose.Slides te integreren met andere systemen?**
-   - Ja, via API's en bibliotheken die compatibel zijn met .NET-ecosystemen.
+**Hoe wijzig ik de teksttaal voor een bestaande dia?**  
+Gebruik `PortionFormat.LanguageId` om teksttalen binnen vormen te wijzigen.
+
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, met de juiste technieken voor resourcebeheer en optimalisatie.
+
+**Welke bestandsindelingen worden ondersteund door Aspose.Slides voor .NET?**  
+Het ondersteunt een breed scala aan formaten, waaronder PPTX, PDF en SVG.
+
+**Hoe los ik problemen op als tekst niet correct wordt weergegeven?**  
+Zorg ervoor dat de vorm `TextFrame` is goed ingesteld en de lettertypen toegankelijk zijn.
+
+**Is het mogelijk om Aspose.Slides te integreren met andere systemen?**  
+Ja, via API's en bibliotheken die compatibel zijn met .NET-ecosystemen.
 
 ## Bronnen
 

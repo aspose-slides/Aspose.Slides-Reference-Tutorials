@@ -110,17 +110,21 @@ Việc triển khai tính năng này có thể cải thiện nhiều tình huố
 Bây giờ bạn đã thành thạo việc thiết lập nền slide chính bằng Aspose.Slides cho .NET. Kỹ năng này giúp bạn nâng cao khả năng tạo các bài thuyết trình chuyên nghiệp, nhất quán. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng khác của Aspose.Slides hoặc tích hợp nó với các hệ thống khác trong dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của việc thiết lập nền cho trang chiếu chính là gì?**
-   - Nó đảm bảo tính nhất quán về mặt hình ảnh trên tất cả các slide trong bài thuyết trình.
-   
-2. **Tôi có thể đổi màu nền thành màu khác ngoài màu Xanh lá cây rừng không?**
-   - Có, bạn có thể thiết lập nó thành bất kỳ `System.Drawing.Color` giá trị.
-3. **Tôi có cần Aspose.Slides cho .NET để thực hiện tính năng này không?**
-   - Mặc dù chỉ dành riêng cho Aspose.Slides, chức năng tương tự có thể tồn tại trong các thư viện khác với cú pháp khác nhau.
-4. **Tôi phải xử lý nhiều slide chính như thế nào?**
-   - Lặp lại qua `Masters` thu thập và áp dụng những thay đổi khi cần thiết.
-5. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp chính xác và thư mục tồn tại trước khi lưu.
+
+**Công dụng chính của việc thiết lập nền cho trang chiếu chính là gì?**  
+Nó đảm bảo tính nhất quán về mặt hình ảnh trên tất cả các slide trong bài thuyết trình.
+
+**Tôi có thể đổi màu nền thành màu khác ngoài màu Xanh lá cây rừng không?**  
+Có, bạn có thể thiết lập nó thành bất kỳ `System.Drawing.Color` giá trị.
+
+**Tôi có cần Aspose.Slides cho .NET để thực hiện tính năng này không?**  
+Mặc dù chỉ dành riêng cho Aspose.Slides, chức năng tương tự có thể tồn tại trong các thư viện khác với cú pháp khác nhau.
+
+**Tôi phải xử lý nhiều slide chính như thế nào?**  
+Lặp lại qua `Masters` thu thập và áp dụng những thay đổi khi cần thiết.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp chính xác và thư mục tồn tại trước khi lưu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -127,20 +127,21 @@ pres.Save(Path.Combine(outPath, "SomePresentationSigned.pptx"), SaveFormat.Pptx)
 準備好開始保護您的文件了嗎？立即實施數位簽章並維護簡報的完整性！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   *Aspose.Slides for .NET* 是一個強大的庫，允許開發人員以程式設計方式建立、修改和管理 PowerPoint 簡報。
 
-2. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   是的，您可以先免費試用，但某些功能可能會受到限製或帶有浮水印。
+**什麼是 Aspose.Slides for .NET？**  
+*Aspose.Slides for .NET* 是一個強大的庫，允許開發人員以程式設計方式建立、修改和管理 PowerPoint 簡報。
 
-3. **如何解決 Aspose.Slides 中的數位簽章問題？**
-   檢查您的 PFX 檔案路徑和密碼準確性，並確保授予讀取和寫入檔案所需的必要權限。
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，但某些功能可能會受到限製或帶有浮水印。
 
-4. **對簡報進行數位簽章的一些常見用例有哪些？**
-   使用案例包括保護商業文件、法律協議、教育材料等。
+**如何解決 Aspose.Slides 中的數位簽章問題？**  
+檢查您的 PFX 檔案路徑和密碼準確性，並確保授予讀取和寫入檔案所需的必要權限。
 
-5. **我可以將 Aspose.Slides 與其他系統整合嗎？**
-   是的，Aspose.Slides 可以整合到各種文件管理工作流程中，以自動執行簽署或轉換文件等任務。
+**對簡報進行數位簽章的一些常見用例有哪些？**  
+使用案例包括保護商業文件、法律協議、教育材料等。
+
+**我可以將 Aspose.Slides 與其他系統整合嗎？**  
+是的，Aspose.Slides 可以整合到各種文件管理工作流程中，以自動執行簽署或轉換文件等任務。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

@@ -179,16 +179,21 @@ Agora, você já deve ter uma sólida compreensão de como extrair dados de grá
 Pronto para aprimorar suas habilidades? Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides Java?**
-   - É uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente.
-2. **Posso extrair dados de gráficos de vários slides de uma só vez?**
-   - Sim, faça um loop através do `presentation.getSlides()` coleção para acessar gráficos em diferentes slides.
-3. **Como lidar com arquivos grandes do PowerPoint com o Aspose.Slides Java?**
-   - Garanta alocação de memória adequada e considere dividir as tarefas em partes menores, se necessário.
-4. **Quais são as limitações de usar uma avaliação gratuita do Aspose.Slides?**
-   - teste gratuito pode impor restrições quanto ao tamanho do arquivo ou ao número de slides processados.
-5. **Como posso obter suporte se tiver problemas com o Aspose.Slides Java?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência e aconselhamento comunitário.
+
+**Para que é usado o Aspose.Slides Java?**  
+É uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente.
+
+**Posso extrair dados de gráficos de vários slides de uma só vez?**  
+Sim, faça um loop através do `presentation.getSlides()` coleção para acessar gráficos em diferentes slides.
+
+**Como lidar com arquivos grandes do PowerPoint com o Aspose.Slides Java?**  
+Garanta alocação de memória adequada e considere dividir as tarefas em partes menores, se necessário.
+
+**Quais são as limitações de usar uma avaliação gratuita do Aspose.Slides?**  
+teste gratuito pode impor restrições quanto ao tamanho do arquivo ou ao número de slides processados.
+
+**Como posso obter suporte se tiver problemas com o Aspose.Slides Java?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência e aconselhamento comunitário.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -116,20 +116,20 @@ Ontdek nog meer door de uitgebreide documentatie van Aspose.Slides te verkennen 
 
 ## FAQ-sectie
 
-1. **Kan ik SVG-bestanden van internet gebruiken?**
-   - Ja, zolang u toegang hebt tot de URL van het bestand en de juiste rechten hebt.
+**Kan ik SVG-bestanden van internet gebruiken?**  
+Ja, zolang u toegang hebt tot de URL van het bestand en de juiste rechten hebt.
 
-2. **Wat moet ik doen als mijn SVG niet correct wordt weergegeven?**
-   - Controleer op niet-ondersteunde SVG-elementen of kenmerken die niet compatibel zijn met PowerPoint-indelingen.
+**Wat moet ik doen als mijn SVG niet correct wordt weergegeven?**  
+Controleer op niet-ondersteunde SVG-elementen of kenmerken die niet compatibel zijn met PowerPoint-indelingen.
 
-3. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor de volledige functies moet u een licentie aanschaffen.
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor de volledige functies moet u een licentie aanschaffen.
 
-4. **Kan ik meerdere SVG's batchgewijs tot dia's verwerken?**
-   - Ja, u kunt de code aanpassen om meerdere SVG-bestanden te doorlopen en ze aan verschillende dia's toe te voegen.
+**Kan ik meerdere SVG's batchgewijs tot dia's verwerken?**  
+Ja, u kunt de code aanpassen om meerdere SVG-bestanden te doorlopen en ze aan verschillende dia's toe te voegen.
 
-5. **Hoe ga ik om met grote presentaties met veel afbeeldingen?**
-   - Optimaliseer uw SVG-bestanden en beheer het geheugengebruik effectief door bronnen snel vrij te geven.
+**Hoe ga ik om met grote presentaties met veel afbeeldingen?**  
+Optimaliseer uw SVG-bestanden en beheer het geheugengebruik effectief door bronnen snel vrij te geven.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

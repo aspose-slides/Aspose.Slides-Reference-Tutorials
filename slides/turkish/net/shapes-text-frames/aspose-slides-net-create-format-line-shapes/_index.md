@@ -176,11 +176,11 @@ Sonraki adımlar, metin kutuları veya grafikler eklemek gibi Aspose.Slides'ın 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için gereken minimum .NET sürümü nedir?**
-   - Aspose.Slides, .NET Framework 4.0 ve üzeri sürümlerinin yanı sıra .NET Core 2.0+ sürümlerini de destekler.
+**Aspose.Slides için gereken minimum .NET sürümü nedir?**  
+Aspose.Slides, .NET Framework 4.0 ve üzeri sürümlerinin yanı sıra .NET Core 2.0+ sürümlerini de destekler.
 
-2. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Aspose Java, C++, PHP, Python ve daha fazlası için benzer kütüphaneler sunuyor.
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose Java, C++, PHP, Python ve daha fazlası için benzer kütüphaneler sunuyor.
 
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için verimli veri yapıları kullanın, toplu işleme yapın ve nesneleri kullandıktan sonra atın.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için verimli veri yapıları kullanın, toplu işleme yapın ve nesneleri kullandıktan sonra atın.

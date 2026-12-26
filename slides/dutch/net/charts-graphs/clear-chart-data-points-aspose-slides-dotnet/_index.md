@@ -130,16 +130,21 @@ Je hebt geleerd hoe je specifieke datapunten uit een grafiekreeks in PowerPoint 
 Klaar om deze kennis in de praktijk te brengen? Probeer de oplossing eens in uw volgende project!
 
 ## FAQ-sectie
-1. **Kan ik alle datapunten in één keer wissen?**
-   - Ja, gebruik `chart.ChartData.Series[0].DataPoints.Clear()` om alle datapunten uit een reeks te verwijderen.
-2. **Is het mogelijk om meerdere grafieken binnen een presentatie te wijzigen?**
-   - Absoluut! Loop door de dia's en vormencollecties om elke grafiek te openen en te wijzigen.
-3. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Gebruik try-catch-blokken om fouten met betrekking tot bestandstoegang of ongeldige indelingen te beheren.
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**
-   - Zorg ervoor dat uw ontwikkelomgeving .NET Framework 4.5+ ondersteunt en voldoende geheugen heeft voor grote presentaties.
-5. **Kan ik Aspose.Slides gebruiken in een webapplicatie?**
-   - Ja, het is volledig compatibel met ASP.NET-toepassingen, waardoor presentatiemanipulaties aan de serverzijde mogelijk zijn.
+
+**Kan ik alle datapunten in één keer wissen?**  
+Ja, gebruik `chart.ChartData.Series[0].DataPoints.Clear()` om alle datapunten uit een reeks te verwijderen.
+
+**Is het mogelijk om meerdere grafieken binnen een presentatie te wijzigen?**  
+Absoluut! Loop door de dia's en vormencollecties om elke grafiek te openen en te wijzigen.
+
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Gebruik try-catch-blokken om fouten met betrekking tot bestandstoegang of ongeldige indelingen te beheren.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**  
+Zorg ervoor dat uw ontwikkelomgeving .NET Framework 4.5+ ondersteunt en voldoende geheugen heeft voor grote presentaties.
+
+**Kan ik Aspose.Slides gebruiken in een webapplicatie?**  
+Ja, het is volledig compatibel met ASP.NET-toepassingen, waardoor presentatiemanipulaties aan de serverzijde mogelijk zijn.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen zijn beschikbaar op [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/).

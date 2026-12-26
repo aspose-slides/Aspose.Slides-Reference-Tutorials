@@ -109,16 +109,22 @@ Ce guide vous a fourni les connaissances nécessaires pour améliorer vos prése
 **Prochaines étapes :**
 Essayez de mettre en œuvre ces étapes et testez différentes configurations. N'oubliez pas de consulter la documentation complète disponible sur le site web d'Aspose pour découvrir des fonctionnalités plus avancées !
 ## Section FAQ
-1. **Quels sont les problèmes courants lors de l’ajout de colonnes ?**
-   - Assurez-vous que le format de votre cadre de texte est correctement accessible avant de définir les propriétés de la colonne.
-2. **Puis-je modifier la largeur des colonnes manuellement ?**
-   - Actuellement, Aspose.Slides gère automatiquement la largeur des colonnes en fonction du contenu.
-3. **Est-il possible d'appliquer différents styles de police par colonne ?**
-   - Le style du texte peut être appliqué uniformément dans une forme ; le style de colonne individuel n'est pas pris en charge.
-4. **Comment gérer de grands volumes de texte en colonnes ?**
-   - Assurez-vous que le conteneur est de taille appropriée ou divisez le texte en sections plus petites.
-5. **Puis-je convertir des fichiers PowerPoint existants pour inclure ces fonctionnalités ?**
-   - Oui, chargez votre fichier et appliquez les paramètres de colonne comme indiqué.
+
+**Quels sont les problèmes courants lors de l’ajout de colonnes ?**  
+Assurez-vous que le format de votre cadre de texte est correctement accessible avant de définir les propriétés de la colonne.
+
+**Puis-je modifier la largeur des colonnes manuellement ?**  
+Actuellement, Aspose.Slides gère automatiquement la largeur des colonnes en fonction du contenu.
+
+**Est-il possible d'appliquer différents styles de police par colonne ?**  
+Le style du texte peut être appliqué uniformément dans une forme ; le style de colonne individuel n'est pas pris en charge.
+
+**Comment gérer de grands volumes de texte en colonnes ?**  
+Assurez-vous que le conteneur est de taille appropriée ou divisez le texte en sections plus petites.
+
+**Puis-je convertir des fichiers PowerPoint existants pour inclure ces fonctionnalités ?**  
+Oui, chargez votre fichier et appliquez les paramètres de colonne comme indiqué.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides pour .NET](https://releases.aspose.com/slides/net/)

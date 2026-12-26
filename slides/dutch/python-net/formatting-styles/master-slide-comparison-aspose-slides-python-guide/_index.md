@@ -127,20 +127,20 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag no
 
 ## FAQ-sectie
 
-1. **Wat is een masterslide?**
-   - Een masterdia fungeert als sjabloon voor alle dia's in een presentatie en definieert gemeenschappelijke elementen zoals lettertypen en achtergronden.
+**Wat is een masterslide?**  
+Een masterdia fungeert als sjabloon voor alle dia's in een presentatie en definieert gemeenschappelijke elementen zoals lettertypen en achtergronden.
 
-2. **Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**
-   - Maak gebruik van batchverwerking en zorg ervoor dat er voldoende systeemgeheugen is om grote bestanden effectief te kunnen beheren.
+**Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**  
+Maak gebruik van batchverwerking en zorg ervoor dat er voldoende systeemgeheugen is om grote bestanden effectief te kunnen beheren.
 
-3. **Kan ik andere dia's vergelijken dan de masterdia?**
-   - Ja, u kunt het script aanpassen om gewone dia's te vergelijken door toegang te krijgen tot `presentation1.slides` in plaats van `masters`.
+**Kan ik andere dia's vergelijken dan de masterdia?**  
+Ja, u kunt het script aanpassen om gewone dia's te vergelijken door toegang te krijgen tot `presentation1.slides` in plaats van `masters`.
 
-4. **Wat moet ik doen als mijn licentiebestand niet wordt herkend?**
-   - Zorg ervoor dat het pad naar uw licentiebestand in de code correct is en dat het bestand in een beveiligde map staat.
+**Wat moet ik doen als mijn licentiebestand niet wordt herkend?**  
+Zorg ervoor dat het pad naar uw licentiebestand in de code correct is en dat het bestand in een beveiligde map staat.
 
-5. **Is Aspose.Slides compatibel met alle versies van Python?**
-   - Het werkt het beste met Python 3.6 of nieuwer, maar de compatibiliteit kan variëren. Raadpleeg altijd de meest recente documentatie voor meer informatie.
+**Is Aspose.Slides compatibel met alle versies van Python?**  
+Het werkt het beste met Python 3.6 of nieuwer, maar de compatibiliteit kan variëren. Raadpleeg altijd de meest recente documentatie voor meer informatie.
 
 ## Bronnen
 

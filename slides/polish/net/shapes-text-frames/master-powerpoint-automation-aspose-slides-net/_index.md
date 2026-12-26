@@ -149,16 +149,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wykorzystać moc Aspose.Slides 
 Eksperymentuj z różnymi kształtami i efektami lub odkryj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak zastosować efekty cienia do innych kształtów?**
-   - Użyj `EffectFormat` właściwość dostępna dla każdego kształtu, pozwalająca zastosować podobne efekty, jak w przypadku prostokątów.
-2. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, przy odpowiednim zarządzaniu zasobami i wykorzystaniu zoptymalizowanych metod Aspose.
-3. **Czy można zautomatyzować przejścia między slajdami?**
-   - Oczywiście! Możesz ustawić niestandardowe animacje i przejścia programowo.
-4. **Jakie inne formaty plików obsługuje Aspose.Slides?**
-   - Oprócz plików PowerPoint obsługuje również pliki PDF, obrazy i inne.
-5. **Jak rozwiązywać problemy z instalacją?**
-   - Upewnij się, że Twoje środowisko spełnia wszystkie wymagania wstępne i zapoznaj się z oficjalną dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Jak zastosować efekty cienia do innych kształtów?**  
+Użyj `EffectFormat` właściwość dostępna dla każdego kształtu, pozwalająca zastosować podobne efekty, jak w przypadku prostokątów.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, przy odpowiednim zarządzaniu zasobami i wykorzystaniu zoptymalizowanych metod Aspose.
+
+**Czy można zautomatyzować przejścia między slajdami?**  
+Oczywiście! Możesz ustawić niestandardowe animacje i przejścia programowo.
+
+**Jakie inne formaty plików obsługuje Aspose.Slides?**  
+Oprócz plików PowerPoint obsługuje również pliki PDF, obrazy i inne.
+
+**Jak rozwiązywać problemy z instalacją?**  
+Upewnij się, że Twoje środowisko spełnia wszystkie wymagania wstępne i zapoznaj się z oficjalną dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

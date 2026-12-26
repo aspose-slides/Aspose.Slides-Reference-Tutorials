@@ -115,16 +115,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menyesuaikan legenda bagan dalam
 Langkah selanjutnya termasuk menjelajahi fitur Aspose.Slides lainnya atau mendalami lebih jauh kemampuan visualisasi data Python. Cobalah menerapkan teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Ini adalah pustaka yang memungkinkan manipulasi presentasi PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya menggunakan ini pada beberapa jenis grafik?**
-   - Ya, teknik penyesuaian berlaku untuk berbagai jenis bagan yang tersedia di Aspose.Slides.
-4. **Bagaimana jika kustomisasi legenda saya tidak muncul dengan benar?**
-   - Periksa ulang perhitungan pecahan Anda dan pastikan tidak ada parameter yang melampaui dimensi bagan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Ini adalah pustaka yang memungkinkan manipulasi presentasi PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya menggunakan ini pada beberapa jenis grafik?**  
+Ya, teknik penyesuaian berlaku untuk berbagai jenis bagan yang tersedia di Aspose.Slides.
+
+**Bagaimana jika kustomisasi legenda saya tidak muncul dengan benar?**  
+Periksa ulang perhitungan pecahan Anda dan pastikan tidak ada parameter yang melampaui dimensi bagan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

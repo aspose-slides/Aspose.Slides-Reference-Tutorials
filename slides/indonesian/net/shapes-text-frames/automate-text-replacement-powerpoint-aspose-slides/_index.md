@@ -165,16 +165,20 @@ Siap untuk menerapkannya? Cobalah di proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Apa saja prasyarat untuk menggunakan Aspose.Slides?**
-   - Anda memerlukan lingkungan pengembangan .NET dan pemahaman dasar tentang C#.
-2. **Bagaimana cara menangani kesalahan saat penggantian teks?**
-   - Periksa referensi nol dan pastikan jalur berkas sudah benar.
-3. **Apakah metode ini dapat berfungsi dengan semua versi PowerPoint?**
-   - Ya, Aspose.Slides mendukung berbagai format PowerPoint.
-4. **Bagaimana jika presentasi saya memiliki beberapa slide untuk diperbarui?**
-   - Ulangi setiap slide menggunakan pendekatan yang sama seperti yang ditunjukkan.
-5. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides untuk .NET?**
-   - Meskipun ada uji coba gratis, akses penuh memerlukan pembelian lisensi.
+**Apa saja prasyarat untuk menggunakan Aspose.Slides?**  
+Anda memerlukan lingkungan pengembangan .NET dan pemahaman dasar tentang C#.
+
+**Bagaimana cara menangani kesalahan saat penggantian teks?**  
+Periksa referensi nol dan pastikan jalur berkas sudah benar.
+
+**Apakah metode ini dapat berfungsi dengan semua versi PowerPoint?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint.
+
+**Bagaimana jika presentasi saya memiliki beberapa slide untuk diperbarui?**  
+Ulangi setiap slide menggunakan pendekatan yang sama seperti yang ditunjukkan.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides untuk .NET?**  
+Meskipun ada uji coba gratis, akses penuh memerlukan pembelian lisensi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

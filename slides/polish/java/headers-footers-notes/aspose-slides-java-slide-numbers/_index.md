@@ -138,16 +138,21 @@ W tym samouczku przyjrzeliśmy się, jak skutecznie ustawiać i pobierać numery
 Gotowy, aby przenieść swoje umiejętności zarządzania prezentacjami na wyższy poziom? Zacznij wdrażać te techniki już dziś!
 
 ## Sekcja FAQ
-1. **Jak ustawić inny numer slajdu początkowego dla konkretnych prezentacji?**
-   - Używać `setFirstSlideNumber(int)` z żądaną wartością przed zapisaniem prezentacji.
-2. **Co się stanie, jeśli zapomnę pozbyć się obiektu Prezentacja?**
-   - Aplikacja może zużywać więcej pamięci, co może prowadzić do problemów z wydajnością.
-3. **Czy mogę używać Aspose.Slides for Java w aplikacji internetowej?**
-   - Tak, można go zintegrować z aplikacjami po stronie serwera po przeprowadzeniu odpowiedniej konfiguracji.
-4. **Czy można zautomatyzować numerowanie slajdów w wielu prezentacjach?**
-   - Oczywiście! Możesz iterować przez kilka plików i programowo stosować tę samą logikę.
-5. **Jakie są najlepsze praktyki dotyczące obsługi dużych plików prezentacji?**
-   - Rozważ przetwarzanie slajdów w partiach i szybkie usuwanie obiektów.
+
+**Jak ustawić inny numer slajdu początkowego dla konkretnych prezentacji?**  
+Używać `setFirstSlideNumber(int)` z żądaną wartością przed zapisaniem prezentacji.
+
+**Co się stanie, jeśli zapomnę pozbyć się obiektu Prezentacja?**  
+Aplikacja może zużywać więcej pamięci, co może prowadzić do problemów z wydajnością.
+
+**Czy mogę używać Aspose.Slides for Java w aplikacji internetowej?**  
+Tak, można go zintegrować z aplikacjami po stronie serwera po przeprowadzeniu odpowiedniej konfiguracji.
+
+**Czy można zautomatyzować numerowanie slajdów w wielu prezentacjach?**  
+Oczywiście! Możesz iterować przez kilka plików i programowo stosować tę samą logikę.
+
+**Jakie są najlepsze praktyki dotyczące obsługi dużych plików prezentacji?**  
+Rozważ przetwarzanie slajdów w partiach i szybkie usuwanie obiektów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -148,16 +148,21 @@ pres.Save(outputDir + "/RemoveSmartArtNodeByPosition_out.pptx", Aspose.Slides.Ex
 **后续步骤：** 探索 Aspose.Slides for .NET 的其他功能，请查看其综合文档： [Aspose 文档](https://reference。aspose.com/slides/net/).
 
 ## 常见问题解答部分
-1. **我可以在没有许可证的情况下操作演示文稿中的 SmartArt 吗？**
-   - 您可以使用免费试用许可证有限制地使用该库。
-2. **如何高效地处理大型演示文稿？**
-   - 通过一次处理演示文稿的较小部分并在不需要时处理对象来进行优化。
-3. **Aspose.Slides 是否与所有 PowerPoint 格式兼容？**
-   - 是的，它支持大多数流行的格式，如 PPTX、PPTM 等。
-4. **除了 SmartArt 之外，我还可以操作其他形状吗？**
-   - 当然！Aspose.Slides 支持各种形状类型的操作。
-5. **移除节点时遇到错误怎么办？**
-   - 在尝试删除子节点之前，请确保检查子节点的存在及其数量。
+
+**我可以在没有许可证的情况下操作演示文稿中的 SmartArt 吗？**  
+您可以使用免费试用许可证有限制地使用该库。
+
+**如何高效地处理大型演示文稿？**  
+通过一次处理演示文稿的较小部分并在不需要时处理对象来进行优化。
+
+**Aspose.Slides 是否与所有 PowerPoint 格式兼容？**  
+是的，它支持大多数流行的格式，如 PPTX、PPTM 等。
+
+**除了 SmartArt 之外，我还可以操作其他形状吗？**  
+当然！Aspose.Slides 支持各种形状类型的操作。
+
+**移除节点时遇到错误怎么办？**  
+在尝试删除子节点之前，请确保检查子节点的存在及其数量。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/slides/net/)

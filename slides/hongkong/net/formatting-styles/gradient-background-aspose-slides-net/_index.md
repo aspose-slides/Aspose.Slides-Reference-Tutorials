@@ -123,16 +123,21 @@ pres.Save(outputDir + "/ContentBG_Grad_out.pptx");
 準備好進一步了解嗎？探索 Aspose.Slides 提供的附加功能和自訂選項。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？** 
-   允許開發人員在 .NET 應用程式中建立、修改和轉換 PowerPoint 簡報的程式庫。
-2. **如何安裝 Aspose.Slides？**
-   透過 NuGet 套件管理器或使用 .NET CLI 安裝，如上所示。
-3. **除了漸層之外，我還可以設定其他類型的背景嗎？**
-   是的，您可以使用純色、圖像和圖案。
-4. **使用漸層背景有什麼好處？**
-   漸層為投影片增加了深度和視覺趣味，使其更具吸引力。
-5. **在哪裡可以找到 Aspose.Slides 文件？**
-   訪問 [Aspose的官方文檔](https://reference.aspose.com/slides/net/) 以取得詳細指南和 API 參考。
+
+**什麼是 Aspose.Slides for .NET？**  
+允許開發人員在 .NET 應用程式中建立、修改和轉換 PowerPoint 簡報的程式庫。
+
+**如何安裝 Aspose.Slides？**  
+透過 NuGet 套件管理器或使用 .NET CLI 安裝，如上所示。
+
+**除了漸層之外，我還可以設定其他類型的背景嗎？**  
+是的，您可以使用純色、圖像和圖案。
+
+**使用漸層背景有什麼好處？**  
+漸層為投影片增加了深度和視覺趣味，使其更具吸引力。
+
+**在哪裡可以找到 Aspose.Slides 文件？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/slides/net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - **文件:** [Aspose Slides .NET 文檔](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Hai imparato come impostare il layout dell'area di un grafico in PowerPoint util
 Per esplorare ulteriormente le funzionalità di Aspose.Slides, valuta la possibilità di sperimentare altri tipi di grafici o di integrare la tua soluzione in progetti più ampi. Le possibilità sono infinite!
 
 ## Sezione FAQ
-1. **Posso utilizzare Aspose.Slides senza una licenza commerciale?**
-   - Sì, puoi iniziare con una prova gratuita per testare le funzionalità.
-2. **Quali formati supporta Aspose.Slides?**
-   - Oltre ai file PowerPoint, supporta altri formati come PDF e SVG.
-3. **.NET Core è supportato da Aspose.Slides?**
-   - Assolutamente sì, Aspose.Slides è compatibile sia con .NET Framework che con .NET Core.
-4. **Come posso modificare il tipo di grafico nella mia presentazione?**
-   - Utilizzo `ChartType` enumerazione per specificare diversi stili di grafico quando si aggiunge un nuovo grafico.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Slides?**
-   - Visita il [documentazione ufficiale](https://reference.aspose.com/slides/net/) ed esplora i forum della comunità per trovare esempi di codice.
+
+**Posso utilizzare Aspose.Slides senza una licenza commerciale?**  
+Sì, puoi iniziare con una prova gratuita per testare le funzionalità.
+
+**Quali formati supporta Aspose.Slides?**  
+Oltre ai file PowerPoint, supporta altri formati come PDF e SVG.
+
+**.NET Core è supportato da Aspose.Slides?**  
+Assolutamente sì, Aspose.Slides è compatibile sia con .NET Framework che con .NET Core.
+
+**Come posso modificare il tipo di grafico nella mia presentazione?**  
+Utilizzo `ChartType` enumerazione per specificare diversi stili di grafico quando si aggiunge un nuovo grafico.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Slides?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/slides/net/) ed esplora i forum della comunità per trovare esempi di codice.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/slides/net/)

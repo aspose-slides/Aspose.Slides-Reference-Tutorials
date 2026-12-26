@@ -89,11 +89,22 @@ En suivant ce guide, vous avez appris à configurer des règles de remplacement 
 - Découvrez davantage de fonctionnalités d'Aspose.Slides pour améliorer vos capacités de présentation.
 Prêt à essayer ? Mettez en œuvre ces étapes dans votre prochain projet et constatez la différence !
 ## Section FAQ
-1. **Qu'est-ce qu'une règle de secours de police ?** Une règle qui spécifie des polices alternatives pour les plages Unicode non prises en charge.
-2. **Comment installer Aspose.Slides pour Python ?** Utiliser `pip install aspose.slides` pour l'installer via pip.
-3. **Puis-je utiliser plusieurs polices de secours dans une règle ?** Oui, vous pouvez spécifier une liste de polices de secours séparées par des virgules.
-4. **Que faire si la police de secours n’est pas non plus disponible ?** Le système essaiera d'autres polices installées ou utilisera par défaut une police de base.
-5. **Comment obtenir une licence Aspose pour bénéficier de toutes les fonctionnalités ?** Visitez la page d'achat d'Aspose pour acquérir une licence permanente.
+
+**Qu'est-ce qu'une règle de secours de police ?**  
+Une règle qui spécifie des polices alternatives pour les plages Unicode non prises en charge.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'installer via pip.
+
+**Puis-je utiliser plusieurs polices de secours dans une règle ?**  
+Oui, vous pouvez spécifier une liste de polices de secours séparées par des virgules.
+
+**Que faire si la police de secours n’est pas non plus disponible ?**  
+Le système essaiera d'autres polices installées ou utilisera par défaut une police de base.
+
+**Comment obtenir une licence Aspose pour bénéficier de toutes les fonctionnalités ?**  
+Visitez la page d'achat d'Aspose pour acquérir une licence permanente.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Télécharger](https://releases.aspose.com/slides/python-net/)

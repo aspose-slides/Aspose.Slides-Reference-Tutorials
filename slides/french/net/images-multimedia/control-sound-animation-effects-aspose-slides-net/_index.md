@@ -140,11 +140,21 @@ Vous maîtrisez désormais le contrôle du son dans les effets d'animation avec 
 N'hésitez pas à mettre en œuvre ces solutions dans vos projets et à partager vos retours ou questions !
 
 ## Section FAQ
-1. **Qu'est-ce que le `StopPreviousSound` propriété?** Il arrête tout son précédent lorsqu'un nouvel effet d'animation est déclenché sur une diapositive.
-2. **Comment installer Aspose.Slides pour .NET ?** Utiliser `.NET CLI`, Console du gestionnaire de packages ou interface utilisateur NuGet comme démontré précédemment dans ce guide.
-3. **Peut `StopPreviousSound` être utilisé avec tous les types de sons ?** Oui, cela fonctionne avec n’importe quel son associé aux effets d’animation sur une diapositive.
-4. **Où puis-je trouver plus de ressources pour Aspose.Slides ?** Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) et d'autres liens de ressources fournis.
-5. **Que dois-je faire si ma présentation ne s'enregistre pas correctement ?** Assurez-vous que tous les chemins de fichiers sont corrects et vérifiez vos autorisations d'écriture de fichiers dans le répertoire spécifié.
+
+**Qu'est-ce que le `StopPreviousSound` propriété?**  
+Il arrête tout son précédent lorsqu'un nouvel effet d'animation est déclenché sur une diapositive.
+
+**Comment installer Aspose.Slides pour .NET ?**  
+Utiliser `.NET CLI`, Console du gestionnaire de packages ou interface utilisateur NuGet comme démontré précédemment dans ce guide.
+
+**Peut `StopPreviousSound` être utilisé avec tous les types de sons ?**  
+Oui, cela fonctionne avec n’importe quel son associé aux effets d’animation sur une diapositive.
+
+**Où puis-je trouver plus de ressources pour Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) et d'autres liens de ressources fournis.
+
+**Que dois-je faire si ma présentation ne s'enregistre pas correctement ?**  
+Assurez-vous que tous les chemins de fichiers sont corrects et vérifiez vos autorisations d'écriture de fichiers dans le répertoire spécifié.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

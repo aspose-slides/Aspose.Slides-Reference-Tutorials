@@ -194,16 +194,20 @@ Don't hesitate to apply these techniques in your projects, and see how they enha
 
 ## FAQ Section
 
-1. **How do I update a hyperlink's URL after it has been set?**
-   - Access the portion again and modify the `HyperlinkClick` property.
-2. **Can I add hyperlinks to non-text elements in Aspose.Slides?**
-   - Currently, hyperlinks are primarily supported for text frames.
-3. **What happens if I try to remove a slide that doesn't exist?**
-   - The operation is ignored without error; ensure your index checks are accurate.
-4. **How do I handle large presentations efficiently?**
-   - Utilize Aspose.Slides' memory management features, like streaming.
-5. **Is there a limit on the number of slides or hyperlinks in a presentation?**
-   - Generally, no strict limits exist, but performance may degrade with excessively large presentations.
+**How do I update a hyperlink's URL after it has been set?**  
+Access the portion again and modify the `HyperlinkClick` property.
+
+**Can I add hyperlinks to non-text elements in Aspose.Slides?**  
+Currently, hyperlinks are primarily supported for text frames.
+
+**What happens if I try to remove a slide that doesn't exist?**  
+The operation is ignored without error; ensure your index checks are accurate.
+
+**How do I handle large presentations efficiently?**  
+Utilize Aspose.Slides' memory management features, like streaming.
+
+**Is there a limit on the number of slides or hyperlinks in a presentation?**  
+Generally, no strict limits exist, but performance may degrade with excessively large presentations.
 
 ## Resources
 - **Documentation**: [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

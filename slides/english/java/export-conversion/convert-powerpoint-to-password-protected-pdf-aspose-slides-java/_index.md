@@ -105,16 +105,21 @@ You've learned how to convert PowerPoint presentations into password-protected P
 Explore further functionalities of Aspose.Slides for Java, such as slide manipulations and advanced conversions. Experiment with configurations that best suit your needs.
 
 ## FAQ Section
-1. **How do I handle license validation errors in Aspose.Slides?**
-   - Ensure the license file is correctly placed and loaded using `License.setLicense()` at application start.
-2. **Can I convert multiple PPTX files to PDFs simultaneously?**
-   - Yes, loop through a directory of PPTX files applying this conversion logic in each iteration.
-3. **What are common issues when saving PDFs with Aspose.Slides?**
-   - Issues include incorrect file paths or memory leaks from unmanaged resources. Always verify paths and use `presentation.dispose()` appropriately.
-4. **Is it possible to set different passwords for sections of the PDF?**
-   - Aspose.Slides does not support section-specific passwords directly, but you can split presentations into separate files with distinct passwords if needed.
-5. **How can I adjust the quality or compression of the output PDF?**
-   - Use `pdfOptions.setJpegQuality()` to control image quality within the PDF and explore other options in `PdfOptions` for additional settings.
+
+**How do I handle license validation errors in Aspose.Slides?**  
+Ensure the license file is correctly placed and loaded using `License.setLicense()` at application start.
+
+**Can I convert multiple PPTX files to PDFs simultaneously?**  
+Yes, loop through a directory of PPTX files applying this conversion logic in each iteration.
+
+**What are common issues when saving PDFs with Aspose.Slides?**  
+Issues include incorrect file paths or memory leaks from unmanaged resources. Always verify paths and use `presentation.dispose()` appropriately.
+
+**Is it possible to set different passwords for sections of the PDF?**  
+Aspose.Slides does not support section-specific passwords directly, but you can split presentations into separate files with distinct passwords if needed.
+
+**How can I adjust the quality or compression of the output PDF?**  
+Use `pdfOptions.setJpegQuality()` to control image quality within the PDF and explore other options in `PdfOptions` for additional settings.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

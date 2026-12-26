@@ -145,16 +145,20 @@ Vi uppmuntrar dig att experimentera med dessa tekniker i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek för att manipulera PowerPoint-filer programmatiskt.
-2. **Hur hanterar jag trasiga länkar med Aspose.Slides?**
-   - Extrahera både nuvarande och ursprungliga URL:er för att identifiera avvikelser.
-3. **Kan jag extrahera hyperlänkar från alla bilder samtidigt?**
-   - Ja, iterera över varje bild och form efter behov.
-4. **Är det möjligt att uppdatera länkar programmatiskt?**
-   - Använd absolut Aspose.Slides API-metoder för att uppdatera hyperlänkegenskaper.
-5. **Vad ska jag göra om min licensfil saknas?**
-   - Du kan fortfarande prova funktionerna i testläge, men vissa begränsningar kan gälla.
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek för att manipulera PowerPoint-filer programmatiskt.
+
+**Hur hanterar jag trasiga länkar med Aspose.Slides?**  
+Extrahera både nuvarande och ursprungliga URL:er för att identifiera avvikelser.
+
+**Kan jag extrahera hyperlänkar från alla bilder samtidigt?**  
+Ja, iterera över varje bild och form efter behov.
+
+**Är det möjligt att uppdatera länkar programmatiskt?**  
+Använd absolut Aspose.Slides API-metoder för att uppdatera hyperlänkegenskaper.
+
+**Vad ska jag göra om min licensfil saknas?**  
+Du kan fortfarande prova funktionerna i testläge, men vissa begränsningar kan gälla.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

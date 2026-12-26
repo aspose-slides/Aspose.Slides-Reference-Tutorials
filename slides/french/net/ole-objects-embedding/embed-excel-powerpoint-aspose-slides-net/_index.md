@@ -147,20 +147,20 @@ En suivant ce tutoriel, vous avez appris à intégrer des cadres d'objets OLE da
 
 ## Section FAQ
 
-1. **Quels formats de fichiers sont pris en charge pour l'intégration en tant qu'objets OLE ?**
-   - Les formats généralement pris en charge incluent les documents Excel, Word, PDF, etc.
+**Quels formats de fichiers sont pris en charge pour l'intégration en tant qu'objets OLE ?**  
+Les formats généralement pris en charge incluent les documents Excel, Word, PDF, etc.
 
-2. **Comment puis-je mettre à jour l'objet intégré de manière dynamique ?**
-   - Vous pouvez réintégrer une version mise à jour du fichier en remplaçant le cadre d'objet OLE existant.
+**Comment puis-je mettre à jour l'objet intégré de manière dynamique ?**  
+Vous pouvez réintégrer une version mise à jour du fichier en remplaçant le cadre d'objet OLE existant.
 
-3. **Puis-je intégrer plusieurs objets OLE sur une seule diapositive ?**
-   - Oui, vous pouvez ajouter plusieurs cadres en appelant `AddOleObjectFrame` pour chaque objet.
+**Puis-je intégrer plusieurs objets OLE sur une seule diapositive ?**  
+Oui, vous pouvez ajouter plusieurs cadres en appelant `AddOleObjectFrame` pour chaque objet.
 
-4. **Que se passe-t-il si le fichier Excel source est modifié après l’intégration ?**
-   - Les modifications apportées au fichier source ne seront pas reflétées à moins que PowerPoint ne soit mis à jour avec la nouvelle version du fichier.
+**Que se passe-t-il si le fichier Excel source est modifié après l’intégration ?**  
+Les modifications apportées au fichier source ne seront pas reflétées à moins que PowerPoint ne soit mis à jour avec la nouvelle version du fichier.
 
-5. **Existe-t-il une limite à la taille des fichiers que je peux intégrer à l'aide d'Aspose.Slides ?**
-   - Bien qu'il n'y ait pas de limite stricte, les fichiers très volumineux peuvent avoir un impact sur les performances et doivent être optimisés si possible.
+**Existe-t-il une limite à la taille des fichiers que je peux intégrer à l'aide d'Aspose.Slides ?**  
+Bien qu'il n'y ait pas de limite stricte, les fichiers très volumineux peuvent avoir un impact sur les performances et doivent être optimisés si possible.
 
 ## Ressources
 

@@ -148,16 +148,21 @@ Du har lärt dig hur du manipulerar SmartArt i PowerPoint-presentationer med Asp
 **Nästa steg:** Utforska andra funktioner i Aspose.Slides för .NET genom att läsa deras omfattande dokumentation på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 
 ## FAQ-sektion
-1. **Kan jag manipulera SmartArt i presentationer utan licens?**
-   - Du kan använda biblioteket med begränsningar med en gratis provlicens.
-2. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera genom att arbeta med mindre delar av din presentation åt gången och kassera föremål när de inte behövs.
-3. **Är Aspose.Slides kompatibelt med alla PowerPoint-format?**
-   - Ja, den stöder de flesta populära format som PPTX, PPTM, etc.
-4. **Kan jag manipulera andra former förutom SmartArt?**
-   - Absolut! Aspose.Slides tillåter manipulation av olika former.
-5. **Vad ska jag göra om jag stöter på fel under borttagning av nod?**
-   - Se till att du kontrollerar förekomsten och antalet underordnade noder innan du försöker ta bort dem.
+
+**Kan jag manipulera SmartArt i presentationer utan licens?**  
+Du kan använda biblioteket med begränsningar med en gratis provlicens.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera genom att arbeta med mindre delar av din presentation åt gången och kassera föremål när de inte behövs.
+
+**Är Aspose.Slides kompatibelt med alla PowerPoint-format?**  
+Ja, den stöder de flesta populära format som PPTX, PPTM, etc.
+
+**Kan jag manipulera andra former förutom SmartArt?**  
+Absolut! Aspose.Slides tillåter manipulation av olika former.
+
+**Vad ska jag göra om jag stöter på fel under borttagning av nod?**  
+Se till att du kontrollerar förekomsten och antalet underordnade noder innan du försöker ta bort dem.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

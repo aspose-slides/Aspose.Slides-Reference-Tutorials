@@ -130,16 +130,21 @@ pres.Save(dataDir + "/ModifiedPresentation.pptx", SaveFormat.Pptx);
 准备好将这些知识付诸实践了吗？不妨在下一个项目中尝试实施该解决方案！
 
 ## 常见问题解答部分
-1. **我可以一次清除所有数据点吗？**
-   - 是的，使用 `chart.ChartData.Series[0].DataPoints.Clear()` 删除系列中的所有数据点。
-2. **是否可以修改演示文稿中的多个图表？**
-   - 当然！遍历幻灯片和形状集合来访问和修改每个图表。
-3. **文件操作过程中出现异常如何处理？**
-   - 使用 try-catch 块来管理与文件访问或无效格式相关的错误。
-4. **使用 Aspose.Slides 的系统要求是什么？**
-   - 确保您的开发环境支持 .NET Framework 4.5+ 并且具有足够的内存来处理大型演示文稿。
-5. **我可以在 Web 应用程序中使用 Aspose.Slides 吗？**
-   - 是的，它与 ASP.NET 应用程序完全兼容，支持服务器端演示操作。
+
+**我可以一次清除所有数据点吗？**  
+是的，使用 `chart.ChartData.Series[0].DataPoints.Clear()` 删除系列中的所有数据点。
+
+**是否可以修改演示文稿中的多个图表？**  
+当然！遍历幻灯片和形状集合来访问和修改每个图表。
+
+**文件操作过程中出现异常如何处理？**  
+使用 try-catch 块来管理与文件访问或无效格式相关的错误。
+
+**使用 Aspose.Slides 的系统要求是什么？**  
+确保您的开发环境支持 .NET Framework 4.5+ 并且具有足够的内存来处理大型演示文稿。
+
+**我可以在 Web 应用程序中使用 Aspose.Slides 吗？**  
+是的，它与 ASP.NET 应用程序完全兼容，支持服务器端演示操作。
 
 ## 资源
 - **文档**：综合指南可访问 [Aspose.Slides .NET文档](https://reference。aspose.com/slides/net/).

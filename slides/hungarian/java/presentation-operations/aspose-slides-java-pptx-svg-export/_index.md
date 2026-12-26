@@ -146,15 +146,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan tölthetsz be egy PPTX prezentáció
 - Kísérletezzen különböző SVG-beállításokkal a kimenet testreszabásához.
 Készen állsz mélyebbre merülni? Alkalmazd ezeket a megoldásokat a projektjeidben, és oszd meg a tapasztalataidat!
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Az Aspose.Slides for Java egy hatékony könyvtár, amelyet prezentációk kezelésére terveztek, lehetővé téve a felhasználók számára PowerPoint fájlok létrehozását, módosítását és konvertálását Java alkalmazásokon belül.
-2. **Betölthetek PPTX fájlokat online forrásból?**
-   - Igen, streamelheti a fájl tartalmát, ha az alkalmazása támogatja; ügyeljen a hálózati erőforrások és a kivételek megfelelő kezelésére.
-3. **Hogyan kezelhetem több dia SVG-be exportálását?**
-   - Ismételje át `pres.getSlides()` és hívj `writeAsSvg` egy cikluson belüli minden diához.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak, a licencelési hibák (győződjön meg arról, hogy a licenc megfelelően van beállítva), vagy a Java verzió kompatibilitási problémái.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, igénybe veheti a közösségi és szakmai támogatást a következő címen: [Aspose fórum](https://forum.aspose.com/c/slides/11).
+
+**Mi az Aspose.Slides?**  
+Az Aspose.Slides for Java egy hatékony könyvtár, amelyet prezentációk kezelésére terveztek, lehetővé téve a felhasználók számára PowerPoint fájlok létrehozását, módosítását és konvertálását Java alkalmazásokon belül.
+
+**Betölthetek PPTX fájlokat online forrásból?**  
+Igen, streamelheti a fájl tartalmát, ha az alkalmazása támogatja; ügyeljen a hálózati erőforrások és a kivételek megfelelő kezelésére.
+
+**Hogyan kezelhetem több dia SVG-be exportálását?**  
+Ismételje át `pres.getSlides()` és hívj `writeAsSvg` egy cikluson belüli minden diához.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak, a licencelési hibák (győződjön meg arról, hogy a licenc megfelelően van beállítva), vagy a Java verzió kompatibilitási problémái.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, igénybe veheti a közösségi és szakmai támogatást a következő címen: [Aspose fórum](https://forum.aspose.com/c/slides/11).
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

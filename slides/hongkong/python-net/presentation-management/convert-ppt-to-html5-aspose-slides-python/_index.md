@@ -103,20 +103,21 @@ pres.save(output_file, slides.export.SaveFormat.HTML5, html5_options)
 下一步可能包括探索 Aspose.Slides 的更多高級功能或將此功能整合到更大的應用程式中。
 
 ## 常見問題部分
-1. **什麼是 HTML5？**  
-   HTML5 是一種用於建立和呈現網頁內容的標記語言，原生支援多媒體元素。
 
-2. **我可以在轉換過程中自訂動畫嗎？**  
-   是的，使用配置動畫設置 `html5_options` 在 Aspose.Slides 中。
+**什麼是 HTML5？**  
+HTML5 是一種用於建立和呈現網頁內容的標記語言，原生支援多媒體元素。
 
-3. **是否可以轉換不含動畫的簡報？**  
-   當然，設定兩者 `animate_shapes` 和 `animate_transitions` 到 `False`。
+**我可以在轉換過程中自訂動畫嗎？**  
+是的，使用配置動畫設置 `html5_options` 在 Aspose.Slides 中。
 
-4. **如果我在轉換過程中遇到錯誤怎麼辦？**  
-   檢查您的目錄路徑並確保輸入檔案可存取且格式正確。
+**是否可以轉換不含動畫的簡報？**  
+當然，設定兩者 `animate_shapes` 和 `animate_transitions` 到 `False`。
 
-5. **如何才能有效管理大型簡報？**  
-   透過以較小的批次進行轉換或調整動畫設定來提高效能，從而優化記憶體使用率。
+**如果我在轉換過程中遇到錯誤怎麼辦？**  
+檢查您的目錄路徑並確保輸入檔案可存取且格式正確。
+
+**如何才能有效管理大型簡報？**  
+透過以較小的批次進行轉換或調整動畫設定來提高效能，從而優化記憶體使用率。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

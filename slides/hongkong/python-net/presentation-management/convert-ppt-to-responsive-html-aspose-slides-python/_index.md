@@ -134,16 +134,20 @@ presentation.save(output_file, slides.export.SaveFormat.HTML, html_options)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的庫，可以以程式設計方式操作 PowerPoint 簡報。
-2. **我可以將 PPTX 檔案轉換為響應式 HTML 而不損失品質嗎？**
-   - 是的，只要您正確配置設定並使用提供的工具，例如 `ResponsiveHtmlController`。
-3. **Aspose.Slides Python 是免費的嗎？**
-   - 試用版有一些限制；完整許可證需要購買。
-4. **如何有效率地處理大型簡報？**
-   - 提前優化文件，監控資源使用情況，並利用高效率的編碼實務。
-5. **響應式 HTML 可以在哪些平台上運作？**
-   - 響應式 HTML 與桌上型電腦、平板電腦和智慧型手機上的現代網頁瀏覽器相容。
+**什麼是 Aspose.Slides for Python？**  
+一個強大的庫，可以以程式設計方式操作 PowerPoint 簡報。
+
+**我可以將 PPTX 檔案轉換為響應式 HTML 而不損失品質嗎？**  
+是的，只要您正確配置設定並使用提供的工具，例如 `ResponsiveHtmlController`。
+
+**Aspose.Slides Python 是免費的嗎？**  
+試用版有一些限制；完整許可證需要購買。
+
+**如何有效率地處理大型簡報？**  
+提前優化文件，監控資源使用情況，並利用高效率的編碼實務。
+
+**響應式 HTML 可以在哪些平台上運作？**  
+響應式 HTML 與桌上型電腦、平板電腦和智慧型手機上的現代網頁瀏覽器相容。
 
 ## 資源
 - **文件:** [Aspose.Slides for Python文檔](https://reference.aspose.com/slides/python-net/)

@@ -182,16 +182,20 @@ Next steps? Try integrating these skills into your projects or explore other fea
 
 ## FAQ Section
 
-1. **What is the best way to format text in PowerPoint using Python?**
-   - Use Aspose.Slides for precise control over paragraph and bullet formatting.
-2. **How do I install Aspose.Slides for Python?**
-   - Run `pip install aspose.slides` in your terminal or command prompt.
-3. **Can I customize bullet symbols with Aspose.Slides?**
-   - Yes, use the `bullet.char` attribute to define custom symbols.
-4. **What should I consider for performance when using Aspose.Slides?**
-   - Optimize resource usage and follow Python memory management practices.
-5. **Where can I find more resources on Aspose.Slides?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for detailed guides.
+**What is the best way to format text in PowerPoint using Python?**  
+Use Aspose.Slides for precise control over paragraph and bullet formatting.
+
+**How do I install Aspose.Slides for Python?**  
+Run `pip install aspose.slides` in your terminal or command prompt.
+
+**Can I customize bullet symbols with Aspose.Slides?**  
+Yes, use the `bullet.char` attribute to define custom symbols.
+
+**What should I consider for performance when using Aspose.Slides?**  
+Optimize resource usage and follow Python memory management practices.
+
+**Where can I find more resources on Aspose.Slides?**  
+Visit [Aspose Documentation](https://reference.aspose.com/slides/python-net/) for detailed guides.
 
 ## Resources
 

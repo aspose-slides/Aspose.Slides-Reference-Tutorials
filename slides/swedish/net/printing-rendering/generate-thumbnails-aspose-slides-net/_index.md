@@ -123,16 +123,21 @@ Genom att följa den här handledningen har du lärt dig hur du genererar miniat
 Utforska ytterligare funktioner i Aspose.Slides och överväg att integrera det i större projekt som kräver omfattande PowerPoint-hanteringslösningar.
 
 ## FAQ-sektion
-1. **Vad är det huvudsakliga användningsfallet för att generera miniatyrbilder i presentationer?**
-   - Miniatyrbilder används för att snabbt förhandsgranska innehåll, vilket förbättrar användbarheten i webbapplikationer eller dokumenthanteringssystem.
-2. **Kan jag generera miniatyrbilder för alla former på en bild?**
-   - Ja, iterera igenom `slide.Shapes` för att ta bilder av varje form.
-3. **Finns det något licenskrav för Aspose.Slides?**
-   - En licens krävs för full funktionalitet. Överväg att börja med en gratis provperiod eller en tillfällig licens.
-4. **Vilka filformat kan sparas som miniatyrbilder?**
-   - Vanliga format inkluderar PNG, JPEG och BMP. Se `Save` metodens dokumentation för mer information.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera minnesanvändningen genom att kassera bilder och former direkt efter bearbetning.
+
+**Vad är det huvudsakliga användningsfallet för att generera miniatyrbilder i presentationer?**  
+Miniatyrbilder används för att snabbt förhandsgranska innehåll, vilket förbättrar användbarheten i webbapplikationer eller dokumenthanteringssystem.
+
+**Kan jag generera miniatyrbilder för alla former på en bild?**  
+Ja, iterera igenom `slide.Shapes` för att ta bilder av varje form.
+
+**Finns det något licenskrav för Aspose.Slides?**  
+En licens krävs för full funktionalitet. Överväg att börja med en gratis provperiod eller en tillfällig licens.
+
+**Vilka filformat kan sparas som miniatyrbilder?**  
+Vanliga format inkluderar PNG, JPEG och BMP. Se `Save` metodens dokumentation för mer information.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera minnesanvändningen genom att kassera bilder och former direkt efter bearbetning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

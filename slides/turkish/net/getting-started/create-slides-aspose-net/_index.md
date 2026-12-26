@@ -180,20 +180,20 @@ Bu eğitimde, .NET için Aspose.Slides kullanarak slaytların nasıl oluşturula
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak değerlendirme modunda bazı kısıtlamalar var.
-   
-2. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını optimize etmeyi ve toplu işlem tekniklerinden yararlanmayı düşünün.
-   
-3. **Slaytları başka formatlara aktarmak mümkün müdür?**
-   - Kesinlikle! Aspose.Slides, PDF ve resimler dahil olmak üzere birden fazla dışa aktarma formatını destekler.
-   
-4. **Metnimdeki madde işaretlerini özelleştirebilir miyim?**
-   - Evet, kullanarak özel madde işareti sembolleri ayarlayabilirsiniz. `Bullet.Char` mülk.
-   
-5. **Aspose.Slides'ı kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm bağımlılıkların doğru şekilde yüklendiğinden ve lisansların düzgün şekilde yapılandırıldığından emin olun.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak değerlendirme modunda bazı kısıtlamalar var.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını optimize etmeyi ve toplu işlem tekniklerinden yararlanmayı düşünün.
+
+**Slaytları başka formatlara aktarmak mümkün müdür?**  
+Kesinlikle! Aspose.Slides, PDF ve resimler dahil olmak üzere birden fazla dışa aktarma formatını destekler.
+
+**Metnimdeki madde işaretlerini özelleştirebilir miyim?**  
+Evet, kullanarak özel madde işareti sembolleri ayarlayabilirsiniz. `Bullet.Char` mülk.
+
+**Aspose.Slides'ı kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm bağımlılıkların doğru şekilde yüklendiğinden ve lisansların düzgün şekilde yapılandırıldığından emin olun.
 
 ## Kaynaklar
 

@@ -107,16 +107,21 @@ def create_bounds_shape_thumbnail():
 准备好了吗？立即尝试，看看如何提升你的 PowerPoint 演示文稿！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 用于以编程方式创建、修改和转换 PowerPoint 文件的库。
-2. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以从免费试用或临时许可证开始探索其功能。
-3. **如何处理演示文稿中的多张幻灯片？**
-   - 迭代 `presentation.slides` 并相应地应用缩略图生成逻辑。
-4. **支持保存缩略图哪些格式？**
-   - Aspose.Slides 支持各种图像格式，如 PNG、JPEG 等。
-5. **我可以自定义缩略图的比例吗？**
-   - 是的，调整宽度和高度参数 `get_image(...)` 更改缩略图大小。
+
+**什么是 Aspose.Slides for Python？**  
+用于以编程方式创建、修改和转换 PowerPoint 文件的库。
+
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以从免费试用或临时许可证开始探索其功能。
+
+**如何处理演示文稿中的多张幻灯片？**  
+迭代 `presentation.slides` 并相应地应用缩略图生成逻辑。
+
+**支持保存缩略图哪些格式？**  
+Aspose.Slides 支持各种图像格式，如 PNG、JPEG 等。
+
+**我可以自定义缩略图的比例吗？**  
+是的，调整宽度和高度参数 `get_image(...)` 更改缩略图大小。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

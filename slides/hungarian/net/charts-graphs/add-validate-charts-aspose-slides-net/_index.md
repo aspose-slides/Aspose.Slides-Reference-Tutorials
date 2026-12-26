@@ -169,20 +169,20 @@ Készen állsz, hogy magasabb szintre emeld a prezentációs készségeidet? Mer
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**  
-   Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék a PowerPoint-bemutatókat .NET-alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék a PowerPoint-bemutatókat .NET-alkalmazásokban.
 
-2. **Hozzáadhatok más diagramtípusokat is ezzel a módszerrel?**  
-   Igen! Cserélje ki `ChartType.ClusteredColumn` bármely más támogatott diagramtípussal, például `Pie`, `Bar`, stb.
+**Hozzáadhatok más diagramtípusokat is ezzel a módszerrel?**  
+Igen! Cserélje ki `ChartType.ClusteredColumn` bármely más támogatott diagramtípussal, például `Pie`, `Bar`, stb.
 
-3. **Lehetséges-e csak egy diagram elrendezésének bizonyos részeit validálni?**  
-   A `ValidateChartLayout()` A metódus a teljes diagram elrendezését ellenőrzi a konzisztencia érdekében, de egyéni validáció is megvalósítható az egyes tulajdonságok elérésével.
+**Lehetséges-e csak egy diagram elrendezésének bizonyos részeit validálni?**  
+A `ValidateChartLayout()` A metódus a teljes diagram elrendezését ellenőrzi a konzisztencia érdekében, de egyéni validáció is megvalósítható az egyes tulajdonságok elérésével.
 
-4. **Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
-   Használj try-catch blokkokat a mentési műveletek körül, hogy szabályosan kezelhesd az esetleges fájlhozzáférési vagy formátumbeli problémákat.
+**Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+Használj try-catch blokkokat a mentési műveletek körül, hogy szabályosan kezelhesd az esetleges fájlhozzáférési vagy formátumbeli problémákat.
 
-5. **Hol találok további példákat és dokumentációt?**  
-   Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért, API-referenciákért és kódmintákért.
+**Hol találok további példákat és dokumentációt?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért, API-referenciákért és kódmintákért.
 
 ## Erőforrás
 

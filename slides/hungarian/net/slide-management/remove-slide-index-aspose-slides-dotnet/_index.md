@@ -132,16 +132,21 @@ Az útmutató követésével megtanultad, hogyan távolíthatsz el hatékonyan d
 Arra biztatunk, hogy alkalmazd ezeket a készségeket a gyakorlatban, és fedezd fel jobban, mit kínál az Aspose.Slides!
 
 ## GYIK szekció
-1. **Eltávolíthatok egyszerre több diát?**
-   - Igen, hívással `RemoveAt()` egy ciklusban a megfelelő indexekkel.
-2. **Hogyan kezeljem a kivételeket diák eltávolításakor?**
-   - Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
-3. **Vissza lehet vonni a diák eltávolítását?**
-   - Bár az Aspose.Slides nem támogatja a „visszavonás” funkciót, a módosítások elvégzése előtt biztonsági másolatokat készíthet.
-4. **Mi van, ha az index a tartományon kívül esik?**
-   - Győződjön meg arról, hogy az indexek az érvényes tartományon belül vannak, először a diák teljes számának ellenőrzésével.
-5. **Használható ez a módszer nagyméretű prezentációkhoz?**
-   - Igen, de vegye figyelembe a teljesítményoptimalizálási lehetőségeket, például a prezentációnak csak a szükséges részeinek betöltését nagyon nagy fájlokkal végzett munka során.
+
+**Eltávolíthatok egyszerre több diát?**  
+Igen, hívással `RemoveAt()` egy ciklusban a megfelelő indexekkel.
+
+**Hogyan kezeljem a kivételeket diák eltávolításakor?**  
+Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
+
+**Vissza lehet vonni a diák eltávolítását?**  
+Bár az Aspose.Slides nem támogatja a „visszavonás” funkciót, a módosítások elvégzése előtt biztonsági másolatokat készíthet.
+
+**Mi van, ha az index a tartományon kívül esik?**  
+Győződjön meg arról, hogy az indexek az érvényes tartományon belül vannak, először a diák teljes számának ellenőrzésével.
+
+**Használható ez a módszer nagyméretű prezentációkhoz?**  
+Igen, de vegye figyelembe a teljesítményoptimalizálási lehetőségeket, például a prezentációnak csak a szükséges részeinek betöltését nagyon nagy fájlokkal végzett munka során.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -176,20 +176,20 @@ Aspose.Slides Java的计量功能可以应用于各种场景，例如：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides Java？**
-   - 用于管理和转换 Java 应用程序中的演示文稿的强大库。
+**什么是 Aspose.Slides Java？**  
+用于管理和转换 Java 应用程序中的演示文稿的强大库。
 
-2. **如何设置 Aspose.Slides 的免费试用版？**
-   - 访问 [免费试用页面](https://releases.aspose.com/slides/java/) 购买前下载并试用。
+**如何设置 Aspose.Slides 的免费试用版？**  
+访问 [免费试用页面](https://releases.aspose.com/slides/java/) 购买前下载并试用。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Slides 进行测试吗？**
-   - 是的，您可以从他们的网站上获取免费的临时许可证开始。
+**我可以在没有许可证的情况下使用 Aspose.Slides 进行测试吗？**  
+是的，您可以从他们的网站上获取免费的临时许可证开始。
 
-4. **使用 CAD 计量功能有哪些好处？**
-   - 它们允许您有效地跟踪和管理 API 使用情况，从而避免意外的数据消耗成本。
+**使用 CAD 计量功能有哪些好处？**  
+它们允许您有效地跟踪和管理 API 使用情况，从而避免意外的数据消耗成本。
 
-5. **在哪里可以找到有关 Aspose.Slides Java 文档的更多信息？**
-   - 完整的文档可在以下网址获取： [Aspose.Slides for Java](https://reference。aspose.com/slides/java/).
+**在哪里可以找到有关 Aspose.Slides Java 文档的更多信息？**  
+完整的文档可在以下网址获取： [Aspose.Slides for Java](https://reference。aspose.com/slides/java/).
 
 ## 资源
 

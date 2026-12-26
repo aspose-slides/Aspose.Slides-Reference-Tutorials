@@ -134,16 +134,21 @@ Most már elsajátítottad a PowerPoint prezentációk betöltését és az anim
 További felfedezés céljából érdemes lehet ezt a funkciót integrálni más, naponta használt eszközökkel vagy API-kkal. Kísérletezz az Aspose.Slides által kínált különböző funkciókkal, hogy még több módot fedezz fel a projektjeid fejlesztésére.
 
 ## GYIK szekció
-1. **Mi a minimális Python verzió, amire szükségem van az Aspose.Slides használatához?**
-   - Az optimális kompatibilitás érdekében a Python 3.x ajánlott.
-2. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - tárgylemezeket kisebb tételekben dolgozza fel, és gondoskodjon az erőforrások gyors felszabadításáról.
-3. **Ki tudom nyerni az animációs részleteket az összes diatípusból?**
-   - Igen, feltéve, hogy az animációkat a diákon belüli alakzatokra alkalmazzák.
-4. **Mit tegyek, ha a telepítés sikertelen?**
-   - Ellenőrizd a Python verziódat, és próbáld meg újratelepíteni a következővel: `pip install --force-reinstall aspose.slides`.
-5. **Hogyan kaphatok támogatást a speciális funkciókhoz?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi szakértők segítségét kérni.
+
+**Mi a minimális Python verzió, amire szükségem van az Aspose.Slides használatához?**  
+Az optimális kompatibilitás érdekében a Python 3.x ajánlott.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+tárgylemezeket kisebb tételekben dolgozza fel, és gondoskodjon az erőforrások gyors felszabadításáról.
+
+**Ki tudom nyerni az animációs részleteket az összes diatípusból?**  
+Igen, feltéve, hogy az animációkat a diákon belüli alakzatokra alkalmazzák.
+
+**Mit tegyek, ha a telepítés sikertelen?**  
+Ellenőrizd a Python verziódat, és próbáld meg újratelepíteni a következővel: `pip install --force-reinstall aspose.slides`.
+
+**Hogyan kaphatok támogatást a speciális funkciókhoz?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi szakértők segítségét kérni.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

@@ -117,16 +117,21 @@ W tym samouczku dowiedziałeś się, jak wykorzystać Aspose.Slides for Java, ab
 Poznaj inne funkcje Aspose.Slides, takie jak animacje i niestandardowe przejścia slajdów, aby jeszcze bardziej udoskonalić swoje umiejętności prezentacyjne.
 
 ## Sekcja FAQ
-1. **Czy mogę dostosować kolory grafiki SmartArt?**
-   - Tak, możesz stosować style i schematy kolorów programowo, używając `smart.setStyle()`.
-2. **Czy można dodać wiele schematów organizacyjnych w jednej prezentacji?**
-   - Oczywiście! Możesz utworzyć wiele slajdów lub dodać różne kształty SmartArt w obrębie tego samego slajdu, jeśli to konieczne.
-3. **Jak poradzić sobie z błędami podczas zapisywania prezentacji?**
-   - Zaimplementuj bloki try-catch wokół operacji zapisu, aby skutecznie zarządzać wyjątkami.
-4. **Czy Aspose.Slides można używać do przetwarzania wsadowego prezentacji?**
-   - Tak, można automatyzować powtarzające się zadania w wielu plikach, przeglądając katalog plików prezentacji.
-5. **Jakie są wymagania systemowe do efektywnego działania Aspose.Slides?**
-   - Do obsługi dużych i złożonych prezentacji zalecane jest nowoczesne środowisko programistyczne Java z co najmniej 2 GB pamięci RAM.
+
+**Czy mogę dostosować kolory grafiki SmartArt?**  
+Tak, możesz stosować style i schematy kolorów programowo, używając `smart.setStyle()`.
+
+**Czy można dodać wiele schematów organizacyjnych w jednej prezentacji?**  
+Oczywiście! Możesz utworzyć wiele slajdów lub dodać różne kształty SmartArt w obrębie tego samego slajdu, jeśli to konieczne.
+
+**Jak poradzić sobie z błędami podczas zapisywania prezentacji?**  
+Zaimplementuj bloki try-catch wokół operacji zapisu, aby skutecznie zarządzać wyjątkami.
+
+**Czy Aspose.Slides można używać do przetwarzania wsadowego prezentacji?**  
+Tak, można automatyzować powtarzające się zadania w wielu plikach, przeglądając katalog plików prezentacji.
+
+**Jakie są wymagania systemowe do efektywnego działania Aspose.Slides?**  
+Do obsługi dużych i złożonych prezentacji zalecane jest nowoczesne środowisko programistyczne Java z co najmniej 2 GB pamięci RAM.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

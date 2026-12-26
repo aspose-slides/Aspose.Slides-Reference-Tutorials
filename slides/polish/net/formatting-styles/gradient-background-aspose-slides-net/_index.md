@@ -123,16 +123,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ustawić tło gradientowe w sla
 Gotowy, aby pójść dalej? Odkryj dodatkowe funkcje i opcje dostosowywania dostępne w Aspose.Slides.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?** 
-   Biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint w aplikacjach .NET.
-2. **Jak zainstalować Aspose.Slides?**
-   Zainstaluj za pomocą Menedżera pakietów NuGet lub korzystając z interfejsu wiersza poleceń .NET, jak pokazano powyżej.
-3. **Czy mogę ustawić inne rodzaje tła oprócz gradientów?**
-   Tak, możesz używać jednolitych kolorów, obrazów i wzorów.
-4. **Jakie są korzyści ze stosowania tła gradientowego?**
-   Gradienty dodają slajdom głębi i atrakcyjności wizualnej, dzięki czemu stają się bardziej angażujące.
-5. **Gdzie mogę znaleźć dokumentację Aspose.Slides?**
-   Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czym jest Aspose.Slides dla .NET?**  
+Biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint w aplikacjach .NET.
+
+**Jak zainstalować Aspose.Slides?**  
+Zainstaluj za pomocą Menedżera pakietów NuGet lub korzystając z interfejsu wiersza poleceń .NET, jak pokazano powyżej.
+
+**Czy mogę ustawić inne rodzaje tła oprócz gradientów?**  
+Tak, możesz używać jednolitych kolorów, obrazów i wzorów.
+
+**Jakie są korzyści ze stosowania tła gradientowego?**  
+Gradienty dodają slajdom głębi i atrakcyjności wizualnej, dzięki czemu stają się bardziej angażujące.
+
+**Gdzie mogę znaleźć dokumentację Aspose.Slides?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Slides .NET](https://reference.aspose.com/slides/net/)

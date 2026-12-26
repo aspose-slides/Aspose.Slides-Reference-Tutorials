@@ -137,16 +137,21 @@ In questo tutorial, hai imparato come bloccare le proporzioni delle tabelle nell
 ## Sezione FAQ
 
 ### Domande frequenti sul blocco delle proporzioni delle tabelle
-1. **Posso bloccare le proporzioni di più tabelle contemporaneamente?**
-   - Sì, esegui l'iterazione su tutte le forme in una diapositiva e applica `aspect_ratio_locked` a ogni tavolo.
-2. **Come faccio a sapere se la mia licenza è stata applicata correttamente?**
-   - Verifica utilizzando le funzionalità che richiedono licenza senza limitazioni.
-3. **Cosa succede se il blocco delle proporzioni non è supportato per una forma?**
-   - Non influirà sulle forme non supportate; assicurati che sia una tabella o una forma di gruppo.
-4. **Come gestisco le eccezioni quando salvo le presentazioni?**
-   - Utilizzare i blocchi try-except per rilevare e gestire in modo efficiente gli errori correlati all'I/O.
-5. **È possibile applicare blocchi delle proporzioni durante la creazione di una presentazione?**
-   - Sì, applicali non appena le tabelle vengono create o modificate nel flusso di lavoro.
+
+**Posso bloccare le proporzioni di più tabelle contemporaneamente?**  
+Sì, esegui l'iterazione su tutte le forme in una diapositiva e applica `aspect_ratio_locked` a ogni tavolo.
+
+**Come faccio a sapere se la mia licenza è stata applicata correttamente?**  
+Verifica utilizzando le funzionalità che richiedono licenza senza limitazioni.
+
+**Cosa succede se il blocco delle proporzioni non è supportato per una forma?**  
+Non influirà sulle forme non supportate; assicurati che sia una tabella o una forma di gruppo.
+
+**Come gestisco le eccezioni quando salvo le presentazioni?**  
+Utilizzare i blocchi try-except per rilevare e gestire in modo efficiente gli errori correlati all'I/O.
+
+**È possibile applicare blocchi delle proporzioni durante la creazione di una presentazione?**  
+Sì, applicali non appena le tabelle vengono create o modificate nel flusso di lavoro.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

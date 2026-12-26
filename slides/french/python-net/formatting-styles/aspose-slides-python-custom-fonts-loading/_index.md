@@ -146,16 +146,21 @@ En maîtrisant ces techniques, vous améliorerez considérablement la qualité v
 - Explorez les possibilités d’intégration telles que l’automatisation de la génération de présentations au sein d’applications Web.
 
 ## Section FAQ
-1. **Quels sont les types de fichiers de polices personnalisés pris en charge ?**
-   - Aspose.Slides prend en charge les polices TrueType (.ttf) et OpenType (.otf), entre autres.
-2. **Comment résoudre les problèmes de polices qui ne s’affichent pas correctement dans ma présentation ?**
-   - Assurez-vous que les fichiers de polices sont accessibles et compatibles ; vérifiez les spécifications de chemin correctes.
-3. **Puis-je utiliser cette méthode pour appliquer des polices personnalisées à plusieurs présentations à la fois ?**
-   - Oui, parcourez une collection de fichiers de présentation dans votre répertoire spécifié.
-4. **Quelle est la meilleure façon de gérer les licences de polices dans Aspose.Slides ?**
-   - Révisez et renouvelez régulièrement votre licence si nécessaire ; consultez la documentation de licence d'Aspose pour plus de détails.
-5. **Comment optimiser les performances lorsque je travaille avec un grand nombre de polices personnalisées ?**
-   - Limitez le nombre de polices chargées simultanément et effacez les caches après utilisation pour améliorer l'efficacité.
+
+**Quels sont les types de fichiers de polices personnalisés pris en charge ?**  
+Aspose.Slides prend en charge les polices TrueType (.ttf) et OpenType (.otf), entre autres.
+
+**Comment résoudre les problèmes de polices qui ne s’affichent pas correctement dans ma présentation ?**  
+Assurez-vous que les fichiers de polices sont accessibles et compatibles ; vérifiez les spécifications de chemin correctes.
+
+**Puis-je utiliser cette méthode pour appliquer des polices personnalisées à plusieurs présentations à la fois ?**  
+Oui, parcourez une collection de fichiers de présentation dans votre répertoire spécifié.
+
+**Quelle est la meilleure façon de gérer les licences de polices dans Aspose.Slides ?**  
+Révisez et renouvelez régulièrement votre licence si nécessaire ; consultez la documentation de licence d'Aspose pour plus de détails.
+
+**Comment optimiser les performances lorsque je travaille avec un grand nombre de polices personnalisées ?**  
+Limitez le nombre de polices chargées simultanément et effacez les caches après utilisation pour améliorer l'efficacité.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

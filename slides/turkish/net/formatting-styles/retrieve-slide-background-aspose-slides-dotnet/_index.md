@@ -138,20 +138,20 @@ Artık Aspose.Slides for .NET kullanarak slayt arka plan özelliklerini nasıl a
 
 ## SSS Bölümü
 
-1. **Slayt arka plan özelliklerini almanın temel amacı nedir?**
-   - Sunum stillerinin otomatik olarak özelleştirilmesine ve analiz edilmesine olanak tanır.
+**Slayt arka plan özelliklerini almanın temel amacı nedir?**  
+Sunum stillerinin otomatik olarak özelleştirilmesine ve analiz edilmesine olanak tanır.
 
-2. **Slayt arka planlarını program aracılığıyla değiştirebilir miyim?**
-   - Evet, Aspose.Slides arka plan ayarlarını dinamik olarak değiştirmek için API'ler sağlar.
+**Slayt arka planlarını program aracılığıyla değiştirebilir miyim?**  
+Evet, Aspose.Slides arka plan ayarlarını dinamik olarak değiştirmek için API'ler sağlar.
 
-3. **Aspose.Slides sadece .NET uygulamaları için mi?**
-   - Hayır, Java, C++ ve daha fazlası dahil olmak üzere birden fazla dili destekler.
+**Aspose.Slides sadece .NET uygulamaları için mi?**  
+Hayır, Java, C++ ve daha fazlası dahil olmak üzere birden fazla dili destekler.
 
-4. **Slayt özelliklerine erişirken oluşan hataları nasıl giderebilirim?**
-   - İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Slayt özelliklerine erişirken oluşan hataları nasıl giderebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
-5. **Aspose.Slides için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisans veya kalıcı lisans satın alma yer alıyor.
+**Aspose.Slides için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisans veya kalıcı lisans satın alma yer alıyor.
 
 ## Kaynaklar
 

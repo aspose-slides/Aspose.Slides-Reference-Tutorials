@@ -132,16 +132,21 @@ U begrijpt nu hoe u PowerPoint-presentaties kunt exporteren als HTML met aangepa
 Waarom transformeert u vandaag niet uw presentaties?
 
 ## FAQ-sectie
-1. **Wat is de beste manier om de prestaties te optimaliseren bij het exporteren van grote presentaties?**
-   - Optimaliseer CSS, beheer het geheugengebruik effectief en overweeg batchverwerking voor efficiëntie.
-2. **Hoe los ik problemen op als aangepaste CSS niet correct wordt toegepast?**
-   - Controleer uw CSS-bestand op syntaxisfouten en zorg dat de paden correct worden vermeld.
-3. **Kan ik verschillende stijlen op afzonderlijke dia's toepassen?**
-   - Ja, beheer specifieke diastijlen door de `CustomHeaderAndFontsController` instellingen.
-4. **Is het mogelijk om presentaties te exporteren als PDF in plaats van HTML?**
-   - Absoluut! Aspose.Slides ondersteunt export naar verschillende formaten, waaronder PDF.
-5. **Hoe regel ik licenties voor een commercieel project met Aspose.Slides?**
-   - Overweeg de aanschaf van een volledige licentie of vraag een tijdelijke licentie aan voor uitgebreide evaluatie als u een commerciële implementatie plant.
+
+**Wat is de beste manier om de prestaties te optimaliseren bij het exporteren van grote presentaties?**  
+Optimaliseer CSS, beheer het geheugengebruik effectief en overweeg batchverwerking voor efficiëntie.
+
+**Hoe los ik problemen op als aangepaste CSS niet correct wordt toegepast?**  
+Controleer uw CSS-bestand op syntaxisfouten en zorg dat de paden correct worden vermeld.
+
+**Kan ik verschillende stijlen op afzonderlijke dia's toepassen?**  
+Ja, beheer specifieke diastijlen door de `CustomHeaderAndFontsController` instellingen.
+
+**Is het mogelijk om presentaties te exporteren als PDF in plaats van HTML?**  
+Absoluut! Aspose.Slides ondersteunt export naar verschillende formaten, waaronder PDF.
+
+**Hoe regel ik licenties voor een commercieel project met Aspose.Slides?**  
+Overweeg de aanschaf van een volledige licentie of vraag een tijdelijke licentie aan voor uitgebreide evaluatie als u een commerciële implementatie plant.
 
 ## Bronnen
 - [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

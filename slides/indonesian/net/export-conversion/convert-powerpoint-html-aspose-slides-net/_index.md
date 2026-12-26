@@ -129,16 +129,21 @@ Dengan mengikuti panduan ini, Anda sekarang dapat mengonversi presentasi PowerPo
 - Integrasikan presentasi yang dikonversi ke dalam sistem yang ada.
 
 ## Bagian FAQ
-1. **Bagaimana cara memecahkan masalah kesalahan jalur berkas?**
-   - Pastikan jalurnya benar dan dapat diakses dari lingkungan runtime aplikasi Anda.
-2. **Bagaimana jika keluaran HTML saya tidak menyertakan catatan?**
-   - Memeriksa `htmlOpt.HtmlFormatter` diatur untuk menyertakan struktur dokumen dengan catatan.
-3. **Bisakah saya mengonversi presentasi secara massal?**
-   - Ya, gunakan pemrosesan loop atau batch demi efisiensi.
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Uji coba gratis tersedia; penggunaan jangka panjang memerlukan pembelian lisensi atau perolehan lisensi sementara.
-5. **Apa saja masalah kinerja yang umum terjadi pada presentasi besar?**
-   - Manajemen memori dan waktu pemrosesan dapat menjadi tantangan; optimalkan sumber daya dan pertimbangkan metode asinkron.
+
+**Bagaimana cara memecahkan masalah kesalahan jalur berkas?**  
+Pastikan jalurnya benar dan dapat diakses dari lingkungan runtime aplikasi Anda.
+
+**Bagaimana jika keluaran HTML saya tidak menyertakan catatan?**  
+Memeriksa `htmlOpt.HtmlFormatter` diatur untuk menyertakan struktur dokumen dengan catatan.
+
+**Bisakah saya mengonversi presentasi secara massal?**  
+Ya, gunakan pemrosesan loop atau batch demi efisiensi.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Uji coba gratis tersedia; penggunaan jangka panjang memerlukan pembelian lisensi atau perolehan lisensi sementara.
+
+**Apa saja masalah kinerja yang umum terjadi pada presentasi besar?**  
+Manajemen memori dan waktu pemrosesan dapat menjadi tantangan; optimalkan sumber daya dan pertimbangkan metode asinkron.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

@@ -127,16 +127,21 @@ Vi har gått igenom hur man programmatiskt skapar och formaterar tabeller i Powe
 **Nästa steg**Försök att implementera ytterligare tabellformateringsalternativ eller utforska integrationen av Aspose.Slides med andra system som databaser.
 
 ## FAQ-sektion
-1. **Hur anpassar jag kantfärgerna dynamiskt?**
-   - Använda `Color.FromArgb()` att ställa in gränser baserat på användarinmatning eller datavillkor.
-2. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, genom att hantera resurser och använda bästa praxis för minneshantering.
-3. **Vilka alternativ finns det till Aspose.Slides för .NET för PowerPoint-automation?**
-   - Bibliotek som OpenXML SDK erbjuder liknande funktioner men kräver mer manuell hantering.
-4. **Hur tillämpar jag olika stilar på specifika celler?**
-   - Använd villkorlig logik i din loop för att ange egenskaper baserat på cellinnehåll eller position.
-5. **Är det möjligt att exportera dessa presentationer till PDF?**
-   - Ja, Aspose.Slides tillhandahåller metoder för att konvertera PowerPoint-filer till PDF-format.
+
+**Hur anpassar jag kantfärgerna dynamiskt?**  
+Använda `Color.FromArgb()` att ställa in gränser baserat på användarinmatning eller datavillkor.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, genom att hantera resurser och använda bästa praxis för minneshantering.
+
+**Vilka alternativ finns det till Aspose.Slides för .NET för PowerPoint-automation?**  
+Bibliotek som OpenXML SDK erbjuder liknande funktioner men kräver mer manuell hantering.
+
+**Hur tillämpar jag olika stilar på specifika celler?**  
+Använd villkorlig logik i din loop för att ange egenskaper baserat på cellinnehåll eller position.
+
+**Är det möjligt att exportera dessa presentationer till PDF?**  
+Ja, Aspose.Slides tillhandahåller metoder för att konvertera PowerPoint-filer till PDF-format.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

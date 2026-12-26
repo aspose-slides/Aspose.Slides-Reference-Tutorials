@@ -139,16 +139,20 @@ print(str(shape_id))                      # 인쇄해 보세요
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 파일에서 정보를 프로그래밍 방식으로 만들고, 조작하고, 추출할 수 있는 라이브러리입니다.
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
-3. **모든 슬라이드에서 모양 ID를 한 번에 추출할 수 있나요?**
-   - 네, 반복합니다 `presentation.slides` 각 슬라이드와 모양에 접근합니다.
-4. **모양에 접근할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 파일 경로가 올바른지, 권한이 설정되어 있는지, 종속성이 설치되어 있는지 확인하세요.
-5. **Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
-   - 방문하다 [이 페이지](https://purchase.aspose.com/buy) 임시 면허를 구매하거나 요청합니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 파일에서 정보를 프로그래밍 방식으로 만들고, 조작하고, 추출할 수 있는 라이브러리입니다.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
+
+**모든 슬라이드에서 모양 ID를 한 번에 추출할 수 있나요?**  
+네, 반복합니다 `presentation.slides` 각 슬라이드와 모양에 접근합니다.
+
+**모양에 접근할 때 흔히 발생하는 문제는 무엇입니까?**  
+파일 경로가 올바른지, 권한이 설정되어 있는지, 종속성이 설치되어 있는지 확인하세요.
+
+**Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [이 페이지](https://purchase.aspose.com/buy) 임시 면허를 구매하거나 요청합니다.
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/slides/python-net/)

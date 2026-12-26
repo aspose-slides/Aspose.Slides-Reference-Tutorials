@@ -164,20 +164,20 @@ En este tutorial, aprendiste a administrar fuentes incrustadas y a renderizar di
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo eliminar varias fuentes a la vez?**
-   - Recorrer el bucle `embeddedFonts` matriz y llamada `removeEmbeddedFont()` para cada fuente que desee eliminar.
+**¿Cómo puedo eliminar varias fuentes a la vez?**  
+Recorrer el bucle `embeddedFonts` matriz y llamada `removeEmbeddedFont()` para cada fuente que desee eliminar.
 
-2. **¿Puedo renderizar diapositivas en formatos distintos a PNG?**
-   - Sí, Aspose.Slides admite varios formatos de imagen como JPEG, BMP, GIF, etc. Usar `ImageIO.write(image, "FORMAT", file)` con la cadena de formato deseada.
+**¿Puedo renderizar diapositivas en formatos distintos a PNG?**  
+Sí, Aspose.Slides admite varios formatos de imagen como JPEG, BMP, GIF, etc. Usar `ImageIO.write(image, "FORMAT", file)` con la cadena de formato deseada.
 
-3. **¿Qué pasa si no encuentro 'Calibri' en mi presentación?**
-   - El código simplemente omitirá el paso de eliminación y continuará sin errores.
+**¿Qué pasa si no encuentro 'Calibri' en mi presentación?**  
+El código simplemente omitirá el paso de eliminación y continuará sin errores.
 
-4. **¿Cómo puedo garantizar imágenes de alta calidad al renderizar diapositivas?**
-   - Ajustar el `Dimension` valores pasados a `getThumbnail()` para salidas de mayor resolución.
+**¿Cómo puedo garantizar imágenes de alta calidad al renderizar diapositivas?**  
+Ajustar el `Dimension` valores pasados a `getThumbnail()` para salidas de mayor resolución.
 
-5. **¿Cuáles son algunos problemas comunes con la configuración de Aspose.Slides?**
-   - Asegúrese de que su versión de JDK coincida con el clasificador en su dependencia y verifique que todas las rutas en los fragmentos de código estén configuradas correctamente.
+**¿Cuáles son algunos problemas comunes con la configuración de Aspose.Slides?**  
+Asegúrese de que su versión de JDK coincida con el clasificador en su dependencia y verifique que todas las rutas en los fragmentos de código estén configuradas correctamente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

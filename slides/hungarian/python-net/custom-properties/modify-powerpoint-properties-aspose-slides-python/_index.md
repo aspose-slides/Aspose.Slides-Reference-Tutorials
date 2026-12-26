@@ -126,16 +126,20 @@ Fedezze fel az Aspose.Slides további funkcióit, például a diamanipulációt 
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides`.
-2. **Módosíthatok tulajdonságokat licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes jogosítvány megszerzését.
-3. **Milyen tulajdonságokat módosíthatok az Aspose.Slides használatával?**
-   - Módosíthatod többek között a szerzőt, a címet, a tárgyat, a megjegyzéseket és a kezelőt.
-4. **Van-e korlátozás a feldolgozható prezentációk számára?**
-   - Nincsenek inherens korlátok, de nagy kötegek esetén ügyeljen a rendszer erőforrásaira.
-5. **Hogyan oldhatom meg az Aspose.Slides problémáit?**
-   - Ellenőrizze az elérési utakat, győződjön meg az érvényes licencekről, és konzultáljon a [Aspose Fórum](https://forum.aspose.com/c/slides/11) támogatásért.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides`.
+
+**Módosíthatok tulajdonságokat licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes jogosítvány megszerzését.
+
+**Milyen tulajdonságokat módosíthatok az Aspose.Slides használatával?**  
+Módosíthatod többek között a szerzőt, a címet, a tárgyat, a megjegyzéseket és a kezelőt.
+
+**Van-e korlátozás a feldolgozható prezentációk számára?**  
+Nincsenek inherens korlátok, de nagy kötegek esetén ügyeljen a rendszer erőforrásaira.
+
+**Hogyan oldhatom meg az Aspose.Slides problémáit?**  
+Ellenőrizze az elérési utakat, győződjön meg az érvényes licencekről, és konzultáljon a [Aspose Fórum](https://forum.aspose.com/c/slides/11) támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

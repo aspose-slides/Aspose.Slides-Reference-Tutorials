@@ -195,12 +195,14 @@ Genom att följa den här guiden har du lärt dig hur du skapar ett cirkeldiagra
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek som möjliggör skapande och manipulering av PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en testlicens eller utvärdera dess funktioner innan du köper.
-3. **Vilka andra diagramtyper kan jag skapa?**
-   - Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram, punktdiagram och mer med Aspose.Slides.
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek som möjliggör skapande och manipulering av PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en testlicens eller utvärdera dess funktioner innan du köper.
+
+**Vilka andra diagramtyper kan jag skapa?**  
+Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram, punktdiagram och mer med Aspose.Slides.
 
 ## Nyckelordsrekommendationer
 - "Aspose.Slides för Python"

@@ -131,16 +131,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar skissartade form
 Överväg sedan att utforska andra funktioner som animationer eller interaktiva element för att göra dina bilder ännu mer engagerande.
 
 ## FAQ-sektion
-1. **Vad är det huvudsakliga syftet med att använda skissartade former i presentationer?**
-   - Att lägga till ett unikt och kreativt visuellt element som fångar uppmärksamhet.
-2. **Hur ändrar jag formtypen från en rektangel till en annan form?**
-   - Använda `ShapeType` uppräkning för att specificera olika former som `ELLIPSE`, `STAR`, etc.
-3. **Kan jag även tillämpa skisseffekter på textrutor?**
-   - Ja, liknande metoder kan tillämpas på alla former eller objekt i dina bilder.
-4. **Är det möjligt att justera intensiteten på klottereffekten?**
-   - Även om direkt kontroll över intensiteten inte ges, kan experiment med linjetjocklek och färg uppnå önskade resultat.
-5. **Hur löser jag importfel för Aspose.Slides?**
-   - Se till att du har installerat biblioteket korrekt via pip och att det inte finns några stavfel i din kod.
+
+**Vad är det huvudsakliga syftet med att använda skissartade former i presentationer?**  
+Att lägga till ett unikt och kreativt visuellt element som fångar uppmärksamhet.
+
+**Hur ändrar jag formtypen från en rektangel till en annan form?**  
+Använda `ShapeType` uppräkning för att specificera olika former som `ELLIPSE`, `STAR`, etc.
+
+**Kan jag även tillämpa skisseffekter på textrutor?**  
+Ja, liknande metoder kan tillämpas på alla former eller objekt i dina bilder.
+
+**Är det möjligt att justera intensiteten på klottereffekten?**  
+Även om direkt kontroll över intensiteten inte ges, kan experiment med linjetjocklek och färg uppnå önskade resultat.
+
+**Hur löser jag importfel för Aspose.Slides?**  
+Se till att du har installerat biblioteket korrekt via pip och att det inte finns några stavfel i din kod.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

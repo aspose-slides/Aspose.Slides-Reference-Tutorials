@@ -166,20 +166,20 @@ Para explorar más a fondo lo que Aspose.Slides tiene para ofrecer, considere pr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice los comandos de instalación proporcionados a través de la CLI de .NET, el Administrador de paquetes o la interfaz de usuario del Administrador de paquetes NuGet.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice los comandos de instalación proporcionados a través de la CLI de .NET, el Administrador de paquetes o la interfaz de usuario del Administrador de paquetes NuGet.
 
-2. **¿Puedo aplicar efectos de boceto a otras formas?**
-   - Sí, el mismo método se puede aplicar a varios tipos de formas compatibles con Aspose.Slides.
+**¿Puedo aplicar efectos de boceto a otras formas?**  
+Sí, el mismo método se puede aplicar a varios tipos de formas compatibles con Aspose.Slides.
 
-3. **¿Qué formatos de archivos admite Aspose.Slides?**
-   - Admite múltiples formatos, incluidos PPTX, PDF e imágenes como PNG.
+**¿Qué formatos de archivos admite Aspose.Slides?**  
+Admite múltiples formatos, incluidos PPTX, PDF e imágenes como PNG.
 
-4. **¿Existen costos de licencia para Aspose.Slides?**
-   - Hay una prueba gratuita disponible; compre una licencia para disfrutar de funciones y usos ampliados.
+**¿Existen costos de licencia para Aspose.Slides?**  
+Hay una prueba gratuita disponible; compre una licencia para disfrutar de funciones y usos ampliados.
 
-5. **¿Puedo integrar Aspose.Slides con otras aplicaciones?**
-   - Sí, se integra bien con varios sistemas y plataformas basados en .NET.
+**¿Puedo integrar Aspose.Slides con otras aplicaciones?**  
+Sí, se integra bien con varios sistemas y plataformas basados en .NET.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

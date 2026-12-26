@@ -145,16 +145,20 @@ Next steps include exploring other chart customizations like adding labels, chan
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides in a .NET Core project?**
-   - Use the `dotnet add package` command as shown earlier to integrate it seamlessly.
-2. **Can I change colors of multiple data points at once?**
-   - Yes, loop through your data points and apply changes within that loop.
-3. **Is there a limit on how many charts I can modify in a presentation?**
-   - No inherent limit exists, but performance may vary with very large presentations.
-4. **How do I revert changes if the color doesn't look right?**
-   - Simply reload your original file and reapply necessary modifications.
-5. **What other features does Aspose.Slides offer?**
-   - It supports a wide range of functionalities including slide manipulation, text formatting, and media management.
+**How do I install Aspose.Slides in a .NET Core project?**  
+Use the `dotnet add package` command as shown earlier to integrate it seamlessly.
+
+**Can I change colors of multiple data points at once?**  
+Yes, loop through your data points and apply changes within that loop.
+
+**Is there a limit on how many charts I can modify in a presentation?**  
+No inherent limit exists, but performance may vary with very large presentations.
+
+**How do I revert changes if the color doesn't look right?**  
+Simply reload your original file and reapply necessary modifications.
+
+**What other features does Aspose.Slides offer?**  
+It supports a wide range of functionalities including slide manipulation, text formatting, and media management.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

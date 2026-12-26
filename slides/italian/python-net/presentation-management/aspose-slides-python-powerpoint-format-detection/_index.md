@@ -114,20 +114,20 @@ Prova a implementare tu stesso la soluzione ed esplora ulteriori funzionalità o
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per configurare la libreria sul tuo sistema.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per configurare la libreria sul tuo sistema.
 
-2. **Quali sono i problemi più comuni quando si accede alle informazioni di una presentazione?**
-   - Garantisce percorsi di file corretti e gestisce eccezioni come file mancanti o formati non corretti.
+**Quali sono i problemi più comuni quando si accede alle informazioni di una presentazione?**  
+Garantisce percorsi di file corretti e gestisce eccezioni come file mancanti o formati non corretti.
 
-3. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, inizia con una prova gratuita per esplorare le funzionalità di base.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, inizia con una prova gratuita per esplorare le funzionalità di base.
 
-4. **Come posso gestire in modo efficiente la memoria con file PowerPoint di grandi dimensioni?**
-   - Smaltire gli oggetti e rilasciare le risorse una volta completata l'elaborazione.
+**Come posso gestire in modo efficiente la memoria con file PowerPoint di grandi dimensioni?**  
+Smaltire gli oggetti e rilasciare le risorse una volta completata l'elaborazione.
 
-5. **Quali altri formati di file supporta Aspose.Slides?**
-   - Oltre a PPTX, supporta vari formati Microsoft Office come PPT, PDF, ecc.
+**Quali altri formati di file supporta Aspose.Slides?**  
+Oltre a PPTX, supporta vari formati Microsoft Office come PPT, PDF, ecc.
 
 ## Risorse
 

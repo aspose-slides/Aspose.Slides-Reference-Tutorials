@@ -182,7 +182,9 @@ Sonraki adımlar arasında farklı şablonlar ve veri kümeleriyle denemeler yap
 **Harekete Geçirici Mesaj**: Bu çözümü projenizde uygulamayı deneyin ve verimliliği ve doğruluğu nasıl artırdığını görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET nedir?**
-   - Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan PowerPoint sunumlarıyla programlı bir şekilde çalışmasını sağlayan bir kütüphane.
-2. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Ziyaret etmek [aspose.com'u satın al](https://purchase.aspose.com/buy) Deneme lisansı satın alma veya talep etme hakkında daha fazla bilgi edinmek için.
+
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan PowerPoint sunumlarıyla programlı bir şekilde çalışmasını sağlayan bir kütüphane.
+
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Ziyaret etmek [aspose.com'u satın al](https://purchase.aspose.com/buy) Deneme lisansı satın alma veya talep etme hakkında daha fazla bilgi edinmek için.

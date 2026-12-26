@@ -120,16 +120,21 @@ Ce guide explique comment compresser des polices intégrées avec Aspose.Slides 
 Prêt à optimiser davantage ? Expérimentez différentes présentations et rationalisez votre flux de travail.
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour la gestion des présentations PowerPoint dans les applications .NET, permettant la manipulation du contenu, des diapositives et des ressources intégrées comme les polices.
-2. **Comment la compression des polices améliore-t-elle les performances de présentation ?**
-   - En réduisant la taille du fichier, il améliore les temps de chargement et garantit la compatibilité entre les appareils avec un stockage limité.
-3. **Puis-je compresser les polices dans les fichiers PDF à l'aide d'Aspose.Slides .NET ?**
-   - Bien qu'Aspose.Slides soit destiné aux fichiers PowerPoint, pensez à Aspose.PDF pour des tâches similaires avec des documents PDF.
-4. **La compression des polices est-elle sans perte ?**
-   - Oui, la qualité des polices reste intacte ; seule leur méthode de stockage change pour réduire la taille.
-5. **Quels sont les problèmes courants lors de la compression des polices ?**
-   - Des chemins de fichiers incorrects ou des versions de bibliothèque obsolètes peuvent entraîner des erreurs. Vérifiez toujours votre configuration et assurez-vous d'avoir les dernières mises à jour.
+
+**À quoi sert Aspose.Slides .NET ?**  
+Il s'agit d'une bibliothèque puissante pour la gestion des présentations PowerPoint dans les applications .NET, permettant la manipulation du contenu, des diapositives et des ressources intégrées comme les polices.
+
+**Comment la compression des polices améliore-t-elle les performances de présentation ?**  
+En réduisant la taille du fichier, il améliore les temps de chargement et garantit la compatibilité entre les appareils avec un stockage limité.
+
+**Puis-je compresser les polices dans les fichiers PDF à l'aide d'Aspose.Slides .NET ?**  
+Bien qu'Aspose.Slides soit destiné aux fichiers PowerPoint, pensez à Aspose.PDF pour des tâches similaires avec des documents PDF.
+
+**La compression des polices est-elle sans perte ?**  
+Oui, la qualité des polices reste intacte ; seule leur méthode de stockage change pour réduire la taille.
+
+**Quels sont les problèmes courants lors de la compression des polices ?**  
+Des chemins de fichiers incorrects ou des versions de bibliothèque obsolètes peuvent entraîner des erreurs. Vérifiez toujours votre configuration et assurez-vous d'avoir les dernières mises à jour.
 
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

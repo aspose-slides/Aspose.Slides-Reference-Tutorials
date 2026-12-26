@@ -123,16 +123,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur latar belakan
 Siap untuk melangkah lebih jauh? Jelajahi fitur tambahan dan opsi penyesuaian yang tersedia dengan Aspose.Slides.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?** 
-   Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   Instal melalui NuGet Package Manager atau menggunakan .NET CLI seperti yang ditunjukkan di atas.
-3. **Bisakah saya mengatur jenis latar belakang lain selain gradien?**
-   Ya, Anda dapat menggunakan warna solid, gambar, dan pola.
-4. **Apa keuntungan menggunakan latar belakang gradien?**
-   Gradien menambahkan kedalaman dan daya tarik visual pada slide, sehingga membuatnya lebih menarik.
-5. **Di mana saya dapat menemukan dokumentasi Aspose.Slides?**
-   Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/net/) untuk panduan terperinci dan referensi API.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Slides?**  
+Instal melalui NuGet Package Manager atau menggunakan .NET CLI seperti yang ditunjukkan di atas.
+
+**Bisakah saya mengatur jenis latar belakang lain selain gradien?**  
+Ya, Anda dapat menggunakan warna solid, gambar, dan pola.
+
+**Apa keuntungan menggunakan latar belakang gradien?**  
+Gradien menambahkan kedalaman dan daya tarik visual pada slide, sehingga membuatnya lebih menarik.
+
+**Di mana saya dapat menemukan dokumentasi Aspose.Slides?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

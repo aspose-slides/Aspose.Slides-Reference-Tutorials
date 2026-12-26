@@ -167,20 +167,20 @@ I den här handledningen har vi utforskat grunderna i att konfigurera Aspose.Sli
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Java?**
-   - Följ installationsguiden med Maven, Gradle eller direkta nedladdningsalternativ som beskrivits tidigare.
-   
-2. **Kan Aspose.Slides manipulera befintliga presentationer?**
-   - Absolut! Den stöder läsning och ändring av innehåll i befintliga PPT/PPTX-filer.
+**Hur installerar jag Aspose.Slides för Java?**  
+Följ installationsguiden med Maven, Gradle eller direkta nedladdningsalternativ som beskrivits tidigare.
 
-3. **Vilka är några vanliga problem när man börjar med Aspose.Slides?**
-   - Säkerställ att beroenden är korrekt konfigurerade; kontrollera licenskraven om du stöter på begränsningar.
+**Kan Aspose.Slides manipulera befintliga presentationer?**  
+Absolut! Den stöder läsning och ändring av innehåll i befintliga PPT/PPTX-filer.
 
-4. **Hur kan jag optimera prestandan när jag använder Aspose.Slides?**
-   - Följ riktlinjerna för resursanvändning och bästa praxis som nämns i avsnittet Prestandaöverväganden.
-   
-5. **Vilka integrationer kan förbättra min användning av Aspose.Slides?**
-   - Integrera med databassystem för dynamisk innehållsgenerering eller med projektledningsverktyg för automatiserad rapportspridning.
+**Vilka är några vanliga problem när man börjar med Aspose.Slides?**  
+Säkerställ att beroenden är korrekt konfigurerade; kontrollera licenskraven om du stöter på begränsningar.
+
+**Hur kan jag optimera prestandan när jag använder Aspose.Slides?**  
+Följ riktlinjerna för resursanvändning och bästa praxis som nämns i avsnittet Prestandaöverväganden.
+
+**Vilka integrationer kan förbättra min användning av Aspose.Slides?**  
+Integrera med databassystem för dynamisk innehållsgenerering eller med projektledningsverktyg för automatiserad rapportspridning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

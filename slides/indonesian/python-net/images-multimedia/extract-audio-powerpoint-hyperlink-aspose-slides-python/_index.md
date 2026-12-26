@@ -123,16 +123,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Sl
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram.
-2. **Bisakah saya mengekstrak audio dari hyperlink mana pun dalam slide?**
-   - Hanya jika hyperlink berisi data suara.
-3. **Apakah ada biaya untuk menggunakan Aspose.Slides?**
-   - Ya, tetapi Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
-4. **Format file apa yang didukung untuk menyimpan audio yang diekstrak?**
-   - Terutama MP3; konversi mungkin diperlukan berdasarkan kebutuhan Anda.
-5. **Bisakah saya mengekstrak jenis media lain menggunakan metode ini?**
-   - Metode ini khusus untuk audio yang ditautkan melalui hyperlink.
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola berkas PowerPoint secara terprogram.
+
+**Bisakah saya mengekstrak audio dari hyperlink mana pun dalam slide?**  
+Hanya jika hyperlink berisi data suara.
+
+**Apakah ada biaya untuk menggunakan Aspose.Slides?**  
+Ya, tetapi Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
+
+**Format file apa yang didukung untuk menyimpan audio yang diekstrak?**  
+Terutama MP3; konversi mungkin diperlukan berdasarkan kebutuhan Anda.
+
+**Bisakah saya mengekstrak jenis media lain menggunakan metode ini?**  
+Metode ini khusus untuk audio yang ditautkan melalui hyperlink.
 
 ## Sumber daya
 

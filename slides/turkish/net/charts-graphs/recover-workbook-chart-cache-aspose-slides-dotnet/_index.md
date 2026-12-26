@@ -126,16 +126,21 @@ Bu kılavuzu izleyerek, .NET için Aspose.Slides'ı kullanarak grafik önbellekl
 Denemeye hazır mısınız? Bu çözümü projelerinize uygulayın ve sunum iş akışlarınızdaki farkı görün!
 
 ## SSS Bölümü
-1. **Ağ sürücülerine bağlı dosyalara bağlı çizelgelerden çalışma kitaplarını kurtarabilir miyim?**
-   - Evet, dosya yolları çalışma zamanında erişilebilir olduğu sürece.
-2. **Grafik verilerim doğru şekilde kurtarılamazsa ne olur?**
-   - Yükleme seçeneklerinizi iki kez kontrol edin ve kurtarma işleminden önce grafikteki harici referansların doğru şekilde ayarlandığından emin olun.
-3. **Bir sunumda veri kurtarabileceğim grafik sayısında bir sınır var mı?**
-   - Hayır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
-4. **Aspose.Slides, PowerPoint dosyalarının farklı sürümlerini nasıl işler?**
-   - Çeşitli sürümler arasında uyumluluğu garanti altına alarak geniş bir format yelpazesini destekler.
-5. **Bu özelliği Excel grafiklerinin yanı sıra diğer grafik türleriyle de kullanabilir miyim?**
-   - Öncelikle Excel bağlantılı veriler için tasarlanmıştır, ancak diğer grafik türlerine ilişkin destek için belgeleri kontrol edin.
+
+**Ağ sürücülerine bağlı dosyalara bağlı çizelgelerden çalışma kitaplarını kurtarabilir miyim?**  
+Evet, dosya yolları çalışma zamanında erişilebilir olduğu sürece.
+
+**Grafik verilerim doğru şekilde kurtarılamazsa ne olur?**  
+Yükleme seçeneklerinizi iki kez kontrol edin ve kurtarma işleminden önce grafikteki harici referansların doğru şekilde ayarlandığından emin olun.
+
+**Bir sunumda veri kurtarabileceğim grafik sayısında bir sınır var mı?**  
+Hayır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**Aspose.Slides, PowerPoint dosyalarının farklı sürümlerini nasıl işler?**  
+Çeşitli sürümler arasında uyumluluğu garanti altına alarak geniş bir format yelpazesini destekler.
+
+**Bu özelliği Excel grafiklerinin yanı sıra diğer grafik türleriyle de kullanabilir miyim?**  
+Öncelikle Excel bağlantılı veriler için tasarlanmıştır, ancak diğer grafik türlerine ilişkin destek için belgeleri kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

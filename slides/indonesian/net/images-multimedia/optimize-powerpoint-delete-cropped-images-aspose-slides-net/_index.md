@@ -135,16 +135,20 @@ Anda kini telah mempelajari cara menghapus area gambar yang dipotong dari presen
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka lengkap untuk mengelola file PowerPoint secara terprogram dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, Anda dapat mengunduh uji coba gratis untuk menguji fitur-fiturnya, tetapi akan disertakan tanda air pada berkas keluaran.
-3. **Bagaimana cara menghapus tanda air dari presentasi saya?**
-   - Beli atau dapatkan lisensi sementara untuk penggunaan komersial yang menghilangkan tanda air.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Ya, ini mendukung berbagai versi .NET; periksa dokumentasi resmi untuk spesifikasinya.
-5. **Apa yang harus saya lakukan jika `DeletePictureCroppedAreas` mengembalikan null?**
-   - Pastikan bentuknya valid `IPictureFrame` dan ada area yang dipotong untuk dihapus.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka lengkap untuk mengelola file PowerPoint secara terprogram dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, Anda dapat mengunduh uji coba gratis untuk menguji fitur-fiturnya, tetapi akan disertakan tanda air pada berkas keluaran.
+
+**Bagaimana cara menghapus tanda air dari presentasi saya?**  
+Beli atau dapatkan lisensi sementara untuk penggunaan komersial yang menghilangkan tanda air.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai versi .NET; periksa dokumentasi resmi untuk spesifikasinya.
+
+**Apa yang harus saya lakukan jika `DeletePictureCroppedAreas` mengembalikan null?**  
+Pastikan bentuknya valid `IPictureFrame` dan ada area yang dipotong untuk dihapus.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

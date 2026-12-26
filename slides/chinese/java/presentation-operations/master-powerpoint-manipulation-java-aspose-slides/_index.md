@@ -195,17 +195,17 @@ pres.save(outputDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Java？**  
-   一个库，使开发人员能够使用 Java 创建、操作和保存 PowerPoint 演示文稿，而无需 Microsoft Office。
-   
-2. **我可以将 Aspose.Slides 与任何版本的 JDK 一起使用吗？**  
-   本指南使用 JDK16；但是，您可以检查 [Aspose 文档](https://docs.aspose.com/slides/java/) 为了与其他版本兼容。
+**什么是 Aspose.Slides for Java？**  
+一个库，使开发人员能够使用 Java 创建、操作和保存 PowerPoint 演示文稿，而无需 Microsoft Office。
 
-3. **使用 Aspose.Slides 需要许可证吗？**  
-   是的，需要许可证才能使用完整功能。您可以先免费试用，也可以申请临时许可证进行测试。
+**我可以将 Aspose.Slides 与任何版本的 JDK 一起使用吗？**  
+本指南使用 JDK16；但是，您可以检查 [Aspose 文档](https://docs.aspose.com/slides/java/) 为了与其他版本兼容。
 
-4. **处理演示文稿时如何处理异常？**  
-   使用 Java 的 try-catch 块来管理文件操作和演示操作期间的潜在错误。
+**使用 Aspose.Slides 需要许可证吗？**  
+是的，需要许可证才能使用完整功能。您可以先免费试用，也可以申请临时许可证进行测试。
 
-5. **Aspose.Slides 可以集成到现有应用程序中吗？**  
-   是的，它可以轻松地与各种 Java 应用程序集成，增强 PowerPoint 自动化功能。
+**处理演示文稿时如何处理异常？**  
+使用 Java 的 try-catch 块来管理文件操作和演示操作期间的潜在错误。
+
+**Aspose.Slides 可以集成到现有应用程序中吗？**  
+是的，它可以轻松地与各种 Java 应用程序集成，增强 PowerPoint 自动化功能。

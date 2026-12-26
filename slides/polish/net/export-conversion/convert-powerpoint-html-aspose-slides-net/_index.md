@@ -129,16 +129,21 @@ Postępując zgodnie z tym przewodnikiem, możesz teraz konwertować prezentacje
 - Zintegruj przekonwertowane prezentacje z istniejącymi systemami.
 
 ## Sekcja FAQ
-1. **Jak rozwiązywać problemy ze ścieżką pliku?**
-   - Upewnij się, że ścieżki są poprawne i dostępne z poziomu środowiska wykonawczego Twojej aplikacji.
-2. **Co zrobić, jeśli mój plik HTML nie zawiera notatek?**
-   - Zweryfikować `htmlOpt.HtmlFormatter` ma zawierać strukturę dokumentu z notatkami.
-3. **Czy mogę konwertować prezentacje hurtowo?**
-   - Tak, dla zwiększenia wydajności należy stosować pętlę lub przetwarzanie wsadowe.
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna; długotrwałe użytkowanie wymaga zakupu licencji lub nabycia licencji tymczasowej.
-5. **Jakie są najczęstsze problemy z wydajnością w przypadku dużych prezentacji?**
-   - Zarządzanie pamięcią i czasem przetwarzania mogą być trudne; należy zoptymalizować zasoby i rozważyć zastosowanie metod asynchronicznych.
+
+**Jak rozwiązywać problemy ze ścieżką pliku?**  
+Upewnij się, że ścieżki są poprawne i dostępne z poziomu środowiska wykonawczego Twojej aplikacji.
+
+**Co zrobić, jeśli mój plik HTML nie zawiera notatek?**  
+Zweryfikować `htmlOpt.HtmlFormatter` ma zawierać strukturę dokumentu z notatkami.
+
+**Czy mogę konwertować prezentacje hurtowo?**  
+Tak, dla zwiększenia wydajności należy stosować pętlę lub przetwarzanie wsadowe.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna; długotrwałe użytkowanie wymaga zakupu licencji lub nabycia licencji tymczasowej.
+
+**Jakie są najczęstsze problemy z wydajnością w przypadku dużych prezentacji?**  
+Zarządzanie pamięcią i czasem przetwarzania mogą być trudne; należy zoptymalizować zasoby i rozważyć zastosowanie metod asynchronicznych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -127,16 +127,21 @@ Hemos explicado cómo crear y dar formato a tablas en presentaciones de PowerPoi
 **Próximos pasos**:Intente implementar opciones de formato de tabla adicionales o explore la integración de Aspose.Slides con otros sistemas como bases de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo personalizo los colores del borde de forma dinámica?**
-   - Usar `Color.FromArgb()` para establecer límites según la entrada del usuario o las condiciones de los datos.
-2. **¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**
-   - Sí, administrando recursos y utilizando las mejores prácticas para la gestión de memoria.
-3. **¿Cuáles son las alternativas a Aspose.Slides para .NET para la automatización de PowerPoint?**
-   - Las bibliotecas como OpenXML SDK ofrecen funcionalidades similares pero requieren un manejo más manual.
-4. **¿Cómo aplico diferentes estilos a celdas específicas?**
-   - Utilice la lógica condicional dentro de su bucle para establecer propiedades según el contenido o la posición de la celda.
-5. **¿Es posible exportar estas presentaciones a PDF?**
-   - Sí, Aspose.Slides proporciona métodos para convertir archivos de PowerPoint al formato PDF.
+
+**¿Cómo personalizo los colores del borde de forma dinámica?**  
+Usar `Color.FromArgb()` para establecer límites según la entrada del usuario o las condiciones de los datos.
+
+**¿Puede Aspose.Slides gestionar presentaciones grandes de manera eficiente?**  
+Sí, administrando recursos y utilizando las mejores prácticas para la gestión de memoria.
+
+**¿Cuáles son las alternativas a Aspose.Slides para .NET para la automatización de PowerPoint?**  
+Las bibliotecas como OpenXML SDK ofrecen funcionalidades similares pero requieren un manejo más manual.
+
+**¿Cómo aplico diferentes estilos a celdas específicas?**  
+Utilice la lógica condicional dentro de su bucle para establecer propiedades según el contenido o la posición de la celda.
+
+**¿Es posible exportar estas presentaciones a PDF?**  
+Sí, Aspose.Slides proporciona métodos para convertir archivos de PowerPoint al formato PDF.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

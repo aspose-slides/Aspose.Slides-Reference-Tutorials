@@ -107,16 +107,21 @@ def create_bounds_shape_thumbnail():
 準備好開始了嗎？立即嘗試一下，看看如何增強您的 PowerPoint 簡報！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 用於以程式設計方式建立、修改和轉換 PowerPoint 檔案的庫。
-2. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以從免費試用或臨時許可證開始探索其功能。
-3. **如何處理簡報中的多張投影片？**
-   - 迭代 `presentation.slides` 並相應地應用縮圖生成邏輯。
-4. **支援保存縮圖哪些格式？**
-   - Aspose.Slides 支援各種圖片格式，如 PNG、JPEG 等。
-5. **我可以自訂縮圖的比例嗎？**
-   - 是的，調整寬度和高度參數 `get_image(...)` 更改縮圖大小。
+
+**什麼是 Aspose.Slides for Python？**  
+用於以程式設計方式建立、修改和轉換 PowerPoint 檔案的庫。
+
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以從免費試用或臨時許可證開始探索其功能。
+
+**如何處理簡報中的多張投影片？**  
+迭代 `presentation.slides` 並相應地應用縮圖生成邏輯。
+
+**支援保存縮圖哪些格式？**  
+Aspose.Slides 支援各種圖片格式，如 PNG、JPEG 等。
+
+**我可以自訂縮圖的比例嗎？**  
+是的，調整寬度和高度參數 `get_image(...)` 更改縮圖大小。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

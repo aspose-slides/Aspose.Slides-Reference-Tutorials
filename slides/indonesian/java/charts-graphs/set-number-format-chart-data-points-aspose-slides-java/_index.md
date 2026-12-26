@@ -185,20 +185,20 @@ Siap untuk menyelami lebih dalam? Lihat sumber daya lainnya:
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat, mengedit, dan mengonversi presentasi secara terprogram.
+**Untuk apa Aspose.Slides for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, mengedit, dan mengonversi presentasi secara terprogram.
 
-2. **Bagaimana cara menangani kumpulan data besar dalam bagan?**
-   - Pertimbangkan untuk mengoptimalkan struktur data dan membatasi jumlah seri atau titik untuk meningkatkan kinerja.
+**Bagaimana cara menangani kumpulan data besar dalam bagan?**  
+Pertimbangkan untuk mengoptimalkan struktur data dan membatasi jumlah seri atau titik untuk meningkatkan kinerja.
 
-3. **Bisakah saya menggunakan Aspose.Slides dengan pustaka Java lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan pustaka seperti Apache POI untuk menangani dokumen Office.
+**Bisakah saya menggunakan Aspose.Slides dengan pustaka Java lainnya?**  
+Ya, ini terintegrasi dengan baik dengan pustaka seperti Apache POI untuk menangani dokumen Office.
 
-4. **Apa saja masalah umum saat memformat nomor bagan?**
-   - Pastikan Anda menggunakan kode format yang benar; lihat dokumentasi Aspose untuk detailnya.
+**Apa saja masalah umum saat memformat nomor bagan?**  
+Pastikan Anda menggunakan kode format yang benar; lihat dokumentasi Aspose untuk detailnya.
 
-5. **Bagaimana cara memecahkan masalah kesalahan penyimpanan file di Aspose.Slides?**
-   - Verifikasi izin direktori dan pastikan jalur ditentukan dengan benar.
+**Bagaimana cara memecahkan masalah kesalahan penyimpanan file di Aspose.Slides?**  
+Verifikasi izin direktori dan pastikan jalur ditentukan dengan benar.
 
 ## Sumber daya
 

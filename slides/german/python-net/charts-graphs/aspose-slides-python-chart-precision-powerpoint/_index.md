@@ -91,16 +91,22 @@ Sie beherrschen die präzise Erstellung und Formatierung von Diagrammen mit Aspo
 - Entdecken Sie zusätzliche Formatierungsoptionen, die in Aspose.Slides verfügbar sind.
 Bereit zum Ausprobieren? Setzen Sie diese Techniken in Ihrer nächsten Präsentation ein und erleben Sie, wie Ihre Daten zum Leben erwachen!
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden Sie den Befehl: `pip install aspose.slides`.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, mit Einschränkungen. Für erweiterte Funktionen können Sie eine temporäre oder Volllizenz erwerben.
-3. **Welche Diagrammtypen werden unterstützt?**
-   - Verschiedene Typen, darunter Linien-, Balken-, Kreisdiagramme und mehr.
-4. **Wie formatiere ich Zahlen in meinen Diagrammen?**
-   - Verwenden Sie die `number_format_of_values` Attribut zum Festlegen der Genauigkeit.
-5. **Ist Aspose.Slides für große Präsentationen geeignet?**
-   - Ja, es ist auf Effizienz auch bei umfangreichen Daten ausgelegt.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden Sie den Befehl: `pip install aspose.slides`.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, mit Einschränkungen. Für erweiterte Funktionen können Sie eine temporäre oder Volllizenz erwerben.
+
+**Welche Diagrammtypen werden unterstützt?**  
+Verschiedene Typen, darunter Linien-, Balken-, Kreisdiagramme und mehr.
+
+**Wie formatiere ich Zahlen in meinen Diagrammen?**  
+Verwenden Sie die `number_format_of_values` Attribut zum Festlegen der Genauigkeit.
+
+**Ist Aspose.Slides für große Präsentationen geeignet?**  
+Ja, es ist auf Effizienz auch bei umfangreichen Daten ausgelegt.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Herunterladen](https://releases.aspose.com/slides/python-net/)

@@ -141,16 +141,21 @@ presentation.save(
 尝试在下一个演示项目中实施这些技术！
 
 ## 常见问题解答部分
-1. **我可以将圆角边框应用于所有图表类型吗？**
-   - 是的， `has_rounded_corners` 属性适用于 Aspose.Slides 支持的各种图表类型。
-2. **如果我的图表没有按预期显示圆角怎么办？**
-   - 确保您已正确设置线条格式并且您的 Aspose.Slides 版本支持此功能。
-3. **如何将 Aspose.Slides 集成到现有的 Python 项目中？**
-   - 通过 pip 安装并将其导入到您的项目文件中以开始利用其功能。
-4. **在生产中使用 Aspose.Slides 是否需要许可证？**
-   - 虽然您可以在试用模式下使用该库，但建议购买或临时许可证以获得不受限制的完整功能。
-5. **Aspose.Slides 中图表有哪些高级自定义选项？**
-   - 探索类似属性 `fill_format` 和 `line_format` 实现超越圆形边框的更深层次的定制。
+
+**我可以将圆角边框应用于所有图表类型吗？**  
+是的， `has_rounded_corners` 属性适用于 Aspose.Slides 支持的各种图表类型。
+
+**如果我的图表没有按预期显示圆角怎么办？**  
+确保您已正确设置线条格式并且您的 Aspose.Slides 版本支持此功能。
+
+**如何将 Aspose.Slides 集成到现有的 Python 项目中？**  
+通过 pip 安装并将其导入到您的项目文件中以开始利用其功能。
+
+**在生产中使用 Aspose.Slides 是否需要许可证？**  
+虽然您可以在试用模式下使用该库，但建议购买或临时许可证以获得不受限制的完整功能。
+
+**Aspose.Slides 中图表有哪些高级自定义选项？**  
+探索类似属性 `fill_format` 和 `line_format` 实现超越圆形边框的更深层次的定制。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/python-net/)

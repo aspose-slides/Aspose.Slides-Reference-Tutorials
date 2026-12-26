@@ -192,5 +192,5 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bir sonraki proje
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve üzerinde değişiklik yapmalarına olanak tanıyan bir kütüphanedir.
+**Aspose.Slides for .NET nedir?**  
+Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve üzerinde değişiklik yapmalarına olanak tanıyan bir kütüphanedir.

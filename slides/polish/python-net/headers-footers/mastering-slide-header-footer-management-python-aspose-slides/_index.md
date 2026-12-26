@@ -173,5 +173,6 @@ W tym samouczku przyjrzeliśmy się, jak Aspose.Slides for Python upraszcza zarz
 Eksperymentuj z innymi funkcjami Aspose.Slides, aby jeszcze bardziej dostosować swoje prezentacje. Rozważ zintegrowanie go z istniejącymi przepływami pracy lub projektami, aby uzyskać bardziej zautomatyzowane i wydajne zarządzanie prezentacjami.
 
 ## Sekcja FAQ (H2)
-1. **Jak ustawić niestandardowy tekst stopki?**
-   - Użyj `set_footer_and_child_footers_text` metodę z żądanym tekstem jako parametrem.
+
+**Jak ustawić niestandardowy tekst stopki?**  
+Użyj `set_footer_and_child_footers_text` metodę z żądanym tekstem jako parametrem.

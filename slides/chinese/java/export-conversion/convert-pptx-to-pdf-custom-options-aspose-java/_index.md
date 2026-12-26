@@ -154,20 +154,21 @@ Aspose.Slides Java 的转换功能可以在各种场景中利用：
 准备好亲自尝试了吗？首先下载库并按照上面概述的步骤设置你的项目！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for Java 用于什么？**
-   - Aspose.Slides for Java 允许开发人员在 Java 应用程序中创建、修改、转换和操作 PowerPoint 演示文稿，而无需 Microsoft Office。
 
-2. **如何在转换过程中自定义 JPEG 质量？**
-   - 使用 `pdfOptions.setJpegQuality((byte) desiredQuality);` 在哪里 `desiredQuality` 是一个字节值，代表您喜欢的质量级别（0-100）。
+**Aspose.Slides for Java 用于什么？**  
+Aspose.Slides for Java 允许开发人员在 Java 应用程序中创建、修改、转换和操作 PowerPoint 演示文稿，而无需 Microsoft Office。
 
-3. **我可以使用 Aspose.Slides for Java 将其他格式转换为 PDF 吗？**
-   - 虽然主要关注 PowerPoint 文件，但 Aspose.Slides 也支持从其他演示格式（如 ODP 和 PPSX）转换为 PDF。
+**如何在转换过程中自定义 JPEG 质量？**  
+使用 `pdfOptions.setJpegQuality((byte) desiredQuality);` 在哪里 `desiredQuality` 是一个字节值，代表您喜欢的质量级别（0-100）。
 
-4. **有没有办法为输出 PDF 设置特定的合规级别？**
-   - 是的，使用 `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` 在哪里 `PDF_VERSION` 是可用的 PdfCompliance 常量之一。
+**我可以使用 Aspose.Slides for Java 将其他格式转换为 PDF 吗？**  
+虽然主要关注 PowerPoint 文件，但 Aspose.Slides 也支持从其他演示格式（如 ODP 和 PPSX）转换为 PDF。
 
-5. **如果我转换的 PDF 有评估水印怎么办？**
-   - 确保您已根据 Aspose 的许可文档为您的应用程序应用了有效的许可证。
+**有没有办法为输出 PDF 设置特定的合规级别？**  
+是的，使用 `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` 在哪里 `PDF_VERSION` 是可用的 PdfCompliance 常量之一。
+
+**如果我转换的 PDF 有评估水印怎么办？**  
+确保您已根据 Aspose 的许可文档为您的应用程序应用了有效的许可证。
 
 ## 资源
 - **文档**： [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)

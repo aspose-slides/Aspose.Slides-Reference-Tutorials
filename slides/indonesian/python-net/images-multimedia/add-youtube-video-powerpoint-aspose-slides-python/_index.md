@@ -145,20 +145,20 @@ Jelajahi fitur-fitur tambahan Aspose.Slides untuk lebih menyesuaikan dan mengoto
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan kompatibilitas video di PowerPoint?** 
-   Pastikan tautan YouTube yang disematkan sudah benar, dan uji pemutaran di PowerPoint setelah penyematan.
+**Bagaimana cara memastikan kompatibilitas video di PowerPoint?**  
+Pastikan tautan YouTube yang disematkan sudah benar, dan uji pemutaran di PowerPoint setelah penyematan.
 
-2. **Bisakah saya menambahkan video dari sumber selain YouTube?**
-   Ya, Anda dapat menyematkan video dari sumber mana pun dengan menyesuaikan format URL sebagaimana mestinya.
+**Bisakah saya menambahkan video dari sumber selain YouTube?**  
+Ya, Anda dapat menyematkan video dari sumber mana pun dengan menyesuaikan format URL sebagaimana mestinya.
 
-3. **Apa saja masalah umum saat menyematkan bingkai video?**
-   Masalah umum mencakup URL yang salah atau pembatasan jaringan yang memblokir akses video.
+**Apa saja masalah umum saat menyematkan bingkai video?**  
+Masalah umum mencakup URL yang salah atau pembatasan jaringan yang memblokir akses video.
 
-4. **Bagaimana cara memecahkan masalah kesalahan pemuatan gambar mini?**
-   Verifikasi bahwa tautan YouTube dan URI gambar mini sudah benar, dan periksa koneksi internet Anda.
+**Bagaimana cara memecahkan masalah kesalahan pemuatan gambar mini?**  
+Verifikasi bahwa tautan YouTube dan URI gambar mini sudah benar, dan periksa koneksi internet Anda.
 
-5. **Apakah Aspose.Slides gratis digunakan untuk semua fitur?**
-   Meskipun uji coba gratis tersedia, beberapa fitur lanjutan memerlukan pembelian lisensi.
+**Apakah Aspose.Slides gratis digunakan untuk semua fitur?**  
+Meskipun uji coba gratis tersedia, beberapa fitur lanjutan memerlukan pembelian lisensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -166,16 +166,21 @@ Opanowałeś już kontrolowanie adnotacji atramentowych podczas eksportu PDF za 
 Gotowy wdrożyć te rozwiązania w swoich projektach? Wypróbuj i zobacz, jak przekształcą Twój proces zarządzania dokumentami!
 
 ## Sekcja FAQ
-1. **Jak ukryć adnotacje atramentowe podczas eksportowania do pliku PDF za pomocą Aspose.Slides dla platformy .NET?**
-   - Ustawić `HideInk` do prawdy w `PdfOptions`.
-2. **Czy mogę skonfigurować ustawienia operacji rastrowych dla obiektów atramentowych w Aspose.Slides?**
-   - Tak, użyj `InterpretMaskOpAsOpacity` nieruchomość w `InkOptions`.
-3. **Jakie typowe problemy występują podczas eksportowania prezentacji za pomocą Aspose.Slides?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieoptymalne wykorzystanie zasobów.
-4. **Jak skutecznie zarządzać pamięcią podczas korzystania z Aspose.Slides dla .NET?**
-   - Wykorzystaj `using` oświadczenie mające na celu zapewnienie właściwej utylizacji obiektów.
-5. **Gdzie mogę znaleźć więcej informacji o licencjonowaniu Aspose.Slides?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby zobaczyć szczegółowe opcje licencjonowania.
+
+**Jak ukryć adnotacje atramentowe podczas eksportowania do pliku PDF za pomocą Aspose.Slides dla platformy .NET?**  
+Ustawić `HideInk` do prawdy w `PdfOptions`.
+
+**Czy mogę skonfigurować ustawienia operacji rastrowych dla obiektów atramentowych w Aspose.Slides?**  
+Tak, użyj `InterpretMaskOpAsOpacity` nieruchomość w `InkOptions`.
+
+**Jakie typowe problemy występują podczas eksportowania prezentacji za pomocą Aspose.Slides?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieoptymalne wykorzystanie zasobów.
+
+**Jak skutecznie zarządzać pamięcią podczas korzystania z Aspose.Slides dla .NET?**  
+Wykorzystaj `using` oświadczenie mające na celu zapewnienie właściwej utylizacji obiektów.
+
+**Gdzie mogę znaleźć więcej informacji o licencjonowaniu Aspose.Slides?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby zobaczyć szczegółowe opcje licencjonowania.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/slides/net/

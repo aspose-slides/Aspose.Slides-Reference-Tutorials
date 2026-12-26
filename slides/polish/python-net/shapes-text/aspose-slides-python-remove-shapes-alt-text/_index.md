@@ -128,16 +128,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak usuwać kształty ze slajdów p
 
 ## Sekcja FAQ
 
-1. **Czym jest tekst alternatywny w programie PowerPoint?**
-   - Tekst alternatywny służy jako opis kształtów, umożliwiając ich identyfikację i manipulowanie za pomocą skryptów.
-2. **Czy mogę usunąć wiele kształtów z tym samym tekstem alternatywnym na raz?**
-   - Tak, przeglądanie listy kształtów pozwala na wskazanie wszystkich pasujących elementów do usunięcia.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez prawidłową utylizację obiektów i przetwarzanie slajdów partiami, jeśli to konieczne.
-4. **Czy można modyfikować inne właściwości kształtu za pomocą Aspose.Slides?**
-   - Oczywiście, biblioteka oferuje szeroką funkcjonalność umożliwiającą modyfikację różnych atrybutów kształtów.
-5. **Jakie są najczęstsze błędy popełniane przy usuwaniu kształtów?**
-   - Do typowych problemów zalicza się nieprawidłowe dopasowywanie tekstu alternatywnego oraz próby wykonywania operacji na usuniętych prezentacjach.
+**Czym jest tekst alternatywny w programie PowerPoint?**  
+Tekst alternatywny służy jako opis kształtów, umożliwiając ich identyfikację i manipulowanie za pomocą skryptów.
+
+**Czy mogę usunąć wiele kształtów z tym samym tekstem alternatywnym na raz?**  
+Tak, przeglądanie listy kształtów pozwala na wskazanie wszystkich pasujących elementów do usunięcia.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj wykorzystanie pamięci poprzez prawidłową utylizację obiektów i przetwarzanie slajdów partiami, jeśli to konieczne.
+
+**Czy można modyfikować inne właściwości kształtu za pomocą Aspose.Slides?**  
+Oczywiście, biblioteka oferuje szeroką funkcjonalność umożliwiającą modyfikację różnych atrybutów kształtów.
+
+**Jakie są najczęstsze błędy popełniane przy usuwaniu kształtów?**  
+Do typowych problemów zalicza się nieprawidłowe dopasowywanie tekstu alternatywnego oraz próby wykonywania operacji na usuniętych prezentacjach.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

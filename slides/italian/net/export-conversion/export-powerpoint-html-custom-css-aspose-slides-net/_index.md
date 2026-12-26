@@ -132,16 +132,21 @@ Ora dovresti aver capito come esportare le presentazioni di PowerPoint in HTML c
 Perché non provi a trasformare le tue presentazioni oggi stesso?
 
 ## Sezione FAQ
-1. **Qual è il modo migliore per ottimizzare le prestazioni durante l'esportazione di presentazioni di grandi dimensioni?**
-   - Ottimizza i CSS, gestisci in modo efficace l'utilizzo della memoria e prendi in considerazione l'elaborazione in batch per aumentare l'efficienza.
-2. **Come posso risolvere i problemi relativi al CSS personalizzato che non viene applicato correttamente?**
-   - Controlla la presenza di errori di sintassi nel file CSS e assicurati che i percorsi siano correttamente referenziati.
-3. **Posso applicare stili diversi alle singole diapositive?**
-   - Sì, gestisci stili di diapositiva specifici regolando `CustomHeaderAndFontsController` impostazioni.
-4. **È possibile esportare le presentazioni in formato PDF anziché HTML?**
-   - Assolutamente sì! Aspose.Slides supporta l'esportazione in vari formati, incluso il PDF.
-5. **Come posso gestire le licenze per un progetto commerciale utilizzando Aspose.Slides?**
-   - Se si pianifica un'implementazione commerciale, si consiglia di acquistare una licenza completa o di richiedere una licenza temporanea per una valutazione estesa.
+
+**Qual è il modo migliore per ottimizzare le prestazioni durante l'esportazione di presentazioni di grandi dimensioni?**  
+Ottimizza i CSS, gestisci in modo efficace l'utilizzo della memoria e prendi in considerazione l'elaborazione in batch per aumentare l'efficienza.
+
+**Come posso risolvere i problemi relativi al CSS personalizzato che non viene applicato correttamente?**  
+Controlla la presenza di errori di sintassi nel file CSS e assicurati che i percorsi siano correttamente referenziati.
+
+**Posso applicare stili diversi alle singole diapositive?**  
+Sì, gestisci stili di diapositiva specifici regolando `CustomHeaderAndFontsController` impostazioni.
+
+**È possibile esportare le presentazioni in formato PDF anziché HTML?**  
+Assolutamente sì! Aspose.Slides supporta l'esportazione in vari formati, incluso il PDF.
+
+**Come posso gestire le licenze per un progetto commerciale utilizzando Aspose.Slides?**  
+Se si pianifica un'implementazione commerciale, si consiglia di acquistare una licenza completa o di richiedere una licenza temporanea per una valutazione estesa.
 
 ## Risorse
 - [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

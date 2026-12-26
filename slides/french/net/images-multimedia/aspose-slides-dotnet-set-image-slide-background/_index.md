@@ -156,16 +156,20 @@ Prêt à donner une nouvelle dimension à vos présentations ? Essayez cette so
 
 ## Section FAQ
 
-1. **Puis-je utiliser des images de n’importe quel format comme arrière-plan ?**
-   - Oui, les formats courants tels que JPG et PNG sont pris en charge.
-2. **Existe-t-il une limite de taille d'image pour les arrière-plans ?**
-   - Bien qu'il n'y ait pas de limite stricte, les images plus grandes peuvent ralentir votre présentation.
-3. **Comment gérer plusieurs diapositives avec le même arrière-plan ?**
-   - Parcourez chaque diapositive de votre présentation et appliquez les mêmes paramètres.
-4. **Puis-je modifier le mode de remplissage de l'image d'arrière-plan ?**
-   - Oui, les options incluent `Stretch`, `Tile`, et `Center`.
-5. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   - Votre capacité à enregistrer des présentations peut être limitée ; renouvelez ou demandez une licence temporaire.
+**Puis-je utiliser des images de n’importe quel format comme arrière-plan ?**  
+Oui, les formats courants tels que JPG et PNG sont pris en charge.
+
+**Existe-t-il une limite de taille d'image pour les arrière-plans ?**  
+Bien qu'il n'y ait pas de limite stricte, les images plus grandes peuvent ralentir votre présentation.
+
+**Comment gérer plusieurs diapositives avec le même arrière-plan ?**  
+Parcourez chaque diapositive de votre présentation et appliquez les mêmes paramètres.
+
+**Puis-je modifier le mode de remplissage de l'image d'arrière-plan ?**  
+Oui, les options incluent `Stretch`, `Tile`, et `Center`.
+
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Votre capacité à enregistrer des présentations peut être limitée ; renouvelez ou demandez une licence temporaire.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

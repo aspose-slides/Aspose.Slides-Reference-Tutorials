@@ -146,20 +146,20 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfan
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen der Bibliothek zu bewerten.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen der Bibliothek zu bewerten.
 
-2. **Wie gehe ich mit verschiedenen SmartArt-Layouts um?**
-   - Verwenden Sie bedingte Prüfungen auf `smartArt.Layout` um verschiedene Layouttypen entsprechend zu verarbeiten.
+**Wie gehe ich mit verschiedenen SmartArt-Layouts um?**  
+Verwenden Sie bedingte Prüfungen auf `smartArt.Layout` um verschiedene Layouttypen entsprechend zu verarbeiten.
 
-3. **Was soll ich tun, wenn meine Präsentation nicht geladen werden kann?**
-   - Überprüfen Sie, ob Ihr Dateipfad korrekt ist, und prüfen Sie, ob Probleme mit den Zugriffsberechtigungen vorliegen.
+**Was soll ich tun, wenn meine Präsentation nicht geladen werden kann?**  
+Überprüfen Sie, ob Ihr Dateipfad korrekt ist, und prüfen Sie, ob Probleme mit den Zugriffsberechtigungen vorliegen.
 
-4. **Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**
-   - Es unterstützt eine Vielzahl von PowerPoint-Formaten. Überprüfen Sie jedoch immer die Kompatibilität mit der neuesten Version.
+**Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**  
+Es unterstützt eine Vielzahl von PowerPoint-Formaten. Überprüfen Sie jedoch immer die Kompatibilität mit der neuesten Version.
 
-5. **Wie optimiere ich die Leistung bei der Verarbeitung großer Dateien?**
-   - Konzentrieren Sie sich auf die erforderlichen Folien und Formen, verwalten Sie die Ressourcen sorgfältig und berücksichtigen Sie asynchrone Vorgänge.
+**Wie optimiere ich die Leistung bei der Verarbeitung großer Dateien?**  
+Konzentrieren Sie sich auf die erforderlichen Folien und Formen, verwalten Sie die Ressourcen sorgfältig und berücksichtigen Sie asynchrone Vorgänge.
 
 ## Ressourcen
 

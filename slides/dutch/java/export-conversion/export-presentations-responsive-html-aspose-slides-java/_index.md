@@ -146,20 +146,20 @@ Om uw implementatie verder te verbeteren, kunt u de aanvullende aanpassingsoptie
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek waarmee u PowerPoint-bestanden kunt bewerken en converteren binnen Java-toepassingen.
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek waarmee u PowerPoint-bestanden kunt bewerken en converteren binnen Java-toepassingen.
 
-2. **Hoe maak ik mijn geëxporteerde HTML responsief?**
-   - Door het instellen `setSvgResponsiveLayout(true)` in jouw `HtmlOptions` object, zodat SVG-elementen op verschillende apparaten worden aangepast.
+**Hoe maak ik mijn geëxporteerde HTML responsief?**  
+Door het instellen `setSvgResponsiveLayout(true)` in jouw `HtmlOptions` object, zodat SVG-elementen op verschillende apparaten worden aangepast.
 
-3. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanvragen voor volledige toegang tot de functies.
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanvragen voor volledige toegang tot de functies.
 
-4. **Wat is de beste manier om resources in Java te beheren met Aspose.Slides?**
-   - Gooi het altijd weg `Presentation` objecten na gebruik om systeembronnen vrij te geven.
+**Wat is de beste manier om resources in Java te beheren met Aspose.Slides?**  
+Gooi het altijd weg `Presentation` objecten na gebruik om systeembronnen vrij te geven.
 
-5. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer mediabestanden, overweeg om ze in meerdere HTML-exporten te splitsen en maak gebruik van efficiënt geheugenbeheer.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer mediabestanden, overweeg om ze in meerdere HTML-exporten te splitsen en maak gebruik van efficiënt geheugenbeheer.
 
 ## Bronnen
 

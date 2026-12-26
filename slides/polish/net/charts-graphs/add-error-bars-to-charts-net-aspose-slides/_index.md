@@ -134,16 +134,21 @@ W tym samouczku przyjrzeliśmy się sposobowi dodawania pasków błędów do wyk
 - Zintegruj tę funkcjonalność z większymi projektami, aby dynamicznie udoskonalić prezentacje danych.
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for .NET?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
-2. **Jak stosować różne typy pasków błędów?**
-   - Możesz ustawić `ValueType` na Stałą lub Procentową, w zależności od wymagań dotyczących danych.
-3. **Czy mogę dodać słupki błędów do wszystkich typów wykresów w Aspose.Slides?**
-   - Słupki błędów są zazwyczaj obsługiwane przez wykresy liniowe, punktowe i bąbelkowe.
-4. **Co mam zrobić, jeśli paski błędów się nie wyświetlają?**
-   - Upewnij się, że `IsVisible` jest ustawiony na true i sprawdź ścieżkę danych serii.
-5. **Gdzie mogę uzyskać pomoc w rozwiązaniu problemów z Aspose.Slides?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+
+**Do czego służy Aspose.Slides for .NET?**  
+To potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
+
+**Jak stosować różne typy pasków błędów?**  
+Możesz ustawić `ValueType` na Stałą lub Procentową, w zależności od wymagań dotyczących danych.
+
+**Czy mogę dodać słupki błędów do wszystkich typów wykresów w Aspose.Slides?**  
+Słupki błędów są zazwyczaj obsługiwane przez wykresy liniowe, punktowe i bąbelkowe.
+
+**Co mam zrobić, jeśli paski błędów się nie wyświetlają?**  
+Upewnij się, że `IsVisible` jest ustawiony na true i sprawdź ścieżkę danych serii.
+
+**Gdzie mogę uzyskać pomoc w rozwiązaniu problemów z Aspose.Slides?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
 ## Zasoby
 - **Dokumentacja:** Dowiedz się więcej na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

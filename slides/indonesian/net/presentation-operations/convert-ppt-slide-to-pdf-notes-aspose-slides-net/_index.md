@@ -150,16 +150,21 @@ Dengan memanfaatkan Aspose.Slides untuk .NET, Anda dapat dengan mudah mengonvers
 Siap untuk melangkah ke tahap berikutnya? Jelajahi lebih banyak fungsi Aspose.Slides dengan mempelajari dokumentasi kami dan bereksperimen dengan fitur-fitur lainnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka .NET yang canggih untuk mengelola presentasi PowerPoint.
-2. **Bagaimana cara menangani perizinan untuk penggunaan ekstensif?**
-   - Pertimbangkan untuk membeli lisensi atau mendapatkan lisensi sementara untuk akses fitur lengkap.
-3. **Bisakah saya mengonversi beberapa slide sekaligus?**
-   - Ya, modifikasi loop untuk menyertakan slide tambahan dari presentasi Anda.
-4. **Bagaimana jika keluaran PDF saya tidak berisi catatan?**
-   - Memastikan `NotesPositions.BottomFull` sudah diatur di `PdfOptions`.
-5. **Bagaimana cara mengintegrasikan Aspose.Slides dengan aplikasi lain?**
-   - Gunakan API dan SDK yang disediakan oleh Aspose untuk integrasi yang mulus.
+
+**Apa itu Aspose.Slides?**  
+Pustaka .NET yang canggih untuk mengelola presentasi PowerPoint.
+
+**Bagaimana cara menangani perizinan untuk penggunaan ekstensif?**  
+Pertimbangkan untuk membeli lisensi atau mendapatkan lisensi sementara untuk akses fitur lengkap.
+
+**Bisakah saya mengonversi beberapa slide sekaligus?**  
+Ya, modifikasi loop untuk menyertakan slide tambahan dari presentasi Anda.
+
+**Bagaimana jika keluaran PDF saya tidak berisi catatan?**  
+Memastikan `NotesPositions.BottomFull` sudah diatur di `PdfOptions`.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides dengan aplikasi lain?**  
+Gunakan API dan SDK yang disediakan oleh Aspose untuk integrasi yang mulus.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

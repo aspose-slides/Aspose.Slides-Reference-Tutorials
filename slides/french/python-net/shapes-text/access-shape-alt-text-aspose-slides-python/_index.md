@@ -135,20 +135,20 @@ Prêt à mettre vos nouvelles compétences en pratique ? Implémentez cette sol
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il s'agit d'une bibliothèque permettant d'automatiser les tâches PowerPoint en Python, notamment la création, l'édition et la conversion de présentations.
+**À quoi sert Aspose.Slides pour Python ?**  
+Il s'agit d'une bibliothèque permettant d'automatiser les tâches PowerPoint en Python, notamment la création, l'édition et la conversion de présentations.
 
-2. **Comment gérer plusieurs diapositives avec des formes ?**
-   - Parcourez chaque diapositive en utilisant `pres.slides` et appliquer le processus de récupération de forme à chacun d'eux.
+**Comment gérer plusieurs diapositives avec des formes ?**  
+Parcourez chaque diapositive en utilisant `pres.slides` et appliquer le processus de récupération de forme à chacun d'eux.
 
-3. **Puis-je récupérer du texte alternatif à partir d'images dans des formes de groupe ?**
-   - Oui, en parcourant les formes imbriquées comme démontré dans le guide.
+**Puis-je récupérer du texte alternatif à partir d'images dans des formes de groupe ?**  
+Oui, en parcourant les formes imbriquées comme démontré dans le guide.
 
-4. **Que dois-je faire si un texte alternatif est manquant pour certaines formes ?**
-   - Implémentez une vérification et fournissez un texte par défaut ou un texte d'espace réservé si nécessaire.
+**Que dois-je faire si un texte alternatif est manquant pour certaines formes ?**  
+Implémentez une vérification et fournissez un texte par défaut ou un texte d'espace réservé si nécessaire.
 
-5. **Comment puis-je intégrer Aspose.Slides avec d’autres bibliothèques Python ?**
-   - Tirez parti de sa compatibilité avec les bibliothèques de gestion de données standard telles que Pandas pour des fonctionnalités améliorées.
+**Comment puis-je intégrer Aspose.Slides avec d’autres bibliothèques Python ?**  
+Tirez parti de sa compatibilité avec les bibliothèques de gestion de données standard telles que Pandas pour des fonctionnalités améliorées.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

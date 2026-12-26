@@ -125,16 +125,21 @@ Seguindo este guia, você agora tem as habilidades necessárias para automatizar
 **Próximos passos**: Explore outros recursos do Aspose.Slides, como clonagem de slides ou adição de animações, para aprimorar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.Slides?**
-   - Comece configurando a biblioteca no seu projeto Java via Maven, Gradle ou download direto.
-2. **Posso substituir texto em vários slides?**
-   - Sim, percorra todos os slides e aplique a mesma lógica a cada um.
-3. **E se um slide não tiver espaços reservados?**
-   - Verifique se há `null` valores em `getPlaceholder()` antes de tentar substituir o texto.
-4. **Como lidar com diferentes formatos de arquivo?**
-   - Aspose.Slides suporta vários formatos de PowerPoint; certifique-se de salvar com o formato correto usando `SaveFormat`.
-5. **Existe um limite para o número de slides que posso processar?**
-   - Não há limite específico, mas o desempenho pode variar dependendo dos recursos do seu sistema.
+
+**Como começar a usar o Aspose.Slides?**  
+Comece configurando a biblioteca no seu projeto Java via Maven, Gradle ou download direto.
+
+**Posso substituir texto em vários slides?**  
+Sim, percorra todos os slides e aplique a mesma lógica a cada um.
+
+**E se um slide não tiver espaços reservados?**  
+Verifique se há `null` valores em `getPlaceholder()` antes de tentar substituir o texto.
+
+**Como lidar com diferentes formatos de arquivo?**  
+Aspose.Slides suporta vários formatos de PowerPoint; certifique-se de salvar com o formato correto usando `SaveFormat`.
+
+**Existe um limite para o número de slides que posso processar?**  
+Não há limite específico, mas o desempenho pode variar dependendo dos recursos do seu sistema.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

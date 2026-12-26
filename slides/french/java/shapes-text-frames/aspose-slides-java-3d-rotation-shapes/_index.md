@@ -132,20 +132,20 @@ Prêt à améliorer vos présentations ? Mettez en pratique ce que vous avez ap
 
 ## Section FAQ
 
-1. **Quelles versions de JDK sont compatibles avec Aspose.Slides pour Java 25.4 ?**
-   - JDK 16 ou supérieur est recommandé.
+**Quelles versions de JDK sont compatibles avec Aspose.Slides pour Java 25.4 ?**  
+JDK 16 ou supérieur est recommandé.
 
-2. **Comment puis-je obtenir une licence temporaire pour Aspose.Slides ?**
-   - Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Comment puis-je obtenir une licence temporaire pour Aspose.Slides ?**  
+Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
-3. **Existe-t-il un support pour la rotation 3D sur des formes autres que les rectangles ?**
-   - Oui, des méthodes similaires s’appliquent aux autres formes automatiques disponibles dans Aspose.Slides.
+**Existe-t-il un support pour la rotation 3D sur des formes autres que les rectangles ?**  
+Oui, des méthodes similaires s’appliquent aux autres formes automatiques disponibles dans Aspose.Slides.
 
-4. **Puis-je personnaliser davantage les effets d’éclairage ?**
-   - La bibliothèque propose divers préréglages de configuration d'éclairage et options de personnalisation.
+**Puis-je personnaliser davantage les effets d’éclairage ?**  
+La bibliothèque propose divers préréglages de configuration d'éclairage et options de personnalisation.
 
-5. **Que dois-je faire si ma présentation ne parvient pas à être enregistrée avec des effets 3D appliqués ?**
-   - Assurez-vous que toutes les ressources sont correctement initialisées et vérifiez les autorisations du chemin d'accès aux fichiers.
+**Que dois-je faire si ma présentation ne parvient pas à être enregistrée avec des effets 3D appliqués ?**  
+Assurez-vous que toutes les ressources sont correctement initialisées et vérifiez les autorisations du chemin d'accès aux fichiers.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

@@ -135,20 +135,21 @@ Dominar la capacidad de alternar los controles multimedia en las diapositivas de
 ¿Listo para llevar tus presentaciones al siguiente nivel? ¡Prueba estas soluciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides para .NET?**
-   - Aspose.Slides para .NET es una biblioteca integral para administrar archivos de PowerPoint mediante programación, que permite a los desarrolladores crear y manipular diapositivas.
 
-2. **¿Cómo habilito los controles multimedia en mi presentación usando Aspose.Slides?**
-   - Establezca el `ShowMediaControls` propiedad de `SlideShowSettings` a `true`.
+**¿Para qué se utiliza Aspose.Slides para .NET?**  
+Aspose.Slides para .NET es una biblioteca integral para administrar archivos de PowerPoint mediante programación, que permite a los desarrolladores crear y manipular diapositivas.
 
-3. **¿Puedo desactivar los controles multimedia después de haberlos habilitado?**
-   - Sí, simplemente configúrelo `ShowMediaControls` a `false` Cuando quieras ocultarlos.
+**¿Cómo habilito los controles multimedia en mi presentación usando Aspose.Slides?**  
+Establezca el `ShowMediaControls` propiedad de `SlideShowSettings` a `true`.
 
-4. **¿Cuáles son algunas consideraciones de rendimiento al utilizar Aspose.Slides?**
-   - Optimice el tamaño de su presentación y administre los recursos de manera eficiente dentro de su aplicación .NET.
+**¿Puedo desactivar los controles multimedia después de haberlos habilitado?**  
+Sí, simplemente configúrelo `ShowMediaControls` a `false` Cuando quieras ocultarlos.
 
-5. **¿Dónde puedo encontrar más información sobre Aspose.Slides para .NET?**
-   - Visita la página oficial [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/).
+**¿Cuáles son algunas consideraciones de rendimiento al utilizar Aspose.Slides?**  
+Optimice el tamaño de su presentación y administre los recursos de manera eficiente dentro de su aplicación .NET.
+
+**¿Dónde puedo encontrar más información sobre Aspose.Slides para .NET?**  
+Visita la página oficial [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

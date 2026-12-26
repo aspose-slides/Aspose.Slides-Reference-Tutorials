@@ -151,16 +151,20 @@ Fedezze fel az Aspose.Slides további funkcióit, például a diaátmeneteket va
 
 ## GYIK szekció
 
-1. **Mi a különbség a következők között: `AddClone` és `InsertClone`?**
-   - `AddClone` egy klónozott diát fűz a végéhez, miközben `InsertClone` egy megadott indexre helyezi.
-2. **Klónozhatok diákat egyik prezentációból a másikba?**
-   - Igen, további lépésekkel, amelyeket ebben az oktatóanyagban nem tárgyalunk, áthelyezheti a diákat a prezentációk között.
-3. **Hogyan biztosíthatom, hogy az Aspose.Slides megfelelően legyen telepítve?**
-   - Ellenőrizze a telepítést a NuGet csomagkezelővel, vagy tekintse meg a csomag projektreferenciáit.
-4. **Mit tegyek, ha a klónozott diám másképp néz ki, mint vártam?**
-   - Győződjön meg arról, hogy minden tartalomra és stílusra megfelelően hivatkozik a klónozási műveletek során.
-5. **Vannak korlátozások a diák klónozására?**
-   - A teljesítmény nagyon nagy prezentációk esetén változhat; érdemes lehet a feladatokat kezelhető részekre osztani.
+**Mi a különbség a következők között: `AddClone` és `InsertClone`?**  
+`AddClone` egy klónozott diát fűz a végéhez, miközben `InsertClone` egy megadott indexre helyezi.
+
+**Klónozhatok diákat egyik prezentációból a másikba?**  
+Igen, további lépésekkel, amelyeket ebben az oktatóanyagban nem tárgyalunk, áthelyezheti a diákat a prezentációk között.
+
+**Hogyan biztosíthatom, hogy az Aspose.Slides megfelelően legyen telepítve?**  
+Ellenőrizze a telepítést a NuGet csomagkezelővel, vagy tekintse meg a csomag projektreferenciáit.
+
+**Mit tegyek, ha a klónozott diám másképp néz ki, mint vártam?**  
+Győződjön meg arról, hogy minden tartalomra és stílusra megfelelően hivatkozik a klónozási műveletek során.
+
+**Vannak korlátozások a diák klónozására?**  
+A teljesítmény nagyon nagy prezentációk esetén változhat; érdemes lehet a feladatokat kezelhető részekre osztani.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)

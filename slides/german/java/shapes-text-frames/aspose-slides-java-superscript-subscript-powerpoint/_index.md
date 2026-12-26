@@ -199,17 +199,17 @@ Bereit, Ihre Präsentationen auf das nächste Level zu heben? Setzen Sie diese T
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Java mit Maven?**
-   - Fügen Sie den oben angegebenen Abhängigkeitsausschnitt zu Ihrem `pom.xml` Datei.
+**Wie installiere ich Aspose.Slides für Java mit Maven?**  
+Fügen Sie den oben angegebenen Abhängigkeitsausschnitt zu Ihrem `pom.xml` Datei.
 
-2. **Was stellt ein positiver Hemmungswert dar?**
-   - Eine positive Escape-Taste verschiebt den Text nach oben und erzeugt so einen hochgestellten Effekt.
+**Was stellt ein positiver Hemmungswert dar?**  
+Eine positive Escape-Taste verschiebt den Text nach oben und erzeugt so einen hochgestellten Effekt.
 
-3. **Kann ich Aspose.Slides sowohl für .NET als auch für Java verwenden?**
-   - Ja, Aspose bietet Bibliotheken für mehrere Plattformen, einschließlich .NET und Java.
+**Kann ich Aspose.Slides sowohl für .NET als auch für Java verwenden?**  
+Ja, Aspose bietet Bibliotheken für mehrere Plattformen, einschließlich .NET und Java.
 
-4. **Gibt es Einschränkungen bei der Verwendung von hochgestellten/tiefgestellten Zeichen in Folien?**
-   - Stellen Sie sicher, dass Ihre Textgröße angemessen ist, da extreme Escapement-Werte die Lesbarkeit beeinträchtigen können.
+**Gibt es Einschränkungen bei der Verwendung von hochgestellten/tiefgestellten Zeichen in Folien?**  
+Stellen Sie sicher, dass Ihre Textgröße angemessen ist, da extreme Escapement-Werte die Lesbarkeit beeinträchtigen können.
 
 ## Weitere Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/java/)

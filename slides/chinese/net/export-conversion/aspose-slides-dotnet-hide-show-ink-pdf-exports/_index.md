@@ -166,16 +166,21 @@ Presentation pres = new Presentation();
 准备好在您的项目中实施这些解决方案了吗？不妨一试，看看它如何改变您的文档管理流程！
 
 ## 常见问题解答部分
-1. **使用 Aspose.Slides for .NET 导出为 PDF 时如何隐藏墨迹注释？**
-   - 放 `HideInk` 为真 `PdfOptions`。
-2. **我可以在 Aspose.Slides 中为墨水对象配置光栅操作设置吗？**
-   - 是的，使用 `InterpretMaskOpAsOpacity` 财产范围之内 `InkOptions`。
-3. **使用 Aspose.Slides 导出演示文稿时有哪些常见问题？**
-   - 常见问题包括文件路径不正确和资源使用未优化。
-4. **使用 Aspose.Slides for .NET 时如何有效地管理内存？**
-   - 利用 `using` 声明以确保正确处置物品。
-5. **在哪里可以找到有关 Aspose.Slides 许可的更多信息？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详细的许可选项。
+
+**使用 Aspose.Slides for .NET 导出为 PDF 时如何隐藏墨迹注释？**  
+放 `HideInk` 为真 `PdfOptions`。
+
+**我可以在 Aspose.Slides 中为墨水对象配置光栅操作设置吗？**  
+是的，使用 `InterpretMaskOpAsOpacity` 财产范围之内 `InkOptions`。
+
+**使用 Aspose.Slides 导出演示文稿时有哪些常见问题？**  
+常见问题包括文件路径不正确和资源使用未优化。
+
+**使用 Aspose.Slides for .NET 时如何有效地管理内存？**  
+利用 `using` 声明以确保正确处置物品。
+
+**在哪里可以找到有关 Aspose.Slides 许可的更多信息？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详细的许可选项。
 
 ## 资源
 - **文档**：https://reference.aspose.com/slides/net/

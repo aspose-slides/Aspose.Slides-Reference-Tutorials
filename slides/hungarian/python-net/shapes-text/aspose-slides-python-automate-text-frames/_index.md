@@ -150,16 +150,21 @@ Felfedeztük, hogyan képes az Aspose.Slides Pythonhoz készült változata auto
 **Következő lépések**Próbáld meg integrálni ezeket a technikákat a saját projektjeidbe, vagy fedezd fel az Aspose.Slides könyvtár további funkcióit.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a parancssorban, hogy hozzáadd a környezetedhez.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes hozzáférésű licenc beszerzését.
-3. **Melyek az automatikus szövegkeretek használatának fő előnyei?**
-   - A szöveg automatikus alakzatokhoz igazításával egységes és professzionális megjelenésű prezentációkat biztosít.
-4. **Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-   - Támogatja a különféle formátumok olvasását és írását, de mindig ellenőrizze a kompatibilitást az adott fájlverziókkal, amelyekkel dolgozik.
-5. **Hogyan optimalizálhatom a teljesítményt nagy fájlok használata esetén?**
-   - Az erőforrások bölcs kezelése a nem használt objektumok megsemmisítésével és a kód profilalkotásával a hatékonyság javítása érdekében.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a parancssorban, hogy hozzáadd a környezetedhez.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes hozzáférésű licenc beszerzését.
+
+**Melyek az automatikus szövegkeretek használatának fő előnyei?**  
+A szöveg automatikus alakzatokhoz igazításával egységes és professzionális megjelenésű prezentációkat biztosít.
+
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+Támogatja a különféle formátumok olvasását és írását, de mindig ellenőrizze a kompatibilitást az adott fájlverziókkal, amelyekkel dolgozik.
+
+**Hogyan optimalizálhatom a teljesítményt nagy fájlok használata esetén?**  
+Az erőforrások bölcs kezelése a nem használt objektumok megsemmisítésével és a kód profilalkotásával a hatékonyság javítása érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

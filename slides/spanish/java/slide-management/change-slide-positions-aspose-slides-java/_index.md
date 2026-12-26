@@ -146,20 +146,20 @@ Ya has aprendido a manipular la posición de las diapositivas con Aspose.Slides 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si encuentro un error en la ruta del archivo?**
-   - Verifique nuevamente que las rutas de su directorio sean correctas y accesibles para su aplicación.
+**¿Qué pasa si encuentro un error en la ruta del archivo?**  
+Verifique nuevamente que las rutas de su directorio sean correctas y accesibles para su aplicación.
 
-2. **¿Puedo cambiar varias diapositivas a la vez?**
-   - Sí, recorra la colección de diapositivas para ajustar varias diapositivas en secuencia.
+**¿Puedo cambiar varias diapositivas a la vez?**  
+Sí, recorra la colección de diapositivas para ajustar varias diapositivas en secuencia.
 
-3. **¿Cómo puedo revertir los cambios realizados en las posiciones de las diapositivas?**
-   - Guarde una copia de seguridad de su presentación original antes de realizar modificaciones.
+**¿Cómo puedo revertir los cambios realizados en las posiciones de las diapositivas?**  
+Guarde una copia de seguridad de su presentación original antes de realizar modificaciones.
 
-4. **¿Cuáles son algunas alternativas a Aspose.Slides para Java?**
-   - Considere Apache POI o JSlideShow, pero tenga en cuenta que pueden carecer de funciones integrales.
+**¿Cuáles son algunas alternativas a Aspose.Slides para Java?**  
+Considere Apache POI o JSlideShow, pero tenga en cuenta que pueden carecer de funciones integrales.
 
-5. **¿Aspose.Slides es de uso gratuito?**
-   - La biblioteca ofrece una prueba con limitaciones; es necesario comprarla para obtener funcionalidad completa.
+**¿Aspose.Slides es de uso gratuito?**  
+La biblioteca ofrece una prueba con limitaciones; es necesario comprarla para obtener funcionalidad completa.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

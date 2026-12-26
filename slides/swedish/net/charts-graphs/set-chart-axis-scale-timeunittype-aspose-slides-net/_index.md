@@ -127,20 +127,21 @@ Du har lärt dig hur du ställer in en axelskala för ett diagram med TimeUnitTy
 Experimentera med olika `TimeUnitType` värden och utforska ytterligare funktioner i Aspose.Slides för att ytterligare berika dina presentationer.
 
 ## FAQ-sektion
-1. **Vad är TimeUnitType i Aspose.Slides?**
-   - Det är en uppräkning som låter dig definiera skalan för tidsenheter på ett diagrams axel, till exempel dagar eller månader.
-  
-2. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd valfri pakethanterare som NuGet, CLI eller Package Manager Console enligt beskrivningen ovan.
 
-3. **Kan jag använda TimeUnitType med alla typer av diagram?**
-   - Ja, det är tillämpligt på olika diagramtyper som stöder tidsbaserad datarepresentation.
-  
-4. **Vad händer om min presentation inte återges korrekt efter att jag har ställt in axelskalor?**
-   - Se till att ditt Aspose.Slides-bibliotek är uppdaterat och verifiera stegen för att initialisera diagrammet.
+**Vad är TimeUnitType i Aspose.Slides?**  
+Det är en uppräkning som låter dig definiera skalan för tidsenheter på ett diagrams axel, till exempel dagar eller månader.
 
-5. **Var kan jag få fler resurser om hur man använder Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd valfri pakethanterare som NuGet, CLI eller Package Manager Console enligt beskrivningen ovan.
+
+**Kan jag använda TimeUnitType med alla typer av diagram?**  
+Ja, det är tillämpligt på olika diagramtyper som stöder tidsbaserad datarepresentation.
+
+**Vad händer om min presentation inte återges korrekt efter att jag har ställt in axelskalor?**  
+Se till att ditt Aspose.Slides-bibliotek är uppdaterat och verifiera stegen för att initialisera diagrammet.
+
+**Var kan jag få fler resurser om hur man använder Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides .NET-referens](https://reference.aspose.com/slides/net/)

@@ -169,20 +169,20 @@ Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a prezentációs fájlok programozott kezelését Pythonban.
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a prezentációs fájlok programozott kezelését Pythonban.
 
-2. **Csoportosíthatok különböző típusú alakzatokat?**
-   - Igen, különböző alakzattípusok csoportosíthatók ugyanabban a tárolóban.
+**Csoportosíthatok különböző típusú alakzatokat?**  
+Igen, különböző alakzattípusok csoportosíthatók ugyanabban a tárolóban.
 
-3. **Hogyan kezelhetek több diát csoportos alakzatokkal?**
-   - Végigjárhatja a diagyűjteményeket, és szükség szerint csoportosítást alkalmazhat mindegyikhez.
+**Hogyan kezelhetek több diát csoportos alakzatokkal?**  
+Végigjárhatja a diagyűjteményeket, és szükség szerint csoportosítást alkalmazhat mindegyikhez.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**
-   - Gyakori problémák lehetnek a helytelen alakzatrendezés vagy a licencelési hibák, amelyek a beállítási útmutató követésével megoldhatók.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides használatakor?**  
+Gyakori problémák lehetnek a helytelen alakzatrendezés vagy a licencelési hibák, amelyek a beállítási útmutató követésével megoldhatók.
 
-5. **Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Használja ki a célrendszer által támogatott API-kat és adatcsere-módszereket a zökkenőmentes integráció érdekében.
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Használja ki a célrendszer által támogatott API-kat és adatcsere-módszereket a zökkenőmentes integráció érdekében.
 
 ## Erőforrás
 

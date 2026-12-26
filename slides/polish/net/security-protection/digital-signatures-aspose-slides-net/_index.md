@@ -127,20 +127,21 @@ Aby lepiej poznać możliwości Aspose.Slides, warto zapoznać się z innymi fun
 Gotowy, aby zacząć zabezpieczać swoje dokumenty? Wdróż podpisy cyfrowe już dziś i zachowaj integralność swoich prezentacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   *Aspose.Slides dla .NET* jest potężną biblioteką umożliwiającą programistom programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint.
 
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   Tak, możesz zacząć od bezpłatnego okresu próbnego, ale niektóre funkcje mogą być ograniczone lub oznaczone znakiem wodnym.
+**Czym jest Aspose.Slides dla .NET?**  
+*Aspose.Slides dla .NET* jest potężną biblioteką umożliwiającą programistom programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint.
 
-3. **Jak rozwiązywać problemy z podpisami cyfrowymi w Aspose.Slides?**
-   Sprawdź poprawność ścieżki do pliku PFX i hasła oraz upewnij się, że masz przyznane niezbędne uprawnienia do odczytu i zapisu plików.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale niektóre funkcje mogą być ograniczone lub oznaczone znakiem wodnym.
 
-4. **Jakie są najczęstsze przypadki użycia cyfrowego podpisywania prezentacji?**
-   Przykłady zastosowań obejmują zabezpieczanie dokumentów biznesowych, umów prawnych, materiałów edukacyjnych i nie tylko.
+**Jak rozwiązywać problemy z podpisami cyfrowymi w Aspose.Slides?**  
+Sprawdź poprawność ścieżki do pliku PFX i hasła oraz upewnij się, że masz przyznane niezbędne uprawnienia do odczytu i zapisu plików.
 
-5. **Czy mogę zintegrować Aspose.Slides z innymi systemami?**
-   Tak, Aspose.Slides można zintegrować z różnymi procesami zarządzania dokumentami w celu automatyzacji zadań, takich jak podpisywanie lub konwertowanie plików.
+**Jakie są najczęstsze przypadki użycia cyfrowego podpisywania prezentacji?**  
+Przykłady zastosowań obejmują zabezpieczanie dokumentów biznesowych, umów prawnych, materiałów edukacyjnych i nie tylko.
+
+**Czy mogę zintegrować Aspose.Slides z innymi systemami?**  
+Tak, Aspose.Slides można zintegrować z różnymi procesami zarządzania dokumentami w celu automatyzacji zadań, takich jak podpisywanie lub konwertowanie plików.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

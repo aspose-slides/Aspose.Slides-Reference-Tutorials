@@ -100,16 +100,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zmieniać style 
 kolejnym kroku rozważ zapoznanie się z większą liczbą funkcji biblioteki Aspose.Slides lub zintegrowanie ich z większymi projektami.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint.
-2. **Jak mogę rozpocząć bezpłatny okres próbny Aspose.Slides?**
-   - Pobierz wersję próbną z [Wydania Aspose](https://releases.aspose.com/slides/python-net/).
-3. **Jakie typy stylów SmartArt mogę zmienić?**
-   - Różne style, m.in. SIMPLE_FILL, CARTOON i inne.
-4. **Czy mogę modyfikować inne elementy programu PowerPoint za pomocą Aspose.Slides?**
-   - Tak, możesz manipulować tekstem, obrazami, kształtami, animacjami itp.
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Selektywnie przetwarzaj slajdy i ostrożnie zarządzaj wykorzystaniem pamięci.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint.
+
+**Jak mogę rozpocząć bezpłatny okres próbny Aspose.Slides?**  
+Pobierz wersję próbną z [Wydania Aspose](https://releases.aspose.com/slides/python-net/).
+
+**Jakie typy stylów SmartArt mogę zmienić?**  
+Różne style, m.in. SIMPLE_FILL, CARTOON i inne.
+
+**Czy mogę modyfikować inne elementy programu PowerPoint za pomocą Aspose.Slides?**  
+Tak, możesz manipulować tekstem, obrazami, kształtami, animacjami itp.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Selektywnie przetwarzaj slajdy i ostrożnie zarządzaj wykorzystaniem pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -150,20 +150,21 @@ Du har nu bemästrat hur du kommer åt och ändrar dokumentegenskaper med hjälp
 Överväg att utforska mer avancerade funktioner i Aspose.Slides eller integrera det med andra system för att ytterligare effektivisera ditt arbetsflöde.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Slides för Java?**
-   - Börja med att konfigurera biblioteket i ditt projekt med hjälp av Maven, Gradle eller direkt nedladdning enligt beskrivningen ovan.
 
-2. **Kan jag ändra alla typer av dokumentegenskaper?**
-   - Primärt booleska värden och vissa metadataegenskaper kan ändras; skrivskyddade egenskaper kan inte ändras direkt.
+**Hur kommer jag igång med Aspose.Slides för Java?**  
+Börja med att konfigurera biblioteket i ditt projekt med hjälp av Maven, Gradle eller direkt nedladdning enligt beskrivningen ovan.
 
-3. **Vad används IPresentationInfo till?**
-   - Den erbjuder avancerade funktioner för att interagera med presentationsegenskaper utöver standard-API:et.
+**Kan jag ändra alla typer av dokumentegenskaper?**  
+Primärt booleska värden och vissa metadataegenskaper kan ändras; skrivskyddade egenskaper kan inte ändras direkt.
 
-4. **Är Aspose.Slides lämplig för storskaliga applikationer?**
-   - Ja, den är utformad för att hantera krav på företagsnivå effektivt när den hanteras korrekt.
+**Vad används IPresentationInfo till?**  
+Den erbjuder avancerade funktioner för att interagera med presentationsegenskaper utöver standard-API:et.
 
-5. **Var kan jag hitta fler resurser om Aspose.Slides för Java?**
-   - Utforska [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och andra länkade resurser för omfattande guider och support.
+**Är Aspose.Slides lämplig för storskaliga applikationer?**  
+Ja, den är utformad för att hantera krav på företagsnivå effektivt när den hanteras korrekt.
+
+**Var kan jag hitta fler resurser om Aspose.Slides för Java?**  
+Utforska [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och andra länkade resurser för omfattande guider och support.
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides Java API-referens](https://reference.aspose.com/slides/java/)

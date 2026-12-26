@@ -138,16 +138,21 @@ Dans ce tutoriel, nous avons exploré comment définir et obtenir efficacement d
 Prêt à améliorer vos compétences en gestion de présentations ? Commencez à mettre en œuvre ces techniques dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment définir un numéro de diapositive de départ différent pour des présentations spécifiques ?**
-   - Utiliser `setFirstSlideNumber(int)` avec la valeur souhaitée avant d'enregistrer la présentation.
-2. **Que se passe-t-il si j'oublie de me débarrasser de l'objet Présentation ?**
-   - L'application peut consommer plus de mémoire, ce qui peut entraîner des problèmes de performances.
-3. **Puis-je utiliser Aspose.Slides pour Java dans une application Web ?**
-   - Oui, il peut être intégré dans des applications côté serveur avec une configuration appropriée.
-4. **Est-il possible d’automatiser la numérotation des diapositives sur plusieurs présentations ?**
-   - Absolument ! Vous pouvez parcourir plusieurs fichiers et appliquer la même logique par programmation.
-5. **Quelles sont les meilleures pratiques pour gérer des fichiers de présentation volumineux ?**
-   - Envisagez de traiter les diapositives par lots et d’éliminer les objets rapidement.
+
+**Comment définir un numéro de diapositive de départ différent pour des présentations spécifiques ?**  
+Utiliser `setFirstSlideNumber(int)` avec la valeur souhaitée avant d'enregistrer la présentation.
+
+**Que se passe-t-il si j'oublie de me débarrasser de l'objet Présentation ?**  
+L'application peut consommer plus de mémoire, ce qui peut entraîner des problèmes de performances.
+
+**Puis-je utiliser Aspose.Slides pour Java dans une application Web ?**  
+Oui, il peut être intégré dans des applications côté serveur avec une configuration appropriée.
+
+**Est-il possible d’automatiser la numérotation des diapositives sur plusieurs présentations ?**  
+Absolument ! Vous pouvez parcourir plusieurs fichiers et appliquer la même logique par programmation.
+
+**Quelles sont les meilleures pratiques pour gérer des fichiers de présentation volumineux ?**  
+Envisagez de traiter les diapositives par lots et d’éliminer les objets rapidement.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

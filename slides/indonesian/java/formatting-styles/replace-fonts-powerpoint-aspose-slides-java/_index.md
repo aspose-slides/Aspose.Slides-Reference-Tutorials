@@ -144,16 +144,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ (H2)
 
-1. **Bisakah saya mengganti beberapa font sekaligus?**
-   - Ya, ulangi `replaceFont` metode untuk setiap pasangan font sumber dan tujuan.
-2. **Apakah ini berfungsi dengan semua versi file PowerPoint?**
-   - Aspose.Slides mendukung berbagai format PowerPoint. Namun, selalu uji presentasi Anda setelah perubahan.
-3. **Bagaimana jika font yang ingin saya ganti tidak terpasang di komputer saya?**
-   - Pastikan font sumber dan tujuan tersedia di direktori font sistem Anda.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Pertimbangkan pemrosesan batch dan optimalisasi alokasi memori seperti dibahas dalam Pertimbangan Kinerja di atas.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan dan contoh yang lengkap.
+**Bisakah saya mengganti beberapa font sekaligus?**  
+Ya, ulangi `replaceFont` metode untuk setiap pasangan font sumber dan tujuan.
+
+**Apakah ini berfungsi dengan semua versi file PowerPoint?**  
+Aspose.Slides mendukung berbagai format PowerPoint. Namun, selalu uji presentasi Anda setelah perubahan.
+
+**Bagaimana jika font yang ingin saya ganti tidak terpasang di komputer saya?**  
+Pastikan font sumber dan tujuan tersedia di direktori font sistem Anda.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan pemrosesan batch dan optimalisasi alokasi memori seperti dibahas dalam Pertimbangan Kinerja di atas.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/slides/java/

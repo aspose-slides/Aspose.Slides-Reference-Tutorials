@@ -143,16 +143,20 @@ Siap untuk menerapkan pengetahuan ini? Cobalah terapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?** 
-   Pustaka lengkap untuk mengelola dan mengonversi presentasi PowerPoint dalam aplikasi .NET.
-2. **Bisakah saya mengecualikan font tertentu agar tidak disematkan?**
-   Ya, dengan menentukan nama font di `fontNameExcludeList`.
-3. **Apakah ada batasan jumlah slide yang dapat saya konversi sekaligus?**
-   Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas slide.
-4. **Bagaimana cara menangani presentasi dengan konten multimedia?**
-   Aspose.Slides mendukung penyematan multimedia; pastikan jalur ditetapkan dengan benar untuk file sumber daya.
-5. **Bisakah metode ini terintegrasi dengan aplikasi web?**
-   Tentu saja! Output HTML dapat langsung disajikan oleh server web atau diintegrasikan ke dalam aplikasi web.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka lengkap untuk mengelola dan mengonversi presentasi PowerPoint dalam aplikasi .NET.
+
+**Bisakah saya mengecualikan font tertentu agar tidak disematkan?**  
+Ya, dengan menentukan nama font di `fontNameExcludeList`.
+
+**Apakah ada batasan jumlah slide yang dapat saya konversi sekaligus?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas slide.
+
+**Bagaimana cara menangani presentasi dengan konten multimedia?**  
+Aspose.Slides mendukung penyematan multimedia; pastikan jalur ditetapkan dengan benar untuk file sumber daya.
+
+**Bisakah metode ini terintegrasi dengan aplikasi web?**  
+Tentu saja! Output HTML dapat langsung disajikan oleh server web atau diintegrasikan ke dalam aplikasi web.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

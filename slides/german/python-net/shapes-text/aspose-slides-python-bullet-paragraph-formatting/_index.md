@@ -177,16 +177,20 @@ Nächste Schritte? Integrieren Sie diese Fähigkeiten in Ihre Projekte oder entd
 
 ## FAQ-Bereich
 
-1. **Wie kann ich Text in PowerPoint am besten mit Python formatieren?**
-   - Verwenden Sie Aspose.Slides für eine präzise Kontrolle der Absatz- und Aufzählungsformatierung.
-2. **Wie installiere ich Aspose.Slides für Python?**
-   - Laufen `pip install aspose.slides` in Ihrem Terminal oder Ihrer Eingabeaufforderung.
-3. **Kann ich Aufzählungszeichen mit Aspose.Slides anpassen?**
-   - Ja, verwenden Sie die `bullet.char` Attribut zum Definieren benutzerdefinierter Symbole.
-4. **Was muss ich hinsichtlich der Leistung bei der Verwendung von Aspose.Slides beachten?**
-   - Optimieren Sie die Ressourcennutzung und befolgen Sie die Speicherverwaltungspraktiken von Python.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für ausführliche Anleitungen.
+**Wie kann ich Text in PowerPoint am besten mit Python formatieren?**  
+Verwenden Sie Aspose.Slides für eine präzise Kontrolle der Absatz- und Aufzählungsformatierung.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Laufen `pip install aspose.slides` in Ihrem Terminal oder Ihrer Eingabeaufforderung.
+
+**Kann ich Aufzählungszeichen mit Aspose.Slides anpassen?**  
+Ja, verwenden Sie die `bullet.char` Attribut zum Definieren benutzerdefinierter Symbole.
+
+**Was muss ich hinsichtlich der Leistung bei der Verwendung von Aspose.Slides beachten?**  
+Optimieren Sie die Ressourcennutzung und befolgen Sie die Speicherverwaltungspraktiken von Python.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für ausführliche Anleitungen.
 
 ## Ressourcen
 

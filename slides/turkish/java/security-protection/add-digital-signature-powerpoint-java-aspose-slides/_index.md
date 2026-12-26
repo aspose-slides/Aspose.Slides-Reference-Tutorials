@@ -144,16 +144,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarına dijital imza ek
 **Bu çözümü bir sonraki projenizde uygulamayı deneyin ve faydalarını ilk elden deneyimleyin!**
 
 ## SSS Bölümü
-1. **Dijital imza nedir?**
-   - Dijital imza, belgenin imzalandıktan sonra değiştirilmediğini kanıtlayarak belgenin bütünlüğünü garanti eder.
-2. **Aspose.Slides'ı PPTX dışında başka formatlarda da kullanabilir miyim?**
-   - Evet, Aspose.Slides PPT ve PDF dahil olmak üzere çeşitli sunum formatlarını destekler.
-3. **Aspose.Slides'ın ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/slides/java/) Kütüphaneyi test etmeye başlamak için.
-4. **Sertifika şifrem yanlışsa ne yapmalıyım?**
-   - Şifrenizi iki kez kontrol edin ve dijital sertifikaya erişim için kullandığınız şifreyle eşleştiğinden emin olun.
-5. **Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-   - Java uygulamalarıyla uyumlu REST API'leri veya ara yazılım çözümlerini kullanarak entegrasyon olanaklarını keşfedin.
+
+**Dijital imza nedir?**  
+Dijital imza, belgenin imzalandıktan sonra değiştirilmediğini kanıtlayarak belgenin bütünlüğünü garanti eder.
+
+**Aspose.Slides'ı PPTX dışında başka formatlarda da kullanabilir miyim?**  
+Evet, Aspose.Slides PPT ve PDF dahil olmak üzere çeşitli sunum formatlarını destekler.
+
+**Aspose.Slides'ın ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/slides/java/) Kütüphaneyi test etmeye başlamak için.
+
+**Sertifika şifrem yanlışsa ne yapmalıyım?**  
+Şifrenizi iki kez kontrol edin ve dijital sertifikaya erişim için kullandığınız şifreyle eşleştiğinden emin olun.
+
+**Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+Java uygulamalarıyla uyumlu REST API'leri veya ara yazılım çözümlerini kullanarak entegrasyon olanaklarını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı bilgi için bkz. [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).

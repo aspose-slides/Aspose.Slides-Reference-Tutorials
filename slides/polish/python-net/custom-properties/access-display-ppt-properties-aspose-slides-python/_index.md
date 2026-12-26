@@ -139,16 +139,20 @@ W kolejnym kroku rozważ zapoznanie się z większą liczbą funkcji Aspose.Slid
 
 ## Sekcja FAQ
 
-1. **Czy mogę uzyskać dostęp do właściwości dokumentu z poziomu plików chronionych hasłem?**
-   - Tak, ale musisz ustawić `password` parametr w `LoadOptions`.
-2. **Co zrobić, jeśli Aspose.Slides nie ładuje mojej prezentacji?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy środowisko Python jest poprawnie skonfigurowane.
-3. **Jak zainstalować Aspose.Slides, jeśli pip się nie powiedzie?**
-   - Sprawdź połączenie internetowe, upewnij się, że masz wystarczające uprawnienia lub spróbuj użyć środowiska wirtualnego.
-4. **Czy bezpłatna wersja próbna Aspose.Slides ma jakieś ograniczenia?**
-   - Bezpłatny okres próbny może ograniczać korzystanie z określonych funkcji. Rozważ zakup licencji, aby uzyskać pełny dostęp.
-5. **W jaki sposób mogę przyczynić się do rozwoju społeczności, jeśli opracuję nowe przypadki użycia?**
-   - Podziel się swoimi doświadczeniami i fragmentami kodu na forach takich jak [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
+**Czy mogę uzyskać dostęp do właściwości dokumentu z poziomu plików chronionych hasłem?**  
+Tak, ale musisz ustawić `password` parametr w `LoadOptions`.
+
+**Co zrobić, jeśli Aspose.Slides nie ładuje mojej prezentacji?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy środowisko Python jest poprawnie skonfigurowane.
+
+**Jak zainstalować Aspose.Slides, jeśli pip się nie powiedzie?**  
+Sprawdź połączenie internetowe, upewnij się, że masz wystarczające uprawnienia lub spróbuj użyć środowiska wirtualnego.
+
+**Czy bezpłatna wersja próbna Aspose.Slides ma jakieś ograniczenia?**  
+Bezpłatny okres próbny może ograniczać korzystanie z określonych funkcji. Rozważ zakup licencji, aby uzyskać pełny dostęp.
+
+**W jaki sposób mogę przyczynić się do rozwoju społeczności, jeśli opracuję nowe przypadki użycia?**  
+Podziel się swoimi doświadczeniami i fragmentami kodu na forach takich jak [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Zasoby
 

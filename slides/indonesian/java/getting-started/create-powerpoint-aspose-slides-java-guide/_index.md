@@ -163,16 +163,20 @@ Untuk mengeksplorasi lebih lanjut kemampuan Aspose.Slides, pertimbangkan untuk m
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mulai menggunakan Aspose.Slides untuk Java?**
-   - Instal perpustakaan melalui Maven/Gradle atau unduh langsung dari [Halaman rilis Aspose](https://releases.aspose.com/slides/java/).
-2. **Bisakah saya menambahkan bentuk lain selain persegi panjang?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bentuk seperti lingkaran dan garis.
-3. **Bagaimana jika presentasi saya tidak tersimpan dengan benar?**
-   - Pastikan jalur keluaran sudah benar dan dapat diakses. Periksa pengecualian selama `save` pemanggilan metode.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan penggunaan memori dengan membuang objek yang tidak digunakan dan mengelola sumber daya secara hati-hati.
-5. **Apakah ada biaya lisensi untuk Aspose.Slides?**
-   - Uji coba gratis tersedia, tetapi lisensi harus dibeli atau diperoleh sementara untuk penggunaan produksi berkelanjutan.
+**Bagaimana cara mulai menggunakan Aspose.Slides untuk Java?**  
+Instal perpustakaan melalui Maven/Gradle atau unduh langsung dari [Halaman rilis Aspose](https://releases.aspose.com/slides/java/).
+
+**Bisakah saya menambahkan bentuk lain selain persegi panjang?**  
+Ya, Aspose.Slides mendukung berbagai jenis bentuk seperti lingkaran dan garis.
+
+**Bagaimana jika presentasi saya tidak tersimpan dengan benar?**  
+Pastikan jalur keluaran sudah benar dan dapat diakses. Periksa pengecualian selama `save` pemanggilan metode.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan penggunaan memori dengan membuang objek yang tidak digunakan dan mengelola sumber daya secara hati-hati.
+
+**Apakah ada biaya lisensi untuk Aspose.Slides?**  
+Uji coba gratis tersedia, tetapi lisensi harus dibeli atau diperoleh sementara untuk penggunaan produksi berkelanjutan.
 
 ## Sumber daya
 

@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Durch die Integration von Aspose.Slides für .NET in Ihre Projekte können Sie Präsentationen mit benutzerdefinierten Schriftarten effizient verwalten und nahtlos in verschiedene Formate exportieren. Dieses Tutorial vermittelt Ihnen das Wissen, Präsentationen mit festgelegten Standardschriftarten zu laden, Miniaturansichten zu generieren oder Dateien in PDF/XPS zu konvertieren.
 **Nächste Schritte**: Entdecken Sie zusätzliche Funktionen von Aspose.Slides wie Folienanimationen und Multimedia-Integration. Experimentieren Sie mit verschiedenen Konfigurationen, um Ihren Präsentationsverwaltungsprozess weiter zu optimieren.
 ## FAQ-Bereich (H2)
-1. **Wie gehe ich mit fehlenden Schriftarten beim Laden von Präsentationen um?**
-   - Verwenden `LoadOptions` um standardmäßige Ersatzschriftarten anzugeben und so Konsistenz sicherzustellen, auch wenn bestimmte Schriftarten nicht verfügbar sind.
-2. **Kann ich Folien einzeln als Bilder exportieren?**
-   - Ja, verwenden Sie die `GetThumbnail` Methode für jede Folie, die Sie exportieren möchten.
-3. **In welche Formate kann Aspose.Slides Präsentationen exportieren?**
-   - Neben PDF und XPS unterstützt es den Export in Bildformate wie PNG, JPEG und BMP.
-4. **Wie stelle ich hochwertige Miniaturansichten sicher?**
-   - Passen Sie die Abmessungen in `GetThumbnail` für Bilder mit höherer Auflösung.
-5. **Gibt es bei der Verwendung von Aspose.Slides eine Begrenzung der Dateigröße oder der Anzahl der Folien?**
-   - Es gibt keine inhärenten Beschränkungen, aber die Leistung kann bei größeren Dateien variieren. Optimieren Sie entsprechend.
+
+**Wie gehe ich mit fehlenden Schriftarten beim Laden von Präsentationen um?**  
+Verwenden `LoadOptions` um standardmäßige Ersatzschriftarten anzugeben und so Konsistenz sicherzustellen, auch wenn bestimmte Schriftarten nicht verfügbar sind.
+
+**Kann ich Folien einzeln als Bilder exportieren?**  
+Ja, verwenden Sie die `GetThumbnail` Methode für jede Folie, die Sie exportieren möchten.
+
+**In welche Formate kann Aspose.Slides Präsentationen exportieren?**  
+Neben PDF und XPS unterstützt es den Export in Bildformate wie PNG, JPEG und BMP.
+
+**Wie stelle ich hochwertige Miniaturansichten sicher?**  
+Passen Sie die Abmessungen in `GetThumbnail` für Bilder mit höherer Auflösung.
+
+**Gibt es bei der Verwendung von Aspose.Slides eine Begrenzung der Dateigröße oder der Anzahl der Folien?**  
+Es gibt keine inhärenten Beschränkungen, aber die Leistung kann bei größeren Dateien variieren. Optimieren Sie entsprechend.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)
 - **Herunterladen**: [Neuerscheinungen](https://releases.aspose.com/slides/net/)

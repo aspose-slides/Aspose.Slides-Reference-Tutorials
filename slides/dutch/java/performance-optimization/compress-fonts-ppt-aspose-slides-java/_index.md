@@ -138,20 +138,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u ingesloten lettertypen in 
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het comprimeren van ingesloten lettertypen?**
-   De bestandsgrootte verkleinen, maar de presentatiekwaliteit behouden.
+**Wat is het doel van het comprimeren van ingesloten lettertypen?**  
+De bestandsgrootte verkleinen, maar de presentatiekwaliteit behouden.
 
-2. **Kan ik deze methode gebruiken met niet-PPTX-bestanden?**
-   Deze tutorial richt zich op PPTX-bestanden, maar Aspose.Slides ondersteunt ook andere formaten.
+**Kan ik deze methode gebruiken met niet-PPTX-bestanden?**  
+Deze tutorial richt zich op PPTX-bestanden, maar Aspose.Slides ondersteunt ook andere formaten.
 
-3. **Welke invloed heeft lettertypecompressie op de leesbaarheid van tekst?**
-   De visuele weergave blijft hetzelfde, alleen de bestandsgrootte is kleiner.
+**Welke invloed heeft lettertypecompressie op de leesbaarheid van tekst?**  
+De visuele weergave blijft hetzelfde, alleen de bestandsgrootte is kleiner.
 
-4. **Wat gebeurt er als ik fouten tegenkom tijdens de compressie?**
-   Controleer paden en machtigingen en verwerk uitzonderingen in uw code.
+**Wat gebeurt er als ik fouten tegenkom tijdens de compressie?**  
+Controleer paden en machtigingen en verwerk uitzonderingen in uw code.
 
-5. **Is Aspose.Slides gratis te gebruiken voor commerciële doeleinden?**
-   Er is een proefversie beschikbaar, maar voor commercieel gebruik is een licentie vereist.
+**Is Aspose.Slides gratis te gebruiken voor commerciële doeleinden?**  
+Er is een proefversie beschikbaar, maar voor commercieel gebruik is een licentie vereist.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

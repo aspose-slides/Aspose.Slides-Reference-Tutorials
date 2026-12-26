@@ -165,20 +165,21 @@ Explorez les autres fonctionnalités d'Aspose.Slides pour améliorer vos compét
 **Appel à l'action**:Essayez d’implémenter cette solution dans votre prochain projet et voyez la différence que cela fait !
 
 ## Section FAQ (H2)
-1. **Qu'est-ce que la protection en écriture dans les présentations ?**
-   - La protection en écriture empêche la modification non autorisée d'un fichier de présentation, garantissant que son contenu reste inchangé sans autorisation appropriée.
 
-2. **Comment savoir si ma présentation est protégée ?**
-   - Utiliser `isWriteProtected()` méthode d'Aspose.Slides pour vérifier l'état.
+**Qu'est-ce que la protection en écriture dans les présentations ?**  
+La protection en écriture empêche la modification non autorisée d'un fichier de présentation, garantissant que son contenu reste inchangé sans autorisation appropriée.
 
-3. **Puis-je supprimer la protection en écriture sur n'importe quelle version de PowerPoint avec Aspose.Slides ?**
-   - Oui, il prend en charge différentes versions de fichiers PowerPoint à condition qu'elles soient compatibles avec Aspose.Slides.
+**Comment savoir si ma présentation est protégée ?**  
+Utiliser `isWriteProtected()` méthode d'Aspose.Slides pour vérifier l'état.
 
-4. **Que dois-je faire si ma présentation ne se déverrouille pas après avoir suivi ces étapes ?**
-   - Vérifiez le chemin d'accès et les autorisations du fichier. Assurez-vous d'utiliser une version valide d'Aspose.Slides compatible avec votre format PowerPoint.
+**Puis-je supprimer la protection en écriture sur n'importe quelle version de PowerPoint avec Aspose.Slides ?**  
+Oui, il prend en charge différentes versions de fichiers PowerPoint à condition qu'elles soient compatibles avec Aspose.Slides.
 
-5. **Existe-t-il des alternatives à la suppression de la protection en écriture dans Java ?**
-   - Alors que d’autres bibliothèques peuvent offrir des fonctionnalités similaires, Aspose.Slides fournit un support robuste et des fonctionnalités complètes pour la gestion des présentations.
+**Que dois-je faire si ma présentation ne se déverrouille pas après avoir suivi ces étapes ?**  
+Vérifiez le chemin d'accès et les autorisations du fichier. Assurez-vous d'utiliser une version valide d'Aspose.Slides compatible avec votre format PowerPoint.
+
+**Existe-t-il des alternatives à la suppression de la protection en écriture dans Java ?**  
+Alors que d’autres bibliothèques peuvent offrir des fonctionnalités similaires, Aspose.Slides fournit un support robuste et des fonctionnalités complètes pour la gestion des présentations.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

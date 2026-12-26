@@ -162,16 +162,21 @@ Opanowałeś już sztukę konwertowania prezentacji PowerPoint do plików HTML z
 Gotowy na podniesienie dostępności swojej prezentacji? Zanurz się i zacznij konwertować!
 
 ## Sekcja FAQ
-1. **W jaki sposób mogę jeszcze bardziej dostosować format wyjściowy HTML?**
-   - Poznaj dodatkowe metody w ramach `HtmlOptions` do zaawansowanych dostosowań, np. ustawiania wymiarów slajdów lub osadzania zasobów.
-2. **Czy Aspose.Slides poradzi sobie z prezentacjami zawierającymi złożone animacje?**
-   - Tak, chociaż niektóre elementy interaktywne mogą nie być idealnie przetłumaczone, podstawowe animacje i przejścia są obsługiwane w wynikach HTML.
-3. **Co jeśli spotkam `FileNotFoundException` podczas konwersji?**
-   - Przed uruchomieniem kodu upewnij się, że ścieżki do plików są poprawnie określone i że pliki znajdują się w tych lokalizacjach.
-4. **Czy Aspose.Slides nadaje się do przetwarzania wsadowego wielu prezentacji?**
-   - Oczywiście, możesz przeglądać katalogi plików programu PowerPoint i konwertować każdy z nich programowo, stosując podobną logikę, jak pokazano tutaj.
-5. **Jak obsługiwać tymczasowe licencje w Aspose.Slides Java?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby uzyskać plik tymczasowej licencji, a następnie zastosuj go w swojej aplikacji przed wykonaniem jakichkolwiek konwersji.
+
+**W jaki sposób mogę jeszcze bardziej dostosować format wyjściowy HTML?**  
+Poznaj dodatkowe metody w ramach `HtmlOptions` do zaawansowanych dostosowań, np. ustawiania wymiarów slajdów lub osadzania zasobów.
+
+**Czy Aspose.Slides poradzi sobie z prezentacjami zawierającymi złożone animacje?**  
+Tak, chociaż niektóre elementy interaktywne mogą nie być idealnie przetłumaczone, podstawowe animacje i przejścia są obsługiwane w wynikach HTML.
+
+**Co jeśli spotkam `FileNotFoundException` podczas konwersji?**  
+Przed uruchomieniem kodu upewnij się, że ścieżki do plików są poprawnie określone i że pliki znajdują się w tych lokalizacjach.
+
+**Czy Aspose.Slides nadaje się do przetwarzania wsadowego wielu prezentacji?**  
+Oczywiście, możesz przeglądać katalogi plików programu PowerPoint i konwertować każdy z nich programowo, stosując podobną logikę, jak pokazano tutaj.
+
+**Jak obsługiwać tymczasowe licencje w Aspose.Slides Java?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby uzyskać plik tymczasowej licencji, a następnie zastosuj go w swojej aplikacji przed wykonaniem jakichkolwiek konwersji.
 
 ## Zasoby
 - **Dokumentacja:** Zapoznaj się ze szczegółowymi przewodnikami i odniesieniami do API na stronie [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/java/).

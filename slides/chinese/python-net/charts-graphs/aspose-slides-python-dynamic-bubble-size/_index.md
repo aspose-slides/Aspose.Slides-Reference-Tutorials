@@ -142,16 +142,20 @@ pres.save(
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides？**
-   一个强大的库，用于使用 Python 以编程方式管理 PowerPoint 演示文稿。
-2. **如何调整气泡大小来表示高度而不是宽度？**
-   改变 `BubbleSizeRepresentationType.WIDTH` 到 `BubbleSizeRepresentationType。HEIGHT`.
-3. **我可以将 Aspose.Slides 与其他语言一起使用吗？**
-   是的，它支持多种编程环境，包括.NET 和 Java。
-4. **使用 Aspose.Slides 的主要优点是什么？**
-   它允许无缝地自动创建、修改和导出演示文稿。
-5. **使用 Aspose.Slides for Python 需要付费吗？**
-   可以免费试用；但是商业使用需要购买许可证。
+**什么是 Aspose.Slides？**  
+一个强大的库，用于使用 Python 以编程方式管理 PowerPoint 演示文稿。
+
+**如何调整气泡大小来表示高度而不是宽度？**  
+改变 `BubbleSizeRepresentationType.WIDTH` 到 `BubbleSizeRepresentationType。HEIGHT`.
+
+**我可以将 Aspose.Slides 与其他语言一起使用吗？**  
+是的，它支持多种编程环境，包括.NET 和 Java。
+
+**使用 Aspose.Slides 的主要优点是什么？**  
+它允许无缝地自动创建、修改和导出演示文稿。
+
+**使用 Aspose.Slides for Python 需要付费吗？**  
+可以免费试用；但是商业使用需要购买许可证。
 
 ## 资源
 

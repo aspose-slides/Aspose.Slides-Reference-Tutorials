@@ -142,20 +142,20 @@ Ontdek de verdere functionaliteiten van Aspose.Slides, zoals het toevoegen van m
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
 
-2. **Kan ik een gratis proeflicentie gebruiken voor commerciële doeleinden?**
-   - De gratis proefversie is bedoeld om te testen. Voor commercieel gebruik hebt u een aangeschafte licentie nodig.
+**Kan ik een gratis proeflicentie gebruiken voor commerciële doeleinden?**  
+De gratis proefversie is bedoeld om te testen. Voor commercieel gebruik hebt u een aangeschafte licentie nodig.
 
-3. **Wat als de tekst niet correct wordt vervangen?**
-   - Zorg ervoor dat de zoekreeks exact overeenkomt, inclusief hoofdlettergevoeligheid en spaties.
+**Wat als de tekst niet correct wordt vervangen?**  
+Zorg ervoor dat de zoekreeks exact overeenkomt, inclusief hoofdlettergevoeligheid en spaties.
 
-4. **Hoe kan ik het lettertype verder wijzigen?**
-   - Ontdek andere kenmerken van `PortionFormat` leuk vinden `font_bold`, `underline_style`.
+**Hoe kan ik het lettertype verder wijzigen?**  
+Ontdek andere kenmerken van `PortionFormat` leuk vinden `font_bold`, `underline_style`.
 
-5. **Waar vind ik uitgebreide documentatie voor Aspose.Slides?**
-   - Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/python-net/) voor gedetailleerde handleidingen en API-referenties.
+**Waar vind ik uitgebreide documentatie voor Aspose.Slides?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/slides/python-net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

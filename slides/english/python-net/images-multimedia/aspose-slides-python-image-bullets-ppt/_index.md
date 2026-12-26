@@ -164,16 +164,20 @@ Ready to give it a try? Implement these techniques in your next presentation pro
 
 ## FAQ Section
 
-1. **How do I get started with Aspose.Slides?**
-   - Install the library via pip and explore the [documentation](https://reference.aspose.com/slides/python-net/).
-2. **Can I use different image formats for bullets?**
-   - Yes, as long as they are supported by PowerPoint.
-3. **What should I do if my images don't appear correctly?**
-   - Check file paths and ensure the images are loaded properly.
-4. **Is there a limit to the number of slides I can modify?**
-   - No inherent limit, but consider performance implications for very large presentations.
-5. **How do I troubleshoot issues with Aspose.Slides?**
-   - Refer to the [support forum](https://forum.aspose.com/c/slides/11) or check documentation for common solutions.
+**How do I get started with Aspose.Slides?**  
+Install the library via pip and explore the [documentation](https://reference.aspose.com/slides/python-net/).
+
+**Can I use different image formats for bullets?**  
+Yes, as long as they are supported by PowerPoint.
+
+**What should I do if my images don't appear correctly?**  
+Check file paths and ensure the images are loaded properly.
+
+**Is there a limit to the number of slides I can modify?**  
+No inherent limit, but consider performance implications for very large presentations.
+
+**How do I troubleshoot issues with Aspose.Slides?**  
+Refer to the [support forum](https://forum.aspose.com/c/slides/11) or check documentation for common solutions.
 
 ## Resources
 

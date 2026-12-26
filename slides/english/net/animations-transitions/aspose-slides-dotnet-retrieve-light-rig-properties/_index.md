@@ -116,16 +116,21 @@ In this tutorial, you've learned how to utilize Aspose.Slides for .NET to retrie
 Ready to enhance your presentations? Try implementing these features today!
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET used for?**
-   It's a powerful library for creating, modifying, and converting PowerPoint presentations programmatically in .NET environments.
-2. **How do I handle exceptions when retrieving light rig properties?**
-   Always check that the shape has a `ThreeDFormat` before calling methods on it to avoid null reference exceptions.
-3. **Can I apply these techniques to all shapes within a presentation?**
-   Yes, iterate over each slide and shape collection to apply or retrieve settings universally across your presentation.
-4. **What are some alternatives for manipulating PowerPoint presentations in .NET?**
-   Microsoft Office Interop can be used but requires an installation of PowerPoint on the machine. Aspose.Slides is a more flexible, server-side option.
-5. **How do I optimize performance when working with large presentations?**
-   Use resource management best practices like disposing of objects promptly and minimizing memory usage through efficient coding techniques.
+
+**What is Aspose.Slides for .NET used for?**  
+It's a powerful library for creating, modifying, and converting PowerPoint presentations programmatically in .NET environments.
+
+**How do I handle exceptions when retrieving light rig properties?**  
+Always check that the shape has a `ThreeDFormat` before calling methods on it to avoid null reference exceptions.
+
+**Can I apply these techniques to all shapes within a presentation?**  
+Yes, iterate over each slide and shape collection to apply or retrieve settings universally across your presentation.
+
+**What are some alternatives for manipulating PowerPoint presentations in .NET?**  
+Microsoft Office Interop can be used but requires an installation of PowerPoint on the machine. Aspose.Slides is a more flexible, server-side option.
+
+**How do I optimize performance when working with large presentations?**  
+Use resource management best practices like disposing of objects promptly and minimizing memory usage through efficient coding techniques.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

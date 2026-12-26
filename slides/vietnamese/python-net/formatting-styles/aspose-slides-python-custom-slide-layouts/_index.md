@@ -177,20 +177,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo bố cục sl
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
 
-3. **Tôi có thể thêm những loại chỗ giữ chỗ nào?**
-   - Có sẵn chỗ giữ chỗ cho nội dung, văn bản (dọc), biểu đồ và bảng.
+**Tôi có thể thêm những loại chỗ giữ chỗ nào?**  
+Có sẵn chỗ giữ chỗ cho nội dung, văn bản (dọc), biểu đồ và bảng.
 
-4. **Làm thế nào để lưu bài thuyết trình của tôi ở nhiều định dạng khác nhau?**
-   - Sử dụng `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` để chỉ định định dạng.
+**Làm thế nào để lưu bài thuyết trình của tôi ở nhiều định dạng khác nhau?**  
+Sử dụng `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` để chỉ định định dạng.
 
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Slides cho Python ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Slides cho Python ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -133,16 +133,22 @@ Anda telah mempelajari cara memuat presentasi dengan opsi untuk mengelola biner 
 - Integrasikan Aspose.Slides ke dalam aplikasi atau alur kerja yang lebih besar
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 ## Bagian FAQ
-1. **Apa kegunaan utama menghapus biner yang tertanam?**
-   - Untuk mengurangi ukuran file dan meningkatkan keamanan dengan menghapus data yang tidak diperlukan.
-2. **Bisakah saya menghitung bingkai OLE dalam presentasi tanpa slide?**
-   - Metode ini akan mengembalikan nol karena hanya mengulang pada slide yang ada saja.
-3. **Bagaimana cara menangani pengecualian selama pemuatan presentasi?**
-   - Gunakan blok try-catch untuk mengelola potensi pengecualian terkait IO atau format.
-4. **Apa keterbatasan Aspose.Slides untuk Java?**
-   - Meskipun hebat, beberapa fitur pengeditan lanjutan mungkin memerlukan versi atau lisensi yang lebih tinggi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
-   - Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan referensi API.
+
+**Apa kegunaan utama menghapus biner yang tertanam?**  
+Untuk mengurangi ukuran file dan meningkatkan keamanan dengan menghapus data yang tidak diperlukan.
+
+**Bisakah saya menghitung bingkai OLE dalam presentasi tanpa slide?**  
+Metode ini akan mengembalikan nol karena hanya mengulang pada slide yang ada saja.
+
+**Bagaimana cara menangani pengecualian selama pemuatan presentasi?**  
+Gunakan blok try-catch untuk mengelola potensi pengecualian terkait IO atau format.
+
+**Apa keterbatasan Aspose.Slides untuk Java?**  
+Meskipun hebat, beberapa fitur pengeditan lanjutan mungkin memerlukan versi atau lisensi yang lebih tinggi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**  
+Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan referensi API.
+
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/slides/java/
 - **Unduh**: https://releases.aspose.com/slides/java/

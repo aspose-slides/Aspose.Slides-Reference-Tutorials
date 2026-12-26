@@ -125,16 +125,21 @@ Per migliorare ulteriormente le tue competenze, esplora altre funzionalità di A
 **Prossimi passi**Prova a implementare questa tecnica in uno dei tuoi prossimi progetti. Sperimenta diverse configurazioni di percorso per scoprire possibilità creative!
 
 ## Sezione FAQ
-1. **Che cosa è una forma personalizzata composita?**
-   - Una forma composita combina più percorsi geometrici in un'unica forma unificata, consentendo la realizzazione di disegni complessi.
-2. **Posso usare Aspose.Slides per Python senza licenza?**
-   - Sì, inizia con una prova gratuita per esplorare le funzionalità di base. Per sfruttare tutte le funzionalità, valuta l'acquisto di una licenza temporanea o permanente.
-3. **Come posso aggiungere animazioni alle mie forme?**
-   - Aspose.Slides supporta le animazioni tramite le sue API. Consulta la documentazione per i dettagli.
-4. **È possibile esportare le presentazioni create con Aspose.Slides in altri formati?**
-   - Sì, Aspose.Slides supporta l'esportazione in vari formati come PDF e PNG.
-5. **Cosa devo fare se la mia presentazione non viene salvata correttamente?**
-   - Assicurati che il percorso della directory sia corretto e di disporre dei permessi di scrittura per la cartella specificata.
+
+**Che cosa è una forma personalizzata composita?**  
+Una forma composita combina più percorsi geometrici in un'unica forma unificata, consentendo la realizzazione di disegni complessi.
+
+**Posso usare Aspose.Slides per Python senza licenza?**  
+Sì, inizia con una prova gratuita per esplorare le funzionalità di base. Per sfruttare tutte le funzionalità, valuta l'acquisto di una licenza temporanea o permanente.
+
+**Come posso aggiungere animazioni alle mie forme?**  
+Aspose.Slides supporta le animazioni tramite le sue API. Consulta la documentazione per i dettagli.
+
+**È possibile esportare le presentazioni create con Aspose.Slides in altri formati?**  
+Sì, Aspose.Slides supporta l'esportazione in vari formati come PDF e PNG.
+
+**Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
+Assicurati che il percorso della directory sia corretto e di disporre dei permessi di scrittura per la cartella specificata.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

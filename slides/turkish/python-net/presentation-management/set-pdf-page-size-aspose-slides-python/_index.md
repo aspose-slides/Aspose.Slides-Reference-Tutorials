@@ -141,20 +141,20 @@ Sunumlarınızı bir profesyonel gibi dışa aktarmaya hazır mısınız? Deneyi
 
 ## SSS Bölümü
 
-1. **İçeriğimin PDF sayfa boyutuna sığdığından nasıl emin olabilirim?**
-   - Kullanmak `slides.SlideSizeScaleType.ENSURE_FIT` Slayt boyutunu ayarlarken.
+**İçeriğimin PDF sayfa boyutuna sığdığından nasıl emin olabilirim?**  
+Kullanmak `slides.SlideSizeScaleType.ENSURE_FIT` Slayt boyutunu ayarlarken.
 
-2. **A4 veya Letter dışında özel sayfa boyutları ayarlayabilir miyim?**
-   - Evet, Aspose.Slides, özel boyutlara izin verir `set_size()` belirli genişlik ve yükseklik parametreleri ile.
+**A4 veya Letter dışında özel sayfa boyutları ayarlayabilir miyim?**  
+Evet, Aspose.Slides, özel boyutlara izin verir `set_size()` belirli genişlik ve yükseklik parametreleri ile.
 
-3. **PDF çıktıları için yeterli çözünürlük nedir?**
-   - Yüksek kaliteli çıktı için 600 DPI (inç başına nokta) çözünürlük önerilir.
+**PDF çıktıları için yeterli çözünürlük nedir?**  
+Yüksek kaliteli çıktı için 600 DPI (inç başına nokta) çözünürlük önerilir.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük dosyaları parçalara ayırmayı veya görüntü çözünürlüklerini optimize etmeyi düşünün.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Büyük dosyaları parçalara ayırmayı veya görüntü çözünürlüklerini optimize etmeyi düşünün.
 
-5. **Aspose.Slides için ek kaynakları ve desteği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ve [Destek Forumu](https://forum.aspose.com/c/slides/11).
+**Aspose.Slides için ek kaynakları ve desteği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) Ve [Destek Forumu](https://forum.aspose.com/c/slides/11).
 
 ## Kaynaklar
 

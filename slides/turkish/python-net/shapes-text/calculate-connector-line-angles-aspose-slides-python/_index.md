@@ -142,11 +142,15 @@ Bu öğreticiyi takip ederek, Python için Aspose.Slides ile bağlayıcı çizgi
 - Aspose.Slides'ın yeteneklerini daha iyi keşfetmek için farklı sunumları deneyin.
 - Bu hesaplamaları daha büyük otomasyon iş akışlarına veya uygulamalarına entegre etmeyi düşünün.
 ## SSS Bölümü
-1. **Lisans olmadan Python için Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümüyle başlayabilirsiniz, ancak bazı özellikler sınırlı olabilir.
-2. **Hesaplanan açı yanlış görünüyorsa ne olur?**
-   - Giriş parametrelerini iki kez kontrol edin ve bunların amaçlanan boyutları ve çevirmeleri yansıttığından emin olun.
-3. **Bu yöntem dikdörtgen olmayan şekiller için de kullanılabilir mi?**
-   - Bu eğitimde çizgiler ve bağlayıcılar üzerinde duruluyor; diğer şekiller farklı yaklaşımlar gerektirebilir.
-4. **Bunu diğer sistemlerle nasıl entegre edebilirim?**
-   - Python kütüphanelerini şu şekilde kullanın: `requests` veya `smtplib` Hesaplanan verileri dış uygulamalarla paylaşmak.
+
+**Lisans olmadan Python için Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümüyle başlayabilirsiniz, ancak bazı özellikler sınırlı olabilir.
+
+**Hesaplanan açı yanlış görünüyorsa ne olur?**  
+Giriş parametrelerini iki kez kontrol edin ve bunların amaçlanan boyutları ve çevirmeleri yansıttığından emin olun.
+
+**Bu yöntem dikdörtgen olmayan şekiller için de kullanılabilir mi?**  
+Bu eğitimde çizgiler ve bağlayıcılar üzerinde duruluyor; diğer şekiller farklı yaklaşımlar gerektirebilir.
+
+**Bunu diğer sistemlerle nasıl entegre edebilirim?**  
+Python kütüphanelerini şu şekilde kullanın: `requests` veya `smtplib` Hesaplanan verileri dış uygulamalarla paylaşmak.

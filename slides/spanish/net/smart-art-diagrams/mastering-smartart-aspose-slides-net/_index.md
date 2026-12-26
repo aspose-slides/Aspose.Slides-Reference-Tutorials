@@ -127,16 +127,21 @@ Experimente más explorando otros tipos de diseño y personalizando la aparienci
 ¿Por qué no intentas implementar estas técnicas en tu próxima presentación? Comparte tus resultados o cualquier desafío que encuentres. ¡Nos encantaría saber de ti!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre los diseños BasicBlockList y BasicProcess?**
-   - `BasicBlockList` es ideal para viñetas simples, mientras que `BasicProcess` Se adapta a procesos paso a paso.
-2. **¿Puedo cambiar los colores de SmartArt usando Aspose.Slides?**
-   - Sí, puedes personalizar los colores a través de las propiedades del objeto SmartArt.
-3. **¿Cómo puedo garantizar un rendimiento óptimo al trabajar con presentaciones grandes?**
-   - Deseche los objetos de forma adecuada y controle el uso de la memoria para mantener la eficiencia.
-4. **¿Se requiere una licencia para todos los usos de Aspose.Slides?**
-   - Se necesita una licencia temporal o completa para uso comercial que no sea de prueba.
-5. **¿Qué opciones de soporte están disponibles si encuentro problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para apoyo comunitario y oficial.
+
+**¿Cuál es la diferencia entre los diseños BasicBlockList y BasicProcess?**  
+`BasicBlockList` es ideal para viñetas simples, mientras que `BasicProcess` Se adapta a procesos paso a paso.
+
+**¿Puedo cambiar los colores de SmartArt usando Aspose.Slides?**  
+Sí, puedes personalizar los colores a través de las propiedades del objeto SmartArt.
+
+**¿Cómo puedo garantizar un rendimiento óptimo al trabajar con presentaciones grandes?**  
+Deseche los objetos de forma adecuada y controle el uso de la memoria para mantener la eficiencia.
+
+**¿Se requiere una licencia para todos los usos de Aspose.Slides?**  
+Se necesita una licencia temporal o completa para uso comercial que no sea de prueba.
+
+**¿Qué opciones de soporte están disponibles si encuentro problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para apoyo comunitario y oficial.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/slides/net/

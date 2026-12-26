@@ -96,16 +96,22 @@ img.Save(outputDir + "/Notes_thumbnail_out.jpg", ImageFormat.Jpeg);
 通过本指南，您学习了如何使用 Aspose.Slides for .NET 从幻灯片注释生成缩略图。此功能可以显著增强您的演示文稿管理能力。探索 Aspose.Slides 的更多功能，进一步丰富您的应用程序。
 为了继续提高你的技能，深入研究 [Aspose 文档](https://reference.aspose.com/slides/net/) 并尝试该库提供的其他功能。
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？**
-   - 用于在 .NET 应用程序中管理 PowerPoint 演示文稿的综合库。
-2. **如何安装 Aspose.Slides？**
-   - 使用 NuGet、.NET CLI 或包管理器，如上所述。
-3. **我可以一次性生成所有幻灯片的缩略图吗？**
-   - 是的，迭代 `pres.Slides` 并对每张幻灯片应用相同的逻辑。
-4. **支持保存哪些图像格式的缩略图？**
-   - Aspose.Slides 支持各种格式，如 JPEG、PNG、BMP 等。
-5. **从大型演示文稿生成缩略图会对性能产生影响吗？**
-   - 按照性能注意事项部分中的讨论来优化您的代码，以减轻任何潜在的减速。
+
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中管理 PowerPoint 演示文稿的综合库。
+
+**如何安装 Aspose.Slides？**  
+使用 NuGet、.NET CLI 或包管理器，如上所述。
+
+**我可以一次性生成所有幻灯片的缩略图吗？**  
+是的，迭代 `pres.Slides` 并对每张幻灯片应用相同的逻辑。
+
+**支持保存哪些图像格式的缩略图？**  
+Aspose.Slides 支持各种格式，如 JPEG、PNG、BMP 等。
+
+**从大型演示文稿生成缩略图会对性能产生影响吗？**  
+按照性能注意事项部分中的讨论来优化您的代码，以减轻任何潜在的减速。
+
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/slides/net/)
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/net/)

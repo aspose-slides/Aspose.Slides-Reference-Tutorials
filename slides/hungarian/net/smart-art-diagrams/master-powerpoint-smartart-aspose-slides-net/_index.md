@@ -166,20 +166,20 @@ Készen állsz arra, hogy PowerPoint automatizálási készségeidet a következ
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Bontsa le a műveleteket, csak a szükséges tárgylemezeket töltse be, és használja fel `using` utasítások az erőforrások hatékony kezelésére.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Bontsa le a műveleteket, csak a szükséges tárgylemezeket töltse be, és használja fel `using` utasítások az erőforrások hatékony kezelésére.
 
-2. **Módosíthat az Aspose.Slides más elemeket, például diagramokat vagy táblázatokat?**
-   - Igen! Tekintse meg a könyvtár kiterjedt dokumentációját a SmartArt-módosításokon túlmutató funkciókért.
+**Módosíthat az Aspose.Slides más elemeket, például diagramokat vagy táblázatokat?**  
+Igen! Tekintse meg a könyvtár kiterjedt dokumentációját a SmartArt-módosításokon túlmutató funkciókért.
 
-3. **Milyen gyakori hibaelhárítási tippeket használhatok, ha egy prezentáció mentése nem megfelelő?**
-   - Mentés előtt győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze az írási jogosultságokat, és ellenőrizze, hogy minden objektum megfelelően megszűnt-e.
+**Milyen gyakori hibaelhárítási tippeket használhatok, ha egy prezentáció mentése nem megfelelő?**  
+Mentés előtt győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze az írási jogosultságokat, és ellenőrizze, hogy minden objektum megfelelően megszűnt-e.
 
-4. **Hogyan frissíthetek több prezentációt egyszerre?**
-   - Kötegelt feldolgozás megvalósítása fájlok egy gyűjteményén való iterációval, és a módosítások ugyanazon munkameneten belüli alkalmazásával.
+**Hogyan frissíthetek több prezentációt egyszerre?**  
+Kötegelt feldolgozás megvalósítása fájlok egy gyűjteményén való iterációval, és a módosítások ugyanazon munkameneten belüli alkalmazásával.
 
-5. **Hol találok további támogatást az Aspose.Slides-hez?**
-   - Látogatás [Aspose fóruma](https://forum.aspose.com/c/slides/11) vagy útmutatásért tekintse meg átfogó dokumentációjukat.
+**Hol találok további támogatást az Aspose.Slides-hez?**  
+Látogatás [Aspose fóruma](https://forum.aspose.com/c/slides/11) vagy útmutatásért tekintse meg átfogó dokumentációjukat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

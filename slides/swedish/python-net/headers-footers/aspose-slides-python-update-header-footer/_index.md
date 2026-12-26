@@ -134,16 +134,20 @@ Genom att följa den här guiden har du lärt dig hur du automatiserar processen
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides?**
-   - Använda `pip install aspose.slides` för en snabb installation.
-2. **Kan jag använda det här verktyget utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utforska funktioner.
-3. **Vilka format stöder Aspose.Slides?**
-   - Den stöder olika presentationsfilformat, inklusive PPT och PPTX.
-4. **Hur uppdaterar jag sidfotstexten för endast specifika bilder?**
-   - Ändra `set_all_footers_text` metodlogik för att rikta in sig på specifika bilder.
-5. **Var kan jag hitta mer detaljerad dokumentation om Aspose.Slides?**
-   - Besök [Asposes dokumentationssida](https://reference.aspose.com/slides/python-net/) för omfattande guider och API-referenser.
+**Hur installerar jag Aspose.Slides?**  
+Använda `pip install aspose.slides` för en snabb installation.
+
+**Kan jag använda det här verktyget utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utforska funktioner.
+
+**Vilka format stöder Aspose.Slides?**  
+Den stöder olika presentationsfilformat, inklusive PPT och PPTX.
+
+**Hur uppdaterar jag sidfotstexten för endast specifika bilder?**  
+Ändra `set_all_footers_text` metodlogik för att rikta in sig på specifika bilder.
+
+**Var kan jag hitta mer detaljerad dokumentation om Aspose.Slides?**  
+Besök [Asposes dokumentationssida](https://reference.aspose.com/slides/python-net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

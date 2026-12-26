@@ -129,16 +129,21 @@ Kami telah menjajaki penambahan dan manipulasi rangkaian bagan menggunakan Aspos
 Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah terapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi fitur-fiturnya.
-2. **Jenis grafik apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai jenis grafik termasuk kolom, garis, pai, dan banyak lagi.
-3. **Bagaimana cara menangani kumpulan data besar dalam bagan?**
-   - Optimalkan dengan memproses data secara batch dan pastikan manajemen memori yang efisien.
-4. **Apakah ada dukungan untuk nilai negatif dalam grafik?**
-   - Ya, Anda dapat menyertakan nilai negatif saat menambahkan titik data ke seri.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan menjelajahi tutorial dan contoh lebih lanjut.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Jenis grafik apa yang didukung Aspose.Slides?**  
+Mendukung berbagai jenis grafik termasuk kolom, garis, pai, dan banyak lagi.
+
+**Bagaimana cara menangani kumpulan data besar dalam bagan?**  
+Optimalkan dengan memproses data secara batch dan pastikan manajemen memori yang efisien.
+
+**Apakah ada dukungan untuk nilai negatif dalam grafik?**  
+Ya, Anda dapat menyertakan nilai negatif saat menambahkan titik data ke seri.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan menjelajahi tutorial dan contoh lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/net/)

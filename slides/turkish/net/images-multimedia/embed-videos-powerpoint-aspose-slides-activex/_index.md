@@ -146,20 +146,20 @@ Bu eğitim, bir PowerPoint şablonu kurmayı, slaytları ActiveX denetimleriyle 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı nasıl yüklerim?**
-   - Kurulum bölümünde açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Kurulum bölümünde açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
 
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Ücretsiz deneme sürümü mevcut, ancak genişletilmiş özellikler için lisans satın almayı düşünebilirsiniz.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Ücretsiz deneme sürümü mevcut, ancak genişletilmiş özellikler için lisans satın almayı düşünebilirsiniz.
 
-3. **ActiveX Denetimleri kullanılarak hangi tür medyalar birbirine bağlanabilir?**
-   - MP4 gibi desteklenen formatlardaki videolar doğrudan sunuma bağlanabilir.
+**ActiveX Denetimleri kullanılarak hangi tür medyalar birbirine bağlanabilir?**  
+MP4 gibi desteklenen formatlardaki videolar doğrudan sunuma bağlanabilir.
 
-4. **Sunumumda eksik olan videoları nasıl giderebilirim?**
-   - Dosya yollarını doğrulayın ve PowerPoint'inizin kullanılan video formatını desteklediğinden emin olun.
+**Sunumumda eksik olan videoları nasıl giderebilirim?**  
+Dosya yollarını doğrulayın ve PowerPoint'inizin kullanılan video formatını desteklediğinden emin olun.
 
-5. **Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**
-   - .NET Framework ve .NET Core/5+ dahil olmak üzere çok çeşitli .NET ortamlarıyla uyumludur.
+**Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**  
+.NET Framework ve .NET Core/5+ dahil olmak üzere çok çeşitli .NET ortamlarıyla uyumludur.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

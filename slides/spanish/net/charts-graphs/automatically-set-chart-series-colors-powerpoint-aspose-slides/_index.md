@@ -162,20 +162,21 @@ En este tutorial, aprendiste a automatizar la coloración de series de gráficos
 A continuación, considere explorar funciones más avanzadas de Aspose.Slides o integrarlo con otras herramientas de visualización de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el tipo de gráfico en Aspose.Slides?**
-   - Utilice valores diferentes de `ChartType` para crear varios tipos de gráficos como circular, de líneas, etc.
 
-2. **¿Puedo aplicar este método a presentaciones existentes?**
-   - Sí, simplemente cargue una presentación existente y siga pasos similares para modificar los gráficos.
+**¿Cómo cambio el tipo de gráfico en Aspose.Slides?**  
+Utilice valores diferentes de `ChartType` para crear varios tipos de gráficos como circular, de líneas, etc.
 
-3. **¿Qué pasa si mi fuente de datos es dinámica?**
-   - Adapte el código para extraer datos de bases de datos u otras fuentes antes de completar las series de gráficos.
+**¿Puedo aplicar este método a presentaciones existentes?**  
+Sí, simplemente cargue una presentación existente y siga pasos similares para modificar los gráficos.
 
-4. **¿Cómo puedo manejar grandes conjuntos de datos en Aspose.Slides?**
-   - Optimice el manejo de sus conjuntos de datos con bucles eficientes y considere dividir presentaciones grandes en presentaciones más pequeñas.
+**¿Qué pasa si mi fuente de datos es dinámica?**  
+Adapte el código para extraer datos de bases de datos u otras fuentes antes de completar las series de gráficos.
 
-5. **¿Cuáles son algunos problemas comunes al trabajar con gráficos en Aspose.Slides?**
-   - Asegúrese de que los tipos de datos sean correctos para los valores del gráfico y verifique que los índices de series y categorías coincidan con los rangos esperados.
+**¿Cómo puedo manejar grandes conjuntos de datos en Aspose.Slides?**  
+Optimice el manejo de sus conjuntos de datos con bucles eficientes y considere dividir presentaciones grandes en presentaciones más pequeñas.
+
+**¿Cuáles son algunos problemas comunes al trabajar con gráficos en Aspose.Slides?**  
+Asegúrese de que los tipos de datos sean correctos para los valores del gráfico y verifique que los índices de series y categorías coincidan con los rangos esperados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

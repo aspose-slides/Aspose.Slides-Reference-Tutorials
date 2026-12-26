@@ -140,16 +140,20 @@ Bây giờ bạn đã biết cách triển khai quyền truy cập PDF bằng As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập nhiều quyền trên một tệp PDF?**
-   - Kết hợp các quyền bằng toán tử bitwise OR, như được trình bày trong phần hướng dẫn.
-2. **Tôi có thể thay đổi mật khẩu sau khi cài đặt không?**
-   - Có, bạn có thể cấu hình lại `PdfOptions` và lưu lại bằng mật khẩu mới.
-3. **Điều gì xảy ra nếu tôi không loại bỏ đối tượng Presentation?**
-   - Điều này có thể dẫn đến rò rỉ bộ nhớ; hãy luôn sử dụng khối try-finally để dọn dẹp tài nguyên.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản Java không?**
-   - Bạn nên sử dụng Java 8 hoặc phiên bản mới hơn, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu chính thức.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mẫu mã.
+**Làm thế nào để thiết lập nhiều quyền trên một tệp PDF?**  
+Kết hợp các quyền bằng toán tử bitwise OR, như được trình bày trong phần hướng dẫn.
+
+**Tôi có thể thay đổi mật khẩu sau khi cài đặt không?**  
+Có, bạn có thể cấu hình lại `PdfOptions` và lưu lại bằng mật khẩu mới.
+
+**Điều gì xảy ra nếu tôi không loại bỏ đối tượng Presentation?**  
+Điều này có thể dẫn đến rò rỉ bộ nhớ; hãy luôn sử dụng khối try-finally để dọn dẹp tài nguyên.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản Java không?**  
+Bạn nên sử dụng Java 8 hoặc phiên bản mới hơn, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu chính thức.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

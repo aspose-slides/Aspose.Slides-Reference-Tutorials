@@ -162,16 +162,20 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti e a con
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - È una libreria .NET per la gestione programmatica delle presentazioni PowerPoint.
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, è disponibile una prova gratuita per testare le funzionalità prima di acquistare una licenza.
-3. **È possibile aggiornare i piè di pagina solo su singole diapositive?**
-   - Sì, accedendo a ciascuna diapositiva singolarmente tramite `Slide` oggetto e impostazione del testo del piè di pagina utilizzando `HeaderFooterManager`.
-4. **Come posso applicare intestazioni diverse alle varie sezioni della mia presentazione?**
-   - Crea diapositive master distinte per ogni sezione e personalizza le impostazioni delle intestazioni.
-5. **Aspose.Slides può gestire altri elementi di PowerPoint come le animazioni?**
-   - Sì, Aspose.Slides fornisce un supporto completo per la gestione delle presentazioni, comprese animazioni e contenuti multimediali.
+**Che cos'è Aspose.Slides?**  
+È una libreria .NET per la gestione programmatica delle presentazioni PowerPoint.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, è disponibile una prova gratuita per testare le funzionalità prima di acquistare una licenza.
+
+**È possibile aggiornare i piè di pagina solo su singole diapositive?**  
+Sì, accedendo a ciascuna diapositiva singolarmente tramite `Slide` oggetto e impostazione del testo del piè di pagina utilizzando `HeaderFooterManager`.
+
+**Come posso applicare intestazioni diverse alle varie sezioni della mia presentazione?**  
+Crea diapositive master distinte per ogni sezione e personalizza le impostazioni delle intestazioni.
+
+**Aspose.Slides può gestire altri elementi di PowerPoint come le animazioni?**  
+Sì, Aspose.Slides fornisce un supporto completo per la gestione delle presentazioni, comprese animazioni e contenuti multimediali.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

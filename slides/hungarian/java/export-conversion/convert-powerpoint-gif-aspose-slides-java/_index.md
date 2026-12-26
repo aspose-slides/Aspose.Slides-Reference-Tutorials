@@ -122,16 +122,20 @@ Fedezze fel az Aspose.Slides könyvtár további funkcióit, hogy még több leh
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagyméretű prezentációkat?**
-   - Optimalizáld a GIF-beállításokat, és fontold meg a konverziós folyamat szegmentálását.
-2. **Csak bizonyos diákat konvertálhatok?**
-   - Igen, diaindexek használatával jelölhet ki adott diákat konvertálásra.
-3. **Van korlátozás a diák számára egy GIF-ben?**
-   - Bár az Aspose.Slides nem szab explicit korlátokat, a teljesítménye nagyszámú dia esetén romolhat.
-4. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - A PPTX-en kívül számos formátumot támogat, beleértve a PDF-et és a képeket.
-5. **Hogyan javíthatom ki a konverzió során fellépő hibákat?**
-   - Ellenőrizd a könyvtár beállításait, és győződj meg arról, hogy a fájlok elérési útja helyesen van megadva.
+**Hogyan kezeljem a nagyméretű prezentációkat?**  
+Optimalizáld a GIF-beállításokat, és fontold meg a konverziós folyamat szegmentálását.
+
+**Csak bizonyos diákat konvertálhatok?**  
+Igen, diaindexek használatával jelölhet ki adott diákat konvertálásra.
+
+**Van korlátozás a diák számára egy GIF-ben?**  
+Bár az Aspose.Slides nem szab explicit korlátokat, a teljesítménye nagyszámú dia esetén romolhat.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+A PPTX-en kívül számos formátumot támogat, beleértve a PDF-et és a képeket.
+
+**Hogyan javíthatom ki a konverzió során fellépő hibákat?**  
+Ellenőrizd a könyvtár beállításait, és győződj meg arról, hogy a fájlok elérési útja helyesen van megadva.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)

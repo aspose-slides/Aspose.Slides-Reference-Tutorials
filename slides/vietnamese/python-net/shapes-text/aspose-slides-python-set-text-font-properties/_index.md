@@ -159,16 +159,21 @@ Thiết lập thuộc tính phông chữ văn bản bằng Aspose.Slides for Pyt
 Hãy thoải mái tìm hiểu sâu hơn bằng cách thử nghiệm các triển khai phức tạp hơn hoặc tích hợp với các hệ thống khác!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép các nhà phát triển thao tác các tệp PowerPoint theo chương trình.
-2. **Làm thế nào để thay đổi kích thước phông chữ trong hộp văn bản?**
-   - Sử dụng `portion_format.font_height` để thiết lập kích thước mong muốn theo điểm.
-3. **Tôi có thể sử dụng phông chữ tùy chỉnh chưa được cài đặt trên hệ thống của mình không?**
-   - Có, nhưng Aspose.Slides cần phải truy cập được chúng trong thời gian chạy.
-4. **Có thể áp dụng nhiều kiểu khác nhau cho nhiều đoạn văn không?**
-   - Hoàn toàn có thể truy cập và sửa đổi từng đoạn văn riêng lẻ bằng cách sử dụng `paragraphs` bộ sưu tập.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Triển khai xử lý hàng loạt và quản lý tài nguyên bằng trình quản lý ngữ cảnh.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép các nhà phát triển thao tác các tệp PowerPoint theo chương trình.
+
+**Làm thế nào để thay đổi kích thước phông chữ trong hộp văn bản?**  
+Sử dụng `portion_format.font_height` để thiết lập kích thước mong muốn theo điểm.
+
+**Tôi có thể sử dụng phông chữ tùy chỉnh chưa được cài đặt trên hệ thống của mình không?**  
+Có, nhưng Aspose.Slides cần phải truy cập được chúng trong thời gian chạy.
+
+**Có thể áp dụng nhiều kiểu khác nhau cho nhiều đoạn văn không?**  
+Hoàn toàn có thể truy cập và sửa đổi từng đoạn văn riêng lẻ bằng cách sử dụng `paragraphs` bộ sưu tập.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Triển khai xử lý hàng loạt và quản lý tài nguyên bằng trình quản lý ngữ cảnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

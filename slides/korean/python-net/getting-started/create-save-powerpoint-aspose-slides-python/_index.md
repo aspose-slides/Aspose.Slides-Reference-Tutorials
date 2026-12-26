@@ -136,20 +136,20 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides`.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides`.
 
-2. **스트림을 사용하여 PPTX 이외의 형식으로 프레젠테이션을 저장할 수 있나요?**
-   - 예, 원하는 형식을 지정하세요. `SaveFormat` 전화할 때 `save()`.
+**스트림을 사용하여 PPTX 이외의 형식으로 프레젠테이션을 저장할 수 있나요?**  
+예, 원하는 형식을 지정하세요. `SaveFormat` 전화할 때 `save()`.
 
-3. **Python용 Aspose.Slides에서 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적으로 설치 또는 라이선스 문제가 발생합니다. 설정 및 라이선스 취득 단계를 올바르게 따르세요.
+**Python용 Aspose.Slides에서 흔히 발생하는 문제는 무엇입니까?**  
+일반적으로 설치 또는 라이선스 문제가 발생합니다. 설정 및 라이선스 취득 단계를 올바르게 따르세요.
 
-4. **이 방법을 사용하여 멀티미디어 요소를 추가하는 것이 가능합니까?**
-   - 네, 이미지, 오디오, 비디오 프레임을 프로그래밍 방식으로 추가할 수 있습니다.
+**이 방법을 사용하여 멀티미디어 요소를 추가하는 것이 가능합니까?**  
+네, 이미지, 오디오, 비디오 프레임을 프로그래밍 방식으로 추가할 수 있습니다.
 
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 예시를 확인하세요.
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 

@@ -148,16 +148,21 @@ Khi sử dụng Aspose.Slides cho Java, hãy cân nhắc những điều sau đ�
 Trong hướng dẫn này, chúng tôi đã khám phá cách thêm và truy xuất siêu liên kết macro bằng Aspose.Slides for Java. Bằng cách làm theo các bước này, bạn có thể tạo các bài thuyết trình tương tác và động giúp tăng cường sự tương tác của người dùng. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng bổ sung của Aspose.Slides hoặc tích hợp nó với các hệ thống khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Siêu liên kết macro là gì?**
-   - Siêu liên kết macro sẽ kích hoạt mã cụ thể khi được nhấp vào trong bản trình bày.
-2. **Làm thế nào để thay đổi kích thước và vị trí của hình dạng trong slide của tôi?**
-   - Sử dụng `addAutoShape` các tham số của phương pháp để điều chỉnh kích thước và vị trí.
-3. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, nhưng hãy đảm bảo bạn tuân thủ các biện pháp tốt nhất để quản lý bộ nhớ.
-4. **Tôi phải làm sao nếu gặp lỗi khi thiết lập siêu liên kết?**
-   - Kiểm tra xem hình dạng của bạn đã được thêm đúng chưa và tên macro đã tồn tại chưa.
-5. **Làm thế nào tôi có thể tìm hiểu thêm về các tính năng nâng cao của Aspose.Slides?**
-   - Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Siêu liên kết macro là gì?**  
+Siêu liên kết macro sẽ kích hoạt mã cụ thể khi được nhấp vào trong bản trình bày.
+
+**Làm thế nào để thay đổi kích thước và vị trí của hình dạng trong slide của tôi?**  
+Sử dụng `addAutoShape` các tham số của phương pháp để điều chỉnh kích thước và vị trí.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, nhưng hãy đảm bảo bạn tuân thủ các biện pháp tốt nhất để quản lý bộ nhớ.
+
+**Tôi phải làm sao nếu gặp lỗi khi thiết lập siêu liên kết?**  
+Kiểm tra xem hình dạng của bạn đã được thêm đúng chưa và tên macro đã tồn tại chưa.
+
+**Làm thế nào tôi có thể tìm hiểu thêm về các tính năng nâng cao của Aspose.Slides?**  
+Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện về cách sử dụng Aspose.Slides cho Java: [Tài liệu chính thức](https://reference.aspose.com/slides/java/)

@@ -168,20 +168,20 @@ Készen állsz arra, hogy a PowerPoint-kezelésedet a következő szintre emeld?
 
 ## GYIK szekció
 
-1. **A PowerPoint mely verzióit támogatja az Aspose.Slides?**
-   - Széles skálát támogat, a régebbi formátumoktól, mint például a PPT95, az újabbakig, mint a PPTX és az ODP.
+**A PowerPoint mely verzióit támogatja az Aspose.Slides?**  
+Széles skálát támogat, a régebbi formátumoktól, mint például a PPT95, az újabbakig, mint a PPTX és az ODP.
 
-2. **Módosíthatom a dia tartalmát az Aspose.Slides segítségével?**
-   - Természetesen! Programozottan frissíthet szöveget, képeket, alakzatokat és egyebeket.
+**Módosíthatom a dia tartalmát az Aspose.Slides segítségével?**  
+Természetesen! Programozottan frissíthet szöveget, képeket, alakzatokat és egyebeket.
 
-3. **Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**
-   - A try-catch blokkok segítségével kezelhetjük a lehetséges hibákat szabályosan, különösen a fájl I/O műveletek során.
+**Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**  
+A try-catch blokkok segítségével kezelhetjük a lehetséges hibákat szabályosan, különösen a fájl I/O műveletek során.
 
-4. **Lehetséges a prezentációkat különböző formátumokba konvertálni?**
-   - Igen, a prezentációkat különféle formátumokba exportálhatja, beleértve a PDF-et és a képfájlokat is.
+**Lehetséges a prezentációkat különböző formátumokba konvertálni?**  
+Igen, a prezentációkat különféle formátumokba exportálhatja, beleértve a PDF-et és a képfájlokat is.
 
-5. **Használható az Aspose.Slides webes alkalmazásokban?**
-   - Határozottan! Kompatibilis a .NET Core-ral, így asztali és webes környezetekben is használható.
+**Használható az Aspose.Slides webes alkalmazásokban?**  
+Határozottan! Kompatibilis a .NET Core-ral, így asztali és webes környezetekben is használható.
 
 ## Erőforrás
 

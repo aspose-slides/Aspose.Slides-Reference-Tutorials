@@ -169,16 +169,21 @@ A teljesítmény optimalizálása kulcsfontosságú, különösen nagy adathalma
 Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre és szabhatsz testre TreeMap diagramokat PowerPointban az Aspose.Slides for Java használatával. Ez a hatékony funkció a hierarchikus adatszerkezetekbe való betekintéssel fokozhatja a prezentációid minőségét. Az Aspose.Slides képességeinek további felfedezéséhez érdemes megfontolni más diagramtípusok és speciális testreszabási lehetőségek megismerését.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, korlátozott funkciókkal kipróbálhatja az ingyenes próbaverzió segítségével.
-2. **Hogyan frissíthetek az Aspose.Slides újabb verziójára?**
-   - Cserélje le a jelenlegi függőségét itt: `pom.xml` vagy `build.gradle` az új verziószámmal, és fordítsd újra a projektet.
-3. **Mi van, ha a diagram adataim meghaladják a memóriakorlátot?**
-   - Optimalizálja az adatkezelést kisebb adattömbök feldolgozásával vagy hatékonyabb algoritmusok használatával.
-4. **Az Aspose.Slides kompatibilis az összes Java környezettel?**
-   - JDK 16-os vagy újabb verziót igényel; a telepítés előtt győződjön meg a kompatibilitásról.
-5. **Testreszabhatom a TreeMap diagramok megjelenését?**
-   - Igen, a mélyebb testreszabáshoz további stílusbeállításokat is felfedezhet az API dokumentációjában.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, korlátozott funkciókkal kipróbálhatja az ingyenes próbaverzió segítségével.
+
+**Hogyan frissíthetek az Aspose.Slides újabb verziójára?**  
+Cserélje le a jelenlegi függőségét itt: `pom.xml` vagy `build.gradle` az új verziószámmal, és fordítsd újra a projektet.
+
+**Mi van, ha a diagram adataim meghaladják a memóriakorlátot?**  
+Optimalizálja az adatkezelést kisebb adattömbök feldolgozásával vagy hatékonyabb algoritmusok használatával.
+
+**Az Aspose.Slides kompatibilis az összes Java környezettel?**  
+JDK 16-os vagy újabb verziót igényel; a telepítés előtt győződjön meg a kompatibilitásról.
+
+**Testreszabhatom a TreeMap diagramok megjelenését?**  
+Igen, a mélyebb testreszabáshoz további stílusbeállításokat is felfedezhet az API dokumentációjában.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

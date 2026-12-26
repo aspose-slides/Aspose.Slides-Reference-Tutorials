@@ -125,16 +125,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Hãy thử triển khai các chuyển đổi này vào dự án của bạn hoặc khám phá các tính năng nâng cao hơn trong thư viện Aspose.Slides.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý và chuyển đổi các bài thuyết trình PowerPoint theo chương trình sử dụng Java.
-2. **Tôi có thể thay đổi phông chữ động trong quá trình chuyển đổi không?**
-   - Có, bằng cách thiết lập các phông chữ mặc định thông thường khác nhau như được trình bày trong hướng dẫn.
-3. **Aspose.Slides có tương thích với tất cả các phiên bản Java không?**
-   - Nó hỗ trợ nhiều phiên bản JDK, nhưng phiên bản 25.4 yêu cầu ít nhất JDK 16.
-4. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa môi trường Java của bạn và sử dụng các tính năng quản lý bộ nhớ của Aspose.Slides.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý và chuyển đổi các bài thuyết trình PowerPoint theo chương trình sử dụng Java.
+
+**Tôi có thể thay đổi phông chữ động trong quá trình chuyển đổi không?**  
+Có, bằng cách thiết lập các phông chữ mặc định thông thường khác nhau như được trình bày trong hướng dẫn.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản Java không?**  
+Nó hỗ trợ nhiều phiên bản JDK, nhưng phiên bản 25.4 yêu cầu ít nhất JDK 16.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa môi trường Java của bạn và sử dụng các tính năng quản lý bộ nhớ của Aspose.Slides.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chính thức tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

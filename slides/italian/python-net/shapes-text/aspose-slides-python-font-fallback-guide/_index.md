@@ -128,16 +128,20 @@ Esplora poi le altre funzionalità di Aspose.Slides per migliorare ulteriormente
 
 ## Sezione FAQ
 
-1. **Che cos'è una regola di fallback del font?**
-   - Garantisce che vengano utilizzati font alternativi se determinati caratteri non sono disponibili nel font principale.
-2. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides`.
-3. **Posso utilizzare più font in un'unica regola di fallback?**
-   - Sì, puoi specificare più font separati da virgole.
-4. **Cosa succede se la mia presentazione non viene visualizzata correttamente dopo aver applicato queste regole?**
-   - Controlla attentamente gli intervalli Unicode e assicurati che i font specificati siano installati sul sistema.
-5. **Come posso gestire le prestazioni con presentazioni di grandi dimensioni?**
-   - Ottimizza l'utilizzo dei font e gestisci in modo efficiente le risorse di memoria.
+**Che cos'è una regola di fallback del font?**  
+Garantisce che vengano utilizzati font alternativi se determinati caratteri non sono disponibili nel font principale.
+
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides`.
+
+**Posso utilizzare più font in un'unica regola di fallback?**  
+Sì, puoi specificare più font separati da virgole.
+
+**Cosa succede se la mia presentazione non viene visualizzata correttamente dopo aver applicato queste regole?**  
+Controlla attentamente gli intervalli Unicode e assicurati che i font specificati siano installati sul sistema.
+
+**Come posso gestire le prestazioni con presentazioni di grandi dimensioni?**  
+Ottimizza l'utilizzo dei font e gestisci in modo efficiente le risorse di memoria.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

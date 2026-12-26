@@ -123,16 +123,20 @@ Considere explorar más funciones de Aspose.Slides, como editar el contenido de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Es una potente biblioteca que permite la manipulación y gestión de presentaciones de PowerPoint mediante programación.
-2. **¿Cómo obtengo una licencia de prueba gratuita?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-3. **¿También puedo abrir archivos .ppt?**
-   - Sí, Aspose.Slides admite varios formatos de PowerPoint, incluidos .ppt y .pptx.
-4. **¿Qué debo hacer si el número de diapositivas es incorrecto?**
-   - Asegúrese de que su archivo de presentación no esté dañado y de que esté utilizando la última versión de Aspose.Slides.
-5. **¿Existen limitaciones con la prueba gratuita?**
-   - La prueba gratuita puede tener restricciones de funciones, que se eliminan al comprar una licencia u obtener una licencia temporal.
+**¿Qué es Aspose.Slides para Python?**  
+Es una potente biblioteca que permite la manipulación y gestión de presentaciones de PowerPoint mediante programación.
+
+**¿Cómo obtengo una licencia de prueba gratuita?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿También puedo abrir archivos .ppt?**  
+Sí, Aspose.Slides admite varios formatos de PowerPoint, incluidos .ppt y .pptx.
+
+**¿Qué debo hacer si el número de diapositivas es incorrecto?**  
+Asegúrese de que su archivo de presentación no esté dañado y de que esté utilizando la última versión de Aspose.Slides.
+
+**¿Existen limitaciones con la prueba gratuita?**  
+La prueba gratuita puede tener restricciones de funciones, que se eliminan al comprar una licencia u obtener una licencia temporal.
 
 ## Recursos
 - **Documentación:** [Documentación de Python de Aspose Slides](https://reference.aspose.com/slides/python-net/)

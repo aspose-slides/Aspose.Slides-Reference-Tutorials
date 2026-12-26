@@ -122,16 +122,22 @@ Om optimale prestaties te garanderen:
 Je beheerst nu hoe je aangepaste documenteigenschappen in PowerPoint kunt toevoegen, openen en verwijderen met Aspose.Slides voor Java. Deze vaardigheden helpen je om presentatiemetadata effectief te beheren, waardoor je beter in staat bent om content op maat te leveren.
 Volgende stappen? Experimenteer met het integreren van deze technieken in je projecten of ontdek meer functies van Aspose.Slides voor Java. Veel plezier met coderen!
 ## FAQ-sectie
-1. **Kan ik niet-tekenreekseigenschappen toevoegen?**
-   - Ja, Aspose.Slides ondersteunt verschillende gegevenstypen, waaronder gehele getallen en tekenreeksen.
-2. **Wat gebeurt er als er al een aangepaste eigenschap bestaat?**
-   - De bestaande eigenschap wordt overschreven met de nieuwe waarde die u instelt.
-3. **Hoe ga ik om met grote presentaties?**
-   - Optimaliseer door onnodige eigenschappen te verwijderen en het geheugen effectief te beheren.
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - U kunt beginnen met een gratis proefversie of een tijdelijke licentie aanvragen voor volledige toegang tot de functies.
-5. **Kan ik dit integreren met andere systemen?**
-   - Ja, aangepaste eigenschappen kunnen worden gebruikt als integratiepunten met andere softwareoplossingen.
+
+**Kan ik niet-tekenreekseigenschappen toevoegen?**  
+Ja, Aspose.Slides ondersteunt verschillende gegevenstypen, waaronder gehele getallen en tekenreeksen.
+
+**Wat gebeurt er als er al een aangepaste eigenschap bestaat?**  
+De bestaande eigenschap wordt overschreven met de nieuwe waarde die u instelt.
+
+**Hoe ga ik om met grote presentaties?**  
+Optimaliseer door onnodige eigenschappen te verwijderen en het geheugen effectief te beheren.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+U kunt beginnen met een gratis proefversie of een tijdelijke licentie aanvragen voor volledige toegang tot de functies.
+
+**Kan ik dit integreren met andere systemen?**  
+Ja, aangepaste eigenschappen kunnen worden gebruikt als integratiepunten met andere softwareoplossingen.
+
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)
 - **Downloaden:** [Laatste Aspose.Slides-release](https://releases.aspose.com/slides/java/)

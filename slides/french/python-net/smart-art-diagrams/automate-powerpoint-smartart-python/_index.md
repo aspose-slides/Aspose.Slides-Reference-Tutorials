@@ -113,16 +113,22 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Slides 
 En suivant ce guide, vous avez appris à automatiser la création et la modification de graphiques SmartArt dans PowerPoint avec Aspose.Slides pour Python. Cette compétence peut considérablement optimiser votre flux de travail, vous permettant de vous concentrer sur le contenu plutôt que sur la mise en forme manuelle. 
 **Prochaines étapes :** Découvrez d’autres fonctionnalités d’Aspose.Slides, telles que les transitions de diapositives ou les effets d’animation, pour améliorer davantage vos présentations.
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser pip : `pip install aspose.slides`
-2. **Puis-je modifier un SmartArt existant dans une présentation ?**
-   - Oui, vous pouvez accéder aux nœuds et les modifier dans les graphiques SmartArt existants.
-3. **Quelles sont les meilleures pratiques pour utiliser Aspose.Slides avec Python ?**
-   - Gérez toujours les ressources de manière efficace et suivez les techniques appropriées d’élimination des objets.
-4. **Existe-t-il un support pour d’autres formats PowerPoint ?**
-   - Oui, Aspose.Slides prend en charge divers formats tels que PPTX, PDF, etc.
-5. **Comment puis-je obtenir un permis temporaire ?**
-   - Visitez le [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser pip : `pip install aspose.slides`
+
+**Puis-je modifier un SmartArt existant dans une présentation ?**  
+Oui, vous pouvez accéder aux nœuds et les modifier dans les graphiques SmartArt existants.
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Slides avec Python ?**  
+Gérez toujours les ressources de manière efficace et suivez les techniques appropriées d’élimination des objets.
+
+**Existe-t-il un support pour d’autres formats PowerPoint ?**  
+Oui, Aspose.Slides prend en charge divers formats tels que PPTX, PDF, etc.
+
+**Comment puis-je obtenir un permis temporaire ?**  
+Visitez le [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
 ## Ressources
 - **Documentation:** [Diapositives Aspose pour la documentation Python](https://reference.aspose.com/slides/python-net/)
 - **Télécharger:** [Téléchargements de diapositives Aspose pour Python](https://releases.aspose.com/slides/python-net/)

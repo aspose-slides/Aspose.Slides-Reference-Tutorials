@@ -149,16 +149,22 @@ Aspose.Slides for Python을 사용하여 SmartArt 자식 노드를 효과적으�
 
 한 단계 더 발전시킬 준비가 되셨나요? 다음 프레젠테이션 프로젝트에 이 기법들을 적용해 보세요!
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   Aspose.Slides는 Python을 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고, 조작하고, 변환할 수 있는 강력한 라이브러리입니다.
-2. **다른 프로그래밍 언어로 SmartArt 모양을 조작할 수 있나요?**
-   네, Aspose.Slides는 .NET, Java, C++ 등 여러 언어를 지원합니다.
-3. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   동시 노드 조작을 제한하고 메모리를 효과적으로 관리하여 최적화합니다.
-4. **Aspose.Slides의 라이선스 옵션은 무엇입니까?**
-   옵션으로는 무료 체험판, 임시 라이선스 또는 전체 라이선스 구매가 있습니다.
-5. **Python에서 Aspose.Slides를 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   공식 문서와 포럼을 방문하여 포괄적인 가이드와 커뮤니티 지원을 받아보세요.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+Aspose.Slides는 Python을 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고, 조작하고, 변환할 수 있는 강력한 라이브러리입니다.
+
+**다른 프로그래밍 언어로 SmartArt 모양을 조작할 수 있나요?**  
+네, Aspose.Slides는 .NET, Java, C++ 등 여러 언어를 지원합니다.
+
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+동시 노드 조작을 제한하고 메모리를 효과적으로 관리하여 최적화합니다.
+
+**Aspose.Slides의 라이선스 옵션은 무엇입니까?**  
+옵션으로는 무료 체험판, 임시 라이선스 또는 전체 라이선스 구매가 있습니다.
+
+**Python에서 Aspose.Slides를 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+공식 문서와 포럼을 방문하여 포괄적인 가이드와 커뮤니티 지원을 받아보세요.
+
 ## 자원
 - **선적 서류 비치**: [Python용 Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)
 - **다운로드**: [Aspose.Slides 릴리스](https://releases.aspose.com/slides/python-net/)

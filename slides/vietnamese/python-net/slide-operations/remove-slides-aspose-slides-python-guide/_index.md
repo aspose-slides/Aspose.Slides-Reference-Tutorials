@@ -127,16 +127,20 @@ Trong hướng dẫn này, bạn đã học cách xóa một slide khỏi bản 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác các bài thuyết trình PowerPoint bằng Python.
-2. **Tôi có thể xóa nhiều slide cùng lúc không?**
-   - Vâng, lặp lại thông qua `pres.slides` thu thập và áp dụng `remove()` phương pháp cho từng slide mong muốn.
-3. **Có giới hạn số lượng slide tôi có thể xử lý không?**
-   - Hiệu suất có thể thay đổi đối với các bài thuyết trình có dung lượng lớn; hãy theo dõi mức sử dụng tài nguyên cho phù hợp.
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi xóa slide như thế nào?**
-   - Sử dụng các khối try-except để phát hiện và xử lý mọi lỗi trong quá trình thao tác trên slide.
-5. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có phiên bản dùng thử, nhưng để có đầy đủ tính năng thì cần phải có giấy phép.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác các bài thuyết trình PowerPoint bằng Python.
+
+**Tôi có thể xóa nhiều slide cùng lúc không?**  
+Vâng, lặp lại thông qua `pres.slides` thu thập và áp dụng `remove()` phương pháp cho từng slide mong muốn.
+
+**Có giới hạn số lượng slide tôi có thể xử lý không?**  
+Hiệu suất có thể thay đổi đối với các bài thuyết trình có dung lượng lớn; hãy theo dõi mức sử dụng tài nguyên cho phù hợp.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi xóa slide như thế nào?**  
+Sử dụng các khối try-except để phát hiện và xử lý mọi lỗi trong quá trình thao tác trên slide.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có phiên bản dùng thử, nhưng để có đầy đủ tính năng thì cần phải có giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -133,20 +133,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách lấy và truy cậ
 Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển khai giải pháp này vào các dự án của riêng bạn và xem nó có thể biến đổi quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Hình dạng Mực trong PowerPoint là gì?**
-   - Hình dạng Mực cho phép người dùng vẽ các đường tự do trực tiếp trên trang chiếu, hữu ích cho chú thích hoặc thiết kế sáng tạo.
 
-2. **Làm thế nào để đảm bảo Aspose.Slides hoạt động chính xác với dự án .NET của tôi?**
-   - Xác minh khả năng tương thích của phiên bản .NET của dự án và đảm bảo tất cả các phần phụ thuộc đã được cài đặt.
+**Hình dạng Mực trong PowerPoint là gì?**  
+Hình dạng Mực cho phép người dùng vẽ các đường tự do trực tiếp trên trang chiếu, hữu ích cho chú thích hoặc thiết kế sáng tạo.
 
-3. **Tôi có thể chỉnh sửa nhiều hình dạng Ink cùng một lúc không?**
-   - Có, bằng cách lặp lại bộ sưu tập hình dạng của slide, bạn có thể áp dụng các thay đổi cho từng đối tượng Ink theo cách lập trình.
+**Làm thế nào để đảm bảo Aspose.Slides hoạt động chính xác với dự án .NET của tôi?**  
+Xác minh khả năng tương thích của phiên bản .NET của dự án và đảm bảo tất cả các phần phụ thuộc đã được cài đặt.
 
-4. **Nếu bài thuyết trình của tôi không có bất kỳ hình dạng Mực nào thì sao?**
-   - Đảm bảo bài thuyết trình của bạn bao gồm ít nhất một hình dạng Mực hoặc điều chỉnh mã để xử lý các tình huống như vậy một cách khéo léo.
+**Tôi có thể chỉnh sửa nhiều hình dạng Ink cùng một lúc không?**  
+Có, bằng cách lặp lại bộ sưu tập hình dạng của slide, bạn có thể áp dụng các thay đổi cho từng đối tượng Ink theo cách lập trình.
 
-5. **Tôi phải xử lý việc cấp phép cho Aspose.Slides trong môi trường sản xuất như thế nào?**
-   - Mua giấy phép đăng ký và áp dụng nó bằng cách sử dụng `License.SetLicense()` phương pháp như đã trình bày trước đó.
+**Nếu bài thuyết trình của tôi không có bất kỳ hình dạng Mực nào thì sao?**  
+Đảm bảo bài thuyết trình của bạn bao gồm ít nhất một hình dạng Mực hoặc điều chỉnh mã để xử lý các tình huống như vậy một cách khéo léo.
+
+**Tôi phải xử lý việc cấp phép cho Aspose.Slides trong môi trường sản xuất như thế nào?**  
+Mua giấy phép đăng ký và áp dụng nó bằng cách sử dụng `License.SetLicense()` phương pháp như đã trình bày trước đó.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

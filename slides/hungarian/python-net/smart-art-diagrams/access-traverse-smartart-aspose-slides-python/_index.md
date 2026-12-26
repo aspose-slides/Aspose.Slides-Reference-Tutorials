@@ -139,16 +139,20 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit az át
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához Pythonban.
-2. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, kipróbálhatod az ingyenes próbaverziót, hogy teljes mértékben felfedezhesd az összes funkciót.
-3. **Hogyan biztosíthatom, hogy a szkriptem hatékonyan kezelje a nagy fájlokat?**
-   - Használjon kontextuskezelőket, és rendszeresen frissítse a könyvtárát az optimalizált teljesítmény érdekében.
-4. **Mi van, ha a SmartArt nem ismerhető fel a bemutatómban?**
-   - Ellenőrizze az alakzat típusát a következővel: `isinstance` annak megerősítéséhez, hogy SmartArt-objektumról van szó.
-5. **Integrálható az Aspose.Slides más Python könyvtárakkal?**
-   - Természetesen, az API-ját olyan könyvtárakkal együtt használhatod, mint a pandas vagy a matplotlib, a továbbfejlesztett adatfeldolgozási és vizualizációs feladatokhoz.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához Pythonban.
+
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, kipróbálhatod az ingyenes próbaverziót, hogy teljes mértékben felfedezhesd az összes funkciót.
+
+**Hogyan biztosíthatom, hogy a szkriptem hatékonyan kezelje a nagy fájlokat?**  
+Használjon kontextuskezelőket, és rendszeresen frissítse a könyvtárát az optimalizált teljesítmény érdekében.
+
+**Mi van, ha a SmartArt nem ismerhető fel a bemutatómban?**  
+Ellenőrizze az alakzat típusát a következővel: `isinstance` annak megerősítéséhez, hogy SmartArt-objektumról van szó.
+
+**Integrálható az Aspose.Slides más Python könyvtárakkal?**  
+Természetesen, az API-ját olyan könyvtárakkal együtt használhatod, mint a pandas vagy a matplotlib, a továbbfejlesztett adatfeldolgozási és vizualizációs feladatokhoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -128,16 +128,20 @@ Entdecken Sie als Nächstes weitere Funktionen von Aspose.Slides, um Ihre Präse
 
 ## FAQ-Bereich
 
-1. **Was ist eine Font-Fallback-Regel?**
-   - Es stellt sicher, dass alternative Schriftarten verwendet werden, wenn bestimmte Zeichen in der primären Schriftart nicht verfügbar sind.
-2. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides`.
-3. **Kann ich mehrere Schriftarten in einer einzigen Fallback-Regel verwenden?**
-   - Ja, Sie können mehrere Schriftarten durch Kommas getrennt angeben.
-4. **Was passiert, wenn meine Präsentation nach dem Anwenden dieser Regeln nicht richtig gerendert wird?**
-   - Überprüfen Sie die Unicode-Bereiche noch einmal und stellen Sie sicher, dass die von Ihnen angegebenen Schriftarten auf dem System installiert sind.
-5. **Wie verwalte ich die Leistung bei großen Präsentationen?**
-   - Optimieren Sie die Schriftartennutzung und verwalten Sie Speicherressourcen effizient.
+**Was ist eine Font-Fallback-Regel?**  
+Es stellt sicher, dass alternative Schriftarten verwendet werden, wenn bestimmte Zeichen in der primären Schriftart nicht verfügbar sind.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides`.
+
+**Kann ich mehrere Schriftarten in einer einzigen Fallback-Regel verwenden?**  
+Ja, Sie können mehrere Schriftarten durch Kommas getrennt angeben.
+
+**Was passiert, wenn meine Präsentation nach dem Anwenden dieser Regeln nicht richtig gerendert wird?**  
+Überprüfen Sie die Unicode-Bereiche noch einmal und stellen Sie sicher, dass die von Ihnen angegebenen Schriftarten auf dem System installiert sind.
+
+**Wie verwalte ich die Leistung bei großen Präsentationen?**  
+Optimieren Sie die Schriftartennutzung und verwalten Sie Speicherressourcen effizient.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -182,20 +182,21 @@ We've explored setting up presentations, accessing charts, customizing leader li
 To take things further, explore the extensive [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) or try out some new challenges with the library.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Java?**
-   - Use Maven or Gradle dependencies as shown above, or download directly from the [Aspose website](https://releases.aspose.com/slides/java/).
 
-2. **Can I modify multiple charts in a single presentation?**
-   - Yes, iterate through slides and shapes to access multiple charts.
+**How do I install Aspose.Slides for Java?**  
+Use Maven or Gradle dependencies as shown above, or download directly from the [Aspose website](https://releases.aspose.com/slides/java/).
 
-3. **What if leader lines are not visible?**
-   - Ensure data labels have `showLeaderLines` set to true.
+**Can I modify multiple charts in a single presentation?**  
+Yes, iterate through slides and shapes to access multiple charts.
 
-4. **How do I troubleshoot installation issues?**
-   - Verify dependency versions match your project setup; consult [Aspose forums](https://forum.aspose.com/c/slides/11) for support.
+**What if leader lines are not visible?**  
+Ensure data labels have `showLeaderLines` set to true.
 
-5. **Is Aspose.Slides Java compatible with all PowerPoint formats?**
-   - It supports various formats, including PPT and PPTX. Check the documentation for specifics.
+**How do I troubleshoot installation issues?**  
+Verify dependency versions match your project setup; consult [Aspose forums](https://forum.aspose.com/c/slides/11) for support.
+
+**Is Aspose.Slides Java compatible with all PowerPoint formats?**  
+It supports various formats, including PPT and PPTX. Check the documentation for specifics.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

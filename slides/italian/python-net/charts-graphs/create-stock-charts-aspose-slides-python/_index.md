@@ -140,16 +140,21 @@ L'adozione di queste pratiche garantisce prestazioni fluide anche quando si gest
 Creare grafici azionari utilizzando Aspose.Slides per Python è un modo semplice ma potente per visualizzare i dati finanziari. Seguendo questa guida, hai imparato a configurare il tuo ambiente, ad aggiungere e configurare un grafico e a personalizzarne l'aspetto. Per esplorare ulteriormente le funzionalità di Aspose.Slides, potresti sperimentare diversi tipi di grafico o integrare ulteriori fonti dati.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una licenza temporanea per valutare tutte le funzionalità senza restrizioni.
-2. **Quali sono i tipi di grafico supportati in Aspose.Slides?**
-   - Oltre ai grafici azionari, supporta vari altri tipi di grafici, come grafici a barre, a linee, a torta, ecc.
-3. **Come posso aggiornare i dati di un grafico esistente?**
-   - Accedere e modificare i punti dati della serie come mostrato sopra.
-4. **È possibile esportare i grafici in formati diversi da PowerPoint?**
-   - Aspose.Slides si concentra principalmente sui formati di presentazione; è tuttavia possibile trasformare i grafici in immagini per altri usi.
-5. **Posso integrare la creazione di grafici azionari con un'applicazione web?**
-   - Sì, utilizzando framework come Flask o Django, è possibile generare e servire presentazioni in modo dinamico.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una licenza temporanea per valutare tutte le funzionalità senza restrizioni.
+
+**Quali sono i tipi di grafico supportati in Aspose.Slides?**  
+Oltre ai grafici azionari, supporta vari altri tipi di grafici, come grafici a barre, a linee, a torta, ecc.
+
+**Come posso aggiornare i dati di un grafico esistente?**  
+Accedere e modificare i punti dati della serie come mostrato sopra.
+
+**È possibile esportare i grafici in formati diversi da PowerPoint?**  
+Aspose.Slides si concentra principalmente sui formati di presentazione; è tuttavia possibile trasformare i grafici in immagini per altri usi.
+
+**Posso integrare la creazione di grafici azionari con un'applicazione web?**  
+Sì, utilizzando framework come Flask o Django, è possibile generare e servire presentazioni in modo dinamico.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

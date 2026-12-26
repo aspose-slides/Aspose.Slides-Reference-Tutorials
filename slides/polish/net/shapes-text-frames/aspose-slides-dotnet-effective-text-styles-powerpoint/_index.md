@@ -157,20 +157,20 @@ Gotowy, aby przenieść swoje umiejętności zarządzania prezentacjami na wyżs
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca manipulowanie prezentacjami PowerPoint w środowiskach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca manipulowanie prezentacjami PowerPoint w środowiskach .NET.
 
-2. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Optymalizuj wykorzystanie pamięci poprzez szybkie usuwanie obiektów i korzystanie z mechanizmów buforowania, gdy jest to możliwe.
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Optymalizuj wykorzystanie pamięci poprzez szybkie usuwanie obiektów i korzystanie z mechanizmów buforowania, gdy jest to możliwe.
 
-3. **Czy mogę wyodrębnić style tekstu ze wszystkich slajdów jednocześnie?**
-   - Tak, przejrzyj kształty każdego slajdu, aby uzyskać indywidualny dostęp do ich efektywnych stylów.
+**Czy mogę wyodrębnić style tekstu ze wszystkich slajdów jednocześnie?**  
+Tak, przejrzyj kształty każdego slajdu, aby uzyskać indywidualny dostęp do ich efektywnych stylów.
 
-4. **Czy korzystanie z Aspose.Slides dla .NET wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak dalsze korzystanie z usługi wymaga zakupu licencji lub ubiegania się o licencję tymczasową.
+**Czy korzystanie z Aspose.Slides dla .NET wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak dalsze korzystanie z usługi wymaga zakupu licencji lub ubiegania się o licencję tymczasową.
 
-5. **Czy mogę modyfikować style tekstu po ich pobraniu?**
-   - Tak, możesz programowo ustawić nowe właściwości stylu po ich pobraniu, co pozwala na błyskawiczne dostosowywanie prezentacji.
+**Czy mogę modyfikować style tekstu po ich pobraniu?**  
+Tak, możesz programowo ustawić nowe właściwości stylu po ich pobraniu, co pozwala na błyskawiczne dostosowywanie prezentacji.
 
 ## Zasoby
 

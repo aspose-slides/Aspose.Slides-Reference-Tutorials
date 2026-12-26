@@ -115,16 +115,21 @@ En este tutorial, aprendiste a personalizar las leyendas de los gráficos en pre
 Los próximos pasos incluyen explorar otras funciones de Aspose.Slides o profundizar en las capacidades de visualización de datos de Python. ¡Intenta implementar estas técnicas en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Es una biblioteca que permite la manipulación de presentaciones de PowerPoint mediante programación utilizando Python.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip: `pip install aspose.slides`.
-3. **¿Puedo usar esto en varios tipos de gráficos?**
-   - Sí, las técnicas de personalización se aplican a varios tipos de gráficos disponibles en Aspose.Slides.
-4. **¿Qué pasa si mi personalización de leyenda no aparece correctamente?**
-   - Verifique nuevamente sus cálculos de fracciones y asegúrese de que ningún parámetro exceda las dimensiones del gráfico.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Python?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y referencias API.
+
+**¿Qué es Aspose.Slides para Python?**  
+Es una biblioteca que permite la manipulación de presentaciones de PowerPoint mediante programación utilizando Python.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo usar esto en varios tipos de gráficos?**  
+Sí, las técnicas de personalización se aplican a varios tipos de gráficos disponibles en Aspose.Slides.
+
+**¿Qué pasa si mi personalización de leyenda no aparece correctamente?**  
+Verifique nuevamente sus cálculos de fracciones y asegúrese de que ningún parámetro exceda las dimensiones del gráfico.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Python?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/) para guías detalladas y referencias API.
 
 ## Recursos
 - **Documentación**: [Referencia de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

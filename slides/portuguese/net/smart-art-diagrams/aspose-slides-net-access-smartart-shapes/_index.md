@@ -140,20 +140,20 @@ Explore outras funcionalidades do Aspose.Slides verificando o [documentação](h
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**  
-   É uma biblioteca que permite aos desenvolvedores criar, editar, converter e manipular apresentações do PowerPoint programaticamente usando C# e outras linguagens .NET.
+**O que é Aspose.Slides para .NET?**  
+É uma biblioteca que permite aos desenvolvedores criar, editar, converter e manipular apresentações do PowerPoint programaticamente usando C# e outras linguagens .NET.
 
-2. **Posso usar o Aspose.Slides sem comprá-lo?**  
-   Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de avaliação.
+**Posso usar o Aspose.Slides sem comprá-lo?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de avaliação.
 
-3. **Como atualizo o conteúdo do SmartArt programaticamente?**  
-   Após acessar a forma SmartArt conforme demonstrado, você pode usar vários métodos fornecidos por `ISmartArt` para modificar seu conteúdo.
+**Como atualizo o conteúdo do SmartArt programaticamente?**  
+Após acessar a forma SmartArt conforme demonstrado, você pode usar vários métodos fornecidos por `ISmartArt` para modificar seu conteúdo.
 
-4. **Quais formatos de arquivo o Aspose.Slides suporta?**  
-   Ele suporta uma ampla variedade de formatos de apresentação, incluindo PPT, PPTX e ODP.
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Ele suporta uma ampla variedade de formatos de apresentação, incluindo PPT, PPTX e ODP.
 
-5. **Há alguma limitação na versão de teste?**  
-   A versão de teste pode ter certas restrições, como marcas d'água ou limitações de recursos para avaliar todos os recursos da biblioteca.
+**Há alguma limitação na versão de teste?**  
+A versão de teste pode ter certas restrições, como marcas d'água ou limitações de recursos para avaliar todos os recursos da biblioteca.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

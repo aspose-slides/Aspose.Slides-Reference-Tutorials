@@ -132,16 +132,21 @@ Du bör nu förstå hur man exporterar PowerPoint-presentationer som HTML med an
 Varför inte prova att förvandla dina presentationer idag?
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att optimera prestandan vid export av stora presentationer?**
-   - Optimera CSS, hantera minnesanvändningen effektivt och överväg batchbearbetning för effektivitet.
-2. **Hur felsöker jag problem med anpassad CSS som inte tillämpas korrekt?**
-   - Kontrollera om det finns syntaxfel i din CSS-fil och se till att sökvägarna är korrekt refererade.
-3. **Kan jag använda olika stilar på enskilda bilder?**
-   - Ja, hantera specifika bildformat genom att justera `CustomHeaderAndFontsController` inställningar.
-4. **Är det möjligt att exportera presentationer som PDF istället för HTML?**
-   - Absolut! Aspose.Slides stöder export till olika format, inklusive PDF.
-5. **Hur hanterar jag licensiering för ett kommersiellt projekt med Aspose.Slides?**
-   - Överväg att köpa en fullständig licens eller begära en tillfällig licens för förlängd utvärdering om du planerar en kommersiell driftsättning.
+
+**Vilket är det bästa sättet att optimera prestandan vid export av stora presentationer?**  
+Optimera CSS, hantera minnesanvändningen effektivt och överväg batchbearbetning för effektivitet.
+
+**Hur felsöker jag problem med anpassad CSS som inte tillämpas korrekt?**  
+Kontrollera om det finns syntaxfel i din CSS-fil och se till att sökvägarna är korrekt refererade.
+
+**Kan jag använda olika stilar på enskilda bilder?**  
+Ja, hantera specifika bildformat genom att justera `CustomHeaderAndFontsController` inställningar.
+
+**Är det möjligt att exportera presentationer som PDF istället för HTML?**  
+Absolut! Aspose.Slides stöder export till olika format, inklusive PDF.
+
+**Hur hanterar jag licensiering för ett kommersiellt projekt med Aspose.Slides?**  
+Överväg att köpa en fullständig licens eller begära en tillfällig licens för förlängd utvärdering om du planerar en kommersiell driftsättning.
 
 ## Resurser
 - [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

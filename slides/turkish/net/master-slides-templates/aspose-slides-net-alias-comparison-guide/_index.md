@@ -116,16 +116,21 @@ Artık takma adları nasıl karşılaştıracağınızı öğrendiniz `EffectTyp
 Bu çözümü bugün kendi sunumlarınızda uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Bir EffectType'ın takma ad olup olmadığını nasıl anlarım?**
-   - Her biriyle ilişkili takma adların listesi için Aspose.Slides belgelerine bakın `EffectType`.
-2. **Aspose.Slides ile herhangi bir .NET sürümünü kullanabilir miyim?**
-   - Evet, ancak belgelerdeki özel gereksinimleri kontrol ederek uyumluluğu sağlayın.
-3. **Takma ad karşılaştırmam beklendiği gibi çalışmazsa ne olur?**
-   - Aspose.Slides kitaplığınızın güncel ve düzgün şekilde yapılandırıldığını doğrulayın.
-4. **Gelişmiş özellikler için destek nasıl alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Uzmanlardan rehberlik için.
-5. **Birden fazla takma ad kullanmanın performans üzerinde etkileri var mı?**
-   - Takma ad kullanımı performansı tek başına etkilemez; ancak verimliliği korumak için kodunuzu ve kaynak yönetiminizi optimize edin.
+
+**Bir EffectType'ın takma ad olup olmadığını nasıl anlarım?**  
+Her biriyle ilişkili takma adların listesi için Aspose.Slides belgelerine bakın `EffectType`.
+
+**Aspose.Slides ile herhangi bir .NET sürümünü kullanabilir miyim?**  
+Evet, ancak belgelerdeki özel gereksinimleri kontrol ederek uyumluluğu sağlayın.
+
+**Takma ad karşılaştırmam beklendiği gibi çalışmazsa ne olur?**  
+Aspose.Slides kitaplığınızın güncel ve düzgün şekilde yapılandırıldığını doğrulayın.
+
+**Gelişmiş özellikler için destek nasıl alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Uzmanlardan rehberlik için.
+
+**Birden fazla takma ad kullanmanın performans üzerinde etkileri var mı?**  
+Takma ad kullanımı performansı tek başına etkilemez; ancak verimliliği korumak için kodunuzu ve kaynak yönetiminizi optimize edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

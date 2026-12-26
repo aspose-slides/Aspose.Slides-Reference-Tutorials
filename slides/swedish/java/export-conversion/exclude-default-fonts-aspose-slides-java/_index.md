@@ -101,16 +101,22 @@ För att ytterligare förbättra dina färdigheter, utforska andra funktioner i 
 **Nästa steg:**
 Experimentera med olika teckensnittsundantag och se hur de påverkar den slutliga HTML-utskriften. Överväg att integrera dessa tekniker i automatiserade arbetsflöden för att effektivisera dokumentkonverteringsprocesser.
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek för att manipulera presentationer i Java-applikationer.
-2. **Hur får jag en licens för långvarig användning?**
-   - Besök [köpsida](https://purchase.aspose.com/buy) att köpa eller fråga om licensalternativ.
-3. **Kan jag utesluta flera teckensnitt samtidigt?**
-   - Ja, lägg till alla teckensnittsnamn du vill exkludera i `fontNameExcludeList` matris.
-4. **Vad ska jag göra om min HTML-utdata saknar teckensnitt?**
-   - Se till att din anpassade HTML-kontroller är korrekt konfigurerad och att sökvägarna är korrekt angivna.
-5. **Finns det några prestandapåverkan när man exkluderar teckensnitt?**
-   - Prestandan kan påverkas av stora typsnittsbibliotek; optimera vid behov med hjälp av Asposes minneshanteringsfunktioner.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att manipulera presentationer i Java-applikationer.
+
+**Hur får jag en licens för långvarig användning?**  
+Besök [köpsida](https://purchase.aspose.com/buy) att köpa eller fråga om licensalternativ.
+
+**Kan jag utesluta flera teckensnitt samtidigt?**  
+Ja, lägg till alla teckensnittsnamn du vill exkludera i `fontNameExcludeList` matris.
+
+**Vad ska jag göra om min HTML-utdata saknar teckensnitt?**  
+Se till att din anpassade HTML-kontroller är korrekt konfigurerad och att sökvägarna är korrekt angivna.
+
+**Finns det några prestandapåverkan när man exkluderar teckensnitt?**  
+Prestandan kan påverkas av stora typsnittsbibliotek; optimera vid behov med hjälp av Asposes minneshanteringsfunktioner.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner biblioteket](https://releases.aspose.com/slides/java/)

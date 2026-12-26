@@ -165,16 +165,21 @@ Artık Aspose.Slides kullanarak .NET sunumlarında grafiklerin nasıl oluşturul
 - Otomatik rapor üretimi için Aspose.Slides'ı mevcut .NET uygulamalarına entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ın birincil kullanımı nedir?**
-   - .NET ortamlarında sunumları programlı olarak oluşturmak, değiştirmek ve yönetmek için kullanılır.
-2. **Aspose.Slides'ı kullanarak grafik türlerini özelleştirebilir miyim?**
-   - Evet, çubuk, çizgi, pasta vb. çeşitli grafik türleri ekleyebilir, özelleştirme seçeneklerinden yararlanabilirsiniz.
-3. **Grafiklerde büyük veri kümelerini nasıl işlerim?**
-   - Veri noktalarınızı optimize edin ve daha iyi performans için verileri özetlemeyi düşünün.
-4. **Diğer Microsoft Office formatları için destek var mı?**
-   - Evet, Aspose.Slides PowerPoint'ten PDF'e gibi farklı Office formatları arasında dönüşümü destekler.
-5. **Sorunla karşılaşırsam nereden yardım alabilirim?**
-   - The [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) Destek ve tartışmalar için harika bir kaynaktır.
+
+**Aspose.Slides'ın birincil kullanımı nedir?**  
+.NET ortamlarında sunumları programlı olarak oluşturmak, değiştirmek ve yönetmek için kullanılır.
+
+**Aspose.Slides'ı kullanarak grafik türlerini özelleştirebilir miyim?**  
+Evet, çubuk, çizgi, pasta vb. çeşitli grafik türleri ekleyebilir, özelleştirme seçeneklerinden yararlanabilirsiniz.
+
+**Grafiklerde büyük veri kümelerini nasıl işlerim?**  
+Veri noktalarınızı optimize edin ve daha iyi performans için verileri özetlemeyi düşünün.
+
+**Diğer Microsoft Office formatları için destek var mı?**  
+Evet, Aspose.Slides PowerPoint'ten PDF'e gibi farklı Office formatları arasında dönüşümü destekler.
+
+**Sorunla karşılaşırsam nereden yardım alabilirim?**  
+The [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) Destek ve tartışmalar için harika bir kaynaktır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

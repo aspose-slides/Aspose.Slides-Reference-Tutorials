@@ -163,20 +163,20 @@ Prêt à donner une nouvelle dimension à vos présentations ? Essayez ces solu
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Slides ?**
-   - Visite [Permis temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour postuler.
-   
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit mais avec des fonctionnalités limitées.
+**Comment obtenir une licence temporaire pour Aspose.Slides ?**  
+Visite [Permis temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour postuler.
 
-3. **Quels sont les problèmes courants lors de la personnalisation des diapositives de notes ?**
-   - Assurez-vous que le chemin d’accès à votre fichier de présentation est correct ; vérifiez s’il y a des répertoires manquants ou des autorisations incorrectes.
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit mais avec des fonctionnalités limitées.
 
-4. **Comment intégrer Aspose.Slides avec d'autres systèmes ?**
-   - Utilisez l'API étendue de la bibliothèque pour connecter et manipuler des présentations à partir de diverses plates-formes.
-   
-5. **Quelles sont les meilleures pratiques pour utiliser Aspose.Slides dans les projets Python ?**
-   - Gérez les ressources judicieusement, fermez rapidement les objets de présentation et assurez-vous que votre script gère les exceptions avec élégance.
+**Quels sont les problèmes courants lors de la personnalisation des diapositives de notes ?**  
+Assurez-vous que le chemin d’accès à votre fichier de présentation est correct ; vérifiez s’il y a des répertoires manquants ou des autorisations incorrectes.
+
+**Comment intégrer Aspose.Slides avec d'autres systèmes ?**  
+Utilisez l'API étendue de la bibliothèque pour connecter et manipuler des présentations à partir de diverses plates-formes.
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Slides dans les projets Python ?**  
+Gérez les ressources judicieusement, fermez rapidement les objets de présentation et assurez-vous que votre script gère les exceptions avec élégance.
 
 ## Ressources
 

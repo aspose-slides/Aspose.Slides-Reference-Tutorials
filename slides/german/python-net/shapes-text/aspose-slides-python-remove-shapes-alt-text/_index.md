@@ -128,16 +128,20 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Slides
 
 ## FAQ-Bereich
 
-1. **Was ist Alternativtext in PowerPoint?**
-   - Alternativtext dient als Beschreibung für Formen und ermöglicht die Identifizierung und Bearbeitung durch Skripte.
-2. **Kann ich mehrere Formen mit demselben Alternativtext gleichzeitig entfernen?**
-   - Ja, durch die Iteration über die Formenliste können Sie gezielt alle Übereinstimmungen entfernen.
-3. **Wie bewältige ich große Präsentationen effizient?**
-   - Optimieren Sie die Speichernutzung, indem Sie Objekte ordnungsgemäß entsorgen und Folien bei Bedarf stapelweise verarbeiten.
-4. **Ist es möglich, mit Aspose.Slides andere Formeigenschaften zu ändern?**
-   - Auf jeden Fall, die Bibliothek bietet umfangreiche Funktionen zum Ändern verschiedener Attribute von Formen.
-5. **Welche Fehler treten häufig beim Entfernen von Formen auf?**
-   - Zu den häufigsten Problemen zählen eine falsche Zuordnung alternativer Texte und der Versuch, Vorgänge an verworfenen Präsentationen durchzuführen.
+**Was ist Alternativtext in PowerPoint?**  
+Alternativtext dient als Beschreibung für Formen und ermöglicht die Identifizierung und Bearbeitung durch Skripte.
+
+**Kann ich mehrere Formen mit demselben Alternativtext gleichzeitig entfernen?**  
+Ja, durch die Iteration über die Formenliste können Sie gezielt alle Übereinstimmungen entfernen.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie die Speichernutzung, indem Sie Objekte ordnungsgemäß entsorgen und Folien bei Bedarf stapelweise verarbeiten.
+
+**Ist es möglich, mit Aspose.Slides andere Formeigenschaften zu ändern?**  
+Auf jeden Fall, die Bibliothek bietet umfangreiche Funktionen zum Ändern verschiedener Attribute von Formen.
+
+**Welche Fehler treten häufig beim Entfernen von Formen auf?**  
+Zu den häufigsten Problemen zählen eine falsche Zuordnung alternativer Texte und der Versuch, Vorgänge an verworfenen Präsentationen durchzuführen.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

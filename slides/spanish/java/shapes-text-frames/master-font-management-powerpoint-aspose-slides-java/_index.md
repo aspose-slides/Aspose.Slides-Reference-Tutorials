@@ -165,13 +165,18 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Slides Java para gestiona
 **Próximos pasos:** Explore funciones adicionales de Aspose.Slides, como la manipulación de diapositivas o la adición de elementos multimedia para mejorar aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los beneficios de utilizar fuentes incrustadas en las presentaciones?**
-   - Garantiza la coherencia visual y evita problemas de sustitución de fuentes.
-2. **¿Puedo utilizar este método con versiones anteriores de PowerPoint?**
-   - Sí, siempre que admitan fuentes incrustadas.
-3. **¿Cómo manejo las fuentes que no están disponibles en mi sistema?**
-   - Incruste las fuentes usando Aspose.Slides para incluirlas en su archivo de presentación.
-4. **¿Cuál es el impacto en el tamaño del archivo al incrustar fuentes?**
-   - El tamaño de los archivos puede aumentar, por lo que conviene insertar únicamente los caracteres y fuentes necesarios.
-5. **¿Es posible automatizar la gestión de fuentes en múltiples presentaciones?**
-   - Sí, integrando este código en scripts o aplicaciones de procesamiento por lotes.
+
+**¿Cuáles son los beneficios de utilizar fuentes incrustadas en las presentaciones?**  
+Garantiza la coherencia visual y evita problemas de sustitución de fuentes.
+
+**¿Puedo utilizar este método con versiones anteriores de PowerPoint?**  
+Sí, siempre que admitan fuentes incrustadas.
+
+**¿Cómo manejo las fuentes que no están disponibles en mi sistema?**  
+Incruste las fuentes usando Aspose.Slides para incluirlas en su archivo de presentación.
+
+**¿Cuál es el impacto en el tamaño del archivo al incrustar fuentes?**  
+El tamaño de los archivos puede aumentar, por lo que conviene insertar únicamente los caracteres y fuentes necesarios.
+
+**¿Es posible automatizar la gestión de fuentes en múltiples presentaciones?**  
+Sí, integrando este código en scripts o aplicaciones de procesamiento por lotes.

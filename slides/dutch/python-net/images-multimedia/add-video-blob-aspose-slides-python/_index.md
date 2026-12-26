@@ -137,16 +137,20 @@ Klaar om verder te gaan? Probeer deze oplossing eens in uw volgende project!
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere video's aan één dia toevoegen?**
-   - Ja, u kunt meerdere videoframes in dezelfde dia invoegen door de `add_video_frame` methode.
-2. **Wat zijn de beperkingen voor het bestandsformaat van video's?**
-   - Aspose.Slides ondersteunt gangbare formaten zoals MP4 en AVI. Raadpleeg de specifieke documentatie voor updates over de ondersteunde formaten.
-3. **Hoe los ik problemen met het afspelen in PowerPoint op?**
-   - Zorg ervoor dat uw videocodec compatibel is met PowerPoint of converteer deze naar een breed ondersteund formaat.
-4. **Is er een limiet aan de videogrootte die kan worden ingesloten?**
-   - Hoewel Aspose.Slides grote bestanden goed kan verwerken, moet u rekening houden met de bestandsgrootte vanwege de prestaties en draagbaarheid.
-5. **Kan ik deze functie in andere Python-toepassingen gebruiken?**
-   - Absoluut! Deze functionaliteit is veelzijdig en kan worden geïntegreerd in elk Python-project dat PowerPoint-bewerking vereist.
+**Kan ik meerdere video's aan één dia toevoegen?**  
+Ja, u kunt meerdere videoframes in dezelfde dia invoegen door de `add_video_frame` methode.
+
+**Wat zijn de beperkingen voor het bestandsformaat van video's?**  
+Aspose.Slides ondersteunt gangbare formaten zoals MP4 en AVI. Raadpleeg de specifieke documentatie voor updates over de ondersteunde formaten.
+
+**Hoe los ik problemen met het afspelen in PowerPoint op?**  
+Zorg ervoor dat uw videocodec compatibel is met PowerPoint of converteer deze naar een breed ondersteund formaat.
+
+**Is er een limiet aan de videogrootte die kan worden ingesloten?**  
+Hoewel Aspose.Slides grote bestanden goed kan verwerken, moet u rekening houden met de bestandsgrootte vanwege de prestaties en draagbaarheid.
+
+**Kan ik deze functie in andere Python-toepassingen gebruiken?**  
+Absoluut! Deze functionaliteit is veelzijdig en kan worden geïntegreerd in elk Python-project dat PowerPoint-bewerking vereist.
 
 ## Bronnen
 

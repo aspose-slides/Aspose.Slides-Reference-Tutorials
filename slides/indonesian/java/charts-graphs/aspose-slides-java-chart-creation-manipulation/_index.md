@@ -282,22 +282,20 @@ Ya. Gunakan Java sisi‑server untuk menghasilkan file PPTX sesuai permintaan da
 **4. Bagaimana cara menyesuaikan gaya chart menggunakan Aspose.Slides?**  
 Anda dapat memodifikasi warna, font, gaya garis, dan bentuk marker secara langsung melalui properti `ChartData` dan `ChartFormat` pada objek `IChart`.
 
-## Pertanyaan yang Sering Diajukan
+**Bisakah saya membuat tipe chart lain selain Area chart?**  
+Tentu saja. Aspose.Slides mendukung **lebih dari 50 tipe chart**, termasuk Column, Bar, Line, Pie, Radar, dan Waterfall.
 
-**Q: Bisakah saya membuat tipe chart lain selain Area chart?**  
-A: Tentu saja. Aspose.Slides mendukung **lebih dari 50 tipe chart**, termasuk Column, Bar, Line, Pie, Radar, dan Waterfall.
+**Apakah memungkinkan mengikat data chart langsung dari basis data?**  
+Ya. Ambil data melalui JDBC atau JPA, lalu isi seri chart secara programatis menggunakan API `ChartData`.
 
-**Q: Apakah memungkinkan mengikat data chart langsung dari basis data?**  
-A: Ya. Ambil data melalui JDBC atau JPA, lalu isi seri chart secara programatis menggunakan API `ChartData`.
+**Versi Java apa yang didukung?**  
+Aspose.Slides untuk Java bekerja dengan **JDK 8** dan yang lebih baru; contoh ditujukan untuk **JDK 16** untuk kinerja optimal.
 
-**Q: Versi Java apa yang didukung?**  
-A: Aspose.Slides untuk Java bekerja dengan **JDK 8** dan yang lebih baru; contoh ditujukan untuk **JDK 16** untuk kinerja optimal.
+**Bagaimana saya dapat memastikan PPTX yang dihasilkan bekerja pada versi PowerPoint yang lebih lama?**  
+Simpan menggunakan `SaveFormat.Ppt` untuk kompatibilitas lama, atau tetap gunakan `SaveFormat.Pptx` untuk suite Office modern.
 
-**Q: Bagaimana saya dapat memastikan PPTX yang dihasilkan bekerja pada versi PowerPoint yang lebih lama?**  
-A: Simpan menggunakan `SaveFormat.Ppt` untuk kompatibilitas lama, atau tetap gunakan `SaveFormat.Pptx` untuk suite Office modern.
-
-**Q: Apakah Aspose.Slides menangani lokalisasi label chart?**  
-A: Ya. Anda dapat mengatur locale chart atau secara manual menyediakan string terjemahan untuk judul, label sumbu, dan legenda titik data.
+**Apakah Aspose.Slides menangani lokalisasi label chart?**  
+Ya. Anda dapat mengatur locale chart atau secara manual menyediakan string terjemahan untuk judul, label sumbu, dan legenda titik data.
 
 ## Kesimpulan
 

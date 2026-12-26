@@ -118,16 +118,21 @@ Bu eğitim, Python için Aspose.Slides kullanarak PowerPoint'te slayt boyutları
 **Sonraki Adımlar**:Projelerinizde farklı slayt boyutlarını deneyin ve bu işlevselliği daha büyük otomasyon iş akışlarına entegre edin.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides`.
-2. **Aspose.Slides için lisanslama seçenekleri nelerdir?**
-   - Değerlendirme amaçlı tam lisans satın alabilir veya geçici lisans edinebilirsiniz.
-3. **Aspose.Slides ile A4 dışında slayt boyutu ayarlayabilir miyim?**
-   - Evet, kullanarak özel boyutlar belirtebilirsiniz `set_size(width, height)` yöntem.
-4. **Slayt boyutunu değiştirdikten sonra içeriğim sığmazsa ne olur?**
-   - Kullanmak `slides.SlideSizeScaleType.ENSURE_FIT` İçeriği bozulmadan ayarlamak.
-5. **Aspose.Slides tüm PowerPoint sürümleriyle uyumlu mudur?**
-   - Evet, PPT ve PPTX dahil olmak üzere çok çeşitli PowerPoint formatlarını destekler.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides`.
+
+**Aspose.Slides için lisanslama seçenekleri nelerdir?**  
+Değerlendirme amaçlı tam lisans satın alabilir veya geçici lisans edinebilirsiniz.
+
+**Aspose.Slides ile A4 dışında slayt boyutu ayarlayabilir miyim?**  
+Evet, kullanarak özel boyutlar belirtebilirsiniz `set_size(width, height)` yöntem.
+
+**Slayt boyutunu değiştirdikten sonra içeriğim sığmazsa ne olur?**  
+Kullanmak `slides.SlideSizeScaleType.ENSURE_FIT` İçeriği bozulmadan ayarlamak.
+
+**Aspose.Slides tüm PowerPoint sürümleriyle uyumlu mudur?**  
+Evet, PPT ve PPTX dahil olmak üzere çok çeşitli PowerPoint formatlarını destekler.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

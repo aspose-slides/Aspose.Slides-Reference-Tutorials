@@ -162,16 +162,21 @@ Neste tutorial, exploramos como aplicar efeitos de chanfro a formas no PowerPoin
 - Explore recursos adicionais no Aspose.Slides para ainda mais opções de personalização.
 
 ## Seção de perguntas frequentes
-1. **Posso aplicar efeitos de chanfro a qualquer formato?**
-   Sim, você pode aplicar efeitos de chanfro à maioria das formas suportadas pelo Aspose.Slides.
-2. **Quais são os requisitos de sistema para usar o Aspose.Slides?**
-   Você precisa do .NET Framework ou Core e um IDE compatível, como o Visual Studio.
-3. **Como gerencio licenças para o Aspose.Slides?**
-   Gerencie sua licença através do [página de licença temporária](https://purchase.aspose.com/temporary-license/) ou compre uma versão completa no site deles.
-4. **Há suporte disponível caso eu encontre problemas?**
-   Sim, visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
-5. **O Aspose.Slides pode ser integrado a outros sistemas?**
-   Sim, ele pode ser usado junto com vários aplicativos e serviços .NET para melhorar a funcionalidade.
+
+**Posso aplicar efeitos de chanfro a qualquer formato?**  
+Sim, você pode aplicar efeitos de chanfro à maioria das formas suportadas pelo Aspose.Slides.
+
+**Quais são os requisitos de sistema para usar o Aspose.Slides?**  
+Você precisa do .NET Framework ou Core e um IDE compatível, como o Visual Studio.
+
+**Como gerencio licenças para o Aspose.Slides?**  
+Gerencie sua licença através do [página de licença temporária](https://purchase.aspose.com/temporary-license/) ou compre uma versão completa no site deles.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
+
+**O Aspose.Slides pode ser integrado a outros sistemas?**  
+Sim, ele pode ser usado junto com vários aplicativos e serviços .NET para melhorar a funcionalidade.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose Slides](https://reference.aspose.com/slides/net/).

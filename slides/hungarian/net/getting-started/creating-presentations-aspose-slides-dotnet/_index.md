@@ -124,16 +124,21 @@ Megtanultad, hogyan állíthatsz be könyvtárakat és hogyan hozhatsz létre pr
 Készen állsz a továbblépésre? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides-t licenc nélkül?** 
-   Igen, de értékelési korlátokba fogsz ütközni.
-2. **Hogyan frissíthetem az Aspose.Slides-t a telepítés után?**
-   A csomagkezelő segítségével keressünk és telepítsünk frissítéseket.
-3. **Milyen formátumokban tud az Aspose.Slides prezentációkat menteni?**
-   Különböző formátumok, beleértve a .pptx, .pdf és egyebeket.
-4. **Biztonságos a könyvtár létrehozása ezzel a módszerrel?**
-   Igen, a létrehozás előtt ellenőrzi a létezést, elkerülve a hibákat.
-5. **Automatizálhatom a prezentációk frissítését az Aspose.Slides segítségével?**
-   Abszolút! Automatizálja a diák módosítását és mentését szükség szerint.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de értékelési korlátokba fogsz ütközni.
+
+**Hogyan frissíthetem az Aspose.Slides-t a telepítés után?**  
+A csomagkezelő segítségével keressünk és telepítsünk frissítéseket.
+
+**Milyen formátumokban tud az Aspose.Slides prezentációkat menteni?**  
+Különböző formátumok, beleértve a .pptx, .pdf és egyebeket.
+
+**Biztonságos a könyvtár létrehozása ezzel a módszerrel?**  
+Igen, a létrehozás előtt ellenőrzi a létezést, elkerülve a hibákat.
+
+**Automatizálhatom a prezentációk frissítését az Aspose.Slides segítségével?**  
+Abszolút! Automatizálja a diák módosítását és mentését szükség szerint.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

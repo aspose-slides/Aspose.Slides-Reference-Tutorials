@@ -154,20 +154,20 @@ Wypróbuj to rozwiązanie w swoim kolejnym zadaniu związanym z przetwarzaniem p
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę wyodrębnić współrzędne z wielu akapitów?**
-   - Tak, przejdź przez pętlę `text_frame.paragraphs` aby uzyskać dostęp do współrzędnych każdej osoby.
+**Czy mogę wyodrębnić współrzędne z wielu akapitów?**  
+Tak, przejdź przez pętlę `text_frame.paragraphs` aby uzyskać dostęp do współrzędnych każdej osoby.
 
-2. **A co jeśli kształt nie zawiera tekstu?**
-   - W takich przypadkach należy stosować zarządzanie wyjątkami i kontrole warunkowe.
+**A co jeśli kształt nie zawiera tekstu?**  
+W takich przypadkach należy stosować zarządzanie wyjątkami i kontrole warunkowe.
 
-3. **Jak efektywnie prowadzić dłuższe prezentacje?**
-   - Rozważ podzielenie przetwarzania prezentacji na mniejsze zadania lub, jeśli to możliwe, równoległe wykonywanie operacji.
+**Jak efektywnie prowadzić dłuższe prezentacje?**  
+Rozważ podzielenie przetwarzania prezentacji na mniejsze zadania lub, jeśli to możliwe, równoległe wykonywanie operacji.
 
-4. **Czy można manipulować współrzędnymi po ich wyodrębnieniu?**
-   - Tak, możesz użyć tych współrzędnych do dalszych manipulacji i zmian układu programowo.
+**Czy można manipulować współrzędnymi po ich wyodrębnieniu?**  
+Tak, możesz użyć tych współrzędnych do dalszych manipulacji i zmian układu programowo.
 
-5. **Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides?**
-   - Do typowych problemów zaliczają się błędy ścieżki pliku, brakujące ramki tekstowe i nieprawidłowe ustawienia licencji.
+**Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides?**  
+Do typowych problemów zaliczają się błędy ścieżki pliku, brakujące ramki tekstowe i nieprawidłowe ustawienia licencji.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

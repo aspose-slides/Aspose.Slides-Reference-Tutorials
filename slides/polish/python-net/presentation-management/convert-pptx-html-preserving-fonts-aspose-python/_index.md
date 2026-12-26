@@ -155,20 +155,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach i zobac
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides Python?**
-   - Do zainstalowania biblioteki wymagana jest zgodna wersja Pythona 3.x oraz pip.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides Python?**  
+Do zainstalowania biblioteki wymagana jest zgodna wersja Pythona 3.x oraz pip.
 
-2. **Czy mogę wykluczyć z osadzania więcej niż dwie czcionki?**
-   - Tak, możesz modyfikować `font_name_exclude_list` aby uwzględnić dowolną liczbę czcionek, które chcesz wykluczyć.
+**Czy mogę wykluczyć z osadzania więcej niż dwie czcionki?**  
+Tak, możesz modyfikować `font_name_exclude_list` aby uwzględnić dowolną liczbę czcionek, które chcesz wykluczyć.
 
-3. **Jak postępować z dużymi plikami PPTX podczas konwersji?**
-   - Warto rozważyć przetwarzanie ich w segmentach lub zoptymalizować wykorzystanie zasobów, tak jak omówiono w części poświęconej rozważaniom nad wydajnością.
+**Jak postępować z dużymi plikami PPTX podczas konwersji?**  
+Warto rozważyć przetwarzanie ich w segmentach lub zoptymalizować wykorzystanie zasobów, tak jak omówiono w części poświęconej rozważaniom nad wydajnością.
 
-4. **Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Slides?**
-   - Ten [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) oferuje kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Slides?**  
+Ten [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) oferuje kompleksowe przewodniki i przykłady.
 
-5. **Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**
-   - Dołącz do [Fora Aspose](https://forum.aspose.com/c/slides/11) poszukują rozwiązań opartych na społeczności lub szukają oficjalnego wsparcia za pośrednictwem ich kanałów.
+**Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**  
+Dołącz do [Fora Aspose](https://forum.aspose.com/c/slides/11) poszukują rozwiązań opartych na społeczności lub szukają oficjalnego wsparcia za pośrednictwem ich kanałów.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

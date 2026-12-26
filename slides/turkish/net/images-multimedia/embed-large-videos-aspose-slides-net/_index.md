@@ -127,20 +127,20 @@ Sonraki adımlarda slayt geçişleri veya video barındırma için bulut depolam
 
 ## SSS Bölümü
 
-1. **Peki bu bağlamda blob nedir?**
-   - Blob, sununuza yerleştirilen video dosyası gibi ikili büyük bir nesneyi ifade eder.
+**Peki bu bağlamda blob nedir?**  
+Blob, sununuza yerleştirilen video dosyası gibi ikili büyük bir nesneyi ifade eder.
 
-2. **Aspose.Slides for .NET'i tüm işletim sistemlerinde kullanabilir miyim?**
-   - Evet, gerekli çalışma ortamı sağlandığında Windows, macOS ve Linux'ta kullanılabilir.
+**Aspose.Slides for .NET'i tüm işletim sistemlerinde kullanabilir miyim?**  
+Evet, gerekli çalışma ortamı sağlandığında Windows, macOS ve Linux'ta kullanılabilir.
 
-3. **Video eklerken oluşan hataları nasıl düzeltebilirim?**
-   - Video dosya yolunuzun doğru ve erişilebilir olduğundan emin olun. Büyük dosyaları işlemek için yeterli belleğiniz olup olmadığını kontrol edin.
+**Video eklerken oluşan hataları nasıl düzeltebilirim?**  
+Video dosya yolunuzun doğru ve erişilebilir olduğundan emin olun. Büyük dosyaları işlemek için yeterli belleğiniz olup olmadığını kontrol edin.
 
-4. **Aspose.Slides video yerleştirme için hangi formatları destekliyor?**
-   - MP4, AVI, WMV gibi çeşitli formatları destekler, ancak kendi özel kullanım durumunuzla uyumluluğunu doğrulayın.
+**Aspose.Slides video yerleştirme için hangi formatları destekliyor?**  
+MP4, AVI, WMV gibi çeşitli formatları destekler, ancak kendi özel kullanım durumunuzla uyumluluğunu doğrulayın.
 
-5. **Ekleyebileceğim videonun boyutunda bir sınırlama var mı?**
-   - Açık bir boyut sınırı bulunmamakla birlikte, daha büyük dosyalar daha fazla bellek ve işlem gücü gerektirir; sisteminizin bunları verimli bir şekilde işleyebildiğinden emin olun.
+**Ekleyebileceğim videonun boyutunda bir sınırlama var mı?**  
+Açık bir boyut sınırı bulunmamakla birlikte, daha büyük dosyalar daha fazla bellek ve işlem gücü gerektirir; sisteminizin bunları verimli bir şekilde işleyebildiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

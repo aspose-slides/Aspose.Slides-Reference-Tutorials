@@ -163,20 +163,21 @@ Dengan menguasai penyelarasan bentuk dengan Aspose.Slides untuk .NET, Anda dapat
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Instal melalui NuGet menggunakan `Install-Package Aspose.Slides`.
 
-2. **Bisakah saya menyelaraskan bentuk dalam bentuk grup secara selektif?**
-   - Ya, gunakan `AlignShapes` metode dengan indeks tertentu.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Instal melalui NuGet menggunakan `Install-Package Aspose.Slides`.
 
-3. **Apa saja masalah umum saat menggunakan Aspose.Slides?**
-   - Pastikan kompatibilitas versi yang benar dan kelola pembuangan objek untuk mencegah kebocoran memori.
+**Bisakah saya menyelaraskan bentuk dalam bentuk grup secara selektif?**  
+Ya, gunakan `AlignShapes` metode dengan indeks tertentu.
 
-4. **Bagaimana cara memperoleh lisensi sementara untuk akses fitur lengkap?**
-   - Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose.
+**Apa saja masalah umum saat menggunakan Aspose.Slides?**  
+Pastikan kompatibilitas versi yang benar dan kelola pembuangan objek untuk mencegah kebocoran memori.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dokumentasi?**
-   - Memeriksa [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Bagaimana cara memperoleh lisensi sementara untuk akses fitur lengkap?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya atau dokumentasi?**  
+Memeriksa [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan dan referensi terperinci di [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net)

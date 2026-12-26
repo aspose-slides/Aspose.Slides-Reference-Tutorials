@@ -115,16 +115,21 @@ Vi har gått igenom hur man hoppar över JavaScript-länkar i PowerPoint-exporte
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Kan jag hoppa över andra typer av länkar i min presentation?**
-   - För närvarande är alternativet specifikt för JavaScript-länkar. Du kan dock utforska andra Aspose.Slides-inställningar för bredare kontroll över innehållet.
-2. **Vad händer om jag stöter på fel under exporten?**
-   - Verifiera sökvägarna till filerna och se till att din biblioteksversion stöder funktionen. Kontrollera felloggarna för detaljerad information.
-3. **Är den här funktionen tillgänglig i alla versioner av Aspose.Slides?**
-   - Funktionstillgängligheten kan variera; se de senaste versionsinformationerna för information om vilka funktioner som stöds.
-4. **Hur förbättrar det prestandan att hoppa över länkar?**
-   - Minskar filstorlek och komplexitet, vilket leder till snabbare laddningstider och en smidigare användarupplevelse.
-5. **Kan jag använda flera exportalternativ samtidigt?**
-   - Ja, du kan konfigurera olika `PptxOptions` inställningar för att skräddarsy din exportprocess exakt.
+
+**Kan jag hoppa över andra typer av länkar i min presentation?**  
+För närvarande är alternativet specifikt för JavaScript-länkar. Du kan dock utforska andra Aspose.Slides-inställningar för bredare kontroll över innehållet.
+
+**Vad händer om jag stöter på fel under exporten?**  
+Verifiera sökvägarna till filerna och se till att din biblioteksversion stöder funktionen. Kontrollera felloggarna för detaljerad information.
+
+**Är den här funktionen tillgänglig i alla versioner av Aspose.Slides?**  
+Funktionstillgängligheten kan variera; se de senaste versionsinformationerna för information om vilka funktioner som stöds.
+
+**Hur förbättrar det prestandan att hoppa över länkar?**  
+Minskar filstorlek och komplexitet, vilket leder till snabbare laddningstider och en smidigare användarupplevelse.
+
+**Kan jag använda flera exportalternativ samtidigt?**  
+Ja, du kan konfigurera olika `PptxOptions` inställningar för att skräddarsy din exportprocess exakt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

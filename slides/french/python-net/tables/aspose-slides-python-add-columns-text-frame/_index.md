@@ -133,16 +133,21 @@ Vous devriez maintenant bien comprendre comment ajouter des colonnes dans des bl
 **Prochaines étapes**:Essayez d’implémenter cette solution dans l’un de vos projets et explorez des options de personnalisation plus avancées disponibles dans Aspose.Slides.
 
 ## Section FAQ
-1. **Puis-je ajouter plus de deux colonnes ?**
-   - Oui, ajuster `column_count` à n'importe quel nombre désiré.
-2. **Que faire si mon texte ne convient pas ?**
-   - Modifiez la taille de la forme ou réduisez la taille de la police pour un meilleur ajustement.
-3. **Ai-je besoin d’une licence pour toutes les fonctionnalités ?**
-   - Bien que certaines fonctionnalités soient disponibles en mode d'essai, une licence complète est recommandée pour une utilisation en production.
-4. **Puis-je intégrer cela avec d’autres bibliothèques Python ?**
-   - Absolument ! Aspose.Slides fonctionne parfaitement avec d'autres bibliothèques de traitement et de présentation de données.
-5. **Existe-t-il un support si je rencontre des problèmes ?**
-   - Visitez le [Forums Aspose](https://forum.aspose.com/c/slides/11) ou consultez leur documentation complète pour obtenir de l'aide.
+
+**Puis-je ajouter plus de deux colonnes ?**  
+Oui, ajuster `column_count` à n'importe quel nombre désiré.
+
+**Que faire si mon texte ne convient pas ?**  
+Modifiez la taille de la forme ou réduisez la taille de la police pour un meilleur ajustement.
+
+**Ai-je besoin d’une licence pour toutes les fonctionnalités ?**  
+Bien que certaines fonctionnalités soient disponibles en mode d'essai, une licence complète est recommandée pour une utilisation en production.
+
+**Puis-je intégrer cela avec d’autres bibliothèques Python ?**  
+Absolument ! Aspose.Slides fonctionne parfaitement avec d'autres bibliothèques de traitement et de présentation de données.
+
+**Existe-t-il un support si je rencontre des problèmes ?**  
+Visitez le [Forums Aspose](https://forum.aspose.com/c/slides/11) ou consultez leur documentation complète pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: [Documentation des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

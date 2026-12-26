@@ -138,16 +138,21 @@ In deze tutorial hebben we onderzocht hoe je dianummers effectief kunt instellen
 Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Begin vandaag nog met het implementeren van deze technieken!
 
 ## FAQ-sectie
-1. **Hoe stel ik een ander startdianummer in voor specifieke presentaties?**
-   - Gebruik `setFirstSlideNumber(int)` met de gewenste waarde voordat u de presentatie opslaat.
-2. **Wat gebeurt er als ik vergeet het presentatieobject te verwijderen?**
-   - Het is mogelijk dat de applicatie meer geheugen verbruikt, wat kan leiden tot prestatieproblemen.
-3. **Kan ik Aspose.Slides voor Java gebruiken in een webapplicatie?**
-   - Ja, met de juiste configuratie kan het worden geïntegreerd in server-side applicaties.
-4. **Is het mogelijk om de dianummering in meerdere presentaties te automatiseren?**
-   - Absoluut! Je kunt door meerdere bestanden itereren en dezelfde logica programmatisch toepassen.
-5. **Wat zijn enkele best practices voor het verwerken van grote presentatiebestanden?**
-   - Denk eraan om dia's in batches te verwerken en objecten zo snel mogelijk weg te gooien.
+
+**Hoe stel ik een ander startdianummer in voor specifieke presentaties?**  
+Gebruik `setFirstSlideNumber(int)` met de gewenste waarde voordat u de presentatie opslaat.
+
+**Wat gebeurt er als ik vergeet het presentatieobject te verwijderen?**  
+Het is mogelijk dat de applicatie meer geheugen verbruikt, wat kan leiden tot prestatieproblemen.
+
+**Kan ik Aspose.Slides voor Java gebruiken in een webapplicatie?**  
+Ja, met de juiste configuratie kan het worden geïntegreerd in server-side applicaties.
+
+**Is het mogelijk om de dianummering in meerdere presentaties te automatiseren?**  
+Absoluut! Je kunt door meerdere bestanden itereren en dezelfde logica programmatisch toepassen.
+
+**Wat zijn enkele best practices voor het verwerken van grote presentatiebestanden?**  
+Denk eraan om dia's in batches te verwerken en objecten zo snel mogelijk weg te gooien.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

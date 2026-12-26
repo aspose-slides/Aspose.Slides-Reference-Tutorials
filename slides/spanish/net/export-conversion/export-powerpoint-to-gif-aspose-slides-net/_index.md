@@ -138,20 +138,21 @@ Ya aprendiste a convertir presentaciones de PowerPoint a GIF con Aspose.Slides p
 ¿Listo para empezar a convertir? ¡Sigue estos pasos y descubre cómo transforman tus presentaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué formatos admite Aspose.Slides además de GIF?**
-   - Aspose.Slides admite la exportación a PDF, imágenes (JPEG/PNG), HTML, etc.
 
-2. **¿Puedo ajustar la calidad del GIF exportado?**
-   - Sí, modificar `TransitionFps` para animaciones más suaves o cambiar el tamaño del cuadro para control de calidad.
+**¿Qué formatos admite Aspose.Slides además de GIF?**  
+Aspose.Slides admite la exportación a PDF, imágenes (JPEG/PNG), HTML, etc.
 
-3. **¿Existe un límite de diapositivas que se pueden convertir?**
-   - La limitación principal son los recursos del sistema; las presentaciones más grandes pueden requerir más memoria y potencia de procesamiento.
+**¿Puedo ajustar la calidad del GIF exportado?**  
+Sí, modificar `TransitionFps` para animaciones más suaves o cambiar el tamaño del cuadro para control de calidad.
 
-4. **¿Cómo gestionar las licencias para proyectos a largo plazo?**
-   - Considere comprar una licencia comercial de Aspose para garantizar un uso ininterrumpido sin limitaciones de prueba.
+**¿Existe un límite de diapositivas que se pueden convertir?**  
+La limitación principal son los recursos del sistema; las presentaciones más grandes pueden requerir más memoria y potencia de procesamiento.
 
-5. **¿Se puede utilizar esta función en aplicaciones web?**
-   - Sí, intégrelo en ASP.NET u otros servicios web basados en .NET.
+**¿Cómo gestionar las licencias para proyectos a largo plazo?**  
+Considere comprar una licencia comercial de Aspose para garantizar un uso ininterrumpido sin limitaciones de prueba.
+
+**¿Se puede utilizar esta función en aplicaciones web?**  
+Sí, intégrelo en ASP.NET u otros servicios web basados en .NET.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

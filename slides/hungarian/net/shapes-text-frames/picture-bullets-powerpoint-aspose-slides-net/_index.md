@@ -151,16 +151,21 @@ Megtanultad, hogyan teheted jobbá a PowerPoint prezentációidat az Aspose.Slid
 **Következő lépések**Próbáld meg integrálni ezeket a technikákat egy valós projektbe, vagy fedezz fel további testreszabási lehetőségeket, például animációkat és diaátmeneteket.
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni a felsorolásjel képének méretét?**
-   - Állítsa be a `paragraph.ParagraphFormat.Bullet.Height` ingatlan.
-2. **Hozzáadhatok több képet felsorolásjelként egy prezentációban?**
-   - Igen, töltsön be különböző képeket, és rendelje hozzá őket bekezdésekhez szükség szerint.
-3. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - A PPTX és PPT mellett PDF, SVG és egyebeket is támogat.
-4. **Vannak-e korlátok a felsorolásjelek képméretére vonatkozóan?**
-   - Nincs konkrét korlátozás, de a nagyobb képek befolyásolhatják a teljesítményt.
-5. **Automatizálhatom a diák létrehozását az Aspose.Slides segítségével?**
-   - Teljesen! Teljes prezentációkat programozottan is megírhatsz szkriptekkel.
+
+**Hogyan tudom megváltoztatni a felsorolásjel képének méretét?**  
+Állítsa be a `paragraph.ParagraphFormat.Bullet.Height` ingatlan.
+
+**Hozzáadhatok több képet felsorolásjelként egy prezentációban?**  
+Igen, töltsön be különböző képeket, és rendelje hozzá őket bekezdésekhez szükség szerint.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+A PPTX és PPT mellett PDF, SVG és egyebeket is támogat.
+
+**Vannak-e korlátok a felsorolásjelek képméretére vonatkozóan?**  
+Nincs konkrét korlátozás, de a nagyobb képek befolyásolhatják a teljesítményt.
+
+**Automatizálhatom a diák létrehozását az Aspose.Slides segítségével?**  
+Teljesen! Teljes prezentációkat programozottan is megírhatsz szkriptekkel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

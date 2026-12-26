@@ -138,16 +138,20 @@ foreach (var comment1 in author.Comments)
 
 ## 常見問題部分
 
-1. **如果我的簡報沒有評論怎麼辦？**
-   - 這 `commentAuthors` 集合將為空，因此請確保在處理之前檢查其數量。
-2. **如何處理存取檔案時的異常？**
-   - 在檔案存取程式碼周圍使用 try-catch 區塊來優雅地管理潛在的 IO 錯誤。
-3. **Aspose.Slides 可以以批次模式處理簡報嗎？**
-   - 是的，您可以遍歷演示文件目錄並應用相同的邏輯。
-4. **可處理的評論數量有限制嗎？**
-   - 雖然 Aspose.Slides 可以有效地處理大型文檔，但處理極大量的文檔可能需要最佳化策略。
-5. **在哪裡可以找到更多 Aspose.Slides 的範例？**
-   - 查看 [Aspose 的文檔](https://reference.aspose.com/slides/net/) 以及提供全面指南和社區支援的論壇。
+**如果我的簡報沒有評論怎麼辦？**  
+這 `commentAuthors` 集合將為空，因此請確保在處理之前檢查其數量。
+
+**如何處理存取檔案時的異常？**  
+在檔案存取程式碼周圍使用 try-catch 區塊來優雅地管理潛在的 IO 錯誤。
+
+**Aspose.Slides 可以以批次模式處理簡報嗎？**  
+是的，您可以遍歷演示文件目錄並應用相同的邏輯。
+
+**可處理的評論數量有限制嗎？**  
+雖然 Aspose.Slides 可以有效地處理大型文檔，但處理極大量的文檔可能需要最佳化策略。
+
+**在哪裡可以找到更多 Aspose.Slides 的範例？**  
+查看 [Aspose 的文檔](https://reference.aspose.com/slides/net/) 以及提供全面指南和社區支援的論壇。
 
 ## 資源
 - **文件**：探索詳細的 API 參考 [Aspose 文檔](https://reference.aspose.com/slides/net/)

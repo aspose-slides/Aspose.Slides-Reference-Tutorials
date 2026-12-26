@@ -199,14 +199,14 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck von Aspose.Slides für Java?**
-   - Aspose.Slides für Java automatisiert die Erstellung, Bearbeitung und Formatierung von Präsentationen programmgesteuert.
+**Was ist der Hauptzweck von Aspose.Slides für Java?**  
+Aspose.Slides für Java automatisiert die Erstellung, Bearbeitung und Formatierung von Präsentationen programmgesteuert.
 
-2. **Kann ich mit diesem Code dynamisch Verzeichnisse erstellen?**
-   - Ja, der Code prüft, ob ein Verzeichnis vorhanden ist, und erstellt es bei Bedarf, um sicherzustellen, dass Ihre Dateien organisiert sind.
+**Kann ich mit diesem Code dynamisch Verzeichnisse erstellen?**  
+Ja, der Code prüft, ob ein Verzeichnis vorhanden ist, und erstellt es bei Bedarf, um sicherzustellen, dass Ihre Dateien organisiert sind.
 
-3. **Wie passe ich Formen an, die über Rechtecke hinausgehen?**
-   - Aspose.Slides unterstützt verschiedene Formtypen wie Kreise, Linien und mehr. Informationen zu spezifischen Methoden finden Sie in der Dokumentation.
+**Wie passe ich Formen an, die über Rechtecke hinausgehen?**  
+Aspose.Slides unterstützt verschiedene Formtypen wie Kreise, Linien und mehr. Informationen zu spezifischen Methoden finden Sie in der Dokumentation.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit dieser Bibliothek erstellen kann?**
-   - Während die praktischen Grenzen von Ihren Systemressourcen abhängen, ist Aspose.Slides für die effiziente Verarbeitung großer Präsentationen konzipiert.
+**Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit dieser Bibliothek erstellen kann?**  
+Während die praktischen Grenzen von Ihren Systemressourcen abhängen, ist Aspose.Slides für die effiziente Verarbeitung großer Präsentationen konzipiert.

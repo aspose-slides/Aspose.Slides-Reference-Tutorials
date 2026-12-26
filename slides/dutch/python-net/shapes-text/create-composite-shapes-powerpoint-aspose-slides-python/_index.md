@@ -125,16 +125,21 @@ Om uw vaardigheden verder te verbeteren, kunt u ook andere functies van Aspose.S
 **Volgende stappen**Probeer deze techniek eens in een van je toekomstige projecten. Experimenteer met verschillende padconfiguraties om creatieve mogelijkheden te ontdekken!
 
 ## FAQ-sectie
-1. **Wat is een samengestelde aangepaste vorm?**
-   - Een samengestelde vorm combineert meerdere geometrische paden tot één uniforme vorm, waardoor complexe ontwerpen mogelijk zijn.
-2. **Kan ik Aspose.Slides voor Python gebruiken zonder licentie?**
-   - Ja, begin met een gratis proefperiode om de basisfuncties te verkennen. Voor volledige functionaliteit kunt u een tijdelijke of permanente licentie overwegen.
-3. **Hoe voeg ik animaties toe aan mijn vormen?**
-   - Aspose.Slides ondersteunt animaties via de animatie-API's. Raadpleeg de documentatie voor meer informatie.
-4. **Is het mogelijk om presentaties die met Aspose.Slides zijn gemaakt, te exporteren naar andere formaten?**
-   - Ja, Aspose.Slides ondersteunt export naar verschillende formaten, zoals PDF en PNG.
-5. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**
-   - Zorg ervoor dat het directorypad correct is en dat u schrijfrechten hebt voor de opgegeven map.
+
+**Wat is een samengestelde aangepaste vorm?**  
+Een samengestelde vorm combineert meerdere geometrische paden tot één uniforme vorm, waardoor complexe ontwerpen mogelijk zijn.
+
+**Kan ik Aspose.Slides voor Python gebruiken zonder licentie?**  
+Ja, begin met een gratis proefperiode om de basisfuncties te verkennen. Voor volledige functionaliteit kunt u een tijdelijke of permanente licentie overwegen.
+
+**Hoe voeg ik animaties toe aan mijn vormen?**  
+Aspose.Slides ondersteunt animaties via de animatie-API's. Raadpleeg de documentatie voor meer informatie.
+
+**Is het mogelijk om presentaties die met Aspose.Slides zijn gemaakt, te exporteren naar andere formaten?**  
+Ja, Aspose.Slides ondersteunt export naar verschillende formaten, zoals PDF en PNG.
+
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Zorg ervoor dat het directorypad correct is en dat u schrijfrechten hebt voor de opgegeven map.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -135,20 +135,21 @@ PowerPoint 演示文稿中的切换媒体控件可用于多种用途：
 准备好提升你的演示质量了吗？立即尝试实施这些解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.Slides for .NET 用于什么？**
-   - Aspose.Slides for .NET 是一个用于以编程方式管理 PowerPoint 文件的综合库，允许开发人员创建和操作幻灯片。
 
-2. **如何使用 Aspose.Slides 在演示文稿中启用媒体控件？**
-   - 设置 `ShowMediaControls` 的财产 `SlideShowSettings` 到 `true`。
+**Aspose.Slides for .NET 用于什么？**  
+Aspose.Slides for .NET 是一个用于以编程方式管理 PowerPoint 文件的综合库，允许开发人员创建和操作幻灯片。
 
-3. **启用媒体控件后我可以禁用它吗？**
-   - 是的，只需设置 `ShowMediaControls` 到 `false` 当你想隐藏它们时。
+**如何使用 Aspose.Slides 在演示文稿中启用媒体控件？**  
+设置 `ShowMediaControls` 的财产 `SlideShowSettings` 到 `true`。
 
-4. **使用 Aspose.Slides 时需要考虑哪些性能问题？**
-   - 优化您的演示文稿大小并在 .NET 应用程序中有效管理资源。
+**启用媒体控件后我可以禁用它吗？**  
+是的，只需设置 `ShowMediaControls` 到 `false` 当你想隐藏它们时。
 
-5. **在哪里可以找到有关 Aspose.Slides for .NET 的更多信息？**
-   - 访问官方 [Aspose.Slides文档](https://reference。aspose.com/slides/net/).
+**使用 Aspose.Slides 时需要考虑哪些性能问题？**  
+优化您的演示文稿大小并在 .NET 应用程序中有效管理资源。
+
+**在哪里可以找到有关 Aspose.Slides for .NET 的更多信息？**  
+访问官方 [Aspose.Slides文档](https://reference。aspose.com/slides/net/).
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

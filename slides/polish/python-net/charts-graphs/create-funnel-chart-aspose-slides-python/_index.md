@@ -157,16 +157,21 @@ Gratulacje z okazji utworzenia wykresu lejkowego za pomocą Aspose.Slides dla Py
 **Wezwanie do działania**: Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie prezentacji!
 
 ## Sekcja FAQ
-1. **Czy mogę tworzyć wykresy lejkowe dla wielu slajdów?**
-   - Tak, w razie potrzeby powtórz proces tworzenia wykresu na różnych slajdach.
-2. **Jak dynamicznie aktualizować dane?**
-   - Uzyskaj dostęp do komórek skoroszytu i zmodyfikuj je przed dodaniem ich do serii.
-3. **Czy liczba kategorii jest ograniczona?**
-   - Choć praktyczne ograniczenia zależą od czytelności prezentacji, Aspose.Slides obsługuje rozbudowane listy kategorii.
-4. **Jakie typy wykresów są dostępne w Aspose.Slides?**
-   - Aspose.Slides oferuje różne wykresy, takie jak słupkowy, liniowy, kołowy i inne. Sprawdź [Typy wykresów Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Jak radzić sobie z błędami podczas tworzenia wykresu?**
-   - Użyj bloków try-except do efektywnego wychwytywania i debugowania wyjątków.
+
+**Czy mogę tworzyć wykresy lejkowe dla wielu slajdów?**  
+Tak, w razie potrzeby powtórz proces tworzenia wykresu na różnych slajdach.
+
+**Jak dynamicznie aktualizować dane?**  
+Uzyskaj dostęp do komórek skoroszytu i zmodyfikuj je przed dodaniem ich do serii.
+
+**Czy liczba kategorii jest ograniczona?**  
+Choć praktyczne ograniczenia zależą od czytelności prezentacji, Aspose.Slides obsługuje rozbudowane listy kategorii.
+
+**Jakie typy wykresów są dostępne w Aspose.Slides?**  
+Aspose.Slides oferuje różne wykresy, takie jak słupkowy, liniowy, kołowy i inne. Sprawdź [Typy wykresów Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Jak radzić sobie z błędami podczas tworzenia wykresu?**  
+Użyj bloków try-except do efektywnego wychwytywania i debugowania wyjątków.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

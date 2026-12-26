@@ -88,16 +88,22 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python eine SmartArt-Form erst
 Bereit, Ihre Folien zu verbessern? Beginnen Sie noch heute mit der Erstellung fesselnder Präsentationen!
 ## FAQ-Bereich
 ### Häufige Fragen zur Verwendung von Aspose.Slides für Python
-1. **Wie installiere ich Aspose.Slides auf meinem System?**
-   - Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
-2. **Welche gängigen SmartArt-Layouts sind in Aspose.Slides verfügbar?**
-   - Zu den beliebtesten gehören „Basic Block List“, „Process Flow“ und „Hierarchy“.
-3. **Kann ich mit dieser Bibliothek vorhandene PowerPoint-Dateien ändern?**
-   - Ja, Sie können Präsentationen mit Aspose.Slides öffnen, bearbeiten und speichern.
-4. **Was soll ich tun, wenn meine Installation fehlschlägt?**
-   - Überprüfen Sie die Kompatibilität der Python-Umgebung und stellen Sie sicher, dass pip aktualisiert ist.
-5. **Wie erhalte ich eine temporäre Lizenz für erweiterte Funktionen?**
-   - Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) bewerben.
+
+**Wie installiere ich Aspose.Slides auf meinem System?**  
+Verwenden Sie den Pip-Befehl: `pip install aspose.slides`.
+
+**Welche gängigen SmartArt-Layouts sind in Aspose.Slides verfügbar?**  
+Zu den beliebtesten gehören „Basic Block List“, „Process Flow“ und „Hierarchy“.
+
+**Kann ich mit dieser Bibliothek vorhandene PowerPoint-Dateien ändern?**  
+Ja, Sie können Präsentationen mit Aspose.Slides öffnen, bearbeiten und speichern.
+
+**Was soll ich tun, wenn meine Installation fehlschlägt?**  
+Überprüfen Sie die Kompatibilität der Python-Umgebung und stellen Sie sicher, dass pip aktualisiert ist.
+
+**Wie erhalte ich eine temporäre Lizenz für erweiterte Funktionen?**  
+Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) bewerben.
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).
 - **Laden Sie Aspose.Slides herunter**: Zugriff auf die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/python-net/).

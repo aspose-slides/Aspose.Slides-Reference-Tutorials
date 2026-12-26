@@ -129,16 +129,21 @@ Opanowałeś już dodawanie i przycinanie obrazów wewnątrz komórek tabeli w p
 **Następne kroki**:Eksperymentuj z różnymi formatami obrazów i poznaj dodatkowe możliwości pakietu Aspose.Slides, aby jeszcze bardziej udoskonalić swoje umiejętności prezentacyjne.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, zacznij od licencji tymczasowej lub wykorzystaj wersję próbną.
-2. **Jak obsługiwać różne formaty obrazów?**
-   - Aspose.Slides obsługuje różne formaty, takie jak JPEG, PNG i GIF. Upewnij się, że Twoje obrazy są zgodne, sprawdzając ich format przed załadowaniem.
-3. **Czy można dynamicznie dostosowywać rozmiar tabeli na podstawie jej zawartości?**
-   - Tak, programowo ustaw rozmiary komórek w zależności od wymiarów obrazu lub innej zawartości.
-4. **Co zrobić, jeśli wystąpi błąd związany z licencjonowaniem?**
-   - Sprawdź ścieżkę pliku licencji i upewnij się, że subskrypcja jest aktywna.
-5. **Jak przyciąć obrazy do określonych wymiarów?**
-   - Używać `crop_right`, `crop_left`, `crop_top`, I `crop_bottom` właściwości umożliwiające określenie dokładnych parametrów przycinania w punktach.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, zacznij od licencji tymczasowej lub wykorzystaj wersję próbną.
+
+**Jak obsługiwać różne formaty obrazów?**  
+Aspose.Slides obsługuje różne formaty, takie jak JPEG, PNG i GIF. Upewnij się, że Twoje obrazy są zgodne, sprawdzając ich format przed załadowaniem.
+
+**Czy można dynamicznie dostosowywać rozmiar tabeli na podstawie jej zawartości?**  
+Tak, programowo ustaw rozmiary komórek w zależności od wymiarów obrazu lub innej zawartości.
+
+**Co zrobić, jeśli wystąpi błąd związany z licencjonowaniem?**  
+Sprawdź ścieżkę pliku licencji i upewnij się, że subskrypcja jest aktywna.
+
+**Jak przyciąć obrazy do określonych wymiarów?**  
+Używać `crop_right`, `crop_left`, `crop_top`, I `crop_bottom` właściwości umożliwiające określenie dokładnych parametrów przycinania w punktach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

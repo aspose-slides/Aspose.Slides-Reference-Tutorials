@@ -123,20 +123,20 @@ PdfOptions'ı özelleştirerek ve Aspose.Slides'ın sunduğu diğer özellikleri
 
 ## SSS Bölümü
 
-1. **Gizli slaytları dahil etmeden PPTX dosyalarını PDF'ye dönüştürebilir miyim?**
-   - Evet, ayarla `ShowHiddenSlides` Çıktınızda gizli slaytlara ihtiyacınız yoksa yapılandırmayı false olarak ayarlayın veya atlayın.
+**Gizli slaytları dahil etmeden PPTX dosyalarını PDF'ye dönüştürebilir miyim?**  
+Evet, ayarla `ShowHiddenSlides` Çıktınızda gizli slaytlara ihtiyacınız yoksa yapılandırmayı false olarak ayarlayın veya atlayın.
 
-2. **Ehliyetim çalışmıyorsa ne yapmalıyım?**
-   - Lisans dosyanızın dosya yolunu kontrol edin ve projenizde doğru şekilde referans alındığından emin olun.
+**Ehliyetim çalışmıyorsa ne yapmalıyım?**  
+Lisans dosyanızın dosya yolunu kontrol edin ve projenizde doğru şekilde referans alındığından emin olun.
 
-3. **Aspose.Slides'ı diğer uygulamalarla nasıl entegre edebilirim?**
-   - Belge işleme görevlerini otomatikleştirmek için API'lerini kullanın ve SharePoint veya özel web uygulamaları gibi sistemlerle sorunsuz entegrasyonu sağlayın.
+**Aspose.Slides'ı diğer uygulamalarla nasıl entegre edebilirim?**  
+Belge işleme görevlerini otomatikleştirmek için API'lerini kullanın ve SharePoint veya özel web uygulamaları gibi sistemlerle sorunsuz entegrasyonu sağlayın.
 
-4. **Aynı anda dönüştürülebilecek slayt sayısında bir sınırlama var mı?**
-   - Genel olarak hayır; ancak performans sistem kaynaklarına ve slaydın karmaşıklığına bağlı olarak değişebilir.
+**Aynı anda dönüştürülebilecek slayt sayısında bir sınırlama var mı?**  
+Genel olarak hayır; ancak performans sistem kaynaklarına ve slaydın karmaşıklığına bağlı olarak değişebilir.
 
-5. **Birden fazla sunumu toplu olarak işlemek için Aspose.Slides'ı kullanabilir miyim?**
-   - Kesinlikle! Dosyalarınız arasında dolaşın ve birden fazla sunumu verimli bir şekilde işlemek için gerektiği gibi dönüştürme mantığını uygulayın.
+**Birden fazla sunumu toplu olarak işlemek için Aspose.Slides'ı kullanabilir miyim?**  
+Kesinlikle! Dosyalarınız arasında dolaşın ve birden fazla sunumu verimli bir şekilde işlemek için gerektiği gibi dönüştürme mantığını uygulayın.
 
 ## Kaynaklar
 

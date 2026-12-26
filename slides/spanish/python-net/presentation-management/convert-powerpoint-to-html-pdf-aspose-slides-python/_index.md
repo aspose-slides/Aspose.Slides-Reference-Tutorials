@@ -159,16 +159,20 @@ Los próximos pasos incluyen explorar otras funcionalidades proporcionadas por A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo presentaciones grandes durante la conversión?**
-   - Considere ajustar la configuración de calidad y dividir las diapositivas en lotes más pequeños si es necesario.
-2. **¿Puedo personalizar la apariencia de las salidas HTML?**
-   - Sí, puede darle más estilo a su HTML usando CSS después de la conversión inicial.
-3. **¿Qué pasa si mi conversión de PDF es lenta?**
-   - Verifique las métricas de rendimiento del sistema y considere optimizar el tamaño del archivo de presentación antes de la conversión.
-4. **¿Hay alguna forma de procesar por lotes varias presentaciones a la vez?**
-   - Recorrer los archivos de un directorio, aplicando la misma lógica de conversión para cada uno mediante programación.
-5. **¿Cómo puedo solucionar problemas de licencia con Aspose.Slides?**
-   - Asegúrese de que su archivo de licencia esté correctamente especificado y cargado como se muestra arriba.
+**¿Cómo manejo presentaciones grandes durante la conversión?**  
+Considere ajustar la configuración de calidad y dividir las diapositivas en lotes más pequeños si es necesario.
+
+**¿Puedo personalizar la apariencia de las salidas HTML?**  
+Sí, puede darle más estilo a su HTML usando CSS después de la conversión inicial.
+
+**¿Qué pasa si mi conversión de PDF es lenta?**  
+Verifique las métricas de rendimiento del sistema y considere optimizar el tamaño del archivo de presentación antes de la conversión.
+
+**¿Hay alguna forma de procesar por lotes varias presentaciones a la vez?**  
+Recorrer los archivos de un directorio, aplicando la misma lógica de conversión para cada uno mediante programación.
+
+**¿Cómo puedo solucionar problemas de licencia con Aspose.Slides?**  
+Asegúrese de que su archivo de licencia esté correctamente especificado y cargado como se muestra arriba.
 
 ## Recursos
 - **Documentación**:Explora más en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

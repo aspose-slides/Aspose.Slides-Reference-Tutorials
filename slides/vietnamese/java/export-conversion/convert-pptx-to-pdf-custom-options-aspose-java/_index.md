@@ -154,20 +154,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu bằng cách tải xuống thư viện và thiết lập dự án của bạn như đã nêu ở trên!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Aspose.Slides for Java cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và thao tác các bài thuyết trình PowerPoint trong các ứng dụng Java mà không cần đến Microsoft Office.
 
-2. **Làm thế nào để tùy chỉnh chất lượng JPEG trong quá trình chuyển đổi?**
-   - Sử dụng `pdfOptions.setJpegQuality((byte) desiredQuality);` Ở đâu `desiredQuality` là giá trị byte biểu thị mức chất lượng bạn muốn (0-100).
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Aspose.Slides for Java cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và thao tác các bài thuyết trình PowerPoint trong các ứng dụng Java mà không cần đến Microsoft Office.
 
-3. **Tôi có thể chuyển đổi các định dạng khác sang PDF bằng Aspose.Slides for Java không?**
-   - Mặc dù chủ yếu tập trung vào các tệp PowerPoint, Aspose.Slides cũng hỗ trợ chuyển đổi từ các định dạng trình bày khác như ODP và PPSX sang PDF.
+**Làm thế nào để tùy chỉnh chất lượng JPEG trong quá trình chuyển đổi?**  
+Sử dụng `pdfOptions.setJpegQuality((byte) desiredQuality);` Ở đâu `desiredQuality` là giá trị byte biểu thị mức chất lượng bạn muốn (0-100).
 
-4. **Có cách nào để thiết lập mức tuân thủ cụ thể cho tệp PDF đầu ra không?**
-   - Có, sử dụng `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Ở đâu `PDF_VERSION` là một trong những hằng số PdfCompliance có sẵn.
+**Tôi có thể chuyển đổi các định dạng khác sang PDF bằng Aspose.Slides for Java không?**  
+Mặc dù chủ yếu tập trung vào các tệp PowerPoint, Aspose.Slides cũng hỗ trợ chuyển đổi từ các định dạng trình bày khác như ODP và PPSX sang PDF.
 
-5. **Nếu tệp PDF đã chuyển đổi của tôi có hình mờ đánh giá thì sao?**
-   - Đảm bảo bạn đã áp dụng giấy phép hợp lệ cho ứng dụng của mình theo tài liệu cấp phép của Aspose.
+**Có cách nào để thiết lập mức tuân thủ cụ thể cho tệp PDF đầu ra không?**  
+Có, sử dụng `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Ở đâu `PDF_VERSION` là một trong những hằng số PdfCompliance có sẵn.
+
+**Nếu tệp PDF đã chuyển đổi của tôi có hình mờ đánh giá thì sao?**  
+Đảm bảo bạn đã áp dụng giấy phép hợp lệ cho ứng dụng của mình theo tài liệu cấp phép của Aspose.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

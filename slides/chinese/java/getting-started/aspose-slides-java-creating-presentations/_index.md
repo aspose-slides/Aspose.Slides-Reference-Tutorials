@@ -155,20 +155,20 @@ Aspose.Slides for Java 可以应用于多种场景：
 
 ## 常见问题解答部分
 
-1. **如何向形状添加文本？**
-   - 使用 `addTextFrame` 创建形状对象后，在其上执行该方法。
+**如何向形状添加文本？**  
+使用 `addTextFrame` 创建形状对象后，在其上执行该方法。
 
-2. **我可以更改自动形状的颜色吗？**
-   - 是的，使用 `FillFormat` 类来自定义填充颜色和图案。
+**我可以更改自动形状的颜色吗？**  
+是的，使用 `FillFormat` 类来自定义填充颜色和图案。
 
-3. **演示文稿最多支持多少张幻灯片？**
-   - Aspose.Slides 支持包含数千张幻灯片的演示文稿，具体取决于系统资源。
+**演示文稿最多支持多少张幻灯片？**  
+Aspose.Slides 支持包含数千张幻灯片的演示文稿，具体取决于系统资源。
 
-4. **我如何处理商业项目的许可？**
-   - 从 [Aspose购买页面](https://purchase。aspose.com/buy).
+**我如何处理商业项目的许可？**  
+从 [Aspose购买页面](https://purchase。aspose.com/buy).
 
-5. **我可以将演示文稿导出为 PDF 格式吗？**
-   - 当然，使用 `SaveFormat.Pdf` 在您的保存方法调用中。
+**我可以将演示文稿导出为 PDF 格式吗？**  
+当然，使用 `SaveFormat.Pdf` 在您的保存方法调用中。
 
 ## 资源
 - **文档：** 探索详细指南和 API 参考 [Aspose.Slides Java 文档](https://reference。aspose.com/slides/java/).

@@ -162,20 +162,20 @@ Bây giờ bạn đã học cách tạo và định dạng AutoShape trong Java 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá đầy đủ tính năng.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để đánh giá đầy đủ tính năng.
 
-2. **Làm thế nào để định dạng văn bản trong AutoShape?**
-   - Sử dụng `IPortion` đối tượng và cấu hình các thuộc tính như `FillFormat`, `Color`, vân vân.
+**Làm thế nào để định dạng văn bản trong AutoShape?**  
+Sử dụng `IPortion` đối tượng và cấu hình các thuộc tính như `FillFormat`, `Color`, vân vân.
 
-3. **Có thể truy cập vào tất cả các slide trong bài thuyết trình không?**
-   - Chắc chắn, hãy sử dụng `getSlides()` phương pháp lặp lại qua từng slide.
+**Có thể truy cập vào tất cả các slide trong bài thuyết trình không?**  
+Chắc chắn, hãy sử dụng `getSlides()` phương pháp lặp lại qua từng slide.
 
-4. **Các kiểu tự động điều chỉnh văn bản được hỗ trợ là gì?**
-   - Các tùy chọn bao gồm `Shape`, `Text` (điều chỉnh kích thước phông chữ) và `None`.
+**Các kiểu tự động điều chỉnh văn bản được hỗ trợ là gì?**  
+Các tùy chọn bao gồm `Shape`, `Text` (điều chỉnh kích thước phông chữ) và `None`.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Slides với các ứng dụng khác?**
-   - Sử dụng khả năng tương thích của Java API của Aspose để kết nối với cơ sở dữ liệu, dịch vụ web hoặc hệ thống tệp.
+**Làm thế nào tôi có thể tích hợp Aspose.Slides với các ứng dụng khác?**  
+Sử dụng khả năng tương thích của Java API của Aspose để kết nối với cơ sở dữ liệu, dịch vụ web hoặc hệ thống tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

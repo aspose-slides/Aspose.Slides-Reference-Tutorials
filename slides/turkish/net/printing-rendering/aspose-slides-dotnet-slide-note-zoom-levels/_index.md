@@ -151,20 +151,20 @@ Artık Aspose.Slides .NET kullanarak PowerPoint sunumlarında yakınlaştırma s
 
 ## SSS Bölümü
 
-1. **Aspose.Slides .NET nedir?**
-   - PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane; yakınlaştırma seviyelerini ayarlama, animasyonlar ekleme ve daha fazlası gibi özellikler sunuyor.
+**Aspose.Slides .NET nedir?**  
+PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane; yakınlaştırma seviyelerini ayarlama, animasyonlar ekleme ve daha fazlası gibi özellikler sunuyor.
 
-2. **Yakınlaştırma seviyelerini ayarlarken farklı ekran çözünürlüklerini nasıl idare edebilirim?**
-   - Çeşitli çözünürlüklerde görünürlüğü sağlamak için sunumunuzu birden fazla cihazda test edin. En iyi görüntüleme için ölçek değerlerini buna göre ayarlayın.
+**Yakınlaştırma seviyelerini ayarlarken farklı ekran çözünürlüklerini nasıl idare edebilirim?**  
+Çeşitli çözünürlüklerde görünürlüğü sağlamak için sunumunuzu birden fazla cihazda test edin. En iyi görüntüleme için ölçek değerlerini buna göre ayarlayın.
 
-3. **Bir sunumu kaydettikten sonra yakınlaştırma ayarlarını değiştirebilir miyim?**
-   - Evet, kaydedilen sunuyu Aspose.Slides ile açın ve değiştirin `Scale` Yeniden kaydetmeden önce ihtiyaç duyulan özellikleri değiştirin.
+**Bir sunumu kaydettikten sonra yakınlaştırma ayarlarını değiştirebilir miyim?**  
+Evet, kaydedilen sunuyu Aspose.Slides ile açın ve değiştirin `Scale` Yeniden kaydetmeden önce ihtiyaç duyulan özellikleri değiştirin.
 
-4. **Ya sunum sırasında yaptığım değişiklikler ekrana yansımazsa?**
-   - Yakınlaştırma ayarlarınızı destekleyen doğru PowerPoint sürümünü kullandığınızdan emin olun ve doğruluk açısından ölçek değerlerini yeniden kontrol edin.
+**Ya sunum sırasında yaptığım değişiklikler ekrana yansımazsa?**  
+Yakınlaştırma ayarlarınızı destekleyen doğru PowerPoint sürümünü kullandığınızdan emin olun ve doğruluk açısından ölçek değerlerini yeniden kontrol edin.
 
-5. **Aspose.Slides özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) kapsamlı kılavuzları ve API referanslarını keşfetmek için.
+**Aspose.Slides özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) kapsamlı kılavuzları ve API referanslarını keşfetmek için.
 
 ## Kaynaklar
 - **Belgeleme**Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/).

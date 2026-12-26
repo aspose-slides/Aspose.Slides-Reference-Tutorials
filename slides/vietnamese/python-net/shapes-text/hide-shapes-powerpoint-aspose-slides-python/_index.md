@@ -151,20 +151,20 @@ Bước tiếp theo, hãy khám phá các tính năng khác do Aspose.Slides cun
 
 ## Phần Câu hỏi thường gặp
 
-1. **Văn bản thay thế trong Aspose.Slides là gì?**
-   - Văn bản thay thế đóng vai trò là mã định danh cho các hình dạng trong trang chiếu, cho phép bạn tham chiếu và thao tác chúng theo chương trình.
+**Văn bản thay thế trong Aspose.Slides là gì?**  
+Văn bản thay thế đóng vai trò là mã định danh cho các hình dạng trong trang chiếu, cho phép bạn tham chiếu và thao tác chúng theo chương trình.
 
-2. **Tôi có thể ẩn nhiều hình dạng cùng lúc dựa trên các tiêu chí khác nhau không?**
-   - Có, lặp lại bộ sưu tập hình dạng với các điều kiện cụ thể để ẩn nhiều hình dạng cùng lúc.
+**Tôi có thể ẩn nhiều hình dạng cùng lúc dựa trên các tiêu chí khác nhau không?**  
+Có, lặp lại bộ sưu tập hình dạng với các điều kiện cụ thể để ẩn nhiều hình dạng cùng lúc.
 
-3. **Có thể hiện hình dạng bằng Aspose.Slides cho Python không?**
-   - Chắc chắn rồi! Đặt `hidden` tính chất của một hình dạng trở lại `False` để làm cho nó hiển thị trở lại.
+**Có thể hiện hình dạng bằng Aspose.Slides cho Python không?**  
+Chắc chắn rồi! Đặt `hidden` tính chất của một hình dạng trở lại `False` để làm cho nó hiển thị trở lại.
 
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**
-   - Sử dụng các khối try-except xung quanh thao tác lưu của bạn để phát hiện và quản lý hiệu quả mọi lỗi tiềm ẩn.
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
+Sử dụng các khối try-except xung quanh thao tác lưu của bạn để phát hiện và quản lý hiệu quả mọi lỗi tiềm ẩn.
 
-5. **Aspose.Slides có thể hoạt động với các định dạng tệp khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày, bao gồm PPT, PDF, v.v.
+**Aspose.Slides có thể hoạt động với các định dạng tệp khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày, bao gồm PPT, PDF, v.v.
 
 ## Tài nguyên
 

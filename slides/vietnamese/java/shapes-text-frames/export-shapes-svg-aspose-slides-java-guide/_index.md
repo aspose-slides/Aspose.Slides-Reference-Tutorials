@@ -189,16 +189,20 @@ Bây giờ bạn đã hiểu rõ cách xuất hình dạng từ slide PowerPoint
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint bằng Java.
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để áp dụng.
-3. **Tôi có thể xuất nhiều hình dạng cùng một lúc không?**
-   - Có, lặp lại bộ sưu tập hình dạng và xuất từng hình dạng khi cần.
-4. **Những lỗi thường gặp khi xuất SVG là gì?**
-   - Kiểm tra đường dẫn tệp, đảm bảo khả năng tương thích của phiên bản thư viện và xử lý ngoại lệ đúng cách.
-5. **Aspose.Slides Java có phù hợp cho các ứng dụng quy mô lớn không?**
-   - Chắc chắn rồi, với việc quản lý tài nguyên hợp lý, nó có thể mở rộng tốt trong môi trường doanh nghiệp.
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint bằng Java.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để áp dụng.
+
+**Tôi có thể xuất nhiều hình dạng cùng một lúc không?**  
+Có, lặp lại bộ sưu tập hình dạng và xuất từng hình dạng khi cần.
+
+**Những lỗi thường gặp khi xuất SVG là gì?**  
+Kiểm tra đường dẫn tệp, đảm bảo khả năng tương thích của phiên bản thư viện và xử lý ngoại lệ đúng cách.
+
+**Aspose.Slides Java có phù hợp cho các ứng dụng quy mô lớn không?**  
+Chắc chắn rồi, với việc quản lý tài nguyên hợp lý, nó có thể mở rộng tốt trong môi trường doanh nghiệp.
 
 ## Tài nguyên
 

@@ -184,16 +184,21 @@ pres.save(outputDir + "ModifiedTestTable_out.pptx", SaveFormat.Pptx);
 准备好了吗？不妨在你的下一个项目中尝试一下这些解决方案！
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，然后申请临时许可证以进行延长评估。
-2. **如何向我的演示文稿添加更多幻灯片？**
-   - 使用 `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` 添加新幻灯片。
-3. **如果添加后表格尺寸不正确怎么办？**
-   - 仔细检查列宽和行高；根据需要进行调整。
-4. **我可以添加的桌子数量有限制吗？**
-   - 没有具体的限制，但性能可能因系统资源而异。
-5. **如何处理 Aspose.Slides 中的异常？**
-   - 使用 try-catch 块来管理演示操作期间的潜在异常。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，然后申请临时许可证以进行延长评估。
+
+**如何向我的演示文稿添加更多幻灯片？**  
+使用 `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` 添加新幻灯片。
+
+**如果添加后表格尺寸不正确怎么办？**  
+仔细检查列宽和行高；根据需要进行调整。
+
+**我可以添加的桌子数量有限制吗？**  
+没有具体的限制，但性能可能因系统资源而异。
+
+**如何处理 Aspose.Slides 中的异常？**  
+使用 try-catch 块来管理演示操作期间的潜在异常。
 
 ## 资源
 - [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)

@@ -124,16 +124,22 @@ Az Aspose.Slides használatakor a teljesítmény optimalizálása érdekében ve
 ## Következtetés
 Az útmutató követésével megtanultad, hogyan konvertálhatsz SVG képeket alakzatokká az Aspose.Slides for Java segítségével. Ez a képesség új lehetőségeket nyit meg a dinamikus és lebilincselő prezentációk készítéséhez. A megértésed elmélyítéséhez fedezd fel az Aspose.Slides által kínált további funkciókat, és kísérletezz ezen technikák integrálásával összetettebb projektekbe.
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését Java nyelven.
-2. **Hogyan kezdhetek hozzá az SVG-k alakzatokká konvertálásához?**
-   - Kövesse az ebben az útmutatóban ismertetett beállítási és megvalósítási lépéseket.
-3. **Használhatom az Aspose.Slides-t más Java keretrendszerekkel?**
-   - Igen, kompatibilis a legtöbb Java alapú fejlesztői környezettel.
-4. **Milyen korlátai vannak az Aspose.Slides Java-ban való használatának?**
-   - A teljes funkcionalitás eléréséhez licenc szükséges; a teljesítmény a rendszer erőforrásaitól függően változhat.
-5. **Hogyan tudom elhárítani a konverziós folyamat során gyakran előforduló problémákat?**
-   - Győződjön meg arról, hogy az elérési utak és objektumtípusok helyesek, és hibakereső eszközökkel kövesse nyomon a hibákat.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését Java nyelven.
+
+**Hogyan kezdhetek hozzá az SVG-k alakzatokká konvertálásához?**  
+Kövesse az ebben az útmutatóban ismertetett beállítási és megvalósítási lépéseket.
+
+**Használhatom az Aspose.Slides-t más Java keretrendszerekkel?**  
+Igen, kompatibilis a legtöbb Java alapú fejlesztői környezettel.
+
+**Milyen korlátai vannak az Aspose.Slides Java-ban való használatának?**  
+A teljes funkcionalitás eléréséhez licenc szükséges; a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Hogyan tudom elhárítani a konverziós folyamat során gyakran előforduló problémákat?**  
+Győződjön meg arról, hogy az elérési utak és objektumtípusok helyesek, és hibakereső eszközökkel kövesse nyomon a hibákat.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/slides/java/)

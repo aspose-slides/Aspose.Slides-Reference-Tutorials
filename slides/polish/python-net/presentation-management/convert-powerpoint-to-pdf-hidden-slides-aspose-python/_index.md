@@ -103,16 +103,21 @@ Postępując zgodnie z tym przewodnikiem, masz teraz wiedzę, jak konwertować p
 W celu dalszej eksploracji rozważ eksperymentowanie z innymi funkcjami oferowanymi przez Aspose.Slides lub zintegrowanie go z innymi systemami przetwarzania danych w swoich projektach. Nie wahaj się wypróbować tego rozwiązania w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca manipulowanie prezentacjami PowerPoint w aplikacjach Python.
-2. **Jak zainstalować Aspose.Slides?**
-   - Użyj polecenia `pip install aspose.slides`.
-3. **Czy mogę konwertować slajdy bez ukrywania ich?**
-   - Tak, po prostu ustaw `pdf_options.show_hidden_slides = False`.
-4. **Czy ta funkcja jest dostępna bezpłatnie?**
-   - Dostępna jest wersja próbna o ograniczonych możliwościach.
-5. **Co mam zrobić, jeśli konwersja się nie powiedzie?**
-   - Sprawdź ścieżki plików i upewnij się, że masz ważną licencję, jeśli jest wymagana.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca manipulowanie prezentacjami PowerPoint w aplikacjach Python.
+
+**Jak zainstalować Aspose.Slides?**  
+Użyj polecenia `pip install aspose.slides`.
+
+**Czy mogę konwertować slajdy bez ukrywania ich?**  
+Tak, po prostu ustaw `pdf_options.show_hidden_slides = False`.
+
+**Czy ta funkcja jest dostępna bezpłatnie?**  
+Dostępna jest wersja próbna o ograniczonych możliwościach.
+
+**Co mam zrobić, jeśli konwersja się nie powiedzie?**  
+Sprawdź ścieżki plików i upewnij się, że masz ważną licencję, jeśli jest wymagana.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

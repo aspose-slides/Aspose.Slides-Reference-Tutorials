@@ -144,20 +144,20 @@ Siap mencoba keterampilan ini? Mulailah menerapkan presentasi Anda sendiri yang 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menambahkan berbagai jenis tata letak SmartArt?**
-   - Gunakan berbagai macam `layout_type` nilai seperti `ORG_CHART`Bahasa Indonesia: `PROCESS`, dll., di `add_smart_art` metode.
+**Bagaimana cara menambahkan berbagai jenis tata letak SmartArt?**  
+Gunakan berbagai macam `layout_type` nilai seperti `ORG_CHART`Bahasa Indonesia: `PROCESS`, dll., di `add_smart_art` metode.
 
-2. **Bisakah saya membalikkan beberapa SmartArt sekaligus?**
-   - Ya, ulangi semua bentuk SmartArt pada slide dan terapkan `is_reversed`.
+**Bisakah saya membalikkan beberapa SmartArt sekaligus?**  
+Ya, ulangi semua bentuk SmartArt pada slide dan terapkan `is_reversed`.
 
-3. **Bagaimana jika presentasi saya gagal disimpan?**
-   - Periksa izin direktori atau pastikan Anda memiliki cukup ruang disk.
+**Bagaimana jika presentasi saya gagal disimpan?**  
+Periksa izin direktori atau pastikan Anda memiliki cukup ruang disk.
 
-4. **Bagaimana cara menginstal Aspose.Slides tanpa pip?**
-   - Unduh paket dari [Halaman rilis Aspose](https://releases.aspose.com/slides/python-net/) dan ikuti petunjuk instalasi manual.
+**Bagaimana cara menginstal Aspose.Slides tanpa pip?**  
+Unduh paket dari [Halaman rilis Aspose](https://releases.aspose.com/slides/python-net/) dan ikuti petunjuk instalasi manual.
 
-5. **Apakah ada alternatif untuk Aspose.Slides untuk Python?**
-   - Perpustakaan seperti `python-pptx` menawarkan fungsionalitas yang serupa tetapi mungkin kekurangan beberapa fitur lanjutan Aspose.Slides.
+**Apakah ada alternatif untuk Aspose.Slides untuk Python?**  
+Perpustakaan seperti `python-pptx` menawarkan fungsionalitas yang serupa tetapi mungkin kekurangan beberapa fitur lanjutan Aspose.Slides.
 
 ## Sumber daya
 

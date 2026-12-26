@@ -132,16 +132,20 @@ with slides.Presentation() as pres:
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個允許您使用 Python 以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **如何開始在 Aspose.Slides 中進行視訊修剪？**
-   - 安裝 Aspose.Slides，按照上面概述的方式設定您的環境，並按照提供的實施步驟進行操作。
-3. **我可以剪輯影片的任何部分用於我的演示嗎？**
-   - 是的，透過調整 `trim_from_start` 和 `trim_from_end`，您可以指定要包含在簡報中的部分。
-4. **影片檔案大小或格式有限制嗎？**
-   - 雖然 Aspose.Slides 支援各種影片格式，但在處理大檔案時要注意系統資源。
-5. **在哪裡可以找到有關 Aspose.Slides 功能的更多資訊？**
-   - 訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和 API 參考。
+**什麼是 Aspose.Slides for Python？**  
+一個允許您使用 Python 以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**如何開始在 Aspose.Slides 中進行視訊修剪？**  
+安裝 Aspose.Slides，按照上面概述的方式設定您的環境，並按照提供的實施步驟進行操作。
+
+**我可以剪輯影片的任何部分用於我的演示嗎？**  
+是的，透過調整 `trim_from_start` 和 `trim_from_end`，您可以指定要包含在簡報中的部分。
+
+**影片檔案大小或格式有限制嗎？**  
+雖然 Aspose.Slides 支援各種影片格式，但在處理大檔案時要注意系統資源。
+
+**在哪裡可以找到有關 Aspose.Slides 功能的更多資訊？**  
+訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 

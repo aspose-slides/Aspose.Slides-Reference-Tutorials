@@ -185,20 +185,20 @@ Ha aprendido a configurar formatos numéricos para puntos de datos de gráficos 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Slides para Java?**
-   - Es una potente biblioteca para crear, editar y convertir presentaciones mediante programación.
+**¿Para qué se utiliza Aspose.Slides para Java?**  
+Es una potente biblioteca para crear, editar y convertir presentaciones mediante programación.
 
-2. **¿Cómo manejo conjuntos de datos grandes en gráficos?**
-   - Considere optimizar las estructuras de datos y limitar la cantidad de series o puntos para mejorar el rendimiento.
+**¿Cómo manejo conjuntos de datos grandes en gráficos?**  
+Considere optimizar las estructuras de datos y limitar la cantidad de series o puntos para mejorar el rendimiento.
 
-3. **¿Puedo utilizar Aspose.Slides con otras bibliotecas Java?**
-   - Sí, se integra bien con bibliotecas como Apache POI para manejar documentos de Office.
+**¿Puedo utilizar Aspose.Slides con otras bibliotecas Java?**  
+Sí, se integra bien con bibliotecas como Apache POI para manejar documentos de Office.
 
-4. **¿Cuáles son algunos problemas comunes al formatear números de gráficos?**
-   - Asegúrese de estar utilizando el código de formato correcto; consulte la documentación de Aspose para obtener más detalles.
+**¿Cuáles son algunos problemas comunes al formatear números de gráficos?**  
+Asegúrese de estar utilizando el código de formato correcto; consulte la documentación de Aspose para obtener más detalles.
 
-5. **¿Cómo puedo solucionar errores al guardar archivos en Aspose.Slides?**
-   - Verifique los permisos del directorio y asegúrese de que las rutas estén especificadas correctamente.
+**¿Cómo puedo solucionar errores al guardar archivos en Aspose.Slides?**  
+Verifique los permisos del directorio y asegúrese de que las rutas estén especificadas correctamente.
 
 ## Recursos
 

@@ -173,5 +173,6 @@ Dalam tutorial ini, kami telah mempelajari cara Aspose.Slides untuk Python menye
 Bereksperimenlah dengan fitur-fitur Aspose.Slides lainnya untuk menyesuaikan presentasi Anda lebih lanjut. Pertimbangkan untuk mengintegrasikannya ke dalam alur kerja atau proyek Anda yang sudah ada untuk manajemen presentasi yang lebih otomatis dan efisien.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara mengatur teks footer khusus?**
-   - Gunakan `set_footer_and_child_footers_text` metode dengan teks yang Anda inginkan sebagai parameter.
+
+**Bagaimana cara mengatur teks footer khusus?**  
+Gunakan `set_footer_and_child_footers_text` metode dengan teks yang Anda inginkan sebagai parameter.

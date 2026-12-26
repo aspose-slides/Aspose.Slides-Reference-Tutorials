@@ -179,16 +179,21 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo extraer da
 ¿Listo para llevar tus habilidades al siguiente nivel? ¡Prueba a implementar esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides Java?**
-   - Es una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
-2. **¿Puedo extraer datos de gráficos de varias diapositivas a la vez?**
-   - Sí, recorre el `presentation.getSlides()` Colección para acceder a gráficos en diferentes diapositivas.
-3. **¿Cómo manejo archivos grandes de PowerPoint con Aspose.Slides Java?**
-   - Asegúrese de asignar memoria adecuada y considere dividir las tareas en partes más pequeñas si es necesario.
-4. **¿Cuáles son las limitaciones de utilizar una prueba gratuita de Aspose.Slides?**
-   - La prueba gratuita puede imponer restricciones en el tamaño del archivo o en la cantidad de diapositivas procesadas.
-5. **¿Cómo puedo obtener ayuda si encuentro problemas con Aspose.Slides Java?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para asistencia y asesoramiento comunitario.
+
+**¿Para qué se utiliza Aspose.Slides Java?**  
+Es una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
+
+**¿Puedo extraer datos de gráficos de varias diapositivas a la vez?**  
+Sí, recorre el `presentation.getSlides()` Colección para acceder a gráficos en diferentes diapositivas.
+
+**¿Cómo manejo archivos grandes de PowerPoint con Aspose.Slides Java?**  
+Asegúrese de asignar memoria adecuada y considere dividir las tareas en partes más pequeñas si es necesario.
+
+**¿Cuáles son las limitaciones de utilizar una prueba gratuita de Aspose.Slides?**  
+La prueba gratuita puede imponer restricciones en el tamaño del archivo o en la cantidad de diapositivas procesadas.
+
+**¿Cómo puedo obtener ayuda si encuentro problemas con Aspose.Slides Java?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para asistencia y asesoramiento comunitario.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

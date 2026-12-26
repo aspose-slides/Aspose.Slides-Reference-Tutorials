@@ -127,20 +127,20 @@ Um Ihr Wissen weiter zu erweitern, erkunden Sie die offizielle [Aspose.Slides-Do
 
 ## FAQ-Bereich
 
-1. **Wie bearbeite ich große Präsentationen mit Aspose.Slides?**
-   - Verwenden Sie speichereffiziente Techniken, wie etwa die Stapelverarbeitung von Dateien und die sofortige Entsorgung von Objekten.
+**Wie bearbeite ich große Präsentationen mit Aspose.Slides?**  
+Verwenden Sie speichereffiziente Techniken, wie etwa die Stapelverarbeitung von Dateien und die sofortige Entsorgung von Objekten.
 
-2. **Kann ich mit Aspose.Slides Java Präsentationen in anderen Formaten als XPS speichern?**
-   - Ja, Aspose.Slides unterstützt mehrere Ausgabeformate, darunter PDF, Bilder und mehr.
+**Kann ich mit Aspose.Slides Java Präsentationen in anderen Formaten als XPS speichern?**  
+Ja, Aspose.Slides unterstützt mehrere Ausgabeformate, darunter PDF, Bilder und mehr.
 
-3. **Was passiert, wenn beim Laden der Präsentation ein Fehler auftritt?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist, und überprüfen Sie, ob die Berechtigungen für den Zugriff auf die Datei ausreichend sind.
+**Was passiert, wenn beim Laden der Präsentation ein Fehler auftritt?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, und überprüfen Sie, ob die Berechtigungen für den Zugriff auf die Datei ausreichend sind.
 
-4. **Gibt es eine Möglichkeit, Folien vor der Konvertierung zu ändern?**
-   - Absolut! Sie können Präsentationen mit verschiedenen Aspose.Slides-Methoden bearbeiten.
+**Gibt es eine Möglichkeit, Folien vor der Konvertierung zu ändern?**  
+Absolut! Sie können Präsentationen mit verschiedenen Aspose.Slides-Methoden bearbeiten.
 
-5. **Wie erhalte ich eine temporäre Lizenz für den vollständigen Funktionszugriff?**
-   - Fordern Sie es an über [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
+**Wie erhalte ich eine temporäre Lizenz für den vollständigen Funktionszugriff?**  
+Fordern Sie es an über [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

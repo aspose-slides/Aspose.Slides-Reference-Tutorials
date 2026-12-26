@@ -138,16 +138,21 @@ Dalam tutorial ini, kami membahas cara mengatur dan mendapatkan nomor slide seca
 Siap untuk meningkatkan keterampilan manajemen presentasi Anda ke tingkat berikutnya? Mulailah menerapkan teknik-teknik ini hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menetapkan nomor slide awal yang berbeda untuk presentasi tertentu?**
-   - Menggunakan `setFirstSlideNumber(int)` dengan nilai yang Anda inginkan sebelum menyimpan presentasi.
-2. **Apa yang terjadi jika saya lupa membuang objek Presentasi?**
-   - Aplikasi mungkin menghabiskan lebih banyak memori, yang berpotensi menimbulkan masalah kinerja.
-3. **Dapatkah saya menggunakan Aspose.Slides untuk Java dalam aplikasi web?**
-   - Ya, dapat diintegrasikan ke aplikasi sisi server dengan pengaturan yang tepat.
-4. **Apakah mungkin untuk mengotomatiskan penomoran slide di beberapa presentasi?**
-   - Tentu saja! Anda dapat mengulangi beberapa file dan menerapkan logika yang sama secara terprogram.
-5. **Apa saja praktik terbaik untuk menangani berkas presentasi berukuran besar?**
-   - Pertimbangkan untuk memproses slide secara bertahap dan segera membuang objek.
+
+**Bagaimana cara menetapkan nomor slide awal yang berbeda untuk presentasi tertentu?**  
+Menggunakan `setFirstSlideNumber(int)` dengan nilai yang Anda inginkan sebelum menyimpan presentasi.
+
+**Apa yang terjadi jika saya lupa membuang objek Presentasi?**  
+Aplikasi mungkin menghabiskan lebih banyak memori, yang berpotensi menimbulkan masalah kinerja.
+
+**Dapatkah saya menggunakan Aspose.Slides untuk Java dalam aplikasi web?**  
+Ya, dapat diintegrasikan ke aplikasi sisi server dengan pengaturan yang tepat.
+
+**Apakah mungkin untuk mengotomatiskan penomoran slide di beberapa presentasi?**  
+Tentu saja! Anda dapat mengulangi beberapa file dan menerapkan logika yang sama secara terprogram.
+
+**Apa saja praktik terbaik untuk menangani berkas presentasi berukuran besar?**  
+Pertimbangkan untuk memproses slide secara bertahap dan segera membuang objek.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

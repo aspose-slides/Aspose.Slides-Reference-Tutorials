@@ -136,16 +136,20 @@ In deze tutorial heb je geleerd hoe je een grote blob-afbeelding aan een present
 
 ## FAQ-sectie
 
-1. **Wat is een blob-afbeelding?**
-   - Met een "blob" wordt een groot binair object bedoeld. Dit object wordt vaak gebruikt voor het opslaan van grote bestanden, zoals afbeeldingen.
-2. **Kan ik meerdere afbeeldingen tegelijk toevoegen?**
-   - Ja, u kunt over meerdere bestandspaden itereren en het toevoegingsproces voor elke afbeelding herhalen.
-3. **Hoe ga ik om met uitzonderingen bij het toevoegen van afbeeldingen?**
-   - Gebruik try-catch-blokken om uitzonderingen tijdens bestandsbewerkingen te beheren.
-4. **Is er een manier om het geheugengebruik verder te optimaliseren?**
-   - Naast het gebruik van `KeepLocked`, overweeg om afbeeldingen te comprimeren voordat u ze insluit.
-5. **Wat moet ik doen als de afbeelding niet correct in de presentatie wordt weergegeven?**
-   - Controleer het pad en zorg dat de afbeelding toegankelijk is. Controleer op fouten tijdens het lezen van het bestand.
+**Wat is een blob-afbeelding?**  
+Met een "blob" wordt een groot binair object bedoeld. Dit object wordt vaak gebruikt voor het opslaan van grote bestanden, zoals afbeeldingen.
+
+**Kan ik meerdere afbeeldingen tegelijk toevoegen?**  
+Ja, u kunt over meerdere bestandspaden itereren en het toevoegingsproces voor elke afbeelding herhalen.
+
+**Hoe ga ik om met uitzonderingen bij het toevoegen van afbeeldingen?**  
+Gebruik try-catch-blokken om uitzonderingen tijdens bestandsbewerkingen te beheren.
+
+**Is er een manier om het geheugengebruik verder te optimaliseren?**  
+Naast het gebruik van `KeepLocked`, overweeg om afbeeldingen te comprimeren voordat u ze insluit.
+
+**Wat moet ik doen als de afbeelding niet correct in de presentatie wordt weergegeven?**  
+Controleer het pad en zorg dat de afbeelding toegankelijk is. Controleer op fouten tijdens het lezen van het bestand.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

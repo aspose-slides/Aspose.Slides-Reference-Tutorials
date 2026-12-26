@@ -138,20 +138,20 @@ Siguiendo esta guía, ha aprendido a comprimir fuentes incrustadas en presentaci
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de comprimir fuentes incrustadas?**
-   Reducir el tamaño del archivo manteniendo la calidad de la presentación.
+**¿Cuál es el propósito de comprimir fuentes incrustadas?**  
+Reducir el tamaño del archivo manteniendo la calidad de la presentación.
 
-2. **¿Puedo utilizar este método con archivos que no sean PPTX?**
-   Este tutorial se centra en archivos PPTX, pero Aspose.Slides también admite otros formatos.
+**¿Puedo utilizar este método con archivos que no sean PPTX?**  
+Este tutorial se centra en archivos PPTX, pero Aspose.Slides también admite otros formatos.
 
-3. **¿Cómo afecta la compresión de fuentes a la legibilidad del texto?**
-   Mantiene la misma apariencia visual; sólo se reduce el tamaño del archivo.
+**¿Cómo afecta la compresión de fuentes a la legibilidad del texto?**  
+Mantiene la misma apariencia visual; sólo se reduce el tamaño del archivo.
 
-4. **¿Qué sucede si encuentro errores durante la compresión?**
-   Verifique las rutas y los permisos y gestione las excepciones en su código.
+**¿Qué sucede si encuentro errores durante la compresión?**  
+Verifique las rutas y los permisos y gestione las excepciones en su código.
 
-5. **¿Aspose.Slides se puede utilizar de forma gratuita con fines comerciales?**
-   Hay una versión de prueba disponible, pero se requiere la compra de una licencia para uso comercial.
+**¿Aspose.Slides se puede utilizar de forma gratuita con fines comerciales?**  
+Hay una versión de prueba disponible, pero se requiere la compra de una licencia para uso comercial.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -127,16 +127,21 @@ Khám phá thêm các tính năng của Aspose.Slides, chẳng hạn như thao t
 **Kêu gọi hành động**: Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn và chia sẻ kinh nghiệm của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides Java?**
-   - Bắt đầu bằng cách thiết lập thư viện như một phần phụ thuộc trong dự án Java của bạn.
-2. **Tôi có thể chuyển đổi bài thuyết trình sang định dạng khác ngoài PDF không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau như hình ảnh và nhiều loại tài liệu khác nhau.
-3. **Một số vấn đề thường gặp khi chuyển đổi sang PDF là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc không đủ quyền trên các thư mục.
-4. **Có thể chuyển đổi hàng loạt nhiều bài thuyết trình cùng lúc không?**
-   - Hoàn toàn có thể! Bạn có thể lặp qua một thư mục các bài thuyết trình và áp dụng quy trình chuyển đổi cho từng bài.
-5. **Làm sao để đảm bảo chất lượng của tệp PDF đã chuyển đổi?**
-   - Đảm bảo rằng bản trình bày nguồn của bạn được định dạng tốt và sử dụng các tùy chọn lưu phù hợp do Aspose.Slides cung cấp.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides Java?**  
+Bắt đầu bằng cách thiết lập thư viện như một phần phụ thuộc trong dự án Java của bạn.
+
+**Tôi có thể chuyển đổi bài thuyết trình sang định dạng khác ngoài PDF không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau như hình ảnh và nhiều loại tài liệu khác nhau.
+
+**Một số vấn đề thường gặp khi chuyển đổi sang PDF là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc không đủ quyền trên các thư mục.
+
+**Có thể chuyển đổi hàng loạt nhiều bài thuyết trình cùng lúc không?**  
+Hoàn toàn có thể! Bạn có thể lặp qua một thư mục các bài thuyết trình và áp dụng quy trình chuyển đổi cho từng bài.
+
+**Làm sao để đảm bảo chất lượng của tệp PDF đã chuyển đổi?**  
+Đảm bảo rằng bản trình bày nguồn của bạn được định dạng tốt và sử dụng các tùy chọn lưu phù hợp do Aspose.Slides cung cấp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

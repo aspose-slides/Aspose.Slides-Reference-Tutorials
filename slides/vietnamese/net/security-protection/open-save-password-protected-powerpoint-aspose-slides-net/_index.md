@@ -142,20 +142,21 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 **Kêu gọi hành động**: Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay! Chia sẻ kinh nghiệm và mọi thách thức bạn gặp phải trên đường đi.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi phải xử lý thế nào khi mật khẩu không đúng khi mở bài thuyết trình?**
-   - Sử dụng khối try-catch để quản lý các trường hợp ngoại lệ do mật khẩu sai một cách khéo léo.
 
-2. **Aspose.Slides có thể mở được tất cả các định dạng PowerPoint không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PPTM (được bảo vệ) và nhiều định dạng khác.
+**Tôi phải xử lý thế nào khi mật khẩu không đúng khi mở bài thuyết trình?**  
+Sử dụng khối try-catch để quản lý các trường hợp ngoại lệ do mật khẩu sai một cách khéo léo.
 
-3. **Nếu thư mục đầu ra không tồn tại khi lưu bản trình bày thì sao?**
-   - Đảm bảo đường dẫn đã chỉ định tồn tại hoặc tạo các thư mục cần thiết theo chương trình trước khi lưu.
+**Aspose.Slides có thể mở được tất cả các định dạng PowerPoint không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PPTM (được bảo vệ) và nhiều định dạng khác.
 
-4. **Có cách nào để xử lý hàng loạt nhiều bài thuyết trình bằng Aspose.Slides không?**
-   - Có, bạn có thể lặp qua các tệp và áp dụng các thao tác như mở và lưu hàng loạt.
+**Nếu thư mục đầu ra không tồn tại khi lưu bản trình bày thì sao?**  
+Đảm bảo đường dẫn đã chỉ định tồn tại hoặc tạo các thư mục cần thiết theo chương trình trước khi lưu.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm đầy đủ chức năng?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Có cách nào để xử lý hàng loạt nhiều bài thuyết trình bằng Aspose.Slides không?**  
+Có, bạn có thể lặp qua các tệp và áp dụng các thao tác như mở và lưu hàng loạt.
+
+**Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm đầy đủ chức năng?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
 ## Tài nguyên
 - **Tài liệu**: Tìm hiểu thêm về Aspose.Slides tại [tài liệu chính thức](https://reference.aspose.com/slides/net/).

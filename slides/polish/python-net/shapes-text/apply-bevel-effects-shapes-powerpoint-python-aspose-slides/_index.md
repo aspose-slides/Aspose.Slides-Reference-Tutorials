@@ -146,20 +146,21 @@ Gratulacje! Nauczyłeś się, jak stosować efekty fazowania do kształtów w pr
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides Python?**
-   - Jest to biblioteka przeznaczona do programowego tworzenia i modyfikowania prezentacji PowerPoint, umożliwiająca automatyzację tworzenia slajdów i wzbogacanie efektów wizualnych.
 
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj menedżera pakietów pip: `pip install aspose.slides`.
+**Do czego służy Aspose.Slides Python?**  
+Jest to biblioteka przeznaczona do programowego tworzenia i modyfikowania prezentacji PowerPoint, umożliwiająca automatyzację tworzenia slajdów i wzbogacanie efektów wizualnych.
 
-3. **Czy mogę zastosować inne efekty 3D za pomocą Aspose.Slides?**
-   - Tak, oprócz efektów fazowania możesz przeglądać różne formaty 3D i ustawienia wstępne, aby dostosować slajdy.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj menedżera pakietów pip: `pip install aspose.slides`.
 
-4. **Czy do pełnej funkcjonalności Aspose.Slides wymagana jest licencja?**
-   - Choć możesz korzystać z biblioteki w trybie próbnym, z pewnymi ograniczeniami, nabycie licencji umożliwi Ci wykorzystanie jej pełnego potencjału.
+**Czy mogę zastosować inne efekty 3D za pomocą Aspose.Slides?**  
+Tak, oprócz efektów fazowania możesz przeglądać różne formaty 3D i ustawienia wstępne, aby dostosować slajdy.
 
-5. **Jak rozwiązywać problemy z renderowaniem kształtów?**
-   - Upewnij się, że wszystkie biblioteki są poprawnie zainstalowane i środowisko Python jest poprawnie skonfigurowane. Sprawdź, czy w kodzie nie ma literówek ani błędów składniowych.
+**Czy do pełnej funkcjonalności Aspose.Slides wymagana jest licencja?**  
+Choć możesz korzystać z biblioteki w trybie próbnym, z pewnymi ograniczeniami, nabycie licencji umożliwi Ci wykorzystanie jej pełnego potencjału.
+
+**Jak rozwiązywać problemy z renderowaniem kształtów?**  
+Upewnij się, że wszystkie biblioteki są poprawnie zainstalowane i środowisko Python jest poprawnie skonfigurowane. Sprawdź, czy w kodzie nie ma literówek ani błędów składniowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

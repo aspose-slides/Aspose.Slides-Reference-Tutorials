@@ -139,16 +139,20 @@ Hãy thoải mái thử nghiệm giải pháp này và điều chỉnh cho phù 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides Java là gì?**
-   - Một thư viện để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
-2. **Tôi có thể trích xuất âm thanh từ bất kỳ siêu liên kết nào trong một slide không?**
-   - Chỉ có thể xử lý các siêu liên kết có chứa âm thanh nhúng.
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Sử dụng luồng đệm và đảm bảo quản lý tài nguyên phù hợp.
-4. **Tôi phải làm gì nếu tệp giải nén bị hỏng?**
-   - Xác minh tính toàn vẹn của bản trình bày đầu vào và đảm bảo tất cả tài nguyên được quản lý chính xác trong quá trình trích xuất.
-5. **Phương pháp này có thể áp dụng cho các tệp video không?**
-   - Aspose.Slides hỗ trợ nhiều thành phần đa phương tiện, nhưng cần có phương pháp cụ thể cho từng loại nội dung khác nhau như video.
+**Aspose.Slides Java là gì?**  
+Một thư viện để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
+
+**Tôi có thể trích xuất âm thanh từ bất kỳ siêu liên kết nào trong một slide không?**  
+Chỉ có thể xử lý các siêu liên kết có chứa âm thanh nhúng.
+
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Sử dụng luồng đệm và đảm bảo quản lý tài nguyên phù hợp.
+
+**Tôi phải làm gì nếu tệp giải nén bị hỏng?**  
+Xác minh tính toàn vẹn của bản trình bày đầu vào và đảm bảo tất cả tài nguyên được quản lý chính xác trong quá trình trích xuất.
+
+**Phương pháp này có thể áp dụng cho các tệp video không?**  
+Aspose.Slides hỗ trợ nhiều thành phần đa phương tiện, nhưng cần có phương pháp cụ thể cho từng loại nội dung khác nhau như video.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

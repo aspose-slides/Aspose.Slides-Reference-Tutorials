@@ -134,20 +134,20 @@ Fedezze fel az Aspose.Slides további funkcióit, hogy fejlessze prezentációke
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy könyvtár, amely programozottan kezeli a PowerPoint-bemutatókat .NET-alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy könyvtár, amely programozottan kezeli a PowerPoint-bemutatókat .NET-alkalmazásokban.
 
-2. **Hogyan klónozhatok diákat C#-ban?**
-   - Használd a `AddClone` módszer a `ISlideCollection` osztály.
+**Hogyan klónozhatok diákat C#-ban?**  
+Használd a `AddClone` módszer a `ISlideCollection` osztály.
 
-3. **Több diát is klónozhatok egyszerre?**
-   - Igen, több diákon is végighaladhat, és szükség szerint klónozhatja őket.
+**Több diát is klónozhatok egyszerre?**  
+Igen, több diákon is végighaladhat, és szükség szerint klónozhatja őket.
 
-4. **Milyen gyakori problémák merülnek fel diák klónozása során?**
-   - A helytelen fájlelérési utak vagy a hiányzó függőségek hibákhoz vezethetnek.
+**Milyen gyakori problémák merülnek fel diák klónozása során?**  
+A helytelen fájlelérési utak vagy a hiányzó függőségek hibákhoz vezethetnek.
 
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Fizetés [Az Aspose dokumentációja](https://reference.aspose.com/slides/net/) átfogó útmutatókért és oktatóanyagokért.
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Fizetés [Az Aspose dokumentációja](https://reference.aspose.com/slides/net/) átfogó útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 

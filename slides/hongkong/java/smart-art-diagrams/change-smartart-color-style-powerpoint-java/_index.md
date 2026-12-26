@@ -137,16 +137,21 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/ModifiedSmartArtShape.pptx", SaveForm
 **號召性用語：** 立即開始在您的專案中實施此解決方案，以獲得視覺震撼的演示！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個強大的函式庫，允許以程式設計方式操作 PowerPoint 文件，支援編輯內容、格式化投影片等各種操作。
-2. **如何更改簡報中所有 SmartArt 形狀的顏色樣式？**
-   - 遍歷每個投影片和形狀，對各個形狀套用如上所示的顏色變化。
-3. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，但有限制。考慮在開發期間取得臨時許可證以獲得完整功能。
-4. **如果我的簡報包含多張投影片怎麼辦？**
-   - 修改程式碼以循環遍歷所有投影片，方法是替換 `get_Item(0)` 和 `presentation.getSlides()` 並迭代該集合。
-5. **如何處理 Aspose.Slides 中的異常？**
-   - 在 Aspose.Slides 操作周圍使用 try-catch 區塊來優雅地處理執行期間可能發生的任何錯誤。
+
+**什麼是 Aspose.Slides？**  
+一個強大的函式庫，允許以程式設計方式操作 PowerPoint 文件，支援編輯內容、格式化投影片等各種操作。
+
+**如何更改簡報中所有 SmartArt 形狀的顏色樣式？**  
+遍歷每個投影片和形狀，對各個形狀套用如上所示的顏色變化。
+
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，但有限制。考慮在開發期間取得臨時許可證以獲得完整功能。
+
+**如果我的簡報包含多張投影片怎麼辦？**  
+修改程式碼以循環遍歷所有投影片，方法是替換 `get_Item(0)` 和 `presentation.getSlides()` 並迭代該集合。
+
+**如何處理 Aspose.Slides 中的異常？**  
+在 Aspose.Slides 操作周圍使用 try-catch 區塊來優雅地處理執行期間可能發生的任何錯誤。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

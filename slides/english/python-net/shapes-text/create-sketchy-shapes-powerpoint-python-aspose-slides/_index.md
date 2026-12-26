@@ -136,16 +136,21 @@ By following this guide, you have learned how to create sketchy shapes using **A
 Next, consider exploring other functionalities like animations or interactive elements to make your slides even more engaging.
 
 ## FAQ Section
-1. **What is the main purpose of using sketchy shapes in presentations?**
-   - To add a unique and creative visual element that captures attention.
-2. **How do I change the shape type from a rectangle to another form?**
-   - Use `ShapeType` enumeration to specify different shapes like `ELLIPSE`, `STAR`, etc.
-3. **Can I apply sketch effects to text boxes as well?**
-   - Yes, similar methods can be applied to any shape or object within your slides.
-4. **Is it possible to adjust the intensity of the scribble effect?**
-   - While direct control over intensity isn't provided, experimenting with line thickness and color can achieve desired results.
-5. **How do I resolve import errors for Aspose.Slides?**
-   - Ensure that you have correctly installed the library via pip and there are no typos in your code.
+
+**What is the main purpose of using sketchy shapes in presentations?**  
+To add a unique and creative visual element that captures attention.
+
+**How do I change the shape type from a rectangle to another form?**  
+Use `ShapeType` enumeration to specify different shapes like `ELLIPSE`, `STAR`, etc.
+
+**Can I apply sketch effects to text boxes as well?**  
+Yes, similar methods can be applied to any shape or object within your slides.
+
+**Is it possible to adjust the intensity of the scribble effect?**  
+While direct control over intensity isn't provided, experimenting with line thickness and color can achieve desired results.
+
+**How do I resolve import errors for Aspose.Slides?**  
+Ensure that you have correctly installed the library via pip and there are no typos in your code.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

@@ -121,16 +121,21 @@ Ez az oktatóanyag végigvezetett a PowerPoint diagramtengelyeinek testreszabás
 - Fontolja meg az Aspose.Slides funkcionalitásának integrálását webes vagy asztali alkalmazásokba az automatikus prezentációk generálásához.
 
 ## GYIK szekció
-1. **Beállíthatok egyéni mértékegységet a milliókon kívül?**
-   - Igen, különféle `DisplayUnitType` értékek, például ezrek, milliárdok stb., az adatmennyiségtől függően.
-2. **Lehetséges a tengelyfeliratok további formázása?**
-   - Abszolút. Az Aspose.Slides lehetővé teszi a diagramelemek széleskörű testreszabását, beleértve a tengelyfeliratokat is.
-3. **Hogyan kezelhetek nagy adathalmazokat diagramokban teljesítményproblémák nélkül?**
-   - Fontold meg az adataid összegzését vagy szegmentálását, és használd az Aspose.Slides hatékony memóriakezelési gyakorlatait.
-4. **Működhet ez a funkció más módszerekkel létrehozott diákon lévő diagramokkal?**
-   - Igen, miután hozzáadtunk egy diagramot egy diához, módosíthatjuk a tulajdonságait az Aspose.Slides segítségével, függetlenül a létrehozási módszertől.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-   - Az Aspose fórum és dokumentáció kiterjedt forrásokat biztosít a hibaelhárításhoz. Konkrét kérdések esetén ajánlott a támogatási csatornáikon keresztül kapcsolatba lépni.
+
+**Beállíthatok egyéni mértékegységet a milliókon kívül?**  
+Igen, különféle `DisplayUnitType` értékek, például ezrek, milliárdok stb., az adatmennyiségtől függően.
+
+**Lehetséges a tengelyfeliratok további formázása?**  
+Abszolút. Az Aspose.Slides lehetővé teszi a diagramelemek széleskörű testreszabását, beleértve a tengelyfeliratokat is.
+
+**Hogyan kezelhetek nagy adathalmazokat diagramokban teljesítményproblémák nélkül?**  
+Fontold meg az adataid összegzését vagy szegmentálását, és használd az Aspose.Slides hatékony memóriakezelési gyakorlatait.
+
+**Működhet ez a funkció más módszerekkel létrehozott diákon lévő diagramokkal?**  
+Igen, miután hozzáadtunk egy diagramot egy diához, módosíthatjuk a tulajdonságait az Aspose.Slides segítségével, függetlenül a létrehozási módszertől.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Az Aspose fórum és dokumentáció kiterjedt forrásokat biztosít a hibaelhárításhoz. Konkrét kérdések esetén ajánlott a támogatási csatornáikon keresztül kapcsolatba lépni.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

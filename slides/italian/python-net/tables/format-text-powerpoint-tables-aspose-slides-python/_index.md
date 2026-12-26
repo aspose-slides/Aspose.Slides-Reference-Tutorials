@@ -150,20 +150,20 @@ Questo tutorial ha fornito una guida passo passo sulla formattazione del testo n
 
 ## Sezione FAQ (H2)
 
-1. **Posso formattare il testo nelle celle su più righe contemporaneamente?**
-   - Sì, puoi scorrere le righe che vuoi modificare all'interno di un ciclo.
+**Posso formattare il testo nelle celle su più righe contemporaneamente?**  
+Sì, puoi scorrere le righe che vuoi modificare all'interno di un ciclo.
 
-2. **Cosa succede se la mia tabella non è nella prima diapositiva?**
-   - Accedi tramite l'indice: `presentation.slides[index].shapes[0]`.
+**Cosa succede se la mia tabella non è nella prima diapositiva?**  
+Accedi tramite l'indice: `presentation.slides[index].shapes[0]`.
 
-3. **Come posso cambiare il colore del testo in Aspose.Slides Python?**
-   - Utilizzo `PortionFormat().fill_format.fill_type` e imposta il colore desiderato.
+**Come posso cambiare il colore del testo in Aspose.Slides Python?**  
+Utilizzo `PortionFormat().fill_format.fill_type` e imposta il colore desiderato.
 
-4. **È possibile applicare la formattazione in grassetto utilizzando Aspose.Slides?**
-   - Sì, usa `portion_format.font_bold = slides.NullableBool.True`.
+**È possibile applicare la formattazione in grassetto utilizzando Aspose.Slides?**  
+Sì, usa `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Quali sono i limiti della formattazione del testo con Aspose.Slides Python?**
-   - Sebbene versatili, alcuni effetti di font molto specifici potrebbero richiedere una regolazione manuale in PowerPoint.
+**Quali sono i limiti della formattazione del testo con Aspose.Slides Python?**  
+Sebbene versatili, alcuni effetti di font molto specifici potrebbero richiedere una regolazione manuale in PowerPoint.
 
 ## Risorse
 

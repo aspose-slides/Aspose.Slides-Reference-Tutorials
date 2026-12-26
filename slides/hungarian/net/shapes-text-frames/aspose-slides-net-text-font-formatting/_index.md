@@ -182,16 +182,21 @@ Ebből az útmutatóból megtanultad, hogyan gazdagíthatod a prezentációidat 
 Fedezzen fel többet további funkciókkal, például animációkkal vagy multimédiás elemek integrálásával kísérletezve.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Linuxra?**
-   - Használj a disztribúcióddal kompatibilis .NET Core SDK-t.
-2. **Beállíthatok különböző betűtípusokat az egyes részekhez?**
-   - Igen, használom `PortionFormat` tulajdonságok a betűtípusok egyéni testreszabásához.
-3. **Mi van, ha a szövegformázás nem a várt módon működik?**
-   - Ellenőrizd a bekezdések és alakzatok hierarchiáját; győződj meg arról, hogy nincsenek felülíró stílusok.
-4. **Van ingyenes verziója az Aspose.Slides-nak?**
-   - Korlátozott funkciókkal próbaverzió érhető el.
-5. **Hogyan integrálhatom az Aspose.Slides-t a PowerPointtal?**
-   - Használható prezentációk automatizálására vagy programozott létrehozására, majd PowerPointban való megnyitásra.
+
+**Hogyan telepíthetem az Aspose.Slides-t Linuxra?**  
+Használj a disztribúcióddal kompatibilis .NET Core SDK-t.
+
+**Beállíthatok különböző betűtípusokat az egyes részekhez?**  
+Igen, használom `PortionFormat` tulajdonságok a betűtípusok egyéni testreszabásához.
+
+**Mi van, ha a szövegformázás nem a várt módon működik?**  
+Ellenőrizd a bekezdések és alakzatok hierarchiáját; győződj meg arról, hogy nincsenek felülíró stílusok.
+
+**Van ingyenes verziója az Aspose.Slides-nak?**  
+Korlátozott funkciókkal próbaverzió érhető el.
+
+**Hogyan integrálhatom az Aspose.Slides-t a PowerPointtal?**  
+Használható prezentációk automatizálására vagy programozott létrehozására, majd PowerPointban való megnyitásra.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

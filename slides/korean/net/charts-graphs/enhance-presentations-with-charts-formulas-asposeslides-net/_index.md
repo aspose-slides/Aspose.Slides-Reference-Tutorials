@@ -148,20 +148,21 @@ using (Presentation presentation = new Presentation())
 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 차트와 수식이 포함된 PowerPoint 프레젠테이션을 만드는 방법을 알아보았습니다. 이러한 작업을 자동화하면 시간을 절약하고 프레젠테이션의 품질을 크게 향상시킬 수 있습니다. Aspose.Slides의 다른 기능들을 살펴보고 프레젠테이션 자동화 작업의 잠재력을 더욱 높여보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - 개발자가 PowerPoint 파일을 프로그래밍 방식으로 만들고, 편집하고, 조작할 수 있는 강력한 라이브러리입니다.
 
-2. **Aspose.Slides를 모든 버전의 .NET Framework와 함께 사용할 수 있나요?**
-   - 네, .NET Core를 포함한 여러 버전을 지원합니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+개발자가 PowerPoint 파일을 프로그래밍 방식으로 만들고, 편집하고, 조작할 수 있는 강력한 라이브러리입니다.
 
-3. **차트에서 복잡한 수식을 어떻게 처리하나요?**
-   - 사용하세요 `CalculateFormulas` 정확한 계산을 위해 수식을 설정한 후 방법을 선택하세요.
+**Aspose.Slides를 모든 버전의 .NET Framework와 함께 사용할 수 있나요?**  
+네, .NET Core를 포함한 여러 버전을 지원합니다.
 
-4. **Aspose.Slides를 사용할 때 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**
-   - 활용하다 `using` 객체를 자동으로 삭제하고 대용량 객체 할당을 최소화하기 위한 명령문입니다.
+**차트에서 복잡한 수식을 어떻게 처리하나요?**  
+사용하세요 `CalculateFormulas` 정확한 계산을 위해 수식을 설정한 후 방법을 선택하세요.
 
-5. **Aspose.Slides를 다른 시스템과 통합할 수 있나요?**
-   - 네, 데이터베이스나 API에서 데이터 검색을 자동화하여 프레젠테이션에 통합할 수 있습니다.
+**Aspose.Slides를 사용할 때 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**  
+활용하다 `using` 객체를 자동으로 삭제하고 대용량 객체 할당을 최소화하기 위한 명령문입니다.
+
+**Aspose.Slides를 다른 시스템과 통합할 수 있나요?**  
+네, 데이터베이스나 API에서 데이터 검색을 자동화하여 프레젠테이션에 통합할 수 있습니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,21 @@ Aspose.Slides for .NET kullanarak PowerPoint'te bir grafiğin çizim alanının 
 Aspose.Slides yeteneklerini daha fazla keşfetmek için ek grafik türlerini denemeyi veya çözümünüzü daha büyük projelere entegre etmeyi düşünün. Olasılıklar sonsuzdur!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı ticari lisans olmadan kullanabilir miyim?**
-   - Evet, işlevleri test etmek için ücretsiz denemeye başlayabilirsiniz.
-2. **Aspose.Slides hangi formatları destekliyor?**
-   - PowerPoint dosyalarının yanı sıra PDF ve SVG gibi diğer formatları da destekler.
-3. **.NET Core Aspose.Slides tarafından destekleniyor mu?**
-   - Kesinlikle, Aspose.Slides hem .NET Framework hem de .NET Core ile uyumludur.
-4. **Sunumumdaki grafik türünü nasıl ayarlayabilirim?**
-   - Kullanmak `ChartType` Yeni bir grafik eklerken farklı grafik stilleri belirtmek için numaralandırma.
-5. **Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/net/) ve kod örnekleri için topluluk forumlarını keşfedin.
+
+**Aspose.Slides'ı ticari lisans olmadan kullanabilir miyim?**  
+Evet, işlevleri test etmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Aspose.Slides hangi formatları destekliyor?**  
+PowerPoint dosyalarının yanı sıra PDF ve SVG gibi diğer formatları da destekler.
+
+**.NET Core Aspose.Slides tarafından destekleniyor mu?**  
+Kesinlikle, Aspose.Slides hem .NET Framework hem de .NET Core ile uyumludur.
+
+**Sunumumdaki grafik türünü nasıl ayarlayabilirim?**  
+Kullanmak `ChartType` Yeni bir grafik eklerken farklı grafik stilleri belirtmek için numaralandırma.
+
+**Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/net/) ve kod örnekleri için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

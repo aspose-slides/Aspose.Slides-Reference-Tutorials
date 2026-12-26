@@ -166,20 +166,21 @@ Soms moet u alleen bepaalde vormen binnen een groep uitlijnen. Deze functie maak
 Door vormuitlijning onder de knie te krijgen met Aspose.Slides voor Java, kunt u professionele en visueel aantrekkelijke PowerPoint-presentaties maken. Experimenteer met verschillende uitlijningen en groeperingen om te ontdekken wat het beste bij u past. Klaar om uw presentatievaardigheden naar een hoger niveau te tillen? Probeer deze technieken eens in uw volgende project!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - Gebruik Maven- of Gradle-afhankelijkheden of download rechtstreeks van de Aspose-website.
 
-2. **Kan ik vormen over meerdere dia's uitlijnen?**
-   - Ja, u kunt door de dia's heen bladeren en indien nodig uitlijningsmethoden toepassen.
+**Hoe installeer ik Aspose.Slides voor Java?**  
+Gebruik Maven- of Gradle-afhankelijkheden of download rechtstreeks van de Aspose-website.
 
-3. **Wat zijn veelvoorkomende problemen met vormuitlijning?**
-   - Zorg ervoor dat de coördinaten juist zijn. Verkeerde uitlijning wordt vaak veroorzaakt door onjuiste positioneringswaarden.
+**Kan ik vormen over meerdere dia's uitlijnen?**  
+Ja, u kunt door de dia's heen bladeren en indien nodig uitlijningsmethoden toepassen.
 
-4. **Hoe beheer ik efficiënt grote presentaties?**
-   - Maak op de juiste manier gebruik van bronnen en gebruik batchverwerking om de prestaties te optimaliseren.
+**Wat zijn veelvoorkomende problemen met vormuitlijning?**  
+Zorg ervoor dat de coördinaten juist zijn. Verkeerde uitlijning wordt vaak veroorzaakt door onjuiste positioneringswaarden.
 
-5. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledige toegang is een licentie vereist.
+**Hoe beheer ik efficiënt grote presentaties?**  
+Maak op de juiste manier gebruik van bronnen en gebruik batchverwerking om de prestaties te optimaliseren.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor volledige toegang is een licentie vereist.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java API-referentie](https://reference.aspose.com/slides/java/)

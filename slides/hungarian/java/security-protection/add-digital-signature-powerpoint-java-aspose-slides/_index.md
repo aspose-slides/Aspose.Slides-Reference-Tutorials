@@ -144,16 +144,21 @@ Most már megtanultad, hogyan adhatsz digitális aláírást PowerPoint prezent�
 **Próbálja ki ezt a megoldást a következő projektjében, és tapasztalja meg az előnyeit első kézből!**
 
 ## GYIK szekció
-1. **Mi az a digitális aláírás?**
-   - A digitális aláírás biztosítja a dokumentum integritását, bizonyítva, hogy az aláírás óta nem módosították.
-2. **Használhatom az Aspose.Slides-t más formátumokhoz is a PPTX-en kívül?**
-   - Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértve a PPT-t és a PDF-et is.
-3. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.Slides-ból?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/slides/java/) hogy elkezdjem a könyvtár tesztelését.
-4. **Mit tegyek, ha a tanúsítványom jelszava helytelen?**
-   - Ellenőrizze a jelszavát, és győződjön meg arról, hogy megegyezik azzal, amellyel a digitális tanúsítvány eléréséhez rendelkezik.
-5. **Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-   - Fedezze fel az integrációs lehetőségeket REST API-k vagy Java alkalmazásokkal kompatibilis middleware megoldások használatával.
+
+**Mi az a digitális aláírás?**  
+A digitális aláírás biztosítja a dokumentum integritását, bizonyítva, hogy az aláírás óta nem módosították.
+
+**Használhatom az Aspose.Slides-t más formátumokhoz is a PPTX-en kívül?**  
+Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértve a PPT-t és a PDF-et is.
+
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.Slides-ból?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/slides/java/) hogy elkezdjem a könyvtár tesztelését.
+
+**Mit tegyek, ha a tanúsítványom jelszava helytelen?**  
+Ellenőrizze a jelszavát, és győződjön meg arról, hogy megegyezik azzal, amellyel a digitális tanúsítvány eléréséhez rendelkezik.
+
+**Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+Fedezze fel az integrációs lehetőségeket REST API-k vagy Java alkalmazásokkal kompatibilis middleware megoldások használatával.
 
 ## Erőforrás
 - **Dokumentáció**Részletes információkért lásd: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

@@ -111,16 +111,21 @@ Ten przewodnik pokazał Ci, jak używać Aspose.Slides dla Pythona, aby wydajnie
 Gotowy na automatyzację aktualizacji PowerPoint? Wdróż te kroki już dziś i zobacz, jak wzrasta produktywność!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Biblioteka umożliwiająca programową manipulację plikami programu PowerPoint.
-2. **Czy mogę manipulować wykresami za pomocą Aspose.Slides?**
-   - Tak, za pomocą tej biblioteki można również zarządzać wykresami.
-3. **Czy istnieje limit liczby slajdów, które można przetworzyć?**
-   - Limit ten jest na ogół określany przez pamięć systemową i moc przetwarzania.
-4. **Jak obsługiwać wiele tabel na jednym slajdzie?**
-   - Użyj pętli zagnieżdżonych, aby przejść przez każdą tabelę na slajdzie.
-5. **Co zrobić, jeśli format pliku mojej prezentacji nie jest PPTX?**
-   - Aspose.Slides obsługuje różne formaty, ale w przypadku plików w formacie innym niż PPTX mogą być potrzebne narzędzia do konwersji.
+
+**Czym jest Aspose.Slides?**  
+Biblioteka umożliwiająca programową manipulację plikami programu PowerPoint.
+
+**Czy mogę manipulować wykresami za pomocą Aspose.Slides?**  
+Tak, za pomocą tej biblioteki można również zarządzać wykresami.
+
+**Czy istnieje limit liczby slajdów, które można przetworzyć?**  
+Limit ten jest na ogół określany przez pamięć systemową i moc przetwarzania.
+
+**Jak obsługiwać wiele tabel na jednym slajdzie?**  
+Użyj pętli zagnieżdżonych, aby przejść przez każdą tabelę na slajdzie.
+
+**Co zrobić, jeśli format pliku mojej prezentacji nie jest PPTX?**  
+Aspose.Slides obsługuje różne formaty, ale w przypadku plików w formacie innym niż PPTX mogą być potrzebne narzędzia do konwersji.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja API Pythona](https://reference.aspose.com/slides/python-net/)

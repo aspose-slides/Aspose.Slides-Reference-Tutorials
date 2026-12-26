@@ -137,16 +137,20 @@ Probeer deze oplossing eens uit en zie hoe het uw presentatiecreatieproces trans
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**
-   - Compatibel met .NET Framework 4.0 en hoger.
-2. **Hoe verwerk ik grote afbeeldingsbestanden in mijn presentatie?**
-   - Overweeg om de grootte van afbeeldingen aan te passen voordat u ze laadt, om zo de prestaties te optimaliseren.
-3. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te testen.
-4. **Welke bestandsformaten ondersteunt Aspose.Slides voor het laden van afbeeldingen?**
-   - Ondersteunt verschillende formaten, zoals JPEG, PNG, BMP en meer.
-5. **Hoe los ik fouten op bij het opslaan van presentaties?**
-   - Zorg ervoor dat alle paden geldig zijn en dat de machtigingen voor de mappen correct zijn ingesteld.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides?**  
+Compatibel met .NET Framework 4.0 en hoger.
+
+**Hoe verwerk ik grote afbeeldingsbestanden in mijn presentatie?**  
+Overweeg om de grootte van afbeeldingen aan te passen voordat u ze laadt, om zo de prestaties te optimaliseren.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te testen.
+
+**Welke bestandsformaten ondersteunt Aspose.Slides voor het laden van afbeeldingen?**  
+Ondersteunt verschillende formaten, zoals JPEG, PNG, BMP en meer.
+
+**Hoe los ik fouten op bij het opslaan van presentaties?**  
+Zorg ervoor dat alle paden geldig zijn en dat de machtigingen voor de mappen correct zijn ingesteld.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

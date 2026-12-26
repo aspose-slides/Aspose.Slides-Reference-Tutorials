@@ -119,16 +119,21 @@ Seguindo este tutorial, você aprendeu a gerenciar com eficiência as propriedad
 Pronto para assumir o controle da edição das suas apresentações? Explore esta ferramenta poderosa e comece a automatizar seu fluxo de trabalho hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Use o comando `pip install aspose.slides`.
-2. **Posso modificar outras propriedades além de autor e título?**
-   - Sim, o Aspose.Slides permite que você edite uma ampla gama de propriedades do documento.
-3. **E se minha apresentação não for salva após as modificações?**
-   - Certifique-se de ligar `write_binded_presentation` com o caminho de arquivo correto.
-4. **Há algum limite para usar o teste gratuito?**
-   - O teste gratuito pode ter limitações, como marcas d'água ou um número limitado de operações.
-5. **Como posso contribuir para a documentação ou desenvolvimento do Aspose.Slides?**
-   - Visite-os [fórum de suporte](https://forum.aspose.com/c/slides/11) para mais informações sobre como você pode se envolver.
+
+**Como instalo o Aspose.Slides para Python?**  
+Use o comando `pip install aspose.slides`.
+
+**Posso modificar outras propriedades além de autor e título?**  
+Sim, o Aspose.Slides permite que você edite uma ampla gama de propriedades do documento.
+
+**E se minha apresentação não for salva após as modificações?**  
+Certifique-se de ligar `write_binded_presentation` com o caminho de arquivo correto.
+
+**Há algum limite para usar o teste gratuito?**  
+O teste gratuito pode ter limitações, como marcas d'água ou um número limitado de operações.
+
+**Como posso contribuir para a documentação ou desenvolvimento do Aspose.Slides?**  
+Visite-os [fórum de suporte](https://forum.aspose.com/c/slides/11) para mais informações sobre como você pode se envolver.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes e referências de API em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

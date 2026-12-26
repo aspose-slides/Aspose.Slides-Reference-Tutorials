@@ -143,16 +143,20 @@ Du har lärt dig hur du konfigurerar Aspose.Slides, extraherar falska och riktig
 
 ## FAQ-sektion
 
-1. **Kan jag extrahera hyperlänkar från alla bilder samtidigt?**
-   - Ja, loopa igenom varje bild och använd samma extraheringslogik.
-2. **Är det möjligt att ändra extraherade länkar?**
-   - Absolut! Du kan ersätta eller uppdatera hyperlänkar efter behov med hjälp av Aspose.Slides-metoder.
-3. **Hur hanterar jag trasiga länkar?**
-   - Använd valideringskontroller efter extrahering för att identifiera och åtgärda trasiga webbadresser.
-4. **Kan den här metoden användas vid batchbearbetning?**
-   - Ja, integrera logiken i skript för automatiserad batchbearbetning.
-5. **Vilka är vanliga problem när man extraherar hyperlänkar?**
-   - Vanliga utmaningar inkluderar felaktiga formindex och oåtkomliga filer – se till att sökvägar och index valideras.
+**Kan jag extrahera hyperlänkar från alla bilder samtidigt?**  
+Ja, loopa igenom varje bild och använd samma extraheringslogik.
+
+**Är det möjligt att ändra extraherade länkar?**  
+Absolut! Du kan ersätta eller uppdatera hyperlänkar efter behov med hjälp av Aspose.Slides-metoder.
+
+**Hur hanterar jag trasiga länkar?**  
+Använd valideringskontroller efter extrahering för att identifiera och åtgärda trasiga webbadresser.
+
+**Kan den här metoden användas vid batchbearbetning?**  
+Ja, integrera logiken i skript för automatiserad batchbearbetning.
+
+**Vilka är vanliga problem när man extraherar hyperlänkar?**  
+Vanliga utmaningar inkluderar felaktiga formindex och oåtkomliga filer – se till att sökvägar och index valideras.
 
 ## Resurser
 

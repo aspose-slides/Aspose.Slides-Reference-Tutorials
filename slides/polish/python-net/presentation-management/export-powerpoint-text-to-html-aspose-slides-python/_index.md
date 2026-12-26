@@ -151,20 +151,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie już dziś i zobacz, jak
 
 ## Sekcja FAQ (H2)
 
-1. **Do czego służy Aspose.Slides Python?** 
-   Jest to biblioteka umożliwiająca programową obsługę prezentacji PowerPoint w języku Python, idealna do zadań automatyzacyjnych.
+**Do czego służy Aspose.Slides Python?**  
+Jest to biblioteka umożliwiająca programową obsługę prezentacji PowerPoint w języku Python, idealna do zadań automatyzacyjnych.
 
-2. **Czy mogę eksportować wiele slajdów jednocześnie?**
-   Tak, możesz przeglądać slajdy i stosować w każdym z nich ten sam proces konwersji tekstu do formatu HTML.
+**Czy mogę eksportować wiele slajdów jednocześnie?**  
+Tak, możesz przeglądać slajdy i stosować w każdym z nich ten sam proces konwersji tekstu do formatu HTML.
 
-3. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   Dostępna jest bezpłatna wersja próbna, jednak w przypadku użytkowania rozszerzonego lub komercyjnego wymagana jest licencja.
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w przypadku użytkowania rozszerzonego lub komercyjnego wymagana jest licencja.
 
-4. **Do jakich formatów mogę konwertować zawartość programu PowerPoint za pomocą programu Aspose?**
-   Oprócz formatu HTML można eksportować również do formatu PDF, obrazów i innych.
+**Do jakich formatów mogę konwertować zawartość programu PowerPoint za pomocą programu Aspose?**  
+Oprócz formatu HTML można eksportować również do formatu PDF, obrazów i innych.
 
-5. **Jak radzić sobie z błędami podczas konwersji?**
-   Zaimplementuj w kodzie bloki try-except, aby sprawnie zarządzać wyjątkami.
+**Jak radzić sobie z błędami podczas konwersji?**  
+Zaimplementuj w kodzie bloki try-except, aby sprawnie zarządzać wyjątkami.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

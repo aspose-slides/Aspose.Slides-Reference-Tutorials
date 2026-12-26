@@ -148,16 +148,21 @@ Você aprendeu a manipular o SmartArt em apresentações do PowerPoint usando o 
 **Próximos passos:** Explore outros recursos do Aspose.Slides para .NET verificando sua documentação abrangente em [Documentação Aspose](https://reference.aspose.com/slides/net/).
 
 ## Seção de perguntas frequentes
-1. **Posso manipular o SmartArt em apresentações sem uma licença?**
-   - Você pode usar a biblioteca com limitações usando uma licença de teste gratuita.
-2. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize trabalhando em seções menores da sua apresentação por vez e descartando objetos quando não forem necessários.
-3. **O Aspose.Slides é compatível com todos os formatos do PowerPoint?**
-   - Sim, ele suporta os formatos mais populares, como PPTX, PPTM, etc.
-4. **Posso manipular outras formas além do SmartArt?**
-   - Com certeza! O Aspose.Slides permite a manipulação de vários tipos de formas.
-5. **O que devo fazer se encontrar erros durante a remoção do nó?**
-   - Certifique-se de verificar a existência e a contagem de nós filhos antes de tentar removê-los.
+
+**Posso manipular o SmartArt em apresentações sem uma licença?**  
+Você pode usar a biblioteca com limitações usando uma licença de teste gratuita.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize trabalhando em seções menores da sua apresentação por vez e descartando objetos quando não forem necessários.
+
+**O Aspose.Slides é compatível com todos os formatos do PowerPoint?**  
+Sim, ele suporta os formatos mais populares, como PPTX, PPTM, etc.
+
+**Posso manipular outras formas além do SmartArt?**  
+Com certeza! O Aspose.Slides permite a manipulação de vários tipos de formas.
+
+**O que devo fazer se encontrar erros durante a remoção do nó?**  
+Certifique-se de verificar a existência e a contagem de nós filhos antes de tentar removê-los.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/net/)

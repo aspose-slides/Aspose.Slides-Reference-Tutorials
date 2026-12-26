@@ -180,20 +180,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie Folien mit Aspose.Slides für .NET
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, aber mit einigen Einschränkungen im Evaluierungsmodus.
-   
-2. **Wie bewältige ich große Präsentationen effizient?**
-   - Erwägen Sie die Optimierung der Speichernutzung und die Verwendung von Stapelverarbeitungstechniken.
-   
-3. **Ist es möglich, Folien in andere Formate zu exportieren?**
-   - Absolut! Aspose.Slides unterstützt mehrere Exportformate, darunter PDF und Bilder.
-   
-4. **Kann ich Aufzählungszeichen in meinem Text anpassen?**
-   - Ja, Sie können benutzerdefinierte Aufzählungszeichen festlegen, indem Sie `Bullet.Char` Eigentum.
-   
-5. **Welche Probleme treten häufig beim Start mit Aspose.Slides auf?**
-   - Stellen Sie sicher, dass alle Abhängigkeiten korrekt installiert und die Lizenzen richtig konfiguriert sind.
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, aber mit einigen Einschränkungen im Evaluierungsmodus.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie die Optimierung der Speichernutzung und die Verwendung von Stapelverarbeitungstechniken.
+
+**Ist es möglich, Folien in andere Formate zu exportieren?**  
+Absolut! Aspose.Slides unterstützt mehrere Exportformate, darunter PDF und Bilder.
+
+**Kann ich Aufzählungszeichen in meinem Text anpassen?**  
+Ja, Sie können benutzerdefinierte Aufzählungszeichen festlegen, indem Sie `Bullet.Char` Eigentum.
+
+**Welche Probleme treten häufig beim Start mit Aspose.Slides auf?**  
+Stellen Sie sicher, dass alle Abhängigkeiten korrekt installiert und die Lizenzen richtig konfiguriert sind.
 
 ## Ressourcen
 

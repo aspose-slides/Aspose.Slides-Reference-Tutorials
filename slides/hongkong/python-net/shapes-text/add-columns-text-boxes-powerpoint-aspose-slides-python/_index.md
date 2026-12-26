@@ -140,16 +140,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides？**
-   - 一個強大的庫，用於使用 Python 以程式設計方式管理 PowerPoint 簡報。
-2. **我可以同時在多張投影片中使用列嗎？**
-   - 每個投影片都可以獨立配置每個文字方塊。
-3. **如何在有限的空間內處理大量文字？**
-   - 調整列數和間距以最佳化容器內的文字流。
-4. **使用 Aspose.Slides 時常見問題有哪些？**
-   - 可能會出現安裝錯誤、路徑配置錯誤或版本不相容。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**
-   - 查看 [Aspose的官方文檔](https://reference.aspose.com/slides/python-net/) 和支援論壇。
+**什麼是 Aspose.Slides？**  
+一個強大的庫，用於使用 Python 以程式設計方式管理 PowerPoint 簡報。
+
+**我可以同時在多張投影片中使用列嗎？**  
+每個投影片都可以獨立配置每個文字方塊。
+
+**如何在有限的空間內處理大量文字？**  
+調整列數和間距以最佳化容器內的文字流。
+
+**使用 Aspose.Slides 時常見問題有哪些？**  
+可能會出現安裝錯誤、路徑配置錯誤或版本不相容。
+
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+查看 [Aspose的官方文檔](https://reference.aspose.com/slides/python-net/) 和支援論壇。
 
 ## 資源
 

@@ -134,16 +134,21 @@ Je beschikt nu over de kennis om te converteren tussen PowerPoint- en ODP-format
 Klaar om dit in de praktijk te brengen? Probeer de oplossing eens in je volgende project!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Python?**
-   - Het is een bibliotheek waarmee u PowerPoint-bestanden kunt bewerken en converteren met behulp van Python.
-2. **Kan ik presentaties programmatisch in bulk converteren?**
-   - Ja, door over meerdere bestanden in een map te itereren.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides?**
-   - De gratis proefversie biedt beperkte mogelijkheden, maar u kunt licenties aanschaffen voor uitgebreid gebruik.
-4. **Hoe verwerk ik grote presentatiebestanden efficiënt?**
-   - Zorg ervoor dat uw systeem over voldoende bronnen beschikt en overweeg om taken op te delen in kleinere stukken.
-5. **Welke formaten worden door Aspose.Slides ondersteund, naast PPTX en ODP?**
-   - Het ondersteunt verschillende formaten, waaronder PDF, TIFF en meer.
+
+**Wat is Aspose.Slides voor Python?**  
+Het is een bibliotheek waarmee u PowerPoint-bestanden kunt bewerken en converteren met behulp van Python.
+
+**Kan ik presentaties programmatisch in bulk converteren?**  
+Ja, door over meerdere bestanden in een map te itereren.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides?**  
+De gratis proefversie biedt beperkte mogelijkheden, maar u kunt licenties aanschaffen voor uitgebreid gebruik.
+
+**Hoe verwerk ik grote presentatiebestanden efficiënt?**  
+Zorg ervoor dat uw systeem over voldoende bronnen beschikt en overweeg om taken op te delen in kleinere stukken.
+
+**Welke formaten worden door Aspose.Slides ondersteund, naast PPTX en ODP?**  
+Het ondersteunt verschillende formaten, waaronder PDF, TIFF en meer.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

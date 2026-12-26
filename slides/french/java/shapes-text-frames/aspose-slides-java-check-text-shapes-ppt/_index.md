@@ -131,16 +131,21 @@ En suivant ce tutoriel, vous avez appris à automatiser la vérification des for
 Prêt à mettre ces compétences en pratique ? Essayez d'intégrer cette solution à votre prochain projet !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides sur ma machine ?**
-   Vous pouvez l'ajouter via Maven ou Gradle, ou télécharger la bibliothèque directement depuis leur page de publication.
-2. **Qu'est-ce qu'une zone de texte dans PowerPoint ?**
-   Une zone de texte est une forme automatique qui contient du contenu textuel dans une diapositive.
-3. **Puis-je l'utiliser avec des présentations autres que des fichiers PPTX ?**
-   Oui, Aspose.Slides prend en charge plusieurs formats de présentation, notamment PPT et ODP.
-4. **Comment gérer les exceptions lors du chargement des présentations ?**
-   Utilisez les blocs try-catch pour gérer efficacement les fichiers introuvables ou les erreurs liées au format.
-5. **Quels sont les cas d’utilisation de cette fonctionnalité ?**
-   L’automatisation de la génération de rapports, l’extraction de données à partir de diapositives, la validation de présentations et l’intégration CRM ne sont que quelques exemples.
+
+**Comment installer Aspose.Slides sur ma machine ?**  
+Vous pouvez l'ajouter via Maven ou Gradle, ou télécharger la bibliothèque directement depuis leur page de publication.
+
+**Qu'est-ce qu'une zone de texte dans PowerPoint ?**  
+Une zone de texte est une forme automatique qui contient du contenu textuel dans une diapositive.
+
+**Puis-je l'utiliser avec des présentations autres que des fichiers PPTX ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats de présentation, notamment PPT et ODP.
+
+**Comment gérer les exceptions lors du chargement des présentations ?**  
+Utilisez les blocs try-catch pour gérer efficacement les fichiers introuvables ou les erreurs liées au format.
+
+**Quels sont les cas d’utilisation de cette fonctionnalité ?**  
+L’automatisation de la génération de rapports, l’extraction de données à partir de diapositives, la validation de présentations et l’intégration CRM ne sont que quelques exemples.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

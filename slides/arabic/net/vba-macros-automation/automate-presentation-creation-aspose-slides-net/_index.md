@@ -182,7 +182,9 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 **دعوة إلى العمل**:حاول تنفيذ هذا الحل في مشروعك لترى كيف يعمل على تعزيز الإنتاجية والدقة!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Slides لـ .NET؟**
-   - مكتبة تمكن المطورين من العمل مع عروض PowerPoint برمجيًا دون الحاجة إلى تثبيت Microsoft Office.
-2. **كيف يمكنني الحصول على ترخيص لـ Aspose.Slides؟**
-   - يزور [شراء aspose.com](https://purchase.aspose.com/buy) للحصول على مزيد من المعلومات حول شراء أو طلب ترخيص تجريبي.
+
+**ما هو Aspose.Slides لـ .NET؟**  
+مكتبة تمكن المطورين من العمل مع عروض PowerPoint برمجيًا دون الحاجة إلى تثبيت Microsoft Office.
+
+**كيف يمكنني الحصول على ترخيص لـ Aspose.Slides؟**  
+يزور [شراء aspose.com](https://purchase.aspose.com/buy) للحصول على مزيد من المعلومات حول شراء أو طلب ترخيص تجريبي.

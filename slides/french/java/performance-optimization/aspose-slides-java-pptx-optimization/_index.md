@@ -152,20 +152,20 @@ Vous avez appris à utiliser Aspose.Slides pour Java pour optimiser les fichiers
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque pour gérer les présentations PowerPoint dans les applications Java, offrant des fonctionnalités de création, d'édition et d'enregistrement de fichiers PPTX.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque pour gérer les présentations PowerPoint dans les applications Java, offrant des fonctionnalités de création, d'édition et d'enregistrement de fichiers PPTX.
 
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez le `dispose` méthode permettant de libérer rapidement des ressources après le traitement de chaque présentation.
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez le `dispose` méthode permettant de libérer rapidement des ressources après le traitement de chaque présentation.
 
-3. **Aspose.Slides peut-il ignorer des éléments autres que des liens JavaScript ?**
-   - Oui, explorez des options supplémentaires dans le `PptxOptions` classe pour une personnalisation supplémentaire.
+**Aspose.Slides peut-il ignorer des éléments autres que des liens JavaScript ?**  
+Oui, explorez des options supplémentaires dans le `PptxOptions` classe pour une personnalisation supplémentaire.
 
-4. **Que faire si je rencontre une erreur lors de l’enregistrement d’un fichier ?**
-   - Vérifiez vos chemins de fichiers et assurez-vous que vous disposez des autorisations adéquates pour écrire des fichiers dans le répertoire spécifié.
+**Que faire si je rencontre une erreur lors de l’enregistrement d’un fichier ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que vous disposez des autorisations adéquates pour écrire des fichiers dans le répertoire spécifié.
 
-5. **Comment tester Aspose.Slides sans l'acheter immédiatement ?**
-   - Commencez par la version d'essai gratuite, qui comprend toutes les fonctionnalités à des fins d'évaluation.
+**Comment tester Aspose.Slides sans l'acheter immédiatement ?**  
+Commencez par la version d'essai gratuite, qui comprend toutes les fonctionnalités à des fins d'évaluation.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose](https://reference.aspose.com/slides/java/)

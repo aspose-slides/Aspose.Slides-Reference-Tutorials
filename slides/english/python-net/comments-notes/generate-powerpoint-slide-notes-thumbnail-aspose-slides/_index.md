@@ -130,16 +130,21 @@ Next steps could include exploring more features of Aspose.Slides or integrating
 **Call-to-Action:** Try implementing this solution in your next project and see how it enhances your presentation handling!
 
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - A robust library for managing PowerPoint presentations programmatically.
-2. **How do I customize thumbnail dimensions?**
-   - Adjust `desired_x` and `desired_y` in the scaling calculations.
-3. **Can this script handle multiple slides at once?**
-   - Yes, modify the loop to iterate over all slides if needed.
-4. **What are common errors when generating thumbnails?**
-   - Check file paths, library versions, and memory management practices.
-5. **How do I troubleshoot scaling issues in my thumbnail?**
-   - Revisit your scale calculations ensuring they match desired output dimensions.
+
+**What is Aspose.Slides?**  
+A robust library for managing PowerPoint presentations programmatically.
+
+**How do I customize thumbnail dimensions?**  
+Adjust `desired_x` and `desired_y` in the scaling calculations.
+
+**Can this script handle multiple slides at once?**  
+Yes, modify the loop to iterate over all slides if needed.
+
+**What are common errors when generating thumbnails?**  
+Check file paths, library versions, and memory management practices.
+
+**How do I troubleshoot scaling issues in my thumbnail?**  
+Revisit your scale calculations ensuring they match desired output dimensions.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

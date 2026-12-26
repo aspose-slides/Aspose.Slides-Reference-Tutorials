@@ -141,20 +141,20 @@ Pronti a spingervi oltre? Esplorate altri tipi di grafici o personalizzate le vo
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Python?**
-   - È una libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
+**A cosa serve Aspose.Slides per Python?**  
+È una libreria per creare, modificare e convertire le presentazioni di PowerPoint a livello di programmazione.
 
-2. **Come faccio a regolare le dimensioni delle bolle oltre il 150%?**
-   - Regolare il `bubble_size_scale` proprietà al valore desiderato entro limiti ragionevoli per mantenere la leggibilità.
+**Come faccio a regolare le dimensioni delle bolle oltre il 150%?**  
+Regolare il `bubble_size_scale` proprietà al valore desiderato entro limiti ragionevoli per mantenere la leggibilità.
 
-3. **Aspose.Slides è in grado di gestire in modo efficiente set di dati di grandi dimensioni?**
-   - Sì, con un'ottimizzazione e una struttura adeguate, è possibile gestire in modo efficace volumi di dati considerevoli.
+**Aspose.Slides è in grado di gestire in modo efficiente set di dati di grandi dimensioni?**  
+Sì, con un'ottimizzazione e una struttura adeguate, è possibile gestire in modo efficace volumi di dati considerevoli.
 
-4. **Dove posso trovare altri tipi di grafici supportati da Aspose.Slides?**
-   - Fare riferimento al [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per un elenco completo delle opzioni dei grafici.
+**Dove posso trovare altri tipi di grafici supportati da Aspose.Slides?**  
+Fare riferimento al [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per un elenco completo delle opzioni dei grafici.
 
-5. **Cosa devo fare se la mia presentazione non viene salvata correttamente?**
-   - Verifica il percorso e le autorizzazioni del file e assicurati di disporre dell'accesso in scrittura necessario nella directory.
+**Cosa devo fare se la mia presentazione non viene salvata correttamente?**  
+Verifica il percorso e le autorizzazioni del file e assicurati di disporre dell'accesso in scrittura necessario nella directory.
 
 ## Risorse
 

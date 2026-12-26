@@ -124,16 +124,20 @@ Recuperar coordenadas de partes de texto com o Aspose.Slides para Java permite a
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca para gerenciar arquivos do PowerPoint programaticamente, oferecendo uma ampla gama de recursos, desde a criação de apresentações até a extração de dados.
-2. **Como começar a usar o Aspose.Slides para Java?**
-   - Comece integrando a biblioteca ao seu projeto usando Maven ou Gradle e explore a [documentação oficial](https://reference.aspose.com/slides/java/).
-3. **Esse recurso pode ser usado em projetos comerciais?**
-   - Sim, ele pode ser usado comercialmente com uma licença adquirida.
-4. **Quais são alguns problemas comuns ao extrair coordenadas?**
-   - As armadilhas comuns incluem índices de parágrafo ou formato incorretos e manipulação de partes que não têm coordenadas definidas.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite o [Fóruns Aspose.Slides](https://forum.aspose.com/c/slides/11) para obter apoio da comunidade e oficial em quaisquer desafios que você enfrente.
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca para gerenciar arquivos do PowerPoint programaticamente, oferecendo uma ampla gama de recursos, desde a criação de apresentações até a extração de dados.
+
+**Como começar a usar o Aspose.Slides para Java?**  
+Comece integrando a biblioteca ao seu projeto usando Maven ou Gradle e explore a [documentação oficial](https://reference.aspose.com/slides/java/).
+
+**Esse recurso pode ser usado em projetos comerciais?**  
+Sim, ele pode ser usado comercialmente com uma licença adquirida.
+
+**Quais são alguns problemas comuns ao extrair coordenadas?**  
+As armadilhas comuns incluem índices de parágrafo ou formato incorretos e manipulação de partes que não têm coordenadas definidas.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visite o [Fóruns Aspose.Slides](https://forum.aspose.com/c/slides/11) para obter apoio da comunidade e oficial em quaisquer desafios que você enfrente.
 
 ## Recursos
 

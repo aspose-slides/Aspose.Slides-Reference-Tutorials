@@ -162,20 +162,20 @@ Je hebt nu geleerd hoe je AutoVormen in Java kunt maken en opmaken met Aspose.Sl
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen om de volledige functies te evalueren.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen om de volledige functies te evalueren.
 
-2. **Hoe kan ik tekst in een AutoVorm opmaken?**
-   - Gebruik `IPortion` objecten en configureer eigenschappen zoals `FillFormat`, `Color`, enz.
+**Hoe kan ik tekst in een AutoVorm opmaken?**  
+Gebruik `IPortion` objecten en configureer eigenschappen zoals `FillFormat`, `Color`, enz.
 
-3. **Is het mogelijk om toegang te krijgen tot alle dia's in een presentatie?**
-   - Absoluut, gebruik de `getSlides()` methode om door elke dia te itereren.
+**Is het mogelijk om toegang te krijgen tot alle dia's in een presentatie?**  
+Absoluut, gebruik de `getSlides()` methode om door elke dia te itereren.
 
-4. **Welke typen automatische tekstaanpassing worden ondersteund?**
-   - Opties omvatten `Shape`, `Text` (past de lettergrootte aan) en `None`.
+**Welke typen automatische tekstaanpassing worden ondersteund?**  
+Opties omvatten `Shape`, `Text` (past de lettergrootte aan) en `None`.
 
-5. **Hoe kan ik Aspose.Slides integreren met andere applicaties?**
-   - Gebruik de Java API-compatibiliteit van Aspose om verbinding te maken met databases, webservices of bestandssystemen.
+**Hoe kan ik Aspose.Slides integreren met andere applicaties?**  
+Gebruik de Java API-compatibiliteit van Aspose om verbinding te maken met databases, webservices of bestandssystemen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

@@ -182,16 +182,21 @@ Dzięki temu przewodnikowi dowiesz się, jak wzbogacić swoje prezentacje, korzy
 Możesz eksperymentować dalej, eksperymentując z dodatkowymi funkcjami, takimi jak animacje lub integrując elementy multimedialne.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides w systemie Linux?**
-   - Użyj pakietu .NET Core SDK zgodnego z Twoją dystrybucją.
-2. **Czy mogę ustawić inny styl czcionki dla każdej części?**
-   - Tak, użyj `PortionFormat` Właściwości umożliwiające indywidualne dostosowanie czcionek.
-3. **Co zrobić, jeśli formatowanie tekstu nie jest stosowane zgodnie z oczekiwaniami?**
-   - Sprawdź hierarchię akapitów i kształtów; upewnij się, że nie ma żadnych nadrzędnych stylów.
-4. **Czy jest dostępna bezpłatna wersja Aspose.Slides?**
-   - Dostępna jest wersja próbna oferująca ograniczone funkcje.
-5. **Jak mogę zintegrować Aspose.Slides z programem PowerPoint?**
-   - Można go używać do automatyzacji lub generowania prezentacji programowo, a następnie otwierać w programie PowerPoint.
+
+**Jak zainstalować Aspose.Slides w systemie Linux?**  
+Użyj pakietu .NET Core SDK zgodnego z Twoją dystrybucją.
+
+**Czy mogę ustawić inny styl czcionki dla każdej części?**  
+Tak, użyj `PortionFormat` Właściwości umożliwiające indywidualne dostosowanie czcionek.
+
+**Co zrobić, jeśli formatowanie tekstu nie jest stosowane zgodnie z oczekiwaniami?**  
+Sprawdź hierarchię akapitów i kształtów; upewnij się, że nie ma żadnych nadrzędnych stylów.
+
+**Czy jest dostępna bezpłatna wersja Aspose.Slides?**  
+Dostępna jest wersja próbna oferująca ograniczone funkcje.
+
+**Jak mogę zintegrować Aspose.Slides z programem PowerPoint?**  
+Można go używać do automatyzacji lub generowania prezentacji programowo, a następnie otwierać w programie PowerPoint.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

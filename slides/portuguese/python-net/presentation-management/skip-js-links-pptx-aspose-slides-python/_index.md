@@ -115,16 +115,21 @@ Abordamos como pular links JavaScript em exportações do PowerPoint usando o As
 Pronto para experimentar? Implemente esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Posso pular outros tipos de links na minha apresentação?**
-   - Atualmente, a opção é específica para links JavaScript. No entanto, você pode explorar outras configurações do Aspose.Slides para obter um controle mais amplo sobre o conteúdo.
-2. **E se eu encontrar erros durante a exportação?**
-   - Verifique os caminhos dos arquivos e certifique-se de que a versão da sua biblioteca seja compatível com o recurso. Consulte os logs de erros para obter informações detalhadas.
-3. **Este recurso está disponível em todas as versões do Aspose.Slides?**
-   - A disponibilidade dos recursos pode variar; consulte as notas de versão mais recentes para obter detalhes sobre os recursos suportados.
-4. **Como pular links melhora o desempenho?**
-   - Reduz o tamanho e a complexidade do arquivo, resultando em tempos de carregamento mais rápidos e uma experiência do usuário mais suave.
-5. **Posso aplicar várias opções de exportação de uma só vez?**
-   - Sim, você pode configurar vários `PptxOptions` configurações para personalizar seu processo de exportação com precisão.
+
+**Posso pular outros tipos de links na minha apresentação?**  
+Atualmente, a opção é específica para links JavaScript. No entanto, você pode explorar outras configurações do Aspose.Slides para obter um controle mais amplo sobre o conteúdo.
+
+**E se eu encontrar erros durante a exportação?**  
+Verifique os caminhos dos arquivos e certifique-se de que a versão da sua biblioteca seja compatível com o recurso. Consulte os logs de erros para obter informações detalhadas.
+
+**Este recurso está disponível em todas as versões do Aspose.Slides?**  
+A disponibilidade dos recursos pode variar; consulte as notas de versão mais recentes para obter detalhes sobre os recursos suportados.
+
+**Como pular links melhora o desempenho?**  
+Reduz o tamanho e a complexidade do arquivo, resultando em tempos de carregamento mais rápidos e uma experiência do usuário mais suave.
+
+**Posso aplicar várias opções de exportação de uma só vez?**  
+Sim, você pode configurar vários `PptxOptions` configurações para personalizar seu processo de exportação com precisão.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

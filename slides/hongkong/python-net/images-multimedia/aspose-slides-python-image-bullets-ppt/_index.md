@@ -159,16 +159,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 
 ## 常見問題部分
 
-1. **如何開始使用 Aspose.Slides？**
-   - 透過 pip 安裝庫並探索 [文件](https://reference。aspose.com/slides/python-net/).
-2. **我可以對項目符號使用不同的圖像格式嗎？**
-   - 是的，只要它們受 PowerPoint 支援。
-3. **如果我的影像顯示不正確，我該怎麼辦？**
-   - 檢查檔案路徑並確保圖像正確載入。
-4. **我可以修改的投影片數量有限制嗎？**
-   - 沒有固有的限制，但要考慮非常大的簡報的效能影響。
-5. **如何解決 Aspose.Slides 的問題？**
-   - 請參閱 [支援論壇](https://forum.aspose.com/c/slides/11) 或查看文件以了解常見的解決方案。
+**如何開始使用 Aspose.Slides？**  
+透過 pip 安裝庫並探索 [文件](https://reference。aspose.com/slides/python-net/).
+
+**我可以對項目符號使用不同的圖像格式嗎？**  
+是的，只要它們受 PowerPoint 支援。
+
+**如果我的影像顯示不正確，我該怎麼辦？**  
+檢查檔案路徑並確保圖像正確載入。
+
+**我可以修改的投影片數量有限制嗎？**  
+沒有固有的限制，但要考慮非常大的簡報的效能影響。
+
+**如何解決 Aspose.Slides 的問題？**  
+請參閱 [支援論壇](https://forum.aspose.com/c/slides/11) 或查看文件以了解常見的解決方案。
 
 ## 資源
 

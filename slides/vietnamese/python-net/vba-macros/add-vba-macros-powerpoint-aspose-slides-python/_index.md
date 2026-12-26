@@ -177,16 +177,20 @@ Sẵn sàng để tiến xa hơn? Hãy thử áp dụng các kỹ thuật này v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Đây là thư viện cho phép thao tác và tạo các bài thuyết trình PowerPoint theo chương trình bằng Python.
-2. **Tôi có thể thêm macro VBA mà không cần giấy phép không?**
-   - Có, nhưng phiên bản dùng thử miễn phí có giới hạn về tính năng.
-3. **Tôi phải khắc phục sự cố như thế nào nếu macro của tôi không hoạt động?**
-   - Kiểm tra lỗi cú pháp trong mã VBA của bạn và đảm bảo tất cả đường dẫn thư viện đều chính xác.
-4. **Aspose.Slides có thể sử dụng những ngôn ngữ lập trình nào khác?**
-   - Aspose.Slides cũng có sẵn cho .NET, Java và C++.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và mẫu mã.
+**Aspose.Slides cho Python là gì?**  
+Đây là thư viện cho phép thao tác và tạo các bài thuyết trình PowerPoint theo chương trình bằng Python.
+
+**Tôi có thể thêm macro VBA mà không cần giấy phép không?**  
+Có, nhưng phiên bản dùng thử miễn phí có giới hạn về tính năng.
+
+**Tôi phải khắc phục sự cố như thế nào nếu macro của tôi không hoạt động?**  
+Kiểm tra lỗi cú pháp trong mã VBA của bạn và đảm bảo tất cả đường dẫn thư viện đều chính xác.
+
+**Aspose.Slides có thể sử dụng những ngôn ngữ lập trình nào khác?**  
+Aspose.Slides cũng có sẵn cho .NET, Java và C++.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

@@ -120,16 +120,21 @@ Ez az útmutató bemutatta, hogyan tömöríthetők a beágyazott betűtípusok 
 Készen áll a további optimalizálásra? Kísérletezzen különböző prezentációkkal, és egyszerűsítse munkafolyamatát.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides .NET-et?**
-   - Ez egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez .NET-alkalmazásokban, lehetővé téve a tartalom, a diák és a beágyazott erőforrások, például a betűtípusok kezelését.
-2. **Hogyan javítja a betűtípusok tömörítése a prezentáció teljesítményét?**
-   - A fájlméret csökkentésével javítja a betöltési időket, és biztosítja a kompatibilitást a korlátozott tárhellyel rendelkező eszközök között.
-3. **Tömöríthetem a betűtípusokat PDF-ekben az Aspose.Slides .NET használatával?**
-   - Míg az Aspose.Slides PowerPoint fájlokhoz készült, a PDF dokumentumokkal végzett hasonló feladatokhoz érdemes az Aspose.PDF-et használni.
-4. **Veszteségmentes a betűtípus-tömörítés?**
-   - Igen, a betűtípusok minősége változatlan marad; csak a tárolási módszerük változik a méret csökkentése érdekében.
-5. **Milyen gyakori problémák merülnek fel a betűtípusok tömörítésekor?**
-   - A helytelen fájlelérési utak vagy az elavult függvénytár-verziók hibákat okozhatnak. Mindig ellenőrizze a beállításokat, és győződjön meg arról, hogy a legújabb frissítésekkel rendelkezik.
+
+**Mire használják az Aspose.Slides .NET-et?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez .NET-alkalmazásokban, lehetővé téve a tartalom, a diák és a beágyazott erőforrások, például a betűtípusok kezelését.
+
+**Hogyan javítja a betűtípusok tömörítése a prezentáció teljesítményét?**  
+A fájlméret csökkentésével javítja a betöltési időket, és biztosítja a kompatibilitást a korlátozott tárhellyel rendelkező eszközök között.
+
+**Tömöríthetem a betűtípusokat PDF-ekben az Aspose.Slides .NET használatával?**  
+Míg az Aspose.Slides PowerPoint fájlokhoz készült, a PDF dokumentumokkal végzett hasonló feladatokhoz érdemes az Aspose.PDF-et használni.
+
+**Veszteségmentes a betűtípus-tömörítés?**  
+Igen, a betűtípusok minősége változatlan marad; csak a tárolási módszerük változik a méret csökkentése érdekében.
+
+**Milyen gyakori problémák merülnek fel a betűtípusok tömörítésekor?**  
+A helytelen fájlelérési utak vagy az elavult függvénytár-verziók hibákat okozhatnak. Mindig ellenőrizze a beállításokat, és győződjön meg arról, hogy a legújabb frissítésekkel rendelkezik.
 
 ## Erőforrás
 - [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

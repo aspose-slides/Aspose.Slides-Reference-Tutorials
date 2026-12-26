@@ -140,16 +140,21 @@ Việc áp dụng các biện pháp này đảm bảo hiệu suất hoạt độ
 Tạo biểu đồ chứng khoán bằng Aspose.Slides for Python là cách trực quan hóa dữ liệu tài chính đơn giản nhưng mạnh mẽ. Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập môi trường, thêm và định cấu hình biểu đồ và tùy chỉnh giao diện của biểu đồ. Để khám phá thêm về khả năng của Aspose.Slides, hãy cân nhắc thử nghiệm với các loại biểu đồ khác nhau hoặc tích hợp các nguồn dữ liệu bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá tất cả các tính năng mà không có hạn chế.
-2. **Những loại biểu đồ nào được hỗ trợ trong Aspose.Slides?**
-   - Bên cạnh biểu đồ chứng khoán, ứng dụng này còn hỗ trợ nhiều loại biểu đồ khác như biểu đồ thanh, biểu đồ đường, biểu đồ tròn, v.v.
-3. **Làm thế nào để cập nhật dữ liệu của biểu đồ hiện có?**
-   - Truy cập và sửa đổi các điểm dữ liệu chuỗi như được hiển thị ở trên.
-4. **Có thể xuất biểu đồ sang các định dạng khác ngoài PowerPoint không?**
-   - Aspose.Slides chủ yếu tập trung vào các định dạng trình bày; tuy nhiên, bạn có thể chuyển biểu đồ thành hình ảnh để sử dụng cho các mục đích khác.
-5. **Tôi có thể tích hợp chức năng tạo biểu đồ chứng khoán với ứng dụng web không?**
-   - Có, bằng cách sử dụng các khung như Flask hoặc Django, bạn có thể tạo và trình bày các bài thuyết trình một cách linh hoạt.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá tất cả các tính năng mà không có hạn chế.
+
+**Những loại biểu đồ nào được hỗ trợ trong Aspose.Slides?**  
+Bên cạnh biểu đồ chứng khoán, ứng dụng này còn hỗ trợ nhiều loại biểu đồ khác như biểu đồ thanh, biểu đồ đường, biểu đồ tròn, v.v.
+
+**Làm thế nào để cập nhật dữ liệu của biểu đồ hiện có?**  
+Truy cập và sửa đổi các điểm dữ liệu chuỗi như được hiển thị ở trên.
+
+**Có thể xuất biểu đồ sang các định dạng khác ngoài PowerPoint không?**  
+Aspose.Slides chủ yếu tập trung vào các định dạng trình bày; tuy nhiên, bạn có thể chuyển biểu đồ thành hình ảnh để sử dụng cho các mục đích khác.
+
+**Tôi có thể tích hợp chức năng tạo biểu đồ chứng khoán với ứng dụng web không?**  
+Có, bằng cách sử dụng các khung như Flask hoặc Django, bạn có thể tạo và trình bày các bài thuyết trình một cách linh hoạt.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

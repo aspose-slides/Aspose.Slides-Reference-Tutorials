@@ -116,16 +116,21 @@ Mengoptimalkan kinerja sangat penting saat bekerja dengan presentasi besar atau 
 Anda kini memiliki keterampilan untuk mengonversi antara format file FODP dan PPTX menggunakan Aspose.Slides untuk .NET, meningkatkan cara Anda mengelola dan mendistribusikan file presentasi dalam proyek atau organisasi Anda. Jelajahi fitur-fitur canggih Aspose.Slides dengan mempelajarinya [dokumentasi komprehensif](https://reference.aspose.com/slides/net/)Untuk pertanyaan, bergabunglah dengan [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi dengan sesama pengembang.
 
 ## Bagian FAQ
-1. **Apa persyaratan sistem untuk Aspose.Slides for .NET?**
-   - Versi .NET Framework atau .NET Core yang kompatibel, bersama dengan Visual Studio 2019 atau yang lebih baru.
-2. **Bisakah saya mengonversi presentasi dalam mode batch menggunakan Aspose.Slides?**
-   - Ya, otomatisasi proses konversi dengan mengulangi beberapa file di aplikasi Anda.
-3. **Apa yang harus saya lakukan jika berkas FODP saya tidak dapat dibuka?**
-   - Pastikan jalur berkas benar dan lisensi Anda mengizinkan fungsionalitas penuh.
-4. **Apakah mungkin untuk mengubah presentasi sebelum menyimpannya?**
-   - Ya, Aspose.Slides menawarkan fitur luas untuk mengedit slide, menambahkan animasi, dll.
-5. **Bagaimana saya bisa memulai penyesuaian konversi?**
-   - Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk mempelajari tentang opsi konversi lanjutan dan penyesuaian.
+
+**Apa persyaratan sistem untuk Aspose.Slides for .NET?**  
+Versi .NET Framework atau .NET Core yang kompatibel, bersama dengan Visual Studio 2019 atau yang lebih baru.
+
+**Bisakah saya mengonversi presentasi dalam mode batch menggunakan Aspose.Slides?**  
+Ya, otomatisasi proses konversi dengan mengulangi beberapa file di aplikasi Anda.
+
+**Apa yang harus saya lakukan jika berkas FODP saya tidak dapat dibuka?**  
+Pastikan jalur berkas benar dan lisensi Anda mengizinkan fungsionalitas penuh.
+
+**Apakah mungkin untuk mengubah presentasi sebelum menyimpannya?**  
+Ya, Aspose.Slides menawarkan fitur luas untuk mengedit slide, menambahkan animasi, dll.
+
+**Bagaimana saya bisa memulai penyesuaian konversi?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk mempelajari tentang opsi konversi lanjutan dan penyesuaian.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

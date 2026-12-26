@@ -102,16 +102,22 @@ Beachten Sie bei der Verwendung von Aspose.Slides für .NET diese Optimierungsti
 Sie haben gelernt, wie Sie mit Aspose.Slides für .NET benutzerdefinierte Notizen zu PowerPoint-Folien hinzufügen. Diese Funktion verbessert die Tiefe und Interaktivität Ihrer Präsentationen. Entdecken Sie weitere Funktionen oder integrieren Sie sie in größere Projekte.
 **Nächste Schritte**: Implementieren Sie diese Funktionen in einem vorhandenen Projekt oder erstellen Sie eine neue Präsentation, um das Hinzufügen benutzerdefinierter Notizen zu üben.
 ## FAQ-Bereich (H2)
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
-2. **Wie bearbeite ich große Präsentationen mit Aspose.Slides?**
-   - Optimieren Sie, indem Sie nur die erforderlichen Folien oder Abschnitte laden und die Ressourcen effizient verwalten.
-3. **Kann ich den Stil der mit Aspose.Slides hinzugefügten Notizen anpassen?**
-   - Ja, Sie können die Textformatierung und das Layout innerhalb des `NotesTextFrame`.
-4. **Ist es möglich, Notizen programmgesteuert hinzuzufügen, ohne PowerPoint zu öffnen?**
-   - Absolut! Aspose.Slides ermöglicht die vollständige Manipulation von Präsentationen per Code.
-5. **Wie löse ich Lizenzprobleme bei der Verwendung von Aspose.Slides?**
-   - Überprüfen Sie die Einrichtung Ihrer Lizenzdatei und stellen Sie sicher, dass in Ihrer Anwendung korrekt darauf verwiesen wird.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
+
+**Wie bearbeite ich große Präsentationen mit Aspose.Slides?**  
+Optimieren Sie, indem Sie nur die erforderlichen Folien oder Abschnitte laden und die Ressourcen effizient verwalten.
+
+**Kann ich den Stil der mit Aspose.Slides hinzugefügten Notizen anpassen?**  
+Ja, Sie können die Textformatierung und das Layout innerhalb des `NotesTextFrame`.
+
+**Ist es möglich, Notizen programmgesteuert hinzuzufügen, ohne PowerPoint zu öffnen?**  
+Absolut! Aspose.Slides ermöglicht die vollständige Manipulation von Präsentationen per Code.
+
+**Wie löse ich Lizenzprobleme bei der Verwendung von Aspose.Slides?**  
+Überprüfen Sie die Einrichtung Ihrer Lizenzdatei und stellen Sie sicher, dass in Ihrer Anwendung korrekt darauf verwiesen wird.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/net/)

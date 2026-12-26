@@ -144,20 +144,20 @@ Os próximos passos incluem experimentar diferentes estilos de tabela ou integra
 
 ## Seção de perguntas frequentes
 
-1. **Como aplico formatação condicional às células da tabela?**
-   - Use propriedades e condições de células dentro da sua lógica de loop para formatar dinamicamente com base no conteúdo.
+**Como aplico formatação condicional às células da tabela?**  
+Use propriedades e condições de células dentro da sua lógica de loop para formatar dinamicamente com base no conteúdo.
 
-2. **Posso exportar tabelas para outros formatos, como PDF ou Excel?**
-   - Sim, o Aspose.Slides suporta a exportação de apresentações e seus elementos em vários formatos usando métodos específicos fornecidos pela biblioteca.
+**Posso exportar tabelas para outros formatos, como PDF ou Excel?**  
+Sim, o Aspose.Slides suporta a exportação de apresentações e seus elementos em vários formatos usando métodos específicos fornecidos pela biblioteca.
 
-3. **E se minha mesa não estiver alinhada corretamente?**
-   - Verifique novamente as definições de largura das colunas e altura das linhas; certifique-se de que não há formas sobrepostas no seu slide.
+**E se minha mesa não estiver alinhada corretamente?**  
+Verifique novamente as definições de largura das colunas e altura das linhas; certifique-se de que não há formas sobrepostas no seu slide.
 
-4. **É possível mesclar células em uma tabela programaticamente?**
-   - Sim, você pode usar o `Merge` método disponível para objetos de célula no Aspose.Slides.
+**É possível mesclar células em uma tabela programaticamente?**  
+Sim, você pode usar o `Merge` método disponível para objetos de célula no Aspose.Slides.
 
-5. **Como lidar com grandes conjuntos de dados de forma eficiente ao preencher tabelas?**
-   - Otimize a recuperação e o processamento de dados por meio de operações em lote ou usando métodos assíncronos, se suportados.
+**Como lidar com grandes conjuntos de dados de forma eficiente ao preencher tabelas?**  
+Otimize a recuperação e o processamento de dados por meio de operações em lote ou usando métodos assíncronos, se suportados.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -141,20 +141,20 @@ Klaar om je presentaties professioneel te exporteren? Probeer het eens!
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn inhoud binnen het PDF-paginaformaat past?**
-   - Gebruik `slides.SlideSizeScaleType.ENSURE_FIT` bij het instellen van de diagrootte.
+**Hoe zorg ik ervoor dat mijn inhoud binnen het PDF-paginaformaat past?**  
+Gebruik `slides.SlideSizeScaleType.ENSURE_FIT` bij het instellen van de diagrootte.
 
-2. **Kan ik aangepaste paginaformaten instellen voor andere formaten dan A4 of Letter?**
-   - Ja, Aspose.Slides maakt aangepaste afmetingen mogelijk via `set_size()` met specifieke breedte- en hoogteparameters.
+**Kan ik aangepaste paginaformaten instellen voor andere formaten dan A4 of Letter?**  
+Ja, Aspose.Slides maakt aangepaste afmetingen mogelijk via `set_size()` met specifieke breedte- en hoogteparameters.
 
-3. **Welke resolutie is voldoende voor PDF-exporten?**
-   - Voor een afdrukkwaliteit van hoge kwaliteit wordt een resolutie van 600 DPI (dots per inch) aanbevolen.
+**Welke resolutie is voldoende voor PDF-exporten?**  
+Voor een afdrukkwaliteit van hoge kwaliteit wordt een resolutie van 600 DPI (dots per inch) aanbevolen.
 
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om grote bestanden op te splitsen of de resolutie van afbeeldingen te optimaliseren voordat u ze exporteert.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om grote bestanden op te splitsen of de resolutie van afbeeldingen te optimaliseren voordat u ze exporteert.
 
-5. **Waar kan ik aanvullende bronnen en ondersteuning voor Aspose.Slides vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) En [Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
+**Waar kan ik aanvullende bronnen en ondersteuning voor Aspose.Slides vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) En [Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 ## Bronnen
 

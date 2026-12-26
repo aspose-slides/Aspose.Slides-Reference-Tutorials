@@ -199,16 +199,20 @@ Siap untuk mencobanya? Amankan presentasi Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana saya dapat mengubah kata sandi enkripsi nanti?**
-   - Muat presentasi dan panggil `encrypt()` dengan kata sandi baru, lalu simpan lagi.
-2. **Bagaimana jika jalur direktori saya mengandung spasi?**
-   - Gunakan tanda kutip ganda di sekitar jalur dalam string Java untuk menangani spasi dengan benar.
-3. **Dapatkah saya mengintegrasikan kode ini ke aplikasi Java yang ada?**
-   - Ya, pastikan Anda telah menyiapkan Aspose.Slides dan menyertakan fitur-fitur ini sesuai kebutuhan.
-4. **Bagaimana cara mengelola beberapa presentasi dengan kata sandi yang berbeda?**
-   - Terapkan file konfigurasi atau presentasi pemetaan basis data ke kata sandinya masing-masing.
-5. **Apa persyaratan lisensi untuk penggunaan komersial?**
-   - Lisensi yang dibeli diperlukan untuk penggunaan komersial di luar batasan uji coba.
+**Bagaimana saya dapat mengubah kata sandi enkripsi nanti?**  
+Muat presentasi dan panggil `encrypt()` dengan kata sandi baru, lalu simpan lagi.
+
+**Bagaimana jika jalur direktori saya mengandung spasi?**  
+Gunakan tanda kutip ganda di sekitar jalur dalam string Java untuk menangani spasi dengan benar.
+
+**Dapatkah saya mengintegrasikan kode ini ke aplikasi Java yang ada?**  
+Ya, pastikan Anda telah menyiapkan Aspose.Slides dan menyertakan fitur-fitur ini sesuai kebutuhan.
+
+**Bagaimana cara mengelola beberapa presentasi dengan kata sandi yang berbeda?**  
+Terapkan file konfigurasi atau presentasi pemetaan basis data ke kata sandinya masing-masing.
+
+**Apa persyaratan lisensi untuk penggunaan komersial?**  
+Lisensi yang dibeli diperlukan untuk penggunaan komersial di luar batasan uji coba.
 
 ## Sumber daya
 

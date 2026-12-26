@@ -161,16 +161,21 @@ Implementing paragraph bullets with Aspose.Slides in Java is a straightforward p
 Ready to take your presentations to the next level? Try implementing these features today and see the difference they make!
 
 ## FAQ Section
-1. **How do I customize bullet symbols further in Aspose.Slides?**
-   - You can modify bullet characters, colors, and sizes using the available methods in the ParagraphFormat class.
-2. **Can I use numbered bullets for sublists?**
-   - Yes, you can create nested numbered lists by adding additional paragraphs with different styles or indent levels.
-3. **What if my presentation performance degrades over time?**
-   - Regularly dispose of Presentation objects and keep your Aspose.Slides library up to date for optimal performance.
-4. **Are there limitations on the number of slides I can create?**
-   - While Aspose.Slides supports a large number of slides, always consider system memory limits when working with extensive presentations.
-5. **How do I handle licensing issues?**
-   - For temporary access during evaluation, request a temporary license from Aspose's website. Purchase options are available for long-term use.
+
+**How do I customize bullet symbols further in Aspose.Slides?**  
+You can modify bullet characters, colors, and sizes using the available methods in the ParagraphFormat class.
+
+**Can I use numbered bullets for sublists?**  
+Yes, you can create nested numbered lists by adding additional paragraphs with different styles or indent levels.
+
+**What if my presentation performance degrades over time?**  
+Regularly dispose of Presentation objects and keep your Aspose.Slides library up to date for optimal performance.
+
+**Are there limitations on the number of slides I can create?**  
+While Aspose.Slides supports a large number of slides, always consider system memory limits when working with extensive presentations.
+
+**How do I handle licensing issues?**  
+For temporary access during evaluation, request a temporary license from Aspose's website. Purchase options are available for long-term use.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

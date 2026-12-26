@@ -99,16 +99,22 @@ Genom att följa den här guiden kan du effektivt komprimera bilder i PowerPoint
 Utforska fler funktioner i Aspose.Slides för att ytterligare förbättra dina presentationsfiler. Överväg att experimentera med olika bildformat eller automatisera komprimeringsprocessen för flera bilder.
 **Prova det**Börja komprimera bilder i dina presentationer idag genom att implementera den här lösningen!
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett bibliotek för att arbeta med PowerPoint-presentationer programmatiskt.
-2. **Kan jag komprimera alla bilder i en presentation samtidigt?**
-   - Ja, iterera genom alla bilder och bildrutor för att tillämpa komprimering.
-3. **Påverkar komprimering av en bild dess kvalitet avsevärt?**
-   - Det kan bli en viss kvalitetsminskning; välj en DPI som balanserar storlek och skärpa.
-4. **Är Aspose.Slides gratis att använda?**
-   - Du kan börja med en gratis provperiod, men alla funktioner kräver köp av licens.
-5. **Hur hanterar jag flera presentationer samtidigt?**
-   - Skriv skript som loopar igenom kataloger som innehåller dina PowerPoint-filer för batchbearbetning.
+
+**Vad är Aspose.Slides?**  
+Ett bibliotek för att arbeta med PowerPoint-presentationer programmatiskt.
+
+**Kan jag komprimera alla bilder i en presentation samtidigt?**  
+Ja, iterera genom alla bilder och bildrutor för att tillämpa komprimering.
+
+**Påverkar komprimering av en bild dess kvalitet avsevärt?**  
+Det kan bli en viss kvalitetsminskning; välj en DPI som balanserar storlek och skärpa.
+
+**Är Aspose.Slides gratis att använda?**  
+Du kan börja med en gratis provperiod, men alla funktioner kräver köp av licens.
+
+**Hur hanterar jag flera presentationer samtidigt?**  
+Skriv skript som loopar igenom kataloger som innehåller dina PowerPoint-filer för batchbearbetning.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/python-net/)

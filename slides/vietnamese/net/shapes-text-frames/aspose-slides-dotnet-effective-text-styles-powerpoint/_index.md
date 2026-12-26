@@ -157,20 +157,20 @@ Sẵn sàng đưa kỹ năng quản lý bài thuyết trình của bạn lên m�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác các bài thuyết trình PowerPoint trong môi trường .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác các bài thuyết trình PowerPoint trong môi trường .NET.
 
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời và sử dụng cơ chế lưu trữ đệm khi có thể.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời và sử dụng cơ chế lưu trữ đệm khi có thể.
 
-3. **Tôi có thể trích xuất kiểu văn bản từ tất cả các slide cùng một lúc không?**
-   - Có, hãy lặp lại qua từng hình dạng của slide để truy cập vào từng kiểu hiệu quả của chúng.
+**Tôi có thể trích xuất kiểu văn bản từ tất cả các slide cùng một lúc không?**  
+Có, hãy lặp lại qua từng hình dạng của slide để truy cập vào từng kiểu hiệu quả của chúng.
 
-4. **Có mất phí khi sử dụng Aspose.Slides cho .NET không?**
-   - Mặc dù có bản dùng thử miễn phí, nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc đăng ký giấy phép tạm thời.
+**Có mất phí khi sử dụng Aspose.Slides cho .NET không?**  
+Mặc dù có bản dùng thử miễn phí, nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc đăng ký giấy phép tạm thời.
 
-5. **Tôi có thể sửa đổi kiểu văn bản sau khi lấy chúng không?**
-   - Có, bạn có thể thiết lập các thuộc tính kiểu mới theo chương trình sau khi lấy dữ liệu, cho phép tùy chỉnh bản trình bày ngay lập tức.
+**Tôi có thể sửa đổi kiểu văn bản sau khi lấy chúng không?**  
+Có, bạn có thể thiết lập các thuộc tính kiểu mới theo chương trình sau khi lấy dữ liệu, cho phép tùy chỉnh bản trình bày ngay lập tức.
 
 ## Tài nguyên
 

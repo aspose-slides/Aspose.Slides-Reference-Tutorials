@@ -155,20 +155,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi lebih banyak fitur 
 
 ## Bagian FAQ
 
-1. **Apa itu objek OLE di PowerPoint?**
-   - Objek OLE (Object Linking and Embedding) memungkinkan Anda untuk menyematkan berbagai jenis file, seperti lembar Excel atau PDF, dalam slide PowerPoint.
+**Apa itu objek OLE di PowerPoint?**  
+Objek OLE (Object Linking and Embedding) memungkinkan Anda untuk menyematkan berbagai jenis file, seperti lembar Excel atau PDF, dalam slide PowerPoint.
 
-2. **Bagaimana cara memastikan kompatibilitas dengan versi PowerPoint yang lebih lama?**
-   - Uji file yang Anda ekstrak di berbagai versi PowerPoint untuk pemeriksaan kompatibilitas.
+**Bagaimana cara memastikan kompatibilitas dengan versi PowerPoint yang lebih lama?**  
+Uji file yang Anda ekstrak di berbagai versi PowerPoint untuk pemeriksaan kompatibilitas.
 
-3. **Bisakah Aspose.Slides mengekstrak tipe file lain selain objek OLE?**
-   - Ya, dapat menangani berbagai format multimedia dan dokumen yang tertanam dalam presentasi.
+**Bisakah Aspose.Slides mengekstrak tipe file lain selain objek OLE?**  
+Ya, dapat menangani berbagai format multimedia dan dokumen yang tertanam dalam presentasi.
 
-4. **Apa saja kesalahan umum saat mengekstrak data OLE?**
-   - Masalah umum termasuk kesalahan jalur file, penolakan izin, atau upaya untuk mentransmisikan bentuk non-OLE sebagai `OleObjectFrame`.
+**Apa saja kesalahan umum saat mengekstrak data OLE?**  
+Masalah umum termasuk kesalahan jalur file, penolakan izin, atau upaya untuk mentransmisikan bentuk non-OLE sebagai `OleObjectFrame`.
 
-5. **Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**
-   - Pertimbangkan untuk memproses slide secara bertahap dan mengelola penggunaan memori dengan hati-hati.
+**Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**  
+Pertimbangkan untuk memproses slide secara bertahap dan mengelola penggunaan memori dengan hati-hati.
 
 ## Sumber daya
 

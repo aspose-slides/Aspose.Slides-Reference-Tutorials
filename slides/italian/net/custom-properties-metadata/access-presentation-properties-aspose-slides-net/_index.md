@@ -134,16 +134,20 @@ Sentiti libero di provare a implementare questo approccio nel tuo prossimo proge
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori durante il caricamento delle proprietà?**
-   - Assicurarsi che il percorso del file sia corretto e che le opzioni di caricamento siano impostate correttamente.
-2. **Posso usare Aspose.Slides con altri framework .NET?**
-   - Sì, supporta più versioni di .NET Framework.
-3. **L'accesso ai metadati senza password è sicuro?**
-   - Questo metodo si concentra solo sulla lettura delle proprietà, senza compromettere la sicurezza dei file.
-4. **Quali vantaggi in termini di prestazioni offre questa funzionalità?**
-   - Riduce l'utilizzo della memoria caricando solo i dati minimi necessari per l'attività.
-5. **Come posso eliminare correttamente gli oggetti in Aspose.Slides?**
-   - Utilizzare il `Dispose` metodo o `using` dichiarazioni per liberare le risorse in modo efficiente.
+**Come gestisco gli errori durante il caricamento delle proprietà?**  
+Assicurarsi che il percorso del file sia corretto e che le opzioni di caricamento siano impostate correttamente.
+
+**Posso usare Aspose.Slides con altri framework .NET?**  
+Sì, supporta più versioni di .NET Framework.
+
+**L'accesso ai metadati senza password è sicuro?**  
+Questo metodo si concentra solo sulla lettura delle proprietà, senza compromettere la sicurezza dei file.
+
+**Quali vantaggi in termini di prestazioni offre questa funzionalità?**  
+Riduce l'utilizzo della memoria caricando solo i dati minimi necessari per l'attività.
+
+**Come posso eliminare correttamente gli oggetti in Aspose.Slides?**  
+Utilizzare il `Dispose` metodo o `using` dichiarazioni per liberare le risorse in modo efficiente.
 
 ## Risorse
 

@@ -155,20 +155,20 @@ Försök att implementera dessa tekniker för hantering av sidhuvud och sidfot i
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av PowerPoint-filer.
+**Vad är Aspose.Slides för Python?**  
+Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av PowerPoint-filer.
 
-2. **Kan jag enkelt hantera sidhuvuden och sidfot på flera bilder?**
-   - Ja, genom att använda inställningarna för huvudanteckningar kan du tillämpa ändringar på alla bilder samtidigt.
+**Kan jag enkelt hantera sidhuvuden och sidfot på flera bilder?**  
+Ja, genom att använda inställningarna för huvudanteckningar kan du tillämpa ändringar på alla bilder samtidigt.
 
-3. **Är det möjligt att ange anpassad text för enskilda bilder?**
-   - Absolut, varje bilds sidhuvud-/sidfotshanterare möjliggör unik anpassning.
+**Är det möjligt att ange anpassad text för enskilda bilder?**  
+Absolut, varje bilds sidhuvud-/sidfotshanterare möjliggör unik anpassning.
 
-4. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd pip-kommandot: `pip install aspose.slides`.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd pip-kommandot: `pip install aspose.slides`.
 
-5. **Kan jag använda Aspose.Slides utan licens?**
-   - Du kan börja med en gratis provperiod, men för att få alla funktioner rekommenderas det att skaffa en licens.
+**Kan jag använda Aspose.Slides utan licens?**  
+Du kan börja med en gratis provperiod, men för att få alla funktioner rekommenderas det att skaffa en licens.
 
 ## Resurser
 

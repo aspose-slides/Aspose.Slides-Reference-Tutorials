@@ -204,17 +204,17 @@ U zou nu over de kennis moeten beschikken om mappen aan te maken, vormen met ani
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek om PowerPoint-presentaties programmatisch te maken, wijzigen en beheren in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek om PowerPoint-presentaties programmatisch te maken, wijzigen en beheren in .NET-toepassingen.
 
-2. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de NuGet Package Manager met de opdracht `Install-Package Aspose.Slides`.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de NuGet Package Manager met de opdracht `Install-Package Aspose.Slides`.
 
-3. **Kan ik aangepaste animaties toevoegen met Aspose.Slides?**
-   - Ja, u kunt aangepaste animatiepaden definiëren en toepassen op vormen.
+**Kan ik aangepaste animaties toevoegen met Aspose.Slides?**  
+Ja, u kunt aangepaste animatiepaden definiëren en toepassen op vormen.
 
-4. **Heeft het toevoegen van animaties invloed op de prestaties?**
-   - Hoewel er wel enige impact is, kunt u de weergave soepel houden door het geheugengebruik te optimaliseren en animaties in dia's te minimaliseren.
+**Heeft het toevoegen van animaties invloed op de prestaties?**  
+Hoewel er wel enige impact is, kunt u de weergave soepel houden door het geheugengebruik te optimaliseren en animaties in dia's te minimaliseren.
 
-5. **Waar kan ik meer bronnen of ondersteuning voor Aspose.Slides vinden?**
-   - Bezoek de [Aspose communityforum](https://forum.aspose.com/c/slides/11) om vragen te stellen en ervaringen te delen met andere gebruikers.
+**Waar kan ik meer bronnen of ondersteuning voor Aspose.Slides vinden?**  
+Bezoek de [Aspose communityforum](https://forum.aspose.com/c/slides/11) om vragen te stellen en ervaringen te delen met andere gebruikers.

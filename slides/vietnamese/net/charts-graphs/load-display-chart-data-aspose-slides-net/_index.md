@@ -124,16 +124,21 @@ Thực hiện các biện pháp tốt nhất để quản lý bộ nhớ .NET nh
 Trong suốt hướng dẫn này, bạn đã học cách tải và hiển thị các điểm dữ liệu biểu đồ bằng cách sử dụng **Aspose.Slides cho .NET**. Bằng cách làm theo các bước này, bạn có thể thao tác hiệu quả các biểu đồ trình bày trong ứng dụng của mình. Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Slides, chẳng hạn như tạo bản trình bày từ đầu hoặc sửa đổi các bản trình bày hiện có.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý nhiều chuỗi trong một biểu đồ?**
-   - Lặp lại qua `chart.ChartData.Series` để truy cập vào từng loạt riêng lẻ.
-2. **Tôi có thể trích xuất điểm dữ liệu từ biểu đồ trên các trang chiếu khác nhau không?**
-   - Vâng, lặp lại `presentation.Slides` và lặp lại quá trình trích xuất biểu đồ cho từng trang chiếu.
-3. **Nếu bài thuyết trình của tôi không có biểu đồ thì sao?**
-   - Thực hiện kiểm tra để đảm bảo rằng các hình dạng được đúc `Chart` chỉ sử dụng các đối tượng khi thích hợp.
-4. **Làm thế nào để cập nhật giá trị điểm dữ liệu trong biểu đồ?**
-   - Truy cập mong muốn `IChartDataPoint` và sửa đổi nó `Value` tài sản theo đó.
-5. **Có cách nào để lưu lại những thay đổi vào bản trình bày không?**
-   - Vâng, sử dụng `presentation.Save()` phương pháp có định dạng mong muốn sau khi thực hiện sửa đổi.
+
+**Làm thế nào để xử lý nhiều chuỗi trong một biểu đồ?**  
+Lặp lại qua `chart.ChartData.Series` để truy cập vào từng loạt riêng lẻ.
+
+**Tôi có thể trích xuất điểm dữ liệu từ biểu đồ trên các trang chiếu khác nhau không?**  
+Vâng, lặp lại `presentation.Slides` và lặp lại quá trình trích xuất biểu đồ cho từng trang chiếu.
+
+**Nếu bài thuyết trình của tôi không có biểu đồ thì sao?**  
+Thực hiện kiểm tra để đảm bảo rằng các hình dạng được đúc `Chart` chỉ sử dụng các đối tượng khi thích hợp.
+
+**Làm thế nào để cập nhật giá trị điểm dữ liệu trong biểu đồ?**  
+Truy cập mong muốn `IChartDataPoint` và sửa đổi nó `Value` tài sản theo đó.
+
+**Có cách nào để lưu lại những thay đổi vào bản trình bày không?**  
+Vâng, sử dụng `presentation.Save()` phương pháp có định dạng mong muốn sau khi thực hiện sửa đổi.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

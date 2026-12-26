@@ -141,16 +141,21 @@ Je hebt nu geleerd hoe je PowerPoint-presentaties met grafieken met afgeronde ra
 Probeer deze technieken eens uit bij uw volgende presentatieproject!
 
 ## FAQ-sectie
-1. **Kan ik afgeronde randen toepassen op alle grafiektypen?**
-   - Ja, de `has_rounded_corners` Deze eigenschap is van toepassing op verschillende grafiektypen die door Aspose.Slides worden ondersteund.
-2. **Wat moet ik doen als mijn grafiek niet met afgeronde hoeken wordt weergegeven zoals verwacht?**
-   - Zorg ervoor dat u de lijnopmaak correct hebt ingesteld en dat uw Aspose.Slides-versie deze functie ondersteunt.
-3. **Hoe integreer ik Aspose.Slides in bestaande Python-projecten?**
-   - Installeer het via pip en importeer het in uw projectbestanden om de functies ervan te benutten.
-4. **Is er een licentie vereist voor het gebruik van Aspose.Slides in productie?**
-   - U kunt de bibliotheek in de proefmodus gebruiken, maar voor volledige functionaliteit zonder beperkingen wordt een aangeschafte of tijdelijke licentie aanbevolen.
-5. **Wat zijn de geavanceerde aanpassingsopties voor grafieken in Aspose.Slides?**
-   - Ontdek eigenschappen zoals `fill_format` En `line_format` voor diepere aanpassingen dan afgeronde randen.
+
+**Kan ik afgeronde randen toepassen op alle grafiektypen?**  
+Ja, de `has_rounded_corners` Deze eigenschap is van toepassing op verschillende grafiektypen die door Aspose.Slides worden ondersteund.
+
+**Wat moet ik doen als mijn grafiek niet met afgeronde hoeken wordt weergegeven zoals verwacht?**  
+Zorg ervoor dat u de lijnopmaak correct hebt ingesteld en dat uw Aspose.Slides-versie deze functie ondersteunt.
+
+**Hoe integreer ik Aspose.Slides in bestaande Python-projecten?**  
+Installeer het via pip en importeer het in uw projectbestanden om de functies ervan te benutten.
+
+**Is er een licentie vereist voor het gebruik van Aspose.Slides in productie?**  
+U kunt de bibliotheek in de proefmodus gebruiken, maar voor volledige functionaliteit zonder beperkingen wordt een aangeschafte of tijdelijke licentie aanbevolen.
+
+**Wat zijn de geavanceerde aanpassingsopties voor grafieken in Aspose.Slides?**  
+Ontdek eigenschappen zoals `fill_format` En `line_format` voor diepere aanpassingen dan afgeronde randen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

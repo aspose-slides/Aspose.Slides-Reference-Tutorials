@@ -119,16 +119,21 @@ Siguiendo este tutorial, aprendiste a administrar eficientemente las propiedades
 ¿Listo para tomar el control de la edición de tus presentaciones? ¡Sumérgete en esta potente herramienta y empieza a automatizar tu flujo de trabajo hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice el comando `pip install aspose.slides`.
-2. **¿Puedo modificar otras propiedades además del autor y el título?**
-   - Sí, Aspose.Slides le permite editar una amplia gama de propiedades del documento.
-3. **¿Qué pasa si mi presentación no se guarda después de realizar modificaciones?**
-   - Asegúrese de llamar `write_binded_presentation` con la ruta de archivo correcta.
-4. **¿Existen límites en el uso de la prueba gratuita?**
-   - La prueba gratuita puede tener limitaciones como marcas de agua o un número limitado de operaciones.
-5. **¿Cómo puedo contribuir a la documentación o al desarrollo de Aspose.Slides?**
-   - Visita sus [foro de soporte](https://forum.aspose.com/c/slides/11) Para obtener más información sobre cómo puede participar.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice el comando `pip install aspose.slides`.
+
+**¿Puedo modificar otras propiedades además del autor y el título?**  
+Sí, Aspose.Slides le permite editar una amplia gama de propiedades del documento.
+
+**¿Qué pasa si mi presentación no se guarda después de realizar modificaciones?**  
+Asegúrese de llamar `write_binded_presentation` con la ruta de archivo correcta.
+
+**¿Existen límites en el uso de la prueba gratuita?**  
+La prueba gratuita puede tener limitaciones como marcas de agua o un número limitado de operaciones.
+
+**¿Cómo puedo contribuir a la documentación o al desarrollo de Aspose.Slides?**  
+Visita sus [foro de soporte](https://forum.aspose.com/c/slides/11) Para obtener más información sobre cómo puede participar.
 
 ## Recursos
 - **Documentación**:Explore guías completas y referencias API en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).

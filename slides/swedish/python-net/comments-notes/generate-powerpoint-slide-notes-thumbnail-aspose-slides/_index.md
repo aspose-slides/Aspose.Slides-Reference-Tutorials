@@ -125,16 +125,21 @@ Nästa steg kan innefatta att utforska fler funktioner i Aspose.Slides eller int
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt och se hur det förbättrar din presentationshantering!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett robust bibliotek för att hantera PowerPoint-presentationer programmatiskt.
-2. **Hur anpassar jag miniatyrbildernas dimensioner?**
-   - Justera `desired_x` och `desired_y` i skalningsberäkningarna.
-3. **Kan det här skriptet hantera flera bilder samtidigt?**
-   - Ja, modifiera loopen för att iterera över alla bilder om det behövs.
-4. **Vilka är vanliga fel när man genererar miniatyrbilder?**
-   - Kontrollera filsökvägar, biblioteksversioner och minneshanteringsmetoder.
-5. **Hur felsöker jag skalningsproblem i min miniatyrbild?**
-   - Gå igenom dina skalberäkningar och se till att de matchar önskade utgångsdimensioner.
+
+**Vad är Aspose.Slides?**  
+Ett robust bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+
+**Hur anpassar jag miniatyrbildernas dimensioner?**  
+Justera `desired_x` och `desired_y` i skalningsberäkningarna.
+
+**Kan det här skriptet hantera flera bilder samtidigt?**  
+Ja, modifiera loopen för att iterera över alla bilder om det behövs.
+
+**Vilka är vanliga fel när man genererar miniatyrbilder?**  
+Kontrollera filsökvägar, biblioteksversioner och minneshanteringsmetoder.
+
+**Hur felsöker jag skalningsproblem i min miniatyrbild?**  
+Gå igenom dina skalberäkningar och se till att de matchar önskade utgångsdimensioner.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

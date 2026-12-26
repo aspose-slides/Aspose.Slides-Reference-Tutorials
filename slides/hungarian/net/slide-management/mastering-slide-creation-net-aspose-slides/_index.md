@@ -237,11 +237,12 @@ Most már megismerkedtél azzal, hogyan használhatod az Aspose.Slides for .NET 
 Készen állsz alkalmazni ezeket a technikákat a projektjeidben? Merülj el a további dokumentációkban, és próbáld ki a megoldás megvalósítását még ma!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Slides for .NET-et Linuxon?**  
-   Igen, az Aspose.Slides teljes mértékben kompatibilis a .NET Core-ral, így több platformon is használható, beleértve a Linuxot is.
 
-2. **Milyen rendszerkövetelmények vannak az Aspose.Slides for .NET használatához?**  
-   Győződjön meg arról, hogy a rendszerén telepítve van a .NET keretrendszer vagy a .NET Core támogatott verziója, valamint a Visual Studio vagy más C#-kompatibilis IDE.
+**Használhatom az Aspose.Slides for .NET-et Linuxon?**  
+Igen, az Aspose.Slides teljes mértékben kompatibilis a .NET Core-ral, így több platformon is használható, beleértve a Linuxot is.
 
-3. **Van támogatás más programozási nyelvekhez is a C#-on kívül?**  
-   Bár elsősorban C#-hoz készült, az Aspose.Slides más támogatott nyelveket, például a VB.NET-et használó projektekbe is integrálható.
+**Milyen rendszerkövetelmények vannak az Aspose.Slides for .NET használatához?**  
+Győződjön meg arról, hogy a rendszerén telepítve van a .NET keretrendszer vagy a .NET Core támogatott verziója, valamint a Visual Studio vagy más C#-kompatibilis IDE.
+
+**Van támogatás más programozási nyelvekhez is a C#-on kívül?**  
+Bár elsősorban C#-hoz készült, az Aspose.Slides más támogatott nyelveket, például a VB.NET-et használó projektekbe is integrálható.

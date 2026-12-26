@@ -176,20 +176,20 @@ Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen der Bibliot
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides Java?**
-   - Eine leistungsstarke Bibliothek zum Verwalten und Konvertieren von Präsentationen in Java-Anwendungen.
+**Was ist Aspose.Slides Java?**  
+Eine leistungsstarke Bibliothek zum Verwalten und Konvertieren von Präsentationen in Java-Anwendungen.
 
-2. **Wie richte ich eine kostenlose Testversion von Aspose.Slides ein?**
-   - Besuchen Sie die [Seite zur kostenlosen Testversion](https://releases.aspose.com/slides/java/) zum Herunterladen und Ausprobieren vor dem Kauf.
+**Wie richte ich eine kostenlose Testversion von Aspose.Slides ein?**  
+Besuchen Sie die [Seite zur kostenlosen Testversion](https://releases.aspose.com/slides/java/) zum Herunterladen und Ausprobieren vor dem Kauf.
 
-3. **Kann ich Aspose.Slides ohne Lizenz zu Testzwecken verwenden?**
-   - Ja, Sie können mit einer kostenlosen temporären Lizenz beginnen, die auf ihrer Site verfügbar ist.
+**Kann ich Aspose.Slides ohne Lizenz zu Testzwecken verwenden?**  
+Ja, Sie können mit einer kostenlosen temporären Lizenz beginnen, die auf ihrer Site verfügbar ist.
 
-4. **Welche Vorteile bietet die Verwendung von CAD Metered-Funktionen?**
-   - Sie ermöglichen Ihnen die effektive Verfolgung und Verwaltung der API-Nutzung und verhindern so unerwartete Kosten aufgrund des Datenverbrauchs.
+**Welche Vorteile bietet die Verwendung von CAD Metered-Funktionen?**  
+Sie ermöglichen Ihnen die effektive Verfolgung und Verwaltung der API-Nutzung und verhindern so unerwartete Kosten aufgrund des Datenverbrauchs.
 
-5. **Wo finde ich weitere Informationen zur Java-Dokumentation von Aspose.Slides?**
-   - Eine umfassende Dokumentation finden Sie unter [Aspose.Slides für Java](https://reference.aspose.com/slides/java/).
+**Wo finde ich weitere Informationen zur Java-Dokumentation von Aspose.Slides?**  
+Eine umfassende Dokumentation finden Sie unter [Aspose.Slides für Java](https://reference.aspose.com/slides/java/).
 
 ## Ressourcen
 

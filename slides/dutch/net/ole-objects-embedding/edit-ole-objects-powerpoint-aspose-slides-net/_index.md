@@ -180,16 +180,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u OLE-objecten in PowerPoint
 Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies van Aspose.Slides of het integreren van deze functionaliteiten in grotere automatiseringsworkflows.
 
 ## FAQ-sectie
-1. **Wat is een OLE-object?**
-   - Met een OLE-object kunt u objecten zoals Excel-spreadsheets in PowerPoint-dia's insluiten, waardoor interactieve en dynamische presentaties mogelijk worden.
-2. **Kan ik meerdere OLE-objecten in één presentatie bewerken?**
-   - Ja, u kunt door alle dia's en vormen heen lopen om elk ingesloten OLE-object te vinden en indien nodig aan te passen.
-3. **Wat als de ingesloten gegevens geen Excel-bestand zijn?**
-   - Aspose.Slides ondersteunt verschillende bestandstypen. Zorg ervoor dat u de juiste bibliotheek gebruikt (bijvoorbeeld Aspose.Words voor Word-documenten).
-4. **Hoe ga ik om met grote presentaties met veel OLE-objecten?**
-   - Optimaliseer het geheugengebruik en overweeg om in batches te verwerken om de applicatieprestaties te behouden.
-5. **Wordt er ondersteuning geboden voor andere PowerPoint-formaten?**
-   - Ja, Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX, PPTM en andere. Raadpleeg de documentatie voor meer informatie.
+
+**Wat is een OLE-object?**  
+Met een OLE-object kunt u objecten zoals Excel-spreadsheets in PowerPoint-dia's insluiten, waardoor interactieve en dynamische presentaties mogelijk worden.
+
+**Kan ik meerdere OLE-objecten in één presentatie bewerken?**  
+Ja, u kunt door alle dia's en vormen heen lopen om elk ingesloten OLE-object te vinden en indien nodig aan te passen.
+
+**Wat als de ingesloten gegevens geen Excel-bestand zijn?**  
+Aspose.Slides ondersteunt verschillende bestandstypen. Zorg ervoor dat u de juiste bibliotheek gebruikt (bijvoorbeeld Aspose.Words voor Word-documenten).
+
+**Hoe ga ik om met grote presentaties met veel OLE-objecten?**  
+Optimaliseer het geheugengebruik en overweeg om in batches te verwerken om de applicatieprestaties te behouden.
+
+**Wordt er ondersteuning geboden voor andere PowerPoint-formaten?**  
+Ja, Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX, PPTM en andere. Raadpleeg de documentatie voor meer informatie.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/net/)

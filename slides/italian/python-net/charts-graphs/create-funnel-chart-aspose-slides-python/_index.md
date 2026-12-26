@@ -157,16 +157,21 @@ Congratulazioni per aver creato un grafico a imbuto con Aspose.Slides per Python
 **Chiamata all'azione**: Prova a implementare questa soluzione nel tuo prossimo progetto di presentazione!
 
 ## Sezione FAQ
-1. **Posso creare grafici a imbuto per più diapositive?**
-   - Sì, puoi ripetere il processo di creazione del grafico su diapositive diverse, se necessario.
-2. **Come posso aggiornare i dati in modo dinamico?**
-   - Accedi e modifica le celle della cartella di lavoro prima di aggiungerle alla serie.
-3. **C'è un limite al numero di categorie?**
-   - Sebbene i limiti pratici dipendano dalla leggibilità della presentazione, Aspose.Slides supporta elenchi di categorie estesi.
-4. **Quali tipi di grafici sono disponibili in Aspose.Slides?**
-   - Aspose.Slides offre vari grafici come a barre, a linee, a torta e altro ancora. Controlla [Tipi di grafico di Aspose](https://reference.aspose.com/slides/python-net/).
-5. **Come gestisco gli errori durante la creazione del grafico?**
-   - Utilizzare i blocchi try-except per catturare ed eseguire il debug delle eccezioni in modo efficace.
+
+**Posso creare grafici a imbuto per più diapositive?**  
+Sì, puoi ripetere il processo di creazione del grafico su diapositive diverse, se necessario.
+
+**Come posso aggiornare i dati in modo dinamico?**  
+Accedi e modifica le celle della cartella di lavoro prima di aggiungerle alla serie.
+
+**C'è un limite al numero di categorie?**  
+Sebbene i limiti pratici dipendano dalla leggibilità della presentazione, Aspose.Slides supporta elenchi di categorie estesi.
+
+**Quali tipi di grafici sono disponibili in Aspose.Slides?**  
+Aspose.Slides offre vari grafici come a barre, a linee, a torta e altro ancora. Controlla [Tipi di grafico di Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Come gestisco gli errori durante la creazione del grafico?**  
+Utilizzare i blocchi try-except per catturare ed eseguire il debug delle eccezioni in modo efficace.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

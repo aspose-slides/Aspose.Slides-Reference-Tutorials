@@ -127,20 +127,20 @@ Bu eğitimde, Python için Aspose.Slides kullanarak bir grafik düzeninin nasıl
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` terminalinizde.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` terminalinizde.
 
-2. **Ücretsiz deneme sürümünü ticari amaçlarla kullanabilir miyim?**
-   - Ücretsiz deneme sürümü değerlendirme için uygundur ancak üretim ortamları için lisans gerekir.
+**Ücretsiz deneme sürümünü ticari amaçlarla kullanabilir miyim?**  
+Ücretsiz deneme sürümü değerlendirme için uygundur ancak üretim ortamları için lisans gerekir.
 
-3. **Hangi grafik türleri destekleniyor?**
-   - Aspose.Slides, kümelenmiş sütun, çubuk, çizgi ve pasta grafikleri dahil olmak üzere çeşitli grafik türlerini destekler.
+**Hangi grafik türleri destekleniyor?**  
+Aspose.Slides, kümelenmiş sütun, çubuk, çizgi ve pasta grafikleri dahil olmak üzere çeşitli grafik türlerini destekler.
 
-4. **Grafiklerimin görünümünü nasıl özelleştirebilirim?**
-   - Şu gibi özellikleri kullanın: `chart.chart_title.text_frame.text` başlıkları değiştirmek veya `chart.series[i].format.fill.fore_color` renkler için.
+**Grafiklerimin görünümünü nasıl özelleştirebilirim?**  
+Şu gibi özellikleri kullanın: `chart.chart_title.text_frame.text` başlıkları değiştirmek veya `chart.series[i].format.fill.fore_color` renkler için.
 
-5. **Daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
+**Daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

@@ -144,20 +144,20 @@ A következő lépések közé tartozik a különböző táblázatstílusokkal v
 
 ## GYIK szekció
 
-1. **Hogyan alkalmazhatok feltételes formázást a táblázat celláira?**
-   - A cikluslogikán belüli cellatulajdonságok és feltételek segítségével dinamikusan formázhatod a tartalmat.
+**Hogyan alkalmazhatok feltételes formázást a táblázat celláira?**  
+A cikluslogikán belüli cellatulajdonságok és feltételek segítségével dinamikusan formázhatod a tartalmat.
 
-2. **Exportálhatok táblázatokat más formátumokba, például PDF-be vagy Excelbe?**
-   - Igen, az Aspose.Slides támogatja a prezentációk és elemeik exportálását különböző formátumokba a könyvtár által biztosított specifikus metódusok használatával.
+**Exportálhatok táblázatokat más formátumokba, például PDF-be vagy Excelbe?**  
+Igen, az Aspose.Slides támogatja a prezentációk és elemeik exportálását különböző formátumokba a könyvtár által biztosított specifikus metódusok használatával.
 
-3. **Mi van, ha az asztalom nincs megfelelően beállítva?**
-   - Ellenőrizd az oszlopszélességek és sormagasságok definícióit; ügyelj arra, hogy ne legyenek átfedő alakzatok a dián.
+**Mi van, ha az asztalom nincs megfelelően beállítva?**  
+Ellenőrizd az oszlopszélességek és sormagasságok definícióit; ügyelj arra, hogy ne legyenek átfedő alakzatok a dián.
 
-4. **Lehetséges programozottan egyesíteni a táblázat celláit?**
-   - Igen, használhatod a `Merge` metódus, amely az Aspose.Slides cellaobjektumaihoz érhető el.
+**Lehetséges programozottan egyesíteni a táblázat celláit?**  
+Igen, használhatod a `Merge` metódus, amely az Aspose.Slides cellaobjektumaihoz érhető el.
 
-5. **Hogyan kezelhetem hatékonyan a nagy adathalmazokat a táblázatok feltöltésekor?**
-   - Optimalizálja az adatlekérés és -feldolgozás kötegelt műveletekkel vagy aszinkron metódusok használatával, ha támogatott.
+**Hogyan kezelhetem hatékonyan a nagy adathalmazokat a táblázatok feltöltésekor?**  
+Optimalizálja az adatlekérés és -feldolgozás kötegelt műveletekkel vagy aszinkron metódusok használatával, ha támogatott.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

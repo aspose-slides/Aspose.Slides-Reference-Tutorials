@@ -130,16 +130,21 @@ Você aprendeu a carregar uma apresentação usando o Aspose.Slides para Java, u
 **Chamada para ação:** Implemente essas etapas em seu projeto hoje mesmo e revolucione os recursos de manipulação de apresentações do seu aplicativo!
 
 ## Seção de perguntas frequentes
-1. **O Aspose.Slides pode lidar com arquivos grandes do PowerPoint?**
-   - Sim, mas garanta um gerenciamento eficiente de recursos para um desempenho ideal.
-2. **Existe uma maneira de carregar apenas slides específicos de uma apresentação?**
-   - Use o `getSlides()` método com indexação para acessar slides específicos.
-3. **Como resolvo problemas de caminho de arquivo no Aspose.Slides?**
-   - Verifique os caminhos dos diretórios e use caminhos absolutos para consistência entre ambientes.
-4. **O Aspose.Slides pode ser usado com soluções de armazenamento em nuvem?**
-   - Sim, integre-o com APIs de nuvem para gerenciar apresentações armazenadas remotamente.
-5. **Quais são as principais vantagens de usar o Aspose.Slides em vez de bibliotecas Java nativas?**
-   - Ele fornece um conjunto abrangente para gerenciamento de apresentações, além dos recursos básicos de manipulação de arquivos disponíveis em bibliotecas Java padrão.
+
+**O Aspose.Slides pode lidar com arquivos grandes do PowerPoint?**  
+Sim, mas garanta um gerenciamento eficiente de recursos para um desempenho ideal.
+
+**Existe uma maneira de carregar apenas slides específicos de uma apresentação?**  
+Use o `getSlides()` método com indexação para acessar slides específicos.
+
+**Como resolvo problemas de caminho de arquivo no Aspose.Slides?**  
+Verifique os caminhos dos diretórios e use caminhos absolutos para consistência entre ambientes.
+
+**O Aspose.Slides pode ser usado com soluções de armazenamento em nuvem?**  
+Sim, integre-o com APIs de nuvem para gerenciar apresentações armazenadas remotamente.
+
+**Quais são as principais vantagens de usar o Aspose.Slides em vez de bibliotecas Java nativas?**  
+Ele fornece um conjunto abrangente para gerenciamento de apresentações, além dos recursos básicos de manipulação de arquivos disponíveis em bibliotecas Java padrão.
 
 ## Recursos
 - **Documentação:** Guias abrangentes e referências de API em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).

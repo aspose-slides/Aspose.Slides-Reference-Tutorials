@@ -129,16 +129,20 @@ Miért ne próbálnád meg megvalósítani ezt a megoldást a következő prezen
 
 ## GYIK szekció
 
-1. **Mi a célja annak, hogy egy alakzatot díszítőelemként jelölünk meg?**
-   - Ez biztosítja, hogy a vizuális elemek ne zavarják a képernyőolvasókat, ezáltal javítva az akadálymentességet.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a képességeinek felfedezéséhez.
-3. **Hogyan biztosíthatom, hogy a prezentációm akadálymentes legyen?**
-   - Jelöld meg a nem létfontosságú alakzatokat dekorációsként, és teszteld a prezentációidat akadálymentesítési eszközökkel.
-4. **Mi van, ha a kimeneti útvonal nem létezik?**
-   - Győződjön meg arról, hogy a megadott könyvtár `outFilePath` létezik, vagy hozza létre mentés előtt.
-5. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő memóriakezelési technikákkal hatékonyan dolgozhatsz kiterjedt fájlokkal.
+**Mi a célja annak, hogy egy alakzatot díszítőelemként jelölünk meg?**  
+Ez biztosítja, hogy a vizuális elemek ne zavarják a képernyőolvasókat, ezáltal javítva az akadálymentességet.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet a képességeinek felfedezéséhez.
+
+**Hogyan biztosíthatom, hogy a prezentációm akadálymentes legyen?**  
+Jelöld meg a nem létfontosságú alakzatokat dekorációsként, és teszteld a prezentációidat akadálymentesítési eszközökkel.
+
+**Mi van, ha a kimeneti útvonal nem létezik?**  
+Győződjön meg arról, hogy a megadott könyvtár `outFilePath` létezik, vagy hozza létre mentés előtt.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő memóriakezelési technikákkal hatékonyan dolgozhatsz kiterjedt fájlokkal.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

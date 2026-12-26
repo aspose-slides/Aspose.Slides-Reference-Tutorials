@@ -142,16 +142,21 @@ Au cours de vos prochaines étapes, explorez davantage de fonctionnalités fourn
 ## Section FAQ
 
 Voici quelques questions courantes pour vous guider davantage :
-1. **Comment puis-je convertir plusieurs fichiers PPT à la fois ?**
-   - Utilisez une structure de boucle pour parcourir un répertoire de fichiers, en appliquant le processus de conversion à chacun d'eux.
-2. **Puis-je régler la qualité de sortie TIFF ?**
-   - Oui, explorez des paramètres supplémentaires dans `Export` méthodes pour affiner la qualité et la résolution de l'image.
-3. **Aspose.Slides est-il compatible avec les anciennes versions de .NET Framework ?**
-   - Consultez la matrice de compatibilité sur le site Web d'Aspose pour obtenir des détails sur la prise en charge spécifique du framework.
-4. **Que faire si je rencontre des problèmes de licence pendant le développement ?**
-   - Assurez-vous que votre licence d'essai ou temporaire est correctement appliquée à votre projet et consultez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
-5. **Comment puis-je convertir des fichiers PPTX avec du multimédia intégré en TIFF ?**
-   - Le processus de conversion gérera les éléments multimédias de base ; assurez-vous que tous les médias sont pris en charge dans le format TIFF.
+
+**Comment puis-je convertir plusieurs fichiers PPT à la fois ?**  
+Utilisez une structure de boucle pour parcourir un répertoire de fichiers, en appliquant le processus de conversion à chacun d'eux.
+
+**Puis-je régler la qualité de sortie TIFF ?**  
+Oui, explorez des paramètres supplémentaires dans `Export` méthodes pour affiner la qualité et la résolution de l'image.
+
+**Aspose.Slides est-il compatible avec les anciennes versions de .NET Framework ?**  
+Consultez la matrice de compatibilité sur le site Web d'Aspose pour obtenir des détails sur la prise en charge spécifique du framework.
+
+**Que faire si je rencontre des problèmes de licence pendant le développement ?**  
+Assurez-vous que votre licence d'essai ou temporaire est correctement appliquée à votre projet et consultez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+
+**Comment puis-je convertir des fichiers PPTX avec du multimédia intégré en TIFF ?**  
+Le processus de conversion gérera les éléments multimédias de base ; assurez-vous que tous les médias sont pris en charge dans le format TIFF.
 
 ## Ressources
 

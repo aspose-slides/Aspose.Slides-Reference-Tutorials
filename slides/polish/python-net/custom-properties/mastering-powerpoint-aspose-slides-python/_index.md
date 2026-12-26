@@ -100,16 +100,22 @@ tym samouczku dowiesz się, jak dodawać, pobierać i usuwać niestandardowe wł
 - Eksperymentuj, dodając różne typy niestandardowych właściwości, aby dopasować je do potrzeb swojego projektu.
 Zachęcamy do wypróbowania tych rozwiązań w kolejnym projekcie. Jeśli masz dalsze pytania, zapoznaj się z [Sekcja FAQ](#faq-section).
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby łatwo skonfigurować bibliotekę.
-2. **Czy właściwości niestandardowe mogą mieć dowolny typ danych?**
-   - Tak, program PowerPoint obsługuje szereg typów, w tym ciągi znaków, liczby całkowite i daty.
-3. **Co się stanie, jeśli spróbuję usunąć nieistniejącą nieruchomość?**
-   - Metoda ta zgłosi błąd; przed próbą usunięcia należy sprawdzić, czy właściwość istnieje.
-4. **Czy istnieje limit liczby niestandardowych właściwości, które można dodać?**
-   - Choć Aspose.Slides nie narzuca ścisłych ograniczeń, mogą pojawić się ograniczenia praktyczne związane z pamięcią systemu.
-5. **Jak zaktualizować istniejącą bibliotekę do nowszej wersji?**
-   - Używać `pip install --upgrade aspose.slides` aby zaktualizować do najnowszej wersji.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby łatwo skonfigurować bibliotekę.
+
+**Czy właściwości niestandardowe mogą mieć dowolny typ danych?**  
+Tak, program PowerPoint obsługuje szereg typów, w tym ciągi znaków, liczby całkowite i daty.
+
+**Co się stanie, jeśli spróbuję usunąć nieistniejącą nieruchomość?**  
+Metoda ta zgłosi błąd; przed próbą usunięcia należy sprawdzić, czy właściwość istnieje.
+
+**Czy istnieje limit liczby niestandardowych właściwości, które można dodać?**  
+Choć Aspose.Slides nie narzuca ścisłych ograniczeń, mogą pojawić się ograniczenia praktyczne związane z pamięcią systemu.
+
+**Jak zaktualizować istniejącą bibliotekę do nowszej wersji?**  
+Używać `pip install --upgrade aspose.slides` aby zaktualizować do najnowszej wersji.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides dla Pythona](https://releases.aspose.com/slides/python-net/)

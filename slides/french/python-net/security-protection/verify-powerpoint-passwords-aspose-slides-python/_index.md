@@ -123,16 +123,21 @@ Envisagez d'explorer les autres fonctionnalités d'Aspose.Slides, comme l'éditi
 Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et découvrez comment elle peut optimiser votre flux de travail !
 
 ## Section FAQ
-1. **Que faire si le fichier de présentation n'est pas trouvé ?**
-   - Assurez-vous que le chemin est correct et vérifiez les fautes de frappe ou les problèmes d’autorisations qui peuvent empêcher l’accès au fichier.
-2. **Puis-je utiliser Aspose.Slides avec d’autres bibliothèques Python ?**
-   - Oui ! Vous pouvez intégrer Aspose.Slides à diverses bibliothèques Python, telles que Pandas pour la manipulation de données ou Flask pour les applications web.
-3. **Comment gérer efficacement les fichiers PowerPoint volumineux ?**
-   - Optimisez l'utilisation de la mémoire en libérant rapidement les ressources et envisagez de traiter les fichiers en morceaux plus petits, si nécessaire.
-4. **Est-il possible d'automatiser les changements de mot de passe à l'aide d'Aspose.Slides ?**
-   - Oui, vous pouvez utiliser des méthodes supplémentaires fournies par la bibliothèque pour modifier les mots de passe par programmation après les avoir vérifiés.
-5. **Quelles sont les erreurs courantes avec la configuration Python d'Aspose.Slides ?**
-   - Les problèmes courants incluent des dépendances manquantes ou des chemins d'installation incorrects. Assurez-vous de suivre scrupuleusement toutes les étapes du guide d'installation.
+
+**Que faire si le fichier de présentation n'est pas trouvé ?**  
+Assurez-vous que le chemin est correct et vérifiez les fautes de frappe ou les problèmes d’autorisations qui peuvent empêcher l’accès au fichier.
+
+**Puis-je utiliser Aspose.Slides avec d’autres bibliothèques Python ?**  
+Oui ! Vous pouvez intégrer Aspose.Slides à diverses bibliothèques Python, telles que Pandas pour la manipulation de données ou Flask pour les applications web.
+
+**Comment gérer efficacement les fichiers PowerPoint volumineux ?**  
+Optimisez l'utilisation de la mémoire en libérant rapidement les ressources et envisagez de traiter les fichiers en morceaux plus petits, si nécessaire.
+
+**Est-il possible d'automatiser les changements de mot de passe à l'aide d'Aspose.Slides ?**  
+Oui, vous pouvez utiliser des méthodes supplémentaires fournies par la bibliothèque pour modifier les mots de passe par programmation après les avoir vérifiés.
+
+**Quelles sont les erreurs courantes avec la configuration Python d'Aspose.Slides ?**  
+Les problèmes courants incluent des dépendances manquantes ou des chemins d'installation incorrects. Assurez-vous de suivre scrupuleusement toutes les étapes du guide d'installation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

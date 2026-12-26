@@ -125,20 +125,20 @@ Bạn đã sẵn sàng thử chưa? Hãy khám phá các tài nguyên bên dư�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng bất kỳ phông chữ nào để chuyển đổi không?**
-   Có, miễn là phông chữ được cài đặt trên hệ thống của bạn hoặc có sẵn trong ngữ cảnh ứng dụng.
+**Tôi có thể sử dụng bất kỳ phông chữ nào để chuyển đổi không?**  
+Có, miễn là phông chữ được cài đặt trên hệ thống của bạn hoặc có sẵn trong ngữ cảnh ứng dụng.
 
-2. **Nếu mã HTML đã chuyển đổi của tôi không hiển thị đúng thì sao?**
-   Đảm bảo rằng tất cả phông chữ được nhúng đúng cách và đường dẫn đến tài nguyên là chính xác.
+**Nếu mã HTML đã chuyển đổi của tôi không hiển thị đúng thì sao?**  
+Đảm bảo rằng tất cả phông chữ được nhúng đúng cách và đường dẫn đến tài nguyên là chính xác.
 
-3. **Tôi phải xử lý các bài thuyết trình lớn trong quá trình chuyển đổi như thế nào?**
-   Hãy cân nhắc việc chia nhỏ các tệp lớn thành các phần nhỏ hơn để dễ quản lý việc chuyển đổi hơn.
+**Tôi phải xử lý các bài thuyết trình lớn trong quá trình chuyển đổi như thế nào?**  
+Hãy cân nhắc việc chia nhỏ các tệp lớn thành các phần nhỏ hơn để dễ quản lý việc chuyển đổi hơn.
 
-4. **Có thể tự động hóa quá trình này không?**
-   Hoàn toàn có thể! Bạn có thể lập trình quy trình chuyển đổi bằng khả năng tự động hóa của .NET.
+**Có thể tự động hóa quá trình này không?**  
+Hoàn toàn có thể! Bạn có thể lập trình quy trình chuyển đổi bằng khả năng tự động hóa của .NET.
 
-5. **Tôi có thể thay đổi phông chữ động dựa trên nội dung không?**
-   Có, nhưng bạn sẽ cần triển khai logic bổ sung để xử lý việc thay đổi phông chữ theo chương trình.
+**Tôi có thể thay đổi phông chữ động dựa trên nội dung không?**  
+Có, nhưng bạn sẽ cần triển khai logic bổ sung để xử lý việc thay đổi phông chữ theo chương trình.
 
 ## Tài nguyên
 

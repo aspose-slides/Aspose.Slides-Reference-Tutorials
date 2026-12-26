@@ -134,16 +134,21 @@ Ce guide explique comment ajouter du texte d'espace réservé personnalisé dans
 Essayez de mettre en œuvre ces solutions dans votre prochain projet de présentation !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint à l'aide de Python.
-2. **Comment puis-je démarrer avec Aspose.Slides ?**
-   - Commencez par l'installer via pip : `pip install aspose.slides`.
-3. **Puis-je ajouter du texte personnalisé à n’importe quel type d’espace réservé ?**
-   - Oui, vous pouvez cibler différents types d’espaces réservés comme les titres et les sous-titres.
-4. **Quelles sont les options de licence pour Aspose.Slides ?**
-   - Les options incluent un essai gratuit, des licences temporaires pour l’évaluation ou l’achat d’un abonnement pour une utilisation prolongée.
-5. **Comment gérer efficacement de grandes présentations en Python ?**
-   - Optimisez votre script en gérant soigneusement les ressources et en utilisant des pratiques de codage efficaces.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint à l'aide de Python.
+
+**Comment puis-je démarrer avec Aspose.Slides ?**  
+Commencez par l'installer via pip : `pip install aspose.slides`.
+
+**Puis-je ajouter du texte personnalisé à n’importe quel type d’espace réservé ?**  
+Oui, vous pouvez cibler différents types d’espaces réservés comme les titres et les sous-titres.
+
+**Quelles sont les options de licence pour Aspose.Slides ?**  
+Les options incluent un essai gratuit, des licences temporaires pour l’évaluation ou l’achat d’un abonnement pour une utilisation prolongée.
+
+**Comment gérer efficacement de grandes présentations en Python ?**  
+Optimisez votre script en gérant soigneusement les ressources et en utilisant des pratiques de codage efficaces.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -143,20 +143,21 @@ pres.save("YOUR_OUTPUT_DIRECTORY/Test_out.pptx", SaveFormat.Pptx);
 探索 Aspose.Slides 的更多功能，例如添加动画或自定义图表样式，以进一步增强您的演示文稿。
 
 ## 常见问题解答部分
-1. **如何获得 Aspose.Slides 的临时许可证？**
-   - 访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 并按照说明进行请求。
-   
-2. **此方法可以与其他图表类型一起使用吗？**
-   - 是的，您可以将类似的逻辑应用于 Aspose.Slides 支持的其他图表类型。
 
-3. **如果我的数据源不是 PowerPoint 文件怎么办？**
-   - 在应用这些方法之前，您可以先创建数据或将数据导入演示格式。
+**如何获得 Aspose.Slides 的临时许可证？**  
+访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 并按照说明进行请求。
 
-4. **是否支持 JDK 16 之前的 Java 版本？**
-   - 检查 [Aspose 文档](https://reference.aspose.com/slides/java/) 了解兼容性详细信息。
+**此方法可以与其他图表类型一起使用吗？**  
+是的，您可以将类似的逻辑应用于 Aspose.Slides 支持的其他图表类型。
 
-5. **如何解决 Aspose.Slides 的问题？**
-   - 咨询 [支持论坛](https://forum.aspose.com/c/slides/11) 或参考官方文档获取指导。
+**如果我的数据源不是 PowerPoint 文件怎么办？**  
+在应用这些方法之前，您可以先创建数据或将数据导入演示格式。
+
+**是否支持 JDK 16 之前的 Java 版本？**  
+检查 [Aspose 文档](https://reference.aspose.com/slides/java/) 了解兼容性详细信息。
+
+**如何解决 Aspose.Slides 的问题？**  
+咨询 [支持论坛](https://forum.aspose.com/c/slides/11) 或参考官方文档获取指导。
 
 ## 资源
 - 文档： [Aspose.Slides Java API参考](https://reference.aspose.com/slides/java/)

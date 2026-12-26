@@ -211,20 +211,21 @@ Sie wissen jetzt, wie Sie die **Legenden‑Schriftfarbe** und den **Diagramm‑L
 Bereit, Ihre Präsentationen zu verbessern? Implementieren Sie die obigen Schritte und sehen Sie den Unterschied sofort!
 
 ## FAQ‑Abschnitt
-1. **Wie ändere ich die Farbe des Textes eines Legenden‑Eintrags?**  
-   Verwenden Sie `getFillFormat().setFillType(FillType.Solid)` und anschließend `setSolidFillColor(Color.YOUR_COLOR)` im Textformat des Legenden‑Eintrags.
 
-2. **Kann ich diese Änderungen auf alle Legenden in einer Präsentation anwenden?**  
-   Ja – iterieren Sie über jede Folie, finden jedes Diagramm und aktualisieren dessen Legenden‑Einträge innerhalb einer Schleife.
+**Wie ändere ich die Farbe des Textes eines Legenden‑Eintrags?**  
+Verwenden Sie `getFillFormat().setFillType(FillType.Solid)` und anschließend `setSolidFillColor(Color.YOUR_COLOR)` im Textformat des Legenden‑Eintrags.
 
-3. **Ist es möglich, die Schriftgröße dynamisch basierend auf der Textlänge anzupassen?**  
-   Sie können die erforderliche Größe mit `TextFrame.getTextFrameFormat().getFontHeight()` berechnen und über `setFontHeight(double)` festlegen.
+**Kann ich diese Änderungen auf alle Legenden in einer Präsentation anwenden?**  
+Ja – iterieren Sie über jede Folie, finden jedes Diagramm und aktualisieren dessen Legenden‑Einträge innerhalb einer Schleife.
 
-4. **Was tun, wenn Probleme mit der Indexierung von Legenden‑Einträgen auftreten?**  
-   Überprüfen Sie, ob der von Ihnen verwendete Index mit der Reihenfolge der Datenreihen übereinstimmt; beachten Sie, dass Indizes bei Null beginnen.
+**Ist es möglich, die Schriftgröße dynamisch basierend auf der Textlänge anzupassen?**  
+Sie können die erforderliche Größe mit `TextFrame.getTextFrameFormat().getFontHeight()` berechnen und über `setFontHeight(double)` festlegen.
 
-5. **Wo finde ich weitere Aspose.Slides‑Beispiele?**  
-   Durchsuchen Sie die [Aspose Documentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und API‑Referenzen.
+**Was tun, wenn Probleme mit der Indexierung von Legenden‑Einträgen auftreten?**  
+Überprüfen Sie, ob der von Ihnen verwendete Index mit der Reihenfolge der Datenreihen übereinstimmt; beachten Sie, dass Indizes bei Null beginnen.
+
+**Wo finde ich weitere Aspose.Slides‑Beispiele?**  
+Durchsuchen Sie die [Aspose Documentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und API‑Referenzen.
 
 **Zusätzliche Fragen & Antworten**
 

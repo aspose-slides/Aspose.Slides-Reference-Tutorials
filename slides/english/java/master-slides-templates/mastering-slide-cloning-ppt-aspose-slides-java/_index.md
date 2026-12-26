@@ -111,16 +111,22 @@ When working with Aspose.Slides for Java, keep these tips in mind to optimize pe
 ## Conclusion
 In this tutorial, you've learned how to clone slides within a PowerPoint presentation using Aspose.Slides for Java. This powerful feature can save time and ensure consistency across presentations. To continue exploring what Aspose.Slides offers, consider diving into more advanced features like slide transitions or data-driven content generation.
 ## FAQ Section
-1. **What is the minimum JDK version required for Aspose.Slides?**
-   - JDK 16 or higher is recommended.
-2. **How do I resolve "ClassNotFoundException" when using Maven?**
-   - Ensure your `pom.xml` file includes the correct dependency and that you've reloaded your project dependencies.
-3. **Can I clone slides between different presentations?**
-   - Yes, you can use similar methods to achieve this by loading both presentations into separate objects.
-4. **What are some common performance issues with Aspose.Slides?**
-   - Memory leaks from not disposing of `Presentation` instances and excessive resource usage when handling large files.
-5. **How do I obtain a temporary license for Aspose.Slides?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+
+**What is the minimum JDK version required for Aspose.Slides?**  
+JDK 16 or higher is recommended.
+
+**How do I resolve "ClassNotFoundException" when using Maven?**  
+Ensure your `pom.xml` file includes the correct dependency and that you've reloaded your project dependencies.
+
+**Can I clone slides between different presentations?**  
+Yes, you can use similar methods to achieve this by loading both presentations into separate objects.
+
+**What are some common performance issues with Aspose.Slides?**  
+Memory leaks from not disposing of `Presentation` instances and excessive resource usage when handling large files.
+
+**How do I obtain a temporary license for Aspose.Slides?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+
 ## Resources
 - Documentation: [Aspose.Slides Java API Reference](https://reference.aspose.com/slides/java/)
 - Download: [Aspose.Slides for Java Releases](https://releases.aspose.com/slides/java/)

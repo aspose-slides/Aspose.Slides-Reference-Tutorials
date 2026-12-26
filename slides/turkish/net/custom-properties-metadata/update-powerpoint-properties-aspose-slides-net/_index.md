@@ -172,20 +172,20 @@ Aspose.Slides for .NET kullanarak PowerPoint özelliklerini etkili bir şekilde 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve genişletilmiş test için geçici lisans talebinde bulunabilirsiniz.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve genişletilmiş test için geçici lisans talebinde bulunabilirsiniz.
 
-2. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX, ODP ve daha fazlası dahil olmak üzere çeşitli sunum formatlarını destekler.
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX, ODP ve daha fazlası dahil olmak üzere çeşitli sunum formatlarını destekler.
 
-3. **Kodumdaki lisans hatalarını nasıl hallederim?**
-   - Kütüphanenin herhangi bir özelliğini kullanmadan önce lisans dosyanızın doğru şekilde referanslandırıldığından ve başlatıldığından emin olun.
+**Kodumdaki lisans hatalarını nasıl hallederim?**  
+Kütüphanenin herhangi bir özelliğini kullanmadan önce lisans dosyanızın doğru şekilde referanslandırıldığından ve başlatıldığından emin olun.
 
-4. **Aspose.Slides'ı diğer .NET uygulamalarıyla kullanabilir miyim?**
-   - Evet, .NET Core ve .NET 5/6 gibi çeşitli .NET ortamlarıyla uyumludur.
+**Aspose.Slides'ı diğer .NET uygulamalarıyla kullanabilir miyim?**  
+Evet, .NET Core ve .NET 5/6 gibi çeşitli .NET ortamlarıyla uyumludur.
 
-5. **Aspose.Slides hakkında daha detaylı dokümanları nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Slides hakkında daha detaylı dokümanları nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Daha fazlasını keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

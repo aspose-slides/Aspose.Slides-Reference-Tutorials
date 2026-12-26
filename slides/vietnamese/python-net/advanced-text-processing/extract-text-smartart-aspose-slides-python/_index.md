@@ -125,19 +125,19 @@ Bây giờ bạn đã thành thạo việc trích xuất văn bản từ các n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng `pip install aspose.slides` để tải xuống và cài đặt gói.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng `pip install aspose.slides` để tải xuống và cài đặt gói.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, với một số hạn chế khi sử dụng bản dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, với một số hạn chế khi sử dụng bản dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ.
 
-4. **Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ hiệu quả và đóng đối tượng kịp thời.
+**Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ hiệu quả và đóng đối tượng kịp thời.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và ví dụ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và ví dụ.
 
 Hãy bắt đầu hành trình với Aspose.Slides for Python ngay hôm nay và thay đổi cách bạn quản lý các bài thuyết trình PowerPoint theo chương trình!

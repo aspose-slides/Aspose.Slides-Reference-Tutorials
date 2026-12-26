@@ -161,20 +161,20 @@ Presentation presentation = new Presentation(Path.Combine(dataDir, "presentation
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리로, 자동화 및 사용자 정의를 위한 광범위한 기능을 제공합니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리로, 자동화 및 사용자 정의를 위한 광범위한 기능을 제공합니다.
 
-2. **프레젠테이션 로드 중에 이미지를 어떻게 바꾸나요?**
-   사용하세요 `IResourceLoadingCallback` 이미지 로딩 프로세스를 가로채고 사용자 정의하기 위한 인터페이스입니다.
+**프레젠테이션 로드 중에 이미지를 어떻게 바꾸나요?**  
+사용하세요 `IResourceLoadingCallback` 이미지 로딩 프로세스를 가로채고 사용자 정의하기 위한 인터페이스입니다.
 
-3. **Aspose.Slides를 대규모 프레젠테이션에 사용할 수 있나요?**
-   네, 하지만 메모리 사용량을 염두에 두고 이에 따라 리소스 처리를 최적화하세요.
+**Aspose.Slides를 대규모 프레젠테이션에 사용할 수 있나요?**  
+네, 하지만 메모리 사용량을 염두에 두고 이에 따라 리소스 처리를 최적화하세요.
 
-4. **Aspose.Slides는 어떤 이미지 형식을 지원합니까?**
-   JPEG, PNG, BMP, GIF 등 다양한 이미지 형식을 지원합니다.
+**Aspose.Slides는 어떤 이미지 형식을 지원합니까?**  
+JPEG, PNG, BMP, GIF 등 다양한 이미지 형식을 지원합니다.
 
-5. **누락된 리소스를 어떻게 원활하게 처리할 수 있나요?**
-   대체 옵션을 제공하거나 문제가 있는 리소스의 로딩을 전혀 건너뛰기 위해 사용자 정의 콜백을 구현합니다.
+**누락된 리소스를 어떻게 원활하게 처리할 수 있나요?**  
+대체 옵션을 제공하거나 문제가 있는 리소스의 로딩을 전혀 건너뛰기 위해 사용자 정의 콜백을 구현합니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)

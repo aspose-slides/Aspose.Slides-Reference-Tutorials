@@ -169,20 +169,20 @@ Has aprendido a agregar y validar diseños de gráficos con Aspose.Slides para .
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**  
-   Una potente biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación en aplicaciones .NET.
+**¿Qué es Aspose.Slides para .NET?**  
+Una potente biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación en aplicaciones .NET.
 
-2. **¿Puedo agregar otros tipos de gráficos usando este método?**  
-   ¡Sí! Reemplazar `ChartType.ClusteredColumn` con cualquier otro tipo de gráfico compatible como `Pie`, `Bar`, etc.
+**¿Puedo agregar otros tipos de gráficos usando este método?**  
+¡Sí! Reemplazar `ChartType.ClusteredColumn` con cualquier otro tipo de gráfico compatible como `Pie`, `Bar`, etc.
 
-3. **¿Es posible validar sólo partes específicas del diseño de un gráfico?**  
-   El `ValidateChartLayout()` El método verifica la coherencia de todo el diseño del gráfico, pero se puede implementar una validación personalizada accediendo a propiedades individuales.
+**¿Es posible validar sólo partes específicas del diseño de un gráfico?**  
+El `ValidateChartLayout()` El método verifica la coherencia de todo el diseño del gráfico, pero se puede implementar una validación personalizada accediendo a propiedades individuales.
 
-4. **¿Cómo manejo las excepciones al guardar presentaciones?**  
-   Utilice bloques try-catch alrededor de sus operaciones de guardado para manejar con elegancia cualquier posible problema de acceso o formato de archivo.
+**¿Cómo manejo las excepciones al guardar presentaciones?**  
+Utilice bloques try-catch alrededor de sus operaciones de guardado para manejar con elegancia cualquier posible problema de acceso o formato de archivo.
 
-5. **¿Dónde puedo encontrar más ejemplos y documentación?**  
-   Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para guías completas, referencias de API y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos y documentación?**  
+Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para guías completas, referencias de API y ejemplos de código.
 
 ## Recursos
 

@@ -116,16 +116,21 @@ pres.Save(fodpOutputPath, SaveFormat.Fodp);
 您現在掌握了使用 Aspose.Slides for .NET 在 FODP 和 PPTX 文件格式之間進行轉換的技能，從而增強了您在專案或組織內管理和分發演示文件的方式。探索 Aspose.Slides 的高級功能，深入了解其 [全面的文檔](https://reference.aspose.com/slides/net/)。如有疑問，請加入 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 尋求支援並與其他開發人員進行討論。
 
 ## 常見問題部分
-1. **Aspose.Slides for .NET 的系統需求是什麼？**
-   - 相容版本的 .NET Framework 或 .NET Core，以及 Visual Studio 2019 或更高版本。
-2. **我可以使用 Aspose.Slides 以批次模式轉換簡報嗎？**
-   - 是的，透過迭代應用程式中的多個檔案來自動化轉換過程。
-3. **如果我的 FODP 檔案無法打開，我該怎麼辦？**
-   - 確保檔案路徑正確並且您的許可證允許完整功能。
-4. **保存簡報之前可以修改它嗎？**
-   - 是的，Aspose.Slides 提供了編輯幻燈片、添加動畫等豐富的功能。
-5. **我如何開始自訂轉換？**
-   - 探索 [Aspose 文檔](https://reference.aspose.com/slides/net/) 了解進階轉換選項和自訂。
+
+**Aspose.Slides for .NET 的系統需求是什麼？**  
+相容版本的 .NET Framework 或 .NET Core，以及 Visual Studio 2019 或更高版本。
+
+**我可以使用 Aspose.Slides 以批次模式轉換簡報嗎？**  
+是的，透過迭代應用程式中的多個檔案來自動化轉換過程。
+
+**如果我的 FODP 檔案無法打開，我該怎麼辦？**  
+確保檔案路徑正確並且您的許可證允許完整功能。
+
+**保存簡報之前可以修改它嗎？**  
+是的，Aspose.Slides 提供了編輯幻燈片、添加動畫等豐富的功能。
+
+**我如何開始自訂轉換？**  
+探索 [Aspose 文檔](https://reference.aspose.com/slides/net/) 了解進階轉換選項和自訂。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/net/)

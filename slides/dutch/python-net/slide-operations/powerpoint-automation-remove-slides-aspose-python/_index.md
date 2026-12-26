@@ -113,16 +113,21 @@ Je zou nu een goed begrip moeten hebben van hoe je dia's kunt verwijderen met be
 **Oproep tot actie:** Implementeer deze oplossing in uw volgende project om het bewerken van PowerPoint te stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides Python?**
-   - Gebruik `pip install aspose.slides` om de bibliotheek aan uw omgeving toe te voegen.
-2. **Kan ik meerdere dia's tegelijk verwijderen?**
-   - Momenteel moet u bellen `remove_at()` voor elke dia afzonderlijk per index.
-3. **Wat moet ik doen als ik een niet-bestaande dia-index wil verwijderen?**
-   - Er treedt een foutmelding op. Zorg ervoor dat de indices binnen het bestaande bereik vallen.
-4. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) voor meer informatie.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**
-   - Bekijk de [officiële documentatie](https://reference.aspose.com/slides/python-net/).
+
+**Hoe installeer ik Aspose.Slides Python?**  
+Gebruik `pip install aspose.slides` om de bibliotheek aan uw omgeving toe te voegen.
+
+**Kan ik meerdere dia's tegelijk verwijderen?**  
+Momenteel moet u bellen `remove_at()` voor elke dia afzonderlijk per index.
+
+**Wat moet ik doen als ik een niet-bestaande dia-index wil verwijderen?**  
+Er treedt een foutmelding op. Zorg ervoor dat de indices binnen het bestaande bereik vallen.
+
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) voor meer informatie.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Slides?**  
+Bekijk de [officiële documentatie](https://reference.aspose.com/slides/python-net/).
 
 ## Bronnen
 - Documentatie: [Officiële Aspose.Slides-documenten](https://reference.aspose.com/slides/python-net/)

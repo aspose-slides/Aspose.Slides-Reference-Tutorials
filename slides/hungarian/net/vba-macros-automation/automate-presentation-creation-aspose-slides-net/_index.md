@@ -182,7 +182,9 @@ következő lépések közé tartozik a különböző sablonokkal és adatkészl
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a projektedben, és nézd meg, hogyan növeli a termelékenységet és a pontosságot!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak PowerPoint-bemutatókkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
-2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Látogatás [vásároljon az aspose.com oldalon](https://purchase.aspose.com/buy) ha további információt szeretne kapni a próbalicenc megvásárlásáról vagy igényléséről.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak PowerPoint-bemutatókkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
+
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Látogatás [vásároljon az aspose.com oldalon](https://purchase.aspose.com/buy) ha további információt szeretne kapni a próbalicenc megvásárlásáról vagy igényléséről.

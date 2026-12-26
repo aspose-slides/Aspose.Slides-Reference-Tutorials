@@ -163,16 +163,20 @@ Gotowy, aby zacząć tworzyć SVG z prezentacji? Zanurz się i odkryj potężne 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu CLI, jak opisano powyżej.
-2. **Czy mogę przekonwertować inne slajdy niż pierwszy?**
-   - Tak, uzyskaj dostęp do dowolnego slajdu za pomocą `pres.Slides[index]` Gdzie `index` jest pozycją żądanego slajdu.
-3. **Jakie formaty plików wejściowych i wyjściowych obsługuje Aspose.Slides?**
-   - Obsługuje różne formaty prezentacji, takie jak PPT, PPTX i inne.
-4. **Czy korzystanie z Aspose.Slides dla .NET wiąże się z kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, z możliwością zakupu licencji tymczasowej lub pełnej, w zależności od potrzeb.
-5. **O jakich kwestiach wydajnościowych należy pamiętać, pracując nad dużymi prezentacjami?**
-   - Zoptymalizuj wykorzystanie pamięci i rozważ zastosowanie przetwarzania wsadowego w celu zwiększenia wydajności.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj Menedżera pakietów NuGet lub interfejsu CLI, jak opisano powyżej.
+
+**Czy mogę przekonwertować inne slajdy niż pierwszy?**  
+Tak, uzyskaj dostęp do dowolnego slajdu za pomocą `pres.Slides[index]` Gdzie `index` jest pozycją żądanego slajdu.
+
+**Jakie formaty plików wejściowych i wyjściowych obsługuje Aspose.Slides?**  
+Obsługuje różne formaty prezentacji, takie jak PPT, PPTX i inne.
+
+**Czy korzystanie z Aspose.Slides dla .NET wiąże się z kosztami?**  
+Dostępna jest bezpłatna wersja próbna, z możliwością zakupu licencji tymczasowej lub pełnej, w zależności od potrzeb.
+
+**O jakich kwestiach wydajnościowych należy pamiętać, pracując nad dużymi prezentacjami?**  
+Zoptymalizuj wykorzystanie pamięci i rozważ zastosowanie przetwarzania wsadowego w celu zwiększenia wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

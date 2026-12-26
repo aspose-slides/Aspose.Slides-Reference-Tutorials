@@ -119,16 +119,21 @@ Les prochaines étapes incluent l'exploration d'autres types de graphiques et de
 **Appel à l'action :** Essayez de mettre en œuvre ces techniques dans votre prochain projet pour rationaliser votre processus de création de présentation !
 
 ## Section FAQ
-1. **Puis-je ajouter plusieurs graphiques sur une seule diapositive ?**
-   - Oui, vous pouvez ajouter plusieurs instances de graphique en utilisant des méthodes similaires pour les positionner selon vos besoins.
-2. **Aspose.Slides est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge .NET Framework et .NET Core. Consultez toujours les notes de compatibilité dans la documentation.
-3. **Comment puis-je changer les types de graphiques ?**
-   - Utiliser différents `ChartType` des énumérations comme `Bar`, `Line`, ou `Pie`.
-4. **Que faire si mon fichier de présentation est trop volumineux ?**
-   - Optimisez en réduisant le nombre de diapositives, en utilisant moins de graphiques et en garantissant une utilisation efficace de la mémoire.
-5. **Aspose.Slides peut-il gérer des fichiers PowerPoint complexes ?**
-   - Oui, il prend en charge des fonctionnalités avancées telles que les animations, les transitions et les éléments multimédias.
+
+**Puis-je ajouter plusieurs graphiques sur une seule diapositive ?**  
+Oui, vous pouvez ajouter plusieurs instances de graphique en utilisant des méthodes similaires pour les positionner selon vos besoins.
+
+**Aspose.Slides est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge .NET Framework et .NET Core. Consultez toujours les notes de compatibilité dans la documentation.
+
+**Comment puis-je changer les types de graphiques ?**  
+Utiliser différents `ChartType` des énumérations comme `Bar`, `Line`, ou `Pie`.
+
+**Que faire si mon fichier de présentation est trop volumineux ?**  
+Optimisez en réduisant le nombre de diapositives, en utilisant moins de graphiques et en garantissant une utilisation efficace de la mémoire.
+
+**Aspose.Slides peut-il gérer des fichiers PowerPoint complexes ?**  
+Oui, il prend en charge des fonctionnalités avancées telles que les animations, les transitions et les éléments multimédias.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

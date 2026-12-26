@@ -140,16 +140,20 @@ Um die Erkundung fortzusetzen, können Sie mit verschiedenen Einstellungen exper
 
 ## FAQ-Bereich
 
-1. **Wie lege ich mehrere Berechtigungen für ein PDF fest?**
-   - Kombinieren Sie Berechtigungen mit dem bitweisen ODER-Operator, wie im Lernprogramm gezeigt.
-2. **Kann ich das Passwort nach dem Festlegen ändern?**
-   - Ja, Sie können neu konfigurieren `PdfOptions` und mit einem neuen Passwort erneut speichern.
-3. **Was passiert, wenn ich das Präsentationsobjekt nicht entsorge?**
-   - Dies kann zu Speicherlecks führen. Verwenden Sie zur Ressourcenbereinigung immer einen Try-Finally-Block.
-4. **Ist Aspose.Slides mit allen Java-Versionen kompatibel?**
-   - Es wird empfohlen, Java 8 oder neuer zu verwenden. Stellen Sie jedoch die Kompatibilität sicher, indem Sie die offizielle Dokumentation prüfen.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Codebeispiele.
+**Wie lege ich mehrere Berechtigungen für ein PDF fest?**  
+Kombinieren Sie Berechtigungen mit dem bitweisen ODER-Operator, wie im Lernprogramm gezeigt.
+
+**Kann ich das Passwort nach dem Festlegen ändern?**  
+Ja, Sie können neu konfigurieren `PdfOptions` und mit einem neuen Passwort erneut speichern.
+
+**Was passiert, wenn ich das Präsentationsobjekt nicht entsorge?**  
+Dies kann zu Speicherlecks führen. Verwenden Sie zur Ressourcenbereinigung immer einen Try-Finally-Block.
+
+**Ist Aspose.Slides mit allen Java-Versionen kompatibel?**  
+Es wird empfohlen, Java 8 oder neuer zu verwenden. Stellen Sie jedoch die Kompatibilität sicher, indem Sie die offizielle Dokumentation prüfen.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

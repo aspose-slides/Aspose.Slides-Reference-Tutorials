@@ -134,20 +134,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w swoim kolej
 
 ## Sekcja FAQ
 
-1. **Co robi `GetLinesCount()` Do?**
-   - Zwraca liczbę wierszy w akapicie na podstawie bieżącego rozmiaru ramki tekstowej i formatowania.
+**Co robi `GetLinesCount()` Do?**  
+Zwraca liczbę wierszy w akapicie na podstawie bieżącego rozmiaru ramki tekstowej i formatowania.
 
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami.
 
-3. **Jak zmienić wymiary slajdu?**
-   - Dostosuj szerokość i wysokość kształtu lub obiektów slajdu w prezentacji.
+**Jak zmienić wymiary slajdu?**  
+Dostosuj szerokość i wysokość kształtu lub obiektów slajdu w prezentacji.
 
-4. **Co zrobić, jeśli liczba wierszy jest nieprawidłowa?**
-   - Sprawdź formatowanie tekstu, takie jak rozmiar czcionki i odstępy między akapitami, ponieważ mogą one mieć wpływ na sposób obliczania wierszy.
+**Co zrobić, jeśli liczba wierszy jest nieprawidłowa?**  
+Sprawdź formatowanie tekstu, takie jak rozmiar czcionki i odstępy między akapitami, ponieważ mogą one mieć wpływ na sposób obliczania wierszy.
 
-5. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje szeroką gamę środowisk .NET, w tym .NET Core i .NET 5+.
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje szeroką gamę środowisk .NET, w tym .NET Core i .NET 5+.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

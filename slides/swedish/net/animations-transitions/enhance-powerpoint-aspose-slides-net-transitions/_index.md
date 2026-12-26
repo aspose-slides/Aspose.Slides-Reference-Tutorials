@@ -165,20 +165,20 @@ Redo att höja din presentationsförmåga? Försök att implementera dessa över
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides .NET till?**
-   - Det är ett bibliotek som låter utvecklare skapa, redigera och konvertera PowerPoint-presentationer i .NET-applikationer.
+**Vad används Aspose.Slides .NET till?**  
+Det är ett bibliotek som låter utvecklare skapa, redigera och konvertera PowerPoint-presentationer i .NET-applikationer.
 
-2. **Hur kan jag installera Aspose.Slides .NET?**
-   - Du kan lägga till den via .NET CLI eller NuGet Package Manager som visas ovan.
+**Hur kan jag installera Aspose.Slides .NET?**  
+Du kan lägga till den via .NET CLI eller NuGet Package Manager som visas ovan.
 
-3. **Kan jag tillämpa övergångar på alla bilder samtidigt?**
-   - Ja, du kan loopa igenom alla bilder och tillämpa önskade övergångar programmatiskt.
+**Kan jag tillämpa övergångar på alla bilder samtidigt?**  
+Ja, du kan loopa igenom alla bilder och tillämpa önskade övergångar programmatiskt.
 
-4. **Vilka är några vanliga problem med bildövergångar?**
-   - Vanliga problem inkluderar felaktiga sökvägar, brist på skrivbehörighet eller inkompatibla övergångstyper för vissa bilder.
+**Vilka är några vanliga problem med bildövergångar?**  
+Vanliga problem inkluderar felaktiga sökvägar, brist på skrivbehörighet eller inkompatibla övergångstyper för vissa bilder.
 
-5. **Hur får jag en gratis testlicens för Aspose.Slides?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
+**Hur får jag en gratis testlicens för Aspose.Slides?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

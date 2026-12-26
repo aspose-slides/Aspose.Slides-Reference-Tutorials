@@ -179,16 +179,20 @@ Khám phá các thao tác biểu đồ nâng cao hơn hoặc các chức năng k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm thư viện vào môi trường của bạn.
-2. **Tôi có thể xoay văn bản ở bất kỳ định dạng trình bày nào không?**
-   - Có, Aspose.Slides hỗ trợ cả định dạng PPT và PPTX.
-3. **Nếu văn bản xoay của tôi chồng lên các thành phần khác thì sao?**
-   - Điều chỉnh vị trí hoặc kích thước của khung biểu đồ/văn bản để tránh chồng chéo.
-4. **Có giới hạn nào về số lần tôi có thể xoay văn bản không?**
-   - Việc xoay văn bản có tính linh hoạt nhưng vẫn đảm bảo khả năng đọc để có kết quả tốt nhất.
-5. **Tôi có thể áp dụng điều này vào các dự án thực tế như thế nào?**
-   - Tích hợp Aspose.Slides vào các ứng dụng yêu cầu tạo hoặc chỉnh sửa bản trình bày tự động.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm thư viện vào môi trường của bạn.
+
+**Tôi có thể xoay văn bản ở bất kỳ định dạng trình bày nào không?**  
+Có, Aspose.Slides hỗ trợ cả định dạng PPT và PPTX.
+
+**Nếu văn bản xoay của tôi chồng lên các thành phần khác thì sao?**  
+Điều chỉnh vị trí hoặc kích thước của khung biểu đồ/văn bản để tránh chồng chéo.
+
+**Có giới hạn nào về số lần tôi có thể xoay văn bản không?**  
+Việc xoay văn bản có tính linh hoạt nhưng vẫn đảm bảo khả năng đọc để có kết quả tốt nhất.
+
+**Tôi có thể áp dụng điều này vào các dự án thực tế như thế nào?**  
+Tích hợp Aspose.Slides vào các ứng dụng yêu cầu tạo hoặc chỉnh sửa bản trình bày tự động.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

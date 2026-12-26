@@ -189,16 +189,20 @@ N'hésitez pas à appliquer ces techniques dans vos projets et voyez comment ell
 
 ## Section FAQ
 
-1. **Comment mettre à jour l'URL d'un lien hypertexte après l'avoir défini ?**
-   - Accédez à nouveau à la partie et modifiez la `HyperlinkClick` propriété.
-2. **Puis-je ajouter des hyperliens à des éléments non textuels dans Aspose.Slides ?**
-   - Actuellement, les hyperliens sont principalement pris en charge pour les cadres de texte.
-3. **Que se passe-t-il si j'essaie de supprimer une diapositive qui n'existe pas ?**
-   - L'opération est ignorée sans erreur ; assurez-vous que vos vérifications d'index sont exactes.
-4. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Slides, comme le streaming.
-5. **Existe-t-il une limite au nombre de diapositives ou d’hyperliens dans une présentation ?**
-   - En général, il n'existe pas de limites strictes, mais les performances peuvent se dégrader avec des présentations excessivement grandes.
+**Comment mettre à jour l'URL d'un lien hypertexte après l'avoir défini ?**  
+Accédez à nouveau à la partie et modifiez la `HyperlinkClick` propriété.
+
+**Puis-je ajouter des hyperliens à des éléments non textuels dans Aspose.Slides ?**  
+Actuellement, les hyperliens sont principalement pris en charge pour les cadres de texte.
+
+**Que se passe-t-il si j'essaie de supprimer une diapositive qui n'existe pas ?**  
+L'opération est ignorée sans erreur ; assurez-vous que vos vérifications d'index sont exactes.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Slides, comme le streaming.
+
+**Existe-t-il une limite au nombre de diapositives ou d’hyperliens dans une présentation ?**  
+En général, il n'existe pas de limites strictes, mais les performances peuvent se dégrader avec des présentations excessivement grandes.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

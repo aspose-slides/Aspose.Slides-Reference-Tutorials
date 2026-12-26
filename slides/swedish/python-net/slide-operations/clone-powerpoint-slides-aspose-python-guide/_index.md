@@ -145,16 +145,20 @@ Grattis! Du har lärt dig hur man klonar en bild från en presentation och infog
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek för att hantera PowerPoint-filer programmatiskt i Python.
-2. **Hur hanterar jag licensiering för Aspose.Slides?**
-   - Börja med en gratis provperiod, begär en tillfällig licens eller köp en baserat på dina behov.
-3. **Kan jag klona flera bilder samtidigt?**
-   - Ja, iterera genom bildsamlingen och använd `insert_clone` för varje önskad bild.
-4. **Vad händer om min klonade bild inte visas på den förväntade positionen?**
-   - Kontrollera att du använder nollbaserad indexering när du anger positioner.
-5. **Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**
-   - Ja, den stöder ett brett utbud av PowerPoint-format.
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek för att hantera PowerPoint-filer programmatiskt i Python.
+
+**Hur hanterar jag licensiering för Aspose.Slides?**  
+Börja med en gratis provperiod, begär en tillfällig licens eller köp en baserat på dina behov.
+
+**Kan jag klona flera bilder samtidigt?**  
+Ja, iterera genom bildsamlingen och använd `insert_clone` för varje önskad bild.
+
+**Vad händer om min klonade bild inte visas på den förväntade positionen?**  
+Kontrollera att du använder nollbaserad indexering när du anger positioner.
+
+**Är Aspose.Slides kompatibelt med alla versioner av PowerPoint?**  
+Ja, den stöder ett brett utbud av PowerPoint-format.
 
 ## Resurser
 

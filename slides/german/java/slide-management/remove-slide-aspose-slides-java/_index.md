@@ -147,16 +147,21 @@ Wir haben untersucht, wie man eine Folie anhand ihrer Referenz mit Aspose.Slides
 Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen von Aspose.Slides oder die Integration dieser Lösung in größere Projekte. Implementieren Sie dies in Ihren eigenen Anwendungen und entdecken Sie, wie es die Effizienz steigern kann!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Java?**
-   - Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von Präsentationen.
-2. **Wie gehe ich mit Ausnahmen beim Entfernen von Folien um?**
-   - Verwenden Sie Try-Catch-Finally-Blöcke, um Ressourcen effektiv zu verwalten.
-3. **Kann ich mehrere Folien gleichzeitig entfernen?**
-   - Ja, durchlaufen Sie die Foliensammlung und entfernen Sie sie nach Bedarf.
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Es bietet eine kostenlose Testversion zu Evaluierungszwecken; Lizenzen können erworben werden.
-5. **Welche Formate unterstützt Aspose.Slides?**
-   - Unterstützt PPT, PPTX, PDF und mehr und ist daher vielseitig für verschiedene Anwendungen geeignet.
+
+**Was ist Aspose.Slides für Java?**  
+Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von Präsentationen.
+
+**Wie gehe ich mit Ausnahmen beim Entfernen von Folien um?**  
+Verwenden Sie Try-Catch-Finally-Blöcke, um Ressourcen effektiv zu verwalten.
+
+**Kann ich mehrere Folien gleichzeitig entfernen?**  
+Ja, durchlaufen Sie die Foliensammlung und entfernen Sie sie nach Bedarf.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Es bietet eine kostenlose Testversion zu Evaluierungszwecken; Lizenzen können erworben werden.
+
+**Welche Formate unterstützt Aspose.Slides?**  
+Unterstützt PPT, PPTX, PDF und mehr und ist daher vielseitig für verschiedene Anwendungen geeignet.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

@@ -125,16 +125,20 @@ Fontold meg az Aspose.Slides további funkcióinak felfedezését, mint példáu
 
 ## GYIK szekció
 
-1. **Importálhatok több PDF-fájlt egyetlen PowerPoint-bemutatóba?**
-   - Igen, hívhatsz `add_from_pdf` többször is különböző PDF fájlokhoz.
-2. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et és a PDF-et is a bemeneti/kimeneti műveletekhez.
-3. **Szükséges fizetős licenc az Aspose.Slides Python használatához?**
-   - Ingyenes próbaverzió érhető el, de a fizetős verzió több funkciót és támogatást kínál.
-4. **Hogyan oldhatom meg az importálási hibákat?**
-   - Ellenőrizd a fájlelérési utakat, győződj meg róla, hogy a PDF-ek nincsenek jelszóval védve, és hogy az Aspose.Slides megfelelően van-e telepítve.
-5. **Integrálható ez a funkció más Python könyvtárakkal vagy alkalmazásokkal?**
-   - Igen, az Aspose.Slides könnyen integrálható nagyobb munkafolyamatokba az átfogó API-jának segítségével.
+**Importálhatok több PDF-fájlt egyetlen PowerPoint-bemutatóba?**  
+Igen, hívhatsz `add_from_pdf` többször is különböző PDF fájlokhoz.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et és a PDF-et is a bemeneti/kimeneti műveletekhez.
+
+**Szükséges fizetős licenc az Aspose.Slides Python használatához?**  
+Ingyenes próbaverzió érhető el, de a fizetős verzió több funkciót és támogatást kínál.
+
+**Hogyan oldhatom meg az importálási hibákat?**  
+Ellenőrizd a fájlelérési utakat, győződj meg róla, hogy a PDF-ek nincsenek jelszóval védve, és hogy az Aspose.Slides megfelelően van-e telepítve.
+
+**Integrálható ez a funkció más Python könyvtárakkal vagy alkalmazásokkal?**  
+Igen, az Aspose.Slides könnyen integrálható nagyobb munkafolyamatokba az átfogó API-jának segítségével.
 
 ## Erőforrás
 

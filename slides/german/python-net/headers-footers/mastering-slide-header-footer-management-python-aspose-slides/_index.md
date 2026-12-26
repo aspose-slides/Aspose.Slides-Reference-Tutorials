@@ -173,5 +173,6 @@ In diesem Tutorial haben wir untersucht, wie Aspose.Slides für Python die Kopf-
 Experimentieren Sie mit weiteren Funktionen von Aspose.Slides, um Ihre Präsentationen weiter anzupassen. Integrieren Sie es in Ihre bestehenden Workflows oder Projekte für ein automatisierteres und effizienteres Präsentationsmanagement.
 
 ## FAQ-Bereich (H2)
-1. **Wie lege ich einen benutzerdefinierten Fußzeilentext fest?**
-   - Verwenden Sie die `set_footer_and_child_footers_text` Methode mit Ihrem gewünschten Text als Parameter.
+
+**Wie lege ich einen benutzerdefinierten Fußzeilentext fest?**  
+Verwenden Sie die `set_footer_and_child_footers_text` Methode mit Ihrem gewünschten Text als Parameter.

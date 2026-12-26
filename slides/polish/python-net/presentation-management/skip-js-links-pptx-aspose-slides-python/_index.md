@@ -115,16 +115,21 @@ Omówiliśmy, jak pominąć linki JavaScript w eksportach PowerPoint za pomocą 
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Czy mogę pominąć inne typy linków w swojej prezentacji?**
-   - Obecnie opcja ta jest specyficzna dla linków JavaScript. Możesz jednak zbadać inne ustawienia Aspose.Slides, aby uzyskać szerszą kontrolę nad treścią.
-2. **Co zrobić, jeśli podczas eksportowania wystąpią błędy?**
-   - Sprawdź ścieżki plików i upewnij się, że Twoja wersja biblioteki obsługuje tę funkcję. Sprawdź dzienniki błędów, aby uzyskać szczegółowe informacje.
-3. **Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Slides?**
-   - Dostępność funkcji może się różnić. Aby uzyskać szczegółowe informacje na temat obsługiwanych funkcji, sprawdź najnowsze informacje o wydaniach.
-4. **W jaki sposób pomijanie linków poprawia wydajność?**
-   - Zmniejsza rozmiar i złożoność plików, co przekłada się na szybszy czas ładowania i płynniejsze działanie programu.
-5. **Czy mogę zastosować wiele opcji eksportu jednocześnie?**
-   - Tak, możesz skonfigurować różne `PptxOptions` ustawienia pozwalające precyzyjnie dostosować proces eksportu.
+
+**Czy mogę pominąć inne typy linków w swojej prezentacji?**  
+Obecnie opcja ta jest specyficzna dla linków JavaScript. Możesz jednak zbadać inne ustawienia Aspose.Slides, aby uzyskać szerszą kontrolę nad treścią.
+
+**Co zrobić, jeśli podczas eksportowania wystąpią błędy?**  
+Sprawdź ścieżki plików i upewnij się, że Twoja wersja biblioteki obsługuje tę funkcję. Sprawdź dzienniki błędów, aby uzyskać szczegółowe informacje.
+
+**Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Slides?**  
+Dostępność funkcji może się różnić. Aby uzyskać szczegółowe informacje na temat obsługiwanych funkcji, sprawdź najnowsze informacje o wydaniach.
+
+**W jaki sposób pomijanie linków poprawia wydajność?**  
+Zmniejsza rozmiar i złożoność plików, co przekłada się na szybszy czas ładowania i płynniejsze działanie programu.
+
+**Czy mogę zastosować wiele opcji eksportu jednocześnie?**  
+Tak, możesz skonfigurować różne `PptxOptions` ustawienia pozwalające precyzyjnie dostosować proces eksportu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

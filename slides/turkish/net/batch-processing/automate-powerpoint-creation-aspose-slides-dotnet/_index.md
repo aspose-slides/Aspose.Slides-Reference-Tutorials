@@ -153,20 +153,20 @@ Artık Aspose.Slides for .NET kullanarak dizinlerin ve PowerPoint sunumlarının
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'in birincil kullanımı nedir?**
-   - PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılır.
+**Aspose.Slides for .NET'in birincil kullanımı nedir?**  
+PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılır.
 
-2. **C#'ta bir dizinin var olup olmadığını nasıl kontrol edebilirim?**
-   - Kullanmak `Directory.Exists(path)` Bir dizinin varlığını doğrulamak için.
+**C#'ta bir dizinin var olup olmadığını nasıl kontrol edebilirim?**  
+Kullanmak `Directory.Exists(path)` Bir dizinin varlığını doğrulamak için.
 
-3. **Dikdörtgen dışında farklı şekiller ekleyebilir miyim?**
-   - Evet, Aspose.Slides elips ve çizgi gibi çeşitli şekil tiplerini destekler.
+**Dikdörtgen dışında farklı şekiller ekleyebilir miyim?**  
+Evet, Aspose.Slides elips ve çizgi gibi çeşitli şekil tiplerini destekler.
 
-4. **Sunumları PPTX formatında kaydetmek ile PDF formatında kaydetmek arasındaki fark nedir?**
-   - PPTX slayt animasyonlarını ve geçişlerini korurken PDF'ler statiktir ancak herkes tarafından görüntülenebilir.
+**Sunumları PPTX formatında kaydetmek ile PDF formatında kaydetmek arasındaki fark nedir?**  
+PPTX slayt animasyonlarını ve geçişlerini korurken PDF'ler statiktir ancak herkes tarafından görüntülenebilir.
 
-5. **Aspose.Slides ile bellek yönetimini nasıl hallederim?**
-   - Kullanmak `using` Artık ihtiyaç duyulmayan nesnelerin otomatik olarak elden çıkarılmasını sağlayan ifadeler.
+**Aspose.Slides ile bellek yönetimini nasıl hallederim?**  
+Kullanmak `using` Artık ihtiyaç duyulmayan nesnelerin otomatik olarak elden çıkarılmasını sağlayan ifadeler.
 
 ## Kaynaklar
 

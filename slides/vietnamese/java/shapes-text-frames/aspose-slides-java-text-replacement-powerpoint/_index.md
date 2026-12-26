@@ -125,16 +125,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kỹ năn
 **Các bước tiếp theo**:Khám phá các tính năng khác của Aspose.Slides, chẳng hạn như sao chép slide hoặc thêm hình ảnh động, để nâng cao hơn nữa bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Slides?**
-   - Bắt đầu bằng cách thiết lập thư viện trong dự án Java của bạn thông qua Maven, Gradle hoặc tải xuống trực tiếp.
-2. **Tôi có thể thay thế văn bản trên nhiều trang chiếu không?**
-   - Có, lặp qua tất cả các slide và áp dụng cùng một logic cho từng slide.
-3. **Phải làm sao nếu một slide không có chỗ giữ chỗ?**
-   - Kiểm tra cho `null` giá trị trong `getPlaceholder()` trước khi thử thay thế văn bản.
-4. **Tôi phải xử lý các định dạng tập tin khác nhau như thế nào?**
-   - Aspose.Slides hỗ trợ nhiều định dạng PowerPoint khác nhau; đảm bảo bạn lưu bằng định dạng chính xác bằng cách sử dụng `SaveFormat`.
-5. **Có giới hạn số lượng slide tôi có thể xử lý không?**
-   - Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Slides?**  
+Bắt đầu bằng cách thiết lập thư viện trong dự án Java của bạn thông qua Maven, Gradle hoặc tải xuống trực tiếp.
+
+**Tôi có thể thay thế văn bản trên nhiều trang chiếu không?**  
+Có, lặp qua tất cả các slide và áp dụng cùng một logic cho từng slide.
+
+**Phải làm sao nếu một slide không có chỗ giữ chỗ?**  
+Kiểm tra cho `null` giá trị trong `getPlaceholder()` trước khi thử thay thế văn bản.
+
+**Tôi phải xử lý các định dạng tập tin khác nhau như thế nào?**  
+Aspose.Slides hỗ trợ nhiều định dạng PowerPoint khác nhau; đảm bảo bạn lưu bằng định dạng chính xác bằng cách sử dụng `SaveFormat`.
+
+**Có giới hạn số lượng slide tôi có thể xử lý không?**  
+Không có giới hạn cụ thể, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

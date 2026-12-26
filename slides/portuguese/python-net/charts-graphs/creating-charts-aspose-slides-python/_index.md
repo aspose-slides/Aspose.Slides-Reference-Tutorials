@@ -158,16 +158,21 @@ Neste tutorial, exploramos como criar e configurar gráficos em apresentações 
 **Próximos passos:** Tente implementar esses conceitos em um projeto do mundo real para solidificar sua compreensão.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para baixar e instalar facilmente.
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária.
-3. **É possível personalizar ainda mais os rótulos de dados do gráfico?**
-   - Com certeza! Você pode explorar mais opções de formatação fornecidas pela API da biblioteca.
-4. **Quais são alguns problemas comuns ao criar gráficos?**
-   - Certifique-se de que todos os pontos de dados estejam formatados corretamente e vinculados à série apropriada.
-5. **Como integro o Aspose.Slides com outros sistemas?**
-   - Use sua API abrangente para integração perfeita em seus projetos Python existentes.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para baixar e instalar facilmente.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária.
+
+**É possível personalizar ainda mais os rótulos de dados do gráfico?**  
+Com certeza! Você pode explorar mais opções de formatação fornecidas pela API da biblioteca.
+
+**Quais são alguns problemas comuns ao criar gráficos?**  
+Certifique-se de que todos os pontos de dados estejam formatados corretamente e vinculados à série apropriada.
+
+**Como integro o Aspose.Slides com outros sistemas?**  
+Use sua API abrangente para integração perfeita em seus projetos Python existentes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

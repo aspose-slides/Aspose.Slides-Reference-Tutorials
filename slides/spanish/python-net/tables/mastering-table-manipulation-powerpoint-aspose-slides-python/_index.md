@@ -111,16 +111,21 @@ Esta guía le ha mostrado cómo usar Aspose.Slides para Python para actualizar t
 ¿Listo para automatizar tus actualizaciones de PowerPoint? ¡Implementa estos pasos hoy mismo y verás cómo tu productividad se dispara!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca para la manipulación programática de archivos de PowerPoint.
-2. **¿Puedo manipular gráficos utilizando Aspose.Slides?**
-   - Sí, los gráficos también se pueden manejar con esta biblioteca.
-3. **¿Existe un límite en la cantidad de diapositivas que se pueden procesar?**
-   - El límite generalmente está definido por la memoria del sistema y la potencia de procesamiento.
-4. **¿Cómo puedo manejar varias tablas en una diapositiva?**
-   - Utilice bucles anidados para iterar a través de cada tabla dentro de la diapositiva.
-5. **¿Qué pasa si el formato de archivo de mi presentación no es PPTX?**
-   - Aspose.Slides admite varios formatos, pero es posible que se necesiten herramientas de conversión para archivos que no sean PPTX.
+
+**¿Qué es Aspose.Slides?**  
+Una biblioteca para la manipulación programática de archivos de PowerPoint.
+
+**¿Puedo manipular gráficos utilizando Aspose.Slides?**  
+Sí, los gráficos también se pueden manejar con esta biblioteca.
+
+**¿Existe un límite en la cantidad de diapositivas que se pueden procesar?**  
+El límite generalmente está definido por la memoria del sistema y la potencia de procesamiento.
+
+**¿Cómo puedo manejar varias tablas en una diapositiva?**  
+Utilice bucles anidados para iterar a través de cada tabla dentro de la diapositiva.
+
+**¿Qué pasa si el formato de archivo de mi presentación no es PPTX?**  
+Aspose.Slides admite varios formatos, pero es posible que se necesiten herramientas de conversión para archivos que no sean PPTX.
 
 ## Recursos
 - **Documentación**: [Referencia de la API de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

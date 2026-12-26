@@ -171,16 +171,21 @@ Untuk lebih meningkatkan keterampilan Anda:
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengkloning beberapa slide sekaligus?**
-   - Gunakan loop untuk mengulangi indeks slide yang diinginkan dan menerapkannya `addClone` untuk masing-masing.
-2. **Dapatkah saya memodifikasi slide kloning sebelum menambahkannya ke presentasi lain?**
-   - Ya, manipulasi slide menggunakan metode API Aspose.Slides sebelum mengkloning.
-3. **Bagaimana jika presentasi saya memiliki format yang berbeda?**
-   - Pastikan format konsisten atau konversikan sesuai kebutuhan menggunakan fitur konversi Aspose.Slides.
-4. **Apakah ada batasan berapa banyak slide yang dapat saya klon?**
-   - Batasan praktis ditentukan oleh memori dan kemampuan kinerja sistem Anda.
-5. **Bagaimana cara menangani pengecualian selama pengklonan?**
-   - Gunakan blok try-catch di sekitar operasi kritis untuk mengelola potensi kesalahan dengan baik.
+
+**Bagaimana cara mengkloning beberapa slide sekaligus?**  
+Gunakan loop untuk mengulangi indeks slide yang diinginkan dan menerapkannya `addClone` untuk masing-masing.
+
+**Dapatkah saya memodifikasi slide kloning sebelum menambahkannya ke presentasi lain?**  
+Ya, manipulasi slide menggunakan metode API Aspose.Slides sebelum mengkloning.
+
+**Bagaimana jika presentasi saya memiliki format yang berbeda?**  
+Pastikan format konsisten atau konversikan sesuai kebutuhan menggunakan fitur konversi Aspose.Slides.
+
+**Apakah ada batasan berapa banyak slide yang dapat saya klon?**  
+Batasan praktis ditentukan oleh memori dan kemampuan kinerja sistem Anda.
+
+**Bagaimana cara menangani pengecualian selama pengklonan?**  
+Gunakan blok try-catch di sekitar operasi kritis untuk mengelola potensi kesalahan dengan baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

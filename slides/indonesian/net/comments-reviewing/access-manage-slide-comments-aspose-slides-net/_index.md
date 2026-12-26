@@ -138,16 +138,20 @@ Untuk terus menjelajah, pertimbangkan untuk mengintegrasikan fungsionalitas ini 
 
 ## Bagian FAQ
 
-1. **Bagaimana jika presentasi saya tidak memiliki komentar?**
-   - Itu `commentAuthors` koleksi akan kosong, jadi pastikan untuk memeriksa jumlahnya sebelum diproses.
-2. **Bagaimana saya dapat menangani pengecualian saat mengakses berkas?**
-   - Gunakan blok try-catch di sekitar kode akses berkas untuk mengelola potensi kesalahan IO dengan baik.
-3. **Bisakah Aspose.Slides memproses presentasi dalam mode batch?**
-   - Ya, Anda dapat mengulangi direktori file presentasi dan menerapkan logika yang sama.
-4. **Apakah ada batasan jumlah komentar yang dapat diproses?**
-   - Sementara Aspose.Slides secara efisien menangani dokumen besar, pemrosesan volume yang sangat tinggi mungkin memerlukan strategi pengoptimalan.
-5. **Di mana saya dapat menemukan lebih banyak contoh untuk Aspose.Slides?**
-   - Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan forum untuk panduan komprehensif dan dukungan komunitas.
+**Bagaimana jika presentasi saya tidak memiliki komentar?**  
+Itu `commentAuthors` koleksi akan kosong, jadi pastikan untuk memeriksa jumlahnya sebelum diproses.
+
+**Bagaimana saya dapat menangani pengecualian saat mengakses berkas?**  
+Gunakan blok try-catch di sekitar kode akses berkas untuk mengelola potensi kesalahan IO dengan baik.
+
+**Bisakah Aspose.Slides memproses presentasi dalam mode batch?**  
+Ya, Anda dapat mengulangi direktori file presentasi dan menerapkan logika yang sama.
+
+**Apakah ada batasan jumlah komentar yang dapat diproses?**  
+Sementara Aspose.Slides secara efisien menangani dokumen besar, pemrosesan volume yang sangat tinggi mungkin memerlukan strategi pengoptimalan.
+
+**Di mana saya dapat menemukan lebih banyak contoh untuk Aspose.Slides?**  
+Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) dan forum untuk panduan komprehensif dan dukungan komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi referensi API terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

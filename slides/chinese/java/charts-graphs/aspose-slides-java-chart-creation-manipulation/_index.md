@@ -282,22 +282,20 @@ Aspose.Slides Java 是一个强大的库，使开发人员能够在不依赖 Mic
 **4. 如何使用 Aspose.Slides 自定义图表样式？**  
 您可以直接通过 `IChart` 对象的 `ChartData` 和 `ChartFormat` 属性修改颜色、字体、线条样式和标记形状。
 
-## 常见问题
+**除了面积图，我还能创建其他图表类型吗？**  
+当然。Aspose.Slides 支持 **50+ 图表类型**，包括柱形图、条形图、折线图、饼图、雷达图和瀑布图等。
 
-**问：除了面积图，我还能创建其他图表类型吗？**  
-答：当然。Aspose.Slides 支持 **50+ 图表类型**，包括柱形图、条形图、折线图、饼图、雷达图和瀑布图等。
+**是否可以直接从数据库绑定图表数据？**  
+可以。通过 JDBC 或 JPA 获取数据，然后使用 `ChartData` API 以编程方式填充图表系列。
 
-**问：是否可以直接从数据库绑定图表数据？**  
-答：可以。通过 JDBC 或 JPA 获取数据，然后使用 `ChartData` API 以编程方式填充图表系列。
+**支持哪些 Java 版本？**  
+Aspose.Slides for Java 支持 **JDK 8** 及以上版本；示例针对 **JDK 16** 以获得最佳性能。
 
-**问：支持哪些 Java 版本？**  
-答：Aspose.Slides for Java 支持 **JDK 8** 及以上版本；示例针对 **JDK 16** 以获得最佳性能。
+**如何确保生成的 PPTX 在旧版 PowerPoint 上可用？**  
+使用 `SaveFormat.Ppt` 保存以兼容旧版，或使用 `SaveFormat.Pptx` 以适配现代 Office 套件。
 
-**问：如何确保生成的 PPTX 在旧版 PowerPoint 上可用？**  
-答：使用 `SaveFormat.Ppt` 保存以兼容旧版，或使用 `SaveFormat.Pptx` 以适配现代 Office 套件。
-
-**问：Aspose.Slides 是否处理图表标签的本地化？**  
-答：是的。您可以设置图表的区域设置，或手动为标题、坐标轴标签和数据点图例提供翻译字符串。
+**Aspose.Slides 是否处理图表标签的本地化？**  
+是的。您可以设置图表的区域设置，或手动为标题、坐标轴标签和数据点图例提供翻译字符串。
 
 ## 结论
 

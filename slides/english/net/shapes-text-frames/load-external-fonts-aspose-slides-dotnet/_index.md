@@ -112,11 +112,21 @@ This tutorial has shown how to load external fonts using Aspose.Slides for .NET,
 Explore more features of Aspose.Slides or integrate other custom elements into your presentations.
 
 ## FAQ Section
-1. **What font formats are supported by Aspose.Slides?** TrueType (TTF) and OpenType (OTF).
-2. **How do I ensure a font loads correctly?** Verify file path, format compatibility, and handle exceptions.
-3. **Can I load multiple fonts in one presentation?** Yes, repeat the loading process as needed.
-4. **Is there a limit to how many fonts Aspose.Slides can handle?** No hard limit, but consider performance impacts.
-5. **What should I do if my font isn't displaying correctly?** Check for errors during loading, verify format, and consult documentation or support forums.
+
+**What font formats are supported by Aspose.Slides?**  
+TrueType (TTF) and OpenType (OTF).
+
+**How do I ensure a font loads correctly?**  
+Verify file path, format compatibility, and handle exceptions.
+
+**Can I load multiple fonts in one presentation?**  
+Yes, repeat the loading process as needed.
+
+**Is there a limit to how many fonts Aspose.Slides can handle?**  
+No hard limit, but consider performance impacts.
+
+**What should I do if my font isn't displaying correctly?**  
+Check for errors during loading, verify format, and consult documentation or support forums.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)

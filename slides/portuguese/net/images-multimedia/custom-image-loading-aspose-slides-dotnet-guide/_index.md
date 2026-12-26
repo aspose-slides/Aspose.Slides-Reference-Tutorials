@@ -161,20 +161,20 @@ Por que não tentar implementar esta solução no seu próximo projeto? As possi
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente, oferecendo uma ampla gama de recursos para automação e personalização.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca poderosa para gerenciar apresentações do PowerPoint programaticamente, oferecendo uma ampla gama de recursos para automação e personalização.
 
-2. **Como substituo imagens durante o carregamento da apresentação?**
-   Use o `IResourceLoadingCallback` interface para interceptar e personalizar processos de carregamento de imagens.
+**Como substituo imagens durante o carregamento da apresentação?**  
+Use o `IResourceLoadingCallback` interface para interceptar e personalizar processos de carregamento de imagens.
 
-3. **Posso usar o Aspose.Slides para apresentações grandes?**
-   Sim, mas esteja atento ao uso de memória e otimize o manuseio de recursos adequadamente.
+**Posso usar o Aspose.Slides para apresentações grandes?**  
+Sim, mas esteja atento ao uso de memória e otimize o manuseio de recursos adequadamente.
 
-4. **Quais formatos o Aspose.Slides suporta para imagens?**
-   Ele suporta uma variedade de formatos de imagem, incluindo JPEG, PNG, BMP, GIF e muito mais.
+**Quais formatos o Aspose.Slides suporta para imagens?**  
+Ele suporta uma variedade de formatos de imagem, incluindo JPEG, PNG, BMP, GIF e muito mais.
 
-5. **Como posso lidar com recursos ausentes com elegância?**
-   Implemente retornos de chamada personalizados para fornecer opções de fallback ou pular completamente o carregamento de recursos problemáticos.
+**Como posso lidar com recursos ausentes com elegância?**  
+Implemente retornos de chamada personalizados para fornecer opções de fallback ou pular completamente o carregamento de recursos problemáticos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -154,16 +154,22 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint grafikle
 Daha fazla grafik türünü ve gelişmiş özellikleri keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/).
 Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya başlayın!
 ## SSS Bölümü
-1. **Aspose.Slides'ı Java ile kullanmanın ön koşulları nelerdir?**
-   - Çalışan bir Java geliştirme ortamı ve Maven veya Gradle kurulumu.
-2. **Veri noktalarının etrafına özel şekiller nasıl eklerim?**
-   - Veri değerlerine göre şekillerin ne zaman ve nereye yerleştirileceğini belirlemek için koşullu mantığı kullanın.
-3. **Aspose.Slides'ı kullanarak diğer grafik türlerini özelleştirebilir miyim?**
-   - Evet, çeşitli şeyleri keşfedin `ChartType` farklı sunum ihtiyaçlarına yönelik seçenekler.
-4. **Ya grafiklerim beklediğim gibi görünmezse?**
-   - Düzeni şu şekilde doğrulayın: `chart.validateChartLayout()` sorunları gidermek için.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Nesneleri uygun şekilde elden çıkarın ve grafik oluşturmadan önce verileri optimize etmeyi düşünün.
+
+**Aspose.Slides'ı Java ile kullanmanın ön koşulları nelerdir?**  
+Çalışan bir Java geliştirme ortamı ve Maven veya Gradle kurulumu.
+
+**Veri noktalarının etrafına özel şekiller nasıl eklerim?**  
+Veri değerlerine göre şekillerin ne zaman ve nereye yerleştirileceğini belirlemek için koşullu mantığı kullanın.
+
+**Aspose.Slides'ı kullanarak diğer grafik türlerini özelleştirebilir miyim?**  
+Evet, çeşitli şeyleri keşfedin `ChartType` farklı sunum ihtiyaçlarına yönelik seçenekler.
+
+**Ya grafiklerim beklediğim gibi görünmezse?**  
+Düzeni şu şekilde doğrulayın: `chart.validateChartLayout()` sorunları gidermek için.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Nesneleri uygun şekilde elden çıkarın ve grafik oluşturmadan önce verileri optimize etmeyi düşünün.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)

@@ -131,20 +131,20 @@ Pronto para experimentar? Mergulhe no código, ajuste-o de acordo com suas neces
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca abrangente para gerenciar arquivos do PowerPoint em Python, permitindo que você crie, modifique e converta apresentações.
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca abrangente para gerenciar arquivos do PowerPoint em Python, permitindo que você crie, modifique e converta apresentações.
 
-2. **Como lidar com apresentações grandes de forma eficiente?**
-   - Carregue apenas os slides necessários, use técnicas eficientes de gerenciamento de memória e otimize a estrutura do seu código.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Carregue apenas os slides necessários, use técnicas eficientes de gerenciamento de memória e otimize a estrutura do seu código.
 
-3. **O Aspose.Slides funciona com outros formatos de arquivo?**
-   - Sim, ele suporta conversão entre vários formatos de apresentação, incluindo PPTX, PDF e mais.
+**O Aspose.Slides funciona com outros formatos de arquivo?**  
+Sim, ele suporta conversão entre vários formatos de apresentação, incluindo PPTX, PDF e mais.
 
-4. **Existe um limite para o número de slides que posso manipular?**
-   - Embora os limites práticos dependam dos recursos do sistema, o Aspose.Slides foi projetado para lidar com apresentações grandes de forma eficiente.
+**Existe um limite para o número de slides que posso manipular?**  
+Embora os limites práticos dependam dos recursos do sistema, o Aspose.Slides foi projetado para lidar com apresentações grandes de forma eficiente.
 
-5. **Como soluciono erros de caminho de arquivo?**
-   - Certifique-se de que seus caminhos estejam corretos, verifique as permissões do diretório e verifique se os arquivos existem nos locais especificados.
+**Como soluciono erros de caminho de arquivo?**  
+Certifique-se de que seus caminhos estejam corretos, verifique as permissões do diretório e verifique se os arquivos existem nos locais especificados.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

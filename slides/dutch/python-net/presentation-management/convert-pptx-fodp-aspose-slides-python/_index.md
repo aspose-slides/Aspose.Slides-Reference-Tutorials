@@ -131,20 +131,20 @@ Je hebt geleerd hoe je kunt converteren tussen PPTX- en FODP-formaten met Aspose
 
 ## FAQ-sectie
 
-1. **Wat is FODP?**
-   - Fluent Open Document Presentation (FODP) is een open documentformaat voor presentaties, vergelijkbaar met .pptx, maar compatibeler met opensourceplatformen.
+**Wat is FODP?**  
+Fluent Open Document Presentation (FODP) is een open documentformaat voor presentaties, vergelijkbaar met .pptx, maar compatibeler met opensourceplatformen.
 
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met de gratis proefperiode om de basisfunctionaliteiten te verkennen.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, u kunt beginnen met de gratis proefperiode om de basisfunctionaliteiten te verkennen.
 
-3. **Is het mogelijk om andere presentatieformaten te converteren met Aspose.Slides?**
-   - Aspose.Slides ondersteunt inderdaad verschillende formaten, waaronder PDF en afbeeldingsconversie.
+**Is het mogelijk om andere presentatieformaten te converteren met Aspose.Slides?**  
+Aspose.Slides ondersteunt inderdaad verschillende formaten, waaronder PDF en afbeeldingsconversie.
 
-4. **Hoe los ik conversiefouten op?**
-   - Zorg ervoor dat de paden correct zijn en dat u voldoende rechten hebt voor bestandsbewerkingen. Raadpleeg de foutlogboeken van Python voor meer informatie.
+**Hoe los ik conversiefouten op?**  
+Zorg ervoor dat de paden correct zijn en dat u voldoende rechten hebt voor bestandsbewerkingen. Raadpleeg de foutlogboeken van Python voor meer informatie.
 
-5. **Wat als ik presentaties in bulk wil converteren?**
-   - U kunt door mappen met meerdere PPTX-bestanden heen lussen en dezelfde conversielogica programmatisch toepassen.
+**Wat als ik presentaties in bulk wil converteren?**  
+U kunt door mappen met meerdere PPTX-bestanden heen lussen en dezelfde conversielogica programmatisch toepassen.
 
 ## Bronnen
 

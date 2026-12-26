@@ -131,16 +131,20 @@ Ready to try it out? Dive into the code and start customizing your presentations
 
 ## FAQ Section
 
-1. **Can I adjust transparency on multiple tables at once?**
-   - Yes, iterate over all table shapes in a slide and apply the transparency setting individually.
-2. **What if my table isn't the second shape on my slide?**
-   - Adjust the index to match your table's position or loop through `pres.slides[0].shapes` to locate it dynamically.
-3. **How does changing transparency affect printing?**
-   - Transparency might not be visible in print; ensure clarity of printed content by testing beforehand.
-4. **Can I revert a table to full opacity later on?**
-   - Yes, set the transparency value back to 0 for full opacity.
-5. **What other customization options are available with Aspose.Slides?**
-   - Explore features like shape resizing, text formatting, and slide transitions to enrich your presentations further.
+**Can I adjust transparency on multiple tables at once?**  
+Yes, iterate over all table shapes in a slide and apply the transparency setting individually.
+
+**What if my table isn't the second shape on my slide?**  
+Adjust the index to match your table's position or loop through `pres.slides[0].shapes` to locate it dynamically.
+
+**How does changing transparency affect printing?**  
+Transparency might not be visible in print; ensure clarity of printed content by testing beforehand.
+
+**Can I revert a table to full opacity later on?**  
+Yes, set the transparency value back to 0 for full opacity.
+
+**What other customization options are available with Aspose.Slides?**  
+Explore features like shape resizing, text formatting, and slide transitions to enrich your presentations further.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for Python Documentation](https://reference.aspose.com/slides/python-net/)

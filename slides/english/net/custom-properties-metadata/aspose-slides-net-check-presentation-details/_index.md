@@ -159,20 +159,20 @@ Feel free to experiment with this solution in your projects and explore further 
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**  
-   It's a library that allows developers to create, modify, and manage PowerPoint presentations programmatically using .NET.
+**What is Aspose.Slides for .NET?**  
+It's a library that allows developers to create, modify, and manage PowerPoint presentations programmatically using .NET.
 
-2. **How do I get started with Aspose.Slides?**  
-   Install the package via NuGet, set up your environment as described in this tutorial, and explore the [Aspose documentation](https://reference.aspose.com/slides/net/).
+**How do I get started with Aspose.Slides?**  
+Install the package via NuGet, set up your environment as described in this tutorial, and explore the [Aspose documentation](https://reference.aspose.com/slides/net/).
 
-3. **Can I use Aspose.Slides for free?**  
-   Yes, with a trial license that offers limited features. For full functionality, consider purchasing a subscription or obtaining a temporary license.
+**Can I use Aspose.Slides for free?**  
+Yes, with a trial license that offers limited features. For full functionality, consider purchasing a subscription or obtaining a temporary license.
 
-4. **What are some common errors when using Aspose.Slides?**  
-   File path issues and incorrect package versions are typical problems. Ensure paths are correct and packages updated.
+**What are some common errors when using Aspose.Slides?**  
+File path issues and incorrect package versions are typical problems. Ensure paths are correct and packages updated.
 
-5. **How can I optimize performance while using Aspose.Slides?**  
-   Manage resources wisely, utilize asynchronous operations for handling multiple files, and ensure you're working with the latest library version.
+**How can I optimize performance while using Aspose.Slides?**  
+Manage resources wisely, utilize asynchronous operations for handling multiple files, and ensure you're working with the latest library version.
 
 ## Resources
 

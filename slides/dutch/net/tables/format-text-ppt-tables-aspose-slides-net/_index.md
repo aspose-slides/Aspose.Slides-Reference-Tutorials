@@ -131,16 +131,21 @@ In deze tutorial hebben we behandeld hoe je tekst in tabelkolommen kunt opmaken 
 Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u zich verdiepen in geavanceerdere functies zoals animatie-effecten of diagrammanipulatie. Begin vandaag nog met de implementatie van deze technieken in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de NuGet Package Manager of CLI om het aan uw project toe te voegen.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, met beperkingen. Neem een tijdelijke licentie voor volledige functionaliteit tijdens de ontwikkeling.
-3. **Wat zijn enkele veelvoorkomende problemen bij het opmaken van tekst in tabellen?**
-   - Zorg ervoor dat de tabel bestaat en correct is geïndexeerd. Controleer de parameterwaarden op syntaxisfouten.
-4. **Is er ondersteuning voor meertalige presentaties?**
-   - Absoluut. Aspose.Slides ondersteunt verschillende talen, waaronder verticale tekstformaten.
-5. **Hoe sla ik wijzigingen op in een presentatiebestand?**
-   - Gebruik `SaveFormat.Pptx` met de `Save()` methode op uw `Presentation` voorwerp.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de NuGet Package Manager of CLI om het aan uw project toe te voegen.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, met beperkingen. Neem een tijdelijke licentie voor volledige functionaliteit tijdens de ontwikkeling.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opmaken van tekst in tabellen?**  
+Zorg ervoor dat de tabel bestaat en correct is geïndexeerd. Controleer de parameterwaarden op syntaxisfouten.
+
+**Is er ondersteuning voor meertalige presentaties?**  
+Absoluut. Aspose.Slides ondersteunt verschillende talen, waaronder verticale tekstformaten.
+
+**Hoe sla ik wijzigingen op in een presentatiebestand?**  
+Gebruik `SaveFormat.Pptx` met de `Save()` methode op uw `Presentation` voorwerp.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/net/)

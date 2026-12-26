@@ -138,20 +138,21 @@ Ora hai imparato a convertire le presentazioni di PowerPoint in GIF utilizzando 
 Pronti a iniziare la conversione? Implementate questi passaggi e scoprite come trasformano la condivisione delle vostre presentazioni!
 
 ## Sezione FAQ
-1. **Oltre al GIF, quali formati supporta Aspose.Slides?**
-   - Aspose.Slides supporta l'esportazione in PDF, immagini (JPEG/PNG), HTML, ecc.
 
-2. **Posso regolare la qualità della GIF esportata?**
-   - Sì, modifica `TransitionFps` per animazioni più fluide o modificare le dimensioni del fotogramma per il controllo qualità.
+**Oltre al GIF, quali formati supporta Aspose.Slides?**  
+Aspose.Slides supporta l'esportazione in PDF, immagini (JPEG/PNG), HTML, ecc.
 
-3. **C'è un limite alle diapositive che possono essere convertite?**
-   - Il vincolo principale riguarda le risorse di sistema: presentazioni più grandi potrebbero richiedere più memoria e potenza di elaborazione.
+**Posso regolare la qualità della GIF esportata?**  
+Sì, modifica `TransitionFps` per animazioni più fluide o modificare le dimensioni del fotogramma per il controllo qualità.
 
-4. **Come posso gestire le licenze per progetti a lungo termine?**
-   - Si consiglia di acquistare una licenza commerciale da Aspose per garantire un utilizzo ininterrotto senza limitazioni di prova.
+**C'è un limite alle diapositive che possono essere convertite?**  
+Il vincolo principale riguarda le risorse di sistema: presentazioni più grandi potrebbero richiedere più memoria e potenza di elaborazione.
 
-5. **Questa funzionalità può essere utilizzata nelle applicazioni web?**
-   - Sì, integralo in ASP.NET o in altri servizi web basati su .NET.
+**Come posso gestire le licenze per progetti a lungo termine?**  
+Si consiglia di acquistare una licenza commerciale da Aspose per garantire un utilizzo ininterrotto senza limitazioni di prova.
+
+**Questa funzionalità può essere utilizzata nelle applicazioni web?**  
+Sì, integralo in ASP.NET o in altri servizi web basati su .NET.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

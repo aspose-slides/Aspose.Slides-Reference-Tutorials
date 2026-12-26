@@ -175,9 +175,12 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PowerPoint-documenteigensc
 **Volgende stappen**: Overweeg de extra functies van Aspose.Slides, zoals diamanipulatie of multimediaverwerking, te verkennen om uw presentaties nog verder te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Het is een krachtige bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-bestanden in Python.
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw project toe te voegen.
-3. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie voor volledige toegang aanschaffen.
+
+**Wat is Aspose.Slides?**  
+Het is een krachtige bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-bestanden in Python.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw project toe te voegen.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie voor volledige toegang aanschaffen.

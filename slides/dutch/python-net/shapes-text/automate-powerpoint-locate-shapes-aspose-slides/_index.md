@@ -149,16 +149,21 @@ In deze tutorial heb je geleerd hoe je vormen in PowerPoint-presentaties kunt vi
 Om verder te ontdekken wat Aspose.Slides te bieden heeft, kunt u overwegen om u te verdiepen in geavanceerdere functies of te integreren met andere systemen, zoals databases, voor dynamische contentupdates. Probeer deze oplossing in uw volgende project om de voordelen zelf te ervaren!
 
 ## FAQ-sectie
-1. **Kan ik deze functie gebruiken met presentaties die zijn gemaakt in PowerPoint 2019?**
-   - Ja, Aspose.Slides ondersteunt een breed scala aan PowerPoint-versies.
-2. **Wat als mijn presentatie meerdere dia's met vergelijkbare vormen heeft?**
-   - Breid uw zoekfunctie uit om door alle dia's te itereren en bijpassende vormen te verzamelen.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer door alleen de benodigde dia's te verwerken en overweeg batch-updates.
-4. **Is het mogelijk om de alternatieve tekst van een vorm te wijzigen?**
-   - Ja, u kunt instellen `shape.alternative_text = "NewText"` nadat u de gewenste vorm hebt gevonden.
-5. **Kan deze functie worden geïntegreerd met andere Python-bibliotheken?**
-   - Absoluut! Aspose.Slides werkt goed samen met datamanipulatie- en bestandsverwerkingsbibliotheken zoals Pandas of OpenCV.
+
+**Kan ik deze functie gebruiken met presentaties die zijn gemaakt in PowerPoint 2019?**  
+Ja, Aspose.Slides ondersteunt een breed scala aan PowerPoint-versies.
+
+**Wat als mijn presentatie meerdere dia's met vergelijkbare vormen heeft?**  
+Breid uw zoekfunctie uit om door alle dia's te itereren en bijpassende vormen te verzamelen.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer door alleen de benodigde dia's te verwerken en overweeg batch-updates.
+
+**Is het mogelijk om de alternatieve tekst van een vorm te wijzigen?**  
+Ja, u kunt instellen `shape.alternative_text = "NewText"` nadat u de gewenste vorm hebt gevonden.
+
+**Kan deze functie worden geïntegreerd met andere Python-bibliotheken?**  
+Absoluut! Aspose.Slides werkt goed samen met datamanipulatie- en bestandsverwerkingsbibliotheken zoals Pandas of OpenCV.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

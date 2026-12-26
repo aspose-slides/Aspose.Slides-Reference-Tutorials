@@ -139,16 +139,20 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki PowerPoint sunumunuzda uyg
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET ne için kullanılır?** 
-   PowerPoint sunumlarını programlı bir şekilde oluşturmaya ve düzenlemeye yarayan bir kütüphanedir.
-2. **Aspose.Slides ile diğer grafik öğelerinin renklerini değiştirebilir miyim?**
-   Evet, veri noktaları, eksenler ve daha fazlası gibi çeşitli grafik öğelerini özelleştirebilirsiniz.
-3. **.NET Core desteği var mı?**
-   Evet, Aspose.Slides .NET Standard'ı destekler ve .NET Core projeleriyle uyumludur.
-4. **Geçici lisans talebinde nasıl bulunabilirim?**
-   Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) birine başvurmak.
-5. **Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**
-   Geliştirme ortamınızın uygun şekilde .NET Framework veya .NET Core'u desteklediğinden emin olun.
+**Aspose.Slides for .NET ne için kullanılır?**  
+PowerPoint sunumlarını programlı bir şekilde oluşturmaya ve düzenlemeye yarayan bir kütüphanedir.
+
+**Aspose.Slides ile diğer grafik öğelerinin renklerini değiştirebilir miyim?**  
+Evet, veri noktaları, eksenler ve daha fazlası gibi çeşitli grafik öğelerini özelleştirebilirsiniz.
+
+**.NET Core desteği var mı?**  
+Evet, Aspose.Slides .NET Standard'ı destekler ve .NET Core projeleriyle uyumludur.
+
+**Geçici lisans talebinde nasıl bulunabilirim?**  
+Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) birine başvurmak.
+
+**Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**  
+Geliştirme ortamınızın uygun şekilde .NET Framework veya .NET Core'u desteklediğinden emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

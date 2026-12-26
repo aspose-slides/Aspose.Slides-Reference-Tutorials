@@ -121,16 +121,21 @@ You’ve now mastered how to compare alias `EffectTypes` using Aspose.Slides for
 Try implementing this solution in your own presentations today!
 
 ## FAQ Section
-1. **How do I know if an EffectType is an alias?**
-   - Check the Aspose.Slides documentation for a list of aliases associated with each `EffectType`.
-2. **Can I use any version of .NET with Aspose.Slides?**
-   - Yes, but ensure compatibility by checking specific requirements in the documentation.
-3. **What if my alias comparison does not work as expected?**
-   - Verify that your Aspose.Slides library is up-to-date and properly configured.
-4. **How can I obtain support for advanced features?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for guidance from experts.
-5. **Are there performance impacts when using multiple aliases?**
-   - Alias usage itself does not impact performance; however, optimize your code and resource management to maintain efficiency.
+
+**How do I know if an EffectType is an alias?**  
+Check the Aspose.Slides documentation for a list of aliases associated with each `EffectType`.
+
+**Can I use any version of .NET with Aspose.Slides?**  
+Yes, but ensure compatibility by checking specific requirements in the documentation.
+
+**What if my alias comparison does not work as expected?**  
+Verify that your Aspose.Slides library is up-to-date and properly configured.
+
+**How can I obtain support for advanced features?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for guidance from experts.
+
+**Are there performance impacts when using multiple aliases?**  
+Alias usage itself does not impact performance; however, optimize your code and resource management to maintain efficiency.
 
 ## Resources
 - **Documentation:** [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/)

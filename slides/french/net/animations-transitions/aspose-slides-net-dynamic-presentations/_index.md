@@ -143,16 +143,21 @@ Vous maîtrisez désormais l'ajout de diapositives, la gestion des sections et l
 Explorez d'autres fonctionnalités d'Aspose.Slides en plongeant dans son [documentation](https://reference.aspose.com/slides/net/)Expérimentez différentes mises en page, types de médias et transitions pour améliorer vos conceptions de présentation.
 
 ## Section FAQ
-1. **Puis-je ajouter plusieurs sections dans une seule diapositive ?**
-   Oui, vous pouvez associer plusieurs diapositives à une section en utilisant `AddSection`.
-2. **Quels formats Aspose.Slides prend-il en charge en plus de PPTX ?**
-   Il prend en charge divers formats, notamment PPT, ODP et PDF.
-3. **Comment modifier la mise en page d’une diapositive existante ?**
-   Vous pouvez modifier les mises en page des diapositives à l’aide de la collection LayoutSlide dans votre objet de présentation.
-4. **Puis-je utiliser Aspose.Slides pour le traitement par lots de présentations ?**
-   Absolument, il est conçu pour gérer efficacement les opérations en masse.
-5. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   Envisagez de demander un permis temporaire ou de renouveler votre permis existant via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
+
+**Puis-je ajouter plusieurs sections dans une seule diapositive ?**  
+Oui, vous pouvez associer plusieurs diapositives à une section en utilisant `AddSection`.
+
+**Quels formats Aspose.Slides prend-il en charge en plus de PPTX ?**  
+Il prend en charge divers formats, notamment PPT, ODP et PDF.
+
+**Comment modifier la mise en page d’une diapositive existante ?**  
+Vous pouvez modifier les mises en page des diapositives à l’aide de la collection LayoutSlide dans votre objet de présentation.
+
+**Puis-je utiliser Aspose.Slides pour le traitement par lots de présentations ?**  
+Absolument, il est conçu pour gérer efficacement les opérations en masse.
+
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Envisagez de demander un permis temporaire ou de renouveler votre permis existant via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
 
 ## Ressources
 - **Documentation**: Explorez-en plus sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

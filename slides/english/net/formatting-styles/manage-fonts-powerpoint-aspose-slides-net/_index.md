@@ -137,16 +137,20 @@ Ready to take the next step? Implement these techniques in your projects and exp
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides on Linux?**
-   - Use the .NET CLI with `dotnet add package Aspose.Slides` or your preferred package manager.
-2. **Can I manage fonts in PDFs using Aspose.Slides?**
-   - Yes, Aspose also offers a dedicated library for PDF font management.
-3. **What if a font isn't listed in the retrieved fonts array?**
-   - Ensure all slides are loaded and check for any embedded images or graphics that might use different fonts.
-4. **How do I handle large presentations efficiently?**
-   - Process one slide at a time, and dispose of objects as soon as they're no longer needed.
-5. **Is there a way to automate font updates across multiple files?**
-   - Use batch processing scripts to apply changes consistently across your presentation library.
+**How do I install Aspose.Slides on Linux?**  
+Use the .NET CLI with `dotnet add package Aspose.Slides` or your preferred package manager.
+
+**Can I manage fonts in PDFs using Aspose.Slides?**  
+Yes, Aspose also offers a dedicated library for PDF font management.
+
+**What if a font isn't listed in the retrieved fonts array?**  
+Ensure all slides are loaded and check for any embedded images or graphics that might use different fonts.
+
+**How do I handle large presentations efficiently?**  
+Process one slide at a time, and dispose of objects as soon as they're no longer needed.
+
+**Is there a way to automate font updates across multiple files?**  
+Use batch processing scripts to apply changes consistently across your presentation library.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

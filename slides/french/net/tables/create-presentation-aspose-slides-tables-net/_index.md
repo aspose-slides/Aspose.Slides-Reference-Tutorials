@@ -135,20 +135,20 @@ Pour une exploration plus approfondie, explorez d'autres fonctionnalités d'Aspo
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet.
 
-2. **Puis-je ajouter plusieurs tableaux à une diapositive ?**
-   - Oui, vous pouvez appeler `AddTable` plusieurs fois avec des paramètres différents.
+**Puis-je ajouter plusieurs tableaux à une diapositive ?**  
+Oui, vous pouvez appeler `AddTable` plusieurs fois avec des paramètres différents.
 
-3. **Quels formats de fichiers sont pris en charge par Aspose.Slides pour .NET ?**
-   - Prend en charge PPTX, PDF, SVG et plus encore.
+**Quels formats de fichiers sont pris en charge par Aspose.Slides pour .NET ?**  
+Prend en charge PPTX, PDF, SVG et plus encore.
 
-4. **Comment gérer les licences dans ma candidature ?**
-   - Définissez la licence à l'aide du `License` cours fourni par Aspose.
+**Comment gérer les licences dans ma candidature ?**  
+Définissez la licence à l'aide du `License` cours fourni par Aspose.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des exemples.
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/net/) pour des guides détaillés et des exemples.
 
 ## Ressources
 

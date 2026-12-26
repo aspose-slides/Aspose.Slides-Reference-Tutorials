@@ -126,16 +126,21 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - 대규모 프로젝트나 시스템에 Aspose.Slides를 통합합니다.
 
 ## FAQ 섹션
-1. **하나의 슬라이드에 여러 전환 유형을 적용할 수 있나요?**
-   - 네, 명확성을 위해 여러 효과를 아껴서 구성하세요.
-2. **Aspose.Slides는 모든 .NET 버전과 호환됩니까?**
-   - 다양한 프레임워크를 지원합니다. 해당 웹사이트에서 호환성 지침을 확인하세요.
-3. **프레젠테이션을 저장하는 동안 예외가 발생하면 어떻게 처리합니까?**
-   - 런타임 중에 파일 관련 오류를 관리하려면 try-catch 블록을 사용합니다.
-4. **Aspose.Slides의 고급 기능에는 어떤 것이 있나요?**
-   - 차트 통합, 멀티미디어 요소, 사용자 정의 애니메이션을 살펴보세요.
-5. **추가 리소스나 지원은 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 받으려면 여기를 클릭하거나 문서를 확인하세요. [Aspose 문서](https://reference.aspose.com/slides/net/).
+
+**하나의 슬라이드에 여러 전환 유형을 적용할 수 있나요?**  
+네, 명확성을 위해 여러 효과를 아껴서 구성하세요.
+
+**Aspose.Slides는 모든 .NET 버전과 호환됩니까?**  
+다양한 프레임워크를 지원합니다. 해당 웹사이트에서 호환성 지침을 확인하세요.
+
+**프레젠테이션을 저장하는 동안 예외가 발생하면 어떻게 처리합니까?**  
+런타임 중에 파일 관련 오류를 관리하려면 try-catch 블록을 사용합니다.
+
+**Aspose.Slides의 고급 기능에는 어떤 것이 있나요?**  
+차트 통합, 멀티미디어 요소, 사용자 정의 애니메이션을 살펴보세요.
+
+**추가 리소스나 지원은 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 받으려면 여기를 클릭하거나 문서를 확인하세요. [Aspose 문서](https://reference.aspose.com/slides/net/).
 
 ## 자원
 - **선적 서류 비치:** 액세스 가이드 및 API 참조 [Aspose 문서](https://reference.aspose.com/slides/net/).

@@ -156,16 +156,21 @@ Ya aprendió a mejorar sus presentaciones de PowerPoint añadiendo formas de lí
 **Próximos pasos**Intenta integrar tus nuevas habilidades en un proyecto más amplio, como generar informes automatizados o plantillas de presentación personalizadas. Si tienes alguna pregunta, consulta la sección de preguntas frecuentes a continuación.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Es una biblioteca completa que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación en Java.
-2. **¿Cómo manejo los problemas de licencia con Aspose.Slides?**
-   - Comience con una prueba gratuita o solicite una licencia temporal desde [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
-3. **¿Puedo agregar otras formas además de líneas?**
-   - Sí, puedes utilizar varios `ShapeType` constantes para agregar diferentes formas como rectángulos, elipses y más.
-4. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de que su directorio exista o maneje excepciones relacionadas con operaciones de archivos usando el `DirectoryManagement` acercarse.
-5. **¿Cómo actualizo Aspose.Slides para Java?**
-   - Descargue la última versión desde [página de lanzamientos](https://releases.aspose.com/slides/java/) y actualice las dependencias de su proyecto en consecuencia.
+
+**¿Qué es Aspose.Slides para Java?**  
+Es una biblioteca completa que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación en Java.
+
+**¿Cómo manejo los problemas de licencia con Aspose.Slides?**  
+Comience con una prueba gratuita o solicite una licencia temporal desde [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**¿Puedo agregar otras formas además de líneas?**  
+Sí, puedes utilizar varios `ShapeType` constantes para agregar diferentes formas como rectángulos, elipses y más.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de que su directorio exista o maneje excepciones relacionadas con operaciones de archivos usando el `DirectoryManagement` acercarse.
+
+**¿Cómo actualizo Aspose.Slides para Java?**  
+Descargue la última versión desde [página de lanzamientos](https://releases.aspose.com/slides/java/) y actualice las dependencias de su proyecto en consecuencia.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose Slides](https://reference.aspose.com/slides/java/)

@@ -140,16 +140,20 @@ Je hebt nu geleerd hoe je specifieke rijen en kolommen uit tabellen in PowerPoin
 
 ## FAQ-sectie
 
-1. **Wat is de standaardlicentieduur voor Aspose.Slides?**
-   - Een tijdelijke licentie kan gedurende 30 dagen zonder beperkingen worden gebruikt.
-2. **Kan ik Aspose.Slides op meerdere apparaten gebruiken?**
-   - Ja, zolang u over een geldige licentiesleutel beschikt die uw gebruiksscenario ondersteunt.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Verwerk dia's in batches en beheer het geheugen door objecten te sluiten wanneer u klaar bent.
-4. **Is Aspose.Slides compatibel met alle versies van PowerPoint?**
-   - De meest recente versies worden ondersteund, maar raadpleeg de documentatie voor meer informatie over compatibiliteit.
-5. **Wat moet ik doen als een rij of kolom niet zoals verwacht wordt verwijderd?**
-   - Controleer de indexen en zorg dat de tabel op uw dia staat voordat u wijzigingen aanbrengt.
+**Wat is de standaardlicentieduur voor Aspose.Slides?**  
+Een tijdelijke licentie kan gedurende 30 dagen zonder beperkingen worden gebruikt.
+
+**Kan ik Aspose.Slides op meerdere apparaten gebruiken?**  
+Ja, zolang u over een geldige licentiesleutel beschikt die uw gebruiksscenario ondersteunt.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Verwerk dia's in batches en beheer het geheugen door objecten te sluiten wanneer u klaar bent.
+
+**Is Aspose.Slides compatibel met alle versies van PowerPoint?**  
+De meest recente versies worden ondersteund, maar raadpleeg de documentatie voor meer informatie over compatibiliteit.
+
+**Wat moet ik doen als een rij of kolom niet zoals verwacht wordt verwijderd?**  
+Controleer de indexen en zorg dat de tabel op uw dia staat voordat u wijzigingen aanbrengt.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -176,20 +176,20 @@ A következő lépések közé tartozik a könyvtár fejlettebb funkcióinak fel
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-ban?**
-   - Egy hatékony könyvtár Java alkalmazásokban futó prezentációk kezeléséhez és konvertálásához.
+**Mi az Aspose.Slides Java-ban?**  
+Egy hatékony könyvtár Java alkalmazásokban futó prezentációk kezeléséhez és konvertálásához.
 
-2. **Hogyan állíthatok be egy ingyenes próbaverziót az Aspose.Slides-hoz?**
-   - Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/slides/java/) letöltés és kipróbálás vásárlás előtt.
+**Hogyan állíthatok be egy ingyenes próbaverziót az Aspose.Slides-hoz?**  
+Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/slides/java/) letöltés és kipróbálás vásárlás előtt.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül tesztelési célokra?**
-   - Igen, elkezdheted egy ingyenes ideiglenes licenccel, amely elérhető a weboldalukon.
+**Használhatom az Aspose.Slides-t licenc nélkül tesztelési célokra?**  
+Igen, elkezdheted egy ingyenes ideiglenes licenccel, amely elérhető a weboldalukon.
 
-4. **Milyen előnyei vannak a CAD Metered funkciók használatának?**
-   - Lehetővé teszik az API-használat hatékony nyomon követését és kezelését, megelőzve a váratlan adatfelhasználási költségeket.
+**Milyen előnyei vannak a CAD Metered funkciók használatának?**  
+Lehetővé teszik az API-használat hatékony nyomon követését és kezelését, megelőzve a váratlan adatfelhasználási költségeket.
 
-5. **Hol találok további információt az Aspose.Slides Java dokumentációjáról?**
-   - Átfogó dokumentáció elérhető a következő címen: [Aspose.Slides Java-hoz](https://reference.aspose.com/slides/java/).
+**Hol találok további információt az Aspose.Slides Java dokumentációjáról?**  
+Átfogó dokumentáció elérhető a következő címen: [Aspose.Slides Java-hoz](https://reference.aspose.com/slides/java/).
 
 ## Erőforrás
 

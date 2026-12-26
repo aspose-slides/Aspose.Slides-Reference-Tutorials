@@ -137,20 +137,20 @@ Eksperymentuj z dodatkowymi funkcjami Aspose.Slides, takimi jak scalanie prezent
 
 ## Sekcja FAQ
 
-1. **Czy mogę również porównywać układy slajdów?**
-   - Tak, możesz rozszerzyć to podejście, aby porównywać układy slajdów, powtarzając je `presentation.Slides` zamiast `Masters`.
+**Czy mogę również porównywać układy slajdów?**  
+Tak, możesz rozszerzyć to podejście, aby porównywać układy slajdów, powtarzając je `presentation.Slides` zamiast `Masters`.
 
-2. **Co zrobić, jeśli moje prezentacje są chronione hasłem?**
-   - Użyj `LoadOptions` parametr w `Presentation` konstruktora w celu podania hasła.
+**Co zrobić, jeśli moje prezentacje są chronione hasłem?**  
+Użyj `LoadOptions` parametr w `Presentation` konstruktora w celu podania hasła.
 
-3. **Jak poradzić sobie z różnicami w slajdach wzorcowych?**
-   - Warto utworzyć szczegółowy raport, w którym zostaną zaznaczone różnice, który będzie można przeglądać ręcznie.
+**Jak poradzić sobie z różnicami w slajdach wzorcowych?**  
+Warto utworzyć szczegółowy raport, w którym zostaną zaznaczone różnice, który będzie można przeglądać ręcznie.
 
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest wersja próbna, jednak aby korzystać ze wszystkich funkcji, potrzebna jest licencja.
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest wersja próbna, jednak aby korzystać ze wszystkich funkcji, potrzebna jest licencja.
 
-5. **Czy ten kod można dostosować do aplikacji internetowych?**
-   - Oczywiście! Tę logikę można zintegrować z ASP.NET lub innymi frameworkami internetowymi opartymi na .NET.
+**Czy ten kod można dostosować do aplikacji internetowych?**  
+Oczywiście! Tę logikę można zintegrować z ASP.NET lub innymi frameworkami internetowymi opartymi na .NET.
 
 ## Zasoby
 

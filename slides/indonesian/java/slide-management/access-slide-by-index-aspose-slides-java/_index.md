@@ -165,16 +165,20 @@ Siap untuk menyelami lebih dalam? Mulailah bereksperimen dengan Aspose.Slides di
 
 ## Bagian FAQ
 
-1. **Apa penggunaan utama untuk mengakses slide berdasarkan indeks?**
-   - Mengotomatiskan manipulasi slide tertentu dan menyesuaikan navigasi presentasi.
-2. **Dapatkah saya mengakses slide secara dinamis berdasarkan kondisi runtime?**
-   - Ya, Anda dapat menentukan slide mana yang akan diakses menggunakan logika kondisional dalam kode Anda.
-3. **Bagaimana cara menangani pengecualian saat mengakses slide yang tidak ada?**
-   - Gunakan blok try-catch untuk mengelola `IndexOutOfBoundsException` dengan anggun.
-4. **Dapatkah saya mengubah slide setelah diakses berdasarkan indeks?**
-   - Tentu saja! Setelah Anda memiliki objek ISlide, Anda dapat memperbarui kontennya sesuai kebutuhan.
-5. **Apa saja masalah umum saat menyiapkan Aspose.Slides untuk Java?**
-   - Ketergantungan yang salah atau lisensi yang hilang sering kali menyebabkan kesalahan runtime.
+**Apa penggunaan utama untuk mengakses slide berdasarkan indeks?**  
+Mengotomatiskan manipulasi slide tertentu dan menyesuaikan navigasi presentasi.
+
+**Dapatkah saya mengakses slide secara dinamis berdasarkan kondisi runtime?**  
+Ya, Anda dapat menentukan slide mana yang akan diakses menggunakan logika kondisional dalam kode Anda.
+
+**Bagaimana cara menangani pengecualian saat mengakses slide yang tidak ada?**  
+Gunakan blok try-catch untuk mengelola `IndexOutOfBoundsException` dengan anggun.
+
+**Dapatkah saya mengubah slide setelah diakses berdasarkan indeks?**  
+Tentu saja! Setelah Anda memiliki objek ISlide, Anda dapat memperbarui kontennya sesuai kebutuhan.
+
+**Apa saja masalah umum saat menyiapkan Aspose.Slides untuk Java?**  
+Ketergantungan yang salah atau lisensi yang hilang sering kali menyebabkan kesalahan runtime.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -121,16 +121,21 @@ Explore más funciones de Aspose.Slides profundizando en su extensa documentaci�
 **Llamada a la acción**¡Pruebe implementar la solución en su próximo proyecto y descubra un mundo de posibilidades con presentaciones protegidas con contraseña!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Slides Python?**
-   - Es una potente biblioteca para crear, modificar y abrir presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides en mi entorno Python?**
-   - Utilice el comando pip: `pip install aspose.slides`.
-3. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, hay una licencia de prueba gratuita disponible que permite acceso completo a sus funciones temporalmente.
-4. **¿Qué debo hacer si la contraseña no funciona?**
-   - Verifique nuevamente la contraseña y asegúrese de que coincida exactamente con la que se configuró durante la protección.
-5. **¿Cómo puedo gestionar presentaciones grandes de forma eficiente?**
-   - Utilice las técnicas de gestión de memoria de Python, como procesar las diapositivas individualmente en lugar de cargar todo a la vez.
+
+**¿Para qué se utiliza Aspose.Slides Python?**  
+Es una potente biblioteca para crear, modificar y abrir presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides en mi entorno Python?**  
+Utilice el comando pip: `pip install aspose.slides`.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, hay una licencia de prueba gratuita disponible que permite acceso completo a sus funciones temporalmente.
+
+**¿Qué debo hacer si la contraseña no funciona?**  
+Verifique nuevamente la contraseña y asegúrese de que coincida exactamente con la que se configuró durante la protección.
+
+**¿Cómo puedo gestionar presentaciones grandes de forma eficiente?**  
+Utilice las técnicas de gestión de memoria de Python, como procesar las diapositivas individualmente en lugar de cargar todo a la vez.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

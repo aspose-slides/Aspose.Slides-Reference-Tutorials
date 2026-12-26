@@ -134,16 +134,21 @@ Console.WriteLine("Title : " + documentProperties.Title);
 - 探索 Aspose.Slides 的其他功能，以程式設計進一步增強您的簡報。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個允許開發人員在 .NET 應用程式中管理 PowerPoint 文件的程式庫，包括建立、編輯和轉換簡報。
-2. **如何開始使用 Aspose.Slides for .NET？**
-   - 透過 NuGet 套件管理器或使用上面提供的 .NET CLI 命令安裝庫。
-3. **我可以存取 PPTX 檔案中的自訂屬性嗎？**
-   - 是的，Aspose.Slides 支援存取內建和自訂文件屬性。
-4. **存取演示屬性的一些常見用例有哪些？**
-   - 使用它來追蹤文件版本、分析元資料或與其他企業系統整合。
-5. **Aspose.Slides 免費試用有什麼限制嗎？**
-   - 免費試用可讓您測試功能，但可能會有使用限制，例如輸出檔案上的浮水印。
+
+**什麼是 Aspose.Slides for .NET？**  
+一個允許開發人員在 .NET 應用程式中管理 PowerPoint 文件的程式庫，包括建立、編輯和轉換簡報。
+
+**如何開始使用 Aspose.Slides for .NET？**  
+透過 NuGet 套件管理器或使用上面提供的 .NET CLI 命令安裝庫。
+
+**我可以存取 PPTX 檔案中的自訂屬性嗎？**  
+是的，Aspose.Slides 支援存取內建和自訂文件屬性。
+
+**存取演示屬性的一些常見用例有哪些？**  
+使用它來追蹤文件版本、分析元資料或與其他企業系統整合。
+
+**Aspose.Slides 免費試用有什麼限制嗎？**  
+免費試用可讓您測試功能，但可能會有使用限制，例如輸出檔案上的浮水印。
 
 ## 資源
 - **文件:** [Aspose.Slides for .NET 文檔](https://reference.aspose.com/slides/net/)

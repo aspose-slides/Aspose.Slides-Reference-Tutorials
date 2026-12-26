@@ -185,20 +185,20 @@ Daha derinlere dalmaya hazır mısınız? Daha fazla kaynağa göz atın:
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides ne için kullanılır?**
-   - Programlı olarak sunumlar oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphanedir.
+**Java için Aspose.Slides ne için kullanılır?**  
+Programlı olarak sunumlar oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphanedir.
 
-2. **Grafiklerde büyük veri kümelerini nasıl işlerim?**
-   - Performansı artırmak için veri yapılarını optimize etmeyi ve seri veya nokta sayısını sınırlamayı düşünün.
+**Grafiklerde büyük veri kümelerini nasıl işlerim?**  
+Performansı artırmak için veri yapılarını optimize etmeyi ve seri veya nokta sayısını sınırlamayı düşünün.
 
-3. **Aspose.Slides'ı diğer Java kütüphaneleriyle birlikte kullanabilir miyim?**
-   - Evet, Office dokümanlarını yönetmek için Apache POI gibi kütüphanelerle iyi bir şekilde entegre olur.
+**Aspose.Slides'ı diğer Java kütüphaneleriyle birlikte kullanabilir miyim?**  
+Evet, Office dokümanlarını yönetmek için Apache POI gibi kütüphanelerle iyi bir şekilde entegre olur.
 
-4. **Grafik numaralarını biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru biçim kodunu kullandığınızdan emin olun; ayrıntılar için Aspose belgelerine bakın.
+**Grafik numaralarını biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru biçim kodunu kullandığınızdan emin olun; ayrıntılar için Aspose belgelerine bakın.
 
-5. **Aspose.Slides'ta dosya kaydetme hatalarını nasıl giderebilirim?**
-   - Dizin izinlerini doğrulayın ve yolların doğru şekilde belirtildiğinden emin olun.
+**Aspose.Slides'ta dosya kaydetme hatalarını nasıl giderebilirim?**  
+Dizin izinlerini doğrulayın ve yolların doğru şekilde belirtildiğinden emin olun.
 
 ## Kaynaklar
 

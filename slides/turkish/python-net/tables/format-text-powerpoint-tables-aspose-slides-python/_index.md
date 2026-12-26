@@ -150,20 +150,20 @@ Bu eğitim, Python için Aspose.Slides kullanarak PowerPoint tablo satırlarınd
 
 ## SSS Bölümü (H2)
 
-1. **Birden fazla satırdaki hücrelerdeki metni aynı anda biçimlendirebilir miyim?**
-   - Evet, değiştirmek istediğiniz satırlar üzerinde bir döngü içerisinde yineleme yapın.
+**Birden fazla satırdaki hücrelerdeki metni aynı anda biçimlendirebilir miyim?**  
+Evet, değiştirmek istediğiniz satırlar üzerinde bir döngü içerisinde yineleme yapın.
 
-2. **Ya tablom ilk slaytta değilse?**
-   - Dizinine göre erişim sağlayın: `presentation.slides[index].shapes[0]`.
+**Ya tablom ilk slaytta değilse?**  
+Dizinine göre erişim sağlayın: `presentation.slides[index].shapes[0]`.
 
-3. **Aspose.Slides Python'da metin rengini nasıl değiştiririm?**
-   - Kullanmak `PortionFormat().fill_format.fill_type` ve istediğiniz rengi ayarlayın.
+**Aspose.Slides Python'da metin rengini nasıl değiştiririm?**  
+Kullanmak `PortionFormat().fill_format.fill_type` ve istediğiniz rengi ayarlayın.
 
-4. **Aspose.Slides kullanarak kalın biçimlendirme uygulamak mümkün müdür?**
-   - Evet, kullan `portion_format.font_bold = slides.NullableBool.True`.
+**Aspose.Slides kullanarak kalın biçimlendirme uygulamak mümkün müdür?**  
+Evet, kullan `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Aspose.Slides Python ile metin biçimlendirmenin sınırlamaları nelerdir?**
-   - Çok yönlü olmasına rağmen, bazı çok özel yazı tipi efektlerinin PowerPoint'te manuel olarak ayarlanması gerekebilir.
+**Aspose.Slides Python ile metin biçimlendirmenin sınırlamaları nelerdir?**  
+Çok yönlü olmasına rağmen, bazı çok özel yazı tipi efektlerinin PowerPoint'te manuel olarak ayarlanması gerekebilir.
 
 ## Kaynaklar
 

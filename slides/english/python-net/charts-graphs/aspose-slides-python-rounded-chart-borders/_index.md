@@ -146,16 +146,21 @@ You've now learned how to create PowerPoint presentations featuring charts with 
 Try implementing these techniques in your next presentation project!
 
 ## FAQ Section
-1. **Can I apply rounded borders to all chart types?**
-   - Yes, the `has_rounded_corners` property applies to various chart types supported by Aspose.Slides.
-2. **What if my chart doesn't display with rounded corners as expected?**
-   - Ensure you've set the line format correctly and that your Aspose.Slides version supports this feature.
-3. **How do I integrate Aspose.Slides into existing Python projects?**
-   - Install via pip and import it in your project files to start leveraging its features.
-4. **Is a license required for using Aspose.Slides in production?**
-   - While you can use the library in trial mode, a purchased or temporary license is recommended for full functionality without limitations.
-5. **What are some advanced customization options for charts in Aspose.Slides?**
-   - Explore properties like `fill_format` and `line_format` for deeper customizations beyond rounded borders.
+
+**Can I apply rounded borders to all chart types?**  
+Yes, the `has_rounded_corners` property applies to various chart types supported by Aspose.Slides.
+
+**What if my chart doesn't display with rounded corners as expected?**  
+Ensure you've set the line format correctly and that your Aspose.Slides version supports this feature.
+
+**How do I integrate Aspose.Slides into existing Python projects?**  
+Install via pip and import it in your project files to start leveraging its features.
+
+**Is a license required for using Aspose.Slides in production?**  
+While you can use the library in trial mode, a purchased or temporary license is recommended for full functionality without limitations.
+
+**What are some advanced customization options for charts in Aspose.Slides?**  
+Explore properties like `fill_format` and `line_format` for deeper customizations beyond rounded borders.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

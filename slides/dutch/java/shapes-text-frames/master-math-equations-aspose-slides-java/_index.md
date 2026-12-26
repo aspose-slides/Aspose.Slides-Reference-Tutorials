@@ -180,22 +180,17 @@ Klaar om te beginnen? Bezoek de [Aspose.Slides voor Java-documentatie](https://r
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides met Maven of Gradle?**
-   
-   Volg de stappen in het gedeelte 'Aspose.Slides instellen voor Java' om afhankelijkheden toe te voegen via Maven of Gradle.
+**Hoe installeer ik Aspose.Slides met Maven of Gradle?**  
+Volg de stappen in het gedeelte 'Aspose.Slides instellen voor Java' om afhankelijkheden toe te voegen via Maven of Gradle.
 
-2. **Wat moet ik doen als mijn wiskundige vergelijkingen niet correct worden weergegeven?**
-   
-   Controleer uw `MathematicalText` opmaak en zorg dat alle verbindingen en superscripts correct zijn ingesteld.
+**Wat moet ik doen als mijn wiskundige vergelijkingen niet correct worden weergegeven?**  
+Controleer uw `MathematicalText` opmaak en zorg dat alle verbindingen en superscripts correct zijn ingesteld.
 
-3. **Kan ik Aspose.Slides voor Java gebruiken in commerciële toepassingen?**
-   
-   Ja, maar u moet een vergunning aanvragen bij [Aspose](https://purchase.aspose.com/buy).
+**Kan ik Aspose.Slides voor Java gebruiken in commerciële toepassingen?**  
+Ja, maar u moet een vergunning aanvragen bij [Aspose](https://purchase.aspose.com/buy).
 
-4. **Is er ondersteuning voor andere programmeertalen?**
-   
-   Ja, Aspose biedt bibliotheken voor .NET, C++ en meer.
+**Is er ondersteuning voor andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor .NET, C++ en meer.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het werken met grote presentaties?**
-   
-   Beheer bronnen effectief en verwijder ongebruikte objecten zo snel mogelijk.
+**Hoe kan ik de prestaties optimaliseren bij het werken met grote presentaties?**  
+Beheer bronnen effectief en verwijder ongebruikte objecten zo snel mogelijk.

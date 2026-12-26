@@ -120,16 +120,20 @@ Nächste Schritte könnten die Erkundung weiterer Funktionen von Aspose.Slides o
 
 ## FAQ-Bereich
 
-1. **Was ist ein OLE-Objekt?**
-   - Ein OLE-Objekt (Object Linking and Embedding) ermöglicht das Einbetten von Inhalten aus anderen Anwendungen in PowerPoint-Folien.
-2. **Kann ich mehrere OLE-Objekte gleichzeitig extrahieren?**
-   - Ja, iterieren Sie über die Formen in der Folie, um auf die Daten jedes OLE-Objektrahmens zuzugreifen und diese zu extrahieren.
-3. **Welche Dateitypen können extrahiert werden?**
-   - Jede als OLE-Objekt eingebettete Datei, z. B. Excel-Tabellen oder PDFs.
-4. **Wie behebe ich Extraktionsfehler?**
-   - Überprüfen Sie, ob es sich bei der Form tatsächlich um einen OleObjectFrame handelt, und stellen Sie sicher, dass die Dateipfade korrekt sind.
-5. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Es steht eine kostenlose Testversion zur Verfügung, für die weitere oder kommerzielle Nutzung benötigen Sie jedoch eine Lizenz.
+**Was ist ein OLE-Objekt?**  
+Ein OLE-Objekt (Object Linking and Embedding) ermöglicht das Einbetten von Inhalten aus anderen Anwendungen in PowerPoint-Folien.
+
+**Kann ich mehrere OLE-Objekte gleichzeitig extrahieren?**  
+Ja, iterieren Sie über die Formen in der Folie, um auf die Daten jedes OLE-Objektrahmens zuzugreifen und diese zu extrahieren.
+
+**Welche Dateitypen können extrahiert werden?**  
+Jede als OLE-Objekt eingebettete Datei, z. B. Excel-Tabellen oder PDFs.
+
+**Wie behebe ich Extraktionsfehler?**  
+Überprüfen Sie, ob es sich bei der Form tatsächlich um einen OleObjectFrame handelt, und stellen Sie sicher, dass die Dateipfade korrekt sind.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Es steht eine kostenlose Testversion zur Verfügung, für die weitere oder kommerzielle Nutzung benötigen Sie jedoch eine Lizenz.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

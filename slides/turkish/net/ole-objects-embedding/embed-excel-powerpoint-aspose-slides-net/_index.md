@@ -147,20 +147,20 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak PowerPoint sunum
 
 ## SSS Bölümü
 
-1. **OLE nesneleri olarak yerleştirme için hangi dosya biçimleri destekleniyor?**
-   - Genellikle desteklenen formatlar arasında Excel, Word belgeleri, PDF'ler vb. bulunur.
+**OLE nesneleri olarak yerleştirme için hangi dosya biçimleri destekleniyor?**  
+Genellikle desteklenen formatlar arasında Excel, Word belgeleri, PDF'ler vb. bulunur.
 
-2. **Gömülü nesneyi dinamik olarak nasıl güncelleyebilirim?**
-   - Mevcut OLE nesne çerçevesini değiştirerek dosyanın güncellenmiş bir sürümünü yeniden gömebilirsiniz.
+**Gömülü nesneyi dinamik olarak nasıl güncelleyebilirim?**  
+Mevcut OLE nesne çerçevesini değiştirerek dosyanın güncellenmiş bir sürümünü yeniden gömebilirsiniz.
 
-3. **Tek bir slayda birden fazla OLE nesnesi yerleştirebilir miyim?**
-   - Evet, çağırarak birden fazla çerçeve ekleyebilirsiniz `AddOleObjectFrame` her nesne için.
+**Tek bir slayda birden fazla OLE nesnesi yerleştirebilir miyim?**  
+Evet, çağırarak birden fazla çerçeve ekleyebilirsiniz `AddOleObjectFrame` her nesne için.
 
-4. **Kaynak Excel dosyası gömüldükten sonra değiştirilirse ne olur?**
-   - Kaynak dosyadaki değişiklikler, PowerPoint yeni dosya sürümüyle güncellenmediği sürece yansıtılmaz.
+**Kaynak Excel dosyası gömüldükten sonra değiştirilirse ne olur?**  
+Kaynak dosyadaki değişiklikler, PowerPoint yeni dosya sürümüyle güncellenmediği sürece yansıtılmaz.
 
-5. **Aspose.Slides kullanarak yerleştirebileceğim dosyaların boyutunda bir sınır var mı?**
-   - Kesin bir sınır olmamakla birlikte, çok büyük dosyalar performansı etkileyebilir ve mümkünse optimize edilmelidir.
+**Aspose.Slides kullanarak yerleştirebileceğim dosyaların boyutunda bir sınır var mı?**  
+Kesin bir sınır olmamakla birlikte, çok büyük dosyalar performansı etkileyebilir ve mümkünse optimize edilmelidir.
 
 ## Kaynaklar
 

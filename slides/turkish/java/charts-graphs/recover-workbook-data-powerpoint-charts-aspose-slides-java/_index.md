@@ -136,16 +136,21 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki grafi
 **Harekete Geçirici Mesaj**:Bu çözümü bir sonraki PowerPoint projenizde deneyin ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **PowerPoint'in tüm sürümlerindeki grafiklerden çalışma kitabı verilerini kurtarabilir miyim?**
-   - Evet, grafik önbellek verilerini içerdikleri sürece.
-2. **Sunumlarımda gömülü çalışma kitapları yoksa ne olur?**
-   - Bu özellik kurtarma sürecini atlayacaktır.
-3. **Birden fazla grafik içeren büyük sunumları nasıl yönetebilirim?**
-   - Java ortamınızı optimize edin ve kaynakları etkin bir şekilde yönetin.
-4. **Bu kurtarma sürecini toplu dosyalar için otomatikleştirmek mümkün müdür?**
-   - Kesinlikle, bu adımları toplu işleme yönelik bir betiğe veya uygulamaya entegre edin.
-5. **Yükleme işlemi sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - LoadOptions yapılandırmanızı kontrol edin ve tüm bağımlılıkların doğru şekilde ayarlandığından emin olun.
+
+**PowerPoint'in tüm sürümlerindeki grafiklerden çalışma kitabı verilerini kurtarabilir miyim?**  
+Evet, grafik önbellek verilerini içerdikleri sürece.
+
+**Sunumlarımda gömülü çalışma kitapları yoksa ne olur?**  
+Bu özellik kurtarma sürecini atlayacaktır.
+
+**Birden fazla grafik içeren büyük sunumları nasıl yönetebilirim?**  
+Java ortamınızı optimize edin ve kaynakları etkin bir şekilde yönetin.
+
+**Bu kurtarma sürecini toplu dosyalar için otomatikleştirmek mümkün müdür?**  
+Kesinlikle, bu adımları toplu işleme yönelik bir betiğe veya uygulamaya entegre edin.
+
+**Yükleme işlemi sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+LoadOptions yapılandırmanızı kontrol edin ve tüm bağımlılıkların doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

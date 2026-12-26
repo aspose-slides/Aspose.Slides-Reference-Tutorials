@@ -151,15 +151,21 @@ In this tutorial, we've covered how to load a PPTX presentation and export slide
 - Experiment with different SVG options to customize output.
 Ready to dive deeper? Implement these solutions in your projects and share your experiences!
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - Aspose.Slides for Java is a powerful library designed for managing presentations, allowing users to create, modify, and convert PowerPoint files within Java applications.
-2. **Can I load PPTX files from an online source?**
-   - Yes, you can stream the file content if your application supports it; ensure proper handling of network resources and exceptions.
-3. **How do I handle multiple slides export to SVG?**
-   - Iterate over `pres.getSlides()` and call `writeAsSvg` for each slide within a loop.
-4. **What are common issues when using Aspose.Slides?**
-   - Common issues include incorrect file paths, licensing errors (ensure your license is properly set), or Java version compatibility problems.
-5. **Is there support available if I encounter issues?**
-   - Yes, you can access community and professional support through the [Aspose forum](https://forum.aspose.com/c/slides/11).
+
+**What is Aspose.Slides?**  
+Aspose.Slides for Java is a powerful library designed for managing presentations, allowing users to create, modify, and convert PowerPoint files within Java applications.
+
+**Can I load PPTX files from an online source?**  
+Yes, you can stream the file content if your application supports it; ensure proper handling of network resources and exceptions.
+
+**How do I handle multiple slides export to SVG?**  
+Iterate over `pres.getSlides()` and call `writeAsSvg` for each slide within a loop.
+
+**What are common issues when using Aspose.Slides?**  
+Common issues include incorrect file paths, licensing errors (ensure your license is properly set), or Java version compatibility problems.
+
+**Is there support available if I encounter issues?**  
+Yes, you can access community and professional support through the [Aspose forum](https://forum.aspose.com/c/slides/11).
+
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

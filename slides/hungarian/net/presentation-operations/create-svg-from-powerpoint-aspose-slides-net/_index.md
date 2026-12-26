@@ -163,16 +163,20 @@ Készen állsz SVG-k létrehozására a prezentációidból? Merülj el a részl
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a NuGet csomagkezelőt vagy a parancssori felületet a fent leírtak szerint.
-2. **Konvertálhatok az elsőn kívül más diákat is?**
-   - Igen, bármelyik diához hozzáférhetsz a következővel: `pres.Slides[index]` ahol `index` a kívánt dia pozíciója.
-3. **Milyen fájlformátumokat tud kezelni az Aspose.Slides bemenet és kimenet szempontjából?**
-   - Különböző prezentációs formátumokat támogat, például PPT-t, PPTX-et és egyebeket.
-4. **Van-e költsége az Aspose.Slides .NET-hez való használatának?**
-   - Ingyenes próbaverzió érhető el, ideiglenes vagy teljes licencek opcióival, igényeidtől függően.
-5. **Milyen teljesítménybeli szempontokat kell figyelembe vennem nagyméretű prezentációk szerkesztése során?**
-   - Optimalizálja a memóriahasználatot, és a hatékonyság érdekében fontolja meg a kötegelt feldolgozást.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a NuGet csomagkezelőt vagy a parancssori felületet a fent leírtak szerint.
+
+**Konvertálhatok az elsőn kívül más diákat is?**  
+Igen, bármelyik diához hozzáférhetsz a következővel: `pres.Slides[index]` ahol `index` a kívánt dia pozíciója.
+
+**Milyen fájlformátumokat tud kezelni az Aspose.Slides bemenet és kimenet szempontjából?**  
+Különböző prezentációs formátumokat támogat, például PPT-t, PPTX-et és egyebeket.
+
+**Van-e költsége az Aspose.Slides .NET-hez való használatának?**  
+Ingyenes próbaverzió érhető el, ideiglenes vagy teljes licencek opcióival, igényeidtől függően.
+
+**Milyen teljesítménybeli szempontokat kell figyelembe vennem nagyméretű prezentációk szerkesztése során?**  
+Optimalizálja a memóriahasználatot, és a hatékonyság érdekében fontolja meg a kötegelt feldolgozást.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

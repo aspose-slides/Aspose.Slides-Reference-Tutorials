@@ -145,16 +145,21 @@ Maîtriser la configuration des vues normales avec Aspose.Slides améliore l'aff
 **Prochaines étapes :** Explorez d'autres options de personnalisation dans Aspose.Slides ou intégrez ces techniques dans vos projets existants pour améliorer l'engagement et la clarté des utilisateurs.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet comme indiqué ci-dessus.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations. Pensez à demander une licence temporaire ou payante pour accéder à toutes les fonctionnalités.
-3. **Quels sont les problèmes courants lors de la configuration des propriétés d’affichage ?**
-   - Assurez-vous que votre chemin de présentation est correct et jetez-le toujours `Presentation` objets correctement pour éviter les fuites de mémoire.
-4. **Comment résoudre les problèmes d’affichage dans les présentations ?**
-   - Vérifiez les paramètres appliqués pour afficher les propriétés et testez-les sur différents appareils pour plus de cohérence.
-5. **Aspose.Slides peut-il être intégré à d’autres systèmes ?**
-   - Oui, il offre des API étendues qui peuvent être utilisées conjointement avec des bases de données, des services Web ou des applications personnalisées.
+
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Pensez à demander une licence temporaire ou payante pour accéder à toutes les fonctionnalités.
+
+**Quels sont les problèmes courants lors de la configuration des propriétés d’affichage ?**  
+Assurez-vous que votre chemin de présentation est correct et jetez-le toujours `Presentation` objets correctement pour éviter les fuites de mémoire.
+
+**Comment résoudre les problèmes d’affichage dans les présentations ?**  
+Vérifiez les paramètres appliqués pour afficher les propriétés et testez-les sur différents appareils pour plus de cohérence.
+
+**Aspose.Slides peut-il être intégré à d’autres systèmes ?**  
+Oui, il offre des API étendues qui peuvent être utilisées conjointement avec des bases de données, des services Web ou des applications personnalisées.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

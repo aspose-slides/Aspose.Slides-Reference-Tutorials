@@ -128,20 +128,20 @@ Redo att effektivisera ditt PowerPoint-arbetsflöde? Testa att implementera den 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java-program.
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java-program.
 
-2. **Hur hanterar jag olika typer av platshållare?**
-   - Kontrollera `getPlaceholder().getType()` metod och anpassa texten därefter.
+**Hur hanterar jag olika typer av platshållare?**  
+Kontrollera `getPlaceholder().getType()` metod och anpassa texten därefter.
 
-3. **Kan jag tillämpa detta på alla bilder?**
-   - Ja, loopa igenom varje bild med `pres.getSlides()` och tillämpa ändringarna iterativt.
+**Kan jag tillämpa detta på alla bilder?**  
+Ja, loopa igenom varje bild med `pres.getSlides()` och tillämpa ändringarna iterativt.
 
-4. **Är Aspose.Slides gratis att använda?**
-   - Den erbjuder en gratis provperiod med begränsad funktionalitet; överväg att köpa för full åtkomst.
+**Är Aspose.Slides gratis att använda?**  
+Den erbjuder en gratis provperiod med begränsad funktionalitet; överväg att köpa för full åtkomst.
 
-5. **Vad händer om min presentation inte har några platsmarkörer?**
-   - Du kan behöva skapa eller justera platshållare manuellt innan du använder anpassad text.
+**Vad händer om min presentation inte har några platsmarkörer?**  
+Du kan behöva skapa eller justera platshållare manuellt innan du använder anpassad text.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

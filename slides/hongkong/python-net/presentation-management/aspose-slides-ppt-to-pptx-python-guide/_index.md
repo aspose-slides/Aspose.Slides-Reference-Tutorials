@@ -93,16 +93,21 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_ppt_out.pptx", slide
 探索 Aspose.Slides 的其他功能或嘗試將此轉換功能整合到更大的專案中。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個用於以程式設計方式管理 PowerPoint 文件的強大庫。
-2. **我可以一次轉換多個 PPT 檔案嗎？**
-   - 是的，透過使用批次技術。
-3. **是否需要許可證才能使用全部功能？**
-   - 對於所有功能，是的；儘管可以免費試用。
-4. **如何解決檔案路徑問題？**
-   - 仔細檢查您的目錄路徑並確保其格式正確。
-5. **在哪裡可以找到 Aspose.Slides 的更多高級功能？**
-   - 訪問 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
+
+**什麼是 Aspose.Slides？**  
+一個用於以程式設計方式管理 PowerPoint 文件的強大庫。
+
+**我可以一次轉換多個 PPT 檔案嗎？**  
+是的，透過使用批次技術。
+
+**是否需要許可證才能使用全部功能？**  
+對於所有功能，是的；儘管可以免費試用。
+
+**如何解決檔案路徑問題？**  
+仔細檢查您的目錄路徑並確保其格式正確。
+
+**在哪裡可以找到 Aspose.Slides 的更多高級功能？**  
+訪問 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose Slides 文檔](https://reference。aspose.com/slides/python-net/).

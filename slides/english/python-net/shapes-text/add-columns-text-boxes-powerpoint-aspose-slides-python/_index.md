@@ -145,16 +145,20 @@ For further exploration, consider experimenting with other features offered by A
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A powerful library for managing PowerPoint presentations programmatically in Python.
-2. **Can I use columns across multiple slides simultaneously?**
-   - Each text box can be configured independently per slide.
-3. **How do I handle large texts with limited space?**
-   - Adjust column count and spacing to optimize text flow within the container.
-4. **What are common issues when using Aspose.Slides?**
-   - Installation errors, path misconfigurations, or version incompatibilities may occur.
-5. **Where can I find more resources on Aspose.Slides for Python?**
-   - Check out [Aspose's official documentation](https://reference.aspose.com/slides/python-net/) and support forums.
+**What is Aspose.Slides?**  
+A powerful library for managing PowerPoint presentations programmatically in Python.
+
+**Can I use columns across multiple slides simultaneously?**  
+Each text box can be configured independently per slide.
+
+**How do I handle large texts with limited space?**  
+Adjust column count and spacing to optimize text flow within the container.
+
+**What are common issues when using Aspose.Slides?**  
+Installation errors, path misconfigurations, or version incompatibilities may occur.
+
+**Where can I find more resources on Aspose.Slides for Python?**  
+Check out [Aspose's official documentation](https://reference.aspose.com/slides/python-net/) and support forums.
 
 ## Resources
 

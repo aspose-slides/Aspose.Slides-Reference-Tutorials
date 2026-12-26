@@ -151,20 +151,20 @@ Rozważ zapoznanie się z większą liczbą funkcji pakietu Aspose.Slides lub zi
 
 ## Sekcja FAQ
 
-1. **Jak przekonwertować wiele prezentacji jednocześnie?**
-   - Przejrzyj katalog zawierający Twoje prezentacje i zastosuj funkcję konwersji do każdego pliku.
+**Jak przekonwertować wiele prezentacji jednocześnie?**  
+Przejrzyj katalog zawierający Twoje prezentacje i zastosuj funkcję konwersji do każdego pliku.
 
-2. **Czy mogę dostosować coś więcej niż tylko układ slajdów?**
-   - Tak, Aspose.Slides pozwala na różne opcje personalizacji, obejmujące czcionki, kolory i znaki wodne.
+**Czy mogę dostosować coś więcej niż tylko układ slajdów?**  
+Tak, Aspose.Slides pozwala na różne opcje personalizacji, obejmujące czcionki, kolory i znaki wodne.
 
-3. **Co zrobić, jeśli moja prezentacja zawiera elementy multimedialne?**
-   - Materiały multimedialne są zazwyczaj konwertowane do postaci graficznej w pliku PDF.
+**Co zrobić, jeśli moja prezentacja zawiera elementy multimedialne?**  
+Materiały multimedialne są zazwyczaj konwertowane do postaci graficznej w pliku PDF.
 
-4. **Czy istnieje sposób na podgląd materiału przed jego zapisaniem?**
-   - Choć Aspose.Slides nie obsługuje bezpośrednio podglądów, można zapisywać wyniki pośrednie w celu ich przejrzenia.
+**Czy istnieje sposób na podgląd materiału przed jego zapisaniem?**  
+Choć Aspose.Slides nie obsługuje bezpośrednio podglądów, można zapisywać wyniki pośrednie w celu ich przejrzenia.
 
-5. **Jak radzić sobie z prezentacjami o skomplikowanym formatowaniu?**
-   - Najpierw przetestuj proces konwersji na małych próbkach i w razie potrzeby dostosuj ustawienia.
+**Jak radzić sobie z prezentacjami o skomplikowanym formatowaniu?**  
+Najpierw przetestuj proces konwersji na małych próbkach i w razie potrzeby dostosuj ustawienia.
 
 ## Zasoby
 

@@ -100,16 +100,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint'te Sma
 Bir sonraki adımda Aspose.Slides kütüphanesinin daha fazla özelliğini keşfetmeyi veya bunları daha büyük projelere entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides'ın ücretsiz denemesine nasıl başlayabilirim?**
-   - Deneme sürümünü şuradan indirin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
-3. **Hangi tür SmartArt stillerini değiştirebilirim?**
-   - SIMPLE_FILL, CARTOON ve daha fazlası dahil olmak üzere çeşitli stiller.
-4. **Aspose.Slides'ı kullanarak diğer PowerPoint öğelerini değiştirebilir miyim?**
-   - Evet, metinleri, resimleri, şekilleri, animasyonları vb. düzenleyebilirsiniz.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları seçici bir şekilde işleyin ve bellek kullanımını dikkatli bir şekilde yönetin.
+
+**Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides'ın ücretsiz denemesine nasıl başlayabilirim?**  
+Deneme sürümünü şuradan indirin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
+
+**Hangi tür SmartArt stillerini değiştirebilirim?**  
+SIMPLE_FILL, CARTOON ve daha fazlası dahil olmak üzere çeşitli stiller.
+
+**Aspose.Slides'ı kullanarak diğer PowerPoint öğelerini değiştirebilir miyim?**  
+Evet, metinleri, resimleri, şekilleri, animasyonları vb. düzenleyebilirsiniz.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları seçici bir şekilde işleyin ve bellek kullanımını dikkatli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

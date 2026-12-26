@@ -132,16 +132,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie Folienhintergründe mit Aspose.Sli
 Entdecken Sie weitere Funktionen von Aspose.Slides, wie das Hinzufügen von Animationen oder die Integration von Multimedia-Elementen in Ihre Folien. Experimentieren Sie mit verschiedenen Hintergrundfarben, um herauszufinden, was bei Ihrem Publikum am besten ankommt.
 
 ## FAQ-Bereich
-1. **Welchen Zweck hat das Festlegen der Hintergrundfarbe einer Folie?**
-   - Es steigert die visuelle Attraktivität und kann bestimmte Themen oder Emotionen vermitteln.
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
-3. **Wie ändere ich die Hintergrundfarbe in etwas anderes als Blau?**
-   - Einfach ersetzen `System.Drawing.Color.Blue` mit Ihrer Wunschfarbe.
-4. **Ist es möglich, anstelle von Volltonfarben Hintergründe mit Farbverlauf einzustellen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Fülltypen, einschließlich Farbverläufe.
-5. **Was ist, wenn meine Verzeichnispfade falsch sind?**
-   - Stellen Sie sicher, dass die angegebenen Verzeichnisse vorhanden sind, oder erstellen Sie sie, bevor Sie Dateien speichern.
+
+**Welchen Zweck hat das Festlegen der Hintergrundfarbe einer Folie?**  
+Es steigert die visuelle Attraktivität und kann bestimmte Themen oder Emotionen vermitteln.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
+
+**Wie ändere ich die Hintergrundfarbe in etwas anderes als Blau?**  
+Einfach ersetzen `System.Drawing.Color.Blue` mit Ihrer Wunschfarbe.
+
+**Ist es möglich, anstelle von Volltonfarben Hintergründe mit Farbverlauf einzustellen?**  
+Ja, Aspose.Slides unterstützt verschiedene Fülltypen, einschließlich Farbverläufe.
+
+**Was ist, wenn meine Verzeichnispfade falsch sind?**  
+Stellen Sie sicher, dass die angegebenen Verzeichnisse vorhanden sind, oder erstellen Sie sie, bevor Sie Dateien speichern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

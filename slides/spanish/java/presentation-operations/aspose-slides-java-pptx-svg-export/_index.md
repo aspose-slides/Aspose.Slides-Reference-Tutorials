@@ -146,15 +146,21 @@ En este tutorial, explicamos cómo cargar una presentación PPTX y exportar diap
 - Experimente con diferentes opciones de SVG para personalizar la salida.
 ¿Listo para profundizar? ¡Implementa estas soluciones en tus proyectos y comparte tus experiencias!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Aspose.Slides para Java es una potente biblioteca diseñada para administrar presentaciones, que permite a los usuarios crear, modificar y convertir archivos de PowerPoint dentro de aplicaciones Java.
-2. **¿Puedo cargar archivos PPTX desde una fuente en línea?**
-   - Sí, puede transmitir el contenido del archivo si su aplicación lo admite; asegúrese de gestionar adecuadamente los recursos de la red y las excepciones.
-3. **¿Cómo manejo la exportación de múltiples diapositivas a SVG?**
-   - Iterar sobre `pres.getSlides()` llamar `writeAsSvg` para cada diapositiva dentro de un bucle.
-4. **¿Cuáles son los problemas comunes al utilizar Aspose.Slides?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas, errores de licencia (asegúrese de que su licencia esté configurada correctamente) o problemas de compatibilidad con la versión de Java.
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Sí, puedes acceder al apoyo comunitario y profesional a través de [Foro de Aspose](https://forum.aspose.com/c/slides/11).
+
+**¿Qué es Aspose.Slides?**  
+Aspose.Slides para Java es una potente biblioteca diseñada para administrar presentaciones, que permite a los usuarios crear, modificar y convertir archivos de PowerPoint dentro de aplicaciones Java.
+
+**¿Puedo cargar archivos PPTX desde una fuente en línea?**  
+Sí, puede transmitir el contenido del archivo si su aplicación lo admite; asegúrese de gestionar adecuadamente los recursos de la red y las excepciones.
+
+**¿Cómo manejo la exportación de múltiples diapositivas a SVG?**  
+Iterar sobre `pres.getSlides()` llamar `writeAsSvg` para cada diapositiva dentro de un bucle.
+
+**¿Cuáles son los problemas comunes al utilizar Aspose.Slides?**  
+Los problemas comunes incluyen rutas de archivos incorrectas, errores de licencia (asegúrese de que su licencia esté configurada correctamente) o problemas de compatibilidad con la versión de Java.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, puedes acceder al apoyo comunitario y profesional a través de [Foro de Aspose](https://forum.aspose.com/c/slides/11).
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

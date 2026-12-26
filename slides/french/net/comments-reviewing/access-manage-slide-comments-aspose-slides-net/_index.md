@@ -138,16 +138,20 @@ Pour poursuivre votre exploration, pensez à intégrer cette fonctionnalité à 
 
 ## Section FAQ
 
-1. **Que faire si ma présentation ne contient aucun commentaire ?**
-   - Le `commentAuthors` la collection sera vide, assurez-vous donc de vérifier son nombre avant le traitement.
-2. **Comment puis-je gérer les exceptions lors de l'accès aux fichiers ?**
-   - Utilisez des blocs try-catch autour du code d'accès aux fichiers pour gérer les erreurs d'E/S potentielles avec élégance.
-3. **Aspose.Slides peut-il traiter des présentations en mode batch ?**
-   - Oui, vous pouvez parcourir un répertoire de fichiers de présentation et appliquer la même logique.
-4. **Existe-t-il une limite au nombre de commentaires pouvant être traités ?**
-   - Bien qu'Aspose.Slides gère efficacement les documents volumineux, le traitement de volumes extrêmement élevés peut nécessiter des stratégies d'optimisation.
-5. **Où puis-je trouver plus d'exemples pour Aspose.Slides ?**
-   - Vérifier [Documentation d'Aspose](https://reference.aspose.com/slides/net/) et des forums pour des guides complets et un soutien communautaire.
+**Que faire si ma présentation ne contient aucun commentaire ?**  
+Le `commentAuthors` la collection sera vide, assurez-vous donc de vérifier son nombre avant le traitement.
+
+**Comment puis-je gérer les exceptions lors de l'accès aux fichiers ?**  
+Utilisez des blocs try-catch autour du code d'accès aux fichiers pour gérer les erreurs d'E/S potentielles avec élégance.
+
+**Aspose.Slides peut-il traiter des présentations en mode batch ?**  
+Oui, vous pouvez parcourir un répertoire de fichiers de présentation et appliquer la même logique.
+
+**Existe-t-il une limite au nombre de commentaires pouvant être traités ?**  
+Bien qu'Aspose.Slides gère efficacement les documents volumineux, le traitement de volumes extrêmement élevés peut nécessiter des stratégies d'optimisation.
+
+**Où puis-je trouver plus d'exemples pour Aspose.Slides ?**  
+Vérifier [Documentation d'Aspose](https://reference.aspose.com/slides/net/) et des forums pour des guides complets et un soutien communautaire.
 
 ## Ressources
 - **Documentation**: Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/slides/net/)

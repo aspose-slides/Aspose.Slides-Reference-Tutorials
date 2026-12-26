@@ -139,20 +139,21 @@ We’ve explored how to use Aspose.Slides Python to retrieve chart data sources 
 Ready to dive deeper? Try implementing this solution in your next project and see the difference it makes!
 
 ## FAQ Section
-1. **What is an external workbook path?**
-   - An external workbook path refers to a file location linked by a chart within a PowerPoint presentation for its data source.
 
-2. **How do I install Aspose.Slides Python library?**
-   - Use pip with the command: `pip install aspose.slides`.
+**What is an external workbook path?**  
+An external workbook path refers to a file location linked by a chart within a PowerPoint presentation for its data source.
 
-3. **Can I retrieve data from internal charts using Aspose.Slides?**
-   - Yes, you can access and manipulate data within internally stored chart datasets.
+**How do I install Aspose.Slides Python library?**  
+Use pip with the command: `pip install aspose.slides`.
 
-4. **What are some common issues when accessing chart data sources?**
-   - Common problems include incorrect file paths or misidentification of shape types as charts.
+**Can I retrieve data from internal charts using Aspose.Slides?**  
+Yes, you can access and manipulate data within internally stored chart datasets.
 
-5. **How does obtaining a temporary license benefit me?**
-   - A free trial license provides full feature access, helping you evaluate Aspose.Slides before making a purchase decision.
+**What are some common issues when accessing chart data sources?**  
+Common problems include incorrect file paths or misidentification of shape types as charts.
+
+**How does obtaining a temporary license benefit me?**  
+A free trial license provides full feature access, helping you evaluate Aspose.Slides before making a purchase decision.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

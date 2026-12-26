@@ -176,20 +176,20 @@ def export_slides_to_images():
 
 ## 常見問題部分
 
-1. **什麼是 PDF/A 合規性？**
-   - PDF/A 是便攜式文件格式 (PDF) 的 ISO 標準化版本，專門用於數位保存。
+**什麼是 PDF/A 合規性？**  
+PDF/A 是便攜式文件格式 (PDF) 的 ISO 標準化版本，專門用於數位保存。
 
-2. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供 .NET、Java 等函式庫。檢查他們的 [文件](https://reference.aspose.com/slides/python-net/) 了解詳情。
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供 .NET、Java 等函式庫。檢查他們的 [文件](https://reference.aspose.com/slides/python-net/) 了解詳情。
 
-3. **如何有效率地處理大型簡報？**
-   - 利用批次並優化導出設定來有效管理記憶體使用情況。
+**如何有效率地處理大型簡報？**  
+利用批次並優化導出設定來有效管理記憶體使用情況。
 
-4. **Aspose.Slides 的系統需求是什麼？**
-   - 它需要 Python 環境（3.6 或更高版本），並且可以透過 pip 安裝。
+**Aspose.Slides 的系統需求是什麼？**  
+它需要 Python 環境（3.6 或更高版本），並且可以透過 pip 安裝。
 
-5. **我可以將 Aspose.Slides 與雲端服務整合嗎？**
-   - 是的，Aspose 提供了有助於與各種雲端平台整合的 API。
+**我可以將 Aspose.Slides 與雲端服務整合嗎？**  
+是的，Aspose 提供了有助於與各種雲端平台整合的 API。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

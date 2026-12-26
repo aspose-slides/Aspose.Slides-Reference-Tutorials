@@ -124,16 +124,21 @@ Você aprendeu a configurar diretórios e criar apresentações usando o Aspose.
 Pronto para ir mais longe? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides sem uma licença?** 
-   Sim, mas você encontrará limitações de avaliação.
-2. **Como atualizo o Aspose.Slides depois de instalado?**
-   Use o gerenciador de pacotes para encontrar e instalar atualizações.
-3. **Em quais formatos o Aspose.Slides pode salvar apresentações?**
-   Vários formatos, incluindo .pptx, .pdf e mais.
-4. **A criação de diretórios é segura com esse método?**
-   Sim, ele verifica a existência antes de criar, evitando erros.
-5. **Posso automatizar atualizações de apresentações usando o Aspose.Slides?**
-   Com certeza! Automatize as modificações e salvamentos de slides conforme necessário.
+
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas você encontrará limitações de avaliação.
+
+**Como atualizo o Aspose.Slides depois de instalado?**  
+Use o gerenciador de pacotes para encontrar e instalar atualizações.
+
+**Em quais formatos o Aspose.Slides pode salvar apresentações?**  
+Vários formatos, incluindo .pptx, .pdf e mais.
+
+**A criação de diretórios é segura com esse método?**  
+Sim, ele verifica a existência antes de criar, evitando erros.
+
+**Posso automatizar atualizações de apresentações usando o Aspose.Slides?**  
+Com certeza! Automatize as modificações e salvamentos de slides conforme necessário.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -140,16 +140,21 @@ Genom att följa den här guiden har du lärt dig hur du döljer specifika forme
 Vi uppmuntrar dig att implementera den här lösningen i dina projekt. Vid utmaningar, se resurserna nedan eller sök support på forumet.
 
 ## FAQ-sektion
-1. **Vad är alternativ text?**
-   Alternativ text gör det möjligt att tilldela en beskrivande etikett till former för enklare identifiering och manipulation i koden.
-2. **Kan jag dölja former med olika typer av text?**
-   Ja, vilken sträng som helst som tilldelats som alternativ text kan användas för att dölja.
-3. **Finns det en gräns för hur många former jag kan dölja?**
-   Det finns ingen inneboende gräns, men prestandan kan variera med större presentationer.
-4. **Hur säkerställer jag att mitt program hanterar stora presentationer effektivt?**
-   Optimera resursanvändningen genom att hantera minne effektivt och uppdatera Aspose.Slides regelbundet.
-5. **Var kan jag hitta ytterligare stöd om det behövs?**
-   Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) eller konsultera deras omfattande dokumentation för ytterligare hjälp.
+
+**Vad är alternativ text?**  
+Alternativ text gör det möjligt att tilldela en beskrivande etikett till former för enklare identifiering och manipulation i koden.
+
+**Kan jag dölja former med olika typer av text?**  
+Ja, vilken sträng som helst som tilldelats som alternativ text kan användas för att dölja.
+
+**Finns det en gräns för hur många former jag kan dölja?**  
+Det finns ingen inneboende gräns, men prestandan kan variera med större presentationer.
+
+**Hur säkerställer jag att mitt program hanterar stora presentationer effektivt?**  
+Optimera resursanvändningen genom att hantera minne effektivt och uppdatera Aspose.Slides regelbundet.
+
+**Var kan jag hitta ytterligare stöd om det behövs?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) eller konsultera deras omfattande dokumentation för ytterligare hjälp.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -135,20 +135,21 @@ Att bemästra möjligheten att växla mellan mediekontroller i PowerPoint-bilder
 Redo att ta dina presentationer till nästa nivå? Testa att implementera dessa lösningar idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för .NET till?**
-   - Aspose.Slides för .NET är ett omfattande bibliotek för att hantera PowerPoint-filer programmatiskt, vilket gör det möjligt för utvecklare att skapa och manipulera bilder.
 
-2. **Hur aktiverar jag mediekontroller i min presentation med Aspose.Slides?**
-   - Ställ in `ShowMediaControls` egendom av `SlideShowSettings` till `true`.
+**Vad används Aspose.Slides för .NET till?**  
+Aspose.Slides för .NET är ett omfattande bibliotek för att hantera PowerPoint-filer programmatiskt, vilket gör det möjligt för utvecklare att skapa och manipulera bilder.
 
-3. **Kan jag inaktivera mediekontroller efter att de har aktiverats?**
-   - Ja, bara att ställa in `ShowMediaControls` till `false` när du vill dölja dem.
+**Hur aktiverar jag mediekontroller i min presentation med Aspose.Slides?**  
+Ställ in `ShowMediaControls` egendom av `SlideShowSettings` till `true`.
 
-4. **Vilka prestandaaspekter finns det att beakta när man använder Aspose.Slides?**
-   - Optimera din presentationsstorlek och hantera resurser effektivt i din .NET-applikation.
+**Kan jag inaktivera mediekontroller efter att de har aktiverats?**  
+Ja, bara att ställa in `ShowMediaControls` till `false` när du vill dölja dem.
 
-5. **Var kan jag hitta mer information om Aspose.Slides för .NET?**
-   - Besök den officiella [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/).
+**Vilka prestandaaspekter finns det att beakta när man använder Aspose.Slides?**  
+Optimera din presentationsstorlek och hantera resurser effektivt i din .NET-applikation.
+
+**Var kan jag hitta mer information om Aspose.Slides för .NET?**  
+Besök den officiella [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/).
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -138,16 +138,20 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 
 ## Section FAQ
 
-1. **Comment appliquer différents styles dans un même paragraphe ?**
-   - Utilisez le `end_paragraph_portion_format` propriété permettant de définir une mise en forme spécifique pour les parties à la fin d'un paragraphe.
-2. **Puis-je modifier les polices et les tailles dans Aspose.Slides ?**
-   - Oui, vous pouvez personnaliser les types et les tailles de police à l'aide de propriétés telles que `font_height` et `latin_font`.
-3. **Est-il possible d'intégrer Aspose.Slides avec d'autres langages de programmation ?**
-   - Bien que ce didacticiel se concentre sur Python, Aspose.Slides est également disponible pour .NET, Java et plus encore.
-4. **Que faire si je rencontre des erreurs d’installation avec pip ?**
-   - Assurez-vous que votre environnement Python est correctement configuré et que vous disposez d’un accès réseau pour télécharger des packages.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez les forums Aspose ou consultez leur documentation complète pour obtenir des conseils de dépannage et une assistance communautaire.
+**Comment appliquer différents styles dans un même paragraphe ?**  
+Utilisez le `end_paragraph_portion_format` propriété permettant de définir une mise en forme spécifique pour les parties à la fin d'un paragraphe.
+
+**Puis-je modifier les polices et les tailles dans Aspose.Slides ?**  
+Oui, vous pouvez personnaliser les types et les tailles de police à l'aide de propriétés telles que `font_height` et `latin_font`.
+
+**Est-il possible d'intégrer Aspose.Slides avec d'autres langages de programmation ?**  
+Bien que ce didacticiel se concentre sur Python, Aspose.Slides est également disponible pour .NET, Java et plus encore.
+
+**Que faire si je rencontre des erreurs d’installation avec pip ?**  
+Assurez-vous que votre environnement Python est correctement configuré et que vous disposez d’un accès réseau pour télécharger des packages.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez les forums Aspose ou consultez leur documentation complète pour obtenir des conseils de dépannage et une assistance communautaire.
 
 ## Ressources
 - **Documentation**: [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

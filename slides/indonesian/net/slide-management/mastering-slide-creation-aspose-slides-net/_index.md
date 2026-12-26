@@ -135,20 +135,21 @@ Jelajahi lebih jauh dengan bereksperimen dengan berbagai elemen slide, seperti g
 **Siap untuk meningkatkan keterampilan presentasi Anda?** Pelajari Aspose.Slides hari ini dan ubah cara Anda membuat slide!
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menyesuaikan warna teks di Aspose.Slides?**
-   - Gunakan `PortionFormat.FillFormat` properti untuk mengatur warna isian yang diinginkan untuk bagian teks.
 
-2. **Bisakah saya menambahkan poin-poin menggunakan Aspose.Slides?**
-   - Ya, konfigurasikan `Paragraph.ParagraphFormat.Bullet.Type` Dan `Paragraph.ParagraphFormat.Bullet.Char` properti.
+**Bagaimana cara menyesuaikan warna teks di Aspose.Slides?**  
+Gunakan `PortionFormat.FillFormat` properti untuk mengatur warna isian yang diinginkan untuk bagian teks.
 
-3. **Apakah mungkin untuk memformat beberapa paragraf sekaligus?**
-   - Meskipun kustomisasi individual mudah dilakukan, pertimbangkan untuk mengulang paragraf untuk menerapkan perubahan format massal.
+**Bisakah saya menambahkan poin-poin menggunakan Aspose.Slides?**  
+Ya, konfigurasikan `Paragraph.ParagraphFormat.Bullet.Type` Dan `Paragraph.ParagraphFormat.Bullet.Char` properti.
 
-4. **Bagaimana saya dapat menangani presentasi besar secara efisien?**
-   - Optimalkan dengan meminimalkan elemen yang membutuhkan banyak sumber daya dan membuang objek yang tidak digunakan secara teratur.
+**Apakah mungkin untuk memformat beberapa paragraf sekaligus?**  
+Meskipun kustomisasi individual mudah dilakukan, pertimbangkan untuk mengulang paragraf untuk menerapkan perubahan format massal.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Lihat di sini [Repositori GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) untuk sampel yang disumbangkan komunitas.
+**Bagaimana saya dapat menangani presentasi besar secara efisien?**  
+Optimalkan dengan meminimalkan elemen yang membutuhkan banyak sumber daya dan membuang objek yang tidak digunakan secara teratur.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Lihat di sini [Repositori GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) untuk sampel yang disumbangkan komunitas.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).

@@ -171,20 +171,20 @@ Experimente essas técnicas em seu próximo projeto e veja como a automação po
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores criar, modificar e manipular apresentações do PowerPoint programaticamente.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar, modificar e manipular apresentações do PowerPoint programaticamente.
 
-2. **Como instalo o Aspose.Slides para .NET?**
-   - Instale por meio do .NET CLI, do Console do Gerenciador de Pacotes ou da interface do usuário do Gerenciador de Pacotes NuGet, conforme mostrado na seção de configuração.
+**Como instalo o Aspose.Slides para .NET?**  
+Instale por meio do .NET CLI, do Console do Gerenciador de Pacotes ou da interface do usuário do Gerenciador de Pacotes NuGet, conforme mostrado na seção de configuração.
 
-3. **Posso usar o Aspose.Slides sem uma licença?**
-   - Sim, mas com limitações. Considere obter uma avaliação gratuita ou uma licença temporária para acesso completo aos recursos.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere obter uma avaliação gratuita ou uma licença temporária para acesso completo aos recursos.
 
-4. **Como faço para salvar uma apresentação programaticamente?**
-   - Use o `Save` método em seu `Presentation` objeto, especificando o caminho e o formato do arquivo (por exemplo, SaveFormat.Pptx).
+**Como faço para salvar uma apresentação programaticamente?**  
+Use o `Save` método em seu `Presentation` objeto, especificando o caminho e o formato do arquivo (por exemplo, SaveFormat.Pptx).
 
-5. **E se meu diretório não existir ao salvar um arquivo?**
-   - Implemente verificações de diretório conforme mostrado neste tutorial para criar diretórios conforme necessário.
+**E se meu diretório não existir ao salvar um arquivo?**  
+Implemente verificações de diretório conforme mostrado neste tutorial para criar diretórios conforme necessário.
 
 ## Recursos
 

@@ -125,16 +125,20 @@ Aspose.Slides를 다른 시스템과 통합하거나 라이브러리에서 제�
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides는 무엇에 사용되나요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Slides를 사용하여 대규모 프레젠테이션을 처리하려면 어떻게 해야 하나요?**
-   - 슬라이드를 일괄적으로 처리하고 메모리 관리를 위해 코드를 최적화하는 것을 고려하세요.
-3. **슬라이드 형식을 자동으로 사용자 정의할 수 있나요?**
-   - 네, 디자인 사양에 맞게 채우기 및 선 형식을 프로그래밍 방식으로 조정할 수 있습니다.
-4. **문제가 발생하면 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 공식적인 지원을 위해.
-5. **Python에서 Aspose.Slides를 사용하는 더 많은 예는 어디에서 찾을 수 있나요?**
-   - 포괄적인 문서를 탐색하세요 [Aspose의 참조 사이트](https://reference.aspose.com/slides/python-net/).
+**Python용 Aspose.Slides는 무엇에 사용되나요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Slides를 사용하여 대규모 프레젠테이션을 처리하려면 어떻게 해야 하나요?**  
+슬라이드를 일괄적으로 처리하고 메모리 관리를 위해 코드를 최적화하는 것을 고려하세요.
+
+**슬라이드 형식을 자동으로 사용자 정의할 수 있나요?**  
+네, 디자인 사양에 맞게 채우기 및 선 형식을 프로그래밍 방식으로 조정할 수 있습니다.
+
+**문제가 발생하면 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 공식적인 지원을 위해.
+
+**Python에서 Aspose.Slides를 사용하는 더 많은 예는 어디에서 찾을 수 있나요?**  
+포괄적인 문서를 탐색하세요 [Aspose의 참조 사이트](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - **선적 서류 비치:** [Python 설명서용 Aspose Slides](https://reference.aspose.com/slides/python-net/)

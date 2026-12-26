@@ -148,20 +148,21 @@ Aby zapewnić optymalną wydajność:
 W tym samouczku nauczyłeś się, jak tworzyć prezentacje PowerPoint z wykresami i formułami przy użyciu Aspose.Slides dla .NET. Automatyzując te zadania, możesz zaoszczędzić czas i znacznie poprawić jakość swoich prezentacji. Rozważ eksplorację dalszych funkcji Aspose.Slides, aby odblokować większy potencjał w swoich działaniach automatyzacyjnych prezentacji.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom programowe tworzenie, edycję i manipulowanie plikami PowerPoint.
 
-2. **Czy mogę używać Aspose.Slides z dowolną wersją .NET Framework?**
-   - Tak, obsługuje wiele wersji, w tym .NET Core.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programowe tworzenie, edycję i manipulowanie plikami PowerPoint.
 
-3. **Jak radzić sobie ze skomplikowanymi formułami na wykresach?**
-   - Użyj `CalculateFormulas` metodę po ustawieniu formuły, aby zapewnić dokładność obliczeń.
+**Czy mogę używać Aspose.Slides z dowolną wersją .NET Framework?**  
+Tak, obsługuje wiele wersji, w tym .NET Core.
 
-4. **Jaki jest najlepszy sposób zarządzania pamięcią podczas korzystania z Aspose.Slides?**
-   - Wykorzystać `using` polecenia dotyczące automatycznego usuwania obiektów i minimalizacji przydziału dużych obiektów.
+**Jak radzić sobie ze skomplikowanymi formułami na wykresach?**  
+Użyj `CalculateFormulas` metodę po ustawieniu formuły, aby zapewnić dokładność obliczeń.
 
-5. **Czy można zintegrować Aspose.Slides z innymi systemami?**
-   - Tak, można zautomatyzować pobieranie danych z baz danych lub interfejsów API i włączać je do prezentacji.
+**Jaki jest najlepszy sposób zarządzania pamięcią podczas korzystania z Aspose.Slides?**  
+Wykorzystać `using` polecenia dotyczące automatycznego usuwania obiektów i minimalizacji przydziału dużych obiektów.
+
+**Czy można zintegrować Aspose.Slides z innymi systemami?**  
+Tak, można zautomatyzować pobieranie danych z baz danych lub interfejsów API i włączać je do prezentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

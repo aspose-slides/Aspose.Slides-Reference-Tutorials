@@ -130,16 +130,21 @@ You've learned how to retrieve and display effective duotone colors using Aspose
 - Consider automating presentation creation for regular reports or updates.
 
 ## FAQ Section
-1. **How do I get started with Aspose.Slides?**
-   - Install via pip and explore the [documentation](https://reference.aspose.com/slides/python-net/) for a comprehensive guide.
-2. **Can I use duotone effects on all slide types?**
-   - Duotone effects are applicable to slides with background images set in picture fill format.
-3. **What if my presentation doesn't display colors correctly?**
-   - Ensure your presentation file is properly formatted and supports the required features.
-4. **How do I extend the free trial license?**
-   - Consider purchasing a temporary or full license for extended use.
-5. **Where can I get support if I face issues?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/slides/11) for community assistance and expert advice.
+
+**How do I get started with Aspose.Slides?**  
+Install via pip and explore the [documentation](https://reference.aspose.com/slides/python-net/) for a comprehensive guide.
+
+**Can I use duotone effects on all slide types?**  
+Duotone effects are applicable to slides with background images set in picture fill format.
+
+**What if my presentation doesn't display colors correctly?**  
+Ensure your presentation file is properly formatted and supports the required features.
+
+**How do I extend the free trial license?**  
+Consider purchasing a temporary or full license for extended use.
+
+**Where can I get support if I face issues?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/slides/11) for community assistance and expert advice.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

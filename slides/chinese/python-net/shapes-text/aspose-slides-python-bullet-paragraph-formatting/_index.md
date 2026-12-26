@@ -177,16 +177,20 @@ Aspose.Slides 功能极其丰富。以下是该库在一些实际场景中的出
 
 ## 常见问题解答部分
 
-1. **使用 Python 在 PowerPoint 中格式化文本的最佳方法是什么？**
-   - 使用 Aspose.Slides 精确控制段落和项目符号格式。
-2. **如何安装 Aspose.Slides for Python？**
-   - 跑步 `pip install aspose.slides` 在您的终端或命令提示符中。
-3. **我可以使用 Aspose.Slides 自定义项目符号吗？**
-   - 是的，使用 `bullet.char` 属性来定义自定义符号。
-4. **使用 Aspose.Slides 时应考虑哪些性能问题？**
-   - 优化资源使用并遵循 Python 内存管理实践。
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细指南。
+**使用 Python 在 PowerPoint 中格式化文本的最佳方法是什么？**  
+使用 Aspose.Slides 精确控制段落和项目符号格式。
+
+**如何安装 Aspose.Slides for Python？**  
+跑步 `pip install aspose.slides` 在您的终端或命令提示符中。
+
+**我可以使用 Aspose.Slides 自定义项目符号吗？**  
+是的，使用 `bullet.char` 属性来定义自定义符号。
+
+**使用 Aspose.Slides 时应考虑哪些性能问题？**  
+优化资源使用并遵循 Python 内存管理实践。
+
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细指南。
 
 ## 资源
 

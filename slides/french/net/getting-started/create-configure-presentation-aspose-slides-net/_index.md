@@ -146,16 +146,21 @@ Aspose.Slides pour .NET offre de nombreuses applications concrètes :
 Vous devriez maintenant maîtriser parfaitement la création et la configuration de diapositives de présentation avec Aspose.Slides .NET. Vous avez appris à ajouter des arrière-plans personnalisés, à organiser des sections et à implémenter des fonctionnalités avancées comme SummaryZoomFrames. Pour explorer davantage les possibilités d'Aspose.Slides, envisagez d'explorer des fonctionnalités plus complexes comme les animations ou l'intégration de vos présentations à d'autres systèmes.
 
 ## Section FAQ
-1. **Comment changer la couleur d'arrière-plan de manière dynamique ?**
-   - Vous pouvez définir des couleurs à l'aide de couleurs prédéfinies `Color` objets en C# ou utilisez des valeurs RVB pour des couleurs personnalisées.
-2. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, il est optimisé pour les performances, mais soyez attentif à l'utilisation des ressources avec des présentations extrêmement volumineuses.
-3. **Quelles sont les alternatives à SummaryZoomFrames ?**
-   - Vous pouvez utiliser des images miniatures ou des diapositives d’aperçu comme méthodes alternatives pour fournir une vue récapitulative.
-4. **Existe-t-il un support pour l’exportation de présentations dans des formats autres que PPTX ?**
-   - Oui, Aspose.Slides prend en charge plusieurs formats d'exportation, notamment les fichiers PDF et image.
-5. **Comment puis-je résoudre les problèmes avec Aspose.Slides ?**
-   - Vérifiez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour des solutions ou posez vos questions là-bas.
+
+**Comment changer la couleur d'arrière-plan de manière dynamique ?**  
+Vous pouvez définir des couleurs à l'aide de couleurs prédéfinies `Color` objets en C# ou utilisez des valeurs RVB pour des couleurs personnalisées.
+
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, il est optimisé pour les performances, mais soyez attentif à l'utilisation des ressources avec des présentations extrêmement volumineuses.
+
+**Quelles sont les alternatives à SummaryZoomFrames ?**  
+Vous pouvez utiliser des images miniatures ou des diapositives d’aperçu comme méthodes alternatives pour fournir une vue récapitulative.
+
+**Existe-t-il un support pour l’exportation de présentations dans des formats autres que PPTX ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats d'exportation, notamment les fichiers PDF et image.
+
+**Comment puis-je résoudre les problèmes avec Aspose.Slides ?**  
+Vérifiez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour des solutions ou posez vos questions là-bas.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

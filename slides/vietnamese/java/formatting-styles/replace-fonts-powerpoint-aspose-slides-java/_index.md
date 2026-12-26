@@ -144,16 +144,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào dự
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**
-   - Vâng, lặp lại `replaceFont` phương pháp cho từng cặp phông chữ nguồn và đích.
-2. **Nó có hoạt động với tất cả các phiên bản tệp PowerPoint không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng PowerPoint. Tuy nhiên, hãy luôn kiểm tra bản trình bày của bạn sau khi thay đổi.
-3. **Nếu phông chữ tôi muốn thay thế chưa được cài đặt trên máy của tôi thì sao?**
-   - Đảm bảo cả phông chữ nguồn và phông chữ đích đều có sẵn trong thư mục phông chữ của hệ thống.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy xem xét xử lý hàng loạt và tối ưu hóa việc phân bổ bộ nhớ như đã thảo luận trong phần Cân nhắc về hiệu suất ở trên.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**  
+Vâng, lặp lại `replaceFont` phương pháp cho từng cặp phông chữ nguồn và đích.
+
+**Nó có hoạt động với tất cả các phiên bản tệp PowerPoint không?**  
+Aspose.Slides hỗ trợ nhiều định dạng PowerPoint. Tuy nhiên, hãy luôn kiểm tra bản trình bày của bạn sau khi thay đổi.
+
+**Nếu phông chữ tôi muốn thay thế chưa được cài đặt trên máy của tôi thì sao?**  
+Đảm bảo cả phông chữ nguồn và phông chữ đích đều có sẵn trong thư mục phông chữ của hệ thống.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy xem xét xử lý hàng loạt và tối ưu hóa việc phân bổ bộ nhớ như đã thảo luận trong phần Cân nhắc về hiệu suất ở trên.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/slides/java/

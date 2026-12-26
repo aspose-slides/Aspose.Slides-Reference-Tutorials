@@ -148,20 +148,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Schritte in Ihrem nächsten Pr
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für Python?** 
-   Eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert mit Python bearbeiten können.
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert mit Python bearbeiten können.
 
-2. **Kann ich diesen Code nur für vorhandene Folien verwenden?**
-   Ja, ändern Sie die `pres.slides[0]` Zeile, um auf einen anderen Folienindex oder -namen zu verweisen.
+**Kann ich diesen Code nur für vorhandene Folien verwenden?**  
+Ja, ändern Sie die `pres.slides[0]` Zeile, um auf einen anderen Folienindex oder -namen zu verweisen.
 
-3. **Wie passe ich Textfeldstile an?**
-   Verwenden Sie zusätzliche Aspose.Slides-Eigenschaften und -Methoden, um Schriftgröße, Farbe und andere Formatierungsoptionen anzupassen.
+**Wie passe ich Textfeldstile an?**  
+Verwenden Sie zusätzliche Aspose.Slides-Eigenschaften und -Methoden, um Schriftgröße, Farbe und andere Formatierungsoptionen anzupassen.
 
-4. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   Sie müssen es über das Kaufportal von Aspose erneuern oder die Testversion mit Einschränkungen weiter verwenden.
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Sie müssen es über das Kaufportal von Aspose erneuern oder die Testversion mit Einschränkungen weiter verwenden.
 
-5. **Gibt es Alternativen zu Aspose.Slides für Python?**
-   Andere Bibliotheken wie `python-pptx` bieten ähnliche Funktionen, unterstützen aber möglicherweise nicht alle von Aspose.Slides bereitgestellten Funktionen.
+**Gibt es Alternativen zu Aspose.Slides für Python?**  
+Andere Bibliotheken wie `python-pptx` bieten ähnliche Funktionen, unterstützen aber möglicherweise nicht alle von Aspose.Slides bereitgestellten Funktionen.
 
 ## Ressourcen
 

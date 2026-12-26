@@ -139,16 +139,20 @@ Erwägen Sie als nächste Schritte, weitere Funktionen von Aspose.Slides zu erku
 
 ## FAQ-Bereich
 
-1. **Kann ich auf Dokumenteigenschaften aus passwortgeschützten Dateien zugreifen?**
-   - Ja, aber Sie müssen die `password` Parameter in `LoadOptions`.
-2. **Was ist, wenn Aspose.Slides meine Präsentation nicht lädt?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist, und überprüfen Sie, ob Ihre Python-Umgebung richtig konfiguriert ist.
-3. **Wie installiere ich Aspose.Slides, wenn Pip fehlschlägt?**
-   - Überprüfen Sie Ihre Internetverbindung, stellen Sie sicher, dass Sie über ausreichende Berechtigungen verfügen, oder versuchen Sie es mit einer virtuellen Umgebung.
-4. **Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Slides?**
-   - Die kostenlose Testversion kann die Nutzung auf bestimmte Funktionen beschränken. Erwägen Sie den Kauf einer Lizenz für den vollständigen Zugriff.
-5. **Wie kann ich zur Community beitragen, wenn ich neue Anwendungsfälle entwickle?**
-   - Teilen Sie Ihre Erfahrungen und Code-Schnipsel in Foren wie [Asposes Support-Forum](https://forum.aspose.com/c/slides/11).
+**Kann ich auf Dokumenteigenschaften aus passwortgeschützten Dateien zugreifen?**  
+Ja, aber Sie müssen die `password` Parameter in `LoadOptions`.
+
+**Was ist, wenn Aspose.Slides meine Präsentation nicht lädt?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, und überprüfen Sie, ob Ihre Python-Umgebung richtig konfiguriert ist.
+
+**Wie installiere ich Aspose.Slides, wenn Pip fehlschlägt?**  
+Überprüfen Sie Ihre Internetverbindung, stellen Sie sicher, dass Sie über ausreichende Berechtigungen verfügen, oder versuchen Sie es mit einer virtuellen Umgebung.
+
+**Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Slides?**  
+Die kostenlose Testversion kann die Nutzung auf bestimmte Funktionen beschränken. Erwägen Sie den Kauf einer Lizenz für den vollständigen Zugriff.
+
+**Wie kann ich zur Community beitragen, wenn ich neue Anwendungsfälle entwickle?**  
+Teilen Sie Ihre Erfahrungen und Code-Schnipsel in Foren wie [Asposes Support-Forum](https://forum.aspose.com/c/slides/11).
 
 ## Ressourcen
 

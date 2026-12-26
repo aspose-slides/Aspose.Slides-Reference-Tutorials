@@ -155,16 +155,21 @@ Anda telah mempelajari cara mengonversi presentasi PowerPoint menjadi gambar TIF
 Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi beberapa slide sekaligus?**
-   Ya, tentukan serangkaian nomor slide saat menyimpan presentasi.
-2. **Apa itu kompresi CCITT4?**
-   Ini adalah metode kompresi lossless yang ideal untuk gambar monokrom.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   Pertimbangkan pemrosesan secara berkelompok dan membebaskan sumber daya dengan segera dengan `dispose()`.
-4. **Apakah ada format gambar lain yang didukung oleh Aspose.Slides?**
-   Ya, ini mendukung berbagai format seperti JPEG, PNG, BMP, dll.
-5. **Bagaimana jika berkas keluaran terlalu besar?**
-   Sesuaikan pengaturan kompresi atau konversi slide individual secara terpisah untuk mengelola ukuran.
+
+**Bisakah saya mengonversi beberapa slide sekaligus?**  
+Ya, tentukan serangkaian nomor slide saat menyimpan presentasi.
+
+**Apa itu kompresi CCITT4?**  
+Ini adalah metode kompresi lossless yang ideal untuk gambar monokrom.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan pemrosesan secara berkelompok dan membebaskan sumber daya dengan segera dengan `dispose()`.
+
+**Apakah ada format gambar lain yang didukung oleh Aspose.Slides?**  
+Ya, ini mendukung berbagai format seperti JPEG, PNG, BMP, dll.
+
+**Bagaimana jika berkas keluaran terlalu besar?**  
+Sesuaikan pengaturan kompresi atau konversi slide individual secara terpisah untuk mengelola ukuran.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

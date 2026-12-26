@@ -164,16 +164,21 @@ Je hebt nu geleerd hoe je vormen programmatisch kunt toevoegen en verbergen met 
 Probeer deze technieken vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Java?**
-   - Een bibliotheek waarmee Java-ontwikkelaars PowerPoint-presentaties kunnen maken, wijzigen en converteren.
-2. **Hoe voeg ik aangepaste vormen toe aan mijn dia's?**
-   - Gebruik de `addAutoShape` methode met verschillende `ShapeType` enums om verschillende vormen toe te voegen.
-3. **Kan ik vormen dynamisch verbergen op basis van voorwaarden?**
-   - Ja, door alternatieve tekst te gebruiken en deze te controleren aan de hand van specifieke voorwaarden in uw code.
-4. **Wat zijn enkele veelvoorkomende problemen bij het opslaan van presentaties?**
-   - Zorg ervoor dat de uitvoermap correct is gespecificeerd en schrijfbaar is.
-5. **Hoe kan ik de prestaties van grote presentaties beheren?**
-   - Optimaliseer de vormweergave en beheer het geheugen efficiënt om soepele prestaties te behouden.
+
+**Wat is Aspose.Slides voor Java?**  
+Een bibliotheek waarmee Java-ontwikkelaars PowerPoint-presentaties kunnen maken, wijzigen en converteren.
+
+**Hoe voeg ik aangepaste vormen toe aan mijn dia's?**  
+Gebruik de `addAutoShape` methode met verschillende `ShapeType` enums om verschillende vormen toe te voegen.
+
+**Kan ik vormen dynamisch verbergen op basis van voorwaarden?**  
+Ja, door alternatieve tekst te gebruiken en deze te controleren aan de hand van specifieke voorwaarden in uw code.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opslaan van presentaties?**  
+Zorg ervoor dat de uitvoermap correct is gespecificeerd en schrijfbaar is.
+
+**Hoe kan ik de prestaties van grote presentaties beheren?**  
+Optimaliseer de vormweergave en beheer het geheugen efficiënt om soepele prestaties te behouden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

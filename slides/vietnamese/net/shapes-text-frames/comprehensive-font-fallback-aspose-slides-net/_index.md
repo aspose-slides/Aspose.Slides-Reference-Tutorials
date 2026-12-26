@@ -139,25 +139,20 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và áp dụng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Quy tắc dự phòng phông chữ là gì?**
-   
-   Quy tắc dự phòng phông chữ chỉ định phông chữ thay thế để sử dụng khi phông chữ chính không khả dụng cho một số ký tự nhất định.
+**Quy tắc dự phòng phông chữ là gì?**  
+Quy tắc dự phòng phông chữ chỉ định phông chữ thay thế để sử dụng khi phông chữ chính không khả dụng cho một số ký tự nhất định.
 
-2. **Làm thế nào để tôi kiểm tra các quy tắc dự phòng phông chữ của mình?**
-   
-   Tạo các tài liệu mẫu chứa các phạm vi Unicode cụ thể và kiểm tra cách hiển thị của chúng trên các nền tảng khác nhau.
+**Làm thế nào để tôi kiểm tra các quy tắc dự phòng phông chữ của mình?**  
+Tạo các tài liệu mẫu chứa các phạm vi Unicode cụ thể và kiểm tra cách hiển thị của chúng trên các nền tảng khác nhau.
 
-3. **Aspose.Slides có thể xử lý tất cả các phạm vi Unicode không?**
-   
-   Có, nhưng hãy đảm bảo bạn ánh xạ từng phạm vi cần thiết với phông chữ phù hợp.
+**Aspose.Slides có thể xử lý tất cả các phạm vi Unicode không?**  
+Có, nhưng hãy đảm bảo bạn ánh xạ từng phạm vi cần thiết với phông chữ phù hợp.
 
-4. **Tôi phải làm gì nếu không có phông chữ nào đó?**
-   
-   Đảm bảo các quy tắc dự phòng được thiết lập chính xác hoặc bao gồm các phông chữ cần thiết trong gói phân phối của bạn.
+**Tôi phải làm gì nếu không có phông chữ nào đó?**  
+Đảm bảo các quy tắc dự phòng được thiết lập chính xác hoặc bao gồm các phông chữ cần thiết trong gói phân phối của bạn.
 
-5. **Có giới hạn số lượng quy tắc dự phòng không?**
-   
-   Không có giới hạn nghiêm ngặt, nhưng các quy tắc quá mức có thể ảnh hưởng đến hiệu suất và việc sử dụng bộ nhớ.
+**Có giới hạn số lượng quy tắc dự phòng không?**  
+Không có giới hạn nghiêm ngặt, nhưng các quy tắc quá mức có thể ảnh hưởng đến hiệu suất và việc sử dụng bộ nhớ.
 
 ## Tài nguyên
 

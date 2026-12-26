@@ -128,20 +128,21 @@ Neste tutorial, exploramos como clonar slides entre apresentações do PowerPoin
 Pronto para dar o próximo passo? Experimente diferentes configurações ou explore recursos adicionais no [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Seção de perguntas frequentes
-1. **Posso clonar vários slides de uma vez?**
-   Sim, você pode percorrer os slides e usar `add_clone()` para cada um.
 
-2. **O que acontece se já existir um slide na apresentação de destino?**
-   Você precisará lidar com duplicatas programaticamente ou ajustar manualmente a lógica do seu código.
+**Posso clonar vários slides de uma vez?**  
+Sim, você pode percorrer os slides e usar `add_clone()` para cada um.
 
-3. **Como posso acessar elementos individuais de um slide clonado?**
-   Acesse elementos usando a indexação padrão do Python após a clonagem.
+**O que acontece se já existir um slide na apresentação de destino?**  
+Você precisará lidar com duplicatas programaticamente ou ajustar manualmente a lógica do seu código.
 
-4. **Existe um limite para o número de slides que podem ser clonados?**
-   Não há limite específico, mas considere o desempenho ao lidar com apresentações grandes.
+**Como posso acessar elementos individuais de um slide clonado?**  
+Acesse elementos usando a indexação padrão do Python após a clonagem.
 
-5. **Onde posso encontrar recursos mais avançados?**
-   Explore mais em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
+**Existe um limite para o número de slides que podem ser clonados?**  
+Não há limite específico, mas considere o desempenho ao lidar com apresentações grandes.
+
+**Onde posso encontrar recursos mais avançados?**  
+Explore mais em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Slides para Python](https://reference.aspose.com/slides/python-net/)

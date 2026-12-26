@@ -161,16 +161,21 @@ Você aprendeu a converter apresentações do PowerPoint para o formato HTML, pr
 Pronto para experimentar? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Quais são os benefícios de usar o Aspose.Slides para Java?**
-   - Oferece conversões de alta fidelidade e amplas opções de personalização.
-2. **Posso converter apresentações com multimídia incorporada em HTML?**
-   - Sim, mas certifique-se de que seu ambiente de saída suporte os tipos de mídia.
-3. **É possível excluir slides específicos durante a conversão?**
-   - O Aspose.Slides permite controle no nível dos slides; você pode selecionar programaticamente quais slides incluir ou excluir.
-4. **Como lidar com o licenciamento de um projeto comercial?**
-   - Compre uma licença através de [Portal de compras da Aspose](https://purchase.aspose.com/buy).
-5. **E se as fontes não forem exibidas corretamente na saída HTML?**
-   - Verifique sua lista de exclusão de fontes e verifique se as fontes necessárias estão instaladas no seu sistema.
+
+**Quais são os benefícios de usar o Aspose.Slides para Java?**  
+Oferece conversões de alta fidelidade e amplas opções de personalização.
+
+**Posso converter apresentações com multimídia incorporada em HTML?**  
+Sim, mas certifique-se de que seu ambiente de saída suporte os tipos de mídia.
+
+**É possível excluir slides específicos durante a conversão?**  
+O Aspose.Slides permite controle no nível dos slides; você pode selecionar programaticamente quais slides incluir ou excluir.
+
+**Como lidar com o licenciamento de um projeto comercial?**  
+Compre uma licença através de [Portal de compras da Aspose](https://purchase.aspose.com/buy).
+
+**E se as fontes não forem exibidas corretamente na saída HTML?**  
+Verifique sua lista de exclusão de fontes e verifique se as fontes necessárias estão instaladas no seu sistema.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Java do Aspose.Slides](https://reference.aspose.com/slides/java/).

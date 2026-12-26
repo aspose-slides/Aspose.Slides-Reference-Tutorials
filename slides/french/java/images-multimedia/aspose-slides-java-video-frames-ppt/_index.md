@@ -171,16 +171,20 @@ Vous maîtrisez désormais les bases de l'ajout d'images vidéo dans les présen
 
 ## Section FAQ
 
-1. **Comment configurer Aspose.Slides pour mon premier projet ?**
-   - Utilisez Maven ou Gradle pour inclure la bibliothèque dans les dépendances de votre projet.
-2. **Puis-je ajouter des vidéos de différents formats ?**
-   - Oui, Aspose.Slides prend en charge différents formats vidéo.
-3. **Que dois-je prendre en compte lors de l’ajout de vidéos volumineuses ?**
-   - Optimisez vos fichiers vidéo en termes de taille et de performances.
-4. **Comment résoudre les problèmes de lecture vidéo dans les diapositives ?**
-   - Assurez-vous que le format vidéo est pris en charge et vérifiez les chemins d'accès aux fichiers.
-5. **Existe-t-il des limitations sur la taille des images vidéo ?**
-   - Les tailles du cadre doivent correspondre aux dimensions de votre diapositive ; testez différentes configurations pour de meilleurs résultats.
+**Comment configurer Aspose.Slides pour mon premier projet ?**  
+Utilisez Maven ou Gradle pour inclure la bibliothèque dans les dépendances de votre projet.
+
+**Puis-je ajouter des vidéos de différents formats ?**  
+Oui, Aspose.Slides prend en charge différents formats vidéo.
+
+**Que dois-je prendre en compte lors de l’ajout de vidéos volumineuses ?**  
+Optimisez vos fichiers vidéo en termes de taille et de performances.
+
+**Comment résoudre les problèmes de lecture vidéo dans les diapositives ?**  
+Assurez-vous que le format vidéo est pris en charge et vérifiez les chemins d'accès aux fichiers.
+
+**Existe-t-il des limitations sur la taille des images vidéo ?**  
+Les tailles du cadre doivent correspondre aux dimensions de votre diapositive ; testez différentes configurations pour de meilleurs résultats.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -146,16 +146,20 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/iterate_shapes.pptx') as pres:
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 pip： `pip install aspose。slides`.
-2. **上下文管理器在本教程中的作用是什麼？**
-   - 上下文管理器確保演示文件正確關閉，防止資源洩漏。
-3. **我可以使用 Aspose.Slides 修改 SmartArt 造型嗎？**
-   - 是的，Aspose.Slides 允許您以程式設計方式編輯和更新 SmartArt 元素。
-4. **如何有效率地處理大型簡報？**
-   - 批次處理幻燈片並使用上下文管理器實現最佳資源管理。
-5. **使用 Aspose.Slides 時有哪些常見的故障排除技巧？**
-   - 確保檔案路徑正確，正確管理異常，並檢查程式庫版本之間的相容性問題。
+**如何安裝 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
+
+**上下文管理器在本教程中的作用是什麼？**  
+上下文管理器確保演示文件正確關閉，防止資源洩漏。
+
+**我可以使用 Aspose.Slides 修改 SmartArt 造型嗎？**  
+是的，Aspose.Slides 允許您以程式設計方式編輯和更新 SmartArt 元素。
+
+**如何有效率地處理大型簡報？**  
+批次處理幻燈片並使用上下文管理器實現最佳資源管理。
+
+**使用 Aspose.Slides 時有哪些常見的故障排除技巧？**  
+確保檔案路徑正確，正確管理異常，並檢查程式庫版本之間的相容性問題。
 
 ## 資源
 - **文件:** [Aspose Slides Python 文檔](https://reference.aspose.com/slides/python-net/)

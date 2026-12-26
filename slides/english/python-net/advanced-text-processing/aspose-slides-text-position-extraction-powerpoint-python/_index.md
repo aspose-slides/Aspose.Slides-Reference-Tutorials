@@ -137,20 +137,20 @@ Ready to dive deeper? Try implementing this solution with a sample PowerPoint fi
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to get started.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to get started.
 
-2. **What is a temporary license, and how can I obtain one?**
-   - A temporary license allows full access to features without restrictions. Apply through the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
+**What is a temporary license, and how can I obtain one?**  
+A temporary license allows full access to features without restrictions. Apply through the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
 
-3. **Can I extract coordinates from multiple slides?**
-   - Yes, iterate over `presentation.slides` to process each slide individually.
+**Can I extract coordinates from multiple slides?**  
+Yes, iterate over `presentation.slides` to process each slide individually.
 
-4. **What if my text shape index is incorrect?**
-   - Double-check your presentation structure and adjust the indices accordingly.
+**What if my text shape index is incorrect?**  
+Double-check your presentation structure and adjust the indices accordingly.
 
-5. **Are there any limitations in extracting coordinates with Aspose.Slides?**
-   - While powerful, ensure you have a valid license for full functionality beyond the trial period.
+**Are there any limitations in extracting coordinates with Aspose.Slides?**  
+While powerful, ensure you have a valid license for full functionality beyond the trial period.
 
 ## Resources
 

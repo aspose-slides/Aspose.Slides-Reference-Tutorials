@@ -130,16 +130,21 @@ Esplora funzionalità più avanzate come animazioni personalizzate o integra Asp
 **Invito all'azione:** Inizia a mettere in pratica queste tecniche oggi stesso e migliora la tua presentazione!
 
 ## Sezione FAQ
-1. **Cosa è `EffectType` in Aspose.Slides?**
-   - È un'enumerazione che definisce i diversi effetti di animazione che è possibile applicare alle presentazioni.
-2. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, è disponibile una prova gratuita. Per test prolungati o per un utilizzo in produzione, è possibile ottenere una licenza temporanea o completa.
-3. **Python è l'unico linguaggio supportato da Aspose.Slides?**
-   - No, supporta più linguaggi, tra cui .NET e Java.
-4. **Come posso integrare le animazioni nelle presentazioni esistenti?**
-   - Carica la tua presentazione utilizzando l'API di Aspose.Slides e applica animazioni a diapositive o elementi specifici.
-5. **Quali sono alcuni problemi comuni quando si inizia a usare Aspose.Slides in Python?**
-   - Tra i problemi più comuni rientrano errori di installazione, importazioni errate e problemi di attivazione della licenza.
+
+**Cosa è `EffectType` in Aspose.Slides?**  
+È un'enumerazione che definisce i diversi effetti di animazione che è possibile applicare alle presentazioni.
+
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, è disponibile una prova gratuita. Per test prolungati o per un utilizzo in produzione, è possibile ottenere una licenza temporanea o completa.
+
+**Python è l'unico linguaggio supportato da Aspose.Slides?**  
+No, supporta più linguaggi, tra cui .NET e Java.
+
+**Come posso integrare le animazioni nelle presentazioni esistenti?**  
+Carica la tua presentazione utilizzando l'API di Aspose.Slides e applica animazioni a diapositive o elementi specifici.
+
+**Quali sono alcuni problemi comuni quando si inizia a usare Aspose.Slides in Python?**  
+Tra i problemi più comuni rientrano errori di installazione, importazioni errate e problemi di attivazione della licenza.
 
 ## Risorse
 - [Documentazione di Aspose Slides](https://reference.aspose.com/slides/python-net/)

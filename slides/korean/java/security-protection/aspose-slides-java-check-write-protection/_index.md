@@ -160,9 +160,12 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 이제 Aspose.Slides for Java를 사용하여 프레젠테이션 쓰기 보호를 확인하는 방법을 알아보았습니다. `IPresentationInfo` 그리고 `IProtectionManager` 인터페이스를 통해 PowerPoint 프레젠테이션을 효과적으로 보호할 수 있습니다. 기술을 더욱 향상시키려면 Aspose.Slides의 추가 기능을 살펴보거나 다양한 구성을 시험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Slides란 무엇인가요?**  
-   Java용 Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하는 광범위한 기능을 제공하는 라이브러리입니다.
-2. **내 프로젝트에 Aspose.Slides를 어떻게 설정하나요?**  
-   Maven이나 Gradle 종속성으로 추가하거나, 릴리스 페이지에서 JAR 파일을 직접 다운로드할 수 있습니다.
-3. **열기 및 저장 작업에서 비밀번호 보호를 별도로 확인할 수 있나요?**  
-   네, 사용하세요 `IPresentationInfo` 공개 비밀번호 및 `IProtectionManager` 저장 관련 쓰기 보호를 관리합니다.
+
+**Aspose.Slides란 무엇인가요?**  
+Java용 Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하는 광범위한 기능을 제공하는 라이브러리입니다.
+
+**내 프로젝트에 Aspose.Slides를 어떻게 설정하나요?**  
+Maven이나 Gradle 종속성으로 추가하거나, 릴리스 페이지에서 JAR 파일을 직접 다운로드할 수 있습니다.
+
+**열기 및 저장 작업에서 비밀번호 보호를 별도로 확인할 수 있나요?**  
+네, 사용하세요 `IPresentationInfo` 공개 비밀번호 및 `IProtectionManager` 저장 관련 쓰기 보호를 관리합니다.

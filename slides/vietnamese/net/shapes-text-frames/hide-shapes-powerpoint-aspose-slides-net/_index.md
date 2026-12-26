@@ -140,16 +140,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách ẩn các h�
 Chúng tôi khuyến khích bạn triển khai giải pháp này trong các dự án của mình. Đối với các thách thức, hãy tham khảo các tài nguyên bên dưới hoặc tìm kiếm sự hỗ trợ trên diễn đàn.
 
 ## Phần Câu hỏi thường gặp
-1. **Văn bản thay thế là gì?**
-   Văn bản thay thế cho phép gán nhãn mô tả cho hình dạng để dễ dàng nhận dạng và thao tác trong mã.
-2. **Tôi có thể ẩn hình dạng có nhiều loại văn bản khác nhau không?**
-   Có, bất kỳ chuỗi ký tự nào được gán làm văn bản thay thế đều có thể được sử dụng cho mục đích ẩn.
-3. **Có giới hạn số lượng hình dạng tôi có thể ẩn không?**
-   Không có giới hạn cố hữu nào, nhưng hiệu suất có thể thay đổi đối với các bài thuyết trình lớn hơn.
-4. **Làm thế nào để đảm bảo ứng dụng của tôi xử lý hiệu quả các bài thuyết trình lớn?**
-   Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ hiệu quả và cập nhật Aspose.Slides thường xuyên.
-5. **Tôi có thể tìm thêm sự hỗ trợ ở đâu nếu cần?**
-   Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu toàn diện của họ để được hỗ trợ thêm.
+
+**Văn bản thay thế là gì?**  
+Văn bản thay thế cho phép gán nhãn mô tả cho hình dạng để dễ dàng nhận dạng và thao tác trong mã.
+
+**Tôi có thể ẩn hình dạng có nhiều loại văn bản khác nhau không?**  
+Có, bất kỳ chuỗi ký tự nào được gán làm văn bản thay thế đều có thể được sử dụng cho mục đích ẩn.
+
+**Có giới hạn số lượng hình dạng tôi có thể ẩn không?**  
+Không có giới hạn cố hữu nào, nhưng hiệu suất có thể thay đổi đối với các bài thuyết trình lớn hơn.
+
+**Làm thế nào để đảm bảo ứng dụng của tôi xử lý hiệu quả các bài thuyết trình lớn?**  
+Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ hiệu quả và cập nhật Aspose.Slides thường xuyên.
+
+**Tôi có thể tìm thêm sự hỗ trợ ở đâu nếu cần?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo tài liệu toàn diện của họ để được hỗ trợ thêm.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

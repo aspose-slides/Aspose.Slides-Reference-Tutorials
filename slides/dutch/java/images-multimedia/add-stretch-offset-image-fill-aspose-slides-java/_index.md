@@ -148,16 +148,21 @@ Als u de mogelijkheden nog verder wilt verkennen, kunt u experimenteren met ande
 - Ontdek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor meer geavanceerde functionaliteiten.
 
 ## FAQ-sectie
-1. **Hoe pas ik een rekoffset toe op meerdere dia's?**
-   - Doorloop de diaverzameling en herhaal het proces voor elke dia.
-2. **Kan ik deze functie gebruiken met andere afbeeldingsformaten?**
-   - Ja, Aspose.Slides ondersteunt verschillende afbeeldingformaten, zoals PNG, JPEG en BMP.
-3. **Wat moet ik doen als mijn presentatie vastloopt tijdens de verwerking?**
-   - Zorg ervoor dat er voldoende geheugen is toegewezen en controleer de bestandspaden op fouten.
-4. **Hoe kan ik een bestaande dia bijwerken met een nieuwe afbeeldingsvulling?**
-   - Ga naar de gewenste dia en vervang het huidige fotokader met `addPictureFrame`.
-5. **Zit er een limiet aan het aantal afbeeldingen dat ik kan toevoegen?**
-   - De prestaties kunnen variëren afhankelijk van de systeembronnen, maar Aspose.Slides kan grote presentaties efficiënt verwerken.
+
+**Hoe pas ik een rekoffset toe op meerdere dia's?**  
+Doorloop de diaverzameling en herhaal het proces voor elke dia.
+
+**Kan ik deze functie gebruiken met andere afbeeldingsformaten?**  
+Ja, Aspose.Slides ondersteunt verschillende afbeeldingformaten, zoals PNG, JPEG en BMP.
+
+**Wat moet ik doen als mijn presentatie vastloopt tijdens de verwerking?**  
+Zorg ervoor dat er voldoende geheugen is toegewezen en controleer de bestandspaden op fouten.
+
+**Hoe kan ik een bestaande dia bijwerken met een nieuwe afbeeldingsvulling?**  
+Ga naar de gewenste dia en vervang het huidige fotokader met `addPictureFrame`.
+
+**Zit er een limiet aan het aantal afbeeldingen dat ik kan toevoegen?**  
+De prestaties kunnen variëren afhankelijk van de systeembronnen, maar Aspose.Slides kan grote presentaties efficiënt verwerken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

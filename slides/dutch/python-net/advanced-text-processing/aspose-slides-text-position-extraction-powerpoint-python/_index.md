@@ -132,20 +132,20 @@ Klaar om er dieper op in te gaan? Probeer deze oplossing eens uit met een PowerP
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om te beginnen.
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om te beginnen.
 
-2. **Wat is een tijdelijk rijbewijs en hoe kan ik er een verkrijgen?**
-   - Een tijdelijke licentie geeft volledige toegang tot functies zonder beperkingen. Vraag deze aan via de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
+**Wat is een tijdelijk rijbewijs en hoe kan ik er een verkrijgen?**  
+Een tijdelijke licentie geeft volledige toegang tot functies zonder beperkingen. Vraag deze aan via de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan ik coördinaten uit meerdere dia's halen?**
-   - Ja, herhaal `presentation.slides` om elke dia afzonderlijk te verwerken.
+**Kan ik coördinaten uit meerdere dia's halen?**  
+Ja, herhaal `presentation.slides` om elke dia afzonderlijk te verwerken.
 
-4. **Wat moet ik doen als de index van mijn tekstvorm onjuist is?**
-   - Controleer de structuur van uw presentatie en pas de indices indien nodig aan.
+**Wat moet ik doen als de index van mijn tekstvorm onjuist is?**  
+Controleer de structuur van uw presentatie en pas de indices indien nodig aan.
 
-5. **Zijn er beperkingen bij het extraheren van coördinaten met Aspose.Slides?**
-   - Hoewel het een krachtig programma is, moet u ervoor zorgen dat u over een geldige licentie beschikt om de volledige functionaliteit te kunnen gebruiken na de proefperiode.
+**Zijn er beperkingen bij het extraheren van coördinaten met Aspose.Slides?**  
+Hoewel het een krachtig programma is, moet u ervoor zorgen dat u over een geldige licentie beschikt om de volledige functionaliteit te kunnen gebruiken na de proefperiode.
 
 ## Bronnen
 

@@ -165,16 +165,20 @@ Pronto para se aprofundar? Comece a experimentar o Aspose.Slides em seus projeto
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso para acessar um slide por índice?**
-   - Automatizar manipulações específicas de slides e personalizar a navegação na apresentação.
-2. **Posso acessar slides dinamicamente com base nas condições de tempo de execução?**
-   - Sim, você pode determinar qual slide acessar usando lógica condicional no seu código.
-3. **Como lidar com exceções ao acessar slides inexistentes?**
-   - Use blocos try-catch para gerenciar `IndexOutOfBoundsException` graciosamente.
-4. **É possível modificar um slide depois de acessado pelo índice?**
-   - Com certeza! Depois de criar um objeto ISlide, você pode atualizar seu conteúdo conforme necessário.
-5. **Quais são alguns problemas comuns ao configurar o Aspose.Slides para Java?**
-   - Dependências incorretas ou licenças ausentes geralmente levam a erros de tempo de execução.
+**Qual é o principal caso de uso para acessar um slide por índice?**  
+Automatizar manipulações específicas de slides e personalizar a navegação na apresentação.
+
+**Posso acessar slides dinamicamente com base nas condições de tempo de execução?**  
+Sim, você pode determinar qual slide acessar usando lógica condicional no seu código.
+
+**Como lidar com exceções ao acessar slides inexistentes?**  
+Use blocos try-catch para gerenciar `IndexOutOfBoundsException` graciosamente.
+
+**É possível modificar um slide depois de acessado pelo índice?**  
+Com certeza! Depois de criar um objeto ISlide, você pode atualizar seu conteúdo conforme necessário.
+
+**Quais são alguns problemas comuns ao configurar o Aspose.Slides para Java?**  
+Dependências incorretas ou licenças ausentes geralmente levam a erros de tempo de execução.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

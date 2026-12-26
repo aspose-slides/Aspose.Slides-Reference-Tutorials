@@ -153,20 +153,20 @@ Most már megtanultad, hogyan használhatod az Aspose.Slides for .NET programot 
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides for .NET-et?**
-   - Ez egy olyan könyvtár, amely PowerPoint-bemutatók programozott kezeléséhez használható, és olyan funkciókat kínál, mint a fájlok olvasása, írása és konvertálása.
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy olyan könyvtár, amely PowerPoint-bemutatók programozott kezeléséhez használható, és olyan funkciókat kínál, mint a fájlok olvasása, írása és konvertálása.
 
-2. **Hogyan kezelhetem a nem támogatott formátumokat az Aspose.Slides-ban?**
-   - Használd a `LoadFormat.Unknown` eset olyan fájlok kezelésére vagy naplózására, amelyek nem felelnek meg az elismert formátumoknak.
+**Hogyan kezelhetem a nem támogatott formátumokat az Aspose.Slides-ban?**  
+Használd a `LoadFormat.Unknown` eset olyan fájlok kezelésére vagy naplózására, amelyek nem felelnek meg az elismert formátumoknak.
 
-3. **Az Aspose.Slides képes prezentációs formátumokat konvertálni?**
-   - Igen, támogatja a különböző formátumok, például a PPTX PDF-be konvertálását és fordítva.
+**Az Aspose.Slides képes prezentációs formátumokat konvertálni?**  
+Igen, támogatja a különböző formátumok, például a PPTX PDF-be konvertálását és fordítva.
 
-4. **Mit tegyek, ha teljesítményproblémákat tapasztalok?**
-   - Optimalizálja kódját az erőforrások hatékony kezelésével és a könyvtár által biztosított hatékony adatkezelési technikák használatával.
+**Mit tegyek, ha teljesítményproblémákat tapasztalok?**  
+Optimalizálja kódját az erőforrások hatékony kezelésével és a könyvtár által biztosított hatékony adatkezelési technikák használatával.
 
-5. **Hogyan bővíthetem ezt a funkciót különböző fájltípusokra?**
-   - Ismerd meg az Aspose.Slides dokumentációját, hogy további formátumokat kezelhess és fejlettebb funkciókat integrálhass az alkalmazásodba.
+**Hogyan bővíthetem ezt a funkciót különböző fájltípusokra?**  
+Ismerd meg az Aspose.Slides dokumentációját, hogy további formátumokat kezelhess és fejlettebb funkciókat integrálhass az alkalmazásodba.
 
 ## Erőforrás
 

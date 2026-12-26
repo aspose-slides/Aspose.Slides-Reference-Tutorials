@@ -144,20 +144,20 @@ Jelajahi fitur Aspose.Slides lainnya untuk lebih mengotomatiskan tugas presentas
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur Aspose.Slides untuk Java?**
-   - Ikuti petunjuk pengaturan di bawah "Menyiapkan Aspose.Slides untuk Java."
+**Bagaimana cara mengatur Aspose.Slides untuk Java?**  
+Ikuti petunjuk pengaturan di bawah "Menyiapkan Aspose.Slides untuk Java."
 
-2. **Bisakah saya mengekstrak video dari file PPTX selain PowerPoint 2010 atau yang lebih baru?**
-   - Ya, asalkan berisi bingkai video yang tertanam.
+**Bisakah saya mengekstrak video dari file PPTX selain PowerPoint 2010 atau yang lebih baru?**  
+Ya, asalkan berisi bingkai video yang tertanam.
 
-3. **Format file apa yang dapat diekstraksi?**
-   - Format apa pun yang didukung oleh jenis konten bingkai video.
+**Format file apa yang dapat diekstraksi?**  
+Format apa pun yang didukung oleh jenis konten bingkai video.
 
-4. **Apakah ada batasan jumlah video yang dapat saya ekstrak dari satu presentasi?**
-   - Tidak, tetapi waktu pemrosesan dapat bertambah jika ada lebih banyak video.
+**Apakah ada batasan jumlah video yang dapat saya ekstrak dari satu presentasi?**  
+Tidak, tetapi waktu pemrosesan dapat bertambah jika ada lebih banyak video.
 
-5. **Bagaimana cara menangani kesalahan saat menulis berkas video?**
-   - Gunakan blok try-catch di sekitar operasi file dan pastikan jalurnya benar.
+**Bagaimana cara menangani kesalahan saat menulis berkas video?**  
+Gunakan blok try-catch di sekitar operasi file dan pastikan jalurnya benar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

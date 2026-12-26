@@ -181,14 +181,17 @@ Thử nghiệm với nhiều kiểu bảng và bố cục khác nhau, tích hợ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện để tạo, sửa đổi và chuyển đổi các bài thuyết trình theo chương trình trong Java.
-2. **Làm thế nào để cài đặt Aspose.Slides bằng Maven?**
-   - Thêm đoạn mã phụ thuộc đã cho vào `pom.xml`.
-3. **Tôi có thể thay đổi màu đường viền ngoài màu đỏ không?**
-   - Có, sử dụng `setColor()` với bất kỳ giá trị màu mong muốn nào.
-4. **Một số cách sử dụng phổ biến khi gộp ô trong bảng là gì?**
-   - Việc gộp ô rất hữu ích khi tạo tiêu đề hoặc kết hợp thông tin trên nhiều cột/hàng.
+**Aspose.Slides for Java là gì?**  
+Một thư viện để tạo, sửa đổi và chuyển đổi các bài thuyết trình theo chương trình trong Java.
+
+**Làm thế nào để cài đặt Aspose.Slides bằng Maven?**  
+Thêm đoạn mã phụ thuộc đã cho vào `pom.xml`.
+
+**Tôi có thể thay đổi màu đường viền ngoài màu đỏ không?**  
+Có, sử dụng `setColor()` với bất kỳ giá trị màu mong muốn nào.
+
+**Một số cách sử dụng phổ biến khi gộp ô trong bảng là gì?**  
+Việc gộp ô rất hữu ích khi tạo tiêu đề hoặc kết hợp thông tin trên nhiều cột/hàng.
 
 ## Khuyến nghị từ khóa
 - "Aspose.Slides cho Java"

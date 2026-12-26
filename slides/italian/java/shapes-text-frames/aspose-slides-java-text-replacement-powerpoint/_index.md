@@ -125,16 +125,21 @@ Seguendo questa guida, ora avrai le competenze per automatizzare la sostituzione
 **Prossimi passi**: Esplora altre funzionalità di Aspose.Slides, come la clonazione delle diapositive o l'aggiunta di animazioni, per migliorare ulteriormente le tue presentazioni.
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.Slides?**
-   - Per iniziare, configura la libreria nel tuo progetto Java tramite Maven, Gradle o download diretto.
-2. **Posso sostituire il testo su più diapositive?**
-   - Sì, esegui un ciclo su tutte le diapositive e applica la stessa logica a ciascuna.
-3. **Cosa succede se una diapositiva non ha segnaposto?**
-   - Controllare per `null` valori in `getPlaceholder()` prima di tentare la sostituzione del testo.
-4. **Come gestire i diversi formati di file?**
-   - Aspose.Slides supporta vari formati di PowerPoint; assicurati di salvare con il formato corretto utilizzando `SaveFormat`.
-5. **Esiste un limite al numero di diapositive che posso elaborare?**
-   - Non esiste un limite specifico, ma le prestazioni possono variare in base alle risorse del sistema.
+
+**Come posso iniziare a usare Aspose.Slides?**  
+Per iniziare, configura la libreria nel tuo progetto Java tramite Maven, Gradle o download diretto.
+
+**Posso sostituire il testo su più diapositive?**  
+Sì, esegui un ciclo su tutte le diapositive e applica la stessa logica a ciascuna.
+
+**Cosa succede se una diapositiva non ha segnaposto?**  
+Controllare per `null` valori in `getPlaceholder()` prima di tentare la sostituzione del testo.
+
+**Come gestire i diversi formati di file?**  
+Aspose.Slides supporta vari formati di PowerPoint; assicurati di salvare con il formato corretto utilizzando `SaveFormat`.
+
+**Esiste un limite al numero di diapositive che posso elaborare?**  
+Non esiste un limite specifico, ma le prestazioni possono variare in base alle risorse del sistema.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

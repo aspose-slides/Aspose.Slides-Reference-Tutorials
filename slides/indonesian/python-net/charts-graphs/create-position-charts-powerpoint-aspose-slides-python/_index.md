@@ -140,16 +140,21 @@ Anda telah mempelajari cara membuat dan menyesuaikan bagan kolom berkelompok men
 Siap untuk menerapkan keterampilan Anda? Cobalah menerapkan teknik ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` di terminal Anda.
-2. **Bisakah saya menyesuaikan warna dan bentuk bagan lebih lanjut?**
-   - Ya, jelajahi properti tambahan di [Dokumentasi API](https://reference.aspose.com/slides/python-net/).
-3. **Apa saja masalah umum saat mengatur posisi label data?**
-   - Pastikan label tidak tumpang tindih; sesuaikan `position` pengaturan untuk kejelasan.
-4. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan penyaringan data dan pemrosesan potongan untuk mengelola sumber daya secara efektif.
-5. **Di mana saya dapat menemukan lebih banyak jenis bagan untuk bereksperimen?**
-   - Mengacu kepada [Panduan Bagan Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di terminal Anda.
+
+**Bisakah saya menyesuaikan warna dan bentuk bagan lebih lanjut?**  
+Ya, jelajahi properti tambahan di [Dokumentasi API](https://reference.aspose.com/slides/python-net/).
+
+**Apa saja masalah umum saat mengatur posisi label data?**  
+Pastikan label tidak tumpang tindih; sesuaikan `position` pengaturan untuk kejelasan.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan penyaringan data dan pemrosesan potongan untuk mengelola sumber daya secara efektif.
+
+**Di mana saya dapat menemukan lebih banyak jenis bagan untuk bereksperimen?**  
+Mengacu kepada [Panduan Bagan Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi**:Panduan lengkap dan referensi API tersedia di [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/python-net/).

@@ -132,16 +132,21 @@ Powinieneś teraz wiedzieć, jak eksportować prezentacje PowerPoint jako HTML z
 Dlaczego nie spróbować odmienić swoich prezentacji już dziś?
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób optymalizacji wydajności podczas eksportowania dużych prezentacji?**
-   - Zoptymalizuj CSS, skutecznie zarządzaj wykorzystaniem pamięci i rozważ wykorzystanie przetwarzania wsadowego w celu zwiększenia wydajności.
-2. **Jak rozwiązywać problemy z nieprawidłowym stosowaniem niestandardowego kodu CSS?**
-   - Sprawdź, czy w pliku CSS nie ma błędów składniowych i upewnij się, że ścieżki są poprawnie odwoływane.
-3. **Czy mogę zastosować różne style do poszczególnych slajdów?**
-   - Tak, zarządzaj określonymi stylami slajdów, dostosowując je `CustomHeaderAndFontsController` Ustawienia.
-4. **Czy można eksportować prezentacje jako pliki PDF zamiast HTML?**
-   - Oczywiście! Aspose.Slides obsługuje eksportowanie do różnych formatów, w tym PDF.
-5. **Jak obsługiwać licencjonowanie w przypadku projektu komercyjnego wykorzystującego Aspose.Slides?**
-   - Jeśli planujesz wdrożenie komercyjne, rozważ zakup pełnej licencji lub poproś o licencję tymczasową w celu dłuższej oceny.
+
+**Jaki jest najlepszy sposób optymalizacji wydajności podczas eksportowania dużych prezentacji?**  
+Zoptymalizuj CSS, skutecznie zarządzaj wykorzystaniem pamięci i rozważ wykorzystanie przetwarzania wsadowego w celu zwiększenia wydajności.
+
+**Jak rozwiązywać problemy z nieprawidłowym stosowaniem niestandardowego kodu CSS?**  
+Sprawdź, czy w pliku CSS nie ma błędów składniowych i upewnij się, że ścieżki są poprawnie odwoływane.
+
+**Czy mogę zastosować różne style do poszczególnych slajdów?**  
+Tak, zarządzaj określonymi stylami slajdów, dostosowując je `CustomHeaderAndFontsController` Ustawienia.
+
+**Czy można eksportować prezentacje jako pliki PDF zamiast HTML?**  
+Oczywiście! Aspose.Slides obsługuje eksportowanie do różnych formatów, w tym PDF.
+
+**Jak obsługiwać licencjonowanie w przypadku projektu komercyjnego wykorzystującego Aspose.Slides?**  
+Jeśli planujesz wdrożenie komercyjne, rozważ zakup pełnej licencji lub poproś o licencję tymczasową w celu dłuższej oceny.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

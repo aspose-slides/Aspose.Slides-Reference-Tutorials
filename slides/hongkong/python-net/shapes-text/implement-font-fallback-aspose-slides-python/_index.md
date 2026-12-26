@@ -89,11 +89,22 @@ with slides.Presentation() as presentation:
 - 探索 Aspose.Slides 的更多功能以增強您的簡報能力。
 準備好嘗試了嗎？在您的下一個專案中實施這些步驟並看看有什麼不同！
 ## 常見問題部分
-1. **什麼是字體後備規則？** 為不支援的 Unicode 範圍指定替代字體的規則。
-2. **如何安裝 Aspose.Slides for Python？** 使用 `pip install aspose.slides` 透過 pip 安裝它。
-3. **我可以在一條規則中使用多種後備字體嗎？** 是的，您可以指定用逗號分隔的後備字型清單。
-4. **如果後備字體也不可用怎麼辦？** 系統將嘗試其他已安裝的字體或預設使用基本字體。
-5. **如何獲得 Aspose 的完整功能許可證？** 請造訪 Aspose 的購買頁面以取得永久許可證。
+
+**什麼是字體後備規則？**  
+為不支援的 Unicode 範圍指定替代字體的規則。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 透過 pip 安裝它。
+
+**我可以在一條規則中使用多種後備字體嗎？**  
+是的，您可以指定用逗號分隔的後備字型清單。
+
+**如果後備字體也不可用怎麼辦？**  
+系統將嘗試其他已安裝的字體或預設使用基本字體。
+
+**如何獲得 Aspose 的完整功能許可證？**  
+請造訪 Aspose 的購買頁面以取得永久許可證。
+
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)
 - [下載](https://releases.aspose.com/slides/python-net/)

@@ -124,16 +124,21 @@ Ya aprendiste a convertir presentaciones de PowerPoint en fotogramas de vídeo c
 - Explore funcionalidades adicionales de Aspose.Slides como la conversión de PDF o la clonación de diapositivas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca diseñada para administrar y convertir presentaciones de PowerPoint en aplicaciones Java.
-2. **¿Cómo configuro los cuadros por segundo (FPS) para la creación de videos?**
-   - Establezca el `FPS` variable a la velocidad de cuadros deseada al inicializar el `PresentationPlayer`.
-3. **¿Puedo utilizar esta función con versiones anteriores de JDK?**
-   - Asegúrese de la compatibilidad utilizando una versión que admita JDK 16 o superior.
-4. **¿Cuáles son los beneficios de convertir diapositivas en fotogramas de vídeo?**
-   - Mejora la participación y permite formatos multimedia versátiles más allá de las presentaciones estáticas.
-5. **¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**
-   - Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías completas y referencias API.
+
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca diseñada para administrar y convertir presentaciones de PowerPoint en aplicaciones Java.
+
+**¿Cómo configuro los cuadros por segundo (FPS) para la creación de videos?**  
+Establezca el `FPS` variable a la velocidad de cuadros deseada al inicializar el `PresentationPlayer`.
+
+**¿Puedo utilizar esta función con versiones anteriores de JDK?**  
+Asegúrese de la compatibilidad utilizando una versión que admita JDK 16 o superior.
+
+**¿Cuáles son los beneficios de convertir diapositivas en fotogramas de vídeo?**  
+Mejora la participación y permite formatos multimedia versátiles más allá de las presentaciones estáticas.
+
+**¿Dónde puedo encontrar más información sobre las características de Aspose.Slides?**  
+Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

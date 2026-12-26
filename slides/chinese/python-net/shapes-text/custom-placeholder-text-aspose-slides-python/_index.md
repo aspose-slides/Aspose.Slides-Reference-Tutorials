@@ -134,16 +134,21 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 尝试在下一个演示项目中实施这些解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 一个使用 Python 创建、修改和转换 PowerPoint 演示文稿的强大库。
-2. **如何开始使用 Aspose.Slides？**
-   - 首先通过 pip 安装它： `pip install aspose。slides`.
-3. **我可以向任何占位符类型添加自定义文本吗？**
-   - 是的，您可以定位不同类型的占位符，例如标题和副标题。
-4. **Aspose.Slides 有哪些许可证选项？**
-   - 选项包括免费试用、评估临时许可证或购买延长使用的订阅。
-5. **如何使用 Python 高效处理大型演示文稿？**
-   - 通过仔细管理资源和使用高效的编码实践来优化您的脚本。
+
+**什么是 Aspose.Slides for Python？**  
+一个使用 Python 创建、修改和转换 PowerPoint 演示文稿的强大库。
+
+**如何开始使用 Aspose.Slides？**  
+首先通过 pip 安装它： `pip install aspose。slides`.
+
+**我可以向任何占位符类型添加自定义文本吗？**  
+是的，您可以定位不同类型的占位符，例如标题和副标题。
+
+**Aspose.Slides 有哪些许可证选项？**  
+选项包括免费试用、评估临时许可证或购买延长使用的订阅。
+
+**如何使用 Python 高效处理大型演示文稿？**  
+通过仔细管理资源和使用高效的编码实践来优化您的脚本。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

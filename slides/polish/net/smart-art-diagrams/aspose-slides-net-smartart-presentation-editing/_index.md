@@ -148,16 +148,21 @@ Nauczyłeś się, jak manipulować SmartArt w prezentacjach PowerPoint za pomoc�
 **Następne kroki:** Poznaj inne funkcje Aspose.Slides dla .NET, sprawdzając ich kompleksową dokumentację pod adresem [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 
 ## Sekcja FAQ
-1. **Czy mogę manipulować grafiką SmartArt w prezentacjach bez licencji?**
-   - Możesz korzystać z biblioteki z pewnymi ograniczeniami, korzystając z bezpłatnej licencji próbnej.
-2. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj prezentację, pracując na mniejszych fragmentach jednocześnie i usuwając obiekty, gdy nie są potrzebne.
-3. **Czy Aspose.Slides jest kompatybilny ze wszystkimi formatami PowerPoint?**
-   - Tak, obsługuje większość popularnych formatów, takich jak PPTX, PPTM itp.
-4. **Czy mogę manipulować innymi kształtami oprócz SmartArt?**
-   - Oczywiście! Aspose.Slides pozwala na manipulację różnymi typami kształtów.
-5. **Co powinienem zrobić, jeśli podczas usuwania węzła wystąpią błędy?**
-   - Przed próbą usunięcia węzłów podrzędnych sprawdź ich istnienie i liczbę.
+
+**Czy mogę manipulować grafiką SmartArt w prezentacjach bez licencji?**  
+Możesz korzystać z biblioteki z pewnymi ograniczeniami, korzystając z bezpłatnej licencji próbnej.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj prezentację, pracując na mniejszych fragmentach jednocześnie i usuwając obiekty, gdy nie są potrzebne.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi formatami PowerPoint?**  
+Tak, obsługuje większość popularnych formatów, takich jak PPTX, PPTM itp.
+
+**Czy mogę manipulować innymi kształtami oprócz SmartArt?**  
+Oczywiście! Aspose.Slides pozwala na manipulację różnymi typami kształtów.
+
+**Co powinienem zrobić, jeśli podczas usuwania węzła wystąpią błędy?**  
+Przed próbą usunięcia węzłów podrzędnych sprawdź ich istnienie i liczbę.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)

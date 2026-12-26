@@ -118,16 +118,21 @@ Opanowałeś już konwersję prezentacji PowerPoint do animowanych plików GIF p
 Następne kroki obejmują eksplorację większej liczby funkcji Aspose.Slides lub integrację tej funkcjonalności z innymi systemami, których używasz. Spróbuj wdrożyć własne rozwiązanie i zobacz, jak może ono zmienić sposób obsługi prezentacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programową obsługę prezentacji PowerPoint.
-2. **Czy mogę dostosować liczbę klatek na sekundę w moim pliku GIF?**
-   - Tak, poprzez ustawienie `gif_options.transition_fps`.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj ustawienia i upewnij się, że Twój system ma odpowiednie zasoby.
-4. **Jakie są przypadki użycia tej funkcji konwersji?**
-   - Tworzenie treści marketingowych, materiałów szkoleniowych, prezentacji produktów.
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programową obsługę prezentacji PowerPoint.
+
+**Czy mogę dostosować liczbę klatek na sekundę w moim pliku GIF?**  
+Tak, poprzez ustawienie `gif_options.transition_fps`.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj ustawienia i upewnij się, że Twój system ma odpowiednie zasoby.
+
+**Jakie są przypadki użycia tej funkcji konwersji?**  
+Tworzenie treści marketingowych, materiałów szkoleniowych, prezentacji produktów.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

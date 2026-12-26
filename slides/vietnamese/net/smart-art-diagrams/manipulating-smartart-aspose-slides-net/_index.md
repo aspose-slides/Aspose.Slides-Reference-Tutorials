@@ -138,20 +138,21 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những điều sau để 
 Trong suốt hướng dẫn này, bạn đã học cách thao tác SmartArt trong các bài thuyết trình .NET bằng Aspose.Slides. Từ việc tải tệp đến lưu tác phẩm nâng cao của bạn, những kỹ năng này sẽ giúp bạn tạo ra các bài thuyết trình hiệu quả và hấp dẫn hơn về mặt hình ảnh. Tiếp tục khám phá các tính năng khác của thư viện bằng cách truy cập [tài liệu](https://reference.aspose.com/slides/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?** 
-   Yêu cầu .NET Framework 4.6.1 trở lên.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   Có, nhưng có hạn chế về tính năng và kích thước.
+**Yêu cầu hệ thống để sử dụng Aspose.Slides là gì?**  
+Yêu cầu .NET Framework 4.6.1 trở lên.
 
-3. **Làm thế nào để xoay các hình dạng SmartArt?**
-   Sử dụng `Rotation` thuộc tính của hình dạng trong đối tượng SmartArt.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có hạn chế về tính năng và kích thước.
 
-4. **Có thể di chuyển nhiều hình dạng cùng lúc trong Aspose.Slides không?**
-   Không trực tiếp; bạn sẽ cần phải lặp lại từng hình dạng riêng lẻ.
+**Làm thế nào để xoay các hình dạng SmartArt?**  
+Sử dụng `Rotation` thuộc tính của hình dạng trong đối tượng SmartArt.
 
-5. **Tôi có thể tích hợp Aspose.Slides với các thư viện khác để mở rộng chức năng không?**
-   Có, có thể tích hợp với nhiều thư viện tương thích với .NET.
+**Có thể di chuyển nhiều hình dạng cùng lúc trong Aspose.Slides không?**  
+Không trực tiếp; bạn sẽ cần phải lặp lại từng hình dạng riêng lẻ.
+
+**Tôi có thể tích hợp Aspose.Slides với các thư viện khác để mở rộng chức năng không?**  
+Có, có thể tích hợp với nhiều thư viện tương thích với .NET.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

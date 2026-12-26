@@ -137,16 +137,21 @@ Poznaj więcej funkcji Aspose.Slides lub zintegruj je z innymi systemami, aby za
 Zachęcamy do wypróbowania modyfikacji własnych slajdów PowerPoint już teraz! Jeśli masz jakieś pytania, możesz swobodnie przejrzeć nasze zasoby lub skontaktować się z nami na forach wsparcia.
 
 ## Sekcja FAQ
-1. **Czy mogę modyfikować tekst we wszystkich typach symboli zastępczych?**
-   - Tak, pod warunkiem, że są rozpoznawane przez Aspose.Slides i można je rzutować `AutoShape`.
-2. **Czy można zmienić tekst komunikatu dla wielu slajdów?**
-   - Oczywiście! Rozszerz pętlę, aby iterować po wszystkich slajdach.
-3. **Jak obsługiwać układy niestandardowe?**
-   - Niestandardowe układy mogą wymagać ręcznej identyfikacji symboli zastępczych.
-4. **Co zrobić, jeśli moja prezentacja się nie załaduje?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy posiadasz odpowiednie uprawnienia.
-5. **Czy Aspose.Slides współpracuje z pamięcią masową w chmurze?**
-   - Tak, można ją zintegrować z różnymi usługami w chmurze, zapewniając bezproblemową współpracę.
+
+**Czy mogę modyfikować tekst we wszystkich typach symboli zastępczych?**  
+Tak, pod warunkiem, że są rozpoznawane przez Aspose.Slides i można je rzutować `AutoShape`.
+
+**Czy można zmienić tekst komunikatu dla wielu slajdów?**  
+Oczywiście! Rozszerz pętlę, aby iterować po wszystkich slajdach.
+
+**Jak obsługiwać układy niestandardowe?**  
+Niestandardowe układy mogą wymagać ręcznej identyfikacji symboli zastępczych.
+
+**Co zrobić, jeśli moja prezentacja się nie załaduje?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy posiadasz odpowiednie uprawnienia.
+
+**Czy Aspose.Slides współpracuje z pamięcią masową w chmurze?**  
+Tak, można ją zintegrować z różnymi usługami w chmurze, zapewniając bezproblemową współpracę.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

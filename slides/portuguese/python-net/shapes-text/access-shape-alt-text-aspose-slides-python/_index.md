@@ -135,20 +135,20 @@ Pronto para colocar suas novas habilidades em prática? Implemente esta soluçã
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca para automatizar tarefas do PowerPoint em Python, incluindo criação, edição e conversão de apresentações.
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca para automatizar tarefas do PowerPoint em Python, incluindo criação, edição e conversão de apresentações.
 
-2. **Como lidar com vários slides com formas?**
-   - Itere sobre cada slide usando `pres.slides` e aplicar o processo de recuperação de forma a cada um.
+**Como lidar com vários slides com formas?**  
+Itere sobre cada slide usando `pres.slides` e aplicar o processo de recuperação de forma a cada um.
 
-3. **Posso recuperar texto alternativo de imagens dentro de formas de grupo?**
-   - Sim, iterando por formas aninhadas, conforme demonstrado no guia.
+**Posso recuperar texto alternativo de imagens dentro de formas de grupo?**  
+Sim, iterando por formas aninhadas, conforme demonstrado no guia.
 
-4. **O que devo fazer se houver texto alternativo faltando para algumas formas?**
-   - Implemente uma verificação e forneça texto padrão ou de espaço reservado quando necessário.
+**O que devo fazer se houver texto alternativo faltando para algumas formas?**  
+Implemente uma verificação e forneça texto padrão ou de espaço reservado quando necessário.
 
-5. **Como posso integrar o Aspose.Slides com outras bibliotecas Python?**
-   - Aproveite sua compatibilidade com bibliotecas de tratamento de dados padrão, como o Pandas, para obter funcionalidade aprimorada.
+**Como posso integrar o Aspose.Slides com outras bibliotecas Python?**  
+Aproveite sua compatibilidade com bibliotecas de tratamento de dados padrão, como o Pandas, para obter funcionalidade aprimorada.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

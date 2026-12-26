@@ -99,16 +99,21 @@ You've learned how to customize chart axis scales using Aspose.Slides for Python
 Implement this solution in a project to improve data presentation!
 
 ## FAQ Section
-1. **How do I update Aspose.Slides?**
-   - Use `pip install --upgrade aspose.slides`.
-2. **Can I set both horizontal and vertical axis scales to NONE?**
-   - Yes, use `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **What if my chart doesn't save properly?**
-   - Check file paths and ensure your output directory is writable.
-4. **Is there a way to preview changes before saving?**
-   - Aspose.Slides does not provide direct previewing, but iterate with smaller scripts until satisfied.
-5. **How do I handle different chart types?**
-   - Replace `ChartType.AREA` with other types like `Bar`, `Line`, etc., as needed.
+
+**How do I update Aspose.Slides?**  
+Use `pip install --upgrade aspose.slides`.
+
+**Can I set both horizontal and vertical axis scales to NONE?**  
+Yes, use `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**What if my chart doesn't save properly?**  
+Check file paths and ensure your output directory is writable.
+
+**Is there a way to preview changes before saving?**  
+Aspose.Slides does not provide direct previewing, but iterate with smaller scripts until satisfied.
+
+**How do I handle different chart types?**  
+Replace `ChartType.AREA` with other types like `Bar`, `Line`, etc., as needed.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

@@ -146,16 +146,21 @@ Multimédiás anyagok prezentációkban történő kezelésekor:
 Ezzel az oktatóanyaggal megtanultad, hogyan ágyazhatsz be hatékonyan YouTube-videókat PowerPoint-bemutatókba az Aspose.Slides for .NET segítségével. Ez a funkció dinamikus és interaktív elemek hozzáadásával átalakíthatja prezentációidat. A készségeid további fejlesztéséhez fedezd fel az Aspose.Slides könyvtár további funkcióit, például a diagramkezelést vagy a diaátmeneteket.
 
 ## GYIK szekció
-1. **Beágyazhatok videókat a YouTube-on kívüli forrásokból?**
-   - Igen, beágyazhatsz bármilyen videót, amely URL-en keresztül érhető el iframe-kompatibilis formátumban.
-2. **Hogyan kezeljem a nagy videofájlokat a prezentációkban?**
-   - Fontold meg a streaming linkek használatát, és optimalizáld a prezentációdat webes megtekintésre a betöltési idők csökkentése érdekében.
-3. **Lehetséges több videót is hozzáadni egy diához?**
-   - Természetesen megismételheted `AddVideoFrame` módszer további videók készítéséhez.
-4. **Mi van, ha a videó URL-címe nem nyilvánosan elérhető?**
-   - Győződjön meg arról, hogy az URL nem igényel hitelesítést vagy speciális engedélyeket.
-5. **Hogyan tudom tovább testreszabni a lejátszási beállításokat?**
-   - Tekintse meg az Aspose.Slides dokumentációját a speciális vezérlőkhöz, például a ciklusokhoz és a hangerőbeállításokhoz.
+
+**Beágyazhatok videókat a YouTube-on kívüli forrásokból?**  
+Igen, beágyazhatsz bármilyen videót, amely URL-en keresztül érhető el iframe-kompatibilis formátumban.
+
+**Hogyan kezeljem a nagy videofájlokat a prezentációkban?**  
+Fontold meg a streaming linkek használatát, és optimalizáld a prezentációdat webes megtekintésre a betöltési idők csökkentése érdekében.
+
+**Lehetséges több videót is hozzáadni egy diához?**  
+Természetesen megismételheted `AddVideoFrame` módszer további videók készítéséhez.
+
+**Mi van, ha a videó URL-címe nem nyilvánosan elérhető?**  
+Győződjön meg arról, hogy az URL nem igényel hitelesítést vagy speciális engedélyeket.
+
+**Hogyan tudom tovább testreszabni a lejátszási beállításokat?**  
+Tekintse meg az Aspose.Slides dokumentációját a speciális vezérlőkhöz, például a ciklusokhoz és a hangerőbeállításokhoz.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

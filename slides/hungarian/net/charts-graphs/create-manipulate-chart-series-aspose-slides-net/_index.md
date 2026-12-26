@@ -129,16 +129,21 @@ Megvizsgáltuk a diagramsorozatok hozzáadását és manipulálását az Aspose.
 Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbalicenccel kezdheted a funkcióinak felfedezését.
-2. **Milyen típusú diagramokat támogat az Aspose.Slides?**
-   - Különböző típusú diagramokat támogat, beleértve az oszlop-, vonal-, kör- és egyéb diagramokat.
-3. **Hogyan kezelhetek nagy adathalmazokat diagramokban?**
-   - Optimalizálás kötegelt adatfeldolgozással és hatékony memóriakezelés biztosításával.
-4. **Támogatott a negatív értékek használata a diagramokban?**
-   - Igen, negatív értékeket is megadhat, amikor adatpontokat ad hozzá sorozatokhoz.
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és fedezzen fel további oktatóanyagokat és példákat.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbalicenccel kezdheted a funkcióinak felfedezését.
+
+**Milyen típusú diagramokat támogat az Aspose.Slides?**  
+Különböző típusú diagramokat támogat, beleértve az oszlop-, vonal-, kör- és egyéb diagramokat.
+
+**Hogyan kezelhetek nagy adathalmazokat diagramokban?**  
+Optimalizálás kötegelt adatfeldolgozással és hatékony memóriakezelés biztosításával.
+
+**Támogatott a negatív értékek használata a diagramokban?**  
+Igen, negatív értékeket is megadhat, amikor adatpontokat ad hozzá sorozatokhoz.
+
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és fedezzen fel további oktatóanyagokat és példákat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/net/)

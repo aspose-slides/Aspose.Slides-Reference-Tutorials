@@ -190,16 +190,20 @@ Ready to implement these solutions? Try creating a presentation today and see ho
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` in your terminal.
-2. **Can I create other types of charts with markers?**
-   - Yes, explore the `ChartType` enumeration for various chart options.
-3. **What if my data points exceed four categories?**
-   - Add more categories by extending the loop that populates them.
-4. **How do I adjust marker styles?**
-   - Refer to Aspose.Slides documentation for detailed customization options.
-5. **Can I use this approach in a web application?**
-   - Yes, integrate Python scripts into your backend logic to generate presentations dynamically.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` in your terminal.
+
+**Can I create other types of charts with markers?**  
+Yes, explore the `ChartType` enumeration for various chart options.
+
+**What if my data points exceed four categories?**  
+Add more categories by extending the loop that populates them.
+
+**How do I adjust marker styles?**  
+Refer to Aspose.Slides documentation for detailed customization options.
+
+**Can I use this approach in a web application?**  
+Yes, integrate Python scripts into your backend logic to generate presentations dynamically.
 
 ## Resources
 

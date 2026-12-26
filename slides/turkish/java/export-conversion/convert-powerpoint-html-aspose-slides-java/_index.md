@@ -162,16 +162,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarını HTML dosyalar�
 Sunum erişilebilirliğinizi artırmaya hazır mısınız? Hemen başlayın ve dönüştürmeye başlayın!
 
 ## SSS Bölümü
-1. **HTML çıktı formatını daha fazla nasıl özelleştirebilirim?**
-   - İçindeki ek yöntemleri keşfedin `HtmlOptions` Slayt boyutlarını ayarlama veya kaynakları yerleştirme gibi gelişmiş özelleştirmeler için.
-2. **Aspose.Slides karmaşık animasyonlara sahip sunumları yönetebilir mi?**
-   - Evet, bazı etkileşimli öğeler mükemmel şekilde çevrilemeyebilirken, HTML çıktısında temel animasyonlar ve geçişler desteklenir.
-3. **Ya bir sorunla karşılaşırsam? `FileNotFoundException` dönüşüm sırasında?**
-   - Kodu çalıştırmadan önce dosya yollarınızın doğru bir şekilde belirtildiğinden ve dosyaların bu konumlarda mevcut olduğundan emin olun.
-4. **Aspose.Slides birden fazla sunumun toplu işlenmesi için uygun mudur?**
-   - Kesinlikle, PowerPoint dosyalarının dizinleri arasında dolaşabilir ve burada gösterildiği gibi benzer mantığı kullanarak her birini programlı olarak dönüştürebilirsiniz.
-5. **Aspose.Slides Java ile geçici lisansları nasıl yönetirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Geçici bir lisans dosyası edinmek için, herhangi bir dönüşüm yapmadan önce bunu uygulamanızda kullanın.
+
+**HTML çıktı formatını daha fazla nasıl özelleştirebilirim?**  
+İçindeki ek yöntemleri keşfedin `HtmlOptions` Slayt boyutlarını ayarlama veya kaynakları yerleştirme gibi gelişmiş özelleştirmeler için.
+
+**Aspose.Slides karmaşık animasyonlara sahip sunumları yönetebilir mi?**  
+Evet, bazı etkileşimli öğeler mükemmel şekilde çevrilemeyebilirken, HTML çıktısında temel animasyonlar ve geçişler desteklenir.
+
+**Ya bir sorunla karşılaşırsam? `FileNotFoundException` dönüşüm sırasında?**  
+Kodu çalıştırmadan önce dosya yollarınızın doğru bir şekilde belirtildiğinden ve dosyaların bu konumlarda mevcut olduğundan emin olun.
+
+**Aspose.Slides birden fazla sunumun toplu işlenmesi için uygun mudur?**  
+Kesinlikle, PowerPoint dosyalarının dizinleri arasında dolaşabilir ve burada gösterildiği gibi benzer mantığı kullanarak her birini programlı olarak dönüştürebilirsiniz.
+
+**Aspose.Slides Java ile geçici lisansları nasıl yönetirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Geçici bir lisans dosyası edinmek için, herhangi bir dönüşüm yapmadan önce bunu uygulamanızda kullanın.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/java/).

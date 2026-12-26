@@ -125,16 +125,21 @@ Bạn đã học cách thiết lập bố cục cho vùng vẽ biểu đồ tron
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc thử nghiệm các loại biểu đồ bổ sung hoặc tích hợp giải pháp của bạn vào các dự án lớn hơn. Khả năng là vô tận!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép thương mại không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các chức năng.
-2. **Aspose.Slides hỗ trợ những định dạng nào?**
-   - Bên cạnh các tệp PowerPoint, nó còn hỗ trợ các định dạng khác như PDF và SVG.
-3. **Aspose.Slides có hỗ trợ .NET Core không?**
-   - Hoàn toàn đúng, Aspose.Slides tương thích với cả .NET Framework và .NET Core.
-4. **Làm thế nào để điều chỉnh loại biểu đồ trong bài thuyết trình của tôi?**
-   - Sử dụng `ChartType` liệt kê để chỉ định các kiểu biểu đồ khác nhau khi thêm biểu đồ mới.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) và khám phá các diễn đàn cộng đồng để tìm kiếm các mẫu mã.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép thương mại không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các chức năng.
+
+**Aspose.Slides hỗ trợ những định dạng nào?**  
+Bên cạnh các tệp PowerPoint, nó còn hỗ trợ các định dạng khác như PDF và SVG.
+
+**Aspose.Slides có hỗ trợ .NET Core không?**  
+Hoàn toàn đúng, Aspose.Slides tương thích với cả .NET Framework và .NET Core.
+
+**Làm thế nào để điều chỉnh loại biểu đồ trong bài thuyết trình của tôi?**  
+Sử dụng `ChartType` liệt kê để chỉ định các kiểu biểu đồ khác nhau khi thêm biểu đồ mới.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) và khám phá các diễn đàn cộng đồng để tìm kiếm các mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

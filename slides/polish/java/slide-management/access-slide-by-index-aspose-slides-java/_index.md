@@ -165,16 +165,20 @@ Gotowy na głębsze zanurzenie? Zacznij eksperymentować z Aspose.Slides w swoic
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny przypadek użycia dostępu do slajdu za pomocą indeksu?**
-   - Automatyzacja określonych operacji na slajdach i dostosowywanie nawigacji prezentacji.
-2. **Czy mogę uzyskiwać dostęp do slajdów dynamicznie, zależnie od warunków środowiska uruchomieniowego?**
-   - Tak, możesz określić, do którego slajdu chcesz uzyskać dostęp, korzystając z logiki warunkowej w swoim kodzie.
-3. **Jak poradzić sobie z wyjątkami podczas uzyskiwania dostępu do nieistniejących slajdów?**
-   - Użyj bloków try-catch do zarządzania `IndexOutOfBoundsException` wdzięcznie.
-4. **Czy można modyfikować slajd po wejściu do niego za pomocą indeksu?**
-   - Oczywiście! Gdy masz obiekt ISlide, możesz aktualizować jego zawartość w razie potrzeby.
-5. **Jakie typowe problemy występują podczas konfiguracji Aspose.Slides dla Java?**
-   - Nieprawidłowe zależności lub brak licencji często prowadzą do błędów w czasie wykonywania.
+**Jaki jest główny przypadek użycia dostępu do slajdu za pomocą indeksu?**  
+Automatyzacja określonych operacji na slajdach i dostosowywanie nawigacji prezentacji.
+
+**Czy mogę uzyskiwać dostęp do slajdów dynamicznie, zależnie od warunków środowiska uruchomieniowego?**  
+Tak, możesz określić, do którego slajdu chcesz uzyskać dostęp, korzystając z logiki warunkowej w swoim kodzie.
+
+**Jak poradzić sobie z wyjątkami podczas uzyskiwania dostępu do nieistniejących slajdów?**  
+Użyj bloków try-catch do zarządzania `IndexOutOfBoundsException` wdzięcznie.
+
+**Czy można modyfikować slajd po wejściu do niego za pomocą indeksu?**  
+Oczywiście! Gdy masz obiekt ISlide, możesz aktualizować jego zawartość w razie potrzeby.
+
+**Jakie typowe problemy występują podczas konfiguracji Aspose.Slides dla Java?**  
+Nieprawidłowe zależności lub brak licencji często prowadzą do błędów w czasie wykonywania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

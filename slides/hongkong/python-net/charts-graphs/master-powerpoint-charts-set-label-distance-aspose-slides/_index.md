@@ -156,20 +156,20 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個允許使用 Python 以程式設計方式操作 PowerPoint 文件的函式庫。
-   
-2. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，但有限制。考慮取得免費試用或臨時許可證。
+**什麼是 Aspose.Slides for Python？**  
+一個允許使用 Python 以程式設計方式操作 PowerPoint 文件的函式庫。
 
-3. **我如何處理大型簡報？**
-   - 優化圖表使用並應用如上所述的記憶體管理實務。
-   
-4. **我可以使用 Aspose.Slides 建立哪些圖表類型？**
-   - 您可以使用 `ChartType` 枚舉。
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，但有限制。考慮取得免費試用或臨時許可證。
 
-5. **Aspose.Slides 可以與其他 Python 函式庫整合嗎？**
-   - 是的，它可以與 Pandas 等資料處理庫很好地配合使用，以創建動態圖表。
+**我如何處理大型簡報？**  
+優化圖表使用並應用如上所述的記憶體管理實務。
+
+**我可以使用 Aspose.Slides 建立哪些圖表類型？**  
+您可以使用 `ChartType` 枚舉。
+
+**Aspose.Slides 可以與其他 Python 函式庫整合嗎？**  
+是的，它可以與 Pandas 等資料處理庫很好地配合使用，以創建動態圖表。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

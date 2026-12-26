@@ -130,16 +130,21 @@ U hebt geleerd hoe u met behulp van Aspose.Slides voor Java effectieve gegevens 
 - Ontdek extra functies zoals animaties of overgangen.
 
 ## FAQ-sectie
-1. **Waarvoor worden lichtinstallatiegegevens in PowerPoint vooral gebruikt?**
-   - Het definieert lichteffecten op 3D-vormen en vergroot zo de visuele aantrekkingskracht.
-2. **Kan ik lichtinstallatiegegevens van elke slede ophalen?**
-   - Ja, als het een vorm bevat met 3D-opmaak ingeschakeld.
-3. **Wat gebeurt er als `getEffective()` geeft null terug?**
-   - Geeft aan dat er geen effectieve 3D-eigenschappen zijn toegepast of dat de vorm ontbreekt.
-4. **Hoe ga ik om met uitzonderingen in Aspose.Slides?**
-   - Gebruik try-catch-blokken voor foutbeheer tijdens de verwerking.
-5. **Zit er een limiet aan het aantal dia's dat ik met Aspose.Slides kan verwerken?**
-   - Er zijn geen inherente limieten, maar houd het geheugengebruik in de gaten voor grote presentaties of mediabestanden.
+
+**Waarvoor worden lichtinstallatiegegevens in PowerPoint vooral gebruikt?**  
+Het definieert lichteffecten op 3D-vormen en vergroot zo de visuele aantrekkingskracht.
+
+**Kan ik lichtinstallatiegegevens van elke slede ophalen?**  
+Ja, als het een vorm bevat met 3D-opmaak ingeschakeld.
+
+**Wat gebeurt er als `getEffective()` geeft null terug?**  
+Geeft aan dat er geen effectieve 3D-eigenschappen zijn toegepast of dat de vorm ontbreekt.
+
+**Hoe ga ik om met uitzonderingen in Aspose.Slides?**  
+Gebruik try-catch-blokken voor foutbeheer tijdens de verwerking.
+
+**Zit er een limiet aan het aantal dia's dat ik met Aspose.Slides kan verwerken?**  
+Er zijn geen inherente limieten, maar houd het geheugengebruik in de gaten voor grote presentaties of mediabestanden.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

@@ -149,20 +149,20 @@ Experimente e veja como esse recurso pode otimizar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com formatos de arquivo não suportados?**
-   - Certifique-se de que o formato da apresentação seja compatível, verificando [Documentação do Aspose](https://reference.aspose.com/slides/net/).
+**Como lidar com formatos de arquivo não suportados?**  
+Certifique-se de que o formato da apresentação seja compatível, verificando [Documentação do Aspose](https://reference.aspose.com/slides/net/).
 
-2. **Posso atualizar slides individualmente?**
-   - Este tutorial se concentra nas propriedades no nível do documento, mas você pode manipular slides individuais usando métodos Aspose.Slides.
+**Posso atualizar slides individualmente?**  
+Este tutorial se concentra nas propriedades no nível do documento, mas você pode manipular slides individuais usando métodos Aspose.Slides.
 
-3. **Quais são as limitações de uma licença de teste gratuita?**
-   - teste gratuito oferece funcionalidade completa, mas pode ter uma marca d'água de avaliação. Considere adquirir uma licença temporária ou permanente para uso em produção.
+**Quais são as limitações de uma licença de teste gratuita?**  
+teste gratuito oferece funcionalidade completa, mas pode ter uma marca d'água de avaliação. Considere adquirir uma licença temporária ou permanente para uso em produção.
 
-4. **Como resolvo problemas de instalação com pacotes NuGet?**
-   - Certifique-se de que seu projeto tenha como alvo uma versão compatível do .NET Framework e que você tenha acesso à Internet para acessar os repositórios do NuGet.
+**Como resolvo problemas de instalação com pacotes NuGet?**  
+Certifique-se de que seu projeto tenha como alvo uma versão compatível do .NET Framework e que você tenha acesso à Internet para acessar os repositórios do NuGet.
 
-5. **O Aspose.Slides pode ser integrado em aplicativos web?**
-   - Sim, ele pode ser utilizado em ambientes de desktop e web em projetos ASP.NET.
+**O Aspose.Slides pode ser integrado em aplicativos web?**  
+Sim, ele pode ser utilizado em ambientes de desktop e web em projetos ASP.NET.
 
 ## Recursos
 

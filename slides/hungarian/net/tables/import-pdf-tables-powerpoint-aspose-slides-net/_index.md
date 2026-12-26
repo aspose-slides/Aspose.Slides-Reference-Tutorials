@@ -134,16 +134,21 @@ Most már elsajátítottad a táblázatokat tartalmazó PDF-fájlok PowerPointba
 **Következő lépések**Kísérletezz különböző PDF fájlokkal, és fedezd fel az Aspose.Slides egyéb funkcióit, hogy további módszereket fedezz fel a termelékenységed növelésére!
 
 ## GYIK szekció
-1. **Importálhatok nem táblázatos adatokat PDF-ből?**
-   - Igen, `AddFromPdf` az összes tartalmat importálja, de a táblaészlelés kifejezetten a táblákat célozza meg az átalakításhoz.
-2. **Milyen fájlformátumokat támogat az Aspose.Slides a PPTX és a PDF mellett?**
-   - Számos formátumot támogat, beleértve a DOCX-et, az XLSX-et és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Ha lehetséges, bontsa kisebb dokumentumokra, vagy optimalizálja az erőforrás-felhasználást a memória-elosztás kezelésével.
-4. **Integrálható ez a funkció más rendszerekkel?**
-   - Igen, az Aspose.Slides számos platformot támogat, és API-kon keresztül integrálható a meglévő rendszereiddel.
-5. **Van-e korlátozás az importálható táblák számára?**
-   - Nincs explicit korlát; a teljesítmény azonban a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
+
+**Importálhatok nem táblázatos adatokat PDF-ből?**  
+Igen, `AddFromPdf` az összes tartalmat importálja, de a táblaészlelés kifejezetten a táblákat célozza meg az átalakításhoz.
+
+**Milyen fájlformátumokat támogat az Aspose.Slides a PPTX és a PDF mellett?**  
+Számos formátumot támogat, beleértve a DOCX-et, az XLSX-et és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Ha lehetséges, bontsa kisebb dokumentumokra, vagy optimalizálja az erőforrás-felhasználást a memória-elosztás kezelésével.
+
+**Integrálható ez a funkció más rendszerekkel?**  
+Igen, az Aspose.Slides számos platformot támogat, és API-kon keresztül integrálható a meglévő rendszereiddel.
+
+**Van-e korlátozás az importálható táblák számára?**  
+Nincs explicit korlát; a teljesítmény azonban a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

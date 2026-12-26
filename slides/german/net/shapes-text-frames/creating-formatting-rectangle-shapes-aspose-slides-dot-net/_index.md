@@ -107,16 +107,22 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Slide
 Sie haben gelernt, wie Sie mit Aspose.Slides für .NET eine rechteckige Form in PowerPoint erstellen und formatieren. Dieses Tutorial behandelte die Einrichtung Ihrer Umgebung, die Implementierung des Codes und die praktische Anwendung. Für weitere Informationen können Sie komplexere Formen ausprobieren oder ganze Foliensätze mit dieser leistungsstarken Bibliothek automatisieren.
 Experimentieren Sie mit verschiedenen Farben und Rahmenstilen, um zu sehen, wie sie Ihre Präsentationen aufwerten können!
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu erstellen, zu ändern und zu bearbeiten.
-2. **Wie installiere ich Aspose.Slides?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im obigen Setup-Abschnitt beschrieben.
-3. **Kann ich mit dieser Methode andere Formen anwenden?**
-   - Ja, Sie können ähnlichen Code verwenden, um verschiedene Formen wie Kreise und Ellipsen zu erstellen, indem Sie die `ShapeType`.
-4. **Welche Probleme treten häufig beim Formatieren von Formen auf?**
-   - Zu den häufigsten Problemen zählen eine falsche Positionierung oder Dimensionierung aufgrund einer falschen Parameterkonfiguration.
-5. **Wie bewältige ich große Präsentationen effizient?**
-   - Optimieren Sie die Ressourcennutzung, verwalten Sie den Speicher effektiv und verwenden Sie effiziente Codierungspraktiken, wie im Abschnitt „Leistung“ erläutert.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu erstellen, zu ändern und zu bearbeiten.
+
+**Wie installiere ich Aspose.Slides?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im obigen Setup-Abschnitt beschrieben.
+
+**Kann ich mit dieser Methode andere Formen anwenden?**  
+Ja, Sie können ähnlichen Code verwenden, um verschiedene Formen wie Kreise und Ellipsen zu erstellen, indem Sie die `ShapeType`.
+
+**Welche Probleme treten häufig beim Formatieren von Formen auf?**  
+Zu den häufigsten Problemen zählen eine falsche Positionierung oder Dimensionierung aufgrund einer falschen Parameterkonfiguration.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie die Ressourcennutzung, verwalten Sie den Speicher effektiv und verwenden Sie effiziente Codierungspraktiken, wie im Abschnitt „Leistung“ erläutert.
+
 ## Ressourcen
 - [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)
 - [Laden Sie Aspose.Slides für .NET herunter](https://releases.aspose.com/slides/net/)

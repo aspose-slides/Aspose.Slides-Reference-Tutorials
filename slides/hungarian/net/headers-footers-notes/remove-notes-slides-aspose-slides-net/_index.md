@@ -147,20 +147,21 @@ Ez az oktatóanyag az Aspose.Slides for .NET használatával készült jegyzetek
 Készen áll a kipróbálásra? A hatékonyság növelése érdekében alkalmazza a megoldást a következő projektjében!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését, olyan funkciókat kínálva, mint a jegyzetek eltávolítása.
 
-2. **Használhatom ezt a funkciót nagyméretű prezentációkhoz?**
-   - Igen, de ügyeljen a memóriahasználatra, és szükség esetén fontolja meg a diák kötegelt feldolgozását.
+**Mi az Aspose.Slides .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését, olyan funkciókat kínálva, mint a jegyzetek eltávolítása.
 
-3. **Hogyan kezeljem a hibákat, ha egyes diákon nincsenek jegyzetek?**
-   - A kód a kivételek elkerülése érdekében az eltávolítás megkísérlése előtt ellenőrzi a jegyzetek meglétét.
+**Használhatom ezt a funkciót nagyméretű prezentációkhoz?**  
+Igen, de ügyeljen a memóriahasználatra, és szükség esetén fontolja meg a diák kötegelt feldolgozását.
 
-4. **Hol találok további információt az Aspose.Slides .NET-ről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és API-referenciákért.
+**Hogyan kezeljem a hibákat, ha egyes diákon nincsenek jegyzetek?**  
+A kód a kivételek elkerülése érdekében az eltávolítás megkísérlése előtt ellenőrzi a jegyzetek meglétét.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Segítségért tekintse meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) vagy tekintse meg a dokumentációt.
+**Hol találok további információt az Aspose.Slides .NET-ről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és API-referenciákért.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Segítségért tekintse meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) vagy tekintse meg a dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a részletes funkciókat itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

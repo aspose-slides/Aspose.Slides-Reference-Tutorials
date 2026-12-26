@@ -161,16 +161,21 @@ Bạn đã học cách chuyển đổi bản trình bày PowerPoint sang định
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích của việc sử dụng Aspose.Slides cho Java là gì?**
-   - Nó cung cấp khả năng chuyển đổi có độ trung thực cao và nhiều tùy chọn tùy chỉnh mở rộng.
-2. **Tôi có thể chuyển đổi bài thuyết trình có nhúng nội dung đa phương tiện sang HTML không?**
-   - Có, nhưng hãy đảm bảo môi trường đầu ra của bạn hỗ trợ các loại phương tiện đó.
-3. **Có thể loại trừ các slide cụ thể trong quá trình chuyển đổi không?**
-   - Aspose.Slides cho phép kiểm soát từng slide; bạn có thể lập trình để chọn slide nào sẽ bao gồm hoặc loại trừ.
-4. **Tôi phải xử lý việc cấp phép cho một dự án thương mại như thế nào?**
-   - Mua giấy phép thông qua [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy).
-5. **Nếu phông chữ không hiển thị chính xác trong đầu ra HTML thì sao?**
-   - Kiểm tra danh sách loại trừ phông chữ và xác minh rằng các phông chữ cần thiết đã được cài đặt trên hệ thống của bạn.
+
+**Lợi ích của việc sử dụng Aspose.Slides cho Java là gì?**  
+Nó cung cấp khả năng chuyển đổi có độ trung thực cao và nhiều tùy chọn tùy chỉnh mở rộng.
+
+**Tôi có thể chuyển đổi bài thuyết trình có nhúng nội dung đa phương tiện sang HTML không?**  
+Có, nhưng hãy đảm bảo môi trường đầu ra của bạn hỗ trợ các loại phương tiện đó.
+
+**Có thể loại trừ các slide cụ thể trong quá trình chuyển đổi không?**  
+Aspose.Slides cho phép kiểm soát từng slide; bạn có thể lập trình để chọn slide nào sẽ bao gồm hoặc loại trừ.
+
+**Tôi phải xử lý việc cấp phép cho một dự án thương mại như thế nào?**  
+Mua giấy phép thông qua [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy).
+
+**Nếu phông chữ không hiển thị chính xác trong đầu ra HTML thì sao?**  
+Kiểm tra danh sách loại trừ phông chữ và xác minh rằng các phông chữ cần thiết đã được cài đặt trên hệ thống của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/).

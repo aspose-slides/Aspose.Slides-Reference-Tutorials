@@ -175,20 +175,20 @@ Készen állsz alkalmazni a tanultakat? Merülj el mélyebben kísérletezve ös
 
 ## GYIK szekció
 
-1. **Mi az a betűtípus-tartalékszabály az Aspose.Slides-ben?**
-   - Alternatív betűtípusokat határoz meg az elsődleges betűtípus által nem támogatott karakterekhez, biztosítva ezzel a rendszerek közötti egységes megjelenítést.
+**Mi az a betűtípus-tartalékszabály az Aspose.Slides-ben?**  
+Alternatív betűtípusokat határoz meg az elsődleges betűtípus által nem támogatott karakterekhez, biztosítva ezzel a rendszerek közötti egységes megjelenítést.
 
-2. **Hogyan tesztelhetem a prezentációm betűtípus-megjelenítését?**
-   - Rendereld a diákat képekként, és nézd át őket különböző eszközökön az esetleges eltérések ellenőrzése érdekében.
+**Hogyan tesztelhetem a prezentációm betűtípus-megjelenítését?**  
+Rendereld a diákat képekként, és nézd át őket különböző eszközökön az esetleges eltérések ellenőrzése érdekében.
 
-3. **Automatizálhatom ezt a folyamatot egy prezentációsorozatban?**
-   - Igen, szkripteld le a tartalék szabályok alkalmazását több fájlra a .NET képességeinek használatával.
+**Automatizálhatom ezt a folyamatot egy prezentációsorozatban?**  
+Igen, szkripteld le a tartalék szabályok alkalmazását több fájlra a .NET képességeinek használatával.
 
-4. **Mit tegyek, ha a prezentációm továbbra is helytelen betűtípusokat jelenít meg?**
-   - Ellenőrizze a tartalék szabályok tartományait, és győződjön meg arról, hogy a megfelelő betűtípusok telepítve vannak az összes célrendszeren.
+**Mit tegyek, ha a prezentációm továbbra is helytelen betűtípusokat jelenít meg?**  
+Ellenőrizze a tartalék szabályok tartományait, és győződjön meg arról, hogy a megfelelő betűtípusok telepítve vannak az összes célrendszeren.
 
-5. **Alkalmas az Aspose.Slides nagyméretű alkalmazásokhoz?**
-   - Abszolút, úgy tervezték, hogy nagy hatékonysággal kezelje a kiterjedt dokumentumfeldolgozást.
+**Alkalmas az Aspose.Slides nagyméretű alkalmazásokhoz?**  
+Abszolút, úgy tervezték, hogy nagy hatékonysággal kezelje a kiterjedt dokumentumfeldolgozást.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

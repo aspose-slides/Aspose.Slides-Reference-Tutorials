@@ -107,11 +107,21 @@ Bu eğitim, Aspose.Slides for .NET kullanarak harici yazı tiplerinin nasıl yü
 Aspose.Slides'ın diğer özelliklerini keşfedin veya sunularınıza diğer özel öğeleri entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Slides hangi yazı tipi biçimlerini destekliyor?** TrueType (TTF) ve OpenType (OTF).
-2. **Bir yazı tipinin doğru şekilde yüklenmesini nasıl sağlarım?** Dosya yolunu, biçim uyumluluğunu doğrulayın ve istisnaları işleyin.
-3. **Bir sunuma birden fazla yazı tipi yükleyebilir miyim?** Evet, gerektiği takdirde yükleme işlemini tekrarlayın.
-4. **Aspose.Slides'ın işleyebileceği yazı tipi sayısında bir sınır var mı?** Kesin bir sınır yok ama performans etkilerini göz önünde bulundurun.
-5. **Yazı tipim düzgün görüntülenmiyorsa ne yapmalıyım?** Yükleme sırasında hataları kontrol edin, formatı doğrulayın ve belgelere veya destek forumlarına başvurun.
+
+**Aspose.Slides hangi yazı tipi biçimlerini destekliyor?**  
+TrueType (TTF) ve OpenType (OTF).
+
+**Bir yazı tipinin doğru şekilde yüklenmesini nasıl sağlarım?**  
+Dosya yolunu, biçim uyumluluğunu doğrulayın ve istisnaları işleyin.
+
+**Bir sunuma birden fazla yazı tipi yükleyebilir miyim?**  
+Evet, gerektiği takdirde yükleme işlemini tekrarlayın.
+
+**Aspose.Slides'ın işleyebileceği yazı tipi sayısında bir sınır var mı?**  
+Kesin bir sınır yok ama performans etkilerini göz önünde bulundurun.
+
+**Yazı tipim düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Yükleme sırasında hataları kontrol edin, formatı doğrulayın ve belgelere veya destek forumlarına başvurun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

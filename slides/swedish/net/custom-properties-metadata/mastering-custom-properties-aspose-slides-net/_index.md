@@ -145,20 +145,20 @@ Nu har du verktygen för att effektivt hantera anpassade dokumentegenskaper med 
 
 ## FAQ-sektion
 
-1. **Vad är anpassade dokumentegenskaper?**
-   Med anpassade egenskaper kan du lagra ytterligare data i en presentationsfil.
-   
-2. **Hur kan jag lista alla anpassade egenskaper i min presentation?**
-   Använda `IDocumentProperties` och loopa igenom dess samling med metoder som `GetCustomPropertyName`.
+**Vad är anpassade dokumentegenskaper?**  
+Med anpassade egenskaper kan du lagra ytterligare data i en presentationsfil.
 
-3. **Kan jag använda Aspose.Slides för .NET på flera plattformar?**
-   Ja, den stöder Windows, Linux och macOS.
+**Hur kan jag lista alla anpassade egenskaper i min presentation?**  
+Använda `IDocumentProperties` och loopa igenom dess samling med metoder som `GetCustomPropertyName`.
 
-4. **Finns det en prestandakostnad för att använda många anpassade egenskaper?**
-   Även om det är hanterbart kan överdriven användning påverka prestandan; håll dem relevanta och koncisa.
+**Kan jag använda Aspose.Slides för .NET på flera plattformar?**  
+Ja, den stöder Windows, Linux och macOS.
 
-5. **Vilka typer av data kan jag lagra i anpassade dokumentegenskaper?**
-   Du kan lagra olika typer, inklusive heltal, strängar, datum och booleska tal.
+**Finns det en prestandakostnad för att använda många anpassade egenskaper?**  
+Även om det är hanterbart kan överdriven användning påverka prestandan; håll dem relevanta och koncisa.
+
+**Vilka typer av data kan jag lagra i anpassade dokumentegenskaper?**  
+Du kan lagra olika typer, inklusive heltal, strängar, datum och booleska tal.
 
 ## Resurser
 

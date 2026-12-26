@@ -137,20 +137,20 @@ Expérimentez avec des fonctionnalités supplémentaires fournies par Aspose.Sli
 
 ## Section FAQ
 
-1. **Puis-je également comparer les mises en page des diapositives ?**
-   - Oui, vous pouvez étendre cette approche pour comparer les mises en page des diapositives en effectuant une itération sur `presentation.Slides` au lieu de `Masters`.
+**Puis-je également comparer les mises en page des diapositives ?**  
+Oui, vous pouvez étendre cette approche pour comparer les mises en page des diapositives en effectuant une itération sur `presentation.Slides` au lieu de `Masters`.
 
-2. **Que faire si mes présentations sont protégées par mot de passe ?**
-   - Utilisez le `LoadOptions` paramètre dans le `Presentation` constructeur pour fournir un mot de passe.
+**Que faire si mes présentations sont protégées par mot de passe ?**  
+Utilisez le `LoadOptions` paramètre dans le `Presentation` constructeur pour fournir un mot de passe.
 
-3. **Comment gérer les différences dans les masques de diapositives ?**
-   - Envisagez de générer un rapport détaillé soulignant les différences pour un examen manuel.
+**Comment gérer les différences dans les masques de diapositives ?**  
+Envisagez de générer un rapport détaillé soulignant les différences pour un examen manuel.
 
-4. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Une version d'essai est disponible, mais vous aurez besoin d'une licence pour bénéficier de toutes les fonctionnalités.
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Une version d'essai est disponible, mais vous aurez besoin d'une licence pour bénéficier de toutes les fonctionnalités.
 
-5. **Ce code peut-il être adapté aux applications Web ?**
-   - Absolument ! Cette logique peut être intégrée à ASP.NET ou à d'autres frameworks web basés sur .NET.
+**Ce code peut-il être adapté aux applications Web ?**  
+Absolument ! Cette logique peut être intégrée à ASP.NET ou à d'autres frameworks web basés sur .NET.
 
 ## Ressources
 

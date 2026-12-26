@@ -136,16 +136,20 @@ By mastering ink control with Aspose.Slides for Python, you can significantly en
 
 ## FAQ Section
 
-1. **How do I ensure ink objects are always hidden in exports?**
-   - Set `pdf_options.ink_options.hide_ink` to `True`.
-2. **Can I use ROP operations without showing ink objects?**
-   - No, ROP operations are only applicable when displaying ink objects.
-3. **What if my PDF export is slow or uses too much memory?**
-   - Optimize your code by handling large files in segments and fine-tuning export settings.
-4. **Are there licensing costs for using Aspose.Slides features?**
-   - Yes, after a trial period, you'll need to purchase a license for full feature access.
-5. **Where can I find more resources about Aspose.Slides Python integration?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/slides/python-net/) and support forums.
+**How do I ensure ink objects are always hidden in exports?**  
+Set `pdf_options.ink_options.hide_ink` to `True`.
+
+**Can I use ROP operations without showing ink objects?**  
+No, ROP operations are only applicable when displaying ink objects.
+
+**What if my PDF export is slow or uses too much memory?**  
+Optimize your code by handling large files in segments and fine-tuning export settings.
+
+**Are there licensing costs for using Aspose.Slides features?**  
+Yes, after a trial period, you'll need to purchase a license for full feature access.
+
+**Where can I find more resources about Aspose.Slides Python integration?**  
+Visit the [Aspose documentation](https://reference.aspose.com/slides/python-net/) and support forums.
 
 ## Resources
 - **Documentation**: [Aspose Slides Documentation](https://reference.aspose.com/slides/python-net/)

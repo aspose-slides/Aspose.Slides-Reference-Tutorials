@@ -170,20 +170,20 @@ Bereit, beeindruckende mathematische Folien zu erstellen? Beginnen Sie noch heut
 
 ## FAQ-Bereich
 
-1. **Welche Java-Version ist für Aspose.Slides mindestens erforderlich?**  
-   JDK 16 wird empfohlen, kann aber je nach Kompatibilität auch mit früheren Versionen funktionieren.
+**Welche Java-Version ist für Aspose.Slides mindestens erforderlich?**  
+JDK 16 wird empfohlen, kann aber je nach Kompatibilität auch mit früheren Versionen funktionieren.
 
-2. **Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**  
-   Erwerben Sie eine Lizenz oder fordern Sie eine temporäre Lizenz an bei [Aspose](https://purchase.aspose.com/temporary-license/).
+**Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**  
+Erwerben Sie eine Lizenz oder fordern Sie eine temporäre Lizenz an bei [Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
-   Ja, mit den richtigen Speicherverwaltungs- und Optimierungstechniken.
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungs- und Optimierungstechniken.
 
-4. **Ist es möglich, den mathematischen Formen Bilder hinzuzufügen?**  
-   Sie können Bilder in umgebende Folienelemente einbetten, auch wenn diese nicht direkt in mathematischen Formen enthalten sind.
+**Ist es möglich, den mathematischen Formen Bilder hinzuzufügen?**  
+Sie können Bilder in umgebende Folienelemente einbetten, auch wenn diese nicht direkt in mathematischen Formen enthalten sind.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides für Java?**  
-   Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für eine umfassende Anleitung und zusätzliche Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides für Java?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für eine umfassende Anleitung und zusätzliche Codebeispiele.
 
 ## Ressourcen
 

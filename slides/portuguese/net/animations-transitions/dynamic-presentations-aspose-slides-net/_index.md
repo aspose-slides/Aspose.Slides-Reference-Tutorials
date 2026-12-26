@@ -143,16 +143,21 @@ Como próximos passos, considere explorar recursos mais avançados do Aspose.Sli
 **Chamada para ação**Implemente essas técnicas em seu próximo projeto e experimente o poder da automação!
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.Slides para .NET?**
-   - Instale usando um dos métodos descritos acima e baixe uma licença de teste gratuita para explorar os recursos.
-2. **Posso usar essa abordagem para apresentações grandes?**
-   - Sim, mas considere otimizações de desempenho, como gerenciamento eficiente de recursos e processamento em lote.
-3. **E se o caminho do meu diretório estiver incorreto?**
-   - Garanta o seu `dataDir` pontos variáveis para um local existente ou acessível no seu sistema.
-4. **Como posso personalizar ainda mais os slides usando o Aspose.Slides?**
-   - Explorar o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para recursos mais avançados e opções de personalização.
-5. **Quais são alguns problemas comuns ao salvar apresentações?**
-   - Verifique as permissões dos arquivos, garanta que os caminhos estejam formatados corretamente e trate quaisquer exceções que surjam durante as operações de arquivo.
+
+**Como começar a usar o Aspose.Slides para .NET?**  
+Instale usando um dos métodos descritos acima e baixe uma licença de teste gratuita para explorar os recursos.
+
+**Posso usar essa abordagem para apresentações grandes?**  
+Sim, mas considere otimizações de desempenho, como gerenciamento eficiente de recursos e processamento em lote.
+
+**E se o caminho do meu diretório estiver incorreto?**  
+Garanta o seu `dataDir` pontos variáveis para um local existente ou acessível no seu sistema.
+
+**Como posso personalizar ainda mais os slides usando o Aspose.Slides?**  
+Explorar o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para recursos mais avançados e opções de personalização.
+
+**Quais são alguns problemas comuns ao salvar apresentações?**  
+Verifique as permissões dos arquivos, garanta que os caminhos estejam formatados corretamente e trate quaisquer exceções que surjam durante as operações de arquivo.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

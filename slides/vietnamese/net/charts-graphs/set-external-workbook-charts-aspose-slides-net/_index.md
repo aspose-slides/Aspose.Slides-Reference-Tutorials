@@ -121,16 +121,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 - Thử nghiệm với nhiều loại biểu đồ và cấu hình dữ liệu khác nhau.
 Chúng tôi khuyến khích bạn thử áp dụng các kỹ thuật này vào các dự án của mình. Để tìm hiểu thêm, hãy tìm hiểu sâu hơn [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) hoặc khám phá diễn đàn của họ để được cộng đồng hỗ trợ.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để liên kết một bảng tính ngoài đang nằm trên ổ đĩa mạng?**
-   - Đảm bảo thiết lập đúng quyền và đường dẫn để truy cập từ môi trường ứng dụng của bạn.
-2. **Tôi có thể cập nhật dữ liệu biểu đồ theo thời gian thực không?**
-   - Mặc dù Aspose.Slides không hỗ trợ trực tiếp các bản cập nhật theo thời gian thực nhưng việc làm mới thường xuyên có thể mô phỏng hiệu ứng này.
-3. **Có giới hạn số lượng sổ làm việc bên ngoài mà tôi có thể liên kết không?**
-   - Không có giới hạn cố hữu nào, nhưng hiệu suất có thể thay đổi tùy theo khả năng của hệ thống và độ phức tạp của bảng tính.
-4. **Tôi phải làm sao để khắc phục sự cố nếu biểu đồ của tôi không hiển thị dữ liệu chính xác?**
-   - Kiểm tra tham chiếu ô trong mã của bạn để đảm bảo tính chính xác so với tệp Excel.
-5. **Những định dạng nào được hỗ trợ cho sổ làm việc ngoài?**
-   - Aspose.Slides chủ yếu hỗ trợ `.xlsx` các tệp, nhưng đảm bảo khả năng tương thích dựa trên cài đặt sổ làm việc cụ thể của bạn.
+
+**Làm thế nào để liên kết một bảng tính ngoài đang nằm trên ổ đĩa mạng?**  
+Đảm bảo thiết lập đúng quyền và đường dẫn để truy cập từ môi trường ứng dụng của bạn.
+
+**Tôi có thể cập nhật dữ liệu biểu đồ theo thời gian thực không?**  
+Mặc dù Aspose.Slides không hỗ trợ trực tiếp các bản cập nhật theo thời gian thực nhưng việc làm mới thường xuyên có thể mô phỏng hiệu ứng này.
+
+**Có giới hạn số lượng sổ làm việc bên ngoài mà tôi có thể liên kết không?**  
+Không có giới hạn cố hữu nào, nhưng hiệu suất có thể thay đổi tùy theo khả năng của hệ thống và độ phức tạp của bảng tính.
+
+**Tôi phải làm sao để khắc phục sự cố nếu biểu đồ của tôi không hiển thị dữ liệu chính xác?**  
+Kiểm tra tham chiếu ô trong mã của bạn để đảm bảo tính chính xác so với tệp Excel.
+
+**Những định dạng nào được hỗ trợ cho sổ làm việc ngoài?**  
+Aspose.Slides chủ yếu hỗ trợ `.xlsx` các tệp, nhưng đảm bảo khả năng tương thích dựa trên cài đặt sổ làm việc cụ thể của bạn.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/net/)

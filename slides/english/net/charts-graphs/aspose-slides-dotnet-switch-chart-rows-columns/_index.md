@@ -165,16 +165,20 @@ Switching rows and columns in charts using Aspose.Slides for .NET is a powerful 
 
 ## FAQ Section
 
-1. **How do I switch rows and columns in all charts of a presentation?**
-   - Iterate through each slide, identify charts, and apply `SwitchRowColumn()` method.
-2. **Can this feature handle large datasets?**
-   - Yes, but optimize performance by managing memory effectively as discussed.
-3. **What happens if the chart data is empty?**
-   - The method will execute without error; however, it won't affect visualization until data is populated.
-4. **Is this compatible with other .NET frameworks?**
-   - Aspose.Slides for .NET supports multiple .NET versions; check compatibility notes in the documentation.
-5. **How can I revert back to original row-column orientation?**
-   - Reapply the `SwitchRowColumn()` method again on the same chart data.
+**How do I switch rows and columns in all charts of a presentation?**  
+Iterate through each slide, identify charts, and apply `SwitchRowColumn()` method.
+
+**Can this feature handle large datasets?**  
+Yes, but optimize performance by managing memory effectively as discussed.
+
+**What happens if the chart data is empty?**  
+The method will execute without error; however, it won't affect visualization until data is populated.
+
+**Is this compatible with other .NET frameworks?**  
+Aspose.Slides for .NET supports multiple .NET versions; check compatibility notes in the documentation.
+
+**How can I revert back to original row-column orientation?**  
+Reapply the `SwitchRowColumn()` method again on the same chart data.
 
 ## Resources
 

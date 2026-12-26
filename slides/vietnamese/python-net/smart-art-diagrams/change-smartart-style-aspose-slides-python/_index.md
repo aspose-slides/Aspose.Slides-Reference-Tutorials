@@ -100,16 +100,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thay đổi k
 Bước tiếp theo, hãy cân nhắc khám phá thêm các tính năng của thư viện Aspose.Slides hoặc tích hợp chúng vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tập tin PowerPoint theo chương trình.
-2. **Tôi có thể bắt đầu dùng thử Aspose.Slides miễn phí như thế nào?**
-   - Tải xuống phiên bản dùng thử từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/).
-3. **Tôi có thể thay đổi những kiểu SmartArt nào?**
-   - Nhiều kiểu khác nhau bao gồm SIMPLE_FILL, CARTOON, v.v.
-4. **Tôi có thể chỉnh sửa các thành phần khác của PowerPoint bằng Aspose.Slides không?**
-   - Có, bạn có thể thao tác với văn bản, hình ảnh, hình dạng, hoạt ảnh, v.v.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý slide một cách có chọn lọc và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các tập tin PowerPoint theo chương trình.
+
+**Tôi có thể bắt đầu dùng thử Aspose.Slides miễn phí như thế nào?**  
+Tải xuống phiên bản dùng thử từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/).
+
+**Tôi có thể thay đổi những kiểu SmartArt nào?**  
+Nhiều kiểu khác nhau bao gồm SIMPLE_FILL, CARTOON, v.v.
+
+**Tôi có thể chỉnh sửa các thành phần khác của PowerPoint bằng Aspose.Slides không?**  
+Có, bạn có thể thao tác với văn bản, hình ảnh, hình dạng, hoạt ảnh, v.v.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý slide một cách có chọn lọc và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

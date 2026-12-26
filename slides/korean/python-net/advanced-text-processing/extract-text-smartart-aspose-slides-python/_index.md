@@ -125,19 +125,19 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
 
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 패키지를 다운로드하고 설치하세요.
+**Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 패키지를 다운로드하고 설치하세요.
 
-3. **라이선스 없이 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 무료 평가판이나 임시 라이선스를 사용하여 전체 기능을 사용할 수 있지만 일부 제한이 있습니다.
+**라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 평가판이나 임시 라이선스를 사용하여 전체 기능을 사용할 수 있지만 일부 제한이 있습니다.
 
-4. **대용량 PowerPoint 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리를 효과적으로 관리하고 객체를 신속하게 닫아 리소스 사용을 최적화합니다.
+**대용량 PowerPoint 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리를 효과적으로 관리하고 객체를 신속하게 닫아 리소스 사용을 최적화합니다.
 
-5. **Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 예시를 확인하세요.
+**Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 예시를 확인하세요.
 
 지금 당장 Aspose.Slides for Python으로 여정을 시작하고 PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하는 방식을 혁신해 보세요!

@@ -148,16 +148,21 @@ Toegang tot opmerkingen bij PowerPoint-dia's met Aspose.Slides voor Java is eenv
 Als u Aspose.Slides verder wilt verkennen, kunt u experimenteren met andere functies, zoals het manipuleren van dia's of het converteren van presentaties naar verschillende formaten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Java?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-bestanden in Java.
-2. **Kan ik tegelijk toegang krijgen tot opmerkingen van meerdere dia's?**
-   - Ja, u kunt alle auteurs en hun bijbehorende opmerkingen door de hele presentatie heen halen.
-3. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Afvoeren `Presentation` objecten zo snel mogelijk en overweeg om de dia's indien nodig in delen te verwerken.
-4. **Is het mogelijk om dia-opmerkingen te wijzigen met Aspose.Slides?**
-   - Momenteel kunt u opmerkingen openen, maar niet rechtstreeks wijzigen. U kunt echter wel dia's opnieuw maken met bijgewerkte inhoud.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en codevoorbeelden.
+
+**Wat is Aspose.Slides voor Java?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-bestanden in Java.
+
+**Kan ik tegelijk toegang krijgen tot opmerkingen van meerdere dia's?**  
+Ja, u kunt alle auteurs en hun bijbehorende opmerkingen door de hele presentatie heen halen.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Afvoeren `Presentation` objecten zo snel mogelijk en overweeg om de dia's indien nodig in delen te verwerken.
+
+**Is het mogelijk om dia-opmerkingen te wijzigen met Aspose.Slides?**  
+Momenteel kunt u opmerkingen openen, maar niet rechtstreeks wijzigen. U kunt echter wel dia's opnieuw maken met bijgewerkte inhoud.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Java-referentie](https://reference.aspose.com/slides/java/)

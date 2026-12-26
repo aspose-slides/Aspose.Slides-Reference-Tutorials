@@ -100,16 +100,22 @@ PowerPoint 中的自訂屬性可用於各種實際場景，例如：
 - 透過新增不同類型的自訂屬性來進行實驗，以滿足您的專案需求。
 我們鼓勵您在下一個專案中嘗試實施這些解決方案。如果您還有其他問題，請參閱 [常見問題部分](#faq-section)。
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 輕鬆設定庫。
-2. **自訂屬性可以是任何資料類型嗎？**
-   - 是的，PowerPoint 支援多種類型，包括字串、整數和日期。
-3. **如果我嘗試刪除不存在的屬性會發生什麼？**
-   - 此方法將引發錯誤；在嘗試刪除之前，請確保該屬性存在。
-4. **可新增的自訂屬性數量是否有限制？**
-   - 雖然 Aspose.Slides 沒有施加嚴格的限制，但根據系統記憶體可能會出現實際限制。
-5. **如何將現有庫更新至較新版本？**
-   - 使用 `pip install --upgrade aspose.slides` 更新至最新版本。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 輕鬆設定庫。
+
+**自訂屬性可以是任何資料類型嗎？**  
+是的，PowerPoint 支援多種類型，包括字串、整數和日期。
+
+**如果我嘗試刪除不存在的屬性會發生什麼？**  
+此方法將引發錯誤；在嘗試刪除之前，請確保該屬性存在。
+
+**可新增的自訂屬性數量是否有限制？**  
+雖然 Aspose.Slides 沒有施加嚴格的限制，但根據系統記憶體可能會出現實際限制。
+
+**如何將現有庫更新至較新版本？**  
+使用 `pip install --upgrade aspose.slides` 更新至最新版本。
+
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)
 - [下載 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

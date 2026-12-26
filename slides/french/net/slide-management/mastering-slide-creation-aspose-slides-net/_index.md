@@ -135,20 +135,21 @@ Explorez davantage en expérimentant différents éléments de diapositives, tel
 **Prêt à améliorer vos compétences en présentation ?** Plongez dans Aspose.Slides dès aujourd'hui et transformez votre façon de créer des diapositives !
 
 ## Section FAQ (H2)
-1. **Comment personnaliser la couleur du texte dans Aspose.Slides ?**
-   - Utilisez le `PortionFormat.FillFormat` propriété permettant de définir la couleur de remplissage souhaitée pour les parties de texte.
 
-2. **Puis-je ajouter des puces à l’aide d’Aspose.Slides ?**
-   - Oui, configurez le `Paragraph.ParagraphFormat.Bullet.Type` et `Paragraph.ParagraphFormat.Bullet.Char` propriétés.
+**Comment personnaliser la couleur du texte dans Aspose.Slides ?**  
+Utilisez le `PortionFormat.FillFormat` propriété permettant de définir la couleur de remplissage souhaitée pour les parties de texte.
 
-3. **Est-il possible de formater plusieurs paragraphes à la fois ?**
-   - Bien que la personnalisation individuelle soit simple, pensez à parcourir les paragraphes pour appliquer des modifications de formatage en masse.
+**Puis-je ajouter des puces à l’aide d’Aspose.Slides ?**  
+Oui, configurez le `Paragraph.ParagraphFormat.Bullet.Type` et `Paragraph.ParagraphFormat.Bullet.Char` propriétés.
 
-4. **Comment puis-je gérer efficacement de grandes présentations ?**
-   - Optimisez en minimisant les éléments gourmands en ressources et en éliminant régulièrement les objets inutilisés.
+**Est-il possible de formater plusieurs paragraphes à la fois ?**  
+Bien que la personnalisation individuelle soit simple, pensez à parcourir les paragraphes pour appliquer des modifications de formatage en masse.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**
-   - Découvrez le [Dépôt GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) pour les échantillons fournis par la communauté.
+**Comment puis-je gérer efficacement de grandes présentations ?**  
+Optimisez en minimisant les éléments gourmands en ressources et en éliminant régulièrement les objets inutilisés.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**  
+Découvrez le [Dépôt GitHub Aspose.Slides](https://github.com/aspose-slides/Aspose.Slides-for-.NET) pour les échantillons fournis par la communauté.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/net/).

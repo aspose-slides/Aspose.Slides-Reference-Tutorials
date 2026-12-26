@@ -126,20 +126,20 @@ Erwägen Sie, weitere von Aspose.Slides angebotene Funktionen zu erkunden, um Ih
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` von der Befehlszeile aus.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` von der Befehlszeile aus.
 
-2. **Was ist ein Regex-Muster?**
-   - Ein Regex-Muster wird verwendet, um Zeichenkombinationen in Zeichenfolgen abzugleichen und so die Textbearbeitung und Suche zu ermöglichen.
+**Was ist ein Regex-Muster?**  
+Ein Regex-Muster wird verwendet, um Zeichenkombinationen in Zeichenfolgen abzugleichen und so die Textbearbeitung und Suche zu ermöglichen.
 
-3. **Kann ich mehrere Formen oder Folien gleichzeitig hervorheben?**
-   - Ja, durchlaufen Sie alle Formen oder Folien und wenden Sie die Hervorhebung nach Bedarf an.
+**Kann ich mehrere Formen oder Folien gleichzeitig hervorheben?**  
+Ja, durchlaufen Sie alle Formen oder Folien und wenden Sie die Hervorhebung nach Bedarf an.
 
-4. **Wie gehe ich mit Fehlern beim Speichern einer Präsentation um?**
-   - Stellen Sie vor dem Speichern sicher, dass die Dateipfade korrekt sind und Verzeichnisse vorhanden sind, um Berechtigungsprobleme zu vermeiden.
+**Wie gehe ich mit Fehlern beim Speichern einer Präsentation um?**  
+Stellen Sie vor dem Speichern sicher, dass die Dateipfade korrekt sind und Verzeichnisse vorhanden sind, um Berechtigungsprobleme zu vermeiden.
 
-5. **Was ist, wenn mein Regex-Muster nichts hervorhebt?**
-   - Überprüfen Sie Ihre Regex-Syntax auf Richtigkeit und stellen Sie sicher, dass sie mit den Wörtern in Ihrem Textinhalt übereinstimmt.
+**Was ist, wenn mein Regex-Muster nichts hervorhebt?**  
+Überprüfen Sie Ihre Regex-Syntax auf Richtigkeit und stellen Sie sicher, dass sie mit den Wörtern in Ihrem Textinhalt übereinstimmt.
 
 ## Ressourcen
 

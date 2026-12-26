@@ -185,20 +185,20 @@ Redo att dyka djupare? Kolla in fler resurser:
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för Java till?**
-   - Det är ett kraftfullt bibliotek för att skapa, redigera och konvertera presentationer programmatiskt.
+**Vad används Aspose.Slides för Java till?**  
+Det är ett kraftfullt bibliotek för att skapa, redigera och konvertera presentationer programmatiskt.
 
-2. **Hur hanterar jag stora datamängder i diagram?**
-   - Överväg att optimera datastrukturer och begränsa antalet serier eller punkter för att förbättra prestandan.
+**Hur hanterar jag stora datamängder i diagram?**  
+Överväg att optimera datastrukturer och begränsa antalet serier eller punkter för att förbättra prestandan.
 
-3. **Kan jag använda Aspose.Slides med andra Java-bibliotek?**
-   - Ja, det integreras bra med bibliotek som Apache POI för hantering av Office-dokument.
+**Kan jag använda Aspose.Slides med andra Java-bibliotek?**  
+Ja, det integreras bra med bibliotek som Apache POI för hantering av Office-dokument.
 
-4. **Vilka är några vanliga problem när man formaterar diagramnummer?**
-   - Se till att du använder rätt formatkod; se Aspose-dokumentationen för mer information.
+**Vilka är några vanliga problem när man formaterar diagramnummer?**  
+Se till att du använder rätt formatkod; se Aspose-dokumentationen för mer information.
 
-5. **Hur felsöker jag filsparningsfel i Aspose.Slides?**
-   - Verifiera katalogbehörigheter och se till att sökvägarna är korrekt angivna.
+**Hur felsöker jag filsparningsfel i Aspose.Slides?**  
+Verifiera katalogbehörigheter och se till att sökvägarna är korrekt angivna.
 
 ## Resurser
 

@@ -139,20 +139,20 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation.
 
-2. **Comment installer Aspose.Slides pour .NET ?**
-   - Suivez les instructions d’installation fournies ci-dessus à l’aide de .NET CLI, de la console du gestionnaire de packages ou de l’interface utilisateur NuGet.
+**Comment installer Aspose.Slides pour .NET ?**  
+Suivez les instructions d’installation fournies ci-dessus à l’aide de .NET CLI, de la console du gestionnaire de packages ou de l’interface utilisateur NuGet.
 
-3. **Puis-je utiliser ce code avec n’importe quelle version de .NET ?**
-   - Oui, mais assurez-vous de la compatibilité avec le framework cible de votre projet.
+**Puis-je utiliser ce code avec n’importe quelle version de .NET ?**  
+Oui, mais assurez-vous de la compatibilité avec le framework cible de votre projet.
 
-4. **Que faire si mon tableau n'est pas dans la première forme de la diapositive ?**
-   - Ajuster l'index dans `pres.Slides[0].Shapes` pour indiquer la forme correcte.
+**Que faire si mon tableau n'est pas dans la première forme de la diapositive ?**  
+Ajuster l'index dans `pres.Slides[0].Shapes` pour indiquer la forme correcte.
 
-5. **Comment gérer les tableaux répartis sur plusieurs diapositives ?**
-   - Parcourez chaque diapositive et appliquez la même logique pour identifier les cellules fusionnées.
+**Comment gérer les tableaux répartis sur plusieurs diapositives ?**  
+Parcourez chaque diapositive et appliquez la même logique pour identifier les cellules fusionnées.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

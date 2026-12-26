@@ -123,16 +123,20 @@ using (Presentation presentation = new Presentation(presentationName))
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 以编程方式管理 PowerPoint 文件的库，提供格式转换等功能。
-2. **我可以一次转换多张幻灯片吗？**
-   - 是的，保存时将幻灯片索引指定为数组。
-3. **CCITT4 压缩如何影响图像质量？**
-   - 它针对黑白图像进行了优化，在保持清晰度的同时减小了文件大小。
-4. **在转换中使用抖动有什么好处？**
-   - 抖动通过模拟中间色调来改善灰度表示。
-5. **Aspose.Slides .NET 可以免费使用吗？**
-   - 有试用版可用；商业项目需要购买许可证。
+**什么是 Aspose.Slides for .NET？**  
+以编程方式管理 PowerPoint 文件的库，提供格式转换等功能。
+
+**我可以一次转换多张幻灯片吗？**  
+是的，保存时将幻灯片索引指定为数组。
+
+**CCITT4 压缩如何影响图像质量？**  
+它针对黑白图像进行了优化，在保持清晰度的同时减小了文件大小。
+
+**在转换中使用抖动有什么好处？**  
+抖动通过模拟中间色调来改善灰度表示。
+
+**Aspose.Slides .NET 可以免费使用吗？**  
+有试用版可用；商业项目需要购买许可证。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

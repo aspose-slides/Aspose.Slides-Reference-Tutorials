@@ -117,16 +117,20 @@ By following this guide, you've learned how to split text into columns within Po
 
 ## FAQ Section
 
-1. **How can I split text into more than two columns?**
-   - Adjust the parameters within `SplitTextByColumns()` to specify the number of desired columns.
-2. **What happens if my shape is not an AutoShape?**
-   - Ensure you're accessing a shape that supports text frames, like `AutoShape`.
-3. **Can I use this feature in presentations created by others?**
-   - Yes, as long as you have the right to modify and save them.
-4. **What are common errors when using Aspose.Slides for .NET?**
-   - Issues often include missing dependencies or incorrect file paths. Ensure your environment is correctly set up.
-5. **Is Aspose.Slides free to use in commercial projects?**
-   - While there's a free trial, a license is needed for commercial usage.
+**How can I split text into more than two columns?**  
+Adjust the parameters within `SplitTextByColumns()` to specify the number of desired columns.
+
+**What happens if my shape is not an AutoShape?**  
+Ensure you're accessing a shape that supports text frames, like `AutoShape`.
+
+**Can I use this feature in presentations created by others?**  
+Yes, as long as you have the right to modify and save them.
+
+**What are common errors when using Aspose.Slides for .NET?**  
+Issues often include missing dependencies or incorrect file paths. Ensure your environment is correctly set up.
+
+**Is Aspose.Slides free to use in commercial projects?**  
+While there's a free trial, a license is needed for commercial usage.
 
 ## Resources
 

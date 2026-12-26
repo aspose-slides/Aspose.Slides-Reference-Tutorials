@@ -139,20 +139,20 @@ Experiment with different font styles and colors to see what works best for you!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A .NET library that allows manipulation of PowerPoint presentations.
+**What is Aspose.Slides?**  
+A .NET library that allows manipulation of PowerPoint presentations.
 
-2. **How do I change text color in a slide?**
-   - Use the `SolidFillColor` property within the `FillFormat` of a portion.
+**How do I change text color in a slide?**  
+Use the `SolidFillColor` property within the `FillFormat` of a portion.
 
-3. **Can I apply multiple font styles at once?**
-   - Yes, you can set bold and italic properties simultaneously on portions.
+**Can I apply multiple font styles at once?**  
+Yes, you can set bold and italic properties simultaneously on portions.
 
-4. **What if I encounter an error while saving my presentation?**
-   - Ensure file paths are correct and check for permission issues.
+**What if I encounter an error while saving my presentation?**  
+Ensure file paths are correct and check for permission issues.
 
-5. **How do I update Aspose.Slides in my project?**
-   - Use the NuGet Package Manager to find and install updates.
+**How do I update Aspose.Slides in my project?**  
+Use the NuGet Package Manager to find and install updates.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

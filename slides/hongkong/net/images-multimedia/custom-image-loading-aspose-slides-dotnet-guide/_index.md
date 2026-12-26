@@ -161,20 +161,20 @@ Presentation presentation = new Presentation(Path.Combine(dataDir, "presentation
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   一個強大的庫，用於以程式設計方式管理 PowerPoint 演示文稿，提供廣泛的自動化和自訂功能。
+**什麼是 Aspose.Slides for .NET？**  
+一個強大的庫，用於以程式設計方式管理 PowerPoint 演示文稿，提供廣泛的自動化和自訂功能。
 
-2. **如何在簡報載入期間替換圖像？**
-   使用 `IResourceLoadingCallback` 接口來攔截和定製圖像加載過程。
+**如何在簡報載入期間替換圖像？**  
+使用 `IResourceLoadingCallback` 接口來攔截和定製圖像加載過程。
 
-3. **我可以使用 Aspose.Slides 進行大型示範嗎？**
-   是的，但要注意記憶體使用情況並相應地優化資源處理。
+**我可以使用 Aspose.Slides 進行大型示範嗎？**  
+是的，但要注意記憶體使用情況並相應地優化資源處理。
 
-4. **Aspose.Slides 支援哪些格式的圖片？**
-   它支援多種圖像格式，包括 JPEG、PNG、BMP、GIF 等。
+**Aspose.Slides 支援哪些格式的圖片？**  
+它支援多種圖像格式，包括 JPEG、PNG、BMP、GIF 等。
 
-5. **我該如何妥善處理遺失的資源？**
-   實作自訂回調以提供回退選項或完全跳過載入有問題的資源。
+**我該如何妥善處理遺失的資源？**  
+實作自訂回調以提供回退選項或完全跳過載入有問題的資源。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

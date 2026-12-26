@@ -139,16 +139,20 @@ for node in smart.all_nodes:
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for Python 用于什么？**
-   - 它是一个强大的库，用于以 Python 编程方式创建、修改和转换 PowerPoint 演示文稿。
-2. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以从他们的免费试用许可证开始充分探索所有功能。
-3. **如何确保我的脚本能够有效处理大文件？**
-   - 使用上下文管理器并定期更新您的库以优化性能。
-4. **如果我的演示文稿无法识别 SmartArt 怎么办？**
-   - 使用以下方法仔细检查形状类型 `isinstance` 确认它是一个 SmartArt 对象。
-5. **Aspose.Slides 可以与其他 Python 库集成吗？**
-   - 当然，您可以利用它的 API 以及 pandas 或 matplotlib 等库来增强数据处理和可视化任务。
+**Aspose.Slides for Python 用于什么？**  
+它是一个强大的库，用于以 Python 编程方式创建、修改和转换 PowerPoint 演示文稿。
+
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以从他们的免费试用许可证开始充分探索所有功能。
+
+**如何确保我的脚本能够有效处理大文件？**  
+使用上下文管理器并定期更新您的库以优化性能。
+
+**如果我的演示文稿无法识别 SmartArt 怎么办？**  
+使用以下方法仔细检查形状类型 `isinstance` 确认它是一个 SmartArt 对象。
+
+**Aspose.Slides 可以与其他 Python 库集成吗？**  
+当然，您可以利用它的 API 以及 pandas 或 matplotlib 等库来增强数据处理和可视化任务。
 
 ## 资源
 - **文档**： [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/)

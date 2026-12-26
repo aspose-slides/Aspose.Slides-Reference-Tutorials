@@ -149,16 +149,21 @@ Ya domina la configuración de transiciones de tipo morph en presentaciones de P
 ¿Listo para probarlo? ¡Implementa estos cambios en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una transición Morph en PowerPoint?**
-   - Una transición que anima suavemente elementos de una diapositiva a otra según criterios específicos, como palabras o formas.
-2. **¿Cómo aplico transiciones a varias diapositivas?**
-   - Recorra cada diapositiva y configure el tipo de transición individualmente utilizando fragmentos de código similares proporcionados anteriormente.
-3. **¿Puede Aspose.Slides manejar otros tipos de archivos de PowerPoint?**
-   - Sí, admite varios formatos, incluidos PPTX, PDF y exportaciones de imágenes.
-4. **¿Hay algún costo por utilizar Aspose.Slides para .NET?**
-   - Hay una prueba gratuita disponible, pero es necesario comprar una licencia para uso a largo plazo.
-5. **¿Cómo puedo solucionar errores con Aspose.Slides?**
-   - Comprueba el [Foro de Aspose](https://forum.aspose.com/c/slides/11) Para problemas comunes y soluciones o consultar la documentación.
+
+**¿Qué es una transición Morph en PowerPoint?**  
+Una transición que anima suavemente elementos de una diapositiva a otra según criterios específicos, como palabras o formas.
+
+**¿Cómo aplico transiciones a varias diapositivas?**  
+Recorra cada diapositiva y configure el tipo de transición individualmente utilizando fragmentos de código similares proporcionados anteriormente.
+
+**¿Puede Aspose.Slides manejar otros tipos de archivos de PowerPoint?**  
+Sí, admite varios formatos, incluidos PPTX, PDF y exportaciones de imágenes.
+
+**¿Hay algún costo por utilizar Aspose.Slides para .NET?**  
+Hay una prueba gratuita disponible, pero es necesario comprar una licencia para uso a largo plazo.
+
+**¿Cómo puedo solucionar errores con Aspose.Slides?**  
+Comprueba el [Foro de Aspose](https://forum.aspose.com/c/slides/11) Para problemas comunes y soluciones o consultar la documentación.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/slides/net/

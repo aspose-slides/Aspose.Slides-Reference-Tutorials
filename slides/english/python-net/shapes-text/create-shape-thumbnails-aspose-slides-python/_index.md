@@ -143,16 +143,20 @@ Ready to create your own shape thumbnails? Try implementing this solution and se
 
 ## FAQ Section
 
-1. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a temporary license or trial version available on their [Temporary License](https://purchase.aspose.com/temporary-license/) page.
-2. **How do I handle presentations with multiple slides?**
-   - Loop through `presentation.slides` and apply the same logic to each slide as needed.
-3. **Is it possible to extract images from other file formats?**
-   - Aspose.Slides supports various formats including PPT, PPTX, and ODP. Adjust your input file accordingly.
-4. **What if my shape doesn't contain an image?**
-   - Ensure the target shape is compatible with image extraction or modify your code to handle such cases gracefully.
-5. **Can I integrate Aspose.Slides into a web application?**
-   - Absolutely! Aspose.Slides can be integrated into web applications for dynamic presentation processing and rendering.
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a temporary license or trial version available on their [Temporary License](https://purchase.aspose.com/temporary-license/) page.
+
+**How do I handle presentations with multiple slides?**  
+Loop through `presentation.slides` and apply the same logic to each slide as needed.
+
+**Is it possible to extract images from other file formats?**  
+Aspose.Slides supports various formats including PPT, PPTX, and ODP. Adjust your input file accordingly.
+
+**What if my shape doesn't contain an image?**  
+Ensure the target shape is compatible with image extraction or modify your code to handle such cases gracefully.
+
+**Can I integrate Aspose.Slides into a web application?**  
+Absolutely! Aspose.Slides can be integrated into web applications for dynamic presentation processing and rendering.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/python-net/)

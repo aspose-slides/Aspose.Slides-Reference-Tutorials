@@ -189,16 +189,20 @@ Nie wahaj się zastosować tych technik w swoich projektach i zobacz, jak podnio
 
 ## Sekcja FAQ
 
-1. **Jak zaktualizować adres URL hiperłącza po jego ustawieniu?**
-   - Uzyskaj dostęp do tej części ponownie i zmodyfikuj `HyperlinkClick` nieruchomość.
-2. **Czy mogę dodawać hiperłącza do elementów innych niż tekst w Aspose.Slides?**
-   - Obecnie hiperłącza są obsługiwane przede wszystkim w ramkach tekstowych.
-3. **Co się stanie, jeśli spróbuję usunąć slajd, który nie istnieje?**
-   - Operacja zostanie zignorowana bez wystąpienia błędu. Upewnij się, że kontrole indeksów są dokładne.
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Wykorzystaj funkcje zarządzania pamięcią programu Aspose.Slides, takie jak strumieniowanie.
-5. **Czy liczba slajdów i hiperłączy w prezentacji jest ograniczona?**
-   - Generalnie nie ma ścisłych ograniczeń, ale wydajność może się pogorszyć w przypadku zbyt dużych prezentacji.
+**Jak zaktualizować adres URL hiperłącza po jego ustawieniu?**  
+Uzyskaj dostęp do tej części ponownie i zmodyfikuj `HyperlinkClick` nieruchomość.
+
+**Czy mogę dodawać hiperłącza do elementów innych niż tekst w Aspose.Slides?**  
+Obecnie hiperłącza są obsługiwane przede wszystkim w ramkach tekstowych.
+
+**Co się stanie, jeśli spróbuję usunąć slajd, który nie istnieje?**  
+Operacja zostanie zignorowana bez wystąpienia błędu. Upewnij się, że kontrole indeksów są dokładne.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Wykorzystaj funkcje zarządzania pamięcią programu Aspose.Slides, takie jak strumieniowanie.
+
+**Czy liczba slajdów i hiperłączy w prezentacji jest ograniczona?**  
+Generalnie nie ma ścisłych ograniczeń, ale wydajność może się pogorszyć w przypadku zbyt dużych prezentacji.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

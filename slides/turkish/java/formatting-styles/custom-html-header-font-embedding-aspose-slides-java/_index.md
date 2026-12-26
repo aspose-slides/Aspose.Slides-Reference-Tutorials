@@ -171,11 +171,14 @@ Aspose.Slides'ın özelliklerini daha ayrıntılı incelemek için kapsamlı dok
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarınızı programlı olarak yönetmenize olanak sağlayan bir kütüphanedir.
-2. **Test için geçici lisans nasıl ayarlarım?**
-   - Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
-3. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Aspose .NET, C++, PHP, Python, Android, Node.js ve daha fazlası için kütüphaneler sağlar.
-4. **Dönüştürme işleminden sonra yazı tiplerim düzgün görüntülenmezse ne yapmalıyım?**
-   - Yazı tipi dosyalarının erişilebilir olduğundan ve doğru şekilde referanslandığından emin olun.
+**Java için Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarınızı programlı olarak yönetmenize olanak sağlayan bir kütüphanedir.
+
+**Test için geçici lisans nasıl ayarlarım?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose .NET, C++, PHP, Python, Android, Node.js ve daha fazlası için kütüphaneler sağlar.
+
+**Dönüştürme işleminden sonra yazı tiplerim düzgün görüntülenmezse ne yapmalıyım?**  
+Yazı tipi dosyalarının erişilebilir olduğundan ve doğru şekilde referanslandığından emin olun.

@@ -142,16 +142,21 @@ tPresentation.Save(dataDir + "Saved_Presentation_out.pptx", Aspose.Slides.Export
 **號召性用語**：今天在您目前的專案中實施這些安全措施並觀察它帶來的不同！
 
 ## 常見問題部分
-1. **如何使用密碼更新現有簡報？**
-   - 使用 Aspose.Slides 載入演示文稿，應用 `Encrypt` 方法，然後儲存。
-2. **我可以從文件屬性中刪除密碼保護嗎？**
-   - 是的，使用 `DecryptDocumentProperties` 刪除密碼保護的方法。
-3. **儲存簡報時常見問題有哪些？**
-   - 確保檔案路徑正確並且設定了寫入檔案的權限。
-4. **Aspose.Slides 是否與所有 .NET 版本相容？**
-   - 它支援多種.NET框架，包括.NET Core和.NET 5+。
-5. **如何解決簡報中的加密錯誤？**
-   - 檢查密碼是否正確，且程式碼中沒有拼字錯誤或文法問題。
+
+**如何使用密碼更新現有簡報？**  
+使用 Aspose.Slides 載入演示文稿，應用 `Encrypt` 方法，然後儲存。
+
+**我可以從文件屬性中刪除密碼保護嗎？**  
+是的，使用 `DecryptDocumentProperties` 刪除密碼保護的方法。
+
+**儲存簡報時常見問題有哪些？**  
+確保檔案路徑正確並且設定了寫入檔案的權限。
+
+**Aspose.Slides 是否與所有 .NET 版本相容？**  
+它支援多種.NET框架，包括.NET Core和.NET 5+。
+
+**如何解決簡報中的加密錯誤？**  
+檢查密碼是否正確，且程式碼中沒有拼字錯誤或文法問題。
 
 ## 資源
 - **文件**： [Aspose.Slides for .NET 文檔](https://reference.aspose.com/slides/net/)

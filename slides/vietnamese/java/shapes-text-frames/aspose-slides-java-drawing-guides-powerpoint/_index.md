@@ -129,16 +129,21 @@ Bây giờ bạn đã biết cách thêm hướng dẫn vẽ trong PowerPoint b�
 Khám phá thêm các chức năng của Aspose.Slides hoặc tích hợp nó với các hệ thống khác để có các bài thuyết trình năng động hơn. Triển khai giải pháp này và xem sự khác biệt trong các sáng tạo PowerPoint của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để căn chỉnh các đối tượng bằng cách sử dụng hướng dẫn vẽ?**
-   - Sử dụng hướng dẫn làm điểm tham chiếu để định vị chính xác các thành phần trên trang chiếu của bạn.
-2. **Aspose.Slides có thể thêm nhiều hướng dẫn cho mỗi slide không?**
-   - Có, bạn có thể thêm nhiều đường dẫn dọc và ngang tùy theo nhu cầu.
-3. **Phiên bản Java nào tương thích với Aspose.Slides cho Java 25.4?**
-   - Khuyến nghị sử dụng JDK 16; tuy nhiên, khả năng tương thích có thể khác nhau tùy theo thiết lập của bạn.
-4. **Có vấn đề về hiệu suất khi thêm hướng dẫn vào bài thuyết trình lớn không?**
-   - Hiệu suất phải ổn định trừ khi xử lý các tệp có kích thước đặc biệt lớn hoặc các thao tác phức tạp.
-5. **Tôi có thể tìm thêm tài nguyên cho các tính năng nâng cao ở đâu?**
-   - Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để được hướng dẫn đầy đủ về các chức năng bổ sung.
+
+**Làm thế nào để căn chỉnh các đối tượng bằng cách sử dụng hướng dẫn vẽ?**  
+Sử dụng hướng dẫn làm điểm tham chiếu để định vị chính xác các thành phần trên trang chiếu của bạn.
+
+**Aspose.Slides có thể thêm nhiều hướng dẫn cho mỗi slide không?**  
+Có, bạn có thể thêm nhiều đường dẫn dọc và ngang tùy theo nhu cầu.
+
+**Phiên bản Java nào tương thích với Aspose.Slides cho Java 25.4?**  
+Khuyến nghị sử dụng JDK 16; tuy nhiên, khả năng tương thích có thể khác nhau tùy theo thiết lập của bạn.
+
+**Có vấn đề về hiệu suất khi thêm hướng dẫn vào bài thuyết trình lớn không?**  
+Hiệu suất phải ổn định trừ khi xử lý các tệp có kích thước đặc biệt lớn hoặc các thao tác phức tạp.
+
+**Tôi có thể tìm thêm tài nguyên cho các tính năng nâng cao ở đâu?**  
+Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để được hướng dẫn đầy đủ về các chức năng bổ sung.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

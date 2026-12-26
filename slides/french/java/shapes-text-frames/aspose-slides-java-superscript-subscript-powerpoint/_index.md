@@ -199,17 +199,17 @@ Prêt à donner une nouvelle dimension à vos présentations ? Commencez à app
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Java à l'aide de Maven ?**
-   - Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml` déposer.
+**Comment installer Aspose.Slides pour Java à l'aide de Maven ?**  
+Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml` déposer.
 
-2. **Que représente une valeur d’échappement positive ?**
-   - Un échappement positif décale le texte vers le haut, créant un effet d'exposant.
+**Que représente une valeur d’échappement positive ?**  
+Un échappement positif décale le texte vers le haut, créant un effet d'exposant.
 
-3. **Puis-je utiliser Aspose.Slides pour .NET et Java ?**
-   - Oui, Aspose fournit des bibliothèques pour plusieurs plates-formes, notamment .NET et Java.
+**Puis-je utiliser Aspose.Slides pour .NET et Java ?**  
+Oui, Aspose fournit des bibliothèques pour plusieurs plates-formes, notamment .NET et Java.
 
-4. **Existe-t-il des limitations à l’utilisation de l’exposant/indice dans les diapositives ?**
-   - Assurez-vous que la taille de votre texte est appropriée, car des valeurs d'échappement extrêmes peuvent affecter la lisibilité.
+**Existe-t-il des limitations à l’utilisation de l’exposant/indice dans les diapositives ?**  
+Assurez-vous que la taille de votre texte est appropriée, car des valeurs d'échappement extrêmes peuvent affecter la lisibilité.
 
 ## Ressources supplémentaires
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/java/)

@@ -137,20 +137,20 @@ Experimente con las funciones adicionales proporcionadas por Aspose.Slides, como
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo comparar también diseños de diapositivas?**
-   - Sí, puedes ampliar este enfoque para comparar diseños de diapositivas iterando sobre `presentation.Slides` en lugar de `Masters`.
+**¿Puedo comparar también diseños de diapositivas?**  
+Sí, puedes ampliar este enfoque para comparar diseños de diapositivas iterando sobre `presentation.Slides` en lugar de `Masters`.
 
-2. **¿Qué pasa si mis presentaciones están protegidas con contraseña?**
-   - Utilice el `LoadOptions` parámetro en el `Presentation` constructor para proporcionar una contraseña.
+**¿Qué pasa si mis presentaciones están protegidas con contraseña?**  
+Utilice el `LoadOptions` parámetro en el `Presentation` constructor para proporcionar una contraseña.
 
-3. **¿Cómo manejo las diferencias en los patrones de diapositivas?**
-   - Considere generar un informe detallado que resalte las diferencias para su revisión manual.
+**¿Cómo manejo las diferencias en los patrones de diapositivas?**  
+Considere generar un informe detallado que resalte las diferencias para su revisión manual.
 
-4. **¿Aspose.Slides es de uso gratuito?**
-   - Hay una versión de prueba disponible, pero necesitará una licencia para utilizarla por completo.
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una versión de prueba disponible, pero necesitará una licencia para utilizarla por completo.
 
-5. **¿Puede adaptarse este código para aplicaciones web?**
-   - ¡Por supuesto! Esta lógica se puede integrar en ASP.NET u otros frameworks web basados en .NET.
+**¿Puede adaptarse este código para aplicaciones web?**  
+¡Por supuesto! Esta lógica se puede integrar en ASP.NET u otros frameworks web basados en .NET.
 
 ## Recursos
 

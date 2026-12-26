@@ -171,20 +171,20 @@ Prova queste tecniche nel tuo prossimo progetto e scopri come l'automazione può
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Una libreria che consente agli sviluppatori di creare, modificare e manipolare le presentazioni di PowerPoint a livello di programmazione.
+**Che cos'è Aspose.Slides per .NET?**  
+Una libreria che consente agli sviluppatori di creare, modificare e manipolare le presentazioni di PowerPoint a livello di programmazione.
 
-2. **Come faccio a installare Aspose.Slides per .NET?**
-   - Eseguire l'installazione tramite .NET CLI, Package Manager Console o NuGet Package Manager UI, come mostrato nella sezione di installazione.
+**Come faccio a installare Aspose.Slides per .NET?**  
+Eseguire l'installazione tramite .NET CLI, Package Manager Console o NuGet Package Manager UI, come mostrato nella sezione di installazione.
 
-3. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, ma con limitazioni. Valuta la possibilità di ottenere una prova gratuita o una licenza temporanea per accedere a tutte le funzionalità.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con limitazioni. Valuta la possibilità di ottenere una prova gratuita o una licenza temporanea per accedere a tutte le funzionalità.
 
-4. **Come posso salvare una presentazione a livello di programmazione?**
-   - Utilizzare il `Save` metodo sul tuo `Presentation` oggetto, specificando il percorso del file e il formato (ad esempio, SaveFormat.Pptx).
+**Come posso salvare una presentazione a livello di programmazione?**  
+Utilizzare il `Save` metodo sul tuo `Presentation` oggetto, specificando il percorso del file e il formato (ad esempio, SaveFormat.Pptx).
 
-5. **Cosa succede se la mia directory non esiste quando salvo un file?**
-   - Implementare i controlli delle directory come mostrato in questo tutorial per creare directory in base alle esigenze.
+**Cosa succede se la mia directory non esiste quando salvo un file?**  
+Implementare i controlli delle directory come mostrato in questo tutorial per creare directory in base alle esigenze.
 
 ## Risorse
 

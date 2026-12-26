@@ -156,20 +156,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda sen
 
 ## Bagian FAQ
 
-1. **Berapa versi minimum .NET yang diperlukan untuk Aspose.Slides?**
-   - Pustaka mendukung .NET Framework 4.5 atau yang lebih baru.
+**Berapa versi minimum .NET yang diperlukan untuk Aspose.Slides?**  
+Pustaka mendukung .NET Framework 4.5 atau yang lebih baru.
 
-2. **Dapatkah saya mengatur visibilitas footer dalam presentasi dengan beberapa slide master?**
-   - Ya, ulangi setiap slide master untuk menerapkan pengaturan satu per satu.
+**Dapatkah saya mengatur visibilitas footer dalam presentasi dengan beberapa slide master?**  
+Ya, ulangi setiap slide master untuk menerapkan pengaturan satu per satu.
 
-3. **Bagaimana cara menangani presentasi tanpa slide master?**
-   - Anda dapat membuatnya menggunakan `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
+**Bagaimana cara menangani presentasi tanpa slide master?**  
+Anda dapat membuatnya menggunakan `presentation.Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **Bagaimana jika teks footer saya tidak terlihat setelah mengatur visibilitas?**
-   - Pastikan konten footer diatur dengan benar pada setiap slide master dan tata letak.
+**Bagaimana jika teks footer saya tidak terlihat setelah mengatur visibilitas?**  
+Pastikan konten footer diatur dengan benar pada setiap slide master dan tata letak.
 
-5. **Apakah ada cara untuk menguji Aspose.Slides tanpa harus langsung membeli?**
-   - Ya, mulailah dengan uji coba gratis atau minta lisensi sementara untuk tujuan evaluasi.
+**Apakah ada cara untuk menguji Aspose.Slides tanpa harus langsung membeli?**  
+Ya, mulailah dengan uji coba gratis atau minta lisensi sementara untuk tujuan evaluasi.
 
 ## Sumber daya
 

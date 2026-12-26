@@ -162,16 +162,21 @@ Anda kini telah menguasai seni mengonversi presentasi PowerPoint ke dalam berkas
 Siap untuk meningkatkan aksesibilitas presentasi Anda? Terjunlah dan mulailah berkonversi!
 
 ## Bagian FAQ
-1. **Bagaimana saya dapat menyesuaikan format keluaran HTML lebih lanjut?**
-   - Jelajahi metode tambahan dalam `HtmlOptions` untuk penyesuaian tingkat lanjut, seperti pengaturan dimensi slide atau penyematan sumber daya.
-2. **Bisakah Aspose.Slides menangani presentasi dengan animasi yang rumit?**
-   - Ya, meskipun beberapa elemen interaktif mungkin tidak diterjemahkan dengan sempurna, animasi dan transisi dasar didukung dalam keluaran HTML.
-3. **Bagaimana jika saya menemui `FileNotFoundException` selama konversi?**
-   - Pastikan jalur berkas Anda ditentukan dengan benar dan berkas ada di lokasi tersebut sebelum menjalankan kode.
-4. **Apakah Aspose.Slides cocok untuk memproses beberapa presentasi secara batch?**
-   - Tentu saja, Anda dapat mengulang direktori file PowerPoint dan mengonversi masing-masing secara terprogram menggunakan logika serupa seperti yang ditunjukkan di sini.
-5. **Bagaimana cara menangani lisensi sementara dengan Aspose.Slides Java?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mendapatkan berkas lisensi sementara, lalu terapkan di aplikasi Anda sebelum melakukan konversi apa pun.
+
+**Bagaimana saya dapat menyesuaikan format keluaran HTML lebih lanjut?**  
+Jelajahi metode tambahan dalam `HtmlOptions` untuk penyesuaian tingkat lanjut, seperti pengaturan dimensi slide atau penyematan sumber daya.
+
+**Bisakah Aspose.Slides menangani presentasi dengan animasi yang rumit?**  
+Ya, meskipun beberapa elemen interaktif mungkin tidak diterjemahkan dengan sempurna, animasi dan transisi dasar didukung dalam keluaran HTML.
+
+**Bagaimana jika saya menemui `FileNotFoundException` selama konversi?**  
+Pastikan jalur berkas Anda ditentukan dengan benar dan berkas ada di lokasi tersebut sebelum menjalankan kode.
+
+**Apakah Aspose.Slides cocok untuk memproses beberapa presentasi secara batch?**  
+Tentu saja, Anda dapat mengulang direktori file PowerPoint dan mengonversi masing-masing secara terprogram menggunakan logika serupa seperti yang ditunjukkan di sini.
+
+**Bagaimana cara menangani lisensi sementara dengan Aspose.Slides Java?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mendapatkan berkas lisensi sementara, lalu terapkan di aplikasi Anda sebelum melakukan konversi apa pun.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/java/).

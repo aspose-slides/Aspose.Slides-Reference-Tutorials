@@ -120,16 +120,21 @@ Bạn đã học thành công cách xóa macro VBA khỏi bản trình bày Powe
 **Các bước tiếp theo**:Hãy thử áp dụng các kỹ thuật này vào các loại bài thuyết trình khác nhau hoặc tích hợp chức năng này vào quy trình làm việc tự động hóa lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa tất cả các module VBA cùng một lúc không?**
-   - Vâng, lặp lại `document.vba_project.modules` và loại bỏ từng cái một trong vòng lặp.
-2. **Nếu bài thuyết trình của tôi không có macro thì sao?**
-   - Script sẽ không thực hiện thay đổi; hãy đảm bảo tệp đầu vào của bạn chứa mã VBA.
-3. **Tôi có thể xử lý các bài thuyết trình có nhiều mô-đun macro như thế nào?**
-   - Sử dụng vòng lặp để lặp lại tất cả `document.vba_project.modules` và loại bỏ từng phần khi cần thiết.
-4. **Aspose.Slides for Python có phù hợp với các tệp lớn không?**
-   - Có, nó được thiết kế để xử lý hiệu quả các tập tin PowerPoint lớn.
-5. **Tôi có thể tìm thêm thông tin về các tính năng nâng cao ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Tôi có thể xóa tất cả các module VBA cùng một lúc không?**  
+Vâng, lặp lại `document.vba_project.modules` và loại bỏ từng cái một trong vòng lặp.
+
+**Nếu bài thuyết trình của tôi không có macro thì sao?**  
+Script sẽ không thực hiện thay đổi; hãy đảm bảo tệp đầu vào của bạn chứa mã VBA.
+
+**Tôi có thể xử lý các bài thuyết trình có nhiều mô-đun macro như thế nào?**  
+Sử dụng vòng lặp để lặp lại tất cả `document.vba_project.modules` và loại bỏ từng phần khi cần thiết.
+
+**Aspose.Slides for Python có phù hợp với các tệp lớn không?**  
+Có, nó được thiết kế để xử lý hiệu quả các tập tin PowerPoint lớn.
+
+**Tôi có thể tìm thêm thông tin về các tính năng nâng cao ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides Python .NET](https://reference.aspose.com/slides/python-net/)

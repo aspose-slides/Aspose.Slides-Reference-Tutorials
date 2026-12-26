@@ -164,17 +164,18 @@ Per ottimizzare le prestazioni durante l'utilizzo di Aspose.Slides, tieni presen
 In questa guida, hai imparato come ridimensionare una presentazione PowerPoint in formato A4 utilizzando Aspose.Slides per .NET. Questa automazione non solo fa risparmiare tempo, ma garantisce anche la precisione nella formattazione dei documenti. Se desideri esplorare ulteriormente le funzionalità di Aspose.Slides o integrarlo con altri sistemi, ti consigliamo di consultare [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Sezione FAQ
-1. **Come posso gestire i diversi orientamenti delle diapositive?**
-   - Adattare le dimensioni iniziali catturando la logica per tenere conto delle differenze di orientamento.
 
-2. **Posso ridimensionare le presentazioni in modalità batch?**
-   - Sì, è possibile scorrere più file all'interno di una directory e applicare la logica di ridimensionamento.
+**Come posso gestire i diversi orientamenti delle diapositive?**  
+Adattare le dimensioni iniziali catturando la logica per tenere conto delle differenze di orientamento.
 
-3. **Cosa succede se le forme si sovrappongono dopo il ridimensionamento?**
-   - Implementare controlli aggiuntivi per adattare le posizioni in base ai requisiti di layout.
+**Posso ridimensionare le presentazioni in modalità batch?**  
+Sì, è possibile scorrere più file all'interno di una directory e applicare la logica di ridimensionamento.
 
-4. **Aspose.Slides è gratuito per uso commerciale?**
-   - È disponibile una versione di prova, ma per le applicazioni commerciali è necessaria una licenza.
+**Cosa succede se le forme si sovrappongono dopo il ridimensionamento?**  
+Implementare controlli aggiuntivi per adattare le posizioni in base ai requisiti di layout.
 
-5. **Come posso integrarlo con altri sistemi?**
-   - Utilizza le funzionalità di interoperabilità di .NET o le API REST per connetterti a servizi esterni.
+**Aspose.Slides è gratuito per uso commerciale?**  
+È disponibile una versione di prova, ma per le applicazioni commerciali è necessaria una licenza.
+
+**Come posso integrarlo con altri sistemi?**  
+Utilizza le funzionalità di interoperabilità di .NET o le API REST per connetterti a servizi esterni.

@@ -101,16 +101,22 @@ pres.save("YOUR_OUTPUT_DIRECTORY/pres.html", SaveFormat.Html, htmlOptionsEmbed);
 **後續步驟：**
 嘗試不同的字體排除並查看它們如何影響最終的 HTML 輸出。考慮將這些技術整合到自動化工作流程中，以簡化文件轉換流程。
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Java？**
-   - 一個用於操作 Java 應用程式中的簡報的強大程式庫。
-2. **如何獲得長期使用的授權？**
-   - 訪問 [購買頁面](https://purchase.aspose.com/buy) 購買或詢問許可選項。
-3. **我可以同時排除多種字體嗎？**
-   - 是的，新增您希望排除的所有字體名稱 `fontNameExcludeList` 大批。
-4. **如果我的 HTML 輸出缺少字體，我該怎麼辦？**
-   - 確保您的自訂 HTML 控制器配置正確且路徑設定準確。
-5. **排除字體會對效能產生影響嗎？**
-   - 大型字體庫可能會影響效能；使用 Aspose 的記憶體管理功能進行必要的最佳化。
+
+**什麼是 Aspose.Slides for Java？**  
+一個用於操作 Java 應用程式中的簡報的強大程式庫。
+
+**如何獲得長期使用的授權？**  
+訪問 [購買頁面](https://purchase.aspose.com/buy) 購買或詢問許可選項。
+
+**我可以同時排除多種字體嗎？**  
+是的，新增您希望排除的所有字體名稱 `fontNameExcludeList` 大批。
+
+**如果我的 HTML 輸出缺少字體，我該怎麼辦？**  
+確保您的自訂 HTML 控制器配置正確且路徑設定準確。
+
+**排除字體會對效能產生影響嗎？**  
+大型字體庫可能會影響效能；使用 Aspose 的記憶體管理功能進行必要的最佳化。
+
 ## 資源
 - [文件](https://reference.aspose.com/slides/java/)
 - [下載庫](https://releases.aspose.com/slides/java/)

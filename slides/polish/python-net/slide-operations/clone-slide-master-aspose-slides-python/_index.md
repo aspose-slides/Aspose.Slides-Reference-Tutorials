@@ -139,16 +139,21 @@ W tym samouczku omówimy, jak korzystać z **Aspose.Slides dla Pythona** klonowa
 Następne kroki obejmują eksplorację innych funkcji Aspose.Slides, takich jak przejścia slajdów lub animacje. Spróbuj wdrożyć rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę klonować wiele slajdów jednocześnie?**
-   - Tak, można iterować po zbiorze slajdów, aby klonować je w operacjach wsadowych.
-2. **Jak radzić sobie z różnymi układami głównymi?**
-   - Upewnij się, że wybierasz właściwy źródłowy slajd wzorcowy dla każdego typu układu, który chcesz zduplikować.
-3. **Co zrobić, jeśli podczas klonowania wystąpi błąd?**
-   - Sprawdź ścieżki plików i upewnij się, że wszystkie indeksy w obiektach prezentacji są prawidłowe.
-4. **Czy istnieje limit liczby slajdów, które można klonować?**
-   - Chociaż Aspose.Slides nie narzuca ścisłych ograniczeń, wydajność może się pogorszyć w przypadku zbyt dużych prezentacji.
-5. **Jak zarządzać licencjami Aspose.Slides?**
-   - Użyj `set_license` metodę i odnieś się do [Dokumentacja licencyjna Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać szczegółowe wskazówki.
+
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Tak, można iterować po zbiorze slajdów, aby klonować je w operacjach wsadowych.
+
+**Jak radzić sobie z różnymi układami głównymi?**  
+Upewnij się, że wybierasz właściwy źródłowy slajd wzorcowy dla każdego typu układu, który chcesz zduplikować.
+
+**Co zrobić, jeśli podczas klonowania wystąpi błąd?**  
+Sprawdź ścieżki plików i upewnij się, że wszystkie indeksy w obiektach prezentacji są prawidłowe.
+
+**Czy istnieje limit liczby slajdów, które można klonować?**  
+Chociaż Aspose.Slides nie narzuca ścisłych ograniczeń, wydajność może się pogorszyć w przypadku zbyt dużych prezentacji.
+
+**Jak zarządzać licencjami Aspose.Slides?**  
+Użyj `set_license` metodę i odnieś się do [Dokumentacja licencyjna Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać szczegółowe wskazówki.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

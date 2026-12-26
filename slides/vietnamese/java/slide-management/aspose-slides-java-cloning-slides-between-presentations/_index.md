@@ -171,16 +171,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách sao chép m
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để sao chép nhiều slide cùng một lúc?**
-   - Sử dụng vòng lặp để lặp lại các chỉ số slide mong muốn và áp dụng `addClone` cho mỗi người.
-2. **Tôi có thể chỉnh sửa một slide đã sao chép trước khi thêm nó vào bài thuyết trình khác không?**
-   - Có, hãy thao tác slide bằng các phương pháp API của Aspose.Slides trước khi sao chép.
-3. **Nếu bài thuyết trình của tôi có định dạng khác nhau thì sao?**
-   - Đảm bảo định dạng thống nhất hoặc chuyển đổi chúng khi cần bằng các tính năng chuyển đổi của Aspose.Slides.
-4. **Có giới hạn số lượng slide tôi có thể sao chép không?**
-   - Giới hạn thực tế được quyết định bởi khả năng bộ nhớ và hiệu suất của hệ thống bạn.
-5. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình sao chép như thế nào?**
-   - Sử dụng các khối try-catch xung quanh các hoạt động quan trọng để quản lý các lỗi tiềm ẩn một cách hợp lý.
+
+**Làm thế nào để sao chép nhiều slide cùng một lúc?**  
+Sử dụng vòng lặp để lặp lại các chỉ số slide mong muốn và áp dụng `addClone` cho mỗi người.
+
+**Tôi có thể chỉnh sửa một slide đã sao chép trước khi thêm nó vào bài thuyết trình khác không?**  
+Có, hãy thao tác slide bằng các phương pháp API của Aspose.Slides trước khi sao chép.
+
+**Nếu bài thuyết trình của tôi có định dạng khác nhau thì sao?**  
+Đảm bảo định dạng thống nhất hoặc chuyển đổi chúng khi cần bằng các tính năng chuyển đổi của Aspose.Slides.
+
+**Có giới hạn số lượng slide tôi có thể sao chép không?**  
+Giới hạn thực tế được quyết định bởi khả năng bộ nhớ và hiệu suất của hệ thống bạn.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình sao chép như thế nào?**  
+Sử dụng các khối try-catch xung quanh các hoạt động quan trọng để quản lý các lỗi tiềm ẩn một cách hợp lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

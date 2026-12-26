@@ -157,11 +157,15 @@ Most már megtanultad, hogyan használhatod az Aspose.Slides Pythonhoz készült
 következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy ezen funkciók integrálását egy nagyobb alkalmazásba. Próbálja ki ezt a megoldást a projektjeiben, és nézze meg, hogyan javítja a dokumentumkezelést!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Átfogó könyvtár prezentációk létrehozásához, módosításához és konvertálásához.
-2. **Hogyan kezelhetem a nem támogatott betűtípusokat PDF konverziók során?**
-   - Nem támogatott betűstílusok raszterezésének engedélyezése a következővel: `PdfOptions`.
-3. **Menthetek PowerPoint prezentációkat PDF-től eltérő formátumban?**
-   - Igen, az Aspose.Slides különféle exportálási formátumokat támogat, például PPTX, XLSX és egyebeket.
-4. **Mi van, ha a prezentációm képeket vagy multimédiás fájlokat tartalmaz?**
-   - Az Aspose.Slides hatékonyan kezeli a prezentációkba ágyazott médiát a konvertálás során.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Átfogó könyvtár prezentációk létrehozásához, módosításához és konvertálásához.
+
+**Hogyan kezelhetem a nem támogatott betűtípusokat PDF konverziók során?**  
+Nem támogatott betűstílusok raszterezésének engedélyezése a következővel: `PdfOptions`.
+
+**Menthetek PowerPoint prezentációkat PDF-től eltérő formátumban?**  
+Igen, az Aspose.Slides különféle exportálási formátumokat támogat, például PPTX, XLSX és egyebeket.
+
+**Mi van, ha a prezentációm képeket vagy multimédiás fájlokat tartalmaz?**  
+Az Aspose.Slides hatékonyan kezeli a prezentációkba ágyazott médiát a konvertálás során.

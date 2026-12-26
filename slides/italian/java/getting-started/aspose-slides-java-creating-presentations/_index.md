@@ -155,20 +155,20 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire funzional
 
 ## Sezione FAQ
 
-1. **Come faccio ad aggiungere del testo a una forma?**
-   - Utilizzare il `addTextFrame` sull'oggetto forma dopo averlo creato.
+**Come faccio ad aggiungere del testo a una forma?**  
+Utilizzare il `addTextFrame` sull'oggetto forma dopo averlo creato.
 
-2. **Posso cambiare il colore di una forma automatica?**
-   - Sì, usa il `FillFormat` classe per personalizzare i colori di riempimento e i motivi.
+**Posso cambiare il colore di una forma automatica?**  
+Sì, usa il `FillFormat` classe per personalizzare i colori di riempimento e i motivi.
 
-3. **Qual è il numero massimo di diapositive supportate in una presentazione?**
-   - Aspose.Slides supporta presentazioni con migliaia di diapositive, a seconda delle risorse di sistema.
+**Qual è il numero massimo di diapositive supportate in una presentazione?**  
+Aspose.Slides supporta presentazioni con migliaia di diapositive, a seconda delle risorse di sistema.
 
-4. **Come posso gestire le licenze per progetti commerciali?**
-   - Ottenere una licenza commerciale da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+**Come posso gestire le licenze per progetti commerciali?**  
+Ottenere una licenza commerciale da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 
-5. **Posso esportare le presentazioni in formato PDF?**
-   - Assolutamente, usa `SaveFormat.Pdf` nella chiamata al metodo save.
+**Posso esportare le presentazioni in formato PDF?**  
+Assolutamente, usa `SaveFormat.Pdf` nella chiamata al metodo save.
 
 ## Risorse
 - **Documentazione:** Esplora guide dettagliate e riferimenti API su [Documentazione Java di Aspose.Slides](https://reference.aspose.com/slides/java/).

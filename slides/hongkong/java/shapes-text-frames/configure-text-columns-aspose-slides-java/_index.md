@@ -190,20 +190,20 @@ try {
 
 ## 常見問題部分
 
-1. **我可以將 Aspose.Slides for Java 與其他程式語言一起使用嗎？**
-   是的，Aspose 提供多種語言的函式庫，包括 .NET 和 C++。
+**我可以將 Aspose.Slides for Java 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供多種語言的函式庫，包括 .NET 和 C++。
 
-2. **簡報中文字列的主要用途是什麼？**
-   文字列有助於在單張投影片上整齊地組織內容，使其更易於閱讀並清晰地呈現數據。
+**簡報中文字列的主要用途是什麼？**  
+文字列有助於在單張投影片上整齊地組織內容，使其更易於閱讀並清晰地呈現數據。
 
-3. **如果遇到問題，如何獲得支援？**
-   訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 獲得社區支持或直接透過其聯繫 Aspose [支援頁面](https://purchase。aspose.com/support).
+**如果遇到問題，如何獲得支援？**  
+訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 獲得社區支持或直接透過其聯繫 Aspose [支援頁面](https://purchase。aspose.com/support).
 
-4. **我可以在文字框架中設定的列數有限制嗎？**
-   雖然實際限制取決於您的特定用例，但該庫可以有效地處理多列。
+**我可以在文字框架中設定的列數有限制嗎？**  
+雖然實際限制取決於您的特定用例，但該庫可以有效地處理多列。
 
-5. **如何更新我的 Aspose.Slides 庫版本？**
-   按照上述 Maven 或 Gradle 的安裝步驟，確保您擁有最新版本 [Aspose 發布](https://releases。aspose.com/slides/java/).
+**如何更新我的 Aspose.Slides 庫版本？**  
+按照上述 Maven 或 Gradle 的安裝步驟，確保您擁有最新版本 [Aspose 發布](https://releases。aspose.com/slides/java/).
 
 ## 資源
 - **文件:** 探索詳細指南和 API 參考 [Aspose.Slides 文檔](https://reference。aspose.com/slides/java/).

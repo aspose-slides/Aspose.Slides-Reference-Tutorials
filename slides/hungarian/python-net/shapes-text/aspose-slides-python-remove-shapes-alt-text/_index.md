@@ -128,16 +128,20 @@ Mostanra már alaposan ismerned kell, hogyan távolíthatsz el alakzatokat a Pow
 
 ## GYIK szekció
 
-1. **Mi az alternatív szöveg a PowerPointban?**
-   - Az alternatív szöveg leíróként szolgál az alakzatok számára, lehetővé téve az azonosítást és a manipulációt szkripteken keresztül.
-2. **Eltávolíthatok egyszerre több alakzatot ugyanazzal a helyettesítő szöveggel?**
-   - Igen, az alakzatok listájának végigkeresésével az összes egyezést eltávolíthatod.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával és a diák szükség esetén kötegelt feldolgozásával.
-4. **Lehetséges más alakzattulajdonságokat módosítani az Aspose.Slides használatával?**
-   - A könyvtár természetesen kiterjedt funkciókat kínál az alakzatok különböző attribútumai módosításához.
-5. **Milyen gyakori hibákat követhet el az alakzatok eltávolításakor?**
-   - Gyakori problémák közé tartozik a helytelen alternatív szövegegyeztetés és a műveletek megkísérlése a törölt prezentációkon.
+**Mi az alternatív szöveg a PowerPointban?**  
+Az alternatív szöveg leíróként szolgál az alakzatok számára, lehetővé téve az azonosítást és a manipulációt szkripteken keresztül.
+
+**Eltávolíthatok egyszerre több alakzatot ugyanazzal a helyettesítő szöveggel?**  
+Igen, az alakzatok listájának végigkeresésével az összes egyezést eltávolíthatod.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával és a diák szükség esetén kötegelt feldolgozásával.
+
+**Lehetséges más alakzattulajdonságokat módosítani az Aspose.Slides használatával?**  
+A könyvtár természetesen kiterjedt funkciókat kínál az alakzatok különböző attribútumai módosításához.
+
+**Milyen gyakori hibákat követhet el az alakzatok eltávolításakor?**  
+Gyakori problémák közé tartozik a helytelen alternatív szövegegyeztetés és a műveletek megkísérlése a törölt prezentációkon.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

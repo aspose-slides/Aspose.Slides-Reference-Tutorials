@@ -155,20 +155,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để trích xuất nhiều slide bằng Aspose.Slides for Java?**
-   - Lặp lại bộ sưu tập slide và sao chép từng slide mong muốn vào một bản trình bày mới trước khi lưu.
-   
-2. **Tôi có thể tùy chỉnh thêm vị trí ghi chú không?**
-   - Vâng, khám phá `NotesCommentsLayoutingOptions` để tùy chỉnh nhiều hơn.
+**Làm thế nào để trích xuất nhiều slide bằng Aspose.Slides for Java?**  
+Lặp lại bộ sưu tập slide và sao chép từng slide mong muốn vào một bản trình bày mới trước khi lưu.
 
-3. **Nếu tệp PDF đầu ra của tôi quá lớn thì sao?**
-   - Điều chỉnh kích thước slide hoặc nén hình ảnh trong slide.
+**Tôi có thể tùy chỉnh thêm vị trí ghi chú không?**  
+Vâng, khám phá `NotesCommentsLayoutingOptions` để tùy chỉnh nhiều hơn.
 
-4. **Có hỗ trợ các định dạng tập tin khác không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy kiểm tra [tài liệu](https://reference.aspose.com/slides/java/).
+**Nếu tệp PDF đầu ra của tôi quá lớn thì sao?**  
+Điều chỉnh kích thước slide hoặc nén hình ảnh trong slide.
 
-5. **Làm thế nào để tích hợp tính năng này vào ứng dụng Java hiện có?**
-   - Thêm Aspose.Slides làm phần phụ thuộc và sử dụng các cấu trúc mã tương tự trong logic của dự án.
+**Có hỗ trợ các định dạng tập tin khác không?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy kiểm tra [tài liệu](https://reference.aspose.com/slides/java/).
+
+**Làm thế nào để tích hợp tính năng này vào ứng dụng Java hiện có?**  
+Thêm Aspose.Slides làm phần phụ thuộc và sử dụng các cấu trúc mã tương tự trong logic của dự án.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

@@ -139,20 +139,20 @@ En este tutorial, exploramos cómo identificar celdas combinadas en tablas de Po
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides para .NET?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación.
 
-2. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Siga las instrucciones de instalación proporcionadas anteriormente utilizando la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Siga las instrucciones de instalación proporcionadas anteriormente utilizando la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet.
 
-3. **¿Puedo usar este código con cualquier versión de .NET?**
-   - Sí, pero asegúrese de la compatibilidad con el marco de destino de su proyecto.
+**¿Puedo usar este código con cualquier versión de .NET?**  
+Sí, pero asegúrese de la compatibilidad con el marco de destino de su proyecto.
 
-4. **¿Qué pasa si mi tabla no está en la primera forma de la diapositiva?**
-   - Ajustar el índice en `pres.Slides[0].Shapes` para señalar la forma correcta.
+**¿Qué pasa si mi tabla no está en la primera forma de la diapositiva?**  
+Ajustar el índice en `pres.Slides[0].Shapes` para señalar la forma correcta.
 
-5. **¿Cómo puedo manejar tablas distribuidas en varias diapositivas?**
-   - Recorra cada diapositiva y aplique la misma lógica para identificar las celdas fusionadas.
+**¿Cómo puedo manejar tablas distribuidas en varias diapositivas?**  
+Recorra cada diapositiva y aplique la misma lógica para identificar las celdas fusionadas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

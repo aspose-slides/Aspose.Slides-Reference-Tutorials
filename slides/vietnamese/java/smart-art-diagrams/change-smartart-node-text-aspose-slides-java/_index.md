@@ -147,16 +147,20 @@ Sẵn sàng bắt đầu tự động hóa việc chỉnh sửa bài thuyết tr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay đổi văn bản trong các nút trên nhiều trang chiếu cùng một lúc không?**
-   - Có, lặp lại các hình dạng của từng slide để áp dụng các thay đổi khi cần.
-2. **Tôi phải xử lý các bố cục SmartArt khác nhau như thế nào?**
-   - Sử dụng thích hợp `SmartArtLayoutType` khi thêm đồ họa SmartArt của bạn.
-3. **Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Đảm bảo bạn có đúng mật khẩu hoặc quyền để sửa đổi bản trình bày.
-4. **Có thể thay đổi văn bản trong các thành phần khác bằng Aspose.Slides không?**
-   - Chắc chắn rồi! Bạn có thể thao tác hộp văn bản, biểu đồ và nhiều thứ khác bằng Aspose.Slides.
-5. **Điều gì xảy ra nếu tôi quên hủy bỏ đối tượng Presentation của mình?**
-   - Không loại bỏ có thể dẫn đến rò rỉ bộ nhớ, vì vậy hãy luôn đảm bảo giải phóng tài nguyên.
+**Tôi có thể thay đổi văn bản trong các nút trên nhiều trang chiếu cùng một lúc không?**  
+Có, lặp lại các hình dạng của từng slide để áp dụng các thay đổi khi cần.
+
+**Tôi phải xử lý các bố cục SmartArt khác nhau như thế nào?**  
+Sử dụng thích hợp `SmartArtLayoutType` khi thêm đồ họa SmartArt của bạn.
+
+**Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Đảm bảo bạn có đúng mật khẩu hoặc quyền để sửa đổi bản trình bày.
+
+**Có thể thay đổi văn bản trong các thành phần khác bằng Aspose.Slides không?**  
+Chắc chắn rồi! Bạn có thể thao tác hộp văn bản, biểu đồ và nhiều thứ khác bằng Aspose.Slides.
+
+**Điều gì xảy ra nếu tôi quên hủy bỏ đối tượng Presentation của mình?**  
+Không loại bỏ có thể dẫn đến rò rỉ bộ nhớ, vì vậy hãy luôn đảm bảo giải phóng tài nguyên.
 
 ## Tài nguyên
 

@@ -206,5 +206,5 @@ Utforska mer avancerade funktioner genom att dyka in i [Aspose.Slides-dokumentat
 
 ## FAQ-sektion
 
-1. **F: Hur hanterar jag undantag när jag arbetar med Aspose.Slides?**
-   - A: Använd try-catch-finally-block för att hantera undantag och säkerställa att resurser kasseras korrekt.
+**Hur hanterar jag undantag när jag arbetar med Aspose.Slides?**  
+Använd try-catch-finally-block för att hantera undantag och säkerställa att resurser kasseras korrekt.

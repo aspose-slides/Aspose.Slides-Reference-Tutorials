@@ -135,20 +135,20 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for .NET？**
-   - 使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
+**如何安装 Aspose.Slides for .NET？**  
+使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
 
-2. **我可以在幻灯片中添加多个表格吗？**
-   - 是的，你可以打电话 `AddTable` 使用不同的参数多次。
+**我可以在幻灯片中添加多个表格吗？**  
+是的，你可以打电话 `AddTable` 使用不同的参数多次。
 
-3. **Aspose.Slides for .NET 支持哪些文件格式？**
-   - 支持 PPTX、PDF、SVG 等。
+**Aspose.Slides for .NET 支持哪些文件格式？**  
+支持 PPTX、PDF、SVG 等。
 
-4. **我如何在申请中处理许可？**
-   - 使用设置许可证 `License` Aspose 提供的类。
+**我如何在申请中处理许可？**  
+使用设置许可证 `License` Aspose 提供的类。
 
-5. **在哪里可以找到有关使用 Aspose.Slides 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和示例。
+**在哪里可以找到有关使用 Aspose.Slides 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和示例。
 
 ## 资源
 

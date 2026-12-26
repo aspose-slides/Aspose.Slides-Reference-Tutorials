@@ -180,16 +180,20 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve yarattığı farkı 
 
 ## SSS Bölümü
 
-1. **Büyük PowerPoint dosyalarını nasıl işlerim?**
-   - Dönüştürmeden önce slayt içeriğini optimize etmeyi veya toplu işleme tekniklerini kullanmayı düşünün.
-2. **Multimedya öğeleri içeren slaytları dönüştürebilir miyim?**
-   - Evet, Aspose.Slides multimedyayı destekler; HTML çıktınızın bunları doğru şekilde işleyebildiğinden emin olun.
-3. **Aspose.Slides için lisansları yönetmenin en iyi yolu nedir?**
-   - Geliştirme sırasında geçici lisanslar kullanın ve üretim ortamları için tam lisans satın alın.
-4. **Dönüştürme hatalarını nasıl giderebilirim?**
-   - Hata günlüklerini kontrol edin, dosya yollarının doğru olduğundan emin olun ve ortamınızın tüm gereksinimleri karşıladığından emin olun.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**Büyük PowerPoint dosyalarını nasıl işlerim?**  
+Dönüştürmeden önce slayt içeriğini optimize etmeyi veya toplu işleme tekniklerini kullanmayı düşünün.
+
+**Multimedya öğeleri içeren slaytları dönüştürebilir miyim?**  
+Evet, Aspose.Slides multimedyayı destekler; HTML çıktınızın bunları doğru şekilde işleyebildiğinden emin olun.
+
+**Aspose.Slides için lisansları yönetmenin en iyi yolu nedir?**  
+Geliştirme sırasında geçici lisanslar kullanın ve üretim ortamları için tam lisans satın alın.
+
+**Dönüştürme hatalarını nasıl giderebilirim?**  
+Hata günlüklerini kontrol edin, dosya yollarının doğru olduğundan emin olun ve ortamınızın tüm gereksinimleri karşıladığından emin olun.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 - Belgeler: [Aspose Slaytları .NET Belgeleri](https://reference.aspose.com/slides/net/)

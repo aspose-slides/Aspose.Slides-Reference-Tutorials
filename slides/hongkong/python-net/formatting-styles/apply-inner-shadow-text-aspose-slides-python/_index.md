@@ -120,16 +120,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_apply_inner_shadow_out.pptx")
 為了進一步探索 Aspose.Slides 提供的功能，請考慮嘗試庫中提供的其他效果和功能。
 
 ## 常見問題部分
-1. **我可以將多種效果套用到單一文字方塊嗎？**
-   - 是的，Aspose.Slides 支援同時應用各種效果來增強簡報的視覺效果。
-2. **如何單獨調整陰影顏色成分？**
-   - 修改 `shadow_color` 屬性（例如， `.r`， `.g`， `.b`) 可直接進行精確的色彩控制。
-3. **是否可以在投影片上大量應用這些效果？**
-   - 是的，遍歷幻燈片集合併根據需要以程式設計方式應用效果。
-4. **如果我的 Aspose.Slides 安裝失敗怎麼辦？**
-   - 驗證您的 Python 環境設定並確保與您正在安裝的程式庫版本相容。
-5. **我該如何為 Aspose.Slides 做出貢獻或提出改進建議？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 分享回饋或建議。
+
+**我可以將多種效果套用到單一文字方塊嗎？**  
+是的，Aspose.Slides 支援同時應用各種效果來增強簡報的視覺效果。
+
+**如何單獨調整陰影顏色成分？**  
+修改 `shadow_color` 屬性（例如， `.r`， `.g`， `.b`) 可直接進行精確的色彩控制。
+
+**是否可以在投影片上大量應用這些效果？**  
+是的，遍歷幻燈片集合併根據需要以程式設計方式應用效果。
+
+**如果我的 Aspose.Slides 安裝失敗怎麼辦？**  
+驗證您的 Python 環境設定並確保與您正在安裝的程式庫版本相容。
+
+**我該如何為 Aspose.Slides 做出貢獻或提出改進建議？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 分享回饋或建議。
 
 ## 資源
 - **文件**：探索詳細的 API 參考 [Aspose 文檔](https://reference.aspose.com/slides/python-net/)

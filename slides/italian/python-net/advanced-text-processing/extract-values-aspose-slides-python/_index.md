@@ -123,16 +123,20 @@ Prova a implementare queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
 
-1. **Che cosa è "Aspose.Slides Python"?**
-   - Una potente libreria per creare, modificare e gestire le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
-2. **Come faccio a gestire più diapositive?**
-   - Passare attraverso `pres.slides` per accedere singolarmente a ciascuna diapositiva.
-3. **Posso estrarre valori da tutte le cornici di testo in una presentazione?**
-   - Sì, ripeti `pres.slides[].shapes[]` per raggiungere ogni forma e controllare le proprietà della cornice di testo.
-4. **A cosa servono i valori effettivi?**
-   - Contribuiscono a determinare gli stili finali applicati, fondamentali per garantire una formattazione coerente.
-5. **Aspose.Slides è gratuito?**
-   - È disponibile una versione di prova; per sfruttare tutte le funzionalità è necessario acquistare una licenza o un permesso temporaneo.
+**Che cosa è "Aspose.Slides Python"?**  
+Una potente libreria per creare, modificare e gestire le presentazioni di PowerPoint a livello di programmazione utilizzando Python.
+
+**Come faccio a gestire più diapositive?**  
+Passare attraverso `pres.slides` per accedere singolarmente a ciascuna diapositiva.
+
+**Posso estrarre valori da tutte le cornici di testo in una presentazione?**  
+Sì, ripeti `pres.slides[].shapes[]` per raggiungere ogni forma e controllare le proprietà della cornice di testo.
+
+**A cosa servono i valori effettivi?**  
+Contribuiscono a determinare gli stili finali applicati, fondamentali per garantire una formattazione coerente.
+
+**Aspose.Slides è gratuito?**  
+È disponibile una versione di prova; per sfruttare tutte le funzionalità è necessario acquistare una licenza o un permesso temporaneo.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

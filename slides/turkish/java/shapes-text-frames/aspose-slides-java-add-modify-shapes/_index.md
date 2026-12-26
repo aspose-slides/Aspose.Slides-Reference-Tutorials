@@ -184,7 +184,9 @@ Aspose.Slides kullanırken en iyi performansı sağlamak için:
 Java için Aspose.Slides'ı öğrenmek, slayt oluşturmayı, şekil eklemeyi ve özellik değişikliğini verimli bir şekilde otomatikleştirmenizi sağlar. Bu, zamandan tasarruf sağlar ve sunumlar arasında tutarlılık sağlar. Bu teknikleri daha büyük projelere veya iş akışlarına entegre ederek daha fazla araştırma yapın ve kütüphanenin yeteneklerinden tam olarak yararlanın.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ta istisnaları nasıl ele alırım?**
-   - İstisnaları zarif bir şekilde yönetmek ve geri dönüş mekanizmaları sağlamak için kodunuzun etrafında try-catch bloklarını kullanın.
-2. **Aspose.Slides for Java'yı kullanarak özel şekiller ekleyebilir miyim?**
-   - Evet, koordinatlarını ve özelliklerini tanımlayarak özel şekiller oluşturabilirsiniz.
+
+**Aspose.Slides'ta istisnaları nasıl ele alırım?**  
+İstisnaları zarif bir şekilde yönetmek ve geri dönüş mekanizmaları sağlamak için kodunuzun etrafında try-catch bloklarını kullanın.
+
+**Aspose.Slides for Java'yı kullanarak özel şekiller ekleyebilir miyim?**  
+Evet, koordinatlarını ve özelliklerini tanımlayarak özel şekiller oluşturabilirsiniz.

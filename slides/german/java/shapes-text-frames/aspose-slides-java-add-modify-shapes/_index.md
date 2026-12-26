@@ -184,7 +184,9 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Slide
 Mit Aspose.Slides für Java können Sie Folienerstellung, Formerweiterung und Eigenschaftsänderung effizient automatisieren. Das spart Zeit und gewährleistet Konsistenz in allen Präsentationen. Integrieren Sie diese Techniken in größere Projekte oder Workflows, um die Möglichkeiten der Bibliothek voll auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Wie behandle ich Ausnahmen in Aspose.Slides?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu verwalten und Fallback-Mechanismen bereitzustellen.
-2. **Kann ich mit Aspose.Slides für Java benutzerdefinierte Formen hinzufügen?**
-   - Ja, Sie können benutzerdefinierte Formen erstellen, indem Sie deren Koordinaten und Eigenschaften definieren.
+
+**Wie behandle ich Ausnahmen in Aspose.Slides?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu verwalten und Fallback-Mechanismen bereitzustellen.
+
+**Kann ich mit Aspose.Slides für Java benutzerdefinierte Formen hinzufügen?**  
+Ja, Sie können benutzerdefinierte Formen erstellen, indem Sie deren Koordinaten und Eigenschaften definieren.

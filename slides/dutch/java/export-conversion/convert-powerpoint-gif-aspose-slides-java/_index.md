@@ -122,16 +122,20 @@ Ontdek de extra functies van de Aspose.Slides-bibliotheek om nog meer mogelijkhe
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote presentaties?**
-   - Optimaliseer GIF-opties en overweeg om uw conversieproces te segmenteren.
-2. **Kan ik alleen specifieke dia's converteren?**
-   - Ja, u kunt dia-indexen gebruiken om specifieke dia's te selecteren voor conversie.
-3. **Zit er een limiet aan het aantal dia's in een GIF?**
-   - Hoewel Aspose.Slides geen expliciete limieten oplegt, kunnen de prestaties bij zeer grote aantallen dia's afnemen.
-4. **Welke bestandsformaten ondersteunt Aspose.Slides?**
-   - Naast PPTX ondersteunt het verschillende formaten, waaronder PDF en afbeeldingen.
-5. **Hoe los ik fouten tijdens de conversie op?**
-   - Controleer de instellingen van uw bibliotheek en zorg dat de paden naar de bestanden correct zijn opgegeven.
+**Hoe ga ik om met grote presentaties?**  
+Optimaliseer GIF-opties en overweeg om uw conversieproces te segmenteren.
+
+**Kan ik alleen specifieke dia's converteren?**  
+Ja, u kunt dia-indexen gebruiken om specifieke dia's te selecteren voor conversie.
+
+**Zit er een limiet aan het aantal dia's in een GIF?**  
+Hoewel Aspose.Slides geen expliciete limieten oplegt, kunnen de prestaties bij zeer grote aantallen dia's afnemen.
+
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Naast PPTX ondersteunt het verschillende formaten, waaronder PDF en afbeeldingen.
+
+**Hoe los ik fouten tijdens de conversie op?**  
+Controleer de instellingen van uw bibliotheek en zorg dat de paden naar de bestanden correct zijn opgegeven.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Java-documentatie](https://reference.aspose.com/slides/java/)

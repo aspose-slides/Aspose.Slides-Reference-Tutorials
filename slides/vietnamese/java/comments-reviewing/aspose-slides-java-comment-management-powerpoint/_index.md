@@ -174,15 +174,20 @@ Hướng dẫn này đã hướng dẫn bạn cách thêm và xóa chú thích g
 - Hãy cân nhắc tích hợp Aspose.Slides Java với các công cụ khác để tự động hóa tác vụ thuyết trình.
 
 ## Phần Câu hỏi thường gặp
-1. **Bình luận của phụ huynh là gì?**
-   - Bình luận của phụ huynh đóng vai trò là chú thích chính trên trang chiếu, có thể đính kèm các câu trả lời, thúc đẩy phản hồi có cấu trúc.
-2. **Tôi phải xử lý thế nào khi có nhiều tác giả cùng bình luận?**
-   - Thêm khác nhau `ICommentAuthor` trường hợp đại diện cho từng tác giả và đính kèm các bình luận tương ứng của họ.
-3. **Tôi có thể chỉ xóa những câu trả lời cụ thể mà không ảnh hưởng đến bình luận chính không?**
-   - Hiện tại, việc xóa bình luận gốc cũng xóa luôn cả phần trả lời của bình luận đó. Hãy cân nhắc việc quản lý bình luận theo cách thủ công nếu cần xóa có chọn lọc.
-4. **Một số vấn đề phổ biến về hiệu suất của Aspose.Slides Java là gì?**
-   - Hiệu suất có thể giảm khi trình bày những bài thuyết trình có dung lượng rất lớn; hãy tối ưu hóa bằng cách quản lý bộ nhớ và xử lý hiệu quả.
-5. **Tôi có thể nhận hỗ trợ để sử dụng Aspose.Slides nâng cao ở đâu?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng để được hỗ trợ thêm.
+
+**Bình luận của phụ huynh là gì?**  
+Bình luận của phụ huynh đóng vai trò là chú thích chính trên trang chiếu, có thể đính kèm các câu trả lời, thúc đẩy phản hồi có cấu trúc.
+
+**Tôi phải xử lý thế nào khi có nhiều tác giả cùng bình luận?**  
+Thêm khác nhau `ICommentAuthor` trường hợp đại diện cho từng tác giả và đính kèm các bình luận tương ứng của họ.
+
+**Tôi có thể chỉ xóa những câu trả lời cụ thể mà không ảnh hưởng đến bình luận chính không?**  
+Hiện tại, việc xóa bình luận gốc cũng xóa luôn cả phần trả lời của bình luận đó. Hãy cân nhắc việc quản lý bình luận theo cách thủ công nếu cần xóa có chọn lọc.
+
+**Một số vấn đề phổ biến về hiệu suất của Aspose.Slides Java là gì?**  
+Hiệu suất có thể giảm khi trình bày những bài thuyết trình có dung lượng rất lớn; hãy tối ưu hóa bằng cách quản lý bộ nhớ và xử lý hiệu quả.
+
+**Tôi có thể nhận hỗ trợ để sử dụng Aspose.Slides nâng cao ở đâu?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng để được hỗ trợ thêm.
 
 ## Tài nguyên

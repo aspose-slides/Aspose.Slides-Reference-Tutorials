@@ -148,16 +148,21 @@ Sie sind nun bestens gerüstet, um PowerPoint-Präsentationen mit Aspose.Slides 
 Entdecken Sie im nächsten Schritt zusätzliche Funktionen von Aspose.Slides, wie die Folienkonvertierung oder erweiterte Bearbeitungsfunktionen. Bereit zum Ausprobieren? Implementieren Sie diese Lösungen noch heute und überzeugen Sie sich selbst vom Unterschied!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides Java verwendet?**
-   - Es wird zum programmgesteuerten Verwalten von PowerPoint-Präsentationen verwendet und ermöglicht Aufgaben wie das Entfernen nicht verwendeter Folien.
-2. **Wie beginne ich mit Aspose.Slides für Java?**
-   - Fügen Sie zunächst die Bibliothek als Abhängigkeit zu Ihrem Projekt hinzu und befolgen Sie die oben beschriebenen Einrichtungsschritte.
-3. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine vorübergehende Lizenz erwerben, um die Funktionen zu testen.
-4. **Welche Probleme treten häufig beim Entfernen nicht verwendeter Folien auf?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und die JDK-Versionen kompatibel sind. `Presentation` Objekte, um Speicherlecks zu vermeiden.
-5. **Wie verbessert das Entfernen nicht verwendeter Folien die Leistung?**
-   - Es reduziert die Dateigröße, beschleunigt die Ladezeiten und verbessert die allgemeine Präsentationseffizienz.
+
+**Wofür wird Aspose.Slides Java verwendet?**  
+Es wird zum programmgesteuerten Verwalten von PowerPoint-Präsentationen verwendet und ermöglicht Aufgaben wie das Entfernen nicht verwendeter Folien.
+
+**Wie beginne ich mit Aspose.Slides für Java?**  
+Fügen Sie zunächst die Bibliothek als Abhängigkeit zu Ihrem Projekt hinzu und befolgen Sie die oben beschriebenen Einrichtungsschritte.
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine vorübergehende Lizenz erwerben, um die Funktionen zu testen.
+
+**Welche Probleme treten häufig beim Entfernen nicht verwendeter Folien auf?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und die JDK-Versionen kompatibel sind. `Presentation` Objekte, um Speicherlecks zu vermeiden.
+
+**Wie verbessert das Entfernen nicht verwendeter Folien die Leistung?**  
+Es reduziert die Dateigröße, beschleunigt die Ladezeiten und verbessert die allgemeine Präsentationseffizienz.
 
 ## Ressourcen
 - [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)

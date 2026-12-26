@@ -100,16 +100,21 @@ Az útmutató követésével megtanultad, hogyan módosíthatod a SmartArt-stíl
 Következő lépésként érdemes lehet az Aspose.Slides könyvtár további funkcióit is felfedezni, vagy nagyobb projektekbe integrálni őket.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Hatékony könyvtár PowerPoint-fájlok programozott kezeléséhez.
-2. **Hogyan kezdhetem el az Aspose.Slides ingyenes próbaverzióját?**
-   - Töltsd le a próbaverziót innen [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
-3. **Milyen típusú SmartArt stílusokat módosíthatok?**
-   - Különböző stílusok, beleértve a SIMPLE_FILL, CARTOON és egyebeket.
-4. **Módosíthatok más PowerPoint elemeket az Aspose.Slides segítségével?**
-   - Igen, manipulálhatsz szöveget, képeket, alakzatokat, animációkat stb.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A diákat szelektíven dolgozza fel, és gondosan kezelje a memóriahasználatot.
+
+**Mi az Aspose.Slides?**  
+Hatékony könyvtár PowerPoint-fájlok programozott kezeléséhez.
+
+**Hogyan kezdhetem el az Aspose.Slides ingyenes próbaverzióját?**  
+Töltsd le a próbaverziót innen [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
+
+**Milyen típusú SmartArt stílusokat módosíthatok?**  
+Különböző stílusok, beleértve a SIMPLE_FILL, CARTOON és egyebeket.
+
+**Módosíthatok más PowerPoint elemeket az Aspose.Slides segítségével?**  
+Igen, manipulálhatsz szöveget, képeket, alakzatokat, animációkat stb.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A diákat szelektíven dolgozza fel, és gondosan kezelje a memóriahasználatot.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

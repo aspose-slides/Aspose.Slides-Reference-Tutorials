@@ -181,9 +181,11 @@ Becerilerinizi geliştirmeye devam etmek için:
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET framework içerisinde programlı olarak sunumlar oluşturmak ve düzenlemek için güçlü bir kütüphane.
-2. **Projem için Aspose.Slides'ı nasıl kurarım?**
-   - Kurulum bölümünde ayrıntılı olarak açıklandığı gibi, paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
-3. **Aspose.Slides'ı ticari uygulamalar için kullanabilir miyim?**
-   - Evet, ticari kullanım için bir lisans satın alabilirsiniz. [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/slide).
+**Aspose.Slides for .NET nedir?**  
+.NET framework içerisinde programlı olarak sunumlar oluşturmak ve düzenlemek için güçlü bir kütüphane.
+
+**Projem için Aspose.Slides'ı nasıl kurarım?**  
+Kurulum bölümünde ayrıntılı olarak açıklandığı gibi, paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
+
+**Aspose.Slides'ı ticari uygulamalar için kullanabilir miyim?**  
+Evet, ticari kullanım için bir lisans satın alabilirsiniz. [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/slide).

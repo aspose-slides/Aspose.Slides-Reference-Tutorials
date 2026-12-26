@@ -148,16 +148,20 @@ Overweeg als volgende stap om te experimenteren met meer geavanceerde functies v
 
 ## FAQ-sectie
 
-1. **Kan ik dit gebruiken voor PDF's?**
-   - Ja, Aspose.Slides ondersteunt verschillende formaten, waaronder pdf's. Raadpleeg de documentatie voor specifieke methoden.
-2. **Hoe kan ik efficiënt omgaan met meerdere tekstvervangingen?**
-   - Maak gebruik van batchverwerking en optimaliseer uw zoekcriteria.
-3. **Wat als mijn presentaties erg groot zijn?**
-   - Overweeg om ze in kleinere delen op te splitsen of het geheugengebruik te optimaliseren zoals besproken in prestatieoverwegingen.
-4. **Is deze functie beschikbaar voor alle versies van Aspose.Slides?**
-   - Controleer altijd de meest recente documentatie om er zeker van te zijn dat deze compatibel is met uw versie.
-5. **Hoe los ik problemen met terugbelverzoeken op?**
-   - Zorg voor een correcte uitvoering van `IFindResultCallback` en controleer of uw zoekcriteria overeenkomen met de gewenste tekst.
+**Kan ik dit gebruiken voor PDF's?**  
+Ja, Aspose.Slides ondersteunt verschillende formaten, waaronder pdf's. Raadpleeg de documentatie voor specifieke methoden.
+
+**Hoe kan ik efficiënt omgaan met meerdere tekstvervangingen?**  
+Maak gebruik van batchverwerking en optimaliseer uw zoekcriteria.
+
+**Wat als mijn presentaties erg groot zijn?**  
+Overweeg om ze in kleinere delen op te splitsen of het geheugengebruik te optimaliseren zoals besproken in prestatieoverwegingen.
+
+**Is deze functie beschikbaar voor alle versies van Aspose.Slides?**  
+Controleer altijd de meest recente documentatie om er zeker van te zijn dat deze compatibel is met uw versie.
+
+**Hoe los ik problemen met terugbelverzoeken op?**  
+Zorg voor een correcte uitvoering van `IFindResultCallback` en controleer of uw zoekcriteria overeenkomen met de gewenste tekst.
 
 ## Bronnen
 

@@ -136,20 +136,20 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
 
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać bibliotekę do projektu.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać bibliotekę do projektu.
 
-3. **Czy mogę ustawić inne tło niż jednolite kolory?**
-   - Tak, możesz używać gradientów i obrazów, dostosowując typ wypełnienia i właściwości.
+**Czy mogę ustawić inne tło niż jednolite kolory?**  
+Tak, możesz używać gradientów i obrazów, dostosowując typ wypełnienia i właściwości.
 
-4. **Jak uzyskać licencję na Aspose.Slides?**
-   - Poproś o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/) w celach ewaluacyjnych.
+**Jak uzyskać licencję na Aspose.Slides?**  
+Poproś o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/) w celach ewaluacyjnych.
 
-5. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**
-   - Do typowych problemów zaliczają się nieprawidłowe ustawienia ścieżki lub brakujące zależności. Można je rozwiązać, sprawdzając konfigurację środowiska i upewniając się, że zainstalowano wszystkie wymagane moduły.
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Slides?**  
+Do typowych problemów zaliczają się nieprawidłowe ustawienia ścieżki lub brakujące zależności. Można je rozwiązać, sprawdzając konfigurację środowiska i upewniając się, że zainstalowano wszystkie wymagane moduły.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

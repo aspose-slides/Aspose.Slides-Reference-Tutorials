@@ -154,16 +154,22 @@ Seguindo este guia, você aprendeu a automatizar a criação e a personalizaçã
 Explore mais tipos de gráficos e recursos avançados no [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).
 Pronto para experimentar? Comece a implementar essas soluções em seus projetos hoje mesmo!
 ## Seção de perguntas frequentes
-1. **Quais são os pré-requisitos para usar o Aspose.Slides com Java?**
-   - Um ambiente de desenvolvimento Java funcional e configuração Maven ou Gradle.
-2. **Como adiciono formas personalizadas em torno de pontos de dados?**
-   - Use lógica condicional para determinar quando e onde colocar formas com base nos valores de dados.
-3. **Posso personalizar outros tipos de gráficos usando o Aspose.Slides?**
-   - Sim, explore vários `ChartType` opções para diversas necessidades de apresentação.
-4. **E se meus gráficos não tiverem a aparência esperada?**
-   - Validar o layout com `chart.validateChartLayout()` para solucionar problemas.
-5. **Como gerenciar apresentações grandes com eficiência?**
-   - Descarte os objetos corretamente e considere otimizar os dados antes da criação do gráfico.
+
+**Quais são os pré-requisitos para usar o Aspose.Slides com Java?**  
+Um ambiente de desenvolvimento Java funcional e configuração Maven ou Gradle.
+
+**Como adiciono formas personalizadas em torno de pontos de dados?**  
+Use lógica condicional para determinar quando e onde colocar formas com base nos valores de dados.
+
+**Posso personalizar outros tipos de gráficos usando o Aspose.Slides?**  
+Sim, explore vários `ChartType` opções para diversas necessidades de apresentação.
+
+**E se meus gráficos não tiverem a aparência esperada?**  
+Validar o layout com `chart.validateChartLayout()` para solucionar problemas.
+
+**Como gerenciar apresentações grandes com eficiência?**  
+Descarte os objetos corretamente e considere otimizar os dados antes da criação do gráfico.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)

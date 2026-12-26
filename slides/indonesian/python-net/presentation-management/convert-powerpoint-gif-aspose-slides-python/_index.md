@@ -118,16 +118,21 @@ Anda kini telah menguasai cara mengubah presentasi PowerPoint menjadi GIF animas
 Langkah selanjutnya adalah menjelajahi lebih banyak fitur Aspose.Slides atau mengintegrasikan fungsionalitas ini dengan sistem lain yang Anda gunakan. Cobalah menerapkan solusi Anda sendiri dan lihat bagaimana solusi tersebut dapat mengubah cara Anda menangani presentasi!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka untuk menangani presentasi PowerPoint secara terprogram.
-2. **Bisakah saya menyesuaikan frame rate GIF saya?**
-   - Ya, dengan pengaturan `gif_options.transition_fps`.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan pengaturan dan pastikan sistem Anda memiliki sumber daya yang memadai.
-4. **Apa sajakah kasus penggunaan untuk fitur konversi ini?**
-   - Pembuatan konten pemasaran, materi pelatihan, demonstrasi produk.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka untuk menangani presentasi PowerPoint secara terprogram.
+
+**Bisakah saya menyesuaikan frame rate GIF saya?**  
+Ya, dengan pengaturan `gif_options.transition_fps`.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan pengaturan dan pastikan sistem Anda memiliki sumber daya yang memadai.
+
+**Apa sajakah kasus penggunaan untuk fitur konversi ini?**  
+Pembuatan konten pemasaran, materi pelatihan, demonstrasi produk.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)

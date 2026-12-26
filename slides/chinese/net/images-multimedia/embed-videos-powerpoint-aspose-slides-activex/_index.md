@@ -146,20 +146,20 @@ newPresentation.Save(dataDir + "LinkingVideoActiveXControl_out.pptx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides？**
-   - 按照设置部分中的说明使用 .NET CLI、包管理器或 NuGet UI。
+**如何安装 Aspose.Slides？**  
+按照设置部分中的说明使用 .NET CLI、包管理器或 NuGet UI。
 
-2. **我可以免费使用 Aspose.Slides 吗？**
-   - 可以免费试用，但请考虑购买许可证以获得扩展功能。
+**我可以免费使用 Aspose.Slides 吗？**  
+可以免费试用，但请考虑购买许可证以获得扩展功能。
 
-3. **使用 ActiveX 控件可以链接哪些类型的媒体？**
-   - 支持 MP4 等格式的视频可以直接在演示文稿中链接。
+**使用 ActiveX 控件可以链接哪些类型的媒体？**  
+支持 MP4 等格式的视频可以直接在演示文稿中链接。
 
-4. **如何解决演示文稿中缺少视频的问题？**
-   - 验证文件路径并确保您的 PowerPoint 支持所使用的视频格式。
+**如何解决演示文稿中缺少视频的问题？**  
+验证文件路径并确保您的 PowerPoint 支持所使用的视频格式。
 
-5. **Aspose.Slides 是否与所有 .NET 版本兼容？**
-   - 它与各种 .NET 环境兼容，包括 .NET Framework 和 .NET Core/5+。
+**Aspose.Slides 是否与所有 .NET 版本兼容？**  
+它与各种 .NET 环境兼容，包括 .NET Framework 和 .NET Core/5+。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

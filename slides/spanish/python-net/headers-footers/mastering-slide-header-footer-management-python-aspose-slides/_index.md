@@ -173,5 +173,6 @@ En este tutorial, exploramos cómo Aspose.Slides para Python simplifica la gesti
 Experimente con otras funciones de Aspose.Slides para personalizar aún más sus presentaciones. Considere integrarlo en sus flujos de trabajo o proyectos para una gestión de presentaciones más automatizada y eficiente.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo configuro un texto de pie de página personalizado?**
-   - Utilice el `set_footer_and_child_footers_text` método con el texto deseado como parámetro.
+
+**¿Cómo configuro un texto de pie de página personalizado?**  
+Utilice el `set_footer_and_child_footers_text` método con el texto deseado como parámetro.

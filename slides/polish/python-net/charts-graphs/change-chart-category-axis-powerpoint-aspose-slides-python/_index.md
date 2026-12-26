@@ -138,16 +138,20 @@ Wypróbuj te zmiany w swoim kolejnym projekcie PowerPoint i zobacz różnicę!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Użyj pip: `pip install aspose.slides`.
-2. **Czy mogę zmienić inne typy osi na wykresach?**
-   - Tak, zbadaj osie pionowe i osie drugorzędne za pomocą podobnych metod.
-3. **A co jeśli wykresu nie ma na pierwszym slajdzie?**
-   - Dostosuj swój kod, aby uzyskać dostęp do właściwego indeksu slajdu.
-4. **Jak radzić sobie z prezentacjami zawierającymi wiele wykresów?**
-   - Przeglądaj kształty i identyfikuj wykresy według typu przed ich zmodyfikowaniem.
-5. **Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej licencji próbnej?**
-   - Bezpłatne wersje próbne mogą mieć ograniczenia użytkowania, jednak umożliwiają przetestowanie wszystkich funkcji.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
+
+**Czy mogę zmienić inne typy osi na wykresach?**  
+Tak, zbadaj osie pionowe i osie drugorzędne za pomocą podobnych metod.
+
+**A co jeśli wykresu nie ma na pierwszym slajdzie?**  
+Dostosuj swój kod, aby uzyskać dostęp do właściwego indeksu slajdu.
+
+**Jak radzić sobie z prezentacjami zawierającymi wiele wykresów?**  
+Przeglądaj kształty i identyfikuj wykresy według typu przed ich zmodyfikowaniem.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej licencji próbnej?**  
+Bezpłatne wersje próbne mogą mieć ograniczenia użytkowania, jednak umożliwiają przetestowanie wszystkich funkcji.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

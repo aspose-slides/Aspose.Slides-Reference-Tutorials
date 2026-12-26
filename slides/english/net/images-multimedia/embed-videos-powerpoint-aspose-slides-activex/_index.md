@@ -152,20 +152,20 @@ This tutorial covered setting up a PowerPoint template, cloning slides with Acti
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides?**
-   - Use the .NET CLI, Package Manager, or NuGet UI as described in the setup section.
+**How do I install Aspose.Slides?**  
+Use the .NET CLI, Package Manager, or NuGet UI as described in the setup section.
 
-2. **Can I use Aspose.Slides for free?**
-   - A free trial is available, but consider purchasing a license for extended features.
+**Can I use Aspose.Slides for free?**  
+A free trial is available, but consider purchasing a license for extended features.
 
-3. **What types of media can be linked using ActiveX Controls?**
-   - Videos in supported formats like MP4 can be linked directly within the presentation.
+**What types of media can be linked using ActiveX Controls?**  
+Videos in supported formats like MP4 can be linked directly within the presentation.
 
-4. **How do I troubleshoot missing videos in my presentation?**
-   - Verify file paths and ensure your PowerPoint supports the video format used.
+**How do I troubleshoot missing videos in my presentation?**  
+Verify file paths and ensure your PowerPoint supports the video format used.
 
-5. **Is Aspose.Slides compatible with all .NET versions?**
-   - It is compatible with a wide range of .NET environments, including .NET Framework and .NET Core/5+.
+**Is Aspose.Slides compatible with all .NET versions?**  
+It is compatible with a wide range of .NET environments, including .NET Framework and .NET Core/5+.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

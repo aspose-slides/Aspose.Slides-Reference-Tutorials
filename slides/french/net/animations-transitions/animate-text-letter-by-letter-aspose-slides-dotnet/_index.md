@@ -133,16 +133,21 @@ Animer du texte lettre par lettre avec Aspose.Slides pour .NET peut considérabl
 **Appel à l'action**:Essayez de mettre en œuvre ces animations dès aujourd’hui et voyez la différence qu’elles peuvent faire !
 
 ## Section FAQ
-1. **Puis-je animer du texte avec des mots au lieu de lettres ?**
-   - Oui, vous pouvez utiliser `AnimateTextType.ByWord` pour l'animation mot à mot.
-2. **Quelle est la configuration système requise pour Aspose.Slides ?**
-   - Nécessite .NET Framework 4.6.1 ou supérieur et un IDE compatible.
-3. **Comment résoudre les problèmes d’animation ?**
-   - Vérifiez la documentation de l'API, assurez-vous que les paramètres sont corrects et examinez les journaux d'erreurs.
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
-5. **Aspose.Slides peut-il fonctionner avec d’autres bibliothèques .NET ?**
-   - Oui, il s’intègre bien avec divers composants et bibliothèques .NET.
+
+**Puis-je animer du texte avec des mots au lieu de lettres ?**  
+Oui, vous pouvez utiliser `AnimateTextType.ByWord` pour l'animation mot à mot.
+
+**Quelle est la configuration système requise pour Aspose.Slides ?**  
+Nécessite .NET Framework 4.6.1 ou supérieur et un IDE compatible.
+
+**Comment résoudre les problèmes d’animation ?**  
+Vérifiez la documentation de l'API, assurez-vous que les paramètres sont corrects et examinez les journaux d'erreurs.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+
+**Aspose.Slides peut-il fonctionner avec d’autres bibliothèques .NET ?**  
+Oui, il s’intègre bien avec divers composants et bibliothèques .NET.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/net/).

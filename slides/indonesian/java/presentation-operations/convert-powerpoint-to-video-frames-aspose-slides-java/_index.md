@@ -124,16 +124,21 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke dalam bing
 - Jelajahi fungsionalitas Aspose.Slides tambahan seperti konversi PDF atau kloning slide.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka canggih yang dirancang untuk mengelola dan mengonversi presentasi PowerPoint dalam aplikasi Java.
-2. **Bagaimana cara mengatur bingkai per detik (FPS) untuk pembuatan video?**
-   - Mengatur `FPS` variabel ke frame rate yang Anda inginkan saat menginisialisasi `PresentationPlayer`.
-3. **Bisakah saya menggunakan fitur ini dengan versi JDK yang lebih lama?**
-   - Pastikan kompatibilitas dengan menggunakan versi yang mendukung JDK 16 atau lebih tinggi.
-4. **Apa manfaat mengonversi slide ke bingkai video?**
-   - Meningkatkan keterlibatan dan memungkinkan format media serbaguna di luar presentasi statis.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**
-   - Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan referensi API.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka canggih yang dirancang untuk mengelola dan mengonversi presentasi PowerPoint dalam aplikasi Java.
+
+**Bagaimana cara mengatur bingkai per detik (FPS) untuk pembuatan video?**  
+Mengatur `FPS` variabel ke frame rate yang Anda inginkan saat menginisialisasi `PresentationPlayer`.
+
+**Bisakah saya menggunakan fitur ini dengan versi JDK yang lebih lama?**  
+Pastikan kompatibilitas dengan menggunakan versi yang mendukung JDK 16 atau lebih tinggi.
+
+**Apa manfaat mengonversi slide ke bingkai video?**  
+Meningkatkan keterlibatan dan memungkinkan format media serbaguna di luar presentasi statis.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**  
+Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -158,16 +158,21 @@ Klaar om dit in de praktijk te brengen? Experimenteer met verschillende teksten 
 ## FAQ-sectie
 
 ### Veelgestelde vragen:
-1. **Hoe ga ik om met hoofdlettergevoeligheid bij het vervangen van tekst?**
-   - Aspose.Slides voert standaard een hoofdlettergevoelige zoekopdracht uit, maar u kunt de logica aanpassen zodat er geen onderscheid wordt gemaakt tussen hoofdletters en kleine letters.
-2. **Kan ik tekst in meerdere presentaties tegelijk vervangen?**
-   - Ja, u kunt in een lus over uw presentatiebestanden itereren en dezelfde logica toepassen.
-3. **Wat als mijn tijdelijke aanduiding deel uitmaakt van een ander woord?**
-   - Pas uw zoekcriteria aan of gebruik reguliere expressies voor nauwkeurigere matches.
-4. **Is er ondersteuning voor het vervangen van afbeeldingen in plaats van tekst?**
-   - Hoewel deze tutorial zich richt op tekst, biedt Aspose.Slides ook API's om afbeeldingen in presentaties te beheren en te vervangen.
-5. **Hoe ga ik om met dia's zonder tijdelijke aanduidingen?**
-   - Zorg ervoor dat uw logica controleert op het bestaan van tijdelijke aanduidingen voordat u vervangingen probeert toe te passen.
+
+**Hoe ga ik om met hoofdlettergevoeligheid bij het vervangen van tekst?**  
+Aspose.Slides voert standaard een hoofdlettergevoelige zoekopdracht uit, maar u kunt de logica aanpassen zodat er geen onderscheid wordt gemaakt tussen hoofdletters en kleine letters.
+
+**Kan ik tekst in meerdere presentaties tegelijk vervangen?**  
+Ja, u kunt in een lus over uw presentatiebestanden itereren en dezelfde logica toepassen.
+
+**Wat als mijn tijdelijke aanduiding deel uitmaakt van een ander woord?**  
+Pas uw zoekcriteria aan of gebruik reguliere expressies voor nauwkeurigere matches.
+
+**Is er ondersteuning voor het vervangen van afbeeldingen in plaats van tekst?**  
+Hoewel deze tutorial zich richt op tekst, biedt Aspose.Slides ook API's om afbeeldingen in presentaties te beheren en te vervangen.
+
+**Hoe ga ik om met dia's zonder tijdelijke aanduidingen?**  
+Zorg ervoor dat uw logica controleert op het bestaan van tijdelijke aanduidingen voordat u vervangingen probeert toe te passen.
 
 ## Bronnen
 

@@ -165,16 +165,20 @@ Ya aprendió a acceder a diapositivas específicas por índice usando Aspose.Sli
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el caso de uso principal para acceder a una diapositiva por índice?**
-   - Automatizar manipulaciones específicas de diapositivas y personalizar la navegación de la presentación.
-2. **¿Puedo acceder a las diapositivas de forma dinámica según las condiciones de tiempo de ejecución?**
-   - Sí, puedes determinar a qué diapositiva acceder utilizando lógica condicional en tu código.
-3. **¿Cómo manejo las excepciones al acceder a diapositivas inexistentes?**
-   - Utilice bloques try-catch para administrar `IndexOutOfBoundsException` graciosamente.
-4. **¿Es posible modificar una diapositiva una vez accedida mediante el índice?**
-   - ¡Por supuesto! Una vez que tengas un objeto ISlide, puedes actualizar su contenido según sea necesario.
-5. **¿Cuáles son algunos problemas comunes al configurar Aspose.Slides para Java?**
-   - Las dependencias incorrectas o las licencias faltantes a menudo provocan errores de tiempo de ejecución.
+**¿Cuál es el caso de uso principal para acceder a una diapositiva por índice?**  
+Automatizar manipulaciones específicas de diapositivas y personalizar la navegación de la presentación.
+
+**¿Puedo acceder a las diapositivas de forma dinámica según las condiciones de tiempo de ejecución?**  
+Sí, puedes determinar a qué diapositiva acceder utilizando lógica condicional en tu código.
+
+**¿Cómo manejo las excepciones al acceder a diapositivas inexistentes?**  
+Utilice bloques try-catch para administrar `IndexOutOfBoundsException` graciosamente.
+
+**¿Es posible modificar una diapositiva una vez accedida mediante el índice?**  
+¡Por supuesto! Una vez que tengas un objeto ISlide, puedes actualizar su contenido según sea necesario.
+
+**¿Cuáles son algunos problemas comunes al configurar Aspose.Slides para Java?**  
+Las dependencias incorrectas o las licencias faltantes a menudo provocan errores de tiempo de ejecución.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

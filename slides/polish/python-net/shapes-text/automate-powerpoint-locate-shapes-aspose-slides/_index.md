@@ -149,16 +149,21 @@ W tym samouczku nauczyłeś się, jak lokalizować kształty w prezentacjach Pow
 Aby lepiej poznać ofertę Aspose.Slides, rozważ zagłębienie się w bardziej zaawansowane funkcje lub integrację z innymi systemami, takimi jak bazy danych, w celu dynamicznej aktualizacji treści. Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie, aby zobaczyć korzyści z pierwszej ręki!
 
 ## Sekcja FAQ
-1. **Czy mogę używać tej funkcji w prezentacjach utworzonych w programie PowerPoint 2019?**
-   - Tak, Aspose.Slides obsługuje szeroką gamę wersji programu PowerPoint.
-2. **Co zrobić, gdy moja prezentacja ma wiele slajdów o podobnych kształtach?**
-   - Rozszerz swoją funkcję wyszukiwania, aby przeglądać wszystkie slajdy i zbierać pasujące kształty.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj przetwarzanie, przetwarzając tylko niezbędne slajdy i weź pod uwagę aktualizacje zbiorcze.
-4. **Czy można modyfikować tekst alternatywny kształtu?**
-   - Tak, możesz ustawić `shape.alternative_text = "NewText"` po zlokalizowaniu pożądanego kształtu.
-5. **Czy tę funkcję można zintegrować z innymi bibliotekami Pythona?**
-   - Oczywiście! Aspose.Slides dobrze współpracuje z bibliotekami do manipulacji danymi i obsługi plików, takimi jak Pandas lub OpenCV.
+
+**Czy mogę używać tej funkcji w prezentacjach utworzonych w programie PowerPoint 2019?**  
+Tak, Aspose.Slides obsługuje szeroką gamę wersji programu PowerPoint.
+
+**Co zrobić, gdy moja prezentacja ma wiele slajdów o podobnych kształtach?**  
+Rozszerz swoją funkcję wyszukiwania, aby przeglądać wszystkie slajdy i zbierać pasujące kształty.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj przetwarzanie, przetwarzając tylko niezbędne slajdy i weź pod uwagę aktualizacje zbiorcze.
+
+**Czy można modyfikować tekst alternatywny kształtu?**  
+Tak, możesz ustawić `shape.alternative_text = "NewText"` po zlokalizowaniu pożądanego kształtu.
+
+**Czy tę funkcję można zintegrować z innymi bibliotekami Pythona?**  
+Oczywiście! Aspose.Slides dobrze współpracuje z bibliotekami do manipulacji danymi i obsługi plików, takimi jak Pandas lub OpenCV.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

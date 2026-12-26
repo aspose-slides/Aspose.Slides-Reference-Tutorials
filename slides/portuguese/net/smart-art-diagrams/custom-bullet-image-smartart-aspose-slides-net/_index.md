@@ -137,20 +137,20 @@ Seguindo este guia, você personalizou com sucesso um nó SmartArt com uma image
 
 ## Seção de perguntas frequentes
 
-1. **Como posso alterar o tamanho da imagem do marcador?**
-   - Ajuste o `Stretch` modo para ajustar tamanhos diferentes ou redimensionar manualmente as imagens antes de adicioná-las.
+**Como posso alterar o tamanho da imagem do marcador?**  
+Ajuste o `Stretch` modo para ajustar tamanhos diferentes ou redimensionar manualmente as imagens antes de adicioná-las.
 
-2. **Quais formatos de arquivo são suportados para marcadores personalizados?**
-   - Formatos comuns como JPEG, PNG e BMP são suportados; garanta a compatibilidade convertendo os arquivos conforme necessário.
+**Quais formatos de arquivo são suportados para marcadores personalizados?**  
+Formatos comuns como JPEG, PNG e BMP são suportados; garanta a compatibilidade convertendo os arquivos conforme necessário.
 
-3. **Posso aplicar essa personalização a todos os nós em um gráfico SmartArt?**
-   - Sim, itere através de `smart.AllNodes` e aplique configurações semelhantes a cada nó.
+**Posso aplicar essa personalização a todos os nós em um gráfico SmartArt?**  
+Sim, itere através de `smart.AllNodes` e aplique configurações semelhantes a cada nó.
 
-4. **O que devo fazer se minha imagem não carregar?**
-   - Verifique se o caminho do arquivo está correto e certifique-se de que a imagem existe naquele local.
+**O que devo fazer se minha imagem não carregar?**  
+Verifique se o caminho do arquivo está correto e certifique-se de que a imagem existe naquele local.
 
-5. **Como posso personalizar ainda mais meus gráficos SmartArt?**
-   - Explore outras propriedades de `ISmartArt` e `ISmartArtNode` para ajustar cores, estilos e muito mais.
+**Como posso personalizar ainda mais meus gráficos SmartArt?**  
+Explore outras propriedades de `ISmartArt` e `ISmartArtNode` para ajustar cores, estilos e muito mais.
 
 ## Recursos
 

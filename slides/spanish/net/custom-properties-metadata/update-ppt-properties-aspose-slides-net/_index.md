@@ -117,16 +117,21 @@ Actualizar las propiedades de una presentación con Aspose.Slides para .NET pued
 - Integre esta funcionalidad en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo actualizar las propiedades de un archivo PPTX sin guardarlo?**
-   - Las propiedades se actualizan en la memoria, pero los cambios deben guardarse para que persistan.
-2. **¿Existe un límite en la cantidad de presentaciones que puedo procesar a la vez?**
-   - El límite depende de los recursos del sistema y del diseño de la aplicación.
-3. **¿Qué sucede si el archivo de presentación está abierto durante el procesamiento?**
-   - El acceso fallará; asegúrese de que los archivos estén cerrados antes de actualizar las propiedades.
-4. **¿Cómo manejo los errores en las operaciones de Aspose.Slides?**
-   - Utilice bloques try-catch para gestionar excepciones de manera efectiva.
-5. **¿Puedo utilizar esta función con presentaciones creadas por otro software?**
-   - Sí, Aspose.Slides admite archivos PPTX de varias fuentes.
+
+**¿Puedo actualizar las propiedades de un archivo PPTX sin guardarlo?**  
+Las propiedades se actualizan en la memoria, pero los cambios deben guardarse para que persistan.
+
+**¿Existe un límite en la cantidad de presentaciones que puedo procesar a la vez?**  
+El límite depende de los recursos del sistema y del diseño de la aplicación.
+
+**¿Qué sucede si el archivo de presentación está abierto durante el procesamiento?**  
+El acceso fallará; asegúrese de que los archivos estén cerrados antes de actualizar las propiedades.
+
+**¿Cómo manejo los errores en las operaciones de Aspose.Slides?**  
+Utilice bloques try-catch para gestionar excepciones de manera efectiva.
+
+**¿Puedo utilizar esta función con presentaciones creadas por otro software?**  
+Sí, Aspose.Slides admite archivos PPTX de varias fuentes.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

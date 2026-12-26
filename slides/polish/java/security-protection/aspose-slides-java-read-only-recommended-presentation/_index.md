@@ -130,16 +130,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawić prezent
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swojej następnej prezentacji i zobacz różnicę!
 
 ## Sekcja FAQ
-1. **Co oznacza „Zalecane tylko do odczytu”?**
-   - Oznacza prezentację jako „tylko do odczytu”, zniechęcając do edycji, jednocześnie umożliwiając dostęp do niej w celu przeglądania.
-2. **Czy nadal mogę edytować prezentację przeznaczoną tylko do odczytu?**
-   - Tak, ale pełni funkcję sygnału wizualnego, mającego zniechęcić do niezamierzonych modyfikacji.
-3. **Jak zintegrować Aspose.Slides z innymi systemami?**
-   - Zapoznaj się z dokumentacją Aspose dotyczącą interfejsów API i przewodnikami integracyjnymi dostosowanymi do Twoich potrzeb.
-4. **Co zrobić, jeśli wystąpią problemy z zależnościami?**
-   - Sprawdź dokładnie pliki konfiguracji kompilacji (Maven/Gradle) pod kątem poprawności wpisów.
-5. **Czy korzystanie z tej funkcji wiąże się z pewnymi problemami dotyczącymi wydajności?**
-   - Tak, zarządzaj zasobami efektywnie, pozbywając się prezentacji natychmiast po ich wykorzystaniu.
+
+**Co oznacza „Zalecane tylko do odczytu”?**  
+Oznacza prezentację jako „tylko do odczytu”, zniechęcając do edycji, jednocześnie umożliwiając dostęp do niej w celu przeglądania.
+
+**Czy nadal mogę edytować prezentację przeznaczoną tylko do odczytu?**  
+Tak, ale pełni funkcję sygnału wizualnego, mającego zniechęcić do niezamierzonych modyfikacji.
+
+**Jak zintegrować Aspose.Slides z innymi systemami?**  
+Zapoznaj się z dokumentacją Aspose dotyczącą interfejsów API i przewodnikami integracyjnymi dostosowanymi do Twoich potrzeb.
+
+**Co zrobić, jeśli wystąpią problemy z zależnościami?**  
+Sprawdź dokładnie pliki konfiguracji kompilacji (Maven/Gradle) pod kątem poprawności wpisów.
+
+**Czy korzystanie z tej funkcji wiąże się z pewnymi problemami dotyczącymi wydajności?**  
+Tak, zarządzaj zasobami efektywnie, pozbywając się prezentacji natychmiast po ich wykorzystaniu.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

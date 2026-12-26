@@ -91,16 +91,22 @@ Anda telah menguasai cara membuat dan memformat bagan dengan presisi menggunakan
 - Jelajahi opsi pemformatan tambahan yang tersedia di Aspose.Slides.
 Siap untuk mencobanya? Terapkan teknik ini dalam presentasi Anda berikutnya dan saksikan data Anda menjadi nyata!
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan perintah: `pip install aspose.slides`.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk fungsionalitas yang diperluas.
-3. **Jenis grafik apa yang didukung?**
-   - Berbagai jenis termasuk garis, batang, pai, dan banyak lagi.
-4. **Bagaimana cara memformat angka dalam bagan saya?**
-   - Gunakan `number_format_of_values` atribut untuk mengatur presisi.
-5. **Apakah Aspose.Slides cocok untuk presentasi besar?**
-   - Ya, ini dirancang untuk efisiensi bahkan dengan data yang luas.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan perintah: `pip install aspose.slides`.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk fungsionalitas yang diperluas.
+
+**Jenis grafik apa yang didukung?**  
+Berbagai jenis termasuk garis, batang, pai, dan banyak lagi.
+
+**Bagaimana cara memformat angka dalam bagan saya?**  
+Gunakan `number_format_of_values` atribut untuk mengatur presisi.
+
+**Apakah Aspose.Slides cocok untuk presentasi besar?**  
+Ya, ini dirancang untuk efisiensi bahkan dengan data yang luas.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)
 - [Unduh](https://releases.aspose.com/slides/python-net/)

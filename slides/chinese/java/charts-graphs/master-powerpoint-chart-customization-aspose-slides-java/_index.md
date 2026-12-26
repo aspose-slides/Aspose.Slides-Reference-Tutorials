@@ -154,16 +154,22 @@ try {
 探索更多图表类型和高级功能 [Aspose.Slides 文档](https://reference。aspose.com/slides/java/).
 准备好尝试了吗？立即在您的项目中实施这些解决方案！
 ## 常见问题解答部分
-1. **使用 Aspose.Slides 与 Java 的先决条件是什么？**
-   - 可运行的 Java 开发环境和 Maven 或 Gradle 设置。
-2. **如何在数据点周围添加自定义形状？**
-   - 使用条件逻辑根据数据值确定何时何地放置形状。
-3. **我可以使用 Aspose.Slides 自定义其他图表类型吗？**
-   - 是的，探索各种 `ChartType` 满足不同演示需求的选项。
-4. **如果我的图表看起来不符合预期怎么办？**
-   - 使用以下方法验证布局 `chart.validateChartLayout()` 来解决问题。
-5. **如何有效地管理大型演示文稿？**
-   - 在创建图表之前，请妥善处理对象并考虑优化数据。
+
+**使用 Aspose.Slides 与 Java 的先决条件是什么？**  
+可运行的 Java 开发环境和 Maven 或 Gradle 设置。
+
+**如何在数据点周围添加自定义形状？**  
+使用条件逻辑根据数据值确定何时何地放置形状。
+
+**我可以使用 Aspose.Slides 自定义其他图表类型吗？**  
+是的，探索各种 `ChartType` 满足不同演示需求的选项。
+
+**如果我的图表看起来不符合预期怎么办？**  
+使用以下方法验证布局 `chart.validateChartLayout()` 来解决问题。
+
+**如何有效地管理大型演示文稿？**  
+在创建图表之前，请妥善处理对象并考虑优化数据。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

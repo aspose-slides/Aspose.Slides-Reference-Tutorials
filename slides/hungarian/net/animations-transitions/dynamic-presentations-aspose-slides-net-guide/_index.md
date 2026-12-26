@@ -181,20 +181,20 @@ Készen állsz lebilincselő diavetítések készítésére? Kezdd el alkalmazni
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides-ban?**
-   - Optimalizálja a memóriahasználatot a felesleges objektumok eltávolításával és a klónok számának lehetőség szerinti csökkentésével.
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides-ban?**  
+Optimalizálja a memóriahasználatot a felesleges objektumok eltávolításával és a klónok számának lehetőség szerinti csökkentésével.
 
-2. **Használhatok egyéni időzítéseket a diaátmenetekhez?**
-   - Igen, beállítással `UseTimings` hamis értékre állítva manuálisan szabályozhatja az átmeneti időtartamokat.
+**Használhatok egyéni időzítéseket a diaátmenetekhez?**  
+Igen, beállítással `UseTimings` hamis értékre állítva manuálisan szabályozhatja az átmeneti időtartamokat.
 
-3. **Lehetséges a toll színeinek dinamikus megváltoztatása prezentáció közben?**
-   - Módosítsa a `PenColor` tulajdonságot a diák mentése vagy szükség szerinti megjelenítése előtt.
+**Lehetséges a toll színeinek dinamikus megváltoztatása prezentáció közben?**  
+Módosítsa a `PenColor` tulajdonságot a diák mentése vagy szükség szerinti megjelenítése előtt.
 
-4. **Mi van, ha a prezentációkat nem PPTX formátumban kell mentenem?**
-   - Az Aspose.Slides több formátumot is támogat; használja a megfelelőt `SaveFormat` felsorolási érték.
+**Mi van, ha a prezentációkat nem PPTX formátumban kell mentenem?**  
+Az Aspose.Slides több formátumot is támogat; használja a megfelelőt `SaveFormat` felsorolási érték.
 
-5. **Hogyan szerezhetek ideiglenes engedélyt hosszabbított értékelésre?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
+**Hogyan szerezhetek ideiglenes engedélyt hosszabbított értékelésre?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
 
 ## Erőforrás
 

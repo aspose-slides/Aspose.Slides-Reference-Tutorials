@@ -120,16 +120,21 @@ Zastosowanie efektu cienia wewnętrznego za pomocą Aspose.Slides dla Pythona mo
 Aby lepiej poznać możliwości Aspose.Slides, warto poeksperymentować z innymi efektami i funkcjami dostępnymi w bibliotece.
 
 ## Sekcja FAQ
-1. **Czy mogę zastosować wiele efektów do jednej ramki tekstowej?**
-   - Tak, Aspose.Slides umożliwia jednoczesne stosowanie różnych efektów w celu ulepszenia walorów wizualnych prezentacji.
-2. **Jak mogę indywidualnie dostosować komponenty koloru cienia?**
-   - Modyfikuj `shadow_color` atrybuty (np. `.r`, `.g`, `.b`) bezpośrednio w celu precyzyjnej kontroli koloru.
-3. **Czy można zastosować te efekty zbiorczo na wszystkich slajdach?**
-   - Tak, można iterować kolekcje slajdów i stosować efekty w razie potrzeby programowo.
-4. **Co się stanie, jeśli instalacja Aspose.Slides się nie powiedzie?**
-   - Sprawdź ustawienia środowiska Python i upewnij się, że są one zgodne z instalowaną wersją biblioteki.
-5. **W jaki sposób mogę przyczynić się do udoskonalenia Aspose.Slides lub zasugerować jakieś ulepszenia?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby podzielić się opiniami i sugestiami.
+
+**Czy mogę zastosować wiele efektów do jednej ramki tekstowej?**  
+Tak, Aspose.Slides umożliwia jednoczesne stosowanie różnych efektów w celu ulepszenia walorów wizualnych prezentacji.
+
+**Jak mogę indywidualnie dostosować komponenty koloru cienia?**  
+Modyfikuj `shadow_color` atrybuty (np. `.r`, `.g`, `.b`) bezpośrednio w celu precyzyjnej kontroli koloru.
+
+**Czy można zastosować te efekty zbiorczo na wszystkich slajdach?**  
+Tak, można iterować kolekcje slajdów i stosować efekty w razie potrzeby programowo.
+
+**Co się stanie, jeśli instalacja Aspose.Slides się nie powiedzie?**  
+Sprawdź ustawienia środowiska Python i upewnij się, że są one zgodne z instalowaną wersją biblioteki.
+
+**W jaki sposób mogę przyczynić się do udoskonalenia Aspose.Slides lub zasugerować jakieś ulepszenia?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby podzielić się opiniami i sugestiami.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

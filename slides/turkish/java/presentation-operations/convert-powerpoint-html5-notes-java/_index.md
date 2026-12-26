@@ -165,20 +165,20 @@ Bu çözümü bugün uygulamaya çalışın ve sunum içeriğiniz için yeni ola
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine, dönüştürmelerine ve yönetmelerine olanak tanıyan bir kütüphane.
+**Aspose.Slides nedir?**  
+Geliştiricilerin PowerPoint dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine, dönüştürmelerine ve yönetmelerine olanak tanıyan bir kütüphane.
 
-2. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
 
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Try-finally bloklarını kullanarak kaynakları doğru şekilde kullanın ve bellek kullanımını optimize edin.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Try-finally bloklarını kullanarak kaynakları doğru şekilde kullanın ve bellek kullanımını optimize edin.
 
-4. **PPTX'i HTML5'e dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış yapılandırılmış yollar veya yanlış düzen seçenekleri sorunlara neden olabilir. Tüm ayarların doğru şekilde tanımlandığından emin olun.
+**PPTX'i HTML5'e dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış yapılandırılmış yollar veya yanlış düzen seçenekleri sorunlara neden olabilir. Tüm ayarların doğru şekilde tanımlandığından emin olun.
 
-5. **Aspose.Slides diğer Java framework'leriyle uyumlu mu?**
-   - Evet, sorunsuz geliştirme iş akışları için Spring ve Maven gibi popüler çerçevelerle iyi bir şekilde entegre olur.
+**Aspose.Slides diğer Java framework'leriyle uyumlu mu?**  
+Evet, sorunsuz geliştirme iş akışları için Spring ve Maven gibi popüler çerçevelerle iyi bir şekilde entegre olur.
 
 ## Kaynaklar
 

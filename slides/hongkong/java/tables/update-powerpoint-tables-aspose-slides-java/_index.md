@@ -155,20 +155,20 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ## 常見問題部分
 
-1. **如何處理投影片上的多個表格？**
-   - 遍歷所示的所有形狀，根據需要處理每個表。
+**如何處理投影片上的多個表格？**  
+遍歷所示的所有形狀，根據需要處理每個表。
 
-2. **Aspose.Slides 可以更新簡報中的圖表嗎？**
-   - 是的，Aspose.Slides 支援以程式設計方式更新圖表資料。
+**Aspose.Slides 可以更新簡報中的圖表嗎？**  
+是的，Aspose.Slides 支援以程式設計方式更新圖表資料。
 
-3. **是否可以使用 Aspose.Slides 合併兩個 PowerPoint 檔案？**
-   - 絕對地！您可以將投影片從一個簡報附加到另一個簡報。
+**是否可以使用 Aspose.Slides 合併兩個 PowerPoint 檔案？**  
+絕對地！您可以將投影片從一個簡報附加到另一個簡報。
 
-4. **如果在使用 Aspose.Slides 時遇到資源洩漏怎麼辦？**
-   - 確保關閉所有 `Presentation` 使用後的對象透過調用 `dispose()` 方法。
+**如果在使用 Aspose.Slides 時遇到資源洩漏怎麼辦？**  
+確保關閉所有 `Presentation` 使用後的對象透過調用 `dispose()` 方法。
 
-5. **在哪裡可以找到更多使用 Java 處理 PowerPoint 表格的範例？**
-   - 查看 [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
+**在哪裡可以找到更多使用 Java 處理 PowerPoint 表格的範例？**  
+查看 [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
 
 ## 資源
 

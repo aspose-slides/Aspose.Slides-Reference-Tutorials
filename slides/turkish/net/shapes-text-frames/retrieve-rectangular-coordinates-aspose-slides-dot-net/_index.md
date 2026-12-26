@@ -108,16 +108,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki parag
 Sonraki adımlar arasında Aspose.Slides'ın şekilleri düzenleme veya daha iyi iş akışı otomasyonu için bulut depolama çözümleriyle entegrasyon gibi diğer özelliklerini keşfetmek yer alabilir.
 
 ## SSS Bölümü
-1. **Paragraf koordinatlarını almanın birincil kullanım durumu nedir?**
-   - Otomatik PowerPoint oluşturma ve özelleştirmede hassas metin yerleşimini elde etmek.
-2. **Bu özellik Aspose.Slides'ın eski sürümleriyle kullanılabilir mi?**
-   - Bu eğitimde 21.10 veya üzeri sürüm kullanılmaktadır; daha önceki bir sürüm kullanıyorsanız uyumluluğu kontrol edin.
-3. **Tek bir şekil içerisinde birden fazla paragrafı nasıl işlerim?**
-   - Üzerinde yineleme yapın `textFrame.Paragraphs` toplama ve uygulama `GetRect()` Her paragrafa bir yöntem.
-4. **Metin koordinatlarım doğru değilse ne yapmalıyım?**
-   - Slayt dizininizin, şekil dizinlerinizin ve paragraf erişim yöntemlerinizin doğru şekilde uygulandığını doğrulayın.
-5. **Paragraf koordinatlarını alırken herhangi bir sınırlama var mı?**
-   - Sunumunuzun bozulmadığından ve tüm slaytların metin çerçeveleriyle birlikte beklenen şekilleri içerdiğinden emin olun.
+
+**Paragraf koordinatlarını almanın birincil kullanım durumu nedir?**  
+Otomatik PowerPoint oluşturma ve özelleştirmede hassas metin yerleşimini elde etmek.
+
+**Bu özellik Aspose.Slides'ın eski sürümleriyle kullanılabilir mi?**  
+Bu eğitimde 21.10 veya üzeri sürüm kullanılmaktadır; daha önceki bir sürüm kullanıyorsanız uyumluluğu kontrol edin.
+
+**Tek bir şekil içerisinde birden fazla paragrafı nasıl işlerim?**  
+Üzerinde yineleme yapın `textFrame.Paragraphs` toplama ve uygulama `GetRect()` Her paragrafa bir yöntem.
+
+**Metin koordinatlarım doğru değilse ne yapmalıyım?**  
+Slayt dizininizin, şekil dizinlerinizin ve paragraf erişim yöntemlerinizin doğru şekilde uygulandığını doğrulayın.
+
+**Paragraf koordinatlarını alırken herhangi bir sınırlama var mı?**  
+Sunumunuzun bozulmadığından ve tüm slaytların metin çerçeveleriyle birlikte beklenen şekilleri içerdiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

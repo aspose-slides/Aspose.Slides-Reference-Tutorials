@@ -146,20 +146,20 @@ Aby jeszcze bardziej udoskonalić implementację, zapoznaj się z dodatkowymi op
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka umożliwiająca manipulowanie plikami PowerPoint i ich konwersję w aplikacjach Java.
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka umożliwiająca manipulowanie plikami PowerPoint i ich konwersję w aplikacjach Java.
 
-2. **Jak sprawić, by mój eksportowany plik HTML był responsywny?**
-   - Poprzez ustawienie `setSvgResponsiveLayout(true)` w twoim `HtmlOptions` obiekt, zapewniając, że elementy SVG dostosowują się do różnych urządzeń.
+**Jak sprawić, by mój eksportowany plik HTML był responsywny?**  
+Poprzez ustawienie `setSvgResponsiveLayout(true)` w twoim `HtmlOptions` obiekt, zapewniając, że elementy SVG dostosowują się do różnych urządzeń.
 
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję zapewniającą dostęp do pełnego zakresu funkcji.
 
-4. **Jaki jest najlepszy sposób zarządzania zasobami w Javie podczas korzystania z Aspose.Slides?**
-   - Zawsze pozbywaj się `Presentation` obiektów po użyciu w celu zwolnienia zasobów systemowych.
+**Jaki jest najlepszy sposób zarządzania zasobami w Javie podczas korzystania z Aspose.Slides?**  
+Zawsze pozbywaj się `Presentation` obiektów po użyciu w celu zwolnienia zasobów systemowych.
 
-5. **Jak skutecznie prowadzić duże prezentacje?**
-   - Zoptymalizuj pliki multimedialne, rozważ podzielenie ich na kilka plików HTML i wykorzystaj efektywne metody zarządzania pamięcią.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Zoptymalizuj pliki multimedialne, rozważ podzielenie ich na kilka plików HTML i wykorzystaj efektywne metody zarządzania pamięcią.
 
 ## Zasoby
 

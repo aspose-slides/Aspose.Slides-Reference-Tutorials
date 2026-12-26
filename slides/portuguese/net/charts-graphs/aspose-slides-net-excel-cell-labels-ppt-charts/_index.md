@@ -127,16 +127,21 @@ Ao integrar o Aspose.Slides para .NET, você pode criar apresentações dinâmic
 Como próximo passo, considere explorar outros tipos de gráficos e funcionalidades no Aspose.Slides para aprimorar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **Como posso vincular várias células da pasta de trabalho de uma só vez?**
-   - Você pode percorrer as células e atribuir valores sequencialmente usando uma lógica semelhante à mostrada acima.
-2. **Posso usar esse recurso com diferentes tipos de gráficos?**
-   - Sim, o processo é semelhante para outros tipos de gráficos suportados pelo Aspose.Slides.
-3. **Quais são os requisitos do sistema para executar este código?**
-   - Certifique-se de ter o .NET e um IDE compatível instalado na sua máquina.
-4. **Existe um limite para quantos pontos de dados posso rotular nas células da pasta de trabalho?**
-   - Não há limite explícito, mas o desempenho pode cair com conjuntos de dados muito grandes.
-5. **Como soluciono problemas com a renderização de gráficos?**
-   - Verifique a integridade dos seus arquivos de entrada e garanta que todos os caminhos estejam especificados corretamente.
+
+**Como posso vincular várias células da pasta de trabalho de uma só vez?**  
+Você pode percorrer as células e atribuir valores sequencialmente usando uma lógica semelhante à mostrada acima.
+
+**Posso usar esse recurso com diferentes tipos de gráficos?**  
+Sim, o processo é semelhante para outros tipos de gráficos suportados pelo Aspose.Slides.
+
+**Quais são os requisitos do sistema para executar este código?**  
+Certifique-se de ter o .NET e um IDE compatível instalado na sua máquina.
+
+**Existe um limite para quantos pontos de dados posso rotular nas células da pasta de trabalho?**  
+Não há limite explícito, mas o desempenho pode cair com conjuntos de dados muito grandes.
+
+**Como soluciono problemas com a renderização de gráficos?**  
+Verifique a integridade dos seus arquivos de entrada e garanta que todos os caminhos estejam especificados corretamente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

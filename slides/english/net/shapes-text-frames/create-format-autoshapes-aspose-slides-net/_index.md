@@ -162,20 +162,20 @@ In this tutorial, we explored how to create and format AutoShapes in PowerPoint 
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A library that allows developers to create, edit, and convert PowerPoint presentations programmatically in .NET applications.
+**What is Aspose.Slides for .NET?**  
+A library that allows developers to create, edit, and convert PowerPoint presentations programmatically in .NET applications.
 
-2. **How do I install Aspose.Slides for .NET?**
-   - You can install it using the NuGet package manager or CLI commands as described above.
+**How do I install Aspose.Slides for .NET?**  
+You can install it using the NuGet package manager or CLI commands as described above.
 
-3. **Can I use Aspose.Slides without a license?**
-   - Yes, but with limitations. A temporary or permanent license is recommended for full functionality.
+**Can I use Aspose.Slides without a license?**  
+Yes, but with limitations. A temporary or permanent license is recommended for full functionality.
 
-4. **Where can I find more examples of Aspose.Slides usage?**
-   - Check the [official documentation](https://reference.aspose.com/slides/net/) and forums for various use cases and code samples.
+**Where can I find more examples of Aspose.Slides usage?**  
+Check the [official documentation](https://reference.aspose.com/slides/net/) and forums for various use cases and code samples.
 
-5. **What kind of support is available if I encounter issues?**
-   - You can seek help on the [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
+**What kind of support is available if I encounter issues?**  
+You can seek help on the [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
 
 ## Resources
 

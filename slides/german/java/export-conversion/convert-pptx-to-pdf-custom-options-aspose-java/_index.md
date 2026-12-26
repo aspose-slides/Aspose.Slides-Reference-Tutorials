@@ -154,20 +154,21 @@ In dieser Anleitung erfahren Sie, wie Sie PPTX-Dateien mit Aspose.Slides für Ja
 Bereit, es selbst auszuprobieren? Laden Sie zunächst die Bibliothek herunter und richten Sie Ihr Projekt wie oben beschrieben ein!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides für Java verwendet?**
-   - Mit Aspose.Slides für Java können Entwickler PowerPoint-Präsentationen in Java-Anwendungen erstellen, ändern, konvertieren und bearbeiten, ohne dass Microsoft Office erforderlich ist.
 
-2. **Wie passe ich die JPEG-Qualität während der Konvertierung an?**
-   - Verwenden `pdfOptions.setJpegQuality((byte) desiredQuality);` Wo `desiredQuality` ist ein Bytewert, der Ihre bevorzugte Qualitätsstufe (0-100) darstellt.
+**Wofür wird Aspose.Slides für Java verwendet?**  
+Mit Aspose.Slides für Java können Entwickler PowerPoint-Präsentationen in Java-Anwendungen erstellen, ändern, konvertieren und bearbeiten, ohne dass Microsoft Office erforderlich ist.
 
-3. **Kann ich mit Aspose.Slides für Java andere Formate in PDF konvertieren?**
-   - Obwohl Aspose.Slides in erster Linie auf PowerPoint-Dateien ausgerichtet ist, unterstützt es auch die Konvertierung von anderen Präsentationsformaten wie ODP und PPSX in PDF.
+**Wie passe ich die JPEG-Qualität während der Konvertierung an?**  
+Verwenden `pdfOptions.setJpegQuality((byte) desiredQuality);` Wo `desiredQuality` ist ein Bytewert, der Ihre bevorzugte Qualitätsstufe (0-100) darstellt.
 
-4. **Gibt es eine Möglichkeit, bestimmte Konformitätsstufen für die PDF-Ausgabe festzulegen?**
-   - Ja, verwenden `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Wo `PDF_VERSION` ist eine der verfügbaren PdfCompliance-Konstanten.
+**Kann ich mit Aspose.Slides für Java andere Formate in PDF konvertieren?**  
+Obwohl Aspose.Slides in erster Linie auf PowerPoint-Dateien ausgerichtet ist, unterstützt es auch die Konvertierung von anderen Präsentationsformaten wie ODP und PPSX in PDF.
 
-5. **Was ist, wenn meine konvertierte PDF-Datei ein Bewertungswasserzeichen enthält?**
-   - Stellen Sie sicher, dass Sie Ihrer Anwendung gemäß der Lizenzdokumentation von Aspose eine gültige Lizenz zugewiesen haben.
+**Gibt es eine Möglichkeit, bestimmte Konformitätsstufen für die PDF-Ausgabe festzulegen?**  
+Ja, verwenden `pdfOptions.setCompliance(PdfCompliance.PDF_VERSION);` Wo `PDF_VERSION` ist eine der verfügbaren PdfCompliance-Konstanten.
+
+**Was ist, wenn meine konvertierte PDF-Datei ein Bewertungswasserzeichen enthält?**  
+Stellen Sie sicher, dass Sie Ihrer Anwendung gemäß der Lizenzdokumentation von Aspose eine gültige Lizenz zugewiesen haben.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)

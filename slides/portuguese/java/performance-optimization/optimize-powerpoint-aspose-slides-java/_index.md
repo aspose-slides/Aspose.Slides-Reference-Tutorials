@@ -148,16 +148,21 @@ Agora, você já deve estar bem equipado para otimizar apresentações do PowerP
 Como próximo passo, explore funcionalidades adicionais do Aspose.Slides, como conversão de slides ou recursos avançados de edição. Pronto para experimentar? Implemente essas soluções hoje mesmo e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides Java?**
-   - Ele é usado para gerenciar apresentações do PowerPoint programaticamente, permitindo tarefas como remover slides não utilizados.
-2. **Como começar a usar o Aspose.Slides para Java?**
-   - Comece adicionando a biblioteca como uma dependência no seu projeto e siga as etapas de configuração descritas acima.
-3. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito ou obter uma licença temporária para avaliar seus recursos.
-4. **Quais são alguns problemas comuns ao remover slides não utilizados?**
-   - Garanta os caminhos de arquivo corretos e as versões do JDK compatíveis. Descarte `Presentation` objetos para evitar vazamentos de memória.
-5. **Como a remoção de slides não utilizados melhora o desempenho?**
-   - Ele reduz o tamanho do arquivo, acelera o tempo de carregamento e melhora a eficiência geral da apresentação.
+
+**Para que é usado o Aspose.Slides Java?**  
+Ele é usado para gerenciar apresentações do PowerPoint programaticamente, permitindo tarefas como remover slides não utilizados.
+
+**Como começar a usar o Aspose.Slides para Java?**  
+Comece adicionando a biblioteca como uma dependência no seu projeto e siga as etapas de configuração descritas acima.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para avaliar seus recursos.
+
+**Quais são alguns problemas comuns ao remover slides não utilizados?**  
+Garanta os caminhos de arquivo corretos e as versões do JDK compatíveis. Descarte `Presentation` objetos para evitar vazamentos de memória.
+
+**Como a remoção de slides não utilizados melhora o desempenho?**  
+Ele reduz o tamanho do arquivo, acelera o tempo de carregamento e melhora a eficiência geral da apresentação.
 
 ## Recursos
 - [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)

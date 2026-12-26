@@ -159,20 +159,20 @@ Chúng tôi khuyến khích bạn thử nghiệm các kỹ thuật này và khá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ cung cấp khả năng thao tác toàn diện các bài thuyết trình PowerPoint bằng Java.
-   
-2. **Làm thế nào để cài đặt Aspose.Slides cho dự án của tôi?**
-   - Sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web Aspose.
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ cung cấp khả năng thao tác toàn diện các bài thuyết trình PowerPoint bằng Java.
 
-3. **Tôi có thể làm gì với dữ liệu kiểu văn bản hiệu quả?**
-   - Tùy chỉnh và định dạng slide thuyết trình của bạn theo chương trình để phù hợp với nhu cầu cụ thể.
+**Làm thế nào để cài đặt Aspose.Slides cho dự án của tôi?**  
+Sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web Aspose.
 
-4. **Có mất phí khi sử dụng Aspose.Slides không?**
-   - Có bản dùng thử miễn phí; để tiếp tục sử dụng, hãy cân nhắc mua hoặc xin giấy phép tạm thời.
+**Tôi có thể làm gì với dữ liệu kiểu văn bản hiệu quả?**  
+Tùy chỉnh và định dạng slide thuyết trình của bạn theo chương trình để phù hợp với nhu cầu cụ thể.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình?**
-   - Loại bỏ các đối tượng Presentation ngay lập tức và quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+**Có mất phí khi sử dụng Aspose.Slides không?**  
+Có bản dùng thử miễn phí; để tiếp tục sử dụng, hãy cân nhắc mua hoặc xin giấy phép tạm thời.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình?**  
+Loại bỏ các đối tượng Presentation ngay lập tức và quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
 ## Tài nguyên
 

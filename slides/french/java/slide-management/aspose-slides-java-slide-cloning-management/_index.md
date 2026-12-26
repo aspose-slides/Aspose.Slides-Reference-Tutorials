@@ -159,16 +159,21 @@ Félicitations, vous maîtrisez le clonage de diapositives et la gestion de pré
 Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'intégrer ces solutions à vos projets !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour Java ?**
-   - C'est une bibliothèque permettant de gérer des présentations PowerPoint par programmation.
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Éliminez les objets de manière appropriée et effectuez les opérations par lots.
-3. **Puis-je cloner des diapositives entre différents formats ?**
-   - Oui, Aspose.Slides prend en charge différents formats de présentation.
-4. **Quels sont les problèmes courants lors du clonage de lames ?**
-   - Assurez-vous que les chemins sont corrects et que les présentations sont accessibles.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides pour Java ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides et des exemples complets.
+
+**À quoi sert Aspose.Slides pour Java ?**  
+C'est une bibliothèque permettant de gérer des présentations PowerPoint par programmation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Éliminez les objets de manière appropriée et effectuez les opérations par lots.
+
+**Puis-je cloner des diapositives entre différents formats ?**  
+Oui, Aspose.Slides prend en charge différents formats de présentation.
+
+**Quels sont les problèmes courants lors du clonage de lames ?**  
+Assurez-vous que les chemins sont corrects et que les présentations sont accessibles.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides pour Java ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides et des exemples complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

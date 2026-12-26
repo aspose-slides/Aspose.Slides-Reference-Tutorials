@@ -119,16 +119,21 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz PowerPoint fájloka
 Készen állsz a konverziós folyamat megkezdésére? Próbáld ki ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan oldjam meg a hibát, ha a fájlelérési utak helytelenek?**
-   - Győződjön meg arról, hogy a könyvtárak léteznek, és az érthetőség kedvéért abszolút elérési utakat használjon.
-2. **Konvertálhatok egyszerre több PPT fájlt az Aspose.Slides segítségével?**
-   - Igen, a fájlnevek listájának végigmérésén és az egyes fájlokra történő konvertálási folyamat alkalmazásával.
-3. **Van-e korlátozás a konvertálható prezentációk méretére vonatkozóan?**
-   - Az Aspose.Slides jól kezeli a nagy fájlokat; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
-4. **Milyen XPS-en kívüli formátumokba konvertálhatok PPT-ket az Aspose.Slides segítségével?**
-   - PDF-be, képformátumokba (JPEG, PNG) és egyebekbe is exportálhat.
-5. **Hol találom az Aspose.Slides haladó funkcióit?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) a további funkciókkal kapcsolatos átfogó útmutatókért.
+
+**Hogyan oldjam meg a hibát, ha a fájlelérési utak helytelenek?**  
+Győződjön meg arról, hogy a könyvtárak léteznek, és az érthetőség kedvéért abszolút elérési utakat használjon.
+
+**Konvertálhatok egyszerre több PPT fájlt az Aspose.Slides segítségével?**  
+Igen, a fájlnevek listájának végigmérésén és az egyes fájlokra történő konvertálási folyamat alkalmazásával.
+
+**Van-e korlátozás a konvertálható prezentációk méretére vonatkozóan?**  
+Az Aspose.Slides jól kezeli a nagy fájlokat; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
+
+**Milyen XPS-en kívüli formátumokba konvertálhatok PPT-ket az Aspose.Slides segítségével?**  
+PDF-be, képformátumokba (JPEG, PNG) és egyebekbe is exportálhat.
+
+**Hol találom az Aspose.Slides haladó funkcióit?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/slides/python-net/) a további funkciókkal kapcsolatos átfogó útmutatókért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

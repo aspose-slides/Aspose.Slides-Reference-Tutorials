@@ -107,16 +107,22 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Slides:
 Je hebt geleerd hoe je een rechthoekige vorm in PowerPoint kunt maken en opmaken met Aspose.Slides voor .NET. Deze tutorial behandelde het instellen van je omgeving, het implementeren van de code en het verkennen van praktische toepassingen. Overweeg om je verder te verdiepen in complexere vormen of om complete diapresentaties te automatiseren met deze krachtige bibliotheek.
 Experimenteer met verschillende kleuren en randstijlen en ontdek hoe ze uw presentaties kunnen verbeteren!
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een uitgebreide bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en manipuleren.
-2. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik de .NET CLI of Package Manager zoals hierboven beschreven in de installatiesectie.
-3. **Kan ik met deze methode ook andere vormen gebruiken?**
-   - Ja, u kunt een vergelijkbare code gebruiken om verschillende vormen te maken, zoals cirkels en ellipsen, door de `ShapeType`.
-4. **Wat zijn veelvoorkomende problemen bij het opmaken van vormen?**
-   - Veelvoorkomende problemen zijn onder meer een onjuiste positionering of afmeting vanwege een verkeerde parameterconfiguratie.
-5. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer het gebruik van bronnen, beheer het geheugen effectief en gebruik efficiënte coderingspraktijken zoals besproken in het gedeelte over prestaties.
+
+**Wat is Aspose.Slides voor .NET?**  
+Een uitgebreide bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en manipuleren.
+
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven beschreven in de installatiesectie.
+
+**Kan ik met deze methode ook andere vormen gebruiken?**  
+Ja, u kunt een vergelijkbare code gebruiken om verschillende vormen te maken, zoals cirkels en ellipsen, door de `ShapeType`.
+
+**Wat zijn veelvoorkomende problemen bij het opmaken van vormen?**  
+Veelvoorkomende problemen zijn onder meer een onjuiste positionering of afmeting vanwege een verkeerde parameterconfiguratie.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer het gebruik van bronnen, beheer het geheugen effectief en gebruik efficiënte coderingspraktijken zoals besproken in het gedeelte over prestaties.
+
 ## Bronnen
 - [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides voor .NET](https://releases.aspose.com/slides/net/)

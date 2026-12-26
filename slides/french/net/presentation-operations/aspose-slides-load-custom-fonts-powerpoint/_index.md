@@ -148,16 +148,20 @@ En suivant ce guide, vous avez appris à charger des présentations PowerPoint a
 
 ## Section FAQ
 
-1. **Que faire si mes polices ne se chargent pas ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que les tableaux d’octets sont correctement chargés.
-2. **Puis-je l'utiliser avec des applications Web ?**
-   - Oui, mais assurez-vous que vos fichiers de polices sont accessibles dans l'environnement de votre serveur.
-3. **Comment gérer les problèmes de licence ?**
-   - Se référer à Aspose [documentation de licence](https://purchase.aspose.com/buy) pour obtenir de l'aide.
-4. **Y a-t-il une limite au nombre de polices que je peux charger ?**
-   - Il n'y a pas de limite explicite, mais les performances peuvent diminuer avec trop de polices.
-5. **Cette méthode peut-elle être utilisée dans d’autres applications .NET ?**
-   - Absolument, cela s’applique à divers projets .NET.
+**Que faire si mes polices ne se chargent pas ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que les tableaux d’octets sont correctement chargés.
+
+**Puis-je l'utiliser avec des applications Web ?**  
+Oui, mais assurez-vous que vos fichiers de polices sont accessibles dans l'environnement de votre serveur.
+
+**Comment gérer les problèmes de licence ?**  
+Se référer à Aspose [documentation de licence](https://purchase.aspose.com/buy) pour obtenir de l'aide.
+
+**Y a-t-il une limite au nombre de polices que je peux charger ?**  
+Il n'y a pas de limite explicite, mais les performances peuvent diminuer avec trop de polices.
+
+**Cette méthode peut-elle être utilisée dans d’autres applications .NET ?**  
+Absolument, cela s’applique à divers projets .NET.
 
 ## Ressources
 

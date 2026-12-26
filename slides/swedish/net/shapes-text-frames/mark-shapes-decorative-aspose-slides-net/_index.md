@@ -129,16 +129,20 @@ Varför inte prova att implementera den här lösningen i ditt nästa presentati
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att markera en form som dekorativ?**
-   - Det säkerställer att visuella element inte stör skärmläsare, vilket förbättrar tillgängligheten.
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för att utforska dess möjligheter.
-3. **Hur säkerställer jag att min presentation är tillgänglig?**
-   - Markera icke-nödvändiga former som dekorativa och testa dina presentationer med hjälp av tillgänglighetsverktyg.
-4. **Vad händer om utdatavägen inte finns?**
-   - Se till att katalogen som anges i `outFilePath` finns eller skapa den innan du sparar.
-5. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, med rätt minneshanteringstekniker kan du arbeta effektivt med omfattande filer.
+**Vad är syftet med att markera en form som dekorativ?**  
+Det säkerställer att visuella element inte stör skärmläsare, vilket förbättrar tillgängligheten.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för att utforska dess möjligheter.
+
+**Hur säkerställer jag att min presentation är tillgänglig?**  
+Markera icke-nödvändiga former som dekorativa och testa dina presentationer med hjälp av tillgänglighetsverktyg.
+
+**Vad händer om utdatavägen inte finns?**  
+Se till att katalogen som anges i `outFilePath` finns eller skapa den innan du sparar.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, med rätt minneshanteringstekniker kan du arbeta effektivt med omfattande filer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -148,16 +148,21 @@ Beachten Sie bei der Verwendung von Aspose.Slides für Java Folgendes, um die Le
 In diesem Tutorial haben wir gezeigt, wie Sie Makro-Hyperlinks mit Aspose.Slides für Java hinzufügen und abrufen. Mit diesen Schritten erstellen Sie interaktive und dynamische Präsentationen, die die Benutzerinteraktion verbessern. Für weitere Informationen können Sie sich mit den zusätzlichen Funktionen von Aspose.Slides befassen oder es in andere Systeme integrieren.
 
 ## FAQ-Bereich
-1. **Was ist ein Makro-Hyperlink?**
-   - Ein Makro-Hyperlink löst einen bestimmten Code aus, wenn er in einer Präsentation angeklickt wird.
-2. **Wie kann ich die Größe und Position von Formen in meinen Folien ändern?**
-   - Verwenden Sie die `addAutoShape` Parameter der Methode, um Abmessungen und Positionierung anzupassen.
-3. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Ja, aber stellen Sie sicher, dass Sie die Best Practices für die Speicherverwaltung befolgen.
-4. **Was passiert, wenn beim Einrichten eines Hyperlinks ein Fehler auftritt?**
-   - Überprüfen Sie, ob Ihre Form korrekt hinzugefügt wurde und der Makroname vorhanden ist.
-5. **Wie kann ich mehr über die erweiterten Funktionen von Aspose.Slides erfahren?**
-   - Erkunden [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für ausführliche Anleitungen und API-Referenzen.
+
+**Was ist ein Makro-Hyperlink?**  
+Ein Makro-Hyperlink löst einen bestimmten Code aus, wenn er in einer Präsentation angeklickt wird.
+
+**Wie kann ich die Größe und Position von Formen in meinen Folien ändern?**  
+Verwenden Sie die `addAutoShape` Parameter der Methode, um Abmessungen und Positionierung anzupassen.
+
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, aber stellen Sie sicher, dass Sie die Best Practices für die Speicherverwaltung befolgen.
+
+**Was passiert, wenn beim Einrichten eines Hyperlinks ein Fehler auftritt?**  
+Überprüfen Sie, ob Ihre Form korrekt hinzugefügt wurde und der Makroname vorhanden ist.
+
+**Wie kann ich mehr über die erweiterten Funktionen von Aspose.Slides erfahren?**  
+Erkunden [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitung zur Verwendung von Aspose.Slides für Java: [Offizielle Dokumentation](https://reference.aspose.com/slides/java/)

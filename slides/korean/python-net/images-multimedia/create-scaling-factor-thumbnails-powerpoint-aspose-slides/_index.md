@@ -100,20 +100,20 @@ Aspose.Slides Python을 사용하여 썸네일을 만드는 것은 다양한 시
 
 ## FAQ 섹션
 
-1. **Aspose.Slides Python이란 무엇인가요?**
-   - 파이썬에서 파워포인트 프레젠테이션을 조작하기 위한 라이브러리로, 슬라이드를 만들고, 편집하고, 변환할 수 있습니다.
+**Aspose.Slides Python이란 무엇인가요?**  
+파이썬에서 파워포인트 프레젠테이션을 조작하기 위한 라이브러리로, 슬라이드를 만들고, 편집하고, 변환할 수 있습니다.
 
-2. **Aspose.Slides Python을 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
+**Aspose.Slides Python을 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
 
-3. **이 방법을 다른 파일 형식에도 사용할 수 있나요?**
-   - Aspose.Slides는 PPTX 파일에 맞춰 제작되었지만 다양한 형식을 지원합니다. 자세한 내용은 설명서를 참조하세요.
+**이 방법을 다른 파일 형식에도 사용할 수 있나요?**  
+Aspose.Slides는 PPTX 파일에 맞춰 제작되었지만 다양한 형식을 지원합니다. 자세한 내용은 설명서를 참조하세요.
 
-4. **썸네일을 생성할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로와 권한 오류가 있습니다.
+**썸네일을 생성할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로와 권한 오류가 있습니다.
 
-5. **Aspose.Slides Python에 대한 더 많은 튜토리얼은 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.
+**Aspose.Slides Python에 대한 더 많은 튜토리얼은 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 

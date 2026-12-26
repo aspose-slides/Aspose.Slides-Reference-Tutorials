@@ -171,20 +171,20 @@ license.SetLicense("Path to your license file");
 
 ## 常见问题解答部分（H2）
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 允许开发人员以编程方式创建、修改和操作 PowerPoint 演示文稿的库。
+**什么是 Aspose.Slides for .NET？**  
+允许开发人员以编程方式创建、修改和操作 PowerPoint 演示文稿的库。
 
-2. **如何安装 Aspose.Slides for .NET？**
-   - 按照设置部分所示，通过 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 安装。
+**如何安装 Aspose.Slides for .NET？**  
+按照设置部分所示，通过 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 安装。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。您可以考虑获取免费试用版或临时许可证，以访问所有功能。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。您可以考虑获取免费试用版或临时许可证，以访问所有功能。
 
-4. **如何以编程方式保存演示文稿？**
-   - 使用 `Save` 方法 `Presentation` 对象，指定文件路径和格式（例如，SaveFormat.Pptx）。
+**如何以编程方式保存演示文稿？**  
+使用 `Save` 方法 `Presentation` 对象，指定文件路径和格式（例如，SaveFormat.Pptx）。
 
-5. **如果保存文件时目录不存在怎么办？**
-   - 按照本教程所示实施目录检查，以根据需要创建目录。
+**如果保存文件时目录不存在怎么办？**  
+按照本教程所示实施目录检查，以根据需要创建目录。
 
 ## 资源
 

@@ -107,16 +107,22 @@ För att säkerställa optimal prestanda när du använder Aspose.Slides:
 Du har lärt dig hur du skapar och formaterar en rektangelform i PowerPoint med hjälp av Aspose.Slides för .NET. Den här handledningen behandlade hur du konfigurerar din miljö, implementerar koden och utforskar praktiska tillämpningar. För ytterligare utforskning kan du överväga att fördjupa dig i mer komplexa former eller automatisera hela bildspel med detta kraftfulla bibliotek.
 Experimentera med olika färger och kantstilar för att se hur de kan förbättra dina presentationer!
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett omfattande bibliotek som låter utvecklare skapa, modifiera och manipulera PowerPoint-presentationer programmatiskt.
-2. **Hur installerar jag Aspose.Slides?**
-   - Använd .NET CLI eller pakethanteraren enligt beskrivningen i installationsavsnittet ovan.
-3. **Kan jag använda andra former med den här metoden?**
-   - Ja, du kan använda liknande kod för att skapa olika former som cirklar och ellipser genom att ändra `ShapeType`.
-4. **Vilka är vanliga problem när man formaterar former?**
-   - Vanliga problem inkluderar felaktig positionering eller storlek på grund av felaktig parameterkonfiguration.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Optimera resursanvändningen, hantera minne effektivt och använd effektiva kodningsmetoder enligt vad som diskuteras i prestandaavsnittet.
+
+**Vad är Aspose.Slides för .NET?**  
+Ett omfattande bibliotek som låter utvecklare skapa, modifiera och manipulera PowerPoint-presentationer programmatiskt.
+
+**Hur installerar jag Aspose.Slides?**  
+Använd .NET CLI eller pakethanteraren enligt beskrivningen i installationsavsnittet ovan.
+
+**Kan jag använda andra former med den här metoden?**  
+Ja, du kan använda liknande kod för att skapa olika former som cirklar och ellipser genom att ändra `ShapeType`.
+
+**Vilka är vanliga problem när man formaterar former?**  
+Vanliga problem inkluderar felaktig positionering eller storlek på grund av felaktig parameterkonfiguration.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Optimera resursanvändningen, hantera minne effektivt och använd effektiva kodningsmetoder enligt vad som diskuteras i prestandaavsnittet.
+
 ## Resurser
 - [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides för .NET](https://releases.aspose.com/slides/net/)

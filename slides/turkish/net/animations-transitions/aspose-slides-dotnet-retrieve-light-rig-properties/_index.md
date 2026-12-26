@@ -111,16 +111,21 @@ Bu eğitimde, PowerPoint şekillerinden ışık teçhizatı özelliklerini almak
 Sunumlarınızı geliştirmeye hazır mısınız? Bu özellikleri bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET ne için kullanılır?**
-   .NET ortamlarında PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphanedir.
-2. **Hafif teçhizat özelliklerini alırken istisnaları nasıl ele alırım?**
-   Şeklin her zaman bir `ThreeDFormat` null referans istisnalarından kaçınmak için üzerinde metot çağırmadan önce.
-3. **Bu teknikleri bir sunumdaki tüm şekillere uygulayabilir miyim?**
-   Evet, her slayt ve şekil koleksiyonu üzerinde yineleme yaparak ayarları sunumunuz genelinde uygulayın veya alın.
-4. **.NET'te PowerPoint sunumlarını düzenlemek için alternatifler nelerdir?**
-   Microsoft Office Interop kullanılabilir ancak makineye PowerPoint kurulumu gerekir. Aspose.Slides daha esnek, sunucu taraflı bir seçenektir.
-5. **Büyük sunumlarla çalışırken performansı nasıl optimize edebilirim?**
-   Nesneleri derhal elden çıkarmak ve verimli kodlama teknikleriyle bellek kullanımını en aza indirmek gibi kaynak yönetimi en iyi uygulamalarını kullanın.
+
+**Aspose.Slides for .NET ne için kullanılır?**  
+.NET ortamlarında PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphanedir.
+
+**Hafif teçhizat özelliklerini alırken istisnaları nasıl ele alırım?**  
+Şeklin her zaman bir `ThreeDFormat` null referans istisnalarından kaçınmak için üzerinde metot çağırmadan önce.
+
+**Bu teknikleri bir sunumdaki tüm şekillere uygulayabilir miyim?**  
+Evet, her slayt ve şekil koleksiyonu üzerinde yineleme yaparak ayarları sunumunuz genelinde uygulayın veya alın.
+
+**.NET'te PowerPoint sunumlarını düzenlemek için alternatifler nelerdir?**  
+Microsoft Office Interop kullanılabilir ancak makineye PowerPoint kurulumu gerekir. Aspose.Slides daha esnek, sunucu taraflı bir seçenektir.
+
+**Büyük sunumlarla çalışırken performansı nasıl optimize edebilirim?**  
+Nesneleri derhal elden çıkarmak ve verimli kodlama teknikleriyle bellek kullanımını en aza indirmek gibi kaynak yönetimi en iyi uygulamalarını kullanın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

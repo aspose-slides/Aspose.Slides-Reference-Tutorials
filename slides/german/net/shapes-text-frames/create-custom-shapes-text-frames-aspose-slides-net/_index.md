@@ -130,8 +130,9 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET Formen erstellen und 
 Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfassende Dokumentation eintauchen oder mit anderen Funktionen wie Folienübergängen und Animationen experimentieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides für .NET in kommerziellen Projekten verwenden?**
-   - Ja, aber für die kommerzielle Nutzung benötigen Sie eine entsprechende Lizenz.
-   
-2. **Wie speichere ich die Präsentation, nachdem ich Änderungen vorgenommen habe?**
-   - Verwenden Sie `presentation.Save("filename.pptx\
+
+**Kann ich Aspose.Slides für .NET in kommerziellen Projekten verwenden?**  
+Ja, aber für die kommerzielle Nutzung benötigen Sie eine entsprechende Lizenz.
+
+**Wie speichere ich die Präsentation, nachdem ich Änderungen vorgenommen habe?**  
+Verwenden Sie `presentation.Save("filename.pptx\

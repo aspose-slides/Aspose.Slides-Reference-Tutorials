@@ -138,16 +138,20 @@ Försök att implementera dessa ändringar i ditt nästa PowerPoint-projekt och 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd pip: `pip install aspose.slides`.
-2. **Kan jag ändra andra typer av axlar i mina diagram?**
-   - Ja, utforska vertikala axlar eller sekundäraxlar med liknande metoder.
-3. **Vad händer om diagrammet inte finns på den första bilden?**
-   - Justera din kod för att få åtkomst till rätt bildindex.
-4. **Hur hanterar jag presentationer med flera diagram?**
-   - Gå igenom former och identifiera diagram efter typ innan du ändrar dem.
-5. **Finns det begränsningar med att använda en gratis provlicens?**
-   - Gratis provperioder kan ha användningsbegränsningar, men de erbjuder testning av alla funktioner.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd pip: `pip install aspose.slides`.
+
+**Kan jag ändra andra typer av axlar i mina diagram?**  
+Ja, utforska vertikala axlar eller sekundäraxlar med liknande metoder.
+
+**Vad händer om diagrammet inte finns på den första bilden?**  
+Justera din kod för att få åtkomst till rätt bildindex.
+
+**Hur hanterar jag presentationer med flera diagram?**  
+Gå igenom former och identifiera diagram efter typ innan du ändrar dem.
+
+**Finns det begränsningar med att använda en gratis provlicens?**  
+Gratis provperioder kan ha användningsbegränsningar, men de erbjuder testning av alla funktioner.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/)

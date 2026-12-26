@@ -150,16 +150,20 @@ Siap untuk bertindak? Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka yang memungkinkan manipulasi berkas PowerPoint secara terprogram menggunakan Python.
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan teknik manajemen memori dan proses slide secara berkelompok untuk menghemat sumber daya.
-3. **Bisakah saya memodifikasi beberapa bentuk 3D sekaligus?**
-   - Ya, ulangi koleksi bentuk untuk menerapkan perubahan pada setiap bentuk berformat 3D.
-4. **Bagaimana jika presentasi saya tidak dimuat dengan benar?**
-   - Pastikan jalur berkas Anda benar dan Aspose.Slides terinstal dengan benar.
-5. **Bagaimana cara mengubah properti perlengkapan lampu secara terprogram?**
-   - Gunakan `three_d_format` metode objek untuk mengatur konfigurasi pencahayaan baru sesuai kebutuhan.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka yang memungkinkan manipulasi berkas PowerPoint secara terprogram menggunakan Python.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan teknik manajemen memori dan proses slide secara berkelompok untuk menghemat sumber daya.
+
+**Bisakah saya memodifikasi beberapa bentuk 3D sekaligus?**  
+Ya, ulangi koleksi bentuk untuk menerapkan perubahan pada setiap bentuk berformat 3D.
+
+**Bagaimana jika presentasi saya tidak dimuat dengan benar?**  
+Pastikan jalur berkas Anda benar dan Aspose.Slides terinstal dengan benar.
+
+**Bagaimana cara mengubah properti perlengkapan lampu secara terprogram?**  
+Gunakan `three_d_format` metode objek untuk mengatur konfigurasi pencahayaan baru sesuai kebutuhan.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

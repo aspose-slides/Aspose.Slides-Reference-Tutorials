@@ -119,16 +119,21 @@ Os próximos passos incluem explorar outros tipos de gráficos e recursos avanç
 **Chamada para ação:** Experimente implementar essas técnicas em seu próximo projeto para otimizar seu processo de criação de apresentações!
 
 ## Seção de perguntas frequentes
-1. **Posso adicionar vários gráficos em um único slide?**
-   - Sim, você pode adicionar várias instâncias de gráfico usando métodos semelhantes para posicioná-las conforme necessário.
-2. **O Aspose.Slides é compatível com todas as versões do .NET?**
-   - Suporta .NET Framework e .NET Core. Consulte sempre as notas de compatibilidade na documentação.
-3. **Como altero os tipos de gráfico?**
-   - Use diferente `ChartType` enumerações como `Bar`, `Line`, ou `Pie`.
-4. **E se o arquivo da minha apresentação for muito grande?**
-   - Otimize reduzindo a contagem de slides, usando menos gráficos e garantindo o uso eficiente da memória.
-5. **O Aspose.Slides pode lidar com arquivos complexos do PowerPoint?**
-   - Sim, ele suporta recursos avançados como animações, transições e elementos multimídia.
+
+**Posso adicionar vários gráficos em um único slide?**  
+Sim, você pode adicionar várias instâncias de gráfico usando métodos semelhantes para posicioná-las conforme necessário.
+
+**O Aspose.Slides é compatível com todas as versões do .NET?**  
+Suporta .NET Framework e .NET Core. Consulte sempre as notas de compatibilidade na documentação.
+
+**Como altero os tipos de gráfico?**  
+Use diferente `ChartType` enumerações como `Bar`, `Line`, ou `Pie`.
+
+**E se o arquivo da minha apresentação for muito grande?**  
+Otimize reduzindo a contagem de slides, usando menos gráficos e garantindo o uso eficiente da memória.
+
+**O Aspose.Slides pode lidar com arquivos complexos do PowerPoint?**  
+Sim, ele suporta recursos avançados como animações, transições e elementos multimídia.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

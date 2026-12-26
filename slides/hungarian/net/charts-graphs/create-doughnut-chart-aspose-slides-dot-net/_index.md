@@ -141,20 +141,20 @@ Készen állsz kipróbálni? Látogass el az alábbi források részlegbe, és k
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides for .NET-et?**  
-   Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
 
-2. **Hogyan tudom megváltoztatni a fánkszeletek színét?**  
-   Használat `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` kitöltési tulajdonságok beállításához.
+**Hogyan tudom megváltoztatni a fánkszeletek színét?**  
+Használat `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` kitöltési tulajdonságok beállításához.
 
-3. **Létrehozhatok több diagramot egy prezentációban?**  
-   Igen, annyi diagramot adhatsz hozzá, amennyire szükséged van, a diagramlétrehozási lépések különböző diákon vagy pozíciókban történő megismétlésével.
+**Létrehozhatok több diagramot egy prezentációban?**  
+Igen, annyi diagramot adhatsz hozzá, amennyire szükséged van, a diagramlétrehozási lépések különböző diákon vagy pozíciókban történő megismétlésével.
 
-4. **Hogyan licencelhetem az Aspose.Slides for .NET programot kereskedelmi használatra?**  
-   Kereskedelmi célú felhasználáshoz vásároljon licencet a hivatalos Aspose weboldalon keresztül.
+**Hogyan licencelhetem az Aspose.Slides for .NET programot kereskedelmi használatra?**  
+Kereskedelmi célú felhasználáshoz vásároljon licencet a hivatalos Aspose weboldalon keresztül.
 
-5. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
-   Ellenőrizd a fájlelérési út jogosultságait, és győződj meg róla, hogy a projektreferenciák naprakészek.
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Ellenőrizd a fájlelérési út jogosultságait, és győződj meg róla, hogy a projektreferenciák naprakészek.
 
 ## Erőforrás
 

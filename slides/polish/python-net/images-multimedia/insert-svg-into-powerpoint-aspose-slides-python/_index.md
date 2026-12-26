@@ -142,16 +142,20 @@ Rozważ poeksperymentowanie z różnymi układami slajdów i dodatkowymi funkcja
 
 ## Sekcja FAQ
 
-1. **Czym jest plik SVG?**
-   Plik SVG (Scalable Vector Graphics) zawiera obrazy wektorowe, które można skalować bez utraty jakości, co jest idealnym rozwiązaniem w przypadku szczegółowych grafik w prezentacjach.
-2. **Czy mogę wstawić wiele plików SVG do jednej prezentacji?**
-   Tak, możesz przeglądać wiele ścieżek SVG i dodawać każdą z nich do różnych slajdów, korzystając z opisanej metody.
-3. **Jak radzić sobie z dużymi plikami SVG?**
-   Zoptymalizuj swoje pliki SVG poprzez uproszczenie ich złożoności lub skompresowanie ich przed wstawieniem.
-4. **Jakie są najczęstsze błędy podczas pracy z Aspose.Slides dla języka Python?**
-   Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, brakujące zależności i niezgodności wersji bibliotek.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   Tak, dostępna jest szczegółowa dokumentacja i pomocne forum społeczności.
+**Czym jest plik SVG?**  
+Plik SVG (Scalable Vector Graphics) zawiera obrazy wektorowe, które można skalować bez utraty jakości, co jest idealnym rozwiązaniem w przypadku szczegółowych grafik w prezentacjach.
+
+**Czy mogę wstawić wiele plików SVG do jednej prezentacji?**  
+Tak, możesz przeglądać wiele ścieżek SVG i dodawać każdą z nich do różnych slajdów, korzystając z opisanej metody.
+
+**Jak radzić sobie z dużymi plikami SVG?**  
+Zoptymalizuj swoje pliki SVG poprzez uproszczenie ich złożoności lub skompresowanie ich przed wstawieniem.
+
+**Jakie są najczęstsze błędy podczas pracy z Aspose.Slides dla języka Python?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, brakujące zależności i niezgodności wersji bibliotek.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, dostępna jest szczegółowa dokumentacja i pomocne forum społeczności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

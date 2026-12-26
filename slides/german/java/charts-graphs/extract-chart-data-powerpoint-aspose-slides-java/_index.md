@@ -179,16 +179,21 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Slides
 Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Slides Java verwendet?**
-   - Es ist eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
-2. **Kann ich Diagrammdaten aus mehreren Folien gleichzeitig extrahieren?**
-   - Ja, Schleife durch die `presentation.getSlides()` Sammlung, um auf Diagramme auf verschiedenen Folien zuzugreifen.
-3. **Wie verarbeite ich große PowerPoint-Dateien mit Aspose.Slides Java?**
-   - Sorgen Sie für eine ausreichende Speicherzuweisung und ziehen Sie bei Bedarf in Erwägung, Aufgaben in kleinere Teile aufzuteilen.
-4. **Welche Einschränkungen gibt es bei der Nutzung einer kostenlosen Testversion von Aspose.Slides?**
-   - Die kostenlose Testversion kann Einschränkungen hinsichtlich der Dateigröße oder der Anzahl der verarbeiteten Folien mit sich bringen.
-5. **Wie erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Slides Java habe?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) für Unterstützung und Community-Beratung.
+
+**Wofür wird Aspose.Slides Java verwendet?**  
+Es ist eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
+
+**Kann ich Diagrammdaten aus mehreren Folien gleichzeitig extrahieren?**  
+Ja, Schleife durch die `presentation.getSlides()` Sammlung, um auf Diagramme auf verschiedenen Folien zuzugreifen.
+
+**Wie verarbeite ich große PowerPoint-Dateien mit Aspose.Slides Java?**  
+Sorgen Sie für eine ausreichende Speicherzuweisung und ziehen Sie bei Bedarf in Erwägung, Aufgaben in kleinere Teile aufzuteilen.
+
+**Welche Einschränkungen gibt es bei der Nutzung einer kostenlosen Testversion von Aspose.Slides?**  
+Die kostenlose Testversion kann Einschränkungen hinsichtlich der Dateigröße oder der Anzahl der verarbeiteten Folien mit sich bringen.
+
+**Wie erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Slides Java habe?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) für Unterstützung und Community-Beratung.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

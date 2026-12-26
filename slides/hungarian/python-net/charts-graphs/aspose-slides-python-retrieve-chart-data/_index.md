@@ -154,16 +154,20 @@ adat += "Következtetésre jutottunk."
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy robusztus függvénytár PowerPoint fájlok programozott kezeléséhez Pythonban.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` telepíteni a terminálból vagy a parancssorból.
-3. **Használhatom az Aspose.Slides-t teljes licenc nélkül?**
-   - Igen, kezdj egy ingyenes próbaverzióval, és fontold meg egy ideiglenes vagy teljes licenc vásárlását a hosszabb használathoz.
-4. **Milyen típusú diagramokat hozhatok létre az Aspose.Slides segítségével?**
-   - Különböző típusok támogatottak, beleértve a fürtözött oszlopot, vonalat, kördiagramot stb.
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A diákat kisebb kötegekben dolgozd fel, és alkalmazd a memóriakezelés legjobb gyakorlatait.
+**Mi az Aspose.Slides?**  
+Egy robusztus függvénytár PowerPoint fájlok programozott kezeléséhez Pythonban.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` telepíteni a terminálból vagy a parancssorból.
+
+**Használhatom az Aspose.Slides-t teljes licenc nélkül?**  
+Igen, kezdj egy ingyenes próbaverzióval, és fontold meg egy ideiglenes vagy teljes licenc vásárlását a hosszabb használathoz.
+
+**Milyen típusú diagramokat hozhatok létre az Aspose.Slides segítségével?**  
+Különböző típusok támogatottak, beleértve a fürtözött oszlopot, vonalat, kördiagramot stb.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A diákat kisebb kötegekben dolgozd fel, és alkalmazd a memóriakezelés legjobb gyakorlatait.
 
 data += "GYIK frissítve."
 

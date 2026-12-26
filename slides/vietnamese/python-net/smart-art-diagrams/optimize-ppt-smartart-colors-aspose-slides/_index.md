@@ -137,16 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thay đổi k
 Các bước tiếp theo bao gồm khám phá các tính năng khác do Aspose.Slides cung cấp, chẳng hạn như thêm hoạt ảnh hoặc thao tác chuyển tiếp slide. Triển khai giải pháp này trong dự án tiếp theo của bạn để trải nghiệm trực tiếp những lợi ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?** 
-   Đây là thư viện cho phép thao tác theo chương trình trên các tệp PowerPoint.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-3. **Làm thế nào để thay đổi kiểu màu của nhiều trang chiếu?**
-   Lặp lại từng slide và áp dụng các thay đổi như được trình bày trong hướng dẫn này.
-4. **Nếu hình dạng SmartArt của tôi không có thì sao? `COLORED_FILL_ACCENT1` bộ?**
-   Tập lệnh sẽ kiểm tra kiểu màu hiện tại trước khi thực hiện bất kỳ sửa đổi nào.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**
-   Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Slides cho Python là gì?**  
+Đây là thư viện cho phép thao tác theo chương trình trên các tệp PowerPoint.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Làm thế nào để thay đổi kiểu màu của nhiều trang chiếu?**  
+Lặp lại từng slide và áp dụng các thay đổi như được trình bày trong hướng dẫn này.
+
+**Nếu hình dạng SmartArt của tôi không có thì sao? `COLORED_FILL_ACCENT1` bộ?**  
+Tập lệnh sẽ kiểm tra kiểu màu hiện tại trước khi thực hiện bất kỳ sửa đổi nào.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá chi tiết sâu sắc tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

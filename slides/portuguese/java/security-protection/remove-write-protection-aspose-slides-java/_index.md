@@ -165,20 +165,21 @@ Explore mais recursos do Aspose.Slides para aprimorar suas habilidades de gerenc
 **Chamada para ação**Experimente implementar esta solução em seu próximo projeto e veja a diferença que faz!
 
 ## Seção de perguntas frequentes (H2)
-1. **O que é proteção contra gravação em apresentações?**
-   - A proteção contra gravação impede a edição não autorizada de um arquivo de apresentação, garantindo que seu conteúdo permaneça inalterado sem a devida autorização.
 
-2. **Como sei se minha apresentação está protegida?**
-   - Usar `isWriteProtected()` método do Aspose.Slides para verificar o status.
+**O que é proteção contra gravação em apresentações?**  
+A proteção contra gravação impede a edição não autorizada de um arquivo de apresentação, garantindo que seu conteúdo permaneça inalterado sem a devida autorização.
 
-3. **Posso remover a proteção contra gravação em qualquer versão do PowerPoint com o Aspose.Slides?**
-   - Sim, ele suporta várias versões de arquivos do PowerPoint, desde que sejam compatíveis com o Aspose.Slides.
+**Como sei se minha apresentação está protegida?**  
+Usar `isWriteProtected()` método do Aspose.Slides para verificar o status.
 
-4. **O que devo fazer se minha apresentação não for desbloqueada depois de seguir essas etapas?**
-   - Verifique o caminho do arquivo e as permissões. Certifique-se de estar usando uma versão válida do Aspose.Slides compatível com o formato do PowerPoint.
+**Posso remover a proteção contra gravação em qualquer versão do PowerPoint com o Aspose.Slides?**  
+Sim, ele suporta várias versões de arquivos do PowerPoint, desde que sejam compatíveis com o Aspose.Slides.
 
-5. **Existem alternativas para remover a proteção contra gravação em Java?**
-   - Embora outras bibliotecas possam oferecer funcionalidades semelhantes, o Aspose.Slides fornece suporte robusto e recursos abrangentes para lidar com apresentações.
+**O que devo fazer se minha apresentação não for desbloqueada depois de seguir essas etapas?**  
+Verifique o caminho do arquivo e as permissões. Certifique-se de estar usando uma versão válida do Aspose.Slides compatível com o formato do PowerPoint.
+
+**Existem alternativas para remover a proteção contra gravação em Java?**  
+Embora outras bibliotecas possam oferecer funcionalidades semelhantes, o Aspose.Slides fornece suporte robusto e recursos abrangentes para lidar com apresentações.
 
 ## Recursos
 - **Documentação**: [Aspose.Slides para Referência Java](https://reference.aspose.com/slides/java/)

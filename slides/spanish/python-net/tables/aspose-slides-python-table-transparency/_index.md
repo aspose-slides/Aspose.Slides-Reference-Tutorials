@@ -126,16 +126,20 @@ En este tutorial, aprendiste a ajustar la transparencia de las tablas en present
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo ajustar la transparencia en varias tablas a la vez?**
-   - Sí, itere sobre todas las formas de tabla en una diapositiva y aplique la configuración de transparencia individualmente.
-2. **¿Qué pasa si mi tabla no es la segunda forma en mi diapositiva?**
-   - Ajuste el índice para que coincida con la posición de su mesa o haga un bucle `pres.slides[0].shapes` para localizarlo dinámicamente.
-3. **¿Cómo afecta el cambio de transparencia a la impresión?**
-   - Es posible que la transparencia no sea visible en la impresión; asegúrese de la claridad del contenido impreso realizando una prueba previa.
-4. **¿Puedo revertir una tabla a opacidad completa más adelante?**
-   - Sí, establezca el valor de transparencia nuevamente en 0 para obtener una opacidad completa.
-5. **¿Qué otras opciones de personalización están disponibles con Aspose.Slides?**
-   - Explore funciones como cambio de tamaño de forma, formato de texto y transiciones de diapositivas para enriquecer aún más sus presentaciones.
+**¿Puedo ajustar la transparencia en varias tablas a la vez?**  
+Sí, itere sobre todas las formas de tabla en una diapositiva y aplique la configuración de transparencia individualmente.
+
+**¿Qué pasa si mi tabla no es la segunda forma en mi diapositiva?**  
+Ajuste el índice para que coincida con la posición de su mesa o haga un bucle `pres.slides[0].shapes` para localizarlo dinámicamente.
+
+**¿Cómo afecta el cambio de transparencia a la impresión?**  
+Es posible que la transparencia no sea visible en la impresión; asegúrese de la claridad del contenido impreso realizando una prueba previa.
+
+**¿Puedo revertir una tabla a opacidad completa más adelante?**  
+Sí, establezca el valor de transparencia nuevamente en 0 para obtener una opacidad completa.
+
+**¿Qué otras opciones de personalización están disponibles con Aspose.Slides?**  
+Explore funciones como cambio de tamaño de forma, formato de texto y transiciones de diapositivas para enriquecer aún más sus presentaciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

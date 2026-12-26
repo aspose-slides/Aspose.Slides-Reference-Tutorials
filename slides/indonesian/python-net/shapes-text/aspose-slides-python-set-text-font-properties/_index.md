@@ -159,16 +159,21 @@ Menetapkan properti fon teks menggunakan Aspose.Slides untuk Python menyempurnak
 Jangan ragu untuk mendalami lebih jauh dengan mencoba implementasi yang lebih kompleks atau berintegrasi dengan sistem lain!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan pengembang untuk memanipulasi berkas PowerPoint secara terprogram.
-2. **Bagaimana cara mengubah ukuran font di kotak teks?**
-   - Menggunakan `portion_format.font_height` untuk mengatur ukuran yang Anda inginkan dalam poin.
-3. **Bisakah saya menggunakan font khusus yang tidak terinstal di sistem saya?**
-   - Ya, tetapi mereka harus dapat diakses oleh Aspose.Slides saat runtime.
-4. **Apakah mungkin untuk menerapkan gaya yang berbeda pada beberapa paragraf?**
-   - Tentu saja, Anda dapat mengakses dan mengubah setiap paragraf secara individual menggunakan `paragraphs` koleksi.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Terapkan pemrosesan batch dan kelola sumber daya dengan manajer konteks.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan pengembang untuk memanipulasi berkas PowerPoint secara terprogram.
+
+**Bagaimana cara mengubah ukuran font di kotak teks?**  
+Menggunakan `portion_format.font_height` untuk mengatur ukuran yang Anda inginkan dalam poin.
+
+**Bisakah saya menggunakan font khusus yang tidak terinstal di sistem saya?**  
+Ya, tetapi mereka harus dapat diakses oleh Aspose.Slides saat runtime.
+
+**Apakah mungkin untuk menerapkan gaya yang berbeda pada beberapa paragraf?**  
+Tentu saja, Anda dapat mengakses dan mengubah setiap paragraf secara individual menggunakan `paragraphs` koleksi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Terapkan pemrosesan batch dan kelola sumber daya dengan manajer konteks.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

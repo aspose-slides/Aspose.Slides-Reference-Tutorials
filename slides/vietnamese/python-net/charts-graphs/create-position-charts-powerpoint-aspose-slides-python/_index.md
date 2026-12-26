@@ -140,16 +140,21 @@ Bạn đã học cách tạo và tùy chỉnh biểu đồ cột nhóm bằng As
 Sẵn sàng áp dụng các kỹ năng của bạn vào thực tế? Hãy thử áp dụng các kỹ thuật này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
-2. **Tôi có thể tùy chỉnh thêm màu sắc và hình dạng của biểu đồ không?**
-   - Có, hãy khám phá thêm các thuộc tính trong [Tài liệu API](https://reference.aspose.com/slides/python-net/).
-3. **Một số vấn đề thường gặp khi thiết lập vị trí nhãn dữ liệu là gì?**
-   - Đảm bảo các nhãn không chồng lên nhau; điều chỉnh `position` cài đặt để rõ ràng hơn.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng lọc dữ liệu và xử lý khối để quản lý tài nguyên hiệu quả.
-5. **Tôi có thể tìm thêm các loại biểu đồ để thử nghiệm ở đâu?**
-   - Tham khảo [Hướng dẫn biểu đồ Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
+
+**Tôi có thể tùy chỉnh thêm màu sắc và hình dạng của biểu đồ không?**  
+Có, hãy khám phá thêm các thuộc tính trong [Tài liệu API](https://reference.aspose.com/slides/python-net/).
+
+**Một số vấn đề thường gặp khi thiết lập vị trí nhãn dữ liệu là gì?**  
+Đảm bảo các nhãn không chồng lên nhau; điều chỉnh `position` cài đặt để rõ ràng hơn.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng lọc dữ liệu và xử lý khối để quản lý tài nguyên hiệu quả.
+
+**Tôi có thể tìm thêm các loại biểu đồ để thử nghiệm ở đâu?**  
+Tham khảo [Hướng dẫn biểu đồ Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API có sẵn tại [Tài liệu Slides Aspose](https://reference.aspose.com/slides/python-net/).

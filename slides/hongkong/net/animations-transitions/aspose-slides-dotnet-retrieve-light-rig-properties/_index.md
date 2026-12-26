@@ -111,16 +111,21 @@ IThreeDFormatEffectiveData threeDEffectiveData = pres.Slides[0].Shapes[0].ThreeD
 準備好增強您的簡報效果了嗎？今天就來試試實現這些功能吧！
 
 ## 常見問題部分
-1. **Aspose.Slides for .NET 用於什麼？**
-   它是一個強大的庫，用於在 .NET 環境中以程式設計方式建立、修改和轉換 PowerPoint 簡報。
-2. **檢索燈具屬性時如何處理異常？**
-   始終檢查形狀是否具有 `ThreeDFormat` 在呼叫其方法之前，以避免出現空引用異常。
-3. **我可以將這些技術應用於簡報中的所有形狀嗎？**
-   是的，遍歷每個投影片和形狀集合以在整個簡報中普遍應用或檢索設定。
-4. **在 .NET 中操作 PowerPoint 簡報有哪些替代方法？**
-   可以使用 Microsoft Office Interop，但需要在機器上安裝 PowerPoint。 Aspose.Slides 是一個更靈活的伺服器端選項。
-5. **處理大型簡報時如何優化效能？**
-   使用資源管理最佳實踐，例如及時處理物件並透過高效的編碼技術最大限度地減少記憶體使用。
+
+**Aspose.Slides for .NET 用於什麼？**  
+它是一個強大的庫，用於在 .NET 環境中以程式設計方式建立、修改和轉換 PowerPoint 簡報。
+
+**檢索燈具屬性時如何處理異常？**  
+始終檢查形狀是否具有 `ThreeDFormat` 在呼叫其方法之前，以避免出現空引用異常。
+
+**我可以將這些技術應用於簡報中的所有形狀嗎？**  
+是的，遍歷每個投影片和形狀集合以在整個簡報中普遍應用或檢索設定。
+
+**在 .NET 中操作 PowerPoint 簡報有哪些替代方法？**  
+可以使用 Microsoft Office Interop，但需要在機器上安裝 PowerPoint。 Aspose.Slides 是一個更靈活的伺服器端選項。
+
+**處理大型簡報時如何優化效能？**  
+使用資源管理最佳實踐，例如及時處理物件並透過高效的編碼技術最大限度地減少記憶體使用。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

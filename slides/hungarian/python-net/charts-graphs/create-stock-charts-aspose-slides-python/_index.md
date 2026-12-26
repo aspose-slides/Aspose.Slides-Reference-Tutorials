@@ -140,16 +140,21 @@ Ezen gyakorlatok alkalmazása zökkenőmentes teljesítményt biztosít még ös
 Az Aspose.Slides Pythonhoz készült változatával részvénydiagramok készítése egy egyszerű, mégis hatékony módja a pénzügyi adatok vizualizálásának. Az útmutató követésével megtanultad, hogyan állíthatod be a környezetedet, hogyan adhatsz hozzá és konfigurálhatsz diagramokat, valamint hogyan szabhatod testre a megjelenésüket. Az Aspose.Slides képességeinek további felfedezéséhez érdemes kísérletezni különböző diagramtípusokkal, vagy további adatforrásokat integrálni.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, kezdhet egy ideiglenes licenccel, hogy korlátozás nélkül kipróbálhassa az összes funkciót.
-2. **Milyen diagramtípusokat támogat az Aspose.Slides?**
-   - Az árfolyamdiagramok mellett számos más típust is támogat, például sáv-, vonal-, kördiagramokat stb.
-3. **Hogyan frissíthetem egy meglévő diagram adatait?**
-   - A fentiek szerint hozzáférhet a sorozat adatpontjaihoz, és módosíthatja azokat.
-4. **Lehetséges diagramokat exportálni a PowerPointon kívüli formátumokban?**
-   - Az Aspose.Slides elsősorban a prezentációs formátumokra összpontosít; azonban diagramokat képekké is renderelhet más célokra.
-5. **Integrálhatom az árfolyamdiagramok létrehozását egy webes alkalmazással?**
-   - Igen, olyan keretrendszerek használatával, mint a Flask vagy a Django, dinamikusan generálhatsz és jeleníthetsz meg prezentációkat.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, kezdhet egy ideiglenes licenccel, hogy korlátozás nélkül kipróbálhassa az összes funkciót.
+
+**Milyen diagramtípusokat támogat az Aspose.Slides?**  
+Az árfolyamdiagramok mellett számos más típust is támogat, például sáv-, vonal-, kördiagramokat stb.
+
+**Hogyan frissíthetem egy meglévő diagram adatait?**  
+A fentiek szerint hozzáférhet a sorozat adatpontjaihoz, és módosíthatja azokat.
+
+**Lehetséges diagramokat exportálni a PowerPointon kívüli formátumokban?**  
+Az Aspose.Slides elsősorban a prezentációs formátumokra összpontosít; azonban diagramokat képekké is renderelhet más célokra.
+
+**Integrálhatom az árfolyamdiagramok létrehozását egy webes alkalmazással?**  
+Igen, olyan keretrendszerek használatával, mint a Flask vagy a Django, dinamikusan generálhatsz és jeleníthetsz meg prezentációkat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

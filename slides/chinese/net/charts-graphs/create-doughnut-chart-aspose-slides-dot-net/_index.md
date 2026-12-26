@@ -141,20 +141,20 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides for .NET 用于什么？**  
-   它是一个用于以编程方式创建、修改和转换 PowerPoint 演示文稿的库。
+**Aspose.Slides for .NET 用于什么？**  
+它是一个用于以编程方式创建、修改和转换 PowerPoint 演示文稿的库。
 
-2. **我怎样才能改变甜甜圈部分的颜色？**  
-   使用 `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` 调整填充属性。
+**我怎样才能改变甜甜圈部分的颜色？**  
+使用 `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` 调整填充属性。
 
-3. **我可以在一次演示文稿中创建多个图表吗？**  
-   是的，通过在不同的幻灯片或位置上重复图表创建步骤，可以根据需要添加任意数量的图表。
+**我可以在一次演示文稿中创建多个图表吗？**  
+是的，通过在不同的幻灯片或位置上重复图表创建步骤，可以根据需要添加任意数量的图表。
 
-4. **如何获得 Aspose.Slides for .NET 的商业使用许可？**  
-   通过 Aspose 官方网站购买许可证以进行商业使用。
+**如何获得 Aspose.Slides for .NET 的商业使用许可？**  
+通过 Aspose 官方网站购买许可证以进行商业使用。
 
-5. **如果我的演示文稿无法正确保存，我该怎么办？**  
-   检查文件路径权限并确保您的项目引用是最新的。
+**如果我的演示文稿无法正确保存，我该怎么办？**  
+检查文件路径权限并确保您的项目引用是最新的。
 
 ## 资源
 

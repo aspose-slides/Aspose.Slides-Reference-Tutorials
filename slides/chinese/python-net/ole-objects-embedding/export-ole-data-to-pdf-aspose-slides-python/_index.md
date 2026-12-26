@@ -139,16 +139,20 @@ pres.save(output_directory + "PresOleExample.pdf", slides.export.SaveFormat.PDF,
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Slides Python 导出没有 OLE 数据的演示文稿吗？**
-   - 是的，你可以设置 `include_ole_data` 如果 PDF 中不需要 OLE 对象，则为 False。
-2. **我可以处理的 PowerPoint 文件的大小有限制吗？**
-   - 没有具体的限制，但较大的文件可能需要更多的内存和处理时间。
-3. **如何处理具有多个嵌入对象的演示文稿？**
-   - 适用相同的程序；确保所有 OLE 数据都包含在您的导出选项中。
-4. **此方法可以将演示文稿转换为 PDF 以外的格式吗？**
-   - Aspose.Slides 支持各种格式，但具体方法可能有所不同。
-5. **在哪里可以找到有关处理复杂演示元素的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获取详细指南和 API 参考。
+**我可以使用 Aspose.Slides Python 导出没有 OLE 数据的演示文稿吗？**  
+是的，你可以设置 `include_ole_data` 如果 PDF 中不需要 OLE 对象，则为 False。
+
+**我可以处理的 PowerPoint 文件的大小有限制吗？**  
+没有具体的限制，但较大的文件可能需要更多的内存和处理时间。
+
+**如何处理具有多个嵌入对象的演示文稿？**  
+适用相同的程序；确保所有 OLE 数据都包含在您的导出选项中。
+
+**此方法可以将演示文稿转换为 PDF 以外的格式吗？**  
+Aspose.Slides 支持各种格式，但具体方法可能有所不同。
+
+**在哪里可以找到有关处理复杂演示元素的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获取详细指南和 API 参考。
 
 ## 资源
 

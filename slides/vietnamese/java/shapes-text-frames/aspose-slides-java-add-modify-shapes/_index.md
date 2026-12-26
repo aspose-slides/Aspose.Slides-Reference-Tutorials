@@ -184,7 +184,9 @@ class ModifyShapeProperties {
 Làm chủ Aspose.Slides for Java cho phép bạn tự động tạo slide, thêm hình dạng và sửa đổi thuộc tính một cách hiệu quả. Điều này giúp tiết kiệm thời gian và đảm bảo tính nhất quán giữa các bài thuyết trình. Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các dự án hoặc quy trình làm việc lớn hơn để tận dụng tối đa khả năng của thư viện.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo và cung cấp cơ chế dự phòng.
-2. **Tôi có thể thêm hình dạng tùy chỉnh bằng Aspose.Slides cho Java không?**
-   - Có, bạn có thể tạo các hình dạng tùy chỉnh bằng cách xác định tọa độ và thuộc tính của chúng.
+
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Slides?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo và cung cấp cơ chế dự phòng.
+
+**Tôi có thể thêm hình dạng tùy chỉnh bằng Aspose.Slides cho Java không?**  
+Có, bạn có thể tạo các hình dạng tùy chỉnh bằng cách xác định tọa độ và thuộc tính của chúng.

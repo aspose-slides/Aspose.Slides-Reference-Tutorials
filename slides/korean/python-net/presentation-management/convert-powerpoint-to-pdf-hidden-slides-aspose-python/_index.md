@@ -103,16 +103,21 @@ PPTX를 숨겨진 슬라이드가 포함된 PDF로 변환하는 것이 유익한
 더 자세히 알아보려면 Aspose.Slides가 제공하는 다른 기능을 시험해 보거나 프로젝트에서 다른 데이터 처리 시스템과 통합해 보세요. 다음 프로젝트에서 이 솔루션을 구현해 보는 것을 주저하지 마세요!
 
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python 애플리케이션 내에서 PowerPoint 프레젠테이션을 조작할 수 있는 강력한 라이브러리입니다.
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - 명령을 사용하세요 `pip install aspose.slides`.
-3. **숨겨진 슬라이드 없이도 슬라이드를 변환할 수 있나요?**
-   - 네, 간단히 설정하세요 `pdf_options.show_hidden_slides = False`.
-4. **이 기능은 무료로 제공되나요?**
-   - 평가판은 기능이 제한되어 있습니다.
-5. **변환에 실패하면 어떻게 해야 하나요?**
-   - 파일 경로를 확인하고 필요한 경우 유효한 라이선스가 있는지 확인하세요.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python 애플리케이션 내에서 PowerPoint 프레젠테이션을 조작할 수 있는 강력한 라이브러리입니다.
+
+**Aspose.Slides를 어떻게 설치하나요?**  
+명령을 사용하세요 `pip install aspose.slides`.
+
+**숨겨진 슬라이드 없이도 슬라이드를 변환할 수 있나요?**  
+네, 간단히 설정하세요 `pdf_options.show_hidden_slides = False`.
+
+**이 기능은 무료로 제공되나요?**  
+평가판은 기능이 제한되어 있습니다.
+
+**변환에 실패하면 어떻게 해야 하나요?**  
+파일 경로를 확인하고 필요한 경우 유효한 라이선스가 있는지 확인하세요.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

@@ -123,16 +123,21 @@ Para garantir uma implementação eficiente:
 Você domina a configuração de marcadores numerados personalizados no PowerPoint usando o Aspose.Slides .NET. Este recurso é inestimável para criar apresentações estruturadas e personalizadas. Explore outros recursos do Aspose.Slides ou integre-o a diferentes sistemas para geração automatizada de relatórios. Em caso de dúvidas, visite o site [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides .NET?**
-   - Use os comandos do Gerenciador de Pacotes NuGet ou da CLI do .NET, conforme descrito neste tutorial.
-2. **Posso definir a numeração de marcadores para todos os slides de uma só vez?**
-   - Sim, repita cada slide e aplique a mesma lógica de formatação.
-3. **Quais são alguns problemas comuns com marcadores personalizados?**
-   - Problemas comuns incluem sequências de numeração incorretas ou incompatibilidades de formato de texto; certifique-se de que os parâmetros estejam definidos corretamente.
-4. **Como lidar com exceções ao salvar apresentações?**
-   - Implemente blocos try-catch para gerenciar quaisquer erros relacionados ao sistema de arquivos com elegância.
-5. **Existe um limite para o número de marcadores que posso personalizar?**
-   - Não, você pode personalizar quantos marcadores forem necessários; considerações de desempenho se aplicam com base nos recursos da sua máquina.
+
+**Como instalo o Aspose.Slides .NET?**  
+Use os comandos do Gerenciador de Pacotes NuGet ou da CLI do .NET, conforme descrito neste tutorial.
+
+**Posso definir a numeração de marcadores para todos os slides de uma só vez?**  
+Sim, repita cada slide e aplique a mesma lógica de formatação.
+
+**Quais são alguns problemas comuns com marcadores personalizados?**  
+Problemas comuns incluem sequências de numeração incorretas ou incompatibilidades de formato de texto; certifique-se de que os parâmetros estejam definidos corretamente.
+
+**Como lidar com exceções ao salvar apresentações?**  
+Implemente blocos try-catch para gerenciar quaisquer erros relacionados ao sistema de arquivos com elegância.
+
+**Existe um limite para o número de marcadores que posso personalizar?**  
+Não, você pode personalizar quantos marcadores forem necessários; considerações de desempenho se aplicam com base nos recursos da sua máquina.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

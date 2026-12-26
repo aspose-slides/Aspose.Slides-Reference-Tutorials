@@ -139,25 +139,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.Slides, puoi provare ad a
 
 ## Sezione FAQ
 
-1. **Che cos'è una regola di fallback del font?**
-   
-   Una regola di fallback dei font specifica i font alternativi da utilizzare quando il font principale non è disponibile per determinati caratteri.
+**Che cos'è una regola di fallback del font?**  
+Una regola di fallback dei font specifica i font alternativi da utilizzare quando il font principale non è disponibile per determinati caratteri.
 
-2. **Come faccio a testare le mie regole di fallback sui font?**
-   
-   Crea documenti di esempio contenenti intervalli Unicode specifici e controllane il rendering su diverse piattaforme.
+**Come faccio a testare le mie regole di fallback sui font?**  
+Crea documenti di esempio contenenti intervalli Unicode specifici e controllane il rendering su diverse piattaforme.
 
-3. **Aspose.Slides può gestire tutti gli intervalli Unicode?**
-   
-   Sì, ma assicurati di mappare ogni intervallo richiesto sui font appropriati.
+**Aspose.Slides può gestire tutti gli intervalli Unicode?**  
+Sì, ma assicurati di mappare ogni intervallo richiesto sui font appropriati.
 
-4. **Cosa devo fare se un font non è disponibile?**
-   
-   Assicurati che le regole di fallback siano impostate correttamente o che includano i font necessari nel pacchetto di distribuzione.
+**Cosa devo fare se un font non è disponibile?**  
+Assicurati che le regole di fallback siano impostate correttamente o che includano i font necessari nel pacchetto di distribuzione.
 
-5. **Esiste un limite al numero di regole di fallback?**
-   
-   Non esiste un limite rigido, ma regole eccessive possono influire sulle prestazioni e sull'utilizzo della memoria.
+**Esiste un limite al numero di regole di fallback?**  
+Non esiste un limite rigido, ma regole eccessive possono influire sulle prestazioni e sull'utilizzo della memoria.
 
 ## Risorse
 

@@ -195,13 +195,17 @@ En suivant ce tutoriel, vous avez appris à ajouter et personnaliser des cadres 
 
 ## Section FAQ
 
-1. **Puis-je intégrer des fichiers PDF à l'aide d'Aspose.Slides ?**
-   - Oui, en suivant des étapes similaires à celles de l’intégration de documents Excel ou Word.
-2. **Comment gérer de grandes présentations avec de nombreux objets OLE ?**
-   - Optimisez votre code pour la gestion de la mémoire et envisagez de diviser la présentation si nécessaire.
-3. **Quels formats de fichiers sont pris en charge pour l'incorporation d'objets OLE ?**
-   - Aspose.Slides prend en charge une variété de formats de fichiers, notamment Excel, Word, PDF, etc.
-4. **Est-il possible de modifier des documents intégrés directement dans PowerPoint ?**
-   - Bien que vous puissiez interagir avec le document intégré, la modification nécessite l'ouverture du format de fichier d'origine.
-5. **Puis-je utiliser Aspose.Slides pour .NET sans licence ?**
-   - Vous pouvez l'essayer avec des limitations ; l'acquisition d'une licence supprime les filigranes et débloque toutes les fonctionnalités.
+**Puis-je intégrer des fichiers PDF à l'aide d'Aspose.Slides ?**  
+Oui, en suivant des étapes similaires à celles de l’intégration de documents Excel ou Word.
+
+**Comment gérer de grandes présentations avec de nombreux objets OLE ?**  
+Optimisez votre code pour la gestion de la mémoire et envisagez de diviser la présentation si nécessaire.
+
+**Quels formats de fichiers sont pris en charge pour l'incorporation d'objets OLE ?**  
+Aspose.Slides prend en charge une variété de formats de fichiers, notamment Excel, Word, PDF, etc.
+
+**Est-il possible de modifier des documents intégrés directement dans PowerPoint ?**  
+Bien que vous puissiez interagir avec le document intégré, la modification nécessite l'ouverture du format de fichier d'origine.
+
+**Puis-je utiliser Aspose.Slides pour .NET sans licence ?**  
+Vous pouvez l'essayer avec des limitations ; l'acquisition d'une licence supprime les filigranes et débloque toutes les fonctionnalités.

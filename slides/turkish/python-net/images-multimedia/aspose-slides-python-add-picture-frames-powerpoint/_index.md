@@ -171,20 +171,20 @@ Aspose.Slides for Python ile PowerPoint'te resim çerçeveleri ekleme ve biçiml
 
 ## SSS Bölümü (H2)
 
-1. **Resim çerçevesinin kenarlık rengini nasıl değiştirebilirim?**
-   - Ayarlamak `cf.line_format.fill_format.solid_fill_color.color` istenilen herhangi bir `drawing.Color`.
+**Resim çerçevesinin kenarlık rengini nasıl değiştirebilirim?**  
+Ayarlamak `cf.line_format.fill_format.solid_fill_color.color` istenilen herhangi bir `drawing.Color`.
 
-2. **Resimleri çerçeveler içerisinde döndürebilir miyim?**
-   - Evet, kullanın `cf.rotation` Tercih ettiğiniz açıyı ayarlama özelliği.
+**Resimleri çerçeveler içerisinde döndürebilir miyim?**  
+Evet, kullanın `cf.rotation` Tercih ettiğiniz açıyı ayarlama özelliği.
 
-3. **Bir slayta birden fazla resim çerçevesi eklemek mümkün müdür?**
-   - Kesinlikle! Çerçevelemek istediğiniz her resim için 4. ve 5. Adımları tekrarlayın.
+**Bir slayta birden fazla resim çerçevesi eklemek mümkün müdür?**  
+Kesinlikle! Çerçevelemek istediğiniz her resim için 4. ve 5. Adımları tekrarlayın.
 
-4. **Ya görselim varsayılan boyutlara uymuyorsa?**
-   - Çağrı sırasında genişlik ve yükseklik parametrelerini değiştirin `add_picture_frame`.
+**Ya görselim varsayılan boyutlara uymuyorsa?**  
+Çağrı sırasında genişlik ve yükseklik parametrelerini değiştirin `add_picture_frame`.
 
-5. **Aspose.Slides kurulumunda oluşan hataları nasıl giderebilirim?**
-   - Python sürüm uyumluluğunuzu kontrol edin, tüm bağımlılıkların kurulu olduğundan emin olun ve danışın [Aspose Forumları](https://forum.aspose.com/c/slides/11) Ek destek için.
+**Aspose.Slides kurulumunda oluşan hataları nasıl giderebilirim?**  
+Python sürüm uyumluluğunuzu kontrol edin, tüm bağımlılıkların kurulu olduğundan emin olun ve danışın [Aspose Forumları](https://forum.aspose.com/c/slides/11) Ek destek için.
 
 ## Kaynaklar
 - **Belgeleme**: Aspose.Slides özelliklerini daha derinlemesine inceleyin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).

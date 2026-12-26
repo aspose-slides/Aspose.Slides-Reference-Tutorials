@@ -175,20 +175,20 @@ Artık Aspose.Slides for .NET kullanarak sunumlarda font yedeklerini nasıl yön
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ta yazı tipi geri dönüş kuralı nedir?**
-   - Birincil yazı tipinin desteklemediği karakterler için alternatif yazı tipleri belirleyerek sistemler arasında tutarlı görüntüleme sağlar.
+**Aspose.Slides'ta yazı tipi geri dönüş kuralı nedir?**  
+Birincil yazı tipinin desteklemediği karakterler için alternatif yazı tipleri belirleyerek sistemler arasında tutarlı görüntüleme sağlar.
 
-2. **Sunumumun yazı tipi oluşturma özelliğini nasıl test edebilirim?**
-   - Slaytları görüntü olarak işleyin ve tutarsızlıkları kontrol etmek için farklı cihazlarda inceleyin.
+**Sunumumun yazı tipi oluşturma özelliğini nasıl test edebilirim?**  
+Slaytları görüntü olarak işleyin ve tutarsızlıkları kontrol etmek için farklı cihazlarda inceleyin.
 
-3. **Bu süreci bir dizi sunumda otomatikleştirebilir miyim?**
-   - Evet, .NET yeteneklerini kullanarak birden fazla dosyaya yedek kurallarının uygulanmasını betikleyin.
+**Bu süreci bir dizi sunumda otomatikleştirebilir miyim?**  
+Evet, .NET yeteneklerini kullanarak birden fazla dosyaya yedek kurallarının uygulanmasını betikleyin.
 
-4. **Sunumumda hala yanlış yazı tipleri görünüyorsa ne yapmalıyım?**
-   - Yedek kural aralıklarınızı doğrulayın ve tüm hedef sistemlere doğru yazı tiplerinin yüklendiğinden emin olun.
+**Sunumumda hala yanlış yazı tipleri görünüyorsa ne yapmalıyım?**  
+Yedek kural aralıklarınızı doğrulayın ve tüm hedef sistemlere doğru yazı tiplerinin yüklendiğinden emin olun.
 
-5. **Aspose.Slides büyük ölçekli uygulamalar için uygun mudur?**
-   - Kesinlikle, kapsamlı belge işleme işlemlerini yüksek verimlilikle gerçekleştirecek şekilde tasarlanmıştır.
+**Aspose.Slides büyük ölçekli uygulamalar için uygun mudur?**  
+Kesinlikle, kapsamlı belge işleme işlemlerini yüksek verimlilikle gerçekleştirecek şekilde tasarlanmıştır.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

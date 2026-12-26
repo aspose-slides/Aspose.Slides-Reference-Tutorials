@@ -147,16 +147,20 @@ Bu kılavuzu takip ederek, Python için Aspose.Slides'ı kullanarak sunumların�
 
 ## SSS Bölümü
 
-1. **Kural tabanlı yazı tipi değiştirme nedir?**
-   - Orijinal yazı tiplerine erişilemediğinde yedek yazı tiplerini belirtmenize olanak tanır ve tutarlı biçimlendirmeyi garanti eder.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`.
-3. **Birden fazla yazı tipini aynı anda değiştirebilir miyim?**
-   - Evet, birden fazla oluştur ve ekle `FontSubstRule` kural koleksiyonunuza nesneler.
-4. **Hedef yazı tipi de kullanılamıyorsa ne olur?**
-   - Kaynak veya hedef yazı tiplerinden hiçbiri erişilebilir değilse, Aspose.Slides varsayılan sistem yazı tipini kullanacaktır.
-5. **Oluşturabileceğim ikame kurallarının sayısında bir sınırlama var mı?**
-   - Açık bir sınır yoktur, ancak çok sayıda karmaşık kuralın olması performansı etkileyebilir.
+**Kural tabanlı yazı tipi değiştirme nedir?**  
+Orijinal yazı tiplerine erişilemediğinde yedek yazı tiplerini belirtmenize olanak tanır ve tutarlı biçimlendirmeyi garanti eder.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
+
+**Birden fazla yazı tipini aynı anda değiştirebilir miyim?**  
+Evet, birden fazla oluştur ve ekle `FontSubstRule` kural koleksiyonunuza nesneler.
+
+**Hedef yazı tipi de kullanılamıyorsa ne olur?**  
+Kaynak veya hedef yazı tiplerinden hiçbiri erişilebilir değilse, Aspose.Slides varsayılan sistem yazı tipini kullanacaktır.
+
+**Oluşturabileceğim ikame kurallarının sayısında bir sınırlama var mı?**  
+Açık bir sınır yoktur, ancak çok sayıda karmaşık kuralın olması performansı etkileyebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

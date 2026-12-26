@@ -116,17 +116,20 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/smart_art_access_shape.pptx") 
 
 ## 常见问题解答部分
 
-1. **PowerPoint 中的 SmartArt 是什么？**
-   - SmartArt 是指可以在演示文稿中直观地呈现信息的图形集合。
-   
-2. **如何开始使用 Aspose.Slides for Python？**
-   - 通过 pip 安装并从 Aspose 网站获取许可证。
-3. **我可以在任何 PowerPoint 文件上使用此方法吗？**
-   - 是的，只要它包含可通过编程访问的 SmartArt 元素。
-4. **如果我的布局无法被识别怎么办？**
-   - 仔细检查演示文稿的内容并确保其与 Aspose.Slides 中预定义的布局相匹配。
-5. **我可以处理的幻灯片数量有限制吗？**
-   - 没有明确的限制，但由于资源限制，性能可能会随着幻灯片数量而变化。
+**PowerPoint 中的 SmartArt 是什么？**  
+SmartArt 是指可以在演示文稿中直观地呈现信息的图形集合。
+
+**如何开始使用 Aspose.Slides for Python？**  
+通过 pip 安装并从 Aspose 网站获取许可证。
+
+**我可以在任何 PowerPoint 文件上使用此方法吗？**  
+是的，只要它包含可通过编程访问的 SmartArt 元素。
+
+**如果我的布局无法被识别怎么办？**  
+仔细检查演示文稿的内容并确保其与 Aspose.Slides 中预定义的布局相匹配。
+
+**我可以处理的幻灯片数量有限制吗？**  
+没有明确的限制，但由于资源限制，性能可能会随着幻灯片数量而变化。
 
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)

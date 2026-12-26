@@ -111,16 +111,22 @@ presentation.Slides[0].WriteAsEmf(fileStream);
 考慮探索 Aspose.Slides 的更多高級功能，例如幻燈片動畫或多媒體內容提取。查看 [官方文檔](https://reference.aspose.com/slides/net/) 提供全面指導。
 **行動呼籲**：立即嘗試在您自己的專案中實施該解決方案，看看它如何簡化您的文件工作流程！
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個強大的函式庫，用於使用 .NET 以程式設計方式處理 PowerPoint 簡報。
-2. **我可以一次轉換多張投影片嗎？**
-   - 是的，迭代 `presentation.Slides` 並應用 `WriteAsEmf` 方法到每張投影片。
-3. **EMF 是唯一可用的格式嗎？**
-   - 不，Aspose.Slides 支援各種格式，包括 PDF、圖像等。
-4. **如何有效率地處理大型簡報？**
-   - 使用本指南中提到的效能技巧來實現最佳資源管理。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區和專業支援。
+
+**什麼是 Aspose.Slides？**  
+一個強大的函式庫，用於使用 .NET 以程式設計方式處理 PowerPoint 簡報。
+
+**我可以一次轉換多張投影片嗎？**  
+是的，迭代 `presentation.Slides` 並應用 `WriteAsEmf` 方法到每張投影片。
+
+**EMF 是唯一可用的格式嗎？**  
+不，Aspose.Slides 支援各種格式，包括 PDF、圖像等。
+
+**如何有效率地處理大型簡報？**  
+使用本指南中提到的效能技巧來實現最佳資源管理。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區和專業支援。
+
 ## 資源
 - **文件**：全面的 API 參考 [Aspose 文檔](https://reference.aspose.com/slides/net/)
 - **下載**：從取得最新軟體包 [發布](https://releases.aspose.com/slides/net/)

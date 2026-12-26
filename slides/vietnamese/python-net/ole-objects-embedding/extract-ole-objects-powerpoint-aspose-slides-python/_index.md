@@ -120,16 +120,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Đối tượng OLE là gì?**
-   - Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép nhúng nội dung từ các ứng dụng khác vào trong các slide PowerPoint.
-2. **Tôi có thể trích xuất nhiều đối tượng OLE cùng một lúc không?**
-   - Có, lặp lại các hình dạng trong slide để truy cập và trích xuất dữ liệu từ mỗi khung đối tượng OLE.
-3. **Có thể giải nén những loại tập tin nào?**
-   - Bất kỳ tệp nào được nhúng dưới dạng đối tượng OLE, chẳng hạn như bảng tính Excel hoặc PDF.
-4. **Làm thế nào để khắc phục sự cố khi trích xuất?**
-   - Xác minh rằng hình dạng thực sự là OleObjectFrame và đảm bảo đường dẫn tệp là chính xác.
-5. **Aspose.Slides có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng bạn sẽ cần giấy phép để tiếp tục sử dụng hoặc sử dụng cho mục đích thương mại.
+**Đối tượng OLE là gì?**  
+Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép nhúng nội dung từ các ứng dụng khác vào trong các slide PowerPoint.
+
+**Tôi có thể trích xuất nhiều đối tượng OLE cùng một lúc không?**  
+Có, lặp lại các hình dạng trong slide để truy cập và trích xuất dữ liệu từ mỗi khung đối tượng OLE.
+
+**Có thể giải nén những loại tập tin nào?**  
+Bất kỳ tệp nào được nhúng dưới dạng đối tượng OLE, chẳng hạn như bảng tính Excel hoặc PDF.
+
+**Làm thế nào để khắc phục sự cố khi trích xuất?**  
+Xác minh rằng hình dạng thực sự là OleObjectFrame và đảm bảo đường dẫn tệp là chính xác.
+
+**Aspose.Slides có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng bạn sẽ cần giấy phép để tiếp tục sử dụng hoặc sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -168,16 +168,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan konvertálhatsz PowerPoint prezent�
 
 ## GYIK szekció
 
-1. **Mi a különbség a PDF/A-1a és a PDF/A-1b között?**
-   - A PDF/A-1a a metaadatok beágyazására összpontosít a hosszú távú archiválás érdekében, míg a PDF/A-1b metaadatok nélküli vizuális hűséget biztosít.
-2. **Konvertálhatok prezentációkat PDF-től eltérő formátumba az Aspose.Slides segítségével?**
-   - Igen, az Aspose.Slides támogatja a különféle formátumokba, például képekbe és HTML-be történő exportálást.
-3. **Mit tegyek, ha a konvertált PDF fájlom nem nyílik meg megfelelően?**
-   - Ellenőrizze a megfelelőségi beállításokat, és győződjön meg arról, hogy az átalakítási folyamat megfelel a szükséges szabványoknak.
-4. **Hogyan kezelhetek hatékonyan nagy PowerPoint fájlokat az Aspose.Slides segítségével?**
-   - Fontold meg a diák egyenkénti feldolgozását vagy a memóriahasználat optimalizálását az Aspose irányelvei szerint.
-5. **Hol találok további forrásokat az Aspose.Slides for Python témában?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és további támogatásért és példákért böngésszen a közösségi fórumokon.
+**Mi a különbség a PDF/A-1a és a PDF/A-1b között?**  
+A PDF/A-1a a metaadatok beágyazására összpontosít a hosszú távú archiválás érdekében, míg a PDF/A-1b metaadatok nélküli vizuális hűséget biztosít.
+
+**Konvertálhatok prezentációkat PDF-től eltérő formátumba az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides támogatja a különféle formátumokba, például képekbe és HTML-be történő exportálást.
+
+**Mit tegyek, ha a konvertált PDF fájlom nem nyílik meg megfelelően?**  
+Ellenőrizze a megfelelőségi beállításokat, és győződjön meg arról, hogy az átalakítási folyamat megfelel a szükséges szabványoknak.
+
+**Hogyan kezelhetek hatékonyan nagy PowerPoint fájlokat az Aspose.Slides segítségével?**  
+Fontold meg a diák egyenkénti feldolgozását vagy a memóriahasználat optimalizálását az Aspose irányelvei szerint.
+
+**Hol találok további forrásokat az Aspose.Slides for Python témában?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és további támogatásért és példákért böngésszen a közösségi fórumokon.
 
 ## Erőforrás
 - Dokumentáció: [Aspose diák Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -120,16 +120,21 @@ Aplicar un efecto de sombra interior con Aspose.Slides para Python puede mejorar
 Para explorar más a fondo lo que ofrece Aspose.Slides, considere experimentar con otros efectos y funciones disponibles en la biblioteca.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo aplicar múltiples efectos a un solo marco de texto?**
-   - Sí, Aspose.Slides admite la aplicación de varios efectos simultáneamente para mejorar las imágenes de su presentación.
-2. **¿Cómo ajusto los componentes de color de la sombra individualmente?**
-   - Modificar el `shadow_color` atributos (por ejemplo, `.r`, `.g`, `.b`) directamente para un control preciso del color.
-3. **¿Es posible aplicar estos efectos de forma masiva en todas las diapositivas?**
-   - Sí, itere sobre colecciones de diapositivas y aplique efectos según sea necesario mediante programación.
-4. **¿Qué pasa si falla mi instalación de Aspose.Slides?**
-   - Verifique la configuración de su entorno Python y asegúrese de la compatibilidad con la versión de la biblioteca que está instalando.
-5. **¿Cómo puedo contribuir o sugerir mejoras para Aspose.Slides?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para compartir comentarios o sugerencias.
+
+**¿Puedo aplicar múltiples efectos a un solo marco de texto?**  
+Sí, Aspose.Slides admite la aplicación de varios efectos simultáneamente para mejorar las imágenes de su presentación.
+
+**¿Cómo ajusto los componentes de color de la sombra individualmente?**  
+Modificar el `shadow_color` atributos (por ejemplo, `.r`, `.g`, `.b`) directamente para un control preciso del color.
+
+**¿Es posible aplicar estos efectos de forma masiva en todas las diapositivas?**  
+Sí, itere sobre colecciones de diapositivas y aplique efectos según sea necesario mediante programación.
+
+**¿Qué pasa si falla mi instalación de Aspose.Slides?**  
+Verifique la configuración de su entorno Python y asegúrese de la compatibilidad con la versión de la biblioteca que está instalando.
+
+**¿Cómo puedo contribuir o sugerir mejoras para Aspose.Slides?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para compartir comentarios o sugerencias.
 
 ## Recursos
 - **Documentación**:Explore referencias API detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

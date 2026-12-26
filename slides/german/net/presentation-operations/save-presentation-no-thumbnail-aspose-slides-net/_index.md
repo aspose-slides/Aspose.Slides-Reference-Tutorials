@@ -124,20 +124,20 @@ Die nächsten Schritte umfassen die Erkundung weiterer Funktionen von Aspose.Sli
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Präsentationen mit .NET.
+**Was ist Aspose.Slides?**  
+Eine Bibliothek zum programmgesteuerten Verwalten von PowerPoint-Präsentationen mit .NET.
 
-2. **Wie installiere ich Aspose.Slides?**
-   - Verwenden Sie die bereitgestellten Installationsbefehle im Paketmanager Ihrer Entwicklungsumgebung.
+**Wie installiere ich Aspose.Slides?**  
+Verwenden Sie die bereitgestellten Installationsbefehle im Paketmanager Ihrer Entwicklungsumgebung.
 
-3. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, zum Testen der Kernfunktionen ist eine Testversion verfügbar.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, zum Testen der Kernfunktionen ist eine Testversion verfügbar.
 
-4. **Beeinflusst diese Methode andere Präsentationsfunktionen?**
-   - Nein, es wirkt sich nur auf die Miniaturbildgenerierung während des Speicherns aus.
+**Beeinflusst diese Methode andere Präsentationsfunktionen?**  
+Nein, es wirkt sich nur auf die Miniaturbildgenerierung während des Speicherns aus.
 
-5. **Was ist, wenn meine Präsentationen benutzerdefinierte Miniaturansichten haben?**
-   - Diese Einstellung bewahrt vorhandene Miniaturansichten, indem sie nicht überschrieben werden.
+**Was ist, wenn meine Präsentationen benutzerdefinierte Miniaturansichten haben?**  
+Diese Einstellung bewahrt vorhandene Miniaturansichten, indem sie nicht überschrieben werden.
 
 ## Ressourcen
 

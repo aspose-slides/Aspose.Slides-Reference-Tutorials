@@ -202,17 +202,17 @@ Ready to put your newfound knowledge into practice? Try implementing the solutio
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**  
-   A library that enables developers to create, manipulate, and save PowerPoint presentations in Java without requiring Microsoft Office.
-   
-2. **Can I use Aspose.Slides with any version of JDK?**  
-   This guide uses JDK16; however, you can check the [Aspose documentation](https://docs.aspose.com/slides/java/) for compatibility with other versions.
+**What is Aspose.Slides for Java?**  
+A library that enables developers to create, manipulate, and save PowerPoint presentations in Java without requiring Microsoft Office.
 
-3. **Is a license required to use Aspose.Slides?**  
-   Yes, a license is needed for full functionality. You can start with a free trial or request a temporary license for testing purposes.
+**Can I use Aspose.Slides with any version of JDK?**  
+This guide uses JDK16; however, you can check the [Aspose documentation](https://docs.aspose.com/slides/java/) for compatibility with other versions.
 
-4. **How do I handle exceptions when manipulating presentations?**  
-   Use Java's try-catch blocks to manage potential errors during file operations and presentation manipulations.
+**Is a license required to use Aspose.Slides?**  
+Yes, a license is needed for full functionality. You can start with a free trial or request a temporary license for testing purposes.
 
-5. **Can Aspose.Slides be integrated into existing applications?**  
-   Yes, it can easily integrate with various Java applications, enhancing PowerPoint automation capabilities.
+**How do I handle exceptions when manipulating presentations?**  
+Use Java's try-catch blocks to manage potential errors during file operations and presentation manipulations.
+
+**Can Aspose.Slides be integrated into existing applications?**  
+Yes, it can easily integrate with various Java applications, enhancing PowerPoint automation capabilities.

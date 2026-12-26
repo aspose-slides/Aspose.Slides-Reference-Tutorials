@@ -143,16 +143,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cập nhật đường dẫn sổ làm việc bên ngoài?**
-   - Sửa đổi chuỗi đường dẫn tệp trong `set_external_workbook()` để trỏ đến vị trí tệp Excel mới của bạn.
-2. **Điều gì xảy ra nếu tệp Excel bị thiếu?**
-   - Đảm bảo tệp được chỉ định tồn tại; nếu không, Aspose.Slides có thể báo lỗi khi cố gắng truy cập dữ liệu.
-3. **Tôi có thể liên kết nhiều biểu đồ với nhiều bảng tính khác nhau không?**
-   - Có, mỗi biểu đồ có thể được liên kết với một sổ làm việc riêng biệt bằng cách sử dụng `set_external_workbook()` phương pháp.
-4. **Có khả năng cập nhật dữ liệu tự động không?**
-   - Hiện tại, tính năng này hỗ trợ tắt tính năng cập nhật tự động; hãy kiểm tra các bản cập nhật trong tài liệu Aspose.Slides để biết các tính năng mới.
-5. **Làm thế nào để khắc phục sự cố kết nối với tệp Excel?**
-   - Xác minh đường dẫn tệp và quyền; đảm bảo môi trường Python của bạn có thể truy cập vào thư mục lưu trữ sổ làm việc.
+**Làm thế nào để cập nhật đường dẫn sổ làm việc bên ngoài?**  
+Sửa đổi chuỗi đường dẫn tệp trong `set_external_workbook()` để trỏ đến vị trí tệp Excel mới của bạn.
+
+**Điều gì xảy ra nếu tệp Excel bị thiếu?**  
+Đảm bảo tệp được chỉ định tồn tại; nếu không, Aspose.Slides có thể báo lỗi khi cố gắng truy cập dữ liệu.
+
+**Tôi có thể liên kết nhiều biểu đồ với nhiều bảng tính khác nhau không?**  
+Có, mỗi biểu đồ có thể được liên kết với một sổ làm việc riêng biệt bằng cách sử dụng `set_external_workbook()` phương pháp.
+
+**Có khả năng cập nhật dữ liệu tự động không?**  
+Hiện tại, tính năng này hỗ trợ tắt tính năng cập nhật tự động; hãy kiểm tra các bản cập nhật trong tài liệu Aspose.Slides để biết các tính năng mới.
+
+**Làm thế nào để khắc phục sự cố kết nối với tệp Excel?**  
+Xác minh đường dẫn tệp và quyền; đảm bảo môi trường Python của bạn có thể truy cập vào thư mục lưu trữ sổ làm việc.
 
 ## Tài nguyên
 

@@ -148,16 +148,21 @@ Anda telah mempelajari cara memanipulasi SmartArt dalam presentasi PowerPoint me
 **Langkah Berikutnya:** Jelajahi fitur lain dari Aspose.Slides untuk .NET dengan memeriksa dokumentasi lengkap mereka di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 
 ## Bagian FAQ
-1. **Bisakah saya memanipulasi SmartArt dalam presentasi tanpa lisensi?**
-   - Anda dapat menggunakan perpustakaan dengan batasan menggunakan lisensi uji coba gratis.
-2. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan dengan mengerjakan bagian-bagian presentasi yang lebih kecil pada satu waktu dan membuang objek ketika tidak diperlukan.
-3. **Apakah Aspose.Slides kompatibel dengan semua format PowerPoint?**
-   - Ya, ini mendukung sebagian besar format populer seperti PPTX, PPTM, dll.
-4. **Bisakah saya memanipulasi bentuk lain selain SmartArt?**
-   - Tentu saja! Aspose.Slides memungkinkan manipulasi berbagai jenis bentuk.
-5. **Apa yang harus saya lakukan jika saya menemui kesalahan selama penghapusan node?**
-   - Pastikan Anda memeriksa keberadaan dan jumlah node anak sebelum mencoba menghapusnya.
+
+**Bisakah saya memanipulasi SmartArt dalam presentasi tanpa lisensi?**  
+Anda dapat menggunakan perpustakaan dengan batasan menggunakan lisensi uji coba gratis.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan dengan mengerjakan bagian-bagian presentasi yang lebih kecil pada satu waktu dan membuang objek ketika tidak diperlukan.
+
+**Apakah Aspose.Slides kompatibel dengan semua format PowerPoint?**  
+Ya, ini mendukung sebagian besar format populer seperti PPTX, PPTM, dll.
+
+**Bisakah saya memanipulasi bentuk lain selain SmartArt?**  
+Tentu saja! Aspose.Slides memungkinkan manipulasi berbagai jenis bentuk.
+
+**Apa yang harus saya lakukan jika saya menemui kesalahan selama penghapusan node?**  
+Pastikan Anda memeriksa keberadaan dan jumlah node anak sebelum mencoba menghapusnya.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)

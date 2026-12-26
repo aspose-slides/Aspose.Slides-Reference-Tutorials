@@ -126,16 +126,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz vissza munkafüzet
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben, és nézd meg a különbséget a prezentációs munkafolyamataidon!
 
 ## GYIK szekció
-1. **Visszaállíthatok munkafüzeteket hálózati meghajtókon lévő fájlokhoz csatolt diagramokból?**
-   - Igen, amennyiben a fájlelérési utak futásidőben elérhetők.
-2. **Mi van, ha a diagram adataim nem megfelelően vannak helyreállítva?**
-   - A helyreállítás előtt ellenőrizze a betöltési beállításokat, és győződjön meg arról, hogy a diagramban a külső referenciák helyesen vannak beállítva.
-3. **Van-e korlátozás arra vonatkozóan, hogy egy prezentációban hány diagramból tudok adatokat helyreállítani?**
-   - Nem, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-4. **Hogyan kezeli az Aspose.Slides a PowerPoint fájlok különböző verzióit?**
-   - Számos formátumot támogat, biztosítva a kompatibilitást a különböző verziók között.
-5. **Használhatom ezt a funkciót más diagramtípusokkal is az Excel-diagramokon kívül?**
-   - Elsősorban Excelhez kapcsolódó adatokhoz készült, de más diagramtípusok támogatásával kapcsolatban tekintse meg a dokumentációt.
+
+**Visszaállíthatok munkafüzeteket hálózati meghajtókon lévő fájlokhoz csatolt diagramokból?**  
+Igen, amennyiben a fájlelérési utak futásidőben elérhetők.
+
+**Mi van, ha a diagram adataim nem megfelelően vannak helyreállítva?**  
+A helyreállítás előtt ellenőrizze a betöltési beállításokat, és győződjön meg arról, hogy a diagramban a külső referenciák helyesen vannak beállítva.
+
+**Van-e korlátozás arra vonatkozóan, hogy egy prezentációban hány diagramból tudok adatokat helyreállítani?**  
+Nem, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Hogyan kezeli az Aspose.Slides a PowerPoint fájlok különböző verzióit?**  
+Számos formátumot támogat, biztosítva a kompatibilitást a különböző verziók között.
+
+**Használhatom ezt a funkciót más diagramtípusokkal is az Excel-diagramokon kívül?**  
+Elsősorban Excelhez kapcsolódó adatokhoz készült, de más diagramtípusok támogatásával kapcsolatban tekintse meg a dokumentációt.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

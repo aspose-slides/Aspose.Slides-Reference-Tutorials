@@ -148,16 +148,20 @@ Készen állsz a továbblépésre? Próbáld meg megvalósítani a megoldást a 
 
 ## GYIK szekció
 
-1. **Hozzáférhetek az egyéni tulajdonságokhoz is?**
-   - Igen, `IDocumentProperties` támogatja az egyéni tulajdonságok lekérését és beállítását is.
-2. **Mi van, ha a prezentációs fájlom titkosítva van?**
-   - Jelszót kell megadnia a prezentáció betöltésekor a következő használatával: `Presentation.load(...)` egy jelszavakat elfogadó túlterheléssel.
-3. **Vannak támogatások más Microsoft Office formátumokhoz?**
-   - Az Aspose.Slides számos formátumot támogat, beleértve a PPT-t, a PPTX-et és az ODP-t.
-4. **Hogyan kezeljem a kivételeket az Aspose.Slides műveletekben?**
-   - Használj try-catch blokkokat a potenciális problémák kezelésére `IOException` vagy egyéni Aspose kivételek.
-5. **Használhatom az Aspose.Slides-t egy felhőalapú platformon?**
-   - Igen, fontolja meg a használatát [Aspose Cloud API-k](https://products.aspose.cloud/slides/family/) felhőalapú alkalmazásokhoz.
+**Hozzáférhetek az egyéni tulajdonságokhoz is?**  
+Igen, `IDocumentProperties` támogatja az egyéni tulajdonságok lekérését és beállítását is.
+
+**Mi van, ha a prezentációs fájlom titkosítva van?**  
+Jelszót kell megadnia a prezentáció betöltésekor a következő használatával: `Presentation.load(...)` egy jelszavakat elfogadó túlterheléssel.
+
+**Vannak támogatások más Microsoft Office formátumokhoz?**  
+Az Aspose.Slides számos formátumot támogat, beleértve a PPT-t, a PPTX-et és az ODP-t.
+
+**Hogyan kezeljem a kivételeket az Aspose.Slides műveletekben?**  
+Használj try-catch blokkokat a potenciális problémák kezelésére `IOException` vagy egyéni Aspose kivételek.
+
+**Használhatom az Aspose.Slides-t egy felhőalapú platformon?**  
+Igen, fontolja meg a használatát [Aspose Cloud API-k](https://products.aspose.cloud/slides/family/) felhőalapú alkalmazásokhoz.
 
 ## Erőforrás
 

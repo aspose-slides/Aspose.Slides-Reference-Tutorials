@@ -168,20 +168,20 @@ Prêt à améliorer la gestion de vos présentations PowerPoint ? Commencez à 
 
 ## Section FAQ
 
-1. **Quelles versions de PowerPoint Aspose.Slides prend-il en charge ?**
-   - Il prend en charge une large gamme, des formats plus anciens comme PPT95 aux plus récents comme PPTX et ODP.
+**Quelles versions de PowerPoint Aspose.Slides prend-il en charge ?**  
+Il prend en charge une large gamme, des formats plus anciens comme PPT95 aux plus récents comme PPTX et ODP.
 
-2. **Puis-je modifier le contenu des diapositives à l’aide d’Aspose.Slides ?**
-   - Absolument ! Vous pouvez mettre à jour du texte, des images, des formes et bien plus encore par programmation.
+**Puis-je modifier le contenu des diapositives à l’aide d’Aspose.Slides ?**  
+Absolument ! Vous pouvez mettre à jour du texte, des images, des formes et bien plus encore par programmation.
 
-3. **Comment gérer les exceptions dans Aspose.Slides ?**
-   - Utilisez des blocs try-catch pour gérer les erreurs potentielles avec élégance, en particulier lors du traitement des opérations d'E/S de fichiers.
+**Comment gérer les exceptions dans Aspose.Slides ?**  
+Utilisez des blocs try-catch pour gérer les erreurs potentielles avec élégance, en particulier lors du traitement des opérations d'E/S de fichiers.
 
-4. **Est-il possible de convertir des présentations dans différents formats ?**
-   - Oui, vous pouvez exporter des présentations vers différents formats, notamment des fichiers PDF et image.
+**Est-il possible de convertir des présentations dans différents formats ?**  
+Oui, vous pouvez exporter des présentations vers différents formats, notamment des fichiers PDF et image.
 
-5. **Aspose.Slides peut-il être utilisé dans des applications Web ?**
-   - Absolument ! Compatible avec .NET Core, il convient aussi bien aux environnements bureautiques qu'aux environnements web.
+**Aspose.Slides peut-il être utilisé dans des applications Web ?**  
+Absolument ! Compatible avec .NET Core, il convient aussi bien aux environnements bureautiques qu'aux environnements web.
 
 ## Ressources
 

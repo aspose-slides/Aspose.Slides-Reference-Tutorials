@@ -165,16 +165,20 @@ Redo att implementera det? Testa det i ditt nästa projekt!
 
 ## FAQ-sektion
 
-1. **Vilka är förutsättningarna för att använda Aspose.Slides?**
-   - Du behöver en .NET-utvecklingsmiljö och grundläggande förståelse för C#.
-2. **Hur hanterar jag fel vid textersättning?**
-   - Kontrollera om det finns nullreferenser och se till att filsökvägarna är korrekta.
-3. **Kan den här metoden fungera med alla PowerPoint-versioner?**
-   - Ja, Aspose.Slides stöder olika PowerPoint-format.
-4. **Vad händer om min presentation har flera bilder att uppdatera?**
-   - Gå igenom varje bild med en liknande metod som visas.
-5. **Kostar det något att använda Aspose.Slides för .NET?**
-   - Även om det finns en gratis provperiod kräver full åtkomst att man köper en licens.
+**Vilka är förutsättningarna för att använda Aspose.Slides?**  
+Du behöver en .NET-utvecklingsmiljö och grundläggande förståelse för C#.
+
+**Hur hanterar jag fel vid textersättning?**  
+Kontrollera om det finns nullreferenser och se till att filsökvägarna är korrekta.
+
+**Kan den här metoden fungera med alla PowerPoint-versioner?**  
+Ja, Aspose.Slides stöder olika PowerPoint-format.
+
+**Vad händer om min presentation har flera bilder att uppdatera?**  
+Gå igenom varje bild med en liknande metod som visas.
+
+**Kostar det något att använda Aspose.Slides för .NET?**  
+Även om det finns en gratis provperiod kräver full åtkomst att man köper en licens.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -200,20 +200,20 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides Python？**
-   - 一個用於以程式設計方式管理 PowerPoint 簡報的強大函式庫。
+**什麼是 Aspose.Slides Python？**  
+一個用於以程式設計方式管理 PowerPoint 簡報的強大函式庫。
 
-2. **如何在我的系統上安裝 Aspose.Slides？**
-   - 使用 `pip install aspose.slides` 輕鬆將其新增至您的 Python 環境。
+**如何在我的系統上安裝 Aspose.Slides？**  
+使用 `pip install aspose.slides` 輕鬆將其新增至您的 Python 環境。
 
-3. **我可以將它與任何版本的 PowerPoint 文件一起使用嗎？**
-   - 是的，Aspose.Slides 支援多種 PowerPoint 格式。
+**我可以將它與任何版本的 PowerPoint 文件一起使用嗎？**  
+是的，Aspose.Slides 支援多種 PowerPoint 格式。
 
-4. **在簡報中自動對齊文字有哪些好處？**
-   - 節省時間並確保幻燈片的一致性。
+**在簡報中自動對齊文字有哪些好處？**  
+節省時間並確保幻燈片的一致性。
 
-5. **在哪裡可以找到有關使用 Aspose.Slides 的更多資源？**
-   - 查看他們的官方文件和支援論壇以獲取詳細指導。
+**在哪裡可以找到有關使用 Aspose.Slides 的更多資源？**  
+查看他們的官方文件和支援論壇以獲取詳細指導。
 
 ## 資源
 - **文件:** [Aspose Slides Python 文檔](https://reference.aspose.com/slides/python-net/)

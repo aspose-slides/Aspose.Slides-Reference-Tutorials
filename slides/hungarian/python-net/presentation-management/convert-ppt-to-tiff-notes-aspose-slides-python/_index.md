@@ -123,16 +123,21 @@ Fontold meg az Aspose.Slides további funkcióinak felfedezését, például ví
 **Cselekvésre ösztönzés**Kísérletezz prezentációid konvertálásával még ma!
 
 ## GYIK szekció
-1. **Konvertálhatok PPT fájlokat jegyzetek nélkül?**
-   - Igen, egyszerűen hagyja ki a `NotesCommentsLayoutingOptions` konfiguráció.
-2. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - A próbaverzió jellemzően vízjeleket tartalmaz, és korlátozza a fájlok méretét vagy számát.
-3. **Hogyan javíthatom a konverziós sebességet?**
-   - Kevesebb diát dolgozzon fel egyszerre, és optimalizálja gépe erőforrásait a végrehajtás során.
-4. **Kompatibilis az Aspose.Slides más Python könyvtárakkal prezentációk feldolgozásához?**
-   - Igen, jól működik olyan könyvtárakkal együtt, mint a Pillow a képmanipulációhoz.
-5. **Mit tegyek, ha a TIFF fájl mérete túl nagy?**
-   - Fontolja meg a képek tömörítését vagy a dia felbontásának csökkentését a konvertálás előtt.
+
+**Konvertálhatok PPT fájlokat jegyzetek nélkül?**  
+Igen, egyszerűen hagyja ki a `NotesCommentsLayoutingOptions` konfiguráció.
+
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+A próbaverzió jellemzően vízjeleket tartalmaz, és korlátozza a fájlok méretét vagy számát.
+
+**Hogyan javíthatom a konverziós sebességet?**  
+Kevesebb diát dolgozzon fel egyszerre, és optimalizálja gépe erőforrásait a végrehajtás során.
+
+**Kompatibilis az Aspose.Slides más Python könyvtárakkal prezentációk feldolgozásához?**  
+Igen, jól működik olyan könyvtárakkal együtt, mint a Pillow a képmanipulációhoz.
+
+**Mit tegyek, ha a TIFF fájl mérete túl nagy?**  
+Fontolja meg a képek tömörítését vagy a dia felbontásának csökkentését a konvertálás előtt.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

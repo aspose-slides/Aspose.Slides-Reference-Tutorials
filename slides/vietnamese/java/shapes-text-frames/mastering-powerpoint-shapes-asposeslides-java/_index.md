@@ -165,12 +165,14 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu các hình dạng của tôi không khớp nhau thì sao?**
-   - Đảm bảo các chỉ số trang kết nối nằm trong giới hạn hợp lệ.
-2. **Tôi có thể sử dụng các loại hình dạng khác không?**
-   - Vâng, hãy khám phá nhiều `ShapeType` các tùy chọn có sẵn trong Aspose.Slides.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Triển khai các chiến lược tối ưu hóa hiệu suất đã thảo luận trước đó.
+**Nếu các hình dạng của tôi không khớp nhau thì sao?**  
+Đảm bảo các chỉ số trang kết nối nằm trong giới hạn hợp lệ.
+
+**Tôi có thể sử dụng các loại hình dạng khác không?**  
+Vâng, hãy khám phá nhiều `ShapeType` các tùy chọn có sẵn trong Aspose.Slides.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Triển khai các chiến lược tối ưu hóa hiệu suất đã thảo luận trước đó.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

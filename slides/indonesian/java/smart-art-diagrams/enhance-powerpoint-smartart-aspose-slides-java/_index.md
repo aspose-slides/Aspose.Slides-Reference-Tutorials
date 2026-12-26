@@ -145,20 +145,20 @@ Dengan mengikuti panduan ini, Anda telah belajar membuat dan menyesuaikan SmartA
 
 ## Bagian FAQ
 
-1. **Apa tata letak terbaik untuk diagram alur proses?**
-   - Itu `BasicProcess` tata letaknya ideal untuk proses yang sederhana.
+**Apa tata letak terbaik untuk diagram alur proses?**  
+Itu `BasicProcess` tata letaknya ideal untuk proses yang sederhana.
 
-2. **Bagaimana cara membalik arah SmartArt secara terprogram?**
-   - Gunakan `setReversed(true)` metode untuk mengubah orientasi.
+**Bagaimana cara membalik arah SmartArt secara terprogram?**  
+Gunakan `setReversed(true)` metode untuk mengubah orientasi.
 
-3. **Bisakah saya langsung menggunakan Aspose.Slides tanpa harus membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk tujuan pengujian.
+**Bisakah saya langsung menggunakan Aspose.Slides tanpa harus membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk tujuan pengujian.
 
-4. **Di mana saya dapat menemukan lebih banyak contoh manipulasi SmartArt?**
-   - Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan dan contoh terperinci.
+**Di mana saya dapat menemukan lebih banyak contoh manipulasi SmartArt?**  
+Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan dan contoh terperinci.
 
-5. **Apa persyaratan sistem untuk menjalankan Aspose.Slides di Java?**
-   - Pastikan JDK 16 atau yang lebih baru terinstal, dan lingkungan Anda mendukung Maven/Gradle.
+**Apa persyaratan sistem untuk menjalankan Aspose.Slides di Java?**  
+Pastikan JDK 16 atau yang lebih baru terinstal, dan lingkungan Anda mendukung Maven/Gradle.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

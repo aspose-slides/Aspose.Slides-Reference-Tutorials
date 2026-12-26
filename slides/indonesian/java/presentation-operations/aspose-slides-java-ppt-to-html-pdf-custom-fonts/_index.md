@@ -125,16 +125,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi presentasi
 Cobalah menerapkan konversi ini dalam proyek Anda atau jelajahi fitur yang lebih canggih dalam pustaka Aspose.Slides.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola dan mengonversi presentasi PowerPoint secara terprogram menggunakan Java.
-2. **Bisakah saya mengubah font secara dinamis selama konversi?**
-   - Ya, dengan menetapkan font default reguler yang berbeda seperti ditunjukkan dalam tutorial.
-3. **Apakah Aspose.Slides kompatibel dengan semua versi Java?**
-   - Mendukung beberapa versi JDK, tetapi versi 25.4 memerlukan setidaknya JDK 16.
-4. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk mengoptimalkan lingkungan Java Anda dan memanfaatkan fitur manajemen memori Aspose.Slides.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola dan mengonversi presentasi PowerPoint secara terprogram menggunakan Java.
+
+**Bisakah saya mengubah font secara dinamis selama konversi?**  
+Ya, dengan menetapkan font default reguler yang berbeda seperti ditunjukkan dalam tutorial.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi Java?**  
+Mendukung beberapa versi JDK, tetapi versi 25.4 memerlukan setidaknya JDK 16.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk mengoptimalkan lingkungan Java Anda dan memanfaatkan fitur manajemen memori Aspose.Slides.
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan resmi di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

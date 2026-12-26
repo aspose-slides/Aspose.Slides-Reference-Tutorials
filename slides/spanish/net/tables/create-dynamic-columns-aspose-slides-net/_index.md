@@ -138,20 +138,20 @@ Aprendió a agregar y configurar dinámicamente columnas en texto de PowerPoint 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice NuGet o el Administrador de paquetes como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice NuGet o el Administrador de paquetes como se describe en la sección de configuración.
 
-2. **¿Puedo agregar más de tres columnas de texto?**
-   - Sí, ajustar `format.ColumnCount` al número deseado de columnas.
+**¿Puedo agregar más de tres columnas de texto?**  
+Sí, ajustar `format.ColumnCount` al número deseado de columnas.
 
-3. **¿Qué pasa si mi texto se desborda dentro de una columna?**
-   - Considere ajustar el tamaño del texto o las dimensiones del contenedor.
+**¿Qué pasa si mi texto se desborda dentro de una columna?**  
+Considere ajustar el tamaño del texto o las dimensiones del contenedor.
 
-4. **¿Es posible cambiar el espaciado de columnas dinámicamente?**
-   - Por supuesto, modificar `format.ColumnSpacing` según sea necesario para diferentes diseños.
+**¿Es posible cambiar el espaciado de columnas dinámicamente?**  
+Por supuesto, modificar `format.ColumnSpacing` según sea necesario para diferentes diseños.
 
-5. **¿Se puede utilizar Aspose.Slides en proyectos comerciales?**
-   - Sí, después de adquirir una licencia válida de Aspose.
+**¿Se puede utilizar Aspose.Slides en proyectos comerciales?**  
+Sí, después de adquirir una licencia válida de Aspose.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -195,13 +195,17 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menambahkan dan menye
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyematkan berkas PDF menggunakan Aspose.Slides?**
-   - Ya, dengan mengikuti langkah serupa untuk menyematkan dokumen Excel atau Word.
-2. **Bagaimana cara menangani presentasi besar dengan banyak objek OLE?**
-   - Optimalkan kode Anda untuk manajemen memori dan pertimbangkan untuk membagi presentasi jika perlu.
-3. **Format file apa yang didukung untuk penyematan objek OLE?**
-   - Aspose.Slides mendukung berbagai format file, termasuk Excel, Word, PDF, dan banyak lagi.
-4. **Apakah mungkin untuk mengedit dokumen yang tertanam langsung di PowerPoint?**
-   - Meskipun Anda dapat berinteraksi dengan dokumen yang disematkan, pengeditan memerlukan pembukaan format file asli.
-5. **Bisakah saya menggunakan Aspose.Slides untuk .NET tanpa lisensi?**
-   - Anda dapat mencobanya dengan batasan; memperoleh lisensi akan menghapus tanda air dan membuka fungsionalitas penuh.
+**Bisakah saya menyematkan berkas PDF menggunakan Aspose.Slides?**  
+Ya, dengan mengikuti langkah serupa untuk menyematkan dokumen Excel atau Word.
+
+**Bagaimana cara menangani presentasi besar dengan banyak objek OLE?**  
+Optimalkan kode Anda untuk manajemen memori dan pertimbangkan untuk membagi presentasi jika perlu.
+
+**Format file apa yang didukung untuk penyematan objek OLE?**  
+Aspose.Slides mendukung berbagai format file, termasuk Excel, Word, PDF, dan banyak lagi.
+
+**Apakah mungkin untuk mengedit dokumen yang tertanam langsung di PowerPoint?**  
+Meskipun Anda dapat berinteraksi dengan dokumen yang disematkan, pengeditan memerlukan pembukaan format file asli.
+
+**Bisakah saya menggunakan Aspose.Slides untuk .NET tanpa lisensi?**  
+Anda dapat mencobanya dengan batasan; memperoleh lisensi akan menghapus tanda air dan membuka fungsionalitas penuh.

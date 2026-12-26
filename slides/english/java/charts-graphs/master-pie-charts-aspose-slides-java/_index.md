@@ -164,16 +164,21 @@ When working with Aspose.Slides:
 You've now mastered creating and customizing pie charts using Aspose.Slides for Java. From initializing your environment to saving polished presentations, these skills will elevate your data visualization capabilities. Continue exploring Aspose.Slides' extensive features to further enhance your projects!
 
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - A powerful library for manipulating PowerPoint files in Java.
-2. **How do I apply a license for Aspose.Slides?**
-   - Use the `setLicense` method with your license file path.
-3. **Can I customize other chart types besides pie charts?**
-   - Yes, Aspose.Slides supports various chart types including bar, line, and scatter charts.
-4. **What should I do if my presentation isn't saving correctly?**
-   - Ensure the output directory is writable and check for exceptions during save operations.
-5. **Is there support available for troubleshooting issues with Aspose.Slides?**
-   - Yes, visit [Aspose Forums](https://forum.aspose.com/c/slides/11) for assistance.
+
+**What is Aspose.Slides?**  
+A powerful library for manipulating PowerPoint files in Java.
+
+**How do I apply a license for Aspose.Slides?**  
+Use the `setLicense` method with your license file path.
+
+**Can I customize other chart types besides pie charts?**  
+Yes, Aspose.Slides supports various chart types including bar, line, and scatter charts.
+
+**What should I do if my presentation isn't saving correctly?**  
+Ensure the output directory is writable and check for exceptions during save operations.
+
+**Is there support available for troubleshooting issues with Aspose.Slides?**  
+Yes, visit [Aspose Forums](https://forum.aspose.com/c/slides/11) for assistance.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/).

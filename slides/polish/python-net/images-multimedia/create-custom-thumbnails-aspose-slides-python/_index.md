@@ -107,16 +107,21 @@ Teraz wiesz, jak tworzyć miniatury o niestandardowych rozmiarach za pomocą Asp
 Spróbuj zastosować to rozwiązanie w rzeczywistym scenariuszu lub rozszerz je, aby generować miniatury dla wszystkich slajdów w prezentacji.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
-3. **Jak poradzić sobie z błędami podczas generowania miniatur?**
-   - Sprawdź, czy ścieżki i wymiary są ustawione poprawnie i czy nie występują typowe problemy, np. dotyczące uprawnień dostępu do plików.
-4. **Czy można generować miniatury w formatach innych niż JPEG?**
-   - Aspose.Slides obsługuje wiele formatów obrazów. Więcej szczegółów znajdziesz w dokumentacji.
-5. **Czy mogę zautomatyzować tworzenie miniatur dla wszystkich slajdów?**
-   - Zdecydowanie, powtórz `pres.slides` aby przetworzyć każdy slajd.
+
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie prezentacjami PowerPoint.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
+
+**Jak poradzić sobie z błędami podczas generowania miniatur?**  
+Sprawdź, czy ścieżki i wymiary są ustawione poprawnie i czy nie występują typowe problemy, np. dotyczące uprawnień dostępu do plików.
+
+**Czy można generować miniatury w formatach innych niż JPEG?**  
+Aspose.Slides obsługuje wiele formatów obrazów. Więcej szczegółów znajdziesz w dokumentacji.
+
+**Czy mogę zautomatyzować tworzenie miniatur dla wszystkich slajdów?**  
+Zdecydowanie, powtórz `pres.slides` aby przetworzyć każdy slajd.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

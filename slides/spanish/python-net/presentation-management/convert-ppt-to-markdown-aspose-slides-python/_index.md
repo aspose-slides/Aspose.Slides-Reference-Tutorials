@@ -157,16 +157,20 @@ Como siguiente paso, pruebe a experimentar con diferentes presentaciones o integ
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mi ruta de salida no existe?**
-   - Asegúrese de que el directorio exista antes de ejecutar el script o modifique el código para crear directorios dinámicamente.
-2. **¿Puedo convertir archivos PPT en lugar de PPTX?**
-   - Sí, Aspose.Slides admite varios formatos de PowerPoint; solo asegúrese de proporcionar un archivo compatible.
-3. **¿Cómo manejo diapositivas con animaciones complejas?**
-   - Markdown tiene limitaciones en las animaciones; concéntrese en exportar contenido estático para lograr mayor precisión.
-4. **¿Cuáles son las mejores prácticas para gestionar presentaciones grandes?**
-   - Considere dividirlo en segmentos más pequeños u optimizar las imágenes de diapositivas para reducir el tamaño y el tiempo de procesamiento.
-5. **¿Existen problemas de compatibilidad entre diferentes plataformas?**
-   - Aspose.Slides es multiplataforma; sin embargo, siempre pruebe su resultado en entornos de destino para garantizar la coherencia.
+**¿Qué pasa si mi ruta de salida no existe?**  
+Asegúrese de que el directorio exista antes de ejecutar el script o modifique el código para crear directorios dinámicamente.
+
+**¿Puedo convertir archivos PPT en lugar de PPTX?**  
+Sí, Aspose.Slides admite varios formatos de PowerPoint; solo asegúrese de proporcionar un archivo compatible.
+
+**¿Cómo manejo diapositivas con animaciones complejas?**  
+Markdown tiene limitaciones en las animaciones; concéntrese en exportar contenido estático para lograr mayor precisión.
+
+**¿Cuáles son las mejores prácticas para gestionar presentaciones grandes?**  
+Considere dividirlo en segmentos más pequeños u optimizar las imágenes de diapositivas para reducir el tamaño y el tiempo de procesamiento.
+
+**¿Existen problemas de compatibilidad entre diferentes plataformas?**  
+Aspose.Slides es multiplataforma; sin embargo, siempre pruebe su resultado en entornos de destino para garantizar la coherencia.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -162,20 +162,20 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/empty_presentation_out.pptx", SaveFor
 
 ## 常見問題部分
 
-1. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，您可以開始免費試用或申請臨時許可證來評估全部功能。
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，您可以開始免費試用或申請臨時許可證來評估全部功能。
 
-2. **如何設定自選圖形中的文字格式？**
-   - 使用 `IPortion` 物件並配置屬性，例如 `FillFormat`， `Color`， ETC。
+**如何設定自選圖形中的文字格式？**  
+使用 `IPortion` 物件並配置屬性，例如 `FillFormat`， `Color`， ETC。
 
-3. **是否可以存取簡報中的所有投影片？**
-   - 當然，使用 `getSlides()` 方法來迭代每張投影片。
+**是否可以存取簡報中的所有投影片？**  
+當然，使用 `getSlides()` 方法來迭代每張投影片。
 
-4. **支援哪些文字自動調整類型？**
-   - 選項包括 `Shape`， `Text` （調整字體大小），以及 `None`。
+**支援哪些文字自動調整類型？**  
+選項包括 `Shape`， `Text` （調整字體大小），以及 `None`。
 
-5. **如何將 Aspose.Slides 與其他應用程式整合？**
-   - 使用 Aspose 的 Java API 相容性連接資料庫、Web 服務或檔案系統。
+**如何將 Aspose.Slides 與其他應用程式整合？**  
+使用 Aspose 的 Java API 相容性連接資料庫、Web 服務或檔案系統。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

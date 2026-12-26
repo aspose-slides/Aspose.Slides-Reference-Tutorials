@@ -235,8 +235,8 @@ Next steps include experimenting with different table layouts, shape styles, and
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides Python?**
-   - Use `pip install aspose.slides` to set up your environment quickly.
+**How do I install Aspose.Slides Python?**  
+Use `pip install aspose.slides` to set up your environment quickly.
 
-2. **Can I format text within shapes?**
-   - Yes, you can add and style text in various shapes to emphasize important points.
+**Can I format text within shapes?**  
+Yes, you can add and style text in various shapes to emphasize important points.

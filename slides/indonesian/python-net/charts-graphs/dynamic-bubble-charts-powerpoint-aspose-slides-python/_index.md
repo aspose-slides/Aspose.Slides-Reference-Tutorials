@@ -141,20 +141,20 @@ Siap untuk melangkah lebih jauh? Jelajahi jenis bagan tambahan atau sesuaikan pr
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Ini adalah pustaka untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Ini adalah pustaka untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara menyesuaikan ukuran gelembung melampaui 150%?**
-   - Sesuaikan `bubble_size_scale` properti ke nilai yang Anda inginkan dalam batasan yang wajar untuk menjaga keterbacaan.
+**Bagaimana cara menyesuaikan ukuran gelembung melampaui 150%?**  
+Sesuaikan `bubble_size_scale` properti ke nilai yang Anda inginkan dalam batasan yang wajar untuk menjaga keterbacaan.
 
-3. **Bisakah Aspose.Slides menangani kumpulan data besar secara efisien?**
-   - Ya, dengan optimalisasi dan struktur yang tepat, ia dapat mengelola volume data besar secara efektif.
+**Bisakah Aspose.Slides menangani kumpulan data besar secara efisien?**  
+Ya, dengan optimalisasi dan struktur yang tepat, ia dapat mengelola volume data besar secara efektif.
 
-4. **Di mana saya dapat menemukan lebih banyak jenis bagan yang didukung oleh Aspose.Slides?**
-   - Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk daftar lengkap pilihan grafik.
+**Di mana saya dapat menemukan lebih banyak jenis bagan yang didukung oleh Aspose.Slides?**  
+Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk daftar lengkap pilihan grafik.
 
-5. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**
-   - Verifikasi jalur berkas dan izin Anda, dan pastikan Anda memiliki akses tulis yang diperlukan di direktori Anda.
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Verifikasi jalur berkas dan izin Anda, dan pastikan Anda memiliki akses tulis yang diperlukan di direktori Anda.
 
 ## Sumber daya
 

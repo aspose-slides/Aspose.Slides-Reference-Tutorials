@@ -146,16 +146,20 @@ Para uma exploração mais aprofundada, tente implementar funcionalidades adicio
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar pip: `pip install aspose.slides`.
-2. **Qual é o papel dos gerenciadores de contexto neste tutorial?**
-   - Os gerenciadores de contexto garantem que os arquivos de apresentação sejam fechados corretamente, evitando vazamentos de recursos.
-3. **Posso modificar formas SmartArt usando o Aspose.Slides?**
-   - Sim, o Aspose.Slides permite que você edite e atualize elementos SmartArt programaticamente.
-4. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe slides em lotes e use gerenciadores de contexto para gerenciamento ideal de recursos.
-5. **Quais são algumas dicas comuns de solução de problemas ao trabalhar com o Aspose.Slides?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos, gerencie as exceções corretamente e verifique se há problemas de compatibilidade entre as versões da biblioteca.
+**Como instalo o Aspose.Slides para Python?**  
+Usar pip: `pip install aspose.slides`.
+
+**Qual é o papel dos gerenciadores de contexto neste tutorial?**  
+Os gerenciadores de contexto garantem que os arquivos de apresentação sejam fechados corretamente, evitando vazamentos de recursos.
+
+**Posso modificar formas SmartArt usando o Aspose.Slides?**  
+Sim, o Aspose.Slides permite que você edite e atualize elementos SmartArt programaticamente.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe slides em lotes e use gerenciadores de contexto para gerenciamento ideal de recursos.
+
+**Quais são algumas dicas comuns de solução de problemas ao trabalhar com o Aspose.Slides?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos, gerencie as exceções corretamente e verifique se há problemas de compatibilidade entre as versões da biblioteca.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

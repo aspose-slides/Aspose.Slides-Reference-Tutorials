@@ -169,13 +169,18 @@ def save_presentation():
 為了進一步探索 Aspose.Slides for Python 的功能，請考慮嘗試庫中提供的不同形狀類型和動畫效果。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**  
-   一個強大的函式庫，用於管理和操作 Python 中的簡報。
-2. **如何安裝 Aspose.Slides for Python？**  
-   使用 `pip install aspose。slides`.
-3. **我可以使用 Aspose.Slides 中的淡入淡出縮放以外的動畫嗎？**  
-   是的，Aspose.Slides 支援多種可應用於形狀的動畫效果。
-4. **使用 Aspose.Slides Python 進行示範有哪些好處？**  
-   它提供了以程式設計方式創建和製作幻燈片動畫的廣泛功能。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
-   訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和範例。
+
+**什麼是 Aspose.Slides for Python？**  
+一個強大的函式庫，用於管理和操作 Python 中的簡報。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose。slides`.
+
+**我可以使用 Aspose.Slides 中的淡入淡出縮放以外的動畫嗎？**  
+是的，Aspose.Slides 支援多種可應用於形狀的動畫效果。
+
+**使用 Aspose.Slides Python 進行示範有哪些好處？**  
+它提供了以程式設計方式創建和製作幻燈片動畫的廣泛功能。
+
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/python-net/) 以獲得全面的指南和範例。

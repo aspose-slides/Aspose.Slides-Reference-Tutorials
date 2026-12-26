@@ -155,16 +155,21 @@ presentation.save(outputDir + "SomePresentation-out2.pptx", SaveFormat.Pptx);
 - 기존 Java 애플리케이션에 Aspose.Slides를 통합하여 자동 보고서 생성을 지원합니다.
 
 ## FAQ 섹션
-1. **Aspose.Slides란 무엇인가요?**
-   - Java를 포함한 다양한 언어로 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
-2. **Aspose.Slides를 다른 파일 형식과 함께 사용할 수 있나요?**
-   - 네, PPTX 파일, PPT, PDF, ODP 등을 지원합니다.
-3. **Aspose.Slides의 무료 버전이 있나요?**
-   - 기능 제한 없이 평가용 임시 라이선스로 시작할 수 있습니다.
-4. **Aspose.Slides에서 자주 발생하는 오류를 해결하려면 어떻게 해야 하나요?**
-   - 확인하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 다른 개발자의 경험을 바탕으로 한 솔루션과 팁을 알아보세요.
-5. **Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리할 수 있나요?**
-   - 네, 성능을 위해 최적화되었습니다. 메모리 관리를 위해 try-with-resources를 사용하는 것과 같은 모범 사례를 고려하세요.
+
+**Aspose.Slides란 무엇인가요?**  
+Java를 포함한 다양한 언어로 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
+
+**Aspose.Slides를 다른 파일 형식과 함께 사용할 수 있나요?**  
+네, PPTX 파일, PPT, PDF, ODP 등을 지원합니다.
+
+**Aspose.Slides의 무료 버전이 있나요?**  
+기능 제한 없이 평가용 임시 라이선스로 시작할 수 있습니다.
+
+**Aspose.Slides에서 자주 발생하는 오류를 해결하려면 어떻게 해야 하나요?**  
+확인하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 다른 개발자의 경험을 바탕으로 한 솔루션과 팁을 알아보세요.
+
+**Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리할 수 있나요?**  
+네, 성능을 위해 최적화되었습니다. 메모리 관리를 위해 try-with-resources를 사용하는 것과 같은 모범 사례를 고려하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)

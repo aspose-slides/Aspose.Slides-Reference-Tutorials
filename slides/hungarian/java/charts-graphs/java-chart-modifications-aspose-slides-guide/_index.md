@@ -134,16 +134,21 @@ Ezzel az útmutatóval megtanultad, hogyan módosíthatod a PowerPoint diagramja
 **Következő lépések**Próbáld ki ezeket a módosításokat különböző diagramtípusokra, és fedezd fel az Aspose.Slides által kínált széleskörű testreszabási lehetőségeket.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hosszú távú használatra vonatkozó licencelést?**
-   - Igényeljen ideiglenes licencet, vagy vásároljon előfizetést a következőn keresztül: [Aspose weboldala](https://purchase.aspose.com/buy).
-2. **Módosíthatok több diagramot egy prezentációban?**
-   - Igen, diákon és alakzatokon keresztül is végighaladva elérheti az összes diagramot.
-3. **Mi van, ha a diagram adatai meghaladják a munkalapon elérhető sorok számát?**
-   - Az értékek frissítése előtt győződjön meg arról, hogy a munkafüzet elég nagy, vagy dinamikusan növelje a méretét.
-4. **Hogyan oldhatom meg az Aspose.Slides telepítéseivel kapcsolatos problémákat?**
-   - Ellenőrzés [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) gyakori megoldásokért és tippekért.
-5. **Van mód a diagramok módosításának automatizálására kötegelt prezentációkban?**
-   - Igen, szkriptek segítségével haladjon végig a prezentációs fájlokon, ugyanazokat a módosításokat alkalmazva.
+
+**Hogyan kezeljem a hosszú távú használatra vonatkozó licencelést?**  
+Igényeljen ideiglenes licencet, vagy vásároljon előfizetést a következőn keresztül: [Aspose weboldala](https://purchase.aspose.com/buy).
+
+**Módosíthatok több diagramot egy prezentációban?**  
+Igen, diákon és alakzatokon keresztül is végighaladva elérheti az összes diagramot.
+
+**Mi van, ha a diagram adatai meghaladják a munkalapon elérhető sorok számát?**  
+Az értékek frissítése előtt győződjön meg arról, hogy a munkafüzet elég nagy, vagy dinamikusan növelje a méretét.
+
+**Hogyan oldhatom meg az Aspose.Slides telepítéseivel kapcsolatos problémákat?**  
+Ellenőrzés [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) gyakori megoldásokért és tippekért.
+
+**Van mód a diagramok módosításának automatizálására kötegelt prezentációkban?**  
+Igen, szkriptek segítségével haladjon végig a prezentációs fájlokon, ugyanazokat a módosításokat alkalmazva.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

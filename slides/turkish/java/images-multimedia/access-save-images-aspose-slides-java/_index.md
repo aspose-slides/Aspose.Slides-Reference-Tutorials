@@ -154,16 +154,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak sunumlardan görün
 Sonraki adımlar Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya bu görüntü işleme yeteneklerini daha büyük projelere entegre etmeyi içerebilir. Anlayışınızı ve uygulama becerilerinizi derinleştirmek için farklı senaryolarla deneyler yapın.
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Bu kılavuzda verilen Maven/Gradle kurulum talimatlarını izleyin.
-2. **Resimleri kaydederken görüntü kalitesini ayarlayabilir miyim?**
-   - Evet, kullanın `qualityLevel` İstediğiniz JPEG kalitesini 0 ile 100 arasında ayarlamak için parametre.
-3. **Sunum dosyam düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Dosya yolunu doğrulayın ve uygulamanızın dizin için okuma izinlerine sahip olduğundan emin olun.
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Nesneleri derhal elden çıkararak ve görüntü kalitesi ayarlarını düzenleyerek bellek kullanımını optimize etmeyi düşünün.
-5. **Aspose.Slides özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı rehberler için.
+
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Bu kılavuzda verilen Maven/Gradle kurulum talimatlarını izleyin.
+
+**Resimleri kaydederken görüntü kalitesini ayarlayabilir miyim?**  
+Evet, kullanın `qualityLevel` İstediğiniz JPEG kalitesini 0 ile 100 arasında ayarlamak için parametre.
+
+**Sunum dosyam düzgün yüklenmiyorsa ne yapmalıyım?**  
+Dosya yolunu doğrulayın ve uygulamanızın dizin için okuma izinlerine sahip olduğundan emin olun.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Nesneleri derhal elden çıkararak ve görüntü kalitesi ayarlarını düzenleyerek bellek kullanımını optimize etmeyi düşünün.
+
+**Aspose.Slides özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı rehberler için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

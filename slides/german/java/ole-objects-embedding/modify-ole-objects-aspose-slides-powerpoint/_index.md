@@ -163,11 +163,15 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Slides für Java eingeb
 Experimentieren Sie im nächsten Schritt mit verschiedenen eingebetteten Objekten oder integrieren Sie diese Techniken in umfassendere Anwendungen. Bei Fragen besuchen Sie gerne die Aspose-Community-Foren oder nutzen Sie die unten aufgeführten zusätzlichen Ressourcen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren OLE-Objekten in einer Folie um?**
-   - Durchlaufen Sie alle Formen und verarbeiten Sie jede `OleObjectFrame` separat.
-2. **Kann ich Nicht-Excel-Dateien in PowerPoint ändern?**
-   - Ja, Aspose unterstützt verschiedene Dateitypen. Stellen Sie sicher, dass Sie die richtigen Verarbeitungsmethoden für Ihr spezifisches Format verwenden.
-3. **Was ist, wenn sich meine Präsentation nach der Änderung nicht öffnen lässt?**
-   - Überprüfen Sie, ob alle Streams ordnungsgemäß geschlossen sind und die Daten korrekt in das OLE-Objekt geschrieben wurden.
-4. **Gibt es Beschränkungen hinsichtlich der Größe der Dateien, die ich mit dieser Methode ändern kann?**
-   - Obwohl es keine strikte Begrenzung gibt, sollten Sie sicherstellen, dass Ihr System über genügend Speicher für große Dateivorgänge verfügt.
+
+**Wie gehe ich mit mehreren OLE-Objekten in einer Folie um?**  
+Durchlaufen Sie alle Formen und verarbeiten Sie jede `OleObjectFrame` separat.
+
+**Kann ich Nicht-Excel-Dateien in PowerPoint ändern?**  
+Ja, Aspose unterstützt verschiedene Dateitypen. Stellen Sie sicher, dass Sie die richtigen Verarbeitungsmethoden für Ihr spezifisches Format verwenden.
+
+**Was ist, wenn sich meine Präsentation nach der Änderung nicht öffnen lässt?**  
+Überprüfen Sie, ob alle Streams ordnungsgemäß geschlossen sind und die Daten korrekt in das OLE-Objekt geschrieben wurden.
+
+**Gibt es Beschränkungen hinsichtlich der Größe der Dateien, die ich mit dieser Methode ändern kann?**  
+Obwohl es keine strikte Begrenzung gibt, sollten Sie sicherstellen, dass Ihr System über genügend Speicher für große Dateivorgänge verfügt.

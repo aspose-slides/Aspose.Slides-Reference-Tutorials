@@ -152,16 +152,21 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, sollten Sie in die u
 Versuchen Sie, das Gelernte in einer Präsentation umzusetzen, die an ein reales Projekt angepasst ist. Teilen Sie Ihre Erfahrungen in Community-Foren oder sozialen Medien, um andere auf ihrem Weg zu unterstützen!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Installieren Sie über Pip mit `pip install aspose.slides`.
-2. **Kann ich für mehrere Textabschnitte unterschiedliche Schrifteigenschaften festlegen?**
-   - Ja, Sie können jeden Teil innerhalb eines TextFrames einzeln anpassen.
-3. **Was ist, wenn meine gewünschte Schriftart nicht verfügbar ist?**
-   - Verwenden Sie systemkompatible Schriftarten oder stellen Sie sicher, dass die Schriftartdatei auf Ihrem Computer installiert ist.
-4. **Wie speichere ich Präsentationen in anderen Formaten als PPTX?**
-   - Aspose.Slides unterstützt verschiedene Formate. Geben Sie das Format an mit `SaveFormat`.
-5. **Gibt es eine Begrenzung für die Anzahl der Formen, die ich einer Folie hinzufügen kann?**
-   - Obwohl keine explizite Grenze festgelegt ist, kann es bei übermäßigen Formen zu Leistungseinbußen kommen.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Installieren Sie über Pip mit `pip install aspose.slides`.
+
+**Kann ich für mehrere Textabschnitte unterschiedliche Schrifteigenschaften festlegen?**  
+Ja, Sie können jeden Teil innerhalb eines TextFrames einzeln anpassen.
+
+**Was ist, wenn meine gewünschte Schriftart nicht verfügbar ist?**  
+Verwenden Sie systemkompatible Schriftarten oder stellen Sie sicher, dass die Schriftartdatei auf Ihrem Computer installiert ist.
+
+**Wie speichere ich Präsentationen in anderen Formaten als PPTX?**  
+Aspose.Slides unterstützt verschiedene Formate. Geben Sie das Format an mit `SaveFormat`.
+
+**Gibt es eine Begrenzung für die Anzahl der Formen, die ich einer Folie hinzufügen kann?**  
+Obwohl keine explizite Grenze festgelegt ist, kann es bei übermäßigen Formen zu Leistungseinbußen kommen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

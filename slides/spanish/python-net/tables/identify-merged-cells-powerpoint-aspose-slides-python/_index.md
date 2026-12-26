@@ -117,20 +117,20 @@ En este tutorial, exploramos cómo identificar celdas combinadas en tablas de Po
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregarlo a su entorno.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo a su entorno.
 
-2. **¿Qué es una celda fusionada?**
-   - Una celda fusionada combina varias celdas en una celda más grande dentro de una tabla.
+**¿Qué es una celda fusionada?**  
+Una celda fusionada combina varias celdas en una celda más grande dentro de una tabla.
 
-3. **¿Puedo utilizar esta función con otros lenguajes de programación?**
-   - Aspose.Slides también admite .NET, Java y más; consulte la documentación para obtener información específica.
+**¿Puedo utilizar esta función con otros lenguajes de programación?**  
+Aspose.Slides también admite .NET, Java y más; consulte la documentación para obtener información específica.
 
-4. **¿Cómo puedo solucionar problemas de instalación?**
-   - Asegúrese de que Python esté instalado correctamente y de que tenga una conexión a Internet activa durante la instalación de pip.
+**¿Cómo puedo solucionar problemas de instalación?**  
+Asegúrese de que Python esté instalado correctamente y de que tenga una conexión a Internet activa durante la instalación de pip.
 
-5. **¿Dónde puedo encontrar más ayuda si la necesito?**
-   - Visita [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoyo comunitario y oficial.
+**¿Dónde puedo encontrar más ayuda si la necesito?**  
+Visita [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoyo comunitario y oficial.
 
 ## Recursos
 - **Documentación:** https://reference.aspose.com/slides/python-net/

@@ -182,16 +182,21 @@ Met deze gids hebt u geleerd hoe u uw presentaties kunt verrijken met behulp van
 Experimenteer nog verder met extra functies, zoals animaties of het integreren van multimedia-elementen.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides op Linux?**
-   - Gebruik .NET Core SDK die compatibel is met uw distributie.
-2. **Kan ik voor elk onderdeel een ander lettertype instellen?**
-   - Ja, gebruik `PortionFormat` eigenschappen om lettertypen individueel aan te passen.
-3. **Wat als de tekstopmaak niet wordt toegepast zoals verwacht?**
-   - Controleer de alinea- en vormhiërarchie en zorg ervoor dat er geen overschrijvende stijlen bestaan.
-4. **Is er een gratis versie van Aspose.Slides beschikbaar?**
-   - Er is een proefversie beschikbaar voor beperkte functionaliteiten.
-5. **Hoe kan ik Aspose.Slides integreren met PowerPoint?**
-   - Hiermee kunt u presentaties programmatisch automatiseren of genereren en deze vervolgens openen in PowerPoint.
+
+**Hoe installeer ik Aspose.Slides op Linux?**  
+Gebruik .NET Core SDK die compatibel is met uw distributie.
+
+**Kan ik voor elk onderdeel een ander lettertype instellen?**  
+Ja, gebruik `PortionFormat` eigenschappen om lettertypen individueel aan te passen.
+
+**Wat als de tekstopmaak niet wordt toegepast zoals verwacht?**  
+Controleer de alinea- en vormhiërarchie en zorg ervoor dat er geen overschrijvende stijlen bestaan.
+
+**Is er een gratis versie van Aspose.Slides beschikbaar?**  
+Er is een proefversie beschikbaar voor beperkte functionaliteiten.
+
+**Hoe kan ik Aspose.Slides integreren met PowerPoint?**  
+Hiermee kunt u presentaties programmatisch automatiseren of genereren en deze vervolgens openen in PowerPoint.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

@@ -108,16 +108,22 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Slides:
 Anda kini telah mempelajari cara mengekspor slide PowerPoint sebagai file SVG menggunakan Aspose.Slides untuk Python. Fungsionalitas ini dapat meningkatkan cara Anda berbagi dan menyajikan informasi dalam format yang dapat diskalakan di berbagai platform. Cobalah menerapkan solusi ini dalam proyek Anda atau jelajahi fitur Aspose.Slides lainnya untuk lebih memanfaatkan kemampuannya.
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Pelajari dokumentasi tambahan, bereksperimen dengan fitur yang lebih canggih, atau hubungi dukungan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka kaya fitur yang memungkinkan pengembang untuk memanipulasi file PowerPoint secara terprogram.
-2. **Bisakah saya mengekspor beberapa slide sekaligus?**
-   - Ya, ulangi lagi `pres.slides` dan menelepon `save_slide_as_svg()` untuk setiap slide.
-3. **Format file apa yang didukung Aspose.Slides?**
-   - Mendukung berbagai format presentasi termasuk PPTX, PDF, PNG, JPEG, dll.
-4. **Apakah saya perlu membeli lisensi untuk penggunaan produksi?**
-   - Ya, pembelian lisensi diperlukan setelah evaluasi untuk mendapatkan fitur lengkap tanpa batasan.
-5. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide secara bertahap dan pastikan manajemen sumber daya yang tepat dengan menutup file segera.
+
+**Apa itu Aspose.Slides?**  
+Pustaka kaya fitur yang memungkinkan pengembang untuk memanipulasi file PowerPoint secara terprogram.
+
+**Bisakah saya mengekspor beberapa slide sekaligus?**  
+Ya, ulangi lagi `pres.slides` dan menelepon `save_slide_as_svg()` untuk setiap slide.
+
+**Format file apa yang didukung Aspose.Slides?**  
+Mendukung berbagai format presentasi termasuk PPTX, PDF, PNG, JPEG, dll.
+
+**Apakah saya perlu membeli lisensi untuk penggunaan produksi?**  
+Ya, pembelian lisensi diperlukan setelah evaluasi untuk mendapatkan fitur lengkap tanpa batasan.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide secara bertahap dan pastikan manajemen sumber daya yang tepat dengan menutup file segera.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)

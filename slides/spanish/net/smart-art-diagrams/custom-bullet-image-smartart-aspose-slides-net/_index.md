@@ -137,20 +137,20 @@ Siguiendo esta guía, ha personalizado correctamente un nodo SmartArt con una im
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar el tamaño de la imagen de la viñeta?**
-   - Ajustar el `Stretch` modo para ajustar diferentes tamaños o redimensionar manualmente las imágenes antes de agregarlas.
+**¿Cómo puedo cambiar el tamaño de la imagen de la viñeta?**  
+Ajustar el `Stretch` modo para ajustar diferentes tamaños o redimensionar manualmente las imágenes antes de agregarlas.
 
-2. **¿Qué formatos de archivos son compatibles con viñetas personalizadas?**
-   - Se admiten formatos comunes como JPEG, PNG y BMP; asegúrese de la compatibilidad convirtiendo archivos según sea necesario.
+**¿Qué formatos de archivos son compatibles con viñetas personalizadas?**  
+Se admiten formatos comunes como JPEG, PNG y BMP; asegúrese de la compatibilidad convirtiendo archivos según sea necesario.
 
-3. **¿Puedo aplicar esta personalización a todos los nodos de un gráfico SmartArt?**
-   - Sí, iterar a través de `smart.AllNodes` y aplicar configuraciones similares a cada nodo.
+**¿Puedo aplicar esta personalización a todos los nodos de un gráfico SmartArt?**  
+Sí, iterar a través de `smart.AllNodes` y aplicar configuraciones similares a cada nodo.
 
-4. **¿Qué debo hacer si mi imagen no se carga?**
-   - Verifique que la ruta del archivo sea correcta y asegúrese de que la imagen exista en esa ubicación.
+**¿Qué debo hacer si mi imagen no se carga?**  
+Verifique que la ruta del archivo sea correcta y asegúrese de que la imagen exista en esa ubicación.
 
-5. **¿Cómo puedo personalizar aún más mis gráficos SmartArt?**
-   - Explora otras propiedades de `ISmartArt` y `ISmartArtNode` para ajustar colores, estilos y más.
+**¿Cómo puedo personalizar aún más mis gráficos SmartArt?**  
+Explora otras propiedades de `ISmartArt` y `ISmartArtNode` para ajustar colores, estilos y más.
 
 ## Recursos
 

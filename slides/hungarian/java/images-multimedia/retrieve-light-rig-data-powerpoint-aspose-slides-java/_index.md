@@ -130,16 +130,21 @@ Megtanultad, hogyan kérhetsz le könnyű rig effektusokat PowerPoint diákból 
 - Fedezzen fel további funkciókat, például animációkat vagy átmeneteket.
 
 ## GYIK szekció
-1. **Mi a könnyűszerkezetes adatállományok elsődleges felhasználási módja a PowerPointban?**
-   - 3D-s formákon definiálja a világítási effektusokat, fokozva a vizuális vonzerőt.
-2. **Bármelyik diáról lekérhetem a könnyűszerkezetes felszerelés adatait?**
-   - Igen, ha olyan alakzatot tartalmaz, amelyen engedélyezve van a 3D formázás.
-3. **Mi történik, ha `getEffective()` null értéket ad vissza?**
-   - Azt jelzi, hogy nincsenek alkalmazva hatékony 3D tulajdonságok, vagy az alakzat hiányzik.
-4. **Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**
-   - Használjon try-catch blokkokat a hibák kezelésére a feldolgozás során.
-5. **Van-e korlátozás arra vonatkozóan, hogy hány diát dolgozhatok fel az Aspose.Slides segítségével?**
-   - Nincsenek inherens korlátok, de figyeli a memóriahasználatot nagyméretű prezentációk vagy médiafájlok esetén.
+
+**Mi a könnyűszerkezetes adatállományok elsődleges felhasználási módja a PowerPointban?**  
+3D-s formákon definiálja a világítási effektusokat, fokozva a vizuális vonzerőt.
+
+**Bármelyik diáról lekérhetem a könnyűszerkezetes felszerelés adatait?**  
+Igen, ha olyan alakzatot tartalmaz, amelyen engedélyezve van a 3D formázás.
+
+**Mi történik, ha `getEffective()` null értéket ad vissza?**  
+Azt jelzi, hogy nincsenek alkalmazva hatékony 3D tulajdonságok, vagy az alakzat hiányzik.
+
+**Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**  
+Használjon try-catch blokkokat a hibák kezelésére a feldolgozás során.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány diát dolgozhatok fel az Aspose.Slides segítségével?**  
+Nincsenek inherens korlátok, de figyeli a memóriahasználatot nagyméretű prezentációk vagy médiafájlok esetén.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

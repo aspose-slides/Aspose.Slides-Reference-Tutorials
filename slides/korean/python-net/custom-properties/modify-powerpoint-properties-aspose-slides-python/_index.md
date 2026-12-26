@@ -126,16 +126,20 @@ PowerPoint 속성을 사용하여 수정 **Python용 Aspose.Slides** 각 단계�
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides`.
-2. **라이센스 없이도 속성을 수정할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 임시 면허나 정식 면허를 취득하는 것을 고려해 보세요.
-3. **Aspose.Slides를 사용하여 어떤 속성을 수정할 수 있나요?**
-   - 작성자, 제목, 주제, 댓글, 관리자 등을 수정할 수 있습니다.
-4. **처리할 수 있는 프레젠테이션 수에 제한이 있나요?**
-   - 본질적인 제한은 없지만, 대량 배치의 경우 시스템 리소스를 염두에 두십시오.
-5. **Aspose.Slides의 문제를 해결하려면 어떻게 해야 하나요?**
-   - 경로를 확인하고 유효한 라이센스를 확인하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지원을 위해.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides`.
+
+**라이센스 없이도 속성을 수정할 수 있나요?**  
+네, 하지만 제약이 있습니다. 임시 면허나 정식 면허를 취득하는 것을 고려해 보세요.
+
+**Aspose.Slides를 사용하여 어떤 속성을 수정할 수 있나요?**  
+작성자, 제목, 주제, 댓글, 관리자 등을 수정할 수 있습니다.
+
+**처리할 수 있는 프레젠테이션 수에 제한이 있나요?**  
+본질적인 제한은 없지만, 대량 배치의 경우 시스템 리소스를 염두에 두십시오.
+
+**Aspose.Slides의 문제를 해결하려면 어떻게 해야 하나요?**  
+경로를 확인하고 유효한 라이센스를 확인하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지원을 위해.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Slides Python 문서](https://reference.aspose.com/slides/python-net/)

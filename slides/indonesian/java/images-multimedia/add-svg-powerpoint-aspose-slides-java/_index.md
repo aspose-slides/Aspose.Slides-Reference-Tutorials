@@ -165,16 +165,20 @@ Untuk terus mengeksplorasi apa yang dapat Anda capai dengan Aspose.Slides, perti
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Uji coba gratis memungkinkan Anda menguji kemampuannya.
-2. **Apakah mungkin untuk menambahkan beberapa gambar SVG dalam satu presentasi?**
-   - Tentu saja! Ulangi langkah penambahan gambar untuk setiap file SVG.
-3. **Format apa saja yang dapat saya ekspor presentasi saya?**
-   - Aspose.Slides mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Berfokus pada pengoptimalan gambar dan penggunaan praktik manajemen memori.
-5. **Bisakah animasi SVG ditambahkan langsung ke slide?**
-   - Sementara Aspose.Slides dapat menyematkan SVG statis, fitur SVG animasi mungkin memerlukan penanganan tambahan.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Uji coba gratis memungkinkan Anda menguji kemampuannya.
+
+**Apakah mungkin untuk menambahkan beberapa gambar SVG dalam satu presentasi?**  
+Tentu saja! Ulangi langkah penambahan gambar untuk setiap file SVG.
+
+**Format apa saja yang dapat saya ekspor presentasi saya?**  
+Aspose.Slides mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Berfokus pada pengoptimalan gambar dan penggunaan praktik manajemen memori.
+
+**Bisakah animasi SVG ditambahkan langsung ke slide?**  
+Sementara Aspose.Slides dapat menyematkan SVG statis, fitur SVG animasi mungkin memerlukan penanganan tambahan.
 
 ## Sumber daya
 

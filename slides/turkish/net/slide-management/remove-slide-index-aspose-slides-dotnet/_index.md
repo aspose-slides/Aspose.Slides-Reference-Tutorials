@@ -132,16 +132,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint sunumlar
 Bu becerileri uygulamaya koymanızı ve Aspose.Slides'ın neler sunabileceğini daha fazla keşfetmenizi öneririz!
 
 ## SSS Bölümü
-1. **Birden fazla slaydı aynı anda kaldırabilir miyim?**
-   - Evet, arayarak `RemoveAt()` uygun indekslerle bir döngü içerisinde.
-2. **Slaytları kaldırırken istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
-3. **Slayt kaldırma işlemini geri almak mümkün müdür?**
-   - Aspose.Slides'ın 'geri al' özelliği desteklenmese de, değişiklik yapmadan önce yedek kopyalar oluşturabilirsiniz.
-4. **Peki ya endeks aralık dışındaysa?**
-   - Öncelikle toplam slayt sayısını kontrol ederek dizinlerinizin geçerli aralıkta olduğundan emin olun.
-5. **Bu yöntem büyük sunumlar için kullanılabilir mi?**
-   - Evet, ancak çok büyük dosyalarla çalışırken sunumun yalnızca gerekli kısımlarını yüklemek gibi performans iyileştirmelerini göz önünde bulundurun.
+
+**Birden fazla slaydı aynı anda kaldırabilir miyim?**  
+Evet, arayarak `RemoveAt()` uygun indekslerle bir döngü içerisinde.
+
+**Slaytları kaldırırken istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
+
+**Slayt kaldırma işlemini geri almak mümkün müdür?**  
+Aspose.Slides'ın 'geri al' özelliği desteklenmese de, değişiklik yapmadan önce yedek kopyalar oluşturabilirsiniz.
+
+**Peki ya endeks aralık dışındaysa?**  
+Öncelikle toplam slayt sayısını kontrol ederek dizinlerinizin geçerli aralıkta olduğundan emin olun.
+
+**Bu yöntem büyük sunumlar için kullanılabilir mi?**  
+Evet, ancak çok büyük dosyalarla çalışırken sunumun yalnızca gerekli kısımlarını yüklemek gibi performans iyileştirmelerini göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

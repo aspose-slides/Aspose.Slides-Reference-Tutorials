@@ -137,20 +137,20 @@ Bereksperimenlah dengan fitur-fitur tambahan yang disediakan oleh Aspose.Slides 
 
 ## Bagian FAQ
 
-1. **Bisakah saya membandingkan tata letak slide juga?**
-   - Ya, Anda dapat memperluas pendekatan ini untuk membandingkan tata letak slide dengan mengulanginya `presentation.Slides` alih-alih `Masters`.
+**Bisakah saya membandingkan tata letak slide juga?**  
+Ya, Anda dapat memperluas pendekatan ini untuk membandingkan tata letak slide dengan mengulanginya `presentation.Slides` alih-alih `Masters`.
 
-2. **Bagaimana jika presentasi saya dilindungi kata sandi?**
-   - Gunakan `LoadOptions` parameternya di dalam `Presentation` konstruktor untuk menyediakan kata sandi.
+**Bagaimana jika presentasi saya dilindungi kata sandi?**  
+Gunakan `LoadOptions` parameternya di dalam `Presentation` konstruktor untuk menyediakan kata sandi.
 
-3. **Bagaimana cara menangani perbedaan pada slide master?**
-   - Pertimbangkan untuk membuat laporan terperinci yang menyoroti perbedaan untuk peninjauan manual.
+**Bagaimana cara menangani perbedaan pada slide master?**  
+Pertimbangkan untuk membuat laporan terperinci yang menyoroti perbedaan untuk peninjauan manual.
 
-4. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Versi uji coba tersedia, tetapi Anda memerlukan lisensi untuk fungsionalitas penuh.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Versi uji coba tersedia, tetapi Anda memerlukan lisensi untuk fungsionalitas penuh.
 
-5. **Bisakah kode ini diadaptasi untuk aplikasi web?**
-   - Tentu saja! Logika ini dapat diintegrasikan ke dalam ASP.NET atau kerangka kerja web berbasis .NET lainnya.
+**Bisakah kode ini diadaptasi untuk aplikasi web?**  
+Tentu saja! Logika ini dapat diintegrasikan ke dalam ASP.NET atau kerangka kerja web berbasis .NET lainnya.
 
 ## Sumber daya
 

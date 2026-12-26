@@ -127,16 +127,21 @@ Chúng tôi đã đề cập đến cách lập trình tạo và định dạng 
 **Các bước tiếp theo**:Hãy thử triển khai các tùy chọn định dạng bảng bổ sung hoặc khám phá việc tích hợp Aspose.Slides với các hệ thống khác như cơ sở dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tùy chỉnh màu đường viền một cách linh hoạt?**
-   - Sử dụng `Color.FromArgb()` để thiết lập đường viền dựa trên dữ liệu đầu vào hoặc điều kiện dữ liệu của người dùng.
-2. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, bằng cách quản lý tài nguyên và sử dụng các biện pháp tốt nhất để quản lý bộ nhớ.
-3. **Có những lựa chọn thay thế nào cho Aspose.Slides dành cho .NET để tự động hóa PowerPoint?**
-   - Các thư viện như OpenXML SDK cung cấp các chức năng tương tự nhưng đòi hỏi nhiều thao tác thủ công hơn.
-4. **Làm thế nào để áp dụng các kiểu khác nhau cho các ô cụ thể?**
-   - Sử dụng logic có điều kiện trong vòng lặp để thiết lập thuộc tính dựa trên nội dung hoặc vị trí của ô.
-5. **Có thể xuất các bài thuyết trình này sang PDF không?**
-   - Có, Aspose.Slides cung cấp phương pháp chuyển đổi tệp PowerPoint sang định dạng PDF.
+
+**Làm thế nào để tùy chỉnh màu đường viền một cách linh hoạt?**  
+Sử dụng `Color.FromArgb()` để thiết lập đường viền dựa trên dữ liệu đầu vào hoặc điều kiện dữ liệu của người dùng.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, bằng cách quản lý tài nguyên và sử dụng các biện pháp tốt nhất để quản lý bộ nhớ.
+
+**Có những lựa chọn thay thế nào cho Aspose.Slides dành cho .NET để tự động hóa PowerPoint?**  
+Các thư viện như OpenXML SDK cung cấp các chức năng tương tự nhưng đòi hỏi nhiều thao tác thủ công hơn.
+
+**Làm thế nào để áp dụng các kiểu khác nhau cho các ô cụ thể?**  
+Sử dụng logic có điều kiện trong vòng lặp để thiết lập thuộc tính dựa trên nội dung hoặc vị trí của ô.
+
+**Có thể xuất các bài thuyết trình này sang PDF không?**  
+Có, Aspose.Slides cung cấp phương pháp chuyển đổi tệp PowerPoint sang định dạng PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -149,16 +149,22 @@ Nauczyłeś się, jak skutecznie manipulować węzłami podrzędnymi SmartArt za
 
 Gotowy pójść o krok dalej? Spróbuj wdrożyć te techniki w swoim kolejnym projekcie prezentacji!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   Aspose.Slides to rozbudowana biblioteka umożliwiająca programowe tworzenie, edytowanie i konwertowanie prezentacji PowerPoint przy użyciu języka Python.
-2. **Czy mogę manipulować kształtami SmartArt za pomocą innych języków programowania?**
-   Tak, Aspose.Slides obsługuje wiele języków, w tym .NET, Java, C++ i inne.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   Optymalizacja poprzez ograniczenie równoczesnych manipulacji węzłami i efektywne zarządzanie pamięcią.
-4. **Jakie są opcje licencjonowania Aspose.Slides?**
-   Opcje obejmują bezpłatną wersję próbną, licencje tymczasowe lub zakup pełnej licencji.
-5. **Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Slides w języku Python?**
-   Odwiedź oficjalną dokumentację i fora, aby uzyskać dostęp do kompleksowych przewodników i wsparcia społeczności.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Aspose.Slides to rozbudowana biblioteka umożliwiająca programowe tworzenie, edytowanie i konwertowanie prezentacji PowerPoint przy użyciu języka Python.
+
+**Czy mogę manipulować kształtami SmartArt za pomocą innych języków programowania?**  
+Tak, Aspose.Slides obsługuje wiele języków, w tym .NET, Java, C++ i inne.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Optymalizacja poprzez ograniczenie równoczesnych manipulacji węzłami i efektywne zarządzanie pamięcią.
+
+**Jakie są opcje licencjonowania Aspose.Slides?**  
+Opcje obejmują bezpłatną wersję próbną, licencje tymczasowe lub zakup pełnej licencji.
+
+**Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Slides w języku Python?**  
+Odwiedź oficjalną dokumentację i fora, aby uzyskać dostęp do kompleksowych przewodników i wsparcia społeczności.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Wydania Aspose.Slides](https://releases.aspose.com/slides/python-net/)

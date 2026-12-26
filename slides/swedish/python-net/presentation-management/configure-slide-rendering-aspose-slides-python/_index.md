@@ -144,16 +144,21 @@ I den här handledningen har du lärt dig hur du konfigurerar alternativ för bi
 **Uppmaning till handling**Testa dessa tekniker i dina projekt idag! Dela dina erfarenheter och eventuella utmaningar du stöter på.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` för att lägga till det i ditt projekt.
-2. **Kan jag ändra teckensnittsinställningarna för endast specifika bilder?**
-   - Ja, tillämpa renderingsalternativ per bild inom loopen som hanterar varje bild.
-3. **Vilka är vanliga problem när man sparar bilder från diabilder?**
-   - Se till att det finns sökvägar och kontrollera att du har skrivbehörighet i utdatakatalogen.
-4. **Hur får jag en tillfällig licens för Aspose.Slides?**
-   - Besök den officiella webbplatsen för att ansöka om en 30-dagars gratis provlicens.
-5. **Kan jag rendera bilder i andra format än bilder?**
-   - Absolut, utforska alternativ som PDF-export med `pres.save()` med olika format.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` för att lägga till det i ditt projekt.
+
+**Kan jag ändra teckensnittsinställningarna för endast specifika bilder?**  
+Ja, tillämpa renderingsalternativ per bild inom loopen som hanterar varje bild.
+
+**Vilka är vanliga problem när man sparar bilder från diabilder?**  
+Se till att det finns sökvägar och kontrollera att du har skrivbehörighet i utdatakatalogen.
+
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök den officiella webbplatsen för att ansöka om en 30-dagars gratis provlicens.
+
+**Kan jag rendera bilder i andra format än bilder?**  
+Absolut, utforska alternativ som PDF-export med `pres.save()` med olika format.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

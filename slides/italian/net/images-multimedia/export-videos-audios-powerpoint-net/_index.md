@@ -181,9 +181,11 @@ Seguendo questa guida, hai imparato come estrarre in modo efficiente video e aud
 Pronti a iniziare a estrarre contenuti multimediali dalle presentazioni PowerPoint? Provate a implementare la soluzione oggi stesso e scoprite come trasforma il vostro flusso di lavoro!
 
 ## Sezione FAQ
-1. **Quali sono i vantaggi dell'utilizzo di Aspose.Slides .NET per l'estrazione di contenuti multimediali?**
-   - Utilizzo efficiente della memoria.
-   - Gestione fluida di file di presentazione di grandi dimensioni.
-   - API robusta con documentazione estesa.
-2. **Posso estrarre altri tipi di contenuti multimediali dalle presentazioni?**
-   - Attualmente, questo tutorial si concentra su video e audio. Tuttavia, Aspose.Slides supporta l'estrazione di vari tipi di contenuti multimediali.
+
+**Quali sono i vantaggi dell'utilizzo di Aspose.Slides .NET per l'estrazione di contenuti multimediali?**  
+Utilizzo efficiente della memoria.
+- Gestione fluida di file di presentazione di grandi dimensioni.
+- API robusta con documentazione estesa.
+
+**Posso estrarre altri tipi di contenuti multimediali dalle presentazioni?**  
+Attualmente, questo tutorial si concentra su video e audio. Tuttavia, Aspose.Slides supporta l'estrazione di vari tipi di contenuti multimediali.

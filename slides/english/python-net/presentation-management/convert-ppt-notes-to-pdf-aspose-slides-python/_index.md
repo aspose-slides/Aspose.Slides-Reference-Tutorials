@@ -119,16 +119,21 @@ In this tutorial, we explored how to convert PowerPoint notes into a PDF file us
 Next steps include experimenting with other features of Aspose.Slides or integrating it into your existing workflows. Give it a try in your next project!
 
 ## FAQ Section
-1. **How do I get started with Aspose.Slides?**
-   - Download the library via pip and set up your environment as described.
-2. **Can I convert multiple presentations at once?**
-   - Yes, iterate through files and apply the conversion logic to each.
-3. **What if my notes aren't appearing in the PDF?**
-   - Ensure that your presentation actually contains notes; they won’t be converted otherwise.
-4. **Are there any limitations with free licenses?**
-   - Free trials may have usage limits or watermarks; consider a temporary license for full functionality during testing.
-5. **How can I optimize performance when using Aspose.Slides?**
-   - Manage system resources carefully and follow the tips provided in the Performance Considerations section.
+
+**How do I get started with Aspose.Slides?**  
+Download the library via pip and set up your environment as described.
+
+**Can I convert multiple presentations at once?**  
+Yes, iterate through files and apply the conversion logic to each.
+
+**What if my notes aren't appearing in the PDF?**  
+Ensure that your presentation actually contains notes; they won’t be converted otherwise.
+
+**Are there any limitations with free licenses?**  
+Free trials may have usage limits or watermarks; consider a temporary license for full functionality during testing.
+
+**How can I optimize performance when using Aspose.Slides?**  
+Manage system resources carefully and follow the tips provided in the Performance Considerations section.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

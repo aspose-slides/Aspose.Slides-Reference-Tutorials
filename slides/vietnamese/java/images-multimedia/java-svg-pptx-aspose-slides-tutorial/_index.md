@@ -152,16 +152,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tíc
 **Các bước tiếp theo:** Thử nghiệm với nhiều thiết kế SVG khác nhau, khám phá hiệu ứng chuyển tiếp slide hoặc tìm hiểu sâu hơn về tài liệu API của Aspose để biết các kỹ thuật nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp SVG lớn như thế nào?**
-   - Tối ưu hóa nội dung SVG bằng cách loại bỏ siêu dữ liệu không cần thiết trước khi nhúng.
-2. **Tôi có thể thêm nhiều hình ảnh SVG vào một slide không?**
-   - Có, tạo riêng biệt `ISvgImage` đối tượng và sử dụng `addPictureFrame` cho mỗi người.
-3. **Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo bạn có đường dẫn tệp và quyền chính xác, đồng thời kiểm tra các trường hợp ngoại lệ trong quá trình lưu.
-4. **Có bất kỳ hạn chế nào đối với SVG trong tệp PPTX không?**
-   - Mặc dù Aspose.Slides hỗ trợ nhiều tính năng SVG, một số hình ảnh động phức tạp có thể không hiển thị như mong đợi.
-5. **Làm thế nào tôi có thể có được giấy phép sử dụng đầy đủ chức năng?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép tạm thời để kiểm tra toàn bộ khả năng.
+
+**Tôi phải xử lý các tệp SVG lớn như thế nào?**  
+Tối ưu hóa nội dung SVG bằng cách loại bỏ siêu dữ liệu không cần thiết trước khi nhúng.
+
+**Tôi có thể thêm nhiều hình ảnh SVG vào một slide không?**  
+Có, tạo riêng biệt `ISvgImage` đối tượng và sử dụng `addPictureFrame` cho mỗi người.
+
+**Nếu bài thuyết trình của tôi không lưu đúng cách thì sao?**  
+Đảm bảo bạn có đường dẫn tệp và quyền chính xác, đồng thời kiểm tra các trường hợp ngoại lệ trong quá trình lưu.
+
+**Có bất kỳ hạn chế nào đối với SVG trong tệp PPTX không?**  
+Mặc dù Aspose.Slides hỗ trợ nhiều tính năng SVG, một số hình ảnh động phức tạp có thể không hiển thị như mong đợi.
+
+**Làm thế nào tôi có thể có được giấy phép sử dụng đầy đủ chức năng?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép tạm thời để kiểm tra toàn bộ khả năng.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)

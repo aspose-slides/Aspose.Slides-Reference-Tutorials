@@ -133,16 +133,22 @@ Você aprendeu a carregar apresentações com opções para gerenciar binários 
 - Integre o Aspose.Slides em um aplicativo ou fluxo de trabalho maior
 **Chamada para ação:** Tente implementar essas soluções em seu próximo projeto!
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal da exclusão de binários incorporados?**
-   - Para reduzir o tamanho do arquivo e aumentar a segurança removendo dados desnecessários.
-2. **Posso contar quadros OLE em apresentações sem slides?**
-   - O método retornará zero, pois itera somente pelos slides existentes.
-3. **Como lidar com exceções durante o carregamento da apresentação?**
-   - Use blocos try-catch para gerenciar possíveis exceções de E/S ou relacionadas ao formato.
-4. **Quais são as limitações do Aspose.Slides para Java?**
-   - Embora poderosos, alguns recursos avançados de edição podem exigir versões ou licenças superiores.
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.Slides?**
-   - Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias detalhados e referências de API.
+
+**Qual é o uso principal da exclusão de binários incorporados?**  
+Para reduzir o tamanho do arquivo e aumentar a segurança removendo dados desnecessários.
+
+**Posso contar quadros OLE em apresentações sem slides?**  
+O método retornará zero, pois itera somente pelos slides existentes.
+
+**Como lidar com exceções durante o carregamento da apresentação?**  
+Use blocos try-catch para gerenciar possíveis exceções de E/S ou relacionadas ao formato.
+
+**Quais são as limitações do Aspose.Slides para Java?**  
+Embora poderosos, alguns recursos avançados de edição podem exigir versões ou licenças superiores.
+
+**Onde posso encontrar mais recursos sobre como usar o Aspose.Slides?**  
+Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias detalhados e referências de API.
+
 ## Recursos
 - **Documentação**: https://reference.aspose.com/slides/java/
 - **Download**: https://releases.aspose.com/slides/java/

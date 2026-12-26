@@ -148,16 +148,20 @@ Bước tiếp theo, hãy cân nhắc thử nghiệm các tính năng nâng cao 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng phần mềm này cho tệp PDF không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PDF. Tham khảo tài liệu để biết các phương pháp cụ thể.
-2. **Làm thế nào để xử lý hiệu quả việc thay thế nhiều văn bản?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa tiêu chí tìm kiếm của bạn.
-3. **Nếu bài thuyết trình của tôi quá dài thì sao?**
-   - Hãy cân nhắc việc chia chúng thành các phần nhỏ hơn hoặc tối ưu hóa việc sử dụng bộ nhớ như đã thảo luận trong phần cân nhắc về hiệu suất.
-4. **Tính năng này có sẵn cho tất cả các phiên bản Aspose.Slides không?**
-   - Luôn kiểm tra tài liệu mới nhất để đảm bảo tính tương thích với phiên bản của bạn.
-5. **Làm thế nào để khắc phục sự cố gọi lại?**
-   - Đảm bảo thực hiện đúng `IFindResultCallback` và xác minh rằng tiêu chí tìm kiếm của bạn khớp với văn bản dự định.
+**Tôi có thể sử dụng phần mềm này cho tệp PDF không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PDF. Tham khảo tài liệu để biết các phương pháp cụ thể.
+
+**Làm thế nào để xử lý hiệu quả việc thay thế nhiều văn bản?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa tiêu chí tìm kiếm của bạn.
+
+**Nếu bài thuyết trình của tôi quá dài thì sao?**  
+Hãy cân nhắc việc chia chúng thành các phần nhỏ hơn hoặc tối ưu hóa việc sử dụng bộ nhớ như đã thảo luận trong phần cân nhắc về hiệu suất.
+
+**Tính năng này có sẵn cho tất cả các phiên bản Aspose.Slides không?**  
+Luôn kiểm tra tài liệu mới nhất để đảm bảo tính tương thích với phiên bản của bạn.
+
+**Làm thế nào để khắc phục sự cố gọi lại?**  
+Đảm bảo thực hiện đúng `IFindResultCallback` và xác minh rằng tiêu chí tìm kiếm của bạn khớp với văn bản dự định.
 
 ## Tài nguyên
 

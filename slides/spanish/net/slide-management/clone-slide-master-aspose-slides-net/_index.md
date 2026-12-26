@@ -162,20 +162,20 @@ Siguiendo esta guía, ha aprendido a clonar eficazmente una diapositiva con su d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
-   Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose.
+**¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
+Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose.
 
-2. **¿Puedo clonar diapositivas sin copiar la diapositiva maestra?**  
-   Sí, usar `slds.AddClone(SourceSlide)` para clonar solo el contenido de la diapositiva.
+**¿Puedo clonar diapositivas sin copiar la diapositiva maestra?**  
+Sí, usar `slds.AddClone(SourceSlide)` para clonar solo el contenido de la diapositiva.
 
-3. **¿Cuáles son algunas limitaciones de la clonación de diapositivas con masters?**  
-   Asegúrese de que los diseños personalizados o los elementos de diapositiva maestra únicos sean compatibles con las presentaciones de origen y de destino.
+**¿Cuáles son algunas limitaciones de la clonación de diapositivas con masters?**  
+Asegúrese de que los diseños personalizados o los elementos de diapositiva maestra únicos sean compatibles con las presentaciones de origen y de destino.
 
-4. **¿Cómo manejo los errores durante la clonación?**  
-   Implemente bloques try-catch para administrar excepciones, particularmente para operaciones de E/S y problemas de licencias.
+**¿Cómo manejo los errores durante la clonación?**  
+Implemente bloques try-catch para administrar excepciones, particularmente para operaciones de E/S y problemas de licencias.
 
-5. **¿Puedo clonar varias diapositivas a la vez?**  
-   Itere sobre las diapositivas deseadas usando un bucle y aplique `AddClone()` dentro de cada iteración.
+**¿Puedo clonar varias diapositivas a la vez?**  
+Itere sobre las diapositivas deseadas usando un bucle y aplique `AddClone()` dentro de cada iteración.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

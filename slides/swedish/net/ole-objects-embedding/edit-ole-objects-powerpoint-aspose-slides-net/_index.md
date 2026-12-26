@@ -180,16 +180,21 @@ Genom att följa den här guiden har du lärt dig hur du extraherar, modifierar 
 Nästa steg kan innefatta att utforska mer avancerade funktioner i Aspose.Slides eller integrera dessa funktioner i större automatiseringsarbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är ett OLE-objekt?**
-   - Ett OLE-objekt gör det möjligt att bädda in objekt som Excel-kalkylblad i PowerPoint-bilder, vilket underlättar interaktiva och dynamiska presentationer.
-2. **Kan jag redigera flera OLE-objekt i en enda presentation?**
-   - Ja, iterera genom alla bilder och former för att hitta och ändra varje inbäddat OLE-objekt efter behov.
-3. **Vad händer om den inbäddade informationen inte är en Excel-fil?**
-   - Aspose.Slides stöder olika filtyper; se till att du använder rätt bibliotek (t.ex. Aspose.Words för Word-dokument).
-4. **Hur hanterar jag stora presentationer med många OLE-objekt?**
-   - Optimera minnesanvändningen och överväg bearbetning i batcher för att bibehålla programmets prestanda.
-5. **Finns det stöd för andra PowerPoint-format?**
-   - Ja, Aspose.Slides stöder olika format inklusive PPTX, PPTM och andra; se dokumentationen för mer information.
+
+**Vad är ett OLE-objekt?**  
+Ett OLE-objekt gör det möjligt att bädda in objekt som Excel-kalkylblad i PowerPoint-bilder, vilket underlättar interaktiva och dynamiska presentationer.
+
+**Kan jag redigera flera OLE-objekt i en enda presentation?**  
+Ja, iterera genom alla bilder och former för att hitta och ändra varje inbäddat OLE-objekt efter behov.
+
+**Vad händer om den inbäddade informationen inte är en Excel-fil?**  
+Aspose.Slides stöder olika filtyper; se till att du använder rätt bibliotek (t.ex. Aspose.Words för Word-dokument).
+
+**Hur hanterar jag stora presentationer med många OLE-objekt?**  
+Optimera minnesanvändningen och överväg bearbetning i batcher för att bibehålla programmets prestanda.
+
+**Finns det stöd för andra PowerPoint-format?**  
+Ja, Aspose.Slides stöder olika format inklusive PPTX, PPTM och andra; se dokumentationen för mer information.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

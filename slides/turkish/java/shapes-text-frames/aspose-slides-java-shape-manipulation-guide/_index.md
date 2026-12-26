@@ -145,15 +145,20 @@ Performansı optimize etmek için:
 Artık Aspose.Slides Java kullanarak sunumları başlatma, çeşitli şekiller ekleme ve alternatif metin ayarlama konusunda ustalaştınız. Bu beceriler, erişilebilir ve görsel olarak çekici PowerPoint dosyaları programatik olarak oluşturmak için paha biçilmezdir. Yolculuğunuzu ilerletmek için Aspose.Slides'ın daha fazla özelliğini keşfedin ve kapsamlı çözümler için diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides for Java'nın en son sürümü nedir?**
+
+**Aspose.Slides for Java'nın en son sürümü nedir?**  
 Bu eğitimin yayınlandığı tarih itibariyle en son sürüm 25.4'tür.
-2. **Aspose.Slides için geçici lisans nasıl ayarlarım?**
+
+**Aspose.Slides için geçici lisans nasıl ayarlarım?**  
 Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) birine başvurmak.
-3. **Aspose.Slides'a özel şekiller ekleyebilir miyim?**
+
+**Aspose.Slides'a özel şekiller ekleyebilir miyim?**  
 Evet, kullanabilirsiniz `ShapeType` veya kendi yol tabanlı şeklinizi tanımlayın.
-4. **Alternatif metin belirlemek neden önemlidir?**
+
+**Alternatif metin belirlemek neden önemlidir?**  
 Ekran okuyucuların görsel öğeleri tanımlamasını sağlayarak erişilebilirliği artırır.
-5. **Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**
+
+**Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
 Kontrol et [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve detaylı rehberler ve topluluk desteği için forumlar.
 
 ## Kaynaklar

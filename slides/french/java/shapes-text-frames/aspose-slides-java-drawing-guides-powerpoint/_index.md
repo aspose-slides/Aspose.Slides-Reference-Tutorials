@@ -129,16 +129,21 @@ Vous savez désormais comment ajouter des repères de dessin dans PowerPoint gr�
 Explorez les fonctionnalités d'Aspose.Slides ou intégrez-le à d'autres systèmes pour des présentations plus dynamiques. Adoptez cette solution et constatez la différence dans vos créations PowerPoint !
 
 ## Section FAQ
-1. **Comment aligner des objets à l’aide de guides de dessin ?**
-   - Utilisez des guides comme points de référence pour positionner les éléments avec précision sur votre diapositive.
-2. **Aspose.Slides peut-il ajouter plusieurs guides par diapositive ?**
-   - Oui, vous pouvez ajouter plusieurs guides verticaux et horizontaux selon vos besoins.
-3. **Quelles versions de Java sont compatibles avec Aspose.Slides pour Java 25.4 ?**
-   - JDK 16 est recommandé ; cependant, la compatibilité peut varier en fonction de votre configuration.
-4. **Y a-t-il des problèmes de performances lors de l’ajout de guides à de grandes présentations ?**
-   - Les performances devraient rester stables, sauf s'il s'agit de fichiers exceptionnellement volumineux ou d'opérations complexes.
-5. **Où puis-je trouver plus de ressources pour les fonctionnalités avancées ?**
-   - Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des conseils complets sur les fonctionnalités supplémentaires.
+
+**Comment aligner des objets à l’aide de guides de dessin ?**  
+Utilisez des guides comme points de référence pour positionner les éléments avec précision sur votre diapositive.
+
+**Aspose.Slides peut-il ajouter plusieurs guides par diapositive ?**  
+Oui, vous pouvez ajouter plusieurs guides verticaux et horizontaux selon vos besoins.
+
+**Quelles versions de Java sont compatibles avec Aspose.Slides pour Java 25.4 ?**  
+JDK 16 est recommandé ; cependant, la compatibilité peut varier en fonction de votre configuration.
+
+**Y a-t-il des problèmes de performances lors de l’ajout de guides à de grandes présentations ?**  
+Les performances devraient rester stables, sauf s'il s'agit de fichiers exceptionnellement volumineux ou d'opérations complexes.
+
+**Où puis-je trouver plus de ressources pour les fonctionnalités avancées ?**  
+Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des conseils complets sur les fonctionnalités supplémentaires.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

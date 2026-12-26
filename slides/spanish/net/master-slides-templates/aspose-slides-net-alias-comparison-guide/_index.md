@@ -116,16 +116,21 @@ Ahora ya dominas cómo comparar alias. `EffectTypes` Usando Aspose.Slides para .
 ¡Pruebe implementar esta solución en sus propias presentaciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo sé si un EffectType es un alias?**
-   - Consulte la documentación de Aspose.Slides para obtener una lista de alias asociados con cada `EffectType`.
-2. **¿Puedo utilizar cualquier versión de .NET con Aspose.Slides?**
-   - Sí, pero asegúrese de la compatibilidad verificando los requisitos específicos en la documentación.
-3. **¿Qué pasa si mi comparación de alias no funciona como se esperaba?**
-   - Verifique que su biblioteca Aspose.Slides esté actualizada y configurada correctamente.
-4. **¿Cómo puedo obtener soporte para funciones avanzadas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para recibir orientación de expertos.
-5. **¿Existen impactos en el rendimiento al utilizar múltiples alias?**
-   - El uso de alias en sí no afecta el rendimiento; sin embargo, optimice su código y la gestión de recursos para mantener la eficiencia.
+
+**¿Cómo sé si un EffectType es un alias?**  
+Consulte la documentación de Aspose.Slides para obtener una lista de alias asociados con cada `EffectType`.
+
+**¿Puedo utilizar cualquier versión de .NET con Aspose.Slides?**  
+Sí, pero asegúrese de la compatibilidad verificando los requisitos específicos en la documentación.
+
+**¿Qué pasa si mi comparación de alias no funciona como se esperaba?**  
+Verifique que su biblioteca Aspose.Slides esté actualizada y configurada correctamente.
+
+**¿Cómo puedo obtener soporte para funciones avanzadas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para recibir orientación de expertos.
+
+**¿Existen impactos en el rendimiento al utilizar múltiples alias?**  
+El uso de alias en sí no afecta el rendimiento; sin embargo, optimice su código y la gestión de recursos para mantener la eficiencia.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

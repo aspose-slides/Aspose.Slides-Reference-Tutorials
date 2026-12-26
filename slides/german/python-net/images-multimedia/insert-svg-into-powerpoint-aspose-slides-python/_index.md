@@ -142,16 +142,20 @@ Experimentieren Sie mit verschiedenen Folienlayouts und zusätzlichen Funktionen
 
 ## FAQ-Bereich
 
-1. **Was ist eine SVG-Datei?**
-   Eine SVG-Datei (Scalable Vector Graphics) enthält Vektorbilder, die ohne Qualitätsverlust skaliert werden können, ideal für detaillierte Grafiken in Präsentationen.
-2. **Kann ich mehrere SVG-Dateien in eine einzelne Präsentation einfügen?**
-   Ja, Sie können mehrere SVG-Pfade durchlaufen und jeden mit der beschriebenen Methode zu verschiedenen Folien hinzufügen.
-3. **Wie gehe ich mit großen SVG-Dateien um?**
-   Optimieren Sie Ihre SVGs, indem Sie ihre Komplexität vereinfachen oder sie vor dem Einfügen komprimieren.
-4. **Welche Fehler treten häufig bei der Arbeit mit Aspose.Slides für Python auf?**
-   Zu den häufigsten Problemen zählen falsche Dateipfade, fehlende Abhängigkeiten und Versionskonflikte bei Bibliotheken.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   Ja, es stehen Ihnen ausführliche Dokumentationen und ein unterstützendes Community-Forum zur Verfügung.
+**Was ist eine SVG-Datei?**  
+Eine SVG-Datei (Scalable Vector Graphics) enthält Vektorbilder, die ohne Qualitätsverlust skaliert werden können, ideal für detaillierte Grafiken in Präsentationen.
+
+**Kann ich mehrere SVG-Dateien in eine einzelne Präsentation einfügen?**  
+Ja, Sie können mehrere SVG-Pfade durchlaufen und jeden mit der beschriebenen Methode zu verschiedenen Folien hinzufügen.
+
+**Wie gehe ich mit großen SVG-Dateien um?**  
+Optimieren Sie Ihre SVGs, indem Sie ihre Komplexität vereinfachen oder sie vor dem Einfügen komprimieren.
+
+**Welche Fehler treten häufig bei der Arbeit mit Aspose.Slides für Python auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade, fehlende Abhängigkeiten und Versionskonflikte bei Bibliotheken.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, es stehen Ihnen ausführliche Dokumentationen und ein unterstützendes Community-Forum zur Verfügung.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

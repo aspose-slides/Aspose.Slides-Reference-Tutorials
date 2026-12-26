@@ -124,20 +124,20 @@ Készen állsz a gyakorlatba ültetni? Próbáld ki a megoldást még ma!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését Pythonban, különféle formátumokat támogatva, beleértve a PPT-t és a PPTX-et.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését Pythonban, különféle formátumokat támogatva, beleértve a PPT-t és a PPTX-et.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használd a pip parancsot: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használd a pip parancsot: `pip install aspose.slides`.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Szerezzen be egy ingyenes próbaverziót vagy ideiglenes licencet a teljes funkciók eléréséhez.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Szerezzen be egy ingyenes próbaverziót vagy ideiglenes licencet a teljes funkciók eléréséhez.
 
-4. **Milyen gyakori problémák merülnek fel a PPT95 formátum észlelésekor?**
-   - A helytelen fájlelérési utak és a nem alkalmazott licencek hibákhoz vezethetnek.
+**Milyen gyakori problémák merülnek fel a PPT95 formátum észlelésekor?**  
+A helytelen fájlelérési utak és a nem alkalmazott licencek hibákhoz vezethetnek.
 
-5. **Hogyan kezeljem a teljesítményt nagyméretű prezentációk esetén?**
-   - Optimalizálja a memóriahasználatot a fájlok kisebb kötegekben történő feldolgozásával és az erőforrások hatékony kezelésével.
+**Hogyan kezeljem a teljesítményt nagyméretű prezentációk esetén?**  
+Optimalizálja a memóriahasználatot a fájlok kisebb kötegekben történő feldolgozásával és az erőforrások hatékony kezelésével.
 
 ## Erőforrás
 

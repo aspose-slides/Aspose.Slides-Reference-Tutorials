@@ -137,16 +137,20 @@ Bu çözümü uygulamayı deneyin ve sunum oluşturma sürecinizi nasıl dönü�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.0 ve üzeri sürümlerle uyumludur.
-2. **Sunumumdaki büyük resim dosyalarını nasıl işlerim?**
-   - Performansı optimize etmek için, yüklemeden önce görsellerin boyutunu değiştirmeyi düşünün.
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
-4. **Aspose.Slides resim yükleme için hangi dosya formatlarını destekliyor?**
-   - JPEG, PNG, BMP ve daha fazlası gibi çeşitli formatları destekler.
-5. **Sunumları kaydederken oluşan hataları nasıl giderebilirim?**
-   - Tüm yolların geçerli olduğundan ve dizinlerdeki izinlerin doğru şekilde ayarlandığından emin olun.
+**Aspose.Slides'ı kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.0 ve üzeri sürümlerle uyumludur.
+
+**Sunumumdaki büyük resim dosyalarını nasıl işlerim?**  
+Performansı optimize etmek için, yüklemeden önce görsellerin boyutunu değiştirmeyi düşünün.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Aspose.Slides resim yükleme için hangi dosya formatlarını destekliyor?**  
+JPEG, PNG, BMP ve daha fazlası gibi çeşitli formatları destekler.
+
+**Sunumları kaydederken oluşan hataları nasıl giderebilirim?**  
+Tüm yolların geçerli olduğundan ve dizinlerdeki izinlerin doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

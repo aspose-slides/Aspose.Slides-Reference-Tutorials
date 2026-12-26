@@ -173,5 +173,6 @@ def set_child_date_time_text():
 试用 Aspose.Slides 的其他功能，进一步定制您的演示文稿。您可以考虑将其集成到您现有的工作流程或项目中，以实现更自动化、更高效的演示文稿管理。
 
 ## 常见问题解答部分（H2）
-1. **如何设置自定义页脚文本？**
-   - 使用 `set_footer_and_child_footers_text` 方法，以您想要的文本作为参数。
+
+**如何设置自定义页脚文本？**  
+使用 `set_footer_and_child_footers_text` 方法，以您想要的文本作为参数。

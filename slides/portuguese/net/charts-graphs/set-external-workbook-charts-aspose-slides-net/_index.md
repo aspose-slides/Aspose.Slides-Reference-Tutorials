@@ -121,16 +121,22 @@ Seguindo este tutorial, você aprendeu a definir uma pasta de trabalho externa c
 - Experimente diferentes tipos de gráficos e configurações de dados.
 Incentivamos você a tentar implementar essas técnicas em seus projetos. Para mais aprendizado, mergulhe no [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) ou explore seus fóruns para obter suporte da comunidade.
 ## Seção de perguntas frequentes
-1. **Como faço para vincular uma pasta de trabalho externa que está em uma unidade de rede?**
-   - Certifique-se de que as permissões e os caminhos adequados estejam definidos para acesso no ambiente do seu aplicativo.
-2. **Posso atualizar dados do gráfico em tempo real?**
-   - Embora o Aspose.Slides não suporte diretamente atualizações em tempo real, atualizações frequentes podem simular esse efeito.
-3. **Existe um limite para o número de pastas de trabalho externas que posso vincular?**
-   - Não há limite inerente, mas o desempenho pode variar com base nos recursos do seu sistema e na complexidade da pasta de trabalho.
-4. **Como faço para solucionar problemas se meu gráfico não exibe dados corretamente?**
-   - Verifique as referências de células no seu código para verificar a precisão em relação ao seu arquivo Excel.
-5. **Quais formatos são suportados para pastas de trabalho externas?**
-   - Aspose.Slides suporta principalmente `.xlsx` arquivos, mas garanta a compatibilidade com base nas configurações específicas da sua pasta de trabalho.
+
+**Como faço para vincular uma pasta de trabalho externa que está em uma unidade de rede?**  
+Certifique-se de que as permissões e os caminhos adequados estejam definidos para acesso no ambiente do seu aplicativo.
+
+**Posso atualizar dados do gráfico em tempo real?**  
+Embora o Aspose.Slides não suporte diretamente atualizações em tempo real, atualizações frequentes podem simular esse efeito.
+
+**Existe um limite para o número de pastas de trabalho externas que posso vincular?**  
+Não há limite inerente, mas o desempenho pode variar com base nos recursos do seu sistema e na complexidade da pasta de trabalho.
+
+**Como faço para solucionar problemas se meu gráfico não exibe dados corretamente?**  
+Verifique as referências de células no seu código para verificar a precisão em relação ao seu arquivo Excel.
+
+**Quais formatos são suportados para pastas de trabalho externas?**  
+Aspose.Slides suporta principalmente `.xlsx` arquivos, mas garanta a compatibilidade com base nas configurações específicas da sua pasta de trabalho.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Baixe o Aspose.Slides](https://releases.aspose.com/slides/net/)

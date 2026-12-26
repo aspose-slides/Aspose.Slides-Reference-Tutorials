@@ -116,16 +116,22 @@ In this tutorial, you've learned how to extract embedded videos from PowerPoint 
 - Explore additional features of Aspose.Slides.
 **Call-to-action**: Start implementing this solution today to streamline your video management processes!
 ## FAQ Section
-1. **How do I handle different video formats?**
-   - Extracted videos will use their original format based on `ContentType`.
-2. **Can I extract audio from PowerPoint as well?**
-   - Yes, similar methods can be used for extracting embedded audio files.
-3. **What if my presentation is password-protected?**
-   - Use Aspose.Slides' decryption features to open the presentation first.
-4. **How do I handle large presentations efficiently?**
-   - Process slides in batches and use asynchronous operations where possible.
-5. **Is there a limit on video size that can be extracted?**
-   - No specific limits, but ensure you have adequate memory resources available.
+
+**How do I handle different video formats?**  
+Extracted videos will use their original format based on `ContentType`.
+
+**Can I extract audio from PowerPoint as well?**  
+Yes, similar methods can be used for extracting embedded audio files.
+
+**What if my presentation is password-protected?**  
+Use Aspose.Slides' decryption features to open the presentation first.
+
+**How do I handle large presentations efficiently?**  
+Process slides in batches and use asynchronous operations where possible.
+
+**Is there a limit on video size that can be extracted?**  
+No specific limits, but ensure you have adequate memory resources available.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

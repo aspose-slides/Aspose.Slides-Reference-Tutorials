@@ -123,16 +123,20 @@ Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Vad är "Aspose.Slides Python"?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och hantera PowerPoint-presentationer programmatiskt med hjälp av Python.
-2. **Hur hanterar jag flera bilder?**
-   - Loopa igenom `pres.slides` för att komma åt varje bild individuellt.
-3. **Kan jag extrahera värden från alla textramar i en presentation?**
-   - Ja, upprepa `pres.slides[].shapes[]` för att nå varje form och kontrollera textramens egenskaper.
-4. **Vad är effektiva värden användbara för?**
-   - De hjälper till att bestämma de slutliga tillämpade stilarna, vilket är avgörande för att säkerställa enhetlig formatering.
-5. **Är Aspose.Slides gratis att använda?**
-   - En testversion finns tillgänglig; full funktionalitet kräver en köpt licens eller ett tillfälligt tillstånd.
+**Vad är "Aspose.Slides Python"?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och hantera PowerPoint-presentationer programmatiskt med hjälp av Python.
+
+**Hur hanterar jag flera bilder?**  
+Loopa igenom `pres.slides` för att komma åt varje bild individuellt.
+
+**Kan jag extrahera värden från alla textramar i en presentation?**  
+Ja, upprepa `pres.slides[].shapes[]` för att nå varje form och kontrollera textramens egenskaper.
+
+**Vad är effektiva värden användbara för?**  
+De hjälper till att bestämma de slutliga tillämpade stilarna, vilket är avgörande för att säkerställa enhetlig formatering.
+
+**Är Aspose.Slides gratis att använda?**  
+En testversion finns tillgänglig; full funktionalitet kräver en köpt licens eller ett tillfälligt tillstånd.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

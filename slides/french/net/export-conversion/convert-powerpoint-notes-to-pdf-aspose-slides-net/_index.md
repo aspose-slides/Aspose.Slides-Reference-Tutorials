@@ -133,20 +133,20 @@ Les prochaines étapes pourraient consister à explorer d'autres fonctionnalité
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante pour la gestion des fichiers PowerPoint dans les applications .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante pour la gestion des fichiers PowerPoint dans les applications .NET.
 
-2. **Puis-je convertir des diapositives sans notes en PDF à l'aide d'Aspose.Slides ?**
-   - Oui, vous pouvez enregistrer n’importe quelle vue de diapositive dans un PDF avec des options de configuration similaires.
+**Puis-je convertir des diapositives sans notes en PDF à l'aide d'Aspose.Slides ?**  
+Oui, vous pouvez enregistrer n’importe quelle vue de diapositive dans un PDF avec des options de configuration similaires.
 
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Envisagez de traiter les diapositives par lots et d’optimiser l’utilisation des ressources.
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez de traiter les diapositives par lots et d’optimiser l’utilisation des ressources.
 
-4. **Existe-t-il un moyen de positionner les notes différemment dans la sortie PDF ?**
-   - Utiliser `NotesCommentsLayoutingOptions` pour personnaliser les positions des notes, telles que `Top`, `BottomTrimmed`.
+**Existe-t-il un moyen de positionner les notes différemment dans la sortie PDF ?**  
+Utiliser `NotesCommentsLayoutingOptions` pour personnaliser les positions des notes, telles que `Top`, `BottomTrimmed`.
 
-5. **Que faire si je rencontre une erreur lors de la conversion ?**
-   - Assurez-vous que tous les chemins sont corrects et que votre licence est correctement configurée.
+**Que faire si je rencontre une erreur lors de la conversion ?**  
+Assurez-vous que tous les chemins sont corrects et que votre licence est correctement configurée.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

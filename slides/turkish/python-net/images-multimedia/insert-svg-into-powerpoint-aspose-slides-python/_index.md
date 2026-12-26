@@ -142,16 +142,20 @@ Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın sunduğu farkl�
 
 ## SSS Bölümü
 
-1. **SVG dosyası nedir?**
-   SVG (Ölçeklenebilir Vektör Grafikleri) dosyası, sunumlarda detaylı grafikler için ideal olan, kalite kaybı olmadan ölçeklenebilen vektörel görseller içerir.
-2. **Tek bir sunuma birden fazla SVG dosyası ekleyebilir miyim?**
-   Evet, ana hatlarıyla belirtilen yöntemi kullanarak birden fazla SVG yolunda dolaşabilir ve her birini farklı slaytlara ekleyebilirsiniz.
-3. **Büyük SVG dosyalarını nasıl işlerim?**
-   SVG'lerinizi eklemeden önce karmaşıklıklarını basitleştirerek veya sıkıştırarak optimize edin.
-4. **Python için Aspose.Slides ile çalışırken yaygın hatalar nelerdir?**
-   Yaygın sorunlar arasında yanlış dosya yolları, eksik bağımlılıklar ve kitaplıkların sürüm uyuşmazlıkları yer alır.
-5. **Sorun yaşarsam destek alabileceğim bir yer var mı?**
-   Evet, size yardımcı olmak için detaylı dokümantasyon ve destekleyici bir topluluk forumu mevcuttur.
+**SVG dosyası nedir?**  
+SVG (Ölçeklenebilir Vektör Grafikleri) dosyası, sunumlarda detaylı grafikler için ideal olan, kalite kaybı olmadan ölçeklenebilen vektörel görseller içerir.
+
+**Tek bir sunuma birden fazla SVG dosyası ekleyebilir miyim?**  
+Evet, ana hatlarıyla belirtilen yöntemi kullanarak birden fazla SVG yolunda dolaşabilir ve her birini farklı slaytlara ekleyebilirsiniz.
+
+**Büyük SVG dosyalarını nasıl işlerim?**  
+SVG'lerinizi eklemeden önce karmaşıklıklarını basitleştirerek veya sıkıştırarak optimize edin.
+
+**Python için Aspose.Slides ile çalışırken yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları, eksik bağımlılıklar ve kitaplıkların sürüm uyuşmazlıkları yer alır.
+
+**Sorun yaşarsam destek alabileceğim bir yer var mı?**  
+Evet, size yardımcı olmak için detaylı dokümantasyon ve destekleyici bir topluluk forumu mevcuttur.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

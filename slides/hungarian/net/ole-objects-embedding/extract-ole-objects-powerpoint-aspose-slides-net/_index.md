@@ -155,20 +155,20 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 
 ## GYIK szekció
 
-1. **Mi az OLE objektum a PowerPointban?**
-   - Az OLE (Object Linking and Embedding) objektum lehetővé teszi különböző típusú fájlok, például Excel-táblázatok vagy PDF-ek beágyazását egy PowerPoint-diába.
+**Mi az OLE objektum a PowerPointban?**  
+Az OLE (Object Linking and Embedding) objektum lehetővé teszi különböző típusú fájlok, például Excel-táblázatok vagy PDF-ek beágyazását egy PowerPoint-diába.
 
-2. **Hogyan biztosíthatom a kompatibilitást a régebbi PowerPoint verziókkal?**
-   - kibontott fájlok kompatibilitási ellenőrzése érdekében tesztelje a PowerPoint különböző verzióiban.
+**Hogyan biztosíthatom a kompatibilitást a régebbi PowerPoint verziókkal?**  
+kibontott fájlok kompatibilitási ellenőrzése érdekében tesztelje a PowerPoint különböző verzióiban.
 
-3. **Az Aspose.Slides képes más fájltípusokat is kinyerni az OLE objektumokon kívül?**
-   - Igen, képes kezelni a prezentációkba ágyazott különféle multimédiás és dokumentumformátumokat.
+**Az Aspose.Slides képes más fájltípusokat is kinyerni az OLE objektumokon kívül?**  
+Igen, képes kezelni a prezentációkba ágyazott különféle multimédiás és dokumentumformátumokat.
 
-4. **Milyen gyakori hibák fordulhatnak elő OLE adatok kinyerésekor?**
-   - Gyakori problémák lehetnek a fájlelérési útvonal hibák, az engedélyek megtagadása, vagy a nem OLE alakzatok konvertálására tett kísérletek. `OleObjectFrame`.
+**Milyen gyakori hibák fordulhatnak elő OLE adatok kinyerésekor?**  
+Gyakori problémák lehetnek a fájlelérési útvonal hibák, az engedélyek megtagadása, vagy a nem OLE alakzatok konvertálására tett kísérletek. `OleObjectFrame`.
 
-5. **Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**
-   - Fontolja meg a diák fokozatos feldolgozását és a memóriahasználat gondos kezelését.
+**Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**  
+Fontolja meg a diák fokozatos feldolgozását és a memóriahasználat gondos kezelését.
 
 ## Erőforrás
 

@@ -114,20 +114,20 @@ Siguiendo esta guía, podrá detectar eficazmente los formatos de archivo de Pow
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para configurar la biblioteca en su sistema.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para configurar la biblioteca en su sistema.
 
-2. **¿Cuáles son los problemas comunes al acceder a la información de una presentación?**
-   - Asegúrese de que las rutas de archivo sean correctas y gestione excepciones como archivos faltantes o formatos incorrectos.
+**¿Cuáles son los problemas comunes al acceder a la información de una presentación?**  
+Asegúrese de que las rutas de archivo sean correctas y gestione excepciones como archivos faltantes o formatos incorrectos.
 
-3. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, comience con una prueba gratuita para explorar las funciones básicas.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, comience con una prueba gratuita para explorar las funciones básicas.
 
-4. **¿Cómo puedo administrar la memoria de manera eficiente con archivos grandes de PowerPoint?**
-   - Desechar objetos y liberar recursos una vez finalizado el procesamiento.
+**¿Cómo puedo administrar la memoria de manera eficiente con archivos grandes de PowerPoint?**  
+Desechar objetos y liberar recursos una vez finalizado el procesamiento.
 
-5. **¿Qué otros formatos de archivos admite Aspose.Slides?**
-   - Además de PPTX, admite varios formatos de Microsoft Office como PPT, PDF, etc.
+**¿Qué otros formatos de archivos admite Aspose.Slides?**  
+Además de PPTX, admite varios formatos de Microsoft Office como PPT, PDF, etc.
 
 ## Recursos
 

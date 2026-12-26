@@ -138,20 +138,20 @@ Teraz powinieneś czuć się komfortowo, zmieniając kolory kategorii wykresów 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Biblioteka .NET umożliwiająca programowe tworzenie, edytowanie i konwertowanie plików programu PowerPoint.
+**Czym jest Aspose.Slides?**  
+Biblioteka .NET umożliwiająca programowe tworzenie, edytowanie i konwertowanie plików programu PowerPoint.
 
-2. **Czy mogę zmieniać kolory wielu punktów danych jednocześnie?**
-   - Tak, przechodź przez punkty danych, aby wprowadzać zmiany kolorów w pętli.
+**Czy mogę zmieniać kolory wielu punktów danych jednocześnie?**  
+Tak, przechodź przez punkty danych, aby wprowadzać zmiany kolorów w pętli.
 
-3. **Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak zaawansowane funkcje wymagają zakupu licencji.
+**Czy korzystanie z Aspose.Slides wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak zaawansowane funkcje wymagają zakupu licencji.
 
-4. **Jak radzić sobie z wyjątkami podczas modyfikowania wykresów?**
-   - Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać błędami.
+**Jak radzić sobie z wyjątkami podczas modyfikowania wykresów?**  
+Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać błędami.
 
-5. **Czy tę funkcję można wykorzystać w prezentacjach online?**
-   - Tak, pod warunkiem, że plik prezentacji jest dostępny w środowisku Twojej aplikacji.
+**Czy tę funkcję można wykorzystać w prezentacjach online?**  
+Tak, pod warunkiem, że plik prezentacji jest dostępny w środowisku Twojej aplikacji.
 
 ## Zasoby
 

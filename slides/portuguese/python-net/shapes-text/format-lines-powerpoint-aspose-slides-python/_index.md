@@ -183,20 +183,20 @@ Leve esses insights para seu próximo projeto de apresentação e eleve seu impa
 
 ## Seção de perguntas frequentes
 
-1. **Como altero a cor da linha de uma forma?**
-   - Usar `shape.line_format.fill_format.solid_fill_color.color` para definir a cor desejada.
+**Como altero a cor da linha de uma forma?**  
+Usar `shape.line_format.fill_format.solid_fill_color.color` para definir a cor desejada.
 
-2. **Posso aplicar diferentes estilos de linha a várias formas em um slide?**
-   - Sim, você pode personalizar individualmente o formato de linha de cada forma dentro de um loop ou função.
+**Posso aplicar diferentes estilos de linha a várias formas em um slide?**  
+Sim, você pode personalizar individualmente o formato de linha de cada forma dentro de um loop ou função.
 
-3. **E se minhas linhas não aparecerem como esperado?**
-   - Certifique-se de que a forma tenha um contorno visível, definindo `fill_format.fill_type` e verificar as configurações de cores.
+**E se minhas linhas não aparecerem como esperado?**  
+Certifique-se de que a forma tenha um contorno visível, definindo `fill_format.fill_type` e verificar as configurações de cores.
 
-4. **Existe um limite para quantas formas posso adicionar a um slide?**
-   - Embora não haja um limite estrito, o desempenho pode diminuir com um número excessivo de formas complexas.
+**Existe um limite para quantas formas posso adicionar a um slide?**  
+Embora não haja um limite estrito, o desempenho pode diminuir com um número excessivo de formas complexas.
 
-5. **Como posso garantir a compatibilidade entre diferentes versões do PowerPoint?**
-   - Aspose.Slides suporta vários formatos; verifique o [documentação](https://reference.aspose.com/slides/python-net/) para recursos específicos da versão.
+**Como posso garantir a compatibilidade entre diferentes versões do PowerPoint?**  
+Aspose.Slides suporta vários formatos; verifique o [documentação](https://reference.aspose.com/slides/python-net/) para recursos específicos da versão.
 
 ## Recursos
 - **Documentação**Explore guias detalhados e referências de API em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

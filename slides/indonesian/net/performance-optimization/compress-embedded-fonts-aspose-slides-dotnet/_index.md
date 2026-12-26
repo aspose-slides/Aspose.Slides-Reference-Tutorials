@@ -120,16 +120,21 @@ Panduan ini menunjukkan cara mengompres font yang disematkan menggunakan Aspose.
 Siap untuk mengoptimalkan lebih lanjut? Bereksperimenlah dengan berbagai presentasi dan sederhanakan alur kerja Anda.
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides .NET digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola presentasi PowerPoint dalam aplikasi .NET, yang memungkinkan manipulasi konten, slide, dan sumber daya tertanam seperti font.
-2. **Bagaimana mengompresi font meningkatkan kinerja presentasi?**
-   - Dengan mengurangi ukuran file, ini meningkatkan waktu pemuatan dan memastikan kompatibilitas di berbagai perangkat dengan penyimpanan terbatas.
-3. **Bisakah saya mengompres font dalam PDF menggunakan Aspose.Slides .NET?**
-   - Sementara Aspose.Slides ditujukan untuk berkas PowerPoint, pertimbangkan Aspose.PDF untuk tugas serupa dengan dokumen PDF.
-4. **Apakah kompresi font tidak menyebabkan kehilangan apa pun?**
-   - Ya, kualitas font tetap utuh; hanya metode penyimpanannya yang berubah untuk mengurangi ukuran.
-5. **Apa saja masalah umum saat mengompresi font?**
-   - Jalur berkas yang salah atau versi pustaka yang kedaluwarsa dapat menyebabkan kesalahan. Selalu periksa pengaturan Anda dan pastikan Anda memiliki pembaruan terkini.
+
+**Untuk apa Aspose.Slides .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola presentasi PowerPoint dalam aplikasi .NET, yang memungkinkan manipulasi konten, slide, dan sumber daya tertanam seperti font.
+
+**Bagaimana mengompresi font meningkatkan kinerja presentasi?**  
+Dengan mengurangi ukuran file, ini meningkatkan waktu pemuatan dan memastikan kompatibilitas di berbagai perangkat dengan penyimpanan terbatas.
+
+**Bisakah saya mengompres font dalam PDF menggunakan Aspose.Slides .NET?**  
+Sementara Aspose.Slides ditujukan untuk berkas PowerPoint, pertimbangkan Aspose.PDF untuk tugas serupa dengan dokumen PDF.
+
+**Apakah kompresi font tidak menyebabkan kehilangan apa pun?**  
+Ya, kualitas font tetap utuh; hanya metode penyimpanannya yang berubah untuk mengurangi ukuran.
+
+**Apa saja masalah umum saat mengompresi font?**  
+Jalur berkas yang salah atau versi pustaka yang kedaluwarsa dapat menyebabkan kesalahan. Selalu periksa pengaturan Anda dan pastikan Anda memiliki pembaruan terkini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

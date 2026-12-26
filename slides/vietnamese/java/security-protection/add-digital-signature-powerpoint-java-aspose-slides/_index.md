@@ -144,16 +144,21 @@ Bây giờ bạn đã biết cách thêm chữ ký số vào bản trình bày P
 **Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và tận mắt trải nghiệm những lợi ích!**
 
 ## Phần Câu hỏi thường gặp
-1. **Chữ ký số là gì?**
-   - Chữ ký số đảm bảo tính toàn vẹn của tài liệu, chứng minh rằng tài liệu không bị thay đổi kể từ khi ký.
-2. **Tôi có thể sử dụng Aspose.Slides cho các định dạng khác ngoài PPTX không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày khác nhau bao gồm PPT và PDF.
-3. **Làm thế nào để tôi có thể dùng thử Aspose.Slides miễn phí?**
-   - Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/java/) để bắt đầu thử nghiệm thư viện.
-4. **Tôi phải làm gì nếu mật khẩu chứng chỉ của tôi không đúng?**
-   - Kiểm tra lại mật khẩu và đảm bảo rằng nó trùng khớp với mật khẩu bạn dùng để truy cập chứng chỉ số.
-5. **Làm thế nào tôi có thể tích hợp Aspose.Slides với các hệ thống khác?**
-   - Khám phá các khả năng tích hợp bằng cách sử dụng REST API hoặc các giải pháp phần mềm trung gian tương thích với các ứng dụng Java.
+
+**Chữ ký số là gì?**  
+Chữ ký số đảm bảo tính toàn vẹn của tài liệu, chứng minh rằng tài liệu không bị thay đổi kể từ khi ký.
+
+**Tôi có thể sử dụng Aspose.Slides cho các định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày khác nhau bao gồm PPT và PDF.
+
+**Làm thế nào để tôi có thể dùng thử Aspose.Slides miễn phí?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/java/) để bắt đầu thử nghiệm thư viện.
+
+**Tôi phải làm gì nếu mật khẩu chứng chỉ của tôi không đúng?**  
+Kiểm tra lại mật khẩu và đảm bảo rằng nó trùng khớp với mật khẩu bạn dùng để truy cập chứng chỉ số.
+
+**Làm thế nào tôi có thể tích hợp Aspose.Slides với các hệ thống khác?**  
+Khám phá các khả năng tích hợp bằng cách sử dụng REST API hoặc các giải pháp phần mềm trung gian tương thích với các ứng dụng Java.
 
 ## Tài nguyên
 - **Tài liệu**: Để biết thông tin chi tiết hơn, hãy tham khảo [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

@@ -132,16 +132,21 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Slides für .NET Tex
 Um Ihre Anwendung weiter zu verbessern, sollten Sie zusätzliche Funktionen von Aspose.Slides erkunden, z. B. das Ändern von Folienlayouts oder das Konvertieren von Präsentationen in andere Formate.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Dateien in .NET-Anwendungen.
-2. **Wie erhalte ich eine kostenlose Testversion von Aspose.Slides?**
-   - Besuchen Sie die Aspose-Website und laden Sie das Testpaket herunter, um es sofort zu verwenden.
-3. **Kann ich Text aus Nicht-SmartArt-Formen extrahieren?**
-   - Ja, aber Sie müssen für diese Formen andere Methoden verwenden.
-4. **Welche häufigen Fehler treten beim Extrahieren von Text aus SmartArt-Knoten auf?**
-   - Zu den häufigsten Problemen zählen Nullreferenzausnahmen und falsche Dateipfade.
-5. **Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**
-   - Nutzen Sie effiziente Datenhandhabungstechniken und verwalten Sie den Speicher in .NET effektiv.
+
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek zum Verwalten von PowerPoint-Dateien in .NET-Anwendungen.
+
+**Wie erhalte ich eine kostenlose Testversion von Aspose.Slides?**  
+Besuchen Sie die Aspose-Website und laden Sie das Testpaket herunter, um es sofort zu verwenden.
+
+**Kann ich Text aus Nicht-SmartArt-Formen extrahieren?**  
+Ja, aber Sie müssen für diese Formen andere Methoden verwenden.
+
+**Welche häufigen Fehler treten beim Extrahieren von Text aus SmartArt-Knoten auf?**  
+Zu den häufigsten Problemen zählen Nullreferenzausnahmen und falsche Dateipfade.
+
+**Wie kann ich die Leistung bei der Verwendung von Aspose.Slides optimieren?**  
+Nutzen Sie effiziente Datenhandhabungstechniken und verwalten Sie den Speicher in .NET effektiv.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/)

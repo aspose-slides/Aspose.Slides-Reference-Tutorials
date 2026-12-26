@@ -155,20 +155,20 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng của
 
 ## Phần Câu hỏi thường gặp
 
-1. **Đối tượng OLE trong PowerPoint là gì?**
-   - Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép bạn nhúng các loại tệp khác nhau, như bảng tính Excel hoặc PDF, vào trong trang chiếu PowerPoint.
+**Đối tượng OLE trong PowerPoint là gì?**  
+Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép bạn nhúng các loại tệp khác nhau, như bảng tính Excel hoặc PDF, vào trong trang chiếu PowerPoint.
 
-2. **Làm thế nào để đảm bảo khả năng tương thích với các phiên bản PowerPoint cũ hơn?**
-   - Kiểm tra các tệp đã trích xuất trên nhiều phiên bản PowerPoint khác nhau để đảm bảo tính tương thích.
+**Làm thế nào để đảm bảo khả năng tương thích với các phiên bản PowerPoint cũ hơn?**  
+Kiểm tra các tệp đã trích xuất trên nhiều phiên bản PowerPoint khác nhau để đảm bảo tính tương thích.
 
-3. **Aspose.Slides có thể trích xuất các loại tệp khác ngoài đối tượng OLE không?**
-   - Có, nó có thể xử lý nhiều định dạng đa phương tiện và tài liệu được nhúng trong bài thuyết trình.
+**Aspose.Slides có thể trích xuất các loại tệp khác ngoài đối tượng OLE không?**  
+Có, nó có thể xử lý nhiều định dạng đa phương tiện và tài liệu được nhúng trong bài thuyết trình.
 
-4. **Một số lỗi thường gặp khi trích xuất dữ liệu OLE là gì?**
-   - Các vấn đề phổ biến bao gồm lỗi đường dẫn tệp, từ chối cấp phép hoặc cố gắng chuyển đổi các hình dạng không phải OLE thành `OleObjectFrame`.
+**Một số lỗi thường gặp khi trích xuất dữ liệu OLE là gì?**  
+Các vấn đề phổ biến bao gồm lỗi đường dẫn tệp, từ chối cấp phép hoặc cố gắng chuyển đổi các hình dạng không phải OLE thành `OleObjectFrame`.
 
-5. **Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các slide theo từng bước và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+**Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các slide theo từng bước và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
 
 ## Tài nguyên
 

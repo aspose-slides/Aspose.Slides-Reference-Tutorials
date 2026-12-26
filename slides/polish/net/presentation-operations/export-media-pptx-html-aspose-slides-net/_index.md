@@ -153,16 +153,20 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Slide
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi prezentacjami?**
-   - Optymalizacja poprzez segmentację zadań i wykorzystanie efektywnych technik zarządzania pamięcią w .NET.
-2. **Czy mogę dodatkowo dostosować wynik HTML?**
-   - Tak, sprawdź dodatkowe `HtmlOptions` ustawienia, aby uzyskać więcej opcji dostosowywania.
-3. **Jakie są wymagania systemowe Aspose.Slides?**
-   - Zgodny z większością nowoczesnych środowisk .NET; sprawdź zgodność konkretnej wersji na [oficjalna strona](https://reference.aspose.com/slides/net/).
-4. **Czy korzystanie z Aspose.Slides jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna, a także różne opcje licencjonowania, dostosowane do Twoich potrzeb.
-5. **Jak rozwiązywać problemy z eksportem?**
-   - Sprawdź ścieżki plików, upewnij się, że licencja jest poprawnie skonfigurowana i przejrzyj wszelkie komunikaty o błędach w poszukiwaniu wskazówek.
+**Jak radzić sobie z dużymi prezentacjami?**  
+Optymalizacja poprzez segmentację zadań i wykorzystanie efektywnych technik zarządzania pamięcią w .NET.
+
+**Czy mogę dodatkowo dostosować wynik HTML?**  
+Tak, sprawdź dodatkowe `HtmlOptions` ustawienia, aby uzyskać więcej opcji dostosowywania.
+
+**Jakie są wymagania systemowe Aspose.Slides?**  
+Zgodny z większością nowoczesnych środowisk .NET; sprawdź zgodność konkretnej wersji na [oficjalna strona](https://reference.aspose.com/slides/net/).
+
+**Czy korzystanie z Aspose.Slides jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, a także różne opcje licencjonowania, dostosowane do Twoich potrzeb.
+
+**Jak rozwiązywać problemy z eksportem?**  
+Sprawdź ścieżki plików, upewnij się, że licencja jest poprawnie skonfigurowana i przejrzyj wszelkie komunikaty o błędach w poszukiwaniu wskazówek.
 
 ## Zasoby
 

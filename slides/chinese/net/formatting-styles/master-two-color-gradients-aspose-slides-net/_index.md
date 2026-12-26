@@ -131,16 +131,21 @@ img.Save(outPath, ImageFormat.Png);
 尝试在下一个项目中实施这些步骤，看看您可以多么轻松地创建专业级的演示视觉效果！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for .NET？**
-   - 使用 .NET CLI 或包管理器提供的安装命令。
-2. **除了双色渐变之外，我还可以应用其他渐变样式吗？**
-   - 是的，探索 `GradientStyle` 设置以进一步定制。
-3. **如果渲染的图像看起来扭曲了，我该怎么办？**
-   - 检查您的渲染尺寸并确保保持正确的纵横比。
-4. **Aspose.Slides 与 .NET Core 兼容吗？**
-   - 当然！它是为 .NET Framework 和 .NET Core 设计的。
-5. **在哪里可以找到有关高级功能的更多资源？**
-   - 访问 [Aspose.Slides文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和示例。
+
+**如何安装 Aspose.Slides for .NET？**  
+使用 .NET CLI 或包管理器提供的安装命令。
+
+**除了双色渐变之外，我还可以应用其他渐变样式吗？**  
+是的，探索 `GradientStyle` 设置以进一步定制。
+
+**如果渲染的图像看起来扭曲了，我该怎么办？**  
+检查您的渲染尺寸并确保保持正确的纵横比。
+
+**Aspose.Slides 与 .NET Core 兼容吗？**  
+当然！它是为 .NET Framework 和 .NET Core 设计的。
+
+**在哪里可以找到有关高级功能的更多资源？**  
+访问 [Aspose.Slides文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** [Aspose.Slides 参考](https://reference.aspose.com/slides/net/)

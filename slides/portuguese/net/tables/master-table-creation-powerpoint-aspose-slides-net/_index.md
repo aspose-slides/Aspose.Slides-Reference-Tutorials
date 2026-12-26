@@ -185,16 +185,20 @@ Pronto para ir mais longe? Experimente esses recursos em seu próximo projeto ou
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com tabelas grandes de forma eficiente?**
-   - Otimize o uso da memória descartando objetos quando não forem necessários.
-2. **O Aspose.Slides pode ser usado para processamento em lote de arquivos do PowerPoint?**
-   - Sim, ele suporta processamento de múltiplos arquivos programaticamente.
-3. **E se minha apresentação precisar de formatação especial fora das opções padrão?**
-   - O Aspose.Slides oferece ampla personalização por meio de sua API.
-4. **Há suporte para outros formatos de arquivo além do PPTX com o Aspose.Slides?**
-   - Sim, o Aspose.Slides suporta vários formatos como PDF e TIFF.
-5. **Como resolvo problemas durante a manipulação de tabelas?**
-   - Verifique o [Fóruns Aspose](https://forum.aspose.com/) para soluções ou publique suas dúvidas.
+**Como lidar com tabelas grandes de forma eficiente?**  
+Otimize o uso da memória descartando objetos quando não forem necessários.
+
+**O Aspose.Slides pode ser usado para processamento em lote de arquivos do PowerPoint?**  
+Sim, ele suporta processamento de múltiplos arquivos programaticamente.
+
+**E se minha apresentação precisar de formatação especial fora das opções padrão?**  
+O Aspose.Slides oferece ampla personalização por meio de sua API.
+
+**Há suporte para outros formatos de arquivo além do PPTX com o Aspose.Slides?**  
+Sim, o Aspose.Slides suporta vários formatos como PDF e TIFF.
+
+**Como resolvo problemas durante a manipulação de tabelas?**  
+Verifique o [Fóruns Aspose](https://forum.aspose.com/) para soluções ou publique suas dúvidas.
 
 ## Recursos
 - [Documentação oficial do Aspose.Slides](https://reference.aspose.com/slides/net/)

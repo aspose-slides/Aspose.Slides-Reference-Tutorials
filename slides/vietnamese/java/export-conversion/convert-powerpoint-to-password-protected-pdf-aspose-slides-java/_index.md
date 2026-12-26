@@ -100,16 +100,21 @@ Bạn đã học cách chuyển đổi các bài thuyết trình PowerPoint thà
 Khám phá thêm các chức năng của Aspose.Slides for Java, chẳng hạn như thao tác slide và chuyển đổi nâng cao. Thử nghiệm với các cấu hình phù hợp nhất với nhu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý lỗi xác thực giấy phép trong Aspose.Slides?**
-   - Đảm bảo tệp giấy phép được đặt đúng vị trí và tải bằng `License.setLicense()` khi bắt đầu ứng dụng.
-2. **Tôi có thể chuyển đổi nhiều tệp PPTX sang PDF cùng lúc không?**
-   - Có, lặp qua thư mục các tệp PPTX bằng cách áp dụng logic chuyển đổi này trong mỗi lần lặp.
-3. **Những vấn đề thường gặp khi lưu tệp PDF bằng Aspose.Slides là gì?**
-   - Các vấn đề bao gồm đường dẫn tệp không chính xác hoặc rò rỉ bộ nhớ từ các tài nguyên không được quản lý. Luôn xác minh đường dẫn và sử dụng `presentation.dispose()` một cách thích hợp.
-4. **Có thể đặt mật khẩu khác nhau cho các phần của tệp PDF không?**
-   - Aspose.Slides không hỗ trợ trực tiếp mật khẩu cụ thể cho từng phần, nhưng bạn có thể chia bài thuyết trình thành các tệp riêng biệt với mật khẩu riêng nếu cần.
-5. **Làm thế nào để điều chỉnh chất lượng hoặc độ nén của tệp PDF đầu ra?**
-   - Sử dụng `pdfOptions.setJpegQuality()` để kiểm soát chất lượng hình ảnh trong PDF và khám phá các tùy chọn khác trong `PdfOptions` để có thêm cài đặt.
+
+**Làm thế nào để xử lý lỗi xác thực giấy phép trong Aspose.Slides?**  
+Đảm bảo tệp giấy phép được đặt đúng vị trí và tải bằng `License.setLicense()` khi bắt đầu ứng dụng.
+
+**Tôi có thể chuyển đổi nhiều tệp PPTX sang PDF cùng lúc không?**  
+Có, lặp qua thư mục các tệp PPTX bằng cách áp dụng logic chuyển đổi này trong mỗi lần lặp.
+
+**Những vấn đề thường gặp khi lưu tệp PDF bằng Aspose.Slides là gì?**  
+Các vấn đề bao gồm đường dẫn tệp không chính xác hoặc rò rỉ bộ nhớ từ các tài nguyên không được quản lý. Luôn xác minh đường dẫn và sử dụng `presentation.dispose()` một cách thích hợp.
+
+**Có thể đặt mật khẩu khác nhau cho các phần của tệp PDF không?**  
+Aspose.Slides không hỗ trợ trực tiếp mật khẩu cụ thể cho từng phần, nhưng bạn có thể chia bài thuyết trình thành các tệp riêng biệt với mật khẩu riêng nếu cần.
+
+**Làm thế nào để điều chỉnh chất lượng hoặc độ nén của tệp PDF đầu ra?**  
+Sử dụng `pdfOptions.setJpegQuality()` để kiểm soát chất lượng hình ảnh trong PDF và khám phá các tùy chọn khác trong `PdfOptions` để có thêm cài đặt.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

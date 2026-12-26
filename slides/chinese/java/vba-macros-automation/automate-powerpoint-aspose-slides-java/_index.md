@@ -167,17 +167,21 @@ if (pres != null) pres.dispose();
 准备好提升你的演讲技巧了吗？今天就尝试在你的项目中运用这些解决方案吧！
 
 ## 常见问题解答部分
-1. **如果我是 Java 新手，该如何设置 Aspose.Slides？**
-   - 首先安装 JDK 并设置 Java IDE，如 IntelliJ IDEA 或 Eclipse。
-   
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以先免费试用，探索基本功能。
-3. **Aspose.Slides 支持哪些文件格式的输入/输出？**
-   - 它支持PPT、PPTX和其他流行的演示格式。
-4. **如何处理加载演示文稿时出现的错误？**
-   - 使用 try-catch 块来管理异常并确保资源得到正确释放。
-5. **是否可以使用 Aspose.Slides 自动实现幻灯片切换？**
-   - 是的，您可以通过编程设置幻灯片过渡，以实现更流畅的演示流程。
+
+**如果我是 Java 新手，该如何设置 Aspose.Slides？**  
+首先安装 JDK 并设置 Java IDE，如 IntelliJ IDEA 或 Eclipse。
+
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以先免费试用，探索基本功能。
+
+**Aspose.Slides 支持哪些文件格式的输入/输出？**  
+它支持PPT、PPTX和其他流行的演示格式。
+
+**如何处理加载演示文稿时出现的错误？**  
+使用 try-catch 块来管理异常并确保资源得到正确释放。
+
+**是否可以使用 Aspose.Slides 自动实现幻灯片切换？**  
+是的，您可以通过编程设置幻灯片过渡，以实现更流畅的演示流程。
 
 ## 资源
 - [Aspose.Slides Java 文档](https://reference.aspose.com/slides/java/)

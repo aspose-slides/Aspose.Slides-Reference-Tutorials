@@ -155,16 +155,20 @@ Aspose.Slides for Python을 사용하여 PowerPoint 도형에 그라데이션 �
 
 ## FAQ 섹션
 
-1. **Aspose.Slides란 무엇인가요?**
-   - Python을 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션 작업을 하기 위한 라이브러리입니다.
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
-3. **다른 모양에도 그라데이션을 적용할 수 있나요?**
-   - 네, Aspose.Slides에서 지원하는 다양한 모양에 그래디언트 채우기를 적용할 수 있습니다.
-4. **Python으로 프레젠테이션을 만드는 대체 방법에는 무엇이 있나요?**
-   - 다른 라이브러리에는 다음이 포함됩니다. `python-pptx` 그리고 `pptx`.
-5. **그래디언트 채우기에서 발생하는 오류를 어떻게 처리하나요?**
-   - 오류 메시지를 확인하고, 매개변수가 올바른지 확인하고, Aspose.Slides 설치를 검증하세요.
+**Aspose.Slides란 무엇인가요?**  
+Python을 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션 작업을 하기 위한 라이브러리입니다.
+
+**Aspose.Slides를 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
+
+**다른 모양에도 그라데이션을 적용할 수 있나요?**  
+네, Aspose.Slides에서 지원하는 다양한 모양에 그래디언트 채우기를 적용할 수 있습니다.
+
+**Python으로 프레젠테이션을 만드는 대체 방법에는 무엇이 있나요?**  
+다른 라이브러리에는 다음이 포함됩니다. `python-pptx` 그리고 `pptx`.
+
+**그래디언트 채우기에서 발생하는 오류를 어떻게 처리하나요?**  
+오류 메시지를 확인하고, 매개변수가 올바른지 확인하고, Aspose.Slides 설치를 검증하세요.
 
 ## 자원
 

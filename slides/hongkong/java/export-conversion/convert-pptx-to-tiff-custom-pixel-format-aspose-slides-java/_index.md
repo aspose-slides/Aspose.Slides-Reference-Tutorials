@@ -156,11 +156,15 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
 準備好實施這些解決方案了嗎？今天就試試使用上面概述的步驟轉換一些簡報並親身體驗 Aspose.Slides for Java 的強大功能！
 
 ## 常見問題部分
-1. **如何為 TIFF 轉換選擇正確的像素格式？**
-   - 考慮您對圖像品質和檔案大小的需求。 `Format8bppIndexed` 是一個很好的起點。
-2. **我可以使用 Aspose.Slides 將簡報轉換為其他格式嗎？**
-   - 是的，您可以轉換為各種格式，如 PDF、PNG、JPEG 等。
-3. **如果我轉換的 TIFF 檔案太大怎麼辦？**
-   - 調整像素格式或解析度設定 `TiffOptions` 以獲得更小的檔案大小。
-4. **如何處理轉換過程中的異常？**
-   - 實作 try-catch 區塊以有效地管理異常。
+
+**如何為 TIFF 轉換選擇正確的像素格式？**  
+考慮您對圖像品質和檔案大小的需求。 `Format8bppIndexed` 是一個很好的起點。
+
+**我可以使用 Aspose.Slides 將簡報轉換為其他格式嗎？**  
+是的，您可以轉換為各種格式，如 PDF、PNG、JPEG 等。
+
+**如果我轉換的 TIFF 檔案太大怎麼辦？**  
+調整像素格式或解析度設定 `TiffOptions` 以獲得更小的檔案大小。
+
+**如何處理轉換過程中的異常？**  
+實作 try-catch 區塊以有效地管理異常。

@@ -126,16 +126,21 @@ Bây giờ bạn đã biết cách chuyển đổi các bài thuyết trình Pow
 - Khám phá [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có các chức năng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng giấy phép tạm thời để thử nghiệm tính năng này không?**
-   - Có, hãy mua giấy phép tạm thời từ trang web của Aspose để khám phá các tính năng mà không bị giới hạn.
-2. **Có thể đặt mật khẩu khác nhau cho các phần khác nhau của tệp PDF không?**
-   - Hiện tại, Aspose.Slides cho phép đặt một mật khẩu cho toàn bộ tài liệu.
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Hỗ trợ nhiều định dạng khác nhau bao gồm PPTX và ODP.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả với thư viện này?**
-   - Sử dụng các biện pháp quản lý bộ nhớ và loại bỏ các đối tượng kịp thời để quản lý tài nguyên hiệu quả.
-5. **Tính năng này có thể tích hợp vào ứng dụng web không?**
-   - Có, Aspose.Slides có thể được sử dụng trong các ứng dụng ASP.NET để xử lý các tệp trình bày ở phía máy chủ.
+
+**Tôi có thể sử dụng giấy phép tạm thời để thử nghiệm tính năng này không?**  
+Có, hãy mua giấy phép tạm thời từ trang web của Aspose để khám phá các tính năng mà không bị giới hạn.
+
+**Có thể đặt mật khẩu khác nhau cho các phần khác nhau của tệp PDF không?**  
+Hiện tại, Aspose.Slides cho phép đặt một mật khẩu cho toàn bộ tài liệu.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Hỗ trợ nhiều định dạng khác nhau bao gồm PPTX và ODP.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả với thư viện này?**  
+Sử dụng các biện pháp quản lý bộ nhớ và loại bỏ các đối tượng kịp thời để quản lý tài nguyên hiệu quả.
+
+**Tính năng này có thể tích hợp vào ứng dụng web không?**  
+Có, Aspose.Slides có thể được sử dụng trong các ứng dụng ASP.NET để xử lý các tệp trình bày ở phía máy chủ.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

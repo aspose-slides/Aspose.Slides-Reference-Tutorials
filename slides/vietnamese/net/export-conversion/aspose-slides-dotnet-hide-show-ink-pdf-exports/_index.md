@@ -166,16 +166,21 @@ Bây giờ bạn đã thành thạo việc kiểm soát chú thích mực trong 
 Bạn đã sẵn sàng triển khai các giải pháp này vào dự án của mình chưa? Hãy thử và xem nó biến đổi quy trình quản lý tài liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để ẩn chú thích mực khi xuất sang PDF bằng Aspose.Slides cho .NET?**
-   - Bộ `HideInk` để đúng trong `PdfOptions`.
-2. **Tôi có thể cấu hình cài đặt Hoạt động Raster cho các đối tượng mực trong Aspose.Slides không?**
-   - Vâng, sử dụng `InterpretMaskOpAsOpacity` tài sản trong `InkOptions`.
-3. **Một số vấn đề thường gặp khi xuất bản bài thuyết trình bằng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và sử dụng tài nguyên chưa được tối ưu hóa.
-4. **Làm thế nào để quản lý bộ nhớ hiệu quả khi sử dụng Aspose.Slides cho .NET?**
-   - Sử dụng `using` tuyên bố để đảm bảo xử lý đúng cách các đồ vật.
-5. **Tôi có thể tìm thêm thông tin về cấp phép Aspose.Slides ở đâu?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thông tin chi tiết về các tùy chọn cấp phép.
+
+**Làm thế nào để ẩn chú thích mực khi xuất sang PDF bằng Aspose.Slides cho .NET?**  
+Bộ `HideInk` để đúng trong `PdfOptions`.
+
+**Tôi có thể cấu hình cài đặt Hoạt động Raster cho các đối tượng mực trong Aspose.Slides không?**  
+Vâng, sử dụng `InterpretMaskOpAsOpacity` tài sản trong `InkOptions`.
+
+**Một số vấn đề thường gặp khi xuất bản bài thuyết trình bằng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và sử dụng tài nguyên chưa được tối ưu hóa.
+
+**Làm thế nào để quản lý bộ nhớ hiệu quả khi sử dụng Aspose.Slides cho .NET?**  
+Sử dụng `using` tuyên bố để đảm bảo xử lý đúng cách các đồ vật.
+
+**Tôi có thể tìm thêm thông tin về cấp phép Aspose.Slides ở đâu?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thông tin chi tiết về các tùy chọn cấp phép.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/slides/net/

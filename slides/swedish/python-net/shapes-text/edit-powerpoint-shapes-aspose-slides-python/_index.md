@@ -178,20 +178,20 @@ Försök att tillämpa det du lärt dig i ett verkligt projekt eller skapa din e
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides`.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides`.
 
-2. **Kan jag redigera former utan att ändra deras ursprungliga banor?**
-   - Ja, du kan lägga till nya banor samtidigt som du behåller de ursprungliga.
+**Kan jag redigera former utan att ändra deras ursprungliga banor?**  
+Ja, du kan lägga till nya banor samtidigt som du behåller de ursprungliga.
 
-3. **Vilka är några vanliga problem när man redigerar formargeometri?**
-   - Se till att sökvägarna är korrekt formaterade och kompatibla med bildstorlekarna.
+**Vilka är några vanliga problem när man redigerar formargeometri?**  
+Se till att sökvägarna är korrekt formaterade och kompatibla med bildstorlekarna.
 
-4. **Hur hanterar jag flera bilder?**
-   - Loopa igenom `pres.slides` för att tillämpa ändringarna på alla bilder.
+**Hur hanterar jag flera bilder?**  
+Loopa igenom `pres.slides` för att tillämpa ändringarna på alla bilder.
 
-5. **Kan jag använda ShapeUtil för grafik som inte är text?**
-   - Absolut! Skapa anpassade former eller diagram med liknande tekniker.
+**Kan jag använda ShapeUtil för grafik som inte är text?**  
+Absolut! Skapa anpassade former eller diagram med liknande tekniker.
 
 ## Resurser
 

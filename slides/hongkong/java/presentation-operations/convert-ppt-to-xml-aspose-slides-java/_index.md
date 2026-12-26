@@ -137,16 +137,20 @@ public class ConvertToXml {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides Java？**
-   - 用於管理 Java 應用程式中的演示文件的強大庫。
-2. **如何取得 Aspose.Slides 的授權？**
-   - 從免費試用開始或透過他們的網站申請臨時許可證。
-3. **我可以將 PPTX 轉換為 XML 嗎？**
-   - 是的，相同的方法適用於 PPT 和 PPTX 格式。
-4. **有哪些可以取代 Aspose.Slides 來轉換簡報的軟體？**
-   - 考慮使用 OpenXML SDK 或 Apache POI 來實作 Java 中的類似功能。
-5. **我可以轉換的幻燈片數量有限制嗎？**
-   - 不，但要注意非常大檔案的記憶體使用情況。
+**什麼是 Aspose.Slides Java？**  
+用於管理 Java 應用程式中的演示文件的強大庫。
+
+**如何取得 Aspose.Slides 的授權？**  
+從免費試用開始或透過他們的網站申請臨時許可證。
+
+**我可以將 PPTX 轉換為 XML 嗎？**  
+是的，相同的方法適用於 PPT 和 PPTX 格式。
+
+**有哪些可以取代 Aspose.Slides 來轉換簡報的軟體？**  
+考慮使用 OpenXML SDK 或 Apache POI 來實作 Java 中的類似功能。
+
+**我可以轉換的幻燈片數量有限制嗎？**  
+不，但要注意非常大檔案的記憶體使用情況。
 
 ## 資源
 

@@ -97,16 +97,22 @@ Vous devriez maintenant maîtriser le réglage des propriétés de grille de Pow
 - Découvrez des fonctionnalités supplémentaires dans Aspose.Slides qui peuvent encore améliorer vos fichiers PowerPoint.
 Prêt à essayer ? Mettez en pratique ces techniques et constatez la transformation de vos diapositives !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?** 
-   Une bibliothèque puissante pour manipuler des fichiers PowerPoint par programmation.
-2. **Puis-je utiliser Aspose.Slides sur plusieurs plates-formes ?** 
-   Oui, il prend en charge Python sur différents systèmes d’exploitation.
-3. **Comment gérer les problèmes de licence ?** 
-   Commencez par un essai gratuit ou demandez une licence temporaire pour évaluer le produit avant l'achat.
-4. **Quelles sont les erreurs courantes lors de la définition des propriétés de la grille ?** 
-   Les problèmes courants incluent des paramètres de chemin d’accès incorrects pour l’enregistrement des fichiers et des autorisations insuffisantes.
-5. **Aspose.Slides peut-il s'intégrer à d'autres outils ?** 
-   Oui, il peut être intégré à de nombreuses bibliothèques de traitement de données en Python.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour manipuler des fichiers PowerPoint par programmation.
+
+**Puis-je utiliser Aspose.Slides sur plusieurs plates-formes ?**  
+Oui, il prend en charge Python sur différents systèmes d’exploitation.
+
+**Comment gérer les problèmes de licence ?**  
+Commencez par un essai gratuit ou demandez une licence temporaire pour évaluer le produit avant l'achat.
+
+**Quelles sont les erreurs courantes lors de la définition des propriétés de la grille ?**  
+Les problèmes courants incluent des paramètres de chemin d’accès incorrects pour l’enregistrement des fichiers et des autorisations insuffisantes.
+
+**Aspose.Slides peut-il s'intégrer à d'autres outils ?**  
+Oui, il peut être intégré à de nombreuses bibliothèques de traitement de données en Python.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Téléchargements Aspose.Slides](https://releases.aspose.com/slides/python-net/)

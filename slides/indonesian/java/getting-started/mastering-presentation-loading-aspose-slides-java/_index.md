@@ -141,20 +141,20 @@ Siap untuk mencobanya sendiri? Mulailah menerapkan langkah-langkah ini dan jelaj
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan pemrosesan batch dan pastikan Anda membuang sumber daya dengan segera.
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan pemrosesan batch dan pastikan Anda membuang sumber daya dengan segera.
 
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi akan dalam mode uji coba dengan batasan-batasan.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi akan dalam mode uji coba dengan batasan-batasan.
 
-3. **Apa saja kesalahan umum saat memuat file PPTX?**
-   - Pastikan jalur berkas benar dan format presentasi didukung oleh Aspose.Slides.
+**Apa saja kesalahan umum saat memuat file PPTX?**  
+Pastikan jalur berkas benar dan format presentasi didukung oleh Aspose.Slides.
 
-4. **Bagaimana cara memperbarui Aspose.Slides ke versi terbaru?**
-   - Ubah konfigurasi dependensi Anda di Maven atau Gradle ke nomor versi yang diinginkan.
+**Bagaimana cara memperbarui Aspose.Slides ke versi terbaru?**  
+Ubah konfigurasi dependensi Anda di Maven atau Gradle ke nomor versi yang diinginkan.
 
-5. **Bagaimana jika aplikasi saya mogok akibat masalah memori?**
-   - Terapkan praktik manajemen sumber daya yang tepat, seperti membuang objek dan mengoptimalkan pengaturan tumpukan Java.
+**Bagaimana jika aplikasi saya mogok akibat masalah memori?**  
+Terapkan praktik manajemen sumber daya yang tepat, seperti membuang objek dan mengoptimalkan pengaturan tumpukan Java.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)

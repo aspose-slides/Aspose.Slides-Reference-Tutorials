@@ -149,16 +149,21 @@ Anda kini telah menguasai pengaturan transisi tipe morph dalam presentasi PowerP
 Siap untuk mencobanya? Terapkan perubahan ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa itu Transisi Morf di PowerPoint?**
-   - Transisi yang menganimasikan elemen dengan lancar dari satu slide ke slide lain berdasarkan kriteria tertentu seperti kata atau bentuk.
-2. **Bagaimana cara menerapkan transisi ke beberapa slide?**
-   - Ulangi setiap slide dan atur jenis transisi secara individual menggunakan potongan kode serupa yang disediakan di atas.
-3. **Bisakah Aspose.Slides menangani jenis file PowerPoint lainnya?**
-   - Ya, ia mendukung berbagai format termasuk PPTX, PDF, dan ekspor gambar.
-4. **Apakah ada biaya untuk menggunakan Aspose.Slides untuk .NET?**
-   - Uji coba gratis tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan jangka panjang.
-5. **Bagaimana cara memecahkan masalah kesalahan dengan Aspose.Slides?**
-   - Periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk masalah dan solusi umum atau lihat dokumentasi.
+
+**Apa itu Transisi Morf di PowerPoint?**  
+Transisi yang menganimasikan elemen dengan lancar dari satu slide ke slide lain berdasarkan kriteria tertentu seperti kata atau bentuk.
+
+**Bagaimana cara menerapkan transisi ke beberapa slide?**  
+Ulangi setiap slide dan atur jenis transisi secara individual menggunakan potongan kode serupa yang disediakan di atas.
+
+**Bisakah Aspose.Slides menangani jenis file PowerPoint lainnya?**  
+Ya, ia mendukung berbagai format termasuk PPTX, PDF, dan ekspor gambar.
+
+**Apakah ada biaya untuk menggunakan Aspose.Slides untuk .NET?**  
+Uji coba gratis tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan jangka panjang.
+
+**Bagaimana cara memecahkan masalah kesalahan dengan Aspose.Slides?**  
+Periksa [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk masalah dan solusi umum atau lihat dokumentasi.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/slides/net/

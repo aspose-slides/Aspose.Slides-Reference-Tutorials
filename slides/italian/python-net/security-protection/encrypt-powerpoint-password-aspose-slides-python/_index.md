@@ -125,16 +125,21 @@ Esplora altre funzionalità offerte da Aspose.Slides, come gli strumenti di conv
 **invito all'azione**: Implementa questa soluzione nel tuo prossimo progetto per salvaguardare efficacemente le informazioni sensibili!
 
 ## Sezione FAQ
-1. **Qual è la versione minima di Python richiesta per utilizzare Aspose.Slides?**
-   - Si consiglia Python 3.6 o versione successiva.
-2. **Posso crittografare un file PowerPoint senza aggiungere diapositive?**
-   - Sì, ma assicurati che ci sia almeno una diapositiva per consentire il salvataggio.
-3. **Come faccio a modificare la password di crittografia dopo averla impostata?**
-   - Decifrare utilizzando la password corrente e rieseguire la crittografia con una nuova.
-4. **Aspose.Slides è compatibile con tutti i formati di file PowerPoint?**
-   - Supporta la maggior parte dei formati PPT, PPTX e ODP.
-5. **Quali sono alcuni suggerimenti per ottimizzare le presentazioni di grandi dimensioni?**
-   - Ridurre le dimensioni delle immagini e rimuovere gli elementi non necessari prima della crittografia.
+
+**Qual è la versione minima di Python richiesta per utilizzare Aspose.Slides?**  
+Si consiglia Python 3.6 o versione successiva.
+
+**Posso crittografare un file PowerPoint senza aggiungere diapositive?**  
+Sì, ma assicurati che ci sia almeno una diapositiva per consentire il salvataggio.
+
+**Come faccio a modificare la password di crittografia dopo averla impostata?**  
+Decifrare utilizzando la password corrente e rieseguire la crittografia con una nuova.
+
+**Aspose.Slides è compatibile con tutti i formati di file PowerPoint?**  
+Supporta la maggior parte dei formati PPT, PPTX e ODP.
+
+**Quali sono alcuni suggerimenti per ottimizzare le presentazioni di grandi dimensioni?**  
+Ridurre le dimensioni delle immagini e rimuovere gli elementi non necessari prima della crittografia.
 
 ## Risorse
 - **Documentazione**: [Documentazione Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -139,25 +139,20 @@ För att utforska Aspose.Slides möjligheter ytterligare, överväg att testa me
 
 ## FAQ-sektion
 
-1. **Vad är en reservregel för teckensnitt?**
-   
-   En regel för teckensnittsreserv anger alternativa teckensnitt som ska användas när ett primärt teckensnitt inte är tillgängligt för vissa tecken.
+**Vad är en reservregel för teckensnitt?**  
+En regel för teckensnittsreserv anger alternativa teckensnitt som ska användas när ett primärt teckensnitt inte är tillgängligt för vissa tecken.
 
-2. **Hur testar jag mina alternativa teckensnittsregler?**
-   
-   Skapa exempeldokument som innehåller de specifika Unicode-intervallen och kontrollera deras rendering på olika plattformar.
+**Hur testar jag mina alternativa teckensnittsregler?**  
+Skapa exempeldokument som innehåller de specifika Unicode-intervallen och kontrollera deras rendering på olika plattformar.
 
-3. **Kan Aspose.Slides hantera alla Unicode-intervall?**
-   
-   Ja, men se till att du mappar varje obligatoriskt område till lämpliga teckensnitt.
+**Kan Aspose.Slides hantera alla Unicode-intervall?**  
+Ja, men se till att du mappar varje obligatoriskt område till lämpliga teckensnitt.
 
-4. **Vad ska jag göra om ett typsnitt inte är tillgängligt?**
-   
-   Se till att reservregler är korrekt konfigurerade eller inkludera nödvändiga teckensnitt i ditt distributionspaket.
+**Vad ska jag göra om ett typsnitt inte är tillgängligt?**  
+Se till att reservregler är korrekt konfigurerade eller inkludera nödvändiga teckensnitt i ditt distributionspaket.
 
-5. **Finns det en gräns för antalet reservregler?**
-   
-   Det finns ingen strikt gräns, men alltför stora regler kan påverka prestanda och minnesanvändning.
+**Finns det en gräns för antalet reservregler?**  
+Det finns ingen strikt gräns, men alltför stora regler kan påverka prestanda och minnesanvändning.
 
 ## Resurser
 

@@ -143,16 +143,21 @@ Je beheerst nu de basisprincipes van het maken, aanpassen en opslaan van SmartAr
 **Volgende stappen:** Ontdek de extra functies van Aspose.Slides om uw presentaties nog verder te verbeteren!
 
 ## FAQ-sectie
-1. **Kan ik SmartArt toevoegen aan een nieuwe dia?**
-   - Ja, u kunt een nieuwe dia maken en vervolgens SmartArt toevoegen zoals hierboven gedemonstreerd.
-2. **Welke verschillende lay-outtypen zijn beschikbaar voor SmartArt?**
-   - Aspose.Slides biedt verschillende lay-outs, zoals BasicBlockList, BasicProcess, etc.
-3. **Hoe zorg ik ervoor dat mijn presentatiebestand correct wordt opgeslagen?**
-   - Altijd gebruiken `presentation.save(outputPath, SaveFormat.Pptx);` met een geldig pad en formaat.
-4. **Wat moet ik doen als SmartArt niet in mijn dia verschijnt?**
-   - Controleer de afmetingen en posities nogmaals en zorg ervoor dat ze binnen de grenzen van de dia vallen.
-5. **Hoe kan ik meer te weten komen over de functies van Aspose.Slides?**
-   - Bezoek hun [officiële documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en voorbeelden.
+
+**Kan ik SmartArt toevoegen aan een nieuwe dia?**  
+Ja, u kunt een nieuwe dia maken en vervolgens SmartArt toevoegen zoals hierboven gedemonstreerd.
+
+**Welke verschillende lay-outtypen zijn beschikbaar voor SmartArt?**  
+Aspose.Slides biedt verschillende lay-outs, zoals BasicBlockList, BasicProcess, etc.
+
+**Hoe zorg ik ervoor dat mijn presentatiebestand correct wordt opgeslagen?**  
+Altijd gebruiken `presentation.save(outputPath, SaveFormat.Pptx);` met een geldig pad en formaat.
+
+**Wat moet ik doen als SmartArt niet in mijn dia verschijnt?**  
+Controleer de afmetingen en posities nogmaals en zorg ervoor dat ze binnen de grenzen van de dia vallen.
+
+**Hoe kan ik meer te weten komen over de functies van Aspose.Slides?**  
+Bezoek hun [officiële documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

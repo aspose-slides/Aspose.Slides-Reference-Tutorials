@@ -162,16 +162,21 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - Aspose.Slides의 추가 기능을 탐색하여 더욱 다양한 사용자 정의 옵션을 살펴보세요.
 
 ## FAQ 섹션
-1. **모든 모양에 베벨 효과를 적용할 수 있나요?**
-   네, Aspose.Slides에서 지원하는 대부분의 모양에 베벨 효과를 적용할 수 있습니다.
-2. **Aspose.Slides를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   .NET Framework 또는 Core와 Visual Studio와 같은 호환 IDE가 필요합니다.
-3. **Aspose.Slides의 라이선스를 어떻게 관리하나요?**
-   다음을 통해 라이센스를 관리하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 또는 해당 사이트에서 전체 버전을 구매하세요.
-4. **문제가 발생하면 지원을 받을 수 있나요?**
-   네, 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-5. **Aspose.Slides를 다른 시스템과 통합할 수 있나요?**
-   네, 다양한 .NET 애플리케이션과 서비스와 함께 사용하여 기능을 향상시킬 수 있습니다.
+
+**모든 모양에 베벨 효과를 적용할 수 있나요?**  
+네, Aspose.Slides에서 지원하는 대부분의 모양에 베벨 효과를 적용할 수 있습니다.
+
+**Aspose.Slides를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 또는 Core와 Visual Studio와 같은 호환 IDE가 필요합니다.
+
+**Aspose.Slides의 라이선스를 어떻게 관리하나요?**  
+다음을 통해 라이센스를 관리하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 또는 해당 사이트에서 전체 버전을 구매하세요.
+
+**문제가 발생하면 지원을 받을 수 있나요?**  
+네, 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
+
+**Aspose.Slides를 다른 시스템과 통합할 수 있나요?**  
+네, 다양한 .NET 애플리케이션과 서비스와 함께 사용하여 기능을 향상시킬 수 있습니다.
 
 ## 자원
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose Slides 문서](https://reference.aspose.com/slides/net/).

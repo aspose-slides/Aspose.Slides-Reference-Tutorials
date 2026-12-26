@@ -152,16 +152,21 @@ Ya domina el arte de ocultar elementos innecesarios de gráficos en Aspose.Slide
 ¿Listo para llevar tus presentaciones al siguiente nivel? ¡Prueba estas soluciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo ocultar un eje específico en mi gráfico?**
-   - Colocar `IsVisible` propiedad del eje deseado a `false`.
-2. **¿Puedo cambiar el color de las etiquetas de datos?**
-   - Sí, usar `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` Para personalización.
-3. **¿Qué pasa si necesito volver a mostrar las líneas de la cuadrícula más tarde?**
-   - Simplemente configure `FillType` volver a una opción visible como `Solid`.
-4. **¿Cómo puedo aplicar estas personalizaciones a varios gráficos en una presentación?**
-   - Itere sobre cada diapositiva y aplique los cambios de manera similar.
-5. **¿Existe soporte para otros tipos de gráficos con opciones de personalización similares?**
-   - Sí, Aspose.Slides admite varios tipos de gráficos; consulte la documentación para obtener detalles específicos.
+
+**¿Cómo puedo ocultar un eje específico en mi gráfico?**  
+Colocar `IsVisible` propiedad del eje deseado a `false`.
+
+**¿Puedo cambiar el color de las etiquetas de datos?**  
+Sí, usar `DefaultDataLabelFormat.FillFormat.SolidFillColor.Color` Para personalización.
+
+**¿Qué pasa si necesito volver a mostrar las líneas de la cuadrícula más tarde?**  
+Simplemente configure `FillType` volver a una opción visible como `Solid`.
+
+**¿Cómo puedo aplicar estas personalizaciones a varios gráficos en una presentación?**  
+Itere sobre cada diapositiva y aplique los cambios de manera similar.
+
+**¿Existe soporte para otros tipos de gráficos con opciones de personalización similares?**  
+Sí, Aspose.Slides admite varios tipos de gráficos; consulte la documentación para obtener detalles específicos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

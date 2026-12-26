@@ -98,16 +98,22 @@ Den här handledningen gick igenom hur du sparar presentationer som PDF-filer sa
 - Undersök integrationsmöjligheter för att automatisera presentationsrelaterade uppgifter.
 Redo att implementera den här lösningen? Testa den i dina projekt idag!
 ## FAQ-sektion
-1. **Vad är rasterisering i PDF-konvertering?**
-   - Rasterisering konverterar text till bilder, vilket säkerställer att teckensnitt som inte stöds visas korrekt.
-2. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, en gratis provperiod är tillgänglig för att testa grundläggande funktioner.
-3. **Hur hanterar jag stora presentationer med Aspose.Slides?**
-   - Optimera innehåll och hantera minne effektivt.
-4. **Var kan jag hitta fler resurser om Aspose.Slides för .NET?**
-   - Besök [dokumentation](https://reference.aspose.com/slides/net/) för detaljerad vägledning.
-5. **Vad händer om min PDF-konvertering misslyckas?**
-   - Kontrollera vanliga problem som saknade teckensnitt eller otillräckliga behörigheter och se felsökningstipsen i den här guiden.
+
+**Vad är rasterisering i PDF-konvertering?**  
+Rasterisering konverterar text till bilder, vilket säkerställer att teckensnitt som inte stöds visas korrekt.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, en gratis provperiod är tillgänglig för att testa grundläggande funktioner.
+
+**Hur hanterar jag stora presentationer med Aspose.Slides?**  
+Optimera innehåll och hantera minne effektivt.
+
+**Var kan jag hitta fler resurser om Aspose.Slides för .NET?**  
+Besök [dokumentation](https://reference.aspose.com/slides/net/) för detaljerad vägledning.
+
+**Vad händer om min PDF-konvertering misslyckas?**  
+Kontrollera vanliga problem som saknade teckensnitt eller otillräckliga behörigheter och se felsökningstipsen i den här guiden.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)
 - **Ladda ner**: [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/net/)

@@ -145,16 +145,21 @@ Az Aspose.Slides segítségével elsajátítható normál nézet állapotkonfigu
 **Következő lépések:** Fedezze fel a további testreszabási lehetőségeket az Aspose.Slides-ban, vagy integrálja ezeket a technikákat meglévő projektjeibe a felhasználói elköteleződés és az áttekinthetőség javítása érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a fent leírtak szerint.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy megvásárolt licenc igénylését a teljes funkciók feloldásához.
-3. **Milyen gyakori problémák merülhetnek fel a nézettulajdonságok konfigurálásakor?**
-   - Győződjön meg arról, hogy a prezentációs útvonal helyes, és mindig dobja ki `Presentation` megfelelően helyezze be az objektumokat a memóriaszivárgás elkerülése érdekében.
-4. **Hogyan oldhatom meg a megjelenítési problémákat a prezentációkban?**
-   - Ellenőrizze duplán a tulajdonságok megtekintésére alkalmazott beállításokat, és tesztelje őket különböző eszközökön az egységesség érdekében.
-5. **Integrálható az Aspose.Slides más rendszerekkel?**
-   - Igen, kiterjedt API-kat kínál, amelyek adatbázisokkal, webszolgáltatásokkal vagy egyéni alkalmazásokkal együtt használhatók.
+
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét a fent leírtak szerint.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy megvásárolt licenc igénylését a teljes funkciók feloldásához.
+
+**Milyen gyakori problémák merülhetnek fel a nézettulajdonságok konfigurálásakor?**  
+Győződjön meg arról, hogy a prezentációs útvonal helyes, és mindig dobja ki `Presentation` megfelelően helyezze be az objektumokat a memóriaszivárgás elkerülése érdekében.
+
+**Hogyan oldhatom meg a megjelenítési problémákat a prezentációkban?**  
+Ellenőrizze duplán a tulajdonságok megtekintésére alkalmazott beállításokat, és tesztelje őket különböző eszközökön az egységesség érdekében.
+
+**Integrálható az Aspose.Slides más rendszerekkel?**  
+Igen, kiterjedt API-kat kínál, amelyek adatbázisokkal, webszolgáltatásokkal vagy egyéni alkalmazásokkal együtt használhatók.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

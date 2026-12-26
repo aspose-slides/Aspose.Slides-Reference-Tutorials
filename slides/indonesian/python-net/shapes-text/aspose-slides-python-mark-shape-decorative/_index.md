@@ -112,16 +112,20 @@ Anda telah mempelajari cara memanfaatkan Aspose.Slides untuk Python guna menamba
 
 ## Bagian FAQ
 
-1. **Apa gunanya menandai suatu bentuk sebagai bentuk dekoratif?**
-   - Ini memastikan posisi dan ukuran bentuk tetap tidak berubah selama penyesuaian tata letak.
-2. **Bagaimana saya dapat menguji fitur ini tanpa batasan?**
-   - Dapatkan lisensi sementara dari Aspose untuk membuka fungsionalitas penuh untuk tujuan pengujian.
-3. **Bisakah saya menggunakan Aspose.Slides dengan pustaka Python lainnya?**
-   - Ya, terintegrasi dengan baik dengan berbagai alat pemrosesan data dan visualisasi.
-4. **Bagaimana jika bentuknya tidak ditandai dengan benar sebagai dekoratif?**
-   - Pastikan Anda telah mengaturnya `is_decorative = True` segera setelah membuat bentuk.
-5. **Apakah ada batasan untuk menandai bentuk sebagai hiasan?**
-   - Properti dekoratif terutama diterapkan selama perubahan tata letak dan mungkin tidak memengaruhi penyesuaian manual pasca-pembuatan.
+**Apa gunanya menandai suatu bentuk sebagai bentuk dekoratif?**  
+Ini memastikan posisi dan ukuran bentuk tetap tidak berubah selama penyesuaian tata letak.
+
+**Bagaimana saya dapat menguji fitur ini tanpa batasan?**  
+Dapatkan lisensi sementara dari Aspose untuk membuka fungsionalitas penuh untuk tujuan pengujian.
+
+**Bisakah saya menggunakan Aspose.Slides dengan pustaka Python lainnya?**  
+Ya, terintegrasi dengan baik dengan berbagai alat pemrosesan data dan visualisasi.
+
+**Bagaimana jika bentuknya tidak ditandai dengan benar sebagai dekoratif?**  
+Pastikan Anda telah mengaturnya `is_decorative = True` segera setelah membuat bentuk.
+
+**Apakah ada batasan untuk menandai bentuk sebagai hiasan?**  
+Properti dekoratif terutama diterapkan selama perubahan tata letak dan mungkin tidak memengaruhi penyesuaian manual pasca-pembuatan.
 
 ## Sumber daya
 

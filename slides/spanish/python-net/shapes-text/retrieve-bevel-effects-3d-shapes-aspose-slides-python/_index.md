@@ -131,20 +131,20 @@ Este tutorial le permitió administrar las propiedades de bisel en formas 3D en 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite manipular archivos de PowerPoint mediante programación con Python.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite manipular archivos de PowerPoint mediante programación con Python.
 
-2. **¿Cómo instalo Aspose.Slides?**
-   - Instalar mediante pip: `pip install aspose.slides`.
+**¿Cómo instalo Aspose.Slides?**  
+Instalar mediante pip: `pip install aspose.slides`.
 
-3. **¿Puedo utilizar esta función sin comprar Aspose.Slides?**
-   - Sí, comience con una prueba gratuita para probar la funcionalidad.
+**¿Puedo utilizar esta función sin comprar Aspose.Slides?**  
+Sí, comience con una prueba gratuita para probar la funcionalidad.
 
-4. **¿Qué son las propiedades de bisel en PowerPoint?**
-   - Añaden profundidad y textura modificando los bordes de la forma.
+**¿Qué son las propiedades de bisel en PowerPoint?**  
+Añaden profundidad y textura modificando los bordes de la forma.
 
-5. **¿Cómo manejo múltiples diapositivas o formas?**
-   - Utilice bucles para iterar sobre diapositivas y formas dentro de sus archivos de presentación.
+**¿Cómo manejo múltiples diapositivas o formas?**  
+Utilice bucles para iterar sobre diapositivas y formas dentro de sus archivos de presentación.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

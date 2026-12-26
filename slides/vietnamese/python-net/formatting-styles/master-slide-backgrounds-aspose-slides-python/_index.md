@@ -123,20 +123,21 @@ Bây giờ bạn đã thành thạo cách truy cập và thao tác các giá tr�
 **Kêu gọi hành động:** Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn và xem nó thay đổi quy trình thuyết trình của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ được thiết kế để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Tôi có thể truy cập vào thuộc tính nền của tất cả các slide trong bài thuyết trình không?**
-   - Có, bạn có thể lặp lại từng slide bằng vòng lặp và áp dụng phương pháp tương tự để truy cập vào hình nền của slide đó.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ được thiết kế để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình.
 
-3. **Tôi phải xử lý những trường hợp ngoại lệ khi truy cập vào hình nền trang chiếu như thế nào?**
-   - Sử dụng các khối try-except xung quanh mã của bạn để xử lý khéo léo các lỗi tiềm ẩn như thiếu tệp hoặc đường dẫn không chính xác.
+**Tôi có thể truy cập vào thuộc tính nền của tất cả các slide trong bài thuyết trình không?**  
+Có, bạn có thể lặp lại từng slide bằng vòng lặp và áp dụng phương pháp tương tự để truy cập vào hình nền của slide đó.
 
-4. **Có thể thay đổi màu nền theo chương trình được không?**
-   - Chắc chắn rồi! Bạn có thể thiết lập các thuộc tính tô mới bằng cách sử dụng các hàm API mở rộng của Aspose.Slides.
+**Tôi phải xử lý những trường hợp ngoại lệ khi truy cập vào hình nền trang chiếu như thế nào?**  
+Sử dụng các khối try-except xung quanh mã của bạn để xử lý khéo léo các lỗi tiềm ẩn như thiếu tệp hoặc đường dẫn không chính xác.
 
-5. **Một số lỗi thường gặp khi làm việc với Aspose.Slides cho Python là gì?**
-   - Đảm bảo bạn có đường dẫn tệp và phiên bản chính xác, vì sự không khớp ở đây thường dẫn đến lỗi thời gian chạy.
+**Có thể thay đổi màu nền theo chương trình được không?**  
+Chắc chắn rồi! Bạn có thể thiết lập các thuộc tính tô mới bằng cách sử dụng các hàm API mở rộng của Aspose.Slides.
+
+**Một số lỗi thường gặp khi làm việc với Aspose.Slides cho Python là gì?**  
+Đảm bảo bạn có đường dẫn tệp và phiên bản chính xác, vì sự không khớp ở đây thường dẫn đến lỗi thời gian chạy.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

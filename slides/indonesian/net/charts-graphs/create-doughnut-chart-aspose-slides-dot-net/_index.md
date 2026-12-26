@@ -141,20 +141,20 @@ Siap untuk mencobanya? Kunjungi bagian sumber daya di bawah ini dan mulailah ber
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for .NET digunakan?**  
-   Ini adalah pustaka untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara mengubah warna segmen donat?**  
-   Menggunakan `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` untuk menyesuaikan properti pengisian.
+**Bagaimana cara mengubah warna segmen donat?**  
+Menggunakan `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` untuk menyesuaikan properti pengisian.
 
-3. **Bisakah saya membuat beberapa bagan dalam satu presentasi?**  
-   Ya, tambahkan bagan sebanyak yang diperlukan dengan mengulangi langkah-langkah pembuatan bagan pada slide atau posisi yang berbeda.
+**Bisakah saya membuat beberapa bagan dalam satu presentasi?**  
+Ya, tambahkan bagan sebanyak yang diperlukan dengan mengulangi langkah-langkah pembuatan bagan pada slide atau posisi yang berbeda.
 
-4. **Bagaimana cara melisensikan Aspose.Slides for .NET untuk penggunaan komersial?**  
-   Beli lisensi melalui situs web resmi Aspose untuk menggunakannya secara komersial.
+**Bagaimana cara melisensikan Aspose.Slides for .NET untuk penggunaan komersial?**  
+Beli lisensi melalui situs web resmi Aspose untuk menggunakannya secara komersial.
 
-5. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
-   Periksa izin jalur file dan pastikan referensi proyek Anda mutakhir.
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar?**  
+Periksa izin jalur file dan pastikan referensi proyek Anda mutakhir.
 
 ## Sumber daya
 

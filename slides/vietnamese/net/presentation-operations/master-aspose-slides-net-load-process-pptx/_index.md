@@ -185,20 +185,20 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Slides .NE
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides .NET là gì?**
-   - Đây là thư viện dùng để xử lý các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides .NET là gì?**  
+Đây là thư viện dùng để xử lý các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
 
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Bạn có thể nộp đơn xin giấy phép tạm thời hoặc mua giấy phép vĩnh viễn từ [Trang web Aspose](https://purchase.aspose.com/buy).
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Bạn có thể nộp đơn xin giấy phép tạm thời hoặc mua giấy phép vĩnh viễn từ [Trang web Aspose](https://purchase.aspose.com/buy).
 
-3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho nhiều nền tảng khác nhau như Java, C++, v.v.
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều nền tảng khác nhau như Java, C++, v.v.
 
-4. **Có giới hạn số lượng slide hoặc hình dạng mà tôi có thể xử lý không?**
-   - Aspose.Slides được thiết kế để xử lý hiệu quả các bài thuyết trình lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn số lượng slide hoặc hình dạng mà tôi có thể xử lý không?**  
+Aspose.Slides được thiết kế để xử lý hiệu quả các bài thuyết trình lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/)

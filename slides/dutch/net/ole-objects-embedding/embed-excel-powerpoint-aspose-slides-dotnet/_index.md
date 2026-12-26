@@ -195,13 +195,17 @@ Door deze tutorial te volgen, hebt u geleerd hoe u OLE-objectkaders kunt toevoeg
 
 ## FAQ-sectie
 
-1. **Kan ik PDF-bestanden insluiten met Aspose.Slides?**
-   - Ja, door vergelijkbare stappen te volgen als bij het insluiten van Excel- of Word-documenten.
-2. **Hoe ga ik om met grote presentaties met veel OLE-objecten?**
-   - Optimaliseer uw code voor geheugenbeheer en overweeg om de presentatie indien nodig te splitsen.
-3. **Welke bestandsindelingen worden ondersteund voor OLE-objectinsluiting?**
-   - Aspose.Slides ondersteunt verschillende bestandsindelingen, waaronder Excel, Word, PDF en meer.
-4. **Is het mogelijk om ingesloten documenten rechtstreeks in PowerPoint te bewerken?**
-   - U kunt met het ingesloten document werken, maar voor bewerking moet u de oorspronkelijke bestandsindeling openen.
-5. **Kan ik Aspose.Slides voor .NET gebruiken zonder licentie?**
-   - U kunt het met beperkingen uitproberen, maar als u een licentie aanschaft, worden watermerken verwijderd en krijgt u toegang tot de volledige functionaliteit.
+**Kan ik PDF-bestanden insluiten met Aspose.Slides?**  
+Ja, door vergelijkbare stappen te volgen als bij het insluiten van Excel- of Word-documenten.
+
+**Hoe ga ik om met grote presentaties met veel OLE-objecten?**  
+Optimaliseer uw code voor geheugenbeheer en overweeg om de presentatie indien nodig te splitsen.
+
+**Welke bestandsindelingen worden ondersteund voor OLE-objectinsluiting?**  
+Aspose.Slides ondersteunt verschillende bestandsindelingen, waaronder Excel, Word, PDF en meer.
+
+**Is het mogelijk om ingesloten documenten rechtstreeks in PowerPoint te bewerken?**  
+U kunt met het ingesloten document werken, maar voor bewerking moet u de oorspronkelijke bestandsindeling openen.
+
+**Kan ik Aspose.Slides voor .NET gebruiken zonder licentie?**  
+U kunt het met beperkingen uitproberen, maar als u een licentie aanschaft, worden watermerken verwijderd en krijgt u toegang tot de volledige functionaliteit.

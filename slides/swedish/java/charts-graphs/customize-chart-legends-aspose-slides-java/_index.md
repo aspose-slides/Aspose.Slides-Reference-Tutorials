@@ -207,20 +207,21 @@ Du vet nu hur du **change legend font color** och **modify chart legend text** m
 Redo att lyfta dina presentationer? Implementera stegen ovan och se skillnaden omedelbart!
 
 ## Vanliga frågor
-1. **Hur ändrar jag färgen på en legendposts text?**  
-   Använd `getFillFormat().setFillType(FillType.Solid)` och sedan `setSolidFillColor(Color.YOUR_COLOR)` på legendpostens textformat.
 
-2. **Kan jag tillämpa dessa ändringar på alla legender i en presentation?**  
-   Ja – iterera genom varje bild, lokalisera varje diagram och uppdatera dess legendposter i en loop.
+**Hur ändrar jag färgen på en legendposts text?**  
+Använd `getFillFormat().setFillType(FillType.Solid)` och sedan `setSolidFillColor(Color.YOUR_COLOR)` på legendpostens textformat.
 
-3. **Är det möjligt att justera teckenstorleken dynamiskt baserat på textlängd?**  
-   Du kan beräkna den erforderliga storleken med `TextFrame.getTextFrameFormat().getFontHeight()` och sätta den via `setFontHeight(double)`.
+**Kan jag tillämpa dessa ändringar på alla legender i en presentation?**  
+Ja – iterera genom varje bild, lokalisera varje diagram och uppdatera dess legendposter i en loop.
 
-4. **Vad händer om jag stöter på problem med legendpostens indexering?**  
-   Dubbelkolla att indexet du använder matchar seriernas ordning; kom ihåg att index är nollbaserade.
+**Är det möjligt att justera teckenstorleken dynamiskt baserat på textlängd?**  
+Du kan beräkna den erforderliga storleken med `TextFrame.getTextFrameFormat().getFontHeight()` och sätta den via `setFontHeight(double)`.
 
-5. **Var hittar jag fler Aspose.Slides-exempel?**  
-   Utforska [Aspose Documentation](https://reference.aspose.com/slides/java/) för omfattande guider och API‑referenser.
+**Vad händer om jag stöter på problem med legendpostens indexering?**  
+Dubbelkolla att indexet du använder matchar seriernas ordning; kom ihåg att index är nollbaserade.
+
+**Var hittar jag fler Aspose.Slides-exempel?**  
+Utforska [Aspose Documentation](https://reference.aspose.com/slides/java/) för omfattande guider och API‑referenser.
 
 **Additional Q&A**
 

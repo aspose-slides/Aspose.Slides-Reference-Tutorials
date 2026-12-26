@@ -171,13 +171,17 @@ Készen állsz az animáció elkezdésére? Próbáld ki ezeket a technikákat a
 
 ## GYIK szekció
 
-1. **Alkalmazhatok több animációt egyetlen bekezdésre?**
-   - Igen, egyetlen szöveges elemre egymás után is hozzáadhatsz különböző effektusokat a jobb animációs folyamat érdekében.
-2. **Hogyan kezeljem a bonyolult diaszerkezetű prezentációkat?**
-   - Az Aspose.Slides robusztus API-jával programozottan navigálhatsz a beágyazott alakzatok és diák között.
-3. **Lehetséges az animációk előnézete mentés előtt?**
-   - Bár a közvetlen előnézetek nem érhetők el, mentse el a köztes verziókat a PowerPointban való teszteléshez.
-4. **Mi van, ha a prezentációm túl nagy a memóriához képest?**
-   - Optimalizáljon kisebb szakaszok egyenkénti feldolgozásával, vagy szükség szerint módosítsa a diák tartalmát.
-5. **Hogyan automatizálhatom az ismétlődő feladatokat az Aspose.Slides segítségével?**
-   - Használjon Python szkripteket a gyakori feladatok automatizálásához és a munkafolyamatok egyszerűsítéséhez.
+**Alkalmazhatok több animációt egyetlen bekezdésre?**  
+Igen, egyetlen szöveges elemre egymás után is hozzáadhatsz különböző effektusokat a jobb animációs folyamat érdekében.
+
+**Hogyan kezeljem a bonyolult diaszerkezetű prezentációkat?**  
+Az Aspose.Slides robusztus API-jával programozottan navigálhatsz a beágyazott alakzatok és diák között.
+
+**Lehetséges az animációk előnézete mentés előtt?**  
+Bár a közvetlen előnézetek nem érhetők el, mentse el a köztes verziókat a PowerPointban való teszteléshez.
+
+**Mi van, ha a prezentációm túl nagy a memóriához képest?**  
+Optimalizáljon kisebb szakaszok egyenkénti feldolgozásával, vagy szükség szerint módosítsa a diák tartalmát.
+
+**Hogyan automatizálhatom az ismétlődő feladatokat az Aspose.Slides segítségével?**  
+Használjon Python szkripteket a gyakori feladatok automatizálásához és a munkafolyamatok egyszerűsítéséhez.

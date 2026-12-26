@@ -192,5 +192,5 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   Aspose.Slides for .NET là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides dành cho .NET là gì?**  
+Aspose.Slides for .NET là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.

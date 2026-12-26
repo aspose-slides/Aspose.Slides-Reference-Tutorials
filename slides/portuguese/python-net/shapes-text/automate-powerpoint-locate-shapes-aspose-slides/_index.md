@@ -149,16 +149,21 @@ Neste tutorial, você aprendeu a localizar formas em apresentações do PowerPoi
 Para explorar melhor o que o Aspose.Slides oferece, considere explorar recursos mais avançados ou integrá-los a outros sistemas, como bancos de dados, para atualizações dinâmicas de conteúdo. Experimente implementar esta solução em seu próximo projeto para ver os benefícios em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **Posso usar esse recurso com apresentações criadas no PowerPoint 2019?**
-   - Sim, o Aspose.Slides suporta uma ampla variedade de versões do PowerPoint.
-2. **E se minha apresentação tiver vários slides com formas semelhantes?**
-   - Amplie sua função de pesquisa para iterar por todos os slides e coletar formas correspondentes.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize processando apenas os slides necessários e considere atualizações em lote.
-4. **É possível modificar o texto alternativo de uma forma?**
-   - Sim, você pode definir `shape.alternative_text = "NewText"` depois de localizar a forma desejada.
-5. **Esse recurso pode ser integrado com outras bibliotecas Python?**
-   - Com certeza! O Aspose.Slides funciona bem com bibliotecas de manipulação de dados e arquivos, como Pandas ou OpenCV.
+
+**Posso usar esse recurso com apresentações criadas no PowerPoint 2019?**  
+Sim, o Aspose.Slides suporta uma ampla variedade de versões do PowerPoint.
+
+**E se minha apresentação tiver vários slides com formas semelhantes?**  
+Amplie sua função de pesquisa para iterar por todos os slides e coletar formas correspondentes.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize processando apenas os slides necessários e considere atualizações em lote.
+
+**É possível modificar o texto alternativo de uma forma?**  
+Sim, você pode definir `shape.alternative_text = "NewText"` depois de localizar a forma desejada.
+
+**Esse recurso pode ser integrado com outras bibliotecas Python?**  
+Com certeza! O Aspose.Slides funciona bem com bibliotecas de manipulação de dados e arquivos, como Pandas ou OpenCV.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

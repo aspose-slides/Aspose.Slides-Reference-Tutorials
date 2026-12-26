@@ -151,16 +151,20 @@ Explore características adicionales de Aspose.Slides, como transiciones de diap
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre? `AddClone` y `InsertClone`?**
-   - `AddClone` añade una diapositiva clonada al final, mientras que `InsertClone` lo coloca en un índice especificado.
-2. **¿Puedo clonar diapositivas de una presentación a otra?**
-   - Sí, con pasos adicionales que no se cubren en este tutorial, puedes mover diapositivas entre presentaciones.
-3. **¿Cómo puedo asegurarme de que Aspose.Slides esté instalado correctamente?**
-   - Verifique la instalación a través del Administrador de paquetes NuGet o verifique las referencias del proyecto para el paquete.
-4. **¿Qué debo hacer si mi diapositiva clonada se ve diferente a lo esperado?**
-   - Asegúrese de que todo el contenido y los estilos estén referenciados correctamente en sus operaciones de clonación.
-5. **¿Existen limitaciones para la clonación de diapositivas?**
-   - El rendimiento puede variar con presentaciones muy grandes; considere dividir las tareas en partes manejables.
+**¿Cuál es la diferencia entre? `AddClone` y `InsertClone`?**  
+`AddClone` añade una diapositiva clonada al final, mientras que `InsertClone` lo coloca en un índice especificado.
+
+**¿Puedo clonar diapositivas de una presentación a otra?**  
+Sí, con pasos adicionales que no se cubren en este tutorial, puedes mover diapositivas entre presentaciones.
+
+**¿Cómo puedo asegurarme de que Aspose.Slides esté instalado correctamente?**  
+Verifique la instalación a través del Administrador de paquetes NuGet o verifique las referencias del proyecto para el paquete.
+
+**¿Qué debo hacer si mi diapositiva clonada se ve diferente a lo esperado?**  
+Asegúrese de que todo el contenido y los estilos estén referenciados correctamente en sus operaciones de clonación.
+
+**¿Existen limitaciones para la clonación de diapositivas?**  
+El rendimiento puede variar con presentaciones muy grandes; considere dividir las tareas en partes manejables.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)

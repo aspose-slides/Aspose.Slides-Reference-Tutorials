@@ -128,16 +128,20 @@ Agora, você já deve ter uma sólida compreensão de como remover formas de sli
 
 ## Seção de perguntas frequentes
 
-1. **O que é texto alternativo no PowerPoint?**
-   - O texto alternativo serve como um descritor para formas, permitindo identificação e manipulação por meio de scripts.
-2. **Posso remover várias formas com o mesmo texto alternativo de uma só vez?**
-   - Sim, iterar na lista de formas permite que você direcione todas as correspondências para remoção.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Otimize o uso da memória descartando objetos corretamente e processando slides em lotes, se necessário.
-4. **É possível modificar outras propriedades de forma usando Aspose.Slides?**
-   - Com certeza, a biblioteca oferece ampla funcionalidade para modificar vários atributos de formas.
-5. **Quais são alguns erros comuns ao remover formas?**
-   - Problemas comuns incluem correspondência incorreta de texto alternativo e tentativas de operações em apresentações descartadas.
+**O que é texto alternativo no PowerPoint?**  
+O texto alternativo serve como um descritor para formas, permitindo identificação e manipulação por meio de scripts.
+
+**Posso remover várias formas com o mesmo texto alternativo de uma só vez?**  
+Sim, iterar na lista de formas permite que você direcione todas as correspondências para remoção.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Otimize o uso da memória descartando objetos corretamente e processando slides em lotes, se necessário.
+
+**É possível modificar outras propriedades de forma usando Aspose.Slides?**  
+Com certeza, a biblioteca oferece ampla funcionalidade para modificar vários atributos de formas.
+
+**Quais são alguns erros comuns ao remover formas?**  
+Problemas comuns incluem correspondência incorreta de texto alternativo e tentativas de operações em apresentações descartadas.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

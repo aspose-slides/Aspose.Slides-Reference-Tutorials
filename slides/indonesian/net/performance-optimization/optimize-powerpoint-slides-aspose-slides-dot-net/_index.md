@@ -146,16 +146,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengoptimalkan slide P
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya untuk melihat perbedaannya!
 
 ## Bagian FAQ
-1. **Bagaimana jika slide saya masih terlihat berantakan setelah diubah ukurannya?**
-   - Pertimbangkan untuk menyederhanakan konten slide atau menggunakan slide tambahan untuk kejelasan.
-2. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka untuk berbagai platform termasuk Java dan Python.
-3. **Bagaimana cara menangani rasio aspek yang berbeda saat mengatur ukuran slide?**
-   - Gunakan `SlideSizeScaleType` opsi untuk menyesuaikan skala konten sebagaimana mestinya.
-4. **Apakah ada batasan jumlah slide yang dapat saya proses dengan Aspose.Slides?**
-   - Meskipun secara teknis dibatasi oleh sumber daya sistem, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.
-5. **Bisakah saya memproses beberapa presentasi sekaligus secara batch?**
-   - Ya, terapkan teknik loop atau pemrosesan paralel untuk mengelola banyak berkas.
+
+**Bagaimana jika slide saya masih terlihat berantakan setelah diubah ukurannya?**  
+Pertimbangkan untuk menyederhanakan konten slide atau menggunakan slide tambahan untuk kejelasan.
+
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka untuk berbagai platform termasuk Java dan Python.
+
+**Bagaimana cara menangani rasio aspek yang berbeda saat mengatur ukuran slide?**  
+Gunakan `SlideSizeScaleType` opsi untuk menyesuaikan skala konten sebagaimana mestinya.
+
+**Apakah ada batasan jumlah slide yang dapat saya proses dengan Aspose.Slides?**  
+Meskipun secara teknis dibatasi oleh sumber daya sistem, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.
+
+**Bisakah saya memproses beberapa presentasi sekaligus secara batch?**  
+Ya, terapkan teknik loop atau pemrosesan paralel untuk mengelola banyak berkas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -134,16 +134,20 @@ Kísérletezz különböző átmenettípusokkal, és fedezd fel az Aspose.Slides
 
 ## GYIK szekció
 
-1. **Milyen más átmenetek érhetők el?**
-   - Használhatod azt is `TransitionType.Wipe`, `TransitionType.Fade`, és még sok mást a változatos effektekért.
-2. **Hogyan tudom kezelni a teljesítményt nagy fájlokkal?**
-   - Fontolja meg a diák tartalmának optimalizálását és a diák kisebb kötegekben történő feldolgozását.
-3. **Az Aspose.Slides működik más fájlformátumokkal?**
-   - Igen, támogatja a különféle formátumokat, például a PDF-et és a képeket, így sokoldalú lehetőségeket kínál a prezentációkhoz.
-4. **Mi van, ha a prezentációm nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és ellenőrizze a projekt jogosultságait.
-5. **Hogyan szerezhetek teljes licencet az Aspose.Slides-hoz?**
-   - Látogatás [Vásároljon Aspose-t](https://purchase.aspose.com/buy) hogy az Ön igényeire szabott licencelési lehetőségeket fedezzen fel.
+**Milyen más átmenetek érhetők el?**  
+Használhatod azt is `TransitionType.Wipe`, `TransitionType.Fade`, és még sok mást a változatos effektekért.
+
+**Hogyan tudom kezelni a teljesítményt nagy fájlokkal?**  
+Fontolja meg a diák tartalmának optimalizálását és a diák kisebb kötegekben történő feldolgozását.
+
+**Az Aspose.Slides működik más fájlformátumokkal?**  
+Igen, támogatja a különféle formátumokat, például a PDF-et és a képeket, így sokoldalú lehetőségeket kínál a prezentációkhoz.
+
+**Mi van, ha a prezentációm nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és ellenőrizze a projekt jogosultságait.
+
+**Hogyan szerezhetek teljes licencet az Aspose.Slides-hoz?**  
+Látogatás [Vásároljon Aspose-t](https://purchase.aspose.com/buy) hogy az Ön igényeire szabott licencelési lehetőségeket fedezzen fel.
 
 ## Erőforrás
 

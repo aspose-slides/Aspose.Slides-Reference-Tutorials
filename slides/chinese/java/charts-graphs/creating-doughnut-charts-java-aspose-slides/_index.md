@@ -76,7 +76,23 @@ weight: 1
 
 让我们开始设置环境吧！
 
-## 常见问题快速解答
+## 常见问答
+
+**Q: 我可以调整环形图各段的颜色吗？**  
+A: 可以。使用 `chart.getChartData().getSeries().get_Item(i).getDataPoints().get_Item(j).getFormat().getFillFormat().setFillType(FillType.Solid)` 然后指定所需的 RGB 颜色。
+
+**Q: 我该如何为图表添加数据标签？**  
+A: 调用 `chart.getChartData().getSeries().get_Item(i).getDataPoints().get_Item(j).getLabel().setShowValue(true)` 即可在每个扇区内部显示数值。
+
+**Q: 是否可以将图表保存为 PPTX 之外的格式？**  
+A: 当然可以。Aspose.Slides 支持 PDF、XPS、PNG、JPEG、TIFF 等多种格式——共超过 50 种。
+
+**Q: 加载大型演示文稿时出现异常该怎么办？**  
+A: 使用接受流的 `Presentation` 构造函数，并启用 `loadOptions.setLoadFormat(LoadFormat.Pptx)` 来流式读取文件，降低内存消耗。
+
+**Q: 我能否使用实时数据源自动更新图表？**  
+A: 可以。从数据库或 REST API 获取数据，更新 `ChartData` 集合，然后在保存演示文稿前调用 `chart.refresh()`。
+
 - **哪个库可以创建 doughnut chart java？** Aspose.Slides for Java.
 - **创建基本环形图需要多少行代码？** 大约 8–10 行（在实例化 Presentation 之后）。
 - **我可以更改环孔大小吗？** 可以，`setHoleSize(double)` 方法接受 0 % 到 100 % 的值。
@@ -191,23 +207,6 @@ if (presentation != null) presentation.dispose();
 - **保存时出错：** 确认输出目录存在且应用程序具有写入权限。  
 - **缺少图表数据：** 在调用 `setHoleSize` 之前确保已填充图表的 `ChartData` 集合。  
 - **内存激增：** 对于包含数千张幻灯片的演示文稿，使用较小的 `Presentation.setSlideSize`，并及时释放中间幻灯片。
-
-## 常见问答
-
-**Q: 我可以调整环形图各段的颜色吗？**  
-A: 可以。使用 `chart.getChartData().getSeries().get_Item(i).getDataPoints().get_Item(j).getFormat().getFillFormat().setFillType(FillType.Solid)` 然后指定所需的 RGB 颜色。
-
-**Q: 我该如何为图表添加数据标签？**  
-A: 调用 `chart.getChartData().getSeries().get_Item(i).getDataPoints().get_Item(j).getLabel().setShowValue(true)` 即可在每个扇区内部显示数值。
-
-**Q: 是否可以将图表保存为 PPTX 之外的格式？**  
-A: 当然可以。Aspose.Slides 支持 PDF、XPS、PNG、JPEG、TIFF 等多种格式——共超过 50 种。
-
-**Q: 加载大型演示文稿时出现异常该怎么办？**  
-A: 使用接受流的 `Presentation` 构造函数，并启用 `loadOptions.setLoadFormat(LoadFormat.Pptx)` 来流式读取文件，降低内存消耗。
-
-**Q: 我能否使用实时数据源自动更新图表？**  
-A: 可以。从数据库或 REST API 获取数据，更新 `ChartData` 集合，然后在保存演示文稿前调用 `chart.refresh()`。
 
 ## 资源
 - **文档：** 在 [Aspose.Slides for Java](https://reference.aspose.com/slides/java/) 查看详细的 API 参考。  

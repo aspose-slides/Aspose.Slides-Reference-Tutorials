@@ -165,16 +165,20 @@ Prêt à aller plus loin ? Commencez dès aujourd'hui à expérimenter avec Asp
 
 ## Section FAQ
 
-1. **Quel est le principal cas d’utilisation pour accéder à une diapositive par index ?**
-   - Automatisation de manipulations de diapositives spécifiques et personnalisation de la navigation dans la présentation.
-2. **Puis-je accéder aux diapositives de manière dynamique en fonction des conditions d'exécution ?**
-   - Oui, vous pouvez déterminer à quelle diapositive accéder en utilisant la logique conditionnelle dans votre code.
-3. **Comment gérer les exceptions lors de l’accès à des diapositives inexistantes ?**
-   - Utilisez des blocs try-catch pour gérer `IndexOutOfBoundsException` gracieusement.
-4. **Est-il possible de modifier une diapositive une fois accessible par index ?**
-   - Absolument ! Une fois que vous avez créé un objet ISlide, vous pouvez mettre à jour son contenu selon vos besoins.
-5. **Quels sont les problèmes courants lors de la configuration d’Aspose.Slides pour Java ?**
-   - Des dépendances incorrectes ou des licences manquantes entraînent souvent des erreurs d'exécution.
+**Quel est le principal cas d’utilisation pour accéder à une diapositive par index ?**  
+Automatisation de manipulations de diapositives spécifiques et personnalisation de la navigation dans la présentation.
+
+**Puis-je accéder aux diapositives de manière dynamique en fonction des conditions d'exécution ?**  
+Oui, vous pouvez déterminer à quelle diapositive accéder en utilisant la logique conditionnelle dans votre code.
+
+**Comment gérer les exceptions lors de l’accès à des diapositives inexistantes ?**  
+Utilisez des blocs try-catch pour gérer `IndexOutOfBoundsException` gracieusement.
+
+**Est-il possible de modifier une diapositive une fois accessible par index ?**  
+Absolument ! Une fois que vous avez créé un objet ISlide, vous pouvez mettre à jour son contenu selon vos besoins.
+
+**Quels sont les problèmes courants lors de la configuration d’Aspose.Slides pour Java ?**  
+Des dépendances incorrectes ou des licences manquantes entraînent souvent des erreurs d'exécution.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

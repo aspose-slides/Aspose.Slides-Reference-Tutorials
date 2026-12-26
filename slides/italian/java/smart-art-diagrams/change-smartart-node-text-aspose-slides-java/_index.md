@@ -147,16 +147,20 @@ Pronti ad automatizzare le modifiche alle vostre presentazioni? Implementate que
 
 ## Sezione FAQ
 
-1. **Posso modificare il testo nei nodi di più diapositive contemporaneamente?**
-   - Sì, puoi scorrere le forme di ogni diapositiva per applicare le modifiche necessarie.
-2. **Come posso gestire i diversi layout SmartArt?**
-   - Utilizzare l'appropriato `SmartArtLayoutType` quando aggiungi la tua grafica SmartArt.
-3. **Cosa succede se la mia presentazione è protetta da password?**
-   - Assicurati di avere la password corretta o le autorizzazioni per modificare la presentazione.
-4. **È possibile modificare il testo in altri elementi utilizzando Aspose.Slides?**
-   - Assolutamente! Puoi manipolare caselle di testo, grafici e altro ancora con Aspose.Slides.
-5. **Cosa succede se dimentico di eliminare il mio oggetto Presentazione?**
-   - La mancata eliminazione potrebbe causare perdite di memoria, quindi assicurarsi sempre che le risorse vengano liberate.
+**Posso modificare il testo nei nodi di più diapositive contemporaneamente?**  
+Sì, puoi scorrere le forme di ogni diapositiva per applicare le modifiche necessarie.
+
+**Come posso gestire i diversi layout SmartArt?**  
+Utilizzare l'appropriato `SmartArtLayoutType` quando aggiungi la tua grafica SmartArt.
+
+**Cosa succede se la mia presentazione è protetta da password?**  
+Assicurati di avere la password corretta o le autorizzazioni per modificare la presentazione.
+
+**È possibile modificare il testo in altri elementi utilizzando Aspose.Slides?**  
+Assolutamente! Puoi manipolare caselle di testo, grafici e altro ancora con Aspose.Slides.
+
+**Cosa succede se dimentico di eliminare il mio oggetto Presentazione?**  
+La mancata eliminazione potrebbe causare perdite di memoria, quindi assicurarsi sempre che le risorse vengano liberate.
 
 ## Risorse
 

@@ -156,16 +156,21 @@ You've learned how to enhance PowerPoint presentations using Aspose.Slides for .
 **Next Steps**: Try integrating these techniques into a real-world project, or explore additional customizations such as animations and slide transitions.
 
 ## FAQ Section
-1. **How do I change the bullet image size?**
-   - Adjust the `paragraph.ParagraphFormat.Bullet.Height` property.
-2. **Can I add multiple images for bullets in one presentation?**
-   - Yes, load different images and assign them to paragraphs as needed.
-3. **What file formats does Aspose.Slides support?**
-   - Besides PPTX and PPT, it supports PDFs, SVGs, and more.
-4. **Are there limits on image sizes for bullets?**
-   - No specific limit, but larger images may affect performance.
-5. **Can I automate slide creation with Aspose.Slides?**
-   - Absolutely! You can script entire presentations programmatically.
+
+**How do I change the bullet image size?**  
+Adjust the `paragraph.ParagraphFormat.Bullet.Height` property.
+
+**Can I add multiple images for bullets in one presentation?**  
+Yes, load different images and assign them to paragraphs as needed.
+
+**What file formats does Aspose.Slides support?**  
+Besides PPTX and PPT, it supports PDFs, SVGs, and more.
+
+**Are there limits on image sizes for bullets?**  
+No specific limit, but larger images may affect performance.
+
+**Can I automate slide creation with Aspose.Slides?**  
+Absolutely! You can script entire presentations programmatically.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

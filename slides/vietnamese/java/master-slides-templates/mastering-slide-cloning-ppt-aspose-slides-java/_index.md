@@ -106,16 +106,22 @@ Khi làm việc với Aspose.Slides for Java, hãy ghi nhớ những mẹo sau �
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách sao chép các slide trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Tính năng mạnh mẽ này có thể tiết kiệm thời gian và đảm bảo tính nhất quán trong các bản trình bày. Để tiếp tục khám phá những gì Aspose.Slides cung cấp, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao như chuyển tiếp slide hoặc tạo nội dung theo dữ liệu.
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản JDK tối thiểu cần có cho Aspose.Slides là bao nhiêu?**
-   - Khuyến khích sử dụng JDK 16 trở lên.
-2. **Làm thế nào để giải quyết lỗi "ClassNotFoundException" khi sử dụng Maven?**
-   - Đảm bảo của bạn `pom.xml` tệp bao gồm sự phụ thuộc chính xác và bạn đã tải lại các phụ thuộc của dự án.
-3. **Tôi có thể sao chép các slide giữa các bài thuyết trình khác nhau không?**
-   - Có, bạn có thể sử dụng các phương pháp tương tự để thực hiện điều này bằng cách tải cả hai bản trình bày vào các đối tượng riêng biệt.
-4. **Một số vấn đề hiệu suất phổ biến với Aspose.Slides là gì?**
-   - Rò rỉ bộ nhớ do không xử lý `Presentation` các trường hợp và sử dụng tài nguyên quá mức khi xử lý các tệp lớn.
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Phiên bản JDK tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Khuyến khích sử dụng JDK 16 trở lên.
+
+**Làm thế nào để giải quyết lỗi "ClassNotFoundException" khi sử dụng Maven?**  
+Đảm bảo của bạn `pom.xml` tệp bao gồm sự phụ thuộc chính xác và bạn đã tải lại các phụ thuộc của dự án.
+
+**Tôi có thể sao chép các slide giữa các bài thuyết trình khác nhau không?**  
+Có, bạn có thể sử dụng các phương pháp tương tự để thực hiện điều này bằng cách tải cả hai bản trình bày vào các đối tượng riêng biệt.
+
+**Một số vấn đề hiệu suất phổ biến với Aspose.Slides là gì?**  
+Rò rỉ bộ nhớ do không xử lý `Presentation` các trường hợp và sử dụng tài nguyên quá mức khi xử lý các tệp lớn.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)
 - Tải xuống: [Bản phát hành Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)

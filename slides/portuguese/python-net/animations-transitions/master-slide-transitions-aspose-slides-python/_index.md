@@ -175,20 +175,20 @@ Pronto para levar suas apresentações para o próximo nível? Experimente imple
 
 ## Seção de perguntas frequentes
 
-1. **Como escolher o tipo certo de transição de slides?**
-   - Considere o contexto da sua apresentação e selecione uma transição que complemente seu estilo de conteúdo.
+**Como escolher o tipo certo de transição de slides?**  
+Considere o contexto da sua apresentação e selecione uma transição que complemente seu estilo de conteúdo.
 
-2. **Posso aplicar várias transições a um slide?**
-   - Sim, você pode configurar várias transições para efeitos diferentes em uma única apresentação.
+**Posso aplicar várias transições a um slide?**  
+Sim, você pode configurar várias transições para efeitos diferentes em uma única apresentação.
 
-3. **E se o caminho do arquivo da minha apresentação estiver incorreto?**
-   - Certifique-se de que os caminhos estejam especificados corretamente e que os arquivos estejam acessíveis no diretório de trabalho do seu script.
+**E se o caminho do arquivo da minha apresentação estiver incorreto?**  
+Certifique-se de que os caminhos estejam especificados corretamente e que os arquivos estejam acessíveis no diretório de trabalho do seu script.
 
-4. **Como lidar com apresentações grandes com muitos slides?**
-   - Use técnicas de processamento em lote para gerenciar recursos de forma eficiente ao lidar com arquivos maiores.
+**Como lidar com apresentações grandes com muitos slides?**  
+Use técnicas de processamento em lote para gerenciar recursos de forma eficiente ao lidar com arquivos maiores.
 
-5. **Existem limitações nos tipos de transição no Aspose.Slides?**
-   - O Aspose.Slides suporta uma ampla variedade de transições, mas a compatibilidade pode variar dependendo das versões do PowerPoint.
+**Existem limitações nos tipos de transição no Aspose.Slides?**  
+O Aspose.Slides suporta uma ampla variedade de transições, mas a compatibilidade pode variar dependendo das versões do PowerPoint.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

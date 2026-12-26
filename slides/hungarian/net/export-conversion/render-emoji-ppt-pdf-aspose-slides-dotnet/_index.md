@@ -131,16 +131,20 @@ Készen állsz kipróbálni? Merülj el a megvalósításban, és nézd meg, hog
 
 ## GYIK szekció
 
-1. **Milyen formátumokat konvertálhatok az Aspose.Slides for .NET segítségével?**
-   - A PDF mellett az Aspose.Slides számos más formátumot is támogat, beleértve a PPTX-et, XPS-t, képeket és egyebeket.
-2. **Használhatom az Aspose.Slides-t több platformon?**
-   - Igen, kompatibilis Windows, Linux és macOS rendszerekkel a .NET Core-on keresztül.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használjon memóriakezelési technikákat, például objektumeldobást és kötegelt feldolgozást.
-4. **Vannak-e korlátozások az emojik PDF-be renderelésében?**
-   - Általában nem; az Aspose.Slides pontosan jeleníti meg a modern emojikat különböző betűtípusokon és platformokon.
-5. **Milyen gyakori problémák merülhetnek fel fájlok konvertálása során?**
-   - A fájlelérési hibák, a hiányzó függőségek vagy a helytelen fájlformátumok tipikus kihívások.
+**Milyen formátumokat konvertálhatok az Aspose.Slides for .NET segítségével?**  
+A PDF mellett az Aspose.Slides számos más formátumot is támogat, beleértve a PPTX-et, XPS-t, képeket és egyebeket.
+
+**Használhatom az Aspose.Slides-t több platformon?**  
+Igen, kompatibilis Windows, Linux és macOS rendszerekkel a .NET Core-on keresztül.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriakezelési technikákat, például objektumeldobást és kötegelt feldolgozást.
+
+**Vannak-e korlátozások az emojik PDF-be renderelésében?**  
+Általában nem; az Aspose.Slides pontosan jeleníti meg a modern emojikat különböző betűtípusokon és platformokon.
+
+**Milyen gyakori problémák merülhetnek fel fájlok konvertálása során?**  
+A fájlelérési hibák, a hiányzó függőségek vagy a helytelen fájlformátumok tipikus kihívások.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

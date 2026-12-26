@@ -130,16 +130,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Slides voor .NET kunt gebruiken om
 - Ontdek extra exportopties zoals HTML of reeksen afbeeldingen.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met licenties in Aspose.Slides?**
-   - U kunt beginnen met een gratis proeflicentie en later, indien nodig, upgraden naar een volledige licentie door de instructies op hun website te volgen.
-2. **Kan ik PowerPoint-presentaties converteren naar andere formaten dan PDF?**
-   - Ja, Aspose.Slides ondersteunt verschillende formaten zoals afbeeldingen (PNG, JPEG), HTML en meer.
-3. **Wat moet ik doen als mijn geconverteerde PDF er anders uitziet dan de originele PPTX?**
-   - Zorg ervoor dat de conversieopties correct zijn ingesteld voor de gewenste uitvoer kwaliteit en controleer of het PPTX-bestand geen niet-ondersteunde functies bevat.
-4. **Is het mogelijk om een specifieke dia te converteren in plaats van de gehele presentatie?**
-   - Jazeker, u kunt individuele dia's selecteren door de index te gebruiken tijdens het opslaan.
-5. **Hoe beheer ik efficiënt grote presentaties?**
-   - Verdeel de presentatie in kleinere secties of optimaliseer het resourcegebruik binnen uw toepassing voor betere prestaties.
+
+**Hoe ga ik om met licenties in Aspose.Slides?**  
+U kunt beginnen met een gratis proeflicentie en later, indien nodig, upgraden naar een volledige licentie door de instructies op hun website te volgen.
+
+**Kan ik PowerPoint-presentaties converteren naar andere formaten dan PDF?**  
+Ja, Aspose.Slides ondersteunt verschillende formaten zoals afbeeldingen (PNG, JPEG), HTML en meer.
+
+**Wat moet ik doen als mijn geconverteerde PDF er anders uitziet dan de originele PPTX?**  
+Zorg ervoor dat de conversieopties correct zijn ingesteld voor de gewenste uitvoer kwaliteit en controleer of het PPTX-bestand geen niet-ondersteunde functies bevat.
+
+**Is het mogelijk om een specifieke dia te converteren in plaats van de gehele presentatie?**  
+Jazeker, u kunt individuele dia's selecteren door de index te gebruiken tijdens het opslaan.
+
+**Hoe beheer ik efficiënt grote presentaties?**  
+Verdeel de presentatie in kleinere secties of optimaliseer het resourcegebruik binnen uw toepassing voor betere prestaties.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

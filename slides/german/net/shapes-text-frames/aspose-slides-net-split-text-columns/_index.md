@@ -112,16 +112,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Text in PowerPoint-Folien mit Asp
 
 ## FAQ-Bereich
 
-1. **Wie kann ich Text in mehr als zwei Spalten aufteilen?**
-   - Passen Sie die Parameter innerhalb `SplitTextByColumns()` um die Anzahl der gewünschten Spalten anzugeben.
-2. **Was passiert, wenn meine Form keine AutoForm ist?**
-   - Stellen Sie sicher, dass Sie auf eine Form zugreifen, die Textrahmen unterstützt, wie `AutoShape`.
-3. **Kann ich diese Funktion in Präsentationen verwenden, die von anderen erstellt wurden?**
-   - Ja, solange Sie das Recht haben, sie zu ändern und zu speichern.
-4. **Welche Fehler treten häufig bei der Verwendung von Aspose.Slides für .NET auf?**
-   - Probleme sind häufig fehlende Abhängigkeiten oder falsche Dateipfade. Stellen Sie sicher, dass Ihre Umgebung korrekt eingerichtet ist.
-5. **Ist die Verwendung von Aspose.Slides in kommerziellen Projekten kostenlos?**
-   - Obwohl eine kostenlose Testversion verfügbar ist, ist für die kommerzielle Nutzung eine Lizenz erforderlich.
+**Wie kann ich Text in mehr als zwei Spalten aufteilen?**  
+Passen Sie die Parameter innerhalb `SplitTextByColumns()` um die Anzahl der gewünschten Spalten anzugeben.
+
+**Was passiert, wenn meine Form keine AutoForm ist?**  
+Stellen Sie sicher, dass Sie auf eine Form zugreifen, die Textrahmen unterstützt, wie `AutoShape`.
+
+**Kann ich diese Funktion in Präsentationen verwenden, die von anderen erstellt wurden?**  
+Ja, solange Sie das Recht haben, sie zu ändern und zu speichern.
+
+**Welche Fehler treten häufig bei der Verwendung von Aspose.Slides für .NET auf?**  
+Probleme sind häufig fehlende Abhängigkeiten oder falsche Dateipfade. Stellen Sie sicher, dass Ihre Umgebung korrekt eingerichtet ist.
+
+**Ist die Verwendung von Aspose.Slides in kommerziellen Projekten kostenlos?**  
+Obwohl eine kostenlose Testversion verfügbar ist, ist für die kommerzielle Nutzung eine Lizenz erforderlich.
 
 ## Ressourcen
 

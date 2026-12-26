@@ -145,20 +145,20 @@ Készen áll alkalmazásai fejlesztésére? Próbálja ki ezeket a megoldásokat
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-2. **Használhatom az Aspose.Slides-t egy kereskedelmi projektben?**
-   - Igen, miután érvényes licencet vásárolt a [Vásárlási oldal](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.Slides-t egy kereskedelmi projektben?**  
+Igen, miután érvényes licencet vásárolt a [Vásárlási oldal](https://purchase.aspose.com/buy).
 
-3. **Mi van, ha a könyvtár létrehozása engedélyek miatt sikertelen?**
-   - Győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges fájlrendszeri engedélyekkel a cél elérési úthoz.
+**Mi van, ha a könyvtár létrehozása engedélyek miatt sikertelen?**  
+Győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges fájlrendszeri engedélyekkel a cél elérési úthoz.
 
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Az Aspose.Slides beépített metódusaival kezelheted az erőforrásokat és optimalizálhatod a memóriahasználatot.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Az Aspose.Slides beépített metódusaival kezelheted az erőforrásokat és optimalizálhatod a memóriahasználatot.
 
-5. **Lehetséges több képet alakzatként hozzáadni egyetlen prezentációban?**
-   - Feltétlenül! Nézd át a képgyűjteményedet, és alkalmazd ugyanazt a logikát minden képre.
+**Lehetséges több képet alakzatként hozzáadni egyetlen prezentációban?**  
+Feltétlenül! Nézd át a képgyűjteményedet, és alkalmazd ugyanazt a logikát minden képre.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET API referencia](https://reference.aspose.com/slides/net/)

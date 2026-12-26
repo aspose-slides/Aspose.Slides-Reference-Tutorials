@@ -148,20 +148,20 @@ Versuchen Sie, den Code aus diesem Tutorial zu implementieren, um Ihre Präsenta
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Slides für Python?** 
-   Verwenden `pip install aspose.slides` in Ihrem Terminal oder Ihrer Eingabeaufforderung.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` in Ihrem Terminal oder Ihrer Eingabeaufforderung.
 
-2. **Was ist, wenn meine Präsentation keine Kommentare enthält?**
-   Das Skript erzeugt keine Ausgabe. Stellen Sie daher sicher, dass die PowerPoint-Datei Kommentare enthält, bevor Sie sie ausführen.
+**Was ist, wenn meine Präsentation keine Kommentare enthält?**  
+Das Skript erzeugt keine Ausgabe. Stellen Sie daher sicher, dass die PowerPoint-Datei Kommentare enthält, bevor Sie sie ausführen.
 
-3. **Kann ich diese Funktion mit Präsentationen verwenden, die in verschiedenen Versionen von Microsoft PowerPoint erstellt wurden?**
-   Ja, Aspose.Slides unterstützt verschiedene PowerPoint-Formate, darunter `.ppt`, `.pptx`und mehr.
+**Kann ich diese Funktion mit Präsentationen verwenden, die in verschiedenen Versionen von Microsoft PowerPoint erstellt wurden?**  
+Ja, Aspose.Slides unterstützt verschiedene PowerPoint-Formate, darunter `.ppt`, `.pptx`und mehr.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Folien oder Kommentare, die verarbeitet werden können?**
-   Obwohl Aspose.Slides robust ist, kann die Leistung bei extrem großen Dateien variieren. Erwägen Sie in solchen Fällen eine Optimierung der Dateiverwaltung.
+**Gibt es eine Begrenzung für die Anzahl der Folien oder Kommentare, die verarbeitet werden können?**  
+Obwohl Aspose.Slides robust ist, kann die Leistung bei extrem großen Dateien variieren. Erwägen Sie in solchen Fällen eine Optimierung der Dateiverwaltung.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**
-   Erkunden [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) und andere unten aufgeführte Ressourcen.
+**Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**  
+Erkunden [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) und andere unten aufgeführte Ressourcen.
 
 ## Ressourcen
 

@@ -132,16 +132,21 @@ Opanowałeś już usuwanie slajdów za pomocą ich odniesienia za pomocą Aspose
 Gotowy na automatyzację edycji slajdów? Spróbuj i zobacz różnicę!
 
 ## Sekcja FAQ
-1. **Jak efektywnie obsługiwać prezentacje z wieloma slajdami?**
-   - Stosuj techniki przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, szybko usuwając obiekty.
-2. **Czy Aspose.Slides obsługuje różne formaty PowerPoint?**
-   - Tak, obsługuje m.in. formaty PPT, PPTX i ODP.
-3. **Co powinienem zrobić, jeśli napotkam problemy z licencją?**
-   - Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy poprawnie zainicjowałeś licencję w kodzie.
-4. **Czy istnieje limit liczby slajdów, które mogę usunąć jednocześnie?**
-   - Nie ma wyraźnego ograniczenia, ale należy wziąć pod uwagę wpływ na wydajność bardzo dużych prezentacji.
-5. **Jak rozwiązywać problemy związane z usuwaniem slajdów?**
-   - Sprawdź indeksy slajdów i upewnij się, że mieszczą się w prawidłowych zakresach; potwierdź, że prezentacja została poprawnie załadowana.
+
+**Jak efektywnie obsługiwać prezentacje z wieloma slajdami?**  
+Stosuj techniki przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, szybko usuwając obiekty.
+
+**Czy Aspose.Slides obsługuje różne formaty PowerPoint?**  
+Tak, obsługuje m.in. formaty PPT, PPTX i ODP.
+
+**Co powinienem zrobić, jeśli napotkam problemy z licencją?**  
+Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy poprawnie zainicjowałeś licencję w kodzie.
+
+**Czy istnieje limit liczby slajdów, które mogę usunąć jednocześnie?**  
+Nie ma wyraźnego ograniczenia, ale należy wziąć pod uwagę wpływ na wydajność bardzo dużych prezentacji.
+
+**Jak rozwiązywać problemy związane z usuwaniem slajdów?**  
+Sprawdź indeksy slajdów i upewnij się, że mieszczą się w prawidłowych zakresach; potwierdź, że prezentacja została poprawnie załadowana.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

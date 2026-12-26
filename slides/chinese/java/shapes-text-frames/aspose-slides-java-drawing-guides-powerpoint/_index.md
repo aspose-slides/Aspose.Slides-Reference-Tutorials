@@ -129,16 +129,21 @@ pres.save(outFilePath, SaveFormat.Pptx);
 探索 Aspose.Slides 的更多功能，或将其与其他系统集成，打造更具活力的演示文稿。实施此解决方案，见证您的 PowerPoint 作品的非凡变化！
 
 ## 常见问题解答部分
-1. **如何使用绘图指南对齐对象？**
-   - 使用指南作为参考点，在幻灯片上精确定位元素。
-2. **Aspose.Slides 可以在每张幻灯片中添加多条指南吗？**
-   - 是的，您可以根据需要添加多条垂直和水平参考线。
-3. **哪些版本的 Java 与 Aspose.Slides for Java 25.4 兼容？**
-   - 建议使用 JDK 16；但是，兼容性可能会根据您的设置而有所不同。
-4. **向大型演示文稿添加指南时是否存在性能问题？**
-   - 除非处理异常大的文件或复杂的操作，否则性能应该保持稳定。
-5. **在哪里可以找到更多高级功能的资源？**
-   - 探索 [Aspose.Slides文档](https://reference.aspose.com/slides/java/) 以获得有关附加功能的全面指导。
+
+**如何使用绘图指南对齐对象？**  
+使用指南作为参考点，在幻灯片上精确定位元素。
+
+**Aspose.Slides 可以在每张幻灯片中添加多条指南吗？**  
+是的，您可以根据需要添加多条垂直和水平参考线。
+
+**哪些版本的 Java 与 Aspose.Slides for Java 25.4 兼容？**  
+建议使用 JDK 16；但是，兼容性可能会根据您的设置而有所不同。
+
+**向大型演示文稿添加指南时是否存在性能问题？**  
+除非处理异常大的文件或复杂的操作，否则性能应该保持稳定。
+
+**在哪里可以找到更多高级功能的资源？**  
+探索 [Aspose.Slides文档](https://reference.aspose.com/slides/java/) 以获得有关附加功能的全面指导。
 
 ## 资源
 - **文档：** [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)

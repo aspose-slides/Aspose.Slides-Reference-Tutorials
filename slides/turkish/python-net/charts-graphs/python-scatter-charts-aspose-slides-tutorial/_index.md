@@ -177,16 +177,20 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint'te dağılım grafi
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` paketi kurmak için.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam işlevsellik için geçici bir lisans talep etmeyi veya tam bir lisans satın almayı düşünün.
-3. **Aspose.Slides hangi grafik türlerini destekliyor?**
-   - Çubuk, çizgi, pasta ve dağılım grafikleri dahil geniş bir yelpaze.
-4. **Grafik işaretleyicilerini nasıl özelleştirebilirim?**
-   - Kullanın `marker` boyut ve sembol türünü ayarlama özelliği.
-5. **Aspose.Slides'ı Python ile kullanırken herhangi bir sınırlama var mı?**
-   - Performans, sistem kaynaklarına ve sunum karmaşıklığına bağlı olarak değişebilir. Bu kılavuzda özetlenen en iyi uygulamaları izleyerek optimize edin.
+**Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` paketi kurmak için.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik için geçici bir lisans talep etmeyi veya tam bir lisans satın almayı düşünün.
+
+**Aspose.Slides hangi grafik türlerini destekliyor?**  
+Çubuk, çizgi, pasta ve dağılım grafikleri dahil geniş bir yelpaze.
+
+**Grafik işaretleyicilerini nasıl özelleştirebilirim?**  
+Kullanın `marker` boyut ve sembol türünü ayarlama özelliği.
+
+**Aspose.Slides'ı Python ile kullanırken herhangi bir sınırlama var mı?**  
+Performans, sistem kaynaklarına ve sunum karmaşıklığına bağlı olarak değişebilir. Bu kılavuzda özetlenen en iyi uygulamaları izleyerek optimize edin.
 
 ## Kaynaklar
 

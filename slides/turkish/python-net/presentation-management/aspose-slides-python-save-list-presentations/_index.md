@@ -123,16 +123,21 @@ Bu eğitimde, Python için Aspose.Slides kullanarak sunumları nasıl kaydedece�
 **Sonraki Adımlar:** Tüm sunum iş akışınızı otomatikleştiren tam özellikli bir uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - Python kullanarak çeşitli formatlardaki sunumları yönetmek için güçlü bir kütüphane.
-2. **Aspose.Slides'ı makinemde nasıl kurarım?**
-   - Pip aracılığıyla kurulumu yapın ve yukarıda belirtilen lisanslama adımlarını takip edin.
-3. **Bir sunumu farklı formatlarda kaydedebilir miyim?**
-   - Evet, keşfet `slides.export.SaveFormat` desteklenen seçenekler için.
-4. **Dosyaları listelerken dizinim yoksa ne olur?**
-   - Hataları zarif bir şekilde yönetmek için try-except bloklarını kullanarak istisnaları işleyin.
-5. **Büyük sunumları sık sık kaydetmenin performans üzerinde etkileri var mı?**
-   - Etkisini en aza indirmek için dosya işlemlerini optimize etmeyi ve kaynakları etkili bir şekilde yönetmeyi düşünün.
+
+**Aspose.Slides nedir?**  
+Python kullanarak çeşitli formatlardaki sunumları yönetmek için güçlü bir kütüphane.
+
+**Aspose.Slides'ı makinemde nasıl kurarım?**  
+Pip aracılığıyla kurulumu yapın ve yukarıda belirtilen lisanslama adımlarını takip edin.
+
+**Bir sunumu farklı formatlarda kaydedebilir miyim?**  
+Evet, keşfet `slides.export.SaveFormat` desteklenen seçenekler için.
+
+**Dosyaları listelerken dizinim yoksa ne olur?**  
+Hataları zarif bir şekilde yönetmek için try-except bloklarını kullanarak istisnaları işleyin.
+
+**Büyük sunumları sık sık kaydetmenin performans üzerinde etkileri var mı?**  
+Etkisini en aza indirmek için dosya işlemlerini optimize etmeyi ve kaynakları etkili bir şekilde yönetmeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

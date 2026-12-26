@@ -140,16 +140,20 @@ Most már megtanultad, hogyan távolíthatsz el bizonyos sorokat és oszlopokat 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides alapértelmezett licencideje?**
-   - Az ideiglenes engedély 30 napig korlátozás nélkül használható.
-2. **Használhatom az Aspose.Slides-t több gépen?**
-   - Igen, amennyiben rendelkezik érvényes licenckulccsal, amely támogatja az adott felhasználási esetet.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A diák kötegelt feldolgozása és a memória kezelése az objektumok bezárásával, ha kész.
-4. **Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**
-   - A legújabb verziókat támogatja, de a kompatibilitási részletekért ellenőrizze a dokumentációt.
-5. **Mit tegyek, ha egy sor vagy oszlop nem a várt módon törlődik?**
-   - A módosítások megkísérlése előtt ellenőrizze az indexeket, és győződjön meg arról, hogy a táblázat létezik a dián.
+**Mi az Aspose.Slides alapértelmezett licencideje?**  
+Az ideiglenes engedély 30 napig korlátozás nélkül használható.
+
+**Használhatom az Aspose.Slides-t több gépen?**  
+Igen, amennyiben rendelkezik érvényes licenckulccsal, amely támogatja az adott felhasználási esetet.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A diák kötegelt feldolgozása és a memória kezelése az objektumok bezárásával, ha kész.
+
+**Az Aspose.Slides kompatibilis a PowerPoint összes verziójával?**  
+A legújabb verziókat támogatja, de a kompatibilitási részletekért ellenőrizze a dokumentációt.
+
+**Mit tegyek, ha egy sor vagy oszlop nem a várt módon törlődik?**  
+A módosítások megkísérlése előtt ellenőrizze az indexeket, és győződjön meg arról, hogy a táblázat létezik a dián.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

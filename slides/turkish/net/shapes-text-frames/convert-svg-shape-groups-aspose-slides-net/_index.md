@@ -128,16 +128,21 @@ Büyük sunumlarla veya çok sayıda SVG ile uğraşırken şu ipuçlarını gö
 Aspose.Slides for .NET kullanarak SVG görsellerini şekil gruplarına dönüştürerek sunum tasarımında yeni bir esneklik düzeyine erişirsiniz. Bu kılavuz, bu özelliği etkili bir şekilde uygulamak için gereken araçları ve bilgiyi sağladı. Aspose.Slides ile daha fazla olasılığı keşfedin ve sunumlarınızı daha da geliştirin!
 
 ## SSS Bölümü (H2)
-1. **SVG resmi nedir?**
-   - SVG, vektör tabanlı görseller için kullanılan bir format olan Ölçeklenebilir Vektör Grafikleri anlamına gelir.
-2. **Tek bir slayttaki birden fazla SVG'yi dönüştürebilir miyim?**
-   - Evet, SVG içeren her PictureFrame'i yineleyin ve dönüştürme işlemini uygulayın.
-3. **Dönüştürülen şekillerimin kalitesini nasıl koruyabilirim?**
-   - Aspose.Slides, dönüştürme sırasında vektör verilerini koruyarak yüksek kaliteli grafikler sağlar.
-4. **Bir sunumdaki şekil gruplarının sayısında bir sınırlama var mı?**
-   - Belirli bir sınır yok ancak çok büyük sunumların performans üzerindeki etkilerini göz önünde bulundurun.
-5. **Dönüştürülen şekilleri tekrar SVG'ye dönüştürebilir miyim?**
-   - Geriye dönüştürme işlemi manuel yeniden oluşturmayı gerektirir, çünkü bu özellik optimizasyon amaçları için tek yönlüdür.
+
+**SVG resmi nedir?**  
+SVG, vektör tabanlı görseller için kullanılan bir format olan Ölçeklenebilir Vektör Grafikleri anlamına gelir.
+
+**Tek bir slayttaki birden fazla SVG'yi dönüştürebilir miyim?**  
+Evet, SVG içeren her PictureFrame'i yineleyin ve dönüştürme işlemini uygulayın.
+
+**Dönüştürülen şekillerimin kalitesini nasıl koruyabilirim?**  
+Aspose.Slides, dönüştürme sırasında vektör verilerini koruyarak yüksek kaliteli grafikler sağlar.
+
+**Bir sunumdaki şekil gruplarının sayısında bir sınırlama var mı?**  
+Belirli bir sınır yok ancak çok büyük sunumların performans üzerindeki etkilerini göz önünde bulundurun.
+
+**Dönüştürülen şekilleri tekrar SVG'ye dönüştürebilir miyim?**  
+Geriye dönüştürme işlemi manuel yeniden oluşturmayı gerektirir, çünkü bu özellik optimizasyon amaçları için tek yönlüdür.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/).

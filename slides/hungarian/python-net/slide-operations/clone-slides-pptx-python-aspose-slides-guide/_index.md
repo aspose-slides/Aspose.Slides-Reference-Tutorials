@@ -124,20 +124,21 @@ Gratulálunk! Elsajátítottad a diák klónozásának művészetét a prezentá
 Készen állsz a következő lépésre? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?** 
-   Használat `pip install aspose.slides` hogy elkezdhessük.
 
-2. **Több diát is klónozhatok egyszerre?**
-   Igen, ismételje át a klónozni kívánt diákat, és használja a `add_clone()` metódus egy ciklusban.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy elkezdhessük.
 
-3. **Mi van, ha hibát tapasztalok klónozás közben?**
-   Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy minden függőség megfelelően telepítve van.
+**Több diát is klónozhatok egyszerre?**  
+Igen, ismételje át a klónozni kívánt diákat, és használja a `add_clone()` metódus egy ciklusban.
 
-4. **Lehetséges diákat klónozni különböző prezentációk között?**
-   Feltétlenül! Töltse be mind a forrás-, mind a célprezentációkat, majd ennek megfelelően végezze el a klónozási műveletet.
+**Mi van, ha hibát tapasztalok klónozás közben?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy minden függőség megfelelően telepítve van.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy fájlok kezelésekor?**
-   Használjon hatékony memóriakezelési technikákat, és dolgozza fel a diákat kezelhető kötegekben.
+**Lehetséges diákat klónozni különböző prezentációk között?**  
+Feltétlenül! Töltse be mind a forrás-, mind a célprezentációkat, majd ennek megfelelően végezze el a klónozási műveletet.
+
+**Hogyan optimalizálhatom a teljesítményt nagy fájlok kezelésekor?**  
+Használjon hatékony memóriakezelési technikákat, és dolgozza fel a diákat kezelhető kötegekben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

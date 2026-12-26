@@ -141,20 +141,20 @@ Redo att prova det? Gå till resursavsnittet nedan och börja experimentera!
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Slides för .NET till?**  
-   Det är ett bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer programmatiskt.
+**Vad används Aspose.Slides för .NET till?**  
+Det är ett bibliotek för att skapa, modifiera och konvertera PowerPoint-presentationer programmatiskt.
 
-2. **Hur kan jag ändra färgen på munksegmenten?**  
-   Använda `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` för att justera fyllningsegenskaper.
+**Hur kan jag ändra färgen på munksegmenten?**  
+Använda `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` för att justera fyllningsegenskaper.
 
-3. **Kan jag skapa flera diagram i en presentation?**  
-   Ja, lägg till så många diagram som behövs genom att upprepa stegen för att skapa diagram på olika bilder eller positioner.
+**Kan jag skapa flera diagram i en presentation?**  
+Ja, lägg till så många diagram som behövs genom att upprepa stegen för att skapa diagram på olika bilder eller positioner.
 
-4. **Hur licensierar jag Aspose.Slides för .NET för kommersiellt bruk?**  
-   Köp en licens via den officiella Aspose-webbplatsen för att använda den kommersiellt.
+**Hur licensierar jag Aspose.Slides för .NET för kommersiellt bruk?**  
+Köp en licens via den officiella Aspose-webbplatsen för att använda den kommersiellt.
 
-5. **Vad ska jag göra om min presentation inte sparas korrekt?**  
-   Kontrollera behörigheter för filsökvägar och se till att dina projektreferenser är uppdaterade.
+**Vad ska jag göra om min presentation inte sparas korrekt?**  
+Kontrollera behörigheter för filsökvägar och se till att dina projektreferenser är uppdaterade.
 
 ## Resurser
 

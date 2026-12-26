@@ -101,16 +101,22 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie andere Funktionen von As
 **Nächste Schritte:**
 Experimentieren Sie mit verschiedenen Schriftartenausschlüssen und beobachten Sie, wie sich diese auf die endgültige HTML-Ausgabe auswirken. Integrieren Sie diese Techniken in automatisierte Workflows, um die Dokumentkonvertierung zu optimieren.
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Java?**
-   - Eine leistungsstarke Bibliothek zum Bearbeiten von Präsentationen in Java-Anwendungen.
-2. **Wie erhalte ich eine Lizenz zur Dauernutzung?**
-   - Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) um Lizenzoptionen zu kaufen oder sich darüber zu erkundigen.
-3. **Kann ich mehrere Schriftarten gleichzeitig ausschließen?**
-   - Ja, fügen Sie alle Schriftartennamen hinzu, die Sie ausschließen möchten, in der `fontNameExcludeList` Array.
-4. **Was soll ich tun, wenn in meiner HTML-Ausgabe Schriftarten fehlen?**
-   - Stellen Sie sicher, dass Ihr benutzerdefinierter HTML-Controller richtig konfiguriert ist und die Pfade genau festgelegt sind.
-5. **Gibt es Leistungseinbußen beim Ausschließen von Schriftarten?**
-   - Die Leistung kann durch große Schriftbibliotheken beeinträchtigt werden. Optimieren Sie sie nach Bedarf mithilfe der Speicherverwaltungsfunktionen von Aspose.
+
+**Was ist Aspose.Slides für Java?**  
+Eine leistungsstarke Bibliothek zum Bearbeiten von Präsentationen in Java-Anwendungen.
+
+**Wie erhalte ich eine Lizenz zur Dauernutzung?**  
+Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) um Lizenzoptionen zu kaufen oder sich darüber zu erkundigen.
+
+**Kann ich mehrere Schriftarten gleichzeitig ausschließen?**  
+Ja, fügen Sie alle Schriftartennamen hinzu, die Sie ausschließen möchten, in der `fontNameExcludeList` Array.
+
+**Was soll ich tun, wenn in meiner HTML-Ausgabe Schriftarten fehlen?**  
+Stellen Sie sicher, dass Ihr benutzerdefinierter HTML-Controller richtig konfiguriert ist und die Pfade genau festgelegt sind.
+
+**Gibt es Leistungseinbußen beim Ausschließen von Schriftarten?**  
+Die Leistung kann durch große Schriftbibliotheken beeinträchtigt werden. Optimieren Sie sie nach Bedarf mithilfe der Speicherverwaltungsfunktionen von Aspose.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)
 - [Download-Bibliothek](https://releases.aspose.com/slides/java/)

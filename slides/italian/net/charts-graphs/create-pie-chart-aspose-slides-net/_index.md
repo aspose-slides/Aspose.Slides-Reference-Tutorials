@@ -107,16 +107,22 @@ Seguendo questo tutorial, hai imparato a creare presentazioni con grafici a tort
 ### Prossimi passi
 Esplora ulteriormente personalizzando gli stili dei grafici, aggiungendo altri tipi di grafici o integrando altri componenti Aspose come Aspose.Cells per funzionalità avanzate di manipolazione dei dati.
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides?**  
-   Una libreria robusta per la manipolazione programmatica delle presentazioni PowerPoint in .NET.
-2. **Posso usare Aspose.Slides senza licenza?**  
-   Sì, ma con delle limitazioni. Valuta la possibilità di ottenere una prova gratuita o di acquistare una licenza per usufruire di tutte le funzionalità.
-3. **Come posso aggiornare dinamicamente i dati del grafico?**  
-   Utilizzare cartelle di lavoro esterne e impostare i relativi URL in `SetExternalWorkbook` metodo.
-4. **Aspose.Slides può essere utilizzato su più piattaforme?**  
-   Sì, supporta .NET Framework e .NET Core/.NET 5+ su Windows, macOS e Linux.
-5. **Quali altri tipi di grafici sono supportati?**  
-   Oltre ai grafici a torta, con Aspose.Slides puoi creare grafici a barre, grafici a linee e altro ancora.
+
+**Che cos'è Aspose.Slides?**  
+Una libreria robusta per la manipolazione programmatica delle presentazioni PowerPoint in .NET.
+
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con delle limitazioni. Valuta la possibilità di ottenere una prova gratuita o di acquistare una licenza per usufruire di tutte le funzionalità.
+
+**Come posso aggiornare dinamicamente i dati del grafico?**  
+Utilizzare cartelle di lavoro esterne e impostare i relativi URL in `SetExternalWorkbook` metodo.
+
+**Aspose.Slides può essere utilizzato su più piattaforme?**  
+Sì, supporta .NET Framework e .NET Core/.NET 5+ su Windows, macOS e Linux.
+
+**Quali altri tipi di grafici sono supportati?**  
+Oltre ai grafici a torta, con Aspose.Slides puoi creare grafici a barre, grafici a linee e altro ancora.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Scarica l'ultima versione](https://releases.aspose.com/slides/net/)

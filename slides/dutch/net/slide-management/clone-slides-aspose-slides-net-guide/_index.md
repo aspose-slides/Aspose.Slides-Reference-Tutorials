@@ -134,20 +134,20 @@ Ontdek de extra functionaliteiten van Aspose.Slides om uw vaardigheden voor pres
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een bibliotheek om PowerPoint-presentaties programmatisch te bewerken in .NET-toepassingen.
+**Wat is Aspose.Slides voor .NET?**  
+Een bibliotheek om PowerPoint-presentaties programmatisch te bewerken in .NET-toepassingen.
 
-2. **Hoe kloon ik dia's met C#?**
-   - Gebruik de `AddClone` methode van de `ISlideCollection` klas.
+**Hoe kloon ik dia's met C#?**  
+Gebruik de `AddClone` methode van de `ISlideCollection` klas.
 
-3. **Kan ik meerdere dia's tegelijk klonen?**
-   - Ja, u kunt over een reeks dia's itereren en ze indien nodig klonen.
+**Kan ik meerdere dia's tegelijk klonen?**  
+Ja, u kunt over een reeks dia's itereren en ze indien nodig klonen.
 
-4. **Wat zijn veelvoorkomende problemen bij het klonen van slides?**
-   - Onjuiste bestandspaden of ontbrekende afhankelijkheden kunnen tot fouten leiden.
+**Wat zijn veelvoorkomende problemen bij het klonen van slides?**  
+Onjuiste bestandspaden of ontbrekende afhankelijkheden kunnen tot fouten leiden.
 
-5. **Waar vind ik meer informatie over Aspose.Slides?**
-   - Uitchecken [Aspose's documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en tutorials.
+**Waar vind ik meer informatie over Aspose.Slides?**  
+Uitchecken [Aspose's documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en tutorials.
 
 ## Bronnen
 

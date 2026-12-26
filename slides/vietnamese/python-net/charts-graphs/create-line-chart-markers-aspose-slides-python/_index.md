@@ -185,16 +185,20 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy thử t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
-2. **Tôi có thể tạo các loại biểu đồ khác bằng cách đánh dấu không?**
-   - Vâng, hãy khám phá `ChartType` liệt kê các tùy chọn biểu đồ khác nhau.
-3. **Nếu điểm dữ liệu của tôi vượt quá bốn danh mục thì sao?**
-   - Thêm nhiều danh mục hơn bằng cách mở rộng vòng lặp chứa danh mục đó.
-4. **Làm thế nào để điều chỉnh kiểu đánh dấu?**
-   - Tham khảo tài liệu Aspose.Slides để biết các tùy chọn tùy chỉnh chi tiết.
-5. **Tôi có thể sử dụng cách tiếp cận này trong ứng dụng web không?**
-   - Có, hãy tích hợp các tập lệnh Python vào logic phía sau để tạo bản trình bày một cách linh hoạt.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
+
+**Tôi có thể tạo các loại biểu đồ khác bằng cách đánh dấu không?**  
+Vâng, hãy khám phá `ChartType` liệt kê các tùy chọn biểu đồ khác nhau.
+
+**Nếu điểm dữ liệu của tôi vượt quá bốn danh mục thì sao?**  
+Thêm nhiều danh mục hơn bằng cách mở rộng vòng lặp chứa danh mục đó.
+
+**Làm thế nào để điều chỉnh kiểu đánh dấu?**  
+Tham khảo tài liệu Aspose.Slides để biết các tùy chọn tùy chỉnh chi tiết.
+
+**Tôi có thể sử dụng cách tiếp cận này trong ứng dụng web không?**  
+Có, hãy tích hợp các tập lệnh Python vào logic phía sau để tạo bản trình bày một cách linh hoạt.
 
 ## Tài nguyên
 

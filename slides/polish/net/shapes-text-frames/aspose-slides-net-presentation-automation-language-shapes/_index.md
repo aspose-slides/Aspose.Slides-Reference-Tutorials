@@ -161,17 +161,20 @@ Wypróbuj te rozwiązania w swoim kolejnym projekcie i przekonaj się, jaką moc
 
 ## Sekcja FAQ
 
-1. **Jak zmienić język tekstu istniejącego slajdu?**
-   - Używać `PortionFormat.LanguageId` aby modyfikować języki tekstu w kształtach.
-   
-2. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, przy odpowiednim zarządzaniu zasobami i technikach optymalizacji.
-3. **Jakie formaty plików są obsługiwane przez Aspose.Slides dla platformy .NET?**
-   - Obsługuje szeroką gamę formatów, w tym PPTX, PDF i SVG.
-4. **Jak rozwiązywać problemy z nieprawidłowym wyświetlaniem tekstu?**
-   - Upewnij się, że kształt `TextFrame` jest poprawnie skonfigurowany i czcionki są dostępne.
-5. **Czy można zintegrować Aspose.Slides z innymi systemami?**
-   - Tak, za pośrednictwem interfejsów API i bibliotek zgodnych z ekosystemami .NET.
+**Jak zmienić język tekstu istniejącego slajdu?**  
+Używać `PortionFormat.LanguageId` aby modyfikować języki tekstu w kształtach.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, przy odpowiednim zarządzaniu zasobami i technikach optymalizacji.
+
+**Jakie formaty plików są obsługiwane przez Aspose.Slides dla platformy .NET?**  
+Obsługuje szeroką gamę formatów, w tym PPTX, PDF i SVG.
+
+**Jak rozwiązywać problemy z nieprawidłowym wyświetlaniem tekstu?**  
+Upewnij się, że kształt `TextFrame` jest poprawnie skonfigurowany i czcionki są dostępne.
+
+**Czy można zintegrować Aspose.Slides z innymi systemami?**  
+Tak, za pośrednictwem interfejsów API i bibliotek zgodnych z ekosystemami .NET.
 
 ## Zasoby
 

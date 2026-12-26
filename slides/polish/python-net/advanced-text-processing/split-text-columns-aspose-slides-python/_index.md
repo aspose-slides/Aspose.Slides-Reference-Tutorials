@@ -117,16 +117,21 @@ Teraz masz solidne zrozumienie, jak dzielić tekst na kolumny za pomocą Aspose.
 Gotowy na wdrożenie tego rozwiązania? Wypróbuj je i zobacz, jaką różnicę zrobi w Twoim przepływie pracy!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
-2. **Jak wydajnie obsługiwać duże pliki?**
-   - Przetwarzaj slajdy stopniowo i wykorzystuj operacje wsadowe, gdy to możliwe.
-3. **Czy mogę dostosować szerokość kolumn podczas dzielenia tekstu?**
-   - Obecnie skupiamy się na dystrybucji treści; po podziale mogą być konieczne ręczne zmiany.
-4. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Tak, obsługuje szeroką gamę formatów i wersji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) i fora wsparcia.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programowe modyfikowanie prezentacji PowerPoint.
+
+**Jak wydajnie obsługiwać duże pliki?**  
+Przetwarzaj slajdy stopniowo i wykorzystuj operacje wsadowe, gdy to możliwe.
+
+**Czy mogę dostosować szerokość kolumn podczas dzielenia tekstu?**  
+Obecnie skupiamy się na dystrybucji treści; po podziale mogą być konieczne ręczne zmiany.
+
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Tak, obsługuje szeroką gamę formatów i wersji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) i fora wsparcia.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

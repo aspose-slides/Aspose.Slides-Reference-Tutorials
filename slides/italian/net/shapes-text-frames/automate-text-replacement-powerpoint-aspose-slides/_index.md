@@ -165,16 +165,20 @@ Pronto a implementarlo? Provalo nel tuo prossimo progetto!
 
 ## Sezione FAQ
 
-1. **Quali sono i prerequisiti per utilizzare Aspose.Slides?**
-   - È necessario un ambiente di sviluppo .NET e una conoscenza di base di C#.
-2. **Come gestisco gli errori durante la sostituzione del testo?**
-   - Controllare i riferimenti nulli e assicurarsi che i percorsi dei file siano corretti.
-3. **Questo metodo funziona con tutte le versioni di PowerPoint?**
-   - Sì, Aspose.Slides supporta vari formati PowerPoint.
-4. **Cosa succede se la mia presentazione contiene più diapositive da aggiornare?**
-   - Passare da una diapositiva all'altra utilizzando un approccio simile a quello mostrato.
-5. **Ci sono costi associati all'utilizzo di Aspose.Slides per .NET?**
-   - Sebbene sia disponibile una prova gratuita, per ottenere l'accesso completo è necessario acquistare una licenza.
+**Quali sono i prerequisiti per utilizzare Aspose.Slides?**  
+È necessario un ambiente di sviluppo .NET e una conoscenza di base di C#.
+
+**Come gestisco gli errori durante la sostituzione del testo?**  
+Controllare i riferimenti nulli e assicurarsi che i percorsi dei file siano corretti.
+
+**Questo metodo funziona con tutte le versioni di PowerPoint?**  
+Sì, Aspose.Slides supporta vari formati PowerPoint.
+
+**Cosa succede se la mia presentazione contiene più diapositive da aggiornare?**  
+Passare da una diapositiva all'altra utilizzando un approccio simile a quello mostrato.
+
+**Ci sono costi associati all'utilizzo di Aspose.Slides per .NET?**  
+Sebbene sia disponibile una prova gratuita, per ottenere l'accesso completo è necessario acquistare una licenza.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

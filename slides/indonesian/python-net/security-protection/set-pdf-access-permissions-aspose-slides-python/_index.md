@@ -146,16 +146,20 @@ Siap menerapkan teknik ini dalam proyek Anda? Cobalah hari ini, dan amankan doku
 
 ## Bagian FAQ
 
-1. **Bagaimana saya dapat mengatur tingkat akses yang berbeda untuk PDF saya?**
-   - Sesuaikan `PdfAccessPermissions` bitmask untuk menyertakan atau mengecualikan izin tertentu seperti menyalin konten atau mengubah anotasi.
-2. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Uji coba gratis tersedia, tetapi untuk penggunaan jangka panjang, Anda memerlukan lisensi.
-3. **Bisakah saya menerapkan pengaturan ini ke dokumen Word juga?**
-   - Ya, Aspose juga menyediakan pustaka untuk tipe dokumen lain seperti .NET dan Java.
-4. **Apa batasan izin akses PDF?**
-   - Izin dapat diabaikan oleh pengguna yang berpengetahuan dengan alat tertentu; izin tidak boleh menggantikan enkripsi yang kuat untuk data yang sangat sensitif.
-5. **Bagaimana cara mengatasi kesalahan saat menyimpan PDF?**
-   - Periksa pengaturan lisensi Anda, pastikan semua jalur dan nama file sudah benar, dan verifikasi bahwa Anda menggunakan versi Aspose.Slides yang benar.
+**Bagaimana saya dapat mengatur tingkat akses yang berbeda untuk PDF saya?**  
+Sesuaikan `PdfAccessPermissions` bitmask untuk menyertakan atau mengecualikan izin tertentu seperti menyalin konten atau mengubah anotasi.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Uji coba gratis tersedia, tetapi untuk penggunaan jangka panjang, Anda memerlukan lisensi.
+
+**Bisakah saya menerapkan pengaturan ini ke dokumen Word juga?**  
+Ya, Aspose juga menyediakan pustaka untuk tipe dokumen lain seperti .NET dan Java.
+
+**Apa batasan izin akses PDF?**  
+Izin dapat diabaikan oleh pengguna yang berpengetahuan dengan alat tertentu; izin tidak boleh menggantikan enkripsi yang kuat untuk data yang sangat sensitif.
+
+**Bagaimana cara mengatasi kesalahan saat menyimpan PDF?**  
+Periksa pengaturan lisensi Anda, pastikan semua jalur dan nama file sudah benar, dan verifikasi bahwa Anda menggunakan versi Aspose.Slides yang benar.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk detail lebih lanjut, kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).

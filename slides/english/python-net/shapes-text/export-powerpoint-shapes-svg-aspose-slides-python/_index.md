@@ -142,20 +142,20 @@ You've successfully learned how to export PowerPoint shapes to SVG using Aspose.
 
 ## FAQ Section
 
-1. **What is SVG?**
-   - SVG stands for Scalable Vector Graphics, a web-friendly format that allows images to scale without losing quality.
+**What is SVG?**  
+SVG stands for Scalable Vector Graphics, a web-friendly format that allows images to scale without losing quality.
 
-2. **Can I export multiple shapes at once?**
-   - While this tutorial focuses on exporting a single shape, you can iterate through all shapes and repeat the process.
+**Can I export multiple shapes at once?**  
+While this tutorial focuses on exporting a single shape, you can iterate through all shapes and repeat the process.
 
-3. **Is Aspose.Slides free to use?**
-   - A trial version is available for evaluation, with options to purchase a license for extended features.
+**Is Aspose.Slides free to use?**  
+A trial version is available for evaluation, with options to purchase a license for extended features.
 
-4. **How do I handle large presentations efficiently?**
-   - Consider processing slides in batches or utilizing efficient memory management practices within your code.
+**How do I handle large presentations efficiently?**  
+Consider processing slides in batches or utilizing efficient memory management practices within your code.
 
-5. **Can I use Aspose.Slides on Linux?**
-   - Yes, Aspose.Slides is compatible with Python environments running on Linux.
+**Can I use Aspose.Slides on Linux?**  
+Yes, Aspose.Slides is compatible with Python environments running on Linux.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

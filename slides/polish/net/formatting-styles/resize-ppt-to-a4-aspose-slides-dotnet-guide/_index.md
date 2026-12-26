@@ -164,17 +164,18 @@ Aby zoptymalizować wydajność podczas korzystania z Aspose.Slides, należy wzi
 tym przewodniku dowiesz się, jak zmienić rozmiar prezentacji PowerPoint do formatu A4 za pomocą Aspose.Slides dla .NET. Ta automatyzacja nie tylko oszczędza czas, ale także zapewnia precyzję w formatowaniu dokumentów. Jeśli chcesz dalej eksplorować możliwości Aspose.Slides lub zintegrować je z innymi systemami, rozważ sprawdzenie [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z różnymi orientacjami slajdów?**
-   - Dostosuj logikę przechwytywania początkowych wymiarów, aby uwzględnić różnice w orientacji.
 
-2. **Czy mogę zmieniać rozmiary prezentacji w trybie wsadowym?**
-   - Tak, przejrzyj wiele plików w obrębie katalogu i zastosuj logikę zmiany rozmiaru.
+**Jak radzić sobie z różnymi orientacjami slajdów?**  
+Dostosuj logikę przechwytywania początkowych wymiarów, aby uwzględnić różnice w orientacji.
 
-3. **Co się stanie, jeśli kształty zaczną na siebie nachodzić po zmianie rozmiaru?**
-   - Przeprowadź dodatkowe kontrole w celu dostosowania pozycji do wymagań układu.
+**Czy mogę zmieniać rozmiary prezentacji w trybie wsadowym?**  
+Tak, przejrzyj wiele plików w obrębie katalogu i zastosuj logikę zmiany rozmiaru.
 
-4. **Czy Aspose.Slides jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna, jednak w przypadku zastosowań komercyjnych wymagana jest licencja.
+**Co się stanie, jeśli kształty zaczną na siebie nachodzić po zmianie rozmiaru?**  
+Przeprowadź dodatkowe kontrole w celu dostosowania pozycji do wymagań układu.
 
-5. **Jak zintegrować to z innymi systemami?**
-   - Użyj funkcji interoperacyjności .NET lub interfejsów API REST, aby nawiązać połączenie z usługami zewnętrznymi.
+**Czy Aspose.Slides jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna, jednak w przypadku zastosowań komercyjnych wymagana jest licencja.
+
+**Jak zintegrować to z innymi systemami?**  
+Użyj funkcji interoperacyjności .NET lub interfejsów API REST, aby nawiązać połączenie z usługami zewnętrznymi.

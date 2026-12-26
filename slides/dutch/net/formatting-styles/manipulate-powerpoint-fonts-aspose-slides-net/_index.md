@@ -134,20 +134,20 @@ Experimenteer met verschillende lettertypes en kleuren om te zien wat het beste 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een .NET-bibliotheek waarmee PowerPoint-presentaties kunnen worden bewerkt.
+**Wat is Aspose.Slides?**  
+Een .NET-bibliotheek waarmee PowerPoint-presentaties kunnen worden bewerkt.
 
-2. **Hoe verander ik de tekstkleur in een dia?**
-   - Gebruik de `SolidFillColor` eigendom binnen de `FillFormat` van een gedeelte.
+**Hoe verander ik de tekstkleur in een dia?**  
+Gebruik de `SolidFillColor` eigendom binnen de `FillFormat` van een gedeelte.
 
-3. **Kan ik meerdere lettertypes tegelijk toepassen?**
-   - Ja, u kunt voor bepaalde delen tegelijk de eigenschappen vet en cursief instellen.
+**Kan ik meerdere lettertypes tegelijk toepassen?**  
+Ja, u kunt voor bepaalde delen tegelijk de eigenschappen vet en cursief instellen.
 
-4. **Wat moet ik doen als er een fout optreedt bij het opslaan van mijn presentatie?**
-   - Zorg ervoor dat de bestandspaden correct zijn en controleer op problemen met machtigingen.
+**Wat moet ik doen als er een fout optreedt bij het opslaan van mijn presentatie?**  
+Zorg ervoor dat de bestandspaden correct zijn en controleer op problemen met machtigingen.
 
-5. **Hoe werk ik Aspose.Slides bij in mijn project?**
-   - Gebruik de NuGet Package Manager om updates te zoeken en te installeren.
+**Hoe werk ik Aspose.Slides bij in mijn project?**  
+Gebruik de NuGet Package Manager om updates te zoeken en te installeren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

@@ -150,20 +150,20 @@ Dieses Tutorial bietet eine Schritt-für-Schritt-Anleitung zum Formatieren von T
 
 ## FAQ-Bereich (H2)
 
-1. **Kann ich Text in Zellen über mehrere Zeilen hinweg gleichzeitig formatieren?**
-   - Ja, iterieren Sie in einer Schleife über die Zeilen, die Sie ändern möchten.
+**Kann ich Text in Zellen über mehrere Zeilen hinweg gleichzeitig formatieren?**  
+Ja, iterieren Sie in einer Schleife über die Zeilen, die Sie ändern möchten.
 
-2. **Was ist, wenn meine Tabelle nicht auf der ersten Folie steht?**
-   - Greifen Sie über den Index darauf zu: `presentation.slides[index].shapes[0]`.
+**Was ist, wenn meine Tabelle nicht auf der ersten Folie steht?**  
+Greifen Sie über den Index darauf zu: `presentation.slides[index].shapes[0]`.
 
-3. **Wie ändere ich die Textfarbe in Aspose.Slides Python?**
-   - Verwenden `PortionFormat().fill_format.fill_type` und stellen Sie die gewünschte Farbe ein.
+**Wie ändere ich die Textfarbe in Aspose.Slides Python?**  
+Verwenden `PortionFormat().fill_format.fill_type` und stellen Sie die gewünschte Farbe ein.
 
-4. **Ist es möglich, mit Aspose.Slides eine Fettformatierung anzuwenden?**
-   - Ja, verwenden `portion_format.font_bold = slides.NullableBool.True`.
+**Ist es möglich, mit Aspose.Slides eine Fettformatierung anzuwenden?**  
+Ja, verwenden `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Welche Einschränkungen gibt es bei der Textformatierung mit Aspose.Slides Python?**
-   - Obwohl sie vielseitig sind, müssen einige sehr spezielle Schrifteffekte in PowerPoint möglicherweise manuell angepasst werden.
+**Welche Einschränkungen gibt es bei der Textformatierung mit Aspose.Slides Python?**  
+Obwohl sie vielseitig sind, müssen einige sehr spezielle Schrifteffekte in PowerPoint möglicherweise manuell angepasst werden.
 
 ## Ressourcen
 

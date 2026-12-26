@@ -134,16 +134,21 @@ Du har nu bemästrat hur du importerar PDF-filer med tabeller till PowerPoint me
 **Nästa steg**Experimentera med olika PDF-filer och utforska andra Aspose.Slides-funktioner för att upptäcka fler sätt att förbättra din produktivitet!
 
 ## FAQ-sektion
-1. **Kan jag importera data som inte är tabelldata från en PDF?**
-   - Ja, `AddFromPdf` importerar allt innehåll, men tabelldetektering riktar sig specifikt in sig på tabeller för konvertering.
-2. **Vilka filformat stöder Aspose.Slides förutom PPTX och PDF?**
-   - Den stöder många format, inklusive DOCX, XLSX och fler. Kontrollera [dokumentation](https://reference.aspose.com/slides/net/) för detaljer.
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Dela upp i mindre dokument om möjligt, eller optimera resursanvändningen genom att hantera minnesallokering.
-4. **Kan den här funktionen integreras med andra system?**
-   - Ja, Aspose.Slides stöder olika plattformar och kan integreras med dina befintliga system via API:er.
-5. **Finns det en gräns för hur många tabeller jag kan importera?**
-   - Det finns ingen explicit gräns; prestandan kan dock variera beroende på systemresurser och filkomplexitet.
+
+**Kan jag importera data som inte är tabelldata från en PDF?**  
+Ja, `AddFromPdf` importerar allt innehåll, men tabelldetektering riktar sig specifikt in sig på tabeller för konvertering.
+
+**Vilka filformat stöder Aspose.Slides förutom PPTX och PDF?**  
+Den stöder många format, inklusive DOCX, XLSX och fler. Kontrollera [dokumentation](https://reference.aspose.com/slides/net/) för detaljer.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Dela upp i mindre dokument om möjligt, eller optimera resursanvändningen genom att hantera minnesallokering.
+
+**Kan den här funktionen integreras med andra system?**  
+Ja, Aspose.Slides stöder olika plattformar och kan integreras med dina befintliga system via API:er.
+
+**Finns det en gräns för hur många tabeller jag kan importera?**  
+Det finns ingen explicit gräns; prestandan kan dock variera beroende på systemresurser och filkomplexitet.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

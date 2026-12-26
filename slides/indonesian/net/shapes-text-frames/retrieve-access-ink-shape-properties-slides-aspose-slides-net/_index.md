@@ -133,20 +133,21 @@ Dalam tutorial ini, kami mengeksplorasi cara mengambil dan mengakses properti be
 Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan solusi ini dalam proyek Anda sendiri dan lihat bagaimana solusi ini dapat mengubah alur kerja Anda!
 
 ## Bagian FAQ
-1. **Apa itu bentuk Tinta di PowerPoint?**
-   - Bentuk Tinta memungkinkan pengguna menggambar garis bentuk bebas langsung pada slide, berguna untuk anotasi atau desain kreatif.
 
-2. **Bagaimana cara memastikan Aspose.Slides berfungsi dengan benar dengan proyek .NET saya?**
-   - Verifikasi kompatibilitas versi .NET proyek Anda dan pastikan semua dependensi telah diinstal.
+**Apa itu bentuk Tinta di PowerPoint?**  
+Bentuk Tinta memungkinkan pengguna menggambar garis bentuk bebas langsung pada slide, berguna untuk anotasi atau desain kreatif.
 
-3. **Bisakah saya mengubah beberapa bentuk Tinta sekaligus?**
-   - Ya, dengan mengulangi koleksi bentuk slide, Anda dapat menerapkan perubahan ke setiap objek Tinta secara terprogram.
+**Bagaimana cara memastikan Aspose.Slides berfungsi dengan benar dengan proyek .NET saya?**  
+Verifikasi kompatibilitas versi .NET proyek Anda dan pastikan semua dependensi telah diinstal.
 
-4. **Bagaimana jika presentasi saya tidak berisi bentuk Tinta?**
-   - Pastikan presentasi Anda menyertakan setidaknya satu bentuk Tinta, atau sesuaikan kode untuk menangani skenario seperti itu dengan baik.
+**Bisakah saya mengubah beberapa bentuk Tinta sekaligus?**  
+Ya, dengan mengulangi koleksi bentuk slide, Anda dapat menerapkan perubahan ke setiap objek Tinta secara terprogram.
 
-5. **Bagaimana cara menangani pemberian lisensi untuk Aspose.Slides di lingkungan produksi?**
-   - Beli lisensi berlangganan dan terapkan menggunakan `License.SetLicense()` metode seperti yang ditunjukkan sebelumnya.
+**Bagaimana jika presentasi saya tidak berisi bentuk Tinta?**  
+Pastikan presentasi Anda menyertakan setidaknya satu bentuk Tinta, atau sesuaikan kode untuk menangani skenario seperti itu dengan baik.
+
+**Bagaimana cara menangani pemberian lisensi untuk Aspose.Slides di lingkungan produksi?**  
+Beli lisensi berlangganan dan terapkan menggunakan `License.SetLicense()` metode seperti yang ditunjukkan sebelumnya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

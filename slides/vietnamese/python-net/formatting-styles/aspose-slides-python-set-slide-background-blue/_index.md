@@ -136,20 +136,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm thư viện vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm thư viện vào dự án của bạn.
 
-3. **Tôi có thể thiết lập nền khác ngoài màu trơn không?**
-   - Có, bạn có thể sử dụng hiệu ứng chuyển màu hoặc hình ảnh bằng cách điều chỉnh kiểu tô và thuộc tính.
+**Tôi có thể thiết lập nền khác ngoài màu trơn không?**  
+Có, bạn có thể sử dụng hiệu ứng chuyển màu hoặc hình ảnh bằng cách điều chỉnh kiểu tô và thuộc tính.
 
-4. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-   - Yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
 
-5. **Một số vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm cài đặt đường dẫn không chính xác hoặc thiếu phụ thuộc, được giải quyết bằng cách kiểm tra thiết lập môi trường của bạn và đảm bảo tất cả các mô-đun cần thiết đã được cài đặt.
+**Một số vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt đường dẫn không chính xác hoặc thiếu phụ thuộc, được giải quyết bằng cách kiểm tra thiết lập môi trường của bạn và đảm bảo tất cả các mô-đun cần thiết đã được cài đặt.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

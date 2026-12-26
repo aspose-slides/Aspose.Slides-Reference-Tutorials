@@ -125,20 +125,20 @@ Prêt à l'essayer ? Explorez les ressources ci-dessous et commencez dès aujou
 
 ## Section FAQ
 
-1. **Puis-je utiliser n’importe quelle police pour la conversion ?**
-   Oui, à condition que la police soit installée sur votre système ou disponible dans le contexte de l'application.
+**Puis-je utiliser n’importe quelle police pour la conversion ?**  
+Oui, à condition que la police soit installée sur votre système ou disponible dans le contexte de l'application.
 
-2. **Que faire si mon HTML converti ne s'affiche pas correctement ?**
-   Assurez-vous que toutes les polices sont correctement intégrées et que les chemins d’accès aux ressources sont corrects.
+**Que faire si mon HTML converti ne s'affiche pas correctement ?**  
+Assurez-vous que toutes les polices sont correctement intégrées et que les chemins d’accès aux ressources sont corrects.
 
-3. **Comment gérer les présentations volumineuses lors de la conversion ?**
-   Envisagez de diviser les fichiers volumineux en sections plus petites pour des conversions plus faciles à gérer.
+**Comment gérer les présentations volumineuses lors de la conversion ?**  
+Envisagez de diviser les fichiers volumineux en sections plus petites pour des conversions plus faciles à gérer.
 
-4. **Est-il possible d’automatiser ce processus ?**
-   Absolument ! Vous pouvez scripter le processus de conversion grâce aux fonctionnalités d'automatisation de .NET.
+**Est-il possible d’automatiser ce processus ?**  
+Absolument ! Vous pouvez scripter le processus de conversion grâce aux fonctionnalités d'automatisation de .NET.
 
-5. **Puis-je modifier les polices de manière dynamique en fonction du contenu ?**
-   Oui, mais vous devrez implémenter une logique supplémentaire pour gérer les changements de police par programmation.
+**Puis-je modifier les polices de manière dynamique en fonction du contenu ?**  
+Oui, mais vous devrez implémenter une logique supplémentaire pour gérer les changements de police par programmation.
 
 ## Ressources
 

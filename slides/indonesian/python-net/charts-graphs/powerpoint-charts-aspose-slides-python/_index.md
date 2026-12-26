@@ -164,16 +164,21 @@ Anda telah mempelajari cara menginisialisasi presentasi PowerPoint, menambahkan 
 **Ajakan Bertindak**:Coba terapkan solusi ini dalam proyek Anda berikutnya untuk merasakan langsung bagaimana otomatisasi dapat meningkatkan permainan presentasi Anda!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat menggunakannya di bawah lisensi sementara untuk tujuan evaluasi atau membeli lisensi penuh.
-2. **Bagaimana cara memformat berbagai jenis bagan dengan Aspose.Slides?**
-   - Lihat dokumentasi untuk metode spesifik yang terkait dengan setiap jenis bagan dan opsi pemformatannya.
-3. **Apakah mungkin untuk mengotomatisasi elemen lain di PowerPoint menggunakan Aspose.Slides?**
-   - Tentu saja! Anda dapat memanipulasi kotak teks, gambar, bentuk, dan banyak lagi.
-4. **Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi?**
-   - Pastikan jalur keluaran Anda benar dan dapat ditulis. Periksa pengecualian apa pun yang muncul selama `save()` eksekusi metode.
-5. **Bisakah Aspose.Slides diintegrasikan ke aplikasi web?**
-   - Ya, ini dapat digunakan dalam skrip Python sisi server untuk membuat atau memodifikasi presentasi secara langsung.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat menggunakannya di bawah lisensi sementara untuk tujuan evaluasi atau membeli lisensi penuh.
+
+**Bagaimana cara memformat berbagai jenis bagan dengan Aspose.Slides?**  
+Lihat dokumentasi untuk metode spesifik yang terkait dengan setiap jenis bagan dan opsi pemformatannya.
+
+**Apakah mungkin untuk mengotomatisasi elemen lain di PowerPoint menggunakan Aspose.Slides?**  
+Tentu saja! Anda dapat memanipulasi kotak teks, gambar, bentuk, dan banyak lagi.
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi?**  
+Pastikan jalur keluaran Anda benar dan dapat ditulis. Periksa pengecualian apa pun yang muncul selama `save()` eksekusi metode.
+
+**Bisakah Aspose.Slides diintegrasikan ke aplikasi web?**  
+Ya, ini dapat digunakan dalam skrip Python sisi server untuk membuat atau memodifikasi presentasi secara langsung.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

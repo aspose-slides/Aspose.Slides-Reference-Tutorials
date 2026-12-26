@@ -102,16 +102,22 @@ Khi sử dụng Aspose.Slides cho .NET, hãy cân nhắc các mẹo tối ưu h�
 Bạn đã học cách thêm ghi chú tùy chỉnh vào slide PowerPoint bằng Aspose.Slides for .NET. Tính năng này tăng cường chiều sâu và tính tương tác của bài thuyết trình của bạn. Khám phá các chức năng khác hoặc tích hợp chúng vào các dự án lớn hơn.
 **Các bước tiếp theo**: Triển khai các tính năng này vào một dự án hiện có hoặc tạo một bản trình bày mới để thực hành thêm ghi chú tùy chỉnh.
 ## Phần Câu hỏi thường gặp (H2)
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**
-   - Tối ưu hóa bằng cách chỉ tải các slide hoặc phần cần thiết và quản lý tài nguyên một cách hiệu quả.
-3. **Tôi có thể tùy chỉnh kiểu ghi chú được thêm vào bằng Aspose.Slides không?**
-   - Có, bạn có thể sửa đổi định dạng và bố cục văn bản trong `NotesTextFrame`.
-4. **Có thể thêm ghi chú theo chương trình mà không cần mở PowerPoint không?**
-   - Hoàn toàn đúng! Aspose.Slides cho phép thao tác toàn bộ bài thuyết trình thông qua mã.
-5. **Làm thế nào để giải quyết các vấn đề cấp phép khi sử dụng Aspose.Slides?**
-   - Kiểm tra thiết lập tệp giấy phép và đảm bảo nó được tham chiếu chính xác trong ứng dụng của bạn.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn bằng Aspose.Slides?**  
+Tối ưu hóa bằng cách chỉ tải các slide hoặc phần cần thiết và quản lý tài nguyên một cách hiệu quả.
+
+**Tôi có thể tùy chỉnh kiểu ghi chú được thêm vào bằng Aspose.Slides không?**  
+Có, bạn có thể sửa đổi định dạng và bố cục văn bản trong `NotesTextFrame`.
+
+**Có thể thêm ghi chú theo chương trình mà không cần mở PowerPoint không?**  
+Hoàn toàn đúng! Aspose.Slides cho phép thao tác toàn bộ bài thuyết trình thông qua mã.
+
+**Làm thế nào để giải quyết các vấn đề cấp phép khi sử dụng Aspose.Slides?**  
+Kiểm tra thiết lập tệp giấy phép và đảm bảo nó được tham chiếu chính xác trong ứng dụng của bạn.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/net/)

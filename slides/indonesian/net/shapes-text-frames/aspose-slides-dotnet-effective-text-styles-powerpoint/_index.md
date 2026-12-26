@@ -157,20 +157,20 @@ Siap untuk membawa keterampilan manajemen presentasi Anda ke tingkat berikutnya?
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka canggih yang memungkinkan manipulasi presentasi PowerPoint dalam lingkungan .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih yang memungkinkan manipulasi presentasi PowerPoint dalam lingkungan .NET.
 
-2. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Optimalkan penggunaan memori dengan membuang objek segera dan gunakan mekanisme caching jika berlaku.
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Optimalkan penggunaan memori dengan membuang objek segera dan gunakan mekanisme caching jika berlaku.
 
-3. **Bisakah saya mengekstrak gaya teks dari semua slide sekaligus?**
-   - Ya, ulangi setiap bentuk slide untuk mengakses gaya efektifnya satu per satu.
+**Bisakah saya mengekstrak gaya teks dari semua slide sekaligus?**  
+Ya, ulangi setiap bentuk slide untuk mengakses gaya efektifnya satu per satu.
 
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides untuk .NET?**
-   - Meskipun tersedia uji coba gratis, penggunaan lanjutan memerlukan pembelian lisensi atau pengajuan lisensi sementara.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Slides untuk .NET?**  
+Meskipun tersedia uji coba gratis, penggunaan lanjutan memerlukan pembelian lisensi atau pengajuan lisensi sementara.
 
-5. **Bisakah saya mengubah gaya teks setelah mengambilnya?**
-   - Ya, Anda dapat mengatur properti gaya baru secara terprogram setelah diambil, yang memungkinkan penyesuaian presentasi dengan cepat.
+**Bisakah saya mengubah gaya teks setelah mengambilnya?**  
+Ya, Anda dapat mengatur properti gaya baru secara terprogram setelah diambil, yang memungkinkan penyesuaian presentasi dengan cepat.
 
 ## Sumber daya
 

@@ -119,16 +119,21 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit anderen Funktionen vo
 Bereit, das Gelernte anzuwenden? Beginnen Sie mit der Implementierung dieser Techniken in Ihrem nächsten Projekt!
 
 ## FAQ-Bereich
-1. **Wie füge ich einen neuen Schriftstil hinzu?**
-   - Verwenden `FontData` um die neue Schriftfamilie anzugeben und sie wie oben gezeigt auf Teile anzuwenden.
-2. **Kann ich die Textfarbe für mehrere Teile gleichzeitig ändern?**
-   - Ja, durchlaufen Sie Teile eines Absatzes oder einer Folie, um Änderungen gemeinsam anzuwenden.
-3. **Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und Sie über Schreibberechtigungen verfügen.
-4. **Wie gehe ich mit Problemen bei der Schriftartverfügbarkeit um?**
-   - Stellen Sie sicher, dass die Schriftarten auf Ihrem System installiert sind. Verwenden Sie andernfalls Fallback-Optionen in Aspose.Slides.
-5. **Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**
-   - Obwohl keine direkte Vorschau verfügbar ist, können Sie Präsentationen nach der Durchführung programmtechnischer Änderungen manuell in PowerPoint öffnen, um sie zu überprüfen.
+
+**Wie füge ich einen neuen Schriftstil hinzu?**  
+Verwenden `FontData` um die neue Schriftfamilie anzugeben und sie wie oben gezeigt auf Teile anzuwenden.
+
+**Kann ich die Textfarbe für mehrere Teile gleichzeitig ändern?**  
+Ja, durchlaufen Sie Teile eines Absatzes oder einer Folie, um Änderungen gemeinsam anzuwenden.
+
+**Was passiert, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und Sie über Schreibberechtigungen verfügen.
+
+**Wie gehe ich mit Problemen bei der Schriftartverfügbarkeit um?**  
+Stellen Sie sicher, dass die Schriftarten auf Ihrem System installiert sind. Verwenden Sie andernfalls Fallback-Optionen in Aspose.Slides.
+
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**  
+Obwohl keine direkte Vorschau verfügbar ist, können Sie Präsentationen nach der Durchführung programmtechnischer Änderungen manuell in PowerPoint öffnen, um sie zu überprüfen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/java/)

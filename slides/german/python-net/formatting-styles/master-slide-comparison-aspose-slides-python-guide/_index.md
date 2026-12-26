@@ -127,20 +127,20 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
 
 ## FAQ-Bereich
 
-1. **Was ist eine Masterfolie?**
-   - Eine Masterfolie dient als Vorlage für alle Folien innerhalb einer Präsentation und definiert gemeinsame Elemente wie Schriftarten und Hintergründe.
+**Was ist eine Masterfolie?**  
+Eine Masterfolie dient als Vorlage für alle Folien innerhalb einer Präsentation und definiert gemeinsame Elemente wie Schriftarten und Hintergründe.
 
-2. **Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**
-   - Verwenden Sie die Stapelverarbeitung und stellen Sie sicher, dass ausreichend Systemspeicher vorhanden ist, um große Dateien effektiv zu verwalten.
+**Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**  
+Verwenden Sie die Stapelverarbeitung und stellen Sie sicher, dass ausreichend Systemspeicher vorhanden ist, um große Dateien effektiv zu verwalten.
 
-3. **Kann ich neben der Masterfolie auch andere Folien vergleichen?**
-   - Ja, Sie können das Skript ändern, um normale Folien zu vergleichen, indem Sie auf `presentation1.slides` anstatt `masters`.
+**Kann ich neben der Masterfolie auch andere Folien vergleichen?**  
+Ja, Sie können das Skript ändern, um normale Folien zu vergleichen, indem Sie auf `presentation1.slides` anstatt `masters`.
 
-4. **Was soll ich tun, wenn meine Lizenzdatei nicht erkannt wird?**
-   - Stellen Sie sicher, dass der Pfad zu Ihrer Lizenzdatei im Code korrekt ist und dass sie in einem sicheren Verzeichnis abgelegt ist.
+**Was soll ich tun, wenn meine Lizenzdatei nicht erkannt wird?**  
+Stellen Sie sicher, dass der Pfad zu Ihrer Lizenzdatei im Code korrekt ist und dass sie in einem sicheren Verzeichnis abgelegt ist.
 
-5. **Ist Aspose.Slides mit allen Python-Versionen kompatibel?**
-   - Es funktioniert am besten mit Python 3.6 oder neuer, die Kompatibilität kann jedoch variieren. Weitere Einzelheiten finden Sie immer in der neuesten Dokumentation.
+**Ist Aspose.Slides mit allen Python-Versionen kompatibel?**  
+Es funktioniert am besten mit Python 3.6 oder neuer, die Kompatibilität kann jedoch variieren. Weitere Einzelheiten finden Sie immer in der neuesten Dokumentation.
 
 ## Ressourcen
 

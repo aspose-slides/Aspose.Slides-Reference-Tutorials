@@ -130,16 +130,21 @@ print(f"Is Ascend: {is_ascend}, Is Float Up: {is_float_up}")
 **号召性用语：** 立即开始实施这些技巧并提升您的演示技巧！
 
 ## 常见问题解答部分
-1. **什么是 `EffectType` 在 Aspose.Slides 中？**
-   - 它是一个枚举，定义了可以应用于演示文稿的不同动画效果。
-2. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，可以免费试用。如需延长测试或生产使用时间，请获取临时许可证或完整许可证。
-3. **Python 是 Aspose.Slides 唯一支持的语言吗？**
-   - 不，它支持多种语言，包括.NET 和 Java。
-4. **如何将动画集成到现有的演示文稿中？**
-   - 使用 Aspose.Slides 的 API 加载您的演示文稿并将动画应用于特定的幻灯片或元素。
-5. **在 Python 中开始使用 Aspose.Slides 时有哪些常见问题？**
-   - 常见问题包括安装错误、导入错误和许可证激活问题。
+
+**什么是 `EffectType` 在 Aspose.Slides 中？**  
+它是一个枚举，定义了可以应用于演示文稿的不同动画效果。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，可以免费试用。如需延长测试或生产使用时间，请获取临时许可证或完整许可证。
+
+**Python 是 Aspose.Slides 唯一支持的语言吗？**  
+不，它支持多种语言，包括.NET 和 Java。
+
+**如何将动画集成到现有的演示文稿中？**  
+使用 Aspose.Slides 的 API 加载您的演示文稿并将动画应用于特定的幻灯片或元素。
+
+**在 Python 中开始使用 Aspose.Slides 时有哪些常见问题？**  
+常见问题包括安装错误、导入错误和许可证激活问题。
 
 ## 资源
 - [Aspose Slides 文档](https://reference.aspose.com/slides/python-net/)

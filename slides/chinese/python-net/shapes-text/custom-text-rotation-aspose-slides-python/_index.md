@@ -179,16 +179,20 @@ presentation.save(
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 将库添加到您的环境中。
-2. **我可以旋转任何演示格式的文本吗？**
-   - 是的，Aspose.Slides 支持 PPT 和 PPTX 格式。
-3. **如果我旋转的文本与其他元素重叠怎么办？**
-   - 调整图表/文本框的位置或大小以防止重叠。
-4. **旋转文本的幅度有限制吗？**
-   - 文本旋转灵活，但要确保可读性以获得最佳效果。
-5. **我如何在实际项目中应用它？**
-   - 将 Aspose.Slides 集成到需要自动创建或编辑演示文稿的应用程序中。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 将库添加到您的环境中。
+
+**我可以旋转任何演示格式的文本吗？**  
+是的，Aspose.Slides 支持 PPT 和 PPTX 格式。
+
+**如果我旋转的文本与其他元素重叠怎么办？**  
+调整图表/文本框的位置或大小以防止重叠。
+
+**旋转文本的幅度有限制吗？**  
+文本旋转灵活，但要确保可读性以获得最佳效果。
+
+**我如何在实际项目中应用它？**  
+将 Aspose.Slides 集成到需要自动创建或编辑演示文稿的应用程序中。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

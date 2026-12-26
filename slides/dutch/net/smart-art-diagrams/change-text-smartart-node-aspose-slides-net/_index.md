@@ -140,16 +140,21 @@ Je beheerst nu hoe je tekst in een SmartArt-knooppunt kunt wijzigen met Aspose.S
 Volgende stappen? Ontdek andere functies van Aspose.Slides of overweeg deze functionaliteit te integreren in uw bestaande applicaties.
 
 ## FAQ-sectie
-1. **Kan ik tekst in meerdere SmartArt-knooppunten tegelijk wijzigen?**
-   - Ja, herhaal `smart.Nodes` om elk knooppunt naar behoefte aan te passen.
-2. **Welke SmartArt-layouts worden ondersteund?**
-   - Aspose.Slides ondersteunt verschillende SmartArt-indelingen, zoals BasicCycle, List en meer.
-3. **Hoe ga ik om met fouten bij het wijzigen van knooppunten?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen op een soepele manier te verwerken.
-4. **Kan ik deze functie gebruiken met andere PowerPoint-versies dan de nieuwste?**
-   - Ja, Aspose.Slides is compatibel met verschillende PowerPoint-bestandsformaten.
-5. **Wat als mijn presentatie meerdere dia's heeft?**
-   - Toegang tot elke dia met behulp van `presentation.Slides[index]` om SmartArt-knooppunten dienovereenkomstig aan te passen.
+
+**Kan ik tekst in meerdere SmartArt-knooppunten tegelijk wijzigen?**  
+Ja, herhaal `smart.Nodes` om elk knooppunt naar behoefte aan te passen.
+
+**Welke SmartArt-layouts worden ondersteund?**  
+Aspose.Slides ondersteunt verschillende SmartArt-indelingen, zoals BasicCycle, List en meer.
+
+**Hoe ga ik om met fouten bij het wijzigen van knooppunten?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen op een soepele manier te verwerken.
+
+**Kan ik deze functie gebruiken met andere PowerPoint-versies dan de nieuwste?**  
+Ja, Aspose.Slides is compatibel met verschillende PowerPoint-bestandsformaten.
+
+**Wat als mijn presentatie meerdere dia's heeft?**  
+Toegang tot elke dia met behulp van `presentation.Slides[index]` om SmartArt-knooppunten dienovereenkomstig aan te passen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

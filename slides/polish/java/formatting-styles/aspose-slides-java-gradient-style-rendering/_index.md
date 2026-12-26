@@ -134,16 +134,20 @@ W tym samouczku nauczyłeś się, jak renderować slajdy programu PowerPoint za 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla Java?**
-   - Można zainstalować go za pomocą Maven lub Gradle, albo pobrać plik JAR bezpośrednio ze strony internetowej Aspose.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
-3. **Jakie są korzyści ze stosowania stylów gradientowych w prezentacjach?**
-   - Style gradientowe dodają Twoim slajdom atrakcyjności wizualnej i profesjonalizmu.
-4. **Jak rozwiązywać problemy z renderowaniem?**
-   - Sprawdź, czy wszystkie zależności są poprawnie skonfigurowane i ścieżki są dokładne.
-5. **Czy Aspose.Slides jest kompatybilny z innymi językami programowania?**
-   - Tak, jest dostępny dla języków .NET, C++, PHP, Python i innych.
+**Jak zainstalować Aspose.Slides dla Java?**  
+Można zainstalować go za pomocą Maven lub Gradle, albo pobrać plik JAR bezpośrednio ze strony internetowej Aspose.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
+
+**Jakie są korzyści ze stosowania stylów gradientowych w prezentacjach?**  
+Style gradientowe dodają Twoim slajdom atrakcyjności wizualnej i profesjonalizmu.
+
+**Jak rozwiązywać problemy z renderowaniem?**  
+Sprawdź, czy wszystkie zależności są poprawnie skonfigurowane i ścieżki są dokładne.
+
+**Czy Aspose.Slides jest kompatybilny z innymi językami programowania?**  
+Tak, jest dostępny dla języków .NET, C++, PHP, Python i innych.
 
 ## Zasoby
 

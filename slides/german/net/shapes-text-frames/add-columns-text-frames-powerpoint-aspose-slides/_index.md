@@ -109,16 +109,22 @@ Dieser Leitfaden vermittelt Ihnen das Wissen, wie Sie Ihre PowerPoint-Präsentat
 **Nächste Schritte:**
 Versuchen Sie, diese Schritte umzusetzen und mit verschiedenen Konfigurationen zu experimentieren. Vergessen Sie nicht, die umfangreiche Dokumentation auf der Aspose-Website für erweiterte Funktionen zu erkunden!
 ## FAQ-Bereich
-1. **Welche Probleme treten häufig beim Hinzufügen von Spalten auf?**
-   - Stellen Sie sicher, dass auf Ihr Textrahmenformat richtig zugegriffen wird, bevor Sie Spalteneigenschaften festlegen.
-2. **Kann ich die Spaltenbreite manuell ändern?**
-   - Derzeit verwaltet Aspose.Slides die Spaltenbreiten automatisch basierend auf dem Inhalt.
-3. **Ist es möglich, pro Spalte unterschiedliche Schriftarten anzuwenden?**
-   - Die Textformatierung kann innerhalb einer Form einheitlich angewendet werden; die Formatierung einzelner Spalten wird nicht unterstützt.
-4. **Wie gehe ich mit großen Textmengen in Spalten um?**
-   - Stellen Sie sicher, dass der Container die richtige Größe hat, oder unterteilen Sie den Text in kleinere Abschnitte.
-5. **Kann ich vorhandene PowerPoint-Dateien konvertieren, um diese Funktionen einzuschließen?**
-   - Ja, laden Sie Ihre Datei und wenden Sie die Spalteneinstellungen wie gezeigt an.
+
+**Welche Probleme treten häufig beim Hinzufügen von Spalten auf?**  
+Stellen Sie sicher, dass auf Ihr Textrahmenformat richtig zugegriffen wird, bevor Sie Spalteneigenschaften festlegen.
+
+**Kann ich die Spaltenbreite manuell ändern?**  
+Derzeit verwaltet Aspose.Slides die Spaltenbreiten automatisch basierend auf dem Inhalt.
+
+**Ist es möglich, pro Spalte unterschiedliche Schriftarten anzuwenden?**  
+Die Textformatierung kann innerhalb einer Form einheitlich angewendet werden; die Formatierung einzelner Spalten wird nicht unterstützt.
+
+**Wie gehe ich mit großen Textmengen in Spalten um?**  
+Stellen Sie sicher, dass der Container die richtige Größe hat, oder unterteilen Sie den Text in kleinere Abschnitte.
+
+**Kann ich vorhandene PowerPoint-Dateien konvertieren, um diese Funktionen einzuschließen?**  
+Ja, laden Sie Ihre Datei und wenden Sie die Spalteneinstellungen wie gezeigt an.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)
 - [Laden Sie Aspose.Slides für .NET herunter](https://releases.aspose.com/slides/net/)

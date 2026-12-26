@@ -108,16 +108,22 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 現在您已經了解如何使用 Aspose.Slides for Python 將 PowerPoint 投影片匯出為 SVG 檔案。此功能可增強您在不同平台上以可擴展格式共享和呈現資訊的方式。嘗試在您的專案中實施此解決方案或探索 Aspose.Slides 的其他功能以進一步利用其功能。
 準備好進一步提升你的技能了嗎？深入了解其他文件、嘗試更高級的功能或尋求支持 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個功能豐富的庫，允許開發人員以程式設計方式操作 PowerPoint 文件。
-2. **我可以一次匯出多張投影片嗎？**
-   - 是的，迭代 `pres.slides` 並致電 `save_slide_as_svg()` 每張幻燈片。
-3. **Aspose.Slides 支援哪些檔案格式？**
-   - 它支援多種簡報格式，包括PPTX、PDF、PNG、JPEG等。
-4. **我需要購買生產使用許可證嗎？**
-   - 是的，評估後需要購買許可證才能獲得不受限制的完整功能。
-5. **如何有效率地處理大型簡報？**
-   - 分批處理投影片並透過及時關閉文件來確保適當的資源管理。
+
+**什麼是 Aspose.Slides？**  
+一個功能豐富的庫，允許開發人員以程式設計方式操作 PowerPoint 文件。
+
+**我可以一次匯出多張投影片嗎？**  
+是的，迭代 `pres.slides` 並致電 `save_slide_as_svg()` 每張幻燈片。
+
+**Aspose.Slides 支援哪些檔案格式？**  
+它支援多種簡報格式，包括PPTX、PDF、PNG、JPEG等。
+
+**我需要購買生產使用許可證嗎？**  
+是的，評估後需要購買許可證才能獲得不受限制的完整功能。
+
+**如何有效率地處理大型簡報？**  
+分批處理投影片並透過及時關閉文件來確保適當的資源管理。
+
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)
 - [下載 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

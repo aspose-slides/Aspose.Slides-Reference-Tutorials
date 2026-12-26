@@ -98,16 +98,22 @@ Anda telah mempelajari cara menambahkan diagram lingkaran ke slide presentasi An
 Untuk lebih jauh menjelajahi apa yang Aspose.Slides dapat lakukan untuk Anda, pertimbangkan untuk mempelajari dokumentasinya yang komprehensif atau bereksperimen dengan berbagai jenis dan konfigurasi bagan.
 **Langkah Berikutnya**: Cobalah menerapkan teknik-teknik ini dalam proyek presentasi Anda berikutnya. Kemungkinannya tidak terbatas dalam hal visualisasi data!
 ## Bagian FAQ
-1. **Bagaimana cara menyesuaikan warna diagram lingkaran?**
-   - Menggunakan `chart.chart_data.categories` untuk menetapkan rentang warna tertentu untuk setiap segmen.
-2. **Bisakah saya mengekspor presentasi ke format berbeda menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menyimpan presentasi dalam berbagai format termasuk PDF, PNG, dan lainnya.
-3. **Apa yang harus saya lakukan jika sumber data bagan saya sering berubah?**
-   - Tautkan bagan langsung ke sumber data dinamis seperti berkas Excel atau basis data untuk pembaruan waktu nyata.
-4. **Bagaimana Aspose.Slides menangani kumpulan data besar?**
-   - Optimalkan dengan memproses data secara batch dan menggunakan teknik manajemen memori yang efisien.
-5. **Apakah mungkin untuk menambahkan beberapa grafik pada satu slide?**
-   - Ya, Anda dapat membuat dan memposisikan bagan sebanyak yang diperlukan pada satu slide.
+
+**Bagaimana cara menyesuaikan warna diagram lingkaran?**  
+Menggunakan `chart.chart_data.categories` untuk menetapkan rentang warna tertentu untuk setiap segmen.
+
+**Bisakah saya mengekspor presentasi ke format berbeda menggunakan Aspose.Slides?**  
+Ya, Anda dapat menyimpan presentasi dalam berbagai format termasuk PDF, PNG, dan lainnya.
+
+**Apa yang harus saya lakukan jika sumber data bagan saya sering berubah?**  
+Tautkan bagan langsung ke sumber data dinamis seperti berkas Excel atau basis data untuk pembaruan waktu nyata.
+
+**Bagaimana Aspose.Slides menangani kumpulan data besar?**  
+Optimalkan dengan memproses data secara batch dan menggunakan teknik manajemen memori yang efisien.
+
+**Apakah mungkin untuk menambahkan beberapa grafik pada satu slide?**  
+Ya, Anda dapat membuat dan memposisikan bagan sebanyak yang diperlukan pada satu slide.
+
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Unduhan Aspose.Slides](https://releases.aspose.com/slides/python-net/)

@@ -140,16 +140,20 @@ Bạn đã học cách chuyển đổi các đoạn văn toán học thành LaTe
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí nhưng có một số hạn chế.
-2. **Những dạng toán nào có thể chuyển đổi sang LaTeX?**
-   - Bất kỳ biểu thức nào có thể biểu diễn bằng cú pháp LaTeX.
-3. **Tôi phải xử lý các bài thuyết trình lớn có nhiều phương trình như thế nào?**
-   - Tối ưu hóa hiệu suất bằng cách quản lý tài nguyên và sắp xếp các đối tượng hợp lý.
-4. **Có hỗ trợ cho các ngôn ngữ lập trình khác không?**
-   - Aspose.Slides chủ yếu khả dụng cho .NET, nhưng cũng có các thư viện tương tự cho Java và các nền tảng khác.
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn ở đâu?**
-   - Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí nhưng có một số hạn chế.
+
+**Những dạng toán nào có thể chuyển đổi sang LaTeX?**  
+Bất kỳ biểu thức nào có thể biểu diễn bằng cú pháp LaTeX.
+
+**Tôi phải xử lý các bài thuyết trình lớn có nhiều phương trình như thế nào?**  
+Tối ưu hóa hiệu suất bằng cách quản lý tài nguyên và sắp xếp các đối tượng hợp lý.
+
+**Có hỗ trợ cho các ngôn ngữ lập trình khác không?**  
+Aspose.Slides chủ yếu khả dụng cho .NET, nhưng cũng có các thư viện tương tự cho Java và các nền tảng khác.
+
+**Tôi có thể tìm thấy các tính năng nâng cao hơn ở đâu?**  
+Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

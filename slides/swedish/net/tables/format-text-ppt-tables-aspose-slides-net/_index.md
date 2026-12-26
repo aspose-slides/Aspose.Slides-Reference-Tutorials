@@ -131,16 +131,21 @@ I den här handledningen har vi gått igenom hur man formaterar text i tabellkol
 För att utforska Aspose.Slides funktioner ytterligare, överväg att fördjupa dig i mer avancerade funktioner som animationseffekter eller diagrammanipulation. Börja implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd NuGet-pakethanteraren eller CLI för att lägga till den i ditt projekt.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, med begränsningar. Skaffa en tillfällig licens för full funktionalitet under utvecklingstiden.
-3. **Vilka är några vanliga problem när man formaterar text i tabeller?**
-   - Se till att tabellen finns och är korrekt indexerad; kontrollera parametervärdena för syntaxfel.
-4. **Finns det stöd för flerspråkiga presentationer?**
-   - Absolut. Aspose.Slides stöder olika språk, inklusive vertikala textformat.
-5. **Hur sparar jag ändringar i en presentationsfil?**
-   - Använda `SaveFormat.Pptx` med den `Save()` metod på din `Presentation` objekt.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd NuGet-pakethanteraren eller CLI för att lägga till den i ditt projekt.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, med begränsningar. Skaffa en tillfällig licens för full funktionalitet under utvecklingstiden.
+
+**Vilka är några vanliga problem när man formaterar text i tabeller?**  
+Se till att tabellen finns och är korrekt indexerad; kontrollera parametervärdena för syntaxfel.
+
+**Finns det stöd för flerspråkiga presentationer?**  
+Absolut. Aspose.Slides stöder olika språk, inklusive vertikala textformat.
+
+**Hur sparar jag ändringar i en presentationsfil?**  
+Använda `SaveFormat.Pptx` med den `Save()` metod på din `Presentation` objekt.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/net/)

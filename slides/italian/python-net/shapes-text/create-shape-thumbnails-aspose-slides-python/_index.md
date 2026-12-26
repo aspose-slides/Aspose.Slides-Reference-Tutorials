@@ -138,16 +138,20 @@ Pronti a creare le vostre miniature di forme? Provate a implementare questa solu
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una licenza temporanea o una versione di prova disponibile sul loro [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagina.
-2. **Come gestire le presentazioni con più diapositive?**
-   - Passare attraverso `presentation.slides` e applicare la stessa logica a ogni diapositiva, a seconda delle necessità.
-3. **È possibile estrarre immagini da altri formati di file?**
-   - Aspose.Slides supporta vari formati, tra cui PPT, PPTX e ODP. Adatta il file di input di conseguenza.
-4. **Cosa succede se la mia forma non contiene un'immagine?**
-   - Assicurati che la forma di destinazione sia compatibile con l'estrazione dell'immagine oppure modifica il codice per gestire correttamente tali casi.
-5. **Posso integrare Aspose.Slides in un'applicazione web?**
-   - Assolutamente sì! Aspose.Slides può essere integrato nelle applicazioni web per l'elaborazione e il rendering di presentazioni dinamiche.
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una licenza temporanea o una versione di prova disponibile sul loro [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagina.
+
+**Come gestire le presentazioni con più diapositive?**  
+Passare attraverso `presentation.slides` e applicare la stessa logica a ogni diapositiva, a seconda delle necessità.
+
+**È possibile estrarre immagini da altri formati di file?**  
+Aspose.Slides supporta vari formati, tra cui PPT, PPTX e ODP. Adatta il file di input di conseguenza.
+
+**Cosa succede se la mia forma non contiene un'immagine?**  
+Assicurati che la forma di destinazione sia compatibile con l'estrazione dell'immagine oppure modifica il codice per gestire correttamente tali casi.
+
+**Posso integrare Aspose.Slides in un'applicazione web?**  
+Assolutamente sì! Aspose.Slides può essere integrato nelle applicazioni web per l'elaborazione e il rendering di presentazioni dinamiche.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

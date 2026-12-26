@@ -131,20 +131,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie diese Fu
 
 ## FAQ-Bereich
 
-1. **Was ist SVG und warum wird es bei Präsentationen verwendet?**
-   - SVG steht für Scalable Vector Graphics und ist aufgrund seiner Skalierbarkeit ohne Qualitätsverlust ideal für hochwertige Webgrafiken.
+**Was ist SVG und warum wird es bei Präsentationen verwendet?**  
+SVG steht für Scalable Vector Graphics und ist aufgrund seiner Skalierbarkeit ohne Qualitätsverlust ideal für hochwertige Webgrafiken.
 
-2. **Wie kann ich mehrere Folien gleichzeitig rendern?**
-   - Verwenden Sie Schleifen, um über jede Folie Ihrer Präsentation zu iterieren und dabei die gleichen `SVGOptions`.
+**Wie kann ich mehrere Folien gleichzeitig rendern?**  
+Verwenden Sie Schleifen, um über jede Folie Ihrer Präsentation zu iterieren und dabei die gleichen `SVGOptions`.
 
-3. **Kann ich während der SVG-Konvertierung andere Formeigenschaften ändern?**
-   - Aspose.Slides bietet umfangreiche Optionen zum Anpassen von Formen, die über die Rahmengröße und Drehung hinausgehen.
+**Kann ich während der SVG-Konvertierung andere Formeigenschaften ändern?**  
+Aspose.Slides bietet umfangreiche Optionen zum Anpassen von Formen, die über die Rahmengröße und Drehung hinausgehen.
 
-4. **Welche Probleme treten häufig beim Rendern von SVGs mit Aspose.Slides auf?**
-   - Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Formtypen. Stellen Sie sicher, dass Ihr Code diese problemlos verarbeitet.
+**Welche Probleme treten häufig beim Rendern von SVGs mit Aspose.Slides auf?**  
+Häufige Probleme sind falsche Dateipfade oder nicht unterstützte Formtypen. Stellen Sie sicher, dass Ihr Code diese problemlos verarbeitet.
 
-5. **Wie kann ich die Leistung bei der Arbeit mit großen Präsentationen optimieren?**
-   - Optimieren Sie die Verarbeitung von Folien in Stapeln und sorgen Sie durch die ordnungsgemäße Entsorgung von Objekten für eine effiziente Speicherverwaltung.
+**Wie kann ich die Leistung bei der Arbeit mit großen Präsentationen optimieren?**  
+Optimieren Sie die Verarbeitung von Folien in Stapeln und sorgen Sie durch die ordnungsgemäße Entsorgung von Objekten für eine effiziente Speicherverwaltung.
 
 ## Ressourcen
 

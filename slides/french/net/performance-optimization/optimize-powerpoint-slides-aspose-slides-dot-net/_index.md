@@ -146,16 +146,21 @@ En suivant ce guide, vous avez appris à optimiser vos diapositives PowerPoint a
 Essayez de mettre en œuvre ces techniques dans votre prochain projet pour voir la différence !
 
 ## Section FAQ
-1. **Que faire si mes diapositives semblent toujours encombrées après le redimensionnement ?**
-   - Envisagez de simplifier le contenu des diapositives ou d’utiliser des diapositives supplémentaires pour plus de clarté.
-2. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour diverses plates-formes, notamment Java et Python.
-3. **Comment gérer différents rapports hauteur/largeur lors de la définition des tailles de diapositives ?**
-   - Utilisez le `SlideSizeScaleType` options pour ajuster la mise à l'échelle du contenu en conséquence.
-4. **Existe-t-il une limite au nombre de diapositives que je peux traiter avec Aspose.Slides ?**
-   - Bien que techniquement limité par les ressources système, Aspose.Slides est conçu pour gérer efficacement les grandes présentations.
-5. **Puis-je traiter par lots plusieurs présentations à la fois ?**
-   - Oui, implémentez des boucles ou des techniques de traitement parallèle pour gérer plusieurs fichiers.
+
+**Que faire si mes diapositives semblent toujours encombrées après le redimensionnement ?**  
+Envisagez de simplifier le contenu des diapositives ou d’utiliser des diapositives supplémentaires pour plus de clarté.
+
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour diverses plates-formes, notamment Java et Python.
+
+**Comment gérer différents rapports hauteur/largeur lors de la définition des tailles de diapositives ?**  
+Utilisez le `SlideSizeScaleType` options pour ajuster la mise à l'échelle du contenu en conséquence.
+
+**Existe-t-il une limite au nombre de diapositives que je peux traiter avec Aspose.Slides ?**  
+Bien que techniquement limité par les ressources système, Aspose.Slides est conçu pour gérer efficacement les grandes présentations.
+
+**Puis-je traiter par lots plusieurs présentations à la fois ?**  
+Oui, implémentez des boucles ou des techniques de traitement parallèle pour gérer plusieurs fichiers.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

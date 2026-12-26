@@ -119,20 +119,20 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 
 ## FAQ 섹션
 
-1. **삭제한 후에도 PowerPoint 파일이 여전히 쓰기 보호 상태로 표시되면 어떻게 해야 하나요?**
-   - 유효한 라이센스가 있는지 확인하고 추가적인 보호 계층이 적용되지 않았는지 확인하세요.
-   
-2. **여러 플랫폼에서 Python용 Aspose.Slides를 사용할 수 있나요?**
-   - 네, Windows, macOS, Linux와 크로스 플랫폼 호환이 가능합니다.
+**삭제한 후에도 PowerPoint 파일이 여전히 쓰기 보호 상태로 표시되면 어떻게 해야 하나요?**  
+유효한 라이센스가 있는지 확인하고 추가적인 보호 계층이 적용되지 않았는지 확인하세요.
 
-3. **성능 문제 없이 대규모 프레젠테이션을 처리하려면 어떻게 해야 하나요?**
-   - 코드를 최적화하고 작업을 더 작은 단위로 나누는 것을 고려하세요.
+**여러 플랫폼에서 Python용 Aspose.Slides를 사용할 수 있나요?**  
+네, Windows, macOS, Linux와 크로스 플랫폼 호환이 가능합니다.
 
-4. **Aspose.Slides Python 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 샘플을 확인하세요.
+**성능 문제 없이 대규모 프레젠테이션을 처리하려면 어떻게 해야 하나요?**  
+코드를 최적화하고 작업을 더 작은 단위로 나누는 것을 고려하세요.
 
-5. **설치 중에 오류가 발생하면 어떻게 해야 하나요?**
-   - Python 버전 호환성을 확인하고 모든 종속성이 올바르게 설치되었는지 확인하세요.
+**Aspose.Slides Python 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 샘플을 확인하세요.
+
+**설치 중에 오류가 발생하면 어떻게 해야 하나요?**  
+Python 버전 호환성을 확인하고 모든 종속성이 올바르게 설치되었는지 확인하세요.
 
 ## 자원
 

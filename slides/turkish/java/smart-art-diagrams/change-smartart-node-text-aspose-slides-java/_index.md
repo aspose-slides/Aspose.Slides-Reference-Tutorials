@@ -147,16 +147,20 @@ Sunum düzenlemelerinizi otomatikleştirmeye başlamaya hazır mısınız? Bu ç
 
 ## SSS Bölümü
 
-1. **Birden fazla slayttaki düğümlerdeki metni aynı anda değiştirebilir miyim?**
-   - Evet, gerektiği gibi değişiklikleri uygulamak için her slaydın şekillerini yineleyin.
-2. **Farklı SmartArt düzenlerini nasıl işlerim?**
-   - Uygun olanı kullanın `SmartArtLayoutType` SmartArt grafiğinizi eklerken.
-3. **Sunumum şifreyle korunuyorsa ne olur?**
-   - Sunumu değiştirmek için doğru parolaya veya izinlere sahip olduğunuzdan emin olun.
-4. **Aspose.Slides kullanarak diğer öğelerdeki metni değiştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Slides ile metin kutularını, grafikleri ve daha fazlasını düzenleyebilirsiniz.
-5. **Sunum nesnemi elden çıkarmayı unutursam ne olur?**
-   - Bunları bertaraf etmemek bellek sızıntılarına yol açabilir, bu nedenle kaynakların her zaman serbest bırakıldığından emin olun.
+**Birden fazla slayttaki düğümlerdeki metni aynı anda değiştirebilir miyim?**  
+Evet, gerektiği gibi değişiklikleri uygulamak için her slaydın şekillerini yineleyin.
+
+**Farklı SmartArt düzenlerini nasıl işlerim?**  
+Uygun olanı kullanın `SmartArtLayoutType` SmartArt grafiğinizi eklerken.
+
+**Sunumum şifreyle korunuyorsa ne olur?**  
+Sunumu değiştirmek için doğru parolaya veya izinlere sahip olduğunuzdan emin olun.
+
+**Aspose.Slides kullanarak diğer öğelerdeki metni değiştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Slides ile metin kutularını, grafikleri ve daha fazlasını düzenleyebilirsiniz.
+
+**Sunum nesnemi elden çıkarmayı unutursam ne olur?**  
+Bunları bertaraf etmemek bellek sızıntılarına yol açabilir, bu nedenle kaynakların her zaman serbest bırakıldığından emin olun.
 
 ## Kaynaklar
 

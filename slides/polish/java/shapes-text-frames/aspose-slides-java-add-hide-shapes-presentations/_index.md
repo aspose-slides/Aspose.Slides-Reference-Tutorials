@@ -164,16 +164,21 @@ Teraz nauczyłeś się, jak programowo dodawać i ukrywać kształty, używając
 Spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Biblioteka umożliwiająca programistom Java tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
-2. **Jak dodać niestandardowe kształty do slajdów?**
-   - Użyj `addAutoShape` metoda z różnymi `ShapeType` wyliczenia umożliwiające dodanie różnych kształtów.
-3. **Czy mogę dynamicznie ukrywać kształty zależnie od warunków?**
-   - Tak, korzystając z tekstu alternatywnego i sprawdzając go pod kątem określonych warunków w kodzie.
-4. **Jakie są najczęstsze problemy występujące przy zapisywaniu prezentacji?**
-   - Upewnij się, że katalog wyjściowy jest poprawnie określony i możliwy do zapisu.
-5. **Jak mogę zarządzać wydajnością podczas dużych prezentacji?**
-   - Zoptymalizuj renderowanie kształtów i efektywnie zarządzaj pamięcią, aby zachować płynną wydajność.
+
+**Czym jest Aspose.Slides dla Java?**  
+Biblioteka umożliwiająca programistom Java tworzenie, modyfikowanie i konwertowanie prezentacji PowerPoint.
+
+**Jak dodać niestandardowe kształty do slajdów?**  
+Użyj `addAutoShape` metoda z różnymi `ShapeType` wyliczenia umożliwiające dodanie różnych kształtów.
+
+**Czy mogę dynamicznie ukrywać kształty zależnie od warunków?**  
+Tak, korzystając z tekstu alternatywnego i sprawdzając go pod kątem określonych warunków w kodzie.
+
+**Jakie są najczęstsze problemy występujące przy zapisywaniu prezentacji?**  
+Upewnij się, że katalog wyjściowy jest poprawnie określony i możliwy do zapisu.
+
+**Jak mogę zarządzać wydajnością podczas dużych prezentacji?**  
+Zoptymalizuj renderowanie kształtów i efektywnie zarządzaj pamięcią, aby zachować płynną wydajność.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

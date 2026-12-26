@@ -118,16 +118,22 @@ Saat menangani file PowerPoint berukuran besar, perhatikan hal berikut:
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengakses dan memanipulasi bentuk SmartArt dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Kemampuan ini membuka banyak kemungkinan untuk mengotomatiskan dan menyempurnakan konten presentasi Anda secara terprogram.
 Langkah selanjutnya dapat mencakup penjelajahan lebih banyak fitur yang ditawarkan oleh Aspose.Slides atau mengintegrasikan fungsi-fungsi ini ke dalam proyek yang lebih besar.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint dalam aplikasi Java.
-2. **Bagaimana cara menangani lisensi dengan Aspose.Slides?**
-   - Mulailah dengan uji coba gratis atau ajukan lisensi sementara jika diperlukan.
-3. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-   - Ya, ini mendukung banyak bahasa termasuk .NET dan C++.
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Slides?**
-   - Diperlukan Java Development Kit (JDK) 16 atau lebih tinggi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan menjelajahi berbagai tutorial dan panduan.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint dalam aplikasi Java.
+
+**Bagaimana cara menangani lisensi dengan Aspose.Slides?**  
+Mulailah dengan uji coba gratis atau ajukan lisensi sementara jika diperlukan.
+
+**Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, ini mendukung banyak bahasa termasuk .NET dan C++.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides?**  
+Diperlukan Java Development Kit (JDK) 16 atau lebih tinggi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) dan menjelajahi berbagai tutorial dan panduan.
+
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/slides/java/
 - **Unduh:** https://releases.aspose.com/slides/java/

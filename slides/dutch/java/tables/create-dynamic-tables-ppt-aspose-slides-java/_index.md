@@ -199,20 +199,20 @@ In deze tutorial heb je geleerd hoe je tabellen in PowerPoint kunt maken en opma
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - Voeg de afhankelijkheid toe via Maven of Gradle, of download rechtstreeks vanaf de releasepagina van Aspose.
+**Hoe installeer ik Aspose.Slides voor Java?**  
+Voeg de afhankelijkheid toe via Maven of Gradle, of download rechtstreeks vanaf de releasepagina van Aspose.
 
-2. **Kan ik meer dan twee aangrenzende cellen samenvoegen?**
-   - Ja, u kunt een reeks rijen en kolommen opgeven die u wilt samenvoegen met behulp van `mergeCells()` methode.
+**Kan ik meer dan twee aangrenzende cellen samenvoegen?**  
+Ja, u kunt een reeks rijen en kolommen opgeven die u wilt samenvoegen met behulp van `mergeCells()` methode.
 
-3. **Wat moet ik doen als mijn presentatiebestand niet goed wordt opgeslagen?**
-   - Controleer of het uitvoerpad correct is en of uw toepassing schrijfrechten heeft voor die map.
+**Wat moet ik doen als mijn presentatiebestand niet goed wordt opgeslagen?**  
+Controleer of het uitvoerpad correct is en of uw toepassing schrijfrechten heeft voor die map.
 
-4. **Welk effect heeft celsplitsing op samengevoegde cellen?**
-   - Wanneer u een samengevoegde cel splitst, wordt deze opgedeeld in kleinere eenheden, die u naar wens kunt aanpassen.
+**Welk effect heeft celsplitsing op samengevoegde cellen?**  
+Wanneer u een samengevoegde cel splitst, wordt deze opgedeeld in kleinere eenheden, die u naar wens kunt aanpassen.
 
-5. **Is Aspose.Slides Java gratis te gebruiken?**
-   - U kunt beginnen met een proefversie. Wilt u de software echter na de evaluatieperiode blijven gebruiken, dan moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+**Is Aspose.Slides Java gratis te gebruiken?**  
+U kunt beginnen met een proefversie. Wilt u de software echter na de evaluatieperiode blijven gebruiken, dan moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
 
 ## Bronnen
 - [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

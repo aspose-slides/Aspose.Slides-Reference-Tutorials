@@ -139,16 +139,21 @@ You've now mastered importing PDFs with tables into PowerPoint using Aspose.Slid
 **Next Steps**: Experiment with different PDF files and explore other Aspose.Slides capabilities to discover more ways to enhance your productivity!
 
 ## FAQ Section
-1. **Can I import non-table data from a PDF?**
-   - Yes, `AddFromPdf` imports all content, but table detection specifically targets tables for conversion.
-2. **What file formats does Aspose.Slides support besides PPTX and PDF?**
-   - It supports numerous formats including DOCX, XLSX, and more. Check the [documentation](https://reference.aspose.com/slides/net/) for details.
-3. **How do I handle large PDFs efficiently?**
-   - Split into smaller documents if possible, or optimize resource usage by managing memory allocation.
-4. **Can this feature be integrated with other systems?**
-   - Yes, Aspose.Slides supports various platforms and can integrate with your existing systems via APIs.
-5. **Is there a limit to the number of tables I can import?**
-   - No explicit limit exists; however, performance may vary based on system resources and file complexity.
+
+**Can I import non-table data from a PDF?**  
+Yes, `AddFromPdf` imports all content, but table detection specifically targets tables for conversion.
+
+**What file formats does Aspose.Slides support besides PPTX and PDF?**  
+It supports numerous formats including DOCX, XLSX, and more. Check the [documentation](https://reference.aspose.com/slides/net/) for details.
+
+**How do I handle large PDFs efficiently?**  
+Split into smaller documents if possible, or optimize resource usage by managing memory allocation.
+
+**Can this feature be integrated with other systems?**  
+Yes, Aspose.Slides supports various platforms and can integrate with your existing systems via APIs.
+
+**Is there a limit to the number of tables I can import?**  
+No explicit limit exists; however, performance may vary based on system resources and file complexity.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

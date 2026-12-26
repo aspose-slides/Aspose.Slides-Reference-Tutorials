@@ -137,20 +137,20 @@ with open(output_directory + "export_shape_to_svg_out.svg", "wb") as stream:
 
 ## 常見問題部分
 
-1. **什麼是 SVG？**
-   - SVG 代表可縮放向量圖形，這是一種網路友善格式，允許影像縮放而不會損失品質。
+**什麼是 SVG？**  
+SVG 代表可縮放向量圖形，這是一種網路友善格式，允許影像縮放而不會損失品質。
 
-2. **我可以一次匯出多個形狀嗎？**
-   - 雖然本教學重點介紹匯出單一形狀，但您可以遍歷所有形狀並重複此過程。
+**我可以一次匯出多個形狀嗎？**  
+雖然本教學重點介紹匯出單一形狀，但您可以遍歷所有形狀並重複此過程。
 
-3. **Aspose.Slides 可以免費使用嗎？**
-   - 試用版可供評估，並可選擇購買擴充功能授權。
+**Aspose.Slides 可以免費使用嗎？**  
+試用版可供評估，並可選擇購買擴充功能授權。
 
-4. **如何有效率地處理大型簡報？**
-   - 考慮批次處理投影片或在程式碼中採用高效的記憶體管理實務。
+**如何有效率地處理大型簡報？**  
+考慮批次處理投影片或在程式碼中採用高效的記憶體管理實務。
 
-5. **我可以在 Linux 上使用 Aspose.Slides 嗎？**
-   - 是的，Aspose.Slides 與在 Linux 上運行的 Python 環境相容。
+**我可以在 Linux 上使用 Aspose.Slides 嗎？**  
+是的，Aspose.Slides 與在 Linux 上運行的 Python 環境相容。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

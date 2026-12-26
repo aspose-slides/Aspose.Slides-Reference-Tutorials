@@ -133,16 +133,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menamb
 **Langkah Berikutnya**:Coba terapkan solusi ini di salah satu proyek Anda dan jelajahi opsi penyesuaian lebih lanjut yang tersedia dalam Aspose.Slides.
 
 ## Bagian FAQ
-1. **Bisakah saya menambahkan lebih dari dua kolom?**
-   - Ya, sesuaikan `column_count` ke nomor yang diinginkan.
-2. **Bagaimana jika teks saya tidak pas?**
-   - Ubah ukuran bentuk atau kurangi ukuran font agar lebih pas.
-3. **Apakah saya memerlukan lisensi untuk semua fitur?**
-   - Meskipun beberapa fitur tersedia dalam mode uji coba, lisensi penuh direkomendasikan untuk penggunaan produksi.
-4. **Bisakah saya mengintegrasikan ini dengan pustaka Python lainnya?**
-   - Tentu saja! Aspose.Slides berfungsi dengan baik bersama pustaka pemrosesan data dan presentasi lainnya.
-5. **Apakah ada dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi lengkapnya untuk bantuan.
+
+**Bisakah saya menambahkan lebih dari dua kolom?**  
+Ya, sesuaikan `column_count` ke nomor yang diinginkan.
+
+**Bagaimana jika teks saya tidak pas?**  
+Ubah ukuran bentuk atau kurangi ukuran font agar lebih pas.
+
+**Apakah saya memerlukan lisensi untuk semua fitur?**  
+Meskipun beberapa fitur tersedia dalam mode uji coba, lisensi penuh direkomendasikan untuk penggunaan produksi.
+
+**Bisakah saya mengintegrasikan ini dengan pustaka Python lainnya?**  
+Tentu saja! Aspose.Slides berfungsi dengan baik bersama pustaka pemrosesan data dan presentasi lainnya.
+
+**Apakah ada dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) atau lihat dokumentasi lengkapnya untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/python-net/)

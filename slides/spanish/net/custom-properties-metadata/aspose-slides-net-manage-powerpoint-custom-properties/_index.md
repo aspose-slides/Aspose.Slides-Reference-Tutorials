@@ -144,16 +144,21 @@ Explore más funciones de Aspose.Slides profundizando en su documentación compl
 ¡Pruebe implementar estas técnicas en su próximo proyecto y vea cómo agilizan su flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una propiedad personalizada en PowerPoint?**
-   - Las propiedades personalizadas son pares clave-valor que almacenan metadatos adicionales sobre la presentación.
-2. **¿Se puede utilizar Aspose.Slides para presentaciones grandes?**
-   - Sí, pero tenga en cuenta los consejos de rendimiento para optimizar el uso de recursos.
-3. **¿Es posible agregar nuevas propiedades personalizadas?**
-   - ¡Por supuesto! Puedes crear y configurar nuevas propiedades personalizadas usando `documentProperties.AddCustomPropertyValue`.
-4. **¿Cómo manejo los errores durante la modificación de la propiedad?**
-   - Implemente bloques try-catch para administrar excepciones como problemas de acceso a archivos u operaciones no válidas.
-5. **¿Puede Aspose.Slides integrarse con otras bibliotecas .NET?**
-   - Sí, está diseñado para una integración perfecta dentro del ecosistema .NET.
+
+**¿Qué es una propiedad personalizada en PowerPoint?**  
+Las propiedades personalizadas son pares clave-valor que almacenan metadatos adicionales sobre la presentación.
+
+**¿Se puede utilizar Aspose.Slides para presentaciones grandes?**  
+Sí, pero tenga en cuenta los consejos de rendimiento para optimizar el uso de recursos.
+
+**¿Es posible agregar nuevas propiedades personalizadas?**  
+¡Por supuesto! Puedes crear y configurar nuevas propiedades personalizadas usando `documentProperties.AddCustomPropertyValue`.
+
+**¿Cómo manejo los errores durante la modificación de la propiedad?**  
+Implemente bloques try-catch para administrar excepciones como problemas de acceso a archivos u operaciones no válidas.
+
+**¿Puede Aspose.Slides integrarse con otras bibliotecas .NET?**  
+Sí, está diseñado para una integración perfecta dentro del ecosistema .NET.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

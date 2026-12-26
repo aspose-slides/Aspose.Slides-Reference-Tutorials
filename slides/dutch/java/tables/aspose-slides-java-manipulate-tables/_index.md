@@ -184,16 +184,21 @@ In deze tutorial heb je geleerd hoe je gebruik kunt maken van **Aspose.Slides vo
 Klaar om aan de slag te gaan? Probeer deze oplossingen eens in uw volgende project!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode en een tijdelijke licentie aanvragen voor uitgebreide evaluatie.
-2. **Hoe voeg ik meer dia's toe aan mijn presentatie?**
-   - Gebruik `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` om nieuwe dia's toe te voegen.
-3. **Wat als de tabelafmetingen onjuist zijn nadat ik ze heb toegevoegd?**
-   - Controleer de kolombreedtes en rijhoogtes en pas ze indien nodig aan.
-4. **Zit er een limiet aan het aantal tabellen dat ik kan toevoegen?**
-   - Er is geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
-5. **Hoe ga ik om met uitzonderingen in Aspose.Slides?**
-   - Gebruik try-catch-blokken om mogelijke uitzonderingen tijdens presentatiemanipulatie te beheren.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode en een tijdelijke licentie aanvragen voor uitgebreide evaluatie.
+
+**Hoe voeg ik meer dia's toe aan mijn presentatie?**  
+Gebruik `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` om nieuwe dia's toe te voegen.
+
+**Wat als de tabelafmetingen onjuist zijn nadat ik ze heb toegevoegd?**  
+Controleer de kolombreedtes en rijhoogtes en pas ze indien nodig aan.
+
+**Zit er een limiet aan het aantal tabellen dat ik kan toevoegen?**  
+Er is geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+
+**Hoe ga ik om met uitzonderingen in Aspose.Slides?**  
+Gebruik try-catch-blokken om mogelijke uitzonderingen tijdens presentatiemanipulatie te beheren.
 
 ## Bronnen
 - [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

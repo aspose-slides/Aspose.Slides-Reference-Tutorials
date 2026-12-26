@@ -140,16 +140,21 @@ Você aprendeu a criar e personalizar gráficos de colunas agrupadas usando o As
 Pronto para colocar suas habilidades em prática? Experimente implementar essas técnicas no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` no seu terminal.
-2. **Posso personalizar ainda mais as cores e formas do gráfico?**
-   - Sim, explore propriedades adicionais no [Documentação da API](https://reference.aspose.com/slides/python-net/).
-3. **Quais são alguns problemas comuns ao definir posições de rótulos de dados?**
-   - Certifique-se de que os rótulos não estejam sobrepostos; ajuste `position` configurações para maior clareza.
-4. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Use filtragem de dados e processamento em blocos para gerenciar recursos de forma eficaz.
-5. **Onde posso encontrar mais tipos de gráficos para experimentar?**
-   - Consulte o [Guia de gráficos Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` no seu terminal.
+
+**Posso personalizar ainda mais as cores e formas do gráfico?**  
+Sim, explore propriedades adicionais no [Documentação da API](https://reference.aspose.com/slides/python-net/).
+
+**Quais são alguns problemas comuns ao definir posições de rótulos de dados?**  
+Certifique-se de que os rótulos não estejam sobrepostos; ajuste `position` configurações para maior clareza.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Use filtragem de dados e processamento em blocos para gerenciar recursos de forma eficaz.
+
+**Onde posso encontrar mais tipos de gráficos para experimentar?**  
+Consulte o [Guia de gráficos Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API estão disponíveis em [Documentação do Aspose Slides](https://reference.aspose.com/slides/python-net/).

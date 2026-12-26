@@ -176,20 +176,20 @@ Congratulations on mastering the art of adding and formatting picture frames in 
 
 ## FAQ Section (H2)
 
-1. **How do I change the border color of a picture frame?**
-   - Adjust `cf.line_format.fill_format.solid_fill_color.color` to any desired `drawing.Color`.
+**How do I change the border color of a picture frame?**  
+Adjust `cf.line_format.fill_format.solid_fill_color.color` to any desired `drawing.Color`.
 
-2. **Can I rotate images within the frames?**
-   - Yes, use the `cf.rotation` property to set your preferred angle.
+**Can I rotate images within the frames?**  
+Yes, use the `cf.rotation` property to set your preferred angle.
 
-3. **Is it possible to add multiple picture frames in one slide?**
-   - Absolutely! Repeat Steps 4 and 5 for each image you want to frame.
+**Is it possible to add multiple picture frames in one slide?**  
+Absolutely! Repeat Steps 4 and 5 for each image you want to frame.
 
-4. **What if my image doesn't fit the default dimensions?**
-   - Modify the width and height parameters when calling `add_picture_frame`.
+**What if my image doesn't fit the default dimensions?**  
+Modify the width and height parameters when calling `add_picture_frame`.
 
-5. **How do I troubleshoot errors with Aspose.Slides installation?**
-   - Check your Python version compatibility, ensure all dependencies are installed, and consult [Aspose Forums](https://forum.aspose.com/c/slides/11) for additional support.
+**How do I troubleshoot errors with Aspose.Slides installation?**  
+Check your Python version compatibility, ensure all dependencies are installed, and consult [Aspose Forums](https://forum.aspose.com/c/slides/11) for additional support.
 
 ## Resources
 - **Documentation**: Dive deeper into Aspose.Slides features at [Aspose Documentation](https://reference.aspose.com/slides/python-net/).

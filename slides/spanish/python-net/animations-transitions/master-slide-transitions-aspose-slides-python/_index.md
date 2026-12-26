@@ -175,20 +175,20 @@ Ya dominas el arte de añadir transiciones de diapositivas en presentaciones de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo elijo el tipo de transición de diapositiva correcto?**
-   - Considere el contexto de su presentación y seleccione una transición que complemente el estilo de su contenido.
+**¿Cómo elijo el tipo de transición de diapositiva correcto?**  
+Considere el contexto de su presentación y seleccione una transición que complemente el estilo de su contenido.
 
-2. **¿Puedo aplicar múltiples transiciones a una diapositiva?**
-   - Sí, puedes configurar múltiples transiciones para diferentes efectos dentro de una sola presentación.
+**¿Puedo aplicar múltiples transiciones a una diapositiva?**  
+Sí, puedes configurar múltiples transiciones para diferentes efectos dentro de una sola presentación.
 
-3. **¿Qué pasa si la ruta del archivo de mi presentación es incorrecta?**
-   - Asegúrese de que las rutas estén especificadas correctamente y que los archivos sean accesibles desde el directorio de trabajo de su script.
+**¿Qué pasa si la ruta del archivo de mi presentación es incorrecta?**  
+Asegúrese de que las rutas estén especificadas correctamente y que los archivos sean accesibles desde el directorio de trabajo de su script.
 
-4. **¿Cómo manejo presentaciones grandes con muchas diapositivas?**
-   - Utilice técnicas de procesamiento por lotes para administrar los recursos de manera eficiente cuando trabaje con archivos grandes.
+**¿Cómo manejo presentaciones grandes con muchas diapositivas?**  
+Utilice técnicas de procesamiento por lotes para administrar los recursos de manera eficiente cuando trabaje con archivos grandes.
 
-5. **¿Existen limitaciones en los tipos de transición en Aspose.Slides?**
-   - Aspose.Slides admite una amplia gama de transiciones, pero la compatibilidad puede variar según las versiones de PowerPoint.
+**¿Existen limitaciones en los tipos de transición en Aspose.Slides?**  
+Aspose.Slides admite una amplia gama de transiciones, pero la compatibilidad puede variar según las versiones de PowerPoint.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

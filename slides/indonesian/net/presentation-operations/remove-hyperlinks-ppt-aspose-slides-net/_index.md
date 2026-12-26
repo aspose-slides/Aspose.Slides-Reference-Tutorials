@@ -141,16 +141,20 @@ Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda dan lihat berapa ban
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?** 
-   Pustaka canggih yang memungkinkan pengembang mengelola presentasi PowerPoint secara terprogram.
-2. **Bisakah saya menghapus hyperlink tertentu saja?**
-   Ya, gunakan metode lain yang disediakan oleh `HyperlinkQueries` untuk menargetkan tautan tertentu.
-3. **Apakah ada batasan jumlah slide yang dapat ditangani Aspose.Slides?**
-   Meskipun tidak ada batasan yang jelas, kinerja dapat bervariasi pada presentasi yang sangat besar.
-4. **Bagaimana cara memulai manipulasi presentasi yang lebih kompleks?**
-   Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh terperinci.
-5. **Di mana saya dapat bertanya jika saya menemui masalah?**
-   Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan dari komunitas dan pengembang.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang mengelola presentasi PowerPoint secara terprogram.
+
+**Bisakah saya menghapus hyperlink tertentu saja?**  
+Ya, gunakan metode lain yang disediakan oleh `HyperlinkQueries` untuk menargetkan tautan tertentu.
+
+**Apakah ada batasan jumlah slide yang dapat ditangani Aspose.Slides?**  
+Meskipun tidak ada batasan yang jelas, kinerja dapat bervariasi pada presentasi yang sangat besar.
+
+**Bagaimana cara memulai manipulasi presentasi yang lebih kompleks?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan contoh terperinci.
+
+**Di mana saya dapat bertanya jika saya menemui masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan dari komunitas dan pengembang.
 
 ## Sumber daya
 

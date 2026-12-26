@@ -155,20 +155,20 @@ Készen állsz arra, hogy prezentációs készségeidet a következő szintre em
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni egy SmartArt-csomópont szövegének színét?**
-   - Használat `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` a szöveg színének beállításához.
+**Hogyan tudom megváltoztatni egy SmartArt-csomópont szövegének színét?**  
+Használat `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` a szöveg színének beállításához.
 
-2. **Milyen gyakori SmartArt-elrendezések érhetők el az Aspose.Slides for .NET programban?**
-   - A népszerű elrendezések közé tartozik a hierarchikus, a folyamat, a ciklus, a mátrix és a piramis.
+**Milyen gyakori SmartArt-elrendezések érhetők el az Aspose.Slides for .NET programban?**  
+A népszerű elrendezések közé tartozik a hierarchikus, a folyamat, a ciklus, a mátrix és a piramis.
 
-3. **Hozzáadhatok képeket SmartArt-csomópontokhoz?**
-   - Igen, használom `Shapes.AddPictureFrame()` a csomóponton belül képek beszúrásához.
+**Hozzáadhatok képeket SmartArt-csomópontokhoz?**  
+Igen, használom `Shapes.AddPictureFrame()` a csomóponton belül képek beszúrásához.
 
-4. **Hogyan javíthatom ki a prezentáció mentésekor fellépő hibákat?**
-   - Mentés előtt győződjön meg arról, hogy minden objektum megfelelően inicializálva és eltávolítva van.
+**Hogyan javíthatom ki a prezentáció mentésekor fellépő hibákat?**  
+Mentés előtt győződjön meg arról, hogy minden objektum megfelelően inicializálva és eltávolítva van.
 
-5. **Alkalmas az Aspose.Slides for .NET nagyméretű prezentációkhoz?**
-   - Abszolút, úgy tervezték, hogy hatékonyan kezelje az összetett prezentációkat robusztus funkciókkal.
+**Alkalmas az Aspose.Slides for .NET nagyméretű prezentációkhoz?**  
+Abszolút, úgy tervezték, hogy hatékonyan kezelje az összetett prezentációkat robusztus funkciókkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

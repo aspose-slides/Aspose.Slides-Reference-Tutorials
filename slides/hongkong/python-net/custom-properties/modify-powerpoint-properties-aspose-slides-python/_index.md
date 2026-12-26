@@ -126,16 +126,20 @@ with slides.Presentation(input_path) as presentation:
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose。slides`.
-2. **我可以在沒有許可證的情況下修改屬性嗎？**
-   - 是的，但有限制。考慮取得臨時或完整許可證。
-3. **我可以使用 Aspose.Slides 修改哪些屬性？**
-   - 您可以修改作者、標題、主題、評論和經理等。
-4. **我可以處理的簡報數量有限制嗎？**
-   - 沒有固有限制，但要注意大量的系統資源。
-5. **如何解決 Aspose.Slides 的問題？**
-   - 檢查路徑，確保許可證有效，並諮詢 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以獲得支持。
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose。slides`.
+
+**我可以在沒有許可證的情況下修改屬性嗎？**  
+是的，但有限制。考慮取得臨時或完整許可證。
+
+**我可以使用 Aspose.Slides 修改哪些屬性？**  
+您可以修改作者、標題、主題、評論和經理等。
+
+**我可以處理的簡報數量有限制嗎？**  
+沒有固有限制，但要注意大量的系統資源。
+
+**如何解決 Aspose.Slides 的問題？**  
+檢查路徑，確保許可證有效，並諮詢 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以獲得支持。
 
 ## 資源
 - **文件:** [Aspose.Slides Python文檔](https://reference.aspose.com/slides/python-net/)

@@ -134,16 +134,22 @@ In questo tutorial, hai imparato come caricare, visualizzare e gestire font pers
 - Sperimenta diversi stili di carattere per trovare quello più adatto alle tue esigenze.
 **invito all'azione**: Implementa queste soluzioni nel tuo prossimo progetto di presentazione e osserva la trasformazione del suo aspetto!
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una potente libreria per la gestione delle presentazioni PowerPoint in Java.
-2. **Come faccio a caricare font personalizzati utilizzando Aspose.Slides?**
-   - Utilizzo `FontsLoader.loadExternalFonts` con il percorso ai file dei font.
-3. **Posso utilizzare più font personalizzati in una singola presentazione?**
-   - Sì, specifica tutti i percorsi dei font richiesti quando li carichi.
-4. **Cosa devo fare se i miei font personalizzati non vengono visualizzati correttamente?**
-   - Assicurarsi che i file dei font siano accessibili e, se necessario, cancellare la cache dei font.
-5. **Come posso ottimizzare le prestazioni quando utilizzo Aspose.Slides?**
-   - Gestire regolarmente le risorse, cancellare le cache e seguire le best practice di gestione della memoria Java.
+
+**Che cos'è Aspose.Slides per Java?**  
+Una potente libreria per la gestione delle presentazioni PowerPoint in Java.
+
+**Come faccio a caricare font personalizzati utilizzando Aspose.Slides?**  
+Utilizzo `FontsLoader.loadExternalFonts` con il percorso ai file dei font.
+
+**Posso utilizzare più font personalizzati in una singola presentazione?**  
+Sì, specifica tutti i percorsi dei font richiesti quando li carichi.
+
+**Cosa devo fare se i miei font personalizzati non vengono visualizzati correttamente?**  
+Assicurarsi che i file dei font siano accessibili e, se necessario, cancellare la cache dei font.
+
+**Come posso ottimizzare le prestazioni quando utilizzo Aspose.Slides?**  
+Gestire regolarmente le risorse, cancellare le cache e seguire le best practice di gestione della memoria Java.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Scarica Aspose.Slides per Java](https://releases.aspose.com/slides/java/)

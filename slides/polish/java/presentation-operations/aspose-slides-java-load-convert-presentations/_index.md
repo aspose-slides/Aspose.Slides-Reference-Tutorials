@@ -127,20 +127,20 @@ Aby jeszcze bardziej poszerzyć swoją wiedzę, zapoznaj się z oficjalnymi info
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Stosuj techniki oszczędzające pamięć, takie jak przetwarzanie wsadowe plików i szybkie usuwanie obiektów.
+**Jak obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Stosuj techniki oszczędzające pamięć, takie jak przetwarzanie wsadowe plików i szybkie usuwanie obiektów.
 
-2. **Czy mogę zapisywać prezentacje w formatach innych niż XPS, korzystając z Aspose.Slides Java?**
-   - Tak, Aspose.Slides obsługuje wiele formatów wyjściowych, w tym PDF, obrazy i inne.
+**Czy mogę zapisywać prezentacje w formatach innych niż XPS, korzystając z Aspose.Slides Java?**  
+Tak, Aspose.Slides obsługuje wiele formatów wyjściowych, w tym PDF, obrazy i inne.
 
-3. **Co zrobić, jeśli podczas ładowania prezentacji wystąpi błąd?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz wystarczające uprawnienia dostępu do pliku.
+**Co zrobić, jeśli podczas ładowania prezentacji wystąpi błąd?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz wystarczające uprawnienia dostępu do pliku.
 
-4. **Czy istnieje sposób na modyfikację slajdów przed ich konwersją?**
-   - Oczywiście! Możesz edytować prezentacje za pomocą różnych metod Aspose.Slides.
+**Czy istnieje sposób na modyfikację slajdów przed ich konwersją?**  
+Oczywiście! Możesz edytować prezentacje za pomocą różnych metod Aspose.Slides.
 
-5. **Jak uzyskać tymczasową licencję zapewniającą pełny dostęp do funkcji?**
-   - Poproś o to przez [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
+**Jak uzyskać tymczasową licencję zapewniającą pełny dostęp do funkcji?**  
+Poproś o to przez [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)

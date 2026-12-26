@@ -156,16 +156,21 @@ L'intégration de puces de paragraphe avec Aspose.Slides en Java est un processu
 Prêt à donner une nouvelle dimension à vos présentations ? Essayez ces fonctionnalités dès aujourd'hui et constatez leur efficacité !
 
 ## Section FAQ
-1. **Comment personnaliser davantage les symboles de puces dans Aspose.Slides ?**
-   - Vous pouvez modifier les caractères, les couleurs et les tailles des puces à l’aide des méthodes disponibles dans la classe ParagraphFormat.
-2. **Puis-je utiliser des puces numérotées pour les sous-listes ?**
-   - Oui, vous pouvez créer des listes numérotées imbriquées en ajoutant des paragraphes supplémentaires avec des styles ou des niveaux de retrait différents.
-3. **Que se passe-t-il si les performances de ma présentation se dégradent au fil du temps ?**
-   - Débarrassez-vous régulièrement des objets de présentation et maintenez votre bibliothèque Aspose.Slides à jour pour des performances optimales.
-4. **Existe-t-il des limites quant au nombre de diapositives que je peux créer ?**
-   - Bien qu'Aspose.Slides prenne en charge un grand nombre de diapositives, tenez toujours compte des limites de mémoire système lorsque vous travaillez avec des présentations volumineuses.
-5. **Comment gérer les problèmes de licence ?**
-   - Pour un accès temporaire pendant l'évaluation, demandez une licence temporaire sur le site web d'Aspose. Des options d'achat sont disponibles pour une utilisation à long terme.
+
+**Comment personnaliser davantage les symboles de puces dans Aspose.Slides ?**  
+Vous pouvez modifier les caractères, les couleurs et les tailles des puces à l’aide des méthodes disponibles dans la classe ParagraphFormat.
+
+**Puis-je utiliser des puces numérotées pour les sous-listes ?**  
+Oui, vous pouvez créer des listes numérotées imbriquées en ajoutant des paragraphes supplémentaires avec des styles ou des niveaux de retrait différents.
+
+**Que se passe-t-il si les performances de ma présentation se dégradent au fil du temps ?**  
+Débarrassez-vous régulièrement des objets de présentation et maintenez votre bibliothèque Aspose.Slides à jour pour des performances optimales.
+
+**Existe-t-il des limites quant au nombre de diapositives que je peux créer ?**  
+Bien qu'Aspose.Slides prenne en charge un grand nombre de diapositives, tenez toujours compte des limites de mémoire système lorsque vous travaillez avec des présentations volumineuses.
+
+**Comment gérer les problèmes de licence ?**  
+Pour un accès temporaire pendant l'évaluation, demandez une licence temporaire sur le site web d'Aspose. Des options d'achat sont disponibles pour une utilisation à long terme.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -165,20 +165,21 @@ Fedezd fel az Aspose.Slides további funkcióit, hogy fejleszd prezentációkeze
 **Cselekvésre ösztönzés**Próbáld ki ezt a megoldást a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció (H2)
-1. **Mi az írásvédelem a prezentációkban?**
-   - Az írásvédelem megakadályozza a prezentációs fájl jogosulatlan szerkesztését, biztosítva, hogy a tartalma megfelelő engedély nélkül változatlan maradjon.
 
-2. **Honnan tudom, hogy a prezentációm védett-e?**
-   - Használat `isWriteProtected()` metódus az Aspose.Slides-ból az állapot ellenőrzéséhez.
+**Mi az írásvédelem a prezentációkban?**  
+Az írásvédelem megakadályozza a prezentációs fájl jogosulatlan szerkesztését, biztosítva, hogy a tartalma megfelelő engedély nélkül változatlan maradjon.
 
-3. **Eltávolíthatom az írásvédelmet bármelyik PowerPoint verzióban az Aspose.Slides segítségével?**
-   - Igen, támogatja a PowerPoint fájlok különböző verzióit, amennyiben azok kompatibilisek az Aspose.Slides-szal.
+**Honnan tudom, hogy a prezentációm védett-e?**  
+Használat `isWriteProtected()` metódus az Aspose.Slides-ból az állapot ellenőrzéséhez.
 
-4. **Mit tegyek, ha a prezentációm zárolása nem oldódik fel a következő lépések végrehajtása után?**
-   - Ellenőrizd a fájl elérési útját és az engedélyeket. Győződj meg róla, hogy az Aspose.Slides érvényes verzióját használod, amely támogatja a PowerPoint formátumodat.
+**Eltávolíthatom az írásvédelmet bármelyik PowerPoint verzióban az Aspose.Slides segítségével?**  
+Igen, támogatja a PowerPoint fájlok különböző verzióit, amennyiben azok kompatibilisek az Aspose.Slides-szal.
 
-5. **Vannak alternatívák az írásvédelem eltávolítására Java-ban?**
-   - Míg más könyvtárak hasonló funkciókat kínálhatnak, az Aspose.Slides robusztus támogatást és átfogó szolgáltatásokat nyújt a prezentációk kezeléséhez.
+**Mit tegyek, ha a prezentációm zárolása nem oldódik fel a következő lépések végrehajtása után?**  
+Ellenőrizd a fájl elérési útját és az engedélyeket. Győződj meg róla, hogy az Aspose.Slides érvényes verzióját használod, amely támogatja a PowerPoint formátumodat.
+
+**Vannak alternatívák az írásvédelem eltávolítására Java-ban?**  
+Míg más könyvtárak hasonló funkciókat kínálhatnak, az Aspose.Slides robusztus támogatást és átfogó szolgáltatásokat nyújt a prezentációk kezeléséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)

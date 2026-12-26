@@ -137,20 +137,20 @@ Door deze handleiding te volgen, hebt u met succes een SmartArt-knooppunt aangep
 
 ## FAQ-sectie
 
-1. **Hoe kan ik de grootte van de opsommingstekenafbeelding wijzigen?**
-   - Pas de `Stretch` modus om afbeeldingen op verschillende formaten te laten passen of handmatig het formaat ervan aan te passen voordat u ze toevoegt.
+**Hoe kan ik de grootte van de opsommingstekenafbeelding wijzigen?**  
+Pas de `Stretch` modus om afbeeldingen op verschillende formaten te laten passen of handmatig het formaat ervan aan te passen voordat u ze toevoegt.
 
-2. **Welke bestandsindelingen worden ondersteund voor aangepaste opsommingstekens?**
-   - Veelgebruikte formaten zoals JPEG, PNG en BMP worden ondersteund. Zorg voor compatibiliteit door bestanden indien nodig te converteren.
+**Welke bestandsindelingen worden ondersteund voor aangepaste opsommingstekens?**  
+Veelgebruikte formaten zoals JPEG, PNG en BMP worden ondersteund. Zorg voor compatibiliteit door bestanden indien nodig te converteren.
 
-3. **Kan ik deze aanpassing toepassen op alle knooppunten in een SmartArt-afbeelding?**
-   - Ja, herhaal `smart.AllNodes` en vergelijkbare instellingen op elk knooppunt toepassen.
+**Kan ik deze aanpassing toepassen op alle knooppunten in een SmartArt-afbeelding?**  
+Ja, herhaal `smart.AllNodes` en vergelijkbare instellingen op elk knooppunt toepassen.
 
-4. **Wat moet ik doen als mijn afbeelding niet laadt?**
-   - Controleer of het bestandspad correct is en ga na of de afbeelding op die locatie aanwezig is.
+**Wat moet ik doen als mijn afbeelding niet laadt?**  
+Controleer of het bestandspad correct is en ga na of de afbeelding op die locatie aanwezig is.
 
-5. **Hoe kan ik mijn SmartArt-afbeeldingen verder aanpassen?**
-   - Ontdek andere eigenschappen van `ISmartArt` En `ISmartArtNode` om kleuren, stijlen en meer aan te passen.
+**Hoe kan ik mijn SmartArt-afbeeldingen verder aanpassen?**  
+Ontdek andere eigenschappen van `ISmartArt` En `ISmartArtNode` om kleuren, stijlen en meer aan te passen.
 
 ## Bronnen
 

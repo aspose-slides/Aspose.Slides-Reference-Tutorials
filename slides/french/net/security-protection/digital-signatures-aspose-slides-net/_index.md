@@ -127,20 +127,21 @@ Pour explorer davantage ce qu'Aspose.Slides peut offrir, envisagez de vous plong
 Prêt à sécuriser vos documents ? Adoptez la signature numérique dès aujourd'hui et préservez l'intégrité de vos présentations !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   *Aspose.Slides pour .NET* est une bibliothèque puissante qui permet aux développeurs de créer, modifier et gérer des présentations PowerPoint par programmation.
 
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   Oui, vous pouvez commencer avec un essai gratuit, mais certaines fonctionnalités peuvent être limitées ou filigranées.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+*Aspose.Slides pour .NET* est une bibliothèque puissante qui permet aux développeurs de créer, modifier et gérer des présentations PowerPoint par programmation.
 
-3. **Comment résoudre les problèmes liés aux signatures numériques dans Aspose.Slides ?**
-   Vérifiez le chemin d’accès à votre fichier PFX et l’exactitude de votre mot de passe et assurez-vous que les autorisations nécessaires sont accordées pour la lecture et l’écriture des fichiers.
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit, mais certaines fonctionnalités peuvent être limitées ou filigranées.
 
-4. **Quels sont les cas d’utilisation courants des présentations signées numériquement ?**
-   Les cas d’utilisation incluent la sécurisation de documents commerciaux, d’accords juridiques, de matériel pédagogique, etc.
+**Comment résoudre les problèmes liés aux signatures numériques dans Aspose.Slides ?**  
+Vérifiez le chemin d’accès à votre fichier PFX et l’exactitude de votre mot de passe et assurez-vous que les autorisations nécessaires sont accordées pour la lecture et l’écriture des fichiers.
 
-5. **Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**
-   Oui, Aspose.Slides peut être intégré dans divers flux de travail de gestion de documents pour automatiser des tâches telles que la signature ou la conversion de fichiers.
+**Quels sont les cas d’utilisation courants des présentations signées numériquement ?**  
+Les cas d’utilisation incluent la sécurisation de documents commerciaux, d’accords juridiques, de matériel pédagogique, etc.
+
+**Puis-je intégrer Aspose.Slides avec d’autres systèmes ?**  
+Oui, Aspose.Slides peut être intégré dans divers flux de travail de gestion de documents pour automatiser des tâches telles que la signature ou la conversion de fichiers.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

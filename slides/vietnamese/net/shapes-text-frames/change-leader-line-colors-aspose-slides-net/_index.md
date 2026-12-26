@@ -139,16 +139,20 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này trong bài thuyết
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for .NET được sử dụng để làm gì?** 
-   Đây là thư viện dùng để tạo và chỉnh sửa các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể thay đổi màu sắc của các thành phần biểu đồ khác bằng Aspose.Slides không?**
-   Có, bạn có thể tùy chỉnh nhiều thành phần biểu đồ như điểm dữ liệu, trục, v.v.
-3. **Có hỗ trợ cho .NET Core không?**
-   Có, Aspose.Slides hỗ trợ .NET Standard, tương thích với các dự án .NET Core.
-4. **Tôi có thể yêu cầu cấp giấy phép tạm thời bằng cách nào?**
-   Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký một suất.
-5. **Yêu cầu hệ thống để chạy Aspose.Slides là gì?**
-   Đảm bảo môi trường phát triển của bạn hỗ trợ .NET Framework hoặc .NET Core (nếu có).
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo và chỉnh sửa các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể thay đổi màu sắc của các thành phần biểu đồ khác bằng Aspose.Slides không?**  
+Có, bạn có thể tùy chỉnh nhiều thành phần biểu đồ như điểm dữ liệu, trục, v.v.
+
+**Có hỗ trợ cho .NET Core không?**  
+Có, Aspose.Slides hỗ trợ .NET Standard, tương thích với các dự án .NET Core.
+
+**Tôi có thể yêu cầu cấp giấy phép tạm thời bằng cách nào?**  
+Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký một suất.
+
+**Yêu cầu hệ thống để chạy Aspose.Slides là gì?**  
+Đảm bảo môi trường phát triển của bạn hỗ trợ .NET Framework hoặc .NET Core (nếu có).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

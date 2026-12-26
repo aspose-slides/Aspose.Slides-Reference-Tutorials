@@ -117,17 +117,20 @@ Dans ce tutoriel, nous avons expliqué comment récupérer des dossiers de polic
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer les fichiers PowerPoint dans divers environnements de programmation, y compris Python.
-   
-2. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour télécharger et configurer la bibliothèque.
-3. **Puis-je récupérer uniquement les dossiers de polices personnalisées ?**
-   - Oui, en utilisant des appels API spécifiques adaptés aux polices externes.
-4. **Ai-je besoin d’une licence pour bénéficier de toutes les fonctionnalités ?**
-   - Un essai gratuit ou une licence temporaire offre un accès limité ; un achat est requis pour bénéficier de fonctionnalités complètes.
-5. **Que dois-je faire si une police ne se charge pas correctement ?**
-   - Vérifiez vos chemins de répertoire et assurez-vous que toutes les dépendances sont correctement configurées.
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer les fichiers PowerPoint dans divers environnements de programmation, y compris Python.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour télécharger et configurer la bibliothèque.
+
+**Puis-je récupérer uniquement les dossiers de polices personnalisées ?**  
+Oui, en utilisant des appels API spécifiques adaptés aux polices externes.
+
+**Ai-je besoin d’une licence pour bénéficier de toutes les fonctionnalités ?**  
+Un essai gratuit ou une licence temporaire offre un accès limité ; un achat est requis pour bénéficier de fonctionnalités complètes.
+
+**Que dois-je faire si une police ne se charge pas correctement ?**  
+Vérifiez vos chemins de répertoire et assurez-vous que toutes les dépendances sont correctement configurées.
 
 ## Ressources
 

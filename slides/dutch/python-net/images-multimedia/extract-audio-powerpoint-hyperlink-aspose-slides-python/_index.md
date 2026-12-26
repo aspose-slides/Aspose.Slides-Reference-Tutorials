@@ -123,16 +123,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Slides voor Python 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-bestanden.
-2. **Kan ik audio uit een hyperlink in een dia halen?**
-   - Alleen als de hyperlink geluidsgegevens bevat.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides?**
-   - Ja, maar u kunt beginnen met een gratis proefversie of tijdelijke licentie.
-4. **Welke bestandsindelingen worden ondersteund voor het opslaan van geëxtraheerde audio?**
-   - Voornamelijk MP3. Afhankelijk van uw behoeften kan conversie vereist zijn.
-5. **Kan ik met deze methode ook andere mediatypen extraheren?**
-   - Deze methode is specifiek voor audio die via hyperlinks is gekoppeld.
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-bestanden.
+
+**Kan ik audio uit een hyperlink in een dia halen?**  
+Alleen als de hyperlink geluidsgegevens bevat.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides?**  
+Ja, maar u kunt beginnen met een gratis proefversie of tijdelijke licentie.
+
+**Welke bestandsindelingen worden ondersteund voor het opslaan van geëxtraheerde audio?**  
+Voornamelijk MP3. Afhankelijk van uw behoeften kan conversie vereist zijn.
+
+**Kan ik met deze methode ook andere mediatypen extraheren?**  
+Deze methode is specifiek voor audio die via hyperlinks is gekoppeld.
 
 ## Bronnen
 

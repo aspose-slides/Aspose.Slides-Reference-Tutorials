@@ -180,22 +180,17 @@ Prêt à commencer ? Visitez le [Documentation Aspose.Slides pour Java](https:/
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides à l'aide de Maven ou Gradle ?**
-   
-   Suivez les étapes décrites dans la section « Configuration d'Aspose.Slides pour Java » pour ajouter des dépendances via Maven ou Gradle.
+**Comment installer Aspose.Slides à l'aide de Maven ou Gradle ?**  
+Suivez les étapes décrites dans la section « Configuration d'Aspose.Slides pour Java » pour ajouter des dépendances via Maven ou Gradle.
 
-2. **Que dois-je faire si mes équations mathématiques ne s’affichent pas correctement ?**
-   
-   Vérifiez votre `MathematicalText` formatage et assurez-vous que toutes les jointures et tous les exposants sont correctement définis.
+**Que dois-je faire si mes équations mathématiques ne s’affichent pas correctement ?**  
+Vérifiez votre `MathematicalText` formatage et assurez-vous que toutes les jointures et tous les exposants sont correctement définis.
 
-3. **Puis-je utiliser Aspose.Slides pour Java dans des applications commerciales ?**
-   
-   Oui, mais vous devrez obtenir une licence auprès de [Aspose](https://purchase.aspose.com/buy).
+**Puis-je utiliser Aspose.Slides pour Java dans des applications commerciales ?**  
+Oui, mais vous devrez obtenir une licence auprès de [Aspose](https://purchase.aspose.com/buy).
 
-4. **Existe-t-il un support pour d’autres langages de programmation ?**
-   
-   Oui, Aspose propose des bibliothèques pour .NET, C++ et plus encore.
+**Existe-t-il un support pour d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, C++ et plus encore.
 
-5. **Comment puis-je optimiser les performances lorsque je travaille avec de grandes présentations ?**
-   
-   Gérez efficacement les ressources et éliminez rapidement les objets inutilisés.
+**Comment puis-je optimiser les performances lorsque je travaille avec de grandes présentations ?**  
+Gérez efficacement les ressources et éliminez rapidement les objets inutilisés.

@@ -120,11 +120,15 @@ Si bien Aspose.Slides es eficiente, optimizar el rendimiento puede mejorar su ut
 Para explorar más a fondo las capacidades de Aspose.Slides, considere sumergirse en su extensa documentación y experimentar con otras funciones como animaciones y transiciones.
 ¿Listo para aplicar estas técnicas? ¡Intenta implementar la solución en tu próximo proyecto de PowerPoint!
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python si pip falla?**
-   - Asegúrese de tener una conexión a Internet estable o considere usar un instalador de paquetes alternativo como `conda`.
-2. **¿Cuáles son algunos errores comunes al formatear tablas con Aspose.Slides?**
-   - Compruebe que su archivo de PowerPoint contenga la estructura de tabla esperada y que los índices coincidan con las suposiciones de su script.
-3. **¿Puedo utilizar este método también para archivos Excel?**
-   - Aspose.Slides está diseñado para presentaciones de PowerPoint; considere usar Aspose.Cells para tareas relacionadas con Excel.
-4. **¿Cómo puedo manejar tablas grandes de manera eficiente con Aspose.Slides?**
-   - Procese datos en fragmentos y optimice el uso de recursos cerrando objetos rápidamente.
+
+**¿Cómo instalo Aspose.Slides para Python si pip falla?**  
+Asegúrese de tener una conexión a Internet estable o considere usar un instalador de paquetes alternativo como `conda`.
+
+**¿Cuáles son algunos errores comunes al formatear tablas con Aspose.Slides?**  
+Compruebe que su archivo de PowerPoint contenga la estructura de tabla esperada y que los índices coincidan con las suposiciones de su script.
+
+**¿Puedo utilizar este método también para archivos Excel?**  
+Aspose.Slides está diseñado para presentaciones de PowerPoint; considere usar Aspose.Cells para tareas relacionadas con Excel.
+
+**¿Cómo puedo manejar tablas grandes de manera eficiente con Aspose.Slides?**  
+Procese datos en fragmentos y optimice el uso de recursos cerrando objetos rápidamente.

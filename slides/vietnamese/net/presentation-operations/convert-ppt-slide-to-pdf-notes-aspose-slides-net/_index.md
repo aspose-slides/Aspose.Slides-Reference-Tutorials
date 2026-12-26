@@ -150,16 +150,21 @@ Bằng cách tận dụng Aspose.Slides for .NET, bạn có thể dễ dàng chu
 Sẵn sàng thực hiện bước tiếp theo? Khám phá thêm nhiều chức năng của Aspose.Slides bằng cách tìm hiểu tài liệu của chúng tôi và thử nghiệm các tính năng khác!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện .NET mạnh mẽ để quản lý các bài thuyết trình PowerPoint.
-2. **Tôi phải xử lý việc cấp phép sử dụng rộng rãi như thế nào?**
-   - Hãy cân nhắc việc mua giấy phép hoặc xin giấy phép tạm thời để có quyền truy cập đầy đủ tính năng.
-3. **Tôi có thể chuyển đổi nhiều slide cùng lúc không?**
-   - Có, hãy sửa đổi vòng lặp để bao gồm thêm các slide bổ sung từ bài thuyết trình của bạn.
-4. **Nếu tệp PDF đầu ra của tôi thiếu ghi chú thì sao?**
-   - Đảm bảo `NotesPositions.BottomFull` được thiết lập trong `PdfOptions`.
-5. **Làm thế nào để tích hợp Aspose.Slides với các ứng dụng khác?**
-   - Sử dụng API và SDK do Aspose cung cấp để tích hợp liền mạch.
+
+**Aspose.Slides là gì?**  
+Một thư viện .NET mạnh mẽ để quản lý các bài thuyết trình PowerPoint.
+
+**Tôi phải xử lý việc cấp phép sử dụng rộng rãi như thế nào?**  
+Hãy cân nhắc việc mua giấy phép hoặc xin giấy phép tạm thời để có quyền truy cập đầy đủ tính năng.
+
+**Tôi có thể chuyển đổi nhiều slide cùng lúc không?**  
+Có, hãy sửa đổi vòng lặp để bao gồm thêm các slide bổ sung từ bài thuyết trình của bạn.
+
+**Nếu tệp PDF đầu ra của tôi thiếu ghi chú thì sao?**  
+Đảm bảo `NotesPositions.BottomFull` được thiết lập trong `PdfOptions`.
+
+**Làm thế nào để tích hợp Aspose.Slides với các ứng dụng khác?**  
+Sử dụng API và SDK do Aspose cung cấp để tích hợp liền mạch.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

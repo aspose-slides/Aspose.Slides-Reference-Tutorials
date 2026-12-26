@@ -199,16 +199,20 @@ Redo att testa det? Säkra dina presentationer idag!
 
 ## FAQ-sektion
 
-1. **Hur kan jag ändra krypteringslösenordet senare?**
-   - Ladda presentationen och ring `encrypt()` med ett nytt lösenord och spara det sedan igen.
-2. **Vad händer om min katalogsökväg innehåller mellanslag?**
-   - Använd dubbla citattecken runt sökvägar i Java-strängar för att hantera mellanslag korrekt.
-3. **Kan jag integrera den här koden i befintliga Java-applikationer?**
-   - Ja, se till att du har konfigurerat Aspose.Slides och inkluderat dessa funktioner efter behov.
-4. **Hur hanterar jag flera presentationer med olika lösenord?**
-   - Implementera en konfigurationsfil eller databasmappningspresentationer till deras respektive lösenord.
-5. **Vilka är licenskraven för kommersiell användning?**
-   - En köpt licens krävs för kommersiell användning utöver testperiodens begränsningar.
+**Hur kan jag ändra krypteringslösenordet senare?**  
+Ladda presentationen och ring `encrypt()` med ett nytt lösenord och spara det sedan igen.
+
+**Vad händer om min katalogsökväg innehåller mellanslag?**  
+Använd dubbla citattecken runt sökvägar i Java-strängar för att hantera mellanslag korrekt.
+
+**Kan jag integrera den här koden i befintliga Java-applikationer?**  
+Ja, se till att du har konfigurerat Aspose.Slides och inkluderat dessa funktioner efter behov.
+
+**Hur hanterar jag flera presentationer med olika lösenord?**  
+Implementera en konfigurationsfil eller databasmappningspresentationer till deras respektive lösenord.
+
+**Vilka är licenskraven för kommersiell användning?**  
+En köpt licens krävs för kommersiell användning utöver testperiodens begränsningar.
 
 ## Resurser
 

@@ -189,16 +189,20 @@ Aspose.Slides'ın özelliklerini daha fazla keşfetmek için kapsamlı belgeleri
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Java'da PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
-2. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
-3. **Birden fazla şekli aynı anda dışa aktarabilir miyim?**
-   - Evet, şekiller koleksiyonu üzerinde yineleme yapın ve gerektiğinde her birini dışa aktarın.
-4. **SVG dışa aktarımı sırasında yaygın hatalar nelerdir?**
-   - Dosya yollarını kontrol edin, doğru kitaplık sürümü uyumluluğunu sağlayın ve istisnaları düzgün bir şekilde işleyin.
-5. **Aspose.Slides Java büyük ölçekli uygulamalar için uygun mudur?**
-   - Kesinlikle, uygun kaynak yönetimiyle kurumsal ortamlarda iyi ölçeklenebilir.
+**Aspose.Slides nedir?**  
+Java'da PowerPoint sunumlarını yönetmek için güçlü bir kütüphane.
+
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
+
+**Birden fazla şekli aynı anda dışa aktarabilir miyim?**  
+Evet, şekiller koleksiyonu üzerinde yineleme yapın ve gerektiğinde her birini dışa aktarın.
+
+**SVG dışa aktarımı sırasında yaygın hatalar nelerdir?**  
+Dosya yollarını kontrol edin, doğru kitaplık sürümü uyumluluğunu sağlayın ve istisnaları düzgün bir şekilde işleyin.
+
+**Aspose.Slides Java büyük ölçekli uygulamalar için uygun mudur?**  
+Kesinlikle, uygun kaynak yönetimiyle kurumsal ortamlarda iyi ölçeklenebilir.
 
 ## Kaynaklar
 

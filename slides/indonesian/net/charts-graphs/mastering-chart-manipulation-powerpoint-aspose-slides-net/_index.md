@@ -138,16 +138,21 @@ Anda sekarang akan merasa nyaman mengekstrak gambar bagan dan menambahkan berbag
 Jelajahi fitur lain seperti transisi slide atau animasi untuk lebih menyempurnakan presentasi Anda. Pertimbangkan untuk mengintegrasikan fungsi-fungsi ini ke dalam aplikasi yang lebih besar untuk pembuatan laporan otomatis.
 
 ## Bagian FAQ
-1. **Bisakah saya mengekstrak gambar dari bagan di slide mana pun?**
-   - Ya, selama bagan tersebut dapat diakses dalam kode menggunakan indeks yang sesuai.
-2. **Bagaimana cara memilih di antara berbagai jenis grafik?**
-   - Pilih berdasarkan kebutuhan representasi data—diagram batang untuk perbandingan, diagram lingkaran untuk proporsi.
-3. **Apakah ada batasan berapa banyak grafik yang dapat ditambahkan?**
-   - Secara praktis, ini dibatasi oleh ukuran file presentasi Anda dan pertimbangan kinerja.
-4. **Bagaimana cara memecahkan masalah umum saat ekstraksi grafik?**
-   - Pastikan bagan tidak terkunci atau dilindungi dalam pengaturan PowerPoint sebelum mencoba ekstraksi.
-5. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ia menangani sebagian besar skenario dengan baik, tetapi untuk file yang sangat besar, pertimbangkan pengoptimalan dengan memproses slide satu per satu.
+
+**Bisakah saya mengekstrak gambar dari bagan di slide mana pun?**  
+Ya, selama bagan tersebut dapat diakses dalam kode menggunakan indeks yang sesuai.
+
+**Bagaimana cara memilih di antara berbagai jenis grafik?**  
+Pilih berdasarkan kebutuhan representasi data—diagram batang untuk perbandingan, diagram lingkaran untuk proporsi.
+
+**Apakah ada batasan berapa banyak grafik yang dapat ditambahkan?**  
+Secara praktis, ini dibatasi oleh ukuran file presentasi Anda dan pertimbangan kinerja.
+
+**Bagaimana cara memecahkan masalah umum saat ekstraksi grafik?**  
+Pastikan bagan tidak terkunci atau dilindungi dalam pengaturan PowerPoint sebelum mencoba ekstraksi.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ia menangani sebagian besar skenario dengan baik, tetapi untuk file yang sangat besar, pertimbangkan pengoptimalan dengan memproses slide satu per satu.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

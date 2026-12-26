@@ -165,16 +165,20 @@ Uygulamaya hazır mısınız? Bir sonraki projenizde deneyin!
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı kullanmak için ön koşullar nelerdir?**
-   - .NET geliştirme ortamına ve temel C# bilgisine ihtiyacınız var.
-2. **Metin değiştirme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Boş referansları kontrol edin ve dosya yollarının doğru olduğundan emin olun.
-3. **Bu yöntem tüm PowerPoint sürümlerinde işe yarar mı?**
-   - Evet, Aspose.Slides çeşitli PowerPoint formatlarını destekler.
-4. **Sunumumun güncellenmesi gereken birden fazla slaydı varsa ne yapmalıyım?**
-   - Her slaytta, gösterildiği gibi benzer bir yaklaşım kullanarak ilerleyin.
-5. **Aspose.Slides for .NET'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak tam erişim için lisans satın alınması gerekiyor.
+**Aspose.Slides'ı kullanmak için ön koşullar nelerdir?**  
+.NET geliştirme ortamına ve temel C# bilgisine ihtiyacınız var.
+
+**Metin değiştirme sırasında oluşan hataları nasıl düzeltebilirim?**  
+Boş referansları kontrol edin ve dosya yollarının doğru olduğundan emin olun.
+
+**Bu yöntem tüm PowerPoint sürümlerinde işe yarar mı?**  
+Evet, Aspose.Slides çeşitli PowerPoint formatlarını destekler.
+
+**Sunumumun güncellenmesi gereken birden fazla slaydı varsa ne yapmalıyım?**  
+Her slaytta, gösterildiği gibi benzer bir yaklaşım kullanarak ilerleyin.
+
+**Aspose.Slides for .NET'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak tam erişim için lisans satın alınması gerekiyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

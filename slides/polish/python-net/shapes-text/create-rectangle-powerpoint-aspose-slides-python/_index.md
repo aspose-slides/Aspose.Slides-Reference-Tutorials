@@ -95,16 +95,22 @@ Nauczyłeś się, jak utworzyć prosty prostokąt w programie PowerPoint za pomo
 Rozważ dokładniejsze zapoznanie się z dokumentacją Aspose.Slides, w której znajdziesz zaawansowane funkcje, takie jak dodawanie tekstu do kształtów, stosowanie stylów, a nawet konwersję slajdów na obrazy.
 **Wezwanie do działania**:Poeksperymentuj z tym skryptem, modyfikując właściwości kształtów i zobacz, jakie kreatywne prezentacje możesz stworzyć!
 ## Sekcja FAQ
-1. **Jak dodać wiele kształtów na jednym slajdzie?**
-   - Użyj `add_auto_shape` Metodę tę można stosować wielokrotnie dla różnych typów kształtów i pozycji.
-2. **Czy mogę używać Aspose.Slides do edycji istniejących plików PPT?**
-   - Tak, załaduj istniejący plik, przekazując jego ścieżkę do `Presentation` konstruktor.
-3. **Jakie inne typy kształtów są dostępne w Aspose.Slides?**
-   - Oprócz prostokątów można tworzyć elipsy, linie i inne obiekty przy użyciu podobnych metod.
-4. **Jak zmienić kolor wypełnienia prostokąta?**
-   - Po utworzeniu kształtu uzyskaj do niego dostęp `fill_format` właściwość do ustawiania kolorów.
-5. **Czy istnieje sposób na zautomatyzowanie prezentacji PowerPoint za pomocą Aspose.Slides Python?**
-   - Tak, można programowo obsługiwać niemal każdy aspekt tworzenia i edytowania slajdów.
+
+**Jak dodać wiele kształtów na jednym slajdzie?**  
+Użyj `add_auto_shape` Metodę tę można stosować wielokrotnie dla różnych typów kształtów i pozycji.
+
+**Czy mogę używać Aspose.Slides do edycji istniejących plików PPT?**  
+Tak, załaduj istniejący plik, przekazując jego ścieżkę do `Presentation` konstruktor.
+
+**Jakie inne typy kształtów są dostępne w Aspose.Slides?**  
+Oprócz prostokątów można tworzyć elipsy, linie i inne obiekty przy użyciu podobnych metod.
+
+**Jak zmienić kolor wypełnienia prostokąta?**  
+Po utworzeniu kształtu uzyskaj do niego dostęp `fill_format` właściwość do ustawiania kolorów.
+
+**Czy istnieje sposób na zautomatyzowanie prezentacji PowerPoint za pomocą Aspose.Slides Python?**  
+Tak, można programowo obsługiwać niemal każdy aspekt tworzenia i edytowania slajdów.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/python-net/)

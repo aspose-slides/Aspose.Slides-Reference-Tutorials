@@ -184,16 +184,21 @@ Dans ce tutoriel, vous avez appris à tirer parti **Aspose.Slides pour Java** Cr
 Prêt à vous lancer ? Essayez d'implémenter ces solutions dans votre prochain projet !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour une évaluation prolongée.
-2. **Comment ajouter plus de diapositives à ma présentation ?**
-   - Utiliser `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` pour ajouter de nouvelles diapositives.
-3. **Que faire si les dimensions du tableau sont incorrectes après l'avoir ajouté ?**
-   - Vérifiez la largeur de vos colonnes et la hauteur de vos lignes ; ajustez-les si nécessaire.
-4. **Y a-t-il une limite au nombre de tables que je peux ajouter ?**
-   - Il n'y a pas de limite spécifique, mais les performances peuvent varier en fonction des ressources système.
-5. **Comment gérer les exceptions dans Aspose.Slides ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions potentielles lors de la manipulation de la présentation.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour une évaluation prolongée.
+
+**Comment ajouter plus de diapositives à ma présentation ?**  
+Utiliser `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` pour ajouter de nouvelles diapositives.
+
+**Que faire si les dimensions du tableau sont incorrectes après l'avoir ajouté ?**  
+Vérifiez la largeur de vos colonnes et la hauteur de vos lignes ; ajustez-les si nécessaire.
+
+**Y a-t-il une limite au nombre de tables que je peux ajouter ?**  
+Il n'y a pas de limite spécifique, mais les performances peuvent varier en fonction des ressources système.
+
+**Comment gérer les exceptions dans Aspose.Slides ?**  
+Utilisez des blocs try-catch pour gérer les exceptions potentielles lors de la manipulation de la présentation.
 
 ## Ressources
 - [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

@@ -100,16 +100,21 @@ Sie haben gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Jav
 Entdecken Sie weitere Funktionen von Aspose.Slides für Java, wie Folienmanipulationen und erweiterte Konvertierungen. Experimentieren Sie mit den Konfigurationen, die Ihren Anforderungen am besten entsprechen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Lizenzvalidierungsfehlern in Aspose.Slides um?**
-   - Stellen Sie sicher, dass die Lizenzdatei korrekt platziert und geladen wird, indem Sie `License.setLicense()` beim Anwendungsstart.
-2. **Kann ich mehrere PPTX-Dateien gleichzeitig in PDFs konvertieren?**
-   - Ja, durchlaufen Sie ein Verzeichnis mit PPTX-Dateien und wenden Sie diese Konvertierungslogik in jeder Iteration an.
-3. **Welche Probleme treten häufig beim Speichern von PDFs mit Aspose.Slides auf?**
-   - Zu den Problemen gehören falsche Dateipfade oder Speicherverluste durch nicht verwaltete Ressourcen. Überprüfen Sie immer die Pfade und verwenden Sie `presentation.dispose()` entsprechend.
-4. **Ist es möglich, für Abschnitte des PDFs unterschiedliche Passwörter festzulegen?**
-   - Aspose.Slides unterstützt abschnittsspezifische Passwörter nicht direkt, aber Sie können Präsentationen bei Bedarf in separate Dateien mit unterschiedlichen Passwörtern aufteilen.
-5. **Wie kann ich die Qualität oder Komprimierung des Ausgabe-PDFs anpassen?**
-   - Verwenden `pdfOptions.setJpegQuality()` um die Bildqualität innerhalb der PDF-Datei zu steuern und andere Optionen zu erkunden in `PdfOptions` für zusätzliche Einstellungen.
+
+**Wie gehe ich mit Lizenzvalidierungsfehlern in Aspose.Slides um?**  
+Stellen Sie sicher, dass die Lizenzdatei korrekt platziert und geladen wird, indem Sie `License.setLicense()` beim Anwendungsstart.
+
+**Kann ich mehrere PPTX-Dateien gleichzeitig in PDFs konvertieren?**  
+Ja, durchlaufen Sie ein Verzeichnis mit PPTX-Dateien und wenden Sie diese Konvertierungslogik in jeder Iteration an.
+
+**Welche Probleme treten häufig beim Speichern von PDFs mit Aspose.Slides auf?**  
+Zu den Problemen gehören falsche Dateipfade oder Speicherverluste durch nicht verwaltete Ressourcen. Überprüfen Sie immer die Pfade und verwenden Sie `presentation.dispose()` entsprechend.
+
+**Ist es möglich, für Abschnitte des PDFs unterschiedliche Passwörter festzulegen?**  
+Aspose.Slides unterstützt abschnittsspezifische Passwörter nicht direkt, aber Sie können Präsentationen bei Bedarf in separate Dateien mit unterschiedlichen Passwörtern aufteilen.
+
+**Wie kann ich die Qualität oder Komprimierung des Ausgabe-PDFs anpassen?**  
+Verwenden `pdfOptions.setJpegQuality()` um die Bildqualität innerhalb der PDF-Datei zu steuern und andere Optionen zu erkunden in `PdfOptions` für zusätzliche Einstellungen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

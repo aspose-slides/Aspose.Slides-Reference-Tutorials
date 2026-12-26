@@ -181,9 +181,11 @@ Genom att följa den här guiden har du lärt dig hur du effektivt extraherar vi
 Redo att börja extrahera media från PowerPoint-presentationer? Testa att implementera lösningen idag och se hur den förändrar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vilka är fördelarna med att använda Aspose.Slides .NET för mediaextraktion?**
-   - Effektiv minnesanvändning.
-   - Sömlös hantering av stora presentationsfiler.
-   - Robust API med omfattande dokumentation.
-2. **Kan jag extrahera andra typer av media från presentationer?**
-   - För närvarande fokuserar den här handledningen på videor och ljud. Aspose.Slides stöder dock extrahering av olika medietyper.
+
+**Vilka är fördelarna med att använda Aspose.Slides .NET för mediaextraktion?**  
+Effektiv minnesanvändning.
+- Sömlös hantering av stora presentationsfiler.
+- Robust API med omfattande dokumentation.
+
+**Kan jag extrahera andra typer av media från presentationer?**  
+För närvarande fokuserar den här handledningen på videor och ljud. Aspose.Slides stöder dock extrahering av olika medietyper.

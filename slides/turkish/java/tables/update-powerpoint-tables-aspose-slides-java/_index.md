@@ -155,20 +155,20 @@ Başlamaya hazır mısınız? Bu çözümleri projelerinize uygulayın ve yaratt
 
 ## SSS Bölümü
 
-1. **Bir slaytta birden fazla tabloyu nasıl idare edebilirim?**
-   - Gösterildiği gibi tüm şekilleri yineleyin ve her tabloyu gerektiği gibi kullanın.
+**Bir slaytta birden fazla tabloyu nasıl idare edebilirim?**  
+Gösterildiği gibi tüm şekilleri yineleyin ve her tabloyu gerektiği gibi kullanın.
 
-2. **Aspose.Slides sunumlardaki grafikleri güncelleyebilir mi?**
-   - Evet, Aspose.Slides grafik verilerinin programlı olarak güncellenmesini destekler.
+**Aspose.Slides sunumlardaki grafikleri güncelleyebilir mi?**  
+Evet, Aspose.Slides grafik verilerinin programlı olarak güncellenmesini destekler.
 
-3. **Aspose.Slides kullanarak iki PowerPoint dosyasını birleştirmek mümkün müdür?**
-   - Kesinlikle! Bir sunumdan diğerine slayt ekleyebilirsiniz.
+**Aspose.Slides kullanarak iki PowerPoint dosyasını birleştirmek mümkün müdür?**  
+Kesinlikle! Bir sunumdan diğerine slayt ekleyebilirsiniz.
 
-4. **Aspose.Slides'ı kullanırken kaynak sızıntısıyla karşılaşırsam ne olur?**
-   - Tümünü kapattığınızdan emin olun `Presentation` nesneleri kullandıktan sonra çağırarak `dispose()` yöntem.
+**Aspose.Slides'ı kullanırken kaynak sızıntısıyla karşılaşırsam ne olur?**  
+Tümünü kapattığınızdan emin olun `Presentation` nesneleri kullandıktan sonra çağırarak `dispose()` yöntem.
 
-5. **Java'da PowerPoint tablolarıyla çalışmaya ilişkin daha fazla örneği nerede bulabilirim?**
-   - Şuna bir göz atın: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
+**Java'da PowerPoint tablolarıyla çalışmaya ilişkin daha fazla örneği nerede bulabilirim?**  
+Şuna bir göz atın: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
 
 ## Kaynaklar
 

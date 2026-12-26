@@ -132,20 +132,20 @@ Ahora tienes a tu disposición una potente herramienta con Aspose.Slides para .N
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una expresión regular (regex)?**
-   - Una expresión regular es una secuencia de caracteres que define un patrón de búsqueda, ampliamente utilizado para la coincidencia y manipulación de cadenas.
+**¿Qué es una expresión regular (regex)?**  
+Una expresión regular es una secuencia de caracteres que define un patrón de búsqueda, ampliamente utilizado para la coincidencia y manipulación de cadenas.
 
-2. **¿Puedo resaltar texto en función de diferentes criterios?**
-   - Sí, modifique el patrón de expresión regular para que coincida con sus necesidades de resaltado específicas.
+**¿Puedo resaltar texto en función de diferentes criterios?**  
+Sí, modifique el patrón de expresión regular para que coincida con sus necesidades de resaltado específicas.
 
-3. **¿Cómo manejo los errores durante la implementación?**
-   - Revise cuidadosamente los mensajes de error; a menudo indican qué salió mal (por ejemplo, tipo de forma no válido o expresión regular incorrecta).
+**¿Cómo manejo los errores durante la implementación?**  
+Revise cuidadosamente los mensajes de error; a menudo indican qué salió mal (por ejemplo, tipo de forma no válido o expresión regular incorrecta).
 
-4. **¿Aspose.Slides .NET es compatible con todas las versiones de PowerPoint?**
-   - Admite una amplia gama de formatos de PowerPoint, pero verifique siempre los últimos detalles de compatibilidad.
+**¿Aspose.Slides .NET es compatible con todas las versiones de PowerPoint?**  
+Admite una amplia gama de formatos de PowerPoint, pero verifique siempre los últimos detalles de compatibilidad.
 
-5. **¿Puedo aplicar varios patrones de resaltado a la vez?**
-   - Sí, itere a través de diferentes patrones y aplíquelos secuencialmente para lograr esto.
+**¿Puedo aplicar varios patrones de resaltado a la vez?**  
+Sí, itere a través de diferentes patrones y aplíquelos secuencialmente para lograr esto.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

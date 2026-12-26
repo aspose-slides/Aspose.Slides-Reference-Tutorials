@@ -144,16 +144,21 @@ Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách tìm hiể
 Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và xem chúng hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Thuộc tính tùy chỉnh trong PowerPoint là gì?**
-   - Thuộc tính tùy chỉnh là cặp khóa-giá trị lưu trữ siêu dữ liệu bổ sung về bản trình bày.
-2. **Có thể sử dụng Aspose.Slides cho các bài thuyết trình lớn không?**
-   - Có, nhưng hãy cân nhắc các mẹo về hiệu suất để tối ưu hóa việc sử dụng tài nguyên.
-3. **Có thể thêm thuộc tính tùy chỉnh mới không?**
-   - Chắc chắn rồi! Bạn có thể tạo và thiết lập các thuộc tính tùy chỉnh mới bằng cách sử dụng `documentProperties.AddCustomPropertyValue`.
-4. **Tôi phải xử lý lỗi như thế nào trong quá trình sửa đổi tài sản?**
-   - Triển khai các khối try-catch để quản lý các ngoại lệ như sự cố truy cập tệp hoặc hoạt động không hợp lệ.
-5. **Aspose.Slides có thể tích hợp với các thư viện .NET khác không?**
-   - Có, nó được thiết kế để tích hợp liền mạch trong hệ sinh thái .NET.
+
+**Thuộc tính tùy chỉnh trong PowerPoint là gì?**  
+Thuộc tính tùy chỉnh là cặp khóa-giá trị lưu trữ siêu dữ liệu bổ sung về bản trình bày.
+
+**Có thể sử dụng Aspose.Slides cho các bài thuyết trình lớn không?**  
+Có, nhưng hãy cân nhắc các mẹo về hiệu suất để tối ưu hóa việc sử dụng tài nguyên.
+
+**Có thể thêm thuộc tính tùy chỉnh mới không?**  
+Chắc chắn rồi! Bạn có thể tạo và thiết lập các thuộc tính tùy chỉnh mới bằng cách sử dụng `documentProperties.AddCustomPropertyValue`.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình sửa đổi tài sản?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ như sự cố truy cập tệp hoặc hoạt động không hợp lệ.
+
+**Aspose.Slides có thể tích hợp với các thư viện .NET khác không?**  
+Có, nó được thiết kế để tích hợp liền mạch trong hệ sinh thái .NET.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

@@ -176,9 +176,12 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte des éléments suivants
 Vous disposez désormais de bases solides pour gérer vos diapositives et images avec Aspose.Slides Java. Cet outil puissant simplifie la création de vos présentations, vous faisant gagner du temps et améliorant la qualité. Explorez des fonctionnalités plus avancées ou intégrez Aspose.Slides à des projets plus importants.
 
 ## Section FAQ
-1. **Quelle est la version minimale du JDK requise ?**
-   - Vous avez besoin d’au moins JDK 16 pour utiliser les dernières versions d’Aspose.Slides pour Java.
-2. **Puis-je modifier des présentations existantes avec Aspose.Slides ?**
-   - Oui, vous pouvez ouvrir, modifier et enregistrer des fichiers PPTX existants à l’aide d’Aspose.Slides.
-3. **Comment gérer les fichiers image volumineux ?**
-   - Optimisez vos images en les redimensionnant pour améliorer les performances.
+
+**Quelle est la version minimale du JDK requise ?**  
+Vous avez besoin d’au moins JDK 16 pour utiliser les dernières versions d’Aspose.Slides pour Java.
+
+**Puis-je modifier des présentations existantes avec Aspose.Slides ?**  
+Oui, vous pouvez ouvrir, modifier et enregistrer des fichiers PPTX existants à l’aide d’Aspose.Slides.
+
+**Comment gérer les fichiers image volumineux ?**  
+Optimisez vos images en les redimensionnant pour améliorer les performances.

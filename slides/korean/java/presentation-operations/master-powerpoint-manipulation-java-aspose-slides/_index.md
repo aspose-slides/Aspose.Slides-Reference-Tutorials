@@ -195,17 +195,17 @@ pres.save(outputDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Slides란 무엇인가요?**  
-   Microsoft Office가 없어도 개발자가 Java로 PowerPoint 프레젠테이션을 만들고, 조작하고, 저장할 수 있도록 해주는 라이브러리입니다.
-   
-2. **모든 버전의 JDK에서 Aspose.Slides를 사용할 수 있나요?**  
-   이 가이드에서는 JDK16을 사용하지만 다음을 확인할 수 있습니다. [Aspose 문서](https://docs.aspose.com/slides/java/) 다른 버전과의 호환성을 위해서.
+**Java용 Aspose.Slides란 무엇인가요?**  
+Microsoft Office가 없어도 개발자가 Java로 PowerPoint 프레젠테이션을 만들고, 조작하고, 저장할 수 있도록 해주는 라이브러리입니다.
 
-3. **Aspose.Slides를 사용하려면 라이센스가 필요합니까?**  
-   네, 모든 기능을 사용하려면 라이선스가 필요합니다. 무료 체험판으로 시작하거나 테스트 목적으로 임시 라이선스를 요청하실 수 있습니다.
+**모든 버전의 JDK에서 Aspose.Slides를 사용할 수 있나요?**  
+이 가이드에서는 JDK16을 사용하지만 다음을 확인할 수 있습니다. [Aspose 문서](https://docs.aspose.com/slides/java/) 다른 버전과의 호환성을 위해서.
 
-4. **프레젠테이션을 조작할 때 예외를 어떻게 처리합니까?**  
-   Java의 try-catch 블록을 사용하여 파일 작업과 프레젠테이션 조작 중에 발생할 수 있는 오류를 관리합니다.
+**Aspose.Slides를 사용하려면 라이센스가 필요합니까?**  
+네, 모든 기능을 사용하려면 라이선스가 필요합니다. 무료 체험판으로 시작하거나 테스트 목적으로 임시 라이선스를 요청하실 수 있습니다.
 
-5. **Aspose.Slides를 기존 애플리케이션에 통합할 수 있나요?**  
-   네, 다양한 Java 애플리케이션과 쉽게 통합되어 PowerPoint 자동화 기능을 향상시킬 수 있습니다.
+**프레젠테이션을 조작할 때 예외를 어떻게 처리합니까?**  
+Java의 try-catch 블록을 사용하여 파일 작업과 프레젠테이션 조작 중에 발생할 수 있는 오류를 관리합니다.
+
+**Aspose.Slides를 기존 애플리케이션에 통합할 수 있나요?**  
+네, 다양한 Java 애플리케이션과 쉽게 통합되어 PowerPoint 자동화 기능을 향상시킬 수 있습니다.

@@ -201,16 +201,20 @@ Készen állsz arra, hogy még magasabb szintre emeld a prezentációidat? Prób
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy könyvtár PowerPoint prezentációk létrehozásához és kezeléséhez Java alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Slides-t Maven használatával?**
-   - Adja hozzá a függőséget a `pom.xml` fájlt, ahogy fentebb látható.
-3. **Testreszabhatom a diagram színeit?**
-   - Igen, beállíthat kitöltési színeket az adatsorok adatpontjaihoz.
-4. **Lehetséges prezentációkat menteni PPTX-től eltérő formátumban?**
-   - Igen, az Aspose.Slides különféle formátumokat támogat, például PDF-et és PNG-t.
-5. **Hogyan kezelhetek nagy adathalmazokat diagramokban?**
-   - Optimalizálja a teljesítményt hatékony adatkezelési technikák alkalmazásával.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy könyvtár PowerPoint prezentációk létrehozásához és kezeléséhez Java alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Slides-t Maven használatával?**  
+Adja hozzá a függőséget a `pom.xml` fájlt, ahogy fentebb látható.
+
+**Testreszabhatom a diagram színeit?**  
+Igen, beállíthat kitöltési színeket az adatsorok adatpontjaihoz.
+
+**Lehetséges prezentációkat menteni PPTX-től eltérő formátumban?**  
+Igen, az Aspose.Slides különféle formátumokat támogat, például PDF-et és PNG-t.
+
+**Hogyan kezelhetek nagy adathalmazokat diagramokban?**  
+Optimalizálja a teljesítményt hatékony adatkezelési technikák alkalmazásával.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/java/)

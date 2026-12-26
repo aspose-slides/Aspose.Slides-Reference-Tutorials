@@ -136,20 +136,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc lấy ID hình dạng Office Interop là gì?**
-   - Để xác định và thao tác các hình dạng duy nhất trong bản trình bày PowerPoint theo chương trình.
+**Mục đích của việc lấy ID hình dạng Office Interop là gì?**  
+Để xác định và thao tác các hình dạng duy nhất trong bản trình bày PowerPoint theo chương trình.
 
-2. **Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides for Java?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý tài nguyên kịp thời.
+**Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides for Java?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý tài nguyên kịp thời.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá mở rộng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá mở rộng.
 
-4. **Một số vấn đề thường gặp khi thiết lập Aspose.Slides là gì?**
-   - Sự phụ thuộc không chính xác trong cấu hình bản dựng và phiên bản không khớp giữa JDK và Aspose.Slides.
+**Một số vấn đề thường gặp khi thiết lập Aspose.Slides là gì?**  
+Sự phụ thuộc không chính xác trong cấu hình bản dựng và phiên bản không khớp giữa JDK và Aspose.Slides.
 
-5. **Làm thế nào để tích hợp Aspose.Slides vào ứng dụng Java hiện có?**
-   - Thêm thư viện dưới dạng phụ thuộc thông qua Maven, Gradle hoặc tải xuống trực tiếp, sau đó khởi tạo `Presentation` lớp học với các tập tin của bạn.
+**Làm thế nào để tích hợp Aspose.Slides vào ứng dụng Java hiện có?**  
+Thêm thư viện dưới dạng phụ thuộc thông qua Maven, Gradle hoặc tải xuống trực tiếp, sau đó khởi tạo `Presentation` lớp học với các tập tin của bạn.
 
 ## Tài nguyên
 

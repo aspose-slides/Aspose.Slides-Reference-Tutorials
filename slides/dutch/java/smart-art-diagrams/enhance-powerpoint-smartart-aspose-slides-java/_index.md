@@ -145,20 +145,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u SmartArt in PowerPoint kun
 
 ## FAQ-sectie
 
-1. **Wat is de beste lay-out voor een processtroomdiagram?**
-   - De `BasicProcess` lay-out is ideaal voor eenvoudige processen.
+**Wat is de beste lay-out voor een processtroomdiagram?**  
+De `BasicProcess` lay-out is ideaal voor eenvoudige processen.
 
-2. **Hoe kan ik de SmartArt-richting programmatisch omkeren?**
-   - Gebruik de `setReversed(true)` Methode om de oriëntatie te veranderen.
+**Hoe kan ik de SmartArt-richting programmatisch omkeren?**  
+Gebruik de `setReversed(true)` Methode om de oriëntatie te veranderen.
 
-3. **Kan ik Aspose.Slides gebruiken zonder meteen een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen voor testdoeleinden.
+**Kan ik Aspose.Slides gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen voor testdoeleinden.
 
-4. **Waar kan ik meer voorbeelden van SmartArt-manipulatie vinden?**
-   - Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde handleidingen en voorbeelden.
+**Waar kan ik meer voorbeelden van SmartArt-manipulatie vinden?**  
+Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde handleidingen en voorbeelden.
 
-5. **Wat zijn de systeemvereisten voor het draaien van Aspose.Slides op Java?**
-   - Zorg ervoor dat JDK 16 of later is geïnstalleerd en dat uw omgeving Maven/Gradle ondersteunt.
+**Wat zijn de systeemvereisten voor het draaien van Aspose.Slides op Java?**  
+Zorg ervoor dat JDK 16 of later is geïnstalleerd en dat uw omgeving Maven/Gradle ondersteunt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

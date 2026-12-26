@@ -127,20 +127,20 @@ Dans les prochaines étapes, explorez d’autres fonctionnalités telles que les
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un blob dans ce contexte ?**
-   - Un blob fait référence à un objet binaire volumineux, tel qu'un fichier vidéo, intégré à votre présentation.
+**Qu'est-ce qu'un blob dans ce contexte ?**  
+Un blob fait référence à un objet binaire volumineux, tel qu'un fichier vidéo, intégré à votre présentation.
 
-2. **Puis-je utiliser Aspose.Slides pour .NET sur tous les systèmes d’exploitation ?**
-   - Oui, il peut être utilisé sur Windows, macOS et Linux avec les environnements d’exécution nécessaires.
+**Puis-je utiliser Aspose.Slides pour .NET sur tous les systèmes d’exploitation ?**  
+Oui, il peut être utilisé sur Windows, macOS et Linux avec les environnements d’exécution nécessaires.
 
-3. **Comment gérer les erreurs lors de l'ajout de vidéos ?**
-   - Assurez-vous que le chemin d'accès à votre fichier vidéo est correct et accessible. Vérifiez que vous disposez de suffisamment de mémoire pour traiter des fichiers volumineux.
+**Comment gérer les erreurs lors de l'ajout de vidéos ?**  
+Assurez-vous que le chemin d'accès à votre fichier vidéo est correct et accessible. Vérifiez que vous disposez de suffisamment de mémoire pour traiter des fichiers volumineux.
 
-4. **Quels formats Aspose.Slides prend-il en charge pour l'intégration vidéo ?**
-   - Il prend en charge divers formats tels que MP4, AVI, WMV, etc., mais vérifiez la compatibilité avec votre cas d'utilisation spécifique.
+**Quels formats Aspose.Slides prend-il en charge pour l'intégration vidéo ?**  
+Il prend en charge divers formats tels que MP4, AVI, WMV, etc., mais vérifiez la compatibilité avec votre cas d'utilisation spécifique.
 
-5. **Y a-t-il une limite à la taille de la vidéo que je peux ajouter ?**
-   - Bien qu'il n'existe pas de limite de taille explicite, les fichiers plus volumineux nécessitent plus de mémoire et de puissance de traitement ; assurez-vous que votre système peut les gérer efficacement.
+**Y a-t-il une limite à la taille de la vidéo que je peux ajouter ?**  
+Bien qu'il n'existe pas de limite de taille explicite, les fichiers plus volumineux nécessitent plus de mémoire et de puissance de traitement ; assurez-vous que votre système peut les gérer efficacement.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

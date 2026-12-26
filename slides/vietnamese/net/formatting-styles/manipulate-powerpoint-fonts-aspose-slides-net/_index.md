@@ -134,20 +134,20 @@ Hãy thử nghiệm nhiều kiểu phông chữ và màu sắc khác nhau để 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện .NET cho phép thao tác trên các bài thuyết trình PowerPoint.
+**Aspose.Slides là gì?**  
+Một thư viện .NET cho phép thao tác trên các bài thuyết trình PowerPoint.
 
-2. **Làm thế nào để thay đổi màu chữ trong trang chiếu?**
-   - Sử dụng `SolidFillColor` tài sản trong `FillFormat` của một phần.
+**Làm thế nào để thay đổi màu chữ trong trang chiếu?**  
+Sử dụng `SolidFillColor` tài sản trong `FillFormat` của một phần.
 
-3. **Tôi có thể áp dụng nhiều kiểu phông chữ cùng một lúc không?**
-   - Có, bạn có thể thiết lập thuộc tính in đậm và in nghiêng cùng lúc trên một phần.
+**Tôi có thể áp dụng nhiều kiểu phông chữ cùng một lúc không?**  
+Có, bạn có thể thiết lập thuộc tính in đậm và in nghiêng cùng lúc trên một phần.
 
-4. **Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo đường dẫn tệp chính xác và kiểm tra các vấn đề về quyền.
+**Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**  
+Đảm bảo đường dẫn tệp chính xác và kiểm tra các vấn đề về quyền.
 
-5. **Làm thế nào để cập nhật Aspose.Slides trong dự án của tôi?**
-   - Sử dụng Trình quản lý gói NuGet để tìm và cài đặt bản cập nhật.
+**Làm thế nào để cập nhật Aspose.Slides trong dự án của tôi?**  
+Sử dụng Trình quản lý gói NuGet để tìm và cài đặt bản cập nhật.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

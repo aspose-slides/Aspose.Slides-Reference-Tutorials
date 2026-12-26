@@ -146,16 +146,20 @@ Untuk eksplorasi lebih lanjut, coba terapkan fungsi tambahan seperti memodifikas
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-2. **Apa peran manajer konteks dalam tutorial ini?**
-   - Manajer konteks memastikan bahwa file presentasi ditutup dengan benar, mencegah kebocoran sumber daya.
-3. **Bisakah saya memodifikasi bentuk SmartArt menggunakan Aspose.Slides?**
-   - Ya, Aspose.Slides memungkinkan Anda mengedit dan memperbarui elemen SmartArt secara terprogram.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide secara batch dan gunakan manajer konteks untuk manajemen sumber daya yang optimal.
-5. **Apa sajakah tips pemecahan masalah umum saat bekerja dengan Aspose.Slides?**
-   - Pastikan jalur berkas Anda benar, kelola pengecualian dengan benar, dan periksa masalah kompatibilitas antara versi pustaka.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Apa peran manajer konteks dalam tutorial ini?**  
+Manajer konteks memastikan bahwa file presentasi ditutup dengan benar, mencegah kebocoran sumber daya.
+
+**Bisakah saya memodifikasi bentuk SmartArt menggunakan Aspose.Slides?**  
+Ya, Aspose.Slides memungkinkan Anda mengedit dan memperbarui elemen SmartArt secara terprogram.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide secara batch dan gunakan manajer konteks untuk manajemen sumber daya yang optimal.
+
+**Apa sajakah tips pemecahan masalah umum saat bekerja dengan Aspose.Slides?**  
+Pastikan jalur berkas Anda benar, kelola pengecualian dengan benar, dan periksa masalah kompatibilitas antara versi pustaka.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

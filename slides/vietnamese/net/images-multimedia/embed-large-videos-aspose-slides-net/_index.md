@@ -127,20 +127,20 @@ Bước tiếp theo, hãy khám phá các tính năng khác như chuyển tiếp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trong bối cảnh này, blob có nghĩa là gì?**
-   - Blob là một đối tượng nhị phân lớn, chẳng hạn như tệp video, được nhúng vào bản trình bày của bạn.
+**Trong bối cảnh này, blob có nghĩa là gì?**  
+Blob là một đối tượng nhị phân lớn, chẳng hạn như tệp video, được nhúng vào bản trình bày của bạn.
 
-2. **Tôi có thể sử dụng Aspose.Slides cho .NET trên mọi hệ điều hành không?**
-   - Có, có thể sử dụng trên Windows, macOS và Linux với các môi trường thời gian chạy cần thiết.
+**Tôi có thể sử dụng Aspose.Slides cho .NET trên mọi hệ điều hành không?**  
+Có, có thể sử dụng trên Windows, macOS và Linux với các môi trường thời gian chạy cần thiết.
 
-3. **Tôi phải xử lý lỗi như thế nào khi thêm video?**
-   - Đảm bảo đường dẫn tệp video của bạn chính xác và có thể truy cập được. Kiểm tra xem bạn có đủ bộ nhớ để xử lý các tệp lớn không.
+**Tôi phải xử lý lỗi như thế nào khi thêm video?**  
+Đảm bảo đường dẫn tệp video của bạn chính xác và có thể truy cập được. Kiểm tra xem bạn có đủ bộ nhớ để xử lý các tệp lớn không.
 
-4. **Aspose.Slides hỗ trợ những định dạng nào để nhúng video?**
-   - Nó hỗ trợ nhiều định dạng khác nhau như MP4, AVI, WMV, v.v., nhưng hãy xác minh khả năng tương thích với trường hợp sử dụng cụ thể của bạn.
+**Aspose.Slides hỗ trợ những định dạng nào để nhúng video?**  
+Nó hỗ trợ nhiều định dạng khác nhau như MP4, AVI, WMV, v.v., nhưng hãy xác minh khả năng tương thích với trường hợp sử dụng cụ thể của bạn.
 
-5. **Có giới hạn về kích thước video tôi có thể thêm không?**
-   - Mặc dù không có giới hạn kích thước rõ ràng, các tệp lớn hơn sẽ cần nhiều bộ nhớ và sức mạnh xử lý hơn; hãy đảm bảo hệ thống của bạn có thể xử lý chúng một cách hiệu quả.
+**Có giới hạn về kích thước video tôi có thể thêm không?**  
+Mặc dù không có giới hạn kích thước rõ ràng, các tệp lớn hơn sẽ cần nhiều bộ nhớ và sức mạnh xử lý hơn; hãy đảm bảo hệ thống của bạn có thể xử lý chúng một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

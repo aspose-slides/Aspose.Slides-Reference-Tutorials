@@ -180,16 +180,20 @@ Försök att implementera den här lösningen i ditt nästa projekt och se vilke
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PowerPoint-filer?**
-   - Överväg att optimera bildinnehållet före konvertering eller använda batchbearbetningstekniker.
-2. **Kan jag konvertera bilder med multimediaelement?**
-   - Ja, Aspose.Slides stöder multimedia; se till att din HTML-utdata kan återge dessa korrekt.
-3. **Vilket är det bästa sättet att hantera licenser för Aspose.Slides?**
-   - Använd tillfälliga licenser under utveckling och köp en fullständig licens för produktionsmiljöer.
-4. **Hur felsöker jag konverteringsfel?**
-   - Kontrollera felloggar, se till att filsökvägarna är korrekta och verifiera att din miljö uppfyller alla krav.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
+**Hur hanterar jag stora PowerPoint-filer?**  
+Överväg att optimera bildinnehållet före konvertering eller använda batchbearbetningstekniker.
+
+**Kan jag konvertera bilder med multimediaelement?**  
+Ja, Aspose.Slides stöder multimedia; se till att din HTML-utdata kan återge dessa korrekt.
+
+**Vilket är det bästa sättet att hantera licenser för Aspose.Slides?**  
+Använd tillfälliga licenser under utveckling och köp en fullständig licens för produktionsmiljöer.
+
+**Hur felsöker jag konverteringsfel?**  
+Kontrollera felloggar, se till att filsökvägarna är korrekta och verifiera att din miljö uppfyller alla krav.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
 
 ## Resurser
 - Dokumentation: [Aspose Slides .NET-dokument](https://reference.aspose.com/slides/net/)

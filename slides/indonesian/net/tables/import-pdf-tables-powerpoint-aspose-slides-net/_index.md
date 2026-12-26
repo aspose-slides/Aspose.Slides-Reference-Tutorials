@@ -134,16 +134,21 @@ Anda kini telah menguasai cara mengimpor PDF dengan tabel ke PowerPoint mengguna
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai file PDF dan jelajahi kemampuan Aspose.Slides lainnya untuk menemukan lebih banyak cara untuk meningkatkan produktivitas Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya mengimpor data non-tabel dari PDF?**
-   - Ya, `AddFromPdf` mengimpor semua konten, tetapi deteksi tabel secara khusus menargetkan tabel untuk konversi.
-2. **Format file apa yang didukung Aspose.Slides selain PPTX dan PDF?**
-   - Mendukung berbagai format termasuk DOCX, XLSX, dan banyak lagi. Periksa [dokumentasi](https://reference.aspose.com/slides/net/) untuk rinciannya.
-3. **Bagaimana cara menangani PDF berukuran besar secara efisien?**
-   - Membagi menjadi dokumen yang lebih kecil jika memungkinkan, atau mengoptimalkan penggunaan sumber daya dengan mengelola alokasi memori.
-4. **Bisakah fitur ini diintegrasikan dengan sistem lain?**
-   - Ya, Aspose.Slides mendukung berbagai platform dan dapat terintegrasi dengan sistem Anda yang ada melalui API.
-5. **Apakah ada batasan jumlah tabel yang dapat saya impor?**
-   - Tidak ada batasan yang jelas; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas berkas.
+
+**Bisakah saya mengimpor data non-tabel dari PDF?**  
+Ya, `AddFromPdf` mengimpor semua konten, tetapi deteksi tabel secara khusus menargetkan tabel untuk konversi.
+
+**Format file apa yang didukung Aspose.Slides selain PPTX dan PDF?**  
+Mendukung berbagai format termasuk DOCX, XLSX, dan banyak lagi. Periksa [dokumentasi](https://reference.aspose.com/slides/net/) untuk rinciannya.
+
+**Bagaimana cara menangani PDF berukuran besar secara efisien?**  
+Membagi menjadi dokumen yang lebih kecil jika memungkinkan, atau mengoptimalkan penggunaan sumber daya dengan mengelola alokasi memori.
+
+**Bisakah fitur ini diintegrasikan dengan sistem lain?**  
+Ya, Aspose.Slides mendukung berbagai platform dan dapat terintegrasi dengan sistem Anda yang ada melalui API.
+
+**Apakah ada batasan jumlah tabel yang dapat saya impor?**  
+Tidak ada batasan yang jelas; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas berkas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

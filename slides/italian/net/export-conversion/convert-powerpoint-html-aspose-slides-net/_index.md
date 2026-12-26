@@ -129,16 +129,21 @@ Seguendo questa guida, ora puoi convertire le presentazioni PowerPoint in HTML u
 - Integrare le presentazioni convertite nei sistemi esistenti.
 
 ## Sezione FAQ
-1. **Come posso risolvere gli errori relativi al percorso dei file?**
-   - Assicurati che i percorsi siano corretti e accessibili dall'ambiente di runtime della tua applicazione.
-2. **Cosa succede se il mio output HTML non include note?**
-   - Verificare `htmlOpt.HtmlFormatter` è impostato per includere la struttura del documento con note.
-3. **Posso convertire più presentazioni in blocco?**
-   - Sì, per una maggiore efficienza, utilizzare un ciclo o un'elaborazione in batch.
-4. **Aspose.Slides è gratuito?**
-   - È disponibile una prova gratuita; per un utilizzo a lungo termine è necessario acquistare una licenza o una licenza temporanea.
-5. **Quali sono i problemi di prestazioni più comuni nelle presentazioni di grandi dimensioni?**
-   - La gestione della memoria e il tempo di elaborazione possono essere complessi: ottimizza le risorse e prendi in considerazione metodi asincroni.
+
+**Come posso risolvere gli errori relativi al percorso dei file?**  
+Assicurati che i percorsi siano corretti e accessibili dall'ambiente di runtime della tua applicazione.
+
+**Cosa succede se il mio output HTML non include note?**  
+Verificare `htmlOpt.HtmlFormatter` è impostato per includere la struttura del documento con note.
+
+**Posso convertire più presentazioni in blocco?**  
+Sì, per una maggiore efficienza, utilizzare un ciclo o un'elaborazione in batch.
+
+**Aspose.Slides è gratuito?**  
+È disponibile una prova gratuita; per un utilizzo a lungo termine è necessario acquistare una licenza o una licenza temporanea.
+
+**Quali sono i problemi di prestazioni più comuni nelle presentazioni di grandi dimensioni?**  
+La gestione della memoria e il tempo di elaborazione possono essere complessi: ottimizza le risorse e prendi in considerazione metodi asincroni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

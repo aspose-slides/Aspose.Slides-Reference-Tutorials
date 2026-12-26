@@ -184,20 +184,20 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve y
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+PowerPoint sunumlarını programlı olarak düzenlemek için güçlü bir kütüphane.
 
-2. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) geçici deneme lisansı satın almak veya edinmek.
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) geçici deneme lisansı satın almak veya edinmek.
 
-3. **Sunum sırasında gerçek zamanlı olarak madde işaretlerinin stillerini değiştirebilir miyim?**
-   - Dinamik değişiklikler belirli bir kurulum gerektirse de, bu özelliği kullanarak önceden farklı stillerde slaytlar hazırlayabilirsiniz.
+**Sunum sırasında gerçek zamanlı olarak madde işaretlerinin stillerini değiştirebilir miyim?**  
+Dinamik değişiklikler belirli bir kurulum gerektirse de, bu özelliği kullanarak önceden farklı stillerde slaytlar hazırlayabilirsiniz.
 
-4. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPTX, PDF ve daha fazlası gibi çeşitli formatları destekler; bkz. [Aspose belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılar için.
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPTX, PDF ve daha fazlası gibi çeşitli formatları destekler; bkz. [Aspose belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılar için.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) Diğer geliştiricilerden ve Aspose personelinden yardım isteyin.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) Diğer geliştiricilerden ve Aspose personelinden yardım isteyin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

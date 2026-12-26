@@ -153,20 +153,20 @@ Anda kini telah mempelajari cara menggunakan Aspose.Slides for .NET untuk mengam
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for .NET digunakan?**
-   - Ini adalah pustaka untuk mengelola presentasi PowerPoint secara terprogram, menawarkan kemampuan seperti membaca, menulis, dan mengonversi berkas.
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka untuk mengelola presentasi PowerPoint secara terprogram, menawarkan kemampuan seperti membaca, menulis, dan mengonversi berkas.
 
-2. **Bagaimana cara menangani format yang tidak didukung di Aspose.Slides?**
-   - Gunakan `LoadFormat.Unknown` kasus untuk mengelola atau mencatat berkas yang tidak sesuai dengan format yang dikenali.
+**Bagaimana cara menangani format yang tidak didukung di Aspose.Slides?**  
+Gunakan `LoadFormat.Unknown` kasus untuk mengelola atau mencatat berkas yang tidak sesuai dengan format yang dikenali.
 
-3. **Bisakah Aspose.Slides mengonversi format presentasi?**
-   - Ya, aplikasi ini mendukung konversi antara berbagai format seperti PPTX ke PDF dan sebaliknya.
+**Bisakah Aspose.Slides mengonversi format presentasi?**  
+Ya, aplikasi ini mendukung konversi antara berbagai format seperti PPTX ke PDF dan sebaliknya.
 
-4. **Apa yang harus saya lakukan jika saya menemui masalah kinerja?**
-   - Optimalkan kode Anda dengan mengelola sumber daya secara efektif dan menggunakan teknik penanganan data efisien yang disediakan oleh perpustakaan.
+**Apa yang harus saya lakukan jika saya menemui masalah kinerja?**  
+Optimalkan kode Anda dengan mengelola sumber daya secara efektif dan menggunakan teknik penanganan data efisien yang disediakan oleh perpustakaan.
 
-5. **Bagaimana saya dapat memperluas fitur ini untuk jenis file yang berbeda?**
-   - Jelajahi dokumentasi Aspose.Slides untuk menangani format tambahan dan mengintegrasikan fitur yang lebih canggih ke dalam aplikasi Anda.
+**Bagaimana saya dapat memperluas fitur ini untuk jenis file yang berbeda?**  
+Jelajahi dokumentasi Aspose.Slides untuk menangani format tambahan dan mengintegrasikan fitur yang lebih canggih ke dalam aplikasi Anda.
 
 ## Sumber daya
 

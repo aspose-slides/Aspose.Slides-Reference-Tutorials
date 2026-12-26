@@ -145,16 +145,21 @@ Ao trabalhar com Aspose.Slides e VBA no .NET:
 Seguindo este guia, você aprendeu a adicionar VBAMacros a uma apresentação do PowerPoint usando o Aspose.Slides para .NET. Este recurso pode aprimorar muito suas apresentações e automatizar tarefas com eficiência. Explore mais adicionando macros complexas ou integrando-as com outras APIs.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode usá-lo no modo de avaliação, mas alguns recursos são limitados.
-2. **E se o `stdole` a biblioteca não está disponível no meu sistema?**
-   - Certifique-se de que a instalação do Office esteja completa e que os caminhos para as bibliotecas estejam definidos corretamente.
-3. **Como lidar com erros durante a execução de macros?**
-   - Use blocos try-catch no seu código VBA para tratamento de erros.
-4. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Sim, mas é importante gerenciar recursos e otimizar o desempenho, conforme discutido.
-5. **Existe um limite para o número de macros que posso adicionar?**
-   - Não há limite específico, mas siga as melhores práticas de manutenção.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode usá-lo no modo de avaliação, mas alguns recursos são limitados.
+
+**E se o `stdole` a biblioteca não está disponível no meu sistema?**  
+Certifique-se de que a instalação do Office esteja completa e que os caminhos para as bibliotecas estejam definidos corretamente.
+
+**Como lidar com erros durante a execução de macros?**  
+Use blocos try-catch no seu código VBA para tratamento de erros.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Sim, mas é importante gerenciar recursos e otimizar o desempenho, conforme discutido.
+
+**Existe um limite para o número de macros que posso adicionar?**  
+Não há limite específico, mas siga as melhores práticas de manutenção.
 
 ## Recursos
 - [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

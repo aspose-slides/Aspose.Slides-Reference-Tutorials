@@ -210,20 +210,21 @@ Vous savez maintenant comment **modifier la couleur de police de la légende** e
 Prêt à améliorer vos présentations ? Mettez en œuvre les étapes ci‑dessus et voyez la différence immédiatement !
 
 ## Section FAQ
-1. **Comment changer la couleur du texte d'une entrée de légende ?**  
-   Utilisez `getFillFormat().setFillType(FillType.Solid)` puis `setSolidFillColor(Color.YOUR_COLOR)` sur le format du texte de l'entrée de légende.  
 
-2. **Puis-je appliquer ces modifications à toutes les légendes d'une présentation ?**  
-   Oui – parcourez chaque diapositive, localisez chaque graphique et mettez à jour les entrées de légende dans une boucle.  
+**Comment changer la couleur du texte d'une entrée de légende ?**  
+Utilisez `getFillFormat().setFillType(FillType.Solid)` puis `setSolidFillColor(Color.YOUR_COLOR)` sur le format du texte de l'entrée de légende.  
 
-3. **Est‑il possible d'ajuster dynamiquement la taille de la police en fonction de la longueur du texte ?**  
-   Vous pouvez calculer la taille requise avec `TextFrame.getTextFrameFormat().getFontHeight()` et la définir via `setFontHeight(double)`.  
+**Puis-je appliquer ces modifications à toutes les légendes d'une présentation ?**  
+Oui – parcourez chaque diapositive, localisez chaque graphique et mettez à jour les entrées de légende dans une boucle.  
 
-4. **Que faire si je rencontre des problèmes d'indexation des entrées de légende ?**  
-   Vérifiez que l'index que vous utilisez correspond à l'ordre des séries ; rappelez‑vous que les index commencent à zéro.  
+**Est‑il possible d'ajuster dynamiquement la taille de la police en fonction de la longueur du texte ?**  
+Vous pouvez calculer la taille requise avec `TextFrame.getTextFrameFormat().getFontHeight()` et la définir via `setFontHeight(double)`.  
 
-5. **Où trouver plus d'exemples Aspose.Slides ?**  
-   Explorez la [Aspose Documentation](https://reference.aspose.com/slides/java/) pour des guides complets et des références API.  
+**Que faire si je rencontre des problèmes d'indexation des entrées de légende ?**  
+Vérifiez que l'index que vous utilisez correspond à l'ordre des séries ; rappelez‑vous que les index commencent à zéro.  
+
+**Où trouver plus d'exemples Aspose.Slides ?**  
+Explorez la [Aspose Documentation](https://reference.aspose.com/slides/java/) pour des guides complets et des références API.  
 
 **Questions supplémentaires**
 **Q : Le changement de couleur de la police de la légende affecte-t-il les fichiers PDF exportés ?**  

@@ -157,20 +157,20 @@ Sind Sie bereit, Ihre Präsentationskompetenzen zu verbessern? Implementieren Si
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek, die die Bearbeitung von PowerPoint-Präsentationen in .NET-Umgebungen ermöglicht.
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek, die die Bearbeitung von PowerPoint-Präsentationen in .NET-Umgebungen ermöglicht.
 
-2. **Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**
-   - Optimieren Sie die Speichernutzung, indem Sie Objekte umgehend entsorgen und gegebenenfalls Caching-Mechanismen verwenden.
+**Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**  
+Optimieren Sie die Speichernutzung, indem Sie Objekte umgehend entsorgen und gegebenenfalls Caching-Mechanismen verwenden.
 
-3. **Kann ich Textstile aus allen Folien gleichzeitig extrahieren?**
-   - Ja, durchlaufen Sie die Formen jeder Folie, um einzeln auf ihre effektiven Stile zuzugreifen.
+**Kann ich Textstile aus allen Folien gleichzeitig extrahieren?**  
+Ja, durchlaufen Sie die Formen jeder Folie, um einzeln auf ihre effektiven Stile zuzugreifen.
 
-4. **Fallen für die Verwendung von Aspose.Slides für .NET Kosten an?**
-   - Obwohl eine kostenlose Testversion verfügbar ist, muss für die weitere Nutzung eine Lizenz erworben oder eine befristete Lizenz beantragt werden.
+**Fallen für die Verwendung von Aspose.Slides für .NET Kosten an?**  
+Obwohl eine kostenlose Testversion verfügbar ist, muss für die weitere Nutzung eine Lizenz erworben oder eine befristete Lizenz beantragt werden.
 
-5. **Kann ich Textstile nach dem Abrufen ändern?**
-   - Ja, Sie können neue Stileigenschaften nach dem Abrufen programmgesteuert festlegen und so Präsentationen im Handumdrehen anpassen.
+**Kann ich Textstile nach dem Abrufen ändern?**  
+Ja, Sie können neue Stileigenschaften nach dem Abrufen programmgesteuert festlegen und so Präsentationen im Handumdrehen anpassen.
 
 ## Ressourcen
 

@@ -146,20 +146,20 @@ Ten samouczek obejmował konfigurowanie szablonu programu PowerPoint, klonowanie
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Slides?**  
+Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Dostępna jest bezpłatna wersja próbna, jednak warto rozważyć zakup licencji na rozszerzone funkcje.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Dostępna jest bezpłatna wersja próbna, jednak warto rozważyć zakup licencji na rozszerzone funkcje.
 
-3. **Jakie typy multimediów można łączyć za pomocą kontrolek ActiveX?**
-   - Filmy w obsługiwanych formatach, np. MP4, można linkować bezpośrednio w prezentacji.
+**Jakie typy multimediów można łączyć za pomocą kontrolek ActiveX?**  
+Filmy w obsługiwanych formatach, np. MP4, można linkować bezpośrednio w prezentacji.
 
-4. **Jak rozwiązać problem brakujących filmów w prezentacji?**
-   - Sprawdź ścieżki plików i upewnij się, że program PowerPoint obsługuje używany format wideo.
+**Jak rozwiązać problem brakujących filmów w prezentacji?**  
+Sprawdź ścieżki plików i upewnij się, że program PowerPoint obsługuje używany format wideo.
 
-5. **Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Jest kompatybilny z szeroką gamą środowisk .NET, w tym .NET Framework i .NET Core/5+.
+**Czy Aspose.Slides jest kompatybilny ze wszystkimi wersjami .NET?**  
+Jest kompatybilny z szeroką gamą środowisk .NET, w tym .NET Framework i .NET Core/5+.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -146,20 +146,20 @@ Siap untuk mencobanya? Mulailah bereksperimen dengan proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana jika saya menemukan kesalahan jalur berkas?**
-   - Periksa kembali apakah jalur direktori Anda benar dan dapat diakses oleh aplikasi Anda.
+**Bagaimana jika saya menemukan kesalahan jalur berkas?**  
+Periksa kembali apakah jalur direktori Anda benar dan dapat diakses oleh aplikasi Anda.
 
-2. **Bisakah saya mengubah beberapa slide sekaligus?**
-   - Ya, ulangi koleksi slide untuk menyesuaikan beberapa slide secara berurutan.
+**Bisakah saya mengubah beberapa slide sekaligus?**  
+Ya, ulangi koleksi slide untuk menyesuaikan beberapa slide secara berurutan.
 
-3. **Bagaimana cara mengembalikan perubahan yang dibuat pada posisi slide?**
-   - Simpan cadangan presentasi asli Anda sebelum membuat modifikasi.
+**Bagaimana cara mengembalikan perubahan yang dibuat pada posisi slide?**  
+Simpan cadangan presentasi asli Anda sebelum membuat modifikasi.
 
-4. **Apa sajakah alternatif untuk Aspose.Slides untuk Java?**
-   - Pertimbangkan Apache POI atau JSlideShow, tetapi perlu diingat bahwa keduanya mungkin tidak memiliki fitur yang lengkap.
+**Apa sajakah alternatif untuk Aspose.Slides untuk Java?**  
+Pertimbangkan Apache POI atau JSlideShow, tetapi perlu diingat bahwa keduanya mungkin tidak memiliki fitur yang lengkap.
 
-5. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Pustaka menawarkan uji coba dengan batasan; pembelian diperlukan untuk fungsionalitas penuh.
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Pustaka menawarkan uji coba dengan batasan; pembelian diperlukan untuk fungsionalitas penuh.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

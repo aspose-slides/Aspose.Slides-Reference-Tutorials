@@ -100,16 +100,22 @@ Dans ce tutoriel, vous avez appris à configurer Aspose.Slides pour Python, à a
 - Intégrez Aspose.Slides à d’autres bibliothèques pour des solutions d’application complètes.
 Prêt à améliorer la gestion de vos présentations ? Commencez à tester Aspose.Slides dès aujourd'hui !
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Installer via pip : `pip install aspose.slides`.
-2. **Puis-je accéder à d’autres diapositives que la première ?**
-   - Oui, utilisez les index des diapositives pour accéder à une diapositive spécifique (par exemple, `pres.slides[1]` pour la deuxième diapositive).
-3. **Que faire si le chemin de mon fichier de présentation est incorrect ?**
-   - Assurez-vous que le chemin de votre fichier est correct et accessible ; vérifiez les fautes de frappe ou les problèmes d’autorisation.
-4. **Comment puis-je optimiser les performances lors de la gestion de présentations volumineuses ?**
-   - Traitez les diapositives par lots, gérez efficacement les ressources à l'aide de gestionnaires de contexte et surveillez les performances des applications.
-5. **Où puis-je trouver de la documentation supplémentaire sur Aspose.Slides ?**
-   - Visitez le site officiel [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/) pour des conseils plus détaillés.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Installer via pip : `pip install aspose.slides`.
+
+**Puis-je accéder à d’autres diapositives que la première ?**  
+Oui, utilisez les index des diapositives pour accéder à une diapositive spécifique (par exemple, `pres.slides[1]` pour la deuxième diapositive).
+
+**Que faire si le chemin de mon fichier de présentation est incorrect ?**  
+Assurez-vous que le chemin de votre fichier est correct et accessible ; vérifiez les fautes de frappe ou les problèmes d’autorisation.
+
+**Comment puis-je optimiser les performances lors de la gestion de présentations volumineuses ?**  
+Traitez les diapositives par lots, gérez efficacement les ressources à l'aide de gestionnaires de contexte et surveillez les performances des applications.
+
+**Où puis-je trouver de la documentation supplémentaire sur Aspose.Slides ?**  
+Visitez le site officiel [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/) pour des conseils plus détaillés.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/slides/python-net/)

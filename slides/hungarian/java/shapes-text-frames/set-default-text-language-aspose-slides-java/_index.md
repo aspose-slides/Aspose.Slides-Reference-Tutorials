@@ -151,25 +151,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides for 
 
 ## GYIK szekció
 
-1. **Hogyan módosíthatom egy adott rész alapértelmezett szövegnyelvét?**
+**Hogyan módosíthatom egy adott rész alapértelmezett szövegnyelvét?**  
+Az egyes részek alapértelmezett nyelvi beállítását felülbírálhatja a következővel: `setLanguageId()` egy `PortionFormat`.
 
-   Az egyes részek alapértelmezett nyelvi beállítását felülbírálhatja a következővel: `setLanguageId()` egy `PortionFormat`.
+**Beállíthatok több nyelvet egy prezentációban?**  
+Igen, szükség szerint megadhat különböző nyelvi azonosítókat a különböző szövegrészekhez.
 
-2. **Beállíthatok több nyelvet egy prezentációban?**
+**Mi történik, ha nincs beállítva alapértelmezett szövegnyelv?**  
+Ha nincs megadva, a függvénytár feltételezheti az alapértelmezett rendszerterületet, vagy meghatározatlanul hagyhatja a nyelvet.
 
-   Igen, szükség szerint megadhat különböző nyelvi azonosítókat a különböző szövegrészekhez.
+**Van-e korlátozás az Aspose.Slides Java-val létrehozható diák számára?**  
+A fő korlátozó tényező a rendszer memóriája és feldolgozási teljesítménye; az Aspose.Slides önmagában nem szab szigorú korlátokat.
 
-3. **Mi történik, ha nincs beállítva alapértelmezett szövegnyelv?**
-
-   Ha nincs megadva, a függvénytár feltételezheti az alapértelmezett rendszerterületet, vagy meghatározatlanul hagyhatja a nyelvet.
-
-4. **Van-e korlátozás az Aspose.Slides Java-val létrehozható diák számára?**
-
-   A fő korlátozó tényező a rendszer memóriája és feldolgozási teljesítménye; az Aspose.Slides önmagában nem szab szigorú korlátokat.
-
-5. **Hogyan kezeljem a licencelési problémákat a fejlesztés során?**
-
-   Használjon ideiglenes licencet a kiértékelési korlátozások nélküli hosszabb teszteléshez, vagy fedezze fel az ingyenes próbaverziót, hogy megismerkedjen az API funkcióival.
+**Hogyan kezeljem a licencelési problémákat a fejlesztés során?**  
+Használjon ideiglenes licencet a kiértékelési korlátozások nélküli hosszabb teszteléshez, vagy fedezze fel az ingyenes próbaverziót, hogy megismerkedjen az API funkcióival.
 
 ## Erőforrás
 

@@ -133,20 +133,20 @@ Następne kroki mogą obejmować eksplorację innych funkcji Aspose.Slides lub i
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**
-   - Potężna biblioteka do zarządzania plikami PowerPoint w aplikacjach .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Potężna biblioteka do zarządzania plikami PowerPoint w aplikacjach .NET.
 
-2. **Czy mogę przekonwertować slajdy bez notatek do formatu PDF za pomocą Aspose.Slides?**
-   - Tak, możesz zapisać dowolny widok slajdu w pliku PDF z podobnymi opcjami konfiguracji.
+**Czy mogę przekonwertować slajdy bez notatek do formatu PDF za pomocą Aspose.Slides?**  
+Tak, możesz zapisać dowolny widok slajdu w pliku PDF z podobnymi opcjami konfiguracji.
 
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Rozważ przetwarzanie slajdów w partiach i optymalizację wykorzystania zasobów.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Rozważ przetwarzanie slajdów w partiach i optymalizację wykorzystania zasobów.
 
-4. **Czy istnieje sposób na inne rozmieszczenie notatek w pliku PDF?**
-   - Używać `NotesCommentsLayoutingOptions` aby dostosować pozycje notatek, takie jak `Top`, `BottomTrimmed`.
+**Czy istnieje sposób na inne rozmieszczenie notatek w pliku PDF?**  
+Używać `NotesCommentsLayoutingOptions` aby dostosować pozycje notatek, takie jak `Top`, `BottomTrimmed`.
 
-5. **Co zrobić, jeśli podczas konwersji wystąpi błąd?**
-   - Sprawdź, czy wszystkie ścieżki są poprawne i czy licencja jest poprawnie skonfigurowana.
+**Co zrobić, jeśli podczas konwersji wystąpi błąd?**  
+Sprawdź, czy wszystkie ścieżki są poprawne i czy licencja jest poprawnie skonfigurowana.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

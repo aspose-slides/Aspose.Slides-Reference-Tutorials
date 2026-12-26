@@ -114,16 +114,21 @@ pres.save(outputDir + "modified_out.pptx", SaveFormat.Pptx);
 尝试在您的下一个项目中实施此解决方案，看看它如何增强您的工作流程！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Slides for Java？**
-   - 使用 Maven、Gradle，或者直接从 [发布地点](https://releases。aspose.com/slides/java/).
-2. **Aspose.Slides 的临时许可证是什么？**
-   - 临时许可证允许在免费试用期之外进行扩展评估。
-3. **我可以一次删除多张幻灯片吗？**
-   - 是的，循环索引并使用 `removeAt()` 对于您想要删除的每张幻灯片。
-4. **如果我尝试删除不存在的幻灯片索引会发生什么？**
-   - 将引发异常；请确保您的索引在删除之前有效。
-5. **Aspose.Slides 如何改进我的 Java 应用程序？**
-   - 它为演示管理提供了强大的功能，允许无缝集成到业务工作流程中。
+
+**如何安装 Aspose.Slides for Java？**  
+使用 Maven、Gradle，或者直接从 [发布地点](https://releases。aspose.com/slides/java/).
+
+**Aspose.Slides 的临时许可证是什么？**  
+临时许可证允许在免费试用期之外进行扩展评估。
+
+**我可以一次删除多张幻灯片吗？**  
+是的，循环索引并使用 `removeAt()` 对于您想要删除的每张幻灯片。
+
+**如果我尝试删除不存在的幻灯片索引会发生什么？**  
+将引发异常；请确保您的索引在删除之前有效。
+
+**Aspose.Slides 如何改进我的 Java 应用程序？**  
+它为演示管理提供了强大的功能，允许无缝集成到业务工作流程中。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)

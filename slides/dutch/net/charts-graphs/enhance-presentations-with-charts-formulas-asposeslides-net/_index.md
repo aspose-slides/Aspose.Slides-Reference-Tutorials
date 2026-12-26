@@ -148,20 +148,21 @@ Om optimale prestaties te garanderen:
 In deze tutorial heb je geleerd hoe je PowerPoint-presentaties met grafieken en formules maakt met Aspose.Slides voor .NET. Door deze taken te automatiseren, bespaar je tijd en verbeter je de kwaliteit van je presentaties aanzienlijk. Overweeg om de andere functies van Aspose.Slides te verkennen om nog meer mogelijkheden te creëren voor je presentatieautomatisering.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-bestanden kunnen maken, bewerken en manipuleren.
 
-2. **Kan ik Aspose.Slides gebruiken met elke versie van .NET Framework?**
-   - Ja, meerdere versies worden ondersteund, waaronder .NET Core.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-bestanden kunnen maken, bewerken en manipuleren.
 
-3. **Hoe ga ik om met complexe formules in grafieken?**
-   - Gebruik de `CalculateFormulas` methode nadat u uw formule hebt ingesteld, om nauwkeurige berekeningen te garanderen.
+**Kan ik Aspose.Slides gebruiken met elke versie van .NET Framework?**  
+Ja, meerdere versies worden ondersteund, waaronder .NET Core.
 
-4. **Wat is de beste manier om geheugen te beheren bij het gebruik van Aspose.Slides?**
-   - Gebruik maken `using` verklaringen voor automatische verwijdering van objecten en minimalisering van toewijzingen van grote objecten.
+**Hoe ga ik om met complexe formules in grafieken?**  
+Gebruik de `CalculateFormulas` methode nadat u uw formule hebt ingesteld, om nauwkeurige berekeningen te garanderen.
 
-5. **Is het mogelijk om Aspose.Slides te integreren met andere systemen?**
-   - Ja, u kunt het ophalen van gegevens uit databases of API's automatiseren en deze in presentaties opnemen.
+**Wat is de beste manier om geheugen te beheren bij het gebruik van Aspose.Slides?**  
+Gebruik maken `using` verklaringen voor automatische verwijdering van objecten en minimalisering van toewijzingen van grote objecten.
+
+**Is het mogelijk om Aspose.Slides te integreren met andere systemen?**  
+Ja, u kunt het ophalen van gegevens uit databases of API's automatiseren en deze in presentaties opnemen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

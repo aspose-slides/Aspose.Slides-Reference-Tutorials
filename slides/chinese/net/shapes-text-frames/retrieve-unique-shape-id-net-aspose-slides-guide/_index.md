@@ -144,16 +144,20 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 
 ## 常见问题解答部分
 
-1. **什么是 `OfficeInteropShapeId` 财产代表？**
-   - 它为可在 PowerPoint 的不同版本和平台上使用的形状提供了唯一的标识符。
-2. **我可以检索幻灯片中所有形状的形状 ID 吗？**
-   - 是的，遍历幻灯片集合中的每个形状以检索它们各自的 ID。
-3. **是否可以使用 Aspose.Slides 修改形状属性？**
-   - 当然！您可以通过编程更改各种属性，例如大小、颜色和文本内容。
-4. **处理演示文稿时如何处理异常？**
-   - 使用 try-catch 块来优雅地管理潜在错误，确保流畅的用户体验。
-5. **此方法适用于从 PowerPoint 转换的 PDF 文件吗？**
-   - 虽然 Aspose.Slides 主要针对 PowerPoint 格式，但您可以探索 Aspose.PDF 来完成涉及 PDF 的相关任务。
+**什么是 `OfficeInteropShapeId` 财产代表？**  
+它为可在 PowerPoint 的不同版本和平台上使用的形状提供了唯一的标识符。
+
+**我可以检索幻灯片中所有形状的形状 ID 吗？**  
+是的，遍历幻灯片集合中的每个形状以检索它们各自的 ID。
+
+**是否可以使用 Aspose.Slides 修改形状属性？**  
+当然！您可以通过编程更改各种属性，例如大小、颜色和文本内容。
+
+**处理演示文稿时如何处理异常？**  
+使用 try-catch 块来优雅地管理潜在错误，确保流畅的用户体验。
+
+**此方法适用于从 PowerPoint 转换的 PDF 文件吗？**  
+虽然 Aspose.Slides 主要针对 PowerPoint 格式，但您可以探索 Aspose.PDF 来完成涉及 PDF 的相关任务。
 
 ## 资源
 

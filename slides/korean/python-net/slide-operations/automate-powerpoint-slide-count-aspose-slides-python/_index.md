@@ -123,16 +123,20 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하고 관리할 수 있는 강력한 라이브러리입니다.
-2. **무료 평가판 라이센스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
-3. **.ppt 파일도 열 수 있나요?**
-   - 네, Aspose.Slides는 .ppt 및 .pptx를 포함한 다양한 PowerPoint 형식을 지원합니다.
-4. **슬라이드 수가 올바르지 않으면 어떻게 해야 하나요?**
-   - 프레젠테이션 파일이 손상되지 않았는지, 그리고 최신 버전의 Aspose.Slides를 사용하고 있는지 확인하세요.
-5. **무료 체험판에는 제한이 있나요?**
-   - 무료 평가판에는 기능 제한이 있을 수 있으나, 라이선스를 구매하거나 임시 라이선스를 받으면 제한이 해제됩니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하고 관리할 수 있는 강력한 라이브러리입니다.
+
+**무료 평가판 라이센스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+
+**.ppt 파일도 열 수 있나요?**  
+네, Aspose.Slides는 .ppt 및 .pptx를 포함한 다양한 PowerPoint 형식을 지원합니다.
+
+**슬라이드 수가 올바르지 않으면 어떻게 해야 하나요?**  
+프레젠테이션 파일이 손상되지 않았는지, 그리고 최신 버전의 Aspose.Slides를 사용하고 있는지 확인하세요.
+
+**무료 체험판에는 제한이 있나요?**  
+무료 평가판에는 기능 제한이 있을 수 있으나, 라이선스를 구매하거나 임시 라이선스를 받으면 제한이 해제됩니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides Python 문서](https://reference.aspose.com/slides/python-net/)

@@ -134,16 +134,21 @@ tym przewodniku opisano, jak dodawać niestandardowy tekst zastępczy w prezenta
 Spróbuj zastosować te rozwiązania w swoim kolejnym projekcie prezentacji!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Potężna biblioteka do tworzenia, modyfikowania i konwertowania prezentacji PowerPoint za pomocą języka Python.
-2. **Jak mogę rozpocząć korzystanie z Aspose.Slides?**
-   - Zacznij od zainstalowania go za pomocą pip: `pip install aspose.slides`.
-3. **Czy mogę dodać niestandardowy tekst do dowolnego typu symbolu zastępczego?**
-   - Tak, możesz używać różnych typów symboli zastępczych, takich jak tytuły i podtytuły.
-4. **Jakie są opcje licencji dla Aspose.Slides?**
-   - Dostępne opcje to bezpłatny okres próbny, tymczasowe licencje na potrzeby oceny lub zakup subskrypcji umożliwiającej dłuższe użytkowanie.
-5. **Jak efektywnie obsługiwać duże prezentacje w Pythonie?**
-   - Zoptymalizuj swój skrypt, ostrożnie zarządzając zasobami i stosując efektywne praktyki kodowania.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka do tworzenia, modyfikowania i konwertowania prezentacji PowerPoint za pomocą języka Python.
+
+**Jak mogę rozpocząć korzystanie z Aspose.Slides?**  
+Zacznij od zainstalowania go za pomocą pip: `pip install aspose.slides`.
+
+**Czy mogę dodać niestandardowy tekst do dowolnego typu symbolu zastępczego?**  
+Tak, możesz używać różnych typów symboli zastępczych, takich jak tytuły i podtytuły.
+
+**Jakie są opcje licencji dla Aspose.Slides?**  
+Dostępne opcje to bezpłatny okres próbny, tymczasowe licencje na potrzeby oceny lub zakup subskrypcji umożliwiającej dłuższe użytkowanie.
+
+**Jak efektywnie obsługiwać duże prezentacje w Pythonie?**  
+Zoptymalizuj swój skrypt, ostrożnie zarządzając zasobami i stosując efektywne praktyki kodowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

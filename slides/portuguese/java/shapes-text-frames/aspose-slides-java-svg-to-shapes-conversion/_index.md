@@ -124,16 +124,22 @@ Ao trabalhar com o Aspose.Slides, considere estas dicas para otimizar o desempen
 ## Conclusão
 Seguindo este guia, você aprendeu a converter imagens SVG em grupos de formas usando o Aspose.Slides para Java. Esse recurso abre novas possibilidades para a criação de apresentações dinâmicas e envolventes. Para aprofundar seu conhecimento, explore os recursos adicionais oferecidos pelo Aspose.Slides e experimente integrar essas técnicas em projetos mais complexos.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - É uma biblioteca poderosa que permite manipulação programática de apresentações do PowerPoint em Java.
-2. **Como faço para começar a converter SVGs em formas?**
-   - Siga as etapas de configuração e implementação descritas neste guia.
-3. **Posso usar o Aspose.Slides com outras estruturas Java?**
-   - Sim, é compatível com a maioria dos ambientes de desenvolvimento baseados em Java.
-4. **Quais são algumas limitações do uso do Aspose.Slides para Java?**
-   - É necessário licenciamento para acesso completo aos recursos; o desempenho pode variar dependendo dos recursos do sistema.
-5. **Como posso solucionar problemas comuns no processo de conversão?**
-   - Certifique-se de que os caminhos e tipos de objetos estejam corretos e use ferramentas de depuração para rastrear erros.
+
+**O que é Aspose.Slides para Java?**  
+É uma biblioteca poderosa que permite manipulação programática de apresentações do PowerPoint em Java.
+
+**Como faço para começar a converter SVGs em formas?**  
+Siga as etapas de configuração e implementação descritas neste guia.
+
+**Posso usar o Aspose.Slides com outras estruturas Java?**  
+Sim, é compatível com a maioria dos ambientes de desenvolvimento baseados em Java.
+
+**Quais são algumas limitações do uso do Aspose.Slides para Java?**  
+É necessário licenciamento para acesso completo aos recursos; o desempenho pode variar dependendo dos recursos do sistema.
+
+**Como posso solucionar problemas comuns no processo de conversão?**  
+Certifique-se de que os caminhos e tipos de objetos estejam corretos e use ferramentas de depuração para rastrear erros.
+
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Download:** [Últimos lançamentos](https://releases.aspose.com/slides/java/)

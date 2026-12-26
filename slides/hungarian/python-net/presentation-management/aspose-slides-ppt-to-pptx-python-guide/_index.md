@@ -93,16 +93,21 @@ Megtanultad, hogyan konvertálhatsz .ppt fájlokat .pptx fájlokká az Aspose.Sl
 Fedezd fel az Aspose.Slides további funkcióit, vagy próbáld meg integrálni ezt a konverziós funkciót nagyobb projektekbe.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Hatékony könyvtár PowerPoint-fájlok programozott kezeléséhez.
-2. **Konvertálhatok egyszerre több PPT fájlt?**
-   - Igen, kötegelt feldolgozási technikák használatával.
-3. **Szükséges licenc a teljes funkcionalitáshoz?**
-   - Minden funkcióra igen; bár ingyenes próbaverzió áll rendelkezésre.
-4. **Hogyan oldhatom meg a fájlelérési úttal kapcsolatos problémákat?**
-   - Ellenőrizze a könyvtár elérési útjait, és győződjön meg arról, hogy helyesen vannak formázva.
-5. **Hol találom az Aspose.Slides további fejlett funkcióit?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
+
+**Mi az Aspose.Slides?**  
+Hatékony könyvtár PowerPoint-fájlok programozott kezeléséhez.
+
+**Konvertálhatok egyszerre több PPT fájlt?**  
+Igen, kötegelt feldolgozási technikák használatával.
+
+**Szükséges licenc a teljes funkcionalitáshoz?**  
+Minden funkcióra igen; bár ingyenes próbaverzió áll rendelkezésre.
+
+**Hogyan oldhatom meg a fájlelérési úttal kapcsolatos problémákat?**  
+Ellenőrizze a könyvtár elérési útjait, és győződjön meg arról, hogy helyesen vannak formázva.
+
+**Hol találom az Aspose.Slides további fejlett funkcióit?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/).

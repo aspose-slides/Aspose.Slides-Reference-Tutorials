@@ -108,16 +108,22 @@ Ya aprendió a automatizar la gestión de encabezados, pies de página, números
 - Experimente con diferentes configuraciones para adaptarse a sus necesidades específicas.
 ¡Siéntete libre de implementar estas técnicas en tu próximo proyecto!
 ## Sección de preguntas frecuentes
-1. **¿Cómo personalizo el texto de pie de página por diapositiva?**
-   - Puedes acceder a la `HeaderFooterManager` para cada diapositiva individualmente y configure el texto personalizado en consecuencia.
-2. **¿Es posible agregar encabezados dinámicamente?**
-   - Sí, use Aspose.Slides para manipular el contenido del encabezado programáticamente según su lógica.
-3. **¿Qué es una licencia temporal?**
-   - Una licencia temporal permite acceso completo a las funciones de Aspose.Slides para fines de prueba sin limitaciones de evaluación.
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Utilice las técnicas de gestión de memoria de Aspose y optimice el uso de recursos eliminando los objetos de forma adecuada.
-5. **¿Es posible aplicar números de diapositiva solo en diapositivas específicas?**
-   - Sí, configure selectivamente la visibilidad de los números de diapositiva por diapositiva usando `HeaderFooterManager`.
+
+**¿Cómo personalizo el texto de pie de página por diapositiva?**  
+Puedes acceder a la `HeaderFooterManager` para cada diapositiva individualmente y configure el texto personalizado en consecuencia.
+
+**¿Es posible agregar encabezados dinámicamente?**  
+Sí, use Aspose.Slides para manipular el contenido del encabezado programáticamente según su lógica.
+
+**¿Qué es una licencia temporal?**  
+Una licencia temporal permite acceso completo a las funciones de Aspose.Slides para fines de prueba sin limitaciones de evaluación.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Utilice las técnicas de gestión de memoria de Aspose y optimice el uso de recursos eliminando los objetos de forma adecuada.
+
+**¿Es posible aplicar números de diapositiva solo en diapositivas específicas?**  
+Sí, configure selectivamente la visibilidad de los números de diapositiva por diapositiva usando `HeaderFooterManager`.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Descargar Aspose.Slides](https://releases.aspose.com/slides/net/)

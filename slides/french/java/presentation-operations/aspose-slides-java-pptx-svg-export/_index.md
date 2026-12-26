@@ -146,15 +146,21 @@ Dans ce tutoriel, nous avons expliqué comment charger une présentation PPTX et
 - Expérimentez différentes options SVG pour personnaliser la sortie.
 Prêt à approfondir le sujet ? Mettez en œuvre ces solutions dans vos projets et partagez vos expériences !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Aspose.Slides pour Java est une bibliothèque puissante conçue pour gérer les présentations, permettant aux utilisateurs de créer, modifier et convertir des fichiers PowerPoint dans des applications Java.
-2. **Puis-je charger des fichiers PPTX à partir d’une source en ligne ?**
-   - Oui, vous pouvez diffuser le contenu du fichier si votre application le prend en charge ; assurez-vous d'une gestion appropriée des ressources réseau et des exceptions.
-3. **Comment gérer l'exportation de plusieurs diapositives vers SVG ?**
-   - Itérer sur `pres.getSlides()` et appelle `writeAsSvg` pour chaque diapositive dans une boucle.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects, des erreurs de licence (assurez-vous que votre licence est correctement définie) ou des problèmes de compatibilité de version Java.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, vous pouvez accéder au soutien communautaire et professionnel via le [Forum Aspose](https://forum.aspose.com/c/slides/11).
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Aspose.Slides pour Java est une bibliothèque puissante conçue pour gérer les présentations, permettant aux utilisateurs de créer, modifier et convertir des fichiers PowerPoint dans des applications Java.
+
+**Puis-je charger des fichiers PPTX à partir d’une source en ligne ?**  
+Oui, vous pouvez diffuser le contenu du fichier si votre application le prend en charge ; assurez-vous d'une gestion appropriée des ressources réseau et des exceptions.
+
+**Comment gérer l'exportation de plusieurs diapositives vers SVG ?**  
+Itérer sur `pres.getSlides()` et appelle `writeAsSvg` pour chaque diapositive dans une boucle.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects, des erreurs de licence (assurez-vous que votre licence est correctement définie) ou des problèmes de compatibilité de version Java.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, vous pouvez accéder au soutien communautaire et professionnel via le [Forum Aspose](https://forum.aspose.com/c/slides/11).
+
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

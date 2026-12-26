@@ -145,16 +145,21 @@ När du arbetar med Aspose.Slides och VBA i .NET:
 Genom att följa den här guiden har du lärt dig hur du lägger till VBAMacros i en PowerPoint-presentation med hjälp av Aspose.Slides för .NET. Den här funktionen kan förbättra dina presentationer avsevärt och automatisera uppgifter effektivt. Utforska mer genom att lägga till komplexa makron eller integrera med andra API:er.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan använda det i utvärderingsläge, men vissa funktioner är begränsade.
-2. **Vad händer om `stdole` Biblioteket är inte tillgängligt på mitt system?**
-   - Se till att Office-installationen är klar och att sökvägarna till biblioteken är korrekt angivna.
-3. **Hur hanterar jag fel under makrokörning?**
-   - Använd try-catch-block i din VBA-kod för felhantering.
-4. **Kan Aspose.Slides hantera stora presentationer effektivt?**
-   - Ja, men det är viktigt att hantera resurser och optimera prestanda som diskuterats.
-5. **Finns det en gräns för hur många makron jag kan lägga till?**
-   - Ingen specifik gräns finns, men följ bästa praxis för underhåll.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan använda det i utvärderingsläge, men vissa funktioner är begränsade.
+
+**Vad händer om `stdole` Biblioteket är inte tillgängligt på mitt system?**  
+Se till att Office-installationen är klar och att sökvägarna till biblioteken är korrekt angivna.
+
+**Hur hanterar jag fel under makrokörning?**  
+Använd try-catch-block i din VBA-kod för felhantering.
+
+**Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, men det är viktigt att hantera resurser och optimera prestanda som diskuterats.
+
+**Finns det en gräns för hur många makron jag kan lägga till?**  
+Ingen specifik gräns finns, men följ bästa praxis för underhåll.
 
 ## Resurser
 - [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

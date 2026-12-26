@@ -159,16 +159,21 @@ Att ställa in teckensnittsegenskaper för text med Aspose.Slides för Python f�
 Dyk gärna djupare genom att prova mer komplexa implementeringar eller integrera med andra system!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek som låter utvecklare programmatiskt manipulera PowerPoint-filer.
-2. **Hur ändrar jag teckenstorleken i en textruta?**
-   - Använda `portion_format.font_height` för att ställa in önskad storlek i punkter.
-3. **Kan jag använda anpassade teckensnitt som inte är installerade på mitt system?**
-   - Ja, men de måste vara tillgängliga för Aspose.Slides under körning.
-4. **Är det möjligt att tillämpa olika stilar på flera stycken?**
-   - Absolut, du kan komma åt och ändra varje stycke individuellt med hjälp av `paragraphs` samling.
-5. **Hur hanterar jag stora presentationer effektivt?**
-   - Implementera batchbearbetning och hantera resurser med kontexthanterare.
+
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek som låter utvecklare programmatiskt manipulera PowerPoint-filer.
+
+**Hur ändrar jag teckenstorleken i en textruta?**  
+Använda `portion_format.font_height` för att ställa in önskad storlek i punkter.
+
+**Kan jag använda anpassade teckensnitt som inte är installerade på mitt system?**  
+Ja, men de måste vara tillgängliga för Aspose.Slides under körning.
+
+**Är det möjligt att tillämpa olika stilar på flera stycken?**  
+Absolut, du kan komma åt och ändra varje stycke individuellt med hjälp av `paragraphs` samling.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Implementera batchbearbetning och hantera resurser med kontexthanterare.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

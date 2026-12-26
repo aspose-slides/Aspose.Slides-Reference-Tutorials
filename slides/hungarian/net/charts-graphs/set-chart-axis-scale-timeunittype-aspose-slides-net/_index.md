@@ -127,20 +127,21 @@ Megtanultad, hogyan állíthatsz be diagramtengely-skálát a TimeUnitType haszn
 Kísérletezzen különböző `TimeUnitType` értékeket, és fedezze fel az Aspose.Slides további funkcióit, hogy még jobban gazdagíthassa prezentációit.
 
 ## GYIK szekció
-1. **Mi a TimeUnitType az Aspose.Slides-ban?**
-   - Ez egy felsorolás, amely lehetővé teszi az időegységek skálájának meghatározását a diagram tengelyén, például Napok vagy Hónapok.
-  
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használjon bármilyen csomagkezelőt, például a NuGetet, a CLI-t vagy a Package Manager Console-t a fent leírtak szerint.
 
-3. **Használhatom a TimeUnitType-ot minden típusú diagrammal?**
-   - Igen, ez különféle diagramtípusokra alkalmazható, amelyek támogatják az időalapú adatábrázolást.
-  
-4. **Mi van, ha a prezentációm nem jelenik meg megfelelően a tengelyskálák beállítása után?**
-   - Győződjön meg róla, hogy az Aspose.Slides könyvtár naprakész, és ellenőrizze a diagram inicializálási lépéseit.
+**Mi a TimeUnitType az Aspose.Slides-ban?**  
+Ez egy felsorolás, amely lehetővé teszi az időegységek skálájának meghatározását a diagram tengelyén, például Napok vagy Hónapok.
 
-5. **Hol találok további forrásokat az Aspose.Slides használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használjon bármilyen csomagkezelőt, például a NuGetet, a CLI-t vagy a Package Manager Console-t a fent leírtak szerint.
+
+**Használhatom a TimeUnitType-ot minden típusú diagrammal?**  
+Igen, ez különféle diagramtípusokra alkalmazható, amelyek támogatják az időalapú adatábrázolást.
+
+**Mi van, ha a prezentációm nem jelenik meg megfelelően a tengelyskálák beállítása után?**  
+Győződjön meg róla, hogy az Aspose.Slides könyvtár naprakész, és ellenőrizze a diagram inicializálási lépéseit.
+
+**Hol találok további forrásokat az Aspose.Slides használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

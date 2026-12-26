@@ -159,16 +159,20 @@ Os próximos passos incluem explorar outras funcionalidades fornecidas pelo Aspo
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com apresentações grandes durante a conversão?**
-   - Considere ajustar as configurações de qualidade e dividir os slides em lotes menores, se necessário.
-2. **Posso personalizar a aparência das saídas HTML?**
-   - Sim, estilize ainda mais seu HTML usando CSS após a conversão inicial.
-3. **E se minha conversão de PDF for lenta?**
-   - Verifique as métricas de desempenho do sistema e considere otimizar o tamanho do arquivo de apresentação antes da conversão.
-4. **Existe uma maneira de processar várias apresentações em lote ao mesmo tempo?**
-   - Percorrer arquivos em um diretório, aplicando a mesma lógica de conversão para cada um programaticamente.
-5. **Como posso solucionar problemas de licença com o Aspose.Slides?**
-   - Certifique-se de que seu arquivo de licença esteja especificado e carregado corretamente, conforme mostrado acima.
+**Como lidar com apresentações grandes durante a conversão?**  
+Considere ajustar as configurações de qualidade e dividir os slides em lotes menores, se necessário.
+
+**Posso personalizar a aparência das saídas HTML?**  
+Sim, estilize ainda mais seu HTML usando CSS após a conversão inicial.
+
+**E se minha conversão de PDF for lenta?**  
+Verifique as métricas de desempenho do sistema e considere otimizar o tamanho do arquivo de apresentação antes da conversão.
+
+**Existe uma maneira de processar várias apresentações em lote ao mesmo tempo?**  
+Percorrer arquivos em um diretório, aplicando a mesma lógica de conversão para cada um programaticamente.
+
+**Como posso solucionar problemas de licença com o Aspose.Slides?**  
+Certifique-se de que seu arquivo de licença esteja especificado e carregado corretamente, conforme mostrado acima.
 
 ## Recursos
 - **Documentação**: Explore mais em [Documentação Aspose](https://reference.aspose.com/slides/python-net/)

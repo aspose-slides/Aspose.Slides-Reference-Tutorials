@@ -157,20 +157,20 @@ Sunum yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız? B
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - .NET ortamlarında PowerPoint sunumlarının düzenlenmesine olanak sağlayan güçlü bir kütüphane.
+**Aspose.Slides for .NET nedir?**  
+.NET ortamlarında PowerPoint sunumlarının düzenlenmesine olanak sağlayan güçlü bir kütüphane.
 
-2. **Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Nesneleri derhal elden çıkararak ve mümkün olduğunda önbelleğe alma mekanizmalarını kullanarak bellek kullanımını optimize edin.
+**Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Nesneleri derhal elden çıkararak ve mümkün olduğunda önbelleğe alma mekanizmalarını kullanarak bellek kullanımını optimize edin.
 
-3. **Tüm slaytlardan metin stillerini aynı anda çıkarabilir miyim?**
-   - Evet, her slaydın şekilleri arasında gezinerek her birinin etkili stillerine ayrı ayrı erişebilirsiniz.
+**Tüm slaytlardan metin stillerini aynı anda çıkarabilir miyim?**  
+Evet, her slaydın şekilleri arasında gezinerek her birinin etkili stillerine ayrı ayrı erişebilirsiniz.
 
-4. **Aspose.Slides for .NET'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut olsa da, sürekli kullanım için lisans satın alınması veya geçici lisans başvurusunda bulunulması gerekiyor.
+**Aspose.Slides for .NET'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut olsa da, sürekli kullanım için lisans satın alınması veya geçici lisans başvurusunda bulunulması gerekiyor.
 
-5. **Metin stillerini aldıktan sonra değiştirebilir miyim?**
-   - Evet, yeni stil özelliklerini aldıktan sonra programatik olarak ayarlayabilir, böylece sunumların anında özelleştirilmesine olanak sağlayabilirsiniz.
+**Metin stillerini aldıktan sonra değiştirebilir miyim?**  
+Evet, yeni stil özelliklerini aldıktan sonra programatik olarak ayarlayabilir, böylece sunumların anında özelleştirilmesine olanak sağlayabilirsiniz.
 
 ## Kaynaklar
 

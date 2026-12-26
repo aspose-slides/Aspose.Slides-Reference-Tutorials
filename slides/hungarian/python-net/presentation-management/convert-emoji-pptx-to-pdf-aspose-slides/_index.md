@@ -122,16 +122,21 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz emoji-gazdag PowerP
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a terminálban vagy a parancssorban.
-2. **Milyen fájlformátumokat konvertálhatok az Aspose.Slides segítségével?**
-   - Elsősorban PowerPoint fájlok (PPTX), PDF-be, képformátumokba stb. exportálási lehetőségekkel.
-3. **Használhatok emojikat a prezentációimban PDF-be konvertáláskor?**
-   - Igen, az Aspose.Slides zökkenőmentesen kezeli az emojik renderelését a konvertálás során.
-4. **Szükségem van fizetős licencre az alapvető funkciókhoz?**
-   - Kipróbálhatja az ingyenes próbaverziót korlátozott hozzáféréssel; a teljes funkcionalitás eléréséhez vásárlás szükséges.
-5. **Mi van, ha a kimeneti PDF nem jeleníti meg helyesen az emojikat?**
-   - Győződj meg róla, hogy az Aspose.Slides könyvtár naprakész, és ellenőrizd, hogy a megfelelő mentési formátumot állítottad-e be.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a terminálban vagy a parancssorban.
+
+**Milyen fájlformátumokat konvertálhatok az Aspose.Slides segítségével?**  
+Elsősorban PowerPoint fájlok (PPTX), PDF-be, képformátumokba stb. exportálási lehetőségekkel.
+
+**Használhatok emojikat a prezentációimban PDF-be konvertáláskor?**  
+Igen, az Aspose.Slides zökkenőmentesen kezeli az emojik renderelését a konvertálás során.
+
+**Szükségem van fizetős licencre az alapvető funkciókhoz?**  
+Kipróbálhatja az ingyenes próbaverziót korlátozott hozzáféréssel; a teljes funkcionalitás eléréséhez vásárlás szükséges.
+
+**Mi van, ha a kimeneti PDF nem jeleníti meg helyesen az emojikat?**  
+Győződj meg róla, hogy az Aspose.Slides könyvtár naprakész, és ellenőrizd, hogy a megfelelő mentési formátumot állítottad-e be.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

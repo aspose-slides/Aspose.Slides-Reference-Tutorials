@@ -153,16 +153,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các bài thuyết trình lớn như thế nào?**
-   - Tối ưu hóa bằng cách phân đoạn các tác vụ và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả trong .NET.
-2. **Tôi có thể tùy chỉnh thêm đầu ra HTML không?**
-   - Vâng, hãy khám phá thêm `HtmlOptions` cài đặt để có thêm nhiều tùy chọn tùy chỉnh.
-3. **Yêu cầu hệ thống cho Aspose.Slides là gì?**
-   - Tương thích với hầu hết các môi trường .NET hiện đại; kiểm tra khả năng tương thích của phiên bản cụ thể trên [trang web chính thức](https://reference.aspose.com/slides/net/).
-4. **Sử dụng Aspose.Slides có mất phí không?**
-   - Có bản dùng thử miễn phí và nhiều tùy chọn cấp phép khác nhau được cung cấp dựa trên nhu cầu của bạn.
-5. **Làm thế nào để khắc phục sự cố xuất khẩu?**
-   - Kiểm tra đường dẫn tệp, đảm bảo thiết lập giấy phép phù hợp và xem xét mọi thông báo lỗi để tìm manh mối.
+**Tôi phải xử lý các bài thuyết trình lớn như thế nào?**  
+Tối ưu hóa bằng cách phân đoạn các tác vụ và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả trong .NET.
+
+**Tôi có thể tùy chỉnh thêm đầu ra HTML không?**  
+Vâng, hãy khám phá thêm `HtmlOptions` cài đặt để có thêm nhiều tùy chọn tùy chỉnh.
+
+**Yêu cầu hệ thống cho Aspose.Slides là gì?**  
+Tương thích với hầu hết các môi trường .NET hiện đại; kiểm tra khả năng tương thích của phiên bản cụ thể trên [trang web chính thức](https://reference.aspose.com/slides/net/).
+
+**Sử dụng Aspose.Slides có mất phí không?**  
+Có bản dùng thử miễn phí và nhiều tùy chọn cấp phép khác nhau được cung cấp dựa trên nhu cầu của bạn.
+
+**Làm thế nào để khắc phục sự cố xuất khẩu?**  
+Kiểm tra đường dẫn tệp, đảm bảo thiết lập giấy phép phù hợp và xem xét mọi thông báo lỗi để tìm manh mối.
 
 ## Tài nguyên
 

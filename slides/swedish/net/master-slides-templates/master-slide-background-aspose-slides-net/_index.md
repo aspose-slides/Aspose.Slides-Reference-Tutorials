@@ -110,17 +110,21 @@ För att optimera din användning av Aspose.Slides:
 Du har nu bemästrat hur du ställer in bakgrunden för huvudbilden med Aspose.Slides för .NET. Denna färdighet förbättrar din förmåga att skapa konsekventa, professionella presentationer. För ytterligare utforskande kan du överväga att fördjupa dig i andra funktioner i Aspose.Slides eller integrera det med andra system i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av att ställa in en bakgrund för en sidmall?**
-   - Det säkerställer visuell konsekvens över alla bilder i en presentation.
-   
-2. **Kan jag ändra bakgrundsfärgen till något annat än skogsgrönt?**
-   - Ja, du kan ställa in den på vilken som helst `System.Drawing.Color` värde.
-3. **Behöver jag Aspose.Slides för .NET för den här funktionen?**
-   - Även om det är specifikt för Aspose.Slides, kan liknande funktioner finnas i andra bibliotek med annan syntax.
-4. **Hur hanterar jag flera mallbilder?**
-   - Iterera över `Masters` insamling och genomföra ändringar efter behov.
-5. **Vad händer om min presentation inte sparas korrekt?**
-   - Se till att filsökvägarna är korrekta och att kataloger finns innan du sparar.
+
+**Vad är den primära användningen av att ställa in en bakgrund för en sidmall?**  
+Det säkerställer visuell konsekvens över alla bilder i en presentation.
+
+**Kan jag ändra bakgrundsfärgen till något annat än skogsgrönt?**  
+Ja, du kan ställa in den på vilken som helst `System.Drawing.Color` värde.
+
+**Behöver jag Aspose.Slides för .NET för den här funktionen?**  
+Även om det är specifikt för Aspose.Slides, kan liknande funktioner finnas i andra bibliotek med annan syntax.
+
+**Hur hanterar jag flera mallbilder?**  
+Iterera över `Masters` insamling och genomföra ändringar efter behov.
+
+**Vad händer om min presentation inte sparas korrekt?**  
+Se till att filsökvägarna är korrekta och att kataloger finns innan du sparar.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

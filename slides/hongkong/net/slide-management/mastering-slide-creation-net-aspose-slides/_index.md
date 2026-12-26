@@ -237,11 +237,12 @@ pres.Save(dataDir + "/RectShpLn_out.pptx", SaveFormat.Pptx);
 準備好在您的專案中應用這些技術了嗎？深入了解更多文件並立即嘗試實施此解決方案！
 
 ## 常見問題部分
-1. **我可以在 Linux 上使用 Aspose.Slides for .NET 嗎？**  
-   是的，Aspose.Slides 與 .NET Core 完全相容，因此可以在包括 Linux 在內的平台上使用。
 
-2. **使用 Aspose.Slides for .NET 的系統需求是什麼？**  
-   確保您的系統安裝了支援的 .NET 框架或 .NET Core 版本，以及 Visual Studio 或其他與 C# 相容的 IDE。
+**我可以在 Linux 上使用 Aspose.Slides for .NET 嗎？**  
+是的，Aspose.Slides 與 .NET Core 完全相容，因此可以在包括 Linux 在內的平台上使用。
 
-3. **除了 C# 之外，還支援其他程式語言嗎？**  
-   雖然 Aspose.Slides 主要設計用於 C#，但它也可以整合到使用其他受支援語言（如 VB.NET）的專案中。
+**使用 Aspose.Slides for .NET 的系統需求是什麼？**  
+確保您的系統安裝了支援的 .NET 框架或 .NET Core 版本，以及 Visual Studio 或其他與 C# 相容的 IDE。
+
+**除了 C# 之外，還支援其他程式語言嗎？**  
+雖然 Aspose.Slides 主要設計用於 C#，但它也可以整合到使用其他受支援語言（如 VB.NET）的專案中。

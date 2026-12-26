@@ -199,16 +199,20 @@ Pronti a provarlo? Prenotate subito le vostre presentazioni!
 
 ## Sezione FAQ
 
-1. **Come posso modificare in un secondo momento la password di crittografia?**
-   - Carica la presentazione e chiama `encrypt()` con una nuova password, quindi salvala di nuovo.
-2. **Cosa succede se il percorso della mia directory contiene spazi?**
-   - Per gestire correttamente gli spazi, utilizzare le virgolette doppie attorno ai percorsi nelle stringhe Java.
-3. **Posso integrare questo codice nelle applicazioni Java esistenti?**
-   - Sì, assicurati di aver configurato Aspose.Slides e di includere queste funzionalità secondo necessità.
-4. **Come faccio a gestire più presentazioni con password diverse?**
-   - Implementare un file di configurazione o presentazioni di mappatura del database alle rispettive password.
-5. **Quali sono i requisiti di licenza per l'uso commerciale?**
-   - Per un utilizzo commerciale oltre i limiti di prova è necessaria una licenza acquistata.
+**Come posso modificare in un secondo momento la password di crittografia?**  
+Carica la presentazione e chiama `encrypt()` con una nuova password, quindi salvala di nuovo.
+
+**Cosa succede se il percorso della mia directory contiene spazi?**  
+Per gestire correttamente gli spazi, utilizzare le virgolette doppie attorno ai percorsi nelle stringhe Java.
+
+**Posso integrare questo codice nelle applicazioni Java esistenti?**  
+Sì, assicurati di aver configurato Aspose.Slides e di includere queste funzionalità secondo necessità.
+
+**Come faccio a gestire più presentazioni con password diverse?**  
+Implementare un file di configurazione o presentazioni di mappatura del database alle rispettive password.
+
+**Quali sono i requisiti di licenza per l'uso commerciale?**  
+Per un utilizzo commerciale oltre i limiti di prova è necessaria una licenza acquistata.
 
 ## Risorse
 

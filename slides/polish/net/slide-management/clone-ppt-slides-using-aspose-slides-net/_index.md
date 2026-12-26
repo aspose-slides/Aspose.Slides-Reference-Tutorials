@@ -134,16 +134,21 @@ Aby uzyskać optymalną wydajność, należy wziąć pod uwagę następujące ws
 Klonowanie slajdów za pomocą Aspose.Slides dla .NET to potężna technika zwiększająca produktywność. Postępując zgodnie z tym przewodnikiem, możesz bezproblemowo zintegrować tę funkcjonalność ze swoimi projektami i odkryć dalsze funkcje oferowane przez Aspose.Slides. Gotowy do rozpoczęcia klonowania? Wdróż te kroki w swoim kolejnym projekcie prezentacji!
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**
-   - Wymagane jest zgodne środowisko programistyczne .NET.
-2. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez usuwanie obiektów i rozważ przetwarzanie slajdów w partiach.
-3. **Czy mogę klonować wiele slajdów jednocześnie?**
-   - Tak, przejrzyj kolekcję slajdów i sklonuj wiele slajdów.
-4. **Co zrobić, jeśli mój sklonowany slajd wymaga dostosowania?**
-   - Modyfikuj slajd po klonowaniu, korzystając z bogatych funkcji API Aspose.Slides.
-5. **Czy obsługiwane są różne formaty prezentacji?**
-   - Aspose.Slides obsługuje wiele formatów, w tym PPTX i PDF.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**  
+Wymagane jest zgodne środowisko programistyczne .NET.
+
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Zoptymalizuj wykorzystanie pamięci poprzez usuwanie obiektów i rozważ przetwarzanie slajdów w partiach.
+
+**Czy mogę klonować wiele slajdów jednocześnie?**  
+Tak, przejrzyj kolekcję slajdów i sklonuj wiele slajdów.
+
+**Co zrobić, jeśli mój sklonowany slajd wymaga dostosowania?**  
+Modyfikuj slajd po klonowaniu, korzystając z bogatych funkcji API Aspose.Slides.
+
+**Czy obsługiwane są różne formaty prezentacji?**  
+Aspose.Slides obsługuje wiele formatów, w tym PPTX i PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

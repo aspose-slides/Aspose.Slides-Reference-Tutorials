@@ -151,16 +151,21 @@ Seguir essas diretrizes garante que seus aplicativos sejam executados sem proble
 Neste tutorial, você aprendeu a implementar diversos efeitos de animação personalizados em apresentações do PowerPoint usando o Aspose.Slides para .NET. Ao dominar essas técnicas, você poderá criar apresentações mais envolventes e profissionais que cativarão o público em diferentes contextos. Para explorar ainda mais os recursos do Aspose.Slides, considere consultar sua documentação abrangente e experimentar recursos adicionais além das animações.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides para .NET?**
-   - Use o gerenciador de pacotes de sua escolha para adicionar Aspose.Slides ao seu projeto (por exemplo, `.NET CLI`, `Package Manager Console`).
-2. **Posso usar esses efeitos de animação em apresentações ao vivo?**
-   - Sim, as animações criadas com o Aspose.Slides funcionarão conforme o esperado durante apresentações ao vivo.
-3. **Quais são as melhores práticas para gerenciamento de memória ao usar o Aspose.Slides?**
-   - Descarte objetos de apresentação imediatamente e evite retenção desnecessária de objetos para gerenciar recursos de forma eficiente.
-4. **Como posso alterar os efeitos de animação dinamicamente com base na interação do usuário?**
-   - Utilize manipuladores de eventos em seu aplicativo .NET para modificar animações com base em gatilhos ou entradas específicas.
-5. **Existe um limite para o número de animações que posso aplicar a um slide?**
-   - Embora o Aspose.Slides suporte diversas animações, o desempenho pode ser afetado se usado em excesso; o equilíbrio é essencial para resultados ideais.
+
+**Como instalo o Aspose.Slides para .NET?**  
+Use o gerenciador de pacotes de sua escolha para adicionar Aspose.Slides ao seu projeto (por exemplo, `.NET CLI`, `Package Manager Console`).
+
+**Posso usar esses efeitos de animação em apresentações ao vivo?**  
+Sim, as animações criadas com o Aspose.Slides funcionarão conforme o esperado durante apresentações ao vivo.
+
+**Quais são as melhores práticas para gerenciamento de memória ao usar o Aspose.Slides?**  
+Descarte objetos de apresentação imediatamente e evite retenção desnecessária de objetos para gerenciar recursos de forma eficiente.
+
+**Como posso alterar os efeitos de animação dinamicamente com base na interação do usuário?**  
+Utilize manipuladores de eventos em seu aplicativo .NET para modificar animações com base em gatilhos ou entradas específicas.
+
+**Existe um limite para o número de animações que posso aplicar a um slide?**  
+Embora o Aspose.Slides suporte diversas animações, o desempenho pode ser afetado se usado em excesso; o equilíbrio é essencial para resultados ideais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

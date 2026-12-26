@@ -211,20 +211,21 @@ Artık Aspose.Slides for Java kullanarak **legend yazı tipi rengini** ve **graf
 Sunumlarınızı yükseltmeye hazır mısınız? Yukarıdaki adımları uygulayın ve farkı anında görün!
 
 ## SSS Bölümü
-1. **Lejant girişinin metin rengini nasıl değiştiririm?**  
-   Lejant girişinin metin formatında `getFillFormat().setFillType(FillType.Solid)` ardından `setSolidFillColor(Color.YOUR_COLOR)` kullanın.
 
-2. **Bu değişiklikleri bir sunumdaki tüm lejantlara uygulayabilir miyim?**  
-   Evet – her slaytı döngüyle gezerek, her grafiği bulup lejant girişlerini bir döngü içinde güncelleyin.
+**Lejant girişinin metin rengini nasıl değiştiririm?**  
+Lejant girişinin metin formatında `getFillFormat().setFillType(FillType.Solid)` ardından `setSolidFillColor(Color.YOUR_COLOR)` kullanın.
 
-3. **Metin uzunluğuna göre yazı tipi boyutunu dinamik olarak ayarlamak mümkün mü?**  
-   Gerekli boyutu `TextFrame.getTextFrameFormat().getFontHeight()` ile hesaplayıp `setFontHeight(double)` ile ayarlayabilirsiniz.
+**Bu değişiklikleri bir sunumdaki tüm lejantlara uygulayabilir miyim?**  
+Evet – her slaytı döngüyle gezerek, her grafiği bulup lejant girişlerini bir döngü içinde güncelleyin.
 
-4. **Lejant giriş indeksleme ile ilgili sorunlarla karşılaşırsam ne yapmalıyım?**  
-   Kullandığınız indeksin seri sırası ile eşleştiğini iki kez kontrol edin; indekslerin sıfır tabanlı olduğunu unutmayın.
+**Metin uzunluğuna göre yazı tipi boyutunu dinamik olarak ayarlamak mümkün mü?**  
+Gerekli boyutu `TextFrame.getTextFrameFormat().getFontHeight()` ile hesaplayıp `setFontHeight(double)` ile ayarlayabilirsiniz.
 
-5. **Daha fazla Aspose.Slides örneği nerede bulunur?**  
-   Kapsamlı rehberler ve API referansları için [Aspose Documentation](https://reference.aspose.com/slides/java/) adresini inceleyin.
+**Lejant giriş indeksleme ile ilgili sorunlarla karşılaşırsam ne yapmalıyım?**  
+Kullandığınız indeksin seri sırası ile eşleştiğini iki kez kontrol edin; indekslerin sıfır tabanlı olduğunu unutmayın.
+
+**Daha fazla Aspose.Slides örneği nerede bulunur?**  
+Kapsamlı rehberler ve API referansları için [Aspose Documentation](https://reference.aspose.com/slides/java/) adresini inceleyin.
 
 **Ekstra Soru & Cevap**
 

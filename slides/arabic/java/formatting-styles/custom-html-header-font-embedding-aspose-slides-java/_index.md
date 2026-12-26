@@ -171,11 +171,14 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Slides لـ Java؟**
-   - مكتبة تسمح لك بإدارة عروض PowerPoint برمجيًا في تطبيقات Java.
-2. **كيف أقوم بإعداد ترخيص مؤقت للاختبار؟**
-   - يزور [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
-3. **هل يمكنني استخدام Aspose.Slides مع لغات برمجة أخرى؟**
-   - نعم، توفر Aspose مكتبات لـ .NET، وC++، وPHP، وPython، وAndroid، وNode.js، والمزيد.
-4. **ماذا لو لم يتم عرض الخطوط الخاصة بي بشكل صحيح بعد التحويل؟**
-   - تأكد من إمكانية الوصول إلى ملفات الخطوط والإشارة إليها بشكل صحيح.
+**ما هو Aspose.Slides لـ Java؟**  
+مكتبة تسمح لك بإدارة عروض PowerPoint برمجيًا في تطبيقات Java.
+
+**كيف أقوم بإعداد ترخيص مؤقت للاختبار؟**  
+يزور [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
+
+**هل يمكنني استخدام Aspose.Slides مع لغات برمجة أخرى؟**  
+نعم، توفر Aspose مكتبات لـ .NET، وC++، وPHP، وPython، وAndroid، وNode.js، والمزيد.
+
+**ماذا لو لم يتم عرض الخطوط الخاصة بي بشكل صحيح بعد التحويل؟**  
+تأكد من إمكانية الوصول إلى ملفات الخطوط والإشارة إليها بشكل صحيح.

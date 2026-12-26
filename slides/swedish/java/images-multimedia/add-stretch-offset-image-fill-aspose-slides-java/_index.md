@@ -148,16 +148,21 @@ För att utforska ytterligare kan du experimentera med andra Aspose.Slides-funkt
 - Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för mer avancerade funktioner.
 
 ## FAQ-sektion
-1. **Hur tillämpar jag en sträckningsförskjutning på flera bilder?**
-   - Iterera genom bildsamlingen och upprepa processen för varje bild.
-2. **Kan jag använda den här funktionen med andra bildformat?**
-   - Ja, Aspose.Slides stöder olika bildformat som PNG, JPEG och BMP.
-3. **Vad händer om min presentation kraschar under bearbetning?**
-   - Säkerställ tillräckligt med minnesallokering och kontrollera filsökvägarna för fel.
-4. **Hur uppdaterar jag en befintlig bild med en ny bildfyllning?**
-   - Gå till önskad bild och ersätt dess nuvarande bildram med `addPictureFrame`.
-5. **Finns det en gräns för hur många bilder jag kan lägga till?**
-   - Prestandan kan variera beroende på systemresurser, men Aspose.Slides hanterar stora presentationer effektivt.
+
+**Hur tillämpar jag en sträckningsförskjutning på flera bilder?**  
+Iterera genom bildsamlingen och upprepa processen för varje bild.
+
+**Kan jag använda den här funktionen med andra bildformat?**  
+Ja, Aspose.Slides stöder olika bildformat som PNG, JPEG och BMP.
+
+**Vad händer om min presentation kraschar under bearbetning?**  
+Säkerställ tillräckligt med minnesallokering och kontrollera filsökvägarna för fel.
+
+**Hur uppdaterar jag en befintlig bild med en ny bildfyllning?**  
+Gå till önskad bild och ersätt dess nuvarande bildram med `addPictureFrame`.
+
+**Finns det en gräns för hur många bilder jag kan lägga till?**  
+Prestandan kan variera beroende på systemresurser, men Aspose.Slides hanterar stora presentationer effektivt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

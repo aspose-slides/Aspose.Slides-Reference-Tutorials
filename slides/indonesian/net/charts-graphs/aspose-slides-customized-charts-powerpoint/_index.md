@@ -207,17 +207,17 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan present
 
 ## Bagian FAQ
 
-1. **Apa manfaat menggunakan penanda gambar pada bagan?**
-   - Penanda gambar membuat bagan lebih menarik dengan merepresentasikan titik data secara visual menggunakan gambar yang relevan.
+**Apa manfaat menggunakan penanda gambar pada bagan?**  
+Penanda gambar membuat bagan lebih menarik dengan merepresentasikan titik data secara visual menggunakan gambar yang relevan.
 
-2. **Bagaimana saya dapat menangani kumpulan data besar secara efisien di Aspose.Slides?**
-   - Optimalkan pemrosesan data dan gunakan operasi batch untuk mengelola sumber daya dengan lebih baik.
+**Bagaimana saya dapat menangani kumpulan data besar secara efisien di Aspose.Slides?**  
+Optimalkan pemrosesan data dan gunakan operasi batch untuk mengelola sumber daya dengan lebih baik.
 
-3. **Apakah mungkin untuk memperbarui presentasi PowerPoint yang ada menggunakan Aspose.Slides?**
-   - Ya, Anda dapat memuat presentasi yang ada, memodifikasinya, dan menyimpan perubahan Anda.
+**Apakah mungkin untuk memperbarui presentasi PowerPoint yang ada menggunakan Aspose.Slides?**  
+Ya, Anda dapat memuat presentasi yang ada, memodifikasinya, dan menyimpan perubahan Anda.
 
-4. **Bisakah saya menambahkan animasi khusus ke elemen bagan dengan Aspose.Slides?**
-   - Meskipun dukungan animasi langsung terbatas, peningkatan visual seperti gambar secara tidak langsung dapat meningkatkan keterlibatan.
+**Bisakah saya menambahkan animasi khusus ke elemen bagan dengan Aspose.Slides?**  
+Meskipun dukungan animasi langsung terbatas, peningkatan visual seperti gambar secara tidak langsung dapat meningkatkan keterlibatan.
 
-5. **Apa saja pilihan lisensi untuk menggunakan Aspose.Slides dalam proyek komersial?**
-   - Anda dapat memulai dengan uji coba gratis atau lisensi sementara dan membeli lisensi penuh untuk penggunaan komersial.
+**Apa saja pilihan lisensi untuk menggunakan Aspose.Slides dalam proyek komersial?**  
+Anda dapat memulai dengan uji coba gratis atau lisensi sementara dan membeli lisensi penuh untuk penggunaan komersial.

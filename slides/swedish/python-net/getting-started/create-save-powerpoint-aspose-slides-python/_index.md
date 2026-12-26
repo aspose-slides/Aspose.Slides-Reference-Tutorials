@@ -136,20 +136,20 @@ Vi uppmuntrar dig att prova implementeringen som diskuteras i den här guiden oc
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides`.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides`.
 
-2. **Kan jag spara presentationer i andra format än PPTX med hjälp av strömmar?**
-   - Ja, ange önskat format i `SaveFormat` när man ringer `save()`.
+**Kan jag spara presentationer i andra format än PPTX med hjälp av strömmar?**  
+Ja, ange önskat format i `SaveFormat` när man ringer `save()`.
 
-3. **Vilka är några vanliga problem med Aspose.Slides för Python?**
-   - Vanligtvis uppstår problem med installation eller licensering; se till att dina steg för installation och licensanskaffning följs korrekt.
+**Vilka är några vanliga problem med Aspose.Slides för Python?**  
+Vanligtvis uppstår problem med installation eller licensering; se till att dina steg för installation och licensanskaffning följs korrekt.
 
-4. **Är det möjligt att lägga till multimediaelement med den här metoden?**
-   - Ja, du kan lägga till bilder, ljud och videorutor programmatiskt.
+**Är det möjligt att lägga till multimediaelement med den här metoden?**  
+Ja, du kan lägga till bilder, ljud och videorutor programmatiskt.
 
-5. **Var kan jag hitta fler resurser för Aspose.Slides för Python?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och exempel.
+**Var kan jag hitta fler resurser för Aspose.Slides för Python?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och exempel.
 
 ## Resurser
 

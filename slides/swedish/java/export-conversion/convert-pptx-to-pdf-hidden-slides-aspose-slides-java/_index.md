@@ -139,16 +139,20 @@ Implementera den här lösningen i ditt nästa projekt. Om du stöter på några
 
 ## FAQ-sektion
 
-1. **Hur inkluderar jag bara specifika dolda bilder?**
-   - Aspose.Slides tillåter aktivering av alla dolda bilder globalt. För selektiv inkludering, överväg manuell bildhantering.
-2. **Kan den här processen automatiseras i batchläge?**
-   - Ja, automatisera konverteringen av flera PPTX-filer genom att iterera genom en katalog och tillämpa samma logik på varje fil.
-3. **Vad händer om jag stöter på licensproblem under utvärderingen?**
-   - Se till att din licens är korrekt konfigurerad med hjälp av `License` klass eller överväg att skaffa en tillfällig licens för fullständig åtkomst.
-4. **Hur kan jag anpassa PDF-utdatakvaliteten?**
-   - Utforska andra `PdfOptions` inställningar som JPEG-kvalitet och efterlevnadsnivå för att skräddarsy utskriften efter behov.
-5. **Finns det begränsningar för filstorleken vid konvertering av bilder?**
-   - Aspose.Slides hanterar stora filer effektivt, men se alltid till att ditt system har tillräckliga resurser för optimal prestanda.
+**Hur inkluderar jag bara specifika dolda bilder?**  
+Aspose.Slides tillåter aktivering av alla dolda bilder globalt. För selektiv inkludering, överväg manuell bildhantering.
+
+**Kan den här processen automatiseras i batchläge?**  
+Ja, automatisera konverteringen av flera PPTX-filer genom att iterera genom en katalog och tillämpa samma logik på varje fil.
+
+**Vad händer om jag stöter på licensproblem under utvärderingen?**  
+Se till att din licens är korrekt konfigurerad med hjälp av `License` klass eller överväg att skaffa en tillfällig licens för fullständig åtkomst.
+
+**Hur kan jag anpassa PDF-utdatakvaliteten?**  
+Utforska andra `PdfOptions` inställningar som JPEG-kvalitet och efterlevnadsnivå för att skräddarsy utskriften efter behov.
+
+**Finns det begränsningar för filstorleken vid konvertering av bilder?**  
+Aspose.Slides hanterar stora filer effektivt, men se alltid till att ditt system har tillräckliga resurser för optimal prestanda.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

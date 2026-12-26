@@ -120,16 +120,21 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 VBA
 **다음 단계**: 이러한 기술을 다양한 유형의 프레젠테이션에 적용해 보거나 이 기능을 더 큰 자동화 워크플로에 통합해 보세요.
 
 ## FAQ 섹션
-1. **모든 VBA 모듈을 한 번에 제거할 수 있나요?**
-   - 네, 반복합니다 `document.vba_project.modules` 그리고 루프 내에서 각각을 제거합니다.
-2. **프레젠테이션에 매크로가 없으면 어떻게 되나요?**
-   - 스크립트는 변경 사항을 만들지 않습니다. 입력 파일에 VBA 코드가 포함되어 있는지 확인하세요.
-3. **여러 개의 매크로 모듈이 있는 프레젠테이션을 어떻게 처리할 수 있나요?**
-   - 루프를 사용하여 모든 것을 반복합니다. `document.vba_project.modules` 필요에 따라 각각 제거하세요.
-4. **Python용 Aspose.Slides는 대용량 파일에 적합합니까?**
-   - 네, 방대한 PowerPoint 파일을 효율적으로 처리하도록 설계되었습니다.
-5. **고급 기능에 대한 자세한 정보는 어디에서 얻을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.
+
+**모든 VBA 모듈을 한 번에 제거할 수 있나요?**  
+네, 반복합니다 `document.vba_project.modules` 그리고 루프 내에서 각각을 제거합니다.
+
+**프레젠테이션에 매크로가 없으면 어떻게 되나요?**  
+스크립트는 변경 사항을 만들지 않습니다. 입력 파일에 VBA 코드가 포함되어 있는지 확인하세요.
+
+**여러 개의 매크로 모듈이 있는 프레젠테이션을 어떻게 처리할 수 있나요?**  
+루프를 사용하여 모든 것을 반복합니다. `document.vba_project.modules` 필요에 따라 각각 제거하세요.
+
+**Python용 Aspose.Slides는 대용량 파일에 적합합니까?**  
+네, 방대한 PowerPoint 파일을 효율적으로 처리하도록 설계되었습니다.
+
+**고급 기능에 대한 자세한 정보는 어디에서 얻을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Python .NET 참조](https://reference.aspose.com/slides/python-net/)

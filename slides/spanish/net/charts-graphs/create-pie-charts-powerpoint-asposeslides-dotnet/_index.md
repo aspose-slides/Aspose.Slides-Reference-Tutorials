@@ -181,9 +181,12 @@ Ya dominas los fundamentos de la creación y configuración de gráficos circula
 - Comparta sus creaciones para demostrar el poder de la visualización de datos automatizada.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes empezar con una prueba gratuita. Para un uso prolongado, considera comprar una licencia.
-2. **¿Cómo personalizo los colores de los gráficos circulares?**
-   - Usar `IsColorVaried` en el `ParentSeriesGroup` para permitir colores de corte variados.
-3. **¿Qué pasa si mi presentación es lenta cuando manejo muchos gráficos?**
-   - Optimice reduciendo la complejidad de los datos y reutilizando los objetos del gráfico siempre que sea posible.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes empezar con una prueba gratuita. Para un uso prolongado, considera comprar una licencia.
+
+**¿Cómo personalizo los colores de los gráficos circulares?**  
+Usar `IsColorVaried` en el `ParentSeriesGroup` para permitir colores de corte variados.
+
+**¿Qué pasa si mi presentación es lenta cuando manejo muchos gráficos?**  
+Optimice reduciendo la complejidad de los datos y reutilizando los objetos del gráfico siempre que sea posible.

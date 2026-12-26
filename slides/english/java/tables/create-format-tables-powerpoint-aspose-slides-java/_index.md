@@ -167,16 +167,21 @@ Consider exploring additional features of Aspose.Slides, such as adding charts o
 We encourage you to experiment with these capabilities and integrate them into your projects!
 
 ## FAQ Section
-1. **How do I set different border colors for each cell?**
-   - Modify the `setCellBorder` method to apply unique colors per cell.
-2. **Can I merge non-adjacent cells?**
-   - Currently, Aspose.Slides supports merging adjacent cells only.
-3. **Is it possible to add more than one table on a slide?**
-   - Yes, simply repeat the process of adding tables using `addTable`.
-4. **What if my presentation has multiple slides?**
-   - Access any slide by its index using `get_Item(index)`.
-5. **How do I handle exceptions when saving presentations?**
-   - Implement try-catch blocks around your save logic to manage potential errors gracefully.
+
+**How do I set different border colors for each cell?**  
+Modify the `setCellBorder` method to apply unique colors per cell.
+
+**Can I merge non-adjacent cells?**  
+Currently, Aspose.Slides supports merging adjacent cells only.
+
+**Is it possible to add more than one table on a slide?**  
+Yes, simply repeat the process of adding tables using `addTable`.
+
+**What if my presentation has multiple slides?**  
+Access any slide by its index using `get_Item(index)`.
+
+**How do I handle exceptions when saving presentations?**  
+Implement try-catch blocks around your save logic to manage potential errors gracefully.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for Java Reference](https://reference.aspose.com/slides/java/)

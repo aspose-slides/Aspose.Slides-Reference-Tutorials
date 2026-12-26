@@ -116,16 +116,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides .NET programmge
 Bereit für die Implementierung? Testen Sie die Lösung noch heute und optimieren Sie Ihre Präsentationsaktualisierungen!
 
 ## FAQ-Bereich
-1. **Was ist, wenn mein Diagramm nicht auf der ersten Folie ist?**
-   - Passen Sie den Folienindex an `presentation.Slides[index]` entsprechend.
-2. **Kann ich Bereiche für mehrere Diagramme gleichzeitig festlegen?**
-   - Ja, iterieren Sie über jedes Diagrammobjekt und wenden Sie `SetRange`.
-3. **Wie gehe ich mit großen Datensätzen in Aspose.Slides um?**
-   - Teilen Sie Daten in kleinere Blöcke auf oder optimieren Sie Ihre Verarbeitungslogik.
-4. **Ist es möglich, Excel direkt mit Aspose.Slides zu verbinden?**
-   - Derzeit müssen Sie den Bereich wie oben gezeigt manuell einstellen.
-5. **Welche Probleme treten häufig beim Festlegen von Diagrammdatenbereichen auf?**
-   - Zu den häufigsten Problemen zählen eine falsche Bereichssyntax und falsch identifizierte Folienindizes.
+
+**Was ist, wenn mein Diagramm nicht auf der ersten Folie ist?**  
+Passen Sie den Folienindex an `presentation.Slides[index]` entsprechend.
+
+**Kann ich Bereiche für mehrere Diagramme gleichzeitig festlegen?**  
+Ja, iterieren Sie über jedes Diagrammobjekt und wenden Sie `SetRange`.
+
+**Wie gehe ich mit großen Datensätzen in Aspose.Slides um?**  
+Teilen Sie Daten in kleinere Blöcke auf oder optimieren Sie Ihre Verarbeitungslogik.
+
+**Ist es möglich, Excel direkt mit Aspose.Slides zu verbinden?**  
+Derzeit müssen Sie den Bereich wie oben gezeigt manuell einstellen.
+
+**Welche Probleme treten häufig beim Festlegen von Diagrammdatenbereichen auf?**  
+Zu den häufigsten Problemen zählen eine falsche Bereichssyntax und falsch identifizierte Folienindizes.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

@@ -136,16 +136,21 @@ Explore further customization options within Aspose.Slides, such as adding anima
 Try implementing these steps in your next project to see how easily you can create professional-grade presentation visuals!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for .NET?**
-   - Use the provided installation commands for .NET CLI or Package Manager.
-2. **Can I apply different gradient styles other than two-color gradients?**
-   - Yes, explore `GradientStyle` settings to customize further.
-3. **What should I do if my rendered images look distorted?**
-   - Check your rendering dimensions and ensure correct aspect ratios are maintained.
-4. **Is Aspose.Slides compatible with .NET Core?**
-   - Absolutely! It's designed for both .NET Framework and .NET Core.
-5. **Where can I find more resources on advanced features?**
-   - Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and examples.
+
+**How do I install Aspose.Slides for .NET?**  
+Use the provided installation commands for .NET CLI or Package Manager.
+
+**Can I apply different gradient styles other than two-color gradients?**  
+Yes, explore `GradientStyle` settings to customize further.
+
+**What should I do if my rendered images look distorted?**  
+Check your rendering dimensions and ensure correct aspect ratios are maintained.
+
+**Is Aspose.Slides compatible with .NET Core?**  
+Absolutely! It's designed for both .NET Framework and .NET Core.
+
+**Where can I find more resources on advanced features?**  
+Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Reference](https://reference.aspose.com/slides/net/)

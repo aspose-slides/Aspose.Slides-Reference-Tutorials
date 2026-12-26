@@ -124,16 +124,21 @@ Siga las mejores prácticas para la administración de memoria .NET para mejorar
 A lo largo de este tutorial, aprendió a cargar y mostrar puntos de datos de gráficos utilizando **Aspose.Slides para .NET**Siguiendo estos pasos, podrá manipular gráficos de presentación de forma eficiente en sus aplicaciones. Considere explorar funciones adicionales de Aspose.Slides, como crear presentaciones desde cero o modificar las existentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo múltiples series en un gráfico?**
-   - Iterar a través de `chart.ChartData.Series` para acceder a cada serie individualmente.
-2. **¿Puedo extraer puntos de datos de gráficos en diferentes diapositivas?**
-   - Sí, pasar por el bucle `presentation.Slides` y repita el proceso de extracción del gráfico para cada diapositiva.
-3. **¿Qué pasa si mi presentación no contiene gráficos?**
-   - Implementar controles para garantizar que las formas se moldeen a `Chart` objetos sólo cuando sea apropiado.
-4. **¿Cómo actualizo un valor de punto de datos en el gráfico?**
-   - Acceda al deseado `IChartDataPoint` y modificar su `Value` propiedad en consecuencia.
-5. **¿Hay alguna manera de guardar los cambios en la presentación?**
-   - Sí, usa el `presentation.Save()` método con el formato deseado después de realizar las modificaciones.
+
+**¿Cómo manejo múltiples series en un gráfico?**  
+Iterar a través de `chart.ChartData.Series` para acceder a cada serie individualmente.
+
+**¿Puedo extraer puntos de datos de gráficos en diferentes diapositivas?**  
+Sí, pasar por el bucle `presentation.Slides` y repita el proceso de extracción del gráfico para cada diapositiva.
+
+**¿Qué pasa si mi presentación no contiene gráficos?**  
+Implementar controles para garantizar que las formas se moldeen a `Chart` objetos sólo cuando sea apropiado.
+
+**¿Cómo actualizo un valor de punto de datos en el gráfico?**  
+Acceda al deseado `IChartDataPoint` y modificar su `Value` propiedad en consecuencia.
+
+**¿Hay alguna manera de guardar los cambios en la presentación?**  
+Sí, usa el `presentation.Save()` método con el formato deseado después de realizar las modificaciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

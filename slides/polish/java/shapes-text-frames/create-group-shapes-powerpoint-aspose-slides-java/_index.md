@@ -140,20 +140,20 @@ Nauczyłeś się, jak tworzyć i konfigurować kształty grupowe w programie Pow
 
 ## Sekcja FAQ
 
-1. **Co to jest kształt grupy?**
-   - Pojemnik na wiele kształtów, który można jednocześnie przenosić, zmieniać ich rozmiar i formatować.
+**Co to jest kształt grupy?**  
+Pojemnik na wiele kształtów, który można jednocześnie przenosić, zmieniać ich rozmiar i formatować.
 
-2. **Czy mogę dodać inne typy kształtów w obrębie grupy?**
-   - Tak, w kształcie grupy możesz uwzględnić różne kształty, takie jak okręgi, linie lub pola tekstowe.
+**Czy mogę dodać inne typy kształtów w obrębie grupy?**  
+Tak, w kształcie grupy możesz uwzględnić różne kształty, takie jak okręgi, linie lub pola tekstowe.
 
-3. **Jak zmienić kolor ramki grupy?**
-   - Używać `ShapeFrame` właściwości umożliwiające określenie koloru wypełnienia i widoczności.
+**Jak zmienić kolor ramki grupy?**  
+Używać `ShapeFrame` właściwości umożliwiające określenie koloru wypełnienia i widoczności.
 
-4. **Jakie są najczęstsze problemy przy tworzeniu kształtów grupowych?**
-   - Upewnij się, że wszystkie zależności zostały poprawnie uwzględnione; wycieki pamięci mogą wystąpić, jeśli zasoby nie zostaną odpowiednio rozdysponowane.
+**Jakie są najczęstsze problemy przy tworzeniu kształtów grupowych?**  
+Upewnij się, że wszystkie zależności zostały poprawnie uwzględnione; wycieki pamięci mogą wystąpić, jeśli zasoby nie zostaną odpowiednio rozdysponowane.
 
-5. **Czy mogę tworzyć zagnieżdżone kształty grupowe?**
-   - Tak, można zagnieżdżać kształty grupowe jeden w drugim, tworząc w ten sposób złożone struktury układu.
+**Czy mogę tworzyć zagnieżdżone kształty grupowe?**  
+Tak, można zagnieżdżać kształty grupowe jeden w drugim, tworząc w ten sposób złożone struktury układu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

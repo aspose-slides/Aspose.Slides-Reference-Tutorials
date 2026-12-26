@@ -135,20 +135,21 @@ Fedezze fel a továbbiakat kísérletezve különböző diaelemekkel, például 
 **Készen állsz fejleszteni prezentációs készségeidet?** Merülj el az Aspose.Slides világában még ma, és alakítsd át a diák létrehozásának módját!
 
 ## GYIK szekció (H2)
-1. **Hogyan szabhatom testre a szöveg színét az Aspose.Slides-ban?**
-   - Használd a `PortionFormat.FillFormat` tulajdonsággal beállíthatja a szövegrészek kívánt kitöltési színét.
 
-2. **Hozzáadhatok felsoroláspontokat az Aspose.Slides segítségével?**
-   - Igen, konfigurálja a `Paragraph.ParagraphFormat.Bullet.Type` és `Paragraph.ParagraphFormat.Bullet.Char` tulajdonságok.
+**Hogyan szabhatom testre a szöveg színét az Aspose.Slides-ban?**  
+Használd a `PortionFormat.FillFormat` tulajdonsággal beállíthatja a szövegrészek kívánt kitöltési színét.
 
-3. **Lehetséges egyszerre több bekezdést formázni?**
-   - Bár az egyéni testreszabás egyszerű, érdemes lehet a bekezdéseken keresztül végighaladni a tömeges formázási módosítások alkalmazásához.
+**Hozzáadhatok felsoroláspontokat az Aspose.Slides segítségével?**  
+Igen, konfigurálja a `Paragraph.ParagraphFormat.Bullet.Type` és `Paragraph.ParagraphFormat.Bullet.Char` tulajdonságok.
 
-4. **Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**
-   - Optimalizáljon az erőforrás-igényes elemek minimalizálásával és a nem használt tárgyak rendszeres selejtezésével.
+**Lehetséges egyszerre több bekezdést formázni?**  
+Bár az egyéni testreszabás egyszerű, érdemes lehet a bekezdéseken keresztül végighaladni a tömeges formázási módosítások alkalmazásához.
 
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Nézd meg a [Aspose.Slides GitHub repository](https://github.com/aspose-slides/Aspose.Slides-for-.NET) közösség által begyűjtött minták esetében.
+**Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**  
+Optimalizáljon az erőforrás-igényes elemek minimalizálásával és a nem használt tárgyak rendszeres selejtezésével.
+
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Nézd meg a [Aspose.Slides GitHub repository](https://github.com/aspose-slides/Aspose.Slides-for-.NET) közösség által begyűjtött minták esetében.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

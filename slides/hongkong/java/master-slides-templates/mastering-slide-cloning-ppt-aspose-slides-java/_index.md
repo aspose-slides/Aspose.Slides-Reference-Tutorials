@@ -106,16 +106,22 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 ## 結論
 在本教學中，您學習如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中複製投影片。此強大的功能可以節省時間並確保簡報的一致性。若要繼續探索 Aspose.Slides 提供的功能，請考慮深入了解更進階的功能，例如投影片切換或資料驅動的內容產生。
 ## 常見問題部分
-1. **Aspose.Slides 所需的最低 JDK 版本是多少？**
-   - 建議使用 JDK 16 或更高版本。
-2. **使用 Maven 時如何解決「ClassNotFoundException」？**
-   - 確保您的 `pom.xml` 文件包含正確的依賴項，並且您已重新載入專案依賴項。
-3. **我可以在不同的簡報之間複製投影片嗎？**
-   - 是的，您可以使用類似的方法透過將兩個簡報載入到單獨的物件中來實現這一點。
-4. **Aspose.Slides 有哪些常見的效能問題？**
-   - 由於未處理而導致記憶體洩漏 `Presentation` 處理大文件時實例和過多的資源使用。
-5. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+
+**Aspose.Slides 所需的最低 JDK 版本是多少？**  
+建議使用 JDK 16 或更高版本。
+
+**使用 Maven 時如何解決「ClassNotFoundException」？**  
+確保您的 `pom.xml` 文件包含正確的依賴項，並且您已重新載入專案依賴項。
+
+**我可以在不同的簡報之間複製投影片嗎？**  
+是的，您可以使用類似的方法透過將兩個簡報載入到單獨的物件中來實現這一點。
+
+**Aspose.Slides 有哪些常見的效能問題？**  
+由於未處理而導致記憶體洩漏 `Presentation` 處理大文件時實例和過多的資源使用。
+
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+
 ## 資源
 - 文件: [Aspose.Slides Java API參考](https://reference.aspose.com/slides/java/)
 - 下載： [Aspose.Slides for Java 版本](https://releases.aspose.com/slides/java/)

@@ -142,20 +142,21 @@ W tym samouczku dowiedziałeś się, jak wydajnie aktualizować tabele programu 
 **Wezwanie do działania**:Wypróbuj te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
 
-2. **Czy mogę aktualizować wiele tabel jednocześnie?**
-   - Tak, przejrzyj wszystkie slajdy i kształty, aby zlokalizować i zaktualizować każdą tabelę osobno.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
 
-3. **Co zrobić, jeśli moja prezentacja nie zawiera żadnych tabel?**
-   - Przed próbą aktualizacji upewnij się, że kod sprawdza obecność wartości null.
+**Czy mogę aktualizować wiele tabel jednocześnie?**  
+Tak, przejrzyj wszystkie slajdy i kształty, aby zlokalizować i zaktualizować każdą tabelę osobno.
 
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga zakupu lub uzyskania tymczasowej licencji.
+**Co zrobić, jeśli moja prezentacja nie zawiera żadnych tabel?**  
+Przed próbą aktualizacji upewnij się, że kod sprawdza obecność wartości null.
 
-5. **Czy mogę formatować komórki tabeli za pomocą Aspose.Slides?**
-   - Tak, możesz stosować różne opcje formatowania, takie jak rozmiar czcionki i kolor, korzystając z API biblioteki.
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga zakupu lub uzyskania tymczasowej licencji.
+
+**Czy mogę formatować komórki tabeli za pomocą Aspose.Slides?**  
+Tak, możesz stosować różne opcje formatowania, takie jak rozmiar czcionki i kolor, korzystając z API biblioteki.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

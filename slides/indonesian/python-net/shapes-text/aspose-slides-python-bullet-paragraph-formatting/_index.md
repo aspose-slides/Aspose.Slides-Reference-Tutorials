@@ -177,16 +177,20 @@ Langkah selanjutnya? Cobalah mengintegrasikan keterampilan ini ke dalam proyek A
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk memformat teks di PowerPoint menggunakan Python?**
-   - Gunakan Aspose.Slides untuk kontrol yang tepat atas pemformatan paragraf dan poin.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Berlari `pip install aspose.slides` di terminal atau command prompt Anda.
-3. **Bisakah saya menyesuaikan simbol poin dengan Aspose.Slides?**
-   - Ya, gunakan `bullet.char` atribut untuk menentukan simbol kustom.
-4. **Apa yang harus saya pertimbangkan untuk kinerja saat menggunakan Aspose.Slides?**
-   - Optimalkan penggunaan sumber daya dan ikuti praktik manajemen memori Python.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci.
+**Apa cara terbaik untuk memformat teks di PowerPoint menggunakan Python?**  
+Gunakan Aspose.Slides untuk kontrol yang tepat atas pemformatan paragraf dan poin.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Berlari `pip install aspose.slides` di terminal atau command prompt Anda.
+
+**Bisakah saya menyesuaikan simbol poin dengan Aspose.Slides?**  
+Ya, gunakan `bullet.char` atribut untuk menentukan simbol kustom.
+
+**Apa yang harus saya pertimbangkan untuk kinerja saat menggunakan Aspose.Slides?**  
+Optimalkan penggunaan sumber daya dan ikuti praktik manajemen memori Python.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan terperinci.
 
 ## Sumber daya
 

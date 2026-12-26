@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách nhúng hiệu quả các tệp Excel dưới dạng đối tượng OLE bằng Aspose.Slides for Java. Thử nghiệm với các cấu hình khác nhau và khám phá thêm các chức năng mà thư viện cung cấp. Các bước tiếp theo bao gồm tích hợp các kỹ thuật này vào các dự án lớn hơn hoặc khám phá thêm các khả năng của Aspose.Slides. Chúng tôi khuyến khích triển khai các giải pháp này trong các bài thuyết trình của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Khung đối tượng OLE là gì?**
-   - Khung đối tượng OLE cho phép nhúng các tài liệu bên ngoài như tệp Excel vào trong trang trình bày.
-2. **Tôi có thể tùy chỉnh kích thước của đối tượng nhúng không?**
-   - Có, hãy chỉ định kích thước khi thêm khung đối tượng OLE vào mã của bạn.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và giải phóng tài nguyên kịp thời.
-4. **Những loại tệp nào có thể được nhúng dưới dạng đối tượng OLE với Aspose.Slides?**
-   - Các định dạng được hỗ trợ phổ biến bao gồm Excel, Word, PDF, v.v.
-5. **Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
+
+**Khung đối tượng OLE là gì?**  
+Khung đối tượng OLE cho phép nhúng các tài liệu bên ngoài như tệp Excel vào trong trang trình bày.
+
+**Tôi có thể tùy chỉnh kích thước của đối tượng nhúng không?**  
+Có, hãy chỉ định kích thước khi thêm khung đối tượng OLE vào mã của bạn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và giải phóng tài nguyên kịp thời.
+
+**Những loại tệp nào có thể được nhúng dưới dạng đối tượng OLE với Aspose.Slides?**  
+Các định dạng được hỗ trợ phổ biến bao gồm Excel, Word, PDF, v.v.
+
+**Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/)

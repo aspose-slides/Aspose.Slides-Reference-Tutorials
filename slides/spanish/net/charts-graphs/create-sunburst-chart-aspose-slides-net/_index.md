@@ -146,20 +146,20 @@ Crear un gráfico de rayos de sol con Aspose.Slides .NET es sencillo una vez que
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un gráfico Sunburst?**
-   - Un gráfico de rayos de sol representa visualmente los datos jerárquicos como anillos concéntricos, ideales para mostrar relaciones entre categorías.
+**¿Qué es un gráfico Sunburst?**  
+Un gráfico de rayos de sol representa visualmente los datos jerárquicos como anillos concéntricos, ideales para mostrar relaciones entre categorías.
 
-2. **¿Puedo personalizar los colores del gráfico de rayos de sol?**
-   - Sí, Aspose.Slides permite una amplia personalización, incluidos esquemas de color para diferentes niveles.
+**¿Puedo personalizar los colores del gráfico de rayos de sol?**  
+Sí, Aspose.Slides permite una amplia personalización, incluidos esquemas de color para diferentes niveles.
 
-3. **¿Es posible integrar un gráfico de rayos solares con fuentes de datos en vivo?**
-   - Si bien la integración directa no está disponible de inmediato, puedes actualizar los datos manualmente o mediante scripts.
+**¿Es posible integrar un gráfico de rayos solares con fuentes de datos en vivo?**  
+Si bien la integración directa no está disponible de inmediato, puedes actualizar los datos manualmente o mediante scripts.
 
-4. **¿Cómo manejo conjuntos de datos grandes en un gráfico Sunburst?**
-   - Simplifique agregando categorías y centrándose en las jerarquías clave para mantener la legibilidad.
+**¿Cómo manejo conjuntos de datos grandes en un gráfico Sunburst?**  
+Simplifique agregando categorías y centrándose en las jerarquías clave para mantener la legibilidad.
 
-5. **¿Cuáles son algunas alternativas a Aspose.Slides para crear gráficos en .NET?**
-   - Otras bibliotecas incluyen Microsoft Office Interop, Open XML SDK y herramientas de terceros como DevExpress o Telerik.
+**¿Cuáles son algunas alternativas a Aspose.Slides para crear gráficos en .NET?**  
+Otras bibliotecas incluyen Microsoft Office Interop, Open XML SDK y herramientas de terceros como DevExpress o Telerik.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -140,16 +140,20 @@ Untuk terus menjelajah, pertimbangkan untuk bereksperimen dengan pengaturan yang
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur beberapa izin pada PDF?**
-   - Gabungkan izin menggunakan operator bitwise OR, seperti yang ditunjukkan dalam tutorial.
-2. **Bisakah saya mengubah kata sandi setelah mengaturnya?**
-   - Ya, Anda dapat mengkonfigurasi ulang `PdfOptions` dan simpan lagi dengan kata sandi baru.
-3. **Apa yang terjadi jika saya tidak membuang objek Presentasi?**
-   - Ini dapat menyebabkan kebocoran memori; selalu gunakan blok try-finally untuk pembersihan sumber daya.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi Java?**
-   - Disarankan untuk menggunakan Java 8 atau yang lebih baru, tetapi pastikan kompatibilitasnya dengan memeriksa dokumentasi resmi.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
+**Bagaimana cara mengatur beberapa izin pada PDF?**  
+Gabungkan izin menggunakan operator bitwise OR, seperti yang ditunjukkan dalam tutorial.
+
+**Bisakah saya mengubah kata sandi setelah mengaturnya?**  
+Ya, Anda dapat mengkonfigurasi ulang `PdfOptions` dan simpan lagi dengan kata sandi baru.
+
+**Apa yang terjadi jika saya tidak membuang objek Presentasi?**  
+Ini dapat menyebabkan kebocoran memori; selalu gunakan blok try-finally untuk pembersihan sumber daya.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi Java?**  
+Disarankan untuk menggunakan Java 8 atau yang lebih baru, tetapi pastikan kompatibilitasnya dengan memeriksa dokumentasi resmi.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 

@@ -147,16 +147,20 @@ Klaar om te beginnen met het automatiseren van uw presentatiebewerkingen? Implem
 
 ## FAQ-sectie
 
-1. **Kan ik tekst in knooppunten in meerdere dia's tegelijk wijzigen?**
-   - Ja, u kunt door de vormen van elke dia heen lopen om de benodigde wijzigingen door te voeren.
-2. **Hoe ga ik om met verschillende SmartArt-indelingen?**
-   - Gebruik de juiste `SmartArtLayoutType` wanneer u uw SmartArt-afbeelding toevoegt.
-3. **Wat als mijn presentatie met een wachtwoord is beveiligd?**
-   - Zorg ervoor dat u over het juiste wachtwoord of de juiste machtigingen beschikt om de presentatie te kunnen wijzigen.
-4. **Is het mogelijk om tekst in andere elementen te wijzigen met Aspose.Slides?**
-   - Absoluut! Je kunt tekstvakken, grafieken en meer bewerken met Aspose.Slides.
-5. **Wat gebeurt er als ik vergeet mijn presentatieobject te verwijderen?**
-   - Als u de bronnen niet verwijdert, kunnen er geheugenlekken ontstaan. Zorg er daarom altijd voor dat de bronnen worden vrijgegeven.
+**Kan ik tekst in knooppunten in meerdere dia's tegelijk wijzigen?**  
+Ja, u kunt door de vormen van elke dia heen lopen om de benodigde wijzigingen door te voeren.
+
+**Hoe ga ik om met verschillende SmartArt-indelingen?**  
+Gebruik de juiste `SmartArtLayoutType` wanneer u uw SmartArt-afbeelding toevoegt.
+
+**Wat als mijn presentatie met een wachtwoord is beveiligd?**  
+Zorg ervoor dat u over het juiste wachtwoord of de juiste machtigingen beschikt om de presentatie te kunnen wijzigen.
+
+**Is het mogelijk om tekst in andere elementen te wijzigen met Aspose.Slides?**  
+Absoluut! Je kunt tekstvakken, grafieken en meer bewerken met Aspose.Slides.
+
+**Wat gebeurt er als ik vergeet mijn presentatieobject te verwijderen?**  
+Als u de bronnen niet verwijdert, kunnen er geheugenlekken ontstaan. Zorg er daarom altijd voor dat de bronnen worden vrijgegeven.
 
 ## Bronnen
 

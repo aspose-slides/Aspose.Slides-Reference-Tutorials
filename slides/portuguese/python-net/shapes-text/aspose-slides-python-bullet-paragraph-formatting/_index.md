@@ -177,16 +177,20 @@ Próximos passos? Experimente integrar essas habilidades aos seus projetos ou ex
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de formatar texto no PowerPoint usando Python?**
-   - Use o Aspose.Slides para controle preciso sobre a formatação de parágrafos e marcadores.
-2. **Como instalo o Aspose.Slides para Python?**
-   - Correr `pip install aspose.slides` no seu terminal ou prompt de comando.
-3. **Posso personalizar símbolos de marcadores com o Aspose.Slides?**
-   - Sim, use o `bullet.char` atributo para definir símbolos personalizados.
-4. **O que devo considerar em termos de desempenho ao usar o Aspose.Slides?**
-   - Otimize o uso de recursos e siga as práticas de gerenciamento de memória do Python.
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados.
+**Qual é a melhor maneira de formatar texto no PowerPoint usando Python?**  
+Use o Aspose.Slides para controle preciso sobre a formatação de parágrafos e marcadores.
+
+**Como instalo o Aspose.Slides para Python?**  
+Correr `pip install aspose.slides` no seu terminal ou prompt de comando.
+
+**Posso personalizar símbolos de marcadores com o Aspose.Slides?**  
+Sim, use o `bullet.char` atributo para definir símbolos personalizados.
+
+**O que devo considerar em termos de desempenho ao usar o Aspose.Slides?**  
+Otimize o uso de recursos e siga as práticas de gerenciamento de memória do Python.
+
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visita [Documentação Aspose](https://reference.aspose.com/slides/python-net/) para guias detalhados.
 
 ## Recursos
 

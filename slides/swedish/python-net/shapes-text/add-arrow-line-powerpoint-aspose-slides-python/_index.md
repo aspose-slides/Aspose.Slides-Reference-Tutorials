@@ -147,16 +147,21 @@ Experimentera med olika stilar och konfigurationer för att se vad som bäst pas
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt och se effekten på nära håll!
 
 ## FAQ-sektion
-1. **Hur ändrar jag linjefärgen?**
-   - Ändra `shape.line_format.fill_format.solid_fill_color.color` med valfri önskad `drawing.Color`.
-2. **Kan jag lägga till flera pilformade linjer på en bild?**
-   - Ja, upprepa processen för varje rad du behöver lägga till.
-3. **Är det möjligt att använda olika pilspetsstilar samtidigt?**
-   - Absolut! Du kan ställa in distinkta stilar och längder i båda ändar av linjen.
-4. **Vad händer om min presentationsfil är stor?**
-   - Överväg att dela upp komplexa presentationer i mindre filer eller avsnitt för bättre prestanda.
-5. **Hur felsöker jag problem med installationen av Aspose.Slides?**
-   - Se till att du har den senaste versionen installerad, kontrollera kompatibiliteten med din Python-version och läs den officiella dokumentationen för felsökningstips.
+
+**Hur ändrar jag linjefärgen?**  
+Ändra `shape.line_format.fill_format.solid_fill_color.color` med valfri önskad `drawing.Color`.
+
+**Kan jag lägga till flera pilformade linjer på en bild?**  
+Ja, upprepa processen för varje rad du behöver lägga till.
+
+**Är det möjligt att använda olika pilspetsstilar samtidigt?**  
+Absolut! Du kan ställa in distinkta stilar och längder i båda ändar av linjen.
+
+**Vad händer om min presentationsfil är stor?**  
+Överväg att dela upp komplexa presentationer i mindre filer eller avsnitt för bättre prestanda.
+
+**Hur felsöker jag problem med installationen av Aspose.Slides?**  
+Se till att du har den senaste versionen installerad, kontrollera kompatibiliteten med din Python-version och läs den officiella dokumentationen för felsökningstips.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -94,16 +94,22 @@ Seguir las mejores prácticas ayudará a mantener un rendimiento óptimo al trab
 En este tutorial, explicamos cómo rotar los títulos de los ejes de los gráficos con Aspose.Slides para Java. Esta función puede mejorar significativamente el impacto visual de sus presentaciones de PowerPoint. Para explorar más funciones, consulte [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Próximos pasos**:Experimente con diferentes tipos de gráficos y configuraciones para descubrir nuevas formas de mejorar sus presentaciones.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una biblioteca para crear, modificar y convertir archivos de PowerPoint en aplicaciones Java.
-2. **¿Cómo puedo girar otros elementos además de los títulos de los ejes?**
-   - Utilice métodos de formato de bloque de texto similares en diferentes objetos de diapositiva.
-3. **¿Se puede utilizar esta funcionalidad con versiones anteriores de Aspose.Slides?**
-   - Si es posible, consulte la documentación para conocer las características y la compatibilidad específicas de la versión.
-4. **¿Qué pasa si mi gráfico no se muestra después de guardarlo?**
-   - Asegúrese de que todos los recursos se administren y guarden correctamente dentro de los bloques try-finally.
-5. **¿Cómo giro los títulos del eje horizontal?**
-   - Aplicar métodos similares en el `HorizontalAxis` objeto de su gráfico.
+
+**¿Qué es Aspose.Slides para Java?**  
+Una biblioteca para crear, modificar y convertir archivos de PowerPoint en aplicaciones Java.
+
+**¿Cómo puedo girar otros elementos además de los títulos de los ejes?**  
+Utilice métodos de formato de bloque de texto similares en diferentes objetos de diapositiva.
+
+**¿Se puede utilizar esta funcionalidad con versiones anteriores de Aspose.Slides?**  
+Si es posible, consulte la documentación para conocer las características y la compatibilidad específicas de la versión.
+
+**¿Qué pasa si mi gráfico no se muestra después de guardarlo?**  
+Asegúrese de que todos los recursos se administren y guarden correctamente dentro de los bloques try-finally.
+
+**¿Cómo giro los títulos del eje horizontal?**  
+Aplicar métodos similares en el `HorizontalAxis` objeto de su gráfico.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)

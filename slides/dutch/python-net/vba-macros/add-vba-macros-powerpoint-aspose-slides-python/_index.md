@@ -177,16 +177,20 @@ Klaar om verder te gaan? Probeer deze technieken eens in je volgende project!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt bewerken en maken met behulp van Python.
-2. **Kan ik VBA-macro's toevoegen zonder licentie?**
-   - Ja, maar de gratis proefversie heeft beperkingen qua functies.
-3. **Hoe los ik problemen op als mijn macro niet werkt?**
-   - Controleer uw VBA-code op syntaxisfouten en zorg dat alle bibliotheekpaden correct zijn.
-4. **Welke andere programmeertalen kunnen Aspose.Slides gebruiken?**
-   - Aspose.Slides is ook beschikbaar voor .NET, Java en C++.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Wat is Aspose.Slides voor Python?**  
+Het is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt bewerken en maken met behulp van Python.
+
+**Kan ik VBA-macro's toevoegen zonder licentie?**  
+Ja, maar de gratis proefversie heeft beperkingen qua functies.
+
+**Hoe los ik problemen op als mijn macro niet werkt?**  
+Controleer uw VBA-code op syntaxisfouten en zorg dat alle bibliotheekpaden correct zijn.
+
+**Welke andere programmeertalen kunnen Aspose.Slides gebruiken?**  
+Aspose.Slides is ook beschikbaar voor .NET, Java en C++.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 

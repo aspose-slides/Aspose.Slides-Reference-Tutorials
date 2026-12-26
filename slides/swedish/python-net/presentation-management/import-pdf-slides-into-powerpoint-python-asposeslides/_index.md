@@ -125,16 +125,20 @@ Du har nu lärt dig hur du importerar bilder från en PDF-fil till PowerPoint me
 
 ## FAQ-sektion
 
-1. **Kan jag importera flera PDF-filer till en enda PowerPoint-presentation?**
-   - Ja, du kan ringa `add_from_pdf` flera gånger för olika PDF-filer.
-2. **Vilka filformat stöds av Aspose.Slides?**
-   - Aspose.Slides stöder olika format, inklusive PPTX och PDF, för in-/utdataoperationer.
-3. **Krävs en betald licens för att använda Aspose.Slides Python?**
-   - En gratis testlicens finns tillgänglig, men en betald version erbjuder fler funktioner och support.
-4. **Hur kan jag felsöka importfel?**
-   - Kontrollera sökvägarna till filerna, se till att dina PDF-filer inte är lösenordsskyddade och verifiera att Aspose.Slides är korrekt installerat.
-5. **Kan den här funktionen integreras med andra Python-bibliotek eller -applikationer?**
-   - Ja, Aspose.Slides kan enkelt integreras i större arbetsflöden med hjälp av dess omfattande API.
+**Kan jag importera flera PDF-filer till en enda PowerPoint-presentation?**  
+Ja, du kan ringa `add_from_pdf` flera gånger för olika PDF-filer.
+
+**Vilka filformat stöds av Aspose.Slides?**  
+Aspose.Slides stöder olika format, inklusive PPTX och PDF, för in-/utdataoperationer.
+
+**Krävs en betald licens för att använda Aspose.Slides Python?**  
+En gratis testlicens finns tillgänglig, men en betald version erbjuder fler funktioner och support.
+
+**Hur kan jag felsöka importfel?**  
+Kontrollera sökvägarna till filerna, se till att dina PDF-filer inte är lösenordsskyddade och verifiera att Aspose.Slides är korrekt installerat.
+
+**Kan den här funktionen integreras med andra Python-bibliotek eller -applikationer?**  
+Ja, Aspose.Slides kan enkelt integreras i större arbetsflöden med hjälp av dess omfattande API.
 
 ## Resurser
 

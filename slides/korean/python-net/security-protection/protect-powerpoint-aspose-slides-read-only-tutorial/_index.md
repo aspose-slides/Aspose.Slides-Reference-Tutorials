@@ -122,16 +122,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 
 ## FAQ 섹션
 
-1. **PowerPoint를 읽기 전용으로 설정하는 것이 권장되는 이유는 무엇입니까?**
-   - 이는 문서를 편집하지 말 것을 의미하며, 무단 변경을 방지하는 보호 계층을 제공합니다.
-2. **장기 사용을 위해 Aspose.Slides 라이선스를 어떻게 구매할 수 있나요?**
-   - 방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스 옵션에 대해서는.
-3. **이 기능을 대규모 프레젠테이션에도 사용할 수 있나요?**
-   - 네, 하지만 튜토리얼에서 설명한 대로 성능을 최적화하는 것을 고려하세요.
-4. **읽기 전용 상태를 엄격하게 적용할 방법이 있나요?**
-   - Aspose.Slides의 보호 관리자 기능을 사용하면 엄격한 보호 설정을 할 수 있습니다.
-5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 문서를 탐색하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
+**PowerPoint를 읽기 전용으로 설정하는 것이 권장되는 이유는 무엇입니까?**  
+이는 문서를 편집하지 말 것을 의미하며, 무단 변경을 방지하는 보호 계층을 제공합니다.
+
+**장기 사용을 위해 Aspose.Slides 라이선스를 어떻게 구매할 수 있나요?**  
+방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스 옵션에 대해서는.
+
+**이 기능을 대규모 프레젠테이션에도 사용할 수 있나요?**  
+네, 하지만 튜토리얼에서 설명한 대로 성능을 최적화하는 것을 고려하세요.
+
+**읽기 전용 상태를 엄격하게 적용할 방법이 있나요?**  
+Aspose.Slides의 보호 관리자 기능을 사용하면 엄격한 보호 설정을 할 수 있습니다.
+
+**Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+문서를 탐색하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 
 ## 자원
 - **선적 서류 비치:** [Aspose Slides Python 문서](https://reference.aspose.com/slides/python-net/)

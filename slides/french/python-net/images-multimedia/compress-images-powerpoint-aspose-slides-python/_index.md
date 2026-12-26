@@ -99,16 +99,22 @@ En suivant ce guide, vous pouvez compresser efficacement les images de vos prés
 Explorez les fonctionnalités d'Aspose.Slides pour améliorer vos fichiers de présentation. Essayez différents formats d'image ou automatisez la compression de plusieurs diapositives.
 **Essayez-le**: Commencez à compresser les images dans vos présentations dès aujourd'hui en mettant en œuvre cette solution !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque permettant de travailler avec des présentations PowerPoint par programmation.
-2. **Puis-je compresser toutes les images d’une présentation à la fois ?**
-   - Oui, parcourez toutes les diapositives et tous les cadres d'image pour appliquer la compression.
-3. **La compression d’une image affecte-t-elle significativement sa qualité ?**
-   - Il peut y avoir une certaine réduction de la qualité ; choisissez un DPI qui équilibre la taille et la clarté.
-4. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Vous pouvez commencer avec un essai gratuit, mais les fonctionnalités complètes nécessitent l'achat d'une licence.
-5. **Comment gérer plusieurs présentations à la fois ?**
-   - Écrivez des scripts qui parcourent les répertoires contenant vos fichiers PowerPoint pour le traitement par lots.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque permettant de travailler avec des présentations PowerPoint par programmation.
+
+**Puis-je compresser toutes les images d’une présentation à la fois ?**  
+Oui, parcourez toutes les diapositives et tous les cadres d'image pour appliquer la compression.
+
+**La compression d’une image affecte-t-elle significativement sa qualité ?**  
+Il peut y avoir une certaine réduction de la qualité ; choisissez un DPI qui équilibre la taille et la clarté.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Vous pouvez commencer avec un essai gratuit, mais les fonctionnalités complètes nécessitent l'achat d'une licence.
+
+**Comment gérer plusieurs présentations à la fois ?**  
+Écrivez des scripts qui parcourent les répertoires contenant vos fichiers PowerPoint pour le traitement par lots.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/python-net/)

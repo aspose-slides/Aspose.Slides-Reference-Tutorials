@@ -128,16 +128,20 @@ Vous devriez maintenant maîtriser la suppression de formes dans vos diapositive
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un texte alternatif dans PowerPoint ?**
-   - Le texte alternatif sert de descripteur pour les formes, permettant l'identification et la manipulation via des scripts.
-2. **Puis-je supprimer plusieurs formes avec le même texte alternatif à la fois ?**
-   - Oui, l'itération sur la liste des formes vous permet de cibler toutes les correspondances à supprimer.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Optimisez l'utilisation de la mémoire en supprimant correctement les objets et en traitant les diapositives par lots si nécessaire.
-4. **Est-il possible de modifier d’autres propriétés de forme à l’aide d’Aspose.Slides ?**
-   - Absolument, la bibliothèque offre des fonctionnalités étendues pour modifier divers attributs de formes.
-5. **Quelles sont les erreurs courantes lors de la suppression de formes ?**
-   - Les problèmes courants incluent une correspondance incorrecte du texte alternatif et des tentatives d'opérations sur des présentations supprimées.
+**Qu'est-ce qu'un texte alternatif dans PowerPoint ?**  
+Le texte alternatif sert de descripteur pour les formes, permettant l'identification et la manipulation via des scripts.
+
+**Puis-je supprimer plusieurs formes avec le même texte alternatif à la fois ?**  
+Oui, l'itération sur la liste des formes vous permet de cibler toutes les correspondances à supprimer.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez l'utilisation de la mémoire en supprimant correctement les objets et en traitant les diapositives par lots si nécessaire.
+
+**Est-il possible de modifier d’autres propriétés de forme à l’aide d’Aspose.Slides ?**  
+Absolument, la bibliothèque offre des fonctionnalités étendues pour modifier divers attributs de formes.
+
+**Quelles sont les erreurs courantes lors de la suppression de formes ?**  
+Les problèmes courants incluent une correspondance incorrecte du texte alternatif et des tentatives d'opérations sur des présentations supprimées.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

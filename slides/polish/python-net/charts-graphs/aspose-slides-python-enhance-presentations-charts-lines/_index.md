@@ -161,16 +161,21 @@ W tym samouczku omówiliśmy, jak dodawać wykresy i niestandardowe linie do pre
 **Wezwanie do działania:** Spróbuj zastosować te rozwiązania w swojej następnej prezentacji projektowej!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programową manipulację prezentacjami PowerPoint.
-2. **Jak rozpocząć korzystanie z licencji tymczasowej?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o bezpłatną licencję próbną.
-3. **Czy Aspose.Slides obsługuje duże zbiory danych w wykresach?**
-   - Tak, ale należy pamiętać o zoptymalizowaniu przetwarzania danych pod kątem wydajności.
-4. **Jakie typy kształtów mogę dodać do wykresów?**
-   - Oprócz linii możesz dodawać prostokąty, elipsy i inne wstępnie zdefiniowane typy kształtów.
-5. **Jak rozwiązywać problemy z renderowaniem wykresów?**
-   - Upewnij się, że wszystkie zależności zostały poprawnie zainstalowane i sprawdź [Fora Aspose](https://forum.aspose.com/c/slides/11) w podobnych sprawach.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programową manipulację prezentacjami PowerPoint.
+
+**Jak rozpocząć korzystanie z licencji tymczasowej?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o bezpłatną licencję próbną.
+
+**Czy Aspose.Slides obsługuje duże zbiory danych w wykresach?**  
+Tak, ale należy pamiętać o zoptymalizowaniu przetwarzania danych pod kątem wydajności.
+
+**Jakie typy kształtów mogę dodać do wykresów?**  
+Oprócz linii możesz dodawać prostokąty, elipsy i inne wstępnie zdefiniowane typy kształtów.
+
+**Jak rozwiązywać problemy z renderowaniem wykresów?**  
+Upewnij się, że wszystkie zależności zostały poprawnie zainstalowane i sprawdź [Fora Aspose](https://forum.aspose.com/c/slides/11) w podobnych sprawach.
 
 ## Zasoby
 - **Dokumentacja:** Aby uzyskać szczegółowe informacje na temat interfejsu API, odwiedź stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/).

@@ -175,20 +175,20 @@ Klaar om toe te passen wat je hebt geleerd? Duik dieper door te experimenteren m
 
 ## FAQ-sectie
 
-1. **Wat is een lettertype-fallback-regel in Aspose.Slides?**
-   - Hiermee worden alternatieve lettertypen gespecificeerd voor tekens die niet door het primaire lettertype worden ondersteund. Zo wordt een consistente weergave op alle systemen gegarandeerd.
+**Wat is een lettertype-fallback-regel in Aspose.Slides?**  
+Hiermee worden alternatieve lettertypen gespecificeerd voor tekens die niet door het primaire lettertype worden ondersteund. Zo wordt een consistente weergave op alle systemen gegarandeerd.
 
-2. **Hoe test ik de lettertypeweergave van mijn presentatie?**
-   - Render dia's als afbeeldingen en bekijk ze op verschillende apparaten om te controleren op inconsistenties.
+**Hoe test ik de lettertypeweergave van mijn presentatie?**  
+Render dia's als afbeeldingen en bekijk ze op verschillende apparaten om te controleren op inconsistenties.
 
-3. **Kan ik dit proces automatiseren in een batch presentaties?**
-   - Ja, u kunt met behulp van .NET-functionaliteit scripts maken voor de toepassing van fallback-regels op meerdere bestanden.
+**Kan ik dit proces automatiseren in een batch presentaties?**  
+Ja, u kunt met behulp van .NET-functionaliteit scripts maken voor de toepassing van fallback-regels op meerdere bestanden.
 
-4. **Wat moet ik doen als mijn presentatie nog steeds onjuiste lettertypen weergeeft?**
-   - Controleer de bereiken van uw fallback-regels en zorg dat de juiste lettertypen op alle doelsystemen zijn geïnstalleerd.
+**Wat moet ik doen als mijn presentatie nog steeds onjuiste lettertypen weergeeft?**  
+Controleer de bereiken van uw fallback-regels en zorg dat de juiste lettertypen op alle doelsystemen zijn geïnstalleerd.
 
-5. **Is Aspose.Slides geschikt voor grootschalige toepassingen?**
-   - Absoluut, het is ontworpen om uitgebreide documentverwerking met hoge efficiëntie af te handelen.
+**Is Aspose.Slides geschikt voor grootschalige toepassingen?**  
+Absoluut, het is ontworpen om uitgebreide documentverwerking met hoge efficiëntie af te handelen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

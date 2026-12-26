@@ -120,16 +120,22 @@ Kasus penggunaan ini menunjukkan bagaimana mengintegrasikan fitur ini dapat memb
 Anda kini telah mempelajari cara menyiapkan bagan dan menerapkan fitur warna isian terbalik dengan Aspose.Slides for .NET. Fungsionalitas ini dapat meningkatkan kemampuan visualisasi data presentasi Anda secara signifikan. 
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan bagan ke dalam presentasi dinamis atau menjelajahi jenis bagan lain yang ditawarkan oleh Aspose.Slides.
 ## Bagian FAQ
-1. **Bagaimana cara menangani beberapa seri dalam satu bagan?**
-   - Tambahkan setiap seri menggunakan `chart.ChartData.Series.Add` dan isi dengan titik data individual seperti ditunjukkan di atas.
-2. **Bisakah saya menyesuaikan warna untuk nilai positif juga?**
-   - Ya, modifikasi `series.Format.Fill.SolidFillColor.Color` untuk menetapkan warna tertentu untuk semua nilai non-negatif.
-3. **Bagaimana jika bagan saya tidak menampilkan nilai negatif dengan benar?**
-   - Memastikan `InvertIfNegative` diatur ke benar dan periksa apakah titik data Anda diberi nilai negatif dengan benar.
-4. **Bagaimana cara menyimpan presentasi dalam format yang berbeda?**
-   - Gunakan nilai yang sesuai dari `SaveFormat` enumerasi saat memanggil `Save`.
-5. **Apakah ada cara untuk mengotomatiskan pembaruan grafik dengan data langsung?**
-   - Meskipun Aspose.Slides tidak mendukung pengikatan data langsung, Anda dapat memperbarui bagan secara terprogram dengan memodifikasi titik data dan menyimpan perubahan.
+
+**Bagaimana cara menangani beberapa seri dalam satu bagan?**  
+Tambahkan setiap seri menggunakan `chart.ChartData.Series.Add` dan isi dengan titik data individual seperti ditunjukkan di atas.
+
+**Bisakah saya menyesuaikan warna untuk nilai positif juga?**  
+Ya, modifikasi `series.Format.Fill.SolidFillColor.Color` untuk menetapkan warna tertentu untuk semua nilai non-negatif.
+
+**Bagaimana jika bagan saya tidak menampilkan nilai negatif dengan benar?**  
+Memastikan `InvertIfNegative` diatur ke benar dan periksa apakah titik data Anda diberi nilai negatif dengan benar.
+
+**Bagaimana cara menyimpan presentasi dalam format yang berbeda?**  
+Gunakan nilai yang sesuai dari `SaveFormat` enumerasi saat memanggil `Save`.
+
+**Apakah ada cara untuk mengotomatiskan pembaruan grafik dengan data langsung?**  
+Meskipun Aspose.Slides tidak mendukung pengikatan data langsung, Anda dapat memperbarui bagan secara terprogram dengan memodifikasi titik data dan menyimpan perubahan.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi referensi API terperinci di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 - **Unduh**:Dapatkan rilis terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/net/).

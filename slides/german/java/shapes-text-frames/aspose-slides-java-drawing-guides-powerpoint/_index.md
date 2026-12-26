@@ -129,16 +129,21 @@ Sie wissen nun, wie Sie mit Aspose.Slides für Java Zeichenhilfslinien in PowerP
 Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie es in andere Systeme für dynamischere Präsentationen. Implementieren Sie diese Lösung und erleben Sie den Unterschied in Ihren PowerPoint-Kreationen!
 
 ## FAQ-Bereich
-1. **Wie richte ich Objekte mithilfe von Zeichenhilfslinien aus?**
-   - Verwenden Sie Hilfslinien als Referenzpunkte, um Elemente präzise auf Ihrer Folie zu positionieren.
-2. **Kann Aspose.Slides mehrere Hilfslinien pro Folie hinzufügen?**
-   - Ja, Sie können nach Bedarf mehrere vertikale und horizontale Hilfslinien hinzufügen.
-3. **Welche Java-Versionen sind mit Aspose.Slides für Java 25.4 kompatibel?**
-   - JDK 16 wird empfohlen; die Kompatibilität kann jedoch je nach Setup variieren.
-4. **Gibt es Leistungsprobleme beim Hinzufügen von Anleitungen zu großen Präsentationen?**
-   - Die Leistung sollte stabil bleiben, sofern nicht außergewöhnlich große Dateien oder komplexe Vorgänge verarbeitet werden.
-5. **Wo finde ich weitere Ressourcen zu erweiterten Funktionen?**
-   - Entdecken Sie die [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen zu zusätzlichen Funktionen.
+
+**Wie richte ich Objekte mithilfe von Zeichenhilfslinien aus?**  
+Verwenden Sie Hilfslinien als Referenzpunkte, um Elemente präzise auf Ihrer Folie zu positionieren.
+
+**Kann Aspose.Slides mehrere Hilfslinien pro Folie hinzufügen?**  
+Ja, Sie können nach Bedarf mehrere vertikale und horizontale Hilfslinien hinzufügen.
+
+**Welche Java-Versionen sind mit Aspose.Slides für Java 25.4 kompatibel?**  
+JDK 16 wird empfohlen; die Kompatibilität kann jedoch je nach Setup variieren.
+
+**Gibt es Leistungsprobleme beim Hinzufügen von Anleitungen zu großen Präsentationen?**  
+Die Leistung sollte stabil bleiben, sofern nicht außergewöhnlich große Dateien oder komplexe Vorgänge verarbeitet werden.
+
+**Wo finde ich weitere Ressourcen zu erweiterten Funktionen?**  
+Entdecken Sie die [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen zu zusätzlichen Funktionen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Slides Java-Referenz](https://reference.aspose.com/slides/java/)

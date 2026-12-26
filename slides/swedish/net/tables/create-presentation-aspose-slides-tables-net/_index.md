@@ -135,20 +135,20 @@ För ytterligare utforskning, överväg att fördjupa dig i andra funktioner i A
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet.
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet.
 
-2. **Kan jag lägga till flera tabeller i en bild?**
-   - Ja, du kan ringa `AddTable` flera gånger med olika parametrar.
+**Kan jag lägga till flera tabeller i en bild?**  
+Ja, du kan ringa `AddTable` flera gånger med olika parametrar.
 
-3. **Vilka filformat stöds av Aspose.Slides för .NET?**
-   - Stöder PPTX, PDF, SVG och mer.
+**Vilka filformat stöds av Aspose.Slides för .NET?**  
+Stöder PPTX, PDF, SVG och mer.
 
-4. **Hur hanterar jag licensiering i min ansökan?**
-   - Ställ in licensen med hjälp av `License` kurs som tillhandahålls av Aspose.
+**Hur hanterar jag licensiering i min ansökan?**  
+Ställ in licensen med hjälp av `License` kurs som tillhandahålls av Aspose.
 
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och exempel.
+**Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för detaljerade guider och exempel.
 
 ## Resurser
 

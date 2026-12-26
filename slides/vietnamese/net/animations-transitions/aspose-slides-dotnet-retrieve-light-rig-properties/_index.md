@@ -111,16 +111,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides cho 
 Bạn đã sẵn sàng cải thiện bài thuyết trình của mình chưa? Hãy thử triển khai các tính năng này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for .NET được sử dụng để làm gì?**
-   Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình trong môi trường .NET.
-2. **Tôi phải xử lý các trường hợp ngoại lệ như thế nào khi truy xuất các thuộc tính của light rig?**
-   Luôn luôn kiểm tra xem hình dạng có `ThreeDFormat` trước khi gọi các phương thức trên đó để tránh các ngoại lệ tham chiếu null.
-3. **Tôi có thể áp dụng những kỹ thuật này cho tất cả các hình dạng trong bài thuyết trình không?**
-   Có, lặp lại trên từng slide và bộ sưu tập hình dạng để áp dụng hoặc truy xuất các cài đặt trên toàn bộ bản trình bày của bạn.
-4. **Một số giải pháp thay thế để thao tác các bài thuyết trình PowerPoint trong .NET là gì?**
-   Có thể sử dụng Microsoft Office Interop nhưng yêu cầu phải cài đặt PowerPoint trên máy. Aspose.Slides là tùy chọn linh hoạt hơn, phía máy chủ.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**
-   Sử dụng các biện pháp quản lý tài nguyên tốt nhất như loại bỏ các đối tượng kịp thời và giảm thiểu việc sử dụng bộ nhớ thông qua các kỹ thuật mã hóa hiệu quả.
+
+**Aspose.Slides for .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình trong môi trường .NET.
+
+**Tôi phải xử lý các trường hợp ngoại lệ như thế nào khi truy xuất các thuộc tính của light rig?**  
+Luôn luôn kiểm tra xem hình dạng có `ThreeDFormat` trước khi gọi các phương thức trên đó để tránh các ngoại lệ tham chiếu null.
+
+**Tôi có thể áp dụng những kỹ thuật này cho tất cả các hình dạng trong bài thuyết trình không?**  
+Có, lặp lại trên từng slide và bộ sưu tập hình dạng để áp dụng hoặc truy xuất các cài đặt trên toàn bộ bản trình bày của bạn.
+
+**Một số giải pháp thay thế để thao tác các bài thuyết trình PowerPoint trong .NET là gì?**  
+Có thể sử dụng Microsoft Office Interop nhưng yêu cầu phải cài đặt PowerPoint trên máy. Aspose.Slides là tùy chọn linh hoạt hơn, phía máy chủ.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**  
+Sử dụng các biện pháp quản lý tài nguyên tốt nhất như loại bỏ các đối tượng kịp thời và giảm thiểu việc sử dụng bộ nhớ thông qua các kỹ thuật mã hóa hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

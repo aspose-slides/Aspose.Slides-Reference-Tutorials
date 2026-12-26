@@ -113,16 +113,22 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 Siguiendo esta guía, ha aprendido a automatizar la creación y modificación de gráficos SmartArt en PowerPoint con Aspose.Slides para Python. Esta habilidad puede optimizar significativamente su flujo de trabajo, permitiéndole centrarse en el contenido en lugar de en el formato manual. 
 **Próximos pasos:** Explore otras funciones de Aspose.Slides, como transiciones de diapositivas o efectos de animación, para mejorar aún más sus presentaciones.
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip: `pip install aspose.slides`
-2. **¿Puedo modificar SmartArt existente en una presentación?**
-   - Sí, puede acceder y editar nodos en gráficos SmartArt existentes.
-3. **¿Cuáles son las mejores prácticas para utilizar Aspose.Slides con Python?**
-   - Gestione siempre los recursos de forma eficiente y siga las técnicas adecuadas de eliminación de objetos.
-4. **¿Hay soporte para otros formatos de PowerPoint?**
-   - Sí, Aspose.Slides admite varios formatos como PPTX, PDF, etc.
-5. **¿Cómo puedo obtener una licencia temporal?**
-   - Visita el [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip: `pip install aspose.slides`
+
+**¿Puedo modificar SmartArt existente en una presentación?**  
+Sí, puede acceder y editar nodos en gráficos SmartArt existentes.
+
+**¿Cuáles son las mejores prácticas para utilizar Aspose.Slides con Python?**  
+Gestione siempre los recursos de forma eficiente y siga las técnicas adecuadas de eliminación de objetos.
+
+**¿Hay soporte para otros formatos de PowerPoint?**  
+Sí, Aspose.Slides admite varios formatos como PPTX, PDF, etc.
+
+**¿Cómo puedo obtener una licencia temporal?**  
+Visita el [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
 ## Recursos
 - **Documentación:** [Documentación de diapositivas de Aspose para Python](https://reference.aspose.com/slides/python-net/)
 - **Descargar:** [Descargas de diapositivas de Aspose para Python](https://releases.aspose.com/slides/python-net/)

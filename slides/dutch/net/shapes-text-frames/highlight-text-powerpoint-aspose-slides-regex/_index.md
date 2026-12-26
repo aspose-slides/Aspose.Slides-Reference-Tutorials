@@ -132,20 +132,20 @@ Klaar om er dieper in te duiken? Ontdek de extra functies van Aspose.Slides of p
 
 ## FAQ-sectie
 
-1. **Wat is een reguliere expressie (regex)?**
-   - Een regex is een reeks tekens die een zoekpatroon definiëren. Deze wordt veel gebruikt voor het vergelijken en manipuleren van tekenreeksen.
+**Wat is een reguliere expressie (regex)?**  
+Een regex is een reeks tekens die een zoekpatroon definiëren. Deze wordt veel gebruikt voor het vergelijken en manipuleren van tekenreeksen.
 
-2. **Kan ik tekst markeren op basis van verschillende criteria?**
-   - Ja, u kunt het regex-patroon aanpassen aan uw specifieke markeringsbehoeften.
+**Kan ik tekst markeren op basis van verschillende criteria?**  
+Ja, u kunt het regex-patroon aanpassen aan uw specifieke markeringsbehoeften.
 
-3. **Hoe ga ik om met fouten tijdens de implementatie?**
-   - Controleer de foutmeldingen zorgvuldig; ze geven vaak aan wat er mis is gegaan (bijvoorbeeld een ongeldig vormtype of een onjuiste regex).
+**Hoe ga ik om met fouten tijdens de implementatie?**  
+Controleer de foutmeldingen zorgvuldig; ze geven vaak aan wat er mis is gegaan (bijvoorbeeld een ongeldig vormtype of een onjuiste regex).
 
-4. **Is Aspose.Slides .NET compatibel met alle versies van PowerPoint?**
-   - Er wordt ondersteuning geboden voor een groot aantal PowerPoint-formaten, maar controleer altijd de meest recente compatibiliteitsgegevens.
+**Is Aspose.Slides .NET compatibel met alle versies van PowerPoint?**  
+Er wordt ondersteuning geboden voor een groot aantal PowerPoint-formaten, maar controleer altijd de meest recente compatibiliteitsgegevens.
 
-5. **Kan ik meerdere markeerpatronen in één keer toepassen?**
-   - Ja, u kunt dit bereiken door verschillende patronen te doorlopen en ze opeenvolgend toe te passen.
+**Kan ik meerdere markeerpatronen in één keer toepassen?**  
+Ja, u kunt dit bereiken door verschillende patronen te doorlopen en ze opeenvolgend toe te passen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

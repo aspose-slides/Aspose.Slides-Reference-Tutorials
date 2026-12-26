@@ -184,7 +184,9 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Slides:
 Met Aspose.Slides voor Java kunt u het maken van dia's, het toevoegen van vormen en het wijzigen van eigenschappen efficiënt automatiseren. Dit bespaart tijd en zorgt voor consistentie in presentaties. Ontdek meer door deze technieken te integreren in grotere projecten of workflows om de mogelijkheden van de bibliotheek optimaal te benutten.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met uitzonderingen in Aspose.Slides?**
-   - Gebruik try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren en terugvalmechanismen te bieden.
-2. **Kan ik aangepaste vormen toevoegen met Aspose.Slides voor Java?**
-   - Ja, u kunt aangepaste vormen maken door hun coördinaten en eigenschappen te definiëren.
+
+**Hoe ga ik om met uitzonderingen in Aspose.Slides?**  
+Gebruik try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren en terugvalmechanismen te bieden.
+
+**Kan ik aangepaste vormen toevoegen met Aspose.Slides voor Java?**  
+Ja, u kunt aangepaste vormen maken door hun coördinaten en eigenschappen te definiëren.

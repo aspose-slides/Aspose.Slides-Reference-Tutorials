@@ -154,20 +154,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai các giải pháp này nga
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chức năng chính của Aspose.Slides cho .NET là gì?**
-   - Đây là thư viện cho phép thao tác các bài thuyết trình trên PowerPoint bằng C#.
+**Chức năng chính của Aspose.Slides cho .NET là gì?**  
+Đây là thư viện cho phép thao tác các bài thuyết trình trên PowerPoint bằng C#.
 
-2. **Tôi có thể sắp xếp lại các phần theo bất kỳ định dạng tệp trình bày nào không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng như PPTX và PDF.
+**Tôi có thể sắp xếp lại các phần theo bất kỳ định dạng tệp trình bày nào không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng như PPTX và PDF.
 
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các mẹo cải thiện hiệu suất như tối ưu hóa việc sử dụng tài nguyên và quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các mẹo cải thiện hiệu suất như tối ưu hóa việc sử dụng tài nguyên và quản lý bộ nhớ hiệu quả.
 
-4. **Tôi phải làm gì nếu một phần nào đó không di chuyển như mong đợi?**
-   - Xác minh chỉ mục của bạn và đảm bảo đường dẫn tệp trình bày là chính xác.
+**Tôi phải làm gì nếu một phần nào đó không di chuyển như mong đợi?**  
+Xác minh chỉ mục của bạn và đảm bảo đường dẫn tệp trình bày là chính xác.
 
-5. **Có thể tích hợp Aspose.Slides với các ứng dụng khác không?**
-   - Hoàn toàn có thể, Aspose.Slides có thể được tích hợp vào các giải pháp phần mềm tùy chỉnh để nâng cao khả năng xử lý tài liệu.
+**Có thể tích hợp Aspose.Slides với các ứng dụng khác không?**  
+Hoàn toàn có thể, Aspose.Slides có thể được tích hợp vào các giải pháp phần mềm tùy chỉnh để nâng cao khả năng xử lý tài liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

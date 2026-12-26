@@ -175,20 +175,20 @@ Készen állsz arra, hogy a prezentációs játékodat a következő szintre eme
 
 ## GYIK szekció
 
-1. **Hogyan válasszam ki a megfelelő diaátmenet típust?**
-   - Gondold át a prezentációd kontextusát, és válassz egy olyan átmenetet, amely kiegészíti a tartalom stílusát.
+**Hogyan válasszam ki a megfelelő diaátmenet típust?**  
+Gondold át a prezentációd kontextusát, és válassz egy olyan átmenetet, amely kiegészíti a tartalom stílusát.
 
-2. **Alkalmazhatok több átmenetet egy diára?**
-   - Igen, egyetlen prezentáción belül több átmenetet is konfigurálhat különböző effektusokhoz.
+**Alkalmazhatok több átmenetet egy diára?**  
+Igen, egyetlen prezentáción belül több átmenetet is konfigurálhat különböző effektusokhoz.
 
-3. **Mi van, ha a prezentációs fájlom elérési útja helytelen?**
-   - Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és a fájlok elérhetők a szkript munkakönyvtárából.
+**Mi van, ha a prezentációs fájlom elérési útja helytelen?**  
+Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és a fájlok elérhetők a szkript munkakönyvtárából.
 
-4. **Hogyan kezeljem a sok diából álló nagyméretű prezentációkat?**
-   - Kötegelt feldolgozási technikákat használjon az erőforrások hatékony kezelésére nagyobb fájlok kezelésekor.
+**Hogyan kezeljem a sok diából álló nagyméretű prezentációkat?**  
+Kötegelt feldolgozási technikákat használjon az erőforrások hatékony kezelésére nagyobb fájlok kezelésekor.
 
-5. **Vannak-e korlátozások az átmenettípusokra vonatkozóan az Aspose.Slides-ban?**
-   - Az Aspose.Slides számos átmenetet támogat, de a kompatibilitás a PowerPoint verzióitól függően változhat.
+**Vannak-e korlátozások az átmenettípusokra vonatkozóan az Aspose.Slides-ban?**  
+Az Aspose.Slides számos átmenetet támogat, de a kompatibilitás a PowerPoint verzióitól függően változhat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

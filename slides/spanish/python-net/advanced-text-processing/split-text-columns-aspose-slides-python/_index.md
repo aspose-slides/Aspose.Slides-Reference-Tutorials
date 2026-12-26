@@ -117,16 +117,21 @@ Ahora tienes una sólida comprensión de cómo dividir texto en columnas con Asp
 ¿Listo para implementar esta solución? ¡Pruébala y descubre la diferencia que marca en tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite la manipulación de presentaciones de PowerPoint mediante programación.
-2. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Procese las diapositivas de forma incremental y utilice operaciones por lotes cuando sea posible.
-3. **¿Puedo personalizar el ancho de las columnas al dividir el texto?**
-   - Actualmente, la atención se centra en la distribución de contenido; es posible que sea necesario realizar ajustes manuales después de la división.
-4. **¿Aspose.Slides es compatible con todas las versiones de PowerPoint?**
-   - Sí, admite una amplia gama de formatos y versiones.
-5. **¿Dónde puedo encontrar más recursos para Aspose.Slides?**
-   - Comprueba el [documentación oficial](https://reference.aspose.com/slides/python-net/) y foros de soporte.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite la manipulación de presentaciones de PowerPoint mediante programación.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Procese las diapositivas de forma incremental y utilice operaciones por lotes cuando sea posible.
+
+**¿Puedo personalizar el ancho de las columnas al dividir el texto?**  
+Actualmente, la atención se centra en la distribución de contenido; es posible que sea necesario realizar ajustes manuales después de la división.
+
+**¿Aspose.Slides es compatible con todas las versiones de PowerPoint?**  
+Sí, admite una amplia gama de formatos y versiones.
+
+**¿Dónde puedo encontrar más recursos para Aspose.Slides?**  
+Comprueba el [documentación oficial](https://reference.aspose.com/slides/python-net/) y foros de soporte.
 
 ## Recursos
 - **Documentación:** Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

@@ -138,20 +138,20 @@ Du har lärt dig hur du dynamiskt lägger till och konfigurerar kolumner i Power
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd NuGet eller pakethanteraren enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd NuGet eller pakethanteraren enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag lägga till fler än tre kolumner text?**
-   - Ja, justera `format.ColumnCount` till önskat antal kolumner.
+**Kan jag lägga till fler än tre kolumner text?**  
+Ja, justera `format.ColumnCount` till önskat antal kolumner.
 
-3. **Vad händer om min text överflödar i en kolumn?**
-   - Överväg att justera textstorleken eller containerdimensionerna.
+**Vad händer om min text överflödar i en kolumn?**  
+Överväg att justera textstorleken eller containerdimensionerna.
 
-4. **Är det möjligt att ändra kolumnavståndet dynamiskt?**
-   - Absolut, modifiera `format.ColumnSpacing` efter behov för olika layouter.
+**Är det möjligt att ändra kolumnavståndet dynamiskt?**  
+Absolut, modifiera `format.ColumnSpacing` efter behov för olika layouter.
 
-5. **Kan Aspose.Slides användas i kommersiella projekt?**
-   - Ja, efter att ha erhållit en giltig licens från Aspose.
+**Kan Aspose.Slides användas i kommersiella projekt?**  
+Ja, efter att ha erhållit en giltig licens från Aspose.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

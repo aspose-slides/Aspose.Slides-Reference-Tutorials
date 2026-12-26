@@ -156,20 +156,20 @@ Has aprendido a centrar eficazmente el texto de un párrafo en PowerPoint con As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se describe anteriormente.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se describe anteriormente.
 
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para tener acceso sin restricciones.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para tener acceso sin restricciones.
 
-3. **¿Cuáles son las opciones de alineación de texto en Aspose.Slides?**
-   - Además de la alineación centrada, puede configurar el texto alineándolo a la izquierda, a la derecha o justificado usando `TextAlignment`.
+**¿Cuáles son las opciones de alineación de texto en Aspose.Slides?**  
+Además de la alineación centrada, puede configurar el texto alineándolo a la izquierda, a la derecha o justificado usando `TextAlignment`.
 
-4. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Procese las diapositivas de forma incremental y deseche los objetos rápidamente para administrar el uso de la memoria de manera eficaz.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Procese las diapositivas de forma incremental y deseche los objetos rápidamente para administrar el uso de la memoria de manera eficaz.
 
-5. **¿Dónde puedo encontrar más recursos en Aspose.Slides?**
-   - Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/slides/net/) para obtener guías completas y soporte.
+**¿Dónde puedo encontrar más recursos en Aspose.Slides?**  
+Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/slides/net/) para obtener guías completas y soporte.
 
 ## Recursos
 

@@ -151,16 +151,20 @@ Explorez des fonctionnalités supplémentaires d'Aspose.Slides telles que les tr
 
 ## Section FAQ
 
-1. **Quelle est la différence entre `AddClone` et `InsertClone`?**
-   - `AddClone` ajoute une diapositive clonée à la fin, tandis que `InsertClone` le place à un index spécifié.
-2. **Puis-je cloner des diapositives d’une présentation à une autre ?**
-   - Oui, avec des étapes supplémentaires non abordées dans ce didacticiel, vous pouvez déplacer des diapositives entre les présentations.
-3. **Comment puis-je m'assurer qu'Aspose.Slides est correctement installé ?**
-   - Vérifiez l’installation via NuGet Package Manager ou vérifiez les références de projet pour le package.
-4. **Que dois-je faire si ma diapositive clonée semble différente de ce à quoi je m'attendais ?**
-   - Assurez-vous que tout le contenu et tous les styles sont correctement référencés dans vos opérations de clonage.
-5. **Existe-t-il des limites au clonage de lames ?**
-   - Les performances peuvent varier avec des présentations très volumineuses ; pensez à diviser les tâches en morceaux gérables.
+**Quelle est la différence entre `AddClone` et `InsertClone`?**  
+`AddClone` ajoute une diapositive clonée à la fin, tandis que `InsertClone` le place à un index spécifié.
+
+**Puis-je cloner des diapositives d’une présentation à une autre ?**  
+Oui, avec des étapes supplémentaires non abordées dans ce didacticiel, vous pouvez déplacer des diapositives entre les présentations.
+
+**Comment puis-je m'assurer qu'Aspose.Slides est correctement installé ?**  
+Vérifiez l’installation via NuGet Package Manager ou vérifiez les références de projet pour le package.
+
+**Que dois-je faire si ma diapositive clonée semble différente de ce à quoi je m'attendais ?**  
+Assurez-vous que tout le contenu et tous les styles sont correctement référencés dans vos opérations de clonage.
+
+**Existe-t-il des limites au clonage de lames ?**  
+Les performances peuvent varier avec des présentations très volumineuses ; pensez à diviser les tâches en morceaux gérables.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)

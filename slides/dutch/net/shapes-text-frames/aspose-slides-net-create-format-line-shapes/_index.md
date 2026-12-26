@@ -176,11 +176,11 @@ Volgende stappen kunnen bestaan uit het verkennen van meer geavanceerde functies
 
 ## FAQ-sectie
 
-1. **Wat is de minimale .NET-versie die vereist is voor Aspose.Slides?**
-   - Aspose.Slides ondersteunt .NET Framework 4.0 en hoger, en .NET Core 2.0+.
+**Wat is de minimale .NET-versie die vereist is voor Aspose.Slides?**  
+Aspose.Slides ondersteunt .NET Framework 4.0 en hoger, en .NET Core 2.0+.
 
-2. **Kan ik Aspose.Slides gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt vergelijkbare bibliotheken voor Java, C++, PHP, Python en meer.
+**Kan ik Aspose.Slides gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt vergelijkbare bibliotheken voor Java, C++, PHP, Python en meer.
 
-3. **Hoe beheer ik efficiënt grote presentaties?**
-   - Gebruik efficiënte datastructuren, batchverwerking en verwijder objecten na gebruik om de prestaties te optimaliseren.
+**Hoe beheer ik efficiënt grote presentaties?**  
+Gebruik efficiënte datastructuren, batchverwerking en verwijder objecten na gebruik om de prestaties te optimaliseren.

@@ -108,16 +108,22 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Slides 
 Vous savez maintenant comment exporter des diapositives PowerPoint au format SVG avec Aspose.Slides pour Python. Cette fonctionnalité peut améliorer le partage et la présentation d'informations dans des formats évolutifs sur différentes plateformes. Essayez d'implémenter cette solution dans un de vos projets ou explorez d'autres fonctionnalités d'Aspose.Slides pour exploiter pleinement ses capacités.
 Prêt à approfondir vos compétences ? Consultez une documentation complémentaire, testez des fonctionnalités plus avancées ou contactez l'assistance sur [Forum Aspose](https://forum.aspose.com/c/slides/11).
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque riche en fonctionnalités qui permet aux développeurs de manipuler des fichiers PowerPoint par programmation.
-2. **Puis-je exporter plusieurs diapositives à la fois ?**
-   - Oui, itérer sur `pres.slides` et appelle `save_slide_as_svg()` pour chaque diapositive.
-3. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Il prend en charge une variété de formats de présentation, notamment PPTX, PDF, PNG, JPEG, etc.
-4. **Dois-je acheter une licence pour une utilisation en production ?**
-   - Oui, l'achat d'une licence est nécessaire après évaluation pour bénéficier de toutes les fonctionnalités sans limitations.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Traitez les diapositives par lots et assurez une gestion appropriée des ressources en fermant les fichiers rapidement.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque riche en fonctionnalités qui permet aux développeurs de manipuler des fichiers PowerPoint par programmation.
+
+**Puis-je exporter plusieurs diapositives à la fois ?**  
+Oui, itérer sur `pres.slides` et appelle `save_slide_as_svg()` pour chaque diapositive.
+
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Il prend en charge une variété de formats de présentation, notamment PPTX, PDF, PNG, JPEG, etc.
+
+**Dois-je acheter une licence pour une utilisation en production ?**  
+Oui, l'achat d'une licence est nécessaire après évaluation pour bénéficier de toutes les fonctionnalités sans limitations.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Traitez les diapositives par lots et assurez une gestion appropriée des ressources en fermant les fichiers rapidement.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides pour Python](https://releases.aspose.com/slides/python-net/)

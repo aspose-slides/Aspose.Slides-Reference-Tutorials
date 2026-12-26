@@ -141,16 +141,20 @@ Aspose.Slides 还可以与其他系统（例如文档管理平台）无缝集成
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？** 
-   一个强大的库，允许开发人员以编程方式管理 PowerPoint 演示文稿。
-2. **我可以只删除特定的超链接吗？**
-   是的，使用 `HyperlinkQueries` 针对特定链接。
-3. **Aspose.Slides 可以处理的幻灯片数量有限制吗？**
-   虽然没有明确的限制，但性能可能会因演示文稿的规模很大而有所不同。
-4. **我如何开始进行更复杂的演示操作？**
-   探索 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和示例。
-5. **如果我遇到问题，可以在哪里提问？**
-   访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 感谢社区和开发者的支持。
+**什么是 Aspose.Slides for .NET？**  
+一个强大的库，允许开发人员以编程方式管理 PowerPoint 演示文稿。
+
+**我可以只删除特定的超链接吗？**  
+是的，使用 `HyperlinkQueries` 针对特定链接。
+
+**Aspose.Slides 可以处理的幻灯片数量有限制吗？**  
+虽然没有明确的限制，但性能可能会因演示文稿的规模很大而有所不同。
+
+**我如何开始进行更复杂的演示操作？**  
+探索 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和示例。
+
+**如果我遇到问题，可以在哪里提问？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 感谢社区和开发者的支持。
 
 ## 资源
 

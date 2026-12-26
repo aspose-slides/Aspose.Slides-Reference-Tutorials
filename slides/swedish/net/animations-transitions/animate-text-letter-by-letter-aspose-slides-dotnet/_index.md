@@ -133,16 +133,21 @@ Att animera text bokstav för bokstav med Aspose.Slides för .NET kan förbättr
 **Uppmaning till handling**Försök att implementera dessa animationer idag och se vilken skillnad de kan göra!
 
 ## FAQ-sektion
-1. **Kan jag animera text med ord istället för bokstäver?**
-   - Ja, du kan använda `AnimateTextType.ByWord` för ord-för-ord-animation.
-2. **Vilka är systemkraven för Aspose.Slides?**
-   - Kräver .NET Framework 4.6.1 eller senare och en kompatibel IDE.
-3. **Hur felsöker jag problem med animation?**
-   - Kontrollera API-dokumentationen, säkerställ att parametrarna är korrekta och granska felloggarna.
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
-5. **Kan Aspose.Slides fungera med andra .NET-bibliotek?**
-   - Ja, det integreras bra med olika .NET-komponenter och bibliotek.
+
+**Kan jag animera text med ord istället för bokstäver?**  
+Ja, du kan använda `AnimateTextType.ByWord` för ord-för-ord-animation.
+
+**Vilka är systemkraven för Aspose.Slides?**  
+Kräver .NET Framework 4.6.1 eller senare och en kompatibel IDE.
+
+**Hur felsöker jag problem med animation?**  
+Kontrollera API-dokumentationen, säkerställ att parametrarna är korrekta och granska felloggarna.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
+
+**Kan Aspose.Slides fungera med andra .NET-bibliotek?**  
+Ja, det integreras bra med olika .NET-komponenter och bibliotek.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).

@@ -117,16 +117,22 @@ Bu eğitim boyunca, Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki
 Uygulamaya başlamaya hazır mısınız? Çözümü deneyin ve PowerPoint iş akışınızı nasıl dönüştürebileceğini görün!
 ## SSS Bölümü (H2)
 İşte aklınıza gelebilecek bazı yaygın sorular:
-1. **Aspose.Slides for .NET kullanarak birleştirilmiş hücrelere sahip tabloları nasıl işlerim?**
-   - Birleştirilmiş hücrelere de benzer şekilde erişilebilir; doğru indeksleri belirlediğinizden emin olun.
-2. **Tablo hücrelerini program aracılığıyla biçimlendirebilir miyim?**
-   - Evet, Aspose.Slides, yazı tipi boyutu, rengi ve kenarlıklar dahil olmak üzere hücre biçimlendirmesine izin verir.
-3. **Aspose.Slides for .NET ile bir slayta yeni tablolar eklemek mümkün müdür?**
-   - Kesinlikle! İhtiyacınıza göre yeni tablolar oluşturabilir ve ekleyebilirsiniz.
-4. **PowerPoint dosyalarını düzenlerken Aspose.Slides for .NET kullanmanın sınırlamaları nelerdir?**
-   - Güçlü olmasına rağmen, performansı korumak için dosya boyutu sınırlarına ve karmaşıklık kısıtlamalarına uyduğunuzdan emin olun.
-5. **Tablo değişiklikleriyle yalnızca belirli slaytları nasıl güncellerim?**
-   - Sununuzdaki belirli slaytlara yönelik güncellemeleri hedeflemek için slayt dizinini kullanın.
+
+**Aspose.Slides for .NET kullanarak birleştirilmiş hücrelere sahip tabloları nasıl işlerim?**  
+Birleştirilmiş hücrelere de benzer şekilde erişilebilir; doğru indeksleri belirlediğinizden emin olun.
+
+**Tablo hücrelerini program aracılığıyla biçimlendirebilir miyim?**  
+Evet, Aspose.Slides, yazı tipi boyutu, rengi ve kenarlıklar dahil olmak üzere hücre biçimlendirmesine izin verir.
+
+**Aspose.Slides for .NET ile bir slayta yeni tablolar eklemek mümkün müdür?**  
+Kesinlikle! İhtiyacınıza göre yeni tablolar oluşturabilir ve ekleyebilirsiniz.
+
+**PowerPoint dosyalarını düzenlerken Aspose.Slides for .NET kullanmanın sınırlamaları nelerdir?**  
+Güçlü olmasına rağmen, performansı korumak için dosya boyutu sınırlarına ve karmaşıklık kısıtlamalarına uyduğunuzdan emin olun.
+
+**Tablo değişiklikleriyle yalnızca belirli slaytları nasıl güncellerim?**  
+Sununuzdaki belirli slaytlara yönelik güncellemeleri hedeflemek için slayt dizinini kullanın.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - [.NET için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

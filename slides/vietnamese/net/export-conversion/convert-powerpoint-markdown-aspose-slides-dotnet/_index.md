@@ -136,25 +136,20 @@ Bây giờ bạn đã học cách chuyển đổi bản trình bày PowerPoint t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi bài thuyết trình mà không có hình ảnh không?**
-   
-   Vâng, điều chỉnh `ExportType` và các tùy chọn liên quan đến hình ảnh để loại trừ hoặc xử lý hình ảnh khác nhau trong quá trình chuyển đổi.
+**Tôi có thể chuyển đổi bài thuyết trình mà không có hình ảnh không?**  
+Vâng, điều chỉnh `ExportType` và các tùy chọn liên quan đến hình ảnh để loại trừ hoặc xử lý hình ảnh khác nhau trong quá trình chuyển đổi.
 
-2. **Aspose.Slides hỗ trợ những định dạng nào cho .NET?**
-   
-   Ngoài các tệp PowerPoint, nó còn hỗ trợ nhiều định dạng khác như PDF, SVG, v.v.
+**Aspose.Slides hỗ trợ những định dạng nào cho .NET?**  
+Ngoài các tệp PowerPoint, nó còn hỗ trợ nhiều định dạng khác như PDF, SVG, v.v.
 
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   
-   Hãy cân nhắc xử lý từng slide hoặc tối ưu hóa việc sử dụng bộ nhớ như đã thảo luận trước đó.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý từng slide hoặc tối ưu hóa việc sử dụng bộ nhớ như đã thảo luận trước đó.
 
-4. **Có giới hạn số lượng slide có thể chuyển đổi không?**
-   
-   Aspose.Slides xử lý tốt các tập tin lớn, nhưng hiệu suất phụ thuộc vào tài nguyên hệ thống của bạn.
+**Có giới hạn số lượng slide có thể chuyển đổi không?**  
+Aspose.Slides xử lý tốt các tập tin lớn, nhưng hiệu suất phụ thuộc vào tài nguyên hệ thống của bạn.
 
-5. **Liệu sự chuyển đổi này có thể duy trì hoạt ảnh và chuyển tiếp không?**
-   
-   Định dạng Markdown không hỗ trợ hoạt ảnh, do đó chúng thường bị bỏ qua hoặc chuyển đổi thành văn bản mô tả.
+**Liệu sự chuyển đổi này có thể duy trì hoạt ảnh và chuyển tiếp không?**  
+Định dạng Markdown không hỗ trợ hoạt ảnh, do đó chúng thường bị bỏ qua hoặc chuyển đổi thành văn bản mô tả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

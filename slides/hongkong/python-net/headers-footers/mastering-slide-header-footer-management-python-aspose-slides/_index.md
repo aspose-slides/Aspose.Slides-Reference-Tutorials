@@ -173,5 +173,6 @@ def set_child_date_time_text():
 嘗試 Aspose.Slides 的其他功能來進一步自訂您的簡報。考慮將其整合到您現有的工作流程或專案中，以實現更自動化和高效的簡報管理。
 
 ## 常見問題部分（H2）
-1. **如何設定自訂頁尾文字？**
-   - 使用 `set_footer_and_child_footers_text` 方法，以您想要的文字作為參數。
+
+**如何設定自訂頁尾文字？**  
+使用 `set_footer_and_child_footers_text` 方法，以您想要的文字作為參數。

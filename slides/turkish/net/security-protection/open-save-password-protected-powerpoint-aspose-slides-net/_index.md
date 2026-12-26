@@ -142,20 +142,21 @@ Sonraki adımlar arasında Aspose.Slides'ın slayt düzenleme, multimedya öğel
 **Eyleme Çağrı**: Bu çözümleri bugün projelerinizde uygulamaya çalışın! Deneyimlerinizi ve bu süreçte karşılaştığınız zorlukları paylaşın.
 
 ## SSS Bölümü (H2)
-1. **Sunumları açarken hatalı şifrelerle nasıl başa çıkabilirim?**
-   - Yanlış şifrelerden kaynaklanan istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-2. **Aspose.Slides tüm PowerPoint formatlarını açabilir mi?**
-   - Evet, PPTX, PPTM (korumalı) ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Sunumları açarken hatalı şifrelerle nasıl başa çıkabilirim?**  
+Yanlış şifrelerden kaynaklanan istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-3. **Bir sunumu kaydederken çıktı dizini mevcut değilse ne olur?**
-   - Kaydetmeden önce belirtilen yolun mevcut olduğundan emin olun veya gerekli dizinleri programlı olarak oluşturun.
+**Aspose.Slides tüm PowerPoint formatlarını açabilir mi?**  
+Evet, PPTX, PPTM (korumalı) ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-4. **Aspose.Slides ile birden fazla sunumu toplu olarak işlemenin bir yolu var mı?**
-   - Evet, dosyalar arasında dolaşabilir ve açma, kaydetme gibi işlemleri toplu olarak uygulayabilirsiniz.
+**Bir sunumu kaydederken çıktı dizini mevcut değilse ne olur?**  
+Kaydetmeden önce belirtilen yolun mevcut olduğundan emin olun veya gerekli dizinleri programlı olarak oluşturun.
 
-5. **Tam işlevsellik testi için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Aspose.Slides ile birden fazla sunumu toplu olarak işlemenin bir yolu var mı?**  
+Evet, dosyalar arasında dolaşabilir ve açma, kaydetme gibi işlemleri toplu olarak uygulayabilirsiniz.
+
+**Tam işlevsellik testi için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
 ## Kaynaklar
 - **Belgeleme**: Aspose.Slides hakkında daha fazla bilgi edinin [resmi belgeler](https://reference.aspose.com/slides/net/).

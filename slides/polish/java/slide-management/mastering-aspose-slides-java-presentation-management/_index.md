@@ -206,5 +206,5 @@ Odkryj bardziej zaawansowane funkcje, zagłębiając się w [Dokumentacja Aspose
 
 ## Sekcja FAQ
 
-1. **P: Jak radzić sobie z wyjątkami podczas pracy z Aspose.Slides?**
-   - A: Użyj bloków try-catch-finally, aby zarządzać wyjątkami i mieć pewność, że zasoby są usuwane poprawnie.
+**Jak radzić sobie z wyjątkami podczas pracy z Aspose.Slides?**  
+Użyj bloków try-catch-finally, aby zarządzać wyjątkami i mieć pewność, że zasoby są usuwane poprawnie.

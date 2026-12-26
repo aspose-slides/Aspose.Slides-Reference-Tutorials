@@ -140,16 +140,21 @@ Artık Aspose.Slides for .NET kullanarak bir SmartArt düğümündeki metni nas�
 Sonraki adımlar? Aspose.Slides'ın diğer özelliklerini keşfedin veya bu işlevselliği mevcut uygulamalarınıza entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Birden fazla SmartArt düğümündeki metni aynı anda değiştirebilir miyim?**
-   - Evet, tekrarla `smart.Nodes` her düğümü gerektiği gibi değiştirmek için.
-2. **Desteklenen SmartArt düzenleri nelerdir?**
-   - Aspose.Slides, BasicCycle, List ve daha fazlası gibi çeşitli SmartArt düzenlerini destekler.
-3. **Düğümleri değiştirirken hataları nasıl hallederim?**
-   - İstisnaları zarif bir şekilde ele almak için kodunuzun etrafına try-catch blokları uygulayın.
-4. **Bu özelliği en son sürüm dışındaki PowerPoint sürümleriyle kullanabilir miyim?**
-   - Evet, Aspose.Slides çeşitli PowerPoint dosya formatlarıyla uyumludur.
-5. **Sunumum birden fazla slayttan oluşuyorsa ne yapmalıyım?**
-   - Her slayda erişmek için şunu kullanın: `presentation.Slides[index]` SmartArt düğümlerini buna göre değiştirmek için.
+
+**Birden fazla SmartArt düğümündeki metni aynı anda değiştirebilir miyim?**  
+Evet, tekrarla `smart.Nodes` her düğümü gerektiği gibi değiştirmek için.
+
+**Desteklenen SmartArt düzenleri nelerdir?**  
+Aspose.Slides, BasicCycle, List ve daha fazlası gibi çeşitli SmartArt düzenlerini destekler.
+
+**Düğümleri değiştirirken hataları nasıl hallederim?**  
+İstisnaları zarif bir şekilde ele almak için kodunuzun etrafına try-catch blokları uygulayın.
+
+**Bu özelliği en son sürüm dışındaki PowerPoint sürümleriyle kullanabilir miyim?**  
+Evet, Aspose.Slides çeşitli PowerPoint dosya formatlarıyla uyumludur.
+
+**Sunumum birden fazla slayttan oluşuyorsa ne yapmalıyım?**  
+Her slayda erişmek için şunu kullanın: `presentation.Slides[index]` SmartArt düğümlerini buna göre değiştirmek için.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -209,16 +209,20 @@ Door Aspose.Slides voor Python in uw workflow te integreren, kunt u de verwerkin
 
 ## FAQ-sectie
 
-1. **Kan ik dit gebruiken met presentaties die in andere software zijn gemaakt?**
-   - Ja, Aspose.Slides ondersteunt alle belangrijke PowerPoint-bestandsformaten.
-2. **Hoe ga ik om met meerdere opmerkingen van dezelfde auteur?**
-   - Gebruik de `add_author` Methode om opmerkingen van verschillende auteurs effectief te beheren.
-3. **Wat als mijn presentatie erg groot is?**
-   - Overweeg om uw script te optimaliseren voor prestaties en een efficiënte verwerking van geheugen.
-4. **Is er een manier om deze opmerkingen buiten PowerPoint te exporteren?**
-   - Aspose.Slides kan worden geïntegreerd met andere systemen om commentaargegevens programmatisch te extraheren.
-5. **Hoe los ik veelvoorkomende problemen met deze bibliotheek op?**
-   - Raadpleeg de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor begeleiding en tips voor probleemoplossing.
+**Kan ik dit gebruiken met presentaties die in andere software zijn gemaakt?**  
+Ja, Aspose.Slides ondersteunt alle belangrijke PowerPoint-bestandsformaten.
+
+**Hoe ga ik om met meerdere opmerkingen van dezelfde auteur?**  
+Gebruik de `add_author` Methode om opmerkingen van verschillende auteurs effectief te beheren.
+
+**Wat als mijn presentatie erg groot is?**  
+Overweeg om uw script te optimaliseren voor prestaties en een efficiënte verwerking van geheugen.
+
+**Is er een manier om deze opmerkingen buiten PowerPoint te exporteren?**  
+Aspose.Slides kan worden geïntegreerd met andere systemen om commentaargegevens programmatisch te extraheren.
+
+**Hoe los ik veelvoorkomende problemen met deze bibliotheek op?**  
+Raadpleeg de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor begeleiding en tips voor probleemoplossing.
 
 ## Bronnen
 

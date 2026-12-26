@@ -140,16 +140,20 @@ Opanowałeś już ustawianie rozmiarów slajdów prezentacji i konfigurowanie op
 
 ## Sekcja FAQ
 
-1. **Jak upewnić się, że slajdy idealnie zmieszczą się na formacie A4?**
-   - Używać `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` aby automatycznie dostosować rozmiar slajdu.
-2. **Czy mogę eksportować prezentacje jako pliki PDF o wysokiej rozdzielczości?**
-   - Tak, ustawiając `SufficientResolution` nieruchomość w `PdfOptions`.
-3. **Czym jest bezpłatna wersja próbna Aspose.Slides dla .NET?**
-   - Umożliwia ocenę funkcji przed zakupem.
-4. **Jak efektywnie zarządzać dużymi plikami za pomocą Aspose.Slides?**
-   - Rozmieszczaj obiekty prawidłowo i unikaj jednoczesnego ładowania wielu dużych prezentacji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i samouczki.
+**Jak upewnić się, że slajdy idealnie zmieszczą się na formacie A4?**  
+Używać `SetSize(SlideSizeType.A4Paper, SlideSizeScaleType.EnsureFit)` aby automatycznie dostosować rozmiar slajdu.
+
+**Czy mogę eksportować prezentacje jako pliki PDF o wysokiej rozdzielczości?**  
+Tak, ustawiając `SufficientResolution` nieruchomość w `PdfOptions`.
+
+**Czym jest bezpłatna wersja próbna Aspose.Slides dla .NET?**  
+Umożliwia ocenę funkcji przed zakupem.
+
+**Jak efektywnie zarządzać dużymi plikami za pomocą Aspose.Slides?**  
+Rozmieszczaj obiekty prawidłowo i unikaj jednoczesnego ładowania wielu dużych prezentacji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i samouczki.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

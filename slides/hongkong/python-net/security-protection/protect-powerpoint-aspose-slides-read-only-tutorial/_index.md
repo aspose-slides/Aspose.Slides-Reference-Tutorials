@@ -122,16 +122,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 
 ## 常見問題部分
 
-1. **建議將 PowerPoint 設定為唯讀的目的是什麼？**
-   - 它表明該文件不應被編輯，從而提供了一層防止未經授權的更改的保護。
-2. **如何購買 Aspose.Slides 許可證以供延長使用？**
-   - 訪問 [Aspose 購買](https://purchase.aspose.com/buy) 以獲得許可選項。
-3. **此功能可以用於大型簡報嗎？**
-   - 是的，但請考慮按照教程中討論的那樣優化性能。
-4. **有沒有辦法嚴格執行唯讀狀態？**
-   - 您可以使用 Aspose.Slides 的保護管理器功能設定嚴格的保護設定。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**
-   - 探索文件 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
+**建議將 PowerPoint 設定為唯讀的目的是什麼？**  
+它表明該文件不應被編輯，從而提供了一層防止未經授權的更改的保護。
+
+**如何購買 Aspose.Slides 許可證以供延長使用？**  
+訪問 [Aspose 購買](https://purchase.aspose.com/buy) 以獲得許可選項。
+
+**此功能可以用於大型簡報嗎？**  
+是的，但請考慮按照教程中討論的那樣優化性能。
+
+**有沒有辦法嚴格執行唯讀狀態？**  
+您可以使用 Aspose.Slides 的保護管理器功能設定嚴格的保護設定。
+
+**在哪裡可以找到更多有關 Aspose.Slides for Python 的資源？**  
+探索文件 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - **文件:** [Aspose Slides Python 文檔](https://reference.aspose.com/slides/python-net/)

@@ -180,20 +180,20 @@ En este tutorial, hemos explorado cómo crear y configurar diapositivas con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con algunas limitaciones durante el modo de evaluación.
-   
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Considere optimizar el uso de la memoria y utilizar técnicas de procesamiento por lotes.
-   
-3. **¿Es posible exportar diapositivas a otros formatos?**
-   - ¡Por supuesto! Aspose.Slides admite múltiples formatos de exportación, incluyendo PDF e imágenes.
-   
-4. **¿Puedo personalizar los caracteres de viñetas en mi texto?**
-   - Sí, puedes configurar símbolos de viñetas personalizados usando el `Bullet.Char` propiedad.
-   
-5. **¿Cuáles son los problemas comunes al comenzar a utilizar Aspose.Slides?**
-   - Asegúrese de que todas las dependencias estén instaladas correctamente y que las licencias estén configuradas correctamente.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con algunas limitaciones durante el modo de evaluación.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere optimizar el uso de la memoria y utilizar técnicas de procesamiento por lotes.
+
+**¿Es posible exportar diapositivas a otros formatos?**  
+¡Por supuesto! Aspose.Slides admite múltiples formatos de exportación, incluyendo PDF e imágenes.
+
+**¿Puedo personalizar los caracteres de viñetas en mi texto?**  
+Sí, puedes configurar símbolos de viñetas personalizados usando el `Bullet.Char` propiedad.
+
+**¿Cuáles son los problemas comunes al comenzar a utilizar Aspose.Slides?**  
+Asegúrese de que todas las dependencias estén instaladas correctamente y que las licencias estén configuradas correctamente.
 
 ## Recursos
 

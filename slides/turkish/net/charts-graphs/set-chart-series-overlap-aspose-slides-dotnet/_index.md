@@ -149,16 +149,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz!
 
 ## SSS Bölümü
 
-1. **Seriler için varsayılan örtüşme değeri nedir?**
-   - Varsayılan değer 0'dır, yani çakışma olmaz.
-2. **Birden fazla seri için aynı anda örtüşmeleri ayarlayabilir miyim?**
-   - Evet, her seriyi dolaşın ve istediğiniz örtüşme değerini ayarlayın.
-3. **Çakışma için maksimum negatif değer var mıdır?**
-   - Çakışan değerler genellikle -100 ile 100 aralığındadır; ancak uç değerler grafik görünümünü bozabilir.
-4. **Aspose.Slides'ı .NET dışındaki ortamlarda kullanabilir miyim?**
-   - Aspose.Slides öncelikli olarak .NET ve Java platformları için tasarlanmıştır.
-5. **Çakışan grafiklerle ilgili sorunları nasıl giderebilirim?**
-   - Tüm serilerin doğru şekilde yapılandırıldığından emin olun ve grafik türü ayarlarınızda uyumluluk sorunları olup olmadığını kontrol edin.
+**Seriler için varsayılan örtüşme değeri nedir?**  
+Varsayılan değer 0'dır, yani çakışma olmaz.
+
+**Birden fazla seri için aynı anda örtüşmeleri ayarlayabilir miyim?**  
+Evet, her seriyi dolaşın ve istediğiniz örtüşme değerini ayarlayın.
+
+**Çakışma için maksimum negatif değer var mıdır?**  
+Çakışan değerler genellikle -100 ile 100 aralığındadır; ancak uç değerler grafik görünümünü bozabilir.
+
+**Aspose.Slides'ı .NET dışındaki ortamlarda kullanabilir miyim?**  
+Aspose.Slides öncelikli olarak .NET ve Java platformları için tasarlanmıştır.
+
+**Çakışan grafiklerle ilgili sorunları nasıl giderebilirim?**  
+Tüm serilerin doğru şekilde yapılandırıldığından emin olun ve grafik türü ayarlarınızda uyumluluk sorunları olup olmadığını kontrol edin.
 
 ## Kaynaklar
 

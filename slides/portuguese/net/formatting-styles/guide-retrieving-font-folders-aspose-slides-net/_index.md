@@ -126,20 +126,20 @@ Por que não tentar implementar essas soluções em seu próximo projeto de apre
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma poderosa biblioteca .NET para trabalhar programaticamente com apresentações do PowerPoint.
-   
-2. **Como posso garantir que as fontes estejam disponíveis em diferentes sistemas?**
-   - Recuperando e gerenciando diretórios de fontes, conforme demonstrado.
-   
-3. **Posso usar fontes personalizadas que não estão instaladas no sistema por padrão?**
-   - Sim, você pode especificar pastas de fontes externas usando `FontsLoader.GetFontFolders()`.
+**O que é Aspose.Slides?**  
+Uma poderosa biblioteca .NET para trabalhar programaticamente com apresentações do PowerPoint.
 
-4. **E se o Aspose.Slides não encontrar uma fonte especificada?**
-   - Verifique se o caminho da fonte foi adicionado corretamente e está acessível.
-   
-5. **Como gerencio o desempenho ao lidar com muitas fontes?**
-   - Pré-carregue as fontes necessárias, mantenha suas bibliotecas atualizadas e gerencie a memória com eficiência.
+**Como posso garantir que as fontes estejam disponíveis em diferentes sistemas?**  
+Recuperando e gerenciando diretórios de fontes, conforme demonstrado.
+
+**Posso usar fontes personalizadas que não estão instaladas no sistema por padrão?**  
+Sim, você pode especificar pastas de fontes externas usando `FontsLoader.GetFontFolders()`.
+
+**E se o Aspose.Slides não encontrar uma fonte especificada?**  
+Verifique se o caminho da fonte foi adicionado corretamente e está acessível.
+
+**Como gerencio o desempenho ao lidar com muitas fontes?**  
+Pré-carregue as fontes necessárias, mantenha suas bibliotecas atualizadas e gerencie a memória com eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

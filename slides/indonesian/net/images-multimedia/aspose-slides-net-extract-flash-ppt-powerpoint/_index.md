@@ -141,16 +141,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang memungkinkan manipulasi terprogram pada presentasi PowerPoint, termasuk tugas ekstraksi dan modifikasi.
-2. **Bagaimana cara mengekstrak jenis multimedia lain menggunakan Aspose.Slides?**
-   - Metode serupa berlaku; gunakan nama kontrol dan properti yang relevan.
-3. **Bisakah saya mengotomatiskan proses ini untuk beberapa slide atau file?**
-   - Ya, dengan mengulangi semua slide dan presentasi secara terprogram.
-4. **Apa yang harus saya lakukan jika objek Flash tidak ditemukan pada slide saya?**
-   - Periksa kembali nama objek Flash dan pastikan objek tersebut ada pada slide yang dituju.
-5. **Apakah Aspose.Slides gratis untuk digunakan untuk tujuan komersial?**
-   - Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial.
+**Apa itu Aspose.Slides?**  
+Pustaka yang memungkinkan manipulasi terprogram pada presentasi PowerPoint, termasuk tugas ekstraksi dan modifikasi.
+
+**Bagaimana cara mengekstrak jenis multimedia lain menggunakan Aspose.Slides?**  
+Metode serupa berlaku; gunakan nama kontrol dan properti yang relevan.
+
+**Bisakah saya mengotomatiskan proses ini untuk beberapa slide atau file?**  
+Ya, dengan mengulangi semua slide dan presentasi secara terprogram.
+
+**Apa yang harus saya lakukan jika objek Flash tidak ditemukan pada slide saya?**  
+Periksa kembali nama objek Flash dan pastikan objek tersebut ada pada slide yang dituju.
+
+**Apakah Aspose.Slides gratis untuk digunakan untuk tujuan komersial?**  
+Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

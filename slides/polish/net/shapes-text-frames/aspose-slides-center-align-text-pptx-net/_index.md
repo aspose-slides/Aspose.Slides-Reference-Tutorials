@@ -156,20 +156,20 @@ Gotowy na ulepszenie swojej gry prezentacyjnej? Spróbuj wdrożyć te techniki w
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
 
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji na nieograniczony dostęp.
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji na nieograniczony dostęp.
 
-3. **Jakie są opcje wyrównania tekstu w Aspose.Slides?**
-   - Oprócz wyrównania do środka możesz ustawić tekst do wyrównania do lewej, prawej lub wyjustowania za pomocą `TextAlignment`.
+**Jakie są opcje wyrównania tekstu w Aspose.Slides?**  
+Oprócz wyrównania do środka możesz ustawić tekst do wyrównania do lewej, prawej lub wyjustowania za pomocą `TextAlignment`.
 
-4. **Jak skutecznie prowadzić duże prezentacje?**
-   - Przetwarzaj slajdy stopniowo i pozbywaj się obiektów bezzwłocznie, aby skutecznie zarządzać wykorzystaniem pamięci.
+**Jak skutecznie prowadzić duże prezentacje?**  
+Przetwarzaj slajdy stopniowo i pozbywaj się obiektów bezzwłocznie, aby skutecznie zarządzać wykorzystaniem pamięci.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i wsparcie.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i wsparcie.
 
 ## Zasoby
 

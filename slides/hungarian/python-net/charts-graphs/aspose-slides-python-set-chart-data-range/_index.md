@@ -167,16 +167,20 @@ Készen állsz a megvalósításra? Csapj bele, és kezdd el átalakítani Power
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy robusztus könyvtár PowerPoint-bemutatók programozott létrehozásához, kezeléséhez és exportálásához.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használat `pip install aspose.slides` a parancssorban vagy a terminálban.
-3. **Összekapcsolhatok diagramokat több munkafüzettel?**
-   - Igen, beállíthat különböző adattartományokat minden egyes külső Excel-fájlokhoz kapcsolt diagramhoz.
-4. **Van-e korlátozás a módosítható diák számára?**
-   - Nincsenek inherens korlátok; ez a rendszer erőforrásaitól és a teljesítménytől függ.
-5. **Hogyan javíthatom ki az Aspose.Slides gyakori hibáit?**
-   - Ellenőrizze az alakzatok típusait, gondoskodjon a pontos fájlelérési utakról, és a hibaüzenetekért tekintse meg a hivatalos dokumentációt.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy robusztus könyvtár PowerPoint-bemutatók programozott létrehozásához, kezeléséhez és exportálásához.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használat `pip install aspose.slides` a parancssorban vagy a terminálban.
+
+**Összekapcsolhatok diagramokat több munkafüzettel?**  
+Igen, beállíthat különböző adattartományokat minden egyes külső Excel-fájlokhoz kapcsolt diagramhoz.
+
+**Van-e korlátozás a módosítható diák számára?**  
+Nincsenek inherens korlátok; ez a rendszer erőforrásaitól és a teljesítménytől függ.
+
+**Hogyan javíthatom ki az Aspose.Slides gyakori hibáit?**  
+Ellenőrizze az alakzatok típusait, gondoskodjon a pontos fájlelérési utakról, és a hibaüzenetekért tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -156,25 +156,20 @@ In this tutorial, you’ve learned how to use Aspose.Slides for Java to set a de
 
 ## FAQ Section
 
-1. **How do I change the default text language for a specific portion?**
+**How do I change the default text language for a specific portion?**  
+You can override the default language setting for individual portions using `setLanguageId()` on a `PortionFormat`.
 
-   You can override the default language setting for individual portions using `setLanguageId()` on a `PortionFormat`.
+**Can I set multiple languages in one presentation?**  
+Yes, you can specify different language IDs for various text portions as needed.
 
-2. **Can I set multiple languages in one presentation?**
+**What happens if no default text language is set?**  
+If not specified, the library may assume the default system locale or leave the language unspecified.
 
-   Yes, you can specify different language IDs for various text portions as needed.
+**Is there a limit to the number of slides I can create with Aspose.Slides Java?**  
+The main constraint is your system’s memory and processing power; Aspose.Slides itself does not impose strict limits.
 
-3. **What happens if no default text language is set?**
-
-   If not specified, the library may assume the default system locale or leave the language unspecified.
-
-4. **Is there a limit to the number of slides I can create with Aspose.Slides Java?**
-
-   The main constraint is your system’s memory and processing power; Aspose.Slides itself does not impose strict limits.
-
-5. **How do I handle licensing issues during development?**
-
-   Use a temporary license for extended testing without evaluation limitations, or explore the free trial to familiarize yourself with the API's features.
+**How do I handle licensing issues during development?**  
+Use a temporary license for extended testing without evaluation limitations, or explore the free trial to familiarize yourself with the API's features.
 
 ## Resources
 

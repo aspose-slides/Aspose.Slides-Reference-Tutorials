@@ -153,20 +153,20 @@ Artık sunum belgelerinin dosya biçimini almak için Aspose.Slides for .NET'i n
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET ne için kullanılır?**
-   - PowerPoint sunumlarını programlı olarak yönetmeye yarayan, dosyaları okuma, yazma ve dönüştürme gibi özellikler sunan bir kütüphanedir.
+**Aspose.Slides for .NET ne için kullanılır?**  
+PowerPoint sunumlarını programlı olarak yönetmeye yarayan, dosyaları okuma, yazma ve dönüştürme gibi özellikler sunan bir kütüphanedir.
 
-2. **Aspose.Slides'ta desteklenmeyen biçimleri nasıl hallederim?**
-   - Kullanın `LoadFormat.Unknown` Tanınan formatlarla uyuşmayan dosyaları yönetmek veya günlüğe kaydetmek için bir durum.
+**Aspose.Slides'ta desteklenmeyen biçimleri nasıl hallederim?**  
+Kullanın `LoadFormat.Unknown` Tanınan formatlarla uyuşmayan dosyaları yönetmek veya günlüğe kaydetmek için bir durum.
 
-3. **Aspose.Slides sunum formatlarını dönüştürebilir mi?**
-   - Evet, PPTX'ten PDF'e ve tersi gibi çeşitli formatlar arasında dönüştürmeyi destekler.
+**Aspose.Slides sunum formatlarını dönüştürebilir mi?**  
+Evet, PPTX'ten PDF'e ve tersi gibi çeşitli formatlar arasında dönüştürmeyi destekler.
 
-4. **Performans sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Kütüphanenin sağladığı kaynakları etkili bir şekilde yöneterek ve verimli veri işleme tekniklerini kullanarak kodunuzu optimize edin.
+**Performans sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Kütüphanenin sağladığı kaynakları etkili bir şekilde yöneterek ve verimli veri işleme tekniklerini kullanarak kodunuzu optimize edin.
 
-5. **Bu özelliği farklı dosya türleri için nasıl genişletebilirim?**
-   - Ek formatları işlemek ve uygulamanıza daha gelişmiş özellikler entegre etmek için Aspose.Slides belgelerini inceleyin.
+**Bu özelliği farklı dosya türleri için nasıl genişletebilirim?**  
+Ek formatları işlemek ve uygulamanıza daha gelişmiş özellikler entegre etmek için Aspose.Slides belgelerini inceleyin.
 
 ## Kaynaklar
 

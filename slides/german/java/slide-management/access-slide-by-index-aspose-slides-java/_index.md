@@ -165,16 +165,20 @@ Bereit, tiefer einzutauchen? Experimentieren Sie noch heute mit Aspose.Slides in
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für den Zugriff auf eine Folie über den Index?**
-   - Automatisieren Sie bestimmte Folienmanipulationen und passen Sie die Präsentationsnavigation an.
-2. **Kann ich basierend auf Laufzeitbedingungen dynamisch auf Folien zugreifen?**
-   - Ja, Sie können mithilfe der bedingten Logik in Ihrem Code bestimmen, auf welche Folie zugegriffen werden soll.
-3. **Wie gehe ich mit Ausnahmen beim Zugriff auf nicht vorhandene Folien um?**
-   - Verwenden Sie Try-Catch-Blöcke zur Verwaltung `IndexOutOfBoundsException` anmutig.
-4. **Ist es möglich, eine Folie zu ändern, nachdem sie über den Index aufgerufen wurde?**
-   - Absolut! Sobald Sie ein ISlide-Objekt haben, können Sie dessen Inhalt nach Bedarf aktualisieren.
-5. **Welche häufigen Probleme treten beim Einrichten von Aspose.Slides für Java auf?**
-   - Falsche Abhängigkeiten oder fehlende Lizenzen führen häufig zu Laufzeitfehlern.
+**Was ist der primäre Anwendungsfall für den Zugriff auf eine Folie über den Index?**  
+Automatisieren Sie bestimmte Folienmanipulationen und passen Sie die Präsentationsnavigation an.
+
+**Kann ich basierend auf Laufzeitbedingungen dynamisch auf Folien zugreifen?**  
+Ja, Sie können mithilfe der bedingten Logik in Ihrem Code bestimmen, auf welche Folie zugegriffen werden soll.
+
+**Wie gehe ich mit Ausnahmen beim Zugriff auf nicht vorhandene Folien um?**  
+Verwenden Sie Try-Catch-Blöcke zur Verwaltung `IndexOutOfBoundsException` anmutig.
+
+**Ist es möglich, eine Folie zu ändern, nachdem sie über den Index aufgerufen wurde?**  
+Absolut! Sobald Sie ein ISlide-Objekt haben, können Sie dessen Inhalt nach Bedarf aktualisieren.
+
+**Welche häufigen Probleme treten beim Einrichten von Aspose.Slides für Java auf?**  
+Falsche Abhängigkeiten oder fehlende Lizenzen führen häufig zu Laufzeitfehlern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

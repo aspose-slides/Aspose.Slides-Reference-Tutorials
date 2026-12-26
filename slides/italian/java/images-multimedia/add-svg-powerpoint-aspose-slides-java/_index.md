@@ -165,16 +165,20 @@ Per continuare a scoprire cosa puoi ottenere con Aspose.Slides, prendi in consid
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Slides senza licenza?**
-   - Sì, ma con delle limitazioni. Una prova gratuita ti permette di testarne le funzionalità.
-2. **È possibile aggiungere più immagini SVG in una presentazione?**
-   - Assolutamente! Ripeti i passaggi per aggiungere l'immagine per ogni file SVG.
-3. **In quali formati posso esportare le mie presentazioni?**
-   - Aspose.Slides supporta vari formati, tra cui PPTX, PDF e altri.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Concentrarsi sull'ottimizzazione delle immagini e sull'utilizzo di pratiche di gestione della memoria.
-5. **È possibile aggiungere animazioni SVG direttamente nelle diapositive?**
-   - Sebbene Aspose.Slides possa incorporare SVG statici, le funzionalità SVG animate potrebbero richiedere una gestione aggiuntiva.
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con delle limitazioni. Una prova gratuita ti permette di testarne le funzionalità.
+
+**È possibile aggiungere più immagini SVG in una presentazione?**  
+Assolutamente! Ripeti i passaggi per aggiungere l'immagine per ogni file SVG.
+
+**In quali formati posso esportare le mie presentazioni?**  
+Aspose.Slides supporta vari formati, tra cui PPTX, PDF e altri.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Concentrarsi sull'ottimizzazione delle immagini e sull'utilizzo di pratiche di gestione della memoria.
+
+**È possibile aggiungere animazioni SVG direttamente nelle diapositive?**  
+Sebbene Aspose.Slides possa incorporare SVG statici, le funzionalità SVG animate potrebbero richiedere una gestione aggiuntiva.
 
 ## Risorse
 

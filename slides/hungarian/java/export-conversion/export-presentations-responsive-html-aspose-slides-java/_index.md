@@ -146,20 +146,20 @@ megvalósítás további fejlesztése érdekében fedezze fel az Aspose.Slides k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését és konvertálását Java alkalmazásokon belül.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi PowerPoint fájlok kezelését és konvertálását Java alkalmazásokon belül.
 
-2. **Hogyan tehetem reszponzívvá az exportált HTML-t?**
-   - Beállítással `setSvgResponsiveLayout(true)` a te `HtmlOptions` objektum, biztosítva, hogy az SVG elemek különböző eszközökön is adaptálódjanak.
+**Hogyan tehetem reszponzívvá az exportált HTML-t?**  
+Beállítással `setSvgResponsiveLayout(true)` a te `HtmlOptions` objektum, biztosítva, hogy az SVG elemek különböző eszközökön is adaptálódjanak.
 
-3. **Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti ingyenes próbaverzióval, vagy kérhet ideiglenes licencet a teljes funkciók eléréséhez.
+**Használhatom az Aspose.Slides-t licenc vásárlása nélkül?**  
+Igen, elkezdheti ingyenes próbaverzióval, vagy kérhet ideiglenes licencet a teljes funkciók eléréséhez.
 
-4. **Mi a legjobb módja az erőforrások kezelésének Java-ban az Aspose.Slides használatakor?**
-   - Mindig dobja ki `Presentation` objektumok használat után a rendszer erőforrásainak felszabadítása érdekében.
+**Mi a legjobb módja az erőforrások kezelésének Java-ban az Aspose.Slides használatakor?**  
+Mindig dobja ki `Presentation` objektumok használat után a rendszer erőforrásainak felszabadítása érdekében.
 
-5. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálja a médiafájlokat, fontolja meg a több HTML-exportra való felosztásukat, és alkalmazza a hatékony memóriakezelési gyakorlatokat.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálja a médiafájlokat, fontolja meg a több HTML-exportra való felosztásukat, és alkalmazza a hatékony memóriakezelési gyakorlatokat.
 
 ## Erőforrás
 

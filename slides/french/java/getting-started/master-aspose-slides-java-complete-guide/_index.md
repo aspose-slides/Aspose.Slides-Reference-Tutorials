@@ -158,16 +158,21 @@ Vous maîtrisez désormais les bases d'Aspose.Slides pour Java pour créer, mani
 Prêt à passer au niveau supérieur en matière de gestion de présentations ? Testez de nouvelles fonctionnalités ou intégrez Aspose.Slides à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer efficacement les grandes images dans Aspose.Slides ?**
-   - Pensez à redimensionner les images avant de les ajouter aux diapositives pour améliorer les performances et réduire l’utilisation de la mémoire.
-2. **Aspose.Slides peut-il être utilisé pour le traitement par lots de présentations ?**
-   - Oui, vous pouvez automatiser la création ou la modification de plusieurs présentations à l’aide de boucles et d’opérations d’E/S de fichiers en Java.
-3. **Que se passe-t-il si ma présentation plante lors du chargement d’un grand nombre de diapositives ?**
-   - Assurez-vous que votre système dispose de suffisamment de mémoire allouée pour gérer les fichiers volumineux et optimisez le contenu des diapositives selon les besoins.
-4. **Est-il possible d'intégrer Aspose.Slides avec d'autres bibliothèques ou API ?**
-   - Oui, vous pouvez utiliser Aspose.Slides avec d’autres bibliothèques Java pour des fonctionnalités améliorées.
-5. **Comment résoudre les erreurs lors de l’enregistrement d’une présentation ?**
-   - Vérifiez les autorisations du fichier et assurez-vous que le répertoire de sortie est correctement spécifié dans votre code.
+
+**Comment gérer efficacement les grandes images dans Aspose.Slides ?**  
+Pensez à redimensionner les images avant de les ajouter aux diapositives pour améliorer les performances et réduire l’utilisation de la mémoire.
+
+**Aspose.Slides peut-il être utilisé pour le traitement par lots de présentations ?**  
+Oui, vous pouvez automatiser la création ou la modification de plusieurs présentations à l’aide de boucles et d’opérations d’E/S de fichiers en Java.
+
+**Que se passe-t-il si ma présentation plante lors du chargement d’un grand nombre de diapositives ?**  
+Assurez-vous que votre système dispose de suffisamment de mémoire allouée pour gérer les fichiers volumineux et optimisez le contenu des diapositives selon les besoins.
+
+**Est-il possible d'intégrer Aspose.Slides avec d'autres bibliothèques ou API ?**  
+Oui, vous pouvez utiliser Aspose.Slides avec d’autres bibliothèques Java pour des fonctionnalités améliorées.
+
+**Comment résoudre les erreurs lors de l’enregistrement d’une présentation ?**  
+Vérifiez les autorisations du fichier et assurez-vous que le répertoire de sortie est correctement spécifié dans votre code.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

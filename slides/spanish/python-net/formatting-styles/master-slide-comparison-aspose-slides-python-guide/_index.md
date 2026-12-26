@@ -127,20 +127,20 @@ Como próximos pasos, considere explorar otras funciones que ofrece Aspose.Slide
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una diapositiva maestra?**
-   - Una diapositiva maestra sirve como plantilla para todas las diapositivas de una presentación, definiendo elementos comunes como fuentes y fondos.
+**¿Qué es una diapositiva maestra?**  
+Una diapositiva maestra sirve como plantilla para todas las diapositivas de una presentación, definiendo elementos comunes como fuentes y fondos.
 
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
-   - Utilice el procesamiento por lotes y asegúrese de que haya suficiente memoria del sistema para administrar archivos grandes de manera eficaz.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
+Utilice el procesamiento por lotes y asegúrese de que haya suficiente memoria del sistema para administrar archivos grandes de manera eficaz.
 
-3. **¿Puedo comparar diapositivas distintas a la diapositiva maestra?**
-   - Sí, puedes modificar el script para comparar diapositivas normales accediendo `presentation1.slides` en lugar de `masters`.
+**¿Puedo comparar diapositivas distintas a la diapositiva maestra?**  
+Sí, puedes modificar el script para comparar diapositivas normales accediendo `presentation1.slides` en lugar de `masters`.
 
-4. **¿Qué debo hacer si mi archivo de licencia no es reconocido?**
-   - Asegúrese de que la ruta a su archivo de licencia en el código sea correcta y que esté ubicado en un directorio seguro.
+**¿Qué debo hacer si mi archivo de licencia no es reconocido?**  
+Asegúrese de que la ruta a su archivo de licencia en el código sea correcta y que esté ubicado en un directorio seguro.
 
-5. **¿Aspose.Slides es compatible con todas las versiones de Python?**
-   - Funciona mejor con Python 3.6 o más reciente, pero la compatibilidad puede variar; consulte siempre la documentación más reciente para obtener más detalles.
+**¿Aspose.Slides es compatible con todas las versiones de Python?**  
+Funciona mejor con Python 3.6 o más reciente, pero la compatibilidad puede variar; consulte siempre la documentación más reciente para obtener más detalles.
 
 ## Recursos
 

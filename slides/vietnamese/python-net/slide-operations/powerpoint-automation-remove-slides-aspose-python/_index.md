@@ -113,16 +113,21 @@ Bây giờ, bạn hẳn đã hiểu rõ cách xóa slide bằng cách sử dụn
 **Kêu gọi hành động:** Triển khai giải pháp này vào dự án tiếp theo của bạn để đơn giản hóa việc chỉnh sửa PowerPoint!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides Python?**
-   - Sử dụng `pip install aspose.slides` để thêm thư viện vào môi trường của bạn.
-2. **Tôi có thể xóa nhiều slide cùng lúc không?**
-   - Hiện tại, bạn cần phải gọi `remove_at()` cho từng trang chiếu riêng lẻ theo mục lục.
-3. **Tôi phải làm sao nếu cố xóa một chỉ mục slide không tồn tại?**
-   - Bạn sẽ gặp lỗi; hãy đảm bảo các chỉ số nằm trong phạm vi hiện có.
-4. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để biết thêm chi tiết.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**
-   - Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/slides/python-net/).
+
+**Làm thế nào để cài đặt Aspose.Slides Python?**  
+Sử dụng `pip install aspose.slides` để thêm thư viện vào môi trường của bạn.
+
+**Tôi có thể xóa nhiều slide cùng lúc không?**  
+Hiện tại, bạn cần phải gọi `remove_at()` cho từng trang chiếu riêng lẻ theo mục lục.
+
+**Tôi phải làm sao nếu cố xóa một chỉ mục slide không tồn tại?**  
+Bạn sẽ gặp lỗi; hãy đảm bảo các chỉ số nằm trong phạm vi hiện có.
+
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để biết thêm chi tiết.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**  
+Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu chính thức của Aspose.Slides](https://reference.aspose.com/slides/python-net/)

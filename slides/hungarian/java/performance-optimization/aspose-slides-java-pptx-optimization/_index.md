@@ -152,20 +152,20 @@ Megtanultad, hogyan használhatod az Aspose.Slides for Java programot a PPTX fá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy könyvtár PowerPoint-bemutatók kezeléséhez Java-alkalmazásokban, amely PPTX-fájlok létrehozására, szerkesztésére és mentésére szolgáló funkciókat kínál.
+**Mi az Aspose.Slides?**  
+Egy könyvtár PowerPoint-bemutatók kezeléséhez Java-alkalmazásokban, amely PPTX-fájlok létrehozására, szerkesztésére és mentésére szolgáló funkciókat kínál.
 
-2. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Használd a `dispose` módszer az erőforrások gyors felszabadítására az egyes prezentációk feldolgozása után.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Használd a `dispose` módszer az erőforrások gyors felszabadítására az egyes prezentációk feldolgozása után.
 
-3. **Az Aspose.Slides átugorhat más elemeket is a JavaScript linkeken kívül?**
-   - Igen, további lehetőségeket keresek a `PptxOptions` osztály a további testreszabáshoz.
+**Az Aspose.Slides átugorhat más elemeket is a JavaScript linkeken kívül?**  
+Igen, további lehetőségeket keresek a `PptxOptions` osztály a további testreszabáshoz.
 
-4. **Mi van, ha hibát tapasztalok egy fájl mentése közben?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy rendelkezel a megfelelő jogosultságokkal a fájlok megadott könyvtárba való írásához.
+**Mi van, ha hibát tapasztalok egy fájl mentése közben?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy rendelkezel a megfelelő jogosultságokkal a fájlok megadott könyvtárba való írásához.
 
-5. **Hogyan tesztelhetem az Aspose.Slides-t anélkül, hogy azonnal megvenném?**
-   - Kezdje az ingyenes próbaverzióval, amely tartalmazza az összes funkciót értékelési célokra.
+**Hogyan tesztelhetem az Aspose.Slides-t anélkül, hogy azonnal megvenném?**  
+Kezdje az ingyenes próbaverzióval, amely tartalmazza az összes funkciót értékelési célokra.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose dokumentáció](https://reference.aspose.com/slides/java/)

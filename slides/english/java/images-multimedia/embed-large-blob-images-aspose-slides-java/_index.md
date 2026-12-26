@@ -141,16 +141,20 @@ In this tutorial, you've learned how to add a large blob image to a presentation
 
 ## FAQ Section
 
-1. **What is a blob image?**
-   - A "blob" refers to a binary large object, often used for storing large files like images.
-2. **Can I add multiple images at once?**
-   - Yes, iterate over multiple file paths and repeat the addition process for each image.
-3. **How do I handle exceptions when adding images?**
-   - Use try-catch blocks to manage exceptions during file operations.
-4. **Is there a way to optimize memory usage further?**
-   - Beyond using `KeepLocked`, consider compressing images before embedding them.
-5. **What should I do if the image doesn't appear correctly in the presentation?**
-   - Verify the path and ensure the image is accessible; check for errors during file reading.
+**What is a blob image?**  
+A "blob" refers to a binary large object, often used for storing large files like images.
+
+**Can I add multiple images at once?**  
+Yes, iterate over multiple file paths and repeat the addition process for each image.
+
+**How do I handle exceptions when adding images?**  
+Use try-catch blocks to manage exceptions during file operations.
+
+**Is there a way to optimize memory usage further?**  
+Beyond using `KeepLocked`, consider compressing images before embedding them.
+
+**What should I do if the image doesn't appear correctly in the presentation?**  
+Verify the path and ensure the image is accessible; check for errors during file reading.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

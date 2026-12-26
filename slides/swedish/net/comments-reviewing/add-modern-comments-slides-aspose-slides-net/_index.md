@@ -139,16 +139,21 @@ Nu har du lärt dig hur du integrerar moderna kommentarsfunktioner i PowerPoint-
 Känn dig uppmuntrad att prova att implementera den här lösningen i dina projekt!
 
 ## FAQ-sektion
-1. **Kan jag lägga till kommentarer till alla bilder samtidigt?**
-   - Ja, iterera igenom `Slides` samling för att tillämpa kommentarer på flera bilder.
-2. **Hur ändrar jag en kommentars position dynamiskt?**
-   - Använd dynamiska beräkningar med bilddimensionerna för att justera `PointF`.
-3. **Är det möjligt att ta bort eller redigera kommentarer senare?**
-   - Absolut. Få åtkomst till och ändra kommentarer med hjälp av deras index i `Comments` samling.
-4. **Vad händer om min licens löper ut under utvecklingen?**
-   - Överväg att förnya din licens eller utforska provperioder för fortsatt åtkomst.
-5. **Kan Aspose.Slides integreras med andra .NET-bibliotek?**
-   - Ja, det integreras sömlöst med många populära .NET-ramverk och verktyg.
+
+**Kan jag lägga till kommentarer till alla bilder samtidigt?**  
+Ja, iterera igenom `Slides` samling för att tillämpa kommentarer på flera bilder.
+
+**Hur ändrar jag en kommentars position dynamiskt?**  
+Använd dynamiska beräkningar med bilddimensionerna för att justera `PointF`.
+
+**Är det möjligt att ta bort eller redigera kommentarer senare?**  
+Absolut. Få åtkomst till och ändra kommentarer med hjälp av deras index i `Comments` samling.
+
+**Vad händer om min licens löper ut under utvecklingen?**  
+Överväg att förnya din licens eller utforska provperioder för fortsatt åtkomst.
+
+**Kan Aspose.Slides integreras med andra .NET-bibliotek?**  
+Ja, det integreras sömlöst med många populära .NET-ramverk och verktyg.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

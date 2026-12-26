@@ -146,20 +146,21 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Slides untuk Java guna meng
 - Integrasikan teknik ini ke dalam proyek yang lebih besar atau otomatisasi alur kerja presentasi.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?** 
-   Gunakan Maven, Gradle, atau unduh JAR langsung dari situs resminya.
 
-2. **Dapatkah saya menggunakan Aspose.Slides pada sistem Linux?**
-   Ya, Aspose.Slides bersifat lintas-platform dan bekerja dengan lingkungan apa pun yang mendukung JDK 16 atau lebih baru.
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Gunakan Maven, Gradle, atau unduh JAR langsung dari situs resminya.
 
-3. **Apa yang harus saya lakukan jika tabel saya tidak teridentifikasi dengan benar?**
-   Pastikan semua bentuk diulang dengan benar, dan verifikasi jalur file ke dokumen PPTX Anda.
+**Dapatkah saya menggunakan Aspose.Slides pada sistem Linux?**  
+Ya, Aspose.Slides bersifat lintas-platform dan bekerja dengan lingkungan apa pun yang mendukung JDK 16 atau lebih baru.
 
-4. **Apakah ada cara untuk menangani presentasi yang sangat besar secara efisien?**
-   Ya, kelola sumber daya secara hati-hati dengan membuang objek saat selesai dan mengoptimalkan putaran pemrosesan data.
+**Apa yang harus saya lakukan jika tabel saya tidak teridentifikasi dengan benar?**  
+Pastikan semua bentuk diulang dengan benar, dan verifikasi jalur file ke dokumen PPTX Anda.
 
-5. **Bagaimana saya bisa mendapatkan dukungan untuk masalah Aspose.Slides?**
-   Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan atau mencari solusi yang ada.
+**Apakah ada cara untuk menangani presentasi yang sangat besar secara efisien?**  
+Ya, kelola sumber daya secara hati-hati dengan membuang objek saat selesai dan mengoptimalkan putaran pemrosesan data.
+
+**Bagaimana saya bisa mendapatkan dukungan untuk masalah Aspose.Slides?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan atau mencari solusi yang ada.
 
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/slides/java/

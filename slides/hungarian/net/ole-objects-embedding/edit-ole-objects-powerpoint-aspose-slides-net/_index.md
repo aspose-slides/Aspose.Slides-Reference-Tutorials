@@ -180,16 +180,21 @@ Az útmutató követésével megtanultad, hogyan kinyerhetsz, módosíthatsz és
 A következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy ezen funkciók integrálását nagyobb automatizálási munkafolyamatokba.
 
 ## GYIK szekció
-1. **Mi az az OLE objektum?**
-   - Egy OLE objektum lehetővé teszi objektumok, például Excel-táblázatok beágyazását a PowerPoint diákba, elősegítve az interaktív és dinamikus prezentációkat.
-2. **Szerkeszthetek több OLE objektumot egyetlen bemutatón belül?**
-   - Igen, az összes dián és alakzaton végighaladva keresse meg és szükség szerint módosítsa az egyes beágyazott OLE-objektumokat.
-3. **Mi van, ha a beágyazott adat nem Excel-fájl?**
-   - Az Aspose.Slides különféle fájltípusokat támogat; ügyeljen arra, hogy a megfelelő könyvtárat használja (pl. Aspose.Words Word dokumentumokhoz).
-4. **Hogyan kezelhetek nagyméretű, sok OLE objektumot tartalmazó prezentációkat?**
-   - Optimalizálja a memóriahasználatot, és fontolja meg a kötegelt feldolgozást az alkalmazás teljesítményének fenntartása érdekében.
-5. **Vannak támogatások más PowerPoint formátumokhoz is?**
-   - Igen, az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et, a PPTM-et és másokat; a részletekért tekintse meg a dokumentációt.
+
+**Mi az az OLE objektum?**  
+Egy OLE objektum lehetővé teszi objektumok, például Excel-táblázatok beágyazását a PowerPoint diákba, elősegítve az interaktív és dinamikus prezentációkat.
+
+**Szerkeszthetek több OLE objektumot egyetlen bemutatón belül?**  
+Igen, az összes dián és alakzaton végighaladva keresse meg és szükség szerint módosítsa az egyes beágyazott OLE-objektumokat.
+
+**Mi van, ha a beágyazott adat nem Excel-fájl?**  
+Az Aspose.Slides különféle fájltípusokat támogat; ügyeljen arra, hogy a megfelelő könyvtárat használja (pl. Aspose.Words Word dokumentumokhoz).
+
+**Hogyan kezelhetek nagyméretű, sok OLE objektumot tartalmazó prezentációkat?**  
+Optimalizálja a memóriahasználatot, és fontolja meg a kötegelt feldolgozást az alkalmazás teljesítményének fenntartása érdekében.
+
+**Vannak támogatások más PowerPoint formátumokhoz is?**  
+Igen, az Aspose.Slides számos formátumot támogat, beleértve a PPTX-et, a PPTM-et és másokat; a részletekért tekintse meg a dokumentációt.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

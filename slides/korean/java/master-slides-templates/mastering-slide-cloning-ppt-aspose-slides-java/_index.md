@@ -106,16 +106,22 @@ Java용 Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 팁�
 ## 결론
 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션 내에서 슬라이드를 복제하는 방법을 알아보았습니다. 이 강력한 기능은 시간을 절약하고 프레젠테이션 전체의 일관성을 유지할 수 있도록 도와줍니다. Aspose.Slides의 기능을 계속 살펴보려면 슬라이드 전환이나 데이터 기반 콘텐츠 생성과 같은 고급 기능을 살펴보세요.
 ## FAQ 섹션
-1. **Aspose.Slides에 필요한 최소 JDK 버전은 무엇입니까?**
-   - JDK 16 이상을 권장합니다.
-2. **Maven을 사용할 때 "ClassNotFoundException"을 어떻게 해결합니까?**
-   - 귀하의 것을 확인하십시오 `pom.xml` 파일에 올바른 종속성이 포함되어 있고 프로젝트 종속성을 다시 로드했는지 확인하세요.
-3. **서로 다른 프레젠테이션 간에 슬라이드를 복제할 수 있나요?**
-   - 네, 두 프레젠테이션을 별도의 객체로 로드하여 비슷한 방법을 사용하여 이를 달성할 수 있습니다.
-4. **Aspose.Slides의 일반적인 성능 문제는 무엇입니까?**
-   - 삭제하지 않으면 메모리 누수가 발생합니다. `Presentation` 대용량 파일을 처리할 때 인스턴스가 발생하고 리소스가 과도하게 사용됩니다.
-5. **Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+
+**Aspose.Slides에 필요한 최소 JDK 버전은 무엇입니까?**  
+JDK 16 이상을 권장합니다.
+
+**Maven을 사용할 때 "ClassNotFoundException"을 어떻게 해결합니까?**  
+귀하의 것을 확인하십시오 `pom.xml` 파일에 올바른 종속성이 포함되어 있고 프로젝트 종속성을 다시 로드했는지 확인하세요.
+
+**서로 다른 프레젠테이션 간에 슬라이드를 복제할 수 있나요?**  
+네, 두 프레젠테이션을 별도의 객체로 로드하여 비슷한 방법을 사용하여 이를 달성할 수 있습니다.
+
+**Aspose.Slides의 일반적인 성능 문제는 무엇입니까?**  
+삭제하지 않으면 메모리 누수가 발생합니다. `Presentation` 대용량 파일을 처리할 때 인스턴스가 발생하고 리소스가 과도하게 사용됩니다.
+
+**Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+
 ## 자원
 - 선적 서류 비치: [Aspose.Slides Java API 참조](https://reference.aspose.com/slides/java/)
 - 다운로드: [Java 릴리스용 Aspose.Slides](https://releases.aspose.com/slides/java/)

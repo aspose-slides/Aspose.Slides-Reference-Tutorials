@@ -132,20 +132,20 @@ Siap untuk meningkatkan kemampuan presentasi Anda? Cobalah terapkan apa yang tel
 
 ## Bagian FAQ
 
-1. **Versi JDK apa yang kompatibel dengan Aspose.Slides untuk Java 25.4?**
-   - JDK 16 atau lebih tinggi direkomendasikan.
+**Versi JDK apa yang kompatibel dengan Aspose.Slides untuk Java 25.4?**  
+JDK 16 atau lebih tinggi direkomendasikan.
 
-2. **Bagaimana cara memperoleh lisensi sementara untuk Aspose.Slides?**
-   - Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Bagaimana cara memperoleh lisensi sementara untuk Aspose.Slides?**  
+Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-3. **Apakah ada dukungan untuk rotasi 3D pada bentuk selain persegi panjang?**
-   - Ya, metode serupa berlaku untuk AutoShape lain yang tersedia di Aspose.Slides.
+**Apakah ada dukungan untuk rotasi 3D pada bentuk selain persegi panjang?**  
+Ya, metode serupa berlaku untuk AutoShape lain yang tersedia di Aspose.Slides.
 
-4. **Bisakah saya menyesuaikan efek pencahayaan lebih lanjut?**
-   - Perpustakaan ini menawarkan berbagai preset perlengkapan lampu dan pilihan penyesuaian.
+**Bisakah saya menyesuaikan efek pencahayaan lebih lanjut?**  
+Perpustakaan ini menawarkan berbagai preset perlengkapan lampu dan pilihan penyesuaian.
 
-5. **Apa yang harus saya lakukan jika presentasi saya gagal disimpan dengan efek 3D yang diterapkan?**
-   - Pastikan semua sumber daya diinisialisasi dengan benar, dan periksa izin jalur file.
+**Apa yang harus saya lakukan jika presentasi saya gagal disimpan dengan efek 3D yang diterapkan?**  
+Pastikan semua sumber daya diinisialisasi dengan benar, dan periksa izin jalur file.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

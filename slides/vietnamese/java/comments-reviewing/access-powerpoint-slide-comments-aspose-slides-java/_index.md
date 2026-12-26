@@ -148,16 +148,21 @@ Truy cập bình luận từ slide PowerPoint bằng Aspose.Slides for Java rấ
 Để tiếp tục khám phá Aspose.Slides, hãy cân nhắc thử nghiệm các chức năng khác như thao tác slide hoặc chuyển đổi bản trình bày sang các định dạng khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp PowerPoint theo chương trình trong Java.
-2. **Tôi có thể truy cập bình luận từ nhiều slide cùng lúc không?**
-   - Có, lặp lại tất cả các tác giả và các bình luận liên quan của họ trong suốt bài thuyết trình.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý `Presentation` các đối tượng một cách nhanh chóng và cân nhắc xử lý các slide thành từng phần nếu cần thiết.
-4. **Có thể chỉnh sửa chú thích trên slide bằng Aspose.Slides không?**
-   - Hiện tại, bạn có thể truy cập nhưng không thể trực tiếp sửa đổi bình luận. Tuy nhiên, bạn có thể tạo lại các slide với nội dung đã cập nhật.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mẫu mã.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp PowerPoint theo chương trình trong Java.
+
+**Tôi có thể truy cập bình luận từ nhiều slide cùng lúc không?**  
+Có, lặp lại tất cả các tác giả và các bình luận liên quan của họ trong suốt bài thuyết trình.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý `Presentation` các đối tượng một cách nhanh chóng và cân nhắc xử lý các slide thành từng phần nếu cần thiết.
+
+**Có thể chỉnh sửa chú thích trên slide bằng Aspose.Slides không?**  
+Hiện tại, bạn có thể truy cập nhưng không thể trực tiếp sửa đổi bình luận. Tuy nhiên, bạn có thể tạo lại các slide với nội dung đã cập nhật.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

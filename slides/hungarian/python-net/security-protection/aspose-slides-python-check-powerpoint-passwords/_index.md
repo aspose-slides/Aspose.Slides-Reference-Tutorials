@@ -178,16 +178,20 @@ A következő lépések közé tartozik az Aspose.Slides fejlettebb funkcióinak
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Ellenőrizhetem az OpenXML formátumú jelszavakat ezzel a könyvtárral?**
-   - Igen, az Aspose.Slides számos Microsoft Office fájlformátumot támogat, beleértve az OpenXML-t is.
-4. **Mi van, ha a prezentációm sérült?**
-   - A kivételek szabályos kezelése biztosítja az alkalmazás stabilitását.
-5. **Van-e korlátozás a feldolgozható fájlok számára?**
-   - Nincsenek inherens korlátok; azonban a teljesítmény a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
+**Mi az Aspose.Slides?**  
+Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Ellenőrizhetem az OpenXML formátumú jelszavakat ezzel a könyvtárral?**  
+Igen, az Aspose.Slides számos Microsoft Office fájlformátumot támogat, beleértve az OpenXML-t is.
+
+**Mi van, ha a prezentációm sérült?**  
+A kivételek szabályos kezelése biztosítja az alkalmazás stabilitását.
+
+**Van-e korlátozás a feldolgozható fájlok számára?**  
+Nincsenek inherens korlátok; azonban a teljesítmény a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
 
 ## Erőforrás
 

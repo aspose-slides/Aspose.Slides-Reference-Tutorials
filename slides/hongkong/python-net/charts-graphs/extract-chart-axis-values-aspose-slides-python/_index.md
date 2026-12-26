@@ -135,20 +135,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_get_values_and_unit_scale_from_axis_out.
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides？**
-   - 一個強大的庫，用於使用包括 Python 在內的各種程式語言來操作 PowerPoint 簡報。
+**什麼是 Aspose.Slides？**  
+一個強大的庫，用於使用包括 Python 在內的各種程式語言來操作 PowerPoint 簡報。
 
-2. **我可以從所有圖表類型中提取軸值嗎？**
-   - 是的，Aspose.Slides 支援的大多數圖表類型都允許提取值。
+**我可以從所有圖表類型中提取軸值嗎？**  
+是的，Aspose.Slides 支援的大多數圖表類型都允許提取值。
 
-3. **我需要許可證才能使用 Aspose.Slides 進行生產嗎？**
-   - 雖然您可以從免費試用開始，但長期和商業使用則需要購買或臨時授權。
+**我需要許可證才能使用 Aspose.Slides 進行生產嗎？**  
+雖然您可以從免費試用開始，但長期和商業使用則需要購買或臨時授權。
 
-4. **如何更新 Aspose.Slides？**
-   - 使用 pip： `pip install --upgrade aspose。slides`.
+**如何更新 Aspose.Slides？**  
+使用 pip： `pip install --upgrade aspose。slides`.
 
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資源？**
-   - 看官方 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
+**在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
+看官方 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 
 ## 資源
 - **文件:** [Aspose Slides for Python.NET 文檔](https://reference.aspose.com/slides/python-net/)

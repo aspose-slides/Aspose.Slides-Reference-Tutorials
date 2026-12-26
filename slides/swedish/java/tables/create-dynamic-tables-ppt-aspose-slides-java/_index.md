@@ -199,20 +199,20 @@ I den här handledningen har du lärt dig hur du skapar och formaterar tabeller 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Java?**
-   - Lägg till beroendet via Maven eller Gradle, eller ladda ner direkt från Asposes versionssida.
+**Hur installerar jag Aspose.Slides för Java?**  
+Lägg till beroendet via Maven eller Gradle, eller ladda ner direkt från Asposes versionssida.
 
-2. **Kan jag sammanfoga fler än två angränsande celler?**
-   - Ja, du kan ange ett intervall av rader och kolumner som ska sammanfogas med `mergeCells()` metod.
+**Kan jag sammanfoga fler än två angränsande celler?**  
+Ja, du kan ange ett intervall av rader och kolumner som ska sammanfogas med `mergeCells()` metod.
 
-3. **Vad ska jag göra om min presentationsfil inte sparas korrekt?**
-   - Se till att utdatasökvägen är korrekt och att ditt program har skrivbehörighet för den katalogen.
+**Vad ska jag göra om min presentationsfil inte sparas korrekt?**  
+Se till att utdatasökvägen är korrekt och att ditt program har skrivbehörighet för den katalogen.
 
-4. **Hur påverkar celldelning sammanslagna celler?**
-   - Att dela en sammanslagen cell delar upp den i mindre enheter, som kan anpassas efter behov.
+**Hur påverkar celldelning sammanslagna celler?**  
+Att dela en sammanslagen cell delar upp den i mindre enheter, som kan anpassas efter behov.
 
-5. **Är Aspose.Slides Java gratis att använda?**
-   - Du kan börja med en testversion; för fortsatt användning efter utvärderingsperioden måste du dock köpa en licens eller ansöka om en tillfällig.
+**Är Aspose.Slides Java gratis att använda?**  
+Du kan börja med en testversion; för fortsatt användning efter utvärderingsperioden måste du dock köpa en licens eller ansöka om en tillfällig.
 
 ## Resurser
 - [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

@@ -138,20 +138,20 @@ Cobalah menerapkan langkah-langkah ini hari ini untuk mengubah permainan present
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke proyek Anda.
 
-2. **Bisakah saya menggunakan fitur ini tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis untuk menguji kemampuannya.
+**Bisakah saya menggunakan fitur ini tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis untuk menguji kemampuannya.
 
-3. **Format audio apa yang didukung?**
-   - Aspose.Slides mendukung format audio umum seperti WAV dan MP3.
+**Format audio apa yang didukung?**  
+Aspose.Slides mendukung format audio umum seperti WAV dan MP3.
 
-4. **Bagaimana cara memecahkan masalah pemutaran dalam presentasi?**
-   - Periksa jalur dan izin file, pastikan penggunaan format audio yang benar, dan verifikasi bahwa pengaturan presentasi sesuai dengan keluaran yang Anda inginkan.
+**Bagaimana cara memecahkan masalah pemutaran dalam presentasi?**  
+Periksa jalur dan izin file, pastikan penggunaan format audio yang benar, dan verifikasi bahwa pengaturan presentasi sesuai dengan keluaran yang Anda inginkan.
 
-5. **Apakah mungkin untuk menyematkan video beserta bingkai audio?**
-   - Ya, Aspose.Slides memungkinkan penyematan kedua jenis media, meningkatkan kemungkinan integrasi multimedia.
+**Apakah mungkin untuk menyematkan video beserta bingkai audio?**  
+Ya, Aspose.Slides memungkinkan penyematan kedua jenis media, meningkatkan kemungkinan integrasi multimedia.
 
 ## Sumber daya
 

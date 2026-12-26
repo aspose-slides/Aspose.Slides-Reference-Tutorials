@@ -149,16 +149,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khai thác s�
 Thử nghiệm với nhiều hình dạng và hiệu ứng khác nhau hoặc khám phá thêm các tính năng của Aspose.Slides để tùy chỉnh thêm bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để áp dụng hiệu ứng đổ bóng cho các hình dạng khác?**
-   - Sử dụng `EffectFormat` thuộc tính có sẵn trên mọi hình dạng để áp dụng các hiệu ứng tương tự như hình chữ nhật.
-2. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, với việc quản lý tài nguyên hợp lý và sử dụng các phương pháp tối ưu của Aspose.
-3. **Có thể tự động hóa quá trình chuyển đổi slide không?**
-   - Chắc chắn rồi! Bạn có thể thiết lập hoạt ảnh và chuyển tiếp tùy chỉnh theo chương trình.
-4. **Aspose.Slides hỗ trợ những định dạng tệp nào khác?**
-   - Ngoài các tệp PowerPoint, nó còn hỗ trợ PDF, hình ảnh và nhiều tệp khác.
-5. **Làm thế nào để khắc phục sự cố cài đặt?**
-   - Đảm bảo môi trường của bạn đáp ứng mọi điều kiện tiên quyết và tham khảo tài liệu chính thức của Aspose để biết mẹo khắc phục sự cố.
+
+**Làm thế nào để áp dụng hiệu ứng đổ bóng cho các hình dạng khác?**  
+Sử dụng `EffectFormat` thuộc tính có sẵn trên mọi hình dạng để áp dụng các hiệu ứng tương tự như hình chữ nhật.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, với việc quản lý tài nguyên hợp lý và sử dụng các phương pháp tối ưu của Aspose.
+
+**Có thể tự động hóa quá trình chuyển đổi slide không?**  
+Chắc chắn rồi! Bạn có thể thiết lập hoạt ảnh và chuyển tiếp tùy chỉnh theo chương trình.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào khác?**  
+Ngoài các tệp PowerPoint, nó còn hỗ trợ PDF, hình ảnh và nhiều tệp khác.
+
+**Làm thế nào để khắc phục sự cố cài đặt?**  
+Đảm bảo môi trường của bạn đáp ứng mọi điều kiện tiên quyết và tham khảo tài liệu chính thức của Aspose để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

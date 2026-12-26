@@ -146,16 +146,21 @@ Próbáld meg integrálni ezeket a technikákat a projektjeidbe, és fedezd fel 
 Készen áll a cselekvésre? Alkalmazza ezt a megoldást a következő projektjében!
 
 ## GYIK szekció
-1. **Milyen előnyei vannak az Aspose.Slides for .NET használatának más könyvtárakkal szemben?**
-   - Átfogó PowerPoint-manipulációs lehetőségeket és robusztus dokumentációt biztosít.
-2. **Testreszabhatom a kördiagramokon kívül más diagramtípusokat is?**
-   - Igen, az Aspose.Slides különféle diagramtípusokat támogat, beleértve az oszlop-, vonal- és szóródási diagramokat.
-3. **Hogyan oldhatom meg a diagramokban megjelenő címkék problémáit?**
-   - Ellenőrizze a sorozatadatokat hibák szempontjából, és győződjön meg arról, hogy a címkék megfelelően vannak formázva és elhelyezve.
-4. **Lehetséges PowerPoint prezentációkat automatizálni az Aspose.Slides segítségével?**
-   - Természetesen! Dinamikus jelentéseket hozhat létre az adatforrásokból származó diagramfrissítések automatizálásával.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért és hibaelhárítási tippekért.
+
+**Milyen előnyei vannak az Aspose.Slides for .NET használatának más könyvtárakkal szemben?**  
+Átfogó PowerPoint-manipulációs lehetőségeket és robusztus dokumentációt biztosít.
+
+**Testreszabhatom a kördiagramokon kívül más diagramtípusokat is?**  
+Igen, az Aspose.Slides különféle diagramtípusokat támogat, beleértve az oszlop-, vonal- és szóródási diagramokat.
+
+**Hogyan oldhatom meg a diagramokban megjelenő címkék problémáit?**  
+Ellenőrizze a sorozatadatokat hibák szempontjából, és győződjön meg arról, hogy a címkék megfelelően vannak formázva és elhelyezve.
+
+**Lehetséges PowerPoint prezentációkat automatizálni az Aspose.Slides segítségével?**  
+Természetesen! Dinamikus jelentéseket hozhat létre az adatforrásokból származó diagramfrissítések automatizálásával.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért és hibaelhárítási tippekért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

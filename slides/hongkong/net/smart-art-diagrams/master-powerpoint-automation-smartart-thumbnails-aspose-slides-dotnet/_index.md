@@ -134,20 +134,20 @@ Aspose.Slides for .NET 提供了多種可能性：
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for .NET？**
-   - 一個強大的庫，允許開發人員以程式設計方式建立、修改和轉換 PowerPoint 簡報。
+**什麼是 Aspose.Slides for .NET？**  
+一個強大的庫，允許開發人員以程式設計方式建立、修改和轉換 PowerPoint 簡報。
 
-2. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，它支援多種平台，包括 Java、C++ 等。
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，它支援多種平台，包括 Java、C++ 等。
 
-3. **如何有效處理大型簡報文件？**
-   - 使用建議的效能技巧來管理記憶體使用情況並優化處理時間。
+**如何有效處理大型簡報文件？**  
+使用建議的效能技巧來管理記憶體使用情況並優化處理時間。
 
-4. **Aspose.Slides 中有哪些 SmartArt 佈局？**
-   - 可以利用 BasicCycle、BlockList 等多種佈局來滿足不同的設計需求。
+**Aspose.Slides 中有哪些 SmartArt 佈局？**  
+可以利用 BasicCycle、BlockList 等多種佈局來滿足不同的設計需求。
 
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資源？**
-   - 訪問官方 [Aspose.Slides 文檔](https://reference.aspose.com/slides/net/) 以及尋求進一步幫助的論壇。
+**在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
+訪問官方 [Aspose.Slides 文檔](https://reference.aspose.com/slides/net/) 以及尋求進一步幫助的論壇。
 
 ## 資源
 - **文件**： [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

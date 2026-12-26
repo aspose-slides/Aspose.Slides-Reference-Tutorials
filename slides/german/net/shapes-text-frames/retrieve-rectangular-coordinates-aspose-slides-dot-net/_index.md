@@ -108,16 +108,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET rechte
 Zu den nächsten Schritten könnte die Erkundung anderer Funktionen von Aspose.Slides gehören, beispielsweise die Bearbeitung von Formen oder die Integration mit Cloud-Speicherlösungen für eine bessere Workflow-Automatisierung.
 
 ## FAQ-Bereich
-1. **Was ist der primäre Anwendungsfall für das Abrufen von Absatzkoordinaten?**
-   - Um eine präzise Textplatzierung bei der automatischen PowerPoint-Erstellung und -Anpassung zu erreichen.
-2. **Kann diese Funktion mit älteren Versionen von Aspose.Slides verwendet werden?**
-   - Dieses Tutorial verwendet Version 21.10 oder höher. Überprüfen Sie die Kompatibilität, wenn Sie eine frühere Version verwenden.
-3. **Wie gehe ich mit mehreren Absätzen innerhalb einer einzigen Form um?**
-   - Iterieren Sie über die `textFrame.Paragraphs` Sammlung und Anwendung der `GetRect()` Methode für jeden Absatz.
-4. **Was soll ich tun, wenn meine Textkoordinaten nicht genau sind?**
-   - Überprüfen Sie, ob Ihre Folienindizes, Formindizes und Absatzzugriffsmethoden richtig implementiert sind.
-5. **Gibt es Einschränkungen beim Abrufen von Absatzkoordinaten?**
-   - Stellen Sie sicher, dass Ihre Präsentation nicht beschädigt ist und dass alle Folien die erwarteten Formen mit Textrahmen enthalten.
+
+**Was ist der primäre Anwendungsfall für das Abrufen von Absatzkoordinaten?**  
+Um eine präzise Textplatzierung bei der automatischen PowerPoint-Erstellung und -Anpassung zu erreichen.
+
+**Kann diese Funktion mit älteren Versionen von Aspose.Slides verwendet werden?**  
+Dieses Tutorial verwendet Version 21.10 oder höher. Überprüfen Sie die Kompatibilität, wenn Sie eine frühere Version verwenden.
+
+**Wie gehe ich mit mehreren Absätzen innerhalb einer einzigen Form um?**  
+Iterieren Sie über die `textFrame.Paragraphs` Sammlung und Anwendung der `GetRect()` Methode für jeden Absatz.
+
+**Was soll ich tun, wenn meine Textkoordinaten nicht genau sind?**  
+Überprüfen Sie, ob Ihre Folienindizes, Formindizes und Absatzzugriffsmethoden richtig implementiert sind.
+
+**Gibt es Einschränkungen beim Abrufen von Absatzkoordinaten?**  
+Stellen Sie sicher, dass Ihre Präsentation nicht beschädigt ist und dass alle Folien die erwarteten Formen mit Textrahmen enthalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

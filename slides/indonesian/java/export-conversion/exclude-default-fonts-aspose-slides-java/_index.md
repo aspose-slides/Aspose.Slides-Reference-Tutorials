@@ -101,16 +101,22 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur Aspose.Slides lainnya
 **Langkah Berikutnya:**
 Bereksperimenlah dengan pengecualian font yang berbeda dan lihat bagaimana pengecualian tersebut memengaruhi hasil akhir HTML. Pertimbangkan untuk mengintegrasikan teknik-teknik ini ke dalam alur kerja otomatis untuk menyederhanakan proses konversi dokumen.
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Java?**
-   - Pustaka yang ampuh untuk memanipulasi presentasi dalam aplikasi Java.
-2. **Bagaimana cara mendapatkan lisensi untuk penggunaan jangka panjang?**
-   - Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk membeli atau menanyakan tentang pilihan lisensi.
-3. **Bisakah saya mengecualikan beberapa font secara bersamaan?**
-   - Ya, tambahkan semua nama font yang ingin Anda kecualikan di `fontNameExcludeList` susunan.
-4. **Apa yang harus saya lakukan jika output HTML saya kehilangan font?**
-   - Pastikan pengontrol HTML khusus Anda dikonfigurasikan dengan benar dan jalur ditetapkan secara akurat.
-5. **Apakah ada dampak terhadap kinerja saat mengecualikan font?**
-   - Kinerja dapat dipengaruhi oleh pustaka font yang besar; optimalkan seperlunya menggunakan fitur manajemen memori Aspose.
+
+**Apa itu Aspose.Slides untuk Java?**  
+Pustaka yang ampuh untuk memanipulasi presentasi dalam aplikasi Java.
+
+**Bagaimana cara mendapatkan lisensi untuk penggunaan jangka panjang?**  
+Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk membeli atau menanyakan tentang pilihan lisensi.
+
+**Bisakah saya mengecualikan beberapa font secara bersamaan?**  
+Ya, tambahkan semua nama font yang ingin Anda kecualikan di `fontNameExcludeList` susunan.
+
+**Apa yang harus saya lakukan jika output HTML saya kehilangan font?**  
+Pastikan pengontrol HTML khusus Anda dikonfigurasikan dengan benar dan jalur ditetapkan secara akurat.
+
+**Apakah ada dampak terhadap kinerja saat mengecualikan font?**  
+Kinerja dapat dipengaruhi oleh pustaka font yang besar; optimalkan seperlunya menggunakan fitur manajemen memori Aspose.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)
 - [Unduh Perpustakaan](https://releases.aspose.com/slides/java/)

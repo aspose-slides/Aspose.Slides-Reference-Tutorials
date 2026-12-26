@@ -146,20 +146,20 @@ Denemeye hazır mısınız? Bugün projelerinizi denemeye başlayın!
 
 ## SSS Bölümü
 
-1. **Dosya yolu hatasıyla karşılaşırsam ne olur?**
-   - Dizin yollarınızın doğru ve uygulamanız tarafından erişilebilir olduğundan emin olun.
+**Dosya yolu hatasıyla karşılaşırsam ne olur?**  
+Dizin yollarınızın doğru ve uygulamanız tarafından erişilebilir olduğundan emin olun.
 
-2. **Birden fazla slaydı aynı anda değiştirebilir miyim?**
-   - Evet, sırayla birkaç slaydı ayarlamak için slayt koleksiyonunda dolaşın.
+**Birden fazla slaydı aynı anda değiştirebilir miyim?**  
+Evet, sırayla birkaç slaydı ayarlamak için slayt koleksiyonunda dolaşın.
 
-3. **Slayt konumlarında yapılan değişiklikleri nasıl geri alabilirim?**
-   - Değişiklik yapmadan önce orijinal sunumunuzun bir yedeğini kaydedin.
+**Slayt konumlarında yapılan değişiklikleri nasıl geri alabilirim?**  
+Değişiklik yapmadan önce orijinal sunumunuzun bir yedeğini kaydedin.
 
-4. **Java için Aspose.Slides'a alternatifler nelerdir?**
-   - Apache POI veya JSlideShow'u düşünün, ancak bunların kapsamlı özelliklerden yoksun olabileceğini unutmayın.
+**Java için Aspose.Slides'a alternatifler nelerdir?**  
+Apache POI veya JSlideShow'u düşünün, ancak bunların kapsamlı özelliklerden yoksun olabileceğini unutmayın.
 
-5. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Kütüphane, sınırlı sayıda deneme sürümü sunuyor; tüm işlevlerin kullanılabilmesi için satın alma gerekiyor.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Kütüphane, sınırlı sayıda deneme sürümü sunuyor; tüm işlevlerin kullanılabilmesi için satın alma gerekiyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

@@ -124,16 +124,21 @@ By following this tutorial, you've learned how to display chart labels in PowerP
 **Next Steps:** Try implementing these techniques in your next presentation project!
 
 ## FAQ Section
-1. **Can I use Aspose.Slides for Python without a license?**
-   - Yes, you can start with a free trial to explore basic functionalities.
-2. **How do I customize chart types beyond pie charts?**
-   - Explore other `ChartType` options available in the Aspose.Slides library.
-3. **What if my labels overlap or clutter the chart?**
-   - Adjust label positions and sizes, or modify the chart type for better clarity.
-4. **Can I automate this process for multiple slides?**
-   - Yes, iterate through slides programmatically to apply these settings.
-5. **Where can I find more advanced features?**
-   - Visit [Aspose's documentation](https://reference.aspose.com/slides/python-net/) for in-depth tutorials and guides.
+
+**Can I use Aspose.Slides for Python without a license?**  
+Yes, you can start with a free trial to explore basic functionalities.
+
+**How do I customize chart types beyond pie charts?**  
+Explore other `ChartType` options available in the Aspose.Slides library.
+
+**What if my labels overlap or clutter the chart?**  
+Adjust label positions and sizes, or modify the chart type for better clarity.
+
+**Can I automate this process for multiple slides?**  
+Yes, iterate through slides programmatically to apply these settings.
+
+**Where can I find more advanced features?**  
+Visit [Aspose's documentation](https://reference.aspose.com/slides/python-net/) for in-depth tutorials and guides.
 
 ## Resources
 - Documentation: [Aspose.Slides Python Reference](https://reference.aspose.com/slides/python-net/)

@@ -149,16 +149,21 @@ Je beheerst nu het instellen van morph-type overgangen in PowerPoint-presentatie
 Klaar om het uit te proberen? Implementeer deze wijzigingen in uw volgende project!
 
 ## FAQ-sectie
-1. **Wat is een Morphing-overgang in PowerPoint?**
-   - Een overgang waarmee elementen op vloeiende wijze van de ene dia naar de andere worden geanimeerd, op basis van specifieke criteria, zoals woorden of vormen.
-2. **Hoe pas ik overgangen toe op meerdere dia's?**
-   - Doorloop elke dia en stel het overgangstype afzonderlijk in met behulp van vergelijkbare codefragmenten die hierboven zijn weergegeven.
-3. **Kan Aspose.Slides andere typen PowerPoint-bestanden verwerken?**
-   - Ja, het ondersteunt verschillende formaten, waaronder PPTX, PDF en het exporteren van afbeeldingen.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor .NET?**
-   - Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is het noodzakelijk een licentie aan te schaffen.
-5. **Hoe los ik fouten met Aspose.Slides op?**
-   - Controleer de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor veelvoorkomende problemen en oplossingen of raadpleeg de documentatie.
+
+**Wat is een Morphing-overgang in PowerPoint?**  
+Een overgang waarmee elementen op vloeiende wijze van de ene dia naar de andere worden geanimeerd, op basis van specifieke criteria, zoals woorden of vormen.
+
+**Hoe pas ik overgangen toe op meerdere dia's?**  
+Doorloop elke dia en stel het overgangstype afzonderlijk in met behulp van vergelijkbare codefragmenten die hierboven zijn weergegeven.
+
+**Kan Aspose.Slides andere typen PowerPoint-bestanden verwerken?**  
+Ja, het ondersteunt verschillende formaten, waaronder PPTX, PDF en het exporteren van afbeeldingen.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor .NET?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is het noodzakelijk een licentie aan te schaffen.
+
+**Hoe los ik fouten met Aspose.Slides op?**  
+Controleer de [Aspose-forum](https://forum.aspose.com/c/slides/11) voor veelvoorkomende problemen en oplossingen of raadpleeg de documentatie.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/slides/net/

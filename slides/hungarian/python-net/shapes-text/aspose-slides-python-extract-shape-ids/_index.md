@@ -139,16 +139,20 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat a saját
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi PowerPoint-fájlok programozott létrehozását, kezelését és információk kinyerését.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Kinyerhetem az alakzatazonosítókat egyszerre az összes diáról?**
-   - Igen, ismételje meg újra `presentation.slides` az egyes diák és alakzataik eléréséhez.
-4. **Milyen gyakori problémák merülnek fel az alakzatok elérésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, az engedélyek be vannak állítva, és a függőségek telepítve vannak.
-5. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-   - Látogatás [ez az oldal](https://purchase.aspose.com/buy) ideiglenes engedély megvásárlásához vagy igényléséhez.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely lehetővé teszi PowerPoint-fájlok programozott létrehozását, kezelését és információk kinyerését.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Kinyerhetem az alakzatazonosítókat egyszerre az összes diáról?**  
+Igen, ismételje meg újra `presentation.slides` az egyes diák és alakzataik eléréséhez.
+
+**Milyen gyakori problémák merülnek fel az alakzatok elérésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, az engedélyek be vannak állítva, és a függőségek telepítve vannak.
+
+**Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Látogatás [ez az oldal](https://purchase.aspose.com/buy) ideiglenes engedély megvásárlásához vagy igényléséhez.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -147,16 +147,21 @@ Experimente con diferentes estilos y configuraciones para encontrar la que mejor
 ¿Listo para probarlo? ¡Implementa esta solución en tu próximo proyecto y comprueba el impacto de primera mano!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el color de la línea?**
-   - Modificar `shape.line_format.fill_format.solid_fill_color.color` con cualquier deseo `drawing.Color`.
-2. **¿Puedo agregar varias líneas en forma de flecha en una diapositiva?**
-   - Sí, repita el proceso para cada línea que necesite agregar.
-3. **¿Es posible utilizar diferentes estilos de puntas de flecha simultáneamente?**
-   - ¡Claro! Puedes configurar distintos estilos y longitudes en ambos extremos de la línea.
-4. **¿Qué pasa si mi archivo de presentación es grande?**
-   - Considere dividir presentaciones complejas en archivos o secciones más pequeños para obtener un mejor rendimiento.
-5. **¿Cómo puedo solucionar problemas con la instalación de Aspose.Slides?**
-   - Asegúrese de tener instalada la última versión, verifique la compatibilidad con su versión de Python y consulte la documentación oficial para obtener sugerencias para la solución de problemas.
+
+**¿Cómo cambio el color de la línea?**  
+Modificar `shape.line_format.fill_format.solid_fill_color.color` con cualquier deseo `drawing.Color`.
+
+**¿Puedo agregar varias líneas en forma de flecha en una diapositiva?**  
+Sí, repita el proceso para cada línea que necesite agregar.
+
+**¿Es posible utilizar diferentes estilos de puntas de flecha simultáneamente?**  
+¡Claro! Puedes configurar distintos estilos y longitudes en ambos extremos de la línea.
+
+**¿Qué pasa si mi archivo de presentación es grande?**  
+Considere dividir presentaciones complejas en archivos o secciones más pequeños para obtener un mejor rendimiento.
+
+**¿Cómo puedo solucionar problemas con la instalación de Aspose.Slides?**  
+Asegúrese de tener instalada la última versión, verifique la compatibilidad con su versión de Python y consulte la documentación oficial para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

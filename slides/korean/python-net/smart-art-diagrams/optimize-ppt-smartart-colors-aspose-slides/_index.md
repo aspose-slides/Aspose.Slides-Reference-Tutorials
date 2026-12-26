@@ -137,16 +137,21 @@ presentation.save(output_directory + "smart_art_change_color_style_out.pptx", sl
 다음 단계에서는 Aspose.Slides가 제공하는 다른 기능(예: 애니메이션 추가, 슬라이드 전환 조정 등)을 살펴보겠습니다. 다음 프로젝트에 이 솔루션을 구현하여 그 이점을 직접 경험해 보세요!
 
 ## FAQ 섹션
-1. **Python용 Aspose.Slides란 무엇인가요?** 
-   PowerPoint 파일을 프로그래밍 방식으로 조작할 수 있게 해주는 라이브러리입니다.
-2. **라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**
-   네, 무료 체험판을 통해 기능을 살펴보세요.
-3. **여러 슬라이드의 색상 스타일을 어떻게 변경합니까?**
-   이 튜토리얼에서 보여준 대로 각 슬라이드를 반복해서 살펴보고 변경 사항을 적용합니다.
-4. **내 SmartArt 모양에 다음이 없으면 어떻게 되나요? `COLORED_FILL_ACCENT1` 세트?**
-   스크립트는 수정을 시도하기 전에 현재 색상 스타일을 확인합니다.
-5. **Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   방문하세요 [공식 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 파일을 프로그래밍 방식으로 조작할 수 있게 해주는 라이브러리입니다.
+
+**라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 살펴보세요.
+
+**여러 슬라이드의 색상 스타일을 어떻게 변경합니까?**  
+이 튜토리얼에서 보여준 대로 각 슬라이드를 반복해서 살펴보고 변경 사항을 적용합니다.
+
+**내 SmartArt 모양에 다음이 없으면 어떻게 되나요? `COLORED_FILL_ACCENT1` 세트?**  
+스크립트는 수정을 시도하기 전에 현재 색상 스타일을 확인합니다.
+
+**Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 자세한 내용은 다음에서 확인하세요. [Aspose 문서](https://reference.aspose.com/slides/python-net/).

@@ -177,16 +177,20 @@ Következő lépések? Próbáld meg integrálni ezeket a készségeket a projek
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a szöveg formázásának PowerPointban Python használatával?**
-   - Az Aspose.Slides segítségével precízen szabályozhatja a bekezdések és a felsorolásjelek formázását.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Fut `pip install aspose.slides` a terminálban vagy a parancssorban.
-3. **Testreszabhatom a felsorolásjelek szimbólumait az Aspose.Slides segítségével?**
-   - Igen, használd a `bullet.char` attribútum az egyéni szimbólumok definiálásához.
-4. **Mit kell figyelembe vennem a teljesítmény szempontjából az Aspose.Slides használatakor?**
-   - Optimalizálja az erőforrás-felhasználást és kövesse a Python memóriakezelési gyakorlatát.
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért.
+**Mi a legjobb módja a szöveg formázásának PowerPointban Python használatával?**  
+Az Aspose.Slides segítségével precízen szabályozhatja a bekezdések és a felsorolásjelek formázását.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Fut `pip install aspose.slides` a terminálban vagy a parancssorban.
+
+**Testreszabhatom a felsorolásjelek szimbólumait az Aspose.Slides segítségével?**  
+Igen, használd a `bullet.char` attribútum az egyéni szimbólumok definiálásához.
+
+**Mit kell figyelembe vennem a teljesítmény szempontjából az Aspose.Slides használatakor?**  
+Optimalizálja az erőforrás-felhasználást és kövesse a Python memóriakezelési gyakorlatát.
+
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért.
 
 ## Erőforrás
 

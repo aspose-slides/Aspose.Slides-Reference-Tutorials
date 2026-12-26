@@ -142,16 +142,20 @@ Experimenteer met verschillende dia-indelingen en de extra functies van Aspose.S
 
 ## FAQ-sectie
 
-1. **Wat is een SVG-bestand?**
-   Een SVG-bestand (Scalable Vector Graphics) bevat vectorafbeeldingen die geschaald kunnen worden zonder kwaliteitsverlies. Ideaal voor gedetailleerde afbeeldingen in presentaties.
-2. **Kan ik meerdere SVG-bestanden in één presentatie invoegen?**
-   Ja, u kunt door meerdere SVG-paden heen lussen en elk pad aan verschillende dia's toevoegen met behulp van de beschreven methode.
-3. **Hoe ga ik om met grote SVG-bestanden?**
-   Optimaliseer uw SVG's door de complexiteit ervan te vereenvoudigen of door ze te comprimeren voordat u ze invoegt.
-4. **Wat zijn veelvoorkomende fouten bij het werken met Aspose.Slides voor Python?**
-   Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, ontbrekende afhankelijkheden en versieverschillen tussen bibliotheken.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   Ja, er is gedetailleerde documentatie en een ondersteunend communityforum beschikbaar om u te helpen.
+**Wat is een SVG-bestand?**  
+Een SVG-bestand (Scalable Vector Graphics) bevat vectorafbeeldingen die geschaald kunnen worden zonder kwaliteitsverlies. Ideaal voor gedetailleerde afbeeldingen in presentaties.
+
+**Kan ik meerdere SVG-bestanden in één presentatie invoegen?**  
+Ja, u kunt door meerdere SVG-paden heen lussen en elk pad aan verschillende dia's toevoegen met behulp van de beschreven methode.
+
+**Hoe ga ik om met grote SVG-bestanden?**  
+Optimaliseer uw SVG's door de complexiteit ervan te vereenvoudigen of door ze te comprimeren voordat u ze invoegt.
+
+**Wat zijn veelvoorkomende fouten bij het werken met Aspose.Slides voor Python?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden, ontbrekende afhankelijkheden en versieverschillen tussen bibliotheken.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, er is gedetailleerde documentatie en een ondersteunend communityforum beschikbaar om u te helpen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

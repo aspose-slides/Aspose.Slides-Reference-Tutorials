@@ -167,16 +167,20 @@ Pronto para implementar? Mergulhe de cabeça e comece a transformar suas apresen
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Slides para Python?**
-   - É uma biblioteca robusta para criar, manipular e exportar apresentações do PowerPoint programaticamente.
-2. **Como instalo o Aspose.Slides?**
-   - Usar `pip install aspose.slides` no seu prompt de comando ou terminal.
-3. **Posso vincular gráficos a várias pastas de trabalho?**
-   - Sim, você pode definir diferentes intervalos de dados para cada gráfico vinculado a vários arquivos externos do Excel.
-4. **Existe um limite para o número de slides que posso modificar?**
-   - Não há limite inerente; depende dos recursos do seu sistema e de considerações de desempenho.
-5. **Como posso solucionar erros comuns no Aspose.Slides?**
-   - Verifique os tipos de formas, garanta caminhos de arquivo precisos e consulte a documentação oficial para mensagens de erro.
+**Para que é usado o Aspose.Slides para Python?**  
+É uma biblioteca robusta para criar, manipular e exportar apresentações do PowerPoint programaticamente.
+
+**Como instalo o Aspose.Slides?**  
+Usar `pip install aspose.slides` no seu prompt de comando ou terminal.
+
+**Posso vincular gráficos a várias pastas de trabalho?**  
+Sim, você pode definir diferentes intervalos de dados para cada gráfico vinculado a vários arquivos externos do Excel.
+
+**Existe um limite para o número de slides que posso modificar?**  
+Não há limite inerente; depende dos recursos do seu sistema e de considerações de desempenho.
+
+**Como posso solucionar erros comuns no Aspose.Slides?**  
+Verifique os tipos de formas, garanta caminhos de arquivo precisos e consulte a documentação oficial para mensagens de erro.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

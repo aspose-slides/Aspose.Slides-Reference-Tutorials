@@ -162,16 +162,21 @@ En este tutorial, exploramos cómo aplicar efectos de bisel a formas en PowerPoi
 - Explore funciones adicionales en Aspose.Slides para obtener aún más opciones de personalización.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo aplicar efectos de bisel a cualquier forma?**
-   Sí, puedes aplicar efectos de bisel a la mayoría de las formas compatibles con Aspose.Slides.
-2. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**
-   Necesita .NET Framework o Core y un IDE compatible como Visual Studio.
-3. **¿Cómo administro las licencias de Aspose.Slides?**
-   Gestione su licencia a través de [página de licencia temporal](https://purchase.aspose.com/temporary-license/) o compre una versión completa desde su sitio.
-4. **¿Hay soporte disponible si encuentro problemas?**
-   Sí, visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
-5. **¿Puede Aspose.Slides integrarse con otros sistemas?**
-   Sí, se puede utilizar junto con varias aplicaciones y servicios .NET para mejorar la funcionalidad.
+
+**¿Puedo aplicar efectos de bisel a cualquier forma?**  
+Sí, puedes aplicar efectos de bisel a la mayoría de las formas compatibles con Aspose.Slides.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides?**  
+Necesita .NET Framework o Core y un IDE compatible como Visual Studio.
+
+**¿Cómo administro las licencias de Aspose.Slides?**  
+Gestione su licencia a través de [página de licencia temporal](https://purchase.aspose.com/temporary-license/) o compre una versión completa desde su sitio.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+
+**¿Puede Aspose.Slides integrarse con otros sistemas?**  
+Sí, se puede utilizar junto con varias aplicaciones y servicios .NET para mejorar la funcionalidad.
 
 ## Recursos
 - **Documentación:** Explora guías detalladas en [Documentación de diapositivas de Aspose](https://reference.aspose.com/slides/net/).

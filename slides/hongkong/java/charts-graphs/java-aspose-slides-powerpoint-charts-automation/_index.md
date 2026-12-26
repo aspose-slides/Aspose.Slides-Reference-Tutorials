@@ -141,16 +141,21 @@ Aspose.Slides 的圖表功能非常多元。以下是一些應用：
 您已經了解如何使用 Aspose.Slides for Java 建立和自訂 PowerPoint 圖表。透過掌握這些技巧，您可以顯著提高演示自動化技能。下一步可能包括探索其他圖表類型或將 Aspose.Slides 與現有資料管道整合以實現即時更新。嘗試一下！
 
 ## 常見問題部分
-1. **如何申請臨時駕照？**
-   - 取得臨時執照 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 並將其應用到您的程式碼中。
-2. **Aspose.Slides 可以處理其他圖表類型嗎？**
-   - 是的，Aspose.Slides 支援各種圖表類型，包括折線圖、圓餅圖、長條圖等。
-3. **新增圖表時常見問題有哪些？**
-   - 確保在操作之前已新增正確的依賴項並初始化物件。
-4. **如何更新現有圖表中的資料？**
-   - 使用 Aspose.Slides API 直接存取圖表的資料系列並修改值。
-5. **是否可以將 Aspose.Slides 與其他 Java 函式庫整合？**
-   - 是的，它可以無縫整合以增強功能，例如添加自訂資料處理或視覺化功能。
+
+**如何申請臨時駕照？**  
+取得臨時執照 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 並將其應用到您的程式碼中。
+
+**Aspose.Slides 可以處理其他圖表類型嗎？**  
+是的，Aspose.Slides 支援各種圖表類型，包括折線圖、圓餅圖、長條圖等。
+
+**新增圖表時常見問題有哪些？**  
+確保在操作之前已新增正確的依賴項並初始化物件。
+
+**如何更新現有圖表中的資料？**  
+使用 Aspose.Slides API 直接存取圖表的資料系列並修改值。
+
+**是否可以將 Aspose.Slides 與其他 Java 函式庫整合？**  
+是的，它可以無縫整合以增強功能，例如添加自訂資料處理或視覺化功能。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

@@ -172,16 +172,20 @@ Redo att testa det? Läs mer i dokumentationen på [Aspose-dokumentation](https:
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Det är ett kraftfullt bibliotek som gör det möjligt för utvecklare att skapa, modifiera och konvertera presentationer i Java.
-2. **Hur hanterar jag fel när jag skapar kataloger?**
-   - Kontrollera returvärdet för `mkdirs()` och implementera felhanteringslogik efter behov.
-3. **Kan jag lägga till andra former förutom rektanglar?**
-   - Ja, Aspose.Slides stöder olika former som cirklar, linjer och mer.
-4. **Krävs en licens för att använda Aspose.Slides för Java?**
-   - Även om du kan börja med en gratis provperiod krävs en licens för produktionsanvändning utan begränsningar.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och utforska deras supportforum för ytterligare hjälp.
+**Vad är Aspose.Slides för Java?**  
+Det är ett kraftfullt bibliotek som gör det möjligt för utvecklare att skapa, modifiera och konvertera presentationer i Java.
+
+**Hur hanterar jag fel när jag skapar kataloger?**  
+Kontrollera returvärdet för `mkdirs()` och implementera felhanteringslogik efter behov.
+
+**Kan jag lägga till andra former förutom rektanglar?**  
+Ja, Aspose.Slides stöder olika former som cirklar, linjer och mer.
+
+**Krävs en licens för att använda Aspose.Slides för Java?**  
+Även om du kan börja med en gratis provperiod krävs en licens för produktionsanvändning utan begränsningar.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) och utforska deras supportforum för ytterligare hjälp.
 
 ## Resurser
 

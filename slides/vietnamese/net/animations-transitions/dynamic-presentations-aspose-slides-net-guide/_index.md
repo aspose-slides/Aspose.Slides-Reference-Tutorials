@@ -181,20 +181,20 @@ Bạn đã sẵn sàng tạo các slide thuyết trình hấp dẫn chưa? Hãy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý hiệu quả các bài thuyết trình lớn trong Aspose.Slides?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng không cần thiết và giảm số lượng bản sao khi có thể.
+**Làm thế nào để xử lý hiệu quả các bài thuyết trình lớn trong Aspose.Slides?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng không cần thiết và giảm số lượng bản sao khi có thể.
 
-2. **Tôi có thể sử dụng thời gian tùy chỉnh cho các chuyển tiếp trang chiếu không?**
-   - Có, bằng cách thiết lập `UseTimings` thành sai, bạn có thể kiểm soát thời lượng chuyển tiếp theo cách thủ công.
+**Tôi có thể sử dụng thời gian tùy chỉnh cho các chuyển tiếp trang chiếu không?**  
+Có, bằng cách thiết lập `UseTimings` thành sai, bạn có thể kiểm soát thời lượng chuyển tiếp theo cách thủ công.
 
-3. **Có thể thay đổi màu bút một cách linh hoạt trong khi thuyết trình không?**
-   - Sửa đổi `PenColor` thuộc tính trước khi lưu hoặc hiển thị các slide khi cần.
+**Có thể thay đổi màu bút một cách linh hoạt trong khi thuyết trình không?**  
+Sửa đổi `PenColor` thuộc tính trước khi lưu hoặc hiển thị các slide khi cần.
 
-4. **Tôi phải làm sao nếu cần lưu bài thuyết trình ở định dạng khác ngoài PPTX?**
-   - Aspose.Slides hỗ trợ nhiều định dạng; sử dụng định dạng phù hợp `SaveFormat` giá trị liệt kê.
+**Tôi phải làm sao nếu cần lưu bài thuyết trình ở định dạng khác ngoài PPTX?**  
+Aspose.Slides hỗ trợ nhiều định dạng; sử dụng định dạng phù hợp `SaveFormat` giá trị liệt kê.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời để đánh giá mở rộng?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép tạm thời để đánh giá mở rộng?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
 
 ## Tài nguyên
 

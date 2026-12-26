@@ -122,17 +122,20 @@ In this tutorial, we've covered how to retrieve font folders using Aspose.Slides
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A powerful library for managing PowerPoint files in various programming environments, including Python.
-   
-2. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to download and set up the library.
-3. **Can I retrieve custom font folders only?**
-   - Yes, by using specific API calls tailored for external fonts.
-4. **Do I need a license for full functionality?**
-   - A free trial or temporary license provides limited access; purchasing is required for complete features.
-5. **What should I do if a font isn't loading correctly?**
-   - Check your directory paths and ensure all dependencies are properly configured.
+**What is Aspose.Slides?**  
+A powerful library for managing PowerPoint files in various programming environments, including Python.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to download and set up the library.
+
+**Can I retrieve custom font folders only?**  
+Yes, by using specific API calls tailored for external fonts.
+
+**Do I need a license for full functionality?**  
+A free trial or temporary license provides limited access; purchasing is required for complete features.
+
+**What should I do if a font isn't loading correctly?**  
+Check your directory paths and ensure all dependencies are properly configured.
 
 ## Resources
 

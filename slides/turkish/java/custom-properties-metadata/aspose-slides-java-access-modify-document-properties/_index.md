@@ -150,20 +150,21 @@ Artık Aspose.Slides for Java kullanarak belge özelliklerine erişme ve bunlar�
 İş akışınızı daha da kolaylaştırmak için Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**
-   - Öncelikle yukarıda anlatıldığı gibi Maven, Gradle veya doğrudan indirmeyi kullanarak kütüphaneyi projenize kurun.
 
-2. **Her türlü belge özelliğini değiştirebilir miyim?**
-   - Öncelikle boolean ve bazı meta veri özellikleri değiştirilebilir; salt okunur özellikler doğrudan değiştirilemez.
+**Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**  
+Öncelikle yukarıda anlatıldığı gibi Maven, Gradle veya doğrudan indirmeyi kullanarak kütüphaneyi projenize kurun.
 
-3. **IPresentationInfo ne için kullanılır?**
-   - Standart API'nin ötesinde sunum özellikleriyle etkileşim kurmak için gelişmiş yetenekler sağlar.
+**Her türlü belge özelliğini değiştirebilir miyim?**  
+Öncelikle boolean ve bazı meta veri özellikleri değiştirilebilir; salt okunur özellikler doğrudan değiştirilemez.
 
-4. **Aspose.Slides büyük ölçekli uygulamalar için uygun mudur?**
-   - Evet, düzgün yönetildiğinde kurumsal düzeydeki gereksinimleri etkin bir şekilde karşılayacak şekilde tasarlanmıştır.
+**IPresentationInfo ne için kullanılır?**  
+Standart API'nin ötesinde sunum özellikleriyle etkileşim kurmak için gelişmiş yetenekler sağlar.
 
-5. **Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve kapsamlı kılavuzlar ve destek için diğer bağlantılı kaynaklar.
+**Aspose.Slides büyük ölçekli uygulamalar için uygun mudur?**  
+Evet, düzgün yönetildiğinde kurumsal düzeydeki gereksinimleri etkin bir şekilde karşılayacak şekilde tasarlanmıştır.
+
+**Aspose.Slides for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/java/) ve kapsamlı kılavuzlar ve destek için diğer bağlantılı kaynaklar.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Slaytları Java API Başvurusu](https://reference.aspose.com/slides/java/)

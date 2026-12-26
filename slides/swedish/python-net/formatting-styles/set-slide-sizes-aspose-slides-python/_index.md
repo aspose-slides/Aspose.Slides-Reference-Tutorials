@@ -118,16 +118,21 @@ Den här handledningen behandlade hur man ställer in bildstorlekar i PowerPoint
 **Nästa steg**Experimentera med olika bildstorlekar i dina projekt och integrera den här funktionen i större automatiseringsarbetsflöden.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides`.
-2. **Vilka licensalternativ finns det för Aspose.Slides?**
-   - Du kan köpa en fullständig licens eller få en tillfällig för utvärderingsändamål.
-3. **Kan jag ställa in andra bildstorlekar än A4 med Aspose.Slides?**
-   - Ja, du kan ange anpassade dimensioner med hjälp av `set_size(width, height)` metod.
-4. **Vad händer om mitt innehåll inte får plats efter att jag har ändrat storleken på bildstorleken?**
-   - Använda `slides.SlideSizeScaleType.ENSURE_FIT` för att justera innehållet utan förvrängning.
-5. **Är Aspose.Slides kompatibelt med alla PowerPoint-versioner?**
-   - Ja, den stöder ett brett utbud av PowerPoint-format, inklusive PPT och PPTX.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides`.
+
+**Vilka licensalternativ finns det för Aspose.Slides?**  
+Du kan köpa en fullständig licens eller få en tillfällig för utvärderingsändamål.
+
+**Kan jag ställa in andra bildstorlekar än A4 med Aspose.Slides?**  
+Ja, du kan ange anpassade dimensioner med hjälp av `set_size(width, height)` metod.
+
+**Vad händer om mitt innehåll inte får plats efter att jag har ändrat storleken på bildstorleken?**  
+Använda `slides.SlideSizeScaleType.ENSURE_FIT` för att justera innehållet utan förvrängning.
+
+**Är Aspose.Slides kompatibelt med alla PowerPoint-versioner?**  
+Ja, den stöder ett brett utbud av PowerPoint-format, inklusive PPT och PPTX.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

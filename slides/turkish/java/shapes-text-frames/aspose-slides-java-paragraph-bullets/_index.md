@@ -156,16 +156,21 @@ Java'da Aspose.Slides ile paragraf madde işaretlerini uygulamak, sunumunuzun pr
 Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu özellikleri bugün uygulamaya çalışın ve yarattıkları farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ta madde işaretlerini nasıl daha fazla özelleştirebilirim?**
-   - ParagraphFormat sınıfındaki mevcut yöntemleri kullanarak madde işaretlerinin karakterlerini, renklerini ve boyutlarını değiştirebilirsiniz.
-2. **Alt listelerde numaralı madde işaretleri kullanabilir miyim?**
-   - Evet, farklı stiller veya girinti düzeyleriyle ek paragraflar ekleyerek iç içe numaralandırılmış listeler oluşturabilirsiniz.
-3. **Ya sunum performansım zamanla düşerse?**
-   - En iyi performans için Sunum nesnelerini düzenli olarak elden çıkarın ve Aspose.Slides kitaplığınızı güncel tutun.
-4. **Oluşturabileceğim slayt sayısında bir sınırlama var mı?**
-   - Aspose.Slides çok sayıda slaydı desteklese de kapsamlı sunumlarla çalışırken her zaman sistem bellek sınırlarını göz önünde bulundurun.
-5. **Lisanslama sorunlarıyla nasıl başa çıkabilirim?**
-   - Değerlendirme sırasında geçici erişim için Aspose'un web sitesinden geçici lisans talebinde bulunun. Uzun süreli kullanım için satın alma seçenekleri mevcuttur.
+
+**Aspose.Slides'ta madde işaretlerini nasıl daha fazla özelleştirebilirim?**  
+ParagraphFormat sınıfındaki mevcut yöntemleri kullanarak madde işaretlerinin karakterlerini, renklerini ve boyutlarını değiştirebilirsiniz.
+
+**Alt listelerde numaralı madde işaretleri kullanabilir miyim?**  
+Evet, farklı stiller veya girinti düzeyleriyle ek paragraflar ekleyerek iç içe numaralandırılmış listeler oluşturabilirsiniz.
+
+**Ya sunum performansım zamanla düşerse?**  
+En iyi performans için Sunum nesnelerini düzenli olarak elden çıkarın ve Aspose.Slides kitaplığınızı güncel tutun.
+
+**Oluşturabileceğim slayt sayısında bir sınırlama var mı?**  
+Aspose.Slides çok sayıda slaydı desteklese de kapsamlı sunumlarla çalışırken her zaman sistem bellek sınırlarını göz önünde bulundurun.
+
+**Lisanslama sorunlarıyla nasıl başa çıkabilirim?**  
+Değerlendirme sırasında geçici erişim için Aspose'un web sitesinden geçici lisans talebinde bulunun. Uzun süreli kullanım için satın alma seçenekleri mevcuttur.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

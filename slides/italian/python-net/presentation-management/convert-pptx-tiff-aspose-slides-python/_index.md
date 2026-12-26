@@ -134,17 +134,20 @@ Pronti a provarlo? Iniziate a convertire le vostre presentazioni oggi stesso!
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Python?**
-   - Si tratta di una libreria per la gestione e la manipolazione di presentazioni PowerPoint a livello di programmazione in Python, inclusa l'esportazione come immagini come TIFF.
-   
-2. **Posso convertire più diapositive contemporaneamente?**
-   - Sì, l'intera presentazione può essere salvata come un unico file TIFF contenente tutte le diapositive.
-3. **Quali sono i formati pixel più comuni disponibili in TiffOptions?**
-   - Le opzioni comuni includono `FORMAT_8BPP_INDEXED` per colori indicizzati e profondità di bit più elevate, come 24 o 32 bit per pixel, per immagini a colori reali.
-4. **Come gestisco gli errori durante la conversione?**
-   - Utilizza i blocchi try-except per catturare le eccezioni, consentendoti di registrare gli errori o di intraprendere azioni correttive senza bloccare l'applicazione.
-5. **Aspose.Slides è gratuito?**
-   - È disponibile una versione di prova con funzionalità limitate. Per un accesso completo, si consiglia di acquistare una licenza o di richiederne una temporanea a scopo di valutazione.
+**A cosa serve Aspose.Slides per Python?**  
+Si tratta di una libreria per la gestione e la manipolazione di presentazioni PowerPoint a livello di programmazione in Python, inclusa l'esportazione come immagini come TIFF.
+
+**Posso convertire più diapositive contemporaneamente?**  
+Sì, l'intera presentazione può essere salvata come un unico file TIFF contenente tutte le diapositive.
+
+**Quali sono i formati pixel più comuni disponibili in TiffOptions?**  
+Le opzioni comuni includono `FORMAT_8BPP_INDEXED` per colori indicizzati e profondità di bit più elevate, come 24 o 32 bit per pixel, per immagini a colori reali.
+
+**Come gestisco gli errori durante la conversione?**  
+Utilizza i blocchi try-except per catturare le eccezioni, consentendoti di registrare gli errori o di intraprendere azioni correttive senza bloccare l'applicazione.
+
+**Aspose.Slides è gratuito?**  
+È disponibile una versione di prova con funzionalità limitate. Per un accesso completo, si consiglia di acquistare una licenza o di richiederne una temporanea a scopo di valutazione.
 
 ## Risorse
 

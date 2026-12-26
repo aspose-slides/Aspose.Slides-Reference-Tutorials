@@ -145,20 +145,20 @@ Ready to try it out? Start by applying these techniques in a project and see how
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A library that allows you to create, edit, and convert PowerPoint files programmatically in .NET applications.
+**What is Aspose.Slides for .NET?**  
+A library that allows you to create, edit, and convert PowerPoint files programmatically in .NET applications.
 
-2. **How do I handle large PPTX files during conversion?**
-   - Optimize media content and use efficient memory management practices.
+**How do I handle large PPTX files during conversion?**  
+Optimize media content and use efficient memory management practices.
 
-3. **Can I customize the HTML output further?**
-   - Yes, using custom controllers allows for extensive customization of HTML output.
+**Can I customize the HTML output further?**  
+Yes, using custom controllers allows for extensive customization of HTML output.
 
-4. **Where can I get support if I encounter issues?**
-   - Visit [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) for assistance from community experts and Aspose staff.
+**Where can I get support if I encounter issues?**  
+Visit [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) for assistance from community experts and Aspose staff.
 
-5. **Is it possible to automate this conversion process in batch mode?**
-   - Absolutely, you can script the conversion of multiple files using loops or task schedulers.
+**Is it possible to automate this conversion process in batch mode?**  
+Absolutely, you can script the conversion of multiple files using loops or task schedulers.
 
 ## Resources
 

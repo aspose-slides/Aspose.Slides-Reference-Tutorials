@@ -147,20 +147,21 @@ Most már megtanultad, hogyan adhatsz hozzá beágyazott hangkeretet egy PowerPo
 Készségeid fejlesztéséhez kísérletezz más multimédiás elemekkel, vagy automatizáld a prezentációk generálását a projektjeidben. Merülj el mélyebben az Aspose által biztosított dokumentációban a fejlettebb funkciókért.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használd a korábban részletezett csomagkezelő parancsok egyikét, hogy hozzáadd a projektedhez.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez ingyenes próbaverzió vagy ideiglenes licenc ajánlott.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használd a korábban részletezett csomagkezelő parancsok egyikét, hogy hozzáadd a projektedhez.
 
-3. **Milyen hangformátumokat támogat az Aspose.Slides?**
-   - Az olyan elterjedt formátumok, mint az MP3 és a WAV, általában támogatottak; a részletekért lásd a dokumentációt.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez ingyenes próbaverzió vagy ideiglenes licenc ajánlott.
 
-4. **Hogyan oldhatom meg a diák hanglejátszási problémáit?**
-   - Győződjön meg a fájlelérési utak helyességéről, ellenőrizze a hangerőbeállításokat, és ellenőrizze a média kompatibilitását a PowerPoint verzióival.
+**Milyen hangformátumokat támogat az Aspose.Slides?**  
+Az olyan elterjedt formátumok, mint az MP3 és a WAV, általában támogatottak; a részletekért lásd a dokumentációt.
 
-5. **Lehetséges automatizálni a prezentációk létrehozását az Aspose.Slides használatával?**
-   - Abszolút! Az Aspose.Slides API-ján keresztül széleskörű automatizálást támogat, ami ideális kötegelt feldolgozáshoz vagy dinamikus tartalomgeneráláshoz.
+**Hogyan oldhatom meg a diák hanglejátszási problémáit?**  
+Győződjön meg a fájlelérési utak helyességéről, ellenőrizze a hangerőbeállításokat, és ellenőrizze a média kompatibilitását a PowerPoint verzióival.
+
+**Lehetséges automatizálni a prezentációk létrehozását az Aspose.Slides használatával?**  
+Abszolút! Az Aspose.Slides API-ján keresztül széleskörű automatizálást támogat, ami ideális kötegelt feldolgozáshoz vagy dinamikus tartalomgeneráláshoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

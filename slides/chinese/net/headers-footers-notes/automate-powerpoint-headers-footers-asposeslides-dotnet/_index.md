@@ -108,16 +108,22 @@ presentation.Save(outputDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 - 尝试不同的配置以满足您的特定需求。
 欢迎在您的下一个项目中随意实施这些技术！
 ## 常见问题解答部分
-1. **如何自定义每张幻灯片的页脚文本？**
-   - 您可以访问 `HeaderFooterManager` 为每张幻灯片单独设置相应的自定义文本。
-2. **可以动态添加标题吗？**
-   - 是的，使用 Aspose.Slides 根据您的逻辑以编程方式操作标题内容。
-3. **什么是临时驾照？**
-   - 临时许可证允许完全访问 Aspose.Slides 功能以进行测试，而不受评估限制。
-4. **如何高效地处理大型演示文稿？**
-   - 利用 Aspose 的内存管理技术并通过正确处理对象来优化资源使用。
-5. **是否可以仅在特定幻灯片上应用幻灯片编号？**
-   - 是的，使用以下方式选择性地设置每张幻灯片的幻灯片编号可见性 `HeaderFooterManager`。
+
+**如何自定义每张幻灯片的页脚文本？**  
+您可以访问 `HeaderFooterManager` 为每张幻灯片单独设置相应的自定义文本。
+
+**可以动态添加标题吗？**  
+是的，使用 Aspose.Slides 根据您的逻辑以编程方式操作标题内容。
+
+**什么是临时驾照？**  
+临时许可证允许完全访问 Aspose.Slides 功能以进行测试，而不受评估限制。
+
+**如何高效地处理大型演示文稿？**  
+利用 Aspose 的内存管理技术并通过正确处理对象来优化资源使用。
+
+**是否可以仅在特定幻灯片上应用幻灯片编号？**  
+是的，使用以下方式选择性地设置每张幻灯片的幻灯片编号可见性 `HeaderFooterManager`。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/net/)

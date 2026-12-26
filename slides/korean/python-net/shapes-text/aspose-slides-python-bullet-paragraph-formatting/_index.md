@@ -177,16 +177,20 @@ Aspose.Slides는 매우 다재다능합니다. 이 라이브러리가 빛을 발
 
 ## FAQ 섹션
 
-1. **Python을 사용하여 PowerPoint에서 텍스트를 서식 지정하는 가장 좋은 방법은 무엇입니까?**
-   - 문단과 글머리 기호 서식을 정밀하게 제어하려면 Aspose.Slides를 사용하세요.
-2. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 달리다 `pip install aspose.slides` 터미널이나 명령 프롬프트에서.
-3. **Aspose.Slides를 사용하여 글머리 기호를 사용자 정의할 수 있나요?**
-   - 네, 사용하세요 `bullet.char` 사용자 정의 기호를 정의하는 속성입니다.
-4. **Aspose.Slides를 사용할 때 성능과 관련하여 무엇을 고려해야 합니까?**
-   - 리소스 사용을 최적화하고 Python 메모리 관리 관행을 따릅니다.
-5. **Aspose.Slides에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드는 여기를 참조하세요.
+**Python을 사용하여 PowerPoint에서 텍스트를 서식 지정하는 가장 좋은 방법은 무엇입니까?**  
+문단과 글머리 기호 서식을 정밀하게 제어하려면 Aspose.Slides를 사용하세요.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+달리다 `pip install aspose.slides` 터미널이나 명령 프롬프트에서.
+
+**Aspose.Slides를 사용하여 글머리 기호를 사용자 정의할 수 있나요?**  
+네, 사용하세요 `bullet.char` 사용자 정의 기호를 정의하는 속성입니다.
+
+**Aspose.Slides를 사용할 때 성능과 관련하여 무엇을 고려해야 합니까?**  
+리소스 사용을 최적화하고 Python 메모리 관리 관행을 따릅니다.
+
+**Aspose.Slides에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드는 여기를 참조하세요.
 
 ## 자원
 

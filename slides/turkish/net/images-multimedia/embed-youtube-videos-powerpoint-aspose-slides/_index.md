@@ -146,16 +146,21 @@ Sunumlarda multimedya ile uğraşırken:
 Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak YouTube videolarını PowerPoint sunumlarına etkili bir şekilde nasıl yerleştireceğinizi öğrendiniz. Bu yetenek, dinamik ve etkileşimli bir öğe ekleyerek sunumlarınızı dönüştürebilir. Becerilerinizi geliştirmeye devam etmek için, grafik düzenleme veya slayt geçişleri gibi Aspose.Slides kitaplığının diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **YouTube dışındaki kaynaklardan video ekleyebilir miyim?**
-   - Evet, URL aracılığıyla erişilebilen herhangi bir videoyu iframe uyumlu bir formatta yerleştirebilirsiniz.
-2. **Sunumlarda büyük video dosyalarını nasıl yönetebilirim?**
-   - Yükleme sürelerini azaltmak için akış bağlantılarını göz önünde bulundurun ve sunumunuzu web görüntüleme için optimize edin.
-3. **Bir slayda birden fazla video eklemek mümkün mü?**
-   - Kesinlikle, tekrarlayabilirsiniz `AddVideoFrame` ek videolar için yöntem.
-4. **Peki ya videonun URL'si herkes tarafından erişilebilir değilse?**
-   - URL'nin kimlik doğrulaması veya özel izinler gerektirmediğinden emin olun.
-5. **Oynatma seçeneklerini nasıl daha fazla özelleştirebilirim?**
-   - Döngü ve ses ayarları gibi gelişmiş kontroller için Aspose.Slides belgelerini inceleyin.
+
+**YouTube dışındaki kaynaklardan video ekleyebilir miyim?**  
+Evet, URL aracılığıyla erişilebilen herhangi bir videoyu iframe uyumlu bir formatta yerleştirebilirsiniz.
+
+**Sunumlarda büyük video dosyalarını nasıl yönetebilirim?**  
+Yükleme sürelerini azaltmak için akış bağlantılarını göz önünde bulundurun ve sunumunuzu web görüntüleme için optimize edin.
+
+**Bir slayda birden fazla video eklemek mümkün mü?**  
+Kesinlikle, tekrarlayabilirsiniz `AddVideoFrame` ek videolar için yöntem.
+
+**Peki ya videonun URL'si herkes tarafından erişilebilir değilse?**  
+URL'nin kimlik doğrulaması veya özel izinler gerektirmediğinden emin olun.
+
+**Oynatma seçeneklerini nasıl daha fazla özelleştirebilirim?**  
+Döngü ve ses ayarları gibi gelişmiş kontroller için Aspose.Slides belgelerini inceleyin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

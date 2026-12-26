@@ -184,7 +184,9 @@ Az Aspose.Slides optimális teljesítményének biztosítása érdekében:
 Az Aspose.Slides Java-beli elsajátítása lehetővé teszi a diák létrehozásának, alakzatok hozzáadásának és tulajdonságok módosításának hatékony automatizálását. Ez időt takarít meg, és biztosítja a prezentációk közötti konzisztenciát. Fedezze fel tovább ezeket a technikákat nagyobb projektekbe vagy munkafolyamatokba integrálva, hogy teljes mértékben kihasználhassa a könyvtár képességeit.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**
-   - Használj try-catch blokkokat a kódod körül a kivételek szabályos kezeléséhez és tartalék mechanizmusok biztosításához.
-2. **Hozzáadhatok egyéni alakzatokat az Aspose.Slides for Java használatával?**
-   - Igen, létrehozhat egyéni alakzatokat a koordinátáik és tulajdonságaik meghatározásával.
+
+**Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**  
+Használj try-catch blokkokat a kódod körül a kivételek szabályos kezeléséhez és tartalék mechanizmusok biztosításához.
+
+**Hozzáadhatok egyéni alakzatokat az Aspose.Slides for Java használatával?**  
+Igen, létrehozhat egyéni alakzatokat a koordinátáik és tulajdonságaik meghatározásával.

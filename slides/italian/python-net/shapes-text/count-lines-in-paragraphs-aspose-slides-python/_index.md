@@ -144,16 +144,20 @@ Per approfondire ulteriormente, consulta la vasta documentazione di Aspose.Slide
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Usa pip: `pip install aspose.slides`.
-2. **Posso utilizzare Aspose.Slides senza acquistarlo?**
-   - Sì, è disponibile una prova gratuita.
-3. **Qual è lo scopo di modificare la larghezza della forma nel conteggio delle righe?**
-   - Modificando le dimensioni della forma, è possibile modificare l'adattamento del testo e incidere sul numero di righe.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Gestisci la memoria eliminando gli oggetti inutilizzati e mantieni aggiornata la tua libreria.
-5. **Dove posso trovare altre risorse su Aspose.Slides per Python?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
+**Come faccio a installare Aspose.Slides per Python?**  
+Usa pip: `pip install aspose.slides`.
+
+**Posso utilizzare Aspose.Slides senza acquistarlo?**  
+Sì, è disponibile una prova gratuita.
+
+**Qual è lo scopo di modificare la larghezza della forma nel conteggio delle righe?**  
+Modificando le dimensioni della forma, è possibile modificare l'adattamento del testo e incidere sul numero di righe.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Gestisci la memoria eliminando gli oggetti inutilizzati e mantieni aggiornata la tua libreria.
+
+**Dove posso trovare altre risorse su Aspose.Slides per Python?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

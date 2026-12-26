@@ -118,16 +118,22 @@ Dalam tutorial ini, kami menjajaki cara mengonversi presentasi PowerPoint menjad
 - Jelajahi kemungkinan integrasi lebih lanjut dalam sistem atau aplikasi yang lebih besar.
 Siap untuk membawa keterampilan konversi presentasi Anda ke tingkat berikutnya? Terjunlah dan mulailah menerapkan teknik-teknik ini hari ini!
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola presentasi, termasuk membuat, mengedit, mengonversi, dan banyak lagi.
-2. **Bagaimana cara mendapatkan uji coba gratis Aspose.Slides?**
-   - Kunjungi [Situs web Aspose](https://releases.aspose.com/slides/java/) untuk mengunduh paket uji coba gratis.
-3. **Bisakah saya menyesuaikan dimensi keluaran TIFF menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menentukan ukuran gambar khusus dengan `TiffOptions`.
-4. **Apa saja masalah umum saat mengonversi PPT ke TIFF di Java?**
-   - Masalahnya sering kali melibatkan konfigurasi jalur yang salah atau tidak membuang sumber daya dengan benar.
-5. **Bagaimana cara mengoptimalkan kinerja saat mengonversi presentasi berukuran besar?**
-   - Manfaatkan pengaturan DPI yang tepat dan pastikan manajemen sumber daya yang efisien dengan membuang objek dengan benar.
+
+**Untuk apa Aspose.Slides for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola presentasi, termasuk membuat, mengedit, mengonversi, dan banyak lagi.
+
+**Bagaimana cara mendapatkan uji coba gratis Aspose.Slides?**  
+Kunjungi [Situs web Aspose](https://releases.aspose.com/slides/java/) untuk mengunduh paket uji coba gratis.
+
+**Bisakah saya menyesuaikan dimensi keluaran TIFF menggunakan Aspose.Slides?**  
+Ya, Anda dapat menentukan ukuran gambar khusus dengan `TiffOptions`.
+
+**Apa saja masalah umum saat mengonversi PPT ke TIFF di Java?**  
+Masalahnya sering kali melibatkan konfigurasi jalur yang salah atau tidak membuang sumber daya dengan benar.
+
+**Bagaimana cara mengoptimalkan kinerja saat mengonversi presentasi berukuran besar?**  
+Manfaatkan pengaturan DPI yang tepat dan pastikan manajemen sumber daya yang efisien dengan membuang objek dengan benar.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)

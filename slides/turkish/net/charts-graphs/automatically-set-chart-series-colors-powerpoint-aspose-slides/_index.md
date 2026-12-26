@@ -162,20 +162,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki grafi
 Daha sonra Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya onu diğer veri görselleştirme araçlarıyla entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ta grafik türünü nasıl değiştiririm?**
-   - Farklı değerler kullanın `ChartType` Pasta, çizgi vb. gibi çeşitli grafik türleri oluşturmak için.
 
-2. **Bu yöntemi mevcut sunumlara uygulayabilir miyim?**
-   - Evet, mevcut bir sunumu yükleyin ve grafikleri değiştirmek için benzer adımları izleyin.
+**Aspose.Slides'ta grafik türünü nasıl değiştiririm?**  
+Farklı değerler kullanın `ChartType` Pasta, çizgi vb. gibi çeşitli grafik türleri oluşturmak için.
 
-3. **Veri kaynağım dinamikse ne olur?**
-   - Grafik serilerini doldurmadan önce, kodu veritabanlarından veya diğer kaynaklardan veri çekecek şekilde uyarlayın.
+**Bu yöntemi mevcut sunumlara uygulayabilir miyim?**  
+Evet, mevcut bir sunumu yükleyin ve grafikleri değiştirmek için benzer adımları izleyin.
 
-4. **Aspose.Slides'ta büyük veri kümelerini nasıl işleyebilirim?**
-   - Verimli döngülerle veri kümesi işlemeyi optimize edin ve büyük sunumları daha küçük sunumlara bölmeyi düşünün.
+**Veri kaynağım dinamikse ne olur?**  
+Grafik serilerini doldurmadan önce, kodu veritabanlarından veya diğer kaynaklardan veri çekecek şekilde uyarlayın.
 
-5. **Aspose.Slides'ta grafiklerle çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Grafik değerleri için doğru veri türlerini sağlayın ve seri ve kategori endekslerinin beklenen aralıklarla eşleştiğini doğrulayın.
+**Aspose.Slides'ta büyük veri kümelerini nasıl işleyebilirim?**  
+Verimli döngülerle veri kümesi işlemeyi optimize edin ve büyük sunumları daha küçük sunumlara bölmeyi düşünün.
+
+**Aspose.Slides'ta grafiklerle çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Grafik değerleri için doğru veri türlerini sağlayın ve seri ve kategori endekslerinin beklenen aralıklarla eşleştiğini doğrulayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

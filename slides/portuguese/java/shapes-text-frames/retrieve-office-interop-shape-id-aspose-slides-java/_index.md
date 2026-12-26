@@ -136,20 +136,20 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito de recuperar IDs de formas do Office Interop?**
-   - Para identificar e manipular formas exclusivamente em uma apresentação do PowerPoint programaticamente.
+**Qual é o propósito de recuperar IDs de formas do Office Interop?**  
+Para identificar e manipular formas exclusivamente em uma apresentação do PowerPoint programaticamente.
 
-2. **Como posso gerenciar apresentações grandes de forma eficiente com o Aspose.Slides para Java?**
-   - Utilize técnicas eficientes de gerenciamento de memória e descarte recursos prontamente.
+**Como posso gerenciar apresentações grandes de forma eficiente com o Aspose.Slides para Java?**  
+Utilize técnicas eficientes de gerenciamento de memória e descarte recursos prontamente.
 
-3. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para avaliação estendida.
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para avaliação estendida.
 
-4. **Quais são alguns problemas comuns ao configurar o Aspose.Slides?**
-   - Dependências incorretas na configuração de compilação e incompatibilidades de versão entre JDK e Aspose.Slides.
+**Quais são alguns problemas comuns ao configurar o Aspose.Slides?**  
+Dependências incorretas na configuração de compilação e incompatibilidades de versão entre JDK e Aspose.Slides.
 
-5. **Como integro o Aspose.Slides a um aplicativo Java existente?**
-   - Adicione a biblioteca como uma dependência via Maven, Gradle ou download direto e, em seguida, inicialize-a `Presentation` aula com seus arquivos.
+**Como integro o Aspose.Slides a um aplicativo Java existente?**  
+Adicione a biblioteca como uma dependência via Maven, Gradle ou download direto e, em seguida, inicialize-a `Presentation` aula com seus arquivos.
 
 ## Recursos
 

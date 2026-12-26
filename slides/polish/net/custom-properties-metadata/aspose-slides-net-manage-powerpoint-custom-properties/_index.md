@@ -144,16 +144,21 @@ Poznaj więcej funkcji pakietu Aspose.Slides, zapoznając się z jego kompleksow
 Spróbuj zastosować te techniki w swoim kolejnym projekcie i zobacz, jak usprawnią Twój tok pracy!
 
 ## Sekcja FAQ
-1. **Czym jest właściwość niestandardowa w programie PowerPoint?**
-   - Właściwości niestandardowe to pary klucz-wartość przechowujące dodatkowe metadane na temat prezentacji.
-2. **Czy Aspose.Slides można używać do dużych prezentacji?**
-   - Tak, ale weź pod uwagę wskazówki dotyczące wydajności, aby zoptymalizować wykorzystanie zasobów.
-3. **Czy można dodać nowe, niestandardowe właściwości?**
-   - Oczywiście! Możesz tworzyć i ustawiać nowe właściwości niestandardowe za pomocą `documentProperties.AddCustomPropertyValue`.
-4. **Jak radzić sobie z błędami podczas modyfikacji właściwości?**
-   - Wdróż bloki try-catch, aby zarządzać wyjątkami, takimi jak problemy z dostępem do plików lub nieprawidłowe operacje.
-5. **Czy Aspose.Slides można zintegrować z innymi bibliotekami .NET?**
-   - Tak, jest on zaprojektowany do bezproblemowej integracji w ekosystemie .NET.
+
+**Czym jest właściwość niestandardowa w programie PowerPoint?**  
+Właściwości niestandardowe to pary klucz-wartość przechowujące dodatkowe metadane na temat prezentacji.
+
+**Czy Aspose.Slides można używać do dużych prezentacji?**  
+Tak, ale weź pod uwagę wskazówki dotyczące wydajności, aby zoptymalizować wykorzystanie zasobów.
+
+**Czy można dodać nowe, niestandardowe właściwości?**  
+Oczywiście! Możesz tworzyć i ustawiać nowe właściwości niestandardowe za pomocą `documentProperties.AddCustomPropertyValue`.
+
+**Jak radzić sobie z błędami podczas modyfikacji właściwości?**  
+Wdróż bloki try-catch, aby zarządzać wyjątkami, takimi jak problemy z dostępem do plików lub nieprawidłowe operacje.
+
+**Czy Aspose.Slides można zintegrować z innymi bibliotekami .NET?**  
+Tak, jest on zaprojektowany do bezproblemowej integracji w ekosystemie .NET.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

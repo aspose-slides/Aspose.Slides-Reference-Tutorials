@@ -151,25 +151,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Slides untuk 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah bahasa teks default untuk bagian tertentu?**
+**Bagaimana cara mengubah bahasa teks default untuk bagian tertentu?**  
+Anda dapat mengganti pengaturan bahasa default untuk bagian individual menggunakan `setLanguageId()` pada suatu `PortionFormat`.
 
-   Anda dapat mengganti pengaturan bahasa default untuk bagian individual menggunakan `setLanguageId()` pada suatu `PortionFormat`.
+**Bisakah saya mengatur beberapa bahasa dalam satu presentasi?**  
+Ya, Anda dapat menentukan ID bahasa yang berbeda untuk berbagai bagian teks sesuai kebutuhan.
 
-2. **Bisakah saya mengatur beberapa bahasa dalam satu presentasi?**
+**Apa yang terjadi jika tidak ada bahasa teks default yang ditetapkan?**  
+Jika tidak ditentukan, pustaka dapat mengasumsikan lokal sistem default atau membiarkan bahasa tidak ditentukan.
 
-   Ya, Anda dapat menentukan ID bahasa yang berbeda untuk berbagai bagian teks sesuai kebutuhan.
+**Apakah ada batasan jumlah slide yang dapat saya buat dengan Aspose.Slides Java?**  
+Kendala utamanya adalah memori dan daya pemrosesan sistem Anda; Aspose.Slides sendiri tidak memberlakukan batasan yang ketat.
 
-3. **Apa yang terjadi jika tidak ada bahasa teks default yang ditetapkan?**
-
-   Jika tidak ditentukan, pustaka dapat mengasumsikan lokal sistem default atau membiarkan bahasa tidak ditentukan.
-
-4. **Apakah ada batasan jumlah slide yang dapat saya buat dengan Aspose.Slides Java?**
-
-   Kendala utamanya adalah memori dan daya pemrosesan sistem Anda; Aspose.Slides sendiri tidak memberlakukan batasan yang ketat.
-
-5. **Bagaimana cara menangani masalah perizinan selama pengembangan?**
-
-   Gunakan lisensi sementara untuk pengujian lanjutan tanpa batasan evaluasi, atau jelajahi uji coba gratis untuk membiasakan diri dengan fitur-fitur API.
+**Bagaimana cara menangani masalah perizinan selama pengembangan?**  
+Gunakan lisensi sementara untuk pengujian lanjutan tanpa batasan evaluasi, atau jelajahi uji coba gratis untuk membiasakan diri dengan fitur-fitur API.
 
 ## Sumber daya
 

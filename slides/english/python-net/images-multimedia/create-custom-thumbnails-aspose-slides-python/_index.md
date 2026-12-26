@@ -112,16 +112,21 @@ You’ve now learned how to create custom-sized thumbnails using Aspose.Slides f
 Try implementing this solution in a real-world scenario or expand it to generate thumbnails for all slides in a presentation.
 
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - A powerful library for managing PowerPoint presentations programmatically.
-2. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial or temporary license.
-3. **How do I handle errors during thumbnail generation?**
-   - Ensure your paths and dimensions are correctly set and check for common issues like file access permissions.
-4. **Is it possible to generate thumbnails in formats other than JPEG?**
-   - Aspose.Slides supports multiple image formats; consult the documentation for more details.
-5. **Can I automate thumbnail creation for all slides?**
-   - Absolutely, iterate over `pres.slides` to process each slide.
+
+**What is Aspose.Slides?**  
+A powerful library for managing PowerPoint presentations programmatically.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial or temporary license.
+
+**How do I handle errors during thumbnail generation?**  
+Ensure your paths and dimensions are correctly set and check for common issues like file access permissions.
+
+**Is it possible to generate thumbnails in formats other than JPEG?**  
+Aspose.Slides supports multiple image formats; consult the documentation for more details.
+
+**Can I automate thumbnail creation for all slides?**  
+Absolutely, iterate over `pres.slides` to process each slide.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

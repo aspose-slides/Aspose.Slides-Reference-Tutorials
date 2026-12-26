@@ -148,20 +148,21 @@ För att säkerställa optimal prestanda:
 I den här handledningen har du lärt dig hur du skapar PowerPoint-presentationer med diagram och formler med hjälp av Aspose.Slides för .NET. Genom att automatisera dessa uppgifter kan du spara tid och förbättra kvaliteten på dina presentationer avsevärt. Överväg att utforska ytterligare funktioner i Aspose.Slides för att frigöra mer potential i dina presentationsautomatiseringsinsatser.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare skapa, redigera och manipulera PowerPoint-filer programmatiskt.
 
-2. **Kan jag använda Aspose.Slides med vilken version som helst av .NET Framework?**
-   - Ja, den stöder flera versioner inklusive .NET Core.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare skapa, redigera och manipulera PowerPoint-filer programmatiskt.
 
-3. **Hur hanterar jag komplexa formler i diagram?**
-   - Använd `CalculateFormulas` metod efter att du har ställt in din formel för att säkerställa korrekta beräkningar.
+**Kan jag använda Aspose.Slides med vilken version som helst av .NET Framework?**  
+Ja, den stöder flera versioner inklusive .NET Core.
 
-4. **Vilket är det bästa sättet att hantera minne när man använder Aspose.Slides?**
-   - Utnyttja `using` uttalanden för automatisk bortskaffning av objekt och minimera stora objektallokeringar.
+**Hur hanterar jag komplexa formler i diagram?**  
+Använd `CalculateFormulas` metod efter att du har ställt in din formel för att säkerställa korrekta beräkningar.
 
-5. **Är det möjligt att integrera Aspose.Slides med andra system?**
-   - Ja, du kan automatisera datahämtning från databaser eller API:er och integrera dem i presentationer.
+**Vilket är det bästa sättet att hantera minne när man använder Aspose.Slides?**  
+Utnyttja `using` uttalanden för automatisk bortskaffning av objekt och minimera stora objektallokeringar.
+
+**Är det möjligt att integrera Aspose.Slides med andra system?**  
+Ja, du kan automatisera datahämtning från databaser eller API:er och integrera dem i presentationer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

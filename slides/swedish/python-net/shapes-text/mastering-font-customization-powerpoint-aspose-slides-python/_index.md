@@ -152,16 +152,21 @@ För att utforska Aspose.Slides möjligheter ytterligare, överväg att dyka ner
 Försök att implementera det du lärt dig genom att anpassa en presentation för ett verkligt projekt. Dela dina erfarenheter i communityforum eller sociala medier för att hjälpa andra på deras resa!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Installera via pip med hjälp av `pip install aspose.slides`.
-2. **Kan jag ange olika teckensnittsegenskaper för flera textdelar?**
-   - Ja, du kan anpassa varje del inom en TextFrame individuellt.
-3. **Vad händer om mitt önskade typsnitt inte är tillgängligt?**
-   - Använd systemkompatibla teckensnitt eller se till att teckensnittsfilen är installerad på din dator.
-4. **Hur sparar jag presentationer i andra format än PPTX?**
-   - Aspose.Slides stöder olika format; ange formatet med hjälp av `SaveFormat`.
-5. **Finns det en gräns för hur många former jag kan lägga till i en bild?**
-   - Även om ingen uttrycklig gräns är satt, kan prestandan försämras med överdrivna former.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Installera via pip med hjälp av `pip install aspose.slides`.
+
+**Kan jag ange olika teckensnittsegenskaper för flera textdelar?**  
+Ja, du kan anpassa varje del inom en TextFrame individuellt.
+
+**Vad händer om mitt önskade typsnitt inte är tillgängligt?**  
+Använd systemkompatibla teckensnitt eller se till att teckensnittsfilen är installerad på din dator.
+
+**Hur sparar jag presentationer i andra format än PPTX?**  
+Aspose.Slides stöder olika format; ange formatet med hjälp av `SaveFormat`.
+
+**Finns det en gräns för hur många former jag kan lägga till i en bild?**  
+Även om ingen uttrycklig gräns är satt, kan prestandan försämras med överdrivna former.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -137,20 +137,21 @@ Du har nu lärt dig hur du skapar miniatyrbilder av former från PowerPoint-pres
 Redo att implementera den här lösningen i dina projekt? Testa det idag!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Java med Gradle?**
-   - Lägg till beroendet som visas i installationsavsnittet och synkronisera ditt projekt med Gradle-filer.
 
-2. **Kan jag generera miniatyrbilder för flera former på en bild?**
-   - Ja, iterera över `getShapes()` samling för att skapa bilder för varje form.
+**Hur installerar jag Aspose.Slides för Java med Gradle?**  
+Lägg till beroendet som visas i installationsavsnittet och synkronisera ditt projekt med Gradle-filer.
 
-3. **I vilka filformat kan jag spara miniatyrbilden?**
-   - Aspose.Slides stöder att spara bilder i olika format som PNG, JPEG och BMP.
+**Kan jag generera miniatyrbilder för flera former på en bild?**  
+Ja, iterera över `getShapes()` samling för att skapa bilder för varje form.
 
-4. **Hur hanterar jag bilder utan former?**
-   - Kontrollera om en bild har några former innan du försöker generera miniatyrbilder.
+**I vilka filformat kan jag spara miniatyrbilden?**  
+Aspose.Slides stöder att spara bilder i olika format som PNG, JPEG och BMP.
 
-5. **Är det möjligt att justera kvaliteten på den genererade miniatyrbilden?**
-   - Ja, du kan ange dimensioner och komprimeringsinställningar i `save()` metodparametrar.
+**Hur hanterar jag bilder utan former?**  
+Kontrollera om en bild har några former innan du försöker generera miniatyrbilder.
+
+**Är det möjligt att justera kvaliteten på den genererade miniatyrbilden?**  
+Ja, du kan ange dimensioner och komprimeringsinställningar i `save()` metodparametrar.
 
 ## Resurser
 - [Aspose.Slides Java-dokumentation](https://reference.aspose.com/slides/java/)

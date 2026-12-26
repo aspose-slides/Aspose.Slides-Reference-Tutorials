@@ -146,20 +146,21 @@ Xin chúc mừng! Bạn đã học cách áp dụng hiệu ứng vát cho hình 
 Bạn đã sẵn sàng nâng cao kỹ năng thuyết trình của mình chưa? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides Python được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình, cho phép bạn tự động tạo slide và tăng cường hiệu ứng hình ảnh.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng trình quản lý gói pip: `pip install aspose.slides`.
+**Aspose.Slides Python được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình, cho phép bạn tự động tạo slide và tăng cường hiệu ứng hình ảnh.
 
-3. **Tôi có thể áp dụng các hiệu ứng 3D khác bằng Aspose.Slides không?**
-   - Có, ngoài hiệu ứng vát, bạn có thể khám phá nhiều định dạng 3D và cài đặt trước khác nhau để tùy chỉnh slide của mình.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng trình quản lý gói pip: `pip install aspose.slides`.
 
-4. **Tôi có cần giấy phép để sử dụng đầy đủ chức năng của Aspose.Slides không?**
-   - Mặc dù bạn có thể sử dụng thư viện ở chế độ dùng thử có giới hạn, nhưng việc mua giấy phép sẽ cho phép bạn khai thác toàn bộ tiềm năng của thư viện.
+**Tôi có thể áp dụng các hiệu ứng 3D khác bằng Aspose.Slides không?**  
+Có, ngoài hiệu ứng vát, bạn có thể khám phá nhiều định dạng 3D và cài đặt trước khác nhau để tùy chỉnh slide của mình.
 
-5. **Làm thế nào để khắc phục sự cố liên quan đến việc hiển thị hình dạng?**
-   - Đảm bảo tất cả các thư viện được cài đặt đúng và môi trường Python của bạn được thiết lập đúng. Kiểm tra bất kỳ lỗi đánh máy hoặc lỗi cú pháp nào trong mã của bạn.
+**Tôi có cần giấy phép để sử dụng đầy đủ chức năng của Aspose.Slides không?**  
+Mặc dù bạn có thể sử dụng thư viện ở chế độ dùng thử có giới hạn, nhưng việc mua giấy phép sẽ cho phép bạn khai thác toàn bộ tiềm năng của thư viện.
+
+**Làm thế nào để khắc phục sự cố liên quan đến việc hiển thị hình dạng?**  
+Đảm bảo tất cả các thư viện được cài đặt đúng và môi trường Python của bạn được thiết lập đúng. Kiểm tra bất kỳ lỗi đánh máy hoặc lỗi cú pháp nào trong mã của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

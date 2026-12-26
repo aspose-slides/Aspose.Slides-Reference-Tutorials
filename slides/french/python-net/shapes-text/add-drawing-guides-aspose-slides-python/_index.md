@@ -91,16 +91,22 @@ Vous savez désormais comment ajouter des repères de dessin verticaux et horizo
 **Prochaines étapes :**
 - Mettez en œuvre ces étapes et observez les améliorations dans vos conceptions de présentation !
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il permet la manipulation programmatique des présentations PowerPoint, notamment l'ajout de guides de dessin et la modification des zones de texte.
-2. **Comment puis-je démarrer avec Aspose.Slides ?**
-   - Installez-le à l'aide de pip et suivez le guide de configuration de ce tutoriel.
-3. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, commencez par un essai gratuit ou une licence temporaire pour un accès complet aux fonctionnalités.
-4. **Existe-t-il des limitations avec les guides de dessin ?**
-   - Un calcul précis des décalages et des positions est nécessaire.
-5. **Que faire si je rencontre des erreurs lors de l’enregistrement des présentations ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects, accessibles et qu’aucune autre application n’utilise ces fichiers.
+
+**À quoi sert Aspose.Slides pour Python ?**  
+Il permet la manipulation programmatique des présentations PowerPoint, notamment l'ajout de guides de dessin et la modification des zones de texte.
+
+**Comment puis-je démarrer avec Aspose.Slides ?**  
+Installez-le à l'aide de pip et suivez le guide de configuration de ce tutoriel.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, commencez par un essai gratuit ou une licence temporaire pour un accès complet aux fonctionnalités.
+
+**Existe-t-il des limitations avec les guides de dessin ?**  
+Un calcul précis des décalages et des positions est nécessaire.
+
+**Que faire si je rencontre des erreurs lors de l’enregistrement des présentations ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects, accessibles et qu’aucune autre application n’utilise ces fichiers.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides pour Python](https://releases.aspose.com/slides/python-net/)

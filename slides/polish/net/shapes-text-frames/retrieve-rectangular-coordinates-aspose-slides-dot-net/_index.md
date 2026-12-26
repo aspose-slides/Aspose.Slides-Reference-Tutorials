@@ -108,16 +108,21 @@ W tym samouczku nauczyłeś się, jak pobierać prostokątne współrzędne dla 
 Kolejne kroki mogą obejmować eksplorację innych funkcji pakietu Aspose.Slides, takich jak manipulowanie kształtami lub integracja z rozwiązaniami do przechowywania danych w chmurze w celu lepszej automatyzacji przepływu pracy.
 
 ## Sekcja FAQ
-1. **Jaki jest główny przypadek użycia pobierania współrzędnych akapitu?**
-   - Aby uzyskać precyzyjne rozmieszczenie tekstu podczas automatycznego generowania i dostosowywania prezentacji PowerPoint.
-2. **Czy tę funkcję można stosować w starszych wersjach Aspose.Slides?**
-   - W tym samouczku wykorzystano wersję 21.10 lub nowszą. W przypadku korzystania ze starszej wersji należy sprawdzić zgodność.
-3. **Jak radzić sobie z wieloma akapitami w ramach jednego kształtu?**
-   - Iteruj po `textFrame.Paragraphs` zbieranie i stosowanie `GetRect()` do każdego akapitu podaj odpowiednią metodę.
-4. **Co mam zrobić, jeśli współrzędne tekstu są nieprawidłowe?**
-   - Sprawdź, czy indeks slajdów, indeksy kształtów i metody dostępu do akapitów są poprawnie zaimplementowane.
-5. **Czy istnieją jakieś ograniczenia przy pobieraniu współrzędnych akapitu?**
-   - Sprawdź, czy prezentacja nie jest uszkodzona i czy wszystkie slajdy zawierają oczekiwane kształty wraz z ramkami tekstowymi.
+
+**Jaki jest główny przypadek użycia pobierania współrzędnych akapitu?**  
+Aby uzyskać precyzyjne rozmieszczenie tekstu podczas automatycznego generowania i dostosowywania prezentacji PowerPoint.
+
+**Czy tę funkcję można stosować w starszych wersjach Aspose.Slides?**  
+W tym samouczku wykorzystano wersję 21.10 lub nowszą. W przypadku korzystania ze starszej wersji należy sprawdzić zgodność.
+
+**Jak radzić sobie z wieloma akapitami w ramach jednego kształtu?**  
+Iteruj po `textFrame.Paragraphs` zbieranie i stosowanie `GetRect()` do każdego akapitu podaj odpowiednią metodę.
+
+**Co mam zrobić, jeśli współrzędne tekstu są nieprawidłowe?**  
+Sprawdź, czy indeks slajdów, indeksy kształtów i metody dostępu do akapitów są poprawnie zaimplementowane.
+
+**Czy istnieją jakieś ograniczenia przy pobieraniu współrzędnych akapitu?**  
+Sprawdź, czy prezentacja nie jest uszkodzona i czy wszystkie slajdy zawierają oczekiwane kształty wraz z ramkami tekstowymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

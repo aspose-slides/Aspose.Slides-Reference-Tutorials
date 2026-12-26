@@ -150,16 +150,21 @@ Nous avons exploré comment Aspose.Slides pour Python permet d'automatiser les a
 **Prochaines étapes**:Essayez d’intégrer ces techniques dans vos propres projets ou explorez des fonctionnalités supplémentaires dans la bibliothèque Aspose.Slides.
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` dans votre ligne de commande pour l'ajouter à votre environnement.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec des restrictions. Envisagez d'obtenir une licence temporaire ou complète pour un accès complet.
-3. **Quels sont les principaux avantages de l’utilisation de cadres de texte à ajustement automatique ?**
-   - Assure des présentations cohérentes et professionnelles en ajustant automatiquement le texte pour s'adapter aux formes.
-4. **Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**
-   - Il prend en charge la lecture et l'écriture dans différents formats, mais vérifiez toujours la compatibilité avec les versions de fichiers spécifiques avec lesquelles vous travaillez.
-5. **Comment puis-je optimiser les performances lors de l’utilisation de fichiers volumineux ?**
-   - Gérez judicieusement les ressources en supprimant les objets inutilisés et en profilant votre code pour améliorer l'efficacité.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` dans votre ligne de commande pour l'ajouter à votre environnement.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec des restrictions. Envisagez d'obtenir une licence temporaire ou complète pour un accès complet.
+
+**Quels sont les principaux avantages de l’utilisation de cadres de texte à ajustement automatique ?**  
+Assure des présentations cohérentes et professionnelles en ajustant automatiquement le texte pour s'adapter aux formes.
+
+**Aspose.Slides est-il compatible avec toutes les versions de PowerPoint ?**  
+Il prend en charge la lecture et l'écriture dans différents formats, mais vérifiez toujours la compatibilité avec les versions de fichiers spécifiques avec lesquelles vous travaillez.
+
+**Comment puis-je optimiser les performances lors de l’utilisation de fichiers volumineux ?**  
+Gérez judicieusement les ressources en supprimant les objets inutilisés et en profilant votre code pour améliorer l'efficacité.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

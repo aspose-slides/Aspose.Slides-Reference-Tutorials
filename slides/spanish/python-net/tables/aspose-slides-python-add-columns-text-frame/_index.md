@@ -133,16 +133,21 @@ A estas alturas, ya deberías tener una comprensión sólida de cómo agregar co
 **Próximos pasos**:Intente implementar esta solución en uno de sus proyectos y explore las opciones de personalización más avanzadas disponibles en Aspose.Slides.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo agregar más de dos columnas?**
-   - Sí, ajustar `column_count` a cualquier número deseado.
-2. **¿Qué pasa si mi texto no encaja bien?**
-   - Modifique el tamaño de la forma o reduzca el tamaño de la fuente para un mejor ajuste.
-3. **¿Necesito una licencia para todas las funciones?**
-   - Si bien algunas funciones están disponibles en el modo de prueba, se recomienda una licencia completa para uso en producción.
-4. **¿Puedo integrar esto con otras bibliotecas de Python?**
-   - ¡Por supuesto! Aspose.Slides funciona bien con otras bibliotecas de procesamiento de datos y presentaciones.
-5. **¿Hay soporte si encuentro problemas?**
-   - Visita el [Foros de Aspose](https://forum.aspose.com/c/slides/11) o consulte su documentación completa para obtener ayuda.
+
+**¿Puedo agregar más de dos columnas?**  
+Sí, ajustar `column_count` a cualquier número deseado.
+
+**¿Qué pasa si mi texto no encaja bien?**  
+Modifique el tamaño de la forma o reduzca el tamaño de la fuente para un mejor ajuste.
+
+**¿Necesito una licencia para todas las funciones?**  
+Si bien algunas funciones están disponibles en el modo de prueba, se recomienda una licencia completa para uso en producción.
+
+**¿Puedo integrar esto con otras bibliotecas de Python?**  
+¡Por supuesto! Aspose.Slides funciona bien con otras bibliotecas de procesamiento de datos y presentaciones.
+
+**¿Hay soporte si encuentro problemas?**  
+Visita el [Foros de Aspose](https://forum.aspose.com/c/slides/11) o consulte su documentación completa para obtener ayuda.
 
 ## Recursos
 - **Documentación**: [Documentación de diapositivas de Aspose](https://reference.aspose.com/slides/python-net/)

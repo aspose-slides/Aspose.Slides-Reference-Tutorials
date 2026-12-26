@@ -107,16 +107,22 @@ Aspose.Slides를 통합하면 다양한 도메인에서 프레젠테이션 제�
 ### 다음 단계
 차트 스타일을 사용자 지정하고, 차트 유형을 추가하거나, Aspose.Cells와 같은 다른 Aspose 구성 요소를 통합하여 데이터 조작 기능을 향상시켜 더욱 깊이 있게 살펴보세요.
 ## FAQ 섹션
-1. **Aspose.Slides란 무엇인가요?**  
-   .NET에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하기 위한 강력한 라이브러리입니다.
-2. **라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
-   네, 하지만 제약이 있습니다. 무료 체험판을 이용하거나 모든 기능을 사용하려면 라이선스를 구매하는 것을 고려해 보세요.
-3. **차트 데이터를 동적으로 업데이트하려면 어떻게 해야 하나요?**  
-   외부 통합 문서를 활용하고 해당 URL을 설정합니다. `SetExternalWorkbook` 방법.
-4. **Aspose.Slides를 여러 플랫폼에서 사용할 수 있나요?**  
-   네, Windows, macOS, Linux에서 .NET Framework와 .NET Core/.NET 5+를 지원합니다.
-5. **어떤 다른 차트 유형이 지원되나요?**  
-   Aspose.Slides를 사용하면 원형 차트 외에도 막대 그래프, 선형 차트 등 다양한 차트를 만들 수 있습니다.
+
+**Aspose.Slides란 무엇인가요?**  
+.NET에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작하기 위한 강력한 라이브러리입니다.
+
+**라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 무료 체험판을 이용하거나 모든 기능을 사용하려면 라이선스를 구매하는 것을 고려해 보세요.
+
+**차트 데이터를 동적으로 업데이트하려면 어떻게 해야 하나요?**  
+외부 통합 문서를 활용하고 해당 URL을 설정합니다. `SetExternalWorkbook` 방법.
+
+**Aspose.Slides를 여러 플랫폼에서 사용할 수 있나요?**  
+네, Windows, macOS, Linux에서 .NET Framework와 .NET Core/.NET 5+를 지원합니다.
+
+**어떤 다른 차트 유형이 지원되나요?**  
+Aspose.Slides를 사용하면 원형 차트 외에도 막대 그래프, 선형 차트 등 다양한 차트를 만들 수 있습니다.
+
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/net/)
 - [최신 버전 다운로드](https://releases.aspose.com/slides/net/)

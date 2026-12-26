@@ -230,8 +230,8 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai tata letak tabel, gay
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides Python?**
-   - Menggunakan `pip install aspose.slides` untuk menyiapkan lingkungan Anda dengan cepat.
+**Bagaimana cara menginstal Aspose.Slides Python?**  
+Menggunakan `pip install aspose.slides` untuk menyiapkan lingkungan Anda dengan cepat.
 
-2. **Bisakah saya memformat teks dalam bentuk?**
-   - Ya, Anda dapat menambahkan dan menata teks dalam berbagai bentuk untuk menekankan poin penting.
+**Bisakah saya memformat teks dalam bentuk?**  
+Ya, Anda dapat menambahkan dan menata teks dalam berbagai bentuk untuk menekankan poin penting.

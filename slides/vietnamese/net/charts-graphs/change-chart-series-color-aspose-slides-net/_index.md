@@ -140,16 +140,20 @@ Các bước tiếp theo bao gồm khám phá các tùy chỉnh biểu đồ kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides vào dự án .NET Core?**
-   - Sử dụng `dotnet add package` lệnh như đã trình bày trước đó để tích hợp liền mạch.
-2. **Tôi có thể thay đổi màu của nhiều điểm dữ liệu cùng một lúc không?**
-   - Có, lặp qua các điểm dữ liệu của bạn và áp dụng các thay đổi trong vòng lặp đó.
-3. **Có giới hạn về số lượng biểu đồ tôi có thể sửa đổi trong một bài thuyết trình không?**
-   - Không có giới hạn cố hữu nào tồn tại, nhưng hiệu suất có thể thay đổi đối với các bài thuyết trình rất lớn.
-4. **Tôi phải làm sao để hoàn nguyên những thay đổi nếu màu sắc trông không đúng?**
-   - Chỉ cần tải lại tệp gốc và áp dụng lại những sửa đổi cần thiết.
-5. **Aspose.Slides còn cung cấp những tính năng nào khác?**
-   - Nó hỗ trợ nhiều chức năng bao gồm thao tác slide, định dạng văn bản và quản lý phương tiện.
+**Làm thế nào để cài đặt Aspose.Slides vào dự án .NET Core?**  
+Sử dụng `dotnet add package` lệnh như đã trình bày trước đó để tích hợp liền mạch.
+
+**Tôi có thể thay đổi màu của nhiều điểm dữ liệu cùng một lúc không?**  
+Có, lặp qua các điểm dữ liệu của bạn và áp dụng các thay đổi trong vòng lặp đó.
+
+**Có giới hạn về số lượng biểu đồ tôi có thể sửa đổi trong một bài thuyết trình không?**  
+Không có giới hạn cố hữu nào tồn tại, nhưng hiệu suất có thể thay đổi đối với các bài thuyết trình rất lớn.
+
+**Tôi phải làm sao để hoàn nguyên những thay đổi nếu màu sắc trông không đúng?**  
+Chỉ cần tải lại tệp gốc và áp dụng lại những sửa đổi cần thiết.
+
+**Aspose.Slides còn cung cấp những tính năng nào khác?**  
+Nó hỗ trợ nhiều chức năng bao gồm thao tác slide, định dạng văn bản và quản lý phương tiện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

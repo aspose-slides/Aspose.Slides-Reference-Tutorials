@@ -137,20 +137,21 @@ Teraz wiesz, jak tworzyć miniatury kształtów z prezentacji PowerPoint przy u�
 Gotowy wdrożyć to rozwiązanie w swoich projektach? Wypróbuj je już dziś!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla Java za pomocą Gradle?**
-   - Dodaj zależność zgodnie z instrukcjami w sekcji konfiguracji i zsynchronizuj swój projekt z plikami Gradle.
 
-2. **Czy mogę wygenerować miniatury dla wielu kształtów na slajdzie?**
-   - Tak, powtórz `getShapes()` kolekcja umożliwiająca tworzenie obrazów dla każdego kształtu.
+**Jak zainstalować Aspose.Slides dla Java za pomocą Gradle?**  
+Dodaj zależność zgodnie z instrukcjami w sekcji konfiguracji i zsynchronizuj swój projekt z plikami Gradle.
 
-3. **W jakich formatach plików mogę zapisać miniaturę?**
-   - Aspose.Slides obsługuje zapisywanie obrazów w różnych formatach, takich jak PNG, JPEG i BMP.
+**Czy mogę wygenerować miniatury dla wielu kształtów na slajdzie?**  
+Tak, powtórz `getShapes()` kolekcja umożliwiająca tworzenie obrazów dla każdego kształtu.
 
-4. **Jak radzić sobie ze slajdami bez kształtów?**
-   - Przed próbą wygenerowania miniatur sprawdź, czy slajd ma jakieś kształty.
+**W jakich formatach plików mogę zapisać miniaturę?**  
+Aspose.Slides obsługuje zapisywanie obrazów w różnych formatach, takich jak PNG, JPEG i BMP.
 
-5. **Czy można dostosować jakość generowanej miniatury?**
-   - Tak, możesz określić wymiary i ustawienia kompresji w `save()` parametry metody.
+**Jak radzić sobie ze slajdami bez kształtów?**  
+Przed próbą wygenerowania miniatur sprawdź, czy slajd ma jakieś kształty.
+
+**Czy można dostosować jakość generowanej miniatury?**  
+Tak, możesz określić wymiary i ustawienia kompresji w `save()` parametry metody.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/)

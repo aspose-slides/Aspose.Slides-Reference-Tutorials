@@ -143,16 +143,21 @@ Ya dominas cómo agregar diapositivas, administrar secciones e implementar marco
 Explora más funcionalidades de Aspose.Slides profundizando en sus [documentación](https://reference.aspose.com/slides/net/)Experimente con diferentes diseños, tipos de medios y transiciones para mejorar los diseños de sus presentaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo agregar varias secciones en una sola diapositiva?**
-   Sí, puedes asociar varias diapositivas a una sección usando `AddSection`.
-2. **¿Qué formatos admite Aspose.Slides además de PPTX?**
-   Admite varios formatos, incluidos PPT, ODP y PDF.
-3. **¿Cómo cambio el diseño de una diapositiva existente?**
-   Puede modificar los diseños de diapositivas utilizando la colección LayoutSlide en su objeto de presentación.
-4. **¿Puedo utilizar Aspose.Slides para procesar presentaciones por lotes?**
-   Por supuesto, está diseñado para gestionar operaciones masivas de manera eficiente.
-5. **¿Qué pasa si mi licencia expira durante el desarrollo?**
-   Considere solicitar una licencia temporal o renovar su licencia existente a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
+
+**¿Puedo agregar varias secciones en una sola diapositiva?**  
+Sí, puedes asociar varias diapositivas a una sección usando `AddSection`.
+
+**¿Qué formatos admite Aspose.Slides además de PPTX?**  
+Admite varios formatos, incluidos PPT, ODP y PDF.
+
+**¿Cómo cambio el diseño de una diapositiva existente?**  
+Puede modificar los diseños de diapositivas utilizando la colección LayoutSlide en su objeto de presentación.
+
+**¿Puedo utilizar Aspose.Slides para procesar presentaciones por lotes?**  
+Por supuesto, está diseñado para gestionar operaciones masivas de manera eficiente.
+
+**¿Qué pasa si mi licencia expira durante el desarrollo?**  
+Considere solicitar una licencia temporal o renovar su licencia existente a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentación**:Explora más en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -119,16 +119,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý hi
 Sẵn sàng kiểm soát việc chỉnh sửa bài thuyết trình của bạn? Hãy khám phá công cụ mạnh mẽ này và bắt đầu tự động hóa quy trình làm việc của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng lệnh `pip install aspose.slides`.
-2. **Tôi có thể sửa đổi các thuộc tính khác ngoài tác giả và tiêu đề không?**
-   - Có, Aspose.Slides cho phép bạn chỉnh sửa nhiều thuộc tính của tài liệu.
-3. **Phải làm sao nếu bài thuyết trình của tôi không lưu sau khi sửa đổi?**
-   - Đảm bảo rằng bạn gọi `write_binded_presentation` với đường dẫn tập tin chính xác.
-4. **Có giới hạn nào khi sử dụng bản dùng thử miễn phí không?**
-   - Bản dùng thử miễn phí có thể có một số hạn chế như hình mờ hoặc số lượng thao tác bị giới hạn.
-5. **Tôi có thể đóng góp vào tài liệu hoặc phát triển Aspose.Slides như thế nào?**
-   - Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để biết thêm thông tin về cách bạn có thể tham gia.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng lệnh `pip install aspose.slides`.
+
+**Tôi có thể sửa đổi các thuộc tính khác ngoài tác giả và tiêu đề không?**  
+Có, Aspose.Slides cho phép bạn chỉnh sửa nhiều thuộc tính của tài liệu.
+
+**Phải làm sao nếu bài thuyết trình của tôi không lưu sau khi sửa đổi?**  
+Đảm bảo rằng bạn gọi `write_binded_presentation` với đường dẫn tập tin chính xác.
+
+**Có giới hạn nào khi sử dụng bản dùng thử miễn phí không?**  
+Bản dùng thử miễn phí có thể có một số hạn chế như hình mờ hoặc số lượng thao tác bị giới hạn.
+
+**Tôi có thể đóng góp vào tài liệu hoặc phát triển Aspose.Slides như thế nào?**  
+Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để biết thêm thông tin về cách bạn có thể tham gia.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

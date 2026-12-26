@@ -114,16 +114,20 @@ W kolejnym kroku zapoznaj się z dodatkowymi funkcjami pakietu Aspose.Slides lub
 
 ## Sekcja FAQ
 
-1. **Czy mogę usunąć notatki z wielu slajdów jednocześnie?**
-   - Tak, przejrzyj wszystkie slajdy i zastosuj `remove_notes_slide` do każdego.
-2. **Jak wydajnie obsługiwać duże pliki programu PowerPoint?**
-   - Zoptymalizuj wykorzystanie pamięci i podziel zadania na mniejsze części.
-3. **Czy istnieje sposób na zautomatyzowanie usuwania notatek w kilku prezentacjach?**
-   - Zautomatyzuj zadanie za pomocą skryptów Python, które przetwarzają katalogi plików w trybie wsadowym.
-4. **Jakie są najlepsze praktyki zarządzania licencjami Aspose.Slides?**
-   - Regularnie odnawiaj lub aktualizuj licencję, jeśli korzystasz z wersji płatnej.
-5. **Czy mogę cofnąć zmiany po usunięciu notatek?**
-   - Przed wprowadzeniem zmian należy zachować oryginalne kopie, ponieważ zmiany są trwałe po zapisaniu.
+**Czy mogę usunąć notatki z wielu slajdów jednocześnie?**  
+Tak, przejrzyj wszystkie slajdy i zastosuj `remove_notes_slide` do każdego.
+
+**Jak wydajnie obsługiwać duże pliki programu PowerPoint?**  
+Zoptymalizuj wykorzystanie pamięci i podziel zadania na mniejsze części.
+
+**Czy istnieje sposób na zautomatyzowanie usuwania notatek w kilku prezentacjach?**  
+Zautomatyzuj zadanie za pomocą skryptów Python, które przetwarzają katalogi plików w trybie wsadowym.
+
+**Jakie są najlepsze praktyki zarządzania licencjami Aspose.Slides?**  
+Regularnie odnawiaj lub aktualizuj licencję, jeśli korzystasz z wersji płatnej.
+
+**Czy mogę cofnąć zmiany po usunięciu notatek?**  
+Przed wprowadzeniem zmian należy zachować oryginalne kopie, ponieważ zmiany są trwałe po zapisaniu.
 
 ## Zasoby
 

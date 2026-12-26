@@ -125,16 +125,21 @@ Proteggere le tue presentazioni con password utilizzando Aspose.Slides per .NET 
 Pronti a provarlo? Implementate la soluzione nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Qual è l'uso principale della protezione tramite password nelle presentazioni?**
-   - Per proteggere le informazioni sensibili da accessi non autorizzati.
-2. **Come posso personalizzare il processo di crittografia con Aspose.Slides per .NET?**
-   - È possibile impostare diversi livelli di protezione e gestire le autorizzazioni utilizzando metodi aggiuntivi forniti da `ProtectionManager`.
-3. **Cosa devo fare se la mia presentazione non viene salvata correttamente dopo aver impostato una password?**
-   - Controlla attentamente il percorso del file, assicurati che tutti gli oggetti siano inizializzati correttamente e verifica la sintassi del metodo di crittografia.
-4. **Posso usare Aspose.Slides per .NET per decrittografare una presentazione protetta?**
-   - Sì, fornendo la password corretta potrai aprire e modificare i file crittografati a seconda delle tue esigenze.
-5. **Ci sono limitazioni nell'utilizzo di Aspose.Slides per .NET in termini di dimensioni o formato dei file?**
-   - Sebbene Aspose.Slides supporti vari formati, file di grandi dimensioni potrebbero richiedere maggiore potenza di elaborazione. Assicurati sempre che il tuo ambiente disponga di risorse adeguate.
+
+**Qual è l'uso principale della protezione tramite password nelle presentazioni?**  
+Per proteggere le informazioni sensibili da accessi non autorizzati.
+
+**Come posso personalizzare il processo di crittografia con Aspose.Slides per .NET?**  
+È possibile impostare diversi livelli di protezione e gestire le autorizzazioni utilizzando metodi aggiuntivi forniti da `ProtectionManager`.
+
+**Cosa devo fare se la mia presentazione non viene salvata correttamente dopo aver impostato una password?**  
+Controlla attentamente il percorso del file, assicurati che tutti gli oggetti siano inizializzati correttamente e verifica la sintassi del metodo di crittografia.
+
+**Posso usare Aspose.Slides per .NET per decrittografare una presentazione protetta?**  
+Sì, fornendo la password corretta potrai aprire e modificare i file crittografati a seconda delle tue esigenze.
+
+**Ci sono limitazioni nell'utilizzo di Aspose.Slides per .NET in termini di dimensioni o formato dei file?**  
+Sebbene Aspose.Slides supporti vari formati, file di grandi dimensioni potrebbero richiedere maggiore potenza di elaborazione. Assicurati sempre che il tuo ambiente disponga di risorse adeguate.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)

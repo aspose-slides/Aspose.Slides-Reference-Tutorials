@@ -146,16 +146,21 @@ Presentation presentation = new Presentation("path_to_your_presentation.pptx");
 嘗試在您的下一個專案中實施這些技術，看看有什麼不同！
 
 ## 常見問題部分
-1. **如果調整大小後我的投影片仍然看起來很混亂怎麼辦？**
-   - 考慮簡化幻燈片內容或使用額外的幻燈片以提高清晰度。
-2. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 為包括 Java 和 Python 在內的各種平台提供函式庫。
-3. **設定投影片尺寸時如何處理不同的縱橫比？**
-   - 使用 `SlideSizeScaleType` 選項來相應地調整內容縮放比例。
-4. **使用 Aspose.Slides 處理的投影片數量有限制嗎？**
-   - 儘管從技術上講受到系統資源的限制，Aspose.Slides 仍旨在高效處理大型簡報。
-5. **我可以一次批次處理多個簡報嗎？**
-   - 是的，實現循環或並行處理技術來管理多個文件。
+
+**如果調整大小後我的投影片仍然看起來很混亂怎麼辦？**  
+考慮簡化幻燈片內容或使用額外的幻燈片以提高清晰度。
+
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose 為包括 Java 和 Python 在內的各種平台提供函式庫。
+
+**設定投影片尺寸時如何處理不同的縱橫比？**  
+使用 `SlideSizeScaleType` 選項來相應地調整內容縮放比例。
+
+**使用 Aspose.Slides 處理的投影片數量有限制嗎？**  
+儘管從技術上講受到系統資源的限制，Aspose.Slides 仍旨在高效處理大型簡報。
+
+**我可以一次批次處理多個簡報嗎？**  
+是的，實現循環或並行處理技術來管理多個文件。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

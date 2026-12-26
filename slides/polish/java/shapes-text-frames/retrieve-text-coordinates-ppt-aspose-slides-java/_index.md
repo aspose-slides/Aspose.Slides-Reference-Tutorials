@@ -124,16 +124,20 @@ Pobieranie współrzędnych części tekstu za pomocą Aspose.Slides dla Java um
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint, oferująca szeroki zakres funkcji, od tworzenia prezentacji po wyodrębnianie danych.
-2. **Jak rozpocząć pracę z Aspose.Slides dla Java?**
-   - Zacznij od zintegrowania biblioteki ze swoim projektem za pomocą Maven lub Gradle i zapoznaj się z [oficjalna dokumentacja](https://reference.aspose.com/slides/java/).
-3. **Czy tę funkcję można wykorzystać w projektach komercyjnych?**
-   - Tak, można go używać komercyjnie po zakupieniu licencji.
-4. **Jakie są najczęstsze problemy podczas wyodrębniania współrzędnych?**
-   - Do typowych błędów zalicza się nieprawidłowy kształt lub indeksy akapitów, a także obsługę części, które nie mają zdefiniowanych współrzędnych.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Fora Aspose.Slides](https://forum.aspose.com/c/slides/11) aby uzyskać wsparcie społeczności i oficjalne wsparcie w obliczu wszelkich wyzwań.
+**Czym jest Aspose.Slides dla Java?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami programu PowerPoint, oferująca szeroki zakres funkcji, od tworzenia prezentacji po wyodrębnianie danych.
+
+**Jak rozpocząć pracę z Aspose.Slides dla Java?**  
+Zacznij od zintegrowania biblioteki ze swoim projektem za pomocą Maven lub Gradle i zapoznaj się z [oficjalna dokumentacja](https://reference.aspose.com/slides/java/).
+
+**Czy tę funkcję można wykorzystać w projektach komercyjnych?**  
+Tak, można go używać komercyjnie po zakupieniu licencji.
+
+**Jakie są najczęstsze problemy podczas wyodrębniania współrzędnych?**  
+Do typowych błędów zalicza się nieprawidłowy kształt lub indeksy akapitów, a także obsługę części, które nie mają zdefiniowanych współrzędnych.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Fora Aspose.Slides](https://forum.aspose.com/c/slides/11) aby uzyskać wsparcie społeczności i oficjalne wsparcie w obliczu wszelkich wyzwań.
 
 ## Zasoby
 

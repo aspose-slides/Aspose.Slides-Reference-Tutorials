@@ -121,16 +121,22 @@ Door deze tutorial te volgen, hebt u geleerd hoe u een externe werkmap kunt inst
 - Experimenteer met verschillende grafiektypen en gegevensconfiguraties.
 We moedigen u aan om deze technieken in uw projecten te implementeren. Voor meer informatie kunt u zich verdiepen in de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/) of verken hun forums voor community-ondersteuning.
 ## FAQ-sectie
-1. **Hoe koppel ik een externe werkmap die op een netwerkstation staat?**
-   - Zorg ervoor dat de juiste machtigingen en paden zijn ingesteld voor toegang vanuit uw applicatieomgeving.
-2. **Kan ik grafiekgegevens in real-time bijwerken?**
-   - Hoewel Aspose.Slides geen directe ondersteuning biedt voor realtime-updates, kunnen regelmatige vernieuwingen dit effect simuleren.
-3. **Zit er een limiet aan het aantal externe werkmappen dat ik kan koppelen?**
-   - Er bestaat geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de mogelijkheden van uw systeem en de complexiteit van de werkmap.
-4. **Hoe los ik het probleem op als mijn grafiek gegevens niet correct weergeeft?**
-   - Controleer of de celverwijzingen in uw code correct zijn in uw Excel-bestand.
-5. **Welke formaten worden ondersteund voor externe werkmappen?**
-   - Aspose.Slides ondersteunt voornamelijk `.xlsx` bestanden, maar zorg voor compatibiliteit op basis van uw specifieke werkmapinstellingen.
+
+**Hoe koppel ik een externe werkmap die op een netwerkstation staat?**  
+Zorg ervoor dat de juiste machtigingen en paden zijn ingesteld voor toegang vanuit uw applicatieomgeving.
+
+**Kan ik grafiekgegevens in real-time bijwerken?**  
+Hoewel Aspose.Slides geen directe ondersteuning biedt voor realtime-updates, kunnen regelmatige vernieuwingen dit effect simuleren.
+
+**Zit er een limiet aan het aantal externe werkmappen dat ik kan koppelen?**  
+Er bestaat geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de mogelijkheden van uw systeem en de complexiteit van de werkmap.
+
+**Hoe los ik het probleem op als mijn grafiek gegevens niet correct weergeeft?**  
+Controleer of de celverwijzingen in uw code correct zijn in uw Excel-bestand.
+
+**Welke formaten worden ondersteund voor externe werkmappen?**  
+Aspose.Slides ondersteunt voornamelijk `.xlsx` bestanden, maar zorg voor compatibiliteit op basis van uw specifieke werkmapinstellingen.
+
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/net/)

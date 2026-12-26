@@ -125,16 +125,21 @@ Postępując zgodnie z tym przewodnikiem, posiadasz teraz umiejętności automat
 **Następne kroki**:Odkryj inne funkcje Aspose.Slides, takie jak klonowanie slajdów i dodawanie animacji, aby jeszcze bardziej udoskonalić swoje prezentacje.
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Slides?**
-   - Zacznij od skonfigurowania biblioteki w projekcie Java za pomocą Maven, Gradle lub bezpośrednio pobierając ją.
-2. **Czy mogę zamienić tekst na wielu slajdach?**
-   - Tak, przejrzyj wszystkie slajdy i zastosuj do każdego z nich tę samą logikę.
-3. **Co zrobić, jeśli slajd nie ma symboli zastępczych?**
-   - Sprawdź `null` wartości w `getPlaceholder()` przed próbą zastąpienia tekstu.
-4. **Jak obsługiwać różne formaty plików?**
-   - Aspose.Slides obsługuje różne formaty programu PowerPoint. Upewnij się, że zapisujesz plik w odpowiednim formacie `SaveFormat`.
-5. **Czy istnieje ograniczenie liczby slajdów, które mogę przetworzyć?**
-   - Brak konkretnych ograniczeń, ale wydajność może się różnić w zależności od zasobów systemu.
+
+**Jak rozpocząć korzystanie z Aspose.Slides?**  
+Zacznij od skonfigurowania biblioteki w projekcie Java za pomocą Maven, Gradle lub bezpośrednio pobierając ją.
+
+**Czy mogę zamienić tekst na wielu slajdach?**  
+Tak, przejrzyj wszystkie slajdy i zastosuj do każdego z nich tę samą logikę.
+
+**Co zrobić, jeśli slajd nie ma symboli zastępczych?**  
+Sprawdź `null` wartości w `getPlaceholder()` przed próbą zastąpienia tekstu.
+
+**Jak obsługiwać różne formaty plików?**  
+Aspose.Slides obsługuje różne formaty programu PowerPoint. Upewnij się, że zapisujesz plik w odpowiednim formacie `SaveFormat`.
+
+**Czy istnieje ograniczenie liczby slajdów, które mogę przetworzyć?**  
+Brak konkretnych ograniczeń, ale wydajność może się różnić w zależności od zasobów systemu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

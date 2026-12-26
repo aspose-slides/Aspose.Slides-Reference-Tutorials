@@ -154,16 +154,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải, truy c
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp các khả năng xử lý hình ảnh này vào các dự án lớn hơn. Thử nghiệm với các kịch bản khác nhau để đào sâu hiểu biết và kỹ năng ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Làm theo hướng dẫn thiết lập Maven/Gradle được cung cấp trong hướng dẫn này.
-2. **Tôi có thể điều chỉnh chất lượng hình ảnh khi lưu ảnh không?**
-   - Vâng, sử dụng `qualityLevel` tham số để thiết lập chất lượng JPEG mong muốn của bạn từ 0 đến 100.
-3. **Nếu tệp trình bày của tôi không tải đúng cách thì sao?**
-   - Xác minh đường dẫn tệp và đảm bảo ứng dụng của bạn có quyền đọc đối với thư mục.
-4. **Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời và điều chỉnh cài đặt chất lượng hình ảnh.
-5. **Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Làm theo hướng dẫn thiết lập Maven/Gradle được cung cấp trong hướng dẫn này.
+
+**Tôi có thể điều chỉnh chất lượng hình ảnh khi lưu ảnh không?**  
+Vâng, sử dụng `qualityLevel` tham số để thiết lập chất lượng JPEG mong muốn của bạn từ 0 đến 100.
+
+**Nếu tệp trình bày của tôi không tải đúng cách thì sao?**  
+Xác minh đường dẫn tệp và đảm bảo ứng dụng của bạn có quyền đọc đối với thư mục.
+
+**Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời và điều chỉnh cài đặt chất lượng hình ảnh.
+
+**Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

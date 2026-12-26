@@ -95,16 +95,22 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python ein einfaches Rechteck 
 Tauchen Sie tiefer in die Aspose.Slides-Dokumentation ein. Dort finden Sie erweiterte Funktionen wie das Hinzufügen von Text zu Formen, das Anwenden von Stilen oder sogar das Konvertieren von Folien in Bilder.
 **Handlungsaufforderung**: Experimentieren Sie mit diesem Skript, indem Sie die Formeigenschaften ändern, und sehen Sie, welche kreativen Präsentationen Sie erstellen können!
 ## FAQ-Bereich
-1. **Wie füge ich einer Folie mehrere Formen hinzu?**
-   - Verwenden Sie die `add_auto_shape` Methode mehrmals für verschiedene Arten von Formen oder Positionen.
-2. **Kann ich Aspose.Slides zum Bearbeiten vorhandener PPT-Dateien verwenden?**
-   - Ja, laden Sie eine vorhandene Datei, indem Sie ihren Pfad an die `Presentation` Konstruktor.
-3. **Welche anderen Formtypen sind in Aspose.Slides verfügbar?**
-   - Neben Rechtecken können Sie mit ähnlichen Methoden auch Ellipsen, Linien und mehr erstellen.
-4. **Wie ändere ich die Füllfarbe eines Rechtecks?**
-   - Nachdem Sie eine Form erstellt haben, greifen Sie auf deren `fill_format` Eigenschaft zum Festlegen von Farben.
-5. **Gibt es eine Möglichkeit, PowerPoint-Präsentationen mit Aspose.Slides Python vollständig zu automatisieren?**
-   - Ja, Sie können fast jeden Aspekt der Folienerstellung und -bearbeitung programmgesteuert handhaben.
+
+**Wie füge ich einer Folie mehrere Formen hinzu?**  
+Verwenden Sie die `add_auto_shape` Methode mehrmals für verschiedene Arten von Formen oder Positionen.
+
+**Kann ich Aspose.Slides zum Bearbeiten vorhandener PPT-Dateien verwenden?**  
+Ja, laden Sie eine vorhandene Datei, indem Sie ihren Pfad an die `Presentation` Konstruktor.
+
+**Welche anderen Formtypen sind in Aspose.Slides verfügbar?**  
+Neben Rechtecken können Sie mit ähnlichen Methoden auch Ellipsen, Linien und mehr erstellen.
+
+**Wie ändere ich die Füllfarbe eines Rechtecks?**  
+Nachdem Sie eine Form erstellt haben, greifen Sie auf deren `fill_format` Eigenschaft zum Festlegen von Farben.
+
+**Gibt es eine Möglichkeit, PowerPoint-Präsentationen mit Aspose.Slides Python vollständig zu automatisieren?**  
+Ja, Sie können fast jeden Aspekt der Folienerstellung und -bearbeitung programmgesteuert handhaben.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/python-net/)

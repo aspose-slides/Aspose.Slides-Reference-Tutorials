@@ -134,16 +134,20 @@ Az útmutató követésével megtanultad, hogyan automatizálhatod a fejlécek �
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használat `pip install aspose.slides` a gyors telepítéshez.
-2. **Használhatom ezt az eszközt licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval kezdheted a funkciók felfedezését.
-3. **Milyen formátumokat támogat az Aspose.Slides?**
-   - Különböző prezentációs fájlformátumokat támogat, beleértve a PPT-t és a PPTX-et.
-4. **Hogyan frissíthetem a lábléc szövegét csak bizonyos diákhoz?**
-   - Módosítsa a `set_all_footers_text` metóduslogika adott diák célzásához.
-5. **Hol találok részletesebb dokumentációt az Aspose.Slides-ról?**
-   - Látogatás [Az Aspose dokumentációs oldala](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használat `pip install aspose.slides` a gyors telepítéshez.
+
+**Használhatom ezt az eszközt licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval kezdheted a funkciók felfedezését.
+
+**Milyen formátumokat támogat az Aspose.Slides?**  
+Különböző prezentációs fájlformátumokat támogat, beleértve a PPT-t és a PPTX-et.
+
+**Hogyan frissíthetem a lábléc szövegét csak bizonyos diákhoz?**  
+Módosítsa a `set_all_footers_text` metóduslogika adott diák célzásához.
+
+**Hol találok részletesebb dokumentációt az Aspose.Slides-ról?**  
+Látogatás [Az Aspose dokumentációs oldala](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

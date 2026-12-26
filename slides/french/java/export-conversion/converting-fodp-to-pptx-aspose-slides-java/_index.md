@@ -153,11 +153,20 @@ Vous maîtrisez désormais le processus de conversion de fichiers FODP en PPTX e
 
 ## Section FAQ
 
-1. **Qu'est-ce que le FODP ?** Frame OpenDocument Presentation (FODP) est un format standard ouvert pour les présentations, développé dans le cadre de la suite ODF.
-2. **Puis-je convertir d'autres formats en utilisant Aspose.Slides ?** Oui, Aspose.Slides prend en charge divers formats, notamment PDF, TIFF et les images.
-3. **Comment gérer efficacement de grandes présentations ?** Envisagez de diviser les grandes présentations en sections plus petites pour la conversion afin d'améliorer les performances.
-4. **Existe-t-il une limite de taille de fichier lors de la conversion de présentations ?** Bien qu'Aspose.Slides soit robuste, des fichiers extrêmement volumineux peuvent avoir un impact sur les performances ; pensez à optimiser le contenu avant la conversion.
-5. **Où puis-je trouver plus de ressources sur les fonctionnalités d'Aspose.Slides ?** Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des références API.
+**Qu'est-ce que le FODP ?**  
+Frame OpenDocument Presentation (FODP) est un format standard ouvert pour les présentations, développé dans le cadre de la suite ODF.
+
+**Puis-je convertir d'autres formats en utilisant Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge divers formats, notamment PDF, TIFF et les images.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez de diviser les grandes présentations en sections plus petites pour la conversion afin d'améliorer les performances.
+
+**Existe-t-il une limite de taille de fichier lors de la conversion de présentations ?**  
+Bien qu'Aspose.Slides soit robuste, des fichiers extrêmement volumineux peuvent avoir un impact sur les performances ; pensez à optimiser le contenu avant la conversion.
+
+**Où puis-je trouver plus de ressources sur les fonctionnalités d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des références API.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

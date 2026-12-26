@@ -156,16 +156,20 @@ För att utforska dess möjligheter ytterligare, överväg att dyka in i mer ava
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides på andra plattformar?**
-   - Ja, Aspose.Slides är även tillgängligt för .NET och andra språk.
-2. **Vilka format kan jag spara presentationer i med Aspose.Slides Java?**
-   - Du kan spara i olika format, inklusive PPTX, PDF, PNG, etc.
-3. **Finns det en gräns för hur många bilder jag kan skapa programmatiskt?**
-   - Nej, du kan skapa så många bilder som dina systemresurser tillåter.
-4. **Hur hanterar jag licensiering för Aspose.Slides Java?**
-   - Börja med en testlicens eller köp en fullständig licens via deras webbplats.
-5. **Kan Aspose.Slides integreras med molntjänster?**
-   - Ja, det kan integreras i olika molnmiljöer och arbetsflöden.
+**Kan jag använda Aspose.Slides på andra plattformar?**  
+Ja, Aspose.Slides är även tillgängligt för .NET och andra språk.
+
+**Vilka format kan jag spara presentationer i med Aspose.Slides Java?**  
+Du kan spara i olika format, inklusive PPTX, PDF, PNG, etc.
+
+**Finns det en gräns för hur många bilder jag kan skapa programmatiskt?**  
+Nej, du kan skapa så många bilder som dina systemresurser tillåter.
+
+**Hur hanterar jag licensiering för Aspose.Slides Java?**  
+Börja med en testlicens eller köp en fullständig licens via deras webbplats.
+
+**Kan Aspose.Slides integreras med molntjänster?**  
+Ja, det kan integreras i olika molnmiljöer och arbetsflöden.
 
 ## Resurser
 - [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

@@ -199,16 +199,20 @@ Pronto para experimentar? Garanta suas apresentações hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Como posso alterar a senha de criptografia mais tarde?**
-   - Carregue a apresentação e ligue `encrypt()` com uma nova senha e salve-a novamente.
-2. **E se o caminho do meu diretório contiver espaços?**
-   - Use aspas duplas em caminhos em strings Java para lidar com espaços corretamente.
-3. **Posso integrar esse código em aplicativos Java existentes?**
-   - Sim, certifique-se de ter configurado o Aspose.Slides e incluído esses recursos conforme necessário.
-4. **Como gerencio várias apresentações com senhas diferentes?**
-   - Implemente um arquivo de configuração ou banco de dados mapeando apresentações para suas respectivas senhas.
-5. **Quais são os requisitos de licença para uso comercial?**
-   - É necessária uma licença adquirida para uso comercial além das limitações do teste.
+**Como posso alterar a senha de criptografia mais tarde?**  
+Carregue a apresentação e ligue `encrypt()` com uma nova senha e salve-a novamente.
+
+**E se o caminho do meu diretório contiver espaços?**  
+Use aspas duplas em caminhos em strings Java para lidar com espaços corretamente.
+
+**Posso integrar esse código em aplicativos Java existentes?**  
+Sim, certifique-se de ter configurado o Aspose.Slides e incluído esses recursos conforme necessário.
+
+**Como gerencio várias apresentações com senhas diferentes?**  
+Implemente um arquivo de configuração ou banco de dados mapeando apresentações para suas respectivas senhas.
+
+**Quais são os requisitos de licença para uso comercial?**  
+É necessária uma licença adquirida para uso comercial além das limitações do teste.
 
 ## Recursos
 

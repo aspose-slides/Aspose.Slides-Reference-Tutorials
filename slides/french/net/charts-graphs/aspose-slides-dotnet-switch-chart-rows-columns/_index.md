@@ -160,16 +160,20 @@ L'utilisation d'Aspose.Slides pour .NET pour changer de ligne ou de colonne dans
 
 ## Section FAQ
 
-1. **Comment changer les lignes et les colonnes dans tous les graphiques d’une présentation ?**
-   - Parcourez chaque diapositive, identifiez les graphiques et appliquez-les `SwitchRowColumn()` méthode.
-2. **Cette fonctionnalité peut-elle gérer de grands ensembles de données ?**
-   - Oui, mais optimisez les performances en gérant efficacement la mémoire comme indiqué.
-3. **Que se passe-t-il si les données du graphique sont vides ?**
-   - La méthode s'exécutera sans erreur ; cependant, elle n'affectera pas la visualisation tant que les données ne seront pas renseignées.
-4. **Est-ce compatible avec d’autres frameworks .NET ?**
-   - Aspose.Slides pour .NET prend en charge plusieurs versions de .NET ; vérifiez les notes de compatibilité dans la documentation.
-5. **Comment puis-je revenir à l’orientation ligne-colonne d’origine ?**
-   - Réappliquez le `SwitchRowColumn()` méthode à nouveau sur les mêmes données de graphique.
+**Comment changer les lignes et les colonnes dans tous les graphiques d’une présentation ?**  
+Parcourez chaque diapositive, identifiez les graphiques et appliquez-les `SwitchRowColumn()` méthode.
+
+**Cette fonctionnalité peut-elle gérer de grands ensembles de données ?**  
+Oui, mais optimisez les performances en gérant efficacement la mémoire comme indiqué.
+
+**Que se passe-t-il si les données du graphique sont vides ?**  
+La méthode s'exécutera sans erreur ; cependant, elle n'affectera pas la visualisation tant que les données ne seront pas renseignées.
+
+**Est-ce compatible avec d’autres frameworks .NET ?**  
+Aspose.Slides pour .NET prend en charge plusieurs versions de .NET ; vérifiez les notes de compatibilité dans la documentation.
+
+**Comment puis-je revenir à l’orientation ligne-colonne d’origine ?**  
+Réappliquez le `SwitchRowColumn()` méthode à nouveau sur les mêmes données de graphique.
 
 ## Ressources
 

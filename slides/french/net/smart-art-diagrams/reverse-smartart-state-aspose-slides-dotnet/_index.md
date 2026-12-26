@@ -140,20 +140,20 @@ Prochaines étapes ? Explorez d'autres manipulations SmartArt ou approfondissez
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque permettant de créer et de manipuler par programmation des fichiers PowerPoint dans des applications .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque permettant de créer et de manipuler par programmation des fichiers PowerPoint dans des applications .NET.
 
-2. **Puis-je inverser l’état de n’importe quel type de mise en page SmartArt ?**
-   - Oui, à condition que la disposition choisie prenne en charge l’inversion directionnelle.
+**Puis-je inverser l’état de n’importe quel type de mise en page SmartArt ?**  
+Oui, à condition que la disposition choisie prenne en charge l’inversion directionnelle.
 
-3. **Comment résoudre les problèmes avec Aspose.Slides ?**
-   - Consultez la documentation officielle ou les forums pour obtenir des solutions et de l'assistance.
+**Comment résoudre les problèmes avec Aspose.Slides ?**  
+Consultez la documentation officielle ou les forums pour obtenir des solutions et de l'assistance.
 
-4. **Existe-t-il une limite au nombre de graphiques SmartArt par diapositive ?**
-   - Pas spécifiquement, mais les performances peuvent varier en fonction de la complexité globale du contenu.
+**Existe-t-il une limite au nombre de graphiques SmartArt par diapositive ?**  
+Pas spécifiquement, mais les performances peuvent varier en fonction de la complexité globale du contenu.
 
-5. **Quelle est la meilleure façon d’en savoir plus sur les fonctionnalités d’Aspose.Slides ?**
-   - Explorez le [documentation officielle](https://reference.aspose.com/slides/net/) et expérimentez avec des exemples de projets.
+**Quelle est la meilleure façon d’en savoir plus sur les fonctionnalités d’Aspose.Slides ?**  
+Explorez le [documentation officielle](https://reference.aspose.com/slides/net/) et expérimentez avec des exemples de projets.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

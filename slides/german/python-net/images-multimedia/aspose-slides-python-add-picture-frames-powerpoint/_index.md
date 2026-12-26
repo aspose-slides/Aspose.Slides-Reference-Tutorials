@@ -171,20 +171,20 @@ Herzlichen Glückwunsch, Sie beherrschen das Hinzufügen und Formatieren von Bil
 
 ## FAQ-Bereich (H2)
 
-1. **Wie ändere ich die Rahmenfarbe eines Bilderrahmens?**
-   - Anpassen `cf.line_format.fill_format.solid_fill_color.color` zu jedem gewünschten `drawing.Color`.
+**Wie ändere ich die Rahmenfarbe eines Bilderrahmens?**  
+Anpassen `cf.line_format.fill_format.solid_fill_color.color` zu jedem gewünschten `drawing.Color`.
 
-2. **Kann ich Bilder innerhalb der Rahmen drehen?**
-   - Ja, verwenden Sie die `cf.rotation` Eigenschaft, um Ihren bevorzugten Winkel einzustellen.
+**Kann ich Bilder innerhalb der Rahmen drehen?**  
+Ja, verwenden Sie die `cf.rotation` Eigenschaft, um Ihren bevorzugten Winkel einzustellen.
 
-3. **Ist es möglich, einer Folie mehrere Bilderrahmen hinzuzufügen?**
-   - Absolut! Wiederholen Sie die Schritte 4 und 5 für jedes Bild, das Sie einrahmen möchten.
+**Ist es möglich, einer Folie mehrere Bilderrahmen hinzuzufügen?**  
+Absolut! Wiederholen Sie die Schritte 4 und 5 für jedes Bild, das Sie einrahmen möchten.
 
-4. **Was passiert, wenn mein Bild nicht den Standardabmessungen entspricht?**
-   - Ändern Sie die Breiten- und Höhenparameter beim Aufruf `add_picture_frame`.
+**Was passiert, wenn mein Bild nicht den Standardabmessungen entspricht?**  
+Ändern Sie die Breiten- und Höhenparameter beim Aufruf `add_picture_frame`.
 
-5. **Wie behebe ich Fehler bei der Installation von Aspose.Slides?**
-   - Überprüfen Sie die Kompatibilität Ihrer Python-Version, stellen Sie sicher, dass alle Abhängigkeiten installiert sind, und konsultieren Sie [Aspose-Foren](https://forum.aspose.com/c/slides/11) für zusätzliche Unterstützung.
+**Wie behebe ich Fehler bei der Installation von Aspose.Slides?**  
+Überprüfen Sie die Kompatibilität Ihrer Python-Version, stellen Sie sicher, dass alle Abhängigkeiten installiert sind, und konsultieren Sie [Aspose-Foren](https://forum.aspose.com/c/slides/11) für zusätzliche Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: Tauchen Sie tiefer in die Funktionen von Aspose.Slides ein unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).

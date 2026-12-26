@@ -125,16 +125,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Blasengröße in Diagrammen mi
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben? Implementieren Sie diese Techniken in Ihren Projekten und erleben Sie, wie sie Ihr Data Storytelling verändern!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine umfassende Bibliothek für .NET, die die programmgesteuerte Bearbeitung von PowerPoint-Präsentationen ermöglicht.
-2. **Wie ändere ich die Blasengröße basierend auf einer anderen Dateneigenschaft?**
-   - Verwenden Sie die `BubbleSizeRepresentationType` zum Umschalten zwischen `Width`, `Height`, oder `Volume`.
-3. **Kann Aspose.Slides große Datensätze in Diagrammen verarbeiten?**
-   - Ja, aber stellen Sie eine effiziente Speicherverwaltung sicher und ziehen Sie Techniken zur Leistungsoptimierung in Betracht.
-4. **Fallen für die Nutzung von Aspose.Slides Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Für eine erweiterte Nutzung können Sie Lizenzen erwerben.
-5. **Wo finde ich weitere Ressourcen zur Diagrammanpassung?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) und erkunden Sie Community-Foren für Tipps und Unterstützung.
+
+**Was ist Aspose.Slides?**  
+Eine umfassende Bibliothek für .NET, die die programmgesteuerte Bearbeitung von PowerPoint-Präsentationen ermöglicht.
+
+**Wie ändere ich die Blasengröße basierend auf einer anderen Dateneigenschaft?**  
+Verwenden Sie die `BubbleSizeRepresentationType` zum Umschalten zwischen `Width`, `Height`, oder `Volume`.
+
+**Kann Aspose.Slides große Datensätze in Diagrammen verarbeiten?**  
+Ja, aber stellen Sie eine effiziente Speicherverwaltung sicher und ziehen Sie Techniken zur Leistungsoptimierung in Betracht.
+
+**Fallen für die Nutzung von Aspose.Slides Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Für eine erweiterte Nutzung können Sie Lizenzen erwerben.
+
+**Wo finde ich weitere Ressourcen zur Diagrammanpassung?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) und erkunden Sie Community-Foren für Tipps und Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Erfahren Sie hier mehr](https://reference.aspose.com/slides/net/)

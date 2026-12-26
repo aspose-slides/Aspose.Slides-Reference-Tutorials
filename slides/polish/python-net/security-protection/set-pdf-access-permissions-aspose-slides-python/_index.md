@@ -146,16 +146,20 @@ Gotowy wdrożyć te techniki w swoich projektach? Wypróbuj je już dziś i zabe
 
 ## Sekcja FAQ
 
-1. **Jak mogę ustawić różne poziomy dostępu do plików PDF?**
-   - Dostosuj `PdfAccessPermissions` maska bitowa umożliwiająca uwzględnienie lub wykluczenie określonych uprawnień, takich jak kopiowanie treści lub modyfikowanie adnotacji.
-2. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do dłuższego korzystania potrzebna będzie licencja.
-3. **Czy mogę zastosować te ustawienia również do dokumentów Word?**
-   - Tak, Aspose udostępnia również biblioteki dla innych typów dokumentów, takich jak .NET i Java.
-4. **Jakie są ograniczenia uprawnień dostępu do plików PDF?**
-   - Doświadczeni użytkownicy mogą obchodzić uprawnienia przy pomocy pewnych narzędzi, jednak nie powinny one zastępować mocnego szyfrowania w przypadku szczególnie poufnych danych.
-5. **Jak rozwiązywać problemy występujące podczas zapisywania pliku PDF?**
-   - Sprawdź ustawienia licencji, upewnij się, że wszystkie ścieżki i nazwy plików są poprawne i potwierdź, że używasz właściwej wersji Aspose.Slides.
+**Jak mogę ustawić różne poziomy dostępu do plików PDF?**  
+Dostosuj `PdfAccessPermissions` maska bitowa umożliwiająca uwzględnienie lub wykluczenie określonych uprawnień, takich jak kopiowanie treści lub modyfikowanie adnotacji.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do dłuższego korzystania potrzebna będzie licencja.
+
+**Czy mogę zastosować te ustawienia również do dokumentów Word?**  
+Tak, Aspose udostępnia również biblioteki dla innych typów dokumentów, takich jak .NET i Java.
+
+**Jakie są ograniczenia uprawnień dostępu do plików PDF?**  
+Doświadczeni użytkownicy mogą obchodzić uprawnienia przy pomocy pewnych narzędzi, jednak nie powinny one zastępować mocnego szyfrowania w przypadku szczególnie poufnych danych.
+
+**Jak rozwiązywać problemy występujące podczas zapisywania pliku PDF?**  
+Sprawdź ustawienia licencji, upewnij się, że wszystkie ścieżki i nazwy plików są poprawne i potwierdź, że używasz właściwej wersji Aspose.Slides.
 
 ## Zasoby
 - **Dokumentacja**Aby uzyskać bardziej szczegółowe informacje, odwiedź stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

@@ -148,16 +148,21 @@ För att utforska Aspose.Slides funktioner ytterligare eller ta itu med mer komp
 - Utforska hela utbudet av Aspose API:er för att förbättra dina dokumenthanteringslösningar.
 
 ## FAQ-sektion
-1. **Vad är en SVG-bild?**
-   - Ett SVG-filformat (Scalable Vector Graphics) för bilder som stöder skalning utan att förlora kvalitet, perfekt för diagram och illustrationer.
-2. **Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för flera språk, inklusive Java och C++.
-3. **Hur hanterar jag externa resurser i SVG:er?**
-   - Implementera en anpassad `IExternalResourceResolver` för att dynamiskt lösa sökvägar till externa resurser som bilder eller stilmallar.
-4. **Vilka är begränsningarna med att använda SVG-filer i PowerPoint?**
-   - Även om Aspose.Slides stöder de flesta SVG-funktioner, kan det hända att vissa komplexa animationer inte renderas som förväntat.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Kontrollera [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp eller konsultera deras omfattande dokumentation.
+
+**Vad är en SVG-bild?**  
+Ett SVG-filformat (Scalable Vector Graphics) för bilder som stöder skalning utan att förlora kvalitet, perfekt för diagram och illustrationer.
+
+**Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för flera språk, inklusive Java och C++.
+
+**Hur hanterar jag externa resurser i SVG:er?**  
+Implementera en anpassad `IExternalResourceResolver` för att dynamiskt lösa sökvägar till externa resurser som bilder eller stilmallar.
+
+**Vilka är begränsningarna med att använda SVG-filer i PowerPoint?**  
+Även om Aspose.Slides stöder de flesta SVG-funktioner, kan det hända att vissa komplexa animationer inte renderas som förväntat.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Kontrollera [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp eller konsultera deras omfattande dokumentation.
 
 ## Resurser
 - **Dokumentation:** Utforska mer på Aspose.Slides [.NET-dokumentation](https://reference.aspose.com/slides/net/)

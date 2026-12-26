@@ -175,20 +175,20 @@ Pronto a mettere in pratica ciò che hai imparato? Approfondisci sperimentando r
 
 ## Sezione FAQ
 
-1. **Che cos'è una regola di fallback dei font in Aspose.Slides?**
-   - Specifica font alternativi per i caratteri non supportati dal font principale, garantendo una visualizzazione coerente su tutti i sistemi.
+**Che cos'è una regola di fallback dei font in Aspose.Slides?**  
+Specifica font alternativi per i caratteri non supportati dal font principale, garantendo una visualizzazione coerente su tutti i sistemi.
 
-2. **Come posso testare il rendering dei font della mia presentazione?**
-   - Trasforma le diapositive in immagini e rivedile su dispositivi diversi per verificare eventuali incongruenze.
+**Come posso testare il rendering dei font della mia presentazione?**  
+Trasforma le diapositive in immagini e rivedile su dispositivi diversi per verificare eventuali incongruenze.
 
-3. **Posso automatizzare questo processo in un batch di presentazioni?**
-   - Sì, è possibile creare uno script per l'applicazione di regole di fallback a più file utilizzando le funzionalità .NET.
+**Posso automatizzare questo processo in un batch di presentazioni?**  
+Sì, è possibile creare uno script per l'applicazione di regole di fallback a più file utilizzando le funzionalità .NET.
 
-4. **Cosa devo fare se la mia presentazione mostra ancora caratteri errati?**
-   - Verifica gli intervalli delle regole di fallback e assicurati che su tutti i sistemi di destinazione siano installati i font corretti.
+**Cosa devo fare se la mia presentazione mostra ancora caratteri errati?**  
+Verifica gli intervalli delle regole di fallback e assicurati che su tutti i sistemi di destinazione siano installati i font corretti.
 
-5. **Aspose.Slides è adatto ad applicazioni su larga scala?**
-   - Assolutamente sì, è progettato per gestire un'ampia elaborazione di documenti con elevata efficienza.
+**Aspose.Slides è adatto ad applicazioni su larga scala?**  
+Assolutamente sì, è progettato per gestire un'ampia elaborazione di documenti con elevata efficienza.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

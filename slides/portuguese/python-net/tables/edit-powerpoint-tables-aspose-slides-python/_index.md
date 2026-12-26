@@ -140,16 +140,20 @@ Agora você aprendeu a remover linhas e colunas específicas de tabelas no Power
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a duração padrão da licença do Aspose.Slides?**
-   - Uma licença temporária pode ser usada sem limitações por 30 dias.
-2. **Posso usar o Aspose.Slides em várias máquinas?**
-   - Sim, desde que você tenha uma chave de licença válida que suporte seu caso de uso.
-3. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe slides em lotes e gerencie a memória fechando objetos quando terminar.
-4. **O Aspose.Slides é compatível com todas as versões do PowerPoint?**
-   - Ele suporta a maioria das versões mais recentes, mas verifique a documentação para obter detalhes de compatibilidade.
-5. **O que devo fazer se uma linha ou coluna não for removida conforme esperado?**
-   - Verifique os índices e certifique-se de que a tabela existe no seu slide antes de tentar modificações.
+**Qual é a duração padrão da licença do Aspose.Slides?**  
+Uma licença temporária pode ser usada sem limitações por 30 dias.
+
+**Posso usar o Aspose.Slides em várias máquinas?**  
+Sim, desde que você tenha uma chave de licença válida que suporte seu caso de uso.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe slides em lotes e gerencie a memória fechando objetos quando terminar.
+
+**O Aspose.Slides é compatível com todas as versões do PowerPoint?**  
+Ele suporta a maioria das versões mais recentes, mas verifique a documentação para obter detalhes de compatibilidade.
+
+**O que devo fazer se uma linha ou coluna não for removida conforme esperado?**  
+Verifique os índices e certifique-se de que a tabela existe no seu slide antes de tentar modificações.
 
 ## Recursos
 - **Documentação**: [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

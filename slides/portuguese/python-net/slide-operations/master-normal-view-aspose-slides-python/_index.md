@@ -97,16 +97,22 @@ Ao trabalhar com o Aspose.Slides, considere estas dicas:
 Agora você deve ter um conhecimento sólido sobre como otimizar o estado de visualização normal em apresentações usando o Aspose.Slides para Python. Essas habilidades aprimoram a estética e a usabilidade das apresentações em diversos cenários.
 Como próximos passos, considere experimentar outros recursos do Aspose.Slides ou integrar essas configurações ao seu fluxo de trabalho existente. Experimente implementar esta solução para ver o impacto!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa para gerenciar arquivos do PowerPoint em Python.
-2. **Como instalo o Aspose.Slides?**
-   - Usar pip: `pip install aspose.slides`.
-3. **Posso usar uma avaliação gratuita?**
-   - Sim, comece com um teste gratuito para explorar todos os recursos.
-4. **O que o estado RESTAURADO significa para barras horizontais?**
-   - Ele mostra vários slides lado a lado na visualização padrão.
-5. **Como os ícones de contorno ajudam nas apresentações?**
-   - Eles fornecem uma visão geral da estrutura do slide, facilitando a navegação.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para gerenciar arquivos do PowerPoint em Python.
+
+**Como instalo o Aspose.Slides?**  
+Usar pip: `pip install aspose.slides`.
+
+**Posso usar uma avaliação gratuita?**  
+Sim, comece com um teste gratuito para explorar todos os recursos.
+
+**O que o estado RESTAURADO significa para barras horizontais?**  
+Ele mostra vários slides lado a lado na visualização padrão.
+
+**Como os ícones de contorno ajudam nas apresentações?**  
+Eles fornecem uma visão geral da estrutura do slide, facilitando a navegação.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/python-net/)

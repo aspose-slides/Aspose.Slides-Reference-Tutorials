@@ -123,16 +123,21 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak slayt şekilleri
 Aspose.Slides'ın diğer özelliklerini keşfedin ve kapsamlı PowerPoint yönetim çözümleri gerektiren daha büyük projelere entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Sunumlarda küçük resim oluşturmanın temel kullanım durumu nedir?**
-   - Küçük resimler, içerikleri hızlı bir şekilde önizlemek, web uygulamalarında veya belge yönetim sistemlerinde kullanılabilirliği artırmak için kullanılır.
-2. **Bir slayttaki tüm şekiller için küçük resim oluşturabilir miyim?**
-   - Evet, yineleyin `slide.Shapes` Her şeklin görüntüsünü yakalamak için.
-3. **Aspose.Slides için herhangi bir lisanslama gereksinimi var mı?**
-   - Tam işlevsellik için bir lisans gereklidir. Ücretsiz deneme veya geçici lisansla başlamayı düşünün.
-4. **Hangi dosya biçimleri küçük resim olarak kaydedilebilir?**
-   - Yaygın biçimler arasında PNG, JPEG ve BMP bulunur. `Save` Daha fazla ayrıntı için yöntemin belgelerine bakın.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Görüntüleri ve şekilleri işledikten hemen sonra atarak bellek kullanımını optimize edin.
+
+**Sunumlarda küçük resim oluşturmanın temel kullanım durumu nedir?**  
+Küçük resimler, içerikleri hızlı bir şekilde önizlemek, web uygulamalarında veya belge yönetim sistemlerinde kullanılabilirliği artırmak için kullanılır.
+
+**Bir slayttaki tüm şekiller için küçük resim oluşturabilir miyim?**  
+Evet, yineleyin `slide.Shapes` Her şeklin görüntüsünü yakalamak için.
+
+**Aspose.Slides için herhangi bir lisanslama gereksinimi var mı?**  
+Tam işlevsellik için bir lisans gereklidir. Ücretsiz deneme veya geçici lisansla başlamayı düşünün.
+
+**Hangi dosya biçimleri küçük resim olarak kaydedilebilir?**  
+Yaygın biçimler arasında PNG, JPEG ve BMP bulunur. `Save` Daha fazla ayrıntı için yöntemin belgelerine bakın.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Görüntüleri ve şekilleri işledikten hemen sonra atarak bellek kullanımını optimize edin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

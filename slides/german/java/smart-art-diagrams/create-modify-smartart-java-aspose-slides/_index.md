@@ -143,16 +143,21 @@ Sie beherrschen nun die Grundlagen zum Erstellen, Bearbeiten und Speichern von S
 **Nächste Schritte:** Entdecken Sie zusätzliche Funktionen von Aspose.Slides, um Ihre Präsentationen noch weiter zu verbessern!
 
 ## FAQ-Bereich
-1. **Kann ich einer neuen Folie SmartArt hinzufügen?**
-   - Ja, Sie können eine neue Folie erstellen und dann SmartArt hinzufügen, wie oben gezeigt.
-2. **Welche verschiedenen Layouttypen sind für SmartArt verfügbar?**
-   - Aspose.Slides bietet verschiedene Layouts wie BasicBlockList, BasicProcess usw.
-3. **Wie stelle ich sicher, dass meine Präsentationsdatei korrekt gespeichert wird?**
-   - Verwenden Sie immer `presentation.save(outputPath, SaveFormat.Pptx);` mit einem gültigen Pfad und Format.
-4. **Was soll ich tun, wenn SmartArt nicht auf meiner Folie angezeigt wird?**
-   - Überprüfen Sie die Abmessungen und Positionen noch einmal und stellen Sie sicher, dass sie innerhalb der Grenzen Ihrer Folie liegen.
-5. **Wie kann ich mehr über die Funktionen von Aspose.Slides erfahren?**
-   - Besuchen Sie ihre [offizielle Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Beispiele.
+
+**Kann ich einer neuen Folie SmartArt hinzufügen?**  
+Ja, Sie können eine neue Folie erstellen und dann SmartArt hinzufügen, wie oben gezeigt.
+
+**Welche verschiedenen Layouttypen sind für SmartArt verfügbar?**  
+Aspose.Slides bietet verschiedene Layouts wie BasicBlockList, BasicProcess usw.
+
+**Wie stelle ich sicher, dass meine Präsentationsdatei korrekt gespeichert wird?**  
+Verwenden Sie immer `presentation.save(outputPath, SaveFormat.Pptx);` mit einem gültigen Pfad und Format.
+
+**Was soll ich tun, wenn SmartArt nicht auf meiner Folie angezeigt wird?**  
+Überprüfen Sie die Abmessungen und Positionen noch einmal und stellen Sie sicher, dass sie innerhalb der Grenzen Ihrer Folie liegen.
+
+**Wie kann ich mehr über die Funktionen von Aspose.Slides erfahren?**  
+Besuchen Sie ihre [offizielle Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)

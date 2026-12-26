@@ -172,16 +172,20 @@ Készen állsz kipróbálni? Merülj el a dokumentációban a következő címen
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Java nyelven prezentációkat hozzanak létre, módosítsanak és konvertáljanak.
-2. **Hogyan kezeljem a hibákat könyvtárak létrehozásakor?**
-   - Ellenőrizd a visszatérési értéket `mkdirs()` és szükség szerint implementáljon hibakezelési logikát.
-3. **Hozzáadhatok más alakzatokat is a téglalapokon kívül?**
-   - Igen, az Aspose.Slides különféle alakzatokat támogat, például köröket, vonalakat és egyebeket.
-4. **Szükséges licenc az Aspose.Slides Java-ban való használatához?**
-   - Bár ingyenes próbaverzióval kezdheted, a korlátozások nélküli éles használathoz licenc szükséges.
-5. **Hol találok további forrásokat az Aspose.Slides használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és további segítségért böngészd át a támogatási fórumaikat.
+**Mi az Aspose.Slides Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Java nyelven prezentációkat hozzanak létre, módosítsanak és konvertáljanak.
+
+**Hogyan kezeljem a hibákat könyvtárak létrehozásakor?**  
+Ellenőrizd a visszatérési értéket `mkdirs()` és szükség szerint implementáljon hibakezelési logikát.
+
+**Hozzáadhatok más alakzatokat is a téglalapokon kívül?**  
+Igen, az Aspose.Slides különféle alakzatokat támogat, például köröket, vonalakat és egyebeket.
+
+**Szükséges licenc az Aspose.Slides Java-ban való használatához?**  
+Bár ingyenes próbaverzióval kezdheted, a korlátozások nélküli éles használathoz licenc szükséges.
+
+**Hol találok további forrásokat az Aspose.Slides használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és további segítségért böngészd át a támogatási fórumaikat.
 
 ## Erőforrás
 

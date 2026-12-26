@@ -139,16 +139,20 @@ Als volgende stap kunt u overwegen om meer functies van Aspose.Slides te verkenn
 
 ## FAQ-sectie
 
-1. **Kan ik toegang krijgen tot documenteigenschappen vanuit bestanden die met een wachtwoord zijn beveiligd?**
-   - Ja, maar je moet de `password` parameter in `LoadOptions`.
-2. **Wat moet ik doen als Aspose.Slides mijn presentatie niet laadt?**
-   - Zorg ervoor dat het bestandspad correct is en controleer of uw Python-omgeving correct is geconfigureerd.
-3. **Hoe installeer ik Aspose.Slides als pip faalt?**
-   - Controleer uw internetverbinding, zorg dat u over voldoende rechten beschikt of probeer een virtuele omgeving te gebruiken.
-4. **Zijn er beperkingen aan de gratis proefversie van Aspose.Slides?**
-   - De gratis proefperiode beperkt mogelijk het gebruik tot specifieke functies. Overweeg een licentie aan te schaffen voor volledige toegang.
-5. **Hoe kan ik bijdragen aan de community als ik nieuwe use cases ontwikkel?**
-   - Deel je ervaringen en codefragmenten op forums zoals [Aspose's ondersteuningsforum](https://forum.aspose.com/c/slides/11).
+**Kan ik toegang krijgen tot documenteigenschappen vanuit bestanden die met een wachtwoord zijn beveiligd?**  
+Ja, maar je moet de `password` parameter in `LoadOptions`.
+
+**Wat moet ik doen als Aspose.Slides mijn presentatie niet laadt?**  
+Zorg ervoor dat het bestandspad correct is en controleer of uw Python-omgeving correct is geconfigureerd.
+
+**Hoe installeer ik Aspose.Slides als pip faalt?**  
+Controleer uw internetverbinding, zorg dat u over voldoende rechten beschikt of probeer een virtuele omgeving te gebruiken.
+
+**Zijn er beperkingen aan de gratis proefversie van Aspose.Slides?**  
+De gratis proefperiode beperkt mogelijk het gebruik tot specifieke functies. Overweeg een licentie aan te schaffen voor volledige toegang.
+
+**Hoe kan ik bijdragen aan de community als ik nieuwe use cases ontwikkel?**  
+Deel je ervaringen en codefragmenten op forums zoals [Aspose's ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 ## Bronnen
 

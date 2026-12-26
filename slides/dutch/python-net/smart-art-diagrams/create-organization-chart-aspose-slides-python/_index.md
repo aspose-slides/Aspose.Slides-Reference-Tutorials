@@ -115,20 +115,20 @@ Je hebt succesvol geleerd hoe je een organigram maakt met Aspose.Slides voor Pyt
 
 ## FAQ-sectie
 
-1. **Hoe pas ik mijn organigram aan?**
-   - Wijzig de lay-out en voeg knooppunten toe door toegang te krijgen tot specifieke eigenschappen van het SmartArt-object.
+**Hoe pas ik mijn organigram aan?**  
+Wijzig de lay-out en voeg knooppunten toe door toegang te krijgen tot specifieke eigenschappen van het SmartArt-object.
 
-2. **Kan Aspose.Slides grote presentaties aan?**
-   - Ja, maar beheer het geheugen efficiënt voor optimale prestaties.
+**Kan Aspose.Slides grote presentaties aan?**  
+Ja, maar beheer het geheugen efficiënt voor optimale prestaties.
 
-3. **Is er ondersteuning voor export in andere formaten dan PPTX?**
-   - Hoewel deze tutorial zich richt op PPTX, ondersteunt Aspose.Slides meerdere exportformaten.
+**Is er ondersteuning voor export in andere formaten dan PPTX?**  
+Hoewel deze tutorial zich richt op PPTX, ondersteunt Aspose.Slides meerdere exportformaten.
 
-4. **Wat als ik tijdens de proefperiode problemen met de licentie ondervind?**
-   - Zorg ervoor dat uw licentiebestand correct is geplaatst en ernaar wordt verwezen in uw code.
+**Wat als ik tijdens de proefperiode problemen met de licentie ondervind?**  
+Zorg ervoor dat uw licentiebestand correct is geplaatst en ernaar wordt verwezen in uw code.
 
-5. **Hoe kan ik deze functionaliteit integreren met andere systemen?**
-   - Overweeg het gebruik van API's of het exporteren van gegevens naar formaten die compatibel zijn met andere softwaretools.
+**Hoe kan ik deze functionaliteit integreren met andere systemen?**  
+Overweeg het gebruik van API's of het exporteren van gegevens naar formaten die compatibel zijn met andere softwaretools.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

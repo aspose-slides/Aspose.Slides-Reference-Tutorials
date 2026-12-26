@@ -156,16 +156,21 @@ Att implementera styckepunkter med Aspose.Slides i Java är en enkel process som
 Redo att ta dina presentationer till nästa nivå? Testa att implementera dessa funktioner idag och se vilken skillnad de gör!
 
 ## FAQ-sektion
-1. **Hur anpassar jag punktsymboler ytterligare i Aspose.Slides?**
-   - Du kan ändra punkttecken, färger och storlekar med hjälp av de tillgängliga metoderna i ParagraphFormat-klassen.
-2. **Kan jag använda numrerade punkter för underlistor?**
-   - Ja, du kan skapa kapslade numrerade listor genom att lägga till ytterligare stycken med olika stilar eller indragsnivåer.
-3. **Vad händer om min presentationsprestanda försämras med tiden?**
-   - Kassera regelbundet presentationsobjekt och håll ditt Aspose.Slides-bibliotek uppdaterat för optimal prestanda.
-4. **Finns det begränsningar för hur många bilder jag kan skapa?**
-   - Även om Aspose.Slides stöder ett stort antal bilder, bör du alltid beakta systemminnesbegränsningar när du arbetar med omfattande presentationer.
-5. **Hur hanterar jag licensfrågor?**
-   - För tillfällig åtkomst under utvärdering, begär en tillfällig licens från Asposes webbplats. Köpalternativ finns tillgängliga för långvarig användning.
+
+**Hur anpassar jag punktsymboler ytterligare i Aspose.Slides?**  
+Du kan ändra punkttecken, färger och storlekar med hjälp av de tillgängliga metoderna i ParagraphFormat-klassen.
+
+**Kan jag använda numrerade punkter för underlistor?**  
+Ja, du kan skapa kapslade numrerade listor genom att lägga till ytterligare stycken med olika stilar eller indragsnivåer.
+
+**Vad händer om min presentationsprestanda försämras med tiden?**  
+Kassera regelbundet presentationsobjekt och håll ditt Aspose.Slides-bibliotek uppdaterat för optimal prestanda.
+
+**Finns det begränsningar för hur många bilder jag kan skapa?**  
+Även om Aspose.Slides stöder ett stort antal bilder, bör du alltid beakta systemminnesbegränsningar när du arbetar med omfattande presentationer.
+
+**Hur hanterar jag licensfrågor?**  
+För tillfällig åtkomst under utvärdering, begär en tillfällig licens från Asposes webbplats. Köpalternativ finns tillgängliga för långvarig användning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

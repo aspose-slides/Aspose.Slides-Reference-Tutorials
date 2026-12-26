@@ -134,16 +134,20 @@ Pronto a provarlo? Implementa la soluzione nel tuo prossimo progetto e scopri un
 
 ## Sezione FAQ
 
-1. **Cos'è la modalità ZIP64 e perché è importante?**
-   - La modalità ZIP64 consente di salvare file di grandi dimensioni senza raggiungere limiti di dimensione, essenziale per presentazioni di dati estese.
-2. **Come faccio a sapere se la mia presentazione necessita della compressione ZIP64?**
-   - Se le dimensioni del file superano i 4 GB o se si gestiscono molti file multimediali incorporati, si può prendere in considerazione l'utilizzo di ZIP64.
-3. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, una prova gratuita consente di usufruire di tutte le funzionalità a scopo di test.
-4. **Quali sono alcuni problemi comuni quando si salvano le presentazioni in Python?**
-   - Le limitazioni relative alle dimensioni dei file e i conflitti tra le versioni delle librerie sono preoccupazioni frequenti.
-5. **Dove posso trovare altre risorse sull'uso di Aspose.Slides con Python?**
-   - Controllare il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide ed esempi completi.
+**Cos'è la modalità ZIP64 e perché è importante?**  
+La modalità ZIP64 consente di salvare file di grandi dimensioni senza raggiungere limiti di dimensione, essenziale per presentazioni di dati estese.
+
+**Come faccio a sapere se la mia presentazione necessita della compressione ZIP64?**  
+Se le dimensioni del file superano i 4 GB o se si gestiscono molti file multimediali incorporati, si può prendere in considerazione l'utilizzo di ZIP64.
+
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, una prova gratuita consente di usufruire di tutte le funzionalità a scopo di test.
+
+**Quali sono alcuni problemi comuni quando si salvano le presentazioni in Python?**  
+Le limitazioni relative alle dimensioni dei file e i conflitti tra le versioni delle librerie sono preoccupazioni frequenti.
+
+**Dove posso trovare altre risorse sull'uso di Aspose.Slides con Python?**  
+Controllare il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) per guide ed esempi completi.
 
 ## Risorse
 

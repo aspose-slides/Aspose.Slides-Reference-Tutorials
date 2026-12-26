@@ -126,16 +126,21 @@ Teraz wiesz, jak konwertować prezentacje PowerPoint do chronionych hasłem plik
 - Odkryj [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać dostęp do bardziej zaawansowanych funkcji.
 
 ## Sekcja FAQ
-1. **Czy mogę skorzystać z licencji tymczasowej, aby przetestować tę funkcję?**
-   - Tak, możesz nabyć tymczasową licencję na stronie internetowej Aspose i korzystać z funkcji bez ograniczeń.
-2. **Czy można ustawić różne hasła dla różnych części pliku PDF?**
-   - Obecnie Aspose.Slides pozwala na ustawienie jednego hasła dla całego dokumentu.
-3. **Jakie formaty plików są obsługiwane przez Aspose.Slides?**
-   - Obsługuje różne formaty, w tym PPTX i ODP.
-4. **Jak mogę efektywnie obsługiwać duże prezentacje przy użyciu tej biblioteki?**
-   - Stosuj praktyki zarządzania pamięcią i szybko pozbywaj się obiektów, aby efektywnie gospodarować zasobami.
-5. **Czy tę funkcję można zintegrować z aplikacjami internetowymi?**
-   - Tak, Aspose.Slides można używać w aplikacjach ASP.NET do przetwarzania plików prezentacji po stronie serwera.
+
+**Czy mogę skorzystać z licencji tymczasowej, aby przetestować tę funkcję?**  
+Tak, możesz nabyć tymczasową licencję na stronie internetowej Aspose i korzystać z funkcji bez ograniczeń.
+
+**Czy można ustawić różne hasła dla różnych części pliku PDF?**  
+Obecnie Aspose.Slides pozwala na ustawienie jednego hasła dla całego dokumentu.
+
+**Jakie formaty plików są obsługiwane przez Aspose.Slides?**  
+Obsługuje różne formaty, w tym PPTX i ODP.
+
+**Jak mogę efektywnie obsługiwać duże prezentacje przy użyciu tej biblioteki?**  
+Stosuj praktyki zarządzania pamięcią i szybko pozbywaj się obiektów, aby efektywnie gospodarować zasobami.
+
+**Czy tę funkcję można zintegrować z aplikacjami internetowymi?**  
+Tak, Aspose.Slides można używać w aplikacjach ASP.NET do przetwarzania plików prezentacji po stronie serwera.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)

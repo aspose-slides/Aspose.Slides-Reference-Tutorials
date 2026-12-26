@@ -160,16 +160,20 @@ Alternar linhas e colunas em gráficos usando o Aspose.Slides para .NET é uma m
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para alternar linhas e colunas em todos os gráficos de uma apresentação?**
-   - Repita cada slide, identifique os gráficos e aplique `SwitchRowColumn()` método.
-2. **Esse recurso pode lidar com grandes conjuntos de dados?**
-   - Sim, mas otimize o desempenho gerenciando a memória de forma eficaz, conforme discutido.
-3. **O que acontece se os dados do gráfico estiverem vazios?**
-   - O método será executado sem erros; no entanto, ele não afetará a visualização até que os dados sejam preenchidos.
-4. **Isso é compatível com outras estruturas .NET?**
-   - O Aspose.Slides para .NET suporta diversas versões do .NET; verifique as notas de compatibilidade na documentação.
-5. **Como posso retornar à orientação original de linha e coluna?**
-   - Reaplique o `SwitchRowColumn()` método novamente nos mesmos dados do gráfico.
+**Como faço para alternar linhas e colunas em todos os gráficos de uma apresentação?**  
+Repita cada slide, identifique os gráficos e aplique `SwitchRowColumn()` método.
+
+**Esse recurso pode lidar com grandes conjuntos de dados?**  
+Sim, mas otimize o desempenho gerenciando a memória de forma eficaz, conforme discutido.
+
+**O que acontece se os dados do gráfico estiverem vazios?**  
+O método será executado sem erros; no entanto, ele não afetará a visualização até que os dados sejam preenchidos.
+
+**Isso é compatível com outras estruturas .NET?**  
+O Aspose.Slides para .NET suporta diversas versões do .NET; verifique as notas de compatibilidade na documentação.
+
+**Como posso retornar à orientação original de linha e coluna?**  
+Reaplique o `SwitchRowColumn()` método novamente nos mesmos dados do gráfico.
 
 ## Recursos
 

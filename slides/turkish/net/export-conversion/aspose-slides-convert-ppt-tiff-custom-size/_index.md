@@ -149,20 +149,20 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bir sonraki projenizde u
 
 ## SSS Bölümü
 
-1. **TIFF dönüştürme için varsayılan sıkıştırma türü nedir?**
-   - Varsayılan ayar LZW'dir (Lempel-Ziv-Welch), kalite ve dosya boyutunu dengeler.
+**TIFF dönüştürme için varsayılan sıkıştırma türü nedir?**  
+Varsayılan ayar LZW'dir (Lempel-Ziv-Welch), kalite ve dosya boyutunu dengeler.
 
-2. **DPI ayarlarını bağımsız olarak ayarlayabilir miyim?**
-   - Evet, `DpiX` Ve `DpiY` Yatay ve dikey DPI'ı ayrı ayrı ayarlamanıza olanak tanır.
+**DPI ayarlarını bağımsız olarak ayarlayabilir miyim?**  
+Evet, `DpiX` Ve `DpiY` Yatay ve dikey DPI'ı ayrı ayrı ayarlamanıza olanak tanır.
 
-3. **TIFF çıktısına slayt notlarını nasıl ekleyebilirim?**
-   - Kullanmak `NotesCommentsLayoutingOptions` Notları her slaydın altına yerleştirmek.
+**TIFF çıktısına slayt notlarını nasıl ekleyebilirim?**  
+Kullanmak `NotesCommentsLayoutingOptions` Notları her slaydın altına yerleştirmek.
 
-4. **Çıktı TIFF dosyalarım çok büyük olursa ne olur?**
-   - Çözünürlüğü (DPI) düşürmeyi veya sıkıştırma ayarlarını değiştirmeyi düşünün.
+**Çıktı TIFF dosyalarım çok büyük olursa ne olur?**  
+Çözünürlüğü (DPI) düşürmeyi veya sıkıştırma ayarlarını değiştirmeyi düşünün.
 
-5. **Aspose.Slides for .NET'i kullanmak ücretsiz mi?**
-   - Deneme amaçlı geçici lisans mevcuttur; uzun süreli kullanım için tam lisans satın alabilirsiniz.
+**Aspose.Slides for .NET'i kullanmak ücretsiz mi?**  
+Deneme amaçlı geçici lisans mevcuttur; uzun süreli kullanım için tam lisans satın alabilirsiniz.
 
 ## Kaynaklar
 

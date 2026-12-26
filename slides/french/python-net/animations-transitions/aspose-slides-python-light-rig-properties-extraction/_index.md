@@ -150,16 +150,20 @@ Prêt à passer à l'action ? Essayez d'implémenter cette solution dans votre 
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - C'est une bibliothèque qui permet la manipulation de fichiers PowerPoint par programmation à l'aide de Python.
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez des techniques de gestion de la mémoire et traitez les diapositives par lots pour économiser les ressources.
-3. **Puis-je modifier plusieurs formes 3D à la fois ?**
-   - Oui, parcourez la collection de formes pour appliquer les modifications à chaque forme formatée en 3D.
-4. **Que faire si ma présentation ne se charge pas correctement ?**
-   - Assurez-vous que le chemin de votre fichier est correct et qu'Aspose.Slides est correctement installé.
-5. **Comment modifier les propriétés d'un équipement d'éclairage par programmation ?**
-   - Utilisez le `three_d_format` méthodes d'objet pour définir de nouvelles configurations d'éclairage selon les besoins.
+**À quoi sert Aspose.Slides pour Python ?**  
+C'est une bibliothèque qui permet la manipulation de fichiers PowerPoint par programmation à l'aide de Python.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des techniques de gestion de la mémoire et traitez les diapositives par lots pour économiser les ressources.
+
+**Puis-je modifier plusieurs formes 3D à la fois ?**  
+Oui, parcourez la collection de formes pour appliquer les modifications à chaque forme formatée en 3D.
+
+**Que faire si ma présentation ne se charge pas correctement ?**  
+Assurez-vous que le chemin de votre fichier est correct et qu'Aspose.Slides est correctement installé.
+
+**Comment modifier les propriétés d'un équipement d'éclairage par programmation ?**  
+Utilisez le `three_d_format` méthodes d'objet pour définir de nouvelles configurations d'éclairage selon les besoins.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

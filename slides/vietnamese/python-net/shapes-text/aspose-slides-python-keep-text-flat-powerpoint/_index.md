@@ -154,16 +154,21 @@ Sẵn sàng bắt đầu chưa? Hãy áp dụng những thay đổi này vào d�
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp:
-1. **Thuộc tính 'keep_text_flat' là gì?**
-   - Nó xác định xem định dạng văn bản có nên được giữ nguyên hay làm phẳng để hiển thị đơn giản hơn không.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
-3. **Tôi có thể sử dụng tính năng này khi xử lý hàng loạt slide không?**
-   - Có, bạn có thể tự động hóa các sửa đổi trên nhiều bản trình bày bằng cấu trúc vòng lặp.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Slides?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và giấy phép thương mại đầy đủ.
-5. **Làm thế nào để khắc phục sự cố khi sửa đổi khung văn bản?**
-   - Kiểm tra đường dẫn tệp, đảm bảo khởi tạo đối tượng đúng cách và xác minh sự tồn tại của hình dạng trong slide.
+
+**Thuộc tính 'keep_text_flat' là gì?**  
+Nó xác định xem định dạng văn bản có nên được giữ nguyên hay làm phẳng để hiển thị đơn giản hơn không.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
+
+**Tôi có thể sử dụng tính năng này khi xử lý hàng loạt slide không?**  
+Có, bạn có thể tự động hóa các sửa đổi trên nhiều bản trình bày bằng cấu trúc vòng lặp.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Slides?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và giấy phép thương mại đầy đủ.
+
+**Làm thế nào để khắc phục sự cố khi sửa đổi khung văn bản?**  
+Kiểm tra đường dẫn tệp, đảm bảo khởi tạo đối tượng đúng cách và xác minh sự tồn tại của hình dạng trong slide.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

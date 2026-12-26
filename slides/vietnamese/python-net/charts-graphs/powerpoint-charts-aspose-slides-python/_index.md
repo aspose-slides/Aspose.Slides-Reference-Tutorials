@@ -164,16 +164,21 @@ Bạn đã học cách khởi tạo bản trình bày PowerPoint, thêm và đ�
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để trải nghiệm trực tiếp cách tự động hóa có thể nâng cao khả năng thuyết trình của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, bạn có thể sử dụng theo giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ.
-2. **Làm thế nào để định dạng các loại biểu đồ khác nhau bằng Aspose.Slides?**
-   - Tham khảo tài liệu để biết các phương pháp cụ thể liên quan đến từng loại biểu đồ và tùy chọn định dạng của chúng.
-3. **Có thể tự động hóa các thành phần khác trong PowerPoint bằng Aspose.Slides không?**
-   - Chắc chắn rồi! Bạn có thể thao tác với hộp văn bản, hình ảnh, hình dạng và nhiều thứ khác.
-4. **Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo đường dẫn đầu ra của bạn là chính xác và có thể ghi được. Kiểm tra bất kỳ ngoại lệ nào được nêu ra trong `save()` phương pháp thực hiện.
-5. **Aspose.Slides có thể được tích hợp vào các ứng dụng web không?**
-   - Có, nó có thể được sử dụng trong các tập lệnh Python phía máy chủ để tạo hoặc sửa đổi các bài thuyết trình ngay lập tức.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, bạn có thể sử dụng theo giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ.
+
+**Làm thế nào để định dạng các loại biểu đồ khác nhau bằng Aspose.Slides?**  
+Tham khảo tài liệu để biết các phương pháp cụ thể liên quan đến từng loại biểu đồ và tùy chọn định dạng của chúng.
+
+**Có thể tự động hóa các thành phần khác trong PowerPoint bằng Aspose.Slides không?**  
+Chắc chắn rồi! Bạn có thể thao tác với hộp văn bản, hình ảnh, hình dạng và nhiều thứ khác.
+
+**Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**  
+Đảm bảo đường dẫn đầu ra của bạn là chính xác và có thể ghi được. Kiểm tra bất kỳ ngoại lệ nào được nêu ra trong `save()` phương pháp thực hiện.
+
+**Aspose.Slides có thể được tích hợp vào các ứng dụng web không?**  
+Có, nó có thể được sử dụng trong các tập lệnh Python phía máy chủ để tạo hoặc sửa đổi các bài thuyết trình ngay lập tức.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

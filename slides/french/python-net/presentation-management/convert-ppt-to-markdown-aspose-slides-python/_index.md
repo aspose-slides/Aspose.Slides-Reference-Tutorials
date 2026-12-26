@@ -157,16 +157,20 @@ Ensuite, essayez différentes présentations ou intégrez cette fonctionnalité 
 
 ## Section FAQ
 
-1. **Que faire si mon chemin de sortie n'existe pas ?**
-   - Assurez-vous que le répertoire existe avant d'exécuter le script ou modifiez le code pour créer des répertoires de manière dynamique.
-2. **Puis-je convertir des fichiers PPT au lieu de PPTX ?**
-   - Oui, Aspose.Slides prend en charge différents formats PowerPoint ; assurez-vous simplement de fournir un fichier compatible.
-3. **Comment gérer les diapositives avec des animations complexes ?**
-   - Markdown a des limitations sur les animations ; concentrez-vous sur l'exportation de contenu statique pour plus de précision.
-4. **Quelles sont les meilleures pratiques pour gérer des présentations volumineuses ?**
-   - Envisagez de diviser en segments plus petits ou d’optimiser les images des diapositives pour réduire la taille et le temps de traitement.
-5. **Existe-t-il des problèmes de compatibilité entre différentes plates-formes ?**
-   - Aspose.Slides est multiplateforme ; cependant, testez toujours votre sortie sur les environnements cibles pour garantir la cohérence.
+**Que faire si mon chemin de sortie n'existe pas ?**  
+Assurez-vous que le répertoire existe avant d'exécuter le script ou modifiez le code pour créer des répertoires de manière dynamique.
+
+**Puis-je convertir des fichiers PPT au lieu de PPTX ?**  
+Oui, Aspose.Slides prend en charge différents formats PowerPoint ; assurez-vous simplement de fournir un fichier compatible.
+
+**Comment gérer les diapositives avec des animations complexes ?**  
+Markdown a des limitations sur les animations ; concentrez-vous sur l'exportation de contenu statique pour plus de précision.
+
+**Quelles sont les meilleures pratiques pour gérer des présentations volumineuses ?**  
+Envisagez de diviser en segments plus petits ou d’optimiser les images des diapositives pour réduire la taille et le temps de traitement.
+
+**Existe-t-il des problèmes de compatibilité entre différentes plates-formes ?**  
+Aspose.Slides est multiplateforme ; cependant, testez toujours votre sortie sur les environnements cibles pour garantir la cohérence.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

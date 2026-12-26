@@ -195,12 +195,14 @@ import aspose.pydrawing as drawing
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides？**
-   - 一個強大的庫，允許以程式設計方式建立和操作 PowerPoint 簡報。
-2. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，您可以從試用許可證開始，或在購買之前評估其功能。
-3. **我還可以建立哪些其他圖表類型？**
-   - 除了圓餅圖，您還可以使用 Aspose.Slides 建立長條圖、折線圖、散佈圖等。
+**什麼是 Aspose.Slides？**  
+一個強大的庫，允許以程式設計方式建立和操作 PowerPoint 簡報。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，您可以從試用許可證開始，或在購買之前評估其功能。
+
+**我還可以建立哪些其他圖表類型？**  
+除了圓餅圖，您還可以使用 Aspose.Slides 建立長條圖、折線圖、散佈圖等。
 
 ## 關鍵字推薦
 - “Aspose.Slides for Python”

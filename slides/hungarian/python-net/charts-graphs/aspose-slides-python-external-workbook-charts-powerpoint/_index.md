@@ -167,17 +167,17 @@ Készen állsz kipróbálni ezt a megoldást? Merülj el a kódban, és kezdj el
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a fájlelérési hibákat munkafüzetek másolásakor?**
-   - Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, szükség esetén abszolút elérési utakat használjon az egyértelműség kedvéért, és ellenőrizze a könyvtár jogosultságait.
+**Hogyan oldhatom meg a fájlelérési hibákat munkafüzetek másolásakor?**  
+Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, szükség esetén abszolút elérési utakat használjon az egyértelműség kedvéért, és ellenőrizze a könyvtár jogosultságait.
 
-2. **Képes az Aspose.Slides nagy adathalmazokat kezelni diagramokban?**
-   - Igen, de a teljesítmény a rendszer erőforrásaitól függően változhat. Érdemes lehet optimalizálni az adathalmazokat az integráció előtt.
+**Képes az Aspose.Slides nagy adathalmazokat kezelni diagramokban?**  
+Igen, de a teljesítmény a rendszer erőforrásaitól függően változhat. Érdemes lehet optimalizálni az adathalmazokat az integráció előtt.
 
-3. **Lehetséges a diagramok dinamikus frissítése egy prezentáció alatt?**
-   - külső munkafüzetekhez csatolt diagramok frissíthetők a forrás Excel-fájl frissítésével és a PowerPoint újbóli megnyitásával.
+**Lehetséges a diagramok dinamikus frissítése egy prezentáció alatt?**  
+külső munkafüzetekhez csatolt diagramok frissíthetők a forrás Excel-fájl frissítésével és a PowerPoint újbóli megnyitásával.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Slides Pythonhoz való beállításakor?**
-   - Gyakori problémák közé tartoznak a telepítési hibák, a licencbeállításokkal kapcsolatos zavarok és a Pythonnal kapcsolatos verziókompatibilitási problémák.
+**Milyen gyakori problémák merülnek fel az Aspose.Slides Pythonhoz való beállításakor?**  
+Gyakori problémák közé tartoznak a telepítési hibák, a licencbeállításokkal kapcsolatos zavarok és a Pythonnal kapcsolatos verziókompatibilitási problémák.
 
-5. **Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitású hozzáféréshez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) kérni egyet, további időt biztosítva a termék képességeinek felmérésére.
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitású hozzáféréshez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) kérni egyet, további időt biztosítva a termék képességeinek felmérésére.

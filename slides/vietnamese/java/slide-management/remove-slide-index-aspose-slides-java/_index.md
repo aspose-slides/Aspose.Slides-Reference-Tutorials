@@ -114,16 +114,21 @@ Bây giờ bạn đã biết cách xóa một slide theo chỉ mục của nó t
 Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và xem nó cải thiện quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java?**
-   - Sử dụng Maven, Gradle hoặc tải xuống trực tiếp từ [trang web phát hành](https://releases.aspose.com/slides/java/).
-2. **Giấy phép tạm thời cho Aspose.Slides là gì?**
-   - Giấy phép tạm thời cho phép đánh giá mở rộng sau thời gian dùng thử miễn phí.
-3. **Tôi có thể xóa nhiều slide cùng lúc không?**
-   - Có, lặp qua các chỉ mục và sử dụng `removeAt()` cho mỗi slide bạn muốn xóa.
-4. **Điều gì xảy ra nếu tôi cố xóa một chỉ mục slide không tồn tại?**
-   - Sẽ có ngoại lệ xảy ra; hãy đảm bảo chỉ mục của bạn hợp lệ trước khi xóa.
-5. **Aspose.Slides có thể cải thiện ứng dụng Java của tôi như thế nào?**
-   - Nó cung cấp các tính năng mạnh mẽ để quản lý bài thuyết trình, cho phép tích hợp liền mạch vào quy trình làm việc kinh doanh.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Sử dụng Maven, Gradle hoặc tải xuống trực tiếp từ [trang web phát hành](https://releases.aspose.com/slides/java/).
+
+**Giấy phép tạm thời cho Aspose.Slides là gì?**  
+Giấy phép tạm thời cho phép đánh giá mở rộng sau thời gian dùng thử miễn phí.
+
+**Tôi có thể xóa nhiều slide cùng lúc không?**  
+Có, lặp qua các chỉ mục và sử dụng `removeAt()` cho mỗi slide bạn muốn xóa.
+
+**Điều gì xảy ra nếu tôi cố xóa một chỉ mục slide không tồn tại?**  
+Sẽ có ngoại lệ xảy ra; hãy đảm bảo chỉ mục của bạn hợp lệ trước khi xóa.
+
+**Aspose.Slides có thể cải thiện ứng dụng Java của tôi như thế nào?**  
+Nó cung cấp các tính năng mạnh mẽ để quản lý bài thuyết trình, cho phép tích hợp liền mạch vào quy trình làm việc kinh doanh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

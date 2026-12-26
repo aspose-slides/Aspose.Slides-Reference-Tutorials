@@ -165,20 +165,20 @@ En este tutorial, explicamos cómo convertir presentaciones de PowerPoint a form
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una biblioteca que permite a los desarrolladores crear, editar, convertir y administrar archivos de PowerPoint mediante programación.
+**¿Qué es Aspose.Slides?**  
+Una biblioteca que permite a los desarrolladores crear, editar, convertir y administrar archivos de PowerPoint mediante programación.
 
-2. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
 
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Deseche los recursos de forma adecuada utilizando bloques try-finally y optimice el uso de la memoria.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Deseche los recursos de forma adecuada utilizando bloques try-finally y optimice el uso de la memoria.
 
-4. **¿Cuáles son algunos problemas comunes al convertir PPTX a HTML5?**
-   - Las rutas mal configuradas o las opciones de diseño incorrectas pueden causar problemas. Asegúrese de que todos los ajustes estén correctamente definidos.
+**¿Cuáles son algunos problemas comunes al convertir PPTX a HTML5?**  
+Las rutas mal configuradas o las opciones de diseño incorrectas pueden causar problemas. Asegúrese de que todos los ajustes estén correctamente definidos.
 
-5. **¿Es Aspose.Slides compatible con otros frameworks de Java?**
-   - Sí, se integra bien con marcos populares como Spring y Maven para flujos de trabajo de desarrollo fluidos.
+**¿Es Aspose.Slides compatible con otros frameworks de Java?**  
+Sí, se integra bien con marcos populares como Spring y Maven para flujos de trabajo de desarrollo fluidos.
 
 ## Recursos
 

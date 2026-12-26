@@ -141,20 +141,20 @@ Siap untuk mulai mengekspor presentasi Anda seperti seorang profesional? Cobalah
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan konten saya sesuai dengan ukuran halaman PDF?**
-   - Menggunakan `slides.SlideSizeScaleType.ENSURE_FIT` saat mengatur ukuran slide.
+**Bagaimana cara memastikan konten saya sesuai dengan ukuran halaman PDF?**  
+Menggunakan `slides.SlideSizeScaleType.ENSURE_FIT` saat mengatur ukuran slide.
 
-2. **Bisakah saya mengatur ukuran halaman khusus selain A4 atau Letter?**
-   - Ya, Aspose.Slides memungkinkan dimensi khusus melalui `set_size()` dengan parameter lebar dan tinggi tertentu.
+**Bisakah saya mengatur ukuran halaman khusus selain A4 atau Letter?**  
+Ya, Aspose.Slides memungkinkan dimensi khusus melalui `set_size()` dengan parameter lebar dan tinggi tertentu.
 
-3. **Berapa resolusi yang cukup untuk ekspor PDF?**
-   - Resolusi 600 DPI (titik per inci) direkomendasikan untuk keluaran berkualitas tinggi.
+**Berapa resolusi yang cukup untuk ekspor PDF?**  
+Resolusi 600 DPI (titik per inci) direkomendasikan untuk keluaran berkualitas tinggi.
 
-4. **Bagaimana saya dapat menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk memecah file besar atau mengoptimalkan resolusi gambar sebelum mengekspor.
+**Bagaimana saya dapat menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk memecah file besar atau mengoptimalkan resolusi gambar sebelum mengekspor.
 
-5. **Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) Dan [Forum Dukungan](https://forum.aspose.com/c/slides/11).
+**Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) Dan [Forum Dukungan](https://forum.aspose.com/c/slides/11).
 
 ## Sumber daya
 

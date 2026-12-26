@@ -132,20 +132,20 @@ Gotowy na głębsze zanurzenie? Odkryj dodatkowe funkcje Aspose.Slides lub spró
 
 ## Sekcja FAQ
 
-1. **Czym jest wyrażenie regularne (regex)?**
-   - Wyrażenie regularne to sekwencja znaków definiująca wzorzec wyszukiwania, powszechnie stosowana do dopasowywania i manipulowania ciągami znaków.
+**Czym jest wyrażenie regularne (regex)?**  
+Wyrażenie regularne to sekwencja znaków definiująca wzorzec wyszukiwania, powszechnie stosowana do dopasowywania i manipulowania ciągami znaków.
 
-2. **Czy mogę wyróżniać tekst na podstawie różnych kryteriów?**
-   - Tak, zmodyfikuj wzorzec wyrażenia regularnego tak, aby odpowiadał Twoim konkretnym potrzebom w zakresie wyróżniania.
+**Czy mogę wyróżniać tekst na podstawie różnych kryteriów?**  
+Tak, zmodyfikuj wzorzec wyrażenia regularnego tak, aby odpowiadał Twoim konkretnym potrzebom w zakresie wyróżniania.
 
-3. **Jak radzić sobie z błędami w trakcie wdrażania?**
-   - Dokładnie sprawdzaj komunikaty o błędach. Często wskazują one, co poszło nie tak (np. nieprawidłowy typ kształtu lub niepoprawny wyraz regularny).
+**Jak radzić sobie z błędami w trakcie wdrażania?**  
+Dokładnie sprawdzaj komunikaty o błędach. Często wskazują one, co poszło nie tak (np. nieprawidłowy typ kształtu lub niepoprawny wyraz regularny).
 
-4. **Czy Aspose.Slides .NET jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
-   - Obsługuje szeroką gamę formatów PowerPoint, ale zawsze należy sprawdzić najnowsze informacje na temat zgodności.
+**Czy Aspose.Slides .NET jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
+Obsługuje szeroką gamę formatów PowerPoint, ale zawsze należy sprawdzić najnowsze informacje na temat zgodności.
 
-5. **Czy mogę zastosować wiele wzorów wyróżnienia na raz?**
-   - Tak, aby to osiągnąć, powtórz różne wzorce i zastosuj je sekwencyjnie.
+**Czy mogę zastosować wiele wzorów wyróżnienia na raz?**  
+Tak, aby to osiągnąć, powtórz różne wzorce i zastosuj je sekwencyjnie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

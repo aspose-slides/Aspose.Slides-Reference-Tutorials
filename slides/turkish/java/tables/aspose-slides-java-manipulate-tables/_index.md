@@ -184,16 +184,21 @@ Bu eğitimde, kaldıraçtan nasıl yararlanacağınızı öğrendiniz **Java iç
 Başlamaya hazır mısınız? Bu çözümleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve daha uzun süreli değerlendirme için geçici lisans talebinde bulunabilirsiniz.
-2. **Sunuma nasıl daha fazla slayt eklerim?**
-   - Kullanmak `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` yeni slaytlar eklemek için.
-3. **Tablo eklendikten sonra ölçüler yanlış olursa ne olur?**
-   - Sütun genişliklerini ve satır yüksekliklerini iki kez kontrol edin; gerekirse ayarlayın.
-4. **Ekleyebileceğim tablo sayısında bir sınırlama var mı?**
-   - Belirli bir sınır yoktur ancak performans sistem kaynaklarına göre değişiklik gösterebilir.
-5. **Aspose.Slides'ta istisnaları nasıl ele alırım?**
-   - Sunum düzenlemesi sırasında olası istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve daha uzun süreli değerlendirme için geçici lisans talebinde bulunabilirsiniz.
+
+**Sunuma nasıl daha fazla slayt eklerim?**  
+Kullanmak `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` yeni slaytlar eklemek için.
+
+**Tablo eklendikten sonra ölçüler yanlış olursa ne olur?**  
+Sütun genişliklerini ve satır yüksekliklerini iki kez kontrol edin; gerekirse ayarlayın.
+
+**Ekleyebileceğim tablo sayısında bir sınırlama var mı?**  
+Belirli bir sınır yoktur ancak performans sistem kaynaklarına göre değişiklik gösterebilir.
+
+**Aspose.Slides'ta istisnaları nasıl ele alırım?**  
+Sunum düzenlemesi sırasında olası istisnaları yönetmek için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 - [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

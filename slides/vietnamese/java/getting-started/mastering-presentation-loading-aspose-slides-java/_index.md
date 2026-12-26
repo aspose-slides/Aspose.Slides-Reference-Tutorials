@@ -141,20 +141,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thực hiện các bước
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và đảm bảo bạn xử lý tài nguyên kịp thời.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và đảm bảo bạn xử lý tài nguyên kịp thời.
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng vẫn đang trong chế độ dùng thử với một số hạn chế.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng vẫn đang trong chế độ dùng thử với một số hạn chế.
 
-3. **Một số lỗi thường gặp khi tải tệp PPTX là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và định dạng trình bày được Aspose.Slides hỗ trợ.
+**Một số lỗi thường gặp khi tải tệp PPTX là gì?**  
+Đảm bảo đường dẫn tệp chính xác và định dạng trình bày được Aspose.Slides hỗ trợ.
 
-4. **Làm thế nào để cập nhật lên phiên bản mới hơn của Aspose.Slides?**
-   - Thay đổi cấu hình phụ thuộc của bạn trong Maven hoặc Gradle thành số phiên bản mong muốn.
+**Làm thế nào để cập nhật lên phiên bản mới hơn của Aspose.Slides?**  
+Thay đổi cấu hình phụ thuộc của bạn trong Maven hoặc Gradle thành số phiên bản mong muốn.
 
-5. **Phải làm sao nếu ứng dụng của tôi bị sập do vấn đề bộ nhớ?**
-   - Triển khai các biện pháp quản lý tài nguyên phù hợp, chẳng hạn như loại bỏ các đối tượng và tối ưu hóa cài đặt heap Java.
+**Phải làm sao nếu ứng dụng của tôi bị sập do vấn đề bộ nhớ?**  
+Triển khai các biện pháp quản lý tài nguyên phù hợp, chẳng hạn như loại bỏ các đối tượng và tối ưu hóa cài đặt heap Java.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

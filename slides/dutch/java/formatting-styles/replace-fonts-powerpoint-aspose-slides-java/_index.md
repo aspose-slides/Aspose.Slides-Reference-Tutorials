@@ -144,16 +144,20 @@ Wij moedigen u aan om deze oplossing in uw projecten te implementeren!
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik meerdere lettertypen tegelijk vervangen?**
-   - Ja, herhaal de `replaceFont` methode voor elk paar bron- en doellettertypen.
-2. **Werkt het met alle versies van PowerPoint-bestanden?**
-   - Aspose.Slides ondersteunt een breed scala aan PowerPoint-formaten. Test uw presentaties echter altijd na wijzigingen.
-3. **Wat als het lettertype dat ik wil vervangen niet op mijn computer is geïnstalleerd?**
-   - Zorg ervoor dat zowel de bron- als de doellettertypen beschikbaar zijn in de lettertypemap van uw systeem.
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg batchverwerking en optimalisatie van de geheugentoewijzing zoals hierboven besproken in Prestatieoverwegingen.
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en voorbeelden.
+**Kan ik meerdere lettertypen tegelijk vervangen?**  
+Ja, herhaal de `replaceFont` methode voor elk paar bron- en doellettertypen.
+
+**Werkt het met alle versies van PowerPoint-bestanden?**  
+Aspose.Slides ondersteunt een breed scala aan PowerPoint-formaten. Test uw presentaties echter altijd na wijzigingen.
+
+**Wat als het lettertype dat ik wil vervangen niet op mijn computer is geïnstalleerd?**  
+Zorg ervoor dat zowel de bron- als de doellettertypen beschikbaar zijn in de lettertypemap van uw systeem.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg batchverwerking en optimalisatie van de geheugentoewijzing zoals hierboven besproken in Prestatieoverwegingen.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/slides/java/

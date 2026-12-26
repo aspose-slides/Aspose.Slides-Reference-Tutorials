@@ -94,16 +94,22 @@ Les meilleures pratiques suivantes aideront à maintenir des performances optima
 Dans ce tutoriel, nous avons expliqué comment faire pivoter les titres des axes de graphiques avec Aspose.Slides pour Java. Cette fonctionnalité peut améliorer considérablement l'impact visuel de vos présentations PowerPoint. Pour en savoir plus, consultez la section « Comment faire pivoter les titres des axes de graphiques » [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Prochaines étapes**:Expérimentez différents types et configurations de graphiques pour découvrir de nouvelles façons d’améliorer vos présentations.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque pour créer, modifier et convertir des fichiers PowerPoint dans des applications Java.
-2. **Comment faire pivoter d’autres éléments en plus des titres d’axes ?**
-   - Utilisez des méthodes de formatage de bloc de texte similaires sur différents objets de diapositive.
-3. **Cette fonctionnalité peut-elle être utilisée avec des versions plus anciennes d'Aspose.Slides ?**
-   - Dans la mesure du possible, consultez la documentation pour connaître les fonctionnalités et la compatibilité spécifiques à la version.
-4. **Que faire si mon graphique ne s’affiche pas après l’enregistrement ?**
-   - Assurez-vous que toutes les ressources sont correctement gérées et enregistrées dans les blocs try-finally.
-5. **Comment faire pivoter les titres des axes horizontaux ?**
-   - Appliquer des méthodes similaires sur le `HorizontalAxis` objet de votre thème.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque pour créer, modifier et convertir des fichiers PowerPoint dans des applications Java.
+
+**Comment faire pivoter d’autres éléments en plus des titres d’axes ?**  
+Utilisez des méthodes de formatage de bloc de texte similaires sur différents objets de diapositive.
+
+**Cette fonctionnalité peut-elle être utilisée avec des versions plus anciennes d'Aspose.Slides ?**  
+Dans la mesure du possible, consultez la documentation pour connaître les fonctionnalités et la compatibilité spécifiques à la version.
+
+**Que faire si mon graphique ne s’affiche pas après l’enregistrement ?**  
+Assurez-vous que toutes les ressources sont correctement gérées et enregistrées dans les blocs try-finally.
+
+**Comment faire pivoter les titres des axes horizontaux ?**  
+Appliquer des méthodes similaires sur le `HorizontalAxis` objet de votre thème.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)

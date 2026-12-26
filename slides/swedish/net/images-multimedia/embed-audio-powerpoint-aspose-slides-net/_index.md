@@ -147,20 +147,21 @@ Du har nu lärt dig hur du lägger till en inbäddad ljudbildruta i en PowerPoin
 För att utveckla dina färdigheter ytterligare, experimentera med andra multimediaelement eller automatisera presentationsgenerering i dina projekt. Fördjupa dig i dokumentationen från Aspose för mer avancerade funktioner.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för .NET?**
-   - Använd ett av pakethanterarkommandona som beskrivits tidigare för att lägga till det i ditt projekt.
 
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med begränsningar. En gratis provperiod eller tillfällig licens rekommenderas för alla funktioner.
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd ett av pakethanterarkommandona som beskrivits tidigare för att lägga till det i ditt projekt.
 
-3. **Vilka ljudformat stöds av Aspose.Slides?**
-   - Vanliga format som MP3 och WAV stöds vanligtvis; se dokumentationen för detaljer.
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. En gratis provperiod eller tillfällig licens rekommenderas för alla funktioner.
 
-4. **Hur felsöker jag problem med ljuduppspelning i bilder?**
-   - Säkerställ korrekta sökvägar för filer, kontrollera volyminställningar och verifiera mediekompatibilitet med PowerPoint-versioner.
+**Vilka ljudformat stöds av Aspose.Slides?**  
+Vanliga format som MP3 och WAV stöds vanligtvis; se dokumentationen för detaljer.
 
-5. **Är det möjligt att automatisera skapandet av presentationer med Aspose.Slides?**
-   - Absolut! Aspose.Slides stöder omfattande automatisering via sitt API, perfekt för batchbearbetning eller dynamisk innehållsgenerering.
+**Hur felsöker jag problem med ljuduppspelning i bilder?**  
+Säkerställ korrekta sökvägar för filer, kontrollera volyminställningar och verifiera mediekompatibilitet med PowerPoint-versioner.
+
+**Är det möjligt att automatisera skapandet av presentationer med Aspose.Slides?**  
+Absolut! Aspose.Slides stöder omfattande automatisering via sitt API, perfekt för batchbearbetning eller dynamisk innehållsgenerering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

@@ -138,16 +138,20 @@ Overweeg als volgende stap om andere functies van Aspose.Slides te verkennen of 
 
 ## FAQ-sectie
 
-1. **Hoe pas ik verschillende stijlen toe binnen één alinea?**
-   - Gebruik de `end_paragraph_portion_format` Eigenschap om specifieke opmaak in te stellen voor delen aan het einde van een alinea.
-2. **Kan ik het lettertype en de tekengrootte in Aspose.Slides wijzigen?**
-   - Ja, u kunt zowel lettertypen als -grootten aanpassen met behulp van eigenschappen zoals `font_height` En `latin_font`.
-3. **Is het mogelijk om Aspose.Slides te integreren met andere programmeertalen?**
-   - Hoewel deze tutorial zich richt op Python, is Aspose.Slides ook beschikbaar voor .NET, Java en meer.
-4. **Wat moet ik doen als ik installatiefouten tegenkom bij pip?**
-   - Zorg ervoor dat uw Python-omgeving correct is geconfigureerd en dat u netwerktoegang hebt om pakketten te downloaden.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de Aspose-forums of raadpleeg hun uitgebreide documentatie voor tips voor probleemoplossing en communityondersteuning.
+**Hoe pas ik verschillende stijlen toe binnen één alinea?**  
+Gebruik de `end_paragraph_portion_format` Eigenschap om specifieke opmaak in te stellen voor delen aan het einde van een alinea.
+
+**Kan ik het lettertype en de tekengrootte in Aspose.Slides wijzigen?**  
+Ja, u kunt zowel lettertypen als -grootten aanpassen met behulp van eigenschappen zoals `font_height` En `latin_font`.
+
+**Is het mogelijk om Aspose.Slides te integreren met andere programmeertalen?**  
+Hoewel deze tutorial zich richt op Python, is Aspose.Slides ook beschikbaar voor .NET, Java en meer.
+
+**Wat moet ik doen als ik installatiefouten tegenkom bij pip?**  
+Zorg ervoor dat uw Python-omgeving correct is geconfigureerd en dat u netwerktoegang hebt om pakketten te downloaden.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de Aspose-forums of raadpleeg hun uitgebreide documentatie voor tips voor probleemoplossing en communityondersteuning.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

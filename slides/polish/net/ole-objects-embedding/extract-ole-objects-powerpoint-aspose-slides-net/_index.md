@@ -155,20 +155,20 @@ W kolejnych krokach rozważ eksplorację większej liczby funkcji Aspose.Slides 
 
 ## Sekcja FAQ
 
-1. **Czym jest obiekt OLE w programie PowerPoint?**
-   - Obiekt OLE (Object Linking and Embedding) umożliwia osadzanie różnych typów plików, np. arkuszy programu Excel lub plików PDF, w slajdzie programu PowerPoint.
+**Czym jest obiekt OLE w programie PowerPoint?**  
+Obiekt OLE (Object Linking and Embedding) umożliwia osadzanie różnych typów plików, np. arkuszy programu Excel lub plików PDF, w slajdzie programu PowerPoint.
 
-2. **Jak zapewnić zgodność ze starszymi wersjami programu PowerPoint?**
-   - Przetestuj wyodrębnione pliki w różnych wersjach programu PowerPoint pod kątem zgodności.
+**Jak zapewnić zgodność ze starszymi wersjami programu PowerPoint?**  
+Przetestuj wyodrębnione pliki w różnych wersjach programu PowerPoint pod kątem zgodności.
 
-3. **Czy Aspose.Slides potrafi wyodrębnić inne typy plików oprócz obiektów OLE?**
-   - Tak, obsługuje różne formaty multimediów i dokumentów osadzone w prezentacjach.
+**Czy Aspose.Slides potrafi wyodrębnić inne typy plików oprócz obiektów OLE?**  
+Tak, obsługuje różne formaty multimediów i dokumentów osadzone w prezentacjach.
 
-4. **Jakie są najczęstsze błędy występujące przy wyodrębnianiu danych OLE?**
-   - Do typowych problemów należą błędy ścieżki pliku, odmowy uprawnień lub próby rzutowania kształtów innych niż OLE jako `OleObjectFrame`.
+**Jakie są najczęstsze błędy występujące przy wyodrębnianiu danych OLE?**  
+Do typowych problemów należą błędy ścieżki pliku, odmowy uprawnień lub próby rzutowania kształtów innych niż OLE jako `OleObjectFrame`.
 
-5. **Jak wydajnie obsługiwać duże pliki programu PowerPoint?**
-   - Zastanów się nad stopniowym przetwarzaniem slajdów i rozważnym zarządzaniem wykorzystaniem pamięci.
+**Jak wydajnie obsługiwać duże pliki programu PowerPoint?**  
+Zastanów się nad stopniowym przetwarzaniem slajdów i rozważnym zarządzaniem wykorzystaniem pamięci.
 
 ## Zasoby
 

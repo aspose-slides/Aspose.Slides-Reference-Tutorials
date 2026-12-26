@@ -134,20 +134,20 @@ Experimentieren Sie mit verschiedenen Schriftarten und Farben, um herauszufinden
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Eine .NET-Bibliothek, die die Bearbeitung von PowerPoint-Präsentationen ermöglicht.
+**Was ist Aspose.Slides?**  
+Eine .NET-Bibliothek, die die Bearbeitung von PowerPoint-Präsentationen ermöglicht.
 
-2. **Wie ändere ich die Textfarbe in einer Folie?**
-   - Verwenden Sie die `SolidFillColor` Eigentum innerhalb der `FillFormat` einer Portion.
+**Wie ändere ich die Textfarbe in einer Folie?**  
+Verwenden Sie die `SolidFillColor` Eigentum innerhalb der `FillFormat` einer Portion.
 
-3. **Kann ich mehrere Schriftstile gleichzeitig anwenden?**
-   - Ja, Sie können für Teile gleichzeitig die Eigenschaften Fett und Kursiv festlegen.
+**Kann ich mehrere Schriftstile gleichzeitig anwenden?**  
+Ja, Sie können für Teile gleichzeitig die Eigenschaften Fett und Kursiv festlegen.
 
-4. **Was passiert, wenn beim Speichern meiner Präsentation ein Fehler auftritt?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob Berechtigungsprobleme vorliegen.
+**Was passiert, wenn beim Speichern meiner Präsentation ein Fehler auftritt?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob Berechtigungsprobleme vorliegen.
 
-5. **Wie aktualisiere ich Aspose.Slides in meinem Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager, um Updates zu suchen und zu installieren.
+**Wie aktualisiere ich Aspose.Slides in meinem Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager, um Updates zu suchen und zu installieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

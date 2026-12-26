@@ -178,20 +178,20 @@ Prova ad applicare ciò che hai imparato a un progetto reale o crea il tuo model
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides`.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides`.
 
-2. **Posso modificare le forme senza alterarne i percorsi originali?**
-   - Sì, puoi sovrapporre nuovi percorsi mantenendo quelli originali.
+**Posso modificare le forme senza alterarne i percorsi originali?**  
+Sì, puoi sovrapporre nuovi percorsi mantenendo quelli originali.
 
-3. **Quali sono alcuni problemi comuni durante la modifica della geometria delle forme?**
-   - Assicurarsi che i percorsi siano formattati correttamente e compatibili con le dimensioni delle diapositive.
+**Quali sono alcuni problemi comuni durante la modifica della geometria delle forme?**  
+Assicurarsi che i percorsi siano formattati correttamente e compatibili con le dimensioni delle diapositive.
 
-4. **Come faccio a gestire più diapositive?**
-   - Passare attraverso `pres.slides` per applicare le modifiche a tutte le diapositive.
+**Come faccio a gestire più diapositive?**  
+Passare attraverso `pres.slides` per applicare le modifiche a tutte le diapositive.
 
-5. **Posso usare ShapeUtil per la grafica non testuale?**
-   - Assolutamente! Crea forme o diagrammi personalizzati utilizzando tecniche simili.
+**Posso usare ShapeUtil per la grafica non testuale?**  
+Assolutamente! Crea forme o diagrammi personalizzati utilizzando tecniche simili.
 
 ## Risorse
 

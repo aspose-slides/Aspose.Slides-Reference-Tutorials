@@ -126,16 +126,20 @@ Poznaj dodatkowe funkcje Aspose.Slides, takie jak edycja slajdów lub konwersja 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides`.
-2. **Czy mogę modyfikować nieruchomości bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji.
-3. **Jakie właściwości mogę modyfikować za pomocą Aspose.Slides?**
-   - Możesz modyfikować m.in. autora, tytuł, temat, komentarze i menedżera.
-4. **Czy liczba prezentacji, które mogę przetworzyć, jest ograniczona?**
-   - Nie ma ograniczeń, ale w przypadku dużych partii należy pamiętać o zasobach systemowych.
-5. **Jak rozwiązywać problemy z Aspose.Slides?**
-   - Sprawdź ścieżki, upewnij się, że licencje są ważne i skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie.
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides`.
+
+**Czy mogę modyfikować nieruchomości bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji.
+
+**Jakie właściwości mogę modyfikować za pomocą Aspose.Slides?**  
+Możesz modyfikować m.in. autora, tytuł, temat, komentarze i menedżera.
+
+**Czy liczba prezentacji, które mogę przetworzyć, jest ograniczona?**  
+Nie ma ograniczeń, ale w przypadku dużych partii należy pamiętać o zasobach systemowych.
+
+**Jak rozwiązywać problemy z Aspose.Slides?**  
+Sprawdź ścieżki, upewnij się, że licencje są ważne i skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

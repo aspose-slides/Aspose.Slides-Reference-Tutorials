@@ -114,16 +114,21 @@ Anda kini telah mempelajari cara menghapus slide berdasarkan indeksnya dalam pre
 Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana ini meningkatkan alur kerja Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Java?**
-   - Gunakan Maven, Gradle, atau unduh langsung dari [situs rilis](https://releases.aspose.com/slides/java/).
-2. **Apa lisensi sementara untuk Aspose.Slides?**
-   - Lisensi sementara memperbolehkan evaluasi lanjutan di luar masa uji coba gratis.
-3. **Bisakah saya menghapus beberapa slide sekaligus?**
-   - Ya, lakukan loop melalui indeks dan gunakan `removeAt()` untuk setiap slide yang ingin Anda hapus.
-4. **Apa yang terjadi jika saya mencoba menghapus indeks slide yang tidak ada?**
-   - Pengecualian akan terjadi; pastikan indeks Anda valid sebelum menghapus.
-5. **Bagaimana Aspose.Slides dapat meningkatkan aplikasi Java saya?**
-   - Aplikasi ini menawarkan fitur-fitur tangguh untuk manajemen presentasi, yang memungkinkan integrasi mulus ke dalam alur kerja bisnis.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Gunakan Maven, Gradle, atau unduh langsung dari [situs rilis](https://releases.aspose.com/slides/java/).
+
+**Apa lisensi sementara untuk Aspose.Slides?**  
+Lisensi sementara memperbolehkan evaluasi lanjutan di luar masa uji coba gratis.
+
+**Bisakah saya menghapus beberapa slide sekaligus?**  
+Ya, lakukan loop melalui indeks dan gunakan `removeAt()` untuk setiap slide yang ingin Anda hapus.
+
+**Apa yang terjadi jika saya mencoba menghapus indeks slide yang tidak ada?**  
+Pengecualian akan terjadi; pastikan indeks Anda valid sebelum menghapus.
+
+**Bagaimana Aspose.Slides dapat meningkatkan aplikasi Java saya?**  
+Aplikasi ini menawarkan fitur-fitur tangguh untuk manajemen presentasi, yang memungkinkan integrasi mulus ke dalam alur kerja bisnis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -158,16 +158,21 @@ presentation.save(f"{directory}/charts_set_data_labels_percentage_sign_out.pptx"
 **後續步驟：** 嘗試在實際專案中實現這些概念以鞏固您的理解。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 輕鬆下載並安裝。
-2. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用，或申請臨時許可證。
-3. **是否可以進一步自訂圖表資料標籤？**
-   - 絕對地！您可以探索庫的 API 提供的更多格式化選項。
-4. **建立圖表時有哪些常見問題？**
-   - 確保所有數據點的格式正確並連結到適當的系列。
-5. **如何將 Aspose.Slides 與其他系統整合？**
-   - 使用其全面的 API 無縫整合到您現有的 Python 專案中。
+
+**如何安裝 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 輕鬆下載並安裝。
+
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，或申請臨時許可證。
+
+**是否可以進一步自訂圖表資料標籤？**  
+絕對地！您可以探索庫的 API 提供的更多格式化選項。
+
+**建立圖表時有哪些常見問題？**  
+確保所有數據點的格式正確並連結到適當的系列。
+
+**如何將 Aspose.Slides 與其他系統整合？**  
+使用其全面的 API 無縫整合到您現有的 Python 專案中。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)

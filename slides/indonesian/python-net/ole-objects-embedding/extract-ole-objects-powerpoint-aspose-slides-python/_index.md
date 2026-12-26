@@ -120,16 +120,20 @@ Langkah selanjutnya mungkin mencakup penjelajahan fitur-fitur Aspose.Slides lain
 
 ## Bagian FAQ
 
-1. **Apa itu Objek OLE?**
-   - Objek OLE (Object Linking and Embedding) memungkinkan penyematan konten dari aplikasi lain dalam slide PowerPoint.
-2. **Bisakah saya mengekstrak beberapa objek OLE sekaligus?**
-   - Ya, ulangi bentuk dalam slide untuk mengakses dan mengekstrak data dari setiap bingkai objek OLE.
-3. **Jenis file apa yang dapat diekstraksi?**
-   - Berkas apa pun yang disematkan sebagai objek OLE, seperti lembar kerja Excel atau PDF.
-4. **Bagaimana cara memecahkan masalah kegagalan ekstraksi?**
-   - Verifikasi bahwa bentuknya memang OleObjectFrame dan pastikan jalur berkas sudah benar.
-5. **Apakah Aspose.Slides gratis untuk digunakan?**
-   - Tersedia uji coba gratis, tetapi Anda memerlukan lisensi untuk penggunaan berkelanjutan atau komersial.
+**Apa itu Objek OLE?**  
+Objek OLE (Object Linking and Embedding) memungkinkan penyematan konten dari aplikasi lain dalam slide PowerPoint.
+
+**Bisakah saya mengekstrak beberapa objek OLE sekaligus?**  
+Ya, ulangi bentuk dalam slide untuk mengakses dan mengekstrak data dari setiap bingkai objek OLE.
+
+**Jenis file apa yang dapat diekstraksi?**  
+Berkas apa pun yang disematkan sebagai objek OLE, seperti lembar kerja Excel atau PDF.
+
+**Bagaimana cara memecahkan masalah kegagalan ekstraksi?**  
+Verifikasi bahwa bentuknya memang OleObjectFrame dan pastikan jalur berkas sudah benar.
+
+**Apakah Aspose.Slides gratis untuk digunakan?**  
+Tersedia uji coba gratis, tetapi Anda memerlukan lisensi untuk penggunaan berkelanjutan atau komersial.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

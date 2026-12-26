@@ -169,16 +169,21 @@ Vous avez maintenant appris à ajouter une image vidéo à une diapositive Power
 Faites le saut et commencez à mettre en œuvre ces améliorations dans votre prochaine présentation !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour manipuler des présentations PowerPoint par programmation à l'aide de Python.
-2. **Comment gérer des fichiers vidéo volumineux avec Aspose.Slides ?**
-   - Optimisez la taille du fichier vidéo et utilisez des techniques efficaces de gestion de la mémoire.
-3. **Puis-je ajouter plusieurs vidéos à une seule diapositive ?**
-   - Oui, vous pouvez ajouter plusieurs images vidéo selon vos besoins en appelant `add_video_frame` à plusieurs reprises.
-4. **Comment gérer les licences vidéo dans les présentations ?**
-   - Assurez-vous que tout le contenu multimédia utilisé est conforme aux politiques de droits d’auteur et d’utilisation en vigueur.
-5. **Aspose.Slides peut-il être intégré dans des applications Web ?**
-   - Oui, il peut être intégré dans des backends basés sur Python pour générer des présentations à la volée.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour manipuler des présentations PowerPoint par programmation à l'aide de Python.
+
+**Comment gérer des fichiers vidéo volumineux avec Aspose.Slides ?**  
+Optimisez la taille du fichier vidéo et utilisez des techniques efficaces de gestion de la mémoire.
+
+**Puis-je ajouter plusieurs vidéos à une seule diapositive ?**  
+Oui, vous pouvez ajouter plusieurs images vidéo selon vos besoins en appelant `add_video_frame` à plusieurs reprises.
+
+**Comment gérer les licences vidéo dans les présentations ?**  
+Assurez-vous que tout le contenu multimédia utilisé est conforme aux politiques de droits d’auteur et d’utilisation en vigueur.
+
+**Aspose.Slides peut-il être intégré dans des applications Web ?**  
+Oui, il peut être intégré dans des backends basés sur Python pour générer des présentations à la volée.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

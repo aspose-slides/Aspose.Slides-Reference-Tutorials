@@ -129,16 +129,21 @@ Artık Aspose.Slides for Java kullanarak ilk slayttan slayt notlarını nasıl k
 Sonraki adımlar arasında animasyonlar eklemek veya slayt düzenlerini programatik olarak özelleştirmek gibi Aspose.Slides'ın diğer özelliklerini keşfetmek yer alıyor. İş akışınızı kolaylaştırmak için bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **"Dosya bulunamadı" hatasıyla karşılaşırsam ne olur?**
-   - Dosya yolunun doğru ve erişilebilir olduğundan emin olun.
-2. **Not içermeyen slaytlarla nasıl başa çıkabilirim?**
-   - Kontrol edin `getNotesSlideManager()` çağrılmadan önce null döndürür `removeNotesSlide()`.
-3. **Bu yöntem tüm slayt tipleri için kullanılabilir mi?**
-   - Evet, slaydın bir notlar slaydıyla ilişkilendirilmiş olması şartıyla.
-4. **Hangi Java sürümleri uyumludur?**
-   - JDK 16 Aspose tarafından öneriliyor ancak desteklenen diğer sürümler için belgelerini kontrol edin.
-5. **Bu özelliği birden fazla slayda nasıl genişletebilirim?**
-   - Tüm slaytlar arasında gezinmek için şunu kullanın: `presentation.getSlides()` ve aynı mantığı uygulayalım.
+
+**"Dosya bulunamadı" hatasıyla karşılaşırsam ne olur?**  
+Dosya yolunun doğru ve erişilebilir olduğundan emin olun.
+
+**Not içermeyen slaytlarla nasıl başa çıkabilirim?**  
+Kontrol edin `getNotesSlideManager()` çağrılmadan önce null döndürür `removeNotesSlide()`.
+
+**Bu yöntem tüm slayt tipleri için kullanılabilir mi?**  
+Evet, slaydın bir notlar slaydıyla ilişkilendirilmiş olması şartıyla.
+
+**Hangi Java sürümleri uyumludur?**  
+JDK 16 Aspose tarafından öneriliyor ancak desteklenen diğer sürümler için belgelerini kontrol edin.
+
+**Bu özelliği birden fazla slayda nasıl genişletebilirim?**  
+Tüm slaytlar arasında gezinmek için şunu kullanın: `presentation.getSlides()` ve aynı mantığı uygulayalım.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)

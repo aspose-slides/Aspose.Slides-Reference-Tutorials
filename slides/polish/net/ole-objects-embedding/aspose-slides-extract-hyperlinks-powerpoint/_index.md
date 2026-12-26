@@ -143,16 +143,20 @@ Nauczyłeś się, jak skonfigurować Aspose.Slides, wyodrębnić fałszywe i pra
 
 ## Sekcja FAQ
 
-1. **Czy mogę wyodrębnić hiperłącza ze wszystkich slajdów jednocześnie?**
-   - Tak, przejrzyj każdy slajd i zastosuj tę samą logikę wyodrębniania.
-2. **Czy można modyfikować wyodrębnione linki?**
-   - Oczywiście! Możesz zastąpić lub zaktualizować hiperłącza w razie potrzeby za pomocą metod Aspose.Slides.
-3. **Jak postępować w przypadku uszkodzonych linków?**
-   - Po ekstrakcji należy wykonać kontrole poprawności w celu zidentyfikowania i naprawienia uszkodzonych adresów URL.
-4. **Czy tę metodę można stosować w przetwarzaniu wsadowym?**
-   - Tak, zintegruj logikę ze skryptami w celu automatycznego przetwarzania wsadowego.
-5. **Jakie są najczęstsze problemy przy wyodrębnianiu hiperłączy?**
-   - Do typowych problemów zaliczają się nieprawidłowe indeksy kształtów i niedostępne pliki — należy upewnić się, że ścieżki i indeksy są poprawne.
+**Czy mogę wyodrębnić hiperłącza ze wszystkich slajdów jednocześnie?**  
+Tak, przejrzyj każdy slajd i zastosuj tę samą logikę wyodrębniania.
+
+**Czy można modyfikować wyodrębnione linki?**  
+Oczywiście! Możesz zastąpić lub zaktualizować hiperłącza w razie potrzeby za pomocą metod Aspose.Slides.
+
+**Jak postępować w przypadku uszkodzonych linków?**  
+Po ekstrakcji należy wykonać kontrole poprawności w celu zidentyfikowania i naprawienia uszkodzonych adresów URL.
+
+**Czy tę metodę można stosować w przetwarzaniu wsadowym?**  
+Tak, zintegruj logikę ze skryptami w celu automatycznego przetwarzania wsadowego.
+
+**Jakie są najczęstsze problemy przy wyodrębnianiu hiperłączy?**  
+Do typowych problemów zaliczają się nieprawidłowe indeksy kształtów i niedostępne pliki — należy upewnić się, że ścieżki i indeksy są poprawne.
 
 ## Zasoby
 

@@ -162,16 +162,20 @@ Wir möchten Sie ermutigen, diese Lösungen in Ihren Projekten zu implementieren
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides?**
-   - Es handelt sich um eine .NET-Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, es steht eine kostenlose Testversion zur Verfügung, mit der Sie die Funktionen testen können, bevor Sie eine Lizenz erwerben.
-3. **Ist es möglich, Fußzeilen nur auf einzelnen Folien zu aktualisieren?**
-   - Ja, indem Sie auf jede Folie einzeln zugreifen über die `Slide` Objekt und Festlegen des Fußtextes mithilfe `HeaderFooterManager`.
-4. **Wie wende ich für verschiedene Abschnitte meiner Präsentation unterschiedliche Überschriften an?**
-   - Erstellen Sie für jeden Abschnitt eigene Masterfolien und passen Sie deren Kopfzeileneinstellungen an.
-5. **Kann Aspose.Slides andere PowerPoint-Elemente wie Animationen verarbeiten?**
-   - Ja, Aspose.Slides bietet umfassende Unterstützung für die Verwaltung von Präsentationen, einschließlich Animationen und Multimedia-Inhalten.
+**Was ist Aspose.Slides?**  
+Es handelt sich um eine .NET-Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, es steht eine kostenlose Testversion zur Verfügung, mit der Sie die Funktionen testen können, bevor Sie eine Lizenz erwerben.
+
+**Ist es möglich, Fußzeilen nur auf einzelnen Folien zu aktualisieren?**  
+Ja, indem Sie auf jede Folie einzeln zugreifen über die `Slide` Objekt und Festlegen des Fußtextes mithilfe `HeaderFooterManager`.
+
+**Wie wende ich für verschiedene Abschnitte meiner Präsentation unterschiedliche Überschriften an?**  
+Erstellen Sie für jeden Abschnitt eigene Masterfolien und passen Sie deren Kopfzeileneinstellungen an.
+
+**Kann Aspose.Slides andere PowerPoint-Elemente wie Animationen verarbeiten?**  
+Ja, Aspose.Slides bietet umfassende Unterstützung für die Verwaltung von Präsentationen, einschließlich Animationen und Multimedia-Inhalten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

@@ -133,16 +133,21 @@ Az Aspose.Slides for .NET segítségével betűről betűre animált szöveg jel
 **Cselekvésre ösztönzés**Próbáld ki ezeket az animációkat még ma, és nézd meg, milyen különbséget tudnak elérni!
 
 ## GYIK szekció
-1. **Szavakkal animálhatom a szöveget betűk helyett?**
-   - Igen, használhatod `AnimateTextType.ByWord` szóról szóra történő animációhoz.
-2. **Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides?**
-   - .NET Framework 4.6.1-es vagy újabb verziót, valamint kompatibilis IDE-t igényel.
-3. **Hogyan oldhatom meg az animációs problémákat?**
-   - Ellenőrizd az API dokumentációját, győződj meg a helyes paraméterekről, és tekintsd át a hibanaplókat.
-4. **Van-e elérhető támogatás, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
-5. **Működhet az Aspose.Slides más .NET könyvtárakkal?**
-   - Igen, jól integrálható különféle .NET komponensekkel és könyvtárakkal.
+
+**Szavakkal animálhatom a szöveget betűk helyett?**  
+Igen, használhatod `AnimateTextType.ByWord` szóról szóra történő animációhoz.
+
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Slides?**  
+.NET Framework 4.6.1-es vagy újabb verziót, valamint kompatibilis IDE-t igényel.
+
+**Hogyan oldhatom meg az animációs problémákat?**  
+Ellenőrizd az API dokumentációját, győződj meg a helyes paraméterekről, és tekintsd át a hibanaplókat.
+
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+
+**Működhet az Aspose.Slides más .NET könyvtárakkal?**  
+Igen, jól integrálható különféle .NET komponensekkel és könyvtárakkal.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

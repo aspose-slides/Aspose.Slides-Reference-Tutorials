@@ -145,15 +145,20 @@ for (int i = 0; i < sld.getShapes().size(); i++) {
 現在，您已經掌握了使用 Aspose.Slides Java 初始化簡報、新增各種形狀和設定替代文字。這些技能對於以程式設計方式建立可存取且具有視覺吸引力的 PowerPoint 檔案非常有價值。為了進一步探索您的旅程，請探索 Aspose.Slides 的更多功能，並考慮將其與其他系統整合以獲得全面的解決方案。
 
 ## 常見問題部分
-1. **Aspose.Slides for Java 的最新版本是什麼？**
+
+**Aspose.Slides for Java 的最新版本是什麼？**  
 截至本教學的最新版本為 25.4。
-2. **如何為 Aspose.Slides 設定臨時許可證？**
+
+**如何為 Aspose.Slides 設定臨時許可證？**  
 訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 申請一個。
-3. **我可以在 Aspose.Slides 中新增自訂形狀嗎？**
+
+**我可以在 Aspose.Slides 中新增自訂形狀嗎？**  
 是的，你可以使用 `ShapeType` 或定義您自己的基於路徑的形狀。
-4. **為什麼設定替代文字很重要？**
+
+**為什麼設定替代文字很重要？**  
 它透過使螢幕閱讀器能夠描述視覺元素來提高可訪問性。
-5. **在哪裡可以找到更多有關 Aspose.Slides for Java 的資源？**
+
+**在哪裡可以找到更多有關 Aspose.Slides for Java 的資源？**  
 檢查 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以及提供詳細指南和社群支援的論壇。
 
 ## 資源

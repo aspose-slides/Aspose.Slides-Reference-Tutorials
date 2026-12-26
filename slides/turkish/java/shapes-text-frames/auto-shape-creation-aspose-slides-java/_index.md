@@ -162,20 +162,20 @@ Artık Aspose.Slides kullanarak Java'da Otomatik Şekiller oluşturmayı ve biç
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya tüm özellikleri değerlendirmek için geçici bir lisans talep edebilirsiniz.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya tüm özellikleri değerlendirmek için geçici bir lisans talep edebilirsiniz.
 
-2. **Otomatik Şekil içindeki metni nasıl biçimlendiririm?**
-   - Kullanmak `IPortion` nesneleri ve özelliklerini yapılandırın `FillFormat`, `Color`, vesaire.
+**Otomatik Şekil içindeki metni nasıl biçimlendiririm?**  
+Kullanmak `IPortion` nesneleri ve özelliklerini yapılandırın `FillFormat`, `Color`, vesaire.
 
-3. **Bir sunumdaki tüm slaytlara erişmek mümkün müdür?**
-   - Kesinlikle kullanın `getSlides()` Her slaytta yineleme yapmak için bir yöntem.
+**Bir sunumdaki tüm slaytlara erişmek mümkün müdür?**  
+Kesinlikle kullanın `getSlides()` Her slaytta yineleme yapmak için bir yöntem.
 
-4. **Desteklenen metin otomatik sığdırma türleri nelerdir?**
-   - Seçenekler şunları içerir: `Shape`, `Text` (yazı tipi boyutunu ayarlar) ve `None`.
+**Desteklenen metin otomatik sığdırma türleri nelerdir?**  
+Seçenekler şunları içerir: `Shape`, `Text` (yazı tipi boyutunu ayarlar) ve `None`.
 
-5. **Aspose.Slides'ı diğer uygulamalarla nasıl entegre edebilirim?**
-   - Veritabanlarına, web servislerine veya dosya sistemlerine bağlanmak için Aspose'un Java API uyumluluğunu kullanın.
+**Aspose.Slides'ı diğer uygulamalarla nasıl entegre edebilirim?**  
+Veritabanlarına, web servislerine veya dosya sistemlerine bağlanmak için Aspose'un Java API uyumluluğunu kullanın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

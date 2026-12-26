@@ -173,16 +173,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zmieniać rozmia
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - Jest to biblioteka umożliwiająca programowe tworzenie, edycję i konwersję prezentacji PowerPoint.
-2. **Jak uzyskać licencję Aspose.Slides?**
-   - Zacznij od bezpłatnego okresu próbnego lub kup tymczasową/pełną licencję na stronie zakupu.
-3. **Czy mogę zmienić rozmiar slajdów do formatu innego niż A4?**
-   - Tak, dostosuj `SlideSizeType` parametr dla różnych rozmiarów papieru.
-4. **Co zrobić, jeśli rozmiar mojej prezentacji nie zmienia się prawidłowo?**
-   - Upewnij się, że wymiary są dokładnie obliczone i skalowanie jest ustawione na „nie skaluj” treści.
-5. **Gdzie mogę znaleźć dodatkowe materiały dotyczące Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) lub na ich forach wsparcia, aby uzyskać więcej informacji i pomoc.
+**Do czego służy Aspose.Slides for Python?**  
+Jest to biblioteka umożliwiająca programowe tworzenie, edycję i konwersję prezentacji PowerPoint.
+
+**Jak uzyskać licencję Aspose.Slides?**  
+Zacznij od bezpłatnego okresu próbnego lub kup tymczasową/pełną licencję na stronie zakupu.
+
+**Czy mogę zmienić rozmiar slajdów do formatu innego niż A4?**  
+Tak, dostosuj `SlideSizeType` parametr dla różnych rozmiarów papieru.
+
+**Co zrobić, jeśli rozmiar mojej prezentacji nie zmienia się prawidłowo?**  
+Upewnij się, że wymiary są dokładnie obliczone i skalowanie jest ustawione na „nie skaluj” treści.
+
+**Gdzie mogę znaleźć dodatkowe materiały dotyczące Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) lub na ich forach wsparcia, aby uzyskać więcej informacji i pomoc.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)

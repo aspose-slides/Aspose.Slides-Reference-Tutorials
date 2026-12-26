@@ -91,16 +91,22 @@ Bây giờ bạn đã biết cách thêm các đường dẫn vẽ theo chiều 
 **Các bước tiếp theo:**
 - Thực hiện các bước này và quan sát sự cải thiện trong thiết kế bài thuyết trình của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Nó cho phép thao tác theo chương trình các bài thuyết trình PowerPoint, bao gồm thêm hướng dẫn vẽ và sửa đổi hộp văn bản.
-2. **Tôi có thể bắt đầu sử dụng Aspose.Slides như thế nào?**
-   - Cài đặt bằng pip và làm theo hướng dẫn thiết lập trong hướng dẫn này.
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu với bản dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ vào các tính năng.
-4. **Có bất kỳ hạn chế nào đối với hướng dẫn vẽ không?**
-   - Cần phải tính toán chính xác các vị trí và độ lệch.
-5. **Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**
-   - Đảm bảo đường dẫn tệp chính xác, có thể truy cập được và không có ứng dụng nào khác sử dụng các tệp đó.
+
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Nó cho phép thao tác theo chương trình các bài thuyết trình PowerPoint, bao gồm thêm hướng dẫn vẽ và sửa đổi hộp văn bản.
+
+**Tôi có thể bắt đầu sử dụng Aspose.Slides như thế nào?**  
+Cài đặt bằng pip và làm theo hướng dẫn thiết lập trong hướng dẫn này.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu với bản dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ vào các tính năng.
+
+**Có bất kỳ hạn chế nào đối với hướng dẫn vẽ không?**  
+Cần phải tính toán chính xác các vị trí và độ lệch.
+
+**Tôi phải làm sao nếu gặp lỗi khi lưu bài thuyết trình?**  
+Đảm bảo đường dẫn tệp chính xác, có thể truy cập được và không có ứng dụng nào khác sử dụng các tệp đó.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)

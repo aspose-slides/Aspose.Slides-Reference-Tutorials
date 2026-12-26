@@ -138,20 +138,20 @@ Bạn đã học cách thêm và định cấu hình các cột động trong v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng NuGet hoặc Trình quản lý gói như mô tả trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng NuGet hoặc Trình quản lý gói như mô tả trong phần thiết lập.
 
-2. **Tôi có thể thêm nhiều hơn ba cột văn bản không?**
-   - Vâng, điều chỉnh `format.ColumnCount` theo số cột bạn mong muốn.
+**Tôi có thể thêm nhiều hơn ba cột văn bản không?**  
+Vâng, điều chỉnh `format.ColumnCount` theo số cột bạn mong muốn.
 
-3. **Phải làm sao nếu văn bản của tôi tràn ra ngoài một cột?**
-   - Hãy cân nhắc việc điều chỉnh kích thước văn bản hoặc kích thước vùng chứa.
+**Phải làm sao nếu văn bản của tôi tràn ra ngoài một cột?**  
+Hãy cân nhắc việc điều chỉnh kích thước văn bản hoặc kích thước vùng chứa.
 
-4. **Có thể thay đổi khoảng cách cột một cách linh hoạt không?**
-   - Hoàn toàn, sửa đổi `format.ColumnSpacing` tùy theo nhu cầu bố trí khác nhau.
+**Có thể thay đổi khoảng cách cột một cách linh hoạt không?**  
+Hoàn toàn, sửa đổi `format.ColumnSpacing` tùy theo nhu cầu bố trí khác nhau.
 
-5. **Aspose.Slides có thể được sử dụng trong các dự án thương mại không?**
-   - Có, sau khi có được giấy phép hợp lệ từ Aspose.
+**Aspose.Slides có thể được sử dụng trong các dự án thương mại không?**  
+Có, sau khi có được giấy phép hợp lệ từ Aspose.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

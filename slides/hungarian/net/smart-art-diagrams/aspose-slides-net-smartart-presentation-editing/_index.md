@@ -148,16 +148,21 @@ Megtanultad, hogyan kezelheted a SmartArt elemeket PowerPoint-bemutatókban az A
 **Következő lépések:** Fedezze fel az Aspose.Slides for .NET további funkcióit a részletes dokumentációjukban a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## GYIK szekció
-1. **Licenc nélkül is módosíthatom a SmartArt-ábrázolásokat a prezentációkban?**
-   - A könyvtárat korlátozásokkal használhatja egy ingyenes próbalicenc segítségével.
-2. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Optimalizálj úgy, hogy egyszerre a prezentációd kisebb részein dolgozol, és a felesleges tárgyakat eldobod.
-3. **Az Aspose.Slides kompatibilis az összes PowerPoint formátummal?**
-   - Igen, támogatja a legnépszerűbb formátumokat, mint például a PPTX, PPTM stb.
-4. **A SmartArt-on kívül más alakzatokat is tudok manipulálni?**
-   - Abszolút! Az Aspose.Slides lehetővé teszi a különféle alakzatok manipulálását.
-5. **Mit tegyek, ha hibákat tapasztalok a csomópont eltávolítása során?**
-   - Mielőtt megpróbálná eltávolítani a gyermekcsomópontokat, ellenőrizze azok létezését és számát.
+
+**Licenc nélkül is módosíthatom a SmartArt-ábrázolásokat a prezentációkban?**  
+A könyvtárat korlátozásokkal használhatja egy ingyenes próbalicenc segítségével.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálj úgy, hogy egyszerre a prezentációd kisebb részein dolgozol, és a felesleges tárgyakat eldobod.
+
+**Az Aspose.Slides kompatibilis az összes PowerPoint formátummal?**  
+Igen, támogatja a legnépszerűbb formátumokat, mint például a PPTX, PPTM stb.
+
+**A SmartArt-on kívül más alakzatokat is tudok manipulálni?**  
+Abszolút! Az Aspose.Slides lehetővé teszi a különféle alakzatok manipulálását.
+
+**Mit tegyek, ha hibákat tapasztalok a csomópont eltávolítása során?**  
+Mielőtt megpróbálná eltávolítani a gyermekcsomópontokat, ellenőrizze azok létezését és számát.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

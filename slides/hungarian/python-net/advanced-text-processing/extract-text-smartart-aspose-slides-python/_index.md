@@ -125,19 +125,19 @@ Most már elsajátítottad a szöveg kinyerését a SmartArt-csomópontokból Po
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+**Mi az Aspose.Slides Pythonhoz?**  
+Hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használat `pip install aspose.slides` a csomag letöltéséhez és telepítéséhez.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használat `pip install aspose.slides` a csomag letöltéséhez és telepítéséhez.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, bizonyos korlátozásokkal, ingyenes próbaverzió vagy ideiglenes licenc használatával a teljes hozzáférés érdekében.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, bizonyos korlátozásokkal, ingyenes próbaverzió vagy ideiglenes licenc használatával a teljes hozzáférés érdekében.
 
-4. **Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**
-   - Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és az objektumok gyors bezárásával.
+**Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**  
+Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és az objektumok gyors bezárásával.
 
-5. **Hol találok további forrásokat az Aspose.Slides-on?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Slides-on?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és példákért.
 
 Indulj el az utazásodra még ma az Aspose.Slides Pythonhoz készült verziójával, és alakítsd át a PowerPoint-prezentációk programozott kezelését!

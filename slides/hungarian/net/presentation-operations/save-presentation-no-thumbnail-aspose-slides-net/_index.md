@@ -124,20 +124,20 @@ A következő lépések közé tartozik az Aspose.Slides további funkcióinak f
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez .NET használatával.
+**Mi az Aspose.Slides?**  
+Egy könyvtár PowerPoint-bemutatók programozott kezeléséhez .NET használatával.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használd a fejlesztői környezeted csomagkezelőjében található telepítési parancsokat.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használd a fejlesztői környezeted csomagkezelőjében található telepítési parancsokat.
 
-3. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elérhető egy próbaverzió az alapvető funkciók teszteléséhez.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elérhető egy próbaverzió az alapvető funkciók teszteléséhez.
 
-4. **Ez a módszer hatással van más prezentációs funkciókra?**
-   - Nem, ez csak a mentések során generált miniatűröket befolyásolja.
+**Ez a módszer hatással van más prezentációs funkciókra?**  
+Nem, ez csak a mentések során generált miniatűröket befolyásolja.
 
-5. **Mi van, ha a prezentációim egyéni miniatűrökkel rendelkeznek?**
-   - Ez a beállítás megőrzi a meglévő bélyegképeket azáltal, hogy nem írja felül őket.
+**Mi van, ha a prezentációim egyéni miniatűrökkel rendelkeznek?**  
+Ez a beállítás megőrzi a meglévő bélyegképeket azáltal, hogy nem írja felül őket.
 
 ## Erőforrás
 

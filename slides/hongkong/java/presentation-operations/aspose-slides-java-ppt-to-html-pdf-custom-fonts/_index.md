@@ -125,16 +125,21 @@ pres.save(outPath + "Presentation-out-ArialBlack.pdf", SaveFormat.Pdf, pdfOpts);
 嘗試在您的專案中實現這些轉換或探索 Aspose.Slides 庫中的更多進階功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個強大的庫，用於使用 Java 以程式設計方式管理和轉換 PowerPoint 簡報。
-2. **我可以在轉換過程中動態更改字體嗎？**
-   - 是的，透過設定不同的預設常規字體，如教程中所示。
-3. **Aspose.Slides 是否與所有版本的 Java 相容？**
-   - 它支援多個 JDK 版本，但 25.4 版本至少需要 JDK 16。
-4. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 的支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-5. **如何有效率地處理大型簡報？**
-   - 考慮優化您的 Java 環境並利用 Aspose.Slides 的記憶體管理功能。
+
+**什麼是 Aspose.Slides？**  
+一個強大的庫，用於使用 Java 以程式設計方式管理和轉換 PowerPoint 簡報。
+
+**我可以在轉換過程中動態更改字體嗎？**  
+是的，透過設定不同的預設常規字體，如教程中所示。
+
+**Aspose.Slides 是否與所有版本的 Java 相容？**  
+它支援多個 JDK 版本，但 25.4 版本至少需要 JDK 16。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 的支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+
+**如何有效率地處理大型簡報？**  
+考慮優化您的 Java 環境並利用 Aspose.Slides 的記憶體管理功能。
 
 ## 資源
 - **文件:** 探索官方指南 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).

@@ -140,16 +140,21 @@ Vous maîtrisez désormais la modification de texte sur un nœud SmartArt avec A
 Prochaines étapes ? Explorez les autres fonctionnalités d'Aspose.Slides ou envisagez de l'intégrer à vos applications existantes.
 
 ## Section FAQ
-1. **Puis-je modifier le texte de plusieurs nœuds SmartArt à la fois ?**
-   - Oui, itérer sur `smart.Nodes` pour modifier chaque nœud selon les besoins.
-2. **Quelles sont les mises en page SmartArt prises en charge ?**
-   - Aspose.Slides prend en charge une variété de mises en page SmartArt telles que BasicCycle, List, etc.
-3. **Comment gérer les erreurs lors de la modification des nœuds ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
-4. **Puis-je utiliser cette fonctionnalité avec des versions de PowerPoint autres que la dernière ?**
-   - Oui, Aspose.Slides est compatible avec différents formats de fichiers PowerPoint.
-5. **Que faire si ma présentation comporte plusieurs diapositives ?**
-   - Accédez à chaque diapositive en utilisant `presentation.Slides[index]` pour modifier les nœuds SmartArt en conséquence.
+
+**Puis-je modifier le texte de plusieurs nœuds SmartArt à la fois ?**  
+Oui, itérer sur `smart.Nodes` pour modifier chaque nœud selon les besoins.
+
+**Quelles sont les mises en page SmartArt prises en charge ?**  
+Aspose.Slides prend en charge une variété de mises en page SmartArt telles que BasicCycle, List, etc.
+
+**Comment gérer les erreurs lors de la modification des nœuds ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
+
+**Puis-je utiliser cette fonctionnalité avec des versions de PowerPoint autres que la dernière ?**  
+Oui, Aspose.Slides est compatible avec différents formats de fichiers PowerPoint.
+
+**Que faire si ma présentation comporte plusieurs diapositives ?**  
+Accédez à chaque diapositive en utilisant `presentation.Slides[index]` pour modifier les nœuds SmartArt en conséquence.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -131,16 +131,21 @@ Seguindo este tutorial, você aprendeu a automatizar o processo de verificação
 Pronto para colocar essas habilidades em prática? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Slides na minha máquina?**
-   Você pode adicioná-lo via Maven ou Gradle, ou baixar a biblioteca diretamente da página de lançamento.
-2. **O que é uma caixa de texto em termos do PowerPoint?**
-   Uma caixa de texto é uma AutoForma que contém conteúdo textual dentro de um slide.
-3. **Posso usar isso com apresentações que não sejam arquivos PPTX?**
-   Sim, o Aspose.Slides suporta vários formatos de apresentação, incluindo PPT e ODP.
-4. **Como lidar com exceções ao carregar apresentações?**
-   Use blocos try-catch para gerenciar erros de arquivo não encontrado ou relacionados a formato de forma eficaz.
-5. **Quais são alguns casos de uso para essa funcionalidade?**
-   Automatizar a geração de relatórios, extração de dados de slides, validação de apresentações e integração de CRM são apenas alguns exemplos.
+
+**Como instalo o Aspose.Slides na minha máquina?**  
+Você pode adicioná-lo via Maven ou Gradle, ou baixar a biblioteca diretamente da página de lançamento.
+
+**O que é uma caixa de texto em termos do PowerPoint?**  
+Uma caixa de texto é uma AutoForma que contém conteúdo textual dentro de um slide.
+
+**Posso usar isso com apresentações que não sejam arquivos PPTX?**  
+Sim, o Aspose.Slides suporta vários formatos de apresentação, incluindo PPT e ODP.
+
+**Como lidar com exceções ao carregar apresentações?**  
+Use blocos try-catch para gerenciar erros de arquivo não encontrado ou relacionados a formato de forma eficaz.
+
+**Quais são alguns casos de uso para essa funcionalidade?**  
+Automatizar a geração de relatórios, extração de dados de slides, validação de apresentações e integração de CRM são apenas alguns exemplos.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

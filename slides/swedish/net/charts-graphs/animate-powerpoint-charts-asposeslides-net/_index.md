@@ -141,16 +141,22 @@ Att animera diagram i PowerPoint-presentationer med Aspose.Slides för .NET kan 
 ### Uppmaning till handling
 Redo att ta dina PowerPoint-presentationer till nästa nivå? Implementera dessa tekniker i ditt nästa projekt och se hur animationer kan förvandla dina diagram!
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Slides för .NET?**
-   - Installera med NuGet enligt beskrivningen ovan och hämta en licens från deras webbplats.
-2. **Kan jag animera alla typer av diagram i PowerPoint med hjälp av Aspose.Slides?**
-   - Ja, Aspose.Slides stöder olika diagramtyper för animering.
-3. **Vad händer om min presentation har flera diagram på en bild?**
-   - Få åtkomst till dem genom att iterera över `shapes` insamling och kontroll av deras typ.
-4. **Hur kan jag anpassa animationer ytterligare?**
-   - Utforska Aspose.Slides-dokumentationen för att upptäcka ytterligare effekter och anpassningsalternativ.
-5. **Är Aspose.Slides för .NET kompatibelt med alla versioner av PowerPoint?**
-   - Den stöder de senaste versionerna, men kontrollera [officiell dokumentation](https://reference.aspose.com/slides/net/) för specifika detaljer.
+
+**Hur kommer jag igång med Aspose.Slides för .NET?**  
+Installera med NuGet enligt beskrivningen ovan och hämta en licens från deras webbplats.
+
+**Kan jag animera alla typer av diagram i PowerPoint med hjälp av Aspose.Slides?**  
+Ja, Aspose.Slides stöder olika diagramtyper för animering.
+
+**Vad händer om min presentation har flera diagram på en bild?**  
+Få åtkomst till dem genom att iterera över `shapes` insamling och kontroll av deras typ.
+
+**Hur kan jag anpassa animationer ytterligare?**  
+Utforska Aspose.Slides-dokumentationen för att upptäcka ytterligare effekter och anpassningsalternativ.
+
+**Är Aspose.Slides för .NET kompatibelt med alla versioner av PowerPoint?**  
+Den stöder de senaste versionerna, men kontrollera [officiell dokumentation](https://reference.aspose.com/slides/net/) för specifika detaljer.
+
 ## Resurser
 - **Dokumentation**Utforska alla funktioner på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 - **Ladda ner Aspose.Slides**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/net/).

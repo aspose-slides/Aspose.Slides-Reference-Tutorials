@@ -137,20 +137,20 @@ Ready to dive deeper? Explore additional features of Aspose.Slides or try implem
 
 ## FAQ Section
 
-1. **What is a regular expression (regex)?**
-   - A regex is a sequence of characters defining a search pattern, widely used for string matching and manipulation.
+**What is a regular expression (regex)?**  
+A regex is a sequence of characters defining a search pattern, widely used for string matching and manipulation.
 
-2. **Can I highlight text based on different criteria?**
-   - Yes, modify the regex pattern to match your specific highlighting needs.
+**Can I highlight text based on different criteria?**  
+Yes, modify the regex pattern to match your specific highlighting needs.
 
-3. **How do I handle errors during implementation?**
-   - Check error messages carefully; they often indicate what went wrong (e.g., invalid shape type or incorrect regex).
+**How do I handle errors during implementation?**  
+Check error messages carefully; they often indicate what went wrong (e.g., invalid shape type or incorrect regex).
 
-4. **Is Aspose.Slides .NET compatible with all versions of PowerPoint?**
-   - It supports a wide range of PowerPoint formats, but always check the latest compatibility details.
+**Is Aspose.Slides .NET compatible with all versions of PowerPoint?**  
+It supports a wide range of PowerPoint formats, but always check the latest compatibility details.
 
-5. **Can I apply multiple highlight patterns in one go?**
-   - Yes, iterate through different patterns and apply them sequentially to achieve this.
+**Can I apply multiple highlight patterns in one go?**  
+Yes, iterate through different patterns and apply them sequentially to achieve this.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

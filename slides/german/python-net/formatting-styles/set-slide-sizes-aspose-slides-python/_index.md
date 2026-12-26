@@ -118,16 +118,21 @@ Dieses Tutorial behandelte das Festlegen der Foliengröße in PowerPoint mit Asp
 **Nächste Schritte**: Experimentieren Sie in Ihren Projekten mit verschiedenen Foliengrößen und integrieren Sie diese Funktionalität in größere Automatisierungs-Workflows.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides`.
-2. **Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**
-   - Sie können eine Volllizenz erwerben oder eine temporäre Lizenz zu Evaluierungszwecken erhalten.
-3. **Kann ich mit Aspose.Slides andere Foliengrößen als A4 einstellen?**
-   - Ja, Sie können benutzerdefinierte Abmessungen angeben mit `set_size(width, height)` Verfahren.
-4. **Was passiert, wenn mein Inhalt nach der Größenänderung der Folie nicht mehr passt?**
-   - Verwenden `slides.SlideSizeScaleType.ENSURE_FIT` um Inhalte ohne Verzerrung anzupassen.
-5. **Ist Aspose.Slides mit allen PowerPoint-Versionen kompatibel?**
-   - Ja, es unterstützt eine Vielzahl von PowerPoint-Formaten, einschließlich PPT und PPTX.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides`.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Slides?**  
+Sie können eine Volllizenz erwerben oder eine temporäre Lizenz zu Evaluierungszwecken erhalten.
+
+**Kann ich mit Aspose.Slides andere Foliengrößen als A4 einstellen?**  
+Ja, Sie können benutzerdefinierte Abmessungen angeben mit `set_size(width, height)` Verfahren.
+
+**Was passiert, wenn mein Inhalt nach der Größenänderung der Folie nicht mehr passt?**  
+Verwenden `slides.SlideSizeScaleType.ENSURE_FIT` um Inhalte ohne Verzerrung anzupassen.
+
+**Ist Aspose.Slides mit allen PowerPoint-Versionen kompatibel?**  
+Ja, es unterstützt eine Vielzahl von PowerPoint-Formaten, einschließlich PPT und PPTX.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

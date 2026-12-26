@@ -148,16 +148,20 @@ Sẵn sàng để tiến xa hơn? Hãy thử triển khai giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể truy cập vào các thuộc tính tùy chỉnh không?**
-   - Đúng, `IDocumentProperties` cũng hỗ trợ việc truy xuất và thiết lập các thuộc tính tùy chỉnh.
-2. **Nếu tệp trình bày của tôi bị mã hóa thì sao?**
-   - Bạn sẽ cần cung cấp mật khẩu khi tải bản trình bày bằng `Presentation.load(...)` với khả năng quá tải chấp nhận mật khẩu.
-3. **Có hỗ trợ các định dạng Microsoft Office khác không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX và ODP.
-4. **Làm thế nào để xử lý các ngoại lệ trong hoạt động Aspose.Slides?**
-   - Sử dụng các khối try-catch để quản lý tiềm năng `IOException` hoặc các ngoại lệ Aspose tùy chỉnh.
-5. **Tôi có thể sử dụng Aspose.Slides trên nền tảng đám mây không?**
-   - Có, hãy cân nhắc sử dụng [API đám mây Aspose](https://products.aspose.cloud/slides/family/) cho các ứng dụng dựa trên đám mây.
+**Tôi có thể truy cập vào các thuộc tính tùy chỉnh không?**  
+Đúng, `IDocumentProperties` cũng hỗ trợ việc truy xuất và thiết lập các thuộc tính tùy chỉnh.
+
+**Nếu tệp trình bày của tôi bị mã hóa thì sao?**  
+Bạn sẽ cần cung cấp mật khẩu khi tải bản trình bày bằng `Presentation.load(...)` với khả năng quá tải chấp nhận mật khẩu.
+
+**Có hỗ trợ các định dạng Microsoft Office khác không?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX và ODP.
+
+**Làm thế nào để xử lý các ngoại lệ trong hoạt động Aspose.Slides?**  
+Sử dụng các khối try-catch để quản lý tiềm năng `IOException` hoặc các ngoại lệ Aspose tùy chỉnh.
+
+**Tôi có thể sử dụng Aspose.Slides trên nền tảng đám mây không?**  
+Có, hãy cân nhắc sử dụng [API đám mây Aspose](https://products.aspose.cloud/slides/family/) cho các ứng dụng dựa trên đám mây.
 
 ## Tài nguyên
 

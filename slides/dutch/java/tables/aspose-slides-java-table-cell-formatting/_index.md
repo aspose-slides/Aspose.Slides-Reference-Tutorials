@@ -206,5 +206,5 @@ Klaar om deze technieken in de praktijk te brengen? Begin met het toepassen erva
 
 ## FAQ-sectie
 
-1. **Hoe wijzig ik de lettergrootte voor alle tekst in een tabelcel?**
-   - Gebruik `PortionFormat.setFontHeight()` om de gewenste letterhoogte in alle cellen in te stellen.
+**Hoe wijzig ik de lettergrootte voor alle tekst in een tabelcel?**  
+Gebruik `PortionFormat.setFontHeight()` om de gewenste letterhoogte in alle cellen in te stellen.

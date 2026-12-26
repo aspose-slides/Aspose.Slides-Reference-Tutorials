@@ -150,20 +150,20 @@ Explore additional features of Aspose.Slides to further customize and automate y
 
 ## FAQ Section
 
-1. **How do I ensure video compatibility in PowerPoint?** 
-   Ensure the embedded YouTube link is correct, and test playback in PowerPoint after embedding.
+**How do I ensure video compatibility in PowerPoint?**  
+Ensure the embedded YouTube link is correct, and test playback in PowerPoint after embedding.
 
-2. **Can I add videos from sources other than YouTube?**
-   Yes, you can embed videos from any source by adjusting the URL format accordingly.
+**Can I add videos from sources other than YouTube?**  
+Yes, you can embed videos from any source by adjusting the URL format accordingly.
 
-3. **What are common issues with embedding video frames?**
-   Common issues include incorrect URLs or network restrictions blocking video access.
+**What are common issues with embedding video frames?**  
+Common issues include incorrect URLs or network restrictions blocking video access.
 
-4. **How do I troubleshoot thumbnail loading errors?**
-   Verify that the YouTube link and thumbnail URI are correct, and check your internet connection.
+**How do I troubleshoot thumbnail loading errors?**  
+Verify that the YouTube link and thumbnail URI are correct, and check your internet connection.
 
-5. **Is Aspose.Slides free to use for all features?**
-   While a free trial is available, some advanced features require purchasing a license.
+**Is Aspose.Slides free to use for all features?**  
+While a free trial is available, some advanced features require purchasing a license.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

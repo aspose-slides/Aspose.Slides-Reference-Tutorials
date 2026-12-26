@@ -138,16 +138,21 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 En esta guía, aprendiste a convertir archivos SVG a EMF con Aspose.Slides para Java. Con estas habilidades, podrás mejorar tus aplicaciones con potentes funciones de gráficos vectoriales. Para explorar más a fondo lo que ofrece Aspose.Slides, considera experimentar con otras funciones e integrarlas en tus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de convertir SVG a EMF?**
-   - La conversión de SVG a EMF permite una mejor compatibilidad con los sistemas basados en Windows que requieren metarchivos mejorados.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Puede comenzar con una licencia temporal para tener acceso a todas las funciones antes de comprarla.
-3. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides Java?**
-   - Es necesario un entorno JDK compatible, junto con recursos de memoria suficientes para manejar archivos grandes.
-4. **¿Cómo puedo solucionar errores de conversión?**
-   - Verifique las rutas de los archivos y asegúrese de que todas las dependencias estén configuradas correctamente. Consulte la documentación de Aspose para ver los códigos de error específicos.
-5. **¿Es posible automatizar este proceso en un flujo de trabajo por lotes?**
-   - Sí, puedes programar el proceso de conversión para manejar múltiples archivos SVG automáticamente.
+
+**¿Cuál es el propósito de convertir SVG a EMF?**  
+La conversión de SVG a EMF permite una mejor compatibilidad con los sistemas basados en Windows que requieren metarchivos mejorados.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Puede comenzar con una licencia temporal para tener acceso a todas las funciones antes de comprarla.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides Java?**  
+Es necesario un entorno JDK compatible, junto con recursos de memoria suficientes para manejar archivos grandes.
+
+**¿Cómo puedo solucionar errores de conversión?**  
+Verifique las rutas de los archivos y asegúrese de que todas las dependencias estén configuradas correctamente. Consulte la documentación de Aspose para ver los códigos de error específicos.
+
+**¿Es posible automatizar este proceso en un flujo de trabajo por lotes?**  
+Sí, puedes programar el proceso de conversión para manejar múltiples archivos SVG automáticamente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

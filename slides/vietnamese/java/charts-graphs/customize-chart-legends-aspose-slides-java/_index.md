@@ -211,20 +211,21 @@ Bạn hiện đã biết cách **thay đổi màu phông chữ chú giải** và
 Sẵn sàng nâng tầm bản trình bày của bạn? Thực hiện các bước trên và ngay lập tức thấy sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi màu văn bản của một mục chú giải?**  
-   Sử dụng `getFillFormat().setFillType(FillType.Solid)` rồi `setSolidFillColor(Color.YOUR_COLOR)` trên định dạng văn bản của mục chú giải.  
 
-2. **Tôi có thể áp dụng các thay đổi này cho tất cả các chú giải trong một bản trình bày không?**  
-   Có – lặp qua mỗi slide, tìm mỗi biểu đồ, và cập nhật các mục chú giải của nó trong một vòng lặp.  
+**Làm thế nào để thay đổi màu văn bản của một mục chú giải?**  
+Sử dụng `getFillFormat().setFillType(FillType.Solid)` rồi `setSolidFillColor(Color.YOUR_COLOR)` trên định dạng văn bản của mục chú giải.  
 
-3. **Có thể điều chỉnh kích thước phông chữ một cách động dựa trên độ dài văn bản không?**  
-   Bạn có thể tính kích thước cần thiết bằng `TextFrame.getTextFrameFormat().getFontHeight()` và đặt nó qua `setFontHeight(double)`.  
+**Tôi có thể áp dụng các thay đổi này cho tất cả các chú giải trong một bản trình bày không?**  
+Có – lặp qua mỗi slide, tìm mỗi biểu đồ, và cập nhật các mục chú giải của nó trong một vòng lặp.  
 
-4. **Nếu tôi gặp vấn đề với việc đánh chỉ mục mục chú giải thì sao?**  
-   Kiểm tra lại rằng chỉ mục bạn dùng khớp với thứ tự chuỗi; nhớ rằng chỉ mục bắt đầu từ 0.  
+**Có thể điều chỉnh kích thước phông chữ một cách động dựa trên độ dài văn bản không?**  
+Bạn có thể tính kích thước cần thiết bằng `TextFrame.getTextFrameFormat().getFontHeight()` và đặt nó qua `setFontHeight(double)`.  
 
-5. **Tôi có thể tìm thêm ví dụ Aspose.Slides ở đâu?**  
-   Khám phá [Aspose Documentation](https://reference.aspose.com/slides/java/) để có hướng dẫn chi tiết và tài liệu API.  
+**Nếu tôi gặp vấn đề với việc đánh chỉ mục mục chú giải thì sao?**  
+Kiểm tra lại rằng chỉ mục bạn dùng khớp với thứ tự chuỗi; nhớ rằng chỉ mục bắt đầu từ 0.  
+
+**Tôi có thể tìm thêm ví dụ Aspose.Slides ở đâu?**  
+Khám phá [Aspose Documentation](https://reference.aspose.com/slides/java/) để có hướng dẫn chi tiết và tài liệu API.  
 
 **Câu hỏi bổ sung**
 

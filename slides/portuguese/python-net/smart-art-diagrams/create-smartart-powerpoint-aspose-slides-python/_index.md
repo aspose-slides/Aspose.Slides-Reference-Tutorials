@@ -88,16 +88,22 @@ Você aprendeu a criar uma forma SmartArt usando o Aspose.Slides para Python, ap
 Pronto para aprimorar seus slides? Comece a criar apresentações cativantes hoje mesmo!
 ## Seção de perguntas frequentes
 ### Perguntas comuns sobre o uso do Aspose.Slides para Python
-1. **Como instalo o Aspose.Slides no meu sistema?**
-   - Use o comando pip: `pip install aspose.slides`.
-2. **Quais são alguns layouts SmartArt comuns disponíveis no Aspose.Slides?**
-   - Os mais populares incluem Lista de Blocos Básicos, Fluxo de Processo e Hierarquia.
-3. **Posso modificar arquivos existentes do PowerPoint com esta biblioteca?**
-   - Sim, você pode abrir, editar e salvar apresentações usando o Aspose.Slides.
-4. **O que devo fazer se minha instalação falhar?**
-   - Verifique a compatibilidade do ambiente Python e certifique-se de que o pip esteja atualizado.
-5. **Como obtenho uma licença temporária para recursos estendidos?**
-   - Visita [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) para aplicar.
+
+**Como instalo o Aspose.Slides no meu sistema?**  
+Use o comando pip: `pip install aspose.slides`.
+
+**Quais são alguns layouts SmartArt comuns disponíveis no Aspose.Slides?**  
+Os mais populares incluem Lista de Blocos Básicos, Fluxo de Processo e Hierarquia.
+
+**Posso modificar arquivos existentes do PowerPoint com esta biblioteca?**  
+Sim, você pode abrir, editar e salvar apresentações usando o Aspose.Slides.
+
+**O que devo fazer se minha instalação falhar?**  
+Verifique a compatibilidade do ambiente Python e certifique-se de que o pip esteja atualizado.
+
+**Como obtenho uma licença temporária para recursos estendidos?**  
+Visita [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) para aplicar.
+
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 - **Baixe o Aspose.Slides**: Acesse o último lançamento em [Lançamentos Aspose](https://releases.aspose.com/slides/python-net/).

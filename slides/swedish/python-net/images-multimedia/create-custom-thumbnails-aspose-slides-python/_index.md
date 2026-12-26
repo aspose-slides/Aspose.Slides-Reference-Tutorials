@@ -107,16 +107,21 @@ Du har nu lärt dig hur du skapar miniatyrbilder i anpassad storlek med Aspose.S
 Försök att implementera den här lösningen i ett verkligt scenario eller utöka den för att generera miniatyrbilder för alla bilder i en presentation.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller en tillfällig licens.
-3. **Hur hanterar jag fel vid generering av miniatyrbilder?**
-   - Se till att dina sökvägar och dimensioner är korrekt inställda och kontrollera om det finns vanliga problem, som filåtkomstbehörigheter.
-4. **Är det möjligt att generera miniatyrbilder i andra format än JPEG?**
-   - Aspose.Slides stöder flera bildformat; se dokumentationen för mer information.
-5. **Kan jag automatisera skapandet av miniatyrer för alla bilder?**
-   - Absolut, upprepa `pres.slides` för att bearbeta varje bild.
+
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens.
+
+**Hur hanterar jag fel vid generering av miniatyrbilder?**  
+Se till att dina sökvägar och dimensioner är korrekt inställda och kontrollera om det finns vanliga problem, som filåtkomstbehörigheter.
+
+**Är det möjligt att generera miniatyrbilder i andra format än JPEG?**  
+Aspose.Slides stöder flera bildformat; se dokumentationen för mer information.
+
+**Kan jag automatisera skapandet av miniatyrer för alla bilder?**  
+Absolut, upprepa `pres.slides` för att bearbeta varje bild.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

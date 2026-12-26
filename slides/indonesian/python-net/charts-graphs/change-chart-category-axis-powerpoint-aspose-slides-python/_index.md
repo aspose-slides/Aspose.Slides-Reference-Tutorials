@@ -138,16 +138,20 @@ Cobalah menerapkan perubahan ini pada proyek PowerPoint Anda berikutnya dan liha
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-2. **Bisakah saya mengubah jenis sumbu lain pada bagan saya?**
-   - Ya, jelajahi sumbu vertikal atau sumbu sekunder menggunakan metode serupa.
-3. **Bagaimana jika bagan tidak ada pada slide pertama?**
-   - Sesuaikan kode Anda untuk mengakses indeks slide yang benar.
-4. **Bagaimana cara menangani presentasi dengan beberapa bagan?**
-   - Ulangi bentuk dan identifikasi bagan berdasarkan jenisnya sebelum memodifikasinya.
-5. **Apakah ada batasan dalam penggunaan lisensi uji coba gratis?**
-   - Uji coba gratis mungkin memiliki batasan penggunaan, tetapi menawarkan pengujian fitur lengkap.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya mengubah jenis sumbu lain pada bagan saya?**  
+Ya, jelajahi sumbu vertikal atau sumbu sekunder menggunakan metode serupa.
+
+**Bagaimana jika bagan tidak ada pada slide pertama?**  
+Sesuaikan kode Anda untuk mengakses indeks slide yang benar.
+
+**Bagaimana cara menangani presentasi dengan beberapa bagan?**  
+Ulangi bentuk dan identifikasi bagan berdasarkan jenisnya sebelum memodifikasinya.
+
+**Apakah ada batasan dalam penggunaan lisensi uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan penggunaan, tetapi menawarkan pengujian fitur lengkap.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)

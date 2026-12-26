@@ -159,16 +159,20 @@ Siap untuk mencobanya? Terapkan teknik ini dalam proyek presentasi Anda berikutn
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memulai dengan Aspose.Slides?**
-   - Instal perpustakaan melalui pip dan jelajahi [dokumentasi](https://reference.aspose.com/slides/python-net/).
-2. **Dapatkah saya menggunakan format gambar yang berbeda untuk poin-poin?**
-   - Ya, selama didukung oleh PowerPoint.
-3. **Apa yang harus saya lakukan jika gambar saya tidak muncul dengan benar?**
-   - Periksa jalur berkas dan pastikan gambar dimuat dengan benar.
-4. **Apakah ada batasan jumlah slide yang dapat saya modifikasi?**
-   - Tidak ada batasan yang melekat, tetapi pertimbangkan implikasi kinerja untuk presentasi yang sangat besar.
-5. **Bagaimana cara memecahkan masalah dengan Aspose.Slides?**
-   - Mengacu kepada [forum dukungan](https://forum.aspose.com/c/slides/11) atau periksa dokumentasi untuk solusi umum.
+**Bagaimana cara memulai dengan Aspose.Slides?**  
+Instal perpustakaan melalui pip dan jelajahi [dokumentasi](https://reference.aspose.com/slides/python-net/).
+
+**Dapatkah saya menggunakan format gambar yang berbeda untuk poin-poin?**  
+Ya, selama didukung oleh PowerPoint.
+
+**Apa yang harus saya lakukan jika gambar saya tidak muncul dengan benar?**  
+Periksa jalur berkas dan pastikan gambar dimuat dengan benar.
+
+**Apakah ada batasan jumlah slide yang dapat saya modifikasi?**  
+Tidak ada batasan yang melekat, tetapi pertimbangkan implikasi kinerja untuk presentasi yang sangat besar.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.Slides?**  
+Mengacu kepada [forum dukungan](https://forum.aspose.com/c/slides/11) atau periksa dokumentasi untuk solusi umum.
 
 ## Sumber daya
 

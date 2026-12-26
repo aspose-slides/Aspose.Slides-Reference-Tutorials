@@ -132,16 +132,21 @@ Bây giờ bạn đã hiểu cách xuất bản trình bày PowerPoint dưới d
 Tại sao không thử thay đổi bài thuyết trình của bạn ngay hôm nay?
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để tối ưu hóa hiệu suất khi xuất các bài thuyết trình lớn là gì?**
-   - Tối ưu hóa CSS, quản lý việc sử dụng bộ nhớ hiệu quả và cân nhắc xử lý hàng loạt để đạt hiệu quả.
-2. **Làm thế nào để khắc phục sự cố liên quan đến CSS tùy chỉnh không áp dụng đúng cách?**
-   - Kiểm tra lỗi cú pháp trong tệp CSS của bạn và đảm bảo đường dẫn được tham chiếu chính xác.
-3. **Tôi có thể áp dụng nhiều kiểu khác nhau cho từng slide không?**
-   - Có, quản lý các kiểu slide cụ thể bằng cách điều chỉnh `CustomHeaderAndFontsController` cài đặt.
-4. **Có thể xuất bản bài thuyết trình dưới dạng PDF thay vì HTML không?**
-   - Chắc chắn rồi! Aspose.Slides hỗ trợ xuất sang nhiều định dạng khác nhau bao gồm cả PDF.
-5. **Tôi phải xử lý việc cấp phép cho một dự án thương mại sử dụng Aspose.Slides như thế nào?**
-   - Hãy cân nhắc mua giấy phép đầy đủ hoặc yêu cầu giấy phép tạm thời để đánh giá mở rộng nếu đang có kế hoạch triển khai thương mại.
+
+**Cách tốt nhất để tối ưu hóa hiệu suất khi xuất các bài thuyết trình lớn là gì?**  
+Tối ưu hóa CSS, quản lý việc sử dụng bộ nhớ hiệu quả và cân nhắc xử lý hàng loạt để đạt hiệu quả.
+
+**Làm thế nào để khắc phục sự cố liên quan đến CSS tùy chỉnh không áp dụng đúng cách?**  
+Kiểm tra lỗi cú pháp trong tệp CSS của bạn và đảm bảo đường dẫn được tham chiếu chính xác.
+
+**Tôi có thể áp dụng nhiều kiểu khác nhau cho từng slide không?**  
+Có, quản lý các kiểu slide cụ thể bằng cách điều chỉnh `CustomHeaderAndFontsController` cài đặt.
+
+**Có thể xuất bản bài thuyết trình dưới dạng PDF thay vì HTML không?**  
+Chắc chắn rồi! Aspose.Slides hỗ trợ xuất sang nhiều định dạng khác nhau bao gồm cả PDF.
+
+**Tôi phải xử lý việc cấp phép cho một dự án thương mại sử dụng Aspose.Slides như thế nào?**  
+Hãy cân nhắc mua giấy phép đầy đủ hoặc yêu cầu giấy phép tạm thời để đánh giá mở rộng nếu đang có kế hoạch triển khai thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

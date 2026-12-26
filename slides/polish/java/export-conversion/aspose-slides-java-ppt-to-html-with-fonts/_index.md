@@ -161,16 +161,21 @@ Nauczyłeś się, jak konwertować prezentacje PowerPoint do formatu HTML, zacho
 Gotowy, aby spróbować? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jakie są korzyści ze stosowania Aspose.Slides dla Java?**
-   - Oferuje konwersje o wysokiej wierności i szerokie możliwości personalizacji.
-2. **Czy mogę konwertować prezentacje z osadzonymi multimediami do formatu HTML?**
-   - Tak, ale upewnij się, że środowisko wyjściowe obsługuje te typy nośników.
-3. **Czy można wykluczyć konkretne slajdy podczas konwersji?**
-   - Aspose.Slides umożliwia kontrolę na poziomie slajdów. Można programowo wybierać, które slajdy uwzględnić lub wykluczyć.
-4. **Jak postępować z licencjonowaniem w przypadku projektu komercyjnego?**
-   - Kup licencję za pośrednictwem [Portal zakupowy Aspose](https://purchase.aspose.com/buy).
-5. **Co zrobić, jeśli czcionki nie są wyświetlane prawidłowo w wynikach HTML?**
-   - Sprawdź listę wykluczonych czcionek i upewnij się, że wymagane czcionki są zainstalowane w systemie.
+
+**Jakie są korzyści ze stosowania Aspose.Slides dla Java?**  
+Oferuje konwersje o wysokiej wierności i szerokie możliwości personalizacji.
+
+**Czy mogę konwertować prezentacje z osadzonymi multimediami do formatu HTML?**  
+Tak, ale upewnij się, że środowisko wyjściowe obsługuje te typy nośników.
+
+**Czy można wykluczyć konkretne slajdy podczas konwersji?**  
+Aspose.Slides umożliwia kontrolę na poziomie slajdów. Można programowo wybierać, które slajdy uwzględnić lub wykluczyć.
+
+**Jak postępować z licencjonowaniem w przypadku projektu komercyjnego?**  
+Kup licencję za pośrednictwem [Portal zakupowy Aspose](https://purchase.aspose.com/buy).
+
+**Co zrobić, jeśli czcionki nie są wyświetlane prawidłowo w wynikach HTML?**  
+Sprawdź listę wykluczonych czcionek i upewnij się, że wymagane czcionki są zainstalowane w systemie.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/).

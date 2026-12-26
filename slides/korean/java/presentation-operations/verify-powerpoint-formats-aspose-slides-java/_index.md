@@ -139,20 +139,20 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Slides란 무엇인가요?**
-   - Java 애플리케이션 내에서 프레젠테이션을 관리하기 위한 강력한 라이브러리로, 광범위한 형식 지원과 조작 기능을 제공합니다.
+**Java용 Aspose.Slides란 무엇인가요?**  
+Java 애플리케이션 내에서 프레젠테이션을 관리하기 위한 강력한 라이브러리로, 광범위한 형식 지원과 조작 기능을 제공합니다.
 
-2. **Aspose.Slides를 다른 시스템과 통합하려면 어떻게 해야 하나요?**
-   - API 또는 내보내기 기능을 활용해 데이터베이스, 클라우드 서비스 또는 웹 애플리케이션에 연결합니다.
+**Aspose.Slides를 다른 시스템과 통합하려면 어떻게 해야 하나요?**  
+API 또는 내보내기 기능을 활용해 데이터베이스, 클라우드 서비스 또는 웹 애플리케이션에 연결합니다.
 
-3. **Aspose.Slides를 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 해당 라이센스를 구매한 후에 가능합니다.
+**Aspose.Slides를 상업용 프로젝트에 사용할 수 있나요?**  
+네, 해당 라이센스를 구매한 후에 가능합니다.
 
-4. **Aspose.Slides는 어떤 파일 형식을 지원하나요?**
-   - PPTX, PPT와 같은 PowerPoint 형식 외에도 PDF, ODP 등 다양한 형식을 지원합니다.
+**Aspose.Slides는 어떤 파일 형식을 지원하나요?**  
+PPTX, PPT와 같은 PowerPoint 형식 외에도 PDF, ODP 등 다양한 형식을 지원합니다.
 
-5. **Aspose.Slides로 파일을 검증할 때 성능에 영향이 있나요?**
-   - 우리가 사용한 접근 방식은 전체 파일 로드를 피함으로써 리소스 사용을 최소화합니다.
+**Aspose.Slides로 파일을 검증할 때 성능에 영향이 있나요?**  
+우리가 사용한 접근 방식은 전체 파일 로드를 피함으로써 리소스 사용을 최소화합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)

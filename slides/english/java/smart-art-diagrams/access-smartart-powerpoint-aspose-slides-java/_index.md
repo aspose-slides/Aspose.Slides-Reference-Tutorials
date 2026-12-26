@@ -160,20 +160,20 @@ To deepen your understanding, explore more features of Aspose.Slides by accessin
 
 ## FAQ Section
 
-1. **How do I ensure my SmartArt nodes are correctly updated?**
-   Make sure to iterate over each node, retrieve its properties, and update them as needed within the loop structure.
+**How do I ensure my SmartArt nodes are correctly updated?**  
+Make sure to iterate over each node, retrieve its properties, and update them as needed within the loop structure.
 
-2. **Can Aspose.Slides handle large presentations efficiently?**
-   Yes, it is designed to manage large files effectively; however, optimizing your code for performance is essential.
+**Can Aspose.Slides handle large presentations efficiently?**  
+Yes, it is designed to manage large files effectively; however, optimizing your code for performance is essential.
 
-3. **What if my SmartArt shape isn't recognized by Aspose.Slides?**
-   Ensure you are using the correct version of Aspose.Slides that supports the PowerPoint features you need.
+**What if my SmartArt shape isn't recognized by Aspose.Slides?**  
+Ensure you are using the correct version of Aspose.Slides that supports the PowerPoint features you need.
 
-4. **How do I customize the appearance of SmartArt shapes?**
-   Use methods provided by `ISmartArt` to modify styles, colors, and layouts programmatically.
+**How do I customize the appearance of SmartArt shapes?**  
+Use methods provided by `ISmartArt` to modify styles, colors, and layouts programmatically.
 
-5. **Where can I find support if I encounter issues?**
-   Visit [Aspose's forum](https://forum.aspose.com/c/slides/11) for community and professional support.
+**Where can I find support if I encounter issues?**  
+Visit [Aspose's forum](https://forum.aspose.com/c/slides/11) for community and professional support.
 
 ## Resources
 

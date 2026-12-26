@@ -125,16 +125,21 @@ För att ytterligare förbättra dina färdigheter kan du utforska andra funktio
 **Nästa steg**Försök att implementera den här tekniken i ett av dina kommande projekt. Experimentera med olika bankonfigurationer för att upptäcka kreativa möjligheter!
 
 ## FAQ-sektion
-1. **Vad är en sammansatt anpassad form?**
-   - En sammansatt form kombinerar flera geometriska banor till en enhetlig form, vilket möjliggör invecklade mönster.
-2. **Kan jag använda Aspose.Slides för Python utan licens?**
-   - Ja, börja med en gratis provperiod för att utforska grundläggande funktioner. För full funktionalitet, överväg att skaffa en tillfällig eller permanent licens.
-3. **Hur lägger jag till animationer i mina former?**
-   - Aspose.Slides stöder animationer via sina animations-API:er. Se dokumentationen för mer information.
-4. **Är det möjligt att exportera presentationer skapade med Aspose.Slides till andra format?**
-   - Ja, Aspose.Slides stöder export till olika format som PDF och PNG.
-5. **Vad ska jag göra om min presentation inte sparas korrekt?**
-   - Se till att din katalogsökväg är korrekt och att du har skrivbehörighet för den angivna mappen.
+
+**Vad är en sammansatt anpassad form?**  
+En sammansatt form kombinerar flera geometriska banor till en enhetlig form, vilket möjliggör invecklade mönster.
+
+**Kan jag använda Aspose.Slides för Python utan licens?**  
+Ja, börja med en gratis provperiod för att utforska grundläggande funktioner. För full funktionalitet, överväg att skaffa en tillfällig eller permanent licens.
+
+**Hur lägger jag till animationer i mina former?**  
+Aspose.Slides stöder animationer via sina animations-API:er. Se dokumentationen för mer information.
+
+**Är det möjligt att exportera presentationer skapade med Aspose.Slides till andra format?**  
+Ja, Aspose.Slides stöder export till olika format som PDF och PNG.
+
+**Vad ska jag göra om min presentation inte sparas korrekt?**  
+Se till att din katalogsökväg är korrekt och att du har skrivbehörighet för den angivna mappen.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -147,20 +147,21 @@ Ahora ha aprendido cómo agregar un marco de audio incrustado a una diapositiva 
 Para mejorar tus habilidades, experimenta con otros elementos multimedia o automatiza la generación de presentaciones en tus proyectos. Consulta la documentación de Aspose para obtener funciones más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Slides para .NET?**
-   - Utilice uno de los comandos del administrador de paquetes detallados anteriormente para agregarlo a su proyecto.
 
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, pero con limitaciones. Se recomienda una prueba gratuita o una licencia temporal para disfrutar de todas las funciones.
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice uno de los comandos del administrador de paquetes detallados anteriormente para agregarlo a su proyecto.
 
-3. **¿Qué formatos de audio admite Aspose.Slides?**
-   - Los formatos comunes como MP3 y WAV generalmente son compatibles; consulte la documentación para obtener detalles específicos.
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Se recomienda una prueba gratuita o una licencia temporal para disfrutar de todas las funciones.
 
-4. **¿Cómo puedo solucionar problemas de reproducción de audio en las diapositivas?**
-   - Asegúrese de que las rutas de archivo sean correctas, verifique la configuración del volumen y verifique la compatibilidad de los medios con las versiones de PowerPoint.
+**¿Qué formatos de audio admite Aspose.Slides?**  
+Los formatos comunes como MP3 y WAV generalmente son compatibles; consulte la documentación para obtener detalles específicos.
 
-5. **¿Es posible automatizar la creación de presentaciones utilizando Aspose.Slides?**
-   - ¡Por supuesto! Aspose.Slides admite una amplia automatización a través de su API, ideal para el procesamiento por lotes o la generación de contenido dinámico.
+**¿Cómo puedo solucionar problemas de reproducción de audio en las diapositivas?**  
+Asegúrese de que las rutas de archivo sean correctas, verifique la configuración del volumen y verifique la compatibilidad de los medios con las versiones de PowerPoint.
+
+**¿Es posible automatizar la creación de presentaciones utilizando Aspose.Slides?**  
+¡Por supuesto! Aspose.Slides admite una amplia automatización a través de su API, ideal para el procesamiento por lotes o la generación de contenido dinámico.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

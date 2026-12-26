@@ -157,20 +157,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và định d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Bạn có thể cài đặt nó bằng trình quản lý gói NuGet hoặc lệnh CLI như mô tả ở trên.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Bạn có thể cài đặt nó bằng trình quản lý gói NuGet hoặc lệnh CLI như mô tả ở trên.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Nên sử dụng giấy phép tạm thời hoặc vĩnh viễn để có đầy đủ chức năng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Nên sử dụng giấy phép tạm thời hoặc vĩnh viễn để có đầy đủ chức năng.
 
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**
-   - Kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/net/) và diễn đàn cho nhiều trường hợp sử dụng và mẫu mã khác nhau.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides ở đâu?**  
+Kiểm tra [tài liệu chính thức](https://reference.aspose.com/slides/net/) và diễn đàn cho nhiều trường hợp sử dụng và mẫu mã khác nhau.
 
-5. **Tôi sẽ nhận được loại hỗ trợ nào nếu gặp vấn đề?**
-   - Bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
+**Tôi sẽ nhận được loại hỗ trợ nào nếu gặp vấn đề?**  
+Bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Tài nguyên
 

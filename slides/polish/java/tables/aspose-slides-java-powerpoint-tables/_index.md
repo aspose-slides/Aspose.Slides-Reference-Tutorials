@@ -181,14 +181,17 @@ Eksperymentuj z różnymi stylami i układami tabel, integruj wykresy z tabelami
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji w języku Java.
-2. **Jak zainstalować Aspose.Slides za pomocą Maven?**
-   - Dodaj podany fragment zależności do swojego `pom.xml`.
-3. **Czy mogę zmienić kolory obramowania inne niż czerwony?**
-   - Tak, użyj `setColor()` z dowolną wartością koloru.
-4. **Jakie są najczęstsze zastosowania scalania komórek w tabeli?**
-   - Łączenie komórek przydaje się do tworzenia nagłówków lub łączenia informacji znajdujących się w wielu kolumnach/wierszach.
+**Czym jest Aspose.Slides dla Java?**  
+Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie prezentacji w języku Java.
+
+**Jak zainstalować Aspose.Slides za pomocą Maven?**  
+Dodaj podany fragment zależności do swojego `pom.xml`.
+
+**Czy mogę zmienić kolory obramowania inne niż czerwony?**  
+Tak, użyj `setColor()` z dowolną wartością koloru.
+
+**Jakie są najczęstsze zastosowania scalania komórek w tabeli?**  
+Łączenie komórek przydaje się do tworzenia nagłówków lub łączenia informacji znajdujących się w wielu kolumnach/wierszach.
 
 ## Rekomendacje słów kluczowych
 - „Aspose.Slides dla Java”

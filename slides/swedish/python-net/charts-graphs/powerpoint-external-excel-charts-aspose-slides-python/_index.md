@@ -140,16 +140,21 @@ Genom att integrera Aspose.Slides för Python i ditt arbetsflöde kan du enkelt 
 Redo att ta det ett steg längre? Försök att implementera dessa tekniker i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använd pip-kommandot: `pip install aspose.slides`.
-2. **Kan jag använda Aspose.Slides med andra datakällor förutom Excel?**
-   - Ja, Aspose.Slides stöder olika dataformat, men den här handledningen fokuserar på Excel-arbetsböcker.
-3. **Vad händer om mitt diagram inte visas korrekt i presentationen?**
-   - Dubbelkolla dina cellreferenser och se till att den externa arbetsboken är tillgänglig vid körning.
-4. **Hur kan jag få en tillfällig licens för Aspose.Slides?**
-   - Besök [Asposes licenssida](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
-5. **Finns det begränsningar för att använda funktionerna i den kostnadsfria testversionen av Aspose.Slides?**
-   - Den kostnadsfria provperioden kan ha vissa användningsbegränsningar, till exempel vattenstämpel i exporterade filer.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använd pip-kommandot: `pip install aspose.slides`.
+
+**Kan jag använda Aspose.Slides med andra datakällor förutom Excel?**  
+Ja, Aspose.Slides stöder olika dataformat, men den här handledningen fokuserar på Excel-arbetsböcker.
+
+**Vad händer om mitt diagram inte visas korrekt i presentationen?**  
+Dubbelkolla dina cellreferenser och se till att den externa arbetsboken är tillgänglig vid körning.
+
+**Hur kan jag få en tillfällig licens för Aspose.Slides?**  
+Besök [Asposes licenssida](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
+
+**Finns det begränsningar för att använda funktionerna i den kostnadsfria testversionen av Aspose.Slides?**  
+Den kostnadsfria provperioden kan ha vissa användningsbegränsningar, till exempel vattenstämpel i exporterade filer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

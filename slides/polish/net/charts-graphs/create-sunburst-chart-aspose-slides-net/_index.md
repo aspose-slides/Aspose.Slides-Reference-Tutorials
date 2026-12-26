@@ -146,20 +146,20 @@ Tworzenie wykresu sunburst za pomocą Aspose.Slides .NET jest proste, gdy zrozum
 
 ## Sekcja FAQ
 
-1. **Czym jest wykres słoneczny?**
-   - Wykres słoneczny przedstawia hierarchiczne dane w postaci koncentrycznych pierścieni, co idealnie nadaje się do pokazywania zależności między kategoriami.
+**Czym jest wykres słoneczny?**  
+Wykres słoneczny przedstawia hierarchiczne dane w postaci koncentrycznych pierścieni, co idealnie nadaje się do pokazywania zależności między kategoriami.
 
-2. **Czy mogę dostosować kolory wykresu słonecznego?**
-   - Tak, Aspose.Slides umożliwia szeroką personalizację, obejmującą m.in. schematy kolorów dla różnych poziomów.
+**Czy mogę dostosować kolory wykresu słonecznego?**  
+Tak, Aspose.Slides umożliwia szeroką personalizację, obejmującą m.in. schematy kolorów dla różnych poziomów.
 
-3. **Czy można zintegrować wykres słoneczny z danymi przesyłanymi na żywo?**
-   - Choć bezpośrednia integracja nie jest dostępna od razu, dane można aktualizować ręcznie lub za pomocą skryptów.
+**Czy można zintegrować wykres słoneczny z danymi przesyłanymi na żywo?**  
+Choć bezpośrednia integracja nie jest dostępna od razu, dane można aktualizować ręcznie lub za pomocą skryptów.
 
-4. **Jak obsługiwać duże zbiory danych na wykresie słonecznym?**
-   - Uprość treść, agregując kategorie i skupiając się na kluczowych hierarchiach, aby zachować czytelność.
+**Jak obsługiwać duże zbiory danych na wykresie słonecznym?**  
+Uprość treść, agregując kategorie i skupiając się na kluczowych hierarchiach, aby zachować czytelność.
 
-5. **Jakie są alternatywy dla Aspose.Slides do tworzenia wykresów w środowisku .NET?**
-   - Inne biblioteki obejmują Microsoft Office Interop, Open XML SDK i narzędzia innych firm, np. DevExpress lub Telerik.
+**Jakie są alternatywy dla Aspose.Slides do tworzenia wykresów w środowisku .NET?**  
+Inne biblioteki obejmują Microsoft Office Interop, Open XML SDK i narzędzia innych firm, np. DevExpress lub Telerik.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

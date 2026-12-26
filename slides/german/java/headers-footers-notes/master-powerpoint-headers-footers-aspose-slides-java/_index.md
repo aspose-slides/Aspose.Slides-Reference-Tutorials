@@ -168,16 +168,20 @@ Experimentieren Sie mit verschiedenen Platzhaltertexten und erkunden Sie zusätz
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn ich Überschriften auf mehreren Folien verwalten muss?**
-   - Verwenden Sie eine Schleife durch `presentation.getSlides()` und Änderungen an jeder Folie vornehmen `HeaderFooterManager`.
-2. **Kann ich den Fußzeilentext dynamisch basierend auf dem Inhalt ändern?**
-   - Ja, Sie können unterschiedliche Texte festlegen, indem Sie innerhalb Ihres Codes auf bestimmte Folieninformationen zugreifen.
-3. **Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**
-   - Verarbeiten Sie Folien stapelweise und nutzen Sie die Garbage Collection von Java effektiv, um die Speichernutzung zu verwalten.
-4. **Welche Einschränkungen gibt es bei einer kostenlosen Testversion von Aspose.Slides?**
-   - Die kostenlose Testversion ermöglicht den Zugriff auf alle Funktionen, kann jedoch Einschränkungen hinsichtlich der Dateigröße oder Dauer aufweisen.
-5. **Kann ich Aspose.Slides in andere Systeme integrieren?**
-   - Absolut! Sie können es zusammen mit Java-Frameworks für Webanwendungen, Desktop-Apps usw. verwenden.
+**Was ist, wenn ich Überschriften auf mehreren Folien verwalten muss?**  
+Verwenden Sie eine Schleife durch `presentation.getSlides()` und Änderungen an jeder Folie vornehmen `HeaderFooterManager`.
+
+**Kann ich den Fußzeilentext dynamisch basierend auf dem Inhalt ändern?**  
+Ja, Sie können unterschiedliche Texte festlegen, indem Sie innerhalb Ihres Codes auf bestimmte Folieninformationen zugreifen.
+
+**Wie bewältige ich große Präsentationen effizient mit Aspose.Slides?**  
+Verarbeiten Sie Folien stapelweise und nutzen Sie die Garbage Collection von Java effektiv, um die Speichernutzung zu verwalten.
+
+**Welche Einschränkungen gibt es bei einer kostenlosen Testversion von Aspose.Slides?**  
+Die kostenlose Testversion ermöglicht den Zugriff auf alle Funktionen, kann jedoch Einschränkungen hinsichtlich der Dateigröße oder Dauer aufweisen.
+
+**Kann ich Aspose.Slides in andere Systeme integrieren?**  
+Absolut! Sie können es zusammen mit Java-Frameworks für Webanwendungen, Desktop-Apps usw. verwenden.
 
 ## Ressourcen
 

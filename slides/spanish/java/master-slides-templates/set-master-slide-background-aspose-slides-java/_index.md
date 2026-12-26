@@ -147,16 +147,20 @@ Configurar un fondo de diapositiva maestra con Aspose.Slides Java es sencillo y 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una biblioteca robusta para administrar archivos de PowerPoint mediante programación en aplicaciones Java.
-2. **¿Puedo establecer una imagen de fondo en lugar de un color?**
-   - Sí, Aspose.Slides admite la configuración de imágenes como fondos de diapositivas a través de métodos adicionales.
-3. **¿Cómo puedo aplicar cambios a todas las diapositivas automáticamente?**
-   - Al modificar la diapositiva maestra, los cambios se aplican automáticamente a todas las diapositivas asociadas.
-4. **¿Hay soporte para diferentes versiones de JDK?**
-   - Comprobar compatibilidad en el [Página de lanzamiento de Aspose.Slides](https://releases.aspose.com/slides/java/).
-5. **¿Qué pasa si encuentro errores durante la configuración?**
-   - Asegúrese de que todas las dependencias estén instaladas correctamente y que las rutas estén configuradas adecuadamente.
+**¿Qué es Aspose.Slides para Java?**  
+Una biblioteca robusta para administrar archivos de PowerPoint mediante programación en aplicaciones Java.
+
+**¿Puedo establecer una imagen de fondo en lugar de un color?**  
+Sí, Aspose.Slides admite la configuración de imágenes como fondos de diapositivas a través de métodos adicionales.
+
+**¿Cómo puedo aplicar cambios a todas las diapositivas automáticamente?**  
+Al modificar la diapositiva maestra, los cambios se aplican automáticamente a todas las diapositivas asociadas.
+
+**¿Hay soporte para diferentes versiones de JDK?**  
+Comprobar compatibilidad en el [Página de lanzamiento de Aspose.Slides](https://releases.aspose.com/slides/java/).
+
+**¿Qué pasa si encuentro errores durante la configuración?**  
+Asegúrese de que todas las dependencias estén instaladas correctamente y que las rutas estén configuradas adecuadamente.
 
 ## Recursos
 - **Documentación:** Explora más sobre las características de Aspose.Slides en [Documentación de Aspose](https://reference.aspose.com/slides/java/).

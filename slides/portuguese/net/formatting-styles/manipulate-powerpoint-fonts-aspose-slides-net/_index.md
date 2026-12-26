@@ -134,20 +134,20 @@ Experimente diferentes estilos de fonte e cores para ver o que funciona melhor p
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca .NET que permite a manipulação de apresentações do PowerPoint.
+**O que é Aspose.Slides?**  
+Uma biblioteca .NET que permite a manipulação de apresentações do PowerPoint.
 
-2. **Como faço para alterar a cor do texto em um slide?**
-   - Use o `SolidFillColor` propriedade dentro do `FillFormat` de uma porção.
+**Como faço para alterar a cor do texto em um slide?**  
+Use o `SolidFillColor` propriedade dentro do `FillFormat` de uma porção.
 
-3. **Posso aplicar vários estilos de fonte de uma só vez?**
-   - Sim, você pode definir propriedades de negrito e itálico simultaneamente em partes.
+**Posso aplicar vários estilos de fonte de uma só vez?**  
+Sim, você pode definir propriedades de negrito e itálico simultaneamente em partes.
 
-4. **E se eu encontrar um erro ao salvar minha apresentação?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e verifique se há problemas de permissão.
+**E se eu encontrar um erro ao salvar minha apresentação?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e verifique se há problemas de permissão.
 
-5. **Como atualizo o Aspose.Slides no meu projeto?**
-   - Use o Gerenciador de Pacotes NuGet para encontrar e instalar atualizações.
+**Como atualizo o Aspose.Slides no meu projeto?**  
+Use o Gerenciador de Pacotes NuGet para encontrar e instalar atualizações.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

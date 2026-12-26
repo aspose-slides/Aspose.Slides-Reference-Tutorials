@@ -161,16 +161,21 @@ Aprendió a convertir presentaciones de PowerPoint a formato HTML conservando la
 ¿Listo para probarlo? ¡Implementa esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los beneficios de utilizar Aspose.Slides para Java?**
-   - Ofrece conversiones de alta fidelidad y amplias opciones de personalización.
-2. **¿Puedo convertir presentaciones con multimedia incrustada en HTML?**
-   - Sí, pero asegúrese de que su entorno de salida admita los tipos de medios.
-3. **¿Es posible excluir diapositivas específicas durante la conversión?**
-   - Aspose.Slides permite el control a nivel de diapositiva; puede seleccionar mediante programación qué diapositivas incluir o excluir.
-4. **¿Cómo gestionar el licenciamiento para un proyecto comercial?**
-   - Comprar una licencia a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
-5. **¿Qué pasa si las fuentes no se muestran correctamente en la salida HTML?**
-   - Revise su lista de exclusión de fuentes y verifique que las fuentes necesarias estén instaladas en su sistema.
+
+**¿Cuáles son los beneficios de utilizar Aspose.Slides para Java?**  
+Ofrece conversiones de alta fidelidad y amplias opciones de personalización.
+
+**¿Puedo convertir presentaciones con multimedia incrustada en HTML?**  
+Sí, pero asegúrese de que su entorno de salida admita los tipos de medios.
+
+**¿Es posible excluir diapositivas específicas durante la conversión?**  
+Aspose.Slides permite el control a nivel de diapositiva; puede seleccionar mediante programación qué diapositivas incluir o excluir.
+
+**¿Cómo gestionar el licenciamiento para un proyecto comercial?**  
+Comprar una licencia a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
+
+**¿Qué pasa si las fuentes no se muestran correctamente en la salida HTML?**  
+Revise su lista de exclusión de fuentes y verifique que las fuentes necesarias estén instaladas en su sistema.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Java de Aspose.Slides](https://reference.aspose.com/slides/java/).

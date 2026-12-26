@@ -123,16 +123,20 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Vezesd be ezt a me
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését és manipulálását.
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-3. **.ppt fájlokat is meg tudok nyitni?**
-   - Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a .ppt és a .pptx fájlokat is.
-4. **Mit tegyek, ha a diák száma helytelen?**
-   - Győződj meg róla, hogy a prezentációs fájlod nem sérült, és hogy az Aspose.Slides legújabb verzióját használod.
-5. **Vannak korlátozások az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzióhoz funkciókorlátozások tartozhatnak, amelyek licenc vásárlásakor vagy ideiglenes licenc beszerzésekor feloldódnak.
+**Mi az Aspose.Slides Pythonhoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését és manipulálását.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**.ppt fájlokat is meg tudok nyitni?**  
+Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a .ppt és a .pptx fájlokat is.
+
+**Mit tegyek, ha a diák száma helytelen?**  
+Győződj meg róla, hogy a prezentációs fájlod nem sérült, és hogy az Aspose.Slides legújabb verzióját használod.
+
+**Vannak korlátozások az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzióhoz funkciókorlátozások tartozhatnak, amelyek licenc vásárlásakor vagy ideiglenes licenc beszerzésekor feloldódnak.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

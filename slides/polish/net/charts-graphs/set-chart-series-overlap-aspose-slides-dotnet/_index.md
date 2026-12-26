@@ -149,16 +149,20 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 
 ## Sekcja FAQ
 
-1. **Jaka jest domyślna wartość nakładania się serii?**
-   - Wartość domyślna wynosi 0, co oznacza brak nakładania się.
-2. **Czy mogę dostosować nakładanie się wielu serii jednocześnie?**
-   - Tak, przejrzyj każdą serię i ustaw żądaną wartość nakładania się.
-3. **Czy istnieje maksymalna ujemna wartość nałożenia?**
-   - Wartości nakładające się mieszczą się zazwyczaj w zakresie od -100 do 100, jednak skrajne wartości mogą zniekształcić wygląd wykresu.
-4. **Czy mogę używać Aspose.Slides w środowiskach innych niż .NET?**
-   - Aspose.Slides jest przeznaczony przede wszystkim dla platform .NET i Java.
-5. **Jak rozwiązywać problemy z nakładającymi się wykresami?**
-   - Sprawdź, czy wszystkie serie są prawidłowo skonfigurowane i czy nie występują problemy ze zgodnością ustawień typu wykresu.
+**Jaka jest domyślna wartość nakładania się serii?**  
+Wartość domyślna wynosi 0, co oznacza brak nakładania się.
+
+**Czy mogę dostosować nakładanie się wielu serii jednocześnie?**  
+Tak, przejrzyj każdą serię i ustaw żądaną wartość nakładania się.
+
+**Czy istnieje maksymalna ujemna wartość nałożenia?**  
+Wartości nakładające się mieszczą się zazwyczaj w zakresie od -100 do 100, jednak skrajne wartości mogą zniekształcić wygląd wykresu.
+
+**Czy mogę używać Aspose.Slides w środowiskach innych niż .NET?**  
+Aspose.Slides jest przeznaczony przede wszystkim dla platform .NET i Java.
+
+**Jak rozwiązywać problemy z nakładającymi się wykresami?**  
+Sprawdź, czy wszystkie serie są prawidłowo skonfigurowane i czy nie występują problemy ze zgodnością ustawień typu wykresu.
 
 ## Zasoby
 

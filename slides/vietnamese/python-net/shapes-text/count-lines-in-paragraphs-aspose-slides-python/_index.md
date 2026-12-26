@@ -144,16 +144,20 @@ Khám phá thêm bằng cách tìm hiểu tài liệu mở rộng của Aspose.S
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua hàng không?**
-   - Có, bạn có thể dùng thử miễn phí.
-3. **Mục đích của việc thay đổi độ rộng hình dạng trong số lượng dòng là gì?**
-   - Thay đổi kích thước của hình dạng có thể làm thay đổi cách ngắt dòng của văn bản và ảnh hưởng đến số dòng.
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Quản lý bộ nhớ bằng cách loại bỏ các đối tượng không sử dụng và cập nhật thư viện của bạn.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua hàng không?**  
+Có, bạn có thể dùng thử miễn phí.
+
+**Mục đích của việc thay đổi độ rộng hình dạng trong số lượng dòng là gì?**  
+Thay đổi kích thước của hình dạng có thể làm thay đổi cách ngắt dòng của văn bản và ảnh hưởng đến số dòng.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Quản lý bộ nhớ bằng cách loại bỏ các đối tượng không sử dụng và cập nhật thư viện của bạn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

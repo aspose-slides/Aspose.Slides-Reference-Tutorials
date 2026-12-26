@@ -117,16 +117,21 @@ Sie haben nun ein solides Verständnis dafür, wie Sie Text mit Aspose.Slides in
 Bereit für die Implementierung dieser Lösung? Probieren Sie sie aus und erleben Sie den Unterschied in Ihrem Workflow!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Präsentationen ermöglicht.
-2. **Wie gehe ich effizient mit großen Dateien um?**
-   - Verarbeiten Sie die Objektträger schrittweise und nutzen Sie, wenn möglich, Stapelverarbeitungen.
-3. **Kann ich die Spaltenbreiten beim Teilen von Text anpassen?**
-   - Aktuell liegt der Fokus auf der Inhaltsverteilung, nach der Aufteilung können manuelle Anpassungen notwendig sein.
-4. **Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**
-   - Ja, es unterstützt eine Vielzahl von Formaten und Versionen.
-5. **Wo finde ich weitere Ressourcen für Aspose.Slides?**
-   - Überprüfen Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/python-net/) und Support-Foren.
+
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek, die die programmgesteuerte Bearbeitung von PowerPoint-Präsentationen ermöglicht.
+
+**Wie gehe ich effizient mit großen Dateien um?**  
+Verarbeiten Sie die Objektträger schrittweise und nutzen Sie, wenn möglich, Stapelverarbeitungen.
+
+**Kann ich die Spaltenbreiten beim Teilen von Text anpassen?**  
+Aktuell liegt der Fokus auf der Inhaltsverteilung, nach der Aufteilung können manuelle Anpassungen notwendig sein.
+
+**Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**  
+Ja, es unterstützt eine Vielzahl von Formaten und Versionen.
+
+**Wo finde ich weitere Ressourcen für Aspose.Slides?**  
+Überprüfen Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/python-net/) und Support-Foren.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)

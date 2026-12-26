@@ -146,16 +146,20 @@ Poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje prezen
 
 ## Sekcja FAQ
 
-1. **Która wersja języka Python jest najlepsza do korzystania z Aspose.Slides?**
-   - W celu zapewnienia zgodności zaleca się używanie języka Python w wersji 3.6 lub nowszej.
-2. **Czy mogę animować wykresy w istniejących plikach programu PowerPoint?**
-   - Tak, możesz ładować i modyfikować istniejące prezentacje, jak pokazano w tym samouczku.
-3. **Jak uzyskać licencję na Aspose.Slides?**
-   - Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) lub zakup pełną licencję na ich stronie.
-4. **Co zrobić, jeśli mój wykres nie jest pierwszym kształtem na slajdzie?**
-   - Dostosuj `shapes` indeks umożliwiający wskazanie konkretnego wykresu.
-5. **Jak radzić sobie z błędami podczas animacji?**
-   - Upewnij się, że ścieżki i indeksy są poprawne i zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+**Która wersja języka Python jest najlepsza do korzystania z Aspose.Slides?**  
+W celu zapewnienia zgodności zaleca się używanie języka Python w wersji 3.6 lub nowszej.
+
+**Czy mogę animować wykresy w istniejących plikach programu PowerPoint?**  
+Tak, możesz ładować i modyfikować istniejące prezentacje, jak pokazano w tym samouczku.
+
+**Jak uzyskać licencję na Aspose.Slides?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) lub zakup pełną licencję na ich stronie.
+
+**Co zrobić, jeśli mój wykres nie jest pierwszym kształtem na slajdzie?**  
+Dostosuj `shapes` indeks umożliwiający wskazanie konkretnego wykresu.
+
+**Jak radzić sobie z błędami podczas animacji?**  
+Upewnij się, że ścieżki i indeksy są poprawne i zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -140,16 +140,20 @@ Vous avez appris à convertir des paragraphes mathématiques en LaTeX avec Aspos
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, un essai gratuit est disponible mais comporte des limites.
-2. **Quels types de mathématiques peuvent être convertis en LaTeX ?**
-   - Toute expression représentable à l’aide de la syntaxe LaTeX.
-3. **Comment gérer de grandes présentations avec de nombreuses équations ?**
-   - Optimisez les performances en gérant les ressources et en éliminant les objets correctement.
-4. **Existe-t-il un support pour d’autres langages de programmation ?**
-   - Aspose.Slides est principalement disponible pour .NET, mais des bibliothèques similaires existent pour Java et d'autres plates-formes.
-5. **Où puis-je trouver des fonctionnalités plus avancées ?**
-   - Visitez la documentation officielle à [Documentation Aspose](https://reference.aspose.com/slides/net/).
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, un essai gratuit est disponible mais comporte des limites.
+
+**Quels types de mathématiques peuvent être convertis en LaTeX ?**  
+Toute expression représentable à l’aide de la syntaxe LaTeX.
+
+**Comment gérer de grandes présentations avec de nombreuses équations ?**  
+Optimisez les performances en gérant les ressources et en éliminant les objets correctement.
+
+**Existe-t-il un support pour d’autres langages de programmation ?**  
+Aspose.Slides est principalement disponible pour .NET, mais des bibliothèques similaires existent pour Java et d'autres plates-formes.
+
+**Où puis-je trouver des fonctionnalités plus avancées ?**  
+Visitez la documentation officielle à [Documentation Aspose](https://reference.aspose.com/slides/net/).
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

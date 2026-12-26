@@ -177,16 +177,20 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 它是一个允许使用 Python 以编程方式操作和创建 PowerPoint 演示文稿的库。
-2. **我可以在没有许可证的情况下添加 VBA 宏吗？**
-   - 是的，但是免费试用版的功能有限制。
-3. **如果我的宏不起作用，我该如何排除故障？**
-   - 检查 VBA 代码中的语法错误并确保所有库路径正确。
-4. **哪些其他编程语言可以使用 Aspose.Slides？**
-   - Aspose.Slides 也适用于 .NET、Java 和 C++。
-5. **在哪里可以找到更多使用 Aspose.Slides 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和代码示例。
+**什么是 Aspose.Slides for Python？**  
+它是一个允许使用 Python 以编程方式操作和创建 PowerPoint 演示文稿的库。
+
+**我可以在没有许可证的情况下添加 VBA 宏吗？**  
+是的，但是免费试用版的功能有限制。
+
+**如果我的宏不起作用，我该如何排除故障？**  
+检查 VBA 代码中的语法错误并确保所有库路径正确。
+
+**哪些其他编程语言可以使用 Aspose.Slides？**  
+Aspose.Slides 也适用于 .NET、Java 和 C++。
+
+**在哪里可以找到更多使用 Aspose.Slides 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和代码示例。
 
 ## 资源
 

@@ -146,20 +146,20 @@ Ready to try it out? Head over to the resources section below and start experime
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET used for?**  
-   It's a library for creating, modifying, and converting PowerPoint presentations programmatically.
+**What is Aspose.Slides for .NET used for?**  
+It's a library for creating, modifying, and converting PowerPoint presentations programmatically.
 
-2. **How can I change the color of the doughnut segments?**  
-   Use `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` to adjust fill properties.
+**How can I change the color of the doughnut segments?**  
+Use `chart.ChartData.SeriesGroups[0].Series[i].Format.Fill.FillType` to adjust fill properties.
 
-3. **Can I create multiple charts in one presentation?**  
-   Yes, add as many charts as needed by repeating the chart creation steps on different slides or positions.
+**Can I create multiple charts in one presentation?**  
+Yes, add as many charts as needed by repeating the chart creation steps on different slides or positions.
 
-4. **How do I license Aspose.Slides for .NET for commercial use?**  
-   Purchase a license through the official Aspose website to use it commercially.
+**How do I license Aspose.Slides for .NET for commercial use?**  
+Purchase a license through the official Aspose website to use it commercially.
 
-5. **What should I do if my presentation doesn't save correctly?**  
-   Check file path permissions and ensure your project references are up-to-date.
+**What should I do if my presentation doesn't save correctly?**  
+Check file path permissions and ensure your project references are up-to-date.
 
 ## Resources
 

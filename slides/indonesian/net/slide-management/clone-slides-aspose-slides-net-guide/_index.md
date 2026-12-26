@@ -134,20 +134,20 @@ Jelajahi fungsionalitas lebih lanjut di Aspose.Slides untuk meningkatkan keteram
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka untuk memanipulasi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka untuk memanipulasi presentasi PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara mengkloning slide menggunakan C#?**
-   - Gunakan `AddClone` metode dari `ISlideCollection` kelas.
+**Bagaimana cara mengkloning slide menggunakan C#?**  
+Gunakan `AddClone` metode dari `ISlideCollection` kelas.
 
-3. **Bisakah saya mengkloning beberapa slide sekaligus?**
-   - Ya, Anda dapat mengulangi serangkaian slide dan mengkloningnya sesuai kebutuhan.
+**Bisakah saya mengkloning beberapa slide sekaligus?**  
+Ya, Anda dapat mengulangi serangkaian slide dan mengkloningnya sesuai kebutuhan.
 
-4. **Apa saja masalah umum saat mengkloning slide?**
-   - Jalur berkas yang salah atau dependensi yang hilang dapat menyebabkan kesalahan.
+**Apa saja masalah umum saat mengkloning slide?**  
+Jalur berkas yang salah atau dependensi yang hilang dapat menyebabkan kesalahan.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan tutorial yang lengkap.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk panduan dan tutorial yang lengkap.
 
 ## Sumber daya
 

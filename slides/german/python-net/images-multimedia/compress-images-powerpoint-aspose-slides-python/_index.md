@@ -99,16 +99,22 @@ Mit dieser Anleitung können Sie Bilder in PowerPoint-Präsentationen mit Aspose
 Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationsdateien weiter zu optimieren. Experimentieren Sie mit verschiedenen Bildformaten oder automatisieren Sie den Komprimierungsprozess für mehrere Folien.
 **Probieren Sie es aus**: Beginnen Sie noch heute mit der Komprimierung von Bildern in Ihren Präsentationen, indem Sie diese Lösung implementieren!
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides?**
-   - Eine Bibliothek zum programmgesteuerten Arbeiten mit PowerPoint-Präsentationen.
-2. **Kann ich alle Bilder einer Präsentation auf einmal komprimieren?**
-   - Ja, durchlaufen Sie alle Folien und Bildrahmen, um die Komprimierung anzuwenden.
-3. **Hat die Komprimierung eines Bildes erhebliche Auswirkungen auf dessen Qualität?**
-   - Es kann zu einer gewissen Qualitätsminderung kommen. Wählen Sie einen DPI-Wert, der Größe und Klarheit ins Gleichgewicht bringt.
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
-5. **Wie bewältige ich mehrere Präsentationen gleichzeitig?**
-   - Schreiben Sie Skripte, die zur Stapelverarbeitung die Verzeichnisse mit Ihren PowerPoint-Dateien durchlaufen.
+
+**Was ist Aspose.Slides?**  
+Eine Bibliothek zum programmgesteuerten Arbeiten mit PowerPoint-Präsentationen.
+
+**Kann ich alle Bilder einer Präsentation auf einmal komprimieren?**  
+Ja, durchlaufen Sie alle Folien und Bildrahmen, um die Komprimierung anzuwenden.
+
+**Hat die Komprimierung eines Bildes erhebliche Auswirkungen auf dessen Qualität?**  
+Es kann zu einer gewissen Qualitätsminderung kommen. Wählen Sie einen DPI-Wert, der Größe und Klarheit ins Gleichgewicht bringt.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wie bewältige ich mehrere Präsentationen gleichzeitig?**  
+Schreiben Sie Skripte, die zur Stapelverarbeitung die Verzeichnisse mit Ihren PowerPoint-Dateien durchlaufen.
+
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/python-net/)

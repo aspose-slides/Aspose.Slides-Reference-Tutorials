@@ -143,16 +143,20 @@ Door deze tutorial te volgen, heb je geleerd hoe je een externe werkmap instelt 
 
 ## FAQ-sectie
 
-1. **Hoe kan ik het pad van de externe werkmap bijwerken?**
-   - Wijzig de bestandspadstring binnen `set_external_workbook()` om naar de nieuwe locatie van uw Excel-bestand te verwijzen.
-2. **Wat gebeurt er als het Excel-bestand ontbreekt?**
-   - Zorg ervoor dat het opgegeven bestand bestaat. Anders kan Aspose.Slides een foutmelding geven bij de poging om toegang te krijgen tot gegevens.
-3. **Kan ik meerdere grafieken aan verschillende werkmappen koppelen?**
-   - Ja, elke grafiek kan worden gekoppeld aan een aparte werkmap met behulp van zijn `set_external_workbook()` methode.
-4. **Is automatische gegevensupdate beschikbaar?**
-   - Momenteel ondersteunt de functie het uitschakelen van automatische updates. Controleer de Aspose.Slides-documentatie op updates voor nieuwe functies.
-5. **Hoe los ik verbindingsproblemen met Excel-bestanden op?**
-   - Controleer de bestandspaden en machtigingen en zorg ervoor dat uw Python-omgeving toegang heeft tot de map waarin de werkmap is opgeslagen.
+**Hoe kan ik het pad van de externe werkmap bijwerken?**  
+Wijzig de bestandspadstring binnen `set_external_workbook()` om naar de nieuwe locatie van uw Excel-bestand te verwijzen.
+
+**Wat gebeurt er als het Excel-bestand ontbreekt?**  
+Zorg ervoor dat het opgegeven bestand bestaat. Anders kan Aspose.Slides een foutmelding geven bij de poging om toegang te krijgen tot gegevens.
+
+**Kan ik meerdere grafieken aan verschillende werkmappen koppelen?**  
+Ja, elke grafiek kan worden gekoppeld aan een aparte werkmap met behulp van zijn `set_external_workbook()` methode.
+
+**Is automatische gegevensupdate beschikbaar?**  
+Momenteel ondersteunt de functie het uitschakelen van automatische updates. Controleer de Aspose.Slides-documentatie op updates voor nieuwe functies.
+
+**Hoe los ik verbindingsproblemen met Excel-bestanden op?**  
+Controleer de bestandspaden en machtigingen en zorg ervoor dat uw Python-omgeving toegang heeft tot de map waarin de werkmap is opgeslagen.
 
 ## Bronnen
 

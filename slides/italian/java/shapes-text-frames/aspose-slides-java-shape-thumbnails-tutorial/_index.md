@@ -144,20 +144,20 @@ Pronti a portare la vostra elaborazione di PowerPoint a un livello superiore? Pr
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Java?**
-   - È una potente libreria per creare, modificare e convertire presentazioni a livello di programmazione in Java.
+**A cosa serve Aspose.Slides per Java?**  
+È una potente libreria per creare, modificare e convertire presentazioni a livello di programmazione in Java.
 
-2. **Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**
-   - Elaborare le diapositive in sequenza e rilasciare prontamente le risorse per gestire efficacemente l'utilizzo della memoria.
+**Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**  
+Elaborare le diapositive in sequenza e rilasciare prontamente le risorse per gestire efficacemente l'utilizzo della memoria.
 
-3. **Posso estrarre immagini da tutte le forme in una diapositiva?**
-   - Sì, ma assicurati di controllare il tipo di forma utilizzando `getShapeType()` prima di estrarre un'immagine.
+**Posso estrarre immagini da tutte le forme in una diapositiva?**  
+Sì, ma assicurati di controllare il tipo di forma utilizzando `getShapeType()` prima di estrarre un'immagine.
 
-4. **Sono supportati diversi formati di immagine?**
-   - Aspose.Slides supporta vari formati di immagine come PNG, JPEG, BMP, ecc., tramite `ImageFormat` classe.
+**Sono supportati diversi formati di immagine?**  
+Aspose.Slides supporta vari formati di immagine come PNG, JPEG, BMP, ecc., tramite `ImageFormat` classe.
 
-5. **Cosa succede se riscontro degli errori durante l'implementazione?**
-   - Controllare i problemi comuni, ad esempio i percorsi dei file, e assicurarsi che le forme contengano immagini prima dell'estrazione.
+**Cosa succede se riscontro degli errori durante l'implementazione?**  
+Controllare i problemi comuni, ad esempio i percorsi dei file, e assicurarsi che le forme contengano immagini prima dell'estrazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

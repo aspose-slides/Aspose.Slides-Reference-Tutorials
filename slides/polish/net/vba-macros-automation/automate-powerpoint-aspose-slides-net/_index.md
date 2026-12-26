@@ -143,16 +143,21 @@ W tym samouczku nauczyłeś się, jak automatyzować prezentacje PowerPoint za p
 - Zintegruj te rozwiązania z większymi aplikacjami korporacyjnymi, aby uzyskać kompleksowe zarządzanie dokumentacją.
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Slides?** 
-   Jest zgodny z .NET Framework 4.5 i nowszymi, a także .NET Core 2.0+.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   Tak, dostępna jest wersja próbna umożliwiająca zapoznanie się z podstawowymi funkcjami bez ograniczeń.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   Stosuj praktyki zarządzania pamięcią i ładuj tylko niezbędne dane, gdy jest to możliwe.
-4. **Czy można dostosowywać układy slajdów za pomocą Aspose.Slides?**
-   Oczywiście! Możesz programowo definiować niestandardowe układy dla dostosowanych projektów prezentacji.
-5. **Czy Aspose.Slides można zintegrować z usługami w chmurze?**
-   Tak, obsługuje integrację z różnymi rozwiązaniami do przechowywania danych w chmurze, co umożliwia łatwy dostęp do prezentacji i ich edytowanie.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Slides?**  
+Jest zgodny z .NET Framework 4.5 i nowszymi, a także .NET Core 2.0+.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, dostępna jest wersja próbna umożliwiająca zapoznanie się z podstawowymi funkcjami bez ograniczeń.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Stosuj praktyki zarządzania pamięcią i ładuj tylko niezbędne dane, gdy jest to możliwe.
+
+**Czy można dostosowywać układy slajdów za pomocą Aspose.Slides?**  
+Oczywiście! Możesz programowo definiować niestandardowe układy dla dostosowanych projektów prezentacji.
+
+**Czy Aspose.Slides można zintegrować z usługami w chmurze?**  
+Tak, obsługuje integrację z różnymi rozwiązaniami do przechowywania danych w chmurze, co umożliwia łatwy dostęp do prezentacji i ich edytowanie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

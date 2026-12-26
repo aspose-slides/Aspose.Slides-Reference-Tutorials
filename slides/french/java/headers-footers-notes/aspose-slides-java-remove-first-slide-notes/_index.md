@@ -129,16 +129,21 @@ Vous savez maintenant comment supprimer les notes de la première diapositive av
 Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose.Slides, comme l'ajout d'animations ou la personnalisation programmatique de la mise en page des diapositives. Essayez d'implémenter cette solution dans votre prochain projet pour optimiser votre flux de travail !
 
 ## Section FAQ
-1. **Que faire si je rencontre une erreur « fichier non trouvé » ?**
-   - Assurez-vous que le chemin du fichier est correct et accessible.
-2. **Comment gérer les diapositives sans notes ?**
-   - Vérifiez si `getNotesSlideManager()` renvoie null avant d'appeler `removeNotesSlide()`.
-3. **Cette méthode peut-elle être utilisée pour tous les types de diapositives ?**
-   - Oui, à condition que la diapositive soit associée à une diapositive de notes.
-4. **Quelles versions de Java sont compatibles ?**
-   - JDK 16 est recommandé par Aspose, mais consultez leur documentation pour d'autres versions prises en charge.
-5. **Comment puis-je étendre cette fonctionnalité à plusieurs diapositives ?**
-   - Parcourez toutes les diapositives en utilisant `presentation.getSlides()` et appliquer la même logique.
+
+**Que faire si je rencontre une erreur « fichier non trouvé » ?**  
+Assurez-vous que le chemin du fichier est correct et accessible.
+
+**Comment gérer les diapositives sans notes ?**  
+Vérifiez si `getNotesSlideManager()` renvoie null avant d'appeler `removeNotesSlide()`.
+
+**Cette méthode peut-elle être utilisée pour tous les types de diapositives ?**  
+Oui, à condition que la diapositive soit associée à une diapositive de notes.
+
+**Quelles versions de Java sont compatibles ?**  
+JDK 16 est recommandé par Aspose, mais consultez leur documentation pour d'autres versions prises en charge.
+
+**Comment puis-je étendre cette fonctionnalité à plusieurs diapositives ?**  
+Parcourez toutes les diapositives en utilisant `presentation.getSlides()` et appliquer la même logique.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

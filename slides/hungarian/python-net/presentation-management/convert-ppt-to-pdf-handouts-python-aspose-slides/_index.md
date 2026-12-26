@@ -151,20 +151,20 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 
 ## GYIK szekció
 
-1. **Hogyan konvertálhatok egyszerre több prezentációt?**
-   - Végigmegyünk egy könyvtáron, amely tartalmazza a prezentációidat, és minden fájlra alkalmazzuk a konverziós függvényt.
+**Hogyan konvertálhatok egyszerre több prezentációt?**  
+Végigmegyünk egy könyvtáron, amely tartalmazza a prezentációidat, és minden fájlra alkalmazzuk a konverziós függvényt.
 
-2. **Testreszabhatok többet, mint csak a diaelrendezést?**
-   - Igen, az Aspose.Slides különféle testreszabási lehetőségeket kínál, beleértve a betűtípusokat, színeket és vízjeleket.
+**Testreszabhatok többet, mint csak a diaelrendezést?**  
+Igen, az Aspose.Slides különféle testreszabási lehetőségeket kínál, beleértve a betűtípusokat, színeket és vízjeleket.
 
-3. **Mi van, ha a prezentációm multimédiás elemeket tartalmaz?**
-   - multimédiás tartalmakat jellemzően képi ábrázolásokká alakítják a PDF fájlon belül.
+**Mi van, ha a prezentációm multimédiás elemeket tartalmaz?**  
+multimédiás tartalmakat jellemzően képi ábrázolásokká alakítják a PDF fájlon belül.
 
-4. **Van mód a kiosztott anyag megtekintésére mentés előtt?**
-   - Bár az Aspose.Slides nem támogatja közvetlenül az előnézeteket, a köztes kimeneteket elmentheti ellenőrzés céljából.
+**Van mód a kiosztott anyag megtekintésére mentés előtt?**  
+Bár az Aspose.Slides nem támogatja közvetlenül az előnézeteket, a köztes kimeneteket elmentheti ellenőrzés céljából.
 
-5. **Hogyan kezeljem az összetett formázású prezentációkat?**
-   - Először kis mintákon tesztelje a konverziós folyamatot, és szükség szerint módosítsa a beállításokat.
+**Hogyan kezeljem az összetett formázású prezentációkat?**  
+Először kis mintákon tesztelje a konverziós folyamatot, és szükség szerint módosítsa a beállításokat.
 
 ## Erőforrás
 

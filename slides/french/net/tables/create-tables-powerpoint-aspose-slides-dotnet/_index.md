@@ -146,16 +146,21 @@ Félicitations ! Vous savez maintenant comment créer et personnaliser des tabl
 - Essayez d’intégrer Aspose.Slides dans un projet ou une application plus vaste.
 
 ## Section FAQ
-1. **Puis-je modifier les styles de tableau de manière dynamique ?**
-   - Oui, vous pouvez modifier les propriétés du tableau dans le code avant d’enregistrer la présentation.
-2. **Est-il possible de fusionner plus de deux cellules ?**
-   - Absolument. Ajustez les indices en `MergeCells` pour des gammes plus larges.
-3. **Que faire si je rencontre une erreur d’exécution avec Aspose.Slides ?**
-   - Assurez-vous que toutes les dépendances sont correctement installées et vérifiez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour des solutions.
-4. **Comment puis-je formater du texte dans les cellules d’un tableau ?**
-   - Utilisez le `TextFrame` propriété d'une cellule pour appliquer des styles de police, des tailles et des couleurs.
-5. **Existe-t-il des limitations sur la taille des tableaux avec Aspose.Slides ?**
-   - Bien qu'Aspose.Slides gère bien les grandes présentations, testez toujours les performances avec vos ensembles de données spécifiques.
+
+**Puis-je modifier les styles de tableau de manière dynamique ?**  
+Oui, vous pouvez modifier les propriétés du tableau dans le code avant d’enregistrer la présentation.
+
+**Est-il possible de fusionner plus de deux cellules ?**  
+Absolument. Ajustez les indices en `MergeCells` pour des gammes plus larges.
+
+**Que faire si je rencontre une erreur d’exécution avec Aspose.Slides ?**  
+Assurez-vous que toutes les dépendances sont correctement installées et vérifiez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour des solutions.
+
+**Comment puis-je formater du texte dans les cellules d’un tableau ?**  
+Utilisez le `TextFrame` propriété d'une cellule pour appliquer des styles de police, des tailles et des couleurs.
+
+**Existe-t-il des limitations sur la taille des tableaux avec Aspose.Slides ?**  
+Bien qu'Aspose.Slides gère bien les grandes présentations, testez toujours les performances avec vos ensembles de données spécifiques.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

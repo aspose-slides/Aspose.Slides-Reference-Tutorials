@@ -173,20 +173,20 @@ För att utforska Aspose.Slides möjligheter ytterligare, överväg att utforska
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för full Aspose.Slides-funktionalitet?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/temporary-license/) att ansöka om en kostnadsfri tillfällig licens.
+**Hur får jag en tillfällig licens för full Aspose.Slides-funktionalitet?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/temporary-license/) att ansöka om en kostnadsfri tillfällig licens.
 
-2. **Kan jag använda andra geometriska former med Aspose.Slides?**
-   - Ja, du kan beräkna banor för alla anpassade former och integrera dem på liknande sätt.
+**Kan jag använda andra geometriska former med Aspose.Slides?**  
+Ja, du kan beräkna banor för alla anpassade former och integrera dem på liknande sätt.
 
-3. **Vad ska jag göra om min presentation inte sparas korrekt?**
-   - Kontrollera filbehörigheterna och se till att sökvägen till utdatakatalogen är korrekt.
+**Vad ska jag göra om min presentation inte sparas korrekt?**  
+Kontrollera filbehörigheterna och se till att sökvägen till utdatakatalogen är korrekt.
 
-4. **Är Python det enda språket som stöds av Aspose.Slides?**
-   - Nej, den stöder olika språk inklusive C#, Java och andra.
+**Är Python det enda språket som stöds av Aspose.Slides?**  
+Nej, den stöder olika språk inklusive C#, Java och andra.
 
-5. **Var kan jag hitta fler resurser eller ställa frågor om Aspose.Slides?**
-   - Besök [Asposes dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och [supportforum](https://forum.aspose.com/c/slides/11) för samhällshjälp.
+**Var kan jag hitta fler resurser eller ställa frågor om Aspose.Slides?**  
+Besök [Asposes dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och [supportforum](https://forum.aspose.com/c/slides/11) för samhällshjälp.
 
 ## Resurser
 

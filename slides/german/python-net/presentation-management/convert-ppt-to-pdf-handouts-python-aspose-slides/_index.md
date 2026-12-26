@@ -151,20 +151,20 @@ Erwägen Sie als nächsten Schritt, weitere Funktionen von Aspose.Slides zu erku
 
 ## FAQ-Bereich
 
-1. **Wie konvertiere ich mehrere Präsentationen gleichzeitig?**
-   - Durchlaufen Sie ein Verzeichnis mit Ihren Präsentationen und wenden Sie die Konvertierungsfunktion auf jede Datei an.
+**Wie konvertiere ich mehrere Präsentationen gleichzeitig?**  
+Durchlaufen Sie ein Verzeichnis mit Ihren Präsentationen und wenden Sie die Konvertierungsfunktion auf jede Datei an.
 
-2. **Kann ich mehr als nur das Folienlayout anpassen?**
-   - Ja, Aspose.Slides bietet verschiedene Anpassungsoptionen, einschließlich Schriftarten, Farben und Wasserzeichen.
+**Kann ich mehr als nur das Folienlayout anpassen?**  
+Ja, Aspose.Slides bietet verschiedene Anpassungsoptionen, einschließlich Schriftarten, Farben und Wasserzeichen.
 
-3. **Was ist, wenn meine Präsentation Multimedia-Elemente enthält?**
-   - Multimedia wird normalerweise in Bilddarstellungen innerhalb des PDFs umgewandelt.
+**Was ist, wenn meine Präsentation Multimedia-Elemente enthält?**  
+Multimedia wird normalerweise in Bilddarstellungen innerhalb des PDFs umgewandelt.
 
-4. **Gibt es eine Möglichkeit, das Handout vor dem Speichern in der Vorschau anzuzeigen?**
-   - Obwohl Aspose.Slides Vorschauen nicht direkt unterstützt, können Sie Zwischenausgaben zur Überprüfung speichern.
+**Gibt es eine Möglichkeit, das Handout vor dem Speichern in der Vorschau anzuzeigen?**  
+Obwohl Aspose.Slides Vorschauen nicht direkt unterstützt, können Sie Zwischenausgaben zur Überprüfung speichern.
 
-5. **Wie gehe ich mit Präsentationen mit komplexer Formatierung um?**
-   - Testen Sie Ihren Konvertierungsprozess zunächst an kleinen Stichproben und passen Sie die Einstellungen nach Bedarf an.
+**Wie gehe ich mit Präsentationen mit komplexer Formatierung um?**  
+Testen Sie Ihren Konvertierungsprozess zunächst an kleinen Stichproben und passen Sie die Einstellungen nach Bedarf an.
 
 ## Ressourcen
 

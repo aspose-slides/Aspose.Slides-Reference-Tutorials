@@ -142,16 +142,21 @@ Bước tiếp theo là khám phá thêm nhiều tính năng khác do Aspose.Sli
 ## Phần Câu hỏi thường gặp
 
 Sau đây là một số câu hỏi thường gặp để hướng dẫn bạn thêm:
-1. **Làm thế nào tôi có thể chuyển đổi nhiều tệp PPT cùng lúc?**
-   - Sử dụng cấu trúc vòng lặp để lặp qua một thư mục tệp, áp dụng quy trình chuyển đổi cho từng tệp.
-2. **Tôi có thể điều chỉnh chất lượng đầu ra của TIFF không?**
-   - Có, hãy khám phá các thiết lập bổ sung trong `Export` phương pháp tinh chỉnh chất lượng và độ phân giải hình ảnh.
-3. **Aspose.Slides có tương thích với các phiên bản cũ hơn của .NET Framework không?**
-   - Kiểm tra ma trận tương thích trên trang web của Aspose để biết thông tin chi tiết về hỗ trợ khung cụ thể.
-4. **Tôi phải làm sao nếu gặp phải vấn đề về cấp phép trong quá trình phát triển?**
-   - Đảm bảo giấy phép dùng thử hoặc tạm thời của bạn được áp dụng đúng trong dự án của bạn và tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-5. **Làm thế nào tôi có thể chuyển đổi các tệp PPTX có nội dung đa phương tiện nhúng sang TIFF?**
-   - Quá trình chuyển đổi sẽ xử lý các thành phần phương tiện cơ bản; đảm bảo mọi phương tiện đều được hỗ trợ trong định dạng TIFF.
+
+**Làm thế nào tôi có thể chuyển đổi nhiều tệp PPT cùng lúc?**  
+Sử dụng cấu trúc vòng lặp để lặp qua một thư mục tệp, áp dụng quy trình chuyển đổi cho từng tệp.
+
+**Tôi có thể điều chỉnh chất lượng đầu ra của TIFF không?**  
+Có, hãy khám phá các thiết lập bổ sung trong `Export` phương pháp tinh chỉnh chất lượng và độ phân giải hình ảnh.
+
+**Aspose.Slides có tương thích với các phiên bản cũ hơn của .NET Framework không?**  
+Kiểm tra ma trận tương thích trên trang web của Aspose để biết thông tin chi tiết về hỗ trợ khung cụ thể.
+
+**Tôi phải làm sao nếu gặp phải vấn đề về cấp phép trong quá trình phát triển?**  
+Đảm bảo giấy phép dùng thử hoặc tạm thời của bạn được áp dụng đúng trong dự án của bạn và tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+
+**Làm thế nào tôi có thể chuyển đổi các tệp PPTX có nội dung đa phương tiện nhúng sang TIFF?**  
+Quá trình chuyển đổi sẽ xử lý các thành phần phương tiện cơ bản; đảm bảo mọi phương tiện đều được hỗ trợ trong định dạng TIFF.
 
 ## Tài nguyên
 

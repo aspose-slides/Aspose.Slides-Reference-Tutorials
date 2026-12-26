@@ -154,16 +154,21 @@ En suivant ce guide, vous pouvez cloner efficacement des diapositives et leurs m
 Prêt à essayer cette solution ? Commencez dès aujourd'hui à installer Aspose.Slides dans votre projet !
 
 ## Section FAQ
-1. **Quelle est la version Java minimale requise pour Aspose.Slides ?**
-   - Aspose.Slides pour Java nécessite JDK 7 ou supérieur.
-2. **Puis-je cloner plusieurs diapositives à la fois ?**
-   - Oui, vous pouvez parcourir la collection de diapositives et cloner chacune d'elles selon vos besoins.
-3. **Comment gérer les exceptions lors du clonage ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
-4. **Existe-t-il une limite au nombre de diapositives que je peux cloner ?**
-   - La seule limitation est la mémoire disponible de votre système ; les présentations plus volumineuses nécessitent plus de ressources.
-5. **Aspose.Slides peut-il être utilisé à des fins commerciales ?**
-   - Oui, après avoir acquis une licence commerciale auprès d'Aspose.
+
+**Quelle est la version Java minimale requise pour Aspose.Slides ?**  
+Aspose.Slides pour Java nécessite JDK 7 ou supérieur.
+
+**Puis-je cloner plusieurs diapositives à la fois ?**  
+Oui, vous pouvez parcourir la collection de diapositives et cloner chacune d'elles selon vos besoins.
+
+**Comment gérer les exceptions lors du clonage ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
+
+**Existe-t-il une limite au nombre de diapositives que je peux cloner ?**  
+La seule limitation est la mémoire disponible de votre système ; les présentations plus volumineuses nécessitent plus de ressources.
+
+**Aspose.Slides peut-il être utilisé à des fins commerciales ?**  
+Oui, après avoir acquis une licence commerciale auprès d'Aspose.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

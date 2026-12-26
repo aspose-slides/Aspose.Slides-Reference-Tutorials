@@ -130,16 +130,21 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für .NET bestimmte Datenpunkte von
 Sind Sie bereit, dieses Wissen in die Tat umzusetzen? Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Kann ich alle Datenpunkte auf einmal löschen?**
-   - Ja, verwenden `chart.ChartData.Series[0].DataPoints.Clear()` um alle Datenpunkte aus einer Reihe zu entfernen.
-2. **Ist es möglich, mehrere Diagramme innerhalb einer Präsentation zu ändern?**
-   - Absolut! Iterieren Sie über Folien- und Formensammlungen, um auf jedes Diagramm zuzugreifen und es zu ändern.
-3. **Wie gehe ich mit Ausnahmen während Dateivorgängen um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Fehler im Zusammenhang mit dem Dateizugriff oder ungültigen Formaten zu verwalten.
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**
-   - Stellen Sie sicher, dass Ihre Entwicklungsumgebung .NET Framework 4.5+ unterstützt und über ausreichend Speicher für große Präsentationen verfügt.
-5. **Kann ich Aspose.Slides in einer Webanwendung verwenden?**
-   - Ja, es ist vollständig mit ASP.NET-Anwendungen kompatibel und ermöglicht serverseitige Präsentationsmanipulationen.
+
+**Kann ich alle Datenpunkte auf einmal löschen?**  
+Ja, verwenden `chart.ChartData.Series[0].DataPoints.Clear()` um alle Datenpunkte aus einer Reihe zu entfernen.
+
+**Ist es möglich, mehrere Diagramme innerhalb einer Präsentation zu ändern?**  
+Absolut! Iterieren Sie über Folien- und Formensammlungen, um auf jedes Diagramm zuzugreifen und es zu ändern.
+
+**Wie gehe ich mit Ausnahmen während Dateivorgängen um?**  
+Verwenden Sie Try-Catch-Blöcke, um Fehler im Zusammenhang mit dem Dateizugriff oder ungültigen Formaten zu verwalten.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides?**  
+Stellen Sie sicher, dass Ihre Entwicklungsumgebung .NET Framework 4.5+ unterstützt und über ausreichend Speicher für große Präsentationen verfügt.
+
+**Kann ich Aspose.Slides in einer Webanwendung verwenden?**  
+Ja, es ist vollständig mit ASP.NET-Anwendungen kompatibel und ermöglicht serverseitige Präsentationsmanipulationen.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen finden Sie unter [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/).

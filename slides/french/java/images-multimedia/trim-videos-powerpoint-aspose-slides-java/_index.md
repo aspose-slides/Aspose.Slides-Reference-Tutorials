@@ -164,20 +164,20 @@ Prêt à améliorer vos présentations ? Essayez cette implémentation et déco
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante pour gérer les présentations PowerPoint dans les applications Java.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint dans les applications Java.
 
-2. **Comment puis-je intégrer des vidéos dans mes présentations en utilisant Aspose.Slides ?**
-   - Suivez les étapes décrites pour ajouter et découper du contenu vidéo de manière transparente.
+**Comment puis-je intégrer des vidéos dans mes présentations en utilisant Aspose.Slides ?**  
+Suivez les étapes décrites pour ajouter et découper du contenu vidéo de manière transparente.
 
-3. **Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-   - Oui, il prend en charge plusieurs plates-formes, notamment .NET, C++, Python, etc.
+**Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, il prend en charge plusieurs plates-formes, notamment .NET, C++, Python, etc.
 
-4. **Quels sont les problèmes courants lors de l’ajout de vidéos ?**
-   - Des chemins de fichiers incorrects ou des formats non pris en charge peuvent entraîner des erreurs ; vérifiez-les toujours en premier.
+**Quels sont les problèmes courants lors de l’ajout de vidéos ?**  
+Des chemins de fichiers incorrects ou des formats non pris en charge peuvent entraîner des erreurs ; vérifiez-les toujours en premier.
 
-5. **Comment optimiser les performances d'une présentation avec Aspose.Slides ?**
-   - Utilisez des fichiers vidéo compressés et gérez efficacement la mémoire en supprimant correctement les objets.
+**Comment optimiser les performances d'une présentation avec Aspose.Slides ?**  
+Utilisez des fichiers vidéo compressés et gérez efficacement la mémoire en supprimant correctement les objets.
 
 ## Ressources
 - [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

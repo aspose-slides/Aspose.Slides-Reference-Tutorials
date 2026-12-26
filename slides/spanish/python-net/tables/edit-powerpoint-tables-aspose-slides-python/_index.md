@@ -140,16 +140,20 @@ Ya aprendió a eliminar filas y columnas específicas de tablas en PowerPoint co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la duración de la licencia predeterminada para Aspose.Slides?**
-   - Una licencia temporal se puede utilizar sin limitaciones durante 30 días.
-2. **¿Puedo usar Aspose.Slides en varias máquinas?**
-   - Sí, siempre que tenga una clave de licencia válida que respalde su caso de uso.
-3. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Procese las diapositivas en lotes y administre la memoria cerrando objetos cuando termine.
-4. **¿Aspose.Slides es compatible con todas las versiones de PowerPoint?**
-   - Es compatible con la mayoría de las versiones más recientes, pero consulte la documentación para obtener detalles de compatibilidad.
-5. **¿Qué debo hacer si una fila o columna no se elimina como se esperaba?**
-   - Verifique los índices y asegúrese de que la tabla exista en su diapositiva antes de intentar realizar modificaciones.
+**¿Cuál es la duración de la licencia predeterminada para Aspose.Slides?**  
+Una licencia temporal se puede utilizar sin limitaciones durante 30 días.
+
+**¿Puedo usar Aspose.Slides en varias máquinas?**  
+Sí, siempre que tenga una clave de licencia válida que respalde su caso de uso.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Procese las diapositivas en lotes y administre la memoria cerrando objetos cuando termine.
+
+**¿Aspose.Slides es compatible con todas las versiones de PowerPoint?**  
+Es compatible con la mayoría de las versiones más recientes, pero consulte la documentación para obtener detalles de compatibilidad.
+
+**¿Qué debo hacer si una fila o columna no se elimina como se esperaba?**  
+Verifique los índices y asegúrese de que la tabla exista en su diapositiva antes de intentar realizar modificaciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -153,20 +153,20 @@ Consider exploring further features within the Aspose.Slides library to enhance 
 
 ## FAQ Section
 
-1. **What are master slides?**
-   - Master slides act as templates that define the design and layout used throughout a PowerPoint presentation.
+**What are master slides?**  
+Master slides act as templates that define the design and layout used throughout a PowerPoint presentation.
 
-2. **How do I apply a license for Aspose.Slides?**
-   - Follow the steps outlined in the "Setting Up Aspose.Slides for .NET" section to apply your purchased or trial license file.
+**How do I apply a license for Aspose.Slides?**  
+Follow the steps outlined in the "Setting Up Aspose.Slides for .NET" section to apply your purchased or trial license file.
 
-3. **Can this optimization improve loading times?**
-   - Yes, removing unused content reduces file size and can lead to faster load times during presentations.
+**Can this optimization improve loading times?**  
+Yes, removing unused content reduces file size and can lead to faster load times during presentations.
 
-4. **Is it safe to remove master slides automatically?**
-   - Aspose.Slides ensures that only truly unused master slides are removed, safeguarding your presentation's integrity.
+**Is it safe to remove master slides automatically?**  
+Aspose.Slides ensures that only truly unused master slides are removed, safeguarding your presentation's integrity.
 
-5. **How do I handle large presentations with many slides?**
-   - Consider breaking down large presentations into smaller segments or optimizing incrementally to manage resource usage effectively.
+**How do I handle large presentations with many slides?**  
+Consider breaking down large presentations into smaller segments or optimizing incrementally to manage resource usage effectively.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

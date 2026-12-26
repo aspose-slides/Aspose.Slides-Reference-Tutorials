@@ -139,16 +139,20 @@ Sinta-se à vontade para experimentar esta solução e adaptá-la às suas neces
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides Java?**
-   - Uma biblioteca para gerenciar apresentações do PowerPoint em aplicativos Java.
-2. **Posso extrair áudio de qualquer hiperlink em um slide?**
-   - Somente hiperlinks contendo som incorporado podem ser processados.
-3. **Como lidar com arquivos grandes de forma eficiente?**
-   - Use fluxos em buffer e garanta o gerenciamento adequado dos recursos.
-4. **O que devo fazer se o arquivo extraído estiver corrompido?**
-   - Verifique a integridade da apresentação de entrada e garanta que todos os recursos sejam gerenciados corretamente durante a extração.
-5. **Esse método também pode ser usado para arquivos de vídeo?**
-   - O Aspose.Slides suporta vários elementos multimídia, mas métodos específicos são necessários para diferentes tipos, como vídeos.
+**O que é Aspose.Slides Java?**  
+Uma biblioteca para gerenciar apresentações do PowerPoint em aplicativos Java.
+
+**Posso extrair áudio de qualquer hiperlink em um slide?**  
+Somente hiperlinks contendo som incorporado podem ser processados.
+
+**Como lidar com arquivos grandes de forma eficiente?**  
+Use fluxos em buffer e garanta o gerenciamento adequado dos recursos.
+
+**O que devo fazer se o arquivo extraído estiver corrompido?**  
+Verifique a integridade da apresentação de entrada e garanta que todos os recursos sejam gerenciados corretamente durante a extração.
+
+**Esse método também pode ser usado para arquivos de vídeo?**  
+O Aspose.Slides suporta vários elementos multimídia, mas métodos específicos são necessários para diferentes tipos, como vídeos.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

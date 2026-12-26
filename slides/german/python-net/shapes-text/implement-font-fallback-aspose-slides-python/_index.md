@@ -89,11 +89,22 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python Sch
 - Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationsmöglichkeiten zu verbessern.
 Bereit zum Ausprobieren? Setzen Sie diese Schritte in Ihrem nächsten Projekt um und erleben Sie den Unterschied!
 ## FAQ-Bereich
-1. **Was ist eine Font-Fallback-Regel?** Eine Regel, die alternative Schriftarten für nicht unterstützte Unicode-Bereiche angibt.
-2. **Wie installiere ich Aspose.Slides für Python?** Verwenden `pip install aspose.slides` um es über Pip zu installieren.
-3. **Kann ich in einer Regel mehrere Fallback-Schriftarten verwenden?** Ja, Sie können eine durch Kommas getrennte Liste von Ersatzschriftarten angeben.
-4. **Was ist, wenn die Ersatzschriftart auch nicht verfügbar ist?** Das System versucht, andere installierte Schriftarten zu verwenden oder greift standardmäßig auf eine Basisschriftart zurück.
-5. **Wie erhalte ich eine Aspose-Lizenz für die volle Funktionalität?** Besuchen Sie die Kaufseite von Aspose, um eine dauerhafte Lizenz zu erwerben.
+
+**Was ist eine Font-Fallback-Regel?**  
+Eine Regel, die alternative Schriftarten für nicht unterstützte Unicode-Bereiche angibt.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es über Pip zu installieren.
+
+**Kann ich in einer Regel mehrere Fallback-Schriftarten verwenden?**  
+Ja, Sie können eine durch Kommas getrennte Liste von Ersatzschriftarten angeben.
+
+**Was ist, wenn die Ersatzschriftart auch nicht verfügbar ist?**  
+Das System versucht, andere installierte Schriftarten zu verwenden oder greift standardmäßig auf eine Basisschriftart zurück.
+
+**Wie erhalte ich eine Aspose-Lizenz für die volle Funktionalität?**  
+Besuchen Sie die Kaufseite von Aspose, um eine dauerhafte Lizenz zu erwerben.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Herunterladen](https://releases.aspose.com/slides/python-net/)

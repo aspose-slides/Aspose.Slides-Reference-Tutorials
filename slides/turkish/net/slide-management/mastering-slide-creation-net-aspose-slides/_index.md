@@ -237,11 +237,12 @@ Artık Aspose.Slides for .NET'i kullanarak sunumları programatik olarak nasıl 
 Bu teknikleri projelerinizde uygulamaya hazır mısınız? Daha fazla dokümantasyona göz atın ve bu çözümü bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET'i Linux'ta kullanabilir miyim?**  
-   Evet, Aspose.Slides .NET Core ile tam uyumludur ve bu sayede Linux da dahil olmak üzere tüm platformlarda kullanılabilir.
 
-2. **Aspose.Slides for .NET'i kullanmak için sistem gereksinimleri nelerdir?**  
-   Sisteminizde desteklenen bir .NET framework veya .NET Core sürümünün ve Visual Studio veya başka bir C# uyumlu IDE'nin yüklü olduğundan emin olun.
+**Aspose.Slides for .NET'i Linux'ta kullanabilir miyim?**  
+Evet, Aspose.Slides .NET Core ile tam uyumludur ve bu sayede Linux da dahil olmak üzere tüm platformlarda kullanılabilir.
 
-3. **C# dışında başka programlama dilleri için destek var mı?**  
-   Öncelikle C# ile kullanılmak üzere tasarlanmış olsa da Aspose.Slides, VB.NET gibi desteklenen diğer dillerin kullanıldığı projelere entegre edilebilir.
+**Aspose.Slides for .NET'i kullanmak için sistem gereksinimleri nelerdir?**  
+Sisteminizde desteklenen bir .NET framework veya .NET Core sürümünün ve Visual Studio veya başka bir C# uyumlu IDE'nin yüklü olduğundan emin olun.
+
+**C# dışında başka programlama dilleri için destek var mı?**  
+Öncelikle C# ile kullanılmak üzere tasarlanmış olsa da Aspose.Slides, VB.NET gibi desteklenen diğer dillerin kullanıldığı projelere entegre edilebilir.

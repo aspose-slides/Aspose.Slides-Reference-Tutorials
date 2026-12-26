@@ -151,16 +151,21 @@ presentation.save(updated_output_path, slides.export.SaveFormat.PPTX)
 準備好嘗試了嗎？開始實施並了解 Aspose.Slides 如何簡化您的工作流程！
 
 ## 常見問題部分
-1. **Aspose.Slides for Python 用於什麼？**
-   - 它用於以程式設計方式管理 PowerPoint 文件，包括轉換格式和操作幻燈片。
-2. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以嘗試免費試用版來探索其功能。
-3. **如何將簡報轉換為其他文件格式？**
-   - 使用 `save` 方法中使用不同的參數 `SaveFormat` 班級。
-4. **使用 Aspose.Slides 時常見錯誤有哪些？**
-   - 常見問題包括路徑規範不正確和文件操作期間未處理的異常。
-5. **我可以為新投影片新增自訂內容嗎？**
-   - 是的，您可以透過以程式設計方式新增形狀、文字或其他元素來自訂投影片。
+
+**Aspose.Slides for Python 用於什麼？**  
+它用於以程式設計方式管理 PowerPoint 文件，包括轉換格式和操作幻燈片。
+
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以嘗試免費試用版來探索其功能。
+
+**如何將簡報轉換為其他文件格式？**  
+使用 `save` 方法中使用不同的參數 `SaveFormat` 班級。
+
+**使用 Aspose.Slides 時常見錯誤有哪些？**  
+常見問題包括路徑規範不正確和文件操作期間未處理的異常。
+
+**我可以為新投影片新增自訂內容嗎？**  
+是的，您可以透過以程式設計方式新增形狀、文字或其他元素來自訂投影片。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/slides/python-net/)

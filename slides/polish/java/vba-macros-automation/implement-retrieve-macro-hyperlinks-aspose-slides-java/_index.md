@@ -148,16 +148,21 @@ Podczas korzystania z Aspose.Slides dla Java należy wziąć pod uwagę następu
 tym samouczku przyjrzeliśmy się sposobowi dodawania i pobierania hiperłączy makro za pomocą Aspose.Slides dla Java. Wykonując te kroki, możesz tworzyć interaktywne i dynamiczne prezentacje, które zwiększają zaangażowanie użytkowników. Aby uzyskać dalsze informacje, rozważ zanurzenie się w dodatkowych funkcjach Aspose.Slides lub zintegrowanie go z innymi systemami.
 
 ## Sekcja FAQ
-1. **Czym jest makrohiperłącze?**
-   - Makro hiperłącze uruchamia określony kod po kliknięciu w prezentacji.
-2. **Jak mogę zmienić rozmiar i położenie kształtów na slajdach?**
-   - Użyj `addAutoShape` parametry metody umożliwiające dostosowanie wymiarów i pozycjonowania.
-3. **Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**
-   - Tak, ale pamiętaj, aby postępować zgodnie z najlepszymi praktykami zarządzania pamięcią.
-4. **Co zrobić, jeśli podczas ustawiania hiperłącza wystąpi błąd?**
-   - Sprawdź, czy kształt został poprawnie dodany i czy nazwa makra istnieje.
-5. **Gdzie mogę dowiedzieć się więcej o zaawansowanych funkcjach Aspose.Slides?**
-   - Badać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czym jest makrohiperłącze?**  
+Makro hiperłącze uruchamia określony kod po kliknięciu w prezentacji.
+
+**Jak mogę zmienić rozmiar i położenie kształtów na slajdach?**  
+Użyj `addAutoShape` parametry metody umożliwiające dostosowanie wymiarów i pozycjonowania.
+
+**Czy Aspose.Slides radzi sobie wydajnie z dużymi prezentacjami?**  
+Tak, ale pamiętaj, aby postępować zgodnie z najlepszymi praktykami zarządzania pamięcią.
+
+**Co zrobić, jeśli podczas ustawiania hiperłącza wystąpi błąd?**  
+Sprawdź, czy kształt został poprawnie dodany i czy nazwa makra istnieje.
+
+**Gdzie mogę dowiedzieć się więcej o zaawansowanych funkcjach Aspose.Slides?**  
+Badać [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowy przewodnik po korzystaniu z Aspose.Slides dla Java: [Oficjalna dokumentacja](https://reference.aspose.com/slides/java/)

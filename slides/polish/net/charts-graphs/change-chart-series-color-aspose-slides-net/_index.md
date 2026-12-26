@@ -140,16 +140,20 @@ Kolejne kroki obejmują zapoznanie się z innymi możliwościami dostosowywania 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Slides w projekcie .NET Core?**
-   - Użyj `dotnet add package` polecenie pokazane wcześniej, aby zintegrować je bezproblemowo.
-2. **Czy mogę zmieniać kolory wielu punktów danych jednocześnie?**
-   - Tak, przejrzyj punkty danych i zastosuj zmiany w ramach tej pętli.
-3. **Czy istnieje limit liczby wykresów, które mogę modyfikować w prezentacji?**
-   - Nie ma tu żadnych ograniczeń, ale wydajność może się różnić w przypadku bardzo dużych prezentacji.
-4. **Jak cofnąć zmiany, jeśli kolor wygląda nieprawidłowo?**
-   - Wystarczy ponownie załadować oryginalny plik i zastosować niezbędne modyfikacje.
-5. **Jakie inne funkcje oferuje Aspose.Slides?**
-   - Obsługuje szeroką gamę funkcji, w tym edytowanie slajdów, formatowanie tekstu i zarządzanie multimediami.
+**Jak zainstalować Aspose.Slides w projekcie .NET Core?**  
+Użyj `dotnet add package` polecenie pokazane wcześniej, aby zintegrować je bezproblemowo.
+
+**Czy mogę zmieniać kolory wielu punktów danych jednocześnie?**  
+Tak, przejrzyj punkty danych i zastosuj zmiany w ramach tej pętli.
+
+**Czy istnieje limit liczby wykresów, które mogę modyfikować w prezentacji?**  
+Nie ma tu żadnych ograniczeń, ale wydajność może się różnić w przypadku bardzo dużych prezentacji.
+
+**Jak cofnąć zmiany, jeśli kolor wygląda nieprawidłowo?**  
+Wystarczy ponownie załadować oryginalny plik i zastosować niezbędne modyfikacje.
+
+**Jakie inne funkcje oferuje Aspose.Slides?**  
+Obsługuje szeroką gamę funkcji, w tym edytowanie slajdów, formatowanie tekstu i zarządzanie multimediami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

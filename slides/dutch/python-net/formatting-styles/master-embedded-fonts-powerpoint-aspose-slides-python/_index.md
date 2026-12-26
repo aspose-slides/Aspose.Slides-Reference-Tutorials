@@ -146,16 +146,20 @@ Wij moedigen u aan om deze technieken in uw projecten te implementeren en de ver
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat lettertypen correct worden verwijderd?**
-   Controleer de verwijdering door de lijst met ingesloten lettertypen te controleren na het uitvoeren `remove_embedded_font()`.
-2. **Kan deze methode ook voor PDF's worden gebruikt?**
-   Ja, Aspose.Slides ondersteunt vergelijkbare bewerkingen voor PDF-documenten, hoewel er mogelijk aanvullende stappen nodig zijn.
-3. **Wat moet ik doen als ik fouten tegenkom tijdens het verwijderen van het lettertype?**
-   Controleer of het presentatiebestand niet beschadigd is en of u over de juiste rechten beschikt om het te wijzigen.
-4. **Zit er een limiet aan het aantal lettertypen dat ik kan insluiten?**
-   Hoewel Aspose.Slides geen strikte limieten hanteert, kan het insluiten van te veel lettertypen de prestaties beïnvloeden en de bestandsgrootte vergroten.
-5. **Hoe los ik problemen met de weergave van lettertypen op?**
-   Controleer op updates in de Aspose.Slides-bibliotheek en raadpleeg de ondersteuningsforums voor specifieke begeleiding.
+**Hoe zorg ik ervoor dat lettertypen correct worden verwijderd?**  
+Controleer de verwijdering door de lijst met ingesloten lettertypen te controleren na het uitvoeren `remove_embedded_font()`.
+
+**Kan deze methode ook voor PDF's worden gebruikt?**  
+Ja, Aspose.Slides ondersteunt vergelijkbare bewerkingen voor PDF-documenten, hoewel er mogelijk aanvullende stappen nodig zijn.
+
+**Wat moet ik doen als ik fouten tegenkom tijdens het verwijderen van het lettertype?**  
+Controleer of het presentatiebestand niet beschadigd is en of u over de juiste rechten beschikt om het te wijzigen.
+
+**Zit er een limiet aan het aantal lettertypen dat ik kan insluiten?**  
+Hoewel Aspose.Slides geen strikte limieten hanteert, kan het insluiten van te veel lettertypen de prestaties beïnvloeden en de bestandsgrootte vergroten.
+
+**Hoe los ik problemen met de weergave van lettertypen op?**  
+Controleer op updates in de Aspose.Slides-bibliotheek en raadpleeg de ondersteuningsforums voor specifieke begeleiding.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides Python .NET-documentatie](https://reference.aspose.com/slides/python-net/)

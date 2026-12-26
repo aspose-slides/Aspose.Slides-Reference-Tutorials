@@ -206,5 +206,5 @@ Bereit, diese Techniken in die Praxis umzusetzen? Beginnen Sie damit, sie bei Ih
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich die Schriftgröße für den gesamten Text in einer Tabellenzelle?**
-   - Verwenden `PortionFormat.setFontHeight()` um die gewünschte Schrifthöhe für alle Zellen festzulegen.
+**Wie ändere ich die Schriftgröße für den gesamten Text in einer Tabellenzelle?**  
+Verwenden `PortionFormat.setFontHeight()` um die gewünschte Schrifthöhe für alle Zellen festzulegen.

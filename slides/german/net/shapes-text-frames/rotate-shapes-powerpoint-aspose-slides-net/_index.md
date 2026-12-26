@@ -134,20 +134,20 @@ Zu den nächsten Schritten gehört es, tiefer in die umfangreichen Funktionen vo
 
 ## FAQ-Bereich
 
-1. **Kann ich andere Formen als Rechtecke drehen?**
-   Ja, wenden Sie dieselbe Rotationslogik auf jede von Aspose.Slides unterstützte Autoform an.
+**Kann ich andere Formen als Rechtecke drehen?**  
+Ja, wenden Sie dieselbe Rotationslogik auf jede von Aspose.Slides unterstützte Autoform an.
 
-2. **Was ist, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**
-   Stellen Sie sicher, dass Ihre `dataDir` Der Pfad ist korrekt und zugänglich.
+**Was ist, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihre `dataDir` Der Pfad ist korrekt und zugänglich.
 
-3. **Wie drehe ich eine Form in einen beliebigen Winkel?**
-   Legen Sie die `Rotation` -Eigenschaft auf jeden gewünschten Wert in Grad.
+**Wie drehe ich eine Form in einen beliebigen Winkel?**  
+Legen Sie die `Rotation` -Eigenschaft auf jeden gewünschten Wert in Grad.
 
-4. **Ist Aspose.Slides für .NET für große Präsentationen geeignet?**
-   Ja, aber berücksichtigen Sie die zuvor erwähnten Techniken zur Leistungsoptimierung.
+**Ist Aspose.Slides für .NET für große Präsentationen geeignet?**  
+Ja, aber berücksichtigen Sie die zuvor erwähnten Techniken zur Leistungsoptimierung.
 
-5. **Welche Alternativen gibt es zu Aspose.Slides?**
-   Bibliotheken wie OpenXML SDK oder Microsoft Interop können PowerPoint-Dateien auch mit unterschiedlichen Ansätzen und Setups bearbeiten.
+**Welche Alternativen gibt es zu Aspose.Slides?**  
+Bibliotheken wie OpenXML SDK oder Microsoft Interop können PowerPoint-Dateien auch mit unterschiedlichen Ansätzen und Setups bearbeiten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

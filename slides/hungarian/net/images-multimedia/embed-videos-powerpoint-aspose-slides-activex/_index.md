@@ -146,20 +146,20 @@ Ez az oktatóanyag a PowerPoint sablonok létrehozását, a diák ActiveX-vezér
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a beállítási szakaszban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a beállítási szakaszban leírtak szerint.
 
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Ingyenes próbaverzió érhető el, de érdemes lehet licencet vásárolni a kibővített funkciókhoz.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Ingyenes próbaverzió érhető el, de érdemes lehet licencet vásárolni a kibővített funkciókhoz.
 
-3. **Milyen típusú médiafájlok csatolhatók ActiveX-vezérlők segítségével?**
-   - A támogatott formátumú, például MP4-es videók közvetlenül csatolhatók a prezentációhoz.
+**Milyen típusú médiafájlok csatolhatók ActiveX-vezérlők segítségével?**  
+A támogatott formátumú, például MP4-es videók közvetlenül csatolhatók a prezentációhoz.
 
-4. **Hogyan oldhatom meg a hiányzó videókat a prezentációmban?**
-   - Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a PowerPoint támogatja a használt videoformátumot.
+**Hogyan oldhatom meg a hiányzó videókat a prezentációmban?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a PowerPoint támogatja a használt videoformátumot.
 
-5. **Az Aspose.Slides kompatibilis az összes .NET verzióval?**
-   - Számos .NET környezettel kompatibilis, beleértve a .NET Framework és a .NET Core/5+ rendszereket.
+**Az Aspose.Slides kompatibilis az összes .NET verzióval?**  
+Számos .NET környezettel kompatibilis, beleértve a .NET Framework és a .NET Core/5+ rendszereket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

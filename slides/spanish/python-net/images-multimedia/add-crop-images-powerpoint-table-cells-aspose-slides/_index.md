@@ -129,16 +129,21 @@ Ya dominas la adición y el recorte de imágenes dentro de las celdas de una tab
 **Próximos pasos**Experimente con diferentes formatos de imagen y explore capacidades adicionales de Aspose.Slides para mejorar aún más sus habilidades de presentación.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, comience con una licencia temporal o utilice la versión de evaluación.
-2. **¿Cómo manejo diferentes formatos de imagen?**
-   - Aspose.Slides admite varios formatos como JPEG, PNG y GIF. Asegúrate de que tus imágenes sean compatibles comprobando su formato antes de cargarlas.
-3. **¿Es posible ajustar el tamaño de la tabla dinámicamente según el contenido?**
-   - Sí, configure programáticamente el tamaño de las celdas según las dimensiones de la imagen u otros contenidos.
-4. **¿Qué pasa si encuentro un error con la licencia?**
-   - Verifique la ruta del archivo de licencia y asegúrese de que su suscripción esté activa.
-5. **¿Cómo puedo recortar imágenes a dimensiones específicas?**
-   - Usar `crop_right`, `crop_left`, `crop_top`, y `crop_bottom` Propiedades para especificar parámetros de recorte exactos en puntos.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, comience con una licencia temporal o utilice la versión de evaluación.
+
+**¿Cómo manejo diferentes formatos de imagen?**  
+Aspose.Slides admite varios formatos como JPEG, PNG y GIF. Asegúrate de que tus imágenes sean compatibles comprobando su formato antes de cargarlas.
+
+**¿Es posible ajustar el tamaño de la tabla dinámicamente según el contenido?**  
+Sí, configure programáticamente el tamaño de las celdas según las dimensiones de la imagen u otros contenidos.
+
+**¿Qué pasa si encuentro un error con la licencia?**  
+Verifique la ruta del archivo de licencia y asegúrese de que su suscripción esté activa.
+
+**¿Cómo puedo recortar imágenes a dimensiones específicas?**  
+Usar `crop_right`, `crop_left`, `crop_top`, y `crop_bottom` Propiedades para especificar parámetros de recorte exactos en puntos.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

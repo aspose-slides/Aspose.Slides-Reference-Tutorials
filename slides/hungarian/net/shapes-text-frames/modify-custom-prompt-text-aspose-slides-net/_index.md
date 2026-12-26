@@ -137,16 +137,21 @@ Fedezze fel az Aspose.Slides további funkcióit, vagy integrálja más rendszer
 Javasoljuk, hogy próbáld ki most a saját PowerPoint-diáid szerkesztését! Ha bármilyen kérdésed van, nyugodtan tekintsd meg forrásainkat, vagy keress minket a támogatási fórumokon.
 
 ## GYIK szekció
-1. **Módosíthatom a szöveget minden típusú helyőrzőben?**
-   - Igen, amennyiben az Aspose.Slides felismeri őket, és át lehet őket másolni rájuk. `AutoShape`.
-2. **Lehetséges több dián is módosítani a prompt szövegét?**
-   - Feltétlenül! Bővítsd a ciklust, hogy az összes dián végighaladjon.
-3. **Hogyan kezelhetem az egyéni elrendezéseket?**
-   - Az egyéni elrendezésekhez szükség lehet a helyőrzők manuális azonosítására.
-4. **Mi van, ha a prezentációm nem töltődik be?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a megfelelő jogosultságokkal.
-5. **Működik az Aspose.Slides felhőalapú tárhellyel?**
-   - Igen, zökkenőmentes működés érdekében integrálható különféle felhőszolgáltatásokkal.
+
+**Módosíthatom a szöveget minden típusú helyőrzőben?**  
+Igen, amennyiben az Aspose.Slides felismeri őket, és át lehet őket másolni rájuk. `AutoShape`.
+
+**Lehetséges több dián is módosítani a prompt szövegét?**  
+Feltétlenül! Bővítsd a ciklust, hogy az összes dián végighaladjon.
+
+**Hogyan kezelhetem az egyéni elrendezéseket?**  
+Az egyéni elrendezésekhez szükség lehet a helyőrzők manuális azonosítására.
+
+**Mi van, ha a prezentációm nem töltődik be?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a megfelelő jogosultságokkal.
+
+**Működik az Aspose.Slides felhőalapú tárhellyel?**  
+Igen, zökkenőmentes működés érdekében integrálható különféle felhőszolgáltatásokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

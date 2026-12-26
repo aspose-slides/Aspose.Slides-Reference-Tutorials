@@ -132,16 +132,21 @@ Vous devriez maintenant savoir comment exporter des présentations PowerPoint au
 Pourquoi ne pas essayer de transformer vos présentations dès aujourd’hui ?
 
 ## Section FAQ
-1. **Quelle est la meilleure façon d’optimiser les performances lors de l’exportation de présentations volumineuses ?**
-   - Optimisez le CSS, gérez efficacement l'utilisation de la mémoire et envisagez le traitement par lots pour plus d'efficacité.
-2. **Comment résoudre les problèmes liés au CSS personnalisé qui ne s’applique pas correctement ?**
-   - Vérifiez les erreurs de syntaxe dans votre fichier CSS et assurez-vous que les chemins sont correctement référencés.
-3. **Puis-je appliquer différents styles à des diapositives individuelles ?**
-   - Oui, gérez des styles de diapositives spécifiques en ajustant le `CustomHeaderAndFontsController` paramètres.
-4. **Est-il possible d'exporter des présentations au format PDF au lieu de HTML ?**
-   - Absolument ! Aspose.Slides prend en charge l'exportation vers différents formats, dont le PDF.
-5. **Comment gérer les licences pour un projet commercial utilisant Aspose.Slides ?**
-   - Envisagez d’acheter une licence complète ou demandez une licence temporaire pour une évaluation prolongée si vous prévoyez un déploiement commercial.
+
+**Quelle est la meilleure façon d’optimiser les performances lors de l’exportation de présentations volumineuses ?**  
+Optimisez le CSS, gérez efficacement l'utilisation de la mémoire et envisagez le traitement par lots pour plus d'efficacité.
+
+**Comment résoudre les problèmes liés au CSS personnalisé qui ne s’applique pas correctement ?**  
+Vérifiez les erreurs de syntaxe dans votre fichier CSS et assurez-vous que les chemins sont correctement référencés.
+
+**Puis-je appliquer différents styles à des diapositives individuelles ?**  
+Oui, gérez des styles de diapositives spécifiques en ajustant le `CustomHeaderAndFontsController` paramètres.
+
+**Est-il possible d'exporter des présentations au format PDF au lieu de HTML ?**  
+Absolument ! Aspose.Slides prend en charge l'exportation vers différents formats, dont le PDF.
+
+**Comment gérer les licences pour un projet commercial utilisant Aspose.Slides ?**  
+Envisagez d’acheter une licence complète ou demandez une licence temporaire pour une évaluation prolongée si vous prévoyez un déploiement commercial.
 
 ## Ressources
 - [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -131,16 +131,20 @@ pres.Save(outputDir + "emoji.pdf", Aspose.Slides.Export.SaveFormat.Pdf);
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Slides for .NET 转换哪些格式？**
-   - 除了 PDF，Aspose.Slides 还支持各种格式，包括 PPTX、XPS、图像等。
-2. **我可以在多个平台上使用 Aspose.Slides 吗？**
-   - 是的，它通过 .NET Core 与 Windows、Linux 和 macOS 兼容。
-3. **如何高效地处理大型演示文稿？**
-   - 使用内存管理技术，例如对象处置和批处理。
-4. **将表情符号渲染为 PDF 有什么限制吗？**
-   - 一般来说不会；Aspose.Slides 可以在不同的字体和平台上准确地呈现现代表情符号。
-5. **转换文件时有哪些常见问题？**
-   - 文件路径错误、缺少依赖项或不正确的文件格式是典型的挑战。
+**我可以使用 Aspose.Slides for .NET 转换哪些格式？**  
+除了 PDF，Aspose.Slides 还支持各种格式，包括 PPTX、XPS、图像等。
+
+**我可以在多个平台上使用 Aspose.Slides 吗？**  
+是的，它通过 .NET Core 与 Windows、Linux 和 macOS 兼容。
+
+**如何高效地处理大型演示文稿？**  
+使用内存管理技术，例如对象处置和批处理。
+
+**将表情符号渲染为 PDF 有什么限制吗？**  
+一般来说不会；Aspose.Slides 可以在不同的字体和平台上准确地呈现现代表情符号。
+
+**转换文件时有哪些常见问题？**  
+文件路径错误、缺少依赖项或不正确的文件格式是典型的挑战。
 
 ## 资源
 - **文档**： [Aspose.Slides .NET文档](https://reference.aspose.com/slides/net/)

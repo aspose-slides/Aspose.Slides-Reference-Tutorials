@@ -153,20 +153,20 @@ Sie haben nun erfahren, wie Sie die Erstellung von Verzeichnissen und PowerPoint
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck von Aspose.Slides für .NET?**
-   - Es wird zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen verwendet.
+**Was ist der Hauptzweck von Aspose.Slides für .NET?**  
+Es wird zum programmgesteuerten Erstellen, Ändern und Konvertieren von PowerPoint-Präsentationen verwendet.
 
-2. **Wie überprüfe ich, ob ein Verzeichnis in C# vorhanden ist?**
-   - Verwenden `Directory.Exists(path)` um die Existenz eines Verzeichnisses zu überprüfen.
+**Wie überprüfe ich, ob ein Verzeichnis in C# vorhanden ist?**  
+Verwenden `Directory.Exists(path)` um die Existenz eines Verzeichnisses zu überprüfen.
 
-3. **Kann ich andere Formen als Rechtecke hinzufügen?**
-   - Ja, Aspose.Slides unterstützt verschiedene Formtypen wie Ellipsen und Linien.
+**Kann ich andere Formen als Rechtecke hinzufügen?**  
+Ja, Aspose.Slides unterstützt verschiedene Formtypen wie Ellipsen und Linien.
 
-4. **Was ist der Unterschied zwischen dem Speichern von Präsentationen im PPTX- und im PDF-Format?**
-   - PPTX behält Folienanimationen und Übergänge bei, während PDFs statisch, aber universell anzeigbar sind.
+**Was ist der Unterschied zwischen dem Speichern von Präsentationen im PPTX- und im PDF-Format?**  
+PPTX behält Folienanimationen und Übergänge bei, während PDFs statisch, aber universell anzeigbar sind.
 
-5. **Wie handhabe ich die Speicherverwaltung mit Aspose.Slides?**
-   - Verwenden `using` Anweisungen zum automatischen Entsorgen von Objekten, wenn sie nicht mehr benötigt werden.
+**Wie handhabe ich die Speicherverwaltung mit Aspose.Slides?**  
+Verwenden `using` Anweisungen zum automatischen Entsorgen von Objekten, wenn sie nicht mehr benötigt werden.
 
 ## Ressourcen
 

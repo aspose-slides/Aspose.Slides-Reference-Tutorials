@@ -127,20 +127,20 @@ Para aumentar ainda mais seus conhecimentos, explore o site oficial [Documentaç
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com apresentações grandes com o Aspose.Slides?**
-   - Use técnicas de eficiência de memória, como agrupar arquivos e descartar objetos imediatamente.
+**Como lidar com apresentações grandes com o Aspose.Slides?**  
+Use técnicas de eficiência de memória, como agrupar arquivos e descartar objetos imediatamente.
 
-2. **Posso salvar apresentações em formatos diferentes do XPS usando o Aspose.Slides Java?**
-   - Sim, o Aspose.Slides suporta vários formatos de saída, incluindo PDF, imagens e muito mais.
+**Posso salvar apresentações em formatos diferentes do XPS usando o Aspose.Slides Java?**  
+Sim, o Aspose.Slides suporta vários formatos de saída, incluindo PDF, imagens e muito mais.
 
-3. **E se eu encontrar um erro durante o carregamento da apresentação?**
-   - Certifique-se de que o caminho do arquivo esteja correto e verifique se há permissões suficientes para acessar o arquivo.
+**E se eu encontrar um erro durante o carregamento da apresentação?**  
+Certifique-se de que o caminho do arquivo esteja correto e verifique se há permissões suficientes para acessar o arquivo.
 
-4. **Existe uma maneira de modificar slides antes de convertê-los?**
-   - Com certeza! Você pode editar apresentações usando vários métodos do Aspose.Slides.
+**Existe uma maneira de modificar slides antes de convertê-los?**  
+Com certeza! Você pode editar apresentações usando vários métodos do Aspose.Slides.
 
-5. **Como obtenho uma licença temporária para acesso a todos os recursos?**
-   - Solicite através de [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
+**Como obtenho uma licença temporária para acesso a todos os recursos?**  
+Solicite através de [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)

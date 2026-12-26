@@ -117,16 +117,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides Java
 Fedezd fel az Aspose.Slides további funkcióit, például az animációkat vagy az egyéni diaátmeneteket, hogy tovább fejleszd prezentációs készségeidet.
 
 ## GYIK szekció
-1. **Testreszabhatom a SmartArt-ábra színeit?**
-   - Igen, programozottan is alkalmazhat stílusokat és színsémákat a következő használatával: `smart.setStyle()`.
-2. **Lehetséges több szervezeti diagramot hozzáadni egyetlen prezentációhoz?**
-   - Természetesen! Szükség szerint több diát is létrehozhatsz, vagy különböző SmartArt alakzatokat adhatsz hozzá ugyanazon a dián belül.
-3. **Hogyan kezeljem a prezentáció mentése közben fellépő hibákat?**
-   - A kivételek hatékony kezelése érdekében implementálj try-catch blokkokat a mentési műveletek köré.
-4. **Használható az Aspose.Slides prezentációk kötegelt feldolgozására?**
-   - Igen, automatizálhatja az ismétlődő feladatokat több fájlon keresztül a prezentációs fájlok könyvtárának iterációjával.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Slides hatékony futtatásához?**
-   - Nagy vagy összetett prezentációk kezeléséhez legalább 2 GB RAM-mal rendelkező modern Java fejlesztői környezet ajánlott.
+
+**Testreszabhatom a SmartArt-ábra színeit?**  
+Igen, programozottan is alkalmazhat stílusokat és színsémákat a következő használatával: `smart.setStyle()`.
+
+**Lehetséges több szervezeti diagramot hozzáadni egyetlen prezentációhoz?**  
+Természetesen! Szükség szerint több diát is létrehozhatsz, vagy különböző SmartArt alakzatokat adhatsz hozzá ugyanazon a dián belül.
+
+**Hogyan kezeljem a prezentáció mentése közben fellépő hibákat?**  
+A kivételek hatékony kezelése érdekében implementálj try-catch blokkokat a mentési műveletek köré.
+
+**Használható az Aspose.Slides prezentációk kötegelt feldolgozására?**  
+Igen, automatizálhatja az ismétlődő feladatokat több fájlon keresztül a prezentációs fájlok könyvtárának iterációjával.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Slides hatékony futtatásához?**  
+Nagy vagy összetett prezentációk kezeléséhez legalább 2 GB RAM-mal rendelkező modern Java fejlesztői környezet ajánlott.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/java/)

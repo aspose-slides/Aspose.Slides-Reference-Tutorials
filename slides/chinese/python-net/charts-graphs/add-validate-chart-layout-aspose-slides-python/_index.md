@@ -152,16 +152,20 @@ class ChartSaver(ChartDimensions):
 
 ## 常见问题解答部分
 
-1. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，您可以从免费试用开始并探索该库的功能。
-2. **Aspose.Slides 支持哪些图表类型？**
-   - Aspose.Slides 支持各种图表类型，包括簇状柱形图、饼图、折线图、条形图等。
-3. **如何处理图表验证期间的异常？**
-   - 在验证方法周围实现 try-except 块，以优雅地捕获和管理任何错误。
-4. **是否可以进一步自定义图表外观？**
-   - 当然！Aspose.Slides 支持对图表元素（例如颜色、字体和样式）进行广泛的自定义。
-5. **我可以导出 PPTX 以外格式的图表吗？**
-   - 是的，Aspose.Slides 支持多种文件格式，包括 PDF、SVG 和 PNG 或 JPEG 等图像文件。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，您可以从免费试用开始并探索该库的功能。
+
+**Aspose.Slides 支持哪些图表类型？**  
+Aspose.Slides 支持各种图表类型，包括簇状柱形图、饼图、折线图、条形图等。
+
+**如何处理图表验证期间的异常？**  
+在验证方法周围实现 try-except 块，以优雅地捕获和管理任何错误。
+
+**是否可以进一步自定义图表外观？**  
+当然！Aspose.Slides 支持对图表元素（例如颜色、字体和样式）进行广泛的自定义。
+
+**我可以导出 PPTX 以外格式的图表吗？**  
+是的，Aspose.Slides 支持多种文件格式，包括 PDF、SVG 和 PNG 或 JPEG 等图像文件。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/python-net/)

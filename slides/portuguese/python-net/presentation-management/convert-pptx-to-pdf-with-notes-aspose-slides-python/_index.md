@@ -147,20 +147,20 @@ Neste tutorial, você aprendeu a converter uma apresentação para PDF com notas
 
 ## Seção de perguntas frequentes
 
-1. **Como posso automatizar a conversão de PDF para várias apresentações?**
-   - Você pode percorrer um diretório contendo arquivos PPTX, aplicando a mesma função a cada arquivo.
+**Como posso automatizar a conversão de PDF para várias apresentações?**  
+Você pode percorrer um diretório contendo arquivos PPTX, aplicando a mesma função a cada arquivo.
 
-2. **E se minhas anotações não estiverem aparecendo corretamente no PDF?**
-   - Verifique seu `NotesCommentsLayoutingOptions` configurações e certifique-se de que elas correspondem ao formato de saída desejado.
+**E se minhas anotações não estiverem aparecendo corretamente no PDF?**  
+Verifique seu `NotesCommentsLayoutingOptions` configurações e certifique-se de que elas correspondem ao formato de saída desejado.
 
-3. **Posso incluir comentários junto com as notas?**
-   - Sim, configure o `comments_position` propriedade semelhante a como você define `notes_position`.
+**Posso incluir comentários junto com as notas?**  
+Sim, configure o `comments_position` propriedade semelhante a como você define `notes_position`.
 
-4. **Existe uma maneira de personalizar ainda mais o layout do PDF?**
-   - Explorar adicional `PdfOptions` configurações para mais opções de personalização, como margens e orientação.
+**Existe uma maneira de personalizar ainda mais o layout do PDF?**  
+Explorar adicional `PdfOptions` configurações para mais opções de personalização, como margens e orientação.
 
-5. **O que acontece se meu arquivo de apresentação for muito grande?**
-   - Considere dividi-lo em seções menores ou usar os recursos de otimização de memória do Aspose.Slides.
+**O que acontece se meu arquivo de apresentação for muito grande?**  
+Considere dividi-lo em seções menores ou usar os recursos de otimização de memória do Aspose.Slides.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

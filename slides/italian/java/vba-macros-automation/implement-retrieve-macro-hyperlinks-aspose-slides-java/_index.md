@@ -148,16 +148,21 @@ Quando si utilizza Aspose.Slides per Java, tenere presente quanto segue per otti
 In questo tutorial abbiamo illustrato come aggiungere e recuperare collegamenti ipertestuali alle macro utilizzando Aspose.Slides per Java. Seguendo questi passaggi, è possibile creare presentazioni interattive e dinamiche che migliorano il coinvolgimento degli utenti. Per ulteriori approfondimenti, si consiglia di approfondire le funzionalità aggiuntive di Aspose.Slides o di integrarlo con altri sistemi.
 
 ## Sezione FAQ
-1. **Che cos'è un collegamento ipertestuale macro?**
-   - Un collegamento ipertestuale macro attiva un codice specifico quando l'utente vi fa clic in una presentazione.
-2. **Come posso modificare le dimensioni e la posizione delle forme nelle mie diapositive?**
-   - Utilizzare il `addAutoShape` parametri del metodo per regolare le dimensioni e il posizionamento.
-3. **Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**
-   - Sì, ma assicurati di seguire le best practice per la gestione della memoria.
-4. **Cosa succede se riscontro un errore durante l'impostazione di un collegamento ipertestuale?**
-   - Verifica che la forma sia stata aggiunta correttamente e che il nome della macro esista.
-5. **Come posso saperne di più sulle funzionalità avanzate di Aspose.Slides?**
-   - Esplorare [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per guide dettagliate e riferimenti API.
+
+**Che cos'è un collegamento ipertestuale macro?**  
+Un collegamento ipertestuale macro attiva un codice specifico quando l'utente vi fa clic in una presentazione.
+
+**Come posso modificare le dimensioni e la posizione delle forme nelle mie diapositive?**  
+Utilizzare il `addAutoShape` parametri del metodo per regolare le dimensioni e il posizionamento.
+
+**Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**  
+Sì, ma assicurati di seguire le best practice per la gestione della memoria.
+
+**Cosa succede se riscontro un errore durante l'impostazione di un collegamento ipertestuale?**  
+Verifica che la forma sia stata aggiunta correttamente e che il nome della macro esista.
+
+**Come posso saperne di più sulle funzionalità avanzate di Aspose.Slides?**  
+Esplorare [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per guide dettagliate e riferimenti API.
 
 ## Risorse
 - **Documentazione**: Guida completa all'utilizzo di Aspose.Slides per Java: [Documentazione ufficiale](https://reference.aspose.com/slides/java/)

@@ -151,16 +151,20 @@ Sie haben nun gelernt, wie Sie PowerPoint-Foliennotizen mit Aspose.Slides Java i
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit großen PowerPoint-Dateien um?**
-   - Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung wie im Abschnitt „Leistungsüberlegungen“ beschrieben.
-2. **Kann Aspose.Slides Folien ohne Notizen in PDF konvertieren?**
-   - Ja, Sie können Präsentationen speichern, ohne Notizlayouts anzugeben, wenn diese nicht benötigt werden.
-3. **Was ist der Unterschied zwischen `BottomFull` und andere Notenpositionen?**
-   - `BottomFull` platziert den gesamten Notizenbereich unter jeder Folie im PDF.
-4. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Eine Testversion ist verfügbar, für die erweiterte Nutzung benötigen Sie jedoch eine Lizenz.
-5. **Wie kann ich häufige Probleme mit Aspose.Slides beheben?**
-   - Weitere Informationen finden Sie im [Aspose-Foren](https://forum.aspose.com/c/slides/11) und Dokumentation zur Unterstützung.
+**Wie gehe ich mit großen PowerPoint-Dateien um?**  
+Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung wie im Abschnitt „Leistungsüberlegungen“ beschrieben.
+
+**Kann Aspose.Slides Folien ohne Notizen in PDF konvertieren?**  
+Ja, Sie können Präsentationen speichern, ohne Notizlayouts anzugeben, wenn diese nicht benötigt werden.
+
+**Was ist der Unterschied zwischen `BottomFull` und andere Notenpositionen?**  
+`BottomFull` platziert den gesamten Notizenbereich unter jeder Folie im PDF.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Eine Testversion ist verfügbar, für die erweiterte Nutzung benötigen Sie jedoch eine Lizenz.
+
+**Wie kann ich häufige Probleme mit Aspose.Slides beheben?**  
+Weitere Informationen finden Sie im [Aspose-Foren](https://forum.aspose.com/c/slides/11) und Dokumentation zur Unterstützung.
 
 ## Ressourcen
 

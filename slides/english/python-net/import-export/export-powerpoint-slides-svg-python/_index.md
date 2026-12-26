@@ -113,16 +113,22 @@ To ensure optimal performance when using Aspose.Slides:
 You've now learned how to export PowerPoint slides as SVG files using Aspose.Slides for Python. This functionality can enhance the way you share and present information in scalable formats across different platforms. Try implementing this solution in a project of yours or explore other features of Aspose.Slides to further leverage its capabilities.
 Ready to take your skills further? Dive into additional documentation, experiment with more advanced features, or reach out for support on the [Aspose forum](https://forum.aspose.com/c/slides/11).
 ## FAQ Section
-1. **What is Aspose.Slides?**
-   - A feature-rich library that allows developers to manipulate PowerPoint files programmatically.
-2. **Can I export multiple slides at once?**
-   - Yes, iterate over `pres.slides` and call `save_slide_as_svg()` for each slide.
-3. **What file formats does Aspose.Slides support?**
-   - It supports a variety of presentation formats including PPTX, PDF, PNG, JPEG, etc.
-4. **Do I need to purchase a license for production use?**
-   - Yes, purchasing a license is necessary after evaluation for full features without limitations.
-5. **How do I handle large presentations efficiently?**
-   - Process slides in batches and ensure proper resource management by closing files promptly.
+
+**What is Aspose.Slides?**  
+A feature-rich library that allows developers to manipulate PowerPoint files programmatically.
+
+**Can I export multiple slides at once?**  
+Yes, iterate over `pres.slides` and call `save_slide_as_svg()` for each slide.
+
+**What file formats does Aspose.Slides support?**  
+It supports a variety of presentation formats including PPTX, PDF, PNG, JPEG, etc.
+
+**Do I need to purchase a license for production use?**  
+Yes, purchasing a license is necessary after evaluation for full features without limitations.
+
+**How do I handle large presentations efficiently?**  
+Process slides in batches and ensure proper resource management by closing files promptly.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)

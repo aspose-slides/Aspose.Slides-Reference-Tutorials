@@ -121,16 +121,21 @@ Tutorial ini memandu Anda dalam menyesuaikan sumbu grafik di PowerPoint mengguna
 - Pertimbangkan untuk mengintegrasikan fungsionalitas Aspose.Slides ke dalam aplikasi web atau desktop untuk pembuatan presentasi otomatis.
 
 ## Bagian FAQ
-1. **Bisakah saya menetapkan satuan khusus selain jutaan?**
-   - Ya, Anda dapat menggunakan berbagai `DisplayUnitType` nilai seperti Ribuan, Miliaran, dll., tergantung pada skala data Anda.
-2. **Apakah mungkin untuk memformat label sumbu lebih lanjut?**
-   - Tentu saja. Aspose.Slides memungkinkan kustomisasi elemen grafik secara luas, termasuk label sumbu.
-3. **Bagaimana cara menangani kumpulan data besar dalam bagan tanpa masalah kinerja?**
-   - Pertimbangkan untuk meringkas atau mengelompokkan data Anda dan manfaatkan praktik manajemen memori Aspose.Slides yang efisien.
-4. **Apakah fitur ini dapat berfungsi dengan bagan dalam slide yang dibuat dengan metode lain?**
-   - Ya, setelah bagan ditambahkan ke slide, Anda dapat mengubah propertinya menggunakan Aspose.Slides terlepas dari metode pembuatannya.
-5. **Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**
-   - Forum dan dokumentasi Aspose menyediakan sumber daya yang lengkap untuk mengatasi masalah. Untuk pertanyaan tertentu, sebaiknya hubungi saluran dukungan mereka.
+
+**Bisakah saya menetapkan satuan khusus selain jutaan?**  
+Ya, Anda dapat menggunakan berbagai `DisplayUnitType` nilai seperti Ribuan, Miliaran, dll., tergantung pada skala data Anda.
+
+**Apakah mungkin untuk memformat label sumbu lebih lanjut?**  
+Tentu saja. Aspose.Slides memungkinkan kustomisasi elemen grafik secara luas, termasuk label sumbu.
+
+**Bagaimana cara menangani kumpulan data besar dalam bagan tanpa masalah kinerja?**  
+Pertimbangkan untuk meringkas atau mengelompokkan data Anda dan manfaatkan praktik manajemen memori Aspose.Slides yang efisien.
+
+**Apakah fitur ini dapat berfungsi dengan bagan dalam slide yang dibuat dengan metode lain?**  
+Ya, setelah bagan ditambahkan ke slide, Anda dapat mengubah propertinya menggunakan Aspose.Slides terlepas dari metode pembuatannya.
+
+**Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**  
+Forum dan dokumentasi Aspose menyediakan sumber daya yang lengkap untuk mengatasi masalah. Untuk pertanyaan tertentu, sebaiknya hubungi saluran dukungan mereka.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

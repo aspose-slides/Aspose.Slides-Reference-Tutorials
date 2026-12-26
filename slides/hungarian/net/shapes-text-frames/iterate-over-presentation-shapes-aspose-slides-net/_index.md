@@ -142,20 +142,20 @@ Miért ne próbálnád ki még ma ezt a megoldást, és nézd meg, hogyan egysze
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak prezentációs fájlokat .NET alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak prezentációs fájlokat .NET alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használjon csomagkezelőket, például NuGetet vagy .NET CLI-t a fent látható módon.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használjon csomagkezelőket, például NuGetet vagy .NET CLI-t a fent látható módon.
 
-3. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő memóriakezeléssel és teljesítményoptimalizálással hatékonyan képes kezelni a nagy fájlokat.
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő memóriakezeléssel és teljesítményoptimalizálással hatékonyan képes kezelni a nagy fájlokat.
 
-4. **Milyen alakzatokat tudok azonosítani ezzel a módszerrel?**
-   - A kód azonosítja `AutoShape` objektumok; ezt szükség szerint más alakzattípusokra is kiterjesztheti.
+**Milyen alakzatokat tudok azonosítani ezzel a módszerrel?**  
+A kód azonosítja `AutoShape` objektumok; ezt szükség szerint más alakzattípusokra is kiterjesztheti.
 
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért és közösségi segítségért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért és közösségi segítségért.
 
 ## Erőforrás
 

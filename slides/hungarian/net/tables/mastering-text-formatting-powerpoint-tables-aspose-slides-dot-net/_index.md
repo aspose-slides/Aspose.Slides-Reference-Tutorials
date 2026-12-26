@@ -139,20 +139,20 @@ Fedezd fel az Aspose.Slides további funkcióit az átfogó dokumentáció elolv
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Robusztus könyvtár PowerPoint-bemutatók programozott kezeléséhez .NET környezetekben.
+**Mi az Aspose.Slides .NET-hez?**  
+Robusztus könyvtár PowerPoint-bemutatók programozott kezeléséhez .NET környezetekben.
 
-2. **Alkalmazhatok több formátumot ugyanarra a táblázatsorra?**
-   - Igen, összevonhatsz különböző formátumbeállításokat, például `PortionFormat`, `ParagraphFormat`, és `TextFrameFormat`.
+**Alkalmazhatok több formátumot ugyanarra a táblázatsorra?**  
+Igen, összevonhatsz különböző formátumbeállításokat, például `PortionFormat`, `ParagraphFormat`, és `TextFrameFormat`.
 
-3. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzióval kezdheted, vagy kérhetsz ideiglenes licencet kiértékelési célokra.
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzióval kezdheted, vagy kérhetsz ideiglenes licencet kiértékelési célokra.
 
-4. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - Fontolja meg a memóriahasználat optimalizálását az objektumok azonnali eltávolításával és kötegelt műveletek alkalmazásával.
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a memóriahasználat optimalizálását az objektumok azonnali eltávolításával és kötegelt műveletek alkalmazásával.
 
-5. **Hol találok további forrásokat az Aspose.Slides-ról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) vagy nézd meg az övékét [támogató fórum](https://forum.aspose.com/c/slides/11).
+**Hol találok további forrásokat az Aspose.Slides-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) vagy nézd meg az övékét [támogató fórum](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET-hez referencia](https://reference.aspose.com/slides/net/)

@@ -124,19 +124,19 @@ Készen állsz alkalmazni ezeket a készségeket? Próbáld ki őket a következ
 
 ## GYIK szekció
 
-1. **Mi az alapértelmezett nagyítási szint a diáknál az Aspose.Slides-ban?**
+**Mi az alapértelmezett nagyítási szint a diáknál az Aspose.Slides-ban?**  
 Az alapértelmezett nagyítási szint 100%, ami azt jelenti, hogy nincs nagyítás, hacsak másképp nincs megadva.
 
-2. **Beállíthatok különböző nagyítási szinteket az egyes diákhoz?**
+**Beállíthatok különböző nagyítási szinteket az egyes diákhoz?**  
 Igen, végigmehetsz az egyes diákon, és szükség szerint alkalmazhatsz speciális nagyítási beállításokat.
 
-3. **Hogyan kezelhetem hatékonyan a sok diából álló prezentációkat?**
+**Hogyan kezelhetem hatékonyan a sok diából álló prezentációkat?**  
 Használd az Aspose.Slides hatékony betöltési mechanizmusait a memóriahasználat hatékony kezeléséhez.
 
-4. **Lehetséges automatizálni a nagyítási szintek generálását a tartalom mérete alapján?**
+**Lehetséges automatizálni a nagyítási szintek generálását a tartalom mérete alapján?**  
 Bár a manuális konfiguráció ajánlott, létrehozhat olyan szkripteket, amelyek a dia méretei alapján állítják be a nagyítást.
 
-5. **Melyek az Aspose.Slides más alkalmazásokkal való integrálásának legjobb gyakorlatai?**
+**Melyek az Aspose.Slides más alkalmazásokkal való integrálásának legjobb gyakorlatai?**  
 Használjon API-kat és köztes szoftvermegoldásokat a prezentációk zökkenőmentes összekapcsolásához a platformok között.
 
 ## Erőforrás

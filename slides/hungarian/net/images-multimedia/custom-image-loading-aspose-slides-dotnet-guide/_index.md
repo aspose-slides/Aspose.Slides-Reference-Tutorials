@@ -161,20 +161,20 @@ Miért ne próbálnád meg megvalósítani ezt a megoldást a következő projek
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez, amely számos automatizálási és testreszabási funkciót kínál.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez, amely számos automatizálási és testreszabási funkciót kínál.
 
-2. **Hogyan cserélhetem le a képeket a prezentáció betöltése közben?**
-   Használd a `IResourceLoadingCallback` felület a képbetöltési folyamatok elfogására és testreszabására.
+**Hogyan cserélhetem le a képeket a prezentáció betöltése közben?**  
+Használd a `IResourceLoadingCallback` felület a képbetöltési folyamatok elfogására és testreszabására.
 
-3. **Használhatom az Aspose.Slides-t nagyméretű prezentációkhoz?**
-   Igen, de ügyeljen a memóriahasználatra, és ennek megfelelően optimalizálja az erőforrás-kezelést.
+**Használhatom az Aspose.Slides-t nagyméretű prezentációkhoz?**  
+Igen, de ügyeljen a memóriahasználatra, és ennek megfelelően optimalizálja az erőforrás-kezelést.
 
-4. **Milyen képformátumokat támogat az Aspose.Slides?**
-   Számos képformátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
+**Milyen képformátumokat támogat az Aspose.Slides?**  
+Számos képformátumot támogat, beleértve a JPEG, PNG, BMP, GIF és egyebeket.
 
-5. **Hogyan kezelhetem szabályosan a hiányzó erőforrásokat?**
-   Egyéni visszahívások megvalósítása tartalék opciók biztosításához, vagy a problémás erőforrások betöltésének teljes kihagyásához.
+**Hogyan kezelhetem szabályosan a hiányzó erőforrásokat?**  
+Egyéni visszahívások megvalósítása tartalék opciók biztosításához, vagy a problémás erőforrások betöltésének teljes kihagyásához.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -124,20 +124,20 @@ Sẵn sàng áp dụng giải pháp này vào thực tế chưa? Hãy thử tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác các tệp PowerPoint bằng Python, hỗ trợ nhiều định dạng khác nhau bao gồm PPT và PPTX.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác các tệp PowerPoint bằng Python, hỗ trợ nhiều định dạng khác nhau bao gồm PPT và PPTX.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng lệnh pip: `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng lệnh pip: `pip install aspose.slides`.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời để mở khóa đầy đủ tính năng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời để mở khóa đầy đủ tính năng.
 
-4. **Một số vấn đề phổ biến khi phát hiện định dạng PPT95 là gì?**
-   - Đường dẫn tệp không đúng và giấy phép chưa được áp dụng có thể dẫn đến lỗi.
+**Một số vấn đề phổ biến khi phát hiện định dạng PPT95 là gì?**  
+Đường dẫn tệp không đúng và giấy phép chưa được áp dụng có thể dẫn đến lỗi.
 
-5. **Tôi phải xử lý hiệu suất với các bài thuyết trình lớn như thế nào?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý các tệp theo từng đợt nhỏ hơn và quản lý tài nguyên hiệu quả.
+**Tôi phải xử lý hiệu suất với các bài thuyết trình lớn như thế nào?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý các tệp theo từng đợt nhỏ hơn và quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 

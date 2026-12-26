@@ -143,20 +143,20 @@ Most már megtanultad, hogyan állíthatsz be alapértelmezett szövegnyelvet a 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók létrehozásához, módosításához és konvertálásához Python használatával.
-   
-2. **Hogyan állíthatok be egy angoltól eltérő szövegnyelvet?**
-   - Használja a megfelelő BCP-47 kódot (pl. "fr-FR" a francia esetében).
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók létrehozásához, módosításához és konvertálásához Python használatával.
 
-3. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő erőforrás-gazdálkodási és optimalizálási technikákkal.
+**Hogyan állíthatok be egy angoltól eltérő szövegnyelvet?**  
+Használja a megfelelő BCP-47 kódot (pl. "fr-FR" a francia esetében).
 
-4. **Mi a LoadOptions az Aspose.Slides-ban?**
-   - Ez egy konfigurációs objektum, amely lehetővé teszi olyan beállítások megadását, mint az alapértelmezett szövegnyelv egy prezentáció betöltésekor.
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő erőforrás-gazdálkodási és optimalizálási technikákkal.
 
-5. **Szükséges-e licencet vásárolni fejlesztési célokra?**
-   - Rövid távú tesztelésre és fejlesztésre korlátozás nélkül beszerezhető ideiglenes licenc.
+**Mi a LoadOptions az Aspose.Slides-ban?**  
+Ez egy konfigurációs objektum, amely lehetővé teszi olyan beállítások megadását, mint az alapértelmezett szövegnyelv egy prezentáció betöltésekor.
+
+**Szükséges-e licencet vásárolni fejlesztési célokra?**  
+Rövid távú tesztelésre és fejlesztésre korlátozás nélkül beszerezhető ideiglenes licenc.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -126,16 +126,21 @@ Most már rendelkezel a diaátmenetek megvalósításának készségeivel az Asp
 - Integrálja az Aspose.Slides-t nagyobb projektekbe vagy rendszerekbe.
 
 ## GYIK szekció
-1. **Alkalmazhatok több átmenettípust egyetlen dián?**
-   - Igen, az áttekinthetőség kedvéért csak ritkán konfiguráljon több effektust.
-2. **Az Aspose.Slides kompatibilis az összes .NET verzióval?**
-   - Számos keretrendszert támogat; a kompatibilitási irányelveket a weboldalukon ellenőrizheti.
-3. **Hogyan kezeljem a kivételeket prezentációk mentése közben?**
-   - A try-catch blokkok segítségével kezelheti a fájlokkal kapcsolatos hibákat futásidőben.
-4. **Milyen haladó funkciók vannak az Aspose.Slides-ban?**
-   - Fedezze fel a diagramintegrációt, a multimédiás elemeket és az egyéni animációkat.
-5. **Hol találok további forrásokat vagy támogatást?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért, vagy tekintse meg a dokumentációjukat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
+
+**Alkalmazhatok több átmenettípust egyetlen dián?**  
+Igen, az áttekinthetőség kedvéért csak ritkán konfiguráljon több effektust.
+
+**Az Aspose.Slides kompatibilis az összes .NET verzióval?**  
+Számos keretrendszert támogat; a kompatibilitási irányelveket a weboldalukon ellenőrizheti.
+
+**Hogyan kezeljem a kivételeket prezentációk mentése közben?**  
+A try-catch blokkok segítségével kezelheti a fájlokkal kapcsolatos hibákat futásidőben.
+
+**Milyen haladó funkciók vannak az Aspose.Slides-ban?**  
+Fedezze fel a diagramintegrációt, a multimédiás elemeket és az egyéni animációkat.
+
+**Hol találok további forrásokat vagy támogatást?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért, vagy tekintse meg a dokumentációjukat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 
 ## Erőforrás
 - **Dokumentáció:** Hozzáférési útmutatók és API-referenciák a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

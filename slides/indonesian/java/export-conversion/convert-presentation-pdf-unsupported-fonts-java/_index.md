@@ -142,16 +142,21 @@ Untuk menjelajahi lebih banyak fitur seperti ekspor animasi atau kloning slide, 
 Siap untuk mencobanya? Kunjungi sumber daya di bawah ini dan mulailah menerapkannya hari ini!
 
 ## Bagian FAQ
-1. **Apa itu rasterisasi dalam konversi PDF?** 
-   Rasterisasi mengubah teks menjadi gambar, memastikan font yang tidak didukung muncul dengan benar.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   Ya, uji coba gratis memungkinkan Anda menjelajahi fitur-fiturnya.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   Gunakan praktik manajemen memori dan pemrosesan batch jika memungkinkan.
-4. **Apa saja masalah konversi yang umum?**
-   Masalah rendering font dan kesalahan jalur berkas kerap kali terjadi.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java?**
-   Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan terperinci.
+
+**Apa itu rasterisasi dalam konversi PDF?**  
+Rasterisasi mengubah teks menjadi gambar, memastikan font yang tidak didukung muncul dengan benar.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, uji coba gratis memungkinkan Anda menjelajahi fitur-fiturnya.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan praktik manajemen memori dan pemrosesan batch jika memungkinkan.
+
+**Apa saja masalah konversi yang umum?**  
+Masalah rendering font dan kesalahan jalur berkas kerap kali terjadi.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan terperinci.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -116,17 +116,20 @@ Próbáld meg megvalósítani ezt a megoldást a projektjeidben, hogy első kéz
 
 ## GYIK szekció
 
-1. **Mi a SmartArt a PowerPointban?**
-   - A SmartArt olyan grafikák gyűjteményére utal, amelyek vizuálisan képesek megjeleníteni az információkat a prezentációkban.
-   
-2. **Hogyan kezdhetem el az Aspose.Slides használatát Pythonban?**
-   - Telepítsd pip-en keresztül és szerezz be egy licencet az Aspose weboldaláról.
-3. **Használhatom ezt a módszert bármilyen PowerPoint fájlon?**
-   - Igen, amennyiben programozottan hozzáférhető SmartArt elemeket tartalmaz.
-4. **Mi van, ha az elrendezésemet nem ismeri fel a rendszer?**
-   - Ellenőrizd a prezentációd tartalmát, és győződj meg róla, hogy megfelel az Aspose.Slides előre definiált elrendezéseinek.
-5. **Van-e korlátja annak, hogy hány diát tudok feldolgozni?**
-   - Nincs explicit korlát, de a teljesítmény a diák számától függően változhat az erőforrás-korlátok miatt.
+**Mi a SmartArt a PowerPointban?**  
+A SmartArt olyan grafikák gyűjteményére utal, amelyek vizuálisan képesek megjeleníteni az információkat a prezentációkban.
+
+**Hogyan kezdhetem el az Aspose.Slides használatát Pythonban?**  
+Telepítsd pip-en keresztül és szerezz be egy licencet az Aspose weboldaláról.
+
+**Használhatom ezt a módszert bármilyen PowerPoint fájlon?**  
+Igen, amennyiben programozottan hozzáférhető SmartArt elemeket tartalmaz.
+
+**Mi van, ha az elrendezésemet nem ismeri fel a rendszer?**  
+Ellenőrizd a prezentációd tartalmát, és győződj meg róla, hogy megfelel az Aspose.Slides előre definiált elrendezéseinek.
+
+**Van-e korlátja annak, hogy hány diát tudok feldolgozni?**  
+Nincs explicit korlát, de a teljesítmény a diák számától függően változhat az erőforrás-korlátok miatt.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

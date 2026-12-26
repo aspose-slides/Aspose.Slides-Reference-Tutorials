@@ -134,16 +134,20 @@ In deze tutorial heb je geleerd hoe je PowerPoint-dia's met verloopstijlen kunt 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor Java?**
-   - U kunt het installeren via Maven of Gradle, of de JAR rechtstreeks downloaden van de Aspose-website.
-2. **Kan ik Aspose.Slides gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
-3. **Wat zijn de voordelen van het gebruik van gradiëntstijlen in presentaties?**
-   - Met verloopstijlen voegt u visuele interesse en professionaliteit toe aan uw dia's.
-4. **Hoe los ik problemen met rendering op?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn geconfigureerd en dat de paden nauwkeurig zijn.
-5. **Is Aspose.Slides compatibel met andere programmeertalen?**
-   - Ja, het is beschikbaar voor .NET, C++, PHP, Python en meer.
+**Hoe installeer ik Aspose.Slides voor Java?**  
+U kunt het installeren via Maven of Gradle, of de JAR rechtstreeks downloaden van de Aspose-website.
+
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
+
+**Wat zijn de voordelen van het gebruik van gradiëntstijlen in presentaties?**  
+Met verloopstijlen voegt u visuele interesse en professionaliteit toe aan uw dia's.
+
+**Hoe los ik problemen met rendering op?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn geconfigureerd en dat de paden nauwkeurig zijn.
+
+**Is Aspose.Slides compatibel met andere programmeertalen?**  
+Ja, het is beschikbaar voor .NET, C++, PHP, Python en meer.
 
 ## Bronnen
 

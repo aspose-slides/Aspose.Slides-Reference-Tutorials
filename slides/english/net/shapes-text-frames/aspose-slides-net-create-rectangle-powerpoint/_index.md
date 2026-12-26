@@ -176,20 +176,20 @@ Try these techniques in your next project and see how automation can make a diff
 
 ## FAQ Section (H2)
 
-1. **What is Aspose.Slides for .NET?**
-   - A library that allows developers to create, modify, and manipulate PowerPoint presentations programmatically.
+**What is Aspose.Slides for .NET?**  
+A library that allows developers to create, modify, and manipulate PowerPoint presentations programmatically.
 
-2. **How do I install Aspose.Slides for .NET?**
-   - Install via the .NET CLI, Package Manager Console, or NuGet Package Manager UI as shown in the setup section.
+**How do I install Aspose.Slides for .NET?**  
+Install via the .NET CLI, Package Manager Console, or NuGet Package Manager UI as shown in the setup section.
 
-3. **Can I use Aspose.Slides without a license?**
-   - Yes, but with limitations. Consider obtaining a free trial or temporary license for full feature access.
+**Can I use Aspose.Slides without a license?**  
+Yes, but with limitations. Consider obtaining a free trial or temporary license for full feature access.
 
-4. **How do I save a presentation programmatically?**
-   - Use the `Save` method on your `Presentation` object, specifying the file path and format (e.g., SaveFormat.Pptx).
+**How do I save a presentation programmatically?**  
+Use the `Save` method on your `Presentation` object, specifying the file path and format (e.g., SaveFormat.Pptx).
 
-5. **What if my directory does not exist when saving a file?**
-   - Implement directory checks as shown in this tutorial to create directories as needed.
+**What if my directory does not exist when saving a file?**  
+Implement directory checks as shown in this tutorial to create directories as needed.
 
 ## Resources
 

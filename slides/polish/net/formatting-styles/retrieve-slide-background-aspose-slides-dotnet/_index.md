@@ -138,20 +138,20 @@ Teraz wiesz, jak pobierać i manipulować właściwościami tła slajdu za pomoc
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel pobierania właściwości tła slajdu?**
-   - Umożliwia automatyczną personalizację i analizę stylów prezentacji.
+**Jaki jest główny cel pobierania właściwości tła slajdu?**  
+Umożliwia automatyczną personalizację i analizę stylów prezentacji.
 
-2. **Czy mogę programowo modyfikować tła slajdów?**
-   - Tak, Aspose.Slides udostępnia API umożliwiające dynamiczną zmianę ustawień tła.
+**Czy mogę programowo modyfikować tła slajdów?**  
+Tak, Aspose.Slides udostępnia API umożliwiające dynamiczną zmianę ustawień tła.
 
-3. **Czy Aspose.Slides jest przeznaczony wyłącznie dla aplikacji .NET?**
-   - Nie, obsługuje wiele języków, w tym Java, C++ i inne.
+**Czy Aspose.Slides jest przeznaczony wyłącznie dla aplikacji .NET?**  
+Nie, obsługuje wiele języków, w tym Java, C++ i inne.
 
-4. **Jak poradzić sobie z błędami podczas dostępu do właściwości slajdu?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
+**Jak poradzić sobie z błędami podczas dostępu do właściwości slajdu?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
 
-5. **Jakie są opcje licencjonowania Aspose.Slides?**
-   - Dostępne opcje to bezpłatny okres próbny, licencja tymczasowa lub zakup licencji stałej.
+**Jakie są opcje licencjonowania Aspose.Slides?**  
+Dostępne opcje to bezpłatny okres próbny, licencja tymczasowa lub zakup licencji stałej.
 
 ## Zasoby
 

@@ -134,16 +134,21 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 使用 Aspose.Slides for .NET 克隆幻灯片是一项提升工作效率的强大技术。按照本指南，您可以将此功能无缝集成到您的项目中，并探索 Aspose.Slides 提供的更多功能。准备好开始克隆了吗？在您的下一个演示文稿项目中实施这些步骤吧！
 
 ## 常见问题解答部分
-1. **使用 Aspose.Slides 的系统要求是什么？**
-   - 需要兼容的.NET开发环境。
-2. **如何使用 Aspose.Slides 高效处理大型演示文稿？**
-   - 通过处理对象来优化内存使用情况并考虑批量处理幻灯片。
-3. **我可以一次克隆多张幻灯片吗？**
-   - 是的，遍历幻灯片集合来克隆多张幻灯片。
-4. **如果我克隆的幻灯片需要定制怎么办？**
-   - 使用 Aspose.Slides 丰富的 API 功能在克隆后修改幻灯片。
-5. **是否支持不同的演示格式？**
-   - Aspose.Slides 支持多种格式，包括 PPTX 和 PDF。
+
+**使用 Aspose.Slides 的系统要求是什么？**  
+需要兼容的.NET开发环境。
+
+**如何使用 Aspose.Slides 高效处理大型演示文稿？**  
+通过处理对象来优化内存使用情况并考虑批量处理幻灯片。
+
+**我可以一次克隆多张幻灯片吗？**  
+是的，遍历幻灯片集合来克隆多张幻灯片。
+
+**如果我克隆的幻灯片需要定制怎么办？**  
+使用 Aspose.Slides 丰富的 API 功能在克隆后修改幻灯片。
+
+**是否支持不同的演示格式？**  
+Aspose.Slides 支持多种格式，包括 PPTX 和 PDF。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

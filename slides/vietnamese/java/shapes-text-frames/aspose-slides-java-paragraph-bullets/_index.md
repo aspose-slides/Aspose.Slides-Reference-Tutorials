@@ -156,16 +156,21 @@ Việc triển khai các dấu đầu dòng đoạn văn với Aspose.Slides tro
 Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm cao mới chưa? Hãy thử triển khai các tính năng này ngay hôm nay và xem sự khác biệt mà chúng tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tùy chỉnh thêm các ký hiệu dấu đầu dòng trong Aspose.Slides?**
-   - Bạn có thể sửa đổi ký tự, màu sắc và kích thước của dấu đầu dòng bằng các phương thức có sẵn trong lớp ParagraphFormat.
-2. **Tôi có thể sử dụng dấu đầu dòng được đánh số cho danh sách phụ không?**
-   - Có, bạn có thể tạo danh sách đánh số lồng nhau bằng cách thêm các đoạn văn bổ sung có kiểu hoặc mức thụt lề khác nhau.
-3. **Nếu hiệu suất thuyết trình của tôi giảm dần theo thời gian thì sao?**
-   - Thường xuyên xóa các đối tượng Presentation và cập nhật thư viện Aspose.Slides của bạn để có hiệu suất tối ưu.
-4. **Có giới hạn nào về số lượng slide tôi có thể tạo không?**
-   - Mặc dù Aspose.Slides hỗ trợ số lượng lớn slide, nhưng hãy luôn cân nhắc đến giới hạn bộ nhớ hệ thống khi làm việc với các bài thuyết trình dài.
-5. **Tôi phải xử lý vấn đề cấp phép như thế nào?**
-   - Để truy cập tạm thời trong quá trình đánh giá, hãy yêu cầu giấy phép tạm thời từ trang web của Aspose. Có các tùy chọn mua để sử dụng lâu dài.
+
+**Làm thế nào để tùy chỉnh thêm các ký hiệu dấu đầu dòng trong Aspose.Slides?**  
+Bạn có thể sửa đổi ký tự, màu sắc và kích thước của dấu đầu dòng bằng các phương thức có sẵn trong lớp ParagraphFormat.
+
+**Tôi có thể sử dụng dấu đầu dòng được đánh số cho danh sách phụ không?**  
+Có, bạn có thể tạo danh sách đánh số lồng nhau bằng cách thêm các đoạn văn bổ sung có kiểu hoặc mức thụt lề khác nhau.
+
+**Nếu hiệu suất thuyết trình của tôi giảm dần theo thời gian thì sao?**  
+Thường xuyên xóa các đối tượng Presentation và cập nhật thư viện Aspose.Slides của bạn để có hiệu suất tối ưu.
+
+**Có giới hạn nào về số lượng slide tôi có thể tạo không?**  
+Mặc dù Aspose.Slides hỗ trợ số lượng lớn slide, nhưng hãy luôn cân nhắc đến giới hạn bộ nhớ hệ thống khi làm việc với các bài thuyết trình dài.
+
+**Tôi phải xử lý vấn đề cấp phép như thế nào?**  
+Để truy cập tạm thời trong quá trình đánh giá, hãy yêu cầu giấy phép tạm thời từ trang web của Aspose. Có các tùy chọn mua để sử dụng lâu dài.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -143,20 +143,20 @@ Vous savez maintenant comment convertir des présentations PowerPoint en PDF ave
 
 ## Section FAQ
 
-1. **Quels sont les avantages de l’utilisation de la conformité PDF/A-2a ?**
-   - Assure l'archivage et l'accessibilité à long terme.
+**Quels sont les avantages de l’utilisation de la conformité PDF/A-2a ?**  
+Assure l'archivage et l'accessibilité à long terme.
 
-2. **Puis-je convertir des présentations contenant des éléments multimédias en PDF ?**
-   - Oui, mais assurez-vous que tous les éléments sont pris en charge par le niveau de conformité PDF choisi.
+**Puis-je convertir des présentations contenant des éléments multimédias en PDF ?**  
+Oui, mais assurez-vous que tous les éléments sont pris en charge par le niveau de conformité PDF choisi.
 
-3. **Comment gérer efficacement les fichiers volumineux en Java avec Aspose.Slides ?**
-   - Optimisez l’utilisation de la mémoire et envisagez d’utiliser des flux pour gérer les données.
+**Comment gérer efficacement les fichiers volumineux en Java avec Aspose.Slides ?**  
+Optimisez l’utilisation de la mémoire et envisagez d’utiliser des flux pour gérer les données.
 
-4. **Que faire si mon application plante pendant la conversion ?**
-   - Vérifiez la configuration de votre environnement, assurez-vous que vous utilisez des versions de bibliothèque compatibles et gérez correctement les ressources.
+**Que faire si mon application plante pendant la conversion ?**  
+Vérifiez la configuration de votre environnement, assurez-vous que vous utilisez des versions de bibliothèque compatibles et gérez correctement les ressources.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides détaillés et des exemples de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides détaillés et des exemples de code.
 
 ## Ressources
 

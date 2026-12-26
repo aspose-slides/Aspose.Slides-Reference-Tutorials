@@ -204,5 +204,6 @@ In this tutorial, we explored how to create and customize 3D charts using Aspose
 Try implementing these solutions in your next presentation project and experience the power of dynamic data visualization!
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to add it to your environment.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to add it to your environment.

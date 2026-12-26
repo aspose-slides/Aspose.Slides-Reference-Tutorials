@@ -140,16 +140,20 @@ Bây giờ bạn đã biết cách xóa các hàng và cột cụ thể khỏi b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thời hạn giấy phép mặc định cho Aspose.Slides là bao lâu?**
-   - Giấy phép tạm thời có thể được sử dụng không giới hạn trong 30 ngày.
-2. **Tôi có thể sử dụng Aspose.Slides trên nhiều máy không?**
-   - Có, miễn là bạn có khóa cấp phép hợp lệ hỗ trợ trường hợp sử dụng của bạn.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý các slide theo từng đợt và quản lý bộ nhớ bằng cách đóng các đối tượng khi hoàn tất.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**
-   - Phiên bản này hỗ trợ hầu hết các phiên bản mới nhất, nhưng hãy kiểm tra tài liệu để biết thông tin chi tiết về khả năng tương thích.
-5. **Tôi phải làm gì nếu một hàng hoặc cột không xóa như mong đợi?**
-   - Xác minh chỉ mục và đảm bảo bảng có trên trang chiếu của bạn trước khi thử sửa đổi.
+**Thời hạn giấy phép mặc định cho Aspose.Slides là bao lâu?**  
+Giấy phép tạm thời có thể được sử dụng không giới hạn trong 30 ngày.
+
+**Tôi có thể sử dụng Aspose.Slides trên nhiều máy không?**  
+Có, miễn là bạn có khóa cấp phép hợp lệ hỗ trợ trường hợp sử dụng của bạn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý các slide theo từng đợt và quản lý bộ nhớ bằng cách đóng các đối tượng khi hoàn tất.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản PowerPoint không?**  
+Phiên bản này hỗ trợ hầu hết các phiên bản mới nhất, nhưng hãy kiểm tra tài liệu để biết thông tin chi tiết về khả năng tương thích.
+
+**Tôi phải làm gì nếu một hàng hoặc cột không xóa như mong đợi?**  
+Xác minh chỉ mục và đảm bảo bảng có trên trang chiếu của bạn trước khi thử sửa đổi.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

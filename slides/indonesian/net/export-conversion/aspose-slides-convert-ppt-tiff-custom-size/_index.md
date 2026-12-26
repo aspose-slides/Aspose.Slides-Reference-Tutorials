@@ -149,20 +149,20 @@ Siap untuk menyelami lebih dalam? Terapkan teknik ini dalam proyek Anda berikutn
 
 ## Bagian FAQ
 
-1. **Apa jenis kompresi default untuk konversi TIFF?**
-   - Standarnya adalah LZW (Lempel-Ziv-Welch), yang menyeimbangkan kualitas dan ukuran berkas.
+**Apa jenis kompresi default untuk konversi TIFF?**  
+Standarnya adalah LZW (Lempel-Ziv-Welch), yang menyeimbangkan kualitas dan ukuran berkas.
 
-2. **Bisakah saya menyesuaikan pengaturan DPI secara mandiri?**
-   - Ya, `DpiX` Dan `DpiY` memungkinkan Anda mengatur DPI horizontal dan vertikal secara terpisah.
+**Bisakah saya menyesuaikan pengaturan DPI secara mandiri?**  
+Ya, `DpiX` Dan `DpiY` memungkinkan Anda mengatur DPI horizontal dan vertikal secara terpisah.
 
-3. **Bagaimana saya bisa menyertakan catatan slide dalam keluaran TIFF?**
-   - Menggunakan `NotesCommentsLayoutingOptions` untuk menempatkan catatan di bagian bawah setiap slide.
+**Bagaimana saya bisa menyertakan catatan slide dalam keluaran TIFF?**  
+Menggunakan `NotesCommentsLayoutingOptions` untuk menempatkan catatan di bagian bawah setiap slide.
 
-4. **Bagaimana jika file TIFF keluaran saya terlalu besar?**
-   - Pertimbangkan untuk menurunkan resolusi (DPI) atau menyesuaikan pengaturan kompresi.
+**Bagaimana jika file TIFF keluaran saya terlalu besar?**  
+Pertimbangkan untuk menurunkan resolusi (DPI) atau menyesuaikan pengaturan kompresi.
 
-5. **Apakah Aspose.Slides untuk .NET gratis untuk digunakan?**
-   - Lisensi sementara tersedia untuk tujuan uji coba; beli lisensi penuh untuk penggunaan yang diperpanjang.
+**Apakah Aspose.Slides untuk .NET gratis untuk digunakan?**  
+Lisensi sementara tersedia untuk tujuan uji coba; beli lisensi penuh untuk penggunaan yang diperpanjang.
 
 ## Sumber daya
 

@@ -127,20 +127,21 @@ Sie haben gelernt, wie Sie die Achsenskala eines Diagramms mit TimeUnitType in A
 Experimentieren Sie mit verschiedenen `TimeUnitType` Werte und erkunden Sie zusätzliche Funktionen von Aspose.Slides, um Ihre Präsentationen weiter zu bereichern.
 
 ## FAQ-Bereich
-1. **Was ist TimeUnitType in Aspose.Slides?**
-   - Es handelt sich um eine Aufzählung, mit der Sie die Skala der Zeiteinheiten auf der Achse eines Diagramms definieren können, beispielsweise Tage oder Monate.
-  
-2. **Wie installiere ich Aspose.Slides für .NET?**
-   - Verwenden Sie einen beliebigen Paketmanager wie NuGet, CLI oder die Paketmanagerkonsole, wie oben beschrieben.
 
-3. **Kann ich TimeUnitType mit allen Diagrammtypen verwenden?**
-   - Ja, es ist auf verschiedene Diagrammtypen anwendbar, die eine zeitbasierte Datendarstellung unterstützen.
-  
-4. **Was passiert, wenn meine Präsentation nach dem Einstellen der Achsenskalen nicht richtig gerendert wird?**
-   - Stellen Sie sicher, dass Ihre Aspose.Slides-Bibliothek auf dem neuesten Stand ist, und überprüfen Sie die Schritte zur Diagramminitialisierung.
+**Was ist TimeUnitType in Aspose.Slides?**  
+Es handelt sich um eine Aufzählung, mit der Sie die Skala der Zeiteinheiten auf der Achse eines Diagramms definieren können, beispielsweise Tage oder Monate.
 
-5. **Wo erhalte ich weitere Ressourcen zur Verwendung von Aspose.Slides?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Beispiele.
+**Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie einen beliebigen Paketmanager wie NuGet, CLI oder die Paketmanagerkonsole, wie oben beschrieben.
+
+**Kann ich TimeUnitType mit allen Diagrammtypen verwenden?**  
+Ja, es ist auf verschiedene Diagrammtypen anwendbar, die eine zeitbasierte Datendarstellung unterstützen.
+
+**Was passiert, wenn meine Präsentation nach dem Einstellen der Achsenskalen nicht richtig gerendert wird?**  
+Stellen Sie sicher, dass Ihre Aspose.Slides-Bibliothek auf dem neuesten Stand ist, und überprüfen Sie die Schritte zur Diagramminitialisierung.
+
+**Wo erhalte ich weitere Ressourcen zur Verwendung von Aspose.Slides?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

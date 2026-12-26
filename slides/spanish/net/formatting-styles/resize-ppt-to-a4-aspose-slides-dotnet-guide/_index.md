@@ -164,17 +164,18 @@ Para optimizar el rendimiento al utilizar Aspose.Slides, tenga en cuenta estos c
 En esta guía, aprendió a cambiar el tamaño de una presentación de PowerPoint a formato A4 con Aspose.Slides para .NET. Esta automatización no solo ahorra tiempo, sino que también garantiza la precisión en el formato del documento. Si desea explorar más a fondo las funciones de Aspose.Slides o integrarlo con otros sistemas, considere consultar... [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo las diferentes orientaciones de diapositivas?**
-   - Ajuste la lógica de captura de dimensiones iniciales para tener en cuenta las diferencias de orientación.
 
-2. **¿Puedo cambiar el tamaño de las presentaciones en modo por lotes?**
-   - Sí, itere sobre varios archivos dentro de un directorio y aplique la lógica de cambio de tamaño.
+**¿Cómo manejo las diferentes orientaciones de diapositivas?**  
+Ajuste la lógica de captura de dimensiones iniciales para tener en cuenta las diferencias de orientación.
 
-3. **¿Qué pasa si las formas se superponen después de cambiar su tamaño?**
-   - Implemente controles adicionales para ajustar las posiciones según los requisitos de diseño.
+**¿Puedo cambiar el tamaño de las presentaciones en modo por lotes?**  
+Sí, itere sobre varios archivos dentro de un directorio y aplique la lógica de cambio de tamaño.
 
-4. **¿Aspose.Slides es gratuito para uso comercial?**
-   - Hay una versión de prueba disponible, pero se necesita una licencia para aplicaciones comerciales.
+**¿Qué pasa si las formas se superponen después de cambiar su tamaño?**  
+Implemente controles adicionales para ajustar las posiciones según los requisitos de diseño.
 
-5. **¿Cómo integro esto con otros sistemas?**
-   - Utilice las funciones de interoperabilidad de .NET o las API REST para conectarse con servicios externos.
+**¿Aspose.Slides es gratuito para uso comercial?**  
+Hay una versión de prueba disponible, pero se necesita una licencia para aplicaciones comerciales.
+
+**¿Cómo integro esto con otros sistemas?**  
+Utilice las funciones de interoperabilidad de .NET o las API REST para conectarse con servicios externos.

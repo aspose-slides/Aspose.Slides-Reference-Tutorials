@@ -134,16 +134,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawić uprawni
 
 ## Sekcja FAQ
 
-1. **Czy mogę ustawić wiele haseł dla pliku PDF?**
-   - Nie, Aspose.Slides obsługuje otwieranie dokumentu za pomocą jednego hasła użytkownika.
-2. **Jak zmienić uprawnienia po ich ustawieniu?**
-   - Zapisz ponownie prezentację z aktualizacją `PdfOptions`.
-3. **Czy możliwe jest całkowite usunięcie wszystkich ograniczeń dostępu?**
-   - Tak, poprzez ustawienie `pdfOptions.AccessPermissions` do 0.
-4. **Co zrobić, jeśli mimo ograniczeń mój plik PDF nadal można wydrukować?**
-   - Upewnij się, że Twoja przeglądarka PDF obsługuje i wymusza te ustawienia uprawnień.
-5. **Czy mogę zastosować tę funkcję do istniejących plików PDF?**
-   - W tym samouczku skupiono się na generowaniu nowych plików PDF z prezentacji; edycja istniejących plików PDF wymaga użycia programu Aspose.PDF dla platformy .NET.
+**Czy mogę ustawić wiele haseł dla pliku PDF?**  
+Nie, Aspose.Slides obsługuje otwieranie dokumentu za pomocą jednego hasła użytkownika.
+
+**Jak zmienić uprawnienia po ich ustawieniu?**  
+Zapisz ponownie prezentację z aktualizacją `PdfOptions`.
+
+**Czy możliwe jest całkowite usunięcie wszystkich ograniczeń dostępu?**  
+Tak, poprzez ustawienie `pdfOptions.AccessPermissions` do 0.
+
+**Co zrobić, jeśli mimo ograniczeń mój plik PDF nadal można wydrukować?**  
+Upewnij się, że Twoja przeglądarka PDF obsługuje i wymusza te ustawienia uprawnień.
+
+**Czy mogę zastosować tę funkcję do istniejących plików PDF?**  
+W tym samouczku skupiono się na generowaniu nowych plików PDF z prezentacji; edycja istniejących plików PDF wymaga użycia programu Aspose.PDF dla platformy .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -162,16 +162,21 @@ To ensure optimal performance when using Aspose.Slides:
 By following this guide, you've learned how to create dynamic doughnut charts using Aspose.Slides for Python. These visualizations can enhance your presentations by making data more digestible and engaging. Continue exploring the library's features to further customize and optimize your charts.
 
 ## FAQ Section
-1. **Can I use Aspose.Slides without purchasing a license?**
-   - Yes, you can start with a free trial license for evaluation purposes.
-2. **How do I change chart colors in Aspose.Slides?**
-   - Use the `fill_format` property to set the desired color for your chart elements.
-3. **Is it possible to export charts as images?**
-   - Yes, you can render slides containing charts into image formats using the library's rendering capabilities.
-4. **What are some common issues when adding charts?**
-   - Ensure that all data points and categories are properly added before attempting to save or display your chart.
-5. **Can I integrate Aspose.Slides with other Python libraries?**
-   - Absolutely! You can use it alongside libraries like Pandas for enhanced data manipulation capabilities.
+
+**Can I use Aspose.Slides without purchasing a license?**  
+Yes, you can start with a free trial license for evaluation purposes.
+
+**How do I change chart colors in Aspose.Slides?**  
+Use the `fill_format` property to set the desired color for your chart elements.
+
+**Is it possible to export charts as images?**  
+Yes, you can render slides containing charts into image formats using the library's rendering capabilities.
+
+**What are some common issues when adding charts?**  
+Ensure that all data points and categories are properly added before attempting to save or display your chart.
+
+**Can I integrate Aspose.Slides with other Python libraries?**  
+Absolutely! You can use it alongside libraries like Pandas for enhanced data manipulation capabilities.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

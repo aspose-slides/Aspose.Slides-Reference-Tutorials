@@ -147,20 +147,21 @@ Den här handledningen behandlade hur man tar bort anteckningar från alla bilde
 Redo att testa det? Implementera lösningen i ditt nästa projekt för förbättrad effektivitet!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för .NET?**
-   - Det är ett bibliotek som låter dig manipulera PowerPoint-presentationer programmatiskt och erbjuder funktioner som att ta bort anteckningar.
 
-2. **Kan jag använda den här funktionen med stora presentationer?**
-   - Ja, men var uppmärksam på minnesanvändningen och överväg att bearbeta bilder i omgångar om det behövs.
+**Vad är Aspose.Slides för .NET?**  
+Det är ett bibliotek som låter dig manipulera PowerPoint-presentationer programmatiskt och erbjuder funktioner som att ta bort anteckningar.
 
-3. **Hur hanterar jag fel när anteckningar inte finns på vissa bilder?**
-   - Koden kontrollerar om det finns anteckningar innan den försöker ta bort dem för att förhindra undantag.
+**Kan jag använda den här funktionen med stora presentationer?**  
+Ja, men var uppmärksam på minnesanvändningen och överväg att bearbeta bilder i omgångar om det behövs.
 
-4. **Var kan jag hitta mer information om Aspose.Slides .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och API-referenser.
+**Hur hanterar jag fel när anteckningar inte finns på vissa bilder?**  
+Koden kontrollerar om det finns anteckningar innan den försöker ta bort dem för att förhindra undantag.
 
-5. **Hur får jag support om jag stöter på problem?**
-   - För hjälp, kontrollera [Aspose Supportforum](https://forum.aspose.com/c/slides/11) eller konsultera dokumentationen.
+**Var kan jag hitta mer information om Aspose.Slides .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och API-referenser.
+
+**Hur får jag support om jag stöter på problem?**  
+För hjälp, kontrollera [Aspose Supportforum](https://forum.aspose.com/c/slides/11) eller konsultera dokumentationen.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade funktioner på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).

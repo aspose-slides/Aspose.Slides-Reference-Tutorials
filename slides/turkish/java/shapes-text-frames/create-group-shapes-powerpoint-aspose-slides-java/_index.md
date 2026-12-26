@@ -140,20 +140,20 @@ Aspose.Slides for Java kullanarak PowerPoint'te grup şekillerinin nasıl oluşt
 
 ## SSS Bölümü
 
-1. **Grup şekli nedir?**
-   - Birden fazla şeklin birlikte taşınmasına, yeniden boyutlandırılmasına ve biçimlendirilmesine olanak tanıyan bir kapsayıcı.
+**Grup şekli nedir?**  
+Birden fazla şeklin birlikte taşınmasına, yeniden boyutlandırılmasına ve biçimlendirilmesine olanak tanıyan bir kapsayıcı.
 
-2. **Grup içerisinde başka türde şekiller ekleyebilir miyim?**
-   - Evet, grup şeklinize daire, çizgi veya metin kutusu gibi çeşitli şekiller ekleyebilirsiniz.
+**Grup içerisinde başka türde şekiller ekleyebilir miyim?**  
+Evet, grup şeklinize daire, çizgi veya metin kutusu gibi çeşitli şekiller ekleyebilirsiniz.
 
-3. **Grup çerçevesinin rengini nasıl değiştiririm?**
-   - Kullanmak `ShapeFrame` dolgu rengini ve görünürlüğünü belirtmek için özellikler.
+**Grup çerçevesinin rengini nasıl değiştiririm?**  
+Kullanmak `ShapeFrame` dolgu rengini ve görünürlüğünü belirtmek için özellikler.
 
-4. **Grup şekilleri oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm bağımlılıkların doğru şekilde eklendiğinden emin olun; kaynaklar düzgün şekilde atılmazsa bellek sızıntıları meydana gelebilir.
+**Grup şekilleri oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm bağımlılıkların doğru şekilde eklendiğinden emin olun; kaynaklar düzgün şekilde atılmazsa bellek sızıntıları meydana gelebilir.
 
-5. **İç içe grup şekilleri oluşturabilir miyim?**
-   - Evet, karmaşık düzen yapıları için grup şekillerini birbirinin içine yerleştirebilirsiniz.
+**İç içe grup şekilleri oluşturabilir miyim?**  
+Evet, karmaşık düzen yapıları için grup şekillerini birbirinin içine yerleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

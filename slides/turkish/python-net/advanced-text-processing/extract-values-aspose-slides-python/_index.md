@@ -123,16 +123,20 @@ Bu teknikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **"Aspose.Slides Python" nedir?**
-   - Python kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
-2. **Birden fazla slaytla nasıl başa çıkabilirim?**
-   - Döngüden geç `pres.slides` Her slayta ayrı ayrı erişmek için.
-3. **Bir sunumdaki tüm metin çerçevelerinden değerleri çıkarabilir miyim?**
-   - Evet, tekrarla `pres.slides[].shapes[]` Her şekle ulaşmak ve metin çerçevesi özelliklerini kontrol etmek için.
-4. **Etkili değerler ne işe yarar?**
-   - Tutarlı biçimlendirmeyi sağlamak için son uygulanacak stilleri belirlemeye yardımcı olurlar.
-5. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur; tam işlevsellik için satın alınmış bir lisans veya geçici izin gereklidir.
+**"Aspose.Slides Python" nedir?**  
+Python kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
+
+**Birden fazla slaytla nasıl başa çıkabilirim?**  
+Döngüden geç `pres.slides` Her slayta ayrı ayrı erişmek için.
+
+**Bir sunumdaki tüm metin çerçevelerinden değerleri çıkarabilir miyim?**  
+Evet, tekrarla `pres.slides[].shapes[]` Her şekle ulaşmak ve metin çerçevesi özelliklerini kontrol etmek için.
+
+**Etkili değerler ne işe yarar?**  
+Tutarlı biçimlendirmeyi sağlamak için son uygulanacak stilleri belirlemeye yardımcı olurlar.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur; tam işlevsellik için satın alınmış bir lisans veya geçici izin gereklidir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

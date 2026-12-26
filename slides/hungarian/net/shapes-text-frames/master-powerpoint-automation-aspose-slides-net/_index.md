@@ -149,16 +149,21 @@ Az útmutató követésével megtanultad, hogyan használhatod ki az Aspose.Slid
 Kísérletezz különböző formákkal és effektusokkal, vagy fedezd fel az Aspose.Slides további funkcióit a prezentációk további testreszabásához.
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok árnyékeffektusokat más alakzatokra?**
-   - Használd a `EffectFormat` tulajdonság bármely alakzaton elérhető, hasonló effektusok alkalmazásához, mint a téglalapok esetében látható.
-2. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - Igen, megfelelő erőforrás-gazdálkodással és az Aspose optimalizált módszereinek használatával.
-3. **Lehetséges automatizálni a diaátmeneteket?**
-   - Természetesen! Programozottan is beállíthatsz egyéni animációkat és átmeneteket.
-4. **Milyen más fájlformátumokat támogat az Aspose.Slides?**
-   - A PowerPoint fájlokon kívül támogatja a PDF-et, képeket és egyebeket.
-5. **Hogyan oldhatom meg a telepítési problémákat?**
-   - Győződjön meg arról, hogy a környezete megfelel az összes előfeltételnek, és a hibaelhárítási tippekért tekintse meg az Aspose hivatalos dokumentációját.
+
+**Hogyan alkalmazhatok árnyékeffektusokat más alakzatokra?**  
+Használd a `EffectFormat` tulajdonság bármely alakzaton elérhető, hasonló effektusok alkalmazásához, mint a téglalapok esetében látható.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+Igen, megfelelő erőforrás-gazdálkodással és az Aspose optimalizált módszereinek használatával.
+
+**Lehetséges automatizálni a diaátmeneteket?**  
+Természetesen! Programozottan is beállíthatsz egyéni animációkat és átmeneteket.
+
+**Milyen más fájlformátumokat támogat az Aspose.Slides?**  
+A PowerPoint fájlokon kívül támogatja a PDF-et, képeket és egyebeket.
+
+**Hogyan oldhatom meg a telepítési problémákat?**  
+Győződjön meg arról, hogy a környezete megfelel az összes előfeltételnek, és a hibaelhárítási tippekért tekintse meg az Aspose hivatalos dokumentációját.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

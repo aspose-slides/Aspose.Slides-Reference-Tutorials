@@ -163,16 +163,20 @@ Sunumlarınızdan SVG'ler oluşturmaya başlamaya hazır mısınız? Aspose.Slid
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Yukarıda belirtildiği gibi NuGet Paket Yöneticisini veya CLI'yi kullanın.
-2. **İlk slayt dışındaki slaytları dönüştürebilir miyim?**
-   - Evet, kullanarak herhangi bir slayda erişin `pres.Slides[index]` Neresi `index` istediğiniz slaydın konumudur.
-3. **Aspose.Slides giriş ve çıkış için hangi dosya formatlarını işleyebilir?**
-   - PPT, PPTX ve daha fazlası gibi çeşitli sunum formatlarını destekler.
-4. **Aspose.Slides for .NET'i kullanmanın bir maliyeti var mı?**
-   - İhtiyaçlarınıza bağlı olarak geçici veya tam lisans seçenekleriyle ücretsiz deneme imkanı mevcuttur.
-5. **Büyük sunumlarla çalışırken hangi performans değerlendirmelerini aklımda tutmalıyım?**
-   - Verimlilik için bellek kullanımını optimize edin ve toplu işlemeyi göz önünde bulundurun.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Yukarıda belirtildiği gibi NuGet Paket Yöneticisini veya CLI'yi kullanın.
+
+**İlk slayt dışındaki slaytları dönüştürebilir miyim?**  
+Evet, kullanarak herhangi bir slayda erişin `pres.Slides[index]` Neresi `index` istediğiniz slaydın konumudur.
+
+**Aspose.Slides giriş ve çıkış için hangi dosya formatlarını işleyebilir?**  
+PPT, PPTX ve daha fazlası gibi çeşitli sunum formatlarını destekler.
+
+**Aspose.Slides for .NET'i kullanmanın bir maliyeti var mı?**  
+İhtiyaçlarınıza bağlı olarak geçici veya tam lisans seçenekleriyle ücretsiz deneme imkanı mevcuttur.
+
+**Büyük sunumlarla çalışırken hangi performans değerlendirmelerini aklımda tutmalıyım?**  
+Verimlilik için bellek kullanımını optimize edin ve toplu işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

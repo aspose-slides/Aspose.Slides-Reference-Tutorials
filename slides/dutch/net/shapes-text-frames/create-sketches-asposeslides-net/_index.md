@@ -166,20 +166,20 @@ Klaar om unieke, geschetste vormen te creëren? Probeer deze oplossing eens in j
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de meegeleverde installatieopdrachten via .NET CLI, Package Manager of NuGet Package Manager UI.
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de meegeleverde installatieopdrachten via .NET CLI, Package Manager of NuGet Package Manager UI.
 
-2. **Kan ik schetseffecten toepassen op andere vormen?**
-   - Ja, dezelfde methode kan worden toegepast op verschillende vormtypen die door Aspose.Slides worden ondersteund.
+**Kan ik schetseffecten toepassen op andere vormen?**  
+Ja, dezelfde methode kan worden toegepast op verschillende vormtypen die door Aspose.Slides worden ondersteund.
 
-3. **Welke bestandsformaten ondersteunt Aspose.Slides?**
-   - Het ondersteunt meerdere formaten, waaronder PPTX, PDF en afbeeldingen zoals PNG.
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Het ondersteunt meerdere formaten, waaronder PPTX, PDF en afbeeldingen zoals PNG.
 
-4. **Zijn er licentiekosten voor Aspose.Slides?**
-   - Er is een gratis proefversie beschikbaar. Koop een licentie voor uitgebreidere functies en gebruik.
+**Zijn er licentiekosten voor Aspose.Slides?**  
+Er is een gratis proefversie beschikbaar. Koop een licentie voor uitgebreidere functies en gebruik.
 
-5. **Kan ik Aspose.Slides integreren met andere applicaties?**
-   - Ja, het integreert goed met diverse .NET-gebaseerde systemen en platforms.
+**Kan ik Aspose.Slides integreren met andere applicaties?**  
+Ja, het integreert goed met diverse .NET-gebaseerde systemen en platforms.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

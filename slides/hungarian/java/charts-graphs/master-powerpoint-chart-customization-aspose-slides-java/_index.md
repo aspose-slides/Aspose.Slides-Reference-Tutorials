@@ -154,16 +154,22 @@ Az útmutató követésével megtanultad, hogyan automatizálhatod a PowerPoint-
 Fedezzen fel további diagramtípusokat és speciális funkciókat a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projektjeidben még ma!
 ## GYIK szekció
-1. **Milyen előfeltételei vannak az Aspose.Slides Java-val való használatának?**
-   - Működő Java fejlesztői környezet Maven vagy Gradle beállítással.
-2. **Hogyan adhatok hozzá egyéni alakzatokat az adatpontok köré?**
-   - Feltételes logika segítségével határozza meg, hogy mikor és hová kell elhelyezni az alakzatokat az adatértékek alapján.
-3. **Testreszabhatok más diagramtípusokat az Aspose.Slides segítségével?**
-   - Igen, fedezz fel különféle `ChartType` lehetőségek a különféle prezentációs igényekhez.
-4. **Mi van, ha a diagramjaim nem a várt módon néznek ki?**
-   - Az elrendezés érvényesítése a következővel: `chart.validateChartLayout()` a problémák elhárításához.
-5. **Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - A diagram létrehozása előtt megfelelően szabaduljon meg az objektumoktól, és fontolja meg az adatok optimalizálását.
+
+**Milyen előfeltételei vannak az Aspose.Slides Java-val való használatának?**  
+Működő Java fejlesztői környezet Maven vagy Gradle beállítással.
+
+**Hogyan adhatok hozzá egyéni alakzatokat az adatpontok köré?**  
+Feltételes logika segítségével határozza meg, hogy mikor és hová kell elhelyezni az alakzatokat az adatértékek alapján.
+
+**Testreszabhatok más diagramtípusokat az Aspose.Slides segítségével?**  
+Igen, fedezz fel különféle `ChartType` lehetőségek a különféle prezentációs igényekhez.
+
+**Mi van, ha a diagramjaim nem a várt módon néznek ki?**  
+Az elrendezés érvényesítése a következővel: `chart.validateChartLayout()` a problémák elhárításához.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+A diagram létrehozása előtt megfelelően szabaduljon meg az objektumoktól, és fontolja meg az adatok optimalizálását.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)

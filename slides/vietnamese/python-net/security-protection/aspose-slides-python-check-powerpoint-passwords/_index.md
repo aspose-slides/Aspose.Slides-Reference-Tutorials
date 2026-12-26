@@ -178,16 +178,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện để quản lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể kiểm tra mật khẩu ở định dạng OpenXML bằng thư viện này không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng tệp Microsoft Office bao gồm cả OpenXML.
-4. **Nếu bài thuyết trình của tôi bị hỏng thì sao?**
-   - Xử lý các trường hợp ngoại lệ một cách khéo léo để đảm bảo ứng dụng của bạn luôn ổn định.
-5. **Có giới hạn số lượng tệp tôi có thể xử lý không?**
-   - Không có giới hạn cố hữu; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tệp.
+**Aspose.Slides là gì?**  
+Một thư viện để quản lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể kiểm tra mật khẩu ở định dạng OpenXML bằng thư viện này không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng tệp Microsoft Office bao gồm cả OpenXML.
+
+**Nếu bài thuyết trình của tôi bị hỏng thì sao?**  
+Xử lý các trường hợp ngoại lệ một cách khéo léo để đảm bảo ứng dụng của bạn luôn ổn định.
+
+**Có giới hạn số lượng tệp tôi có thể xử lý không?**  
+Không có giới hạn cố hữu; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tệp.
 
 ## Tài nguyên
 

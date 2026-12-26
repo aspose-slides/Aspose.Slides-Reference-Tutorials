@@ -185,20 +185,20 @@ W tym samouczku nauczyłeś się, jak wykorzystać Aspose.Slides .NET do ładowa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides .NET?**
-   - Jest to biblioteka umożliwiająca programowe przetwarzanie plików PowerPoint w aplikacjach .NET.
+**Czym jest Aspose.Slides .NET?**  
+Jest to biblioteka umożliwiająca programowe przetwarzanie plików PowerPoint w aplikacjach .NET.
 
-2. **Jak uzyskać licencję na Aspose.Slides?**
-   - Możesz złożyć wniosek o tymczasową licencję lub zakupić stałą licencję [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+**Jak uzyskać licencję na Aspose.Slides?**  
+Możesz złożyć wniosek o tymczasową licencję lub zakupić stałą licencję [Strona internetowa Aspose](https://purchase.aspose.com/buy).
 
-3. **Czy mogę używać Aspose.Slides z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki dla różnych platform, takich jak Java, C++ i inne.
+**Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla różnych platform, takich jak Java, C++ i inne.
 
-4. **Czy istnieje ograniczenie liczby slajdów lub kształtów, które mogę przetworzyć?**
-   - Aplikacja Aspose.Slides została zaprojektowana z myślą o wydajnej obsłudze dużych prezentacji, jednak jej wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieje ograniczenie liczby slajdów lub kształtów, które mogę przetworzyć?**  
+Aplikacja Aspose.Slides została zaprojektowana z myślą o wydajnej obsłudze dużych prezentacji, jednak jej wydajność może się różnić w zależności od zasobów systemowych.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja:** Zapoznaj się ze szczegółowymi odniesieniami API na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)

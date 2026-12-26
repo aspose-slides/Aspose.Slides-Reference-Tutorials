@@ -135,20 +135,20 @@ További felfedezéshez érdemes lehet mélyebben is elmélyülni az Aspose.Slid
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - Használja a .NET parancssori felületet, a csomagkezelő konzolt vagy a NuGet csomagkezelő felhasználói felületét.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+Használja a .NET parancssori felületet, a csomagkezelő konzolt vagy a NuGet csomagkezelő felhasználói felületét.
 
-2. **Több táblázatot is hozzáadhatok egy diához?**
-   - Igen, hívhatsz `AddTable` többször, különböző paraméterekkel.
+**Több táblázatot is hozzáadhatok egy diához?**  
+Igen, hívhatsz `AddTable` többször, különböző paraméterekkel.
 
-3. **Milyen fájlformátumokat támogat az Aspose.Slides for .NET?**
-   - Támogatja a PPTX, PDF, SVG és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Slides for .NET?**  
+Támogatja a PPTX, PDF, SVG és egyebeket.
 
-4. **Hogyan kezeljem a licencelést a jelentkezésemben?**
-   - Állítsa be a licencet a `License` az Aspose által biztosított osztály.
+**Hogyan kezeljem a licencelést a jelentkezésemben?**  
+Állítsa be a licencet a `License` az Aspose által biztosított osztály.
 
-5. **Hol találok további forrásokat az Aspose.Slides használatáról?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Slides használatáról?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

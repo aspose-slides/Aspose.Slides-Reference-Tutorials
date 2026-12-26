@@ -115,16 +115,21 @@ Már tárgyaltuk, hogyan hagyhatsz ki JavaScript linkeket a PowerPoint exportokb
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Kihagyhatok más típusú hivatkozásokat a prezentációmban?**
-   - Jelenleg ez a beállítás csak JavaScript linkekre vonatkozik. Azonban az Aspose.Slides más beállításait is felfedezheted a tartalom feletti szélesebb körű kontroll érdekében.
-2. **Mi van, ha hibákba ütközöm az exportálás során?**
-   - Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a függvénytár verziója támogatja a funkciót. Részletes információkért tekintse meg a hibanaplókat.
-3. **Ez a funkció az Aspose.Slides összes verziójában elérhető?**
-   - A funkciók elérhetősége változhat; a támogatott funkciókkal kapcsolatos részletekért tekintse meg a legújabb kiadási megjegyzéseket.
-4. **Hogyan javítja a linkek átugrása a teljesítményt?**
-   - Csökkenti a fájlméretet és a bonyolultságot, ami gyorsabb betöltési időket és zökkenőmentesebb felhasználói élményt eredményez.
-5. **Több exportálási beállítást is alkalmazhatok egyszerre?**
-   - Igen, különféle beállításokat konfigurálhat `PptxOptions` beállításokat az exportálási folyamat pontos testreszabásához.
+
+**Kihagyhatok más típusú hivatkozásokat a prezentációmban?**  
+Jelenleg ez a beállítás csak JavaScript linkekre vonatkozik. Azonban az Aspose.Slides más beállításait is felfedezheted a tartalom feletti szélesebb körű kontroll érdekében.
+
+**Mi van, ha hibákba ütközöm az exportálás során?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a függvénytár verziója támogatja a funkciót. Részletes információkért tekintse meg a hibanaplókat.
+
+**Ez a funkció az Aspose.Slides összes verziójában elérhető?**  
+A funkciók elérhetősége változhat; a támogatott funkciókkal kapcsolatos részletekért tekintse meg a legújabb kiadási megjegyzéseket.
+
+**Hogyan javítja a linkek átugrása a teljesítményt?**  
+Csökkenti a fájlméretet és a bonyolultságot, ami gyorsabb betöltési időket és zökkenőmentesebb felhasználói élményt eredményez.
+
+**Több exportálási beállítást is alkalmazhatok egyszerre?**  
+Igen, különféle beállításokat konfigurálhat `PptxOptions` beállításokat az exportálási folyamat pontos testreszabásához.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

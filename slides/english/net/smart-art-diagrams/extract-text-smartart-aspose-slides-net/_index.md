@@ -137,16 +137,21 @@ In this tutorial, we explored how to extract text from SmartArt nodes using Aspo
 To further enhance your application, consider exploring additional features of Aspose.Slides, such as modifying slide layouts or converting presentations to different formats.
 
 ## FAQ Section
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library for managing PowerPoint files in .NET applications.
-2. **How do I get a free trial of Aspose.Slides?**
-   - Visit the Aspose website and download the trial package to start using it immediately.
-3. **Can I extract text from non-SmartArt shapes?**
-   - Yes, but you’ll need to use different methods for those shapes.
-4. **What are some common errors when extracting text from SmartArt nodes?**
-   - Common issues include null reference exceptions and incorrect file paths.
-5. **How can I optimize performance while using Aspose.Slides?**
-   - Utilize efficient data handling techniques and manage memory effectively in .NET.
+
+**What is Aspose.Slides for .NET?**  
+A powerful library for managing PowerPoint files in .NET applications.
+
+**How do I get a free trial of Aspose.Slides?**  
+Visit the Aspose website and download the trial package to start using it immediately.
+
+**Can I extract text from non-SmartArt shapes?**  
+Yes, but you’ll need to use different methods for those shapes.
+
+**What are some common errors when extracting text from SmartArt nodes?**  
+Common issues include null reference exceptions and incorrect file paths.
+
+**How can I optimize performance while using Aspose.Slides?**  
+Utilize efficient data handling techniques and manage memory effectively in .NET.
 
 ## Resources
 - **Documentation**: [Aspose.Slides for .NET Documentation](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,20 @@ with slides.Presentation() as pres:
 
 ## 常见问题解答部分
 
-1. **我可以将多个 PDF 导入到单个 PowerPoint 演示文稿中吗？**
-   - 是的，你可以打电话 `add_from_pdf` 对不同的 PDF 文件进行多次。
-2. **Aspose.Slides 支持哪些文件格式？**
-   - Aspose.Slides 支持各种格式的输入/输出操作，包括 PPTX 和 PDF。
-3. **使用 Aspose.Slides Python 是否需要付费许可证？**
-   - 提供免费试用许可证，但付费版本提供更多功能和支持。
-4. **如何解决导入错误？**
-   - 检查文件路径，确保您的 PDF 没有密码保护，并验证 Aspose.Slides 是否正确安装。
-5. **此功能可以与其他 Python 库或应用程序集成吗？**
-   - 是的，Aspose.Slides 可以使用其全面的 API 轻松集成到更大的工作流程中。
+**我可以将多个 PDF 导入到单个 PowerPoint 演示文稿中吗？**  
+是的，你可以打电话 `add_from_pdf` 对不同的 PDF 文件进行多次。
+
+**Aspose.Slides 支持哪些文件格式？**  
+Aspose.Slides 支持各种格式的输入/输出操作，包括 PPTX 和 PDF。
+
+**使用 Aspose.Slides Python 是否需要付费许可证？**  
+提供免费试用许可证，但付费版本提供更多功能和支持。
+
+**如何解决导入错误？**  
+检查文件路径，确保您的 PDF 没有密码保护，并验证 Aspose.Slides 是否正确安装。
+
+**此功能可以与其他 Python 库或应用程序集成吗？**  
+是的，Aspose.Slides 可以使用其全面的 API 轻松集成到更大的工作流程中。
 
 ## 资源
 

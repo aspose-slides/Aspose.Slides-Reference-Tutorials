@@ -230,8 +230,8 @@ De volgende stappen zijn het experimenteren met verschillende tabelindelingen en
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Slides Python?**
-   - Gebruik `pip install aspose.slides` om uw omgeving snel in te richten.
+**Hoe installeer ik Aspose.Slides Python?**  
+Gebruik `pip install aspose.slides` om uw omgeving snel in te richten.
 
-2. **Kan ik tekst in vormen opmaken?**
-   - Ja, u kunt tekst in verschillende vormen toevoegen en opmaken om belangrijke punten te benadrukken.
+**Kan ik tekst in vormen opmaken?**  
+Ja, u kunt tekst in verschillende vormen toevoegen en opmaken om belangrijke punten te benadrukken.

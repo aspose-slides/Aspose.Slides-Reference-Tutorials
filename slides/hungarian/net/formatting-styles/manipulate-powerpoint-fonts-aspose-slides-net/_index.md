@@ -134,20 +134,20 @@ Kísérletezz különböző betűtípusokkal és színekkel, hogy megtaláld a s
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Egy .NET könyvtár, amely lehetővé teszi a PowerPoint-bemutatók kezelését.
+**Mi az Aspose.Slides?**  
+Egy .NET könyvtár, amely lehetővé teszi a PowerPoint-bemutatók kezelését.
 
-2. **Hogyan változtathatom meg a szöveg színét egy dián?**
-   - Használd a `SolidFillColor` ingatlan a `FillFormat` egy részéből.
+**Hogyan változtathatom meg a szöveg színét egy dián?**  
+Használd a `SolidFillColor` ingatlan a `FillFormat` egy részéből.
 
-3. **Alkalmazhatok egyszerre több betűtípust?**
-   - Igen, a félkövér és dőlt betűtípusokat egyszerre is beállíthatja egyes részeken.
+**Alkalmazhatok egyszerre több betűtípust?**  
+Igen, a félkövér és dőlt betűtípusokat egyszerre is beállíthatja egyes részeken.
 
-4. **Mi van, ha hibát tapasztalok a prezentáció mentése közben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze az esetleges jogosultsági problémákat.
+**Mi van, ha hibát tapasztalok a prezentáció mentése közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze az esetleges jogosultsági problémákat.
 
-5. **Hogyan frissíthetem az Aspose.Slides fájlt a projektemben?**
-   - A frissítések megkereséséhez és telepítéséhez használja a NuGet csomagkezelőt.
+**Hogyan frissíthetem az Aspose.Slides fájlt a projektemben?**  
+A frissítések megkereséséhez és telepítéséhez használja a NuGet csomagkezelőt.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

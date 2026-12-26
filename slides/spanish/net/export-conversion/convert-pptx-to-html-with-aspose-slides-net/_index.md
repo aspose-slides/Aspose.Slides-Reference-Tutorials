@@ -130,16 +130,21 @@ Explore funciones más avanzadas de Aspose.Slides, como animaciones y transicion
 ¿Listo para llevar tus habilidades de presentación a la práctica en línea? ¡Prueba esta solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo presentaciones grandes con muchas diapositivas?**
-   - Optimice excluyendo fuentes no esenciales y garantizando suficiente disponibilidad de memoria.
-2. **¿Puedo personalizar qué fuentes están incrustadas en el HTML?**
-   - Sí, mediante el uso del `fontNameExcludeList` para especificar fuentes excluidas.
-3. **¿Este método es compatible con archivos de PowerPoint más antiguos?**
-   - Aspose.Slides admite una amplia gama de formatos y versiones PPTX.
-4. **¿Qué pasa si encuentro errores durante la conversión?**
-   - Verifique las rutas de archivos y asegúrese de que todas las dependencias estén instaladas correctamente.
-5. **¿Puede Aspose.Slides convertir presentaciones a otros formatos también?**
-   - Sí, admite múltiples opciones de exportación, incluidos PDF, imágenes y más.
+
+**¿Cómo manejo presentaciones grandes con muchas diapositivas?**  
+Optimice excluyendo fuentes no esenciales y garantizando suficiente disponibilidad de memoria.
+
+**¿Puedo personalizar qué fuentes están incrustadas en el HTML?**  
+Sí, mediante el uso del `fontNameExcludeList` para especificar fuentes excluidas.
+
+**¿Este método es compatible con archivos de PowerPoint más antiguos?**  
+Aspose.Slides admite una amplia gama de formatos y versiones PPTX.
+
+**¿Qué pasa si encuentro errores durante la conversión?**  
+Verifique las rutas de archivos y asegúrese de que todas las dependencias estén instaladas correctamente.
+
+**¿Puede Aspose.Slides convertir presentaciones a otros formatos también?**  
+Sí, admite múltiples opciones de exportación, incluidos PDF, imágenes y más.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

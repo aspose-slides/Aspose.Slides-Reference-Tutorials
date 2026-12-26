@@ -164,16 +164,21 @@ Ya aprendió a automatizar la inserción de imágenes en celdas de tabla con Asp
 ¿Listo para implementar estas técnicas? Empieza descargando la última versión de Aspose.Slides para .NET desde su sitio web oficial. ¡Que disfrutes programando!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo agrego un formato de imagen diferente a una celda de una tabla?**
-   - Convierta su imagen a un formato compatible como JPEG o PNG antes de cargarla.
-2. **¿Puedo cambiar el tamaño de las imágenes dinámicamente al insertarlas en celdas?**
-   - Sí, ajusta el `dblCols` y `dblRows` matrices para cambiar las dimensiones de las celdas según corresponda.
-3. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de que todas las rutas de archivos sean correctas y de que tenga permisos de escritura para el directorio de salida.
-4. **¿Cómo puedo aplicar diferentes modos de relleno a las imágenes en las celdas?**
-   - Explorar otros `PictureFillMode` opciones como Mosaico o Centrar para lograr los efectos deseados.
-5. **¿Existe un límite en la cantidad de diapositivas o tablas que puedo crear?**
-   - Aspose.Slides maneja las presentaciones de manera eficiente, pero vigila el uso de memoria para archivos extremadamente grandes.
+
+**¿Cómo agrego un formato de imagen diferente a una celda de una tabla?**  
+Convierta su imagen a un formato compatible como JPEG o PNG antes de cargarla.
+
+**¿Puedo cambiar el tamaño de las imágenes dinámicamente al insertarlas en celdas?**  
+Sí, ajusta el `dblCols` y `dblRows` matrices para cambiar las dimensiones de las celdas según corresponda.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de que todas las rutas de archivos sean correctas y de que tenga permisos de escritura para el directorio de salida.
+
+**¿Cómo puedo aplicar diferentes modos de relleno a las imágenes en las celdas?**  
+Explorar otros `PictureFillMode` opciones como Mosaico o Centrar para lograr los efectos deseados.
+
+**¿Existe un límite en la cantidad de diapositivas o tablas que puedo crear?**  
+Aspose.Slides maneja las presentaciones de manera eficiente, pero vigila el uso de memoria para archivos extremadamente grandes.
 
 ## Recursos
 - [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

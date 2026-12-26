@@ -156,16 +156,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides trên các nền tảng khác không?**
-   - Có, Aspose.Slides có sẵn cho .NET và các ngôn ngữ khác.
-2. **Tôi có thể lưu bài thuyết trình ở định dạng nào bằng Aspose.Slides Java?**
-   - Bạn có thể lưu ở nhiều định dạng khác nhau bao gồm PPTX, PDF, PNG, v.v.
-3. **Có giới hạn số lượng slide tôi có thể tạo theo chương trình không?**
-   - Không, bạn có thể tạo bao nhiêu slide tùy theo tài nguyên hệ thống cho phép.
-4. **Tôi phải xử lý việc cấp phép cho Aspose.Slides Java như thế nào?**
-   - Bắt đầu bằng giấy phép dùng thử hoặc mua giấy phép đầy đủ thông qua trang web của họ.
-5. **Aspose.Slides có thể tích hợp với dịch vụ đám mây không?**
-   - Có, nó có thể được tích hợp vào nhiều môi trường đám mây và quy trình làm việc khác nhau.
+**Tôi có thể sử dụng Aspose.Slides trên các nền tảng khác không?**  
+Có, Aspose.Slides có sẵn cho .NET và các ngôn ngữ khác.
+
+**Tôi có thể lưu bài thuyết trình ở định dạng nào bằng Aspose.Slides Java?**  
+Bạn có thể lưu ở nhiều định dạng khác nhau bao gồm PPTX, PDF, PNG, v.v.
+
+**Có giới hạn số lượng slide tôi có thể tạo theo chương trình không?**  
+Không, bạn có thể tạo bao nhiêu slide tùy theo tài nguyên hệ thống cho phép.
+
+**Tôi phải xử lý việc cấp phép cho Aspose.Slides Java như thế nào?**  
+Bắt đầu bằng giấy phép dùng thử hoặc mua giấy phép đầy đủ thông qua trang web của họ.
+
+**Aspose.Slides có thể tích hợp với dịch vụ đám mây không?**  
+Có, nó có thể được tích hợp vào nhiều môi trường đám mây và quy trình làm việc khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

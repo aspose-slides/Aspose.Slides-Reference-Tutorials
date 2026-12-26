@@ -123,16 +123,21 @@ Ezzel az útmutatóval megtanultad, hogyan állíthatsz be színátmenetes hátt
 Készen állsz a továbblépésre? Fedezd fel az Aspose.Slides további funkcióit és testreszabási lehetőségeit.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?** 
-   Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, módosítását és konvertálását .NET-alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   Telepítse a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül a fent látható módon.
-3. **Beállíthatok más típusú háttereket is a színátmeneteken kívül?**
-   Igen, használhatsz egyszínűeket, képeket és mintákat.
-4. **Milyen előnyei vannak a színátmenetes háttér használatának?**
-   A színátmenetek mélységet és vizuális érdekességet adnak a diáknak, így azok vonzóbbak.
-5. **Hol találom az Aspose.Slides dokumentációját?**
-   Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/net/) részletes útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, módosítását és konvertálását .NET-alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Telepítse a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül a fent látható módon.
+
+**Beállíthatok más típusú háttereket is a színátmeneteken kívül?**  
+Igen, használhatsz egyszínűeket, képeket és mintákat.
+
+**Milyen előnyei vannak a színátmenetes háttér használatának?**  
+A színátmenetek mélységet és vizuális érdekességet adnak a diáknak, így azok vonzóbbak.
+
+**Hol találom az Aspose.Slides dokumentációját?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)

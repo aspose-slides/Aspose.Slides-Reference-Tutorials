@@ -129,16 +129,21 @@ Sie beherrschen nun das Hinzufügen und Zuschneiden von Bildern in Tabellenzelle
 **Nächste Schritte**Experimentieren Sie mit verschiedenen Bildformaten und erkunden Sie zusätzliche Funktionen von Aspose.Slides, um Ihre Präsentationsfähigkeiten noch weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, beginnen Sie mit einer temporären Lizenz oder nutzen Sie die Testversion.
-2. **Wie gehe ich mit unterschiedlichen Bildformaten um?**
-   - Aspose.Slides unterstützt verschiedene Formate wie JPEG, PNG und GIF. Stellen Sie sicher, dass Ihre Bilder kompatibel sind, indem Sie ihr Format vor dem Laden überprüfen.
-3. **Ist es möglich, die Tabellengröße dynamisch an den Inhalt anzupassen?**
-   - Ja, legen Sie die Zellengrößen je nach Bildabmessungen oder anderen Inhalten programmgesteuert fest.
-4. **Was passiert, wenn bei der Lizenzierung ein Fehler auftritt?**
-   - Überprüfen Sie den Lizenzdateipfad und stellen Sie sicher, dass Ihr Abonnement aktiv ist.
-5. **Wie schneide ich Bilder auf bestimmte Abmessungen zu?**
-   - Verwenden `crop_right`, `crop_left`, `crop_top`, Und `crop_bottom` Eigenschaften, um genaue Zuschneideparameter in Punkten anzugeben.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, beginnen Sie mit einer temporären Lizenz oder nutzen Sie die Testversion.
+
+**Wie gehe ich mit unterschiedlichen Bildformaten um?**  
+Aspose.Slides unterstützt verschiedene Formate wie JPEG, PNG und GIF. Stellen Sie sicher, dass Ihre Bilder kompatibel sind, indem Sie ihr Format vor dem Laden überprüfen.
+
+**Ist es möglich, die Tabellengröße dynamisch an den Inhalt anzupassen?**  
+Ja, legen Sie die Zellengrößen je nach Bildabmessungen oder anderen Inhalten programmgesteuert fest.
+
+**Was passiert, wenn bei der Lizenzierung ein Fehler auftritt?**  
+Überprüfen Sie den Lizenzdateipfad und stellen Sie sicher, dass Ihr Abonnement aktiv ist.
+
+**Wie schneide ich Bilder auf bestimmte Abmessungen zu?**  
+Verwenden `crop_right`, `crop_left`, `crop_top`, Und `crop_bottom` Eigenschaften, um genaue Zuschneideparameter in Punkten anzugeben.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

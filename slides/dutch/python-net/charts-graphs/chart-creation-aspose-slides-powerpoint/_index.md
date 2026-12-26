@@ -132,20 +132,20 @@ Klaar om verder te gaan? Pas deze technieken toe in je volgende presentatie!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek waarmee u PowerPoint-bestanden kunt bewerken met Python.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee u PowerPoint-bestanden kunt bewerken met Python.
 
-2. **Hoe installeer ik Aspose.Slides?**
-   - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
+**Hoe installeer ik Aspose.Slides?**  
+Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
 
-3. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, met beperkingen in de gratis proefversie of tijdelijke licentieopties.
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, met beperkingen in de gratis proefversie of tijdelijke licentieopties.
 
-4. **Welke soorten diagrammen kan ik maken met Aspose.Slides?**
-   - Verschillende grafiektypen, waaronder geclusterde kolom-, staaf-, lijn- en cirkeldiagrammen.
+**Welke soorten diagrammen kan ik maken met Aspose.Slides?**  
+Verschillende grafiektypen, waaronder geclusterde kolom-, staaf-, lijn- en cirkeldiagrammen.
 
-5. **Hoe sla ik wijzigingen in mijn PowerPoint-presentatie op?**
-   - Gebruik `pres.save()` methode met het gewenste bestandspad en de gewenste indeling.
+**Hoe sla ik wijzigingen in mijn PowerPoint-presentatie op?**  
+Gebruik `pres.save()` methode met het gewenste bestandspad en de gewenste indeling.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

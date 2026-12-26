@@ -102,16 +102,22 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 您已经学习了如何使用 Aspose.Slides for .NET 向 PowerPoint 幻灯片添加自定义注释。此功能可增强演示文稿的深度和交互性。您可以探索其他功能，或将其集成到更大的项目中。
 **后续步骤**：在现有项目中实现这些功能或创建新的演示文稿来练习添加自定义注释。
 ## 常见问题解答部分（H2）
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个用于以编程方式管理 PowerPoint 演示文稿的强大库。
-2. **如何使用 Aspose.Slides 处理大型演示文稿？**
-   - 通过仅加载必要的幻灯片或部分并有效管理资源进行优化。
-3. **我可以自定义使用 Aspose.Slides 添加的注释样式吗？**
-   - 是的，您可以在 `NotesTextFrame`。
-4. **是否可以在不打开 PowerPoint 的情况下以编程方式添加注释？**
-   - 当然！Aspose.Slides 允许通过代码完全操控演示文稿。
-5. **使用 Aspose.Slides 时如何解决许可问题？**
-   - 检查您的许可证文件设置并确保它在您的应用程序中被正确引用。
+
+**什么是 Aspose.Slides for .NET？**  
+一个用于以编程方式管理 PowerPoint 演示文稿的强大库。
+
+**如何使用 Aspose.Slides 处理大型演示文稿？**  
+通过仅加载必要的幻灯片或部分并有效管理资源进行优化。
+
+**我可以自定义使用 Aspose.Slides 添加的注释样式吗？**  
+是的，您可以在 `NotesTextFrame`。
+
+**是否可以在不打开 PowerPoint 的情况下以编程方式添加注释？**  
+当然！Aspose.Slides 允许通过代码完全操控演示文稿。
+
+**使用 Aspose.Slides 时如何解决许可问题？**  
+检查您的许可证文件设置并确保它在您的应用程序中被正确引用。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/net/)

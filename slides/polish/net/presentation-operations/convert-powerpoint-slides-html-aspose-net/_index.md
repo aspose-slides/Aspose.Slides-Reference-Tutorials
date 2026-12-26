@@ -180,16 +180,20 @@ Wypróbuj to rozwiązanie w swoim kolejnym projekcie i zobacz, jaką różnicę 
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami programu PowerPoint?**
-   - Rozważ optymalizację zawartości slajdów przed konwersją lub skorzystaj z technik przetwarzania wsadowego.
-2. **Czy mogę konwertować slajdy zawierające elementy multimedialne?**
-   - Tak, Aspose.Slides obsługuje multimedia; upewnij się, że dane wyjściowe HTML są w stanie je poprawnie wyświetlić.
-3. **Jaki jest najlepszy sposób zarządzania licencjami na Aspose.Slides?**
-   - Podczas tworzenia oprogramowania korzystaj z licencji tymczasowych, a do środowisk produkcyjnych kupuj pełną licencję.
-4. **Jak rozwiązywać problemy związane z błędami konwersji?**
-   - Sprawdź dzienniki błędów, upewnij się, że ścieżki plików są poprawne i potwierdź, że Twoje środowisko spełnia wszystkie wymagania.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+**Jak radzić sobie z dużymi plikami programu PowerPoint?**  
+Rozważ optymalizację zawartości slajdów przed konwersją lub skorzystaj z technik przetwarzania wsadowego.
+
+**Czy mogę konwertować slajdy zawierające elementy multimedialne?**  
+Tak, Aspose.Slides obsługuje multimedia; upewnij się, że dane wyjściowe HTML są w stanie je poprawnie wyświetlić.
+
+**Jaki jest najlepszy sposób zarządzania licencjami na Aspose.Slides?**  
+Podczas tworzenia oprogramowania korzystaj z licencji tymczasowych, a do środowisk produkcyjnych kupuj pełną licencję.
+
+**Jak rozwiązywać problemy związane z błędami konwersji?**  
+Sprawdź dzienniki błędów, upewnij się, że ścieżki plików są poprawne i potwierdź, że Twoje środowisko spełnia wszystkie wymagania.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
 ## Zasoby
 - Dokumentacja: [Aspose Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -148,16 +148,21 @@ Bây giờ bạn đã biết cách thêm hiệu ứng đổ hình ảnh bù giã
 - Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có các chức năng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để áp dụng độ lệch giãn cho nhiều slide?**
-   - Lặp lại toàn bộ bộ sưu tập slide và thực hiện lại quy trình cho từng slide.
-2. **Tôi có thể sử dụng tính năng này với các định dạng hình ảnh khác không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG và BMP.
-3. **Phải làm sao nếu bài thuyết trình của tôi bị lỗi trong quá trình xử lý?**
-   - Đảm bảo phân bổ đủ bộ nhớ và kiểm tra đường dẫn tệp để tìm lỗi.
-4. **Làm thế nào để cập nhật một slide hiện có bằng hình ảnh mới?**
-   - Truy cập vào slide mong muốn và thay thế khung hình hiện tại của nó bằng cách sử dụng `addPictureFrame`.
-5. **Có giới hạn số lượng hình ảnh tôi có thể thêm không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống, nhưng Aspose.Slides xử lý hiệu quả các bài thuyết trình lớn.
+
+**Làm thế nào để áp dụng độ lệch giãn cho nhiều slide?**  
+Lặp lại toàn bộ bộ sưu tập slide và thực hiện lại quy trình cho từng slide.
+
+**Tôi có thể sử dụng tính năng này với các định dạng hình ảnh khác không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG và BMP.
+
+**Phải làm sao nếu bài thuyết trình của tôi bị lỗi trong quá trình xử lý?**  
+Đảm bảo phân bổ đủ bộ nhớ và kiểm tra đường dẫn tệp để tìm lỗi.
+
+**Làm thế nào để cập nhật một slide hiện có bằng hình ảnh mới?**  
+Truy cập vào slide mong muốn và thay thế khung hình hiện tại của nó bằng cách sử dụng `addPictureFrame`.
+
+**Có giới hạn số lượng hình ảnh tôi có thể thêm không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống, nhưng Aspose.Slides xử lý hiệu quả các bài thuyết trình lớn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

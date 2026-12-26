@@ -128,16 +128,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã biết cách 
 Khám phá thêm bằng cách thử nghiệm các tính năng khác của Aspose.Slides như sao chép slide hoặc thêm các thành phần đa phương tiện theo chương trình.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản mới nhất của Aspose.Slides cho Java là gì?**
-   - Luôn kiểm tra [Trang phát hành chính thức của Aspose](https://releases.aspose.com/slides/java/) để biết thông tin cập nhật mới nhất.
-2. **Tôi có thể sử dụng nó với các phiên bản JDK cũ hơn không?**
-   - Hướng dẫn này sử dụng JDK 16, nhưng bạn có thể tìm phiên bản tương thích bằng cách kiểm tra tài liệu của Aspose.
-3. **Tôi phải xử lý lỗi khi truy cập slide như thế nào?**
-   - Đảm bảo đường dẫn tệp của bạn là chính xác và bạn xử lý các ngoại lệ một cách phù hợp trong mã của mình.
-4. **Lợi ích của việc truy cập slide theo chương trình là gì?**
-   - Nó cho phép tự động hóa, xử lý dữ liệu chính xác và tích hợp vào các hệ thống lớn hơn.
-5. **Tôi có thể tìm thêm ví dụ hoặc hỗ trợ ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/java/) và diễn đàn cộng đồng của họ để có thêm nguồn lực và hỗ trợ.
+
+**Phiên bản mới nhất của Aspose.Slides cho Java là gì?**  
+Luôn kiểm tra [Trang phát hành chính thức của Aspose](https://releases.aspose.com/slides/java/) để biết thông tin cập nhật mới nhất.
+
+**Tôi có thể sử dụng nó với các phiên bản JDK cũ hơn không?**  
+Hướng dẫn này sử dụng JDK 16, nhưng bạn có thể tìm phiên bản tương thích bằng cách kiểm tra tài liệu của Aspose.
+
+**Tôi phải xử lý lỗi khi truy cập slide như thế nào?**  
+Đảm bảo đường dẫn tệp của bạn là chính xác và bạn xử lý các ngoại lệ một cách phù hợp trong mã của mình.
+
+**Lợi ích của việc truy cập slide theo chương trình là gì?**  
+Nó cho phép tự động hóa, xử lý dữ liệu chính xác và tích hợp vào các hệ thống lớn hơn.
+
+**Tôi có thể tìm thêm ví dụ hoặc hỗ trợ ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/slides/java/) và diễn đàn cộng đồng của họ để có thêm nguồn lực và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -140,20 +140,20 @@ Megtanultad, hogyan hozhatsz létre és konfigurálhatsz csoportos alakzatokat P
 
 ## GYIK szekció
 
-1. **Mi a csoport alakzata?**
-   - Több alakzat tárolására szolgáló tároló, amely lehetővé teszi azok együttes mozgatását, átméretezését és formázását.
+**Mi a csoport alakzata?**  
+Több alakzat tárolására szolgáló tároló, amely lehetővé teszi azok együttes mozgatását, átméretezését és formázását.
 
-2. **Hozzáadhatok más típusú alakzatokat a csoporton belül?**
-   - Igen, különféle alakzatokat, például köröket, vonalakat vagy szövegdobozokat is belefoglalhat a csoportos alakzatba.
+**Hozzáadhatok más típusú alakzatokat a csoporton belül?**  
+Igen, különféle alakzatokat, például köröket, vonalakat vagy szövegdobozokat is belefoglalhat a csoportos alakzatba.
 
-3. **Hogyan tudom megváltoztatni a csoport keretének színét?**
-   - Használat `ShapeFrame` tulajdonságok a kitöltési szín és láthatóság megadásához.
+**Hogyan tudom megváltoztatni a csoport keretének színét?**  
+Használat `ShapeFrame` tulajdonságok a kitöltési szín és láthatóság megadásához.
 
-4. **Milyen gyakori problémák merülnek fel csoportos alakzatok létrehozásakor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően szerepel; memóriaszivárgás léphet fel, ha az erőforrásokat nem megfelelően ártalmatlanítja.
+**Milyen gyakori problémák merülnek fel csoportos alakzatok létrehozásakor?**  
+Győződjön meg arról, hogy minden függőség megfelelően szerepel; memóriaszivárgás léphet fel, ha az erőforrásokat nem megfelelően ártalmatlanítja.
 
-5. **Létrehozhatok beágyazott csoportos alakzatokat?**
-   - Igen, összetett elrendezési struktúrák létrehozásához egymásba ágyazhatja a csoportos alakzatokat.
+**Létrehozhatok beágyazott csoportos alakzatokat?**  
+Igen, összetett elrendezési struktúrák létrehozásához egymásba ágyazhatja a csoportos alakzatokat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

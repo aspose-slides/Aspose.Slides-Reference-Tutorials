@@ -95,16 +95,22 @@ Houd bij het werken met Aspose.Slides rekening met de volgende tips:
 Door de rotatiehoek van een grafiekastitel in te stellen met Aspose.Slides voor .NET, kunt u de helderheid en esthetische aantrekkingskracht van uw presentaties aanzienlijk verbeteren. Deze functie is slechts één onderdeel van de krachtige aanpassingsmogelijkheden die Aspose.Slides biedt. Ontdek meer geavanceerde functies!
 **Volgende stappen**: Probeer deze oplossing eens toe te passen in uw volgende presentatieproject en zie hoe het uw dataverhalen verbetert.
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor .NET?**
-   - Gebruik de .NET CLI, Package Manager of NuGet UI zoals hierboven weergegeven.
-2. **Kan ik beide astitels tegelijk roteren?**
-   - Ja, pas vergelijkbare methoden toe op de titel van de horizontale as.
-3. **Wat moet ik doen als mijn grafiek niet wordt bijgewerkt nadat ik de instellingen heb gewijzigd?**
-   - Zorg ervoor dat u uw presentatie opslaat en controleer of er syntaxisfouten in uw code zitten.
-4. **Zit er een limiet aan hoe ver ik een astitel kan roteren?**
-   - De rotatiehoek varieert van -180 tot 180 graden.
-5. **Waar kan ik meer informatie vinden over het aanpassen van Aspose.Slides?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde handleidingen en voorbeelden.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de .NET CLI, Package Manager of NuGet UI zoals hierboven weergegeven.
+
+**Kan ik beide astitels tegelijk roteren?**  
+Ja, pas vergelijkbare methoden toe op de titel van de horizontale as.
+
+**Wat moet ik doen als mijn grafiek niet wordt bijgewerkt nadat ik de instellingen heb gewijzigd?**  
+Zorg ervoor dat u uw presentatie opslaat en controleer of er syntaxisfouten in uw code zitten.
+
+**Zit er een limiet aan hoe ver ik een astitel kan roteren?**  
+De rotatiehoek varieert van -180 tot 180 graden.
+
+**Waar kan ik meer informatie vinden over het aanpassen van Aspose.Slides?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde handleidingen en voorbeelden.
+
 ## Bronnen
 - **Documentatie**: [Aspose Slides .NET-referentie](https://reference.aspose.com/slides/net/)
 - **Download**: [Aspose-releases](https://releases.aspose.com/slides/net/)

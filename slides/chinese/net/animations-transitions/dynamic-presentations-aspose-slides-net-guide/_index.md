@@ -181,20 +181,20 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **如何在 Aspose.Slides 中高效处理大型演示文稿？**
-   - 通过处理不必要的对象并尽可能减少克隆数量来优化内存使用。
+**如何在 Aspose.Slides 中高效处理大型演示文稿？**  
+通过处理不必要的对象并尽可能减少克隆数量来优化内存使用。
 
-2. **我可以使用自定义时间进行幻灯片切换吗？**
-   - 是的，通过设置 `UseTimings` 为 false，您可以手动控制过渡持续时间。
+**我可以使用自定义时间进行幻灯片切换吗？**  
+是的，通过设置 `UseTimings` 为 false，您可以手动控制过渡持续时间。
 
-3. **演示过程中可以动态改变笔的颜色吗？**
-   - 修改 `PenColor` 根据需要，在保存或显示幻灯片之前，请先更改其属性。
+**演示过程中可以动态改变笔的颜色吗？**  
+修改 `PenColor` 根据需要，在保存或显示幻灯片之前，请先更改其属性。
 
-4. **如果我需要将演示文稿保存为 PPTX 以外的格式怎么办？**
-   - Aspose.Slides 支持多种格式；使用适当的 `SaveFormat` 枚举值。
+**如果我需要将演示文稿保存为 PPTX 以外的格式怎么办？**  
+Aspose.Slides 支持多种格式；使用适当的 `SaveFormat` 枚举值。
 
-5. **如何获得临时许可证以进行延长评估？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+**如何获得临时许可证以进行延长评估？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
 
 ## 资源
 

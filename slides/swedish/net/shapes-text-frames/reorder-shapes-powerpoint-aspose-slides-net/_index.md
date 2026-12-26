@@ -101,16 +101,22 @@ Du har lärt dig hur du använder Aspose.Slides för .NET för att programmatisk
 ### Nästa steg
 Utforska vidare genom att experimentera med andra tekniker för formmanipulering eller integrera biblioteket i större presentationshanteringssystem.
 ## FAQ-sektion
-1. **Kan jag ändra ordning på former i en specifik ordning?**
-   - Ja, använd `Reorder` metod för att ange den exakta positionen för varje form.
-2. **Vad händer om jag stöter på prestandaproblem med stora presentationer?**
-   - Optimera kod genom att hantera minne och bearbetning effektivt.
-3. **Hur hanterar jag olika bildlayouter?**
-   - Få åtkomst till specifika bilder med hjälp av deras index eller namn innan du tillämpar ändringarna.
-4. **Kan jag integrera Aspose.Slides med andra system?**
-   - Ja, det stöder olika integrationsscenarier som datadrivna presentationer.
-5. **Var kan jag hitta fler exempel på formmanipulation?**
-   - Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
+
+**Kan jag ändra ordning på former i en specifik ordning?**  
+Ja, använd `Reorder` metod för att ange den exakta positionen för varje form.
+
+**Vad händer om jag stöter på prestandaproblem med stora presentationer?**  
+Optimera kod genom att hantera minne och bearbetning effektivt.
+
+**Hur hanterar jag olika bildlayouter?**  
+Få åtkomst till specifika bilder med hjälp av deras index eller namn innan du tillämpar ändringarna.
+
+**Kan jag integrera Aspose.Slides med andra system?**  
+Ja, det stöder olika integrationsscenarier som datadrivna presentationer.
+
+**Var kan jag hitta fler exempel på formmanipulation?**  
+Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)
 - **Ladda ner:** [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/net/)

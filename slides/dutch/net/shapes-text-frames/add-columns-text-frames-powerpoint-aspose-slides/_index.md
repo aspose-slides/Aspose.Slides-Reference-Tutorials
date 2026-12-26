@@ -109,16 +109,22 @@ Deze gids heeft u de kennis bijgebracht om uw PowerPoint-presentaties te verbete
 **Volgende stappen:**
 Probeer deze stappen uit en experimenteer met verschillende configuraties. Vergeet niet de uitgebreide documentatie op de website van Aspose te bekijken voor meer geavanceerde functionaliteiten!
 ## FAQ-sectie
-1. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van kolommen?**
-   - Zorg ervoor dat de opmaak van uw tekstkader correct is ingesteld voordat u de kolomeigenschappen instelt.
-2. **Kan ik de kolombreedte handmatig wijzigen?**
-   - Momenteel beheert Aspose.Slides de kolombreedtes automatisch op basis van de inhoud.
-3. **Is het mogelijk om verschillende lettertypes per kolom toe te passen?**
-   - Tekstopmaak kan uniform binnen een vorm worden toegepast. Opmaak voor afzonderlijke kolommen wordt niet ondersteund.
-4. **Hoe ga ik om met grote tekstvolumes in kolommen?**
-   - Zorg ervoor dat de container de juiste grootte heeft of verdeel de tekst in kleinere stukken.
-5. **Kan ik bestaande PowerPoint-bestanden converteren om deze functies te gebruiken?**
-   - Ja, laad uw bestand en pas de kolominstellingen toe zoals aangegeven.
+
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van kolommen?**  
+Zorg ervoor dat de opmaak van uw tekstkader correct is ingesteld voordat u de kolomeigenschappen instelt.
+
+**Kan ik de kolombreedte handmatig wijzigen?**  
+Momenteel beheert Aspose.Slides de kolombreedtes automatisch op basis van de inhoud.
+
+**Is het mogelijk om verschillende lettertypes per kolom toe te passen?**  
+Tekstopmaak kan uniform binnen een vorm worden toegepast. Opmaak voor afzonderlijke kolommen wordt niet ondersteund.
+
+**Hoe ga ik om met grote tekstvolumes in kolommen?**  
+Zorg ervoor dat de container de juiste grootte heeft of verdeel de tekst in kleinere stukken.
+
+**Kan ik bestaande PowerPoint-bestanden converteren om deze functies te gebruiken?**  
+Ja, laad uw bestand en pas de kolominstellingen toe zoals aangegeven.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides voor .NET](https://releases.aspose.com/slides/net/)

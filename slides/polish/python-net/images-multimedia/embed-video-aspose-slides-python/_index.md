@@ -161,20 +161,20 @@ Gotowy, żeby to wypróbować? Spróbuj osadzać filmy w programie PowerPoint!
 
 ## Sekcja FAQ
 
-1. **Czy mogę osadzić wiele filmów na jednym slajdzie?**
-   - Tak, możesz dodać kilka klatek wideo, powtarzając ten proces dla każdego pliku wideo.
+**Czy mogę osadzić wiele filmów na jednym slajdzie?**  
+Tak, możesz dodać kilka klatek wideo, powtarzając ten proces dla każdego pliku wideo.
 
-2. **Jakie formaty plików wideo są obsługiwane?**
-   - Aspose.Slides obsługuje różne popularne formaty, takie jak MP4 i WMV.
+**Jakie formaty plików wideo są obsługiwane?**  
+Aspose.Slides obsługuje różne popularne formaty, takie jak MP4 i WMV.
 
-3. **Jak rozwiązywać problemy z odtwarzaniem w programie PowerPoint?**
-   - Sprawdź, czy format wideo jest obsługiwany, upewnij się, że ustawienia klatek są prawidłowe i zweryfikuj ścieżki plików.
+**Jak rozwiązywać problemy z odtwarzaniem w programie PowerPoint?**  
+Sprawdź, czy format wideo jest obsługiwany, upewnij się, że ustawienia klatek są prawidłowe i zweryfikuj ścieżki plików.
 
-4. **Czy można osadzać filmy ze źródeł online?**
-   - Obecnie Aspose.Slides obsługuje osadzanie filmów przechowywanych lokalnie na Twoim urządzeniu.
+**Czy można osadzać filmy ze źródeł online?**  
+Obecnie Aspose.Slides obsługuje osadzanie filmów przechowywanych lokalnie na Twoim urządzeniu.
 
-5. **Czy mogę modyfikować istniejące prezentacje, dodając do nich filmy?**
-   - Tak, możesz otworzyć dowolną istniejącą prezentację i użyć tej samej metody do osadzenia nowych klatek wideo.
+**Czy mogę modyfikować istniejące prezentacje, dodając do nich filmy?**  
+Tak, możesz otworzyć dowolną istniejącą prezentację i użyć tej samej metody do osadzenia nowych klatek wideo.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -177,20 +177,20 @@ Bu kılavuzda, Python'da Aspose.Slides ile özel slayt düzenleri oluşturmayı 
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
 
-3. **Hangi tür yer tutucuları ekleyebilirim?**
-   - İçerik, metin (dikey), grafik ve tablo yer tutucuları mevcuttur.
+**Hangi tür yer tutucuları ekleyebilirim?**  
+İçerik, metin (dikey), grafik ve tablo yer tutucuları mevcuttur.
 
-4. **Sunumumu farklı formatlarda nasıl kaydedebilirim?**
-   - Kullanmak `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` biçimi belirtmek için.
+**Sunumumu farklı formatlarda nasıl kaydedebilirim?**  
+Kullanmak `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` biçimi belirtmek için.
 
-5. **Python için Aspose.Slides hakkında daha detaylı dokümanları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un Belgeleri](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
+**Python için Aspose.Slides hakkında daha detaylı dokümanları nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un Belgeleri](https://reference.aspose.com/slides/python-net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -89,11 +89,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur aturan pengga
 - Jelajahi lebih banyak fitur Aspose.Slides untuk meningkatkan kemampuan presentasi Anda.
 Siap untuk mencobanya? Terapkan langkah-langkah ini pada proyek Anda berikutnya dan lihat perbedaannya!
 ## Bagian FAQ
-1. **Apa itu Aturan Penggantian Font?** Aturan yang menentukan font alternatif untuk rentang Unicode yang tidak didukung.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?** Menggunakan `pip install aspose.slides` untuk menginstalnya melalui pip.
-3. **Bisakah saya menggunakan beberapa font fallback dalam satu aturan?** Ya, Anda dapat menentukan daftar font cadangan yang dipisahkan dengan koma.
-4. **Bagaimana jika font fallback juga tidak tersedia?** Sistem akan mencoba memasang font lain atau menggunakan font dasar secara default.
-5. **Bagaimana cara memperoleh lisensi Aspose untuk fungsionalitas penuh?** Kunjungi halaman pembelian Aspose untuk memperoleh lisensi permanen.
+
+**Apa itu Aturan Penggantian Font?**  
+Aturan yang menentukan font alternatif untuk rentang Unicode yang tidak didukung.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menginstalnya melalui pip.
+
+**Bisakah saya menggunakan beberapa font fallback dalam satu aturan?**  
+Ya, Anda dapat menentukan daftar font cadangan yang dipisahkan dengan koma.
+
+**Bagaimana jika font fallback juga tidak tersedia?**  
+Sistem akan mencoba memasang font lain atau menggunakan font dasar secara default.
+
+**Bagaimana cara memperoleh lisensi Aspose untuk fungsionalitas penuh?**  
+Kunjungi halaman pembelian Aspose untuk memperoleh lisensi permanen.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)
 - [Unduh](https://releases.aspose.com/slides/python-net/)

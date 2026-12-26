@@ -139,16 +139,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách sử dụng
 Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspose.Slides như chuyển tiếp slide hoặc hoạt ảnh. Hãy thử triển khai giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sao chép nhiều slide cùng lúc không?**
-   - Có, lặp lại một tập hợp các slide để sao chép chúng trong các thao tác hàng loạt.
-2. **Tôi phải xử lý những bố cục tổng thể khác nhau như thế nào?**
-   - Đảm bảo bạn chọn đúng slide chính cho từng kiểu bố cục mà bạn muốn sao chép.
-3. **Tôi phải làm sao nếu gặp lỗi trong quá trình sao chép?**
-   - Kiểm tra đường dẫn tệp và đảm bảo tất cả chỉ mục đều hợp lệ trong các đối tượng trình bày của bạn.
-4. **Có giới hạn số lượng slide có thể sao chép không?**
-   - Mặc dù Aspose.Slides không áp đặt giới hạn nghiêm ngặt nhưng hiệu suất có thể giảm sút khi có các bài thuyết trình quá lớn.
-5. **Làm thế nào để quản lý giấy phép cho Aspose.Slides?**
-   - Sử dụng `set_license` phương pháp và tham khảo [Tài liệu cấp phép của Aspose](https://purchase.aspose.com/temporary-license/) để được hướng dẫn chi tiết.
+
+**Tôi có thể sao chép nhiều slide cùng lúc không?**  
+Có, lặp lại một tập hợp các slide để sao chép chúng trong các thao tác hàng loạt.
+
+**Tôi phải xử lý những bố cục tổng thể khác nhau như thế nào?**  
+Đảm bảo bạn chọn đúng slide chính cho từng kiểu bố cục mà bạn muốn sao chép.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình sao chép?**  
+Kiểm tra đường dẫn tệp và đảm bảo tất cả chỉ mục đều hợp lệ trong các đối tượng trình bày của bạn.
+
+**Có giới hạn số lượng slide có thể sao chép không?**  
+Mặc dù Aspose.Slides không áp đặt giới hạn nghiêm ngặt nhưng hiệu suất có thể giảm sút khi có các bài thuyết trình quá lớn.
+
+**Làm thế nào để quản lý giấy phép cho Aspose.Slides?**  
+Sử dụng `set_license` phương pháp và tham khảo [Tài liệu cấp phép của Aspose](https://purchase.aspose.com/temporary-license/) để được hướng dẫn chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).

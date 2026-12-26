@@ -143,20 +143,21 @@ Sorok és oszlopok váltása diagramokban **Aspose.Slides Java-hoz** egy hatéko
 Fedezze fel az Aspose.Slides további funkcióit, például animációk hozzáadását vagy diagramstílusok testreszabását, hogy még jobban kibontakoztathassák prezentációit.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat a kéréséhez.
-   
-2. **Használható ez a módszer más diagramtípusokkal is?**
-   - Igen, hasonló logikát alkalmazhatsz az Aspose.Slides által támogatott más diagramtípusokra is.
 
-3. **Mi van, ha az adatforrásom nem PowerPoint-fájl?**
-   - Először létrehozhatja vagy importálhatja adatait egy prezentációs formátumba, mielőtt alkalmazná ezeket a módszereket.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat a kéréséhez.
 
-4. **Van támogatás a JDK 16-nál régebbi Java verziókhoz?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) a kompatibilitási részletekért.
+**Használható ez a módszer más diagramtípusokkal is?**  
+Igen, hasonló logikát alkalmazhatsz az Aspose.Slides által támogatott más diagramtípusokra is.
 
-5. **Hogyan oldhatom meg az Aspose.Slides problémáit?**
-   - Forduljon a [támogató fórum](https://forum.aspose.com/c/slides/11) vagy útmutatásért tekintse meg a hivatalos dokumentációt.
+**Mi van, ha az adatforrásom nem PowerPoint-fájl?**  
+Először létrehozhatja vagy importálhatja adatait egy prezentációs formátumba, mielőtt alkalmazná ezeket a módszereket.
+
+**Van támogatás a JDK 16-nál régebbi Java verziókhoz?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) a kompatibilitási részletekért.
+
+**Hogyan oldhatom meg az Aspose.Slides problémáit?**  
+Forduljon a [támogató fórum](https://forum.aspose.com/c/slides/11) vagy útmutatásért tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)

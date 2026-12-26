@@ -174,15 +174,20 @@ Tutorial ini memandu Anda dalam menambahkan dan menghapus komentar induk dalam p
 - Pertimbangkan untuk mengintegrasikan Aspose.Slides Java dengan alat lain untuk mengotomatiskan tugas presentasi.
 
 ## Bagian FAQ
-1. **Apa komentar orang tua?**
-   - Komentar orang tua berfungsi sebagai anotasi utama pada slide, yang balasannya dapat dilampirkan, sehingga mendorong umpan balik yang terstruktur.
-2. **Bagaimana cara menangani beberapa penulis untuk komentar?**
-   - Tambahkan berbeda `ICommentAuthor` contoh yang mewakili setiap penulis dan lampirkan komentarnya masing-masing.
-3. **Bisakah saya menghapus balasan tertentu saja tanpa memengaruhi komentar utama?**
-   - Saat ini, menghapus komentar induk juga akan menghapus balasannya. Pertimbangkan untuk mengelola komentar secara manual jika penghapusan selektif diperlukan.
-4. **Apa saja masalah umum dengan kinerja Java Aspose.Slides?**
-   - Kinerja dapat menurun pada presentasi yang sangat besar; optimalkan dengan mengelola memori dan pemrosesan secara efisien.
-5. **Di mana saya bisa mendapatkan dukungan untuk penggunaan Aspose.Slides tingkat lanjut?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas atau hubungi layanan pelanggan mereka untuk bantuan lebih lanjut.
+
+**Apa komentar orang tua?**  
+Komentar orang tua berfungsi sebagai anotasi utama pada slide, yang balasannya dapat dilampirkan, sehingga mendorong umpan balik yang terstruktur.
+
+**Bagaimana cara menangani beberapa penulis untuk komentar?**  
+Tambahkan berbeda `ICommentAuthor` contoh yang mewakili setiap penulis dan lampirkan komentarnya masing-masing.
+
+**Bisakah saya menghapus balasan tertentu saja tanpa memengaruhi komentar utama?**  
+Saat ini, menghapus komentar induk juga akan menghapus balasannya. Pertimbangkan untuk mengelola komentar secara manual jika penghapusan selektif diperlukan.
+
+**Apa saja masalah umum dengan kinerja Java Aspose.Slides?**  
+Kinerja dapat menurun pada presentasi yang sangat besar; optimalkan dengan mengelola memori dan pemrosesan secara efisien.
+
+**Di mana saya bisa mendapatkan dukungan untuk penggunaan Aspose.Slides tingkat lanjut?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas atau hubungi layanan pelanggan mereka untuk bantuan lebih lanjut.
 
 ## Sumber daya

@@ -97,16 +97,22 @@ Aspose.Slides 可以与 Pandas 等数据分析工具集成，用于动态幻灯�
 - 探索 Aspose.Slides 中的其他功能，可以进一步增强您的 PowerPoint 文件。
 准备好尝试一下了吗？运用这些技巧，看看你的幻灯片效果如何！
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides？** 
-   一个用于以编程方式操作 PowerPoint 文件的强大库。
-2. **我可以在多个平台上使用 Aspose.Slides 吗？** 
-   是的，它支持跨各种操作系统的 Python。
-3. **我该如何处理许可问题？** 
-   从免费试用开始或申请临时许可证以在购买前评估产品。
-4. **设置网格属性时常见的错误有哪些？** 
-   常见问题包括保存文件的路径设置不正确以及权限不足。
-5. **Aspose.Slides 可以与其他工具集成吗？** 
-   是的，它可以与 Python 中的许多数据处理库集成。
+
+**什么是 Aspose.Slides？**  
+一个用于以编程方式操作 PowerPoint 文件的强大库。
+
+**我可以在多个平台上使用 Aspose.Slides 吗？**  
+是的，它支持跨各种操作系统的 Python。
+
+**我该如何处理许可问题？**  
+从免费试用开始或申请临时许可证以在购买前评估产品。
+
+**设置网格属性时常见的错误有哪些？**  
+常见问题包括保存文件的路径设置不正确以及权限不足。
+
+**Aspose.Slides 可以与其他工具集成吗？**  
+是的，它可以与 Python 中的许多数据处理库集成。
+
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - **下载**： [Aspose.Slides下载](https://releases.aspose.com/slides/python-net/)

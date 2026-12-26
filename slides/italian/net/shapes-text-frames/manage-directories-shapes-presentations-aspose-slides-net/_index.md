@@ -145,20 +145,20 @@ Pronti a migliorare le vostre applicazioni? Provate a implementare queste soluzi
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Slides?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
+**Come posso ottenere una licenza temporanea per Aspose.Slides?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
 
-2. **Posso utilizzare Aspose.Slides in un progetto commerciale?**
-   - Sì, dopo aver acquistato una licenza valida da [Pagina di acquisto](https://purchase.aspose.com/buy).
+**Posso utilizzare Aspose.Slides in un progetto commerciale?**  
+Sì, dopo aver acquistato una licenza valida da [Pagina di acquisto](https://purchase.aspose.com/buy).
 
-3. **Cosa succede se la creazione della directory fallisce a causa delle autorizzazioni?**
-   - Assicurati che l'applicazione disponga delle autorizzazioni necessarie sul file system per il percorso di destinazione.
+**Cosa succede se la creazione della directory fallisce a causa delle autorizzazioni?**  
+Assicurati che l'applicazione disponga delle autorizzazioni necessarie sul file system per il percorso di destinazione.
 
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Utilizza i metodi integrati di Aspose.Slides per gestire le risorse e ottimizzare l'utilizzo della memoria.
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Utilizza i metodi integrati di Aspose.Slides per gestire le risorse e ottimizzare l'utilizzo della memoria.
 
-5. **È possibile aggiungere più immagini come forme in un'unica presentazione?**
-   - Assolutamente! Ripeti la tua raccolta di immagini e applica la stessa logica a ogni immagine.
+**È possibile aggiungere più immagini come forme in un'unica presentazione?**  
+Assolutamente! Ripeti la tua raccolta di immagini e applica la stessa logica a ogni immagine.
 
 ## Risorse
 - **Documentazione:** [Riferimento API .NET di Aspose.Slides](https://reference.aspose.com/slides/net/)

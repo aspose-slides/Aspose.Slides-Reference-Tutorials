@@ -131,16 +131,21 @@ W tym samouczku omówiliśmy, jak formatować tekst w kolumnach tabeli za pomoc�
 Aby lepiej poznać możliwości Aspose.Slides, rozważ zagłębienie się w bardziej zaawansowane funkcje, takie jak efekty animacji lub manipulacja wykresami. Zacznij wdrażać te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Dodaj go do projektu za pomocą Menedżera pakietów NuGet lub interfejsu CLI.
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, z ograniczeniami. Uzyskaj tymczasową licencję na pełną funkcjonalność podczas rozwoju.
-3. **Jakie są najczęstsze problemy przy formatowaniu tekstu w tabelach?**
-   - Sprawdź, czy tabela istnieje i jest poprawnie zaindeksowana; sprawdź wartości parametrów pod kątem błędów składniowych.
-4. **Czy istnieje wsparcie dla prezentacji wielojęzycznych?**
-   - Oczywiście. Aspose.Slides obsługuje różne języki, w tym pionowe formaty tekstu.
-5. **Jak zapisać zmiany w pliku prezentacji?**
-   - Używać `SaveFormat.Pptx` z `Save()` metoda na twoją `Presentation` obiekt.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Dodaj go do projektu za pomocą Menedżera pakietów NuGet lub interfejsu CLI.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, z ograniczeniami. Uzyskaj tymczasową licencję na pełną funkcjonalność podczas rozwoju.
+
+**Jakie są najczęstsze problemy przy formatowaniu tekstu w tabelach?**  
+Sprawdź, czy tabela istnieje i jest poprawnie zaindeksowana; sprawdź wartości parametrów pod kątem błędów składniowych.
+
+**Czy istnieje wsparcie dla prezentacji wielojęzycznych?**  
+Oczywiście. Aspose.Slides obsługuje różne języki, w tym pionowe formaty tekstu.
+
+**Jak zapisać zmiany w pliku prezentacji?**  
+Używać `SaveFormat.Pptx` z `Save()` metoda na twoją `Presentation` obiekt.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)

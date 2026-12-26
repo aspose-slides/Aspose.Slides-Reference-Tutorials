@@ -154,20 +154,20 @@ Experimenteer gerust met deze oplossing in uw projecten en ontdek de verdere mog
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**  
-   Het is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en beheren met behulp van .NET.
+**Wat is Aspose.Slides voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en beheren met behulp van .NET.
 
-2. **Hoe ga ik aan de slag met Aspose.Slides?**  
-   Installeer het pakket via NuGet, stel uw omgeving in zoals beschreven in deze tutorial en verken de [Aspose-documentatie](https://reference.aspose.com/slides/net/).
+**Hoe ga ik aan de slag met Aspose.Slides?**  
+Installeer het pakket via NuGet, stel uw omgeving in zoals beschreven in deze tutorial en verken de [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 
-3. **Kan ik Aspose.Slides gratis gebruiken?**  
-   Ja, met een proeflicentie die beperkte functionaliteit biedt. Voor volledige functionaliteit kunt u een abonnement of tijdelijke licentie overwegen.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, met een proeflicentie die beperkte functionaliteit biedt. Voor volledige functionaliteit kunt u een abonnement of tijdelijke licentie overwegen.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Slides?**  
-   Problemen met bestandspaden en onjuiste pakketversies zijn typische problemen. Zorg ervoor dat de paden correct zijn en dat de pakketten bijgewerkt zijn.
+**Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Slides?**  
+Problemen met bestandspaden en onjuiste pakketversies zijn typische problemen. Zorg ervoor dat de paden correct zijn en dat de pakketten bijgewerkt zijn.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**  
-   Beheer uw bronnen verstandig, gebruik asynchrone bewerkingen voor het verwerken van meerdere bestanden en zorg ervoor dat u met de nieuwste versie van de bibliotheek werkt.
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Slides?**  
+Beheer uw bronnen verstandig, gebruik asynchrone bewerkingen voor het verwerken van meerdere bestanden en zorg ervoor dat u met de nieuwste versie van de bibliotheek werkt.
 
 ## Bronnen
 

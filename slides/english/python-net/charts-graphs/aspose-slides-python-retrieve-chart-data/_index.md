@@ -159,16 +159,20 @@ data += "Conclusion reached."
 
 ## FAQ Section
 
-1. **What is Aspose.Slides?**
-   - A robust library to handle PowerPoint files programmatically in Python.
-2. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to install it from the terminal or command prompt.
-3. **Can I use Aspose.Slides without a full license?**
-   - Yes, start with a free trial and consider purchasing a temporary or full license for extended use.
-4. **What types of charts can I create with Aspose.Slides?**
-   - Various types including clustered column, line, pie, etc., are supported.
-5. **How do I handle large presentations efficiently?**
-   - Process slides in smaller batches and employ memory management best practices.
+**What is Aspose.Slides?**  
+A robust library to handle PowerPoint files programmatically in Python.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to install it from the terminal or command prompt.
+
+**Can I use Aspose.Slides without a full license?**  
+Yes, start with a free trial and consider purchasing a temporary or full license for extended use.
+
+**What types of charts can I create with Aspose.Slides?**  
+Various types including clustered column, line, pie, etc., are supported.
+
+**How do I handle large presentations efficiently?**  
+Process slides in smaller batches and employ memory management best practices.
 
 data += "FAQs updated."
 

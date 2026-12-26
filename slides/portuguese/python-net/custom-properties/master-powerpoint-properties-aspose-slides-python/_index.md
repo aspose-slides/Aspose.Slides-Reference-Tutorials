@@ -175,9 +175,12 @@ Seguindo este guia, você aprendeu a acessar, modificar e salvar propriedades de
 **Próximos passos**: Considere explorar recursos adicionais do Aspose.Slides, como manipulação de slides ou tratamento de multimídia, para elevar ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - É uma biblioteca poderosa para criar, editar e converter arquivos do PowerPoint programaticamente em Python.
-2. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
-3. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito ou obter uma licença temporária para acesso total.
+
+**O que é Aspose.Slides?**  
+É uma biblioteca poderosa para criar, editar e converter arquivos do PowerPoint programaticamente em Python.
+
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para acesso total.

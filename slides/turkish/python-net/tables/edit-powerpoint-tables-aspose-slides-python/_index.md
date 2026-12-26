@@ -140,16 +140,20 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'teki tablolardan belirli s
 
 ## SSS Bölümü
 
-1. **Aspose.Slides için varsayılan lisans süresi nedir?**
-   - Geçici lisans 30 gün süreyle sınırsız olarak kullanılabilir.
-2. **Aspose.Slides'ı birden fazla bilgisayarda kullanabilir miyim?**
-   - Evet, kullanım durumunuzu destekleyen geçerli bir lisans anahtarınız olduğu sürece.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Slaytları gruplar halinde işleyin ve işiniz bittiğinde nesneleri kapatarak belleği yönetin.
-4. **Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**
-   - En son sürümleri destekler, ancak uyumluluk ayrıntıları için belgeleri kontrol edin.
-5. **Bir satır veya sütun beklendiği gibi kaldırılmazsa ne yapmalıyım?**
-   - Değişiklik yapmaya çalışmadan önce dizinleri doğrulayın ve tablonun slaydınızda mevcut olduğundan emin olun.
+**Aspose.Slides için varsayılan lisans süresi nedir?**  
+Geçici lisans 30 gün süreyle sınırsız olarak kullanılabilir.
+
+**Aspose.Slides'ı birden fazla bilgisayarda kullanabilir miyim?**  
+Evet, kullanım durumunuzu destekleyen geçerli bir lisans anahtarınız olduğu sürece.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları gruplar halinde işleyin ve işiniz bittiğinde nesneleri kapatarak belleği yönetin.
+
+**Aspose.Slides PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
+En son sürümleri destekler, ancak uyumluluk ayrıntıları için belgeleri kontrol edin.
+
+**Bir satır veya sütun beklendiği gibi kaldırılmazsa ne yapmalıyım?**  
+Değişiklik yapmaya çalışmadan önce dizinleri doğrulayın ve tablonun slaydınızda mevcut olduğundan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

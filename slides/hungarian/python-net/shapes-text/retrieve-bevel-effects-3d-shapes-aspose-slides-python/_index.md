@@ -131,20 +131,20 @@ Ez az oktatóanyag lehetővé tette, hogy az Aspose.Slides Pythonhoz készült v
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy könyvtár, amely lehetővé teszi PowerPoint fájlok programozott kezelését Pythonnal.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy könyvtár, amely lehetővé teszi PowerPoint fájlok programozott kezelését Pythonnal.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Telepítés pip-en keresztül: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Telepítés pip-en keresztül: `pip install aspose.slides`.
 
-3. **Használhatom ezt a funkciót az Aspose.Slides megvásárlása nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval a funkciók teszteléséhez.
+**Használhatom ezt a funkciót az Aspose.Slides megvásárlása nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval a funkciók teszteléséhez.
 
-4. **Mik a fazetta tulajdonságok a PowerPointban?**
-   - Mélységet és textúrát adnak az alakzat éleinek módosításával.
+**Mik a fazetta tulajdonságok a PowerPointban?**  
+Mélységet és textúrát adnak az alakzat éleinek módosításával.
 
-5. **Hogyan kezelhetek több diát vagy alakzatot?**
-   - Használjon ciklusokat a diák és alakzatok közötti iterációhoz a prezentációs fájlokban.
+**Hogyan kezelhetek több diát vagy alakzatot?**  
+Használjon ciklusokat a diák és alakzatok közötti iterációhoz a prezentációs fájlokban.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

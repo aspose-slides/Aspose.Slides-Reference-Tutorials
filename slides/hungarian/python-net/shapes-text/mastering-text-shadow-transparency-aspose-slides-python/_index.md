@@ -126,16 +126,21 @@ Fedezd fel a lehetőségeket további effektusok kísérletezésével az Aspose.
 **Cselekvésre ösztönzés**Merülj el mélyebben a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) és kezdj el dinamikusabb prezentációkat készíteni még ma!
 
 ## GYIK szekció
-1. **Alkalmazhatok különböző átlátszósági szinteket?**
-   - Igen, állítsa be az alfa értéket a következőben: `Color.from_argb` bármely kívánt átlátszósági szint beállításához.
-2. **Hogyan kezelhetek több diát ezzel a funkcióval?**
-   - Végigmegy minden diákon a következő használatával: `for slide in pres.slides`.
-3. **Mi van, ha a szövegemben nincsenek árnyékok?**
-   - A módosítások programozott alkalmazása előtt győződjön meg arról, hogy a szövegben engedélyezve vannak az árnyékeffektek a PowerPoint felületén.
-4. **Van mód a prezentációk kötegelt feldolgozásának automatizálására?**
-   - Igen, szkriptek kötegelt műveletei ciklusok használatával és fájlkezelés Pythonban.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal.
+
+**Alkalmazhatok különböző átlátszósági szinteket?**  
+Igen, állítsa be az alfa értéket a következőben: `Color.from_argb` bármely kívánt átlátszósági szint beállításához.
+
+**Hogyan kezelhetek több diát ezzel a funkcióval?**  
+Végigmegy minden diákon a következő használatával: `for slide in pres.slides`.
+
+**Mi van, ha a szövegemben nincsenek árnyékok?**  
+A módosítások programozott alkalmazása előtt győződjön meg arról, hogy a szövegben engedélyezve vannak az árnyékeffektek a PowerPoint felületén.
+
+**Van mód a prezentációk kötegelt feldolgozásának automatizálására?**  
+Igen, szkriptek kötegelt műveletei ciklusok használatával és fájlkezelés Pythonban.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) közösségi segítségért, vagy vegye fel a kapcsolatot közvetlenül az Aspose-szal.
 
 ## Erőforrás
 - **Dokumentáció**További információért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

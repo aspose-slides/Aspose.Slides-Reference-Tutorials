@@ -151,16 +151,20 @@ Artık Aspose.Slides Java kullanarak PowerPoint slayt notlarını PDF'lere nası
 
 ## SSS Bölümü
 
-1. **Büyük PowerPoint dosyalarını nasıl işlerim?**
-   - Performans değerlendirmeleri bölümünde açıklandığı gibi toplu işlemeyi kullanın ve bellek kullanımını optimize edin.
-2. **Aspose.Slides not içermeyen slaytları PDF'ye dönüştürebilir mi?**
-   - Evet, not düzenlerine ihtiyacınız yoksa sunumlarınızı not düzeni belirtmeden kaydedebilirsiniz.
-3. **Aradaki fark nedir? `BottomFull` ve diğer not pozisyonları?**
-   - `BottomFull` Notlar bölümünün tamamını PDF'deki her slaydın altına yerleştirir.
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak daha uzun süreli kullanım için lisansa ihtiyacınız var.
-5. **Aspose.Slides ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Şuna bakın: [Aspose Forumları](https://forum.aspose.com/c/slides/11) ve destek için dokümantasyon.
+**Büyük PowerPoint dosyalarını nasıl işlerim?**  
+Performans değerlendirmeleri bölümünde açıklandığı gibi toplu işlemeyi kullanın ve bellek kullanımını optimize edin.
+
+**Aspose.Slides not içermeyen slaytları PDF'ye dönüştürebilir mi?**  
+Evet, not düzenlerine ihtiyacınız yoksa sunumlarınızı not düzeni belirtmeden kaydedebilirsiniz.
+
+**Aradaki fark nedir? `BottomFull` ve diğer not pozisyonları?**  
+`BottomFull` Notlar bölümünün tamamını PDF'deki her slaydın altına yerleştirir.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak daha uzun süreli kullanım için lisansa ihtiyacınız var.
+
+**Aspose.Slides ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Şuna bakın: [Aspose Forumları](https://forum.aspose.com/c/slides/11) ve destek için dokümantasyon.
 
 ## Kaynaklar
 

@@ -140,16 +140,21 @@ Nauczyłeś się, jak tworzyć i dostosowywać wykresy kolumnowe klastrowane za 
 Gotowy, aby wykorzystać swoje umiejętności w działaniu? Spróbuj wdrożyć te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` w swoim terminalu.
-2. **Czy mogę dodatkowo dostosować kolory i kształty wykresu?**
-   - Tak, sprawdź dodatkowe nieruchomości w [Dokumentacja API](https://reference.aspose.com/slides/python-net/).
-3. **Jakie są najczęstsze problemy przy ustawianiu pozycji etykiet danych?**
-   - Upewnij się, że etykiety nie nachodzą na siebie; dostosuj `position` ustawienia przejrzystości.
-4. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Wykorzystaj filtrowanie danych i przetwarzanie fragmentów, aby efektywnie zarządzać zasobami.
-5. **Gdzie mogę znaleźć więcej typów wykresów, z którymi mogę poeksperymentować?**
-   - Odnieś się do [Przewodnik po wykresach Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` w swoim terminalu.
+
+**Czy mogę dodatkowo dostosować kolory i kształty wykresu?**  
+Tak, sprawdź dodatkowe nieruchomości w [Dokumentacja API](https://reference.aspose.com/slides/python-net/).
+
+**Jakie są najczęstsze problemy przy ustawianiu pozycji etykiet danych?**  
+Upewnij się, że etykiety nie nachodzą na siebie; dostosuj `position` ustawienia przejrzystości.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Wykorzystaj filtrowanie danych i przetwarzanie fragmentów, aby efektywnie zarządzać zasobami.
+
+**Gdzie mogę znaleźć więcej typów wykresów, z którymi mogę poeksperymentować?**  
+Odnieś się do [Przewodnik po wykresach Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki i odniesienia do API są dostępne pod adresem [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/python-net/).

@@ -168,16 +168,21 @@ oof.setSubstitutePictureTitle("Caption example");
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skutecznie osadzać pliki Excela jako obiekty OLE przy użyciu Aspose.Slides for Java. Eksperymentuj z różnymi konfiguracjami i odkrywaj dalsze funkcjonalności oferowane przez bibliotekę. Następne kroki obejmują integrację tych technik z większymi projektami lub odkrywanie dodatkowych możliwości Aspose.Slides. Zachęcamy do wdrażania tych rozwiązań w swoich prezentacjach!
 
 ## Sekcja FAQ
-1. **Czym jest ramka obiektu OLE?**
-   - Ramka obiektu OLE umożliwia osadzanie zewnętrznych dokumentów, np. plików Excel, w slajdach prezentacji.
-2. **Czy mogę dostosować rozmiar osadzonego obiektu?**
-   - Tak, określ wymiary podczas dodawania ramki obiektu OLE w kodzie.
-3. **Jak skutecznie prowadzić duże prezentacje?**
-   - Stosuj efektywne praktyki zarządzania pamięcią i szybko pozbywaj się zasobów.
-4. **Jakie typy plików można osadzać jako obiekty OLE za pomocą Aspose.Slides?**
-   - Do powszechnie obsługiwanych formatów należą Excel, Word, PDF itp.
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji?**
-   - Odwiedź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
+
+**Czym jest ramka obiektu OLE?**  
+Ramka obiektu OLE umożliwia osadzanie zewnętrznych dokumentów, np. plików Excel, w slajdach prezentacji.
+
+**Czy mogę dostosować rozmiar osadzonego obiektu?**  
+Tak, określ wymiary podczas dodawania ramki obiektu OLE w kodzie.
+
+**Jak skutecznie prowadzić duże prezentacje?**  
+Stosuj efektywne praktyki zarządzania pamięcią i szybko pozbywaj się zasobów.
+
+**Jakie typy plików można osadzać jako obiekty OLE za pomocą Aspose.Slides?**  
+Do powszechnie obsługiwanych formatów należą Excel, Word, PDF itp.
+
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji?**  
+Odwiedź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/java/)

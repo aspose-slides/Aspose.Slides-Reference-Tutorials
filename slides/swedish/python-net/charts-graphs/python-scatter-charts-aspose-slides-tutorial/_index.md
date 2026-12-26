@@ -177,16 +177,20 @@ I den här handledningen har du lärt dig hur du skapar och anpassar punktdiagra
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides?**
-   - Använda `pip install aspose.slides` för att installera paketet.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med begränsningar. Överväg att begära en tillfällig eller köpa en fullständig licens för fullständig funktionalitet.
-3. **Vilka diagramtyper stöds av Aspose.Slides?**
-   - Ett brett utbud inklusive stapeldiagram, linjediagram, cirkeldiagram och punktdiagram.
-4. **Hur anpassar jag diagrammarkörer?**
-   - Använd `marker` egenskap för att ange storlek och symboltyp.
-5. **Finns det några begränsningar när man använder Aspose.Slides med Python?**
-   - Prestandan kan variera beroende på systemresurser och presentationens komplexitet. Optimera genom att följa de bästa metoderna som beskrivs i den här guiden.
+**Hur installerar jag Aspose.Slides?**  
+Använda `pip install aspose.slides` för att installera paketet.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att begära en tillfällig eller köpa en fullständig licens för fullständig funktionalitet.
+
+**Vilka diagramtyper stöds av Aspose.Slides?**  
+Ett brett utbud inklusive stapeldiagram, linjediagram, cirkeldiagram och punktdiagram.
+
+**Hur anpassar jag diagrammarkörer?**  
+Använd `marker` egenskap för att ange storlek och symboltyp.
+
+**Finns det några begränsningar när man använder Aspose.Slides med Python?**  
+Prestandan kan variera beroende på systemresurser och presentationens komplexitet. Optimera genom att följa de bästa metoderna som beskrivs i den här guiden.
 
 ## Resurser
 

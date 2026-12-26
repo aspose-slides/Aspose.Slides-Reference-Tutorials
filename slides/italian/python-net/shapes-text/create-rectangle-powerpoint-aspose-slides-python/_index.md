@@ -95,16 +95,22 @@ Hai imparato a creare un semplice rettangolo in PowerPoint utilizzando Aspose.Sl
 Ti consigliamo di leggere più a fondo la documentazione di Aspose.Slides, dove troverai funzionalità avanzate come l'aggiunta di testo alle forme, l'applicazione di stili o addirittura la conversione di diapositive in immagini.
 **invito all'azione**: Sperimenta con questo script modificando le proprietà delle forme e scopri quali presentazioni creative puoi realizzare!
 ## Sezione FAQ
-1. **Come faccio ad aggiungere più forme in una diapositiva?**
-   - Utilizzare il `add_auto_shape` metodo più volte per diversi tipi di forme o posizioni.
-2. **Posso usare Aspose.Slides per modificare i file PPT esistenti?**
-   - Sì, carica un file esistente passandone il percorso al `Presentation` costruttore.
-3. **Quali altri tipi di forme sono disponibili in Aspose.Slides?**
-   - Oltre ai rettangoli, è possibile creare ellissi, linee e altro ancora utilizzando metodi simili.
-4. **Come faccio a cambiare il colore di riempimento di un rettangolo?**
-   - Dopo aver creato una forma, accedi alla sua `fill_format` proprietà per impostare i colori.
-5. **Esiste un modo per automatizzare completamente le presentazioni di PowerPoint con Aspose.Slides Python?**
-   - Sì, è possibile gestire a livello di programmazione quasi ogni aspetto della creazione e della manipolazione delle diapositive.
+
+**Come faccio ad aggiungere più forme in una diapositiva?**  
+Utilizzare il `add_auto_shape` metodo più volte per diversi tipi di forme o posizioni.
+
+**Posso usare Aspose.Slides per modificare i file PPT esistenti?**  
+Sì, carica un file esistente passandone il percorso al `Presentation` costruttore.
+
+**Quali altri tipi di forme sono disponibili in Aspose.Slides?**  
+Oltre ai rettangoli, è possibile creare ellissi, linee e altro ancora utilizzando metodi simili.
+
+**Come faccio a cambiare il colore di riempimento di un rettangolo?**  
+Dopo aver creato una forma, accedi alla sua `fill_format` proprietà per impostare i colori.
+
+**Esiste un modo per automatizzare completamente le presentazioni di PowerPoint con Aspose.Slides Python?**  
+Sì, è possibile gestire a livello di programmazione quasi ogni aspetto della creazione e della manipolazione delle diapositive.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Scarica Aspose.Slides](https://releases.aspose.com/slides/python-net/)

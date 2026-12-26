@@ -148,20 +148,20 @@ Pronti a migliorare le vostre capacità di presentazione? Provate a implementare
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` dalla riga di comando.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` dalla riga di comando.
 
-2. **Posso personalizzare manualmente i contenitori dell'istogramma?**
-   - Sì, modificando i punti dati e le configurazioni bin nello script.
+**Posso personalizzare manualmente i contenitori dell'istogramma?**  
+Sì, modificando i punti dati e le configurazioni bin nello script.
 
-3. **È possibile salvare le presentazioni in formati diversi da PPTX?**
-   - Aspose.Slides supporta più formati di esportazione; consultare [documentazione](https://reference.aspose.com/slides/python-net/) per dettagli specifici.
+**È possibile salvare le presentazioni in formati diversi da PPTX?**  
+Aspose.Slides supporta più formati di esportazione; consultare [documentazione](https://reference.aspose.com/slides/python-net/) per dettagli specifici.
 
-4. **Cosa succede se riscontro degli errori durante l'installazione?**
-   - Verifica che l'ambiente Python e le dipendenze siano configurati correttamente. Controlla le impostazioni di rete per le installazioni pip.
+**Cosa succede se riscontro degli errori durante l'installazione?**  
+Verifica che l'ambiente Python e le dipendenze siano configurati correttamente. Controlla le impostazioni di rete per le installazioni pip.
 
-5. **Come gestire grandi set di dati negli istogrammi?**
-   - Ottimizzare i dati prima di tracciarli filtrando i punti non necessari o aggregando i dati ove possibile.
+**Come gestire grandi set di dati negli istogrammi?**  
+Ottimizzare i dati prima di tracciarli filtrando i punti non necessari o aggregando i dati ove possibile.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

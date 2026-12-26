@@ -106,16 +106,22 @@ När du arbetar med Aspose.Slides för Java, tänk på dessa tips för att optim
 ## Slutsats
 den här handledningen har du lärt dig hur du klonar bilder i en PowerPoint-presentation med hjälp av Aspose.Slides för Java. Den här kraftfulla funktionen kan spara tid och säkerställa enhetlighet mellan presentationer. För att fortsätta utforska vad Aspose.Slides erbjuder, överväg att utforska mer avancerade funktioner som bildövergångar eller datadriven innehållsgenerering.
 ## FAQ-sektion
-1. **Vilken är den lägsta JDK-versionen som krävs för Aspose.Slides?**
-   - JDK 16 eller högre rekommenderas.
-2. **Hur löser jag "ClassNotFoundException" när jag använder Maven?**
-   - Se till att din `pom.xml` filen innehåller rätt beroende och att du har laddat om dina projektberoenden.
-3. **Kan jag klona bilder mellan olika presentationer?**
-   - Ja, du kan använda liknande metoder för att uppnå detta genom att läsa in båda presentationerna i separata objekt.
-4. **Vilka är några vanliga prestandaproblem med Aspose.Slides?**
-   - Minnesläckor från att inte kassera `Presentation` instanser och överdriven resursanvändning vid hantering av stora filer.
-5. **Hur får jag en tillfällig licens för Aspose.Slides?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+
+**Vilken är den lägsta JDK-versionen som krävs för Aspose.Slides?**  
+JDK 16 eller högre rekommenderas.
+
+**Hur löser jag "ClassNotFoundException" när jag använder Maven?**  
+Se till att din `pom.xml` filen innehåller rätt beroende och att du har laddat om dina projektberoenden.
+
+**Kan jag klona bilder mellan olika presentationer?**  
+Ja, du kan använda liknande metoder för att uppnå detta genom att läsa in båda presentationerna i separata objekt.
+
+**Vilka är några vanliga prestandaproblem med Aspose.Slides?**  
+Minnesläckor från att inte kassera `Presentation` instanser och överdriven resursanvändning vid hantering av stora filer.
+
+**Hur får jag en tillfällig licens för Aspose.Slides?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+
 ## Resurser
 - Dokumentation: [Aspose.Slides Java API-referens](https://reference.aspose.com/slides/java/)
 - Ladda ner: [Aspose.Slides för Java-versioner](https://releases.aspose.com/slides/java/)

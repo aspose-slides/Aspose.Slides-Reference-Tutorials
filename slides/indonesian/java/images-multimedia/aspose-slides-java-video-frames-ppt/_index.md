@@ -171,16 +171,20 @@ Anda kini telah menguasai dasar-dasar penambahan bingkai video dalam presentasi 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menyiapkan Aspose.Slides untuk proyek pertama saya?**
-   - Gunakan Maven atau Gradle untuk menyertakan pustaka dalam dependensi proyek Anda.
-2. **Bisakah saya menambahkan video dari format yang berbeda?**
-   - Ya, Aspose.Slides mendukung berbagai format video.
-3. **Apa yang harus saya pertimbangkan saat menambahkan video berukuran besar?**
-   - Optimalkan berkas video Anda untuk ukuran dan kinerja.
-4. **Bagaimana cara memecahkan masalah pemutaran video dalam slide?**
-   - Pastikan format video didukung dan periksa jalur berkas.
-5. **Apakah ada batasan pada ukuran bingkai video?**
-   - Ukuran bingkai harus sesuai dengan dimensi slide Anda; uji konfigurasi yang berbeda untuk hasil terbaik.
+**Bagaimana cara menyiapkan Aspose.Slides untuk proyek pertama saya?**  
+Gunakan Maven atau Gradle untuk menyertakan pustaka dalam dependensi proyek Anda.
+
+**Bisakah saya menambahkan video dari format yang berbeda?**  
+Ya, Aspose.Slides mendukung berbagai format video.
+
+**Apa yang harus saya pertimbangkan saat menambahkan video berukuran besar?**  
+Optimalkan berkas video Anda untuk ukuran dan kinerja.
+
+**Bagaimana cara memecahkan masalah pemutaran video dalam slide?**  
+Pastikan format video didukung dan periksa jalur berkas.
+
+**Apakah ada batasan pada ukuran bingkai video?**  
+Ukuran bingkai harus sesuai dengan dimensi slide Anda; uji konfigurasi yang berbeda untuk hasil terbaik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

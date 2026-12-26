@@ -124,19 +124,19 @@ Sẵn sàng áp dụng những kỹ năng này? Hãy thử chúng trong dự án
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mức thu phóng mặc định cho các slide trong Aspose.Slides là gì?**
+**Mức thu phóng mặc định cho các slide trong Aspose.Slides là gì?**  
 Mức thu phóng mặc định là 100%, nghĩa là không áp dụng mức thu phóng nào trừ khi được chỉ định khác.
 
-2. **Tôi có thể thiết lập các mức thu phóng khác nhau cho từng slide không?**
+**Tôi có thể thiết lập các mức thu phóng khác nhau cho từng slide không?**  
 Có, bạn có thể lặp lại từng slide và áp dụng các cài đặt thu phóng cụ thể khi cần.
 
-3. **Làm thế nào để xử lý bài thuyết trình có nhiều slide một cách hiệu quả?**
+**Làm thế nào để xử lý bài thuyết trình có nhiều slide một cách hiệu quả?**  
 Sử dụng cơ chế tải hiệu quả của Aspose.Slides để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
-4. **Có thể tự động tạo mức độ thu phóng dựa trên kích thước nội dung không?**
+**Có thể tự động tạo mức độ thu phóng dựa trên kích thước nội dung không?**  
 Mặc dù cấu hình thủ công được khuyến khích, bạn có thể tạo các tập lệnh điều chỉnh mức thu phóng dựa trên kích thước trang chiếu.
 
-5. **Những biện pháp tốt nhất để tích hợp Aspose.Slides với các ứng dụng khác là gì?**
+**Những biện pháp tốt nhất để tích hợp Aspose.Slides với các ứng dụng khác là gì?**  
 Sử dụng API và các giải pháp phần mềm trung gian để kết nối các bài thuyết trình một cách liền mạch trên nhiều nền tảng.
 
 ## Tài nguyên

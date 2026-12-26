@@ -137,16 +137,21 @@ Neste tutorial, você aprendeu a bloquear as proporções de tabelas em apresent
 ## Seção de perguntas frequentes
 
 ### Perguntas comuns sobre o bloqueio de proporções de tabela
-1. **Posso bloquear a proporção de várias tabelas simultaneamente?**
-   - Sim, itere sobre todas as formas em um slide e aplique `aspect_ratio_locked` para cada mesa.
-2. **Como sei se minha licença foi aplicada corretamente?**
-   - Verifique usando recursos que exigem licenciamento sem limitações.
-3. **O que acontece se o bloqueio de proporção não for suportado para uma forma?**
-   - Isso não afetará formas não suportadas; certifique-se de que seja uma forma de tabela ou grupo.
-4. **Como lidar com exceções ao salvar apresentações?**
-   - Use blocos try-except para capturar e gerenciar erros relacionados a E/S com elegância.
-5. **Os bloqueios de proporção podem ser aplicados durante a criação da apresentação?**
-   - Sim, aplique-as assim que as tabelas forem criadas ou modificadas no fluxo de trabalho.
+
+**Posso bloquear a proporção de várias tabelas simultaneamente?**  
+Sim, itere sobre todas as formas em um slide e aplique `aspect_ratio_locked` para cada mesa.
+
+**Como sei se minha licença foi aplicada corretamente?**  
+Verifique usando recursos que exigem licenciamento sem limitações.
+
+**O que acontece se o bloqueio de proporção não for suportado para uma forma?**  
+Isso não afetará formas não suportadas; certifique-se de que seja uma forma de tabela ou grupo.
+
+**Como lidar com exceções ao salvar apresentações?**  
+Use blocos try-except para capturar e gerenciar erros relacionados a E/S com elegância.
+
+**Os bloqueios de proporção podem ser aplicados durante a criação da apresentação?**  
+Sim, aplique-as assim que as tabelas forem criadas ou modificadas no fluxo de trabalho.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

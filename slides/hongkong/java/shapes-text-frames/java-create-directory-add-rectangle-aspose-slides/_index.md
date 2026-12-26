@@ -172,16 +172,20 @@ try {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Java？**
-   - 它是一個強大的庫，使開發人員能夠用 Java 創建、修改和轉換簡報。
-2. **如何處理建立目錄時的錯誤？**
-   - 檢查回傳值 `mkdirs()` 並根據需要實現錯誤處理邏輯。
-3. **除了矩形，我還可以添加其他形狀嗎？**
-   - 是的，Aspose.Slides 支援各種形狀類型，例如圓形、線條等。
-4. **使用 Aspose.Slides for Java 是否需要授權？**
-   - 雖然您可以從免費試用開始，但需要許可證才能無限制地使用生產。
-5. **在哪裡可以找到有關使用 Aspose.Slides 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 並探索他們的支援論壇以獲得更多幫助。
+**什麼是 Aspose.Slides for Java？**  
+它是一個強大的庫，使開發人員能夠用 Java 創建、修改和轉換簡報。
+
+**如何處理建立目錄時的錯誤？**  
+檢查回傳值 `mkdirs()` 並根據需要實現錯誤處理邏輯。
+
+**除了矩形，我還可以添加其他形狀嗎？**  
+是的，Aspose.Slides 支援各種形狀類型，例如圓形、線條等。
+
+**使用 Aspose.Slides for Java 是否需要授權？**  
+雖然您可以從免費試用開始，但需要許可證才能無限制地使用生產。
+
+**在哪裡可以找到有關使用 Aspose.Slides 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 並探索他們的支援論壇以獲得更多幫助。
 
 ## 資源
 

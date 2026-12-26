@@ -123,16 +123,21 @@ Dans ce tutoriel, nous avons découvert comment enregistrer des présentations e
 **Prochaines étapes :** Essayez d’implémenter une application complète qui automatise l’ensemble de votre flux de travail de présentation !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides ?**
-   - Une bibliothèque puissante pour gérer des présentations dans divers formats à l'aide de Python.
-2. **Comment configurer Aspose.Slides sur ma machine ?**
-   - Installez via pip et suivez les étapes de licence détaillées ci-dessus.
-3. **Puis-je enregistrer une présentation dans différents formats ?**
-   - Oui, explorez `slides.export.SaveFormat` pour les options prises en charge.
-4. **Que faire si mon répertoire n'existe pas lors de la liste des fichiers ?**
-   - Gérez les exceptions à l'aide de blocs try-except pour gérer les erreurs avec élégance.
-5. **L’enregistrement fréquent de présentations volumineuses a-t-il des conséquences sur les performances ?**
-   - Envisagez d’optimiser les opérations sur les fichiers et de gérer efficacement les ressources pour minimiser l’impact.
+
+**Qu'est-ce qu'Aspose.Slides ?**  
+Une bibliothèque puissante pour gérer des présentations dans divers formats à l'aide de Python.
+
+**Comment configurer Aspose.Slides sur ma machine ?**  
+Installez via pip et suivez les étapes de licence détaillées ci-dessus.
+
+**Puis-je enregistrer une présentation dans différents formats ?**  
+Oui, explorez `slides.export.SaveFormat` pour les options prises en charge.
+
+**Que faire si mon répertoire n'existe pas lors de la liste des fichiers ?**  
+Gérez les exceptions à l'aide de blocs try-except pour gérer les erreurs avec élégance.
+
+**L’enregistrement fréquent de présentations volumineuses a-t-il des conséquences sur les performances ?**  
+Envisagez d’optimiser les opérations sur les fichiers et de gérer efficacement les ressources pour minimiser l’impact.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

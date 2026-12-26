@@ -124,16 +124,21 @@ presentation.Save(filePath, Aspose.Slides.Export.SaveFormat.Pptx);
 準備好進一步了解嗎？今天就嘗試在您的專案中實施這些解決方案吧！
 
 ## 常見問題部分
-1. **我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？** 
-   是的，但您會遇到評估限制。
-2. **安裝後如何更新 Aspose.Slides？**
-   使用套件管理器尋找並安裝更新。
-3. **Aspose.Slides 可以將簡報儲存為哪些格式？**
-   各種格式，包括.pptx、.pdf 等。
-4. **用這種方法建立目錄安全性嗎？**
-   是的，它在創建之前檢查是否存在，以避免錯誤。
-5. **我可以使用 Aspose.Slides 自動更新簡報嗎？**
-   絕對地！根據需要自動修改幻燈片並儲存。
+
+**我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，但您會遇到評估限制。
+
+**安裝後如何更新 Aspose.Slides？**  
+使用套件管理器尋找並安裝更新。
+
+**Aspose.Slides 可以將簡報儲存為哪些格式？**  
+各種格式，包括.pptx、.pdf 等。
+
+**用這種方法建立目錄安全性嗎？**  
+是的，它在創建之前檢查是否存在，以避免錯誤。
+
+**我可以使用 Aspose.Slides 自動更新簡報嗎？**  
+絕對地！根據需要自動修改幻燈片並儲存。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

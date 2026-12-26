@@ -148,20 +148,20 @@ Ready to take it further? Implement this conversion in your next project and sha
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET used for?**
-   - It's a library to manipulate PowerPoint presentations programmatically, including converting slides to video formats.
+**What is Aspose.Slides for .NET used for?**  
+It's a library to manipulate PowerPoint presentations programmatically, including converting slides to video formats.
 
-2. **How do I adjust the frame rate for my output video?**
-   - Change the `FPS` constant in your code to set different frame rates.
+**How do I adjust the frame rate for my output video?**  
+Change the `FPS` constant in your code to set different frame rates.
 
-3. **Can Aspose.Slides handle large presentations without performance issues?**
-   - Yes, with proper memory management and batch processing techniques.
+**Can Aspose.Slides handle large presentations without performance issues?**  
+Yes, with proper memory management and batch processing techniques.
 
-4. **Is a license required to use all features of Aspose.Slides?**
-   - A free trial allows limited functionality; for full access, a purchased or temporary license is needed.
+**Is a license required to use all features of Aspose.Slides?**  
+A free trial allows limited functionality; for full access, a purchased or temporary license is needed.
 
-5. **How do I integrate this video conversion into other systems?**
-   - Export the generated frames and utilize video editing tools or APIs to compile them into videos within your existing workflows.
+**How do I integrate this video conversion into other systems?**  
+Export the generated frames and utilize video editing tools or APIs to compile them into videos within your existing workflows.
 
 ## Resources
 

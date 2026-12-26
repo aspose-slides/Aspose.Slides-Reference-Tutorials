@@ -125,20 +125,20 @@ Denemeye hazır mısınız? Aşağıdaki kaynaklara göz atın ve özel HTML sun
 
 ## SSS Bölümü
 
-1. **Dönüştürme için herhangi bir yazı tipini kullanabilir miyim?**
-   Evet, yazı tipi sisteminizde yüklüyse veya uygulama bağlamında mevcutsa.
+**Dönüştürme için herhangi bir yazı tipini kullanabilir miyim?**  
+Evet, yazı tipi sisteminizde yüklüyse veya uygulama bağlamında mevcutsa.
 
-2. **Dönüştürülen HTML'im düzgün görüntülenmezse ne olur?**
-   Tüm yazı tiplerinin düzgün bir şekilde yerleştirildiğinden ve kaynak yollarının doğru olduğundan emin olun.
+**Dönüştürülen HTML'im düzgün görüntülenmezse ne olur?**  
+Tüm yazı tiplerinin düzgün bir şekilde yerleştirildiğinden ve kaynak yollarının doğru olduğundan emin olun.
 
-3. **Dönüştürme sırasında büyük sunumları nasıl yönetirim?**
-   Daha yönetilebilir dönüşümler için büyük dosyaları daha küçük bölümlere ayırmayı düşünün.
+**Dönüştürme sırasında büyük sunumları nasıl yönetirim?**  
+Daha yönetilebilir dönüşümler için büyük dosyaları daha küçük bölümlere ayırmayı düşünün.
 
-4. **Bu süreci otomatikleştirmek mümkün müdür?**
-   Kesinlikle! .NET'in otomasyon yeteneklerini kullanarak dönüştürme sürecini yazabilirsiniz.
+**Bu süreci otomatikleştirmek mümkün müdür?**  
+Kesinlikle! .NET'in otomasyon yeteneklerini kullanarak dönüştürme sürecini yazabilirsiniz.
 
-5. **İçeriğe göre yazı tiplerini dinamik olarak değiştirebilir miyim?**
-   Evet, ancak yazı tipi değişikliklerini programlı olarak işlemek için ek mantık uygulamanız gerekecektir.
+**İçeriğe göre yazı tiplerini dinamik olarak değiştirebilir miyim?**  
+Evet, ancak yazı tipi değişikliklerini programlı olarak işlemek için ek mantık uygulamanız gerekecektir.
 
 ## Kaynaklar
 

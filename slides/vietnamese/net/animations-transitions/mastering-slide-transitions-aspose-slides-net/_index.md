@@ -134,16 +134,20 @@ Thử nghiệm với nhiều kiểu chuyển tiếp khác nhau và khám phá c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Có những chuyển đổi nào khác không?**
-   - Bạn cũng có thể sử dụng `TransitionType.Wipe`, `TransitionType.Fade`và nhiều hiệu ứng khác nhau.
-2. **Làm thế nào tôi có thể quản lý hiệu suất với các tệp lớn?**
-   - Hãy cân nhắc việc tối ưu hóa nội dung slide và xử lý slide thành nhiều đợt nhỏ hơn.
-3. **Aspose.Slides có thể hoạt động với các định dạng tệp khác không?**
-   - Có, nó hỗ trợ nhiều định dạng như PDF và hình ảnh, cung cấp nhiều lựa chọn đa dạng cho bài thuyết trình.
-4. **Phải làm sao nếu bài thuyết trình của tôi không được lưu đúng cách?**
-   - Đảm bảo đường dẫn thư mục đầu ra là chính xác và kiểm tra quyền của dự án.
-5. **Làm thế nào để tôi có được giấy phép đầy đủ cho Aspose.Slides?**
-   - Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để khám phá các tùy chọn cấp phép phù hợp với nhu cầu của bạn.
+**Có những chuyển đổi nào khác không?**  
+Bạn cũng có thể sử dụng `TransitionType.Wipe`, `TransitionType.Fade`và nhiều hiệu ứng khác nhau.
+
+**Làm thế nào tôi có thể quản lý hiệu suất với các tệp lớn?**  
+Hãy cân nhắc việc tối ưu hóa nội dung slide và xử lý slide thành nhiều đợt nhỏ hơn.
+
+**Aspose.Slides có thể hoạt động với các định dạng tệp khác không?**  
+Có, nó hỗ trợ nhiều định dạng như PDF và hình ảnh, cung cấp nhiều lựa chọn đa dạng cho bài thuyết trình.
+
+**Phải làm sao nếu bài thuyết trình của tôi không được lưu đúng cách?**  
+Đảm bảo đường dẫn thư mục đầu ra là chính xác và kiểm tra quyền của dự án.
+
+**Làm thế nào để tôi có được giấy phép đầy đủ cho Aspose.Slides?**  
+Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để khám phá các tùy chọn cấp phép phù hợp với nhu cầu của bạn.
 
 ## Tài nguyên
 

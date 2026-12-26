@@ -116,16 +116,20 @@ Overweeg als volgende stap om andere geavanceerde functies van Aspose.Slides te 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van presentaties.
-2. **Kan ik meerdere lettertypen tegelijk laden?**
-   - Ja, u kunt meerdere lettertypen laden door `load_external_font` voor elk van hen.
-3. **Is er een limiet aan de bestandsgrootte van het lettertype?**
-   - Hoewel Aspose.Slides verschillende bestandsformaten efficiënt verwerkt, kunnen grote bestanden de prestaties beïnvloeden.
-4. **Hoe los ik problemen met laden op?**
-   - Controleer de bestandspaden en zorg ervoor dat uw lettertypen niet beschadigd zijn of in een niet-ondersteund formaat staan.
-5. **Wat zijn enkele veelvoorkomende gebruiksgevallen voor externe lettertypen?**
-   - Branding, thematische presentaties en professionele evenementen vereisen vaak een aangepast lettertype.
+**Wat is Aspose.Slides?**  
+Een krachtige bibliotheek voor het programmatisch beheren van presentaties.
+
+**Kan ik meerdere lettertypen tegelijk laden?**  
+Ja, u kunt meerdere lettertypen laden door `load_external_font` voor elk van hen.
+
+**Is er een limiet aan de bestandsgrootte van het lettertype?**  
+Hoewel Aspose.Slides verschillende bestandsformaten efficiënt verwerkt, kunnen grote bestanden de prestaties beïnvloeden.
+
+**Hoe los ik problemen met laden op?**  
+Controleer de bestandspaden en zorg ervoor dat uw lettertypen niet beschadigd zijn of in een niet-ondersteund formaat staan.
+
+**Wat zijn enkele veelvoorkomende gebruiksgevallen voor externe lettertypen?**  
+Branding, thematische presentaties en professionele evenementen vereisen vaak een aangepast lettertype.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

@@ -143,20 +143,20 @@ Vous savez maintenant comment définir une langue de texte par défaut dans vos 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - Une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint à l'aide de Python.
-   
-2. **Comment définir une langue de texte différente de l'anglais ?**
-   - Utilisez le code BCP-47 approprié (par exemple, « fr-FR » pour le français).
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint à l'aide de Python.
 
-3. **Aspose.Slides peut-il gérer efficacement de grandes présentations ?**
-   - Oui, avec des techniques appropriées de gestion des ressources et d’optimisation.
+**Comment définir une langue de texte différente de l'anglais ?**  
+Utilisez le code BCP-47 approprié (par exemple, « fr-FR » pour le français).
 
-4. **Qu'est-ce que LoadOptions dans Aspose.Slides ?**
-   - Il s'agit d'un objet de configuration qui vous permet de spécifier des paramètres tels que la langue du texte par défaut lors du chargement d'une présentation.
+**Aspose.Slides peut-il gérer efficacement de grandes présentations ?**  
+Oui, avec des techniques appropriées de gestion des ressources et d’optimisation.
 
-5. **Est-il nécessaire d’acheter une licence à des fins de développement ?**
-   - Une licence temporaire peut être acquise pour des tests et des développements à court terme sans restrictions.
+**Qu'est-ce que LoadOptions dans Aspose.Slides ?**  
+Il s'agit d'un objet de configuration qui vous permet de spécifier des paramètres tels que la langue du texte par défaut lors du chargement d'une présentation.
+
+**Est-il nécessaire d’acheter une licence à des fins de développement ?**  
+Une licence temporaire peut être acquise pour des tests et des développements à court terme sans restrictions.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

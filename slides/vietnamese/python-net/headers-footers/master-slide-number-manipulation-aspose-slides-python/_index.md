@@ -131,20 +131,20 @@ Sẵn sàng dùng thử chưa? Hãy tìm hiểu mã, điều chỉnh theo nhu c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để quản lý các tệp PowerPoint trong Python, cho phép bạn tạo, chỉnh sửa và chuyển đổi các bài thuyết trình.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để quản lý các tệp PowerPoint trong Python, cho phép bạn tạo, chỉnh sửa và chuyển đổi các bài thuyết trình.
 
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Chỉ tải các slide cần thiết, sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa cấu trúc mã của bạn.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Chỉ tải các slide cần thiết, sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa cấu trúc mã của bạn.
 
-3. **Aspose.Slides có thể hoạt động với các định dạng tệp khác không?**
-   - Có, ứng dụng hỗ trợ chuyển đổi giữa nhiều định dạng trình bày khác nhau bao gồm PPTX, PDF, v.v.
+**Aspose.Slides có thể hoạt động với các định dạng tệp khác không?**  
+Có, ứng dụng hỗ trợ chuyển đổi giữa nhiều định dạng trình bày khác nhau bao gồm PPTX, PDF, v.v.
 
-4. **Có giới hạn số lượng slide tôi có thể thao tác không?**
-   - Mặc dù giới hạn thực tế phụ thuộc vào tài nguyên hệ thống, Aspose.Slides được thiết kế để xử lý hiệu quả các bài thuyết trình lớn.
+**Có giới hạn số lượng slide tôi có thể thao tác không?**  
+Mặc dù giới hạn thực tế phụ thuộc vào tài nguyên hệ thống, Aspose.Slides được thiết kế để xử lý hiệu quả các bài thuyết trình lớn.
 
-5. **Làm thế nào để khắc phục lỗi đường dẫn tệp?**
-   - Đảm bảo đường dẫn của bạn là chính xác, kiểm tra quyền thư mục và xác minh rằng các tệp tồn tại ở các vị trí đã chỉ định.
+**Làm thế nào để khắc phục lỗi đường dẫn tệp?**  
+Đảm bảo đường dẫn của bạn là chính xác, kiểm tra quyền thư mục và xác minh rằng các tệp tồn tại ở các vị trí đã chỉ định.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

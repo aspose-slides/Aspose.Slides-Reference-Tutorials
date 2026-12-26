@@ -139,16 +139,21 @@ Most már megtanultad, hogyan automatizálhatod a sorozatkitöltő színeket a d
 Próbáld ki ezeket a technikákat, hogy lásd, mennyi időt és energiát takaríthatsz meg!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy olyan könyvtár, amely eszközöket biztosít PowerPoint-bemutatók programozott kezeléséhez Python használatával.
-2. **Hogyan kezdjem el használni az Aspose.Slides-t?**
-   - Telepítsd a könyvtárat pip-en keresztül, állítsd be a környezetedet, és böngészd át a hivatalos dokumentációt a következő címen: [Aspose referenciaoldala](https://reference.aspose.com/slides/python-net/).
-3. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzió áll rendelkezésre a funkciók teszteléséhez.
-4. **Milyen diagramtípusokat támogat az Aspose.Slides?**
-   - Különböző diagramtípusok, beleértve az oszlop-, vonal-, kördiagramokat és egyebeket.
-5. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, például kontextuskezelőket az erőforrások hatékony kezeléséhez.
+
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy olyan könyvtár, amely eszközöket biztosít PowerPoint-bemutatók programozott kezeléséhez Python használatával.
+
+**Hogyan kezdjem el használni az Aspose.Slides-t?**  
+Telepítsd a könyvtárat pip-en keresztül, állítsd be a környezetedet, és böngészd át a hivatalos dokumentációt a következő címen: [Aspose referenciaoldala](https://reference.aspose.com/slides/python-net/).
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzió áll rendelkezésre a funkciók teszteléséhez.
+
+**Milyen diagramtípusokat támogat az Aspose.Slides?**  
+Különböző diagramtípusok, beleértve az oszlop-, vonal-, kördiagramokat és egyebeket.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Használjon hatékony memóriakezelési technikákat, például kontextuskezelőket az erőforrások hatékony kezeléséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

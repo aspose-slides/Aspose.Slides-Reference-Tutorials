@@ -111,16 +111,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Slides for .
 Siap menyempurnakan presentasi Anda? Cobalah terapkan fitur-fitur ini hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for .NET digunakan?**
-   Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram di lingkungan .NET.
-2. **Bagaimana cara menangani pengecualian saat mengambil properti rig ringan?**
-   Selalu periksa apakah bentuknya memiliki `ThreeDFormat` sebelum memanggil metode di atasnya untuk menghindari pengecualian referensi nol.
-3. **Bisakah saya menerapkan teknik ini ke semua bentuk dalam presentasi?**
-   Ya, ulangi setiap slide dan kumpulan bentuk untuk menerapkan atau mengambil pengaturan secara universal di seluruh presentasi Anda.
-4. **Apa sajakah alternatif untuk memanipulasi presentasi PowerPoint dalam .NET?**
-   Microsoft Office Interop dapat digunakan tetapi memerlukan instalasi PowerPoint di komputer. Aspose.Slides merupakan opsi sisi server yang lebih fleksibel.
-5. **Bagaimana cara mengoptimalkan kinerja saat bekerja dengan presentasi besar?**
-   Gunakan praktik terbaik manajemen sumber daya seperti membuang objek segera dan meminimalkan penggunaan memori melalui teknik pengkodean yang efisien.
+
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram di lingkungan .NET.
+
+**Bagaimana cara menangani pengecualian saat mengambil properti rig ringan?**  
+Selalu periksa apakah bentuknya memiliki `ThreeDFormat` sebelum memanggil metode di atasnya untuk menghindari pengecualian referensi nol.
+
+**Bisakah saya menerapkan teknik ini ke semua bentuk dalam presentasi?**  
+Ya, ulangi setiap slide dan kumpulan bentuk untuk menerapkan atau mengambil pengaturan secara universal di seluruh presentasi Anda.
+
+**Apa sajakah alternatif untuk memanipulasi presentasi PowerPoint dalam .NET?**  
+Microsoft Office Interop dapat digunakan tetapi memerlukan instalasi PowerPoint di komputer. Aspose.Slides merupakan opsi sisi server yang lebih fleksibel.
+
+**Bagaimana cara mengoptimalkan kinerja saat bekerja dengan presentasi besar?**  
+Gunakan praktik terbaik manajemen sumber daya seperti membuang objek segera dan meminimalkan penggunaan memori melalui teknik pengkodean yang efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

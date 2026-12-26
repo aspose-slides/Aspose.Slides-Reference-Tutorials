@@ -145,20 +145,20 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/ChangeSmartArtState_out.pptx", SaveForm
 
 ## 常见问题解答部分
 
-1. **流程图的最佳布局是什么？**
-   - 这 `BasicProcess` 布局非常适合简单流程。
+**流程图的最佳布局是什么？**  
+这 `BasicProcess` 布局非常适合简单流程。
 
-2. **如何以编程方式反转 SmartArt 方向？**
-   - 使用 `setReversed(true)` 方法来改变方向。
+**如何以编程方式反转 SmartArt 方向？**  
+使用 `setReversed(true)` 方法来改变方向。
 
-3. **我可以立即使用 Aspose.Slides 而不购买许可证吗？**
-   - 是的，从免费试用开始或获取临时许可证以用于测试目的。
+**我可以立即使用 Aspose.Slides 而不购买许可证吗？**  
+是的，从免费试用开始或获取临时许可证以用于测试目的。
 
-4. **在哪里可以找到更多 SmartArt 操作的示例？**
-   - 访问 [Aspose.Slides文档](https://reference.aspose.com/slides/java/) 以获得详细的指南和示例。
+**在哪里可以找到更多 SmartArt 操作的示例？**  
+访问 [Aspose.Slides文档](https://reference.aspose.com/slides/java/) 以获得详细的指南和示例。
 
-5. **在 Java 上运行 Aspose.Slides 的系统要求是什么？**
-   - 确保安装了 JDK 16 或更高版本，并且您的环境支持 Maven/Gradle。
+**在 Java 上运行 Aspose.Slides 的系统要求是什么？**  
+确保安装了 JDK 16 或更高版本，并且您的环境支持 Maven/Gradle。
 
 ## 资源
 - [文档](https://reference.aspose.com/slides/java/)

@@ -129,16 +129,21 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, sollten Sie sich mit
 Experimentieren Sie mit dem bereitgestellten Code und integrieren Sie ihn in Ihre Projekte!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Eine Bibliothek, die die Bearbeitung von PowerPoint-Dateien in Python-Umgebungen ermöglicht.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**
-   - Fordern Sie eine über das [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
-3. **Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen.
-4. **Welche Probleme treten häufig beim Zugriff auf Präsentationseigenschaften auf?**
-   - Dateipfadfehler und Probleme bei der Bibliotheksinstallation.
-5. **Wie integriere ich Aspose.Slides in mein bestehendes Python-Projekt?**
-   - Installieren Sie es über Pip und befolgen Sie die in diesem Handbuch beschriebenen Einrichtungsschritte.
+
+**Was ist Aspose.Slides für Python?**  
+Eine Bibliothek, die die Bearbeitung von PowerPoint-Dateien in Python-Umgebungen ermöglicht.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?**  
+Fordern Sie eine über das [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
+
+**Kann ich Aspose.Slides verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen.
+
+**Welche Probleme treten häufig beim Zugriff auf Präsentationseigenschaften auf?**  
+Dateipfadfehler und Probleme bei der Bibliotheksinstallation.
+
+**Wie integriere ich Aspose.Slides in mein bestehendes Python-Projekt?**  
+Installieren Sie es über Pip und befolgen Sie die in diesem Handbuch beschriebenen Einrichtungsschritte.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

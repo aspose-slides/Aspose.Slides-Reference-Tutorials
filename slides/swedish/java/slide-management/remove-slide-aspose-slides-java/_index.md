@@ -147,16 +147,21 @@ Vi har utforskat hur man tar bort en bild med hjälp av dess referens med Aspose
 Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Slides eller integrera lösningen i större projekt. Försök att implementera detta i dina egna applikationer och upptäck hur det kan förbättra effektiviteten!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett omfattande bibliotek för att hantera presentationer programmatiskt.
-2. **Hur hanterar jag undantag när jag tar bort bilder?**
-   - Använd try-catch-finally-block för att hantera resurser effektivt.
-3. **Kan jag ta bort flera bilder samtidigt?**
-   - Ja, iterera igenom bildsamlingen och ta bort vid behov.
-4. **Är Aspose.Slides gratis att använda?**
-   - Den erbjuder en gratis provperiod för utvärderingsändamål; licenser finns att köpa.
-5. **Vilka format stöder Aspose.Slides?**
-   - Stöder PPT, PPTX, PDF och mer, vilket gör den mångsidig för en mängd olika tillämpningar.
+
+**Vad är Aspose.Slides för Java?**  
+Ett omfattande bibliotek för att hantera presentationer programmatiskt.
+
+**Hur hanterar jag undantag när jag tar bort bilder?**  
+Använd try-catch-finally-block för att hantera resurser effektivt.
+
+**Kan jag ta bort flera bilder samtidigt?**  
+Ja, iterera igenom bildsamlingen och ta bort vid behov.
+
+**Är Aspose.Slides gratis att använda?**  
+Den erbjuder en gratis provperiod för utvärderingsändamål; licenser finns att köpa.
+
+**Vilka format stöder Aspose.Slides?**  
+Stöder PPT, PPTX, PDF och mer, vilket gör den mångsidig för en mängd olika tillämpningar.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

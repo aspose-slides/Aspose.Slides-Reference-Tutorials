@@ -150,16 +150,20 @@ Sie beherrschen nun die Konvertierung von PowerPoint-Dateien in PDFs mit benutze
 
 ## FAQ-Bereich
 
-1. **Kann ich die PDF-Konformitätsstufen anpassen?**
-   - Ja, verwenden `pdf_options.compliance` um verschiedene PDF-Standards wie PDF/A-1b oder PDF 1.7 festzulegen.
-2. **Ist es möglich, mehrere PPTX-Dateien gleichzeitig zu konvertieren?**
-   - Während Aspose.Slides jeweils eine Datei verarbeitet, können Sie Verzeichnisse durchlaufen und diesen Code für die Stapelverarbeitung anwenden.
-3. **Wie kann ich große Präsentationen ohne Speicherprobleme bewältigen?**
-   - Verarbeiten Sie Dias in kleineren Stapeln oder optimieren Sie die Bildauflösung vor der Konvertierung.
-4. **Was passiert, wenn die Qualität meiner PDF-Ausgabe bei der Textwiedergabe zu wünschen übrig lässt?**
-   - Stellen Sie sicher, dass `text_compression` ist auf FLATE eingestellt und überprüfen Sie die Einstellungen zur Schriftarteinbettung.
-5. **Kann Aspose.Slides verschlüsselte PPTX-Dateien verarbeiten?**
-   - Ja, laden Sie verschlüsselte Präsentationen, indem Sie während der Initialisierung ein Kennwort eingeben.
+**Kann ich die PDF-Konformitätsstufen anpassen?**  
+Ja, verwenden `pdf_options.compliance` um verschiedene PDF-Standards wie PDF/A-1b oder PDF 1.7 festzulegen.
+
+**Ist es möglich, mehrere PPTX-Dateien gleichzeitig zu konvertieren?**  
+Während Aspose.Slides jeweils eine Datei verarbeitet, können Sie Verzeichnisse durchlaufen und diesen Code für die Stapelverarbeitung anwenden.
+
+**Wie kann ich große Präsentationen ohne Speicherprobleme bewältigen?**  
+Verarbeiten Sie Dias in kleineren Stapeln oder optimieren Sie die Bildauflösung vor der Konvertierung.
+
+**Was passiert, wenn die Qualität meiner PDF-Ausgabe bei der Textwiedergabe zu wünschen übrig lässt?**  
+Stellen Sie sicher, dass `text_compression` ist auf FLATE eingestellt und überprüfen Sie die Einstellungen zur Schriftarteinbettung.
+
+**Kann Aspose.Slides verschlüsselte PPTX-Dateien verarbeiten?**  
+Ja, laden Sie verschlüsselte Präsentationen, indem Sie während der Initialisierung ein Kennwort eingeben.
 
 ## Ressourcen
 

@@ -181,9 +181,11 @@ A készségeid folyamatos fejlesztéséhez:
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy hatékony könyvtár prezentációk programozott létrehozásához és kezeléséhez a .NET keretrendszeren belül.
-2. **Hogyan telepíthetem az Aspose.Slides-t a projektemhez?**
-   - A csomag projekthez való hozzáadásához használja a NuGet Package Managert vagy a .NET CLI-t, a telepítési részben részletesen leírtak szerint.
-3. **Használhatom az Aspose.Slides-t kereskedelmi alkalmazásokhoz?**
-   - Igen, vásárolhat kereskedelmi célú licencet a következő címen: [Aspose vásárlási oldala](https://purchase.aspose.com/slide).
+**Mi az Aspose.Slides .NET-hez?**  
+Egy hatékony könyvtár prezentációk programozott létrehozásához és kezeléséhez a .NET keretrendszeren belül.
+
+**Hogyan telepíthetem az Aspose.Slides-t a projektemhez?**  
+A csomag projekthez való hozzáadásához használja a NuGet Package Managert vagy a .NET CLI-t, a telepítési részben részletesen leírtak szerint.
+
+**Használhatom az Aspose.Slides-t kereskedelmi alkalmazásokhoz?**  
+Igen, vásárolhat kereskedelmi célú licencet a következő címen: [Aspose vásárlási oldala](https://purchase.aspose.com/slide).

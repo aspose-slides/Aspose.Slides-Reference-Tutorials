@@ -129,16 +129,21 @@ Bây giờ bạn đã thành thạo việc thêm và cắt hình ảnh bên tron
 **Các bước tiếp theo**:Thử nghiệm với nhiều định dạng hình ảnh khác nhau và khám phá thêm các khả năng của Aspose.Slides để nâng cao hơn nữa kỹ năng thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, hãy bắt đầu bằng giấy phép tạm thời hoặc sử dụng phiên bản đánh giá.
-2. **Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**
-   - Aspose.Slides hỗ trợ nhiều định dạng như JPEG, PNG và GIF. Đảm bảo hình ảnh của bạn tương thích bằng cách kiểm tra định dạng của chúng trước khi tải.
-3. **Có thể điều chỉnh kích thước bảng một cách linh hoạt dựa trên nội dung không?**
-   - Có, lập trình kích thước ô tùy thuộc vào kích thước hình ảnh hoặc nội dung khác.
-4. **Tôi phải làm gì nếu gặp lỗi cấp phép?**
-   - Xác minh đường dẫn tệp giấy phép và đảm bảo đăng ký của bạn đang hoạt động.
-5. **Làm thế nào để cắt ảnh theo kích thước cụ thể?**
-   - Sử dụng `crop_right`, `crop_left`, `crop_top`, Và `crop_bottom` thuộc tính để chỉ định các tham số cắt chính xác theo điểm.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, hãy bắt đầu bằng giấy phép tạm thời hoặc sử dụng phiên bản đánh giá.
+
+**Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**  
+Aspose.Slides hỗ trợ nhiều định dạng như JPEG, PNG và GIF. Đảm bảo hình ảnh của bạn tương thích bằng cách kiểm tra định dạng của chúng trước khi tải.
+
+**Có thể điều chỉnh kích thước bảng một cách linh hoạt dựa trên nội dung không?**  
+Có, lập trình kích thước ô tùy thuộc vào kích thước hình ảnh hoặc nội dung khác.
+
+**Tôi phải làm gì nếu gặp lỗi cấp phép?**  
+Xác minh đường dẫn tệp giấy phép và đảm bảo đăng ký của bạn đang hoạt động.
+
+**Làm thế nào để cắt ảnh theo kích thước cụ thể?**  
+Sử dụng `crop_right`, `crop_left`, `crop_top`, Và `crop_bottom` thuộc tính để chỉ định các tham số cắt chính xác theo điểm.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

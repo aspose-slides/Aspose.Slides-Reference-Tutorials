@@ -129,16 +129,21 @@ Ya aprendiste a eliminar notas de la primera diapositiva con Aspose.Slides para 
 Los próximos pasos incluyen explorar otras funciones de Aspose.Slides, como añadir animaciones o personalizar el diseño de las diapositivas mediante programación. ¡Intenta implementar esta solución en tu próximo proyecto para optimizar tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué pasa si encuentro un error de "archivo no encontrado"?**
-   - Asegúrese de que la ruta del archivo sea correcta y accesible.
-2. **¿Cómo manejo diapositivas sin notas?**
-   - Comprueba si `getNotesSlideManager()` devuelve nulo antes de llamar `removeNotesSlide()`.
-3. **¿Se puede utilizar este método para todo tipo de diapositivas?**
-   - Sí, siempre que la diapositiva tenga una diapositiva de notas asociada.
-4. **¿Qué versiones de Java son compatibles?**
-   - Aspose recomienda JDK 16, pero consulte su documentación para conocer otras versiones compatibles.
-5. **¿Cómo puedo ampliar esta función a varias diapositivas?**
-   - Recorrer todas las diapositivas usando `presentation.getSlides()` y aplicar la misma lógica.
+
+**¿Qué pasa si encuentro un error de "archivo no encontrado"?**  
+Asegúrese de que la ruta del archivo sea correcta y accesible.
+
+**¿Cómo manejo diapositivas sin notas?**  
+Comprueba si `getNotesSlideManager()` devuelve nulo antes de llamar `removeNotesSlide()`.
+
+**¿Se puede utilizar este método para todo tipo de diapositivas?**  
+Sí, siempre que la diapositiva tenga una diapositiva de notas asociada.
+
+**¿Qué versiones de Java son compatibles?**  
+Aspose recomienda JDK 16, pero consulte su documentación para conocer otras versiones compatibles.
+
+**¿Cómo puedo ampliar esta función a varias diapositivas?**  
+Recorrer todas las diapositivas usando `presentation.getSlides()` y aplicar la misma lógica.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)

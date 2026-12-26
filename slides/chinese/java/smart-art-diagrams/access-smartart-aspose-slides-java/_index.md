@@ -118,16 +118,22 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 到目前为止，您应该已经对如何使用 Aspose.Slides for Java 访问和操作 PowerPoint 演示文稿中的 SmartArt 形状有了深入的了解。此功能为以编程方式自动化和增强演示文稿内容开辟了无限可能。
 下一步可能包括探索 Aspose.Slides 提供的更多功能或将这些功能集成到更大的项目中。
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Java？**
-   - 一个强大的库，用于在 Java 应用程序中创建、修改和转换 PowerPoint 演示文稿。
-2. **如何处理 Aspose.Slides 的许可证？**
-   - 从免费试用开始，或者根据需要申请临时许可证。
-3. **我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-   - 是的，它支持多种语言，包括.NET 和 C++。
-4. **使用 Aspose.Slides 的系统要求是什么？**
-   - 需要 Java 开发工具包 (JDK) 16 或更高版本。
-5. **在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 并探索各种教程和指南。
+
+**什么是 Aspose.Slides for Java？**  
+一个强大的库，用于在 Java 应用程序中创建、修改和转换 PowerPoint 演示文稿。
+
+**如何处理 Aspose.Slides 的许可证？**  
+从免费试用开始，或者根据需要申请临时许可证。
+
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，它支持多种语言，包括.NET 和 C++。
+
+**使用 Aspose.Slides 的系统要求是什么？**  
+需要 Java 开发工具包 (JDK) 16 或更高版本。
+
+**在哪里可以找到有关 Aspose.Slides for Java 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 并探索各种教程和指南。
+
 ## 资源
 - **文档：** https://reference.aspose.com/slides/java/
 - **下载：** https://releases.aspose.com/slides/java/

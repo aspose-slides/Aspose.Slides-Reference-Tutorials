@@ -115,16 +115,21 @@ Trong hướng dẫn này, bạn đã học cách tùy chỉnh chú giải biể
 Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspose.Slides hoặc tìm hiểu sâu hơn về khả năng trực quan hóa dữ liệu của Python. Hãy thử triển khai các kỹ thuật này trong dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Đây là thư viện cho phép thao tác các bài thuyết trình PowerPoint theo chương trình sử dụng Python.
-2. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể sử dụng tính năng này trên nhiều loại biểu đồ không?**
-   - Có, các kỹ thuật tùy chỉnh áp dụng cho nhiều loại biểu đồ có sẵn trong Aspose.Slides.
-4. **Phải làm sao nếu tùy chỉnh chú giải của tôi không hiển thị đúng?**
-   - Kiểm tra lại các phép tính phân số của bạn và đảm bảo không có tham số nào vượt quá kích thước biểu đồ.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Aspose.Slides cho Python là gì?**  
+Đây là thư viện cho phép thao tác các bài thuyết trình PowerPoint theo chương trình sử dụng Python.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng tính năng này trên nhiều loại biểu đồ không?**  
+Có, các kỹ thuật tùy chỉnh áp dụng cho nhiều loại biểu đồ có sẵn trong Aspose.Slides.
+
+**Phải làm sao nếu tùy chỉnh chú giải của tôi không hiển thị đúng?**  
+Kiểm tra lại các phép tính phân số của bạn và đảm bảo không có tham số nào vượt quá kích thước biểu đồ.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

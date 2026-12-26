@@ -169,20 +169,20 @@ Redo att höja din presentationsförmåga? Kasta dig in i Aspose.Slides för .NE
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**  
-   Ett kraftfullt bibliotek som gör det möjligt för utvecklare att manipulera PowerPoint-presentationer programmatiskt i .NET-applikationer.
+**Vad är Aspose.Slides för .NET?**  
+Ett kraftfullt bibliotek som gör det möjligt för utvecklare att manipulera PowerPoint-presentationer programmatiskt i .NET-applikationer.
 
-2. **Kan jag lägga till andra diagramtyper med den här metoden?**  
-   Ja! Ersätt `ChartType.ClusteredColumn` med någon annan diagramtyp som stöds, som `Pie`, `Bar`, etc.
+**Kan jag lägga till andra diagramtyper med den här metoden?**  
+Ja! Ersätt `ChartType.ClusteredColumn` med någon annan diagramtyp som stöds, som `Pie`, `Bar`, etc.
 
-3. **Är det möjligt att bara validera specifika delar av en diagramlayout?**  
-   De `ValidateChartLayout()` Metoden kontrollerar hela diagramlayouten för konsekvens, men anpassad validering kan implementeras genom att komma åt enskilda egenskaper.
+**Är det möjligt att bara validera specifika delar av en diagramlayout?**  
+De `ValidateChartLayout()` Metoden kontrollerar hela diagramlayouten för konsekvens, men anpassad validering kan implementeras genom att komma åt enskilda egenskaper.
 
-4. **Hur hanterar jag undantag när jag sparar presentationer?**  
-   Använd try-catch-block runt dina sparoperationer för att hantera eventuella problem med filåtkomst eller formatering på ett smidigt sätt.
+**Hur hanterar jag undantag när jag sparar presentationer?**  
+Använd try-catch-block runt dina sparoperationer för att hantera eventuella problem med filåtkomst eller formatering på ett smidigt sätt.
 
-5. **Var kan jag hitta fler exempel och dokumentation?**  
-   Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider, API-referenser och kodexempel.
+**Var kan jag hitta fler exempel och dokumentation?**  
+Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider, API-referenser och kodexempel.
 
 ## Resurser
 

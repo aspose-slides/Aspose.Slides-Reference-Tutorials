@@ -100,20 +100,20 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai bentuk dan faktor ska
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides Python?**
-   - Ini adalah pustaka untuk memanipulasi presentasi PowerPoint dalam Python, yang memungkinkan pembuatan, pengeditan, dan konversi slide.
+**Apa itu Aspose.Slides Python?**  
+Ini adalah pustaka untuk memanipulasi presentasi PowerPoint dalam Python, yang memungkinkan pembuatan, pengeditan, dan konversi slide.
 
-2. **Bagaimana cara menginstal Aspose.Slides Python?**
-   - Gunakan pip: `pip install aspose.slides`.
+**Bagaimana cara menginstal Aspose.Slides Python?**  
+Gunakan pip: `pip install aspose.slides`.
 
-3. **Bisakah saya menggunakan metode ini dengan format file lain?**
-   - Meskipun dirancang khusus untuk berkas PPTX, Aspose.Slides mendukung berbagai format; rujuk dokumentasi untuk informasi lebih spesifik.
+**Bisakah saya menggunakan metode ini dengan format file lain?**  
+Meskipun dirancang khusus untuk berkas PPTX, Aspose.Slides mendukung berbagai format; rujuk dokumentasi untuk informasi lebih spesifik.
 
-4. **Apa saja masalah umum saat membuat gambar mini?**
-   - Masalah umum meliputi jalur berkas yang salah dan kesalahan izin.
+**Apa saja masalah umum saat membuat gambar mini?**  
+Masalah umum meliputi jalur berkas yang salah dan kesalahan izin.
 
-5. **Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Slides Python?**
-   - Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Slides Python?**  
+Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 

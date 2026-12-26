@@ -123,16 +123,21 @@ Seguendo questo tutorial, hai imparato a generare miniature per le forme delle d
 Esplora ulteriori funzionalità di Aspose.Slides e valuta la possibilità di integrarlo in progetti più ampi che richiedono soluzioni complete per la gestione di PowerPoint.
 
 ## Sezione FAQ
-1. **Qual è il caso d'uso principale per la generazione di miniature nelle presentazioni?**
-   - Le miniature vengono utilizzate per visualizzare in anteprima i contenuti in modo rapido, migliorando l'usabilità nelle applicazioni web o nei sistemi di gestione dei documenti.
-2. **Posso generare miniature per tutte le forme in una diapositiva?**
-   - Sì, iterare `slide.Shapes` per catturare immagini di ogni forma.
-3. **Esistono requisiti di licenza per Aspose.Slides?**
-   - Per la piena funzionalità è richiesta una licenza. Si consiglia di iniziare con una prova gratuita o una licenza temporanea.
-4. **Quali formati di file possono essere salvati come miniature?**
-   - formati più comuni includono PNG, JPEG e BMP. Fare riferimento a `Save` documentazione del metodo per maggiori dettagli.
-5. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria eliminando immagini e forme subito dopo l'elaborazione.
+
+**Qual è il caso d'uso principale per la generazione di miniature nelle presentazioni?**  
+Le miniature vengono utilizzate per visualizzare in anteprima i contenuti in modo rapido, migliorando l'usabilità nelle applicazioni web o nei sistemi di gestione dei documenti.
+
+**Posso generare miniature per tutte le forme in una diapositiva?**  
+Sì, iterare `slide.Shapes` per catturare immagini di ogni forma.
+
+**Esistono requisiti di licenza per Aspose.Slides?**  
+Per la piena funzionalità è richiesta una licenza. Si consiglia di iniziare con una prova gratuita o una licenza temporanea.
+
+**Quali formati di file possono essere salvati come miniature?**  
+formati più comuni includono PNG, JPEG e BMP. Fare riferimento a `Save` documentazione del metodo per maggiori dettagli.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria eliminando immagini e forme subito dopo l'elaborazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

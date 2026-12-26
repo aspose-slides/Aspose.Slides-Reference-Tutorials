@@ -100,16 +100,21 @@ Anda telah mempelajari cara mengonversi presentasi PowerPoint ke PDF yang dilind
 Jelajahi lebih lanjut fungsi Aspose.Slides untuk Java, seperti manipulasi slide dan konversi tingkat lanjut. Bereksperimenlah dengan konfigurasi yang paling sesuai dengan kebutuhan Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan validasi lisensi di Aspose.Slides?**
-   - Pastikan file lisensi ditempatkan dan dimuat dengan benar menggunakan `License.setLicense()` saat memulai aplikasi.
-2. **Bisakah saya mengonversi beberapa berkas PPTX ke PDF secara bersamaan?**
-   - Ya, lakukan pengulangan melalui direktori file PPTX dengan menerapkan logika konversi ini pada setiap iterasi.
-3. **Apa masalah umum saat menyimpan PDF dengan Aspose.Slides?**
-   - Masalahnya termasuk jalur file yang salah atau kebocoran memori dari sumber daya yang tidak terkelola. Selalu verifikasi jalur dan gunakan `presentation.dispose()` dengan tepat.
-4. **Apakah mungkin untuk mengatur kata sandi yang berbeda untuk bagian-bagian PDF?**
-   - Aspose.Slides tidak mendukung kata sandi spesifik bagian secara langsung, tetapi Anda dapat membagi presentasi ke dalam file terpisah dengan kata sandi berbeda jika diperlukan.
-5. **Bagaimana cara menyesuaikan kualitas atau kompresi keluaran PDF?**
-   - Menggunakan `pdfOptions.setJpegQuality()` untuk mengontrol kualitas gambar dalam PDF dan menjelajahi opsi lain di `PdfOptions` untuk pengaturan tambahan.
+
+**Bagaimana cara menangani kesalahan validasi lisensi di Aspose.Slides?**  
+Pastikan file lisensi ditempatkan dan dimuat dengan benar menggunakan `License.setLicense()` saat memulai aplikasi.
+
+**Bisakah saya mengonversi beberapa berkas PPTX ke PDF secara bersamaan?**  
+Ya, lakukan pengulangan melalui direktori file PPTX dengan menerapkan logika konversi ini pada setiap iterasi.
+
+**Apa masalah umum saat menyimpan PDF dengan Aspose.Slides?**  
+Masalahnya termasuk jalur file yang salah atau kebocoran memori dari sumber daya yang tidak terkelola. Selalu verifikasi jalur dan gunakan `presentation.dispose()` dengan tepat.
+
+**Apakah mungkin untuk mengatur kata sandi yang berbeda untuk bagian-bagian PDF?**  
+Aspose.Slides tidak mendukung kata sandi spesifik bagian secara langsung, tetapi Anda dapat membagi presentasi ke dalam file terpisah dengan kata sandi berbeda jika diperlukan.
+
+**Bagaimana cara menyesuaikan kualitas atau kompresi keluaran PDF?**  
+Menggunakan `pdfOptions.setJpegQuality()` untuk mengontrol kualitas gambar dalam PDF dan menjelajahi opsi lain di `PdfOptions` untuk pengaturan tambahan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

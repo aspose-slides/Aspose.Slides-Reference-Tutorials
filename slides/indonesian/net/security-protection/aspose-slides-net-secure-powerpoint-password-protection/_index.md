@@ -125,16 +125,21 @@ Mengamankan presentasi Anda dengan perlindungan kata sandi menggunakan Aspose.Sl
 Siap untuk mencobanya? Terapkan solusinya pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa kegunaan utama perlindungan kata sandi dalam presentasi?**
-   - Untuk mengamankan informasi sensitif dari akses yang tidak sah.
-2. **Bagaimana saya dapat menyesuaikan proses enkripsi dengan Aspose.Slides untuk .NET?**
-   - Anda dapat mengatur berbagai tingkat perlindungan dan mengelola izin menggunakan metode tambahan yang disediakan oleh `ProtectionManager`.
-3. **Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar setelah menetapkan kata sandi?**
-   - Periksa ulang jalur berkas Anda, pastikan semua objek diinisialisasi dengan benar, dan verifikasi sintaksis metode enkripsi.
-4. **Dapatkah saya menggunakan Aspose.Slides for .NET untuk mendekripsi presentasi yang dilindungi?**
-   - Ya, dengan memberikan kata sandi yang benar, Anda dapat membuka dan mengubah file terenkripsi sesuai kebutuhan.
-5. **Apakah ada batasan dalam penggunaan Aspose.Slides untuk .NET dalam hal ukuran atau format file?**
-   - Meskipun Aspose.Slides mendukung berbagai format, file yang sangat besar mungkin memerlukan daya pemrosesan yang lebih besar. Selalu pastikan lingkungan Anda memiliki sumber daya yang memadai.
+
+**Apa kegunaan utama perlindungan kata sandi dalam presentasi?**  
+Untuk mengamankan informasi sensitif dari akses yang tidak sah.
+
+**Bagaimana saya dapat menyesuaikan proses enkripsi dengan Aspose.Slides untuk .NET?**  
+Anda dapat mengatur berbagai tingkat perlindungan dan mengelola izin menggunakan metode tambahan yang disediakan oleh `ProtectionManager`.
+
+**Apa yang harus saya lakukan jika presentasi saya tidak tersimpan dengan benar setelah menetapkan kata sandi?**  
+Periksa ulang jalur berkas Anda, pastikan semua objek diinisialisasi dengan benar, dan verifikasi sintaksis metode enkripsi.
+
+**Dapatkah saya menggunakan Aspose.Slides for .NET untuk mendekripsi presentasi yang dilindungi?**  
+Ya, dengan memberikan kata sandi yang benar, Anda dapat membuka dan mengubah file terenkripsi sesuai kebutuhan.
+
+**Apakah ada batasan dalam penggunaan Aspose.Slides untuk .NET dalam hal ukuran atau format file?**  
+Meskipun Aspose.Slides mendukung berbagai format, file yang sangat besar mungkin memerlukan daya pemrosesan yang lebih besar. Selalu pastikan lingkungan Anda memiliki sumber daya yang memadai.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)

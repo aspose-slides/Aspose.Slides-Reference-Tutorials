@@ -171,13 +171,17 @@ Siap untuk mulai membuat animasi? Cobalah menerapkan teknik-teknik ini dalam pro
 
 ## Bagian FAQ
 
-1. **Bisakah saya menerapkan beberapa animasi ke satu paragraf?**
-   - Ya, Anda dapat menambahkan berbagai efek secara berurutan pada elemen teks yang sama untuk meningkatkan alur animasi.
-2. **Bagaimana cara menangani presentasi dengan struktur slide yang rumit?**
-   - Gunakan API Aspose.Slides yang tangguh untuk menavigasi bentuk dan slide bersarang secara terprogram.
-3. **Apakah mungkin untuk melihat pratinjau animasi sebelum menyimpan?**
-   - Meskipun pratinjau langsung tidak tersedia, simpan versi perantara untuk diuji di PowerPoint.
-4. **Bagaimana jika presentasi saya terlalu besar untuk memori?**
-   - Optimalkan dengan memproses bagian yang lebih kecil secara individual atau sesuaikan konten slide sesuai kebutuhan.
-5. **Bagaimana saya dapat mengotomatiskan tugas-tugas berulang dengan Aspose.Slides?**
-   - Gunakan skrip Python untuk mengotomatiskan tugas-tugas umum dan menyederhanakan alur kerja Anda.
+**Bisakah saya menerapkan beberapa animasi ke satu paragraf?**  
+Ya, Anda dapat menambahkan berbagai efek secara berurutan pada elemen teks yang sama untuk meningkatkan alur animasi.
+
+**Bagaimana cara menangani presentasi dengan struktur slide yang rumit?**  
+Gunakan API Aspose.Slides yang tangguh untuk menavigasi bentuk dan slide bersarang secara terprogram.
+
+**Apakah mungkin untuk melihat pratinjau animasi sebelum menyimpan?**  
+Meskipun pratinjau langsung tidak tersedia, simpan versi perantara untuk diuji di PowerPoint.
+
+**Bagaimana jika presentasi saya terlalu besar untuk memori?**  
+Optimalkan dengan memproses bagian yang lebih kecil secara individual atau sesuaikan konten slide sesuai kebutuhan.
+
+**Bagaimana saya dapat mengotomatiskan tugas-tugas berulang dengan Aspose.Slides?**  
+Gunakan skrip Python untuk mengotomatiskan tugas-tugas umum dan menyederhanakan alur kerja Anda.

@@ -129,16 +129,20 @@ IBaseSlide slide = presentation.GetSlideById(id);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？**
-   - 一个用于以编程方式管理 PowerPoint 演示文稿的强大库。
-2. **如何安装 Aspose.Slides？**
-   - 通过 .NET CLI 或包管理器控制台使用提供的安装命令。
-3. **我可以在不知道幻灯片 ID 的情况下访问幻灯片吗？**
-   - 尽管可能，但通过 ID 访问对于有针对性的操作来说更有效。
-4. **使用 Aspose.Slides 时有哪些常见的性能问题？**
-   - 问题通常源于不当的资源管理和大文件处理。
-5. **在哪里可以找到有关 Aspose.Slides 的其他资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和示例。
+**什么是 Aspose.Slides for .NET？**  
+一个用于以编程方式管理 PowerPoint 演示文稿的强大库。
+
+**如何安装 Aspose.Slides？**  
+通过 .NET CLI 或包管理器控制台使用提供的安装命令。
+
+**我可以在不知道幻灯片 ID 的情况下访问幻灯片吗？**  
+尽管可能，但通过 ID 访问对于有针对性的操作来说更有效。
+
+**使用 Aspose.Slides 时有哪些常见的性能问题？**  
+问题通常源于不当的资源管理和大文件处理。
+
+**在哪里可以找到有关 Aspose.Slides 的其他资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**： [Aspose.Slides .NET 文档](https://reference.aspose.com/slides/net/)

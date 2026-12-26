@@ -124,16 +124,21 @@ Dans ce tutoriel, vous avez appris à améliorer vos présentations PowerPoint e
 Les prochaines étapes incluent l'exploration de nouvelles fonctionnalités d'Aspose.Slides, comme l'ajout d'images vidéo ou la création de transitions entre diapositives. Essayez la solution présentée ici et explorez les vastes possibilités qu'elle offre !
 
 ## Section FAQ
-1. **Q : Puis-je intégrer plusieurs fichiers audio dans une présentation ?**
-   - R : Oui, vous pouvez ajouter autant de fichiers audio que nécessaire en utilisant le `add_audio` méthode.
-2. **Q : Comment puis-je m’assurer que mon fichier audio est compatible avec Aspose.Slides ?**
-   - R : Utilisez des formats courants comme MP3 ou M4A pour la compatibilité.
-3. **Q : Existe-t-il un moyen d’automatiser le découpage de plusieurs clips audio à la fois ?**
-   - R : Vous pouvez parcourir vos images audio et appliquer les paramètres de découpage par programmation.
-4. **Q : Que faire si je rencontre une erreur lors de l’enregistrement de ma présentation ?**
-   - R : Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez-vous que toutes les ressources sont correctement fermées avant d’enregistrer.
-5. **Q : Comment puis-je obtenir de l’aide sur des problèmes spécifiques liés à Aspose.Slides ?**
-   - A : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir l'aide des experts et des développeurs de la communauté.
+
+**Puis-je intégrer plusieurs fichiers audio dans une présentation ?**  
+Oui, vous pouvez ajouter autant de fichiers audio que nécessaire en utilisant le `add_audio` méthode.
+
+**Comment puis-je m’assurer que mon fichier audio est compatible avec Aspose.Slides ?**  
+Utilisez des formats courants comme MP3 ou M4A pour la compatibilité.
+
+**Existe-t-il un moyen d’automatiser le découpage de plusieurs clips audio à la fois ?**  
+Vous pouvez parcourir vos images audio et appliquer les paramètres de découpage par programmation.
+
+**Que faire si je rencontre une erreur lors de l’enregistrement de ma présentation ?**  
+Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez-vous que toutes les ressources sont correctement fermées avant d’enregistrer.
+
+**Comment puis-je obtenir de l’aide sur des problèmes spécifiques liés à Aspose.Slides ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir l'aide des experts et des développeurs de la communauté.
 
 ## Ressources
 - **Documentation**: Pour une référence API détaillée, visitez [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

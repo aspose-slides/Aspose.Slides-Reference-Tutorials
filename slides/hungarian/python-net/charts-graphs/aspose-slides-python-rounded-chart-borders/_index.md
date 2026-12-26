@@ -141,16 +141,21 @@ Most már megtanultad, hogyan készíthetsz lekerekített szegélyű diagramokat
 Próbáld meg alkalmazni ezeket a technikákat a következő prezentációs projektedben!
 
 ## GYIK szekció
-1. **Lekerekített szegélyeket alkalmazhatok minden diagramtípusra?**
-   - Igen, a `has_rounded_corners` A tulajdonság az Aspose.Slides által támogatott különféle diagramtípusokra vonatkozik.
-2. **Mi van, ha a diagramom nem a várt módon lekerekített sarkokkal jelenik meg?**
-   - Győződj meg róla, hogy helyesen állítottad be a vonalformátumot, és hogy az Aspose.Slides verziód támogatja ezt a funkciót.
-3. **Hogyan integrálhatom az Aspose.Slides-t meglévő Python projektekbe?**
-   - Telepítsd pip-en keresztül, és importáld a projektfájljaidba, hogy elkezdhesd kihasználni a funkcióit.
-4. **Szükséges licenc az Aspose.Slides éles környezetben való használatához?**
-   - Bár a könyvtár próbaverzióban is használható, a korlátozások nélküli teljes funkcionalitás érdekében ajánlott megvásárolni vagy ideiglenes licencet vásárolni.
-5. **Milyen speciális testreszabási lehetőségek vannak a diagramokhoz az Aspose.Slides-ban?**
-   - Fedezzen fel olyan ingatlanokat, mint `fill_format` és `line_format` a lekerekített szegélyeken túlmutató mélyebb testreszabáshoz.
+
+**Lekerekített szegélyeket alkalmazhatok minden diagramtípusra?**  
+Igen, a `has_rounded_corners` A tulajdonság az Aspose.Slides által támogatott különféle diagramtípusokra vonatkozik.
+
+**Mi van, ha a diagramom nem a várt módon lekerekített sarkokkal jelenik meg?**  
+Győződj meg róla, hogy helyesen állítottad be a vonalformátumot, és hogy az Aspose.Slides verziód támogatja ezt a funkciót.
+
+**Hogyan integrálhatom az Aspose.Slides-t meglévő Python projektekbe?**  
+Telepítsd pip-en keresztül, és importáld a projektfájljaidba, hogy elkezdhesd kihasználni a funkcióit.
+
+**Szükséges licenc az Aspose.Slides éles környezetben való használatához?**  
+Bár a könyvtár próbaverzióban is használható, a korlátozások nélküli teljes funkcionalitás érdekében ajánlott megvásárolni vagy ideiglenes licencet vásárolni.
+
+**Milyen speciális testreszabási lehetőségek vannak a diagramokhoz az Aspose.Slides-ban?**  
+Fedezzen fel olyan ingatlanokat, mint `fill_format` és `line_format` a lekerekített szegélyeken túlmutató mélyebb testreszabáshoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

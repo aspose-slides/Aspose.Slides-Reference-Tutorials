@@ -155,20 +155,20 @@ Redo att testa det? Implementera den här lösningen i dina projekt och se skill
 
 ## FAQ-sektion
 
-1. **Vilka är systemkraven för att använda Aspose.Slides Python?**
-   - En kompatibel version av Python 3.x krävs, tillsammans med pip för biblioteksinstallation.
+**Vilka är systemkraven för att använda Aspose.Slides Python?**  
+En kompatibel version av Python 3.x krävs, tillsammans med pip för biblioteksinstallation.
 
-2. **Kan jag exkludera fler än två teckensnitt från inbäddning?**
-   - Ja, du kan modifiera `font_name_exclude_list` för att inkludera valfritt antal teckensnitt du vill exkludera.
+**Kan jag exkludera fler än två teckensnitt från inbäddning?**  
+Ja, du kan modifiera `font_name_exclude_list` för att inkludera valfritt antal teckensnitt du vill exkludera.
 
-3. **Hur hanterar jag stora PPTX-filer under konvertering?**
-   - Överväg att bearbeta dem i segment eller optimera resursanvändningen enligt vad som diskuteras under prestandaöverväganden.
+**Hur hanterar jag stora PPTX-filer under konvertering?**  
+Överväg att bearbeta dem i segment eller optimera resursanvändningen enligt vad som diskuteras under prestandaöverväganden.
 
-4. **Var kan jag hitta mer information om Aspose.Slides funktioner?**
-   - De [officiell dokumentation](https://reference.aspose.com/slides/python-net/) erbjuder omfattande guider och exempel.
+**Var kan jag hitta mer information om Aspose.Slides funktioner?**  
+De [officiell dokumentation](https://reference.aspose.com/slides/python-net/) erbjuder omfattande guider och exempel.
 
-5. **Vilka supportalternativ finns tillgängliga om jag stöter på problem?**
-   - Gå med i [Aspose-forum](https://forum.aspose.com/c/slides/11) för samhällsdrivna lösningar eller sök officiell support via deras kanaler.
+**Vilka supportalternativ finns tillgängliga om jag stöter på problem?**  
+Gå med i [Aspose-forum](https://forum.aspose.com/c/slides/11) för samhällsdrivna lösningar eller sök officiell support via deras kanaler.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

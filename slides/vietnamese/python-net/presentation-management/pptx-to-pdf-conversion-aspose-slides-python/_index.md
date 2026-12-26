@@ -150,16 +150,20 @@ Bây giờ bạn đã thành thạo việc chuyển đổi tệp PowerPoint sang
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể điều chỉnh mức độ tuân thủ PDF không?**
-   - Có, sử dụng `pdf_options.compliance` để thiết lập các tiêu chuẩn PDF khác nhau như PDF/A-1b hoặc PDF 1.7.
-2. **Có thể chuyển đổi nhiều tệp PPTX cùng lúc không?**
-   - Trong khi Aspose.Slides xử lý từng tệp một, bạn có thể lặp qua các thư mục và áp dụng mã này để xử lý hàng loạt.
-3. **Làm sao để xử lý các bài thuyết trình lớn mà không gặp vấn đề về bộ nhớ?**
-   - Xử lý các slide theo từng đợt nhỏ hơn hoặc tối ưu hóa độ phân giải hình ảnh trước khi chuyển đổi.
-4. **Phải làm sao nếu đầu ra PDF của tôi không có chất lượng hiển thị văn bản?**
-   - Đảm bảo `text_compression` được đặt thành FLATE và xem lại cài đặt nhúng phông chữ.
-5. **Aspose.Slides có thể xử lý các tệp PPTX được mã hóa không?**
-   - Có, tải các bài thuyết trình được mã hóa bằng cách cung cấp mật khẩu trong quá trình khởi tạo.
+**Tôi có thể điều chỉnh mức độ tuân thủ PDF không?**  
+Có, sử dụng `pdf_options.compliance` để thiết lập các tiêu chuẩn PDF khác nhau như PDF/A-1b hoặc PDF 1.7.
+
+**Có thể chuyển đổi nhiều tệp PPTX cùng lúc không?**  
+Trong khi Aspose.Slides xử lý từng tệp một, bạn có thể lặp qua các thư mục và áp dụng mã này để xử lý hàng loạt.
+
+**Làm sao để xử lý các bài thuyết trình lớn mà không gặp vấn đề về bộ nhớ?**  
+Xử lý các slide theo từng đợt nhỏ hơn hoặc tối ưu hóa độ phân giải hình ảnh trước khi chuyển đổi.
+
+**Phải làm sao nếu đầu ra PDF của tôi không có chất lượng hiển thị văn bản?**  
+Đảm bảo `text_compression` được đặt thành FLATE và xem lại cài đặt nhúng phông chữ.
+
+**Aspose.Slides có thể xử lý các tệp PPTX được mã hóa không?**  
+Có, tải các bài thuyết trình được mã hóa bằng cách cung cấp mật khẩu trong quá trình khởi tạo.
 
 ## Tài nguyên
 

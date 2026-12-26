@@ -148,16 +148,21 @@ By now, you should have a solid understanding of how to add picture frames with 
 **Next Steps**: Try implementing these techniques in your projects and explore additional functionalities like animations or transitions that Aspose.Slides offers.
 
 ## FAQ Section
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides` to get started with installation.
-2. **Can I add images from URLs instead of local files?**
-   - Currently, Aspose.Slides loads images from the filesystem; you'll need to download them first if they are hosted online.
-3. **Is there a way to adjust both scale and position dynamically based on slide content?**
-   - Yes, you can calculate positions and scales programmatically based on your specific needs before setting them in code.
-4. **What happens if the image file path is incorrect?**
-   - Aspose.Slides will raise an exception. Always ensure that file paths are correct and accessible.
-5. **Can I use Aspose.Slides for free?**
-   - You can download a trial version, but full functionality requires purchasing a license or obtaining a temporary one.
+
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides` to get started with installation.
+
+**Can I add images from URLs instead of local files?**  
+Currently, Aspose.Slides loads images from the filesystem; you'll need to download them first if they are hosted online.
+
+**Is there a way to adjust both scale and position dynamically based on slide content?**  
+Yes, you can calculate positions and scales programmatically based on your specific needs before setting them in code.
+
+**What happens if the image file path is incorrect?**  
+Aspose.Slides will raise an exception. Always ensure that file paths are correct and accessible.
+
+**Can I use Aspose.Slides for free?**  
+You can download a trial version, but full functionality requires purchasing a license or obtaining a temporary one.
 
 ## Resources
 - **Documentation**: Explore the comprehensive [Aspose.Slides documentation](https://reference.aspose.com/slides/python-net/).

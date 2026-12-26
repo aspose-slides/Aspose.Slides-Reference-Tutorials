@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Door Aspose.Slides voor .NET in uw projecten te integreren, kunt u presentaties efficiënt beheren met aangepaste lettertypen en deze naadloos exporteren naar verschillende formaten. Deze tutorial heeft u de kennis bijgebracht om presentaties te laden met opgegeven standaardlettertypen, miniaturen te genereren of bestanden te converteren naar PDF/XPS.
 **Volgende stappen**: Ontdek extra functies van Aspose.Slides, zoals dia-animaties en multimedia-integratie. Experimenteer met verschillende configuraties om uw presentatiebeheerproces verder te optimaliseren.
 ## FAQ-sectie (H2)
-1. **Hoe ga ik om met ontbrekende lettertypen bij het laden van presentaties?**
-   - Gebruik `LoadOptions` om standaardlettertypen op te geven en zo consistentie te garanderen, zelfs als bepaalde lettertypen niet beschikbaar zijn.
-2. **Kan ik dia's afzonderlijk als afbeeldingen exporteren?**
-   - Ja, gebruik de `GetThumbnail` voor elke dia die u wilt exporteren.
-3. **Naar welke formaten kan Aspose.Slides presentaties exporteren?**
-   - Naast PDF en XPS ondersteunt het exporteren naar afbeeldingsformaten zoals PNG, JPEG en BMP.
-4. **Hoe zorg ik ervoor dat mijn thumbnails van hoge kwaliteit zijn?**
-   - Pas de afmetingen aan in `GetThumbnail` voor afbeeldingen met een hogere resolutie.
-5. **Is er een limiet aan de bestandsgrootte of het aantal dia's bij het gebruik van Aspose.Slides?**
-   - Er zijn geen inherente limieten, maar de prestaties kunnen variëren bij grotere bestanden. Optimaliseer dienovereenkomstig.
+
+**Hoe ga ik om met ontbrekende lettertypen bij het laden van presentaties?**  
+Gebruik `LoadOptions` om standaardlettertypen op te geven en zo consistentie te garanderen, zelfs als bepaalde lettertypen niet beschikbaar zijn.
+
+**Kan ik dia's afzonderlijk als afbeeldingen exporteren?**  
+Ja, gebruik de `GetThumbnail` voor elke dia die u wilt exporteren.
+
+**Naar welke formaten kan Aspose.Slides presentaties exporteren?**  
+Naast PDF en XPS ondersteunt het exporteren naar afbeeldingsformaten zoals PNG, JPEG en BMP.
+
+**Hoe zorg ik ervoor dat mijn thumbnails van hoge kwaliteit zijn?**  
+Pas de afmetingen aan in `GetThumbnail` voor afbeeldingen met een hogere resolutie.
+
+**Is er een limiet aan de bestandsgrootte of het aantal dia's bij het gebruik van Aspose.Slides?**  
+Er zijn geen inherente limieten, maar de prestaties kunnen variëren bij grotere bestanden. Optimaliseer dienovereenkomstig.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)
 - **Download**: [Nieuwste releases](https://releases.aspose.com/slides/net/)

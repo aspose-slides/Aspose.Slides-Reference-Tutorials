@@ -116,16 +116,21 @@ Anda kini telah mempelajari cara mengatur posisi sumbu horizontal diagram menggu
 Bereksperimenlah dengan berbagai jenis dan konfigurasi bagan untuk melihat mana yang paling sesuai dengan kebutuhan spesifik Anda. Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Slides lainnya untuk lebih menyempurnakan presentasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya mengatur posisi sumbu pada jenis bagan apa pun?**
-   - Ya, fitur ini berlaku di berbagai jenis bagan yang didukung oleh Aspose.Slides.
-2. **Bagaimana jika perubahan saya tidak muncul dalam presentasi yang disimpan?**
-   - Pastikan Anda menyimpan presentasi menggunakan `pres.save()` setelah membuat modifikasi Anda.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Gunakan praktik manajemen data yang efisien dan buang objek saat tidak lagi diperlukan.
-4. **Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka Java lainnya?**
-   - Tentu saja, Aspose.Slides dapat diintegrasikan secara mulus dengan alat dan kerangka kerja Java lainnya.
-5. **Di mana saya dapat menemukan lebih banyak contoh penyesuaian grafik?**
-   - Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan contoh kode tambahan.
+
+**Bisakah saya mengatur posisi sumbu pada jenis bagan apa pun?**  
+Ya, fitur ini berlaku di berbagai jenis bagan yang didukung oleh Aspose.Slides.
+
+**Bagaimana jika perubahan saya tidak muncul dalam presentasi yang disimpan?**  
+Pastikan Anda menyimpan presentasi menggunakan `pres.save()` setelah membuat modifikasi Anda.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan praktik manajemen data yang efisien dan buang objek saat tidak lagi diperlukan.
+
+**Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka Java lainnya?**  
+Tentu saja, Aspose.Slides dapat diintegrasikan secara mulus dengan alat dan kerangka kerja Java lainnya.
+
+**Di mana saya dapat menemukan lebih banyak contoh penyesuaian grafik?**  
+Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan contoh kode tambahan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

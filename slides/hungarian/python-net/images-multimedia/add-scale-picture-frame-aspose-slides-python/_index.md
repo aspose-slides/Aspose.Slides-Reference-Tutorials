@@ -143,16 +143,21 @@ Mostanra már alaposan el kell ismerned, hogyan adhatsz hozzá képkereteket rel
 **Következő lépések**Próbáld ki ezeket a technikákat a projektjeidben, és fedezd fel az Aspose.Slides által kínált további funkciókat, például animációkat vagy átmeneteket.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a telepítés megkezdéséhez.
-2. **Hozzáadhatok képeket URL-ekből helyi fájlok helyett?**
-   - Jelenleg az Aspose.Slides a képeket a fájlrendszerből tölti be; előbb le kell töltened őket, ha online tárolva vannak.
-3. **Van mód arra, hogy a dia tartalma alapján dinamikusan állítsam be a méretezést és a pozíciót?**
-   - Igen, a pozíciókat és a skálákat programozottan is kiszámíthatja az Ön konkrét igényei alapján, mielőtt beállítaná azokat a kódban.
-4. **Mi történik, ha a képfájl elérési útja helytelen?**
-   - Az Aspose.Slides kivételt fog okozni. Mindig győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetőek.
-5. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Letölthet próbaverziót, de a teljes funkcionalitás eléréséhez licencet kell vásárolnia, vagy ideiglenes licencet kell beszereznie.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a telepítés megkezdéséhez.
+
+**Hozzáadhatok képeket URL-ekből helyi fájlok helyett?**  
+Jelenleg az Aspose.Slides a képeket a fájlrendszerből tölti be; előbb le kell töltened őket, ha online tárolva vannak.
+
+**Van mód arra, hogy a dia tartalma alapján dinamikusan állítsam be a méretezést és a pozíciót?**  
+Igen, a pozíciókat és a skálákat programozottan is kiszámíthatja az Ön konkrét igényei alapján, mielőtt beállítaná azokat a kódban.
+
+**Mi történik, ha a képfájl elérési útja helytelen?**  
+Az Aspose.Slides kivételt fog okozni. Mindig győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetőek.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Letölthet próbaverziót, de a teljes funkcionalitás eléréséhez licencet kell vásárolnia, vagy ideiglenes licencet kell beszereznie.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/).

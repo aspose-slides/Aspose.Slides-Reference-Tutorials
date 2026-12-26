@@ -134,16 +134,20 @@ Dans ce tutoriel, vous avez appris à afficher des diapositives PowerPoint avec 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Vous pouvez l'installer via Maven ou Gradle, ou télécharger le JAR directement depuis le site Web d'Aspose.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
-3. **Quels sont les avantages de l’utilisation de styles de dégradé dans les présentations ?**
-   - Les styles de dégradé ajoutent un intérêt visuel et du professionnalisme à vos diapositives.
-4. **Comment résoudre les problèmes de rendu ?**
-   - Assurez-vous que toutes les dépendances sont correctement configurées et que les chemins sont précis.
-5. **Aspose.Slides est-il compatible avec d’autres langages de programmation ?**
-   - Oui, il est disponible pour .NET, C++, PHP, Python et plus encore.
+**Comment installer Aspose.Slides pour Java ?**  
+Vous pouvez l'installer via Maven ou Gradle, ou télécharger le JAR directement depuis le site Web d'Aspose.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
+
+**Quels sont les avantages de l’utilisation de styles de dégradé dans les présentations ?**  
+Les styles de dégradé ajoutent un intérêt visuel et du professionnalisme à vos diapositives.
+
+**Comment résoudre les problèmes de rendu ?**  
+Assurez-vous que toutes les dépendances sont correctement configurées et que les chemins sont précis.
+
+**Aspose.Slides est-il compatible avec d’autres langages de programmation ?**  
+Oui, il est disponible pour .NET, C++, PHP, Python et plus encore.
 
 ## Ressources
 

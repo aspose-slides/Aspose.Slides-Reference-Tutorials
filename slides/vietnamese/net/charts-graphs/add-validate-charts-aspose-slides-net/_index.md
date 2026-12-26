@@ -169,20 +169,20 @@ Sẵn sàng nâng cao khả năng thuyết trình của bạn? Hãy khám phá A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**  
-   Một thư viện mạnh mẽ cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi có thể thêm các loại biểu đồ khác bằng phương pháp này không?**  
-   Vâng! Thay thế `ChartType.ClusteredColumn` với bất kỳ loại biểu đồ được hỗ trợ nào khác như `Pie`, `Bar`, vân vân.
+**Tôi có thể thêm các loại biểu đồ khác bằng phương pháp này không?**  
+Vâng! Thay thế `ChartType.ClusteredColumn` với bất kỳ loại biểu đồ được hỗ trợ nào khác như `Pie`, `Bar`, vân vân.
 
-3. **Có thể xác thực chỉ những phần cụ thể của bố cục biểu đồ không?**  
-   Các `ValidateChartLayout()` phương pháp này kiểm tra tính nhất quán của toàn bộ bố cục biểu đồ, nhưng có thể triển khai xác thực tùy chỉnh bằng cách truy cập vào các thuộc tính riêng lẻ.
+**Có thể xác thực chỉ những phần cụ thể của bố cục biểu đồ không?**  
+Các `ValidateChartLayout()` phương pháp này kiểm tra tính nhất quán của toàn bộ bố cục biểu đồ, nhưng có thể triển khai xác thực tùy chỉnh bằng cách truy cập vào các thuộc tính riêng lẻ.
 
-4. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
-   Sử dụng các khối try-catch xung quanh thao tác lưu của bạn để xử lý nhẹ nhàng mọi sự cố tiềm ẩn về định dạng hoặc truy cập tệp.
+**Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
+Sử dụng các khối try-catch xung quanh thao tác lưu của bạn để xử lý nhẹ nhàng mọi sự cố tiềm ẩn về định dạng hoặc truy cập tệp.
 
-5. **Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
-   Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện, tài liệu tham khảo API và mẫu mã.
+**Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện, tài liệu tham khảo API và mẫu mã.
 
 ## Tài nguyên
 

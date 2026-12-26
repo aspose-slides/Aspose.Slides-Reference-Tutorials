@@ -91,16 +91,22 @@ Bạn đã thành thạo cách tạo và định dạng biểu đồ một cách
 - Khám phá các tùy chọn định dạng bổ sung có sẵn trong Aspose.Slides.
 Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào bài thuyết trình tiếp theo của bạn và xem dữ liệu của bạn trở nên sống động!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng lệnh: `pip install aspose.slides`.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có chức năng mở rộng.
-3. **Những loại biểu đồ nào được hỗ trợ?**
-   - Nhiều loại khác nhau bao gồm dạng đường, dạng thanh, dạng bánh và nhiều loại khác.
-4. **Làm thế nào để định dạng số trong biểu đồ của tôi?**
-   - Sử dụng `number_format_of_values` thuộc tính để thiết lập độ chính xác.
-5. **Aspose.Slides có phù hợp cho các bài thuyết trình lớn không?**
-   - Có, nó được thiết kế để đạt hiệu quả ngay cả với dữ liệu lớn.
+
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng lệnh: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có chức năng mở rộng.
+
+**Những loại biểu đồ nào được hỗ trợ?**  
+Nhiều loại khác nhau bao gồm dạng đường, dạng thanh, dạng bánh và nhiều loại khác.
+
+**Làm thế nào để định dạng số trong biểu đồ của tôi?**  
+Sử dụng `number_format_of_values` thuộc tính để thiết lập độ chính xác.
+
+**Aspose.Slides có phù hợp cho các bài thuyết trình lớn không?**  
+Có, nó được thiết kế để đạt hiệu quả ngay cả với dữ liệu lớn.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)
 - [Tải về](https://releases.aspose.com/slides/python-net/)

@@ -162,20 +162,20 @@ Ora hai imparato a creare e formattare forme in Java utilizzando Aspose.Slides. 
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Slides gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per valutare tutte le funzionalità.
+**Posso usare Aspose.Slides gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea per valutare tutte le funzionalità.
 
-2. **Come formatto il testo in una forma?**
-   - Utilizzo `IPortion` oggetti e configurare proprietà come `FillFormat`, `Color`, ecc.
+**Come formatto il testo in una forma?**  
+Utilizzo `IPortion` oggetti e configurare proprietà come `FillFormat`, `Color`, ecc.
 
-3. **È possibile accedere a tutte le diapositive di una presentazione?**
-   - Assolutamente, usa il `getSlides()` Metodo per scorrere ogni diapositiva.
+**È possibile accedere a tutte le diapositive di una presentazione?**  
+Assolutamente, usa il `getSlides()` Metodo per scorrere ogni diapositiva.
 
-4. **Quali sono i tipi di adattamento automatico del testo supportati?**
-   - Le opzioni includono `Shape`, `Text` (regola la dimensione del carattere) e `None`.
+**Quali sono i tipi di adattamento automatico del testo supportati?**  
+Le opzioni includono `Shape`, `Text` (regola la dimensione del carattere) e `None`.
 
-5. **Come posso integrare Aspose.Slides con altre applicazioni?**
-   - Utilizza la compatibilità con l'API Java di Aspose per connetterti a database, servizi Web o file system.
+**Come posso integrare Aspose.Slides con altre applicazioni?**  
+Utilizza la compatibilità con l'API Java di Aspose per connetterti a database, servizi Web o file system.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

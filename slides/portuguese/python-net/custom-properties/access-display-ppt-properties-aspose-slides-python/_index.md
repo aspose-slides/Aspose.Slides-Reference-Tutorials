@@ -139,16 +139,20 @@ Como próximos passos, considere explorar mais recursos do Aspose.Slides ou inte
 
 ## Seção de perguntas frequentes
 
-1. **Posso acessar propriedades de documentos de arquivos protegidos por senha?**
-   - Sim, mas você precisará definir o `password` parâmetro em `LoadOptions`.
-2. **E se o Aspose.Slides não estiver carregando minha apresentação?**
-   - Certifique-se de que o caminho do arquivo esteja correto e verifique se o seu ambiente Python está configurado corretamente.
-3. **Como instalo o Aspose.Slides se o pip falhar?**
-   - Verifique sua conexão com a internet, certifique-se de ter permissões suficientes ou tente usar um ambiente virtual.
-4. **Existem limitações na versão de teste gratuita do Aspose.Slides?**
-   - O teste gratuito pode restringir o uso a recursos específicos; considere comprar uma licença para acesso total.
-5. **Como posso contribuir com a comunidade se desenvolver novos casos de uso?**
-   - Compartilhe suas experiências e trechos de código em fóruns como [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11).
+**Posso acessar propriedades de documentos de arquivos protegidos por senha?**  
+Sim, mas você precisará definir o `password` parâmetro em `LoadOptions`.
+
+**E se o Aspose.Slides não estiver carregando minha apresentação?**  
+Certifique-se de que o caminho do arquivo esteja correto e verifique se o seu ambiente Python está configurado corretamente.
+
+**Como instalo o Aspose.Slides se o pip falhar?**  
+Verifique sua conexão com a internet, certifique-se de ter permissões suficientes ou tente usar um ambiente virtual.
+
+**Existem limitações na versão de teste gratuita do Aspose.Slides?**  
+O teste gratuito pode restringir o uso a recursos específicos; considere comprar uma licença para acesso total.
+
+**Como posso contribuir com a comunidade se desenvolver novos casos de uso?**  
+Compartilhe suas experiências e trechos de código em fóruns como [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11).
 
 ## Recursos
 

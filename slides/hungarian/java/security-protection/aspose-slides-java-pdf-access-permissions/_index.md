@@ -140,16 +140,20 @@ A további felfedezéshez érdemes lehet kísérletezni különböző beállít�
 
 ## GYIK szekció
 
-1. **Hogyan állíthatok be több engedélyt egy PDF-hez?**
-   - Kombinálja az engedélyeket a bitenkénti VAGY operátorral, ahogy az a bemutatóban látható.
-2. **Meg tudom változtatni a jelszót a beállítás után?**
-   - Igen, újrakonfigurálható `PdfOptions` és mentse el újra egy új jelszóval.
-3. **Mi történik, ha nem törlöm a Presentation objektumot?**
-   - Ez memóriaszivárgást okozhat; mindig használj try-finally blokkot az erőforrások tisztításához.
-4. **Az Aspose.Slides kompatibilis az összes Java verzióval?**
-   - Java 8-as vagy újabb verzió használata ajánlott, de a kompatibilitást a hivatalos dokumentáció ellenőrzésével ellenőrizheti.
-5. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
+**Hogyan állíthatok be több engedélyt egy PDF-hez?**  
+Kombinálja az engedélyeket a bitenkénti VAGY operátorral, ahogy az a bemutatóban látható.
+
+**Meg tudom változtatni a jelszót a beállítás után?**  
+Igen, újrakonfigurálható `PdfOptions` és mentse el újra egy új jelszóval.
+
+**Mi történik, ha nem törlöm a Presentation objektumot?**  
+Ez memóriaszivárgást okozhat; mindig használj try-finally blokkot az erőforrások tisztításához.
+
+**Az Aspose.Slides kompatibilis az összes Java verzióval?**  
+Java 8-as vagy újabb verzió használata ajánlott, de a kompatibilitást a hivatalos dokumentáció ellenőrzésével ellenőrizheti.
+
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

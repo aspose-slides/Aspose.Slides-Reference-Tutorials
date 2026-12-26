@@ -157,20 +157,20 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - 개발자가 .NET 애플리케이션에서 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고, 편집하고, 변환할 수 있는 라이브러리입니다.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+개발자가 .NET 애플리케이션에서 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고, 편집하고, 변환할 수 있는 라이브러리입니다.
 
-2. **.NET용 Aspose.Slides를 어떻게 설치하나요?**
-   - 위에 설명한 대로 NuGet 패키지 관리자나 CLI 명령을 사용하여 설치할 수 있습니다.
+**.NET용 Aspose.Slides를 어떻게 설치하나요?**  
+위에 설명한 대로 NuGet 패키지 관리자나 CLI 명령을 사용하여 설치할 수 있습니다.
 
-3. **라이선스 없이 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 모든 기능을 사용하려면 임시 또는 영구 라이선스를 사용하는 것이 좋습니다.
+**라이선스 없이 Aspose.Slides를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 모든 기능을 사용하려면 임시 또는 영구 라이선스를 사용하는 것이 좋습니다.
 
-4. **Aspose.Slides 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 확인하세요 [공식 문서](https://reference.aspose.com/slides/net/) 다양한 사용 사례와 코드 샘플을 위한 포럼도 있습니다.
+**Aspose.Slides 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+확인하세요 [공식 문서](https://reference.aspose.com/slides/net/) 다양한 사용 사례와 코드 샘플을 위한 포럼도 있습니다.
 
-5. **문제가 발생하면 어떤 종류의 지원을 받을 수 있나요?**
-   - 당신은 도움을 구할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
+**문제가 발생하면 어떤 종류의 지원을 받을 수 있나요?**  
+당신은 도움을 구할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
 
 ## 자원
 

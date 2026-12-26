@@ -140,20 +140,20 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat a követ
 
 ## GYIK szekció
 
-1. **Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**
-   - Telepítse a NuGet segítségével, és kövesse a fenti telepítési útmutatót.
+**Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**  
+Telepítse a NuGet segítségével, és kövesse a fenti telepítési útmutatót.
 
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes hozzáférésű licenc beszerzését.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes hozzáférésű licenc beszerzését.
 
-3. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Támogatja a PPT, PPTX és más népszerű prezentációs formátumokat.
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Támogatja a PPT, PPTX és más népszerű prezentációs formátumokat.
 
-4. **Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**
-   - Használjon aszinkron műveleteket, és kezelje gondosan az erőforrásokat az optimális teljesítmény biztosítása érdekében.
+**Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**  
+Használjon aszinkron műveleteket, és kezelje gondosan az erőforrásokat az optimális teljesítmény biztosítása érdekében.
 
-5. **Támogatják a közös szerkesztési funkciókat?**
-   - Az Aspose.Slides elsősorban a diák manipulálására összpontosít; azonban jól integrálható az együttműködésen alapuló munkafolyamatokat támogató rendszerekkel.
+**Támogatják a közös szerkesztési funkciókat?**  
+Az Aspose.Slides elsősorban a diák manipulálására összpontosít; azonban jól integrálható az együttműködésen alapuló munkafolyamatokat támogató rendszerekkel.
 
 ## Erőforrás
 

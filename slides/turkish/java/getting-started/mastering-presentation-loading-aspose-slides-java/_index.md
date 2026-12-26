@@ -141,20 +141,20 @@ Kendiniz denemeye hazır mısınız? Bu adımları uygulamaya başlayın ve Aspo
 
 ## SSS Bölümü
 
-1. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlemeyi kullanın ve kaynaklarınızı derhal imha ettiğinizden emin olun.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlemeyi kullanın ve kaynaklarınızı derhal imha ettiğinizden emin olun.
 
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ancak deneme modunda olacak ve kısıtlamalar olacak.
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak deneme modunda olacak ve kısıtlamalar olacak.
 
-3. **PPTX dosyaları yüklenirken karşılaşılan yaygın hatalar nelerdir?**
-   - Dosya yollarının doğru olduğundan ve sunum formatının Aspose.Slides tarafından desteklendiğinden emin olun.
+**PPTX dosyaları yüklenirken karşılaşılan yaygın hatalar nelerdir?**  
+Dosya yollarının doğru olduğundan ve sunum formatının Aspose.Slides tarafından desteklendiğinden emin olun.
 
-4. **Aspose.Slides'ın daha yeni bir sürümüne nasıl güncelleyebilirim?**
-   - Maven veya Gradle'daki bağımlılık yapılandırmanızı istediğiniz sürüm numarasına değiştirin.
+**Aspose.Slides'ın daha yeni bir sürümüne nasıl güncelleyebilirim?**  
+Maven veya Gradle'daki bağımlılık yapılandırmanızı istediğiniz sürüm numarasına değiştirin.
 
-5. **Uygulamam bellek sorunları nedeniyle çökerse ne olur?**
-   - Nesneleri elden çıkarma ve Java yığın ayarlarını iyileştirme gibi uygun kaynak yönetimi uygulamalarını uygulayın.
+**Uygulamam bellek sorunları nedeniyle çökerse ne olur?**  
+Nesneleri elden çıkarma ve Java yığın ayarlarını iyileştirme gibi uygun kaynak yönetimi uygulamalarını uygulayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Java için Aspose.Slides](https://reference.aspose.com/slides/java/)

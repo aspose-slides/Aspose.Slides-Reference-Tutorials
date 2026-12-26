@@ -167,17 +167,17 @@ Pronto para experimentar esta solução? Mergulhe no código e comece a criar ap
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono erros de caminho de arquivo ao copiar pastas de trabalho?**
-   - Certifique-se de que os caminhos estejam especificados corretamente, use caminhos absolutos para maior clareza, se necessário, e verifique as permissões do diretório.
+**Como soluciono erros de caminho de arquivo ao copiar pastas de trabalho?**  
+Certifique-se de que os caminhos estejam especificados corretamente, use caminhos absolutos para maior clareza, se necessário, e verifique as permissões do diretório.
 
-2. **O Aspose.Slides pode manipular grandes conjuntos de dados em gráficos?**
-   - Sim, mas o desempenho pode variar dependendo dos recursos do sistema. Considere otimizar os conjuntos de dados antes da integração.
+**O Aspose.Slides pode manipular grandes conjuntos de dados em gráficos?**  
+Sim, mas o desempenho pode variar dependendo dos recursos do sistema. Considere otimizar os conjuntos de dados antes da integração.
 
-3. **É possível atualizar gráficos dinamicamente durante uma apresentação?**
-   - Gráficos vinculados a pastas de trabalho externas podem ser atualizados atualizando o arquivo de origem do Excel e reabrindo o PowerPoint.
+**É possível atualizar gráficos dinamicamente durante uma apresentação?**  
+Gráficos vinculados a pastas de trabalho externas podem ser atualizados atualizando o arquivo de origem do Excel e reabrindo o PowerPoint.
 
-4. **Quais são os problemas comuns ao configurar o Aspose.Slides para Python?**
-   - Problemas comuns incluem erros de instalação, confusão na configuração de licenciamento e problemas de compatibilidade de versão com o Python.
+**Quais são os problemas comuns ao configurar o Aspose.Slides para Python?**  
+Problemas comuns incluem erros de instalação, confusão na configuração de licenciamento e problemas de compatibilidade de versão com o Python.
 
-5. **Como obtenho uma licença temporária para acesso a todos os recursos?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um, fornecendo tempo adicional para avaliar os recursos do produto.
+**Como obtenho uma licença temporária para acesso a todos os recursos?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um, fornecendo tempo adicional para avaliar os recursos do produto.

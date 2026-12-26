@@ -142,16 +142,20 @@ Redo att börja implementera dessa tekniker? Hoppa in i [dokumentation](https://
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för .NET?**
-   - Ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda Aspose.Slides utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en gratis provperiod eller en tillfällig licens för full funktionalitet.
-3. **Hur installerar jag Aspose.Slides i mitt .NET-projekt?**
-   - Använd någon av installationsmetoderna som beskrivs ovan för att lägga till den i ditt projekt via NuGet.
-4. **Vad är inbäddade typsnitt, och varför ska de användas?**
-   - Inbäddade teckensnitt säkerställer att presentationer visas korrekt på olika enheter genom att inkludera teckensnittsdata i själva filen.
-5. **Var kan jag hitta fler resurser om Aspose.Slides för .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) eller [Nedladdningssida](https://releases.aspose.com/slides/net/) för ytterligare information och stöd.
+**Vad är Aspose.Slides för .NET?**  
+Ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en gratis provperiod eller en tillfällig licens för full funktionalitet.
+
+**Hur installerar jag Aspose.Slides i mitt .NET-projekt?**  
+Använd någon av installationsmetoderna som beskrivs ovan för att lägga till den i ditt projekt via NuGet.
+
+**Vad är inbäddade typsnitt, och varför ska de användas?**  
+Inbäddade teckensnitt säkerställer att presentationer visas korrekt på olika enheter genom att inkludera teckensnittsdata i själva filen.
+
+**Var kan jag hitta fler resurser om Aspose.Slides för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) eller [Nedladdningssida](https://releases.aspose.com/slides/net/) för ytterligare information och stöd.
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides .NET-referens](https://reference.aspose.com/slides/net/)

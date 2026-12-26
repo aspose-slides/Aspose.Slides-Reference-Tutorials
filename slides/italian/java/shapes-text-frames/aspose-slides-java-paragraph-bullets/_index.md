@@ -156,16 +156,21 @@ Implementare i punti elenco paragrafo con Aspose.Slides in Java è un processo s
 Pronti a portare le vostre presentazioni a un livello superiore? Provate a implementare queste funzionalità oggi stesso e scoprite la differenza!
 
 ## Sezione FAQ
-1. **Come posso personalizzare ulteriormente i simboli dei punti elenco in Aspose.Slides?**
-   - È possibile modificare i caratteri, i colori e le dimensioni dei punti elenco utilizzando i metodi disponibili nella classe ParagraphFormat.
-2. **Posso usare elenchi puntati numerati per i sottoelenchi?**
-   - Sì, puoi creare elenchi numerati nidificati aggiungendo paragrafi aggiuntivi con stili o livelli di rientro diversi.
-3. **Cosa succede se le prestazioni della mia presentazione peggiorano nel tempo?**
-   - Per prestazioni ottimali, elimina regolarmente gli oggetti Presentation e mantieni aggiornata la libreria Aspose.Slides.
-4. **Ci sono limitazioni al numero di diapositive che posso creare?**
-   - Anche se Aspose.Slides supporta un gran numero di diapositive, quando si lavora con presentazioni di grandi dimensioni è sempre opportuno tenere in considerazione i limiti di memoria del sistema.
-5. **Come posso gestire i problemi di licenza?**
-   - Per l'accesso temporaneo durante la valutazione, richiedi una licenza temporanea dal sito web di Aspose. Sono disponibili opzioni di acquisto per l'utilizzo a lungo termine.
+
+**Come posso personalizzare ulteriormente i simboli dei punti elenco in Aspose.Slides?**  
+È possibile modificare i caratteri, i colori e le dimensioni dei punti elenco utilizzando i metodi disponibili nella classe ParagraphFormat.
+
+**Posso usare elenchi puntati numerati per i sottoelenchi?**  
+Sì, puoi creare elenchi numerati nidificati aggiungendo paragrafi aggiuntivi con stili o livelli di rientro diversi.
+
+**Cosa succede se le prestazioni della mia presentazione peggiorano nel tempo?**  
+Per prestazioni ottimali, elimina regolarmente gli oggetti Presentation e mantieni aggiornata la libreria Aspose.Slides.
+
+**Ci sono limitazioni al numero di diapositive che posso creare?**  
+Anche se Aspose.Slides supporta un gran numero di diapositive, quando si lavora con presentazioni di grandi dimensioni è sempre opportuno tenere in considerazione i limiti di memoria del sistema.
+
+**Come posso gestire i problemi di licenza?**  
+Per l'accesso temporaneo durante la valutazione, richiedi una licenza temporanea dal sito web di Aspose. Sono disponibili opzioni di acquisto per l'utilizzo a lungo termine.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -132,16 +132,20 @@ Pronti a fare il passo successivo? Implementate queste tecniche nei vostri proge
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides su Linux?**
-   - Utilizzare la CLI .NET con `dotnet add package Aspose.Slides` o il tuo gestore di pacchetti preferito.
-2. **Posso gestire i font nei PDF utilizzando Aspose.Slides?**
-   - Sì, Aspose offre anche una libreria dedicata per la gestione dei font PDF.
-3. **Cosa succede se un font non è elencato nell'array dei font recuperati?**
-   - Assicuratevi che tutte le diapositive siano caricate e verificate la presenza di immagini o grafici incorporati che potrebbero utilizzare font diversi.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Elaborare una diapositiva alla volta e smaltire gli oggetti non appena non sono più necessari.
-5. **Esiste un modo per automatizzare gli aggiornamenti dei font su più file?**
-   - Utilizza script di elaborazione batch per applicare le modifiche in modo coerente nell'intera libreria di presentazioni.
+**Come faccio a installare Aspose.Slides su Linux?**  
+Utilizzare la CLI .NET con `dotnet add package Aspose.Slides` o il tuo gestore di pacchetti preferito.
+
+**Posso gestire i font nei PDF utilizzando Aspose.Slides?**  
+Sì, Aspose offre anche una libreria dedicata per la gestione dei font PDF.
+
+**Cosa succede se un font non è elencato nell'array dei font recuperati?**  
+Assicuratevi che tutte le diapositive siano caricate e verificate la presenza di immagini o grafici incorporati che potrebbero utilizzare font diversi.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Elaborare una diapositiva alla volta e smaltire gli oggetti non appena non sono più necessari.
+
+**Esiste un modo per automatizzare gli aggiornamenti dei font su più file?**  
+Utilizza script di elaborazione batch per applicare le modifiche in modo coerente nell'intera libreria di presentazioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

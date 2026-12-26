@@ -139,20 +139,20 @@ Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto e 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Una potente libreria per la gestione programmatica delle presentazioni PowerPoint.
+**Che cos'è Aspose.Slides per .NET?**  
+Una potente libreria per la gestione programmatica delle presentazioni PowerPoint.
 
-2. **Come faccio a installare Aspose.Slides per .NET?**
-   - Seguire le istruzioni di installazione fornite sopra tramite .NET CLI, Package Manager Console o NuGet UI.
+**Come faccio a installare Aspose.Slides per .NET?**  
+Seguire le istruzioni di installazione fornite sopra tramite .NET CLI, Package Manager Console o NuGet UI.
 
-3. **Posso usare questo codice con qualsiasi versione di .NET?**
-   - Sì, ma assicurati che sia compatibile con il framework di destinazione del tuo progetto.
+**Posso usare questo codice con qualsiasi versione di .NET?**  
+Sì, ma assicurati che sia compatibile con il framework di destinazione del tuo progetto.
 
-4. **Cosa succede se la mia tabella non è nella prima forma della diapositiva?**
-   - Regola l'indice in `pres.Slides[0].Shapes` per indicare la forma corretta.
+**Cosa succede se la mia tabella non è nella prima forma della diapositiva?**  
+Regola l'indice in `pres.Slides[0].Shapes` per indicare la forma corretta.
 
-5. **Come faccio a gestire le tabelle distribuite su più diapositive?**
-   - Esegui un ciclo su ogni diapositiva e applica la stessa logica per identificare le celle unite.
+**Come faccio a gestire le tabelle distribuite su più diapositive?**  
+Esegui un ciclo su ogni diapositiva e applica la stessa logica per identificare le celle unite.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

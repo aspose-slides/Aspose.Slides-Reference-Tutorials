@@ -129,16 +129,21 @@ Du har nu lärt dig hur du tar bort bildanteckningar från den första bilden me
 Nästa steg inkluderar att utforska andra funktioner i Aspose.Slides, som att lägga till animationer eller anpassa bildlayouter programmatiskt. Försök att implementera den här lösningen i ditt nästa projekt för att effektivisera ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad händer om jag får felmeddelandet "filen hittades inte"?**
-   - Se till att filsökvägen är korrekt och tillgänglig.
-2. **Hur hanterar jag bilder utan anteckningar?**
-   - Kontrollera om `getNotesSlideManager()` returnerar null före anrop `removeNotesSlide()`.
-3. **Kan den här metoden användas för alla typer av diabilder?**
-   - Ja, så länge som bilden har en anteckningsbild kopplad till sig.
-4. **Vilka versioner av Java är kompatibla?**
-   - JDK 16 rekommenderas av Aspose, men kontrollera deras dokumentation för andra versioner som stöds.
-5. **Hur kan jag utöka den här funktionen till flera bilder?**
-   - Loopa igenom alla bilder med hjälp av `presentation.getSlides()` och tillämpa samma logik.
+
+**Vad händer om jag får felmeddelandet "filen hittades inte"?**  
+Se till att filsökvägen är korrekt och tillgänglig.
+
+**Hur hanterar jag bilder utan anteckningar?**  
+Kontrollera om `getNotesSlideManager()` returnerar null före anrop `removeNotesSlide()`.
+
+**Kan den här metoden användas för alla typer av diabilder?**  
+Ja, så länge som bilden har en anteckningsbild kopplad till sig.
+
+**Vilka versioner av Java är kompatibla?**  
+JDK 16 rekommenderas av Aspose, men kontrollera deras dokumentation för andra versioner som stöds.
+
+**Hur kan jag utöka den här funktionen till flera bilder?**  
+Loopa igenom alla bilder med hjälp av `presentation.getSlides()` och tillämpa samma logik.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

@@ -125,16 +125,20 @@ Aspose.Slides 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **如何添加更多幻灯片？**
-   - 使用 `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` 添加新幻灯片。
-2. **我可以改变形状类型吗？**
-   - 是的，更换 `ShapeType.ELLIPSE` 与其他类型一样 `RECTANGLE`。
-3. **如果我的演示文稿文件无法保存怎么办？**
-   - 确保您的输出目录路径正确且具有写入权限。
-4. **如何进一步自定义填充颜色？**
-   - 探索 `drawing.Color.FromArgb()` 创建自定义颜色。
-5. **Aspose.Slides 的所有功能都是免费的吗？**
-   - 试用版提供的功能有限；购买许可证可解锁全部功能。
+**如何添加更多幻灯片？**  
+使用 `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` 添加新幻灯片。
+
+**我可以改变形状类型吗？**  
+是的，更换 `ShapeType.ELLIPSE` 与其他类型一样 `RECTANGLE`。
+
+**如果我的演示文稿文件无法保存怎么办？**  
+确保您的输出目录路径正确且具有写入权限。
+
+**如何进一步自定义填充颜色？**  
+探索 `drawing.Color.FromArgb()` 创建自定义颜色。
+
+**Aspose.Slides 的所有功能都是免费的吗？**  
+试用版提供的功能有限；购买许可证可解锁全部功能。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

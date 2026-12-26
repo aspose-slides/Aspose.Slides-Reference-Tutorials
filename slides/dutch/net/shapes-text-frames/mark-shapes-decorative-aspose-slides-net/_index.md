@@ -129,16 +129,20 @@ Waarom probeert u deze oplossing niet eens te implementeren in uw volgende prese
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het markeren van een vorm als decoratief?**
-   - Het zorgt ervoor dat visuele elementen geen problemen opleveren voor schermlezers, waardoor de toegankelijkheid wordt verbeterd.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen om de mogelijkheden ervan te ontdekken.
-3. **Hoe zorg ik ervoor dat mijn presentatie toegankelijk is?**
-   - Markeer niet-essentiële vormen als decoratief en test uw presentaties met behulp van toegankelijkheidshulpmiddelen.
-4. **Wat als het uitvoerpad niet bestaat?**
-   - Zorg ervoor dat de map die is opgegeven in `outFilePath` bestaat of maak deze aan voordat u deze opslaat.
-5. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheertechnieken kunt u effectief met grote bestanden werken.
+**Wat is het doel van het markeren van een vorm als decoratief?**  
+Het zorgt ervoor dat visuele elementen geen problemen opleveren voor schermlezers, waardoor de toegankelijkheid wordt verbeterd.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen om de mogelijkheden ervan te ontdekken.
+
+**Hoe zorg ik ervoor dat mijn presentatie toegankelijk is?**  
+Markeer niet-essentiële vormen als decoratief en test uw presentaties met behulp van toegankelijkheidshulpmiddelen.
+
+**Wat als het uitvoerpad niet bestaat?**  
+Zorg ervoor dat de map die is opgegeven in `outFilePath` bestaat of maak deze aan voordat u deze opslaat.
+
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheertechnieken kunt u effectief met grote bestanden werken.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

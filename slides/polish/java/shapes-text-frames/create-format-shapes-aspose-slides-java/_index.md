@@ -199,10 +199,11 @@ Dzięki temu samouczkowi nauczyłeś się, jak skonfigurować Aspose.Slides dla 
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Slides w Javie?**
-   - Zautomatyzuj tworzenie, edycję i zarządzanie prezentacjami w aplikacjach Java.
-2. **Czy mogę tworzyć złożone układy slajdów za pomocą Aspose.Slides?**
-   - Tak, możesz tworzyć skomplikowane projekty slajdów, łącząc różne kształty,
+**Jakie jest główne zastosowanie Aspose.Slides w Javie?**  
+Zautomatyzuj tworzenie, edycję i zarządzanie prezentacjami w aplikacjach Java.
+
+**Czy mogę tworzyć złożone układy slajdów za pomocą Aspose.Slides?**  
+Tak, możesz tworzyć skomplikowane projekty slajdów, łącząc różne kształty,
 
 ## Rekomendacje słów kluczowych
 - „Aspose.Slides dla Java”

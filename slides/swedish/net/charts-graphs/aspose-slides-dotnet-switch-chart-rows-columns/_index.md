@@ -160,16 +160,20 @@ Att växla rader och kolumner i diagram med Aspose.Slides för .NET är ett kraf
 
 ## FAQ-sektion
 
-1. **Hur växlar jag mellan rader och kolumner i alla diagram i en presentation?**
-   - Gå igenom varje bild, identifiera diagram och tillämpa dem `SwitchRowColumn()` metod.
-2. **Kan den här funktionen hantera stora datamängder?**
-   - Ja, men optimera prestandan genom att hantera minnet effektivt som diskuterats.
-3. **Vad händer om diagrammets data är tomt?**
-   - Metoden kommer att köras utan fel; den påverkar dock inte visualiseringen förrän data har fyllts i.
-4. **Är detta kompatibelt med andra .NET-ramverk?**
-   - Aspose.Slides för .NET stöder flera .NET-versioner; kontrollera kompatibilitetsinformationen i dokumentationen.
-5. **Hur kan jag återgå till den ursprungliga rad-kolumnorienteringen?**
-   - Applicera igen `SwitchRowColumn()` metoden igen på samma diagramdata.
+**Hur växlar jag mellan rader och kolumner i alla diagram i en presentation?**  
+Gå igenom varje bild, identifiera diagram och tillämpa dem `SwitchRowColumn()` metod.
+
+**Kan den här funktionen hantera stora datamängder?**  
+Ja, men optimera prestandan genom att hantera minnet effektivt som diskuterats.
+
+**Vad händer om diagrammets data är tomt?**  
+Metoden kommer att köras utan fel; den påverkar dock inte visualiseringen förrän data har fyllts i.
+
+**Är detta kompatibelt med andra .NET-ramverk?**  
+Aspose.Slides för .NET stöder flera .NET-versioner; kontrollera kompatibilitetsinformationen i dokumentationen.
+
+**Hur kan jag återgå till den ursprungliga rad-kolumnorienteringen?**  
+Applicera igen `SwitchRowColumn()` metoden igen på samma diagramdata.
 
 ## Resurser
 

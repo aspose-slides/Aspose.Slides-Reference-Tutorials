@@ -131,16 +131,21 @@ You've now learned how to convert PowerPoint presentations into password-protect
 - Explore the [Aspose Documentation](https://reference.aspose.com/slides/net/) for more advanced functionalities.
 
 ## FAQ Section
-1. **Can I use a temporary license to test this feature?**
-   - Yes, acquire a temporary license from Aspose's website to explore features without limitations.
-2. **Is it possible to set different passwords for different parts of the PDF?**
-   - Currently, Aspose.Slides allows setting one password for the entire document.
-3. **What file formats are supported by Aspose.Slides?**
-   - Supports various formats including PPTX and ODP.
-4. **How do I handle large presentations efficiently with this library?**
-   - Utilize memory management practices and dispose objects promptly to manage resources effectively.
-5. **Can this feature be integrated into web applications?**
-   - Yes, Aspose.Slides can be used in ASP.NET applications for server-side processing of presentation files.
+
+**Can I use a temporary license to test this feature?**  
+Yes, acquire a temporary license from Aspose's website to explore features without limitations.
+
+**Is it possible to set different passwords for different parts of the PDF?**  
+Currently, Aspose.Slides allows setting one password for the entire document.
+
+**What file formats are supported by Aspose.Slides?**  
+Supports various formats including PPTX and ODP.
+
+**How do I handle large presentations efficiently with this library?**  
+Utilize memory management practices and dispose objects promptly to manage resources effectively.
+
+**Can this feature be integrated into web applications?**  
+Yes, Aspose.Slides can be used in ASP.NET applications for server-side processing of presentation files.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/slides/net/)

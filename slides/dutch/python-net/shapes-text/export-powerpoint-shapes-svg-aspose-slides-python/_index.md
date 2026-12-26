@@ -137,20 +137,20 @@ Je hebt met succes geleerd hoe je PowerPoint-vormen exporteert naar SVG met Aspo
 
 ## FAQ-sectie
 
-1. **Wat is SVG?**
-   - SVG staat voor Scalable Vector Graphics, een webvriendelijk formaat waarmee afbeeldingen kunnen worden geschaald zonder dat de kwaliteit verloren gaat.
+**Wat is SVG?**  
+SVG staat voor Scalable Vector Graphics, een webvriendelijk formaat waarmee afbeeldingen kunnen worden geschaald zonder dat de kwaliteit verloren gaat.
 
-2. **Kan ik meerdere vormen tegelijk exporteren?**
-   - Hoewel deze tutorial zich richt op het exporteren van één enkele vorm, kunt u door alle vormen heen itereren en het proces herhalen.
+**Kan ik meerdere vormen tegelijk exporteren?**  
+Hoewel deze tutorial zich richt op het exporteren van één enkele vorm, kunt u door alle vormen heen itereren en het proces herhalen.
 
-3. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een proefversie beschikbaar om te evalueren, met de mogelijkheid om een licentie voor uitgebreide functies aan te schaffen.
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een proefversie beschikbaar om te evalueren, met de mogelijkheid om een licentie voor uitgebreide functies aan te schaffen.
 
-4. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om dia's in batches te verwerken of gebruik te maken van efficiënte geheugenbeheerpraktijken in uw code.
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om dia's in batches te verwerken of gebruik te maken van efficiënte geheugenbeheerpraktijken in uw code.
 
-5. **Kan ik Aspose.Slides op Linux gebruiken?**
-   - Ja, Aspose.Slides is compatibel met Python-omgevingen die op Linux draaien.
+**Kan ik Aspose.Slides op Linux gebruiken?**  
+Ja, Aspose.Slides is compatibel met Python-omgevingen die op Linux draaien.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

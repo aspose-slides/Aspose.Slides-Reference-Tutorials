@@ -134,16 +134,21 @@ Ya domina la importación de archivos PDF con tablas a PowerPoint con Aspose.Sli
 **Próximos pasos**¡Experimente con diferentes archivos PDF y explore otras capacidades de Aspose.Slides para descubrir más formas de mejorar su productividad!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo importar datos que no sean de tabla desde un PDF?**
-   - Sí, `AddFromPdf` importa todo el contenido, pero la detección de tablas se enfoca específicamente en las tablas para la conversión.
-2. **¿Qué formatos de archivos admite Aspose.Slides además de PPTX y PDF?**
-   - Admite numerosos formatos, incluidos DOCX, XLSX y más. Consulta la [documentación](https://reference.aspose.com/slides/net/) Para más detalles.
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Si es posible, divídalo en documentos más pequeños u optimice el uso de recursos administrando la asignación de memoria.
-4. **¿Puede esta función integrarse con otros sistemas?**
-   - Sí, Aspose.Slides admite varias plataformas y puede integrarse con sus sistemas existentes a través de API.
-5. **¿Existe un límite en la cantidad de tablas que puedo importar?**
-   - No existe un límite explícito; sin embargo, el rendimiento puede variar según los recursos del sistema y la complejidad del archivo.
+
+**¿Puedo importar datos que no sean de tabla desde un PDF?**  
+Sí, `AddFromPdf` importa todo el contenido, pero la detección de tablas se enfoca específicamente en las tablas para la conversión.
+
+**¿Qué formatos de archivos admite Aspose.Slides además de PPTX y PDF?**  
+Admite numerosos formatos, incluidos DOCX, XLSX y más. Consulta la [documentación](https://reference.aspose.com/slides/net/) Para más detalles.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Si es posible, divídalo en documentos más pequeños u optimice el uso de recursos administrando la asignación de memoria.
+
+**¿Puede esta función integrarse con otros sistemas?**  
+Sí, Aspose.Slides admite varias plataformas y puede integrarse con sus sistemas existentes a través de API.
+
+**¿Existe un límite en la cantidad de tablas que puedo importar?**  
+No existe un límite explícito; sin embargo, el rendimiento puede variar según los recursos del sistema y la complejidad del archivo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -138,16 +138,21 @@ Agora você deve se sentir confortável extraindo imagens de gráficos e adicion
 Explore outros recursos, como transições de slides ou animações, para aprimorar ainda mais suas apresentações. Considere integrar essas funcionalidades a um aplicativo maior para geração automatizada de relatórios.
 
 ## Seção de perguntas frequentes
-1. **Posso extrair imagens de gráficos em qualquer slide?**
-   - Sim, desde que o gráfico seja acessível em código usando os índices apropriados.
-2. **Como escolher entre diferentes tipos de gráficos?**
-   - Selecione com base nas necessidades de representação de dados: gráficos de barras para comparações, gráficos de pizza para proporções.
-3. **Existe um limite para quantos gráficos podem ser adicionados?**
-   - Na prática, ele é limitado pelo tamanho do arquivo da sua apresentação e por considerações de desempenho.
-4. **Como soluciono problemas comuns com extração de gráficos?**
-   - Certifique-se de que o gráfico não esteja bloqueado ou protegido nas configurações do PowerPoint antes de tentar extraí-lo.
-5. **O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**
-   - Ele lida bem com a maioria dos cenários, mas para arquivos muito grandes, considere otimizar processando os slides individualmente.
+
+**Posso extrair imagens de gráficos em qualquer slide?**  
+Sim, desde que o gráfico seja acessível em código usando os índices apropriados.
+
+**Como escolher entre diferentes tipos de gráficos?**  
+Selecione com base nas necessidades de representação de dados: gráficos de barras para comparações, gráficos de pizza para proporções.
+
+**Existe um limite para quantos gráficos podem ser adicionados?**  
+Na prática, ele é limitado pelo tamanho do arquivo da sua apresentação e por considerações de desempenho.
+
+**Como soluciono problemas comuns com extração de gráficos?**  
+Certifique-se de que o gráfico não esteja bloqueado ou protegido nas configurações do PowerPoint antes de tentar extraí-lo.
+
+**O Aspose.Slides pode lidar com apresentações grandes de forma eficiente?**  
+Ele lida bem com a maioria dos cenários, mas para arquivos muito grandes, considere otimizar processando os slides individualmente.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

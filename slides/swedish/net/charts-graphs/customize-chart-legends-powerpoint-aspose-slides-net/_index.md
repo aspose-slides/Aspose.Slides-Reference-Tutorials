@@ -153,16 +153,21 @@ För att optimera prestandan när du arbetar med Aspose.Slides:
 Att anpassa diagramförklaringar med Aspose.Slides för .NET kan avsevärt förbättra din presentations visuella attraktionskraft och informationsvärde. Genom att följa den här guiden har du lärt dig hur du effektivt ställer in anpassade förklaringsalternativ och integrerar former i PowerPoint-presentationer. Fortsätt utforska funktionerna i Aspose.Slides för att ytterligare förbättra dina presentationer.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för .NET?**  
-   Använd NuGet eller pakethanterarkonsolen enligt beskrivningen i installationsavsnittet.
-2. **Kan jag anpassa andra diagramegenskaper med Aspose.Slides?**  
-   Ja, du kan ändra olika aspekter som färger, teckensnitt och datapunkter.
-3. **Vilka är några vanliga problem när man skapar förklaringar?**  
-   Se till att förklaringens dimensioner inte överskrider diagrammets gränser för att förhindra överlappning.
-4. **Finns det något sätt att lägga till andra former förutom rektanglar?**  
-   Absolut! Aspose.Slides stöder många olika formtyper som ellipser, linjer och mer.
-5. **Hur kan jag hantera stora presentationer effektivt?**  
-   Använd Asposes minneshanteringsfunktioner och håll bilderna koncisa där det är möjligt.
+
+**Hur installerar jag Aspose.Slides för .NET?**  
+Använd NuGet eller pakethanterarkonsolen enligt beskrivningen i installationsavsnittet.
+
+**Kan jag anpassa andra diagramegenskaper med Aspose.Slides?**  
+Ja, du kan ändra olika aspekter som färger, teckensnitt och datapunkter.
+
+**Vilka är några vanliga problem när man skapar förklaringar?**  
+Se till att förklaringens dimensioner inte överskrider diagrammets gränser för att förhindra överlappning.
+
+**Finns det något sätt att lägga till andra former förutom rektanglar?**  
+Absolut! Aspose.Slides stöder många olika formtyper som ellipser, linjer och mer.
+
+**Hur kan jag hantera stora presentationer effektivt?**  
+Använd Asposes minneshanteringsfunktioner och håll bilderna koncisa där det är möjligt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

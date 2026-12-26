@@ -163,11 +163,15 @@ W tym samouczku zbadaliśmy, w jaki sposób Aspose.Slides for Java umożliwia be
 Jako następny krok rozważ eksperymentowanie z różnymi typami obiektów osadzonych lub integrowanie tych technik w szerszych aplikacjach. Jeśli masz jakiekolwiek pytania, nie wahaj się skonsultować z forami społeczności Aspose lub sprawdź dodatkowe zasoby wymienione poniżej.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele obiektów OLE na jednym slajdzie?**
-   - Przejrzyj wszystkie kształty i przetwórz każdy z nich `OleObjectFrame` osobno.
-2. **Czy mogę modyfikować pliki inne niż pliki Excela w programie PowerPoint?**
-   - Tak, Aspose obsługuje różne typy plików. Upewnij się, że używasz metod obsługi właściwych dla konkretnego formatu.
-3. **Co zrobić, jeśli moja prezentacja nie otworzy się po modyfikacji?**
-   - Sprawdź, czy wszystkie strumienie są poprawnie zamknięte i dane są poprawnie zapisane w obiekcie OLE.
-4. **Czy istnieją ograniczenia co do rozmiaru plików, które mogę modyfikować tą metodą?**
-   - Chociaż nie ma ścisłych ograniczeń, upewnij się, że Twój system ma wystarczająco dużo pamięci do wykonywania dużych operacji na plikach.
+
+**Jak obsługiwać wiele obiektów OLE na jednym slajdzie?**  
+Przejrzyj wszystkie kształty i przetwórz każdy z nich `OleObjectFrame` osobno.
+
+**Czy mogę modyfikować pliki inne niż pliki Excela w programie PowerPoint?**  
+Tak, Aspose obsługuje różne typy plików. Upewnij się, że używasz metod obsługi właściwych dla konkretnego formatu.
+
+**Co zrobić, jeśli moja prezentacja nie otworzy się po modyfikacji?**  
+Sprawdź, czy wszystkie strumienie są poprawnie zamknięte i dane są poprawnie zapisane w obiekcie OLE.
+
+**Czy istnieją ograniczenia co do rozmiaru plików, które mogę modyfikować tą metodą?**  
+Chociaż nie ma ścisłych ograniczeń, upewnij się, że Twój system ma wystarczająco dużo pamięci do wykonywania dużych operacji na plikach.

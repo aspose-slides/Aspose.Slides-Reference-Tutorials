@@ -129,16 +129,21 @@ Dalam tutorial ini, kami telah menunjukkan cara mengakses dan mengambil efek ani
 Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Cobalah menerapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang hebat untuk memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Gunakan pip: `pip install aspose.slides`.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk mendapatkan lebih banyak fitur.
-4. **Apa itu efek animasi dalam presentasi?**
-   - Ini adalah perubahan dinamis yang membuat elemen slide bergerak atau muncul/hilang selama presentasi.
-5. **Bagaimana saya dapat mengelola presentasi besar secara efisien dengan Aspose.Slides?**
-   - Muat hanya slide dan bentuk yang diperlukan, dan manfaatkan teknik manajemen memori.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang hebat untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk mendapatkan lebih banyak fitur.
+
+**Apa itu efek animasi dalam presentasi?**  
+Ini adalah perubahan dinamis yang membuat elemen slide bergerak atau muncul/hilang selama presentasi.
+
+**Bagaimana saya dapat mengelola presentasi besar secara efisien dengan Aspose.Slides?**  
+Muat hanya slide dan bentuk yang diperlukan, dan manfaatkan teknik manajemen memori.
 
 ## Sumber daya
 Untuk informasi lebih lanjut dan untuk menjelajah lebih jauh:

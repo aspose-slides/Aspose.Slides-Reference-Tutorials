@@ -114,16 +114,21 @@ Vous savez maintenant comment supprimer une diapositive par son index dans une p
 Essayez d’implémenter cette solution dans votre prochain projet et voyez comment elle améliore votre flux de travail !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Java ?**
-   - Utilisez Maven, Gradle ou téléchargez directement depuis le [site de sortie](https://releases.aspose.com/slides/java/).
-2. **Qu'est-ce qu'une licence temporaire pour Aspose.Slides ?**
-   - Une licence temporaire permet une évaluation prolongée au-delà de l'essai gratuit.
-3. **Puis-je supprimer plusieurs diapositives à la fois ?**
-   - Oui, parcourez les indices et utilisez `removeAt()` pour chaque diapositive que vous souhaitez supprimer.
-4. **Que se passe-t-il si j'essaie de supprimer un index de diapositives inexistant ?**
-   - Une exception sera levée ; assurez-vous que votre index est valide avant la suppression.
-5. **Comment Aspose.Slides peut-il améliorer mes applications Java ?**
-   - Il offre des fonctionnalités robustes pour la gestion des présentations, permettant une intégration transparente dans les flux de travail de l'entreprise.
+
+**Comment installer Aspose.Slides pour Java ?**  
+Utilisez Maven, Gradle ou téléchargez directement depuis le [site de sortie](https://releases.aspose.com/slides/java/).
+
+**Qu'est-ce qu'une licence temporaire pour Aspose.Slides ?**  
+Une licence temporaire permet une évaluation prolongée au-delà de l'essai gratuit.
+
+**Puis-je supprimer plusieurs diapositives à la fois ?**  
+Oui, parcourez les indices et utilisez `removeAt()` pour chaque diapositive que vous souhaitez supprimer.
+
+**Que se passe-t-il si j'essaie de supprimer un index de diapositives inexistant ?**  
+Une exception sera levée ; assurez-vous que votre index est valide avant la suppression.
+
+**Comment Aspose.Slides peut-il améliorer mes applications Java ?**  
+Il offre des fonctionnalités robustes pour la gestion des présentations, permettant une intégration transparente dans les flux de travail de l'entreprise.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

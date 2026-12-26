@@ -91,16 +91,22 @@ Python için Aspose.Slides'ı kullanarak grafikleri hassas bir şekilde nasıl o
 - Aspose.Slides'ta bulunan ek biçimlendirme seçeneklerini keşfedin.
 Denemeye hazır mısınız? Bu teknikleri bir sonraki sunumunuzda uygulayın ve verilerinizin canlandığını görün!
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Şu komutu kullanın: `pip install aspose.slides`.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, sınırlamalarla. Genişletilmiş işlevsellik için geçici veya tam lisans edinmeyi düşünün.
-3. **Hangi grafik türleri destekleniyor?**
-   - Çizgi, çubuk, pasta ve daha fazlası dahil olmak üzere çeşitli türler.
-4. **Grafiklerimdeki sayıları nasıl biçimlendiririm?**
-   - Kullanın `number_format_of_values` hassasiyeti ayarlamak için öznitelik.
-5. **Aspose.Slides büyük sunumlar için uygun mudur?**
-   - Evet, kapsamlı verilerde bile verimlilik sağlamak için tasarlanmıştır.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Şu komutu kullanın: `pip install aspose.slides`.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, sınırlamalarla. Genişletilmiş işlevsellik için geçici veya tam lisans edinmeyi düşünün.
+
+**Hangi grafik türleri destekleniyor?**  
+Çizgi, çubuk, pasta ve daha fazlası dahil olmak üzere çeşitli türler.
+
+**Grafiklerimdeki sayıları nasıl biçimlendiririm?**  
+Kullanın `number_format_of_values` hassasiyeti ayarlamak için öznitelik.
+
+**Aspose.Slides büyük sunumlar için uygun mudur?**  
+Evet, kapsamlı verilerde bile verimlilik sağlamak için tasarlanmıştır.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)
 - [İndirmek](https://releases.aspose.com/slides/python-net/)

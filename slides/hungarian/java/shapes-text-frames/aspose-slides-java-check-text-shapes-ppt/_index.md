@@ -131,16 +131,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan automatizálhatod a PowerPoint fáj
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t a gépemre?**
-   Hozzáadhatod Maven vagy Gradle segítségével, vagy letöltheted a könyvtárat közvetlenül a kiadási oldalukról.
-2. **Mi a szövegdoboz a PowerPointban?**
-   szövegdoboz egy alakzat, amely szöveges tartalmat tartalmaz egy dián belül.
-3. **Használhatom ezt PPTX fájloktól eltérő prezentációkkal?**
-   Igen, az Aspose.Slides több prezentációs formátumot is támogat, beleértve a PPT-t és az ODP-t.
-4. **Hogyan kezeljem a kivételeket prezentációk betöltésekor?**
-   A try-catch blokkok segítségével hatékonyan kezelheti a nem található fájlokat vagy a formátummal kapcsolatos hibákat.
-5. **Milyen felhasználási esetei vannak ennek a funkciónak?**
-   A jelentéskészítés automatizálása, az adatok kinyerése diákból, a prezentációk validálása és a CRM integráció csak néhány példa.
+
+**Hogyan telepíthetem az Aspose.Slides-t a gépemre?**  
+Hozzáadhatod Maven vagy Gradle segítségével, vagy letöltheted a könyvtárat közvetlenül a kiadási oldalukról.
+
+**Mi a szövegdoboz a PowerPointban?**  
+szövegdoboz egy alakzat, amely szöveges tartalmat tartalmaz egy dián belül.
+
+**Használhatom ezt PPTX fájloktól eltérő prezentációkkal?**  
+Igen, az Aspose.Slides több prezentációs formátumot is támogat, beleértve a PPT-t és az ODP-t.
+
+**Hogyan kezeljem a kivételeket prezentációk betöltésekor?**  
+A try-catch blokkok segítségével hatékonyan kezelheti a nem található fájlokat vagy a formátummal kapcsolatos hibákat.
+
+**Milyen felhasználási esetei vannak ennek a funkciónak?**  
+A jelentéskészítés automatizálása, az adatok kinyerése diákból, a prezentációk validálása és a CRM integráció csak néhány példa.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

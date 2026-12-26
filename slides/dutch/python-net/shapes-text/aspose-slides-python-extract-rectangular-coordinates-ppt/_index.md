@@ -154,20 +154,20 @@ Probeer deze oplossing eens uit in uw volgende presentatieverwerkingstaak!
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik coördinaten uit meerdere alinea's halen?**
-   - Ja, doorlussen `text_frame.paragraphs` om toegang te krijgen tot ieders coördinaten.
+**Kan ik coördinaten uit meerdere alinea's halen?**  
+Ja, doorlussen `text_frame.paragraphs` om toegang te krijgen tot ieders coördinaten.
 
-2. **Wat als de vorm geen tekst bevat?**
-   - U kunt dergelijke gevallen afhandelen met uitzonderingsbeheer of voorwaardelijke controles.
+**Wat als de vorm geen tekst bevat?**  
+U kunt dergelijke gevallen afhandelen met uitzonderingsbeheer of voorwaardelijke controles.
 
-3. **Hoe kan ik grotere presentaties efficiënt verwerken?**
-   - Overweeg om de presentatieverwerking op te splitsen in kleinere taken of, waar mogelijk, bewerkingen te paralleliseren.
+**Hoe kan ik grotere presentaties efficiënt verwerken?**  
+Overweeg om de presentatieverwerking op te splitsen in kleinere taken of, waar mogelijk, bewerkingen te paralleliseren.
 
-4. **Is het mogelijk om de coördinaten te manipuleren nadat ze zijn opgehaald?**
-   - Ja, u kunt deze coördinaten programmatisch gebruiken voor verdere manipulatie en aanpassingen aan de lay-out.
+**Is het mogelijk om de coördinaten te manipuleren nadat ze zijn opgehaald?**  
+Ja, u kunt deze coördinaten programmatisch gebruiken voor verdere manipulatie en aanpassingen aan de lay-out.
 
-5. **Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Slides?**
-   - Veelvoorkomende problemen zijn onder meer fouten in het bestandspad, ontbrekende tekstkaders of onjuiste licentie-instellingen.
+**Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Slides?**  
+Veelvoorkomende problemen zijn onder meer fouten in het bestandspad, ontbrekende tekstkaders of onjuiste licentie-instellingen.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).

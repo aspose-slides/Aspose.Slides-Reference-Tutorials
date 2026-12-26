@@ -103,20 +103,21 @@ Ao converter apresentações do PowerPoint para o formato HTML5 usando o Aspose.
 Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Slides ou integrar essa funcionalidade em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-1. **O que é HTML5?**  
-   HTML5 é uma linguagem de marcação usada para estruturar e apresentar conteúdo na web, suportando elementos multimídia nativamente.
 
-2. **Posso personalizar animações durante a conversão?**  
-   Sim, configure as configurações de animação usando `html5_options` em Aspose.Slides.
+**O que é HTML5?**  
+HTML5 é uma linguagem de marcação usada para estruturar e apresentar conteúdo na web, suportando elementos multimídia nativamente.
 
-3. **É possível converter apresentações sem animações?**  
-   Com certeza, defina ambos `animate_shapes` e `animate_transitions` para `False`.
+**Posso personalizar animações durante a conversão?**  
+Sim, configure as configurações de animação usando `html5_options` em Aspose.Slides.
 
-4. **E se eu encontrar erros durante a conversão?**  
-   Verifique os caminhos do diretório e certifique-se de que o arquivo de entrada esteja acessível e formatado corretamente.
+**É possível converter apresentações sem animações?**  
+Com certeza, defina ambos `animate_shapes` e `animate_transitions` para `False`.
 
-5. **Como posso gerenciar grandes apresentações com eficiência?**  
-   Otimize o uso de memória convertendo em lotes menores ou ajustando as configurações de animação para melhor desempenho.
+**E se eu encontrar erros durante a conversão?**  
+Verifique os caminhos do diretório e certifique-se de que o arquivo de entrada esteja acessível e formatado corretamente.
+
+**Como posso gerenciar grandes apresentações com eficiência?**  
+Otimize o uso de memória convertendo em lotes menores ou ajustando as configurações de animação para melhor desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

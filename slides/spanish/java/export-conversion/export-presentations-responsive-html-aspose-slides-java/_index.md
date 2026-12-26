@@ -146,20 +146,20 @@ Para mejorar aún más su implementación, explore las opciones de personalizaci
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca que le permite manipular y convertir archivos de PowerPoint dentro de aplicaciones Java.
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca que le permite manipular y convertir archivos de PowerPoint dentro de aplicaciones Java.
 
-2. **¿Cómo puedo hacer que mi HTML exportado sea responsivo?**
-   - Mediante la configuración `setSvgResponsiveLayout(true)` En tu `HtmlOptions` objeto, garantizando que los elementos SVG se adapten a varios dispositivos.
+**¿Cómo puedo hacer que mi HTML exportado sea responsivo?**  
+Mediante la configuración `setSvgResponsiveLayout(true)` En tu `HtmlOptions` objeto, garantizando que los elementos SVG se adapten a varios dispositivos.
 
-3. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal para tener acceso a todas las funciones.
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal para tener acceso a todas las funciones.
 
-4. **¿Cuál es la mejor manera de administrar recursos en Java al utilizar Aspose.Slides?**
-   - Deseche siempre `Presentation` objetos después de su uso para liberar recursos del sistema.
+**¿Cuál es la mejor manera de administrar recursos en Java al utilizar Aspose.Slides?**  
+Deseche siempre `Presentation` objetos después de su uso para liberar recursos del sistema.
 
-5. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice los archivos multimedia, considere dividirlos en múltiples exportaciones HTML y aproveche prácticas eficientes de administración de memoria.
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice los archivos multimedia, considere dividirlos en múltiples exportaciones HTML y aproveche prácticas eficientes de administración de memoria.
 
 ## Recursos
 

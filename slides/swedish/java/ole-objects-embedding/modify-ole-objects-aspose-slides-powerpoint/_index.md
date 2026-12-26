@@ -163,11 +163,15 @@ I den här handledningen har vi utforskat hur Aspose.Slides för Java gör det m
 Som nästa steg kan du överväga att experimentera med olika typer av inbäddade objekt eller integrera dessa tekniker i bredare applikationer. Om du har några frågor, tveka inte att konsultera Aspose communityforum eller kolla in ytterligare resurser som listas nedan.
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera OLE-objekt i en bild?**
-   - Iterera genom alla former och bearbeta varje `OleObjectFrame` separat.
-2. **Kan jag ändra filer som inte är Excel-filer i PowerPoint?**
-   - Ja, Aspose stöder olika filtyper; se till att du använder rätt hanteringsmetoder för ditt specifika format.
-3. **Vad händer om min presentation inte öppnas efter ändringar?**
-   - Kontrollera att alla strömmar är korrekt stängda och att data skrivs korrekt till OLE-objektet.
-4. **Finns det begränsningar för storleken på filer jag kan ändra med den här metoden?**
-   - Även om det inte finns någon strikt gräns, se till att ditt system har tillräckligt med minne för stora filoperationer.
+
+**Hur hanterar jag flera OLE-objekt i en bild?**  
+Iterera genom alla former och bearbeta varje `OleObjectFrame` separat.
+
+**Kan jag ändra filer som inte är Excel-filer i PowerPoint?**  
+Ja, Aspose stöder olika filtyper; se till att du använder rätt hanteringsmetoder för ditt specifika format.
+
+**Vad händer om min presentation inte öppnas efter ändringar?**  
+Kontrollera att alla strömmar är korrekt stängda och att data skrivs korrekt till OLE-objektet.
+
+**Finns det begränsningar för storleken på filer jag kan ändra med den här metoden?**  
+Även om det inte finns någon strikt gräns, se till att ditt system har tillräckligt med minne för stora filoperationer.

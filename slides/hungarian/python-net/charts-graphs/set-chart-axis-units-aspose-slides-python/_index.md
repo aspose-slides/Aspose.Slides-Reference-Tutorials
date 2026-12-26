@@ -117,16 +117,21 @@ A diagram tengelyeinek megjelenítési egységeinek beállítása az Aspose.Slid
 Kísérletezzen különböző diagramtípusokkal és konfigurációkkal, hogy tovább fejlessze prezentációs készségeit. Fontolja meg ezen funkciók integrálását az automatizált jelentéskészítési munkafolyamatokba a nagyobb hatékonyság érdekében.
 
 ## GYIK szekció
-1. **Használhatok más mértékegységeket is a milliókon kívül?**
-   - Igen, az Aspose.Slides különféle megjelenítési egységeket támogat, például ezreket vagy milliárdokat.
-2. **Hogyan integrálhatom ezt a funkciót a meglévő projektekkel?**
-   - Importálja a `aspose.slides` modult, és kövesse a hasonló lépéseket diagramok programozott hozzáadásához a diákhoz.
-3. **Mi van, ha a telepítés sikertelen?**
-   - Győződj meg róla, hogy a Python és a pip megfelelően van telepítve, majd próbáld meg újra telepíteni az Aspose.Slides-t.
-4. **Alkalmazhatom ezt a funkciót egy prezentációban lévő meglévő diagramokra?**
-   - Igen, megnyithat egy meglévő bemutatót, és szükség szerint módosíthatja a diagramjait.
-5. **Vannak-e korlátozások a diák vagy diagramok számára vonatkozóan?**
-   - Nincsenek konkrét korlátok, de a teljesítmény nagyon nagyméretű prezentációk esetén változhat.
+
+**Használhatok más mértékegységeket is a milliókon kívül?**  
+Igen, az Aspose.Slides különféle megjelenítési egységeket támogat, például ezreket vagy milliárdokat.
+
+**Hogyan integrálhatom ezt a funkciót a meglévő projektekkel?**  
+Importálja a `aspose.slides` modult, és kövesse a hasonló lépéseket diagramok programozott hozzáadásához a diákhoz.
+
+**Mi van, ha a telepítés sikertelen?**  
+Győződj meg róla, hogy a Python és a pip megfelelően van telepítve, majd próbáld meg újra telepíteni az Aspose.Slides-t.
+
+**Alkalmazhatom ezt a funkciót egy prezentációban lévő meglévő diagramokra?**  
+Igen, megnyithat egy meglévő bemutatót, és szükség szerint módosíthatja a diagramjait.
+
+**Vannak-e korlátozások a diák vagy diagramok számára vonatkozóan?**  
+Nincsenek konkrét korlátok, de a teljesítmény nagyon nagyméretű prezentációk esetén változhat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

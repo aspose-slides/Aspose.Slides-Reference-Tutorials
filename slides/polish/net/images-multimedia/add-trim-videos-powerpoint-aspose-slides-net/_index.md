@@ -166,16 +166,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak bezproblemowo dodawać filmy do s
 Następne kroki: Poznaj więcej funkcji Aspose.Slides, takich jak przejścia slajdów i animacje, aby jeszcze bardziej wzbogacić swoje prezentacje!
 
 ## Sekcja FAQ
-1. **Czy mogę używać różnych formatów wideo w Aspose.Slides?**
-   Tak, Aspose.Slides obsługuje wiele formatów wideo, w tym MP4 i AVI.
-2. **Jak radzić sobie z licencjami dla dużych zespołów?**
-   Kup licencję zbiorczą od Aspose, aby objąć nią wielu użytkowników w swojej organizacji.
-3. **Co zrobić, jeśli plik prezentacji jest za duży?**
-   Zoptymalizuj pliki multimedialne przed ich osadzeniem i rozważ podzielenie prezentacji na mniejsze sekcje.
-4. **Czy mogę zautomatyzować ten proces dla wielu slajdów?**
-   Tak, można przechodzić przez zbiory slajdów, aby programowo stosować klatki wideo.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/net/) i fora społecznościowe, gdzie można uzyskać dodatkowe wsparcie.
+
+**Czy mogę używać różnych formatów wideo w Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje wiele formatów wideo, w tym MP4 i AVI.
+
+**Jak radzić sobie z licencjami dla dużych zespołów?**  
+Kup licencję zbiorczą od Aspose, aby objąć nią wielu użytkowników w swojej organizacji.
+
+**Co zrobić, jeśli plik prezentacji jest za duży?**  
+Zoptymalizuj pliki multimedialne przed ich osadzeniem i rozważ podzielenie prezentacji na mniejsze sekcje.
+
+**Czy mogę zautomatyzować ten proces dla wielu slajdów?**  
+Tak, można przechodzić przez zbiory slajdów, aby programowo stosować klatki wideo.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/slides/net/) i fora społecznościowe, gdzie można uzyskać dodatkowe wsparcie.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Slides .NET](https://reference.aspose.com/slides/net/)

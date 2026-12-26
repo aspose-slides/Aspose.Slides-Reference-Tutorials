@@ -129,16 +129,21 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mendalam
 Jangan ragu untuk bereksperimen dengan kode yang disediakan dan mengintegrasikannya ke dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang memungkinkan manipulasi berkas PowerPoint dalam lingkungan Python.
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
-   - Minta satu melalui [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis.
-4. **Apa saja masalah umum saat mengakses properti presentasi?**
-   - Kesalahan jalur berkas dan masalah instalasi pustaka.
-5. **Bagaimana cara mengintegrasikan Aspose.Slides ke dalam proyek Python saya yang sudah ada?**
-   - Instal melalui pip dan ikuti langkah-langkah pengaturan yang diuraikan dalam panduan ini.
+
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang memungkinkan manipulasi berkas PowerPoint dalam lingkungan Python.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
+Minta satu melalui [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis.
+
+**Apa saja masalah umum saat mengakses properti presentasi?**  
+Kesalahan jalur berkas dan masalah instalasi pustaka.
+
+**Bagaimana cara mengintegrasikan Aspose.Slides ke dalam proyek Python saya yang sudah ada?**  
+Instal melalui pip dan ikuti langkah-langkah pengaturan yang diuraikan dalam panduan ini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

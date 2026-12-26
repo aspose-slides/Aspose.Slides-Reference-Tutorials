@@ -167,17 +167,17 @@ Möchten Sie diese Lösung selbst ausprobieren? Tauchen Sie ein in den Code und 
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Dateipfadfehler beim Kopieren von Arbeitsmappen?**
-   - Stellen Sie sicher, dass die Pfade richtig angegeben sind, verwenden Sie zur Verdeutlichung bei Bedarf absolute Pfade und überprüfen Sie die Verzeichnisberechtigungen.
+**Wie behebe ich Dateipfadfehler beim Kopieren von Arbeitsmappen?**  
+Stellen Sie sicher, dass die Pfade richtig angegeben sind, verwenden Sie zur Verdeutlichung bei Bedarf absolute Pfade und überprüfen Sie die Verzeichnisberechtigungen.
 
-2. **Kann Aspose.Slides große Datensätze in Diagrammen verarbeiten?**
-   - Ja, die Leistung kann jedoch je nach Systemressourcen variieren. Erwägen Sie vor der Integration eine Optimierung der Datensätze.
+**Kann Aspose.Slides große Datensätze in Diagrammen verarbeiten?**  
+Ja, die Leistung kann jedoch je nach Systemressourcen variieren. Erwägen Sie vor der Integration eine Optimierung der Datensätze.
 
-3. **Ist es möglich, Diagramme während einer Präsentation dynamisch zu aktualisieren?**
-   - Mit externen Arbeitsmappen verknüpfte Diagramme können aktualisiert werden, indem die Excel-Quelldatei aktualisiert und PowerPoint erneut geöffnet wird.
+**Ist es möglich, Diagramme während einer Präsentation dynamisch zu aktualisieren?**  
+Mit externen Arbeitsmappen verknüpfte Diagramme können aktualisiert werden, indem die Excel-Quelldatei aktualisiert und PowerPoint erneut geöffnet wird.
 
-4. **Welche Probleme treten häufig beim Einrichten von Aspose.Slides für Python auf?**
-   - Zu den häufigsten Problemen zählen Installationsfehler, Verwirrungen bei der Lizenzeinrichtung und Versionskompatibilitätsprobleme mit Python.
+**Welche Probleme treten häufig beim Einrichten von Aspose.Slides für Python auf?**  
+Zu den häufigsten Problemen zählen Installationsfehler, Verwirrungen bei der Lizenzeinrichtung und Versionskompatibilitätsprobleme mit Python.
 
-5. **Wie erhalte ich eine temporäre Lizenz für den Zugriff auf alle Funktionen?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern, was zusätzliche Zeit zur Bewertung der Produktfunktionen bietet.
+**Wie erhalte ich eine temporäre Lizenz für den Zugriff auf alle Funktionen?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern, was zusätzliche Zeit zur Bewertung der Produktfunktionen bietet.

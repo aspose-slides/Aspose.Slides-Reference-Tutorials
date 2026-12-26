@@ -169,20 +169,20 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Đây là thư viện cho phép thao tác các tệp trình bày theo chương trình trong Python.
+**Aspose.Slides cho Python là gì?**  
+Đây là thư viện cho phép thao tác các tệp trình bày theo chương trình trong Python.
 
-2. **Tôi có thể nhóm các loại hình dạng khác nhau lại với nhau không?**
-   - Có, nhiều loại hình dạng khác nhau có thể được nhóm vào cùng một thùng chứa.
+**Tôi có thể nhóm các loại hình dạng khác nhau lại với nhau không?**  
+Có, nhiều loại hình dạng khác nhau có thể được nhóm vào cùng một thùng chứa.
 
-3. **Làm thế nào để xử lý nhiều slide có hình dạng nhóm?**
-   - Bạn có thể lặp lại các bộ sưu tập slide và áp dụng nhóm cho từng bộ sưu tập nếu cần.
+**Làm thế nào để xử lý nhiều slide có hình dạng nhóm?**  
+Bạn có thể lặp lại các bộ sưu tập slide và áp dụng nhóm cho từng bộ sưu tập nếu cần.
 
-4. **Những vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi sắp xếp hình dạng hoặc lỗi cấp phép, có thể giải quyết bằng cách làm theo hướng dẫn thiết lập.
+**Những vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm lỗi sắp xếp hình dạng hoặc lỗi cấp phép, có thể giải quyết bằng cách làm theo hướng dẫn thiết lập.
 
-5. **Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**
-   - Sử dụng API và phương pháp trao đổi dữ liệu được hệ thống mục tiêu của bạn hỗ trợ để tích hợp liền mạch.
+**Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**  
+Sử dụng API và phương pháp trao đổi dữ liệu được hệ thống mục tiêu của bạn hỗ trợ để tích hợp liền mạch.
 
 ## Tài nguyên
 

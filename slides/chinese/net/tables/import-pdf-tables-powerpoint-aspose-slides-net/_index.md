@@ -134,16 +134,21 @@ pres.Save(resultPath, SaveFormat.Pptx);
 **后续步骤**：尝试不同的 PDF 文件并探索其他 Aspose.Slides 功能，以发现更多提高工作效率的方法！
 
 ## 常见问题解答部分
-1. **我可以从 PDF 导入非表格数据吗？**
-   - 是的， `AddFromPdf` 导入所有内容，但表格检测专门针对表格进行转换。
-2. **除了 PPTX 和 PDF 之外，Aspose.Slides 还支持哪些文件格式？**
-   - 它支持多种格式，包括 DOCX、XLSX 等。查看 [文档](https://reference.aspose.com/slides/net/) 了解详情。
-3. **如何高效地处理大型 PDF？**
-   - 如果可能的话，分成更小的文档，或者通过管理内存分配来优化资源使用。
-4. **此功能可以与其他系统集成吗？**
-   - 是的，Aspose.Slides 支持各种平台，并且可以通过 API 与您现有的系统集成。
-5. **我可以导入的表格数量有限制吗？**
-   - 没有明确的限制；但是，性能可能会根据系统资源和文件复杂性而有所不同。
+
+**我可以从 PDF 导入非表格数据吗？**  
+是的， `AddFromPdf` 导入所有内容，但表格检测专门针对表格进行转换。
+
+**除了 PPTX 和 PDF 之外，Aspose.Slides 还支持哪些文件格式？**  
+它支持多种格式，包括 DOCX、XLSX 等。查看 [文档](https://reference.aspose.com/slides/net/) 了解详情。
+
+**如何高效地处理大型 PDF？**  
+如果可能的话，分成更小的文档，或者通过管理内存分配来优化资源使用。
+
+**此功能可以与其他系统集成吗？**  
+是的，Aspose.Slides 支持各种平台，并且可以通过 API 与您现有的系统集成。
+
+**我可以导入的表格数量有限制吗？**  
+没有明确的限制；但是，性能可能会根据系统资源和文件复杂性而有所不同。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

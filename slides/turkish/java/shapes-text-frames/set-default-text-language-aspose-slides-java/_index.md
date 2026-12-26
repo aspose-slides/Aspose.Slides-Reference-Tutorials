@@ -151,25 +151,20 @@ Bu eğitimde, sunumlarınızda varsayılan bir metin dili belirlemek için Aspos
 
 ## SSS Bölümü
 
-1. **Belirli bir bölüm için varsayılan metin dilini nasıl değiştirebilirim?**
+**Belirli bir bölüm için varsayılan metin dilini nasıl değiştirebilirim?**  
+Bireysel bölümler için varsayılan dil ayarını geçersiz kılmak için şunu kullanabilirsiniz: `setLanguageId()` bir `PortionFormat`.
 
-   Bireysel bölümler için varsayılan dil ayarını geçersiz kılmak için şunu kullanabilirsiniz: `setLanguageId()` bir `PortionFormat`.
+**Bir sunumda birden fazla dil ayarlayabilir miyim?**  
+Evet, ihtiyacınıza göre çeşitli metin bölümleri için farklı dil kimlikleri belirleyebilirsiniz.
 
-2. **Bir sunumda birden fazla dil ayarlayabilir miyim?**
+**Varsayılan metin dili ayarlanmazsa ne olur?**  
+Belirtilmediği takdirde, kitaplık varsayılan sistem yerel ayarını kabul edebilir veya dili belirtilmemiş olarak bırakabilir.
 
-   Evet, ihtiyacınıza göre çeşitli metin bölümleri için farklı dil kimlikleri belirleyebilirsiniz.
+**Aspose.Slides Java ile oluşturabileceğim slayt sayısında bir sınır var mı?**  
+Asıl kısıt sisteminizin belleği ve işlem gücüdür; Aspose.Slides'ın kendisi katı sınırlar koymaz.
 
-3. **Varsayılan metin dili ayarlanmazsa ne olur?**
-
-   Belirtilmediği takdirde, kitaplık varsayılan sistem yerel ayarını kabul edebilir veya dili belirtilmemiş olarak bırakabilir.
-
-4. **Aspose.Slides Java ile oluşturabileceğim slayt sayısında bir sınır var mı?**
-
-   Asıl kısıt sisteminizin belleği ve işlem gücüdür; Aspose.Slides'ın kendisi katı sınırlar koymaz.
-
-5. **Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**
-
-   Değerlendirme sınırlamaları olmadan genişletilmiş testler için geçici bir lisans kullanın veya API'nin özelliklerini tanımak için ücretsiz denemeyi keşfedin.
+**Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**  
+Değerlendirme sınırlamaları olmadan genişletilmiş testler için geçici bir lisans kullanın veya API'nin özelliklerini tanımak için ücretsiz denemeyi keşfedin.
 
 ## Kaynaklar
 

@@ -135,16 +135,21 @@ bool hidden = node.IsHidden; // 根據可見性傳回 true 或 false
 嘗試不同的佈局和節點操作，以在專案中發現 SmartArt 的更多創意用途。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 用於以程式設計方式管理 PowerPoint 檔案的綜合庫。
-2. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，透過試用許可證，但與完整版相比有一些限制。
-3. **如何為 SmartArt 新增節點？**
-   - 使用 `AddNode` 方法適用於現有的 SmartArt 物件。
-4. **是否可以檢查節點是否在 SmartArt 中隱藏？**
-   - 是的，透過訪問 `IsHidden` SmartArt 節點的屬性。
-5. **Aspose.Slides 有哪些用例？**
-   - 自動建立簡報、增強報告視覺效果等。
+
+**什麼是 Aspose.Slides for .NET？**  
+用於以程式設計方式管理 PowerPoint 檔案的綜合庫。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，透過試用許可證，但與完整版相比有一些限制。
+
+**如何為 SmartArt 新增節點？**  
+使用 `AddNode` 方法適用於現有的 SmartArt 物件。
+
+**是否可以檢查節點是否在 SmartArt 中隱藏？**  
+是的，透過訪問 `IsHidden` SmartArt 節點的屬性。
+
+**Aspose.Slides 有哪些用例？**  
+自動建立簡報、增強報告視覺效果等。
 
 ## 資源
 - **文件**： [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)

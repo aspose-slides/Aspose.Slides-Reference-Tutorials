@@ -151,16 +151,20 @@ Utforska ytterligare funktioner i Aspose.Slides, såsom bildövergångar eller a
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan `AddClone` och `InsertClone`?**
-   - `AddClone` lägger till en klonad bild i slutet, medan `InsertClone` placerar den vid ett specificerat index.
-2. **Kan jag klona bilder från en presentation till en annan?**
-   - Ja, med ytterligare steg som inte tas upp i den här handledningen kan du flytta bilder mellan presentationer.
-3. **Hur säkerställer jag att Aspose.Slides är korrekt installerat?**
-   - Verifiera installationen via NuGet Package Manager eller kontrollera projektreferenser för paketet.
-4. **Vad ska jag göra om min klonade bild ser annorlunda ut än förväntat?**
-   - Se till att allt innehåll och alla stilar refereras korrekt i dina klonåtgärder.
-5. **Finns det begränsningar för kloning av diabilder?**
-   - Prestandan kan variera med mycket stora presentationer; överväg att dela upp uppgifter i hanterbara delar.
+**Vad är skillnaden mellan `AddClone` och `InsertClone`?**  
+`AddClone` lägger till en klonad bild i slutet, medan `InsertClone` placerar den vid ett specificerat index.
+
+**Kan jag klona bilder från en presentation till en annan?**  
+Ja, med ytterligare steg som inte tas upp i den här handledningen kan du flytta bilder mellan presentationer.
+
+**Hur säkerställer jag att Aspose.Slides är korrekt installerat?**  
+Verifiera installationen via NuGet Package Manager eller kontrollera projektreferenser för paketet.
+
+**Vad ska jag göra om min klonade bild ser annorlunda ut än förväntat?**  
+Se till att allt innehåll och alla stilar refereras korrekt i dina klonåtgärder.
+
+**Finns det begränsningar för kloning av diabilder?**  
+Prestandan kan variera med mycket stora presentationer; överväg att dela upp uppgifter i hanterbara delar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/)

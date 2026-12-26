@@ -123,20 +123,20 @@ Fedezze fel a további lehetőségeket a PdfOptions testreszabásával és az As
 
 ## GYIK szekció
 
-1. **Konvertálhatok PPTX fájlokat PDF-be rejtett diák nélkül?**
-   - Igen, beállítva `ShowHiddenSlides` hamis értéket adjon meg, vagy hagyja ki a konfigurációt, ha nincs szüksége rejtett diákra a kimenetben.
+**Konvertálhatok PPTX fájlokat PDF-be rejtett diák nélkül?**  
+Igen, beállítva `ShowHiddenSlides` hamis értéket adjon meg, vagy hagyja ki a konfigurációt, ha nincs szüksége rejtett diákra a kimenetben.
 
-2. **Mit tegyek, ha nem működik a jogosítványom?**
-   - Ellenőrizd a licencfájl elérési útját, és győződj meg arról, hogy helyesen van rá hivatkozva a projektedben.
+**Mit tegyek, ha nem működik a jogosítványom?**  
+Ellenőrizd a licencfájl elérési útját, és győződj meg arról, hogy helyesen van rá hivatkozva a projektedben.
 
-3. **Hogyan integrálhatom az Aspose.Slides-t más alkalmazásokkal?**
-   - Használja API-jait a dokumentumfeldolgozási feladatok automatizálására, lehetővé téve a zökkenőmentes integrációt olyan rendszerekkel, mint a SharePoint vagy az egyéni webes alkalmazások.
+**Hogyan integrálhatom az Aspose.Slides-t más alkalmazásokkal?**  
+Használja API-jait a dokumentumfeldolgozási feladatok automatizálására, lehetővé téve a zökkenőmentes integrációt olyan rendszerekkel, mint a SharePoint vagy az egyéni webes alkalmazások.
 
-4. **Van-e korlátozás az egyszerre konvertálható diák számára?**
-   - Általában nem; azonban a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
+**Van-e korlátozás az egyszerre konvertálható diák számára?**  
+Általában nem; azonban a teljesítmény a rendszer erőforrásaitól és a diák összetettségétől függően változhat.
 
-5. **Használhatom az Aspose.Slides-t több prezentáció kötegelt feldolgozására?**
-   - Feltétlenül! Végignézheted a fájljaidat, és szükség szerint alkalmazhatsz konverziós logikát a több prezentáció hatékony kezeléséhez.
+**Használhatom az Aspose.Slides-t több prezentáció kötegelt feldolgozására?**  
+Feltétlenül! Végignézheted a fájljaidat, és szükség szerint alkalmazhatsz konverziós logikát a több prezentáció hatékony kezeléséhez.
 
 ## Erőforrás
 

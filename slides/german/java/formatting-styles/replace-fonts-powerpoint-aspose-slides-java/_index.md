@@ -144,16 +144,20 @@ Wir empfehlen Ihnen, die Implementierung dieser Lösung in Ihren Projekten auszu
 
 ## FAQ-Bereich (H2)
 
-1. **Kann ich mehrere Schriftarten gleichzeitig ersetzen?**
-   - Ja, wiederholen Sie die `replaceFont` Methode für jedes Paar aus Quell- und Zielschriftarten.
-2. **Funktioniert es mit allen Versionen von PowerPoint-Dateien?**
-   - Aspose.Slides unterstützt eine Vielzahl von PowerPoint-Formaten. Testen Sie Ihre Präsentationen jedoch immer nach Änderungen.
-3. **Was ist, wenn die Schriftart, die ich ersetzen möchte, nicht auf meinem Computer installiert ist?**
-   - Stellen Sie sicher, dass sowohl Quell- als auch Zielschriftarten im Schriftartenverzeichnis Ihres Systems verfügbar sind.
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Erwägen Sie die Stapelverarbeitung und die Optimierung der Speicherzuweisung, wie oben unter „Leistungsüberlegungen“ beschrieben.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides für Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Beispiele.
+**Kann ich mehrere Schriftarten gleichzeitig ersetzen?**  
+Ja, wiederholen Sie die `replaceFont` Methode für jedes Paar aus Quell- und Zielschriftarten.
+
+**Funktioniert es mit allen Versionen von PowerPoint-Dateien?**  
+Aspose.Slides unterstützt eine Vielzahl von PowerPoint-Formaten. Testen Sie Ihre Präsentationen jedoch immer nach Änderungen.
+
+**Was ist, wenn die Schriftart, die ich ersetzen möchte, nicht auf meinem Computer installiert ist?**  
+Stellen Sie sicher, dass sowohl Quell- als auch Zielschriftarten im Schriftartenverzeichnis Ihres Systems verfügbar sind.
+
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie die Stapelverarbeitung und die Optimierung der Speicherzuweisung, wie oben unter „Leistungsüberlegungen“ beschrieben.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Slides für Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/slides/java/

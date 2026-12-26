@@ -94,16 +94,21 @@ Python용 Aspose.Slides를 사용하여 차트 축 눈금을 사용자 지정하
 이 솔루션을 프로젝트에 구현하여 데이터 표현을 개선해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides를 어떻게 업데이트하나요?**
-   - 사용 `pip install --upgrade aspose.slides`.
-2. **수평 및 수직 축 크기를 모두 없음으로 설정할 수 있나요?**
-   - 네, 사용하세요 `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
-3. **차트가 제대로 저장되지 않으면 어떻게 되나요?**
-   - 파일 경로를 확인하고 출력 디렉토리가 쓰기 가능한지 확인하세요.
-4. **저장하기 전에 변경 사항을 미리 볼 수 있는 방법이 있나요?**
-   - Aspose.Slides는 직접적인 미리보기 기능을 제공하지 않지만, 만족스러울 때까지 작은 스크립트로 반복합니다.
-5. **다양한 차트 유형을 어떻게 처리하나요?**
-   - 바꾸다 `ChartType.AREA` 다른 유형과 같은 `Bar`, `Line`, 등 필요에 따라.
+
+**Aspose.Slides를 어떻게 업데이트하나요?**  
+사용 `pip install --upgrade aspose.slides`.
+
+**수평 및 수직 축 크기를 모두 없음으로 설정할 수 있나요?**  
+네, 사용하세요 `chart.axes.vertical_axis.major_unit_scale = slides.charts.TimeUnitType.NONE`.
+
+**차트가 제대로 저장되지 않으면 어떻게 되나요?**  
+파일 경로를 확인하고 출력 디렉토리가 쓰기 가능한지 확인하세요.
+
+**저장하기 전에 변경 사항을 미리 볼 수 있는 방법이 있나요?**  
+Aspose.Slides는 직접적인 미리보기 기능을 제공하지 않지만, 만족스러울 때까지 작은 스크립트로 반복합니다.
+
+**다양한 차트 유형을 어떻게 처리하나요?**  
+바꾸다 `ChartType.AREA` 다른 유형과 같은 `Bar`, `Line`, 등 필요에 따라.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

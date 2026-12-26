@@ -118,16 +118,21 @@ Bây giờ bạn đã thành thạo việc chuyển đổi các bài thuyết tr
 Các bước tiếp theo bao gồm khám phá thêm các tính năng của Aspose.Slides hoặc tích hợp chức năng này với các hệ thống khác mà bạn sử dụng. Hãy thử triển khai giải pháp của riêng bạn và xem nó có thể biến đổi cách bạn xử lý các bài thuyết trình như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện để xử lý các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi có thể tùy chỉnh tốc độ khung hình của GIF không?**
-   - Có, bằng cách thiết lập `gif_options.transition_fps`.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa cài đặt và đảm bảo hệ thống của bạn có đủ tài nguyên.
-4. **Một số trường hợp sử dụng tính năng chuyển đổi này là gì?**
-   - Tạo nội dung tiếp thị, tài liệu đào tạo, trình diễn sản phẩm.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện để xử lý các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi có thể tùy chỉnh tốc độ khung hình của GIF không?**  
+Có, bằng cách thiết lập `gif_options.transition_fps`.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa cài đặt và đảm bảo hệ thống của bạn có đủ tài nguyên.
+
+**Một số trường hợp sử dụng tính năng chuyển đổi này là gì?**  
+Tạo nội dung tiếp thị, tài liệu đào tạo, trình diễn sản phẩm.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

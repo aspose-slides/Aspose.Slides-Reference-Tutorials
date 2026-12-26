@@ -100,16 +100,21 @@ Seguindo este guia, você aprendeu a alterar estilos SmartArt no PowerPoint usan
 Como próximos passos, considere explorar mais recursos da biblioteca Aspose.Slides ou integrá-los a projetos maiores.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa para gerenciar arquivos do PowerPoint programaticamente.
-2. **Como posso começar a usar uma avaliação gratuita do Aspose.Slides?**
-   - Baixe a versão de teste em [Lançamentos Aspose](https://releases.aspose.com/slides/python-net/).
-3. **Que tipos de estilos SmartArt posso alterar?**
-   - Vários estilos, incluindo SIMPLE_FILL, CARTOON e muito mais.
-4. **Posso modificar outros elementos do PowerPoint usando o Aspose.Slides?**
-   - Sim, você pode manipular texto, imagens, formas, animações, etc.
-5. **Como lidar com apresentações grandes de forma eficiente?**
-   - Processe slides seletivamente e gerencie o uso de memória com cuidado.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para gerenciar arquivos do PowerPoint programaticamente.
+
+**Como posso começar a usar uma avaliação gratuita do Aspose.Slides?**  
+Baixe a versão de teste em [Lançamentos Aspose](https://releases.aspose.com/slides/python-net/).
+
+**Que tipos de estilos SmartArt posso alterar?**  
+Vários estilos, incluindo SIMPLE_FILL, CARTOON e muito mais.
+
+**Posso modificar outros elementos do PowerPoint usando o Aspose.Slides?**  
+Sim, você pode manipular texto, imagens, formas, animações, etc.
+
+**Como lidar com apresentações grandes de forma eficiente?**  
+Processe slides seletivamente e gerencie o uso de memória com cuidado.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

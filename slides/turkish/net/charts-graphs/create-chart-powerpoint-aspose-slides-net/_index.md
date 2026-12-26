@@ -119,16 +119,21 @@ Sonraki adımlar arasında Aspose.Slides tarafından sunulan diğer grafik türl
 **Harekete Geçme Çağrısı:** Sunum oluşturma sürecinizi kolaylaştırmak için bir sonraki projenizde bu teknikleri uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Tek bir slayta birden fazla grafik ekleyebilir miyim?**
-   - Evet, benzer yöntemleri kullanarak birden fazla grafik örneği ekleyerek ihtiyaç duyduğunuz şekilde konumlandırabilirsiniz.
-2. **Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**
-   - Hem .NET Framework'ü hem de .NET Core'u destekler. Her zaman belgelerdeki uyumluluk notlarını kontrol edin.
-3. **Grafik türlerini nasıl değiştirebilirim?**
-   - Farklı kullan `ChartType` gibi sayımlar `Bar`, `Line`, veya `Pie`.
-4. **Sunum dosyam çok büyük olursa ne olur?**
-   - Slayt sayısını azaltarak, daha az grafik kullanarak ve verimli bellek kullanımı sağlayarak optimize edin.
-5. **Aspose.Slides karmaşık PowerPoint dosyalarını işleyebilir mi?**
-   - Evet, animasyonlar, geçişler ve multimedya öğeleri gibi gelişmiş özellikleri destekliyor.
+
+**Tek bir slayta birden fazla grafik ekleyebilir miyim?**  
+Evet, benzer yöntemleri kullanarak birden fazla grafik örneği ekleyerek ihtiyaç duyduğunuz şekilde konumlandırabilirsiniz.
+
+**Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**  
+Hem .NET Framework'ü hem de .NET Core'u destekler. Her zaman belgelerdeki uyumluluk notlarını kontrol edin.
+
+**Grafik türlerini nasıl değiştirebilirim?**  
+Farklı kullan `ChartType` gibi sayımlar `Bar`, `Line`, veya `Pie`.
+
+**Sunum dosyam çok büyük olursa ne olur?**  
+Slayt sayısını azaltarak, daha az grafik kullanarak ve verimli bellek kullanımı sağlayarak optimize edin.
+
+**Aspose.Slides karmaşık PowerPoint dosyalarını işleyebilir mi?**  
+Evet, animasyonlar, geçişler ve multimedya öğeleri gibi gelişmiş özellikleri destekliyor.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

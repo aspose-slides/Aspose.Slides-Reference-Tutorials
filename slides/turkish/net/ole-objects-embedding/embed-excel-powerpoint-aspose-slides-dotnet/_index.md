@@ -195,13 +195,17 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak OLE nesne çerç
 
 ## SSS Bölümü
 
-1. **Aspose.Slides kullanarak PDF dosyalarını gömebilir miyim?**
-   - Evet, Excel veya Word belgelerini yerleştirmeye benzer adımları izleyerek.
-2. **Çok sayıda OLE nesnesi içeren büyük sunumları nasıl işlerim?**
-   - Kodunuzu bellek yönetimi için optimize edin ve gerekirse sunumu bölmeyi düşünün.
-3. **OLE nesnesi yerleştirme için hangi dosya biçimleri destekleniyor?**
-   - Aspose.Slides, Excel, Word, PDF ve daha fazlası dahil olmak üzere çeşitli dosya biçimlerini destekler.
-4. **Gömülü belgeleri doğrudan PowerPoint'te düzenlemek mümkün müdür?**
-   - Gömülü belgeyle etkileşime girebilirsiniz ancak düzenleme yapmak için orijinal dosya biçimini açmanız gerekir.
-5. **Lisans olmadan Aspose.Slides for .NET'i kullanabilir miyim?**
-   - Kısıtlamalarla deneyebilirsiniz; lisans satın aldığınızda filigranlar kalkar ve tüm işlevler açılır.
+**Aspose.Slides kullanarak PDF dosyalarını gömebilir miyim?**  
+Evet, Excel veya Word belgelerini yerleştirmeye benzer adımları izleyerek.
+
+**Çok sayıda OLE nesnesi içeren büyük sunumları nasıl işlerim?**  
+Kodunuzu bellek yönetimi için optimize edin ve gerekirse sunumu bölmeyi düşünün.
+
+**OLE nesnesi yerleştirme için hangi dosya biçimleri destekleniyor?**  
+Aspose.Slides, Excel, Word, PDF ve daha fazlası dahil olmak üzere çeşitli dosya biçimlerini destekler.
+
+**Gömülü belgeleri doğrudan PowerPoint'te düzenlemek mümkün müdür?**  
+Gömülü belgeyle etkileşime girebilirsiniz ancak düzenleme yapmak için orijinal dosya biçimini açmanız gerekir.
+
+**Lisans olmadan Aspose.Slides for .NET'i kullanabilir miyim?**  
+Kısıtlamalarla deneyebilirsiniz; lisans satın aldığınızda filigranlar kalkar ve tüm işlevler açılır.

@@ -157,16 +157,21 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Slides:
 Door deze handleiding te volgen, hebt u geleerd hoe u dynamische ringdiagrammen maakt met Aspose.Slides voor Python. Deze visualisaties kunnen uw presentaties verbeteren door gegevens begrijpelijker en aantrekkelijker te maken. Ontdek de functies van de bibliotheek verder om uw diagrammen verder aan te passen en te optimaliseren.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proeflicentie voor evaluatiedoeleinden.
-2. **Hoe verander ik de kleuren van een diagram in Aspose.Slides?**
-   - Gebruik de `fill_format` eigenschap om de gewenste kleur voor uw grafiekelementen in te stellen.
-3. **Is het mogelijk om grafieken als afbeeldingen te exporteren?**
-   - Ja, u kunt dia's met diagrammen omzetten in afbeeldingsformaten met behulp van de weergavemogelijkheden van de bibliotheek.
-4. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van grafieken?**
-   - Zorg ervoor dat alle datapunten en categorieën correct zijn toegevoegd voordat u de grafiek opslaat of weergeeft.
-5. **Kan ik Aspose.Slides integreren met andere Python-bibliotheken?**
-   - Absoluut! Je kunt het gebruiken in combinatie met bibliotheken zoals Pandas voor verbeterde mogelijkheden voor datamanipulatie.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proeflicentie voor evaluatiedoeleinden.
+
+**Hoe verander ik de kleuren van een diagram in Aspose.Slides?**  
+Gebruik de `fill_format` eigenschap om de gewenste kleur voor uw grafiekelementen in te stellen.
+
+**Is het mogelijk om grafieken als afbeeldingen te exporteren?**  
+Ja, u kunt dia's met diagrammen omzetten in afbeeldingsformaten met behulp van de weergavemogelijkheden van de bibliotheek.
+
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van grafieken?**  
+Zorg ervoor dat alle datapunten en categorieën correct zijn toegevoegd voordat u de grafiek opslaat of weergeeft.
+
+**Kan ik Aspose.Slides integreren met andere Python-bibliotheken?**  
+Absoluut! Je kunt het gebruiken in combinatie met bibliotheken zoals Pandas voor verbeterde mogelijkheden voor datamanipulatie.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

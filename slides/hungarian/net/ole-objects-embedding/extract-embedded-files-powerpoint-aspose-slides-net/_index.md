@@ -164,16 +164,20 @@ Most már megtanultad, hogyan kinyerhetsz beágyazott fájlokat PowerPoint-bemut
 
 ## GYIK szekció
 
-1. **Több fájltípust is ki lehet nyerni egy PowerPoint bemutatóból?**
-   - Igen, az Aspose.Slides támogatja az OLE objektumként tárolt különféle fájltípusok kinyerését.
-2. **Mit tegyek, ha hibákat tapasztalok a fájlok kibontása során?**
-   - Ellenőrizze a hibaüzeneteket a lehetséges hibákért, és győződjön meg arról, hogy az elérési utak és az engedélyek helyesen vannak beállítva.
-3. **Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes lehet kötegelt formában feldolgozni a diákat.
-4. **Van-e korlátozás a kinyerhető OLE-objektumok számára?**
-   - Nincsenek inherens korlátok, de a teljesítmény a prezentáció összetettségétől és a rendszer erőforrásaitól függően változhat.
-5. **Integrálható ez a módszer más rendszerekkel?**
-   - Igen, automatizálhatja a fájlok kibontását nagyobb, adatbázisokat vagy felhőalapú tárolási megoldásokat tartalmazó munkafolyamatok részeként.
+**Több fájltípust is ki lehet nyerni egy PowerPoint bemutatóból?**  
+Igen, az Aspose.Slides támogatja az OLE objektumként tárolt különféle fájltípusok kinyerését.
+
+**Mit tegyek, ha hibákat tapasztalok a fájlok kibontása során?**  
+Ellenőrizze a hibaüzeneteket a lehetséges hibákért, és győződjön meg arról, hogy az elérési utak és az engedélyek helyesen vannak beállítva.
+
+**Hogyan tudnék hatékonyan kezelni a nagyméretű prezentációkat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet kötegelt formában feldolgozni a diákat.
+
+**Van-e korlátozás a kinyerhető OLE-objektumok számára?**  
+Nincsenek inherens korlátok, de a teljesítmény a prezentáció összetettségétől és a rendszer erőforrásaitól függően változhat.
+
+**Integrálható ez a módszer más rendszerekkel?**  
+Igen, automatizálhatja a fájlok kibontását nagyobb, adatbázisokat vagy felhőalapú tárolási megoldásokat tartalmazó munkafolyamatok részeként.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

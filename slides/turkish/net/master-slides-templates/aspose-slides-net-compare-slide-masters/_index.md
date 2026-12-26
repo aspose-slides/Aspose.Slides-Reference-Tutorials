@@ -137,20 +137,20 @@ Projelerinizi daha da geliştirmek için Aspose.Slides'ın sunduğu sunumları b
 
 ## SSS Bölümü
 
-1. **Slayt düzenlerini de karşılaştırabilir miyim?**
-   - Evet, bu yaklaşımı, slayt düzenlerini karşılaştırmak için yineleme yaparak genişletebilirsiniz `presentation.Slides` yerine `Masters`.
+**Slayt düzenlerini de karşılaştırabilir miyim?**  
+Evet, bu yaklaşımı, slayt düzenlerini karşılaştırmak için yineleme yaparak genişletebilirsiniz `presentation.Slides` yerine `Masters`.
 
-2. **Sunumlarım şifreyle korunuyorsa ne olur?**
-   - Kullanın `LoadOptions` parametre içinde `Presentation` Bir şifre sağlamak için yapıcı.
+**Sunumlarım şifreyle korunuyorsa ne olur?**  
+Kullanın `LoadOptions` parametre içinde `Presentation` Bir şifre sağlamak için yapıcı.
 
-3. **Slayt ana resimlerindeki farklılıkları nasıl halledebilirim?**
-   - Manuel inceleme için farklılıkları vurgulayan ayrıntılı bir rapor oluşturmayı düşünün.
+**Slayt ana resimlerindeki farklılıkları nasıl halledebilirim?**  
+Manuel inceleme için farklılıkları vurgulayan ayrıntılı bir rapor oluşturmayı düşünün.
 
-4. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut, ancak tüm işlevlerden yararlanmak için lisansa ihtiyacınız olacak.
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut, ancak tüm işlevlerden yararlanmak için lisansa ihtiyacınız olacak.
 
-5. **Bu kod web uygulamalarına uyarlanabilir mi?**
-   - Kesinlikle! Bu mantık ASP.NET veya diğer .NET tabanlı web çerçevelerine entegre edilebilir.
+**Bu kod web uygulamalarına uyarlanabilir mi?**  
+Kesinlikle! Bu mantık ASP.NET veya diğer .NET tabanlı web çerçevelerine entegre edilebilir.
 
 ## Kaynaklar
 

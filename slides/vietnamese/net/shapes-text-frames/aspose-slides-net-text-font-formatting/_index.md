@@ -182,16 +182,21 @@ Với hướng dẫn này, bạn đã học cách làm phong phú bài thuyết 
 Khám phá thêm bằng cách thử nghiệm các tính năng bổ sung như hoạt hình hoặc tích hợp các yếu tố đa phương tiện.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Slides trên Linux?**
-   - Sử dụng .NET Core SDK tương thích với bản phân phối của bạn.
-2. **Tôi có thể thiết lập kiểu phông chữ khác nhau cho mỗi phần không?**
-   - Có, sử dụng `PortionFormat` thuộc tính để tùy chỉnh phông chữ riêng lẻ.
-3. **Nếu định dạng văn bản không như mong đợi thì sao?**
-   - Kiểm tra phân cấp đoạn văn và hình dạng; đảm bảo không có kiểu ghi đè nào tồn tại.
-4. **Có phiên bản miễn phí của Aspose.Slides không?**
-   - Có phiên bản dùng thử với một số chức năng hạn chế.
-5. **Làm thế nào tôi có thể tích hợp Aspose.Slides với PowerPoint?**
-   - Sử dụng nó để tự động hóa hoặc tạo các bài thuyết trình theo chương trình, sau đó mở trong PowerPoint.
+
+**Làm thế nào để cài đặt Aspose.Slides trên Linux?**  
+Sử dụng .NET Core SDK tương thích với bản phân phối của bạn.
+
+**Tôi có thể thiết lập kiểu phông chữ khác nhau cho mỗi phần không?**  
+Có, sử dụng `PortionFormat` thuộc tính để tùy chỉnh phông chữ riêng lẻ.
+
+**Nếu định dạng văn bản không như mong đợi thì sao?**  
+Kiểm tra phân cấp đoạn văn và hình dạng; đảm bảo không có kiểu ghi đè nào tồn tại.
+
+**Có phiên bản miễn phí của Aspose.Slides không?**  
+Có phiên bản dùng thử với một số chức năng hạn chế.
+
+**Làm thế nào tôi có thể tích hợp Aspose.Slides với PowerPoint?**  
+Sử dụng nó để tự động hóa hoặc tạo các bài thuyết trình theo chương trình, sau đó mở trong PowerPoint.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

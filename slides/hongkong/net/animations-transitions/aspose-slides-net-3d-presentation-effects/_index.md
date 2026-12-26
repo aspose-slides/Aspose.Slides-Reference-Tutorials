@@ -131,16 +131,22 @@ pres.Save(outputDir + "/Rotation_out.pptx", SaveFormat.Pptx);
 現在您可以使用 Aspose.Slides for .NET 應用迷人的 3D 旋轉效果。嘗試不同的形狀、攝影機角度和燈光設置，以創造性地增強您的演示效果。為了進一步探索，請考慮將這些技術整合到更大的專案中，或將其與 Aspose.Slides 提供的其他功能結合。
 **後續步驟**：嘗試在範例專案中實現這些效果或探索 Aspose.Slides 庫的其他功能。
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   - 用於在 .NET 應用程式中管理和操作 PowerPoint 簡報的強大程式庫。
-2. **如何開始使用 Aspose.Slides 中的 3D 效果？**
-   - 安裝軟體包，設定示範環境，並依照本指南應用 3D 旋轉。
-3. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，購買前請先試用版測試其功能。
-4. **3D 效果在簡報中有哪些常見用途？**
-   - 增強視覺吸引力、展示產品並創建互動式教育內容。
-5. **在哪裡可以找到有關 Aspose.Slides 的更多資源？**
-   - 訪問 [官方文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
+
+**什麼是 Aspose.Slides for .NET？**  
+用於在 .NET 應用程式中管理和操作 PowerPoint 簡報的強大程式庫。
+
+**如何開始使用 Aspose.Slides 中的 3D 效果？**  
+安裝軟體包，設定示範環境，並依照本指南應用 3D 旋轉。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，購買前請先試用版測試其功能。
+
+**3D 效果在簡報中有哪些常見用途？**  
+增強視覺吸引力、展示產品並創建互動式教育內容。
+
+**在哪裡可以找到有關 Aspose.Slides 的更多資源？**  
+訪問 [官方文檔](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
+
 ## 資源
 - **文件**：綜合指南 [Aspose 的參考網站](https://reference。aspose.com/slides/net/).
 - **下載**：從造訪最新版本 [Aspose 發布](https://releases。aspose.com/slides/net/).

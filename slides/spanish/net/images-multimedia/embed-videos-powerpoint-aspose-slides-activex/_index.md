@@ -146,20 +146,20 @@ Este tutorial abordó la configuración de una plantilla de PowerPoint, la clona
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.Slides?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se describe en la sección de configuración.
 
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Hay una prueba gratuita disponible, pero considere comprar una licencia para obtener funciones ampliadas.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Hay una prueba gratuita disponible, pero considere comprar una licencia para obtener funciones ampliadas.
 
-3. **¿Qué tipos de medios se pueden vincular mediante controles ActiveX?**
-   - Los vídeos en formatos compatibles como MP4 se pueden vincular directamente dentro de la presentación.
+**¿Qué tipos de medios se pueden vincular mediante controles ActiveX?**  
+Los vídeos en formatos compatibles como MP4 se pueden vincular directamente dentro de la presentación.
 
-4. **¿Cómo puedo solucionar los problemas de videos faltantes en mi presentación?**
-   - Verifique las rutas de archivos y asegúrese de que su presentación de PowerPoint admita el formato de video utilizado.
+**¿Cómo puedo solucionar los problemas de videos faltantes en mi presentación?**  
+Verifique las rutas de archivos y asegúrese de que su presentación de PowerPoint admita el formato de video utilizado.
 
-5. **¿Aspose.Slides es compatible con todas las versiones .NET?**
-   - Es compatible con una amplia gama de entornos .NET, incluidos .NET Framework y .NET Core/5+.
+**¿Aspose.Slides es compatible con todas las versiones .NET?**  
+Es compatible con una amplia gama de entornos .NET, incluidos .NET Framework y .NET Core/5+.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

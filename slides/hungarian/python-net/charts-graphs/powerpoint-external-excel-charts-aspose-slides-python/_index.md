@@ -140,16 +140,21 @@ Az Aspose.Slides Pythonhoz való integrálásával könnyedén készíthetsz din
 Készen állsz egy lépéssel továbbmenni? Próbáld ki ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használd a pip parancsot: `pip install aspose.slides`.
-2. **Használhatom az Aspose.Slides-t más adatforrásokkal is az Excelen kívül?**
-   - Igen, az Aspose.Slides különféle adatformátumokat támogat, bár ez az oktatóanyag az Excel munkafüzetekre összpontosít.
-3. **Mi van, ha a diagramom nem jelenik meg megfelelően a prezentációban?**
-   - Ellenőrizd a cellahivatkozásokat, és győződj meg róla, hogy a külső munkafüzet futásidőben elérhető.
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
-5. **Vannak korlátozások az Aspose.Slides ingyenes próbaverziós funkcióinak használatára vonatkozóan?**
-   - Az ingyenes próbaverziónak lehetnek felhasználási korlátozásai, például vízjelezés az exportált fájlokban.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használd a pip parancsot: `pip install aspose.slides`.
+
+**Használhatom az Aspose.Slides-t más adatforrásokkal is az Excelen kívül?**  
+Igen, az Aspose.Slides különféle adatformátumokat támogat, bár ez az oktatóanyag az Excel munkafüzetekre összpontosít.
+
+**Mi van, ha a diagramom nem jelenik meg megfelelően a prezentációban?**  
+Ellenőrizd a cellahivatkozásokat, és győződj meg róla, hogy a külső munkafüzet futásidőben elérhető.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+
+**Vannak korlátozások az Aspose.Slides ingyenes próbaverziós funkcióinak használatára vonatkozóan?**  
+Az ingyenes próbaverziónak lehetnek felhasználási korlátozásai, például vízjelezés az exportált fájlokban.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

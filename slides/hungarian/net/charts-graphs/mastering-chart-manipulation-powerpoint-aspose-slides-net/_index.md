@@ -138,16 +138,21 @@ Most már magabiztosan kinyerhetsz diagramképeket és adhatsz hozzá különfé
 Fedezzen fel további funkciókat, például diaátmeneteket vagy animációkat a prezentációk további fejlesztéséhez. Fontolja meg ezen funkciók integrálását egy nagyobb alkalmazásba az automatikus jelentéskészítéshez.
 
 ## GYIK szekció
-1. **Ki tudok nyerni képeket a dián lévő diagramokból?**
-   - Igen, amennyiben a diagram kódban elérhető a megfelelő indexek használatával.
-2. **Hogyan tudok választani a különböző diagramtípusok között?**
-   - Az adatábrázolási igények alapján válasszon – oszlopdiagramok összehasonlításokhoz, kördiagramok arányokhoz.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány diagramot lehet hozzáadni?**
-   - Gyakorlatilag a prezentáció fájlmérete és a teljesítménybeli szempontok korlátozzák.
-4. **Hogyan oldhatom meg a diagramkivonással kapcsolatos gyakori problémákat?**
-   - A kinyerés megkísérlése előtt győződjön meg arról, hogy a diagram nincs zárolva vagy védve a PowerPoint beállításaiban.
-5. **Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**
-   - A legtöbb forgatókönyvet jól kezeli, de nagyon nagy fájlok esetén érdemes lehet a diákat egyenként feldolgozni, így optimalizálva őket.
+
+**Ki tudok nyerni képeket a dián lévő diagramokból?**  
+Igen, amennyiben a diagram kódban elérhető a megfelelő indexek használatával.
+
+**Hogyan tudok választani a különböző diagramtípusok között?**  
+Az adatábrázolási igények alapján válasszon – oszlopdiagramok összehasonlításokhoz, kördiagramok arányokhoz.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány diagramot lehet hozzáadni?**  
+Gyakorlatilag a prezentáció fájlmérete és a teljesítménybeli szempontok korlátozzák.
+
+**Hogyan oldhatom meg a diagramkivonással kapcsolatos gyakori problémákat?**  
+A kinyerés megkísérlése előtt győződjön meg arról, hogy a diagram nincs zárolva vagy védve a PowerPoint beállításaiban.
+
+**Hatékonyan tudja az Aspose.Slides kezelni a nagyméretű prezentációkat?**  
+A legtöbb forgatókönyvet jól kezeli, de nagyon nagy fájlok esetén érdemes lehet a diákat egyenként feldolgozni, így optimalizálva őket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

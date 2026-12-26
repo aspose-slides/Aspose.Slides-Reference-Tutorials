@@ -140,11 +140,21 @@ Ya domina el control del sonido en los efectos de animación con Aspose.Slides p
 ¡Siéntete libre de implementar estas soluciones en tus proyectos y compartir cualquier comentario o pregunta que puedas tener!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el? `StopPreviousSound` ¿propiedad?** Detiene cualquier sonido anterior cuando se activa un nuevo efecto de animación en una diapositiva.
-2. **¿Cómo instalo Aspose.Slides para .NET?** Usar `.NET CLI`, la consola del administrador de paquetes o la interfaz de usuario de NuGet, como se demostró anteriormente en esta guía.
-3. **Poder `StopPreviousSound` ¿Se puede utilizar con todo tipo de sonidos?** Sí, funciona con cualquier sonido asociado con efectos de animación en una diapositiva.
-4. **¿Dónde puedo encontrar más recursos para Aspose.Slides?** Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) y otros enlaces de recursos proporcionados.
-5. **¿Qué debo hacer si mi presentación no se guarda correctamente?** Asegúrese de que todas las rutas de archivos sean correctas y verifique sus permisos para escribir archivos en el directorio especificado.
+
+**¿Qué es el? `StopPreviousSound` ¿propiedad?**  
+Detiene cualquier sonido anterior cuando se activa un nuevo efecto de animación en una diapositiva.
+
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Usar `.NET CLI`, la consola del administrador de paquetes o la interfaz de usuario de NuGet, como se demostró anteriormente en esta guía.
+
+**Poder `StopPreviousSound` ¿Se puede utilizar con todo tipo de sonidos?**  
+Sí, funciona con cualquier sonido asociado con efectos de animación en una diapositiva.
+
+**¿Dónde puedo encontrar más recursos para Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/net/) y otros enlaces de recursos proporcionados.
+
+**¿Qué debo hacer si mi presentación no se guarda correctamente?**  
+Asegúrese de que todas las rutas de archivos sean correctas y verifique sus permisos para escribir archivos en el directorio especificado.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

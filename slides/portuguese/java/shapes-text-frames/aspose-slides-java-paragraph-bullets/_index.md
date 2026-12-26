@@ -156,16 +156,21 @@ Implementar marcadores de parágrafo com o Aspose.Slides em Java é um processo 
 Pronto para levar suas apresentações para o próximo nível? Experimente implementar esses recursos hoje mesmo e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **Como posso personalizar ainda mais os símbolos de marcadores no Aspose.Slides?**
-   - Você pode modificar caracteres, cores e tamanhos de marcadores usando os métodos disponíveis na classe ParagraphFormat.
-2. **Posso usar marcadores numerados para sublistas?**
-   - Sim, você pode criar listas numeradas aninhadas adicionando parágrafos adicionais com diferentes estilos ou níveis de recuo.
-3. **E se o desempenho da minha apresentação piorar com o tempo?**
-   - Descarte regularmente os objetos de apresentação e mantenha sua biblioteca Aspose.Slides atualizada para um desempenho ideal.
-4. **Há limitações quanto ao número de slides que posso criar?**
-   - Embora o Aspose.Slides suporte um grande número de slides, sempre considere os limites de memória do sistema ao trabalhar com apresentações extensas.
-5. **Como lidar com problemas de licenciamento?**
-   - Para acesso temporário durante a avaliação, solicite uma licença temporária no site da Aspose. Há opções de compra disponíveis para uso a longo prazo.
+
+**Como posso personalizar ainda mais os símbolos de marcadores no Aspose.Slides?**  
+Você pode modificar caracteres, cores e tamanhos de marcadores usando os métodos disponíveis na classe ParagraphFormat.
+
+**Posso usar marcadores numerados para sublistas?**  
+Sim, você pode criar listas numeradas aninhadas adicionando parágrafos adicionais com diferentes estilos ou níveis de recuo.
+
+**E se o desempenho da minha apresentação piorar com o tempo?**  
+Descarte regularmente os objetos de apresentação e mantenha sua biblioteca Aspose.Slides atualizada para um desempenho ideal.
+
+**Há limitações quanto ao número de slides que posso criar?**  
+Embora o Aspose.Slides suporte um grande número de slides, sempre considere os limites de memória do sistema ao trabalhar com apresentações extensas.
+
+**Como lidar com problemas de licenciamento?**  
+Para acesso temporário durante a avaliação, solicite uma licença temporária no site da Aspose. Há opções de compra disponíveis para uso a longo prazo.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)

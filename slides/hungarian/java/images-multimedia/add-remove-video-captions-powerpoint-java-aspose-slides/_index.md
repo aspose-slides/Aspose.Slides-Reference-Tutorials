@@ -173,16 +173,21 @@ Mostanra már alaposan el kell ismerned, hogyan adhatsz hozzá és távolíthats
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides legújabb verziója Java-hoz?**
-   - A kézikönyv legújabb verziója a 25.4, de ellenőrizze [Aspose kiadások](https://releases.aspose.com/slides/java/) frissítésekért.
-2. **Hogyan kezelhetem a feliratokkal ellátott nagyméretű videofájlokat PowerPointban?**
-   - Használjon pufferelt adatfolyamokat és optimalizálja a fájlelérési utakat a memória hatékony kezelése érdekében.
-3. **Hozzáadhatok több feliratsávot egyetlen VideoFrame-hez?**
-   - Igen, az Aspose.Slides támogatja több feliratsáv hozzáadását a tartalom akadálymentesítése érdekében.
-4. **Milyen formátumok támogatottak a feliratfájlok esetében?**
-   - Elsősorban a VTT formátumot használjuk, de ügyeljünk a prezentációs igényeinkkel való kompatibilitásra.
-5. **Támogatja az Aspose.Slides a feliratokban a különböző nyelveket?**
-   - Igen, közvetlenül a videokockákba is beágyazhat többnyelvű feliratokat.
+
+**Mi az Aspose.Slides legújabb verziója Java-hoz?**  
+A kézikönyv legújabb verziója a 25.4, de ellenőrizze [Aspose kiadások](https://releases.aspose.com/slides/java/) frissítésekért.
+
+**Hogyan kezelhetem a feliratokkal ellátott nagyméretű videofájlokat PowerPointban?**  
+Használjon pufferelt adatfolyamokat és optimalizálja a fájlelérési utakat a memória hatékony kezelése érdekében.
+
+**Hozzáadhatok több feliratsávot egyetlen VideoFrame-hez?**  
+Igen, az Aspose.Slides támogatja több feliratsáv hozzáadását a tartalom akadálymentesítése érdekében.
+
+**Milyen formátumok támogatottak a feliratfájlok esetében?**  
+Elsősorban a VTT formátumot használjuk, de ügyeljünk a prezentációs igényeinkkel való kompatibilitásra.
+
+**Támogatja az Aspose.Slides a feliratokban a különböző nyelveket?**  
+Igen, közvetlenül a videokockákba is beágyazhat többnyelvű feliratokat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/java/)

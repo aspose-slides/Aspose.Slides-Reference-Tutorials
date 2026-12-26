@@ -107,11 +107,21 @@ Tutorial ini menunjukkan cara memuat font eksternal menggunakan Aspose.Slides un
 Jelajahi lebih banyak fitur Aspose.Slides atau integrasikan elemen kustom lainnya ke dalam presentasi Anda.
 
 ## Bagian FAQ
-1. **Format font apa yang didukung oleh Aspose.Slides?** TrueType (TTF) dan OpenType (OTF).
-2. **Bagaimana cara memastikan font dimuat dengan benar?** Verifikasi jalur berkas, kompatibilitas format, dan tangani pengecualian.
-3. **Bisakah saya memuat beberapa font dalam satu presentasi?** Ya, ulangi proses pemuatan sesuai kebutuhan.
-4. **Apakah ada batasan berapa banyak font yang dapat ditangani Aspose.Slides?** Tidak ada batasan yang tegas, tetapi pertimbangkan dampaknya pada kinerja.
-5. **Apa yang harus saya lakukan jika font saya tidak ditampilkan dengan benar?** Periksa kesalahan selama pemuatan, verifikasi format, dan lihat dokumentasi atau forum dukungan.
+
+**Format font apa yang didukung oleh Aspose.Slides?**  
+TrueType (TTF) dan OpenType (OTF).
+
+**Bagaimana cara memastikan font dimuat dengan benar?**  
+Verifikasi jalur berkas, kompatibilitas format, dan tangani pengecualian.
+
+**Bisakah saya memuat beberapa font dalam satu presentasi?**  
+Ya, ulangi proses pemuatan sesuai kebutuhan.
+
+**Apakah ada batasan berapa banyak font yang dapat ditangani Aspose.Slides?**  
+Tidak ada batasan yang tegas, tetapi pertimbangkan dampaknya pada kinerja.
+
+**Apa yang harus saya lakukan jika font saya tidak ditampilkan dengan benar?**  
+Periksa kesalahan selama pemuatan, verifikasi format, dan lihat dokumentasi atau forum dukungan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

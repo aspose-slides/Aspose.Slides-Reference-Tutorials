@@ -132,16 +132,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan állíthatsz be diák hátterét az 
 Fedezd fel az Aspose.Slides további funkcióit, például animációk hozzáadását vagy multimédiás elemek integrálását a diákba. Kísérletezz különböző háttérszínekkel, hogy megtaláld, mi működik a legjobban a közönséged számára.
 
 ## GYIK szekció
-1. **Mi a célja a dia háttérszínének beállításának?**
-   - Fokozza a vizuális vonzerőt, és konkrét témákat vagy érzelmeket közvetíthet.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
-3. **Hogyan tudom a háttérszínt kéktől eltérőre módosítani?**
-   - Egyszerűen cserélje ki `System.Drawing.Color.Blue` a kívánt színnel.
-4. **Lehetséges színátmenetes háttereket beállítani egyszínű helyett?**
-   - Igen, az Aspose.Slides különféle kitöltési típusokat támogat, beleértve a színátmeneteket is.
-5. **Mi van, ha a könyvtár elérési útjai helytelenek?**
-   - A fájlok mentése előtt győződjön meg arról, hogy a megadott könyvtárak léteznek, vagy hozza létre őket.
+
+**Mi a célja a dia háttérszínének beállításának?**  
+Fokozza a vizuális vonzerőt, és konkrét témákat vagy érzelmeket közvetíthet.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
+
+**Hogyan tudom a háttérszínt kéktől eltérőre módosítani?**  
+Egyszerűen cserélje ki `System.Drawing.Color.Blue` a kívánt színnel.
+
+**Lehetséges színátmenetes háttereket beállítani egyszínű helyett?**  
+Igen, az Aspose.Slides különféle kitöltési típusokat támogat, beleértve a színátmeneteket is.
+
+**Mi van, ha a könyvtár elérési útjai helytelenek?**  
+A fájlok mentése előtt győződjön meg arról, hogy a megadott könyvtárak léteznek, vagy hozza létre őket.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

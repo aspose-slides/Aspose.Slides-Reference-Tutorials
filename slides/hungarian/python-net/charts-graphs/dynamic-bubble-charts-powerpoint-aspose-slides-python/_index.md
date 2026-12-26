@@ -141,20 +141,20 @@ Készen állsz a továbblépésre? Fedezz fel további diagramtípusokat, vagy s
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és konvertálásához.
 
-2. **Hogyan tudom 150%-on túl módosítani a buborékok méretét?**
-   - Állítsa be a `bubble_size_scale` tulajdonságot a kívánt értékre, ésszerű keretek között, hogy megőrizze az olvashatóságot.
+**Hogyan tudom 150%-on túl módosítani a buborékok méretét?**  
+Állítsa be a `bubble_size_scale` tulajdonságot a kívánt értékre, ésszerű keretek között, hogy megőrizze az olvashatóságot.
 
-3. **Az Aspose.Slides hatékonyan tudja kezelni a nagy adathalmazokat?**
-   - Igen, megfelelő optimalizálással és struktúrával jelentős adatmennyiségeket képes hatékonyan kezelni.
+**Az Aspose.Slides hatékonyan tudja kezelni a nagy adathalmazokat?**  
+Igen, megfelelő optimalizálással és struktúrával jelentős adatmennyiségeket képes hatékonyan kezelni.
 
-4. **Hol találok további, az Aspose.Slides által támogatott diagramtípusokat?**
-   - Lásd a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) a diagrambeállítások átfogó listájáért.
+**Hol találok további, az Aspose.Slides által támogatott diagramtípusokat?**  
+Lásd a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) a diagrambeállítások átfogó listájáért.
 
-5. **Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**
-   - Ellenőrizze a fájl elérési útját és jogosultságait, és győződjön meg arról, hogy rendelkezik a szükséges írási hozzáféréssel a könyvtárban.
+**Mit tegyek, ha a prezentációm nem mentődik el megfelelően?**  
+Ellenőrizze a fájl elérési útját és jogosultságait, és győződjön meg arról, hogy rendelkezik a szükséges írási hozzáféréssel a könyvtárban.
 
 ## Erőforrás
 

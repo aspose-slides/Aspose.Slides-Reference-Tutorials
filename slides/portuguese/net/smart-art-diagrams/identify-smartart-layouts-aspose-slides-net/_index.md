@@ -146,20 +146,20 @@ Para explorar mais os recursos do Aspose.Slides, considere consultar sua extensa
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para avaliar os recursos da biblioteca.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito para avaliar os recursos da biblioteca.
 
-2. **Como lidar com diferentes layouts SmartArt?**
-   - Use verificações condicionais em `smartArt.Layout` para processar vários tipos de layout adequadamente.
+**Como lidar com diferentes layouts SmartArt?**  
+Use verificações condicionais em `smartArt.Layout` para processar vários tipos de layout adequadamente.
 
-3. **O que devo fazer se minha apresentação não carregar?**
-   - Verifique se o caminho do arquivo está correto e verifique se há problemas de permissão de acesso.
+**O que devo fazer se minha apresentação não carregar?**  
+Verifique se o caminho do arquivo está correto e verifique se há problemas de permissão de acesso.
 
-4. **O Aspose.Slides é compatível com todas as versões do PowerPoint?**
-   - Ele suporta uma ampla variedade de formatos do PowerPoint, mas sempre verifique a compatibilidade com a versão mais recente.
+**O Aspose.Slides é compatível com todas as versões do PowerPoint?**  
+Ele suporta uma ampla variedade de formatos do PowerPoint, mas sempre verifique a compatibilidade com a versão mais recente.
 
-5. **Como otimizo o desempenho ao processar arquivos grandes?**
-   - Concentre-se nos slides e formas necessários, gerencie os recursos com cuidado e considere operações assíncronas.
+**Como otimizo o desempenho ao processar arquivos grandes?**  
+Concentre-se nos slides e formas necessários, gerencie os recursos com cuidado e considere operações assíncronas.
 
 ## Recursos
 

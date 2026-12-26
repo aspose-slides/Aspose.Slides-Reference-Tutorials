@@ -115,16 +115,21 @@ Aspose.Slides for Python kullanarak PowerPoint dışa aktarmalarında JavaScript
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Sunumumda diğer bağlantı türlerini atlayabilir miyim?**
-   - Şu anda, seçenek JavaScript bağlantılarına özgüdür. Ancak, içerik üzerinde daha geniş denetim için diğer Aspose.Slides ayarlarını keşfedebilirsiniz.
-2. **İhracat sırasında hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarını doğrulayın ve kitaplık sürümünüzün özelliği desteklediğinden emin olun. Ayrıntılı bilgi için hata günlüklerini kontrol edin.
-3. **Bu özellik Aspose.Slides'ın tüm sürümlerinde mevcut mu?**
-   - Özellik kullanılabilirliği değişiklik gösterebilir; desteklenen özellikler hakkında ayrıntılı bilgi için en son sürüm notlarına bakın.
-4. **Bağlantıları atlamak performansı nasıl artırır?**
-   - Dosya boyutunu ve karmaşıklığını azaltarak daha hızlı yükleme sürelerine ve daha sorunsuz bir kullanıcı deneyimine yol açar.
-5. **Birden fazla ihracat seçeneğini aynı anda uygulayabilir miyim?**
-   - Evet, çeşitli yapılandırmalar yapabilirsiniz `PptxOptions` İhracat sürecinizi hassas bir şekilde uyarlamak için ayarlar.
+
+**Sunumumda diğer bağlantı türlerini atlayabilir miyim?**  
+Şu anda, seçenek JavaScript bağlantılarına özgüdür. Ancak, içerik üzerinde daha geniş denetim için diğer Aspose.Slides ayarlarını keşfedebilirsiniz.
+
+**İhracat sırasında hatalarla karşılaşırsam ne olur?**  
+Dosya yollarını doğrulayın ve kitaplık sürümünüzün özelliği desteklediğinden emin olun. Ayrıntılı bilgi için hata günlüklerini kontrol edin.
+
+**Bu özellik Aspose.Slides'ın tüm sürümlerinde mevcut mu?**  
+Özellik kullanılabilirliği değişiklik gösterebilir; desteklenen özellikler hakkında ayrıntılı bilgi için en son sürüm notlarına bakın.
+
+**Bağlantıları atlamak performansı nasıl artırır?**  
+Dosya boyutunu ve karmaşıklığını azaltarak daha hızlı yükleme sürelerine ve daha sorunsuz bir kullanıcı deneyimine yol açar.
+
+**Birden fazla ihracat seçeneğini aynı anda uygulayabilir miyim?**  
+Evet, çeşitli yapılandırmalar yapabilirsiniz `PptxOptions` İhracat sürecinizi hassas bir şekilde uyarlamak için ayarlar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

@@ -150,20 +150,20 @@ Tutorial ini menyediakan panduan langkah demi langkah tentang pemformatan teks d
 
 ## Bagian FAQ (H2)
 
-1. **Bisakah saya memformat teks dalam sel di beberapa baris secara bersamaan?**
-   - Ya, ulangi baris-baris yang ingin Anda ubah dalam satu lingkaran.
+**Bisakah saya memformat teks dalam sel di beberapa baris secara bersamaan?**  
+Ya, ulangi baris-baris yang ingin Anda ubah dalam satu lingkaran.
 
-2. **Bagaimana jika tabel saya tidak ada pada slide pertama?**
-   - Akses melalui indeksnya: `presentation.slides[index].shapes[0]`.
+**Bagaimana jika tabel saya tidak ada pada slide pertama?**  
+Akses melalui indeksnya: `presentation.slides[index].shapes[0]`.
 
-3. **Bagaimana cara mengubah warna teks di Aspose.Slides Python?**
-   - Menggunakan `PortionFormat().fill_format.fill_type` dan atur warna yang diinginkan.
+**Bagaimana cara mengubah warna teks di Aspose.Slides Python?**  
+Menggunakan `PortionFormat().fill_format.fill_type` dan atur warna yang diinginkan.
 
-4. **Apakah mungkin untuk menerapkan format tebal menggunakan Aspose.Slides?**
-   - Ya, gunakan `portion_format.font_bold = slides.NullableBool.True`.
+**Apakah mungkin untuk menerapkan format tebal menggunakan Aspose.Slides?**  
+Ya, gunakan `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Apa batasan pemformatan teks dengan Aspose.Slides Python?**
-   - Meskipun serbaguna, beberapa efek font yang sangat khusus mungkin memerlukan penyesuaian manual di PowerPoint.
+**Apa batasan pemformatan teks dengan Aspose.Slides Python?**  
+Meskipun serbaguna, beberapa efek font yang sangat khusus mungkin memerlukan penyesuaian manual di PowerPoint.
 
 ## Sumber daya
 

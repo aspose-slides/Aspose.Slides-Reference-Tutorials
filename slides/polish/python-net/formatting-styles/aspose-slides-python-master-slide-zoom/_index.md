@@ -124,19 +124,19 @@ Gotowy do zastosowania tych umiejętności? Wypróbuj je w swoim następnym proj
 
 ## Sekcja FAQ
 
-1. **Jaki jest domyślny poziom powiększenia slajdów w Aspose.Slides?**
+**Jaki jest domyślny poziom powiększenia slajdów w Aspose.Slides?**  
 Domyślny poziom powiększenia wynosi 100%, co oznacza, że powiększenie nie jest stosowane, chyba że określono inaczej.
 
-2. **Czy mogę ustawić różne poziomy powiększenia dla poszczególnych slajdów?**
+**Czy mogę ustawić różne poziomy powiększenia dla poszczególnych slajdów?**  
 Tak, możesz przeglądać każdy slajd i stosować określone ustawienia powiększenia w razie potrzeby.
 
-3. **Jak efektywnie obsługiwać prezentacje z dużą liczbą slajdów?**
+**Jak efektywnie obsługiwać prezentacje z dużą liczbą slajdów?**  
 Wykorzystaj wydajne mechanizmy ładowania Aspose.Slides, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-4. **Czy możliwe jest zautomatyzowanie generowania poziomów powiększenia na podstawie rozmiaru treści?**
+**Czy możliwe jest zautomatyzowanie generowania poziomów powiększenia na podstawie rozmiaru treści?**  
 Chociaż zalecana jest konfiguracja ręczna, można utworzyć skrypty, które dostosują powiększenie na podstawie wymiarów slajdu.
 
-5. **Jakie są najlepsze praktyki integrowania Aspose.Slides z innymi aplikacjami?**
+**Jakie są najlepsze praktyki integrowania Aspose.Slides z innymi aplikacjami?**  
 Użyj interfejsów API i rozwiązań middleware, aby płynnie łączyć prezentacje na różnych platformach.
 
 ## Zasoby

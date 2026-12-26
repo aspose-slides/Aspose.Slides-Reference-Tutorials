@@ -169,7 +169,9 @@ Sie verfügen nun über eine solide Grundlage zum Erstellen, Anpassen und Speich
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Diagrammkonfigurationen oder erkunden Sie zusätzliche Funktionen in Aspose.Slides, um Ihre Präsentationen weiter anzupassen.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
-2. **Kann ich diese Bibliothek mit anderen Diagrammtypen verwenden?**
-   - Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen. Weitere Einzelheiten finden Sie in der Dokumentation.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` um es zu Ihrer Umgebung hinzuzufügen.
+
+**Kann ich diese Bibliothek mit anderen Diagrammtypen verwenden?**  
+Ja, Aspose.Slides unterstützt verschiedene Diagrammtypen. Weitere Einzelheiten finden Sie in der Dokumentation.

@@ -107,16 +107,21 @@ Bạn đã học cách tạo hình thu nhỏ trong PowerPoint bằng Aspose.Slid
 Bạn đã sẵn sàng chưa? Hãy thử và xem cách bạn có thể cải thiện bài thuyết trình PowerPoint của mình ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng của nó.
-3. **Làm thế nào để xử lý nhiều slide trong bài thuyết trình của tôi?**
-   - Lặp lại qua `presentation.slides` và áp dụng logic tạo hình thu nhỏ cho phù hợp.
-4. **Những định dạng nào được hỗ trợ để lưu hình thu nhỏ?**
-   - Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG, v.v.
-5. **Tôi có thể tùy chỉnh kích thước của hình thu nhỏ không?**
-   - Có, điều chỉnh các thông số chiều rộng và chiều cao trong `get_image(...)` để thay đổi kích thước hình thu nhỏ.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện để tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng của nó.
+
+**Làm thế nào để xử lý nhiều slide trong bài thuyết trình của tôi?**  
+Lặp lại qua `presentation.slides` và áp dụng logic tạo hình thu nhỏ cho phù hợp.
+
+**Những định dạng nào được hỗ trợ để lưu hình thu nhỏ?**  
+Aspose.Slides hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG, v.v.
+
+**Tôi có thể tùy chỉnh kích thước của hình thu nhỏ không?**  
+Có, điều chỉnh các thông số chiều rộng và chiều cao trong `get_image(...)` để thay đổi kích thước hình thu nhỏ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

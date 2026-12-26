@@ -152,16 +152,21 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 为了进一步探索 Aspose.Slides 的功能，请考虑尝试动画或过渡等其他功能。
 
 ## 常见问题解答部分
-1. **使用 Aspose.Slides 的主要好处是什么？**
-   - 它提供了一个全面的 API，用于以编程方式创建和操作 PowerPoint 文件。
-2. **我可以将图案应用到矩形以外的形状吗？**
-   - 是的，图案填充可以应用于 Aspose.Slides 支持的任何形状类型。
-3. **如果我的演示文稿无法正确保存怎么办？**
-   - 检查您的文件路径是否正确并确保您具有必要的写入权限。
-4. **如何动态改变图案样式？**
-   - 使用类似以下的属性 `PatternFormat.PatternStyle` 以编程方式设置不同的样式。
-5. **在哪里可以找到更多 Aspose.Slides 使用示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和代码示例。
+
+**使用 Aspose.Slides 的主要好处是什么？**  
+它提供了一个全面的 API，用于以编程方式创建和操作 PowerPoint 文件。
+
+**我可以将图案应用到矩形以外的形状吗？**  
+是的，图案填充可以应用于 Aspose.Slides 支持的任何形状类型。
+
+**如果我的演示文稿无法正确保存怎么办？**  
+检查您的文件路径是否正确并确保您具有必要的写入权限。
+
+**如何动态改变图案样式？**  
+使用类似以下的属性 `PatternFormat.PatternStyle` 以编程方式设置不同的样式。
+
+**在哪里可以找到更多 Aspose.Slides 使用示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得详细的指南和代码示例。
 
 ## 资源
 - **文档**： [Aspose Slides .NET 参考](https://reference.aspose.com/slides/net/)

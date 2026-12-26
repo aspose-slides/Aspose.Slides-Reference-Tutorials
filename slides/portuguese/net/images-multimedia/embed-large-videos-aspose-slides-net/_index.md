@@ -127,20 +127,20 @@ Como próximos passos, explore outros recursos, como transições de slides ou i
 
 ## Seção de perguntas frequentes
 
-1. **O que é um blob nesse contexto?**
-   - Um blob se refere a um objeto binário grande, como um arquivo de vídeo, incorporado à sua apresentação.
+**O que é um blob nesse contexto?**  
+Um blob se refere a um objeto binário grande, como um arquivo de vídeo, incorporado à sua apresentação.
 
-2. **Posso usar o Aspose.Slides para .NET em todos os sistemas operacionais?**
-   - Sim, ele pode ser usado no Windows, macOS e Linux com os ambientes de execução necessários.
+**Posso usar o Aspose.Slides para .NET em todos os sistemas operacionais?**  
+Sim, ele pode ser usado no Windows, macOS e Linux com os ambientes de execução necessários.
 
-3. **Como lidar com erros ao adicionar vídeos?**
-   - Certifique-se de que o caminho do arquivo de vídeo esteja correto e acessível. Verifique se há memória suficiente para processar arquivos grandes.
+**Como lidar com erros ao adicionar vídeos?**  
+Certifique-se de que o caminho do arquivo de vídeo esteja correto e acessível. Verifique se há memória suficiente para processar arquivos grandes.
 
-4. **Quais formatos o Aspose.Slides suporta para incorporação de vídeos?**
-   - Ele suporta vários formatos como MP4, AVI, WMV, etc., mas verifique a compatibilidade com seu caso de uso específico.
+**Quais formatos o Aspose.Slides suporta para incorporação de vídeos?**  
+Ele suporta vários formatos como MP4, AVI, WMV, etc., mas verifique a compatibilidade com seu caso de uso específico.
 
-5. **Existe um limite para o tamanho do vídeo que posso adicionar?**
-   - Embora não exista um limite de tamanho explícito, arquivos maiores exigem mais memória e poder de processamento; certifique-se de que seu sistema pode lidar com eles de forma eficiente.
+**Existe um limite para o tamanho do vídeo que posso adicionar?**  
+Embora não exista um limite de tamanho explícito, arquivos maiores exigem mais memória e poder de processamento; certifique-se de que seu sistema pode lidar com eles de forma eficiente.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

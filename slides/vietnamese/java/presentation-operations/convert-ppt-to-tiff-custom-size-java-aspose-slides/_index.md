@@ -118,16 +118,22 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chuyển đổi b�
 - Khám phá thêm các khả năng tích hợp trong các hệ thống hoặc ứng dụng lớn hơn.
 Sẵn sàng nâng cao kỹ năng chuyển đổi bài thuyết trình của bạn lên một tầm cao mới? Hãy bắt đầu thực hiện các kỹ thuật này ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý bài thuyết trình, bao gồm tạo, chỉnh sửa, chuyển đổi, v.v.
-2. **Làm thế nào để tôi có thể dùng thử Aspose.Slides miễn phí?**
-   - Ghé thăm [Trang web Aspose](https://releases.aspose.com/slides/java/) để tải xuống gói dùng thử miễn phí.
-3. **Tôi có thể tùy chỉnh kích thước đầu ra TIFF bằng Aspose.Slides không?**
-   - Có, bạn có thể chỉ định kích thước hình ảnh tùy chỉnh với `TiffOptions`.
-4. **Những vấn đề thường gặp khi chuyển đổi PPT sang TIFF trong Java là gì?**
-   - Các vấn đề thường liên quan đến cấu hình đường dẫn không chính xác hoặc không phân bổ tài nguyên đúng cách.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi chuyển đổi các bài thuyết trình lớn?**
-   - Sử dụng cài đặt DPI phù hợp và đảm bảo quản lý tài nguyên hiệu quả bằng cách phân bổ các đối tượng một cách chính xác.
+
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý bài thuyết trình, bao gồm tạo, chỉnh sửa, chuyển đổi, v.v.
+
+**Làm thế nào để tôi có thể dùng thử Aspose.Slides miễn phí?**  
+Ghé thăm [Trang web Aspose](https://releases.aspose.com/slides/java/) để tải xuống gói dùng thử miễn phí.
+
+**Tôi có thể tùy chỉnh kích thước đầu ra TIFF bằng Aspose.Slides không?**  
+Có, bạn có thể chỉ định kích thước hình ảnh tùy chỉnh với `TiffOptions`.
+
+**Những vấn đề thường gặp khi chuyển đổi PPT sang TIFF trong Java là gì?**  
+Các vấn đề thường liên quan đến cấu hình đường dẫn không chính xác hoặc không phân bổ tài nguyên đúng cách.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi chuyển đổi các bài thuyết trình lớn?**  
+Sử dụng cài đặt DPI phù hợp và đảm bảo quản lý tài nguyên hiệu quả bằng cách phân bổ các đối tượng một cách chính xác.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)

@@ -151,20 +151,20 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie noch heute aus
 
 ## FAQ-Bereich
 
-1. **Was ist ein InterruptionToken in Aspose.Slides?**
-   - Ein `InterruptionToken` ermöglicht Ihnen die Steuerung des Ausführungsflusses lang andauernder Aufgaben und bietet eine Möglichkeit, diese ordnungsgemäß anzuhalten oder zu stoppen.
+**Was ist ein InterruptionToken in Aspose.Slides?**  
+Ein `InterruptionToken` ermöglicht Ihnen die Steuerung des Ausführungsflusses lang andauernder Aufgaben und bietet eine Möglichkeit, diese ordnungsgemäß anzuhalten oder zu stoppen.
 
-2. **Wie gehe ich mit Ausnahmen während einer Unterbrechung um?**
-   - Implementieren Sie Try-Catch-Blöcke in Ihrer Aufgabenlogik, um potenzielle Unterbrechungen reibungslos zu bewältigen und Ressourcen nach Bedarf freizugeben.
+**Wie gehe ich mit Ausnahmen während einer Unterbrechung um?**  
+Implementieren Sie Try-Catch-Blöcke in Ihrer Aufgabenlogik, um potenzielle Unterbrechungen reibungslos zu bewältigen und Ressourcen nach Bedarf freizugeben.
 
-3. **Können InterruptionTokens für verschiedene Aufgaben wiederverwendet werden?**
-   - Ja, Token können wiederverwendet werden, stellen Sie jedoch sicher, dass sie für jede neue Aufgabeninstanz korrekt zurückgesetzt werden.
+**Können InterruptionTokens für verschiedene Aufgaben wiederverwendet werden?**  
+Ja, Token können wiederverwendet werden, stellen Sie jedoch sicher, dass sie für jede neue Aufgabeninstanz korrekt zurückgesetzt werden.
 
-4. **Welche Einschränkungen gibt es bei der Verwendung von InterruptionTokens mit Aspose.Slides?**
-   - Obwohl sie sehr effektiv sind, funktionieren Unterbrechungstoken hauptsächlich in .NET-Umgebungen und erfordern in Multithread-Anwendungen möglicherweise eine zusätzliche Handhabung.
+**Welche Einschränkungen gibt es bei der Verwendung von InterruptionTokens mit Aspose.Slides?**  
+Obwohl sie sehr effektiv sind, funktionieren Unterbrechungstoken hauptsächlich in .NET-Umgebungen und erfordern in Multithread-Anwendungen möglicherweise eine zusätzliche Handhabung.
 
-5. **Wie verbessert eine Unterbrechung die Anwendungsleistung?**
-   - Indem Aufgaben nach Bedarf angehalten oder gestoppt werden können, können durch Unterbrechungen Ressourcen für andere Vorgänge freigegeben und so die allgemeine Reaktionsfähigkeit der Anwendung verbessert werden.
+**Wie verbessert eine Unterbrechung die Anwendungsleistung?**  
+Indem Aufgaben nach Bedarf angehalten oder gestoppt werden können, können durch Unterbrechungen Ressourcen für andere Vorgänge freigegeben und so die allgemeine Reaktionsfähigkeit der Anwendung verbessert werden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

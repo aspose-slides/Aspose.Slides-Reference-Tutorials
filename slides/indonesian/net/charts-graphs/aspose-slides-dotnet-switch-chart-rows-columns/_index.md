@@ -160,16 +160,20 @@ Mengganti baris dan kolom dalam bagan menggunakan Aspose.Slides for .NET merupak
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengganti baris dan kolom di semua bagan presentasi?**
-   - Ulangi setiap slide, identifikasi bagan, dan terapkan `SwitchRowColumn()` metode.
-2. **Bisakah fitur ini menangani kumpulan data besar?**
-   - Ya, tetapi optimalkan kinerja dengan mengelola memori secara efektif seperti yang dibahas.
-3. **Apa yang terjadi jika data grafik kosong?**
-   - Metode ini akan dijalankan tanpa kesalahan; namun, tidak akan memengaruhi visualisasi hingga data terisi.
-4. **Apakah ini kompatibel dengan framework .NET lainnya?**
-   - Aspose.Slides untuk .NET mendukung beberapa versi .NET; periksa catatan kompatibilitas dalam dokumentasi.
-5. **Bagaimana saya dapat kembali ke orientasi baris-kolom asli?**
-   - Terapkan kembali `SwitchRowColumn()` metode lagi pada data grafik yang sama.
+**Bagaimana cara mengganti baris dan kolom di semua bagan presentasi?**  
+Ulangi setiap slide, identifikasi bagan, dan terapkan `SwitchRowColumn()` metode.
+
+**Bisakah fitur ini menangani kumpulan data besar?**  
+Ya, tetapi optimalkan kinerja dengan mengelola memori secara efektif seperti yang dibahas.
+
+**Apa yang terjadi jika data grafik kosong?**  
+Metode ini akan dijalankan tanpa kesalahan; namun, tidak akan memengaruhi visualisasi hingga data terisi.
+
+**Apakah ini kompatibel dengan framework .NET lainnya?**  
+Aspose.Slides untuk .NET mendukung beberapa versi .NET; periksa catatan kompatibilitas dalam dokumentasi.
+
+**Bagaimana saya dapat kembali ke orientasi baris-kolom asli?**  
+Terapkan kembali `SwitchRowColumn()` metode lagi pada data grafik yang sama.
 
 ## Sumber daya
 

@@ -144,16 +144,21 @@ Aspose.Slides'ın kapsamlı belgelerini inceleyerek veya slayt düzenleme ve PDF
 Bu teknikleri bir sonraki projenizde uygulamaya çalışın ve iş akışınızı ne kadar kolaylaştırdıklarını görün!
 
 ## SSS Bölümü
-1. **PowerPoint'te özel özellik nedir?**
-   - Özel özellikler, sunum hakkında ek meta verileri depolayan anahtar-değer çiftleridir.
-2. **Aspose.Slides büyük sunumlarda kullanılabilir mi?**
-   - Evet, ancak kaynak kullanımını optimize etmek için performans ipuçlarını göz önünde bulundurun.
-3. **Yeni özel özellikler eklemek mümkün mü?**
-   - Kesinlikle! Yeni özel özellikler oluşturabilir ve ayarlayabilirsiniz. `documentProperties.AddCustomPropertyValue`.
-4. **Emlak değişikliği sırasında oluşan hataları nasıl çözerim?**
-   - Dosya erişim sorunları veya geçersiz işlemler gibi istisnaları yönetmek için try-catch bloklarını uygulayın.
-5. **Aspose.Slides diğer .NET kütüphaneleriyle entegre edilebilir mi?**
-   - Evet, .NET ekosistemine kusursuz entegrasyon için tasarlanmıştır.
+
+**PowerPoint'te özel özellik nedir?**  
+Özel özellikler, sunum hakkında ek meta verileri depolayan anahtar-değer çiftleridir.
+
+**Aspose.Slides büyük sunumlarda kullanılabilir mi?**  
+Evet, ancak kaynak kullanımını optimize etmek için performans ipuçlarını göz önünde bulundurun.
+
+**Yeni özel özellikler eklemek mümkün mü?**  
+Kesinlikle! Yeni özel özellikler oluşturabilir ve ayarlayabilirsiniz. `documentProperties.AddCustomPropertyValue`.
+
+**Emlak değişikliği sırasında oluşan hataları nasıl çözerim?**  
+Dosya erişim sorunları veya geçersiz işlemler gibi istisnaları yönetmek için try-catch bloklarını uygulayın.
+
+**Aspose.Slides diğer .NET kütüphaneleriyle entegre edilebilir mi?**  
+Evet, .NET ekosistemine kusursuz entegrasyon için tasarlanmıştır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

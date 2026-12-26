@@ -143,20 +143,20 @@ Bây giờ bạn đã biết cách thiết lập ngôn ngữ văn bản mặc đ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi bài thuyết trình PowerPoint bằng Python.
-   
-2. **Làm thế nào để thiết lập ngôn ngữ văn bản khác ngoài tiếng Anh?**
-   - Sử dụng mã BCP-47 phù hợp (ví dụ: "fr-FR" cho tiếng Pháp).
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi bài thuyết trình PowerPoint bằng Python.
 
-3. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý và tối ưu hóa tài nguyên phù hợp.
+**Làm thế nào để thiết lập ngôn ngữ văn bản khác ngoài tiếng Anh?**  
+Sử dụng mã BCP-47 phù hợp (ví dụ: "fr-FR" cho tiếng Pháp).
 
-4. **LoadOptions trong Aspose.Slides là gì?**
-   - Đây là đối tượng cấu hình cho phép bạn chỉ định các thiết lập như ngôn ngữ văn bản mặc định khi tải bản trình bày.
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý và tối ưu hóa tài nguyên phù hợp.
 
-5. **Có cần thiết phải mua giấy phép cho mục đích phát triển không?**
-   - Có thể xin giấy phép tạm thời để thử nghiệm và phát triển trong thời gian ngắn mà không có hạn chế.
+**LoadOptions trong Aspose.Slides là gì?**  
+Đây là đối tượng cấu hình cho phép bạn chỉ định các thiết lập như ngôn ngữ văn bản mặc định khi tải bản trình bày.
+
+**Có cần thiết phải mua giấy phép cho mục đích phát triển không?**  
+Có thể xin giấy phép tạm thời để thử nghiệm và phát triển trong thời gian ngắn mà không có hạn chế.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

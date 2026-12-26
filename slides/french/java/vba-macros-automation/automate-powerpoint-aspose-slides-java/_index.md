@@ -167,17 +167,21 @@ En automatisant vos présentations PowerPoint avec Aspose.Slides pour Java, vous
 Prêt à améliorer vos compétences en présentation ? Essayez dès aujourd'hui d'appliquer ces solutions à vos projets !
 
 ## Section FAQ
-1. **Comment configurer Aspose.Slides si je suis nouveau sur Java ?**
-   - Commencez par installer JDK et configurer un IDE Java comme IntelliJ IDEA ou Eclipse.
-   
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
-3. **Quels formats de fichiers Aspose.Slides prend-il en charge pour l'entrée/sortie ?**
-   - Il prend en charge PPT, PPTX et d'autres formats de présentation populaires.
-4. **Comment gérer les erreurs lors du chargement des présentations ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions et garantir que les ressources sont libérées correctement.
-5. **Est-il possible d'automatiser les transitions de diapositives avec Aspose.Slides ?**
-   - Oui, vous pouvez configurer par programmation des transitions de diapositives pour un flux de présentation plus fluide.
+
+**Comment configurer Aspose.Slides si je suis nouveau sur Java ?**  
+Commencez par installer JDK et configurer un IDE Java comme IntelliJ IDEA ou Eclipse.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer les fonctionnalités de base.
+
+**Quels formats de fichiers Aspose.Slides prend-il en charge pour l'entrée/sortie ?**  
+Il prend en charge PPT, PPTX et d'autres formats de présentation populaires.
+
+**Comment gérer les erreurs lors du chargement des présentations ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et garantir que les ressources sont libérées correctement.
+
+**Est-il possible d'automatiser les transitions de diapositives avec Aspose.Slides ?**  
+Oui, vous pouvez configurer par programmation des transitions de diapositives pour un flux de présentation plus fluide.
 
 ## Ressources
 - [Documentation Java d'Aspose.Slides](https://reference.aspose.com/slides/java/)

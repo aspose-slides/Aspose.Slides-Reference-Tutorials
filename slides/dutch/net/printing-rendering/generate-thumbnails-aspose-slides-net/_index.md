@@ -123,16 +123,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u miniaturen voor diavormen kun
 Ontdek de extra functies van Aspose.Slides en overweeg de integratie ervan in grotere projecten waarvoor uitgebreide PowerPoint-beheeroplossingen nodig zijn.
 
 ## FAQ-sectie
-1. **Wat is het belangrijkste gebruik van het genereren van miniaturen in presentaties?**
-   - Miniaturen worden gebruikt om snel een voorvertoning van de inhoud te bekijken en zo de bruikbaarheid in webapplicaties of documentbeheersystemen te verbeteren.
-2. **Kan ik miniaturen genereren voor alle vormen op een dia?**
-   - Ja, herhaal `slide.Shapes` om afbeeldingen van elke vorm vast te leggen.
-3. **Zijn er licentievereisten voor Aspose.Slides?**
-   - Voor volledige functionaliteit is een licentie vereist. Overweeg om te beginnen met een gratis proefversie of tijdelijke licentie.
-4. **Welke bestandsformaten kunnen als miniaturen worden opgeslagen?**
-   - Veelgebruikte formaten zijn PNG, JPEG en BMP. Raadpleeg de `Save` Zie de documentatie van de methode voor meer details.
-5. **Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Optimaliseer het geheugengebruik door afbeeldingen en vormen direct na verwerking te verwijderen.
+
+**Wat is het belangrijkste gebruik van het genereren van miniaturen in presentaties?**  
+Miniaturen worden gebruikt om snel een voorvertoning van de inhoud te bekijken en zo de bruikbaarheid in webapplicaties of documentbeheersystemen te verbeteren.
+
+**Kan ik miniaturen genereren voor alle vormen op een dia?**  
+Ja, herhaal `slide.Shapes` om afbeeldingen van elke vorm vast te leggen.
+
+**Zijn er licentievereisten voor Aspose.Slides?**  
+Voor volledige functionaliteit is een licentie vereist. Overweeg om te beginnen met een gratis proefversie of tijdelijke licentie.
+
+**Welke bestandsformaten kunnen als miniaturen worden opgeslagen?**  
+Veelgebruikte formaten zijn PNG, JPEG en BMP. Raadpleeg de `Save` Zie de documentatie van de methode voor meer details.
+
+**Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer het geheugengebruik door afbeeldingen en vormen direct na verwerking te verwijderen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

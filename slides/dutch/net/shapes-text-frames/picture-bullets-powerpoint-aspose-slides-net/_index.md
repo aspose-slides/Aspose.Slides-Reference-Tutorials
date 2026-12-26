@@ -151,16 +151,21 @@ Je hebt geleerd hoe je PowerPoint-presentaties kunt verbeteren met Aspose.Slides
 **Volgende stappen**Probeer deze technieken te integreren in een echt project of verken aanvullende aanpassingen zoals animaties en dia-overgangen.
 
 ## FAQ-sectie
-1. **Hoe verander ik de grootte van de opsommingstekenafbeelding?**
-   - Pas de `paragraph.ParagraphFormat.Bullet.Height` eigendom.
-2. **Kan ik meerdere afbeeldingen voor opsommingstekens in één presentatie toevoegen?**
-   - Ja, u kunt verschillende afbeeldingen laden en indien nodig aan alinea's toewijzen.
-3. **Welke bestandsformaten ondersteunt Aspose.Slides?**
-   - Naast PPTX en PPT ondersteunt het PDF's, SVG's en meer.
-4. **Zijn er limieten aan de afbeeldingsgrootte voor opsommingstekens?**
-   - Er is geen specifieke limiet, maar grotere afbeeldingen kunnen de prestaties beïnvloeden.
-5. **Kan ik het maken van dia's automatiseren met Aspose.Slides?**
-   - Absoluut! Je kunt hele presentaties programmatisch scripten.
+
+**Hoe verander ik de grootte van de opsommingstekenafbeelding?**  
+Pas de `paragraph.ParagraphFormat.Bullet.Height` eigendom.
+
+**Kan ik meerdere afbeeldingen voor opsommingstekens in één presentatie toevoegen?**  
+Ja, u kunt verschillende afbeeldingen laden en indien nodig aan alinea's toewijzen.
+
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Naast PPTX en PPT ondersteunt het PDF's, SVG's en meer.
+
+**Zijn er limieten aan de afbeeldingsgrootte voor opsommingstekens?**  
+Er is geen specifieke limiet, maar grotere afbeeldingen kunnen de prestaties beïnvloeden.
+
+**Kan ik het maken van dia's automatiseren met Aspose.Slides?**  
+Absoluut! Je kunt hele presentaties programmatisch scripten.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

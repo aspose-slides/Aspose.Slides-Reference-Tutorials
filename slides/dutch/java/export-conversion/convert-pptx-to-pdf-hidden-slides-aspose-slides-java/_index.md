@@ -139,16 +139,20 @@ Implementeer deze oplossing in uw volgende project. Neem contact op voor onderst
 
 ## FAQ-sectie
 
-1. **Hoe kan ik alleen specifieke verborgen dia's opnemen?**
-   - Met Aspose.Slides kunt u alle verborgen dia's wereldwijd activeren. Voor selectieve opname kunt u handmatig diabeheer overwegen.
-2. **Kan dit proces batchgewijs worden geautomatiseerd?**
-   - Ja, u kunt de conversie van meerdere PPTX-bestanden automatiseren door door een directory te itereren en dezelfde logica op elk bestand toe te passen.
-3. **Wat als ik tijdens de evaluatie problemen met de licentie krijg?**
-   - Zorg ervoor dat uw licentie correct is ingesteld met behulp van `License` klasse of overweeg een tijdelijke licentie aan te schaffen voor volledige toegang.
-4. **Hoe kan ik de kwaliteit van de PDF-uitvoer aanpassen?**
-   - Ontdek andere `PdfOptions` instellingen zoals JPEG-kwaliteit en nalevingsniveau om de uitvoer naar wens aan te passen.
-5. **Zijn er beperkingen aan de bestandsgrootte bij het converteren van dia's?**
-   - Aspose.Slides kan grote bestanden efficiënt verwerken, maar zorg er altijd voor dat uw systeem over voldoende bronnen beschikt voor optimale prestaties.
+**Hoe kan ik alleen specifieke verborgen dia's opnemen?**  
+Met Aspose.Slides kunt u alle verborgen dia's wereldwijd activeren. Voor selectieve opname kunt u handmatig diabeheer overwegen.
+
+**Kan dit proces batchgewijs worden geautomatiseerd?**  
+Ja, u kunt de conversie van meerdere PPTX-bestanden automatiseren door door een directory te itereren en dezelfde logica op elk bestand toe te passen.
+
+**Wat als ik tijdens de evaluatie problemen met de licentie krijg?**  
+Zorg ervoor dat uw licentie correct is ingesteld met behulp van `License` klasse of overweeg een tijdelijke licentie aan te schaffen voor volledige toegang.
+
+**Hoe kan ik de kwaliteit van de PDF-uitvoer aanpassen?**  
+Ontdek andere `PdfOptions` instellingen zoals JPEG-kwaliteit en nalevingsniveau om de uitvoer naar wens aan te passen.
+
+**Zijn er beperkingen aan de bestandsgrootte bij het converteren van dia's?**  
+Aspose.Slides kan grote bestanden efficiënt verwerken, maar zorg er altijd voor dat uw systeem over voldoende bronnen beschikt voor optimale prestaties.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

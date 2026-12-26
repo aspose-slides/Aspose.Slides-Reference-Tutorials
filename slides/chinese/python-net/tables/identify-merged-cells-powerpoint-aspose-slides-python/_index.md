@@ -117,20 +117,20 @@ presentation = slides.Presentation()
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 将其添加到您的环境中。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 将其添加到您的环境中。
 
-2. **什么是合并单元格？**
-   - 合并单元格将表格中的多个单元格组合成一个更大的单元格。
+**什么是合并单元格？**  
+合并单元格将表格中的多个单元格组合成一个更大的单元格。
 
-3. **我可以将此功能与其他编程语言一起使用吗？**
-   - Aspose.Slides 还支持 .NET、Java 等；请查看文档了解详细信息。
+**我可以将此功能与其他编程语言一起使用吗？**  
+Aspose.Slides 还支持 .NET、Java 等；请查看文档了解详细信息。
 
-4. **如何解决安装问题？**
-   - 确保 Python 已正确安装，并且在 pip 安装期间具有有效的互联网连接。
+**如何解决安装问题？**  
+确保 Python 已正确安装，并且在 pip 安装期间具有有效的互联网连接。
 
-5. **如果需要的话我可以在哪里找到进一步的帮助？**
-   - 访问 [Aspose.Slides 支持论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
+**如果需要的话我可以在哪里找到进一步的帮助？**  
+访问 [Aspose.Slides 支持论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
 
 ## 资源
 - **文档：** https://reference.aspose.com/slides/python-net/

@@ -159,16 +159,21 @@ presentation.save(dataDir + "DisplayChartLabels_out.pptx", SaveFormat.Pptx);
 現在，您已經掌握了使用 Aspose.Slides for Java 建立和自訂餅圖的方法。從初始化您的環境到保存精美的簡報，這些技能將提升您的資料視覺化能力。繼續探索 Aspose.Slides 的豐富功能，進一步增強您的專案！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides？**
-   - 一個用於在 Java 中操作 PowerPoint 文件的強大庫。
-2. **如何申請 Aspose.Slides 的許可證？**
-   - 使用 `setLicense` 方法與您的許可證文件路徑。
-3. **除了餅圖之外，我還可以自訂其他圖表類型嗎？**
-   - 是的，Aspose.Slides 支援各種圖表類型，包括長條圖、折線圖和散點圖。
-4. **如果我的簡報無法正確保存，我該怎麼辦？**
-   - 確保輸出目錄可寫入並檢查保存作業期間是否有異常。
-5. **是否有可用於解決 Aspose.Slides 問題的支援？**
-   - 是的，訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+
+**什麼是 Aspose.Slides？**  
+一個用於在 Java 中操作 PowerPoint 文件的強大庫。
+
+**如何申請 Aspose.Slides 的許可證？**  
+使用 `setLicense` 方法與您的許可證文件路徑。
+
+**除了餅圖之外，我還可以自訂其他圖表類型嗎？**  
+是的，Aspose.Slides 支援各種圖表類型，包括長條圖、折線圖和散點圖。
+
+**如果我的簡報無法正確保存，我該怎麼辦？**  
+確保輸出目錄可寫入並檢查保存作業期間是否有異常。
+
+**是否有可用於解決 Aspose.Slides 問題的支援？**  
+是的，訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
 
 ## 資源
 - **文件**：探索綜合指南 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).

@@ -149,16 +149,20 @@ Bước tiếp theo là khám phá thêm nhiều tính năng của Aspose.Slides
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Slides cho một dự án lớn?**
-   - Sử dụng Maven hoặc Gradle để quản lý các phụ thuộc một cách hiệu quả.
-2. **Tôi có thể tùy chỉnh thêm đầu ra PDF không?**
-   - Đúng, `PdfOptions` cung cấp nhiều cài đặt khác nhau như mức độ tuân thủ và mã hóa.
-3. **Nếu quá trình chuyển đổi của tôi không thành công giữa chừng thì sao?**
-   - Triển khai xử lý lỗi trong lệnh gọi lại tiến trình để quản lý các chuyển đổi một phần một cách hợp lý.
-4. **Phương pháp này có phù hợp với các ứng dụng web thời gian thực không?**
-   - Đối với nhu cầu hiệu suất cao, hãy cân nhắc giải pháp xử lý không đồng bộ hoặc dựa trên đám mây.
-5. **Tôi phải xử lý các tệp lớn hơn bộ nhớ khả dụng như thế nào?**
-   - Tối ưu hóa cài đặt Máy ảo Java và sử dụng các biện pháp xử lý tệp hiệu quả.
+**Làm thế nào để thiết lập Aspose.Slides cho một dự án lớn?**  
+Sử dụng Maven hoặc Gradle để quản lý các phụ thuộc một cách hiệu quả.
+
+**Tôi có thể tùy chỉnh thêm đầu ra PDF không?**  
+Đúng, `PdfOptions` cung cấp nhiều cài đặt khác nhau như mức độ tuân thủ và mã hóa.
+
+**Nếu quá trình chuyển đổi của tôi không thành công giữa chừng thì sao?**  
+Triển khai xử lý lỗi trong lệnh gọi lại tiến trình để quản lý các chuyển đổi một phần một cách hợp lý.
+
+**Phương pháp này có phù hợp với các ứng dụng web thời gian thực không?**  
+Đối với nhu cầu hiệu suất cao, hãy cân nhắc giải pháp xử lý không đồng bộ hoặc dựa trên đám mây.
+
+**Tôi phải xử lý các tệp lớn hơn bộ nhớ khả dụng như thế nào?**  
+Tối ưu hóa cài đặt Máy ảo Java và sử dụng các biện pháp xử lý tệp hiệu quả.
 
 ## Tài nguyên
 

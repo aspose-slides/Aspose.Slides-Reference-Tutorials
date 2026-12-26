@@ -140,20 +140,20 @@ Du har lärt dig hur du skapar och konfigurerar gruppformer i PowerPoint med hj�
 
 ## FAQ-sektion
 
-1. **Vad är en gruppform?**
-   - En behållare för flera former som gör att de kan flyttas, ändras i storlek och formateras tillsammans.
+**Vad är en gruppform?**  
+En behållare för flera former som gör att de kan flyttas, ändras i storlek och formateras tillsammans.
 
-2. **Kan jag lägga till andra typer av former i gruppen?**
-   - Ja, du kan inkludera olika former som cirklar, linjer eller textrutor i din gruppform.
+**Kan jag lägga till andra typer av former i gruppen?**  
+Ja, du kan inkludera olika former som cirklar, linjer eller textrutor i din gruppform.
 
-3. **Hur ändrar jag färgen på gruppramen?**
-   - Använda `ShapeFrame` egenskaper för att ange fyllningsfärg och synlighet.
+**Hur ändrar jag färgen på gruppramen?**  
+Använda `ShapeFrame` egenskaper för att ange fyllningsfärg och synlighet.
 
-4. **Vilka är vanliga problem när man skapar gruppformer?**
-   - Se till att alla beroenden är korrekt inkluderade; minnesläckor kan uppstå om resurser inte kasseras korrekt.
+**Vilka är vanliga problem när man skapar gruppformer?**  
+Se till att alla beroenden är korrekt inkluderade; minnesläckor kan uppstå om resurser inte kasseras korrekt.
 
-5. **Kan jag skapa kapslade gruppformer?**
-   - Ja, du kan kapsla gruppformer i varandra för komplexa layoutstrukturer.
+**Kan jag skapa kapslade gruppformer?**  
+Ja, du kan kapsla gruppformer i varandra för komplexa layoutstrukturer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

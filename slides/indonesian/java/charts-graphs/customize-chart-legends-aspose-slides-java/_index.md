@@ -209,20 +209,21 @@ Anda kini tahu cara **mengubah warna font legenda** dan **memodifikasi teks lege
 Siap meningkatkan presentasi Anda? Terapkan langkah-langkah di atas dan lihat perbedaannya secara instan!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah warna teks entri legenda?**  
-   Gunakan `getFillFormat().setFillType(FillType.Solid)` lalu `setSolidFillColor(Color.YOUR_COLOR)` pada format teks entri legenda.
 
-2. **Bisakah saya menerapkan perubahan ini ke semua legenda dalam sebuah presentasi?**  
-   Ya – iterasi melalui setiap slide, temukan setiap diagram, dan perbarui entri legendanya dalam sebuah loop.
+**Bagaimana cara mengubah warna teks entri legenda?**  
+Gunakan `getFillFormat().setFillType(FillType.Solid)` lalu `setSolidFillColor(Color.YOUR_COLOR)` pada format teks entri legenda.
 
-3. **Apakah memungkinkan menyesuaikan ukuran font secara dinamis berdasarkan panjang teks?**  
-   Anda dapat menghitung ukuran yang diperlukan dengan `TextFrame.getTextFrameFormat().getFontHeight()` dan mengaturnya melalui `setFontHeight(double)`.
+**Bisakah saya menerapkan perubahan ini ke semua legenda dalam sebuah presentasi?**  
+Ya – iterasi melalui setiap slide, temukan setiap diagram, dan perbarui entri legendanya dalam sebuah loop.
 
-4. **Bagaimana jika saya menemukan masalah dengan pengindeksan entri legenda?**  
-   Periksa kembali bahwa indeks yang Anda gunakan cocok dengan urutan seri; ingat bahwa indeks dimulai dari nol.
+**Apakah memungkinkan menyesuaikan ukuran font secara dinamis berdasarkan panjang teks?**  
+Anda dapat menghitung ukuran yang diperlukan dengan `TextFrame.getTextFrameFormat().getFontHeight()` dan mengaturnya melalui `setFontHeight(double)`.
 
-5. **Di mana saya dapat menemukan contoh Aspose.Slides lainnya?**  
-   Jelajahi [Aspose Documentation](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan referensi API.
+**Bagaimana jika saya menemukan masalah dengan pengindeksan entri legenda?**  
+Periksa kembali bahwa indeks yang Anda gunakan cocok dengan urutan seri; ingat bahwa indeks dimulai dari nol.
+
+**Di mana saya dapat menemukan contoh Aspose.Slides lainnya?**  
+Jelajahi [Aspose Documentation](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan referensi API.
 
 **Pertanyaan & Jawaban Tambahan**
 

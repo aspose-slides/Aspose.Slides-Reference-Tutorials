@@ -138,20 +138,21 @@ Most már sikeresen megtanultad, hogyan konvertálhatsz PowerPoint prezentáció
 Készen állsz a konvertálásra? Hajtsd végre ezeket a lépéseket, és nézd meg, hogyan alakítják át a prezentációmegosztást!
 
 ## GYIK szekció
-1. **Milyen formátumokat támogat az Aspose.Slides a GIF-en kívül?**
-   - Az Aspose.Slides támogatja a PDF, képek (JPEG/PNG), HTML stb. formátumba történő exportálást.
 
-2. **Be tudom állítani az exportált GIF minőségét?**
-   - Igen, módosítás `TransitionFps` simább animációkért, vagy a képkockaméret módosításával a minőségellenőrzés érdekében.
+**Milyen formátumokat támogat az Aspose.Slides a GIF-en kívül?**  
+Az Aspose.Slides támogatja a PDF, képek (JPEG/PNG), HTML stb. formátumba történő exportálást.
 
-3. **Van-e korlátozás a konvertálható diák számára?**
-   - Az elsődleges korlát a rendszer erőforrásai; a nagyobb prezentációk több memóriát és feldolgozási teljesítményt igényelhetnek.
+**Be tudom állítani az exportált GIF minőségét?**  
+Igen, módosítás `TransitionFps` simább animációkért, vagy a képkockaméret módosításával a minőségellenőrzés érdekében.
 
-4. **Hogyan kezeljem a hosszú távú projektek licencelését?**
-   - Fontolja meg egy kereskedelmi licenc megvásárlását az Aspose-tól, hogy biztosítsa a megszakítás nélküli használatot próbaverziós korlátozások nélkül.
+**Van-e korlátozás a konvertálható diák számára?**  
+Az elsődleges korlát a rendszer erőforrásai; a nagyobb prezentációk több memóriát és feldolgozási teljesítményt igényelhetnek.
 
-5. **Használható ez a funkció webes alkalmazásokban?**
-   - Igen, integrálható ASP.NET-be vagy más .NET-alapú webszolgáltatásba.
+**Hogyan kezeljem a hosszú távú projektek licencelését?**  
+Fontolja meg egy kereskedelmi licenc megvásárlását az Aspose-tól, hogy biztosítsa a megszakítás nélküli használatot próbaverziós korlátozások nélkül.
+
+**Használható ez a funkció webes alkalmazásokban?**  
+Igen, integrálható ASP.NET-be vagy más .NET-alapú webszolgáltatásba.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

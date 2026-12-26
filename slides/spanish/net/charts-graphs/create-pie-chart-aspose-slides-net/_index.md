@@ -107,16 +107,22 @@ Siguiendo este tutorial, aprendiste a crear presentaciones con gráficos circula
 ### Próximos pasos
 Explore más personalizando estilos de gráficos, agregando más tipos de gráficos o integrando otros componentes de Aspose como Aspose.Cells para obtener capacidades mejoradas de manipulación de datos.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**  
-   Una biblioteca robusta para manipular presentaciones de PowerPoint mediante programación en .NET.
-2. **¿Puedo usar Aspose.Slides sin una licencia?**  
-   Sí, pero con limitaciones. Considere obtener una prueba gratuita o comprar una licencia para disfrutar de todas las funciones.
-3. **¿Cómo actualizo los datos del gráfico dinámicamente?**  
-   Utilice libros de trabajo externos y configure sus URL en el `SetExternalWorkbook` método.
-4. **¿Se puede utilizar Aspose.Slides en múltiples plataformas?**  
-   Sí, es compatible con .NET Framework y .NET Core/.NET 5+ en Windows, macOS y Linux.
-5. **¿Qué otros tipos de gráficos son compatibles?**  
-   Además de los gráficos circulares, puede crear gráficos de barras, gráficos de líneas y más con Aspose.Slides.
+
+**¿Qué es Aspose.Slides?**  
+Una biblioteca robusta para manipular presentaciones de PowerPoint mediante programación en .NET.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una prueba gratuita o comprar una licencia para disfrutar de todas las funciones.
+
+**¿Cómo actualizo los datos del gráfico dinámicamente?**  
+Utilice libros de trabajo externos y configure sus URL en el `SetExternalWorkbook` método.
+
+**¿Se puede utilizar Aspose.Slides en múltiples plataformas?**  
+Sí, es compatible con .NET Framework y .NET Core/.NET 5+ en Windows, macOS y Linux.
+
+**¿Qué otros tipos de gráficos son compatibles?**  
+Además de los gráficos circulares, puede crear gráficos de barras, gráficos de líneas y más con Aspose.Slides.
+
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Descargar la última versión](https://releases.aspose.com/slides/net/)

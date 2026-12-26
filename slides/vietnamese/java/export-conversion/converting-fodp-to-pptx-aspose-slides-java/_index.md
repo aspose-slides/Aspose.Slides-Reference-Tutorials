@@ -153,11 +153,20 @@ Bây giờ bạn đã thành thạo quy trình chuyển đổi FODP sang PPTX v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **FODP là gì?** Định dạng trình bày tài liệu mở khung (FODP) là một định dạng chuẩn mở cho các bài thuyết trình, được phát triển như một phần của bộ ODF.
-2. **Tôi có thể chuyển đổi các định dạng khác bằng Aspose.Slides không?** Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PDF, TIFF và hình ảnh.
-3. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?** Hãy cân nhắc việc chia các bài thuyết trình lớn thành các phần nhỏ hơn để chuyển đổi nhằm cải thiện hiệu suất.
-4. **Có giới hạn về kích thước tệp khi chuyển đổi bài thuyết trình không?** Mặc dù Aspose.Slides rất mạnh mẽ, nhưng các tệp cực lớn có thể ảnh hưởng đến hiệu suất; hãy cân nhắc tối ưu hóa nội dung trước khi chuyển đổi.
-5. **Tôi có thể tìm thêm tài nguyên về tính năng của Aspose.Slides ở đâu?** Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**FODP là gì?**  
+Định dạng trình bày tài liệu mở khung (FODP) là một định dạng chuẩn mở cho các bài thuyết trình, được phát triển như một phần của bộ ODF.
+
+**Tôi có thể chuyển đổi các định dạng khác bằng Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PDF, TIFF và hình ảnh.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia các bài thuyết trình lớn thành các phần nhỏ hơn để chuyển đổi nhằm cải thiện hiệu suất.
+
+**Có giới hạn về kích thước tệp khi chuyển đổi bài thuyết trình không?**  
+Mặc dù Aspose.Slides rất mạnh mẽ, nhưng các tệp cực lớn có thể ảnh hưởng đến hiệu suất; hãy cân nhắc tối ưu hóa nội dung trước khi chuyển đổi.
+
+**Tôi có thể tìm thêm tài nguyên về tính năng của Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/java/)

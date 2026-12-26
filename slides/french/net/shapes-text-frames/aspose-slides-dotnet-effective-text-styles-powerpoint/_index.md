@@ -157,20 +157,20 @@ Prêt à améliorer vos compétences en gestion de présentations ? Implémente
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque puissante qui permet la manipulation de présentations PowerPoint dans les environnements .NET.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque puissante qui permet la manipulation de présentations PowerPoint dans les environnements .NET.
 
-2. **Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**
-   - Optimisez l'utilisation de la mémoire en supprimant rapidement les objets et en utilisant des mécanismes de mise en cache, le cas échéant.
+**Comment gérer efficacement de grandes présentations avec Aspose.Slides ?**  
+Optimisez l'utilisation de la mémoire en supprimant rapidement les objets et en utilisant des mécanismes de mise en cache, le cas échéant.
 
-3. **Puis-je extraire les styles de texte de toutes les diapositives à la fois ?**
-   - Oui, parcourez les formes de chaque diapositive pour accéder à leurs styles efficaces individuellement.
+**Puis-je extraire les styles de texte de toutes les diapositives à la fois ?**  
+Oui, parcourez les formes de chaque diapositive pour accéder à leurs styles efficaces individuellement.
 
-4. **Y a-t-il un coût associé à l’utilisation d’Aspose.Slides pour .NET ?**
-   - Bien qu'un essai gratuit soit disponible, une utilisation continue nécessite l'achat d'une licence ou la demande d'une licence temporaire.
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Slides pour .NET ?**  
+Bien qu'un essai gratuit soit disponible, une utilisation continue nécessite l'achat d'une licence ou la demande d'une licence temporaire.
 
-5. **Puis-je modifier les styles de texte après les avoir récupérés ?**
-   - Oui, vous pouvez définir de nouvelles propriétés de style par programmation une fois récupérées, permettant ainsi la personnalisation des présentations à la volée.
+**Puis-je modifier les styles de texte après les avoir récupérés ?**  
+Oui, vous pouvez définir de nouvelles propriétés de style par programmation une fois récupérées, permettant ainsi la personnalisation des présentations à la volée.
 
 ## Ressources
 

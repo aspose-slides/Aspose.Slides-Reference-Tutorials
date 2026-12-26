@@ -109,16 +109,22 @@ Bu kılavuz, Aspose.Slides for .NET kullanarak içerikleri yönetilebilir bölü
 **Sonraki Adımlar:**
 Bu adımları uygulamaya çalışın ve farklı yapılandırmalarla deneyler yapın. Daha gelişmiş işlevler için Aspose'un web sitesinde bulunan kapsamlı belgeleri incelemeyi unutmayın!
 ## SSS Bölümü
-1. **Sütun eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sütun özelliklerini ayarlamadan önce metin çerçevesi biçiminizin doğru bir şekilde erişildiğinden emin olun.
-2. **Sütun genişliğini manuel olarak değiştirebilir miyim?**
-   - Şu anda Aspose.Slides, sütun genişliklerini içeriğe göre otomatik olarak yönetiyor.
-3. **Her sütuna farklı yazı tipi uygulamak mümkün müdür?**
-   - Metin stili, bir şekil içerisinde eşit olarak uygulanabilir; tek tek sütun stili desteklenmez.
-4. **Sütunlardaki büyük metin hacimlerini nasıl işlerim?**
-   - Kabın uygun boyutta olduğundan emin olun veya metni daha küçük bölümlere ayırın.
-5. **Mevcut PowerPoint dosyalarını bu özellikleri içerecek şekilde dönüştürebilir miyim?**
-   - Evet, dosyanızı yükleyin ve sütun ayarlarını gösterildiği gibi uygulayın.
+
+**Sütun eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Sütun özelliklerini ayarlamadan önce metin çerçevesi biçiminizin doğru bir şekilde erişildiğinden emin olun.
+
+**Sütun genişliğini manuel olarak değiştirebilir miyim?**  
+Şu anda Aspose.Slides, sütun genişliklerini içeriğe göre otomatik olarak yönetiyor.
+
+**Her sütuna farklı yazı tipi uygulamak mümkün müdür?**  
+Metin stili, bir şekil içerisinde eşit olarak uygulanabilir; tek tek sütun stili desteklenmez.
+
+**Sütunlardaki büyük metin hacimlerini nasıl işlerim?**  
+Kabın uygun boyutta olduğundan emin olun veya metni daha küçük bölümlere ayırın.
+
+**Mevcut PowerPoint dosyalarını bu özellikleri içerecek şekilde dönüştürebilir miyim?**  
+Evet, dosyanızı yükleyin ve sütun ayarlarını gösterildiği gibi uygulayın.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)
 - [.NET için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/net/)

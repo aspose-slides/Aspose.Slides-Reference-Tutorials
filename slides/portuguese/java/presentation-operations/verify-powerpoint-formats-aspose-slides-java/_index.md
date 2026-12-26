@@ -139,20 +139,20 @@ Neste tutorial, você aprendeu a verificar formatos de apresentação de forma e
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca poderosa para gerenciar apresentações em aplicativos Java, oferecendo amplo suporte a formatos e recursos de manipulação.
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa para gerenciar apresentações em aplicativos Java, oferecendo amplo suporte a formatos e recursos de manipulação.
 
-2. **Como integro o Aspose.Slides com outros sistemas?**
-   - Utilize APIs ou funcionalidades de exportação para se conectar a bancos de dados, serviços de nuvem ou aplicativos da web.
+**Como integro o Aspose.Slides com outros sistemas?**  
+Utilize APIs ou funcionalidades de exportação para se conectar a bancos de dados, serviços de nuvem ou aplicativos da web.
 
-3. **Posso usar o Aspose.Slides em um projeto comercial?**
-   - Sim, após adquirir a licença apropriada.
+**Posso usar o Aspose.Slides em um projeto comercial?**  
+Sim, após adquirir a licença apropriada.
 
-4. **Quais formatos de arquivo o Aspose.Slides suporta?**
-   - Além dos formatos do PowerPoint, como PPTX e PPT, ele suporta PDF, ODP e muito mais.
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Além dos formatos do PowerPoint, como PPTX e PPT, ele suporta PDF, ODP e muito mais.
 
-5. **Há algum impacto no desempenho ao verificar arquivos com o Aspose.Slides?**
-   - A abordagem que usamos minimiza o uso de recursos evitando carregamentos completos de arquivos.
+**Há algum impacto no desempenho ao verificar arquivos com o Aspose.Slides?**  
+A abordagem que usamos minimiza o uso de recursos evitando carregamentos completos de arquivos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)

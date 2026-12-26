@@ -137,16 +137,21 @@ Seguindo este guia, você aprendeu a alterar programaticamente o estilo de cor d
 Os próximos passos incluem explorar outros recursos oferecidos pelo Aspose.Slides, como adicionar animações ou manipular transições de slides. Implemente esta solução em seu próximo projeto para experimentar os benefícios em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Python?** 
-   É uma biblioteca que permite a manipulação programática de arquivos do PowerPoint.
-2. **Posso usar o Aspose.Slides sem comprar uma licença?**
-   Sim, comece com um teste gratuito para explorar seus recursos.
-3. **Como altero o estilo de cor de vários slides?**
-   Percorra cada slide e aplique as alterações conforme demonstrado neste tutorial.
-4. **E se minha forma SmartArt não tiver `COLORED_FILL_ACCENT1` definir?**
-   O script verifica o estilo de cor atual antes de tentar qualquer modificação.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Slides?**
-   Visite o [documentação oficial](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
+
+**O que é Aspose.Slides para Python?**  
+É uma biblioteca que permite a manipulação programática de arquivos do PowerPoint.
+
+**Posso usar o Aspose.Slides sem comprar uma licença?**  
+Sim, comece com um teste gratuito para explorar seus recursos.
+
+**Como altero o estilo de cor de vários slides?**  
+Percorra cada slide e aplique as alterações conforme demonstrado neste tutorial.
+
+**E se minha forma SmartArt não tiver `COLORED_FILL_ACCENT1` definir?**  
+O script verifica o estilo de cor atual antes de tentar qualquer modificação.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Slides?**  
+Visite o [documentação oficial](https://reference.aspose.com/slides/python-net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação:** Explore detalhes aprofundados em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).

@@ -184,16 +184,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod ki a **Aspose.Slides 
 Készen állsz a kezdésre? Próbáld ki ezeket a megoldásokat a következő projektedben!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, és kérhet ideiglenes licencet a hosszabbított értékeléshez.
-2. **Hogyan adhatok hozzá több diákat a prezentációmhoz?**
-   - Használat `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` új diák hozzáadásához.
-3. **Mi van, ha a táblázat méretei helytelenek a hozzáadása után?**
-   - Ellenőrizd az oszlopszélességeket és a sormagasságokat, és szükség szerint igazítsd őket.
-4. **Van-e korlátozás a hozzáadható táblák számára?**
-   - Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-5. **Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**
-   - Használjon try-catch blokkokat a prezentáció manipulálása során fellépő lehetséges kivételek kezelésére.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, és kérhet ideiglenes licencet a hosszabbított értékeléshez.
+
+**Hogyan adhatok hozzá több diákat a prezentációmhoz?**  
+Használat `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` új diák hozzáadásához.
+
+**Mi van, ha a táblázat méretei helytelenek a hozzáadása után?**  
+Ellenőrizd az oszlopszélességeket és a sormagasságokat, és szükség szerint igazítsd őket.
+
+**Van-e korlátozás a hozzáadható táblák számára?**  
+Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Hogyan kezeljem a kivételeket az Aspose.Slides-ban?**  
+Használjon try-catch blokkokat a prezentáció manipulálása során fellépő lehetséges kivételek kezelésére.
 
 ## Erőforrás
 - [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

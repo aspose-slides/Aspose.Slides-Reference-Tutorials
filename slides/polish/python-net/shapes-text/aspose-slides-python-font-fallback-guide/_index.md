@@ -128,16 +128,20 @@ Następnie poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej ulepszyć swo
 
 ## Sekcja FAQ
 
-1. **Czym jest reguła zapasowa czcionki?**
-   - Zapewnia użycie alternatywnych czcionek, jeśli konkretne znaki nie są dostępne w czcionce podstawowej.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides`.
-3. **Czy mogę używać wielu czcionek w jednej regule zapasowej?**
-   - Tak, możesz określić wiele czcionek, rozdzielając je przecinkami.
-4. **Co zrobić, jeśli po zastosowaniu tych reguł moja prezentacja nie wyświetli się prawidłowo?**
-   - Sprawdź dokładnie zakresy Unicode i upewnij się, że wskazane czcionki są zainstalowane w systemie.
-5. **Jak zarządzać wydajnością dużych prezentacji?**
-   - Optymalizacja wykorzystania czcionek i efektywne zarządzanie zasobami pamięci.
+**Czym jest reguła zapasowa czcionki?**  
+Zapewnia użycie alternatywnych czcionek, jeśli konkretne znaki nie są dostępne w czcionce podstawowej.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides`.
+
+**Czy mogę używać wielu czcionek w jednej regule zapasowej?**  
+Tak, możesz określić wiele czcionek, rozdzielając je przecinkami.
+
+**Co zrobić, jeśli po zastosowaniu tych reguł moja prezentacja nie wyświetli się prawidłowo?**  
+Sprawdź dokładnie zakresy Unicode i upewnij się, że wskazane czcionki są zainstalowane w systemie.
+
+**Jak zarządzać wydajnością dużych prezentacji?**  
+Optymalizacja wykorzystania czcionek i efektywne zarządzanie zasobami pamięci.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

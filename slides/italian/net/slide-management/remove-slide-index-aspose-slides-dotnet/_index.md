@@ -132,16 +132,21 @@ Seguendo questa guida, hai imparato come rimuovere efficacemente le diapositive 
 Ti invitiamo a mettere in pratica queste competenze e a scoprire di più su ciò che Aspose.Slides può offrire!
 
 ## Sezione FAQ
-1. **Posso rimuovere più diapositive contemporaneamente?**
-   - Sì, chiamando `RemoveAt()` in un ciclo con gli indici appropriati.
-2. **Come gestisco le eccezioni quando rimuovo le diapositive?**
-   - Inserisci il codice in blocchi try-catch per gestire con eleganza i potenziali errori.
-3. **È possibile annullare la rimozione delle diapositive?**
-   - Sebbene Aspose.Slides non supporti la funzione "annulla", è possibile creare copie di backup prima di apportare modifiche.
-4. **Cosa succede se l'indice è fuori intervallo?**
-   - Per assicurarti che gli indici rientrino nell'intervallo valido, controlla prima il numero totale di diapositive.
-5. **Questo metodo può essere utilizzato per presentazioni di grandi dimensioni?**
-   - Sì, ma quando si lavora con file di grandi dimensioni è opportuno prendere in considerazione ottimizzazioni delle prestazioni, come il caricamento solo delle parti necessarie della presentazione.
+
+**Posso rimuovere più diapositive contemporaneamente?**  
+Sì, chiamando `RemoveAt()` in un ciclo con gli indici appropriati.
+
+**Come gestisco le eccezioni quando rimuovo le diapositive?**  
+Inserisci il codice in blocchi try-catch per gestire con eleganza i potenziali errori.
+
+**È possibile annullare la rimozione delle diapositive?**  
+Sebbene Aspose.Slides non supporti la funzione "annulla", è possibile creare copie di backup prima di apportare modifiche.
+
+**Cosa succede se l'indice è fuori intervallo?**  
+Per assicurarti che gli indici rientrino nell'intervallo valido, controlla prima il numero totale di diapositive.
+
+**Questo metodo può essere utilizzato per presentazioni di grandi dimensioni?**  
+Sì, ma quando si lavora con file di grandi dimensioni è opportuno prendere in considerazione ottimizzazioni delle prestazioni, come il caricamento solo delle parti necessarie della presentazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)

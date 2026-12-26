@@ -146,20 +146,20 @@ Das Erstellen eines Sunburst-Diagramms mit Aspose.Slides .NET ist unkompliziert,
 
 ## FAQ-Bereich
 
-1. **Was ist ein Sunburst-Diagramm?**
-   - Ein Sunburst-Diagramm stellt hierarchische Daten visuell als konzentrische Ringe dar und eignet sich ideal zum Anzeigen von Beziehungen zwischen Kategorien.
+**Was ist ein Sunburst-Diagramm?**  
+Ein Sunburst-Diagramm stellt hierarchische Daten visuell als konzentrische Ringe dar und eignet sich ideal zum Anzeigen von Beziehungen zwischen Kategorien.
 
-2. **Kann ich die Farben des Sunburst-Diagramms anpassen?**
-   - Ja, Aspose.Slides ermöglicht umfassende Anpassungen, einschließlich Farbschemata für verschiedene Ebenen.
+**Kann ich die Farben des Sunburst-Diagramms anpassen?**  
+Ja, Aspose.Slides ermöglicht umfassende Anpassungen, einschließlich Farbschemata für verschiedene Ebenen.
 
-3. **Ist es möglich, ein Sunburst-Diagramm mit Live-Datenfeeds zu integrieren?**
-   - Während die direkte Integration nicht sofort verfügbar ist, können Sie die Daten manuell oder über Skripte aktualisieren.
+**Ist es möglich, ein Sunburst-Diagramm mit Live-Datenfeeds zu integrieren?**  
+Während die direkte Integration nicht sofort verfügbar ist, können Sie die Daten manuell oder über Skripte aktualisieren.
 
-4. **Wie gehe ich mit großen Datensätzen in einem Sunburst-Diagramm um?**
-   - Vereinfachen Sie, indem Sie Kategorien aggregieren und sich auf Schlüsselhierarchien konzentrieren, um die Lesbarkeit aufrechtzuerhalten.
+**Wie gehe ich mit großen Datensätzen in einem Sunburst-Diagramm um?**  
+Vereinfachen Sie, indem Sie Kategorien aggregieren und sich auf Schlüsselhierarchien konzentrieren, um die Lesbarkeit aufrechtzuerhalten.
 
-5. **Welche Alternativen zu Aspose.Slides gibt es zum Erstellen von Diagrammen in .NET?**
-   - Andere Bibliotheken umfassen Microsoft Office Interop, Open XML SDK und Tools von Drittanbietern wie DevExpress oder Telerik.
+**Welche Alternativen zu Aspose.Slides gibt es zum Erstellen von Diagrammen in .NET?**  
+Andere Bibliotheken umfassen Microsoft Office Interop, Open XML SDK und Tools von Drittanbietern wie DevExpress oder Telerik.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

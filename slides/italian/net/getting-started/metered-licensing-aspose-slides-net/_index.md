@@ -144,16 +144,20 @@ Perché non provi a implementare le licenze a consumo nel tuo prossimo progetto?
 
 ## Sezione FAQ
 
-1. **Che cosa sono le licenze a consumo?**
-   - Ti consente di pagare in base al tuo effettivo utilizzo, ottimizzando i costi ed evitando l'eccesso di consumi.
-2. **Come posso ottenere una licenza temporanea per Aspose.Slides?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) e segui le istruzioni.
-3. **Le licenze a consumo possono essere utilizzate con altri prodotti Aspose?**
-   - Sì, funzionalità simili sono disponibili su varie API Aspose per diverse piattaforme.
-4. **Cosa succede se vengono superati i limiti della mia API?**
-   - L'utilizzo verrà interrotto fino al successivo ciclo di fatturazione o quando saranno assegnate risorse aggiuntive.
-5. **Come posso risolvere i problemi relativi alle licenze a consumo?**
-   - Controlla la validità delle tue chiavi e monitora l'utilizzo dell'API per identificare potenziali problemi.
+**Che cosa sono le licenze a consumo?**  
+Ti consente di pagare in base al tuo effettivo utilizzo, ottimizzando i costi ed evitando l'eccesso di consumi.
+
+**Come posso ottenere una licenza temporanea per Aspose.Slides?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) e segui le istruzioni.
+
+**Le licenze a consumo possono essere utilizzate con altri prodotti Aspose?**  
+Sì, funzionalità simili sono disponibili su varie API Aspose per diverse piattaforme.
+
+**Cosa succede se vengono superati i limiti della mia API?**  
+L'utilizzo verrà interrotto fino al successivo ciclo di fatturazione o quando saranno assegnate risorse aggiuntive.
+
+**Come posso risolvere i problemi relativi alle licenze a consumo?**  
+Controlla la validità delle tue chiavi e monitora l'utilizzo dell'API per identificare potenziali problemi.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

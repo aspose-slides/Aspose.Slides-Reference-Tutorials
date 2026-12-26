@@ -137,16 +137,21 @@ Dzięki temu przewodnikowi nauczyłeś się programowo zmieniać styl kolorów k
 Następne kroki obejmują eksplorację innych funkcji oferowanych przez Aspose.Slides, takich jak dodawanie animacji lub manipulowanie przejściami slajdów. Wdróż to rozwiązanie w swoim kolejnym projekcie, aby doświadczyć korzyści z pierwszej ręki!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?** 
-   Jest to biblioteka umożliwiająca programową manipulację plikami programu PowerPoint.
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   Tak, zacznij od bezpłatnego okresu próbnego, aby poznać jego funkcje.
-3. **Jak zmienić styl kolorów wielu slajdów?**
-   Przejrzyj każdy slajd i zastosuj zmiany, jak pokazano w tym samouczku.
-4. **Co zrobić, jeśli mój kształt SmartArt nie ma `COLORED_FILL_ACCENT1` ustawić?**
-   Skrypt sprawdza aktualny styl kolorów przed próbą modyfikacji.
-5. **Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Slides?**
-   Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Jest to biblioteka umożliwiająca programową manipulację plikami programu PowerPoint.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby poznać jego funkcje.
+
+**Jak zmienić styl kolorów wielu slajdów?**  
+Przejrzyj każdy slajd i zastosuj zmiany, jak pokazano w tym samouczku.
+
+**Co zrobić, jeśli mój kształt SmartArt nie ma `COLORED_FILL_ACCENT1` ustawić?**  
+Skrypt sprawdza aktualny styl kolorów przed próbą modyfikacji.
+
+**Gdzie mogę znaleźć więcej informacji na temat funkcji Aspose.Slides?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** Poznaj szczegółowe informacje na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).

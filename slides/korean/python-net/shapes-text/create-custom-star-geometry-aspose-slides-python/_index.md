@@ -173,20 +173,20 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 애니메이션이나 �
 
 ## FAQ 섹션
 
-1. **Aspose.Slides의 모든 기능을 사용할 수 있는 임시 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 무료 임시 면허를 신청하세요.
+**Aspose.Slides의 모든 기능을 사용할 수 있는 임시 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 무료 임시 면허를 신청하세요.
 
-2. **Aspose.Slides에서 다른 기하학적 모양을 사용할 수 있나요?**
-   - 네, 사용자 정의 모양에 대한 경로를 계산하고 유사하게 통합할 수 있습니다.
+**Aspose.Slides에서 다른 기하학적 모양을 사용할 수 있나요?**  
+네, 사용자 정의 모양에 대한 경로를 계산하고 유사하게 통합할 수 있습니다.
 
-3. **프레젠테이션이 제대로 저장되지 않으면 어떻게 해야 하나요?**
-   - 파일 권한을 확인하고 출력 디렉토리 경로가 올바른지 확인하세요.
+**프레젠테이션이 제대로 저장되지 않으면 어떻게 해야 하나요?**  
+파일 권한을 확인하고 출력 디렉토리 경로가 올바른지 확인하세요.
 
-4. **Aspose.Slides는 Python만 지원하는 언어인가요?**
-   - 아니요. C#, Java 등 다양한 언어를 지원합니다.
+**Aspose.Slides는 Python만 지원하는 언어인가요?**  
+아니요. C#, Java 등 다양한 언어를 지원합니다.
 
-5. **Aspose.Slides에 대한 더 많은 자료를 찾거나 궁금한 점은 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose의 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드 및 [지원 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 도움을 받으세요.
+**Aspose.Slides에 대한 더 많은 자료를 찾거나 궁금한 점은 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose의 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드 및 [지원 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 도움을 받으세요.
 
 ## 자원
 

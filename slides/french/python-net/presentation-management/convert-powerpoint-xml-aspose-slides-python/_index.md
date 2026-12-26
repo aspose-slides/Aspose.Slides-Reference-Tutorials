@@ -151,16 +151,21 @@ Vous avez appris à convertir des fichiers PowerPoint en XML, à charger des pr�
 Prêt à essayer ? Commencez l'implémentation et découvrez comment Aspose.Slides peut optimiser votre flux de travail !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - Il est utilisé pour gérer les fichiers PowerPoint par programmation, y compris la conversion de formats et la manipulation de diapositives.
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, vous pouvez essayer la version d'essai gratuite pour explorer ses fonctionnalités.
-3. **Comment convertir des présentations vers d’autres formats de fichiers ?**
-   - Utilisez le `save` méthode avec différents paramètres dans le `SaveFormat` classe.
-4. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides ?**
-   - Les problèmes courants incluent des spécifications de chemin incorrectes et des exceptions non gérées lors des opérations sur les fichiers.
-5. **Puis-je ajouter du contenu personnalisé à une nouvelle diapositive ?**
-   - Oui, vous pouvez personnaliser les diapositives en ajoutant des formes, du texte ou d’autres éléments par programmation.
+
+**À quoi sert Aspose.Slides pour Python ?**  
+Il est utilisé pour gérer les fichiers PowerPoint par programmation, y compris la conversion de formats et la manipulation de diapositives.
+
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, vous pouvez essayer la version d'essai gratuite pour explorer ses fonctionnalités.
+
+**Comment convertir des présentations vers d’autres formats de fichiers ?**  
+Utilisez le `save` méthode avec différents paramètres dans le `SaveFormat` classe.
+
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides ?**  
+Les problèmes courants incluent des spécifications de chemin incorrectes et des exceptions non gérées lors des opérations sur les fichiers.
+
+**Puis-je ajouter du contenu personnalisé à une nouvelle diapositive ?**  
+Oui, vous pouvez personnaliser les diapositives en ajoutant des formes, du texte ou d’autres éléments par programmation.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/slides/python-net/)

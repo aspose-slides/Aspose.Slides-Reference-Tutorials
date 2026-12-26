@@ -146,16 +146,20 @@ Sind Sie bereit, diese Techniken in Ihren Projekten umzusetzen? Probieren Sie es
 
 ## FAQ-Bereich
 
-1. **Wie kann ich unterschiedliche Zugriffsebenen für meine PDFs festlegen?**
-   - Passen Sie die `PdfAccessPermissions` Bitmaske zum Ein- oder Ausschließen bestimmter Berechtigungen wie das Kopieren von Inhalten oder das Ändern von Anmerkungen.
-2. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für die erweiterte Nutzung benötigen Sie jedoch eine Lizenz.
-3. **Kann ich diese Einstellungen auch auf Word-Dokumente anwenden?**
-   - Ja, Aspose bietet auch Bibliotheken für andere Dokumenttypen wie .NET und Java.
-4. **Welche Einschränkungen gelten für PDF-Zugriffsberechtigungen?**
-   - Berechtigungen können von erfahrenen Benutzern mit bestimmten Tools außer Kraft gesetzt werden. Sie sollten jedoch keine starke Verschlüsselung für hochsensible Daten ersetzen.
-5. **Wie behebe ich Fehler beim Speichern einer PDF-Datei?**
-   - Überprüfen Sie Ihre Lizenzkonfiguration, stellen Sie sicher, dass alle Pfade und Dateinamen korrekt sind, und stellen Sie sicher, dass Sie die richtige Version von Aspose.Slides verwenden.
+**Wie kann ich unterschiedliche Zugriffsebenen für meine PDFs festlegen?**  
+Passen Sie die `PdfAccessPermissions` Bitmaske zum Ein- oder Ausschließen bestimmter Berechtigungen wie das Kopieren von Inhalten oder das Ändern von Anmerkungen.
+
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für die erweiterte Nutzung benötigen Sie jedoch eine Lizenz.
+
+**Kann ich diese Einstellungen auch auf Word-Dokumente anwenden?**  
+Ja, Aspose bietet auch Bibliotheken für andere Dokumenttypen wie .NET und Java.
+
+**Welche Einschränkungen gelten für PDF-Zugriffsberechtigungen?**  
+Berechtigungen können von erfahrenen Benutzern mit bestimmten Tools außer Kraft gesetzt werden. Sie sollten jedoch keine starke Verschlüsselung für hochsensible Daten ersetzen.
+
+**Wie behebe ich Fehler beim Speichern einer PDF-Datei?**  
+Überprüfen Sie Ihre Lizenzkonfiguration, stellen Sie sicher, dass alle Pfade und Dateinamen korrekt sind, und stellen Sie sicher, dass Sie die richtige Version von Aspose.Slides verwenden.
 
 ## Ressourcen
 - **Dokumentation**: Weitere Einzelheiten finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).

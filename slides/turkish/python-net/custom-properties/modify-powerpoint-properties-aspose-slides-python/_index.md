@@ -126,16 +126,20 @@ Otomasyon yeteneklerinizi daha da geliştirmek için slayt düzenleme veya sunum
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides`.
-2. **Lisans olmadan mülkleri değiştirebilir miyim?**
-   - Evet, ancak sınırlamalarla. Geçici veya tam lisans edinmeyi düşünün.
-3. **Aspose.Slides'ı kullanarak hangi özellikleri değiştirebilirim?**
-   - Yazar, başlık, konu, yorumlar ve yönetici gibi bilgileri değiştirebilirsiniz.
-4. **İşleyebileceğim sunum sayısında bir sınır var mı?**
-   - Doğal bir sınır yok ancak büyük gruplar için sistem kaynaklarını göz önünde bulundurun.
-5. **Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**
-   - Yolları kontrol edin, geçerli lisansları sağlayın ve danışın [Aspose Forum](https://forum.aspose.com/c/slides/11) destek için.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides`.
+
+**Lisans olmadan mülkleri değiştirebilir miyim?**  
+Evet, ancak sınırlamalarla. Geçici veya tam lisans edinmeyi düşünün.
+
+**Aspose.Slides'ı kullanarak hangi özellikleri değiştirebilirim?**  
+Yazar, başlık, konu, yorumlar ve yönetici gibi bilgileri değiştirebilirsiniz.
+
+**İşleyebileceğim sunum sayısında bir sınır var mı?**  
+Doğal bir sınır yok ancak büyük gruplar için sistem kaynaklarını göz önünde bulundurun.
+
+**Aspose.Slides ile ilgili sorunları nasıl giderebilirim?**  
+Yolları kontrol edin, geçerli lisansları sağlayın ve danışın [Aspose Forum](https://forum.aspose.com/c/slides/11) destek için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

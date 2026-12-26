@@ -139,16 +139,21 @@ Teraz nauczyłeś się, jak automatyzować kolory wypełnienia serii na wykresac
 Wypróbuj te techniki i zobacz, ile czasu i wysiłku możesz zaoszczędzić!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka udostępniająca narzędzia umożliwiające programowe modyfikowanie prezentacji PowerPoint za pomocą języka Python.
-2. **Jak rozpocząć korzystanie z Aspose.Slides?**
-   - Zainstaluj bibliotekę za pomocą pip, skonfiguruj środowisko i zapoznaj się z oficjalną dokumentacją pod adresem [Strona referencyjna Aspose'a](https://reference.aspose.com/slides/python-net/).
-3. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji.
-4. **Jakie typy wykresów są obsługiwane przez Aspose.Slides?**
-   - Różne typy wykresów, w tym słupkowe, liniowe, kołowe i inne.
-5. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Stosuj efektywne techniki zarządzania pamięcią, takie jak menedżerowie kontekstu, aby efektywnie zarządzać zasobami.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka udostępniająca narzędzia umożliwiające programowe modyfikowanie prezentacji PowerPoint za pomocą języka Python.
+
+**Jak rozpocząć korzystanie z Aspose.Slides?**  
+Zainstaluj bibliotekę za pomocą pip, skonfiguruj środowisko i zapoznaj się z oficjalną dokumentacją pod adresem [Strona referencyjna Aspose'a](https://reference.aspose.com/slides/python-net/).
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji.
+
+**Jakie typy wykresów są obsługiwane przez Aspose.Slides?**  
+Różne typy wykresów, w tym słupkowe, liniowe, kołowe i inne.
+
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Stosuj efektywne techniki zarządzania pamięcią, takie jak menedżerowie kontekstu, aby efektywnie zarządzać zasobami.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

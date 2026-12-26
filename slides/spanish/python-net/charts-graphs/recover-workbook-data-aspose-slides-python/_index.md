@@ -110,16 +110,20 @@ Ya aprendió a recuperar datos de libros de trabajo desde la caché de gráficos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la recuperación de caché de gráficos?** 
-   Es el proceso de recuperar datos incrustados en un gráfico de PowerPoint cuando el libro de trabajo externo original no es accesible.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   Usar `pip install aspose.slides` para instalarlo vía pip.
-3. **¿Puedo recuperar todo tipo de libros de trabajo utilizando este método?**
-   Este método funciona principalmente con gráficos que almacenan datos localmente a través del mecanismo de caché en PowerPoint.
-4. **¿Cuáles son algunos problemas comunes durante la recuperación de libros de trabajo?**
-   Los problemas comunes incluyen rutas de archivos incorrectas o cachés de gráficos dañados, lo que puede impedir la recuperación exitosa de datos.
-5. **¿Dónde puedo encontrar más información sobre Aspose.Slides para Python?**
-   El [documentación oficial](https://reference.aspose.com/slides/python-net/) Es un excelente lugar para comenzar a obtener detalles y ejemplos completos.
+**¿Qué es la recuperación de caché de gráficos?**  
+Es el proceso de recuperar datos incrustados en un gráfico de PowerPoint cuando el libro de trabajo externo original no es accesible.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para instalarlo vía pip.
+
+**¿Puedo recuperar todo tipo de libros de trabajo utilizando este método?**  
+Este método funciona principalmente con gráficos que almacenan datos localmente a través del mecanismo de caché en PowerPoint.
+
+**¿Cuáles son algunos problemas comunes durante la recuperación de libros de trabajo?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o cachés de gráficos dañados, lo que puede impedir la recuperación exitosa de datos.
+
+**¿Dónde puedo encontrar más información sobre Aspose.Slides para Python?**  
+El [documentación oficial](https://reference.aspose.com/slides/python-net/) Es un excelente lugar para comenzar a obtener detalles y ejemplos completos.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

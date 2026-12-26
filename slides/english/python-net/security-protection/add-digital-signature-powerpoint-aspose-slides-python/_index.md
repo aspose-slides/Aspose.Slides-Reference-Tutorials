@@ -155,16 +155,20 @@ Ready to try it out? Dive in and start securing your presentations today!
 
 ## FAQ Section
 
-1. **What is a digital signature in PowerPoint?**
-   - A digital signature authenticates the sender's identity and ensures the document hasn't been altered.
-2. **How do I obtain a digital certificate for signing?**
-   - Purchase from a trusted certificate authority or request one from your organization if available.
-3. **Can I use this method with existing presentations?**
-   - Yes, you can load an existing presentation and add a signature to it as demonstrated.
-4. **Is it possible to remove a digital signature once added?**
-   - Digital signatures are not typically removed but can be verified or updated with new ones.
-5. **How does Aspose.Slides handle large presentations?**
-   - It efficiently manages resources; however, for very large files, consider optimizing your workflow as mentioned in the performance section.
+**What is a digital signature in PowerPoint?**  
+A digital signature authenticates the sender's identity and ensures the document hasn't been altered.
+
+**How do I obtain a digital certificate for signing?**  
+Purchase from a trusted certificate authority or request one from your organization if available.
+
+**Can I use this method with existing presentations?**  
+Yes, you can load an existing presentation and add a signature to it as demonstrated.
+
+**Is it possible to remove a digital signature once added?**  
+Digital signatures are not typically removed but can be verified or updated with new ones.
+
+**How does Aspose.Slides handle large presentations?**  
+It efficiently manages resources; however, for very large files, consider optimizing your workflow as mentioned in the performance section.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

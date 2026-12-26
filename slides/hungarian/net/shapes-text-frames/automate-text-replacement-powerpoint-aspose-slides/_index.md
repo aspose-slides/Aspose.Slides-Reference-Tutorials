@@ -165,16 +165,20 @@ Készen állsz a megvalósításra? Próbáld ki a következő projektedben!
 
 ## GYIK szekció
 
-1. **Milyen előfeltételei vannak az Aspose.Slides használatának?**
-   - Szükséged van egy .NET fejlesztői környezetre és a C# alapvető ismeretére.
-2. **Hogyan kezeljem a szövegcsere során fellépő hibákat?**
-   - Ellenőrizze a null hivatkozásokat, és győződjön meg arról, hogy a fájlelérési utak helyesek.
-3. **Ez a módszer minden PowerPoint verzióval működik?**
-   - Igen, az Aspose.Slides számos PowerPoint formátumot támogat.
-4. **Mi van, ha a prezentációmban több diát kell frissíteni?**
-   - Menj végig minden diákon a bemutatotthoz hasonló megközelítéssel.
-5. **Vannak-e költségek az Aspose.Slides .NET-hez való használatának?**
-   - Bár van ingyenes próbaverzió, a teljes hozzáféréshez licenc vásárlása szükséges.
+**Milyen előfeltételei vannak az Aspose.Slides használatának?**  
+Szükséged van egy .NET fejlesztői környezetre és a C# alapvető ismeretére.
+
+**Hogyan kezeljem a szövegcsere során fellépő hibákat?**  
+Ellenőrizze a null hivatkozásokat, és győződjön meg arról, hogy a fájlelérési utak helyesek.
+
+**Ez a módszer minden PowerPoint verzióval működik?**  
+Igen, az Aspose.Slides számos PowerPoint formátumot támogat.
+
+**Mi van, ha a prezentációmban több diát kell frissíteni?**  
+Menj végig minden diákon a bemutatotthoz hasonló megközelítéssel.
+
+**Vannak-e költségek az Aspose.Slides .NET-hez való használatának?**  
+Bár van ingyenes próbaverzió, a teljes hozzáféréshez licenc vásárlása szükséges.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

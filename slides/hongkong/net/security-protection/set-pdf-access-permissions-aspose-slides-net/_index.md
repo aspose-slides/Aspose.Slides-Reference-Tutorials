@@ -134,16 +134,20 @@ using (var presentation = new Aspose.Slides.Presentation()) {
 
 ## 常見問題部分
 
-1. **我可以為一個 PDF 設定多個密碼嗎？**
-   - 不，Aspose.Slides 支援一個使用者密碼來開啟文件。
-2. **設定權限後如何更改權限？**
-   - 重新儲存簡報並更新 `PdfOptions`。
-3. **是否有可能完全消除所有存取限制？**
-   - 是的，透過設定 `pdfOptions.AccessPermissions` 為 0。
-4. **如果我的 PDF 儘管受到限制仍可列印怎麼辦？**
-   - 確保您的 PDF 檢視器支援並強制執行這些權限設定。
-5. **我可以將此功能套用到現有的 PDF 嗎？**
-   - 本教學重點在於如何從簡報產生新的 PDF；編輯現有的 PDF 需要 Aspose.PDF for .NET。
+**我可以為一個 PDF 設定多個密碼嗎？**  
+不，Aspose.Slides 支援一個使用者密碼來開啟文件。
+
+**設定權限後如何更改權限？**  
+重新儲存簡報並更新 `PdfOptions`。
+
+**是否有可能完全消除所有存取限制？**  
+是的，透過設定 `pdfOptions.AccessPermissions` 為 0。
+
+**如果我的 PDF 儘管受到限制仍可列印怎麼辦？**  
+確保您的 PDF 檢視器支援並強制執行這些權限設定。
+
+**我可以將此功能套用到現有的 PDF 嗎？**  
+本教學重點在於如何從簡報產生新的 PDF；編輯現有的 PDF 需要 Aspose.PDF for .NET。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

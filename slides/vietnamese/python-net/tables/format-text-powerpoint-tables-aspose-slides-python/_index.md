@@ -150,20 +150,20 @@ Hướng dẫn này cung cấp hướng dẫn từng bước về định dạng
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể định dạng văn bản trong các ô ở nhiều hàng cùng lúc không?**
-   - Có, lặp lại các hàng bạn muốn sửa đổi trong một vòng lặp.
+**Tôi có thể định dạng văn bản trong các ô ở nhiều hàng cùng lúc không?**  
+Có, lặp lại các hàng bạn muốn sửa đổi trong một vòng lặp.
 
-2. **Nếu bảng của tôi không có trên trang chiếu đầu tiên thì sao?**
-   - Truy cập theo chỉ mục của nó: `presentation.slides[index].shapes[0]`.
+**Nếu bảng của tôi không có trên trang chiếu đầu tiên thì sao?**  
+Truy cập theo chỉ mục của nó: `presentation.slides[index].shapes[0]`.
 
-3. **Làm thế nào để thay đổi màu văn bản trong Aspose.Slides Python?**
-   - Sử dụng `PortionFormat().fill_format.fill_type` và thiết lập màu mong muốn.
+**Làm thế nào để thay đổi màu văn bản trong Aspose.Slides Python?**  
+Sử dụng `PortionFormat().fill_format.fill_type` và thiết lập màu mong muốn.
 
-4. **Có thể áp dụng định dạng in đậm bằng Aspose.Slides không?**
-   - Có, sử dụng `portion_format.font_bold = slides.NullableBool.True`.
+**Có thể áp dụng định dạng in đậm bằng Aspose.Slides không?**  
+Có, sử dụng `portion_format.font_bold = slides.NullableBool.True`.
 
-5. **Những hạn chế của định dạng văn bản với Aspose.Slides Python là gì?**
-   - Mặc dù đa năng, một số hiệu ứng phông chữ đặc biệt có thể cần phải điều chỉnh thủ công trong PowerPoint.
+**Những hạn chế của định dạng văn bản với Aspose.Slides Python là gì?**  
+Mặc dù đa năng, một số hiệu ứng phông chữ đặc biệt có thể cần phải điều chỉnh thủ công trong PowerPoint.
 
 ## Tài nguyên
 

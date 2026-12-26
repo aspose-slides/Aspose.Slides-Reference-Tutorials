@@ -130,16 +130,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 Bạn đã sẵn sàng thử chưa? Hãy áp dụng giải pháp này vào bài thuyết trình tiếp theo của bạn và xem sự khác biệt nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **"Đề xuất chỉ đọc" là gì?**
-   - Nó đánh dấu bài thuyết trình là chỉ đọc, ngăn cản việc chỉnh sửa nhưng vẫn cho phép truy cập để xem.
-2. **Tôi vẫn có thể chỉnh sửa bài thuyết trình được đề xuất ở chế độ chỉ đọc chứ?**
-   - Có, nhưng nó đóng vai trò như một tín hiệu trực quan để ngăn chặn những thay đổi không mong muốn.
-3. **Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**
-   - Khám phá tài liệu của Aspose về API và hướng dẫn tích hợp phù hợp với nhu cầu của bạn.
-4. **Tôi phải làm sao nếu gặp phải vấn đề phụ thuộc?**
-   - Kiểm tra lại các tệp cấu hình bản dựng (Maven/Gradle) để đảm bảo các mục nhập là chính xác.
-5. **Có cân nhắc nào về hiệu suất khi sử dụng tính năng này không?**
-   - Có, quản lý tài nguyên hiệu quả bằng cách hủy bỏ bài thuyết trình ngay sau khi sử dụng.
+
+**"Đề xuất chỉ đọc" là gì?**  
+Nó đánh dấu bài thuyết trình là chỉ đọc, ngăn cản việc chỉnh sửa nhưng vẫn cho phép truy cập để xem.
+
+**Tôi vẫn có thể chỉnh sửa bài thuyết trình được đề xuất ở chế độ chỉ đọc chứ?**  
+Có, nhưng nó đóng vai trò như một tín hiệu trực quan để ngăn chặn những thay đổi không mong muốn.
+
+**Làm thế nào để tích hợp Aspose.Slides với các hệ thống khác?**  
+Khám phá tài liệu của Aspose về API và hướng dẫn tích hợp phù hợp với nhu cầu của bạn.
+
+**Tôi phải làm sao nếu gặp phải vấn đề phụ thuộc?**  
+Kiểm tra lại các tệp cấu hình bản dựng (Maven/Gradle) để đảm bảo các mục nhập là chính xác.
+
+**Có cân nhắc nào về hiệu suất khi sử dụng tính năng này không?**  
+Có, quản lý tài nguyên hiệu quả bằng cách hủy bỏ bài thuyết trình ngay sau khi sử dụng.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

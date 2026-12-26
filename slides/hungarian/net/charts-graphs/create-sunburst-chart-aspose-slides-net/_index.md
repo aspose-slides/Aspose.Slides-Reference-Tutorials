@@ -146,20 +146,20 @@ A napkitöréses diagram létrehozása az Aspose.Slides .NET segítségével egy
 
 ## GYIK szekció
 
-1. **Mi az a Sunburst diagram?**
-   - napkitöréses diagram koncentrikus gyűrűkként ábrázolja a hierarchikus adatokat, ideális a kategóriák közötti kapcsolatok bemutatására.
+**Mi az a Sunburst diagram?**  
+napkitöréses diagram koncentrikus gyűrűkként ábrázolja a hierarchikus adatokat, ideális a kategóriák közötti kapcsolatok bemutatására.
 
-2. **Testreszabhatom a napkitöréses diagram színeit?**
-   - Igen, az Aspose.Slides széleskörű testreszabást tesz lehetővé, beleértve a különböző szintek színsémáit is.
+**Testreszabhatom a napkitöréses diagram színeit?**  
+Igen, az Aspose.Slides széleskörű testreszabást tesz lehetővé, beleértve a különböző szintek színsémáit is.
 
-3. **Lehetséges egy sunburst diagramot élő adatfolyamokkal integrálni?**
-   - Bár a közvetlen integráció nem érhető el alapból, az adatokat manuálisan vagy szkriptek segítségével frissítheti.
+**Lehetséges egy sunburst diagramot élő adatfolyamokkal integrálni?**  
+Bár a közvetlen integráció nem érhető el alapból, az adatokat manuálisan vagy szkriptek segítségével frissítheti.
 
-4. **Hogyan kezelhetek nagy adathalmazokat egy sunburst diagramon?**
-   - Az olvashatóság megőrzése érdekében egyszerűsítsen a kategóriák összesítésével és a kulcsfontosságú hierarchiákra való összpontosítással.
+**Hogyan kezelhetek nagy adathalmazokat egy sunburst diagramon?**  
+Az olvashatóság megőrzése érdekében egyszerűsítsen a kategóriák összesítésével és a kulcsfontosságú hierarchiákra való összpontosítással.
 
-5. **Milyen alternatívái vannak az Aspose.Slides-nak diagramok készítéséhez .NET-ben?**
-   - Egyéb könyvtárak közé tartozik a Microsoft Office Interop, az Open XML SDK, valamint harmadik féltől származó eszközök, mint például a DevExpress vagy a Telerik.
+**Milyen alternatívái vannak az Aspose.Slides-nak diagramok készítéséhez .NET-ben?**  
+Egyéb könyvtárak közé tartozik a Microsoft Office Interop, az Open XML SDK, valamint harmadik féltől származó eszközök, mint például a DevExpress vagy a Telerik.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

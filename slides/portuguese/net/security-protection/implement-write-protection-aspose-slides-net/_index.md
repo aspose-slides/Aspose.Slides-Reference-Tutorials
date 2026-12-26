@@ -141,16 +141,20 @@ Pronto para começar a proteger seus arquivos do PowerPoint? Implemente a soluç
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode baixar uma versão de teste em [Página de lançamentos da Aspose](https://releases.aspose.com/slides/net/).
-2. **Quais formatos de arquivo o Aspose.Slides suporta?**
-   - Ele suporta vários formatos do PowerPoint, incluindo PPT e PPTX.
-3. **Como faço para remover a proteção contra gravação?**
-   - Use o `SetWriteProtection` método com uma string vazia ou uma senha diferente para modificar o acesso.
-4. **Existe um limite para o número de slides?**
-   - Aspose.Slides suporta apresentações com um grande número de slides, embora o desempenho possa variar dependendo dos recursos.
-5. **Posso integrar o Aspose.Slides em aplicativos .NET existentes?**
-   - Com certeza! Integra-se perfeitamente com qualquer aplicativo .NET.
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode baixar uma versão de teste em [Página de lançamentos da Aspose](https://releases.aspose.com/slides/net/).
+
+**Quais formatos de arquivo o Aspose.Slides suporta?**  
+Ele suporta vários formatos do PowerPoint, incluindo PPT e PPTX.
+
+**Como faço para remover a proteção contra gravação?**  
+Use o `SetWriteProtection` método com uma string vazia ou uma senha diferente para modificar o acesso.
+
+**Existe um limite para o número de slides?**  
+Aspose.Slides suporta apresentações com um grande número de slides, embora o desempenho possa variar dependendo dos recursos.
+
+**Posso integrar o Aspose.Slides em aplicativos .NET existentes?**  
+Com certeza! Integra-se perfeitamente com qualquer aplicativo .NET.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

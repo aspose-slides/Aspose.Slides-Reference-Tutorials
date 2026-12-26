@@ -132,16 +132,21 @@ foreach (ISmartArtNode smartArtNode in smartArtNodes)
 为了进一步增强您的应用程序，请考虑探索 Aspose.Slides 的其他功能，例如修改幻灯片布局或将演示文稿转换为不同的格式。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for .NET？**
-   - 用于在 .NET 应用程序中管理 PowerPoint 文件的强大库。
-2. **如何免费试用 Aspose.Slides？**
-   - 访问 Aspose 网站并下载试用包即可立即开始使用。
-3. **我可以从非 SmartArt 形状中提取文本吗？**
-   - 是的，但是您需要针对这些形状使用不同的方法。
-4. **从 SmartArt 节点提取文本时常见哪些错误？**
-   - 常见问题包括空引用异常和不正确的文件路径。
-5. **如何在使用 Aspose.Slides 时优化性能？**
-   - 利用高效的数据处理技术并在 .NET 中有效地管理内存。
+
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中管理 PowerPoint 文件的强大库。
+
+**如何免费试用 Aspose.Slides？**  
+访问 Aspose 网站并下载试用包即可立即开始使用。
+
+**我可以从非 SmartArt 形状中提取文本吗？**  
+是的，但是您需要针对这些形状使用不同的方法。
+
+**从 SmartArt 节点提取文本时常见哪些错误？**  
+常见问题包括空引用异常和不正确的文件路径。
+
+**如何在使用 Aspose.Slides 时优化性能？**  
+利用高效的数据处理技术并在 .NET 中有效地管理内存。
 
 ## 资源
 - **文档**： [Aspose.Slides for .NET 文档](https://reference.aspose.com/slides/net/)

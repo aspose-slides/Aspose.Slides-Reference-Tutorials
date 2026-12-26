@@ -146,16 +146,21 @@ Dalam tutorial ini, kami mengeksplorasi cara menyimpan presentasi PowerPoint seb
 **Langkah Berikutnya:** Cobalah menerapkan solusi ini dalam proyek kecil untuk lebih memahami dampaknya.
 
 ## Bagian FAQ
-1. **Apa perbedaan antara PDF/A-1a dan PDF/A-1b?**
-   - PDF/A-1a berfokus pada pengarsipan, memastikan dokumen tetap tidak berubah seiring waktu, sementara PDF/A-1b memastikan aksesibilitas melalui penandaan.
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
-   - Anda dapat mengajukan uji coba gratis atau membeli lisensi sementara/penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
-3. **Bisakah saya menggunakan larutan ini dalam pemrosesan batch?**
-   - Ya, Anda dapat mengotomatiskan penyimpanan beberapa presentasi dengan mengulangi file dan menerapkan metode ini.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Kompatibel dengan sebagian besar kerangka kerja .NET terbaru; selalu periksa dokumentasi resmi untuk detail kompatibilitas spesifik.
-5. **Apa saja masalah umum saat mengonversi ke format PDF/A?**
-   - Masalah mungkin timbul dari font yang tidak didukung atau metadata yang hilang; pastikan dokumen Anda diberi tag dan dikonfigurasi dengan benar.
+
+**Apa perbedaan antara PDF/A-1a dan PDF/A-1b?**  
+PDF/A-1a berfokus pada pengarsipan, memastikan dokumen tetap tidak berubah seiring waktu, sementara PDF/A-1b memastikan aksesibilitas melalui penandaan.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Anda dapat mengajukan uji coba gratis atau membeli lisensi sementara/penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
+
+**Bisakah saya menggunakan larutan ini dalam pemrosesan batch?**  
+Ya, Anda dapat mengotomatiskan penyimpanan beberapa presentasi dengan mengulangi file dan menerapkan metode ini.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Kompatibel dengan sebagian besar kerangka kerja .NET terbaru; selalu periksa dokumentasi resmi untuk detail kompatibilitas spesifik.
+
+**Apa saja masalah umum saat mengonversi ke format PDF/A?**  
+Masalah mungkin timbul dari font yang tidak didukung atau metadata yang hilang; pastikan dokumen Anda diberi tag dan dikonfigurasi dengan benar.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

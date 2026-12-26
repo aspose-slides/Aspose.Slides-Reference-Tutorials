@@ -131,20 +131,20 @@ Ten samouczek umożliwił Ci zarządzanie właściwościami fazowania w kształt
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla języka Python?**
-   - Biblioteka umożliwiająca programowe manipulowanie plikami programu PowerPoint za pomocą języka Python.
+**Czym jest Aspose.Slides dla języka Python?**  
+Biblioteka umożliwiająca programowe manipulowanie plikami programu PowerPoint za pomocą języka Python.
 
-2. **Jak zainstalować Aspose.Slides?**
-   - Instalacja za pomocą pip: `pip install aspose.slides`.
+**Jak zainstalować Aspose.Slides?**  
+Instalacja za pomocą pip: `pip install aspose.slides`.
 
-3. **Czy mogę korzystać z tej funkcji bez zakupu Aspose.Slides?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, aby sprawdzić funkcjonalność.
+**Czy mogę korzystać z tej funkcji bez zakupu Aspose.Slides?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby sprawdzić funkcjonalność.
 
-4. **Czym są właściwości skosu w programie PowerPoint?**
-   - Dodają głębi i faktury poprzez modyfikację krawędzi kształtu.
+**Czym są właściwości skosu w programie PowerPoint?**  
+Dodają głębi i faktury poprzez modyfikację krawędzi kształtu.
 
-5. **Jak obsługiwać wiele slajdów lub kształtów?**
-   - Użyj pętli, aby przechodzić przez slajdy i kształty w plikach prezentacji.
+**Jak obsługiwać wiele slajdów lub kształtów?**  
+Użyj pętli, aby przechodzić przez slajdy i kształty w plikach prezentacji.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)

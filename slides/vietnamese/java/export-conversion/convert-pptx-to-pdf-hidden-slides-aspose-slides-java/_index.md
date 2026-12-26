@@ -139,16 +139,20 @@ Triển khai giải pháp này trong dự án tiếp theo của bạn. Nếu b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi chỉ đưa vào những slide ẩn cụ thể?**
-   - Aspose.Slides cho phép bật tất cả các slide ẩn trên toàn cầu. Để đưa vào có chọn lọc, hãy cân nhắc quản lý slide thủ công.
-2. **Quá trình này có thể được tự động hóa ở chế độ hàng loạt không?**
-   - Có, tự động chuyển đổi nhiều tệp PPTX bằng cách lặp qua một thư mục và áp dụng cùng một logic cho từng tệp.
-3. **Tôi phải làm sao nếu gặp phải vấn đề cấp phép trong quá trình đánh giá?**
-   - Đảm bảo giấy phép của bạn được thiết lập đúng cách bằng cách sử dụng `License` lớp học hoặc cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
-4. **Làm thế nào để tùy chỉnh chất lượng đầu ra PDF?**
-   - Khám phá khác `PdfOptions` các thiết lập như chất lượng JPEG và mức độ tuân thủ để điều chỉnh đầu ra khi cần thiết.
-5. **Có giới hạn về kích thước tệp khi chuyển đổi slide không?**
-   - Aspose.Slides xử lý các tệp lớn một cách hiệu quả, nhưng hãy luôn đảm bảo hệ thống của bạn có đủ tài nguyên để có hiệu suất tối ưu.
+**Làm thế nào để tôi chỉ đưa vào những slide ẩn cụ thể?**  
+Aspose.Slides cho phép bật tất cả các slide ẩn trên toàn cầu. Để đưa vào có chọn lọc, hãy cân nhắc quản lý slide thủ công.
+
+**Quá trình này có thể được tự động hóa ở chế độ hàng loạt không?**  
+Có, tự động chuyển đổi nhiều tệp PPTX bằng cách lặp qua một thư mục và áp dụng cùng một logic cho từng tệp.
+
+**Tôi phải làm sao nếu gặp phải vấn đề cấp phép trong quá trình đánh giá?**  
+Đảm bảo giấy phép của bạn được thiết lập đúng cách bằng cách sử dụng `License` lớp học hoặc cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Làm thế nào để tùy chỉnh chất lượng đầu ra PDF?**  
+Khám phá khác `PdfOptions` các thiết lập như chất lượng JPEG và mức độ tuân thủ để điều chỉnh đầu ra khi cần thiết.
+
+**Có giới hạn về kích thước tệp khi chuyển đổi slide không?**  
+Aspose.Slides xử lý các tệp lớn một cách hiệu quả, nhưng hãy luôn đảm bảo hệ thống của bạn có đủ tài nguyên để có hiệu suất tối ưu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

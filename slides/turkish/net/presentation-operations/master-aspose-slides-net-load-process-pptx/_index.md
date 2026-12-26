@@ -185,20 +185,20 @@ Bu eğitimde, PowerPoint sunumlarını yüklemek, erişmek ve düzenlemek için 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides .NET nedir?**
-   - .NET uygulamaları içerisinde PowerPoint dosyalarını programlı olarak işlemek için kullanılan bir kütüphanedir.
+**Aspose.Slides .NET nedir?**  
+.NET uygulamaları içerisinde PowerPoint dosyalarını programlı olarak işlemek için kullanılan bir kütüphanedir.
 
-2. **Aspose.Slides için lisans nasıl alabilirim?**
-   - Geçici bir lisans için başvuruda bulunabilir veya kalıcı bir lisans satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
+**Aspose.Slides için lisans nasıl alabilirim?**  
+Geçici bir lisans için başvuruda bulunabilir veya kalıcı bir lisans satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
 
-3. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası gibi çeşitli platformlar için kütüphaneler sunuyor.
+**Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası gibi çeşitli platformlar için kütüphaneler sunuyor.
 
-4. **İşleyebileceğim slayt veya şekil sayısında bir sınırlama var mı?**
-   - Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**İşleyebileceğim slayt veya şekil sayısında bir sınırlama var mı?**  
+Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Aspose.Slides kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı API referanslarını şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

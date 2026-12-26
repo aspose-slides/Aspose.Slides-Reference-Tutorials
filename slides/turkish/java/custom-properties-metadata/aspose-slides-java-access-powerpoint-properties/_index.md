@@ -148,16 +148,20 @@ Daha ileri götürmeye hazır mısınız? Çözümü bir sonraki projenizde uygu
 
 ## SSS Bölümü
 
-1. **Özel mülklere de erişebilir miyim?**
-   - Evet, `IDocumentProperties` Ayrıca özel özelliklerin alınmasını ve ayarlanmasını da destekler.
-2. **Sunum dosyam şifrelenirse ne olur?**
-   - Sunuyu yüklerken bir parola sağlamanız gerekecek `Presentation.load(...)` şifreleri kabul eden bir aşırı yükleme ile.
-3. **Diğer Microsoft Office formatları için destek var mı?**
-   - Aspose.Slides, PPT, PPTX ve ODP dahil olmak üzere çeşitli formatları destekler.
-4. **Aspose.Slides işlemlerinde istisnaları nasıl ele alırım?**
-   - Potansiyeli yönetmek için try-catch bloklarını kullanın `IOException` veya özel Aspose istisnaları.
-5. **Aspose.Slides'ı bulut platformunda kullanabilir miyim?**
-   - Evet, kullanmayı düşünün [Aspose Bulut API'leri](https://products.aspose.cloud/slides/family/) bulut tabanlı uygulamalar için.
+**Özel mülklere de erişebilir miyim?**  
+Evet, `IDocumentProperties` Ayrıca özel özelliklerin alınmasını ve ayarlanmasını da destekler.
+
+**Sunum dosyam şifrelenirse ne olur?**  
+Sunuyu yüklerken bir parola sağlamanız gerekecek `Presentation.load(...)` şifreleri kabul eden bir aşırı yükleme ile.
+
+**Diğer Microsoft Office formatları için destek var mı?**  
+Aspose.Slides, PPT, PPTX ve ODP dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Slides işlemlerinde istisnaları nasıl ele alırım?**  
+Potansiyeli yönetmek için try-catch bloklarını kullanın `IOException` veya özel Aspose istisnaları.
+
+**Aspose.Slides'ı bulut platformunda kullanabilir miyim?**  
+Evet, kullanmayı düşünün [Aspose Bulut API'leri](https://products.aspose.cloud/slides/family/) bulut tabanlı uygulamalar için.
 
 ## Kaynaklar
 

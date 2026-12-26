@@ -139,20 +139,20 @@ Dans ce tutoriel, vous avez appris à vérifier efficacement les formats de pré
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante pour la gestion des présentations au sein des applications Java, offrant une prise en charge étendue des formats et des capacités de manipulation.
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour la gestion des présentations au sein des applications Java, offrant une prise en charge étendue des formats et des capacités de manipulation.
 
-2. **Comment intégrer Aspose.Slides avec d'autres systèmes ?**
-   - Utilisez des API ou des fonctionnalités d’exportation pour vous connecter à des bases de données, des services cloud ou des applications Web.
+**Comment intégrer Aspose.Slides avec d'autres systèmes ?**  
+Utilisez des API ou des fonctionnalités d’exportation pour vous connecter à des bases de données, des services cloud ou des applications Web.
 
-3. **Puis-je utiliser Aspose.Slides dans un projet commercial ?**
-   - Oui, après avoir acheté la licence appropriée.
+**Puis-je utiliser Aspose.Slides dans un projet commercial ?**  
+Oui, après avoir acheté la licence appropriée.
 
-4. **Quels formats de fichiers Aspose.Slides prend-il en charge ?**
-   - Outre les formats PowerPoint tels que PPTX et PPT, il prend en charge les formats PDF, ODP, etc.
+**Quels formats de fichiers Aspose.Slides prend-il en charge ?**  
+Outre les formats PowerPoint tels que PPTX et PPT, il prend en charge les formats PDF, ODP, etc.
 
-5. **Y a-t-il un impact sur les performances lors de la vérification des fichiers avec Aspose.Slides ?**
-   - L’approche que nous avons utilisée minimise l’utilisation des ressources en évitant les chargements complets de fichiers.
+**Y a-t-il un impact sur les performances lors de la vérification des fichiers avec Aspose.Slides ?**  
+L’approche que nous avons utilisée minimise l’utilisation des ressources en évitant les chargements complets de fichiers.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/java/)

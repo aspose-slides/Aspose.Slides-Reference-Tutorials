@@ -173,20 +173,20 @@ Klaar om deze oplossingen in uw eigen projecten te implementeren? Probeer Aspose
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Slides voor Java gebruikt?**
-   - Aspose.Slides voor Java is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en opslaan.
+**Waarvoor wordt Aspose.Slides voor Java gebruikt?**  
+Aspose.Slides voor Java is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, wijzigen en opslaan.
 
-2. **Hoe identificeer ik SmartArt-vormen in mijn dia's?**
-   - Loop door de vormen van de dia met behulp van `slide.getShapes()` en controleer of elke vorm een exemplaar is van `ISmartArt`.
+**Hoe identificeer ik SmartArt-vormen in mijn dia's?**  
+Loop door de vormen van de dia met behulp van `slide.getShapes()` en controleer of elke vorm een exemplaar is van `ISmartArt`.
 
-3. **Kan ik eigenschappen van SmartArt-knooppunten, zoals kleur of tekst, wijzigen?**
-   - Ja, Aspose.Slides biedt methoden om verschillende aspecten van SmartArt-knooppunten te wijzigen, waaronder hun uiterlijk en inhoud.
+**Kan ik eigenschappen van SmartArt-knooppunten, zoals kleur of tekst, wijzigen?**  
+Ja, Aspose.Slides biedt methoden om verschillende aspecten van SmartArt-knooppunten te wijzigen, waaronder hun uiterlijk en inhoud.
 
-4. **Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**
-   - Zorg ervoor dat u het juiste pad voor de uitvoermap hebt opgegeven en dat uw toepassing schrijfmachtigingen voor die locatie heeft.
+**Wat moet ik doen als mijn presentatie niet correct wordt opgeslagen?**  
+Zorg ervoor dat u het juiste pad voor de uitvoermap hebt opgegeven en dat uw toepassing schrijfmachtigingen voor die locatie heeft.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het verwerken van grote presentaties?**
-   - Afvoeren `Presentation` objecten zodra ze niet meer nodig zijn en profileer uw code om inefficiënties te vinden en aan te pakken.
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van grote presentaties?**  
+Afvoeren `Presentation` objecten zodra ze niet meer nodig zijn en profileer uw code om inefficiënties te vinden en aan te pakken.
 
 ## Bronnen
 

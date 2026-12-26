@@ -157,16 +157,20 @@ Como próximo passo, experimente diferentes apresentações ou integre essa func
 
 ## Seção de perguntas frequentes
 
-1. **E se meu caminho de saída não existir?**
-   - Certifique-se de que o diretório existe antes de executar o script ou modifique o código para criar diretórios dinamicamente.
-2. **Posso converter arquivos PPT em vez de PPTX?**
-   - Sim, o Aspose.Slides suporta vários formatos do PowerPoint; apenas certifique-se de fornecer um arquivo compatível.
-3. **Como lidar com slides com animações complexas?**
-   - O Markdown tem limitações em animações; concentre-se em exportar conteúdo estático para maior precisão.
-4. **Quais são as melhores práticas para gerenciar grandes apresentações?**
-   - Considere dividir em segmentos menores ou otimizar imagens de slides para reduzir o tamanho e o tempo de processamento.
-5. **Há algum problema de compatibilidade entre diferentes plataformas?**
-   - O Aspose.Slides é multiplataforma; no entanto, sempre teste sua saída em ambientes de destino para garantir consistência.
+**E se meu caminho de saída não existir?**  
+Certifique-se de que o diretório existe antes de executar o script ou modifique o código para criar diretórios dinamicamente.
+
+**Posso converter arquivos PPT em vez de PPTX?**  
+Sim, o Aspose.Slides suporta vários formatos do PowerPoint; apenas certifique-se de fornecer um arquivo compatível.
+
+**Como lidar com slides com animações complexas?**  
+O Markdown tem limitações em animações; concentre-se em exportar conteúdo estático para maior precisão.
+
+**Quais são as melhores práticas para gerenciar grandes apresentações?**  
+Considere dividir em segmentos menores ou otimizar imagens de slides para reduzir o tamanho e o tempo de processamento.
+
+**Há algum problema de compatibilidade entre diferentes plataformas?**  
+O Aspose.Slides é multiplataforma; no entanto, sempre teste sua saída em ambientes de destino para garantir consistência.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -134,16 +134,20 @@ pres.Save(dataDir + "SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **还有哪些其他可用的过渡？**
-   - 您还可以使用 `TransitionType.Wipe`， `TransitionType.Fade`以及更多不同的效果。
-2. **如何管理大文件的性能？**
-   - 考虑优化幻灯片内容并以较小的批次处理幻灯片。
-3. **Aspose.Slides 可以与其他文件格式一起使用吗？**
-   - 是的，它支持 PDF 和图像等各种格式，为演示提供多种选择。
-4. **如果我的演示文稿无法正确保存怎么办？**
-   - 确保输出目录路径正确并检查项目的权限。
-5. **如何获得 Aspose.Slides 的完整许可证？**
-   - 访问 [购买 Aspose](https://purchase.aspose.com/buy) 探索适合您需求的许可选项。
+**还有哪些其他可用的过渡？**  
+您还可以使用 `TransitionType.Wipe`， `TransitionType.Fade`以及更多不同的效果。
+
+**如何管理大文件的性能？**  
+考虑优化幻灯片内容并以较小的批次处理幻灯片。
+
+**Aspose.Slides 可以与其他文件格式一起使用吗？**  
+是的，它支持 PDF 和图像等各种格式，为演示提供多种选择。
+
+**如果我的演示文稿无法正确保存怎么办？**  
+确保输出目录路径正确并检查项目的权限。
+
+**如何获得 Aspose.Slides 的完整许可证？**  
+访问 [购买 Aspose](https://purchase.aspose.com/buy) 探索适合您需求的许可选项。
 
 ## 资源
 

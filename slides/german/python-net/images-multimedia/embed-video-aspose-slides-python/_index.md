@@ -161,20 +161,20 @@ Bereit zum Ausprobieren? Probieren Sie das Einbetten von Videos in PowerPoint au
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Videos in eine Folie einbetten?**
-   - Ja, Sie können mehrere Videobilder hinzufügen, indem Sie den Vorgang für jede Videodatei wiederholen.
+**Kann ich mehrere Videos in eine Folie einbetten?**  
+Ja, Sie können mehrere Videobilder hinzufügen, indem Sie den Vorgang für jede Videodatei wiederholen.
 
-2. **Welche Formate werden für Videodateien unterstützt?**
-   - Aspose.Slides unterstützt verschiedene gängige Formate wie MP4 und WMV.
+**Welche Formate werden für Videodateien unterstützt?**  
+Aspose.Slides unterstützt verschiedene gängige Formate wie MP4 und WMV.
 
-3. **Wie behebe ich Wiedergabeprobleme in PowerPoint?**
-   - Überprüfen Sie, ob das Videoformat unterstützt wird, stellen Sie die richtigen Frame-Einstellungen sicher und überprüfen Sie die Dateipfade.
+**Wie behebe ich Wiedergabeprobleme in PowerPoint?**  
+Überprüfen Sie, ob das Videoformat unterstützt wird, stellen Sie die richtigen Frame-Einstellungen sicher und überprüfen Sie die Dateipfade.
 
-4. **Ist es möglich, Videos aus einer Onlinequelle einzubetten?**
-   - Derzeit unterstützt Aspose.Slides das Einbetten von lokal auf Ihrem Gerät gespeicherten Videos.
+**Ist es möglich, Videos aus einer Onlinequelle einzubetten?**  
+Derzeit unterstützt Aspose.Slides das Einbetten von lokal auf Ihrem Gerät gespeicherten Videos.
 
-5. **Kann ich vorhandene Präsentationen ändern, um Videos hinzuzufügen?**
-   - Ja, Sie können jede vorhandene Präsentation öffnen und mit derselben Methode neue Videobilder einbetten.
+**Kann ich vorhandene Präsentationen ändern, um Videos hinzuzufügen?**  
+Ja, Sie können jede vorhandene Präsentation öffnen und mit derselben Methode neue Videobilder einbetten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

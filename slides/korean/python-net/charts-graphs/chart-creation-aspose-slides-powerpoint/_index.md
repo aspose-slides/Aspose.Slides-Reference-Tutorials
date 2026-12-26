@@ -132,20 +132,20 @@ Aspose.Slides에서 제공하는 다양한 차트 유형을 실험해 보거나 
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - Python을 사용하여 PowerPoint 파일을 조작할 수 있는 라이브러리입니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+Python을 사용하여 PowerPoint 파일을 조작할 수 있는 라이브러리입니다.
 
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
+**Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.
 
-3. **라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 무료 체험판이나 임시 라이선스 옵션에는 제한이 있습니다.
+**라이선스를 구매하지 않고도 Aspose.Slides를 사용할 수 있나요?**  
+네, 무료 체험판이나 임시 라이선스 옵션에는 제한이 있습니다.
 
-4. **Aspose.Slides를 사용하여 어떤 유형의 차트를 만들 수 있나요?**
-   - 클러스터형 막대형, 막대형, 선형형, 원형 차트 등 다양한 차트 유형이 있습니다.
+**Aspose.Slides를 사용하여 어떤 유형의 차트를 만들 수 있나요?**  
+클러스터형 막대형, 막대형, 선형형, 원형 차트 등 다양한 차트 유형이 있습니다.
 
-5. **PowerPoint 프레젠테이션의 변경 사항을 저장하려면 어떻게 해야 하나요?**
-   - 사용 `pres.save()` 원하는 파일 경로와 형식을 사용하는 방법입니다.
+**PowerPoint 프레젠테이션의 변경 사항을 저장하려면 어떻게 해야 하나요?**  
+사용 `pres.save()` 원하는 파일 경로와 형식을 사용하는 방법입니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Python 문서](https://reference.aspose.com/slides/python-net/)

@@ -155,20 +155,21 @@ You've now mastered accessing and modifying document properties using Aspose.Sli
 Consider exploring more advanced features of Aspose.Slides or integrating it with other systems to further streamline your workflow.
 
 ## FAQ Section
-1. **How do I get started with Aspose.Slides for Java?**
-   - Begin by setting up the library in your project using Maven, Gradle, or direct download as described above.
 
-2. **Can I modify all types of document properties?**
-   - Primarily boolean and some metadata properties can be modified; read-only properties cannot be changed directly.
+**How do I get started with Aspose.Slides for Java?**  
+Begin by setting up the library in your project using Maven, Gradle, or direct download as described above.
 
-3. **What is IPresentationInfo used for?**
-   - It provides advanced capabilities to interact with presentation properties beyond the standard API.
+**Can I modify all types of document properties?**  
+Primarily boolean and some metadata properties can be modified; read-only properties cannot be changed directly.
 
-4. **Is Aspose.Slides suitable for large-scale applications?**
-   - Yes, it's designed to handle enterprise-level requirements efficiently when properly managed.
+**What is IPresentationInfo used for?**  
+It provides advanced capabilities to interact with presentation properties beyond the standard API.
 
-5. **Where can I find more resources on Aspose.Slides for Java?**
-   - Explore the [Aspose Documentation](https://reference.aspose.com/slides/java/) and other linked resources for comprehensive guides and support.
+**Is Aspose.Slides suitable for large-scale applications?**  
+Yes, it's designed to handle enterprise-level requirements efficiently when properly managed.
+
+**Where can I find more resources on Aspose.Slides for Java?**  
+Explore the [Aspose Documentation](https://reference.aspose.com/slides/java/) and other linked resources for comprehensive guides and support.
 
 ## Resources
 - **Documentation:** [Aspose Slides Java API Reference](https://reference.aspose.com/slides/java/)

@@ -125,16 +125,21 @@ Volgende stappen kunnen bestaan uit het verkennen van meer functies van Aspose.S
 **Oproep tot actie:** Probeer deze oplossing eens uit in uw volgende project en zie hoe het uw presentaties verbetert!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides?**
-   - Een robuuste bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
-2. **Hoe pas ik de afmetingen van miniaturen aan?**
-   - Aanpassen `desired_x` En `desired_y` in de schaalberekeningen.
-3. **Kan dit script meerdere dia's tegelijk verwerken?**
-   - Ja, u kunt de lus indien nodig aanpassen om over alle dia's te itereren.
-4. **Wat zijn veelvoorkomende fouten bij het genereren van miniaturen?**
-   - Controleer bestandspaden, bibliotheekversies en geheugenbeheerpraktijken.
-5. **Hoe los ik problemen met de schaal van mijn miniatuur op?**
-   - Controleer uw schaalberekeningen en zorg ervoor dat deze overeenkomen met de gewenste uitvoerafmetingen.
+
+**Wat is Aspose.Slides?**  
+Een robuuste bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+
+**Hoe pas ik de afmetingen van miniaturen aan?**  
+Aanpassen `desired_x` En `desired_y` in de schaalberekeningen.
+
+**Kan dit script meerdere dia's tegelijk verwerken?**  
+Ja, u kunt de lus indien nodig aanpassen om over alle dia's te itereren.
+
+**Wat zijn veelvoorkomende fouten bij het genereren van miniaturen?**  
+Controleer bestandspaden, bibliotheekversies en geheugenbeheerpraktijken.
+
+**Hoe los ik problemen met de schaal van mijn miniatuur op?**  
+Controleer uw schaalberekeningen en zorg ervoor dat deze overeenkomen met de gewenste uitvoerafmetingen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

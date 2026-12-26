@@ -214,16 +214,20 @@ By integrating Aspose.Slides for Python into your workflow, you can significantl
 
 ## FAQ Section
 
-1. **Can I use this with presentations created in other software?**
-   - Yes, Aspose.Slides supports all major PowerPoint file formats.
-2. **How do I handle multiple comments from the same author?**
-   - Use the `add_author` method to manage comments by different authors effectively.
-3. **What if my presentation is very large?**
-   - Consider optimizing your script for performance and handling memory efficiently.
-4. **Is there a way to export these comments outside PowerPoint?**
-   - Aspose.Slides can be integrated with other systems to extract comment data programmatically.
-5. **How do I troubleshoot common issues with this library?**
-   - Consult the [Aspose support forum](https://forum.aspose.com/c/slides/11) for guidance and troubleshooting tips.
+**Can I use this with presentations created in other software?**  
+Yes, Aspose.Slides supports all major PowerPoint file formats.
+
+**How do I handle multiple comments from the same author?**  
+Use the `add_author` method to manage comments by different authors effectively.
+
+**What if my presentation is very large?**  
+Consider optimizing your script for performance and handling memory efficiently.
+
+**Is there a way to export these comments outside PowerPoint?**  
+Aspose.Slides can be integrated with other systems to extract comment data programmatically.
+
+**How do I troubleshoot common issues with this library?**  
+Consult the [Aspose support forum](https://forum.aspose.com/c/slides/11) for guidance and troubleshooting tips.
 
 ## Resources
 

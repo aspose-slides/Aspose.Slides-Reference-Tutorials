@@ -171,20 +171,20 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 
 ## 常見問題部分（H2）
 
-1. **如何更改相框的邊框顏色？**
-   - 調整 `cf.line_format.fill_format.solid_fill_color.color` 任何所需的 `drawing。Color`.
+**如何更改相框的邊框顏色？**  
+調整 `cf.line_format.fill_format.solid_fill_color.color` 任何所需的 `drawing。Color`.
 
-2. **我可以旋轉框架內的影像嗎？**
-   - 是的，使用 `cf.rotation` 屬性來設定您的首選角度。
+**我可以旋轉框架內的影像嗎？**  
+是的，使用 `cf.rotation` 屬性來設定您的首選角度。
 
-3. **可以在一張投影片中新增多個相框嗎？**
-   - 絕對地！對每個想要構圖的圖像重複步驟 4 和 5。
+**可以在一張投影片中新增多個相框嗎？**  
+絕對地！對每個想要構圖的圖像重複步驟 4 和 5。
 
-4. **如果我的圖像不符合預設尺寸怎麼辦？**
-   - 呼叫時修改寬高參數 `add_picture_frame`。
+**如果我的圖像不符合預設尺寸怎麼辦？**  
+呼叫時修改寬高參數 `add_picture_frame`。
 
-5. **如何解決 Aspose.Slides 安裝錯誤？**
-   - 檢查你的 Python 版本相容性，確保所有依賴項都已安裝，並諮詢 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以獲得額外支援。
+**如何解決 Aspose.Slides 安裝錯誤？**  
+檢查你的 Python 版本相容性，確保所有依賴項都已安裝，並諮詢 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以獲得額外支援。
 
 ## 資源
 - **文件**：深入了解 Aspose.Slides 功能 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).

@@ -150,16 +150,21 @@ Bằng cách làm chủ các tính năng này, bạn có thể nâng cao các �
 - Khám phá các sản phẩm Aspose khác phù hợp với nhu cầu kinh doanh của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ `Presentation` xử lý các đối tượng một cách nhanh chóng và hàng loạt các slide.
-2. **Tôi có thể sử dụng Aspose.Slides với các ứng dụng web Java không?**
-   - Có, nó hoàn toàn tương thích với môi trường web. Đảm bảo máy chủ của bạn có đủ tài nguyên để xử lý các tệp trình bày.
-3. **Phiên bản dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí thường bao gồm tính năng thêm hình mờ và một số thao tác giới hạn cho mỗi tài liệu.
-4. **Làm thế nào để cập nhật hình thu nhỏ một cách hiệu quả?**
-   - Sử dụng `setRefreshThumbnail(true)` chỉ khi cần thiết, vì việc làm mới hình thu nhỏ có thể tốn nhiều tài nguyên.
-5. **Có phương pháp nào khác để xóa slide ngoài việc xóa hình dạng không?**
-   - Trong khi việc xóa hình dạng khá đơn giản, bạn cũng có thể thay thế hoặc sửa đổi từng thành phần theo chương trình để kiểm soát chi tiết hơn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ `Presentation` xử lý các đối tượng một cách nhanh chóng và hàng loạt các slide.
+
+**Tôi có thể sử dụng Aspose.Slides với các ứng dụng web Java không?**  
+Có, nó hoàn toàn tương thích với môi trường web. Đảm bảo máy chủ của bạn có đủ tài nguyên để xử lý các tệp trình bày.
+
+**Phiên bản dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí thường bao gồm tính năng thêm hình mờ và một số thao tác giới hạn cho mỗi tài liệu.
+
+**Làm thế nào để cập nhật hình thu nhỏ một cách hiệu quả?**  
+Sử dụng `setRefreshThumbnail(true)` chỉ khi cần thiết, vì việc làm mới hình thu nhỏ có thể tốn nhiều tài nguyên.
+
+**Có phương pháp nào khác để xóa slide ngoài việc xóa hình dạng không?**  
+Trong khi việc xóa hình dạng khá đơn giản, bạn cũng có thể thay thế hoặc sửa đổi từng thành phần theo chương trình để kiểm soát chi tiết hơn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

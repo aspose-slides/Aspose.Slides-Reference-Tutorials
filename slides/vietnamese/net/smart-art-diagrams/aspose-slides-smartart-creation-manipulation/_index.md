@@ -135,16 +135,21 @@ Chúng tôi đã đề cập đến những điều cơ bản về việc tạo 
 Thử nghiệm nhiều bố cục và thao tác nút khác nhau để khám phá nhiều cách sử dụng sáng tạo hơn cho SmartArt trong các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các tập tin PowerPoint theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-   - Có, thông qua bản dùng thử, nhưng có một số hạn chế so với phiên bản đầy đủ.
-3. **Làm thế nào để thêm các nút vào SmartArt?**
-   - Sử dụng `AddNode` phương pháp trên đối tượng SmartArt hiện có.
-4. **Có thể kiểm tra xem một nút có bị ẩn trong SmartArt không?**
-   - Có, bằng cách truy cập vào `IsHidden` thuộc tính của một nút SmartArt.
-5. **Một số trường hợp sử dụng Aspose.Slides là gì?**
-   - Tự động hóa việc tạo bài thuyết trình, cải thiện hình ảnh báo cáo và nhiều tính năng khác.
+
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các tập tin PowerPoint theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, thông qua bản dùng thử, nhưng có một số hạn chế so với phiên bản đầy đủ.
+
+**Làm thế nào để thêm các nút vào SmartArt?**  
+Sử dụng `AddNode` phương pháp trên đối tượng SmartArt hiện có.
+
+**Có thể kiểm tra xem một nút có bị ẩn trong SmartArt không?**  
+Có, bằng cách truy cập vào `IsHidden` thuộc tính của một nút SmartArt.
+
+**Một số trường hợp sử dụng Aspose.Slides là gì?**  
+Tự động hóa việc tạo bài thuyết trình, cải thiện hình ảnh báo cáo và nhiều tính năng khác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

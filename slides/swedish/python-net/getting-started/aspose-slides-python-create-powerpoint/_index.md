@@ -125,16 +125,20 @@ Försök att lägga till fler bilder eller integrera den här koden i större au
 
 ## FAQ-sektion
 
-1. **Hur lägger jag till fler bilder?**
-   - Använda `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` för att lägga till en ny bild.
-2. **Kan jag ändra formtypen?**
-   - Ja, byt ut `ShapeType.ELLIPSE` med andra typer som `RECTANGLE`.
-3. **Vad händer om min presentationsfil inte sparas?**
-   - Se till att din sökväg till utdatakatalogen är korrekt och har skrivbehörighet.
-4. **Hur kan jag anpassa fyllningsfärger ytterligare?**
-   - Utforska `drawing.Color.FromArgb()` för att skapa anpassade färger.
-5. **Är Aspose.Slides gratis med alla funktioner?**
-   - Testversionen erbjuder begränsad funktionalitet; ett licensköp låser upp alla funktioner.
+**Hur lägger jag till fler bilder?**  
+Använda `total_pres.slides.add_empty_slide(total_pres.layout_slides[0])` för att lägga till en ny bild.
+
+**Kan jag ändra formtypen?**  
+Ja, byt ut `ShapeType.ELLIPSE` med andra typer som `RECTANGLE`.
+
+**Vad händer om min presentationsfil inte sparas?**  
+Se till att din sökväg till utdatakatalogen är korrekt och har skrivbehörighet.
+
+**Hur kan jag anpassa fyllningsfärger ytterligare?**  
+Utforska `drawing.Color.FromArgb()` för att skapa anpassade färger.
+
+**Är Aspose.Slides gratis med alla funktioner?**  
+Testversionen erbjuder begränsad funktionalitet; ett licensköp låser upp alla funktioner.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

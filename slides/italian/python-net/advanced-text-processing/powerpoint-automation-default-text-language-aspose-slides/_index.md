@@ -143,20 +143,20 @@ Ora hai imparato come impostare una lingua di testo predefinita nelle presentazi
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides per Python?**
-   - Una potente libreria per creare, modificare e convertire presentazioni PowerPoint utilizzando Python.
-   
-2. **Come faccio a impostare una lingua di testo diversa dall'inglese?**
-   - Utilizzare il codice BCP-47 appropriato (ad esempio, "fr-FR" per il francese).
+**Che cos'è Aspose.Slides per Python?**  
+Una potente libreria per creare, modificare e convertire presentazioni PowerPoint utilizzando Python.
 
-3. **Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**
-   - Sì, con adeguate tecniche di gestione e ottimizzazione delle risorse.
+**Come faccio a impostare una lingua di testo diversa dall'inglese?**  
+Utilizzare il codice BCP-47 appropriato (ad esempio, "fr-FR" per il francese).
 
-4. **Che cosa sono LoadOptions in Aspose.Slides?**
-   - È un oggetto di configurazione che consente di specificare impostazioni come la lingua predefinita del testo quando si carica una presentazione.
+**Aspose.Slides è in grado di gestire in modo efficiente presentazioni di grandi dimensioni?**  
+Sì, con adeguate tecniche di gestione e ottimizzazione delle risorse.
 
-5. **È necessario acquistare una licenza per scopi di sviluppo?**
-   - È possibile acquisire una licenza temporanea per test e sviluppi a breve termine senza restrizioni.
+**Che cosa sono LoadOptions in Aspose.Slides?**  
+È un oggetto di configurazione che consente di specificare impostazioni come la lingua predefinita del testo quando si carica una presentazione.
+
+**È necessario acquistare una licenza per scopi di sviluppo?**  
+È possibile acquisire una licenza temporanea per test e sviluppi a breve termine senza restrizioni.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)

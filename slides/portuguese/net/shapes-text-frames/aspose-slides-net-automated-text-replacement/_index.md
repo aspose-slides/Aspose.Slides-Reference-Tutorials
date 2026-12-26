@@ -158,16 +158,21 @@ Pronto para colocar isso em prática? Experimente diferentes textos e cenários 
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes:
-1. **Como lidar com a diferenciação de maiúsculas e minúsculas ao substituir texto?**
-   - O Aspose.Slides realiza uma pesquisa que diferencia maiúsculas de minúsculas por padrão, mas você pode modificar a lógica para ignorar maiúsculas e minúsculas.
-2. **Posso substituir texto em várias apresentações ao mesmo tempo?**
-   - Sim, itere sobre seus arquivos de apresentação em um loop e aplique a mesma lógica.
-3. **E se meu espaço reservado aparecer como parte de outra palavra?**
-   - Ajuste seus critérios de pesquisa ou use expressões regulares para uma correspondência mais precisa.
-4. **Há suporte para substituir imagens em vez de texto?**
-   - Embora este tutorial se concentre em texto, o Aspose.Slides também oferece APIs para gerenciar e substituir imagens em apresentações.
-5. **Como lidar com slides sem espaços reservados?**
-   - Certifique-se de que sua lógica inclua verificações da existência de espaços reservados antes de tentar substituições.
+
+**Como lidar com a diferenciação de maiúsculas e minúsculas ao substituir texto?**  
+O Aspose.Slides realiza uma pesquisa que diferencia maiúsculas de minúsculas por padrão, mas você pode modificar a lógica para ignorar maiúsculas e minúsculas.
+
+**Posso substituir texto em várias apresentações ao mesmo tempo?**  
+Sim, itere sobre seus arquivos de apresentação em um loop e aplique a mesma lógica.
+
+**E se meu espaço reservado aparecer como parte de outra palavra?**  
+Ajuste seus critérios de pesquisa ou use expressões regulares para uma correspondência mais precisa.
+
+**Há suporte para substituir imagens em vez de texto?**  
+Embora este tutorial se concentre em texto, o Aspose.Slides também oferece APIs para gerenciar e substituir imagens em apresentações.
+
+**Como lidar com slides sem espaços reservados?**  
+Certifique-se de que sua lógica inclua verificações da existência de espaços reservados antes de tentar substituições.
 
 ## Recursos
 

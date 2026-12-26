@@ -123,16 +123,20 @@ Ya aprendió a convertir imágenes en color de una presentación a archivos TIFF
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Una biblioteca para administrar archivos de PowerPoint mediante programación, que proporciona funciones como la conversión entre formatos.
-2. **¿Puedo convertir varias diapositivas a la vez?**
-   - Sí, especifique los índices de diapositivas como una matriz al guardar.
-3. **¿Cómo afecta la compresión CCITT4 a la calidad de la imagen?**
-   - Está optimizado para imágenes en blanco y negro, reduciendo el tamaño del archivo y manteniendo la claridad.
-4. **¿Cuál es el beneficio de utilizar Dithering en la conversión?**
-   - El tramado mejora la representación en escala de grises simulando tonos intermedios.
-5. **¿Aspose.Slides .NET es gratuito?**
-   - Hay una versión de prueba disponible; los proyectos comerciales requieren la compra de una licencia.
+**¿Qué es Aspose.Slides para .NET?**  
+Una biblioteca para administrar archivos de PowerPoint mediante programación, que proporciona funciones como la conversión entre formatos.
+
+**¿Puedo convertir varias diapositivas a la vez?**  
+Sí, especifique los índices de diapositivas como una matriz al guardar.
+
+**¿Cómo afecta la compresión CCITT4 a la calidad de la imagen?**  
+Está optimizado para imágenes en blanco y negro, reduciendo el tamaño del archivo y manteniendo la claridad.
+
+**¿Cuál es el beneficio de utilizar Dithering en la conversión?**  
+El tramado mejora la representación en escala de grises simulando tonos intermedios.
+
+**¿Aspose.Slides .NET es gratuito?**  
+Hay una versión de prueba disponible; los proyectos comerciales requieren la compra de una licencia.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

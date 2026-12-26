@@ -200,20 +200,20 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides Python ?**
-   - Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation.
+**Qu'est-ce qu'Aspose.Slides Python ?**  
+Une bibliothèque puissante pour gérer les présentations PowerPoint par programmation.
 
-2. **Comment installer Aspose.Slides sur mon système ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter facilement à votre environnement Python.
+**Comment installer Aspose.Slides sur mon système ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter facilement à votre environnement Python.
 
-3. **Puis-je l'utiliser avec n'importe quelle version de fichiers PowerPoint ?**
-   - Oui, Aspose.Slides prend en charge une large gamme de formats PowerPoint.
+**Puis-je l'utiliser avec n'importe quelle version de fichiers PowerPoint ?**  
+Oui, Aspose.Slides prend en charge une large gamme de formats PowerPoint.
 
-4. **Quels sont les avantages de l’automatisation de l’alignement du texte dans les présentations ?**
-   - Permet de gagner du temps et d'assurer la cohérence entre les diapositives.
+**Quels sont les avantages de l’automatisation de l’alignement du texte dans les présentations ?**  
+Permet de gagner du temps et d'assurer la cohérence entre les diapositives.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**
-   - Consultez leur documentation officielle et leurs forums d’assistance pour obtenir des conseils détaillés.
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**  
+Consultez leur documentation officielle et leurs forums d’assistance pour obtenir des conseils détaillés.
 
 ## Ressources
 - **Documentation:** [Documentation Python des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

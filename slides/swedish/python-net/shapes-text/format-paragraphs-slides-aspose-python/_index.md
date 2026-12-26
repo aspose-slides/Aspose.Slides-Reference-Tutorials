@@ -138,16 +138,20 @@ Som nästa steg, överväg att utforska andra funktioner som erbjuds av Aspose.S
 
 ## FAQ-sektion
 
-1. **Hur använder jag olika stilar i ett enda stycke?**
-   - Använd `end_paragraph_portion_format` egenskap för att ange specifik formatering för delar i slutet av ett stycke.
-2. **Kan jag ändra teckensnitt och storlekar i Aspose.Slides?**
-   - Ja, du kan anpassa både teckensnitt och storlekar med hjälp av egenskaper som `font_height` och `latin_font`.
-3. **Är det möjligt att integrera Aspose.Slides med andra programmeringsspråk?**
-   - Även om den här handledningen fokuserar på Python, är Aspose.Slides även tillgänglig för .NET, Java och mer.
-4. **Vad händer om jag stöter på installationsfel med pip?**
-   - Se till att din Python-miljö är korrekt konfigurerad och att du har nätverksåtkomst för att ladda ner paket.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök Aspose-forumen eller se deras omfattande dokumentation för felsökningstips och communitysupport.
+**Hur använder jag olika stilar i ett enda stycke?**  
+Använd `end_paragraph_portion_format` egenskap för att ange specifik formatering för delar i slutet av ett stycke.
+
+**Kan jag ändra teckensnitt och storlekar i Aspose.Slides?**  
+Ja, du kan anpassa både teckensnitt och storlekar med hjälp av egenskaper som `font_height` och `latin_font`.
+
+**Är det möjligt att integrera Aspose.Slides med andra programmeringsspråk?**  
+Även om den här handledningen fokuserar på Python, är Aspose.Slides även tillgänglig för .NET, Java och mer.
+
+**Vad händer om jag stöter på installationsfel med pip?**  
+Se till att din Python-miljö är korrekt konfigurerad och att du har nätverksåtkomst för att ladda ner paket.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök Aspose-forumen eller se deras omfattande dokumentation för felsökningstips och communitysupport.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

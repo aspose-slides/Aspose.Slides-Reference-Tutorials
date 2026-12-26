@@ -155,20 +155,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Slides Python là gì?**
-   - Cần có phiên bản Python 3.x tương thích, cùng với pip để cài đặt thư viện.
+**Yêu cầu hệ thống để sử dụng Aspose.Slides Python là gì?**  
+Cần có phiên bản Python 3.x tương thích, cùng với pip để cài đặt thư viện.
 
-2. **Tôi có thể loại trừ hơn hai phông chữ khỏi mục nhúng không?**
-   - Có, bạn có thể sửa đổi `font_name_exclude_list` để bao gồm bất kỳ số lượng phông chữ nào bạn muốn loại trừ.
+**Tôi có thể loại trừ hơn hai phông chữ khỏi mục nhúng không?**  
+Có, bạn có thể sửa đổi `font_name_exclude_list` để bao gồm bất kỳ số lượng phông chữ nào bạn muốn loại trừ.
 
-3. **Tôi phải xử lý các tệp PPTX lớn như thế nào trong quá trình chuyển đổi?**
-   - Hãy cân nhắc xử lý chúng theo từng phân đoạn hoặc tối ưu hóa việc sử dụng tài nguyên như đã thảo luận trong phần cân nhắc về hiệu suất.
+**Tôi phải xử lý các tệp PPTX lớn như thế nào trong quá trình chuyển đổi?**  
+Hãy cân nhắc xử lý chúng theo từng phân đoạn hoặc tối ưu hóa việc sử dụng tài nguyên như đã thảo luận trong phần cân nhắc về hiệu suất.
 
-4. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**
-   - Các [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) cung cấp hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**  
+Các [tài liệu chính thức](https://reference.aspose.com/slides/python-net/) cung cấp hướng dẫn và ví dụ toàn diện.
 
-5. **Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?**
-   - Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để có các giải pháp do cộng đồng thúc đẩy hoặc tìm kiếm sự hỗ trợ chính thức thông qua các kênh của họ.
+**Tôi có thể nhận được những lựa chọn hỗ trợ nào nếu gặp sự cố?**  
+Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để có các giải pháp do cộng đồng thúc đẩy hoặc tìm kiếm sự hỗ trợ chính thức thông qua các kênh của họ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

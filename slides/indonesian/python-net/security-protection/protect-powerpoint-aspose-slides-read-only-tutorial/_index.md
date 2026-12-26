@@ -122,16 +122,20 @@ Jangan ragu untuk mencoba menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Apa tujuan menyetel PowerPoint menjadi fitur baca-saja yang direkomendasikan?**
-   - Disarankan agar dokumen tersebut tidak diedit, memberikan lapisan perlindungan terhadap perubahan yang tidak sah.
-2. **Bagaimana saya dapat membeli lisensi Aspose.Slides untuk penggunaan jangka panjang?**
-   - Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk pilihan lisensi.
-3. **Apakah fitur ini dapat berfungsi pada presentasi berukuran besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan kinerja seperti yang dibahas dalam tutorial.
-4. **Apakah ada cara untuk menerapkan status hanya-baca secara ketat?**
-   - Anda dapat mengatur pengaturan perlindungan yang ketat menggunakan fitur pengelola perlindungan Aspose.Slides.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**
-   - Jelajahi dokumentasi di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
+**Apa tujuan menyetel PowerPoint menjadi fitur baca-saja yang direkomendasikan?**  
+Disarankan agar dokumen tersebut tidak diedit, memberikan lapisan perlindungan terhadap perubahan yang tidak sah.
+
+**Bagaimana saya dapat membeli lisensi Aspose.Slides untuk penggunaan jangka panjang?**  
+Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk pilihan lisensi.
+
+**Apakah fitur ini dapat berfungsi pada presentasi berukuran besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan kinerja seperti yang dibahas dalam tutorial.
+
+**Apakah ada cara untuk menerapkan status hanya-baca secara ketat?**  
+Anda dapat mengatur pengaturan perlindungan yang ketat menggunakan fitur pengelola perlindungan Aspose.Slides.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
+Jelajahi dokumentasi di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

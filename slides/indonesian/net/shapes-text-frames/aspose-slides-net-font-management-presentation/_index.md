@@ -142,16 +142,20 @@ Siap untuk mulai menerapkan teknik-teknik ini? Langsung ke [dokumentasi](https:/
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara untuk fungsionalitas penuh.
-3. **Bagaimana cara menginstal Aspose.Slides di proyek .NET saya?**
-   - Gunakan salah satu metode instalasi yang diuraikan di atas untuk menambahkannya ke proyek Anda melalui NuGet.
-4. **Apa itu font tertanam, dan mengapa harus digunakan?**
-   - Font yang tertanam memastikan bahwa presentasi ditampilkan dengan benar di berbagai perangkat dengan menyertakan data font di dalam berkas itu sendiri.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk .NET?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) atau [Halaman Unduhan](https://releases.aspose.com/slides/net/) untuk informasi dan dukungan lebih lanjut.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara untuk fungsionalitas penuh.
+
+**Bagaimana cara menginstal Aspose.Slides di proyek .NET saya?**  
+Gunakan salah satu metode instalasi yang diuraikan di atas untuk menambahkannya ke proyek Anda melalui NuGet.
+
+**Apa itu font tertanam, dan mengapa harus digunakan?**  
+Font yang tertanam memastikan bahwa presentasi ditampilkan dengan benar di berbagai perangkat dengan menyertakan data font di dalam berkas itu sendiri.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk .NET?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) atau [Halaman Unduhan](https://releases.aspose.com/slides/net/) untuk informasi dan dukungan lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

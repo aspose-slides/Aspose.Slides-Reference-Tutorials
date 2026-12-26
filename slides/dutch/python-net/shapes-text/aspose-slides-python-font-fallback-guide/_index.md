@@ -128,16 +128,20 @@ Ontdek vervolgens andere functies van Aspose.Slides om uw presentaties verder te
 
 ## FAQ-sectie
 
-1. **Wat is een lettertype-fallbackregel?**
-   - Hiermee wordt ervoor gezorgd dat alternatieve lettertypen worden gebruikt als specifieke tekens niet beschikbaar zijn in het primaire lettertype.
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides`.
-3. **Kan ik meerdere lettertypen gebruiken in één fallback-regel?**
-   - Ja, u kunt meerdere lettertypen opgeven, gescheiden door komma's.
-4. **Wat moet ik doen als mijn presentatie niet goed wordt weergegeven nadat ik deze regels heb toegepast?**
-   - Controleer de Unicode-reeksen nogmaals en zorg ervoor dat de opgegeven lettertypen op het systeem zijn geïnstalleerd.
-5. **Hoe beheer ik de prestaties bij grote presentaties?**
-   - Optimaliseer het lettertypegebruik en beheer geheugenbronnen efficiënt.
+**Wat is een lettertype-fallbackregel?**  
+Hiermee wordt ervoor gezorgd dat alternatieve lettertypen worden gebruikt als specifieke tekens niet beschikbaar zijn in het primaire lettertype.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides`.
+
+**Kan ik meerdere lettertypen gebruiken in één fallback-regel?**  
+Ja, u kunt meerdere lettertypen opgeven, gescheiden door komma's.
+
+**Wat moet ik doen als mijn presentatie niet goed wordt weergegeven nadat ik deze regels heb toegepast?**  
+Controleer de Unicode-reeksen nogmaals en zorg ervoor dat de opgegeven lettertypen op het systeem zijn geïnstalleerd.
+
+**Hoe beheer ik de prestaties bij grote presentaties?**  
+Optimaliseer het lettertypegebruik en beheer geheugenbronnen efficiënt.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -120,16 +120,21 @@ We've covered how to skip JavaScript links in PowerPoint exports using Aspose.Sl
 Ready to try it out? Implement this solution in your next project!
 
 ## FAQ Section
-1. **Can I skip other types of links in my presentation?**
-   - Currently, the option is specific to JavaScript links. However, you can explore other Aspose.Slides settings for broader control over content.
-2. **What if I encounter errors during export?**
-   - Verify file paths and ensure your library version supports the feature. Check error logs for detailed information.
-3. **Is this feature available in all versions of Aspose.Slides?**
-   - Feature availability may vary; check the latest release notes for details on supported features.
-4. **How does skipping links improve performance?**
-   - Reduces file size and complexity, leading to faster load times and a smoother user experience.
-5. **Can I apply multiple export options at once?**
-   - Yes, you can configure various `PptxOptions` settings to tailor your export process precisely.
+
+**Can I skip other types of links in my presentation?**  
+Currently, the option is specific to JavaScript links. However, you can explore other Aspose.Slides settings for broader control over content.
+
+**What if I encounter errors during export?**  
+Verify file paths and ensure your library version supports the feature. Check error logs for detailed information.
+
+**Is this feature available in all versions of Aspose.Slides?**  
+Feature availability may vary; check the latest release notes for details on supported features.
+
+**How does skipping links improve performance?**  
+Reduces file size and complexity, leading to faster load times and a smoother user experience.
+
+**Can I apply multiple export options at once?**  
+Yes, you can configure various `PptxOptions` settings to tailor your export process precisely.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

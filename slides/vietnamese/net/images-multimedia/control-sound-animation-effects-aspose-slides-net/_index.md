@@ -140,11 +140,21 @@ Bây giờ bạn đã thành thạo cách kiểm soát âm thanh trong hiệu �
 Hãy thoải mái triển khai các giải pháp này vào dự án của bạn và chia sẻ bất kỳ phản hồi hoặc câu hỏi nào bạn có!
 
 ## Phần Câu hỏi thường gặp
-1. **Cái gì là `StopPreviousSound` tài sản?** Tính năng này sẽ dừng mọi âm thanh trước đó khi hiệu ứng hoạt hình mới được kích hoạt trên slide.
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?** Sử dụng `.NET CLI`, Package Manager Console hoặc NuGet UI như đã trình bày trước đó trong hướng dẫn này.
-3. **Có thể `StopPreviousSound` có thể sử dụng với mọi loại âm thanh không?** Có, nó hoạt động với bất kỳ âm thanh nào liên quan đến hiệu ứng hoạt hình trên trang chiếu.
-4. **Tôi có thể tìm thêm tài nguyên cho Aspose.Slides ở đâu?** Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và các liên kết tài nguyên khác được cung cấp.
-5. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?** Đảm bảo tất cả đường dẫn tệp đều chính xác và kiểm tra quyền ghi tệp trong thư mục đã chỉ định.
+
+**Cái gì là `StopPreviousSound` tài sản?**  
+Tính năng này sẽ dừng mọi âm thanh trước đó khi hiệu ứng hoạt hình mới được kích hoạt trên slide.
+
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng `.NET CLI`, Package Manager Console hoặc NuGet UI như đã trình bày trước đó trong hướng dẫn này.
+
+**Có thể `StopPreviousSound` có thể sử dụng với mọi loại âm thanh không?**  
+Có, nó hoạt động với bất kỳ âm thanh nào liên quan đến hiệu ứng hoạt hình trên trang chiếu.
+
+**Tôi có thể tìm thêm tài nguyên cho Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) và các liên kết tài nguyên khác được cung cấp.
+
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
+Đảm bảo tất cả đường dẫn tệp đều chính xác và kiểm tra quyền ghi tệp trong thư mục đã chỉ định.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

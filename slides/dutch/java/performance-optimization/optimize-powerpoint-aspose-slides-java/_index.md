@@ -148,16 +148,21 @@ U zou nu goed toegerust moeten zijn om PowerPoint-presentaties te optimaliseren 
 Ontdek vervolgens de extra functionaliteiten van Aspose.Slides, zoals diaconversie of geavanceerde bewerkingsfuncties. Klaar om het uit te proberen? Implementeer deze oplossingen vandaag nog en ervaar zelf het verschil!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides Java gebruikt?**
-   - Het wordt gebruikt voor het programmatisch beheren van PowerPoint-presentaties, waarbij taken als het verwijderen van ongebruikte dia's mogelijk zijn.
-2. **Hoe ga ik aan de slag met Aspose.Slides voor Java?**
-   - Begin door de bibliotheek als afhankelijkheid in uw project toe te voegen en volg de hierboven beschreven installatiestappen.
-3. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanschaffen om de functies uit te proberen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het verwijderen van ongebruikte dia's?**
-   - Zorg voor correcte bestandspaden en compatibele JDK-versies. Verwijder `Presentation` objecten om geheugenlekken te voorkomen.
-5. **Hoe verbetert het verwijderen van ongebruikte dia's de prestaties?**
-   - Het verkleint de bestandsgrootte, versnelt de laadtijden en verbetert de algehele presentatie-efficiëntie.
+
+**Waarvoor wordt Aspose.Slides Java gebruikt?**  
+Het wordt gebruikt voor het programmatisch beheren van PowerPoint-presentaties, waarbij taken als het verwijderen van ongebruikte dia's mogelijk zijn.
+
+**Hoe ga ik aan de slag met Aspose.Slides voor Java?**  
+Begin door de bibliotheek als afhankelijkheid in uw project toe te voegen en volg de hierboven beschreven installatiestappen.
+
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanschaffen om de functies uit te proberen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het verwijderen van ongebruikte dia's?**  
+Zorg voor correcte bestandspaden en compatibele JDK-versies. Verwijder `Presentation` objecten om geheugenlekken te voorkomen.
+
+**Hoe verbetert het verwijderen van ongebruikte dia's de prestaties?**  
+Het verkleint de bestandsgrootte, versnelt de laadtijden en verbetert de algehele presentatie-efficiëntie.
 
 ## Bronnen
 - [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)

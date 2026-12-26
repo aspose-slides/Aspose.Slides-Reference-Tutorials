@@ -137,16 +137,21 @@ Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie es in an
 Wir empfehlen Ihnen, Ihre eigenen PowerPoint-Folien zu bearbeiten! Bei Fragen nutzen Sie gerne unsere Ressourcen oder kontaktieren Sie uns in den Support-Foren.
 
 ## FAQ-Bereich
-1. **Kann ich Text in allen Arten von Platzhaltern ändern?**
-   - Ja, solange sie von Aspose.Slides erkannt werden und auf `AutoShape`.
-2. **Ist es möglich, den Eingabeaufforderungstext für mehrere Folien zu ändern?**
-   - Absolut! Erweitern Sie die Schleife, um alle Folien zu durchlaufen.
-3. **Wie gehe ich mit benutzerdefinierten Layouts um?**
-   - Für benutzerdefinierte Layouts ist möglicherweise eine manuelle Identifizierung der Platzhalter erforderlich.
-4. **Was passiert, wenn meine Präsentation nicht geladen wird?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und Sie über die entsprechenden Berechtigungen verfügen.
-5. **Kann Aspose.Slides mit Cloud-Speicher funktionieren?**
-   - Ja, es kann für einen reibungslosen Betrieb in verschiedene Cloud-Dienste integriert werden.
+
+**Kann ich Text in allen Arten von Platzhaltern ändern?**  
+Ja, solange sie von Aspose.Slides erkannt werden und auf `AutoShape`.
+
+**Ist es möglich, den Eingabeaufforderungstext für mehrere Folien zu ändern?**  
+Absolut! Erweitern Sie die Schleife, um alle Folien zu durchlaufen.
+
+**Wie gehe ich mit benutzerdefinierten Layouts um?**  
+Für benutzerdefinierte Layouts ist möglicherweise eine manuelle Identifizierung der Platzhalter erforderlich.
+
+**Was passiert, wenn meine Präsentation nicht geladen wird?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und Sie über die entsprechenden Berechtigungen verfügen.
+
+**Kann Aspose.Slides mit Cloud-Speicher funktionieren?**  
+Ja, es kann für einen reibungslosen Betrieb in verschiedene Cloud-Dienste integriert werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

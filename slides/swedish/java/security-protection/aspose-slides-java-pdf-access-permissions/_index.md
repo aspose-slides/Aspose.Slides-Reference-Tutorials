@@ -140,16 +140,20 @@ För att fortsätta utforska, överväg att experimentera med olika inställning
 
 ## FAQ-sektion
 
-1. **Hur ställer jag in flera behörigheter för en PDF?**
-   - Kombinera behörigheter med hjälp av den bitvisa ELLER-operatorn, som visas i handledningen.
-2. **Kan jag ändra lösenordet efter att jag har ställt in det?**
-   - Ja, du kan omkonfigurera `PdfOptions` och spara igen med ett nytt lösenord.
-3. **Vad händer om jag inte tar bort presentationsobjektet?**
-   - Det kan leda till minnesläckor; använd alltid ett try-finally-block för resursrensning.
-4. **Är Aspose.Slides kompatibelt med alla Java-versioner?**
-   - Det rekommenderas att använda Java 8 eller senare, men säkerställ kompatibilitet genom att kontrollera den officiella dokumentationen.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och kodexempel.
+**Hur ställer jag in flera behörigheter för en PDF?**  
+Kombinera behörigheter med hjälp av den bitvisa ELLER-operatorn, som visas i handledningen.
+
+**Kan jag ändra lösenordet efter att jag har ställt in det?**  
+Ja, du kan omkonfigurera `PdfOptions` och spara igen med ett nytt lösenord.
+
+**Vad händer om jag inte tar bort presentationsobjektet?**  
+Det kan leda till minnesläckor; använd alltid ett try-finally-block för resursrensning.
+
+**Är Aspose.Slides kompatibelt med alla Java-versioner?**  
+Det rekommenderas att använda Java 8 eller senare, men säkerställ kompatibilitet genom att kontrollera den officiella dokumentationen.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och kodexempel.
 
 ## Resurser
 

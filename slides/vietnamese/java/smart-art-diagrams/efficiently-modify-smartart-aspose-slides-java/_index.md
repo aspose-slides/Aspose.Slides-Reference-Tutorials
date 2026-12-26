@@ -173,20 +173,20 @@ Bạn đã sẵn sàng triển khai các giải pháp này vào dự án của m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java được sử dụng để làm gì?**
-   - Aspose.Slides for Java là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và lưu các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides for Java được sử dụng để làm gì?**  
+Aspose.Slides for Java là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và lưu các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để xác định hình dạng SmartArt trong trang chiếu của tôi?**
-   - Lặp lại các hình dạng của slide bằng cách sử dụng `slide.getShapes()` và kiểm tra xem mỗi hình dạng có phải là một trường hợp của `ISmartArt`.
+**Làm thế nào để xác định hình dạng SmartArt trong trang chiếu của tôi?**  
+Lặp lại các hình dạng của slide bằng cách sử dụng `slide.getShapes()` và kiểm tra xem mỗi hình dạng có phải là một trường hợp của `ISmartArt`.
 
-3. **Tôi có thể thay đổi các thuộc tính của nút SmartArt như màu sắc hoặc văn bản không?**
-   - Có, Aspose.Slides cung cấp các phương pháp để sửa đổi nhiều khía cạnh khác nhau của các nút SmartArt, bao gồm cả giao diện và nội dung của chúng.
+**Tôi có thể thay đổi các thuộc tính của nút SmartArt như màu sắc hoặc văn bản không?**  
+Có, Aspose.Slides cung cấp các phương pháp để sửa đổi nhiều khía cạnh khác nhau của các nút SmartArt, bao gồm cả giao diện và nội dung của chúng.
 
-4. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**
-   - Đảm bảo bạn đã chỉ định đúng đường dẫn cho thư mục đầu ra và ứng dụng của bạn có quyền ghi vào vị trí đó.
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
+Đảm bảo bạn đã chỉ định đúng đường dẫn cho thư mục đầu ra và ứng dụng của bạn có quyền ghi vào vị trí đó.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các bài thuyết trình lớn?**
-   - Xử lý `Presentation` các đối tượng ngay khi chúng không còn cần thiết nữa và lập hồ sơ mã của bạn để tìm và giải quyết mọi điểm kém hiệu quả.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các bài thuyết trình lớn?**  
+Xử lý `Presentation` các đối tượng ngay khi chúng không còn cần thiết nữa và lập hồ sơ mã của bạn để tìm và giải quyết mọi điểm kém hiệu quả.
 
 ## Tài nguyên
 

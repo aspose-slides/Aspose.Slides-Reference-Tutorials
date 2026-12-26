@@ -155,20 +155,20 @@ Para explorar mais a fundo, considere explorar recursos adicionais, como adicion
 
 ## Seção de perguntas frequentes
 
-1. **Como adiciono texto a uma forma?**
-   - Use o `addTextFrame` método no seu objeto de forma depois de criá-lo.
+**Como adiciono texto a uma forma?**  
+Use o `addTextFrame` método no seu objeto de forma depois de criá-lo.
 
-2. **Posso alterar a cor de uma autoforma?**
-   - Sim, use o `FillFormat` classe para personalizar cores de preenchimento e padrões.
+**Posso alterar a cor de uma autoforma?**  
+Sim, use o `FillFormat` classe para personalizar cores de preenchimento e padrões.
 
-3. **Qual é o número máximo de slides suportados em uma apresentação?**
-   - O Aspose.Slides suporta apresentações com milhares de slides, dependendo dos recursos do sistema.
+**Qual é o número máximo de slides suportados em uma apresentação?**  
+O Aspose.Slides suporta apresentações com milhares de slides, dependendo dos recursos do sistema.
 
-4. **Como lidar com o licenciamento de projetos comerciais?**
-   - Obtenha uma licença comercial da [Página de compra Aspose](https://purchase.aspose.com/buy).
+**Como lidar com o licenciamento de projetos comerciais?**  
+Obtenha uma licença comercial da [Página de compra Aspose](https://purchase.aspose.com/buy).
 
-5. **Posso exportar apresentações para o formato PDF?**
-   - Com certeza, use `SaveFormat.Pdf` na sua chamada de método save.
+**Posso exportar apresentações para o formato PDF?**  
+Com certeza, use `SaveFormat.Pdf` na sua chamada de método save.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados e referências de API em [Documentação Java do Aspose.Slides](https://reference.aspose.com/slides/java/).

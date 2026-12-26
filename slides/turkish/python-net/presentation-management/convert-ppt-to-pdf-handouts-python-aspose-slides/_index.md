@@ -151,20 +151,20 @@ Bir sonraki adım olarak Aspose.Slides'ın daha fazla özelliğini keşfetmeyi v
 
 ## SSS Bölümü
 
-1. **Birden fazla sunumu aynı anda nasıl dönüştürebilirim?**
-   - Sunumlarınızı içeren dizinde dolaşın ve her dosyaya dönüştürme işlevini uygulayın.
+**Birden fazla sunumu aynı anda nasıl dönüştürebilirim?**  
+Sunumlarınızı içeren dizinde dolaşın ve her dosyaya dönüştürme işlevini uygulayın.
 
-2. **Slayt düzeninden fazlasını özelleştirebilir miyim?**
-   - Evet, Aspose.Slides yazı tipleri, renkler ve filigranlar dahil olmak üzere çeşitli özelleştirme seçeneklerine izin verir.
+**Slayt düzeninden fazlasını özelleştirebilir miyim?**  
+Evet, Aspose.Slides yazı tipleri, renkler ve filigranlar dahil olmak üzere çeşitli özelleştirme seçeneklerine izin verir.
 
-3. **Sunumum multimedya öğeleri içeriyorsa ne olur?**
-   - Multimedya genellikle PDF içerisinde resim gösterimlerine dönüştürülür.
+**Sunumum multimedya öğeleri içeriyorsa ne olur?**  
+Multimedya genellikle PDF içerisinde resim gösterimlerine dönüştürülür.
 
-4. **Broşürü kaydetmeden önce önizleme yapmanın bir yolu var mı?**
-   - Aspose.Slides önizlemeleri doğrudan desteklemese de, inceleme için ara çıktıları kaydedebilirsiniz.
+**Broşürü kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
+Aspose.Slides önizlemeleri doğrudan desteklemese de, inceleme için ara çıktıları kaydedebilirsiniz.
 
-5. **Karmaşık formatlı sunumlarla nasıl başa çıkabilirim?**
-   - Dönüşüm işleminizi öncelikle küçük örnekler üzerinde test edin ve gerekirse ayarları değiştirin.
+**Karmaşık formatlı sunumlarla nasıl başa çıkabilirim?**  
+Dönüşüm işleminizi öncelikle küçük örnekler üzerinde test edin ve gerekirse ayarları değiştirin.
 
 ## Kaynaklar
 

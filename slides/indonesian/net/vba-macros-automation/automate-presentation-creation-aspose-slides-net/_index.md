@@ -182,7 +182,9 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai templat dan kumpulan 
 **Ajakan Bertindak**:Coba terapkan solusi ini dalam proyek Anda untuk melihat bagaimana produktivitas dan akurasinya meningkat!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang memungkinkan pengembang bekerja dengan presentasi PowerPoint secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
-   - Mengunjungi [beli aspose.com](https://purchase.aspose.com/buy) untuk mendapatkan informasi lebih lanjut tentang pembelian atau permintaan lisensi uji coba.
+
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang memungkinkan pengembang bekerja dengan presentasi PowerPoint secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**  
+Mengunjungi [beli aspose.com](https://purchase.aspose.com/buy) untuk mendapatkan informasi lebih lanjut tentang pembelian atau permintaan lisensi uji coba.

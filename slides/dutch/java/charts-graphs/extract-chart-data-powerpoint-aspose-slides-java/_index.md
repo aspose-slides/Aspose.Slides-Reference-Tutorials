@@ -179,16 +179,21 @@ Je zou nu een goed begrip moeten hebben van hoe je grafiekgegevens uit PowerPoin
 Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides Java gebruikt?**
-   - Het is een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
-2. **Kan ik grafiekgegevens uit meerdere dia's tegelijk halen?**
-   - Ja, loop door de `presentation.getSlides()` verzameling om toegang te krijgen tot grafieken op verschillende dia's.
-3. **Hoe werk ik met grote PowerPoint-bestanden met Aspose.Slides Java?**
-   - Zorg ervoor dat er voldoende geheugen is toegewezen en overweeg om taken indien nodig op te splitsen in kleinere delen.
-4. **Wat zijn de beperkingen bij het gebruik van een gratis proefversie voor Aspose.Slides?**
-   - Bij de gratis proefversie kunnen er beperkingen gelden voor de bestandsgrootte of het aantal verwerkte dia's.
-5. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Slides Java?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp en advies aan de gemeenschap.
+
+**Waarvoor wordt Aspose.Slides Java gebruikt?**  
+Het is een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties.
+
+**Kan ik grafiekgegevens uit meerdere dia's tegelijk halen?**  
+Ja, loop door de `presentation.getSlides()` verzameling om toegang te krijgen tot grafieken op verschillende dia's.
+
+**Hoe werk ik met grote PowerPoint-bestanden met Aspose.Slides Java?**  
+Zorg ervoor dat er voldoende geheugen is toegewezen en overweeg om taken indien nodig op te splitsen in kleinere delen.
+
+**Wat zijn de beperkingen bij het gebruik van een gratis proefversie voor Aspose.Slides?**  
+Bij de gratis proefversie kunnen er beperkingen gelden voor de bestandsgrootte of het aantal verwerkte dia's.
+
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Slides Java?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp en advies aan de gemeenschap.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

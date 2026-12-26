@@ -132,16 +132,20 @@ Nu har du kunskapen för att trimma och bädda in videor i PowerPoint-bilder med
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Ett bibliotek som låter dig manipulera PowerPoint-presentationer programmatiskt med hjälp av Python.
-2. **Hur kommer jag igång med videotrimning i Aspose.Slides?**
-   - Installera Aspose.Slides, konfigurera din miljö enligt beskrivningen ovan och följ de angivna implementeringsstegen.
-3. **Kan jag trimma vilken del av en video som helst för min presentation?**
-   - Ja, genom att justera `trim_from_start` och `trim_from_end`, kan du ange vilka avsnitt som ska inkluderas i din presentation.
-4. **Finns det begränsningar för videofilstorlekar eller format?**
-   - Även om Aspose.Slides stöder olika videoformat, var uppmärksam på systemresurser när du hanterar stora filer.
-5. **Var kan jag hitta mer information om Aspose.Slides funktioner?**
-   - Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och API-referenser.
+**Vad är Aspose.Slides för Python?**  
+Ett bibliotek som låter dig manipulera PowerPoint-presentationer programmatiskt med hjälp av Python.
+
+**Hur kommer jag igång med videotrimning i Aspose.Slides?**  
+Installera Aspose.Slides, konfigurera din miljö enligt beskrivningen ovan och följ de angivna implementeringsstegen.
+
+**Kan jag trimma vilken del av en video som helst för min presentation?**  
+Ja, genom att justera `trim_from_start` och `trim_from_end`, kan du ange vilka avsnitt som ska inkluderas i din presentation.
+
+**Finns det begränsningar för videofilstorlekar eller format?**  
+Även om Aspose.Slides stöder olika videoformat, var uppmärksam på systemresurser när du hanterar stora filer.
+
+**Var kan jag hitta mer information om Aspose.Slides funktioner?**  
+Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och API-referenser.
 
 ## Resurser
 

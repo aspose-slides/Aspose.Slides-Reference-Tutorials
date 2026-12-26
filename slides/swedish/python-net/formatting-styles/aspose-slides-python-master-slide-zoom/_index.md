@@ -124,19 +124,19 @@ Redo att tillämpa dessa färdigheter? Testa dem i ditt nästa projekt och upple
 
 ## FAQ-sektion
 
-1. **Vad är standardzoomnivån för bilder i Aspose.Slides?**
+**Vad är standardzoomnivån för bilder i Aspose.Slides?**  
 Standardzoomnivån är 100 %, vilket innebär att ingen zoomning tillämpas om inget annat anges.
 
-2. **Kan jag ställa in olika zoomnivåer för enskilda bilder?**
+**Kan jag ställa in olika zoomnivåer för enskilda bilder?**  
 Ja, du kan iterera genom varje bild och tillämpa specifika zoominställningar efter behov.
 
-3. **Hur hanterar jag presentationer med ett stort antal bilder effektivt?**
+**Hur hanterar jag presentationer med ett stort antal bilder effektivt?**  
 Använd Aspose.Slides effektiva laddningsmekanismer för att hantera minnesanvändningen effektivt.
 
-4. **Är det möjligt att automatisera genereringen av zoomnivåer baserat på innehållsstorlek?**
+**Är det möjligt att automatisera genereringen av zoomnivåer baserat på innehållsstorlek?**  
 Även om manuell konfiguration rekommenderas kan du skapa skript som justerar zoomen baserat på bildens dimensioner.
 
-5. **Vilka är de bästa metoderna för att integrera Aspose.Slides med andra applikationer?**
+**Vilka är de bästa metoderna för att integrera Aspose.Slides med andra applikationer?**  
 Använd API:er och mellanprogramvarulösningar för att sömlöst koppla samman presentationer över olika plattformar.
 
 ## Resurser

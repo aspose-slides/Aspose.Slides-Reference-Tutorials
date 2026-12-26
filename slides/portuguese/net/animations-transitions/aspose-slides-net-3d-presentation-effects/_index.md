@@ -131,16 +131,22 @@ Seguir essas diretrizes garante operações tranquilas e uso eficiente de recurs
 Agora você está preparado para aplicar efeitos de rotação 3D cativantes usando o Aspose.Slides para .NET. Experimente diferentes formas, ângulos de câmera e configurações de iluminação para aprimorar suas apresentações de forma criativa. Para explorar mais a fundo, considere integrar essas técnicas em projetos maiores ou combiná-las com outros recursos oferecidos pelo Aspose.Slides.
 **Próximos passos**: Tente implementar esses efeitos em um projeto de amostra ou explore funcionalidades adicionais da biblioteca Aspose.Slides.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca robusta para gerenciar e manipular apresentações do PowerPoint em aplicativos .NET.
-2. **Como começo a usar efeitos 3D no Aspose.Slides?**
-   - Instale o pacote, configure seu ambiente de apresentação e siga este guia para aplicar rotações 3D.
-3. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, comece com uma versão de teste para testar seus recursos antes de comprar.
-4. **Quais são alguns usos comuns de efeitos 3D em apresentações?**
-   - Aumente o apelo visual, demonstre produtos e crie conteúdo educacional interativo.
-5. **Onde posso encontrar mais recursos no Aspose.Slides?**
-   - Visite o [documentação oficial](https://reference.aspose.com/slides/net/) para guias abrangentes e referências de API.
+
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca robusta para gerenciar e manipular apresentações do PowerPoint em aplicativos .NET.
+
+**Como começo a usar efeitos 3D no Aspose.Slides?**  
+Instale o pacote, configure seu ambiente de apresentação e siga este guia para aplicar rotações 3D.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, comece com uma versão de teste para testar seus recursos antes de comprar.
+
+**Quais são alguns usos comuns de efeitos 3D em apresentações?**  
+Aumente o apelo visual, demonstre produtos e crie conteúdo educacional interativo.
+
+**Onde posso encontrar mais recursos no Aspose.Slides?**  
+Visite o [documentação oficial](https://reference.aspose.com/slides/net/) para guias abrangentes e referências de API.
+
 ## Recursos
 - **Documentação**: Guias completos em [Site de referência da Aspose](https://reference.aspose.com/slides/net/).
 - **Download**: Acesse a versão mais recente em [Lançamentos da Aspose](https://releases.aspose.com/slides/net/).

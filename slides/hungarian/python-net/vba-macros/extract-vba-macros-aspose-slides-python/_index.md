@@ -139,20 +139,20 @@ Most már tudod, hogyan kinyerhetsz VBA makrókat PowerPoint prezentációkból 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonhoz?**
-   - Egy robusztus könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
+**Mi az Aspose.Slides Pythonhoz?**  
+Egy robusztus könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott kezelését.
 
-2. **Hogyan telepíthetem az Aspose.Slides-t?**
-   - Használj pip-et: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides-t?**  
+Használj pip-et: `pip install aspose.slides`.
 
-3. **Kinyerhetek makrókat nem makróbarát bemutatókból?**
-   - Nem, szükséged van egy `.pptm` beágyazott VBA projekteket tartalmazó fájl.
+**Kinyerhetek makrókat nem makróbarát bemutatókból?**  
+Nem, szükséged van egy `.pptm` beágyazott VBA projekteket tartalmazó fájl.
 
-4. **Melyek az Aspose.Slides főbb jellemzői?**
-   - A makrók kinyerése mellett lehetővé teszi diák létrehozását és szerkesztését, multimédiás tartalom hozzáadását és egyebeket.
+**Melyek az Aspose.Slides főbb jellemzői?**  
+A makrók kinyerése mellett lehetővé teszi diák létrehozását és szerkesztését, multimédiás tartalom hozzáadását és egyebeket.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

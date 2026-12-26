@@ -171,20 +171,20 @@ Hãy thử những kỹ thuật này trong dự án tiếp theo của bạn và 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Cài đặt thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như được hiển thị trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Cài đặt thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như được hiển thị trong phần thiết lập.
 
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ tính năng.
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ tính năng.
 
-4. **Làm thế nào để lưu bài thuyết trình theo chương trình?**
-   - Sử dụng `Save` phương pháp trên của bạn `Presentation` đối tượng, chỉ định đường dẫn tệp và định dạng (ví dụ: SaveFormat.Pptx).
+**Làm thế nào để lưu bài thuyết trình theo chương trình?**  
+Sử dụng `Save` phương pháp trên của bạn `Presentation` đối tượng, chỉ định đường dẫn tệp và định dạng (ví dụ: SaveFormat.Pptx).
 
-5. **Nếu thư mục của tôi không tồn tại khi lưu tệp thì sao?**
-   - Thực hiện kiểm tra thư mục như được trình bày trong hướng dẫn này để tạo các thư mục khi cần.
+**Nếu thư mục của tôi không tồn tại khi lưu tệp thì sao?**  
+Thực hiện kiểm tra thư mục như được trình bày trong hướng dẫn này để tạo các thư mục khi cần.
 
 ## Tài nguyên
 

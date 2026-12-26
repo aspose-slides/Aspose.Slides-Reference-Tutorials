@@ -120,16 +120,21 @@ Bu kılavuz, .NET için Aspose.Slides'ı kullanarak gömülü yazı tiplerinin n
 Daha fazla iyileştirmeye hazır mısınız? Farklı sunumları deneyin ve iş akışınızı kolaylaştırın.
 
 ## SSS Bölümü
-1. **Aspose.Slides .NET ne için kullanılır?**
-   - .NET uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphanedir; içerik, slaytlar ve yazı tipleri gibi gömülü kaynakların düzenlenmesine olanak tanır.
-2. **Yazı tiplerini sıkıştırmak sunum performansını nasıl iyileştirir?**
-   - Dosya boyutunu küçülterek yükleme sürelerini iyileştirir ve sınırlı depolama alanına sahip cihazlarda uyumluluğu garanti altına alır.
-3. **Aspose.Slides .NET kullanarak PDF'lerdeki yazı tiplerini sıkıştırabilir miyim?**
-   - Aspose.Slides PowerPoint dosyaları için kullanılırken, PDF belgeleriyle benzer görevler için Aspose.PDF'yi düşünebilirsiniz.
-4. **Font sıkıştırma kayıpsız mıdır?**
-   - Evet, fontların kalitesi aynı kalıyor; sadece boyutları küçültmek için depolama yöntemleri değişiyor.
-5. **Yazı tiplerini sıkıştırırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış dosya yolları veya güncel olmayan kitaplık sürümleri hatalara neden olabilir. Kurulumunuzu her zaman kontrol edin ve en son güncellemelere sahip olduğunuzdan emin olun.
+
+**Aspose.Slides .NET ne için kullanılır?**  
+.NET uygulamalarında PowerPoint sunumlarını yönetmek için güçlü bir kütüphanedir; içerik, slaytlar ve yazı tipleri gibi gömülü kaynakların düzenlenmesine olanak tanır.
+
+**Yazı tiplerini sıkıştırmak sunum performansını nasıl iyileştirir?**  
+Dosya boyutunu küçülterek yükleme sürelerini iyileştirir ve sınırlı depolama alanına sahip cihazlarda uyumluluğu garanti altına alır.
+
+**Aspose.Slides .NET kullanarak PDF'lerdeki yazı tiplerini sıkıştırabilir miyim?**  
+Aspose.Slides PowerPoint dosyaları için kullanılırken, PDF belgeleriyle benzer görevler için Aspose.PDF'yi düşünebilirsiniz.
+
+**Font sıkıştırma kayıpsız mıdır?**  
+Evet, fontların kalitesi aynı kalıyor; sadece boyutları küçültmek için depolama yöntemleri değişiyor.
+
+**Yazı tiplerini sıkıştırırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları veya güncel olmayan kitaplık sürümleri hatalara neden olabilir. Kurulumunuzu her zaman kontrol edin ve en son güncellemelere sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)

@@ -147,16 +147,21 @@ Experimente diferentes estilos e configurações para ver o que melhor se adapta
 Pronto para experimentar? Implemente esta solução no seu próximo projeto e veja o impacto em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **Como altero a cor da linha?**
-   - Modificar `shape.line_format.fill_format.solid_fill_color.color` com qualquer desejado `drawing.Color`.
-2. **Posso adicionar várias linhas em forma de seta em um slide?**
-   - Sim, repita o processo para cada linha que você precisa adicionar.
-3. **É possível usar diferentes estilos de pontas de flecha simultaneamente?**
-   - Com certeza! Você pode definir estilos e comprimentos distintos em ambas as pontas da linha.
-4. **E se o arquivo da minha apresentação for grande?**
-   - Considere dividir apresentações complexas em arquivos ou seções menores para melhor desempenho.
-5. **Como soluciono problemas com a instalação do Aspose.Slides?**
-   - Certifique-se de ter a versão mais recente instalada, verifique a compatibilidade com sua versão do Python e consulte a documentação oficial para obter dicas de solução de problemas.
+
+**Como altero a cor da linha?**  
+Modificar `shape.line_format.fill_format.solid_fill_color.color` com qualquer desejado `drawing.Color`.
+
+**Posso adicionar várias linhas em forma de seta em um slide?**  
+Sim, repita o processo para cada linha que você precisa adicionar.
+
+**É possível usar diferentes estilos de pontas de flecha simultaneamente?**  
+Com certeza! Você pode definir estilos e comprimentos distintos em ambas as pontas da linha.
+
+**E se o arquivo da minha apresentação for grande?**  
+Considere dividir apresentações complexas em arquivos ou seções menores para melhor desempenho.
+
+**Como soluciono problemas com a instalação do Aspose.Slides?**  
+Certifique-se de ter a versão mais recente instalada, verifique a compatibilidade com sua versão do Python e consulte a documentação oficial para obter dicas de solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

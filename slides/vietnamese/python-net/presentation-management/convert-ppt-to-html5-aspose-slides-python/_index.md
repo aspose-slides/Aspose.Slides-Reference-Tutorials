@@ -103,20 +103,21 @@ Bằng cách chuyển đổi bài thuyết trình PowerPoint sang định dạng
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp chức năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **HTML5 là gì?**  
-   HTML5 là ngôn ngữ đánh dấu được sử dụng để cấu trúc và trình bày nội dung trên web, hỗ trợ các thành phần đa phương tiện một cách tự nhiên.
 
-2. **Tôi có thể tùy chỉnh hình ảnh động trong quá trình chuyển đổi không?**  
-   Có, cấu hình cài đặt hoạt ảnh bằng cách sử dụng `html5_options` trong Aspose.Slides.
+**HTML5 là gì?**  
+HTML5 là ngôn ngữ đánh dấu được sử dụng để cấu trúc và trình bày nội dung trên web, hỗ trợ các thành phần đa phương tiện một cách tự nhiên.
 
-3. **Có thể chuyển đổi bài thuyết trình mà không cần hình ảnh động không?**  
-   Chắc chắn rồi, đặt cả hai `animate_shapes` Và `animate_transitions` ĐẾN `False`.
+**Tôi có thể tùy chỉnh hình ảnh động trong quá trình chuyển đổi không?**  
+Có, cấu hình cài đặt hoạt ảnh bằng cách sử dụng `html5_options` trong Aspose.Slides.
 
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
-   Kiểm tra đường dẫn thư mục và đảm bảo tệp đầu vào có thể truy cập được và được định dạng đúng.
+**Có thể chuyển đổi bài thuyết trình mà không cần hình ảnh động không?**  
+Chắc chắn rồi, đặt cả hai `animate_shapes` Và `animate_transitions` ĐẾN `False`.
 
-5. **Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả?**  
-   Tối ưu hóa việc sử dụng bộ nhớ bằng cách chuyển đổi thành nhiều đợt nhỏ hơn hoặc điều chỉnh cài đặt hoạt ảnh để tăng hiệu suất.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
+Kiểm tra đường dẫn thư mục và đảm bảo tệp đầu vào có thể truy cập được và được định dạng đúng.
+
+**Làm thế nào tôi có thể quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách chuyển đổi thành nhiều đợt nhỏ hơn hoặc điều chỉnh cài đặt hoạt ảnh để tăng hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

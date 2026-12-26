@@ -169,16 +169,21 @@ Ahora ha aprendido cómo agregar un fotograma de vídeo a una diapositiva de Pow
 ¡Da el salto y comienza a implementar estas mejoras en tu próxima presentación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una potente biblioteca para manipular presentaciones de PowerPoint mediante programación utilizando Python.
-2. **¿Cómo manejo archivos de vídeo grandes con Aspose.Slides?**
-   - Optimice el tamaño del archivo de vídeo y utilice técnicas de gestión de memoria eficientes.
-3. **¿Puedo agregar varios vídeos a una sola diapositiva?**
-   - Sí, puedes agregar varios fotogramas de vídeo según sea necesario llamando `add_video_frame` repetidamente.
-4. **¿Cómo manejo las licencias de vídeo en las presentaciones?**
-   - Asegúrese de que todo el contenido multimedia utilizado cumpla con las políticas de uso y derechos de autor pertinentes.
-5. **¿Puede Aspose.Slides integrarse en aplicaciones web?**
-   - Sí, se puede incorporar a backends basados en Python para generar presentaciones sobre la marcha.
+
+**¿Qué es Aspose.Slides para Python?**  
+Una potente biblioteca para manipular presentaciones de PowerPoint mediante programación utilizando Python.
+
+**¿Cómo manejo archivos de vídeo grandes con Aspose.Slides?**  
+Optimice el tamaño del archivo de vídeo y utilice técnicas de gestión de memoria eficientes.
+
+**¿Puedo agregar varios vídeos a una sola diapositiva?**  
+Sí, puedes agregar varios fotogramas de vídeo según sea necesario llamando `add_video_frame` repetidamente.
+
+**¿Cómo manejo las licencias de vídeo en las presentaciones?**  
+Asegúrese de que todo el contenido multimedia utilizado cumpla con las políticas de uso y derechos de autor pertinentes.
+
+**¿Puede Aspose.Slides integrarse en aplicaciones web?**  
+Sí, se puede incorporar a backends basados en Python para generar presentaciones sobre la marcha.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

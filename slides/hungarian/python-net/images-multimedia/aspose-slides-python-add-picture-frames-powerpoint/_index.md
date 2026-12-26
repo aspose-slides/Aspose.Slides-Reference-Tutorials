@@ -171,20 +171,20 @@ Gratulálunk, hogy elsajátítottad a képkeretek hozzáadásának és formázá
 
 ## GYIK szekció (H2)
 
-1. **Hogyan tudom megváltoztatni egy képkeret szegélyének színét?**
-   - Beállítás `cf.line_format.fill_format.solid_fill_color.color` bármilyen kívánt `drawing.Color`.
+**Hogyan tudom megváltoztatni egy képkeret szegélyének színét?**  
+Beállítás `cf.line_format.fill_format.solid_fill_color.color` bármilyen kívánt `drawing.Color`.
 
-2. **Elforgathatom a képeket a kereteken belül?**
-   - Igen, használd a `cf.rotation` tulajdonságot a kívánt szög beállításához.
+**Elforgathatom a képeket a kereteken belül?**  
+Igen, használd a `cf.rotation` tulajdonságot a kívánt szög beállításához.
 
-3. **Lehetséges több képkeretet hozzáadni egy diához?**
-   - Feltétlenül! Ismételd meg a 4. és 5. lépést minden bekeretezni kívánt képnél.
+**Lehetséges több képkeretet hozzáadni egy diához?**  
+Feltétlenül! Ismételd meg a 4. és 5. lépést minden bekeretezni kívánt képnél.
 
-4. **Mi van, ha a képem nem illeszkedik az alapértelmezett méretekhez?**
-   - Módosítsa a szélesség és magasság paramétereket híváskor `add_picture_frame`.
+**Mi van, ha a képem nem illeszkedik az alapértelmezett méretekhez?**  
+Módosítsa a szélesség és magasság paramétereket híváskor `add_picture_frame`.
 
-5. **Hogyan oldhatom meg az Aspose.Slides telepítésével kapcsolatos hibákat?**
-   - Ellenőrizd a Python verzió kompatibilitását, győződj meg róla, hogy minden függőség telepítve van, és konzultálj a következővel: [Aspose Fórumok](https://forum.aspose.com/c/slides/11) további támogatásért.
+**Hogyan oldhatom meg az Aspose.Slides telepítésével kapcsolatos hibákat?**  
+Ellenőrizd a Python verzió kompatibilitását, győződj meg róla, hogy minden függőség telepítve van, és konzultálj a következővel: [Aspose Fórumok](https://forum.aspose.com/c/slides/11) további támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**Merülj el mélyebben az Aspose.Slides funkcióiban a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).

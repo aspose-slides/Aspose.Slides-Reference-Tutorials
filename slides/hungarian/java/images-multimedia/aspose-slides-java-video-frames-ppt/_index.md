@@ -171,16 +171,20 @@ Most már elsajátítottad a videoképkockák PowerPoint-bemutatókhoz való hoz
 
 ## GYIK szekció
 
-1. **Hogyan állítsam be az Aspose.Slides-t az első projektemhez?**
-   - Használj Mavent vagy Gradle-t a könyvtár projektfüggőségeid közé foglalásához.
-2. **Hozzáadhatok videókat különböző formátumokból?**
-   - Igen, az Aspose.Slides különféle videoformátumokat támogat.
-3. **Mire kell figyelnem nagyméretű videók feltöltésekor?**
-   - Optimalizálja videofájljait méret és teljesítmény szempontjából.
-4. **Hogyan oldhatom meg a diák videólejátszási problémáit?**
-   - Győződjön meg arról, hogy a videoformátum támogatott, és ellenőrizze a fájlelérési utat.
-5. **Vannak korlátozások a videó képkockaméretére vonatkozóan?**
-   - A keretméreteknek illeszkedniük kell a dia méreteihez; a legjobb eredmény elérése érdekében teszteljen különböző konfigurációkat.
+**Hogyan állítsam be az Aspose.Slides-t az első projektemhez?**  
+Használj Mavent vagy Gradle-t a könyvtár projektfüggőségeid közé foglalásához.
+
+**Hozzáadhatok videókat különböző formátumokból?**  
+Igen, az Aspose.Slides különféle videoformátumokat támogat.
+
+**Mire kell figyelnem nagyméretű videók feltöltésekor?**  
+Optimalizálja videofájljait méret és teljesítmény szempontjából.
+
+**Hogyan oldhatom meg a diák videólejátszási problémáit?**  
+Győződjön meg arról, hogy a videoformátum támogatott, és ellenőrizze a fájlelérési utat.
+
+**Vannak korlátozások a videó képkockaméretére vonatkozóan?**  
+A keretméreteknek illeszkedniük kell a dia méreteihez; a legjobb eredmény elérése érdekében teszteljen különböző konfigurációkat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

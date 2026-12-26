@@ -112,16 +112,20 @@ Seguindo este guia, você aprendeu a dividir texto em colunas em slides do Power
 
 ## Seção de perguntas frequentes
 
-1. **Como posso dividir o texto em mais de duas colunas?**
-   - Ajuste os parâmetros dentro `SplitTextByColumns()` para especificar o número de colunas desejadas.
-2. **O que acontece se minha forma não for uma AutoForma?**
-   - Certifique-se de que está acessando uma forma que suporte quadros de texto, como `AutoShape`.
-3. **Posso usar esse recurso em apresentações criadas por outras pessoas?**
-   - Sim, desde que você tenha o direito de modificá-los e salvá-los.
-4. **Quais são os erros comuns ao usar o Aspose.Slides para .NET?**
-   - Os problemas geralmente incluem dependências ausentes ou caminhos de arquivo incorretos. Certifique-se de que seu ambiente esteja configurado corretamente.
-5. **O Aspose.Slides é gratuito para uso em projetos comerciais?**
-   - Embora haja um teste gratuito, uma licença é necessária para uso comercial.
+**Como posso dividir o texto em mais de duas colunas?**  
+Ajuste os parâmetros dentro `SplitTextByColumns()` para especificar o número de colunas desejadas.
+
+**O que acontece se minha forma não for uma AutoForma?**  
+Certifique-se de que está acessando uma forma que suporte quadros de texto, como `AutoShape`.
+
+**Posso usar esse recurso em apresentações criadas por outras pessoas?**  
+Sim, desde que você tenha o direito de modificá-los e salvá-los.
+
+**Quais são os erros comuns ao usar o Aspose.Slides para .NET?**  
+Os problemas geralmente incluem dependências ausentes ou caminhos de arquivo incorretos. Certifique-se de que seu ambiente esteja configurado corretamente.
+
+**O Aspose.Slides é gratuito para uso em projetos comerciais?**  
+Embora haja um teste gratuito, uma licença é necessária para uso comercial.
 
 ## Recursos
 

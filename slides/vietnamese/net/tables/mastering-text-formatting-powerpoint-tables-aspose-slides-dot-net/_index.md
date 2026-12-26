@@ -139,20 +139,20 @@ Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách tìm hiể
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình trong môi trường .NET.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint theo chương trình trong môi trường .NET.
 
-2. **Tôi có thể áp dụng nhiều định dạng cho cùng một hàng bảng không?**
-   - Có, bạn có thể xếp chồng nhiều cài đặt định dạng khác nhau như `PortionFormat`, `ParagraphFormat`, Và `TextFrameFormat`.
+**Tôi có thể áp dụng nhiều định dạng cho cùng một hàng bảng không?**  
+Có, bạn có thể xếp chồng nhiều cài đặt định dạng khác nhau như `PortionFormat`, `ParagraphFormat`, Và `TextFrameFormat`.
 
-3. **Aspose.Slides có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
+**Aspose.Slides có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
 
-4. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời và áp dụng các hoạt động hàng loạt.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời và áp dụng các hoạt động hàng loạt.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) hoặc kiểm tra của họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
+**Tôi có thể tìm thêm tài nguyên về Aspose.Slides ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/slides/net/) hoặc kiểm tra của họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)

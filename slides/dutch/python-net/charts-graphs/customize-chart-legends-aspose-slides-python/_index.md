@@ -115,16 +115,21 @@ In deze tutorial heb je geleerd hoe je diagramlegenda's in PowerPoint-presentati
 De volgende stappen omvatten het verkennen van andere Aspose.Slides-functies of het dieper ingaan op de datavisualisatiemogelijkheden van Python. Probeer deze technieken eens in je volgende project!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Python?**
-   - Het is een bibliotheek waarmee PowerPoint-presentaties programmatisch kunnen worden bewerkt met behulp van Python.
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik pip: `pip install aspose.slides`.
-3. **Kan ik dit op meerdere grafiektypen gebruiken?**
-   - Ja, de aanpassingstechnieken zijn van toepassing op verschillende grafiektypen die beschikbaar zijn in Aspose.Slides.
-4. **Wat moet ik doen als mijn aangepaste legenda niet correct wordt weergegeven?**
-   - Controleer uw breukberekeningen nogmaals en zorg ervoor dat geen enkele parameter de diagramafmetingen overschrijdt.
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor gedetailleerde handleidingen en API-referenties.
+
+**Wat is Aspose.Slides voor Python?**  
+Het is een bibliotheek waarmee PowerPoint-presentaties programmatisch kunnen worden bewerkt met behulp van Python.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik pip: `pip install aspose.slides`.
+
+**Kan ik dit op meerdere grafiektypen gebruiken?**  
+Ja, de aanpassingstechnieken zijn van toepassing op verschillende grafiektypen die beschikbaar zijn in Aspose.Slides.
+
+**Wat moet ik doen als mijn aangepaste legenda niet correct wordt weergegeven?**  
+Controleer uw breukberekeningen nogmaals en zorg ervoor dat geen enkele parameter de diagramafmetingen overschrijdt.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-referentie](https://reference.aspose.com/slides/python-net/)

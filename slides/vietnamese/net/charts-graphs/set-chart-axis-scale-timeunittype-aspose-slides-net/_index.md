@@ -127,20 +127,21 @@ Bạn đã học cách thiết lập thang trục biểu đồ bằng TimeUnitTy
 Thử nghiệm với các khác nhau `TimeUnitType` giá trị và khám phá các tính năng bổ sung của Aspose.Slides để làm phong phú thêm bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **TimeUnitType trong Aspose.Slides là gì?**
-   - Đây là phép liệt kê cho phép bạn xác định thang đo đơn vị thời gian trên trục biểu đồ, chẳng hạn như Ngày hoặc Tháng.
-  
-2. **Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-   - Sử dụng bất kỳ trình quản lý gói nào như NuGet, CLI hoặc Package Manager Console như đã nêu ở trên.
 
-3. **Tôi có thể sử dụng TimeUnitType với mọi loại biểu đồ không?**
-   - Có, nó có thể áp dụng cho nhiều loại biểu đồ hỗ trợ biểu diễn dữ liệu theo thời gian.
-  
-4. **Phải làm sao nếu bản trình bày của tôi không hiển thị chính xác sau khi thiết lập tỷ lệ trục?**
-   - Đảm bảo thư viện Aspose.Slides của bạn được cập nhật và xác minh các bước khởi tạo biểu đồ.
+**TimeUnitType trong Aspose.Slides là gì?**  
+Đây là phép liệt kê cho phép bạn xác định thang đo đơn vị thời gian trên trục biểu đồ, chẳng hạn như Ngày hoặc Tháng.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
+**Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng bất kỳ trình quản lý gói nào như NuGet, CLI hoặc Package Manager Console như đã nêu ở trên.
+
+**Tôi có thể sử dụng TimeUnitType với mọi loại biểu đồ không?**  
+Có, nó có thể áp dụng cho nhiều loại biểu đồ hỗ trợ biểu diễn dữ liệu theo thời gian.
+
+**Phải làm sao nếu bản trình bày của tôi không hiển thị chính xác sau khi thiết lập tỷ lệ trục?**  
+Đảm bảo thư viện Aspose.Slides của bạn được cập nhật và xác minh các bước khởi tạo biểu đồ.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)

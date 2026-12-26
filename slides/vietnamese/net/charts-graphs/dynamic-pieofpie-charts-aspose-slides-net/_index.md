@@ -164,16 +164,20 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn? Hãy triển khai 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Slides miễn phí không?** 
-   Có, hãy bắt đầu bằng bản dùng thử miễn phí và sau đó đăng ký giấy phép tạm thời hoặc giấy phép đầy đủ nếu cần.
-2. **Làm thế nào để tùy chỉnh bảng màu cho biểu đồ PieOfPie của tôi?**
-   Tùy chỉnh màu sắc thông qua `FillFormat` thuộc tính trên các điểm dữ liệu chuỗi.
-3. **Có thể thêm nhiều biểu đồ vào một bài thuyết trình không?**
-   Chắc chắn rồi! Thêm nhiều biểu đồ bằng cách lặp lại các slide bằng các phương pháp tương tự như được trình bày ở trên.
-4. **Tôi có thể xuất bản bài thuyết trình sang các định dạng khác ngoài PPTX không?**
-   Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PDF, PNG, JPEG, v.v.
-5. **Yêu cầu hệ thống để chạy Aspose.Slides là gì?**
-   Yêu cầu phải có môi trường .NET Framework hoặc .NET Core và một IDE tương thích như Visual Studio.
+**Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí và sau đó đăng ký giấy phép tạm thời hoặc giấy phép đầy đủ nếu cần.
+
+**Làm thế nào để tùy chỉnh bảng màu cho biểu đồ PieOfPie của tôi?**  
+Tùy chỉnh màu sắc thông qua `FillFormat` thuộc tính trên các điểm dữ liệu chuỗi.
+
+**Có thể thêm nhiều biểu đồ vào một bài thuyết trình không?**  
+Chắc chắn rồi! Thêm nhiều biểu đồ bằng cách lặp lại các slide bằng các phương pháp tương tự như được trình bày ở trên.
+
+**Tôi có thể xuất bản bài thuyết trình sang các định dạng khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PDF, PNG, JPEG, v.v.
+
+**Yêu cầu hệ thống để chạy Aspose.Slides là gì?**  
+Yêu cầu phải có môi trường .NET Framework hoặc .NET Core và một IDE tương thích như Visual Studio.
 
 ## Tài nguyên
 

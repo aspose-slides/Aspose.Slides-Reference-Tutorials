@@ -134,16 +134,21 @@ PDF belgelerini PowerPoint sunumlarına verimli bir şekilde dönüştürmek iç
 Başlamaya hazır mısınız? Bilginizi derinleştirmek için aşağıdaki kaynaklara göz atın!
 
 ## SSS Bölümü
-1. **Birden fazla PDF'yi aynı anda dönüştürebilir miyim?**
-   - Şimdilik, işlemi her PDF dosyası için ayrı ayrı çalıştırmanız gerekiyor.
-2. **Aspose.Slides'ın ücretsiz bir sürümü var mı?**
-   - Evet, test amaçlı deneme sürümü mevcuttur.
-3. **PPTX dışında hangi formatlar dönüştürülebilir?**
-   - Aspose.Slides, PPT ve ODP gibi birden fazla sunum formatını destekler.
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Sisteminizde yeterli bellek olduğundan emin olun ve mümkünse dosyayı daha küçük parçalara bölmeyi düşünün.
-5. **Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - The [Aspose belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
+
+**Birden fazla PDF'yi aynı anda dönüştürebilir miyim?**  
+Şimdilik, işlemi her PDF dosyası için ayrı ayrı çalıştırmanız gerekiyor.
+
+**Aspose.Slides'ın ücretsiz bir sürümü var mı?**  
+Evet, test amaçlı deneme sürümü mevcuttur.
+
+**PPTX dışında hangi formatlar dönüştürülebilir?**  
+Aspose.Slides, PPT ve ODP gibi birden fazla sunum formatını destekler.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Sisteminizde yeterli bellek olduğundan emin olun ve mümkünse dosyayı daha küçük parçalara bölmeyi düşünün.
+
+**Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
 
 ## Kaynaklar
 - **Belgeler:** Daha fazlasını keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/java/).

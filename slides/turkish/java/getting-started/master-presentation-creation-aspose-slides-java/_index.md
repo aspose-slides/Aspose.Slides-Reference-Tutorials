@@ -156,16 +156,20 @@ Yeteneklerini daha fazla keşfetmek için animasyonlar, geçişler veya multimed
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı diğer platformlarda kullanabilir miyim?**
-   - Evet, Aspose.Slides .NET ve diğer diller için de mevcuttur.
-2. **Aspose.Slides Java ile sunumlarımı hangi formatlarda kaydedebilirim?**
-   - PPTX, PDF, PNG vb. gibi çeşitli formatlarda kaydedebilirsiniz.
-3. **Program aracılığıyla oluşturabileceğim slayt sayısında bir sınırlama var mı?**
-   - Hayır, sistem kaynaklarınızın izin verdiği kadar slayt oluşturabilirsiniz.
-4. **Aspose.Slides Java için lisanslamayı nasıl hallederim?**
-   - Deneme lisansıyla başlayın veya web sitesi üzerinden tam lisansı satın alın.
-5. **Aspose.Slides bulut hizmetleriyle entegre olabilir mi?**
-   - Evet, çeşitli bulut ortamlarına ve iş akışlarına entegre edilebilir.
+**Aspose.Slides'ı diğer platformlarda kullanabilir miyim?**  
+Evet, Aspose.Slides .NET ve diğer diller için de mevcuttur.
+
+**Aspose.Slides Java ile sunumlarımı hangi formatlarda kaydedebilirim?**  
+PPTX, PDF, PNG vb. gibi çeşitli formatlarda kaydedebilirsiniz.
+
+**Program aracılığıyla oluşturabileceğim slayt sayısında bir sınırlama var mı?**  
+Hayır, sistem kaynaklarınızın izin verdiği kadar slayt oluşturabilirsiniz.
+
+**Aspose.Slides Java için lisanslamayı nasıl hallederim?**  
+Deneme lisansıyla başlayın veya web sitesi üzerinden tam lisansı satın alın.
+
+**Aspose.Slides bulut hizmetleriyle entegre olabilir mi?**  
+Evet, çeşitli bulut ortamlarına ve iş akışlarına entegre edilebilir.
 
 ## Kaynaklar
 - [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

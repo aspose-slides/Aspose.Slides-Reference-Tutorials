@@ -195,12 +195,14 @@ Siguiendo esta guía, has aprendido a crear un gráfico circular en PowerPoint c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca que permite la creación y manipulación de presentaciones de PowerPoint mediante programación.
-2. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes comenzar con una licencia de prueba o evaluar sus capacidades antes de comprarla.
-3. **¿Qué otros tipos de gráficos puedo crear?**
-   - Además de gráficos circulares, puede crear gráficos de barras, gráficos de líneas, gráficos de dispersión y más utilizando Aspose.Slides.
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca que permite la creación y manipulación de presentaciones de PowerPoint mediante programación.
+
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes comenzar con una licencia de prueba o evaluar sus capacidades antes de comprarla.
+
+**¿Qué otros tipos de gráficos puedo crear?**  
+Además de gráficos circulares, puede crear gráficos de barras, gráficos de líneas, gráficos de dispersión y más utilizando Aspose.Slides.
 
 ## Recomendaciones de palabras clave
 - "Aspose.Slides para Python"

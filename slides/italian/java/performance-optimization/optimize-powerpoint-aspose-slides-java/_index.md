@@ -148,16 +148,21 @@ A questo punto, dovresti essere pronto per ottimizzare le presentazioni PowerPoi
 Come passo successivo, esplora le funzionalità aggiuntive di Aspose.Slides, come la conversione delle diapositive o le funzioni di editing avanzate. Pronti a provarlo? Implementate queste soluzioni oggi stesso e scoprite la differenza!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Slides Java?**
-   - Viene utilizzato per gestire le presentazioni di PowerPoint a livello di programmazione, consentendo attività come la rimozione di diapositive inutilizzate.
-2. **Come posso iniziare a usare Aspose.Slides per Java?**
-   - Per prima cosa aggiungi la libreria come dipendenza nel tuo progetto e segui i passaggi di configurazione descritti sopra.
-3. **Posso utilizzare Aspose.Slides senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per valutarne le funzionalità.
-4. **Quali sono alcuni problemi comuni quando si rimuovono le diapositive inutilizzate?**
-   - Assicurare percorsi di file corretti e versioni JDK compatibili. Eliminare `Presentation` oggetti per evitare perdite di memoria.
-5. **In che modo la rimozione delle diapositive inutilizzate migliora le prestazioni?**
-   - Riduce le dimensioni dei file, velocizza i tempi di caricamento e migliora l'efficienza complessiva della presentazione.
+
+**A cosa serve Aspose.Slides Java?**  
+Viene utilizzato per gestire le presentazioni di PowerPoint a livello di programmazione, consentendo attività come la rimozione di diapositive inutilizzate.
+
+**Come posso iniziare a usare Aspose.Slides per Java?**  
+Per prima cosa aggiungi la libreria come dipendenza nel tuo progetto e segui i passaggi di configurazione descritti sopra.
+
+**Posso utilizzare Aspose.Slides senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per valutarne le funzionalità.
+
+**Quali sono alcuni problemi comuni quando si rimuovono le diapositive inutilizzate?**  
+Assicurare percorsi di file corretti e versioni JDK compatibili. Eliminare `Presentation` oggetti per evitare perdite di memoria.
+
+**In che modo la rimozione delle diapositive inutilizzate migliora le prestazioni?**  
+Riduce le dimensioni dei file, velocizza i tempi di caricamento e migliora l'efficienza complessiva della presentazione.
 
 ## Risorse
 - [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)

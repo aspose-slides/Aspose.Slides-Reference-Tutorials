@@ -155,20 +155,20 @@ További felfedezéshez érdemes lehet további funkciókat is kipróbálni, pé
 
 ## GYIK szekció
 
-1. **Hogyan adhatok hozzá szöveget egy alakzathoz?**
-   - Használd a `addTextFrame` metódus az alakzat objektumon a létrehozása után.
+**Hogyan adhatok hozzá szöveget egy alakzathoz?**  
+Használd a `addTextFrame` metódus az alakzat objektumon a létrehozása után.
 
-2. **Meg tudom változtatni egy automatikus alakzat színét?**
-   - Igen, használd a `FillFormat` osztály a kitöltési színek és minták testreszabásához.
+**Meg tudom változtatni egy automatikus alakzat színét?**  
+Igen, használd a `FillFormat` osztály a kitöltési színek és minták testreszabásához.
 
-3. **Maximum hány diákat lehet támogatni egy prezentációban?**
-   - Az Aspose.Slides több ezer diát tartalmazó prezentációkat támogat, a rendszer erőforrásaitól függően.
+**Maximum hány diákat lehet támogatni egy prezentációban?**  
+Az Aspose.Slides több ezer diát tartalmazó prezentációkat támogat, a rendszer erőforrásaitól függően.
 
-4. **Hogyan kezeljem a kereskedelmi projektek licencelését?**
-   - Szerezzen be kereskedelmi engedélyt a [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
+**Hogyan kezeljem a kereskedelmi projektek licencelését?**  
+Szerezzen be kereskedelmi engedélyt a [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
 
-5. **Exportálhatok prezentációkat PDF formátumba?**
-   - Feltétlenül, használd `SaveFormat.Pdf` a mentési metódushívásban.
+**Exportálhatok prezentációkat PDF formátumba?**  
+Feltétlenül, használd `SaveFormat.Pdf` a mentési metódushívásban.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/).

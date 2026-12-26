@@ -189,16 +189,20 @@ Tveka inte att tillämpa dessa tekniker i dina projekt och se hur de förbättra
 
 ## FAQ-sektion
 
-1. **Hur uppdaterar jag en hyperlänks URL efter att den har angetts?**
-   - Åtkomst till delen igen och ändra `HyperlinkClick` egendom.
-2. **Kan jag lägga till hyperlänkar till element som inte är text i Aspose.Slides?**
-   - För närvarande stöds hyperlänkar främst för textramar.
-3. **Vad händer om jag försöker ta bort en bild som inte finns?**
-   - Operationen ignoreras utan fel; se till att dina indexkontroller är korrekta.
-4. **Hur hanterar jag stora presentationer effektivt?**
-   - Använd Aspose.Slides minneshanteringsfunktioner, som streaming.
-5. **Finns det en gräns för antalet bilder eller hyperlänkar i en presentation?**
-   - Generellt sett finns inga strikta gränser, men prestandan kan försämras med alltför stora presentationer.
+**Hur uppdaterar jag en hyperlänks URL efter att den har angetts?**  
+Åtkomst till delen igen och ändra `HyperlinkClick` egendom.
+
+**Kan jag lägga till hyperlänkar till element som inte är text i Aspose.Slides?**  
+För närvarande stöds hyperlänkar främst för textramar.
+
+**Vad händer om jag försöker ta bort en bild som inte finns?**  
+Operationen ignoreras utan fel; se till att dina indexkontroller är korrekta.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Använd Aspose.Slides minneshanteringsfunktioner, som streaming.
+
+**Finns det en gräns för antalet bilder eller hyperlänkar i en presentation?**  
+Generellt sett finns inga strikta gränser, men prestandan kan försämras med alltför stora presentationer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/)

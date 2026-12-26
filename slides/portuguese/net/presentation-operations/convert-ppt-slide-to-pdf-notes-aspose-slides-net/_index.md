@@ -150,16 +150,21 @@ Utilizando o Aspose.Slides para .NET, você pode converter slides do PowerPoint 
 Pronto para o próximo passo? Explore mais funcionalidades do Aspose.Slides consultando nossa documentação e experimentando outros recursos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma poderosa biblioteca .NET para gerenciar apresentações do PowerPoint.
-2. **Como lidar com o licenciamento para uso extensivo?**
-   - Considere comprar uma licença ou obter uma temporária para acesso a todos os recursos.
-3. **Posso converter vários slides de uma só vez?**
-   - Sim, modifique o loop para incluir slides adicionais da sua apresentação.
-4. **E se meu PDF não tiver notas?**
-   - Garantir `NotesPositions.BottomFull` está definido em `PdfOptions`.
-5. **Como integro o Aspose.Slides com outros aplicativos?**
-   - Use APIs e SDKs fornecidos pela Aspose para uma integração perfeita.
+
+**O que é Aspose.Slides?**  
+Uma poderosa biblioteca .NET para gerenciar apresentações do PowerPoint.
+
+**Como lidar com o licenciamento para uso extensivo?**  
+Considere comprar uma licença ou obter uma temporária para acesso a todos os recursos.
+
+**Posso converter vários slides de uma só vez?**  
+Sim, modifique o loop para incluir slides adicionais da sua apresentação.
+
+**E se meu PDF não tiver notas?**  
+Garantir `NotesPositions.BottomFull` está definido em `PdfOptions`.
+
+**Como integro o Aspose.Slides com outros aplicativos?**  
+Use APIs e SDKs fornecidos pela Aspose para uma integração perfeita.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

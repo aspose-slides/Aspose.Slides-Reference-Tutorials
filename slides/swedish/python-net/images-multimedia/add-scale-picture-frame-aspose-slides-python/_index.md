@@ -143,16 +143,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man lägger till 
 **Nästa steg**Försök att implementera dessa tekniker i dina projekt och utforska ytterligare funktioner som animationer eller övergångar som Aspose.Slides erbjuder.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Slides för Python?**
-   - Använda `pip install aspose.slides` för att komma igång med installationen.
-2. **Kan jag lägga till bilder från URL:er istället för lokala filer?**
-   - För närvarande laddar Aspose.Slides bilder från filsystemet; du måste ladda ner dem först om de finns online.
-3. **Finns det ett sätt att justera både skala och position dynamiskt baserat på bildinnehållet?**
-   - Ja, du kan beräkna positioner och skalor programmatiskt baserat på dina specifika behov innan du anger dem i kod.
-4. **Vad händer om sökvägen till bildfilen är felaktig?**
-   - Aspose.Slides kommer att generera ett undantag. Se alltid till att filsökvägarna är korrekta och tillgängliga.
-5. **Kan jag använda Aspose.Slides gratis?**
-   - Du kan ladda ner en testversion, men för att få full funktionalitet krävs det att du köper en licens eller anskaffar en tillfällig.
+
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` för att komma igång med installationen.
+
+**Kan jag lägga till bilder från URL:er istället för lokala filer?**  
+För närvarande laddar Aspose.Slides bilder från filsystemet; du måste ladda ner dem först om de finns online.
+
+**Finns det ett sätt att justera både skala och position dynamiskt baserat på bildinnehållet?**  
+Ja, du kan beräkna positioner och skalor programmatiskt baserat på dina specifika behov innan du anger dem i kod.
+
+**Vad händer om sökvägen till bildfilen är felaktig?**  
+Aspose.Slides kommer att generera ett undantag. Se alltid till att filsökvägarna är korrekta och tillgängliga.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Du kan ladda ner en testversion, men för att få full funktionalitet krävs det att du köper en licens eller anskaffar en tillfällig.
 
 ## Resurser
 - **Dokumentation**Utforska det omfattande [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/).

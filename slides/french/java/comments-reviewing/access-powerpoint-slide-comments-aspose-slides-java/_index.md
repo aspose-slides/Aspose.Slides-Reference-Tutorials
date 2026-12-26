@@ -148,16 +148,21 @@ Accéder aux commentaires des diapositives PowerPoint avec Aspose.Slides pour Ja
 Pour continuer à explorer Aspose.Slides, pensez à expérimenter d'autres fonctionnalités telles que la manipulation de diapositives ou la conversion de présentations dans différents formats.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante pour gérer les fichiers PowerPoint par programmation en Java.
-2. **Puis-je accéder aux commentaires de plusieurs diapositives à la fois ?**
-   - Oui, parcourez tous les auteurs et leurs commentaires associés tout au long de la présentation.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Jeter `Presentation` objets rapidement et envisagez de traiter les diapositives par morceaux si nécessaire.
-4. **Est-il possible de modifier les commentaires des diapositives à l'aide d'Aspose.Slides ?**
-   - Actuellement, vous pouvez accéder aux commentaires, mais pas les modifier directement. Vous pouvez toutefois recréer des diapositives avec du contenu mis à jour.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante pour gérer les fichiers PowerPoint par programmation en Java.
+
+**Puis-je accéder aux commentaires de plusieurs diapositives à la fois ?**  
+Oui, parcourez tous les auteurs et leurs commentaires associés tout au long de la présentation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Jeter `Presentation` objets rapidement et envisagez de traiter les diapositives par morceaux si nécessaire.
+
+**Est-il possible de modifier les commentaires des diapositives à l'aide d'Aspose.Slides ?**  
+Actuellement, vous pouvez accéder aux commentaires, mais pas les modifier directement. Vous pouvez toutefois recréer des diapositives avec du contenu mis à jour.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)

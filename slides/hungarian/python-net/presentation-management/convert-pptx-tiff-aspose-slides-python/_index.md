@@ -134,17 +134,20 @@ Készen állsz kipróbálni? Kezdd el prezentációid konvertálását még ma!
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - Ez egy könyvtár, amely PowerPoint prezentációk programozott kezelésére és manipulálására szolgál Pythonban, beleértve a képekként, például TIFF formátumban történő exportálásukat is.
-   
-2. **Több diát is konvertálhatok egyszerre?**
-   - Igen, a teljes prezentáció menthető egyetlen TIFF fájlként, amely az összes diát tartalmazza.
-3. **Milyen gyakori pixelformátumok érhetők el a TiffOptions-ben?**
-   - Gyakori lehetőségek közé tartozik `FORMAT_8BPP_INDEXED` indexelt színekhez és nagyobb bitmélységekhez, például 24 vagy 32 bit/pixelhez a valódi színes képekhez.
-4. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Használj try-except blokkokat a kivételek észlelésére, így naplózhatod a hibákat vagy korrekciós intézkedéseket tehetsz az alkalmazásod összeomlása nélkül.
-5. **Ingyenesen használható az Aspose.Slides?**
-   - Korlátozott funkciókkal rendelkező próbaverzió érhető el. A teljes hozzáféréshez érdemes megfontolni egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését tesztelési célokra.
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+Ez egy könyvtár, amely PowerPoint prezentációk programozott kezelésére és manipulálására szolgál Pythonban, beleértve a képekként, például TIFF formátumban történő exportálásukat is.
+
+**Több diát is konvertálhatok egyszerre?**  
+Igen, a teljes prezentáció menthető egyetlen TIFF fájlként, amely az összes diát tartalmazza.
+
+**Milyen gyakori pixelformátumok érhetők el a TiffOptions-ben?**  
+Gyakori lehetőségek közé tartozik `FORMAT_8BPP_INDEXED` indexelt színekhez és nagyobb bitmélységekhez, például 24 vagy 32 bit/pixelhez a valódi színes képekhez.
+
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Használj try-except blokkokat a kivételek észlelésére, így naplózhatod a hibákat vagy korrekciós intézkedéseket tehetsz az alkalmazásod összeomlása nélkül.
+
+**Ingyenesen használható az Aspose.Slides?**  
+Korlátozott funkciókkal rendelkező próbaverzió érhető el. A teljes hozzáféréshez érdemes megfontolni egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését tesztelési célokra.
 
 ## Erőforrás
 

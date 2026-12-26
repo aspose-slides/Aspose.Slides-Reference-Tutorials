@@ -138,16 +138,21 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Slides:
 Dalam panduan ini, Anda telah mempelajari cara mengonversi SVG ke EMF menggunakan Aspose.Slides untuk Java. Dengan keterampilan ini, Anda dapat menyempurnakan aplikasi Anda dengan kemampuan grafis vektor yang kaya. Untuk lebih mengeksplorasi apa yang ditawarkan Aspose.Slides, pertimbangkan untuk bereksperimen dengan fitur lain dan mengintegrasikannya ke dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa tujuan mengonversi SVG ke EMF?**
-   - Mengonversi SVG ke EMF memungkinkan kompatibilitas yang lebih baik dengan sistem berbasis Windows yang memerlukan Enhanced Metafiles.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Anda dapat memulai dengan lisensi sementara untuk akses fitur lengkap sebelum membeli.
-3. **Apa persyaratan sistem untuk menggunakan Aspose.Slides Java?**
-   - Diperlukan lingkungan JDK yang kompatibel, disertai sumber daya memori yang cukup untuk menangani berkas besar.
-4. **Bagaimana cara memecahkan masalah kesalahan konversi?**
-   - Periksa jalur berkas dan pastikan semua dependensi dikonfigurasi dengan benar. Lihat dokumentasi Aspose untuk kode kesalahan tertentu.
-5. **Bisakah proses ini diotomatisasi dalam alur kerja batch?**
-   - Ya, Anda dapat membuat skrip proses konversi untuk menangani beberapa file SVG secara otomatis.
+
+**Apa tujuan mengonversi SVG ke EMF?**  
+Mengonversi SVG ke EMF memungkinkan kompatibilitas yang lebih baik dengan sistem berbasis Windows yang memerlukan Enhanced Metafiles.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat memulai dengan lisensi sementara untuk akses fitur lengkap sebelum membeli.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides Java?**  
+Diperlukan lingkungan JDK yang kompatibel, disertai sumber daya memori yang cukup untuk menangani berkas besar.
+
+**Bagaimana cara memecahkan masalah kesalahan konversi?**  
+Periksa jalur berkas dan pastikan semua dependensi dikonfigurasi dengan benar. Lihat dokumentasi Aspose untuk kode kesalahan tertentu.
+
+**Bisakah proses ini diotomatisasi dalam alur kerja batch?**  
+Ya, Anda dapat membuat skrip proses konversi untuk menangani beberapa file SVG secara otomatis.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/java/)

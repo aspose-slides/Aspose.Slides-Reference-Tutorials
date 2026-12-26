@@ -135,20 +135,21 @@ Görüntüler veya grafikler gibi farklı slayt öğelerini deneyerek daha fazla
 **Sunum becerilerinizi geliştirmeye hazır mısınız?** Bugün Aspose.Slides'a dalın ve slayt oluşturma şeklinizi değiştirin!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Slides'ta metin rengini nasıl özelleştirebilirim?**
-   - Kullanın `PortionFormat.FillFormat` Metin bölümleri için istenilen dolgu rengini ayarlama özelliği.
 
-2. **Aspose.Slides kullanarak madde işaretleri ekleyebilir miyim?**
-   - Evet, yapılandırın `Paragraph.ParagraphFormat.Bullet.Type` Ve `Paragraph.ParagraphFormat.Bullet.Char` özellikler.
+**Aspose.Slides'ta metin rengini nasıl özelleştirebilirim?**  
+Kullanın `PortionFormat.FillFormat` Metin bölümleri için istenilen dolgu rengini ayarlama özelliği.
 
-3. **Birden fazla paragrafı aynı anda biçimlendirmek mümkün müdür?**
-   - Bireysel özelleştirme kolay olsa da, toplu biçimlendirme değişikliklerini uygulamak için paragraflar arasında geçiş yapmayı düşünün.
+**Aspose.Slides kullanarak madde işaretleri ekleyebilir miyim?**  
+Evet, yapılandırın `Paragraph.ParagraphFormat.Bullet.Type` Ve `Paragraph.ParagraphFormat.Bullet.Char` özellikler.
 
-4. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynak yoğun öğeleri en aza indirerek ve kullanılmayan nesneleri düzenli olarak elden çıkararak optimizasyon yapın.
+**Birden fazla paragrafı aynı anda biçimlendirmek mümkün müdür?**  
+Bireysel özelleştirme kolay olsa da, toplu biçimlendirme değişikliklerini uygulamak için paragraflar arasında geçiş yapmayı düşünün.
 
-5. **Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Şuna bir göz atın: [Aspose.Slides GitHub deposu](https://github.com/aspose-slides/Aspose.Slides-for-.NET) Topluluk tarafından sağlanan örnekler için.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynak yoğun öğeleri en aza indirerek ve kullanılmayan nesneleri düzenli olarak elden çıkararak optimizasyon yapın.
+
+**Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Şuna bir göz atın: [Aspose.Slides GitHub deposu](https://github.com/aspose-slides/Aspose.Slides-for-.NET) Topluluk tarafından sağlanan örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/).

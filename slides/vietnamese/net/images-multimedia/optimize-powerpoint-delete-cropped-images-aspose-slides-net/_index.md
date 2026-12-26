@@ -135,16 +135,20 @@ Bây giờ bạn đã biết cách xóa hiệu quả các vùng hình ảnh đã
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-   - Có, bạn có thể tải xuống bản dùng thử miễn phí để kiểm tra các tính năng, nhưng nó sẽ bao gồm hình mờ trên các tệp đầu ra.
-3. **Làm thế nào để xóa hình mờ khỏi bài thuyết trình của tôi?**
-   - Mua hoặc xin giấy phép tạm thời cho mục đích thương mại để xóa hình mờ.
-4. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET khác nhau; hãy kiểm tra tài liệu chính thức để biết thông tin chi tiết.
-5. **Tôi nên làm gì nếu `DeletePictureCroppedAreas` trả về giá trị null?**
-   - Đảm bảo hình dạng là hợp lệ `IPictureFrame` và có những vùng đã cắt cần phải loại bỏ.
+**Aspose.Slides dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, bạn có thể tải xuống bản dùng thử miễn phí để kiểm tra các tính năng, nhưng nó sẽ bao gồm hình mờ trên các tệp đầu ra.
+
+**Làm thế nào để xóa hình mờ khỏi bài thuyết trình của tôi?**  
+Mua hoặc xin giấy phép tạm thời cho mục đích thương mại để xóa hình mờ.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET khác nhau; hãy kiểm tra tài liệu chính thức để biết thông tin chi tiết.
+
+**Tôi nên làm gì nếu `DeletePictureCroppedAreas` trả về giá trị null?**  
+Đảm bảo hình dạng là hợp lệ `IPictureFrame` và có những vùng đã cắt cần phải loại bỏ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

@@ -117,16 +117,21 @@ Bu eğitimde, sunumlarınıza sofistike SmartArt grafikleri eklemek için Aspose
 Sunum becerilerinizi daha da geliştirmek için animasyonlar veya özel slayt geçişleri gibi Aspose.Slides'ın diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **SmartArt grafiğinin renklerini özelleştirebilir miyim?**
-   - Evet, stilleri ve renk şemalarını programatik olarak kullanabilirsiniz `smart.setStyle()`.
-2. **Tek bir sunuma birden fazla organizasyon şeması eklemek mümkün müdür?**
-   - Kesinlikle! İhtiyacınıza göre birden fazla slayt oluşturabilir veya aynı slayta farklı SmartArt şekilleri ekleyebilirsiniz.
-3. **Sunum kaydedilirken oluşan hataları nasıl çözebilirim?**
-   - İstisnaları etkili bir şekilde yönetmek için kaydetme işlemlerinizin etrafına try-catch blokları uygulayın.
-4. **Aspose.Slides sunumların toplu işlenmesinde kullanılabilir mi?**
-   - Evet, sunum dosyalarının bulunduğu bir dizinde yineleme yaparak birden fazla dosyadaki tekrarlayan görevleri otomatikleştirebilirsiniz.
-5. **Aspose.Slides'ı verimli bir şekilde çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Büyük veya karmaşık sunumları yönetmek için en az 2GB RAM'e sahip modern bir Java geliştirme ortamı önerilir.
+
+**SmartArt grafiğinin renklerini özelleştirebilir miyim?**  
+Evet, stilleri ve renk şemalarını programatik olarak kullanabilirsiniz `smart.setStyle()`.
+
+**Tek bir sunuma birden fazla organizasyon şeması eklemek mümkün müdür?**  
+Kesinlikle! İhtiyacınıza göre birden fazla slayt oluşturabilir veya aynı slayta farklı SmartArt şekilleri ekleyebilirsiniz.
+
+**Sunum kaydedilirken oluşan hataları nasıl çözebilirim?**  
+İstisnaları etkili bir şekilde yönetmek için kaydetme işlemlerinizin etrafına try-catch blokları uygulayın.
+
+**Aspose.Slides sunumların toplu işlenmesinde kullanılabilir mi?**  
+Evet, sunum dosyalarının bulunduğu bir dizinde yineleme yaparak birden fazla dosyadaki tekrarlayan görevleri otomatikleştirebilirsiniz.
+
+**Aspose.Slides'ı verimli bir şekilde çalıştırmak için sistem gereksinimleri nelerdir?**  
+Büyük veya karmaşık sunumları yönetmek için en az 2GB RAM'e sahip modern bir Java geliştirme ortamı önerilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

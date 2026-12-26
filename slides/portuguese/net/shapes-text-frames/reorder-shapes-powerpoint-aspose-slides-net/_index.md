@@ -101,16 +101,22 @@ Você aprendeu a usar o Aspose.Slides para .NET para reordenar formas programati
 ### Próximos passos
 Explore mais experimentando outras técnicas de manipulação de formas ou integrando a biblioteca em sistemas maiores de gerenciamento de apresentações.
 ## Seção de perguntas frequentes
-1. **Posso reordenar formas em uma sequência específica?**
-   - Sim, use o `Reorder` método para especificar a posição exata de cada forma.
-2. **E se eu tiver problemas de desempenho com apresentações grandes?**
-   - Otimize o código gerenciando a memória e o processamento de forma eficiente.
-3. **Como lidar com diferentes layouts de slides?**
-   - Acesse slides específicos usando seu índice ou nome antes de aplicar alterações.
-4. **Posso integrar o Aspose.Slides com outros sistemas?**
-   - Sim, ele suporta vários cenários de integração, como apresentações orientadas por dados.
-5. **Onde posso encontrar mais exemplos de manipulação de formas?**
-   - Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para guias e amostras abrangentes.
+
+**Posso reordenar formas em uma sequência específica?**  
+Sim, use o `Reorder` método para especificar a posição exata de cada forma.
+
+**E se eu tiver problemas de desempenho com apresentações grandes?**  
+Otimize o código gerenciando a memória e o processamento de forma eficiente.
+
+**Como lidar com diferentes layouts de slides?**  
+Acesse slides específicos usando seu índice ou nome antes de aplicar alterações.
+
+**Posso integrar o Aspose.Slides com outros sistemas?**  
+Sim, ele suporta vários cenários de integração, como apresentações orientadas por dados.
+
+**Onde posso encontrar mais exemplos de manipulação de formas?**  
+Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para guias e amostras abrangentes.
+
 ## Recursos
 - **Documentação:** [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Download:** [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/net/)

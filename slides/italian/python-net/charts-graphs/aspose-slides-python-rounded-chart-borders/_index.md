@@ -141,16 +141,21 @@ Ora hai imparato a creare presentazioni PowerPoint con grafici dai bordi arroton
 Prova ad applicare queste tecniche al tuo prossimo progetto di presentazione!
 
 ## Sezione FAQ
-1. **Posso applicare bordi arrotondati a tutti i tipi di grafico?**
-   - Sì, il `has_rounded_corners` La proprietà si applica a vari tipi di grafici supportati da Aspose.Slides.
-2. **Cosa succede se il mio grafico non viene visualizzato con gli angoli arrotondati come previsto?**
-   - Assicurati di aver impostato correttamente il formato della riga e che la tua versione di Aspose.Slides supporti questa funzionalità.
-3. **Come posso integrare Aspose.Slides nei progetti Python esistenti?**
-   - Installalo tramite pip e importalo nei file del tuo progetto per iniziare a sfruttarne le funzionalità.
-4. **È necessaria una licenza per utilizzare Aspose.Slides in produzione?**
-   - Sebbene sia possibile utilizzare la libreria in modalità di prova, per usufruire di tutte le funzionalità senza limitazioni si consiglia di acquistare una licenza temporanea o a pagamento.
-5. **Quali sono le opzioni di personalizzazione avanzate per i grafici in Aspose.Slides?**
-   - Esplora proprietà come `fill_format` E `line_format` per personalizzazioni più approfondite che vanno oltre i bordi arrotondati.
+
+**Posso applicare bordi arrotondati a tutti i tipi di grafico?**  
+Sì, il `has_rounded_corners` La proprietà si applica a vari tipi di grafici supportati da Aspose.Slides.
+
+**Cosa succede se il mio grafico non viene visualizzato con gli angoli arrotondati come previsto?**  
+Assicurati di aver impostato correttamente il formato della riga e che la tua versione di Aspose.Slides supporti questa funzionalità.
+
+**Come posso integrare Aspose.Slides nei progetti Python esistenti?**  
+Installalo tramite pip e importalo nei file del tuo progetto per iniziare a sfruttarne le funzionalità.
+
+**È necessaria una licenza per utilizzare Aspose.Slides in produzione?**  
+Sebbene sia possibile utilizzare la libreria in modalità di prova, per usufruire di tutte le funzionalità senza limitazioni si consiglia di acquistare una licenza temporanea o a pagamento.
+
+**Quali sono le opzioni di personalizzazione avanzate per i grafici in Aspose.Slides?**  
+Esplora proprietà come `fill_format` E `line_format` per personalizzazioni più approfondite che vanno oltre i bordi arrotondati.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/python-net/)

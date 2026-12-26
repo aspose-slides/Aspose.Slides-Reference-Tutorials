@@ -126,16 +126,21 @@ Utforska vidare genom att experimentera med andra effekter i Aspose.Slides eller
 **Uppmaning till handling**: Dyk djupare in i [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) och börja skapa mer dynamiska presentationer idag!
 
 ## FAQ-sektion
-1. **Kan jag tillämpa olika transparensnivåer?**
-   - Ja, justera alfavärdet i `Color.from_argb` för att ställa in önskad transparensnivå.
-2. **Hur hanterar jag flera bilder med den här funktionen?**
-   - Loopa igenom varje bild med hjälp av `for slide in pres.slides`.
-3. **Vad händer om min text inte har skuggor?**
-   - Se till att skuggeffekter är aktiverade i din text via PowerPoint-gränssnittet innan du tillämpar ändringarna programmatiskt.
-4. **Finns det något sätt att automatisera batchbehandling av presentationer?**
-   - Ja, skriptbatchoperationer med loopar och filhantering i Python.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp från samhället eller kontakta Aspose direkt.
+
+**Kan jag tillämpa olika transparensnivåer?**  
+Ja, justera alfavärdet i `Color.from_argb` för att ställa in önskad transparensnivå.
+
+**Hur hanterar jag flera bilder med den här funktionen?**  
+Loopa igenom varje bild med hjälp av `for slide in pres.slides`.
+
+**Vad händer om min text inte har skuggor?**  
+Se till att skuggeffekter är aktiverade i din text via PowerPoint-gränssnittet innan du tillämpar ändringarna programmatiskt.
+
+**Finns det något sätt att automatisera batchbehandling av presentationer?**  
+Ja, skriptbatchoperationer med loopar och filhantering i Python.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp från samhället eller kontakta Aspose direkt.
 
 ## Resurser
 - **Dokumentation**Läs mer på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)

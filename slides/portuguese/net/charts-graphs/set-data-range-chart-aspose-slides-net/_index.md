@@ -116,16 +116,21 @@ Seguindo este guia, você aprendeu a definir programaticamente um intervalo de d
 Pronto para começar a implementar? Experimente a solução hoje mesmo e agilize as atualizações das suas apresentações!
 
 ## Seção de perguntas frequentes
-1. **E se meu gráfico não estiver no primeiro slide?**
-   - Ajuste o índice do slide em `presentation.Slides[index]` de acordo.
-2. **Posso definir intervalos para vários gráficos de uma só vez?**
-   - Sim, itere sobre cada objeto do gráfico e aplique `SetRange`.
-3. **Como lidar com grandes conjuntos de dados no Aspose.Slides?**
-   - Divida os dados em pedaços menores ou otimize sua lógica de processamento.
-4. **É possível conectar o Excel diretamente com o Aspose.Slides?**
-   - Atualmente, você deve definir manualmente o intervalo, conforme mostrado acima.
-5. **Quais são alguns problemas comuns ao definir intervalos de dados do gráfico?**
-   - Problemas comuns incluem sintaxe de intervalo incorreta e índices de slides identificados incorretamente.
+
+**E se meu gráfico não estiver no primeiro slide?**  
+Ajuste o índice do slide em `presentation.Slides[index]` de acordo.
+
+**Posso definir intervalos para vários gráficos de uma só vez?**  
+Sim, itere sobre cada objeto do gráfico e aplique `SetRange`.
+
+**Como lidar com grandes conjuntos de dados no Aspose.Slides?**  
+Divida os dados em pedaços menores ou otimize sua lógica de processamento.
+
+**É possível conectar o Excel diretamente com o Aspose.Slides?**  
+Atualmente, você deve definir manualmente o intervalo, conforme mostrado acima.
+
+**Quais são alguns problemas comuns ao definir intervalos de dados do gráfico?**  
+Problemas comuns incluem sintaxe de intervalo incorreta e índices de slides identificados incorretamente.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

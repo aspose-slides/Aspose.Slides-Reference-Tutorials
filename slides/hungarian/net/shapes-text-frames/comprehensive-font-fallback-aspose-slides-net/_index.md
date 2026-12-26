@@ -139,25 +139,20 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet elmél
 
 ## GYIK szekció
 
-1. **Mi az a betűtípus-tartalékszabály?**
-   
-   A betűtípus-tartalékszabály alternatív betűtípusokat határoz meg, amelyeket akkor kell használni, ha egy elsődleges betűtípus bizonyos karakterekhez nem érhető el.
+**Mi az a betűtípus-tartalékszabály?**  
+A betűtípus-tartalékszabály alternatív betűtípusokat határoz meg, amelyeket akkor kell használni, ha egy elsődleges betűtípus bizonyos karakterekhez nem érhető el.
 
-2. **Hogyan tesztelhetem a betűtípus-tartalékszabályaimat?**
-   
-   Hozzon létre minta dokumentumokat, amelyek tartalmazzák az adott Unicode tartományokat, és ellenőrizze azok megjelenítését különböző platformokon.
+**Hogyan tesztelhetem a betűtípus-tartalékszabályaimat?**  
+Hozzon létre minta dokumentumokat, amelyek tartalmazzák az adott Unicode tartományokat, és ellenőrizze azok megjelenítését különböző platformokon.
 
-3. **Az Aspose.Slides képes kezelni az összes Unicode tartományt?**
-   
-   Igen, de ügyeljen arra, hogy minden szükséges tartományt a megfelelő betűtípusokhoz rendeljen.
+**Az Aspose.Slides képes kezelni az összes Unicode tartományt?**  
+Igen, de ügyeljen arra, hogy minden szükséges tartományt a megfelelő betűtípusokhoz rendeljen.
 
-4. **Mit tegyek, ha egy betűtípus nem érhető el?**
-   
-   Győződjön meg arról, hogy a tartalék szabályok megfelelően vannak beállítva, vagy a szükséges betűtípusokat is tartalmazza a terjesztőcsomagjában.
+**Mit tegyek, ha egy betűtípus nem érhető el?**  
+Győződjön meg arról, hogy a tartalék szabályok megfelelően vannak beállítva, vagy a szükséges betűtípusokat is tartalmazza a terjesztőcsomagjában.
 
-5. **Van-e korlátozás a tartalék szabályok számára?**
-   
-   Nincsenek szigorú korlátok, de a túlzott szabályok befolyásolhatják a teljesítményt és a memóriahasználatot.
+**Van-e korlátozás a tartalék szabályok számára?**  
+Nincsenek szigorú korlátok, de a túlzott szabályok befolyásolhatják a teljesítményt és a memóriahasználatot.
 
 ## Erőforrás
 

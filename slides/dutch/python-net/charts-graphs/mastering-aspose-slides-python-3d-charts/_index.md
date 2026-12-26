@@ -199,5 +199,6 @@ In deze tutorial hebben we uitgelegd hoe je 3D-diagrammen kunt maken en aanpasse
 Probeer deze oplossingen uit in uw volgende presentatieproject en ervaar de kracht van dynamische datavisualisatie!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.

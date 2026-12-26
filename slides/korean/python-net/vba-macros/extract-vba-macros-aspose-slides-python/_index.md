@@ -139,20 +139,20 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Python용 Aspose.Slides란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 강력한 라이브러리입니다.
+**Python용 Aspose.Slides란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 강력한 라이브러리입니다.
 
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - pip를 사용하세요: `pip install aspose.slides`.
+**Aspose.Slides를 어떻게 설치하나요?**  
+pip를 사용하세요: `pip install aspose.slides`.
 
-3. **매크로가 활성화되지 않은 프레젠테이션에서 매크로를 추출할 수 있나요?**
-   - 아니요, 당신은 필요합니다 `.pptm` VBA 프로젝트가 포함된 파일입니다.
+**매크로가 활성화되지 않은 프레젠테이션에서 매크로를 추출할 수 있나요?**  
+아니요, 당신은 필요합니다 `.pptm` VBA 프로젝트가 포함된 파일입니다.
 
-4. **Aspose.Slides의 주요 기능은 무엇입니까?**
-   - 매크로 추출 외에도 슬라이드 생성 및 편집, 멀티미디어 콘텐츠 추가 등의 작업이 가능합니다.
+**Aspose.Slides의 주요 기능은 무엇입니까?**  
+매크로 추출 외에도 슬라이드 생성 및 편집, 멀티미디어 콘텐츠 추가 등의 작업이 가능합니다.
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides Python 문서](https://reference.aspose.com/slides/python-net/)

@@ -148,16 +148,21 @@ Aprendió a manipular SmartArt en presentaciones de PowerPoint con Aspose.Slides
 **Próximos pasos:** Explore otras características de Aspose.Slides para .NET consultando su documentación completa en [Documentación de Aspose](https://reference.aspose.com/slides/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo manipular SmartArt en presentaciones sin una licencia?**
-   - Puedes utilizar la biblioteca con limitaciones utilizando una licencia de prueba gratuita.
-2. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Optimice trabajando en secciones más pequeñas de su presentación a la vez y desechando objetos cuando no sean necesarios.
-3. **¿Aspose.Slides es compatible con todos los formatos de PowerPoint?**
-   - Sí, admite los formatos más populares como PPTX, PPTM, etc.
-4. **¿Puedo manipular otras formas además de SmartArt?**
-   - ¡Por supuesto! Aspose.Slides permite manipular diversos tipos de formas.
-5. **¿Qué debo hacer si encuentro errores durante la eliminación de nodos?**
-   - Asegúrese de verificar la existencia y el número de nodos secundarios antes de intentar eliminarlos.
+
+**¿Puedo manipular SmartArt en presentaciones sin una licencia?**  
+Puedes utilizar la biblioteca con limitaciones utilizando una licencia de prueba gratuita.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice trabajando en secciones más pequeñas de su presentación a la vez y desechando objetos cuando no sean necesarios.
+
+**¿Aspose.Slides es compatible con todos los formatos de PowerPoint?**  
+Sí, admite los formatos más populares como PPTX, PPTM, etc.
+
+**¿Puedo manipular otras formas además de SmartArt?**  
+¡Por supuesto! Aspose.Slides permite manipular diversos tipos de formas.
+
+**¿Qué debo hacer si encuentro errores durante la eliminación de nodos?**  
+Asegúrese de verificar la existencia y el número de nodos secundarios antes de intentar eliminarlos.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/net/)

@@ -159,20 +159,20 @@ En este tutorial, aprendiste a recuperar eficazmente datos de estilos de texto c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Una potente biblioteca que proporciona una manipulación integral de presentaciones de PowerPoint utilizando Java.
-   
-2. **¿Cómo instalo Aspose.Slides para mi proyecto?**
-   - Utilice las dependencias de Maven o Gradle, o descárguelas directamente del sitio web de Aspose.
+**¿Qué es Aspose.Slides para Java?**  
+Una potente biblioteca que proporciona una manipulación integral de presentaciones de PowerPoint utilizando Java.
 
-3. **¿Qué puedo hacer con datos de estilo de texto efectivos?**
-   - Personalice y formatee sus diapositivas de presentación mediante programación para adaptarlas a necesidades específicas.
+**¿Cómo instalo Aspose.Slides para mi proyecto?**  
+Utilice las dependencias de Maven o Gradle, o descárguelas directamente del sitio web de Aspose.
 
-4. **¿Existe algún costo asociado con el uso de Aspose.Slides?**
-   - Hay una prueba gratuita disponible; para uso continuo, considere comprar u obtener una licencia temporal.
+**¿Qué puedo hacer con datos de estilo de texto efectivos?**  
+Personalice y formatee sus diapositivas de presentación mediante programación para adaptarlas a necesidades específicas.
 
-5. **¿Cómo puedo optimizar el rendimiento al trabajar con presentaciones?**
-   - Descarte los objetos de presentación rápidamente y administre el uso de memoria de manera eficaz.
+**¿Existe algún costo asociado con el uso de Aspose.Slides?**  
+Hay una prueba gratuita disponible; para uso continuo, considere comprar u obtener una licencia temporal.
+
+**¿Cómo puedo optimizar el rendimiento al trabajar con presentaciones?**  
+Descarte los objetos de presentación rápidamente y administre el uso de memoria de manera eficaz.
 
 ## Recursos
 

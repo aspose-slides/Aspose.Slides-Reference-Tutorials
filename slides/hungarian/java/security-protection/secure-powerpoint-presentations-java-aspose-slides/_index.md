@@ -199,16 +199,20 @@ Készen állsz kipróbálni? Biztosítsd be prezentációidat még ma!
 
 ## GYIK szekció
 
-1. **Hogyan tudom később megváltoztatni a titkosítási jelszót?**
-   - Töltsd be a prezentációt és hívd fel `encrypt()` új jelszóval, majd mentse el újra.
-2. **Mi van, ha a könyvtár elérési útja szóközöket tartalmaz?**
-   - Java karakterláncokban az elérési utak körül idézőjelek legyenek a szóközök helyes kezelése érdekében.
-3. **Integrálhatom ezt a kódot meglévő Java alkalmazásokba?**
-   - Igen, győződj meg róla, hogy beállítottad az Aspose.Slides-t, és szükség szerint hozzáadtad ezeket a funkciókat.
-4. **Hogyan kezelhetek több prezentációt különböző jelszavakkal?**
-   - Implementáljon egy konfigurációs fájlt vagy adatbázis-leképezést a megfelelő jelszavakhoz.
-5. **Milyen engedélykövetelmények vonatkoznak a kereskedelmi célú felhasználásra?**
-   - A próbaidőszakon túli kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
+**Hogyan tudom később megváltoztatni a titkosítási jelszót?**  
+Töltsd be a prezentációt és hívd fel `encrypt()` új jelszóval, majd mentse el újra.
+
+**Mi van, ha a könyvtár elérési útja szóközöket tartalmaz?**  
+Java karakterláncokban az elérési utak körül idézőjelek legyenek a szóközök helyes kezelése érdekében.
+
+**Integrálhatom ezt a kódot meglévő Java alkalmazásokba?**  
+Igen, győződj meg róla, hogy beállítottad az Aspose.Slides-t, és szükség szerint hozzáadtad ezeket a funkciókat.
+
+**Hogyan kezelhetek több prezentációt különböző jelszavakkal?**  
+Implementáljon egy konfigurációs fájlt vagy adatbázis-leképezést a megfelelő jelszavakhoz.
+
+**Milyen engedélykövetelmények vonatkoznak a kereskedelmi célú felhasználásra?**  
+A próbaidőszakon túli kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
 
 ## Erőforrás
 

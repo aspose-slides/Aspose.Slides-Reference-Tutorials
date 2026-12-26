@@ -134,16 +134,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan érheti el a beépített pr
 - Fedezze fel az Aspose.Slides további funkcióit, hogy programozottan is továbbfejleszthesse prezentációit.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-fájlok kezelését .NET-alkalmazásokban, beleértve a prezentációk létrehozását, szerkesztését és konvertálását.
-2. **Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**
-   - Telepítse a kódtárat a NuGet Package Manageren keresztül vagy a fent megadott .NET CLI parancsok használatával.
-3. **Hozzáférhetek a PPTX fájlok egyéni tulajdonságaihoz?**
-   - Igen, az Aspose.Slides támogatja mind a beépített, mind az egyéni dokumentumtulajdonságok elérését.
-4. **Milyen gyakori felhasználási esetek vannak a prezentációs tulajdonságok elérésére?**
-   - Használja dokumentumverziók követésére, metaadat-elemzésre vagy más vállalati rendszerekkel való integrációra.
-5. **Vannak-e korlátozások az Aspose.Slides ingyenes próbaverziójára vonatkozóan?**
-   - Az ingyenes próbaverzió lehetővé teszi a funkciók tesztelését, de lehetnek használati korlátozások, például vízjelek a kimeneti fájlokon.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára a PowerPoint-fájlok kezelését .NET-alkalmazásokban, beleértve a prezentációk létrehozását, szerkesztését és konvertálását.
+
+**Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**  
+Telepítse a kódtárat a NuGet Package Manageren keresztül vagy a fent megadott .NET CLI parancsok használatával.
+
+**Hozzáférhetek a PPTX fájlok egyéni tulajdonságaihoz?**  
+Igen, az Aspose.Slides támogatja mind a beépített, mind az egyéni dokumentumtulajdonságok elérését.
+
+**Milyen gyakori felhasználási esetek vannak a prezentációs tulajdonságok elérésére?**  
+Használja dokumentumverziók követésére, metaadat-elemzésre vagy más vállalati rendszerekkel való integrációra.
+
+**Vannak-e korlátozások az Aspose.Slides ingyenes próbaverziójára vonatkozóan?**  
+Az ingyenes próbaverzió lehetővé teszi a funkciók tesztelését, de lehetnek használati korlátozások, például vízjelek a kimeneti fájlokon.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)

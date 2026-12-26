@@ -139,20 +139,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in die umfassende 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine robuste Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen in .NET-Umgebungen.
+**Was ist Aspose.Slides für .NET?**  
+Eine robuste Bibliothek zur programmgesteuerten Verwaltung von PowerPoint-Präsentationen in .NET-Umgebungen.
 
-2. **Kann ich mehrere Formate auf dieselbe Tabellenzeile anwenden?**
-   - Ja, Sie können verschiedene Formateinstellungen stapeln, wie `PortionFormat`, `ParagraphFormat`, Und `TextFrameFormat`.
+**Kann ich mehrere Formate auf dieselbe Tabellenzeile anwenden?**  
+Ja, Sie können verschiedene Formateinstellungen stapeln, wie `PortionFormat`, `ParagraphFormat`, Und `TextFrameFormat`.
 
-3. **Ist die Nutzung von Aspose.Slides kostenlos?**
-   - Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
+**Ist die Nutzung von Aspose.Slides kostenlos?**  
+Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
 
-4. **Wie bewältige ich große Präsentationen effizient?**
-   - Erwägen Sie eine Optimierung der Speichernutzung durch die sofortige Entsorgung von Objekten und die Anwendung von Stapelverarbeitungsvorgängen.
+**Wie bewältige ich große Präsentationen effizient?**  
+Erwägen Sie eine Optimierung der Speichernutzung durch die sofortige Entsorgung von Objekten und die Anwendung von Stapelverarbeitungsvorgängen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Slides?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/net/) oder schauen Sie sich ihre [Support-Forum](https://forum.aspose.com/c/slides/11).
+**Wo finde ich weitere Ressourcen zu Aspose.Slides?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/slides/net/) oder schauen Sie sich ihre [Support-Forum](https://forum.aspose.com/c/slides/11).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für .NET-Referenz](https://reference.aspose.com/slides/net/)

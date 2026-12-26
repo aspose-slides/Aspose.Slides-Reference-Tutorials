@@ -177,20 +177,21 @@ Megvizsgáltuk a prezentációk beállítását, a diagramok elérését, a veze
 A további lépésekért fedezze fel a kiterjedt [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) vagy próbálj ki néhány új kihívást a könyvtárral.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Használjon Maven vagy Gradle függőségeket a fent látható módon, vagy töltse le közvetlenül a [Aspose weboldal](https://releases.aspose.com/slides/java/).
 
-2. **Módosíthatok több diagramot egyetlen prezentációban?**
-   - Igen, diákon és alakzatokon keresztül is végiglépkedhet több diagram eléréséhez.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Használjon Maven vagy Gradle függőségeket a fent látható módon, vagy töltse le közvetlenül a [Aspose weboldal](https://releases.aspose.com/slides/java/).
 
-3. **Mi van, ha a vezetővonalak nem láthatók?**
-   - Győződjön meg arról, hogy az adatcímkék `showLeaderLines` igazra állítva.
+**Módosíthatok több diagramot egyetlen prezentációban?**  
+Igen, diákon és alakzatokon keresztül is végiglépkedhet több diagram eléréséhez.
 
-4. **Hogyan oldhatom meg a telepítési problémákat?**
-   - Ellenőrizze, hogy a függőségi verziók megfelelnek-e a projekt beállításainak; konzultáljon [Aspose fórumok](https://forum.aspose.com/c/slides/11) támogatásért.
+**Mi van, ha a vezetővonalak nem láthatók?**  
+Győződjön meg arról, hogy az adatcímkék `showLeaderLines` igazra állítva.
 
-5. **Az Aspose.Slides Java kompatibilis az összes PowerPoint formátummal?**
-   - Különböző formátumokat támogat, beleértve a PPT-t és a PPTX-et is. A részletekért tekintse meg a dokumentációt.
+**Hogyan oldhatom meg a telepítési problémákat?**  
+Ellenőrizze, hogy a függőségi verziók megfelelnek-e a projekt beállításainak; konzultáljon [Aspose fórumok](https://forum.aspose.com/c/slides/11) támogatásért.
+
+**Az Aspose.Slides Java kompatibilis az összes PowerPoint formátummal?**  
+Különböző formátumokat támogat, beleértve a PPT-t és a PPTX-et is. A részletekért tekintse meg a dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

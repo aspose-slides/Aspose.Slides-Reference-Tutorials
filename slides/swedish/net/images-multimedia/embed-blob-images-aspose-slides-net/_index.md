@@ -155,20 +155,20 @@ Försök att implementera den här lösningen i ditt nästa projekt för att upp
 
 ## FAQ-sektion
 
-1. **Vad är en blob-bild?**
-   - En blob (binärt stort objekt) lagrar data som en binär ström, idealisk för att hantera stora bilder eller filer i applikationer.
-   
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utforska grundläggande funktioner.
+**Vad är en blob-bild?**  
+En blob (binärt stort objekt) lagrar data som en binär ström, idealisk för att hantera stora bilder eller filer i applikationer.
 
-3. **Vilka är fördelarna med att använda strömmar i .NET?**
-   - Strömmar ger effektiv datahantering och minskar minnesanvändningen genom att bearbeta data sekventiellt snarare än att läsa in allt på en gång.
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utforska grundläggande funktioner.
 
-4. **Hur felsöker jag om min bild inte visas i presentationen?**
-   - Verifiera din bildsökväg, säkerställ korrekt hantering av strömmen och kontrollera om det finns några fel under `AddImage` behandla.
+**Vilka är fördelarna med att använda strömmar i .NET?**  
+Strömmar ger effektiv datahantering och minskar minnesanvändningen genom att bearbeta data sekventiellt snarare än att läsa in allt på en gång.
 
-5. **Finns det begränsningar för storleken på bilderna jag kan använda?**
-   - Även om Aspose.Slides hanterar stora filer effektivt, var uppmärksam på systemminnesbegränsningar och optimera bildupplösningen vid behov.
+**Hur felsöker jag om min bild inte visas i presentationen?**  
+Verifiera din bildsökväg, säkerställ korrekt hantering av strömmen och kontrollera om det finns några fel under `AddImage` behandla.
+
+**Finns det begränsningar för storleken på bilderna jag kan använda?**  
+Även om Aspose.Slides hanterar stora filer effektivt, var uppmärksam på systemminnesbegränsningar och optimera bildupplösningen vid behov.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/)

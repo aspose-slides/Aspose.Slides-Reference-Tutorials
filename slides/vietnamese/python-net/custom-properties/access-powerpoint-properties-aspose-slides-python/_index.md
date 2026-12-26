@@ -129,16 +129,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách truy cập các thu
 Hãy thoải mái thử nghiệm với mã được cung cấp và tích hợp nó vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép thao tác các tệp PowerPoint trong môi trường Python.
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
-   - Yêu cầu một thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-3. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí.
-4. **Một số vấn đề thường gặp khi truy cập thuộc tính trình bày là gì?**
-   - Lỗi đường dẫn tệp và sự cố cài đặt thư viện.
-5. **Làm thế nào để tích hợp Aspose.Slides vào dự án Python hiện tại của tôi?**
-   - Cài đặt qua pip và làm theo các bước thiết lập được nêu trong hướng dẫn này.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép thao tác các tệp PowerPoint trong môi trường Python.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
+Yêu cầu một thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí.
+
+**Một số vấn đề thường gặp khi truy cập thuộc tính trình bày là gì?**  
+Lỗi đường dẫn tệp và sự cố cài đặt thư viện.
+
+**Làm thế nào để tích hợp Aspose.Slides vào dự án Python hiện tại của tôi?**  
+Cài đặt qua pip và làm theo các bước thiết lập được nêu trong hướng dẫn này.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

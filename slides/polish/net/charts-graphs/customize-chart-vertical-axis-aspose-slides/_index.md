@@ -121,16 +121,21 @@ Ten samouczek przeprowadził Cię przez dostosowywanie osi wykresu w programie P
 - Rozważ zintegrowanie funkcjonalności Aspose.Slides z aplikacjami internetowymi lub komputerowymi w celu automatycznego generowania prezentacji.
 
 ## Sekcja FAQ
-1. **Czy mogę ustawić inną jednostkę niż miliony?**
-   - Tak, możesz używać różnych `DisplayUnitType` wartości takie jak tysiące, miliardy itd., w zależności od skali danych.
-2. **Czy można dodatkowo sformatować etykiety osi?**
-   - Oczywiście. Aspose.Slides umożliwia szeroką personalizację elementów wykresu, w tym etykiet osi.
-3. **Jak obsługiwać duże zbiory danych na wykresach bez problemów wydajnościowych?**
-   - Rozważ podsumowanie lub segmentację danych i wykorzystaj efektywne metody zarządzania pamięcią oferowane przez Aspose.Slides.
-4. **Czy ta funkcja działa z wykresami na slajdach utworzonymi innymi metodami?**
-   - Tak, po dodaniu wykresu do slajdu możesz modyfikować jego właściwości za pomocą Aspose.Slides niezależnie od metody utworzenia.
-5. **Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**
-   - Forum i dokumentacja Aspose zapewniają obszerne zasoby do rozwiązywania problemów. W przypadku konkretnych pytań zaleca się kontaktowanie się za pośrednictwem kanałów wsparcia.
+
+**Czy mogę ustawić inną jednostkę niż miliony?**  
+Tak, możesz używać różnych `DisplayUnitType` wartości takie jak tysiące, miliardy itd., w zależności od skali danych.
+
+**Czy można dodatkowo sformatować etykiety osi?**  
+Oczywiście. Aspose.Slides umożliwia szeroką personalizację elementów wykresu, w tym etykiet osi.
+
+**Jak obsługiwać duże zbiory danych na wykresach bez problemów wydajnościowych?**  
+Rozważ podsumowanie lub segmentację danych i wykorzystaj efektywne metody zarządzania pamięcią oferowane przez Aspose.Slides.
+
+**Czy ta funkcja działa z wykresami na slajdach utworzonymi innymi metodami?**  
+Tak, po dodaniu wykresu do slajdu możesz modyfikować jego właściwości za pomocą Aspose.Slides niezależnie od metody utworzenia.
+
+**Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**  
+Forum i dokumentacja Aspose zapewniają obszerne zasoby do rozwiązywania problemów. W przypadku konkretnych pytań zaleca się kontaktowanie się za pośrednictwem kanałów wsparcia.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

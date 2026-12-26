@@ -154,20 +154,20 @@ Door deze tutorial te volgen, heb je geleerd hoe je lettertype-eigenschappen voo
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek voor het programmatisch maken, wijzigen en beheren van PowerPoint-presentaties met behulp van Python.
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek voor het programmatisch maken, wijzigen en beheren van PowerPoint-presentaties met behulp van Python.
 
-2. **Hoe pas ik verschillende lettertypen toe op mijn grafiekgegevenstabel?**
-   - Gebruik de `font_name` eigendom binnen `portion_format` om specifieke lettertypen in te stellen, zoals Arial of Times New Roman.
+**Hoe pas ik verschillende lettertypen toe op mijn grafiekgegevenstabel?**  
+Gebruik de `font_name` eigendom binnen `portion_format` om specifieke lettertypen in te stellen, zoals Arial of Times New Roman.
 
-3. **Kan ik Aspose.Slides gratis gebruiken?**
-   - U kunt een proefversie downloaden en gebruiken met beperkingen. Een tijdelijke licentie is beschikbaar voor uitgebreid gebruik tijdens de ontwikkeling.
+**Kan ik Aspose.Slides gratis gebruiken?**  
+U kunt een proefversie downloaden en gebruiken met beperkingen. Een tijdelijke licentie is beschikbaar voor uitgebreid gebruik tijdens de ontwikkeling.
 
-4. **Is het mogelijk om de kleur van het lettertype van diagramgegevenstabellen te wijzigen?**
-   - Ja, aanpassen `portion_format.fill_format.fill_type` en stel de gewenste kleuren in met behulp van RGB-waarden.
+**Is het mogelijk om de kleur van het lettertype van diagramgegevenstabellen te wijzigen?**  
+Ja, aanpassen `portion_format.fill_format.fill_type` en stel de gewenste kleuren in met behulp van RGB-waarden.
 
-5. **Hoe ga ik om met fouten bij het aanpassen van lettertypen in Aspose.Slides?**
-   - Zorg ervoor dat alle eigenschappen correct zijn gerefereerd en geïnitialiseerd voordat u ze toepast. Controleer op updates of patches voor de bibliotheek als de problemen aanhouden.
+**Hoe ga ik om met fouten bij het aanpassen van lettertypen in Aspose.Slides?**  
+Zorg ervoor dat alle eigenschappen correct zijn gerefereerd en geïnitialiseerd voordat u ze toepast. Controleer op updates of patches voor de bibliotheek als de problemen aanhouden.
 
 ## Bronnen
 

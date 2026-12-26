@@ -136,20 +136,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/background_solid_out.pptx", slides.export.SaveF
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，用于以编程方式创建、修改和转换 PowerPoint 演示文稿。
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，用于以编程方式创建、修改和转换 PowerPoint 演示文稿。
 
-2. **如何安装 Aspose.Slides for Python？**
-   - 使用 `pip install aspose.slides` 将库添加到您的项目中。
+**如何安装 Aspose.Slides for Python？**  
+使用 `pip install aspose.slides` 将库添加到您的项目中。
 
-3. **我可以设置纯色以外的背景吗？**
-   - 是的，您可以通过调整填充类型和属性来使用渐变或图像。
+**我可以设置纯色以外的背景吗？**  
+是的，您可以通过调整填充类型和属性来使用渐变或图像。
 
-4. **如何获得 Aspose.Slides 的许可证？**
-   - 申请临时执照 [这里](https://purchase.aspose.com/temporary-license/) 用于评估目的。
+**如何获得 Aspose.Slides 的许可证？**  
+申请临时执照 [这里](https://purchase.aspose.com/temporary-license/) 用于评估目的。
 
-5. **使用 Aspose.Slides 时有哪些常见问题？**
-   - 常见问题包括路径设置不正确或缺少依赖项，可通过检查环境设置并确保安装了所有必需的模块来解决。
+**使用 Aspose.Slides 时有哪些常见问题？**  
+常见问题包括路径设置不正确或缺少依赖项，可通过检查环境设置并确保安装了所有必需的模块来解决。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

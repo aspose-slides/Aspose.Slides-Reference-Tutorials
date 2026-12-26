@@ -111,16 +111,22 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak video yang disematka
 - Jelajahi fitur tambahan Aspose.Slides.
 **Panggilan untuk bertindak**Mulailah menerapkan solusi ini hari ini untuk menyederhanakan proses manajemen video Anda!
 ## Bagian FAQ
-1. **Bagaimana cara menangani format video yang berbeda?**
-   - Video yang diekstraksi akan menggunakan format aslinya berdasarkan `ContentType`.
-2. **Bisakah saya mengekstrak audio dari PowerPoint juga?**
-   - Ya, metode serupa dapat digunakan untuk mengekstrak berkas audio yang tertanam.
-3. **Bagaimana jika presentasi saya dilindungi kata sandi?**
-   - Gunakan fitur dekripsi Aspose.Slides untuk membuka presentasi terlebih dahulu.
-4. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide secara bertahap dan gunakan operasi asinkron jika memungkinkan.
-5. **Apakah ada batasan ukuran video yang dapat diekstraksi?**
-   - Tidak ada batasan khusus, tetapi pastikan Anda memiliki sumber daya memori yang cukup.
+
+**Bagaimana cara menangani format video yang berbeda?**  
+Video yang diekstraksi akan menggunakan format aslinya berdasarkan `ContentType`.
+
+**Bisakah saya mengekstrak audio dari PowerPoint juga?**  
+Ya, metode serupa dapat digunakan untuk mengekstrak berkas audio yang tertanam.
+
+**Bagaimana jika presentasi saya dilindungi kata sandi?**  
+Gunakan fitur dekripsi Aspose.Slides untuk membuka presentasi terlebih dahulu.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide secara bertahap dan gunakan operasi asinkron jika memungkinkan.
+
+**Apakah ada batasan ukuran video yang dapat diekstraksi?**  
+Tidak ada batasan khusus, tetapi pastikan Anda memiliki sumber daya memori yang cukup.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -169,16 +169,21 @@ class PresentationManager:
 大胆尝试并在下一次演示中开始实施这些增强功能！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 一个强大的库，使用 Python 以编程方式操作 PowerPoint 演示文稿。
-2. **如何使用 Aspose.Slides 处理大型视频文件？**
-   - 优化视频文件大小并使用高效的内存管理技术。
-3. **我可以在一张幻灯片中添加多个视频吗？**
-   - 是的，您可以根据需要通过调用添加多个视频帧 `add_video_frame` 反复。
-4. **如何处理演示文稿中的视频许可？**
-   - 确保所使用的所有多媒体内容符合相关的版权和使用政策。
-5. **Aspose.Slides 可以集成到 Web 应用程序中吗？**
-   - 是的，它可以合并到基于 Python 的后端以动态生成演示文稿。
+
+**什么是 Aspose.Slides for Python？**  
+一个强大的库，使用 Python 以编程方式操作 PowerPoint 演示文稿。
+
+**如何使用 Aspose.Slides 处理大型视频文件？**  
+优化视频文件大小并使用高效的内存管理技术。
+
+**我可以在一张幻灯片中添加多个视频吗？**  
+是的，您可以根据需要通过调用添加多个视频帧 `add_video_frame` 反复。
+
+**如何处理演示文稿中的视频许可？**  
+确保所使用的所有多媒体内容符合相关的版权和使用政策。
+
+**Aspose.Slides 可以集成到 Web 应用程序中吗？**  
+是的，它可以合并到基于 Python 的后端以动态生成演示文稿。
 
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)

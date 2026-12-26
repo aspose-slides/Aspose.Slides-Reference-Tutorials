@@ -204,17 +204,17 @@ Sekarang, Anda seharusnya sudah dibekali dengan pengetahuan untuk membuat direkt
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk .NET?**
-   - Pustaka yang canggih untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram dalam aplikasi .NET.
+**Apa itu Aspose.Slides untuk .NET?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengelola presentasi PowerPoint secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-   - Gunakan Pengelola Paket NuGet dengan perintah `Install-Package Aspose.Slides`.
+**Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan Pengelola Paket NuGet dengan perintah `Install-Package Aspose.Slides`.
 
-3. **Bisakah saya menambahkan animasi khusus menggunakan Aspose.Slides?**
-   - Ya, Anda dapat menentukan dan menerapkan jalur animasi khusus ke bentuk.
+**Bisakah saya menambahkan animasi khusus menggunakan Aspose.Slides?**  
+Ya, Anda dapat menentukan dan menerapkan jalur animasi khusus ke bentuk.
 
-4. **Apakah ada dampak terhadap kinerja saat menambahkan animasi?**
-   - Meskipun ada beberapa dampak, mengoptimalkan penggunaan memori dan meminimalkan animasi pada slide membantu menjaga pemutaran tetap lancar.
+**Apakah ada dampak terhadap kinerja saat menambahkan animasi?**  
+Meskipun ada beberapa dampak, mengoptimalkan penggunaan memori dan meminimalkan animasi pada slide membantu menjaga pemutaran tetap lancar.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan untuk Aspose.Slides?**
-   - Kunjungi [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan dan berbagi pengalaman dengan pengguna lain.
+**Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan untuk Aspose.Slides?**  
+Kunjungi [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan dan berbagi pengalaman dengan pengguna lain.

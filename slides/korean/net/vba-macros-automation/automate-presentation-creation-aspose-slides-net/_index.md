@@ -182,7 +182,9 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 **행동 촉구**: 이 솔루션을 프로젝트에 구현하여 생산성과 정확성이 어떻게 향상되는지 확인해보세요!
 
 ## FAQ 섹션
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - 개발자가 Microsoft Office를 설치하지 않고도 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업할 수 있도록 해주는 라이브러리입니다.
-2. **Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
-   - 방문하다 [aspose.com에서 구매하세요](https://purchase.aspose.com/buy) 평가판 라이센스 구매 또는 요청에 대한 자세한 정보를 얻으세요.
+
+**Aspose.Slides for .NET이란 무엇인가요?**  
+개발자가 Microsoft Office를 설치하지 않고도 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업할 수 있도록 해주는 라이브러리입니다.
+
+**Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [aspose.com에서 구매하세요](https://purchase.aspose.com/buy) 평가판 라이센스 구매 또는 요청에 대한 자세한 정보를 얻으세요.

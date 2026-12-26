@@ -127,20 +127,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan memvalidasi tata let
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` di terminal Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di terminal Anda.
 
-2. **Dapatkah saya menggunakan versi uji coba gratis untuk tujuan komersial?**
-   - Uji coba gratis cocok untuk evaluasi tetapi memerlukan lisensi untuk lingkungan produksi.
+**Dapatkah saya menggunakan versi uji coba gratis untuk tujuan komersial?**  
+Uji coba gratis cocok untuk evaluasi tetapi memerlukan lisensi untuk lingkungan produksi.
 
-3. **Jenis grafik apa yang didukung?**
-   - Aspose.Slides mendukung berbagai jenis bagan termasuk bagan kolom berkelompok, bagan batang, bagan garis, dan bagan pai.
+**Jenis grafik apa yang didukung?**  
+Aspose.Slides mendukung berbagai jenis bagan termasuk bagan kolom berkelompok, bagan batang, bagan garis, dan bagan pai.
 
-4. **Bagaimana saya dapat menyesuaikan tampilan grafik saya?**
-   - Gunakan properti seperti `chart.chart_title.text_frame.text` untuk mengubah judul atau `chart.series[i].format.fill.fore_color` untuk warna.
+**Bagaimana saya dapat menyesuaikan tampilan grafik saya?**  
+Gunakan properti seperti `chart.chart_title.text_frame.text` untuk mengubah judul atau `chart.series[i].format.fill.fore_color` untuk warna.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
+**Di mana saya dapat menemukan dokumentasi lebih lanjut?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

@@ -162,20 +162,20 @@ Du har nu lärt dig hur man skapar och formaterar autoformer i Java med hjälp a
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för att utvärdera alla funktioner.
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för att utvärdera alla funktioner.
 
-2. **Hur formaterar jag text i en autofigur?**
-   - Använda `IPortion` objekt och konfigurera egenskaper som `FillFormat`, `Color`, etc.
+**Hur formaterar jag text i en autofigur?**  
+Använda `IPortion` objekt och konfigurera egenskaper som `FillFormat`, `Color`, etc.
 
-3. **Är det möjligt att komma åt alla bilder i en presentation?**
-   - Absolut, använd `getSlides()` metod för att iterera igenom varje bild.
+**Är det möjligt att komma åt alla bilder i en presentation?**  
+Absolut, använd `getSlides()` metod för att iterera igenom varje bild.
 
-4. **Vilka typer av automatisk textanpassning stöds?**
-   - Alternativ inkluderar `Shape`, `Text` (justerar teckenstorleken) och `None`.
+**Vilka typer av automatisk textanpassning stöds?**  
+Alternativ inkluderar `Shape`, `Text` (justerar teckenstorleken) och `None`.
 
-5. **Hur kan jag integrera Aspose.Slides med andra applikationer?**
-   - Använd Asposes Java API-kompatibilitet för att ansluta till databaser, webbtjänster eller filsystem.
+**Hur kan jag integrera Aspose.Slides med andra applikationer?**  
+Använd Asposes Java API-kompatibilitet för att ansluta till databaser, webbtjänster eller filsystem.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

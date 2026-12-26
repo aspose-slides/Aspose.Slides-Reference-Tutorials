@@ -108,16 +108,22 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 Bây giờ bạn đã biết cách xuất slide PowerPoint dưới dạng tệp SVG bằng Aspose.Slides for Python. Chức năng này có thể cải thiện cách bạn chia sẻ và trình bày thông tin ở các định dạng có thể mở rộng trên nhiều nền tảng khác nhau. Hãy thử triển khai giải pháp này trong dự án của bạn hoặc khám phá các tính năng khác của Aspose.Slides để tận dụng thêm các khả năng của nó.
 Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy tìm hiểu thêm tài liệu, thử nghiệm các tính năng nâng cao hơn hoặc liên hệ để được hỗ trợ về [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện giàu tính năng cho phép các nhà phát triển thao tác với các tệp PowerPoint theo cách lập trình.
-2. **Tôi có thể xuất nhiều slide cùng lúc không?**
-   - Vâng, lặp lại `pres.slides` và gọi `save_slide_as_svg()` cho mỗi slide.
-3. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng trình bày bao gồm PPTX, PDF, PNG, JPEG, v.v.
-4. **Tôi có cần phải mua giấy phép để sử dụng sản xuất không?**
-   - Có, bạn cần phải mua giấy phép sau khi đánh giá để sử dụng đầy đủ tính năng mà không bị giới hạn.
-5. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Xử lý các slide theo từng đợt và đảm bảo quản lý tài nguyên hợp lý bằng cách đóng tệp kịp thời.
+
+**Aspose.Slides là gì?**  
+Một thư viện giàu tính năng cho phép các nhà phát triển thao tác với các tệp PowerPoint theo cách lập trình.
+
+**Tôi có thể xuất nhiều slide cùng lúc không?**  
+Vâng, lặp lại `pres.slides` và gọi `save_slide_as_svg()` cho mỗi slide.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng trình bày bao gồm PPTX, PDF, PNG, JPEG, v.v.
+
+**Tôi có cần phải mua giấy phép để sử dụng sản xuất không?**  
+Có, bạn cần phải mua giấy phép sau khi đánh giá để sử dụng đầy đủ tính năng mà không bị giới hạn.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Xử lý các slide theo từng đợt và đảm bảo quản lý tài nguyên hợp lý bằng cách đóng tệp kịp thời.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)

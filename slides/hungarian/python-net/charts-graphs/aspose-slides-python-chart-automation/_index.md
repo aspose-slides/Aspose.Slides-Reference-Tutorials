@@ -127,20 +127,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és validálhatsz d
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a terminálodban.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a terminálodban.
 
-2. **Használhatom az ingyenes próbaverziót kereskedelmi célokra?**
-   - Az ingyenes próbaverzió alkalmas kiértékelésre, de éles környezetekhez licenc szükséges.
+**Használhatom az ingyenes próbaverziót kereskedelmi célokra?**  
+Az ingyenes próbaverzió alkalmas kiértékelésre, de éles környezetekhez licenc szükséges.
 
-3. **Milyen diagramtípusok támogatottak?**
-   - Az Aspose.Slides különféle diagramtípusokat támogat, beleértve a fürtözött oszlop-, sáv-, vonal- és kördiagramokat.
+**Milyen diagramtípusok támogatottak?**  
+Az Aspose.Slides különféle diagramtípusokat támogat, beleértve a fürtözött oszlop-, sáv-, vonal- és kördiagramokat.
 
-4. **Hogyan tudom testreszabni a diagramjaim megjelenését?**
-   - Használjon olyan tulajdonságokat, mint `chart.chart_title.text_frame.text` a címek módosításához, vagy `chart.series[i].format.fill.fore_color` színekért.
+**Hogyan tudom testreszabni a diagramjaim megjelenését?**  
+Használjon olyan tulajdonságokat, mint `chart.chart_title.text_frame.text` a címek módosításához, vagy `chart.series[i].format.fill.fore_color` színekért.
 
-5. **Hol találok további dokumentációt?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további dokumentációt?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

@@ -126,20 +126,20 @@ Sunum otomasyon becerilerinizi daha da geliştirmek için Aspose.Slides'ın sund
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` komut satırından.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` komut satırından.
 
-2. **Regex deseni nedir?**
-   - Karakter kombinasyonlarını dizelerde eşleştirmek için bir regex deseni kullanılır ve bu, metin düzenleme ve arama olanağı sağlar.
+**Regex deseni nedir?**  
+Karakter kombinasyonlarını dizelerde eşleştirmek için bir regex deseni kullanılır ve bu, metin düzenleme ve arama olanağı sağlar.
 
-3. **Birden fazla şekli veya slaydı aynı anda vurgulayabilir miyim?**
-   - Evet, tüm şekiller veya slaytlar üzerinde yineleme yapın ve gerektiği gibi vurgulama uygulayın.
+**Birden fazla şekli veya slaydı aynı anda vurgulayabilir miyim?**  
+Evet, tüm şekiller veya slaytlar üzerinde yineleme yapın ve gerektiği gibi vurgulama uygulayın.
 
-4. **Bir sunumu kaydederken oluşan hataları nasıl düzeltebilirim?**
-   - İzin sorunlarından kaçınmak için kaydetmeden önce dosya yollarının doğru olduğundan ve dizinlerin mevcut olduğundan emin olun.
+**Bir sunumu kaydederken oluşan hataları nasıl düzeltebilirim?**  
+İzin sorunlarından kaçınmak için kaydetmeden önce dosya yollarının doğru olduğundan ve dizinlerin mevcut olduğundan emin olun.
 
-5. **Regex desenim hiçbir şeyi vurgulamıyorsa ne yapmalıyım?**
-   - Regex söz diziminizin doğruluğunu iki kez kontrol edin ve metin içeriğinizdeki kelimelerle eşleştiğinden emin olun.
+**Regex desenim hiçbir şeyi vurgulamıyorsa ne yapmalıyım?**  
+Regex söz diziminizin doğruluğunu iki kez kontrol edin ve metin içeriğinizdeki kelimelerle eşleştiğinden emin olun.
 
 ## Kaynaklar
 

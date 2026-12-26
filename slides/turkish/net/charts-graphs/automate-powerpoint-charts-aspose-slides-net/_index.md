@@ -140,16 +140,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint grafik manipülasyonlarını
 Daha fazla araştırma için yeni grafikler ekleme veya diğer slayt öğelerini düzenleme gibi ek özellikleri entegre etmeyi düşünün. [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Yeteneklerinizi genişletmek için.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir .NET kütüphanesi; yükleme, düzenleme ve kaydetme özelliklerini destekler.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, satın almadan önce yeteneklerini test etmek için deneme sürümünü indirebilirsiniz.
-3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için sunumunuzun yalnızca gerekli kısımlarına erişmeye ve bunları düzenlemeye odaklanın.
-4. **Aspose.Slides kullanarak yeni grafikler eklemek mümkün mü?**
-   - Kesinlikle, slaytlarınıza program aracılığıyla yeni grafikler oluşturabilir ve ekleyebilirsiniz.
-5. **Grafik verilerini düzenlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru slayt dizinlerinin ve şekil türlerinin referans alındığından emin olun; yanlış dizinleme genellikle hatalara yol açar.
+
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarını programlı olarak yönetmek için güçlü bir .NET kütüphanesi; yükleme, düzenleme ve kaydetme özelliklerini destekler.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, satın almadan önce yeteneklerini test etmek için deneme sürümünü indirebilirsiniz.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için sunumunuzun yalnızca gerekli kısımlarına erişmeye ve bunları düzenlemeye odaklanın.
+
+**Aspose.Slides kullanarak yeni grafikler eklemek mümkün mü?**  
+Kesinlikle, slaytlarınıza program aracılığıyla yeni grafikler oluşturabilir ve ekleyebilirsiniz.
+
+**Grafik verilerini düzenlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru slayt dizinlerinin ve şekil türlerinin referans alındığından emin olun; yanlış dizinleme genellikle hatalara yol açar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

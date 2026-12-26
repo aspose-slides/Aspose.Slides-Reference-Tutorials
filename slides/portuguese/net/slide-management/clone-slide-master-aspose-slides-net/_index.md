@@ -162,20 +162,20 @@ Sinta-se à vontade para aplicar esta solução em seus projetos e veja como ela
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Slides?**  
-   Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) no site da Aspose.
+**Como obtenho uma licença temporária para o Aspose.Slides?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) no site da Aspose.
 
-2. **Posso clonar slides sem copiar o slide mestre?**  
-   Sim, use `slds.AddClone(SourceSlide)` para clonar apenas o conteúdo do slide.
+**Posso clonar slides sem copiar o slide mestre?**  
+Sim, use `slds.AddClone(SourceSlide)` para clonar apenas o conteúdo do slide.
 
-3. **Quais são algumas limitações da clonagem de slides com masters?**  
-   Garanta que layouts personalizados ou elementos exclusivos do slide mestre sejam suportados nas apresentações de origem e de destino.
+**Quais são algumas limitações da clonagem de slides com masters?**  
+Garanta que layouts personalizados ou elementos exclusivos do slide mestre sejam suportados nas apresentações de origem e de destino.
 
-4. **Como lidar com erros durante a clonagem?**  
-   Implemente blocos try-catch para gerenciar exceções, especialmente para operações de E/S e problemas de licenciamento.
+**Como lidar com erros durante a clonagem?**  
+Implemente blocos try-catch para gerenciar exceções, especialmente para operações de E/S e problemas de licenciamento.
 
-5. **Posso clonar vários slides de uma vez?**  
-   Itere sobre os slides desejados usando um loop e aplique `AddClone()` dentro de cada iteração.
+**Posso clonar vários slides de uma vez?**  
+Itere sobre os slides desejados usando um loop e aplique `AddClone()` dentro de cada iteração.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

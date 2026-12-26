@@ -180,22 +180,17 @@ try {
 
 ## 常见问题解答部分
 
-1. **如何使用 Maven 或 Gradle 安装 Aspose.Slides？**
-   
-   按照“设置 Aspose.Slides for Java”部分中概述的步骤通过 Maven 或 Gradle 添加依赖项。
+**如何使用 Maven 或 Gradle 安装 Aspose.Slides？**  
+按照“设置 Aspose.Slides for Java”部分中概述的步骤通过 Maven 或 Gradle 添加依赖项。
 
-2. **如果我的数学方程式无法正确呈现，我该怎么办？**
-   
-   检查你的 `MathematicalText` 格式化并确保所有连接和上标都设置正确。
+**如果我的数学方程式无法正确呈现，我该怎么办？**  
+检查你的 `MathematicalText` 格式化并确保所有连接和上标都设置正确。
 
-3. **我可以在商业应用程序中使用 Aspose.Slides for Java 吗？**
-   
-   是的，但你需要获得 [Aspose](https://purchase。aspose.com/buy).
+**我可以在商业应用程序中使用 Aspose.Slides for Java 吗？**  
+是的，但你需要获得 [Aspose](https://purchase。aspose.com/buy).
 
-4. **是否支持其他编程语言？**
-   
-   是的，Aspose 提供 .NET、C++ 等库。
+**是否支持其他编程语言？**  
+是的，Aspose 提供 .NET、C++ 等库。
 
-5. **处理大型演示文稿时如何优化性能？**
-   
-   有效管理资源并及时处理未使用的物品。
+**处理大型演示文稿时如何优化性能？**  
+有效管理资源并及时处理未使用的物品。

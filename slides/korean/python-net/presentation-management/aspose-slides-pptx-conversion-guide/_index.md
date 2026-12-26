@@ -176,20 +176,20 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 슬라이드 애니메�
 
 ## FAQ 섹션
 
-1. **PDF/A 규정 준수란 무엇인가요?**
-   - PDF/A는 디지털 보존에 특화된 ISO 표준화된 휴대용 문서 형식(PDF) 버전입니다.
+**PDF/A 규정 준수란 무엇인가요?**  
+PDF/A는 디지털 보존에 특화된 ISO 표준화된 휴대용 문서 형식(PDF) 버전입니다.
 
-2. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 .NET, Java 등 다양한 라이브러리를 제공합니다. 확인해 보세요. [선적 서류 비치](https://reference.aspose.com/slides/python-net/) 자세한 내용은.
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, Java 등 다양한 라이브러리를 제공합니다. 확인해 보세요. [선적 서류 비치](https://reference.aspose.com/slides/python-net/) 자세한 내용은.
 
-3. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리를 활용하고 내보내기 설정을 최적화하여 메모리 사용량을 효과적으로 관리합니다.
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리를 활용하고 내보내기 설정을 최적화하여 메모리 사용량을 효과적으로 관리합니다.
 
-4. **Aspose.Slides의 시스템 요구 사항은 무엇입니까?**
-   - Python 환경(버전 3.6 이상)이 필요하며 pip를 통해 설치할 수 있습니다.
+**Aspose.Slides의 시스템 요구 사항은 무엇입니까?**  
+Python 환경(버전 3.6 이상)이 필요하며 pip를 통해 설치할 수 있습니다.
 
-5. **Aspose.Slides를 클라우드 서비스와 통합할 수 있나요?**
-   - 네, Aspose는 다양한 클라우드 플랫폼과의 통합을 용이하게 하는 API를 제공합니다.
+**Aspose.Slides를 클라우드 서비스와 통합할 수 있나요?**  
+네, Aspose는 다양한 클라우드 플랫폼과의 통합을 용이하게 하는 API를 제공합니다.
 
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)

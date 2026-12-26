@@ -129,16 +129,21 @@ Ora hai imparato come rimuovere le note dalla prima diapositiva utilizzando Aspo
 prossimi passi includono l'esplorazione di altre funzionalità di Aspose.Slides, come l'aggiunta di animazioni o la personalizzazione dei layout delle diapositive a livello di codice. Prova a implementare questa soluzione nel tuo prossimo progetto per semplificare il flusso di lavoro!
 
 ## Sezione FAQ
-1. **Cosa succede se riscontro un errore "file non trovato"?**
-   - Assicurarsi che il percorso del file sia corretto e accessibile.
-2. **Come faccio a gestire le diapositive senza note?**
-   - Controlla se `getNotesSlideManager()` restituisce null prima di chiamare `removeNotesSlide()`.
-3. **Questo metodo può essere utilizzato per tutti i tipi di diapositive?**
-   - Sì, a patto che alla diapositiva sia associata una diapositiva con le note.
-4. **Quali versioni di Java sono compatibili?**
-   - Aspose consiglia JDK 16, ma è consigliabile consultare la documentazione per conoscere altre versioni supportate.
-5. **Come posso estendere questa funzionalità a più diapositive?**
-   - Passa attraverso tutte le diapositive utilizzando `presentation.getSlides()` e applicare la stessa logica.
+
+**Cosa succede se riscontro un errore "file non trovato"?**  
+Assicurarsi che il percorso del file sia corretto e accessibile.
+
+**Come faccio a gestire le diapositive senza note?**  
+Controlla se `getNotesSlideManager()` restituisce null prima di chiamare `removeNotesSlide()`.
+
+**Questo metodo può essere utilizzato per tutti i tipi di diapositive?**  
+Sì, a patto che alla diapositiva sia associata una diapositiva con le note.
+
+**Quali versioni di Java sono compatibili?**  
+Aspose consiglia JDK 16, ma è consigliabile consultare la documentazione per conoscere altre versioni supportate.
+
+**Come posso estendere questa funzionalità a più diapositive?**  
+Passa attraverso tutte le diapositive utilizzando `presentation.getSlides()` e applicare la stessa logica.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -199,5 +199,6 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 다음 프레젠테이션 프로젝트에 이러한 솔루션을 구현하여 역동적인 데이터 시각화의 힘을 경험해 보세요!
 
 ## FAQ 섹션
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
+
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.

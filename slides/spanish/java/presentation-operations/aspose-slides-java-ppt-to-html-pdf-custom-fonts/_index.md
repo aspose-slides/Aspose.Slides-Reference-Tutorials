@@ -125,16 +125,21 @@ Siguiendo esta guía, ha aprendido a convertir presentaciones de PowerPoint a fo
 Intente implementar estas conversiones en sus proyectos o explore funciones más avanzadas dentro de la biblioteca Aspose.Slides.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para administrar y convertir presentaciones de PowerPoint mediante programación utilizando Java.
-2. **¿Puedo cambiar las fuentes dinámicamente durante la conversión?**
-   - Sí, configurando diferentes fuentes regulares predeterminadas como se muestra en el tutorial.
-3. **¿Aspose.Slides es compatible con todas las versiones de Java?**
-   - Admite varias versiones de JDK, pero la versión 25.4 requiere al menos JDK 16.
-4. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
-5. **¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-   - Considere optimizar su entorno Java y utilizar las funciones de administración de memoria de Aspose.Slides.
+
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para administrar y convertir presentaciones de PowerPoint mediante programación utilizando Java.
+
+**¿Puedo cambiar las fuentes dinámicamente durante la conversión?**  
+Sí, configurando diferentes fuentes regulares predeterminadas como se muestra en el tutorial.
+
+**¿Aspose.Slides es compatible con todas las versiones de Java?**  
+Admite varias versiones de JDK, pero la versión 25.4 requiere al menos JDK 16.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+
+**¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Considere optimizar su entorno Java y utilizar las funciones de administración de memoria de Aspose.Slides.
 
 ## Recursos
 - **Documentación:** Explora la guía oficial en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).

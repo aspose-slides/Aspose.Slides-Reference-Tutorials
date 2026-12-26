@@ -154,20 +154,20 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy bắt đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven hoặc Gradle?**
-   - Thực hiện theo hướng dẫn thiết lập được cung cấp trong phần "Thiết lập Aspose.Slides cho Java".
+**Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven hoặc Gradle?**  
+Thực hiện theo hướng dẫn thiết lập được cung cấp trong phần "Thiết lập Aspose.Slides cho Java".
 
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
 
-3. **Aspose.Slides for Java hỗ trợ những định dạng tệp nào?**
-   - Bên cạnh PPTX, nó còn hỗ trợ nhiều định dạng khác như PDF, TIFF, v.v.
+**Aspose.Slides for Java hỗ trợ những định dạng tệp nào?**  
+Bên cạnh PPTX, nó còn hỗ trợ nhiều định dạng khác như PDF, TIFF, v.v.
 
-4. **Làm thế nào để đảm bảo sử dụng bộ nhớ hiệu quả khi làm việc với các bài thuyết trình lớn?**
-   - Xử lý `Presentation` xử lý các đối tượng một cách nhanh chóng và xử lý các slide theo từng đợt có thể quản lý được.
+**Làm thế nào để đảm bảo sử dụng bộ nhớ hiệu quả khi làm việc với các bài thuyết trình lớn?**  
+Xử lý `Presentation` xử lý các đối tượng một cách nhanh chóng và xử lý các slide theo từng đợt có thể quản lý được.
 
-5. **Aspose.Slides có phù hợp cho ứng dụng web không?**
-   - Hoàn toàn có thể! Nó được thiết kế để tích hợp liền mạch vào nhiều nền tảng khác nhau, bao gồm cả môi trường web.
+**Aspose.Slides có phù hợp cho ứng dụng web không?**  
+Hoàn toàn có thể! Nó được thiết kế để tích hợp liền mạch vào nhiều nền tảng khác nhau, bao gồm cả môi trường web.
 
 ## Tài nguyên
 

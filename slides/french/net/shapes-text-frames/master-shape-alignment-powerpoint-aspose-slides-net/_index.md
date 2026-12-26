@@ -163,20 +163,21 @@ En maîtrisant l'alignement des formes avec Aspose.Slides pour .NET, vous pouvez
 Prêt à améliorer vos compétences en présentation ? Mettez en œuvre ces solutions dès aujourd'hui dans vos projets !
 
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Installez-le via NuGet en utilisant `Install-Package Aspose.Slides`.
 
-2. **Puis-je aligner des formes au sein d'un groupe de formes de manière sélective ?**
-   - Oui, utilisez le `AlignShapes` méthode avec des index spécifiques.
+**Comment installer Aspose.Slides pour .NET ?**  
+Installez-le via NuGet en utilisant `Install-Package Aspose.Slides`.
 
-3. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**
-   - Assurez la compatibilité correcte des versions et gérez la suppression des objets pour éviter les fuites de mémoire.
+**Puis-je aligner des formes au sein d'un groupe de formes de manière sélective ?**  
+Oui, utilisez le `AlignShapes` méthode avec des index spécifiques.
 
-4. **Comment obtenir une licence temporaire pour accéder à toutes les fonctionnalités ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Slides ?**  
+Assurez la compatibilité correcte des versions et gérez la suppression des objets pour éviter les fuites de mémoire.
 
-5. **Où puis-je trouver plus de ressources ou de documentation ?**
-   - Vérifier [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Comment obtenir une licence temporaire pour accéder à toutes les fonctionnalités ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose.
+
+**Où puis-je trouver plus de ressources ou de documentation ?**  
+Vérifier [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés et des références sur [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net)

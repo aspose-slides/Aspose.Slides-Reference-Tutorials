@@ -146,20 +146,20 @@ public class ExportToHTMLWithResponsiveLayout {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Java？**
-   - 一個強大的庫，可讓您在 Java 應用程式內操作和轉換 PowerPoint 文件。
+**什麼是 Aspose.Slides for Java？**  
+一個強大的庫，可讓您在 Java 應用程式內操作和轉換 PowerPoint 文件。
 
-2. **如何使匯出的 HTML 具有響應性？**
-   - 透過設定 `setSvgResponsiveLayout(true)` 在你的 `HtmlOptions` 對象，確保 SVG 元素適應各種設備。
+**如何使匯出的 HTML 具有響應性？**  
+透過設定 `setSvgResponsiveLayout(true)` 在你的 `HtmlOptions` 對象，確保 SVG 元素適應各種設備。
 
-3. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用，或申請臨時許可證來存取全部功能。
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用，或申請臨時許可證來存取全部功能。
 
-4. **使用 Aspose.Slides 時，管理 Java 資源的最佳方法是什麼？**
-   - 始終丟棄 `Presentation` 物件使用完畢後釋放系統資源。
+**使用 Aspose.Slides 時，管理 Java 資源的最佳方法是什麼？**  
+始終丟棄 `Presentation` 物件使用完畢後釋放系統資源。
 
-5. **如何有效率地處理大型簡報？**
-   - 優化媒體文件，考慮分成多個 HTML 匯出，並利用高效的記憶體管理實踐。
+**如何有效率地處理大型簡報？**  
+優化媒體文件，考慮分成多個 HTML 匯出，並利用高效的記憶體管理實踐。
 
 ## 資源
 

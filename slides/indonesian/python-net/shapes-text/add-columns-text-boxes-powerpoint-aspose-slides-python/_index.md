@@ -140,16 +140,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur la
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram dalam Python.
-2. **Bisakah saya menggunakan kolom di beberapa slide secara bersamaan?**
-   - Setiap kotak teks dapat dikonfigurasikan secara independen per slide.
-3. **Bagaimana cara menangani teks besar dengan ruang terbatas?**
-   - Sesuaikan jumlah kolom dan spasi untuk mengoptimalkan aliran teks dalam wadah.
-4. **Apa masalah umum saat menggunakan Aspose.Slides?**
-   - Kesalahan instalasi, kesalahan konfigurasi jalur, atau ketidakcocokan versi dapat terjadi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**
-   - Memeriksa [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/python-net/) dan forum dukungan.
+**Apa itu Aspose.Slides?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram dalam Python.
+
+**Bisakah saya menggunakan kolom di beberapa slide secara bersamaan?**  
+Setiap kotak teks dapat dikonfigurasikan secara independen per slide.
+
+**Bagaimana cara menangani teks besar dengan ruang terbatas?**  
+Sesuaikan jumlah kolom dan spasi untuk mengoptimalkan aliran teks dalam wadah.
+
+**Apa masalah umum saat menggunakan Aspose.Slides?**  
+Kesalahan instalasi, kesalahan konfigurasi jalur, atau ketidakcocokan versi dapat terjadi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
+Memeriksa [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/python-net/) dan forum dukungan.
 
 ## Sumber daya
 

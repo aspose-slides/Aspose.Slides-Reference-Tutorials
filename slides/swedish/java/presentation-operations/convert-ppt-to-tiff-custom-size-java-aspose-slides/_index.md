@@ -118,16 +118,22 @@ I den här handledningen utforskade vi hur man konverterar PowerPoint-presentati
 - Utforska ytterligare integrationsmöjligheter inom större system eller applikationer.
 Redo att ta dina färdigheter i presentationskonvertering till nästa nivå? Kasta dig in och börja implementera dessa tekniker idag!
 ## FAQ-sektion
-1. **Vad används Aspose.Slides för Java till?**
-   - Det är ett kraftfullt bibliotek för att hantera presentationer, inklusive att skapa, redigera, konvertera och mer.
-2. **Hur får jag en gratis provversion av Aspose.Slides?**
-   - Besök [Asposes webbplats](https://releases.aspose.com/slides/java/) för att ladda ner ett gratis testpaket.
-3. **Kan jag anpassa TIFF-utdatadimensioner med Aspose.Slides?**
-   - Ja, du kan ange anpassade bildstorlekar med `TiffOptions`.
-4. **Vilka är vanliga problem när man konverterar PPT till TIFF i Java?**
-   - Problem handlar ofta om felaktiga sökvägskonfigurationer eller att resurser inte hanteras korrekt.
-5. **Hur optimerar jag prestandan vid konvertering av stora presentationer?**
-   - Använd lämpliga DPI-inställningar och säkerställ effektiv resurshantering genom att kassera föremål på rätt sätt.
+
+**Vad används Aspose.Slides för Java till?**  
+Det är ett kraftfullt bibliotek för att hantera presentationer, inklusive att skapa, redigera, konvertera och mer.
+
+**Hur får jag en gratis provversion av Aspose.Slides?**  
+Besök [Asposes webbplats](https://releases.aspose.com/slides/java/) för att ladda ner ett gratis testpaket.
+
+**Kan jag anpassa TIFF-utdatadimensioner med Aspose.Slides?**  
+Ja, du kan ange anpassade bildstorlekar med `TiffOptions`.
+
+**Vilka är vanliga problem när man konverterar PPT till TIFF i Java?**  
+Problem handlar ofta om felaktiga sökvägskonfigurationer eller att resurser inte hanteras korrekt.
+
+**Hur optimerar jag prestandan vid konvertering av stora presentationer?**  
+Använd lämpliga DPI-inställningar och säkerställ effektiv resurshantering genom att kassera föremål på rätt sätt.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)

@@ -151,16 +151,20 @@ Teraz wiesz, jak konwertować notatki ze slajdów programu PowerPoint do plików
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami programu PowerPoint?**
-   - Użyj przetwarzania wsadowego i zoptymalizuj wykorzystanie pamięci zgodnie z opisem w sekcji poświęconej wydajności.
-2. **Czy Aspose.Slides umożliwia konwersję slajdów bez notatek do formatu PDF?**
-   - Tak, możesz zapisywać prezentacje bez określania układu notatek, jeśli nie są one potrzebne.
-3. **Jaka jest różnica między `BottomFull` i inne pozycje nutowe?**
-   - `BottomFull` umieszcza całą sekcję notatek pod każdym slajdem w pliku PDF.
-4. **Czy korzystanie z Aspose.Slides jest bezpłatne?**
-   - Dostępna jest wersja próbna, jednak do dłuższego korzystania potrzebna jest licencja.
-5. **Jak rozwiązywać typowe problemy z Aspose.Slides?**
-   - Odnieś się do [Fora Aspose](https://forum.aspose.com/c/slides/11) i dokumentację pomocniczą.
+**Jak radzić sobie z dużymi plikami programu PowerPoint?**  
+Użyj przetwarzania wsadowego i zoptymalizuj wykorzystanie pamięci zgodnie z opisem w sekcji poświęconej wydajności.
+
+**Czy Aspose.Slides umożliwia konwersję slajdów bez notatek do formatu PDF?**  
+Tak, możesz zapisywać prezentacje bez określania układu notatek, jeśli nie są one potrzebne.
+
+**Jaka jest różnica między `BottomFull` i inne pozycje nutowe?**  
+`BottomFull` umieszcza całą sekcję notatek pod każdym slajdem w pliku PDF.
+
+**Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+Dostępna jest wersja próbna, jednak do dłuższego korzystania potrzebna jest licencja.
+
+**Jak rozwiązywać typowe problemy z Aspose.Slides?**  
+Odnieś się do [Fora Aspose](https://forum.aspose.com/c/slides/11) i dokumentację pomocniczą.
 
 ## Zasoby
 

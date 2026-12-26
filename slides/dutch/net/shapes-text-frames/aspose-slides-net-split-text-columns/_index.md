@@ -112,16 +112,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u tekst in PowerPoint-dia's 
 
 ## FAQ-sectie
 
-1. **Hoe kan ik tekst in meer dan twee kolommen splitsen?**
-   - Pas de parameters binnenin aan `SplitTextByColumns()` om het aantal gewenste kolommen op te geven.
-2. **Wat gebeurt er als mijn vorm geen AutoVorm is?**
-   - Zorg ervoor dat u toegang hebt tot een vorm die tekstkaders ondersteunt, zoals `AutoShape`.
-3. **Kan ik deze functie gebruiken in presentaties van anderen?**
-   - Ja, zolang u het recht heeft om ze te wijzigen en op te slaan.
-4. **Wat zijn veelvoorkomende fouten bij het gebruik van Aspose.Slides voor .NET?**
-   - Problemen zijn vaak te wijten aan ontbrekende afhankelijkheden of onjuiste bestandspaden. Zorg ervoor dat uw omgeving correct is ingesteld.
-5. **Is Aspose.Slides gratis te gebruiken in commerciële projecten?**
-   - Er is een gratis proefperiode beschikbaar, maar voor commercieel gebruik is een licentie nodig.
+**Hoe kan ik tekst in meer dan twee kolommen splitsen?**  
+Pas de parameters binnenin aan `SplitTextByColumns()` om het aantal gewenste kolommen op te geven.
+
+**Wat gebeurt er als mijn vorm geen AutoVorm is?**  
+Zorg ervoor dat u toegang hebt tot een vorm die tekstkaders ondersteunt, zoals `AutoShape`.
+
+**Kan ik deze functie gebruiken in presentaties van anderen?**  
+Ja, zolang u het recht heeft om ze te wijzigen en op te slaan.
+
+**Wat zijn veelvoorkomende fouten bij het gebruik van Aspose.Slides voor .NET?**  
+Problemen zijn vaak te wijten aan ontbrekende afhankelijkheden of onjuiste bestandspaden. Zorg ervoor dat uw omgeving correct is ingesteld.
+
+**Is Aspose.Slides gratis te gebruiken in commerciële projecten?**  
+Er is een gratis proefperiode beschikbaar, maar voor commercieel gebruik is een licentie nodig.
 
 ## Bronnen
 

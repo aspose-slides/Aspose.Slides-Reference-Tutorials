@@ -148,20 +148,20 @@ Envisagez d’explorer d’autres fonctionnalités de la bibliothèque Aspose.Sl
 
 ## Section FAQ
 
-1. **Que sont les diapositives principales ?**
-   - Les diapositives principales servent de modèles qui définissent la conception et la mise en page utilisées dans une présentation PowerPoint.
+**Que sont les diapositives principales ?**  
+Les diapositives principales servent de modèles qui définissent la conception et la mise en page utilisées dans une présentation PowerPoint.
 
-2. **Comment appliquer une licence pour Aspose.Slides ?**
-   - Suivez les étapes décrites dans la section « Configuration d'Aspose.Slides pour .NET » pour appliquer votre fichier de licence acheté ou d'essai.
+**Comment appliquer une licence pour Aspose.Slides ?**  
+Suivez les étapes décrites dans la section « Configuration d'Aspose.Slides pour .NET » pour appliquer votre fichier de licence acheté ou d'essai.
 
-3. **Cette optimisation peut-elle améliorer les temps de chargement ?**
-   - Oui, la suppression du contenu inutilisé réduit la taille du fichier et peut entraîner des temps de chargement plus rapides pendant les présentations.
+**Cette optimisation peut-elle améliorer les temps de chargement ?**  
+Oui, la suppression du contenu inutilisé réduit la taille du fichier et peut entraîner des temps de chargement plus rapides pendant les présentations.
 
-4. **Est-il sûr de supprimer automatiquement les diapositives principales ?**
-   - Aspose.Slides garantit que seules les diapositives principales réellement inutilisées sont supprimées, préservant ainsi l'intégrité de votre présentation.
+**Est-il sûr de supprimer automatiquement les diapositives principales ?**  
+Aspose.Slides garantit que seules les diapositives principales réellement inutilisées sont supprimées, préservant ainsi l'intégrité de votre présentation.
 
-5. **Comment gérer de grandes présentations avec de nombreuses diapositives ?**
-   - Envisagez de diviser les grandes présentations en segments plus petits ou de les optimiser progressivement pour gérer efficacement l’utilisation des ressources.
+**Comment gérer de grandes présentations avec de nombreuses diapositives ?**  
+Envisagez de diviser les grandes présentations en segments plus petits ou de les optimiser progressivement pour gérer efficacement l’utilisation des ressources.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

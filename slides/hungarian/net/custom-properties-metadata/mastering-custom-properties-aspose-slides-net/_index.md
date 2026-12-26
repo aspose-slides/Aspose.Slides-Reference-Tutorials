@@ -145,20 +145,20 @@ Fontolja meg az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy integ
 
 ## GYIK szekció
 
-1. **Mik azok az egyéni dokumentumtulajdonságok?**
-   Az egyéni tulajdonságok lehetővé teszik további adatok tárolását egy bemutatófájlban.
-   
-2. **Hogyan tudom listázni az összes egyéni tulajdonságot a prezentációmban?**
-   Használat `IDocumentProperties` és végigmehet a gyűjteményén olyan metódusokkal, mint `GetCustomPropertyName`.
+**Mik azok az egyéni dokumentumtulajdonságok?**  
+Az egyéni tulajdonságok lehetővé teszik további adatok tárolását egy bemutatófájlban.
 
-3. **Használhatom az Aspose.Slides for .NET-et több platformon?**
-   Igen, támogatja a Windows, Linux és macOS rendszereket.
+**Hogyan tudom listázni az összes egyéni tulajdonságot a prezentációmban?**  
+Használat `IDocumentProperties` és végigmehet a gyűjteményén olyan metódusokkal, mint `GetCustomPropertyName`.
 
-4. **Van-e teljesítménybeli költsége a sok egyéni tulajdonság használatának?**
-   Bár kezelhető, a túlzott használat befolyásolhatja a teljesítményt; ügyeljen arra, hogy a szövegek relevánsak és tömörek legyenek.
+**Használhatom az Aspose.Slides for .NET-et több platformon?**  
+Igen, támogatja a Windows, Linux és macOS rendszereket.
 
-5. **Milyen típusú adatokat tárolhatok egyéni dokumentumtulajdonságokban?**
-   Különböző típusokat tárolhat, beleértve az egész számokat, karakterláncokat, dátumokat és logikai értékeket.
+**Van-e teljesítménybeli költsége a sok egyéni tulajdonság használatának?**  
+Bár kezelhető, a túlzott használat befolyásolhatja a teljesítményt; ügyeljen arra, hogy a szövegek relevánsak és tömörek legyenek.
+
+**Milyen típusú adatokat tárolhatok egyéni dokumentumtulajdonságokban?**  
+Különböző típusokat tárolhat, beleértve az egész számokat, karakterláncokat, dátumokat és logikai értékeket.
 
 ## Erőforrás
 

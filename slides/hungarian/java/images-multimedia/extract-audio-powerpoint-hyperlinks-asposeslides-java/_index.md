@@ -139,16 +139,20 @@ Nyugodtan kísérletezzen ezzel a megoldással, és alakítsa az igényeihez!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-ban?**
-   - Egy könyvtár PowerPoint prezentációk kezeléséhez Java alkalmazásokban.
-2. **Ki tudok vonni hangot egy dián lévő hiperhivatkozásból?**
-   - Csak a beágyazott hangot tartalmazó hiperhivatkozások dolgozhatók fel.
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Használjon pufferelt adatfolyamokat, és biztosítsa a megfelelő erőforrás-kezelést.
-4. **Mit tegyek, ha a kicsomagolt fájl sérült?**
-   - Ellenőrizze a bemeneti megjelenítés integritását, és gondoskodjon arról, hogy az összes erőforrás megfelelően legyen kezelve a kinyerés során.
-5. **Ez a módszer videófájlokra is használható?**
-   - Az Aspose.Slides különféle multimédiás elemeket támogat, de a különböző típusokhoz, például a videókhoz, speciális metódusokra van szükség.
+**Mi az Aspose.Slides Java-ban?**  
+Egy könyvtár PowerPoint prezentációk kezeléséhez Java alkalmazásokban.
+
+**Ki tudok vonni hangot egy dián lévő hiperhivatkozásból?**  
+Csak a beágyazott hangot tartalmazó hiperhivatkozások dolgozhatók fel.
+
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Használjon pufferelt adatfolyamokat, és biztosítsa a megfelelő erőforrás-kezelést.
+
+**Mit tegyek, ha a kicsomagolt fájl sérült?**  
+Ellenőrizze a bemeneti megjelenítés integritását, és gondoskodjon arról, hogy az összes erőforrás megfelelően legyen kezelve a kinyerés során.
+
+**Ez a módszer videófájlokra is használható?**  
+Az Aspose.Slides különféle multimédiás elemeket támogat, de a különböző típusokhoz, például a videókhoz, speciális metódusokra van szükség.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

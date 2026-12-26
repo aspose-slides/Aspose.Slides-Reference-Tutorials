@@ -145,20 +145,20 @@ Genom att följa den här guiden har du lärt dig att skapa och anpassa SmartArt
 
 ## FAQ-sektion
 
-1. **Vilken är den bästa layouten för ett processflödesschema?**
-   - De `BasicProcess` Layouten är idealisk för enkla processer.
+**Vilken är den bästa layouten för ett processflödesschema?**  
+De `BasicProcess` Layouten är idealisk för enkla processer.
 
-2. **Hur kan jag ändra riktningen på en SmartArt programmatiskt?**
-   - Använd `setReversed(true)` metod för att ändra orienteringen.
+**Hur kan jag ändra riktningen på en SmartArt programmatiskt?**  
+Använd `setReversed(true)` metod för att ändra orienteringen.
 
-3. **Kan jag använda Aspose.Slides utan att köpa en licens omedelbart?**
-   - Ja, börja med en gratis provperiod eller skaffa en tillfällig licens för teständamål.
+**Kan jag använda Aspose.Slides utan att köpa en licens omedelbart?**  
+Ja, börja med en gratis provperiod eller skaffa en tillfällig licens för teständamål.
 
-4. **Var kan jag hitta fler exempel på SmartArt-manipulation?**
-   - Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för detaljerade guider och exempel.
+**Var kan jag hitta fler exempel på SmartArt-manipulation?**  
+Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för detaljerade guider och exempel.
 
-5. **Vilka är systemkraven för att köra Aspose.Slides på Java?**
-   - Se till att JDK 16 eller senare är installerat och att din miljö stöder Maven/Gradle.
+**Vilka är systemkraven för att köra Aspose.Slides på Java?**  
+Se till att JDK 16 eller senare är installerat och att din miljö stöder Maven/Gradle.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

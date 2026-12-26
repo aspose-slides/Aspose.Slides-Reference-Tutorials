@@ -192,14 +192,14 @@ Pronto para levar suas habilidades de apresentação para o próximo nível? Imp
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   - É uma biblioteca poderosa que permite aos desenvolvedores manipular programaticamente apresentações do PowerPoint em aplicativos .NET.
-   
-2. **Como instalo o Aspose.Slides para .NET?**
-   - Use gerenciadores de pacotes como o .NET CLI ou o NuGet Package Manager para adicioná-lo como uma dependência.
+**O que é Aspose.Slides para .NET?**  
+É uma biblioteca poderosa que permite aos desenvolvedores manipular programaticamente apresentações do PowerPoint em aplicativos .NET.
 
-3. **Posso lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-   - Sim, gerenciando recursos e usando práticas de eficiência de memória, como processamento em lote.
+**Como instalo o Aspose.Slides para .NET?**  
+Use gerenciadores de pacotes como o .NET CLI ou o NuGet Package Manager para adicioná-lo como uma dependência.
 
-4. **Quais são alguns problemas comuns ao trabalhar com imagens no PowerPoint usando o Aspose.Slides?**
-   - Problemas comuns incluem lidar com coleções de imagens nulas, otimizar o uso de recursos e garantir compatibilidade entre diferentes versões do .NET.
+**Posso lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Sim, gerenciando recursos e usando práticas de eficiência de memória, como processamento em lote.
+
+**Quais são alguns problemas comuns ao trabalhar com imagens no PowerPoint usando o Aspose.Slides?**  
+Problemas comuns incluem lidar com coleções de imagens nulas, otimizar o uso de recursos e garantir compatibilidade entre diferentes versões do .NET.

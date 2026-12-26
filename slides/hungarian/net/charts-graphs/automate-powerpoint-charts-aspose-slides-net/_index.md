@@ -140,16 +140,21 @@ Most már rendelkezik a PowerPoint diagramok manipulációjának automatizálás
 További felfedezéshez érdemes lehet további funkciókat integrálni, például új diagramokat hozzáadni vagy más diaelemeket manipulálni. Nézze meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) hogy bővítsd a képességeidet.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Egy nagy teljesítményű .NET könyvtár PowerPoint-bemutatók programozott kezeléséhez, amely támogatja a betöltési, szerkesztési és mentési funkciókat.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, letölthet egy próbaverziót, hogy kipróbálhassa a képességeit vásárlás előtt.
-3. **Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-   - A teljesítmény optimalizálása érdekében a prezentációdnak csak a legszükségesebb részeinek elérésére és kezelésére koncentrálj.
-4. **Lehetséges új diagramokat hozzáadni az Aspose.Slides segítségével?**
-   - Természetesen programozottan is létrehozhatsz és beszúrhatsz új diagramokat a diákba.
-5. **Milyen gyakori problémák merülhetnek fel a diagramadatok szerkesztésekor?**
-   - Győződjön meg róla, hogy a megfelelő diaindexekre és alakzattípusokra hivatkozik; a nem megfelelő indexelés gyakran hibákhoz vezet.
+
+**Mi az Aspose.Slides?**  
+Egy nagy teljesítményű .NET könyvtár PowerPoint-bemutatók programozott kezeléséhez, amely támogatja a betöltési, szerkesztési és mentési funkciókat.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, letölthet egy próbaverziót, hogy kipróbálhassa a képességeit vásárlás előtt.
+
+**Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+A teljesítmény optimalizálása érdekében a prezentációdnak csak a legszükségesebb részeinek elérésére és kezelésére koncentrálj.
+
+**Lehetséges új diagramokat hozzáadni az Aspose.Slides segítségével?**  
+Természetesen programozottan is létrehozhatsz és beszúrhatsz új diagramokat a diákba.
+
+**Milyen gyakori problémák merülhetnek fel a diagramadatok szerkesztésekor?**  
+Győződjön meg róla, hogy a megfelelő diaindexekre és alakzattípusokra hivatkozik; a nem megfelelő indexelés gyakran hibákhoz vezet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

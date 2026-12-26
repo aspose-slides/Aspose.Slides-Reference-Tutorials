@@ -131,16 +131,21 @@ Bu kılavuzu takip ederek, aşağıdakileri kullanarak taslak şekillerin nasıl
 Daha sonra slaytlarınızı daha ilgi çekici hale getirmek için animasyonlar veya etkileşimli öğeler gibi diğer işlevleri keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Sunumlarda taslak şekillerin kullanılmasının temel amacı nedir?**
-   - Dikkat çeken, özgün ve yaratıcı bir görsel öğe eklemek.
-2. **Şekil türünü dikdörtgenden başka bir forma nasıl değiştirebilirim?**
-   - Kullanmak `ShapeType` farklı şekilleri belirtmek için numaralandırma `ELLIPSE`, `STAR`, vesaire.
-3. **Metin kutularına da çizim efektleri uygulayabilir miyim?**
-   - Evet, benzer yöntemleri slaytlarınızdaki herhangi bir şekil veya nesneye uygulayabilirsiniz.
-4. **Karalama efektinin yoğunluğunu ayarlamak mümkün mü?**
-   - Yoğunluk üzerinde doğrudan bir kontrol sağlanmasa da, çizgi kalınlığı ve renkle denemeler yapılarak istenilen sonuçlar elde edilebilir.
-5. **Aspose.Slides için içe aktarma hatalarını nasıl çözerim?**
-   - Kütüphaneyi pip aracılığıyla doğru bir şekilde kurduğunuzdan ve kodunuzda yazım hatası olmadığından emin olun.
+
+**Sunumlarda taslak şekillerin kullanılmasının temel amacı nedir?**  
+Dikkat çeken, özgün ve yaratıcı bir görsel öğe eklemek.
+
+**Şekil türünü dikdörtgenden başka bir forma nasıl değiştirebilirim?**  
+Kullanmak `ShapeType` farklı şekilleri belirtmek için numaralandırma `ELLIPSE`, `STAR`, vesaire.
+
+**Metin kutularına da çizim efektleri uygulayabilir miyim?**  
+Evet, benzer yöntemleri slaytlarınızdaki herhangi bir şekil veya nesneye uygulayabilirsiniz.
+
+**Karalama efektinin yoğunluğunu ayarlamak mümkün mü?**  
+Yoğunluk üzerinde doğrudan bir kontrol sağlanmasa da, çizgi kalınlığı ve renkle denemeler yapılarak istenilen sonuçlar elde edilebilir.
+
+**Aspose.Slides için içe aktarma hatalarını nasıl çözerim?**  
+Kütüphaneyi pip aracılığıyla doğru bir şekilde kurduğunuzdan ve kodunuzda yazım hatası olmadığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

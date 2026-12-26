@@ -140,16 +140,20 @@ Para explorar más, considere experimentar con otras funciones ofrecidas por Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides?**
-   - Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación en Python.
-2. **¿Puedo utilizar columnas en varias diapositivas simultáneamente?**
-   - Cada cuadro de texto se puede configurar independientemente por diapositiva.
-3. **¿Cómo manejo textos grandes con espacio limitado?**
-   - Ajuste el número de columnas y el espaciado para optimizar el flujo de texto dentro del contenedor.
-4. **¿Cuáles son los problemas comunes al utilizar Aspose.Slides?**
-   - Pueden ocurrir errores de instalación, configuraciones incorrectas de ruta o incompatibilidades de versiones.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Python?**
-   - Verificar [Documentación oficial de Aspose](https://reference.aspose.com/slides/python-net/) y foros de soporte.
+**¿Qué es Aspose.Slides?**  
+Una potente biblioteca para gestionar presentaciones de PowerPoint mediante programación en Python.
+
+**¿Puedo utilizar columnas en varias diapositivas simultáneamente?**  
+Cada cuadro de texto se puede configurar independientemente por diapositiva.
+
+**¿Cómo manejo textos grandes con espacio limitado?**  
+Ajuste el número de columnas y el espaciado para optimizar el flujo de texto dentro del contenedor.
+
+**¿Cuáles son los problemas comunes al utilizar Aspose.Slides?**  
+Pueden ocurrir errores de instalación, configuraciones incorrectas de ruta o incompatibilidades de versiones.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Slides para Python?**  
+Verificar [Documentación oficial de Aspose](https://reference.aspose.com/slides/python-net/) y foros de soporte.
 
 ## Recursos
 

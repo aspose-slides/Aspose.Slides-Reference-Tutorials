@@ -200,20 +200,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Slides lainnya atau
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides Python?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides Python?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara menginstal Aspose.Slides di sistem saya?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya dengan mudah ke lingkungan Python Anda.
+**Bagaimana cara menginstal Aspose.Slides di sistem saya?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya dengan mudah ke lingkungan Python Anda.
 
-3. **Dapatkah saya menggunakan ini dengan versi file PowerPoint apa pun?**
-   - Ya, Aspose.Slides mendukung berbagai format PowerPoint.
+**Dapatkah saya menggunakan ini dengan versi file PowerPoint apa pun?**  
+Ya, Aspose.Slides mendukung berbagai format PowerPoint.
 
-4. **Apa manfaat mengotomatiskan penyelarasan teks dalam presentasi?**
-   - Menghemat waktu dan memastikan konsistensi di seluruh slide.
+**Apa manfaat mengotomatiskan penyelarasan teks dalam presentasi?**  
+Menghemat waktu dan memastikan konsistensi di seluruh slide.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
-   - Lihat dokumentasi resmi dan forum dukungan mereka untuk panduan terperinci.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**  
+Lihat dokumentasi resmi dan forum dukungan mereka untuk panduan terperinci.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Python Aspose Slides](https://reference.aspose.com/slides/python-net/)

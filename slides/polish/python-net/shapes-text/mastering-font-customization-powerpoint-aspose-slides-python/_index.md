@@ -152,16 +152,21 @@ Aby lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z jego obsz
 Spróbuj wdrożyć to, czego się nauczyłeś, dostosowując prezentację do rzeczywistego projektu. Podziel się swoimi doświadczeniami na forach społecznościowych lub w mediach społecznościowych, aby pomóc innym w ich podróży!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Zainstaluj za pomocą pip używając `pip install aspose.slides`.
-2. **Czy mogę ustawić różne właściwości czcionki dla różnych fragmentów tekstu?**
-   - Tak, możesz indywidualnie dostosować każdą część ramki tekstowej.
-3. **Co zrobić, jeśli wybrana przeze mnie czcionka jest niedostępna?**
-   - Użyj czcionek zgodnych z systemem lub upewnij się, że plik czcionki jest zainstalowany na Twoim komputerze.
-4. **Jak zapisać prezentacje w formatach innych niż PPTX?**
-   - Aspose.Slides obsługuje różne formaty; określ format za pomocą `SaveFormat`.
-5. **Czy istnieje limit liczby kształtów, które mogę dodać do slajdu?**
-   - Mimo że nie ustalono żadnego konkretnego limitu, wydajność może się pogorszyć w przypadku stosowania zbyt dużej liczby kształtów.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Zainstaluj za pomocą pip używając `pip install aspose.slides`.
+
+**Czy mogę ustawić różne właściwości czcionki dla różnych fragmentów tekstu?**  
+Tak, możesz indywidualnie dostosować każdą część ramki tekstowej.
+
+**Co zrobić, jeśli wybrana przeze mnie czcionka jest niedostępna?**  
+Użyj czcionek zgodnych z systemem lub upewnij się, że plik czcionki jest zainstalowany na Twoim komputerze.
+
+**Jak zapisać prezentacje w formatach innych niż PPTX?**  
+Aspose.Slides obsługuje różne formaty; określ format za pomocą `SaveFormat`.
+
+**Czy istnieje limit liczby kształtów, które mogę dodać do slajdu?**  
+Mimo że nie ustalono żadnego konkretnego limitu, wydajność może się pogorszyć w przypadku stosowania zbyt dużej liczby kształtów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)

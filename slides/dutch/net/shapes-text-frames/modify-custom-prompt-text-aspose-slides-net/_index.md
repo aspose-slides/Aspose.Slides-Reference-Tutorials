@@ -137,16 +137,21 @@ Ontdek meer functies van Aspose.Slides of integreer het met andere systemen voor
 We raden je aan om nu je eigen PowerPoint-dia's aan te passen! Heb je vragen? Bekijk dan gerust onze bronnen of neem contact op via de supportforums.
 
 ## FAQ-sectie
-1. **Kan ik tekst in alle soorten tijdelijke aanduidingen wijzigen?**
-   - Ja, zolang ze herkend worden door Aspose.Slides en kunnen worden gecast naar `AutoShape`.
-2. **Is het mogelijk om de prompttekst voor meerdere dia's te wijzigen?**
-   - Absoluut! Breid de lus uit om over alle dia's te itereren.
-3. **Hoe ga ik om met aangepaste lay-outs?**
-   - Voor aangepaste lay-outs kan het nodig zijn om tijdelijke aanduidingen handmatig te identificeren.
-4. **Wat moet ik doen als mijn presentatie niet laadt?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u de juiste machtigingen hebt.
-5. **Kan Aspose.Slides werken met cloudopslag?**
-   - Ja, het kan worden geïntegreerd met verschillende cloudservices voor een naadloze werking.
+
+**Kan ik tekst in alle soorten tijdelijke aanduidingen wijzigen?**  
+Ja, zolang ze herkend worden door Aspose.Slides en kunnen worden gecast naar `AutoShape`.
+
+**Is het mogelijk om de prompttekst voor meerdere dia's te wijzigen?**  
+Absoluut! Breid de lus uit om over alle dia's te itereren.
+
+**Hoe ga ik om met aangepaste lay-outs?**  
+Voor aangepaste lay-outs kan het nodig zijn om tijdelijke aanduidingen handmatig te identificeren.
+
+**Wat moet ik doen als mijn presentatie niet laadt?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u de juiste machtigingen hebt.
+
+**Kan Aspose.Slides werken met cloudopslag?**  
+Ja, het kan worden geïntegreerd met verschillende cloudservices voor een naadloze werking.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

@@ -149,16 +149,21 @@ Most már elsajátítottad a morph típusú átmenetek beállítását PowerPoin
 Készen állsz kipróbálni? Alkalmazd ezeket a változtatásokat a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az a Morph átmenet a PowerPointban?**
-   - Egy átmenet, amely zökkenőmentesen animálja az elemeket egyik diáról a másikra adott kritériumok, például szavak vagy alakzatok alapján.
-2. **Hogyan alkalmazhatok átmeneteket több diára?**
-   - Menj végig az egyes diákon, és állítsd be az átmenet típusát egyenként a fent megadott hasonló kódrészletek segítségével.
-3. **Az Aspose.Slides képes más típusú PowerPoint fájlokat kezelni?**
-   - Igen, különféle formátumokat támogat, beleértve a PPTX-et, PDF-et és a képexportálást.
-4. **Van-e költsége az Aspose.Slides .NET-hez való használatának?**
-   - Ingyenes próbaverzió érhető el, de hosszú távú használathoz licenc vásárlása szükséges.
-5. **Hogyan oldhatom meg a hibákat az Aspose.Slides segítségével?**
-   - Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/slides/11) gyakori problémákért és megoldásaikért, vagy tekintse meg a dokumentációt.
+
+**Mi az a Morph átmenet a PowerPointban?**  
+Egy átmenet, amely zökkenőmentesen animálja az elemeket egyik diáról a másikra adott kritériumok, például szavak vagy alakzatok alapján.
+
+**Hogyan alkalmazhatok átmeneteket több diára?**  
+Menj végig az egyes diákon, és állítsd be az átmenet típusát egyenként a fent megadott hasonló kódrészletek segítségével.
+
+**Az Aspose.Slides képes más típusú PowerPoint fájlokat kezelni?**  
+Igen, különféle formátumokat támogat, beleértve a PPTX-et, PDF-et és a képexportálást.
+
+**Van-e költsége az Aspose.Slides .NET-hez való használatának?**  
+Ingyenes próbaverzió érhető el, de hosszú távú használathoz licenc vásárlása szükséges.
+
+**Hogyan oldhatom meg a hibákat az Aspose.Slides segítségével?**  
+Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/slides/11) gyakori problémákért és megoldásaikért, vagy tekintse meg a dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/slides/net/

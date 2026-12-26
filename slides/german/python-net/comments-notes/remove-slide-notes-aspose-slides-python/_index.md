@@ -114,16 +114,20 @@ Erkunden Sie als nächste Schritte weitere Funktionen von Aspose.Slides oder int
 
 ## FAQ-Bereich
 
-1. **Kann ich Notizen aus mehreren Folien gleichzeitig entfernen?**
-   - Ja, alle Folien durchlaufen und anwenden `remove_notes_slide` zu jedem.
-2. **Wie gehe ich effizient mit großen PowerPoint-Dateien um?**
-   - Optimieren Sie die Speichernutzung und teilen Sie Aufgaben in kleinere Teile auf.
-3. **Gibt es eine Möglichkeit, das Entfernen von Notizen über mehrere Präsentationen hinweg zu automatisieren?**
-   - Automatisieren Sie mit Python-Skripten, die Dateiverzeichnisse im Batchmodus verarbeiten.
-4. **Was sind einige Best Practices für die Verwaltung von Aspose.Slides-Lizenzen?**
-   - Erneuern oder aktualisieren Sie Ihre Lizenz regelmäßig, wenn Sie die kostenpflichtige Version verwenden.
-5. **Kann ich Änderungen rückgängig machen, nachdem ich Notizen entfernt habe?**
-   - Speichern Sie die Originalkopien, bevor Sie Änderungen vornehmen, da die Änderungen nach dem Speichern dauerhaft sind.
+**Kann ich Notizen aus mehreren Folien gleichzeitig entfernen?**  
+Ja, alle Folien durchlaufen und anwenden `remove_notes_slide` zu jedem.
+
+**Wie gehe ich effizient mit großen PowerPoint-Dateien um?**  
+Optimieren Sie die Speichernutzung und teilen Sie Aufgaben in kleinere Teile auf.
+
+**Gibt es eine Möglichkeit, das Entfernen von Notizen über mehrere Präsentationen hinweg zu automatisieren?**  
+Automatisieren Sie mit Python-Skripten, die Dateiverzeichnisse im Batchmodus verarbeiten.
+
+**Was sind einige Best Practices für die Verwaltung von Aspose.Slides-Lizenzen?**  
+Erneuern oder aktualisieren Sie Ihre Lizenz regelmäßig, wenn Sie die kostenpflichtige Version verwenden.
+
+**Kann ich Änderungen rückgängig machen, nachdem ich Notizen entfernt habe?**  
+Speichern Sie die Originalkopien, bevor Sie Änderungen vornehmen, da die Änderungen nach dem Speichern dauerhaft sind.
 
 ## Ressourcen
 

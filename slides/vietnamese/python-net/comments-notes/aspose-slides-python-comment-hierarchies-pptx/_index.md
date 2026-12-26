@@ -209,16 +209,20 @@ Bằng cách tích hợp Aspose.Slides for Python vào quy trình làm việc c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng tính năng này với các bài thuyết trình được tạo bằng phần mềm khác không?**
-   - Có, Aspose.Slides hỗ trợ tất cả các định dạng tệp PowerPoint chính.
-2. **Tôi phải xử lý thế nào khi có nhiều bình luận từ cùng một tác giả?**
-   - Sử dụng `add_author` phương pháp quản lý các bình luận của nhiều tác giả khác nhau một cách hiệu quả.
-3. **Nếu bài thuyết trình của tôi quá dài thì sao?**
-   - Hãy cân nhắc việc tối ưu hóa tập lệnh của bạn để có hiệu suất và xử lý bộ nhớ hiệu quả.
-4. **Có cách nào để xuất những bình luận này ra bên ngoài PowerPoint không?**
-   - Aspose.Slides có thể được tích hợp với các hệ thống khác để trích xuất dữ liệu bình luận theo chương trình.
-5. **Làm thế nào để khắc phục những sự cố thường gặp với thư viện này?**
-   - Tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hướng dẫn và mẹo khắc phục sự cố.
+**Tôi có thể sử dụng tính năng này với các bài thuyết trình được tạo bằng phần mềm khác không?**  
+Có, Aspose.Slides hỗ trợ tất cả các định dạng tệp PowerPoint chính.
+
+**Tôi phải xử lý thế nào khi có nhiều bình luận từ cùng một tác giả?**  
+Sử dụng `add_author` phương pháp quản lý các bình luận của nhiều tác giả khác nhau một cách hiệu quả.
+
+**Nếu bài thuyết trình của tôi quá dài thì sao?**  
+Hãy cân nhắc việc tối ưu hóa tập lệnh của bạn để có hiệu suất và xử lý bộ nhớ hiệu quả.
+
+**Có cách nào để xuất những bình luận này ra bên ngoài PowerPoint không?**  
+Aspose.Slides có thể được tích hợp với các hệ thống khác để trích xuất dữ liệu bình luận theo chương trình.
+
+**Làm thế nào để khắc phục những sự cố thường gặp với thư viện này?**  
+Tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hướng dẫn và mẹo khắc phục sự cố.
 
 ## Tài nguyên
 

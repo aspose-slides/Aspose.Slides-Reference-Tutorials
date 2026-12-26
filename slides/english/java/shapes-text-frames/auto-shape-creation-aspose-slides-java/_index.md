@@ -167,20 +167,20 @@ You've now learned how to create and format AutoShapes in Java using Aspose.Slid
 
 ## FAQ Section
 
-1. **Can I use Aspose.Slides for free?**
-   - Yes, you can start with a free trial or request a temporary license to evaluate the full features.
+**Can I use Aspose.Slides for free?**  
+Yes, you can start with a free trial or request a temporary license to evaluate the full features.
 
-2. **How do I format text within an AutoShape?**
-   - Use `IPortion` objects and configure properties like `FillFormat`, `Color`, etc.
+**How do I format text within an AutoShape?**  
+Use `IPortion` objects and configure properties like `FillFormat`, `Color`, etc.
 
-3. **Is it possible to access all slides in a presentation?**
-   - Absolutely, use the `getSlides()` method to iterate through each slide.
+**Is it possible to access all slides in a presentation?**  
+Absolutely, use the `getSlides()` method to iterate through each slide.
 
-4. **What are the supported text autofit types?**
-   - Options include `Shape`, `Text` (adjusts font size), and `None`.
+**What are the supported text autofit types?**  
+Options include `Shape`, `Text` (adjusts font size), and `None`.
 
-5. **How can I integrate Aspose.Slides with other applications?**
-   - Use Aspose's Java API compatibility to connect with databases, web services, or file systems.
+**How can I integrate Aspose.Slides with other applications?**  
+Use Aspose's Java API compatibility to connect with databases, web services, or file systems.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

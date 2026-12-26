@@ -181,9 +181,11 @@ Bu kılavuzu izleyerek, Aspose.Slides .NET kullanarak PowerPoint sunumlarından 
 PowerPoint sunumlarından medya çıkarmaya başlamaya hazır mısınız? Çözümü bugün uygulamaya çalışın ve iş akışınızı nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Medya çıkarmada Aspose.Slides .NET kullanmanın faydaları nelerdir?**
-   - Verimli bellek kullanımı.
-   - Büyük sunum dosyalarının kusursuz işlenmesi.
-   - Kapsamlı dokümantasyona sahip sağlam API.
-2. **Sunumlardan başka medya türlerini de çıkarabilir miyim?**
-   - Şu anda bu eğitim videolara ve seslere odaklanıyor. Ancak, Aspose.Slides çeşitli medya türlerini çıkarmayı destekler.
+
+**Medya çıkarmada Aspose.Slides .NET kullanmanın faydaları nelerdir?**  
+Verimli bellek kullanımı.
+- Büyük sunum dosyalarının kusursuz işlenmesi.
+- Kapsamlı dokümantasyona sahip sağlam API.
+
+**Sunumlardan başka medya türlerini de çıkarabilir miyim?**  
+Şu anda bu eğitim videolara ve seslere odaklanıyor. Ancak, Aspose.Slides çeşitli medya türlerini çıkarmayı destekler.

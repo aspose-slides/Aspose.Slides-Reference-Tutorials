@@ -179,16 +179,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengek
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola presentasi PowerPoint secara terprogram.
-2. **Bisakah saya mengekstrak data bagan dari beberapa slide sekaligus?**
-   - Ya, ulangi melalui `presentation.getSlides()` koleksi untuk mengakses bagan pada slide yang berbeda.
-3. **Bagaimana cara menangani berkas PowerPoint besar dengan Aspose.Slides Java?**
-   - Pastikan alokasi memori yang memadai dan pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil jika diperlukan.
-4. **Apa saja batasan penggunaan uji coba gratis Aspose.Slides?**
-   - Uji coba gratis mungkin memberlakukan pembatasan pada ukuran file atau jumlah slide yang diproses.
-5. **Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Slides Java?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dan saran komunitas.
+
+**Untuk apa Aspose.Slides Java digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola presentasi PowerPoint secara terprogram.
+
+**Bisakah saya mengekstrak data bagan dari beberapa slide sekaligus?**  
+Ya, ulangi melalui `presentation.getSlides()` koleksi untuk mengakses bagan pada slide yang berbeda.
+
+**Bagaimana cara menangani berkas PowerPoint besar dengan Aspose.Slides Java?**  
+Pastikan alokasi memori yang memadai dan pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil jika diperlukan.
+
+**Apa saja batasan penggunaan uji coba gratis Aspose.Slides?**  
+Uji coba gratis mungkin memberlakukan pembatasan pada ukuran file atau jumlah slide yang diproses.
+
+**Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Slides Java?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dan saran komunitas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

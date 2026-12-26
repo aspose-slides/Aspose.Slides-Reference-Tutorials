@@ -164,16 +164,21 @@ Artık Aspose.Slides for Java kullanarak programatik olarak şekilleri nasıl ek
 Bu teknikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Slides nedir?**
-   - Java geliştiricilerinin PowerPoint sunumları oluşturmasını, değiştirmesini ve dönüştürmesini sağlayan bir kütüphane.
-2. **Slaytlarıma özel şekiller nasıl eklerim?**
-   - Kullanın `addAutoShape` farklı bir yöntemle `ShapeType` çeşitli şekiller eklemek için enumlar.
-3. **Koşullara bağlı olarak şekilleri dinamik olarak gizleyebilir miyim?**
-   - Evet, alternatif metin kullanarak ve bunu kodunuzdaki belirli koşullara göre kontrol ederek.
-4. **Sunumları kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Çıktı dizininin doğru bir şekilde belirtildiğinden ve yazılabilir olduğundan emin olun.
-5. **Büyük sunumlarda performansı nasıl yönetebilirim?**
-   - Düzgün performansı korumak için şekil oluşturmayı optimize edin ve belleği verimli bir şekilde yönetin.
+
+**Java için Aspose.Slides nedir?**  
+Java geliştiricilerinin PowerPoint sunumları oluşturmasını, değiştirmesini ve dönüştürmesini sağlayan bir kütüphane.
+
+**Slaytlarıma özel şekiller nasıl eklerim?**  
+Kullanın `addAutoShape` farklı bir yöntemle `ShapeType` çeşitli şekiller eklemek için enumlar.
+
+**Koşullara bağlı olarak şekilleri dinamik olarak gizleyebilir miyim?**  
+Evet, alternatif metin kullanarak ve bunu kodunuzdaki belirli koşullara göre kontrol ederek.
+
+**Sunumları kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Çıktı dizininin doğru bir şekilde belirtildiğinden ve yazılabilir olduğundan emin olun.
+
+**Büyük sunumlarda performansı nasıl yönetebilirim?**  
+Düzgün performansı korumak için şekil oluşturmayı optimize edin ve belleği verimli bir şekilde yönetin.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

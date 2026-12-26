@@ -157,20 +157,20 @@ Aprendiste a cambiar el color de la serie de un punto de datos específico en un
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?** 
-   Usar `pip install aspose.slides` para agregarlo fácilmente a tu proyecto.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregarlo fácilmente a tu proyecto.
 
-2. **¿Puedo cambiar el color de varios puntos de datos?**
-   Sí, itere sobre los puntos de datos y aplique métodos de personalización similares.
+**¿Puedo cambiar el color de varios puntos de datos?**  
+Sí, itere sobre los puntos de datos y aplique métodos de personalización similares.
 
-3. **¿Qué tipos de gráficos se pueden personalizar con Aspose.Slides?**
-   Además de los gráficos circulares, se pueden personalizar gráficos de barras, gráficos de líneas y más.
+**¿Qué tipos de gráficos se pueden personalizar con Aspose.Slides?**  
+Además de los gráficos circulares, se pueden personalizar gráficos de barras, gráficos de líneas y más.
 
-4. **¿Cómo obtengo una licencia temporal para Aspose.Slides?**
-   Solicítelo al [Página de licencia temporal](https://purchase.aspose.com/temporary-license/).
+**¿Cómo obtengo una licencia temporal para Aspose.Slides?**  
+Solicítelo al [Página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 
 ## Recursos
 

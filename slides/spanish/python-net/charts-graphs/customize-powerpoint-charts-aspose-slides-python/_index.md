@@ -185,20 +185,21 @@ Con Aspose.Slides para Python, personalizar las leyendas y los ejes de los gráf
 Para explorar más, profundice en las funciones más avanzadas de Aspose.Slides o experimente con otros tipos de gráficos para ampliar sus habilidades de presentación.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Slides en múltiples sistemas operativos?**
-   - ¡Sí! Es compatible con Windows, macOS y Linux.
-   
-2. **¿Qué pasa si el tamaño de fuente no cambia como se espera?**
-   - Asegúrese de estar modificando el objeto de leyenda correcto y de que su presentación esté guardada.
 
-3. **¿Cómo puedo automatizar las actualizaciones de gráficos desde una fuente de datos?**
-   - Considere integrar Aspose.Slides con bibliotecas de Python como pandas para la manipulación de datos.
+**¿Puedo usar Aspose.Slides en múltiples sistemas operativos?**  
+¡Sí! Es compatible con Windows, macOS y Linux.
 
-4. **¿Existe soporte para otros tipos de gráficos además de columnas agrupadas?**
-   - ¡Por supuesto! Explora diferentes `ChartType` opciones en la documentación de Aspose.
+**¿Qué pasa si el tamaño de fuente no cambia como se espera?**  
+Asegúrese de estar modificando el objeto de leyenda correcto y de que su presentación esté guardada.
 
-5. **¿Qué debo hacer si mi licencia no se aplica correctamente?**
-   - Verifique que su archivo de licencia esté referenciado correctamente en su script y verifique los mensajes de error para encontrar pistas.
+**¿Cómo puedo automatizar las actualizaciones de gráficos desde una fuente de datos?**  
+Considere integrar Aspose.Slides con bibliotecas de Python como pandas para la manipulación de datos.
+
+**¿Existe soporte para otros tipos de gráficos además de columnas agrupadas?**  
+¡Por supuesto! Explora diferentes `ChartType` opciones en la documentación de Aspose.
+
+**¿Qué debo hacer si mi licencia no se aplica correctamente?**  
+Verifique que su archivo de licencia esté referenciado correctamente en su script y verifique los mensajes de error para encontrar pistas.
 
 ## Recursos
 - **Documentación**: [Referencia de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

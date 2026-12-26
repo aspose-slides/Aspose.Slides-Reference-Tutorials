@@ -149,16 +149,20 @@ W kolejnym kroku zapoznaj się z dodatkowymi funkcjami Aspose.Slides lub zintegr
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Slides w przypadku dużego projektu?**
-   - Użyj Maven lub Gradle do efektywnego zarządzania zależnościami.
-2. **Czy mogę dodatkowo dostosować wynikowy plik PDF?**
-   - Tak, `PdfOptions` oferuje różne ustawienia, takie jak poziomy zgodności i szyfrowania.
-3. **Co się stanie, jeśli konwersja nie powiedzie się w połowie?**
-   - Zaimplementuj obsługę błędów w wywołaniu zwrotnym postępu, aby sprawnie zarządzać częściowymi konwersjami.
-4. **Czy ta metoda nadaje się do aplikacji internetowych w czasie rzeczywistym?**
-   - Jeśli zależy Ci na wysokiej wydajności, rozważ przetwarzanie asynchroniczne lub rozwiązania oparte na chmurze.
-5. **Jak poradzić sobie z plikami większymi niż dostępna pamięć?**
-   - Zoptymalizuj ustawienia maszyny wirtualnej Java i wykorzystaj efektywne praktyki obsługi plików.
+**Jak skonfigurować Aspose.Slides w przypadku dużego projektu?**  
+Użyj Maven lub Gradle do efektywnego zarządzania zależnościami.
+
+**Czy mogę dodatkowo dostosować wynikowy plik PDF?**  
+Tak, `PdfOptions` oferuje różne ustawienia, takie jak poziomy zgodności i szyfrowania.
+
+**Co się stanie, jeśli konwersja nie powiedzie się w połowie?**  
+Zaimplementuj obsługę błędów w wywołaniu zwrotnym postępu, aby sprawnie zarządzać częściowymi konwersjami.
+
+**Czy ta metoda nadaje się do aplikacji internetowych w czasie rzeczywistym?**  
+Jeśli zależy Ci na wysokiej wydajności, rozważ przetwarzanie asynchroniczne lub rozwiązania oparte na chmurze.
+
+**Jak poradzić sobie z plikami większymi niż dostępna pamięć?**  
+Zoptymalizuj ustawienia maszyny wirtualnej Java i wykorzystaj efektywne praktyki obsługi plików.
 
 ## Zasoby
 

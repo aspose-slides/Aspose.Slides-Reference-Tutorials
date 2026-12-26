@@ -154,16 +154,21 @@ Klaar om te beginnen? Implementeer deze wijzigingen in uw volgende presentatiepr
 ## FAQ-sectie
 
 ### Veelgestelde vragen:
-1. **Wat is de eigenschap 'keep_text_flat'?**
-   - Hiermee wordt bepaald of de tekstopmaak behouden moet blijven of moet worden afgevlakt voor een eenvoudigere weergave.
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
-3. **Kan ik deze functie gebruiken bij batchverwerking van dia's?**
-   - Ja, u kunt wijzigingen in meerdere presentaties automatiseren met een lusstructuur.
-4. **Wat zijn de licentieopties voor Aspose.Slides?**
-   - Opties zijn onder andere gratis proefversies, tijdelijke licenties en volledige commerciële licenties.
-5. **Hoe los ik problemen op bij het wijzigen van tekstkaders?**
-   - Controleer de bestandspaden, zorg dat objecten correct zijn geïnitialiseerd en verifieer de aanwezigheid van vormen in dia's.
+
+**Wat is de eigenschap 'keep_text_flat'?**  
+Hiermee wordt bepaald of de tekstopmaak behouden moet blijven of moet worden afgevlakt voor een eenvoudigere weergave.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
+
+**Kan ik deze functie gebruiken bij batchverwerking van dia's?**  
+Ja, u kunt wijzigingen in meerdere presentaties automatiseren met een lusstructuur.
+
+**Wat zijn de licentieopties voor Aspose.Slides?**  
+Opties zijn onder andere gratis proefversies, tijdelijke licenties en volledige commerciële licenties.
+
+**Hoe los ik problemen op bij het wijzigen van tekstkaders?**  
+Controleer de bestandspaden, zorg dat objecten correct zijn geïnitialiseerd en verifieer de aanwezigheid van vormen in dia's.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides voor Python-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -144,20 +144,20 @@ Ontdek andere functies van Aspose.Slides om presentatietaken verder te automatis
 
 ## FAQ-sectie
 
-1. **Hoe stel ik Aspose.Slides in voor Java?**
-   - Volg de installatie-instructies onder 'Aspose.Slides instellen voor Java'.
+**Hoe stel ik Aspose.Slides in voor Java?**  
+Volg de installatie-instructies onder 'Aspose.Slides instellen voor Java'.
 
-2. **Kan ik video's extraheren uit andere PPTX-bestanden dan PowerPoint 2010 of later?**
-   - Ja, zolang ze maar ingesloten videoframes bevatten.
+**Kan ik video's extraheren uit andere PPTX-bestanden dan PowerPoint 2010 of later?**  
+Ja, zolang ze maar ingesloten videoframes bevatten.
 
-3. **Welke bestandsformaten kunnen worden geëxtraheerd?**
-   - Elk formaat dat wordt ondersteund door het inhoudstype van het videoframe.
+**Welke bestandsformaten kunnen worden geëxtraheerd?**  
+Elk formaat dat wordt ondersteund door het inhoudstype van het videoframe.
 
-4. **Zit er een limiet aan het aantal video's dat ik uit één presentatie kan halen?**
-   - Nee, maar de verwerkingstijd kan wel toenemen als u meer video's bekijkt.
+**Zit er een limiet aan het aantal video's dat ik uit één presentatie kan halen?**  
+Nee, maar de verwerkingstijd kan wel toenemen als u meer video's bekijkt.
 
-5. **Hoe ga ik om met fouten bij het schrijven van videobestanden?**
-   - Gebruik try-catch-blokken rondom bestandsbewerkingen en zorg ervoor dat paden correct zijn.
+**Hoe ga ik om met fouten bij het schrijven van videobestanden?**  
+Gebruik try-catch-blokken rondom bestandsbewerkingen en zorg ervoor dat paden correct zijn.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

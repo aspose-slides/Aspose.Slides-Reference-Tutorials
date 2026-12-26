@@ -101,16 +101,22 @@ PowerPoint slaytlarındaki şekilleri programlı olarak yeniden düzenlemek içi
 ### Sonraki Adımlar
 Diğer şekil düzenleme tekniklerini deneyerek veya kütüphaneyi daha büyük sunum yönetim sistemlerine entegre ederek daha fazlasını keşfedin.
 ## SSS Bölümü
-1. **Şekilleri belirli bir sırayla yeniden sıralayabilir miyim?**
-   - Evet, kullanın `Reorder` Her şeklin tam konumunu belirtme yöntemi.
-2. **Büyük sunumlarda performans sorunlarıyla karşılaşırsam ne olur?**
-   - Belleği ve işlemeyi verimli bir şekilde yöneterek kodu optimize edin.
-3. **Farklı slayt düzenlerini nasıl idare edebilirim?**
-   - Değişiklikleri uygulamadan önce belirli slaytlara dizinlerini veya adlarını kullanarak erişin.
-4. **Aspose.Slides'ı diğer sistemlerle entegre edebilir miyim?**
-   - Evet, veri odaklı sunumlar gibi çeşitli entegrasyon senaryolarını destekler.
-5. **Şekil manipülasyonuna dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/) kapsamlı rehberler ve örnekler için.
+
+**Şekilleri belirli bir sırayla yeniden sıralayabilir miyim?**  
+Evet, kullanın `Reorder` Her şeklin tam konumunu belirtme yöntemi.
+
+**Büyük sunumlarda performans sorunlarıyla karşılaşırsam ne olur?**  
+Belleği ve işlemeyi verimli bir şekilde yöneterek kodu optimize edin.
+
+**Farklı slayt düzenlerini nasıl idare edebilirim?**  
+Değişiklikleri uygulamadan önce belirli slaytlara dizinlerini veya adlarını kullanarak erişin.
+
+**Aspose.Slides'ı diğer sistemlerle entegre edebilir miyim?**  
+Evet, veri odaklı sunumlar gibi çeşitli entegrasyon senaryolarını destekler.
+
+**Şekil manipülasyonuna dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/) kapsamlı rehberler ve örnekler için.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)
 - **İndirmek:** [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/net/)

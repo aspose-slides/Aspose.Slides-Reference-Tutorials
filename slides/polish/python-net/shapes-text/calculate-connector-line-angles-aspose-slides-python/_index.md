@@ -142,11 +142,15 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie obliczać kąty linii 
 - Eksperymentuj z różnymi prezentacjami, aby poznać szerzej możliwości Aspose.Slides.
 - Warto rozważyć integrację tych obliczeń z większymi procesami automatyzacji lub aplikacjami.
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides dla języka Python bez licencji?**
-   - Tak, możesz zacząć od bezpłatnej wersji próbnej, ale niektóre funkcje mogą być ograniczone.
-2. **A co jeśli obliczony kąt wydaje się nieprawidłowy?**
-   - Sprawdź dokładnie parametry wejściowe i upewnij się, że odzwierciedlają zamierzone wymiary i odbicia.
-3. **Czy ta metoda poradzi sobie z kształtami nieprostokątnymi?**
-   - W tym samouczku skupimy się na liniach i łącznikach; inne kształty mogą wymagać innego podejścia.
-4. **Jak zintegrować to z innymi systemami?**
-   - Użyj bibliotek Pythona takich jak `requests` Lub `smtplib` celu udostępniania obliczonych danych aplikacjom zewnętrznym.
+
+**Czy mogę używać Aspose.Slides dla języka Python bez licencji?**  
+Tak, możesz zacząć od bezpłatnej wersji próbnej, ale niektóre funkcje mogą być ograniczone.
+
+**A co jeśli obliczony kąt wydaje się nieprawidłowy?**  
+Sprawdź dokładnie parametry wejściowe i upewnij się, że odzwierciedlają zamierzone wymiary i odbicia.
+
+**Czy ta metoda poradzi sobie z kształtami nieprostokątnymi?**  
+W tym samouczku skupimy się na liniach i łącznikach; inne kształty mogą wymagać innego podejścia.
+
+**Jak zintegrować to z innymi systemami?**  
+Użyj bibliotek Pythona takich jak `requests` Lub `smtplib` celu udostępniania obliczonych danych aplikacjom zewnętrznym.

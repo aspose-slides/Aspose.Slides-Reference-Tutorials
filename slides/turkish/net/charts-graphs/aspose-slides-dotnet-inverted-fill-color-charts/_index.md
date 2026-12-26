@@ -120,16 +120,22 @@ Bu kullanım örnekleri, bu özelliğin entegre edilmesinin çeşitli iş senary
 Artık Aspose.Slides for .NET ile bir grafik oluşturmayı ve ters dolgu rengi özelliğini uygulamayı öğrendiniz. Bu işlevsellik, sunumunuzun veri görselleştirme yeteneklerini önemli ölçüde artırabilir. 
 Daha detaylı araştırma için grafikleri dinamik sunumlara entegre etmeyi veya Aspose.Slides tarafından sunulan diğer grafik türlerini incelemeyi düşünebilirsiniz.
 ## SSS Bölümü
-1. **Bir grafikte birden fazla seriyi nasıl idare edebilirim?**
-   - Her seriyi kullanarak ekleyin `chart.ChartData.Series.Add` ve yukarıda gösterildiği gibi bireysel veri noktalarıyla doldurun.
-2. **Pozitif değerler için de rengi özelleştirebilir miyim?**
-   - Evet, değiştir `series.Format.Fill.SolidFillColor.Color` tüm negatif olmayan değerler için belirli bir renk ayarlamak.
-3. **Ya grafiğim negatif değerleri doğru şekilde göstermiyorsa?**
-   - Emin olmak `InvertIfNegative` true olarak ayarlanır ve veri noktalarınıza doğru şekilde negatif değerler atandığını kontrol edilir.
-4. **Sunumları farklı formatlarda nasıl kaydedebilirim?**
-   - Aşağıdaki değerlerden uygun olanı kullanın: `SaveFormat` çağrılırken numaralandırma `Save`.
-5. **Canlı verilerle grafik güncellemelerini otomatikleştirmenin bir yolu var mı?**
-   - Aspose.Slides canlı veri bağlamayı desteklemese de, veri noktalarını değiştirerek ve değişiklikleri kaydederek grafikleri programlı olarak güncelleyebilirsiniz.
+
+**Bir grafikte birden fazla seriyi nasıl idare edebilirim?**  
+Her seriyi kullanarak ekleyin `chart.ChartData.Series.Add` ve yukarıda gösterildiği gibi bireysel veri noktalarıyla doldurun.
+
+**Pozitif değerler için de rengi özelleştirebilir miyim?**  
+Evet, değiştir `series.Format.Fill.SolidFillColor.Color` tüm negatif olmayan değerler için belirli bir renk ayarlamak.
+
+**Ya grafiğim negatif değerleri doğru şekilde göstermiyorsa?**  
+Emin olmak `InvertIfNegative` true olarak ayarlanır ve veri noktalarınıza doğru şekilde negatif değerler atandığını kontrol edilir.
+
+**Sunumları farklı formatlarda nasıl kaydedebilirim?**  
+Aşağıdaki değerlerden uygun olanı kullanın: `SaveFormat` çağrılırken numaralandırma `Save`.
+
+**Canlı verilerle grafik güncellemelerini otomatikleştirmenin bir yolu var mı?**  
+Aspose.Slides canlı veri bağlamayı desteklemese de, veri noktalarını değiştirerek ve değişiklikleri kaydederek grafikleri programlı olarak güncelleyebilirsiniz.
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 - **İndirmek**: En son sürümleri şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/net/).

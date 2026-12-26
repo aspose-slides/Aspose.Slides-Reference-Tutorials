@@ -127,16 +127,21 @@ Door Aspose.Slides voor .NET te integreren, kunt u dynamische PowerPoint-present
 Als volgende stap kunt u overwegen om andere grafiektypen en functionaliteiten binnen Aspose.Slides te verkennen om uw presentaties verder te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe koppel ik meerdere werkmapcellen in één keer?**
-   - U kunt door cellen heen lussen en waarden sequentieel toewijzen met behulp van vergelijkbare logica als hierboven weergegeven.
-2. **Kan ik deze functie gebruiken met verschillende grafiektypen?**
-   - Ja, het proces is vergelijkbaar voor andere door Aspose.Slides ondersteunde grafiektypen.
-3. **Wat zijn de systeemvereisten voor het uitvoeren van deze code?**
-   - Zorg ervoor dat u .NET en een compatibele IDE op uw computer hebt geïnstalleerd.
-4. **Is er een limiet aan het aantal datapunten dat ik kan labelen in cellen van een werkmap?**
-   - Er is geen expliciete limiet, maar de prestaties kunnen afnemen bij zeer grote datasets.
-5. **Hoe los ik problemen met de weergave van grafieken op?**
-   - Controleer de integriteit van uw invoerbestanden en zorg dat alle paden correct zijn opgegeven.
+
+**Hoe koppel ik meerdere werkmapcellen in één keer?**  
+U kunt door cellen heen lussen en waarden sequentieel toewijzen met behulp van vergelijkbare logica als hierboven weergegeven.
+
+**Kan ik deze functie gebruiken met verschillende grafiektypen?**  
+Ja, het proces is vergelijkbaar voor andere door Aspose.Slides ondersteunde grafiektypen.
+
+**Wat zijn de systeemvereisten voor het uitvoeren van deze code?**  
+Zorg ervoor dat u .NET en een compatibele IDE op uw computer hebt geïnstalleerd.
+
+**Is er een limiet aan het aantal datapunten dat ik kan labelen in cellen van een werkmap?**  
+Er is geen expliciete limiet, maar de prestaties kunnen afnemen bij zeer grote datasets.
+
+**Hoe los ik problemen met de weergave van grafieken op?**  
+Controleer de integriteit van uw invoerbestanden en zorg dat alle paden correct zijn opgegeven.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

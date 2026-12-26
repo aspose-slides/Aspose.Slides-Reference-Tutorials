@@ -126,20 +126,20 @@ Bu çözümleri bir sonraki sunum projenizde uygulamaya ne dersiniz?
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - PowerPoint sunumlarıyla programlı olarak çalışmak için güçlü bir .NET kütüphanesi.
-   
-2. **Yazı tiplerinin farklı sistemlerde kullanılabilir olduğundan nasıl emin olabilirim?**
-   - Gösterildiği gibi font dizinlerini alıp yöneterek.
-   
-3. **Sistemde varsayılan olarak yüklü olmayan özel yazı tiplerini kullanabilir miyim?**
-   - Evet, harici yazı tipi klasörlerini kullanarak belirtebilirsiniz `FontsLoader.GetFontFolders()`.
+**Aspose.Slides nedir?**  
+PowerPoint sunumlarıyla programlı olarak çalışmak için güçlü bir .NET kütüphanesi.
 
-4. **Aspose.Slides belirtilen yazı tipini bulamazsa ne olur?**
-   - Yazı tipi yolunun doğru şekilde eklendiğini ve erişilebilir olduğunu kontrol edin.
-   
-5. **Çok sayıda yazı tipini kullanırken performansı nasıl yönetebilirim?**
-   - Gerekli fontları önceden yükleyin, kütüphanelerinizi güncel tutun ve belleği verimli bir şekilde yönetin.
+**Yazı tiplerinin farklı sistemlerde kullanılabilir olduğundan nasıl emin olabilirim?**  
+Gösterildiği gibi font dizinlerini alıp yöneterek.
+
+**Sistemde varsayılan olarak yüklü olmayan özel yazı tiplerini kullanabilir miyim?**  
+Evet, harici yazı tipi klasörlerini kullanarak belirtebilirsiniz `FontsLoader.GetFontFolders()`.
+
+**Aspose.Slides belirtilen yazı tipini bulamazsa ne olur?**  
+Yazı tipi yolunun doğru şekilde eklendiğini ve erişilebilir olduğunu kontrol edin.
+
+**Çok sayıda yazı tipini kullanırken performansı nasıl yönetebilirim?**  
+Gerekli fontları önceden yükleyin, kütüphanelerinizi güncel tutun ve belleği verimli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

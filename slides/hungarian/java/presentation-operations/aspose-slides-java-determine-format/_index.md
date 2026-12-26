@@ -137,16 +137,21 @@ Most már rendelkezik a szükséges tudással ahhoz, hogy meghatározza a prezen
 - Fontolja meg a dokumentumkezelő rendszerekkel való integrációt.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   Egy hatékony könyvtár prezentációs fájlokkal való munkához, amely olyan formátumokat támogat, mint a PPTX és az ODP.
-2. **Hogyan kezeljem a különböző prezentációs formátumokat?**
-   Használd a `LoadFormat` felsorolás a különféle fájltípusok dinamikus feldolgozásához.
-3. **Az Aspose.Slides fel tudja dolgozni a sérült fájlokat?**
-   Megpróbálja a lehető legtöbb fájlt feldolgozni, de a súlyosan sérült fájlokat nem biztos, hogy lehet teljesen helyreállítani.
-4. **Vannak-e költségei az Aspose.Slides használatának?**
-   Kezdje ingyenes próbaverzióval, vagy vásároljon licenceket a teljes funkcióhozzáféréshez és támogatáshoz.
-5. **Hogyan optimalizálhatom az Aspose.Slides teljesítményét Java alkalmazásokban?**
-   Hatékonyan kezelheti a memóriát, gyorsan felszabadíthatja az erőforrásokat, és konfigurálhatja a JVM-beállításokat a jobb teljesítmény érdekében.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár prezentációs fájlokkal való munkához, amely olyan formátumokat támogat, mint a PPTX és az ODP.
+
+**Hogyan kezeljem a különböző prezentációs formátumokat?**  
+Használd a `LoadFormat` felsorolás a különféle fájltípusok dinamikus feldolgozásához.
+
+**Az Aspose.Slides fel tudja dolgozni a sérült fájlokat?**  
+Megpróbálja a lehető legtöbb fájlt feldolgozni, de a súlyosan sérült fájlokat nem biztos, hogy lehet teljesen helyreállítani.
+
+**Vannak-e költségei az Aspose.Slides használatának?**  
+Kezdje ingyenes próbaverzióval, vagy vásároljon licenceket a teljes funkcióhozzáféréshez és támogatáshoz.
+
+**Hogyan optimalizálhatom az Aspose.Slides teljesítményét Java alkalmazásokban?**  
+Hatékonyan kezelheti a memóriát, gyorsan felszabadíthatja az erőforrásokat, és konfigurálhatja a JVM-beállításokat a jobb teljesítmény érdekében.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

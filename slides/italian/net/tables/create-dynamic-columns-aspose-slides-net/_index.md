@@ -138,20 +138,20 @@ Hai imparato come aggiungere e configurare dinamicamente colonne nel testo di Po
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per .NET?**
-   - Utilizzare NuGet o Package Manager come descritto nella sezione di configurazione.
+**Come faccio a installare Aspose.Slides per .NET?**  
+Utilizzare NuGet o Package Manager come descritto nella sezione di configurazione.
 
-2. **Posso aggiungere più di tre colonne di testo?**
-   - Sì, regolare `format.ColumnCount` al numero di colonne desiderato.
+**Posso aggiungere più di tre colonne di testo?**  
+Sì, regolare `format.ColumnCount` al numero di colonne desiderato.
 
-3. **Cosa succede se il testo supera una colonna?**
-   - Prendi in considerazione la possibilità di modificare le dimensioni del testo o del contenitore.
+**Cosa succede se il testo supera una colonna?**  
+Prendi in considerazione la possibilità di modificare le dimensioni del testo o del contenitore.
 
-4. **È possibile modificare dinamicamente la spaziatura delle colonne?**
-   - Assolutamente, modifica `format.ColumnSpacing` a seconda delle esigenze dei diversi layout.
+**È possibile modificare dinamicamente la spaziatura delle colonne?**  
+Assolutamente, modifica `format.ColumnSpacing` a seconda delle esigenze dei diversi layout.
 
-5. **Aspose.Slides può essere utilizzato in progetti commerciali?**
-   - Sì, dopo aver acquisito una licenza valida da Aspose.
+**Aspose.Slides può essere utilizzato in progetti commerciali?**  
+Sì, dopo aver acquisito una licenza valida da Aspose.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

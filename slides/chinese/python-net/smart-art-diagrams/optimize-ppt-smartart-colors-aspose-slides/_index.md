@@ -137,16 +137,21 @@ presentation.save(output_directory + "smart_art_change_color_style_out.pptx", sl
 下一步包括探索 Aspose.Slides 提供的其他功能，例如添加动画或操控幻灯片切换。在您的下一个项目中实施此解决方案，亲身体验其优势！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？** 
-   它是一个支持以编程方式操作 PowerPoint 文件的库。
-2. **我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**
-   是的，先免费试用一下，探索其功能。
-3. **如何更改多张幻灯片的颜色样式？**
-   循环遍历每张幻灯片并应用更改，如本教程所示。
-4. **如果我的 SmartArt 形状没有 `COLORED_FILL_ACCENT1` 放？**
-   脚本在尝试任何修改之前会检查当前的颜色样式。
-5. **在哪里可以找到有关 Aspose.Slides 功能的更多信息？**
-   访问 [官方文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和 API 参考。
+
+**什么是 Aspose.Slides for Python？**  
+它是一个支持以编程方式操作 PowerPoint 文件的库。
+
+**我可以在不购买许可证的情况下使用 Aspose.Slides 吗？**  
+是的，先免费试用一下，探索其功能。
+
+**如何更改多张幻灯片的颜色样式？**  
+循环遍历每张幻灯片并应用更改，如本教程所示。
+
+**如果我的 SmartArt 形状没有 `COLORED_FILL_ACCENT1` 放？**  
+脚本在尝试任何修改之前会检查当前的颜色样式。
+
+**在哪里可以找到有关 Aspose.Slides 功能的更多信息？**  
+访问 [官方文档](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档：** 深入了解 [Aspose 文档](https://reference。aspose.com/slides/python-net/).

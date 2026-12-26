@@ -141,16 +141,20 @@ Készen áll PowerPoint-fájljai biztonságának megkezdésére? Vezesse be a me
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, letölthetsz egy próbaverziót innen [Az Aspose kiadási oldala](https://releases.aspose.com/slides/net/).
-2. **Milyen fájlformátumokat támogat az Aspose.Slides?**
-   - Számos PowerPoint formátumot támogat, beleértve a PPT-t és a PPTX-et.
-3. **Hogyan tudom eltávolítani az írásvédelmet?**
-   - Használd a `SetWriteProtection` metódus üres karakterlánccal vagy eltérő jelszóval a hozzáférés módosításához.
-4. **Van korlát a diák számára?**
-   - Az Aspose.Slides támogatja a nagyszámú diát tartalmazó prezentációkat, bár a teljesítmény az erőforrásoktól függően változhat.
-5. **Integrálhatom az Aspose.Slides-t meglévő .NET alkalmazásokba?**
-   - Abszolút! Zökkenőmentesen integrálható bármilyen .NET alkalmazással.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, letölthetsz egy próbaverziót innen [Az Aspose kiadási oldala](https://releases.aspose.com/slides/net/).
+
+**Milyen fájlformátumokat támogat az Aspose.Slides?**  
+Számos PowerPoint formátumot támogat, beleértve a PPT-t és a PPTX-et.
+
+**Hogyan tudom eltávolítani az írásvédelmet?**  
+Használd a `SetWriteProtection` metódus üres karakterlánccal vagy eltérő jelszóval a hozzáférés módosításához.
+
+**Van korlát a diák számára?**  
+Az Aspose.Slides támogatja a nagyszámú diát tartalmazó prezentációkat, bár a teljesítmény az erőforrásoktól függően változhat.
+
+**Integrálhatom az Aspose.Slides-t meglévő .NET alkalmazásokba?**  
+Abszolút! Zökkenőmentesen integrálható bármilyen .NET alkalmazással.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

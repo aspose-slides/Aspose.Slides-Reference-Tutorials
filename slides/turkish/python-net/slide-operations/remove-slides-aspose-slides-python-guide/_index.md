@@ -127,16 +127,20 @@ Bu eğitimde, Python için Aspose.Slides kullanarak bir PowerPoint sunumundan bi
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides nedir?**
-   - Python'da PowerPoint sunumlarının düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Birden fazla slaydı aynı anda kaldırabilir miyim?**
-   - Evet, yinelemeyi deneyin `pres.slides` toplama ve uygulama `remove()` İstenilen her slayta bir yöntem.
-3. **İşleyebileceğim slayt sayısında bir sınırlama var mı?**
-   - Çok büyük sunumlarda performans değişiklik gösterebilir; kaynak kullanımını buna göre izleyin.
-4. **Slaytları kaldırırken istisnaları nasıl ele alırım?**
-   - Slayt düzenleme sırasında oluşabilecek hataları yakalamak ve işlemek için try-except bloklarını kullanın.
-5. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Deneme sürümü mevcut ancak tüm özellikleri kullanmak için lisans gerekiyor.
+**Python için Aspose.Slides nedir?**  
+Python'da PowerPoint sunumlarının düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Birden fazla slaydı aynı anda kaldırabilir miyim?**  
+Evet, yinelemeyi deneyin `pres.slides` toplama ve uygulama `remove()` İstenilen her slayta bir yöntem.
+
+**İşleyebileceğim slayt sayısında bir sınırlama var mı?**  
+Çok büyük sunumlarda performans değişiklik gösterebilir; kaynak kullanımını buna göre izleyin.
+
+**Slaytları kaldırırken istisnaları nasıl ele alırım?**  
+Slayt düzenleme sırasında oluşabilecek hataları yakalamak ve işlemek için try-except bloklarını kullanın.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Deneme sürümü mevcut ancak tüm özellikleri kullanmak için lisans gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

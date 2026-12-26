@@ -132,20 +132,20 @@ Bereit, tiefer einzutauchen? Entdecken Sie zusätzliche Funktionen von Aspose.Sl
 
 ## FAQ-Bereich
 
-1. **Was ist ein regulärer Ausdruck (Regex)?**
-   - Ein regulärer Ausdruck ist eine Zeichenfolge, die ein Suchmuster definiert und häufig zum Abgleichen und Bearbeiten von Zeichenfolgen verwendet wird.
+**Was ist ein regulärer Ausdruck (Regex)?**  
+Ein regulärer Ausdruck ist eine Zeichenfolge, die ein Suchmuster definiert und häufig zum Abgleichen und Bearbeiten von Zeichenfolgen verwendet wird.
 
-2. **Kann ich Text anhand verschiedener Kriterien hervorheben?**
-   - Ja, ändern Sie das Regex-Muster, damit es Ihren spezifischen Hervorhebungsanforderungen entspricht.
+**Kann ich Text anhand verschiedener Kriterien hervorheben?**  
+Ja, ändern Sie das Regex-Muster, damit es Ihren spezifischen Hervorhebungsanforderungen entspricht.
 
-3. **Wie gehe ich mit Fehlern bei der Implementierung um?**
-   - Überprüfen Sie die Fehlermeldungen sorgfältig. Sie geben häufig Aufschluss darüber, was schiefgelaufen ist (z. B. ungültiger Formtyp oder falscher regulärer Ausdruck).
+**Wie gehe ich mit Fehlern bei der Implementierung um?**  
+Überprüfen Sie die Fehlermeldungen sorgfältig. Sie geben häufig Aufschluss darüber, was schiefgelaufen ist (z. B. ungültiger Formtyp oder falscher regulärer Ausdruck).
 
-4. **Ist Aspose.Slides .NET mit allen Versionen von PowerPoint kompatibel?**
-   - Es unterstützt eine Vielzahl von PowerPoint-Formaten. Überprüfen Sie jedoch immer die neuesten Kompatibilitätsdetails.
+**Ist Aspose.Slides .NET mit allen Versionen von PowerPoint kompatibel?**  
+Es unterstützt eine Vielzahl von PowerPoint-Formaten. Überprüfen Sie jedoch immer die neuesten Kompatibilitätsdetails.
 
-5. **Kann ich mehrere Hervorhebungsmuster auf einmal anwenden?**
-   - Ja, iterieren Sie durch verschiedene Muster und wenden Sie sie nacheinander an, um dies zu erreichen.
+**Kann ich mehrere Hervorhebungsmuster auf einmal anwenden?**  
+Ja, iterieren Sie durch verschiedene Muster und wenden Sie sie nacheinander an, um dies zu erreichen.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

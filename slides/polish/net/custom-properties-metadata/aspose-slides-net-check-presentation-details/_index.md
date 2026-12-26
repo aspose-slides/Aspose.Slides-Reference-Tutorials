@@ -154,20 +154,20 @@ Eksperymentuj swobodnie z tym rozwiązaniem w swoich projektach i odkrywaj dalsz
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla .NET?**  
-   Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint programowo przy użyciu platformy .NET.
+**Czym jest Aspose.Slides dla .NET?**  
+Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint programowo przy użyciu platformy .NET.
 
-2. **Jak rozpocząć korzystanie z Aspose.Slides?**  
-   Zainstaluj pakiet za pomocą NuGet, skonfiguruj środowisko zgodnie z opisem w tym samouczku i zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
+**Jak rozpocząć korzystanie z Aspose.Slides?**  
+Zainstaluj pakiet za pomocą NuGet, skonfiguruj środowisko zgodnie z opisem w tym samouczku i zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 
-3. **Czy mogę używać Aspose.Slides za darmo?**  
-   Tak, z licencją próbną, która oferuje ograniczone funkcje. Aby uzyskać pełną funkcjonalność, rozważ zakup subskrypcji lub uzyskanie licencji tymczasowej.
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, z licencją próbną, która oferuje ograniczone funkcje. Aby uzyskać pełną funkcjonalność, rozważ zakup subskrypcji lub uzyskanie licencji tymczasowej.
 
-4. **Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides?**  
-   Problemy ze ścieżką pliku i niepoprawne wersje pakietów są typowymi problemami. Upewnij się, że ścieżki są poprawne, a pakiety zaktualizowane.
+**Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides?**  
+Problemy ze ścieżką pliku i niepoprawne wersje pakietów są typowymi problemami. Upewnij się, że ścieżki są poprawne, a pakiety zaktualizowane.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**  
-   Zarządzaj zasobami rozważnie, wykorzystuj operacje asynchroniczne do obsługi wielu plików i upewnij się, że pracujesz z najnowszą wersją biblioteki.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**  
+Zarządzaj zasobami rozważnie, wykorzystuj operacje asynchroniczne do obsługi wielu plików i upewnij się, że pracujesz z najnowszą wersją biblioteki.
 
 ## Zasoby
 

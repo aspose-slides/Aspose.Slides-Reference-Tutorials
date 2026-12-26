@@ -166,16 +166,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menambahkan video ke 
 Langkah selanjutnya: Jelajahi lebih banyak fitur Aspose.Slides seperti transisi slide atau animasi untuk lebih memperkaya presentasi Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan format video yang berbeda dengan Aspose.Slides?**
-   Ya, Aspose.Slides mendukung berbagai format video termasuk MP4 dan AVI.
-2. **Bagaimana cara saya menangani perizinan untuk tim besar?**
-   Beli lisensi volume dari Aspose untuk mencakup banyak pengguna di organisasi Anda.
-3. **Apa yang harus saya lakukan jika berkas presentasi saya terlalu besar?**
-   Optimalkan berkas media sebelum menanamkannya dan pertimbangkan untuk membagi presentasi menjadi beberapa bagian yang lebih kecil.
-4. **Bisakah saya mengotomatiskan proses ini untuk beberapa slide?**
-   Ya, Anda dapat mengulang koleksi slide untuk menerapkan bingkai video secara terprogram.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/net/) dan forum komunitas untuk dukungan tambahan.
+
+**Bisakah saya menggunakan format video yang berbeda dengan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung berbagai format video termasuk MP4 dan AVI.
+
+**Bagaimana cara saya menangani perizinan untuk tim besar?**  
+Beli lisensi volume dari Aspose untuk mencakup banyak pengguna di organisasi Anda.
+
+**Apa yang harus saya lakukan jika berkas presentasi saya terlalu besar?**  
+Optimalkan berkas media sebelum menanamkannya dan pertimbangkan untuk membagi presentasi menjadi beberapa bagian yang lebih kecil.
+
+**Bisakah saya mengotomatiskan proses ini untuk beberapa slide?**  
+Ya, Anda dapat mengulang koleksi slide untuk menerapkan bingkai video secara terprogram.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/slides/net/) dan forum komunitas untuk dukungan tambahan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

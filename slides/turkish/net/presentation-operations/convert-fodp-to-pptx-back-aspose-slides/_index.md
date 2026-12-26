@@ -116,16 +116,21 @@ Büyük sunumlarla veya birden fazla dönüşümle çalışırken performansı o
 Artık Aspose.Slides for .NET kullanarak FODP ve PPTX dosya biçimleri arasında dönüştürme becerilerine sahipsiniz, bu da projeleriniz veya kuruluşunuz içinde sunum dosyalarını yönetme ve dağıtma şeklinizi geliştiriyor. Aspose.Slides'ın gelişmiş özelliklerini keşfedin [kapsamlı dokümantasyon](https://reference.aspose.com/slides/net/)Sorularınız için katılın [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) Diğer geliştiricilerle destek ve tartışmalar için.
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET için sistem gereksinimleri nelerdir?**
-   - Visual Studio 2019 veya üzeri ile birlikte .NET Framework veya .NET Core'un uyumlu bir sürümü.
-2. **Aspose.Slides kullanarak sunumları toplu halde dönüştürebilir miyim?**
-   - Evet, uygulamanızdaki birden fazla dosya üzerinde yineleme yaparak dönüştürme sürecini otomatikleştirin.
-3. **FODP dosyam açılmıyorsa ne yapmalıyım?**
-   - Dosya yolunun doğru olduğundan ve lisansınızın tam işlevselliğe izin verdiğinden emin olun.
-4. **Sunuları kaydetmeden önce değişiklik yapmak mümkün müdür?**
-   - Evet, Aspose.Slides slayt düzenleme, animasyon ekleme vb. için kapsamlı özellikler sunuyor.
-5. **Dönüşümleri özelleştirmeye nasıl başlayabilirim?**
-   - Keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Gelişmiş dönüştürme seçenekleri ve özelleştirme hakkında bilgi edinmek için.
+
+**Aspose.Slides for .NET için sistem gereksinimleri nelerdir?**  
+Visual Studio 2019 veya üzeri ile birlikte .NET Framework veya .NET Core'un uyumlu bir sürümü.
+
+**Aspose.Slides kullanarak sunumları toplu halde dönüştürebilir miyim?**  
+Evet, uygulamanızdaki birden fazla dosya üzerinde yineleme yaparak dönüştürme sürecini otomatikleştirin.
+
+**FODP dosyam açılmıyorsa ne yapmalıyım?**  
+Dosya yolunun doğru olduğundan ve lisansınızın tam işlevselliğe izin verdiğinden emin olun.
+
+**Sunuları kaydetmeden önce değişiklik yapmak mümkün müdür?**  
+Evet, Aspose.Slides slayt düzenleme, animasyon ekleme vb. için kapsamlı özellikler sunuyor.
+
+**Dönüşümleri özelleştirmeye nasıl başlayabilirim?**  
+Keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Gelişmiş dönüştürme seçenekleri ve özelleştirme hakkında bilgi edinmek için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

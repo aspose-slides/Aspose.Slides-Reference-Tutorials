@@ -156,20 +156,20 @@ pres.Save(outputFilePath, SaveFormat.Pptx);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides for .NET？**
-   - 按照上面所述使用 .NET CLI、包管理器或 NuGet UI。
+**如何安装 Aspose.Slides for .NET？**  
+按照上面所述使用 .NET CLI、包管理器或 NuGet UI。
 
-2. **我可以在没有许可证的情况下使用 Aspose.Slides 吗？**
-   - 是的，但有限制。您可以考虑购买临时许可证或正式许可证，以获得不受限制的访问权限。
+**我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。您可以考虑购买临时许可证或正式许可证，以获得不受限制的访问权限。
 
-3. **Aspose.Slides 中的文本对齐选项有哪些？**
-   - 除了居中对齐之外，您还可以使用以下方法将文本设置为左对齐、右对齐或两端对齐 `TextAlignment`。
+**Aspose.Slides 中的文本对齐选项有哪些？**  
+除了居中对齐之外，您还可以使用以下方法将文本设置为左对齐、右对齐或两端对齐 `TextAlignment`。
 
-4. **如何高效地处理大型演示文稿？**
-   - 逐步处理幻灯片并及时处理对象以有效管理内存使用情况。
+**如何高效地处理大型演示文稿？**  
+逐步处理幻灯片并及时处理对象以有效管理内存使用情况。
 
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问官方 [Aspose 文档](https://reference.aspose.com/slides/net/) 提供全面的指导和支持。
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问官方 [Aspose 文档](https://reference.aspose.com/slides/net/) 提供全面的指导和支持。
 
 ## 资源
 

@@ -135,20 +135,21 @@ Aspose.Slides for .NET은 단순히 텍스트를 추가하는 데 그치지 않�
 **프레젠테이션 기술을 향상시킬 준비가 되셨나요?** 지금 Aspose.Slides를 사용해 슬라이드 제작 방식을 바꿔보세요!
 
 ## FAQ 섹션(H2)
-1. **Aspose.Slides에서 텍스트 색상을 사용자 지정하려면 어떻게 해야 하나요?**
-   - 사용하세요 `PortionFormat.FillFormat` 텍스트 부분에 원하는 채우기 색상을 설정하는 속성입니다.
 
-2. **Aspose.Slides를 사용하여 글머리 기호를 추가할 수 있나요?**
-   - 예, 구성합니다 `Paragraph.ParagraphFormat.Bullet.Type` 그리고 `Paragraph.ParagraphFormat.Bullet.Char` 속성.
+**Aspose.Slides에서 텍스트 색상을 사용자 지정하려면 어떻게 해야 하나요?**  
+사용하세요 `PortionFormat.FillFormat` 텍스트 부분에 원하는 채우기 색상을 설정하는 속성입니다.
 
-3. **여러 문단을 한 번에 서식을 지정할 수 있나요?**
-   - 개별적으로 사용자 정의하는 것은 간단하지만, 단락을 반복하여 일괄적인 서식 변경 사항을 적용하는 것을 고려해보세요.
+**Aspose.Slides를 사용하여 글머리 기호를 추가할 수 있나요?**  
+예, 구성합니다 `Paragraph.ParagraphFormat.Bullet.Type` 그리고 `Paragraph.ParagraphFormat.Bullet.Char` 속성.
 
-4. **대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 리소스가 많이 필요한 요소를 최소화하고, 사용하지 않는 객체를 정기적으로 삭제하여 최적화하세요.
+**여러 문단을 한 번에 서식을 지정할 수 있나요?**  
+개별적으로 사용자 정의하는 것은 간단하지만, 단락을 반복하여 일괄적인 서식 변경 사항을 적용하는 것을 고려해보세요.
 
-5. **Aspose.Slides 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 확인해 보세요 [Aspose.Slides GitHub 저장소](https://github.com/aspose-slides/Aspose.Slides-for-.NET) 커뮤니티에서 기여한 샘플의 경우.
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+리소스가 많이 필요한 요소를 최소화하고, 사용하지 않는 객체를 정기적으로 삭제하여 최적화하세요.
+
+**Aspose.Slides 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+확인해 보세요 [Aspose.Slides GitHub 저장소](https://github.com/aspose-slides/Aspose.Slides-for-.NET) 커뮤니티에서 기여한 샘플의 경우.
 
 ## 자원
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/slides/net/).

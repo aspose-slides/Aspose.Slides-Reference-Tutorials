@@ -160,16 +160,20 @@ Das Vertauschen von Zeilen und Spalten in Diagrammen mit Aspose.Slides für .NET
 
 ## FAQ-Bereich
 
-1. **Wie tausche ich Zeilen und Spalten in allen Diagrammen einer Präsentation?**
-   - Gehen Sie jede Folie durch, identifizieren Sie Diagramme und wenden Sie `SwitchRowColumn()` Verfahren.
-2. **Kann diese Funktion große Datensätze verarbeiten?**
-   - Ja, aber optimieren Sie die Leistung, indem Sie den Speicher wie besprochen effektiv verwalten.
-3. **Was passiert, wenn die Diagrammdaten leer sind?**
-   - Die Methode wird ohne Fehler ausgeführt, hat jedoch keine Auswirkungen auf die Visualisierung, bis die Daten aufgefüllt sind.
-4. **Ist dies mit anderen .NET-Frameworks kompatibel?**
-   - Aspose.Slides für .NET unterstützt mehrere .NET-Versionen. Beachten Sie die Kompatibilitätshinweise in der Dokumentation.
-5. **Wie kann ich zur ursprünglichen Zeilen-Spalten-Ausrichtung zurückkehren?**
-   - Wenden Sie die `SwitchRowColumn()` Methode erneut auf denselben Diagrammdaten.
+**Wie tausche ich Zeilen und Spalten in allen Diagrammen einer Präsentation?**  
+Gehen Sie jede Folie durch, identifizieren Sie Diagramme und wenden Sie `SwitchRowColumn()` Verfahren.
+
+**Kann diese Funktion große Datensätze verarbeiten?**  
+Ja, aber optimieren Sie die Leistung, indem Sie den Speicher wie besprochen effektiv verwalten.
+
+**Was passiert, wenn die Diagrammdaten leer sind?**  
+Die Methode wird ohne Fehler ausgeführt, hat jedoch keine Auswirkungen auf die Visualisierung, bis die Daten aufgefüllt sind.
+
+**Ist dies mit anderen .NET-Frameworks kompatibel?**  
+Aspose.Slides für .NET unterstützt mehrere .NET-Versionen. Beachten Sie die Kompatibilitätshinweise in der Dokumentation.
+
+**Wie kann ich zur ursprünglichen Zeilen-Spalten-Ausrichtung zurückkehren?**  
+Wenden Sie die `SwitchRowColumn()` Methode erneut auf denselben Diagrammdaten.
 
 ## Ressourcen
 

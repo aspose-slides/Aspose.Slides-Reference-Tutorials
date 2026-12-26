@@ -159,16 +159,20 @@ estas alturas, ya deberías estar bien preparado para añadir viñetas de imáge
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo empezar a utilizar Aspose.Slides?**
-   - Instale la biblioteca a través de pip y explore la [documentación](https://reference.aspose.com/slides/python-net/).
-2. **¿Puedo utilizar diferentes formatos de imagen para las viñetas?**
-   - Sí, siempre que sean compatibles con PowerPoint.
-3. **¿Qué debo hacer si mis imágenes no aparecen correctamente?**
-   - Verifique las rutas de archivos y asegúrese de que las imágenes se carguen correctamente.
-4. **¿Existe un límite en la cantidad de diapositivas que puedo modificar?**
-   - No hay un límite inherente, pero considere las implicaciones de rendimiento para presentaciones muy grandes.
-5. **¿Cómo puedo solucionar problemas con Aspose.Slides?**
-   - Consulte la [foro de soporte](https://forum.aspose.com/c/slides/11) o consulte la documentación para encontrar soluciones comunes.
+**¿Cómo puedo empezar a utilizar Aspose.Slides?**  
+Instale la biblioteca a través de pip y explore la [documentación](https://reference.aspose.com/slides/python-net/).
+
+**¿Puedo utilizar diferentes formatos de imagen para las viñetas?**  
+Sí, siempre que sean compatibles con PowerPoint.
+
+**¿Qué debo hacer si mis imágenes no aparecen correctamente?**  
+Verifique las rutas de archivos y asegúrese de que las imágenes se carguen correctamente.
+
+**¿Existe un límite en la cantidad de diapositivas que puedo modificar?**  
+No hay un límite inherente, pero considere las implicaciones de rendimiento para presentaciones muy grandes.
+
+**¿Cómo puedo solucionar problemas con Aspose.Slides?**  
+Consulte la [foro de soporte](https://forum.aspose.com/c/slides/11) o consulte la documentación para encontrar soluciones comunes.
 
 ## Recursos
 

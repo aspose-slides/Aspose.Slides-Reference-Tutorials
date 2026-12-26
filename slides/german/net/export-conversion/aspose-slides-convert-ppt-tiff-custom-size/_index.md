@@ -149,20 +149,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Techniken in Ihrem nächst
 
 ## FAQ-Bereich
 
-1. **Was ist der Standardkomprimierungstyp für die TIFF-Konvertierung?**
-   - Die Standardeinstellung ist LZW (Lempel-Ziv-Welch), ein Ausgleich zwischen Qualität und Dateigröße.
+**Was ist der Standardkomprimierungstyp für die TIFF-Konvertierung?**  
+Die Standardeinstellung ist LZW (Lempel-Ziv-Welch), ein Ausgleich zwischen Qualität und Dateigröße.
 
-2. **Kann ich die DPI-Einstellungen unabhängig anpassen?**
-   - Ja, `DpiX` Und `DpiY` ermöglichen Ihnen, die horizontale und vertikale DPI separat einzustellen.
+**Kann ich die DPI-Einstellungen unabhängig anpassen?**  
+Ja, `DpiX` Und `DpiY` ermöglichen Ihnen, die horizontale und vertikale DPI separat einzustellen.
 
-3. **Wie kann ich Foliennotizen in die TIFF-Ausgabe einbinden?**
-   - Verwenden `NotesCommentsLayoutingOptions` um Notizen am unteren Rand jeder Folie zu positionieren.
+**Wie kann ich Foliennotizen in die TIFF-Ausgabe einbinden?**  
+Verwenden `NotesCommentsLayoutingOptions` um Notizen am unteren Rand jeder Folie zu positionieren.
 
-4. **Was passiert, wenn meine TIFF-Ausgabedateien zu groß sind?**
-   - Erwägen Sie, die Auflösung (DPI) zu verringern oder die Komprimierungseinstellungen anzupassen.
+**Was passiert, wenn meine TIFF-Ausgabedateien zu groß sind?**  
+Erwägen Sie, die Auflösung (DPI) zu verringern oder die Komprimierungseinstellungen anzupassen.
 
-5. **Ist die Nutzung von Aspose.Slides für .NET kostenlos?**
-   - Zu Testzwecken steht eine temporäre Lizenz zur Verfügung. Für eine erweiterte Nutzung erwerben Sie eine Volllizenz.
+**Ist die Nutzung von Aspose.Slides für .NET kostenlos?**  
+Zu Testzwecken steht eine temporäre Lizenz zur Verfügung. Für eine erweiterte Nutzung erwerben Sie eine Volllizenz.
 
 ## Ressourcen
 

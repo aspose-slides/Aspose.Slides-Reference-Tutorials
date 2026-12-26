@@ -172,16 +172,20 @@ En este tutorial, aprendiste a crear directorios y a añadir formas a presentaci
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Java?**
-   - Es una potente biblioteca que permite a los desarrolladores crear, modificar y convertir presentaciones en Java.
-2. **¿Cómo manejo los errores al crear directorios?**
-   - Compruebe el valor de retorno de `mkdirs()` implementar la lógica de manejo de errores según sea necesario.
-3. **¿Puedo agregar otras formas además de rectángulos?**
-   - Sí, Aspose.Slides admite varios tipos de formas, como círculos, líneas y más.
-4. **¿Se requiere una licencia para utilizar Aspose.Slides para Java?**
-   - Si bien puedes comenzar con una prueba gratuita, se necesita una licencia para uso en producción sin limitaciones.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y explorar sus foros de soporte para obtener ayuda adicional.
+**¿Qué es Aspose.Slides para Java?**  
+Es una potente biblioteca que permite a los desarrolladores crear, modificar y convertir presentaciones en Java.
+
+**¿Cómo manejo los errores al crear directorios?**  
+Compruebe el valor de retorno de `mkdirs()` implementar la lógica de manejo de errores según sea necesario.
+
+**¿Puedo agregar otras formas además de rectángulos?**  
+Sí, Aspose.Slides admite varios tipos de formas, como círculos, líneas y más.
+
+**¿Se requiere una licencia para utilizar Aspose.Slides para Java?**  
+Si bien puedes comenzar con una prueba gratuita, se necesita una licencia para uso en producción sin limitaciones.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/slides/java/) y explorar sus foros de soporte para obtener ayuda adicional.
 
 ## Recursos
 

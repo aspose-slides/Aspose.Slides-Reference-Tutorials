@@ -139,16 +139,20 @@ Redo att prova själv? Genomför dessa steg och se hur de förbättrar dina doku
 
 ## FAQ-sektion
 
-1. **Kan jag exportera presentationer utan OLE-data med Aspose.Slides Python?**
-   - Ja, du kan ställa in `include_ole_data` till Falskt om OLE-objekt inte behövs i PDF-filen.
-2. **Finns det en gräns för storleken på PowerPoint-filerna jag kan bearbeta?**
-   - Det finns ingen specifik gräns, men större filer kan kräva mer minne och bearbetningstid.
-3. **Hur hanterar jag presentationer med flera inbäddade objekt?**
-   - Samma procedur gäller; se till att all OLE-data ingår i dina exportalternativ.
-4. **Kan den här metoden användas för att konvertera presentationer till andra format än PDF?**
-   - Aspose.Slides stöder olika format, även om specifika metoder kan variera.
-5. **Var kan jag hitta mer information om hur man hanterar komplexa presentationselement?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och API-referenser.
+**Kan jag exportera presentationer utan OLE-data med Aspose.Slides Python?**  
+Ja, du kan ställa in `include_ole_data` till Falskt om OLE-objekt inte behövs i PDF-filen.
+
+**Finns det en gräns för storleken på PowerPoint-filerna jag kan bearbeta?**  
+Det finns ingen specifik gräns, men större filer kan kräva mer minne och bearbetningstid.
+
+**Hur hanterar jag presentationer med flera inbäddade objekt?**  
+Samma procedur gäller; se till att all OLE-data ingår i dina exportalternativ.
+
+**Kan den här metoden användas för att konvertera presentationer till andra format än PDF?**  
+Aspose.Slides stöder olika format, även om specifika metoder kan variera.
+
+**Var kan jag hitta mer information om hur man hanterar komplexa presentationselement?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och API-referenser.
 
 ## Resurser
 

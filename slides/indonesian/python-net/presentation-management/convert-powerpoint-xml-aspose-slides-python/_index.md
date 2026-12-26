@@ -151,16 +151,21 @@ Anda telah mempelajari cara mengonversi file PowerPoint ke XML, memuat presentas
 Siap untuk mencobanya? Mulailah menerapkan dan lihat bagaimana Aspose.Slides dapat memperlancar alur kerja Anda!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Digunakan untuk mengelola berkas PowerPoint secara terprogram, termasuk mengonversi format dan memanipulasi slide.
-2. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, Anda dapat mencoba versi uji coba gratis untuk menjelajahi fitur-fiturnya.
-3. **Bagaimana cara mengonversi presentasi ke format file lain?**
-   - Gunakan `save` metode dengan parameter berbeda di `SaveFormat` kelas.
-4. **Apa saja kesalahan umum saat menggunakan Aspose.Slides?**
-   - Masalah umum meliputi spesifikasi jalur yang salah dan pengecualian yang tidak tertangani selama operasi file.
-5. **Bisakah saya menambahkan konten khusus ke slide baru?**
-   - Ya, Anda dapat menyesuaikan slide dengan menambahkan bentuk, teks, atau elemen lain secara terprogram.
+
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Digunakan untuk mengelola berkas PowerPoint secara terprogram, termasuk mengonversi format dan memanipulasi slide.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, Anda dapat mencoba versi uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Bagaimana cara mengonversi presentasi ke format file lain?**  
+Gunakan `save` metode dengan parameter berbeda di `SaveFormat` kelas.
+
+**Apa saja kesalahan umum saat menggunakan Aspose.Slides?**  
+Masalah umum meliputi spesifikasi jalur yang salah dan pengecualian yang tidak tertangani selama operasi file.
+
+**Bisakah saya menambahkan konten khusus ke slide baru?**  
+Ya, Anda dapat menyesuaikan slide dengan menambahkan bentuk, teks, atau elemen lain secara terprogram.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

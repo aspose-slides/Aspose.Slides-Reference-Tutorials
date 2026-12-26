@@ -160,16 +160,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Áp dụng các kỹ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể sử dụng Aspose.Slides với hình ảnh có bất kỳ kích thước nào không?**
-   - Có, nhưng việc tối ưu hóa kích thước hình ảnh có thể nâng cao hiệu suất.
-4. **Độ lệch giãn được sử dụng để làm gì?**
-   - Chúng điều chỉnh cách hình ảnh vừa với ranh giới của hình dạng trong trang chiếu của bạn.
-5. **Có hỗ trợ nào nếu tôi gặp vấn đề không?**
-   - Kiểm tra diễn đàn cộng đồng Aspose hoặc tài liệu chính thức của họ để được trợ giúp.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng Aspose.Slides với hình ảnh có bất kỳ kích thước nào không?**  
+Có, nhưng việc tối ưu hóa kích thước hình ảnh có thể nâng cao hiệu suất.
+
+**Độ lệch giãn được sử dụng để làm gì?**  
+Chúng điều chỉnh cách hình ảnh vừa với ranh giới của hình dạng trong trang chiếu của bạn.
+
+**Có hỗ trợ nào nếu tôi gặp vấn đề không?**  
+Kiểm tra diễn đàn cộng đồng Aspose hoặc tài liệu chính thức của họ để được trợ giúp.
 
 ## Tài nguyên
 

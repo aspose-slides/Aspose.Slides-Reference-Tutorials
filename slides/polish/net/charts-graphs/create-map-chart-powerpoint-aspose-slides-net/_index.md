@@ -133,16 +133,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak utworzyć interaktywny wykres m
 Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Zacznij wdrażać wykresy map już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for .NET?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
-2. **Czy mogę używać Aspose.Slides za darmo?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
-3. **Jak dodać punkty danych do wykresu mapy?**
-   - Wykorzystaj `ChartDataWorkbook` sprzeciwiasz się skojarzeniu punktów danych z jednostkami geograficznymi w swojej serii.
-4. **Jakie są najczęstsze problemy występujące przy tworzeniu wykresów?**
-   - Upewnij się, że posiadasz dokładne dane i sprawdź, czy w kodzie nie brakuje żadnych odniesień lub niepoprawnych konfiguracji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Do czego służy Aspose.Slides for .NET?**  
+To potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie prezentacji PowerPoint.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
+
+**Jak dodać punkty danych do wykresu mapy?**  
+Wykorzystaj `ChartDataWorkbook` sprzeciwiasz się skojarzeniu punktów danych z jednostkami geograficznymi w swojej serii.
+
+**Jakie są najczęstsze problemy występujące przy tworzeniu wykresów?**  
+Upewnij się, że posiadasz dokładne dane i sprawdź, czy w kodzie nie brakuje żadnych odniesień lub niepoprawnych konfiguracji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/slides/net/

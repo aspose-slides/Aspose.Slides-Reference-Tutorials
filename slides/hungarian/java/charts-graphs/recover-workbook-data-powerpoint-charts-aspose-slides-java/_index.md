@@ -136,16 +136,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz vissza munkafüzetadat
 **Cselekvésre ösztönzés**Próbáld ki ezt a megoldást a következő PowerPoint-projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Visszaállíthatom a munkafüzet adatait a PowerPoint összes verziójában található diagramokból?**
-   - Igen, amennyiben tartalmaznak diagram gyorsítótár adatokat.
-2. **Mi van, ha a prezentációimban nincsenek beágyazott munkafüzetek?**
-   - A funkció egyszerűen kihagyja a helyreállítási folyamatot.
-3. **Hogyan kezelhetek nagyméretű, több diagramot tartalmazó prezentációkat?**
-   - Optimalizálja Java környezetét és hatékonyan kezelje az erőforrásokat.
-4. **Lehetséges automatizálni ezt a helyreállítási folyamatot kötegelt fájlok esetén?**
-   - Mindenképpen integráld ezeket a lépéseket egy szkriptbe vagy alkalmazásba a kötegelt feldolgozáshoz.
-5. **Mit tegyek, ha hibákat tapasztalok a betöltési folyamat során?**
-   - Ellenőrizd a LoadOptions konfigurációját, és győződj meg arról, hogy minden függőség megfelelően van beállítva.
+
+**Visszaállíthatom a munkafüzet adatait a PowerPoint összes verziójában található diagramokból?**  
+Igen, amennyiben tartalmaznak diagram gyorsítótár adatokat.
+
+**Mi van, ha a prezentációimban nincsenek beágyazott munkafüzetek?**  
+A funkció egyszerűen kihagyja a helyreállítási folyamatot.
+
+**Hogyan kezelhetek nagyméretű, több diagramot tartalmazó prezentációkat?**  
+Optimalizálja Java környezetét és hatékonyan kezelje az erőforrásokat.
+
+**Lehetséges automatizálni ezt a helyreállítási folyamatot kötegelt fájlok esetén?**  
+Mindenképpen integráld ezeket a lépéseket egy szkriptbe vagy alkalmazásba a kötegelt feldolgozáshoz.
+
+**Mit tegyek, ha hibákat tapasztalok a betöltési folyamat során?**  
+Ellenőrizd a LoadOptions konfigurációját, és győződj meg arról, hogy minden függőség megfelelően van beállítva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

@@ -122,16 +122,20 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel ustawienia prezentacji PowerPoint jako zalecanej tylko do odczytu?**
-   - Oznacza to, że dokumentu nie należy edytować, zapewniając tym samym dodatkową ochronę przed nieautoryzowanymi zmianami.
-2. **Jak mogę zakupić licencję Aspose.Slides do rozszerzonego użytkowania?**
-   - Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) w celu uzyskania informacji o opcjach licencjonowania.
-3. **Czy ta funkcja działa w przypadku dużych prezentacji?**
-   - Tak, ale rozważ optymalizację wydajności, tak jak omówiono w tym samouczku.
-4. **Czy istnieje sposób na ścisłe wymuszenie statusu „tylko do odczytu”?**
-   - Za pomocą funkcji menedżera ochrony Aspose.Slides możesz skonfigurować ustawienia ścisłej ochrony.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**
-   - Przeglądaj dokumentację na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
+**Jaki jest cel ustawienia prezentacji PowerPoint jako zalecanej tylko do odczytu?**  
+Oznacza to, że dokumentu nie należy edytować, zapewniając tym samym dodatkową ochronę przed nieautoryzowanymi zmianami.
+
+**Jak mogę zakupić licencję Aspose.Slides do rozszerzonego użytkowania?**  
+Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) w celu uzyskania informacji o opcjach licencjonowania.
+
+**Czy ta funkcja działa w przypadku dużych prezentacji?**  
+Tak, ale rozważ optymalizację wydajności, tak jak omówiono w tym samouczku.
+
+**Czy istnieje sposób na ścisłe wymuszenie statusu „tylko do odczytu”?**  
+Za pomocą funkcji menedżera ochrony Aspose.Slides możesz skonfigurować ustawienia ścisłej ochrony.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
+Przeglądaj dokumentację na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

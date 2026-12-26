@@ -122,16 +122,20 @@ Jelajahi lebih jauh fitur-fitur pustaka Aspose.Slides untuk membuka lebih banyak
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar?**
-   - Optimalkan opsi GIF dan pertimbangkan untuk mengelompokkan proses konversi Anda.
-2. **Bisakah saya mengonversi slide tertentu saja?**
-   - Ya, gunakan indeks slide untuk memilih slide tertentu untuk konversi.
-3. **Apakah ada batasan jumlah slide dalam GIF?**
-   - Walaupun Aspose.Slides tidak memaksakan batasan yang jelas, kinerja dapat menurun jika jumlah slide sangat besar.
-4. **Format file apa yang didukung Aspose.Slides?**
-   - Selain PPTX, ia mendukung berbagai format termasuk PDF dan gambar.
-5. **Bagaimana cara memecahkan masalah kesalahan dalam konversi?**
-   - Periksa pengaturan perpustakaan Anda dan pastikan jalur ke file ditentukan dengan benar.
+**Bagaimana cara menangani presentasi besar?**  
+Optimalkan opsi GIF dan pertimbangkan untuk mengelompokkan proses konversi Anda.
+
+**Bisakah saya mengonversi slide tertentu saja?**  
+Ya, gunakan indeks slide untuk memilih slide tertentu untuk konversi.
+
+**Apakah ada batasan jumlah slide dalam GIF?**  
+Walaupun Aspose.Slides tidak memaksakan batasan yang jelas, kinerja dapat menurun jika jumlah slide sangat besar.
+
+**Format file apa yang didukung Aspose.Slides?**  
+Selain PPTX, ia mendukung berbagai format termasuk PDF dan gambar.
+
+**Bagaimana cara memecahkan masalah kesalahan dalam konversi?**  
+Periksa pengaturan perpustakaan Anda dan pastikan jalur ke file ditentukan dengan benar.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -169,7 +169,9 @@ Kini Anda memiliki dasar yang kuat untuk membuat, menyesuaikan, dan menyimpan di
 **Langkah Berikutnya**: Bereksperimenlah dengan konfigurasi bagan yang berbeda atau jelajahi fitur tambahan dalam Aspose.Slides untuk menyesuaikan presentasi Anda lebih lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
-2. **Bisakah saya menggunakan pustaka ini dengan tipe bagan lain?**
-   - Ya, Aspose.Slides mendukung berbagai jenis bagan; lihat dokumentasi untuk detail lebih lanjut.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+
+**Bisakah saya menggunakan pustaka ini dengan tipe bagan lain?**  
+Ya, Aspose.Slides mendukung berbagai jenis bagan; lihat dokumentasi untuk detail lebih lanjut.

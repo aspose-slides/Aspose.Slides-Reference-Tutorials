@@ -190,20 +190,20 @@ Setelah Anda mempelajari cara mengonfigurasi kolom teks menggunakan Aspose.Slide
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Slides untuk Java dengan bahasa pemrograman lain?**
-   Ya, Aspose menyediakan pustaka untuk berbagai bahasa, termasuk .NET dan C++.
+**Dapatkah saya menggunakan Aspose.Slides untuk Java dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai bahasa, termasuk .NET dan C++.
 
-2. **Apa kegunaan utama kolom teks dalam presentasi?**
-   Kolom teks membantu mengatur konten dengan rapi pada satu slide, membuatnya lebih mudah dibaca dan data disajikan dengan jelas.
+**Apa kegunaan utama kolom teks dalam presentasi?**  
+Kolom teks membantu mengatur konten dengan rapi pada satu slide, membuatnya lebih mudah dibaca dan data disajikan dengan jelas.
 
-3. **Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   Mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas atau hubungi Aspose langsung melalui [halaman dukungan](https://purchase.aspose.com/support).
+**Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas atau hubungi Aspose langsung melalui [halaman dukungan](https://purchase.aspose.com/support).
 
-4. **Apakah ada batasan jumlah kolom yang dapat saya atur dalam bingkai teks?**
-   Meskipun batasan praktis bergantung pada kasus penggunaan spesifik Anda, pustaka menangani beberapa kolom secara efisien.
+**Apakah ada batasan jumlah kolom yang dapat saya atur dalam bingkai teks?**  
+Meskipun batasan praktis bergantung pada kasus penggunaan spesifik Anda, pustaka menangani beberapa kolom secara efisien.
 
-5. **Bagaimana cara memperbarui versi pustaka Aspose.Slides saya?**
-   Ikuti langkah-langkah instalasi di atas untuk Maven atau Gradle untuk memastikan Anda memiliki versi terbaru dari [Aspose merilis](https://releases.aspose.com/slides/java/).
+**Bagaimana cara memperbarui versi pustaka Aspose.Slides saya?**  
+Ikuti langkah-langkah instalasi di atas untuk Maven atau Gradle untuk memastikan Anda memiliki versi terbaru dari [Aspose merilis](https://releases.aspose.com/slides/java/).
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

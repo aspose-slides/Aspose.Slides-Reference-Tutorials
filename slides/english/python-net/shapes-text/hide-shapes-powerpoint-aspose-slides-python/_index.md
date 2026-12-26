@@ -156,20 +156,20 @@ As a next step, explore other features provided by Aspose.Slides to automate and
 
 ## FAQ Section
 
-1. **What is alternative text in Aspose.Slides?**
-   - Alternative text acts as an identifier for shapes within a slide, allowing you to reference and manipulate them programmatically.
+**What is alternative text in Aspose.Slides?**  
+Alternative text acts as an identifier for shapes within a slide, allowing you to reference and manipulate them programmatically.
 
-2. **Can I hide multiple shapes at once based on different criteria?**
-   - Yes, iterate through the shapes collection with specific conditions to hide multiple shapes simultaneously.
+**Can I hide multiple shapes at once based on different criteria?**  
+Yes, iterate through the shapes collection with specific conditions to hide multiple shapes simultaneously.
 
-3. **Is it possible to unhide shapes using Aspose.Slides for Python?**
-   - Absolutely! Set the `hidden` property of a shape back to `False` to make it visible again.
+**Is it possible to unhide shapes using Aspose.Slides for Python?**  
+Absolutely! Set the `hidden` property of a shape back to `False` to make it visible again.
 
-4. **How do I handle exceptions when saving presentations?**
-   - Use try-except blocks around your save operation to catch and manage any potential errors effectively.
+**How do I handle exceptions when saving presentations?**  
+Use try-except blocks around your save operation to catch and manage any potential errors effectively.
 
-5. **Can Aspose.Slides work with other file formats besides PPTX?**
-   - Yes, Aspose.Slides supports a variety of presentation formats, including PPT, PDF, and more.
+**Can Aspose.Slides work with other file formats besides PPTX?**  
+Yes, Aspose.Slides supports a variety of presentation formats, including PPT, PDF, and more.
 
 ## Resources
 

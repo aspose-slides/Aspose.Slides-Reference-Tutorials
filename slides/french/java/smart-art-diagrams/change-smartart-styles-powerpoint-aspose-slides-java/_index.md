@@ -139,16 +139,21 @@ En suivant ce tutoriel, vous avez appris à utiliser Aspose.Slides pour Java pou
 - Rejoignez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour discuter d'idées et obtenir du soutien.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Java ?**
-   - Une bibliothèque puissante qui vous permet de créer, modifier et convertir des présentations PowerPoint par programmation en Java.
-2. **Puis-je modifier d’autres éléments en plus des styles SmartArt ?**
-   - Oui, Aspose.Slides prend en charge une large gamme d’options de personnalisation pour divers éléments de présentation.
-3. **Comment résoudre les problèmes de chargement des présentations ?**
-   - Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations nécessaires pour accéder aux fichiers.
-4. **Quelles sont les meilleures pratiques pour utiliser Aspose.Slides dans les grands projets ?**
-   - Optimisez l’utilisation des ressources en gérant efficacement la mémoire et en supprimant rapidement les objets.
-5. **Où puis-je trouver plus d’exemples et de tutoriels ?**
-   - Visitez le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
+
+**Qu'est-ce qu'Aspose.Slides pour Java ?**  
+Une bibliothèque puissante qui vous permet de créer, modifier et convertir des présentations PowerPoint par programmation en Java.
+
+**Puis-je modifier d’autres éléments en plus des styles SmartArt ?**  
+Oui, Aspose.Slides prend en charge une large gamme d’options de personnalisation pour divers éléments de présentation.
+
+**Comment résoudre les problèmes de chargement des présentations ?**  
+Assurez-vous que le chemin du fichier est correct et que vous disposez des autorisations nécessaires pour accéder aux fichiers.
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Slides dans les grands projets ?**  
+Optimisez l’utilisation des ressources en gérant efficacement la mémoire et en supprimant rapidement les objets.
+
+**Où puis-je trouver plus d’exemples et de tutoriels ?**  
+Visitez le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

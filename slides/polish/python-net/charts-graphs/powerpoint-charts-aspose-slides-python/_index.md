@@ -164,16 +164,21 @@ Nauczyłeś się, jak inicjować prezentację PowerPoint, dodawać i formatować
 **Wezwanie do działania**:Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie i przekonaj się na własnej skórze, jak automatyzacja może podnieść jakość Twoich prezentacji!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, możesz używać programu na podstawie licencji tymczasowej w celach ewaluacyjnych lub zakupić pełną licencję.
-2. **Jak formatować różne typy wykresów za pomocą Aspose.Slides?**
-   - Aby zapoznać się ze szczegółowymi metodami dotyczącymi każdego typu wykresu i jego opcji formatowania, należy zapoznać się z dokumentacją.
-3. **Czy można zautomatyzować inne elementy w programie PowerPoint za pomocą Aspose.Slides?**
-   - Oczywiście! Możesz manipulować polami tekstowymi, obrazami, kształtami i nie tylko.
-4. **Co zrobić, jeśli podczas zapisywania prezentacji wystąpią błędy?**
-   - Upewnij się, że ścieżka wyjściowa jest poprawna i zapisywalna. Sprawdź, czy nie wystąpiły jakieś wyjątki podczas `save()` wykonanie metody.
-5. **Czy Aspose.Slides można zintegrować z aplikacjami internetowymi?**
-   - Tak, można go używać w skryptach Python po stronie serwera w celu generowania lub modyfikowania prezentacji „w locie”.
+
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, możesz używać programu na podstawie licencji tymczasowej w celach ewaluacyjnych lub zakupić pełną licencję.
+
+**Jak formatować różne typy wykresów za pomocą Aspose.Slides?**  
+Aby zapoznać się ze szczegółowymi metodami dotyczącymi każdego typu wykresu i jego opcji formatowania, należy zapoznać się z dokumentacją.
+
+**Czy można zautomatyzować inne elementy w programie PowerPoint za pomocą Aspose.Slides?**  
+Oczywiście! Możesz manipulować polami tekstowymi, obrazami, kształtami i nie tylko.
+
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpią błędy?**  
+Upewnij się, że ścieżka wyjściowa jest poprawna i zapisywalna. Sprawdź, czy nie wystąpiły jakieś wyjątki podczas `save()` wykonanie metody.
+
+**Czy Aspose.Slides można zintegrować z aplikacjami internetowymi?**  
+Tak, można go używać w skryptach Python po stronie serwera w celu generowania lub modyfikowania prezentacji „w locie”.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

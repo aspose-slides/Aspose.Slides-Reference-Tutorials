@@ -119,16 +119,21 @@ Experimenteer nog verder met andere functies van Aspose.Slides, zoals dia-overga
 Klaar om toe te passen wat je hebt geleerd? Begin met het implementeren van deze technieken in je volgende project!
 
 ## FAQ-sectie
-1. **Hoe voeg ik een nieuw lettertype toe?**
-   - Gebruik `FontData` om het nieuwe lettertype te specificeren en toe te passen op gedeelten zoals hierboven weergegeven.
-2. **Kan ik de tekstkleur van meerdere gedeelten tegelijk wijzigen?**
-   - Ja, u kunt door delen van een alinea of dia bladeren om wijzigingen collectief toe te passen.
-3. **Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**
-   - Zorg ervoor dat het bestandspad correct is en dat u schrijfrechten hebt.
-4. **Hoe ga ik om met problemen met de beschikbaarheid van lettertypen?**
-   - Controleer of de lettertypen op uw systeem zijn geïnstalleerd. Gebruik anders de terugvalopties in Aspose.Slides.
-5. **Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**
-   - Hoewel er geen directe voorbeelden beschikbaar zijn, kunt u presentaties handmatig openen in PowerPoint nadat u programmatische wijzigingen hebt aangebracht om ze te controleren.
+
+**Hoe voeg ik een nieuw lettertype toe?**  
+Gebruik `FontData` om het nieuwe lettertype te specificeren en toe te passen op gedeelten zoals hierboven weergegeven.
+
+**Kan ik de tekstkleur van meerdere gedeelten tegelijk wijzigen?**  
+Ja, u kunt door delen van een alinea of dia bladeren om wijzigingen collectief toe te passen.
+
+**Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**  
+Zorg ervoor dat het bestandspad correct is en dat u schrijfrechten hebt.
+
+**Hoe ga ik om met problemen met de beschikbaarheid van lettertypen?**  
+Controleer of de lettertypen op uw systeem zijn geïnstalleerd. Gebruik anders de terugvalopties in Aspose.Slides.
+
+**Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**  
+Hoewel er geen directe voorbeelden beschikbaar zijn, kunt u presentaties handmatig openen in PowerPoint nadat u programmatische wijzigingen hebt aangebracht om ze te controleren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

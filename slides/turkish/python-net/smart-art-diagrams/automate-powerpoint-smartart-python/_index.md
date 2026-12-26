@@ -113,16 +113,22 @@ Aspose.Slides kullanırken en iyi performansı sağlamak için:
 Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint'te SmartArt grafiklerinin oluşturulmasını ve değiştirilmesini nasıl otomatikleştireceğinizi öğrendiniz. Bu beceri, iş akışınızı önemli ölçüde kolaylaştırabilir ve manuel biçimlendirme yerine içeriğe odaklanmanızı sağlar. 
 **Sonraki Adımlar:** Sunumlarınızı daha da zenginleştirmek için slayt geçişleri veya animasyon efektleri gibi Aspose.Slides'ın diğer özelliklerini keşfedin.
 ## SSS Bölümü
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Pip'i kullanın: `pip install aspose.slides`
-2. **Bir sunumdaki mevcut SmartArt'ı değiştirebilir miyim?**
-   - Evet, mevcut SmartArt grafiklerindeki düğümlere erişebilir ve onları düzenleyebilirsiniz.
-3. **Aspose.Slides'ı Python ile kullanmak için en iyi uygulamalar nelerdir?**
-   - Kaynakları her zaman verimli bir şekilde yönetin ve uygun nesne imha tekniklerini izleyin.
-4. **Diğer PowerPoint formatları için destek var mı?**
-   - Evet, Aspose.Slides PPTX, PDF gibi çeşitli formatları destekler.
-5. **Geçici ehliyet nasıl alabilirim?**
-   - Ziyaret edin [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`
+
+**Bir sunumdaki mevcut SmartArt'ı değiştirebilir miyim?**  
+Evet, mevcut SmartArt grafiklerindeki düğümlere erişebilir ve onları düzenleyebilirsiniz.
+
+**Aspose.Slides'ı Python ile kullanmak için en iyi uygulamalar nelerdir?**  
+Kaynakları her zaman verimli bir şekilde yönetin ve uygun nesne imha tekniklerini izleyin.
+
+**Diğer PowerPoint formatları için destek var mı?**  
+Evet, Aspose.Slides PPTX, PDF gibi çeşitli formatları destekler.
+
+**Geçici ehliyet nasıl alabilirim?**  
+Ziyaret edin [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
 ## Kaynaklar
 - **Belgeler:** [Python Belgeleri için Aspose Slaytları](https://reference.aspose.com/slides/python-net/)
 - **İndirmek:** [Python için Aspose Slaytları İndirmeleri](https://releases.aspose.com/slides/python-net/)

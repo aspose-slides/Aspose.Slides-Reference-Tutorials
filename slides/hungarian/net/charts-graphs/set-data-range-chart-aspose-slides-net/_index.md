@@ -116,16 +116,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be programozottan 
 Készen áll a megvalósításra? Próbálja ki a megoldást még ma, és egyszerűsítse prezentációi frissítéseit!
 
 ## GYIK szekció
-1. **Mi van, ha a diagramom nincs az első dián?**
-   - Diaindex beállítása `presentation.Slides[index]` ennek megfelelően.
-2. **Beállíthatok tartományokat több diagramhoz egyszerre?**
-   - Igen, ismételje meg az egyes diagramobjektumokat, és alkalmazza `SetRange`.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Slides-ban?**
-   - Bontsd le az adatokat kisebb részekre, vagy optimalizáld a feldolgozási logikádat.
-4. **Lehetséges az Excelt közvetlenül az Aspose.Slides-szal összekapcsolni?**
-   - Jelenleg manuálisan kell beállítania a tartományt a fent látható módon.
-5. **Milyen gyakori problémák merülnek fel a diagram adattartományainak beállításakor?**
-   - Gyakori problémák közé tartozik a helytelen tartományszintaxis és a helytelenül azonosított diaindexek.
+
+**Mi van, ha a diagramom nincs az első dián?**  
+Diaindex beállítása `presentation.Slides[index]` ennek megfelelően.
+
+**Beállíthatok tartományokat több diagramhoz egyszerre?**  
+Igen, ismételje meg az egyes diagramobjektumokat, és alkalmazza `SetRange`.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Slides-ban?**  
+Bontsd le az adatokat kisebb részekre, vagy optimalizáld a feldolgozási logikádat.
+
+**Lehetséges az Excelt közvetlenül az Aspose.Slides-szal összekapcsolni?**  
+Jelenleg manuálisan kell beállítania a tartományt a fent látható módon.
+
+**Milyen gyakori problémák merülnek fel a diagram adattartományainak beállításakor?**  
+Gyakori problémák közé tartozik a helytelen tartományszintaxis és a helytelenül azonosított diaindexek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/)

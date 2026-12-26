@@ -156,16 +156,20 @@ Redo att implementera? Fördjupa dig i koden och se den i praktiken!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java-program.
-2. **Hur konfigurerar jag Aspose.Slides i mitt projekt?**
-   - Följ instruktionerna för Maven- eller Gradle-beroenden ovan.
-3. **Kan jag använda Aspose.Slides utan att köpa något?**
-   - Ja, börja med en gratis provperiod för att utforska dess funktioner.
-4. **Vad ska jag göra om lösenordsverifieringen misslyckas?**
-   - Se till att sökvägen och lösenordet är korrekta. Kontrollera om det finns vanliga fel som stavfel eller felaktiga sökvägar till filer.
-5. **Hur hanterar Aspose.Slides stora presentationer?**
-   - Den är optimerad för prestanda, men övervaka alltid resursanvändningen under bearbetningen.
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-presentationer i Java-program.
+
+**Hur konfigurerar jag Aspose.Slides i mitt projekt?**  
+Följ instruktionerna för Maven- eller Gradle-beroenden ovan.
+
+**Kan jag använda Aspose.Slides utan att köpa något?**  
+Ja, börja med en gratis provperiod för att utforska dess funktioner.
+
+**Vad ska jag göra om lösenordsverifieringen misslyckas?**  
+Se till att sökvägen och lösenordet är korrekta. Kontrollera om det finns vanliga fel som stavfel eller felaktiga sökvägar till filer.
+
+**Hur hanterar Aspose.Slides stora presentationer?**  
+Den är optimerad för prestanda, men övervaka alltid resursanvändningen under bearbetningen.
 
 ## Resurser
 

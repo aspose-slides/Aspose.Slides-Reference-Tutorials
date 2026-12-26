@@ -147,16 +147,20 @@ Prêt à automatiser vos modifications de présentation ? Implémentez cette so
 
 ## Section FAQ
 
-1. **Puis-je modifier le texte des nœuds sur plusieurs diapositives à la fois ?**
-   - Oui, parcourez les formes de chaque diapositive pour appliquer les modifications nécessaires.
-2. **Comment gérer différentes mises en page SmartArt ?**
-   - Utilisez le bon `SmartArtLayoutType` lors de l'ajout de votre graphique SmartArt.
-3. **Que faire si ma présentation est protégée par un mot de passe ?**
-   - Assurez-vous d’avoir le mot de passe ou les autorisations corrects pour modifier la présentation.
-4. **Est-il possible de modifier le texte d'autres éléments à l'aide d'Aspose.Slides ?**
-   - Absolument ! Vous pouvez manipuler des zones de texte, des graphiques et bien plus encore avec Aspose.Slides.
-5. **Que se passe-t-il si j'oublie de me débarrasser de mon objet de présentation ?**
-   - Le fait de ne pas éliminer les ressources peut entraîner des fuites de mémoire. Assurez-vous donc toujours que les ressources sont libérées.
+**Puis-je modifier le texte des nœuds sur plusieurs diapositives à la fois ?**  
+Oui, parcourez les formes de chaque diapositive pour appliquer les modifications nécessaires.
+
+**Comment gérer différentes mises en page SmartArt ?**  
+Utilisez le bon `SmartArtLayoutType` lors de l'ajout de votre graphique SmartArt.
+
+**Que faire si ma présentation est protégée par un mot de passe ?**  
+Assurez-vous d’avoir le mot de passe ou les autorisations corrects pour modifier la présentation.
+
+**Est-il possible de modifier le texte d'autres éléments à l'aide d'Aspose.Slides ?**  
+Absolument ! Vous pouvez manipuler des zones de texte, des graphiques et bien plus encore avec Aspose.Slides.
+
+**Que se passe-t-il si j'oublie de me débarrasser de mon objet de présentation ?**  
+Le fait de ne pas éliminer les ressources peut entraîner des fuites de mémoire. Assurez-vous donc toujours que les ressources sont libérées.
 
 ## Ressources
 

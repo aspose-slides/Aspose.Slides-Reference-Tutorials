@@ -185,20 +185,21 @@ Dengan Aspose.Slides untuk Python, penyesuaian legenda dan sumbu bagan di PowerP
 Untuk penjelajahan lebih jauh, pelajari fitur-fitur Aspose.Slides yang lebih canggih atau bereksperimenlah dengan tipe bagan lain untuk memperluas keterampilan presentasi Anda.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Slides pada beberapa sistem operasi?**
-   - Ya! Kompatibel dengan Windows, macOS, dan Linux.
-   
-2. **Bagaimana jika ukuran font tidak berubah seperti yang diharapkan?**
-   - Pastikan Anda memodifikasi objek legenda yang benar dan presentasi Anda disimpan.
 
-3. **Bagaimana cara mengotomatiskan pembaruan bagan dari sumber data?**
-   - Pertimbangkan untuk mengintegrasikan Aspose.Slides dengan pustaka Python seperti pandas untuk manipulasi data.
+**Dapatkah saya menggunakan Aspose.Slides pada beberapa sistem operasi?**  
+Ya! Kompatibel dengan Windows, macOS, dan Linux.
 
-4. **Apakah ada dukungan untuk tipe bagan lain selain kolom berkelompok?**
-   - Tentu saja! Jelajahi berbagai `ChartType` dalam dokumentasi Aspose.
+**Bagaimana jika ukuran font tidak berubah seperti yang diharapkan?**  
+Pastikan Anda memodifikasi objek legenda yang benar dan presentasi Anda disimpan.
 
-5. **Apa yang harus saya lakukan jika lisensi saya tidak berlaku dengan benar?**
-   - Verifikasi bahwa berkas lisensi Anda direferensikan dengan benar dalam skrip Anda dan periksa setiap pesan kesalahan untuk mencari petunjuk.
+**Bagaimana cara mengotomatiskan pembaruan bagan dari sumber data?**  
+Pertimbangkan untuk mengintegrasikan Aspose.Slides dengan pustaka Python seperti pandas untuk manipulasi data.
+
+**Apakah ada dukungan untuk tipe bagan lain selain kolom berkelompok?**  
+Tentu saja! Jelajahi berbagai `ChartType` dalam dokumentasi Aspose.
+
+**Apa yang harus saya lakukan jika lisensi saya tidak berlaku dengan benar?**  
+Verifikasi bahwa berkas lisensi Anda direferensikan dengan benar dalam skrip Anda dan periksa setiap pesan kesalahan untuk mencari petunjuk.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

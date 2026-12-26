@@ -149,16 +149,21 @@ Ez az útmutató végigvezetett egy prezentációs objektum inicializálásán, 
 Készen állsz kipróbálni? Csapj bele, és kezdd el átalakítani prezentációidat még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Használjon streamelést vagy adatfolyam-feldolgozást a memóriahasználat hatékony kezeléséhez.
-2. **Testreszabhatom az animációkat bizonyos alakzatokhoz?**
-   - Igen, fedezd fel a `Shape` osztálymetódusok az animációs beállítások finomhangolásához.
-3. **Van mód a HTML5 kimenet előnézetére mentés előtt?**
-   - Bár az Aspose.Slides nem biztosít közvetlen előnézeteket, a prezentáció egyes részeit renderelheti a kimenetek teszteléséhez.
-4. **Milyen rendszerkövetelmények vannak az Aspose.Slides Java alkalmazások futtatásához?**
-   - Győződjön meg arról, hogy a JDK16 vagy újabb verzió telepítve van, és megfelelően konfigurálva van a build környezetében.
-5. **Integrálhatom ezt a megoldást egy CI/CD folyamatba?**
-   - Természetesen használj Maven vagy Gradle szkripteket a konverziós feladatok automatizálására a fejlesztési munkafolyamaton belül.
+
+**Hogyan kezelhetek hatékonyan nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Használjon streamelést vagy adatfolyam-feldolgozást a memóriahasználat hatékony kezeléséhez.
+
+**Testreszabhatom az animációkat bizonyos alakzatokhoz?**  
+Igen, fedezd fel a `Shape` osztálymetódusok az animációs beállítások finomhangolásához.
+
+**Van mód a HTML5 kimenet előnézetére mentés előtt?**  
+Bár az Aspose.Slides nem biztosít közvetlen előnézeteket, a prezentáció egyes részeit renderelheti a kimenetek teszteléséhez.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides Java alkalmazások futtatásához?**  
+Győződjön meg arról, hogy a JDK16 vagy újabb verzió telepítve van, és megfelelően konfigurálva van a build környezetében.
+
+**Integrálhatom ezt a megoldást egy CI/CD folyamatba?**  
+Természetesen használj Maven vagy Gradle szkripteket a konverziós feladatok automatizálására a fejlesztési munkafolyamaton belül.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

@@ -181,20 +181,20 @@ Redo att skapa fängslande bildspel? Börja implementera dessa tekniker idag!
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora presentationer effektivt i Aspose.Slides?**
-   - Optimera minnesanvändningen genom att kassera onödiga objekt och minska antalet kloner där det är möjligt.
+**Hur hanterar jag stora presentationer effektivt i Aspose.Slides?**  
+Optimera minnesanvändningen genom att kassera onödiga objekt och minska antalet kloner där det är möjligt.
 
-2. **Kan jag använda anpassade tidsinställningar för bildövergångar?**
-   - Ja, genom att ställa in `UseTimings` till falskt, du kan styra övergångslängder manuellt.
+**Kan jag använda anpassade tidsinställningar för bildövergångar?**  
+Ja, genom att ställa in `UseTimings` till falskt, du kan styra övergångslängder manuellt.
 
-3. **Är det möjligt att ändra pennfärger dynamiskt under en presentation?**
-   - Ändra `PenColor` egenskapen innan du sparar eller visar bilder efter behov.
+**Är det möjligt att ändra pennfärger dynamiskt under en presentation?**  
+Ändra `PenColor` egenskapen innan du sparar eller visar bilder efter behov.
 
-4. **Vad händer om jag behöver spara presentationer i andra format än PPTX?**
-   - Aspose.Slides stöder flera format; använd lämpliga `SaveFormat` uppräkningsvärde.
+**Vad händer om jag behöver spara presentationer i andra format än PPTX?**  
+Aspose.Slides stöder flera format; använd lämpliga `SaveFormat` uppräkningsvärde.
 
-5. **Hur får jag en tillfällig licens för utökad utvärdering?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
+**Hur får jag en tillfällig licens för utökad utvärdering?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
 
 ## Resurser
 

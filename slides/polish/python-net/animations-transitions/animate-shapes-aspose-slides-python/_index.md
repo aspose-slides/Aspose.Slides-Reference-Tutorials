@@ -169,13 +169,18 @@ W tym samouczku nauczyłeś się, jak tworzyć kształty w prezentacji i stosowa
 Aby lepiej poznać możliwości pakietu Aspose.Slides dla języka Python, warto poeksperymentować z różnymi typami kształtów i efektami animacji dostępnymi w bibliotece.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla języka Python?**  
-   Potężna biblioteka do zarządzania i manipulowania prezentacjami w Pythonie.
-2. **Jak zainstalować Aspose.Slides dla języka Python?**  
-   Używać `pip install aspose.slides`.
-3. **Czy mogę używać innych animacji niż Faded Zoom w Aspose.Slides?**  
-   Tak, Aspose.Slides obsługuje różnorodne efekty animacji, które można stosować do kształtów.
-4. **Jakie są korzyści z używania Aspose.Slides Python do prezentacji?**  
-   Oferuje rozbudowane funkcje umożliwiające programowe tworzenie i animowanie slajdów.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest Aspose.Slides dla języka Python?**  
+Potężna biblioteka do zarządzania i manipulowania prezentacjami w Pythonie.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides`.
+
+**Czy mogę używać innych animacji niż Faded Zoom w Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje różnorodne efekty animacji, które można stosować do kształtów.
+
+**Jakie są korzyści z używania Aspose.Slides Python do prezentacji?**  
+Oferuje rozbudowane funkcje umożliwiające programowe tworzenie i animowanie slajdów.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.

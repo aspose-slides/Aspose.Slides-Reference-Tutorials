@@ -128,16 +128,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengha
 
 ## Bagian FAQ
 
-1. **Apa itu teks alternatif di PowerPoint?**
-   - Teks alternatif berfungsi sebagai deskriptor untuk bentuk, yang memungkinkan identifikasi dan manipulasi melalui skrip.
-2. **Bisakah saya menghapus beberapa bentuk dengan teks alternatif yang sama sekaligus?**
-   - Ya, mengulangi daftar bentuk memungkinkan Anda menargetkan semua kecocokan untuk dihapus.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Optimalkan penggunaan memori dengan membuang objek secara tepat dan memproses slide secara berkelompok jika perlu.
-4. **Apakah mungkin untuk mengubah properti bentuk lainnya menggunakan Aspose.Slides?**
-   - Tentu saja, perpustakaan tersebut menawarkan fungsionalitas yang luas untuk memodifikasi berbagai atribut bentuk.
-5. **Apa saja kesalahan umum saat menghapus bentuk?**
-   - Masalah yang umum terjadi meliputi pencocokan teks alternatif yang salah dan upaya operasi pada presentasi yang dibuang.
+**Apa itu teks alternatif di PowerPoint?**  
+Teks alternatif berfungsi sebagai deskriptor untuk bentuk, yang memungkinkan identifikasi dan manipulasi melalui skrip.
+
+**Bisakah saya menghapus beberapa bentuk dengan teks alternatif yang sama sekaligus?**  
+Ya, mengulangi daftar bentuk memungkinkan Anda menargetkan semua kecocokan untuk dihapus.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan penggunaan memori dengan membuang objek secara tepat dan memproses slide secara berkelompok jika perlu.
+
+**Apakah mungkin untuk mengubah properti bentuk lainnya menggunakan Aspose.Slides?**  
+Tentu saja, perpustakaan tersebut menawarkan fungsionalitas yang luas untuk memodifikasi berbagai atribut bentuk.
+
+**Apa saja kesalahan umum saat menghapus bentuk?**  
+Masalah yang umum terjadi meliputi pencocokan teks alternatif yang salah dan upaya operasi pada presentasi yang dibuang.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

@@ -115,20 +115,20 @@ Anda telah berhasil mempelajari cara membuat bagan organisasi menggunakan Aspose
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menyesuaikan bagan organisasi saya?**
-   - Ubah tata letak dan tambahkan simpul dengan mengakses properti tertentu dari objek SmartArt.
+**Bagaimana cara menyesuaikan bagan organisasi saya?**  
+Ubah tata letak dan tambahkan simpul dengan mengakses properti tertentu dari objek SmartArt.
 
-2. **Bisakah Aspose.Slides menangani presentasi besar?**
-   - Ya, tetapi kelola memori secara efisien untuk kinerja optimal.
+**Bisakah Aspose.Slides menangani presentasi besar?**  
+Ya, tetapi kelola memori secara efisien untuk kinerja optimal.
 
-3. **Apakah ada dukungan untuk mengekspor dalam format selain PPTX?**
-   - Meskipun tutorial ini berfokus pada PPTX, Aspose.Slides mendukung berbagai format ekspor.
+**Apakah ada dukungan untuk mengekspor dalam format selain PPTX?**  
+Meskipun tutorial ini berfokus pada PPTX, Aspose.Slides mendukung berbagai format ekspor.
 
-4. **Bagaimana jika saya mengalami masalah perizinan selama uji coba?**
-   - Pastikan berkas lisensi Anda ditempatkan dan direferensikan dengan benar dalam kode Anda.
+**Bagaimana jika saya mengalami masalah perizinan selama uji coba?**  
+Pastikan berkas lisensi Anda ditempatkan dan direferensikan dengan benar dalam kode Anda.
 
-5. **Bagaimana saya dapat mengintegrasikan fitur ini dengan sistem lain?**
-   - Pertimbangkan untuk menggunakan API atau mengekspor data ke format yang kompatibel dengan perangkat lunak lain.
+**Bagaimana saya dapat mengintegrasikan fitur ini dengan sistem lain?**  
+Pertimbangkan untuk menggunakan API atau mengekspor data ke format yang kompatibel dengan perangkat lunak lain.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

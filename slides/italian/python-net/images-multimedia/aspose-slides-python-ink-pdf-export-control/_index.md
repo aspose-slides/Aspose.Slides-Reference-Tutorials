@@ -131,16 +131,20 @@ Padroneggiando il controllo dell'input penna con Aspose.Slides per Python, puoi 
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che gli oggetti inchiostro siano sempre nascosti nelle esportazioni?**
-   - Impostato `pdf_options.ink_options.hide_ink` A `True`.
-2. **Posso utilizzare le operazioni ROP senza visualizzare gli oggetti inchiostro?**
-   - No, le operazioni ROP sono applicabili solo quando si visualizzano oggetti inchiostro.
-3. **Cosa succede se l'esportazione del PDF è lenta o occupa troppa memoria?**
-   - Ottimizza il tuo codice gestendo file di grandi dimensioni in segmenti e perfezionando le impostazioni di esportazione.
-4. **Sono previsti costi di licenza per l'utilizzo delle funzionalità di Aspose.Slides?**
-   - Sì, dopo un periodo di prova, dovrai acquistare una licenza per accedere a tutte le funzionalità.
-5. **Dove posso trovare altre risorse sull'integrazione di Aspose.Slides con Python?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) e forum di supporto.
+**Come posso assicurarmi che gli oggetti inchiostro siano sempre nascosti nelle esportazioni?**  
+Impostato `pdf_options.ink_options.hide_ink` A `True`.
+
+**Posso utilizzare le operazioni ROP senza visualizzare gli oggetti inchiostro?**  
+No, le operazioni ROP sono applicabili solo quando si visualizzano oggetti inchiostro.
+
+**Cosa succede se l'esportazione del PDF è lenta o occupa troppa memoria?**  
+Ottimizza il tuo codice gestendo file di grandi dimensioni in segmenti e perfezionando le impostazioni di esportazione.
+
+**Sono previsti costi di licenza per l'utilizzo delle funzionalità di Aspose.Slides?**  
+Sì, dopo un periodo di prova, dovrai acquistare una licenza per accedere a tutte le funzionalità.
+
+**Dove posso trovare altre risorse sull'integrazione di Aspose.Slides con Python?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/) e forum di supporto.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Slides](https://reference.aspose.com/slides/python-net/)

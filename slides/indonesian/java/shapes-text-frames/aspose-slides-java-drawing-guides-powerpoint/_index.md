@@ -129,16 +129,21 @@ Kini Anda tahu cara menambahkan panduan menggambar di PowerPoint menggunakan Asp
 Jelajahi lebih jauh fungsi Aspose.Slides atau integrasikan dengan sistem lain untuk presentasi yang lebih dinamis. Terapkan solusi ini dan lihat perbedaan dalam kreasi PowerPoint Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menyelaraskan objek menggunakan panduan gambar?**
-   - Gunakan panduan sebagai titik referensi untuk memposisikan elemen secara tepat pada slide Anda.
-2. **Bisakah Aspose.Slides menambahkan beberapa panduan per slide?**
-   - Ya, Anda dapat menambahkan beberapa panduan vertikal dan horizontal sesuai kebutuhan.
-3. **Versi Java apa yang kompatibel dengan Aspose.Slides untuk Java 25.4?**
-   - JDK 16 direkomendasikan; namun, kompatibilitas dapat bervariasi berdasarkan pengaturan Anda.
-4. **Apakah ada masalah kinerja saat menambahkan panduan ke presentasi besar?**
-   - Kinerja akan tetap stabil kecuali saat menangani file yang sangat besar atau operasi yang rumit.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya untuk fitur-fitur lanjutan?**
-   - Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan menyeluruh tentang fungsi tambahan.
+
+**Bagaimana cara menyelaraskan objek menggunakan panduan gambar?**  
+Gunakan panduan sebagai titik referensi untuk memposisikan elemen secara tepat pada slide Anda.
+
+**Bisakah Aspose.Slides menambahkan beberapa panduan per slide?**  
+Ya, Anda dapat menambahkan beberapa panduan vertikal dan horizontal sesuai kebutuhan.
+
+**Versi Java apa yang kompatibel dengan Aspose.Slides untuk Java 25.4?**  
+JDK 16 direkomendasikan; namun, kompatibilitas dapat bervariasi berdasarkan pengaturan Anda.
+
+**Apakah ada masalah kinerja saat menambahkan panduan ke presentasi besar?**  
+Kinerja akan tetap stabil kecuali saat menangani file yang sangat besar atau operasi yang rumit.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya untuk fitur-fitur lanjutan?**  
+Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan menyeluruh tentang fungsi tambahan.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -101,16 +101,22 @@ Para aprimorar ainda mais suas habilidades, explore outros recursos do Aspose.Sl
 **Próximos passos:**
 Experimente diferentes exclusões de fontes e veja como elas impactam o resultado final em HTML. Considere integrar essas técnicas a fluxos de trabalho automatizados para otimizar os processos de conversão de documentos.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para Java?**
-   - Uma biblioteca poderosa para manipular apresentações em aplicativos Java.
-2. **Como obtenho uma licença para uso de longo prazo?**
-   - Visite o [página de compra](https://purchase.aspose.com/buy) para comprar ou consultar opções de licenciamento.
-3. **Posso excluir várias fontes simultaneamente?**
-   - Sim, adicione todos os nomes de fontes que deseja excluir no `fontNameExcludeList` variedade.
-4. **O que devo fazer se minha saída HTML tiver fontes faltando?**
-   - Certifique-se de que seu controlador HTML personalizado esteja configurado corretamente e que os caminhos estejam definidos com precisão.
-5. **Há impactos no desempenho ao excluir fontes?**
-   - O desempenho pode ser afetado por grandes bibliotecas de fontes; otimize conforme necessário usando os recursos de gerenciamento de memória do Aspose.
+
+**O que é Aspose.Slides para Java?**  
+Uma biblioteca poderosa para manipular apresentações em aplicativos Java.
+
+**Como obtenho uma licença para uso de longo prazo?**  
+Visite o [página de compra](https://purchase.aspose.com/buy) para comprar ou consultar opções de licenciamento.
+
+**Posso excluir várias fontes simultaneamente?**  
+Sim, adicione todos os nomes de fontes que deseja excluir no `fontNameExcludeList` variedade.
+
+**O que devo fazer se minha saída HTML tiver fontes faltando?**  
+Certifique-se de que seu controlador HTML personalizado esteja configurado corretamente e que os caminhos estejam definidos com precisão.
+
+**Há impactos no desempenho ao excluir fontes?**  
+O desempenho pode ser afetado por grandes bibliotecas de fontes; otimize conforme necessário usando os recursos de gerenciamento de memória do Aspose.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/java/)
 - [Baixar Biblioteca](https://releases.aspose.com/slides/java/)

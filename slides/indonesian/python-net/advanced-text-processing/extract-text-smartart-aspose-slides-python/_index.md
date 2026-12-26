@@ -125,19 +125,19 @@ Anda kini telah menguasai cara mengekstrak teks dari node SmartArt di PowerPoint
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
+**Apa itu Aspose.Slides untuk Python?**  
+Pustaka yang canggih untuk mengelola presentasi PowerPoint secara terprogram.
 
-2. **Bagaimana cara menginstal Aspose.Slides?**
-   - Menggunakan `pip install aspose.slides` untuk mengunduh dan menginstal paket.
+**Bagaimana cara menginstal Aspose.Slides?**  
+Menggunakan `pip install aspose.slides` untuk mengunduh dan menginstal paket.
 
-3. **Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**
-   - Ya, dengan beberapa batasan menggunakan uji coba gratis atau lisensi sementara untuk akses penuh.
+**Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, dengan beberapa batasan menggunakan uji coba gratis atau lisensi sementara untuk akses penuh.
 
-4. **Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**
-   - Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan menutup objek dengan segera.
+**Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**  
+Optimalkan penggunaan sumber daya dengan mengelola memori secara efektif dan menutup objek dengan segera.
 
-5. **Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Slides?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh terperinci.
+**Di mana saya dapat menemukan sumber daya tambahan tentang Aspose.Slides?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh terperinci.
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Python hari ini dan ubah cara Anda mengelola presentasi PowerPoint secara terprogram!

@@ -131,16 +131,21 @@ Seguendo questa guida, hai imparato come creare forme abbozzate utilizzando **As
 Successivamente, valuta la possibilità di esplorare altre funzionalità, come animazioni o elementi interattivi, per rendere le tue diapositive ancora più coinvolgenti.
 
 ## Sezione FAQ
-1. **Qual è lo scopo principale dell'utilizzo di forme abbozzate nelle presentazioni?**
-   - Per aggiungere un elemento visivo unico e creativo che catturi l'attenzione.
-2. **Come faccio a cambiare il tipo di forma da rettangolo a un altro?**
-   - Utilizzo `ShapeType` enumerazione per specificare forme diverse come `ELLIPSE`, `STAR`, ecc.
-3. **Posso applicare effetti schizzo anche alle caselle di testo?**
-   - Sì, metodi simili possono essere applicati a qualsiasi forma o oggetto nelle diapositive.
-4. **È possibile regolare l'intensità dell'effetto scarabocchio?**
-   - Sebbene non sia possibile controllare direttamente l'intensità, sperimentando con lo spessore e il colore delle linee si possono ottenere i risultati desiderati.
-5. **Come posso risolvere gli errori di importazione per Aspose.Slides?**
-   - Assicurati di aver installato correttamente la libreria tramite pip e che non ci siano errori di battitura nel codice.
+
+**Qual è lo scopo principale dell'utilizzo di forme abbozzate nelle presentazioni?**  
+Per aggiungere un elemento visivo unico e creativo che catturi l'attenzione.
+
+**Come faccio a cambiare il tipo di forma da rettangolo a un altro?**  
+Utilizzo `ShapeType` enumerazione per specificare forme diverse come `ELLIPSE`, `STAR`, ecc.
+
+**Posso applicare effetti schizzo anche alle caselle di testo?**  
+Sì, metodi simili possono essere applicati a qualsiasi forma o oggetto nelle diapositive.
+
+**È possibile regolare l'intensità dell'effetto scarabocchio?**  
+Sebbene non sia possibile controllare direttamente l'intensità, sperimentando con lo spessore e il colore delle linee si possono ottenere i risultati desiderati.
+
+**Come posso risolvere gli errori di importazione per Aspose.Slides?**  
+Assicurati di aver installato correttamente la libreria tramite pip e che non ci siano errori di battitura nel codice.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/python-net/)

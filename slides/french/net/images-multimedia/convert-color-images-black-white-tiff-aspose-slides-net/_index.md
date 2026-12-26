@@ -123,16 +123,20 @@ Prêt à mettre en pratique vos apprentissages ? Commencez à expérimenter dif
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque permettant de gérer les fichiers PowerPoint par programmation, offrant des fonctionnalités telles que la conversion entre les formats.
-2. **Puis-je convertir plusieurs diapositives à la fois ?**
-   - Oui, spécifiez les indices de diapositives sous forme de tableau lors de l'enregistrement.
-3. **Comment la compression CCITT4 affecte-t-elle la qualité de l'image ?**
-   - Il est optimisé pour les images en noir et blanc, réduisant la taille du fichier tout en conservant la clarté.
-4. **Quel est l’avantage d’utiliser le Dithering dans la conversion ?**
-   - Le tramage améliore la représentation des niveaux de gris en simulant des tons intermédiaires.
-5. **L'utilisation d'Aspose.Slides .NET est-elle gratuite ?**
-   - Une version d'essai est disponible ; les projets commerciaux nécessitent l'achat d'une licence.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque permettant de gérer les fichiers PowerPoint par programmation, offrant des fonctionnalités telles que la conversion entre les formats.
+
+**Puis-je convertir plusieurs diapositives à la fois ?**  
+Oui, spécifiez les indices de diapositives sous forme de tableau lors de l'enregistrement.
+
+**Comment la compression CCITT4 affecte-t-elle la qualité de l'image ?**  
+Il est optimisé pour les images en noir et blanc, réduisant la taille du fichier tout en conservant la clarté.
+
+**Quel est l’avantage d’utiliser le Dithering dans la conversion ?**  
+Le tramage améliore la représentation des niveaux de gris en simulant des tons intermédiaires.
+
+**L'utilisation d'Aspose.Slides .NET est-elle gratuite ?**  
+Une version d'essai est disponible ; les projets commerciaux nécessitent l'achat d'une licence.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

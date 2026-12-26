@@ -168,20 +168,20 @@ Gotowy, aby przenieść zarządzanie PowerPoint na wyższy poziom? Zacznij wdra�
 
 ## Sekcja FAQ
 
-1. **Jakie wersje programu PowerPoint obsługuje Aspose.Slides?**
-   - Obsługuje szeroki zakres formatów, od starszych, takich jak PPT95, po nowsze, takie jak PPTX i ODP.
+**Jakie wersje programu PowerPoint obsługuje Aspose.Slides?**  
+Obsługuje szeroki zakres formatów, od starszych, takich jak PPT95, po nowsze, takie jak PPTX i ODP.
 
-2. **Czy mogę modyfikować zawartość slajdów za pomocą Aspose.Slides?**
-   - Oczywiście! Możesz aktualizować tekst, obrazy, kształty i więcej programowo.
+**Czy mogę modyfikować zawartość slajdów za pomocą Aspose.Slides?**  
+Oczywiście! Możesz aktualizować tekst, obrazy, kształty i więcej programowo.
 
-3. **Jak obsługiwać wyjątki w Aspose.Slides?**
-   - Użyj bloków try-catch, aby sprawnie zarządzać potencjalnymi błędami, szczególnie podczas operacji wejścia/wyjścia na plikach.
+**Jak obsługiwać wyjątki w Aspose.Slides?**  
+Użyj bloków try-catch, aby sprawnie zarządzać potencjalnymi błędami, szczególnie podczas operacji wejścia/wyjścia na plikach.
 
-4. **Czy można konwertować prezentacje do różnych formatów?**
-   - Tak, możesz eksportować prezentacje do różnych formatów, w tym PDF i plików graficznych.
+**Czy można konwertować prezentacje do różnych formatów?**  
+Tak, możesz eksportować prezentacje do różnych formatów, w tym PDF i plików graficznych.
 
-5. **Czy Aspose.Slides można używać w aplikacjach internetowych?**
-   - Zdecydowanie! Jest kompatybilny z .NET Core, co czyni go odpowiednim zarówno dla środowisk desktopowych, jak i internetowych.
+**Czy Aspose.Slides można używać w aplikacjach internetowych?**  
+Zdecydowanie! Jest kompatybilny z .NET Core, co czyni go odpowiednim zarówno dla środowisk desktopowych, jak i internetowych.
 
 ## Zasoby
 

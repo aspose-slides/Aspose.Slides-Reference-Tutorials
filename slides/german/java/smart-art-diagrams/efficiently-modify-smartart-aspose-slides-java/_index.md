@@ -173,20 +173,20 @@ Sind Sie bereit, diese Lösungen in Ihren eigenen Projekten zu implementieren? T
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für Java verwendet?**
-   - Aspose.Slides für Java ist eine Bibliothek, mit der Entwickler PowerPoint-Präsentationen programmgesteuert erstellen, ändern und speichern können.
+**Wofür wird Aspose.Slides für Java verwendet?**  
+Aspose.Slides für Java ist eine Bibliothek, mit der Entwickler PowerPoint-Präsentationen programmgesteuert erstellen, ändern und speichern können.
 
-2. **Wie identifiziere ich SmartArt-Formen in meinen Folien?**
-   - Durchlaufen Sie die Formen der Folie mit `slide.getShapes()` und prüfen Sie, ob jede Form eine Instanz von ist `ISmartArt`.
+**Wie identifiziere ich SmartArt-Formen in meinen Folien?**  
+Durchlaufen Sie die Formen der Folie mit `slide.getShapes()` und prüfen Sie, ob jede Form eine Instanz von ist `ISmartArt`.
 
-3. **Kann ich SmartArt-Knoteneigenschaften wie Farbe oder Text ändern?**
-   - Ja, Aspose.Slides bietet Methoden zum Ändern verschiedener Aspekte von SmartArt-Knoten, einschließlich ihres Erscheinungsbilds und Inhalts.
+**Kann ich SmartArt-Knoteneigenschaften wie Farbe oder Text ändern?**  
+Ja, Aspose.Slides bietet Methoden zum Ändern verschiedener Aspekte von SmartArt-Knoten, einschließlich ihres Erscheinungsbilds und Inhalts.
 
-4. **Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Sie den richtigen Pfad für Ihr Ausgabeverzeichnis angegeben haben und dass Ihre Anwendung über Schreibberechtigungen für diesen Speicherort verfügt.
+**Was soll ich tun, wenn meine Präsentation nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Sie den richtigen Pfad für Ihr Ausgabeverzeichnis angegeben haben und dass Ihre Anwendung über Schreibberechtigungen für diesen Speicherort verfügt.
 
-5. **Wie kann ich die Leistung bei der Verarbeitung großer Präsentationen optimieren?**
-   - Entsorgen `Presentation` Objekte, sobald sie nicht mehr benötigt werden, und profilieren Sie Ihren Code, um etwaige Ineffizienzen zu finden und zu beheben.
+**Wie kann ich die Leistung bei der Verarbeitung großer Präsentationen optimieren?**  
+Entsorgen `Presentation` Objekte, sobald sie nicht mehr benötigt werden, und profilieren Sie Ihren Code, um etwaige Ineffizienzen zu finden und zu beheben.
 
 ## Ressourcen
 

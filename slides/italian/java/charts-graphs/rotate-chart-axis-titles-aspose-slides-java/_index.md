@@ -94,16 +94,22 @@ Seguire le best practice aiuterà a mantenere prestazioni ottimali quando si lav
 In questo tutorial, abbiamo spiegato come ruotare i titoli degli assi dei grafici utilizzando Aspose.Slides per Java. Questa funzionalità può migliorare significativamente l'impatto visivo delle presentazioni PowerPoint. Per continuare a esplorare altre funzionalità, consultate [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
 **Prossimi passi**: Sperimenta diversi tipi e configurazioni di grafici per scoprire nuovi modi per migliorare le tue presentazioni.
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per Java?**
-   - Una libreria per creare, modificare e convertire file PowerPoint nelle applicazioni Java.
-2. **Come faccio a ruotare altri elementi oltre ai titoli degli assi?**
-   - Utilizzare metodi di formattazione dei blocchi di testo simili su oggetti diapositiva diversi.
-3. **Questa funzionalità può essere utilizzata con le versioni precedenti di Aspose.Slides?**
-   - Se possibile, consulta la documentazione per conoscere le funzionalità e la compatibilità specifiche di ogni versione.
-4. **Cosa succede se il grafico non viene visualizzato dopo il salvataggio?**
-   - Assicurarsi che tutte le risorse siano gestite correttamente e salvate all'interno di blocchi try-finally.
-5. **Come faccio a ruotare i titoli sull'asse orizzontale?**
-   - Applicare metodi simili su `HorizontalAxis` oggetto del tuo grafico.
+
+**Che cos'è Aspose.Slides per Java?**  
+Una libreria per creare, modificare e convertire file PowerPoint nelle applicazioni Java.
+
+**Come faccio a ruotare altri elementi oltre ai titoli degli assi?**  
+Utilizzare metodi di formattazione dei blocchi di testo simili su oggetti diapositiva diversi.
+
+**Questa funzionalità può essere utilizzata con le versioni precedenti di Aspose.Slides?**  
+Se possibile, consulta la documentazione per conoscere le funzionalità e la compatibilità specifiche di ogni versione.
+
+**Cosa succede se il grafico non viene visualizzato dopo il salvataggio?**  
+Assicurarsi che tutte le risorse siano gestite correttamente e salvate all'interno di blocchi try-finally.
+
+**Come faccio a ruotare i titoli sull'asse orizzontale?**  
+Applicare metodi simili su `HorizontalAxis` oggetto del tuo grafico.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Scarica Aspose.Slides per Java](https://releases.aspose.com/slides/java/)

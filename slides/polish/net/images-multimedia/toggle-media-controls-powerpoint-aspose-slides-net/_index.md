@@ -135,20 +135,21 @@ Opanowanie umiejętności przełączania elementów sterujących multimediami w 
 Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć te rozwiązania już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides for .NET?**
-   - Aspose.Slides for .NET to kompleksowa biblioteka do programowego zarządzania plikami PowerPoint, umożliwiająca programistom tworzenie i modyfikowanie slajdów.
 
-2. **Jak włączyć sterowanie multimediami w prezentacji za pomocą Aspose.Slides?**
-   - Ustaw `ShowMediaControls` własność `SlideShowSettings` Do `true`.
+**Do czego służy Aspose.Slides for .NET?**  
+Aspose.Slides for .NET to kompleksowa biblioteka do programowego zarządzania plikami PowerPoint, umożliwiająca programistom tworzenie i modyfikowanie slajdów.
 
-3. **Czy mogę wyłączyć sterowanie multimediami po ich włączeniu?**
-   - Tak, po prostu ustaw `ShowMediaControls` Do `false` gdy chcesz je ukryć.
+**Jak włączyć sterowanie multimediami w prezentacji za pomocą Aspose.Slides?**  
+Ustaw `ShowMediaControls` własność `SlideShowSettings` Do `true`.
 
-4. **Jakie kwestie dotyczące wydajności należy wziąć pod uwagę podczas korzystania z Aspose.Slides?**
-   - Zoptymalizuj rozmiar prezentacji i wydajnie zarządzaj zasobami w aplikacji .NET.
+**Czy mogę wyłączyć sterowanie multimediami po ich włączeniu?**  
+Tak, po prostu ustaw `ShowMediaControls` Do `false` gdy chcesz je ukryć.
 
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla platformy .NET?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).
+**Jakie kwestie dotyczące wydajności należy wziąć pod uwagę podczas korzystania z Aspose.Slides?**  
+Zoptymalizuj rozmiar prezentacji i wydajnie zarządzaj zasobami w aplikacji .NET.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla platformy .NET?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

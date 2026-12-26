@@ -98,16 +98,22 @@ Aspose.Slides for .NET 功能多樣，可整合到各種系統中。以下是一
 - 調查自動化演示相關任務的整合可能性。
 準備好實施這個解決方案了嗎？今天就在您的專案中嘗試一下吧！
 ## 常見問題部分
-1. **PDF 轉換中的光柵化是什麼？**
-   - 光柵化將文字轉換為圖像，確保不受支援的字體正確顯示。
-2. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，可以免費試用來測試基本功能。
-3. **如何使用 Aspose.Slides 處理大型簡報？**
-   - 優化內容並有效管理記憶體。
-4. **在哪裡可以找到更多有關 Aspose.Slides for .NET 的資源？**
-   - 訪問 [文件](https://reference.aspose.com/slides/net/) 以獲得詳細指導。
-5. **如果我的 PDF 轉換失敗怎麼辦？**
-   - 檢查常見問題，例如缺少字體或權限不足，並參考本指南中提供的故障排除提示。
+
+**PDF 轉換中的光柵化是什麼？**  
+光柵化將文字轉換為圖像，確保不受支援的字體正確顯示。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，可以免費試用來測試基本功能。
+
+**如何使用 Aspose.Slides 處理大型簡報？**  
+優化內容並有效管理記憶體。
+
+**在哪裡可以找到更多有關 Aspose.Slides for .NET 的資源？**  
+訪問 [文件](https://reference.aspose.com/slides/net/) 以獲得詳細指導。
+
+**如果我的 PDF 轉換失敗怎麼辦？**  
+檢查常見問題，例如缺少字體或權限不足，並參考本指南中提供的故障排除提示。
+
 ## 資源
 - **文件**： [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)
 - **下載**： [Aspose.Slides 發布](https://releases.aspose.com/slides/net/)

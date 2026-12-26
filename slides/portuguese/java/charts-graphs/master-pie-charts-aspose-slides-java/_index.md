@@ -159,16 +159,21 @@ Ao trabalhar com Aspose.Slides:
 Agora você domina a criação e a personalização de gráficos de pizza usando o Aspose.Slides para Java. Da inicialização do seu ambiente ao salvamento de apresentações refinadas, essas habilidades aprimorarão suas capacidades de visualização de dados. Continue explorando os amplos recursos do Aspose.Slides para aprimorar ainda mais seus projetos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides?**
-   - Uma biblioteca poderosa para manipular arquivos do PowerPoint em Java.
-2. **Como posso solicitar uma licença para o Aspose.Slides?**
-   - Use o `setLicense` método com o caminho do seu arquivo de licença.
-3. **Posso personalizar outros tipos de gráficos além de gráficos de pizza?**
-   - Sim, o Aspose.Slides suporta vários tipos de gráficos, incluindo gráficos de barras, linhas e dispersão.
-4. **O que devo fazer se minha apresentação não estiver salvando corretamente?**
-   - Certifique-se de que o diretório de saída seja gravável e verifique se há exceções durante as operações de salvamento.
-5. **Há suporte disponível para solução de problemas com o Aspose.Slides?**
-   - Sim, visite [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para assistência.
+
+**O que é Aspose.Slides?**  
+Uma biblioteca poderosa para manipular arquivos do PowerPoint em Java.
+
+**Como posso solicitar uma licença para o Aspose.Slides?**  
+Use o `setLicense` método com o caminho do seu arquivo de licença.
+
+**Posso personalizar outros tipos de gráficos além de gráficos de pizza?**  
+Sim, o Aspose.Slides suporta vários tipos de gráficos, incluindo gráficos de barras, linhas e dispersão.
+
+**O que devo fazer se minha apresentação não estiver salvando corretamente?**  
+Certifique-se de que o diretório de saída seja gravável e verifique se há exceções durante as operações de salvamento.
+
+**Há suporte disponível para solução de problemas com o Aspose.Slides?**  
+Sim, visite [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para assistência.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).

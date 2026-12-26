@@ -130,16 +130,21 @@ Nauczyłeś się, jak pobierać efektywne dane dotyczące montażu oświetlenia 
 - Poznaj dodatkowe funkcje, takie jak animacje i przejścia.
 
 ## Sekcja FAQ
-1. **Do czego głównie służą dane dotyczące platform oświetleniowych w programie PowerPoint?**
-   - Definiuje efekty świetlne na kształtach 3D, zwiększając atrakcyjność wizualną.
-2. **Czy mogę pobrać dane z zestawu oświetleniowego z dowolnego slajdu?**
-   - Tak, jeśli zawiera kształt z włączonym formatowaniem 3D.
-3. **Co się stanie jeśli `getEffective()` zwraca null?**
-   - Oznacza, że nie zastosowano żadnych efektywnych właściwości 3D lub kształt nie występuje.
-4. **Jak obsługiwać wyjątki w Aspose.Slides?**
-   - Użyj bloków try-catch do zarządzania błędami podczas przetwarzania.
-5. **Czy istnieje limit liczby slajdów, które mogę przetworzyć za pomocą Aspose.Slides?**
-   - Brak ograniczeń, ale monitorowanie wykorzystania pamięci w przypadku dużych prezentacji i plików multimedialnych.
+
+**Do czego głównie służą dane dotyczące platform oświetleniowych w programie PowerPoint?**  
+Definiuje efekty świetlne na kształtach 3D, zwiększając atrakcyjność wizualną.
+
+**Czy mogę pobrać dane z zestawu oświetleniowego z dowolnego slajdu?**  
+Tak, jeśli zawiera kształt z włączonym formatowaniem 3D.
+
+**Co się stanie jeśli `getEffective()` zwraca null?**  
+Oznacza, że nie zastosowano żadnych efektywnych właściwości 3D lub kształt nie występuje.
+
+**Jak obsługiwać wyjątki w Aspose.Slides?**  
+Użyj bloków try-catch do zarządzania błędami podczas przetwarzania.
+
+**Czy istnieje limit liczby slajdów, które mogę przetworzyć za pomocą Aspose.Slides?**  
+Brak ograniczeń, ale monitorowanie wykorzystania pamięci w przypadku dużych prezentacji i plików multimedialnych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -150,16 +150,21 @@ Wir haben untersucht, wie Aspose.Slides für Python Textrahmenanpassungen automa
 **Nächste Schritte**: Versuchen Sie, diese Techniken in Ihre eigenen Projekte zu integrieren, oder erkunden Sie zusätzliche Funktionen in der Aspose.Slides-Bibliothek.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python?**
-   - Verwenden `pip install aspose.slides` in Ihrer Befehlszeile, um es zu Ihrer Umgebung hinzuzufügen.
-2. **Kann ich Aspose.Slides ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Für vollständigen Zugriff sollten Sie eine temporäre oder Volllizenz erwerben.
-3. **Was sind die Hauptvorteile der Verwendung von automatisch angepassten Textrahmen?**
-   - Sorgt für konsistente und professionell aussehende Präsentationen, indem der Text automatisch an die Formen angepasst wird.
-4. **Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**
-   - Es unterstützt das Lesen und Schreiben in verschiedenen Formaten, überprüfen Sie jedoch immer die Kompatibilität mit den spezifischen Dateiversionen, mit denen Sie arbeiten.
-5. **Wie kann ich die Leistung bei der Verwendung großer Dateien optimieren?**
-   - Verwalten Sie Ressourcen sinnvoll, indem Sie nicht verwendete Objekte entsorgen und Ihren Code profilieren, um die Effizienz zu verbessern.
+
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` in Ihrer Befehlszeile, um es zu Ihrer Umgebung hinzuzufügen.
+
+**Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Für vollständigen Zugriff sollten Sie eine temporäre oder Volllizenz erwerben.
+
+**Was sind die Hauptvorteile der Verwendung von automatisch angepassten Textrahmen?**  
+Sorgt für konsistente und professionell aussehende Präsentationen, indem der Text automatisch an die Formen angepasst wird.
+
+**Ist Aspose.Slides mit allen Versionen von PowerPoint kompatibel?**  
+Es unterstützt das Lesen und Schreiben in verschiedenen Formaten, überprüfen Sie jedoch immer die Kompatibilität mit den spezifischen Dateiversionen, mit denen Sie arbeiten.
+
+**Wie kann ich die Leistung bei der Verwendung großer Dateien optimieren?**  
+Verwalten Sie Ressourcen sinnvoll, indem Sie nicht verwendete Objekte entsorgen und Ihren Code profilieren, um die Effizienz zu verbessern.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)

@@ -100,16 +100,22 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá, kérhetsz le és t�
 - Kísérletezzen különböző típusú egyéni tulajdonságok hozzáadásával a projekt igényeinek megfelelően.
 Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a következő projektjében. További kérdéseivel tekintse meg a [GYIK szekció](#faq-section).
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy könnyen beállíthassa a könyvtárat.
-2. **Lehetnek az egyéni tulajdonságok bármilyen adattípusúak?**
-   - Igen, a PowerPoint számos típust támogat, beleértve a karakterláncokat, egész számokat és dátumokat.
-3. **Mi történik, ha megpróbálok eltávolítani egy nem létező tulajdonságot?**
-   - metódus hibát fog jelezni; győződjön meg arról, hogy a tulajdonság létezik, mielőtt megpróbálja eltávolítani.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány egyéni tulajdonság adható hozzá?**
-   - Bár az Aspose.Slides nem szab szigorú korlátokat, a rendszermemória mérete miatt gyakorlati megszorítások adódhatnak.
-5. **Hogyan frissíthetem a meglévő könyvtáramat egy újabb verzióra?**
-   - Használat `pip install --upgrade aspose.slides` a legújabb kiadásra való frissítéshez.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy könnyen beállíthassa a könyvtárat.
+
+**Lehetnek az egyéni tulajdonságok bármilyen adattípusúak?**  
+Igen, a PowerPoint számos típust támogat, beleértve a karakterláncokat, egész számokat és dátumokat.
+
+**Mi történik, ha megpróbálok eltávolítani egy nem létező tulajdonságot?**  
+metódus hibát fog jelezni; győződjön meg arról, hogy a tulajdonság létezik, mielőtt megpróbálja eltávolítani.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány egyéni tulajdonság adható hozzá?**  
+Bár az Aspose.Slides nem szab szigorú korlátokat, a rendszermemória mérete miatt gyakorlati megszorítások adódhatnak.
+
+**Hogyan frissíthetem a meglévő könyvtáramat egy újabb verzióra?**  
+Használat `pip install --upgrade aspose.slides` a legújabb kiadásra való frissítéshez.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése Pythonhoz](https://releases.aspose.com/slides/python-net/)

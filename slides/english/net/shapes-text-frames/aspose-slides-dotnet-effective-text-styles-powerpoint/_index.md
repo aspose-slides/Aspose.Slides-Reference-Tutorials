@@ -162,20 +162,20 @@ Ready to take your presentation management skills to the next level? Implement t
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for .NET?**
-   - A powerful library that allows manipulation of PowerPoint presentations in .NET environments.
+**What is Aspose.Slides for .NET?**  
+A powerful library that allows manipulation of PowerPoint presentations in .NET environments.
 
-2. **How do I handle large presentations efficiently with Aspose.Slides?**
-   - Optimize memory usage by disposing objects promptly and using caching mechanisms where applicable.
+**How do I handle large presentations efficiently with Aspose.Slides?**  
+Optimize memory usage by disposing objects promptly and using caching mechanisms where applicable.
 
-3. **Can I extract text styles from all slides at once?**
-   - Yes, iterate through each slide's shapes to access their effective styles individually.
+**Can I extract text styles from all slides at once?**  
+Yes, iterate through each slide's shapes to access their effective styles individually.
 
-4. **Is there a cost associated with using Aspose.Slides for .NET?**
-   - While there is a free trial available, continued use requires purchasing a license or applying for a temporary one.
+**Is there a cost associated with using Aspose.Slides for .NET?**  
+While there is a free trial available, continued use requires purchasing a license or applying for a temporary one.
 
-5. **Can I modify text styles after retrieving them?**
-   - Yes, you can set new style properties programmatically once retrieved, allowing customization of presentations on the fly.
+**Can I modify text styles after retrieving them?**  
+Yes, you can set new style properties programmatically once retrieved, allowing customization of presentations on the fly.
 
 ## Resources
 

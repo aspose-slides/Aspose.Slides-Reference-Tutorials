@@ -145,20 +145,20 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint'te Smart
 
 ## SSS Bölümü
 
-1. **Bir süreç akış şeması için en iyi düzen hangisidir?**
-   - The `BasicProcess` düzeni basit işlemler için idealdir.
+**Bir süreç akış şeması için en iyi düzen hangisidir?**  
+The `BasicProcess` düzeni basit işlemler için idealdir.
 
-2. **SmartArt yönünü programatik olarak nasıl tersine çevirebilirim?**
-   - Kullanın `setReversed(true)` Yönlendirmeyi değiştirme yöntemi.
+**SmartArt yönünü programatik olarak nasıl tersine çevirebilirim?**  
+Kullanın `setReversed(true)` Yönlendirmeyi değiştirme yöntemi.
 
-3. **Lisans satın almadan Aspose.Slides'ı hemen kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın veya test amaçlı geçici bir lisans edinin.
+**Lisans satın almadan Aspose.Slides'ı hemen kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın veya test amaçlı geçici bir lisans edinin.
 
-4. **SmartArt manipülasyonuna dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı rehberler ve örnekler için.
+**SmartArt manipülasyonuna dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı rehberler ve örnekler için.
 
-5. **Java'da Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**
-   - JDK 16 veya üzeri sürümün yüklü olduğundan ve ortamınızın Maven/Gradle'ı desteklediğinden emin olun.
+**Java'da Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**  
+JDK 16 veya üzeri sürümün yüklü olduğundan ve ortamınızın Maven/Gradle'ı desteklediğinden emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

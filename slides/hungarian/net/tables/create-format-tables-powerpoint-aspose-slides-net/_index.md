@@ -154,16 +154,21 @@ Most már elsajátítottad a PowerPointban a táblázatok létrehozásának és 
 A következő lépések közé tartozik a speciális diák testreszabási lehetőségeinek feltárása vagy az Aspose.Slides integrálása nagyobb alkalmazásokba. Próbáld ki a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint prezentációkat.
-2. **Használhatom az Aspose.Slides-t kereskedelmi célokra?**
-   - Igen, a megfelelő, az Aspose-tól vásárolt licenccel.
-3. **Hogyan kezelhetem a nagy adathalmazokat a táblázatokban?**
-   - Fontolja meg az adatok több diára bontását vagy hatékony memóriakezelési technikák alkalmazását.
-4. **Vannak támogatások más fájlformátumokhoz is a PPTX-en kívül?**
-   - Igen, az Aspose.Slides különféle PowerPoint és prezentációs formátumokat támogat, például PDF-et és képeket.
-5. **Mi van, ha a táblázat szegélyei nem a várt módon jelennek meg?**
-   - Győződjön meg arról, hogy a szegélybeállítások helyesen vannak megadva; ellenőrizze a frissítéseket, vagy tekintse meg a dokumentációt az ismert problémákkal kapcsolatban.
+
+**Mi az Aspose.Slides .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják a PowerPoint prezentációkat.
+
+**Használhatom az Aspose.Slides-t kereskedelmi célokra?**  
+Igen, a megfelelő, az Aspose-tól vásárolt licenccel.
+
+**Hogyan kezelhetem a nagy adathalmazokat a táblázatokban?**  
+Fontolja meg az adatok több diára bontását vagy hatékony memóriakezelési technikák alkalmazását.
+
+**Vannak támogatások más fájlformátumokhoz is a PPTX-en kívül?**  
+Igen, az Aspose.Slides különféle PowerPoint és prezentációs formátumokat támogat, például PDF-et és képeket.
+
+**Mi van, ha a táblázat szegélyei nem a várt módon jelennek meg?**  
+Győződjön meg arról, hogy a szegélybeállítások helyesen vannak megadva; ellenőrizze a frissítéseket, vagy tekintse meg a dokumentációt az ismert problémákkal kapcsolatban.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

@@ -143,20 +143,20 @@ Je hebt nu geleerd hoe je een standaardteksttaal in PowerPoint-presentaties inst
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek om PowerPoint-presentaties te maken, wijzigen en converteren met Python.
-   
-2. **Hoe stel ik een andere teksttaal in dan Engels?**
-   - Gebruik de juiste BCP-47-code (bijvoorbeeld 'fr-FR' voor Frans).
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek om PowerPoint-presentaties te maken, wijzigen en converteren met Python.
 
-3. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, met de juiste technieken voor resourcebeheer en optimalisatie.
+**Hoe stel ik een andere teksttaal in dan Engels?**  
+Gebruik de juiste BCP-47-code (bijvoorbeeld 'fr-FR' voor Frans).
 
-4. **Wat is LoadOptions in Aspose.Slides?**
-   - Het is een configuratieobject waarmee u instellingen kunt opgeven, zoals de standaardteksttaal bij het laden van een presentatie.
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, met de juiste technieken voor resourcebeheer en optimalisatie.
 
-5. **Is het noodzakelijk om een licentie aan te schaffen voor ontwikkelingsdoeleinden?**
-   - Voor kortetermijntesten en -ontwikkelingen kan een tijdelijke licentie worden aangeschaft zonder beperkingen.
+**Wat is LoadOptions in Aspose.Slides?**  
+Het is een configuratieobject waarmee u instellingen kunt opgeven, zoals de standaardteksttaal bij het laden van een presentatie.
+
+**Is het noodzakelijk om een licentie aan te schaffen voor ontwikkelingsdoeleinden?**  
+Voor kortetermijntesten en -ontwikkelingen kan een tijdelijke licentie worden aangeschaft zonder beperkingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

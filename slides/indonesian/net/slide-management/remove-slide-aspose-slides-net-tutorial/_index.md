@@ -132,16 +132,21 @@ Anda kini telah menguasai cara menghapus slide menggunakan referensinya dengan A
 Siap mengotomatiskan penyuntingan slide Anda? Cobalah dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani presentasi dengan banyak slide secara efisien?**
-   - Gunakan teknik pemrosesan batch dan optimalkan penggunaan memori dengan membuang objek segera.
-2. **Bisakah Aspose.Slides menangani berbagai format PowerPoint?**
-   - Ya, ia mendukung format PPT, PPTX, dan ODP antara lain.
-3. **Apa yang harus saya lakukan jika saya menemui masalah perizinan?**
-   - Pastikan jalur berkas lisensi Anda benar dan Anda telah menginisialisasi lisensi dengan benar dalam kode Anda.
-4. **Apakah ada batasan berapa banyak slide yang dapat saya hapus sekaligus?**
-   - Tidak ada batasan yang jelas, tetapi pertimbangkan implikasi kinerja untuk presentasi yang sangat besar.
-5. **Bagaimana cara mengatasi kesalahan pelepasan slide?**
-   - Periksa indeks slide dan pastikan berada dalam rentang yang valid; konfirmasikan bahwa presentasi dimuat dengan benar.
+
+**Bagaimana cara menangani presentasi dengan banyak slide secara efisien?**  
+Gunakan teknik pemrosesan batch dan optimalkan penggunaan memori dengan membuang objek segera.
+
+**Bisakah Aspose.Slides menangani berbagai format PowerPoint?**  
+Ya, ia mendukung format PPT, PPTX, dan ODP antara lain.
+
+**Apa yang harus saya lakukan jika saya menemui masalah perizinan?**  
+Pastikan jalur berkas lisensi Anda benar dan Anda telah menginisialisasi lisensi dengan benar dalam kode Anda.
+
+**Apakah ada batasan berapa banyak slide yang dapat saya hapus sekaligus?**  
+Tidak ada batasan yang jelas, tetapi pertimbangkan implikasi kinerja untuk presentasi yang sangat besar.
+
+**Bagaimana cara mengatasi kesalahan pelepasan slide?**  
+Periksa indeks slide dan pastikan berada dalam rentang yang valid; konfirmasikan bahwa presentasi dimuat dengan benar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

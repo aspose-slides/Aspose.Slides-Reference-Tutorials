@@ -138,20 +138,21 @@ Du har nu lärt dig hur du konverterar PowerPoint-presentationer till GIF-filer 
 Redo att börja konvertera? Genomför dessa steg och se hur det förändrar din presentationsdelning!
 
 ## FAQ-sektion
-1. **Vilka format stöder Aspose.Slides förutom GIF?**
-   - Aspose.Slides stöder export till PDF, bilder (JPEG/PNG), HTML, etc.
 
-2. **Kan jag justera kvaliteten på den exporterade GIF-filen?**
-   - Ja, ändra `TransitionFps` för jämnare animationer eller ändra bildstorlek för kvalitetskontroll.
+**Vilka format stöder Aspose.Slides förutom GIF?**  
+Aspose.Slides stöder export till PDF, bilder (JPEG/PNG), HTML, etc.
 
-3. **Finns det en gräns för hur många bilder som kan konverteras?**
-   - Den primära begränsningen är systemresurser; större presentationer kan kräva mer minne och processorkraft.
+**Kan jag justera kvaliteten på den exporterade GIF-filen?**  
+Ja, ändra `TransitionFps` för jämnare animationer eller ändra bildstorlek för kvalitetskontroll.
 
-4. **Hur hanterar jag licensiering för långsiktiga projekt?**
-   - Överväg att köpa en kommersiell licens från Aspose för att säkerställa oavbruten användning utan begränsningar i testperioden.
+**Finns det en gräns för hur många bilder som kan konverteras?**  
+Den primära begränsningen är systemresurser; större presentationer kan kräva mer minne och processorkraft.
 
-5. **Kan den här funktionen användas i webbapplikationer?**
-   - Ja, integrera det i ASP.NET eller andra .NET-baserade webbtjänster.
+**Hur hanterar jag licensiering för långsiktiga projekt?**  
+Överväg att köpa en kommersiell licens från Aspose för att säkerställa oavbruten användning utan begränsningar i testperioden.
+
+**Kan den här funktionen användas i webbapplikationer?**  
+Ja, integrera det i ASP.NET eller andra .NET-baserade webbtjänster.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

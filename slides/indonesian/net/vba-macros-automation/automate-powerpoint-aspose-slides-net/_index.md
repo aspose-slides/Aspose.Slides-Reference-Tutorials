@@ -143,16 +143,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengotomatiskan presentasi Power
 - Integrasikan solusi ini ke dalam aplikasi perusahaan yang lebih besar untuk manajemen dokumen yang komprehensif.
 
 ## Bagian FAQ
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Slides?** 
-   Kompatibel dengan .NET Framework 4.5 dan di atasnya, serta .NET Core 2.0+.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   Ya, versi uji coba tersedia untuk menjelajahi fitur-fitur dasar tanpa batasan.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   Manfaatkan praktik manajemen memori dan muat data penting hanya jika memungkinkan.
-4. **Apakah mungkin untuk menyesuaikan tata letak slide dengan Aspose.Slides?**
-   Tentu saja! Anda dapat menentukan tata letak khusus secara terprogram untuk desain presentasi yang disesuaikan.
-5. **Bisakah Aspose.Slides terintegrasi dengan layanan cloud?**
-   Ya, mendukung integrasi dengan berbagai solusi penyimpanan cloud untuk memudahkan akses dan manipulasi presentasi.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides?**  
+Kompatibel dengan .NET Framework 4.5 dan di atasnya, serta .NET Core 2.0+.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, versi uji coba tersedia untuk menjelajahi fitur-fitur dasar tanpa batasan.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Manfaatkan praktik manajemen memori dan muat data penting hanya jika memungkinkan.
+
+**Apakah mungkin untuk menyesuaikan tata letak slide dengan Aspose.Slides?**  
+Tentu saja! Anda dapat menentukan tata letak khusus secara terprogram untuk desain presentasi yang disesuaikan.
+
+**Bisakah Aspose.Slides terintegrasi dengan layanan cloud?**  
+Ya, mendukung integrasi dengan berbagai solusi penyimpanan cloud untuk memudahkan akses dan manipulasi presentasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -151,20 +151,20 @@ Most már megtanultad, hogyan szabhatod testre a nagyítási szinteket a PowerPo
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez, olyan funkciókat kínálva, mint a nagyítási szintek beállítása, animációk hozzáadása és egyebek.
+**Mi az Aspose.Slides .NET?**  
+Egy hatékony könyvtár PowerPoint-bemutatók programozott kezeléséhez, olyan funkciókat kínálva, mint a nagyítási szintek beállítása, animációk hozzáadása és egyebek.
 
-2. **Hogyan kezelhetem a különböző képernyőfelbontásokat a nagyítási szintek beállításakor?**
-   - Teszteld a prezentációdat több eszközön is, hogy biztosítsd a láthatóságot különböző felbontásokban. Az optimális megtekintéshez ennek megfelelően állítsd be a méretezési értékeket.
+**Hogyan kezelhetem a különböző képernyőfelbontásokat a nagyítási szintek beállításakor?**  
+Teszteld a prezentációdat több eszközön is, hogy biztosítsd a láthatóságot különböző felbontásokban. Az optimális megtekintéshez ennek megfelelően állítsd be a méretezési értékeket.
 
-3. **Módosíthatom a nagyítási beállításokat egy prezentáció mentése után?**
-   - Igen, nyissa meg a mentett prezentációt az Aspose.Slides programmal, és módosítsa a `Scale` tulajdonságokat szükség szerint a mentés előtt.
+**Módosíthatom a nagyítási beállításokat egy prezentáció mentése után?**  
+Igen, nyissa meg a mentett prezentációt az Aspose.Slides programmal, és módosítsa a `Scale` tulajdonságokat szükség szerint a mentés előtt.
 
-4. **Mi van, ha a módosításaim nem jelennek meg a képernyőn egy prezentáció során?**
-   - Győződjön meg arról, hogy a megfelelő PowerPoint-verziót használja, amely támogatja a nagyítási beállításokat, és ellenőrizze újra a méretezési értékek pontosságát.
+**Mi van, ha a módosításaim nem jelennek meg a képernyőn egy prezentáció során?**  
+Győződjön meg arról, hogy a megfelelő PowerPoint-verziót használja, amely támogatja a nagyítási beállításokat, és ellenőrizze újra a méretezési értékek pontosságát.
 
-5. **Hogyan tudhatok meg többet az Aspose.Slides funkcióiról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatók és API-referenciák böngészéséhez.
+**Hogyan tudhatok meg többet az Aspose.Slides funkcióiról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatók és API-referenciák böngészéséhez.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/).

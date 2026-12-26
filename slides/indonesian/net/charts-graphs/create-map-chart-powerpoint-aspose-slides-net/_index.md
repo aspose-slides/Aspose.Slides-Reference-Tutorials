@@ -133,16 +133,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat bagan peta int
 Siap membawa presentasi Anda ke tingkat berikutnya? Mulailah menerapkan diagram peta hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for .NET digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
-3. **Bagaimana cara menambahkan titik data ke bagan peta?**
-   - Memanfaatkan `ChartDataWorkbook` keberatan untuk mengaitkan titik data dengan entitas geografis dalam seri Anda.
-4. **Apa saja masalah umum saat membuat grafik?**
-   - Pastikan Anda memiliki data yang akurat dan periksa referensi yang hilang atau konfigurasi yang salah dalam kode Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
+
+**Untuk apa Aspose.Slides for .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+
+**Bagaimana cara menambahkan titik data ke bagan peta?**  
+Memanfaatkan `ChartDataWorkbook` keberatan untuk mengaitkan titik data dengan entitas geografis dalam seri Anda.
+
+**Apa saja masalah umum saat membuat grafik?**  
+Pastikan Anda memiliki data yang akurat dan periksa referensi yang hilang atau konfigurasi yang salah dalam kode Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/slides/net/

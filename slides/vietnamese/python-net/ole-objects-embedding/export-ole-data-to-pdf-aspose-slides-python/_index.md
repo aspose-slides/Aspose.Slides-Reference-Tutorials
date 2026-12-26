@@ -139,16 +139,20 @@ Sẵn sàng tự mình thử chưa? Thực hiện các bước này và xem chú
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể xuất bản bài thuyết trình mà không có dữ liệu OLE bằng Aspose.Slides Python không?**
-   - Có, bạn có thể thiết lập `include_ole_data` thành Sai nếu không cần đối tượng OLE trong PDF.
-2. **Có giới hạn về kích thước tệp PowerPoint mà tôi có thể xử lý không?**
-   - Không có giới hạn cụ thể, nhưng các tệp lớn hơn có thể cần nhiều bộ nhớ và thời gian xử lý hơn.
-3. **Tôi phải xử lý bài thuyết trình có nhiều đối tượng nhúng như thế nào?**
-   - Áp dụng quy trình tương tự; đảm bảo tất cả dữ liệu OLE đều có trong tùy chọn xuất của bạn.
-4. **Phương pháp này có thể được sử dụng để chuyển đổi bài thuyết trình sang các định dạng khác ngoài PDF không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau, mặc dù phương pháp cụ thể có thể khác nhau.
-5. **Tôi có thể tìm thêm thông tin về cách xử lý các thành phần trình bày phức tạp ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể xuất bản bài thuyết trình mà không có dữ liệu OLE bằng Aspose.Slides Python không?**  
+Có, bạn có thể thiết lập `include_ole_data` thành Sai nếu không cần đối tượng OLE trong PDF.
+
+**Có giới hạn về kích thước tệp PowerPoint mà tôi có thể xử lý không?**  
+Không có giới hạn cụ thể, nhưng các tệp lớn hơn có thể cần nhiều bộ nhớ và thời gian xử lý hơn.
+
+**Tôi phải xử lý bài thuyết trình có nhiều đối tượng nhúng như thế nào?**  
+Áp dụng quy trình tương tự; đảm bảo tất cả dữ liệu OLE đều có trong tùy chọn xuất của bạn.
+
+**Phương pháp này có thể được sử dụng để chuyển đổi bài thuyết trình sang các định dạng khác ngoài PDF không?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau, mặc dù phương pháp cụ thể có thể khác nhau.
+
+**Tôi có thể tìm thêm thông tin về cách xử lý các thành phần trình bày phức tạp ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

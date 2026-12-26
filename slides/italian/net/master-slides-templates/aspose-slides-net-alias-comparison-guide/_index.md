@@ -116,16 +116,21 @@ Ora hai imparato come confrontare gli alias `EffectTypes` Utilizzando Aspose.Sli
 Prova a implementare questa soluzione nelle tue presentazioni oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a sapere se un EffectType è un alias?**
-   - Controllare la documentazione di Aspose.Slides per un elenco degli alias associati a ciascuno `EffectType`.
-2. **Posso usare qualsiasi versione di .NET con Aspose.Slides?**
-   - Sì, ma assicurati che la compatibilità sia verificata verificando i requisiti specifici nella documentazione.
-3. **Cosa succede se il confronto degli alias non funziona come previsto?**
-   - Verifica che la libreria Aspose.Slides sia aggiornata e configurata correttamente.
-4. **Come posso ottenere supporto per le funzionalità avanzate?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) per ottenere la guida degli esperti.
-5. **L'utilizzo di più alias influisce sulle prestazioni?**
-   - L'utilizzo degli alias di per sé non influisce sulle prestazioni; tuttavia, è consigliabile ottimizzare il codice e la gestione delle risorse per mantenere l'efficienza.
+
+**Come faccio a sapere se un EffectType è un alias?**  
+Controllare la documentazione di Aspose.Slides per un elenco degli alias associati a ciascuno `EffectType`.
+
+**Posso usare qualsiasi versione di .NET con Aspose.Slides?**  
+Sì, ma assicurati che la compatibilità sia verificata verificando i requisiti specifici nella documentazione.
+
+**Cosa succede se il confronto degli alias non funziona come previsto?**  
+Verifica che la libreria Aspose.Slides sia aggiornata e configurata correttamente.
+
+**Come posso ottenere supporto per le funzionalità avanzate?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) per ottenere la guida degli esperti.
+
+**L'utilizzo di più alias influisce sulle prestazioni?**  
+L'utilizzo degli alias di per sé non influisce sulle prestazioni; tuttavia, è consigliabile ottimizzare il codice e la gestione delle risorse per mantenere l'efficienza.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

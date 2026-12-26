@@ -126,16 +126,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak odzyskać dane s
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach i zobacz różnicę w swoich procesach prezentacji!
 
 ## Sekcja FAQ
-1. **Czy mogę odzyskać skoroszyty z wykresów powiązanych z plikami na dyskach sieciowych?**
-   - Tak, pod warunkiem, że ścieżki plików będą dostępne w czasie wykonywania.
-2. **Co się stanie, jeśli dane z wykresu nie zostaną poprawnie odzyskane?**
-   - Przed rozpoczęciem odzyskiwania sprawdź dokładnie opcje ładowania i upewnij się, że odniesienia zewnętrzne na wykresie są skonfigurowane prawidłowo.
-3. **Czy liczba wykresów, z których mogę odzyskać dane w jednej prezentacji, jest ograniczona?**
-   - Nie, ale wydajność może się różnić w zależności od zasobów systemowych.
-4. **jaki sposób Aspose.Slides obsługuje różne wersje plików PowerPoint?**
-   - Obsługuje szeroką gamę formatów, zapewniając kompatybilność z różnymi wersjami.
-5. **Czy mogę używać tej funkcji z innymi typami wykresów oprócz wykresów programu Excel?**
-   - Przeznaczony głównie do danych powiązanych z programem Excel, ale zapoznaj się z dokumentacją, aby uzyskać informacje na temat innych typów wykresów.
+
+**Czy mogę odzyskać skoroszyty z wykresów powiązanych z plikami na dyskach sieciowych?**  
+Tak, pod warunkiem, że ścieżki plików będą dostępne w czasie wykonywania.
+
+**Co się stanie, jeśli dane z wykresu nie zostaną poprawnie odzyskane?**  
+Przed rozpoczęciem odzyskiwania sprawdź dokładnie opcje ładowania i upewnij się, że odniesienia zewnętrzne na wykresie są skonfigurowane prawidłowo.
+
+**Czy liczba wykresów, z których mogę odzyskać dane w jednej prezentacji, jest ograniczona?**  
+Nie, ale wydajność może się różnić w zależności od zasobów systemowych.
+
+**jaki sposób Aspose.Slides obsługuje różne wersje plików PowerPoint?**  
+Obsługuje szeroką gamę formatów, zapewniając kompatybilność z różnymi wersjami.
+
+**Czy mogę używać tej funkcji z innymi typami wykresów oprócz wykresów programu Excel?**  
+Przeznaczony głównie do danych powiązanych z programem Excel, ale zapoznaj się z dokumentacją, aby uzyskać informacje na temat innych typów wykresów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

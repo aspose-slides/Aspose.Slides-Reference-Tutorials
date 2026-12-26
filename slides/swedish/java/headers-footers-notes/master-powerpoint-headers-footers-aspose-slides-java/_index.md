@@ -168,16 +168,20 @@ Experimentera med olika platshållartexter och utforska ytterligare funktioner i
 
 ## FAQ-sektion
 
-1. **Vad händer om jag behöver hantera rubriker på flera bilder?**
-   - Använd en loopthrough `presentation.getSlides()` och tillämpa ändringarna på varje bild `HeaderFooterManager`.
-2. **Kan jag ändra sidfotstexten dynamiskt baserat på innehåll?**
-   - Ja, du kan ange olika texter genom att komma åt specifik bildinformation i din kod.
-3. **Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**
-   - Bearbeta bilder i omgångar och använd Javas sophämtning effektivt för att hantera minnesanvändningen.
-4. **Vilka är begränsningarna med en gratis testversion av Aspose.Slides?**
-   - Den kostnadsfria provperioden ger tillgång till alla funktioner men kan ha begränsningar för filstorlek eller varaktighet.
-5. **Kan jag integrera Aspose.Slides med andra system?**
-   - Absolut! Du kan använda det tillsammans med Java-ramverk för webbapplikationer, skrivbordsappar etc.
+**Vad händer om jag behöver hantera rubriker på flera bilder?**  
+Använd en loopthrough `presentation.getSlides()` och tillämpa ändringarna på varje bild `HeaderFooterManager`.
+
+**Kan jag ändra sidfotstexten dynamiskt baserat på innehåll?**  
+Ja, du kan ange olika texter genom att komma åt specifik bildinformation i din kod.
+
+**Hur hanterar jag stora presentationer effektivt med Aspose.Slides?**  
+Bearbeta bilder i omgångar och använd Javas sophämtning effektivt för att hantera minnesanvändningen.
+
+**Vilka är begränsningarna med en gratis testversion av Aspose.Slides?**  
+Den kostnadsfria provperioden ger tillgång till alla funktioner men kan ha begränsningar för filstorlek eller varaktighet.
+
+**Kan jag integrera Aspose.Slides med andra system?**  
+Absolut! Du kan använda det tillsammans med Java-ramverk för webbapplikationer, skrivbordsappar etc.
 
 ## Resurser
 

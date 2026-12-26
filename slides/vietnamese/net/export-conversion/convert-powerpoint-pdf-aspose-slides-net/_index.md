@@ -152,16 +152,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kỹ năn
 Sẵn sàng cải thiện quy trình chuyển đổi tài liệu của bạn? Hãy thử áp dụng các kỹ thuật này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Cài đặt chất lượng JPEG tốt nhất cho tệp PDF là gì?**
-   - Cài đặt từ 80-90 mang lại sự cân bằng tốt giữa chất lượng và kích thước tệp.
-2. **Tôi có thể điều chỉnh độ nén văn bản nếu tệp PDF của tôi cần có kích thước nhỏ hơn không?**
-   - Có, nén phẳng giúp giảm kích thước tệp mà không làm giảm đáng kể khả năng đọc.
-3. **Tiêu chuẩn tuân thủ ảnh hưởng đến tệp PDF như thế nào?**
-   - Sự tuân thủ đảm bảo khả năng tương thích với các trình đọc PDF và phiên bản phần mềm khác nhau.
-4. **Có thể chỉ chuyển đổi một số slide cụ thể sang PDF không?**
-   - Trong khi ví dụ này chuyển đổi toàn bộ bản trình bày, Aspose.Slides cho phép chuyển đổi một số slide có chọn lọc.
-5. **Tôi phải làm gì nếu tệp PDF đã chuyển đổi của tôi bị mờ?**
-   - Đảm bảo các siêu tệp được lưu dưới dạng PNG và điều chỉnh cài đặt chất lượng JPEG cho phù hợp.
+
+**Cài đặt chất lượng JPEG tốt nhất cho tệp PDF là gì?**  
+Cài đặt từ 80-90 mang lại sự cân bằng tốt giữa chất lượng và kích thước tệp.
+
+**Tôi có thể điều chỉnh độ nén văn bản nếu tệp PDF của tôi cần có kích thước nhỏ hơn không?**  
+Có, nén phẳng giúp giảm kích thước tệp mà không làm giảm đáng kể khả năng đọc.
+
+**Tiêu chuẩn tuân thủ ảnh hưởng đến tệp PDF như thế nào?**  
+Sự tuân thủ đảm bảo khả năng tương thích với các trình đọc PDF và phiên bản phần mềm khác nhau.
+
+**Có thể chỉ chuyển đổi một số slide cụ thể sang PDF không?**  
+Trong khi ví dụ này chuyển đổi toàn bộ bản trình bày, Aspose.Slides cho phép chuyển đổi một số slide có chọn lọc.
+
+**Tôi phải làm gì nếu tệp PDF đã chuyển đổi của tôi bị mờ?**  
+Đảm bảo các siêu tệp được lưu dưới dạng PNG và điều chỉnh cài đặt chất lượng JPEG cho phù hợp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)

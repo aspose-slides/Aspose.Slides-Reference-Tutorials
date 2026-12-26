@@ -128,16 +128,21 @@ Ao lidar com apresentações grandes ou vários SVGs, considere estas dicas:
 Ao converter imagens SVG em grupos de formas usando o Aspose.Slides para .NET, você alcança um novo nível de flexibilidade no design de apresentações. Este guia forneceu as ferramentas e o conhecimento necessários para implementar esse recurso com eficácia. Explore outras possibilidades com o Aspose.Slides e aprimore ainda mais suas apresentações!
 
 ## Seção de perguntas frequentes (H2)
-1. **O que é uma imagem SVG?**
-   - SVG significa Scalable Vector Graphics, um formato usado para imagens baseadas em vetores.
-2. **Posso converter vários SVGs em um slide?**
-   - Sim, itere por cada PictureFrame contendo um SVG e aplique o processo de conversão.
-3. **Como posso garantir que minhas formas convertidas mantenham a qualidade?**
-   - O Aspose.Slides preserva dados vetoriais durante a conversão, garantindo gráficos de alta qualidade.
-4. **Existe um limite para o número de grupos de formas em uma apresentação?**
-   - Não há um limite específico, mas tenha cuidado com os impactos no desempenho de apresentações muito grandes.
-5. **Posso reverter formas convertidas para SVGs?**
-   - A conversão de volta requer recriação manual, pois esse recurso é unidirecional para fins de otimização.
+
+**O que é uma imagem SVG?**  
+SVG significa Scalable Vector Graphics, um formato usado para imagens baseadas em vetores.
+
+**Posso converter vários SVGs em um slide?**  
+Sim, itere por cada PictureFrame contendo um SVG e aplique o processo de conversão.
+
+**Como posso garantir que minhas formas convertidas mantenham a qualidade?**  
+O Aspose.Slides preserva dados vetoriais durante a conversão, garantindo gráficos de alta qualidade.
+
+**Existe um limite para o número de grupos de formas em uma apresentação?**  
+Não há um limite específico, mas tenha cuidado com os impactos no desempenho de apresentações muito grandes.
+
+**Posso reverter formas convertidas para SVGs?**  
+A conversão de volta requer recriação manual, pois esse recurso é unidirecional para fins de otimização.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/).

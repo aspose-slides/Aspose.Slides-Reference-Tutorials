@@ -123,16 +123,20 @@ Artık Aspose.Slides for .NET kullanarak bir sunumdaki renkli görüntüleri siy
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**
-   - PowerPoint dosyalarını programlı olarak yönetmeye yarayan, formatlar arası dönüşüm gibi özellikler sağlayan bir kütüphane.
-2. **Birden fazla slaydı aynı anda dönüştürebilir miyim?**
-   - Evet, kaydederken slayt dizinlerini dizi olarak belirtin.
-3. **CCITT4 sıkıştırması görüntü kalitesini nasıl etkiler?**
-   - Siyah beyaz görüntüler için optimize edilmiştir, netliği korurken dosya boyutunu azaltır.
-4. **Dönüşümde Dithering kullanmanın faydası nedir?**
-   - Titreşim, ara tonları simüle ederek gri tonlamalı gösterimi iyileştirir.
-5. **Aspose.Slides .NET'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur; ticari projeler için lisans satın alınması gerekir.
+**Aspose.Slides for .NET nedir?**  
+PowerPoint dosyalarını programlı olarak yönetmeye yarayan, formatlar arası dönüşüm gibi özellikler sağlayan bir kütüphane.
+
+**Birden fazla slaydı aynı anda dönüştürebilir miyim?**  
+Evet, kaydederken slayt dizinlerini dizi olarak belirtin.
+
+**CCITT4 sıkıştırması görüntü kalitesini nasıl etkiler?**  
+Siyah beyaz görüntüler için optimize edilmiştir, netliği korurken dosya boyutunu azaltır.
+
+**Dönüşümde Dithering kullanmanın faydası nedir?**  
+Titreşim, ara tonları simüle ederek gri tonlamalı gösterimi iyileştirir.
+
+**Aspose.Slides .NET'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur; ticari projeler için lisans satın alınması gerekir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

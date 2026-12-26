@@ -117,20 +117,20 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
 
 ## GYIK szekció
 
-1. **Mi van, ha a megadott elérési út nem létezik?**
-   - A kód futtatása előtt győződjön meg arról, hogy mind a forrás-, mind a kimeneti könyvtárak megfelelően vannak beállítva.
+**Mi van, ha a megadott elérési út nem létezik?**  
+A kód futtatása előtt győződjön meg arról, hogy mind a forrás-, mind a kimeneti könyvtárak megfelelően vannak beállítva.
 
-2. **Használhatom ezt a funkciót nagyméretű PowerPoint-fájlokkal?**
-   - Igen, de a teljesítmény optimalizálása érdekében érdemes csak a szükséges diákat betölteni.
+**Használhatom ezt a funkciót nagyméretű PowerPoint-fájlokkal?**  
+Igen, de a teljesítmény optimalizálása érdekében érdemes csak a szükséges diákat betölteni.
 
-3. **Hogyan kezeljem a kivételeket mentés közben?**
-   - A mentési művelet köré try-catch blokkokat kell bevezetni a potenciális hibák hatékony kezelése érdekében.
+**Hogyan kezeljem a kivételeket mentés közben?**  
+A mentési művelet köré try-catch blokkokat kell bevezetni a potenciális hibák hatékony kezelése érdekében.
 
-4. **Van mód a kihagyott linkek naplózására?**
-   - Az Aspose.Slides jelenleg nem biztosít naplózást a kihagyott hivatkozásokhoz, de egyéni naplózást lehet megvalósítani az egyes hivatkozások feldolgozása előtt.
+**Van mód a kihagyott linkek naplózására?**  
+Az Aspose.Slides jelenleg nem biztosít naplózást a kihagyott hivatkozásokhoz, de egyéni naplózást lehet megvalósítani az egyes hivatkozások feldolgozása előtt.
 
-5. **Integrálható ez a funkció más rendszerekkel?**
-   - Feltétlenül! Fontolja meg a dokumentumkezelő rendszerekkel való integrációt, vagy a folyamat automatizálását nagyobb alkalmazásokon belül.
+**Integrálható ez a funkció más rendszerekkel?**  
+Feltétlenül! Fontolja meg a dokumentumkezelő rendszerekkel való integrációt, vagy a folyamat automatizálását nagyobb alkalmazásokon belül.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

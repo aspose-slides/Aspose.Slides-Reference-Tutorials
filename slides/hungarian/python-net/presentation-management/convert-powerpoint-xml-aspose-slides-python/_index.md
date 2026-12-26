@@ -151,16 +151,21 @@ Megtanultad, hogyan konvertálhatsz PowerPoint fájlokat XML formátumba, hogyan
 Készen állsz kipróbálni? Kezdd el a megvalósítást, és nézd meg, hogyan egyszerűsítheti a munkafolyamatodat az Aspose.Slides segítségével!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides Pythonhoz készült verzióját?**
-   - PowerPoint fájlok programozott kezelésére szolgál, beleértve a formátumok konvertálását és a diák kezelését.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, kipróbálhatja az ingyenes próbaverziót, hogy felfedezhesse a funkcióit.
-3. **Hogyan konvertálhatok prezentációkat más fájlformátumokba?**
-   - Használd a `save` módszer különböző paraméterekkel a `SaveFormat` osztály.
-4. **Milyen gyakori hibák fordulnak elő az Aspose.Slides használatakor?**
-   - Gyakori problémák közé tartoznak a helytelen elérési út meghatározások és a kezeletlen kivételek a fájlműveletek során.
-5. **Hozzáadhatok egyéni tartalmat egy új diához?**
-   - Igen, testreszabhatja a diákat alakzatok, szöveg vagy más elemek programozott hozzáadásával.
+
+**Mire használják az Aspose.Slides Pythonhoz készült verzióját?**  
+PowerPoint fájlok programozott kezelésére szolgál, beleértve a formátumok konvertálását és a diák kezelését.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, kipróbálhatja az ingyenes próbaverziót, hogy felfedezhesse a funkcióit.
+
+**Hogyan konvertálhatok prezentációkat más fájlformátumokba?**  
+Használd a `save` módszer különböző paraméterekkel a `SaveFormat` osztály.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Slides használatakor?**  
+Gyakori problémák közé tartoznak a helytelen elérési út meghatározások és a kezeletlen kivételek a fájlműveletek során.
+
+**Hozzáadhatok egyéni tartalmat egy új diához?**  
+Igen, testreszabhatja a diákat alakzatok, szöveg vagy más elemek programozott hozzáadásával.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

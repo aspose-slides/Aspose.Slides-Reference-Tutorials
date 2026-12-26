@@ -147,16 +147,21 @@ Experimenteer met verschillende stijlen en configuraties om te zien wat het best
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project en zie de impact met eigen ogen!
 
 ## FAQ-sectie
-1. **Hoe verander ik de lijnkleur?**
-   - Bewerken `shape.line_format.fill_format.solid_fill_color.color` met elke gewenste `drawing.Color`.
-2. **Kan ik meerdere pijlvormige lijnen op één dia toevoegen?**
-   - Ja, herhaal het proces voor elke regel die u wilt toevoegen.
-3. **Is het mogelijk om verschillende pijlpuntstijlen tegelijkertijd te gebruiken?**
-   - Absoluut! Je kunt aan beide uiteinden van de lijn verschillende stijlen en lengtes instellen.
-4. **Wat als mijn presentatiebestand groot is?**
-   - Overweeg om complexe presentaties op te splitsen in kleinere bestanden of secties voor betere prestaties.
-5. **Hoe los ik problemen met de installatie van Aspose.Slides op?**
-   - Zorg ervoor dat u de nieuwste versie hebt geïnstalleerd, controleer de compatibiliteit met uw Python-versie en raadpleeg de officiële documentatie voor tips om problemen op te lossen.
+
+**Hoe verander ik de lijnkleur?**  
+Bewerken `shape.line_format.fill_format.solid_fill_color.color` met elke gewenste `drawing.Color`.
+
+**Kan ik meerdere pijlvormige lijnen op één dia toevoegen?**  
+Ja, herhaal het proces voor elke regel die u wilt toevoegen.
+
+**Is het mogelijk om verschillende pijlpuntstijlen tegelijkertijd te gebruiken?**  
+Absoluut! Je kunt aan beide uiteinden van de lijn verschillende stijlen en lengtes instellen.
+
+**Wat als mijn presentatiebestand groot is?**  
+Overweeg om complexe presentaties op te splitsen in kleinere bestanden of secties voor betere prestaties.
+
+**Hoe los ik problemen met de installatie van Aspose.Slides op?**  
+Zorg ervoor dat u de nieuwste versie hebt geïnstalleerd, controleer de compatibiliteit met uw Python-versie en raadpleeg de officiële documentatie voor tips om problemen op te lossen.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

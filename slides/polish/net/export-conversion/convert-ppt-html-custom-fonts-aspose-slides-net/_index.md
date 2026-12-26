@@ -125,20 +125,20 @@ Gotowy, aby to wypróbować? Zanurz się w poniższych zasobach i zacznij wdraż
 
 ## Sekcja FAQ
 
-1. **Czy mogę użyć dowolnej czcionki do konwersji?**
-   Tak, pod warunkiem, że czcionka jest zainstalowana w systemie lub dostępna w kontekście aplikacji.
+**Czy mogę użyć dowolnej czcionki do konwersji?**  
+Tak, pod warunkiem, że czcionka jest zainstalowana w systemie lub dostępna w kontekście aplikacji.
 
-2. **Co zrobić, jeśli przekonwertowany kod HTML nie wyświetla się prawidłowo?**
-   Upewnij się, że wszystkie czcionki są prawidłowo osadzone i ścieżki do zasobów są poprawne.
+**Co zrobić, jeśli przekonwertowany kod HTML nie wyświetla się prawidłowo?**  
+Upewnij się, że wszystkie czcionki są prawidłowo osadzone i ścieżki do zasobów są poprawne.
 
-3. **Jak radzić sobie z dużymi prezentacjami podczas konwersji?**
-   Rozważ podzielenie dużych plików na mniejsze sekcje, aby ułatwić sobie konwersję.
+**Jak radzić sobie z dużymi prezentacjami podczas konwersji?**  
+Rozważ podzielenie dużych plików na mniejsze sekcje, aby ułatwić sobie konwersję.
 
-4. **Czy można zautomatyzować ten proces?**
-   Oczywiście! Możesz napisać skrypt procesu konwersji, korzystając z możliwości automatyzacji .NET.
+**Czy można zautomatyzować ten proces?**  
+Oczywiście! Możesz napisać skrypt procesu konwersji, korzystając z możliwości automatyzacji .NET.
 
-5. **Czy mogę dynamicznie zmieniać czcionki na podstawie zawartości?**
-   Tak, ale będziesz musiał zaimplementować dodatkową logikę, aby programowo obsługiwać zmiany czcionek.
+**Czy mogę dynamicznie zmieniać czcionki na podstawie zawartości?**  
+Tak, ale będziesz musiał zaimplementować dodatkową logikę, aby programowo obsługiwać zmiany czcionek.
 
 ## Zasoby
 

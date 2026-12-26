@@ -117,16 +117,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Slides voor Java kunt gebruiken om
 Ontdek andere functies van Aspose.Slides, zoals animaties of aangepaste diaovergangen, om uw presentatievaardigheden verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik de kleuren van de SmartArt-afbeelding aanpassen?**
-   - Ja, u kunt stijlen en kleurenschema's programmatisch toepassen met behulp van `smart.setStyle()`.
-2. **Is het mogelijk om meerdere organigrammen toe te voegen aan één presentatie?**
-   - Absoluut! U kunt indien nodig meerdere dia's maken of verschillende SmartArt-vormen aan dezelfde dia toevoegen.
-3. **Hoe ga ik om met fouten tijdens het opslaan van een presentatie?**
-   - Implementeer try-catch-blokken rondom uw opslagbewerkingen om uitzonderingen effectief te beheren.
-4. **Kan Aspose.Slides gebruikt worden voor batchverwerking van presentaties?**
-   - Ja, u kunt repetitieve taken in meerdere bestanden automatiseren door door een map met presentatiebestanden te itereren.
-5. **Wat zijn de systeemvereisten om Aspose.Slides efficiënt te kunnen gebruiken?**
-   - Voor het verwerken van grote of complexe presentaties wordt een moderne Java-ontwikkelomgeving met minimaal 2 GB RAM aanbevolen.
+
+**Kan ik de kleuren van de SmartArt-afbeelding aanpassen?**  
+Ja, u kunt stijlen en kleurenschema's programmatisch toepassen met behulp van `smart.setStyle()`.
+
+**Is het mogelijk om meerdere organigrammen toe te voegen aan één presentatie?**  
+Absoluut! U kunt indien nodig meerdere dia's maken of verschillende SmartArt-vormen aan dezelfde dia toevoegen.
+
+**Hoe ga ik om met fouten tijdens het opslaan van een presentatie?**  
+Implementeer try-catch-blokken rondom uw opslagbewerkingen om uitzonderingen effectief te beheren.
+
+**Kan Aspose.Slides gebruikt worden voor batchverwerking van presentaties?**  
+Ja, u kunt repetitieve taken in meerdere bestanden automatiseren door door een map met presentatiebestanden te itereren.
+
+**Wat zijn de systeemvereisten om Aspose.Slides efficiënt te kunnen gebruiken?**  
+Voor het verwerken van grote of complexe presentaties wordt een moderne Java-ontwikkelomgeving met minimaal 2 GB RAM aanbevolen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/java/)

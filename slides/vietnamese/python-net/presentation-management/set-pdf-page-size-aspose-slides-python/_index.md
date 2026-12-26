@@ -141,20 +141,20 @@ Bạn đã sẵn sàng để bắt đầu xuất bản bài thuyết trình củ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo nội dung của tôi vừa với kích thước trang PDF?**
-   - Sử dụng `slides.SlideSizeScaleType.ENSURE_FIT` khi thiết lập kích thước slide.
+**Làm thế nào để đảm bảo nội dung của tôi vừa với kích thước trang PDF?**  
+Sử dụng `slides.SlideSizeScaleType.ENSURE_FIT` khi thiết lập kích thước slide.
 
-2. **Tôi có thể đặt kích thước trang tùy chỉnh khác ngoài A4 hoặc Letter không?**
-   - Có, Aspose.Slides cho phép tùy chỉnh kích thước thông qua `set_size()` với các thông số chiều rộng và chiều cao cụ thể.
+**Tôi có thể đặt kích thước trang tùy chỉnh khác ngoài A4 hoặc Letter không?**  
+Có, Aspose.Slides cho phép tùy chỉnh kích thước thông qua `set_size()` với các thông số chiều rộng và chiều cao cụ thể.
 
-3. **Độ phân giải nào là đủ để xuất file PDF?**
-   - Độ phân giải 600 DPI (chấm trên inch) được khuyến nghị để có đầu ra chất lượng cao.
+**Độ phân giải nào là đủ để xuất file PDF?**  
+Độ phân giải 600 DPI (chấm trên inch) được khuyến nghị để có đầu ra chất lượng cao.
 
-4. **Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc chia nhỏ các tệp lớn hoặc tối ưu hóa độ phân giải hình ảnh trước khi xuất.
+**Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia nhỏ các tệp lớn hoặc tối ưu hóa độ phân giải hình ảnh trước khi xuất.
 
-5. **Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) Và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
+**Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) Và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
 
 ## Tài nguyên
 

@@ -140,11 +140,21 @@ Artık Aspose.Slides for .NET kullanarak animasyon efektlerindeki sesi nasıl ko
 Bu çözümleri projelerinizde uygulamaktan çekinmeyin, geri bildirimlerinizi veya sorularınızı bizimle paylaşın!
 
 ## SSS Bölümü
-1. **Nedir? `StopPreviousSound` mülk?** Bir slaytta yeni bir animasyon efekti tetiklendiğinde önceki sesi durdurur.
-2. **Aspose.Slides for .NET'i nasıl yüklerim?** Kullanmak `.NET CLI`, Paket Yöneticisi Konsolu veya NuGet Kullanıcı Arayüzü, bu kılavuzda daha önce gösterildiği gibi.
-3. **Olabilmek `StopPreviousSound` her türlü sesle kullanılabilir mi?** Evet, bir slayttaki animasyon efektleriyle ilişkili herhangi bir sesle çalışır.
-4. **Aspose.Slides için daha fazla kaynağı nerede bulabilirim?** Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) ve diğer kaynak bağlantıları sağlanmıştır.
-5. **Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?** Tüm dosya yollarının doğru olduğundan emin olun ve belirtilen dizine dosya yazma izinlerinizi kontrol edin.
+
+**Nedir? `StopPreviousSound` mülk?**  
+Bir slaytta yeni bir animasyon efekti tetiklendiğinde önceki sesi durdurur.
+
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Kullanmak `.NET CLI`, Paket Yöneticisi Konsolu veya NuGet Kullanıcı Arayüzü, bu kılavuzda daha önce gösterildiği gibi.
+
+**Olabilmek `StopPreviousSound` her türlü sesle kullanılabilir mi?**  
+Evet, bir slayttaki animasyon efektleriyle ilişkili herhangi bir sesle çalışır.
+
+**Aspose.Slides için daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) ve diğer kaynak bağlantıları sağlanmıştır.
+
+**Sunumum düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Tüm dosya yollarının doğru olduğundan emin olun ve belirtilen dizine dosya yazma izinlerinizi kontrol edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

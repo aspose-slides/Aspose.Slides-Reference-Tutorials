@@ -151,16 +151,20 @@ Bạn đã sẵn sàng thử chưa? Hãy làm theo hướng dẫn từng bước
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
-2. **Tôi phải bắt đầu sửa đổi các thuộc tính trong bài thuyết trình như thế nào?**
-   - Cài đặt thư viện thông qua pip và làm theo hướng dẫn triển khai để truy cập và sửa đổi các thuộc tính tùy chỉnh.
-3. **Tôi có thể cập nhật nhiều thuộc tính cùng lúc không?**
-   - Có, lặp lại từng thuộc tính bằng vòng lặp như minh họa trong đoạn mã của chúng tôi.
-4. **Một số vấn đề thường gặp khi truy cập thuộc tính tùy chỉnh là gì?**
-   - Đảm bảo rằng tệp trình bày của bạn không bị hỏng và bạn đang truy cập các chỉ mục hợp lệ trong bộ sưu tập thuộc tính.
-5. **Sử dụng Aspose.Slides cho Python có mất phí không?**
-   - Mặc dù có bản dùng thử miễn phí nhưng để tiếp tục sử dụng có thể phải mua giấy phép.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+
+**Tôi phải bắt đầu sửa đổi các thuộc tính trong bài thuyết trình như thế nào?**  
+Cài đặt thư viện thông qua pip và làm theo hướng dẫn triển khai để truy cập và sửa đổi các thuộc tính tùy chỉnh.
+
+**Tôi có thể cập nhật nhiều thuộc tính cùng lúc không?**  
+Có, lặp lại từng thuộc tính bằng vòng lặp như minh họa trong đoạn mã của chúng tôi.
+
+**Một số vấn đề thường gặp khi truy cập thuộc tính tùy chỉnh là gì?**  
+Đảm bảo rằng tệp trình bày của bạn không bị hỏng và bạn đang truy cập các chỉ mục hợp lệ trong bộ sưu tập thuộc tính.
+
+**Sử dụng Aspose.Slides cho Python có mất phí không?**  
+Mặc dù có bản dùng thử miễn phí nhưng để tiếp tục sử dụng có thể phải mua giấy phép.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

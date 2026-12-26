@@ -155,20 +155,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda dan lihat perbedaan
 
 ## Bagian FAQ
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Slides Python?**
-   - Diperlukan versi Python 3.x yang kompatibel, bersama dengan pip untuk instalasi pustaka.
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides Python?**  
+Diperlukan versi Python 3.x yang kompatibel, bersama dengan pip untuk instalasi pustaka.
 
-2. **Bisakah saya mengecualikan lebih dari dua font dari penyematan?**
-   - Ya, Anda dapat mengubahnya `font_name_exclude_list` untuk menyertakan sejumlah font yang ingin Anda kecualikan.
+**Bisakah saya mengecualikan lebih dari dua font dari penyematan?**  
+Ya, Anda dapat mengubahnya `font_name_exclude_list` untuk menyertakan sejumlah font yang ingin Anda kecualikan.
 
-3. **Bagaimana cara menangani file PPTX besar selama konversi?**
-   - Pertimbangkan untuk memprosesnya dalam beberapa segmen atau mengoptimalkan penggunaan sumber daya seperti yang dibahas dalam pertimbangan kinerja.
+**Bagaimana cara menangani file PPTX besar selama konversi?**  
+Pertimbangkan untuk memprosesnya dalam beberapa segmen atau mengoptimalkan penggunaan sumber daya seperti yang dibahas dalam pertimbangan kinerja.
 
-4. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**
-   - Itu [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) menawarkan panduan dan contoh yang komprehensif.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Slides?**  
+Itu [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) menawarkan panduan dan contoh yang komprehensif.
 
-5. **Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**
-   - Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk solusi berbasis komunitas atau mencari dukungan resmi melalui saluran mereka.
+**Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**  
+Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk solusi berbasis komunitas atau mencari dukungan resmi melalui saluran mereka.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

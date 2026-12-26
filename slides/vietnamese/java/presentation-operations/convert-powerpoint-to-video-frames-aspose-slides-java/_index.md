@@ -124,16 +124,21 @@ Bây giờ bạn đã học cách chuyển đổi bản trình bày PowerPoint t
 - Khám phá các chức năng bổ sung của Aspose.Slides như chuyển đổi PDF hoặc sao chép slide.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ được thiết kế để quản lý và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng Java.
-2. **Làm thế nào để thiết lập số khung hình trên giây (FPS) khi tạo video?**
-   - Đặt `FPS` biến đổi theo tốc độ khung hình mong muốn của bạn khi khởi tạo `PresentationPlayer`.
-3. **Tôi có thể sử dụng tính năng này với các phiên bản JDK cũ hơn không?**
-   - Đảm bảo khả năng tương thích bằng cách sử dụng phiên bản hỗ trợ JDK 16 trở lên.
-4. **Lợi ích của việc chuyển đổi slide thành khung hình video là gì?**
-   - Tăng cường sự tương tác và cho phép sử dụng nhiều định dạng phương tiện truyền thông khác nhau ngoài các bài thuyết trình tĩnh.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ được thiết kế để quản lý và chuyển đổi các bài thuyết trình PowerPoint trong các ứng dụng Java.
+
+**Làm thế nào để thiết lập số khung hình trên giây (FPS) khi tạo video?**  
+Đặt `FPS` biến đổi theo tốc độ khung hình mong muốn của bạn khi khởi tạo `PresentationPlayer`.
+
+**Tôi có thể sử dụng tính năng này với các phiên bản JDK cũ hơn không?**  
+Đảm bảo khả năng tương thích bằng cách sử dụng phiên bản hỗ trợ JDK 16 trở lên.
+
+**Lợi ích của việc chuyển đổi slide thành khung hình video là gì?**  
+Tăng cường sự tương tác và cho phép sử dụng nhiều định dạng phương tiện truyền thông khác nhau ngoài các bài thuyết trình tĩnh.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Slides ở đâu?**  
+Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)

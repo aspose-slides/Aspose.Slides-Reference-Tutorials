@@ -155,20 +155,20 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ## 常见问题解答部分
 
-1. **如何处理幻灯片上的多个表格？**
-   - 遍历所示的所有形状，根据需要处理每个表。
+**如何处理幻灯片上的多个表格？**  
+遍历所示的所有形状，根据需要处理每个表。
 
-2. **Aspose.Slides 可以更新演示文稿中的图表吗？**
-   - 是的，Aspose.Slides 支持以编程方式更新图表数据。
+**Aspose.Slides 可以更新演示文稿中的图表吗？**  
+是的，Aspose.Slides 支持以编程方式更新图表数据。
 
-3. **是否可以使用 Aspose.Slides 合并两个 PowerPoint 文件？**
-   - 当然！您可以将幻灯片从一个演示文稿附加到另一个演示文稿。
+**是否可以使用 Aspose.Slides 合并两个 PowerPoint 文件？**  
+当然！您可以将幻灯片从一个演示文稿附加到另一个演示文稿。
 
-4. **如果在使用 Aspose.Slides 时遇到资源泄漏怎么办？**
-   - 确保关闭所有 `Presentation` 使用后的对象通过调用 `dispose()` 方法。
+**如果在使用 Aspose.Slides 时遇到资源泄漏怎么办？**  
+确保关闭所有 `Presentation` 使用后的对象通过调用 `dispose()` 方法。
 
-5. **在哪里可以找到更多使用 Java 处理 PowerPoint 表格的示例？**
-   - 查看 [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
+**在哪里可以找到更多使用 Java 处理 PowerPoint 表格的示例？**  
+查看 [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
 
 ## 资源
 

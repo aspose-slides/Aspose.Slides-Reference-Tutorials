@@ -161,20 +161,20 @@ Redo att testa det? Testa att bädda in videor i PowerPoint!
 
 ## FAQ-sektion
 
-1. **Kan jag bädda in flera videor på en bild?**
-   - Ja, du kan lägga till flera videobildrutor genom att upprepa processen för varje videofil.
+**Kan jag bädda in flera videor på en bild?**  
+Ja, du kan lägga till flera videobildrutor genom att upprepa processen för varje videofil.
 
-2. **Vilka format stöds för videofiler?**
-   - Aspose.Slides stöder olika vanliga format som MP4 och WMV.
+**Vilka format stöds för videofiler?**  
+Aspose.Slides stöder olika vanliga format som MP4 och WMV.
 
-3. **Hur felsöker jag uppspelningsproblem i PowerPoint?**
-   - Kontrollera att videoformatet stöds, se till att bildruteinställningarna är korrekta och verifiera filsökvägarna.
+**Hur felsöker jag uppspelningsproblem i PowerPoint?**  
+Kontrollera att videoformatet stöds, se till att bildruteinställningarna är korrekta och verifiera filsökvägarna.
 
-4. **Är det möjligt att bädda in videor från en onlinekälla?**
-   - För närvarande stöder Aspose.Slides inbäddning av videor som lagras lokalt på din enhet.
+**Är det möjligt att bädda in videor från en onlinekälla?**  
+För närvarande stöder Aspose.Slides inbäddning av videor som lagras lokalt på din enhet.
 
-5. **Kan jag modifiera befintliga presentationer för att lägga till videor?**
-   - Ja, du kan öppna vilken befintlig presentation som helst och använda samma metod för att bädda in nya videobildrutor.
+**Kan jag modifiera befintliga presentationer för att lägga till videor?**  
+Ja, du kan öppna vilken befintlig presentation som helst och använda samma metod för att bädda in nya videobildrutor.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)

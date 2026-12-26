@@ -133,16 +133,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een interactieve kaart in 
 Klaar om je presentaties naar een hoger niveau te tillen? Begin vandaag nog met het implementeren van kaartgrafieken!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Slides voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
-2. **Kan ik Aspose.Slides gratis gebruiken?**
-   - U kunt beginnen met een gratis proefperiode om de functies te evalueren.
-3. **Hoe voeg ik datapunten toe aan een kaartgrafiek?**
-   - Gebruik de `ChartDataWorkbook` object om datapunten te koppelen aan geografische entiteiten in uw reeks.
-4. **Wat zijn enkele veelvoorkomende problemen bij het maken van diagrammen?**
-   - Zorg ervoor dat uw gegevens correct zijn en controleer of er referenties ontbreken of dat uw code onjuiste configuraties bevat.
-5. **Waar kan ik meer informatie over Aspose.Slides vinden?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Waarvoor wordt Aspose.Slides voor .NET gebruikt?**  
+Het is een krachtige bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
+
+**Kan ik Aspose.Slides gratis gebruiken?**  
+U kunt beginnen met een gratis proefperiode om de functies te evalueren.
+
+**Hoe voeg ik datapunten toe aan een kaartgrafiek?**  
+Gebruik de `ChartDataWorkbook` object om datapunten te koppelen aan geografische entiteiten in uw reeks.
+
+**Wat zijn enkele veelvoorkomende problemen bij het maken van diagrammen?**  
+Zorg ervoor dat uw gegevens correct zijn en controleer of er referenties ontbreken of dat uw code onjuiste configuraties bevat.
+
+**Waar kan ik meer informatie over Aspose.Slides vinden?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/slides/net/

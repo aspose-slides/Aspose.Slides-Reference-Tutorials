@@ -117,20 +117,20 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare la soluzio
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per aggiungerlo al tuo ambiente.
 
-2. **Che cosa è una cella unita?**
-   - Una cella unita combina più celle in un'unica cella più grande all'interno di una tabella.
+**Che cosa è una cella unita?**  
+Una cella unita combina più celle in un'unica cella più grande all'interno di una tabella.
 
-3. **Posso utilizzare questa funzionalità con altri linguaggi di programmazione?**
-   - Aspose.Slides supporta anche .NET, Java e altro ancora; per i dettagli, consultare la documentazione.
+**Posso utilizzare questa funzionalità con altri linguaggi di programmazione?**  
+Aspose.Slides supporta anche .NET, Java e altro ancora; per i dettagli, consultare la documentazione.
 
-4. **Come posso risolvere i problemi di installazione?**
-   - Assicurati che Python sia installato correttamente e che la connessione Internet sia attiva durante l'installazione di pip.
+**Come posso risolvere i problemi di installazione?**  
+Assicurati che Python sia installato correttamente e che la connessione Internet sia attiva durante l'installazione di pip.
 
-5. **Dove posso trovare ulteriore assistenza se necessario?**
-   - Visita [Forum di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto della comunità e delle autorità.
+**Dove posso trovare ulteriore assistenza se necessario?**  
+Visita [Forum di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto della comunità e delle autorità.
 
 ## Risorse
 - **Documentazione:** https://reference.aspose.com/slides/python-net/

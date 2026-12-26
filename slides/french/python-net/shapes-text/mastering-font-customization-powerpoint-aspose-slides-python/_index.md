@@ -152,16 +152,21 @@ Pour explorer davantage les capacités d'Aspose.Slides, pensez à vous plonger d
 Mettez en pratique ce que vous avez appris en adaptant une présentation à un projet concret. Partagez vos expériences sur les forums communautaires ou les réseaux sociaux pour accompagner les autres dans leur parcours !
 
 ## Section FAQ
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Installer via pip en utilisant `pip install aspose.slides`.
-2. **Puis-je définir différentes propriétés de police pour plusieurs portions de texte ?**
-   - Oui, vous pouvez personnaliser chaque partie d'un TextFrame individuellement.
-3. **Que faire si la police souhaitée n’est pas disponible ?**
-   - Utilisez des polices compatibles avec le système ou assurez-vous que le fichier de police est installé sur votre machine.
-4. **Comment enregistrer des présentations dans des formats autres que PPTX ?**
-   - Aspose.Slides prend en charge différents formats ; spécifiez le format à l'aide de `SaveFormat`.
-5. **Existe-t-il une limite au nombre de formes que je peux ajouter à une diapositive ?**
-   - Bien qu'aucune limite explicite ne soit définie, les performances peuvent se dégrader avec des formes excessives.
+
+**Comment installer Aspose.Slides pour Python ?**  
+Installer via pip en utilisant `pip install aspose.slides`.
+
+**Puis-je définir différentes propriétés de police pour plusieurs portions de texte ?**  
+Oui, vous pouvez personnaliser chaque partie d'un TextFrame individuellement.
+
+**Que faire si la police souhaitée n’est pas disponible ?**  
+Utilisez des polices compatibles avec le système ou assurez-vous que le fichier de police est installé sur votre machine.
+
+**Comment enregistrer des présentations dans des formats autres que PPTX ?**  
+Aspose.Slides prend en charge différents formats ; spécifiez le format à l'aide de `SaveFormat`.
+
+**Existe-t-il une limite au nombre de formes que je peux ajouter à une diapositive ?**  
+Bien qu'aucune limite explicite ne soit définie, les performances peuvent se dégrader avec des formes excessives.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -160,9 +160,12 @@ Siguiendo esta guía, ha aprendido a crear y formatear formas de línea en .NET 
 Los próximos pasos podrían incluir explorar otros tipos de formas o integrar la generación de presentaciones en sus aplicaciones existentes. ¡Intente implementar estas técnicas en su próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?**
-   Aspose.Slides para .NET es una biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides para .NET?**
-   Instálelo a través de NuGet, la consola del administrador de paquetes o la CLI de .NET como se describe en la sección de configuración.
-3. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-   Sí, Aspose ofrece bibliotecas similares para Java, C++ y más.
+
+**¿Qué es Aspose.Slides para .NET?**  
+Aspose.Slides para .NET es una biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Instálelo a través de NuGet, la consola del administrador de paquetes o la CLI de .NET como se describe en la sección de configuración.
+
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas similares para Java, C++ y más.

@@ -154,16 +154,22 @@ En suivant ce guide, vous avez appris à automatiser la création et la personna
 Explorez davantage de types de graphiques et de fonctionnalités avancées dans le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 Prêt à essayer ? Commencez à implémenter ces solutions dans vos projets dès aujourd'hui !
 ## Section FAQ
-1. **Quelles sont les conditions préalables à l’utilisation d’Aspose.Slides avec Java ?**
-   - Un environnement de développement Java fonctionnel et une configuration Maven ou Gradle.
-2. **Comment ajouter des formes personnalisées autour des points de données ?**
-   - Utilisez la logique conditionnelle pour déterminer quand et où placer les formes en fonction des valeurs de données.
-3. **Puis-je personnaliser d’autres types de graphiques à l’aide d’Aspose.Slides ?**
-   - Oui, explorez divers `ChartType` options pour divers besoins de présentation.
-4. **Que faire si mes graphiques ne ressemblent pas à ce que j'attendais ?**
-   - Valider la mise en page avec `chart.validateChartLayout()` pour résoudre les problèmes.
-5. **Comment gérer efficacement de grandes présentations ?**
-   - Éliminez les objets correctement et envisagez d’optimiser les données avant la création du graphique.
+
+**Quelles sont les conditions préalables à l’utilisation d’Aspose.Slides avec Java ?**  
+Un environnement de développement Java fonctionnel et une configuration Maven ou Gradle.
+
+**Comment ajouter des formes personnalisées autour des points de données ?**  
+Utilisez la logique conditionnelle pour déterminer quand et où placer les formes en fonction des valeurs de données.
+
+**Puis-je personnaliser d’autres types de graphiques à l’aide d’Aspose.Slides ?**  
+Oui, explorez divers `ChartType` options pour divers besoins de présentation.
+
+**Que faire si mes graphiques ne ressemblent pas à ce que j'attendais ?**  
+Valider la mise en page avec `chart.validateChartLayout()` pour résoudre les problèmes.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Éliminez les objets correctement et envisagez d’optimiser les données avant la création du graphique.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)

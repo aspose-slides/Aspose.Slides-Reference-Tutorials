@@ -138,20 +138,21 @@ Découvrez davantage de fonctionnalités d'Aspose.Slides en consultant leur [doc
 Prêt à aller plus loin ? Implémentez cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment appliquer des couleurs différentes à des diapositives individuelles au lieu de la diapositive principale ?**
-   - Utiliser `slide.background` propriétés similaires à celles utilisées pour la diapositive principale, mais sur des diapositives spécifiques dans une boucle sur toutes les diapositives.
 
-2. **Aspose.Slides peut-il être intégré à d’autres bibliothèques Python ?**
-   - Oui, il peut fonctionner avec des bibliothèques comme pandas ou matplotlib pour la manipulation des données et l'intégration de la visualisation.
+**Comment appliquer des couleurs différentes à des diapositives individuelles au lieu de la diapositive principale ?**  
+Utiliser `slide.background` propriétés similaires à celles utilisées pour la diapositive principale, mais sur des diapositives spécifiques dans une boucle sur toutes les diapositives.
 
-3. **Que dois-je faire si mon installation d'Aspose.Slides échoue ?**
-   - Vérifiez votre connexion Internet, assurez-vous que pip est mis à jour (`pip install --upgrade pip`), puis réessayez. Si le problème persiste, consultez le [guide de dépannage](https://docs.aspose.com/slides/python-net/installation/).
+**Aspose.Slides peut-il être intégré à d’autres bibliothèques Python ?**  
+Oui, il peut fonctionner avec des bibliothèques comme pandas ou matplotlib pour la manipulation des données et l'intégration de la visualisation.
 
-4. **Y a-t-il une limite au nombre de diapositives que je peux modifier avec cette bibliothèque ?**
-   - Il n'y a pas de limites spécifiques imposées par Aspose.Slides pour Python sur les modifications de diapositives ; les performances dépendront des ressources système.
+**Que dois-je faire si mon installation d'Aspose.Slides échoue ?**  
+Vérifiez votre connexion Internet, assurez-vous que pip est mis à jour (`pip install --upgrade pip`), puis réessayez. Si le problème persiste, consultez le [guide de dépannage](https://docs.aspose.com/slides/python-net/installation/).
 
-5. **Comment puis-je annuler les modifications si quelque chose ne va pas ?**
-   - Conservez toujours des sauvegardes de vos présentations originales avant d’exécuter des scripts qui apportent des modifications en masse.
+**Y a-t-il une limite au nombre de diapositives que je peux modifier avec cette bibliothèque ?**  
+Il n'y a pas de limites spécifiques imposées par Aspose.Slides pour Python sur les modifications de diapositives ; les performances dépendront des ressources système.
+
+**Comment puis-je annuler les modifications si quelque chose ne va pas ?**  
+Conservez toujours des sauvegardes de vos présentations originales avant d’exécuter des scripts qui apportent des modifications en masse.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

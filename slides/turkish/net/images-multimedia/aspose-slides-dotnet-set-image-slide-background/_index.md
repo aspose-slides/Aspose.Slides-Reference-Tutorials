@@ -156,16 +156,20 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümü b
 
 ## SSS Bölümü
 
-1. **Herhangi bir formattaki görseli arka plan olarak kullanabilir miyim?**
-   - Evet, JPG ve PNG gibi yaygın formatlar destekleniyor.
-2. **Arkaplanlar için resim boyutunda bir sınırlama var mı?**
-   - Kesin bir sınır olmamakla birlikte, daha büyük görseller sunumunuzu yavaşlatabilir.
-3. **Aynı arka plana sahip birden fazla slaytı nasıl idare edebilirim?**
-   - Sununuzdaki her slaytta gezinin ve aynı ayarları uygulayın.
-4. **Arka plan resminin dolgu modunu değiştirebilir miyim?**
-   - Evet, seçenekler şunları içerir: `Stretch`, `Tile`, Ve `Center`.
-5. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   - Sunumlarınızı kaydetme yeteneğiniz sınırlı olabilir; lisansınızı yenileyin veya geçici lisans başvurusunda bulunun.
+**Herhangi bir formattaki görseli arka plan olarak kullanabilir miyim?**  
+Evet, JPG ve PNG gibi yaygın formatlar destekleniyor.
+
+**Arkaplanlar için resim boyutunda bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, daha büyük görseller sunumunuzu yavaşlatabilir.
+
+**Aynı arka plana sahip birden fazla slaytı nasıl idare edebilirim?**  
+Sununuzdaki her slaytta gezinin ve aynı ayarları uygulayın.
+
+**Arka plan resminin dolgu modunu değiştirebilir miyim?**  
+Evet, seçenekler şunları içerir: `Stretch`, `Tile`, Ve `Center`.
+
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Sunumlarınızı kaydetme yeteneğiniz sınırlı olabilir; lisansınızı yenileyin veya geçici lisans başvurusunda bulunun.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

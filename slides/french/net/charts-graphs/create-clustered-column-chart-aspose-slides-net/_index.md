@@ -123,16 +123,20 @@ Prêt à l'essayer ? Commencez avec les extraits de code fournis et adaptez-les
 
 ## Section FAQ
 
-1. **Comment puis-je modifier le type de graphique dans Aspose.Slides pour .NET ?**
-   - Utiliser différents `ChartType` des énumérations telles que `Bar`, `Pie`, ou `Line`.
-2. **Que faire si ma présentation ne parvient pas à être enregistrée ?**
-   - Assurez-vous que vous disposez des autorisations d’écriture dans le répertoire spécifié.
-3. **Puis-je personnaliser l’apparence du graphique ?**
-   - Oui, Aspose.Slides permet la personnalisation des couleurs, des étiquettes et bien plus encore.
-4. **Où puis-je trouver plus de documentation sur Aspose.Slides pour .NET ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/net/).
-5. **Comment gérer de grands ensembles de données dans les graphiques ?**
-   - Divisez les données en séries plus petites ou utilisez le filtrage des données.
+**Comment puis-je modifier le type de graphique dans Aspose.Slides pour .NET ?**  
+Utiliser différents `ChartType` des énumérations telles que `Bar`, `Pie`, ou `Line`.
+
+**Que faire si ma présentation ne parvient pas à être enregistrée ?**  
+Assurez-vous que vous disposez des autorisations d’écriture dans le répertoire spécifié.
+
+**Puis-je personnaliser l’apparence du graphique ?**  
+Oui, Aspose.Slides permet la personnalisation des couleurs, des étiquettes et bien plus encore.
+
+**Où puis-je trouver plus de documentation sur Aspose.Slides pour .NET ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/slides/net/).
+
+**Comment gérer de grands ensembles de données dans les graphiques ?**  
+Divisez les données en séries plus petites ou utilisez le filtrage des données.
 
 ## Ressources
 - **Documentation:** [Diapositives Aspose pour la référence .NET](https://reference.aspose.com/slides/net/)

@@ -125,16 +125,20 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Slides, chẳng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhập nhiều tệp PDF vào một bản trình bày PowerPoint không?**
-   - Vâng, bạn có thể gọi `add_from_pdf` nhiều lần cho các tập tin PDF khác nhau.
-2. **Aspose.Slides hỗ trợ những định dạng tệp nào?**
-   - Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPTX và PDF cho các hoạt động nhập/xuất.
-3. **Tôi có cần phải mua giấy phép trả phí để sử dụng Aspose.Slides Python không?**
-   - Có phiên bản dùng thử miễn phí, nhưng phiên bản trả phí cung cấp nhiều tính năng và hỗ trợ hơn.
-4. **Tôi có thể khắc phục lỗi nhập khẩu như thế nào?**
-   - Kiểm tra đường dẫn tệp, đảm bảo tệp PDF của bạn không được bảo vệ bằng mật khẩu và xác minh rằng Aspose.Slides đã được cài đặt đúng cách.
-5. **Tính năng này có thể tích hợp với các thư viện hoặc ứng dụng Python khác không?**
-   - Có, Aspose.Slides có thể dễ dàng tích hợp vào các quy trình làm việc lớn hơn bằng cách sử dụng API toàn diện của nó.
+**Tôi có thể nhập nhiều tệp PDF vào một bản trình bày PowerPoint không?**  
+Vâng, bạn có thể gọi `add_from_pdf` nhiều lần cho các tập tin PDF khác nhau.
+
+**Aspose.Slides hỗ trợ những định dạng tệp nào?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPTX và PDF cho các hoạt động nhập/xuất.
+
+**Tôi có cần phải mua giấy phép trả phí để sử dụng Aspose.Slides Python không?**  
+Có phiên bản dùng thử miễn phí, nhưng phiên bản trả phí cung cấp nhiều tính năng và hỗ trợ hơn.
+
+**Tôi có thể khắc phục lỗi nhập khẩu như thế nào?**  
+Kiểm tra đường dẫn tệp, đảm bảo tệp PDF của bạn không được bảo vệ bằng mật khẩu và xác minh rằng Aspose.Slides đã được cài đặt đúng cách.
+
+**Tính năng này có thể tích hợp với các thư viện hoặc ứng dụng Python khác không?**  
+Có, Aspose.Slides có thể dễ dàng tích hợp vào các quy trình làm việc lớn hơn bằng cách sử dụng API toàn diện của nó.
 
 ## Tài nguyên
 

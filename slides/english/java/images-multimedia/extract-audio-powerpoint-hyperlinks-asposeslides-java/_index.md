@@ -144,16 +144,20 @@ Feel free to experiment with this solution and adapt it to your needs!
 
 ## FAQ Section
 
-1. **What is Aspose.Slides Java?**
-   - A library for managing PowerPoint presentations in Java applications.
-2. **Can I extract audio from any hyperlink in a slide?**
-   - Only hyperlinks containing embedded sound can be processed.
-3. **How do I handle large files efficiently?**
-   - Use buffered streams and ensure proper resource management.
-4. **What should I do if the extracted file is corrupt?**
-   - Verify the integrity of the input presentation and ensure all resources are correctly managed during extraction.
-5. **Can this method be used for video files too?**
-   - Aspose.Slides supports various multimedia elements, but specific methods are needed for different types like videos.
+**What is Aspose.Slides Java?**  
+A library for managing PowerPoint presentations in Java applications.
+
+**Can I extract audio from any hyperlink in a slide?**  
+Only hyperlinks containing embedded sound can be processed.
+
+**How do I handle large files efficiently?**  
+Use buffered streams and ensure proper resource management.
+
+**What should I do if the extracted file is corrupt?**  
+Verify the integrity of the input presentation and ensure all resources are correctly managed during extraction.
+
+**Can this method be used for video files too?**  
+Aspose.Slides supports various multimedia elements, but specific methods are needed for different types like videos.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)

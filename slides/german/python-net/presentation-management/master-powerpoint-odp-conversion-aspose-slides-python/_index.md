@@ -134,16 +134,21 @@ Sie verfügen nun über das Wissen, wie Sie mit Aspose.Slides für Python zwisch
 Bereit, dies in die Praxis umzusetzen? Versuchen Sie, die Lösung bei Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für Python?**
-   - Es handelt sich um eine Bibliothek, die die Bearbeitung und Konvertierung von PowerPoint-Dateien mit Python ermöglicht.
-2. **Kann ich Präsentationen programmgesteuert in großen Mengen konvertieren?**
-   - Ja, indem Sie mehrere Dateien innerhalb eines Verzeichnisses durchlaufen.
-3. **Fallen für die Nutzung von Aspose.Slides Kosten an?**
-   - Die kostenlose Testversion bietet eingeschränkte Funktionen, Sie können jedoch Lizenzen für eine erweiterte Nutzung erwerben.
-4. **Wie gehe ich effizient mit großen Präsentationsdateien um?**
-   - Stellen Sie sicher, dass Ihr System über ausreichende Ressourcen verfügt, und erwägen Sie, Aufgaben in kleinere Abschnitte aufzuteilen.
-5. **Welche Formate werden von Aspose.Slides außer PPTX und ODP unterstützt?**
-   - Es unterstützt eine Vielzahl von Formaten, darunter PDF, TIFF und mehr.
+
+**Was ist Aspose.Slides für Python?**  
+Es handelt sich um eine Bibliothek, die die Bearbeitung und Konvertierung von PowerPoint-Dateien mit Python ermöglicht.
+
+**Kann ich Präsentationen programmgesteuert in großen Mengen konvertieren?**  
+Ja, indem Sie mehrere Dateien innerhalb eines Verzeichnisses durchlaufen.
+
+**Fallen für die Nutzung von Aspose.Slides Kosten an?**  
+Die kostenlose Testversion bietet eingeschränkte Funktionen, Sie können jedoch Lizenzen für eine erweiterte Nutzung erwerben.
+
+**Wie gehe ich effizient mit großen Präsentationsdateien um?**  
+Stellen Sie sicher, dass Ihr System über ausreichende Ressourcen verfügt, und erwägen Sie, Aufgaben in kleinere Abschnitte aufzuteilen.
+
+**Welche Formate werden von Aspose.Slides außer PPTX und ODP unterstützt?**  
+Es unterstützt eine Vielzahl von Formaten, darunter PDF, TIFF und mehr.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

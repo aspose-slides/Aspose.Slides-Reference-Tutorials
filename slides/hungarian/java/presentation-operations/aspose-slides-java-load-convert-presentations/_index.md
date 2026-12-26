@@ -127,20 +127,20 @@ Tudásod további bővítéséhez tekintsd meg a hivatalos [Aspose.Slides dokume
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**
-   - Használjon memóriahatékony technikákat, például a fájlok kötegelt feldolgozását és az objektumok azonnali megsemmisítését.
+**Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Használjon memóriahatékony technikákat, például a fájlok kötegelt feldolgozását és az objektumok azonnali megsemmisítését.
 
-2. **Menthetek prezentációkat XPS-től eltérő formátumban az Aspose.Slides Java használatával?**
-   - Igen, az Aspose.Slides több kimeneti formátumot is támogat, beleértve a PDF-et, képeket és egyebeket.
+**Menthetek prezentációkat XPS-től eltérő formátumban az Aspose.Slides Java használatával?**  
+Igen, az Aspose.Slides több kimeneti formátumot is támogat, beleértve a PDF-et, képeket és egyebeket.
 
-3. **Mi van, ha hibát tapasztalok a prezentáció betöltése közben?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy rendelkezik-e a fájl eléréséhez szükséges jogosultságokkal.
+**Mi van, ha hibát tapasztalok a prezentáció betöltése közben?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy rendelkezik-e a fájl eléréséhez szükséges jogosultságokkal.
 
-4. **Van mód a diák módosítására konvertálás előtt?**
-   - Természetesen! A prezentációkat különféle Aspose.Slides metódusokkal szerkesztheted.
+**Van mód a diák módosítására konvertálás előtt?**  
+Természetesen! A prezentációkat különféle Aspose.Slides metódusokkal szerkesztheted.
 
-5. **Hogyan szerezhetek ideiglenes licencet a teljes funkcióhozzáféréshez?**
-   - Igényelje át [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcióhozzáféréshez?**  
+Igényelje át [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)

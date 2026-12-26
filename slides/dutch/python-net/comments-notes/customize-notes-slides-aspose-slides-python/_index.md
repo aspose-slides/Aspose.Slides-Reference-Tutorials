@@ -163,20 +163,20 @@ Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze oplossing
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**
-   - Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) en volg de instructies om het toe te passen.
-   
-2. **Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode, maar deze heeft beperkte functionaliteit.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?**  
+Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) en volg de instructies om het toe te passen.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het aanpassen van notitiesdia's?**
-   - Zorg ervoor dat het pad naar het presentatiebestand correct is en controleer op ontbrekende mappen en onjuiste machtigingen.
+**Kan ik Aspose.Slides gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar deze heeft beperkte functionaliteit.
 
-4. **Hoe integreer ik Aspose.Slides met andere systemen?**
-   - Gebruik de uitgebreide API van de bibliotheek om presentaties van verschillende platforms te verbinden en te bewerken.
-   
-5. **Wat zijn de beste werkwijzen voor het gebruik van Aspose.Slides in Python-projecten?**
-   - Beheer bronnen verstandig, sluit presentatieobjecten direct en zorg ervoor dat uw script uitzonderingen correct verwerkt.
+**Wat zijn enkele veelvoorkomende problemen bij het aanpassen van notitiesdia's?**  
+Zorg ervoor dat het pad naar het presentatiebestand correct is en controleer op ontbrekende mappen en onjuiste machtigingen.
+
+**Hoe integreer ik Aspose.Slides met andere systemen?**  
+Gebruik de uitgebreide API van de bibliotheek om presentaties van verschillende platforms te verbinden en te bewerken.
+
+**Wat zijn de beste werkwijzen voor het gebruik van Aspose.Slides in Python-projecten?**  
+Beheer bronnen verstandig, sluit presentatieobjecten direct en zorg ervoor dat uw script uitzonderingen correct verwerkt.
 
 ## Bronnen
 

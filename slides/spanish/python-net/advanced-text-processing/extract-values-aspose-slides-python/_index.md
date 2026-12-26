@@ -123,16 +123,20 @@ Ya dominas la extracción de valores efectivos de presentaciones de PowerPoint c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es "Aspose.Slides Python"?**
-   - Una potente biblioteca para crear, modificar y administrar presentaciones de PowerPoint mediante programación utilizando Python.
-2. **¿Cómo manejo múltiples diapositivas?**
-   - Recorrer `pres.slides` para acceder a cada diapositiva individualmente.
-3. **¿Puedo extraer valores de todos los marcos de texto en una presentación?**
-   - Sí, iterar sobre `pres.slides[].shapes[]` para llegar a cada forma y verificar las propiedades del marco de texto.
-4. **¿Para qué son útiles los valores efectivos?**
-   - Ayudan a determinar los estilos finales aplicados, lo cual es crucial para garantizar un formato consistente.
-5. **¿Aspose.Slides es de uso gratuito?**
-   - Hay una versión de prueba disponible; para utilizarla completamente es necesario adquirir una licencia o un permiso temporal.
+**¿Qué es "Aspose.Slides Python"?**  
+Una potente biblioteca para crear, modificar y administrar presentaciones de PowerPoint mediante programación utilizando Python.
+
+**¿Cómo manejo múltiples diapositivas?**  
+Recorrer `pres.slides` para acceder a cada diapositiva individualmente.
+
+**¿Puedo extraer valores de todos los marcos de texto en una presentación?**  
+Sí, iterar sobre `pres.slides[].shapes[]` para llegar a cada forma y verificar las propiedades del marco de texto.
+
+**¿Para qué son útiles los valores efectivos?**  
+Ayudan a determinar los estilos finales aplicados, lo cual es crucial para garantizar un formato consistente.
+
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una versión de prueba disponible; para utilizarla completamente es necesario adquirir una licencia o un permiso temporal.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

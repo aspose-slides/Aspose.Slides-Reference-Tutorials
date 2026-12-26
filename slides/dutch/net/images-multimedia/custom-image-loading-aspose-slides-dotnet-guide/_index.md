@@ -161,20 +161,20 @@ Probeer deze oplossing eens in uw volgende project! De mogelijkheden zijn eindel
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**
-   Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties, met een breed scala aan functies voor automatisering en aanpassing.
+**Wat is Aspose.Slides voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PowerPoint-presentaties, met een breed scala aan functies voor automatisering en aanpassing.
 
-2. **Hoe vervang ik afbeeldingen tijdens het laden van een presentatie?**
-   Gebruik de `IResourceLoadingCallback` interface om het laden van afbeeldingen te onderscheppen en aan te passen.
+**Hoe vervang ik afbeeldingen tijdens het laden van een presentatie?**  
+Gebruik de `IResourceLoadingCallback` interface om het laden van afbeeldingen te onderscheppen en aan te passen.
 
-3. **Kan ik Aspose.Slides gebruiken voor grote presentaties?**
-   Ja, maar houd rekening met het geheugengebruik en optimaliseer de resourceafhandeling dienovereenkomstig.
+**Kan ik Aspose.Slides gebruiken voor grote presentaties?**  
+Ja, maar houd rekening met het geheugengebruik en optimaliseer de resourceafhandeling dienovereenkomstig.
 
-4. **Welke formaten voor afbeeldingen worden door Aspose.Slides ondersteund?**
-   Het ondersteunt verschillende afbeeldingformaten, waaronder JPEG, PNG, BMP, GIF en meer.
+**Welke formaten voor afbeeldingen worden door Aspose.Slides ondersteund?**  
+Het ondersteunt verschillende afbeeldingformaten, waaronder JPEG, PNG, BMP, GIF en meer.
 
-5. **Hoe kan ik op een elegante manier omgaan met ontbrekende bronnen?**
-   Implementeer aangepaste callbacks om terugvalopties te bieden of het laden van problematische bronnen helemaal over te slaan.
+**Hoe kan ik op een elegante manier omgaan met ontbrekende bronnen?**  
+Implementeer aangepaste callbacks om terugvalopties te bieden of het laden van problematische bronnen helemaal over te slaan.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

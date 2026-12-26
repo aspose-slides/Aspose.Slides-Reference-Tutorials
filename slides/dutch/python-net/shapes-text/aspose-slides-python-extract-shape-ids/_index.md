@@ -139,16 +139,20 @@ Klaar om dieper te duiken? Probeer deze oplossingen eens in je eigen projecten!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een bibliotheek waarmee u programmatisch informatie uit PowerPoint-bestanden kunt maken, bewerken en extraheren.
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik pip: `pip install aspose.slides`.
-3. **Kan ik vorm-ID's uit alle dia's tegelijk halen?**
-   - Ja, herhaal `presentation.slides` om toegang te krijgen tot elke dia en de bijbehorende vormen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het openen van vormen?**
-   - Zorg ervoor dat het bestandspad correct is, dat de machtigingen zijn ingesteld en dat de afhankelijkheden zijn geïnstalleerd.
-5. **Hoe verkrijg ik een licentie voor Aspose.Slides?**
-   - Bezoek [deze pagina](https://purchase.aspose.com/buy) om een tijdelijke licentie te kopen of aan te vragen.
+**Wat is Aspose.Slides voor Python?**  
+Een bibliotheek waarmee u programmatisch informatie uit PowerPoint-bestanden kunt maken, bewerken en extraheren.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik pip: `pip install aspose.slides`.
+
+**Kan ik vorm-ID's uit alle dia's tegelijk halen?**  
+Ja, herhaal `presentation.slides` om toegang te krijgen tot elke dia en de bijbehorende vormen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het openen van vormen?**  
+Zorg ervoor dat het bestandspad correct is, dat de machtigingen zijn ingesteld en dat de afhankelijkheden zijn geïnstalleerd.
+
+**Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+Bezoek [deze pagina](https://purchase.aspose.com/buy) om een tijdelijke licentie te kopen of aan te vragen.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)

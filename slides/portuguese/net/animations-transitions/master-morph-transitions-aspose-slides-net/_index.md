@@ -149,16 +149,21 @@ Agora você domina a configuração de transições do tipo morph em apresentaç
 Pronto para experimentar? Implemente essas mudanças no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é uma transição de transformação no PowerPoint?**
-   - Uma transição que anima suavemente elementos de um slide para outro com base em critérios específicos, como palavras ou formas.
-2. **Como aplico transições a vários slides?**
-   - Percorra cada slide e defina o tipo de transição individualmente usando trechos de código semelhantes fornecidos acima.
-3. **O Aspose.Slides pode lidar com outros tipos de arquivos do PowerPoint?**
-   - Sim, ele suporta vários formatos, incluindo PPTX, PDF e exportação de imagens.
-4. **Existe algum custo para usar o Aspose.Slides para .NET?**
-   - Um teste gratuito está disponível, mas é necessário comprar uma licença para uso a longo prazo.
-5. **Como posso solucionar erros com o Aspose.Slides?**
-   - Verifique o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para problemas e soluções comuns ou consulte a documentação.
+
+**O que é uma transição de transformação no PowerPoint?**  
+Uma transição que anima suavemente elementos de um slide para outro com base em critérios específicos, como palavras ou formas.
+
+**Como aplico transições a vários slides?**  
+Percorra cada slide e defina o tipo de transição individualmente usando trechos de código semelhantes fornecidos acima.
+
+**O Aspose.Slides pode lidar com outros tipos de arquivos do PowerPoint?**  
+Sim, ele suporta vários formatos, incluindo PPTX, PDF e exportação de imagens.
+
+**Existe algum custo para usar o Aspose.Slides para .NET?**  
+Um teste gratuito está disponível, mas é necessário comprar uma licença para uso a longo prazo.
+
+**Como posso solucionar erros com o Aspose.Slides?**  
+Verifique o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para problemas e soluções comuns ou consulte a documentação.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/slides/net/

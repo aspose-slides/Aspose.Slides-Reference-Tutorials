@@ -114,16 +114,20 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit, vagy 
 
 ## GYIK szekció
 
-1. **Eltávolíthatok jegyzeteket egyszerre több diáról?**
-   - Igen, menj végig az összes dián és alkalmazd `remove_notes_slide` mindegyikhez.
-2. **Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**
-   - Optimalizálja a memóriahasználatot, és bontsa a feladatokat kisebb részekre.
-3. **Van mód a jegyzetek eltávolításának automatizálására több prezentációban?**
-   - Automatizáljon Python szkriptekkel, amelyek kötegelt módban dolgozzák fel a fájlok könyvtárait.
-4. **Melyek az Aspose.Slides licencek kezelésének legjobb gyakorlatai?**
-   - Rendszeresen újítsa meg vagy frissítse licencét, ha fizetős verziót használ.
-5. **Visszavonhatom a módosításokat a jegyzetek eltávolítása után?**
-   - A módosítások elvégzése előtt mentse el az eredeti példányokat, mivel a változtatások a mentés után véglegesek.
+**Eltávolíthatok jegyzeteket egyszerre több diáról?**  
+Igen, menj végig az összes dián és alkalmazd `remove_notes_slide` mindegyikhez.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**  
+Optimalizálja a memóriahasználatot, és bontsa a feladatokat kisebb részekre.
+
+**Van mód a jegyzetek eltávolításának automatizálására több prezentációban?**  
+Automatizáljon Python szkriptekkel, amelyek kötegelt módban dolgozzák fel a fájlok könyvtárait.
+
+**Melyek az Aspose.Slides licencek kezelésének legjobb gyakorlatai?**  
+Rendszeresen újítsa meg vagy frissítse licencét, ha fizetős verziót használ.
+
+**Visszavonhatom a módosításokat a jegyzetek eltávolítása után?**  
+A módosítások elvégzése előtt mentse el az eredeti példányokat, mivel a változtatások a mentés után véglegesek.
 
 ## Erőforrás
 

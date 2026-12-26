@@ -149,16 +149,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
 
-1. **Berapa nilai tumpang tindih default untuk seri?**
-   - Nilai default adalah 0, artinya tidak ada tumpang tindih.
-2. **Bisakah saya mengatur tumpang tindih untuk beberapa seri secara bersamaan?**
-   - Ya, ulangi setiap rangkaian dan atur nilai tumpang tindih yang diinginkan.
-3. **Apakah ada nilai negatif maksimum untuk tumpang tindih?**
-   - Nilai tumpang tindih biasanya berada dalam kisaran -100 hingga 100; namun, nilai ekstrem dapat merusak tampilan grafik.
-4. **Bisakah saya menggunakan Aspose.Slides di lingkungan non-.NET?**
-   - Aspose.Slides terutama dirancang untuk platform .NET dan Java.
-5. **Bagaimana cara memecahkan masalah dengan grafik yang saling tumpang tindih?**
-   - Pastikan semua seri dikonfigurasikan dengan benar, dan periksa masalah kompatibilitas dalam pengaturan jenis bagan Anda.
+**Berapa nilai tumpang tindih default untuk seri?**  
+Nilai default adalah 0, artinya tidak ada tumpang tindih.
+
+**Bisakah saya mengatur tumpang tindih untuk beberapa seri secara bersamaan?**  
+Ya, ulangi setiap rangkaian dan atur nilai tumpang tindih yang diinginkan.
+
+**Apakah ada nilai negatif maksimum untuk tumpang tindih?**  
+Nilai tumpang tindih biasanya berada dalam kisaran -100 hingga 100; namun, nilai ekstrem dapat merusak tampilan grafik.
+
+**Bisakah saya menggunakan Aspose.Slides di lingkungan non-.NET?**  
+Aspose.Slides terutama dirancang untuk platform .NET dan Java.
+
+**Bagaimana cara memecahkan masalah dengan grafik yang saling tumpang tindih?**  
+Pastikan semua seri dikonfigurasikan dengan benar, dan periksa masalah kompatibilitas dalam pengaturan jenis bagan Anda.
 
 ## Sumber daya
 

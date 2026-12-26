@@ -129,20 +129,20 @@ Készen állsz kipróbálni ennek a megoldásnak a megvalósítását a projektj
 
 ## GYIK szekció
 
-1. **Milyen különböző diagramtípusok érhetők el az Aspose.Slides Pythonban?**
-   - Különböző diagramtípusokat használhat, például sáv-, kör-, vonal- és területdiagramokat.
+**Milyen különböző diagramtípusok érhetők el az Aspose.Slides Pythonban?**  
+Különböző diagramtípusokat használhat, például sáv-, kör-, vonal- és területdiagramokat.
 
-2. **Testreszabhatom a diagramjaim megjelenését az Aspose.Slides-ban?**
-   - Igen, a kiterjedt testreszabási lehetőségek lehetővé teszik a színek, betűtípusok és adatcímkék módosítását.
+**Testreszabhatom a diagramjaim megjelenését az Aspose.Slides-ban?**  
+Igen, a kiterjedt testreszabási lehetőségek lehetővé teszik a színek, betűtípusok és adatcímkék módosítását.
 
-3. **Van-e korlátozás a hozzáadható diák vagy diagramok számára az Aspose.Slides Python használatával?**
-   - Nincsenek konkrét korlátozások; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás a hozzáadható diák vagy diagramok számára az Aspose.Slides Python használatával?**  
+Nincsenek konkrét korlátozások; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
 
-4. **Hogyan oldhatom meg a diagramok megjelenítésével kapcsolatos problémákat az Aspose.Slides-ban?**
-   - Ellenőrizze az API-frissítéseket, és győződjön meg arról, hogy a bemeneti adatok megfelelően vannak formázva.
+**Hogyan oldhatom meg a diagramok megjelenítésével kapcsolatos problémákat az Aspose.Slides-ban?**  
+Ellenőrizze az API-frissítéseket, és győződjön meg arról, hogy a bemeneti adatok megfelelően vannak formázva.
 
-5. **Mi van, ha a prezentációmnak interaktív elemeket is kell tartalmaznia a diagramok mellett?**
-   - Az Aspose.Slides különféle multimédiás integrációkat támogat, beleértve a hiperhivatkozásokat és az animációkat.
+**Mi van, ha a prezentációmnak interaktív elemeket is kell tartalmaznia a diagramok mellett?**  
+Az Aspose.Slides különféle multimédiás integrációkat támogat, beleértve a hiperhivatkozásokat és az animációkat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/python-net/)

@@ -138,20 +138,20 @@ Experimente implementar essas etapas hoje mesmo para transformar sua apresentaç
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
 
-2. **Posso usar esse recurso sem comprar uma licença?**
-   - Sim, comece com o teste gratuito para testar seus recursos.
+**Posso usar esse recurso sem comprar uma licença?**  
+Sim, comece com o teste gratuito para testar seus recursos.
 
-3. **Quais formatos de áudio são suportados?**
-   - O Aspose.Slides suporta formatos de áudio comuns como WAV e MP3.
+**Quais formatos de áudio são suportados?**  
+O Aspose.Slides suporta formatos de áudio comuns como WAV e MP3.
 
-4. **Como soluciono problemas de reprodução em apresentações?**
-   - Verifique os caminhos e permissões dos arquivos, garanta o uso correto do formato de áudio e verifique se as configurações da apresentação estão alinhadas com a saída desejada.
+**Como soluciono problemas de reprodução em apresentações?**  
+Verifique os caminhos e permissões dos arquivos, garanta o uso correto do formato de áudio e verifique se as configurações da apresentação estão alinhadas com a saída desejada.
 
-5. **É possível incorporar vídeo junto com quadros de áudio?**
-   - Sim, o Aspose.Slides permite incorporar ambos os tipos de mídia, aumentando as possibilidades de integração multimídia.
+**É possível incorporar vídeo junto com quadros de áudio?**  
+Sim, o Aspose.Slides permite incorporar ambos os tipos de mídia, aumentando as possibilidades de integração multimídia.
 
 ## Recursos
 

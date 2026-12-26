@@ -156,16 +156,21 @@ public class DirectoryManagement {
 **다음 단계**: 새로운 기술을 자동화된 보고서나 맞춤형 프레젠테이션 템플릿 생성 등 더 큰 프로젝트에 접목해 보세요. 궁금한 점이 있으면 아래 FAQ 섹션을 참조하세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Slides란 무엇인가요?**
-   - 이는 개발자가 Java로 프로그래밍 방식으로 PowerPoint 프레젠테이션을 조작할 수 있게 해주는 포괄적인 라이브러리입니다.
-2. **Aspose.Slides의 라이선스 문제는 어떻게 처리하나요?**
-   - 무료 체험판을 시작하거나 임시 라이센스를 신청하세요. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
-3. **선 외에 다른 모양을 추가할 수 있나요?**
-   - 네, 다양한 것을 사용할 수 있습니다 `ShapeType` 사각형, 타원 등 다양한 모양을 추가하는 상수입니다.
-4. **프레젠테이션이 제대로 저장되지 않으면 어떻게 되나요?**
-   - 디렉토리가 존재하는지 확인하거나 다음을 사용하여 파일 작업과 관련된 예외를 처리하십시오. `DirectoryManagement` 접근하다.
-5. **Java용 Aspose.Slides를 어떻게 업데이트하나요?**
-   - 최신 버전을 다운로드하세요 [릴리스 페이지](https://releases.aspose.com/slides/java/) 그리고 프로젝트 종속성을 그에 맞게 업데이트하세요.
+
+**Java용 Aspose.Slides란 무엇인가요?**  
+이는 개발자가 Java로 프로그래밍 방식으로 PowerPoint 프레젠테이션을 조작할 수 있게 해주는 포괄적인 라이브러리입니다.
+
+**Aspose.Slides의 라이선스 문제는 어떻게 처리하나요?**  
+무료 체험판을 시작하거나 임시 라이센스를 신청하세요. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
+
+**선 외에 다른 모양을 추가할 수 있나요?**  
+네, 다양한 것을 사용할 수 있습니다 `ShapeType` 사각형, 타원 등 다양한 모양을 추가하는 상수입니다.
+
+**프레젠테이션이 제대로 저장되지 않으면 어떻게 되나요?**  
+디렉토리가 존재하는지 확인하거나 다음을 사용하여 파일 작업과 관련된 예외를 처리하십시오. `DirectoryManagement` 접근하다.
+
+**Java용 Aspose.Slides를 어떻게 업데이트하나요?**  
+최신 버전을 다운로드하세요 [릴리스 페이지](https://releases.aspose.com/slides/java/) 그리고 프로젝트 종속성을 그에 맞게 업데이트하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Slides Java 참조](https://reference.aspose.com/slides/java/)

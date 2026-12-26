@@ -98,16 +98,22 @@ Du har lärt dig hur du lägger till ett cirkeldiagram i dina presentationsbilde
 För att ytterligare utforska vad Aspose.Slides kan göra för dig, överväg att dyka ner i dess omfattande dokumentation eller experimentera med olika diagramtyper och konfigurationer.
 **Nästa steg**Försök att implementera dessa tekniker i ditt nästa presentationsprojekt. Möjligheterna är oändliga när det gäller datavisualisering!
 ## FAQ-sektion
-1. **Hur anpassar jag färgerna på cirkeldiagrammet?**
-   - Använda `chart.chart_data.categories` för att ställa in specifika färgintervall för varje segment.
-2. **Kan jag exportera presentationer till olika format med hjälp av Aspose.Slides?**
-   - Ja, du kan spara presentationer i olika format, inklusive PDF, PNG och mer.
-3. **Vad ska jag göra om min diagramdatakälla ändras ofta?**
-   - Länka diagrammet direkt till en dynamisk datakälla som en Excel-fil eller databas för uppdateringar i realtid.
-4. **Hur hanterar Aspose.Slides stora datamängder?**
-   - Optimera genom att bearbeta data i batchar och använda effektiva minneshanteringstekniker.
-5. **Är det möjligt att lägga till flera diagram på en enda bild?**
-   - Ja, du kan skapa och placera så många diagram som behövs på en bild.
+
+**Hur anpassar jag färgerna på cirkeldiagrammet?**  
+Använda `chart.chart_data.categories` för att ställa in specifika färgintervall för varje segment.
+
+**Kan jag exportera presentationer till olika format med hjälp av Aspose.Slides?**  
+Ja, du kan spara presentationer i olika format, inklusive PDF, PNG och mer.
+
+**Vad ska jag göra om min diagramdatakälla ändras ofta?**  
+Länka diagrammet direkt till en dynamisk datakälla som en Excel-fil eller databas för uppdateringar i realtid.
+
+**Hur hanterar Aspose.Slides stora datamängder?**  
+Optimera genom att bearbeta data i batchar och använda effektiva minneshanteringstekniker.
+
+**Är det möjligt att lägga till flera diagram på en enda bild?**  
+Ja, du kan skapa och placera så många diagram som behövs på en bild.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Python-dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner**: [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/python-net/)

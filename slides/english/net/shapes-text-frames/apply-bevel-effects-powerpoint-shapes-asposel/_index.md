@@ -167,16 +167,21 @@ In this tutorial, we explored how to apply bevel effects to shapes in PowerPoint
 - Explore additional features in Aspose.Slides for even more customization options.
 
 ## FAQ Section
-1. **Can I apply bevel effects to any shape?**
-   Yes, you can apply bevel effects to most shapes supported by Aspose.Slides.
-2. **What are the system requirements for using Aspose.Slides?**
-   You need .NET Framework or Core and a compatible IDE like Visual Studio.
-3. **How do I manage licenses for Aspose.Slides?**
-   Manage your license via the [temporary license page](https://purchase.aspose.com/temporary-license/) or purchase a full version from their site.
-4. **Is there support available if I encounter issues?**
-   Yes, visit the [Aspose support forum](https://forum.aspose.com/c/slides/11) for assistance.
-5. **Can Aspose.Slides be integrated with other systems?**
-   Yes, it can be used alongside various .NET applications and services to enhance functionality.
+
+**Can I apply bevel effects to any shape?**  
+Yes, you can apply bevel effects to most shapes supported by Aspose.Slides.
+
+**What are the system requirements for using Aspose.Slides?**  
+You need .NET Framework or Core and a compatible IDE like Visual Studio.
+
+**How do I manage licenses for Aspose.Slides?**  
+Manage your license via the [temporary license page](https://purchase.aspose.com/temporary-license/) or purchase a full version from their site.
+
+**Is there support available if I encounter issues?**  
+Yes, visit the [Aspose support forum](https://forum.aspose.com/c/slides/11) for assistance.
+
+**Can Aspose.Slides be integrated with other systems?**  
+Yes, it can be used alongside various .NET applications and services to enhance functionality.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Slides Documentation](https://reference.aspose.com/slides/net/).

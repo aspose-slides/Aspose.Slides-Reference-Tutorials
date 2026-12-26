@@ -119,16 +119,21 @@ Các bước tiếp theo bao gồm khám phá các loại biểu đồ khác và
 **Kêu gọi hành động:** Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn để hợp lý hóa quy trình tạo bài thuyết trình!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm nhiều biểu đồ vào một slide không?**
-   - Có, bạn có thể thêm nhiều phiên bản biểu đồ bằng các phương pháp tương tự để định vị chúng khi cần.
-2. **Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ cả .NET Framework và .NET Core. Luôn kiểm tra các ghi chú về khả năng tương thích trong tài liệu.
-3. **Làm thế nào để thay đổi loại biểu đồ?**
-   - Sử dụng khác nhau `ChartType` liệt kê như `Bar`, `Line`, hoặc `Pie`.
-4. **Nếu tệp thuyết trình của tôi quá lớn thì sao?**
-   - Tối ưu hóa bằng cách giảm số lượng slide, sử dụng ít đồ họa hơn và đảm bảo sử dụng bộ nhớ hiệu quả.
-5. **Aspose.Slides có thể xử lý các tệp PowerPoint phức tạp không?**
-   - Có, nó hỗ trợ các tính năng nâng cao như hoạt ảnh, chuyển tiếp và các thành phần đa phương tiện.
+
+**Tôi có thể thêm nhiều biểu đồ vào một slide không?**  
+Có, bạn có thể thêm nhiều phiên bản biểu đồ bằng các phương pháp tương tự để định vị chúng khi cần.
+
+**Aspose.Slides có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ cả .NET Framework và .NET Core. Luôn kiểm tra các ghi chú về khả năng tương thích trong tài liệu.
+
+**Làm thế nào để thay đổi loại biểu đồ?**  
+Sử dụng khác nhau `ChartType` liệt kê như `Bar`, `Line`, hoặc `Pie`.
+
+**Nếu tệp thuyết trình của tôi quá lớn thì sao?**  
+Tối ưu hóa bằng cách giảm số lượng slide, sử dụng ít đồ họa hơn và đảm bảo sử dụng bộ nhớ hiệu quả.
+
+**Aspose.Slides có thể xử lý các tệp PowerPoint phức tạp không?**  
+Có, nó hỗ trợ các tính năng nâng cao như hoạt ảnh, chuyển tiếp và các thành phần đa phương tiện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

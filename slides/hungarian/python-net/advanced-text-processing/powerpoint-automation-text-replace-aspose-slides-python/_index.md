@@ -142,20 +142,20 @@ Fedezze fel az Aspose.Slides további funkcióit, például multimédiás elemek
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
 
-2. **Használhatok egy ingyenes próbalicencet kereskedelmi célokra?**
-   - Az ingyenes próbaverzió tesztelésre szolgál; kereskedelmi használatra licencet kell vásárolnia.
+**Használhatok egy ingyenes próbalicencet kereskedelmi célokra?**  
+Az ingyenes próbaverzió tesztelésre szolgál; kereskedelmi használatra licencet kell vásárolnia.
 
-3. **Mi van, ha a szöveg nem cserélődik ki megfelelően?**
-   - Győződjön meg arról, hogy a keresési karakterlánc pontosan egyezik, beleértve a kis- és nagybetűk megkülönböztetését, valamint a szóközöket.
+**Mi van, ha a szöveg nem cserélődik ki megfelelően?**  
+Győződjön meg arról, hogy a keresési karakterlánc pontosan egyezik, beleértve a kis- és nagybetűk megkülönböztetését, valamint a szóközöket.
 
-4. **Hogyan tudom tovább módosítani a betűtípus stílusokat?**
-   - Fedezze fel a további tulajdonságokat `PortionFormat` mint `font_bold`, `underline_style`.
+**Hogyan tudom tovább módosítani a betűtípus stílusokat?**  
+Fedezze fel a további tulajdonságokat `PortionFormat` mint `font_bold`, `underline_style`.
 
-5. **Hol találok átfogó dokumentációt az Aspose.Slides-hoz?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
+**Hol találok átfogó dokumentációt az Aspose.Slides-hoz?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/slides/python-net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

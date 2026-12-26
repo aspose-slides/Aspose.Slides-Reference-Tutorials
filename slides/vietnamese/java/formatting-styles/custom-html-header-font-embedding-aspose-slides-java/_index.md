@@ -171,11 +171,14 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện cho phép bạn quản lý các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng Java.
-2. **Làm thế nào để thiết lập giấy phép tạm thời để thử nghiệm?**
-   - Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
-3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho .NET, C++, PHP, Python, Android, Node.js, v.v.
-4. **Nếu phông chữ của tôi không hiển thị chính xác sau khi chuyển đổi thì sao?**
-   - Đảm bảo rằng các tệp phông chữ có thể truy cập được và được tham chiếu đúng cách.
+**Aspose.Slides for Java là gì?**  
+Một thư viện cho phép bạn quản lý các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng Java.
+
+**Làm thế nào để thiết lập giấy phép tạm thời để thử nghiệm?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+
+**Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho .NET, C++, PHP, Python, Android, Node.js, v.v.
+
+**Nếu phông chữ của tôi không hiển thị chính xác sau khi chuyển đổi thì sao?**  
+Đảm bảo rằng các tệp phông chữ có thể truy cập được và được tham chiếu đúng cách.

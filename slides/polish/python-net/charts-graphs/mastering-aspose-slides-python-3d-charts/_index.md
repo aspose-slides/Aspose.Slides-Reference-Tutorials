@@ -199,5 +199,6 @@ W tym samouczku przyjrzeliśmy się, jak tworzyć i dostosowywać wykresy 3D za 
 Wypróbuj te rozwiązania w swoim kolejnym projekcie prezentacji i przekonaj się, jaką moc ma dynamiczna wizualizacja danych!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby dodać go do swojego środowiska.

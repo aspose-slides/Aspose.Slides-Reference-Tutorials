@@ -126,16 +126,21 @@ Du har nu kunskaperna att implementera bildövergångar med Aspose.Slides för .
 - Integrera Aspose.Slides i större projekt eller system.
 
 ## FAQ-sektion
-1. **Kan jag använda flera övergångstyper på en enda bild?**
-   - Ja, konfigurera flera effekter sparsamt för tydlighetens skull.
-2. **Är Aspose.Slides kompatibel med alla .NET-versioner?**
-   - Den stöder många ramverk; kolla kompatibilitetsriktlinjerna på deras webbplats.
-3. **Hur hanterar jag undantag när jag sparar presentationer?**
-   - Använd try-catch-block för att hantera filrelaterade fel under körning.
-4. **Vilka är några avancerade funktioner i Aspose.Slides?**
-   - Utforska diagramintegration, multimediaelement och anpassade animationer.
-5. **Var kan jag hitta ytterligare resurser eller stöd?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp från gemenskapen eller kontrollera deras dokumentation på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
+
+**Kan jag använda flera övergångstyper på en enda bild?**  
+Ja, konfigurera flera effekter sparsamt för tydlighetens skull.
+
+**Är Aspose.Slides kompatibel med alla .NET-versioner?**  
+Den stöder många ramverk; kolla kompatibilitetsriktlinjerna på deras webbplats.
+
+**Hur hanterar jag undantag när jag sparar presentationer?**  
+Använd try-catch-block för att hantera filrelaterade fel under körning.
+
+**Vilka är några avancerade funktioner i Aspose.Slides?**  
+Utforska diagramintegration, multimediaelement och anpassade animationer.
+
+**Var kan jag hitta ytterligare resurser eller stöd?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp från gemenskapen eller kontrollera deras dokumentation på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 
 ## Resurser
 - **Dokumentation:** Åtkomstguider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).

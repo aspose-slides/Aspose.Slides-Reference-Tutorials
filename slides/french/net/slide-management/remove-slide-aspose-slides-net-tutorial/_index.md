@@ -132,16 +132,21 @@ Vous maîtrisez désormais la suppression de diapositives à partir de leur réf
 Prêt à automatiser l'édition de vos diapositives ? Essayez et constatez la différence !
 
 ## Section FAQ
-1. **Comment gérer efficacement des présentations comportant de nombreuses diapositives ?**
-   - Utilisez des techniques de traitement par lots et optimisez l’utilisation de la mémoire en supprimant rapidement les objets.
-2. **Aspose.Slides peut-il gérer différents formats PowerPoint ?**
-   - Oui, il prend en charge les formats PPT, PPTX et ODP entre autres.
-3. **Que dois-je faire si je rencontre des problèmes de licence ?**
-   - Assurez-vous que le chemin de votre fichier de licence est correct et que vous avez correctement initialisé la licence dans votre code.
-4. **Existe-t-il une limite au nombre de diapositives que je peux supprimer à la fois ?**
-   - Aucune limite explicite, mais tenez compte des implications en termes de performances pour les présentations très volumineuses.
-5. **Comment résoudre les erreurs de suppression de diapositives ?**
-   - Vérifiez les indices des diapositives et assurez-vous qu'ils se situent dans des plages valides ; confirmez que la présentation est chargée correctement.
+
+**Comment gérer efficacement des présentations comportant de nombreuses diapositives ?**  
+Utilisez des techniques de traitement par lots et optimisez l’utilisation de la mémoire en supprimant rapidement les objets.
+
+**Aspose.Slides peut-il gérer différents formats PowerPoint ?**  
+Oui, il prend en charge les formats PPT, PPTX et ODP entre autres.
+
+**Que dois-je faire si je rencontre des problèmes de licence ?**  
+Assurez-vous que le chemin de votre fichier de licence est correct et que vous avez correctement initialisé la licence dans votre code.
+
+**Existe-t-il une limite au nombre de diapositives que je peux supprimer à la fois ?**  
+Aucune limite explicite, mais tenez compte des implications en termes de performances pour les présentations très volumineuses.
+
+**Comment résoudre les erreurs de suppression de diapositives ?**  
+Vérifiez les indices des diapositives et assurez-vous qu'ils se situent dans des plages valides ; confirmez que la présentation est chargée correctement.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

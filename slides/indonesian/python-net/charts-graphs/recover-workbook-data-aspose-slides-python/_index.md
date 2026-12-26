@@ -110,16 +110,20 @@ Anda kini telah mempelajari cara memulihkan data buku kerja dari cache bagan men
 
 ## Bagian FAQ
 
-1. **Apa itu pemulihan cache grafik?** 
-   Ini adalah proses mengambil data yang tertanam dalam bagan PowerPoint saat buku kerja eksternal asli tidak dapat diakses.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   Menggunakan `pip install aspose.slides` untuk menginstalnya melalui pip.
-3. **Bisakah saya memulihkan semua jenis buku kerja menggunakan metode ini?**
-   Metode ini terutama bekerja dengan bagan yang menyimpan data secara lokal melalui mekanisme cache di PowerPoint.
-4. **Apa saja masalah umum selama pemulihan buku kerja?**
-   Masalah umum meliputi jalur berkas yang salah atau cache bagan yang rusak, yang dapat mencegah pengambilan data yang berhasil.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Python?**
-   Itu [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) adalah tempat yang bagus untuk memulai guna memperoleh rincian dan contoh yang komprehensif.
+**Apa itu pemulihan cache grafik?**  
+Ini adalah proses mengambil data yang tertanam dalam bagan PowerPoint saat buku kerja eksternal asli tidak dapat diakses.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menginstalnya melalui pip.
+
+**Bisakah saya memulihkan semua jenis buku kerja menggunakan metode ini?**  
+Metode ini terutama bekerja dengan bagan yang menyimpan data secara lokal melalui mekanisme cache di PowerPoint.
+
+**Apa saja masalah umum selama pemulihan buku kerja?**  
+Masalah umum meliputi jalur berkas yang salah atau cache bagan yang rusak, yang dapat mencegah pengambilan data yang berhasil.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Python?**  
+Itu [dokumentasi resmi](https://reference.aspose.com/slides/python-net/) adalah tempat yang bagus untuk memulai guna memperoleh rincian dan contoh yang komprehensif.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

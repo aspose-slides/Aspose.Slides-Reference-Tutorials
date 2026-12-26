@@ -100,16 +100,21 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarını parola korumalı PDF'
 Java için Aspose.Slides'ın slayt manipülasyonları ve gelişmiş dönüşümler gibi diğer işlevlerini keşfedin. İhtiyaçlarınıza en uygun yapılandırmaları deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Slides'ta lisans doğrulama hatalarını nasıl hallederim?**
-   - Lisans dosyasının doğru şekilde yerleştirildiğinden ve yüklendiğinden emin olun `License.setLicense()` uygulama başlangıcında.
-2. **Birden fazla PPTX dosyasını aynı anda PDF'ye dönüştürebilir miyim?**
-   - Evet, her yinelemede bu dönüşüm mantığını uygulayarak PPTX dosyalarının bulunduğu bir dizinde döngü oluşturun.
-3. **Aspose.Slides ile PDF kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sorunlar arasında yanlış dosya yolları veya yönetilmeyen kaynaklardan kaynaklanan bellek sızıntıları yer alır. Her zaman yolları doğrulayın ve kullanın `presentation.dispose()` uygun şekilde.
-4. **PDF'in bölümleri için farklı şifreler belirlemek mümkün müdür?**
-   - Aspose.Slides, bölüm özelindeki parolaları doğrudan desteklemez; ancak gerektiğinde sunumları ayrı parolalarla ayrı dosyalara bölebilirsiniz.
-5. **Çıktı PDF'in kalitesini veya sıkıştırmasını nasıl ayarlayabilirim?**
-   - Kullanmak `pdfOptions.setJpegQuality()` PDF içindeki görüntü kalitesini kontrol etmek ve diğer seçenekleri keşfetmek için `PdfOptions` ek ayarlar için.
+
+**Aspose.Slides'ta lisans doğrulama hatalarını nasıl hallederim?**  
+Lisans dosyasının doğru şekilde yerleştirildiğinden ve yüklendiğinden emin olun `License.setLicense()` uygulama başlangıcında.
+
+**Birden fazla PPTX dosyasını aynı anda PDF'ye dönüştürebilir miyim?**  
+Evet, her yinelemede bu dönüşüm mantığını uygulayarak PPTX dosyalarının bulunduğu bir dizinde döngü oluşturun.
+
+**Aspose.Slides ile PDF kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorunlar arasında yanlış dosya yolları veya yönetilmeyen kaynaklardan kaynaklanan bellek sızıntıları yer alır. Her zaman yolları doğrulayın ve kullanın `presentation.dispose()` uygun şekilde.
+
+**PDF'in bölümleri için farklı şifreler belirlemek mümkün müdür?**  
+Aspose.Slides, bölüm özelindeki parolaları doğrudan desteklemez; ancak gerektiğinde sunumları ayrı parolalarla ayrı dosyalara bölebilirsiniz.
+
+**Çıktı PDF'in kalitesini veya sıkıştırmasını nasıl ayarlayabilirim?**  
+Kullanmak `pdfOptions.setJpegQuality()` PDF içindeki görüntü kalitesini kontrol etmek ve diğer seçenekleri keşfetmek için `PdfOptions` ek ayarlar için.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

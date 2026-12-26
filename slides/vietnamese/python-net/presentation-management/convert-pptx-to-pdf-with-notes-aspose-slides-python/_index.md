@@ -147,20 +147,20 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi bản trình b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào tôi có thể tự động chuyển đổi PDF cho nhiều bài thuyết trình?**
-   - Bạn có thể lặp qua một thư mục chứa các tệp PPTX, áp dụng cùng một hàm cho từng tệp.
+**Làm thế nào tôi có thể tự động chuyển đổi PDF cho nhiều bài thuyết trình?**  
+Bạn có thể lặp qua một thư mục chứa các tệp PPTX, áp dụng cùng một hàm cho từng tệp.
 
-2. **Tôi phải làm sao nếu ghi chú của tôi không hiển thị đúng trong tệp PDF?**
-   - Kiểm tra của bạn `NotesCommentsLayoutingOptions` cài đặt và đảm bảo chúng phù hợp với định dạng đầu ra mong muốn của bạn.
+**Tôi phải làm sao nếu ghi chú của tôi không hiển thị đúng trong tệp PDF?**  
+Kiểm tra của bạn `NotesCommentsLayoutingOptions` cài đặt và đảm bảo chúng phù hợp với định dạng đầu ra mong muốn của bạn.
 
-3. **Tôi có thể thêm bình luận cùng với ghi chú không?**
-   - Có, cấu hình `comments_position` thuộc tính tương tự như cách bạn thiết lập `notes_position`.
+**Tôi có thể thêm bình luận cùng với ghi chú không?**  
+Có, cấu hình `comments_position` thuộc tính tương tự như cách bạn thiết lập `notes_position`.
 
-4. **Có cách nào để tùy chỉnh thêm bố cục PDF không?**
-   - Khám phá thêm `PdfOptions` cài đặt để có thêm nhiều tùy chọn tùy chỉnh như lề và hướng.
+**Có cách nào để tùy chỉnh thêm bố cục PDF không?**  
+Khám phá thêm `PdfOptions` cài đặt để có thêm nhiều tùy chọn tùy chỉnh như lề và hướng.
 
-5. **Điều gì xảy ra nếu tệp thuyết trình của tôi rất lớn?**
-   - Hãy cân nhắc chia nhỏ nội dung thành các phần nhỏ hơn hoặc sử dụng tính năng tối ưu hóa bộ nhớ của Aspose.Slides.
+**Điều gì xảy ra nếu tệp thuyết trình của tôi rất lớn?**  
+Hãy cân nhắc chia nhỏ nội dung thành các phần nhỏ hơn hoặc sử dụng tính năng tối ưu hóa bộ nhớ của Aspose.Slides.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

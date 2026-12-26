@@ -154,16 +154,21 @@ Agora você domina a criação e a formatação de tabelas no PowerPoint usando 
 Os próximos passos incluem explorar opções avançadas de personalização de slides ou integrar o Aspose.Slides a aplicativos maiores. Experimente em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Slides para .NET?**
-   - É uma biblioteca que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente.
-2. **Posso usar o Aspose.Slides para fins comerciais?**
-   - Sim, com uma licença apropriada adquirida da Aspose.
-3. **Como lidar com grandes conjuntos de dados em tabelas?**
-   - Considere dividir os dados em vários slides ou usar técnicas eficientes de gerenciamento de memória.
-4. **Há suporte para outros formatos de arquivo além do PPTX?**
-   - Sim, o Aspose.Slides suporta vários formatos de PowerPoint e apresentações, como PDF e imagens.
-5. **E se as bordas da minha tabela não forem exibidas como esperado?**
-   - Certifique-se de que suas configurações de borda estejam especificadas corretamente; verifique se há atualizações ou consulte a documentação para problemas conhecidos.
+
+**O que é Aspose.Slides para .NET?**  
+É uma biblioteca que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides para fins comerciais?**  
+Sim, com uma licença apropriada adquirida da Aspose.
+
+**Como lidar com grandes conjuntos de dados em tabelas?**  
+Considere dividir os dados em vários slides ou usar técnicas eficientes de gerenciamento de memória.
+
+**Há suporte para outros formatos de arquivo além do PPTX?**  
+Sim, o Aspose.Slides suporta vários formatos de PowerPoint e apresentações, como PDF e imagens.
+
+**E se as bordas da minha tabela não forem exibidas como esperado?**  
+Certifique-se de que suas configurações de borda estejam especificadas corretamente; verifique se há atualizações ou consulte a documentação para problemas conhecidos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

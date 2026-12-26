@@ -163,16 +163,20 @@ Per esplorare ulteriormente le capacità di Aspose.Slides, ti consigliamo di con
 
 ## Sezione FAQ
 
-1. **Come posso iniziare a utilizzare Aspose.Slides per Java?**
-   - Installa la libreria tramite Maven/Gradle o scaricala direttamente da [Pagina delle release di Aspose](https://releases.aspose.com/slides/java/).
-2. **Posso aggiungere altre forme oltre ai rettangoli?**
-   - Sì, Aspose.Slides supporta vari tipi di forme, come cerchi e linee.
-3. **Cosa succede se la mia presentazione non viene salvata correttamente?**
-   - Assicurarsi che il percorso di output sia corretto e accessibile. Verificare la presenza di eccezioni durante il `save` chiamata al metodo.
-4. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria eliminando gli oggetti non utilizzati e gestendo attentamente le risorse.
-5. **Ci sono costi di licenza per Aspose.Slides?**
-   - È disponibile una prova gratuita, ma per un utilizzo produttivo continuativo è necessario acquistare una licenza o acquisirla temporaneamente.
+**Come posso iniziare a utilizzare Aspose.Slides per Java?**  
+Installa la libreria tramite Maven/Gradle o scaricala direttamente da [Pagina delle release di Aspose](https://releases.aspose.com/slides/java/).
+
+**Posso aggiungere altre forme oltre ai rettangoli?**  
+Sì, Aspose.Slides supporta vari tipi di forme, come cerchi e linee.
+
+**Cosa succede se la mia presentazione non viene salvata correttamente?**  
+Assicurarsi che il percorso di output sia corretto e accessibile. Verificare la presenza di eccezioni durante il `save` chiamata al metodo.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria eliminando gli oggetti non utilizzati e gestendo attentamente le risorse.
+
+**Ci sono costi di licenza per Aspose.Slides?**  
+È disponibile una prova gratuita, ma per un utilizzo produttivo continuativo è necessario acquistare una licenza o acquisirla temporaneamente.
 
 ## Risorse
 

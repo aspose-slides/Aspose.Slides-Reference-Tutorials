@@ -107,16 +107,22 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak pasta grafikleri
 ### Sonraki Adımlar
 Grafik stillerini özelleştirerek, daha fazla grafik türü ekleyerek veya gelişmiş veri işleme yetenekleri için Aspose.Cells gibi diğer Aspose bileşenlerini entegre ederek daha fazlasını keşfedin.
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**  
-   .NET'te PowerPoint sunumlarını programlı olarak düzenlemek için sağlam bir kütüphane.
-2. **Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
-   Evet, ancak sınırlamalarla. Ücretsiz deneme edinmeyi veya tüm özellikler için bir lisans satın almayı düşünün.
-3. **Grafik verilerini dinamik olarak nasıl güncellerim?**  
-   Harici çalışma kitaplarını kullanın ve bunların URL'lerini ayarlayın `SetExternalWorkbook` yöntem.
-4. **Aspose.Slides birden fazla platformda kullanılabilir mi?**  
-   Evet, Windows, macOS ve Linux'ta .NET Framework ve .NET Core/.NET 5+'ı destekler.
-5. **Başka hangi grafik türleri destekleniyor?**  
-   Aspose.Slides ile pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler ve daha fazlasını oluşturabilirsiniz.
+
+**Aspose.Slides nedir?**  
+.NET'te PowerPoint sunumlarını programlı olarak düzenlemek için sağlam bir kütüphane.
+
+**Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme edinmeyi veya tüm özellikler için bir lisans satın almayı düşünün.
+
+**Grafik verilerini dinamik olarak nasıl güncellerim?**  
+Harici çalışma kitaplarını kullanın ve bunların URL'lerini ayarlayın `SetExternalWorkbook` yöntem.
+
+**Aspose.Slides birden fazla platformda kullanılabilir mi?**  
+Evet, Windows, macOS ve Linux'ta .NET Framework ve .NET Core/.NET 5+'ı destekler.
+
+**Başka hangi grafik türleri destekleniyor?**  
+Aspose.Slides ile pasta grafiklerinin yanı sıra çubuk grafikler, çizgi grafikler ve daha fazlasını oluşturabilirsiniz.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - [En Son Sürümü İndirin](https://releases.aspose.com/slides/net/)

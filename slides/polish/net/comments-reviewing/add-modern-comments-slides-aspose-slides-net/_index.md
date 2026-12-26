@@ -139,16 +139,21 @@ Teraz wiesz, jak zintegrować nowoczesne funkcje komentowania ze slajdami progra
 Zachęcamy do wypróbowania tego rozwiązania w swoich projektach!
 
 ## Sekcja FAQ
-1. **Czy mogę dodać komentarze do wszystkich slajdów jednocześnie?**
-   - Tak, powtórz `Slides` kolekcja umożliwiająca stosowanie komentarzy do wielu slajdów.
-2. **Jak dynamicznie zmieniać pozycję komentarza?**
-   - Użyj dynamicznych obliczeń z wymiarami slajdu, aby je dostosować `PointF`.
-3. **Czy istnieje możliwość późniejszego usunięcia lub edycji komentarzy?**
-   - Oczywiście. Uzyskaj dostęp i modyfikuj komentarze, używając ich indeksu w `Comments` kolekcja.
-4. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Rozważ odnowienie licencji lub skorzystanie z opcji próbnego dostępu, aby zachować ciągłość dostępu.
-5. **Czy Aspose.Slides można zintegrować z innymi bibliotekami .NET?**
-   - Tak, integruje się bezproblemowo z wieloma popularnymi frameworkami i narzędziami .NET.
+
+**Czy mogę dodać komentarze do wszystkich slajdów jednocześnie?**  
+Tak, powtórz `Slides` kolekcja umożliwiająca stosowanie komentarzy do wielu slajdów.
+
+**Jak dynamicznie zmieniać pozycję komentarza?**  
+Użyj dynamicznych obliczeń z wymiarami slajdu, aby je dostosować `PointF`.
+
+**Czy istnieje możliwość późniejszego usunięcia lub edycji komentarzy?**  
+Oczywiście. Uzyskaj dostęp i modyfikuj komentarze, używając ich indeksu w `Comments` kolekcja.
+
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Rozważ odnowienie licencji lub skorzystanie z opcji próbnego dostępu, aby zachować ciągłość dostępu.
+
+**Czy Aspose.Slides można zintegrować z innymi bibliotekami .NET?**  
+Tak, integruje się bezproblemowo z wieloma popularnymi frameworkami i narzędziami .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

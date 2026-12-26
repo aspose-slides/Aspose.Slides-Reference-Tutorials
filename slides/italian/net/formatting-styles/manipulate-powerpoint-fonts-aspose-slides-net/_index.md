@@ -134,20 +134,20 @@ Sperimenta diversi stili di carattere e colori per vedere quale funziona meglio 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Slides?**
-   - Una libreria .NET che consente la manipolazione delle presentazioni di PowerPoint.
+**Che cos'è Aspose.Slides?**  
+Una libreria .NET che consente la manipolazione delle presentazioni di PowerPoint.
 
-2. **Come faccio a cambiare il colore del testo in una diapositiva?**
-   - Utilizzare il `SolidFillColor` proprietà all'interno del `FillFormat` di una porzione.
+**Come faccio a cambiare il colore del testo in una diapositiva?**  
+Utilizzare il `SolidFillColor` proprietà all'interno del `FillFormat` di una porzione.
 
-3. **Posso applicare più stili di carattere contemporaneamente?**
-   - Sì, è possibile impostare contemporaneamente le proprietà grassetto e corsivo sulle porzioni.
+**Posso applicare più stili di carattere contemporaneamente?**  
+Sì, è possibile impostare contemporaneamente le proprietà grassetto e corsivo sulle porzioni.
 
-4. **Cosa succede se riscontro un errore durante il salvataggio della presentazione?**
-   - Assicurarsi che i percorsi dei file siano corretti e verificare la presenza di problemi di autorizzazione.
+**Cosa succede se riscontro un errore durante il salvataggio della presentazione?**  
+Assicurarsi che i percorsi dei file siano corretti e verificare la presenza di problemi di autorizzazione.
 
-5. **Come posso aggiornare Aspose.Slides nel mio progetto?**
-   - Utilizzare NuGet Package Manager per trovare e installare gli aggiornamenti.
+**Come posso aggiornare Aspose.Slides nel mio progetto?**  
+Utilizzare NuGet Package Manager per trovare e installare gli aggiornamenti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

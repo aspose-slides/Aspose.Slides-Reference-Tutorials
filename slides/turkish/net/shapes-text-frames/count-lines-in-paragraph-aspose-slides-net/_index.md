@@ -134,20 +134,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bir sonraki projenizde uygu
 
 ## SSS Bölümü
 
-1. **Ne yapar? `GetLinesCount()` Yapmak?**
-   - Mevcut metin çerçevesinin boyutu ve biçimlendirmesine bağlı olarak bir paragraftaki satır sayısını döndürür.
+**Ne yapar? `GetLinesCount()` Yapmak?**  
+Mevcut metin çerçevesinin boyutu ve biçimlendirmesine bağlı olarak bir paragraftaki satır sayısını döndürür.
 
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya tüm özellikleri keşfetmek için geçici bir lisans talep edebilirsiniz.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya tüm özellikleri keşfetmek için geçici bir lisans talep edebilirsiniz.
 
-3. **Slayt boyutlarını nasıl değiştirebilirim?**
-   - Sunumunuzdaki şekil veya slayt nesnelerinizin genişlik ve yükseklik özelliklerini ayarlayın.
+**Slayt boyutlarını nasıl değiştirebilirim?**  
+Sunumunuzdaki şekil veya slayt nesnelerinizin genişlik ve yükseklik özelliklerini ayarlayın.
 
-4. **Satır sayıları yanlışsa ne yapmalıyım?**
-   - Satırların nasıl hesaplanacağını etkileyebilecek yazı tipi boyutu ve paragraf aralığı gibi metin biçimlendirmesini kontrol edin.
+**Satır sayıları yanlışsa ne yapmalıyım?**  
+Satırların nasıl hesaplanacağını etkileyebilecek yazı tipi boyutu ve paragraf aralığı gibi metin biçimlendirmesini kontrol edin.
 
-5. **Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, .NET Core ve .NET 5+ dahil olmak üzere geniş bir .NET framework yelpazesini destekler.
+**Aspose.Slides tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, .NET Core ve .NET 5+ dahil olmak üzere geniş bir .NET framework yelpazesini destekler.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

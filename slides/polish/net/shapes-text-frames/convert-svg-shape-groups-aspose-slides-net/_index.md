@@ -128,16 +128,21 @@ Jeśli pracujesz nad dużymi prezentacjami lub wieloma plikami SVG, weź pod uwa
 Konwertując obrazy SVG na grupy kształtów za pomocą Aspose.Slides dla .NET, odblokowujesz nowy poziom elastyczności w projektowaniu prezentacji. Ten przewodnik zawiera narzędzia i wiedzę potrzebną do skutecznego wdrożenia tej funkcji. Odkryj więcej możliwości dzięki Aspose.Slides i jeszcze bardziej ulepsz swoje prezentacje!
 
 ## Sekcja FAQ (H2)
-1. **Czym jest obraz SVG?**
-   - SVG to skrót od Scalable Vector Graphics, formatu używanego do obrazów wektorowych.
-2. **Czy mogę przekonwertować wiele plików SVG na jednym slajdzie?**
-   - Tak, przejrzyj każdą klatkę obrazu zawierającą plik SVG i zastosuj proces konwersji.
-3. **Jak mogę mieć pewność, że moje przekonwertowane kształty zachowają jakość?**
-   - Aspose.Slides zachowuje dane wektorowe podczas konwersji, zapewniając wysoką jakość grafiki.
-4. **Czy liczba grup kształtów w prezentacji jest ograniczona?**
-   - Nie ma konkretnego limitu, ale należy pamiętać o wpływie na wydajność w przypadku bardzo dużych prezentacji.
-5. **Czy mogę przywrócić przekonwertowane kształty do formatu SVG?**
-   - Ponowna konwersja wymaga ręcznego odtworzenia, ponieważ ta funkcja jest jednokierunkowa w celach optymalizacyjnych.
+
+**Czym jest obraz SVG?**  
+SVG to skrót od Scalable Vector Graphics, formatu używanego do obrazów wektorowych.
+
+**Czy mogę przekonwertować wiele plików SVG na jednym slajdzie?**  
+Tak, przejrzyj każdą klatkę obrazu zawierającą plik SVG i zastosuj proces konwersji.
+
+**Jak mogę mieć pewność, że moje przekonwertowane kształty zachowają jakość?**  
+Aspose.Slides zachowuje dane wektorowe podczas konwersji, zapewniając wysoką jakość grafiki.
+
+**Czy liczba grup kształtów w prezentacji jest ograniczona?**  
+Nie ma konkretnego limitu, ale należy pamiętać o wpływie na wydajność w przypadku bardzo dużych prezentacji.
+
+**Czy mogę przywrócić przekonwertowane kształty do formatu SVG?**  
+Ponowna konwersja wymaga ręcznego odtworzenia, ponieważ ta funkcja jest jednokierunkowa w celach optymalizacyjnych.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/).

@@ -139,16 +139,21 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_automatic_series_fill_color_
 尝试实施这些技术，看看您可以节省多少时间和精力！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Slides for Python？**
-   - 一个提供使用 Python 以编程方式操作 PowerPoint 演示文稿的工具的库。
-2. **如何开始使用 Aspose.Slides？**
-   - 通过 pip 安装库，设置环境，并浏览官方文档 [Aspose 的参考页面](https://reference。aspose.com/slides/python-net/).
-3. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，可以免费试用来测试其功能。
-4. **Aspose.Slides 支持哪些图表类型？**
-   - 各种图表类型，包括条形图、折线图、饼图等。
-5. **如何使用 Aspose.Slides 高效处理大型演示文稿？**
-   - 使用高效的内存管理技术（例如上下文管理器）来有效地管理资源。
+
+**什么是 Aspose.Slides for Python？**  
+一个提供使用 Python 以编程方式操作 PowerPoint 演示文稿的工具的库。
+
+**如何开始使用 Aspose.Slides？**  
+通过 pip 安装库，设置环境，并浏览官方文档 [Aspose 的参考页面](https://reference。aspose.com/slides/python-net/).
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，可以免费试用来测试其功能。
+
+**Aspose.Slides 支持哪些图表类型？**  
+各种图表类型，包括条形图、折线图、饼图等。
+
+**如何使用 Aspose.Slides 高效处理大型演示文稿？**  
+使用高效的内存管理技术（例如上下文管理器）来有效地管理资源。
 
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)

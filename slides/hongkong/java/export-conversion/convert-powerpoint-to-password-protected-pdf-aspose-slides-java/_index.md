@@ -100,16 +100,21 @@ presentation.save(outputDir + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pd
 探索 Aspose.Slides for Java 的更多功能，例如投影片操作和進階轉換。嘗試最適合您需求的配置。
 
 ## 常見問題部分
-1. **如何處理 Aspose.Slides 中的許可證驗證錯誤？**
-   - 確保許可證文件正確放置並使用 `License.setLicense()` 在應用程式啟動時。
-2. **我可以同時將多個 PPTX 檔案轉換為 PDF 嗎？**
-   - 是的，循環遍歷 PPTX 檔案目錄並在每次迭代中應用此轉換邏輯。
-3. **使用 Aspose.Slides 儲存 PDF 時常見問題有哪些？**
-   - 問題包括不正確的檔案路徑或非託管資源的記憶體洩漏。始終驗證路徑並使用 `presentation.dispose()` 適當地。
-4. **可以為 PDF 的各個部分設定不同的密碼嗎？**
-   - Aspose.Slides 不直接支援特定部分的密碼，但您可以根據需要將簡報分割為具有不同密碼的單獨檔案。
-5. **如何調整輸出 PDF 的質量或壓縮率？**
-   - 使用 `pdfOptions.setJpegQuality()` 控制 PDF 中的影像品質並探索其他選項 `PdfOptions` 進行其他設定。
+
+**如何處理 Aspose.Slides 中的許可證驗證錯誤？**  
+確保許可證文件正確放置並使用 `License.setLicense()` 在應用程式啟動時。
+
+**我可以同時將多個 PPTX 檔案轉換為 PDF 嗎？**  
+是的，循環遍歷 PPTX 檔案目錄並在每次迭代中應用此轉換邏輯。
+
+**使用 Aspose.Slides 儲存 PDF 時常見問題有哪些？**  
+問題包括不正確的檔案路徑或非託管資源的記憶體洩漏。始終驗證路徑並使用 `presentation.dispose()` 適當地。
+
+**可以為 PDF 的各個部分設定不同的密碼嗎？**  
+Aspose.Slides 不直接支援特定部分的密碼，但您可以根據需要將簡報分割為具有不同密碼的單獨檔案。
+
+**如何調整輸出 PDF 的質量或壓縮率？**  
+使用 `pdfOptions.setJpegQuality()` 控制 PDF 中的影像品質並探索其他選項 `PdfOptions` 進行其他設定。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

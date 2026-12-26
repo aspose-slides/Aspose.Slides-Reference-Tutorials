@@ -146,15 +146,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách tải bản
 - Thử nghiệm với các tùy chọn SVG khác nhau để tùy chỉnh đầu ra.
 Sẵn sàng để tìm hiểu sâu hơn? Triển khai các giải pháp này vào dự án của bạn và chia sẻ kinh nghiệm của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Aspose.Slides for Java là một thư viện mạnh mẽ được thiết kế để quản lý các bài thuyết trình, cho phép người dùng tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint trong các ứng dụng Java.
-2. **Tôi có thể tải tệp PPTX từ nguồn trực tuyến không?**
-   - Có, bạn có thể truyền phát nội dung tệp nếu ứng dụng của bạn hỗ trợ; đảm bảo xử lý đúng các tài nguyên mạng và ngoại lệ.
-3. **Làm thế nào để xử lý việc xuất nhiều slide sang SVG?**
-   - Lặp lại `pres.getSlides()` và gọi `writeAsSvg` cho mỗi slide trong một vòng lặp.
-4. **Những vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, lỗi cấp phép (đảm bảo giấy phép của bạn được thiết lập đúng) hoặc sự cố tương thích phiên bản Java.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Có, bạn có thể tiếp cận cộng đồng và hỗ trợ chuyên nghiệp thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
+
+**Aspose.Slides là gì?**  
+Aspose.Slides for Java là một thư viện mạnh mẽ được thiết kế để quản lý các bài thuyết trình, cho phép người dùng tạo, chỉnh sửa và chuyển đổi các tệp PowerPoint trong các ứng dụng Java.
+
+**Tôi có thể tải tệp PPTX từ nguồn trực tuyến không?**  
+Có, bạn có thể truyền phát nội dung tệp nếu ứng dụng của bạn hỗ trợ; đảm bảo xử lý đúng các tài nguyên mạng và ngoại lệ.
+
+**Làm thế nào để xử lý việc xuất nhiều slide sang SVG?**  
+Lặp lại `pres.getSlides()` và gọi `writeAsSvg` cho mỗi slide trong một vòng lặp.
+
+**Những vấn đề thường gặp khi sử dụng Aspose.Slides là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác, lỗi cấp phép (đảm bảo giấy phép của bạn được thiết lập đúng) hoặc sự cố tương thích phiên bản Java.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, bạn có thể tiếp cận cộng đồng và hỗ trợ chuyên nghiệp thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

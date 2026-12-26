@@ -157,20 +157,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és formázha
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, szerkesztését és konvertálását .NET-alkalmazásokban.
+**Mi az Aspose.Slides .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók programozott létrehozását, szerkesztését és konvertálását .NET-alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
-   - A fent leírtak szerint telepítheti a NuGet csomagkezelővel vagy a CLI-parancsokkal.
+**Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
+A fent leírtak szerint telepítheti a NuGet csomagkezelővel vagy a CLI-parancsokkal.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez ideiglenes vagy állandó licenc ajánlott.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez ideiglenes vagy állandó licenc ajánlott.
 
-4. **Hol találok további példákat az Aspose.Slides használatára?**
-   - Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) és fórumok különféle használati esetekhez és kódmintákhoz.
+**Hol találok további példákat az Aspose.Slides használatára?**  
+Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/slides/net/) és fórumok különféle használati esetekhez és kódmintákhoz.
 
-5. **Milyen támogatás érhető el, ha problémákba ütközöm?**
-   - Segítséget kérhetsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
+**Milyen támogatás érhető el, ha problémákba ütközöm?**  
+Segítséget kérhetsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
 
 ## Erőforrás
 

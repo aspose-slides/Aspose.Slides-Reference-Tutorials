@@ -155,16 +155,20 @@ En este tutorial, aprendiste a configurar una imagen como fondo de diapositiva c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar cualquier formato de imagen para los fondos de diapositivas?**
-   - Sí, pero asegúrese de la compatibilidad con los formatos admitidos por PowerPoint.
-2. **¿Cómo aplico un fondo a varias diapositivas?**
-   - Recorra las diapositivas deseadas y configure el fondo individualmente.
-3. **¿Cuáles son los errores comunes al configurar una imagen como fondo?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas o formatos de imagen no compatibles.
-4. **¿Puedo utilizar Aspose.Slides para el procesamiento por lotes?**
-   - ¡Por supuesto! Admite operaciones por lotes para optimizar los flujos de trabajo.
-5. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar la presentación?**
-   - Si bien las vistas previas directas no están disponibles, las pruebas con archivos de muestra pueden ayudar a visualizar los resultados.
+**¿Puedo utilizar cualquier formato de imagen para los fondos de diapositivas?**  
+Sí, pero asegúrese de la compatibilidad con los formatos admitidos por PowerPoint.
+
+**¿Cómo aplico un fondo a varias diapositivas?**  
+Recorra las diapositivas deseadas y configure el fondo individualmente.
+
+**¿Cuáles son los errores comunes al configurar una imagen como fondo?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o formatos de imagen no compatibles.
+
+**¿Puedo utilizar Aspose.Slides para el procesamiento por lotes?**  
+¡Por supuesto! Admite operaciones por lotes para optimizar los flujos de trabajo.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar la presentación?**  
+Si bien las vistas previas directas no están disponibles, las pruebas con archivos de muestra pueden ayudar a visualizar los resultados.
 
 ## Recursos
 - **Documentación**: [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

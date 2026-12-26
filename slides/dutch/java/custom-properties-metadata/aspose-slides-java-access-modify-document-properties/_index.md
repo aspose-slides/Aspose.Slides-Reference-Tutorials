@@ -150,20 +150,21 @@ Je beheerst nu de toegang tot en het wijzigen van documenteigenschappen met Aspo
 Overweeg om de meer geavanceerde functies van Aspose.Slides te verkennen of Aspose.Slides te integreren met andere systemen om uw workflow verder te stroomlijnen.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Slides voor Java?**
-   - Begin met het instellen van de bibliotheek in uw project met behulp van Maven, Gradle of directe download zoals hierboven beschreven.
 
-2. **Kan ik alle soorten documenteigenschappen wijzigen?**
-   - In de eerste plaats kunnen Booleaanse eigenschappen en sommige metagegevenseigenschappen worden gewijzigd; alleen-lezen eigenschappen kunnen niet rechtstreeks worden gewijzigd.
+**Hoe ga ik aan de slag met Aspose.Slides voor Java?**  
+Begin met het instellen van de bibliotheek in uw project met behulp van Maven, Gradle of directe download zoals hierboven beschreven.
 
-3. **Waarvoor wordt IPresentationInfo gebruikt?**
-   - Het biedt geavanceerde mogelijkheden om te communiceren met presentatie-eigenschappen die verder gaan dan de standaard-API.
+**Kan ik alle soorten documenteigenschappen wijzigen?**  
+In de eerste plaats kunnen Booleaanse eigenschappen en sommige metagegevenseigenschappen worden gewijzigd; alleen-lezen eigenschappen kunnen niet rechtstreeks worden gewijzigd.
 
-4. **Is Aspose.Slides geschikt voor grootschalige toepassingen?**
-   - Ja, het is ontworpen om, bij goed beheer, op efficiënte wijze aan de vereisten op ondernemingsniveau te voldoen.
+**Waarvoor wordt IPresentationInfo gebruikt?**  
+Het biedt geavanceerde mogelijkheden om te communiceren met presentatie-eigenschappen die verder gaan dan de standaard-API.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Slides voor Java?**
-   - Ontdek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en andere gekoppelde bronnen voor uitgebreide handleidingen en ondersteuning.
+**Is Aspose.Slides geschikt voor grootschalige toepassingen?**  
+Ja, het is ontworpen om, bij goed beheer, op efficiënte wijze aan de vereisten op ondernemingsniveau te voldoen.
+
+**Waar kan ik meer informatie vinden over Aspose.Slides voor Java?**  
+Ontdek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en andere gekoppelde bronnen voor uitgebreide handleidingen en ondersteuning.
 
 ## Bronnen
 - **Documentatie:** [Aspose Slides Java API-referentie](https://reference.aspose.com/slides/java/)

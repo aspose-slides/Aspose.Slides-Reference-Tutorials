@@ -120,16 +120,20 @@ Sonraki adımlar Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya bu yet
 
 ## SSS Bölümü
 
-1. **OLE Nesnesi Nedir?**
-   - OLE (Nesne Bağlama ve Gömme) nesnesi, diğer uygulamalardan gelen içeriğin PowerPoint slaytlarına gömülmesine olanak tanır.
-2. **Birden fazla OLE nesnesini aynı anda çıkarabilir miyim?**
-   - Evet, her OLE nesne karesinden veriye erişmek ve çıkarmak için slayttaki şekiller üzerinde yineleme yapın.
-3. **Hangi tür dosyalar çıkarılabilir?**
-   - Excel elektronik tabloları veya PDF'ler gibi OLE nesnesi olarak gömülü herhangi bir dosya.
-4. **Çıkarma hatalarını nasıl giderebilirim?**
-   - Şeklin gerçekten bir OleObjectFrame olduğunu doğrulayın ve dosya yollarının doğru olduğundan emin olun.
-5. **Aspose.Slides'ı kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak sürekli veya ticari kullanım için bir lisansa ihtiyacınız olacak.
+**OLE Nesnesi Nedir?**  
+OLE (Nesne Bağlama ve Gömme) nesnesi, diğer uygulamalardan gelen içeriğin PowerPoint slaytlarına gömülmesine olanak tanır.
+
+**Birden fazla OLE nesnesini aynı anda çıkarabilir miyim?**  
+Evet, her OLE nesne karesinden veriye erişmek ve çıkarmak için slayttaki şekiller üzerinde yineleme yapın.
+
+**Hangi tür dosyalar çıkarılabilir?**  
+Excel elektronik tabloları veya PDF'ler gibi OLE nesnesi olarak gömülü herhangi bir dosya.
+
+**Çıkarma hatalarını nasıl giderebilirim?**  
+Şeklin gerçekten bir OleObjectFrame olduğunu doğrulayın ve dosya yollarının doğru olduğundan emin olun.
+
+**Aspose.Slides'ı kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak sürekli veya ticari kullanım için bir lisansa ihtiyacınız olacak.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -123,16 +123,20 @@ Prêt à développer vos compétences ? Mettez en œuvre cette solution et déc
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   - C'est une bibliothèque puissante permettant la manipulation et la gestion de présentations PowerPoint par programmation.
-2. **Comment obtenir une licence d'essai gratuite ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
-3. **Puis-je également ouvrir des fichiers .ppt ?**
-   - Oui, Aspose.Slides prend en charge divers formats PowerPoint, notamment .ppt et .pptx.
-4. **Que dois-je faire si le nombre de diapositives est incorrect ?**
-   - Assurez-vous que votre fichier de présentation n'est pas corrompu et que vous utilisez la dernière version d'Aspose.Slides.
-5. **Y a-t-il des limites avec l’essai gratuit ?**
-   - L'essai gratuit peut comporter des restrictions de fonctionnalités, qui sont levées lors de l'achat d'une licence ou de l'obtention d'une licence temporaire.
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+C'est une bibliothèque puissante permettant la manipulation et la gestion de présentations PowerPoint par programmation.
+
+**Comment obtenir une licence d'essai gratuite ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**Puis-je également ouvrir des fichiers .ppt ?**  
+Oui, Aspose.Slides prend en charge divers formats PowerPoint, notamment .ppt et .pptx.
+
+**Que dois-je faire si le nombre de diapositives est incorrect ?**  
+Assurez-vous que votre fichier de présentation n'est pas corrompu et que vous utilisez la dernière version d'Aspose.Slides.
+
+**Y a-t-il des limites avec l’essai gratuit ?**  
+L'essai gratuit peut comporter des restrictions de fonctionnalités, qui sont levées lors de l'achat d'une licence ou de l'obtention d'une licence temporaire.
 
 ## Ressources
 - **Documentation:** [Documentation Python des diapositives Aspose](https://reference.aspose.com/slides/python-net/)

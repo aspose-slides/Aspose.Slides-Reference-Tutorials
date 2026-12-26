@@ -190,20 +190,20 @@ Artık Aspose.Slides for Java kullanarak SmartArt ile sunumları yükleme, gezin
 
 ## SSS Bölümü
 
-1. **Bir sunumu yüklerken istisnaları nasıl ele alabilirim?**
-   - IO ile ilgili istisnaları yönetmek ve sorun giderme için doğru hata mesajlarının sağlanması amacıyla try-catch bloklarını kullanın.
+**Bir sunumu yüklerken istisnaları nasıl ele alabilirim?**  
+IO ile ilgili istisnaları yönetmek ve sorun giderme için doğru hata mesajlarının sağlanması amacıyla try-catch bloklarını kullanın.
 
-2. **Aspose.Slides, PowerPoint dışında başka dosya formatlarını da düzenleyebilir mi?**
-   - Evet, PDF, TIFF ve HTML gibi çeşitli formatları destekler.
+**Aspose.Slides, PowerPoint dışında başka dosya formatlarını da düzenleyebilir mi?**  
+Evet, PDF, TIFF ve HTML gibi çeşitli formatları destekler.
 
-3. **Aspose.Slides için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz deneme lisansıyla başlayabilir veya değerlendirme amaçlı geçici bir lisans talep edebilirsiniz.
+**Aspose.Slides için lisanslama seçenekleri nelerdir?**  
+Ücretsiz deneme lisansıyla başlayabilir veya değerlendirme amaçlı geçici bir lisans talep edebilirsiniz.
 
-4. **Uygulamamın büyük sunumlarla verimli bir şekilde çalışmasını nasıl sağlarım?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için verimli döngü yapıları kullanın ve nesneleri derhal ortadan kaldırın.
+**Uygulamamın büyük sunumlarla verimli bir şekilde çalışmasını nasıl sağlarım?**  
+Bellek kullanımını etkili bir şekilde yönetmek için verimli döngü yapıları kullanın ve nesneleri derhal ortadan kaldırın.
 
-5. **Aspose.Slides'ı bulut tabanlı bir Java uygulamasına entegre etmek mümkün müdür?**
-   - Evet, kütüphaneyi sunucu tarafındaki kodunuzun içerisine kurarak bulut ortamlarında özelliklerini kullanabilirsiniz.
+**Aspose.Slides'ı bulut tabanlı bir Java uygulamasına entegre etmek mümkün müdür?**  
+Evet, kütüphaneyi sunucu tarafındaki kodunuzun içerisine kurarak bulut ortamlarında özelliklerini kullanabilirsiniz.
 
 ## Kaynaklar
 - **Belgeler:** [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)

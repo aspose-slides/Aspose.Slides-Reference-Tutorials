@@ -137,20 +137,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für Java Formvorschaubilder au
 Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren Sie es noch heute aus!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Java mit Gradle?**
-   - Fügen Sie die Abhängigkeit wie im Setup-Abschnitt gezeigt hinzu und synchronisieren Sie Ihr Projekt mit Gradle-Dateien.
 
-2. **Kann ich Miniaturansichten für mehrere Formen auf einer Folie erstellen?**
-   - Ja, iterieren Sie über die `getShapes()` Sammlung, um Bilder für jede Form zu erstellen.
+**Wie installiere ich Aspose.Slides für Java mit Gradle?**  
+Fügen Sie die Abhängigkeit wie im Setup-Abschnitt gezeigt hinzu und synchronisieren Sie Ihr Projekt mit Gradle-Dateien.
 
-3. **In welchen Dateiformaten kann ich das Miniaturbild speichern?**
-   - Aspose.Slides unterstützt das Speichern von Bildern in verschiedenen Formaten wie PNG, JPEG und BMP.
+**Kann ich Miniaturansichten für mehrere Formen auf einer Folie erstellen?**  
+Ja, iterieren Sie über die `getShapes()` Sammlung, um Bilder für jede Form zu erstellen.
 
-4. **Wie gehe ich mit Folien ohne Formen um?**
-   - Überprüfen Sie, ob eine Folie Formen enthält, bevor Sie versuchen, Miniaturansichten zu generieren.
+**In welchen Dateiformaten kann ich das Miniaturbild speichern?**  
+Aspose.Slides unterstützt das Speichern von Bildern in verschiedenen Formaten wie PNG, JPEG und BMP.
 
-5. **Ist es möglich, die Qualität des generierten Miniaturbilds anzupassen?**
-   - Ja, Sie können Abmessungen und Komprimierungseinstellungen in der `save()` Methodenparameter.
+**Wie gehe ich mit Folien ohne Formen um?**  
+Überprüfen Sie, ob eine Folie Formen enthält, bevor Sie versuchen, Miniaturansichten zu generieren.
+
+**Ist es möglich, die Qualität des generierten Miniaturbilds anzupassen?**  
+Ja, Sie können Abmessungen und Komprimierungseinstellungen in der `save()` Methodenparameter.
 
 ## Ressourcen
 - [Aspose.Slides Java-Dokumentation](https://reference.aspose.com/slides/java/)

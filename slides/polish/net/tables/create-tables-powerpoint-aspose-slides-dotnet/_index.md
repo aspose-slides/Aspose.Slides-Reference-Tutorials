@@ -146,16 +146,21 @@ Gratulacje! Teraz wiesz, jak tworzyć i dostosowywać tabele w programie PowerPo
 - Spróbuj zintegrować Aspose.Slides z większym projektem lub aplikacją.
 
 ## Sekcja FAQ
-1. **Czy mogę dynamicznie zmieniać style tabeli?**
-   - Tak, możesz modyfikować właściwości tabeli w kodzie przed zapisaniem prezentacji.
-2. **Czy możliwe jest połączenie więcej niż dwóch komórek?**
-   - Zdecydowanie. Dostosuj indeksy w `MergeCells` dla szerszych zakresów.
-3. **Co zrobić, jeśli wystąpi błąd w czasie wykonywania Aspose.Slides?**
-   - Upewnij się, że wszystkie zależności zostały poprawnie zainstalowane i sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) w poszukiwaniu rozwiązań.
-4. **Jak mogę sformatować tekst w komórkach tabeli?**
-   - Użyj `TextFrame` właściwość komórki umożliwiająca stosowanie stylów, rozmiarów i kolorów czcionek.
-5. **Czy w Aspose.Slides istnieją ograniczenia rozmiaru tabeli?**
-   - Chociaż Aspose.Slides dobrze radzi sobie z dużymi prezentacjami, zawsze należy testować jego wydajność na konkretnych zestawach danych.
+
+**Czy mogę dynamicznie zmieniać style tabeli?**  
+Tak, możesz modyfikować właściwości tabeli w kodzie przed zapisaniem prezentacji.
+
+**Czy możliwe jest połączenie więcej niż dwóch komórek?**  
+Zdecydowanie. Dostosuj indeksy w `MergeCells` dla szerszych zakresów.
+
+**Co zrobić, jeśli wystąpi błąd w czasie wykonywania Aspose.Slides?**  
+Upewnij się, że wszystkie zależności zostały poprawnie zainstalowane i sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) w poszukiwaniu rozwiązań.
+
+**Jak mogę sformatować tekst w komórkach tabeli?**  
+Użyj `TextFrame` właściwość komórki umożliwiająca stosowanie stylów, rozmiarów i kolorów czcionek.
+
+**Czy w Aspose.Slides istnieją ograniczenia rozmiaru tabeli?**  
+Chociaż Aspose.Slides dobrze radzi sobie z dużymi prezentacjami, zawsze należy testować jego wydajność na konkretnych zestawach danych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

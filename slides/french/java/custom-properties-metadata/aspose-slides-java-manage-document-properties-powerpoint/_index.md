@@ -122,16 +122,22 @@ Pour garantir des performances optimales :
 Vous maîtrisez désormais l'ajout, l'accès et la suppression de propriétés de document personnalisées dans PowerPoint grâce à Aspose.Slides pour Java. Ces compétences vous aideront à gérer efficacement les métadonnées de vos présentations et à améliorer votre capacité à proposer du contenu personnalisé.
 Prochaines étapes ? Expérimentez l'intégration de ces techniques dans vos projets ou explorez d'autres fonctionnalités d'Aspose.Slides pour Java. Bon codage !
 ## Section FAQ
-1. **Puis-je ajouter des propriétés non-chaîne ?**
-   - Oui, Aspose.Slides prend en charge différents types de données, notamment les entiers et les chaînes.
-2. **Que se passe-t-il si une propriété personnalisée existe déjà ?**
-   - La propriété existante sera écrasée par la nouvelle valeur que vous avez définie.
-3. **Comment gérer les grandes présentations ?**
-   - Optimisez en réduisant les propriétés inutiles et en gérant efficacement la mémoire.
-4. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour un accès complet aux fonctionnalités.
-5. **Puis-je l’intégrer à d’autres systèmes ?**
-   - Oui, les propriétés personnalisées peuvent être utilisées comme points d’intégration avec d’autres solutions logicielles.
+
+**Puis-je ajouter des propriétés non-chaîne ?**  
+Oui, Aspose.Slides prend en charge différents types de données, notamment les entiers et les chaînes.
+
+**Que se passe-t-il si une propriété personnalisée existe déjà ?**  
+La propriété existante sera écrasée par la nouvelle valeur que vous avez définie.
+
+**Comment gérer les grandes présentations ?**  
+Optimisez en réduisant les propriétés inutiles et en gérant efficacement la mémoire.
+
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour un accès complet aux fonctionnalités.
+
+**Puis-je l’intégrer à d’autres systèmes ?**  
+Oui, les propriétés personnalisées peuvent être utilisées comme points d’intégration avec d’autres solutions logicielles.
+
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Télécharger:** [Dernière version d'Aspose.Slides](https://releases.aspose.com/slides/java/)

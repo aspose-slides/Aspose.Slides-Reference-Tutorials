@@ -126,20 +126,20 @@ Fontold meg az Aspose.Slides által kínált további funkciók felfedezését, 
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a parancssorból.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a parancssorból.
 
-2. **Mi az a reguláris kifejezésminta?**
-   - A reguláris kifejezések mintáit a karakterláncokban lévő karakterkombinációk egyeztetésére használják, lehetővé téve a szövegmanipulációt és a keresést.
+**Mi az a reguláris kifejezésminta?**  
+A reguláris kifejezések mintáit a karakterláncokban lévő karakterkombinációk egyeztetésére használják, lehetővé téve a szövegmanipulációt és a keresést.
 
-3. **Kijelölhetek egyszerre több alakzatot vagy diát?**
-   - Igen, haladjon végig az összes alakzaton vagy dián, és alkalmazza a kiemelést szükség szerint.
+**Kijelölhetek egyszerre több alakzatot vagy diát?**  
+Igen, haladjon végig az összes alakzaton vagy dián, és alkalmazza a kiemelést szükség szerint.
 
-4. **Hogyan kezeljem a hibákat egy prezentáció mentésekor?**
-   - A jogosultsági problémák elkerülése érdekében mentés előtt győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a könyvtárak léteznek.
+**Hogyan kezeljem a hibákat egy prezentáció mentésekor?**  
+A jogosultsági problémák elkerülése érdekében mentés előtt győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a könyvtárak léteznek.
 
-5. **Mi van, ha a reguláris kifejezésmintám nem emel ki semmit?**
-   - Ellenőrizd a reguláris kifejezések szintaxisának pontosságát, és győződj meg róla, hogy megegyezik a szöveges tartalomban szereplő szavakkal.
+**Mi van, ha a reguláris kifejezésmintám nem emel ki semmit?**  
+Ellenőrizd a reguláris kifejezések szintaxisának pontosságát, és győződj meg róla, hogy megegyezik a szöveges tartalomban szereplő szavakkal.
 
 ## Erőforrás
 

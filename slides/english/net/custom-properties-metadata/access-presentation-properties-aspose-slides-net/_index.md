@@ -139,16 +139,20 @@ Feel free to try implementing this approach in your next project and share your 
 
 ## FAQ Section
 
-1. **How do I handle errors when loading properties?**
-   - Ensure the file path is correct, and load options are set properly.
-2. **Can I use Aspose.Slides with other .NET frameworks?**
-   - Yes, it supports multiple .NET framework versions.
-3. **Is accessing metadata without a password secure?**
-   - This method focuses on reading properties only, not compromising file security.
-4. **What performance benefits does this feature offer?**
-   - It reduces memory usage by loading minimal data needed for your task.
-5. **How do I dispose of objects correctly in Aspose.Slides?**
-   - Use the `Dispose` method or `using` statements to release resources efficiently.
+**How do I handle errors when loading properties?**  
+Ensure the file path is correct, and load options are set properly.
+
+**Can I use Aspose.Slides with other .NET frameworks?**  
+Yes, it supports multiple .NET framework versions.
+
+**Is accessing metadata without a password secure?**  
+This method focuses on reading properties only, not compromising file security.
+
+**What performance benefits does this feature offer?**  
+It reduces memory usage by loading minimal data needed for your task.
+
+**How do I dispose of objects correctly in Aspose.Slides?**  
+Use the `Dispose` method or `using` statements to release resources efficiently.
 
 ## Resources
 

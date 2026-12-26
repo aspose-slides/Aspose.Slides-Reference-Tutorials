@@ -154,16 +154,21 @@ Bu kılavuzu izleyerek, Aspose.Slides for Java kullanarak slaytları ana düzenl
 Bu çözümü uygulamaya hazır mısınız? Bugün projenizde Aspose.Slides'ı kurarak başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides için gereken minimum Java sürümü nedir?**
-   - Java için Aspose.Slides JDK 7 veya üzerini gerektirir.
-2. **Birden fazla slaydı aynı anda klonlayabilir miyim?**
-   - Evet, slayt koleksiyonunda gezinebilir ve gerektiğinde her birini kopyalayabilirsiniz.
-3. **Klonlama sırasında istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
-4. **Klonlayabileceğim slayt sayısında bir sınırlama var mı?**
-   - Tek sınırlama sisteminizin kullanılabilir belleğidir; daha büyük sunumlar daha fazla kaynak gerektirir.
-5. **Aspose.Slides ticari olarak kullanılabilir mi?**
-   - Evet, Aspose'dan ticari lisans aldıktan sonra.
+
+**Aspose.Slides için gereken minimum Java sürümü nedir?**  
+Java için Aspose.Slides JDK 7 veya üzerini gerektirir.
+
+**Birden fazla slaydı aynı anda klonlayabilir miyim?**  
+Evet, slayt koleksiyonunda gezinebilir ve gerektiğinde her birini kopyalayabilirsiniz.
+
+**Klonlama sırasında istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
+
+**Klonlayabileceğim slayt sayısında bir sınırlama var mı?**  
+Tek sınırlama sisteminizin kullanılabilir belleğidir; daha büyük sunumlar daha fazla kaynak gerektirir.
+
+**Aspose.Slides ticari olarak kullanılabilir mi?**  
+Evet, Aspose'dan ticari lisans aldıktan sonra.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

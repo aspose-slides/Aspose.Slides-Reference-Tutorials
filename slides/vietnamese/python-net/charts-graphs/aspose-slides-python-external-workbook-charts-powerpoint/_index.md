@@ -167,17 +167,17 @@ Bạn đã sẵn sàng thử giải pháp này chưa? Hãy tìm hiểu mã và b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục lỗi đường dẫn tệp khi sao chép bảng tính?**
-   - Đảm bảo đường dẫn được chỉ định chính xác, sử dụng đường dẫn tuyệt đối để rõ ràng hơn nếu cần và kiểm tra quyền thư mục.
+**Làm thế nào để khắc phục lỗi đường dẫn tệp khi sao chép bảng tính?**  
+Đảm bảo đường dẫn được chỉ định chính xác, sử dụng đường dẫn tuyệt đối để rõ ràng hơn nếu cần và kiểm tra quyền thư mục.
 
-2. **Aspose.Slides có thể xử lý các tập dữ liệu lớn trong biểu đồ không?**
-   - Có, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống. Hãy cân nhắc tối ưu hóa bộ dữ liệu trước khi tích hợp.
+**Aspose.Slides có thể xử lý các tập dữ liệu lớn trong biểu đồ không?**  
+Có, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống. Hãy cân nhắc tối ưu hóa bộ dữ liệu trước khi tích hợp.
 
-3. **Có thể cập nhật biểu đồ một cách linh hoạt trong khi thuyết trình không?**
-   - Biểu đồ được liên kết với sổ làm việc bên ngoài có thể được cập nhật bằng cách làm mới tệp Excel nguồn và mở lại PowerPoint.
+**Có thể cập nhật biểu đồ một cách linh hoạt trong khi thuyết trình không?**  
+Biểu đồ được liên kết với sổ làm việc bên ngoài có thể được cập nhật bằng cách làm mới tệp Excel nguồn và mở lại PowerPoint.
 
-4. **Những vấn đề thường gặp khi thiết lập Aspose.Slides cho Python là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi cài đặt, nhầm lẫn trong thiết lập cấp phép và sự cố tương thích phiên bản với Python.
+**Những vấn đề thường gặp khi thiết lập Aspose.Slides cho Python là gì?**  
+Các vấn đề thường gặp bao gồm lỗi cài đặt, nhầm lẫn trong thiết lập cấp phép và sự cố tương thích phiên bản với Python.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một, cung cấp thêm thời gian để đánh giá khả năng của sản phẩm.
+**Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một, cung cấp thêm thời gian để đánh giá khả năng của sản phẩm.

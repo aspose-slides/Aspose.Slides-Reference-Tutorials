@@ -142,20 +142,21 @@ Dans ce tutoriel, vous avez appris à mettre à jour efficacement des tableaux P
 **Appel à l'action**:Essayez d’implémenter ces solutions dans vos projets dès aujourd’hui !
 
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
 
-2. **Puis-je mettre à jour plusieurs tables à la fois ?**
-   - Oui, parcourez toutes les diapositives et formes pour localiser et mettre à jour chaque tableau individuellement.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
 
-3. **Que faire si ma présentation ne contient aucun tableau ?**
-   - Assurez-vous que votre code vérifie la valeur null avant de tenter des mises à jour.
+**Puis-je mettre à jour plusieurs tables à la fois ?**  
+Oui, parcourez toutes les diapositives et formes pour localiser et mettre à jour chaque tableau individuellement.
 
-4. **L'utilisation d'Aspose.Slides est-elle gratuite ?**
-   - Il propose un essai gratuit ; cependant, les fonctionnalités complètes nécessitent l'achat ou l'obtention d'une licence temporaire.
+**Que faire si ma présentation ne contient aucun tableau ?**  
+Assurez-vous que votre code vérifie la valeur null avant de tenter des mises à jour.
 
-5. **Puis-je formater des cellules de tableau avec Aspose.Slides ?**
-   - Oui, vous pouvez appliquer diverses options de formatage telles que la taille et la couleur de la police à l'aide de l'API de la bibliothèque.
+**L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+Il propose un essai gratuit ; cependant, les fonctionnalités complètes nécessitent l'achat ou l'obtention d'une licence temporaire.
+
+**Puis-je formater des cellules de tableau avec Aspose.Slides ?**  
+Oui, vous pouvez appliquer diverses options de formatage telles que la taille et la couleur de la police à l'aide de l'API de la bibliothèque.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

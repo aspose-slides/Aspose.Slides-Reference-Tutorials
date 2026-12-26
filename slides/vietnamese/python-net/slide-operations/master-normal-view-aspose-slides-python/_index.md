@@ -97,16 +97,22 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những mẹo sau:
 Bây giờ bạn đã nắm vững cách tối ưu hóa trạng thái xem bình thường trong các bài thuyết trình bằng Aspose.Slides for Python. Những kỹ năng này nâng cao tính thẩm mỹ và khả năng sử dụng của bài thuyết trình trong nhiều tình huống khác nhau.
 Bước tiếp theo, hãy cân nhắc thử nghiệm các tính năng khác của Aspose.Slides hoặc tích hợp các cấu hình này vào quy trình làm việc hiện tại của bạn. Hãy thử triển khai giải pháp này để xem tác động của nó!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong Python.
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Sử dụng pip: `pip install aspose.slides`.
-3. **Tôi có thể sử dụng bản dùng thử miễn phí không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá tất cả các tính năng.
-4. **Trạng thái RESTORED có nghĩa là gì đối với thanh ngang?**
-   - Nó hiển thị nhiều slide cạnh nhau ở chế độ xem mặc định.
-5. **Biểu tượng phác thảo có ích gì trong bài thuyết trình?**
-   - Chúng cung cấp cái nhìn tổng quan về cấu trúc slide, giúp việc điều hướng dễ dàng hơn.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp PowerPoint trong Python.
+
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Sử dụng pip: `pip install aspose.slides`.
+
+**Tôi có thể sử dụng bản dùng thử miễn phí không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá tất cả các tính năng.
+
+**Trạng thái RESTORED có nghĩa là gì đối với thanh ngang?**  
+Nó hiển thị nhiều slide cạnh nhau ở chế độ xem mặc định.
+
+**Biểu tượng phác thảo có ích gì trong bài thuyết trình?**  
+Chúng cung cấp cái nhìn tổng quan về cấu trúc slide, giúp việc điều hướng dễ dàng hơn.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/python-net/)

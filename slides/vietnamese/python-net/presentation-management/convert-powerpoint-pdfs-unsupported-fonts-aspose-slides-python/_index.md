@@ -157,11 +157,15 @@ Bây giờ bạn đã học cách sử dụng Aspose.Slides for Python để chu
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp các chức năng này vào một ứng dụng lớn hơn. Hãy thử triển khai giải pháp này trong các dự án của bạn và xem cách nó cải thiện quản lý tài liệu!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện toàn diện để tạo, chỉnh sửa và chuyển đổi bài thuyết trình.
-2. **Tôi phải xử lý phông chữ không được hỗ trợ khi chuyển đổi PDF như thế nào?**
-   - Cho phép quét các kiểu phông chữ không được hỗ trợ bằng cách sử dụng `PdfOptions`.
-3. **Tôi có thể lưu bài thuyết trình PowerPoint ở định dạng khác ngoài PDF không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng xuất khác nhau như PPTX, XLSX, v.v.
-4. **Nếu bài thuyết trình của tôi chứa hình ảnh hoặc tệp đa phương tiện thì sao?**
-   - Aspose.Slides xử lý hiệu quả các phương tiện nhúng trong bài thuyết trình trong quá trình chuyển đổi.
+
+**Aspose.Slides cho Python là gì?**  
+Một thư viện toàn diện để tạo, chỉnh sửa và chuyển đổi bài thuyết trình.
+
+**Tôi phải xử lý phông chữ không được hỗ trợ khi chuyển đổi PDF như thế nào?**  
+Cho phép quét các kiểu phông chữ không được hỗ trợ bằng cách sử dụng `PdfOptions`.
+
+**Tôi có thể lưu bài thuyết trình PowerPoint ở định dạng khác ngoài PDF không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng xuất khác nhau như PPTX, XLSX, v.v.
+
+**Nếu bài thuyết trình của tôi chứa hình ảnh hoặc tệp đa phương tiện thì sao?**  
+Aspose.Slides xử lý hiệu quả các phương tiện nhúng trong bài thuyết trình trong quá trình chuyển đổi.

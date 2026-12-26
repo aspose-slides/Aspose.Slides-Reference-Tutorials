@@ -152,20 +152,20 @@ Bạn đã học cách sử dụng Aspose.Slides for Java để tối ưu hóa c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides là gì?**
-   - Một thư viện để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java, cung cấp các tính năng để tạo, chỉnh sửa và lưu các tệp PPTX.
+**Aspose.Slides là gì?**  
+Một thư viện để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java, cung cấp các tính năng để tạo, chỉnh sửa và lưu các tệp PPTX.
 
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng `dispose` phương pháp giải phóng tài nguyên nhanh chóng sau khi xử lý mỗi bản trình bày.
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng `dispose` phương pháp giải phóng tài nguyên nhanh chóng sau khi xử lý mỗi bản trình bày.
 
-3. **Aspose.Slides có thể bỏ qua các thành phần khác ngoài liên kết JavaScript không?**
-   - Có, hãy khám phá các tùy chọn bổ sung trong `PptxOptions` lớp để tùy chỉnh thêm.
+**Aspose.Slides có thể bỏ qua các thành phần khác ngoài liên kết JavaScript không?**  
+Có, hãy khám phá các tùy chọn bổ sung trong `PptxOptions` lớp để tùy chỉnh thêm.
 
-4. **Tôi phải làm sao nếu gặp lỗi khi lưu tệp?**
-   - Kiểm tra đường dẫn tệp và đảm bảo bạn có đủ quyền để ghi tệp vào thư mục đã chỉ định.
+**Tôi phải làm sao nếu gặp lỗi khi lưu tệp?**  
+Kiểm tra đường dẫn tệp và đảm bảo bạn có đủ quyền để ghi tệp vào thư mục đã chỉ định.
 
-5. **Làm thế nào để tôi có thể dùng thử Aspose.Slides mà không cần mua ngay?**
-   - Bắt đầu với phiên bản dùng thử miễn phí, bao gồm tất cả các tính năng để đánh giá.
+**Làm thế nào để tôi có thể dùng thử Aspose.Slides mà không cần mua ngay?**  
+Bắt đầu với phiên bản dùng thử miễn phí, bao gồm tất cả các tính năng để đánh giá.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose](https://reference.aspose.com/slides/java/)

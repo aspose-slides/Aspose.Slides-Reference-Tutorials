@@ -96,16 +96,22 @@ Il rispetto di queste buone pratiche garantisce un comportamento fluido ed effic
 Seguendo questa guida, hai imparato a generare miniature dalle note delle diapositive utilizzando Aspose.Slides per .NET. Questa funzionalità può migliorare significativamente le tue capacità di gestione delle presentazioni. Esplora altre funzionalità di Aspose.Slides per arricchire ulteriormente le tue applicazioni.
 Per continuare a migliorare le tue competenze, approfondisci [Documentazione di Aspose](https://reference.aspose.com/slides/net/) e sperimentare altre funzionalità offerte dalla libreria.
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Una libreria completa per la gestione delle presentazioni PowerPoint nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.Slides?**
-   - Utilizzare NuGet, .NET CLI o Package Manager come descritto sopra.
-3. **Posso generare miniature da tutte le diapositive contemporaneamente?**
-   - Sì, iterare `pres.Slides` e applicare la stessa logica a ogni diapositiva.
-4. **Quali formati di immagine sono supportati per il salvataggio delle miniature?**
-   - Aspose.Slides supporta vari formati come JPEG, PNG, BMP, ecc.
-5. **La generazione di miniature da presentazioni di grandi dimensioni ha un impatto sulle prestazioni?**
-   - Ottimizza il tuo codice come discusso nella sezione Considerazioni sulle prestazioni per attenuare eventuali rallentamenti.
+
+**Che cos'è Aspose.Slides per .NET?**  
+Una libreria completa per la gestione delle presentazioni PowerPoint nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.Slides?**  
+Utilizzare NuGet, .NET CLI o Package Manager come descritto sopra.
+
+**Posso generare miniature da tutte le diapositive contemporaneamente?**  
+Sì, iterare `pres.Slides` e applicare la stessa logica a ogni diapositiva.
+
+**Quali formati di immagine sono supportati per il salvataggio delle miniature?**  
+Aspose.Slides supporta vari formati come JPEG, PNG, BMP, ecc.
+
+**La generazione di miniature da presentazioni di grandi dimensioni ha un impatto sulle prestazioni?**  
+Ottimizza il tuo codice come discusso nella sezione Considerazioni sulle prestazioni per attenuare eventuali rallentamenti.
+
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/net/)
 - [Scarica Aspose.Slides](https://releases.aspose.com/slides/net/)

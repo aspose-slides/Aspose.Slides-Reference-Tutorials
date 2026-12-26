@@ -143,20 +143,20 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Konvertierung in Ihr
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Slides für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen, einschließlich der Konvertierung von Folien in Videoformate.
+**Wofür wird Aspose.Slides für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen, einschließlich der Konvertierung von Folien in Videoformate.
 
-2. **Wie passe ich die Bildrate für mein Ausgabevideo an?**
-   - Ändern Sie die `FPS` Konstante in Ihrem Code, um unterschiedliche Bildraten festzulegen.
+**Wie passe ich die Bildrate für mein Ausgabevideo an?**  
+Ändern Sie die `FPS` Konstante in Ihrem Code, um unterschiedliche Bildraten festzulegen.
 
-3. **Kann Aspose.Slides große Präsentationen ohne Leistungsprobleme verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und Stapelverarbeitungstechniken.
+**Kann Aspose.Slides große Präsentationen ohne Leistungsprobleme verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und Stapelverarbeitungstechniken.
 
-4. **Ist eine Lizenz erforderlich, um alle Funktionen von Aspose.Slides zu nutzen?**
-   - Eine kostenlose Testversion bietet eingeschränkte Funktionalität; für den vollständigen Zugriff ist eine kostenpflichtige oder temporäre Lizenz erforderlich.
+**Ist eine Lizenz erforderlich, um alle Funktionen von Aspose.Slides zu nutzen?**  
+Eine kostenlose Testversion bietet eingeschränkte Funktionalität; für den vollständigen Zugriff ist eine kostenpflichtige oder temporäre Lizenz erforderlich.
 
-5. **Wie integriere ich diese Videokonvertierung in andere Systeme?**
-   - Exportieren Sie die generierten Frames und verwenden Sie Videobearbeitungstools oder APIs, um sie in Ihren vorhandenen Arbeitsabläufen zu Videos zusammenzustellen.
+**Wie integriere ich diese Videokonvertierung in andere Systeme?**  
+Exportieren Sie die generierten Frames und verwenden Sie Videobearbeitungstools oder APIs, um sie in Ihren vorhandenen Arbeitsabläufen zu Videos zusammenzustellen.
 
 ## Ressourcen
 

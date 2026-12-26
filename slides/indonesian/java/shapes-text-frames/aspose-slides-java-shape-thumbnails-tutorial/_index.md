@@ -144,20 +144,20 @@ Siap membawa pemrosesan PowerPoint Anda ke tingkat berikutnya? Cobalah menerapka
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Slides for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi secara terprogram dalam Java.
+**Untuk apa Aspose.Slides for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi presentasi secara terprogram dalam Java.
 
-2. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Proses slide berjalan secara berurutan dan melepaskan sumber daya dengan segera untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Proses slide berjalan secara berurutan dan melepaskan sumber daya dengan segera untuk mengelola penggunaan memori secara efektif.
 
-3. **Bisakah saya mengekstrak gambar dari semua bentuk pada slide?**
-   - Ya, tapi pastikan Anda memeriksa jenis bentuk menggunakan `getShapeType()` sebelum mengekstrak gambar.
+**Bisakah saya mengekstrak gambar dari semua bentuk pada slide?**  
+Ya, tapi pastikan Anda memeriksa jenis bentuk menggunakan `getShapeType()` sebelum mengekstrak gambar.
 
-4. **Apakah ada dukungan untuk format gambar yang berbeda?**
-   - Aspose.Slides mendukung berbagai format gambar seperti PNG, JPEG, BMP, dll., melalui `ImageFormat` kelas.
+**Apakah ada dukungan untuk format gambar yang berbeda?**  
+Aspose.Slides mendukung berbagai format gambar seperti PNG, JPEG, BMP, dll., melalui `ImageFormat` kelas.
 
-5. **Bagaimana jika saya menemukan kesalahan selama implementasi?**
-   - Periksa masalah umum seperti jalur file dan pastikan bentuk berisi gambar sebelum ekstraksi.
+**Bagaimana jika saya menemukan kesalahan selama implementasi?**  
+Periksa masalah umum seperti jalur file dan pastikan bentuk berisi gambar sebelum ekstraksi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

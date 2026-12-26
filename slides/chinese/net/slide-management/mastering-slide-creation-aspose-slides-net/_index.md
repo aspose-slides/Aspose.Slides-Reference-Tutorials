@@ -135,20 +135,21 @@ Aspose.Slides for .NET 不仅仅能添加文本。以下是一些实际应用：
 **准备好提升你的演讲技巧了吗？** 立即深入了解 Aspose.Slides 并改变您创建幻灯片的方式！
 
 ## 常见问题解答部分（H2）
-1. **如何在 Aspose.Slides 中自定义文本颜色？**
-   - 使用 `PortionFormat.FillFormat` 属性来设置文本部分所需的填充颜色。
 
-2. **我可以使用 Aspose.Slides 添加项目符号吗？**
-   - 是的，配置 `Paragraph.ParagraphFormat.Bullet.Type` 和 `Paragraph.ParagraphFormat.Bullet.Char` 特性。
+**如何在 Aspose.Slides 中自定义文本颜色？**  
+使用 `PortionFormat.FillFormat` 属性来设置文本部分所需的填充颜色。
 
-3. **可以一次格式化多个段落吗？**
-   - 虽然单独定制很简单，但可以考虑循环遍历段落来应用批量格式更改。
+**我可以使用 Aspose.Slides 添加项目符号吗？**  
+是的，配置 `Paragraph.ParagraphFormat.Bullet.Type` 和 `Paragraph.ParagraphFormat.Bullet.Char` 特性。
 
-4. **如何高效地处理大型演示文稿？**
-   - 通过最小化资源密集型元素并定期处理未使用的对象来进行优化。
+**可以一次格式化多个段落吗？**  
+虽然单独定制很简单，但可以考虑循环遍历段落来应用批量格式更改。
 
-5. **在哪里可以找到更多 Aspose.Slides 使用示例？**
-   - 查看 [Aspose.Slides GitHub 仓库](https://github.com/aspose-slides/Aspose.Slides-for-.NET) 用于社区贡献的样本。
+**如何高效地处理大型演示文稿？**  
+通过最小化资源密集型元素并定期处理未使用的对象来进行优化。
+
+**在哪里可以找到更多 Aspose.Slides 使用示例？**  
+查看 [Aspose.Slides GitHub 仓库](https://github.com/aspose-slides/Aspose.Slides-for-.NET) 用于社区贡献的样本。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose 文档](https://reference。aspose.com/slides/net/).

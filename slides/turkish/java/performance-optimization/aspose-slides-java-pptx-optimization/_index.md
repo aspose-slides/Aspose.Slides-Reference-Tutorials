@@ -152,20 +152,20 @@ PPTX dosyalarını yükleyerek, JavaScript bağlantılarını atlamak için seç
 
 ## SSS Bölümü
 
-1. **Aspose.Slides nedir?**
-   - Java uygulamalarında PowerPoint sunumlarını yönetmeye yönelik, PPTX dosyaları oluşturma, düzenleme ve kaydetme özellikleri sunan bir kütüphane.
+**Aspose.Slides nedir?**  
+Java uygulamalarında PowerPoint sunumlarını yönetmeye yönelik, PPTX dosyaları oluşturma, düzenleme ve kaydetme özellikleri sunan bir kütüphane.
 
-2. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Kullanın `dispose` Her sunumun işlenmesinden sonra kaynakları derhal serbest bırakma yöntemi.
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kullanın `dispose` Her sunumun işlenmesinden sonra kaynakları derhal serbest bırakma yöntemi.
 
-3. **Aspose.Slides JavaScript bağlantıları dışındaki öğeleri atlayabilir mi?**
-   - Evet, ek seçenekleri keşfedin `PptxOptions` daha fazla özelleştirme için sınıf.
+**Aspose.Slides JavaScript bağlantıları dışındaki öğeleri atlayabilir mi?**  
+Evet, ek seçenekleri keşfedin `PptxOptions` daha fazla özelleştirme için sınıf.
 
-4. **Bir dosyayı kaydederken hatayla karşılaşırsam ne olur?**
-   - Dosya yollarınızı kontrol edin ve dosyaları belirtilen dizine yazmak için yeterli izinlere sahip olduğunuzdan emin olun.
+**Bir dosyayı kaydederken hatayla karşılaşırsam ne olur?**  
+Dosya yollarınızı kontrol edin ve dosyaları belirtilen dizine yazmak için yeterli izinlere sahip olduğunuzdan emin olun.
 
-5. **Aspose.Slides'ı hemen satın almadan nasıl test edebilirim?**
-   - Değerlendirme amaçlı tüm özellikleri içeren ücretsiz deneme sürümüyle başlayın.
+**Aspose.Slides'ı hemen satın almadan nasıl test edebilirim?**  
+Değerlendirme amaçlı tüm özellikleri içeren ücretsiz deneme sürümüyle başlayın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Belgeleri](https://reference.aspose.com/slides/java/)

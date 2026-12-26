@@ -139,16 +139,20 @@ Dans une prochaine étape, explorez davantage de fonctionnalités d'Aspose.Slide
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour Python ?**
-   - C'est une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint par programmation en Python.
-2. **Puis-je utiliser Aspose.Slides sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec leur licence d'essai gratuite pour explorer pleinement toutes les fonctionnalités.
-3. **Comment puis-je m’assurer que mon script gère efficacement les fichiers volumineux ?**
-   - Utilisez des gestionnaires de contexte et mettez régulièrement à jour votre bibliothèque pour des performances optimisées.
-4. **Que faire si SmartArt n’est pas reconnu dans ma présentation ?**
-   - Vérifiez le type de forme à l'aide de `isinstance` pour confirmer qu'il s'agit d'un objet SmartArt.
-5. **Aspose.Slides peut-il être intégré à d’autres bibliothèques Python ?**
-   - Absolument, vous pouvez exploiter son API avec des bibliothèques comme pandas ou matplotlib pour des tâches de traitement et de visualisation de données améliorées.
+**À quoi sert Aspose.Slides pour Python ?**  
+C'est une bibliothèque puissante pour créer, modifier et convertir des présentations PowerPoint par programmation en Python.
+
+**Puis-je utiliser Aspose.Slides sans acheter de licence ?**  
+Oui, vous pouvez commencer avec leur licence d'essai gratuite pour explorer pleinement toutes les fonctionnalités.
+
+**Comment puis-je m’assurer que mon script gère efficacement les fichiers volumineux ?**  
+Utilisez des gestionnaires de contexte et mettez régulièrement à jour votre bibliothèque pour des performances optimisées.
+
+**Que faire si SmartArt n’est pas reconnu dans ma présentation ?**  
+Vérifiez le type de forme à l'aide de `isinstance` pour confirmer qu'il s'agit d'un objet SmartArt.
+
+**Aspose.Slides peut-il être intégré à d’autres bibliothèques Python ?**  
+Absolument, vous pouvez exploiter son API avec des bibliothèques comme pandas ou matplotlib pour des tâches de traitement et de visualisation de données améliorées.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)

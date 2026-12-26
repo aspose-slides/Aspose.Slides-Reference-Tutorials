@@ -159,16 +159,20 @@ Langkah selanjutnya termasuk mengeksplorasi fungsionalitas lain yang disediakan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar selama konversi?**
-   - Pertimbangkan untuk menyesuaikan pengaturan kualitas dan membagi slide menjadi beberapa bagian yang lebih kecil jika diperlukan.
-2. **Bisakah saya menyesuaikan tampilan keluaran HTML?**
-   - Ya, tata gaya HTML Anda lebih lanjut menggunakan CSS setelah konversi awal.
-3. **Bagaimana jika konversi PDF saya lambat?**
-   - Periksa metrik kinerja sistem dan pertimbangkan untuk mengoptimalkan ukuran file presentasi sebelum konversi.
-4. **Apakah ada cara untuk memproses beberapa presentasi sekaligus secara batch?**
-   - Lakukan pengulangan melalui berkas dalam suatu direktori, terapkan logika konversi yang sama untuk setiap berkas secara terprogram.
-5. **Bagaimana cara memecahkan masalah lisensi dengan Aspose.Slides?**
-   - Pastikan berkas lisensi Anda ditentukan dan dimuat dengan benar seperti yang ditunjukkan di atas.
+**Bagaimana cara menangani presentasi besar selama konversi?**  
+Pertimbangkan untuk menyesuaikan pengaturan kualitas dan membagi slide menjadi beberapa bagian yang lebih kecil jika diperlukan.
+
+**Bisakah saya menyesuaikan tampilan keluaran HTML?**  
+Ya, tata gaya HTML Anda lebih lanjut menggunakan CSS setelah konversi awal.
+
+**Bagaimana jika konversi PDF saya lambat?**  
+Periksa metrik kinerja sistem dan pertimbangkan untuk mengoptimalkan ukuran file presentasi sebelum konversi.
+
+**Apakah ada cara untuk memproses beberapa presentasi sekaligus secara batch?**  
+Lakukan pengulangan melalui berkas dalam suatu direktori, terapkan logika konversi yang sama untuk setiap berkas secara terprogram.
+
+**Bagaimana cara memecahkan masalah lisensi dengan Aspose.Slides?**  
+Pastikan berkas lisensi Anda ditentukan dan dimuat dengan benar seperti yang ditunjukkan di atas.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/)

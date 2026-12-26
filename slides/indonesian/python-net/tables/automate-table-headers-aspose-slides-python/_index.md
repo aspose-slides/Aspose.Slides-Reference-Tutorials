@@ -135,16 +135,20 @@ Jelajahi lebih jauh fungsi Aspose.Slides untuk meningkatkan keterampilan otomati
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides untuk Python?**
-   - Ini adalah pustaka yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram.
-2. **Dapatkah saya menggunakan skrip ini dengan versi file PowerPoint yang berbeda?**
-   - Ya, selama format file kompatibel dengan Aspose.Slides.
-3. **Bagaimana jika tabel saya tidak memiliki tajuk?**
-   - Skrip akan menetapkan baris pertama sebagai header berdasarkan posisinya.
-4. **Bagaimana cara menangani beberapa slide dengan tabel?**
-   - Ubah skrip untuk mengulang semua slide dalam presentasi.
-5. **Apakah ada batasan dalam penggunaan Aspose.Slides untuk Python?**
-   - Periksa dokumentasi resmi untuk kasus penggunaan dan batasan spesifik.
+**Apa itu Aspose.Slides untuk Python?**  
+Ini adalah pustaka yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram.
+
+**Dapatkah saya menggunakan skrip ini dengan versi file PowerPoint yang berbeda?**  
+Ya, selama format file kompatibel dengan Aspose.Slides.
+
+**Bagaimana jika tabel saya tidak memiliki tajuk?**  
+Skrip akan menetapkan baris pertama sebagai header berdasarkan posisinya.
+
+**Bagaimana cara menangani beberapa slide dengan tabel?**  
+Ubah skrip untuk mengulang semua slide dalam presentasi.
+
+**Apakah ada batasan dalam penggunaan Aspose.Slides untuk Python?**  
+Periksa dokumentasi resmi untuk kasus penggunaan dan batasan spesifik.
 
 ## Sumber daya
 

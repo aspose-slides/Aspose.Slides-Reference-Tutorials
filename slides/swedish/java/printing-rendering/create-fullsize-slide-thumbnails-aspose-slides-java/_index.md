@@ -154,20 +154,20 @@ Redo att implementera dessa lösningar? Börja skapa fantastiska presentationsmi
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Slides för Java med hjälp av Maven eller Gradle?**
-   - Följ installationsanvisningarna under "Konfigurera Aspose.Slides för Java".
+**Hur installerar jag Aspose.Slides för Java med hjälp av Maven eller Gradle?**  
+Följ installationsanvisningarna under "Konfigurera Aspose.Slides för Java".
 
-2. **Kan jag använda Aspose.Slides utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+**Kan jag använda Aspose.Slides utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
 
-3. **Vilka filformat stöds av Aspose.Slides för Java?**
-   - Förutom PPTX stöder den olika format som PDF, TIFF och mer.
+**Vilka filformat stöds av Aspose.Slides för Java?**  
+Förutom PPTX stöder den olika format som PDF, TIFF och mer.
 
-4. **Hur säkerställer jag effektiv minnesanvändning när jag arbetar med stora presentationer?**
-   - Förfoga över `Presentation` objekt snabbt och bearbeta diabilder i hanterbara omgångar.
+**Hur säkerställer jag effektiv minnesanvändning när jag arbetar med stora presentationer?**  
+Förfoga över `Presentation` objekt snabbt och bearbeta diabilder i hanterbara omgångar.
 
-5. **Är Aspose.Slides lämpligt för webbapplikationer?**
-   - Absolut! Den är utformad för att integreras sömlöst i olika plattformar, inklusive webbmiljöer.
+**Är Aspose.Slides lämpligt för webbapplikationer?**  
+Absolut! Den är utformad för att integreras sömlöst i olika plattformar, inklusive webbmiljöer.
 
 ## Resurser
 

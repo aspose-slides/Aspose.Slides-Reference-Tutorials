@@ -173,16 +173,21 @@ Vous devriez maintenant maîtriser l'ajout et la suppression de légendes dans P
 Prêt à développer vos compétences ? Mettez en œuvre ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Quelle est la dernière version d'Aspose.Slides pour Java ?**
-   - La dernière version de ce guide est la 25.4, mais vérifiez [Sorties d'Aspose](https://releases.aspose.com/slides/java/) pour les mises à jour.
-2. **Comment gérer des fichiers vidéo volumineux avec des sous-titres dans PowerPoint ?**
-   - Utilisez des flux mis en mémoire tampon et optimisez les chemins de fichiers pour gérer efficacement la mémoire.
-3. **Puis-je ajouter plusieurs pistes de sous-titres à une seule image vidéo ?**
-   - Oui, Aspose.Slides prend en charge l'ajout de plusieurs pistes de sous-titres pour améliorer l'accessibilité du contenu.
-4. **Quels formats sont pris en charge pour les fichiers de sous-titres ?**
-   - Le format VTT est principalement utilisé, mais assurez-vous de la compatibilité avec vos besoins de présentation.
-5. **Existe-t-il une prise en charge de différentes langues dans les légendes à l'aide d'Aspose.Slides ?**
-   - Oui, vous pouvez intégrer des sous-titres multilingues directement dans vos images vidéo.
+
+**Quelle est la dernière version d'Aspose.Slides pour Java ?**  
+La dernière version de ce guide est la 25.4, mais vérifiez [Sorties d'Aspose](https://releases.aspose.com/slides/java/) pour les mises à jour.
+
+**Comment gérer des fichiers vidéo volumineux avec des sous-titres dans PowerPoint ?**  
+Utilisez des flux mis en mémoire tampon et optimisez les chemins de fichiers pour gérer efficacement la mémoire.
+
+**Puis-je ajouter plusieurs pistes de sous-titres à une seule image vidéo ?**  
+Oui, Aspose.Slides prend en charge l'ajout de plusieurs pistes de sous-titres pour améliorer l'accessibilité du contenu.
+
+**Quels formats sont pris en charge pour les fichiers de sous-titres ?**  
+Le format VTT est principalement utilisé, mais assurez-vous de la compatibilité avec vos besoins de présentation.
+
+**Existe-t-il une prise en charge de différentes langues dans les légendes à l'aide d'Aspose.Slides ?**  
+Oui, vous pouvez intégrer des sous-titres multilingues directement dans vos images vidéo.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/java/)

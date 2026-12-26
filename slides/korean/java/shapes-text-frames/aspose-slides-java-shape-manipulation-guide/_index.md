@@ -145,15 +145,20 @@ for (int i = 0; i < sld.getShapes().size(); i++) {
 이제 Aspose.Slides Java를 사용하여 프레젠테이션을 초기화하고, 다양한 도형을 추가하고, 대체 텍스트를 설정하는 방법을 익혔습니다. 이러한 기술은 접근성이 뛰어나고 시각적으로 매력적인 PowerPoint 파일을 프로그래밍 방식으로 만드는 데 매우 중요합니다. 더 나아가 Aspose.Slides의 더 많은 기능을 살펴보고, 포괄적인 솔루션을 위해 다른 시스템과 통합하는 것을 고려해 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Slides의 최신 버전은 무엇입니까?**
+
+**Java용 Aspose.Slides의 최신 버전은 무엇입니까?**  
 이 튜토리얼을 기준으로 최신 버전은 25.4입니다.
-2. **Aspose.Slides에 대한 임시 라이선스를 어떻게 설정합니까?**
+
+**Aspose.Slides에 대한 임시 라이선스를 어떻게 설정합니까?**  
 방문하다 [임시 면허](https://purchase.aspose.com/temporary-license/) 하나를 신청하세요.
-3. **Aspose.Slides에 사용자 정의 모양을 추가할 수 있나요?**
+
+**Aspose.Slides에 사용자 정의 모양을 추가할 수 있나요?**  
 네, 사용할 수 있습니다 `ShapeType` 또는 경로 기반 모양을 직접 정의하세요.
-4. **대체 텍스트를 설정하는 것이 왜 중요한가요?**
+
+**대체 텍스트를 설정하는 것이 왜 중요한가요?**  
 화면 판독기가 시각적 요소를 설명할 수 있도록 하여 접근성을 향상시킵니다.
-5. **Java용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
+
+**Java용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
 확인하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 자세한 가이드와 커뮤니티 지원을 위한 포럼도 있습니다.
 
 ## 자원

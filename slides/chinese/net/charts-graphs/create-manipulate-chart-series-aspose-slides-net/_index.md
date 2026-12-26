@@ -129,16 +129,21 @@ series[0].DataPoints.AddDataPointForBarSeries(chart.ChartData.ChartDataWorkbook.
 准备好提升您的演示质量了吗？立即尝试实施此解决方案！
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Slides 吗？**
-   - 是的，您可以从免费试用许可证开始探索其功能。
-2. **Aspose.Slides 支持哪些类型的图表？**
-   - 它支持各种图表类型，包括柱状图、折线图、饼图等。
-3. **如何处理图表中的大型数据集？**
-   - 通过批量处理数据并确保高效的内存管理进行优化。
-4. **图表是否支持负值？**
-   - 是的，向系列添加数据点时可以包含负值。
-5. **在哪里可以找到有关 Aspose.Slides 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 并探索进一步的教程和示例。
+
+**我可以免费使用 Aspose.Slides 吗？**  
+是的，您可以从免费试用许可证开始探索其功能。
+
+**Aspose.Slides 支持哪些类型的图表？**  
+它支持各种图表类型，包括柱状图、折线图、饼图等。
+
+**如何处理图表中的大型数据集？**  
+通过批量处理数据并确保高效的内存管理进行优化。
+
+**图表是否支持负值？**  
+是的，向系列添加数据点时可以包含负值。
+
+**在哪里可以找到有关 Aspose.Slides 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 并探索进一步的教程和示例。
 
 ## 资源
 - **文档**： [Aspose Slides 文档](https://reference.aspose.com/slides/net/)

@@ -140,16 +140,21 @@ Most már elsajátítottad, hogyan módosíthatod a szöveget egy SmartArt csom�
 Következő lépések? Fedezze fel az Aspose.Slides további funkcióit, vagy fontolja meg ennek a funkciónak az integrálását a meglévő alkalmazásaiba.
 
 ## GYIK szekció
-1. **Módosíthatok szöveget több SmartArt-csomópontban egyszerre?**
-   - Igen, ismételje meg újra `smart.Nodes` hogy szükség szerint módosítsa az egyes csomópontokat.
-2. **Melyek a támogatott SmartArt-elrendezések?**
-   - Az Aspose.Slides számos SmartArt-elrendezést támogat, például a BasicCycle-t, a List-et és egyebeket.
-3. **Hogyan kezeljem a hibákat a csomópontok módosításakor?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
-4. **Használhatom ezt a funkciót a legújabb PowerPoint verziótól eltérő verziókkal?**
-   - Igen, az Aspose.Slides kompatibilis a különféle PowerPoint fájlformátumokkal.
-5. **Mi van, ha a prezentációm több diából áll?**
-   - Minden diák eléréséhez használja `presentation.Slides[index]` SmartArt-csomópontok ennek megfelelő módosításához.
+
+**Módosíthatok szöveget több SmartArt-csomópontban egyszerre?**  
+Igen, ismételje meg újra `smart.Nodes` hogy szükség szerint módosítsa az egyes csomópontokat.
+
+**Melyek a támogatott SmartArt-elrendezések?**  
+Az Aspose.Slides számos SmartArt-elrendezést támogat, például a BasicCycle-t, a List-et és egyebeket.
+
+**Hogyan kezeljem a hibákat a csomópontok módosításakor?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
+
+**Használhatom ezt a funkciót a legújabb PowerPoint verziótól eltérő verziókkal?**  
+Igen, az Aspose.Slides kompatibilis a különféle PowerPoint fájlformátumokkal.
+
+**Mi van, ha a prezentációm több diából áll?**  
+Minden diák eléréséhez használja `presentation.Slides[index]` SmartArt-csomópontok ennek megfelelő módosításához.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

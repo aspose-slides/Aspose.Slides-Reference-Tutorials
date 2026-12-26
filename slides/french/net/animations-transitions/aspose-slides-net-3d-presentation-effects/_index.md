@@ -131,16 +131,22 @@ Le respect de ces directives garantit un fonctionnement fluide et une utilisatio
 Vous êtes désormais prêt à appliquer des effets de rotation 3D captivants avec Aspose.Slides pour .NET. Expérimentez avec différentes formes, angles de caméra et réglages d'éclairage pour enrichir vos présentations de manière créative. Pour approfondir vos recherches, pensez à intégrer ces techniques à des projets plus vastes ou à les combiner avec d'autres fonctionnalités d'Aspose.Slides.
 **Prochaines étapes**: Essayez d'implémenter ces effets dans un exemple de projet ou explorez des fonctionnalités supplémentaires de la bibliothèque Aspose.Slides.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?**
-   - Une bibliothèque robuste pour la gestion et la manipulation de présentations PowerPoint dans les applications .NET.
-2. **Comment démarrer avec les effets 3D dans Aspose.Slides ?**
-   - Installez le package, configurez votre environnement de présentation et suivez ce guide pour appliquer les rotations 3D.
-3. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, commencez par une version d'essai pour tester ses capacités avant d'acheter.
-4. **Quelles sont les utilisations courantes des effets 3D dans les présentations ?**
-   - Améliorez l’attrait visuel, présentez des produits et créez du contenu éducatif interactif.
-5. **Où puis-je trouver plus de ressources sur Aspose.Slides ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/slides/net/) pour des guides complets et des références API.
+
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque robuste pour la gestion et la manipulation de présentations PowerPoint dans les applications .NET.
+
+**Comment démarrer avec les effets 3D dans Aspose.Slides ?**  
+Installez le package, configurez votre environnement de présentation et suivez ce guide pour appliquer les rotations 3D.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, commencez par une version d'essai pour tester ses capacités avant d'acheter.
+
+**Quelles sont les utilisations courantes des effets 3D dans les présentations ?**  
+Améliorez l’attrait visuel, présentez des produits et créez du contenu éducatif interactif.
+
+**Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/slides/net/) pour des guides complets et des références API.
+
 ## Ressources
 - **Documentation**:Guides complets à [Site de référence d'Aspose](https://reference.aspose.com/slides/net/).
 - **Télécharger**: Accédez à la dernière version depuis [Sorties d'Aspose](https://releases.aspose.com/slides/net/).

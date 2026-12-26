@@ -110,17 +110,21 @@ Para optimizar el uso de Aspose.Slides:
 Ya domina la configuración del fondo de la diapositiva maestra con Aspose.Slides para .NET. Esta habilidad mejora su capacidad para crear presentaciones consistentes y profesionales. Para explorar más a fondo, considere explorar otras funciones de Aspose.Slides o integrarlo con otros sistemas en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de establecer un fondo de diapositiva maestra?**
-   - Garantiza la coherencia visual en todas las diapositivas de una presentación.
-   
-2. **¿Puedo cambiar el color de fondo a algo distinto a Verde bosque?**
-   - Sí, puedes configurarlo en cualquier `System.Drawing.Color` valor.
-3. **¿Necesito Aspose.Slides para .NET para esta función?**
-   - Si bien es específico de Aspose.Slides, puede existir una funcionalidad similar en otras bibliotecas con sintaxis diferente.
-4. **¿Cómo manejo múltiples diapositivas maestras?**
-   - Iterar sobre el `Masters` recopilación y aplicar cambios según sea necesario.
-5. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que los directorios existan antes de guardar.
+
+**¿Cuál es el uso principal de establecer un fondo de diapositiva maestra?**  
+Garantiza la coherencia visual en todas las diapositivas de una presentación.
+
+**¿Puedo cambiar el color de fondo a algo distinto a Verde bosque?**  
+Sí, puedes configurarlo en cualquier `System.Drawing.Color` valor.
+
+**¿Necesito Aspose.Slides para .NET para esta función?**  
+Si bien es específico de Aspose.Slides, puede existir una funcionalidad similar en otras bibliotecas con sintaxis diferente.
+
+**¿Cómo manejo múltiples diapositivas maestras?**  
+Iterar sobre el `Masters` recopilación y aplicar cambios según sea necesario.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de que las rutas de los archivos sean correctas y que los directorios existan antes de guardar.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

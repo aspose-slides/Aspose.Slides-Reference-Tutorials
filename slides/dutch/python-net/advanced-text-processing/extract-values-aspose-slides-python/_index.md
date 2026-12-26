@@ -123,16 +123,20 @@ Probeer deze technieken vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
 
-1. **Wat is "Aspose.Slides Python"?**
-   - Een krachtige bibliotheek om PowerPoint-presentaties programmatisch te maken, wijzigen en beheren met behulp van Python.
-2. **Hoe ga ik om met meerdere dia's?**
-   - Doorlussen `pres.slides` om elke dia afzonderlijk te openen.
-3. **Kan ik waarden uit alle tekstkaders in een presentatie halen?**
-   - Ja, herhaal `pres.slides[].shapes[]` om elke vorm te bereiken en de eigenschappen van het tekstkader te controleren.
-4. **Waarvoor zijn effectieve waarden nuttig?**
-   - Ze helpen bepalen welke stijlen uiteindelijk worden toegepast, wat cruciaal is voor een consistente opmaak.
-5. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor volledige functionaliteit hebt u een aangeschafte licentie of tijdelijke vergunning nodig.
+**Wat is "Aspose.Slides Python"?**  
+Een krachtige bibliotheek om PowerPoint-presentaties programmatisch te maken, wijzigen en beheren met behulp van Python.
+
+**Hoe ga ik om met meerdere dia's?**  
+Doorlussen `pres.slides` om elke dia afzonderlijk te openen.
+
+**Kan ik waarden uit alle tekstkaders in een presentatie halen?**  
+Ja, herhaal `pres.slides[].shapes[]` om elke vorm te bereiken en de eigenschappen van het tekstkader te controleren.
+
+**Waarvoor zijn effectieve waarden nuttig?**  
+Ze helpen bepalen welke stijlen uiteindelijk worden toegepast, wat cruciaal is voor een consistente opmaak.
+
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor volledige functionaliteit hebt u een aangeschafte licentie of tijdelijke vergunning nodig.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

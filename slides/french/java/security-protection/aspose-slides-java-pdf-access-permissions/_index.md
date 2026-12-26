@@ -140,16 +140,20 @@ Pour continuer à explorer, envisagez d’expérimenter différents paramètres 
 
 ## Section FAQ
 
-1. **Comment définir plusieurs autorisations sur un PDF ?**
-   - Combinez les autorisations à l’aide de l’opérateur OR au niveau du bit, comme indiqué dans le didacticiel.
-2. **Puis-je changer le mot de passe après l'avoir défini ?**
-   - Oui, vous pouvez reconfigurer `PdfOptions` et enregistrez à nouveau avec un nouveau mot de passe.
-3. **Que se passe-t-il si je ne me débarrasse pas de l'objet Présentation ?**
-   - Cela peut entraîner des fuites de mémoire ; utilisez toujours un bloc try-finally pour le nettoyage des ressources.
-4. **Aspose.Slides est-il compatible avec toutes les versions de Java ?**
-   - Il est recommandé d'utiliser Java 8 ou une version plus récente, mais assurez-vous de la compatibilité en vérifiant la documentation officielle.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
+**Comment définir plusieurs autorisations sur un PDF ?**  
+Combinez les autorisations à l’aide de l’opérateur OR au niveau du bit, comme indiqué dans le didacticiel.
+
+**Puis-je changer le mot de passe après l'avoir défini ?**  
+Oui, vous pouvez reconfigurer `PdfOptions` et enregistrez à nouveau avec un nouveau mot de passe.
+
+**Que se passe-t-il si je ne me débarrasse pas de l'objet Présentation ?**  
+Cela peut entraîner des fuites de mémoire ; utilisez toujours un bloc try-finally pour le nettoyage des ressources.
+
+**Aspose.Slides est-il compatible avec toutes les versions de Java ?**  
+Il est recommandé d'utiliser Java 8 ou une version plus récente, mais assurez-vous de la compatibilité en vérifiant la documentation officielle.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
 
 ## Ressources
 

@@ -116,20 +116,20 @@ Fedezd fel a témát az Aspose.Slides kiterjedt dokumentációjának áttekinté
 
 ## GYIK szekció
 
-1. **Használhatok SVG fájlokat a webről?**
-   - Igen, amennyiben hozzáférsz a fájl URL-címéhez és rendelkezel a megfelelő engedélyekkel.
+**Használhatok SVG fájlokat a webről?**  
+Igen, amennyiben hozzáférsz a fájl URL-címéhez és rendelkezel a megfelelő engedélyekkel.
 
-2. **Mi van, ha az SVG-m nem jelenik meg megfelelően?**
-   - Keressen nem támogatott SVG elemeket vagy a PowerPoint formátumokkal kompatibilis attribútumokat.
+**Mi van, ha az SVG-m nem jelenik meg megfelelően?**  
+Keressen nem támogatott SVG elemeket vagy a PowerPoint formátumokkal kompatibilis attribútumokat.
 
-3. **Ingyenesen használható az Aspose.Slides?**
-   - Ingyenes próbaverzióként érhető el, de a teljes funkcióhasználathoz licencvásárlás szükséges.
+**Ingyenesen használható az Aspose.Slides?**  
+Ingyenes próbaverzióként érhető el, de a teljes funkcióhasználathoz licencvásárlás szükséges.
 
-4. **Kötegelt feldolgozással diákká alakíthatok több SVG-t?**
-   - Igen, módosítsa a kódot úgy, hogy több SVG fájlon keresztül is végighaladjon, és azokat különböző diákhoz adja hozzá.
+**Kötegelt feldolgozással diákká alakíthatok több SVG-t?**  
+Igen, módosítsa a kódot úgy, hogy több SVG fájlon keresztül is végighaladjon, és azokat különböző diákhoz adja hozzá.
 
-5. **Hogyan kezeljem a sok képet tartalmazó nagyméretű prezentációkat?**
-   - Optimalizálja SVG-fájljait és hatékonyan kezelje a memóriahasználatot az erőforrások gyors megsemmisítésével.
+**Hogyan kezeljem a sok képet tartalmazó nagyméretű prezentációkat?**  
+Optimalizálja SVG-fájljait és hatékonyan kezelje a memóriahasználatot az erőforrások gyors megsemmisítésével.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

@@ -184,16 +184,21 @@ I den här handledningen lärde du dig hur du kan utnyttja **Aspose.Slides för 
 Redo att komma igång? Försök att implementera dessa lösningar i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Slides gratis?**
-   - Ja, du kan börja med en gratis provperiod och begära en tillfällig licens för förlängd utvärdering.
-2. **Hur lägger jag till fler bilder i min presentation?**
-   - Använda `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` för att lägga till nya bilder.
-3. **Vad händer om tabellens dimensioner är felaktiga efter att du har lagt till den?**
-   - Dubbelkolla dina kolumnbredder och radhöjder; justera dem efter behov.
-4. **Finns det en gräns för hur många tabeller jag kan lägga till?**
-   - Det finns ingen specifik gräns, men prestandan kan variera beroende på systemresurser.
-5. **Hur hanterar jag undantag i Aspose.Slides?**
-   - Använd try-catch-block för att hantera potentiella undantag under presentationsmanipulation.
+
+**Kan jag använda Aspose.Slides gratis?**  
+Ja, du kan börja med en gratis provperiod och begära en tillfällig licens för förlängd utvärdering.
+
+**Hur lägger jag till fler bilder i min presentation?**  
+Använda `pres.getSlides().addEmptySlide(pres.getMasters().get_Item(0));` för att lägga till nya bilder.
+
+**Vad händer om tabellens dimensioner är felaktiga efter att du har lagt till den?**  
+Dubbelkolla dina kolumnbredder och radhöjder; justera dem efter behov.
+
+**Finns det en gräns för hur många tabeller jag kan lägga till?**  
+Det finns ingen specifik gräns, men prestandan kan variera beroende på systemresurser.
+
+**Hur hanterar jag undantag i Aspose.Slides?**  
+Använd try-catch-block för att hantera potentiella undantag under presentationsmanipulation.
 
 ## Resurser
 - [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)

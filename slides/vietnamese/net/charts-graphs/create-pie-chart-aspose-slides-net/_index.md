@@ -107,16 +107,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách lập trình 
 ### Các bước tiếp theo
 Khám phá thêm bằng cách tùy chỉnh kiểu biểu đồ, thêm nhiều loại biểu đồ hơn hoặc tích hợp các thành phần Aspose khác như Aspose.Cells để nâng cao khả năng xử lý dữ liệu.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides là gì?**  
-   Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình trong .NET.
-2. **Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
-   Có, nhưng có giới hạn. Hãy cân nhắc dùng thử miễn phí hoặc mua giấy phép để có đầy đủ tính năng.
-3. **Làm thế nào để cập nhật dữ liệu biểu đồ một cách linh hoạt?**  
-   Sử dụng sổ làm việc bên ngoài và đặt URL của chúng trong `SetExternalWorkbook` phương pháp.
-4. **Aspose.Slides có thể sử dụng trên nhiều nền tảng không?**  
-   Có, nó hỗ trợ .NET Framework và .NET Core/.NET 5+ trên Windows, macOS và Linux.
-5. **Những loại biểu đồ nào khác được hỗ trợ?**  
-   Ngoài biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, biểu đồ đường và nhiều biểu đồ khác bằng Aspose.Slides.
+
+**Aspose.Slides là gì?**  
+Một thư viện mạnh mẽ để thao tác các bài thuyết trình PowerPoint theo chương trình trong .NET.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc dùng thử miễn phí hoặc mua giấy phép để có đầy đủ tính năng.
+
+**Làm thế nào để cập nhật dữ liệu biểu đồ một cách linh hoạt?**  
+Sử dụng sổ làm việc bên ngoài và đặt URL của chúng trong `SetExternalWorkbook` phương pháp.
+
+**Aspose.Slides có thể sử dụng trên nhiều nền tảng không?**  
+Có, nó hỗ trợ .NET Framework và .NET Core/.NET 5+ trên Windows, macOS và Linux.
+
+**Những loại biểu đồ nào khác được hỗ trợ?**  
+Ngoài biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, biểu đồ đường và nhiều biểu đồ khác bằng Aspose.Slides.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/slides/net/)

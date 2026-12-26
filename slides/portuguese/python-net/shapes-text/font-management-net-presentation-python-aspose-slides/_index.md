@@ -123,16 +123,22 @@ Agora você domina o gerenciamento de fontes em apresentações .NET usando o As
 - Experimente apresentações diferentes para consolidar sua compreensão.
 **Chamada para ação**: Implemente essas técnicas em seu próximo projeto e eleve seu nível de apresentação!
 ## Seção de perguntas frequentes
-1. **Qual é o principal benefício de usar o Aspose.Slides para Python?**
-   - Ele simplifica a manipulação de arquivos do PowerPoint, tornando o gerenciamento de fontes mais eficiente.
-2. **Como posso garantir que minhas fontes sejam exibidas corretamente em todos os dispositivos?**
-   - Verifique e defina os níveis apropriados de incorporação de fontes.
-3. **Posso usar o Aspose.Slides para gerenciar fontes em formatos de apresentação mais antigos?**
-   - Sim, o Aspose.Slides suporta uma ampla variedade de formatos do PowerPoint.
-4. **O que devo fazer se tiver problemas de desempenho ao gerenciar apresentações grandes?**
-   - Otimize seu código processando dados em blocos e gerenciando a memória de forma eficiente.
-5. **Onde posso encontrar recursos mais avançados para gerenciamento de apresentações?**
-   - Explorar o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/) para guias detalhados sobre recursos adicionais.
+
+**Qual é o principal benefício de usar o Aspose.Slides para Python?**  
+Ele simplifica a manipulação de arquivos do PowerPoint, tornando o gerenciamento de fontes mais eficiente.
+
+**Como posso garantir que minhas fontes sejam exibidas corretamente em todos os dispositivos?**  
+Verifique e defina os níveis apropriados de incorporação de fontes.
+
+**Posso usar o Aspose.Slides para gerenciar fontes em formatos de apresentação mais antigos?**  
+Sim, o Aspose.Slides suporta uma ampla variedade de formatos do PowerPoint.
+
+**O que devo fazer se tiver problemas de desempenho ao gerenciar apresentações grandes?**  
+Otimize seu código processando dados em blocos e gerenciando a memória de forma eficiente.
+
+**Onde posso encontrar recursos mais avançados para gerenciamento de apresentações?**  
+Explorar o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/) para guias detalhados sobre recursos adicionais.
+
 ## Recursos
 - **Documentação**: [Referência Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/python-net/)

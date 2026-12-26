@@ -91,16 +91,22 @@ Kini Anda tahu cara menambahkan panduan gambar vertikal dan horizontal di PowerP
 **Langkah Berikutnya:**
 - Terapkan langkah-langkah ini dan amati peningkatan dalam desain presentasi Anda!
 ## Bagian FAQ
-1. **Untuk apa Aspose.Slides for Python digunakan?**
-   - Memungkinkan manipulasi terprogram pada presentasi PowerPoint, termasuk menambahkan panduan gambar dan memodifikasi kotak teks.
-2. **Bagaimana saya dapat memulai dengan Aspose.Slides?**
-   - Instal menggunakan pip dan ikuti panduan pengaturan dalam tutorial ini.
-3. **Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk akses penuh ke berbagai fitur.
-4. **Apakah ada batasan dengan panduan menggambar?**
-   - Perhitungan offset dan posisi yang tepat diperlukan.
-5. **Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi?**
-   - Pastikan jalur berkas benar, dapat diakses, dan tidak ada aplikasi lain yang menggunakan berkas tersebut.
+
+**Untuk apa Aspose.Slides for Python digunakan?**  
+Memungkinkan manipulasi terprogram pada presentasi PowerPoint, termasuk menambahkan panduan gambar dan memodifikasi kotak teks.
+
+**Bagaimana saya dapat memulai dengan Aspose.Slides?**  
+Instal menggunakan pip dan ikuti panduan pengaturan dalam tutorial ini.
+
+**Bisakah saya menggunakan Aspose.Slides tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk akses penuh ke berbagai fitur.
+
+**Apakah ada batasan dengan panduan menggambar?**  
+Perhitungan offset dan posisi yang tepat diperlukan.
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan presentasi?**  
+Pastikan jalur berkas benar, dapat diakses, dan tidak ada aplikasi lain yang menggunakan berkas tersebut.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)

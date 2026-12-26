@@ -139,16 +139,20 @@ Ahora ya puede extraer identificadores de formas de archivos de PowerPoint con A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Slides para Python?**
-   - Una biblioteca que permite crear, manipular y extraer información de archivos de PowerPoint mediante programación.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip: `pip install aspose.slides`.
-3. **¿Puedo extraer identificadores de formas de todas las diapositivas a la vez?**
-   - Sí, iterar sobre `presentation.slides` para acceder a cada diapositiva y sus formas.
-4. **¿Cuáles son algunos problemas comunes al acceder a las formas?**
-   - Asegúrese de que la ruta del archivo sea correcta, que los permisos estén configurados y que las dependencias estén instaladas.
-5. **¿Cómo obtengo una licencia para Aspose.Slides?**
-   - Visita [esta página](https://purchase.aspose.com/buy) para comprar o solicitar una licencia temporal.
+**¿Qué es Aspose.Slides para Python?**  
+Una biblioteca que permite crear, manipular y extraer información de archivos de PowerPoint mediante programación.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo extraer identificadores de formas de todas las diapositivas a la vez?**  
+Sí, iterar sobre `presentation.slides` para acceder a cada diapositiva y sus formas.
+
+**¿Cuáles son algunos problemas comunes al acceder a las formas?**  
+Asegúrese de que la ruta del archivo sea correcta, que los permisos estén configurados y que las dependencias estén instaladas.
+
+**¿Cómo obtengo una licencia para Aspose.Slides?**  
+Visita [esta página](https://purchase.aspose.com/buy) para comprar o solicitar una licencia temporal.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

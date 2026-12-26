@@ -161,16 +161,21 @@ You've now learned how to enhance PowerPoint presentations by adding line shapes
 **Next Steps**: Try integrating your new skills with a larger project, such as generating automated reports or custom presentation templates. If you have any questions, refer to the FAQ section below.
 
 ## FAQ Section
-1. **What is Aspose.Slides for Java?**
-   - It's a comprehensive library that allows developers to manipulate PowerPoint presentations programmatically in Java.
-2. **How do I handle licensing issues with Aspose.Slides?**
-   - Start with a free trial or apply for a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/).
-3. **Can I add other shapes besides lines?**
-   - Yes, you can use various `ShapeType` constants to add different shapes like rectangles, ellipses, and more.
-4. **What if my presentation doesn't save correctly?**
-   - Ensure your directory exists or handle exceptions related to file operations using the `DirectoryManagement` approach.
-5. **How do I update Aspose.Slides for Java?**
-   - Download the latest version from the [releases page](https://releases.aspose.com/slides/java/) and update your project dependencies accordingly.
+
+**What is Aspose.Slides for Java?**  
+It's a comprehensive library that allows developers to manipulate PowerPoint presentations programmatically in Java.
+
+**How do I handle licensing issues with Aspose.Slides?**  
+Start with a free trial or apply for a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/).
+
+**Can I add other shapes besides lines?**  
+Yes, you can use various `ShapeType` constants to add different shapes like rectangles, ellipses, and more.
+
+**What if my presentation doesn't save correctly?**  
+Ensure your directory exists or handle exceptions related to file operations using the `DirectoryManagement` approach.
+
+**How do I update Aspose.Slides for Java?**  
+Download the latest version from the [releases page](https://releases.aspose.com/slides/java/) and update your project dependencies accordingly.
 
 ## Resources
 - **Documentation**: [Aspose Slides Java Reference](https://reference.aspose.com/slides/java/)

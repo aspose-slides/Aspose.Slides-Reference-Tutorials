@@ -123,16 +123,22 @@ In this tutorial, we explored how to convert PowerPoint presentations into TIFF 
 - Explore further integration possibilities within larger systems or applications.
 Ready to take your presentation conversion skills to the next level? Dive in and start implementing these techniques today!
 ## FAQ Section
-1. **What is Aspose.Slides for Java used for?**
-   - It's a powerful library for managing presentations, including creating, editing, converting, and more.
-2. **How do I obtain a free trial of Aspose.Slides?**
-   - Visit the [Aspose website](https://releases.aspose.com/slides/java/) to download a free trial package.
-3. **Can I customize TIFF output dimensions using Aspose.Slides?**
-   - Yes, you can specify custom image sizes with `TiffOptions`.
-4. **What are common issues when converting PPT to TIFF in Java?**
-   - Issues often involve incorrect path configurations or not disposing of resources properly.
-5. **How do I optimize performance when converting large presentations?**
-   - Utilize appropriate DPI settings and ensure efficient resource management by disposing objects correctly.
+
+**What is Aspose.Slides for Java used for?**  
+It's a powerful library for managing presentations, including creating, editing, converting, and more.
+
+**How do I obtain a free trial of Aspose.Slides?**  
+Visit the [Aspose website](https://releases.aspose.com/slides/java/) to download a free trial package.
+
+**Can I customize TIFF output dimensions using Aspose.Slides?**  
+Yes, you can specify custom image sizes with `TiffOptions`.
+
+**What are common issues when converting PPT to TIFF in Java?**  
+Issues often involve incorrect path configurations or not disposing of resources properly.
+
+**How do I optimize performance when converting large presentations?**  
+Utilize appropriate DPI settings and ensure efficient resource management by disposing objects correctly.
+
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)

@@ -179,16 +179,20 @@ Explore manipulaciones de gráficos más avanzadas u otras funcionalidades como 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides` para agregar la biblioteca a su entorno.
-2. **¿Puedo rotar texto en cualquier formato de presentación?**
-   - Sí, Aspose.Slides admite los formatos PPT y PPTX.
-3. **¿Qué pasa si mi texto rotado se superpone con otros elementos?**
-   - Ajuste la posición o el tamaño de sus marcos de gráficos o texto para evitar superposiciones.
-4. **¿Existe un límite sobre cuánto puedo rotar el texto?**
-   - La rotación del texto es flexible, pero asegúrese de la legibilidad para obtener mejores resultados.
-5. **¿Cómo aplico esto en proyectos del mundo real?**
-   - Integre Aspose.Slides en aplicaciones que requieren la creación o edición automatizada de presentaciones.
+**¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` para agregar la biblioteca a su entorno.
+
+**¿Puedo rotar texto en cualquier formato de presentación?**  
+Sí, Aspose.Slides admite los formatos PPT y PPTX.
+
+**¿Qué pasa si mi texto rotado se superpone con otros elementos?**  
+Ajuste la posición o el tamaño de sus marcos de gráficos o texto para evitar superposiciones.
+
+**¿Existe un límite sobre cuánto puedo rotar el texto?**  
+La rotación del texto es flexible, pero asegúrese de la legibilidad para obtener mejores resultados.
+
+**¿Cómo aplico esto en proyectos del mundo real?**  
+Integre Aspose.Slides en aplicaciones que requieren la creación o edición automatizada de presentaciones.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

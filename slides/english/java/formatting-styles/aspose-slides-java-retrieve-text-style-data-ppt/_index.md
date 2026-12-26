@@ -164,20 +164,20 @@ We encourage you to experiment with these techniques and explore additional Aspo
 
 ## FAQ Section
 
-1. **What is Aspose.Slides for Java?**
-   - A powerful library that provides comprehensive manipulation of PowerPoint presentations using Java.
-   
-2. **How do I install Aspose.Slides for my project?**
-   - Use Maven or Gradle dependencies, or download directly from the Aspose website.
+**What is Aspose.Slides for Java?**  
+A powerful library that provides comprehensive manipulation of PowerPoint presentations using Java.
 
-3. **What can I do with effective text style data?**
-   - Customize and format your presentation slides programmatically to fit specific needs.
+**How do I install Aspose.Slides for my project?**  
+Use Maven or Gradle dependencies, or download directly from the Aspose website.
 
-4. **Is there a cost associated with using Aspose.Slides?**
-   - A free trial is available; for continued use, consider purchasing or obtaining a temporary license.
+**What can I do with effective text style data?**  
+Customize and format your presentation slides programmatically to fit specific needs.
 
-5. **How can I optimize performance when working with presentations?**
-   - Dispose of Presentation objects promptly and manage memory usage effectively.
+**Is there a cost associated with using Aspose.Slides?**  
+A free trial is available; for continued use, consider purchasing or obtaining a temporary license.
+
+**How can I optimize performance when working with presentations?**  
+Dispose of Presentation objects promptly and manage memory usage effectively.
 
 ## Resources
 

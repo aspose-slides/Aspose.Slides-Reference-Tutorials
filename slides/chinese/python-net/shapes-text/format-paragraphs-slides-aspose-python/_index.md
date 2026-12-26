@@ -138,16 +138,20 @@ if __name__ == "__main__":
 
 ## 常见问题解答部分
 
-1. **如何在单个段落中应用不同的样式？**
-   - 使用 `end_paragraph_portion_format` 属性来设置段落末尾部分的特定格式。
-2. **我可以在 Aspose.Slides 中更改字体和大小吗？**
-   - 是的，您可以使用以下属性自定义字体类型和大小 `font_height` 和 `latin_font`。
-3. **是否可以将 Aspose.Slides 与其他编程语言集成？**
-   - 虽然本教程重点介绍 Python，但 Aspose.Slides 也适用于 .NET、Java 等。
-4. **如果我遇到 pip 安装错误怎么办？**
-   - 确保您的 Python 环境配置正确并且您可以通过网络访问来下载包。
-5. **如果我遇到问题，我可以在哪里找到支持？**
-   - 访问 Aspose 论坛或查阅其综合文档以获取故障排除技巧和社区支持。
+**如何在单个段落中应用不同的样式？**  
+使用 `end_paragraph_portion_format` 属性来设置段落末尾部分的特定格式。
+
+**我可以在 Aspose.Slides 中更改字体和大小吗？**  
+是的，您可以使用以下属性自定义字体类型和大小 `font_height` 和 `latin_font`。
+
+**是否可以将 Aspose.Slides 与其他编程语言集成？**  
+虽然本教程重点介绍 Python，但 Aspose.Slides 也适用于 .NET、Java 等。
+
+**如果我遇到 pip 安装错误怎么办？**  
+确保您的 Python 环境配置正确并且您可以通过网络访问来下载包。
+
+**如果我遇到问题，我可以在哪里找到支持？**  
+访问 Aspose 论坛或查阅其综合文档以获取故障排除技巧和社区支持。
 
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)

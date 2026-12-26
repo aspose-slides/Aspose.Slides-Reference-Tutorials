@@ -150,16 +150,20 @@ Készen állsz kipróbálni? Csapj bele, és kezdd el prezentációid biztonság
 
 ## GYIK szekció
 
-1. **Mi az a digitális aláírás a PowerPointban?**
-   - A digitális aláírás hitelesíti a feladó személyazonosságát, és biztosítja, hogy a dokumentumot ne módosítsák.
-2. **Hogyan szerezhetek digitális tanúsítványt aláíráshoz?**
-   - Vásároljon egy megbízható hitelesítésszolgáltatótól, vagy kérjen egyet a szervezetétől, ha van ilyen.
-3. **Használhatom ezt a módszert meglévő prezentációkkal?**
-   - Igen, betölthet egy meglévő prezentációt, és hozzáadhat aláírást, ahogy az látható.
-4. **Lehetséges eltávolítani egy digitális aláírást a hozzáadása után?**
-   - A digitális aláírásokat általában nem távolítják el, de ellenőrizhetők vagy frissíthetők újakkal.
-5. **Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat?**
-   - Hatékonyan kezeli az erőforrásokat; nagyon nagy fájlok esetén azonban érdemes lehet optimalizálni a munkafolyamatot a teljesítményről szóló részben leírtak szerint.
+**Mi az a digitális aláírás a PowerPointban?**  
+A digitális aláírás hitelesíti a feladó személyazonosságát, és biztosítja, hogy a dokumentumot ne módosítsák.
+
+**Hogyan szerezhetek digitális tanúsítványt aláíráshoz?**  
+Vásároljon egy megbízható hitelesítésszolgáltatótól, vagy kérjen egyet a szervezetétől, ha van ilyen.
+
+**Használhatom ezt a módszert meglévő prezentációkkal?**  
+Igen, betölthet egy meglévő prezentációt, és hozzáadhat aláírást, ahogy az látható.
+
+**Lehetséges eltávolítani egy digitális aláírást a hozzáadása után?**  
+A digitális aláírásokat általában nem távolítják el, de ellenőrizhetők vagy frissíthetők újakkal.
+
+**Hogyan kezeli az Aspose.Slides a nagyméretű prezentációkat?**  
+Hatékonyan kezeli az erőforrásokat; nagyon nagy fájlok esetén azonban érdemes lehet optimalizálni a munkafolyamatot a teljesítményről szóló részben leírtak szerint.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

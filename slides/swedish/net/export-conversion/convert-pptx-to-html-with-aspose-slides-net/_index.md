@@ -130,16 +130,21 @@ Utforska mer avancerade funktioner i Aspose.Slides, som animationer och övergå
 Redo att använda dina presentationsfärdigheter online? Testa den här lösningen idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora presentationer med många bilder?**
-   - Optimera genom att exkludera icke-nödvändiga teckensnitt och säkerställa tillräckligt med minnestillgänglighet.
-2. **Kan jag anpassa vilka teckensnitt som är inbäddade i HTML-koden?**
-   - Ja, genom att använda `fontNameExcludeList` för att ange undantagna teckensnitt.
-3. **Är den här metoden kompatibel med äldre PowerPoint-filer?**
-   - Aspose.Slides stöder ett brett utbud av PPTX-format och -versioner.
-4. **Vad händer om jag stöter på fel under konverteringen?**
-   - Verifiera filsökvägar och se till att alla beroenden är korrekt installerade.
-5. **Kan Aspose.Slides konvertera presentationer till andra format också?**
-   - Ja, den stöder flera exportalternativ, inklusive PDF, bilder och mer.
+
+**Hur hanterar jag stora presentationer med många bilder?**  
+Optimera genom att exkludera icke-nödvändiga teckensnitt och säkerställa tillräckligt med minnestillgänglighet.
+
+**Kan jag anpassa vilka teckensnitt som är inbäddade i HTML-koden?**  
+Ja, genom att använda `fontNameExcludeList` för att ange undantagna teckensnitt.
+
+**Är den här metoden kompatibel med äldre PowerPoint-filer?**  
+Aspose.Slides stöder ett brett utbud av PPTX-format och -versioner.
+
+**Vad händer om jag stöter på fel under konverteringen?**  
+Verifiera filsökvägar och se till att alla beroenden är korrekt installerade.
+
+**Kan Aspose.Slides konvertera presentationer till andra format också?**  
+Ja, den stöder flera exportalternativ, inklusive PDF, bilder och mer.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

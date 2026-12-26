@@ -133,16 +133,21 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint'te etkil
 Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bugün harita grafiklerini uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Slides for .NET ne için kullanılır?**
-   - PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
-2. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
-3. **Bir harita grafiğine veri noktaları nasıl eklerim?**
-   - Kullanın `ChartDataWorkbook` Serinizdeki coğrafi varlıklarla veri noktalarını ilişkilendirmek için nesne.
-4. **Grafik oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru verilere sahip olduğunuzdan emin olun ve kodunuzda eksik referanslar veya yanlış yapılandırmalar olup olmadığını kontrol edin.
-5. **Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Aspose.Slides for .NET ne için kullanılır?**  
+PowerPoint sunumlarını programlı bir şekilde oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
+
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Bir harita grafiğine veri noktaları nasıl eklerim?**  
+Kullanın `ChartDataWorkbook` Serinizdeki coğrafi varlıklarla veri noktalarını ilişkilendirmek için nesne.
+
+**Grafik oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru verilere sahip olduğunuzdan emin olun ve kodunuzda eksik referanslar veya yanlış yapılandırmalar olup olmadığını kontrol edin.
+
+**Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/slides/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/slides/net/

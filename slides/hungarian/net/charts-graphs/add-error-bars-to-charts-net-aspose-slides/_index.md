@@ -134,16 +134,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk hozzá hibasávoka
 - Integrálja ezt a funkciót nagyobb projektekbe az adatprezentációk dinamikus javítása érdekében.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Slides for .NET-et?**
-   - Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
-2. **Hogyan alkalmazhatok különböző típusú hibasávokat?**
-   - Beállíthatja `ValueType` Fix vagy Százalék értékre az adatigényektől függően.
-3. **Hozzáadhatok hibasávokat az összes diagramtípushoz az Aspose.Slides-ban?**
-   - A hibasávok jellemzően vonal-, szóródás- és buborékdiagramoknál támogatottak.
-4. **Mit tegyek, ha nem jelennek meg a hibasávok?**
-   - Győződjön meg róla, hogy `IsVisible` értékre van állítva, és ellenőrizze a sorozat adatútvonalát.
-5. **Hogyan kaphatok segítséget az Aspose.Slides problémáival?**
-   - Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11) segítségért.
+
+**Mire használják az Aspose.Slides for .NET-et?**  
+Ez egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához és kezeléséhez.
+
+**Hogyan alkalmazhatok különböző típusú hibasávokat?**  
+Beállíthatja `ValueType` Fix vagy Százalék értékre az adatigényektől függően.
+
+**Hozzáadhatok hibasávokat az összes diagramtípushoz az Aspose.Slides-ban?**  
+A hibasávok jellemzően vonal-, szóródás- és buborékdiagramoknál támogatottak.
+
+**Mit tegyek, ha nem jelennek meg a hibasávok?**  
+Győződjön meg róla, hogy `IsVisible` értékre van állítva, és ellenőrizze a sorozat adatútvonalát.
+
+**Hogyan kaphatok segítséget az Aspose.Slides problémáival?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezzen fel többet itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

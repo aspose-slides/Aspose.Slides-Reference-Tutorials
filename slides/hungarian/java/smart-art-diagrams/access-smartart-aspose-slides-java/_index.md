@@ -118,16 +118,22 @@ Nagyméretű PowerPoint-fájlok kezelésekor a következőket kell szem előtt t
 Mostanra már alaposan ismernie kell a SmartArt alakzatok elérését és kezelését PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Ez a képesség számos lehetőséget nyit meg a bemutató tartalmának programozott automatizálására és javítására.
 A következő lépések magukban foglalhatják az Aspose.Slides által kínált további funkciók felfedezését, vagy ezen funkciók integrálását nagyobb projektekbe.
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint-bemutatók létrehozásához, módosításához és konvertálásához Java alkalmazásokban.
-2. **Hogyan kezelhetem a licenceket az Aspose.Slides segítségével?**
-   - Kezdj egy ingyenes próbaverzióval, vagy igényelj ideiglenes licencet, ha szükséges.
-3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-   - Igen, több nyelvet is támogat, beleértve a .NET-et és a C++-t.
-4. **Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**
-   - Java Development Kit (JDK) 16-os vagy újabb verzió szükséges.
-5. **Hol találok további forrásokat az Aspose.Slides for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és fedezzen fel különféle oktatóanyagokat és útmutatókat.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók létrehozásához, módosításához és konvertálásához Java alkalmazásokban.
+
+**Hogyan kezelhetem a licenceket az Aspose.Slides segítségével?**  
+Kezdj egy ingyenes próbaverzióval, vagy igényelj ideiglenes licencet, ha szükséges.
+
+**Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, több nyelvet is támogat, beleértve a .NET-et és a C++-t.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Slides használatához?**  
+Java Development Kit (JDK) 16-os vagy újabb verzió szükséges.
+
+**Hol találok további forrásokat az Aspose.Slides for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides/java/) és fedezzen fel különféle oktatóanyagokat és útmutatókat.
+
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/slides/java/
 - **Letöltés:** https://releases.aspose.com/slides/java/

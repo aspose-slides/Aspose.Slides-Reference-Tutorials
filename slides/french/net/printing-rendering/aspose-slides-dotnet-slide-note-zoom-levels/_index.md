@@ -151,20 +151,20 @@ Vous savez maintenant comment personnaliser les niveaux de zoom dans vos présen
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides .NET ?**
-   - Une bibliothèque puissante pour manipuler les présentations PowerPoint par programmation, offrant des fonctionnalités telles que la définition des niveaux de zoom, l'ajout d'animations, etc.
+**Qu'est-ce qu'Aspose.Slides .NET ?**  
+Une bibliothèque puissante pour manipuler les présentations PowerPoint par programmation, offrant des fonctionnalités telles que la définition des niveaux de zoom, l'ajout d'animations, etc.
 
-2. **Comment gérer les différentes résolutions d’écran lors de la définition des niveaux de zoom ?**
-   - Testez votre présentation sur plusieurs appareils pour garantir sa visibilité dans différentes résolutions. Ajustez les valeurs d'échelle pour un affichage optimal.
+**Comment gérer les différentes résolutions d’écran lors de la définition des niveaux de zoom ?**  
+Testez votre présentation sur plusieurs appareils pour garantir sa visibilité dans différentes résolutions. Ajustez les valeurs d'échelle pour un affichage optimal.
 
-3. **Puis-je ajuster les paramètres de zoom après avoir enregistré une présentation ?**
-   - Oui, ouvrez la présentation enregistrée avec Aspose.Slides et modifiez le `Scale` propriétés selon vos besoins avant de les réenregistrer.
+**Puis-je ajuster les paramètres de zoom après avoir enregistré une présentation ?**  
+Oui, ouvrez la présentation enregistrée avec Aspose.Slides et modifiez le `Scale` propriétés selon vos besoins avant de les réenregistrer.
 
-4. **Que faire si mes modifications ne s'affichent pas à l'écran pendant une présentation ?**
-   - Assurez-vous d'utiliser la version correcte de PowerPoint qui prend en charge vos paramètres de zoom et revérifiez les valeurs d'échelle pour plus de précision.
+**Que faire si mes modifications ne s'affichent pas à l'écran pendant une présentation ?**  
+Assurez-vous d'utiliser la version correcte de PowerPoint qui prend en charge vos paramètres de zoom et revérifiez les valeurs d'échelle pour plus de précision.
 
-5. **Comment puis-je en savoir plus sur les fonctionnalités d'Aspose.Slides ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour explorer des guides complets et des références API.
+**Comment puis-je en savoir plus sur les fonctionnalités d'Aspose.Slides ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour explorer des guides complets et des références API.
 
 ## Ressources
 - **Documentation**Explorez des guides détaillés et des références API sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/).

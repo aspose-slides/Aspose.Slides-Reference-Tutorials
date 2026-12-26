@@ -175,9 +175,12 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint belge 
 **Sonraki Adımlar**:Sunumlarınızı daha da üst seviyeye taşımak için Aspose.Slides'ın slayt düzenleme veya multimedya kullanımı gibi ek özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - Python'da PowerPoint dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphanedir.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides` projenize eklemek için.
-3. **Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya tam erişim için geçici bir lisans alabilirsiniz.
+
+**Aspose.Slides nedir?**  
+Python'da PowerPoint dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphanedir.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` projenize eklemek için.
+
+**Lisans satın almadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya tam erişim için geçici bir lisans alabilirsiniz.

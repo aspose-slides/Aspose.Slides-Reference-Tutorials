@@ -101,16 +101,22 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, poznaj inne funkcje pakiet
 **Następne kroki:**
 Eksperymentuj z różnymi wykluczeniami czcionek i zobacz, jak wpływają one na ostateczny wynik HTML. Rozważ zintegrowanie tych technik z automatycznymi przepływami pracy, aby usprawnić procesy konwersji dokumentów.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka do tworzenia prezentacji w aplikacjach Java.
-2. **Jak uzyskać licencję na użytkowanie długoterminowe?**
-   - Odwiedź [strona zakupu](https://purchase.aspose.com/buy) aby kupić lub dowiedzieć się o opcjach licencjonowania.
-3. **Czy mogę wykluczyć kilka czcionek jednocześnie?**
-   - Tak, dodaj wszystkie nazwy czcionek, które chcesz wykluczyć w `fontNameExcludeList` szyk.
-4. **Co powinienem zrobić, jeśli w moim pliku wyjściowym HTML brakuje czcionek?**
-   - Upewnij się, że Twój niestandardowy kontroler HTML jest poprawnie skonfigurowany i ścieżki są ustawione poprawnie.
-5. **Czy wykluczenie czcionek ma wpływ na wydajność?**
-   - Duże biblioteki czcionek mogą mieć wpływ na wydajność; w razie potrzeby należy dokonać optymalizacji za pomocą funkcji zarządzania pamięcią pakietu Aspose.
+
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka do tworzenia prezentacji w aplikacjach Java.
+
+**Jak uzyskać licencję na użytkowanie długoterminowe?**  
+Odwiedź [strona zakupu](https://purchase.aspose.com/buy) aby kupić lub dowiedzieć się o opcjach licencjonowania.
+
+**Czy mogę wykluczyć kilka czcionek jednocześnie?**  
+Tak, dodaj wszystkie nazwy czcionek, które chcesz wykluczyć w `fontNameExcludeList` szyk.
+
+**Co powinienem zrobić, jeśli w moim pliku wyjściowym HTML brakuje czcionek?**  
+Upewnij się, że Twój niestandardowy kontroler HTML jest poprawnie skonfigurowany i ścieżki są ustawione poprawnie.
+
+**Czy wykluczenie czcionek ma wpływ na wydajność?**  
+Duże biblioteki czcionek mogą mieć wpływ na wydajność; w razie potrzeby należy dokonać optymalizacji za pomocą funkcji zarządzania pamięcią pakietu Aspose.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)
 - [Pobierz bibliotekę](https://releases.aspose.com/slides/java/)

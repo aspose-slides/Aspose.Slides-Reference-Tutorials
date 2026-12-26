@@ -117,16 +117,21 @@ In questo tutorial, hai imparato come sfruttare Aspose.Slides per Java per aggiu
 Esplora altre funzionalità di Aspose.Slides, come animazioni o transizioni di diapositiva personalizzate, per migliorare ulteriormente le tue capacità di presentazione.
 
 ## Sezione FAQ
-1. **Posso personalizzare i colori della grafica SmartArt?**
-   - Sì, puoi applicare stili e combinazioni di colori a livello di programmazione utilizzando `smart.setStyle()`.
-2. **È possibile aggiungere più organigrammi in un'unica presentazione?**
-   - Assolutamente! Puoi creare più diapositive o aggiungere diverse forme SmartArt nella stessa diapositiva, a seconda delle tue esigenze.
-3. **Come gestisco gli errori durante il salvataggio della presentazione?**
-   - Implementa blocchi try-catch attorno alle operazioni di salvataggio per gestire efficacemente le eccezioni.
-4. **Aspose.Slides può essere utilizzato per l'elaborazione in batch di presentazioni?**
-   - Sì, è possibile automatizzare attività ripetitive su più file eseguendo un'iterazione su una directory di file di presentazione.
-5. **Quali sono i requisiti di sistema per eseguire Aspose.Slides in modo efficiente?**
-   - Per gestire presentazioni complesse o di grandi dimensioni, si consiglia un ambiente di sviluppo Java moderno con almeno 2 GB di RAM.
+
+**Posso personalizzare i colori della grafica SmartArt?**  
+Sì, puoi applicare stili e combinazioni di colori a livello di programmazione utilizzando `smart.setStyle()`.
+
+**È possibile aggiungere più organigrammi in un'unica presentazione?**  
+Assolutamente! Puoi creare più diapositive o aggiungere diverse forme SmartArt nella stessa diapositiva, a seconda delle tue esigenze.
+
+**Come gestisco gli errori durante il salvataggio della presentazione?**  
+Implementa blocchi try-catch attorno alle operazioni di salvataggio per gestire efficacemente le eccezioni.
+
+**Aspose.Slides può essere utilizzato per l'elaborazione in batch di presentazioni?**  
+Sì, è possibile automatizzare attività ripetitive su più file eseguendo un'iterazione su una directory di file di presentazione.
+
+**Quali sono i requisiti di sistema per eseguire Aspose.Slides in modo efficiente?**  
+Per gestire presentazioni complesse o di grandi dimensioni, si consiglia un ambiente di sviluppo Java moderno con almeno 2 GB di RAM.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/java/)

@@ -135,16 +135,20 @@ Utforska ytterligare funktioner i Aspose.Slides för att förbättra dina färdi
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Det är ett bibliotek som låter dig manipulera PowerPoint-presentationer programmatiskt.
-2. **Kan jag använda det här skriptet med olika versioner av PowerPoint-filer?**
-   - Ja, så länge filformatet är kompatibelt med Aspose.Slides.
-3. **Vad händer om min tabell inte har några rubriker?**
-   - Skriptet kommer att ställa in den första raden som en rubrik baserat på dess position.
-4. **Hur hanterar jag flera bilder med tabeller?**
-   - Ändra skriptet så att det itererar igenom alla bilder i presentationen.
-5. **Finns det några begränsningar för att använda Aspose.Slides för Python?**
-   - Kontrollera den officiella dokumentationen för specifika användningsfall och begränsningar.
+**Vad är Aspose.Slides för Python?**  
+Det är ett bibliotek som låter dig manipulera PowerPoint-presentationer programmatiskt.
+
+**Kan jag använda det här skriptet med olika versioner av PowerPoint-filer?**  
+Ja, så länge filformatet är kompatibelt med Aspose.Slides.
+
+**Vad händer om min tabell inte har några rubriker?**  
+Skriptet kommer att ställa in den första raden som en rubrik baserat på dess position.
+
+**Hur hanterar jag flera bilder med tabeller?**  
+Ändra skriptet så att det itererar igenom alla bilder i presentationen.
+
+**Finns det några begränsningar för att använda Aspose.Slides för Python?**  
+Kontrollera den officiella dokumentationen för specifika användningsfall och begränsningar.
 
 ## Resurser
 

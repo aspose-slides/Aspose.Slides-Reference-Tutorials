@@ -151,16 +151,20 @@ Klaar om het zelf te proberen? Volg onze stapsgewijze handleiding om aan de slag
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-presentaties.
-2. **Hoe begin ik met het wijzigen van eigenschappen in een presentatie?**
-   - Installeer de bibliotheek via pip en volg de implementatiehandleiding om aangepaste eigenschappen te openen en te wijzigen.
-3. **Kan ik meerdere eigenschappen tegelijk bijwerken?**
-   - Ja, u kunt over elke eigenschap itereren met behulp van een lus, zoals gedemonstreerd in onze codefragmenten.
-4. **Wat zijn enkele veelvoorkomende problemen bij het openen van aangepaste eigenschappen?**
-   - Controleer of uw presentatiebestand niet beschadigd is en of u toegang hebt tot geldige indices in de eigenschappenverzameling.
-5. **Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor Python?**
-   - Er is een gratis proefversie beschikbaar, maar als u het programma wilt blijven gebruiken, moet u mogelijk een licentie aanschaffen.
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek voor het programmatisch maken, bewerken en converteren van PowerPoint-presentaties.
+
+**Hoe begin ik met het wijzigen van eigenschappen in een presentatie?**  
+Installeer de bibliotheek via pip en volg de implementatiehandleiding om aangepaste eigenschappen te openen en te wijzigen.
+
+**Kan ik meerdere eigenschappen tegelijk bijwerken?**  
+Ja, u kunt over elke eigenschap itereren met behulp van een lus, zoals gedemonstreerd in onze codefragmenten.
+
+**Wat zijn enkele veelvoorkomende problemen bij het openen van aangepaste eigenschappen?**  
+Controleer of uw presentatiebestand niet beschadigd is en of u toegang hebt tot geldige indices in de eigenschappenverzameling.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Slides voor Python?**  
+Er is een gratis proefversie beschikbaar, maar als u het programma wilt blijven gebruiken, moet u mogelijk een licentie aanschaffen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

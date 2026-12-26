@@ -119,16 +119,21 @@ pres.save(dxps_output_path, slides.export.SaveFormat.XPS)
 准备好开启您的转化之旅了吗？立即尝试在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **如果我的文件路径不正确，我该如何排除故障？**
-   - 确保目录存在并使用绝对路径以便清楚起见。
-2. **我可以使用 Aspose.Slides 一次转换多个 PPT 文件吗？**
-   - 是的，通过遍历文件名列表并对每个文件名应用转换过程。
-3. **可转换的演示文稿的大小有限制吗？**
-   - Aspose.Slides 可以很好地处理大文件；但是，性能可能会因系统资源而异。
-4. **除了 XPS 之外，我还可以使用 Aspose.Slides 将 PPT 转换为哪些格式？**
-   - 您还可以导出为 PDF、图像格式（JPEG、PNG）等。
-5. **在哪里可以找到 Aspose.Slides 的高级功能？**
-   - 探索 [官方文档](https://reference.aspose.com/slides/python-net/) 有关附加功能的全面指南。
+
+**如果我的文件路径不正确，我该如何排除故障？**  
+确保目录存在并使用绝对路径以便清楚起见。
+
+**我可以使用 Aspose.Slides 一次转换多个 PPT 文件吗？**  
+是的，通过遍历文件名列表并对每个文件名应用转换过程。
+
+**可转换的演示文稿的大小有限制吗？**  
+Aspose.Slides 可以很好地处理大文件；但是，性能可能会因系统资源而异。
+
+**除了 XPS 之外，我还可以使用 Aspose.Slides 将 PPT 转换为哪些格式？**  
+您还可以导出为 PDF、图像格式（JPEG、PNG）等。
+
+**在哪里可以找到 Aspose.Slides 的高级功能？**  
+探索 [官方文档](https://reference.aspose.com/slides/python-net/) 有关附加功能的全面指南。
 
 ## 资源
 - **文档**： [Aspose Slides Python 文档](https://reference.aspose.com/slides/python-net/)

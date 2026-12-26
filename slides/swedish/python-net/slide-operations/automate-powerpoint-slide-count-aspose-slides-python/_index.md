@@ -123,16 +123,20 @@ Redo att ta dina kunskaper vidare? Implementera den här lösningen och se kraft
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Det är ett kraftfullt bibliotek som möjliggör manipulation och hantering av PowerPoint-presentationer programmatiskt.
-2. **Hur får jag en gratis provlicens?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
-3. **Kan jag även öppna .ppt-filer?**
-   - Ja, Aspose.Slides stöder olika PowerPoint-format, inklusive .ppt och .pptx.
-4. **Vad ska jag göra om antalet bilder är felaktigt?**
-   - Se till att din presentationsfil inte är skadad och att du använder den senaste versionen av Aspose.Slides.
-5. **Finns det några begränsningar med den kostnadsfria provperioden?**
-   - Den kostnadsfria provperioden kan ha funktionsbegränsningar, vilka upphävs vid köp av en licens eller erhållande av en tillfällig licens.
+**Vad är Aspose.Slides för Python?**  
+Det är ett kraftfullt bibliotek som möjliggör manipulation och hantering av PowerPoint-presentationer programmatiskt.
+
+**Hur får jag en gratis provlicens?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+
+**Kan jag även öppna .ppt-filer?**  
+Ja, Aspose.Slides stöder olika PowerPoint-format, inklusive .ppt och .pptx.
+
+**Vad ska jag göra om antalet bilder är felaktigt?**  
+Se till att din presentationsfil inte är skadad och att du använder den senaste versionen av Aspose.Slides.
+
+**Finns det några begränsningar med den kostnadsfria provperioden?**  
+Den kostnadsfria provperioden kan ha funktionsbegränsningar, vilka upphävs vid köp av en licens eller erhållande av en tillfällig licens.
 
 ## Resurser
 - **Dokumentation:** [Aspose Slides Python-dokumentation](https://reference.aspose.com/slides/python-net/)

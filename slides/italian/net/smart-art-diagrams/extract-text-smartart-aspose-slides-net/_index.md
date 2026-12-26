@@ -132,16 +132,21 @@ In questo tutorial abbiamo illustrato come estrarre testo dai nodi SmartArt util
 Per migliorare ulteriormente la tua applicazione, valuta la possibilità di esplorare funzionalità aggiuntive di Aspose.Slides, come la modifica dei layout delle diapositive o la conversione delle presentazioni in formati diversi.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Slides per .NET?**
-   - Una potente libreria per la gestione dei file PowerPoint nelle applicazioni .NET.
-2. **Come posso ottenere una prova gratuita di Aspose.Slides?**
-   - Visita il sito web di Aspose e scarica il pacchetto di prova per iniziare a utilizzarlo immediatamente.
-3. **Posso estrarre il testo da forme non SmartArt?**
-   - Sì, ma per queste forme dovrai usare metodi diversi.
-4. **Quali sono alcuni errori comuni durante l'estrazione del testo dai nodi SmartArt?**
-   - I problemi più comuni includono eccezioni di riferimento nullo e percorsi di file errati.
-5. **Come posso ottimizzare le prestazioni durante l'utilizzo di Aspose.Slides?**
-   - Utilizzare tecniche efficienti di gestione dei dati e gestire efficacemente la memoria in .NET.
+
+**Che cos'è Aspose.Slides per .NET?**  
+Una potente libreria per la gestione dei file PowerPoint nelle applicazioni .NET.
+
+**Come posso ottenere una prova gratuita di Aspose.Slides?**  
+Visita il sito web di Aspose e scarica il pacchetto di prova per iniziare a utilizzarlo immediatamente.
+
+**Posso estrarre il testo da forme non SmartArt?**  
+Sì, ma per queste forme dovrai usare metodi diversi.
+
+**Quali sono alcuni errori comuni durante l'estrazione del testo dai nodi SmartArt?**  
+I problemi più comuni includono eccezioni di riferimento nullo e percorsi di file errati.
+
+**Come posso ottimizzare le prestazioni durante l'utilizzo di Aspose.Slides?**  
+Utilizzare tecniche efficienti di gestione dei dati e gestire efficacemente la memoria in .NET.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)

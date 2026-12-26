@@ -143,16 +143,20 @@ Install-Package Aspose.Slides
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Slides for .NET？** 
-   用于在 .NET 应用程序中管理和转换 PowerPoint 演示文稿的综合库。
-2. **我可以排除嵌入特定字体吗？**
-   是的，通过在 `fontNameExcludeList`。
-3. **我一次可以转换的幻灯片数量有限制吗？**
-   没有固有限制，但性能可能因系统资源和幻灯片复杂性而异。
-4. **如何处理包含多媒体内容的演示文稿？**
-   Aspose.Slides 支持嵌入多媒体；确保正确设置资源文件的路径。
-5. **这种方法可以与 Web 应用程序集成吗？**
-   当然！HTML 输出可以直接由 Web 服务器提供，也可以集成到 Web 应用中。
+**什么是 Aspose.Slides for .NET？**  
+用于在 .NET 应用程序中管理和转换 PowerPoint 演示文稿的综合库。
+
+**我可以排除嵌入特定字体吗？**  
+是的，通过在 `fontNameExcludeList`。
+
+**我一次可以转换的幻灯片数量有限制吗？**  
+没有固有限制，但性能可能因系统资源和幻灯片复杂性而异。
+
+**如何处理包含多媒体内容的演示文稿？**  
+Aspose.Slides 支持嵌入多媒体；确保正确设置资源文件的路径。
+
+**这种方法可以与 Web 应用程序集成吗？**  
+当然！HTML 输出可以直接由 Web 服务器提供，也可以集成到 Web 应用中。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

@@ -125,20 +125,20 @@ Kini Anda memiliki keterampilan untuk memanipulasi SmartArt di PowerPoint menggu
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
 
-2. **Bisakah saya mengedit node SmartArt tanpa memengaruhi elemen lain?**
-   - Ya, dengan secara khusus menargetkan objek SmartArt dan simpul turunannya.
+**Bisakah saya mengedit node SmartArt tanpa memengaruhi elemen lain?**  
+Ya, dengan secara khusus menargetkan objek SmartArt dan simpul turunannya.
 
-3. **Bagaimana jika saya mengalami kesalahan saat mengakses node?**
-   - Pastikan bentuknya adalah objek SmartArt.
+**Bagaimana jika saya mengalami kesalahan saat mengakses node?**  
+Pastikan bentuknya adalah objek SmartArt.
 
-4. **Apakah mungkin untuk mengotomatiskan pembaruan presentasi menggunakan metode ini?**
-   - Tentu saja! Otomatiskan pembaruan berdasarkan data dalam struktur SmartArt demi efisiensi.
+**Apakah mungkin untuk mengotomatiskan pembaruan presentasi menggunakan metode ini?**  
+Tentu saja! Otomatiskan pembaruan berdasarkan data dalam struktur SmartArt demi efisiensi.
 
-5. **Di mana saya dapat menemukan sumber daya atau dukungan tambahan?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan [Forum Dukungan](https://forum.aspose.com/c/slides/11) untuk informasi lebih lanjut.
+**Di mana saya dapat menemukan sumber daya atau dukungan tambahan?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) dan [Forum Dukungan](https://forum.aspose.com/c/slides/11) untuk informasi lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

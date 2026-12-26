@@ -138,16 +138,20 @@ Készen állsz saját alakzatbélyegképek létrehozására? Próbáld ki ezt a 
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, elkezdheti egy ideiglenes licenccel vagy próbaverzióval, amely elérhető az ő oldalukon. [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal.
-2. **Hogyan kezeljem a több diából álló prezentációkat?**
-   - Hurok végig `presentation.slides` és szükség szerint alkalmazza ugyanazt a logikát minden diára.
-3. **Lehetséges képeket más fájlformátumokból kinyerni?**
-   - Az Aspose.Slides számos formátumot támogat, beleértve a PPT, PPTX és ODP formátumokat. Ennek megfelelően módosítsa a bemeneti fájlt.
-4. **Mi van, ha az alakzatom nem tartalmaz képet?**
-   - Győződjön meg arról, hogy a cél alakzat kompatibilis a képkivonással, vagy módosítsa a kódját az ilyen esetek gördülékeny kezelése érdekében.
-5. **Integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**
-   - Abszolút! Az Aspose.Slides integrálható webes alkalmazásokba a dinamikus prezentációfeldolgozás és renderelés érdekében.
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, elkezdheti egy ideiglenes licenccel vagy próbaverzióval, amely elérhető az ő oldalukon. [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal.
+
+**Hogyan kezeljem a több diából álló prezentációkat?**  
+Hurok végig `presentation.slides` és szükség szerint alkalmazza ugyanazt a logikát minden diára.
+
+**Lehetséges képeket más fájlformátumokból kinyerni?**  
+Az Aspose.Slides számos formátumot támogat, beleértve a PPT, PPTX és ODP formátumokat. Ennek megfelelően módosítsa a bemeneti fájlt.
+
+**Mi van, ha az alakzatom nem tartalmaz képet?**  
+Győződjön meg arról, hogy a cél alakzat kompatibilis a képkivonással, vagy módosítsa a kódját az ilyen esetek gördülékeny kezelése érdekében.
+
+**Integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**  
+Abszolút! Az Aspose.Slides integrálható webes alkalmazásokba a dinamikus prezentációfeldolgozás és renderelés érdekében.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)

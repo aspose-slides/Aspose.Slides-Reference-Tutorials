@@ -155,20 +155,20 @@ Prêt à vous lancer ? Mettez en œuvre ces solutions dans vos projets et const
 
 ## Section FAQ
 
-1. **Comment gérer plusieurs tableaux sur une diapositive ?**
-   - Parcourez toutes les formes comme indiqué, en gérant chaque table selon les besoins.
+**Comment gérer plusieurs tableaux sur une diapositive ?**  
+Parcourez toutes les formes comme indiqué, en gérant chaque table selon les besoins.
 
-2. **Aspose.Slides peut-il mettre à jour les graphiques dans les présentations ?**
-   - Oui, Aspose.Slides prend en charge la mise à jour des données de graphique par programmation.
+**Aspose.Slides peut-il mettre à jour les graphiques dans les présentations ?**  
+Oui, Aspose.Slides prend en charge la mise à jour des données de graphique par programmation.
 
-3. **Est-il possible de fusionner deux fichiers PowerPoint à l'aide d'Aspose.Slides ?**
-   - Absolument ! Vous pouvez ajouter des diapositives d'une présentation à une autre.
+**Est-il possible de fusionner deux fichiers PowerPoint à l'aide d'Aspose.Slides ?**  
+Absolument ! Vous pouvez ajouter des diapositives d'une présentation à une autre.
 
-4. **Que faire si je rencontre une fuite de ressources lors de l'utilisation d'Aspose.Slides ?**
-   - Assurez-vous de tout fermer `Presentation` objets après utilisation en appelant le `dispose()` méthode.
+**Que faire si je rencontre une fuite de ressources lors de l'utilisation d'Aspose.Slides ?**  
+Assurez-vous de tout fermer `Presentation` objets après utilisation en appelant le `dispose()` méthode.
 
-5. **Où puis-je trouver d’autres exemples de travail avec des tableaux PowerPoint en Java ?**
-   - Découvrez le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/).
+**Où puis-je trouver d’autres exemples de travail avec des tableaux PowerPoint en Java ?**  
+Découvrez le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/).
 
 ## Ressources
 

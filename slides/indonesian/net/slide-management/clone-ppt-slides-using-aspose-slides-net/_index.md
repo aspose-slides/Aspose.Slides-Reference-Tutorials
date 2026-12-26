@@ -134,16 +134,21 @@ Untuk kinerja optimal, pertimbangkan kiat-kiat berikut:
 Mengkloning slide dengan Aspose.Slides untuk .NET merupakan teknik yang ampuh untuk meningkatkan produktivitas Anda. Dengan mengikuti panduan ini, Anda dapat mengintegrasikan fungsionalitas ini ke dalam proyek Anda dengan lancar dan menjelajahi fitur-fitur lain yang ditawarkan oleh Aspose.Slides. Siap untuk mulai mengkloning? Terapkan langkah-langkah ini dalam proyek presentasi Anda berikutnya!
 
 ## Bagian FAQ
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Slides?**
-   - Diperlukan lingkungan pengembangan .NET yang kompatibel.
-2. **Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
-   - Optimalkan penggunaan memori dengan membuang objek dan pertimbangkan pemrosesan slide secara berkelompok.
-3. **Bisakah saya mengkloning beberapa slide sekaligus?**
-   - Ya, ulangi melalui koleksi slide untuk mengkloning beberapa slide.
-4. **Bagaimana jika slide kloningan saya memerlukan penyesuaian?**
-   - Ubah slide setelah kloning menggunakan fitur API Aspose.Slides yang kaya.
-5. **Apakah ada dukungan untuk format presentasi yang berbeda?**
-   - Aspose.Slides mendukung berbagai format, termasuk PPTX dan PDF.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Slides?**  
+Diperlukan lingkungan pengembangan .NET yang kompatibel.
+
+**Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
+Optimalkan penggunaan memori dengan membuang objek dan pertimbangkan pemrosesan slide secara berkelompok.
+
+**Bisakah saya mengkloning beberapa slide sekaligus?**  
+Ya, ulangi melalui koleksi slide untuk mengkloning beberapa slide.
+
+**Bagaimana jika slide kloningan saya memerlukan penyesuaian?**  
+Ubah slide setelah kloning menggunakan fitur API Aspose.Slides yang kaya.
+
+**Apakah ada dukungan untuk format presentasi yang berbeda?**  
+Aspose.Slides mendukung berbagai format, termasuk PPTX dan PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

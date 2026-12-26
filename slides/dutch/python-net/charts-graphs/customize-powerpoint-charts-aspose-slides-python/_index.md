@@ -185,20 +185,21 @@ Met Aspose.Slides voor Python wordt het aanpassen van diagramlegenda's en assen 
 Voor verdere verkenning kunt u zich verdiepen in de geavanceerdere functies van Aspose.Slides of experimenteren met andere diagramtypen om uw presentatievaardigheden uit te breiden.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Slides op meerdere besturingssystemen gebruiken?**
-   - Jazeker! Het is compatibel met Windows, macOS en Linux.
-   
-2. **Wat moet ik doen als de lettergrootte niet verandert zoals verwacht?**
-   - Zorg ervoor dat u het juiste legenda-object wijzigt en dat uw presentatie is opgeslagen.
 
-3. **Hoe kan ik grafiekupdates vanuit een gegevensbron automatiseren?**
-   - Overweeg om Aspose.Slides te integreren met Python-bibliotheken zoals pandas voor gegevensmanipulatie.
+**Kan ik Aspose.Slides op meerdere besturingssystemen gebruiken?**  
+Jazeker! Het is compatibel met Windows, macOS en Linux.
 
-4. **Wordt er ondersteuning geboden voor andere grafiektypen naast geclusterde kolommen?**
-   - Absoluut! Ontdek verschillende `ChartType` opties in de Aspose-documentatie.
+**Wat moet ik doen als de lettergrootte niet verandert zoals verwacht?**  
+Zorg ervoor dat u het juiste legenda-object wijzigt en dat uw presentatie is opgeslagen.
 
-5. **Wat moet ik doen als mijn licentie niet correct wordt toegepast?**
-   - Controleer of er in uw script op de juiste manier naar uw licentiebestand wordt verwezen en controleer eventuele foutmeldingen op aanwijzingen.
+**Hoe kan ik grafiekupdates vanuit een gegevensbron automatiseren?**  
+Overweeg om Aspose.Slides te integreren met Python-bibliotheken zoals pandas voor gegevensmanipulatie.
+
+**Wordt er ondersteuning geboden voor andere grafiektypen naast geclusterde kolommen?**  
+Absoluut! Ontdek verschillende `ChartType` opties in de Aspose-documentatie.
+
+**Wat moet ik doen als mijn licentie niet correct wordt toegepast?**  
+Controleer of er in uw script op de juiste manier naar uw licentiebestand wordt verwezen en controleer eventuele foutmeldingen op aanwijzingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides Python-referentie](https://reference.aspose.com/slides/python-net/)

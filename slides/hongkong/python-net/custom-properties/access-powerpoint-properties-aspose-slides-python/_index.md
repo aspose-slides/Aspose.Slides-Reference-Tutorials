@@ -129,16 +129,21 @@ print("Title : " + document_properties.title)
 請隨意嘗試提供的程式碼並將其整合到您的專案中！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個允許在 Python 環境中操作 PowerPoint 文件的函式庫。
-2. **如何獲得 Aspose.Slides 的臨時許可證？**
-   - 透過 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
-3. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
-   - 是的，您可以先免費試用。
-4. **存取簡報屬性時有哪些常見問題？**
-   - 文件路徑錯誤和庫安裝問題。
-5. **如何將 Aspose.Slides 整合到我現有的 Python 專案中？**
-   - 透過 pip 安裝並按照本指南中概述的設定步驟進行操作。
+
+**什麼是 Aspose.Slides for Python？**  
+一個允許在 Python 環境中操作 PowerPoint 文件的函式庫。
+
+**如何獲得 Aspose.Slides 的臨時許可證？**  
+透過 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
+
+**我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，您可以先免費試用。
+
+**存取簡報屬性時有哪些常見問題？**  
+文件路徑錯誤和庫安裝問題。
+
+**如何將 Aspose.Slides 整合到我現有的 Python 專案中？**  
+透過 pip 安裝並按照本指南中概述的設定步驟進行操作。
 
 ## 資源
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)

@@ -111,16 +111,21 @@ Panduan ini telah menunjukkan kepada Anda cara menggunakan Aspose.Slides untuk P
 Siap mengotomatiskan pembaruan PowerPoint Anda? Terapkan langkah-langkah ini hari ini dan lihat peningkatan produktivitas!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka untuk manipulasi terprogram berkas PowerPoint.
-2. **Bisakah saya memanipulasi grafik menggunakan Aspose.Slides?**
-   - Ya, grafik juga dapat dikelola dengan pustaka ini.
-3. **Apakah ada batasan berapa banyak slide yang dapat diproses?**
-   - Batasannya secara umum ditentukan oleh memori sistem dan daya pemrosesan.
-4. **Bagaimana cara menangani beberapa tabel dalam satu slide?**
-   - Gunakan loop bersarang untuk mengulang setiap tabel dalam slide.
-5. **Bagaimana jika format file presentasi saya bukan PPTX?**
-   - Aspose.Slides mendukung berbagai format, tetapi alat konversi mungkin diperlukan untuk file non-PPTX.
+
+**Apa itu Aspose.Slides?**  
+Pustaka untuk manipulasi terprogram berkas PowerPoint.
+
+**Bisakah saya memanipulasi grafik menggunakan Aspose.Slides?**  
+Ya, grafik juga dapat dikelola dengan pustaka ini.
+
+**Apakah ada batasan berapa banyak slide yang dapat diproses?**  
+Batasannya secara umum ditentukan oleh memori sistem dan daya pemrosesan.
+
+**Bagaimana cara menangani beberapa tabel dalam satu slide?**  
+Gunakan loop bersarang untuk mengulang setiap tabel dalam slide.
+
+**Bagaimana jika format file presentasi saya bukan PPTX?**  
+Aspose.Slides mendukung berbagai format, tetapi alat konversi mungkin diperlukan untuk file non-PPTX.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

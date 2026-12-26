@@ -181,14 +181,17 @@ Kísérletezz különböző táblázatstílusokkal és elrendezésekkel, integr�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy könyvtár, amellyel programozottan hozhat létre, módosíthat és konvertálhat prezentációkat Java nyelven.
-2. **Hogyan telepíthetem az Aspose.Slides-t Maven használatával?**
-   - Adja hozzá a megadott függőségi kódrészletet a `pom.xml`.
-3. **Megváltoztathatom a szegély színét a piroson kívül?**
-   - Igen, használom `setColor()` bármilyen kívánt színértékkel.
-4. **Milyen gyakori felhasználási módjai vannak a táblázat celláinak egyesítésének?**
-   - A cellák egyesítése hasznos fejlécek létrehozásához vagy információk több oszlopban/sorban történő egyesítéséhez.
+**Mi az Aspose.Slides Java-hoz?**  
+Egy könyvtár, amellyel programozottan hozhat létre, módosíthat és konvertálhat prezentációkat Java nyelven.
+
+**Hogyan telepíthetem az Aspose.Slides-t Maven használatával?**  
+Adja hozzá a megadott függőségi kódrészletet a `pom.xml`.
+
+**Megváltoztathatom a szegély színét a piroson kívül?**  
+Igen, használom `setColor()` bármilyen kívánt színértékkel.
+
+**Milyen gyakori felhasználási módjai vannak a táblázat celláinak egyesítésének?**  
+A cellák egyesítése hasznos fejlécek létrehozásához vagy információk több oszlopban/sorban történő egyesítéséhez.
 
 ## Kulcsszóajánlások
 - "Aspose.Slides Java-hoz"

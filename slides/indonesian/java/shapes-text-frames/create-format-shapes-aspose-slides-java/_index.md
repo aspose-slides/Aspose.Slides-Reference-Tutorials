@@ -199,10 +199,11 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Sli
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Slides di Java?**
-   - Otomatisasi pembuatan, pengeditan, dan pengelolaan presentasi dalam aplikasi Java.
-2. **Bisakah saya membuat tata letak slide yang rumit menggunakan Aspose.Slides?**
-   - Ya, Anda dapat membuat desain slide yang rumit dengan menggabungkan berbagai bentuk,
+**Apa kegunaan utama Aspose.Slides di Java?**  
+Otomatisasi pembuatan, pengeditan, dan pengelolaan presentasi dalam aplikasi Java.
+
+**Bisakah saya membuat tata letak slide yang rumit menggunakan Aspose.Slides?**  
+Ya, Anda dapat membuat desain slide yang rumit dengan menggabungkan berbagai bentuk,
 
 ## Rekomendasi Kata Kunci
 - "Aspose.Slides untuk Java"

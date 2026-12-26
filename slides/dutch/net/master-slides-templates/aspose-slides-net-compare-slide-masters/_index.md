@@ -137,20 +137,20 @@ Experimenteer met de extra functies van Aspose.Slides, zoals het samenvoegen van
 
 ## FAQ-sectie
 
-1. **Kan ik ook dia-indelingen vergelijken?**
-   - Ja, u kunt deze aanpak uitbreiden om dia-indelingen te vergelijken door over meerdere dia's te itereren. `presentation.Slides` in plaats van `Masters`.
+**Kan ik ook dia-indelingen vergelijken?**  
+Ja, u kunt deze aanpak uitbreiden om dia-indelingen te vergelijken door over meerdere dia's te itereren. `presentation.Slides` in plaats van `Masters`.
 
-2. **Wat als mijn presentaties met een wachtwoord zijn beveiligd?**
-   - Gebruik de `LoadOptions` parameter in de `Presentation` constructor om een wachtwoord te verstrekken.
+**Wat als mijn presentaties met een wachtwoord zijn beveiligd?**  
+Gebruik de `LoadOptions` parameter in de `Presentation` constructor om een wachtwoord te verstrekken.
 
-3. **Hoe ga ik om met verschillen in diamasters?**
-   - Overweeg om een gedetailleerd rapport te genereren waarin de verschillen worden benadrukt, zodat u ze handmatig kunt beoordelen.
+**Hoe ga ik om met verschillen in diamasters?**  
+Overweeg om een gedetailleerd rapport te genereren waarin de verschillen worden benadrukt, zodat u ze handmatig kunt beoordelen.
 
-4. **Is Aspose.Slides gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar om de volledige functionaliteit te kunnen gebruiken, hebt u een licentie nodig.
+**Is Aspose.Slides gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar om de volledige functionaliteit te kunnen gebruiken, hebt u een licentie nodig.
 
-5. **Kan deze code aangepast worden voor webapplicaties?**
-   - Absoluut! Deze logica kan worden geïntegreerd in ASP.NET of andere .NET-gebaseerde webframeworks.
+**Kan deze code aangepast worden voor webapplicaties?**  
+Absoluut! Deze logica kan worden geïntegreerd in ASP.NET of andere .NET-gebaseerde webframeworks.
 
 ## Bronnen
 

@@ -140,16 +140,20 @@ Anda kini telah mempelajari cara menghapus baris dan kolom tertentu dari tabel d
 
 ## Bagian FAQ
 
-1. **Berapa durasi lisensi default untuk Aspose.Slides?**
-   - Lisensi sementara dapat digunakan tanpa batasan selama 30 hari.
-2. **Bisakah saya menggunakan Aspose.Slides di beberapa mesin?**
-   - Ya, selama Anda memiliki kunci lisensi yang valid yang mendukung kasus penggunaan Anda.
-3. **Bagaimana cara menangani presentasi besar secara efisien?**
-   - Proses slide secara bertahap dan kelola memori dengan menutup objek saat selesai.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**
-   - Mendukung sebagian besar versi terkini, tetapi periksa dokumentasi untuk detail kompatibilitas.
-5. **Apa yang harus saya lakukan jika baris atau kolom tidak terhapus seperti yang diharapkan?**
-   - Verifikasi indeks dan pastikan tabel ada pada slide Anda sebelum mencoba modifikasi.
+**Berapa durasi lisensi default untuk Aspose.Slides?**  
+Lisensi sementara dapat digunakan tanpa batasan selama 30 hari.
+
+**Bisakah saya menggunakan Aspose.Slides di beberapa mesin?**  
+Ya, selama Anda memiliki kunci lisensi yang valid yang mendukung kasus penggunaan Anda.
+
+**Bagaimana cara menangani presentasi besar secara efisien?**  
+Proses slide secara bertahap dan kelola memori dengan menutup objek saat selesai.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi PowerPoint?**  
+Mendukung sebagian besar versi terkini, tetapi periksa dokumentasi untuk detail kompatibilitas.
+
+**Apa yang harus saya lakukan jika baris atau kolom tidak terhapus seperti yang diharapkan?**  
+Verifikasi indeks dan pastikan tabel ada pada slide Anda sebelum mencoba modifikasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

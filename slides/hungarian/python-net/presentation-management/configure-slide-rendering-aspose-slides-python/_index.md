@@ -144,16 +144,21 @@ Ebben az oktatóanyagban megtanultad, hogyan konfigurálhatod a diarenderelési 
 **Cselekvésre ösztönzés**Próbáld ki ezeket a technikákat a mai projektjeidben! Oszd meg a tapasztalataidat és a felmerült kihívásokat.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
-2. **Módosíthatom a betűtípus-beállításokat csak bizonyos diákra vonatkozóan?**
-   - Igen, a renderelési beállítások diánként, az egyes diákat kezelő cikluson belül legyenek alkalmazva.
-3. **Milyen gyakori problémák merülnek fel diák képeinek mentésekor?**
-   - Győződjön meg arról, hogy léteznek elérési utak, és ellenőrizze, hogy rendelkezik-e írási jogosultságokkal a kimeneti könyvtárban.
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**
-   - Látogasson el a hivatalos weboldalra, és igényeljen 30 napos ingyenes próbaverziót.
-5. **Renderelhetek diákat képformátumon kívül más formátumba is?**
-   - Mindenképpen érdemes lehet olyan lehetőségeket is felfedezni, mint a PDF exportálása `pres.save()` különböző formátumokkal.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` hogy hozzáadd a projektedhez.
+
+**Módosíthatom a betűtípus-beállításokat csak bizonyos diákra vonatkozóan?**  
+Igen, a renderelési beállítások diánként, az egyes diákat kezelő cikluson belül legyenek alkalmazva.
+
+**Milyen gyakori problémák merülnek fel diák képeinek mentésekor?**  
+Győződjön meg arról, hogy léteznek elérési utak, és ellenőrizze, hogy rendelkezik-e írási jogosultságokkal a kimeneti könyvtárban.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?**  
+Látogasson el a hivatalos weboldalra, és igényeljen 30 napos ingyenes próbaverziót.
+
+**Renderelhetek diákat képformátumon kívül más formátumba is?**  
+Mindenképpen érdemes lehet olyan lehetőségeket is felfedezni, mint a PDF exportálása `pres.save()` különböző formátumokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

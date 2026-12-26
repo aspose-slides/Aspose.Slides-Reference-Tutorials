@@ -116,16 +116,21 @@ Vous savez maintenant comment définir la position de l'axe horizontal d'un grap
 Testez différents types et configurations de graphiques pour trouver celui qui répond le mieux à vos besoins. N'hésitez pas à explorer d'autres fonctionnalités d'Aspose.Slides pour améliorer vos présentations.
 
 ## Section FAQ
-1. **Puis-je définir la position de l'axe sur n'importe quel type de graphique ?**
-   - Oui, cette fonctionnalité est applicable à différents types de graphiques pris en charge par Aspose.Slides.
-2. **Que faire si mes modifications n’apparaissent pas dans la présentation enregistrée ?**
-   - Assurez-vous d'enregistrer la présentation en utilisant `pres.save()` après avoir effectué vos modifications.
-3. **Comment gérer efficacement de grandes présentations ?**
-   - Utilisez des pratiques de gestion des données efficaces et éliminez les objets lorsqu'ils ne sont plus nécessaires.
-4. **Puis-je intégrer Aspose.Slides avec d’autres bibliothèques Java ?**
-   - Absolument, Aspose.Slides peut être parfaitement intégré à d’autres outils et frameworks Java.
-5. **Où puis-je trouver d’autres exemples de personnalisation de graphiques ?**
-   - Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des exemples de code supplémentaires.
+
+**Puis-je définir la position de l'axe sur n'importe quel type de graphique ?**  
+Oui, cette fonctionnalité est applicable à différents types de graphiques pris en charge par Aspose.Slides.
+
+**Que faire si mes modifications n’apparaissent pas dans la présentation enregistrée ?**  
+Assurez-vous d'enregistrer la présentation en utilisant `pres.save()` après avoir effectué vos modifications.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Utilisez des pratiques de gestion des données efficaces et éliminez les objets lorsqu'ils ne sont plus nécessaires.
+
+**Puis-je intégrer Aspose.Slides avec d’autres bibliothèques Java ?**  
+Absolument, Aspose.Slides peut être parfaitement intégré à d’autres outils et frameworks Java.
+
+**Où puis-je trouver d’autres exemples de personnalisation de graphiques ?**  
+Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides détaillés et des exemples de code supplémentaires.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)

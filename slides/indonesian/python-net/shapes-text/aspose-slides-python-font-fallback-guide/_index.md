@@ -128,16 +128,20 @@ Selanjutnya, jelajahi fitur-fitur Aspose.Slides lainnya untuk lebih menyempurnak
 
 ## Bagian FAQ
 
-1. **Apa itu aturan fallback font?**
-   - Ini memastikan font alternatif digunakan jika karakter tertentu tidak tersedia dalam font utama.
-2. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides`.
-3. **Bisakah saya menggunakan beberapa font dalam aturan fallback yang tunggal?**
-   - Ya, Anda dapat menentukan beberapa font yang dipisahkan dengan koma.
-4. **Bagaimana jika presentasi saya tidak ditampilkan dengan benar setelah menerapkan aturan ini?**
-   - Periksa kembali rentang Unicode dan pastikan font yang Anda tentukan telah terinstal pada sistem.
-5. **Bagaimana cara mengelola kinerja dengan presentasi besar?**
-   - Optimalkan penggunaan font dan kelola sumber daya memori secara efisien.
+**Apa itu aturan fallback font?**  
+Ini memastikan font alternatif digunakan jika karakter tertentu tidak tersedia dalam font utama.
+
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides`.
+
+**Bisakah saya menggunakan beberapa font dalam aturan fallback yang tunggal?**  
+Ya, Anda dapat menentukan beberapa font yang dipisahkan dengan koma.
+
+**Bagaimana jika presentasi saya tidak ditampilkan dengan benar setelah menerapkan aturan ini?**  
+Periksa kembali rentang Unicode dan pastikan font yang Anda tentukan telah terinstal pada sistem.
+
+**Bagaimana cara mengelola kinerja dengan presentasi besar?**  
+Optimalkan penggunaan font dan kelola sumber daya memori secara efisien.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

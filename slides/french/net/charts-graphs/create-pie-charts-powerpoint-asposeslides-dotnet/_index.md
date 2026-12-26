@@ -181,9 +181,12 @@ Vous maîtrisez désormais les bases de la création et de la configuration de g
 - Partagez vos créations pour démontrer la puissance de la visualisation automatisée des données.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Slides gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit. Pour une utilisation prolongée, pensez à acheter une licence.
-2. **Comment personnaliser les couleurs des graphiques dans les graphiques à secteurs ?**
-   - Utiliser `IsColorVaried` sur le `ParentSeriesGroup` pour permettre des couleurs de tranches variées.
-3. **Que faire si ma présentation est lente lors de la gestion de nombreux graphiques ?**
-   - Optimisez en réduisant la complexité des données et en réutilisant les objets graphiques lorsque cela est possible.
+
+**Puis-je utiliser Aspose.Slides gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit. Pour une utilisation prolongée, pensez à acheter une licence.
+
+**Comment personnaliser les couleurs des graphiques dans les graphiques à secteurs ?**  
+Utiliser `IsColorVaried` sur le `ParentSeriesGroup` pour permettre des couleurs de tranches variées.
+
+**Que faire si ma présentation est lente lors de la gestion de nombreux graphiques ?**  
+Optimisez en réduisant la complexité des données et en réutilisant les objets graphiques lorsque cela est possible.

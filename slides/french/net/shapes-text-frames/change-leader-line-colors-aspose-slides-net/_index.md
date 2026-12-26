@@ -139,16 +139,20 @@ Prêt à essayer ? Mettez cette solution en œuvre dans votre prochaine présen
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Slides pour .NET ?** 
-   Il s'agit d'une bibliothèque permettant de créer et de manipuler par programmation des présentations PowerPoint.
-2. **Puis-je modifier les couleurs d’autres éléments du graphique avec Aspose.Slides ?**
-   Oui, vous pouvez personnaliser divers éléments du graphique tels que les points de données, les axes, etc.
-3. **Existe-t-il un support pour .NET Core ?**
-   Oui, Aspose.Slides prend en charge .NET Standard, compatible avec les projets .NET Core.
-4. **Comment puis-je demander un permis temporaire ?**
-   Visite [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
-5. **Quelle est la configuration système requise pour exécuter Aspose.Slides ?**
-   Assurez-vous que votre environnement de développement prend en charge .NET Framework ou .NET Core, selon le cas.
+**À quoi sert Aspose.Slides pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de créer et de manipuler par programmation des présentations PowerPoint.
+
+**Puis-je modifier les couleurs d’autres éléments du graphique avec Aspose.Slides ?**  
+Oui, vous pouvez personnaliser divers éléments du graphique tels que les points de données, les axes, etc.
+
+**Existe-t-il un support pour .NET Core ?**  
+Oui, Aspose.Slides prend en charge .NET Standard, compatible avec les projets .NET Core.
+
+**Comment puis-je demander un permis temporaire ?**  
+Visite [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**Quelle est la configuration système requise pour exécuter Aspose.Slides ?**  
+Assurez-vous que votre environnement de développement prend en charge .NET Framework ou .NET Core, selon le cas.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

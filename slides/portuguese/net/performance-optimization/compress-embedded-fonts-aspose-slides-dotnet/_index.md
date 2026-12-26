@@ -120,16 +120,21 @@ Este guia demonstrou como compactar fontes incorporadas usando o Aspose.Slides p
 Pronto para otimizar ainda mais? Experimente diferentes apresentações e simplifique seu fluxo de trabalho.
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides .NET?**
-   - É uma biblioteca poderosa para gerenciar apresentações do PowerPoint em aplicativos .NET, permitindo a manipulação de conteúdo, slides e recursos incorporados, como fontes.
-2. **Como a compactação de fontes melhora o desempenho da apresentação?**
-   - Ao reduzir o tamanho do arquivo, ele melhora o tempo de carregamento e garante a compatibilidade entre dispositivos com armazenamento limitado.
-3. **Posso compactar fontes em PDFs usando o Aspose.Slides .NET?**
-   - Embora o Aspose.Slides seja para arquivos do PowerPoint, considere o Aspose.PDF para tarefas semelhantes com documentos PDF.
-4. **A compressão de fontes é sem perdas?**
-   - Sim, a qualidade das fontes permanece intacta; apenas o método de armazenamento muda para reduzir o tamanho.
-5. **Quais são alguns problemas comuns ao compactar fontes?**
-   - Caminhos de arquivo incorretos ou versões desatualizadas da biblioteca podem causar erros. Sempre verifique sua configuração e certifique-se de ter as atualizações mais recentes.
+
+**Para que é usado o Aspose.Slides .NET?**  
+É uma biblioteca poderosa para gerenciar apresentações do PowerPoint em aplicativos .NET, permitindo a manipulação de conteúdo, slides e recursos incorporados, como fontes.
+
+**Como a compactação de fontes melhora o desempenho da apresentação?**  
+Ao reduzir o tamanho do arquivo, ele melhora o tempo de carregamento e garante a compatibilidade entre dispositivos com armazenamento limitado.
+
+**Posso compactar fontes em PDFs usando o Aspose.Slides .NET?**  
+Embora o Aspose.Slides seja para arquivos do PowerPoint, considere o Aspose.PDF para tarefas semelhantes com documentos PDF.
+
+**A compressão de fontes é sem perdas?**  
+Sim, a qualidade das fontes permanece intacta; apenas o método de armazenamento muda para reduzir o tamanho.
+
+**Quais são alguns problemas comuns ao compactar fontes?**  
+Caminhos de arquivo incorretos ou versões desatualizadas da biblioteca podem causar erros. Sempre verifique sua configuração e certifique-se de ter as atualizações mais recentes.
 
 ## Recursos
 - [Documentação do Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

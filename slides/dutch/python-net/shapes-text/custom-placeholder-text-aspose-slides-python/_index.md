@@ -134,16 +134,21 @@ Deze handleiding behandelt hoe je aangepaste tijdelijke tekst toevoegt aan Power
 Probeer deze oplossingen eens in uw volgende presentatieproject!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Slides voor Python?**
-   - Een krachtige bibliotheek om PowerPoint-presentaties te maken, wijzigen en converteren met Python.
-2. **Hoe kan ik aan de slag met Aspose.Slides?**
-   - Begin met de installatie via pip: `pip install aspose.slides`.
-3. **Kan ik aangepaste tekst toevoegen aan elk type tijdelijke aanduiding?**
-   - Ja, u kunt verschillende typen tijdelijke aanduidingen targeten, zoals titels en ondertitels.
-4. **Wat zijn de licentieopties voor Aspose.Slides?**
-   - Mogelijke opties zijn een gratis proefperiode, tijdelijke licenties ter evaluatie of de aanschaf van een abonnement voor uitgebreid gebruik.
-5. **Hoe werk ik efficiënt met grote presentaties in Python?**
-   - Optimaliseer uw script door bronnen zorgvuldig te beheren en efficiënte coderingsmethoden te gebruiken.
+
+**Wat is Aspose.Slides voor Python?**  
+Een krachtige bibliotheek om PowerPoint-presentaties te maken, wijzigen en converteren met Python.
+
+**Hoe kan ik aan de slag met Aspose.Slides?**  
+Begin met de installatie via pip: `pip install aspose.slides`.
+
+**Kan ik aangepaste tekst toevoegen aan elk type tijdelijke aanduiding?**  
+Ja, u kunt verschillende typen tijdelijke aanduidingen targeten, zoals titels en ondertitels.
+
+**Wat zijn de licentieopties voor Aspose.Slides?**  
+Mogelijke opties zijn een gratis proefperiode, tijdelijke licenties ter evaluatie of de aanschaf van een abonnement voor uitgebreid gebruik.
+
+**Hoe werk ik efficiënt met grote presentaties in Python?**  
+Optimaliseer uw script door bronnen zorgvuldig te beheren en efficiënte coderingsmethoden te gebruiken.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

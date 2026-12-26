@@ -139,16 +139,20 @@ Alkalmazd ezt a megoldást a következő projektedben. Ha bármilyen problémáb
 
 ## GYIK szekció
 
-1. **Hogyan csak bizonyos rejtett diákat jeleníthetek meg?**
-   - Az Aspose.Slides lehetővé teszi az összes rejtett dia globális engedélyezését. A szelektív belefoglaláshoz érdemes megfontolni a diák manuális kezelését.
-2. **Automatizálható ez a folyamat kötegelt módban?**
-   - Igen, automatizálja több PPTX fájl konvertálását egy könyvtáron keresztüli iterációval, és ugyanazon logika alkalmazásával minden fájlra.
-3. **Mi van, ha licencelési problémákba ütközöm az értékelés során?**
-   - Győződjön meg arról, hogy a licence megfelelően van beállítva a következővel: `License` osztályban, vagy fontolja meg egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
-4. **Hogyan szabhatom testre a PDF kimeneti minőségét?**
-   - Fedezzen fel másokat `PdfOptions` beállítások, mint például a JPEG minőség és a megfelelőségi szint, a kimenet igény szerinti testreszabásához.
-5. **Vannak-e fájlméret-korlátozások a diák konvertálásakor?**
-   - Az Aspose.Slides hatékonyan kezeli a nagy fájlokat, de mindig győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik az optimális teljesítményhez.
+**Hogyan csak bizonyos rejtett diákat jeleníthetek meg?**  
+Az Aspose.Slides lehetővé teszi az összes rejtett dia globális engedélyezését. A szelektív belefoglaláshoz érdemes megfontolni a diák manuális kezelését.
+
+**Automatizálható ez a folyamat kötegelt módban?**  
+Igen, automatizálja több PPTX fájl konvertálását egy könyvtáron keresztüli iterációval, és ugyanazon logika alkalmazásával minden fájlra.
+
+**Mi van, ha licencelési problémákba ütközöm az értékelés során?**  
+Győződjön meg arról, hogy a licence megfelelően van beállítva a következővel: `License` osztályban, vagy fontolja meg egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
+
+**Hogyan szabhatom testre a PDF kimeneti minőségét?**  
+Fedezzen fel másokat `PdfOptions` beállítások, mint például a JPEG minőség és a megfelelőségi szint, a kimenet igény szerinti testreszabásához.
+
+**Vannak-e fájlméret-korlátozások a diák konvertálásakor?**  
+Az Aspose.Slides hatékonyan kezeli a nagy fájlokat, de mindig győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik az optimális teljesítményhez.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

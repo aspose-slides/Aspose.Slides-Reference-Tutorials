@@ -147,16 +147,20 @@ Siguiendo esta guía, aprendiste a implementar el reemplazo de fuentes basado en
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el reemplazo de fuentes basado en reglas?**
-   - Le permite especificar fuentes de respaldo para cuando las fuentes originales no sean accesibles, lo que garantiza un formato consistente.
-2. **¿Cómo instalo Aspose.Slides para Python?**
-   - Utilice pip: `pip install aspose.slides`.
-3. **¿Puedo reemplazar varias fuentes a la vez?**
-   - Sí, crear y agregar múltiples `FontSubstRule` objetos a su colección de reglas.
-4. **¿Qué sucede si la fuente de destino tampoco está disponible?**
-   - Si no se puede acceder a las fuentes de origen ni de destino, Aspose.Slides utilizará una fuente del sistema predeterminada.
-5. **¿Existe un límite en la cantidad de reglas de sustitución que puedo crear?**
-   - No existe un límite explícito, pero el rendimiento puede verse afectado por una cantidad excesiva de reglas complejas.
+**¿Qué es el reemplazo de fuentes basado en reglas?**  
+Le permite especificar fuentes de respaldo para cuando las fuentes originales no sean accesibles, lo que garantiza un formato consistente.
+
+**¿Cómo instalo Aspose.Slides para Python?**  
+Utilice pip: `pip install aspose.slides`.
+
+**¿Puedo reemplazar varias fuentes a la vez?**  
+Sí, crear y agregar múltiples `FontSubstRule` objetos a su colección de reglas.
+
+**¿Qué sucede si la fuente de destino tampoco está disponible?**  
+Si no se puede acceder a las fuentes de origen ni de destino, Aspose.Slides utilizará una fuente del sistema predeterminada.
+
+**¿Existe un límite en la cantidad de reglas de sustitución que puedo crear?**  
+No existe un límite explícito, pero el rendimiento puede verse afectado por una cantidad excesiva de reglas complejas.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

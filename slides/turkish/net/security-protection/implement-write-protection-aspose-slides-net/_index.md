@@ -141,16 +141,20 @@ PowerPoint dosyalarınızı güvenceye almaya hazır mısınız? Çözümü bug�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-   - Evet, deneme sürümünü şu adresten indirebilirsiniz: [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/net/).
-2. **Aspose.Slides hangi dosya formatlarını destekler?**
-   - PPT ve PPTX dahil olmak üzere çeşitli PowerPoint formatlarını destekler.
-3. **Yazma korumasını nasıl kaldırabilirim?**
-   - Kullanın `SetWriteProtection` erişimi değiştirmek için boş bir dize veya farklı bir parola içeren yöntem.
-4. **Slayt sayısında bir sınırlama var mı?**
-   - Aspose.Slides, çok sayıda slayt içeren sunumları destekler; ancak performans kaynaklara bağlı olarak değişebilir.
-5. **Aspose.Slides'ı mevcut .NET uygulamalarına entegre edebilir miyim?**
-   - Kesinlikle! Herhangi bir .NET uygulamasıyla sorunsuz bir şekilde entegre olur.
+**Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Evet, deneme sürümünü şu adresten indirebilirsiniz: [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/net/).
+
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPT ve PPTX dahil olmak üzere çeşitli PowerPoint formatlarını destekler.
+
+**Yazma korumasını nasıl kaldırabilirim?**  
+Kullanın `SetWriteProtection` erişimi değiştirmek için boş bir dize veya farklı bir parola içeren yöntem.
+
+**Slayt sayısında bir sınırlama var mı?**  
+Aspose.Slides, çok sayıda slayt içeren sunumları destekler; ancak performans kaynaklara bağlı olarak değişebilir.
+
+**Aspose.Slides'ı mevcut .NET uygulamalarına entegre edebilir miyim?**  
+Kesinlikle! Herhangi bir .NET uygulamasıyla sorunsuz bir şekilde entegre olur.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

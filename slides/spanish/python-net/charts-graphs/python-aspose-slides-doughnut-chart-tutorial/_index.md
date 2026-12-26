@@ -157,16 +157,21 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 Siguiendo esta guía, aprendiste a crear gráficos de anillos dinámicos con Aspose.Slides para Python. Estas visualizaciones pueden mejorar tus presentaciones, haciendo que los datos sean más fáciles de digerir y atractivos. Continúa explorando las funciones de la biblioteca para personalizar y optimizar aún más tus gráficos.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Slides sin comprar una licencia?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita para fines de evaluación.
-2. **¿Cómo cambio los colores de los gráficos en Aspose.Slides?**
-   - Utilice el `fill_format` propiedad para establecer el color deseado para los elementos del gráfico.
-3. **¿Es posible exportar gráficos como imágenes?**
-   - Sí, puedes renderizar diapositivas que contengan gráficos en formatos de imagen utilizando las capacidades de renderizado de la biblioteca.
-4. **¿Cuáles son algunos problemas comunes al agregar gráficos?**
-   - Asegúrese de que todos los puntos de datos y categorías se hayan agregado correctamente antes de intentar guardar o mostrar su gráfico.
-5. **¿Puedo integrar Aspose.Slides con otras bibliotecas de Python?**
-   - ¡Por supuesto! Puedes usarlo junto con bibliotecas como Pandas para optimizar la manipulación de datos.
+
+**¿Puedo usar Aspose.Slides sin comprar una licencia?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para fines de evaluación.
+
+**¿Cómo cambio los colores de los gráficos en Aspose.Slides?**  
+Utilice el `fill_format` propiedad para establecer el color deseado para los elementos del gráfico.
+
+**¿Es posible exportar gráficos como imágenes?**  
+Sí, puedes renderizar diapositivas que contengan gráficos en formatos de imagen utilizando las capacidades de renderizado de la biblioteca.
+
+**¿Cuáles son algunos problemas comunes al agregar gráficos?**  
+Asegúrese de que todos los puntos de datos y categorías se hayan agregado correctamente antes de intentar guardar o mostrar su gráfico.
+
+**¿Puedo integrar Aspose.Slides con otras bibliotecas de Python?**  
+¡Por supuesto! Puedes usarlo junto con bibliotecas como Pandas para optimizar la manipulación de datos.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

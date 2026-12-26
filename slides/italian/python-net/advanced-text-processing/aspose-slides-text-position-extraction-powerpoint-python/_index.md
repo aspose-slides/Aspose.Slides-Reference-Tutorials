@@ -132,20 +132,20 @@ Pronti ad approfondire? Provate a implementare questa soluzione con un file Powe
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Slides per Python?**
-   - Utilizzo `pip install aspose.slides` per iniziare.
+**Come faccio a installare Aspose.Slides per Python?**  
+Utilizzo `pip install aspose.slides` per iniziare.
 
-2. **Cos'è una licenza temporanea e come posso ottenerne una?**
-   - Una licenza temporanea consente l'accesso completo alle funzionalità senza restrizioni. Richiedila tramite [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/).
+**Cos'è una licenza temporanea e come posso ottenerne una?**  
+Una licenza temporanea consente l'accesso completo alle funzionalità senza restrizioni. Richiedila tramite [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Posso estrarre le coordinate da più diapositive?**
-   - Sì, ripeti `presentation.slides` per elaborare ogni diapositiva singolarmente.
+**Posso estrarre le coordinate da più diapositive?**  
+Sì, ripeti `presentation.slides` per elaborare ogni diapositiva singolarmente.
 
-4. **Cosa succede se l'indice della forma del testo non è corretto?**
-   - Ricontrolla la struttura della tua presentazione e modifica di conseguenza gli indici.
+**Cosa succede se l'indice della forma del testo non è corretto?**  
+Ricontrolla la struttura della tua presentazione e modifica di conseguenza gli indici.
 
-5. **Ci sono limitazioni nell'estrazione delle coordinate con Aspose.Slides?**
-   - Anche se potente, assicurati di avere una licenza valida per usufruire di tutte le funzionalità anche dopo il periodo di prova.
+**Ci sono limitazioni nell'estrazione delle coordinate con Aspose.Slides?**  
+Anche se potente, assicurati di avere una licenza valida per usufruire di tutte le funzionalità anche dopo il periodo di prova.
 
 ## Risorse
 

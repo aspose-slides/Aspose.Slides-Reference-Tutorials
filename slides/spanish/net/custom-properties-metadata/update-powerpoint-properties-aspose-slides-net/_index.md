@@ -172,20 +172,20 @@ Has aprendido a actualizar eficientemente las propiedades de PowerPoint con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes comenzar con una prueba gratuita y solicitar una licencia temporal para realizar pruebas extendidas.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes comenzar con una prueba gratuita y solicitar una licencia temporal para realizar pruebas extendidas.
 
-2. **¿Qué formatos de archivos admite Aspose.Slides?**
-   - Admite varios formatos de presentación, incluidos PPTX, ODP y más.
+**¿Qué formatos de archivos admite Aspose.Slides?**  
+Admite varios formatos de presentación, incluidos PPTX, ODP y más.
 
-3. **¿Cómo manejo los errores de licencia en mi código?**
-   - Asegúrese de que su archivo de licencia esté referenciado e inicializado correctamente antes de utilizar cualquier función de la biblioteca.
+**¿Cómo manejo los errores de licencia en mi código?**  
+Asegúrese de que su archivo de licencia esté referenciado e inicializado correctamente antes de utilizar cualquier función de la biblioteca.
 
-4. **¿Puedo usar Aspose.Slides con otras aplicaciones .NET?**
-   - Sí, es compatible con varios entornos .NET como .NET Core y .NET 5/6.
+**¿Puedo usar Aspose.Slides con otras aplicaciones .NET?**  
+Sí, es compatible con varios entornos .NET como .NET Core y .NET 5/6.
 
-5. **¿Dónde puedo encontrar documentación más detallada sobre Aspose.Slides?**
-   - Visita la página oficial [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para guías completas y ejemplos.
+**¿Dónde puedo encontrar documentación más detallada sobre Aspose.Slides?**  
+Visita la página oficial [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** Explora más en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

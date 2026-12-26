@@ -152,16 +152,21 @@ Agora, você já deve estar familiarizado com a implementação de preenchimento
 Para explorar mais os recursos do Aspose.Slides, considere experimentar outros recursos, como animações ou transições.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal benefício de usar o Aspose.Slides?**
-   - Ele fornece uma API abrangente para criar e manipular arquivos do PowerPoint programaticamente.
-2. **Posso aplicar padrões a formas diferentes de retângulos?**
-   - Sim, os preenchimentos de padrão podem ser aplicados a qualquer tipo de forma suportada pelo Aspose.Slides.
-3. **E se minha apresentação não for salva corretamente?**
-   - Verifique se os caminhos dos arquivos estão corretos e certifique-se de que você tenha as permissões de gravação necessárias.
-4. **Como posso alterar o estilo do padrão dinamicamente?**
-   - Use propriedades como `PatternFormat.PatternStyle` para definir estilos diferentes programaticamente.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Slides?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) para guias detalhados e exemplos de código.
+
+**Qual é o principal benefício de usar o Aspose.Slides?**  
+Ele fornece uma API abrangente para criar e manipular arquivos do PowerPoint programaticamente.
+
+**Posso aplicar padrões a formas diferentes de retângulos?**  
+Sim, os preenchimentos de padrão podem ser aplicados a qualquer tipo de forma suportada pelo Aspose.Slides.
+
+**E se minha apresentação não for salva corretamente?**  
+Verifique se os caminhos dos arquivos estão corretos e certifique-se de que você tenha as permissões de gravação necessárias.
+
+**Como posso alterar o estilo do padrão dinamicamente?**  
+Use propriedades como `PatternFormat.PatternStyle` para definir estilos diferentes programaticamente.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Slides?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/slides/net/) para guias detalhados e exemplos de código.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

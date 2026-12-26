@@ -169,13 +169,18 @@ Bu eğitimde, Aspose.Slides Python kullanarak bir sunumda şekiller oluşturmay�
 Aspose.Slides for Python'ın yeteneklerini daha fazla keşfetmek için, kütüphanede bulunan farklı şekil türlerini ve animasyon efektlerini denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Python için Aspose.Slides nedir?**  
-   Python'da sunumları yönetmek ve düzenlemek için güçlü bir kütüphane.
-2. **Python için Aspose.Slides'ı nasıl yüklerim?**  
-   Kullanmak `pip install aspose.slides`.
-3. **Aspose.Slides ile Faded Zoom dışında animasyonlar kullanabilir miyim?**  
-   Evet, Aspose.Slides şekillere uygulanabilen çeşitli animasyon efektlerini destekler.
-4. **Aspose.Slides Python'u sunumlarda kullanmanın faydaları nelerdir?**  
-   Slaytları programatik olarak oluşturmak ve canlandırmak için kapsamlı özellikler sunar.
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Python için Aspose.Slides nedir?**  
+Python'da sunumları yönetmek ve düzenlemek için güçlü bir kütüphane.
+
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides`.
+
+**Aspose.Slides ile Faded Zoom dışında animasyonlar kullanabilir miyim?**  
+Evet, Aspose.Slides şekillere uygulanabilen çeşitli animasyon efektlerini destekler.
+
+**Aspose.Slides Python'u sunumlarda kullanmanın faydaları nelerdir?**  
+Slaytları programatik olarak oluşturmak ve canlandırmak için kapsamlı özellikler sunar.
+
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Kapsamlı kılavuzlar ve örnekler için.

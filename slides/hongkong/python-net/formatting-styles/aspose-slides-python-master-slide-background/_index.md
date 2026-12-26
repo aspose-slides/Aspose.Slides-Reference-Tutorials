@@ -138,20 +138,21 @@ pres.save("YOUR_OUTPUT_DIRECTORY/background_for_master_out.pptx", slides.export.
 準備好進一步了解嗎？今天就在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **如何將不同的顏色套用到單一幻燈片而不是主幻燈片？**
-   - 使用 `slide.background` 屬性類似主投影片使用的屬性，但在循環遍歷所有投影片中的特定投影片上。
 
-2. **Aspose.Slides 可以與其他 Python 函式庫整合嗎？**
-   - 是的，它可以與 pandas 或 matplotlib 等函式庫一起進行資料操作和視覺化整合。
+**如何將不同的顏色套用到單一幻燈片而不是主幻燈片？**  
+使用 `slide.background` 屬性類似主投影片使用的屬性，但在循環遍歷所有投影片中的特定投影片上。
 
-3. **如果我的 Aspose.Slides 安裝失敗，我該怎麼辦？**
-   - 檢查您的網路連接，確保 pip 已更新（`pip install --upgrade pip`），然後重試。如果問題仍然存在，請諮詢 [故障排除指南](https://docs。aspose.com/slides/python-net/installation/).
+**Aspose.Slides 可以與其他 Python 函式庫整合嗎？**  
+是的，它可以與 pandas 或 matplotlib 等函式庫一起進行資料操作和視覺化整合。
 
-4. **我可以用這個函式庫修改多少張投影片有限制嗎？**
-   - Aspose.Slides for Python 對投影片修改沒有施加任何特定限制；效能將取決於系統資源。
+**如果我的 Aspose.Slides 安裝失敗，我該怎麼辦？**  
+檢查您的網路連接，確保 pip 已更新（`pip install --upgrade pip`），然後重試。如果問題仍然存在，請諮詢 [故障排除指南](https://docs。aspose.com/slides/python-net/installation/).
 
-5. **如果出現問題，我該如何恢復變更？**
-   - 在執行進行批次變更的腳本之前，請務必保留原始簡報的備份。
+**我可以用這個函式庫修改多少張投影片有限制嗎？**  
+Aspose.Slides for Python 對投影片修改沒有施加任何特定限制；效能將取決於系統資源。
+
+**如果出現問題，我該如何恢復變更？**  
+在執行進行批次變更的腳本之前，請務必保留原始簡報的備份。
 
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)

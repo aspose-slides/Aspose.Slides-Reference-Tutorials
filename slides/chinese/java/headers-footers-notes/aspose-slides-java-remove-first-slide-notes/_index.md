@@ -129,16 +129,21 @@ presentation.save(outputDir + "/RemoveNotesAtSpecificSlide_out.pptx", SaveFormat
 下一步包括探索 Aspose.Slides 的其他功能，例如添加动画或以编程方式自定义幻灯片布局。尝试在您的下一个项目中实施此解决方案，以简化您的工作流程！
 
 ## 常见问题解答部分
-1. **如果我遇到“找不到文件”错误怎么办？**
-   - 确保文件路径正确且可访问。
-2. **如何处理没有注释的幻灯片？**
-   - 检查是否 `getNotesSlideManager()` 调用之前返回 null `removeNotesSlide()`。
-3. **此方法可以用于所有幻灯片类型吗？**
-   - 是的，只要幻灯片有与之关联的注释幻灯片即可。
-4. **哪些版本的 Java 兼容？**
-   - Aspose 推荐使用 JDK 16，但请查看其文档以了解其他支持的版本。
-5. **如何将此功能扩展到多张幻灯片？**
-   - 使用循环遍历所有幻灯片 `presentation.getSlides()` 并应用相同的逻辑。
+
+**如果我遇到“找不到文件”错误怎么办？**  
+确保文件路径正确且可访问。
+
+**如何处理没有注释的幻灯片？**  
+检查是否 `getNotesSlideManager()` 调用之前返回 null `removeNotesSlide()`。
+
+**此方法可以用于所有幻灯片类型吗？**  
+是的，只要幻灯片有与之关联的注释幻灯片即可。
+
+**哪些版本的 Java 兼容？**  
+Aspose 推荐使用 JDK 16，但请查看其文档以了解其他支持的版本。
+
+**如何将此功能扩展到多张幻灯片？**  
+使用循环遍历所有幻灯片 `presentation.getSlides()` 并应用相同的逻辑。
 
 ## 资源
 - **文档**： [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)

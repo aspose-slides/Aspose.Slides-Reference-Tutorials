@@ -131,16 +131,20 @@ Explore additional features of Aspose.Slides such as slide manipulation or prese
 
 ## FAQ Section
 
-1. **How do I install Aspose.Slides for Python?**
-   - Use `pip install aspose.slides`.
-2. **Can I modify properties without a license?**
-   - Yes, but with limitations. Consider acquiring a temporary or full license.
-3. **What properties can I modify using Aspose.Slides?**
-   - You can modify author, title, subject, comments, and manager among others.
-4. **Is there a limit to the number of presentations I can process?**
-   - No inherent limit, but be mindful of system resources for large batches.
-5. **How do I troubleshoot issues with Aspose.Slides?**
-   - Check paths, ensure valid licenses, and consult the [Aspose Forum](https://forum.aspose.com/c/slides/11) for support.
+**How do I install Aspose.Slides for Python?**  
+Use `pip install aspose.slides`.
+
+**Can I modify properties without a license?**  
+Yes, but with limitations. Consider acquiring a temporary or full license.
+
+**What properties can I modify using Aspose.Slides?**  
+You can modify author, title, subject, comments, and manager among others.
+
+**Is there a limit to the number of presentations I can process?**  
+No inherent limit, but be mindful of system resources for large batches.
+
+**How do I troubleshoot issues with Aspose.Slides?**  
+Check paths, ensure valid licenses, and consult the [Aspose Forum](https://forum.aspose.com/c/slides/11) for support.
 
 ## Resources
 - **Documentation:** [Aspose.Slides Python Documentation](https://reference.aspose.com/slides/python-net/)

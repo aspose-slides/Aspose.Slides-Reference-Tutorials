@@ -139,16 +139,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Slides Java
 - Csatlakozz a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) ötleteket megvitatni és támogatást kérni.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását, módosítását és konvertálását Java nyelven.
-2. **Módosíthatok más elemeket is a SmartArt stílusokon kívül?**
-   - Igen, az Aspose.Slides számos testreszabási lehetőséget támogat a különféle prezentációs elemekhez.
-3. **Hogyan oldhatom meg a prezentációk betöltésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a fájlok eléréséhez szükséges engedélyekkel.
-4. **Milyen bevált gyakorlatok vannak az Aspose.Slides használatára nagy projektekben?**
-   - Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és az objektumok gyors eltávolításával.
-5. **Hol találok további példákat és oktatóanyagokat?**
-   - Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását, módosítását és konvertálását Java nyelven.
+
+**Módosíthatok más elemeket is a SmartArt stílusokon kívül?**  
+Igen, az Aspose.Slides számos testreszabási lehetőséget támogat a különféle prezentációs elemekhez.
+
+**Hogyan oldhatom meg a prezentációk betöltésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik a fájlok eléréséhez szükséges engedélyekkel.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Slides használatára nagy projektekben?**  
+Optimalizálja az erőforrás-felhasználást a memória hatékony kezelésével és az objektumok gyors eltávolításával.
+
+**Hol találok további példákat és oktatóanyagokat?**  
+Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

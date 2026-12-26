@@ -177,20 +177,20 @@ Dans ce guide, nous avons exploré la création de mises en page de diapositives
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour Python ?**
-   - Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
+**Comment installer Aspose.Slides pour Python ?**  
+Utiliser `pip install aspose.slides` pour l'ajouter à votre environnement.
 
-2. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, avec certaines limitations. Envisagez d'obtenir une licence temporaire ou complète pour bénéficier de fonctionnalités étendues.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, avec certaines limitations. Envisagez d'obtenir une licence temporaire ou complète pour bénéficier de fonctionnalités étendues.
 
-3. **Quels types d’espaces réservés puis-je ajouter ?**
-   - Des espaces réservés pour le contenu, le texte (vertical), le graphique et le tableau sont disponibles.
+**Quels types d’espaces réservés puis-je ajouter ?**  
+Des espaces réservés pour le contenu, le texte (vertical), le graphique et le tableau sont disponibles.
 
-4. **Comment enregistrer ma présentation dans différents formats ?**
-   - Utiliser `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` pour spécifier le format.
+**Comment enregistrer ma présentation dans différents formats ?**  
+Utiliser `pres.save(output_path, slides.export.SaveFormat.YOUR_FORMAT)` pour spécifier le format.
 
-5. **Où puis-je trouver une documentation plus détaillée sur Aspose.Slides pour Python ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/slides/python-net/) pour des guides complets et des références API.
+**Où puis-je trouver une documentation plus détaillée sur Aspose.Slides pour Python ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/slides/python-net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)

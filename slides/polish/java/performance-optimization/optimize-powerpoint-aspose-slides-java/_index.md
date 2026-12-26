@@ -148,16 +148,21 @@ Teraz powinieneś być dobrze wyposażony, aby optymalizować prezentacje PowerP
 W kolejnym kroku poznaj dodatkowe funkcjonalności Aspose.Slides, takie jak konwersja slajdów lub zaawansowane funkcje edycji. Gotowy, aby to wypróbować? Wdróż te rozwiązania już dziś i zobacz różnicę na własne oczy!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Slides Java?**
-   - Służy do programowego zarządzania prezentacjami PowerPoint i umożliwia wykonywanie takich zadań, jak usuwanie nieużywanych slajdów.
-2. **Jak rozpocząć pracę z Aspose.Slides dla Java?**
-   - Zacznij od dodania biblioteki jako zależności w swoim projekcie i wykonaj kroki konfiguracji opisane powyżej.
-3. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję, aby zapoznać się z funkcjami programu.
-4. **Jakie są najczęstsze problemy występujące przy usuwaniu nieużywanych slajdów?**
-   - Upewnij się, że ścieżki plików są poprawne i wersje JDK są zgodne. Usuń `Presentation` obiektów, aby uniknąć wycieków pamięci.
-5. **W jaki sposób usuwanie nieużywanych slajdów poprawia wydajność?**
-   - Zmniejsza rozmiar pliku, przyspiesza czas ładowania i zwiększa ogólną efektywność prezentacji.
+
+**Do czego służy Aspose.Slides Java?**  
+Służy do programowego zarządzania prezentacjami PowerPoint i umożliwia wykonywanie takich zadań, jak usuwanie nieużywanych slajdów.
+
+**Jak rozpocząć pracę z Aspose.Slides dla Java?**  
+Zacznij od dodania biblioteki jako zależności w swoim projekcie i wykonaj kroki konfiguracji opisane powyżej.
+
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję, aby zapoznać się z funkcjami programu.
+
+**Jakie są najczęstsze problemy występujące przy usuwaniu nieużywanych slajdów?**  
+Upewnij się, że ścieżki plików są poprawne i wersje JDK są zgodne. Usuń `Presentation` obiektów, aby uniknąć wycieków pamięci.
+
+**W jaki sposób usuwanie nieużywanych slajdów poprawia wydajność?**  
+Zmniejsza rozmiar pliku, przyspiesza czas ładowania i zwiększa ogólną efektywność prezentacji.
 
 ## Zasoby
 - [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)

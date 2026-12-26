@@ -133,16 +133,20 @@ Aspose.Slides for Python을 사용하여 PowerPoint 파일을 PDF로 변환하�
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides`.
-2. **여러 개의 프레젠테이션을 한 번에 변환할 수 있나요?**
-   - 네, 파일을 반복하고 변환 함수를 적용합니다.
-3. **변환하는 동안 흔히 발생하는 문제는 무엇입니까?**
-   - 파일 경로가 올바르고 접근 가능한지 확인하세요. PDF를 저장할 때 권한을 확인하세요.
-4. **Aspose.Slides를 사용하여 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 리소스를 효율적으로 관리하고, 사용 후 프레젠테이션을 닫고, 대량 변환에는 병렬 처리를 고려하세요.
-5. **Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides`.
+
+**여러 개의 프레젠테이션을 한 번에 변환할 수 있나요?**  
+네, 파일을 반복하고 변환 함수를 적용합니다.
+
+**변환하는 동안 흔히 발생하는 문제는 무엇입니까?**  
+파일 경로가 올바르고 접근 가능한지 확인하세요. PDF를 저장할 때 권한을 확인하세요.
+
+**Aspose.Slides를 사용하여 성능을 최적화하려면 어떻게 해야 하나요?**  
+리소스를 효율적으로 관리하고, 사용 후 프레젠테이션을 닫고, 대량 변환에는 병렬 처리를 고려하세요.
+
+**Aspose.Slides 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Slides Python 문서](https://reference.aspose.com/slides/python-net/)

@@ -95,16 +95,22 @@ Podczas pracy z Aspose.Slides należy wziąć pod uwagę następujące wskazówk
 Ustawiając kąt obrotu tytułu osi wykresu za pomocą Aspose.Slides dla .NET, możesz znacznie poprawić przejrzystość i atrakcyjność estetyczną swoich prezentacji. Ta funkcja to tylko część potężnych opcji dostosowywania dostępnych w Aspose.Slides. Odkryj więcej zaawansowanych funkcji!
 **Następne kroki**: Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie prezentacji i zobacz, jak ulepszy ono Twoją narrację opartą na danych.
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Slides dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak pokazano powyżej.
-2. **Czy mogę obracać obydwa tytuły osi jednocześnie?**
-   - Tak, zastosuj podobne metody do tytułu osi poziomej.
-3. **Co zrobić, jeśli po zmianie ustawień mój wykres nie jest aktualizowany?**
-   - Pamiętaj o zapisaniu prezentacji i sprawdzeniu kodu pod kątem błędów składniowych.
-4. **Czy istnieje limit na to, jak bardzo mogę obrócić tytuł osi?**
-   - Kąt obrotu wynosi od -180 do 180 stopni.
-5. **Gdzie mogę znaleźć więcej materiałów na temat dostosowywania Aspose.Slides?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+
+**Jak zainstalować Aspose.Slides dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak pokazano powyżej.
+
+**Czy mogę obracać obydwa tytuły osi jednocześnie?**  
+Tak, zastosuj podobne metody do tytułu osi poziomej.
+
+**Co zrobić, jeśli po zmianie ustawień mój wykres nie jest aktualizowany?**  
+Pamiętaj o zapisaniu prezentacji i sprawdzeniu kodu pod kątem błędów składniowych.
+
+**Czy istnieje limit na to, jak bardzo mogę obrócić tytuł osi?**  
+Kąt obrotu wynosi od -180 do 180 stopni.
+
+**Gdzie mogę znaleźć więcej materiałów na temat dostosowywania Aspose.Slides?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Wydania Aspose](https://releases.aspose.com/slides/net/)

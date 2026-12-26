@@ -144,16 +144,21 @@ Explore mais recursos do Aspose.Slides analisando sua documentação abrangente 
 Experimente implementar essas técnicas em seu próximo projeto e veja como elas otimizam seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que é uma propriedade personalizada no PowerPoint?**
-   - Propriedades personalizadas são pares chave-valor que armazenam metadados adicionais sobre a apresentação.
-2. **O Aspose.Slides pode ser usado para apresentações grandes?**
-   - Sim, mas considere dicas de desempenho para otimizar o uso de recursos.
-3. **É possível adicionar novas propriedades personalizadas?**
-   - Com certeza! Você pode criar e definir novas propriedades personalizadas usando `documentProperties.AddCustomPropertyValue`.
-4. **Como lidar com erros durante modificações de propriedade?**
-   - Implemente blocos try-catch para gerenciar exceções como problemas de acesso a arquivos ou operações inválidas.
-5. **O Aspose.Slides pode ser integrado com outras bibliotecas .NET?**
-   - Sim, ele foi projetado para integração perfeita dentro do ecossistema .NET.
+
+**O que é uma propriedade personalizada no PowerPoint?**  
+Propriedades personalizadas são pares chave-valor que armazenam metadados adicionais sobre a apresentação.
+
+**O Aspose.Slides pode ser usado para apresentações grandes?**  
+Sim, mas considere dicas de desempenho para otimizar o uso de recursos.
+
+**É possível adicionar novas propriedades personalizadas?**  
+Com certeza! Você pode criar e definir novas propriedades personalizadas usando `documentProperties.AddCustomPropertyValue`.
+
+**Como lidar com erros durante modificações de propriedade?**  
+Implemente blocos try-catch para gerenciar exceções como problemas de acesso a arquivos ou operações inválidas.
+
+**O Aspose.Slides pode ser integrado com outras bibliotecas .NET?**  
+Sim, ele foi projetado para integração perfeita dentro do ecossistema .NET.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

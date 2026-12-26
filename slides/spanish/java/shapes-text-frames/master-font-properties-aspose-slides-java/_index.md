@@ -119,16 +119,21 @@ Explore más a fondo experimentando con otras funciones que ofrece Aspose.Slides
 ¿Listo para aplicar lo aprendido? ¡Empieza a implementar estas técnicas en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo agrego un nuevo estilo de fuente?**
-   - Usar `FontData` para especificar la nueva familia de fuentes y aplicarla a partes como se muestra arriba.
-2. **¿Puedo cambiar el color del texto de varias partes a la vez?**
-   - Sí, recorra partes de un párrafo o diapositiva para aplicar los cambios colectivamente.
-3. **¿Qué pasa si mi presentación no se guarda correctamente?**
-   - Asegúrese de que la ruta del archivo sea correcta y que tenga permisos de escritura.
-4. **¿Cómo manejo los problemas de disponibilidad de fuentes?**
-   - Verifique que las fuentes estén instaladas en su sistema; de lo contrario, utilice las opciones de respaldo dentro de Aspose.Slides.
-5. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**
-   - Si bien las vistas previas directas no están disponibles, puedes abrir manualmente presentaciones en PowerPoint después de realizar cambios programáticos para verificarlas.
+
+**¿Cómo agrego un nuevo estilo de fuente?**  
+Usar `FontData` para especificar la nueva familia de fuentes y aplicarla a partes como se muestra arriba.
+
+**¿Puedo cambiar el color del texto de varias partes a la vez?**  
+Sí, recorra partes de un párrafo o diapositiva para aplicar los cambios colectivamente.
+
+**¿Qué pasa si mi presentación no se guarda correctamente?**  
+Asegúrese de que la ruta del archivo sea correcta y que tenga permisos de escritura.
+
+**¿Cómo manejo los problemas de disponibilidad de fuentes?**  
+Verifique que las fuentes estén instaladas en su sistema; de lo contrario, utilice las opciones de respaldo dentro de Aspose.Slides.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**  
+Si bien las vistas previas directas no están disponibles, puedes abrir manualmente presentaciones en PowerPoint después de realizar cambios programáticos para verificarlas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/java/)

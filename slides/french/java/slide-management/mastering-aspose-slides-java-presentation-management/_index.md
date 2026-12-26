@@ -206,5 +206,5 @@ Explorez des fonctionnalités plus avancées en plongeant dans le [Documentation
 
 ## Section FAQ
 
-1. **Q : Comment gérer les exceptions lorsque je travaille avec Aspose.Slides ?**
-   - A : Utilisez les blocs try-catch-finally pour gérer les exceptions et garantir que les ressources sont éliminées correctement.
+**Comment gérer les exceptions lorsque je travaille avec Aspose.Slides ?**  
+Utilisez les blocs try-catch-finally pour gérer les exceptions et garantir que les ressources sont éliminées correctement.

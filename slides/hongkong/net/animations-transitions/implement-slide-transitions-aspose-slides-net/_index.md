@@ -126,16 +126,21 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - 將 Aspose.Slides 整合到更大的專案或系統中。
 
 ## 常見問題部分
-1. **我可以在一張投影片上套用多種過渡類型嗎？**
-   - 是的，為了清晰起見，請謹慎配置多種效果。
-2. **Aspose.Slides 是否與所有 .NET 版本相容？**
-   - 它支援許多框架；請查看其網站上的相容性指南。
-3. **儲存簡報時如何處理異常？**
-   - 使用 try-catch 區塊來管理執行時期與檔案相關的錯誤。
-4. **Aspose.Slides 有哪些進階功能？**
-   - 探索圖表整合、多媒體元素和自訂動畫。
-5. **我可以在哪裡找到額外的資源或支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求社區幫助或查看他們的文檔 [Aspose 文檔](https://reference。aspose.com/slides/net/).
+
+**我可以在一張投影片上套用多種過渡類型嗎？**  
+是的，為了清晰起見，請謹慎配置多種效果。
+
+**Aspose.Slides 是否與所有 .NET 版本相容？**  
+它支援許多框架；請查看其網站上的相容性指南。
+
+**儲存簡報時如何處理異常？**  
+使用 try-catch 區塊來管理執行時期與檔案相關的錯誤。
+
+**Aspose.Slides 有哪些進階功能？**  
+探索圖表整合、多媒體元素和自訂動畫。
+
+**我可以在哪裡找到額外的資源或支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求社區幫助或查看他們的文檔 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 
 ## 資源
 - **文件:** 存取指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/slides/net/).

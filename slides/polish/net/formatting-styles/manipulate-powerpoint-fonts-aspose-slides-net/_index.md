@@ -134,20 +134,20 @@ Eksperymentuj z różnymi stylami czcionek i kolorami, aby znaleźć rozwiązani
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Biblioteka .NET umożliwiająca modyfikowanie prezentacji PowerPoint.
+**Czym jest Aspose.Slides?**  
+Biblioteka .NET umożliwiająca modyfikowanie prezentacji PowerPoint.
 
-2. **Jak zmienić kolor tekstu na slajdzie?**
-   - Użyj `SolidFillColor` nieruchomość w obrębie `FillFormat` porcji.
+**Jak zmienić kolor tekstu na slajdzie?**  
+Użyj `SolidFillColor` nieruchomość w obrębie `FillFormat` porcji.
 
-3. **Czy mogę zastosować wiele stylów czcionek jednocześnie?**
-   - Tak, można jednocześnie ustawić właściwości pogrubienia i kursywy dla poszczególnych fragmentów.
+**Czy mogę zastosować wiele stylów czcionek jednocześnie?**  
+Tak, można jednocześnie ustawić właściwości pogrubienia i kursywy dla poszczególnych fragmentów.
 
-4. **Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**
-   - Sprawdź, czy ścieżki plików są poprawne i czy nie występują problemy z uprawnieniami.
+**Co zrobić, jeśli podczas zapisywania prezentacji wystąpi błąd?**  
+Sprawdź, czy ścieżki plików są poprawne i czy nie występują problemy z uprawnieniami.
 
-5. **Jak zaktualizować Aspose.Slides w moim projekcie?**
-   - Użyj Menedżera pakietów NuGet, aby znaleźć i zainstalować aktualizacje.
+**Jak zaktualizować Aspose.Slides w moim projekcie?**  
+Użyj Menedżera pakietów NuGet, aby znaleźć i zainstalować aktualizacje.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

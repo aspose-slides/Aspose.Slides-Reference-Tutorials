@@ -137,16 +137,21 @@ Explore más funciones de Aspose.Slides o intégrelo con otros sistemas para un 
 ¡Te animamos a que pruebes a modificar tus propias diapositivas de PowerPoint ahora mismo! Si tienes alguna pregunta, explora nuestros recursos o contacta con nosotros en los foros de soporte.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo modificar el texto en todos los tipos de marcadores de posición?**
-   - Sí, siempre que Aspose.Slides los reconozca y se puedan convertir a `AutoShape`.
-2. **¿Es posible cambiar el texto de solicitud para múltiples diapositivas?**
-   - ¡Por supuesto! Extiende el bucle para iterar sobre todas las diapositivas.
-3. **¿Cómo manejo los diseños personalizados?**
-   - Los diseños personalizados pueden requerir la identificación manual de marcadores de posición.
-4. **¿Qué pasa si mi presentación no se carga?**
-   - Asegúrese de que las rutas de los archivos sean correctas y de que tenga los permisos adecuados.
-5. **¿Puede Aspose.Slides funcionar con el almacenamiento en la nube?**
-   - Sí, se puede integrar con varios servicios en la nube para un funcionamiento perfecto.
+
+**¿Puedo modificar el texto en todos los tipos de marcadores de posición?**  
+Sí, siempre que Aspose.Slides los reconozca y se puedan convertir a `AutoShape`.
+
+**¿Es posible cambiar el texto de solicitud para múltiples diapositivas?**  
+¡Por supuesto! Extiende el bucle para iterar sobre todas las diapositivas.
+
+**¿Cómo manejo los diseños personalizados?**  
+Los diseños personalizados pueden requerir la identificación manual de marcadores de posición.
+
+**¿Qué pasa si mi presentación no se carga?**  
+Asegúrese de que las rutas de los archivos sean correctas y de que tenga los permisos adecuados.
+
+**¿Puede Aspose.Slides funcionar con el almacenamiento en la nube?**  
+Sí, se puede integrar con varios servicios en la nube para un funcionamiento perfecto.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

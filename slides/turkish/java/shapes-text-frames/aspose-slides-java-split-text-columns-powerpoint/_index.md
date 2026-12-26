@@ -164,20 +164,20 @@ Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya bu çözümü daha büy
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Slides'ı nasıl yüklerim?**
-   - Maven, Gradle kullanın veya JAR'ı doğrudan şu adresten indirin: [Aspose](https://releases.aspose.com/slides/java/).
+**Java için Aspose.Slides'ı nasıl yüklerim?**  
+Maven, Gradle kullanın veya JAR'ı doğrudan şu adresten indirin: [Aspose](https://releases.aspose.com/slides/java/).
 
-2. **Bu kütüphaneyi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++ ve daha fazlası için sürümler sunuyor.
+**Bu kütüphaneyi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++ ve daha fazlası için sürümler sunuyor.
 
-3. **Metnim sütunlara doğru şekilde bölünmezse ne olur?**
-   - Sizin emin olun `TextFrame` içerik bölünmeden önce düzgün bir şekilde biçimlendirilir.
+**Metnim sütunlara doğru şekilde bölünmezse ne olur?**  
+Sizin emin olun `TextFrame` içerik bölünmeden önce düzgün bir şekilde biçimlendirilir.
 
-4. **Tam erişim için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) Talimatlar için.
+**Tam erişim için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) Talimatlar için.
 
-5. **Daha fazla örnek ve dokümanı nerede bulabilirim?**
-   - Keşfedin [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/).
+**Daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Keşfedin [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/).
 
 ## Kaynaklar
 

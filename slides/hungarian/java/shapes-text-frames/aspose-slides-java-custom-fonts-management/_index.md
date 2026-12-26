@@ -134,16 +134,22 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be, jeleníthetsz meg é
 - Kísérletezzen különböző betűtípusokkal, hogy megtalálja az igényeinek leginkább megfelelőt.
 **Cselekvésre ösztönzés**: Alkalmazd ezeket a megoldásokat a következő prezentációs projektedben, és légy tanúja a megjelenésében bekövetkezett átalakulásnak!
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?**
-   - Egy hatékony könyvtár PowerPoint prezentációk kezeléséhez Java nyelven.
-2. **Hogyan tölthetek be egyéni betűtípusokat az Aspose.Slides használatával?**
-   - Használat `FontsLoader.loadExternalFonts` betűtípusfájlok elérési útjával.
-3. **Használhatok több egyéni betűtípust egyetlen prezentációban?**
-   - Igen, a betöltésekor adja meg az összes szükséges betűtípus-elérési utat.
-4. **Mit tegyek, ha az egyéni betűtípusok nem jelennek meg megfelelően?**
-   - Győződjön meg arról, hogy a betűtípusfájlok elérhetők, és szükség esetén törölje a betűtípus-gyorsítótárat.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használatakor?**
-   - Rendszeresen kezelje az erőforrásokat, törölje a gyorsítótárakat, és kövesse a Java memóriakezelési legjobb gyakorlatait.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint prezentációk kezeléséhez Java nyelven.
+
+**Hogyan tölthetek be egyéni betűtípusokat az Aspose.Slides használatával?**  
+Használat `FontsLoader.loadExternalFonts` betűtípusfájlok elérési útjával.
+
+**Használhatok több egyéni betűtípust egyetlen prezentációban?**  
+Igen, a betöltésekor adja meg az összes szükséges betűtípus-elérési utat.
+
+**Mit tegyek, ha az egyéni betűtípusok nem jelennek meg megfelelően?**  
+Győződjön meg arról, hogy a betűtípusfájlok elérhetők, és szükség esetén törölje a betűtípus-gyorsítótárat.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Slides használatakor?**  
+Rendszeresen kezelje az erőforrásokat, törölje a gyorsítótárakat, és kövesse a Java memóriakezelési legjobb gyakorlatait.
+
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)

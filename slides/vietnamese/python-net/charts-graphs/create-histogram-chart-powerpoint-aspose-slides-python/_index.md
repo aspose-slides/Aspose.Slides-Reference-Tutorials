@@ -148,20 +148,20 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn? Hãy thử triển
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
-   - Sử dụng `pip install aspose.slides` từ dòng lệnh.
+**Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng `pip install aspose.slides` từ dòng lệnh.
 
-2. **Tôi có thể tùy chỉnh thùng biểu đồ theo cách thủ công không?**
-   - Có, bằng cách sửa đổi các điểm dữ liệu và cấu hình bin trong tập lệnh của bạn.
+**Tôi có thể tùy chỉnh thùng biểu đồ theo cách thủ công không?**  
+Có, bằng cách sửa đổi các điểm dữ liệu và cấu hình bin trong tập lệnh của bạn.
 
-3. **Có thể lưu bài thuyết trình ở định dạng khác ngoài PPTX không?**
-   - Aspose.Slides hỗ trợ nhiều định dạng xuất; tham khảo [tài liệu](https://reference.aspose.com/slides/python-net/) để biết thông tin cụ thể.
+**Có thể lưu bài thuyết trình ở định dạng khác ngoài PPTX không?**  
+Aspose.Slides hỗ trợ nhiều định dạng xuất; tham khảo [tài liệu](https://reference.aspose.com/slides/python-net/) để biết thông tin cụ thể.
 
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**
-   - Xác minh môi trường Python và các phụ thuộc của bạn được thiết lập đúng. Kiểm tra cài đặt mạng cho các cài đặt pip.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**  
+Xác minh môi trường Python và các phụ thuộc của bạn được thiết lập đúng. Kiểm tra cài đặt mạng cho các cài đặt pip.
 
-5. **Tôi phải xử lý các tập dữ liệu lớn trong biểu đồ như thế nào?**
-   - Tối ưu hóa dữ liệu trước khi vẽ biểu đồ bằng cách lọc các điểm không cần thiết hoặc tổng hợp dữ liệu khi có thể.
+**Tôi phải xử lý các tập dữ liệu lớn trong biểu đồ như thế nào?**  
+Tối ưu hóa dữ liệu trước khi vẽ biểu đồ bằng cách lọc các điểm không cần thiết hoặc tổng hợp dữ liệu khi có thể.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)

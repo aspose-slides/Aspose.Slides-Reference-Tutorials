@@ -143,16 +143,20 @@ Overweeg als volgende stap om te experimenteren met verschillende lettertypecomb
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides Java?**
-   - U hebt JDK16 of later nodig en een compatibele IDE zoals IntelliJ IDEA of Eclipse.
-2. **Kan ik aangepaste lettertypen gebruiken die niet op mijn computer zijn geïnstalleerd?**
-   - Ja, u kunt ze vanuit het geheugen laden of mappen opgeven zoals in deze handleiding wordt beschreven.
-3. **Wat als de lettertypebestanden niet worden gevonden tijdens het laden?**
-   - Zorg ervoor dat de bestandspaden correct zijn en controleer op typefouten en onjuiste toegangsrechten.
-4. **Welke invloed heeft het gebruik van aangepaste lettertypen op de presentatieprestaties?**
-   - Het laden van lettertypen uit het geheugen is over het algemeen sneller, maar overmatig gebruik kan het geheugengebruik verhogen.
-5. **Waar kan ik meer informatie over Aspose.Slides Java vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en hun ondersteuningsforums voor extra hulp.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides Java?**  
+U hebt JDK16 of later nodig en een compatibele IDE zoals IntelliJ IDEA of Eclipse.
+
+**Kan ik aangepaste lettertypen gebruiken die niet op mijn computer zijn geïnstalleerd?**  
+Ja, u kunt ze vanuit het geheugen laden of mappen opgeven zoals in deze handleiding wordt beschreven.
+
+**Wat als de lettertypebestanden niet worden gevonden tijdens het laden?**  
+Zorg ervoor dat de bestandspaden correct zijn en controleer op typefouten en onjuiste toegangsrechten.
+
+**Welke invloed heeft het gebruik van aangepaste lettertypen op de presentatieprestaties?**  
+Het laden van lettertypen uit het geheugen is over het algemeen sneller, maar overmatig gebruik kan het geheugengebruik verhogen.
+
+**Waar kan ik meer informatie over Aspose.Slides Java vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/java/) en hun ondersteuningsforums voor extra hulp.
 
 ## Bronnen
 - Documentatie: [Aspose Slides-documentatie](https://reference.aspose.com/slides/java/)

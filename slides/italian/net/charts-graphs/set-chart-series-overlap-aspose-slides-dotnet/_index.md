@@ -149,16 +149,20 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti!
 
 ## Sezione FAQ
 
-1. **Qual è il valore di sovrapposizione predefinito per le serie?**
-   - Il valore predefinito è 0, ovvero nessuna sovrapposizione.
-2. **Posso regolare le sovrapposizioni di più serie contemporaneamente?**
-   - Sì, esegui un ciclo su ogni serie e imposta il valore di sovrapposizione desiderato.
-3. **Esiste un valore negativo massimo per la sovrapposizione?**
-   - I valori di sovrapposizione rientrano in genere nell'intervallo da -100 a 100; tuttavia, valori estremi potrebbero distorcere l'aspetto del grafico.
-4. **Posso utilizzare Aspose.Slides in ambienti non .NET?**
-   - Aspose.Slides è progettato principalmente per le piattaforme .NET e Java.
-5. **Come posso risolvere i problemi relativi ai grafici sovrapposti?**
-   - Assicurati che tutte le serie siano configurate correttamente e controlla eventuali problemi di compatibilità nelle impostazioni del tipo di grafico.
+**Qual è il valore di sovrapposizione predefinito per le serie?**  
+Il valore predefinito è 0, ovvero nessuna sovrapposizione.
+
+**Posso regolare le sovrapposizioni di più serie contemporaneamente?**  
+Sì, esegui un ciclo su ogni serie e imposta il valore di sovrapposizione desiderato.
+
+**Esiste un valore negativo massimo per la sovrapposizione?**  
+I valori di sovrapposizione rientrano in genere nell'intervallo da -100 a 100; tuttavia, valori estremi potrebbero distorcere l'aspetto del grafico.
+
+**Posso utilizzare Aspose.Slides in ambienti non .NET?**  
+Aspose.Slides è progettato principalmente per le piattaforme .NET e Java.
+
+**Come posso risolvere i problemi relativi ai grafici sovrapposti?**  
+Assicurati che tutte le serie siano configurate correttamente e controlla eventuali problemi di compatibilità nelle impostazioni del tipo di grafico.
 
 ## Risorse
 

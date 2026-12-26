@@ -153,16 +153,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-1. **Come gestire le presentazioni di grandi dimensioni?**
-   - Ottimizzare segmentando le attività e utilizzando tecniche efficienti di gestione della memoria in .NET.
-2. **Posso personalizzare ulteriormente l'output HTML?**
-   - Sì, esplora ulteriori `HtmlOptions` impostazioni per ulteriori opzioni di personalizzazione.
-3. **Quali sono i requisiti di sistema per Aspose.Slides?**
-   - Compatibile con la maggior parte degli ambienti .NET moderni; verificare la compatibilità della versione specifica su [sito ufficiale](https://reference.aspose.com/slides/net/).
-4. **L'utilizzo di Aspose.Slides ha un costo?**
-   - È disponibile una prova gratuita e sono disponibili diverse opzioni di licenza in base alle tue esigenze.
-5. **Come posso risolvere i problemi di esportazione?**
-   - Controllare i percorsi dei file, accertarsi che la licenza sia impostata correttamente e rivedere eventuali messaggi di errore per trovare indizi.
+**Come gestire le presentazioni di grandi dimensioni?**  
+Ottimizzare segmentando le attività e utilizzando tecniche efficienti di gestione della memoria in .NET.
+
+**Posso personalizzare ulteriormente l'output HTML?**  
+Sì, esplora ulteriori `HtmlOptions` impostazioni per ulteriori opzioni di personalizzazione.
+
+**Quali sono i requisiti di sistema per Aspose.Slides?**  
+Compatibile con la maggior parte degli ambienti .NET moderni; verificare la compatibilità della versione specifica su [sito ufficiale](https://reference.aspose.com/slides/net/).
+
+**L'utilizzo di Aspose.Slides ha un costo?**  
+È disponibile una prova gratuita e sono disponibili diverse opzioni di licenza in base alle tue esigenze.
+
+**Come posso risolvere i problemi di esportazione?**  
+Controllare i percorsi dei file, accertarsi che la licenza sia impostata correttamente e rivedere eventuali messaggi di errore per trovare indizi.
 
 ## Risorse
 

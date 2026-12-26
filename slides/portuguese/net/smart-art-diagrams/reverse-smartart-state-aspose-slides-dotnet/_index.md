@@ -140,20 +140,20 @@ Próximos passos? Considere explorar outras manipulações SmartArt ou aprofunde
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Slides para .NET?**
-   - Uma biblioteca para criar e manipular programaticamente arquivos do PowerPoint em aplicativos .NET.
+**O que é Aspose.Slides para .NET?**  
+Uma biblioteca para criar e manipular programaticamente arquivos do PowerPoint em aplicativos .NET.
 
-2. **Posso reverter o estado de qualquer tipo de layout SmartArt?**
-   - Sim, desde que o layout escolhido suporte reversão direcional.
+**Posso reverter o estado de qualquer tipo de layout SmartArt?**  
+Sim, desde que o layout escolhido suporte reversão direcional.
 
-3. **Como posso solucionar problemas com o Aspose.Slides?**
-   - Consulte a documentação oficial ou os fóruns para obter soluções e suporte.
+**Como posso solucionar problemas com o Aspose.Slides?**  
+Consulte a documentação oficial ou os fóruns para obter soluções e suporte.
 
-4. **Existe um limite para o número de gráficos SmartArt por slide?**
-   - Não especificamente, mas o desempenho pode variar com base na complexidade geral do conteúdo.
+**Existe um limite para o número de gráficos SmartArt por slide?**  
+Não especificamente, mas o desempenho pode variar com base na complexidade geral do conteúdo.
 
-5. **Qual é a melhor maneira de aprender mais sobre os recursos do Aspose.Slides?**
-   - Explorar o [documentação oficial](https://reference.aspose.com/slides/net/) e experimentar com projetos de amostra.
+**Qual é a melhor maneira de aprender mais sobre os recursos do Aspose.Slides?**  
+Explorar o [documentação oficial](https://reference.aspose.com/slides/net/) e experimentar com projetos de amostra.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

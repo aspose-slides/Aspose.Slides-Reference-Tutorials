@@ -147,16 +147,20 @@ Az útmutató követésével megtanultad, hogyan valósíthatsz meg szabályalap
 
 ## GYIK szekció
 
-1. **Mi a szabályalapú betűtípus-csere?**
-   - Lehetővé teszi tartalék betűtípusok megadását arra az esetre, ha az eredeti betűtípusok nem érhetők el, biztosítva ezzel az egységes formázást.
-2. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használj pip-et: `pip install aspose.slides`.
-3. **Lecserélhetek több betűtípust egyszerre?**
-   - Igen, hozz létre és adj hozzá többet `FontSubstRule` objektumok a szabálygyűjteményedhez.
-4. **Mi történik, ha a célbetűtípus sem érhető el?**
-   - Ha sem a forrás-, sem a célbetűtípusok nem érhetők el, az Aspose.Slides az alapértelmezett rendszerbetűtípust fogja használni.
-5. **Van-e korlátozás a létrehozható helyettesítési szabályok számára?**
-   - Nincs explicit korlát, de a teljesítményt befolyásolhatja a túl sok összetett szabály.
+**Mi a szabályalapú betűtípus-csere?**  
+Lehetővé teszi tartalék betűtípusok megadását arra az esetre, ha az eredeti betűtípusok nem érhetők el, biztosítva ezzel az egységes formázást.
+
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használj pip-et: `pip install aspose.slides`.
+
+**Lecserélhetek több betűtípust egyszerre?**  
+Igen, hozz létre és adj hozzá többet `FontSubstRule` objektumok a szabálygyűjteményedhez.
+
+**Mi történik, ha a célbetűtípus sem érhető el?**  
+Ha sem a forrás-, sem a célbetűtípusok nem érhetők el, az Aspose.Slides az alapértelmezett rendszerbetűtípust fogja használni.
+
+**Van-e korlátozás a létrehozható helyettesítési szabályok számára?**  
+Nincs explicit korlát, de a teljesítményt befolyásolhatja a túl sok összetett szabály.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

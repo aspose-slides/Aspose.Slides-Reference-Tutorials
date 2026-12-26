@@ -145,20 +145,20 @@ Sunum iş akışlarınızı daha da özelleştirmek ve otomatikleştirmek için 
 
 ## SSS Bölümü
 
-1. **PowerPoint'te video uyumluluğunu nasıl sağlayabilirim?** 
-   Gömülü YouTube bağlantısının doğru olduğundan emin olun ve gömdükten sonra PowerPoint'te oynatmayı test edin.
+**PowerPoint'te video uyumluluğunu nasıl sağlayabilirim?**  
+Gömülü YouTube bağlantısının doğru olduğundan emin olun ve gömdükten sonra PowerPoint'te oynatmayı test edin.
 
-2. **YouTube dışındaki kaynaklardan video ekleyebilir miyim?**
-   Evet, URL formatını uygun şekilde ayarlayarak herhangi bir kaynaktan video yerleştirebilirsiniz.
+**YouTube dışındaki kaynaklardan video ekleyebilir miyim?**  
+Evet, URL formatını uygun şekilde ayarlayarak herhangi bir kaynaktan video yerleştirebilirsiniz.
 
-3. **Video karelerini yerleştirmede karşılaşılan yaygın sorunlar nelerdir?**
-   Yaygın sorunlar arasında yanlış URL'ler veya video erişimini engelleyen ağ kısıtlamaları yer alıyor.
+**Video karelerini yerleştirmede karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış URL'ler veya video erişimini engelleyen ağ kısıtlamaları yer alıyor.
 
-4. **Küçük resim yükleme hatalarını nasıl giderebilirim?**
-   YouTube bağlantısının ve küçük resim URI'sinin doğru olduğundan emin olun ve internet bağlantınızı kontrol edin.
+**Küçük resim yükleme hatalarını nasıl giderebilirim?**  
+YouTube bağlantısının ve küçük resim URI'sinin doğru olduğundan emin olun ve internet bağlantınızı kontrol edin.
 
-5. **Aspose.Slides'ın tüm özellikleri ücretsiz mi?**
-   Ücretsiz deneme sürümü mevcut olsa da bazı gelişmiş özellikler için lisans satın alınması gerekiyor.
+**Aspose.Slides'ın tüm özellikleri ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut olsa da bazı gelişmiş özellikler için lisans satın alınması gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)

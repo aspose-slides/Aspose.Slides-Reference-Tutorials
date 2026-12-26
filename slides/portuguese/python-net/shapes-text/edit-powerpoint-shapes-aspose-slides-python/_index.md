@@ -178,20 +178,20 @@ Experimente aplicar o que aprendeu a um projeto real ou crie seu próprio modelo
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Slides para Python?**
-   - Usar `pip install aspose.slides`.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides`.
 
-2. **Posso editar formas sem modificar seus caminhos originais?**
-   - Sim, você pode sobrepor novos caminhos e manter os originais.
+**Posso editar formas sem modificar seus caminhos originais?**  
+Sim, você pode sobrepor novos caminhos e manter os originais.
 
-3. **Quais são alguns problemas comuns ao editar a geometria da forma?**
-   - Certifique-se de que os caminhos estejam formatados corretamente e sejam compatíveis com as dimensões dos slides.
+**Quais são alguns problemas comuns ao editar a geometria da forma?**  
+Certifique-se de que os caminhos estejam formatados corretamente e sejam compatíveis com as dimensões dos slides.
 
-4. **Como lidar com vários slides?**
-   - Loop através `pres.slides` para aplicar alterações em todos os slides.
+**Como lidar com vários slides?**  
+Loop através `pres.slides` para aplicar alterações em todos os slides.
 
-5. **Posso usar o ShapeUtil para gráficos não textuais?**
-   - Com certeza! Crie formas ou diagramas personalizados usando técnicas semelhantes.
+**Posso usar o ShapeUtil para gráficos não textuais?**  
+Com certeza! Crie formas ou diagramas personalizados usando técnicas semelhantes.
 
 ## Recursos
 

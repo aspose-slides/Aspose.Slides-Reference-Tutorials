@@ -140,16 +140,20 @@ Nauczyłeś się, jak konwertować akapity matematyczne do LaTeX za pomocą Aspo
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Slides za darmo?**
-   - Tak, bezpłatna wersja próbna jest dostępna, ale ma swoje ograniczenia.
-2. **Jakie typy matematyki można przekonwertować do formatu LaTeX?**
-   - Dowolne wyrażenie, które można przedstawić za pomocą składni LaTeX.
-3. **Jak radzić sobie z dużymi prezentacjami zawierającymi wiele równań?**
-   - Zoptymalizuj wydajność poprzez zarządzanie zasobami i odpowiednie rozdysponowywanie obiektów.
-4. **Czy istnieje wsparcie dla innych języków programowania?**
-   - Aspose.Slides jest dostępny głównie dla platformy .NET, ale podobne biblioteki istnieją dla platformy Java i innych platform.
-5. **Gdzie znajdę bardziej zaawansowane funkcje?**
-   - Odwiedź oficjalną dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
+**Czy mogę używać Aspose.Slides za darmo?**  
+Tak, bezpłatna wersja próbna jest dostępna, ale ma swoje ograniczenia.
+
+**Jakie typy matematyki można przekonwertować do formatu LaTeX?**  
+Dowolne wyrażenie, które można przedstawić za pomocą składni LaTeX.
+
+**Jak radzić sobie z dużymi prezentacjami zawierającymi wiele równań?**  
+Zoptymalizuj wydajność poprzez zarządzanie zasobami i odpowiednie rozdysponowywanie obiektów.
+
+**Czy istnieje wsparcie dla innych języków programowania?**  
+Aspose.Slides jest dostępny głównie dla platformy .NET, ale podobne biblioteki istnieją dla platformy Java i innych platform.
+
+**Gdzie znajdę bardziej zaawansowane funkcje?**  
+Odwiedź oficjalną dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

@@ -150,16 +150,20 @@ Sẵn sàng hành động chưa? Hãy thử triển khai giải pháp này vào 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện cho phép thao tác các tệp PowerPoint theo chương trình bằng Python.
-2. **Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và xử lý slide theo từng đợt để tiết kiệm tài nguyên.
-3. **Tôi có thể chỉnh sửa nhiều hình dạng 3D cùng một lúc không?**
-   - Có, lặp lại bộ sưu tập hình dạng để áp dụng thay đổi cho từng hình dạng được định dạng 3D.
-4. **Nếu bài thuyết trình của tôi không tải đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và Aspose.Slides đã được cài đặt đúng cách.
-5. **Làm thế nào để tôi có thể thay đổi thuộc tính của đèn chiếu sáng theo chương trình?**
-   - Sử dụng `three_d_format` phương pháp đối tượng để thiết lập cấu hình chiếu sáng mới khi cần thiết.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện cho phép thao tác các tệp PowerPoint theo chương trình bằng Python.
+
+**Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và xử lý slide theo từng đợt để tiết kiệm tài nguyên.
+
+**Tôi có thể chỉnh sửa nhiều hình dạng 3D cùng một lúc không?**  
+Có, lặp lại bộ sưu tập hình dạng để áp dụng thay đổi cho từng hình dạng được định dạng 3D.
+
+**Nếu bài thuyết trình của tôi không tải đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và Aspose.Slides đã được cài đặt đúng cách.
+
+**Làm thế nào để tôi có thể thay đổi thuộc tính của đèn chiếu sáng theo chương trình?**  
+Sử dụng `three_d_format` phương pháp đối tượng để thiết lập cấu hình chiếu sáng mới khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)

@@ -117,17 +117,20 @@ tym samouczku omówiliśmy, jak pobierać foldery czcionek za pomocą Aspose.Sli
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides?**
-   - Potężna biblioteka do zarządzania plikami PowerPoint w różnych środowiskach programistycznych, w tym Python.
-   
-2. **Jak zainstalować Aspose.Slides dla języka Python?**
-   - Używać `pip install aspose.slides` aby pobrać i zainstalować bibliotekę.
-3. **Czy mogę pobrać tylko foldery z niestandardowymi czcionkami?**
-   - Tak, korzystając ze specjalnych wywołań API dostosowanych do czcionek zewnętrznych.
-4. **Czy potrzebuję licencji, aby korzystać z pełnej funkcjonalności?**
-   - Bezpłatna wersja próbna lub licencja tymczasowa zapewnia ograniczony dostęp; aby korzystać ze wszystkich funkcji, należy dokonać zakupu.
-5. **Co zrobić, jeśli czcionka nie ładuje się prawidłowo?**
-   - Sprawdź ścieżki katalogów i upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
+**Czym jest Aspose.Slides?**  
+Potężna biblioteka do zarządzania plikami PowerPoint w różnych środowiskach programistycznych, w tym Python.
+
+**Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` aby pobrać i zainstalować bibliotekę.
+
+**Czy mogę pobrać tylko foldery z niestandardowymi czcionkami?**  
+Tak, korzystając ze specjalnych wywołań API dostosowanych do czcionek zewnętrznych.
+
+**Czy potrzebuję licencji, aby korzystać z pełnej funkcjonalności?**  
+Bezpłatna wersja próbna lub licencja tymczasowa zapewnia ograniczony dostęp; aby korzystać ze wszystkich funkcji, należy dokonać zakupu.
+
+**Co zrobić, jeśli czcionka nie ładuje się prawidłowo?**  
+Sprawdź ścieżki katalogów i upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
 
 ## Zasoby
 

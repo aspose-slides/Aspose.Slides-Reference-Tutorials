@@ -93,16 +93,21 @@ Aspose.Slides for Python kullanarak .ppt dosyalarını .pptx'e nasıl dönüşt�
 Aspose.Slides'ın ek özelliklerini keşfedin veya bu dönüştürme işlevini daha büyük projelere entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Birden fazla PPT dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, toplu işleme tekniklerini kullanarak.
-3. **Tam işlevsellik için lisans gerekli mi?**
-   - Tüm özellikler için evet; ancak ücretsiz deneme sürümü mevcut.
-4. **Dosya yolu sorunlarını nasıl giderebilirim?**
-   - Dizin yollarınızı iki kez kontrol edin ve doğru biçimde biçimlendirildiğinden emin olun.
-5. **Aspose.Slides'ın daha gelişmiş özelliklerini nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
+
+**Aspose.Slides nedir?**  
+PowerPoint dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Birden fazla PPT dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, toplu işleme tekniklerini kullanarak.
+
+**Tam işlevsellik için lisans gerekli mi?**  
+Tüm özellikler için evet; ancak ücretsiz deneme sürümü mevcut.
+
+**Dosya yolu sorunlarını nasıl giderebilirim?**  
+Dizin yollarınızı iki kez kontrol edin ve doğru biçimde biçimlendirildiğinden emin olun.
+
+**Aspose.Slides'ın daha gelişmiş özelliklerini nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/python-net/).

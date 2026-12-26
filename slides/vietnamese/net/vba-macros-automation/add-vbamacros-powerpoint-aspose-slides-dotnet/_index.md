@@ -145,16 +145,21 @@ Khi làm việc với Aspose.Slides và VBA trong .NET:
 Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm VBAMacros vào bản trình bày PowerPoint bằng Aspose.Slides for .NET. Tính năng này có thể cải thiện đáng kể bản trình bày của bạn và tự động hóa các tác vụ một cách hiệu quả. Khám phá thêm bằng cách thêm các macro phức tạp hoặc tích hợp với các API khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**
-   - Có, bạn có thể sử dụng nó ở chế độ đánh giá, nhưng một số tính năng bị hạn chế.
-2. **Nếu như `stdole` Thư viện không có sẵn trên hệ thống của tôi?**
-   - Đảm bảo rằng cài đặt Office của bạn đã hoàn tất và đường dẫn đến thư viện được thiết lập chính xác.
-3. **Tôi phải xử lý lỗi trong quá trình thực thi macro như thế nào?**
-   - Sử dụng khối try-catch trong mã VBA để xử lý lỗi.
-4. **Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**
-   - Có, nhưng điều quan trọng là phải quản lý tài nguyên và tối ưu hóa hiệu suất như đã thảo luận.
-5. **Có giới hạn số lượng macro tôi có thể thêm không?**
-   - Không có giới hạn cụ thể nào, nhưng hãy tuân theo các biện pháp tốt nhất để bảo trì.
+
+**Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép không?**  
+Có, bạn có thể sử dụng nó ở chế độ đánh giá, nhưng một số tính năng bị hạn chế.
+
+**Nếu như `stdole` Thư viện không có sẵn trên hệ thống của tôi?**  
+Đảm bảo rằng cài đặt Office của bạn đã hoàn tất và đường dẫn đến thư viện được thiết lập chính xác.
+
+**Tôi phải xử lý lỗi trong quá trình thực thi macro như thế nào?**  
+Sử dụng khối try-catch trong mã VBA để xử lý lỗi.
+
+**Aspose.Slides có thể xử lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, nhưng điều quan trọng là phải quản lý tài nguyên và tối ưu hóa hiệu suất như đã thảo luận.
+
+**Có giới hạn số lượng macro tôi có thể thêm không?**  
+Không có giới hạn cụ thể nào, nhưng hãy tuân theo các biện pháp tốt nhất để bảo trì.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

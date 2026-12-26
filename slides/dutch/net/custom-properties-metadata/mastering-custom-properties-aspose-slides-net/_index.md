@@ -145,20 +145,20 @@ Overweeg om de meer geavanceerde functies van Aspose.Slides te verkennen of deze
 
 ## FAQ-sectie
 
-1. **Wat zijn aangepaste documenteigenschappen?**
-   Met aangepaste eigenschappen kunt u extra gegevens in een presentatiebestand opslaan.
-   
-2. **Hoe kan ik alle aangepaste eigenschappen in mijn presentatie weergeven?**
-   Gebruik `IDocumentProperties` en doorloop de collectie met methoden zoals `GetCustomPropertyName`.
+**Wat zijn aangepaste documenteigenschappen?**  
+Met aangepaste eigenschappen kunt u extra gegevens in een presentatiebestand opslaan.
 
-3. **Kan ik Aspose.Slides voor .NET op meerdere platforms gebruiken?**
-   Ja, Windows, Linux en macOS worden ondersteund.
+**Hoe kan ik alle aangepaste eigenschappen in mijn presentatie weergeven?**  
+Gebruik `IDocumentProperties` en doorloop de collectie met methoden zoals `GetCustomPropertyName`.
 
-4. **Zijn er prestatiekosten verbonden aan het gebruik van veel aangepaste eigenschappen?**
-   Overmatig gebruik kan de prestaties negatief beïnvloeden, maar is wel beheersbaar. Houd de inhoud dus relevant en beknopt.
+**Kan ik Aspose.Slides voor .NET op meerdere platforms gebruiken?**  
+Ja, Windows, Linux en macOS worden ondersteund.
 
-5. **Welke soorten gegevens kan ik opslaan in aangepaste documenteigenschappen?**
-   U kunt verschillende typen gegevens opslaan, waaronder gehele getallen, tekenreeksen, datums en Booleaanse waarden.
+**Zijn er prestatiekosten verbonden aan het gebruik van veel aangepaste eigenschappen?**  
+Overmatig gebruik kan de prestaties negatief beïnvloeden, maar is wel beheersbaar. Houd de inhoud dus relevant en beknopt.
+
+**Welke soorten gegevens kan ik opslaan in aangepaste documenteigenschappen?**  
+U kunt verschillende typen gegevens opslaan, waaronder gehele getallen, tekenreeksen, datums en Booleaanse waarden.
 
 ## Bronnen
 

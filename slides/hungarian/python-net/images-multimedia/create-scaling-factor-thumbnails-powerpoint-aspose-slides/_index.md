@@ -100,20 +100,20 @@ következő lépések közé tartozik a különböző alakzatokkal és méretez�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides Pythonban?**
-   - Ez egy könyvtár PowerPoint prezentációk Pythonban történő kezeléséhez, amely lehetővé teszi diák létrehozását, szerkesztését és konvertálását.
+**Mi az Aspose.Slides Pythonban?**  
+Ez egy könyvtár PowerPoint prezentációk Pythonban történő kezeléséhez, amely lehetővé teszi diák létrehozását, szerkesztését és konvertálását.
 
-2. **Hogyan telepíthetem az Aspose.Slides Pythont?**
-   - Használj pip-et: `pip install aspose.slides`.
+**Hogyan telepíthetem az Aspose.Slides Pythont?**  
+Használj pip-et: `pip install aspose.slides`.
 
-3. **Használhatom ezt a módszert más fájlformátumokkal?**
-   - Bár a PPTX fájlokhoz van testreszabva, az Aspose.Slides különféle formátumokat támogat; a részletekért lásd a dokumentációt.
+**Használhatom ezt a módszert más fájlformátumokkal?**  
+Bár a PPTX fájlokhoz van testreszabva, az Aspose.Slides különféle formátumokat támogat; a részletekért lásd a dokumentációt.
 
-4. **Milyen gyakori problémák merülnek fel a miniatűrök létrehozásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az engedélyekkel kapcsolatos hibák.
+**Milyen gyakori problémák merülnek fel a miniatűrök létrehozásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az engedélyekkel kapcsolatos hibák.
 
-5. **Hol találok további oktatóanyagokat az Aspose.Slides Pythonról?**
-   - Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
+**Hol találok további oktatóanyagokat az Aspose.Slides Pythonról?**  
+Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

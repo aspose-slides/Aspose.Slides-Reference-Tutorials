@@ -140,16 +140,20 @@ string latexString = mathParagraph.ToLatex();
 
 ## 常見問題部分
 
-1. **我可以免費使用 Aspose.Slides 嗎？**
-   - 是的，可以免費試用，但有限制。
-2. **哪些類型的數學可以轉換為 LaTeX？**
-   - 任何可使用 LaTeX 語法表示的表達式。
-3. **如何處理包含許多方程式的大型簡報？**
-   - 透過管理資源和正確處置物件來優化效能。
-4. **是否支援其他程式語言？**
-   - Aspose.Slides 主要用於 .NET，但 Java 和其他平台也有類似的函式庫。
-5. **在哪裡可以找到更多進階功能？**
-   - 訪問官方文檔 [Aspose 文檔](https://reference。aspose.com/slides/net/).
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，可以免費試用，但有限制。
+
+**哪些類型的數學可以轉換為 LaTeX？**  
+任何可使用 LaTeX 語法表示的表達式。
+
+**如何處理包含許多方程式的大型簡報？**  
+透過管理資源和正確處置物件來優化效能。
+
+**是否支援其他程式語言？**  
+Aspose.Slides 主要用於 .NET，但 Java 和其他平台也有類似的函式庫。
+
+**在哪裡可以找到更多進階功能？**  
+訪問官方文檔 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 
 ## 資源
 - **文件:** [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)

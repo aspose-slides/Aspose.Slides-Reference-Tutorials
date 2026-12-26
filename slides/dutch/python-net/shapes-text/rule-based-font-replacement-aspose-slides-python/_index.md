@@ -147,16 +147,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u regelgebaseerde lettertype
 
 ## FAQ-sectie
 
-1. **Wat is regelgebaseerde lettertypevervanging?**
-   - Hiermee kunt u reservelettertypen opgeven voor wanneer de oorspronkelijke lettertypen niet toegankelijk zijn. Zo wordt een consistente opmaak gewaarborgd.
-2. **Hoe installeer ik Aspose.Slides voor Python?**
-   - Gebruik pip: `pip install aspose.slides`.
-3. **Kan ik meerdere lettertypen in één keer vervangen?**
-   - Ja, maak en voeg meerdere toe `FontSubstRule` objecten aan uw regelverzameling toevoegen.
-4. **Wat gebeurt er als het doellettertype ook niet beschikbaar is?**
-   - Als noch de bron- noch de doellettertypen toegankelijk zijn, gebruikt Aspose.Slides een standaard systeemlettertype.
-5. **Zit er een limiet aan het aantal vervangingsregels dat ik kan maken?**
-   - Er is geen expliciete limiet, maar een te groot aantal complexe regels kan de prestaties beïnvloeden.
+**Wat is regelgebaseerde lettertypevervanging?**  
+Hiermee kunt u reservelettertypen opgeven voor wanneer de oorspronkelijke lettertypen niet toegankelijk zijn. Zo wordt een consistente opmaak gewaarborgd.
+
+**Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik pip: `pip install aspose.slides`.
+
+**Kan ik meerdere lettertypen in één keer vervangen?**  
+Ja, maak en voeg meerdere toe `FontSubstRule` objecten aan uw regelverzameling toevoegen.
+
+**Wat gebeurt er als het doellettertype ook niet beschikbaar is?**  
+Als noch de bron- noch de doellettertypen toegankelijk zijn, gebruikt Aspose.Slides een standaard systeemlettertype.
+
+**Zit er een limiet aan het aantal vervangingsregels dat ik kan maken?**  
+Er is geen expliciete limiet, maar een te groot aantal complexe regels kan de prestaties beïnvloeden.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -155,20 +155,20 @@ Prêt à améliorer vos présentations ? Mettez en œuvre ces solutions dès au
 
 ## Section FAQ
 
-1. **Comment puis-je modifier la couleur du texte d’un nœud SmartArt ?**
-   - Utiliser `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` pour ajuster la couleur du texte.
+**Comment puis-je modifier la couleur du texte d’un nœud SmartArt ?**  
+Utiliser `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` pour ajuster la couleur du texte.
 
-2. **Quelles sont les mises en page SmartArt courantes disponibles dans Aspose.Slides pour .NET ?**
-   - Les dispositions populaires incluent les dispositions hiérarchiques, de processus, de cycle, de matrice et de pyramide.
+**Quelles sont les mises en page SmartArt courantes disponibles dans Aspose.Slides pour .NET ?**  
+Les dispositions populaires incluent les dispositions hiérarchiques, de processus, de cycle, de matrice et de pyramide.
 
-3. **Puis-je ajouter des images aux nœuds SmartArt ?**
-   - Oui, utilisez `Shapes.AddPictureFrame()` dans le nœud pour insérer des images.
+**Puis-je ajouter des images aux nœuds SmartArt ?**  
+Oui, utilisez `Shapes.AddPictureFrame()` dans le nœud pour insérer des images.
 
-4. **Comment résoudre les erreurs lors de l’enregistrement d’une présentation ?**
-   - Assurez-vous que tous les objets sont correctement initialisés et supprimés avant de sauvegarder.
+**Comment résoudre les erreurs lors de l’enregistrement d’une présentation ?**  
+Assurez-vous que tous les objets sont correctement initialisés et supprimés avant de sauvegarder.
 
-5. **Aspose.Slides pour .NET est-il adapté aux présentations à grande échelle ?**
-   - Absolument, il est conçu pour gérer efficacement des présentations complexes avec des fonctionnalités robustes.
+**Aspose.Slides pour .NET est-il adapté aux présentations à grande échelle ?**  
+Absolument, il est conçu pour gérer efficacement des présentations complexes avec des fonctionnalités robustes.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

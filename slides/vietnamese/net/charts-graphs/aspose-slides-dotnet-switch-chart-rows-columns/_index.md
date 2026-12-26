@@ -160,16 +160,20 @@ Chuyển đổi hàng và cột trong biểu đồ bằng Aspose.Slides cho .NET
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để chuyển đổi hàng và cột trong tất cả biểu đồ của một bài thuyết trình?**
-   - Lặp lại qua từng trang chiếu, xác định biểu đồ và áp dụng `SwitchRowColumn()` phương pháp.
-2. **Tính năng này có thể xử lý được các tập dữ liệu lớn không?**
-   - Có, nhưng hãy tối ưu hóa hiệu suất bằng cách quản lý bộ nhớ hiệu quả như đã thảo luận.
-3. **Điều gì xảy ra nếu dữ liệu biểu đồ trống?**
-   - Phương pháp này sẽ thực thi mà không có lỗi; tuy nhiên, nó sẽ không ảnh hưởng đến khả năng trực quan hóa cho đến khi dữ liệu được điền đầy đủ.
-4. **Nó có tương thích với các nền tảng .NET khác không?**
-   - Aspose.Slides cho .NET hỗ trợ nhiều phiên bản .NET; hãy kiểm tra ghi chú về khả năng tương thích trong tài liệu.
-5. **Làm thế nào tôi có thể quay lại hướng hàng-cột ban đầu?**
-   - Áp dụng lại `SwitchRowColumn()` phương pháp một lần nữa trên cùng một biểu đồ dữ liệu.
+**Làm thế nào để chuyển đổi hàng và cột trong tất cả biểu đồ của một bài thuyết trình?**  
+Lặp lại qua từng trang chiếu, xác định biểu đồ và áp dụng `SwitchRowColumn()` phương pháp.
+
+**Tính năng này có thể xử lý được các tập dữ liệu lớn không?**  
+Có, nhưng hãy tối ưu hóa hiệu suất bằng cách quản lý bộ nhớ hiệu quả như đã thảo luận.
+
+**Điều gì xảy ra nếu dữ liệu biểu đồ trống?**  
+Phương pháp này sẽ thực thi mà không có lỗi; tuy nhiên, nó sẽ không ảnh hưởng đến khả năng trực quan hóa cho đến khi dữ liệu được điền đầy đủ.
+
+**Nó có tương thích với các nền tảng .NET khác không?**  
+Aspose.Slides cho .NET hỗ trợ nhiều phiên bản .NET; hãy kiểm tra ghi chú về khả năng tương thích trong tài liệu.
+
+**Làm thế nào tôi có thể quay lại hướng hàng-cột ban đầu?**  
+Áp dụng lại `SwitchRowColumn()` phương pháp một lần nữa trên cùng một biểu đồ dữ liệu.
 
 ## Tài nguyên
 

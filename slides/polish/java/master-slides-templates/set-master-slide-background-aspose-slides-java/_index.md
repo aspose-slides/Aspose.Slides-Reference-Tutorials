@@ -147,16 +147,20 @@ Gotowy, aby podnieść poziom swojej prezentacji? Zacznij wdrażać te kroki ju�
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Slides dla Java?**
-   - Solidna biblioteka do programowego zarządzania plikami PowerPoint w aplikacjach Java.
-2. **Czy mogę ustawić obraz tła zamiast koloru?**
-   - Tak, Aspose.Slides obsługuje ustawianie obrazów jako tła slajdów za pomocą dodatkowych metod.
-3. **Jak automatycznie zastosować zmiany do wszystkich slajdów?**
-   - Modyfikacja slajdu głównego powoduje automatyczne zastosowanie zmian do wszystkich powiązanych slajdów.
-4. **Czy istnieje wsparcie dla różnych wersji JDK?**
-   - Sprawdź zgodność na [Strona wydania Aspose.Slides](https://releases.aspose.com/slides/java/).
-5. **Co zrobić, jeśli podczas konfiguracji wystąpią błędy?**
-   - Sprawdź, czy wszystkie zależności zostały poprawnie zainstalowane, a ścieżki skonfigurowane poprawnie.
+**Czym jest Aspose.Slides dla Java?**  
+Solidna biblioteka do programowego zarządzania plikami PowerPoint w aplikacjach Java.
+
+**Czy mogę ustawić obraz tła zamiast koloru?**  
+Tak, Aspose.Slides obsługuje ustawianie obrazów jako tła slajdów za pomocą dodatkowych metod.
+
+**Jak automatycznie zastosować zmiany do wszystkich slajdów?**  
+Modyfikacja slajdu głównego powoduje automatyczne zastosowanie zmian do wszystkich powiązanych slajdów.
+
+**Czy istnieje wsparcie dla różnych wersji JDK?**  
+Sprawdź zgodność na [Strona wydania Aspose.Slides](https://releases.aspose.com/slides/java/).
+
+**Co zrobić, jeśli podczas konfiguracji wystąpią błędy?**  
+Sprawdź, czy wszystkie zależności zostały poprawnie zainstalowane, a ścieżki skonfigurowane poprawnie.
 
 ## Zasoby
 - **Dokumentacja:** Dowiedz się więcej o funkcjach Aspose.Slides na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/java/).

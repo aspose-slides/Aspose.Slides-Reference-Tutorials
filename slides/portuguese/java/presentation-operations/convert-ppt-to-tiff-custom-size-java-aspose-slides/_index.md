@@ -118,16 +118,22 @@ Neste tutorial, exploramos como converter apresentações do PowerPoint em image
 - Explore outras possibilidades de integração em sistemas ou aplicativos maiores.
 Pronto para levar suas habilidades de conversão de apresentações para o próximo nível? Mergulhe de cabeça e comece a implementar essas técnicas hoje mesmo!
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Slides para Java?**
-   - É uma biblioteca poderosa para gerenciar apresentações, incluindo criação, edição, conversão e muito mais.
-2. **Como obtenho uma avaliação gratuita do Aspose.Slides?**
-   - Visite o [Site Aspose](https://releases.aspose.com/slides/java/) para baixar um pacote de teste gratuito.
-3. **Posso personalizar as dimensões de saída TIFF usando o Aspose.Slides?**
-   - Sim, você pode especificar tamanhos de imagem personalizados com `TiffOptions`.
-4. **Quais são os problemas comuns ao converter PPT para TIFF em Java?**
-   - Os problemas geralmente envolvem configurações de caminho incorretas ou descarte incorreto de recursos.
-5. **Como otimizar o desempenho ao converter apresentações grandes?**
-   - Utilize configurações de DPI apropriadas e garanta um gerenciamento eficiente de recursos descartando objetos corretamente.
+
+**Para que é usado o Aspose.Slides para Java?**  
+É uma biblioteca poderosa para gerenciar apresentações, incluindo criação, edição, conversão e muito mais.
+
+**Como obtenho uma avaliação gratuita do Aspose.Slides?**  
+Visite o [Site Aspose](https://releases.aspose.com/slides/java/) para baixar um pacote de teste gratuito.
+
+**Posso personalizar as dimensões de saída TIFF usando o Aspose.Slides?**  
+Sim, você pode especificar tamanhos de imagem personalizados com `TiffOptions`.
+
+**Quais são os problemas comuns ao converter PPT para TIFF em Java?**  
+Os problemas geralmente envolvem configurações de caminho incorretas ou descarte incorreto de recursos.
+
+**Como otimizar o desempenho ao converter apresentações grandes?**  
+Utilize configurações de DPI apropriadas e garanta um gerenciamento eficiente de recursos descartando objetos corretamente.
+
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)

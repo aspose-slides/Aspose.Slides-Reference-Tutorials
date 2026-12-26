@@ -164,16 +164,21 @@ Bây giờ bạn đã học cách thêm và ẩn hình dạng theo chương trì
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện cho phép các nhà phát triển Java tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint.
-2. **Làm thế nào để thêm hình dạng tùy chỉnh vào slide của tôi?**
-   - Sử dụng `addAutoShape` phương pháp với khác nhau `ShapeType` enum để thêm nhiều hình dạng khác nhau.
-3. **Tôi có thể ẩn hình dạng động dựa trên điều kiện không?**
-   - Có, bằng cách sử dụng văn bản thay thế và kiểm tra nó theo các điều kiện cụ thể trong mã của bạn.
-4. **Một số vấn đề thường gặp khi lưu bài thuyết trình là gì?**
-   - Đảm bảo thư mục đầu ra được chỉ định chính xác và có thể ghi được.
-5. **Làm thế nào tôi có thể quản lý hiệu suất với các bài thuyết trình lớn?**
-   - Tối ưu hóa việc hiển thị hình dạng và quản lý bộ nhớ hiệu quả để duy trì hiệu suất mượt mà.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện cho phép các nhà phát triển Java tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint.
+
+**Làm thế nào để thêm hình dạng tùy chỉnh vào slide của tôi?**  
+Sử dụng `addAutoShape` phương pháp với khác nhau `ShapeType` enum để thêm nhiều hình dạng khác nhau.
+
+**Tôi có thể ẩn hình dạng động dựa trên điều kiện không?**  
+Có, bằng cách sử dụng văn bản thay thế và kiểm tra nó theo các điều kiện cụ thể trong mã của bạn.
+
+**Một số vấn đề thường gặp khi lưu bài thuyết trình là gì?**  
+Đảm bảo thư mục đầu ra được chỉ định chính xác và có thể ghi được.
+
+**Làm thế nào tôi có thể quản lý hiệu suất với các bài thuyết trình lớn?**  
+Tối ưu hóa việc hiển thị hình dạng và quản lý bộ nhớ hiệu quả để duy trì hiệu suất mượt mà.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

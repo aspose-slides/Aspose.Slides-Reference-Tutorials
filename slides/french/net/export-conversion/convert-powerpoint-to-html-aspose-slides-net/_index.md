@@ -143,16 +143,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez ces solutions dès aujo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Slides pour .NET ?** 
-   Une bibliothèque complète pour la gestion et la conversion de présentations PowerPoint dans des applications .NET.
-2. **Puis-je exclure des polices spécifiques de l’intégration ?**
-   Oui, en spécifiant les noms de police dans le `fontNameExcludeList`.
-3. **Existe-t-il une limite au nombre de diapositives que je peux convertir à la fois ?**
-   Aucune limite inhérente, mais les performances peuvent varier en fonction des ressources système et de la complexité des diapositives.
-4. **Comment gérer les présentations avec du contenu multimédia ?**
-   Aspose.Slides prend en charge l'intégration multimédia ; assurez-vous que les chemins sont correctement définis pour les fichiers de ressources.
-5. **Cette méthode peut-elle s’intégrer aux applications Web ?**
-   Absolument ! La sortie HTML peut être directement diffusée par des serveurs web ou intégrée à des applications web.
+**Qu'est-ce qu'Aspose.Slides pour .NET ?**  
+Une bibliothèque complète pour la gestion et la conversion de présentations PowerPoint dans des applications .NET.
+
+**Puis-je exclure des polices spécifiques de l’intégration ?**  
+Oui, en spécifiant les noms de police dans le `fontNameExcludeList`.
+
+**Existe-t-il une limite au nombre de diapositives que je peux convertir à la fois ?**  
+Aucune limite inhérente, mais les performances peuvent varier en fonction des ressources système et de la complexité des diapositives.
+
+**Comment gérer les présentations avec du contenu multimédia ?**  
+Aspose.Slides prend en charge l'intégration multimédia ; assurez-vous que les chemins sont correctement définis pour les fichiers de ressources.
+
+**Cette méthode peut-elle s’intégrer aux applications Web ?**  
+Absolument ! La sortie HTML peut être directement diffusée par des serveurs web ou intégrée à des applications web.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

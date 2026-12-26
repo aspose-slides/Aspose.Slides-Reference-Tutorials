@@ -116,16 +116,21 @@ Dzięki temu przewodnikowi nauczyłeś się programowo ustawiać zakres danych n
 Gotowy do rozpoczęcia wdrażania? Wypróbuj rozwiązanie już dziś i usprawnij aktualizacje prezentacji!
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli mojego wykresu nie ma na pierwszym slajdzie?**
-   - Dostosuj indeks slajdu w `presentation.Slides[index]` odpowiednio.
-2. **Czy mogę ustawić zakresy dla wielu wykresów jednocześnie?**
-   - Tak, powtórz każdy obiekt wykresu i zastosuj `SetRange`.
-3. **Jak obsługiwać duże zbiory danych w Aspose.Slides?**
-   - Podziel dane na mniejsze fragmenty lub zoptymalizuj logikę przetwarzania.
-4. **Czy można połączyć Excela bezpośrednio z Aspose.Slides?**
-   - Obecnie należy ręcznie ustawić zakres, jak pokazano powyżej.
-5. **Jakie są najczęstsze problemy przy ustawianiu zakresów danych wykresu?**
-   - Do typowych problemów zalicza się nieprawidłową składnię zakresów i błędnie zidentyfikowane indeksy slajdów.
+
+**Co zrobić, jeśli mojego wykresu nie ma na pierwszym slajdzie?**  
+Dostosuj indeks slajdu w `presentation.Slides[index]` odpowiednio.
+
+**Czy mogę ustawić zakresy dla wielu wykresów jednocześnie?**  
+Tak, powtórz każdy obiekt wykresu i zastosuj `SetRange`.
+
+**Jak obsługiwać duże zbiory danych w Aspose.Slides?**  
+Podziel dane na mniejsze fragmenty lub zoptymalizuj logikę przetwarzania.
+
+**Czy można połączyć Excela bezpośrednio z Aspose.Slides?**  
+Obecnie należy ręcznie ustawić zakres, jak pokazano powyżej.
+
+**Jakie są najczęstsze problemy przy ustawianiu zakresów danych wykresu?**  
+Do typowych problemów zalicza się nieprawidłową składnię zakresów i błędnie zidentyfikowane indeksy slajdów.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

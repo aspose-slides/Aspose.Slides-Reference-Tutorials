@@ -141,20 +141,20 @@ Sẵn sàng để tiến xa hơn? Khám phá các loại biểu đồ bổ sung 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides for Python được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+**Aspose.Slides for Python được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
 
-2. **Làm thế nào để điều chỉnh kích thước bong bóng vượt quá 150%?**
-   - Điều chỉnh `bubble_size_scale` tài sản theo giá trị mong muốn của bạn trong giới hạn hợp lý để duy trì khả năng đọc.
+**Làm thế nào để điều chỉnh kích thước bong bóng vượt quá 150%?**  
+Điều chỉnh `bubble_size_scale` tài sản theo giá trị mong muốn của bạn trong giới hạn hợp lý để duy trì khả năng đọc.
 
-3. **Aspose.Slides có thể xử lý các tập dữ liệu lớn một cách hiệu quả không?**
-   - Có, với cấu trúc và tối ưu hóa phù hợp, nó có thể quản lý khối lượng dữ liệu lớn một cách hiệu quả.
+**Aspose.Slides có thể xử lý các tập dữ liệu lớn một cách hiệu quả không?**  
+Có, với cấu trúc và tối ưu hóa phù hợp, nó có thể quản lý khối lượng dữ liệu lớn một cách hiệu quả.
 
-4. **Tôi có thể tìm thêm các loại biểu đồ được Aspose.Slides hỗ trợ ở đâu?**
-   - Tham khảo [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có danh sách đầy đủ các tùy chọn biểu đồ.
+**Tôi có thể tìm thêm các loại biểu đồ được Aspose.Slides hỗ trợ ở đâu?**  
+Tham khảo [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có danh sách đầy đủ các tùy chọn biểu đồ.
 
-5. **Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**
-   - Xác minh đường dẫn tệp và quyền của bạn và đảm bảo bạn có quyền ghi cần thiết trong thư mục của mình.
+**Tôi phải làm gì nếu bài thuyết trình của tôi không lưu đúng cách?**  
+Xác minh đường dẫn tệp và quyền của bạn và đảm bảo bạn có quyền ghi cần thiết trong thư mục của mình.
 
 ## Tài nguyên
 

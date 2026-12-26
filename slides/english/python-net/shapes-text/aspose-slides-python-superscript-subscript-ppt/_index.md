@@ -170,16 +170,20 @@ As next steps, consider exploring other features of Aspose.Slides or integrating
 
 ## FAQ Section
 
-1. **How do I set escapement values correctly?**
-   - Superscript: Positive values (e.g., 30). Subscript: Negative values (e.g., -25).
-2. **Can I add more than one superscript or subscript in a single paragraph?**
-   - Yes, create multiple `Portion` objects within the same paragraph.
-3. **What are some common issues with Aspose.Slides Python integration?**
-   - Ensure your environment is correctly configured and that you're using compatible library versions.
-4. **How can I license my use of Aspose.Slides for Python in a commercial project?**
-   - Visit the purchase page to obtain a commercial license: [Purchase License](https://purchase.aspose.com/buy).
-5. **What if I encounter errors while saving presentations?**
-   - Verify file paths and ensure you have write permissions for your output directory.
+**How do I set escapement values correctly?**  
+Superscript: Positive values (e.g., 30). Subscript: Negative values (e.g., -25).
+
+**Can I add more than one superscript or subscript in a single paragraph?**  
+Yes, create multiple `Portion` objects within the same paragraph.
+
+**What are some common issues with Aspose.Slides Python integration?**  
+Ensure your environment is correctly configured and that you're using compatible library versions.
+
+**How can I license my use of Aspose.Slides for Python in a commercial project?**  
+Visit the purchase page to obtain a commercial license: [Purchase License](https://purchase.aspose.com/buy).
+
+**What if I encounter errors while saving presentations?**  
+Verify file paths and ensure you have write permissions for your output directory.
 
 ## Resources
 

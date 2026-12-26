@@ -167,17 +167,21 @@ Automatyzując prezentacje PowerPoint za pomocą Aspose.Slides for Java, możesz
 Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Slides, jeśli dopiero zaczynam przygodę z Javą?**
-   - Zacznij od zainstalowania JDK i skonfigurowania środowiska IDE Java, np. IntelliJ IDEA lub Eclipse.
-   
-2. **Czy mogę używać Aspose.Slides bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
-3. **Jakie formaty plików obsługuje Aspose.Slides w zakresie wejścia/wyjścia?**
-   - Obsługuje PPT, PPTX i inne popularne formaty prezentacji.
-4. **Jak poradzić sobie z błędami podczas ładowania prezentacji?**
-   - Użyj bloków try-catch do zarządzania wyjątkami i zapewnienia prawidłowego zwalniania zasobów.
-5. **Czy można zautomatyzować przejścia między slajdami za pomocą Aspose.Slides?**
-   - Tak, możesz programowo skonfigurować przejścia między slajdami, aby zapewnić płynniejszy przebieg prezentacji.
+
+**Jak skonfigurować Aspose.Slides, jeśli dopiero zaczynam przygodę z Javą?**  
+Zacznij od zainstalowania JDK i skonfigurowania środowiska IDE Java, np. IntelliJ IDEA lub Eclipse.
+
+**Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
+
+**Jakie formaty plików obsługuje Aspose.Slides w zakresie wejścia/wyjścia?**  
+Obsługuje PPT, PPTX i inne popularne formaty prezentacji.
+
+**Jak poradzić sobie z błędami podczas ładowania prezentacji?**  
+Użyj bloków try-catch do zarządzania wyjątkami i zapewnienia prawidłowego zwalniania zasobów.
+
+**Czy można zautomatyzować przejścia między slajdami za pomocą Aspose.Slides?**  
+Tak, możesz programowo skonfigurować przejścia między slajdami, aby zapewnić płynniejszy przebieg prezentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/)

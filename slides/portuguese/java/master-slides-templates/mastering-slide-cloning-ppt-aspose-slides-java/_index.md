@@ -106,16 +106,22 @@ Ao trabalhar com o Aspose.Slides para Java, tenha estas dicas em mente para otim
 ## Conclusão
 Neste tutorial, você aprendeu a clonar slides em uma apresentação do PowerPoint usando o Aspose.Slides para Java. Este recurso poderoso pode economizar tempo e garantir a consistência entre as apresentações. Para continuar explorando o que o Aspose.Slides oferece, considere explorar recursos mais avançados, como transições de slides ou geração de conteúdo baseada em dados.
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do JDK necessária para o Aspose.Slides?**
-   - Recomenda-se o JDK 16 ou superior.
-2. **Como resolvo "ClassNotFoundException" ao usar o Maven?**
-   - Garanta o seu `pom.xml` o arquivo inclui a dependência correta e que você recarregou as dependências do seu projeto.
-3. **Posso clonar slides entre apresentações diferentes?**
-   - Sim, você pode usar métodos semelhantes para fazer isso carregando ambas as apresentações em objetos separados.
-4. **Quais são alguns problemas comuns de desempenho com o Aspose.Slides?**
-   - Vazamentos de memória por não descarte `Presentation` instâncias e uso excessivo de recursos ao manipular arquivos grandes.
-5. **Como obtenho uma licença temporária para o Aspose.Slides?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+
+**Qual é a versão mínima do JDK necessária para o Aspose.Slides?**  
+Recomenda-se o JDK 16 ou superior.
+
+**Como resolvo "ClassNotFoundException" ao usar o Maven?**  
+Garanta o seu `pom.xml` o arquivo inclui a dependência correta e que você recarregou as dependências do seu projeto.
+
+**Posso clonar slides entre apresentações diferentes?**  
+Sim, você pode usar métodos semelhantes para fazer isso carregando ambas as apresentações em objetos separados.
+
+**Quais são alguns problemas comuns de desempenho com o Aspose.Slides?**  
+Vazamentos de memória por não descarte `Presentation` instâncias e uso excessivo de recursos ao manipular arquivos grandes.
+
+**Como obtenho uma licença temporária para o Aspose.Slides?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+
 ## Recursos
 - Documentação: [Referência da API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - Download: [Aspose.Slides para versões Java](https://releases.aspose.com/slides/java/)

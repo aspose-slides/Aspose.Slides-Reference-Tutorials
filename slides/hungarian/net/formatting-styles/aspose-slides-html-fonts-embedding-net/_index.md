@@ -137,16 +137,21 @@ Megtanultad, hogyan szabhatsz testre HTML fejléceket és hogyan ágyazhatsz be 
 Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Használhatom ezt a megközelítést egy webes alkalmazásban?** 
-   Igen, ezeket a technikákat integrálhatja ASP.NET alkalmazásokba dinamikus HTML konverzióhoz.
-2. **Mi van, ha a CSS fájlom elérési útja helytelen?**
-   Győződjön meg arról, hogy az elérési út a projektkönyvtárhoz képest relatív, vagy adjon meg abszolút elérési utat.
-3. **Hogyan kezelhetem a különböző betűtípus-licenceket?**
-   Ellenőrizze a betűtípus licencszerződését, mielőtt beágyazná azt a szervezetén kívül terjesztett dokumentumokba.
-4. **Ez kompatibilis az összes .NET verzióval?**
-   Az Aspose.Slides for .NET a .NET Framework és a Core verziók széles skáláját támogatja, de mindig ellenőrizd a kompatibilitási mátrixot.
-5. **Milyen alternatívái vannak az Aspose.Slides-nak a betűtípus-beágyazáshoz?**
-   Más könyvtárak, mint például az OpenXML, hasonló funkciókat kínálhatnak, bár eltérő megvalósítási megközelítésekkel.
+
+**Használhatom ezt a megközelítést egy webes alkalmazásban?**  
+Igen, ezeket a technikákat integrálhatja ASP.NET alkalmazásokba dinamikus HTML konverzióhoz.
+
+**Mi van, ha a CSS fájlom elérési útja helytelen?**  
+Győződjön meg arról, hogy az elérési út a projektkönyvtárhoz képest relatív, vagy adjon meg abszolút elérési utat.
+
+**Hogyan kezelhetem a különböző betűtípus-licenceket?**  
+Ellenőrizze a betűtípus licencszerződését, mielőtt beágyazná azt a szervezetén kívül terjesztett dokumentumokba.
+
+**Ez kompatibilis az összes .NET verzióval?**  
+Az Aspose.Slides for .NET a .NET Framework és a Core verziók széles skáláját támogatja, de mindig ellenőrizd a kompatibilitási mátrixot.
+
+**Milyen alternatívái vannak az Aspose.Slides-nak a betűtípus-beágyazáshoz?**  
+Más könyvtárak, mint például az OpenXML, hasonló funkciókat kínálhatnak, bár eltérő megvalósítási megközelítésekkel.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

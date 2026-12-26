@@ -190,20 +190,20 @@ In this tutorial, you've learned how to leverage Aspose.Slides .NET for loading,
 
 ## FAQ Section
 
-1. **What is Aspose.Slides .NET?**
-   - It's a library for processing PowerPoint files programmatically within .NET applications.
+**What is Aspose.Slides .NET?**  
+It's a library for processing PowerPoint files programmatically within .NET applications.
 
-2. **How do I obtain a license for Aspose.Slides?**
-   - You can apply for a temporary license or purchase a permanent one from the [Aspose website](https://purchase.aspose.com/buy).
+**How do I obtain a license for Aspose.Slides?**  
+You can apply for a temporary license or purchase a permanent one from the [Aspose website](https://purchase.aspose.com/buy).
 
-3. **Can I use Aspose.Slides with other programming languages?**
-   - Yes, Aspose offers libraries for various platforms like Java, C++, and more.
+**Can I use Aspose.Slides with other programming languages?**  
+Yes, Aspose offers libraries for various platforms like Java, C++, and more.
 
-4. **Is there a limit to the number of slides or shapes I can process?**
-   - Aspose.Slides is designed to handle large presentations efficiently, but performance may vary based on system resources.
+**Is there a limit to the number of slides or shapes I can process?**  
+Aspose.Slides is designed to handle large presentations efficiently, but performance may vary based on system resources.
 
-5. **Where can I find more examples of using Aspose.Slides?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and code samples.
+**Where can I find more examples of using Aspose.Slides?**  
+Visit the [Aspose documentation](https://reference.aspose.com/slides/net/) for comprehensive guides and code samples.
 
 ## Resources
 - **Documentation:** Explore detailed API references at [Aspose Documentation](https://reference.aspose.com/slides/net/)

@@ -139,16 +139,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre könyvtárakat,
 Fedezze fel az Aspose.Slides további funkcióit a következő helyen: [Aspose dokumentáció](https://reference.aspose.com/slides/java/)Kísérletezzen különböző multimédiás elemekkel a prezentációi további fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides Java-hoz?** 
-   Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
-2. **Hogyan kezeljem a nagy videofájlokat diákba ágyazáskor?**
-   Optimalizálja a videofájlok méretét és használjon hatékony formátumokat a zökkenőmentes teljesítmény biztosítása érdekében.
-3. **Testreszabhatom a beágyazott videók lejátszási beállításait?**
-   Igen, az Aspose.Slides lehetővé teszi különféle lejátszási beállítások beállítását, például az automatikus lejátszást és a hangerőszabályozást.
-4. **Mi van, ha a könyvtár létrehozása jogosultsági problémák miatt sikertelen?**
-   Győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel, vagy a kivételeket megfelelően kezeli a kódban.
-5. **Van mód a változtatások előnézetére a prezentáció mentése előtt?**
-   Az Aspose.Slides renderelési képességeivel megtekintheti a diák előnézetét Java környezetben.
+
+**Mi az Aspose.Slides Java-hoz?**  
+Egy hatékony könyvtár PowerPoint-bemutatók kezeléséhez Java alkalmazásokban.
+
+**Hogyan kezeljem a nagy videofájlokat diákba ágyazáskor?**  
+Optimalizálja a videofájlok méretét és használjon hatékony formátumokat a zökkenőmentes teljesítmény biztosítása érdekében.
+
+**Testreszabhatom a beágyazott videók lejátszási beállításait?**  
+Igen, az Aspose.Slides lehetővé teszi különféle lejátszási beállítások beállítását, például az automatikus lejátszást és a hangerőszabályozást.
+
+**Mi van, ha a könyvtár létrehozása jogosultsági problémák miatt sikertelen?**  
+Győződjön meg arról, hogy az alkalmazás rendelkezik a szükséges engedélyekkel, vagy a kivételeket megfelelően kezeli a kódban.
+
+**Van mód a változtatások előnézetére a prezentáció mentése előtt?**  
+Az Aspose.Slides renderelési képességeivel megtekintheti a diák előnézetét Java környezetben.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)

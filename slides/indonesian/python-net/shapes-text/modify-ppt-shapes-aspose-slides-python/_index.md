@@ -116,16 +116,21 @@ Dengan menguasai modifikasi penyesuaian bentuk dengan Aspose.Slides untuk Python
 Jelajahi lebih jauh dengan bereksperimen dengan berbagai bentuk dan penyesuaian atau mengintegrasikan fungsi ini ke dalam proyek yang lebih besar. Mulailah menerapkannya hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya mengubah properti bentuk lainnya selain penyesuaian?**
-   - Ya, Aspose.Slides memungkinkan manipulasi berbagai atribut bentuk seperti warna isian, gaya garis, dan konten teks.
-2. **Bagaimana saya dapat menangani kesalahan selama modifikasi bentuk?**
-   - Terapkan blok try-except untuk menangkap pengecualian dan mencatat pesan kesalahan untuk pemecahan masalah.
-3. **Apakah mungkin untuk membalikkan perubahan yang dibuat pada bentuk?**
-   - Ya, dengan menyimpan nilai asli sebelum modifikasi, Anda dapat kembali ke nilai tersebut jika diperlukan.
-4. **Apa saja masalah umum saat menggunakan Aspose.Slides?**
-   - Masalah umum meliputi kesalahan jalur berkas atau indeks bentuk yang salah; pastikan jalur dan referensi indeks akurat.
-5. **Bagaimana cara mengintegrasikan fungsi ini ke dalam aplikasi web?**
-   - Gunakan kerangka kerja seperti Flask atau Django untuk membangun titik akhir yang memproses file PowerPoint melalui Aspose.Slides.
+
+**Bisakah saya mengubah properti bentuk lainnya selain penyesuaian?**  
+Ya, Aspose.Slides memungkinkan manipulasi berbagai atribut bentuk seperti warna isian, gaya garis, dan konten teks.
+
+**Bagaimana saya dapat menangani kesalahan selama modifikasi bentuk?**  
+Terapkan blok try-except untuk menangkap pengecualian dan mencatat pesan kesalahan untuk pemecahan masalah.
+
+**Apakah mungkin untuk membalikkan perubahan yang dibuat pada bentuk?**  
+Ya, dengan menyimpan nilai asli sebelum modifikasi, Anda dapat kembali ke nilai tersebut jika diperlukan.
+
+**Apa saja masalah umum saat menggunakan Aspose.Slides?**  
+Masalah umum meliputi kesalahan jalur berkas atau indeks bentuk yang salah; pastikan jalur dan referensi indeks akurat.
+
+**Bagaimana cara mengintegrasikan fungsi ini ke dalam aplikasi web?**  
+Gunakan kerangka kerja seperti Flask atau Django untuk membangun titik akhir yang memproses file PowerPoint melalui Aspose.Slides.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

@@ -206,5 +206,5 @@ Khám phá các tính năng nâng cao hơn bằng cách tìm hiểu sâu hơn [T
 
 ## Phần Câu hỏi thường gặp
 
-1. **H: Tôi phải xử lý các trường hợp ngoại lệ khi làm việc với Aspose.Slides như thế nào?**
-   - A: Sử dụng các khối try-catch-finally để quản lý các ngoại lệ và đảm bảo tài nguyên được xử lý đúng cách.
+**Tôi phải xử lý các trường hợp ngoại lệ khi làm việc với Aspose.Slides như thế nào?**  
+Sử dụng các khối try-catch-finally để quản lý các ngoại lệ và đảm bảo tài nguyên được xử lý đúng cách.

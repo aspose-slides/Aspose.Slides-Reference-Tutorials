@@ -206,5 +206,5 @@ Jelajahi fitur yang lebih canggih dengan menyelami [Dokumentasi Aspose.Slides](h
 
 ## Bagian FAQ
 
-1. **T: Bagaimana cara menangani pengecualian saat bekerja dengan Aspose.Slides?**
-   - A: Gunakan blok try-catch-finally untuk mengelola pengecualian dan memastikan sumber daya dibuang dengan benar.
+**Bagaimana cara menangani pengecualian saat bekerja dengan Aspose.Slides?**  
+Gunakan blok try-catch-finally untuk mengelola pengecualian dan memastikan sumber daya dibuang dengan benar.

@@ -132,20 +132,20 @@ Gotowy, aby podnieść poziom swojej prezentacji? Spróbuj wdrożyć to, czego n
 
 ## Sekcja FAQ
 
-1. **Które wersje JDK są zgodne z Aspose.Slides dla Java 25.4?**
-   - Zalecany jest JDK 16 lub nowszy.
+**Które wersje JDK są zgodne z Aspose.Slides dla Java 25.4?**  
+Zalecany jest JDK 16 lub nowszy.
 
-2. **Jak mogę uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Jak mogę uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-3. **Czy istnieje wsparcie dla obrotu 3D w przypadku kształtów innych niż prostokąty?**
-   - Tak, podobne metody mają zastosowanie do innych Autokształtów dostępnych w Aspose.Slides.
+**Czy istnieje wsparcie dla obrotu 3D w przypadku kształtów innych niż prostokąty?**  
+Tak, podobne metody mają zastosowanie do innych Autokształtów dostępnych w Aspose.Slides.
 
-4. **Czy mogę dodatkowo dostosować efekty świetlne?**
-   - Biblioteka oferuje różnorodne ustawienia oświetlenia i opcje personalizacji.
+**Czy mogę dodatkowo dostosować efekty świetlne?**  
+Biblioteka oferuje różnorodne ustawienia oświetlenia i opcje personalizacji.
 
-5. **Co mam zrobić, jeśli nie mogę zapisać prezentacji z zastosowanymi efektami 3D?**
-   - Upewnij się, że wszystkie zasoby są prawidłowo zainicjowane i sprawdź uprawnienia ścieżki pliku.
+**Co mam zrobić, jeśli nie mogę zapisać prezentacji z zastosowanymi efektami 3D?**  
+Upewnij się, że wszystkie zasoby są prawidłowo zainicjowane i sprawdź uprawnienia ścieżki pliku.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/java/)

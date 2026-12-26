@@ -148,16 +148,21 @@ Att komma åt kommentarer från PowerPoint-bilder med Aspose.Slides för Java ä
 För att fortsätta utforska Aspose.Slides, överväg att experimentera med andra funktioner som bildmanipulation eller att konvertera presentationer till olika format.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Slides för Java?**
-   - Ett kraftfullt bibliotek för att hantera PowerPoint-filer programmatiskt i Java.
-2. **Kan jag komma åt kommentarer från flera bilder samtidigt?**
-   - Ja, gå igenom alla författare och deras tillhörande kommentarer i presentationen.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Förfoga över `Presentation` objekten snabbt och överväg att bearbeta bilderna i bitar om det behövs.
-4. **Är det möjligt att ändra bildkommentarer med Aspose.Slides?**
-   - För närvarande kan du komma åt men inte direkt ändra kommentarer. Du kan däremot återskapa bilder med uppdaterat innehåll.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och kodexempel.
+
+**Vad är Aspose.Slides för Java?**  
+Ett kraftfullt bibliotek för att hantera PowerPoint-filer programmatiskt i Java.
+
+**Kan jag komma åt kommentarer från flera bilder samtidigt?**  
+Ja, gå igenom alla författare och deras tillhörande kommentarer i presentationen.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Förfoga över `Presentation` objekten snabbt och överväg att bearbeta bilderna i bitar om det behövs.
+
+**Är det möjligt att ändra bildkommentarer med Aspose.Slides?**  
+För närvarande kan du komma åt men inte direkt ändra kommentarer. Du kan däremot återskapa bilder med uppdaterat innehåll.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)

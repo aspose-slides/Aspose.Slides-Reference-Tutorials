@@ -177,16 +177,20 @@ Redo att ta det vidare? Försök att implementera dessa tekniker i ditt nästa p
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides för Python?**
-   - Det är ett bibliotek som möjliggör manipulation och skapande av PowerPoint-presentationer programmatiskt med hjälp av Python.
-2. **Kan jag lägga till VBA-makron utan licens?**
-   - Ja, men den kostnadsfria testversionen har begränsningar i funktioner.
-3. **Hur felsöker jag om mitt makro inte fungerar?**
-   - Kontrollera om det finns syntaxfel i din VBA-kod och se till att alla bibliotekssökvägar är korrekta.
-4. **Vilka andra programmeringsspråk kan använda Aspose.Slides?**
-   - Aspose.Slides är även tillgängligt för .NET, Java och C++.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och kodexempel.
+**Vad är Aspose.Slides för Python?**  
+Det är ett bibliotek som möjliggör manipulation och skapande av PowerPoint-presentationer programmatiskt med hjälp av Python.
+
+**Kan jag lägga till VBA-makron utan licens?**  
+Ja, men den kostnadsfria testversionen har begränsningar i funktioner.
+
+**Hur felsöker jag om mitt makro inte fungerar?**  
+Kontrollera om det finns syntaxfel i din VBA-kod och se till att alla bibliotekssökvägar är korrekta.
+
+**Vilka andra programmeringsspråk kan använda Aspose.Slides?**  
+Aspose.Slides är även tillgängligt för .NET, Java och C++.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och kodexempel.
 
 ## Resurser
 

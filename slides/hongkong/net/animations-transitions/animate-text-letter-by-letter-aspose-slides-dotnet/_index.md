@@ -133,16 +133,21 @@ effect.DelayBetweenTextParts = -1.5f; // 即時過渡
 **號召性用語**：今天試試實現這些動畫，看看它們能帶來什麼不同！
 
 ## 常見問題部分
-1. **我可以用單字而不是字母來製作動畫文字嗎？**
-   - 是的，你可以使用 `AnimateTextType.ByWord` 用於逐字動畫。
-2. **Aspose.Slides 的系統需求是什麼？**
-   - 需要 .NET Framework 4.6.1 或更高版本和相容的 IDE。
-3. **如何解決動畫問題？**
-   - 檢查 API 文檔，確保參數正確，並查看錯誤日誌。
-4. **如果我遇到問題，可以獲得支援嗎？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-5. **Aspose.Slides 可以與其他 .NET 函式庫一起使用嗎？**
-   - 是的，它與各種 .NET 元件和函式庫很好地整合。
+
+**我可以用單字而不是字母來製作動畫文字嗎？**  
+是的，你可以使用 `AnimateTextType.ByWord` 用於逐字動畫。
+
+**Aspose.Slides 的系統需求是什麼？**  
+需要 .NET Framework 4.6.1 或更高版本和相容的 IDE。
+
+**如何解決動畫問題？**  
+檢查 API 文檔，確保參數正確，並查看錯誤日誌。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+
+**Aspose.Slides 可以與其他 .NET 函式庫一起使用嗎？**  
+是的，它與各種 .NET 元件和函式庫很好地整合。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference。aspose.com/slides/net/).

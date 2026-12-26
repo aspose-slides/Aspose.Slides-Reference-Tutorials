@@ -151,16 +151,21 @@ By mastering these techniques, you'll significantly enhance the visual quality o
 - Explore integration possibilities such as automating presentations generation within web applications.
 
 ## FAQ Section
-1. **What are the supported custom font file types?**
-   - Aspose.Slides supports TrueType (.ttf) and OpenType (.otf) fonts, among others.
-2. **How do I resolve issues with fonts not displaying correctly in my presentation?**
-   - Ensure the font files are accessible and compatible; check for correct path specifications.
-3. **Can I use this method to apply custom fonts across multiple presentations at once?**
-   - Yes, iterate through a collection of presentation files within your specified directory.
-4. **What is the best way to manage font licenses in Aspose.Slides?**
-   - Regularly review and renew your license as needed; consult Aspose's licensing documentation for specifics.
-5. **How do I optimize performance when working with large numbers of custom fonts?**
-   - Limit the number of concurrently loaded fonts and clear caches post-use to enhance efficiency.
+
+**What are the supported custom font file types?**  
+Aspose.Slides supports TrueType (.ttf) and OpenType (.otf) fonts, among others.
+
+**How do I resolve issues with fonts not displaying correctly in my presentation?**  
+Ensure the font files are accessible and compatible; check for correct path specifications.
+
+**Can I use this method to apply custom fonts across multiple presentations at once?**  
+Yes, iterate through a collection of presentation files within your specified directory.
+
+**What is the best way to manage font licenses in Aspose.Slides?**  
+Regularly review and renew your license as needed; consult Aspose's licensing documentation for specifics.
+
+**How do I optimize performance when working with large numbers of custom fonts?**  
+Limit the number of concurrently loaded fonts and clear caches post-use to enhance efficiency.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/python-net/)

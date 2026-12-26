@@ -183,20 +183,20 @@ Appliquez ces idées à votre prochain projet de présentation et améliorez son
 
 ## Section FAQ
 
-1. **Comment changer la couleur de ligne d'une forme ?**
-   - Utiliser `shape.line_format.fill_format.solid_fill_color.color` pour définir la couleur souhaitée.
+**Comment changer la couleur de ligne d'une forme ?**  
+Utiliser `shape.line_format.fill_format.solid_fill_color.color` pour définir la couleur souhaitée.
 
-2. **Puis-je appliquer différents styles de ligne à plusieurs formes sur une diapositive ?**
-   - Oui, vous pouvez personnaliser individuellement le format de ligne de chaque forme dans une boucle ou une fonction.
+**Puis-je appliquer différents styles de ligne à plusieurs formes sur une diapositive ?**  
+Oui, vous pouvez personnaliser individuellement le format de ligne de chaque forme dans une boucle ou une fonction.
 
-3. **Que faire si mes lignes n’apparaissent pas comme prévu ?**
-   - Assurez-vous que la forme a un contour visible en définissant `fill_format.fill_type` et vérifier les paramètres de couleur.
+**Que faire si mes lignes n’apparaissent pas comme prévu ?**  
+Assurez-vous que la forme a un contour visible en définissant `fill_format.fill_type` et vérifier les paramètres de couleur.
 
-4. **Existe-t-il une limite au nombre de formes que je peux ajouter à une diapositive ?**
-   - Bien qu'il n'y ait pas de limite stricte, les performances peuvent se dégrader avec un nombre excessif de formes complexes.
+**Existe-t-il une limite au nombre de formes que je peux ajouter à une diapositive ?**  
+Bien qu'il n'y ait pas de limite stricte, les performances peuvent se dégrader avec un nombre excessif de formes complexes.
 
-5. **Comment garantir la compatibilité entre les différentes versions de PowerPoint ?**
-   - Aspose.Slides prend en charge différents formats ; vérifiez le [documentation](https://reference.aspose.com/slides/python-net/) pour les fonctionnalités spécifiques à la version.
+**Comment garantir la compatibilité entre les différentes versions de PowerPoint ?**  
+Aspose.Slides prend en charge différents formats ; vérifiez le [documentation](https://reference.aspose.com/slides/python-net/) pour les fonctionnalités spécifiques à la version.
 
 ## Ressources
 - **Documentation**Explorez des guides détaillés et des références API sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).

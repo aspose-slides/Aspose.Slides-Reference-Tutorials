@@ -115,20 +115,20 @@ Python için Aspose.Slides kullanarak bir organizasyon şeması oluşturmayı ba
 
 ## SSS Bölümü
 
-1. **Organizasyon şemamı nasıl özelleştirebilirim?**
-   - SmartArt nesnesinin belirli özelliklerine erişerek düzeni değiştirin ve düğümler ekleyin.
+**Organizasyon şemamı nasıl özelleştirebilirim?**  
+SmartArt nesnesinin belirli özelliklerine erişerek düzeni değiştirin ve düğümler ekleyin.
 
-2. **Aspose.Slides büyük sunumları yönetebilir mi?**
-   - Evet, ancak optimum performans için belleği verimli bir şekilde yönetin.
+**Aspose.Slides büyük sunumları yönetebilir mi?**  
+Evet, ancak optimum performans için belleği verimli bir şekilde yönetin.
 
-3. **PPTX dışındaki formatlarda dışa aktarma desteği var mı?**
-   - Bu eğitim PPTX'e odaklansa da, Aspose.Slides birden fazla dışa aktarma formatını destekler.
+**PPTX dışındaki formatlarda dışa aktarma desteği var mı?**  
+Bu eğitim PPTX'e odaklansa da, Aspose.Slides birden fazla dışa aktarma formatını destekler.
 
-4. **Deneme süresi boyunca lisans sorunlarıyla karşılaşırsam ne olur?**
-   - Lisans dosyanızın doğru bir şekilde yerleştirildiğinden ve kodunuzda doğru bir şekilde referanslandığından emin olun.
+**Deneme süresi boyunca lisans sorunlarıyla karşılaşırsam ne olur?**  
+Lisans dosyanızın doğru bir şekilde yerleştirildiğinden ve kodunuzda doğru bir şekilde referanslandığından emin olun.
 
-5. **Bu özelliği diğer sistemlerle nasıl entegre edebilirim?**
-   - API'leri kullanmayı veya verileri diğer yazılım araçlarıyla uyumlu formatlara aktarmayı düşünün.
+**Bu özelliği diğer sistemlerle nasıl entegre edebilirim?**  
+API'leri kullanmayı veya verileri diğer yazılım araçlarıyla uyumlu formatlara aktarmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

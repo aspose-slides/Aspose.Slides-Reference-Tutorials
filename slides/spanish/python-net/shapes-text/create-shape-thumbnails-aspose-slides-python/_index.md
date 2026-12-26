@@ -138,16 +138,20 @@ Para una mayor exploración, considere profundizar en otras características de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Slides gratis?**
-   - Sí, puedes comenzar con una licencia temporal o una versión de prueba disponible en su [Licencia temporal](https://purchase.aspose.com/temporary-license/) página.
-2. **¿Cómo manejo presentaciones con múltiples diapositivas?**
-   - Recorrer `presentation.slides` y aplicar la misma lógica a cada diapositiva según sea necesario.
-3. **¿Es posible extraer imágenes de otros formatos de archivos?**
-   - Aspose.Slides admite varios formatos, como PPT, PPTX y ODP. Ajuste su archivo de entrada según corresponda.
-4. **¿Qué pasa si mi forma no contiene una imagen?**
-   - Asegúrese de que la forma del objetivo sea compatible con la extracción de imágenes o modifique su código para manejar estos casos sin problemas.
-5. **¿Puedo integrar Aspose.Slides en una aplicación web?**
-   - ¡Por supuesto! Aspose.Slides se puede integrar en aplicaciones web para el procesamiento y renderizado dinámico de presentaciones.
+**¿Puedo utilizar Aspose.Slides gratis?**  
+Sí, puedes comenzar con una licencia temporal o una versión de prueba disponible en su [Licencia temporal](https://purchase.aspose.com/temporary-license/) página.
+
+**¿Cómo manejo presentaciones con múltiples diapositivas?**  
+Recorrer `presentation.slides` y aplicar la misma lógica a cada diapositiva según sea necesario.
+
+**¿Es posible extraer imágenes de otros formatos de archivos?**  
+Aspose.Slides admite varios formatos, como PPT, PPTX y ODP. Ajuste su archivo de entrada según corresponda.
+
+**¿Qué pasa si mi forma no contiene una imagen?**  
+Asegúrese de que la forma del objetivo sea compatible con la extracción de imágenes o modifique su código para manejar estos casos sin problemas.
+
+**¿Puedo integrar Aspose.Slides en una aplicación web?**  
+¡Por supuesto! Aspose.Slides se puede integrar en aplicaciones web para el procesamiento y renderizado dinámico de presentaciones.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)

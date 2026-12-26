@@ -134,16 +134,20 @@ En este tutorial, aprendiste a renderizar diapositivas de PowerPoint con estilos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Slides para Java?**
-   - Puedes instalarlo a través de Maven o Gradle, o descargar el JAR directamente desde el sitio web de Aspose.
-2. **¿Puedo usar Aspose.Slides sin una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
-3. **¿Cuáles son los beneficios de utilizar estilos de degradado en las presentaciones?**
-   - Los estilos de degradado añaden interés visual y profesionalismo a sus diapositivas.
-4. **¿Cómo puedo solucionar problemas de renderizado?**
-   - Asegúrese de que todas las dependencias estén configuradas correctamente y que las rutas sean precisas.
-5. **¿Aspose.Slides es compatible con otros lenguajes de programación?**
-   - Sí, está disponible para .NET, C++, PHP, Python y más.
+**¿Cómo instalo Aspose.Slides para Java?**  
+Puedes instalarlo a través de Maven o Gradle, o descargar el JAR directamente desde el sitio web de Aspose.
+
+**¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
+
+**¿Cuáles son los beneficios de utilizar estilos de degradado en las presentaciones?**  
+Los estilos de degradado añaden interés visual y profesionalismo a sus diapositivas.
+
+**¿Cómo puedo solucionar problemas de renderizado?**  
+Asegúrese de que todas las dependencias estén configuradas correctamente y que las rutas sean precisas.
+
+**¿Aspose.Slides es compatible con otros lenguajes de programación?**  
+Sí, está disponible para .NET, C++, PHP, Python y más.
 
 ## Recursos
 

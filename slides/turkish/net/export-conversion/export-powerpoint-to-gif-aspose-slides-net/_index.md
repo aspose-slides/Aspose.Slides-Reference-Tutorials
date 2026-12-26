@@ -138,20 +138,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarını GIF'lere nası
 Dönüştürmeye başlamaya hazır mısınız? Bu adımları uygulayın ve sunum paylaşımınızı nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Aspose.Slides GIF dışında hangi formatları destekliyor?**
-   - Aspose.Slides PDF, resim (JPEG/PNG), HTML vb. formatlarda dışa aktarmayı destekler.
 
-2. **Dışa aktarılan GIF'in kalitesini ayarlayabilir miyim?**
-   - Evet, değiştir `TransitionFps` Daha akıcı animasyonlar için veya kalite kontrolü için kare boyutunu değiştirin.
+**Aspose.Slides GIF dışında hangi formatları destekliyor?**  
+Aspose.Slides PDF, resim (JPEG/PNG), HTML vb. formatlarda dışa aktarmayı destekler.
 
-3. **Dönüştürülebilecek slayt sayısında bir sınır var mı?**
-   - Birincil kısıtlama sistem kaynaklarıdır; daha büyük sunumlar daha fazla bellek ve işlem gücü gerektirebilir.
+**Dışa aktarılan GIF'in kalitesini ayarlayabilir miyim?**  
+Evet, değiştir `TransitionFps` Daha akıcı animasyonlar için veya kalite kontrolü için kare boyutunu değiştirin.
 
-4. **Uzun vadeli projelerde lisanslama işlemini nasıl yaparım?**
-   - Deneme sınırlamaları olmadan kesintisiz kullanım sağlamak için Aspose'dan ticari lisans satın almayı düşünün.
+**Dönüştürülebilecek slayt sayısında bir sınır var mı?**  
+Birincil kısıtlama sistem kaynaklarıdır; daha büyük sunumlar daha fazla bellek ve işlem gücü gerektirebilir.
 
-5. **Bu özellik web uygulamalarında kullanılabilir mi?**
-   - Evet, bunu ASP.NET veya diğer .NET tabanlı web servislerine entegre edin.
+**Uzun vadeli projelerde lisanslama işlemini nasıl yaparım?**  
+Deneme sınırlamaları olmadan kesintisiz kullanım sağlamak için Aspose'dan ticari lisans satın almayı düşünün.
+
+**Bu özellik web uygulamalarında kullanılabilir mi?**  
+Evet, bunu ASP.NET veya diğer .NET tabanlı web servislerine entegre edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

@@ -156,16 +156,21 @@ Implementar viñetas de párrafo con Aspose.Slides en Java es un proceso sencill
 ¿Listo para llevar tus presentaciones al siguiente nivel? ¡Prueba estas funciones hoy mismo y descubre la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo personalizar aún más los símbolos de viñetas en Aspose.Slides?**
-   - Puede modificar los caracteres, colores y tamaños de las viñetas utilizando los métodos disponibles en la clase ParagraphFormat.
-2. **¿Puedo utilizar viñetas numeradas para las sublistas?**
-   - Sí, puede crear listas numeradas anidadas agregando párrafos adicionales con diferentes estilos o niveles de sangría.
-3. **¿Qué pasa si el rendimiento de mi presentación se degrada con el tiempo?**
-   - Deseche periódicamente los objetos de presentación y mantenga su biblioteca Aspose.Slides actualizada para un rendimiento óptimo.
-4. **¿Existen limitaciones en la cantidad de diapositivas que puedo crear?**
-   - Si bien Aspose.Slides admite una gran cantidad de diapositivas, tenga siempre en cuenta los límites de memoria del sistema cuando trabaje con presentaciones extensas.
-5. **¿Cómo manejo los problemas de licencia?**
-   - Para acceder temporalmente durante la evaluación, solicite una licencia temporal en el sitio web de Aspose. Hay opciones de compra disponibles para uso a largo plazo.
+
+**¿Cómo puedo personalizar aún más los símbolos de viñetas en Aspose.Slides?**  
+Puede modificar los caracteres, colores y tamaños de las viñetas utilizando los métodos disponibles en la clase ParagraphFormat.
+
+**¿Puedo utilizar viñetas numeradas para las sublistas?**  
+Sí, puede crear listas numeradas anidadas agregando párrafos adicionales con diferentes estilos o niveles de sangría.
+
+**¿Qué pasa si el rendimiento de mi presentación se degrada con el tiempo?**  
+Deseche periódicamente los objetos de presentación y mantenga su biblioteca Aspose.Slides actualizada para un rendimiento óptimo.
+
+**¿Existen limitaciones en la cantidad de diapositivas que puedo crear?**  
+Si bien Aspose.Slides admite una gran cantidad de diapositivas, tenga siempre en cuenta los límites de memoria del sistema cuando trabaje con presentaciones extensas.
+
+**¿Cómo manejo los problemas de licencia?**  
+Para acceder temporalmente durante la evaluación, solicite una licencia temporal en el sitio web de Aspose. Hay opciones de compra disponibles para uso a largo plazo.
 
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)

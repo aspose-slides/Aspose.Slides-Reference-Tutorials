@@ -164,16 +164,20 @@ Teraz wiesz, jak wyodrębnić osadzone pliki z prezentacji PowerPoint za pomocą
 
 ## Sekcja FAQ
 
-1. **Czy mogę wyodrębnić wiele typów plików z prezentacji PowerPoint?**
-   - Tak, Aspose.Slides obsługuje wyodrębnianie różnych typów plików przechowywanych jako obiekty OLE.
-2. **Co powinienem zrobić, jeśli podczas rozpakowywania plików wystąpią błędy?**
-   - Sprawdź komunikaty o błędach pod kątem wskazówek i upewnij się, że ścieżki i uprawnienia są ustawione prawidłowo.
-3. **Jak mogę sprawnie prowadzić duże prezentacje?**
-   - Rozważ przetwarzanie slajdów w partiach, aby efektywnie zarządzać wykorzystaniem pamięci.
-4. **Czy istnieje ograniczenie liczby obiektów OLE, które mogę wyodrębnić?**
-   - Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w zależności od złożoności prezentacji i zasobów systemowych.
-5. **Czy tę metodę można zintegrować z innymi systemami?**
-   - Tak, można zautomatyzować wyodrębnianie plików w ramach większych przepływów pracy obejmujących bazy danych lub rozwiązania do przechowywania danych w chmurze.
+**Czy mogę wyodrębnić wiele typów plików z prezentacji PowerPoint?**  
+Tak, Aspose.Slides obsługuje wyodrębnianie różnych typów plików przechowywanych jako obiekty OLE.
+
+**Co powinienem zrobić, jeśli podczas rozpakowywania plików wystąpią błędy?**  
+Sprawdź komunikaty o błędach pod kątem wskazówek i upewnij się, że ścieżki i uprawnienia są ustawione prawidłowo.
+
+**Jak mogę sprawnie prowadzić duże prezentacje?**  
+Rozważ przetwarzanie slajdów w partiach, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Czy istnieje ograniczenie liczby obiektów OLE, które mogę wyodrębnić?**  
+Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w zależności od złożoności prezentacji i zasobów systemowych.
+
+**Czy tę metodę można zintegrować z innymi systemami?**  
+Tak, można zautomatyzować wyodrębnianie plików w ramach większych przepływów pracy obejmujących bazy danych lub rozwiązania do przechowywania danych w chmurze.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

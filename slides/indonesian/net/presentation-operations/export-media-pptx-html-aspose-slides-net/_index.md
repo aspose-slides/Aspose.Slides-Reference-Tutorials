@@ -153,16 +153,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani presentasi besar?**
-   - Optimalkan dengan mengelompokkan tugas dan menggunakan teknik manajemen memori yang efisien di .NET.
-2. **Bisakah saya menyesuaikan keluaran HTML lebih lanjut?**
-   - Ya, jelajahi lebih lanjut `HtmlOptions` pengaturan untuk opsi penyesuaian lebih lanjut.
-3. **Apa persyaratan sistem untuk Aspose.Slides?**
-   - Kompatibel dengan sebagian besar lingkungan .NET modern; periksa kompatibilitas versi tertentu di [situs resmi](https://reference.aspose.com/slides/net/).
-4. **Apakah ada biaya untuk menggunakan Aspose.Slides?**
-   - Uji coba gratis tersedia, dan berbagai pilihan lisensi disediakan berdasarkan kebutuhan Anda.
-5. **Bagaimana cara memecahkan masalah ekspor?**
-   - Periksa jalur berkas, pastikan pengaturan lisensi yang tepat, dan tinjau semua pesan kesalahan untuk mencari petunjuk.
+**Bagaimana cara menangani presentasi besar?**  
+Optimalkan dengan mengelompokkan tugas dan menggunakan teknik manajemen memori yang efisien di .NET.
+
+**Bisakah saya menyesuaikan keluaran HTML lebih lanjut?**  
+Ya, jelajahi lebih lanjut `HtmlOptions` pengaturan untuk opsi penyesuaian lebih lanjut.
+
+**Apa persyaratan sistem untuk Aspose.Slides?**  
+Kompatibel dengan sebagian besar lingkungan .NET modern; periksa kompatibilitas versi tertentu di [situs resmi](https://reference.aspose.com/slides/net/).
+
+**Apakah ada biaya untuk menggunakan Aspose.Slides?**  
+Uji coba gratis tersedia, dan berbagai pilihan lisensi disediakan berdasarkan kebutuhan Anda.
+
+**Bagaimana cara memecahkan masalah ekspor?**  
+Periksa jalur berkas, pastikan pengaturan lisensi yang tepat, dan tinjau semua pesan kesalahan untuk mencari petunjuk.
 
 ## Sumber daya
 

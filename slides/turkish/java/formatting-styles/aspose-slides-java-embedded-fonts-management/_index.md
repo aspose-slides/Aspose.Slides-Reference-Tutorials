@@ -164,20 +164,20 @@ Bu eğitimde, Aspose.Slides for Java kullanarak gömülü yazı tiplerini yönet
 
 ## SSS Bölümü
 
-1. **Birden fazla yazı tipini aynı anda nasıl kaldırabilirim?**
-   - Döngü boyunca `embeddedFonts` dizi ve çağrı `removeEmbeddedFont()` kaldırmak istediğiniz her yazı tipi için.
+**Birden fazla yazı tipini aynı anda nasıl kaldırabilirim?**  
+Döngü boyunca `embeddedFonts` dizi ve çağrı `removeEmbeddedFont()` kaldırmak istediğiniz her yazı tipi için.
 
-2. **Slaytları PNG dışındaki formatlarda da oluşturabilir miyim?**
-   - Evet, Aspose.Slides JPEG, BMP, GIF vb. gibi çeşitli resim formatlarını destekler. `ImageIO.write(image, "FORMAT", file)` İstenilen format dizesiyle.
+**Slaytları PNG dışındaki formatlarda da oluşturabilir miyim?**  
+Evet, Aspose.Slides JPEG, BMP, GIF vb. gibi çeşitli resim formatlarını destekler. `ImageIO.write(image, "FORMAT", file)` İstenilen format dizesiyle.
 
-3. **Sunumumda 'Calibri' bulunamazsa ne olur?**
-   - Kod, kaldırma adımını atlayacak ve hatasız bir şekilde ilerleyecektir.
+**Sunumumda 'Calibri' bulunamazsa ne olur?**  
+Kod, kaldırma adımını atlayacak ve hatasız bir şekilde ilerleyecektir.
 
-4. **Slaytları oluştururken yüksek kaliteli görseller elde etmeyi nasıl sağlayabilirim?**
-   - Ayarla `Dimension` geçirilen değerler `getThumbnail()` daha yüksek çözünürlüklü çıktılar için.
+**Slaytları oluştururken yüksek kaliteli görseller elde etmeyi nasıl sağlayabilirim?**  
+Ayarla `Dimension` geçirilen değerler `getThumbnail()` daha yüksek çözünürlüklü çıktılar için.
 
-5. **Aspose.Slides kurulumunda karşılaşılan yaygın sorunlar nelerdir?**
-   - JDK sürümünüzün bağımlılığınızdaki sınıflandırıcıyla eşleştiğinden emin olun ve kod parçacıklarındaki tüm yolların doğru şekilde ayarlandığından emin olun.
+**Aspose.Slides kurulumunda karşılaşılan yaygın sorunlar nelerdir?**  
+JDK sürümünüzün bağımlılığınızdaki sınıflandırıcıyla eşleştiğinden emin olun ve kod parçacıklarındaki tüm yolların doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/java/)

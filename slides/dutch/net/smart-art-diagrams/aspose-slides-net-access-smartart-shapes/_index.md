@@ -140,20 +140,20 @@ Ontdek verdere functionaliteiten van Aspose.Slides door de [documentatie](https:
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Slides voor .NET?**  
-   Het is een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen maken, bewerken, converteren en manipuleren met behulp van C# en andere .NET-talen.
+**Wat is Aspose.Slides voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars PowerPoint-presentaties programmatisch kunnen maken, bewerken, converteren en manipuleren met behulp van C# en andere .NET-talen.
 
-2. **Kan ik Aspose.Slides gebruiken zonder het te kopen?**  
-   Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen voor evaluatiedoeleinden.
+**Kan ik Aspose.Slides gebruiken zonder het te kopen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie aanschaffen voor evaluatiedoeleinden.
 
-3. **Hoe kan ik SmartArt-inhoud programmatisch bijwerken?**  
-   Nadat u toegang hebt gekregen tot de SmartArt-vorm zoals gedemonstreerd, kunt u verschillende methoden gebruiken die door `ISmartArt` om de inhoud ervan te wijzigen.
+**Hoe kan ik SmartArt-inhoud programmatisch bijwerken?**  
+Nadat u toegang hebt gekregen tot de SmartArt-vorm zoals gedemonstreerd, kunt u verschillende methoden gebruiken die door `ISmartArt` om de inhoud ervan te wijzigen.
 
-4. **Welke bestandsformaten ondersteunt Aspose.Slides?**  
-   Het ondersteunt een breed scala aan presentatieformaten, waaronder PPT, PPTX en ODP.
+**Welke bestandsformaten ondersteunt Aspose.Slides?**  
+Het ondersteunt een breed scala aan presentatieformaten, waaronder PPT, PPTX en ODP.
 
-5. **Zijn er beperkingen aan de proefversie?**  
-   De proefversie kan bepaalde beperkingen hebben, zoals watermerken of andere functiebeperkingen, waardoor het niet mogelijk is de volledige mogelijkheden van de bibliotheek te evalueren.
+**Zijn er beperkingen aan de proefversie?**  
+De proefversie kan bepaalde beperkingen hebben, zoals watermerken of andere functiebeperkingen, waardoor het niet mogelijk is de volledige mogelijkheden van de bibliotheek te evalueren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

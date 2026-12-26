@@ -142,16 +142,21 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur lanjutan
 **Ajakan Bertindak**: Terapkan langkah-langkah keamanan ini dalam proyek Anda saat ini dan lihatlah perbedaan yang ditimbulkannya!
 
 ## Bagian FAQ
-1. **Bagaimana cara memperbarui presentasi yang ada dengan kata sandi?**
-   - Muat presentasi menggunakan Aspose.Slides, terapkan `Encrypt` metode, lalu simpan.
-2. **Bisakah saya menghapus proteksi kata sandi dari properti dokumen?**
-   - Ya, gunakan `DecryptDocumentProperties` metode untuk menghapus proteksi kata sandi.
-3. **Apa masalah umum saat menyimpan presentasi?**
-   - Pastikan jalur berkas sudah benar dan izin ditetapkan untuk menulis berkas.
-4. **Apakah Aspose.Slides kompatibel dengan semua versi .NET?**
-   - Mendukung beberapa kerangka kerja .NET, termasuk .NET Core dan .NET 5+.
-5. **Bagaimana cara mengatasi kesalahan enkripsi dalam presentasi saya?**
-   - Periksa apakah kata sandi sudah benar dan tidak ada kesalahan ketik atau masalah sintaksis dalam kode Anda.
+
+**Bagaimana cara memperbarui presentasi yang ada dengan kata sandi?**  
+Muat presentasi menggunakan Aspose.Slides, terapkan `Encrypt` metode, lalu simpan.
+
+**Bisakah saya menghapus proteksi kata sandi dari properti dokumen?**  
+Ya, gunakan `DecryptDocumentProperties` metode untuk menghapus proteksi kata sandi.
+
+**Apa masalah umum saat menyimpan presentasi?**  
+Pastikan jalur berkas sudah benar dan izin ditetapkan untuk menulis berkas.
+
+**Apakah Aspose.Slides kompatibel dengan semua versi .NET?**  
+Mendukung beberapa kerangka kerja .NET, termasuk .NET Core dan .NET 5+.
+
+**Bagaimana cara mengatasi kesalahan enkripsi dalam presentasi saya?**  
+Periksa apakah kata sandi sudah benar dan tidak ada kesalahan ketik atau masalah sintaksis dalam kode Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)

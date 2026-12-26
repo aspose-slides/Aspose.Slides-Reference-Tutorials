@@ -162,16 +162,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Slides?**
-   - Ez egy .NET könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Ingyenesen használhatom az Aspose.Slides-t?**
-   - Igen, van egy ingyenes próbaverzió, amellyel a licenc megvásárlása előtt kipróbálhatja a funkciókat.
-3. **Lehetséges csak az egyes diák lábléceit frissíteni?**
-   - Igen, az egyes diák egyenkénti elérésével a `Slide` objektum és lábléc szövegének beállítása a következővel: `HeaderFooterManager`.
-4. **Hogyan alkalmazhatok különböző fejléceket a prezentációm különböző szakaszaihoz?**
-   - Hozz létre különálló fő diákat minden egyes szakaszhoz, és szabd testre a fejlécbeállításaikat.
-5. **Az Aspose.Slides képes más PowerPoint elemeket, például animációkat kezelni?**
-   - Igen, az Aspose.Slides átfogó támogatást nyújt a prezentációk kezeléséhez, beleértve az animációkat és a multimédiás tartalmakat.
+**Mi az Aspose.Slides?**  
+Ez egy .NET könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Ingyenesen használhatom az Aspose.Slides-t?**  
+Igen, van egy ingyenes próbaverzió, amellyel a licenc megvásárlása előtt kipróbálhatja a funkciókat.
+
+**Lehetséges csak az egyes diák lábléceit frissíteni?**  
+Igen, az egyes diák egyenkénti elérésével a `Slide` objektum és lábléc szövegének beállítása a következővel: `HeaderFooterManager`.
+
+**Hogyan alkalmazhatok különböző fejléceket a prezentációm különböző szakaszaihoz?**  
+Hozz létre különálló fő diákat minden egyes szakaszhoz, és szabd testre a fejlécbeállításaikat.
+
+**Az Aspose.Slides képes más PowerPoint elemeket, például animációkat kezelni?**  
+Igen, az Aspose.Slides átfogó támogatást nyújt a prezentációk kezeléséhez, beleértve az animációkat és a multimédiás tartalmakat.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

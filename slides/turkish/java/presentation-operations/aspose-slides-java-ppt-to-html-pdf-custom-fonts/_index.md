@@ -125,16 +125,21 @@ Bu kılavuzu takip ederek, tutarlı tipografiyi koruyarak Aspose.Slides kullanar
 Bu dönüşümleri projelerinize uygulamayı deneyin veya Aspose.Slides kitaplığındaki daha gelişmiş özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Slides nedir?**
-   - Java kullanarak PowerPoint sunumlarını programlı olarak yönetmek ve dönüştürmek için güçlü bir kütüphane.
-2. **Dönüştürme sırasında yazı tiplerini dinamik olarak değiştirebilir miyim?**
-   - Evet, eğitimde gösterildiği gibi farklı varsayılan düzenli yazı tipleri ayarlayarak.
-3. **Aspose.Slides tüm Java sürümleriyle uyumlu mudur?**
-   - Birden fazla JDK sürümünü destekler, ancak 25.4 sürümü en azından JDK 16 gerektirir.
-4. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-5. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Java ortamınızı optimize etmeyi ve Aspose.Slides'ın bellek yönetimi özelliklerini kullanmayı düşünün.
+
+**Aspose.Slides nedir?**  
+Java kullanarak PowerPoint sunumlarını programlı olarak yönetmek ve dönüştürmek için güçlü bir kütüphane.
+
+**Dönüştürme sırasında yazı tiplerini dinamik olarak değiştirebilir miyim?**  
+Evet, eğitimde gösterildiği gibi farklı varsayılan düzenli yazı tipleri ayarlayarak.
+
+**Aspose.Slides tüm Java sürümleriyle uyumlu mudur?**  
+Birden fazla JDK sürümünü destekler, ancak 25.4 sürümü en azından JDK 16 gerektirir.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+
+**Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Java ortamınızı optimize etmeyi ve Aspose.Slides'ın bellek yönetimi özelliklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - **Belgeler:** Resmi rehberi şu adreste keşfedin: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).

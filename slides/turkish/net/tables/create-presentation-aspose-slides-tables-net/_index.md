@@ -135,20 +135,20 @@ Daha fazla araştırma için, multimedya öğeleri ekleme veya sunumları farkl�
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+.NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
 
-2. **Bir slayda birden fazla tablo ekleyebilir miyim?**
-   - Evet, arayabilirsiniz `AddTable` farklı parametrelerle birden fazla kez.
+**Bir slayda birden fazla tablo ekleyebilir miyim?**  
+Evet, arayabilirsiniz `AddTable` farklı parametrelerle birden fazla kez.
 
-3. **Aspose.Slides for .NET hangi dosya formatlarını destekliyor?**
-   - PPTX, PDF, SVG ve daha fazlasını destekler.
+**Aspose.Slides for .NET hangi dosya formatlarını destekliyor?**  
+PPTX, PDF, SVG ve daha fazlasını destekler.
 
-4. **Başvurumda lisanslamayı nasıl hallederim?**
-   - Lisansı kullanarak ayarlayın `License` Aspose tarafından sağlanan sınıf.
+**Başvurumda lisanslamayı nasıl hallederim?**  
+Lisansı kullanarak ayarlayın `License` Aspose tarafından sağlanan sınıf.
 
-5. **Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

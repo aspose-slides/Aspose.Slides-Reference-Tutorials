@@ -129,16 +129,21 @@ Siguiendo esta guía, ahora puede convertir presentaciones de PowerPoint a HTML 
 - Integre presentaciones convertidas en sistemas existentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar errores de ruta de archivo?**
-   - Asegúrese de que las rutas sean correctas y accesibles desde el entorno de ejecución de su aplicación.
-2. **¿Qué pasa si mi salida HTML no incluye notas?**
-   - Verificar `htmlOpt.HtmlFormatter` Está configurado para incluir la estructura del documento con notas.
-3. **¿Puedo convertir presentaciones en masa?**
-   - Sí, utilice un bucle o procesamiento por lotes para lograr eficiencia.
-4. **¿Aspose.Slides es de uso gratuito?**
-   - Hay una prueba gratuita disponible; el uso a largo plazo requiere la compra de una licencia o la adquisición de una licencia temporal.
-5. **¿Cuáles son los problemas de rendimiento más comunes con presentaciones grandes?**
-   - La gestión de la memoria y el tiempo de procesamiento pueden ser un desafío; optimice los recursos y considere métodos asincrónicos.
+
+**¿Cómo puedo solucionar errores de ruta de archivo?**  
+Asegúrese de que las rutas sean correctas y accesibles desde el entorno de ejecución de su aplicación.
+
+**¿Qué pasa si mi salida HTML no incluye notas?**  
+Verificar `htmlOpt.HtmlFormatter` Está configurado para incluir la estructura del documento con notas.
+
+**¿Puedo convertir presentaciones en masa?**  
+Sí, utilice un bucle o procesamiento por lotes para lograr eficiencia.
+
+**¿Aspose.Slides es de uso gratuito?**  
+Hay una prueba gratuita disponible; el uso a largo plazo requiere la compra de una licencia o la adquisición de una licencia temporal.
+
+**¿Cuáles son los problemas de rendimiento más comunes con presentaciones grandes?**  
+La gestión de la memoria y el tiempo de procesamiento pueden ser un desafío; optimice los recursos y considere métodos asincrónicos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

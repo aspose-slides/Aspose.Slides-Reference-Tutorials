@@ -138,20 +138,20 @@ Aspose.Slides for .NET kullanarak PowerPoint metnine sütunları dinamik olarak 
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'i nasıl yüklerim?**
-   - Kurulum bölümünde anlatıldığı gibi NuGet'i veya Paket Yöneticisini kullanın.
+**Aspose.Slides for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde anlatıldığı gibi NuGet'i veya Paket Yöneticisini kullanın.
 
-2. **Üçten fazla sütun metin ekleyebilir miyim?**
-   - Evet, ayarla `format.ColumnCount` İstediğiniz sütun sayısına kadar.
+**Üçten fazla sütun metin ekleyebilir miyim?**  
+Evet, ayarla `format.ColumnCount` İstediğiniz sütun sayısına kadar.
 
-3. **Metnim bir sütundan taşarsa ne olur?**
-   - Metin boyutunu veya kapsayıcı boyutlarını ayarlamayı düşünün.
+**Metnim bir sütundan taşarsa ne olur?**  
+Metin boyutunu veya kapsayıcı boyutlarını ayarlamayı düşünün.
 
-4. **Sütun aralıklarını dinamik olarak değiştirmek mümkün müdür?**
-   - Kesinlikle değiştir `format.ColumnSpacing` farklı düzenler için gerektiği gibi.
+**Sütun aralıklarını dinamik olarak değiştirmek mümkün müdür?**  
+Kesinlikle değiştir `format.ColumnSpacing` farklı düzenler için gerektiği gibi.
 
-5. **Aspose.Slides ticari projelerde kullanılabilir mi?**
-   - Evet, Aspose'dan geçerli bir lisans aldıktan sonra.
+**Aspose.Slides ticari projelerde kullanılabilir mi?**  
+Evet, Aspose'dan geçerli bir lisans aldıktan sonra.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)

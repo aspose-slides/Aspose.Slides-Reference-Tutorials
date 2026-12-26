@@ -149,16 +149,21 @@ Ten przewodnik przeprowadzi Cię przez inicjowanie obiektu prezentacji, konfigur
 Gotowy, aby to wypróbować? Zanurz się i zacznij transformować swoje prezentacje już dziś!
 
 ## Sekcja FAQ
-1. **Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
-   - Aby efektywnie zarządzać wykorzystaniem pamięci, stosuj przetwarzanie strumieniowe lub przetwarzanie fragmentów.
-2. **Czy mogę dodatkowo dostosować animacje dla konkretnych kształtów?**
-   - Tak, poznaj `Shape` metody klasy służące do precyzyjnego dostrajania ustawień animacji.
-3. **Czy istnieje możliwość podglądu wyjścia HTML5 przed zapisaniem?**
-   - Choć Aspose.Slides nie oferuje bezpośredniego podglądu, można renderować fragmenty prezentacji w celu przetestowania wyników.
-4. **Jakie są wymagania systemowe do uruchamiania aplikacji Java Aspose.Slides?**
-   - Upewnij się, że JDK16 lub nowszy jest zainstalowany i poprawnie skonfigurowany w środowisku kompilacji.
-5. **Czy mogę zintegrować to rozwiązanie z procesem CI/CD?**
-   - Zdecydowanie tak, użyj skryptów Maven lub Gradle, aby zautomatyzować zadania konwersji w ramach swojego procesu tworzenia oprogramowania.
+
+**Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
+Aby efektywnie zarządzać wykorzystaniem pamięci, stosuj przetwarzanie strumieniowe lub przetwarzanie fragmentów.
+
+**Czy mogę dodatkowo dostosować animacje dla konkretnych kształtów?**  
+Tak, poznaj `Shape` metody klasy służące do precyzyjnego dostrajania ustawień animacji.
+
+**Czy istnieje możliwość podglądu wyjścia HTML5 przed zapisaniem?**  
+Choć Aspose.Slides nie oferuje bezpośredniego podglądu, można renderować fragmenty prezentacji w celu przetestowania wyników.
+
+**Jakie są wymagania systemowe do uruchamiania aplikacji Java Aspose.Slides?**  
+Upewnij się, że JDK16 lub nowszy jest zainstalowany i poprawnie skonfigurowany w środowisku kompilacji.
+
+**Czy mogę zintegrować to rozwiązanie z procesem CI/CD?**  
+Zdecydowanie tak, użyj skryptów Maven lub Gradle, aby zautomatyzować zadania konwersji w ramach swojego procesu tworzenia oprogramowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

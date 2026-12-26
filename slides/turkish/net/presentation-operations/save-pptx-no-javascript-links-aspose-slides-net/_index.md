@@ -117,20 +117,20 @@ Bu kılavuzu takip ederek, JavaScript bağlantılarını atlayarak PowerPoint su
 
 ## SSS Bölümü
 
-1. **Belirtilen yol mevcut değilse ne olur?**
-   - Kodu çalıştırmadan önce hem kaynak hem de çıktı dizinlerinin doğru şekilde ayarlandığından emin olun.
+**Belirtilen yol mevcut değilse ne olur?**  
+Kodu çalıştırmadan önce hem kaynak hem de çıktı dizinlerinin doğru şekilde ayarlandığından emin olun.
 
-2. **Bu özelliği büyük PowerPoint dosyalarında kullanabilir miyim?**
-   - Evet, ancak performansı optimize etmek için yalnızca gerekli slaytları yüklemeyi düşünün.
+**Bu özelliği büyük PowerPoint dosyalarında kullanabilir miyim?**  
+Evet, ancak performansı optimize etmek için yalnızca gerekli slaytları yüklemeyi düşünün.
 
-3. **Kaydetme sırasında istisnaları nasıl ele alabilirim?**
-   - Olası hataları etkili bir şekilde yönetmek için kaydetme işleminin etrafına try-catch blokları uygulayın.
+**Kaydetme sırasında istisnaları nasıl ele alabilirim?**  
+Olası hataları etkili bir şekilde yönetmek için kaydetme işleminin etrafına try-catch blokları uygulayın.
 
-4. **Atlanan bağlantıları kaydetmenin bir yolu var mı?**
-   - Şu anda Aspose.Slides atlanan bağlantılar için günlük kaydı sağlamaz, ancak her bağlantıyı işlemeden önce özel günlük kaydı uygulayabilirsiniz.
+**Atlanan bağlantıları kaydetmenin bir yolu var mı?**  
+Şu anda Aspose.Slides atlanan bağlantılar için günlük kaydı sağlamaz, ancak her bağlantıyı işlemeden önce özel günlük kaydı uygulayabilirsiniz.
 
-5. **Bu özellik diğer sistemlerle entegre edilebilir mi?**
-   - Kesinlikle! Belge yönetim sistemleriyle entegrasyonu veya süreci daha büyük uygulamalar içinde otomatikleştirmeyi düşünün.
+**Bu özellik diğer sistemlerle entegre edilebilir mi?**  
+Kesinlikle! Belge yönetim sistemleriyle entegrasyonu veya süreci daha büyük uygulamalar içinde otomatikleştirmeyi düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

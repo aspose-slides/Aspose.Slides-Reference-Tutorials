@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 透過將 Aspose.Slides for .NET 整合到您的專案中，您可以有效地管理具有自訂字體的簡報並將其無縫匯出為各種格式。本教學為您提供了使用指定預設字體載入簡報以及產生縮圖或將文件轉換為 PDF/XPS 的知識。
 **後續步驟**：探索 Aspose.Slides 的附加功能，例如幻燈片動畫和多媒體整合。嘗試不同的配置來進一步自訂您的簡報管理流程。
 ## 常見問題部分（H2）
-1. **載入簡報時如何處理遺失的字體？**
-   - 使用 `LoadOptions` 指定預設後備字體，即使某些字體不可用也能確保一致性。
-2. **我可以將幻燈片單獨匯出為圖像嗎？**
-   - 是的，使用 `GetThumbnail` 方法適用於您想要匯出的每張投影片。
-3. **Aspose.Slides 可以將簡報匯出為哪些格式？**
-   - 除了 PDF 和 XPS，它還支援匯出為 PNG、JPEG 和 BMP 等影像格式。
-4. **如何確保縮圖的高品質？**
-   - 調整尺寸 `GetThumbnail` 以獲得更高解析度的圖像。
-5. **使用 Aspose.Slides 時檔案大小或投影片數量是否有限制？**
-   - 沒有固有的限制，但檔案越大，效能可能會越差；進行相應優化。
+
+**載入簡報時如何處理遺失的字體？**  
+使用 `LoadOptions` 指定預設後備字體，即使某些字體不可用也能確保一致性。
+
+**我可以將幻燈片單獨匯出為圖像嗎？**  
+是的，使用 `GetThumbnail` 方法適用於您想要匯出的每張投影片。
+
+**Aspose.Slides 可以將簡報匯出為哪些格式？**  
+除了 PDF 和 XPS，它還支援匯出為 PNG、JPEG 和 BMP 等影像格式。
+
+**如何確保縮圖的高品質？**  
+調整尺寸 `GetThumbnail` 以獲得更高解析度的圖像。
+
+**使用 Aspose.Slides 時檔案大小或投影片數量是否有限制？**  
+沒有固有的限制，但檔案越大，效能可能會越差；進行相應優化。
+
 ## 資源
 - **文件**： [Aspose.Slides .NET 參考](https://reference.aspose.com/slides/net/)
 - **下載**： [最新發布](https://releases.aspose.com/slides/net/)

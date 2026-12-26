@@ -139,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo thư m�
 Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách truy cập [Tài liệu Aspose](https://reference.aspose.com/slides/java/)Thử nghiệm với các thành phần đa phương tiện khác nhau để nâng cao bài thuyết trình của bạn hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?** 
-   Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
-2. **Tôi phải xử lý các tệp video lớn như thế nào khi nhúng chúng vào slide?**
-   Tối ưu hóa kích thước tệp video và sử dụng định dạng hiệu quả để đảm bảo hiệu suất mượt mà.
-3. **Tôi có thể tùy chỉnh cài đặt phát lại của video nhúng không?**
-   Có, Aspose.Slides cho phép bạn thiết lập nhiều tùy chọn phát lại khác nhau như phát tự động và điều khiển âm lượng.
-4. **Tôi phải làm sao nếu việc tạo thư mục của tôi không thành công do vấn đề về quyền?**
-   Đảm bảo ứng dụng của bạn có đủ quyền cần thiết hoặc xử lý ngoại lệ một cách phù hợp trong mã của bạn.
-5. **Có cách nào để xem trước những thay đổi trước khi lưu bản trình bày không?**
-   Sử dụng khả năng kết xuất của Aspose.Slides để xem trước các slide trong môi trường Java của bạn.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint trong các ứng dụng Java.
+
+**Tôi phải xử lý các tệp video lớn như thế nào khi nhúng chúng vào slide?**  
+Tối ưu hóa kích thước tệp video và sử dụng định dạng hiệu quả để đảm bảo hiệu suất mượt mà.
+
+**Tôi có thể tùy chỉnh cài đặt phát lại của video nhúng không?**  
+Có, Aspose.Slides cho phép bạn thiết lập nhiều tùy chọn phát lại khác nhau như phát tự động và điều khiển âm lượng.
+
+**Tôi phải làm sao nếu việc tạo thư mục của tôi không thành công do vấn đề về quyền?**  
+Đảm bảo ứng dụng của bạn có đủ quyền cần thiết hoặc xử lý ngoại lệ một cách phù hợp trong mã của bạn.
+
+**Có cách nào để xem trước những thay đổi trước khi lưu bản trình bày không?**  
+Sử dụng khả năng kết xuất của Aspose.Slides để xem trước các slide trong môi trường Java của bạn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)

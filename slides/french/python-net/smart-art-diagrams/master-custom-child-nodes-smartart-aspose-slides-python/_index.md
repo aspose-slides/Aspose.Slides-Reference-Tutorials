@@ -149,16 +149,22 @@ Vous avez appris à manipuler efficacement les nœuds enfants SmartArt avec Aspo
 
 Prêt à aller plus loin ? Essayez d'appliquer ces techniques à votre prochain projet de présentation !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Slides pour Python ?**
-   Aspose.Slides est une bibliothèque robuste qui vous permet de créer, manipuler et convertir des présentations PowerPoint par programmation à l'aide de Python.
-2. **Puis-je manipuler les formes SmartArt avec d’autres langages de programmation ?**
-   Oui, Aspose.Slides prend en charge plusieurs langages, notamment .NET, Java, C++, etc.
-3. **Comment gérer efficacement de grandes présentations ?**
-   Optimisez en limitant les manipulations simultanées des nœuds et en gérant efficacement la mémoire.
-4. **Quelles sont les options de licence pour Aspose.Slides ?**
-   Les options incluent un essai gratuit, des licences temporaires ou l’achat d’une licence complète.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides pour Python ?**
-   Visitez la documentation officielle et les forums pour accéder à des guides complets et au support communautaire.
+
+**Qu'est-ce qu'Aspose.Slides pour Python ?**  
+Aspose.Slides est une bibliothèque robuste qui vous permet de créer, manipuler et convertir des présentations PowerPoint par programmation à l'aide de Python.
+
+**Puis-je manipuler les formes SmartArt avec d’autres langages de programmation ?**  
+Oui, Aspose.Slides prend en charge plusieurs langages, notamment .NET, Java, C++, etc.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Optimisez en limitant les manipulations simultanées des nœuds et en gérant efficacement la mémoire.
+
+**Quelles sont les options de licence pour Aspose.Slides ?**  
+Les options incluent un essai gratuit, des licences temporaires ou l’achat d’une licence complète.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides pour Python ?**  
+Visitez la documentation officielle et les forums pour accéder à des guides complets et au support communautaire.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/python-net/)

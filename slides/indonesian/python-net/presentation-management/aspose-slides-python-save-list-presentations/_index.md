@@ -123,16 +123,21 @@ Dalam tutorial ini, kami telah mempelajari cara menyimpan presentasi dan membuat
 **Langkah Berikutnya:** Cobalah menerapkan aplikasi berfitur lengkap yang mengotomatiskan seluruh alur kerja presentasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Slides?**
-   - Pustaka yang hebat untuk mengelola presentasi dalam berbagai format menggunakan Python.
-2. **Bagaimana cara mengatur Aspose.Slides di komputer saya?**
-   - Instal melalui pip dan ikuti langkah-langkah lisensi yang dirinci di atas.
-3. **Bisakah saya menyimpan presentasi dalam format yang berbeda?**
-   - Ya, jelajahi `slides.export.SaveFormat` untuk pilihan yang didukung.
-4. **Bagaimana jika direktori saya tidak ada saat mencantumkan file?**
-   - Tangani pengecualian menggunakan blok try-except untuk mengelola kesalahan dengan baik.
-5. **Apakah ada implikasi kinerja jika sering menyimpan presentasi besar?**
-   - Pertimbangkan untuk mengoptimalkan operasi file dan mengelola sumber daya secara efektif untuk meminimalkan dampak.
+
+**Apa itu Aspose.Slides?**  
+Pustaka yang hebat untuk mengelola presentasi dalam berbagai format menggunakan Python.
+
+**Bagaimana cara mengatur Aspose.Slides di komputer saya?**  
+Instal melalui pip dan ikuti langkah-langkah lisensi yang dirinci di atas.
+
+**Bisakah saya menyimpan presentasi dalam format yang berbeda?**  
+Ya, jelajahi `slides.export.SaveFormat` untuk pilihan yang didukung.
+
+**Bagaimana jika direktori saya tidak ada saat mencantumkan file?**  
+Tangani pengecualian menggunakan blok try-except untuk mengelola kesalahan dengan baik.
+
+**Apakah ada implikasi kinerja jika sering menyimpan presentasi besar?**  
+Pertimbangkan untuk mengoptimalkan operasi file dan mengelola sumber daya secara efektif untuk meminimalkan dampak.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)

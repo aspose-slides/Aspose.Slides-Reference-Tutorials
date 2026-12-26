@@ -126,16 +126,20 @@ Készen állsz kipróbálni? Merülj el a kódban, és kezdd el testreszabni a p
 
 ## GYIK szekció
 
-1. **Be tudom állítani az átlátszóságot több táblázaton egyszerre?**
-   - Igen, végigmegyek az összes táblázatalakzaton egy dián, és egyenként alkalmazom az átlátszósági beállítást.
-2. **Mi van, ha a táblázatom nem a második alakzat a dián?**
-   - Igazítsa az indexet a táblázat pozíciójához, vagy ismételje meg a műveletet `pres.slides[0].shapes` dinamikusan megtalálni.
-3. **Hogyan befolyásolja az átlátszóság változtatása a nyomtatást?**
-   - Előfordulhat, hogy az átlátszóság nem látható nyomtatásban; a nyomtatott tartalom tisztaságát előzetesen tesztelje.
-4. **Visszaállíthatom a táblázat teljes átlátszatlanságát később?**
-   - Igen, a teljes átlátszóság eléréséhez állítsa vissza az átlátszóság értékét 0-ra.
-5. **Milyen egyéb testreszabási lehetőségek érhetők el az Aspose.Slides segítségével?**
-   - Fedezze fel az olyan funkciókat, mint az alakzatok átméretezése, a szövegformázás és a diaátmenetek, hogy még gazdagabb prezentációkat készíthessen.
+**Be tudom állítani az átlátszóságot több táblázaton egyszerre?**  
+Igen, végigmegyek az összes táblázatalakzaton egy dián, és egyenként alkalmazom az átlátszósági beállítást.
+
+**Mi van, ha a táblázatom nem a második alakzat a dián?**  
+Igazítsa az indexet a táblázat pozíciójához, vagy ismételje meg a műveletet `pres.slides[0].shapes` dinamikusan megtalálni.
+
+**Hogyan befolyásolja az átlátszóság változtatása a nyomtatást?**  
+Előfordulhat, hogy az átlátszóság nem látható nyomtatásban; a nyomtatott tartalom tisztaságát előzetesen tesztelje.
+
+**Visszaállíthatom a táblázat teljes átlátszatlanságát később?**  
+Igen, a teljes átlátszóság eléréséhez állítsa vissza az átlátszóság értékét 0-ra.
+
+**Milyen egyéb testreszabási lehetőségek érhetők el az Aspose.Slides segítségével?**  
+Fedezze fel az olyan funkciókat, mint az alakzatok átméretezése, a szövegformázás és a diaátmenetek, hogy még gazdagabb prezentációkat készíthessen.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

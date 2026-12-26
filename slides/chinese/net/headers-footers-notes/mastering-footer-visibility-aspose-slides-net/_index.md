@@ -156,20 +156,20 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // 启用可见性
 
 ## 常见问题解答部分
 
-1. **Aspose.Slides 所需的最低 .NET 版本是多少？**
-   - 该库支持.NET Framework 4.5 或更高版本。
+**Aspose.Slides 所需的最低 .NET 版本是多少？**  
+该库支持.NET Framework 4.5 或更高版本。
 
-2. **我可以在具有多个主幻灯片的演示文稿中设置页脚可见性吗？**
-   - 是的，遍历每个主幻灯片以单独应用设置。
+**我可以在具有多个主幻灯片的演示文稿中设置页脚可见性吗？**  
+是的，遍历每个主幻灯片以单独应用设置。
 
-3. **如何处理没有母版幻灯片的演示文稿？**
-   - 您可以使用创建一个 `presentation。Masters.AddClone(presentation.LayoutSlides[0])`.
+**如何处理没有母版幻灯片的演示文稿？**  
+您可以使用创建一个 `presentation。Masters.AddClone(presentation.LayoutSlides[0])`.
 
-4. **如果设置可见性后页脚文本不可见怎么办？**
-   - 确保每个主幻灯片和布局幻灯片上的页脚内容设置正确。
+**如果设置可见性后页脚文本不可见怎么办？**  
+确保每个主幻灯片和布局幻灯片上的页脚内容设置正确。
 
-5. **有没有办法无需立即购买即可测试 Aspose.Slides？**
-   - 是的，从免费试用开始或申请临时许可证以用于评估目的。
+**有没有办法无需立即购买即可测试 Aspose.Slides？**  
+是的，从免费试用开始或申请临时许可证以用于评估目的。
 
 ## 资源
 

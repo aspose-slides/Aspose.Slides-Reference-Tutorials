@@ -115,16 +115,21 @@ Nous avons expliqué comment ignorer les liens JavaScript dans les exportations 
 Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Puis-je ignorer d’autres types de liens dans ma présentation ?**
-   - Actuellement, cette option est spécifique aux liens JavaScript. Cependant, vous pouvez explorer d'autres paramètres d'Aspose.Slides pour un contrôle plus large du contenu.
-2. **Que faire si je rencontre des erreurs lors de l'exportation ?**
-   - Vérifiez les chemins d'accès aux fichiers et assurez-vous que votre version de bibliothèque prend en charge cette fonctionnalité. Consultez les journaux d'erreurs pour plus d'informations.
-3. **Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.Slides ?**
-   - La disponibilité des fonctionnalités peut varier ; consultez les dernières notes de version pour plus de détails sur les fonctionnalités prises en charge.
-4. **Comment le fait de sauter des liens améliore-t-il les performances ?**
-   - Réduit la taille et la complexité des fichiers, ce qui permet des temps de chargement plus rapides et une expérience utilisateur plus fluide.
-5. **Puis-je appliquer plusieurs options d’exportation à la fois ?**
-   - Oui, vous pouvez configurer divers `PptxOptions` paramètres pour personnaliser précisément votre processus d'exportation.
+
+**Puis-je ignorer d’autres types de liens dans ma présentation ?**  
+Actuellement, cette option est spécifique aux liens JavaScript. Cependant, vous pouvez explorer d'autres paramètres d'Aspose.Slides pour un contrôle plus large du contenu.
+
+**Que faire si je rencontre des erreurs lors de l'exportation ?**  
+Vérifiez les chemins d'accès aux fichiers et assurez-vous que votre version de bibliothèque prend en charge cette fonctionnalité. Consultez les journaux d'erreurs pour plus d'informations.
+
+**Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.Slides ?**  
+La disponibilité des fonctionnalités peut varier ; consultez les dernières notes de version pour plus de détails sur les fonctionnalités prises en charge.
+
+**Comment le fait de sauter des liens améliore-t-il les performances ?**  
+Réduit la taille et la complexité des fichiers, ce qui permet des temps de chargement plus rapides et une expérience utilisateur plus fluide.
+
+**Puis-je appliquer plusieurs options d’exportation à la fois ?**  
+Oui, vous pouvez configurer divers `PptxOptions` paramètres pour personnaliser précisément votre processus d'exportation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

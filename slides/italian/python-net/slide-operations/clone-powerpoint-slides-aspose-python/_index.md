@@ -128,20 +128,21 @@ In questo tutorial abbiamo spiegato come clonare le diapositive tra presentazion
 Pronti a fare il passo successivo? Sperimentate diverse configurazioni o esplorate le funzionalità aggiuntive in [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Sezione FAQ
-1. **Posso clonare più diapositive contemporaneamente?**
-   Sì, puoi scorrere le diapositive e usarle `add_clone()` per ciascuno.
 
-2. **Cosa succede se una diapositiva esiste già nella presentazione di destinazione?**
-   Sarà necessario gestire i duplicati a livello di programmazione o adattare manualmente la logica del codice.
+**Posso clonare più diapositive contemporaneamente?**  
+Sì, puoi scorrere le diapositive e usarle `add_clone()` per ciascuno.
 
-3. **Come posso accedere ai singoli elementi di una diapositiva clonata?**
-   Accedi agli elementi utilizzando l'indicizzazione Python standard dopo la clonazione.
+**Cosa succede se una diapositiva esiste già nella presentazione di destinazione?**  
+Sarà necessario gestire i duplicati a livello di programmazione o adattare manualmente la logica del codice.
 
-4. **Esiste un limite al numero di diapositive che possono essere clonate?**
-   Non esiste un limite specifico, ma quando si gestiscono presentazioni di grandi dimensioni è importante tenere in considerazione le prestazioni.
+**Come posso accedere ai singoli elementi di una diapositiva clonata?**  
+Accedi agli elementi utilizzando l'indicizzazione Python standard dopo la clonazione.
 
-5. **Dove posso trovare funzionalità più avanzate?**
-   Esplora ulteriormente nel [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
+**Esiste un limite al numero di diapositive che possono essere clonate?**  
+Non esiste un limite specifico, ma quando si gestiscono presentazioni di grandi dimensioni è importante tenere in considerazione le prestazioni.
+
+**Dove posso trovare funzionalità più avanzate?**  
+Esplora ulteriormente nel [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Slides per Python](https://reference.aspose.com/slides/python-net/)

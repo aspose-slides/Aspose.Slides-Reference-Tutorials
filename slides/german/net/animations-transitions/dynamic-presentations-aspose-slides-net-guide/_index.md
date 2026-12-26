@@ -181,20 +181,20 @@ Bereit, überzeugende Diashows zu erstellen? Beginnen Sie noch heute mit der Ums
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Präsentationen effizient in Aspose.Slides?**
-   - Optimieren Sie die Speichernutzung, indem Sie unnötige Objekte entfernen und die Anzahl der Klone nach Möglichkeit reduzieren.
+**Wie verarbeite ich große Präsentationen effizient in Aspose.Slides?**  
+Optimieren Sie die Speichernutzung, indem Sie unnötige Objekte entfernen und die Anzahl der Klone nach Möglichkeit reduzieren.
 
-2. **Kann ich benutzerdefinierte Zeitabläufe für Folienübergänge verwenden?**
-   - Ja, durch die Einstellung `UseTimings` auf „false“ können Sie die Übergangsdauer manuell steuern.
+**Kann ich benutzerdefinierte Zeitabläufe für Folienübergänge verwenden?**  
+Ja, durch die Einstellung `UseTimings` auf „false“ können Sie die Übergangsdauer manuell steuern.
 
-3. **Ist es möglich, die Stiftfarben während einer Präsentation dynamisch zu ändern?**
-   - Ändern Sie die `PenColor` Eigenschaft vor dem Speichern oder Anzeigen von Folien nach Bedarf.
+**Ist es möglich, die Stiftfarben während einer Präsentation dynamisch zu ändern?**  
+Ändern Sie die `PenColor` Eigenschaft vor dem Speichern oder Anzeigen von Folien nach Bedarf.
 
-4. **Was ist, wenn ich Präsentationen in anderen Formaten als PPTX speichern muss?**
-   - Aspose.Slides unterstützt mehrere Formate; verwenden Sie die entsprechenden `SaveFormat` Aufzählungswert.
+**Was ist, wenn ich Präsentationen in anderen Formaten als PPTX speichern muss?**  
+Aspose.Slides unterstützt mehrere Formate; verwenden Sie die entsprechenden `SaveFormat` Aufzählungswert.
 
-5. **Wie erhalte ich eine temporäre Lizenz zur erweiterten Evaluierung?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
+**Wie erhalte ich eine temporäre Lizenz zur erweiterten Evaluierung?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
 
 ## Ressourcen
 

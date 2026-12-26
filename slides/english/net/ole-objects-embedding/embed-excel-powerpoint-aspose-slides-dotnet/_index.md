@@ -200,13 +200,17 @@ By following this tutorial, you've learned how to add and customize OLE object f
 
 ## FAQ Section
 
-1. **Can I embed PDF files using Aspose.Slides?**
-   - Yes, by following similar steps to embedding Excel or Word documents.
-2. **How do I handle large presentations with many OLE objects?**
-   - Optimize your code for memory management and consider splitting the presentation if necessary.
-3. **What file formats are supported for OLE object embedding?**
-   - Aspose.Slides supports a variety of file formats, including Excel, Word, PDF, and more.
-4. **Is it possible to edit embedded documents directly in PowerPoint?**
-   - While you can interact with the embedded document, editing requires opening the original file format.
-5. **Can I use Aspose.Slides for .NET without a license?**
-   - You can try it with limitations; acquiring a license removes watermarks and unlocks full functionality.
+**Can I embed PDF files using Aspose.Slides?**  
+Yes, by following similar steps to embedding Excel or Word documents.
+
+**How do I handle large presentations with many OLE objects?**  
+Optimize your code for memory management and consider splitting the presentation if necessary.
+
+**What file formats are supported for OLE object embedding?**  
+Aspose.Slides supports a variety of file formats, including Excel, Word, PDF, and more.
+
+**Is it possible to edit embedded documents directly in PowerPoint?**  
+While you can interact with the embedded document, editing requires opening the original file format.
+
+**Can I use Aspose.Slides for .NET without a license?**  
+You can try it with limitations; acquiring a license removes watermarks and unlocks full functionality.

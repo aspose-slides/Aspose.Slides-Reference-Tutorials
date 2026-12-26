@@ -128,20 +128,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan klónozhatunk diákat Power
 Készen állsz a következő lépésre? Kísérletezz különböző konfigurációkkal, vagy fedezd fel a további funkciókat a... [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## GYIK szekció
-1. **Több diát is klónozhatok egyszerre?**
-   Igen, végigpörgetheted a diákat, és használhatod `add_clone()` mindegyikért.
 
-2. **Mi történik, ha egy dia már létezik a célprezentációban?**
-   A duplikált elemeket programozottan kell kezelnie, vagy manuálisan kell módosítania a kód logikáját.
+**Több diát is klónozhatok egyszerre?**  
+Igen, végigpörgetheted a diákat, és használhatod `add_clone()` mindegyikért.
 
-3. **Hogyan férhetek hozzá egy klónozott dia egyes elemeihez?**
-   A klónozás utáni elemek elérése szabványos Python indexeléssel.
+**Mi történik, ha egy dia már létezik a célprezentációban?**  
+A duplikált elemeket programozottan kell kezelnie, vagy manuálisan kell módosítania a kód logikáját.
 
-4. **Van-e korlátozás a klónozható diák számára?**
-   Nincs konkrét korlát, de a nagyméretű prezentációk kezelésekor vegye figyelembe a teljesítményt.
+**Hogyan férhetek hozzá egy klónozott dia egyes elemeihez?**  
+A klónozás utáni elemek elérése szabványos Python indexeléssel.
 
-5. **Hol találok további haladó funkciókat?**
-   Fedezze fel tovább a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
+**Van-e korlátozás a klónozható diák számára?**  
+Nincs konkrét korlát, de a nagyméretű prezentációk kezelésekor vegye figyelembe a teljesítményt.
+
+**Hol találok további haladó funkciókat?**  
+Fedezze fel tovább a [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose diák Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

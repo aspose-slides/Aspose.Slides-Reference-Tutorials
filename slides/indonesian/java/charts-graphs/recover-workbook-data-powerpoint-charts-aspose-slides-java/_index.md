@@ -136,16 +136,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memulihkan data buku kerja dari 
 **Ajakan Bertindak**:Coba terapkan solusi ini dalam proyek PowerPoint Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Bisakah saya memulihkan data buku kerja dari bagan di semua versi PowerPoint?**
-   - Ya, selama berisi data cache grafik.
-2. **Bagaimana jika presentasi saya tidak memiliki buku kerja yang tertanam?**
-   - Fitur tersebut akan melewati proses pemulihan.
-3. **Bagaimana cara menangani presentasi besar dengan banyak bagan?**
-   - Optimalkan lingkungan Java Anda dan kelola sumber daya secara efektif.
-4. **Apakah mungkin untuk mengotomatiskan proses pemulihan ini untuk file batch?**
-   - Tentu saja, integrasikan langkah-langkah ini ke dalam skrip atau aplikasi untuk pemrosesan batch.
-5. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama proses pemuatan?**
-   - Periksa konfigurasi LoadOptions Anda dan pastikan semua dependensi telah disiapkan dengan benar.
+
+**Bisakah saya memulihkan data buku kerja dari bagan di semua versi PowerPoint?**  
+Ya, selama berisi data cache grafik.
+
+**Bagaimana jika presentasi saya tidak memiliki buku kerja yang tertanam?**  
+Fitur tersebut akan melewati proses pemulihan.
+
+**Bagaimana cara menangani presentasi besar dengan banyak bagan?**  
+Optimalkan lingkungan Java Anda dan kelola sumber daya secara efektif.
+
+**Apakah mungkin untuk mengotomatiskan proses pemulihan ini untuk file batch?**  
+Tentu saja, integrasikan langkah-langkah ini ke dalam skrip atau aplikasi untuk pemrosesan batch.
+
+**Apa yang harus saya lakukan jika saya menemukan kesalahan selama proses pemuatan?**  
+Periksa konfigurasi LoadOptions Anda dan pastikan semua dependensi telah disiapkan dengan benar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

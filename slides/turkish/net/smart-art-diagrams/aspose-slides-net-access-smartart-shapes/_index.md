@@ -140,20 +140,20 @@ Aspose.Slides'ın diğer işlevlerini keşfetmek için şuraya göz atın: [belg
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET nedir?**  
-   Geliştiricilerin C# ve diğer .NET dillerini kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine, dönüştürmelerine ve işlemelerine olanak tanıyan bir kütüphanedir.
+**Aspose.Slides for .NET nedir?**  
+Geliştiricilerin C# ve diğer .NET dillerini kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine, dönüştürmelerine ve işlemelerine olanak tanıyan bir kütüphanedir.
 
-2. **Aspose.Slides'ı satın almadan kullanabilir miyim?**  
-   Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici bir lisans alabilirsiniz.
+**Aspose.Slides'ı satın almadan kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici bir lisans alabilirsiniz.
 
-3. **SmartArt içeriklerini programlı olarak nasıl güncellerim?**  
-   Gösterildiği gibi SmartArt şekline eriştikten sonra, tarafından sağlanan çeşitli yöntemleri kullanabilirsiniz. `ISmartArt` içeriğini değiştirmek için.
+**SmartArt içeriklerini programlı olarak nasıl güncellerim?**  
+Gösterildiği gibi SmartArt şekline eriştikten sonra, tarafından sağlanan çeşitli yöntemleri kullanabilirsiniz. `ISmartArt` içeriğini değiştirmek için.
 
-4. **Aspose.Slides hangi dosya formatlarını destekler?**  
-   PPT, PPTX ve ODP dahil olmak üzere geniş yelpazede sunum formatlarını destekler.
+**Aspose.Slides hangi dosya formatlarını destekler?**  
+PPT, PPTX ve ODP dahil olmak üzere geniş yelpazede sunum formatlarını destekler.
 
-5. **Deneme sürümünde herhangi bir sınırlama var mı?**  
-   Deneme sürümünde, kütüphanenin tüm yeteneklerini değerlendirmek için filigranlama veya özellik kısıtlamaları gibi bazı kısıtlamalar olabilir.
+**Deneme sürümünde herhangi bir sınırlama var mı?**  
+Deneme sürümünde, kütüphanenin tüm yeteneklerini değerlendirmek için filigranlama veya özellik kısıtlamaları gibi bazı kısıtlamalar olabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

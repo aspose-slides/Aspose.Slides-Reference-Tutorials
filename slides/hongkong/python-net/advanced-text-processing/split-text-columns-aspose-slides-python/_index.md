@@ -117,16 +117,21 @@ Aspose.Slides 將文字分割成列的功能在各種情況下都非常有價值
 準備好實施這個解決方案了嗎？嘗試一下，看看它對您的工作流程有何影響！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個支援以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **如何有效率地處理大文件？**
-   - 逐步處理投影片並儘可能利用批次操作。
-3. **拆分文字時我可以自訂列寬嗎？**
-   - 目前重點是內容分發；分割後可能需要手動調整。
-4. **Aspose.Slides 是否與所有版本的 PowerPoint 相容？**
-   - 是的，它支援多種格式和版本。
-5. **在哪裡可以找到更多有關 Aspose.Slides 的資源？**
-   - 檢查 [官方文檔](https://reference.aspose.com/slides/python-net/) 和支援論壇。
+
+**什麼是 Aspose.Slides for Python？**  
+一個支援以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**如何有效率地處理大文件？**  
+逐步處理投影片並儘可能利用批次操作。
+
+**拆分文字時我可以自訂列寬嗎？**  
+目前重點是內容分發；分割後可能需要手動調整。
+
+**Aspose.Slides 是否與所有版本的 PowerPoint 相容？**  
+是的，它支援多種格式和版本。
+
+**在哪裡可以找到更多有關 Aspose.Slides 的資源？**  
+檢查 [官方文檔](https://reference.aspose.com/slides/python-net/) 和支援論壇。
 
 ## 資源
 - **文件:** 詳細指南請見 [Aspose 文檔](https://reference.aspose.com/slides/python-net/)

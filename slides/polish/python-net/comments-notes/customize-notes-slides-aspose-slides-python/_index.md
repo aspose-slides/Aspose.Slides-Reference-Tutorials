@@ -163,20 +163,20 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć 
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Slides?**
-   - Odwiedzać [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby złożyć wniosek.
-   
-2. **Czy mogę używać Aspose.Slides bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, ale z ograniczoną funkcjonalnością.
+**Jak uzyskać tymczasową licencję na Aspose.Slides?**  
+Odwiedzać [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby złożyć wniosek.
 
-3. **Jakie są najczęstsze problemy podczas dostosowywania slajdów notatek?**
-   - Upewnij się, że ścieżka do pliku prezentacji jest prawidłowa; sprawdź, czy nie brakuje żadnych katalogów lub czy uprawnienia nie są nieprawidłowe.
+**Czy mogę używać Aspose.Slides bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale z ograniczoną funkcjonalnością.
 
-4. **Jak zintegrować Aspose.Slides z innymi systemami?**
-   - Skorzystaj z rozbudowanego interfejsu API biblioteki, aby połączyć i manipulować prezentacjami z różnych platform.
-   
-5. **Jakie są najlepsze praktyki korzystania z Aspose.Slides w projektach Python?**
-   - Zarządzaj zasobami rozsądnie, szybko zamykaj obiekty prezentacji i upewnij się, że Twój skrypt prawidłowo obsługuje wyjątki.
+**Jakie są najczęstsze problemy podczas dostosowywania slajdów notatek?**  
+Upewnij się, że ścieżka do pliku prezentacji jest prawidłowa; sprawdź, czy nie brakuje żadnych katalogów lub czy uprawnienia nie są nieprawidłowe.
+
+**Jak zintegrować Aspose.Slides z innymi systemami?**  
+Skorzystaj z rozbudowanego interfejsu API biblioteki, aby połączyć i manipulować prezentacjami z różnych platform.
+
+**Jakie są najlepsze praktyki korzystania z Aspose.Slides w projektach Python?**  
+Zarządzaj zasobami rozsądnie, szybko zamykaj obiekty prezentacji i upewnij się, że Twój skrypt prawidłowo obsługuje wyjątki.
 
 ## Zasoby
 

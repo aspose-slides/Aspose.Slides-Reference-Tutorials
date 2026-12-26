@@ -130,16 +130,21 @@ Vous avez appris à charger une présentation avec Aspose.Slides pour Java, une 
 **Appel à l'action :** Implémentez ces étapes dans votre projet dès aujourd’hui et révolutionnez les capacités de gestion des présentations de votre application !
 
 ## Section FAQ
-1. **Aspose.Slides peut-il gérer des fichiers PowerPoint volumineux ?**
-   - Oui, mais assurez une gestion efficace des ressources pour des performances optimales.
-2. **Existe-t-il un moyen de charger uniquement des diapositives spécifiques d’une présentation ?**
-   - Utilisez le `getSlides()` méthode avec indexation pour accéder à des diapositives particulières.
-3. **Comment résoudre les problèmes de chemin de fichier dans Aspose.Slides ?**
-   - Vérifiez les chemins d’accès aux répertoires et utilisez des chemins absolus pour assurer la cohérence entre les environnements.
-4. **Aspose.Slides peut-il être utilisé avec des solutions de stockage cloud ?**
-   - Oui, intégrez-le aux API cloud pour gérer les présentations stockées à distance.
-5. **Quels sont les principaux avantages de l’utilisation d’Aspose.Slides par rapport aux bibliothèques Java natives ?**
-   - Il fournit une suite complète pour la gestion des présentations au-delà des capacités de gestion de fichiers de base disponibles dans les bibliothèques Java standard.
+
+**Aspose.Slides peut-il gérer des fichiers PowerPoint volumineux ?**  
+Oui, mais assurez une gestion efficace des ressources pour des performances optimales.
+
+**Existe-t-il un moyen de charger uniquement des diapositives spécifiques d’une présentation ?**  
+Utilisez le `getSlides()` méthode avec indexation pour accéder à des diapositives particulières.
+
+**Comment résoudre les problèmes de chemin de fichier dans Aspose.Slides ?**  
+Vérifiez les chemins d’accès aux répertoires et utilisez des chemins absolus pour assurer la cohérence entre les environnements.
+
+**Aspose.Slides peut-il être utilisé avec des solutions de stockage cloud ?**  
+Oui, intégrez-le aux API cloud pour gérer les présentations stockées à distance.
+
+**Quels sont les principaux avantages de l’utilisation d’Aspose.Slides par rapport aux bibliothèques Java natives ?**  
+Il fournit une suite complète pour la gestion des présentations au-delà des capacités de gestion de fichiers de base disponibles dans les bibliothèques Java standard.
 
 ## Ressources
 - **Documentation:** Guides complets et références API sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

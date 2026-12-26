@@ -136,20 +136,20 @@ Bu rehberde anlatılan uygulamayı denemenizi ve projelerinize nasıl uygulanabi
 
 ## SSS Bölümü
 
-1. **Python için Aspose.Slides'ı nasıl yüklerim?**
-   - Kullanmak `pip install aspose.slides`.
+**Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides`.
 
-2. **Akışları kullanarak sunumları PPTX dışındaki formatlarda kaydedebilir miyim?**
-   - Evet, istediğiniz formatı belirtin `SaveFormat` aradığında `save()`.
+**Akışları kullanarak sunumları PPTX dışındaki formatlarda kaydedebilir miyim?**  
+Evet, istediğiniz formatı belirtin `SaveFormat` aradığında `save()`.
 
-3. **Python için Aspose.Slides'ta karşılaşılan yaygın sorunlar nelerdir?**
-   - Genellikle kurulum veya lisanslama sorunları ortaya çıkar; kurulum ve lisans edinme adımlarınızın doğru bir şekilde izlendiğinden emin olun.
+**Python için Aspose.Slides'ta karşılaşılan yaygın sorunlar nelerdir?**  
+Genellikle kurulum veya lisanslama sorunları ortaya çıkar; kurulum ve lisans edinme adımlarınızın doğru bir şekilde izlendiğinden emin olun.
 
-4. **Bu yöntemle multimedya öğeleri eklemek mümkün müdür?**
-   - Evet, program aracılığıyla resim, ses ve video kareleri ekleyebilirsiniz.
+**Bu yöntemle multimedya öğeleri eklemek mümkün müdür?**  
+Evet, program aracılığıyla resim, ses ve video kareleri ekleyebilirsiniz.
 
-5. **Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Python için Aspose.Slides hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

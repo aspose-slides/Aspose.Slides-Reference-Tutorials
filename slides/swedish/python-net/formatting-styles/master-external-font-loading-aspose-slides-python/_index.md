@@ -116,16 +116,20 @@ Som nästa steg, överväg att utforska andra avancerade funktioner i Aspose.Sli
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Slides?**
-   - Ett kraftfullt bibliotek för att hantera presentationer programmatiskt.
-2. **Kan jag ladda flera teckensnitt samtidigt?**
-   - Ja, du kan ladda flera teckensnitt genom att anropa `load_external_font` för var och en.
-3. **Finns det någon gräns för storleken på teckensnittsfilen?**
-   - Även om Aspose.Slides hanterar olika storlekar effektivt, kan stora filer påverka prestandan.
-4. **Hur felsöker jag laddningsproblem?**
-   - Kontrollera filsökvägarna och se till att dina teckensnitt inte är skadade eller i format som inte stöds.
-5. **Vilka är några vanliga användningsområden för externa teckensnitt?**
-   - Varumärkesbyggande, tematiska presentationer och professionella evenemang kräver ofta anpassade teckensnitt.
+**Vad är Aspose.Slides?**  
+Ett kraftfullt bibliotek för att hantera presentationer programmatiskt.
+
+**Kan jag ladda flera teckensnitt samtidigt?**  
+Ja, du kan ladda flera teckensnitt genom att anropa `load_external_font` för var och en.
+
+**Finns det någon gräns för storleken på teckensnittsfilen?**  
+Även om Aspose.Slides hanterar olika storlekar effektivt, kan stora filer påverka prestandan.
+
+**Hur felsöker jag laddningsproblem?**  
+Kontrollera filsökvägarna och se till att dina teckensnitt inte är skadade eller i format som inte stöds.
+
+**Vilka är några vanliga användningsområden för externa teckensnitt?**  
+Varumärkesbyggande, tematiska presentationer och professionella evenemang kräver ofta anpassade teckensnitt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

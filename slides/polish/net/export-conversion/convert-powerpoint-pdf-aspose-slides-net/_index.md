@@ -152,16 +152,21 @@ Postępując zgodnie z tym przewodnikiem, posiadasz teraz umiejętności konwert
 Gotowy na udoskonalenie procesu konwersji dokumentów? Spróbuj wdrożyć te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jakie jest najlepsze ustawienie jakości JPEG dla plików PDF?**
-   - Ustawienie pomiędzy 80-90 zapewnia dobry balans pomiędzy jakością i rozmiarem pliku.
-2. **Czy mogę dostosować kompresję tekstu, jeśli mój plik PDF musi być mniejszy?**
-   - Tak, kompresja Flate pomaga zmniejszyć rozmiar plików bez znaczącej utraty czytelności.
-3. **Jak standardy zgodności wpływają na pliki PDF?**
-   - Zgodność zapewnia kompatybilność z różnymi czytnikami PDF i wersjami oprogramowania.
-4. **Czy można przekonwertować tylko wybrane slajdy do formatu PDF?**
-   - Chociaż ten przykład konwertuje całą prezentację, Aspose.Slides pozwala na selektywną konwersję slajdów.
-5. **Co zrobić, jeśli przekonwertowany plik PDF jest rozmazany?**
-   - Upewnij się, że metapliki są zapisane w formacie PNG i odpowiednio dostosuj ustawienia jakości JPEG.
+
+**Jakie jest najlepsze ustawienie jakości JPEG dla plików PDF?**  
+Ustawienie pomiędzy 80-90 zapewnia dobry balans pomiędzy jakością i rozmiarem pliku.
+
+**Czy mogę dostosować kompresję tekstu, jeśli mój plik PDF musi być mniejszy?**  
+Tak, kompresja Flate pomaga zmniejszyć rozmiar plików bez znaczącej utraty czytelności.
+
+**Jak standardy zgodności wpływają na pliki PDF?**  
+Zgodność zapewnia kompatybilność z różnymi czytnikami PDF i wersjami oprogramowania.
+
+**Czy można przekonwertować tylko wybrane slajdy do formatu PDF?**  
+Chociaż ten przykład konwertuje całą prezentację, Aspose.Slides pozwala na selektywną konwersję slajdów.
+
+**Co zrobić, jeśli przekonwertowany plik PDF jest rozmazany?**  
+Upewnij się, że metapliki są zapisane w formacie PNG i odpowiednio dostosuj ustawienia jakości JPEG.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)

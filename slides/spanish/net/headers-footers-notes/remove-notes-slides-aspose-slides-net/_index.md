@@ -147,20 +147,21 @@ Este tutorial abordó la eliminación de notas de todas las diapositivas con Asp
 ¿Listo para probarlo? ¡Implementa la solución en tu próximo proyecto para mejorar la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Slides para .NET?**
-   - Es una biblioteca que permite manipular presentaciones de PowerPoint mediante programación, ofreciendo funcionalidades como la eliminación de notas.
 
-2. **¿Puedo utilizar esta función con presentaciones grandes?**
-   - Sí, pero tenga en cuenta el uso de la memoria y considere procesar las diapositivas en lotes si es necesario.
+**¿Qué es Aspose.Slides para .NET?**  
+Es una biblioteca que permite manipular presentaciones de PowerPoint mediante programación, ofreciendo funcionalidades como la eliminación de notas.
 
-3. **¿Cómo puedo manejar los errores cuando no existen notas en algunas diapositivas?**
-   - El código verifica la existencia de notas antes de intentar eliminarlas para evitar excepciones.
+**¿Puedo utilizar esta función con presentaciones grandes?**  
+Sí, pero tenga en cuenta el uso de la memoria y considere procesar las diapositivas en lotes si es necesario.
 
-4. **¿Dónde puedo encontrar más información sobre Aspose.Slides .NET?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías completas y referencias API.
+**¿Cómo puedo manejar los errores cuando no existen notas en algunas diapositivas?**  
+El código verifica la existencia de notas antes de intentar eliminarlas para evitar excepciones.
 
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Para obtener ayuda, consulte la [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) o consultar la documentación.
+**¿Dónde puedo encontrar más información sobre Aspose.Slides .NET?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/slides/net/) para guías completas y referencias API.
+
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Para obtener ayuda, consulte la [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) o consultar la documentación.
 
 ## Recursos
 - **Documentación**:Explora las funciones detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/net/).

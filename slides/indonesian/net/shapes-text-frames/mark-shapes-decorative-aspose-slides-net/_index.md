@@ -129,16 +129,20 @@ Mengapa tidak mencoba menerapkan solusi ini dalam proyek presentasi Anda berikut
 
 ## Bagian FAQ
 
-1. **Apa tujuan menandai suatu bentuk sebagai dekoratif?**
-   - Ini memastikan elemen visual tidak mengganggu pembaca layar, meningkatkan aksesibilitas.
-2. **Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk mengeksplorasi kemampuannya.
-3. **Bagaimana saya memastikan presentasi saya dapat diakses?**
-   - Tandai bentuk yang tidak penting sebagai dekoratif dan uji presentasi Anda menggunakan alat aksesibilitas.
-4. **Bagaimana jika jalur keluaran tidak ada?**
-   - Pastikan direktori yang ditentukan dalam `outFilePath` ada atau buat sebelum menyimpan.
-5. **Bisakah Aspose.Slides menangani presentasi besar secara efisien?**
-   - Ya, dengan teknik manajemen memori yang tepat, Anda dapat mengerjakan banyak file secara efektif.
+**Apa tujuan menandai suatu bentuk sebagai dekoratif?**  
+Ini memastikan elemen visual tidak mengganggu pembaca layar, meningkatkan aksesibilitas.
+
+**Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk mengeksplorasi kemampuannya.
+
+**Bagaimana saya memastikan presentasi saya dapat diakses?**  
+Tandai bentuk yang tidak penting sebagai dekoratif dan uji presentasi Anda menggunakan alat aksesibilitas.
+
+**Bagaimana jika jalur keluaran tidak ada?**  
+Pastikan direktori yang ditentukan dalam `outFilePath` ada atau buat sebelum menyimpan.
+
+**Bisakah Aspose.Slides menangani presentasi besar secara efisien?**  
+Ya, dengan teknik manajemen memori yang tepat, Anda dapat mengerjakan banyak file secara efektif.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

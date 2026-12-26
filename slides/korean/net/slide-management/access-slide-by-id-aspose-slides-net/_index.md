@@ -129,16 +129,20 @@ Aspose.Slides for .NET을 사용하여 고유 ID로 슬라이드에 액세스하
 
 ## FAQ 섹션
 
-1. **Aspose.Slides for .NET이란 무엇인가요?**
-   - PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Slides를 어떻게 설치하나요?**
-   - .NET CLI나 패키지 관리자 콘솔을 통해 제공된 설치 명령을 사용하세요.
-3. **ID를 미리 알지 못해도 슬라이드에 접근할 수 있나요?**
-   - 가능하지만, 특정 작업의 경우 ID로 액세스하는 것이 더 효율적입니다.
-4. **Aspose.Slides를 사용할 때 흔히 발생하는 성능 문제는 무엇입니까?**
-   - 문제는 종종 부적절한 리소스 관리와 대용량 파일 처리로 인해 발생합니다.
-5. **Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
+**Aspose.Slides for .NET이란 무엇인가요?**  
+PowerPoint 프레젠테이션을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Slides를 어떻게 설치하나요?**  
+.NET CLI나 패키지 관리자 콘솔을 통해 제공된 설치 명령을 사용하세요.
+
+**ID를 미리 알지 못해도 슬라이드에 접근할 수 있나요?**  
+가능하지만, 특정 작업의 경우 ID로 액세스하는 것이 더 효율적입니다.
+
+**Aspose.Slides를 사용할 때 흔히 발생하는 성능 문제는 무엇입니까?**  
+문제는 종종 부적절한 리소스 관리와 대용량 파일 처리로 인해 발생합니다.
+
+**Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides .NET 문서](https://reference.aspose.com/slides/net/)

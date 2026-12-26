@@ -167,16 +167,20 @@ Gotowy do wdrożenia? Zanurz się i zacznij transformować swoje prezentacje Pow
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Slides for Python?**
-   - To rozbudowana biblioteka umożliwiająca programowe tworzenie, edytowanie i eksportowanie prezentacji PowerPoint.
-2. **Jak zainstalować Aspose.Slides?**
-   - Używać `pip install aspose.slides` w wierszu poleceń lub terminalu.
-3. **Czy mogę łączyć wykresy z wieloma skoroszytami?**
-   - Tak, możesz ustawić różne zakresy danych dla każdego wykresu powiązanego z różnymi zewnętrznymi plikami Excela.
-4. **Czy liczba slajdów, które mogę modyfikować, jest ograniczona?**
-   - Brak ograniczeń; wszystko zależy od zasobów i wydajności systemu.
-5. **Jak rozwiązywać typowe błędy w Aspose.Slides?**
-   - Sprawdź typy kształtów, upewnij się, że ścieżki plików są prawidłowe i zapoznaj się z oficjalną dokumentacją w celu zapoznania się z komunikatami o błędach.
+**Do czego służy Aspose.Slides for Python?**  
+To rozbudowana biblioteka umożliwiająca programowe tworzenie, edytowanie i eksportowanie prezentacji PowerPoint.
+
+**Jak zainstalować Aspose.Slides?**  
+Używać `pip install aspose.slides` w wierszu poleceń lub terminalu.
+
+**Czy mogę łączyć wykresy z wieloma skoroszytami?**  
+Tak, możesz ustawić różne zakresy danych dla każdego wykresu powiązanego z różnymi zewnętrznymi plikami Excela.
+
+**Czy liczba slajdów, które mogę modyfikować, jest ograniczona?**  
+Brak ograniczeń; wszystko zależy od zasobów i wydajności systemu.
+
+**Jak rozwiązywać typowe błędy w Aspose.Slides?**  
+Sprawdź typy kształtów, upewnij się, że ścieżki plików są prawidłowe i zapoznaj się z oficjalną dokumentacją w celu zapoznania się z komunikatami o błędach.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Slides Python](https://reference.aspose.com/slides/python-net/)

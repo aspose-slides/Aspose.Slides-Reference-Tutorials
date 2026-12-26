@@ -133,20 +133,21 @@ In this tutorial, we explored how to clone slides between PowerPoint presentatio
 Ready to take the next step? Experiment with different configurations or explore additional features in the [Aspose documentation](https://reference.aspose.com/slides/python-net/).
 
 ## FAQ Section
-1. **Can I clone multiple slides at once?**
-   Yes, you can loop through the slides and use `add_clone()` for each.
 
-2. **What happens if a slide already exists in the destination presentation?**
-   You'll need to handle duplicates programmatically or manually adjust your code logic.
+**Can I clone multiple slides at once?**  
+Yes, you can loop through the slides and use `add_clone()` for each.
 
-3. **How do I access individual elements of a cloned slide?**
-   Access elements using standard Python indexing after cloning.
+**What happens if a slide already exists in the destination presentation?**  
+You'll need to handle duplicates programmatically or manually adjust your code logic.
 
-4. **Is there a limit on the number of slides that can be cloned?**
-   No specific limit, but consider performance when dealing with large presentations.
+**How do I access individual elements of a cloned slide?**  
+Access elements using standard Python indexing after cloning.
 
-5. **Where can I find more advanced features?**
-   Explore further in the [Aspose documentation](https://reference.aspose.com/slides/python-net/).
+**Is there a limit on the number of slides that can be cloned?**  
+No specific limit, but consider performance when dealing with large presentations.
+
+**Where can I find more advanced features?**  
+Explore further in the [Aspose documentation](https://reference.aspose.com/slides/python-net/).
 
 ## Resources
 - **Documentation**: [Aspose Slides for Python Documentation](https://reference.aspose.com/slides/python-net/)

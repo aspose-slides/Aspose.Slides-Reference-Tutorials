@@ -143,16 +143,20 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 
 ## 常见问题解答部分
 
-1. **如何更新外部工作簿路径？**
-   - 修改文件路径字符串 `set_external_workbook()` 指向新的 Excel 文件位置。
-2. **如果 Excel 文件丢失会发生什么？**
-   - 确保指定的文件存在；否则，Aspose.Slides 在尝试访问数据时可能会抛出错误。
-3. **我可以将多个图表链接到不同的工作簿吗？**
-   - 是的，每个图表都可以使用其 `set_external_workbook()` 方法。
-4. **可以自动更新数据吗？**
-   - 目前，该功能支持禁用自动更新；请在 Aspose.Slides 文档中检查新功能的更新。
-5. **如何解决 Excel 文件的连接问题？**
-   - 验证文件路径和权限；确保您的 Python 环境可以访问存储工作簿的目录。
+**如何更新外部工作簿路径？**  
+修改文件路径字符串 `set_external_workbook()` 指向新的 Excel 文件位置。
+
+**如果 Excel 文件丢失会发生什么？**  
+确保指定的文件存在；否则，Aspose.Slides 在尝试访问数据时可能会抛出错误。
+
+**我可以将多个图表链接到不同的工作簿吗？**  
+是的，每个图表都可以使用其 `set_external_workbook()` 方法。
+
+**可以自动更新数据吗？**  
+目前，该功能支持禁用自动更新；请在 Aspose.Slides 文档中检查新功能的更新。
+
+**如何解决 Excel 文件的连接问题？**  
+验证文件路径和权限；确保您的 Python 环境可以访问存储工作簿的目录。
 
 ## 资源
 

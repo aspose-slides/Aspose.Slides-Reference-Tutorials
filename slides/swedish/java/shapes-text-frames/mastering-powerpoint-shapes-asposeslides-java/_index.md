@@ -165,12 +165,14 @@ Du har nu bemästrat grunderna i att skapa och koppla ihop former i PowerPoint m
 
 ## FAQ-sektion
 
-1. **Vad händer om mina former inte ansluter?**
-   - Se till att anslutningsplatsens index ligger inom giltiga gränser.
-2. **Kan jag använda andra former?**
-   - Ja, utforska olika `ShapeType` alternativ tillgängliga i Aspose.Slides.
-3. **Hur hanterar jag stora presentationer effektivt?**
-   - Implementera strategier för prestandaoptimering som diskuterats tidigare.
+**Vad händer om mina former inte ansluter?**  
+Se till att anslutningsplatsens index ligger inom giltiga gränser.
+
+**Kan jag använda andra former?**  
+Ja, utforska olika `ShapeType` alternativ tillgängliga i Aspose.Slides.
+
+**Hur hanterar jag stora presentationer effektivt?**  
+Implementera strategier för prestandaoptimering som diskuterats tidigare.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/java/)

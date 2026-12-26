@@ -164,17 +164,18 @@ Para otimizar o desempenho ao usar o Aspose.Slides, considere estas dicas:
 Neste guia, você aprendeu a redimensionar uma apresentação do PowerPoint para o formato A4 usando o Aspose.Slides para .NET. Essa automação não só economiza tempo, como também garante precisão na formatação do documento. Se você deseja explorar mais os recursos do Aspose.Slides ou integrá-lo a outros sistemas, considere conferir o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes orientações de slides?**
-   - Ajuste as dimensões iniciais capturando a lógica para levar em conta as diferenças de orientação.
 
-2. **Posso redimensionar apresentações em modo de lote?**
-   - Sim, itere sobre vários arquivos dentro de um diretório e aplique a lógica de redimensionamento.
+**Como lidar com diferentes orientações de slides?**  
+Ajuste as dimensões iniciais capturando a lógica para levar em conta as diferenças de orientação.
 
-3. **E se as formas se sobrepuserem após o redimensionamento?**
-   - Implemente verificações adicionais para ajustar posições com base nos requisitos do seu layout.
+**Posso redimensionar apresentações em modo de lote?**  
+Sim, itere sobre vários arquivos dentro de um diretório e aplique a lógica de redimensionamento.
 
-4. **O Aspose.Slides é gratuito para uso comercial?**
-   - Uma versão de avaliação está disponível, mas é necessária uma licença para aplicações comerciais.
+**E se as formas se sobrepuserem após o redimensionamento?**  
+Implemente verificações adicionais para ajustar posições com base nos requisitos do seu layout.
 
-5. **Como faço para integrar isso com outros sistemas?**
-   - Use os recursos de interoperabilidade do .NET ou as APIs REST para se conectar a serviços externos.
+**O Aspose.Slides é gratuito para uso comercial?**  
+Uma versão de avaliação está disponível, mas é necessária uma licença para aplicações comerciais.
+
+**Como faço para integrar isso com outros sistemas?**  
+Use os recursos de interoperabilidade do .NET ou as APIs REST para se conectar a serviços externos.

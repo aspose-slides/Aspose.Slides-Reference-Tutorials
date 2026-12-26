@@ -133,16 +133,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya, dan rasakan langsung
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Slides untuk Python?**
-   - Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
-2. **Bisakah saya mengubah beberapa slide sekaligus?**
-   - Ya, ulangi semua slide dalam presentasi menggunakan loop.
-3. **Apa saja masalah umum saat mengedit node SmartArt?**
-   - Pastikan identifikasi node yang benar dan validasi jalur file untuk kelancaran operasi.
-4. **Apakah Aspose.Slides cocok untuk presentasi besar?**
-   - Tentu saja, tetapi pertimbangkan pengoptimalan kinerja seperti diuraikan di atas.
-5. **Di mana saya bisa mendapatkan bantuan lebih lanjut jika diperlukan?**
-   - Kunjungi forum Aspose atau lihat dokumentasi lengkap mereka untuk panduan tambahan.
+**Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` untuk menambahkannya ke lingkungan Anda.
+
+**Bisakah saya mengubah beberapa slide sekaligus?**  
+Ya, ulangi semua slide dalam presentasi menggunakan loop.
+
+**Apa saja masalah umum saat mengedit node SmartArt?**  
+Pastikan identifikasi node yang benar dan validasi jalur file untuk kelancaran operasi.
+
+**Apakah Aspose.Slides cocok untuk presentasi besar?**  
+Tentu saja, tetapi pertimbangkan pengoptimalan kinerja seperti diuraikan di atas.
+
+**Di mana saya bisa mendapatkan bantuan lebih lanjut jika diperlukan?**  
+Kunjungi forum Aspose atau lihat dokumentasi lengkap mereka untuk panduan tambahan.
 
 ## Sumber daya
 

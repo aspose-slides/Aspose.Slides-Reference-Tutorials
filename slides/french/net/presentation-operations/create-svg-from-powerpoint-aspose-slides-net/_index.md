@@ -163,16 +163,20 @@ Prêt à créer des SVG à partir de vos présentations ? Explorez les puissant
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Slides pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou la CLI comme indiqué ci-dessus.
-2. **Puis-je convertir d’autres diapositives que la première ?**
-   - Oui, accédez à n'importe quelle diapositive en utilisant `pres.Slides[index]` où `index` est la position de votre diapositive souhaitée.
-3. **Quels formats de fichiers Aspose.Slides peut-il gérer pour l'entrée et la sortie ?**
-   - Il prend en charge divers formats de présentation tels que PPT, PPTX, etc.
-4. **L’utilisation d’Aspose.Slides pour .NET a-t-elle un coût ?**
-   - Un essai gratuit est disponible, avec des options de licences temporaires ou complètes selon vos besoins.
-5. **Quelles considérations de performances dois-je garder à l’esprit lorsque je travaille avec de grandes présentations ?**
-   - Optimisez l’utilisation de la mémoire et envisagez le traitement par lots pour plus d’efficacité.
+**Comment installer Aspose.Slides pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou la CLI comme indiqué ci-dessus.
+
+**Puis-je convertir d’autres diapositives que la première ?**  
+Oui, accédez à n'importe quelle diapositive en utilisant `pres.Slides[index]` où `index` est la position de votre diapositive souhaitée.
+
+**Quels formats de fichiers Aspose.Slides peut-il gérer pour l'entrée et la sortie ?**  
+Il prend en charge divers formats de présentation tels que PPT, PPTX, etc.
+
+**L’utilisation d’Aspose.Slides pour .NET a-t-elle un coût ?**  
+Un essai gratuit est disponible, avec des options de licences temporaires ou complètes selon vos besoins.
+
+**Quelles considérations de performances dois-je garder à l’esprit lorsque je travaille avec de grandes présentations ?**  
+Optimisez l’utilisation de la mémoire et envisagez le traitement par lots pour plus d’efficacité.
 
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

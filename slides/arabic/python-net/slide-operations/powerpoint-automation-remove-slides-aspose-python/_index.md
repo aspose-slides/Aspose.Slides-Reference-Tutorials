@@ -113,16 +113,21 @@ current_presentation.save(output_directory + "modified-presentation.pptx", slide
 **الدعوة إلى العمل:** قم بتنفيذ هذا الحل في مشروعك القادم لتبسيط تحرير PowerPoint!
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Slides Python؟**
-   - يستخدم `pip install aspose.slides` لإضافة المكتبة إلى بيئتك.
-2. **هل يمكنني إزالة شرائح متعددة مرة واحدة؟**
-   - حاليا، تحتاج إلى الاتصال `remove_at()` لكل شريحة على حدة حسب الفهرس.
-3. **ماذا لو حاولت إزالة فهرس الشريحة غير الموجود؟**
-   - سوف تواجه خطأً؛ تأكد من أن المؤشرات موجودة ضمن النطاق الحالي.
-4. **كيف أحصل على ترخيص مؤقت؟**
-   - يزور [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) لمزيد من التفاصيل.
-5. **أين يمكنني العثور على مزيد من المعلومات حول ميزات Aspose.Slides؟**
-   - تحقق من [الوثائق الرسمية](https://reference.aspose.com/slides/python-net/).
+
+**كيف أقوم بتثبيت Aspose.Slides Python؟**  
+يستخدم `pip install aspose.slides` لإضافة المكتبة إلى بيئتك.
+
+**هل يمكنني إزالة شرائح متعددة مرة واحدة؟**  
+حاليا، تحتاج إلى الاتصال `remove_at()` لكل شريحة على حدة حسب الفهرس.
+
+**ماذا لو حاولت إزالة فهرس الشريحة غير الموجود؟**  
+سوف تواجه خطأً؛ تأكد من أن المؤشرات موجودة ضمن النطاق الحالي.
+
+**كيف أحصل على ترخيص مؤقت؟**  
+يزور [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) لمزيد من التفاصيل.
+
+**أين يمكنني العثور على مزيد من المعلومات حول ميزات Aspose.Slides؟**  
+تحقق من [الوثائق الرسمية](https://reference.aspose.com/slides/python-net/).
 
 ## موارد
 - التوثيق: [وثائق Aspose.Slides الرسمية](https://reference.aspose.com/slides/python-net/)

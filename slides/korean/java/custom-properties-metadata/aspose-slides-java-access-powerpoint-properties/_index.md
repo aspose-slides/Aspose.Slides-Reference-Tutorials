@@ -148,16 +148,20 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 사항을 고
 
 ## FAQ 섹션
 
-1. **사용자 정의 속성에도 액세스할 수 있나요?**
-   - 예, `IDocumentProperties` 사용자 정의 속성을 검색하고 설정하는 것도 지원합니다.
-2. **프레젠테이션 파일이 암호화되어 있다면 어떻게 되나요?**
-   - 프레젠테이션을 로드할 때 비밀번호를 제공해야 합니다. `Presentation.load(...)` 비밀번호를 허용하는 오버로드가 있습니다.
-3. **다른 Microsoft Office 형식도 지원되나요?**
-   - Aspose.Slides는 PPT, PPTX, ODP를 포함한 다양한 형식을 지원합니다.
-4. **Aspose.Slides 작업에서 예외를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 잠재적인 문제를 관리하세요. `IOException` 또는 사용자 정의 Aspose 예외.
-5. **클라우드 플랫폼에서 Aspose.Slides를 사용할 수 있나요?**
-   - 네, 사용을 고려하세요 [Aspose Cloud API](https://products.aspose.cloud/slides/family/) 클라우드 기반 애플리케이션의 경우.
+**사용자 정의 속성에도 액세스할 수 있나요?**  
+예, `IDocumentProperties` 사용자 정의 속성을 검색하고 설정하는 것도 지원합니다.
+
+**프레젠테이션 파일이 암호화되어 있다면 어떻게 되나요?**  
+프레젠테이션을 로드할 때 비밀번호를 제공해야 합니다. `Presentation.load(...)` 비밀번호를 허용하는 오버로드가 있습니다.
+
+**다른 Microsoft Office 형식도 지원되나요?**  
+Aspose.Slides는 PPT, PPTX, ODP를 포함한 다양한 형식을 지원합니다.
+
+**Aspose.Slides 작업에서 예외를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 잠재적인 문제를 관리하세요. `IOException` 또는 사용자 정의 Aspose 예외.
+
+**클라우드 플랫폼에서 Aspose.Slides를 사용할 수 있나요?**  
+네, 사용을 고려하세요 [Aspose Cloud API](https://products.aspose.cloud/slides/family/) 클라우드 기반 애플리케이션의 경우.
 
 ## 자원
 

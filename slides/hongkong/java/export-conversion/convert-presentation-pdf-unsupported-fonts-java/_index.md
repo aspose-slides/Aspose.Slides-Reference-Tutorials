@@ -142,16 +142,21 @@ pres.save(outFilePath, SaveFormat.Pdf, pdfOptions);
 準備好嘗試了嗎？造訪以下資源並立即開始實施！
 
 ## 常見問題部分
-1. **PDF 轉換中的柵格化是什麼？** 
-   柵格化將文字轉換為圖像，確保不受支援的字體正確顯示。
-2. **我可以免費使用 Aspose.Slides 嗎？**
-   是的，免費試用可以讓您探索其功能。
-3. **如何有效率地處理大型簡報？**
-   盡可能使用記憶體管理實務和批次處理。
-4. **常見的轉換問題有哪些？**
-   字體渲染問題和檔案路徑錯誤經常發生。
-5. **在哪裡可以找到有關 Aspose.Slides for Java 的更多資訊？**
-   訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得詳細指南。
+
+**PDF 轉換中的柵格化是什麼？**  
+柵格化將文字轉換為圖像，確保不受支援的字體正確顯示。
+
+**我可以免費使用 Aspose.Slides 嗎？**  
+是的，免費試用可以讓您探索其功能。
+
+**如何有效率地處理大型簡報？**  
+盡可能使用記憶體管理實務和批次處理。
+
+**常見的轉換問題有哪些？**  
+字體渲染問題和檔案路徑錯誤經常發生。
+
+**在哪裡可以找到有關 Aspose.Slides for Java 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得詳細指南。
 
 ## 資源
 - **文件:** [Aspose.Slides文檔](https://reference.aspose.com/slides/java/)

@@ -148,20 +148,21 @@ So gewährleisten Sie eine optimale Leistung:
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET PowerPoint-Präsentationen mit Diagrammen und Formeln erstellen. Durch die Automatisierung dieser Aufgaben sparen Sie Zeit und verbessern die Qualität Ihrer Präsentationen deutlich. Entdecken Sie weitere Funktionen von Aspose.Slides, um das Potenzial Ihrer Präsentationsautomatisierung zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Slides für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu manipulieren.
 
-2. **Kann ich Aspose.Slides mit jeder Version von .NET Framework verwenden?**
-   - Ja, es unterstützt mehrere Versionen, einschließlich .NET Core.
+**Was ist Aspose.Slides für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu manipulieren.
 
-3. **Wie gehe ich mit komplexen Formeln in Diagrammen um?**
-   - Verwenden Sie die `CalculateFormulas` Methode, nachdem Sie Ihre Formel festgelegt haben, um genaue Berechnungen sicherzustellen.
+**Kann ich Aspose.Slides mit jeder Version von .NET Framework verwenden?**  
+Ja, es unterstützt mehrere Versionen, einschließlich .NET Core.
 
-4. **Wie lässt sich der Speicher bei der Verwendung von Aspose.Slides am besten verwalten?**
-   - Nutzen `using` Anweisungen zur automatischen Entsorgung von Objekten und Minimieren großer Objektzuweisungen.
+**Wie gehe ich mit komplexen Formeln in Diagrammen um?**  
+Verwenden Sie die `CalculateFormulas` Methode, nachdem Sie Ihre Formel festgelegt haben, um genaue Berechnungen sicherzustellen.
 
-5. **Ist es möglich, Aspose.Slides in andere Systeme zu integrieren?**
-   - Ja, Sie können den Datenabruf aus Datenbanken oder APIs automatisieren und in Präsentationen einbinden.
+**Wie lässt sich der Speicher bei der Verwendung von Aspose.Slides am besten verwalten?**  
+Nutzen `using` Anweisungen zur automatischen Entsorgung von Objekten und Minimieren großer Objektzuweisungen.
+
+**Ist es möglich, Aspose.Slides in andere Systeme zu integrieren?**  
+Ja, Sie können den Datenabruf aus Datenbanken oder APIs automatisieren und in Präsentationen einbinden.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

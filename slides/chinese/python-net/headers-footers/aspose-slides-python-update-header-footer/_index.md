@@ -134,16 +134,20 @@ def manage_header_footer_text():
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Slides？**
-   - 使用 `pip install aspose.slides` 以便快速安装。
-2. **我可以在不购买许可证的情况下使用此工具吗？**
-   - 是的，您可以先免费试用来探索其功能。
-3. **Aspose.Slides 支持哪些格式？**
-   - 它支持各种演示文件格式，包括PPT和PPTX。
-4. **如何仅更新特定幻灯片的页脚文本？**
-   - 修改 `set_all_footers_text` 方法逻辑来针对特定的幻灯片。
-5. **在哪里可以找到有关 Aspose.Slides 的更详细文档？**
-   - 访问 [Aspose 的文档页面](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和 API 参考。
+**如何安装 Aspose.Slides？**  
+使用 `pip install aspose.slides` 以便快速安装。
+
+**我可以在不购买许可证的情况下使用此工具吗？**  
+是的，您可以先免费试用来探索其功能。
+
+**Aspose.Slides 支持哪些格式？**  
+它支持各种演示文件格式，包括PPT和PPTX。
+
+**如何仅更新特定幻灯片的页脚文本？**  
+修改 `set_all_footers_text` 方法逻辑来针对特定的幻灯片。
+
+**在哪里可以找到有关 Aspose.Slides 的更详细文档？**  
+访问 [Aspose 的文档页面](https://reference.aspose.com/slides/python-net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档：** [Aspose Slides Python 文档](https://reference.aspose.com/slides/python-net/)

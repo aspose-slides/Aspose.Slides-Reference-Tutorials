@@ -130,16 +130,22 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 Aspose.Slides for .NET'i projelerinize entegre ederek, özel yazı tipleriyle sunumları verimli bir şekilde yönetebilir ve bunları sorunsuz bir şekilde çeşitli formatlara aktarabilirsiniz. Bu eğitim, sunumları belirtilen varsayılan yazı tipleriyle yükleme ve küçük resimler oluşturma veya dosyaları PDF/XPS'e dönüştürme bilgisini size sağlamıştır.
 **Sonraki Adımlar**: Slayt animasyonları ve multimedya entegrasyonu gibi Aspose.Slides'ın ek özelliklerini keşfedin. Sunum yönetimi sürecinizi daha da kişiselleştirmek için farklı yapılandırmaları deneyin.
 ## SSS Bölümü (H2)
-1. **Sunumlar yüklenirken eksik fontları nasıl düzeltebilirim?**
-   - Kullanmak `LoadOptions` Belirli yazı tipleri kullanılamasa bile tutarlılığı garantilemek için varsayılan yedek yazı tiplerini belirtmek.
-2. **Slaytları ayrı ayrı resim olarak dışa aktarabilir miyim?**
-   - Evet, kullanın `GetThumbnail` Dışa aktarmak istediğiniz her slayt için bir yöntem.
-3. **Aspose.Slides sunumları hangi formatlara aktarabilir?**
-   - PDF ve XPS'in yanı sıra PNG, JPEG ve BMP gibi resim formatlarına da aktarımı destekliyor.
-4. **Yüksek kaliteli küçük resimlere nasıl sahip olabilirim?**
-   - Boyutları ayarlayın `GetThumbnail` Daha yüksek çözünürlüklü görseller için.
-5. **Aspose.Slides kullanırken dosya boyutu veya slayt sayısı konusunda bir sınırlama var mı?**
-   - Doğal bir sınır yoktur, ancak performans daha büyük dosyalarda değişiklik gösterebilir; buna göre optimize edin.
+
+**Sunumlar yüklenirken eksik fontları nasıl düzeltebilirim?**  
+Kullanmak `LoadOptions` Belirli yazı tipleri kullanılamasa bile tutarlılığı garantilemek için varsayılan yedek yazı tiplerini belirtmek.
+
+**Slaytları ayrı ayrı resim olarak dışa aktarabilir miyim?**  
+Evet, kullanın `GetThumbnail` Dışa aktarmak istediğiniz her slayt için bir yöntem.
+
+**Aspose.Slides sunumları hangi formatlara aktarabilir?**  
+PDF ve XPS'in yanı sıra PNG, JPEG ve BMP gibi resim formatlarına da aktarımı destekliyor.
+
+**Yüksek kaliteli küçük resimlere nasıl sahip olabilirim?**  
+Boyutları ayarlayın `GetThumbnail` Daha yüksek çözünürlüklü görseller için.
+
+**Aspose.Slides kullanırken dosya boyutu veya slayt sayısı konusunda bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak performans daha büyük dosyalarda değişiklik gösterebilir; buna göre optimize edin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/slides/net/)

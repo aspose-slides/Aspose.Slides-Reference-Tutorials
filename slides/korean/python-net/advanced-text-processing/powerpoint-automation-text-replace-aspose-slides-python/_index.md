@@ -142,20 +142,20 @@ Aspose.Slides의 추가 기능을 살펴보세요. 예를 들어 멀티미디어
 
 ## FAQ 섹션
 
-1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
-   - 사용 `pip install aspose.slides` 환경에 추가하세요.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+사용 `pip install aspose.slides` 환경에 추가하세요.
 
-2. **무료 평가판 라이센스를 상업적 목적으로 사용할 수 있나요?**
-   - 무료 체험판은 테스트용이며, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
+**무료 평가판 라이센스를 상업적 목적으로 사용할 수 있나요?**  
+무료 체험판은 테스트용이며, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
 
-3. **텍스트가 올바르게 바뀌지 않으면 어떻게 되나요?**
-   - 대소문자 구분과 간격을 포함하여 검색 문자열이 정확히 일치하는지 확인하세요.
+**텍스트가 올바르게 바뀌지 않으면 어떻게 되나요?**  
+대소문자 구분과 간격을 포함하여 검색 문자열이 정확히 일치하는지 확인하세요.
 
-4. **글꼴 스타일을 더 구체적으로 변경하려면 어떻게 해야 하나요?**
-   - 다른 속성을 탐색하세요 `PortionFormat` 좋다 `font_bold`, `underline_style`.
+**글꼴 스타일을 더 구체적으로 변경하려면 어떻게 해야 하나요?**  
+다른 속성을 탐색하세요 `PortionFormat` 좋다 `font_bold`, `underline_style`.
 
-5. **Aspose.Slides에 대한 포괄적인 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 공식 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+**Aspose.Slides에 대한 포괄적인 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 공식 문서](https://reference.aspose.com/slides/python-net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
 
 ## 자원
 

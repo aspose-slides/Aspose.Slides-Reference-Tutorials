@@ -181,9 +181,12 @@ Agora você domina os fundamentos da criação e configuração de gráficos de 
 - Compartilhe suas criações para demonstrar o poder da visualização automatizada de dados.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Slides gratuitamente?**
-   - Sim, você pode começar com um teste gratuito. Para uso prolongado, considere adquirir uma licença.
-2. **Como posso personalizar as cores dos gráficos em gráficos de pizza?**
-   - Usar `IsColorVaried` no `ParentSeriesGroup` para permitir cores variadas nas fatias.
-3. **E se minha apresentação ficar lenta ao lidar com muitos gráficos?**
-   - Otimize reduzindo a complexidade dos dados e reutilizando objetos do gráfico sempre que possível.
+
+**Posso usar o Aspose.Slides gratuitamente?**  
+Sim, você pode começar com um teste gratuito. Para uso prolongado, considere adquirir uma licença.
+
+**Como posso personalizar as cores dos gráficos em gráficos de pizza?**  
+Usar `IsColorVaried` no `ParentSeriesGroup` para permitir cores variadas nas fatias.
+
+**E se minha apresentação ficar lenta ao lidar com muitos gráficos?**  
+Otimize reduzindo a complexidade dos dados e reutilizando objetos do gráfico sempre que possível.

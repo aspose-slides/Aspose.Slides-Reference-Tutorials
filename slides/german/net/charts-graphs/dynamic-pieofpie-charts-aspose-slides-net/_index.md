@@ -164,16 +164,20 @@ Bereit, Ihre Präsentationsfähigkeiten zu verbessern? Implementieren Sie diese 
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Slides kostenlos nutzen?** 
-   Ja, beginnen Sie mit einer kostenlosen Testversion und beantragen Sie später je nach Bedarf eine temporäre oder Volllizenz.
-2. **Wie passe ich das Farbschema meines PieOfPie-Diagramms an?**
-   Passen Sie Farben an durch `FillFormat` Eigenschaften von Seriendatenpunkten.
-3. **Ist es möglich, einer Präsentation mehrere Diagramme hinzuzufügen?**
-   Auf jeden Fall! Fügen Sie mehrere Diagramme hinzu, indem Sie die Folien mit ähnlichen Methoden wie oben gezeigt durchlaufen.
-4. **Kann ich Präsentationen in andere Formate als PPTX exportieren?**
-   Ja, Aspose.Slides unterstützt verschiedene Formate, darunter PDF, PNG, JPEG usw.
-5. **Was sind die Systemanforderungen für die Ausführung von Aspose.Slides?**
-   Es erfordert .NET Framework- oder .NET Core-Umgebungen und eine kompatible IDE wie Visual Studio.
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion und beantragen Sie später je nach Bedarf eine temporäre oder Volllizenz.
+
+**Wie passe ich das Farbschema meines PieOfPie-Diagramms an?**  
+Passen Sie Farben an durch `FillFormat` Eigenschaften von Seriendatenpunkten.
+
+**Ist es möglich, einer Präsentation mehrere Diagramme hinzuzufügen?**  
+Auf jeden Fall! Fügen Sie mehrere Diagramme hinzu, indem Sie die Folien mit ähnlichen Methoden wie oben gezeigt durchlaufen.
+
+**Kann ich Präsentationen in andere Formate als PPTX exportieren?**  
+Ja, Aspose.Slides unterstützt verschiedene Formate, darunter PDF, PNG, JPEG usw.
+
+**Was sind die Systemanforderungen für die Ausführung von Aspose.Slides?**  
+Es erfordert .NET Framework- oder .NET Core-Umgebungen und eine kompatible IDE wie Visual Studio.
 
 ## Ressourcen
 

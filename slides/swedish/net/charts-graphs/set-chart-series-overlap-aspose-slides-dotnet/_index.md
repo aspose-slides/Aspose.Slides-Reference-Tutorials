@@ -149,16 +149,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vad är standardvärdet för överlappning för serier?**
-   - Standardvärdet är 0, vilket betyder ingen överlappning.
-2. **Kan jag justera överlappningar för flera serier samtidigt?**
-   - Ja, loopa igenom varje serie och ställ in önskat överlappningsvärde.
-3. **Finns det ett maximalt negativt värde för överlappning?**
-   - Överlappningsvärden ligger vanligtvis inom intervallet -100 till 100; extrema värden kan dock förvränga diagrammets utseende.
-4. **Kan jag använda Aspose.Slides i miljöer som inte använder .NET?**
-   - Aspose.Slides är främst utformad för .NET- och Java-plattformar.
-5. **Hur felsöker jag problem med överlappande diagram?**
-   - Se till att alla serier är korrekt konfigurerade och kontrollera om det finns kompatibilitetsproblem i dina diagramtypinställningar.
+**Vad är standardvärdet för överlappning för serier?**  
+Standardvärdet är 0, vilket betyder ingen överlappning.
+
+**Kan jag justera överlappningar för flera serier samtidigt?**  
+Ja, loopa igenom varje serie och ställ in önskat överlappningsvärde.
+
+**Finns det ett maximalt negativt värde för överlappning?**  
+Överlappningsvärden ligger vanligtvis inom intervallet -100 till 100; extrema värden kan dock förvränga diagrammets utseende.
+
+**Kan jag använda Aspose.Slides i miljöer som inte använder .NET?**  
+Aspose.Slides är främst utformad för .NET- och Java-plattformar.
+
+**Hur felsöker jag problem med överlappande diagram?**  
+Se till att alla serier är korrekt konfigurerade och kontrollera om det finns kompatibilitetsproblem i dina diagramtypinställningar.
 
 ## Resurser
 

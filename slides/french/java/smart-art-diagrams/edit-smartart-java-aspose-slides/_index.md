@@ -190,20 +190,20 @@ Vous maîtrisez désormais le chargement, le déplacement, la modification et l'
 
 ## Section FAQ
 
-1. **Comment gérer les exceptions lors du chargement d'une présentation ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions liées aux E/S et garantir des messages d'erreur appropriés pour le dépannage.
+**Comment gérer les exceptions lors du chargement d'une présentation ?**  
+Utilisez des blocs try-catch pour gérer les exceptions liées aux E/S et garantir des messages d'erreur appropriés pour le dépannage.
 
-2. **Aspose.Slides peut-il éditer d’autres formats de fichiers en plus de PowerPoint ?**
-   - Oui, il prend en charge divers formats tels que PDF, TIFF et HTML, entre autres.
+**Aspose.Slides peut-il éditer d’autres formats de fichiers en plus de PowerPoint ?**  
+Oui, il prend en charge divers formats tels que PDF, TIFF et HTML, entre autres.
 
-3. **Quelles sont les options de licence pour Aspose.Slides ?**
-   - Vous pouvez commencer avec une licence d'essai gratuite ou demander une licence temporaire à des fins d'évaluation.
+**Quelles sont les options de licence pour Aspose.Slides ?**  
+Vous pouvez commencer avec une licence d'essai gratuite ou demander une licence temporaire à des fins d'évaluation.
 
-4. **Comment puis-je garantir que mon application fonctionne efficacement avec des présentations volumineuses ?**
-   - Utilisez des constructions de boucle efficaces et supprimez rapidement les objets pour gérer efficacement l'utilisation de la mémoire.
+**Comment puis-je garantir que mon application fonctionne efficacement avec des présentations volumineuses ?**  
+Utilisez des constructions de boucle efficaces et supprimez rapidement les objets pour gérer efficacement l'utilisation de la mémoire.
 
-5. **Est-il possible d'intégrer Aspose.Slides dans une application Java basée sur le cloud ?**
-   - Oui, en configurant la bibliothèque dans votre code côté serveur, vous pouvez exploiter ses fonctionnalités dans les environnements cloud.
+**Est-il possible d'intégrer Aspose.Slides dans une application Java basée sur le cloud ?**  
+Oui, en configurant la bibliothèque dans votre code côté serveur, vous pouvez exploiter ses fonctionnalités dans les environnements cloud.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)

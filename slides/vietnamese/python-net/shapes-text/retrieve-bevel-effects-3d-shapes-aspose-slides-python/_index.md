@@ -131,20 +131,20 @@ Hướng dẫn này cho phép bạn quản lý các thuộc tính vát trong cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Slides cho Python là gì?**
-   - Một thư viện cho phép xử lý các tệp PowerPoint theo chương trình bằng Python.
+**Aspose.Slides cho Python là gì?**  
+Một thư viện cho phép xử lý các tệp PowerPoint theo chương trình bằng Python.
 
-2. **Làm thế nào để cài đặt Aspose.Slides?**
-   - Cài đặt qua pip: `pip install aspose.slides`.
+**Làm thế nào để cài đặt Aspose.Slides?**  
+Cài đặt qua pip: `pip install aspose.slides`.
 
-3. **Tôi có thể sử dụng tính năng này mà không cần mua Aspose.Slides không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để kiểm tra chức năng.
+**Tôi có thể sử dụng tính năng này mà không cần mua Aspose.Slides không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để kiểm tra chức năng.
 
-4. **Thuộc tính vát trong PowerPoint là gì?**
-   - Chúng tạo thêm chiều sâu và kết cấu bằng cách thay đổi các cạnh hình dạng.
+**Thuộc tính vát trong PowerPoint là gì?**  
+Chúng tạo thêm chiều sâu và kết cấu bằng cách thay đổi các cạnh hình dạng.
 
-5. **Làm thế nào để xử lý nhiều slide hoặc hình dạng?**
-   - Sử dụng vòng lặp để lặp lại các slide và hình dạng trong tệp trình bày của bạn.
+**Làm thế nào để xử lý nhiều slide hoặc hình dạng?**  
+Sử dụng vòng lặp để lặp lại các slide và hình dạng trong tệp trình bày của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

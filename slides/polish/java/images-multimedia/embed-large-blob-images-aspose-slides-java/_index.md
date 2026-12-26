@@ -136,16 +136,20 @@ tym samouczku dowiedziałeś się, jak dodać duży obraz blob do prezentacji za
 
 ## Sekcja FAQ
 
-1. **Czym jest obraz typu blob?**
-   - Terminem „blob” określa się duży obiekt binarny, często używany do przechowywania dużych plików, np. obrazów.
-2. **Czy mogę dodać wiele obrazów jednocześnie?**
-   - Tak, przejrzyj wiele ścieżek plików i powtórz proces dodawania dla każdego obrazu.
-3. **Jak radzić sobie z wyjątkami podczas dodawania obrazów?**
-   - Użyj bloków try-catch do zarządzania wyjątkami podczas operacji na plikach.
-4. **Czy istnieje sposób na dalszą optymalizację wykorzystania pamięci?**
-   - Poza używaniem `KeepLocked`, rozważ kompresję obrazów przed ich osadzeniem.
-5. **Co zrobić, jeśli obraz nie wyświetla się prawidłowo w prezentacji?**
-   - Sprawdź ścieżkę i upewnij się, że obraz jest dostępny. Sprawdź, czy podczas odczytu pliku nie wystąpiły błędy.
+**Czym jest obraz typu blob?**  
+Terminem „blob” określa się duży obiekt binarny, często używany do przechowywania dużych plików, np. obrazów.
+
+**Czy mogę dodać wiele obrazów jednocześnie?**  
+Tak, przejrzyj wiele ścieżek plików i powtórz proces dodawania dla każdego obrazu.
+
+**Jak radzić sobie z wyjątkami podczas dodawania obrazów?**  
+Użyj bloków try-catch do zarządzania wyjątkami podczas operacji na plikach.
+
+**Czy istnieje sposób na dalszą optymalizację wykorzystania pamięci?**  
+Poza używaniem `KeepLocked`, rozważ kompresję obrazów przed ich osadzeniem.
+
+**Co zrobić, jeśli obraz nie wyświetla się prawidłowo w prezentacji?**  
+Sprawdź ścieżkę i upewnij się, że obraz jest dostępny. Sprawdź, czy podczas odczytu pliku nie wystąpiły błędy.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

@@ -112,16 +112,20 @@ Python için Aspose.Slides'ı kullanarak şekilleri dekoratif olarak eklemeyi ve
 
 ## SSS Bölümü
 
-1. **Bir şekli dekoratif olarak işaretlemek ne işe yarar?**
-   - Düzen ayarlamaları sırasında şeklin konumunun ve boyutunun değişmeden kalmasını sağlar.
-2. **Bu özelliği herhangi bir kısıtlama olmadan nasıl test edebilirim?**
-   - Test amaçlı tam işlevselliğin kilidini açmak için Aspose'dan geçici bir lisans edinin.
-3. **Aspose.Slides'ı diğer Python kütüphaneleriyle birlikte kullanabilir miyim?**
-   - Evet, çeşitli veri işleme ve görselleştirme araçlarıyla iyi bir şekilde entegre olur.
-4. **Peki ya şekil dekoratif olarak doğru şekilde işaretlenmemişse?**
-   - Ayarladığınızdan emin olun `is_decorative = True` şekli oluşturduktan hemen sonra.
-5. **Şekilleri dekoratif olarak işaretlemenin herhangi bir sınırlaması var mıdır?**
-   - Dekoratif özellikler öncelikle düzen değişiklikleri sırasında uygulanır ve oluşturma sonrasındaki manuel ayarlamaları etkilemeyebilir.
+**Bir şekli dekoratif olarak işaretlemek ne işe yarar?**  
+Düzen ayarlamaları sırasında şeklin konumunun ve boyutunun değişmeden kalmasını sağlar.
+
+**Bu özelliği herhangi bir kısıtlama olmadan nasıl test edebilirim?**  
+Test amaçlı tam işlevselliğin kilidini açmak için Aspose'dan geçici bir lisans edinin.
+
+**Aspose.Slides'ı diğer Python kütüphaneleriyle birlikte kullanabilir miyim?**  
+Evet, çeşitli veri işleme ve görselleştirme araçlarıyla iyi bir şekilde entegre olur.
+
+**Peki ya şekil dekoratif olarak doğru şekilde işaretlenmemişse?**  
+Ayarladığınızdan emin olun `is_decorative = True` şekli oluşturduktan hemen sonra.
+
+**Şekilleri dekoratif olarak işaretlemenin herhangi bir sınırlaması var mıdır?**  
+Dekoratif özellikler öncelikle düzen değişiklikleri sırasında uygulanır ve oluşturma sonrasındaki manuel ayarlamaları etkilemeyebilir.
 
 ## Kaynaklar
 

@@ -176,20 +176,20 @@ Langkah selanjutnya termasuk mengeksplorasi fungsi pustaka yang lebih canggih at
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Slides Java?**
-   - Pustaka yang canggih untuk mengelola dan mengonversi presentasi dalam aplikasi Java.
+**Apa itu Aspose.Slides Java?**  
+Pustaka yang canggih untuk mengelola dan mengonversi presentasi dalam aplikasi Java.
 
-2. **Bagaimana cara mengatur uji coba gratis Aspose.Slides?**
-   - Kunjungi [halaman uji coba gratis](https://releases.aspose.com/slides/java/) untuk mengunduh dan mencoba sebelum membeli.
+**Bagaimana cara mengatur uji coba gratis Aspose.Slides?**  
+Kunjungi [halaman uji coba gratis](https://releases.aspose.com/slides/java/) untuk mengunduh dan mencoba sebelum membeli.
 
-3. **Dapatkah saya menggunakan Aspose.Slides tanpa lisensi untuk tujuan pengujian?**
-   - Ya, Anda dapat memulai dengan lisensi sementara gratis yang tersedia di situs mereka.
+**Dapatkah saya menggunakan Aspose.Slides tanpa lisensi untuk tujuan pengujian?**  
+Ya, Anda dapat memulai dengan lisensi sementara gratis yang tersedia di situs mereka.
 
-4. **Apa keuntungan menggunakan fitur CAD Metered?**
-   - Mereka memungkinkan Anda melacak dan mengelola penggunaan API secara efektif, mencegah biaya konsumsi data yang tidak terduga.
+**Apa keuntungan menggunakan fitur CAD Metered?**  
+Mereka memungkinkan Anda melacak dan mengelola penggunaan API secara efektif, mencegah biaya konsumsi data yang tidak terduga.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang dokumentasi Java Aspose.Slides?**
-   - Dokumentasi lengkap tersedia di [Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
+**Di mana saya dapat menemukan informasi lebih lanjut tentang dokumentasi Java Aspose.Slides?**  
+Dokumentasi lengkap tersedia di [Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
 
 ## Sumber daya
 

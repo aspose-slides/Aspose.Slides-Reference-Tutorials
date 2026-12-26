@@ -134,20 +134,20 @@ Sonraki adımlar arasında Aspose.Slides'ın kapsamlı özelliklerini daha derin
 
 ## SSS Bölümü
 
-1. **Dikdörtgen dışındaki şekilleri döndürebilir miyim?**
-   Evet, Aspose.Slides tarafından desteklenen herhangi bir otomatik şekle aynı döndürme mantığını uygulayın.
+**Dikdörtgen dışındaki şekilleri döndürebilir miyim?**  
+Evet, Aspose.Slides tarafından desteklenen herhangi bir otomatik şekle aynı döndürme mantığını uygulayın.
 
-2. **Sunum dosyam düzgün kaydedilmiyorsa ne yapmalıyım?**
-   Emin olun ki `dataDir` yol doğru ve ulaşılabilirdir.
+**Sunum dosyam düzgün kaydedilmiyorsa ne yapmalıyım?**  
+Emin olun ki `dataDir` yol doğru ve ulaşılabilirdir.
 
-3. **Bir şekli istediğim açıda nasıl döndürebilirim?**
-   Ayarla `Rotation` mülkü istenilen derece değerine dönüştürebilirsiniz.
+**Bir şekli istediğim açıda nasıl döndürebilirim?**  
+Ayarla `Rotation` mülkü istenilen derece değerine dönüştürebilirsiniz.
 
-4. **Aspose.Slides for .NET büyük sunumlar için uygun mudur?**
-   Evet, ancak daha önce bahsedilen performans optimizasyon tekniklerini göz önünde bulundurun.
+**Aspose.Slides for .NET büyük sunumlar için uygun mudur?**  
+Evet, ancak daha önce bahsedilen performans optimizasyon tekniklerini göz önünde bulundurun.
 
-5. **Aspose.Slides'a alternatifler nelerdir?**
-   OpenXML SDK veya Microsoft Interop gibi kütüphaneler de farklı yaklaşımlar ve kurulumlarla PowerPoint dosyalarını düzenleyebilir.
+**Aspose.Slides'a alternatifler nelerdir?**  
+OpenXML SDK veya Microsoft Interop gibi kütüphaneler de farklı yaklaşımlar ve kurulumlarla PowerPoint dosyalarını düzenleyebilir.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

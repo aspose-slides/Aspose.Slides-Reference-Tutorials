@@ -114,20 +114,20 @@ Próbáld ki a megoldás saját magad általi megvalósítását, és fedezd fel
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
-   - Használat `pip install aspose.slides` a könyvtár beállításához a rendszeren.
+**Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**  
+Használat `pip install aspose.slides` a könyvtár beállításához a rendszeren.
 
-2. **Milyen gyakori problémák merülnek fel a prezentációs információk elérésekor?**
-   - Biztosítsa a helyes fájlelérési utakat, és kezelje a kivételeket, például a hiányzó fájlokat vagy a helytelen formátumokat.
+**Milyen gyakori problémák merülnek fel a prezentációs információk elérésekor?**  
+Biztosítsa a helyes fájlelérési utakat, és kezelje a kivételeket, például a hiányzó fájlokat vagy a helytelen formátumokat.
 
-3. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval az alapvető funkciók megismeréséhez.
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval az alapvető funkciók megismeréséhez.
 
-4. **Hogyan kezelhetem hatékonyan a memóriámat nagyméretű PowerPoint-fájlokkal?**
-   - A feldolgozás befejezése után dobja ki a tárgyakat és szabadítsa fel az erőforrásokat.
+**Hogyan kezelhetem hatékonyan a memóriámat nagyméretű PowerPoint-fájlokkal?**  
+A feldolgozás befejezése után dobja ki a tárgyakat és szabadítsa fel az erőforrásokat.
 
-5. **Milyen más fájlformátumokat támogat az Aspose.Slides?**
-   - A PPTX mellett számos Microsoft Office formátumot is támogat, például PPT-t, PDF-et stb.
+**Milyen más fájlformátumokat támogat az Aspose.Slides?**  
+A PPTX mellett számos Microsoft Office formátumot is támogat, például PPT-t, PDF-et stb.
 
 ## Erőforrás
 

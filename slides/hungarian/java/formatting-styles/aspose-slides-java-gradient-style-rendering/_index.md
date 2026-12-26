@@ -134,16 +134,20 @@ Ebben az oktatóanyagban megtanultad, hogyan jeleníthetsz meg PowerPoint diáka
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-   - Telepítheted Maven vagy Gradle segítségével, vagy letöltheted a JAR fájlt közvetlenül az Aspose weboldaláról.
-2. **Használhatom az Aspose.Slides-t licenc nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
-3. **Milyen előnyei vannak a színátmenetes stílusok használatának a prezentációkban?**
-   - A színátmenetes stílusok vizuális érdekességet és professzionalizmust kölcsönöznek a diáknak.
-4. **Hogyan oldhatom meg a renderelési problémákat?**
-   - Győződjön meg arról, hogy minden függőség megfelelően van konfigurálva, és az elérési utak pontosak.
-5. **Kompatibilis az Aspose.Slides más programozási nyelvekkel?**
-   - Igen, elérhető .NET, C++, PHP, Python és más nyelveken.
+**Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Telepítheted Maven vagy Gradle segítségével, vagy letöltheted a JAR fájlt közvetlenül az Aspose weboldaláról.
+
+**Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+
+**Milyen előnyei vannak a színátmenetes stílusok használatának a prezentációkban?**  
+A színátmenetes stílusok vizuális érdekességet és professzionalizmust kölcsönöznek a diáknak.
+
+**Hogyan oldhatom meg a renderelési problémákat?**  
+Győződjön meg arról, hogy minden függőség megfelelően van konfigurálva, és az elérési utak pontosak.
+
+**Kompatibilis az Aspose.Slides más programozási nyelvekkel?**  
+Igen, elérhető .NET, C++, PHP, Python és más nyelveken.
 
 ## Erőforrás
 

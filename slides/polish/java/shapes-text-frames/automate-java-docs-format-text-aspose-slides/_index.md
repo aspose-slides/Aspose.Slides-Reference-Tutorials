@@ -192,16 +192,20 @@ Poznaj inne funkcje dodatku Aspose.Slides lub zintegruj go z większymi projekta
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że ścieżka do katalogu jest prawidłowa?** 
-   - Zawsze sprawdzaj ścieżkę, sprawdzając, czy istnieje, używając `File.exists()` przed podjęciem próby utworzenia.
-2. **Czy mogę stosować różne formaty tekstu w Aspose.Slides?**
-   - Tak, różne opcje formatowania, takie jak styl, rozmiar i kolor czcionki, można dostosować.
-3. **Co mam zrobić, jeśli nie mogę zapisać prezentacji?**
-   - Sprawdź, czy katalog istnieje lub czy jest zapisywalny i czy podczas operacji zapisywania nie wystąpiły żadne błędy.
-4. **W jaki sposób mogę rozszerzyć ten samouczek, aby móc przygotowywać bardziej złożone prezentacje?**
-   - Eksperymentuj z dodawaniem wielu slajdów i kształtów lub integruj elementy multimedialne przy użyciu rozbudowanego interfejsu API Aspose.Slides.
-5. **Gdzie mogę znaleźć dodatkowe materiały do nauki obsługi Aspose.Slides?**
-   - Odwiedź oficjalną dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/java/).
+**Jak mogę mieć pewność, że ścieżka do katalogu jest prawidłowa?**  
+Zawsze sprawdzaj ścieżkę, sprawdzając, czy istnieje, używając `File.exists()` przed podjęciem próby utworzenia.
+
+**Czy mogę stosować różne formaty tekstu w Aspose.Slides?**  
+Tak, różne opcje formatowania, takie jak styl, rozmiar i kolor czcionki, można dostosować.
+
+**Co mam zrobić, jeśli nie mogę zapisać prezentacji?**  
+Sprawdź, czy katalog istnieje lub czy jest zapisywalny i czy podczas operacji zapisywania nie wystąpiły żadne błędy.
+
+**W jaki sposób mogę rozszerzyć ten samouczek, aby móc przygotowywać bardziej złożone prezentacje?**  
+Eksperymentuj z dodawaniem wielu slajdów i kształtów lub integruj elementy multimedialne przy użyciu rozbudowanego interfejsu API Aspose.Slides.
+
+**Gdzie mogę znaleźć dodatkowe materiały do nauki obsługi Aspose.Slides?**  
+Odwiedź oficjalną dokumentację na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/java/).
 
 ## Zasoby
 - **Dokumentacja:** Poznaj szczegółowy przewodnik

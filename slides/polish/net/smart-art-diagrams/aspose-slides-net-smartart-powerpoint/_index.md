@@ -155,20 +155,20 @@ Gotowy, aby przenieść swoją grę prezentacyjną na wyższy poziom? Wdróż te
 
 ## Sekcja FAQ
 
-1. **Jak mogę zmienić kolor tekstu węzła SmartArt?**
-   - Używać `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` aby dostosować kolor tekstu.
+**Jak mogę zmienić kolor tekstu węzła SmartArt?**  
+Używać `TextFrame.Paragraphs[0].Portions[0].PortionFormat.FillFormat.SolidFillColor.Color` aby dostosować kolor tekstu.
 
-2. **Jakie są popularne układy SmartArt dostępne w Aspose.Slides dla platformy .NET?**
-   - Popularne układy obejmują: hierarchiczny, procesu, cyklu, macierzy i piramidy.
+**Jakie są popularne układy SmartArt dostępne w Aspose.Slides dla platformy .NET?**  
+Popularne układy obejmują: hierarchiczny, procesu, cyklu, macierzy i piramidy.
 
-3. **Czy mogę dodawać obrazy do węzłów SmartArt?**
-   - Tak, użyj `Shapes.AddPictureFrame()` w węźle, aby wstawiać obrazy.
+**Czy mogę dodawać obrazy do węzłów SmartArt?**  
+Tak, użyj `Shapes.AddPictureFrame()` w węźle, aby wstawiać obrazy.
 
-4. **Jak rozwiązywać problemy występujące podczas zapisywania prezentacji?**
-   - Przed zapisaniem upewnij się, że wszystkie obiekty zostały poprawnie zainicjowane i usunięte.
+**Jak rozwiązywać problemy występujące podczas zapisywania prezentacji?**  
+Przed zapisaniem upewnij się, że wszystkie obiekty zostały poprawnie zainicjowane i usunięte.
 
-5. **Czy Aspose.Slides dla .NET nadaje się do prezentacji na dużą skalę?**
-   - Zdecydowanie, jest przeznaczony do wydajnej obsługi złożonych prezentacji i wyposażony w solidne funkcje.
+**Czy Aspose.Slides dla .NET nadaje się do prezentacji na dużą skalę?**  
+Zdecydowanie, jest przeznaczony do wydajnej obsługi złożonych prezentacji i wyposażony w solidne funkcje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)

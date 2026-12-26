@@ -129,16 +129,20 @@ Warum versuchen Sie nicht, diese Lösung in Ihrem nächsten Präsentationsprojek
 
 ## FAQ-Bereich
 
-1. **Welchen Zweck hat es, eine Form als dekorativ zu kennzeichnen?**
-   - Es stellt sicher, dass visuelle Elemente Bildschirmlesegeräte nicht stören, und verbessert so die Zugänglichkeit.
-2. **Kann ich Aspose.Slides kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine vorübergehende Lizenz erwerben, um die Funktionen zu erkunden.
-3. **Wie stelle ich sicher, dass meine Präsentation barrierefrei ist?**
-   - Markieren Sie nicht unbedingt erforderliche Formen als dekorativ und testen Sie Ihre Präsentationen mithilfe von Eingabehilfen.
-4. **Was passiert, wenn der Ausgabepfad nicht existiert?**
-   - Stellen Sie sicher, dass das in `outFilePath` existiert oder erstellen Sie es vor dem Speichern.
-5. **Kann Aspose.Slides große Präsentationen effizient verarbeiten?**
-   - Ja, mit den richtigen Speicherverwaltungstechniken können Sie effektiv an umfangreichen Dateien arbeiten.
+**Welchen Zweck hat es, eine Form als dekorativ zu kennzeichnen?**  
+Es stellt sicher, dass visuelle Elemente Bildschirmlesegeräte nicht stören, und verbessert so die Zugänglichkeit.
+
+**Kann ich Aspose.Slides kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine vorübergehende Lizenz erwerben, um die Funktionen zu erkunden.
+
+**Wie stelle ich sicher, dass meine Präsentation barrierefrei ist?**  
+Markieren Sie nicht unbedingt erforderliche Formen als dekorativ und testen Sie Ihre Präsentationen mithilfe von Eingabehilfen.
+
+**Was passiert, wenn der Ausgabepfad nicht existiert?**  
+Stellen Sie sicher, dass das in `outFilePath` existiert oder erstellen Sie es vor dem Speichern.
+
+**Kann Aspose.Slides große Präsentationen effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungstechniken können Sie effektiv an umfangreichen Dateien arbeiten.
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

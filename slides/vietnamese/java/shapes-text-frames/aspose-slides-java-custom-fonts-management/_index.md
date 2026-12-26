@@ -134,16 +134,22 @@ Trong hướng dẫn này, bạn đã học cách tải, hiển thị và quản
 - Hãy thử nghiệm nhiều kiểu phông chữ khác nhau để tìm ra kiểu phù hợp nhất với nhu cầu của bạn.
 **Kêu gọi hành động**: Áp dụng các giải pháp này vào dự án thuyết trình tiếp theo của bạn và chứng kiến sự thay đổi về diện mạo của nó!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Slides for Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint bằng Java.
-2. **Làm thế nào để tải phông chữ tùy chỉnh bằng Aspose.Slides?**
-   - Sử dụng `FontsLoader.loadExternalFonts` với đường dẫn đến tệp phông chữ của bạn.
-3. **Tôi có thể sử dụng nhiều phông chữ tùy chỉnh trong một bài thuyết trình không?**
-   - Có, hãy chỉ định tất cả đường dẫn phông chữ cần thiết khi tải chúng.
-4. **Tôi phải làm gì nếu phông chữ tùy chỉnh của tôi không hiển thị đúng?**
-   - Đảm bảo các tệp phông chữ có thể truy cập được và xóa bộ nhớ đệm phông chữ nếu cần.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**
-   - Quản lý tài nguyên, xóa bộ nhớ đệm và thực hiện các biện pháp quản lý bộ nhớ Java tốt nhất thường xuyên.
+
+**Aspose.Slides for Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các bài thuyết trình PowerPoint bằng Java.
+
+**Làm thế nào để tải phông chữ tùy chỉnh bằng Aspose.Slides?**  
+Sử dụng `FontsLoader.loadExternalFonts` với đường dẫn đến tệp phông chữ của bạn.
+
+**Tôi có thể sử dụng nhiều phông chữ tùy chỉnh trong một bài thuyết trình không?**  
+Có, hãy chỉ định tất cả đường dẫn phông chữ cần thiết khi tải chúng.
+
+**Tôi phải làm gì nếu phông chữ tùy chỉnh của tôi không hiển thị đúng?**  
+Đảm bảo các tệp phông chữ có thể truy cập được và xóa bộ nhớ đệm phông chữ nếu cần.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Slides?**  
+Quản lý tài nguyên, xóa bộ nhớ đệm và thực hiện các biện pháp quản lý bộ nhớ Java tốt nhất thường xuyên.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)

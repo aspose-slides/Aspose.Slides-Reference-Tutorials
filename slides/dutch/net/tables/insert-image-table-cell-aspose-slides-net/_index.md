@@ -164,16 +164,21 @@ Je hebt nu geleerd hoe je het invoegen van afbeeldingen in tabelcellen kunt auto
 Klaar om deze technieken te implementeren? Download nu de nieuwste versie van Aspose.Slides voor .NET van hun officiële site. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Hoe voeg ik een andere afbeeldingopmaak toe aan een tabelcel?**
-   - Converteer uw afbeelding naar een compatibel formaat, zoals JPEG of PNG, voordat u deze laadt.
-2. **Kan ik de grootte van afbeeldingen dynamisch aanpassen wanneer ik ze in cellen invoeg?**
-   - Ja, pas de `dblCols` En `dblRows` arrays om de celafmetingen dienovereenkomstig te wijzigen.
-3. **Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**
-   - Controleer of alle bestandspaden juist zijn en of u schrijfrechten hebt voor de uitvoermap.
-4. **Hoe kan ik verschillende vulmodi toepassen op afbeeldingen in cellen?**
-   - Ontdek andere `PictureFillMode` Gebruik opties zoals Tegel of Centreren om het gewenste effect te bereiken.
-5. **Zit er een limiet aan het aantal dia's of tabellen dat ik kan maken?**
-   - Aspose.Slides verwerkt presentaties efficiënt, maar houd bij extreem grote bestanden rekening met het geheugengebruik.
+
+**Hoe voeg ik een andere afbeeldingopmaak toe aan een tabelcel?**  
+Converteer uw afbeelding naar een compatibel formaat, zoals JPEG of PNG, voordat u deze laadt.
+
+**Kan ik de grootte van afbeeldingen dynamisch aanpassen wanneer ik ze in cellen invoeg?**  
+Ja, pas de `dblCols` En `dblRows` arrays om de celafmetingen dienovereenkomstig te wijzigen.
+
+**Wat moet ik doen als mijn presentatie niet goed wordt opgeslagen?**  
+Controleer of alle bestandspaden juist zijn en of u schrijfrechten hebt voor de uitvoermap.
+
+**Hoe kan ik verschillende vulmodi toepassen op afbeeldingen in cellen?**  
+Ontdek andere `PictureFillMode` Gebruik opties zoals Tegel of Centreren om het gewenste effect te bereiken.
+
+**Zit er een limiet aan het aantal dia's of tabellen dat ik kan maken?**  
+Aspose.Slides verwerkt presentaties efficiënt, maar houd bij extreem grote bestanden rekening met het geheugengebruik.
 
 ## Bronnen
 - [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)

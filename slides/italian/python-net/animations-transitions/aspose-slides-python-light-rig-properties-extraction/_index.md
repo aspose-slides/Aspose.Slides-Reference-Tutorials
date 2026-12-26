@@ -150,16 +150,20 @@ Pronti ad agire? Provate a implementare questa soluzione nel vostro prossimo pro
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Slides per Python?**
-   - È una libreria che consente la manipolazione di file PowerPoint a livello di programmazione utilizzando Python.
-2. **Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Utilizzare tecniche di gestione della memoria ed elaborare le diapositive in batch per preservare le risorse.
-3. **Posso modificare più forme 3D contemporaneamente?**
-   - Sì, è possibile scorrere la raccolta di forme per applicare modifiche a ciascuna forma formattata in 3D.
-4. **Cosa succede se la mia presentazione non si carica correttamente?**
-   - Assicurati che il percorso del file sia corretto e che Aspose.Slides sia installato correttamente.
-5. **Come posso modificare le proprietà del sistema di illuminazione a livello di codice?**
-   - Utilizzare il `three_d_format` metodi oggetto per impostare nuove configurazioni di illuminazione in base alle necessità.
+**A cosa serve Aspose.Slides per Python?**  
+È una libreria che consente la manipolazione di file PowerPoint a livello di programmazione utilizzando Python.
+
+**Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Utilizzare tecniche di gestione della memoria ed elaborare le diapositive in batch per preservare le risorse.
+
+**Posso modificare più forme 3D contemporaneamente?**  
+Sì, è possibile scorrere la raccolta di forme per applicare modifiche a ciascuna forma formattata in 3D.
+
+**Cosa succede se la mia presentazione non si carica correttamente?**  
+Assicurati che il percorso del file sia corretto e che Aspose.Slides sia installato correttamente.
+
+**Come posso modificare le proprietà del sistema di illuminazione a livello di codice?**  
+Utilizzare il `three_d_format` metodi oggetto per impostare nuove configurazioni di illuminazione in base alle necessità.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)

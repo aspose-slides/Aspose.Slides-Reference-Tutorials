@@ -148,16 +148,21 @@ Wanneer u Aspose.Slides voor Java gebruikt, dient u rekening te houden met het v
 In deze tutorial hebben we onderzocht hoe je macrohyperlinks kunt toevoegen en ophalen met Aspose.Slides voor Java. Door deze stappen te volgen, kun je interactieve en dynamische presentaties maken die de betrokkenheid van gebruikers vergroten. Voor meer informatie kun je je verdiepen in de extra functies van Aspose.Slides of de integratie ervan met andere systemen.
 
 ## FAQ-sectie
-1. **Wat is een macrohyperlink?**
-   - Een macrohyperlink activeert specifieke code wanneer erop wordt geklikt in een presentatie.
-2. **Hoe kan ik de grootte en positie van vormen in mijn dia's wijzigen?**
-   - Gebruik de `addAutoShape` Parameters van de methode om de afmetingen en de positionering aan te passen.
-3. **Kan Aspose.Slides grote presentaties efficiënt verwerken?**
-   - Ja, maar zorg ervoor dat u de aanbevolen procedures voor geheugenbeheer volgt.
-4. **Wat moet ik doen als er een fout optreedt bij het instellen van een hyperlink?**
-   - Controleer of uw vorm correct is toegevoegd en of de macronaam bestaat.
-5. **Hoe kan ik meer te weten komen over de geavanceerde functies van Aspose.Slides?**
-   - Ontdekken [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde handleidingen en API-referenties.
+
+**Wat is een macrohyperlink?**  
+Een macrohyperlink activeert specifieke code wanneer erop wordt geklikt in een presentatie.
+
+**Hoe kan ik de grootte en positie van vormen in mijn dia's wijzigen?**  
+Gebruik de `addAutoShape` Parameters van de methode om de afmetingen en de positionering aan te passen.
+
+**Kan Aspose.Slides grote presentaties efficiënt verwerken?**  
+Ja, maar zorg ervoor dat u de aanbevolen procedures voor geheugenbeheer volgt.
+
+**Wat moet ik doen als er een fout optreedt bij het instellen van een hyperlink?**  
+Controleer of uw vorm correct is toegevoegd en of de macronaam bestaat.
+
+**Hoe kan ik meer te weten komen over de geavanceerde functies van Aspose.Slides?**  
+Ontdekken [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleiding voor het gebruik van Aspose.Slides voor Java: [Officiële documentatie](https://reference.aspose.com/slides/java/)

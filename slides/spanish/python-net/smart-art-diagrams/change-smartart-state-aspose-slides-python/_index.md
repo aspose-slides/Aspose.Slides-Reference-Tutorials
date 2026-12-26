@@ -144,20 +144,20 @@ En esta guía, aprendió a agregar y modificar gráficos SmartArt con Aspose.Sli
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo agrego diferentes tipos de diseños SmartArt?**
-   - Utilice varios `layout_type` valores como `ORG_CHART`, `PROCESS`, etc., en el `add_smart_art` método.
+**¿Cómo agrego diferentes tipos de diseños SmartArt?**  
+Utilice varios `layout_type` valores como `ORG_CHART`, `PROCESS`, etc., en el `add_smart_art` método.
 
-2. **¿Puedo revertir varios SmartArts a la vez?**
-   - Sí, itere a través de todas las formas SmartArt en una diapositiva y aplíquelas `is_reversed`.
+**¿Puedo revertir varios SmartArts a la vez?**  
+Sí, itere a través de todas las formas SmartArt en una diapositiva y aplíquelas `is_reversed`.
 
-3. **¿Qué pasa si mi presentación no se puede guardar?**
-   - Verifique los permisos del directorio o asegúrese de tener suficiente espacio en disco.
+**¿Qué pasa si mi presentación no se puede guardar?**  
+Verifique los permisos del directorio o asegúrese de tener suficiente espacio en disco.
 
-4. **¿Cómo instalo Aspose.Slides sin pip?**
-   - Descargue el paquete desde [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/) y siga las instrucciones de instalación manual.
+**¿Cómo instalo Aspose.Slides sin pip?**  
+Descargue el paquete desde [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/) y siga las instrucciones de instalación manual.
 
-5. **¿Existen alternativas a Aspose.Slides para Python?**
-   - Bibliotecas como `python-pptx` ofrecen funcionalidades similares pero pueden carecer de algunas características avanzadas de Aspose.Slides.
+**¿Existen alternativas a Aspose.Slides para Python?**  
+Bibliotecas como `python-pptx` ofrecen funcionalidades similares pero pueden carecer de algunas características avanzadas de Aspose.Slides.
 
 ## Recursos
 

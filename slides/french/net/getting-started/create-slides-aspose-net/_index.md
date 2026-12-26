@@ -180,20 +180,20 @@ Dans ce tutoriel, nous avons découvert comment créer et configurer des diaposi
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Slides sans licence ?**
-   - Oui, mais avec certaines limitations lors du mode d'évaluation.
-   
-2. **Comment gérer efficacement de grandes présentations ?**
-   - Envisagez d’optimiser l’utilisation de la mémoire et d’utiliser des techniques de traitement par lots.
-   
-3. **Est-il possible d'exporter des diapositives vers d'autres formats ?**
-   - Absolument ! Aspose.Slides prend en charge plusieurs formats d'exportation, notamment PDF et images.
-   
-4. **Puis-je personnaliser les puces dans mon texte ?**
-   - Oui, vous pouvez définir des symboles de puces personnalisés à l'aide du `Bullet.Char` propriété.
-   
-5. **Quels sont les problèmes courants lors du démarrage avec Aspose.Slides ?**
-   - Assurez-vous que toutes les dépendances sont correctement installées et que les licences sont correctement configurées.
+**Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations lors du mode d'évaluation.
+
+**Comment gérer efficacement de grandes présentations ?**  
+Envisagez d’optimiser l’utilisation de la mémoire et d’utiliser des techniques de traitement par lots.
+
+**Est-il possible d'exporter des diapositives vers d'autres formats ?**  
+Absolument ! Aspose.Slides prend en charge plusieurs formats d'exportation, notamment PDF et images.
+
+**Puis-je personnaliser les puces dans mon texte ?**  
+Oui, vous pouvez définir des symboles de puces personnalisés à l'aide du `Bullet.Char` propriété.
+
+**Quels sont les problèmes courants lors du démarrage avec Aspose.Slides ?**  
+Assurez-vous que toutes les dépendances sont correctement installées et que les licences sont correctement configurées.
 
 ## Ressources
 

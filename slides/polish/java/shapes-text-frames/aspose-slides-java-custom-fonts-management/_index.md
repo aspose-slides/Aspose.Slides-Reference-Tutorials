@@ -134,16 +134,22 @@ W tym samouczku nauczyłeś się, jak ładować, renderować i zarządzać niest
 - Eksperymentuj z różnymi stylami czcionek, aby znaleźć tę, która najlepiej odpowiada Twoim potrzebom.
 **Wezwanie do działania**:Wdróż te rozwiązania w swoim kolejnym projekcie prezentacji i zobacz, jak zmienia się jej wygląd!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Slides dla Java?**
-   - Potężna biblioteka do zarządzania prezentacjami PowerPoint w Javie.
-2. **Jak wczytać niestandardowe czcionki za pomocą Aspose.Slides?**
-   - Używać `FontsLoader.loadExternalFonts` ze ścieżką do plików czcionek.
-3. **Czy mogę używać wielu niestandardowych czcionek w jednej prezentacji?**
-   - Tak, należy określić wszystkie wymagane ścieżki do czcionek podczas ich ładowania.
-4. **Co zrobić, jeśli moje niestandardowe czcionki nie wyświetlają się prawidłowo?**
-   - Sprawdź, czy pliki czcionek są dostępne i w razie potrzeby wyczyść pamięć podręczną czcionek.
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**
-   - Regularnie zarządzaj zasobami, czyść pamięć podręczną i postępuj zgodnie z najlepszymi praktykami zarządzania pamięcią Java.
+
+**Czym jest Aspose.Slides dla Java?**  
+Potężna biblioteka do zarządzania prezentacjami PowerPoint w Javie.
+
+**Jak wczytać niestandardowe czcionki za pomocą Aspose.Slides?**  
+Używać `FontsLoader.loadExternalFonts` ze ścieżką do plików czcionek.
+
+**Czy mogę używać wielu niestandardowych czcionek w jednej prezentacji?**  
+Tak, należy określić wszystkie wymagane ścieżki do czcionek podczas ich ładowania.
+
+**Co zrobić, jeśli moje niestandardowe czcionki nie wyświetlają się prawidłowo?**  
+Sprawdź, czy pliki czcionek są dostępne i w razie potrzeby wyczyść pamięć podręczną czcionek.
+
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Slides?**  
+Regularnie zarządzaj zasobami, czyść pamięć podręczną i postępuj zgodnie z najlepszymi praktykami zarządzania pamięcią Java.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)

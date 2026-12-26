@@ -139,20 +139,20 @@ for module in pres.vba_project.modules:
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Slides for Python？**
-   - 一個強大的庫，可以以程式設計方式操作 PowerPoint 簡報。
+**什麼是 Aspose.Slides for Python？**  
+一個強大的庫，可以以程式設計方式操作 PowerPoint 簡報。
 
-2. **如何安裝 Aspose.Slides？**
-   - 使用 pip： `pip install aspose。slides`.
+**如何安裝 Aspose.Slides？**  
+使用 pip： `pip install aspose。slides`.
 
-3. **我可以從未啟用巨集的簡報中提取巨集嗎？**
-   - 不，你需要一個 `.pptm` 嵌入 VBA 專案的文件。
+**我可以從未啟用巨集的簡報中提取巨集嗎？**  
+不，你需要一個 `.pptm` 嵌入 VBA 專案的文件。
 
-4. **Aspose.Slides 的主要功能是什麼？**
-   - 除了提取巨集之外，它還允許創建和編輯幻燈片、添加多媒體內容等。
+**Aspose.Slides 的主要功能是什麼？**  
+除了提取巨集之外，它還允許創建和編輯幻燈片、添加多媒體內容等。
 
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
 
 ## 資源
 - **文件**： [Aspose.Slides Python文檔](https://reference.aspose.com/slides/python-net/)

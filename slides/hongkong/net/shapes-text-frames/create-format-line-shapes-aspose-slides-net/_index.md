@@ -160,9 +160,12 @@ using (Presentation pres = new Presentation())
 下一步可能包括探索其他形狀類型或將簡報產生整合到現有應用程式中。嘗試在您的下一個專案中實施這些技術！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Slides for .NET？**
-   Aspose.Slides for .NET 是一個允許開發人員以程式設計方式操作 PowerPoint 簡報的程式庫。
-2. **如何安裝 Aspose.Slides for .NET？**
-   按照安裝部分中的說明，透過 NuGet、套件管理器控制台或 .NET CLI 安裝它。
-3. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-   是的，Aspose 為 Java、C++ 等提供了類似的函式庫。
+
+**什麼是 Aspose.Slides for .NET？**  
+Aspose.Slides for .NET 是一個允許開發人員以程式設計方式操作 PowerPoint 簡報的程式庫。
+
+**如何安裝 Aspose.Slides for .NET？**  
+按照安裝部分中的說明，透過 NuGet、套件管理器控制台或 .NET CLI 安裝它。
+
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose 為 Java、C++ 等提供了類似的函式庫。

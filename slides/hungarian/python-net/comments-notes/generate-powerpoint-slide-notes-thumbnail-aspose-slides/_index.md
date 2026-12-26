@@ -125,16 +125,21 @@ következő lépések magukban foglalhatják az Aspose.Slides további funkciói
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan javítja a prezentációk kezelését!
 
 ## GYIK szekció
-1. **Mi az Aspose.Slides?**
-   - Robusztus könyvtár PowerPoint-bemutatók programozott kezeléséhez.
-2. **Hogyan szabhatom testre a miniatűrök méreteit?**
-   - Beállítás `desired_x` és `desired_y` a skálázási számításokban.
-3. **Ez a szkript képes egyszerre több diát kezelni?**
-   - Igen, szükség esetén módosítsa a ciklust úgy, hogy az összes dián végigmenjen.
-4. **Milyen gyakori hibák fordulnak elő bélyegképek létrehozásakor?**
-   - Ellenőrizze a fájlelérési utakat, a függvénytár verzióit és a memóriakezelési gyakorlatokat.
-5. **Hogyan oldhatom meg a bélyegképem méretezési problémáit?**
-   - Tekintse át a mérleg számításait, és győződjön meg arról, hogy azok megfelelnek a kívánt kimeneti méreteknek.
+
+**Mi az Aspose.Slides?**  
+Robusztus könyvtár PowerPoint-bemutatók programozott kezeléséhez.
+
+**Hogyan szabhatom testre a miniatűrök méreteit?**  
+Beállítás `desired_x` és `desired_y` a skálázási számításokban.
+
+**Ez a szkript képes egyszerre több diát kezelni?**  
+Igen, szükség esetén módosítsa a ciklust úgy, hogy az összes dián végigmenjen.
+
+**Milyen gyakori hibák fordulnak elő bélyegképek létrehozásakor?**  
+Ellenőrizze a fájlelérési utakat, a függvénytár verzióit és a memóriakezelési gyakorlatokat.
+
+**Hogyan oldhatom meg a bélyegképem méretezési problémáit?**  
+Tekintse át a mérleg számításait, és győződjön meg arról, hogy azok megfelelnek a kívánt kimeneti méreteknek.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)

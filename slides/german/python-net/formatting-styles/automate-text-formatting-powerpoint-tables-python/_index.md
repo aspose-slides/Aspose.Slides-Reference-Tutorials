@@ -120,11 +120,15 @@ Herzlichen Glückwunsch! Sie beherrschen die Textformatierung in Tabellenspalten
 Um die Fähigkeiten von Aspose.Slides weiter zu erkunden, sollten Sie in die umfangreiche Dokumentation eintauchen und mit anderen Funktionen wie Animationen und Übergängen experimentieren.
 Sind Sie bereit, diese Techniken anzuwenden? Versuchen Sie, die Lösung in Ihrem nächsten PowerPoint-Projekt zu implementieren!
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Slides für Python, wenn Pip fehlschlägt?**
-   - Stellen Sie sicher, dass Sie über eine stabile Internetverbindung verfügen, oder verwenden Sie ein alternatives Paketinstallationsprogramm wie `conda`.
-2. **Welche häufigen Fehler treten beim Formatieren von Tabellen mit Aspose.Slides auf?**
-   - Überprüfen Sie, ob Ihre PowerPoint-Datei die erwartete Tabellenstruktur enthält und ob die Indizes den Annahmen Ihres Skripts entsprechen.
-3. **Kann ich diese Methode auch für Excel-Dateien verwenden?**
-   - Aspose.Slides ist für PowerPoint-Präsentationen konzipiert. Erwägen Sie die Verwendung von Aspose.Cells für Excel-bezogene Aufgaben.
-4. **Wie verarbeite ich große Tabellen effizient mit Aspose.Slides?**
-   - Verarbeiten Sie Daten in Blöcken und optimieren Sie die Ressourcennutzung, indem Sie Objekte umgehend schließen.
+
+**Wie installiere ich Aspose.Slides für Python, wenn Pip fehlschlägt?**  
+Stellen Sie sicher, dass Sie über eine stabile Internetverbindung verfügen, oder verwenden Sie ein alternatives Paketinstallationsprogramm wie `conda`.
+
+**Welche häufigen Fehler treten beim Formatieren von Tabellen mit Aspose.Slides auf?**  
+Überprüfen Sie, ob Ihre PowerPoint-Datei die erwartete Tabellenstruktur enthält und ob die Indizes den Annahmen Ihres Skripts entsprechen.
+
+**Kann ich diese Methode auch für Excel-Dateien verwenden?**  
+Aspose.Slides ist für PowerPoint-Präsentationen konzipiert. Erwägen Sie die Verwendung von Aspose.Cells für Excel-bezogene Aufgaben.
+
+**Wie verarbeite ich große Tabellen effizient mit Aspose.Slides?**  
+Verarbeiten Sie Daten in Blöcken und optimieren Sie die Ressourcennutzung, indem Sie Objekte umgehend schließen.
